@@ -1,33 +1,13 @@
 \section{Classification by countable structures}\label{sec:countable-structures}
 
 Isomorphism of countable structures is the orbit equivalence relation of the
-logic action of $S_\infty$. Classifying a problem by countable structures,
+logic action of $S_\infty$ on $\mathrm{Mod}(L)$ (Definition~\ref{def:logic-action}),
+a universal Borel $S_\infty$-space when $L$ has relation symbols of unbounded
+arity (Theorem~\ref{thm:logic-action-universal}). Classifying a problem by countable structures,
 considered up to isomorphism, is a natural generalisation of concrete
 classification. Isomorphism of countable graphs, trees, linear orders, groups
 and fields is the most complicated problem of this kind, and it is not Borel.
 Above every Borel equivalence relation sits its Friedman--Stanley jump.
-
-\begin{definition}[The logic action]\label{def:logic-action}
-\uses{def:g-space-bc, ex:polish-groups-bc}
-Let $L=\{R_i\}_{i\in I}$ be a countable relational language, $R_i$ an
-$n_i$-ary relation symbol. The space $\mathrm{Mod}(L)$ of $L$-structures with
-universe $\mathbb{N}$ is identified with $\prod_{i\in I}2^{\mathbb{N}^{n_i}}$,
-a compact Polish space. The \emph{logic action} of $S_\infty$ on
-$\mathrm{Mod}(L)$ is given by $g\cdot M=N$ if and only if
-$R_i^N(k_1,\dots,k_{n_i})\iff R_i^M(g^{-1}(k_1),\dots,g^{-1}(k_{n_i}))$ for
-all $i$ and $k_1,\dots,k_{n_i}$. It is continuous, and $g\cdot M=N$ if and only
-if $g$ is an isomorphism of $M$ onto $N$, so its orbit equivalence relation is
-the isomorphism relation $\cong_L$ \cite[Section~3.6]{Gao2009}.
-\end{definition}
-
-\begin{theorem}[Becker--Kechris]\label{thm:logic-action-universal-bc}
-\uses{def:logic-action, thm:universal-g-space-bc}
-If $L$ contains relation symbols of unbounded arity, then the logic action on
-$\mathrm{Mod}(L)$ is a universal Borel $S_\infty$-space: every Borel
-$S_\infty$-space admits a Borel injection into $\mathrm{Mod}(L)$ that commutes
-with the actions \cite[Theorem~2.7.3]{BeckerKechris1996},
-\cite[Theorem~3.6.1]{Gao2009}.
-\end{theorem}
 
 \begin{definition}[Classification by countable structures]\label{def:classifiable}
 \uses{def:logic-action, def:borel-reduction}
@@ -37,14 +17,14 @@ structures} if $E\leq_B{\cong_L}$ for some countable language $L$
 \end{definition}
 
 \begin{theorem}[Becker--Kechris]\label{thm:non-archimedean-classifiable}
-\uses{def:classifiable, thm:non-archimedean-bc, thm:logic-action-universal-bc}
+\uses{def:classifiable, thm:non-archimedean, thm:logic-action-universal}
 Let $G$ be a closed subgroup of $S_\infty$ and $X$ a Polish $G$-space. Then
 $E^X_G$ admits classification by countable structures
 \cite[Theorem~2.39]{Hjorth2000}.
 \end{theorem}
 
 \begin{definition}[Borel complete classes]\label{def:borel-complete}
-\uses{def:classifiable, thm:universal-g-space-bc}
+\uses{def:classifiable, thm:universal-g-space}
 A class $\mathcal{C}$ of countable structures that is an invariant Borel subset
 of $\mathrm{Mod}(L)$ is \emph{Borel complete} if isomorphism on $\mathcal{C}$
 is Borel bireducible with the universal orbit equivalence relation of Borel
@@ -54,7 +34,7 @@ structures is Borel reducible to it \cite[Definition~3]{FriedmanStanley1989}.
 \end{definition}
 
 \begin{theorem}\label{thm:graphs-complete}
-\uses{def:borel-complete, thm:logic-action-universal-bc}
+\uses{def:borel-complete, thm:logic-action-universal}
 The class of countable graphs is Borel complete
 \cite[Theorem~13.1.2]{Gao2009}.
 \end{theorem}

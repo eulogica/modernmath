@@ -13,7 +13,10 @@ $\leq_B$ is as complicated as inclusion of Borel sets.
 An equivalence relation on a standard Borel space is *finite*, or
 *countable*, if all its classes are finite, or countable
 (Definition 7.1.1 of {cite}`Gao2009`). A *countable Borel equivalence relation*
-is a countable equivalence relation that is a Borel subset of $X\times X$.
+is a countable equivalence relation that is a Borel subset of $X\times X$. An
+equivalence relation $E$ on a standard Borel space is *essentially
+countable* if $E\leq_BF$ for some countable Borel equivalence relation $F$
+(Definition 7.2.6 of {cite}`Gao2009`).
 :::
 
 :::{prf:theorem} Lusin–Novikov

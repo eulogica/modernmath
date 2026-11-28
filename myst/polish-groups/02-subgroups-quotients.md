@@ -6,7 +6,8 @@ is closed, and the quotient of a Polish group by a closed subgroup is a Polish
 space, which is a Polish group when the subgroup is normal. Both facts rest on
 the Baire category theorem: two dense $G_\delta$ cosets must meet. Subgroups
 that carry a Polish group topology of their own, finer than the relative one,
-are a different matter; they are not treated here.
+are a different matter: they are the Polish subgroups, usually called
+Polishable, of the Borel complexity part ([](#sec-polish-subgroups)).
 
 :::{prf:proposition}
 :label: prop-closed-subgroups
@@ -17,11 +18,12 @@ only if $H$ is closed in $G$ (Proposition 2.2.1 of {cite}`Gao2009`; Proposition 
 :::
 
 :::{prf:proof}
-A subspace of a Polish space is Polish if and only if it is $G_\delta$. If $H$ is
-$G_\delta$, replace $G$ by the closure of $H$, a closed and so Polish subgroup,
-in which $H$ is a dense $G_\delta$. Then every coset of $H$ is a dense
-$G_\delta$, so by the Baire category theorem any two cosets meet, and $H$ is
-the whole closure (Proposition 1.2.1 of {cite}`BeckerKechris1996`).
+A subspace of a Polish space is Polish if and only if it is $G_\delta$
+({prf:ref}`thm-gdelta-polish`). If $H$ is $G_\delta$, replace $G$ by the
+closure of $H$, a closed subgroup and so a Polish group, in which $H$ is a
+dense $G_\delta$. Then every coset of $H$ is a dense $G_\delta$, so by the
+Baire category theorem ({prf:ref}`thm-baire-category`) any two cosets
+meet, and $H$ is the whole closure (Proposition 1.2.1 of {cite}`BeckerKechris1996`).
 :::
 
 :::{prf:corollary}

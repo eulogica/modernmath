@@ -76,7 +76,7 @@ The groups $\ell^p$ and $c_0$ are strongly dense Polish subgroups of
 $\mathbb{R}^{\mathbb{N}}$, so their translation actions are turbulent by
 {prf:ref}`thm-translation-turbulent`. A Borel $S_\infty$-space is Borel
 isomorphic to a Polish $S_\infty$-space
-({prf:ref}`thm-becker-kechris-realisation`), so
+({prf:ref}`thm-topological-realisation`), so
 {prf:ref}`thm-hjorth-turbulence` applies.
 :::
 
