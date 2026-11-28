@@ -81,10 +81,13 @@ statement to Podderyugin.
 1. A direct sum of O-rings is an O-ring if and only if all the summands
    but at most one are zero rings (Chapter VII, Proposition 4 of {cite}`Fuchs1963`).
 1. A full matrix ring of degree $n\geq2$ over a ring containing an element
-   with non-zero square is not an O-ring; hence an associative semisimple ring
-   is an O-ring if and only if it is a division ring that is an O-ring
-   (Chapter VII, Proposition 5 of {cite}`Fuchs1963`). Fuchs attributes the last
-   statement to Birkhoff and Pierce.
+   with non-zero square is not an O-ring; hence an associative semisimple ring,
+   meaning one with no non-zero nilpotent ideals that satisfies the minimum
+   condition on left ideals, is an O-ring if and only if it is a division ring
+   that is an O-ring (Chapter VII, Proposition 5 and its footnote of
+   {cite}`Fuchs1963`). Fuchs attributes the last statement to Birkhoff and
+   Pierce. The minimum condition is needed: $\mathbb{Z}$ has no non-zero
+   nilpotent ideals and is an O-ring.
 :::
 
 :::{prf:theorem}
@@ -107,10 +110,14 @@ in every total order of $R$, and $R/N$ has no zero divisors
 :::
 
 :::{prf:proof}
-Fix a total order of $R$ and let $ab\in N$ with $a,b\neq0$; changing signs,
-we may assume $a,b>0$. If $a\leq b$, then $0\leq a^2\leq ab$, and if $b\leq
-a$, then $0\leq b^2\leq ab$. Since $N$ is convex, $a^2$ or $b^2$ lies in $N$,
-so $a$ or $b$ is nilpotent (Chapter VIII, Theorem 6 of {cite}`Fuchs1963`).
+Fix a total order of $R$. For every $n>0$, the elements $a$ with $a^n=0$ form
+an ideal $N_n$ of $R$, convex in the order (Chapter VIII, Section 3, Lemma of
+{cite}`Fuchs1963`), so $N$, the union of the chain $N_1\subseteq
+N_2\subseteq\cdots$, is a convex ideal. Now let $ab\in N$ with $a,b\neq0$;
+changing signs, we may assume $a,b>0$. If $a\leq b$, then $0\leq a^2\leq ab$,
+and if $b\leq a$, then $0\leq b^2\leq ab$. Since $N$ is convex, $a^2$ or $b^2$
+lies in $N$, so $a$ or $b$ is nilpotent (Chapter VIII, Theorem 6 of
+{cite}`Fuchs1963`).
 :::
 
 :::{prf:definition} Archimedean ordered ring

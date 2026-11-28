@@ -44,7 +44,8 @@ $H/C$ is convex in $G/C$ (Problem 2.14 of {cite}`ClayRolfsen2016`).
 :label: prop-archimedean-no-convex
 
 A bi-order is Archimedean if and only if its only convex subgroups are $\{1\}$
-and the whole group (Problem 2.11 of {cite}`ClayRolfsen2016`).
+and the whole group. Clay and Rolfsen state the first implication as an
+exercise (Problem 2.11 of {cite}`ClayRolfsen2016`).
 :::
 
 :::{prf:proof}
@@ -141,7 +142,12 @@ The ribs cannot be replaced by the $R_\gamma$ themselves. If $p_1<p_2<\cdots$
 are the primes and $G\subseteq\mathbb{Q}\oplus\mathbb{Q}$, ordered
 lexicographically with the second coordinate first, is the subgroup generated
 by the elements $(n/p_n,1/p_n)$, then the only proper non-trivial convex
-subgroup of $G$ is $\{(n,0) : n\in\mathbb{Z}\}$, its ribs are $\mathbb{Z}$ and
-$\mathbb{Q}$, and $G$ does not embed in the corresponding Hahn group
-$\mathbb{Z}\oplus\mathbb{Q}$ (Example 4.5.2 of {cite}`Glass1999`).
+subgroup of $G$ is $C=\{(n,0) : n\in\mathbb{Z}\}$, and $G$ does not embed in
+$\mathbb{Z}\oplus\mathbb{Q}$, ordered in the same way
+(Example 4.5.2 of {cite}`Glass1999`). The ribs of $G$ are $C\cong\mathbb{Z}$ and
+$G/C$, which the projection to the second coordinate maps isomorphically onto
+the group of rational numbers with square-free denominators. Glass writes
+$G/C=\mathbb{Q}$, but the conclusion is the same: the Hahn group with these
+ribs is contained in $\mathbb{Z}\oplus\mathbb{Q}$, so $G$ does not embed in it
+either.
 :::

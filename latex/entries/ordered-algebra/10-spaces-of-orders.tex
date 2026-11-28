@@ -17,7 +17,10 @@ product topology of the power set $2^G$. The subspace $\mathrm{O}(G)$ consists
 of the positive cones with $g^{-1}Pg\subseteq P$ for all $g$, those of
 bi-orders \cite[Section~1.5.2]{ClayRolfsen2016}. According to Clay and
 Rolfsen, the definition first appeared in work of Sikora
-\cite[Section~1.5.2]{ClayRolfsen2016}.
+\cite[Section~1.5.2]{ClayRolfsen2016}. The left orders of $G$ are the linear
+orders of the set $G$ that are invariant under left multiplication; the
+notation $\mathrm{LO}$ is also used for the space of all linear orders of a
+set (compare Definition~\ref{def:lo}).
 \end{definition}
 
 \begin{proposition}\label{prop:lo-compact}
@@ -42,17 +45,23 @@ and only if it has no isolated points \cite[Chapter~10]{ClayRolfsen2016}.
 \end{remark}
 
 \begin{proposition}\label{prop:lo-actions}
-\uses{def:space-of-orders}
+\uses{def:space-of-orders, def:flow}
 Every automorphism $\varphi$ of $G$ acts on $\mathrm{LO}(G)$ by the
-homeomorphism $P\mapsto\varphi^{-1}(P)$, giving a homomorphism
+homeomorphism $P\mapsto\varphi(P)$, giving a homomorphism
 $\mathrm{Aut}(G)\to\mathrm{Homeo}(\mathrm{LO}(G))$. In particular $G$ acts by
-conjugation, $P\mapsto g^{-1}Pg$, and the fixed points of this action are the
+conjugation, $P\mapsto gPg^{-1}$, and the fixed points of this action are the
 bi-orders, so $\mathrm{O}(G)$ is closed and $\mathrm{Out}(G)$ acts on it
-\cite[Section~10.1 and Problems~10.1 to~10.4]{ClayRolfsen2016}.
+\cite[Section~10.1 and Problems~10.1 to~10.4]{ClayRolfsen2016}. Clay and
+Rolfsen write these actions on the right, sending $P$ to $\varphi^{-1}(P)$,
+the positive cone of the order in which $x$ precedes $y$ when
+$\varphi(x)<\varphi(y)$, and to $g^{-1}Pg$ \cite[Problems~10.1
+and~10.3]{ClayRolfsen2016}. With the discrete topology on $G$, the conjugation
+action makes $\mathrm{LO}(G)$, when it is non-empty, a $G$-flow in the sense
+of Definition~\ref{def:flow}.
 \end{proposition}
 
 \begin{theorem}[Sikora]\label{thm:sikora}
-\uses{rem:isolated-orders, thm:holder, ex:orders-z2}
+\uses{rem:isolated-orders, thm:holder, ex:orders-z2, prop:left-extensions}
 For $n\geq2$ the space $\mathrm{LO}(\mathbb{Z}^n)=\mathrm{O}(\mathbb{Z}^n)$
 has no isolated points, and is therefore homeomorphic to the Cantor set
 \cite[Theorem~10.5]{ClayRolfsen2016}. Clay and Rolfsen attribute the theorem
@@ -64,13 +73,19 @@ rank one has exactly two orders \cite[Problem~10.10]{ClayRolfsen2016}.
 
 \begin{proof}
 Given an order of $\mathbb{Z}^n$ and finitely many positive elements
-$g_1,\dots,g_k$, one finds another order in which they remain positive. If the
-order is Archimedean, Hölder's Theorem~\ref{thm:holder} makes it the order
-given by the dot product with a vector $v$ whose orthogonal hyperplane meets
-$\mathbb{Z}^n$ only in $0$, and a small perturbation of $v$ keeps the $g_i$
-positive. Otherwise there is a proper non-trivial convex subgroup, and
-induction on $n$ applies to the kernel or to the quotient of the lexicographic
-decomposition \cite[Theorem~10.5]{ClayRolfsen2016}.
+$g_1,\dots,g_k$, one finds another order in which they remain positive. For
+$n=2$, the positive and the negative elements lie on the two sides of a line
+through the origin, on which the positive elements, if there are any, lie on
+one half-line (Example~\ref{ex:orders-z2}), and a small perturbation of the
+line gives such an order. Let $n\geq3$. If the order is Archimedean, Hölder's
+Theorem~\ref{thm:holder} makes it the order given by the dot product with a
+vector $v$ whose orthogonal hyperplane meets $\mathbb{Z}^n$ only in $0$, and a
+small perturbation of $v$ keeps the $g_i$ positive. Otherwise there is a
+proper non-trivial convex subgroup $K$, and the order is the lexicographic
+order of Proposition~\ref{prop:left-extensions} given by orders of
+$K\cong\mathbb{Z}^p$ and of $\mathbb{Z}^n/K\cong\mathbb{Z}^q$, with $p+q=n$;
+since $p$ or $q$ is at least $2$, induction on $n$ applies to the kernel or to
+the quotient \cite[Theorem~10.5 and Problem~10.6]{ClayRolfsen2016}.
 \end{proof}
 
 \begin{example}\label{ex:klein-lo}
@@ -89,18 +104,20 @@ Rolfsen cite Kopytov and Medvedev for this theorem
 \end{theorem}
 
 \begin{theorem}[Linnell]\label{thm:linnell}
-\uses{thm:conradian-finite-or-uncountable, cor:bi-conradian}
+\uses{thm:conradian-finite-or-uncountable, cor:bi-conradian, prop:lo-actions, prop:minimal-subflow}
 Every left-orderable group has either finitely many or uncountably many left
 orders \cite[Theorem~10.38]{ClayRolfsen2016}. Clay and Rolfsen attribute the
 theorem to Linnell.
 \end{theorem}
 
 \begin{proof}
-By compactness and Zorn's lemma there is a minimal non-empty closed subset
-$M\subseteq\mathrm{LO}(G)$ invariant under conjugation, and every orbit in
-$M$ is dense in it. If $M$ is finite, an order in $M$ has a stabiliser of
-finite index, on which it restricts to a bi-order, so it is Conradian by
-Corollary~\ref{cor:bi-conradian}, and
+Since $G$ is left-orderable, $\mathrm{LO}(G)$ is non-empty, and it is a
+$G$-flow under conjugation (Proposition~\ref{prop:lo-actions}), so it contains
+a minimal subflow $M$, a minimal non-empty closed subset invariant under
+conjugation (Proposition~\ref{prop:minimal-subflow}), and every orbit in $M$
+is dense in it (Definition~\ref{def:minimal}). If $M$ is finite, an order in
+$M$ has a stabiliser of finite index, on which it restricts to a bi-order, so
+it is Conradian by Corollary~\ref{cor:bi-conradian}, and
 Theorem~\ref{thm:conradian-finite-or-uncountable} applies. If $M$ is infinite,
 it has no isolated points, and a non-empty compact Hausdorff space without
 isolated points is uncountable \cite[Theorem~10.38]{ClayRolfsen2016}.
