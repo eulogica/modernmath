@@ -80,8 +80,47 @@ def ring_classes():
                "implications are equivalences")
 
 
+def regular_classes():
+    """Classes of rings around von Neumann regularity: a row and two branches."""
+    body = []
+    w, h = 170, 44
+    xs = (110, 330, 550, 770)
+    top = 110
+    row = ("semisimple", "unit-regular", "von Neumann regular", "exchange ring")
+    for x, label in zip(xs, row):
+        body.append(rbox(x, top, w if x != 550 else 190, h, fill=BLUE_FILL, stroke=BLUE))
+        body.append(text(x, top + 6, label))
+    for (x1, w1), (x2, w2) in zip(((110, w), (330, w), (550, 190)),
+                                  ((330, w), (550, 190), (770, w))):
+        body.append(line(x1 + w1 / 2 + 6, top, x2 - w2 / 2 - 8, top, INK, 1.6, arrow=True))
+    bottom = 240
+    below = ((330, "stably finite"), (550, "J-semisimple"),
+             (770, "C*-algebra, real rank 0"))
+    for x, label in below:
+        ww = 200 if x == 770 else w
+        body.append(rbox(x, bottom, ww, h, fill=ORANGE_FILL, stroke=ORANGE))
+        body.append(text(x, bottom + 6, label, 16))
+    # unit-regular => stably finite, regular => J-semisimple (downwards).
+    for x in (330, 550):
+        body.append(line(x, top + h / 2 + 4, x, bottom - h / 2 - 8, INK, 1.6, arrow=True))
+    # real rank zero C*-algebras are exchange rings (upwards).
+    body.append(line(770, bottom - h / 2 - 4, 770, top + h / 2 + 8, INK, 1.6, arrow=True))
+    # left noetherian regular rings are semisimple: dashed arc above the row.
+    body.append(f'<path d="M 550 {top - h / 2 - 4} C 500 {top - 90}, 160 {top - 90}, '
+                f'110 {top - h / 2 - 8}" fill="none" stroke="{SOFT}" stroke-width="1.6" '
+                f'stroke-dasharray="6,4" marker-end="url(#arrow)"/>')
+    body.append(text(330, top - 84, "if left noetherian", 14, italic=True, color=SOFT))
+    return svg(890, 280, "\n".join(body),
+               "Implications between classes of rings: semisimple implies unit-regular "
+               "implies von Neumann regular implies exchange ring; unit-regular implies "
+               "stably finite; von Neumann regular implies J-semisimple; C*-algebras of "
+               "real rank zero are exchange rings; a left noetherian von Neumann regular "
+               "ring is semisimple")
+
+
 FIGURES = {
     "ring-classes": ring_classes,
+    "regular-classes": regular_classes,
 }
 
 if __name__ == "__main__":

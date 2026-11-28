@@ -1,0 +1,139 @@
+\section{Unit-regular rings}\label{sec:unit-regular}
+
+A von Neumann regular ring is unit-regular if its elements have invertible
+inner inverses. For regular rings this is the cancellation property of
+finitely generated projective modules, and it is the condition of stable
+range one; endomorphism rings of infinite-dimensional vector spaces are
+regular rings without it. The finer cancellation properties of regular
+rings lead to some of the main open problems of the subject, among them
+the separativity problem.
+
+\begin{definition}[Unit-regular ring]\label{def:unit-regular}
+\uses{def:von-neumann-regular}
+An element $a$ of a ring $R$ is \emph{unit-regular} if $a=aua$ for some
+invertible $u\in R$, and $R$ is \emph{unit-regular} if all its elements
+are \cite[p.~254]{Tuganbaev2002}, \cite[Exercise~4.14B]{Lam2001}. The ring
+$R$ is \emph{directly finite} (Lam says \emph{Dedekind-finite}) if $xy=1$
+implies $yx=1$, and \emph{stably finite} if all the matrix rings $M_n(R)$
+are directly finite \cite[Section~2]{Goodearl1995}. It has \emph{stable
+range one} if whenever $fR+vR=R$ there is $h\in R$ with $f+vh$ invertible
+\cite[p.~253]{Tuganbaev2002}.
+\end{definition}
+
+\begin{theorem}\label{thm:unit-regular}
+\uses{def:unit-regular, thm:regular-characterisations}
+For a ring $R$ the following are equivalent.
+\begin{enumerate}
+\item $R$ is unit-regular.
+\item $R$ is von Neumann regular and has stable range one.
+\item Every element of $R$ is the product, in some order, of an idempotent
+  and an invertible element.
+\item For every $a\in R$, the right ideals $aR$ and $r(a)=\{x\in R:ax=0\}$
+  are direct summands of $R_R$, and $R/aR\cong r(a)$ as right modules.
+\item $R$ is von Neumann regular, and finitely generated projective right
+  $R$-modules cancel: $A\oplus C\cong B\oplus C$ implies $A\cong B$.
+\end{enumerate}
+Tuganbaev proves that (1)--(4) are equivalent
+\cite[Theorem~30.6 and Remark~30.10]{Tuganbaev2002}. Lam sharpens (3) in an
+exercise: each element is both a unit times an idempotent and an idempotent
+times a unit \cite[Exercise~4.14B]{Lam2001}. Goodearl cites Ehrlich and
+Handelman for the equivalence with (5) \cite[Section~2]{Goodearl1995}; Ara,
+Goodearl, Nielsen, Pardo and Perera attribute it to Handelman, and the
+equivalence of (1) and (2) to Fuchs and, independently and unpublished, to
+Kaplansky \cite[Section~1]{AGNPP2025}.
+\end{theorem}
+
+\begin{proof}
+We prove that (2) implies (1), as Tuganbaev does
+\cite[Theorem~30.6]{Tuganbaev2002}. Let $a\in R$ and choose $x$ with
+$axa=a$. Since $ax+(1-ax)=1$, we have $aR+(1-ax)R=R$, so stable range one
+gives $y$ with $w=a+(1-ax)y$ invertible. As $ax(1-ax)=ax-axax=0$, we get
+$axw=axa=a$, and therefore $u=w^{-1}$ satisfies $aua=axwua=axa=a$.
+\end{proof}
+
+\begin{proposition}\label{prop:unit-regular-examples}
+\uses{thm:unit-regular, prop:semisimple-regular, prop:regular-j-semisimple}
+\begin{enumerate}
+\item Every semisimple ring is unit-regular, as Lam proposes in an exercise
+  and Tuganbaev proves \cite[Exercise~3.10]{Lam2001},
+  \cite[Remark~30.10]{Tuganbaev2002}.
+\item Unit-regular rings are stably finite, and in particular directly
+  finite \cite[Section~2]{Goodearl1995}, \cite[Exercise~4.14B]{Lam2001}.
+\item If $V$ is an infinite-dimensional vector space over a field $k$, the
+  regular ring $R=\mathrm{End}_k(V)$ is not unit-regular: $A\oplus R\cong
+  B\oplus R$ for all finitely generated projective right $R$-modules $A$
+  and $B$, so cancellation fails, and $R\oplus A\cong R$ with $A\neq0$
+  shows that $R$ is not even stably finite \cite[Section~2]{Goodearl1995}.
+\item A von Neumann regular ring is unit-regular if it is abelian (all its
+  idempotents are central), if it has bounded index of nilpotence, if it is
+  self-injective on both sides, or if it is directly finite and
+  self-injective on one side; Goodearl attributes these results to Pierce,
+  to Fisher and Snider and to Utumi \cite[Section~2]{Goodearl1995}.
+\item Direct products of unit-regular rings are unit-regular
+  \cite[Remark~4.6]{AGOPP2025}, but a regular subring of a unit-regular
+  ring need not be unit-regular. Bergman's example, over an arbitrary
+  field, is a regular subalgebra of a unit-regular algebra that is not
+  unit-regular; Ara, Goodearl, O'Meara, Pardo and Perera obtain from it an
+  inverse limit of unit-regular rings that is regular but not unit-regular
+  \cite[Construction~4.3]{AGOPP2025}.
+\end{enumerate}
+\end{proposition}
+
+\begin{remark}\label{rem:unit-regular-k0}
+\uses{thm:unit-regular, ex:regular-rings, def:dimension-group, thm:elliott-af, lem:riesz}
+For a ring $R$ let $V(R)$ be the monoid of isomorphism classes of finitely
+generated projective right $R$-modules under direct sum. If $R$ is von
+Neumann regular, $V(R)$ is a refinement monoid: whenever
+$x_1+x_2=y_1+y_2$ there are $z_{ij}$ with $x_i=z_{i1}+z_{i2}$ and
+$y_j=z_{1j}+z_{2j}$ \cite[Section~5]{Goodearl1995},
+\cite[Section~1]{Ara2009}; and $R$ is unit-regular if and only if $V(R)$
+is cancellative \cite[Remark~6.3]{AGOPP2025}. If $R$ is unit-regular, the
+partially ordered group $K_0(R)$ has the Riesz decomposition property
+(compare Lemma~\ref{lem:riesz} for lattice-ordered groups): if $0\leq
+x\leq y_1+y_2$ with $y_1,y_2\geq0$, then $x=x_1+x_2$ with $0\leq x_i\leq
+y_i$ \cite[Section~4]{Goodearl1995}. Every countable cancellative,
+unperforated refinement monoid without non-zero invertible elements, that
+is, the positive cone of a countable dimension group, is $V(R)$ for an
+ultramatricial algebra $R$ over any given field; Ara attributes this to
+Elliott and to Goodearl \cite[Theorem~2.1]{Ara2009}. Compare Elliott's
+classification of AF algebras by their dimension groups,
+Definition~\ref{def:dimension-group} and Theorem~\ref{thm:elliott-af}.
+Wehrung constructed dimension groups of cardinality $\aleph_2$ whose
+positive cones are not $V(R)$ for any regular ring $R$
+\cite[Section~2]{Ara2009}.
+\end{remark}
+
+\begin{remark}[Open problems]\label{rem:separativity-problem}
+\uses{rem:unit-regular-k0, prop:unit-regular-examples}
+A ring $R$ is \emph{separative} if finitely generated projective right
+$R$-modules satisfy $A\oplus A\cong A\oplus B\cong B\oplus B\Rightarrow
+A\cong B$. The \emph{separativity problem}, posed by Ara, Goodearl,
+O'Meara and Pardo in 1994, asks whether every von Neumann regular ring, or
+every exchange ring, is separative \cite[p.~366]{AGOPP2025}; in 2025 Ara,
+Goodearl, Nielsen, Pardo and Perera wrote that it had been open for over
+thirty years, and that each of five properties which separativity is known
+to imply is open for regular rings \cite[Section~1]{AGNPP2025}. In 1995
+Goodearl listed as open whether every directly finite regular ring is
+stably finite and whether every directly finite simple regular ring is
+unit-regular, and recorded O'Meara's observation that separativity of all
+regular rings would answer both positively \cite[Sections~2
+and~3]{Goodearl1995}. Goodearl also asked which monoids arise as $V(R)$ for
+regular rings $R$ \cite[Section~5]{Goodearl1995}; the \emph{realisation
+problem}, whether every countable refinement monoid in which $x+y=0$
+implies $x=y=0$ is of this form, was open when Ara surveyed it, and a
+positive answer would give a non-separative regular ring
+\cite[Section~1]{Ara2009}.
+\end{remark}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{regular-classes}
+\caption{Implications between classes of rings, as in
+Proposition~\ref{prop:unit-regular-examples}, Theorem~\ref{thm:unit-regular}
+and Remark~\ref{rem:regular-exchange}: semisimple rings are unit-regular,
+unit-regular rings are von Neumann regular and stably finite, von Neumann
+regular rings are J-semisimple, and they are exchange rings, as are
+C*-algebras of real rank zero; a left noetherian von Neumann regular ring
+is semisimple.}\label{fig:regular-classes}
+\illustrates{prop:unit-regular-examples, rem:regular-exchange, prop:regular-j-semisimple}
+\end{figure}
