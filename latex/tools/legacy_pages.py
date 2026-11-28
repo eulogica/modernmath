@@ -12,6 +12,7 @@ to the new address, keeping the #fragment:
   /<part>/latex/<section page>.html  ->  /latex/<its page now>.html
   /<part>/latex/, graph, tags, ...   ->  the same page of /latex/
   /<part>/proof-tree/, /main/        ->  /proof-tree/, /proof-tree/main/
+  a MyST page that moved to another part or was removed (legacy/moved-pages.tsv)
 
 Usage: python3 latex/tools/legacy_pages.py SITE    (the folder the workflow publishes)
 """
@@ -40,9 +41,28 @@ def forward(path, target):
         f"<body><p>This page is now part of ModernMath: <a href=\"{t}\">{t}</a>.</p></body></html>\n")
 
 
-def main():
+def moved_pages():
+    """MyST pages that left their part or were removed: legacy/moved-pages.tsv."""
     written = 0
+    table = ROOT / "legacy" / "moved-pages.tsv"
+    if table.exists():
+        for line in table.read_text().splitlines():
+            if line.startswith("#") or not line.strip():
+                continue
+            old, new = line.split("\t")
+            target = SITE / old.strip("/") / "index.html"
+            if target.exists():  # a page of the encyclopaedia has this address again
+                continue
+            forward(target, new)
+            written += 1
+    return written
+
+
+def main():
+    written = moved_pages()
     for table in sorted((ROOT / "legacy").glob("*.tsv")):
+        if table.name == "moved-pages.tsv":
+            continue
         part = table.stem
         base = SITE / part
         for line in table.read_text().splitlines():

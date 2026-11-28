@@ -1,0 +1,5 @@
+# MyST pages that left their part or were removed in the merge: old address under
+# modernmath.com (the former wiki's page, under its part), new address.
+# latex/tools/legacy_pages.py writes a forwarding page at each old address.
+/borel-complexity/polish-groups	/polish-groups/polish-groups
+/polish-groups/orbit-equivalence-relations	/borel-complexity/orbit-equivalence-relations
