@@ -1,33 +1,12 @@
 (sec-profinite)=
 # Profinite groups
 
-A profinite group is an inverse limit of finite groups. By van Dantzig's
+A profinite group is an inverse limit of finite groups
+({prf:ref}`def-inverse-limit`). By van Dantzig's
 theorem these are exactly the compact totally disconnected groups. They
 include the $p$-adic integers, the completions of residually finite groups in
 their profinite topology, and the Galois groups of infinite Galois
 extensions, whose closed subgroups correspond to the intermediate fields.
-
-:::{prf:definition} Inverse limits
-:label: def-inverse-limit
-
-An *inverse system* of topological groups indexed by a directed set
-$(I,\leq)$ consists of topological groups $G_i$ and continuous homomorphisms
-$\nu_{ij}\colon G_j\to G_i$ for $i\leq j$ with $\nu_{ii}=\mathrm{id}$ and
-$\nu_{ij}\circ\nu_{jk}=\nu_{ik}$ for $i\leq j\leq k$. Its *inverse
-limit* is the subgroup
-$$
-\varprojlim G_i=\Bigl\{(x_i)\in\prod_{i\in I}G_i:\nu_{ij}(x_j)=x_i\text{ for all }i\leq j\Bigr\}
-$$
-of the product, with the induced topology and the restrictions $p_i$ of the
-projections; it has the universal property that every family of continuous
-homomorphisms $q_i\colon H\to G_i$ with $q_i=\nu_{ij}\circ q_j$ factors uniquely
-as $q_i=p_i\circ t$ with $t\colon H\to\varprojlim G_i$ continuous, and it is
-unique up to topological isomorphism
-(Definition 3.3.5 and Proposition 3.3.6 of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
-When the $G_i$ are
-Hausdorff, $\varprojlim G_i$ is a closed subgroup of $\prod_iG_i$
-(Remark 3.3.7 of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
-:::
 
 :::{prf:definition} Profinite groups
 :label: def-profinite-group

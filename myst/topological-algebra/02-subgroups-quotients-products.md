@@ -2,7 +2,7 @@
 # Subgroups, quotients and products
 
 Subgroups, quotients and products of topological groups are topological
-groups. Closures of subgroups are subgroups, open subgroups are closed, and a
+groups, and inverse limits are closed subgroups of products. Closures of subgroups are subgroups, open subgroups are closed, and a
 quotient by a normal subgroup is Hausdorff exactly when the subgroup is
 closed. The first isomorphism theorem holds in the form that a continuous
 surjective homomorphism induces a continuous isomorphism from the quotient by
@@ -175,4 +175,26 @@ projections are continuous
 (Definition 3.3.2 and Example 3.3.3(b) of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
 Countable products of Polish groups are Polish
 ({prf:ref}`prop-products`).
+:::
+
+:::{prf:definition} Inverse limits
+:label: def-inverse-limit
+
+An *inverse system* of topological groups indexed by a directed set
+$(I,\leq)$ consists of topological groups $G_i$ and continuous homomorphisms
+$\nu_{ij}\colon G_j\to G_i$ for $i\leq j$ with $\nu_{ii}=\mathrm{id}$ and
+$\nu_{ij}\circ\nu_{jk}=\nu_{ik}$ for $i\leq j\leq k$. Its *inverse
+limit* is the subgroup
+$$
+\varprojlim G_i=\Bigl\{(x_i)\in\prod_{i\in I}G_i:\nu_{ij}(x_j)=x_i\text{ for all }i\leq j\Bigr\}
+$$
+of the product, with the induced topology and the restrictions $p_i$ of the
+projections; it has the universal property that every family of continuous
+homomorphisms $q_i\colon H\to G_i$ with $q_i=\nu_{ij}\circ q_j$ factors uniquely
+as $q_i=p_i\circ t$ with $t\colon H\to\varprojlim G_i$ continuous, and it is
+unique up to topological isomorphism
+(Definition 3.3.5 and Proposition 3.3.6 of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
+When the $G_i$ are
+Hausdorff, $\varprojlim G_i$ is a closed subgroup of $\prod_iG_i$
+(Remark 3.3.7 of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
 :::

@@ -1,31 +1,11 @@
 \section{Profinite groups}\label{sec:profinite}
 
-A profinite group is an inverse limit of finite groups. By van Dantzig's
+A profinite group is an inverse limit of finite groups
+(Definition~\ref{def:inverse-limit}). By van Dantzig's
 theorem these are exactly the compact totally disconnected groups. They
 include the $p$-adic integers, the completions of residually finite groups in
 their profinite topology, and the Galois groups of infinite Galois
 extensions, whose closed subgroups correspond to the intermediate fields.
-
-\begin{definition}[Inverse limits]\label{def:inverse-limit}
-\uses{prop:product-groups}
-An \emph{inverse system} of topological groups indexed by a directed set
-$(I,\leq)$ consists of topological groups $G_i$ and continuous homomorphisms
-$\nu_{ij}\colon G_j\to G_i$ for $i\leq j$ with $\nu_{ii}=\mathrm{id}$ and
-$\nu_{ij}\circ\nu_{jk}=\nu_{ik}$ for $i\leq j\leq k$. Its \emph{inverse
-limit} is the subgroup
-\[
-\varprojlim G_i=\Bigl\{(x_i)\in\prod_{i\in I}G_i:\nu_{ij}(x_j)=x_i\text{ for all }i\leq j\Bigr\}
-\]
-of the product, with the induced topology and the restrictions $p_i$ of the
-projections; it has the universal property that every family of continuous
-homomorphisms $q_i\colon H\to G_i$ with $q_i=\nu_{ij}\circ q_j$ factors uniquely
-as $q_i=p_i\circ t$ with $t\colon H\to\varprojlim G_i$ continuous, and it is
-unique up to topological isomorphism
-\cite[Definition~3.3.5 and Proposition~3.3.6]{AussenhoferDikranjanGiordanoBruno2022}.
-When the $G_i$ are
-Hausdorff, $\varprojlim G_i$ is a closed subgroup of $\prod_iG_i$
-\cite[Remark~3.3.7]{AussenhoferDikranjanGiordanoBruno2022}.
-\end{definition}
 
 \begin{definition}[Profinite groups]\label{def:profinite-group}
 \uses{def:inverse-limit}
@@ -37,7 +17,7 @@ $p$-groups for a prime $p$, it is a \emph{pro-$p$ group}
 \end{definition}
 
 \begin{theorem}\label{thm:profinite-characterisation}
-\uses{def:profinite-group, thm:van-dantzig, prop:linear-completion}
+\uses{def:profinite-group, thm:van-dantzig, prop:linear-completion, prop:locally-compact-complete}
 For a topological group $G$ the following are equivalent:
 \begin{enumerate}
 \item $G$ is profinite;

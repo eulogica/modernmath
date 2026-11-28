@@ -8,7 +8,7 @@ fields and modules. Its permanent tags begin with 7.
 Its entries form four strands, which the map on the
 [front page](#sec-modernmath) shows. *Topological groups* covers
 [group topologies and the neighbourhoods of the identity](#sec-topological-groups),
-[subgroups, quotients, products and the isomorphism theorems](#sec-subgroups-quotients-products),
+[subgroups, quotients, products, inverse limits and the isomorphism theorems](#sec-subgroups-quotients-products),
 [separation](#sec-separation), where a $T_0$ group turns out to be completely
 regular, and [the connected component and its relatives](#sec-connectedness).
 *Uniformities and completions* introduces the
