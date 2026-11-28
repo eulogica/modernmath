@@ -16,7 +16,8 @@ The script writes, in this repository:
   figures/, myst/widgets/      figures and widgets of all parts
 
 and stubs for the front matter (latex/entries/00-modernmath.tex, myst/index.md) that
-W5 rewrites. It is run once, after the freeze; running it again overwrites the parts.
+W5 rewrites. It was run once, after the freeze (28 November 2026). Do not run it again:
+it would overwrite the parts, and with them the reviews merged since.
 """
 
 import re

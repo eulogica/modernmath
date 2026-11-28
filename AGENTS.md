@@ -27,15 +27,15 @@ The parts, their folders and their tag blocks are listed in
 
 | Part | Folder | Tag block |
 |---|---|---|
-| Topological dynamics | `topological-dynamics` | `0` |
-| Borel complexity | `borel-complexity` | `1` |
-| Polish groups | `polish-groups` | `2` |
-| Ordered algebraic structures | `ordered-algebra` | `3` |
-| C*-algebras | `c-star-algebras` | `4` |
-| Banach spaces | `banach-spaces` | `5` |
 | Category theory | `category-theory` | `6` |
-| Topological algebra | `topological-algebra` | `7` |
 | Noncommutative algebra | `noncommutative-algebra` | `8` |
+| Ordered algebraic structures | `ordered-algebra` | `3` |
+| Topological algebra | `topological-algebra` | `7` |
+| Polish groups | `polish-groups` | `2` |
+| Borel complexity | `borel-complexity` | `1` |
+| Banach spaces | `banach-spaces` | `5` |
+| C*-algebras | `c-star-algebras` | `4` |
+| Topological dynamics | `topological-dynamics` | `0` |
 
 A part owns these files, and only work on that part changes them:
 

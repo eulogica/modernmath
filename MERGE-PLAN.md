@@ -23,15 +23,15 @@ The word "encyclopaedia" appears only in the subtitle.
 
 | Part | Folder and path | Tag block | Former repository | Former domain |
 |---|---|---|---|---|
-| Topological dynamics | `topological-dynamics` | `0…` (keeps 0001–00EA) | topdyn-encyclopaedia | topologicaldynamics.org |
-| Borel complexity | `borel-complexity` | `1…` | borelcomplexity-encyclopaedia | borelcomplexity.org |
-| Polish groups | `polish-groups` | `2…` | polishgroups-encyclopaedia | polishgroups.org |
-| Ordered algebraic structures | `ordered-algebra` | `3…` | orderedalgebra-encyclopaedia | orderedalgebra.org |
-| C*-algebras | `c-star-algebras` | `4…` | cstaralgebras-encyclopaedia | cstaralgebras.org |
-| Banach spaces | `banach-spaces` | `5…` | (none yet) | banachspaces.org |
 | Category theory | `category-theory` | `6…` | (none yet) | categorytheory.info |
-| Topological algebra | `topological-algebra` | `7…` | (none) | (none) |
 | Noncommutative algebra | `noncommutative-algebra` | `8…` | (none) | (none) |
+| Ordered algebraic structures | `ordered-algebra` | `3…` | orderedalgebra-encyclopaedia | orderedalgebra.org |
+| Topological algebra | `topological-algebra` | `7…` | (none) | (none) |
+| Polish groups | `polish-groups` | `2…` | polishgroups-encyclopaedia | polishgroups.org |
+| Borel complexity | `borel-complexity` | `1…` | borelcomplexity-encyclopaedia | borelcomplexity.org |
+| Banach spaces | `banach-spaces` | `5…` | (none yet) | banachspaces.org |
+| C*-algebras | `c-star-algebras` | `4…` | cstaralgebras-encyclopaedia | cstaralgebras.org |
+| Topological dynamics | `topological-dynamics` | `0…` (keeps 0001–00EA) | topdyn-encyclopaedia | topologicaldynamics.org |
 
 The order of the parts is provisional; Jeff may propose another (see W5).
 

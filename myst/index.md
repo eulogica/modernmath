@@ -45,15 +45,23 @@ rests on; selecting a strand shows a map of its results.
 Each part opens with an introduction that describes its entries, fixes its
 conventions and states how its entries were written and checked.
 
-[Topological dynamics](#sec-about) studies continuous actions of topological
-groups on compact spaces. Its entries centre on the universal minimal flow of
-a topological group, the minimal flow that maps onto every other: its
-construction from the greatest ambit; the extremely amenable groups, whose
-universal minimal flow is a point, and their sources in concentration of
-measure and, through the Kechris–Pestov–Todorcevic correspondence, in
-structural Ramsey theory; and the computation of universal minimal flows for
-homeomorphism groups, automorphism groups of countable structures, and groups
-from analysis and operator algebras.
+[Ordered algebraic structures](#sec-about-oa) are groups, rings and fields
+with an order compatible with their operations. The part treats partially
+ordered, bi-ordered and lattice-ordered groups, with Hölder's theorem on
+Archimedean groups and Hahn's embedding theorem; one-sided orders on groups,
+the criteria for their existence, their realisation by actions on the real
+line, Conradian orders, spaces of orders and the zero divisors of group rings;
+and ordered rings and fields, real closed fields and lattice-ordered rings.
+
+[Polish groups](#sec-about-pg) are the topological groups whose topology is
+separable and completely metrizable. They include the permutation group of a
+countable set, the isometry group of a complete separable metric space, the
+homeomorphism group of a compact metrizable space and the unitary group of a
+separable Hilbert space. The part develops their general theory (invariant
+metrics, subgroups and quotients, automatic continuity, universal Polish
+groups), studies the main classes of Polish groups (non-Archimedean groups and
+automorphism groups of countable structures, TSI, CLI, locally compact and
+abelian groups), and ends with their continuous and Borel actions.
 
 [Borel complexity](#sec-about-bc) measures how hard it is to describe a set or
 to classify a family of objects. The part starts from Polish and standard
@@ -68,24 +76,6 @@ relations. Its last entries determine which Borel classes Polish subgroups (the
 subgroups usually called Polishable) and operator ranges can have; the proofs
 follow, reproduced from the manuscript in which these results appear.
 
-[Polish groups](#sec-about-pg) are the topological groups whose topology is
-separable and completely metrizable. They include the permutation group of a
-countable set, the isometry group of a complete separable metric space, the
-homeomorphism group of a compact metrizable space and the unitary group of a
-separable Hilbert space. The part develops their general theory (invariant
-metrics, subgroups and quotients, automatic continuity, universal Polish
-groups), studies the main classes of Polish groups (non-Archimedean groups and
-automorphism groups of countable structures, TSI, CLI, locally compact and
-abelian groups), and ends with their continuous and Borel actions.
-
-[Ordered algebraic structures](#sec-about-oa) are groups, rings and fields
-with an order compatible with their operations. The part treats partially
-ordered, bi-ordered and lattice-ordered groups, with Hölder's theorem on
-Archimedean groups and Hahn's embedding theorem; one-sided orders on groups,
-the criteria for their existence, their realisation by actions on the real
-line, Conradian orders, spaces of orders and the zero divisors of group rings;
-and ordered rings and fields, real closed fields and lattice-ordered rings.
-
 [C*-algebras](#sec-about-cs) are Banach algebras with an involution that
 satisfies the C*-identity $\|a^*a\|=\|a\|^2$; by the Gelfand–Naimark theorem
 they are, up to isomorphism, the norm-closed self-adjoint algebras of
@@ -95,6 +85,16 @@ with von Neumann algebras, states, the Gelfand–Naimark–Segal construction an
 compact operators; and the main constructions and examples: AF algebras,
 multiplier algebras and extensions, completely positive maps, tensor products
 and nuclearity, and Cuntz algebras.
+
+[Topological dynamics](#sec-about) studies continuous actions of topological
+groups on compact spaces. Its entries centre on the universal minimal flow of
+a topological group, the minimal flow that maps onto every other: its
+construction from the greatest ambit; the extremely amenable groups, whose
+universal minimal flow is a point, and their sources in concentration of
+measure and, through the Kechris–Pestov–Todorcevic correspondence, in
+structural Ramsey theory; and the computation of universal minimal flows for
+homeomorphism groups, automorphism groups of countable structures, and groups
+from analysis and operator algebras.
 
 Each part can be read on its own, and their subjects meet. Many of the groups
 whose universal minimal flows are computed in topological dynamics are Polish

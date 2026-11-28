@@ -33,19 +33,20 @@ MAIN = "modernmath.tex"
 PDF = "modernmath.pdf"
 FRONT = "00-modernmath"
 
-# The parts, in the order of the encyclopaedia: (folder and path, title, tag block).
+# The parts, in the order of the encyclopaedia (each relies mostly on the parts
+# before it): (folder and path, title, tag block).
 # Tags are four characters, digits and capital letters; the first one is the part's
 # block, so that work on different parts never assigns the same tag.
 PARTS = [
-    ("topological-dynamics", "Topological dynamics", 0),
-    ("borel-complexity", "Borel complexity", 1),
-    ("polish-groups", "Polish groups", 2),
-    ("ordered-algebra", "Ordered algebraic structures", 3),
-    ("c-star-algebras", "C*-algebras", 4),
-    ("banach-spaces", "Banach spaces", 5),
     ("category-theory", "Category theory", 6),
-    ("topological-algebra", "Topological algebra", 7),
     ("noncommutative-algebra", "Noncommutative algebra", 8),
+    ("ordered-algebra", "Ordered algebraic structures", 3),
+    ("topological-algebra", "Topological algebra", 7),
+    ("polish-groups", "Polish groups", 2),
+    ("borel-complexity", "Borel complexity", 1),
+    ("banach-spaces", "Banach spaces", 5),
+    ("c-star-algebras", "C*-algebras", 4),
+    ("topological-dynamics", "Topological dynamics", 0),
 ]
 BLOCK = {slug: block for slug, _, block in PARTS}
 PART_TITLE = {slug: title for slug, title, _ in PARTS}
