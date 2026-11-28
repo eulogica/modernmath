@@ -1,0 +1,101 @@
+\section{Profinite groups}\label{sec:profinite}
+
+A profinite group is an inverse limit of finite groups
+(Definition~\ref{def:inverse-limit}). By van Dantzig's
+theorem these are exactly the compact totally disconnected groups. They
+include the $p$-adic integers, the completions of residually finite groups in
+their profinite topology, and the Galois groups of infinite Galois
+extensions, whose closed subgroups correspond to the intermediate fields.
+
+\begin{definition}[Profinite groups]\label{def:profinite-group}
+\uses{def:inverse-limit}
+A \emph{profinite group} is a topological group topologically isomorphic to
+an inverse limit of finite discrete groups; if the groups are finite
+$p$-groups for a prime $p$, it is a \emph{pro-$p$ group}
+\cite[Definition~8.5.6]{AussenhoferDikranjanGiordanoBruno2022},
+\cite[Section~5.1]{EnglerPrestel2005}.
+\end{definition}
+
+\begin{theorem}\label{thm:profinite-characterisation}
+\uses{def:profinite-group, thm:van-dantzig, prop:linear-completion, prop:locally-compact-complete}
+For a topological group $G$ the following are equivalent:
+\begin{enumerate}
+\item $G$ is profinite;
+\item $G$ is compact, Hausdorff and totally disconnected;
+\item $G$ is compact and Hausdorff and its open normal subgroups form a basis
+  of neighbourhoods of $e_G$.
+\end{enumerate}
+In that case $G$ is topologically isomorphic to the inverse limit of the
+finite groups $G/N$, for $N$ the open normal subgroups of $G$
+\cite[Remark~8.5.5 and Corollary~8.5.7]{AussenhoferDikranjanGiordanoBruno2022},
+\cite[Section~5.1]{EnglerPrestel2005}.
+\end{theorem}
+
+\begin{proof}
+A product of finite discrete groups is compact, Hausdorff and totally
+disconnected, and so is every closed subgroup of it; this gives (i)$\Rightarrow$(ii)
+\cite[Section~5.1]{EnglerPrestel2005}. Van Dantzig's theorem
+(Theorem~\ref{thm:van-dantzig}) gives (ii)$\Rightarrow$(iii). Under (iii) the open
+normal subgroups have finite index, by compactness, and $G$, being complete
+(Proposition~\ref{prop:locally-compact-complete}), is its own completion, which is
+the inverse limit of the finite groups $G/N$ by
+Proposition~\ref{prop:linear-completion}
+\cite[Remark~8.5.5]{AussenhoferDikranjanGiordanoBruno2022}.
+\end{proof}
+
+\begin{proposition}\label{prop:profinite-subgroups}
+\uses{thm:profinite-characterisation, prop:open-subgroups}
+Let $G$ be a profinite group. Every open subgroup of $G$ is closed and of
+finite index, and a closed subgroup has finite index if and only if it is
+open. Every closed subgroup $H$ is profinite, being the inverse limit of the
+groups $HU/U$ for $U$ the open normal subgroups of $G$
+\cite[Section~5.1]{EnglerPrestel2005}. For every closed normal subgroup $L$,
+the quotient $G/L$ is topologically isomorphic to the inverse limit of the
+finite groups $G/LU$ \cite[Chapter~III, \S7, no.~3, Proposition~3(a)]{Bourbaki1989}.
+\end{proposition}
+
+\begin{example}[$p$-adic integers]\label{ex:p-adic-integers}
+\uses{def:profinite-group, prop:linear-completion}
+For a prime $p$, the group $\mathbb{J}_p$ of $p$-adic integers is the inverse
+limit of the cyclic groups $\mathbb{Z}/p^n\mathbb{Z}$ under the canonical
+projections, and it is the completion of $\mathbb{Z}$ in its $p$-adic topology
+\cite[Example~3.3.8 and Exercise~7.3.10]{AussenhoferDikranjanGiordanoBruno2022}.
+The inverse limit $\widehat{\mathbb{Z}}$ of all the groups
+$\mathbb{Z}/n\mathbb{Z}$, ordered by divisibility, contains $\mathbb{Z}$ as a
+dense subgroup, every open subgroup of it is of the form $m\widehat{\mathbb{Z}}$,
+and $\widehat{\mathbb{Z}}\cong\prod_p\mathbb{J}_p$
+\cite[Section~5.1]{EnglerPrestel2005}.
+\end{example}
+
+\begin{proposition}[Profinite completions]\label{prop:profinite-completion}
+\uses{prop:linear-completion, ex:hausdorff-linear-topologies, def:profinite-group}
+If a group $G$ is residually finite, its profinite topology is Hausdorff and
+the completion of $G$ in this topology is a profinite group
+\cite[Remark~8.5.8]{AussenhoferDikranjanGiordanoBruno2022}. The compact
+topology of a profinite group is coarser than its profinite topology, and the
+two need not coincide
+\cite[Remark~8.5.8 and Exercise~8.7.10]{AussenhoferDikranjanGiordanoBruno2022}.
+\end{proposition}
+
+\begin{theorem}[Galois groups]\label{thm:galois-profinite}
+\uses{thm:profinite-characterisation}
+Let $N$ be a Galois extension of a field $K$, and give its Galois group
+$G(N/K)$ the topology in which the groups $G(N/F)$, for $F$ the intermediate
+fields that are finite Galois extensions of $K$, form a basis of
+neighbourhoods of the identity. Then $G(N/K)$ is a profinite group,
+topologically isomorphic to the inverse limit of the finite Galois groups
+$G(F/K)$ under restriction \cite[Section~5.1]{EnglerPrestel2005}, and the
+maps $E\mapsto G(N/E)$ and $H\mapsto\mathrm{Fix}\,H$ are mutually inverse,
+inclusion-reversing bijections between the fields $E$ with $K\subseteq
+E\subseteq N$ and the closed subgroups $H$ of $G(N/K)$
+\cite[Theorem~5.1.2]{EnglerPrestel2005}.
+\end{theorem}
+
+\begin{remark}\label{rem:profinite-polish}
+\uses{thm:profinite-characterisation, rem:van-dantzig-polish, rem:kinds-of-disconnectedness, ex:non-archimedean}
+By Theorem~\ref{thm:profinite-characterisation} and
+Remark~\ref{rem:van-dantzig-polish}, the profinite groups that are Polish are
+the compact non-Archimedean Polish groups of Example~\ref{ex:non-archimedean},
+which are, up to isomorphism, the inverse limits of sequences of finite
+groups.
+\end{remark}
