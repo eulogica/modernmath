@@ -40,9 +40,10 @@ correspondence to Busby (3.12.17 of {cite}`Pedersen2018`).
 The *strict topology* on the multiplier algebra $M(A)$ of a C*-algebra
 $A$ is the locally convex topology defined by the seminorms
 $m\mapsto\|ma\|+\|am\|$, for $a\in A$ (3.12.17 of {cite}`Pedersen2018`). Busby
-introduced it and proved that $A$ is strictly dense in $M(A)$ and that $M(A)$
+introduced it, generalising a topology that Buck had defined for commutative
+algebras, and proved that $A$ is strictly dense in $M(A)$ and that $M(A)$
 is strictly complete, so that $M(A)$ is the completion of $A$ in the strict
-topology (Definition 3.4 and Propositions 3.5 and 3.6 of {cite}`Busby1968`;
+topology (Section 1, Definition 3.4 and Propositions 3.5 and 3.6 of {cite}`Busby1968`;
 3.12.17 of {cite}`Pedersen2018`).
 :::
 
@@ -81,8 +82,8 @@ $C_b(X)$ of bounded continuous functions on $X$, that is, to $C(\beta X)$ for
 the Stone–Čech compactification $\beta X$; just as $\widetilde{A}$
 corresponds to the one-point compactification, $M(A)$ corresponds to the
 largest compactification (3.12.6 of {cite}`Pedersen2018`). The multiplier algebra
-of $\mathcal{K}(H)$ is $B(H)$, and the corona algebra of $\mathcal{K}(H)$ is
-the Calkin algebra (3.14.1 of {cite}`Pedersen2018`).
+of $\mathcal{K}(H)$ is $B(H)$ (Theorem 3.9 of {cite}`Busby1968`), and the corona
+algebra of $\mathcal{K}(H)$ is the Calkin algebra (3.14.1 of {cite}`Pedersen2018`).
 :::
 
 :::{prf:definition} Essential ideal
