@@ -53,7 +53,7 @@ sys.path.insert(0, str(ROOT / "latex" / "tools"))
 import site_map  # noqa: E402  (latex/tools/site_map.py)
 import layout  # noqa: E402  (latex/tools/layout.py)
 
-SITE = "https://topologicaldynamics.org"
+SITE = layout.SITE
 MARK = "% map-of-the-encyclopaedia"
 DONE = "% statement-links"
 DIRECTIVE = re.compile(r"^:::\{prf:(\w+)\}(.*)$")

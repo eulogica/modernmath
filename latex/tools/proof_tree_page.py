@@ -23,6 +23,8 @@ from pathlib import Path
 
 from bs4 import BeautifulSoup
 
+import layout
+
 FAMILY = {"Definition": "definition", "Notation": "definition", "Theorem": "result",
           "Proposition": "result", "Corollary": "result", "Lemma": "result", "Claim": "result",
           "Conjecture": "open", "Question": "open", "Remark": "aside", "Example": "aside"}
@@ -34,10 +36,10 @@ LOCATOR_ABBR = [("Theorems", "Thms"), ("Theorem", "Thm"), ("Propositions", "Prop
 def myst_slugs(myst_dir):
     """MyST label -> URL path of its page on the site."""
     out = {}
-    for path in sorted((myst_dir / "entries").glob("*.md")) + [myst_dir / "index.md"]:
+    for path in layout.myst_pages():
         if not path.exists():
             continue
-        slug = "" if path.name == "index.md" else re.sub(r"^\d+-", "", path.stem) + "/"
+        slug = layout.myst_slug(layout.stem_of_myst(path))
         for m in re.finditer(r"^:label:\s*(\S+)", path.read_text(), re.M):
             out[m.group(1)] = slug
     return out
