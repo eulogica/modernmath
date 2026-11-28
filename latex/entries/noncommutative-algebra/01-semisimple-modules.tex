@@ -1,0 +1,129 @@
+\section{Simple and semisimple modules}\label{sec:semisimple-modules}
+
+Modules are the representations of a ring, and the simple modules are the
+irreducible ones. A module is semisimple when every submodule has a
+complement; equivalently, when it is a sum of simple submodules. Schur's lemma
+says that the endomorphisms of a simple module form a division ring, which is
+where division rings enter the structure theory of rings. Chain conditions on
+submodules replace the finite dimension of vector spaces.
+
+\begin{definition}[Simple and semisimple modules]\label{def:semisimple-module}
+Let $R$ be a ring. A left $R$-module $M$ is \emph{simple}, or
+\emph{irreducible}, if $M\neq0$ and $0$ and $M$ are its only submodules; it is
+\emph{semisimple}, or \emph{completely reducible}, if every submodule of $M$
+is a direct summand of $M$ \cite[Definitions~2.1]{Lam2001}. The zero module
+is semisimple but not simple.
+\end{definition}
+
+\begin{proposition}\label{prop:semisimple-module}
+\uses{def:semisimple-module}
+Submodules and quotients of a semisimple module are semisimple, and every
+non-zero semisimple module has a simple submodule
+\cite[Remark~2.2 and Lemma~2.3]{Lam2001}. For a left $R$-module $M$ the
+following are equivalent \cite[Theorem~2.4]{Lam2001}:
+\begin{enumerate}
+\item $M$ is semisimple;
+\item $M$ is the direct sum of a family of simple submodules;
+\item $M$ is the sum of a family of simple submodules.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+If $M$ is semisimple and $m\neq0$, it suffices to find a simple submodule of
+$Rm$, which is semisimple. By Zorn's lemma there is a submodule $N$ of $Rm$
+maximal with $m\notin N$; write $Rm=N\oplus N'$. If $N''\subseteq N'$ is
+non-zero, then $N\oplus N''$ contains $m$ by maximality, so it is $Rm$ and
+$N''=N'$; thus $N'$ is simple. For (1)$\Rightarrow$(3), let $M_1$ be the sum
+of the simple submodules of $M$ and write $M=M_1\oplus M_2$: a simple
+submodule of $M_2$ would lie in $M_1$, so $M_2=0$. For (3)$\Rightarrow$(1),
+let $M=\sum_{i\in I}M_i$ with $M_i$ simple, and let $N$ be a submodule. By
+Zorn's lemma choose $J\subseteq I$ maximal such that the sum of the $M_j$,
+$j\in J$, is direct and meets $N$ only in $0$, and put
+$M'=N\oplus\bigoplus_{j\in J}M_j$. If some $M_i$ were not contained in $M'$,
+then $M'\cap M_i=0$ by simplicity and $J\cup\{i\}$ would contradict the
+maximality of $J$; so $M'=M$ and $N$ is a direct summand. The same argument
+with $N=0$ gives (3)$\Rightarrow$(2), and (2)$\Rightarrow$(3) is clear
+\cite[Lemma~2.3 and Theorem~2.4]{Lam2001}.
+\end{proof}
+
+\begin{example}\label{ex:vector-spaces-semisimple}
+\uses{def:semisimple-module}
+Let $D$ be a division ring. Its left modules are the left vector spaces over
+$D$, and every short exact sequence of vector spaces splits, so every left
+$D$-module is semisimple \cite[p.~31]{Lam2001}. The simple left $D$-modules
+are the one-dimensional ones.
+\end{example}
+
+\begin{theorem}[Schur's lemma]\label{thm:schur}
+\uses{def:semisimple-module}
+If $V$ is a simple left module over a ring $R$, then its endomorphism ring
+$\mathrm{End}({}_RV)$ is a division ring \cite[Lemma~3.6]{Lam2001}. Lam
+attributes the lemma to Issai Schur \cite[p.~33]{Lam2001}.
+\end{theorem}
+
+\begin{proof}
+If $f\neq0$ is an endomorphism of $V$, then its image is a non-zero
+submodule and its kernel a proper submodule of $V$, so $f$ is surjective and
+injective, hence invertible \cite[Lemma~3.6]{Lam2001}. The same argument shows
+that every non-zero homomorphism between two simple modules is an
+isomorphism.
+\end{proof}
+
+\begin{remark}\label{rem:endomorphisms-right}
+\uses{thm:schur}
+Following Lam, endomorphisms of a left module are written on the right of
+their arguments and composed accordingly \cite[pp.~31--32]{Lam2001}. A left
+$R$-module $V$ is then an $(R,E)$-bimodule for $E=\mathrm{End}({}_RV)$, and for
+a simple module $V$ it is a right vector space over the division ring $E$.
+With this convention the endomorphisms of the left regular module ${}_RR$ are
+the right multiplications by elements of $R$, and $\mathrm{End}({}_RR)\cong R$
+\cite[p.~34]{Lam2001}.
+\end{remark}
+
+\begin{definition}[Chain conditions]\label{def:chain-conditions}
+A family of subsets of a set satisfies the \emph{ascending chain condition}
+(ACC) if it contains no infinite strictly ascending chain, equivalently if
+every non-empty subfamily has a maximal member; the \emph{descending chain
+condition} (DCC) is defined in the same way \cite[p.~18]{Lam2001}. A module
+is \emph{noetherian} (resp.\ \emph{artinian}) if its submodules satisfy ACC
+(resp.\ DCC). A ring $R$ is \emph{left noetherian} (resp.\ \emph{left
+artinian}) if the left module ${}_RR$ is noetherian (resp.\ artinian), that is,
+if its left ideals satisfy ACC (resp.\ DCC); right noetherian and right
+artinian rings are defined with right ideals, and a ring is \emph{noetherian}
+(resp.\ \emph{artinian}) if it is both left and right noetherian (resp.\
+artinian) \cite[pp.~18--19]{Lam2001}. A \emph{composition series} of a module
+$M$ is a finite chain $0=M_0\subsetneq M_1\subsetneq\dots\subsetneq M_n=M$ of
+submodules whose factors $M_i/M_{i-1}$ are simple; by the Jordan--Hölder
+theorem, which Lam uses throughout, any two composition series of $M$ have the
+same factors up to order and isomorphism \cite[pp.~27 and~32]{Lam2001}.
+\end{definition}
+
+\begin{proposition}\label{prop:chain-conditions}
+\uses{def:chain-conditions}
+Let $M$ be a module over a ring $R$ \cite[(1.18)--(1.20) and
+Proposition~1.21]{Lam2001}.
+\begin{enumerate}
+\item $M$ is noetherian if and only if every submodule of $M$ is finitely
+generated.
+\item $M$ is both noetherian and artinian if and only if it has a composition
+series.
+\item If $N$ is a submodule of $M$, then $M$ is noetherian (resp.\ artinian)
+if and only if $N$ and $M/N$ are.
+\item If $R$ is left noetherian (resp.\ left artinian) and $M$ is a finitely
+generated left module, then $M$ is noetherian (resp.\ artinian).
+\end{enumerate}
+\end{proposition}
+
+\begin{remark}\label{rem:left-right}
+\uses{def:chain-conditions}
+Left and right chain conditions are independent: there are rings that are
+left noetherian but not right noetherian, and rings that are left artinian
+but not right artinian \cite[Corollaries~1.23 and~1.24, and
+Example~1.25]{Lam2001}. For instance, if $\sigma$ is an endomorphism of a
+division ring $k$ that is not an automorphism, then the skew polynomial ring
+$k[x;\sigma]$, in which $xa=\sigma(a)x$ for $a\in k$, is left noetherian but
+not right noetherian \cite[Example~1.25]{Lam2001}. Results proved for left
+modules have analogues for right modules, obtained by passing to the opposite
+ring $R^{\mathrm{op}}$, in which the product of $a$ and $b$ is $ba$
+\cite[p.~4]{Lam2001}.
+\end{remark}
