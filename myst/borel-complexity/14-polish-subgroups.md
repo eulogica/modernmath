@@ -58,14 +58,14 @@ standard Borel spaces, and hence a Borel isomorphism
 ({prf:ref}`thm-lusin-souslin`). So $\tau$ generates the inherited Borel
 structure. The inclusion map $(H,\tau)\to G$ is then a Borel homomorphism
 between Polish groups, and hence continuous
-({prf:ref}`thm-automatic-continuity-bc`); this proves one implication, with
+({prf:ref}`thm-automatic-continuity`); this proves one implication, with
 $K=(H,\tau)$. If $\tau'$ is another such topology, the identity maps between
 $(H,\tau)$ and $(H,\tau')$ are Borel homomorphisms, hence continuous, and so
 $\tau=\tau'$ (Theorem 9.10 of {cite}`Kechris1995`).
 
 Conversely, let $\varphi\colon K\to G$ be a continuous homomorphism with range
 $H$. Its kernel $N$ is a closed normal subgroup of $K$, so $K/N$ is a Polish
-group (Theorem 2.2.10 of {cite}`Gao2009`), and $\varphi$ induces a continuous
+group ({prf:ref}`thm-quotients`) (Theorem 2.2.10 of {cite}`Gao2009`), and $\varphi$ induces a continuous
 injective homomorphism $\tilde\varphi\colon K/N\to G$ with range $H$. By
 {prf:ref}`thm-lusin-souslin`, $H$ is Borel in $G$ and $\tilde\varphi$ maps
 the Borel sets of $K/N$ onto Borel subsets of $G$; see also the proof of
@@ -80,7 +80,7 @@ in $G$.
 Let $G$ be a Polish group.
 
 1. Closed subgroups of $G$ are Polish subgroups, with the subspace topology
-   ({prf:ref}`prop-polish-subgroups`). A subgroup that is Polish in the
+   ({prf:ref}`prop-closed-subgroups`). A subgroup that is Polish in the
    subspace topology is closed; a Polish subgroup in general is not.
 
 1. For $1\leq p<\infty$, the groups $\ell^p$ and $c_0$ are Polish subgroups

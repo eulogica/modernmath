@@ -1,28 +1,14 @@
 (sec-orbit-classes)=
 # Orbit equivalence relations and classes of groups
 
-The classes of Polish groups of the previous entries are reflected in the
-orbit equivalence relations of their actions. Actions of locally compact groups
+The classes of Polish groups studied in the Polish groups part, such as the
+TSI, the CLI and the locally compact groups ([](#sec-tsi),
+[](#sec-cli) and [](#sec-locally-compact)), are reflected in the orbit
+equivalence relations of their actions. Actions of locally compact groups
 are essentially countable, those of CLI groups satisfy the Glimm–Effros
 dichotomy and the topological Vaught conjecture, and Solecki determined which
 products of countable abelian groups have only Borel orbit equivalence
 relations.
-
-:::{prf:definition} Borel reducibility
-:label: def-borel-reducibility
-
-Let $E$ and $F$ be equivalence relations on standard Borel spaces $X$ and $Y$. A
-*reduction* of $E$ to $F$ is a map $f\colon X\to Y$ with
-$x_1\mathrel{E}x_2\iff f(x_1)\mathrel{F}f(x_2)$; $E$ is *Borel reducible* to
-$F$, written $E\leq_BF$, if there is a Borel reduction, and $E$ *Borel embeds* into $F$, written $E\sqsubseteq_BF$, if there is an injective one
-(Definitions 5.1.1 to 5.1.3 of {cite}`Gao2009`). $E$ is *smooth* if it is Borel
-reducible to the equality relation on $2^{\mathbb{N}}$
-(Definition 5.4.1 of {cite}`Gao2009`). The relation $E_0$ on $2^{\mathbb{N}}$ is
-eventual agreement: $x\mathrel{E_0}y$ if and only if $x(n)=y(n)$ for all large
-enough $n$ (Definition 6.1.1 of {cite}`Gao2009`). $E$ is *countable* if its
-classes are countable (Definition 7.1.1 of {cite}`Gao2009`), and *essentially countable* if it is Borel reducible to a countable Borel equivalence relation
-(Section 7.5 of {cite}`Gao2009`).
-:::
 
 :::{prf:theorem} Kechris
 :label: thm-kechris

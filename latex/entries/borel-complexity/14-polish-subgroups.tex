@@ -14,7 +14,7 @@ proofs, are reproduced in
 Sections~\ref{sec:proofs-polish-subgroups}--\ref{sec:proofs-operator-ranges}.
 
 \begin{definition}[Polish subgroups]\label{def:cc-polish-subgroup}
-\uses{def:polish-group-bc, def:borel-sets, def:g-space-bc, def:orbit-er}
+\uses{def:polish-group, def:borel-sets, def:g-space, def:orbits}
 Let $G$ be a Polish group. A subgroup $H$ of $G$ is a \emph{Polish subgroup} of
 $G$ if it is Borel in $G$ and there is a Polish group topology on $H$ whose
 open sets are Borel in $G$. Such a topology is unique
@@ -35,7 +35,7 @@ on $G$, which makes $G$ a Polish $H$-space
 \end{definition}
 
 \begin{proposition}[Ranges of continuous homomorphisms]\label{prop:cc-polish-subgroup-ranges}
-\uses{def:cc-polish-subgroup, thm:automatic-continuity-bc, thm:lusin-souslin, cor:borel-subspace-standard}
+\uses{def:cc-polish-subgroup, thm:automatic-continuity, thm:quotients, thm:lusin-souslin, cor:borel-subspace-standard}
 Let $G$ be a Polish group and $H$ a subgroup of $G$. Then $H$ is a Polish
 subgroup of $G$ if and only if there are a Polish group $K$ and a continuous
 homomorphism $\varphi\colon K\to G$ with $\varphi(K)=H$. A Polish group
@@ -54,14 +54,14 @@ standard Borel spaces, and hence a Borel isomorphism
 (Theorem~\ref{thm:lusin-souslin}). So $\tau$ generates the inherited Borel
 structure. The inclusion map $(H,\tau)\to G$ is then a Borel homomorphism
 between Polish groups, and hence continuous
-(Theorem~\ref{thm:automatic-continuity-bc}); this proves one implication, with
+(Theorem~\ref{thm:automatic-continuity}); this proves one implication, with
 $K=(H,\tau)$. If $\tau'$ is another such topology, the identity maps between
 $(H,\tau)$ and $(H,\tau')$ are Borel homomorphisms, hence continuous, and so
 $\tau=\tau'$ \cite[Theorem~9.10]{Kechris1995}.
 
 Conversely, let $\varphi\colon K\to G$ be a continuous homomorphism with range
 $H$. Its kernel $N$ is a closed normal subgroup of $K$, so $K/N$ is a Polish
-group \cite[Theorem~2.2.10]{Gao2009}, and $\varphi$ induces a continuous
+group (Theorem~\ref{thm:quotients}) \cite[Theorem~2.2.10]{Gao2009}, and $\varphi$ induces a continuous
 injective homomorphism $\tilde\varphi\colon K/N\to G$ with range $H$. By
 Theorem~\ref{thm:lusin-souslin}, $H$ is Borel in $G$ and $\tilde\varphi$ maps
 the Borel sets of $K/N$ onto Borel subsets of $G$; see also the proof of
@@ -71,11 +71,11 @@ in $G$.
 \end{proof}
 
 \begin{example}\label{ex:cc-polish-subgroups}
-\uses{def:cc-polish-subgroup, prop:polish-subgroups, def:ellp, def:cc-frechet-banach}
+\uses{def:cc-polish-subgroup, prop:closed-subgroups, def:ellp, def:cc-frechet-banach}
 Let $G$ be a Polish group.
 \begin{enumerate}
 \item Closed subgroups of $G$ are Polish subgroups, with the subspace topology
-(Proposition~\ref{prop:polish-subgroups}). A subgroup that is Polish in the
+(Proposition~\ref{prop:closed-subgroups}). A subgroup that is Polish in the
 subspace topology is closed; a Polish subgroup in general is not.
 \item For $1\leq p<\infty$, the groups $\ell^p$ and $c_0$ are Polish subgroups
 of $\mathbb{R}^{\mathbb{N}}$, with their Banach space topologies
@@ -172,7 +172,7 @@ In particular, a $G_\delta$ Polish subgroup is closed.
 \end{theorem}
 
 \begin{theorem}[Hjorth--Kechris--Louveau]\label{thm:hkl-nonarchimedean}
-\uses{def:cc-polish-subgroup, thm:non-archimedean-bc}
+\uses{def:cc-polish-subgroup, thm:non-archimedean}
 Let $H$ be a Polish subgroup of a Polish group $G$ whose Polish group topology
 is non-Archimedean, and let $\lambda<\omega_1$ be zero or a limit ordinal. If
 $H\in\boldsymbol{\Sigma}^0_{1+\lambda+2}(G)$, then

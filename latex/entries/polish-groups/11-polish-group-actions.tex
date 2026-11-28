@@ -41,7 +41,7 @@ and a \emph{$G$-embedding} is an injective $G$-map
 \end{definition}
 
 \begin{example}\label{ex:actions}
-\uses{def:g-space, thm:quotients, def:automorphism-group}
+\uses{def:g-space, thm:quotients}
 Every Polish group acts continuously on itself by left multiplication and by
 conjugation \cite[Example~3.1.5]{Gao2009}, and, for every closed subgroup $H$,
 on the Polish space $G/H$ by left translation \cite[Section~7.1]{Hjorth2000}.
@@ -51,23 +51,34 @@ on $X^G$ by the shift, for every topological space $X$
 \cite[Exercises~3.1.1 and~3.1.2]{Gao2009}. If a Polish group $G$ acts
 continuously on a compact Polish space $X$, then $g\mapsto(x\mapsto g\cdot x)$
 is an isomorphism of $G$ with a subgroup of $H(X)$
-\cite[Exercise~3.1.3]{Gao2009}. For a countable relational language $L$, the
-group $S_\infty$ acts continuously on the space $\mathrm{Mod}(L)$ of
-$L$-structures with universe $\mathbb{N}$: this is the \emph{logic action}, and
-its orbits are the isomorphism classes \cite[Section~3.6]{Gao2009}.
+\cite[Exercise~3.1.3]{Gao2009}. The logic action of $S_\infty$ on spaces of
+countable structures is introduced in Definition~\ref{def:logic-action}.
 \end{example}
+
+\begin{definition}[The logic action]\label{def:logic-action}
+\uses{def:g-space, ex:s-infinity, def:automorphism-group}
+Let $L=\{R_i\}_{i\in I}$ be a countable relational language, $R_i$ an
+$n_i$-ary relation symbol. The space $\mathrm{Mod}(L)$ of $L$-structures with
+universe $\mathbb{N}$ is identified with $\prod_{i\in I}2^{\mathbb{N}^{n_i}}$,
+a compact Polish space. The \emph{logic action} of $S_\infty$ on
+$\mathrm{Mod}(L)$ is given by $g\cdot M=N$ if and only if
+$R_i^N(k_1,\dots,k_{n_i})\iff R_i^M(g^{-1}(k_1),\dots,g^{-1}(k_{n_i}))$ for
+all $i$ and $k_1,\dots,k_{n_i}$. It is continuous, and $g\cdot M=N$ if and only
+if $g$ is an isomorphism of $M$ onto $N$, so its orbit equivalence relation is
+the isomorphism relation $\cong_L$ \cite[Section~3.6]{Gao2009}.
+\end{definition}
 
 \begin{theorem}[Miller]\label{thm:miller}
 \uses{def:orbits, thm:pettis, thm:dixmier}
 Let $G$ be a Polish group and $X$ a Borel $G$-space. For every $x\in X$ the
 stabiliser $G_x$ is closed and the orbit $G\cdot x$ is Borel
-\cite[Theorem~3.3.2]{Gao2009}, \cite[Theorem~9.17]{Kechris1995}. For Polish
+\cite[Theorem~3.3.2]{Gao2009}, \cite[Theorems~9.17 and~15.14]{Kechris1995}. For Polish
 $G$-spaces, that orbits are Borel is due to Ryll-Nardzewski
 \cite[Proposition~3.1.10]{Gao2009}.
 \end{theorem}
 
 \begin{proposition}\label{prop:orbit-er-analytic}
-\uses{def:orbits, thm:miller}
+\uses{def:orbits, thm:miller, prop:analytic-projections, thm:lusin-souslin}
 Let $G$ be a Polish group and $X$ a Borel $G$-space. Then $E^X_G$ is an analytic
 subset of $X\times X$, and it is Borel if the action is free
 \cite[Section~3.4 and Proposition~3.4.8]{Gao2009}. An analytic equivalence
@@ -78,9 +89,10 @@ equivalence relation of a Borel action of a Polish group
 
 \begin{proof}
 $E^X_G$ is the projection to $X\times X$ of the Borel set
-$A=\{(g,x,y):g\cdot x=y\}$. If the action is free, the projection is injective
-on $A$, so its image is Borel by the Lusin--Souslin theorem
-\cite[Proposition~3.4.8]{Gao2009}.
+$A=\{(g,x,y):g\cdot x=y\}$, so it is analytic
+(Proposition~\ref{prop:analytic-projections}). If the action is free, the
+projection is injective on $A$, so its image is Borel by the Lusin--Souslin
+theorem (Theorem~\ref{thm:lusin-souslin}) \cite[Proposition~3.4.8]{Gao2009}.
 \end{proof}
 
 \begin{theorem}[Effros]\label{thm:effros}
@@ -119,10 +131,14 @@ structure and the action by translation \cite[Theorem~3.3.4]{Gao2009}.
 \end{theorem}
 
 \begin{theorem}\label{thm:logic-action-universal}
-\uses{thm:universal-g-space, ex:actions}
+\uses{thm:universal-g-space, def:logic-action}
 Let $L$ be a countable relational language in which the arities of the symbols
 are unbounded. Then $\mathrm{Mod}(L)$, with the logic action, is a universal Borel
-$S_\infty$-space \cite[Theorem~3.6.1]{Gao2009}.
+$S_\infty$-space: every Borel $S_\infty$-space has a Borel $S_\infty$-embedding
+into $\mathrm{Mod}(L)$ \cite[Theorem~3.6.1]{Gao2009}. Hjorth attributes to
+Becker and Kechris the result that every Polish $S_\infty$-space has a Borel
+$S_\infty$-embedding into $\mathrm{Mod}(L)$ for some countable language $L$
+\cite[proof of Theorem~2.39]{Hjorth2000}.
 \end{theorem}
 
 \begin{theorem}[Mackey--Hjorth]\label{thm:mackey-hjorth}

@@ -2,34 +2,13 @@
 # Classification by countable structures
 
 Isomorphism of countable structures is the orbit equivalence relation of the
-logic action of $S_\infty$. Classifying a problem by countable structures,
+logic action of $S_\infty$ on $\mathrm{Mod}(L)$ ({prf:ref}`def-logic-action`),
+a universal Borel $S_\infty$-space when $L$ has relation symbols of unbounded
+arity ({prf:ref}`thm-logic-action-universal`). Classifying a problem by countable structures,
 considered up to isomorphism, is a natural generalisation of concrete
 classification. Isomorphism of countable graphs, trees, linear orders, groups
 and fields is the most complicated problem of this kind, and it is not Borel.
 Above every Borel equivalence relation sits its Friedman–Stanley jump.
-
-:::{prf:definition} The logic action
-:label: def-logic-action
-
-Let $L=\{R_i\}_{i\in I}$ be a countable relational language, $R_i$ an
-$n_i$-ary relation symbol. The space $\mathrm{Mod}(L)$ of $L$-structures with
-universe $\mathbb{N}$ is identified with $\prod_{i\in I}2^{\mathbb{N}^{n_i}}$,
-a compact Polish space. The *logic action* of $S_\infty$ on
-$\mathrm{Mod}(L)$ is given by $g\cdot M=N$ if and only if
-$R_i^N(k_1,\dots,k_{n_i})\iff R_i^M(g^{-1}(k_1),\dots,g^{-1}(k_{n_i}))$ for
-all $i$ and $k_1,\dots,k_{n_i}$. It is continuous, and $g\cdot M=N$ if and only
-if $g$ is an isomorphism of $M$ onto $N$, so its orbit equivalence relation is
-the isomorphism relation $\cong_L$ (Section 3.6 of {cite}`Gao2009`).
-:::
-
-:::{prf:theorem} Becker–Kechris
-:label: thm-logic-action-universal-bc
-
-If $L$ contains relation symbols of unbounded arity, then the logic action on
-$\mathrm{Mod}(L)$ is a universal Borel $S_\infty$-space: every Borel
-$S_\infty$-space admits a Borel injection into $\mathrm{Mod}(L)$ that commutes
-with the actions (Theorem 2.7.3 of {cite}`BeckerKechris1996`; Theorem 3.6.1 of {cite}`Gao2009`).
-:::
 
 :::{prf:definition} Classification by countable structures
 :label: def-classifiable

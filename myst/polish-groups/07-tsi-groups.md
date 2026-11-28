@@ -56,7 +56,7 @@ For the second statement, let $d$ be a compatible two-sided invariant metric.
 Then $d(x,y)=d(x^{-1},y^{-1})$ by {prf:ref}`lem-invariant-metrics`, so the
 metric $D=d+d\circ(\text{inversion})$ of {prf:ref}`prop-completion` is
 $2d$, and the completion of $(G,d)$ is a Polish group in which $G$ is a dense
-Polish subgroup. By {prf:ref}`prop-closed-subgroups`, $G$ is the whole
+subgroup that is Polish in the relative topology. By {prf:ref}`prop-closed-subgroups`, $G$ is the whole
 completion, so $d$ is complete (Corollary 1.2.2 of {cite}`BeckerKechris1996`; (2.3) of {cite}`Klee1952`).
 :::
 

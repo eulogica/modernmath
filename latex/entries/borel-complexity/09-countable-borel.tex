@@ -11,7 +11,10 @@ $\leq_B$ is as complicated as inclusion of Borel sets.
 An equivalence relation on a standard Borel space is \emph{finite}, or
 \emph{countable}, if all its classes are finite, or countable
 \cite[Definition~7.1.1]{Gao2009}. A \emph{countable Borel equivalence relation}
-is a countable equivalence relation that is a Borel subset of $X\times X$.
+is a countable equivalence relation that is a Borel subset of $X\times X$. An
+equivalence relation $E$ on a standard Borel space is \emph{essentially
+countable} if $E\leq_BF$ for some countable Borel equivalence relation $F$
+\cite[Definition~7.2.6]{Gao2009}.
 \end{definition}
 
 \begin{theorem}[Lusin--Novikov]\label{thm:lusin-novikov}
@@ -25,7 +28,7 @@ a Borel subset of $X$ \cite[Theorem~18.10]{Kechris1995},
 \end{theorem}
 
 \begin{theorem}[Feldman--Moore \cite{FeldmanMoore1977}]\label{thm:feldman-moore}
-\uses{def:countable-er, thm:lusin-novikov, def:orbit-er}
+\uses{def:countable-er, thm:lusin-novikov, def:orbits}
 Let $E$ be a countable Borel equivalence relation on a standard Borel space
 $X$. Then there are a countable group $G$ and a Borel action of $G$ on $X$ with
 $E=E^X_G$ \cite[Theorem~1]{FeldmanMoore1977}, \cite[Theorem~7.1.4]{Gao2009}.
@@ -55,7 +58,7 @@ hyperfinite Borel equivalence relation is Borel bireducible with $E_0$.
 \end{theorem}
 
 \begin{definition}[The equivalence relation $E_\infty$]\label{def:e-infinity}
-\uses{def:orbit-er, def:countable-er}
+\uses{def:orbits, def:countable-er}
 Let $F_2$ be the free group on two generators, acting on $2^{F_2}$ by
 $(g\cdot x)(h)=x(g^{-1}h)$. The orbit equivalence relation of this action is
 denoted by $E_\infty$ \cite[Notation~7.3.7]{Gao2009}. A countable Borel

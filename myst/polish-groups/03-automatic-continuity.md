@@ -19,7 +19,7 @@ For a topological group $G$ the following are equivalent
 1. Some non-meagre subset of $G$ has the Baire property.
 
 Every Polish group is a Baire space, by the Baire category theorem
-(Theorem 8.4 of {cite}`Kechris1995`).
+({prf:ref}`thm-baire-category`) (Theorem 8.4 of {cite}`Kechris1995`).
 :::
 
 :::{prf:theorem} Pettis

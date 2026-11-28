@@ -53,10 +53,22 @@ on $X^G$ by the shift, for every topological space $X$
 (Exercises 3.1.1 and 3.1.2 of {cite}`Gao2009`). If a Polish group $G$ acts
 continuously on a compact Polish space $X$, then $g\mapsto(x\mapsto g\cdot x)$
 is an isomorphism of $G$ with a subgroup of $H(X)$
-(Exercise 3.1.3 of {cite}`Gao2009`). For a countable relational language $L$, the
-group $S_\infty$ acts continuously on the space $\mathrm{Mod}(L)$ of
-$L$-structures with universe $\mathbb{N}$: this is the *logic action*, and
-its orbits are the isomorphism classes (Section 3.6 of {cite}`Gao2009`).
+(Exercise 3.1.3 of {cite}`Gao2009`). The logic action of $S_\infty$ on spaces of
+countable structures is introduced in {prf:ref}`def-logic-action`.
+:::
+
+:::{prf:definition} The logic action
+:label: def-logic-action
+
+Let $L=\{R_i\}_{i\in I}$ be a countable relational language, $R_i$ an
+$n_i$-ary relation symbol. The space $\mathrm{Mod}(L)$ of $L$-structures with
+universe $\mathbb{N}$ is identified with $\prod_{i\in I}2^{\mathbb{N}^{n_i}}$,
+a compact Polish space. The *logic action* of $S_\infty$ on
+$\mathrm{Mod}(L)$ is given by $g\cdot M=N$ if and only if
+$R_i^N(k_1,\dots,k_{n_i})\iff R_i^M(g^{-1}(k_1),\dots,g^{-1}(k_{n_i}))$ for
+all $i$ and $k_1,\dots,k_{n_i}$. It is continuous, and $g\cdot M=N$ if and only
+if $g$ is an isomorphism of $M$ onto $N$, so its orbit equivalence relation is
+the isomorphism relation $\cong_L$ (Section 3.6 of {cite}`Gao2009`).
 :::
 
 :::{prf:theorem} Miller
@@ -64,7 +76,7 @@ its orbits are the isomorphism classes (Section 3.6 of {cite}`Gao2009`).
 
 Let $G$ be a Polish group and $X$ a Borel $G$-space. For every $x\in X$ the
 stabiliser $G_x$ is closed and the orbit $G\cdot x$ is Borel
-(Theorem 3.3.2 of {cite}`Gao2009`; Theorem 9.17 of {cite}`Kechris1995`). For Polish
+(Theorem 3.3.2 of {cite}`Gao2009`; Theorems 9.17 and 15.14 of {cite}`Kechris1995`). For Polish
 $G$-spaces, that orbits are Borel is due to Ryll-Nardzewski
 (Proposition 3.1.10 of {cite}`Gao2009`).
 :::
@@ -82,9 +94,10 @@ equivalence relation of a Borel action of a Polish group
 
 :::{prf:proof}
 $E^X_G$ is the projection to $X\times X$ of the Borel set
-$A=\{(g,x,y):g\cdot x=y\}$. If the action is free, the projection is injective
-on $A$, so its image is Borel by the Lusin–Souslin theorem
-(Proposition 3.4.8 of {cite}`Gao2009`).
+$A=\{(g,x,y):g\cdot x=y\}$, so it is analytic
+({prf:ref}`prop-analytic-projections`). If the action is free, the
+projection is injective on $A$, so its image is Borel by the Lusin–Souslin
+theorem ({prf:ref}`thm-lusin-souslin`) (Proposition 3.4.8 of {cite}`Gao2009`).
 :::
 
 :::{prf:theorem} Effros
@@ -126,7 +139,11 @@ structure and the action by translation (Theorem 3.3.4 of {cite}`Gao2009`).
 
 Let $L$ be a countable relational language in which the arities of the symbols
 are unbounded. Then $\mathrm{Mod}(L)$, with the logic action, is a universal Borel
-$S_\infty$-space (Theorem 3.6.1 of {cite}`Gao2009`).
+$S_\infty$-space: every Borel $S_\infty$-space has a Borel $S_\infty$-embedding
+into $\mathrm{Mod}(L)$ (Theorem 3.6.1 of {cite}`Gao2009`). Hjorth attributes to
+Becker and Kechris the result that every Polish $S_\infty$-space has a Borel
+$S_\infty$-embedding into $\mathrm{Mod}(L)$ for some countable language $L$
+(proof of Theorem 2.39 of {cite}`Hjorth2000`).
 :::
 
 :::{prf:theorem} Mackey–Hjorth

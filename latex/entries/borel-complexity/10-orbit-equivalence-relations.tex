@@ -1,31 +1,16 @@
 \section{Orbit equivalence relations and classes of groups}\label{sec:orbit-classes}
 
-The classes of Polish groups of the previous entries are reflected in the
-orbit equivalence relations of their actions. Actions of locally compact groups
+The classes of Polish groups studied in the Polish groups part, such as the
+TSI, the CLI and the locally compact groups (Sections~\ref{sec:tsi},
+\ref{sec:cli} and~\ref{sec:locally-compact}), are reflected in the orbit
+equivalence relations of their actions. Actions of locally compact groups
 are essentially countable, those of CLI groups satisfy the Glimm--Effros
 dichotomy and the topological Vaught conjecture, and Solecki determined which
 products of countable abelian groups have only Borel orbit equivalence
 relations.
 
-\begin{definition}[Borel reducibility]\label{def:borel-reducibility}
-\uses{def:orbits}
-Let $E$ and $F$ be equivalence relations on standard Borel spaces $X$ and $Y$. A
-\emph{reduction} of $E$ to $F$ is a map $f\colon X\to Y$ with
-$x_1\mathrel{E}x_2\iff f(x_1)\mathrel{F}f(x_2)$; $E$ is \emph{Borel reducible} to
-$F$, written $E\leq_BF$, if there is a Borel reduction, and $E$ \emph{Borel
-embeds} into $F$, written $E\sqsubseteq_BF$, if there is an injective one
-\cite[Definitions~5.1.1 to~5.1.3]{Gao2009}. $E$ is \emph{smooth} if it is Borel
-reducible to the equality relation on $2^{\mathbb{N}}$
-\cite[Definition~5.4.1]{Gao2009}. The relation $E_0$ on $2^{\mathbb{N}}$ is
-eventual agreement: $x\mathrel{E_0}y$ if and only if $x(n)=y(n)$ for all large
-enough $n$ \cite[Definition~6.1.1]{Gao2009}. $E$ is \emph{countable} if its
-classes are countable \cite[Definition~7.1.1]{Gao2009}, and \emph{essentially
-countable} if it is Borel reducible to a countable Borel equivalence relation
-\cite[Section~7.5]{Gao2009}.
-\end{definition}
-
 \begin{theorem}[Kechris]\label{thm:kechris}
-\uses{def:borel-reducibility, thm:topological-realisation, prop:lc-polish}
+\uses{def:countable-er, thm:topological-realisation, prop:lc-polish}
 Let $G$ be a locally compact Polish group and $X$ a Borel $G$-space. Then there
 is a Borel set that meets every orbit in a non-empty countable set, and $E^X_G$ is
 essentially countable \cite[Theorem~7.5.2 and Corollary~7.5.3]{Gao2009}.
@@ -41,7 +26,7 @@ conjectured a converse to Theorem~\ref{thm:kechris}
 \end{remark}
 
 \begin{proposition}\label{prop:lc-orbits}
-\uses{prop:lc-polish, def:orbits}
+\uses{prop:lc-polish, def:orbits, def:smooth}
 If a locally compact Polish group acts continuously on a Polish space, every
 orbit is $F_\sigma$ and the orbit equivalence relation is Borel, indeed
 $F_\sigma$ \cite[Section~9.4]{Gao2009}. If a compact Polish group acts
@@ -52,7 +37,7 @@ equivalence relations is compact \cite[Section~7.1]{Hjorth2000}.
 \end{proposition}
 
 \begin{theorem}[Becker]\label{thm:becker}
-\uses{def:cli, def:borel-reducibility, thm:topological-realisation, thm:effros}
+\uses{def:cli, def:smooth, def:e0, thm:topological-realisation, thm:effros}
 Let $G$ be a CLI Polish group and $X$ a Borel $G$-space. There is a Polish
 topology on $X$ that makes the action continuous and in which every
 $G_\delta$ orbit is closed \cite[Theorem~6.5.1]{Gao2009}. Consequently either
@@ -78,7 +63,7 @@ as that of $y$ lies in the orbit of $y$ \cite[Definition~6.36]{Hjorth2000}.
 \end{definition}
 
 \begin{theorem}\label{thm:ge-groups}
-\uses{def:ge-group, def:tsi, prop:lc-polish}
+\uses{def:ge-group, def:tsi, prop:lc-polish, def:smooth, def:e0}
 Locally compact Polish groups, TSI Polish groups (Solecki), nilpotent Polish
 groups and countable products of locally compact Polish groups are GE groups
 \cite[Section~6.2, Theorems~7.23, 7.25 and~7.40]{Hjorth2000}. If $G$ is a GE group
@@ -111,7 +96,7 @@ locally compact \cite[Section~1]{Solecki1995}.
 \end{theorem}
 
 \begin{definition}[Topological Vaught conjecture]\label{def:tvc}
-\uses{thm:topological-realisation}
+\uses{thm:topological-realisation, prop:perfectly-many-classes}
 A Polish group $G$ satisfies the \emph{topological Vaught conjecture} if every
 Polish $G$-space has either countably many orbits or perfectly many orbits;
 equivalently, the same holds for every Borel $G$-space
