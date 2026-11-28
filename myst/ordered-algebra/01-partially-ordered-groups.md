@@ -21,7 +21,8 @@ bound, *lattice-ordered*, or an *$\ell$-group*, if every two
 elements $g,h$ have a least upper bound $g\vee h$ and a greatest lower bound
 $g\wedge h$, and *totally ordered* if every two elements are comparable
 (Section 1.2 of {cite}`Glass1999`). The set $G^+=\{g\in G : g\geq1\}$ is the
-*positive cone* of $G$ (Section 1.1 of {cite}`Glass1999`).
+*positive cone* of $G$, which Glass calls the set of positive elements of
+$G$ (Section 1.1 of {cite}`Glass1999`).
 :::
 
 :::{prf:theorem} Positive cones

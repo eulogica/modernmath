@@ -82,7 +82,9 @@ order-preserving (Theorem 2.6 and Problem 2.7 of {cite}`ClayRolfsen2016`).
 Let $A\neq0$ and $B$ be subgroups of $(\mathbb{R},+)$ with the usual order and
 $\varphi\colon A\to B$ an order-preserving homomorphism. Then there is a real
 number $r\geq0$ with $\varphi(a)=ra$ for all $a\in A$, and $r>0$ if $\varphi$
-is injective (Chapter IV, Proposition 2 of {cite}`Fuchs1963`; Lemma 10.33 of {cite}`ClayRolfsen2016`). Both books attribute this lemma to Hion.
+is injective (Chapter IV, Proposition 2 of {cite}`Fuchs1963`). Clay and
+Rolfsen state the case of order-preserving isomorphisms (Lemma 10.33 of
+{cite}`ClayRolfsen2016`). Both books attribute this lemma to Hion.
 :::
 
 :::{prf:proof}
@@ -104,7 +106,11 @@ subgroup of the multiplicative group of positive real numbers
 :::{prf:corollary}
 :label: cor-continuous-ordered-group
 
-An ordered group $G\neq\{1\}$ in which every Dedekind cut is determined by an
-element is order-isomorphic to the ordered group of real numbers
+An ordered group $G\neq\{1\}$ that is *continuous*, in the sense that
+every Dedekind cut is determined by one and only one element, is
+order-isomorphic to the ordered group of real numbers
 (Chapter IV, Corollary 4 of {cite}`Fuchs1963`). Fuchs attributes this to Loonstra.
+The uniqueness cannot be dropped: in $\mathbb{Z}$ every cut is determined both
+by the largest element of its lower part and by the least element of its upper
+part.
 :::

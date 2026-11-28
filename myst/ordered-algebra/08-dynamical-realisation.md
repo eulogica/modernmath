@@ -11,8 +11,8 @@ stabilisers of points are its examples.
 :::{prf:theorem} Cantor
 :label: thm-cantor
 
-A countable totally ordered set without least or greatest element, in which
-every two elements have another one strictly between them, is
+A non-empty countable totally ordered set without least or greatest element,
+in which every two elements have another one strictly between them, is
 order-isomorphic to $\mathbb{Q}$ (Theorem 2.22 of {cite}`ClayRolfsen2016`).
 :::
 
@@ -30,18 +30,20 @@ Subgroups of $\mathrm{Homeo}_+(\mathbb{R})$ are left-orderable by
 group $G$ by $G\times\mathbb{Q}$ with the lexicographic order, we may assume
 that the order is dense, and {prf:ref}`thm-cantor` gives an
 order-preserving bijection $t\colon G\to\mathbb{Q}$. Each $g\in G$ acts on
-$\mathbb{Q}$ by $t(h)\mapsto t(gh)$, preserving the order, and this action
-extends uniquely to an order-preserving homeomorphism of $\mathbb{R}$
+$\mathbb{Q}$ by $t(h)\mapsto t(gh)$, preserving the order, so that $G$ embeds
+in the group $\mathrm{Aut}(\mathbb{Q},<)$ of order-preserving bijections of
+$\mathbb{Q}$ (compare {prf:ref}`thm-pestov-ea`), and this action extends
+uniquely to an order-preserving homeomorphism of $\mathbb{R}$
 (Theorem 2.23 and Problem 2.24 of {cite}`ClayRolfsen2016`).
 :::
 
 :::{prf:definition} Dynamical realisation
 :label: def-dynamical-realisation
 
-Let $(G,<)$ be a countable left-ordered group with an enumeration
+Let $(G,<)$ be a non-trivial countable left-ordered group with an enumeration
 $g_0=1,g_1,\dots$. Define $t\colon G\to\mathbb{R}$ inductively by $t(g_0)=0$,
-$t(g_{i+1})=\max_{j\leq i}t(g_j)+1$ or $\min_{j\leq i}t(g_j)-1$ if $g_{i+1}$ is
-greater or smaller than $g_0,\dots,g_i$, and otherwise
+$t(g_{i+1})=\max_{j\leq i}t(g_j)+1$ or $\min_{j\leq i}t(g_j)-1$ if $g_{i+1}$
+is greater or smaller than $g_0,\dots,g_i$, and otherwise
 $t(g_{i+1})=(t(g_j)+t(g_k))/2$ for the $g_j<g_{i+1}<g_k$ adjacent among
 $g_0,\dots,g_i$. The action $g\cdot t(h)=t(gh)$ extends to the closure of
 $t(G)$ and affinely to its complementary intervals, giving a faithful

@@ -130,9 +130,11 @@ Two bi-orders of $\mathbb{Z}^2$, as in {prf:ref}`ex-orders-z2`: (a) the order gi
 :label: thm-central-series
 
 If a group $G$ has a descending central series $G=C_0\supseteq
-C_1\supseteq\cdots$, transfinite and ending with $\{1\}$, all of whose factors
+C_1\supseteq\cdots$, transfinite, with
+$C_\lambda=\bigcap_{\alpha<\lambda}C_\alpha$ for every limit ordinal $\lambda$,
+and ending with $\{1\}$, all of whose factors
 $C_\alpha/C_{\alpha+1}$ are torsion-free, then $G$ is bi-orderable
-(Chapter IV, Theorem 6 of {cite}`Fuchs1963`). In particular, if the lower central
+(Chapter IV, Section 2 and Theorem 6 of {cite}`Fuchs1963`). In particular, if the lower central
 series of $G$ has trivial intersection and torsion-free factors, then $G$ is
 bi-orderable (Chapter IV, Corollary 7 of {cite}`Fuchs1963`; Problem 3.5 of {cite}`ClayRolfsen2016`). Fuchs attributes the theorem to
 Šimbireva and to B. H. Neumann, and the corollary to Neumann.
@@ -171,8 +173,10 @@ An explicit bi-order of the free group $F$ on $x_1,x_2,\dots$ comes from the
 *Magnus expansion*, the homomorphism $\mu$ from $F$ to the units of the
 ring $\mathbb{Z}[[X_1,X_2,\dots]]$ of formal power series in non-commuting
 variables given by $\mu(x_i)=1+X_i$. It is injective, and ordering power series
-by the coefficient of their first differing term, with terms listed by degree,
-bi-orders the group of series $1+O(1)$; one sets $v<w$ in $F$ if
+by the coefficient of their first differing term, with terms listed by degree
+and, within each degree, in a fixed order (Clay and Rolfsen take the
+lexicographic order of the subscripts), bi-orders the group $1+O(1)$ of series
+with constant term $1$; one sets $v<w$ in $F$ if
 $\mu(v)<\mu(w)$ (Section 3.2, Lemmas 3.2 and 3.3 of {cite}`ClayRolfsen2016`).
 Every bi-order of a free group of rank at least two is dense
 (Problem 3.8 of {cite}`ClayRolfsen2016`).

@@ -79,7 +79,8 @@ For all $f,g\in G$ and $n>0$ (Lemma 2.3.8 of {cite}`Glass1999`):
 
 If $g_1,\dots,g_n\geq1$ and $1\leq f\leq g_1\cdots g_n$, then
 $f=f_1\cdots f_n$ for some $f_j$ with $1\leq f_j\leq g_j$
-(Lemma 2.3.10 of {cite}`Glass1999`).
+(Lemma 2.3.10 of {cite}`Glass1999`), which Glass calls the Riesz interpolation
+property.
 :::
 
 :::{prf:lemma}
@@ -104,7 +105,12 @@ attributes the theorem to Holland (1963).
 :label: cor-l-group-right-orderable
 
 Every lattice-ordered group can be embedded, as a partially ordered group, in
-a right-ordered group; as a lattice-ordered group it is a subdirect product of
-right-ordered groups (Corollary 7.1.7 of {cite}`Glass1999`). Not every
+a right-ordered group, and so it is right-orderable
+(Corollary 7.1.7 of {cite}`Glass1999`). By Holland's theorem it suffices to embed
+$A(\Omega)$: every well-order of $\Omega$ gives a right order of $A(\Omega)$,
+in which two elements are compared at the first point where they differ, and
+these right orders embed $A(\Omega)$, as a partially ordered group, in a
+cardinal product of right-ordered groups, which embeds in a right-ordered
+group (Example 1.3.20 and Section 7.1 of {cite}`Glass1999`). Not every
 right-orderable group admits a lattice order (Section 2.4 of {cite}`Glass1999`).
 :::
