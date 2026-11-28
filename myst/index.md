@@ -53,6 +53,21 @@ the criteria for their existence, their realisation by actions on the real
 line, Conradian orders, spaces of orders and the zero divisors of group rings;
 and ordered rings and fields, real closed fields and lattice-ordered rings.
 
+[Topological algebra](#sec-about-ta) studies groups, rings and fields with a
+topology in which their operations are continuous. The part treats
+topological groups in general (neighbourhoods of the identity, subgroups,
+quotients and products, separation, where every $T_0$ group is completely
+regular, and connected components); their left, right, two-sided and
+Roelcke uniformities and their Raikov and Weil completions; locally compact
+groups, with the open mapping theorem, Haar measure, van Dantzig's theorem,
+profinite groups and Pontryagin duality; topological rings, modules and
+fields, with absolute values and their completions; and categories of
+topological groups: the Hausdorff, locally compact and Polish abelian groups
+form quasi-abelian categories that are not abelian, the left heart of the
+category of abelian Polish groups is the category of abelian groups with a
+Polish cover and Borel-definable homomorphisms, and the exact completion of
+the category of all Polish groups has the same description.
+
 [Polish groups](#sec-about-pg) are the topological groups whose topology is
 separable and completely metrizable. They include the permutation group of a
 countable set, the isometry group of a complete separable metric space, the
@@ -104,8 +119,8 @@ relies on the part on Polish groups for these groups and their actions, and
 studies the orbit equivalence relations of the actions under Borel
 reducibility.
 
-Four further parts are in preparation: Banach spaces, category theory,
-topological algebra and noncommutative algebra.
+Three further parts are in preparation: Banach spaces, category theory and
+noncommutative algebra.
 
 % map-of-the-encyclopaedia
 
