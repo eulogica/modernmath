@@ -61,7 +61,7 @@ the union of their ranges (Lemma I.6.4 of {cite}`Davidson1996`).
 :label: def-von-neumann-algebra
 
 The *commutant* of a subset $S$ of $B(H)$ is
-$S'=\{T\in B(H) : ST=TS\text{ for all }S\in S\}$, and $S''=(S')'$. A
+$S'=\{T\in B(H) : sT=Ts\text{ for all }s\in S\}$, and $S''=(S')'$. A
 *von Neumann algebra* is a C*-subalgebra of $B(H)$ that contains the
 identity and is WOT-closed. If $S$ is self-adjoint, then $S'$ is a von
 Neumann algebra; in particular so is the commutant of a C*-algebra

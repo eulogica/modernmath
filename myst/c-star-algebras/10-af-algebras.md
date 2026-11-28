@@ -5,8 +5,10 @@ Approximately finite-dimensional (AF) algebras are the closures of increasing
 unions of finite-dimensional C*-algebras. They are described combinatorially
 by Bratteli diagrams, recognised by a local approximation property, and
 classified by an ordered group built from their projections: UHF algebras by
-Glimm's supernatural numbers, and all AF algebras by Elliott's theorem. This
-classification is the model for the classification programme for C*-algebras.
+Glimm's supernatural numbers, and all AF algebras by Elliott's theorem, which
+also shows that their automorphisms are determined by their action on this
+group up to approximately inner automorphisms. This classification is the
+model for the classification programme for C*-algebras.
 
 :::{prf:definition} AF and UHF algebras
 :label: def-af-algebra
@@ -114,14 +116,26 @@ UHF algebras are simple (Corollary III.5.3 of {cite}`Davidson1996`).
 :label: def-dimension-group
 
 Projections $p,q$ of a C*-algebra $A$ are *equivalent* if $p=x^*x$ and
-$q=xx^*$ for some $x\in A$. For an AF algebra $A$, the semigroup of stable
-equivalence classes of projections in the matrix algebras $M_n(A)$, with the
-direct sum as addition, has an enveloping group $K_0(A)$, ordered by the
-image $K_0(A)_+$ of the semigroup (Sections IV.1–IV.3 of {cite}`Davidson1996`).
+$q=xx^*$ for some $x\in A$. Projections $p$ and $q$ in the matrix algebras
+$M_n(A)$ are *stably equivalent* if $p\oplus r$ and $q\oplus r$ are
+equivalent for some projection $r$ in a matrix algebra over $A$. The stable
+equivalence classes, with the direct sum as addition, form a commutative
+semigroup with cancellation (Corollary IV.1.5 of {cite}`Davidson1996`), whose
+enveloping group is $K_0(A)$ (Section IV.2 of {cite}`Davidson1996`). For an AF
+algebra $A$, the group $K_0(A)$ is ordered by the image $K_0(A)_+$ of the
+semigroup (Sections IV.1–IV.3 of {cite}`Davidson1996`).
 The *scaled dimension group* of $A$ is
 $(K_0(A),K_0(A)_+,\Gamma(A))$, where $\Gamma(A)$ is the set of classes of
 projections of $A$ itself; when $A$ is unital,
 $\Gamma(A)=\{g\in K_0(A)_+ : g\leq[1]\}$ (Section IV.3 of {cite}`Davidson1996`).
+:::
+
+:::{prf:lemma}
+:label: lem-close-projections
+
+If $p$ and $q$ are projections of a C*-algebra with $\|p-q\|<1$, then $p$
+and $q$ are equivalent. Consequently, projections joined by a norm-continuous
+path of projections are equivalent (Proposition IV.1.2 of {cite}`Davidson1996`).
 :::
 
 :::{prf:theorem} Elliott
@@ -133,4 +147,48 @@ dimension groups $K_0(A)\to K_0(B)$ is induced by a $*$-isomorphism of $A$
 onto $B$ (Theorem IV.4.3 of {cite}`Davidson1996`). If
 $A=\overline{\bigcup_nA_n}$, then $K_0(A)$ is the inductive limit of the
 groups $K_0(A_n)\cong\mathbb{Z}^{k_n}$ (Theorem IV.3.3 of {cite}`Davidson1996`).
+:::
+
+:::{prf:theorem}
+:label: thm-af-approximately-inner
+
+Let $A$ be an AF algebra. An automorphism $\alpha$ of $A$ induces an
+automorphism $\alpha_*$ of $K_0(A)$, given by $\alpha_*[p]=[\alpha^{(n)}(p)]$
+for every projection $p\in M_n(A)$, where $\alpha^{(n)}$ applies $\alpha$ to
+each entry (Section IV.3 of {cite}`Davidson1996`). An automorphism is *inner*
+if it has the form $a\mapsto uau^*$ for a unitary $u$ of $\widetilde{A}$, and
+*approximately inner* if it is the pointwise limit of a net of inner
+automorphisms. For an automorphism $\alpha$ of $A$ the following are
+equivalent: $\alpha$ is approximately inner; $\alpha_*$ is the identity of
+$K_0(A)$; $\alpha$ lies in the connected component of the identity of the
+automorphism group of $A$ with the topology of pointwise convergence; $\alpha$
+lies in the path component of the identity
+(Section IV.5 and Theorem IV.5.7 of {cite}`Davidson1996`). In particular every
+automorphism of a UHF algebra is approximately inner
+(Corollary IV.5.8 of {cite}`Davidson1996`).
+:::
+
+:::{prf:corollary}
+:label: cor-af-automorphisms
+
+For an AF algebra $A$, the map $\alpha\mapsto\alpha_*$ is a surjective
+homomorphism from the automorphism group of $A$ onto the group of
+automorphisms of the scaled dimension group $(K_0(A),K_0(A)_+,\Gamma(A))$,
+and its kernel is the group of approximately inner automorphisms of $A$. When
+$A$ is unital, the target is the group of automorphisms of the ordered group
+$K_0(A)$ that fix $[1]$.
+:::
+
+:::{prf:proof}
+Since $\alpha^{(n)}$ maps projections to projections, $\alpha_*$ preserves
+$K_0(A)_+$ and $\Gamma(A)$, and so does $(\alpha^{-1})_*=(\alpha_*)^{-1}$;
+since $(\alpha\beta)_*=\alpha_*\beta_*$, the map $\alpha\mapsto\alpha_*$ is a
+homomorphism into the automorphism group of the scaled dimension group. It is
+onto by {prf:ref}`thm-elliott-af` applied with $B=A$, and its kernel is the
+group of approximately inner automorphisms by
+{prf:ref}`thm-af-approximately-inner`. When $A$ is unital,
+$\Gamma(A)=\{g\in K_0(A)_+ : g\leq[1]\}$ ({prf:ref}`def-dimension-group`),
+and an automorphism $\theta$ of the ordered group $K_0(A)$ satisfies
+$\theta(\Gamma(A))=\Gamma(A)$ if and only if $\theta[1]=[1]$, since $[1]$ is
+the largest element of $\Gamma(A)$.
 :::

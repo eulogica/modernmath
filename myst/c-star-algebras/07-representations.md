@@ -42,7 +42,9 @@ hence a non-trivial projection ({prf:ref}`thm-projections-von-neumann`).
 Let $\pi$ be a topologically irreducible representation of a C*-algebra $A$
 on $H$. For every $T\in B(H)$, every finite-dimensional subspace $K\subseteq H$
 and every $\varepsilon>0$ there is $a\in A$ such that $\pi(a)|_K=T|_K$ and
-$\|a\|<\|T\|+\varepsilon$ (Theorem I.9.4 of {cite}`Davidson1996`).
+$\|a\|<\|T\|+\varepsilon$ (Theorem I.9.4 of {cite}`Davidson1996`). Davidson
+attributes the theorem to Kadison
+(Chapter I, Notes and Remarks of {cite}`Davidson1996`).
 :::
 
 :::{prf:proof}

@@ -31,7 +31,8 @@ Since $x^*e_\lambda\in J$ and $J$ is closed, $x^*\in J$.
 
 A subalgebra $B$ of a C*-algebra $A$ is *hereditary* if $a\in B$
 whenever $a\in A$, $b\in B$ is positive and $0\leq a\leq b$
-(Section I.5 of {cite}`Davidson1996`).
+(Section I.5 of {cite}`Davidson1996`). A *hereditary C\*-subalgebra* is a
+C*-subalgebra that is hereditary (Section 1 of {cite}`Brown1977`).
 :::
 
 :::{prf:theorem}
