@@ -30,8 +30,10 @@ Subgroups of $\mathrm{Homeo}_+(\mathbb{R})$ are left-orderable by
 group $G$ by $G\times\mathbb{Q}$ with the lexicographic order, we may assume
 that the order is dense, and {prf:ref}`thm-cantor` gives an
 order-preserving bijection $t\colon G\to\mathbb{Q}$. Each $g\in G$ acts on
-$\mathbb{Q}$ by $t(h)\mapsto t(gh)$, preserving the order, and this action
-extends uniquely to an order-preserving homeomorphism of $\mathbb{R}$
+$\mathbb{Q}$ by $t(h)\mapsto t(gh)$, preserving the order, so that $G$ embeds
+in the group $\mathrm{Aut}(\mathbb{Q},<)$ of order-preserving bijections of
+$\mathbb{Q}$ (compare {prf:ref}`thm-pestov-ea`), and this action extends
+uniquely to an order-preserving homeomorphism of $\mathbb{R}$
 (Theorem 2.23 and Problem 2.24 of {cite}`ClayRolfsen2016`).
 :::
 
