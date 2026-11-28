@@ -56,8 +56,7 @@ myst build --html            # static site in myst/_build/html
 ```
 
 The GitHub workflow builds everything on every push and publishes the `main`
-branch to <https://modernmath.com> through GitHub Pages and the ModernMath site
-on Vercel (repository `eulogica/modern-math`): the mystmd
+branch to <https://modernmath.com> through GitHub Pages: the mystmd
 build at the root and the LaTeX build under `/latex/`.
 
 ## Contributing

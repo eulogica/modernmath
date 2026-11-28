@@ -316,9 +316,6 @@ def write_myst_config(parts):
     text = re.sub(r"^    logo_text: .*$", "    logo_text: ModernMath", text, flags=re.M)
     if "folders: true" not in text:
         text = text.replace("  options:\n", "  options:\n    # Each part is a folder: modernmath.com/<part>/<entry>.\n    folders: true\n", 1)
-    if "title: Archive" not in text:
-        text = text.replace("site:\n  template: book-theme\n",
-                            "site:\n  template: book-theme\n  nav:\n    - title: Archive\n      url: https://modernmath.com/archive\n", 1)
     path.write_text(text)
 
 

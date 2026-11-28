@@ -1,8 +1,6 @@
 name: Build and deploy ModernMath
 
-# ModernMath, published at https://modernmath.com. GitHub Pages hosts the build at
-# https://eulogica.github.io/<repository>/ and the ModernMath site on Vercel (repository
-# eulogica/modern-math) serves it at the root of modernmath.com, beside the archive:
+# ModernMath, published at https://modernmath.com by GitHub Pages (custom domain):
 #   /                  the MyST version, built with mystmd; each part at /<part>/
 #   /latex/            the LaTeX version (permanent tags, dependency graph, PDF)
 #   /proof-tree/       the interactive proof tree of the whole encyclopaedia

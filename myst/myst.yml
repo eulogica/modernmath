@@ -40,9 +40,6 @@ project:
     - bibliography.md
 site:
   template: book-theme
-  nav:
-    - title: Archive
-      url: https://modernmath.com/archive
   options:
     # Each part is a folder: modernmath.com/<part>/<entry>.
     folders: true
