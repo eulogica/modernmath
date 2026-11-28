@@ -54,7 +54,8 @@ $$
 u(a)=V^*\pi(a)V\quad\text{for all }a\in A.
 $$
 If $A$ is unital and $u(1)=1$, then $V$ is an isometry, and if $A$ is unital,
-$\|u\|=\|u(1)\|$ (Theorem 1 of {cite}`Stinespring1955`; Theorem 1.22 of {cite}`Pisier2020`). Replacing $K$ by the closed span of
+$\|u\|=\|u(1)\|$ (Theorem 1 of {cite}`Stinespring1955`; Theorem 1.22 of {cite}`Pisier2020`); Stinespring assumes that $A$ is unital, and
+Pisier's proof covers the general case. Replacing $K$ by the closed span of
 $\pi(A)VH$ gives a *minimal* dilation, which is unique up to unitary
 equivalence (Remark 1.23 of {cite}`Pisier2020`).
 :::
@@ -66,7 +67,10 @@ defines a positive semidefinite form on the algebraic tensor product
 $A\otimes H$. Let $K$ be the Hilbert space obtained by dividing out the null
 vectors and completing, and let $\pi(a)$ act by left multiplication on the
 first factor. When $A$ is unital, $Vx=1\otimes x$ gives
-$V^*\pi(a)V=u(a)$. The converse holds because the maps of the form
+$V^*\pi(a)V=u(a)$. When $A$ has no unit, Pisier first extends $u$, with the
+help of an approximate unit, to a completely positive map on
+$\widetilde{A}$, and applies the unital case
+(proof of Theorem 1.22 of {cite}`Pisier2020`). The converse holds because the maps of the form
 $V^*\pi(\cdot)V$ are completely positive
 ({prf:ref}`ex-completely-positive`).
 :::

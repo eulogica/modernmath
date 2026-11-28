@@ -4,7 +4,10 @@
 The C*-algebras of compact operators are the simplest infinite-dimensional
 C*-algebras, and their representation theory is as simple as that of matrix
 algebras: every representation is a direct sum of copies of the identity
-representation. The same analysis classifies the finite-dimensional
+representation, and every automorphism of $M_n$ or of $\mathcal{K}$ is
+implemented by a unitary. Glimm's
+lemma describes the states of an algebra of operators that meets the compact
+operators trivially. The same analysis classifies the finite-dimensional
 C*-algebras, the building blocks of the AF algebras of
 [](#sec-af-algebras).
 
@@ -92,5 +95,38 @@ each summand of the second (Lemma III.2.1 of {cite}`Davidson1996`).
 If $H$ is a separable infinite-dimensional Hilbert space, then
 $\mathcal{K}(H)$ is the only ideal of $B(H)$ other than $0$ and $B(H)$, and
 the *Calkin algebra* $Q(H)=B(H)/\mathcal{K}(H)$ is a simple C*-algebra
-(1.5.15 of {cite}`Pedersen2018`; Exercise I.14 of {cite}`Davidson1996`).
+(1.5.15 of {cite}`Pedersen2018`; Exercise I.12 of {cite}`Davidson1996`).
+:::
+
+:::{prf:corollary}
+:label: cor-automorphisms-compacts
+
+Every automorphism of $M_n$ has the form $\mathrm{Ad}\,u\colon a\mapsto
+uau^*$ for a unitary $u$ in $M_n$, and every automorphism of $\mathcal{K}$ has
+the form $\mathrm{Ad}\,U$ for a unitary $U$ in $B(\ell^2)$
+(Lemma V.6.1 of {cite}`Davidson1996`).
+:::
+
+:::{prf:proof}
+An automorphism $\alpha$ of $M_n$ is a unital $*$-homomorphism of $M_n$ into
+itself, and comparing dimensions shows that it embeds $M_n$ in $M_n$ with
+multiplicity one, as the identity map does. By
+{prf:ref}`thm-finite-dimensional` it is unitarily equivalent to the
+identity: $\alpha=\mathrm{Ad}\,u$ for a unitary $u$ of $M_n$. The case of
+$\mathcal{K}$ is Lemma V.6.1 of {cite}`Davidson1996`: if $e$ is a unit vector
+and $\alpha(ee^*)=ff^*$, then $Ux=\alpha(xe^*)f$ defines a unitary $U$ with
+$\alpha=\mathrm{Ad}\,U$.
+:::
+
+:::{prf:lemma} Glimm's lemma
+:label: lem-glimm-vector-states
+
+Let $A$ be a separable C*-subalgebra of $B(H)$ and $\varphi$ a state of $A$
+that vanishes on $A\cap\mathcal{K}(H)$. Then there is a sequence of unit
+vectors $x_n\in H$ converging weakly to $0$ such that the vector states
+$a\mapsto\langle ax_n,x_n\rangle$ converge to $\varphi$ in the weak*
+topology (Lemma II.5.1 of {cite}`Davidson1996`). In particular, if
+$A\cap\mathcal{K}(H)=0$, every state of $A$ is a weak* limit of vector
+states. According to Davidson, Glimm proved this lemma in a different
+context (Chapter II, Notes and Remarks of {cite}`Davidson1996`).
 :::

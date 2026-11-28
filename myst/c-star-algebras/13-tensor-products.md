@@ -5,7 +5,10 @@ The algebraic tensor product of two C*-algebras may carry several C*-norms.
 Among them there is always a smallest, the spatial norm, and a largest. The
 C*-algebras for which the two coincide for every partner are the nuclear
 C*-algebras; they include the commutative and the finite-dimensional
-C*-algebras, but not $B(\ell^2)$.
+C*-algebras, but not $B(\ell^2)$. Tensoring with the compact operators leads
+to stable isomorphism, and Brown's theorem shows that a full hereditary
+subalgebra of a separable C*-algebra is stably isomorphic to the whole
+algebra.
 
 :::{prf:definition} C*-norms on tensor products
 :label: def-tensor-norms
@@ -28,10 +31,10 @@ are denoted $A_1\otimes_{\max}A_2$ and $A_1\otimes_{\min}A_2$
 
 Every C*-norm $\|\cdot\|$ on $A_1\odot A_2$ satisfies
 $\|x\|_{\min}\leq\|x\|\leq\|x\|_{\max}$ for all $x$
-(Theorem 4.1 of {cite}`Pisier2020`). According to Pisier, the upper bound goes
-back to Guichardet, and the lower bound, the more delicate one, is due to
-Takesaki
-(Theorem 4.1 of {cite}`Pisier2020`; Theorem 2 of {cite}`Takesaki1964`). Every C*-norm
+(Theorem 4.1 of {cite}`Pisier2020`). Pisier presents the theorem as the outcome of
+work of Takesaki and Guichardet, and attributes the lower bound, the more
+delicate one, to Takesaki
+(Section 4.1 of {cite}`Pisier2020`; Theorem 2 of {cite}`Takesaki1964`). Every C*-norm
 is a cross norm: $\|a_1\otimes a_2\|=\|a_1\|\,\|a_2\|$
 (Remark 4.5 of {cite}`Pisier2020`).
 :::
@@ -94,4 +97,30 @@ If $u_j\colon A_j\to B_j$ ($j=1,2$) are completely positive maps between
 C*-algebras, then $u_1\otimes u_2$ extends to a completely positive map
 $A_1\otimes_{\min}A_2\to B_1\otimes_{\min}B_2$
 (Corollary 1.27 of {cite}`Pisier2020`).
+:::
+
+:::{prf:definition} Stable isomorphism
+:label: def-stable-isomorphism
+
+For a C*-algebra $A$, write $A\otimes\mathcal{K}$ for its tensor product
+with the compact operators $\mathcal{K}$, which has a unique C*-norm since
+$\mathcal{K}$ is nuclear ({prf:ref}`ex-nuclear`). C*-algebras $A$ and $B$
+are *stably isomorphic* if $A\otimes\mathcal{K}$ and
+$B\otimes\mathcal{K}$ are isomorphic, and $A$ is *stable* if $A$ is
+isomorphic to $A\otimes\mathcal{K}$ (1.2.9 of {cite}`Pedersen2018`;
+Section 1 of {cite}`Brown1977`). A hereditary C*-subalgebra $B$ of $A$ is
+*full* if it is not contained in any proper closed ideal of $A$
+(Section 1 of {cite}`Brown1977`).
+:::
+
+:::{prf:theorem} Brown
+:label: thm-brown-stable-isomorphism
+
+If $B$ is a full hereditary C*-subalgebra of a separable C*-algebra $A$, then
+$A$ and $B$ are stably isomorphic (Theorem 2.8 of {cite}`Brown1977`;
+1.5.15 of {cite}`Pedersen2018`). In particular, every non-zero hereditary
+C*-subalgebra of a separable simple C*-algebra $A$ is stably isomorphic to
+$A$. Brown proves the theorem more generally when $A$ and $B$ each have a
+strictly positive element, which is the case when $A$ is separable
+(Section 1 and Theorem 2.8 of {cite}`Brown1977`).
 :::

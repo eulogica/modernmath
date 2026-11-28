@@ -3,7 +3,8 @@
 
 The multiplier algebra $M(A)$ of a C*-algebra $A$ is the largest unital
 C*-algebra containing $A$ as an essential ideal: for $A=C_0(X)$ it is
-$C(\beta X)$, and for $A=\mathcal{K}(H)$ it is $B(H)$. Extensions of one
+$C(\beta X)$, and for $A=\mathcal{K}(H)$ it is $B(H)$. It is the completion
+of $A$ in the strict topology, and automorphisms of $A$ extend to it. Extensions of one
 C*-algebra by another are described, after Busby, by $*$-homomorphisms into
 the corona algebra $M(A)/A$. The Toeplitz algebra is the basic example.
 
@@ -30,8 +31,46 @@ centralizers of $A$ and multipliers of $A$ in $A''$, and similarly for left
 and right centralizers and multipliers (Proposition 3.12.3 of {cite}`Pedersen2018`).
 Hence $M(A)$ does not depend on the faithful representation of $A$ used to
 define it (Corollary 3.12.5 of {cite}`Pedersen2018`). Pedersen attributes this
-correspondence to Busby, who also proved that $M(A)$ is the completion of $A$
-in the strict topology (3.12.17 of {cite}`Pedersen2018`).
+correspondence to Busby (3.12.17 of {cite}`Pedersen2018`).
+:::
+
+:::{prf:definition} Strict topology
+:label: def-strict-topology
+
+The *strict topology* on the multiplier algebra $M(A)$ of a C*-algebra
+$A$ is the locally convex topology defined by the seminorms
+$m\mapsto\|ma\|+\|am\|$, for $a\in A$ (3.12.17 of {cite}`Pedersen2018`). Busby
+introduced it and proved that $A$ is strictly dense in $M(A)$ and that $M(A)$
+is strictly complete, so that $M(A)$ is the completion of $A$ in the strict
+topology (Definition 3.4 and Propositions 3.5 and 3.6 of {cite}`Busby1968`;
+3.12.17 of {cite}`Pedersen2018`).
+:::
+
+:::{prf:proposition}
+:label: prop-multiplier-extension
+
+Every $*$-isomorphism $\alpha$ of a C*-algebra $A$ onto a C*-algebra $B$
+extends uniquely to a $*$-isomorphism $\bar\alpha$ of $M(A)$ onto $M(B)$,
+which satisfies $\bar\alpha(m)\alpha(a)=\alpha(ma)$ and
+$\alpha(a)\bar\alpha(m)=\alpha(am)$ for $m\in M(A)$ and $a\in A$ and is
+continuous for the strict topologies. In particular every automorphism of $A$
+extends uniquely to an automorphism of $M(A)$. Busby proves the extension
+and its strict continuity for every surjective $*$-homomorphism, crediting
+the extension to Johnson (Proposition 3.8 of {cite}`Busby1968`).
+:::
+
+:::{prf:proof}
+For $m\in M(A)$, the maps $b\mapsto\alpha(\alpha^{-1}(b)m)$ and
+$b\mapsto\alpha(m\alpha^{-1}(b))$ form a double centralizer of $B$, which by
+{prf:ref}`prop-double-centralizers` is given by a unique
+$\bar\alpha(m)\in M(B)$ satisfying the two identities. A multiplier $n$ of $B$
+with $nb=0$ for all $b\in B$ is zero, by the same proposition, so the
+identities show that $\bar\alpha$ is a $*$-homomorphism: for instance
+$\bar\alpha(mm')\alpha(a)=\alpha(mm'a)=\bar\alpha(m)\bar\alpha(m')\alpha(a)$.
+Every $*$-homomorphism extending $\alpha$ satisfies the identities, hence
+equals $\bar\alpha$; so the extension of $\alpha^{-1}$ is the inverse of
+$\bar\alpha$. Finally $\|\bar\alpha(m)\alpha(a)\|=\|ma\|$ and
+$\|\alpha(a)\bar\alpha(m)\|=\|am\|$, so $\bar\alpha$ is strictly continuous.
 :::
 
 :::{prf:example}
@@ -87,8 +126,11 @@ Pedersen (Chapter I, Notes and Remarks of {cite}`Davidson1996`).
 :label: def-extension
 
 An *extension* of $A$ by $C$ is a short exact sequence
-$0\to A\to B\to C\to0$ of C*-algebras and $*$-homomorphisms, considered up to
-the natural equivalence (Section 4 of {cite}`Busby1967`). The *corona
+$0\to A\to B\to C\to0$ of C*-algebras and $*$-homomorphisms. Two extensions
+$0\to A\to B_i\to C\to0$ are *equivalent* if there is a $*$-isomorphism
+of $B_1$ onto $B_2$ that, together with the identity maps of $A$ and $C$, makes
+the diagram commute; extensions are considered up to this equivalence
+(Definition 4.1 of {cite}`Busby1968`; Section 4 of {cite}`Busby1967`). The *corona
 algebra* of $A$ is $Q(A)=M(A)/A$, a name used mainly when $A$ is
 $\sigma$-unital (3.14.1 of {cite}`Pedersen2018`).
 :::
@@ -97,7 +139,8 @@ $\sigma$-unital (3.14.1 of {cite}`Pedersen2018`).
 :label: thm-busby
 
 For C*-algebras $A$ and $C$, the extensions of $A$ by $C$ correspond
-bijectively to the $*$-homomorphisms $\tau\colon C\to M(A)/A$. The extension
+bijectively to the $*$-homomorphisms $\tau\colon C\to M(A)/A$
+(Theorem 4.3 of {cite}`Busby1968`). The extension
 associated with $\tau$ is represented by
 $$
 B=\{(m,c)\in M(A)\oplus C : q(m)=\tau(c)\},
