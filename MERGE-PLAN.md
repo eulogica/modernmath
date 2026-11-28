@@ -116,10 +116,11 @@ only a list of permanent (301) redirects in `vercel.json`, keeping the path.
 | cstaralgebras.org/x | modernmath.com/c-star-algebras/x |
 | banachspaces.org/x, categorytheory.info/x | modernmath.com/banach-spaces/x, /category-theory/x |
 | any former wiki domain /latex/encyclopaedia.pdf | modernmath.com/latex/modernmath.pdf |
-| modernmath.ai/x, www.modernmath.com/x | modernmath.com/x |
+| modernmath.ai/x | modernmath.com/x |
 | modern-math.org/anything | modernmath.com/ |
 
-Each also answers on its www form. GitHub Pages serves one domain per site and does
+Each also answers on its www form. (www.modernmath.com is not on this list: GitHub Pages
+redirects it to modernmath.com itself.) GitHub Pages serves one domain per site and does
 not redirect others, and GoDaddy's forwarding does not reliably keep the path, hence
 Vercel, which also gives each domain its HTTPS certificate.
 
@@ -178,8 +179,8 @@ statement and attribution checked against the full text of the work cited.
       project and point their DNS there (the old site answers until the change takes
       effect, so there is no downtime); then turn off that repository's GitHub Pages
       site and archive the repository, with a README pointing to ModernMath.
-   6. Attach modernmath.ai, www.modernmath.com, banachspaces.org and
-      categorytheory.info to the redirect project and point their DNS there.
+   6. Attach modernmath.ai, banachspaces.org and categorytheory.info (and their www
+      forms) to the redirect project and point their DNS there.
 
 ## Undoing
 
