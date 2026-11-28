@@ -196,6 +196,7 @@ construction.
 We use the following consequences of \cite{KirchbergPhillips2000}.
 
 \begin{lemma}[Finite-target CP repair]\label{lem:cu-repair}
+\uses{def:completely-positive}
  Let $\mathcal{S}$ be an operator system in a unital C*-algebra $B$, let $F$ be a finite-dimensional C*-algebra, and let $L:\mathcal{S}\to F$ be unital, selfadjoint, and completely bounded. There is a
 UCP map $T:B\to F$ such that 
 \begin{equation*}
@@ -209,6 +210,7 @@ with the UCP block-diagonal conditional expectation onto $F$.
 \end{proof}
 
 \begin{lemma}[Two-way CP comparison]\label{lem:cu-kp}
+\uses{def:completely-positive}
  Let $B_0,B_1$ be separable exact unital C*-algebras, with
 unitaries $x_{ij}\in B_i$, $1\leq j\leq m$, and faithful unital embeddings $\iota_i:B_i\to\mathcal{O}_2$. If there are UCP maps $T_i:B_i\to\mathcal{O}_2$
 satisfying 
@@ -679,7 +681,7 @@ general Kirchberg discussion.
 \end{lemma}
 
 \begin{proof}
-\uses{lem:cu-permanence}
+\uses{lem:cu-permanence, thm:real-rank-zero, lem:close-projections}
 The Hilbert--Schmidt unitary group 
 \begin{equation*}
 U_2=\{u\in U(\ell^2):u-1\text{ is Hilbert--Schmidt}\}
@@ -716,7 +718,7 @@ extremely amenable.
 \end{theorem}
 
 \begin{proof}
-\uses{cor:cu-w-amenable, lem:cu-stable-whirly}
+\uses{cor:cu-w-amenable, lem:cu-stable-whirly, thm:real-rank-zero, rem:cuntz-k-theory}
 The algebra $\mathcal{O}_2\otimes\mathcal{K}$ has real rank zero, and its $K_1$-group vanishes \cite[Theorem 1.2(ii)]{Zhang1992}, \cite{Cuntz1981}. For this
 stabilised algebra, stability identifies $W/W_0$ with $K_1(\mathcal{O}_2\otimes\mathcal{K})$ \cite[8.1.1]{Blackadar1998}, so $W=W_0$. Lemma~\ref{lem:cu-stable-whirly} makes $W$ whirly. Corollary~\ref{cor:cu-w-amenable}
 supplies an invariant probability in every compact $W$-flow, and its
@@ -733,6 +735,7 @@ D_\varphi=\{a\in A: \varphi(a^*a)=\varphi(aa^*)=0\}.
 This is the hereditary subalgebra with open support $1-p_\varphi$, where $p_\varphi$ is the minimal support projection of $\varphi$ in $A^{**}$.
 
 \begin{lemma}\label{lem:cu-hereditary}
+\uses{def:pure-state, def:hereditary, def:purely-infinite}
  The algebra $D_\varphi$ is isomorphic to $\mathcal{O}_2\otimes\mathcal{K}$. Under its unitisation embedding in $A$, 
 \begin{equation*}
 U_1(D_\varphi) =\{u\in U(A):\pi_\varphi(u)\xi_\varphi=\xi_\varphi\}.
@@ -740,6 +743,7 @@ U_1(D_\varphi) =\{u\in U(A):\pi_\varphi(u)\xi_\varphi=\xi_\varphi\}.
 \end{lemma}
 
 \begin{proof}
+\uses{thm:gns, thm:brown-stable-isomorphism}
 The hereditary algebra is nonzero: otherwise its support would vanish and $1=p_\varphi$ would be minimal, forcing $A=\mathbb{C}$. It is full by
 simplicity. It is nonunital, since a unit for it would equal $1-p_\varphi$
 and would put the nonzero minimal projection $p_\varphi$ in $A$, impossible
@@ -763,6 +767,7 @@ has dense image.
 \end{proposition}
 
 \begin{proof}
+\uses{cor:compacts-simple}
 Closedness follows from continuity of $\alpha\mapsto\varphi\circ\alpha$ for
 the point-norm and weak-* topologies. Thus $H_\varphi$ is Polish. Let $\alpha\in H_\varphi$, and prescribe finite point-norm tests and an error. By 
 $\mathcal{O}_2$-uniqueness \cite[Theorem 1.13]{KirchbergPhillips2000}, approximate $\alpha$ on
@@ -890,6 +895,7 @@ is a unit vector $\zeta\in M^\perp$ such that
 \end{lemma}
 
 \begin{proof}
+\uses{lem:glimm-vector-states}
 Glimm's vector-state approximation theorem \cite{Glimm1961} gives unit vectors $\zeta_j$ converging weakly to zero whose vector states converge weak-* to $\theta$. If $P_M$ is the projection onto $M$, then $\left\|P_M\zeta_j\right \|\to0$. Consequently the normalised vectors 
 \begin{equation*}
 \frac{(1-P_M)\zeta_j}{\left\|(1-P_M)\zeta_j\right\|}
@@ -920,7 +926,7 @@ If the GNS representations of the two pure states are unitarily equivalent, $u_1
 \end{proposition}
 
 \begin{proof}
-\uses{lem:cu-central-row, lem:cu-glimm-avoid, lem:cu-gram}
+\uses{lem:cu-central-row, lem:cu-glimm-avoid, lem:cu-gram, thm:kadison-transitivity, thm:real-rank-zero}
 Let $c=\max\bigl(\{1\}\cup\{\left\|a\right\|:a\in F\}\bigr)$. It suffices to
 prove the assertion for $c^{-1}F$ with tolerance $c^{-1}\varepsilon$;
 relabeling, assume that $F$ is in the unit ball. Choose $\tau,\kappa>0$ such
@@ -1124,6 +1130,7 @@ comeager.
 \end{proposition}
 
 \begin{proof}
+\uses{thm:real-rank-zero}
 Fix a source state $\rho$, a target pure state $\sigma$, and a finite set $F$
 in the unit ball. Pure-state excision \cite[Proposition 2.2]{AkemannAndersonPedersen1986} first
 gives a positive contraction $h$ of norm one, with tolerances chosen
@@ -1214,7 +1221,7 @@ point-norm topology, are extremely amenable.
 \end{corollary}
 
 \begin{proof}
-\uses{thm:cu-w-ea}
+\uses{thm:cu-w-ea, prop:multiplier-extension, lem:close-projections, rem:cuntz-k-theory}
 We show that $\mathrm{Ad} U_1(D)$ is dense in $\mathrm{Aut}(D)$. Let $\alpha\in\mathrm{Aut}(D)$. Approximate a given finite test set by a
 canonical corner $pDp$. The projections $\alpha(p)$ and $p$ can be
 conjugated by a unitary in $1+D$. Indeed approximate $\alpha(p)$ by a
@@ -1274,6 +1281,7 @@ operations is closed in the corresponding permutation group, so $Q_B$ is
 Polish. Coefficient information is necessary even for some finite $K$-groups.
 
 \begin{theorem}\label{thm:cu-stable-general}
+\uses{def:strict-topology, def:multipliers}
  The total-$K$-theory homomorphism is a continuous
 open surjection 
 \begin{equation*}
@@ -1287,7 +1295,7 @@ where $q_B^*$ denotes pullback of the action.
 \end{theorem}
 
 \begin{proof}
-\uses{cor:cu-cuntz-stable, lem:cu-kernel, lem:cu-strict-ea}
+\uses{cor:cu-cuntz-stable, lem:cu-kernel, lem:cu-strict-ea, thm:brown-stable-isomorphism}
 Let 
 \begin{equation*}
 N_B=\overline{\{\mathrm{Ad} u:u\in U(M(B))\}}^{\,\text{point-norm}}.
@@ -1328,12 +1336,13 @@ the formula remains a pullback of $M(Q_B)$.
 \end{proof}
 
 \begin{lemma}[Strict multiplier unitaries]\label{lem:cu-strict-ea}
-\uses{def:ea}
+\uses{def:ea, def:strict-topology, def:multipliers}
  Let $A$ be a unital separable simple nuclear C*-algebra and put $B=A\otimes\mathcal{K}$. The group $U(M(B))$, equipped with
 the strict topology, is extremely amenable. In particular this applies when $B$ is a stable Kirchberg algebra.
 \end{lemma}
 
 \begin{proof}
+\uses{thm:finite-dimensional}
 The group is Polish. Nuclearity of $A$ is equivalent to the AF-property of $M(B)$ in the strict topology \cite[Theorem~3.3]{NgRuiz2012}: there is an
 increasing sequence of finite-dimensional unital C*-subalgebras $F_n\subset M(B)$ whose union is strictly dense. A Kaplansky-type density
 statement in the same paper \cite[Proposition~4.1(vi)]{NgRuiz2012} then makes $\bigcup_n U(F_n)$ strictly dense in $U(M(B))$.
@@ -1411,6 +1420,7 @@ may be interchanged.
 \end{corollary}
 
 \begin{proof}
+\uses{rem:cuntz-k-theory}
 Both cross-degree extension terms vanish. Restriction is a continuous
 bijection of Polish groups and hence a topological isomorphism.
 \end{proof}
@@ -1427,6 +1437,7 @@ quotient is trivial.
 \end{corollary}
 
 \begin{proof}
+\uses{rem:cuntz-k-theory}
 Use $K_0(\mathcal{O}_n)=\mathbb{Z}/(n-1)\mathbb{Z}$, $K_0(\mathcal{O}_\infty)=\mathbb{Z}$, and $K_1=0$ \cite{Cuntz1981}. Their automorphism groups
 are finite and equal to their own universal minimal flows. Table~\ref{eq:cu-cuntz} lists small cases.
 \end{proof}

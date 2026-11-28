@@ -846,7 +846,7 @@ always be restricted to its support and regarded as unital.
 :alt: Two Bratteli diagrams with their block sizes: in one every block grows, in the other a block of size 1 survives at every level
 :width: 100%
 
-Bratteli diagrams of two unital AF algebras $\overline{\bigcup_nF_n}$, where each $F_n$ has two matrix blocks, labelled by their sizes $d_{n,j}$; every edge has multiplicity one. (a) Every block grows, so by {prf:ref}`lem-un-block-growth` the algebra has no nonzero finite-dimensional representations. (b) A block of size $1$ survives at every level and receives an edge only from the block of size $1$ above it, so the projections onto it are compatible and give a one-dimensional representation. (Illustration added for the encyclopaedia.)
+Bratteli diagrams of two unital AF algebras $\overline{\bigcup_nF_n}$, where each $F_n$ has two matrix blocks, labelled by their sizes $d_{n,j}$; every edge has multiplicity one. (a) Every block grows, so by {prf:ref}`lem-un-block-growth` the algebra has no nonzero finite-dimensional representations. (b) A block of size $1$ survives at every level and receives an edge only from the block of size $1$ above it, so the projections onto it are compatible and give a one-dimensional representation. Panel (b) is the Bratteli diagram of the unitisation $\mathbb{C}1+\mathcal{K}$ of {prf:ref}`ex-af-examples`, drawn in [](#fig-bratteli-cs)(b) with its columns exchanged. (Illustration added for the encyclopaedia.)
 :::
 
 :::{prf:theorem}

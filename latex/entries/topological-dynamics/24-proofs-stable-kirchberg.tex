@@ -411,7 +411,7 @@ strict approximation. Its proof uses stable uniqueness and Haar
 concentration and does not depend on the present section.
 
 \begin{theorem}[Strict multiplier unitaries]\label{thm:st-multiplier-whirly}
-\uses{def:cu-definition-1, def:ea}
+\uses{def:cu-definition-1, def:ea, def:strict-topology, def:approximate-unit}
  If $B$ is unital, separable, simple, and
 nuclear, put $A=B\otimes\mathcal K$. The inclusion
 \[
@@ -455,11 +455,13 @@ multiplier group as a L\'evy group requires a separate construction.
 \end{remark}
 
 \begin{lemma}\label{lem:st-adjoint}
+\uses{def:strict-topology}
  The homomorphism $\operatorname{Ad}:U(M(A))_{\mathrm{strict}}\to\operatorname{Aut}(A)
 $ is continuous, and $N_A$ is closed and normal.
 \end{lemma}
 
 \begin{proof}
+\uses{prop:multiplier-extension}
 For unitaries $u,v$ and $a\in A$, 
 \begin{equation*}
 uau^*-vav^*=(u-v)au^*+va(u^*-v^*), 
@@ -484,7 +486,7 @@ with the quotient action.
 \end{theorem}
 
 \begin{proof}
-\uses{lem:st-adjoint, prop:st-transfer, thm:st-multiplier-whirly}
+\uses{lem:st-adjoint, prop:st-transfer, thm:st-multiplier-whirly, thm:brown-stable-isomorphism}
 Theorem~\ref{thm:st-multiplier-whirly} and Lemma~\ref{lem:st-adjoint} and the dense-image principle prove
 the first assertion. A stable Kirchberg algebra contains a nonzero
 projection $p$. Simplicity makes it full, and $B=pAp$ is unital, separable,
@@ -1119,12 +1121,14 @@ part of that theorem is used here.
 \end{proof}
 
 \begin{lemma}\label{lem:st-state-projections}
+\uses{def:hereditary}
  For every pure state $\varphi$ of $A$, there
 is an increasing projection approximate identity $(e_n)$ with $\varphi(e_n)=1
 $.
 \end{lemma}
 
 \begin{proof}
+\uses{thm:gns, thm:kadison-transitivity, thm:brown-stable-isomorphism, thm:real-rank-zero}
 Choose a nonzero projection $p\in A$. The irreducible GNS representation is
 faithful. Kadison unitary transitivity in $A^+$ therefore gives a unitary
 moving the cyclic vector into the range of $\pi_\varphi(p)$. Conjugating $p$
@@ -1142,6 +1146,7 @@ and every $e_n$ fixes the cyclic vector.
 \end{proof}
 
 \begin{lemma}\label{lem:st-stable-marked-inner}
+\uses{def:hereditary}
  Put 
 \begin{equation*}
 D_\varphi=\{a\in A:\varphi(aa^*)=\varphi(a^*a)=0\},\qquad  W^{(0)}=\{u\in
@@ -1151,7 +1156,7 @@ Then $L=\overline{\operatorname{Ad} W^{(0)}}$.
 \end{lemma}
 
 \begin{proof}
-\uses{lem:st-stable-u0-density, lem:st-state-projections}
+\uses{lem:st-stable-u0-density, lem:st-state-projections, thm:gns, thm:kadison-transitivity, thm:brown-stable-isomorphism}
 Fix $\alpha\in L$, a finite test set $F\subset A$, and a tolerance. Apply
 Property~1.2 of \cite{KishimotoOzawaSakai2003}, which holds for every $C^*$-algebra by
 Theorems~3.1 and~4.3 of that paper, to $(F,\varphi)$, obtaining additional tests and a
@@ -1179,13 +1184,14 @@ $, and its inclusion induces a $K_1$-isomorphism. Thus $[u_n]=0$ also in $K_1(D_
 \end{proof}
 
 \begin{theorem}\label{thm:st-stable-marked-kernel}
+\uses{def:hereditary}
  For every stable Kirchberg algebra $A$ and
 every pure state $\varphi$, the group $\operatorname{Aut}(A,\varphi)\cap N_A$ is whirly
 amenable.
 \end{theorem}
 
 \begin{proof}
-\uses{lem:st-stable-marked-inner, thm:st-v}
+\uses{lem:st-stable-marked-inner, thm:st-v, thm:gns, thm:kadison-transitivity, thm:brown-stable-isomorphism}
 Kadison transitivity makes \(D_\varphi\) nonzero, and simplicity
 makes this hereditary algebra full. It is \(\sigma\)-unital by
 separability. If it had an identity \(e\), its bidual support would be
@@ -1490,6 +1496,7 @@ restriction induces a topological isomorphism
 \end{lemma}
 
 \begin{proof}
+\uses{prop:unitisation}
 The scalar quotient $B^+\to\mathbb{C}$ is the unique character: every
 character restricts to either zero or a character on $B$, and the latter is
 excluded. Its kernel $B$ is therefore characteristic. Restriction is inverse
@@ -1858,7 +1865,7 @@ can be discarded in a fixed matrix corner.
 \end{remark}
 
 \begin{corollary}[Nuclearity of stabilisations of unital algebras]\label{cor:st-nuclearity}
-\uses{def:ea}
+\uses{def:ea, def:nuclear}
 Let \(B=A\otimes\mathcal K\), with \(A\) unital. The following are equivalent:
 \begin{enumerate}
 \item \(B\) is nuclear;
@@ -2001,6 +2008,7 @@ then by the generated closure. This support argument avoids intersections of
 arbitrarily many measurable sets of full measure.
 
 \begin{proposition}\label{prop:st-whirly}
+\uses{def:real-rank-zero}
  If $A$ is a separable stable $C^*$-algebra of real rank
 zero, then the norm group $V_A=U_1(A)_0$ is whirly.
 \end{proposition}
@@ -2038,6 +2046,7 @@ Theorem~\ref{thm:st-kernel-ea}.
 \end{remark}
 
 \begin{theorem}\label{thm:st-norm-dichotomy}
+\uses{def:real-rank-zero}
  Let $A$ be a separable stable $C^*$-algebra of
 real rank zero. The following are equivalent:
 

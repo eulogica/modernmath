@@ -13,7 +13,9 @@ linear orders on $\mathbb{N}$, viewed as a closed, hence compact, subset of
 $\{0,1\}^{\mathbb{N}\times\mathbb{N}}$. The group $S_\infty$ acts on
 $\mathrm{LO}(\mathbb{N})$ by transporting orders: $a\mathrel{(g\cdot{<})}b$ if
 and only if $g^{-1}(a)<g^{-1}(b)$. This makes $\mathrm{LO}(\mathbb{N})$ an
-$S_\infty$-flow.
+$S_\infty$-flow. For a group $G$, the left orders of $G$, the linear orders of
+the set $G$ invariant under left multiplication, form the space
+$\mathrm{LO}(G)$ of {prf:ref}`def-space-of-orders`.
 :::
 
 :::{figure} ../../figures/transported-order.svg

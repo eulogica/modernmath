@@ -167,6 +167,7 @@ is Lemma~\ref{lem:cu-hereditary}; the point here is its form for every
 unital Kirchberg algebra.
 
 \begin{lemma}\label{lem:un-hereditary}
+\uses{def:pure-state, def:hereditary, def:purely-infinite}
 The hereditary algebra \(D_\varphi\) is a full, nonunital, stable
 Kirchberg algebra, and
 \[
@@ -181,6 +182,7 @@ Furthermore, viewing \(D_\varphi^+=D_\varphi+\mathbb C1_A\) inside \(A\),
 \]
 \end{lemma}
 \begin{proof}
+\uses{thm:gns, thm:brown-stable-isomorphism}
 The algebra \(D_\varphi\) is hereditary. Kadison transitivity applied
 on a two-dimensional subspace gives a nonzero selfadjoint element
 annihilating \(\xi\), so \(D_\varphi\neq0\); simplicity makes it full.
@@ -268,7 +270,7 @@ The action \(N^0\curvearrowright S(A)\),
 proximal. Its pure states form a comeager orbit.
 \end{lemma}
 \begin{proof}
-\uses{lem:cu-glimm-avoid}
+\uses{lem:cu-glimm-avoid, lem:glimm-vector-states, thm:real-rank-zero}
 Fix \(\rho\in S(A)\), a pure state \(\sigma\), a finite subset \(F\)
 of the unit ball, and \(\varepsilon>0\). Pure-state excision
 \cite{AkemannAndersonPedersen1986} and real rank zero \cite[Theorem 1.2]{Zhang1992} give a nonzero proper projection \(p\)
@@ -703,6 +705,7 @@ positive neighbourhood tend to zero.
 \end{proof}
 
 \begin{lemma}[Growing block sizes]\label{lem:un-block-growth}
+\uses{def:af-algebra, def:representation}
 Let \(A=\overline{\bigcup_n F_n}\) be a unital AF algebra, with
 \(F_n\subseteq F_{n+1}\) finite dimensional and containing \(1_A\).
 Write \(F_n=\bigoplus_{j=1}^{k_n}M_{d_{n,j}}\).
@@ -713,6 +716,7 @@ and only if
 \]
 \end{lemma}
 \begin{proof}
+\uses{thm:finite-dimensional}
 A unital representation of \(A\) into \(M_d\) restricts to a unital
 representation of each \(F_n\), so at least one block of \(F_n\)
 has size at most \(d\).
@@ -733,12 +737,12 @@ always be restricted to its support and regarded as unital.
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=\linewidth]{bratteli}
-\caption{Bratteli diagrams of two unital AF algebras $\overline{\bigcup_nF_n}$, where each $F_n$ has two matrix blocks, labelled by their sizes $d_{n,j}$; every edge has multiplicity one. (a) Every block grows, so by Lemma~\ref{lem:un-block-growth} the algebra has no nonzero finite-dimensional representations. (b) A block of size $1$ survives at every level and receives an edge only from the block of size $1$ above it, so the projections onto it are compatible and give a one-dimensional representation. (Illustration added for the encyclopaedia.)}\label{fig:bratteli}
+\caption{Bratteli diagrams of two unital AF algebras $\overline{\bigcup_nF_n}$, where each $F_n$ has two matrix blocks, labelled by their sizes $d_{n,j}$; every edge has multiplicity one. (a) Every block grows, so by Lemma~\ref{lem:un-block-growth} the algebra has no nonzero finite-dimensional representations. (b) A block of size $1$ survives at every level and receives an edge only from the block of size $1$ above it, so the projections onto it are compatible and give a one-dimensional representation. Panel (b) is the Bratteli diagram of the unitisation $\mathbb{C}1+\mathcal{K}$ of Example~\ref{ex:af-examples}, drawn in Figure~\ref{fig:bratteli-cs}(b) with its columns exchanged. (Illustration added for the encyclopaedia.)}\label{fig:bratteli}
 \illustrates{lem:un-block-growth, thm:un-af-unitary}
 \end{figure}
 
 \begin{theorem}\label{thm:un-af-unitary}
-\uses{def:cu-definition-1, def:ea}
+\uses{def:cu-definition-1, def:ea, def:af-algebra}
 For a separable unital AF algebra \(A\), the following are equivalent:
 \begin{enumerate}
 \item \(A\) has no nonzero finite-dimensional representations;
@@ -748,7 +752,7 @@ For a separable unital AF algebra \(A\), the following are equivalent:
 \end{enumerate}
 \end{theorem}
 \begin{proof}
-\uses{lem:un-block-growth, lem:un-product-concentration}
+\uses{lem:un-block-growth, lem:un-product-concentration, thm:polar-decomposition}
 Choose \(F_n\) as in Lemma~\ref{lem:un-block-growth}. The compact groups
 \[
  K_n=U(F_n)\cong\prod_jU(d_{n,j})
@@ -805,7 +809,7 @@ amenable. If \(A\) has no nonzero finite-dimensional representations,
 that kernel is whirly amenable in the point-norm topology.
 \end{proposition}
 \begin{proof}
-\uses{prop:un-dynamical-inputs, thm:un-af-unitary}
+\uses{prop:un-dynamical-inputs, thm:un-af-unitary, cor:af-automorphisms, lem:close-projections}
 Represent \(K_0\)-classes by projections in matrix algebras over \(A\).
 Sufficiently close projections are equivalent, so their classes are
 locally constant under point-norm changes in the automorphism.
@@ -872,6 +876,7 @@ distinct positive integers. Then
 topologically, and in particular \(\operatorname{Aut}(A)\) is compact.
 \end{lemma}
 \begin{proof}
+\uses{cor:automorphisms-compacts}
 An automorphism permutes isomorphic simple summands. On each
 matrix summand it is inner, with unitary implementer unique up
 to a scalar. This gives the indicated continuous isomorphism;
@@ -938,6 +943,7 @@ has a continuous surjection onto \(\operatorname{PU}(d)\).
 In particular \(N_A\) is not extremely amenable.
 \end{proposition}
 \begin{proof}
+\uses{cor:functional-calculus, thm:quotients-cs}
 Every inner automorphism preserves \(I=\ker\pi\).
 A point-norm limit of inner automorphisms, and its inverse, preserve
 \(I\), so every element of \(N_A\) induces an automorphism of \(A/I\).
@@ -965,6 +971,7 @@ The function group has the uniform topology, and the homeomorphism
 group has the compact-open topology.
 \end{proposition}
 \begin{proof}
+\uses{cor:automorphisms-compacts}
 The action of an automorphism on the centre \(C(X)\) specifies a
 homeomorphism. After composing with its inverse action on the base,
 the automorphism acts fiberwise by a continuous map

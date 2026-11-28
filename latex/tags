@@ -1240,3 +1240,15 @@
 403O rem:cuntz-nuclear
 00EB sec:modernmath
 108X sec:groups-and-actions
+403P cor:automorphisms-compacts
+403Q lem:glimm-vector-states
+403R lem:close-projections
+403S thm:af-approximately-inner
+403T cor:af-automorphisms
+403U def:strict-topology
+403V prop:multiplier-extension
+403W def:stable-isomorphism
+403X thm:brown-stable-isomorphism
+403Y rem:cuntz-k-theory
+403Z def:real-rank-zero
+4040 thm:real-rank-zero

@@ -6,13 +6,14 @@ every $a$), are Polish groups. For Kirchberg algebras and AF algebras their
 universal minimal flows reduce to classification invariants, because a large
 normal subgroup of approximately inner automorphisms is extremely amenable
 and can be divided out (Proposition~\ref{prop:ea-normal}). A \emph{Kirchberg
-algebra} is a separable, simple, nuclear, purely infinite C*-algebra. The
+algebra} is a non-zero separable, simple, nuclear, purely infinite C*-algebra
+(see Definition~\ref{def:nuclear} and Definition~\ref{def:purely-infinite}). The
 results in this section are taken from preprints of the editor posted on
 Zenodo \cite{LupiniCuntz2026,LupiniStable2026,LupiniUnital2026}; they have
 not been refereed.
 
 \begin{theorem}[Lupini \cite{LupiniCuntz2026}]\label{thm:lupini-cuntz}
-\uses{def:ea, prop:coprecompact-ea}
+\uses{def:ea, prop:coprecompact-ea, def:cuntz-algebra, def:pure-state, def:state, def:stable-isomorphism, prop:unitisation}
 Let $\mathcal{O}_2$ be the Cuntz algebra, $\mathcal{K}$ the algebra of
 compact operators and $D=\mathcal{O}_2\otimes\mathcal{K}$, with minimal
 unitisation $D^+$.
@@ -48,7 +49,7 @@ co-precompact subgroup whose completion is the whole state space.
 \end{remark}
 
 \begin{theorem}[Lupini \cite{LupiniStable2026,LupiniCuntz2026}]\label{thm:lupini-stable}
-\uses{prop:ea-normal}
+\uses{prop:ea-normal, def:multipliers, def:nuclear, def:purely-infinite, def:stable-isomorphism}
 Let $A$ be a stable Kirchberg algebra, and let $N_A$ be the closure in
 $\mathrm{Aut}(A)$ of the automorphisms $\mathrm{Ad}(u)$, for $u$ a unitary of
 the multiplier algebra of $A$.
@@ -79,7 +80,7 @@ criterion, which is proved in \cite{LupiniStable2026}.
 The proof is in Section~\ref{sec:proofs-stable-kirchberg}.
 
 \begin{example}\label{ex:lupini-stable-cuntz}
-\uses{thm:lupini-stable}
+\uses{thm:lupini-stable, rem:cuntz-k-theory}
 For $2\leq n<\infty$, the stabilised Cuntz algebra $\mathcal{O}_n\otimes\mathcal{K}$
 satisfies the UCT, with $K_0=\mathbb{Z}/(n-1)$ and $K_1=0$. When $K_1(A)=0$
 the total K-theory quotient reduces to $\mathrm{Aut}(K_0(A))$, so
@@ -112,7 +113,7 @@ homeomorphisms of $X$.
 The proof is in Section~\ref{sec:proofs-stable-kirchberg}.
 
 \begin{theorem}[Lupini \cite{LupiniStable2026}]\label{thm:lupini-stable-norm}
-\uses{prop:ea-normal}
+\uses{prop:ea-normal, def:nuclear, def:stable-isomorphism, prop:unitisation}
 Let $C$ be a unital C*-algebra, let $B=C\otimes\mathcal{K}$, with minimal
 unitisation $B^+$, and give $U(B^+)$ the norm topology. Then $U(B^+)$ is
 amenable if and only if $B$ is nuclear. If $C$ is nuclear, then
@@ -127,7 +128,7 @@ $M(U((\mathcal{O}_n\otimes\mathcal{K})^+))\cong\mathbb{T}$ for every $n$.
 The proof is in Section~\ref{sec:proofs-stable-kirchberg}.
 
 \begin{theorem}[Lupini \cite{LupiniUnital2026}]\label{thm:lupini-unital}
-\uses{prop:ea-normal}
+\uses{prop:ea-normal, def:state, def:nuclear, def:purely-infinite}
 Let $A$ be a unital Kirchberg algebra, let $N^0_A$ be the closure of the
 group of automorphisms $\mathrm{Ad}(u)$ with $u$ in the identity component
 of the unitary group of $A$, and let $q\colon\mathrm{Aut}(A)\to
@@ -144,13 +145,14 @@ fixing the class of the unit, with the topology of pointwise convergence.
 The proof is in Section~\ref{sec:proofs-unital-kirchberg-af}.
 
 \begin{theorem}[Lupini \cite{LupiniUnital2026}]\label{thm:lupini-af}
-\uses{prop:ea-normal}
+\uses{prop:ea-normal, def:af-algebra, def:dimension-group, cor:af-automorphisms, cor:automorphisms-compacts}
 Let $A$ be a separable unital AF algebra with no nonzero finite-dimensional
 representations, and let $\Gamma_A$ be the group of automorphisms of the
 scaled dimension group $(K_0(A),K_0(A)^+,[1_A])$, with the topology of
 pointwise convergence. Then the closure of the group of inner automorphisms of
 $A$ is extremely amenable, and $M(\mathrm{Aut}(A))$ is $M(\Gamma_A)$ with
-$\mathrm{Aut}(A)$ acting through $\alpha\mapsto K_0(\alpha)$. This applies to
+$\mathrm{Aut}(A)$ acting through $\alpha\mapsto K_0(\alpha)$
+(Corollary~\ref{cor:af-automorphisms}). This applies to
 every infinite-dimensional simple separable unital AF algebra. The hypothesis
 on representations cannot be dropped: for the matrix algebra $M_d(\mathbb{C})$
 with $d\geq2$ the group $\Gamma_A$ is trivial, while $\mathrm{Aut}(A)$ is the
@@ -169,7 +171,7 @@ C*-algebra $A$: then $\mathrm{Aut}(A)=N^0_A$ and
 $M(\mathrm{Aut}(A))\cong S(A)$. For separable stable AF algebras $B$, the map
 $\mathrm{Aut}(B)\to\mathrm{Aut}(K_0(B),K_0(B)^+)$ is continuous, open and
 surjective with extremely amenable kernel, so $M(\mathrm{Aut}(B))$ is again
-computed from the ordered $K_0$-group \cite{LupiniStable2026}. The proofs give more
+computed from the ordered $K_0$-group \cite{LupiniStable2026}; see also Corollary~\ref{cor:af-automorphisms}. The proofs give more
 \cite{LupiniUnital2026}. In the AF case the unitary group, in the norm
 topology, and the inner automorphism group are \emph{whirly amenable}, a
 property stronger than extreme amenability. In the Kirchberg case $N^0_A$ is

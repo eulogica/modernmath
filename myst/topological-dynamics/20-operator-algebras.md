@@ -7,7 +7,8 @@ every $a$), are Polish groups. For Kirchberg algebras and AF algebras their
 universal minimal flows reduce to classification invariants, because a large
 normal subgroup of approximately inner automorphisms is extremely amenable
 and can be divided out ({prf:ref}`prop-ea-normal`). A *Kirchberg
-algebra* is a separable, simple, nuclear, purely infinite C*-algebra. The
+algebra* is a non-zero separable, simple, nuclear, purely infinite C*-algebra
+(see {prf:ref}`def-nuclear` and {prf:ref}`def-purely-infinite`). The
 results in this section are taken from preprints of the editor posted on
 Zenodo {cite}`LupiniCuntz2026,LupiniStable2026,LupiniUnital2026`; they have
 not been refereed.
@@ -164,7 +165,8 @@ representations, and let $\Gamma_A$ be the group of automorphisms of the
 scaled dimension group $(K_0(A),K_0(A)^+,[1_A])$, with the topology of
 pointwise convergence. Then the closure of the group of inner automorphisms of
 $A$ is extremely amenable, and $M(\mathrm{Aut}(A))$ is $M(\Gamma_A)$ with
-$\mathrm{Aut}(A)$ acting through $\alpha\mapsto K_0(\alpha)$. This applies to
+$\mathrm{Aut}(A)$ acting through $\alpha\mapsto K_0(\alpha)$
+({prf:ref}`cor-af-automorphisms`). This applies to
 every infinite-dimensional simple separable unital AF algebra. The hypothesis
 on representations cannot be dropped: for the matrix algebra $M_d(\mathbb{C})$
 with $d\geq2$ the group $\Gamma_A$ is trivial, while $\mathrm{Aut}(A)$ is the
@@ -184,7 +186,7 @@ C*-algebra $A$: then $\mathrm{Aut}(A)=N^0_A$ and
 $M(\mathrm{Aut}(A))\cong S(A)$. For separable stable AF algebras $B$, the map
 $\mathrm{Aut}(B)\to\mathrm{Aut}(K_0(B),K_0(B)^+)$ is continuous, open and
 surjective with extremely amenable kernel, so $M(\mathrm{Aut}(B))$ is again
-computed from the ordered $K_0$-group {cite}`LupiniStable2026`. The proofs give more
+computed from the ordered $K_0$-group {cite}`LupiniStable2026`; see also {prf:ref}`cor-af-automorphisms`. The proofs give more
 {cite}`LupiniUnital2026`. In the AF case the unitary group, in the norm
 topology, and the inner automorphism group are *whirly amenable*, a
 property stronger than extreme amenability. In the Kirchberg case $N^0_A$ is
