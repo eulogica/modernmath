@@ -103,7 +103,7 @@ repository's build there (custom domain modernmath.com, HTTPS by GitHub):
 
 The Modern Math archive (the Zenodo catalog at modern-math.org, a Node app on Vercel
 built from `eulogica/modern-math`) goes offline; the deposits stay on Zenodo. Its last
-state is kept under the tag `archive-final` of that repository, which becomes
+state stays in the history of that repository (commit 6fd5ad5 on `main`), which becomes
 `eulogica/modernmath-redirects`: a Vercel project with no build and no server code,
 only a list of permanent (301) redirects in `vercel.json`, keeping the path.
 
@@ -187,7 +187,7 @@ statement and attribution checked against the full text of the work cited.
 Until step 5.1 nothing live has changed. After it: revert the merges on `main`, put
 the custom domains back in the Pages settings, rename the repositories back, and
 restore the DNS records of the former domains. The archive app can be restored from
-the tag `archive-final`.
+commit 6fd5ad5 of `eulogica/modern-math`.
 
 ## Superseded
 
