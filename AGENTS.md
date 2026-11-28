@@ -191,7 +191,7 @@ this table.
   entry keep the same file name. The workflow runs `myst/tools/site_map.py` at
   the same point, then restores the MyST files, so the Sphinx check sees them
   as they are in the repository.
-* **Every push to `main` is published** at <https://topologicaldynamics.org>
+* **Every push to `main` is published** at <https://modernmath.com/topological-dynamics>
   (mystmd build at the root, LaTeX build at `/latex/`). Work on a branch and
   open a pull request; the build workflow in `.github/workflows/build.yml` must
   pass before merging.

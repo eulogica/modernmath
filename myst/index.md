@@ -16,12 +16,12 @@ is meant to grow: entries are added and revised over time. Hover over a
 reference to a definition or theorem to preview it.
 
 The same entries are also available in a
-[LaTeX version](https://topologicaldynamics.org/latex/), with a permanent tag
+[LaTeX version](https://modernmath.com/topological-dynamics/latex/), with a permanent tag
 for every statement, a dependency graph and a PDF. The
-[interactive proof tree](https://topologicaldynamics.org/proof-tree/) draws
+[interactive proof tree](https://modernmath.com/topological-dynamics/proof-tree/) draws
 every statement with what it rests on; selecting a result shows its
 statement, its proof and its proof tree. The
-[proof trees of the main results](https://topologicaldynamics.org/proof-tree/main/),
+[proof trees of the main results](https://modernmath.com/topological-dynamics/proof-tree/main/),
 the theorems that no other statement uses, are collected on one page.
 
 % map-of-the-encyclopaedia

@@ -1,9 +1,9 @@
 # Topological dynamics of topological groups
 
-**Website: <https://topologicaldynamics.org>** (MyST version; the LaTeX version
-is at <https://topologicaldynamics.org/latex/>, the interactive proof tree of
-all statements at <https://topologicaldynamics.org/proof-tree/>, and the proof
-trees of the main results at <https://topologicaldynamics.org/proof-tree/main/>).
+**Website: <https://modernmath.com/topological-dynamics>** (MyST version; the LaTeX version
+is at <https://modernmath.com/topological-dynamics/latex/>, the interactive proof tree of
+all statements at <https://modernmath.com/topological-dynamics/proof-tree/>, and the proof
+trees of the main results at <https://modernmath.com/topological-dynamics/proof-tree/main/>).
 Every page links to its source file in this repository. To propose a change,
 see [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -54,7 +54,8 @@ myst build --html            # static site in myst/_build/html
 ```
 
 The GitHub workflow builds everything on every push and publishes the `main`
-branch to <https://topologicaldynamics.org> through GitHub Pages: the mystmd
+branch to <https://modernmath.com/topological-dynamics> through GitHub Pages and the ModernMath site
+(repository `eulogica/modern-math`): the mystmd
 build at the root and the LaTeX build under `/latex/`.
 
 ## Contributing

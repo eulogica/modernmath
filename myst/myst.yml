@@ -46,6 +46,9 @@ project:
     - bibliography.md
 site:
   template: book-theme
+  nav:
+    - title: ModernMath
+      url: https://modernmath.com
   options:
     # The editor's mark, from https://logicartificialis.org (see ../images/logicartificialis).
     logo: ../images/logicartificialis/mark.svg
