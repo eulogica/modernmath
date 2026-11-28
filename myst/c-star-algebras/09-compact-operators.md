@@ -87,6 +87,7 @@ is unital (Theorem III.1.1 of {cite}`Davidson1996`). Every unital $*$-homomorphi
 between two such algebras is determined, up to unitary equivalence, by the
 matrix of multiplicities with which each summand of the first is embedded in
 each summand of the second (Lemma III.2.1 of {cite}`Davidson1996`).
+Compare the Wedderburn–Molien theorem, {prf:ref}`cor-wedderburn-algebras`.
 :::
 
 :::{prf:proposition}
@@ -105,6 +106,7 @@ Every automorphism of $M_n$ has the form $\mathrm{Ad}\,u\colon a\mapsto
 uau^*$ for a unitary $u$ in $M_n$, and every automorphism of $\mathcal{K}$ has
 the form $\mathrm{Ad}\,U$ for a unitary $U$ in $B(\ell^2)$
 (Lemma V.6.1 of {cite}`Davidson1996`).
+Compare the Skolem–Noether theorem, {prf:ref}`thm-skolem-noether`.
 :::
 
 :::{prf:proof}

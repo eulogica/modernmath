@@ -91,6 +91,7 @@ exists.
 
 The only simple abelian unital Banach algebra is $\mathbb{C}$
 (Theorem I.2.4 of {cite}`Davidson1996`).
+Compare {prf:ref}`rem-frobenius-analogues`.
 :::
 
 :::{prf:definition} Maximal ideal space and Gelfand transform

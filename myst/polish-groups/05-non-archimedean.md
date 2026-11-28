@@ -69,6 +69,7 @@ closed subgroups, quotients by closed normal subgroups and countable products
 $H$ is a closed normal subgroup of a Polish group $G$, then $G$ is
 non-Archimedean if and only if $H$ and $G/H$ are
 (Exercise 2.4.1 of {cite}`Gao2009`).
+Compare [](#sec-categories-abelian-groups).
 :::
 
 :::{prf:example}

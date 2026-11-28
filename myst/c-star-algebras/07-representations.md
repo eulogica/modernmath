@@ -45,6 +45,7 @@ and every $\varepsilon>0$ there is $a\in A$ such that $\pi(a)|_K=T|_K$ and
 $\|a\|<\|T\|+\varepsilon$ (Theorem I.9.4 of {cite}`Davidson1996`). Davidson
 attributes the theorem to Kadison
 (Chapter I, Notes and Remarks of {cite}`Davidson1996`).
+Compare the Jacobson density theorem, {prf:ref}`thm-jacobson-density`.
 :::
 
 :::{prf:proof}

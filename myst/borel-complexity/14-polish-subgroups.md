@@ -168,6 +168,7 @@ dense subgroup, and the sequence reaches $H$ at a countable stage
 rank* of $H$ in $G$, written $\operatorname{rank}_{\mathrm{Sol}}(H,G)$
 (Section 4 of {cite}`LupiniPolishSubgroups2026`). The Solecki subgroups were also
 studied in {cite}`Solecki2009,FarahSolecki2006`.
+Compare {prf:ref}`rem-solecki-subfunctors`.
 :::
 
 :::{prf:theorem} Minimality of the Solecki subgroups

@@ -110,6 +110,7 @@ isomorphic if and only if $\delta(A)=\delta(B)$
 :label: cor-uhf-simple
 
 UHF algebras are simple (Corollary III.5.3 of {cite}`Davidson1996`).
+Compare {prf:ref}`ex-non-artinian-simple`.
 :::
 
 :::{prf:definition} Dimension group
@@ -147,6 +148,7 @@ dimension groups $K_0(A)\to K_0(B)$ is induced by a $*$-isomorphism of $A$
 onto $B$ (Theorem IV.4.3 of {cite}`Davidson1996`). If
 $A=\overline{\bigcup_nA_n}$, then $K_0(A)$ is the inductive limit of the
 groups $K_0(A_n)\cong\mathbb{Z}^{k_n}$ (Theorem IV.3.3 of {cite}`Davidson1996`).
+Compare {prf:ref}`rem-unit-regular-k0`.
 :::
 
 :::{prf:theorem}

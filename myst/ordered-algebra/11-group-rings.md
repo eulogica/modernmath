@@ -16,6 +16,7 @@ the free left $R$-module with basis $G$, with the multiplication
 $\bigl(\sum_ir_ig_i\bigr)\bigl(\sum_js_jh_j\bigr)=\sum_{i,j}r_is_j\,g_ih_j$. A
 *trivial unit* of $RG$ is an element $rg$ with $r$ a unit of $R$ and
 $g\in G$ (Section 1.8 of {cite}`ClayRolfsen2016`).
+For group rings over fields see also {prf:ref}`thm-maschke`, {prf:ref}`prop-infinite-group-ring` and {prf:ref}`thm-rickart`.
 :::
 
 :::{prf:example}
@@ -75,4 +76,5 @@ by automorphisms of $F$ (Chapter VIII, Section 5 of {cite}`Fuchs1963`).
 The group ring of an ordered group over a division ring embeds in a division
 ring (Chapter VIII, Corollary 13 of {cite}`Fuchs1963`). Fuchs attributes this to
 Mal'cev and to B. H. Neumann.
+Compare {prf:ref}`cor-ore-domain`.
 :::

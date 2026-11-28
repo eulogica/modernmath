@@ -151,4 +151,5 @@ universal representation (Section I.9 of {cite}`Davidson1996`).
 C*-algebras are semisimple: the intersection of the kernels of all
 algebraically irreducible representations is $\{0\}$
 (Corollary I.9.13 of {cite}`Davidson1996`).
+Here *semisimple* means J-semisimple in the sense of {prf:ref}`def-j-semisimple` (see {prf:ref}`rem-semisimple-terminology`).
 :::

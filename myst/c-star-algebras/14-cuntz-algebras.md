@@ -152,6 +152,7 @@ so have purely infinite simple C*-algebras
 the equivalence of these conditions are due to Brown and Pedersen, and the
 real rank zero of purely infinite simple C*-algebras to Zhang
 (Chapter V, Notes and Remarks of {cite}`Davidson1996`).
+Compare {prf:ref}`rem-regular-exchange`.
 :::
 
 :::{prf:remark}

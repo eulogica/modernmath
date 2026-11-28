@@ -81,6 +81,7 @@ If $g_1,\dots,g_n\geq1$ and $1\leq f\leq g_1\cdots g_n$, then
 $f=f_1\cdots f_n$ for some $f_j$ with $1\leq f_j\leq g_j$
 (Lemma 2.3.10 of {cite}`Glass1999`), which Glass calls the Riesz interpolation
 property.
+Compare {prf:ref}`rem-unit-regular-k0`.
 :::
 
 :::{prf:lemma}
