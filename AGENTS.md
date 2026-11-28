@@ -1,5 +1,14 @@
 # Instructions for authors and AI agents
 
+> **This repository is becoming ModernMath (28 November 2026).** The five wikis
+> (topological dynamics, Borel complexity, Polish groups, ordered algebraic structures,
+> C*-algebras) are being merged into ModernMath, a living, hypertextual encyclopaedia of
+> modern mathematics at modernmath.com; this wiki becomes its part "Topological dynamics". The
+> merge is on the branch `modernmath` of this repository, which will be renamed
+> `eulogica/modernmath`. Do not add or change entries on `main`: work on `modernmath`, in
+> `latex/entries/topological-dynamics/` and `myst/topological-dynamics/`, after reading MERGE-PLAN.md and AGENTS.md
+> there. Changes made on `main` after this notice are not carried over.
+
 This file is the shared brief for anyone, human or AI, who edits this
 repository: Claude, Codex, Copilot, Cursor, Gemini or a coauthor. Read it before
 changing anything. (CLAUDE.md and similar files should simply point here.)
