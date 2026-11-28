@@ -34,6 +34,8 @@ The parts, their folders and their tag blocks are listed in
 | C*-algebras | `c-star-algebras` | `4` |
 | Banach spaces | `banach-spaces` | `5` |
 | Category theory | `category-theory` | `6` |
+| Topological algebra | `topological-algebra` | `7` |
+| Noncommutative algebra | `noncommutative-algebra` | `8` |
 
 A part owns these files, and only work on that part changes them:
 

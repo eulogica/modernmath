@@ -9,8 +9,8 @@ this repository. To propose a change, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 A living, hypertextual encyclopaedia of modern mathematics. Editor:
 LogicArtificialis. Its parts are topological dynamics, Borel complexity, Polish
-groups, ordered algebraic structures and C*-algebras; Banach spaces and category
-theory are in preparation. **Prototype**: the seed entries were drafted with AI
+groups, ordered algebraic structures and C*-algebras; Banach spaces, category
+theory, topological algebra and noncommutative algebra are in preparation. **Prototype**: the seed entries were drafted with AI
 assistance from the cited literature and still await expert review. ModernMath
 was formed on 28 November 2026 by merging five wikis, one per part (MERGE-PLAN.md).
 

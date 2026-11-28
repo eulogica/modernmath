@@ -2,7 +2,8 @@
 
 ModernMath is the encyclopaedia. The five wikis (topological dynamics, Borel
 complexity, Polish groups, ordered algebraic structures, C*-algebras) become its
-parts, and Banach spaces and category theory join as new parts. This file is the
+parts, and Banach spaces, category theory, topological algebra and noncommutative
+algebra join as new parts. This file is the
 plan and the record of the merge; it is kept until the switch-over is done.
 
 ## Names
@@ -29,6 +30,8 @@ The word "encyclopaedia" appears only in the subtitle.
 | C*-algebras | `c-star-algebras` | `4…` | cstaralgebras-encyclopaedia | cstaralgebras.org |
 | Banach spaces | `banach-spaces` | `5…` | (none yet) | banachspaces.org |
 | Category theory | `category-theory` | `6…` | (none yet) | categorytheory.info |
+| Topological algebra | `topological-algebra` | `7…` | (none) | (none) |
+| Noncommutative algebra | `noncommutative-algebra` | `8…` | (none) | (none) |
 
 The order of the parts is provisional; Jeff may propose another (see W5).
 

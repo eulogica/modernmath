@@ -44,6 +44,8 @@ PARTS = [
     ("c-star-algebras", "C*-algebras", 4),
     ("banach-spaces", "Banach spaces", 5),
     ("category-theory", "Category theory", 6),
+    ("topological-algebra", "Topological algebra", 7),
+    ("noncommutative-algebra", "Noncommutative algebra", 8),
 ]
 BLOCK = {slug: block for slug, _, block in PARTS}
 PART_TITLE = {slug: title for slug, title, _ in PARTS}
