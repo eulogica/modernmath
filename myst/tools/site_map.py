@@ -51,6 +51,7 @@ MYST = Path(__file__).resolve().parent.parent
 ROOT = MYST.parent
 sys.path.insert(0, str(ROOT / "latex" / "tools"))
 import site_map  # noqa: E402  (latex/tools/site_map.py)
+import layout  # noqa: E402  (latex/tools/layout.py)
 
 SITE = "https://topologicaldynamics.org"
 MARK = "% map-of-the-encyclopaedia"
@@ -61,8 +62,8 @@ OPTION = re.compile(r"^:(\w+):\s*(.*)$")
 ABBR = {"definition": "Def.", "theorem": "Thm.", "proposition": "Prop.", "corollary": "Cor.",
         "lemma": "Lem.", "conjecture": "Conj.", "example": "Ex.", "remark": "Rem."}
 LONGEST = 12  # longer lists end with a link to the tag page
-BIBLIOGRAPHY = "- ../references.bib"
-PLAIN_BIBLIOGRAPHY = Path(tempfile.gettempdir()) / "topdyn-encyclopaedia-references.bib"
+BIBLIOGRAPHY = re.compile(r"^(\s*)- \.\./references/([\w-]+)\.bib$", re.M)
+PLAIN_BIBLIOGRAPHY = Path(tempfile.gettempdir()) / "modernmath-references"
 
 
 def myst_label(label):
@@ -165,8 +166,8 @@ def annotate(path, ctx):
     lines = path.read_text().split("\n")
     if DONE in lines:
         return 0, 0, []
-    proofs = list(ctx.proofs.get(path.stem, []))
-    fold = path.stem in ctx.fold
+    proofs = list(ctx.proofs.get(layout.stem_of_myst(path), []))
+    fold = layout.stem_of_myst(path) in ctx.fold
     out, numbered, linked, missing = [], 0, 0, []
     i = 0
     while i < len(lines):
@@ -226,7 +227,7 @@ def annotate(path, ctx):
                 out += [""] + ctx.block(label)
                 linked += 1
         i = end + 1
-    proved = ctx.proved_block(path.stem)
+    proved = ctx.proved_block(layout.stem_of_myst(path))
     if proved:
         # Before the first subsection (and the label line above its heading).
         k = next((n for n, line in enumerate(out) if line.startswith("## ")), len(out))
@@ -236,14 +237,14 @@ def annotate(path, ctx):
     out += ["", DONE]
     path.write_text("\n".join(out))
     if proofs:
-        missing.append(f"{len(proofs)} LaTeX proofs of {path.stem} without a MyST twin")
+        missing.append(f"{len(proofs)} LaTeX proofs of {layout.stem_of_myst(path)} without a MyST twin")
     return numbered, linked, missing
 
 
 def check_proofs(path, ctx):
     """The proof labels taken from the LaTeX twins, against the MyST text: each MyST
     proof should follow its statement or name it in its title."""
-    lines, expected = path.read_text().split("\n"), list(ctx.proofs.get(path.stem, []))
+    lines, expected = path.read_text().split("\n"), list(ctx.proofs.get(layout.stem_of_myst(path), []))
     last, odd = None, []
     for k, line in enumerate(lines):
         m = DIRECTIVE.match(line)
@@ -258,7 +259,7 @@ def check_proofs(path, ctx):
             first = next((x for x in lines[k + 1:k + 6] if x.strip() and not OPTION.match(x)), "")
             named = re.findall(r"prf:ref\}`([^`<]+)`", m.group(2) + " " + first.split(".*")[0])
             if target != last and myst_label(target) not in [n.strip() for n in named]:
-                odd.append(f"{path.stem}: proof of {target} follows {last}")
+                odd.append(f"{layout.stem_of_myst(path)}: proof of {target} follows {last}")
     return odd
 
 
@@ -278,21 +279,28 @@ def plain_titles(paths):
 
 
 def plain_bibliography():
-    """Point the build at a copy of references.bib with its maths in Unicode."""
+    """Point the build at copies of the .bib files with their maths in Unicode."""
     yml = MYST / "myst.yml"
     text = yml.read_text()
-    if BIBLIOGRAPHY not in text:
+    if not BIBLIOGRAPHY.search(text):
         return False
-    PLAIN_BIBLIOGRAPHY.write_text(
-        site_map.untex((ROOT / "references.bib").read_text(), superscripts=False))
-    yml.write_text(text.replace(BIBLIOGRAPHY, f"- {PLAIN_BIBLIOGRAPHY}", 1))
+    PLAIN_BIBLIOGRAPHY.mkdir(exist_ok=True)
+
+    def plain(m):
+        name = m.group(2)
+        copy = PLAIN_BIBLIOGRAPHY / f"{name}.bib"
+        copy.write_text(site_map.untex((ROOT / "references" / f"{name}.bib").read_text(),
+                                       superscripts=False))
+        return f"{m.group(1)}- {copy}"
+    yml.write_text(BIBLIOGRAPHY.sub(plain, text))
     return True
 
 
 def main():
     src = site_map.read(ROOT / "latex")
     ctx = Context(src)
-    entries = sorted((MYST / "entries").glob("*.md"))
+    entries = [ROOT / layout.myst_rel(s) for s in layout.stems() if not layout.is_intro(s)]
+    intros = [ROOT / layout.myst_rel(s) for s in layout.stems() if layout.is_intro(s) and s != layout.FRONT]
     odd = [x for path in entries for x in check_proofs(path, ctx)]
     total_n = total_l = 0
     missing = []
@@ -314,17 +322,17 @@ def main():
     text = index.read_text()
     if MARK in text:
         data = json.dumps({"data": site_map.map_data(src, "myst")}, ensure_ascii=False)
-        block = ("## Map of the encyclopaedia\n\n"
+        block = ("## Map of ModernMath\n\n"
                  ":::{anywidget} ./widgets/encyclopaedia-map.mjs\n"
                  ":class: col-page-right\n" + data + "\n:::")
         index.write_text(text.replace(MARK, block, 1))
         print("Drew the map of the encyclopaedia in index.md")
 
-    titles = plain_titles([index] + entries)
+    titles = plain_titles([index] + intros + entries)
     if titles:
         print("Wrote the maths in Unicode in the titles:", "; ".join(titles))
     if plain_bibliography():
-        print(f"The build reads the bibliography with its maths in Unicode, from {PLAIN_BIBLIOGRAPHY}")
+        print(f"The build reads the bibliography with its maths in Unicode, from {PLAIN_BIBLIOGRAPHY}/")
 
 
 if __name__ == "__main__":

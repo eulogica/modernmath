@@ -1,0 +1,146 @@
+\section{Borel reducibility}\label{sec:borel-reducibility}
+
+A classification problem asks for invariants that determine the objects of
+some kind up to some notion of equivalence. When the objects form a standard
+Borel space and the equivalence is a definable equivalence relation, Borel
+reductions compare the difficulty of such problems: a Borel reduction of $E$ to
+$F$ turns any complete invariants for $F$ into complete invariants for $E$. The
+quotient $X/E$ is then said to have Borel cardinality at most that of $Y/F$.
+
+\begin{definition}[Reductions and embeddings]\label{def:borel-reduction}
+\uses{def:standard-borel}
+Let $E$ and $F$ be equivalence relations on standard Borel spaces $X$ and $Y$.
+A \emph{reduction} of $E$ to $F$ is a map $f\colon X\to Y$ such that
+$x_1\mathrel{E}x_2\iff f(x_1)\mathrel{F}f(x_2)$ for all $x_1,x_2\in X$; it is
+an \emph{embedding} if it is injective. Write $E\leq_BF$ if there is a Borel
+reduction of $E$ to $F$, and $E\sqsubseteq_BF$ if there is a Borel embedding.
+For Polish spaces, $E\leq_cF$ and $E\sqsubseteq_cF$ denote the existence of a
+continuous reduction and a continuous embedding. Write $E\sim_BF$ if
+$E\leq_BF$ and $F\leq_BE$, and $E<_BF$ if $E\leq_BF$ and $F\not\leq_BE$
+\cite[Definitions~5.1.1--5.1.4]{Gao2009}.
+\end{definition}
+
+\begin{remark}\label{rem:borel-cardinality}
+\uses{def:borel-reduction}
+A reduction of $E$ to $F$ induces an injection of $X/E$ into $Y/F$, so
+$E\leq_BF$ means that there is such an injection with a Borel lifting. This is
+why $\leq_B$ is read as a comparison of the Borel cardinalities of the
+quotients \cite{AdamsKechris2000}.
+\end{remark}
+
+\begin{definition}[Identity relations]\label{def:identity-relation}
+\uses{def:borel-reduction}
+For a set $X$, $\mathrm{id}(X)=\{(x,y)\in X\times X : x=y\}$ is the identity
+relation on $X$ \cite[Definition~5.1.10]{Gao2009}. For $1\leq n\leq\omega$,
+$\mathrm{id}(n)$ denotes the identity relation on a set with $n$ elements.
+\end{definition}
+
+\begin{proposition}\label{prop:perfectly-many-classes}
+\uses{def:identity-relation, thm:isomorphism-theorem}
+Let $E$ be an equivalence relation on a Polish space $X$. The following are
+equivalent \cite[Proposition~5.1.12]{Gao2009}.
+\begin{enumerate}
+\item There is a perfect set $A\subseteq X$ such that distinct points of $A$
+  are not $E$-equivalent (\emph{$E$ has perfectly many classes}).
+\item $\mathrm{id}(Y)\leq_BE$ for some uncountable Polish space $Y$.
+\item $\mathrm{id}(Y)\leq_BE$ for every Polish space $Y$.
+\item $\mathrm{id}(2^{\mathbb{N}})\leq_BE$.
+\end{enumerate}
+\end{proposition}
+
+\begin{definition}[Smooth equivalence relations]\label{def:smooth}
+\uses{def:identity-relation}
+An equivalence relation $E$ on a standard Borel space is \emph{smooth}, or
+\emph{concretely classifiable}, if $E\leq_B\mathrm{id}(2^{\mathbb{N}})$
+\cite[Definition~5.4.1]{Gao2009}. By Theorem~\ref{thm:isomorphism-theorem}
+this is the same as $E\leq_B\mathrm{id}(Y)$ for any uncountable Polish space
+$Y$: the classes of $E$ have complete invariants in a Polish space. Smooth
+equivalence relations are Borel.
+\end{definition}
+
+\begin{proposition}\label{prop:smooth-separating}
+\uses{def:smooth}
+An equivalence relation $E$ on a standard Borel space $X$ is smooth if and
+only if it has a countable Borel \emph{separating family}: Borel sets
+$S_0,S_1,\dots\subseteq X$ such that $x\mathrel{E}y$ if and only if, for every
+$n$, $x\in S_n\iff y\in S_n$ \cite[Proposition~5.4.4]{Gao2009}.
+\end{proposition}
+
+\begin{proof}
+Given such sets, $\theta(x)(n)=1\iff x\in S_n$ defines a Borel reduction
+$\theta\colon X\to2^{\mathbb{N}}$ of $E$ to $\mathrm{id}(2^{\mathbb{N}})$.
+Conversely, if $\theta$ is such a reduction, the sets
+$S_n=\{x : \theta(x)(n)=1\}$ form a countable Borel separating family.
+\end{proof}
+
+\begin{definition}[The equivalence relation $E_0$]\label{def:e0}
+\uses{def:borel-reduction}
+$E_0$ is the relation of eventual agreement on $2^{\mathbb{N}}$:
+$x\mathrel{E_0}y$ if and only if there is $m$ with $x(n)=y(n)$ for all $n\geq m$
+\cite[Definition~6.1.1]{Gao2009}. It is Borel bireducible with eventual
+agreement on $\mathcal{N}$ \cite[Proposition~6.1.2]{Gao2009} and with the
+Vitali equivalence relation on $\mathbb{R}$, given by
+$x\mathrel{E_v}y\iff x-y\in\mathbb{Q}$ \cite[Proposition~6.1.4]{Gao2009}.
+\end{definition}
+
+\begin{definition}[Invariant sets and ergodic measures]\label{def:ergodic}
+\uses{def:borel-reduction}
+Let $E$ be an equivalence relation on a standard Borel space $X$. A set
+$A\subseteq X$ is \emph{$E$-invariant} if it is a union of $E$-classes. A Borel
+probability measure $\mu$ on $X$ is \emph{$E$-ergodic} if every $E$-invariant
+Borel set has measure $0$ or $1$, and \emph{$E$-nonatomic} if every $E$-class
+has measure $0$ \cite[Section~6.1]{Gao2009}.
+\end{definition}
+
+\begin{proposition}\label{prop:ergodic-not-smooth}
+\uses{def:ergodic, prop:smooth-separating}
+If an equivalence relation $E$ on a standard Borel space has an
+$E$-nonatomic, $E$-ergodic Borel probability measure, then $E$ is not smooth
+\cite[Proposition~6.1.6]{Gao2009}.
+\end{proposition}
+
+\begin{proof}
+Let $\mu$ be such a measure and suppose that $E$ has a countable Borel
+separating family $\{S_n\}$ (Proposition~\ref{prop:smooth-separating}). Each
+$S_n$ is $E$-invariant, so $\mu(S_n)=0$ or $\mu(X\setminus S_n)=0$. The set
+\[
+C=\bigcap\{X\setminus S_n : \mu(S_n)=0\}\cap\bigcap\{S_n : \mu(X\setminus S_n)=0\}
+\]
+has measure $1$. But $C$ is a single $E$-class, so it has measure $0$, a
+contradiction.
+\end{proof}
+
+\begin{proposition}\label{prop:e0-not-smooth}
+\uses{def:e0, prop:ergodic-not-smooth}
+The product measure on $2^{\mathbb{N}}$, giving each digit the values $0$ and
+$1$ with probability $1/2$, is $E_0$-nonatomic and $E_0$-ergodic. Hence $E_0$
+is not smooth \cite[Proposition~6.1.7]{Gao2009}.
+\end{proposition}
+
+\begin{proof}
+The measure $\mu$ has no atoms and every $E_0$-class is countable, so $\mu$ is
+$E_0$-nonatomic. Let $A$ be an $E_0$-invariant Borel set with $\mu(A)>0$, and
+let $\varepsilon>0$. There is a basic open set $N_s$, of the sequences
+extending a finite sequence $s$, with $\mu(A\cap N_s)>(1-\varepsilon)\mu(N_s)$.
+For $t$ of the same length as $s$, the map that replaces the initial segment
+$s$ by $t$ and $t$ by $s$, and fixes all other points, preserves $\mu$ and maps
+$A\cap N_s$ onto $A\cap N_t$, because $A$ is $E_0$-invariant. So
+$\mu(A\cap N_t)>(1-\varepsilon)\mu(N_t)$ for all such $t$, and
+$\mu(A)>1-\varepsilon$. Hence $\mu(A)=1$.
+\end{proof}
+
+\begin{definition}[Generic ergodicity]\label{def:generically-ergodic}
+\uses{def:ergodic, thm:baire-category}
+An equivalence relation $E$ on a Polish space is \emph{generically ergodic} if
+every $E$-invariant Borel set is meagre or comeagre
+\cite[Definition~6.1.8]{Gao2009}. If $E$ is generically ergodic and has no
+comeagre class, then $E$ is not smooth \cite[Proposition~6.1.10]{Gao2009}.
+\end{definition}
+
+\begin{theorem}\label{thm:universal-orbit-er}
+\uses{def:borel-reduction, def:orbit-er, thm:universal-g-space-bc, thm:uspenskij}
+There is an orbit equivalence relation of a Borel action of a Polish group to
+which every orbit equivalence relation of a Borel action of a Polish group on a
+standard Borel space is Borel reducible \cite[Theorem~5.1.9]{Gao2009}. It is
+unique up to $\sim_B$; we denote it by $E_{\mathrm{orb}}$.
+\end{theorem}

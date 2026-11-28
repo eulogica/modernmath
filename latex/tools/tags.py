@@ -12,7 +12,9 @@ Rules (also stated in AGENTS.md):
   * A tag keeps pointing to its item even if the label's item moves, is
     renumbered or reworded. If an item is removed for good, keep its line: the
     tag page will say the item no longer exists.
-  * Tags are four characters, digits and capital letters, assigned in order.
+  * Tags are four characters, digits and capital letters, assigned in order
+    within the block of the entry's part: the first character is the block
+    (latex/tools/layout.py), so work on different parts never assigns the same tag.
 
 Usage:
     python3 tools/tags.py assign    # give every new \\label a tag (appends)
@@ -23,9 +25,11 @@ import re
 import sys
 from pathlib import Path
 
+import layout
+
 ROOT = Path(__file__).resolve().parent.parent
 TAGS = ROOT / "tags"
-MAIN = ROOT / "main.tex"
+MAIN = ROOT / layout.MAIN
 ALPHABET = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ"
 LABEL_RE = re.compile(r"\\label\{([^}]+)\}")
 # A \label names the last item opened before it: a section, an environment, an
@@ -61,13 +65,22 @@ def read_tags():
     return pairs
 
 
+def entry_files():
+    """(stem, path) of every entry file, in document order (latex/tools/layout.py)."""
+    return [(stem, ROOT / "entries" / f"{stem}.tex") for stem in layout.stems(ROOT)]
+
+
 def labels_in_order():
-    """Labels in document order, following the \\input lines of main.tex."""
-    labels = []
-    for name in INPUT_RE.findall(MAIN.read_text()):
-        path = ROOT / (name if name.endswith(".tex") else name + ".tex")
-        labels += LABEL_RE.findall(path.read_text())
-    return labels
+    """(label, stem) in document order."""
+    out = []
+    for stem, path in entry_files():
+        out += [(label, stem) for label in LABEL_RE.findall(path.read_text())]
+    return out
+
+
+def block_of(stem):
+    """The tag block of an entry: its part's, or 0 for the front matter."""
+    return layout.BLOCK.get(layout.part_of(stem) or "", 0)
 
 
 def items_with_two_labels():
@@ -75,8 +88,7 @@ def items_with_two_labels():
     of an item: a \\uses of another one is lost, so the dependency silently drops out
     of the proof trees, and the other label's tag never gets a page."""
     groups = []
-    for name in INPUT_RE.findall(MAIN.read_text()):
-        path = ROOT / (name if name.endswith(".tex") else name + ".tex")
+    for _, path in entry_files():
         text = re.sub(r"(?<!\\)%.*", "", path.read_text())
         current = []
         for m in ITEM_OR_LABEL_RE.finditer(text):
@@ -93,13 +105,13 @@ def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else "check"
     pairs = read_tags()
     known = {label for _, label in pairs}
-    missing = [l for l in labels_in_order() if l not in known]
+    missing = [(l, stem) for l, stem in labels_in_order() if l not in known]
     if cmd == "check":
         doubled = items_with_two_labels()
         for name, line, labels in doubled:
             print(f"{name}:{line}: one item has the labels {', '.join(labels)}; keep one")
         if missing:
-            print("Labels without a tag:", ", ".join(missing))
+            print("Labels without a tag:", ", ".join(l for l, _ in missing))
             print("Run: python3 tools/tags.py assign")
         if doubled or missing:
             sys.exit(1)
@@ -107,11 +119,17 @@ def main():
         return
     if cmd != "assign":
         sys.exit(__doc__)
-    next_n = max((from_tag(t) for t, _ in pairs), default=0) + 1
+    # The next tag of each block: the first character of a tag is its part's block.
+    taken = {}
+    for t, _ in pairs:
+        n = from_tag(t)
+        taken[n // 36 ** 3] = max(taken.get(n // 36 ** 3, 0), n)
     new_lines = []
-    for label in missing:
-        new_lines.append(f"{to_tag(next_n)} {label}")
-        next_n += 1
+    for label, stem in missing:
+        block = block_of(stem)
+        n = taken.get(block, block * 36 ** 3 - 1) + 1
+        taken[block] = n
+        new_lines.append(f"{to_tag(n)} {label}")
     if new_lines:
         header = "" if TAGS.exists() else (
             "# Permanent tags: TAG LABEL. Append-only; never edit or delete lines.\n")

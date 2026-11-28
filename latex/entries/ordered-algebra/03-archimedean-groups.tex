@@ -1,0 +1,102 @@
+\section{Archimedean ordered groups}\label{sec:archimedean}
+
+An order is Archimedean when no positive element is infinitely small compared
+with another. Hölder's theorem says that the Archimedean ordered groups are
+exactly the subgroups of the additive reals, so they are abelian, and Hion's
+lemma that their order-preserving homomorphisms are multiplications by
+positive reals. These are the building blocks of every ordered group, through
+the convex subgroups of Section~\ref{sec:convex-subgroups}.
+
+\begin{definition}[Archimedean order]\label{def:archimedean}
+\uses{def:bi-order}
+An order $<$ of a group $G$ is \emph{Archimedean} if for every pair of
+positive elements $g,h\in G$ there is $n>0$ with $h<g^n$
+\cite[Section~2.1]{ClayRolfsen2016}. The usual orders of $\mathbb{Q}$ and
+$\mathbb{R}$ are Archimedean.
+\end{definition}
+
+\begin{example}\label{ex:archimedean-z2}
+\uses{def:archimedean, ex:orders-z2}
+The orders of $\mathbb{Z}^2$ given by a vector of irrational slope
+(Example~\ref{ex:orders-z2}) are Archimedean; the lexicographic order is not
+\cite[Problem~2.1]{ClayRolfsen2016}.
+\end{example}
+
+\begin{lemma}\label{lem:halving}
+\uses{def:bi-order}
+If a bi-ordered group has no least positive element, then for every $p>1$
+there is $q>1$ with $q^2<p$ \cite[Lemma~2.5]{ClayRolfsen2016}.
+\end{lemma}
+
+\begin{proof}
+Choose $p>r>s>1$. If $(rs^{-1})^2\geq r$, then $s^{-1}rs^{-1}\geq1$, so
+$r\geq s^2$ and $q=s$ will do; otherwise $q=rs^{-1}$ will do
+\cite[Lemma~2.5]{ClayRolfsen2016}.
+\end{proof}
+
+\begin{lemma}\label{lem:archimedean-abelian}
+\uses{def:archimedean, lem:halving}
+Every Archimedean bi-ordered group is abelian
+\cite[Lemma~2.4]{ClayRolfsen2016}.
+\end{lemma}
+
+\begin{proof}
+If the positive cone has a least element $p$, then every $g$ lies between
+consecutive powers $p^n\leq g<p^{n+1}$, so $1\leq p^{-n}g<p$ forces $g=p^n$ and
+$G=\langle p\rangle$. Otherwise suppose that $g$, $h$ and
+$ghg^{-1}h^{-1}$ are positive, choose $x>1$ with $x^2<ghg^{-1}h^{-1}$ by
+Lemma~\ref{lem:halving}, and integers with $x^m\leq g<x^{m+1}$ and
+$x^n\leq h<x^{n+1}$; multiplying the inequalities gives
+$ghg^{-1}h^{-1}<x^2$, a contradiction \cite[Lemma~2.4]{ClayRolfsen2016}.
+\end{proof}
+
+\begin{theorem}[Hölder's theorem]\label{thm:holder}
+\uses{lem:archimedean-abelian}
+A bi-ordered group is Archimedean if and only if it is isomorphic to a
+subgroup of the additive group of real numbers by an isomorphism that carries
+its order to the usual order of $\mathbb{R}$
+\cite[Theorem~2.6]{ClayRolfsen2016}, \cite[Chapter~IV, Theorem~1]{Fuchs1963}.
+Both books attribute the theorem to Hölder (1901).
+\end{theorem}
+
+\begin{proof}
+Fix $f>1$. For $g\in G$ and $k\geq0$ let $a_k$ be the integer with
+$f^{a_k}\leq g^{2^k}<f^{a_k+1}$, given by the Archimedean property, and put
+$\varphi_k(g)=a_k/2^k$. Then $|\varphi_{k+1}(g)-\varphi_k(g)|\leq2^{-k}$, so
+$\varphi(g)=\lim_k\varphi_k(g)$ exists, and since $G$ is abelian by
+Lemma~\ref{lem:archimedean-abelian},
+$|\varphi_k(gh)-\varphi_k(g)-\varphi_k(h)|\leq2^{-k}$, so $\varphi$ is a
+homomorphism. If $g>1$ then $\varphi(g)>0$, so $\varphi$ is injective and
+order-preserving \cite[Theorem~2.6 and Problem~2.7]{ClayRolfsen2016}.
+\end{proof}
+
+\begin{proposition}[Hion's lemma]\label{prop:hion}
+\uses{thm:holder}
+Let $A\neq0$ and $B$ be subgroups of $(\mathbb{R},+)$ with the usual order and
+$\varphi\colon A\to B$ an order-preserving homomorphism. Then there is a real
+number $r\geq0$ with $\varphi(a)=ra$ for all $a\in A$, and $r>0$ if $\varphi$
+is injective \cite[Chapter~IV, Proposition~2]{Fuchs1963},
+\cite[Lemma~10.33]{ClayRolfsen2016}. Both books attribute this lemma to Hion.
+\end{proposition}
+
+\begin{proof}
+If $\varphi$ is not identically zero, it vanishes on no positive element. If
+$\varphi(a_1)/\varphi(a_2)<a_1/a_2$ for some $a_1,a_2>0$, a rational $m/n$
+between the two quotients gives $ma_2<na_1$ but $m\varphi(a_2)>n\varphi(a_1)$,
+which is impossible; so $\varphi(a)/a$ is constant
+\cite[Chapter~IV, Proposition~2]{Fuchs1963}.
+\end{proof}
+
+\begin{corollary}\label{cor:archimedean-automorphisms}
+\uses{prop:hion}
+The order-preserving automorphisms of an Archimedean ordered group form a
+subgroup of the multiplicative group of positive real numbers
+\cite[Chapter~IV, Corollary~3]{Fuchs1963}.
+\end{corollary}
+
+\begin{corollary}\label{cor:continuous-ordered-group}
+\uses{thm:holder}
+An ordered group $G\neq\{1\}$ in which every Dedekind cut is determined by an
+element is order-isomorphic to the ordered group of real numbers
+\cite[Chapter~IV, Corollary~4]{Fuchs1963}. Fuchs attributes this to Loonstra.
+\end{corollary}

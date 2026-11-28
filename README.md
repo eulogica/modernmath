@@ -1,16 +1,18 @@
-# Topological dynamics of topological groups
+# ModernMath
 
-**Website: <https://topologicaldynamics.org>** (MyST version; the LaTeX version
-is at <https://topologicaldynamics.org/latex/>, the interactive proof tree of
-all statements at <https://topologicaldynamics.org/proof-tree/>, and the proof
-trees of the main results at <https://topologicaldynamics.org/proof-tree/main/>).
-Every page links to its source file in this repository. To propose a change,
-see [CONTRIBUTING.md](CONTRIBUTING.md).
+**Website: <https://modernmath.com>** (MyST version, each part at
+modernmath.com/*part*/; the LaTeX version of the whole encyclopaedia is at
+<https://modernmath.com/latex/>, the interactive proof tree of all statements at
+<https://modernmath.com/proof-tree/>, and the proof trees of the main results at
+<https://modernmath.com/proof-tree/main/>). Every page links to its source file in
+this repository. To propose a change, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
-A living, hypertextual encyclopaedia of the topological dynamics of
-topological groups, with an emphasis on universal minimal flows.
-Editor: LogicArtificialis. **Prototype**: the seed entries were drafted with AI
-assistance from the cited literature and still await expert review.
+A living, hypertextual encyclopaedia of modern mathematics. Editor:
+LogicArtificialis. Its parts are topological dynamics, Borel complexity, Polish
+groups, ordered algebraic structures and C*-algebras; Banach spaces and category
+theory are in preparation. **Prototype**: the seed entries were drafted with AI
+assistance from the cited literature and still await expert review. ModernMath
+was formed on 28 November 2026 by merging five wikis, one per part (MERGE-PLAN.md).
 
 The same entries currently exist in two formats, so that the two toolchains
 can be compared before one is chosen:
@@ -23,13 +25,13 @@ can be compared before one is chosen:
 * `myst/`: MyST Markdown source, built with Sphinx, myst-parser and
   sphinx-proof. Cross-references show a preview when you hover over them.
 
-Both share `references.bib`, number every statement alike, and show on their
-front page the same map of the encyclopaedia: the entries by strand, with the
+Both share the bibliography in `references/`, number every statement alike, and
+show on their front page the same map of ModernMath: the entries by strand, with the
 entries each one rests on, and for each strand a map of its results.
 
 ## Entries
 
-One file per entry in `latex/entries/` and `myst/entries/`, with the same file
+One file per entry in `latex/entries/<part>/` and `myst/<part>/`, with the same file
 name in both; the list of entries is the table of contents of the website.
 
 ## Building locally
@@ -39,7 +41,7 @@ Requirements: TeX Live, Graphviz (with development headers), Python 3.
 ```sh
 pip install plastex plastexdepgraph beautifulsoup4 \
             sphinx myst-parser sphinx-proof sphinx-book-theme sphinxcontrib-bibtex sphinx-tippy
-(cd latex && ./build.sh)   # -> _site/latex/index.html and latex/main.pdf
+(cd latex && ./build.sh)   # -> _site/latex/index.html and latex/modernmath.pdf
 (cd myst && ./build.sh)    # -> _site/myst/index.html
 ```
 
@@ -54,7 +56,8 @@ myst build --html            # static site in myst/_build/html
 ```
 
 The GitHub workflow builds everything on every push and publishes the `main`
-branch to <https://topologicaldynamics.org> through GitHub Pages: the mystmd
+branch to <https://modernmath.com> through GitHub Pages and the ModernMath site
+on Vercel (repository `eulogica/modern-math`): the mystmd
 build at the root and the LaTeX build under `/latex/`.
 
 ## Contributing

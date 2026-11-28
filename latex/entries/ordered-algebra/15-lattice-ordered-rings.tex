@@ -1,0 +1,106 @@
+\section{Lattice-ordered rings and f-rings}\label{sec:l-rings}
+
+A lattice-ordered ring is a partially ordered ring whose additive group is
+lattice-ordered. Little can be said about them in general, but the function
+rings, or f-rings, the subrings and sublattices of products of ordered rings,
+have a structure theory resembling that of commutative rings: they are
+defined by identities, their squares are positive, and in the Archimedean case
+they are commutative and associative. The complex numbers admit no lattice
+order at all as an algebra over the reals.
+
+\begin{definition}[Lattice-ordered ring]\label{def:l-ring}
+\uses{def:po-ring, def:po-group}
+A \emph{lattice-ordered ring}, or \emph{$\ell$-ring}, is a partially ordered
+ring whose additive group is lattice-ordered \cite[Chapter~IX,
+Section~1]{Fuchs1963}. An \emph{$L$-ideal} is a ring ideal $I$ that is a convex
+sublattice, or equivalently such that $a\in I$ and $|x|\leq|a|$ imply $x\in
+I$; the quotient by an $L$-ideal is again a lattice-ordered ring \cite[Chapter~IX,
+Section~1]{Fuchs1963}.
+\end{definition}
+
+\begin{proposition}\label{prop:l-ring-basic}
+\uses{def:l-ring, prop:positive-negative-parts}
+In a lattice-ordered ring the results on lattice-ordered groups of
+Section~\ref{sec:l-groups} hold for the additive group, and
+$-|a||b|\leq ab\leq|a||b|$ for all $a,b$ \cite[Chapter~IX,
+Section~1]{Fuchs1963}.
+\end{proposition}
+
+\begin{example}\label{ex:complex-no-lattice}
+\uses{def:l-ring}
+The field $\mathbb{C}$, as an algebra over $\mathbb{R}$, admits no lattice
+order: its positive cone would contain two complex numbers not collinear with
+$0$, hence a sector with angle $\alpha>0$, and the products of its elements
+would fill a sector with angle $2\alpha$, contradicting $P^2\subseteq P$
+\cite[Chapter~IX, Section~1]{Fuchs1963}. Fuchs attributes this observation to
+Birkhoff and Pierce.
+\end{example}
+
+\begin{definition}[f-ring]\label{def:f-ring}
+\uses{def:l-ring, def:po-ring}
+An \emph{f-ring}, or \emph{function ring}, is a lattice-ordered ring that is
+a subring and a sublattice of a product of ordered rings, with the
+coordinatewise order \cite[Chapter~IX, Section~2]{Fuchs1963}; Fuchs calls
+these rings F-rings.
+\end{definition}
+
+\begin{proposition}\label{prop:f-ring-properties}
+\uses{def:f-ring, prop:rule-of-signs}
+In an f-ring, $|ab|=|a||b|$ and $a^2\geq0$ for all $a,b$, and $a\wedge b=0$
+implies $ab=0$. Hence an f-ring without zero divisors is totally ordered
+\cite[Chapter~IX, Section~2]{Fuchs1963}.
+\end{proposition}
+
+\begin{theorem}\label{thm:f-ring-characterisation}
+\uses{def:f-ring}
+For a lattice-ordered ring $R$ the following are equivalent
+\cite[Chapter~IX, Theorem~1]{Fuchs1963}:
+\begin{enumerate}
+\item $R$ is an f-ring;
+\item $a\wedge b=0$ and $c\geq0$ imply $ca\wedge b=0$ and $ac\wedge b=0$;
+\item for every subset $X$ of $R$, the set of elements orthogonal to all
+elements of $X$ is an $L$-ideal.
+\end{enumerate}
+In particular, the f-rings form a class defined by identities
+\cite[Chapter~IX, Corollary~2]{Fuchs1963}, which Fuchs attributes to Birkhoff
+and Pierce.
+\end{theorem}
+
+\begin{theorem}\label{thm:archimedean-f-ring}
+\uses{thm:f-ring-characterisation, def:archimedean}
+An f-ring whose additive group is Archimedean is associative and commutative
+\cite[Chapter~IX, Theorem~3]{Fuchs1963}. Fuchs attributes the theorem to
+Birkhoff and Pierce.
+\end{theorem}
+
+\begin{theorem}\label{thm:prime-l-ideals}
+\uses{thm:f-ring-characterisation, thm:nilpotent-ideal}
+For an $L$-ideal $P$ of an associative f-ring $R$ the following are
+equivalent \cite[Chapter~IX, Theorem~4]{Fuchs1963}:
+\begin{enumerate}
+\item $ab\in P$ implies $a\in P$ or $b\in P$;
+\item $AB\subseteq P$ for ideals $A,B$ implies $A\subseteq P$ or
+$B\subseteq P$;
+\item the analogous condition holds for products of $L$-ideals;
+\item $R/P$ is an ordered ring without zero divisors.
+\end{enumerate}
+Fuchs attributes the theorem to D.~G.~Johnson. Moreover, an $L$-ideal disjoint
+from a multiplicative subsemigroup $M$ lies in a prime $L$-ideal disjoint from
+$M$ \cite[Chapter~IX, Proposition~5]{Fuchs1963}.
+\end{theorem}
+
+\begin{theorem}\label{thm:reduced-f-ring}
+\uses{thm:prime-l-ideals}
+An associative f-ring is isomorphic, as a lattice-ordered ring, to a
+subdirect product of ordered rings without zero divisors if and only if it
+has no non-zero nilpotent elements \cite[Chapter~IX, Theorem~6]{Fuchs1963}.
+Fuchs attributes the theorem to Pierce.
+\end{theorem}
+
+\begin{proof}
+If $x\neq0$ is not nilpotent, the powers of $x$ form a multiplicative
+semigroup not containing $0$, so there is a prime $L$-ideal $P_x$ containing
+no power of $x$ by Theorem~\ref{thm:prime-l-ideals}. The intersection of the
+$P_x$ is $\{0\}$, and each $R/P_x$ is an ordered ring without zero divisors
+\cite[Chapter~IX, Theorem~6]{Fuchs1963}.
+\end{proof}

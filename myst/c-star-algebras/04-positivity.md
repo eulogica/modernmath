@@ -1,0 +1,125 @@
+(sec-positivity)=
+# Positive elements and approximate units
+
+The positive elements of a C*-algebra form a closed convex cone, which orders
+the self-adjoint elements. That every element of the form $a^*a$ is positive
+is the deepest of the elementary facts; it was the missing step between the
+original axioms of Gelfand and Naimark and the present definition of a
+C*-algebra. The order provides approximate units, which take the place of a
+unit in algebras without one.
+
+Throughout, $a\leq b$ means that $b-a$ is positive, for self-adjoint $a$ and
+$b$ (Section I.4 of {cite}`Davidson1996`).
+
+:::{prf:corollary} Square roots
+:label: cor-square-root
+
+Every positive element $a$ of a C*-algebra has a unique positive square root
+$a^{1/2}$ (Corollary I.4.1 of {cite}`Davidson1996`).
+:::
+
+:::{prf:proof}
+Let $f(t)=\sqrt t$ on $[0,\|a\|]\supseteq\sigma(a)$. Then $b=f(a)$ is
+self-adjoint, $\sigma(b)=f(\sigma(a))\subseteq[0,\infty)$ and $b^2=a$ by
+{prf:ref}`cor-functional-calculus`. If $c$ is another positive square
+root of $a$, then $c=f(c^2)=f(a)=b$ by the same corollary.
+:::
+
+:::{prf:corollary}
+:label: cor-positive-decomposition
+
+Every self-adjoint element $a$ of a C*-algebra can be written as
+$a=a_+-a_-$ with $a_+$ and $a_-$ positive and $a_+a_-=0$
+(Corollary I.4.2 of {cite}`Davidson1996`).
+:::
+
+:::{prf:proof}
+Take $a_+=f(a)$ and $a_-=f(-a)$, where $f(t)=(t+|t|)/2$; then
+$a_+-a_-=a$ and $a_+a_-=0$ by {prf:ref}`cor-functional-calculus`.
+:::
+
+:::{prf:lemma}
+:label: lem-positivity-criteria
+
+For a self-adjoint element $a$ of a unital C*-algebra the following are
+equivalent (Lemma I.4.3 of {cite}`Davidson1996`).
+
+1. $a\geq0$.
+1. $a=b^2$ for some self-adjoint $b$.
+1. $\|c1-a\|\leq c$ for all $c\geq\|a\|$.
+1. $\|c1-a\|\leq c$ for some $c\geq\|a\|$.
+:::
+
+:::{prf:corollary}
+:label: cor-positive-cone
+
+If $a$ and $b$ are positive elements of a C*-algebra, then so is $a+b$
+(Corollary I.4.4 of {cite}`Davidson1996`). Hence $A_+$ is a convex cone.
+:::
+
+:::{prf:proof}
+With $c=\|a\|$ and $d=\|b\|$, {prf:ref}`lem-positivity-criteria` gives
+$\|(c+d)1-(a+b)\|\leq\|c1-a\|+\|d1-b\|\leq c+d$, and $c+d\geq\|a+b\|$.
+:::
+
+:::{prf:theorem}
+:label: thm-astar-a-positive
+
+For every element $a$ of a C*-algebra, $a^*a$ is positive
+(Theorem I.4.5 of {cite}`Davidson1996`). The definition of Gelfand and Naimark was
+stronger than the present one; according to Davidson, this theorem, which
+closes the gap, is due to Fukamiya and to Kaplansky
+(Chapter I, Notes and Remarks of {cite}`Davidson1996`).
+:::
+
+:::{prf:proof}
+Write $a^*a=b_+-b_-$ as in {prf:ref}`cor-positive-decomposition`, let
+$c=b_-^{1/2}$ and $t=ac$. Then $cb_+=0$, so $-t^*t=-c(b_+-b_-)c=b_-^2$ is
+positive. If $t=x+iy$ with $x$, $y$ self-adjoint, then
+$t^*t+tt^*=2(x^2+y^2)$ is positive by {prf:ref}`cor-positive-cone`, and
+so is $tt^*=2(x^2+y^2)+(-t^*t)$. Since $\sigma(tt^*)\cup\{0\}=\sigma(t^*t)\cup\{0\}$,
+both $t^*t$ and $-t^*t$ are positive, so $\sigma(t^*t)=\{0\}$ and
+$b_-^2=-t^*t=0$ by {prf:ref}`prop-normal-norm`. Hence $b_-=0$.
+:::
+
+:::{prf:corollary}
+:label: cor-order-conjugation
+
+If $a\leq b$ are self-adjoint elements of a C*-algebra $A$ and $x\in A$, then
+$x^*ax\leq x^*bx$ (Corollary I.4.6 of {cite}`Davidson1996`).
+:::
+
+:::{prf:lemma}
+:label: lem-inverse-order
+
+If $0\leq a\leq b$ are invertible elements of a unital C*-algebra, then
+$b^{-1}\leq a^{-1}$ (Lemma I.4.7 of {cite}`Davidson1996`).
+:::
+
+:::{prf:remark}
+:label: rem-squares-not-monotone
+
+The map $t\mapsto t^2$ is not monotone: there are positive $2\times2$ matrices
+$a\leq b$ with $a^2\not\leq b^2$, whereas $0\leq a\leq b$ implies
+$a^{1/2}\leq b^{1/2}$ (Exercises I.8 and I.9 of {cite}`Davidson1996`).
+:::
+
+:::{prf:definition} Approximate unit
+:label: def-approximate-unit
+
+An *approximate unit* of a C*-algebra $A$ is an increasing net
+$(e_\lambda)_{\lambda\in\Lambda}$ of positive elements of norm at most $1$
+such that $\lim_\lambda\|e_\lambda a-a\|=\lim_\lambda\|ae_\lambda-a\|=0$ for
+every $a\in A$ (Section I.4 of {cite}`Davidson1996`).
+:::
+
+:::{prf:theorem}
+:label: thm-approximate-unit
+
+Every C*-algebra $A$ has an approximate unit; one may take the net of all
+positive elements of norm less than $1$, ordered by the order of $A$
+(Theorem I.4.8 of {cite}`Davidson1996`). If $A$ is separable, there is an
+approximate unit that is an increasing sequence
+(Corollary I.4.9 of {cite}`Davidson1996`). Davidson attributes the existence of
+approximate units to Segal (Chapter I, Notes and Remarks of {cite}`Davidson1996`).
+:::

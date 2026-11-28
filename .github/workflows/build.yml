@@ -1,8 +1,12 @@
-name: Build and deploy the encyclopaedia
+name: Build and deploy ModernMath
 
-# Published at https://topologicaldynamics.org (GitHub Pages, custom domain):
-#   /        the MyST version, built with mystmd (the newer MyST engine)
-#   /latex/  the LaTeX version (permanent tags, dependency graph, PDF)
+# ModernMath, published at https://modernmath.com. GitHub Pages hosts the build at
+# https://eulogica.github.io/<repository>/ and the ModernMath site on Vercel (repository
+# eulogica/modern-math) serves it at the root of modernmath.com, beside the archive:
+#   /                  the MyST version, built with mystmd; each part at /<part>/
+#   /latex/            the LaTeX version (permanent tags, dependency graph, PDF)
+#   /proof-tree/       the interactive proof tree of the whole encyclopaedia
+#   /<part>/latex/...  pages forwarding the addresses of the former wikis
 # The Sphinx build of the MyST files is still run as a check but not published.
 
 on:
@@ -62,6 +66,9 @@ jobs:
 
       - name: Build LaTeX version (website and PDF) at /latex/
         run: ./latex/build.sh "$PWD/_site/latex"
+
+      - name: Forward the addresses of the former wikis
+        run: python3 latex/tools/legacy_pages.py _site
 
       - name: Check that no raw TeX shows on the built site
         run: python3 latex/tools/check_site.py _site

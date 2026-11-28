@@ -33,14 +33,15 @@ from pathlib import Path
 
 from bs4 import BeautifulSoup
 
+import layout
 import proof_tree_page
 import site_map
 
 ROOT = Path(__file__).resolve().parent.parent
-REPO = "https://github.com/eulogica/topdyn-encyclopaedia"
+REPO = layout.REPO
 BRANCH = "main"
 LABEL_RE = re.compile(r"\\label\{([^}]+)\}")
-TITLE = "Topological dynamics of topological groups"
+TITLE = layout.TITLE
 SITE = Path(sys.argv[1])
 SKIP = {"dep_graph_document.html", "graph.html", "tags.html"}
 KIND_ABBR = {"Definition": "Def.", "Theorem": "Thm.", "Proposition": "Prop.",
@@ -200,8 +201,8 @@ def add_chrome(soup, depth):
             f'<li><a href="{p}graph.html"><span class="toc_entry">Dependency graph</span></a></li>'
             f'<li><a href="{p}dep_graph_document.html"><span class="toc_entry">Interactive graph</span></a></li>'
             f'<li><a href="{p}tags.html"><span class="toc_entry">All tags</span></a></li>'
-            f'<li><a href="{p}encyclopaedia.pdf"><span class="toc_entry">PDF version</span></a></li>'
-            f'<li><a href="https://topologicaldynamics.org/"><span class="toc_entry">MyST version</span></a></li>'
+            f'<li><a href="{p}{layout.PDF}"><span class="toc_entry">PDF version</span></a></li>'
+            f'<li><a href="{layout.SITE}/"><span class="toc_entry">MyST version</span></a></li>'
             f'<li><a href="{REPO}"><span class="toc_entry">Source on GitHub</span></a></li>'
             f'<li><a href="{REPO}/blob/{BRANCH}/CONTRIBUTING.md"><span class="toc_entry">How to contribute</span></a></li>'
             f'</ul>', "html.parser")
@@ -211,17 +212,18 @@ def add_chrome(soup, depth):
 def source_locations():
     """Map every LaTeX label to (path in the repository, line number)."""
     locs = {}
-    for path in sorted((ROOT / "entries").glob("*.tex")):
+    for stem in layout.stems(ROOT):
+        path = ROOT / "entries" / f"{stem}.tex"
         for i, line in enumerate(path.read_text().splitlines(), 1):
             for m in LABEL_RE.finditer(line):
-                locs[m.group(1)] = (f"latex/entries/{path.name}", i)
+                locs[m.group(1)] = (layout.tex_rel(stem), i)
     return locs
 
 
 def myst_twin(tex_path):
     """The MyST file with the same content as a LaTeX entry file."""
-    stem = Path(tex_path).stem
-    return "myst/index.md" if stem == "00-about" else f"myst/entries/{stem}.md"
+    stem = tex_path[len("latex/entries/"):-len(".tex")]
+    return layout.myst_rel(stem)
 
 
 def file_links(path, line=None):
@@ -280,7 +282,7 @@ def source_dependencies():
     """For each statement label: the labels its statement and its proof declare with
     \\uses, and the results of other works that they cite."""
     deps = {}
-    for path in sorted((ROOT / "entries").glob("*.tex")):
+    for path in [ROOT / "entries" / f"{stem}.tex" for stem in layout.stems(ROOT)]:
         last = None
         for m in ENV_RE.finditer(path.read_text()):
             env, body = m.group(1), m.group(2)
@@ -859,7 +861,7 @@ def main():
         front = pages["index.html"]
         title = front.find("div", class_="titlepage")
         block = frag(
-            '<h2 class="map-title">Map of the encyclopaedia</h2>'
+            '<h2 class="map-title">Map of ModernMath</h2>'
             '<div id="encyclopaedia-map" style="max-width:1180px"></div>'
             f'<script type="application/json" id="encyclopaedia-map-data">{data}</script>'
             '<script type="module">import map from "./widgets/encyclopaedia-map.mjs";'

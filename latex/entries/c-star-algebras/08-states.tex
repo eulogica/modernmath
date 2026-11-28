@@ -1,0 +1,134 @@
+\section{States and the Gelfand--Naimark--Segal construction}\label{sec:states}
+
+A state of a C*-algebra is a positive linear functional of norm one. The
+Gelfand--Naimark--Segal (GNS) construction turns every state into a cyclic
+representation, irreducible exactly when the state is pure. Since pure states
+detect the norm of every element, the direct sum of the GNS representations
+is isometric: every C*-algebra is a C*-algebra of operators.
+
+\begin{definition}[State]\label{def:state}
+\uses{def:cstar-algebra, cor:positive-cone}
+A linear functional $f$ on a C*-algebra $A$ is \emph{positive} if
+$f(a)\geq0$ for every $a\geq0$, and a \emph{state} if moreover $\|f\|=1$. If
+$\pi$ is a representation of $A$ on $H$ and $x\in H$, then
+$a\mapsto\langle\pi(a)x,x\rangle$ is positive; it is a \emph{vector state}
+when $\|x\|=1$ and $A$ is unital \cite[Section~I.9]{Davidson1996}. Every
+positive functional satisfies the Cauchy--Schwarz inequality
+$|f(b^*a)|^2\leq f(a^*a)f(b^*b)$.
+\end{definition}
+
+\begin{lemma}\label{lem:positive-continuous}
+\uses{def:state, cor:positive-decomposition, thm:approximate-unit}
+Positive linear functionals on a C*-algebra are continuous. If $(e_\lambda)$
+is an approximate unit of $A$ and $f$ is positive, then
+$\|f\|=\lim_\lambda f(e_\lambda)$; in particular $\|f\|=f(1)$ when $A$ is
+unital \cite[Lemma~I.9.5]{Davidson1996}.
+\end{lemma}
+
+\begin{theorem}[Gelfand--Naimark--Segal construction]\label{thm:gns}
+\uses{lem:positive-continuous, def:representation}
+Let $f$ be a positive linear functional on a C*-algebra $A$. There are a
+representation $\pi_f$ of $A$ on a Hilbert space $H_f$ and a cyclic vector
+$x_f\in H_f$ with $\|x_f\|^2=\|f\|$ such that
+$f(a)=\langle\pi_f(a)x_f,x_f\rangle$ for all $a\in A$
+\cite[Theorem~I.9.6]{Davidson1996}. The triple $(\pi_f,H_f,x_f)$ is unique up
+to unitary equivalence \cite[Exercise~I.35]{Davidson1996}.
+\end{theorem}
+
+\begin{proof}
+The set $N=\{a\in A : f(a^*a)=0\}$ is a closed left ideal, by the
+Cauchy--Schwarz inequality. On $A/N$, $\langle a+N,b+N\rangle=f(b^*a)$ is an
+inner product; let $H_f$ be the completion. Left multiplication
+$\pi_f(a)(b+N)=ab+N$ satisfies $\|\pi_f(a)\|\leq\|a\|$, because
+$f(b^*a^*ab)\leq\|a\|^2f(b^*b)$, and $\langle\pi_f(a)\xi,\eta\rangle=
+\langle\xi,\pi_f(a^*)\eta\rangle$, so it extends to a representation. If $A$
+is unital, take $x_f=1+N$. In general, the image $e_\lambda+N$ of an
+approximate unit is a Cauchy net in $H_f$, and its limit $x_f$ has the
+required properties.
+\end{proof}
+
+\begin{corollary}\label{cor:state-extension}
+\uses{thm:gns, prop:unitisation}
+Every state of a C*-algebra $A$ has a unique extension to a state of
+$\widetilde{A}$ \cite[Corollary~I.9.7]{Davidson1996}.
+\end{corollary}
+
+\begin{definition}[Pure state]\label{def:pure-state}
+\uses{def:state}
+The \emph{state space} $S(A)$ of a C*-algebra $A$ is the set of its states,
+a convex set. A state is \emph{pure} if it is an extreme point of $S(A)$
+\cite[Section~I.9]{Davidson1996}.
+\end{definition}
+
+\begin{theorem}\label{thm:pure-irreducible}
+\uses{def:pure-state, lem:irreducible-commutant, thm:gns}
+Let $\pi$ be a representation of a C*-algebra $A$ with a cyclic unit vector
+$x$. Then the state $a\mapsto\langle\pi(a)x,x\rangle$ is pure if and only if
+$\pi$ is irreducible \cite[Theorem~I.9.8]{Davidson1996}. In particular the
+GNS representation of a state is irreducible exactly when the state is pure.
+According to Davidson, this refinement of the GNS construction is due to Segal
+\cite[Chapter~I, Notes and Remarks]{Davidson1996}.
+\end{theorem}
+
+\begin{lemma}\label{lem:norming-pure-state}
+\uses{def:pure-state, thm:commutative-gelfand-naimark, prop:normal-norm, cor:state-extension}
+For every self-adjoint element $a$ of a C*-algebra $A$ there is a pure state
+$f$ of $A$ with $|f(a)|=\|a\|$ \cite[Lemma~I.9.10]{Davidson1996}.
+\end{lemma}
+
+\begin{proof}
+In $C^*(a)\subseteq\widetilde{A}$ there is a character $\varphi$ with
+$|\varphi(a)|=\|a\|$, by Theorem~\ref{thm:commutative-gelfand-naimark} and
+Proposition~\ref{prop:normal-norm}. The states of $\widetilde{A}$ that agree
+with $\varphi$ at $a$, which exist by the Hahn--Banach theorem and
+\cite[Lemma~I.9.9]{Davidson1996}, form a weak*-compact face of the state
+space. By the Krein--Milman theorem the face has an extreme point, which is
+a pure state; it restricts to a pure state of $A$.
+\end{proof}
+
+\begin{corollary}\label{cor:norming-irreducible}
+\uses{lem:norming-pure-state, thm:pure-irreducible}
+For every element $a$ of a C*-algebra $A$ there are an irreducible
+representation $\pi$ of $A$ and a unit vector $x$ with $\|\pi(a)x\|=\|a\|$
+\cite[Corollary~I.9.11]{Davidson1996}.
+\end{corollary}
+
+\begin{proof}
+Apply Lemma~\ref{lem:norming-pure-state} to $a^*a$ to get a pure state $f$
+with $f(a^*a)=\|a\|^2$, and take the GNS representation of $f$, which is
+irreducible by Theorem~\ref{thm:pure-irreducible}; then
+$\|\pi_f(a)x_f\|^2=f(a^*a)=\|a\|^2$.
+\end{proof}
+
+\begin{theorem}[Gelfand--Naimark]\label{thm:gelfand-naimark}
+\uses{cor:norming-irreducible, thm:gns}
+Every C*-algebra is isometrically $*$-isomorphic to a concrete C*-algebra of
+operators on a Hilbert space. If $A$ is separable, the Hilbert space can be
+taken separable \cite[Theorem~I.9.12]{Davidson1996}. Davidson attributes the
+notion of an abstract C*-algebra, and this theorem, to Gelfand and Naimark
+\cite[Chapter~I, Notes and Remarks]{Davidson1996}.
+\end{theorem}
+
+\begin{proof}
+The direct sum $\pi=\bigoplus_{f\in S(A)}\pi_f$ of the GNS representations of
+all states satisfies $\|\pi(a)\|=\|a\|$ for every $a$, by
+Corollary~\ref{cor:norming-irreducible}. If $A$ is separable, it suffices to
+take one irreducible representation norming each element of a countable dense
+subset.
+\end{proof}
+
+\begin{remark}\label{rem:universal-representation}
+\uses{thm:gelfand-naimark}
+The representation $\bigoplus_{f\in S(A)}\pi_f$ is the \emph{universal
+representation} of $A$. Every state of $A$ is a vector state in it, and since
+every bounded linear functional on a C*-algebra is a linear combination of
+states, every functional has the form $a\mapsto\langle\pi(a)x,y\rangle$ in the
+universal representation \cite[Section~I.9]{Davidson1996}.
+\end{remark}
+
+\begin{corollary}\label{cor:semisimple}
+\uses{cor:norming-irreducible, cor:topological-algebraic}
+C*-algebras are semisimple: the intersection of the kernels of all
+algebraically irreducible representations is $\{0\}$
+\cite[Corollary~I.9.13]{Davidson1996}.
+\end{corollary}

@@ -236,7 +236,7 @@ def write_main(out_file, mains, items, uses_stmt, uses_proof, cites, bib_links, 
 
 VIEWER = r'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Proof tree · Topological dynamics of topological groups</title>
+<title>Proof tree · ModernMath</title>
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#121417);--paper:light-dark(#f6f6f2,#1a1d21);--ink:light-dark(#141414,#ecebe6);--soft:light-dark(#4a4a48,#b9b8b2);--faint:light-dark(#8a8a86,#7d7d78);--rule:light-dark(#d9d9d3,#33363b);--def:light-dark(#ecece6,#262a2f);--accent:light-dark(#1f3fb8,#7d97ff);--accent-wash:light-dark(#e6ebfb,#1f2a52);--warm:light-dark(#d2461e,#ff8a65);--warm-wash:light-dark(#fbe9e3,#4a2219)}
 *{box-sizing:border-box;min-width:0}
@@ -291,7 +291,7 @@ details{margin-top:12px}summary{cursor:pointer;font:500 14px system-ui,sans-seri
 @media(max-width:900px){main{grid-template-columns:1fr}.map{border-right:0;border-bottom:1px solid var(--rule);min-height:62vh}aside{position:static;max-height:none}.legend{max-width:calc(100% - 120px)}}
 @media(prefers-reduced-motion:no-preference){.n rect,.e{transition:opacity .15s,stroke .15s,fill .15s}}
 </style></head><body>
-<nav><a href="../">Topological dynamics of topological groups</a><a href="../latex/">LaTeX version</a><a href="main/">Proof trees of the main results</a><a href="../latex/graph.html">Dependency graph</a></nav>
+<nav><a href="../">ModernMath</a><a href="../latex/">LaTeX version</a><a href="main/">Proof trees of the main results</a><a href="../latex/graph.html">Dependency graph</a></nav>
 <header><div><h1 id="ttl"></h1><p class="sub" id="sub"></p></div><div class="counts" id="counts"></div></header>
 <div class="bar"><input type="search" id="q" placeholder="Find a statement" aria-label="Find a statement">
 <label class="tg"><input type="checkbox" id="t-def"> Definitions</label><label class="tg"><input type="checkbox" id="t-aside"> Remarks and examples</label>
@@ -454,7 +454,7 @@ window.addEventListener('hashchange',fromHash);
 
 MAIN = r'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Proof trees of the main results · Topological dynamics of topological groups</title>
+<title>Proof trees of the main results · ModernMath</title>
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#121417);--paper:light-dark(#f6f6f2,#1a1d21);--ink:light-dark(#141414,#ecebe6);--soft:light-dark(#4a4a48,#b9b8b2);--rule:light-dark(#d9d9d3,#33363b);--accent:light-dark(#1f3fb8,#7d97ff)}
 *{box-sizing:border-box;min-width:0}
@@ -484,7 +484,7 @@ th{font-weight:600;color:var(--soft)}td.num,th.num{text-align:right;font-variant
 .graph-wrap svg{display:block;margin:auto;max-width:none;height:auto}.graph-wrap.fit svg{max-width:100%}
 .graph-wrap svg a{text-decoration:none}
 </style></head><body>
-<nav><a href="../../">Topological dynamics of topological groups</a><a href="../../latex/">LaTeX version</a><a href="../">Interactive proof tree</a><a href="../../latex/graph.html">Dependency graph</a></nav>
+<nav><a href="../../">ModernMath</a><a href="../../latex/">LaTeX version</a><a href="../">Interactive proof tree</a><a href="../../latex/graph.html">Dependency graph</a></nav>
 <div class="page">
 <h1>Proof trees of the main results</h1>
 <p class="intro">The main results are the __COUNT__ theorems of the encyclopaedia that no other statement uses. Each one appears below with its statement and its proof tree: everything it rests on, directly or through other statements, as declared in its source and in the sources of its proof. An arrow means that the second item uses the first; implied arrows are left out. Dashed boxes are results of other works that these statements and proofs cite. Click a box to open its tag page. This page is rebuilt at every update of the encyclopaedia.</p>

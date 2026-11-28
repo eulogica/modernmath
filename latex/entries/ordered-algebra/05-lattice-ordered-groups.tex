@@ -1,0 +1,101 @@
+\section{Lattice-ordered groups}\label{sec:l-groups}
+
+In a lattice-ordered group the lattice operations and the group operation
+determine each other closely: the lattice is distributive, every element is
+the quotient of its positive and negative parts, and disjoint elements
+commute. Holland's theorem, the analogue of Cayley's theorem, represents every
+lattice-ordered group by order-preserving permutations of a chain; in
+particular every lattice-ordered group is right-orderable.
+
+Throughout, $G$ is a lattice-ordered group (Definition~\ref{def:po-group}),
+and for $g\in G$ we write $g^+=g\vee1$, $g^-=g^{-1}\vee1$ and
+$|g|=g\vee g^{-1}$ \cite[Section~2.3]{Glass1999}.
+
+\begin{example}\label{ex:l-groups}
+\uses{ex:po-groups}
+Every totally ordered group is lattice-ordered, with $g\vee h=\max(g,h)$. The
+group of real sequences and the group $A(\Omega)$ of order-preserving
+permutations of a totally ordered set, with the orders of
+Example~\ref{ex:po-groups}, are lattice-ordered
+\cite[Examples~1.3.13 and~1.3.19]{Glass1999}.
+\end{example}
+
+\begin{lemma}\label{lem:l-group-powers}
+\uses{def:po-group}
+If $g^n\geq1$ for some $n>0$, then $g\geq1$
+\cite[Lemma~2.1.2]{Glass1999}. Hence every lattice-ordered group is
+torsion-free \cite[Corollary~2.1.3]{Glass1999}.
+\end{lemma}
+
+\begin{proof}
+By induction, $(g\wedge1)^n=g^n\wedge g^{n-1}\wedge\dots\wedge g\wedge1$. If
+$g^n\geq1$, this equals $g^{n-1}\wedge\dots\wedge1=(g\wedge1)^{n-1}$, so
+$g\wedge1=1$ and $g\geq1$ \cite[Lemma~2.1.2]{Glass1999}. If $g^n=1$, the same
+applies to $g$ and to $g^{-1}$, so $g=1$.
+\end{proof}
+
+\begin{lemma}\label{lem:disjoint-commute}
+\uses{lem:po-inverse}
+If $g\wedge h=1$, then $g$ and $h$ commute and $g\vee h=gh$
+\cite[Lemma~2.3.4]{Glass1999}.
+\end{lemma}
+
+\begin{proof}
+By Lemma~\ref{lem:po-inverse},
+$gh=g(g\wedge h)^{-1}h=g(g^{-1}\vee h^{-1})h=h\vee g$, and similarly
+$hg=g\vee h$ \cite[Lemma~2.3.4]{Glass1999}.
+\end{proof}
+
+\begin{lemma}\label{lem:l-group-distributive}
+\uses{lem:po-inverse}
+The lattice of a lattice-ordered group is distributive
+\cite[Lemma~2.3.5]{Glass1999}. More generally, if the supremum of a family
+$(g_i)_{i\in I}$ exists, then for every $f$ the supremum of $(fg_i)$ is
+$f\bigvee_ig_i$, the supremum of $(f\wedge g_i)$ is $f\wedge\bigvee_ig_i$,
+and the infimum of $(g_i^{-1})$ is $(\bigvee_ig_i)^{-1}$; and dually
+\cite[Lemma~2.3.6]{Glass1999}.
+\end{lemma}
+
+\begin{proposition}[Positive and negative parts]\label{prop:positive-negative-parts}
+\uses{lem:l-group-powers, lem:disjoint-commute, lem:l-group-distributive}
+For all $f,g\in G$ and $n>0$ \cite[Lemma~2.3.8]{Glass1999}:
+\begin{enumerate}
+\item $|g|=g^+g^-\geq1$, and $|g|=1$ if and only if $g=1$
+\cite[Corollary~2.3.9]{Glass1999};
+\item $g^+\wedge g^-=1$ and $g=g^+(g^-)^{-1}$;
+\item $(fg)^+\leq f^+g^+$;
+\item $(g^+)^n=(g^n)^+$, $(g^-)^n=(g^n)^-$ and $|g|^n=|g^n|$;
+\item $|f\vee g|\leq|f|\vee|g|\leq|f||g|$ and $|fg|\leq|f||g||f|$.
+\end{enumerate}
+\end{proposition}
+
+\begin{lemma}[Riesz decomposition]\label{lem:riesz}
+\uses{lem:l-group-distributive}
+If $g_1,\dots,g_n\geq1$ and $1\leq f\leq g_1\cdots g_n$, then
+$f=f_1\cdots f_n$ for some $f_j$ with $1\leq f_j\leq g_j$
+\cite[Lemma~2.3.10]{Glass1999}.
+\end{lemma}
+
+\begin{lemma}\label{lem:l-group-conjugate}
+\uses{prop:positive-negative-parts}
+In a lattice-ordered group, if $g^n=h^n$ for some $n>0$, then $g$ and $h$ are
+conjugate \cite[Lemma~2.1.7]{Glass1999}. In contrast with
+Proposition~\ref{prop:bi-order-properties}, they need not be equal
+\cite[Section~2.1]{Glass1999}.
+\end{lemma}
+
+\begin{theorem}[Holland's theorem]\label{thm:holland}
+\uses{ex:l-groups}
+Every lattice-ordered group $G$ is isomorphic, as a lattice-ordered group, to
+a sublattice subgroup of $A(\Omega)$ for some totally ordered set $\Omega$ of
+cardinality at most that of $G$ \cite[Theorem~7.A]{Glass1999}. Glass
+attributes the theorem to Holland (1963).
+\end{theorem}
+
+\begin{corollary}\label{cor:l-group-right-orderable}
+\uses{thm:holland}
+Every lattice-ordered group can be embedded, as a partially ordered group, in
+a right-ordered group; as a lattice-ordered group it is a subdirect product of
+right-ordered groups \cite[Corollary~7.1.7]{Glass1999}. Not every
+right-orderable group admits a lattice order \cite[Section~2.4]{Glass1999}.
+\end{corollary}

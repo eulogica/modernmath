@@ -1,0 +1,138 @@
+(sec-multipliers)=
+# Multiplier algebras and extensions
+
+The multiplier algebra $M(A)$ of a C*-algebra $A$ is the largest unital
+C*-algebra containing $A$ as an essential ideal: for $A=C_0(X)$ it is
+$C(\beta X)$, and for $A=\mathcal{K}(H)$ it is $B(H)$. Extensions of one
+C*-algebra by another are described, after Busby, by $*$-homomorphisms into
+the corona algebra $M(A)/A$. The Toeplitz algebra is the basic example.
+
+:::{prf:definition} Multipliers
+:label: def-multipliers
+
+Let $A$ be a non-degenerate C*-subalgebra of $B(H)$. An operator $x\in B(H)$ is
+a *left multiplier* of $A$ if $xA\subseteq A$, a *right
+multiplier* if $Ax\subseteq A$, and a *multiplier* if it is both
+(3.12.1 of {cite}`Pedersen2018`). All multipliers of $A$ lie in $A''$. The
+*multiplier algebra* $M(A)$ is the set of multipliers of $A$ in its
+universal representation; it is a C*-subalgebra of $A''$ containing $A$ as an
+ideal (3.12.4 of {cite}`Pedersen2018`).
+:::
+
+:::{prf:proposition}
+:label: prop-double-centralizers
+
+Let $A$ be a non-degenerate C*-subalgebra of $B(H)$. A *double
+centralizer* of $A$ is a pair $(\rho_1,\rho_2)$ of linear maps $A\to A$ with
+$\rho_1(xy)=x\rho_1(y)$, $\rho_2(xy)=\rho_2(x)y$ and $\rho_1(x)y=x\rho_2(y)$
+for all $x,y\in A$. There is a bijective correspondence between double
+centralizers of $A$ and multipliers of $A$ in $A''$, and similarly for left
+and right centralizers and multipliers (Proposition 3.12.3 of {cite}`Pedersen2018`).
+Hence $M(A)$ does not depend on the faithful representation of $A$ used to
+define it (Corollary 3.12.5 of {cite}`Pedersen2018`). Pedersen attributes this
+correspondence to Busby, who also proved that $M(A)$ is the completion of $A$
+in the strict topology (3.12.17 of {cite}`Pedersen2018`).
+:::
+
+:::{prf:example}
+:label: ex-multipliers-commutative
+
+If $A=C_0(X)$ is commutative, then $M(A)$ is isomorphic to the algebra
+$C_b(X)$ of bounded continuous functions on $X$, that is, to $C(\beta X)$ for
+the Stone–Čech compactification $\beta X$; just as $\widetilde{A}$
+corresponds to the one-point compactification, $M(A)$ corresponds to the
+largest compactification (3.12.6 of {cite}`Pedersen2018`). The multiplier algebra
+of $\mathcal{K}(H)$ is $B(H)$, and the corona algebra of $\mathcal{K}(H)$ is
+the Calkin algebra (3.14.1 of {cite}`Pedersen2018`).
+:::
+
+:::{prf:definition} Essential ideal
+:label: def-essential-ideal
+
+An ideal $A$ of a C*-algebra $B$ is *essential* if every non-zero ideal
+of $B$ meets $A$ non-trivially (3.12.7 of {cite}`Pedersen2018`).
+:::
+
+:::{prf:proposition}
+:label: prop-essential-embedding
+
+If a C*-algebra $A$ is an essential ideal of a C*-algebra $B$, then there is
+an injective $*$-homomorphism of $B$ into $M(A)$ that is the identity on $A$
+(Proposition 3.12.8 of {cite}`Pedersen2018`).
+:::
+
+:::{prf:remark}
+:label: rem-multiplier-nonseparable
+
+The multiplier algebra of a $\sigma$-unital C*-algebra without unit, for
+instance of a separable one, is never separable
+(3.12.12 of {cite}`Pedersen2018`).
+:::
+
+:::{prf:theorem} Quasicentral approximate units
+:label: thm-quasicentral
+
+Let $A$ be an ideal of a C*-algebra $B$ and $(v_i)$ an approximate unit of
+$A$. Then there is an approximate unit $(u_\lambda)$ of $A$, contained in the
+convex hull of $\{v_i\}$, that is *quasicentral* for $B$:
+$\lim_\lambda\|u_\lambda b-bu_\lambda\|=0$ for every $b\in B$
+(Theorem 3.12.14 of {cite}`Pedersen2018`; Theorem I.9.16 of {cite}`Davidson1996`).
+If $B$ is separable, the approximate unit can be taken to be a commutative
+sequence (Corollary 3.12.16 of {cite}`Pedersen2018`). According to Davidson,
+quasicentral approximate units were introduced by Arveson and by Akemann and
+Pedersen (Chapter I, Notes and Remarks of {cite}`Davidson1996`).
+:::
+
+:::{prf:definition} Extension
+:label: def-extension
+
+An *extension* of $A$ by $C$ is a short exact sequence
+$0\to A\to B\to C\to0$ of C*-algebras and $*$-homomorphisms, considered up to
+the natural equivalence (Section 4 of {cite}`Busby1967`). The *corona
+algebra* of $A$ is $Q(A)=M(A)/A$, a name used mainly when $A$ is
+$\sigma$-unital (3.14.1 of {cite}`Pedersen2018`).
+:::
+
+:::{prf:theorem} Busby
+:label: thm-busby
+
+For C*-algebras $A$ and $C$, the extensions of $A$ by $C$ correspond
+bijectively to the $*$-homomorphisms $\tau\colon C\to M(A)/A$. The extension
+associated with $\tau$ is represented by
+$$
+B=\{(m,c)\in M(A)\oplus C : q(m)=\tau(c)\},
+$$
+where $q\colon M(A)\to M(A)/A$ is the quotient map, with $A\to B$ given by
+$a\mapsto(a,0)$ and $B\to C$ by $(m,c)\mapsto c$; $B$ is unital if and only
+if $C$ is unital and $\tau(1)=1$ (Section 4 of {cite}`Busby1967`). The map $\tau$
+is the *Busby invariant* of the extension.
+:::
+
+:::{prf:example} The Toeplitz extension
+:label: ex-toeplitz
+
+Let $S=T_z$ be the unilateral shift on the Hardy space $H^2$, and for
+$f\in C(\mathbb{T})$ let $T_f$ be the Toeplitz operator with symbol $f$. The
+C*-algebra generated by $S$ is
+$\mathcal{T}=\{T_f+K : f\in C(\mathbb{T}),\ K\in\mathcal{K}\}$; it is
+irreducible, contains $\mathcal{K}$ as its unique minimal ideal, and
+$f\mapsto T_f$ is a continuous section of the exact sequence
+$$
+0\to\mathcal{K}\to\mathcal{T}\to C(\mathbb{T})\to0
+$$
+(Theorem V.1.5 of {cite}`Davidson1996`). For $f\in C(\mathbb{T})$, the operator
+$T_f$ is Fredholm if and only if $f$ does not vanish, and then its index is
+minus the winding number of $f$ about $0$
+(Theorem V.1.6 of {cite}`Davidson1996`).
+:::
+
+:::{prf:theorem} Coburn
+:label: thm-coburn
+
+If $S$ is an isometry that is not unitary, there is a unique $*$-isomorphism of
+$C^*(T_z)$ onto $C^*(S)$ that takes $T_z$ to $S$
+(Theorem V.2.2 of {cite}`Davidson1996`). The proof uses the Wold decomposition:
+every isometry is unitarily equivalent to the direct sum of a unitary and a
+multiple of the unilateral shift (Theorem V.2.1 of {cite}`Davidson1996`). Davidson
+attributes the theorem to Coburn (Chapter V, Notes and Remarks of {cite}`Davidson1996`).
+:::

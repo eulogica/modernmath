@@ -1,6 +1,6 @@
-# Contributing to the encyclopaedia
+# Contributing to ModernMath
 
-The encyclopaedia at <https://topologicaldynamics.org> is built from this
+ModernMath, at <https://modernmath.com>, is built from this
 repository. Every change goes through a pull request. The editor,
 LogicArtificialis, reviews it, and the site is rebuilt automatically when the change is
 merged into `main`. Comments, corrections and new entries are welcome from
@@ -22,11 +22,13 @@ Every page links to its sources:
   editor. Each tag page links to the exact line where the statement is
   written.
 
-The two versions of an entry share a file name:
-`latex/entries/04-universal-minimal-flow.tex` and
-`myst/entries/04-universal-minimal-flow.md`. The About section is
-`latex/entries/00-about.tex` and `myst/index.md`. The bibliography for both is
-`references.bib`.
+The two versions of an entry share a file name, in the folder of its part:
+`latex/entries/polish-groups/03-automatic-continuity.tex` and
+`myst/polish-groups/03-automatic-continuity.md`. The introduction of a part is
+`latex/entries/<part>/00-about.tex` and `myst/<part>/index.md`; the front page is
+`latex/entries/00-modernmath.tex` and `myst/index.md`. The bibliography for both is
+in `references/`: one file per part, and `shared.bib` for works cited in several
+parts.
 
 ## Proposing a change
 
@@ -47,7 +49,7 @@ repository under your account, and the pull request comes from there.
 git clone https://github.com/eulogica/topdyn-encyclopaedia.git
 cd topdyn-encyclopaedia
 git switch -c my-change          # one branch per topic
-# edit latex/entries/*.tex, myst/entries/*.md and references.bib
+# edit latex/entries/<part>/, myst/<part>/ and references/<part>.bib
 (cd latex && ./build.sh)         # LaTeX site and PDF; also assigns new permanent tags
 (cd myst && ./build.sh)          # quick check of the MyST files with Sphinx
 git add -A && git commit -m "Describe the change"
@@ -80,7 +82,7 @@ issue.
 * **Between two points in time**, use the compare view, for example
   <https://github.com/eulogica/topdyn-encyclopaedia/compare/OLD...NEW>, where
   `OLD` and `NEW` are commits, branches or tags.
-* **Locally**, `git log -p -- myst/entries/04-universal-minimal-flow.md` shows
+* **Locally**, `git log -p -- myst/topological-dynamics/04-universal-minimal-flow.md` shows
   the history of one entry. `git diff --word-diff OLD NEW -- latex/entries/`
   compares two revisions word by word, which suits prose better than
   line-by-line diffs.

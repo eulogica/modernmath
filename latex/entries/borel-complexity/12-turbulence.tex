@@ -1,0 +1,86 @@
+\section{Turbulence}\label{sec:turbulence}
+
+Hjorth's theory of turbulence gives a dynamical obstruction to classification
+by countable structures. Actions of $S_\infty$ cannot be turbulent, and a
+turbulent orbit equivalence relation is not Borel reducible to any orbit
+equivalence relation of $S_\infty$. The translation actions of the classical
+sequence spaces are turbulent.
+
+\begin{definition}[Local orbits]\label{def:local-orbit}
+\uses{def:g-space-bc}
+Let $X$ be a Polish $G$-space, $U\subseteq X$ open, $x\in U$, and
+$V\subseteq G$ an open neighbourhood of the identity. The \emph{local
+$U$-$V$-orbit} $O(x,U,V)$ of $x$ is the set of $y\in U$ for which there are
+$x=x_0,x_1,\dots,x_l=y$ in $U$ and $g_0,\dots,g_{l-1}\in V$ with
+$x_{i+1}=g_i\cdot x_i$ for all $i<l$ \cite[Definition~10.2.1]{Gao2009}.
+\end{definition}
+
+\begin{definition}[Turbulent actions]\label{def:turbulent}
+\uses{def:local-orbit}
+The action of a Polish group $G$ on a Polish $G$-space $X$ is \emph{turbulent}
+if every orbit is dense, every orbit is meagre, and every local orbit
+$O(x,U,V)$ is somewhere dense \cite[Definition~10.3.1]{Gao2009}; see
+\cite[Definition~3.13]{Hjorth2000} for Hjorth's original formulation. It is
+\emph{generically turbulent} if it is turbulent on a comeagre subset of $X$
+\cite[Definition~10.3.2]{Gao2009}.
+\end{definition}
+
+\begin{theorem}[Hjorth's turbulence theorem]\label{thm:hjorth-turbulence}
+\uses{def:turbulent, def:classifiable}
+Let $G$ be a Polish group and $X$ a turbulent Polish $G$-space. Then
+$E^X_G\not\leq_BE^Y_{S_\infty}$ for every Polish $S_\infty$-space $Y$. In
+particular, $E^X_G$ does not admit classification by countable structures
+\cite[Corollary~3.19]{Hjorth2000}, \cite[Corollary~10.4.3]{Gao2009}.
+\end{theorem}
+
+\begin{definition}[Translation relations of sequence spaces]\label{def:ellp}
+\uses{def:orbit-er, ex:polish-groups-bc, def:cc-polish-subgroup}
+For $1\leq p<\infty$, $\ell^p$ is the set of $x\in\mathbb{R}^{\mathbb{N}}$
+with $\sum_n|x_n|^p<\infty$, and $c_0$ the set of sequences converging to
+$0$. They are Polish subgroups of $\mathbb{R}^{\mathbb{N}}$
+(Definition~\ref{def:cc-polish-subgroup}): their Banach space topologies are
+Polish group topologies generating their Borel structure; in the terminology
+of \cite[Definition~8.2.3]{Gao2009} they are \emph{Polishable}. The coset
+equivalence relations $x\mathrel{E_{\ell^p}}y\iff x-y\in\ell^p$ and
+$x\mathrel{E_{c_0}}y\iff x-y\in c_0$ on $\mathbb{R}^{\mathbb{N}}$ are the
+orbit equivalence relations of the translation actions of these Polish groups
+\cite[Sections~8.2 and~8.4]{Gao2009}.
+\end{definition}
+
+\begin{theorem}\label{thm:translation-turbulent}
+\uses{def:turbulent, def:ellp}
+Let $G\subseteq\mathbb{R}^{\mathbb{N}}$ be a Polish subgroup that is
+\emph{strongly dense}: $G\neq\mathbb{R}^{\mathbb{N}}$, but every finite
+sequence $(x_0,\dots,x_{n-1})$ of reals is the beginning of some element of
+$G$. Then the translation action of $G$ on $\mathbb{R}^{\mathbb{N}}$ is
+turbulent \cite[Theorem~10.5.2]{Gao2009}.
+\end{theorem}
+
+\begin{corollary}\label{cor:ellp-not-classifiable}
+\uses{thm:translation-turbulent, thm:hjorth-turbulence, thm:becker-kechris-realisation}
+For $1\leq p<\infty$, neither $E_{\ell^p}$ nor $E_{c_0}$ is Borel reducible to
+an orbit equivalence relation of a Borel action of $S_\infty$; in particular
+they do not admit classification by countable structures
+\cite[Corollary~10.5.3]{Gao2009}.
+\end{corollary}
+
+\begin{proof}
+The groups $\ell^p$ and $c_0$ are strongly dense Polish subgroups of
+$\mathbb{R}^{\mathbb{N}}$, so their translation actions are turbulent by
+Theorem~\ref{thm:translation-turbulent}. A Borel $S_\infty$-space is Borel
+isomorphic to a Polish $S_\infty$-space
+(Theorem~\ref{thm:becker-kechris-realisation}), so
+Theorem~\ref{thm:hjorth-turbulence} applies.
+\end{proof}
+
+\begin{theorem}[Dougherty--Hjorth \cite{DoughertyHjorth1999}]\label{thm:dougherty-hjorth}
+\uses{def:ellp}
+For $1\leq p<q<\infty$, $E_{\ell^p}<_BE_{\ell^q}$
+\cite{DoughertyHjorth1999}, \cite[Theorem~8.4.3]{Gao2009}.
+\end{theorem}
+
+\begin{proposition}\label{prop:e0-below-ellp}
+\uses{def:ellp, def:e0}
+$E_0\leq_BE_{\ell^p}$ for every $1\leq p<\infty$
+\cite[Lemma~8.4.1]{Gao2009}.
+\end{proposition}

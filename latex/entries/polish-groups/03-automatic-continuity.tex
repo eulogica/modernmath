@@ -1,0 +1,91 @@
+\section{Baire category and automatic continuity}\label{sec:automatic-continuity}
+
+Polish groups are Baire spaces, and in a Baire group a large set has a large
+set of quotients: by Pettis's theorem, $A^{-1}A$ contains a neighbourhood of
+the identity when $A$ is non-meagre and has the Baire property. This makes
+every Borel homomorphism between Polish groups continuous, every continuous
+surjective homomorphism open, and the Polish group topology of a group, when
+there is one, determined by its Borel sets.
+
+\begin{proposition}\label{prop:baire-groups}
+\uses{def:polish-group}
+For a topological group $G$ the following are equivalent
+\cite[Proposition~2.3.1]{Gao2009}, \cite[Proposition~9.8]{Kechris1995}.
+\begin{enumerate}
+\item $G$ is a Baire space.
+\item $G$ is not meagre in itself.
+\item Some non-meagre subset of $G$ has the Baire property.
+\end{enumerate}
+Every Polish group is a Baire space, by the Baire category theorem
+\cite[Theorem~8.4]{Kechris1995}.
+\end{proposition}
+
+\begin{theorem}[Pettis]\label{thm:pettis}
+\uses{prop:baire-groups}
+Let $G$ be a topological group and $A\subseteq G$ a non-meagre set with the
+Baire property. Then $A^{-1}A=\{a^{-1}b : a,b\in A\}$ contains an open
+neighbourhood of $1_G$ \cite[Theorem~9.9]{Kechris1995},
+\cite[Theorem~2.3.2]{Gao2009}, \cite[Theorem~1.2.5]{BeckerKechris1996}.
+\end{theorem}
+
+\begin{proof}
+Let $U$ be a non-empty open set with $A\mathbin{\triangle}U$ meagre, and choose
+$g\in G$ and an open neighbourhood $V$ of $1_G$ with $gVV^{-1}\subseteq U$.
+For $h\in V$ the set $U\cap Uh$ contains $gV$ and differs from $A\cap Ah$ by a
+meagre set, so $A\cap Ah$ is non-empty since $G$ is Baire
+(Proposition~\ref{prop:baire-groups}); that is, $h\in A^{-1}A$
+\cite[Theorem~9.9]{Kechris1995}.
+\end{proof}
+
+\begin{corollary}\label{cor:baire-subgroups}
+\uses{thm:pettis}
+A subgroup of a Baire topological group that has the Baire property and is
+not meagre is clopen \cite[Exercise~2.3.3]{Gao2009},
+\cite[Exercise~9.11]{Kechris1995}. Every proper subspace of a Banach space that
+has the Baire property is meagre \cite[Exercise~9.11]{Kechris1995}.
+\end{corollary}
+
+\begin{theorem}\label{thm:automatic-continuity}
+\uses{thm:pettis, prop:baire-groups}
+Let $\varphi\colon G\to H$ be a homomorphism of Polish groups. If $\varphi$ is
+Baire measurable, in particular if it is Borel, then $\varphi$ is continuous.
+If moreover $\varphi(G)$ is not meagre in $H$, then $\varphi$ is open
+\cite[Theorem~2.3.3]{Gao2009}, \cite[Theorem~1.2.6]{BeckerKechris1996},
+\cite[Theorem~9.10]{Kechris1995}.
+\end{theorem}
+
+\begin{proof}
+It suffices to prove continuity at $1_G$. Let $U$ be an open neighbourhood of
+$1_H$ and $V$ one with $V^{-1}V\subseteq U$. If $\{h_n\}$ is dense in $H$, the
+sets $\varphi^{-1}(h_nV)$ cover $G$, so one of them, $A$, is non-meagre, and $A$
+has the Baire property. By Theorem~\ref{thm:pettis}, $A^{-1}A$ contains an open
+neighbourhood of $1_G$, and
+$A^{-1}A\subseteq\varphi^{-1}(V^{-1}V)\subseteq\varphi^{-1}(U)$
+\cite[Theorem~9.10]{Kechris1995}.
+\end{proof}
+
+\begin{corollary}\label{cor:open-mapping}
+\uses{thm:automatic-continuity, thm:quotients}
+A continuous surjective homomorphism $\varphi\colon G\to H$ of Polish groups is
+open, and the induced map $G/\ker\varphi\to H$ is an isomorphism of topological
+groups \cite[Corollary~2.3.4]{Gao2009},
+\cite[Section~1.2]{BeckerKechris1996}.
+\end{corollary}
+
+\begin{corollary}\label{cor:unique-topology}
+\uses{thm:automatic-continuity}
+A Borel measurable algebraic isomorphism between Polish groups is an
+isomorphism of topological groups. Consequently, if a group admits two Polish
+topologies making it a topological group, and these topologies have the same
+Borel sets, then they are equal \cite[Section~1.2]{BeckerKechris1996},
+\cite[Exercises~2.3.5 and~2.3.7]{Gao2009}.
+\end{corollary}
+
+\begin{proposition}\label{prop:separate-continuity}
+\uses{prop:baire-groups}
+Let $G$ be a group with a metrizable topology that is Baire, in which inversion
+is continuous and multiplication is separately continuous. Then $G$ is a
+topological group \cite[Corollary~9.15]{Kechris1995}. If the topology is
+Polish, the hypothesis that inversion is continuous can be dropped
+\cite[Remark after Corollary~9.15]{Kechris1995}.
+\end{proposition}

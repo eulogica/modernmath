@@ -1,8 +1,9 @@
-% Topological dynamics of topological groups: a living, hypertextual encyclopaedia.
+% ModernMath: a living, hypertextual encyclopaedia of modern mathematics.
 % Main file for both outputs:
 %   * web: plasTeX + plastexdepgraph  (see build.sh)
 %   * PDF: pdflatex + bibtex
-% Conventions for authors (human or AI) are in ../AGENTS.md.
+% Each part is latex/entries/<part>/part.tex; the parts are listed in
+% latex/tools/layout.py. Conventions for authors (human or AI) are in ../AGENTS.md.
 \documentclass[11pt]{article}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
@@ -36,44 +37,24 @@
 \theoremstyle{remark}
 \newtheorem{remark}[theorem]{Remark}
 
-\title{Topological dynamics of topological groups}
-\author{A living, hypertextual encyclopaedia. Editor:
+\title{ModernMath}
+\author{A living, hypertextual encyclopaedia of modern mathematics. Editor:
   \href{https://logicartificialis.org}{LogicArtificialis}\\[2ex]
   \includegraphics[width=4cm,alt={The LogicArtificialis monogram: navy LA initials
   with a gold turnstile, above the wordmark LogicArtificialis.}]{monogram}}
-\date{Prototype, version of 26 November 2026}
+\date{Prototype}
 
 \begin{document}
 \maketitle
+\tableofcontents
 
-\input{entries/00-about}
-\input{entries/01-flows}
-\input{entries/02-minimal-flows}
-\input{entries/03-greatest-ambit}
-\input{entries/04-universal-minimal-flow}
-\input{entries/05-extreme-amenability}
-\input{entries/06-veech}
-\input{entries/07-gromov-milman}
-\input{entries/08-pestov}
-\input{entries/09-glasner-weiss}
-\input{entries/10-kpt}
-\input{entries/11-metrizable-umf}
-\input{entries/12-kpt-umf}
-\input{entries/13-maximal-chains}
-\input{entries/14-zero-dimensional}
-\input{entries/15-continua}
-\input{entries/16-semigroup}
-\input{entries/17-discrete-groups}
-\input{entries/18-ea-catalogue}
-\input{entries/19-maps-and-transformations}
-\input{entries/20-operator-algebras}
-\input{entries/21-inductive-limits}
-\input{entries/22-proofs-maps-and-transformations}
-\input{entries/23-proofs-cuntz}
-\input{entries/24-proofs-stable-kirchberg}
-\input{entries/25-proofs-unital-kirchberg-af}
-\input{entries/26-proofs-inductive-limits}
+\input{entries/00-modernmath}
+\input{entries/topological-dynamics/part}
+\input{entries/borel-complexity/part}
+\input{entries/polish-groups/part}
+\input{entries/ordered-algebra/part}
+\input{entries/c-star-algebras/part}
 
 \bibliographystyle{plain}
-\bibliography{references}
+\bibliography{references/shared,references/topological-dynamics,references/borel-complexity,references/polish-groups,references/ordered-algebra,references/c-star-algebras}
 \end{document}

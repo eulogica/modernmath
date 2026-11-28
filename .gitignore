@@ -7,6 +7,6 @@ latex/*.bbl
 latex/*.blg
 latex/*.toc
 latex/*.paux
-latex/main.pdf
+latex/modernmath.pdf
 latex/_figures/
 __pycache__/

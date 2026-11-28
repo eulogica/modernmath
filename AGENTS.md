@@ -6,39 +6,81 @@ changing anything. (CLAUDE.md and similar files should simply point here.)
 
 ## What this is
 
-A living, hypertextual encyclopaedia of the topological dynamics of
-topological groups, with an emphasis on universal minimal flows. Editor:
-LogicArtificialis. It is currently a **prototype with two parallel versions of the
-same entries**, kept so the two toolchains can be compared:
+**ModernMath**, a living, hypertextual encyclopaedia of modern mathematics,
+published at <https://modernmath.com>. Editor: LogicArtificialis. Its fields are its
+**parts** (see "Parts and parallel work" below). It is currently a **prototype with
+two parallel versions of the same entries**, kept so the two toolchains can be
+compared:
 
 | Folder   | Source format  | Built with                         | Extras                                         |
 |----------|----------------|------------------------------------|------------------------------------------------|
 | `latex/` | LaTeX          | plasTeX + plastexdepgraph, pdflatex | permanent tags, dependency graph, proof trees, PDF |
 | `myst/`  | MyST Markdown  | Sphinx + myst-parser + sphinx-proof | hover previews of references, search           |
 
-Both use `references.bib`. When one version is chosen, delete the other and
-this table.
+Both use the bibliography in `references/`. When one version is chosen, delete
+the other and this table.
+
+## Parts and parallel work
+
+The parts, their folders and their tag blocks are listed in
+`latex/tools/layout.py`, which every tool reads:
+
+| Part | Folder | Tag block |
+|---|---|---|
+| Topological dynamics | `topological-dynamics` | `0` |
+| Borel complexity | `borel-complexity` | `1` |
+| Polish groups | `polish-groups` | `2` |
+| Ordered algebraic structures | `ordered-algebra` | `3` |
+| C*-algebras | `c-star-algebras` | `4` |
+| Banach spaces | `banach-spaces` | `5` |
+| Category theory | `category-theory` | `6` |
+
+A part owns these files, and only work on that part changes them:
+
+* `latex/entries/<part>/`: its entries, `00-about.tex` (its introduction) and
+  `part.tex` (`\part{...}`, the strands of the map, the `\input` lines in order);
+* `myst/<part>/`: the MyST twins, with `index.md` as the twin of `00-about.tex`;
+* `references/<part>.bib`: the works cited only in this part;
+* the tags of its block in `latex/tags` (`tags.py assign` gives a new label the
+  next tag of its part's block, so parts never assign the same tag).
+
+Shared files change only with care, in a pull request of their own: the front
+matter (`latex/entries/00-modernmath.tex`, `myst/index.md`), `latex/modernmath.tex`,
+`references/shared.bib` (works cited in more than one part), `myst/myst.yml`, the
+tools and this file. Several sessions can work at once, each on its own branch and
+its own part, without conflicts.
+
+A result belongs to one part, the one whose subject it is; other parts cite it
+by its label instead of stating it again. Before adding a definition or theorem,
+search the whole encyclopaedia for it (`grep -rn "label{" latex/entries`). To add
+a part, add it to `layout.PARTS` and `latex/modernmath.tex`, create its folders,
+and give it the next free block.
 
 ## Rules for content
 
 1. **Never invent mathematics or attributions.** Every theorem attributed to
    someone must be checked against the original paper (statement, hypotheses,
-   year) and cited with a key from `references.bib`. If you cannot check a
+   year) and cited with a key from the bibliography. If you cannot check a
    claim, do not add it; write it in an issue instead.
 2. **Bibliography.** Add a BibTeX entry only after checking it against the
    publisher, MathSciNet, zbMATH or arXiv. Give a DOI only if you confirmed it.
+   Put it in the part's `references/<part>.bib`, or in `references/shared.bib`
+   when another part cites the same work; a key is defined in one file only.
 3. **Keep the two versions in sync** while both exist: the same entry, the same
    statements, the same wording.
 4. Language: British English ("neighbourhood", "colouring", "encyclopaedia").
-5. Conventions fixed in the entries: topological groups and compact spaces are
-   Hausdorff; actions are left actions; uniformities as in the definition of
-   right uniformly continuous functions (`def:ruc` / `def-ruc`).
+5. Conventions are fixed in the introduction of each part. In topological
+   dynamics: topological groups and compact spaces are Hausdorff; actions are
+   left actions; uniformities as in the definition of right uniformly continuous
+   functions (`def:ruc` / `def-ruc`).
 6. Seed entries were drafted with AI assistance and are marked as not yet
-   reviewed in the About section. Keep that note accurate.
+   reviewed in the introduction of their part. Keep that note accurate.
 
 ## LaTeX version (`latex/`)
 
-* One file per entry in `latex/entries/`, included from `latex/main.tex`.
+* One file per entry in `latex/entries/<part>/`, input in order from the part's
+  `part.tex`; `latex/modernmath.tex` inputs the front matter
+  (`entries/00-modernmath.tex`) and the parts.
 * Every section and statement has a `\label`. Prefixes: `sec:`, `def:`,
   `thm:`, `prop:`, `cor:`, `lem:`, `rem:`, `ex:` (and `fig:` for figures),
   followed by a descriptive
@@ -63,19 +105,23 @@ this table.
   (add with `\newtheorem` if needed), `remark`, `example`, `proof`.
 * **Permanent tags** (`latex/tags`). Each label gets a four-character tag such
   as `000I`, assigned automatically by `latex/tools/tags.py assign` (run by
-  `build.sh`). The file is **append-only**: never edit, reorder, reuse or
+  `build.sh`). The first character is the block of the label's part (`2…` for
+  Polish groups); topological dynamics keeps its tags from before the merge, and
+  `legacy/<part>.tsv` records the old tags of the other parts. The file is **append-only**: never edit, reorder, reuse or
   delete a line, even if a statement is moved, renumbered, reworded or
   removed. Commit the updated `tags` file together with the new labels.
 * **One `\label` per item.** plasTeX keeps only the last label of an item, so a
   `\uses` of another one is lost and the dependency drops out of the proof
   trees. `tags.py check` fails on an item with two labels.
 * Build: `cd latex && ./build.sh` → `_site/latex/index.html` and
-  `latex/main.pdf`.
+  `latex/modernmath.pdf`.
 
 ## MyST version (`myst/`)
 
-* One Markdown file per entry in `myst/entries/`, listed in the toctree of
-  `myst/index.md`.
+* One Markdown file per entry in `myst/<part>/`, with the same file name as its
+  LaTeX twin; the part's introduction is `myst/<part>/index.md`. Each part is a
+  folder of the site: modernmath.com/<part>/<entry> (the number in front of the
+  file name is dropped).
 * Statements are `:::{prf:theorem} Title` blocks (also `prf:definition`,
   `prf:proposition`, `prf:corollary`, `prf:lemma`, `prf:remark`,
   `prf:example`, `prf:proof`) with a `:label:` line. Labels use the LaTeX label
@@ -110,18 +156,20 @@ this table.
   `myst/tools/site_map.py` and `postprocess.py`: do not add `:class: dropdown`
   or such lists by hand. Give every subsection of a Proofs entry a `\label`, so
   that the roadmap can link to it.
-* Write maths in titles and in `references.bib` as TeX, as everywhere else.
+* Write maths in titles and in the `.bib` files as TeX, as everywhere else.
   mystmd shows page titles and bibliography entries as plain text, so the same
   step writes the maths in MyST page titles in Unicode ("S∞") and has the build
-  read a copy of `references.bib` with its maths in Unicode. `postprocess.py`
+  read copies of the `.bib` files with their maths in Unicode. `postprocess.py`
   does the same for browser-tab titles and tooltips on the LaTeX site. Never
-  put Unicode maths in `references.bib` itself: pdflatex rejects characters
+  put Unicode maths in the `.bib` files themselves: pdflatex rejects characters
   such as 𝕊 or ∞.
-* The front page of both versions shows the map of the encyclopaedia, drawn by
+* The front page of both versions shows the map of ModernMath, drawn by
   `myst/widgets/encyclopaedia-map.mjs`: the entries by strand, and for each
   strand a map of its results. Its data come from the LaTeX sources through
-  `latex/tools/site_map.py`, whose `STRANDS` list names the first entry of each
-  strand; a new entry joins the strand of the entry before it. In
+  `latex/tools/site_map.py`; each part's `part.tex` names the first entry of each
+  of its strands in a `% strand:` line, and a new entry joins the strand of the
+  entry before it. A strand whose title starts with "Proofs" holds the proofs of
+  its part. In
   `myst/index.md` the line `% map-of-the-encyclopaedia` marks where the map
   goes; on the LaTeX site `postprocess.py` puts it under the title.
 * The same files build with two engines:
@@ -129,16 +177,17 @@ this table.
     `cd myst && ./build.sh` → `_site/myst/index.html`.
   * mystmd (newer engine, Jupyter Book 2, configured in `myst/myst.yml`):
     `cd myst && myst start` for a live preview, `myst build --html` for a
-    static site in `myst/_build/html`. New entries must be added both to the
-    toctree in `index.md` (Sphinx) and to `toc:` in `myst.yml` (mystmd).
-    mystmd warns about the toctree directive in `index.md`; that warning is
-    expected while both engines are used.
+    static site in `myst/_build/html`. Both pick up the files of each part whose
+    names start with a digit (the `pattern:` lines of `toc:` in `myst.yml`, and a
+    `:glob:` toctree in each part's `index.md`), so a new entry needs no change
+    there. mystmd warns about the toctree directives; that warning is expected
+    while both engines are used.
 
 ## Figures (both versions)
 
 * Figures are SVG files in `figures/`, shared by both versions and drawn by
-  `figures/make_figures.py` (standard library only; run
-  `python3 figures/make_figures.py` and commit the SVGs it writes). Edit the
+  one script per part, `figures/make_<part>.py` (standard library only; run it
+  and commit the SVGs it writes; a figure's name is unique in the encyclopaedia). Edit the
   script, not the SVGs. Each SVG has a `<title>`, used as the alt text on both
   sites.
 * LaTeX: a `figure` environment with `\includegraphics[width=\linewidth]{NAME}`,
@@ -191,8 +240,10 @@ this table.
   entry keep the same file name. The workflow runs `myst/tools/site_map.py` at
   the same point, then restores the MyST files, so the Sphinx check sees them
   as they are in the repository.
-* **Every push to `main` is published** at <https://topologicaldynamics.org>
-  (mystmd build at the root, LaTeX build at `/latex/`). Work on a branch and
+* **Every push to `main` is published** at <https://modernmath.com> (mystmd build
+  at the root, each part at `/<part>/`, LaTeX build at `/latex/`, proof tree at
+  `/proof-tree/`). Until the switch-over in MERGE-PLAN.md, work on the branch
+  `modernmath` or on branches made from it. Work on a branch and
   open a pull request; the build workflow in `.github/workflows/build.yml` must
   pass before merging.
 * Besides building, the workflow fails if a label has no tag or an item has two
@@ -200,4 +251,4 @@ this table.
   the proofs of an entry are not in the LaTeX order (`myst/tools/site_map.py`);
   or if raw TeX shows anywhere on the built site, such as maths in a MyST page
   title or a stray `\label` in a MyST file (`latex/tools/check_site.py`).
-* Do not commit build output (`_site/`, `*.aux`, `main.pdf`, ...).
+* Do not commit build output (`_site/`, `*.aux`, `modernmath.pdf`, ...).

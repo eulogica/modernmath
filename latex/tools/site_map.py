@@ -4,7 +4,7 @@
 Both versions show the same map on their front page, drawn by the widget
 myst/widgets/encyclopaedia-map.mjs: the MyST version through myst/tools/site_map.py,
 which runs before `myst build`, and the LaTeX version through postprocess.py. This
-module reads latex/main.tex and latex/entries/*.tex (standard library only, so it
+module reads latex/modernmath.tex and the entries of every part (standard library only, so it
 runs before anything is built) and returns:
 
   * the entries, grouped into the strands below, with their section numbers;
@@ -28,16 +28,11 @@ import re
 import unicodedata
 from pathlib import Path
 
-# The strands of the map: each begins at the entry named here and runs to the next.
-# A new entry joins the strand of the entry before it.
-STRANDS = [
-    ("01-flows", "Foundations"),
-    ("07-gromov-milman", "Extreme amenability and Ramsey theory"),
-    ("11-metrizable-umf", "Computing universal minimal flows"),
-    ("18-ea-catalogue", "Groups from analysis and operator algebras"),
-    ("22-proofs-maps-and-transformations", "Proofs"),
-]
-PROOF_STRAND = "Proofs"
+import layout
+
+# The strands of the map are named in each part's part.tex (latex/tools/layout.py):
+# each begins at the entry named there and runs to the next; a new entry joins the
+# strand of the entry before it. The introduction of a part is in no strand.
 
 KINDS = ("definition", "theorem", "proposition", "corollary", "lemma", "conjecture",
          "example", "remark")
@@ -162,7 +157,7 @@ def plain(tex):
 def read(latex_dir):
     """Entries, statements, dependencies and proof locations, from the LaTeX sources."""
     latex_dir = Path(latex_dir)
-    files = re.findall(r"\\input\{entries/([^}]+)\}", (latex_dir / "main.tex").read_text())
+    files = layout.stems(latex_dir)
     entries, statements, deps, proved_in, aliases, proofs = [], [], {}, {}, {}, []
     figures, subsections = [], []
     raw = []  # (label, where, uses) before aliases are resolved
@@ -261,10 +256,10 @@ def read(latex_dir):
 
 def proof_entries(src):
     """The files of the entries in the Proofs strand."""
-    starts, strand, files = dict(STRANDS), None, set()
+    starts, strand, files = dict(layout.strands()), None, set()
     for e in src["entries"]:
-        strand = starts.get(e["file"], strand)
-        if strand == PROOF_STRAND:
+        strand = None if layout.is_intro(e["file"]) else starts.get(e["file"], strand)
+        if strand and strand.startswith(layout.PROOFS):
             files.add(e["file"])
     return files
 
@@ -427,18 +422,23 @@ def roadmap(src, stem, version):
 
 
 def myst_slug(stem):
-    return re.sub(r"^\d+-", "", stem) + "/"
+    return layout.myst_slug(stem)
 
 
 def map_data(src, version):
     """The widget's data. version is "myst" (links relative to the MyST front page) or
     "latex" (links relative to the LaTeX front page)."""
-    starts = dict(STRANDS)
+    starts = dict(layout.strands())
     strands, strand_of = [], {}
+    current = False  # whether the entry is in a strand: not after a part's introduction
     for e in src["entries"]:
+        if layout.is_intro(e["file"]):
+            current = False
+            continue
         if e["file"] in starts:
             strands.append(dict(title=starts[e["file"]], entries=[]))
-        if strands:
+            current = True
+        if strands and current:
             strands[-1]["entries"].append(e["n"])
             strand_of[e["n"]] = len(strands) - 1
     entry = {e["n"]: e for e in src["entries"]}
@@ -460,7 +460,7 @@ def map_data(src, version):
         st[w]["kind"] in ("theorem", "proposition", "corollary", "lemma", "definition")
         for w in users.get(l, ()))}
     in_proofs = {l for l, s in st.items() if s["section"] in strand_of
-                 and strands[strand_of[s["section"]]]["title"] == PROOF_STRAND}
+                 and strands[strand_of[s["section"]]]["title"].startswith(layout.PROOFS)}
     topical = {l for l, s in st.items() if s["section"] in strand_of} - in_proofs
     # The main results stated in the Proofs entries are drawn with the strand whose
     # proofs those entries hold (the widget shows the Proofs strand's results there).

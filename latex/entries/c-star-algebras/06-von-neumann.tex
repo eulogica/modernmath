@@ -1,0 +1,125 @@
+\section{Weak topologies and von Neumann algebras}\label{sec:von-neumann}
+
+Besides the norm topology, $B(H)$ carries the weak and strong operator
+topologies. The C*-algebras closed in them, the von Neumann algebras, are
+characterised algebraically by the double commutant theorem, and
+Kaplansky's density theorem controls norms when approximating in these
+topologies. These results are the main tools for passing from a C*-algebra
+to the operators of its representations.
+
+\begin{definition}[Weak and strong operator topologies]\label{def:operator-topologies}
+\uses{ex:cstar-algebras}
+The \emph{weak operator topology} (WOT) on $B(H)$ is the weakest topology for
+which the functions $T\mapsto\langle Tx,y\rangle$, $x,y\in H$, are
+continuous; the \emph{strong operator topology} (SOT) is the weakest for which
+the maps $T\mapsto Tx$, $x\in H$, are continuous. So $T_\alpha\to T$ in the
+WOT if and only if $\langle T_\alpha x,y\rangle\to\langle Tx,y\rangle$ for all
+$x,y$, and in the SOT if and only if $T_\alpha x\to Tx$ for all $x$
+\cite[Section~I.6]{Davidson1996}.
+\end{definition}
+
+\begin{remark}\label{rem:adjoint-not-sot}
+\uses{def:operator-topologies}
+The SOT is stronger than the WOT and weaker than the norm topology. The
+adjoint is WOT-continuous but not SOT-continuous: if $S$ is the unilateral
+shift on $\ell^2$, then $(S^*)^n\to0$ in the SOT, while $S^n$ is an isometry
+for every $n$ and converges to $0$ in the WOT but not in the SOT
+\cite[Section~I.6]{Davidson1996}.
+\end{remark}
+
+\begin{proposition}\label{prop:wot-sot-functionals}
+\uses{def:operator-topologies}
+The WOT-continuous and the SOT-continuous linear functionals on $B(H)$
+coincide; they are the functionals
+$T\mapsto\sum_{i=1}^n\langle Tx_i,y_i\rangle$ for finitely many vectors
+$x_1,\dots,x_n,y_1,\dots,y_n\in H$ \cite[Proposition~I.6.1]{Davidson1996}.
+Consequently, a convex subset of $B(H)$ is WOT-closed if and only if it is
+SOT-closed \cite[Corollary~I.6.2]{Davidson1996}.
+\end{proposition}
+
+\begin{proposition}\label{prop:ball-metrizable}
+\uses{def:operator-topologies}
+If $H$ is separable, the unit ball of $B(H)$ is metrizable in both the weak
+and the strong operator topology \cite[Proposition~I.6.3]{Davidson1996}.
+\end{proposition}
+
+\begin{lemma}\label{lem:monotone-convergence}
+\uses{def:operator-topologies}
+An increasing net $(T_\alpha)$ of self-adjoint operators that is bounded above
+by an operator converges in the SOT to its least upper bound. If the
+$T_\alpha$ are projections, the limit is the projection onto the closure of
+the union of their ranges \cite[Lemma~I.6.4]{Davidson1996}.
+\end{lemma}
+
+\begin{definition}[von Neumann algebra]\label{def:von-neumann-algebra}
+\uses{def:operator-topologies}
+The \emph{commutant} of a subset $S$ of $B(H)$ is
+$S'=\{T\in B(H) : ST=TS\text{ for all }S\in S\}$, and $S''=(S')'$. A
+\emph{von Neumann algebra} is a C*-subalgebra of $B(H)$ that contains the
+identity and is WOT-closed. If $S$ is self-adjoint, then $S'$ is a von
+Neumann algebra; in particular so is the commutant of a C*-algebra
+\cite[Section~I.7]{Davidson1996}.
+\end{definition}
+
+\begin{theorem}[von Neumann's double commutant theorem]\label{thm:double-commutant}
+\uses{def:von-neumann-algebra, prop:wot-sot-functionals}
+Let $A$ be a C*-subalgebra of $B(H)$ with trivial null space, that is, such
+that $ax=0$ for all $a\in A$ only if $x=0$. Then the SOT-closure and the
+WOT-closure of $A$ are both equal to $A''$
+\cite[Theorem~I.7.1]{Davidson1996}. In particular a C*-subalgebra of $B(H)$ that contains the identity
+is a von Neumann algebra if and only if it equals its
+double commutant. Davidson attributes the theorem to von Neumann
+\cite[Chapter~I, Notes and Remarks]{Davidson1996}.
+\end{theorem}
+
+\begin{proof}
+Since the SOT is stronger than the WOT and $A''$ is WOT-closed, it suffices
+to approximate $T\in A''$ in the SOT. Given $x\in H$, the projection $P$ onto
+$\overline{Ax}$ lies in $A'$, and $x\in\overline{Ax}$ because $A$ has trivial
+null space; so $Tx=TPx=PTx\in\overline{Ax}$, and $Tx$ is approximated by
+elements $ax$. For finitely many vectors $x_1,\dots,x_n$, apply this to the
+algebra $\{a\oplus\cdots\oplus a : a\in A\}$ on $H^n$, whose double commutant
+consists of the operators $T\oplus\cdots\oplus T$ with $T\in A''$, and to the
+vector $(x_1,\dots,x_n)$.
+\end{proof}
+
+\begin{theorem}[Kaplansky's density theorem]\label{thm:kaplansky-density}
+\uses{thm:double-commutant, cor:functional-calculus}
+Let $A$ be a C*-subalgebra of $B(H)$ with trivial null space. Then the unit
+ball of $A_{\mathrm{sa}}$ is SOT-dense in the unit ball of $A''_{\mathrm{sa}}$,
+the unit ball of $A$ is SOT-dense in the unit ball of $A''$, and the positive
+part of the unit ball of $A$ is SOT-dense in the positive part of the unit
+ball of $A''$. If $A$ is unital, its unitary group is SOT-dense in the unitary
+group of $A''$ \cite[Theorem~I.7.3]{Davidson1996}. Kaplansky proved that the
+unit ball of a self-adjoint algebra of operators $M$ is strongly dense in the
+unit ball of every self-adjoint algebra $N\supseteq M$ in which $M$ is
+strongly dense \cite[Theorem~1]{Kaplansky1951}. When $H$ is separable, the
+nets may be replaced by sequences \cite[Remark~I.7.4]{Davidson1996}.
+\end{theorem}
+
+\begin{theorem}[Polar decomposition]\label{thm:polar-decomposition}
+\uses{cor:square-root, thm:double-commutant}
+Every operator $T$ on a Hilbert space can be written uniquely as $T=U|T|$,
+where $|T|=(T^*T)^{1/2}$ and $U$ is a partial isometry with initial space
+$\overline{\mathrm{Ran}\,|T|}$ and final space $\overline{\mathrm{Ran}\,T}$.
+The operator $|T|$ lies in $C^*(T)$ and $U$ lies in the von Neumann algebra
+generated by $T$; if $T$ is invertible, $U$ is a unitary of $C^*(T)$
+\cite[Theorem~I.8.1]{Davidson1996}.
+\end{theorem}
+
+\begin{theorem}\label{thm:projections-von-neumann}
+\uses{lem:monotone-convergence, cor:functional-calculus, def:von-neumann-algebra}
+In a von Neumann algebra $M$, the closed convex hull of the projections is the
+set of positive contractions of $M$, and the closed convex hull of the
+symmetries (self-adjoint unitaries) is the set of self-adjoint contractions
+\cite[Theorem~I.8.3]{Davidson1996}. In particular, a von Neumann algebra
+is the closed linear span of its projections.
+\end{theorem}
+
+\begin{theorem}[Russo--Dye]\label{thm:russo-dye}
+\uses{thm:polar-decomposition, cor:functional-calculus}
+In every unital C*-algebra, the closed convex hull of the unitary elements is
+the closed unit ball \cite[Theorem~I.8.4]{Davidson1996}. Davidson attributes
+the theorem to Russo and Dye, and the proof he gives to Kadison and Pedersen
+\cite[Chapter~I, Notes and Remarks]{Davidson1996}.
+\end{theorem}

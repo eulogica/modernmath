@@ -18,15 +18,15 @@ done
 python3 tools/tags.py assign          # gives new \label{...} a permanent tag (append-only)
 
 # PDF, and the .bbl file that plasTeX reads for the bibliography.
-pdflatex -interaction=nonstopmode -halt-on-error main.tex >/dev/null
-bibtex main >/dev/null
-pdflatex -interaction=nonstopmode -halt-on-error main.tex >/dev/null
-pdflatex -interaction=nonstopmode -halt-on-error main.tex >/dev/null
+pdflatex -interaction=nonstopmode -halt-on-error modernmath.tex >/dev/null
+bibtex modernmath >/dev/null
+pdflatex -interaction=nonstopmode -halt-on-error modernmath.tex >/dev/null
+pdflatex -interaction=nonstopmode -halt-on-error modernmath.tex >/dev/null
 
 # Website.
 rm -rf "$OUT"
 plastex --renderer=HTML5 --dir="$OUT" --split-level=1 --plugins plastexdepgraph \
-  --mathjax-url="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js" main.tex >/dev/null
+  --mathjax-url="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js" modernmath.tex >/dev/null
 python3 tools/postprocess.py "$OUT"
-cp main.pdf "$OUT/encyclopaedia.pdf"
+cp modernmath.pdf "$OUT/modernmath.pdf"
 echo "Built $OUT"

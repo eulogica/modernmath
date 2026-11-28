@@ -1,0 +1,95 @@
+\section{Orders and actions on the line}\label{sec:dynamical-realisation}
+
+Left orders are dynamical objects. A group acting faithfully on a totally
+ordered set by order-preserving bijections is left-orderable, and conversely
+the countable left-orderable groups are exactly the groups of
+orientation-preserving homeomorphisms of the real line. Convexity of a
+subgroup is the same as the existence of an invariant order on its cosets, and
+stabilisers of points are its examples.
+
+\begin{theorem}[Cantor]\label{thm:cantor}
+A countable totally ordered set without least or greatest element, in which
+every two elements have another one strictly between them, is
+order-isomorphic to $\mathbb{Q}$ \cite[Theorem~2.22]{ClayRolfsen2016}.
+\end{theorem}
+
+\begin{theorem}\label{thm:homeo-embedding}
+\uses{ex:homeo-line, thm:cantor, prop:left-extensions}
+A countable group is left-orderable if and only if it is isomorphic to a
+subgroup of $\mathrm{Homeo}_+(\mathbb{R})$
+\cite[Theorem~2.23]{ClayRolfsen2016}.
+\end{theorem}
+
+\begin{proof}
+Subgroups of $\mathrm{Homeo}_+(\mathbb{R})$ are left-orderable by
+Example~\ref{ex:homeo-line}. Conversely, replacing a countable left-ordered
+group $G$ by $G\times\mathbb{Q}$ with the lexicographic order, we may assume
+that the order is dense, and Theorem~\ref{thm:cantor} gives an
+order-preserving bijection $t\colon G\to\mathbb{Q}$. Each $g\in G$ acts on
+$\mathbb{Q}$ by $t(h)\mapsto t(gh)$, preserving the order, and this action
+extends uniquely to an order-preserving homeomorphism of $\mathbb{R}$
+\cite[Theorem~2.23 and Problem~2.24]{ClayRolfsen2016}.
+\end{proof}
+
+\begin{definition}[Dynamical realisation]\label{def:dynamical-realisation}
+\uses{thm:homeo-embedding}
+Let $(G,<)$ be a countable left-ordered group with an enumeration
+$g_0=1,g_1,\dots$. Define $t\colon G\to\mathbb{R}$ inductively by $t(g_0)=0$,
+$t(g_{i+1})=\max_{j\leq i}t(g_j)+1$ or $\min_{j\leq i}t(g_j)-1$ if $g_{i+1}$ is
+greater or smaller than $g_0,\dots,g_i$, and otherwise
+$t(g_{i+1})=(t(g_j)+t(g_k))/2$ for the $g_j<g_{i+1}<g_k$ adjacent among
+$g_0,\dots,g_i$. The action $g\cdot t(h)=t(gh)$ extends to the closure of
+$t(G)$ and affinely to its complementary intervals, giving a faithful
+homomorphism $\rho\colon G\to\mathrm{Homeo}_+(\mathbb{R})$, the
+\emph{dynamical realisation} of $<$. The order is recovered as $g>1$ if and
+only if $\rho(g)(0)>0$, and $\rho(G)$ has no global fixed point
+\cite[Section~2.4 and Problem~2.25]{ClayRolfsen2016}. It depends on the
+enumeration \cite[Section~2.4]{ClayRolfsen2016}.
+\end{definition}
+
+\begin{definition}[Relatively convex subgroups]\label{def:relatively-convex}
+\uses{def:convex-subgroup, def:left-order, prop:convex-chain}
+A subgroup of a group $G$ is \emph{relatively convex} if it is convex, in the
+sense of Definition~\ref{def:convex-subgroup}, for some left order of $G$
+\cite[Section~2.2]{ClayRolfsen2016}. The convex subgroups of a left order form
+a chain closed under unions and intersections, as in
+Proposition~\ref{prop:convex-chain}.
+\end{definition}
+
+\begin{proposition}\label{prop:convex-cosets}
+\uses{def:relatively-convex}
+A subgroup $C$ of a left-orderable group $G$ is relatively convex if and only if
+the set $G/C$ of left cosets has a total order invariant under left
+multiplication by $G$ \cite[Problem~2.13]{ClayRolfsen2016}. In particular, the
+kernel of a homomorphism from a left-orderable group onto a left-orderable
+group is relatively convex \cite[Section~2.2]{ClayRolfsen2016}.
+\end{proposition}
+
+\begin{proposition}\label{prop:stabilisers-convex}
+\uses{prop:convex-cosets}
+If $G$ acts faithfully on a totally ordered set $X$ by order-preserving
+bijections, then $G$ is left-orderable and the stabiliser of every point of $X$
+is relatively convex \cite[Problem~2.16]{ClayRolfsen2016}.
+\end{proposition}
+
+\begin{proof}
+Choose a well-order $\prec$ of $X$ beginning with the given point $x_0$, and
+for $f\neq g$ compare $f(x)$ and $g(x)$ at the $\prec$-least point $x$ where
+they differ, as in Example~\ref{ex:homeo-line}. This is a left order in which
+the stabiliser of $x_0$ is convex \cite[Problem~2.16]{ClayRolfsen2016}.
+\end{proof}
+
+\begin{proposition}\label{prop:intersection-relatively-convex}
+\uses{prop:stabilisers-convex}
+Every intersection of relatively convex subgroups of a left-orderable group is
+relatively convex \cite[Proposition~2.18]{ClayRolfsen2016}.
+\end{proposition}
+
+\begin{proof}
+If $C_i$ is convex for a left order $<_i$, order each $G/C_i$ invariantly by
+Proposition~\ref{prop:convex-cosets}, and $\prod_iG/C_i$ lexicographically
+along a well-order of the index set. Adding a copy of $G$ above this product,
+with a left order of $G$, makes the action of $G$ faithful; the stabiliser of
+the point $(C_i)_i$ is $\bigcap_iC_i$, which is relatively convex by
+Proposition~\ref{prop:stabilisers-convex} \cite[Proposition~2.18]{ClayRolfsen2016}.
+\end{proof}

@@ -1,0 +1,82 @@
+\section{About this part}\label{sec:about-oa}
+
+This is a prototype of a living, hypertextual reference work on the
+fundamentals of the theory of ordered algebraic structures: partially ordered,
+bi-ordered and lattice-ordered groups, Archimedean groups and Hahn's embedding
+theorem, one-sided orders on groups and their characterisations, dynamics,
+Conradian orders and spaces of orders, orders and zero divisors in group
+rings, ordered rings and fields, real closed fields and lattice-ordered rings.
+It is meant to grow: entries are added and revised over time, and every
+definition, theorem and remark keeps a permanent \emph{tag}, a four-character
+identifier that never changes and is never reused, even when the item moves,
+is renumbered or is reworded. Cite results by tag, not by number.
+
+Each statement lists the earlier statements it depends on; together these
+dependencies form the dependency graph of the encyclopaedia, which can be
+browsed from the navigation menu. The interactive proof tree at
+\url{https://orderedalgebra.org/proof-tree/} draws every statement with
+what it rests on; selecting a result shows its statement, its proof and its
+proof tree. The proof trees of the main results, the theorems that no other
+statement uses, are collected at
+\url{https://orderedalgebra.org/proof-tree/main/}.
+
+\paragraph{Conventions.} Groups are written multiplicatively, with identity
+$1$, except that abelian groups may be written additively. An order on a group
+$G$ is a strict total order $<$ of its elements; it is a \emph{left order} if
+$g<h$ implies $fg<fh$, a \emph{right order} if $g<h$ implies $gf<hf$, and a
+\emph{bi-order} if it is both, for all $f,g,h\in G$. The one-sided orders of
+this encyclopaedia are left orders, as in \cite{ClayRolfsen2016}; Glass works
+with right orders \cite{Glass1999}, and the two kinds correspond to each other
+with the same positive cone (Section~\ref{sec:left-orderable}). The
+\emph{positive cone} of an order is the set of elements greater than $1$,
+without the identity. For a partial order $\leq$ we write
+$G^+=\{g\in G : g\geq1\}$, with the identity, as Glass and Fuchs do
+\cite{Glass1999,Fuchs1963}. Rings are not assumed to be commutative or to have
+an identity; Fuchs does not assume them to be associative either
+\cite[Chapter~VI, Section~1]{Fuchs1963}, and the statements quoted from him
+hold in that generality. Fields are commutative; Fuchs uses \emph{field} for a
+division ring, which we call a division ring.
+
+\paragraph{Sources and contributing.} The encyclopaedia is built from the
+public repository
+\url{https://github.com/eulogica/orderedalgebra-encyclopaedia}. Every section
+links to its source files there, with their history. Corrections and new
+entries are proposed by pull request and reviewed by the editor; the
+repository's \texttt{CONTRIBUTING.md} file explains how.
+
+\paragraph{Status of the seed entries.} The seed entries were drafted with the
+help of an AI assistant from the full texts of the cited books, in the
+editor's reference library. Every statement and attribution was checked
+against the full text of the work cited for it, with the locator given there,
+and every bibliographic record against MathSciNet or Crossref. Attributions to
+authors whose papers are not cited directly are those of the cited books, and
+say so. The short proofs follow the cited sources. The entries have not yet
+been reviewed by the editor or by experts.
+
+\paragraph{The editor.} The encyclopaedia is edited by LogicArtificialis
+(\url{https://logicartificialis.org}). Its seal and one of its emblems,
+reproduced from its website, are shown below.
+
+\begin{center}
+\emblem{seal}{A gold circular seal with a sapphire turtle, a corgi, a capybara
+  and the Latin motto Organum rationis, sapphirus mentis, above the wordmark
+  LogicArtificialis.}\hspace{2em}%
+\emblem{meaning-guides}{A corgi and a capybara riding a green turtle above the
+  wordmark LogicArtificialis and the motto Meaning guides. Syntax decides.}
+\end{center}
+
+\paragraph{Funding.} This work is supported by ERC grant DAT (Definable
+Algebraic Topology), 101077154.
+
+\begin{center}
+\emblem[2.9cm]{dat-logo}{The DAT logo: the words Definable Algebraic Topology,
+  with large magenta initials D, A and T.}\hspace{2em}%
+\emblem[2.9cm]{erc-eu-logo}{Funded by the European Union, with the flag of the
+  European Union, beside the logo of the European Research Council, established
+  by the European Commission.}
+\end{center}
+
+Funded by the European Union. Views and opinions expressed are however those of
+the author(s) only and do not necessarily reflect those of the European Union
+or the European Research Council Executive Agency. Neither the European Union
+nor the granting authority can be held responsible for them.

@@ -1,0 +1,107 @@
+\section{Spaces of orders}\label{sec:spaces-of-orders}
+
+Identifying a left order with its positive cone makes the set of all left
+orders of a group a closed subspace of its power set, hence a compact, totally
+disconnected space, on which the group acts by conjugation. Its topology
+answers algebraic questions: a group has either finitely many or uncountably
+many left orders, and the orders of $\mathbb{Z}^n$ form a Cantor set for
+$n\geq2$.
+
+\begin{definition}[The space of left orders]\label{def:space-of-orders}
+\uses{thm:left-cone}
+The \emph{space of left orders} $\mathrm{LO}(G)$ of a group $G$ is the set of
+subsets $P\subseteq G$ such that $PP\subseteq P$, $P\cap P^{-1}=\emptyset$ and
+$P\cup P^{-1}=G\setminus\{1\}$, that is, of positive cones of left orders
+\cite[Definition~1.37]{ClayRolfsen2016}, with the topology induced by the
+product topology of the power set $2^G$. The subspace $\mathrm{O}(G)$ consists
+of the positive cones with $g^{-1}Pg\subseteq P$ for all $g$, those of
+bi-orders \cite[Section~1.5.2]{ClayRolfsen2016}. According to Clay and
+Rolfsen, the definition first appeared in work of Sikora
+\cite[Section~1.5.2]{ClayRolfsen2016}.
+\end{definition}
+
+\begin{proposition}\label{prop:lo-compact}
+\uses{def:space-of-orders}
+$\mathrm{LO}(G)$ and $\mathrm{O}(G)$ are closed subsets of the power set of
+$G$, and therefore compact and totally disconnected
+\cite[Theorem~1.32 and Problems~1.38 and~1.40]{ClayRolfsen2016}. The sets of
+left orders in which finitely many given elements are positive form a basis of
+the topology \cite[Problem~1.39]{ClayRolfsen2016}. If $G$ is countable, with
+$G\setminus\{1\}=\{g_1,g_2,\dots\}$, then $d(<,<')=2^{-n}$, for the least $n$
+at which the two orders disagree on $g_n$, is a metric defining the topology
+\cite[Problem~1.41]{ClayRolfsen2016}.
+\end{proposition}
+
+\begin{remark}\label{rem:isolated-orders}
+\uses{prop:lo-compact}
+An order is isolated in $\mathrm{LO}(G)$ if and only if it is the only left
+order in which some finite set of elements are all positive. For a countable
+group $G$, the space $\mathrm{LO}(G)$ is metrisable, compact and totally
+disconnected, so, if it is non-empty, it is homeomorphic to the Cantor set if
+and only if it has no isolated points \cite[Chapter~10]{ClayRolfsen2016}.
+\end{remark}
+
+\begin{proposition}\label{prop:lo-actions}
+\uses{def:space-of-orders}
+Every automorphism $\varphi$ of $G$ acts on $\mathrm{LO}(G)$ by the
+homeomorphism $P\mapsto\varphi^{-1}(P)$, giving a homomorphism
+$\mathrm{Aut}(G)\to\mathrm{Homeo}(\mathrm{LO}(G))$. In particular $G$ acts by
+conjugation, $P\mapsto g^{-1}Pg$, and the fixed points of this action are the
+bi-orders, so $\mathrm{O}(G)$ is closed and $\mathrm{Out}(G)$ acts on it
+\cite[Section~10.1 and Problems~10.1 to~10.4]{ClayRolfsen2016}.
+\end{proposition}
+
+\begin{theorem}[Sikora]\label{thm:sikora}
+\uses{rem:isolated-orders, thm:holder, ex:orders-z2}
+For $n\geq2$ the space $\mathrm{LO}(\mathbb{Z}^n)=\mathrm{O}(\mathbb{Z}^n)$
+has no isolated points, and is therefore homeomorphic to the Cantor set
+\cite[Theorem~10.5]{ClayRolfsen2016}. Clay and Rolfsen attribute the theorem
+to Sikora. More generally, $\mathrm{LO}(A)$ has no isolated points for every
+torsion-free abelian group $A$ of rank greater than one
+\cite[Theorem~10.7]{ClayRolfsen2016}, while a torsion-free abelian group of
+rank one has exactly two orders \cite[Problem~10.10]{ClayRolfsen2016}.
+\end{theorem}
+
+\begin{proof}
+Given an order of $\mathbb{Z}^n$ and finitely many positive elements
+$g_1,\dots,g_k$, one finds another order in which they remain positive. If the
+order is Archimedean, Hölder's Theorem~\ref{thm:holder} makes it the order
+given by the dot product with a vector $v$ whose orthogonal hyperplane meets
+$\mathbb{Z}^n$ only in $0$, and a small perturbation of $v$ keeps the $g_i$
+positive. Otherwise there is a proper non-trivial convex subgroup, and
+induction on $n$ applies to the kernel or to the quotient of the lexicographic
+decomposition \cite[Theorem~10.5]{ClayRolfsen2016}.
+\end{proof}
+
+\begin{example}\label{ex:klein-lo}
+\uses{ex:klein-four-orders, prop:lo-actions}
+For the Klein bottle group $K$, $\mathrm{LO}(K)$ is a discrete space with four
+points, and every orbit of the conjugation action has more than one point,
+since $K$ is not bi-orderable \cite[Section~10.1]{ClayRolfsen2016}.
+\end{example}
+
+\begin{theorem}\label{thm:conradian-finite-or-uncountable}
+\uses{prop:lo-compact, def:conradian}
+If a group admits a Conradian left order, then it has either finitely many or
+uncountably many left orders \cite[Theorem~10.29]{ClayRolfsen2016}. Clay and
+Rolfsen cite Kopytov and Medvedev for this theorem
+\cite[Theorem~10.29]{ClayRolfsen2016}.
+\end{theorem}
+
+\begin{theorem}[Linnell]\label{thm:linnell}
+\uses{thm:conradian-finite-or-uncountable, cor:bi-conradian}
+Every left-orderable group has either finitely many or uncountably many left
+orders \cite[Theorem~10.38]{ClayRolfsen2016}. Clay and Rolfsen attribute the
+theorem to Linnell.
+\end{theorem}
+
+\begin{proof}
+By compactness and Zorn's lemma there is a minimal non-empty closed subset
+$M\subseteq\mathrm{LO}(G)$ invariant under conjugation, and every orbit in
+$M$ is dense in it. If $M$ is finite, an order in $M$ has a stabiliser of
+finite index, on which it restricts to a bi-order, so it is Conradian by
+Corollary~\ref{cor:bi-conradian}, and
+Theorem~\ref{thm:conradian-finite-or-uncountable} applies. If $M$ is infinite,
+it has no isolated points, and a non-empty compact Hausdorff space without
+isolated points is uncountable \cite[Theorem~10.38]{ClayRolfsen2016}.
+\end{proof}

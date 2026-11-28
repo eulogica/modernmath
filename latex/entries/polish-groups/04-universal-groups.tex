@@ -1,0 +1,83 @@
+\section{Universal Polish groups}\label{sec:universal}
+
+The class of Polish groups has largest elements: Uspenskij showed that every
+Polish group is a closed subgroup of the isometry group of the Urysohn space
+and of the homeomorphism group of the Hilbert cube. The dual question, whether
+some Polish group maps onto every Polish group, was answered positively by
+Ding. For the classes of the later entries the answers differ from class to
+class.
+
+\begin{definition}[Universal groups]\label{def:universal}
+\uses{def:polish-group}
+Let $\mathcal{C}$ be a class of Polish groups and $G\in\mathcal{C}$. Then $G$ is
+\emph{universal} for $\mathcal{C}$ if every group in $\mathcal{C}$ is
+isomorphic to a closed subgroup of $G$; \emph{surjectively universal} if every
+group in $\mathcal{C}$ is isomorphic to a quotient of $G$ by a closed normal
+subgroup, equivalently, is the image of a continuous homomorphism from $G$;
+and \emph{weakly universal} if every group in $\mathcal{C}$ is isomorphic to a
+closed subgroup of a quotient of $G$ \cite[Section~2.5 and
+Definitions~2.5.4 and~2.5.5]{Gao2009}, \cite[Section~2]{Malicki2011}.
+\end{definition}
+
+\begin{lemma}\label{lem:isometry-embedding}
+\uses{thm:birkhoff-kakutani, cor:complete-metric, thm:automatic-continuity}
+Every Polish group $G$ is isomorphic to a closed subgroup of $\mathrm{Iso}(X,d)$
+for some complete separable metric space $(X,d)$
+\cite[Lemma~2.5.1]{Gao2009}.
+\end{lemma}
+
+\begin{proof}
+Let $(X,d)$ be the completion of $(G,d_G)$ for a compatible left-invariant
+metric $d_G$. Each $g\in G$ acts on $G$ by left translation, an isometry, which
+extends to an isometry $\varphi_g$ of $X$. The map $g\mapsto\varphi_g$ is a
+continuous injective homomorphism with closed range, by
+Corollary~\ref{cor:complete-metric}, and it is an isomorphism onto its range by
+Theorem~\ref{thm:automatic-continuity} \cite[Lemma~2.5.1]{Gao2009}.
+\end{proof}
+
+\begin{theorem}[Uspenskij]\label{thm:uspenskij-urysohn}
+\uses{lem:isometry-embedding, def:universal}
+The isometry group $\mathrm{Iso}(\mathbb{U})$ of the Urysohn universal metric
+space $\mathbb{U}$ is a universal Polish group \cite[Theorem~2.5.2]{Gao2009}.
+\end{theorem}
+
+\begin{theorem}[Uspenskij]\label{thm:uspenskij-hilbert-cube}
+\uses{def:universal}
+Every Polish group is isomorphic to a closed subgroup of the homeomorphism
+group $H([0,1]^{\mathbb{N}})$ of the Hilbert cube
+\cite[Theorem~9.18]{Kechris1995}, \cite[Theorem~2.5.3]{Gao2009},
+\cite[Theorem~1.4.1]{BeckerKechris1996}.
+\end{theorem}
+
+\begin{proof}
+Let $d$ be a bounded compatible left-invariant metric on $G$, and $X$ the closed
+linear span, in the Banach space of bounded continuous functions on $G$, of the
+functions $h\mapsto d(g,h)$. Then $X$ is separable, and $g\mapsto T_g$, with
+$T_g(f)(h)=f(g^{-1}h)$, is an isomorphism of $G$ with a closed subgroup of the
+group of linear isometries of $X$. Taking adjoints, this group is in turn
+isomorphic to a closed subgroup of the homeomorphism group of the unit ball of
+the dual $X^*$ with the weak$^*$ topology, and Keller's theorem identifies that
+ball with the Hilbert cube \cite[Theorem~9.18]{Kechris1995}.
+\end{proof}
+
+\begin{theorem}[Ding]\label{thm:ding}
+\uses{def:universal}
+There exist surjectively universal Polish groups
+\cite[Theorem~3.4]{Ding2012}. This answers a question of Kechris, also asked by
+Becker and Kechris \cite[Open problem~1.4.2]{BeckerKechris1996}.
+\end{theorem}
+
+\begin{remark}\label{rem:universal-classes}
+\uses{def:universal, thm:uspenskij-urysohn}
+For several classes of Polish groups the existence of universal objects has
+been settled. The symmetric group $S_\infty$ is universal for the
+non-Archimedean Polish groups, and there is a surjectively universal one
+(Theorem~\ref{thm:non-archimedean-universal}). There is a surjectively
+universal group for the Polish groups with a two-sided invariant metric
+(Theorem~\ref{thm:graev}). There is no weakly universal group, so no universal
+and no surjectively universal group, for the Polish groups with a complete
+left-invariant metric (Theorem~\ref{thm:malicki}). Gao records that universal
+abelian Polish groups exist, and, as folklore, that there is no universal
+locally compact Polish group \cite[Section~2.5]{Gao2009}
+(Section~\ref{sec:abelian}).
+\end{remark}

@@ -1,0 +1,167 @@
+\section{Fr\'echet and Banach subspaces}\label{sec:operator-ranges}
+
+The range of a continuous linear map between separable Fr\'echet spaces is a
+Polish subgroup of the target, and its natural complete topology can differ
+substantially from the topology inherited from the target. Classical
+operator-range theory exhibits both restrictions on the possible Borel classes
+of such ranges and examples of unbounded complexity. Saint Raymond constructed
+arbitrarily complex normed subspaces of $c_0(K)$, with $K$ countable, and
+developed canonical models for injective maps between separable Fr\'echet
+spaces \cite{SaintRaymond1976}. Banakh, Dobrowolski and Plichko related the
+Borel class of an operator range to the class of its inverse and obtained
+further restrictions in the additive and difference classes
+\cite[Theorems~1.1--1.3]{BDP2000}. This section records these restrictions and
+the classification of the ranges in the editor's manuscript
+\cite{LupiniPolishSubgroups2026}, in the notation of
+Definition~\ref{def:cc-fractional-classes}.
+
+\begin{definition}[Fr\'echet and Banach subspaces]\label{def:cc-frechet-banach}
+\uses{def:cc-polish-subgroup, prop:cc-polish-subgroup-ranges}
+Let $V$ be a separable Fr\'echet space. A linear subspace $Y$ of $V$ is a
+\emph{Fr\'echet subspace}, respectively a \emph{Banach subspace}, of $V$ if it
+is the range of a continuous injective linear map from a separable Fr\'echet
+space, respectively from a separable Banach space, into $V$
+\cite[Introduction]{LupiniPolishSubgroups2026}. Such a subspace is a Polish
+subgroup of the additive group of $V$, and the topology transported from the
+domain is its Polish group topology; it need not be the topology inherited
+from $V$. Banach subspaces are called SB subspaces in \cite{DingGao2008}, and
+Polishable subspaces in \cite{Malicki2008}.
+\end{definition}
+
+\begin{theorem}[Saint Raymond; Banakh--Dobrowolski--Plichko]\label{thm:bdp-restrictions}
+\uses{def:cc-frechet-banach, def:cc-complexity-class}
+Let $T\colon X\to Y$ be an injective continuous linear map between separable
+infinite-dimensional Fr\'echet spaces, and let $\alpha<\omega_1$.
+\begin{enumerate}
+\item If $\alpha$ is zero or a limit and
+$T(X)\in\boldsymbol{\Pi}^0_{1+\alpha+1}(Y)$, then
+$T(X)\in\boldsymbol{\Pi}^0_{1+\alpha}(Y)$.
+\item If moreover $X$ is a Banach space, $\alpha$ is a positive limit and
+$T(X)\in\boldsymbol{\Pi}^0_{\alpha+1}(Y)$, then
+$T(X)\in\boldsymbol{\Pi}^0_{1+\xi}(Y)$ for some $\xi<\alpha$.
+\item If $T(X)\in\boldsymbol{\Pi}^0_{1+\alpha+1}(Y)\cap\boldsymbol{\Sigma}^0_{1+\alpha+1}(Y)$,
+then $T(X)\in D(\boldsymbol{\Pi}^0_{1+\alpha})(Y)$.
+\end{enumerate}
+These are \cite[Theorems~1.2 and~1.3]{BDP2000}, in the notation used here;
+the first two go back to Saint Raymond \cite[Theorem~38]{SaintRaymond1976}.
+\end{theorem}
+
+\begin{theorem}[Ding--Gao]\label{thm:ding-gao}
+\uses{def:cc-frechet-banach, def:borel-hierarchy}
+Let $Y$ be an infinite-dimensional separable Banach space and let
+$\alpha<\omega_1$. Then $Y$ has a Banach subspace that is not
+$\boldsymbol{\Pi}^0_\alpha$ in $Y$ \cite[Theorem~1.1]{DingGao2008}.
+\end{theorem}
+
+Malicki showed that every infinite-dimensional separable Banach space has
+Polishable subspaces of arbitrarily high Borel class \cite{Malicki2008}.
+
+\begin{theorem}[Lupini \cite{LupiniPolishSubgroups2026}]\label{thm:cc-frechet-classification}
+\uses{def:cc-frechet-banach, def:cc-fractional-classes, thm:cc-polish-subgroup-classification, thm:cc-solecki-minimality}
+The Borel classes of the ranges of nonsurjective continuous linear maps between
+separable Fr\'echet spaces are exactly the indices in
+$\omega_1^{\boldsymbol\Delta}$, with the complexity classes given by the table
+of fractional indices. For a Fr\'echet subspace $Y$ of a separable Fr\'echet
+space $X$ and $\alpha<\omega_1$, the Solecki subgroup $s^Y_\alpha(X)$ is the
+smallest $\boldsymbol{\Pi}^0_{1+\alpha+1}$ Fr\'echet subspace of $X$
+containing $Y$.
+\end{theorem}
+
+\begin{theorem}[Lupini \cite{LupiniPolishSubgroups2026}]\label{thm:cc-banach-classification}
+\uses{def:cc-frechet-banach, def:cc-fractional-classes, thm:bdp-restrictions, thm:cc-frechet-classification}
+The Borel classes of the ranges of nonsurjective continuous linear maps between
+separable Banach spaces are exactly the indices in $\mathcal I_{\mathrm B}$,
+that is, all the indices in $\omega_1^{\boldsymbol\Delta}$ except the positive
+limit ordinals. Every such index occurs in every separable
+infinite-dimensional Banach space $Y$: for every $\xi\in\mathcal I_{\mathrm B}$
+there are a separable Banach space $X$ and a compact injective linear operator
+$S\colon X\to Y$ with $\ell_{\boldsymbol\Delta}(S(X);Y)=\xi$, and for $\xi>0$
+the range can be chosen dense.
+\end{theorem}
+
+Much of this realisation theory is classical. Banakh, Dobrowolski and Plichko
+stated the fixed-target assertions in
+\cite[Theorems~2.6--2.8 and Proposition~2.10]{BDP2000}, apart from the classes
+$D(\boldsymbol{\Pi}^0_{1+\lambda+1})$ with $\lambda$ zero or a countable
+limit; the closed case is elementary. Ding and Gao, and Malicki, constructed
+arbitrarily complex ranges in fixed targets
+\cite{DingGao2008,Malicki2008}. Two constructions complete the realisations:
+Theorems~\ref{thm:cc-successor-additive} and~\ref{thm:cc-bdp-question}
+\cite[Introduction]{LupiniPolishSubgroups2026}.
+
+\begin{theorem}[Banakh--Dobrowolski--Plichko, Lupini]\label{thm:cc-successor-additive}
+\uses{def:cc-frechet-banach, def:cc-solecki-subgroups, thm:cc-solecki-rank-classes}
+Let $\lambda$ be zero or a countable limit, let $1\leq n<\omega$, and put
+$\beta=1+\lambda+n$. There are a Banach space $X$ with separable bidual and a
+compact injective linear operator $T\colon X\to\ell_2$ whose range $H$
+satisfies
+$H\in\boldsymbol{\Sigma}^0_\beta(\ell_2)\setminus\boldsymbol{\Pi}^0_\beta(\ell_2)$.
+The Solecki rank of $H$ in $\ell_2$ is $\lambda+n$, and
+$H\in\boldsymbol{\Sigma}^0_2\bigl(s^H_{\lambda+n-1}(\ell_2)\bigr)$.
+\end{theorem}
+
+The existence assertion is \cite[Theorem~2.7]{BDP2000}. The manuscript
+\cite{LupiniPolishSubgroups2026} gives a complete proof, using a
+quotient-norm construction and a saturated-fibre calculation in place of the
+norm-closedness and ball-image steps in Case~2 of the proof of
+\cite[Theorem~1.10]{BDP2000}, which is used for the classes
+$\boldsymbol{\Sigma}^0_{1+\lambda+n+1}$ with $n\geq1$. For $n\geq2$ these
+ranges realise the additive alternative in
+Theorem~\ref{thm:cc-solecki-rank-classes}.
+
+\begin{theorem}[Lupini \cite{LupiniPolishSubgroups2026}]\label{thm:cc-bdp-question}
+\uses{def:cc-frechet-banach, def:cc-complexity-class, thm:farah-solecki}
+For every positive countable limit ordinal $\lambda$ there are a separable
+Banach space $X$ and a compact injective linear operator
+$T\colon X\to\ell_2$ whose range has complexity class
+$D(\boldsymbol{\Pi}^0_{\lambda+1})$: it belongs to
+$D(\boldsymbol{\Pi}^0_{\lambda+1})(\ell_2)$ but to neither
+$\boldsymbol{\Sigma}^0_{\lambda+1}(\ell_2)$ nor
+$\boldsymbol{\Pi}^0_{\lambda+1}(\ell_2)$. Its Solecki rank is $\lambda+1$.
+\end{theorem}
+
+This answers affirmatively a question of Banakh, Dobrowolski and Plichko
+\cite[Question~2.11, p.~47]{BDP2000}: in the present indexing, whether at
+every positive countable limit $\lambda$ an operator image can belong to
+$D(\boldsymbol{\Pi}^0_{\lambda+1})$ without belonging to
+$\boldsymbol{\Sigma}^0_{\lambda+1}$ or $\boldsymbol{\Pi}^0_{\lambda+1}$; they
+note that the zero case in their indexing was known. Their definition permits
+a Fr\'echet domain, and the group construction, specialised to linear spaces,
+already gives an affirmative answer in that generality. The domain of the
+Banach construction contains a closed copy of $\ell_1$. The problem is also
+discussed in \cite[Section~7.5]{LupiniCorrigendum2026} and
+\cite[Theorem~B(4), Sections~4.1 and~4.5]{LupiniOperatorImages2026}; the
+latter gives stronger nuclear realisations using the construction of the
+Corrigendum \cite[Introduction]{LupiniPolishSubgroups2026}.
+
+\begin{definition}[Coefficient spaces]\label{def:cc-coefficient-space}
+\uses{def:cc-frechet-banach}
+Let $X$ be a Banach space with a Schauder basis $(x_n)$. Its \emph{coefficient
+space} is
+\[
+\operatorname{coef}(X,(x_n))=\Bigl\{(a_n)\in\mathbb{R}^{\mathbb{N}}:
+\sum_na_nx_n\text{ converges in }X\Bigr\}.
+\]
+The coefficient map $X\to\mathbb{R}^{\mathbb{N}}$ is a continuous injective
+linear map with this range, so the coefficient space is a Banach subspace of
+$\mathbb{R}^{\mathbb{N}}$ \cite[Introduction]{LupiniPolishSubgroups2026},
+\cite{Ding2017}.
+\end{definition}
+
+\begin{corollary}[Ding's question]\label{cor:cc-coefficient-spaces}
+\uses{def:cc-coefficient-space, prop:cc-delta03, thm:bdp-restrictions}
+If the coefficient space of a Schauder basis of a Banach space is
+$\boldsymbol{\Delta}^0_3$ in $\mathbb{R}^{\mathbb{N}}$, then it is the
+intersection of an $F_\sigma$ set and a $G_\delta$ set, that is, it belongs to
+$D(\boldsymbol{\Pi}^0_2)=D(\boldsymbol{\Sigma}^0_2)$.
+\end{corollary}
+
+Ding asked in 2015 whether a coefficient space can be
+$\boldsymbol{\Delta}^0_3$ without being a difference of two
+$\boldsymbol{\Sigma}^0_2$ sets \cite[Question~6.3(I), p.~1479]{Ding2017};
+the question already appears in his preprint
+\cite[Question~7.3(I)]{Ding2015}. The corollary answers it in the negative.
+For coefficient spaces it already follows from
+\cite[Theorem~1.3, with $\alpha=1$]{BDP2000}; the negative answer is stated in
+\cite[p.~2198]{LupiniJEMS2026} and discussed further in
+\cite[Theorem~A(i), Section~5.4, Proposition~5.6]{LupiniOperatorImages2026}.

@@ -10,14 +10,18 @@ not need to maintain it. Running the script twice does nothing the second time.
 Usage: python3 tools/source_links.py        (from the myst/ folder or anywhere)
 """
 import os
+import sys
 from pathlib import Path
 
 MYST = Path(__file__).resolve().parent.parent
 ROOT = MYST.parent
+sys.path.insert(0, str(ROOT / "latex" / "tools"))
+import layout  # noqa: E402  (latex/tools/layout.py)
+
 if os.environ.get("GITHUB_REPOSITORY"):
     REPO = f"https://github.com/{os.environ['GITHUB_REPOSITORY']}"
 else:
-    REPO = "https://github.com/eulogica/topdyn-encyclopaedia"
+    REPO = layout.REPO
 BRANCH = "main"
 # A MyST comment: mystmd prints an HTML comment as text.
 MARK = "% source-links"
@@ -30,7 +34,7 @@ def links(path):
 
 
 def main():
-    pages = [MYST / "index.md"] + sorted((MYST / "entries").glob("*.md"))
+    pages = layout.myst_pages()
     added = 0
     for page in pages:
         text = page.read_text()
@@ -38,8 +42,7 @@ def main():
             continue
         added += 1
         rel = page.relative_to(ROOT).as_posix()
-        stem = "00-about" if page.name == "index.md" else page.stem
-        tex = f"latex/entries/{stem}.tex"
+        tex = layout.tex_rel(layout.stem_of_myst(page))
         sources = links(rel)
         if (ROOT / tex).exists():
             sources += f" and {links(tex)}"

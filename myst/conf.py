@@ -1,6 +1,12 @@
 # Sphinx configuration for the MyST Markdown version of the encyclopaedia.
 # Build: ./build.sh   (output in ../_site/myst)
-project = "Topological dynamics of topological groups"
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "latex" / "tools"))
+import layout  # noqa: E402  (latex/tools/layout.py)
+
+project = "ModernMath"
 author = "LogicArtificialis (editor)"
 copyright = "2026"
 
@@ -14,7 +20,7 @@ extensions = [
 myst_enable_extensions = ["dollarmath", "amsmath", "colon_fence", "deflist"]
 myst_heading_anchors = 2
 
-bibtex_bibfiles = ["../references.bib"]
+bibtex_bibfiles = [f"../references/{f.name}" for f in layout.bibliographies()]
 bibtex_default_style = "plain"
 bibtex_reference_style = "label"
 
@@ -33,11 +39,11 @@ tippy_skip_urls = (r"https://doi\.org/10\.5281/zenodo\.",)
 tippy_anchor_parent_selector = "article.bd-article"
 
 html_theme = "sphinx_book_theme"
-html_title = "Topological dynamics of topological groups"
+html_title = "ModernMath"
 html_theme_options = {
     "show_toc_level": 1,
     "home_page_in_toc": True,
-    "repository_url": "https://github.com/eulogica/topdyn-encyclopaedia",
+    "repository_url": layout.REPO,
     "repository_branch": "main",
     "path_to_docs": "myst",
     "use_repository_button": True,

@@ -1,0 +1,136 @@
+\section{Convex subgroups and Hahn's embedding theorem}\label{sec:convex-subgroups}
+
+The convex subgroups of an ordered group form a chain, and consecutive members
+of the chain differ by Archimedean pieces. For a finitely generated
+bi-orderable group, the top piece gives a homomorphism onto $\mathbb{Z}$, so
+bi-orderable groups are locally indicable. For an abelian ordered group the
+pieces, together with the chain, determine the group up to the embedding of
+Hahn's theorem.
+
+\begin{definition}[Convex subgroup]\label{def:convex-subgroup}
+\uses{def:bi-order}
+Let $<$ be an order of a group $G$, a bi-order in this section and a left
+order in Section~\ref{sec:dynamical-realisation}. A subset $C\subseteq G$ is
+\emph{convex} if $g<f<h$ with $g,h\in C$ implies $f\in C$. If $C\subseteq D$
+are convex subgroups, $(C,D)$ is a \emph{convex jump} if no convex subgroup
+lies strictly between them \cite[Section~2.2]{ClayRolfsen2016},
+\cite[Section~3.1]{Glass1999}.
+\end{definition}
+
+\begin{proposition}\label{prop:convex-chain}
+\uses{def:convex-subgroup}
+Let $<$ be an order of a group $G$.
+\begin{enumerate}
+\item The convex subgroups of $G$ are totally ordered by inclusion
+\cite[Problem~2.9]{ClayRolfsen2016}.
+\item Every union and every intersection of convex subgroups is a convex
+subgroup \cite[Problem~2.17]{ClayRolfsen2016}, \cite[Lemma~3.1.1]{Glass1999}.
+\item If $C$ is a convex subgroup, $g\in G$ and $g^n\in C$ for some $n\neq0$,
+then $g\in C$ \cite[Problem~2.10]{ClayRolfsen2016}.
+\end{enumerate}
+\end{proposition}
+
+\begin{proposition}\label{prop:convex-quotient}
+\uses{prop:convex-chain}
+If $C$ is a convex normal subgroup of a bi-ordered group $G$, then the
+quotient $G/C$ is bi-ordered by $gC<hC$ if $gC\neq hC$ and $g<h$, and a
+subgroup $H$ with $C\subseteq H\subseteq G$ is convex in $G$ if and only if
+$H/C$ is convex in $G/C$ \cite[Problem~2.14]{ClayRolfsen2016}.
+\end{proposition}
+
+\begin{proposition}\label{prop:archimedean-no-convex}
+\uses{prop:convex-chain, def:archimedean}
+A bi-order is Archimedean if and only if its only convex subgroups are $\{1\}$
+and the whole group \cite[Problem~2.11]{ClayRolfsen2016}.
+\end{proposition}
+
+\begin{proof}
+If the order is Archimedean and $C\neq\{1\}$ is a convex subgroup, choose
+$g>1$ in $C$; every $h>1$ satisfies $1<h<g^n$ for some $n$, so $h\in C$. If it
+is not Archimedean, choose $g,h>1$ with $g^n\leq h$ for all $n$; then
+$\{f : g^{-k}<f<g^k \text{ for some } k\}$ is a subgroup, because the order is
+invariant on both sides, it is convex, contains $g$ and does not contain $h$,
+as in the argument of \cite[Section~2.3]{ClayRolfsen2016}.
+\end{proof}
+
+\begin{definition}[Locally indicable group]\label{def:locally-indicable}
+A group is \emph{indicable} if it has $\mathbb{Z}$ as a quotient, and
+\emph{locally indicable} if each of its non-trivial finitely generated
+subgroups is indicable \cite[Section~1.7]{ClayRolfsen2016}. Clay and Rolfsen
+attribute the notion to Higman, who introduced it to study zero divisors and
+units in group rings \cite[Section~1.7]{ClayRolfsen2016}.
+\end{definition}
+
+\begin{theorem}\label{thm:levi-indicable}
+\uses{prop:convex-quotient, prop:archimedean-no-convex, thm:holder}
+If $G$ is a non-trivial finitely generated bi-orderable group, then there is a
+surjective homomorphism $G\to\mathbb{Z}$ \cite[Theorem~2.19]{ClayRolfsen2016}.
+Clay and Rolfsen and Fuchs attribute the theorem to Levi
+\cite[Chapter~III, Proposition~11]{Fuchs1963}.
+\end{theorem}
+
+\begin{proof}
+Choose positive generators $g_1<\dots<g_n$ and let $C$ be the union of the
+convex subgroups not containing $g_n$. Every convex subgroup properly
+containing $C$ contains $g_n$, hence all the generators, and is $G$; as
+conjugates of convex subgroups are convex, $C$ is normal. By
+Proposition~\ref{prop:convex-quotient}, $G/C$ is bi-ordered and has no
+convex subgroups other than the trivial ones, so it is Archimedean by
+Proposition~\ref{prop:archimedean-no-convex}. By Hölder's
+Theorem~\ref{thm:holder}, $G/C$ is a non-trivial finitely generated
+torsion-free abelian group, which maps onto $\mathbb{Z}$
+\cite[Section~2.3]{ClayRolfsen2016}.
+\end{proof}
+
+\begin{corollary}\label{cor:bi-locally-indicable}
+\uses{thm:levi-indicable, def:locally-indicable}
+Every bi-orderable group is locally indicable
+\cite[Corollary~2.20]{ClayRolfsen2016}. The converse fails: the Klein bottle
+group of Example~\ref{ex:klein-bottle} is locally indicable but not
+bi-orderable \cite[Section~2.3]{ClayRolfsen2016}.
+\end{corollary}
+
+\begin{definition}[Values and the skeleton]\label{def:skeleton}
+\uses{def:convex-subgroup, thm:holder}
+Let $G$ be an abelian ordered group. A \emph{value} of an element $g\neq0$ is
+a convex subgroup maximal among those not containing $g$
+\cite[Section~3.1]{Glass1999}. The values of $G$ form a chain $\Gamma(G)$, the
+\emph{spine} of $G$; each value $V$ has a cover $V^*$, the least convex
+subgroup containing it properly, and $V^*/V$ is an Archimedean ordered group,
+order-isomorphic to a subgroup $R_V$ of $\mathbb{R}$, the \emph{rib} at $V$.
+The spine and the ribs form the \emph{skeleton} of $G$
+\cite[Section~4.5]{Glass1999}.
+\end{definition}
+
+\begin{definition}[Hahn groups]\label{def:hahn-group}
+\uses{def:skeleton}
+Let $\Gamma$ be a totally ordered set and $R_\gamma$ ($\gamma\in\Gamma$)
+subgroups of $\mathbb{R}$. The \emph{Hahn group} $V(\Gamma,R_\gamma)$ is the
+group of functions $g\colon\Gamma\to\mathbb{R}$ with $g(\gamma)\in R_\gamma$
+for all $\gamma$, whose support $\{\gamma : g(\gamma)\neq0\}$ is inversely
+well-ordered, under pointwise addition, with $g>0$ if $g(\alpha)>0$ at the
+largest element $\alpha$ of its support; it is an abelian ordered group
+\cite[Section~4.5]{Glass1999}.
+\end{definition}
+
+\begin{theorem}[Hahn's embedding theorem]\label{thm:hahn}
+\uses{def:hahn-group}
+Every abelian ordered group $G$ with spine $\Gamma(G)$ and ribs $R_\gamma$
+embeds, as an ordered group, in the Hahn group
+$V(\Gamma(G),\widehat{R}_\gamma)$, where $\widehat{R}_\gamma$ is the rational
+vector subspace of $\mathbb{R}$ generated by $R_\gamma$
+\cite[Theorem~4.C]{Glass1999}. For ordered vector spaces over $\mathbb{Q}$
+this is the theorem of Hahn, in the form given by Fuchs
+\cite[Chapter~IV, Theorem~16]{Fuchs1963}.
+\end{theorem}
+
+\begin{example}\label{ex:hahn-ribs}
+\uses{thm:hahn}
+The ribs cannot be replaced by the $R_\gamma$ themselves. If $p_1<p_2<\cdots$
+are the primes and $G\subseteq\mathbb{Q}\oplus\mathbb{Q}$, ordered
+lexicographically with the second coordinate first, is the subgroup generated
+by the elements $(n/p_n,1/p_n)$, then the only proper non-trivial convex
+subgroup of $G$ is $\{(n,0) : n\in\mathbb{Z}\}$, its ribs are $\mathbb{Z}$ and
+$\mathbb{Q}$, and $G$ does not embed in the corresponding Hahn group
+$\mathbb{Z}\oplus\mathbb{Q}$ \cite[Example~4.5.2]{Glass1999}.
+\end{example}

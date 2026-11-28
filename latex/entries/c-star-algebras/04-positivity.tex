@@ -1,0 +1,115 @@
+\section{Positive elements and approximate units}\label{sec:positivity}
+
+The positive elements of a C*-algebra form a closed convex cone, which orders
+the self-adjoint elements. That every element of the form $a^*a$ is positive
+is the deepest of the elementary facts; it was the missing step between the
+original axioms of Gelfand and Naimark and the present definition of a
+C*-algebra. The order provides approximate units, which take the place of a
+unit in algebras without one.
+
+Throughout, $a\leq b$ means that $b-a$ is positive, for self-adjoint $a$ and
+$b$ \cite[Section~I.4]{Davidson1996}.
+
+\begin{corollary}[Square roots]\label{cor:square-root}
+\uses{cor:functional-calculus, def:cstar-algebra}
+Every positive element $a$ of a C*-algebra has a unique positive square root
+$a^{1/2}$ \cite[Corollary~I.4.1]{Davidson1996}.
+\end{corollary}
+
+\begin{proof}
+Let $f(t)=\sqrt t$ on $[0,\|a\|]\supseteq\sigma(a)$. Then $b=f(a)$ is
+self-adjoint, $\sigma(b)=f(\sigma(a))\subseteq[0,\infty)$ and $b^2=a$ by
+Corollary~\ref{cor:functional-calculus}. If $c$ is another positive square
+root of $a$, then $c=f(c^2)=f(a)=b$ by the same corollary.
+\end{proof}
+
+\begin{corollary}\label{cor:positive-decomposition}
+\uses{cor:functional-calculus}
+Every self-adjoint element $a$ of a C*-algebra can be written as
+$a=a_+-a_-$ with $a_+$ and $a_-$ positive and $a_+a_-=0$
+\cite[Corollary~I.4.2]{Davidson1996}.
+\end{corollary}
+
+\begin{proof}
+Take $a_+=f(a)$ and $a_-=f(-a)$, where $f(t)=(t+|t|)/2$; then
+$a_+-a_-=a$ and $a_+a_-=0$ by Corollary~\ref{cor:functional-calculus}.
+\end{proof}
+
+\begin{lemma}\label{lem:positivity-criteria}
+\uses{cor:square-root, cor:functional-calculus}
+For a self-adjoint element $a$ of a unital C*-algebra the following are
+equivalent \cite[Lemma~I.4.3]{Davidson1996}.
+\begin{enumerate}
+\item $a\geq0$.
+\item $a=b^2$ for some self-adjoint $b$.
+\item $\|c1-a\|\leq c$ for all $c\geq\|a\|$.
+\item $\|c1-a\|\leq c$ for some $c\geq\|a\|$.
+\end{enumerate}
+\end{lemma}
+
+\begin{corollary}\label{cor:positive-cone}
+\uses{lem:positivity-criteria}
+If $a$ and $b$ are positive elements of a C*-algebra, then so is $a+b$
+\cite[Corollary~I.4.4]{Davidson1996}. Hence $A_+$ is a convex cone.
+\end{corollary}
+
+\begin{proof}
+With $c=\|a\|$ and $d=\|b\|$, Lemma~\ref{lem:positivity-criteria} gives
+$\|(c+d)1-(a+b)\|\leq\|c1-a\|+\|d1-b\|\leq c+d$, and $c+d\geq\|a+b\|$.
+\end{proof}
+
+\begin{theorem}\label{thm:astar-a-positive}
+\uses{cor:positive-decomposition, cor:square-root, cor:positive-cone}
+For every element $a$ of a C*-algebra, $a^*a$ is positive
+\cite[Theorem~I.4.5]{Davidson1996}. The definition of Gelfand and Naimark was
+stronger than the present one; according to Davidson, this theorem, which
+closes the gap, is due to Fukamiya and to Kaplansky
+\cite[Chapter~I, Notes and Remarks]{Davidson1996}.
+\end{theorem}
+
+\begin{proof}
+Write $a^*a=b_+-b_-$ as in Corollary~\ref{cor:positive-decomposition}, let
+$c=b_-^{1/2}$ and $t=ac$. Then $cb_+=0$, so $-t^*t=-c(b_+-b_-)c=b_-^2$ is
+positive. If $t=x+iy$ with $x$, $y$ self-adjoint, then
+$t^*t+tt^*=2(x^2+y^2)$ is positive by Corollary~\ref{cor:positive-cone}, and
+so is $tt^*=2(x^2+y^2)+(-t^*t)$. Since $\sigma(tt^*)\cup\{0\}=\sigma(t^*t)\cup\{0\}$,
+both $t^*t$ and $-t^*t$ are positive, so $\sigma(t^*t)=\{0\}$ and
+$b_-^2=-t^*t=0$ by Proposition~\ref{prop:normal-norm}. Hence $b_-=0$.
+\end{proof}
+
+\begin{corollary}\label{cor:order-conjugation}
+\uses{thm:astar-a-positive}
+If $a\leq b$ are self-adjoint elements of a C*-algebra $A$ and $x\in A$, then
+$x^*ax\leq x^*bx$ \cite[Corollary~I.4.6]{Davidson1996}.
+\end{corollary}
+
+\begin{lemma}\label{lem:inverse-order}
+\uses{cor:order-conjugation}
+If $0\leq a\leq b$ are invertible elements of a unital C*-algebra, then
+$b^{-1}\leq a^{-1}$ \cite[Lemma~I.4.7]{Davidson1996}.
+\end{lemma}
+
+\begin{remark}\label{rem:squares-not-monotone}
+\uses{lem:inverse-order}
+The map $t\mapsto t^2$ is not monotone: there are positive $2\times2$ matrices
+$a\leq b$ with $a^2\not\leq b^2$, whereas $0\leq a\leq b$ implies
+$a^{1/2}\leq b^{1/2}$ \cite[Exercises~I.8 and~I.9]{Davidson1996}.
+\end{remark}
+
+\begin{definition}[Approximate unit]\label{def:approximate-unit}
+\uses{def:cstar-algebra}
+An \emph{approximate unit} of a C*-algebra $A$ is an increasing net
+$(e_\lambda)_{\lambda\in\Lambda}$ of positive elements of norm at most $1$
+such that $\lim_\lambda\|e_\lambda a-a\|=\lim_\lambda\|ae_\lambda-a\|=0$ for
+every $a\in A$ \cite[Section~I.4]{Davidson1996}.
+\end{definition}
+
+\begin{theorem}\label{thm:approximate-unit}
+\uses{def:approximate-unit, lem:inverse-order, cor:functional-calculus}
+Every C*-algebra $A$ has an approximate unit; one may take the net of all
+positive elements of norm less than $1$, ordered by the order of $A$
+\cite[Theorem~I.4.8]{Davidson1996}. If $A$ is separable, there is an
+approximate unit that is an increasing sequence
+\cite[Corollary~I.4.9]{Davidson1996}. Davidson attributes the existence of
+approximate units to Segal \cite[Chapter~I, Notes and Remarks]{Davidson1996}.
+\end{theorem}

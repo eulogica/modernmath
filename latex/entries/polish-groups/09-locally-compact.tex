@@ -1,0 +1,75 @@
+\section{Locally compact Polish groups}\label{sec:locally-compact}
+
+The locally compact Polish groups are the Hausdorff, second countable, locally
+compact groups, among them the second countable Lie groups, the countable
+discrete groups and the compact metrizable groups. They carry Haar
+measures, they are $\sigma$-compact, and they are CLI. Many of the groups of
+descriptive set theory, such as $S_\infty$, $U(H)$ and $\mathbb{Z}^{\mathbb{N}}$,
+are not locally compact, and the theory of Polish groups was developed in large
+part to deal with them.
+
+\begin{proposition}\label{prop:lc-polish}
+\uses{def:polish-group}
+A Hausdorff locally compact topological group is Polish if and only if it is
+second countable \cite[Theorem~5.3]{Kechris1995},
+\cite[Exercise~2.2.1]{Gao2009}, \cite[Section~1.3]{BeckerKechris1996}. A
+Hausdorff locally compact space is Polish if and only if it is metrizable and
+$\sigma$-compact, that is, a countable union of compact sets
+\cite[Theorem~5.3]{Kechris1995}.
+\end{proposition}
+
+\begin{example}\label{ex:lc-groups}
+\uses{prop:lc-polish, ex:polish-groups}
+Countable discrete groups, $\mathbb{R}^n$, $\mathbb{T}$, the matrix groups
+$\mathrm{GL}(n,\mathbb{K})$ and $\mathrm{SL}(n,\mathbb{K})$, and all second
+countable Lie groups are locally compact Polish groups; $U(n)$, $O(n)$,
+$SU(n)$, $SO(n)$ and the Cantor group are compact
+\cite[Section~9.B]{Kechris1995}. If $(X,d)$ is a compact metric space, then
+$\mathrm{Iso}(X,d)$ is a compact subgroup of $H(X)$, and the automorphism group of
+a locally finite graph-theoretic tree is locally compact
+\cite[Exercises~9.4 and~9.5]{Kechris1995}. A product of locally compact spaces
+is locally compact if and only if all but finitely many of the factors are
+compact \cite[Section~5]{Kechris1995}; so $\mathbb{Z}^{\mathbb{N}}$ and
+$\mathbb{R}^{\mathbb{N}}$ are not locally compact.
+\end{example}
+
+\begin{theorem}[Haar measure]\label{thm:haar}
+\uses{prop:lc-polish}
+Let $G$ be a locally compact Polish group. There is, up to a positive constant
+factor, a unique $\sigma$-finite Borel measure $\mu$ on $G$ such that
+$\mu(K)<\infty$ for every compact $K$, $\mu(U)>0$ for every non-empty open $U$,
+and $\mu(gA)=\mu(A)$ for every $g\in G$ and every Borel set $A$: the left Haar
+measure of $G$. Similarly there is a unique right-invariant one. The two are in
+general distinct but equivalent, and they coincide if $G$ is abelian or
+compact; in the compact case the Haar measure is normalised to be a
+probability measure \cite[Section~17.B, Example~2]{Kechris1995}.
+\end{theorem}
+
+\begin{proposition}\label{prop:lc-cli}
+\uses{prop:lc-polish, def:cli}
+Every locally compact Polish group is CLI \cite[Exercise~2.2.5]{Gao2009},
+\cite[Section~1]{Malicki2011}; indeed every compatible right-invariant metric on
+a locally compact Polish group is complete \cite[Exercise~7.15]{Hjorth2000}.
+Locally compact Polish groups need not be TSI: $\mathrm{SL}(2,\mathbb{R})$ is not
+(Proposition~\ref{prop:tsi-examples}).
+\end{proposition}
+
+\begin{remark}\label{rem:lc-universal}
+\uses{def:universal, prop:lc-polish}
+Gao records as folklore that there is no universal locally compact Polish group
+\cite[Section~2.5]{Gao2009}. Gao and Xuan list the existence of universal and
+surjectively universal locally compact non-Archimedean Polish groups as the
+one problem of this kind that they found unresolved for the classes of
+non-Archimedean groups they considered \cite[Section~5]{GaoXuan2014}.
+\end{remark}
+
+\begin{remark}\label{rem:lc-actions}
+\uses{prop:lc-polish}
+Becker and Kechris note that the structure of Borel actions of locally compact
+Polish groups had long been studied in ergodic theory, operator algebras and
+representation theory, and that the absence of Haar measure on groups that are
+not locally compact calls for other methods, such as Baire category
+\cite[Introduction]{BeckerKechris1996}. The orbit equivalence relations of
+locally compact Polish groups are the subject of Theorem~\ref{thm:kechris} and
+Proposition~\ref{prop:lc-orbits}.
+\end{remark}

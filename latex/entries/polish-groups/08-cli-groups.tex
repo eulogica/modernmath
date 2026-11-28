@@ -1,0 +1,129 @@
+\section{CLI groups}\label{sec:cli}
+
+Every Polish group has a compatible left-invariant metric and a compatible
+complete metric, but not always one metric with both properties. The groups
+that have one are called CLI. For them completeness does not depend on the
+choice of the left-invariant metric. The class contains the TSI, the locally
+compact and the solvable Polish groups and is closed under extensions; it
+excludes $S_\infty$ and $H([0,1])$. Malicki showed that it has no weakly
+universal element.
+
+\begin{definition}[CLI group]\label{def:cli}
+\uses{def:polish-group}
+A Polish group is \emph{CLI} if it admits a compatible complete left-invariant
+metric \cite[Definition~2.2.5]{Gao2009}, \cite[Section~2]{Malicki2011},
+\cite[Definition~7.47]{Hjorth2000}.
+\end{definition}
+
+\begin{proposition}\label{prop:cli-every-metric}
+\uses{def:cli, thm:birkhoff-kakutani}
+Let $G$ be a Polish group and $d$ a compatible left-invariant metric on $G$.
+Then $G$ is CLI if and only if $d$ is complete \cite[Proposition~2.2.6]{Gao2009},
+\cite[Section~2]{Malicki2011}. A Polish group is CLI if and only if it admits a
+compatible complete right-invariant metric, since $d(g^{-1},h^{-1})$ is
+right-invariant when $d$ is left-invariant \cite[Definition~7.47]{Hjorth2000}.
+\end{proposition}
+
+\begin{proof}
+Let $\delta$ be a compatible complete left-invariant metric. For $\varepsilon>0$
+there is $\lambda>0$ such that $d(g,1_G)<\lambda$ implies
+$\delta(g,1_G)<\varepsilon$. If $(g_n)$ is $d$-Cauchy, then
+$d(g_m^{-1}g_n,1_G)=d(g_n,g_m)<\lambda$ for large $m,n$, so
+$\delta(g_n,g_m)=\delta(g_m^{-1}g_n,1_G)<\varepsilon$: the sequence is
+$\delta$-Cauchy and converges \cite[Proposition~2.2.6]{Gao2009}.
+\end{proof}
+
+\begin{example}\label{ex:non-cli}
+\uses{prop:cli-every-metric, ex:s-infinity}
+The groups $S_\infty$ and $H([0,1])$ are not CLI \cite[Example~2.2.7]{Gao2009},
+\cite[Section~1.5]{BeckerKechris1996}, \cite[Section~1]{Malicki2011}. Klee
+quotes Dieudonné's observation that $H([0,1])$ cannot be embedded in a complete
+topological group \cite[Section~2]{Klee1952}.
+\end{example}
+
+\begin{proposition}\label{prop:cli-classes}
+\uses{prop:cli-every-metric, def:tsi, thm:klee, prop:products}
+Every TSI Polish group is CLI \cite[Section~1]{GaoXuan2014}, and the product of a
+sequence of CLI Polish groups is CLI \cite[Section~2.2]{Gao2009}.
+\end{proposition}
+
+\begin{proof}
+A compatible two-sided invariant metric is left-invariant, and it is complete
+by Theorem~\ref{thm:klee}.
+\end{proof}
+
+\begin{theorem}\label{thm:cli-extensions}
+\uses{prop:cli-every-metric, thm:quotients}
+Let $G$ be a Polish group and $H$ a closed normal subgroup of $G$. Then $G$ is
+CLI if and only if both $H$ and $G/H$ are CLI \cite[Theorem~2.2.11]{Gao2009}.
+Hjorth attributes this result to Gao \cite[Exercise~7.19]{Hjorth2000}.
+\end{theorem}
+
+\begin{proof}
+Let $d$ be a compatible left-invariant metric on $G$. Its restriction to $H$
+and the induced distance between cosets are compatible left-invariant metrics
+on $H$ and $G/H$, so by Proposition~\ref{prop:cli-every-metric} it is enough to
+show that $d$ is complete if and only if both of them are. One lifts Cauchy
+sequences of cosets to Cauchy sequences in $G$, and corrects a Cauchy sequence
+in $G$ by elements of $H$, using that $H$ is normal
+\cite[Theorem~2.2.11]{Gao2009}.
+\end{proof}
+
+\begin{corollary}\label{cor:solvable-cli}
+\uses{thm:cli-extensions, prop:tsi-examples, prop:cli-classes}
+Every solvable Polish group is CLI \cite[Exercise~2.2.9]{Gao2009},
+\cite[Exercise~7.19]{Hjorth2000}.
+\end{corollary}
+
+\begin{proof}
+The closures of the terms of the derived series are closed normal subgroups
+with abelian quotients, which are TSI by Proposition~\ref{prop:tsi-examples}
+and so CLI by Proposition~\ref{prop:cli-classes}; apply
+Theorem~\ref{thm:cli-extensions} repeatedly.
+\end{proof}
+
+\begin{proposition}\label{prop:cli-subgroups-s-infinity}
+\uses{prop:cli-every-metric, ex:s-infinity}
+A closed subgroup $G$ of $S_\infty$ is CLI if and only if it is closed in the
+Baire space $\mathbb{N}^{\mathbb{N}}$ \cite[Exercise~2.4.2]{Gao2009},
+\cite[Section~5]{Malicki2011}. Equivalently, the orbit tree of $G$, the infinite
+orbits on $\mathbb{N}$ of the pointwise stabilisers of the finite initial
+segments of $\mathbb{N}$, ordered by reverse inclusion, has no infinite branch
+\cite[Section~3 and Theorem~6]{Malicki2011}; Malicki states that this was
+proved in an earlier paper of his.
+\end{proposition}
+
+\begin{theorem}[Malicki]\label{thm:malicki-isometries}
+\uses{prop:cli-every-metric, lem:isometry-embedding}
+Let $G$ be a Polish group of isometries of a complete separable metric space
+$(X,\rho)$, and $d$ a compatible left-invariant metric on $G$. Then $G$ is not
+CLI if and only if there are $\varepsilon>0$, a point $x_1\in X$ and a sequence
+$(g_n)$ in $G$ with $d(g_n,1_G)<2^{-n}$ such that the points
+$x_{n+1}=g_n(x_n)$ satisfy $\rho(x_n,x_m)>\varepsilon$ for all $n\neq m$
+\cite[Theorem~3]{Malicki2011}. By Lemma~\ref{lem:isometry-embedding}, this
+characterises CLI groups among all Polish groups.
+\end{theorem}
+
+\begin{theorem}[Malicki]\label{thm:malicki}
+\uses{prop:cli-subgroups-s-infinity, def:universal}
+The set of CLI groups among the closed subgroups of $S_\infty$ is coanalytic but
+not Borel in the Effros Borel space of closed subgroups of $S_\infty$
+\cite[Theorem~8]{Malicki2011}. There is no weakly universal CLI group, and so no
+universal and no surjectively universal CLI group
+\cite[Theorem~14 and Corollary~15]{Malicki2011}. This answers a question of
+Becker.
+\end{theorem}
+
+\begin{figure}
+\centering
+\includegraphics[width=\linewidth]{polish-classes}
+\caption{Classes of Polish groups. An arrow from one class to another means that
+every group of the first class belongs to the second: abelian and compact
+groups are TSI (Proposition~\ref{prop:tsi-examples}), TSI groups are CLI
+(Proposition~\ref{prop:cli-classes}), and so are locally compact groups
+(Proposition~\ref{prop:lc-cli}) and solvable groups
+(Corollary~\ref{cor:solvable-cli}). The group $\mathrm{SL}(2,\mathbb{R})$ is
+locally compact but not TSI; $S_\infty$ is non-Archimedean but not CLI.}
+\label{fig:polish-classes}
+\illustrates{prop:tsi-examples, prop:cli-classes, cor:solvable-cli, ex:non-cli}
+\end{figure}

@@ -1,0 +1,92 @@
+\section{Analytic and coanalytic sets}\label{sec:analytic}
+
+Continuous images of Borel sets need not be Borel. They form the class of
+analytic sets, the next step of complexity after the Borel sets. Souslin's
+theorem identifies the Borel sets as the analytic sets with analytic
+complements, and it is the main tool for showing that a set is Borel.
+
+\begin{definition}[Analytic and coanalytic sets]\label{def:analytic}
+\uses{def:polish-space, def:borel-sets}
+Let $X$ be a Polish space. A set $A\subseteq X$ is \emph{analytic} if there are
+a Polish space $Y$ and a continuous map $f\colon Y\to X$ with $f(Y)=A$
+\cite[Definition~14.1]{Kechris1995}. The class of analytic subsets of $X$ is
+denoted by $\boldsymbol{\Sigma}^1_1(X)$. A set is \emph{coanalytic} if its
+complement is analytic; these sets form the class
+$\boldsymbol{\Pi}^1_1(X)$, and
+$\boldsymbol{\Delta}^1_1(X)=\boldsymbol{\Sigma}^1_1(X)\cap\boldsymbol{\Pi}^1_1(X)$.
+In a standard Borel space $X$, the analytic sets are the images of standard
+Borel spaces under Borel maps into $X$ \cite[Exercise~14.6]{Kechris1995}.
+\end{definition}
+
+\begin{proposition}\label{prop:analytic-projections}
+\uses{def:analytic}
+Let $X$ be a Polish space and $A\subseteq X$. The following are equivalent
+\cite[Exercise~14.3]{Kechris1995}.
+\begin{enumerate}
+\item $A$ is analytic.
+\item There are a Polish space $Y$ and a Borel set $B\subseteq X\times Y$ with
+  $A=\mathrm{proj}_X(B)$.
+\item There is a closed set $F\subseteq X\times\mathcal{N}$ with
+  $A=\mathrm{proj}_X(F)$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proposition}\label{prop:analytic-closure}
+\uses{def:analytic}
+Let $X,Y$ be Polish spaces. Countable unions and countable intersections of
+analytic subsets of $X$ are analytic. If $f\colon X\to Y$ is Borel and
+$A\subseteq X$, $B\subseteq Y$ are analytic, then $f(A)$ and $f^{-1}(B)$ are
+analytic \cite[Proposition~14.4]{Kechris1995}. Every Borel set is analytic
+\cite[Section~14.A]{Kechris1995}.
+\end{proposition}
+
+\begin{theorem}[Souslin]\label{thm:analytic-not-borel}
+\uses{def:analytic, cor:uncountable-polish}
+Let $X$ be an uncountable Polish space. Then there is an analytic subset of
+$X$ that is not Borel, that is, $\mathbf{B}(X)\subsetneq\boldsymbol{\Sigma}^1_1(X)$
+\cite[Theorem~14.2]{Kechris1995}.
+\end{theorem}
+
+\begin{theorem}[Lusin separation theorem]\label{thm:lusin-separation}
+\uses{def:analytic, def:standard-borel}
+Let $X$ be a standard Borel space and $A,B\subseteq X$ disjoint analytic sets.
+Then there is a Borel set $C\subseteq X$ separating $A$ from $B$, that is,
+$A\subseteq C$ and $C\cap B=\emptyset$ \cite[Theorem~14.7]{Kechris1995}.
+\end{theorem}
+
+\begin{theorem}[Souslin]\label{thm:souslin}
+\uses{thm:lusin-separation, prop:analytic-closure}
+Let $X$ be a standard Borel space. Then
+$\mathbf{B}(X)=\boldsymbol{\Delta}^1_1(X)$: a subset of $X$ is Borel if and
+only if it is both analytic and coanalytic \cite[Theorem~14.11]{Kechris1995}.
+\end{theorem}
+
+\begin{proof}
+Borel sets are analytic by Proposition~\ref{prop:analytic-closure}, and so are
+their complements. Conversely, if $A$ and $X\setminus A$ are analytic,
+Theorem~\ref{thm:lusin-separation} gives a Borel set $C$ with
+$A\subseteq C$ and $C\cap(X\setminus A)=\emptyset$, so $A=C$.
+\end{proof}
+
+\begin{theorem}\label{thm:borel-graph}
+\uses{thm:souslin, prop:analytic-projections}
+Let $X,Y$ be standard Borel spaces and $f\colon X\to Y$. The following are
+equivalent: $f$ is Borel; the graph of $f$ is Borel; the graph of $f$ is
+analytic. In particular, every Borel bijection between standard Borel spaces
+is a Borel isomorphism \cite[Theorem~14.12]{Kechris1995}.
+\end{theorem}
+
+\begin{proof}
+It suffices to show that $f$ is Borel when its graph $G$ is analytic, since a
+Borel map has a Borel graph. If $A\subseteq Y$ is Borel, then
+$f^{-1}(A)=\mathrm{proj}_X(G\cap(X\times A))$ and
+$X\setminus f^{-1}(A)=\mathrm{proj}_X(G\cap(X\times(Y\setminus A)))$ are both
+analytic, so $f^{-1}(A)$ is Borel by Theorem~\ref{thm:souslin}.
+\end{proof}
+
+\begin{theorem}[Perfect set theorem for analytic sets]\label{thm:perfect-set-analytic}
+\uses{def:analytic, thm:perfect-set-borel}
+Let $X$ be a Polish space and $A\subseteq X$ an analytic set. Either $A$ is
+countable or $A$ contains a homeomorphic copy of $2^{\mathbb{N}}$. Kechris
+attributes the theorem to Souslin \cite[Exercise~14.13]{Kechris1995}.
+\end{theorem}
