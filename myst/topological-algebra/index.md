@@ -5,7 +5,7 @@ This part of [ModernMath](#sec-modernmath) treats the general theory of
 topological groups, not necessarily metrizable, and of topological rings,
 fields and modules. Its permanent tags begin with 7.
 
-Its entries form four strands, which the map on the
+Its entries form five strands, which the map on the
 [front page](#sec-modernmath) shows. *Topological groups* covers
 [group topologies and the neighbourhoods of the identity](#sec-topological-groups),
 [subgroups, quotients, products, inverse limits and the isomorphism theorems](#sec-subgroups-quotients-products),
@@ -21,11 +21,27 @@ measure](#sec-locally-compact-groups),
 [Pontryagin duality](#sec-pontryagin-duality). *Topological rings and fields*
 treats [topological rings and modules and their completions](#sec-topological-rings),
 [topological division rings and fields with absolute values](#sec-topological-fields).
+*Categories of topological groups* recalls
+[quasi-abelian categories and their left hearts](#sec-quasi-abelian-categories),
+and [regular, exact and homological categories and their exact completions](#sec-regular-categories);
+shows that [the Hausdorff, the locally compact and the Polish abelian groups](#sec-categories-abelian-groups)
+form quasi-abelian categories that are not abelian, with many thick
+subcategories, Pontryagin duality as an equivalence and the known projective
+and injective objects; describes the
+[left heart of the category of abelian Polish groups](#sec-left-heart-polish)
+as the category of abelian groups with a Polish cover and Borel-definable
+homomorphisms; and describes the
+[exact completion of the category of all Polish groups](#sec-exact-completion-polish)
+in the same way.
 
 The part on [Polish groups](#sec-about-pg) specialises this theory to
 separable completely metrizable groups, and the part on
 [topological dynamics](#sec-about) uses the right uniformity of
-[](#sec-group-uniformities) for its greatest ambits.
+[](#sec-group-uniformities) for its greatest ambits. The last strand
+uses the Polish subgroups of the part on Borel complexity
+([](#sec-polish-subgroups)); its general categorical notions belong to
+the part Category theory, which has no entries yet, and are recalled briefly in
+[](#sec-quasi-abelian-categories) and [](#sec-regular-categories).
 
 **Conventions.** Topological groups are not assumed to be Hausdorff,
 as in {cite}`AussenhoferDikranjanGiordanoBruno2022` and {cite}`Bourbaki1989`;
@@ -45,17 +61,26 @@ Außenhofer, Dikranjan and Giordano Bruno call such spaces hereditarily
 disconnected ({prf:ref}`rem-kinds-of-disconnectedness`). Rings are
 associative and need not be commutative; topological modules are over
 topological rings with an identity. Fields are commutative; a topological
-field is a commutative topological division ring.
+field is a commutative topological division ring. In the categories of
+topological groups of the last strand the morphisms are the continuous
+homomorphisms, and a Polish subgroup is as in
+{prf:ref}`def-cc-polish-subgroup`; the cited papers call these
+subgroups Polishable.
 
 **Status of the seed entries.** The seed entries were drafted with the
-help of an AI assistant from the full texts of the cited books and paper, in
-the editor's reference library. Every statement and attribution was checked
+help of an AI assistant from the full texts of the cited books, papers and
+preprint, in the editor's reference library. Every statement and attribution was checked
 against the full text of the work cited for it, with the locator given there,
 and every bibliographic record against the publisher's record or the
 publisher's copy of the edition read. Attributions to authors whose works are
-not cited directly are those of the cited books, and say so. The short proofs
-follow the cited sources. The entries have not yet been reviewed by the editor
-or by experts.
+not cited directly are those of the cited works, and say so. The short proofs
+follow the cited sources, except for a few short deductions from cited results,
+such as the proof of {prf:ref}`prop-compact-discrete-abelian`.
+[](#sec-regular-categories) and [](#sec-exact-completion-polish)
+rest on the editor's preprint {cite}`LupiniExactCompletion2026`, read in its
+version 1, which has not been refereed; the other sections of the last strand
+rest on refereed papers and on Bühler's survey. The entries have not yet been
+reviewed by the editor or by experts.
 
 ```{toctree}
 :maxdepth: 1
