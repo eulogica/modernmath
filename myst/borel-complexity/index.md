@@ -1,31 +1,37 @@
 (sec-about-bc)=
 # Borel complexity
 
-*A living, hypertextual encyclopaedia (prototype). Editor:
-[LogicArtificialis](https://logicartificialis.org).*
+This part of [ModernMath](#sec-modernmath) treats Borel complexity, from
+Polish spaces and the complexity of sets to definable equivalence relations
+under Borel reducibility. It relies on
+[the part on Polish groups](#sec-about-pg) for these groups and their actions.
+Its permanent tags begin with 1.
 
-```{image} ../../images/logicartificialis/monogram.jpg
-:alt: The LogicArtificialis monogram: navy LA initials with a gold turnstile, above the wordmark LogicArtificialis.
-:width: 150px
-:class: la-monogram
-```
-
-This is a prototype of a living, hypertextual reference work on Borel
-complexity: Polish spaces and standard Borel spaces, Polish groups and their
-actions, the Borel hierarchy and the Wadge order on sets, the theory of
-definable equivalence relations under Borel reducibility, and the Borel
-complexity of Polish subgroups and of operator ranges. It is meant to grow:
-entries are added and revised over time. Hover over a reference to a
-definition or theorem to preview it.
-
-The same entries are also available in a
-[LaTeX version](https://borelcomplexity.org/latex/), with a permanent tag
-for every statement, a dependency graph and a PDF. The
-[interactive proof tree](https://borelcomplexity.org/proof-tree/) draws
-every statement with what it rests on; selecting a result shows its
-statement, its proof and its proof tree. The
-[proof trees of the main results](https://borelcomplexity.org/proof-tree/main/),
-the theorems that no other statement uses, are collected on one page.
+Its entries form five strands, which the map on the
+[front page](#sec-modernmath) shows. *Polish and standard Borel spaces* sets
+up the spaces of descriptive set theory, [Polish spaces](#sec-polish-spaces)
+and [standard Borel spaces](#sec-standard-borel), with their
+[analytic and coanalytic sets](#sec-analytic). *Complexity of sets* ranks sets
+by [the Borel hierarchy](#sec-borel-hierarchy) and compares them by
+[Wadge reducibility](#sec-wadge). *Equivalence relations and Borel
+reducibility* begins with the orbit equivalence relations of Polish group
+actions, which include most of the equivalence relations that arise in
+classification problems, and with
+[the results on Polish groups and their actions](#sec-groups-and-actions) on
+which this part relies. It then compares classification problems by
+[Borel reducibility](#sec-borel-reducibility), with
+[the Silver and Glimm–Effros dichotomies](#sec-dichotomies),
+[countable Borel equivalence relations](#sec-countable-borel),
+[the way the classes of Polish groups are reflected in their orbit equivalence relations](#sec-orbit-classes),
+[classification by countable structures](#sec-countable-structures),
+[turbulence](#sec-turbulence) and
+[the benchmark equivalence relations](#sec-benchmarks). *Polish subgroups and
+operator ranges* introduces [Polish subgroups](#sec-polish-subgroups),
+determines [which Borel classes they can have](#sec-complexity-classes), and
+does the same for the ranges of continuous linear maps between
+[Fréchet and Banach spaces](#sec-operator-ranges). The last strand, *Proofs*,
+reproduces the proofs of these results from the manuscript in which they
+appear.
 
 **Conventions.** $\mathbb{N}=\{0,1,2,\dots\}$. The Baire space
 $\mathcal{N}=\mathbb{N}^{\mathbb{N}}$ and the Cantor space $2^{\mathbb{N}}$
@@ -37,12 +43,6 @@ $\boldsymbol{\Sigma}^1_1$, as in {cite}`Kechris1995`. In
 which reproduce the manuscript {cite}`LupiniPolishSubgroups2026`, the
 conventions of the manuscript apply: $\mathbb{N}=\{1,2,\dots\}$ and
 $\omega=\{0,1,\dots\}$.
-
-**Sources and contributing.** The encyclopaedia is built from the public
-repository <https://github.com/eulogica/borelcomplexity-encyclopaedia>. Every
-page links to its source files there, with their history. Corrections and new
-entries are proposed by pull request and reviewed by the editor, as explained in
-[CONTRIBUTING.md](https://github.com/eulogica/borelcomplexity-encyclopaedia/blob/main/CONTRIBUTING.md).
 
 **Status of the seed entries.** The seed entries were drafted with the help of
 an AI assistant from the full texts of the cited books and papers, in the
@@ -64,32 +64,6 @@ are the subgroups usually called Polishable, is that of the manuscript.
 reproduce the manuscript itself, an amended edition of the paper
 {cite}`LupiniJEMS2026` that incorporates the corrections of its Corrigendum
 {cite}`LupiniCorrigendum2026`; it has not been refereed.
-
-**The editor.** The encyclopaedia is edited by LogicArtificialis
-(<https://logicartificialis.org>). Its seal and one of its emblems, reproduced
-from its website, are shown below.
-
-```{list-table}
-:class: la-emblems
-
-* - ![A gold circular seal with a sapphire turtle, a corgi, a capybara and the Latin motto Organum rationis, sapphirus mentis, above the wordmark LogicArtificialis.](../../images/logicartificialis/seal.jpg)
-  - ![A corgi and a capybara riding a green turtle above the wordmark LogicArtificialis and the motto Meaning guides. Syntax decides.](../../images/logicartificialis/meaning-guides.jpg)
-```
-
-**Funding.** This work is supported by ERC grant DAT (Definable Algebraic
-Topology), 101077154.
-
-```{list-table}
-:class: la-emblems la-funding
-
-* - ![The DAT logo: the words Definable Algebraic Topology, with large magenta initials D, A and T.](../../images/funding/dat-logo.svg)
-  - ![Funded by the European Union, with the flag of the European Union, beside the logo of the European Research Council, established by the European Commission.](../../images/funding/erc-eu-logo.png)
-```
-
-Funded by the European Union. Views and opinions expressed are however those of
-the author(s) only and do not necessarily reflect those of the European Union
-or the European Research Council Executive Agency. Neither the European Union
-nor the granting authority can be held responsible for them.
 
 ```{toctree}
 :maxdepth: 1

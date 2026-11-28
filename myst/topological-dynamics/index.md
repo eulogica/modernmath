@@ -1,38 +1,48 @@
 (sec-about)=
-# Topological dynamics of topological groups
+# Topological dynamics
 
-*A living, hypertextual encyclopaedia (prototype). Editor:
-[LogicArtificialis](https://logicartificialis.org).*
+This part of [ModernMath](#sec-modernmath) treats the topological dynamics of
+topological groups, with an emphasis on universal minimal flows. Its permanent
+tags begin with 0.
 
-```{image} ../../images/logicartificialis/monogram.jpg
-:alt: The LogicArtificialis monogram: navy LA initials with a gold turnstile, above the wordmark LogicArtificialis.
-:width: 150px
-:class: la-monogram
-```
+Its entries form five strands, which the map on the
+[front page](#sec-modernmath) shows. *Foundations* introduces
+[flows](#sec-flows), [minimal flows](#sec-minimal),
+[the greatest ambit](#sec-ambit), [the universal minimal flow](#sec-umf),
+[extremely amenable groups](#sec-ea), whose universal minimal flow is a point,
+and [Veech's theorem](#sec-veech) for locally compact groups. *Extreme
+amenability and Ramsey theory* begins with natural examples of extremely
+amenable groups, from concentration of measure in
+[the Gromov–Milman theorem](#sec-gromov-milman) and from
+[Pestov's theorems](#sec-pestov) on groups of homeomorphisms and
+automorphisms; it continues with
+[the universal minimal flow of $S_\infty$](#sec-glasner-weiss) and ends with
+[the Kechris–Pestov–Todorcevic correspondence](#sec-kpt) between extreme
+amenability and structural Ramsey theory. *Computing universal minimal flows*
+describes the [metrizable universal minimal flows](#sec-metrizable) of Polish
+groups, computes universal minimal flows by [order expansions](#sec-kpt-umf)
+and by [maximal chains](#sec-maximal-chains), studies those of the
+homeomorphism groups of [zero-dimensional spaces](#sec-zero-dim) and of
+[continua](#sec-continua), and ends with
+[the semigroup structure of the greatest ambit](#sec-semigroup) and
+[discrete groups](#sec-discrete). *Groups from analysis and operator algebras*
+begins with [a catalogue of extremely amenable groups](#sec-ea-catalogue) and
+treats
+[groups of maps and of measure-space transformations](#sec-maps-transformations),
+[automorphism groups of C*-algebras](#sec-operator-algebras) and
+[inductive limits of compact Lie groups](#sec-inductive-limits). The last
+strand, *Proofs*, reproduces the proofs of the results of these three entries.
 
-This is a prototype of a living, hypertextual reference work on the topological
-dynamics of topological groups, with an emphasis on universal minimal flows. It
-is meant to grow: entries are added and revised over time. Hover over a
-reference to a definition or theorem to preview it.
-
-The same entries are also available in a
-[LaTeX version](https://topologicaldynamics.org/latex/), with a permanent tag
-for every statement, a dependency graph and a PDF. The
-[interactive proof tree](https://topologicaldynamics.org/proof-tree/) draws
-every statement with what it rests on; selecting a result shows its
-statement, its proof and its proof tree. The
-[proof trees of the main results](https://topologicaldynamics.org/proof-tree/main/),
-the theorems that no other statement uses, are collected on one page.
+Many of the groups studied here are Polish groups, the subject of
+[the part on Polish groups](#sec-about-pg), which has an entry on
+[automorphism groups of countable structures](#sec-automorphism-groups). The
+[AF algebras](#sec-af-algebras) and the [Cuntz algebras](#sec-cuntz-algebras),
+whose automorphism groups appear in this part, are introduced in
+[the part on C*-algebras](#sec-about-cs).
 
 **Conventions.** Topological groups and compact spaces are Hausdorff. Actions
 are left actions. Conventions on left and right uniform structures differ
 across the literature; the ones used here are fixed in {prf:ref}`def-ruc`.
-
-**Sources and contributing.** The encyclopaedia is built from the public
-repository <https://github.com/eulogica/topdyn-encyclopaedia>. Every page links
-to its source files there, with their history. Corrections and new entries are
-proposed by pull request and reviewed by the editor, as explained in
-[CONTRIBUTING.md](https://github.com/eulogica/topdyn-encyclopaedia/blob/main/CONTRIBUTING.md).
 
 **Status of the seed entries.** The first entries were drafted with the help
 of an AI assistant from the cited literature. Statements and attributions were
@@ -48,32 +58,6 @@ not been refereed. The entries from [](#sec-proofs-maps-transformations) to
 [](#sec-proofs-inductive-limits) reproduce the proofs from those preprints, in
 the versions cited in the bibliography; the bibliographic data of the works
 they cite were checked against Crossref, zbMATH or arXiv.
-
-**The editor.** The encyclopaedia is edited by LogicArtificialis
-(<https://logicartificialis.org>). Its seal and one of its emblems, reproduced
-from its website, are shown below.
-
-```{list-table}
-:class: la-emblems
-
-* - ![A gold circular seal with a sapphire turtle, a corgi, a capybara and the Latin motto Organum rationis, sapphirus mentis, above the wordmark LogicArtificialis.](../../images/logicartificialis/seal.jpg)
-  - ![A corgi and a capybara riding a green turtle above the wordmark LogicArtificialis and the motto Meaning guides. Syntax decides.](../../images/logicartificialis/meaning-guides.jpg)
-```
-
-**Funding.** This work is supported by ERC grant DAT (Definable Algebraic
-Topology), 101077154.
-
-```{list-table}
-:class: la-emblems la-funding
-
-* - ![The DAT logo: the words Definable Algebraic Topology, with large magenta initials D, A and T.](../../images/funding/dat-logo.svg)
-  - ![Funded by the European Union, with the flag of the European Union, beside the logo of the European Research Council, established by the European Commission.](../../images/funding/erc-eu-logo.png)
-```
-
-Funded by the European Union. Views and opinions expressed are however those of
-the author(s) only and do not necessarily reflect those of the European Union
-or the European Research Council Executive Agency. Neither the European Union
-nor the granting authority can be held responsible for them.
 
 ```{toctree}
 :maxdepth: 1

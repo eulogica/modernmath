@@ -4,16 +4,157 @@
 *A living, hypertextual encyclopaedia of modern mathematics. Editor:
 [LogicArtificialis](https://logicartificialis.org).*
 
-ModernMath is meant to grow: entries are added and revised over time. Hover over a
-reference to a definition or theorem to preview it. Its parts are:
+```{image} ../images/logicartificialis/monogram.jpg
+:alt: The LogicArtificialis monogram: navy LA initials with a gold turnstile, above the wordmark LogicArtificialis.
+:width: 150px
+:class: la-monogram
+```
 
-- [Topological dynamics](#sec-about)
-- [Borel complexity](#sec-about-bc)
-- [Polish groups](#sec-about-pg)
-- [Ordered algebraic structures](#sec-about-oa)
-- [C*-algebras](#sec-about-cs)
+ModernMath is a reference work on modern mathematics, made of linked entries.
+Each of its parts covers one field, and each entry one topic within it: its
+definitions and results, with the works they come from and, where the entry
+gives them, their proofs. Every statement records the statements it depends
+on, so that a result can be traced back through the entries to the
+definitions it rests on. ModernMath is meant to grow: entries are added and
+revised over time, and new parts are in preparation.
+
+## How to read ModernMath
+
+ModernMath has two versions with the same entries. On this site, hovering over
+a reference to a definition or theorem shows a preview of it. In the
+[LaTeX version](https://modernmath.com/latex/), every definition, theorem and
+remark has a permanent *tag*, a four-character identifier that never changes
+and is never reused, even when the item moves, is renumbered or is reworded;
+cite results by tag, not by number. Its navigation menu leads to the
+dependency graph of ModernMath, to the list of all tags and to a
+[PDF](https://modernmath.com/latex/modernmath.pdf) of the whole work. On both
+sites, each statement is followed by links to what it uses, to what uses it,
+to its tag and to its proof tree.
+
+The [interactive proof tree](https://modernmath.com/proof-tree/) draws every
+statement with what it rests on, together with the results of other works
+that it cites with a precise locator; selecting a result shows its statement,
+its proof and its proof tree. The
+[proof trees of the main results](https://modernmath.com/proof-tree/main/),
+the theorems that no other statement uses, are collected on one page. The map
+below shows the entries of each part by strand, with the entries each one
+rests on; selecting a strand shows a map of its results.
+
+## The parts
+
+Each part opens with an introduction that describes its entries, fixes its
+conventions and states how its entries were written and checked.
+
+[Topological dynamics](#sec-about) studies continuous actions of topological
+groups on compact spaces. Its entries centre on the universal minimal flow of
+a topological group, the minimal flow that maps onto every other: its
+construction from the greatest ambit; the extremely amenable groups, whose
+universal minimal flow is a point, and their sources in concentration of
+measure and, through the Kechris–Pestov–Todorcevic correspondence, in
+structural Ramsey theory; and the computation of universal minimal flows for
+homeomorphism groups, automorphism groups of countable structures, and groups
+from analysis and operator algebras.
+
+[Borel complexity](#sec-about-bc) measures how hard it is to describe a set or
+to classify a family of objects. The part starts from Polish and standard
+Borel spaces and analytic sets, ranks sets by the Borel hierarchy and compares
+them by Wadge reducibility. It then compares classification problems by Borel
+reducibility of the equivalence relations that define them, most of which are
+orbit equivalence relations of Polish group actions: the Silver and
+Glimm–Effros dichotomies, countable Borel equivalence relations, the way the
+classes of Polish groups are reflected in their orbit equivalence relations,
+classification by countable structures, turbulence and a scale of benchmark
+relations. Its last entries determine which Borel classes Polish subgroups (the
+subgroups usually called Polishable) and operator ranges can have; the proofs
+follow, reproduced from the manuscript in which these results appear.
+
+[Polish groups](#sec-about-pg) are the topological groups whose topology is
+separable and completely metrizable. They include the permutation group of a
+countable set, the isometry group of a complete separable metric space, the
+homeomorphism group of a compact metrizable space and the unitary group of a
+separable Hilbert space. The part develops their general theory (invariant
+metrics, subgroups and quotients, automatic continuity, universal Polish
+groups), studies the main classes of Polish groups (non-Archimedean groups and
+automorphism groups of countable structures, TSI, CLI, locally compact and
+abelian groups), and ends with their continuous and Borel actions.
+
+[Ordered algebraic structures](#sec-about-oa) are groups, rings and fields
+with an order compatible with their operations. The part treats partially
+ordered, bi-ordered and lattice-ordered groups, with Hölder's theorem on
+Archimedean groups and Hahn's embedding theorem; one-sided orders on groups,
+the criteria for their existence, their realisation by actions on the real
+line, Conradian orders, spaces of orders and the zero divisors of group rings;
+and ordered rings and fields, real closed fields and lattice-ordered rings.
+
+[C*-algebras](#sec-about-cs) are Banach algebras with an involution that
+satisfies the C*-identity $\|a^*a\|=\|a\|^2$; by the Gelfand–Naimark theorem
+they are, up to isomorphism, the norm-closed self-adjoint algebras of
+operators on Hilbert spaces. The part develops the basic theory, from the
+spectrum and the functional calculus to positivity and ideals; representations,
+with von Neumann algebras, states, the Gelfand–Naimark–Segal construction and
+compact operators; and the main constructions and examples: AF algebras,
+multiplier algebras and extensions, completely positive maps, tensor products
+and nuclearity, and Cuntz algebras.
+
+Each part can be read on its own, and their subjects meet. Many of the groups
+whose universal minimal flows are computed in topological dynamics are Polish
+groups, among them automorphism groups of countable structures and of
+C*-algebras such as the AF algebras and the Cuntz algebras. Borel complexity
+relies on the part on Polish groups for these groups and their actions, and
+studies the orbit equivalence relations of the actions under Borel
+reducibility.
+
+Two further parts, on Banach spaces and on category theory, are in
+preparation.
 
 % map-of-the-encyclopaedia
+
+## Sources and contributing
+
+The sources of ModernMath are in the public repository
+<https://github.com/eulogica/modernmath>. On both sites, every page links to
+its source files there, with their history. Corrections and new entries are
+proposed by pull request and reviewed by the editor, as explained in
+[CONTRIBUTING.md](https://github.com/eulogica/modernmath/blob/main/CONTRIBUTING.md).
+
+## Status of the entries
+
+The seed entries of every part were drafted with the help of an AI assistant
+from the works they cite, and their statements and attributions were checked
+against those works, in the ways that the introduction of each part
+describes. They have not yet been reviewed by the editor or by outside
+experts. Some entries report results of preprints and manuscripts that have
+not been refereed, and reproduce their proofs; the introduction of each part
+says which.
+
+## The editor
+
+ModernMath is edited by LogicArtificialis (<https://logicartificialis.org>).
+Its seal and one of its emblems, reproduced from its website, are shown below.
+
+```{list-table}
+:class: la-emblems
+
+* - ![A gold circular seal with a sapphire turtle, a corgi, a capybara and the Latin motto Organum rationis, sapphirus mentis, above the wordmark LogicArtificialis.](../images/logicartificialis/seal.jpg)
+  - ![A corgi and a capybara riding a green turtle above the wordmark LogicArtificialis and the motto Meaning guides. Syntax decides.](../images/logicartificialis/meaning-guides.jpg)
+```
+
+## Funding
+
+This work is supported by ERC grant DAT (Definable Algebraic Topology),
+101077154.
+
+```{list-table}
+:class: la-emblems la-funding
+
+* - ![The DAT logo: the words Definable Algebraic Topology, with large magenta initials D, A and T.](../images/funding/dat-logo.svg)
+  - ![Funded by the European Union, with the flag of the European Union, beside the logo of the European Research Council, established by the European Commission.](../images/funding/erc-eu-logo.png)
+```
+
+Funded by the European Union. Views and opinions expressed are however those of
+the author(s) only and do not necessarily reflect those of the European Union
+or the European Research Council Executive Agency. Neither the European Union
+nor the granting authority can be held responsible for them.
 
 ```{toctree}
 :maxdepth: 1
