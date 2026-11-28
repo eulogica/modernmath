@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="290" viewBox="0 0 760 290" role="img" aria-label="Implications between classes of rings: semisimple implies J-semisimple implies semiprime; simple implies left primitive implies prime; left primitive implies J-semisimple and prime implies semiprime; a simple left artinian ring is semisimple; for left artinian rings the horizontal implications are equivalences">
+<title>Implications between classes of rings: semisimple implies J-semisimple implies semiprime; simple implies left primitive implies prime; left primitive implies J-semisimple and prime implies semiprime; a simple left artinian ring is semisimple; for left artinian rings the horizontal implications are equivalences</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#25303b"/></marker></defs>
+<g font-family="'STIX Two Text','Times New Roman',Times,serif" font-size="17" fill="#25303b">
+<rect x="45.0" y="48.0" width="170.0" height="44.0" rx="7" fill="#dbe6f7" stroke="#2f63b8" stroke-width="1.4"/>
+<text x="130.0" y="76.0" font-size="17" text-anchor="middle" fill="#25303b">semisimple</text>
+<rect x="295.0" y="48.0" width="170.0" height="44.0" rx="7" fill="#dbe6f7" stroke="#2f63b8" stroke-width="1.4"/>
+<text x="380.0" y="76.0" font-size="17" text-anchor="middle" fill="#25303b">J-semisimple</text>
+<rect x="545.0" y="48.0" width="170.0" height="44.0" rx="7" fill="#dbe6f7" stroke="#2f63b8" stroke-width="1.4"/>
+<text x="630.0" y="76.0" font-size="17" text-anchor="middle" fill="#25303b">semiprime</text>
+<rect x="45.0" y="188.0" width="170.0" height="44.0" rx="7" fill="#f8e3d2" stroke="#c4661f" stroke-width="1.4"/>
+<text x="130.0" y="216.0" font-size="17" text-anchor="middle" fill="#25303b">simple</text>
+<rect x="295.0" y="188.0" width="170.0" height="44.0" rx="7" fill="#f8e3d2" stroke="#c4661f" stroke-width="1.4"/>
+<text x="380.0" y="216.0" font-size="17" text-anchor="middle" fill="#25303b">left primitive</text>
+<rect x="545.0" y="188.0" width="170.0" height="44.0" rx="7" fill="#f8e3d2" stroke="#c4661f" stroke-width="1.4"/>
+<text x="630.0" y="216.0" font-size="17" text-anchor="middle" fill="#25303b">prime</text>
+<line x1="221.0" y1="70.0" x2="287.0" y2="70.0" stroke="#25303b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="471.0" y1="70.0" x2="537.0" y2="70.0" stroke="#25303b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="221.0" y1="210.0" x2="287.0" y2="210.0" stroke="#25303b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="471.0" y1="210.0" x2="537.0" y2="210.0" stroke="#25303b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="380.0" y1="184.0" x2="380.0" y2="100.0" stroke="#25303b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="630.0" y1="184.0" x2="630.0" y2="100.0" stroke="#25303b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="130.0" y1="184.0" x2="130.0" y2="100.0" stroke="#5d6873" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#arrow)"/>
+<text x="118.0" y="145.0" font-size="14" text-anchor="end" fill="#5d6873" font-style="italic">if left artinian</text>
+<text x="380.0" y="272.0" font-size="14" text-anchor="middle" fill="#5d6873">For left artinian rings each horizontal implication is an equivalence</text>
+</g>
+</svg>

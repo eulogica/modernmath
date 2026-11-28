@@ -1,0 +1,71 @@
+\section{Artinian rings and the Hopkins--Levitzki theorem}\label{sec:hopkins-levitzki}
+
+In a left artinian ring the Jacobson radical is nilpotent and the quotient by
+it is semisimple. This is enough to show that the descending chain condition
+on left ideals implies the ascending one, a fact that, as Lam notes, was
+unknown to Noether and Artin and was proved some years later by Hopkins and
+by Levitzki \cite[p.~19]{Lam2001}. Artin himself worked with rings satisfying
+both chain conditions \cite[p.~30]{Lam2001}.
+
+\begin{theorem}\label{thm:artinian-radical-nilpotent}
+\uses{def:chain-conditions, lem:nil-radical}
+If $R$ is a left artinian ring, then $\mathrm{rad}\,R$ is nilpotent; it is the
+largest nilpotent left ideal and the largest nilpotent right ideal of $R$
+\cite[Theorem~4.12]{Lam2001}. In particular every nil one-sided ideal of a
+left artinian ring is nilpotent \cite[Corollary~4.13]{Lam2001}.
+\end{theorem}
+
+\begin{proof}
+\uses{lem:jacobson-radical}
+Put $J=\mathrm{rad}\,R$. By the descending chain condition,
+$J^k=J^{k+1}=\cdots=I$ for some $k$. If $I\neq0$, choose a left ideal
+$\mathfrak{A}_0$ minimal among those with $I\mathfrak{A}_0\neq0$, and $a\in
+\mathfrak{A}_0$ with $Ia\neq0$. Since $I(Ia)=I^2a=Ia\neq0$, minimality gives
+$Ia=\mathfrak{A}_0$, so $a=ya$ for some $y\in J$; as $1-y$ is a unit, $a=0$,
+a contradiction. Thus $J$ is nilpotent, and it contains every nil one-sided
+ideal by Lemma~\ref{lem:nil-radical} \cite[Theorem~4.12]{Lam2001}.
+\end{proof}
+
+\begin{definition}[Semiprimary ring]\label{def:semiprimary}
+\uses{def:jacobson-radical, def:semisimple-ring}
+A ring $R$ is \emph{semiprimary} if $\mathrm{rad}\,R$ is nilpotent and
+$R/\mathrm{rad}\,R$ is semisimple \cite[Theorem~4.15]{Lam2001}.
+\end{definition}
+
+\begin{theorem}[Hopkins--Levitzki theorem]\label{thm:hopkins-levitzki}
+\uses{def:semiprimary, def:chain-conditions}
+Let $R$ be a semiprimary ring. For a left $R$-module $M$ the following are
+equivalent: $M$ is noetherian; $M$ is artinian; $M$ has a composition series.
+In particular, a ring is left artinian if and only if it is left noetherian
+and semiprimary, and every finitely generated left module over a left
+artinian ring has a composition series \cite[Theorem~4.15]{Lam2001}. Lam
+dates the theorem to 1939 and says that Hopkins and Levitzki obtained it
+independently \cite[pp.~19 and~55]{Lam2001}.
+\end{theorem}
+
+\begin{proof}
+\uses{thm:artinian-radical-nilpotent, thm:semisimple-j-semisimple, prop:chain-conditions, thm:semisimple-ring}
+A left artinian ring is semiprimary: its radical is nilpotent by
+Theorem~\ref{thm:artinian-radical-nilpotent}, and $R/\mathrm{rad}\,R$ is
+J-semisimple and left artinian, hence semisimple by
+Theorem~\ref{thm:semisimple-j-semisimple}. A module with a composition series
+is noetherian and artinian (Proposition~\ref{prop:chain-conditions}).
+Conversely, let $J^n=0$ and suppose that $M$ is noetherian or artinian. Each
+factor $J^iM/J^{i+1}M$ of the filtration
+$M\supseteq JM\supseteq\dots\supseteq J^nM=0$ is a module over the semisimple
+ring $R/J$, so a direct sum of simple modules
+(Theorem~\ref{thm:semisimple-ring}), and the chain condition makes the sum
+finite; so each factor, and hence $M$, has a composition series
+\cite[Theorem~4.15]{Lam2001}.
+\end{proof}
+
+\begin{example}\label{ex:triangular-semiprimary}
+\uses{def:semiprimary}
+The ring $R$ of upper triangular $n\times n$ matrices over a division ring $k$
+is semiprimary: its radical is the ideal $J$ of strictly
+upper triangular matrices, with $J^n=0$, and $R/J\cong k^n$ is semisimple. It
+has exactly $n$ simple left modules up to isomorphism, all one-dimensional
+over $k$, and the column space $V=k^n$ has the unique composition series
+$0=V_0\subsetneq V_1\subsetneq\dots\subsetneq V_n=V$, where $V_i$ consists
+of the columns whose last $n-i$ entries vanish \cite[p.~57]{Lam2001}.
+\end{example}
