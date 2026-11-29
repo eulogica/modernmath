@@ -78,7 +78,12 @@ group is either finite and cyclic, and then closed, or infinite and dense
 :::
 
 :::{prf:proof}
-If $H$ is closed and not dense, let $h_0=\inf\{h\in H:h>0\}$. If $h_0=0$, then
+A cyclic subgroup $h_0\mathbb{Z}$ is discrete, a discrete subgroup of
+$\mathbb{R}$ is closed ({prf:ref}`prop-open-subgroups`), and a closed
+proper subgroup is not dense. Conversely, let $H\neq\{0\}$ be a subgroup that
+is not dense. Its closure is a closed subgroup that is not dense, and
+subgroups of cyclic groups are cyclic, so we may assume that $H$ is closed.
+Let $h_0=\inf\{h\in H:h>0\}$. If $h_0=0$, then
 $H$ meets every open interval of length $\varepsilon$ for every
 $\varepsilon>0$ and is dense, so $h_0>0$ and $h_0\in H$; for $h\in H$ and the
 largest $m$ with $mh_0\leq h$ one has $0\leq h-mh_0<h_0$, so $h=mh_0$

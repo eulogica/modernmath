@@ -98,7 +98,9 @@ multiples of each other; the same holds for left Haar integrals
 (Section 12.2.3 and Definition 12.2.10 of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
 By the Riesz representation theorem a right Haar integral is integration
 against a right-invariant measure on the Borel sets of $G$, a *right Haar
-measure*, which is finite if and only if $G$ is compact. A compact group has a
+measure*, which is finite if and only if $G$ is compact
+(Section 12.2.3 and Definition 12.2.12 of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
+A compact group has a
 unique integral that is both left and right invariant and whose measure $m$
 satisfies $m(G)=1$; then $m(U)>0$ for every non-empty open set $U$
 (Definition 12.2.12 and Remark 12.2.13 of {cite}`AussenhoferDikranjanGiordanoBruno2022`).

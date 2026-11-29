@@ -39,7 +39,7 @@ separable completely metrizable groups, and the part on
 [topological dynamics](#sec-about) uses the right uniformity of
 [](#sec-group-uniformities) for its greatest ambits. The last strand
 uses the Polish subgroups of the part on Borel complexity
-([](#sec-polish-subgroups)); its general categorical background is now in
+([](#sec-polish-subgroups)); its general categorical background is in
 the part [Category theory](#sec-about-ct), in
 [](#sec-quasi-abelian-categories) and [](#sec-regular-categories).
 
@@ -65,7 +65,11 @@ field is a commutative topological division ring. In the categories of
 topological groups of the last strand the morphisms are the continuous
 homomorphisms, and a Polish subgroup is as in
 {prf:ref}`def-cc-polish-subgroup`; the cited papers call these
-subgroups Polishable.
+subgroups Polishable. Exact, left exact and right exact functors between
+quasi-abelian categories are as in {prf:ref}`def-exact-functors`, which
+follows Section 2.3 of {cite}`Lupini2024Heart`; the part Category theory also
+uses *left exact* for functors that preserve finite limits
+({prf:ref}`def-preserve-reflect-create`).
 
 **Status of the seed entries.** The seed entries were drafted with the
 help of an AI assistant from the full texts of the cited books, papers and
@@ -75,12 +79,16 @@ and every bibliographic record against the publisher's record or the
 publisher's copy of the edition read. Attributions to authors whose works are
 not cited directly are those of the cited works, and say so. The short proofs
 follow the cited sources, except for a few short deductions from cited results,
-such as the proof of {prf:ref}`prop-compact-discrete-abelian`.
+such as the proof of {prf:ref}`prop-compact-discrete-abelian` and the
+normalisation step in the proof of {prf:ref}`thm-archimedean-complete-fields`.
 [](#sec-exact-completion-polish)
 rests on the editor's preprint {cite}`LupiniExactCompletion2026`, read in its
 version 1, which has not been refereed; the other sections of the last strand
-rest on refereed papers and on Bühler's survey. The entries have not yet been
-reviewed by the editor or by experts.
+rest on refereed papers and on the book
+{cite}`AussenhoferDikranjanGiordanoBruno2022`. The entries were then reviewed
+against the same sources by a second AI assistant, which corrected some proofs,
+hypotheses and locators. They have not yet been reviewed by the editor or by
+experts.
 
 ```{toctree}
 :maxdepth: 1

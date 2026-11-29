@@ -1,9 +1,9 @@
 (sec-categories-abelian-groups)=
 # Categories of abelian topological groups
 
-Abelian topological groups and continuous homomorphisms form additive
-categories in which kernels are closed subgroups and cokernels are quotients by
-the closure of the image. The Hausdorff, the locally compact and the Polish
+Hausdorff abelian topological groups and continuous homomorphisms form an
+additive category in which kernels are closed subgroups and cokernels are
+quotients by the closure of the image. The Hausdorff, the locally compact and the Polish
 abelian groups form quasi-abelian categories that are not abelian, and many
 classes of abelian Polish groups form thick subcategories of the last one. We
 write $\mathbf{TAb}$ for the category of Hausdorff abelian topological groups,

@@ -138,9 +138,14 @@ $\hat G/N$ the sequence $0\to N\to\hat G\to\hat G/N\to0$ is short exact in
 $\mathbf{M}$, with $N$ carrying its Polish group topology. It is a
 presentation as in {prf:ref}`thm-left-heart`(3), and the morphism $N\to\hat G$ of
 $\mathbf{PAb}$ is a strict monomorphism exactly when $N$ is closed in $\hat G$
-({prf:ref}`prop-polish-abelian-quasi-abelian`); so $\hat G/N$ is
-isomorphic in $\mathbf{M}$ to an abelian Polish group exactly when $N$ is
-closed. The full faithfulness of the inclusion
+({prf:ref}`prop-polish-abelian-quasi-abelian`). Accordingly, $\hat G/N$ is isomorphic in
+$\mathbf{M}$ to an abelian Polish group exactly when $N$ is closed. If $N$ is
+closed, the quotient group $\hat G/N$ is Polish ({prf:ref}`thm-quotients`), and the identity
+of $\hat G/N$, which has the quotient map $\hat G\to\hat G/N$ as a continuous
+lift, is such an isomorphism. Conversely, if $\varphi$ is an isomorphism of
+$\hat G/N$ onto an abelian Polish group $P$, the composite of the quotient
+map $\hat G\to\hat G/N$ with $\varphi$ is a morphism of $\mathbf{PAb}$, by
+full faithfulness, with kernel $N$, so $N$ is closed. The full faithfulness of the inclusion
 also follows from the automatic continuity of Borel homomorphisms between
 Polish groups ({prf:ref}`thm-automatic-continuity`).
 :::

@@ -74,12 +74,23 @@ compact subgroup of a Hausdorff group is closed
 :::
 
 :::{prf:proof}
-Let $U$ be a neighbourhood of $e_G$ with compact closure and $(g_\alpha)$ a left
-Cauchy net. For some $\alpha_0$ one has $g_\beta\in g_{\alpha_0}U$ for all
-$\beta\geq\alpha_0$, so a subnet converges in the compact set
+Let $U$ be a neighbourhood of $e_G$ that is complete for the left uniformity,
+and $(g_\alpha)$ a left Cauchy net. For some $\alpha_0$ one has
+$g_\beta\in g_{\alpha_0}U$ for all $\beta\geq\alpha_0$. Left translations are
+isomorphisms of the left uniformity
+({prf:ref}`prop-uniformities-properties`), so $g_{\alpha_0}U$ is
+complete, and the left Cauchy net $(g_\beta)_{\beta\geq\alpha_0}$ converges in
+it. If $U$ is complete for the right uniformity, then $U^{-1}$ is complete for
+the left one, because the inversion is an isomorphism of the right uniformity
+onto the left one ({prf:ref}`prop-uniformities-properties`)
+(Chapter III, §3, no. 3, Proposition 4 of {cite}`Bourbaki1989`). If $G$ is
+locally compact and $U$ has compact closure, then directly a subnet of
+$(g_\beta)_{\beta\geq\alpha_0}$ converges in the compact set
 $g_{\alpha_0}\overline{U}$, and a left Cauchy net with a convergent subnet
 converges (Proposition 8.2.6 and
-Lemma 7.1.26 of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
+Lemma 7.1.26 of {cite}`AussenhoferDikranjanGiordanoBruno2022`). Finally, a locally
+compact subgroup of a Hausdorff group is Weil complete, hence complete, and
+therefore closed by {prf:ref}`prop-complete-absolutely-closed`.
 :::
 
 :::{prf:proposition}
