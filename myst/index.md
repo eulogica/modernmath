@@ -45,6 +45,16 @@ rests on; selecting a strand shows a map of its results.
 Each part opens with an introduction that describes its entries, fixes its
 conventions and states how its entries were written and checked.
 
+[Category theory](#sec-about-ct) is the language of morphisms, functors and
+universal properties in which the other parts are written. The part treats
+categories, functors and natural transformations, from their origin in the
+work of Eilenberg and Mac Lane, and equivalences of categories; the Yoneda
+lemma, limits and colimits and their construction; adjunctions, the adjoint
+functor theorems, monads and Beck's monadicity theorem; additive, abelian,
+exact and quasi-abelian categories, with Grothendieck's axioms, the left heart
+and the regular, Barr-exact and homological categories; and sheaves on a
+space and on a site, Grothendieck toposes and Giraud's theorem.
+
 [Noncommutative algebra](#sec-about-na) studies rings whose multiplication
 need not be commutative, and their modules. The part develops the structure
 of semisimple rings, from Schur's lemma to the Wedderburn–Artin theorem; the
@@ -132,8 +142,7 @@ relies on the part on Polish groups for these groups and their actions, and
 studies the orbit equivalence relations of the actions under Borel
 reducibility.
 
-Two further parts, on Banach spaces and on category theory, are in
-preparation.
+A further part, on Banach spaces, is in preparation.
 
 % map-of-the-encyclopaedia
 

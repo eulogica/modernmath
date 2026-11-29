@@ -18,8 +18,9 @@ Rules (also stated in AGENTS.md):
 
 Usage:
     python3 tools/tags.py assign    # give every new \\label a tag (appends)
-    python3 tools/tags.py check     # fail if some \\label has no tag, or if an
-                                    # item has two labels
+    python3 tools/tags.py check     # fail if some \\label has no tag, if an
+                                    # item has two labels, or if two items (in
+                                    # any parts) have the same label
 """
 import re
 import sys
@@ -101,6 +102,15 @@ def items_with_two_labels():
     return groups
 
 
+def labels_used_twice():
+    """Labels defined by more than one item, in any parts: LaTeX keeps the last one,
+    so every reference to the others silently points to the wrong statement."""
+    seen = {}
+    for label, stem in labels_in_order():
+        seen.setdefault(label, []).append(stem)
+    return {label: stems for label, stems in seen.items() if len(stems) > 1}
+
+
 def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else "check"
     pairs = read_tags()
@@ -110,10 +120,13 @@ def main():
         doubled = items_with_two_labels()
         for name, line, labels in doubled:
             print(f"{name}:{line}: one item has the labels {', '.join(labels)}; keep one")
+        twice = labels_used_twice()
+        for label, stems in twice.items():
+            print(f"The label {label} is defined in {', '.join(stems)}; rename all but one")
         if missing:
             print("Labels without a tag:", ", ".join(l for l, _ in missing))
             print("Run: python3 tools/tags.py assign")
-        if doubled or missing:
+        if doubled or missing or twice:
             sys.exit(1)
         print(f"All labels have tags ({len(pairs)} tags).")
         return
