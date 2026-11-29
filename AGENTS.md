@@ -1,5 +1,6 @@
 # Instructions for authors and AI agents
 
+
 This file is the shared brief for anyone, human or AI, who edits this
 repository: Claude, Codex, Copilot, Cursor, Gemini or a coauthor. Read it before
 changing anything. (CLAUDE.md and similar files should simply point here.)
