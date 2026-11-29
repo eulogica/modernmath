@@ -714,11 +714,11 @@ alternative in (2d) are excluded.
 
 The additive alternatives in Item (2d) correct the unrestricted
 successor assertion of Theorem 6.1(2b) of {cite}`LupiniJEMS2026` and its abelian
-restatement in Theorem 4.18(2b) of {cite}`LupiniHeart2024`.
+restatement in Theorem 4.18(2b) of {cite}`Lupini2024Heart`.
 {prf:ref}`cor-cc-additive-counterexample` exhibits the missing
 additive case. The additional two-stage test in Item (2d) settles
 the alternative left undecided by the incorporated Corrigendum.
-The related restatements in Propositions 4.10 and 4.12 of {cite}`LupiniHeart2024`
+The related restatements in Propositions 4.10 and 4.12 of {cite}`Lupini2024Heart`
 require, respectively, the additional additive classes in
 {prf:ref}`thm-cc-classification` and the corrected potential
 $\boldsymbol\Sigma^0_2$ criterion in

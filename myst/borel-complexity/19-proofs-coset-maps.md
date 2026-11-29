@@ -67,7 +67,7 @@ $n\cdot x=xn^{-1}$ of the Polish group $N$ on $G$.
 Equivalently, its cosets carry the comeager filters transported
 from $N$. The classwise lifting theorem for idealistic
 equivalence relations, in the form
-(Corollary 3.8 of {cite}`BLP2024`) of the Kechris–Macdonald theorem,
+(Corollary 3.8 of {cite}`BergfalkLupiniPanagiotopoulos2024b`) of the Kechris–Macdonald theorem,
 whose target relation $F=E_M^H$ is Borel since $M$ is Polish,
 supplies a Borel lift $g:H\to G$ of $\overline f^{-1}$.
 In particular,
@@ -438,7 +438,7 @@ That result gives Item (3), including the assertion for a
 surjective lift.
 
 The abelian instance of Item (1) is
-Theorem 4.17, p. 23 of {cite}`LupiniHeart2024`.
+Theorem 4.17, p. 23 of {cite}`Lupini2024Heart`.
 The proof uses only multiplicative complexity and the
 minimality theorem for Solecki subgroups.
 For the final assertion, take $G=\mathbb R$, $N=\{0\}$,
