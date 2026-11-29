@@ -25,7 +25,8 @@ other topological groups admit such actions.
 :::{prf:corollary}
 :label: cor-lc-not-ea
 
-A nontrivial locally compact group is not extremely amenable.
+A nontrivial locally compact group is not extremely amenable
+(Section 1(D) of {cite}`KPT2005`).
 :::
 
 :::{prf:proof}

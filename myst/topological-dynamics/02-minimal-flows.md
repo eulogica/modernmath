@@ -14,7 +14,7 @@ itself; equivalently, the orbit $Gx$ is dense in $X$ for every $x\in X$.
 :::{prf:proposition}
 :label: prop-minimal-subflow
 
-Every $G$-flow contains a minimal subflow.
+Every $G$-flow contains a minimal subflow (Section 1(A) of {cite}`KPT2005`).
 :::
 
 :::{prf:proof}
