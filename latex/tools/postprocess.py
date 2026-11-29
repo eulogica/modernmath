@@ -753,7 +753,11 @@ def main():
 
     # Badges on the pages.
     for name, soup in pages.items():
-        for el in soup.find_all(id=True):
+        # The anchors of the later labels of a display come last, so that the badges of
+        # a display follow the order of its labels.
+        tagged = soup.find_all(id=True)
+        tagged.sort(key=lambda el: "eq-anchor" in (el.get("class") or []))
+        for el in tagged:
             label = el["id"]
             if label not in items or el.find("a", class_="tag-badge"):
                 continue
