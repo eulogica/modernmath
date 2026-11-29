@@ -54,9 +54,9 @@ natural in $A$ on the category of finitely generated abelian groups
 :::
 
 :::{prf:proof}
-Suppose that isomorphisms $\phi_A\colon A/TA\oplus TA\to A$ are natural in
+Suppose that isomorphisms $\phi_A\colon TA\oplus(A/TA)\to A$ are natural in
 $A$. Composing the quotient map $A\to A/TA$, the inclusion
-$A/TA\to TA\oplus A/TA$ and $\phi_A$ gives a natural transformation $\alpha$
+$A/TA\to TA\oplus(A/TA)$ and $\phi_A$ gives a natural transformation $\alpha$
 from the identity functor to itself. Since homomorphisms $\mathbb{Z}\to A$
 correspond to elements of $A$, naturality forces $\alpha_A(a)=n\cdot a$, where
 $\alpha_{\mathbb{Z}}$ is multiplication by $n$; here $n\neq0$, because

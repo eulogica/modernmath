@@ -36,8 +36,9 @@ every cover $U=\bigcup_{i\in I}U_i$ by open sets, two sections of $F$ on $U$
 with the same restrictions to all $U_i$ are equal, and every family
 $s_i\in F(U_i)$ with $s_i|_{U_i\cap U_j}=s_j|_{U_i\cap U_j}$ for all $i,j$ is
 the family of restrictions of a section $s\in F(U)$
-(Definition 2.2.1 of {cite}`KashiwaraSchapira1990`); Borceux gives the same
-definition for presheaves on a locale, such as the lattice $\mathcal{O}(X)$
+(Definition 2.2.1 of {cite}`KashiwaraSchapira1990`, where it is stated for
+presheaves of abelian groups); Borceux gives it for presheaves of sets on a
+locale, such as the lattice $\mathcal{O}(X)$
 (Definitions 2.1.1–2.1.4 of {cite}`Borceux1994Vol3`). Equivalently, for every such
 cover the diagram
 $$

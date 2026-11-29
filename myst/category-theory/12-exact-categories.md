@@ -9,7 +9,8 @@ spaces and have closed image. Quillen axiomatised such classes of sequences
 in his work on higher algebraic $K$-theory; an exact category in his sense is
 an additive category with such a class. This is a different notion from the
 exact categories of Barr in [](#sec-regular-categories), which are
-not additive (Section 1 of {cite}`Buhler2010`).
+defined without additivity; an additive category is exact in the sense of
+Barr if and only if it is abelian (Section 1 of {cite}`Buhler2010`).
 
 :::{prf:definition} Exact structure
 :label: def-exact-structure
@@ -56,8 +57,11 @@ In an exact category:
    (Remark 2.3 and Lemma 2.7 of {cite}`Buhler2010`);
 1. the direct sum of two short exact sequences is a short exact
    sequence (Proposition 2.9 of {cite}`Buhler2010`);
-1. a commutative square whose horizontal arrows are admissible monics is a
-   pushout if and only if it is both a pushout and a pullback
+1. a commutative square with horizontal arrows admissible monics
+   $i\colon A\to B$ and $i'\colon A'\to B'$ and vertical arrows
+   $f\colon A\to A'$ and $f'\colon B\to B'$ is a pushout if and only if the
+   sequence $A\to B\oplus A'\to B'$ whose morphisms have components $i,-f$ and
+   $f',i'$ is short exact, and then the square is also a pullback
    (Proposition 2.12 of {cite}`Buhler2010`);
 1. if $i$ has a cokernel and $ji$ is an admissible monic for some $j$, then
    $i$ is an admissible monic (Proposition 2.16 of {cite}`Buhler2010`);

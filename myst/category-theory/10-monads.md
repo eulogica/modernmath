@@ -101,8 +101,8 @@ Lemma 5.4.6 of {cite}`Riehl2016`). For a functor $U\colon\mathcal{D}\to\mathcal{
 under $U$ extends to a split coequaliser in $\mathcal{C}$, and $U$ *creates
 coequalisers of $U$-split pairs* if every such pair has a coequaliser in
 $\mathcal{D}$ that $U$ sends to a coequaliser isomorphic to the given split
-one, and every fork in $\mathcal{D}$ over such a split coequaliser is a
-coequaliser (Definition 5.4.8 of {cite}`Riehl2016`).
+one, and every fork in $\mathcal{D}$ on such a pair whose image under $U$ is
+isomorphic to the given split one is a coequaliser (Definition 5.4.8 of {cite}`Riehl2016`).
 :::
 
 :::{prf:theorem} Beck's monadicity theorem

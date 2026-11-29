@@ -21,7 +21,7 @@ $\lambda_j\colon Fj\to c$ with $\lambda_k\circ Ff=\lambda_j$
 \end{definition}
 
 \begin{definition}[Limit and colimit]\label{def:limit}
-\uses{def:diagram-cone, def:representable-functor}
+\uses{def:diagram-cone, def:representable-functor, cor:representing-object-unique}
 A \emph{limit} of a diagram $F\colon\mathcal{J}\to\mathcal{C}$ is an object
 $\lim F$ with a cone $\lambda$ over $F$, the \emph{limit cone}, such that every
 cone over $F$ factors through $\lambda$ along a unique morphism of summits;
@@ -71,7 +71,7 @@ the diagrams with finitely many morphisms.
 \end{definition}
 
 \begin{example}\label{ex:limits}
-\uses{def:special-limits, ex:categories}
+\uses{def:special-limits, ex:categories, ex:initial-terminal}
 \begin{enumerate}
 \item In $\mathbf{Set}$, the limit of a diagram $F$ is the set of cones over
   $F$ with summit a one-point set, that is, of the compatible families

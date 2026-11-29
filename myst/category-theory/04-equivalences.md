@@ -52,9 +52,10 @@ $F$ reflects isomorphisms, and it is natural by faithfulness of $F$
 :::{prf:example}
 :label: ex-equivalences
 
-1. For a field $k$, the category of finite-dimensional vector spaces over
-   $k$ is equivalent to the category whose objects are the natural numbers and
-   whose morphisms are the matrices over $k$; the equivalence sends $n$ to
+1. For a field $k$, the non-zero finite-dimensional vector spaces over
+   $k$ form a category equivalent to the category of matrices over $k$ of
+   {prf:ref}`ex-categories`, whose objects are the positive integers; the
+   equivalence sends $n$ to
    $k^n$, and a quasi-inverse requires the choice of a basis of each space
    (Example 1.5.6 and Corollary 1.5.11 of {cite}`Riehl2016`).
 1. A groupoid is *connected* if any two objects are joined by a

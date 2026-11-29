@@ -47,11 +47,12 @@ $F$ reflects isomorphisms, and it is natural by faithfulness of $F$
 \end{proof}
 
 \begin{example}\label{ex:equivalences}
-\uses{thm:equivalence-criterion}
+\uses{thm:equivalence-criterion, ex:categories, thm:pontryagin-duality-equivalence}
 \begin{enumerate}
-\item For a field $k$, the category of finite-dimensional vector spaces over
-  $k$ is equivalent to the category whose objects are the natural numbers and
-  whose morphisms are the matrices over $k$; the equivalence sends $n$ to
+\item For a field $k$, the non-zero finite-dimensional vector spaces over
+  $k$ form a category equivalent to the category of matrices over $k$ of
+  Example~\ref{ex:categories}, whose objects are the positive integers; the
+  equivalence sends $n$ to
   $k^n$, and a quasi-inverse requires the choice of a basis of each space
   \cite[Example~1.5.6 and Corollary~1.5.11]{Riehl2016}.
 \item A groupoid is \emph{connected} if any two objects are joined by a
@@ -80,7 +81,7 @@ equivalent if and only if their skeletons are isomorphic
 \end{definition}
 
 \begin{remark}\label{rem:equivalence-invariance}
-\uses{def:equivalence-of-categories}
+\uses{def:equivalence-of-categories, prop:creation}
 Notions defined by composition and by the existence of morphisms, such as
 isomorphisms, monomorphisms, epimorphisms and the limits and colimits of
 Section~\ref{sec:limits}, are invariant under equivalence: an equivalence
