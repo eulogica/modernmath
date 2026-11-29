@@ -37,6 +37,9 @@ import layout
 import proof_tree_page
 import site_map
 
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent.parent / "formal" / "tools"))
+import formal  # noqa: E402  (formal/tools/formal.py: the links to formal proofs)
+
 ROOT = Path(__file__).resolve().parent.parent
 REPO = layout.REPO
 BRANCH = "main"
@@ -93,6 +96,20 @@ header .site-mark img{display:block;border-radius:5px}
 div.centered.emblems,.emblems{display:flex;flex-direction:row;flex-wrap:wrap;justify-content:center;align-items:center}
 img.emblem{width:auto;height:auto;max-width:100%;max-height:200px;margin:.4em 1em;border-radius:4px}
 .titlepage .author img{display:block;margin:.8em auto 0}
+.lean-badge{display:inline-block;padding:0 .45em;border-radius:3px;font-size:.92em;
+  background:#e7f3e8;color:#1f5f24;border:1px solid #9cc9a0;white-space:nowrap}
+.lean-badge.partial,.lean-badge.statement{background:#f4f8ee;color:#40602a;border-style:dashed}
+.lean-badge.related{background:#f4f4f4;color:#555;border-color:#ccc}
+.dep-links code,.formal code{font-size:.92em}
+.formal{border:1px solid #cfe3d1;border-left:3px solid #2e7d32;background:#fafdfa;padding:.5em .9em;
+  margin:.6em 0 1em}
+.formal p{margin:.35em 0}
+.formal pre.lean{background:#f6f8f6;border:1px solid #e1e8e1;padding:.6em .8em;overflow:auto;
+  font:.85em/1.45 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap}
+.formal .credit,.formal .checked{font-size:.82em;color:#667}
+.formal-table td:nth-child(3){white-space:nowrap}
+.graph-legend i.lean{border:2px solid #2e7d32;background:#fff}
+.graph-legend i.lean-partial{border:2px dashed #2e7d32;background:#fff}
 """
 
 # Proof trees on tag pages.
@@ -174,6 +191,22 @@ def set_main(soup, nodes, doc_title):
         pun.decompose()
 
 
+# How the formalised statements look in the drawn trees and graphs (set in main()).
+LEAN = {}  # label -> "yes" or "partial"
+LEAN_STYLE = {"yes": ', penwidth=2, color="#2e7d32"',
+              "partial": ', penwidth=1.8, color="#2e7d32", style="filled,dashed"'}
+MATCH_HELP = {
+    "same": "the declaration states this result, up to notation and the usual translation of definitions",
+    "general": "the declaration proves a more general result, which gives this one at once",
+    "partial": "the declaration proves part of the result, or a special case; the note says which",
+    "definition": "the declaration defines this notion; the note says where conventions differ",
+    "statement": "the result is stated in Lean, but its proof is not finished",
+    "related": "a declaration on the same subject that does not formalise the statement",
+}
+LEAN_LEGEND = ('<span><i class="lean"></i>Formalised in Lean</span>'
+               '<span><i class="lean-partial"></i>Partly formalised</span>')
+
+
 def frag(markup):
     return list(BeautifulSoup(markup, "html.parser").contents)
 
@@ -201,6 +234,7 @@ def add_chrome(soup, depth):
             f'<li><a href="{p}graph.html"><span class="toc_entry">Dependency graph</span></a></li>'
             f'<li><a href="{p}dep_graph_document.html"><span class="toc_entry">Interactive graph</span></a></li>'
             f'<li><a href="{p}tags.html"><span class="toc_entry">All tags</span></a></li>'
+            f'<li><a href="{p}formalisation.html"><span class="toc_entry">Formalisation</span></a></li>'
             f'<li><a href="{p}{layout.PDF}"><span class="toc_entry">PDF version</span></a></li>'
             f'<li><a href="{layout.SITE}/"><span class="toc_entry">MyST version</span></a></li>'
             f'<li><a href="{REPO}"><span class="toc_entry">Source on GitHub</span></a></li>'
@@ -391,7 +425,7 @@ def proof_tree_svg(root, items, uses, cites, bib, name_of, tag_prefix="", bib_pr
         if it["title"]:
             text += "\\n" + dot_text(it["title"])
         shape = "box" if it["kind"] == "Definition" else "ellipse"
-        extra = ', penwidth=2.2, color="#2e4a6b"' if label == root else ""
+        extra = ', penwidth=2.2, color="#2e4a6b"' if label == root else LEAN_STYLE.get(LEAN.get(label), "")
         tip = name_of(label).replace('"', "'").replace("\\", "")
         lines.append(f'"{label}" [label="{text}", shape={shape}, style=filled, '
                      f'fillcolor="{KIND_FILL.get(it["kind"], "#ffffff")}", URL="{tag_prefix}{it["tag"]}.html", '
@@ -506,6 +540,122 @@ def main():
         t = f" ({it['title']})" if it["title"] else ""
         return f"{it['kind']} {it['num']}{t}"
 
+    # Formalisations (formal/): which statements are formalised, how, and where.
+    F = formal.Formal()
+    for label in items:
+        st = F.status(label)
+        if st in formal.FORMALISED:
+            LEAN[label] = "yes"
+        elif st == "partial":
+            LEAN[label] = "partial"
+
+    def note_ref(label):
+        it = items.get(label)
+        return (it["num"], f'{it["page"]}#{label}') if it else (label, None)
+
+    def lean_row(label):
+        parts = []
+        for l in F.links.get(label, []):
+            src = F.sources[l["source"]]
+            decls = ", ".join(f'<a href="{html.escape(formal.docs_url(src, d))}"><code>{html.escape(d)}</code></a>'
+                              for d in l["decls"])
+            parts.append(f'<span class="lean-badge {l["match"]}">{formal.MATCHES[l["match"]]}</span> '
+                         f'in {html.escape(src["name"])}: {decls}')
+        return ("<b>Lean</b> " + "; ".join(parts)
+                + f' · <a href="tag/{items[label]["tag"]}.html#formalisation">details</a>')
+
+    def formal_section(label):
+        """The Formalisation section of a tag page (links relative to the LaTeX site)."""
+        out = ['<h2 id="formalisation">Formalisation</h2>']
+        for l in F.links.get(label, []):
+            src = F.sources[l["source"]]
+            commit = src.get("commit", "")
+            body = [f'<p><span class="lean-badge {l["match"]}">{formal.MATCHES[l["match"]].capitalize()}</span> '
+                    f'in <a href="{html.escape(src["repository"])}">{html.escape(src["name"])}</a>, '
+                    f'{html.escape(src["about"])}.'
+                    + (f' {formal.note_html(l["note"], note_ref)}' if l["note"] else "") + "</p>"]
+            for d in l["decls"]:
+                info = F.info(l["source"], d)
+                refs = [f'<a href="{html.escape(formal.docs_url(src, d))}">documentation</a>']
+                if info.get("file"):
+                    refs.append(f'<a href="{html.escape(formal.source_url(src, info))}">source</a> '
+                                f'({html.escape(info["file"])}, line {info["line"]})')
+                refs += [f'Stacks Project <a href="https://stacks.math.columbia.edu/tag/{t}">{t}</a>'
+                         for t in info.get("stacks", [])]
+                refs += [f'Wikidata <a href="https://www.wikidata.org/wiki/{q}">{q}</a>'
+                         for q in info.get("wikidata", [])]
+                body.append(f'<p><code>{html.escape(d)}</code> · ' + " · ".join(refs) + "</p>")
+                text = ""
+                if info.get("doc"):
+                    text += "/-- " + info["doc"] + " -/\n"
+                if info.get("statement"):
+                    text += info["statement"]
+                if info.get("signature"):  # from the Lean extraction, when it has run
+                    text += ("\n\n-- Full signature:\n" if text else "") + info["signature"]
+                if text:
+                    body.append(f'<pre class="lean"><code>{html.escape(text)}</code></pre>')
+                if info.get("axioms") is not None:
+                    ax = ", ".join(f"<code>{html.escape(a)}</code>" for a in info["axioms"]) or "none"
+                    body.append(f'<p>Lean checks this {html.escape(info.get("kind", "declaration"))}; '
+                                f'the axioms it rests on: {ax}.</p>')
+                if info.get("file"):
+                    owner = "; ".join(x for x in (
+                        f'Copyright (c) {html.escape(info["copyright"])}' if info.get("copyright") else "",
+                        f'authors: {html.escape(info["authors"])}' if info.get("authors") else "") if x)
+                    body.append(f'<p class="credit">Reproduced from {html.escape(src["name"])}, '
+                                f'{html.escape(info["file"])} at commit '
+                                f'<a href="{html.escape(src["repository"])}/tree/{commit}">{commit[:7]}</a>'
+                                + (f" ({owner})" if owner else "")
+                                + f', under the <a href="{html.escape(src["licence_url"])}">'
+                                  f'{html.escape(src["licence"])}</a>.</p>')
+            listed = F.listed(l["decls"])
+            wikidata = sorted({q for d in l["decls"] for q in F.info(l["source"], d).get("wikidata", [])}
+                              | {k for n, k, t, u in listed if n == "1000"})
+            where = [f'Mathlib\'s <a href="{html.escape(u)}">{"100" if n == "100" else "1000+"} theorems</a> '
+                     f'page, as {html.escape(t)}' for n, k, t, u in listed]
+            others = []
+            for q in wikidata:
+                if q in F.thousand:
+                    tp = F.sources["1000-plus"]
+                    where.append(f'the <a href="{html.escape(tp["page"].format(id=q))}">1000+ theorems</a> '
+                                 f'project, as {html.escape(F.thousand[q]["title"])}')
+                    others += F.other_systems(q)
+            if where:
+                body.append("<p>Listed in " + " and in ".join(where) + "."
+                            + (" Formalised also in " + ", ".join(
+                                (f'<a href="{html.escape(u)}">{html.escape(sy)}</a>' if u else html.escape(sy))
+                                for sy, u in others) + "." if others else "") + "</p>")
+            uses = F.lean_uses(l)
+            if uses:
+                mine = rests_on_all(label)
+                labels = sorted({u for u in uses if u in items and u != label}, key=lambda x: items[x]["tag"])
+                if labels:
+                    body.append("<p>In Lean, its proof rests on the formalisations of " + ", ".join(
+                        f'<a href="tag/{items[u]["tag"]}.html">{html.escape(name_of(u))}</a>'
+                        + ("" if u in mine else " (not used here)") for u in labels) + ".</p>")
+            body.append(f'<p class="checked">Link checked on {html.escape(l["checked"])} against '
+                        f'{html.escape(src["name"])} at commit {commit[:7]}. '
+                        '<a href="formalisation.html">About the formalisations</a>.</p>')
+            out.append('<div class="formal">' + "".join(body) + "</div>")
+        return "".join(out)
+
+    def rests_on_all(label):
+        """Everything a statement rests on here, directly or not."""
+        seen, stack = set(), [label]
+        while stack:
+            for u in uses_all.get(stack.pop(), []):
+                if u not in seen:
+                    seen.add(u)
+                    stack.append(u)
+        return seen
+
+    def formal_of(label):
+        if label not in LEAN:
+            return None
+        links = [(f'Lean: {d}', formal.docs_url(F.sources[l["source"]], d))
+                 for l in F.links[label] for d in l["decls"]]
+        return (LEAN[label], formal.MATCHES[F.status(label)].capitalize(), links)
+
     # Badges on the pages.
     for name, soup in pages.items():
         for el in soup.find_all(id=True):
@@ -549,6 +699,8 @@ def main():
             return f"<h2>{heading}</h2><ul>{lis}</ul>"
         nodes += frag(listing(uses_all[label], "Uses", lambda l: l in it["uses_proof"]))
         nodes += frag(listing(used_by[label], "Used by", lambda l: (label, l) in in_proof_of))
+        if label in F.links:
+            nodes += frag(formal_section(label))
         if it["kind"] not in TREE_SKIP:
             svg = proof_tree_svg(label, items, uses_all, cites, bib, name_of)
             if svg:
@@ -557,6 +709,8 @@ def main():
                                  for k, c in KIND_FILL.items() if k != "Lemma")
                 legend += ('<span><i class="cited"></i>Cited result</span>'
                            '<span><i class="this"></i>This statement</span>')
+                if any(l in LEAN for l in [label] + uses_all.get(label, [])) or "#2e7d32" in svg:
+                    legend += LEAN_LEGEND
                 nodes += frag(
                     f'<h2>{heading}</h2><p class="tree-note">Everything this statement rests on, '
                     'directly or through other statements, as declared in its source and in the '
@@ -611,6 +765,98 @@ def main():
     add_chrome(soup, 0)
     (SITE / "tags.html").write_text(str(soup))
 
+    # The formalisations: what is formalised, part by part, and where the data come from.
+    soup = copy.deepcopy(pages["index.html"])
+    part_rows = []
+    for slug, title, _ in layout.PARTS:
+        own = [l for l, it in items.items() if l in locs and f"entries/{slug}/" in locs[l][0]
+               and it["kind"] not in ("Section", "Figure", "Remark", "Example")]
+        if not own:
+            continue
+        linked = [l for l in own if l in F.links]
+        part_rows.append(f'<tr><td>{html.escape(title)}</td><td>{len(own)}</td>'
+                         f'<td>{sum(LEAN.get(l) == "yes" for l in own)}</td>'
+                         f'<td>{sum(LEAN.get(l) == "partial" for l in own)}</td><td>{len(linked)}</td></tr>')
+    link_rows = []
+    for label in sorted((l for l in F.links if l in items), key=lambda l: items[l]["tag"]):
+        for l in F.links[label]:
+            src = F.sources[l["source"]]
+            decls = "<br>".join(f'<a href="{html.escape(formal.docs_url(src, d))}"><code>{html.escape(d)}</code></a>'
+                                for d in l["decls"])
+            link_rows.append(
+                f'<tr><td><a href="tag/{items[label]["tag"]}.html#formalisation">{items[label]["tag"]}</a></td>'
+                f'<td>{html.escape(name_of(label))}</td>'
+                f'<td><span class="lean-badge {l["match"]}">{formal.MATCHES[l["match"]]}</span></td>'
+                f'<td>{html.escape(src["name"])}: {decls}</td></tr>')
+    credits = "".join(
+        f'<li><a href="{html.escape(src["repository"])}">{html.escape(src["name"])}</a>, {html.escape(src["about"])}: '
+        f'commit <a href="{html.escape(src["repository"])}/tree/{src["commit"]}">{src["commit"][:7]}</a> '
+        f'({html.escape(str(src.get("date", "")))}), '
+        f'<a href="{html.escape(src["licence_url"])}">{html.escape(src["licence"])}</a>.</li>'
+        for src in F.sources.values())
+    phrases = "".join(f'<li><span class="lean-badge {k}">{v}</span>: {html.escape(MATCH_HELP[k])}</li>'
+                      for k, v in formal.MATCHES.items())
+    nodes = frag(
+        '<h1>Formalisation</h1>'
+        '<p>Some statements of this encyclopaedia have been formalised: stated, and usually proved, '
+        'in a proof assistant, whose kernel checks every step. Below each such statement a line '
+        '<b>Lean</b> names the declarations that formalise it, with links to their documentation; '
+        'the statement\'s tag page shows them in full, with their source and their authors. In the '
+        'proof trees and the dependency graph, formalised statements have a green outline (dashed '
+        'when only part of the statement is formalised).</p>'
+        '<p>Every link was checked by hand, by reading the declaration against the statement, at '
+        'the commit of the library named below; the note with each link says how they differ. A '
+        'link says one of the following.</p>'
+        f'<ul>{phrases}</ul>'
+        '<h2>By part</h2>'
+        '<table class="tag-index"><thead><tr><th>Part</th><th>Statements</th><th>Formalised</th>'
+        '<th>Partly</th><th>Linked</th></tr></thead><tbody>' + "".join(part_rows) + '</tbody></table>'
+        '<h2>All links</h2>'
+        '<table class="tag-index formal-table"><thead><tr><th>Tag</th><th>Statement</th><th>Link</th>'
+        '<th>Declarations</th></tr></thead><tbody>' + "".join(link_rows) + '</tbody></table>'
+        '<h2>Sources and credits</h2>'
+        '<p>The links point to, and these pages reproduce excerpts of, the following works. Each '
+        'excerpt of a Lean library (a declaration as written in its source file, and its docstring) '
+        'is shown with that file\'s copyright notice and authors.</p>'
+        f'<ul>{credits}</ul>'
+        f'<p>How the links are kept and checked, and how to add one: '
+        f'<a href="{REPO}/blob/{BRANCH}/formal/README.md">formal/README.md</a>.</p>')
+    lean_edges = {(u, v) for v in F.links if v in items for l in F.links[v] for u in F.lean_uses(l)
+                  if u in items and u != v}
+    if lean_edges:
+        shown = sorted({x for e in lean_edges for x in e}, key=lambda l: items[l]["tag"])
+        lines = ['digraph G {', 'graph [bgcolor=transparent, rankdir=TB, nodesep=0.25, ranksep=0.45];',
+                 'node [fontname="Helvetica", fontsize=10, margin="0.08,0.03"];',
+                 'edge [color="#6b7785", arrowsize=0.6];']
+        for label in shown:
+            it = items[label]
+            text = f'{KIND_ABBR.get(it["kind"], it["kind"])} {it["num"]}' + (f'\\n{dot_text(it["title"])}' if it["title"] else "")
+            tip = name_of(label).replace('"', "'").replace("\\", "")
+            lines.append(f'"{label}" [label="{text}", shape={"box" if it["kind"] == "Definition" else "ellipse"}, '
+                         f'style=filled, fillcolor="{KIND_FILL.get(it["kind"], "#ffffff")}", '
+                         f'URL="tag/{it["tag"]}.html#formalisation", target="_top", tooltip="{tip}"'
+                         f'{LEAN_STYLE.get(LEAN.get(label), "")}];')
+        for u, v in sorted(transitive_reduction(lean_edges)):
+            here = u in rests_on_all(v)
+            lines.append(f'"{u}" -> "{v}"{"" if here else " [style=dashed]"};')
+        lines.append("}")
+        drawn = subprocess.run(["dot", "-Tsvg"], input="\n".join(lines), capture_output=True, text=True)
+        if drawn.returncode == 0:
+            nodes += frag(
+                '<h2>How the formalisations depend on each other</h2>'
+                '<p class="tree-note">An arrow from one statement to another means that, in Lean, the '
+                'formalisation of the second depends on that of the first, directly or through other '
+                'declarations. A solid arrow is also a dependency in this encyclopaedia; a dashed one '
+                'is a dependency of the formal proof only. Click a node for its formalisation.</p>')
+            wrap = soup.new_tag("div")
+            wrap["class"] = ["graph-wrap"]
+            wrap.append(BeautifulSoup(drawn.stdout[drawn.stdout.find("<svg"):], "html.parser"))
+            main_text_nodes = nodes
+            main_text_nodes.append(wrap)
+    set_main(soup, nodes, "Formalisation")
+    add_chrome(soup, 0)
+    (SITE / "formalisation.html").write_text(str(soup))
+
     # Static dependency graph.
     dot = extract_dot()
     if dot:
@@ -627,7 +873,7 @@ def main():
             tip = name_of(label).replace('"', "'")
             return (f'"{label}" [label="{text}", shape={shape}, style=filled, fillcolor="{fill}", '
                     f'URL="{it["page"]}#{label}", target="_top", tooltip="{tip} - Tag {it["tag"]}", '
-                    f'fontname="Helvetica", fontsize=10, margin="0.08,0.03"]')
+                    f'fontname="Helvetica", fontsize=10, margin="0.08,0.03"{LEAN_STYLE.get(LEAN.get(label), "")}]')
         dot = re.sub(r'"([^"]+)"\s*\[label=[^\]]*\]', relabel, dot)
         dot = dot.replace("graph [bgcolor=transparent];",
                           "graph [bgcolor=transparent, rankdir=TB, nodesep=0.25, ranksep=0.45];")
@@ -636,7 +882,7 @@ def main():
         svg = svg[svg.find("<svg"):]
         soup = copy.deepcopy(pages["index.html"])
         legend = "".join(f'<span><i style="background:{c}"></i>{k}</span>'
-                         for k, c in KIND_FILL.items() if k != "Lemma")
+                         for k, c in KIND_FILL.items() if k != "Lemma") + LEAN_LEGEND
         nodes = frag(
             '<h1>Dependency graph</h1>'
             '<p>An arrow from one statement to another means that the second uses the '
@@ -689,7 +935,7 @@ def main():
         ROOT.parent / "myst", KIND_ABBR,
         trees=lambda label: proof_tree_svg(label, items, uses_all, cites, bib, name_of,
                                            tag_prefix="../../latex/tag/", bib_prefix="../../latex/"),
-        legend=tree_legend, sections=section_of)
+        legend=tree_legend + LEAN_LEGEND, sections=section_of, formal_of=formal_of)
     print("interactive proof tree: %d nodes, %d dependencies, %d main results, in %s" % (count + (out,)))
 
     # Links after every statement on the section pages: what the statement and its
@@ -741,6 +987,8 @@ def main():
         if figs:
             last.insert(0, "Illustrated in " + " and ".join([", ".join(figs[:-1]), figs[-1]] if len(figs) > 1 else figs))
         last.append(f'<a href="../proof-tree/#tree={html.escape(label)}">Proof tree</a>')
+        if label in F.links:
+            rows.append(lean_row(label))
         rows.append(" · ".join(last))
         nav = frag(f'<nav class="dep-links" aria-label="Links for {html.escape(site_map.untex(name_of(label)))}">'
                    + "".join(f"<p>{r}</p>" for r in rows) + "</nav>")

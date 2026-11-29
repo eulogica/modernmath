@@ -1,0 +1,34 @@
+# The formal libraries and lists that ModernMath points to, and from which it
+# reproduces data (statements, docstrings, locations, dependencies) with credit.
+# See formal/README.md. Each library is pinned to one commit: the links in
+# formal/links/ were checked against it, and formal/data/ was extracted from it.
+# To move to a newer commit, change it here, run formal/tools/locate.py (and
+# the Lean extraction workflow), and check the links again (formal/tools/check.py).
+
+mathlib:
+  name: Mathlib
+  about: the community library of formalised mathematics for the Lean theorem prover
+  kind: lean
+  repository: https://github.com/leanprover-community/mathlib4
+  commit: 02a839bc624a28155c9f37ede1e7945c955633f4
+  date: 2026-11-28
+  lean: leanprover/lean4:v4.37.0-rc1
+  licence: Apache License 2.0
+  licence_url: https://github.com/leanprover-community/mathlib4/blob/02a839bc624a28155c9f37ede1e7945c955633f4/LICENSE
+  copyright: each file's own notice (shown with every reproduced statement)
+  docs: https://leanprover-community.github.io/mathlib4_docs/find/#doc/{decl}
+  source: https://github.com/leanprover-community/mathlib4/blob/{commit}/{file}#L{line}-L{end}
+  lists:
+    "100": https://leanprover-community.github.io/100.html#{id}
+    "1000": https://leanprover-community.github.io/1000.html#{id}
+
+1000-plus:
+  name: 1000+ theorems
+  about: a list of more than a thousand named theorems, by Wikidata identifier, and of their formalisations in Lean, Isabelle, Rocq, Metamath and other systems
+  kind: list
+  repository: https://github.com/1000-plus/1000-plus.github.io
+  commit: 8e04b97dd24adc6e931be78a884da7e935bc8780
+  date: 2026-07-22
+  licence: public domain (The Unlicense)
+  licence_url: https://github.com/1000-plus/1000-plus.github.io/blob/8e04b97dd24adc6e931be78a884da7e935bc8780/LICENSE
+  page: https://1000-plus.github.io/?length=-1#{id}

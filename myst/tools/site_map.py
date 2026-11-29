@@ -52,8 +52,11 @@ ROOT = MYST.parent
 sys.path.insert(0, str(ROOT / "latex" / "tools"))
 import site_map  # noqa: E402  (latex/tools/site_map.py)
 import layout  # noqa: E402  (latex/tools/layout.py)
+sys.path.insert(0, str(ROOT / "formal" / "tools"))
+import formal  # noqa: E402  (formal/tools/formal.py)
 
 SITE = layout.SITE
+FORMAL = formal.Formal()
 MARK = "% map-of-the-encyclopaedia"
 DONE = "% statement-links"
 DIRECTIVE = re.compile(r"^:::\{prf:(\w+)\}(.*)$")
@@ -136,6 +139,18 @@ class Context:
                     json.dumps({"data": roadmap}, ensure_ascii=False), ":::", ""]
         return out
 
+    def lean_row(self, label):
+        """The formalisations of a statement (formal/), as on the LaTeX site."""
+        parts = []
+        for l in FORMAL.links[label]:
+            src = FORMAL.sources[l["source"]]
+            decls = ", ".join(f"[`{d}`]({formal.docs_url(src, d)})" for d in l["decls"])
+            parts.append(f"*{formal.MATCHES[l['match']]}* in {src['name']}: {decls}")
+        row = "**Lean** " + "; ".join(parts)
+        if label in self.tags:
+            row += f" · [details]({SITE}/latex/tag/{self.tags[label]}.html#formalisation)"
+        return row
+
     def block(self, label):
         s, d = self.st[label], self.deps.get(label, {"statement": [], "proof": []})
         rows = []
@@ -157,6 +172,8 @@ class Context:
         if label in self.tags:
             tag = self.tags[label]
             last.append(f"[Tag {tag}]({SITE}/latex/tag/{tag}.html)")
+        if label in FORMAL.links:
+            rows.append(self.lean_row(label))
         rows.append(" · ".join(last))
         return [":::{div}", ":class: dep-links", ""] + "\n\n".join(rows).split("\n") + [":::"]
 

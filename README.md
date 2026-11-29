@@ -8,9 +8,10 @@ modernmath.com/*part*/; the LaTeX version of the whole encyclopaedia is at
 this repository. To propose a change, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 A living, hypertextual encyclopaedia of modern mathematics. Editor:
-LogicArtificialis. Its parts are topological dynamics, Borel complexity, Polish
-groups, noncommutative algebra, ordered algebraic structures, topological
-algebra and C*-algebras; Banach spaces and category theory are in preparation. **Prototype**: the seed entries were drafted with AI
+LogicArtificialis. Its parts, in the order in which each relies on those before
+it, are category theory, noncommutative algebra, ordered algebraic structures,
+topological algebra, Polish groups, Borel complexity, Banach spaces, C*-algebras
+and topological dynamics. **Prototype**: the seed entries were drafted with AI
 assistance from the cited literature and still await expert review. ModernMath
 was formed on 28 November 2026 by merging five wikis, one per part (MERGE-PLAN.md).
 
@@ -24,6 +25,11 @@ can be compared before one is chosen:
   and its proof tree, and a node in the dependency graph.
 * `myst/`: MyST Markdown source, built with Sphinx, myst-parser and
   sphinx-proof. Cross-references show a preview when you hover over them.
+
+Statements that have been formalised are linked to the declarations of Mathlib
+(the Lean library) that formalise them, which the site reproduces with credit and
+marks in the proof trees; see [formal/README.md](formal/README.md) and
+<https://modernmath.com/latex/formalisation.html>.
 
 Both share the bibliography in `references/`, number every statement alike, and
 show on their front page the same map of ModernMath: the entries by strand, with the

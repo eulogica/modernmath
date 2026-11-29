@@ -81,11 +81,13 @@ def bibliography(pages):
 
 
 def write(out_file, items, uses_stmt, uses_proof, cites, bib_links, pages, locs, myst_dir, kind_abbr,
-          trees=None, legend="", sections=None):
+          trees=None, legend="", sections=None, formal_of=None):
     """items: label -> dict(tag, page, kind, num, title); uses_*: label -> [labels];
     cites: label -> [(key, locator)]; bib_links: key -> (href, number). With trees, also
     write main/index.html beside out_file; legend is the key to the trees' colours and
-    sections maps a page to its section's (number, title)."""
+    sections maps a page to its section's (number, title). formal_of(label) is None or
+    (status, phrase, links): how the statement is formalised ("yes" or "partial"), in
+    words, and links to the declarations."""
     slugs = myst_slugs(myst_dir)
     bib_text = bibliography(pages)
     keep = [l for l, it in items.items() if it["kind"] in FAMILY]
@@ -138,12 +140,16 @@ def write(out_file, items, uses_stmt, uses_proof, cites, bib_links, pages, locs,
             links.append(["In the encyclopaedia", f"../{slugs[mlabel]}#{mlabel}"])
         links.append(["LaTeX version", f"../latex/{it['page']}#{label}"])
         links.append([f"Tag {it['tag']}", f"../latex/tag/{it['tag']}.html"])
+        lean = formal_of(label) if formal_of else None
+        if lean:
+            links += [list(l) for l in lean[2]]
         nodes.append(dict(
             id=label, kind=it["kind"].lower(), fam=fam,
             name=f"{it['kind']} {it['num']}".strip(), short=f"{kind_abbr.get(it['kind'], it['kind'])} {it['num']}".strip(),
             title=plain(it["title"]), main=False,
             origin="proved" if proved else ("cited" if cited else "stated"),
-            order=i, links=links, html=clean(content, ids)[:12000] if content else "", proof=proof_html))
+            order=i, links=links, html=clean(content, ids)[:12000] if content else "", proof=proof_html,
+            **({"lean": dict(s=lean[0], p=lean[1])} if lean else {})))
     # Main results: theorems that nothing else uses.
     for n in nodes:
         if n["kind"] == "theorem" and not any(items[u]["kind"] in ("Theorem", "Proposition", "Corollary", "Lemma", "Definition")
@@ -263,10 +269,12 @@ main{display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,32%);min-heig
 .zoom{position:absolute;right:12px;bottom:12px;display:flex;gap:6px}
 .legend{position:absolute;left:12px;bottom:12px;display:flex;flex-wrap:wrap;gap:6px 14px;max-width:70%;font:400 12px/1.3 system-ui,sans-serif;color:var(--soft);background:color-mix(in srgb,var(--bg) 88%,transparent);padding:8px 10px;border-radius:8px;border:1px solid var(--rule)}
 .legend i{display:inline-block;width:18px;height:11px;border-radius:3px;border:1px solid var(--soft);vertical-align:-1px;margin-right:5px}
+.legend i.lean{width:9px;height:9px;border-radius:50%;background:#2e7d32;border-color:#2e7d32}.legend i.lean.p{background:transparent;border:1.6px solid #2e7d32}
 .legend i.m{background:var(--accent);border-color:var(--accent)}.legend i.d{background:var(--def);border-color:var(--faint)}.legend i.x{border-style:dashed}.legend i.o{border-style:dotted;border-width:2px}
 .legend s{display:inline-block;width:22px;border-top:1.5px solid var(--faint);vertical-align:3px;margin-right:5px}.legend s.st{border-top-style:dashed}
 .n rect{fill:var(--bg);stroke:var(--soft);stroke-width:1}.n text{font:500 12px system-ui,sans-serif;fill:var(--ink);pointer-events:none}.n text.t{font:italic 400 11.5px Georgia,serif;fill:var(--soft)}
 .n.k-theorem rect{stroke:var(--ink);stroke-width:1.6}.n.f-definition rect{fill:var(--def);stroke:var(--faint)}.n.f-external rect{stroke-dasharray:4 3}.n.f-open rect{stroke-dasharray:1.5 2.5;stroke-width:1.8}
+.n .lm{fill:#2e7d32;stroke:var(--bg);stroke-width:1.2}.n.lean-partial .lm{fill:var(--bg);stroke:#2e7d32;stroke-width:1.6}.badge.lean{background:#e7f3e8;color:#1f5f24;border-color:#9cc9a0}
 .n.f-aside rect{stroke:var(--rule)}.n.f-aside text{fill:var(--faint)}
 .n.main rect{fill:var(--accent);stroke:var(--accent)}.n.main text{fill:#fff;font-weight:600}.n.main text.t{fill:#dfe5ff}
 .n{cursor:pointer}.n:hover rect{stroke:var(--accent);stroke-width:2}.n:focus{outline:none}.n:focus-visible rect{stroke:var(--accent);stroke-width:3}
@@ -303,7 +311,7 @@ details{margin-top:12px}summary{cursor:pointer;font:500 14px system-ui,sans-seri
 <marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0.5 L9.5,5 L0,9.5 Z"/></marker>
 <marker id="arw-d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0.5 L9.5,5 L0,9.5 Z"/></marker>
 <marker id="arw-u" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0.5 L9.5,5 L0,9.5 Z"/></marker></defs><g id="vp"><g id="eg"></g><g id="ng"></g></g></svg>
-<div class="legend"><span><i class="m"></i>main result</span><span><i></i>result</span><span><i class="d"></i>definition</span><span><i class="x"></i>cited result</span><span><i class="o"></i>conjecture</span><span><s></s>used in a proof</span><span><s class="st"></s>used in a statement</span></div>
+<div class="legend"><span><i class="m"></i>main result</span><span><i></i>result</span><span><i class="d"></i>definition</span><span><i class="x"></i>cited result</span><span><i class="o"></i>conjecture</span><span><s></s>used in a proof</span><span><s class="st"></s>used in a statement</span><span><i class="lean"></i>formalised in Lean</span><span><i class="lean p"></i>partly formalised</span></div>
 <div class="zoom"><button class="btn" id="zi" type="button" aria-label="Zoom in">+</button><button class="btn" id="zo" type="button" aria-label="Zoom out">−</button><button class="btn" id="zf" type="button">Fit</button></div></div>
 <aside id="panel" aria-live="polite"></aside></main>
 <section class="below" id="below"></section>
@@ -380,8 +388,8 @@ function draw(){
     let d=`M${ps[0].x},${ps[0].y}`;for(let i=1;i<ps.length;i++){const p=ps[i-1],q=ps[i],m=(p.y-q.y)/2;d+=` C${p.x},${p.y-m} ${q.x},${q.y+m} ${q.x},${q.y}`}
     const c=['e',e.via==='statement'?'st':'',e.basis==='cite'?'ci':'',e.hid?'hid':''].join(' ');
     eg.push(`<path class="${c}" data-s="${esc(e.s)}" data-t="${esc(e.t)}" d="${d}" marker-end="url(#arw)"></path>`)}
-  for(const p of LY.P.values()){const n=p.n;const c=['n','k-'+n.kind,'f-'+n.fam,n.main?'main':''].join(' ');
-    ng.push(`<g class="${c}" data-id="${esc(n.id)}" tabindex="0" role="button" aria-label="${esc(n.name+(n.title?' ('+n.title+')':''))}" transform="translate(${p.x},${p.y})"><title>${esc(n.name+(n.title?' — '+n.title:''))}</title><rect x="${-p.w/2}" y="${-p.h/2}" width="${p.w}" height="${p.h}" rx="${n.fam==='definition'?12:5}"></rect><text text-anchor="middle" y="${p.t?-3:4}">${esc(n.short)}</text>${p.t?`<text class="t" text-anchor="middle" y="12">${esc(p.t)}</text>`:''}</g>`)}
+  for(const p of LY.P.values()){const n=p.n;const c=['n','k-'+n.kind,'f-'+n.fam,n.main?'main':'',n.lean?'lean lean-'+n.lean.s:''].join(' ');
+    ng.push(`<g class="${c}" data-id="${esc(n.id)}" tabindex="0" role="button" aria-label="${esc(n.name+(n.title?' ('+n.title+')':''))}" transform="translate(${p.x},${p.y})"><title>${esc(n.name+(n.title?' — '+n.title:''))}</title><rect x="${-p.w/2}" y="${-p.h/2}" width="${p.w}" height="${p.h}" rx="${n.fam==='definition'?12:5}"></rect>${n.lean?`<circle class="lm" cx="${p.w/2-6}" cy="${-p.h/2+6}" r="3.6"></circle>`:''}<text text-anchor="middle" y="${p.t?-3:4}">${esc(n.short)}</text>${p.t?`<text class="t" text-anchor="middle" y="12">${esc(p.t)}</text>`:''}</g>`)}
   $('#eg').innerHTML=eg.join('');$('#ng').innerHTML=ng.join('');
   fit(!drawn&&!S.focus);drawn=true;paint();
   const f=$('#focus');f.classList.toggle('on',!!S.focus);if(S.focus){const n=N.get(S.focus.id);$('#focus-t').textContent=(S.focus.dir==='up'?'What ':'What uses ')+n.short+(S.focus.dir==='up'?' rests on':'')+` · ${G.V.length} items`}
@@ -412,7 +420,7 @@ function panel(){
   const ds=(deps[n.id]||[]).filter(e=>N.get(e.s)),us=(users[n.id]||[]).filter(e=>N.get(e.t));
   const links=(n.links||[]).map(([t,h])=>`<a href="${esc(h)}">${esc(t)}</a>`).join('');
   el.innerHTML=`<h2>${esc(n.name)}${n.title?` <span style="font-weight:400;font-style:italic">(${esc(n.title)})</span>`:''}</h2>
-  <p class="meta">${n.main?'<span class="badge m">Main result</span>':''}${origin(n)?`<span class="badge">${esc(origin(n))}</span>`:''}</p>
+  <p class="meta">${n.main?'<span class="badge m">Main result</span>':''}${origin(n)?`<span class="badge">${esc(origin(n))}</span>`:''}${n.lean?`<span class="badge lean">${esc(n.lean.p)} in Lean</span>`:''}</p>
   ${links?`<p class="links">${links}</p>`:''}
   <div class="stmt">${n.html||''}</div>
   <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap"><button class="btn" type="button" id="f-up">Show what it rests on</button><button class="btn" type="button" id="f-dn">Show what uses it</button></div>

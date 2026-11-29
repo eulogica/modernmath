@@ -1,0 +1,465 @@
+{
+ "source": "mathlib",
+ "commit": "02a839bc624a28155c9f37ede1e7945c955633f4",
+ "note": "Excerpts of Mathlib (https://github.com/leanprover-community/mathlib4), Apache License 2.0; each with its file's copyright notice.",
+ "declarations": {
+  "BaireSpace.of_completelyPseudoMetrizable": {
+   "file": "Mathlib/Topology/Baire/CompleteMetrizable.lean",
+   "module": "Mathlib.Topology.Baire.CompleteMetrizable",
+   "line": 30,
+   "end": 121,
+   "kind": "instance",
+   "doc": "**First Baire theorem**: a completely pseudometrizable topological space has Baire property.",
+   "statement": "instance (priority := 100) BaireSpace.of_completelyPseudoMetrizable : BaireSpace X",
+   "copyright": "2019 Sébastien Gouëzel",
+   "authors": "Sébastien Gouëzel, Yury Kudryashov",
+   "wikidata": [
+    "Q1052678"
+   ]
+  },
+  "CategoryTheory.Abelian": {
+   "file": "Mathlib/CategoryTheory/Abelian/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Abelian.Basic",
+   "line": 111,
+   "end": 114,
+   "kind": "class",
+   "doc": "A (preadditive) category `C` is called abelian if it has all finite products,\nall kernels and cokernels, and if every monomorphism is the kernel of some morphism\nand every epimorphism is the cokernel of some morphism.\n\n(This definition implies the existence of zero objects:\nfinite products give a terminal object, and in a preadditive category\nany terminal object is a zero object.)",
+   "statement": "class Abelian extends Preadditive C, IsNormalMonoCategory C, IsNormalEpiCategory C",
+   "copyright": "2020 Markus Himmel",
+   "authors": "Markus Himmel, Johan Commelin, Kim Morrison",
+   "wikidata": [
+    "Q318737"
+   ]
+  },
+  "CategoryTheory.Abelian.freyd_mitchell": {
+   "file": "Mathlib/CategoryTheory/Abelian/FreydMitchell.lean",
+   "module": "Mathlib.CategoryTheory.Abelian.FreydMitchell",
+   "line": 168,
+   "end": 171,
+   "kind": "theorem",
+   "doc": "The Freyd-Mitchell embedding theorem. See also `FreydMitchell.functor` for a functor which\nhas the relevant instances.",
+   "statement": "theorem freyd_mitchell (C : Type u) [Category.{v} C] [Abelian C] :\n    ∃ (R : Type (max u v)) (_ : Ring R) (F : C ⥤ ModuleCat.{max u v} R),\n      F.Full ∧ F.Faithful ∧ PreservesFiniteLimits F ∧ PreservesFiniteColimits F",
+   "copyright": "2025 Markus Himmel",
+   "authors": "Markus Himmel",
+   "stacks": [
+    "05PP"
+   ]
+  },
+  "CategoryTheory.Abelian.ofCoimageImageComparisonIsIso": {
+   "file": "Mathlib/CategoryTheory/Abelian/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Abelian.Basic",
+   "line": 259,
+   "end": 259,
+   "kind": "def",
+   "doc": "A preadditive category with kernels, cokernels, and finite products,\nin which the coimage-image comparison morphism is always an isomorphism,\nis an abelian category.",
+   "statement": "def ofCoimageImageComparisonIsIso : Abelian C",
+   "copyright": "2020 Markus Himmel",
+   "authors": "Markus Himmel, Johan Commelin, Kim Morrison",
+   "stacks": [
+    "0109"
+   ]
+  },
+  "CategoryTheory.Adjunction": {
+   "file": "Mathlib/CategoryTheory/Adjunction/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Adjunction.Basic",
+   "line": 108,
+   "end": 118,
+   "kind": "structure",
+   "doc": "`F ⊣ G` represents the data of an adjunction between two functors\n`F : C ⥤ D` and `G : D ⥤ C`. `F` is the left adjoint and `G` is the right adjoint.\n\nWe use the unit-counit definition of an adjunction. There is a constructor `Adjunction.mk'`\nwhich constructs an adjunction from the data of a hom set equivalence, a unit, and a counit,\ntogether with proofs of the equalities `homEquiv_unit` and `homEquiv_counit` relating them to each\nother.\n\nThere is also a constructor `Adjunction.mkOfHomEquiv` which constructs an adjunction from a natural\nhom set equivalence.\n\nTo construct adjoints to a given functor, there are constructors `leftAdjointOfEquiv` and\n`adjunctionOfEquivLeft` (as well as their duals).",
+   "statement": "structure Adjunction (F : C ⥤ D) (G : D ⥤ C)",
+   "copyright": "2019 Reid Barton",
+   "authors": "Reid Barton, Johan Commelin, Bhavik Mehta",
+   "stacks": [
+    "0037"
+   ]
+  },
+  "CategoryTheory.Adjunction.homEquiv": {
+   "file": "Mathlib/CategoryTheory/Adjunction/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Adjunction.Basic",
+   "line": 159,
+   "end": 170,
+   "kind": "def",
+   "doc": "The hom set equivalence associated to an adjunction.",
+   "statement": "def homEquiv {F : C ⥤ D} {G : D ⥤ C} (adj : F ⊣ G) (X : C) (Y : D) :\n    (F.obj X ⟶ Y) ≃ (X ⟶ G.obj Y)",
+   "copyright": "2019 Reid Barton",
+   "authors": "Reid Barton, Johan Commelin, Bhavik Mehta"
+  },
+  "CategoryTheory.Adjunction.leftAdjoint_preservesColimits": {
+   "file": "Mathlib/CategoryTheory/Adjunction/Limits.lean",
+   "module": "Mathlib.CategoryTheory.Adjunction.Limits",
+   "line": 87,
+   "end": 93,
+   "kind": "lemma",
+   "doc": "A left adjoint preserves colimits.",
+   "statement": "lemma leftAdjoint_preservesColimits : PreservesColimitsOfSize.{v, u} F",
+   "copyright": "2019 Reid Barton",
+   "authors": "Reid Barton, Johan Commelin",
+   "stacks": [
+    "0038"
+   ]
+  },
+  "CategoryTheory.Adjunction.rightAdjoint_preservesLimits": {
+   "file": "Mathlib/CategoryTheory/Adjunction/Limits.lean",
+   "module": "Mathlib.CategoryTheory.Adjunction.Limits",
+   "line": 197,
+   "end": 203,
+   "kind": "lemma",
+   "doc": "A right adjoint preserves limits.",
+   "statement": "lemma rightAdjoint_preservesLimits : PreservesLimitsOfSize.{v, u} G",
+   "copyright": "2019 Reid Barton",
+   "authors": "Reid Barton, Johan Commelin",
+   "stacks": [
+    "0038"
+   ]
+  },
+  "CategoryTheory.Category": {
+   "file": "Mathlib/CategoryTheory/Category/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Category.Basic",
+   "line": 232,
+   "end": 239,
+   "kind": "class",
+   "doc": "The typeclass `Category C` describes morphisms associated to objects of type `C`.\nThe universe levels of the objects and morphisms are unconstrained, and will often need to be\nspecified explicitly, as `Category.{v} C`. (See also `LargeCategory` and `SmallCategory`.)",
+   "statement": "class Category (obj : Type u) : Type max u (v + 1) extends CategoryStruct.{v} obj",
+   "copyright": "2017 Kim Morrison",
+   "authors": "Stephen Morgan, Kim Morrison, Johannes Hölzl, Reid Barton",
+   "wikidata": [
+    "Q719395"
+   ],
+   "stacks": [
+    "0014"
+   ]
+  },
+  "CategoryTheory.Functor": {
+   "file": "Mathlib/CategoryTheory/Functor/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Functor.Basic",
+   "line": 40,
+   "end": 49,
+   "kind": "structure",
+   "doc": "`Functor C D` represents a functor between categories `C` and `D`.\n\nTo apply a functor `F` to an object use `F.obj X`, and to a morphism use `F.map f`.\n\nThe axiom `map_id` expresses preservation of identities, and\n`map_comp` expresses functoriality.",
+   "statement": "structure Functor (C : Type u₁) [Category.{v₁} C] (D : Type u₂) [Category.{v₂} D] :\n    Type max v₁ v₂ u₁ u₂",
+   "copyright": "2017 Kim Morrison",
+   "authors": "Tim Baumann, Stephen Morgan, Kim Morrison",
+   "wikidata": [
+    "Q864475"
+   ],
+   "stacks": [
+    "001B"
+   ]
+  },
+  "CategoryTheory.GrothendieckTopology": {
+   "file": "Mathlib/CategoryTheory/Sites/Grothendieck.lean",
+   "module": "Mathlib.CategoryTheory.Sites.Grothendieck",
+   "line": 72,
+   "end": 84,
+   "kind": "structure",
+   "doc": "The definition of a Grothendieck topology: a set of sieves `J X` on each object `X` satisfying\nthree axioms:\n1. For every object `X`, the maximal sieve is in `J X`.\n2. If `S ∈ J X` then its pullback along any `h : Y ⟶ X` is in `J Y`.\n3. If `S ∈ J X` and `R` is a sieve on `X`, then provided that the pullback of `R` along any arrow\n   `f : Y ⟶ X` in `S` is in `J Y`, we have that `R` itself is in `J X`.\n\nA sieve `S` on `X` is referred to as `J`-covering, (or just covering), if `S ∈ J X`.\n\nSee also [nlab] or [MM92] Chapter III, Section 2, Definition 1.",
+   "statement": "structure GrothendieckTopology",
+   "copyright": "2020 Bhavik Mehta, Edward Ayers",
+   "authors": "Bhavik Mehta, Edward Ayers",
+   "wikidata": [
+    "Q1062242"
+   ],
+   "stacks": [
+    "00Z4"
+   ]
+  },
+  "CategoryTheory.Monad": {
+   "file": "Mathlib/CategoryTheory/Monad/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Monad.Basic",
+   "line": 39,
+   "end": 46,
+   "kind": "structure",
+   "doc": "The data of a monad on C consists of an endofunctor T together with natural transformations\n`η : 𝟭 C ⟶ T` and `μ : T ⋙ T ⟶ T` satisfying three equations:\n- `T μ_X ≫ μ_X = μ_(TX) ≫ μ_X` (associativity)\n- `η_(TX) ≫ μ_X = 1_X` (left unit)\n- `Tη_X ≫ μ_X = 1_X` (right unit)",
+   "statement": "structure Monad extends C ⥤ C",
+   "copyright": "2019 Kim Morrison",
+   "authors": "Kim Morrison, Bhavik Mehta, Adam Topaz"
+  },
+  "CategoryTheory.Monad.createsGSplitCoequalizersOfMonadic": {
+   "file": "Mathlib/CategoryTheory/Monad/Monadicity.lean",
+   "module": "Mathlib.CategoryTheory.Monad.Monadicity",
+   "line": 240,
+   "end": 247,
+   "kind": "def",
+   "doc": "If `G` is monadic, it creates colimits of `G`-split pairs. This is the \"boring\" direction of Beck's\nmonadicity theorem, the converse is given in `monadicOfCreatesGSplitCoequalizers`.",
+   "statement": "def createsGSplitCoequalizersOfMonadic [MonadicRightAdjoint G] ⦃A B⦄ (f g : A ⟶ B)\n    [G.IsSplitPair f g] : CreatesColimit (parallelPair f g) G",
+   "copyright": "2020 Bhavik Mehta",
+   "authors": "Bhavik Mehta"
+  },
+  "CategoryTheory.Monad.monadicOfCreatesGSplitCoequalizers": {
+   "file": "Mathlib/CategoryTheory/Monad/Monadicity.lean",
+   "module": "Mathlib.CategoryTheory.Monad.Monadicity",
+   "line": 353,
+   "end": 361,
+   "kind": "def",
+   "doc": "**Beck's monadicity theorem**: if `G` has a left adjoint and creates coequalizers of `G`-split\npairs, then it is monadic.\nThis is the converse of `createsGSplitCoequalizersOfMonadic`.",
+   "statement": "def monadicOfCreatesGSplitCoequalizers [CreatesColimitOfIsSplitPair G] :\n    MonadicRightAdjoint G",
+   "copyright": "2020 Bhavik Mehta",
+   "authors": "Bhavik Mehta"
+  },
+  "CategoryTheory.NatTrans": {
+   "file": "Mathlib/CategoryTheory/NatTrans.lean",
+   "module": "Mathlib.CategoryTheory.NatTrans",
+   "line": 53,
+   "end": 57,
+   "kind": "structure",
+   "doc": "`NatTrans F G` represents a natural transformation between functors `F` and `G`.\n\nThe field `app` provides the components of the natural transformation.\n\nNaturality is expressed by `α.naturality`.",
+   "statement": "structure NatTrans (F G : C ⥤ D) : Type max u₁ v₂",
+   "copyright": "2017 Kim Morrison",
+   "authors": "Tim Baumann, Stephen Morgan, Kim Morrison, Floris van Doorn",
+   "wikidata": [
+    "Q1442189"
+   ]
+  },
+  "CategoryTheory.coyonedaEquiv": {
+   "file": "Mathlib/CategoryTheory/Yoneda.lean",
+   "module": "Mathlib.CategoryTheory.Yoneda",
+   "line": 991,
+   "end": 997,
+   "kind": "def",
+   "doc": "We have a type-level equivalence between natural transformations from the coyoneda embedding\nand elements of `F.obj X.unop`, without any universe switching.",
+   "statement": "def coyonedaEquiv {X : C} {F : C ⥤ Type v₁} : (coyoneda.obj (op X) ⟶ F) ≃ F.obj X",
+   "copyright": "2017 Kim Morrison",
+   "authors": "Kim Morrison"
+  },
+  "CategoryTheory.yonedaEquiv": {
+   "file": "Mathlib/CategoryTheory/Yoneda.lean",
+   "module": "Mathlib.CategoryTheory.Yoneda",
+   "line": 717,
+   "end": 724,
+   "kind": "def",
+   "doc": "We have a type-level equivalence between natural transformations from the yoneda embedding\nand elements of `F.obj X`, without any universe switching.",
+   "statement": "def yonedaEquiv {X : C} {F : Cᵒᵖ ⥤ Type v₁} : (yoneda.obj X ⟶ F) ≃ F.obj (op X)",
+   "copyright": "2017 Kim Morrison",
+   "authors": "Kim Morrison"
+  },
+  "CategoryTheory.yonedaLemma": {
+   "file": "Mathlib/CategoryTheory/Yoneda.lean",
+   "module": "Mathlib.CategoryTheory.Yoneda",
+   "line": 831,
+   "end": 838,
+   "kind": "def",
+   "doc": "The Yoneda lemma asserts that the Yoneda pairing\n`(X : Cᵒᵖ, F : Cᵒᵖ ⥤ Type) ↦ (yoneda.obj (unop X) ⟶ F)`\nis naturally isomorphic to the evaluation `(X, F) ↦ F.obj X`.",
+   "statement": "def yonedaLemma : yonedaPairing C ≅ yonedaEvaluation C",
+   "copyright": "2017 Kim Morrison",
+   "authors": "Kim Morrison",
+   "stacks": [
+    "001P"
+   ]
+  },
+  "ContinuousLinearMap.exists_preimage_norm_le": {
+   "file": "Mathlib/Analysis/Normed/Operator/Banach.lean",
+   "module": "Mathlib.Analysis.Normed.Operator.Banach",
+   "line": 165,
+   "end": 228,
+   "kind": "theorem",
+   "doc": "The Banach open mapping theorem: if a bounded linear map between Banach spaces is onto, then\nany point has a preimage with controlled norm.",
+   "statement": "theorem exists_preimage_norm_le (surj : Surjective f) :\n    ∃ C > 0, ∀ y, ∃ x, f x = y ∧ ‖x‖ ≤ C * ‖y‖",
+   "copyright": "2019 Sébastien Gouëzel",
+   "authors": "Sébastien Gouëzel"
+  },
+  "ContinuousLinearMap.isOpenMap": {
+   "file": "Mathlib/Analysis/Normed/Operator/Banach.lean",
+   "module": "Mathlib.Analysis.Normed.Operator.Banach",
+   "line": 232,
+   "end": 251,
+   "kind": "theorem",
+   "doc": "The Banach open mapping theorem: a surjective bounded linear map between Banach spaces is\nopen.",
+   "statement": "protected theorem isOpenMap (surj : Surjective f) : IsOpenMap f",
+   "copyright": "2019 Sébastien Gouëzel",
+   "authors": "Sébastien Gouëzel"
+  },
+  "IsSemisimpleRing": {
+   "file": "Mathlib/RingTheory/SimpleModule/Basic.lean",
+   "module": "Mathlib.RingTheory.SimpleModule.Basic",
+   "line": 79,
+   "end": 79,
+   "kind": "abbrev",
+   "doc": "A ring is semisimple if it is semisimple as a module over itself.",
+   "statement": "abbrev IsSemisimpleRing",
+   "copyright": "2020 Aaron Anderson",
+   "authors": "Aaron Anderson"
+  },
+  "IsSemisimpleRing.exists_algEquiv_pi_matrix_divisionRing": {
+   "file": "Mathlib/RingTheory/SimpleModule/WedderburnArtin.lean",
+   "module": "Mathlib.RingTheory.SimpleModule.WedderburnArtin",
+   "line": 197,
+   "end": 202,
+   "kind": "theorem",
+   "doc": "The **Wedderburn–Artin Theorem**, algebra form: a semisimple algebra is isomorphic to a\nproduct of matrix algebras over division algebras.",
+   "statement": "theorem exists_algEquiv_pi_matrix_divisionRing :\n    ∃ (n : ℕ) (D : Fin n → Type u) (d : Fin n → ℕ) (_ : ∀ i, DivisionRing (D i))\n      (_ : ∀ i, Algebra R₀ (D i)), (∀ i, NeZero (d i)) ∧\n      Nonempty (R ≃ₐ[R₀] Π i, Matrix (Fin (d i)) (Fin (d i)) (D i))",
+   "copyright": "2025 Junyan Xu",
+   "authors": "Junyan Xu"
+  },
+  "IsSemisimpleRing.exists_ringEquiv_pi_matrix_divisionRing": {
+   "file": "Mathlib/RingTheory/SimpleModule/WedderburnArtin.lean",
+   "module": "Mathlib.RingTheory.SimpleModule.WedderburnArtin",
+   "line": 229,
+   "end": 233,
+   "kind": "theorem",
+   "doc": "The **Wedderburn–Artin Theorem**: a semisimple ring is isomorphic to a\nproduct of matrix rings over division rings.",
+   "statement": "theorem exists_ringEquiv_pi_matrix_divisionRing :\n    ∃ (n : ℕ) (D : Fin n → Type u) (d : Fin n → ℕ) (_ : ∀ i, DivisionRing (D i)),\n      (∀ i, NeZero (d i)) ∧ Nonempty (R ≃+* Π i, Matrix (Fin (d i)) (Fin (d i)) (D i))",
+   "copyright": "2025 Junyan Xu",
+   "authors": "Junyan Xu"
+  },
+  "LinearMap.continuous_of_isClosed_graph": {
+   "file": "Mathlib/Analysis/Normed/Operator/Banach.lean",
+   "module": "Mathlib.Analysis.Normed.Operator.Banach",
+   "line": 544,
+   "end": 553,
+   "kind": "theorem",
+   "doc": "The **closed graph theorem** : a linear map between two Banach spaces whose graph is closed\nis continuous.",
+   "statement": "protected theorem LinearMap.continuous_of_isClosed_graph (hg : IsClosed (g.graph : Set <| E × F)) :\n    Continuous g",
+   "copyright": "2019 Sébastien Gouëzel",
+   "authors": "Sébastien Gouëzel"
+  },
+  "LittleWedderburn.center_eq_top": {
+   "file": "Mathlib/RingTheory/LittleWedderburn.lean",
+   "module": "Mathlib.RingTheory.LittleWedderburn",
+   "line": 144,
+   "end": 157,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem center_eq_top [Finite D] : Subring.center D = ⊤",
+   "copyright": "2021 Johan Commelin",
+   "authors": "Johan Commelin, Eric Rodriguez"
+  },
+  "MonoidAlgebra.Submodule.exists_isCompl": {
+   "file": "Mathlib/RepresentationTheory/Maschke.lean",
+   "module": "Mathlib.RepresentationTheory.Maschke",
+   "line": 163,
+   "end": 165,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem exists_isCompl (p : Submodule k[G] V) : ∃ q : Submodule k[G] V, IsCompl p q",
+   "copyright": "2020 Kim Morrison",
+   "authors": "Kim Morrison"
+  },
+  "MonoidHom.isOpenMap_of_sigmaCompact": {
+   "file": "Mathlib/Topology/Algebra/Group/OpenMapping.lean",
+   "module": "Mathlib.Topology.Algebra.Group.OpenMapping",
+   "line": 114,
+   "end": 123,
+   "kind": "theorem",
+   "doc": "A surjective morphism of topological groups is open when the source group is sigma-compact and\nthe target group is a Baire space (for instance a locally compact group).",
+   "statement": "theorem MonoidHom.isOpenMap_of_sigmaCompact\n    {H : Type*} [Group H] [TopologicalSpace H] [BaireSpace H] [T2Space H] [ContinuousMul H]\n    (f : G →* H) (hf : Function.Surjective f) (h'f : Continuous f) :\n    IsOpenMap f",
+   "copyright": "2023 Sébastien Gouëzel",
+   "authors": "Sébastien Gouëzel"
+  },
+  "Submodule.eq_bot_of_le_smul_of_le_jacobson": {
+   "file": "Mathlib/RingTheory/Nakayama.lean",
+   "module": "Mathlib.RingTheory.Nakayama",
+   "line": 120,
+   "end": 123,
+   "kind": "theorem",
+   "doc": "**Nakayama's Lemma** - Statement (2) in\n[Stacks 00DV](https://stacks.math.columbia.edu/tag/00DV).\nSee also `eq_smul_of_le_smul_of_le_jacobson` for a generalisation\nto the `jacobson` of any ideal",
+   "statement": "theorem eq_bot_of_le_smul_of_le_jacobson (I : Ideal R) (N : Submodule R M) (hN : N.FG)\n    (hIN : N ≤ I • N) (hIjac : I ≤ Ring.jacobson R) : N = ⊥",
+   "copyright": "2021 Chris Hughes",
+   "authors": "Chris Hughes",
+   "stacks": [
+    "00DV"
+   ]
+  },
+  "WeakDual.isCompact_closedBall": {
+   "file": "Mathlib/Analysis/Normed/Module/WeakDual.lean",
+   "module": "Mathlib.Analysis.Normed.Module.WeakDual",
+   "line": 271,
+   "end": 273,
+   "kind": "theorem",
+   "doc": "The **Banach-Alaoglu theorem**: closed balls of the dual of a normed space `E` are compact in\nthe weak-star topology.",
+   "statement": "theorem isCompact_closedBall [ProperSpace 𝕜] (x' : StrongDual 𝕜 E) (r : ℝ) :\n    IsCompact (toStrongDual ⁻¹' closedBall x' r)",
+   "copyright": "2021 Kalle Kytölä",
+   "authors": "Kalle Kytölä, Yury Kudryashov, Michał Świętek"
+  },
+  "banach_steinhaus": {
+   "file": "Mathlib/Analysis/Normed/Operator/BanachSteinhaus.lean",
+   "module": "Mathlib.Analysis.Normed.Operator.BanachSteinhaus",
+   "line": 40,
+   "end": 44,
+   "kind": "theorem",
+   "doc": "This is the standard Banach-Steinhaus theorem, or Uniform Boundedness Principle.\nIf a family of continuous linear maps from a Banach space into a normed space is pointwise\nbounded, then the norms of these linear maps are uniformly bounded.\n\nSee also `WithSeminorms.banach_steinhaus` for the general statement in barrelled spaces.",
+   "statement": "theorem banach_steinhaus {ι : Type*} [CompleteSpace E] {g : ι → E →SL[σ₁₂] F}\n    (h : ∀ x, ∃ C, ∀ i, ‖g i x‖ ≤ C) : ∃ C', ∀ i, ‖g i‖ ≤ C'",
+   "copyright": "2021 Jireh Loreaux",
+   "authors": "Jireh Loreaux"
+  },
+  "closure_convexHull_extremePoints": {
+   "file": "Mathlib/Analysis/Convex/KreinMilman.lean",
+   "module": "Mathlib.Analysis.Convex.KreinMilman",
+   "line": 95,
+   "end": 106,
+   "kind": "theorem",
+   "doc": "**Krein-Milman theorem**: In an LCTVS, any compact convex set is the closure of the convex hull\nof its extreme points.",
+   "statement": "theorem closure_convexHull_extremePoints (hscomp : IsCompact s) (hAconv : Convex ℝ s) :\n    closure (convexHull ℝ <| s.extremePoints ℝ) = s",
+   "copyright": "2022 Yaël Dillies",
+   "authors": "Yaël Dillies"
+  },
+  "dense_iInter_of_isOpen": {
+   "file": "Mathlib/Topology/Baire/Lemmas.lean",
+   "module": "Mathlib.Topology.Baire.Lemmas",
+   "line": 167,
+   "end": 169,
+   "kind": "theorem",
+   "doc": "A countable intersection of dense open sets is dense.\nFormulated here with an index set which is a countable type.",
+   "statement": "theorem dense_iInter_of_isOpen [Countable ι] {f : ι → Set X} (ho : ∀ i, IsOpen (f i))\n    (hd : ∀ i, Dense (f i)) : Dense (⋂ s, f s)",
+   "copyright": "2019 Sébastien Gouëzel",
+   "authors": "Sébastien Gouëzel"
+  },
+  "exists_extension_norm_eq": {
+   "file": "Mathlib/Analysis/Normed/Module/HahnBanach.lean",
+   "module": "Mathlib.Analysis.Normed.Module.HahnBanach",
+   "line": 43,
+   "end": 50,
+   "kind": "theorem",
+   "doc": "**Hahn-Banach theorem** for continuous linear functions over `𝕜`\nsatisfying `IsRCLikeNormedField 𝕜`.",
+   "statement": "theorem exists_extension_norm_eq (p : Subspace 𝕜 E) (f : StrongDual 𝕜 p) :\n    ∃ g : StrongDual 𝕜 E, (∀ x : p, g x = f x) ∧ ‖g‖ = ‖f‖",
+   "copyright": "2020 Yury Kudryashov",
+   "authors": "Yury Kudryashov, Heather Macbeth",
+   "wikidata": [
+    "Q866116"
+   ]
+  },
+  "gelfandStarTransform": {
+   "file": "Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.GelfandDuality",
+   "line": 191,
+   "end": 195,
+   "kind": "def",
+   "doc": "The Gelfand transform as a `StarAlgEquiv` between a commutative unital C⋆-algebra over `ℂ`\nand the continuous functions on its `characterSpace`.",
+   "statement": "noncomputable def gelfandStarTransform : A ≃⋆ₐ[ℂ] C(characterSpace ℂ A, ℂ)",
+   "copyright": "2022 Jireh Loreaux",
+   "authors": "Jireh Loreaux"
+  },
+  "hahnEmbedding_isOrderedAddMonoid": {
+   "file": "Mathlib/RingTheory/HahnSeries/HahnEmbedding.lean",
+   "module": "Mathlib.RingTheory.HahnSeries.HahnEmbedding",
+   "line": 58,
+   "end": 62,
+   "kind": "theorem",
+   "doc": "**Hahn embedding theorem**\n\nFor a linearly ordered additive group `M`, there exists an injective `OrderAddMonoidHom` from `M` to\n`Lex ℝ⟦FiniteArchimedeanClass M⟧` that sends each `a : M` to an element of the `a`-Archimedean class\nof the Hahn series.",
+   "statement": "theorem hahnEmbedding_isOrderedAddMonoid :\n    ∃ f : M →+o Lex ℝ⟦FiniteArchimedeanClass M⟧, Function.Injective f ∧\n      ∀ a, .mk a = FiniteArchimedeanClass.withTopOrderIso M (ofLex (f a)).orderTop",
+   "copyright": "2025 Weiyi Wang",
+   "authors": "Weiyi Wang"
+  },
+  "jacobson_density": {
+   "file": "Mathlib/RingTheory/SimpleModule/Basic.lean",
+   "module": "Mathlib.RingTheory.SimpleModule.Basic",
+   "line": 567,
+   "end": 576,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem jacobson_density (f : End (End R M) M) (s : Finset M) :\n    ∃ r : R, ∀ m ∈ s, f m = r • m",
+   "copyright": "2020 Aaron Anderson",
+   "authors": "Aaron Anderson"
+  },
+  "littleWedderburn": {
+   "file": "Mathlib/RingTheory/LittleWedderburn.lean",
+   "module": "Mathlib.RingTheory.LittleWedderburn",
+   "line": 168,
+   "end": 170,
+   "kind": "instance",
+   "doc": "A finite division ring is a field. See `Finite.isDomain_to_isField` and\n`Fintype.divisionRingOfIsDomain` for more general statements, but these create data, and therefore\nmay cause diamonds if used improperly.",
+   "statement": "instance (priority := 100) littleWedderburn (D : Type*) [DivisionRing D] [Finite D] : Field D",
+   "copyright": "2021 Johan Commelin",
+   "authors": "Johan Commelin, Eric Rodriguez"
+  }
+ }
+}

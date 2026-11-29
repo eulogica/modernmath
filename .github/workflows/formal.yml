@@ -1,0 +1,52 @@
+# Reads, with Lean, the Mathlib declarations that formal/links/ links to (see
+# formal/README.md): their signatures, the axioms they rest on and the dependencies
+# among them. The result, formal/data/mathlib-lean.json, is uploaded as an artifact
+# to be committed; the site shows it on the tag pages and on the formalisation page.
+name: Read Mathlib with Lean
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "formal/lean/**"
+      - "formal/links/**"
+      - "formal/sources.yaml"
+      - ".github/workflows/formal.yml"
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install elan, the Lean version manager
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh \
+            | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: List the linked declarations
+        run: |
+          pip install pyyaml
+          python3 formal/tools/lean_data.py input
+
+      - name: Get Mathlib at the pinned commit, with its compiled files
+        working-directory: formal/lean
+        run: |
+          lake update
+          lake exe cache get
+
+      - name: Read the declarations
+        working-directory: formal/lean
+        run: lake env lean Extract.lean
+
+      - name: Write formal/data/mathlib-lean.json
+        run: python3 formal/tools/lean_data.py output
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mathlib-lean
+          path: |
+            formal/data/mathlib-lean.json
+            formal/lean/lake-manifest.json

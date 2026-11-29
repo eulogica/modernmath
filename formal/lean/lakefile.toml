@@ -1,0 +1,8 @@
+# The Lean project that reads Mathlib for ModernMath (see formal/README.md): it only
+# depends on Mathlib, at the commit pinned in formal/sources.yaml (keep the two equal).
+name = "modernmath_formal"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "02a839bc624a28155c9f37ede1e7945c955633f4"

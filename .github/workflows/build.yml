@@ -40,11 +40,14 @@ jobs:
 
       - name: Install Python packages
         run: |
-          pip install plastex plastexdepgraph beautifulsoup4 \
+          pip install plastex plastexdepgraph beautifulsoup4 pyyaml \
             sphinx myst-parser sphinx-proof sphinx-book-theme sphinxcontrib-bibtex sphinx-tippy
 
       - name: Check that every LaTeX label has a permanent tag
         run: python3 latex/tools/tags.py check
+
+      - name: Check the links to formalisations
+        run: python3 formal/tools/check.py
 
       - uses: actions/setup-node@v4
         with:

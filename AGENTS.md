@@ -44,7 +44,8 @@ A part owns these files, and only work on that part changes them:
 * `myst/<part>/`: the MyST twins, with `index.md` as the twin of `00-about.tex`;
 * `references/<part>.bib`: the works cited only in this part;
 * the tags of its block in `latex/tags` (`tags.py assign` gives a new label the
-  next tag of its part's block, so parts never assign the same tag).
+  next tag of its part's block, so parts never assign the same tag);
+* `formal/links/<part>.yaml`: the links from its statements to formal proofs.
 
 Shared files change only with care, in a pull request of their own: the front
 matter (`latex/entries/00-modernmath.tex`, `myst/index.md`), `latex/modernmath.tex`,
@@ -83,6 +84,17 @@ and give it the next free block.
    functions (`def:ruc` / `def-ruc`).
 6. Seed entries were drafted with AI assistance and are marked as not yet
    reviewed in the introduction of their part. Keep that note accurate.
+
+## Formalisations (`formal/`)
+
+Statements can be linked to the declarations that formalise them in Mathlib (or
+another Lean library), in `formal/links/<part>.yaml`; the site shows the links,
+reproduces the declarations with credit and marks formalised statements in the
+proof trees. `formal/README.md` explains the files and the steps. The rules for
+content apply: link a declaration only after reading it, at the pinned commit,
+against the statement, and say in the link's note how the two differ. Links
+belong to their statement's part. Run `python3 formal/tools/check.py` after
+changing them.
 
 ## LaTeX version (`latex/`)
 

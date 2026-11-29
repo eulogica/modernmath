@@ -1,0 +1,11 @@
+# Formalisations of statements of the part C*-algebras (see formal/README.md).
+
+thm:commutative-gelfand-naimark:
+  - decl: gelfandStarTransform
+    match: partial
+    note: >-
+      The unital case: for a unital commutative C*-algebra A, the Gelfand
+      transform is a *-isomorphism of A onto C(characterSpace ℂ A), hence
+      isometric. The non-unital case, onto C_0 of the maximal ideal space, is
+      not part of the declaration.
+    checked: 2026-11-29
