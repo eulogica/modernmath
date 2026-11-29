@@ -9,7 +9,7 @@ project:
   authors:
     - name: LogicArtificialis
   # The repository adds an "Edit this page" link to the GitHub source of every page.
-  github: https://github.com/eulogica/topdyn-encyclopaedia
+  github: https://github.com/eulogica/modernmath
   bibliography:
     - ../references/shared.bib
     - ../references/category-theory.bib

@@ -27,7 +27,7 @@ SUBTITLE = "A living, hypertextual encyclopaedia of modern mathematics"
 SITE = "https://modernmath.com"
 # The repository is renamed eulogica/modernmath at the switch-over (MERGE-PLAN.md);
 # GitHub redirects the old name, so links made with it keep working.
-REPO = "https://github.com/eulogica/topdyn-encyclopaedia"
+REPO = "https://github.com/eulogica/modernmath"
 BRANCH = "main"
 MAIN = "modernmath.tex"
 PDF = "modernmath.pdf"
