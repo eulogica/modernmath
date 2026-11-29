@@ -1,0 +1,103 @@
+\section{Subspaces of general Banach spaces}\label{sec:subspace-structure}
+
+Does every infinite-dimensional Banach space contain one of the classical
+spaces $c_0$ or $\ell^p$, an unconditional basic sequence, or a subspace that
+splits as a direct sum? Rosenthal's $\ell^1$ theorem gives a sequential test for
+$\ell^1$, but the other questions have negative answers, through the spaces of
+Tsirelson and of Gowers and Maurey. Gowers's dichotomy then explains what can be
+said in general, and it answers Banach's question on homogeneous spaces. In this
+section a \emph{subspace} is an infinite-dimensional closed subspace.
+
+\begin{theorem}[Rosenthal's $\ell^1$ theorem]\label{thm:rosenthal-ell1}
+\uses{def:basic-sequence, def:weak-topology}
+Every bounded sequence in a Banach space has a subsequence that is either
+weakly Cauchy or equivalent to the unit vector basis of $\ell^1$, and the two
+alternatives exclude each other \cite[Main Theorem]{Rosenthal1974}. Hence a
+Banach space contains no subspace isomorphic to $\ell^1$ if and only if every
+bounded sequence in it has a weakly Cauchy subsequence \cite[abstract]{Rosenthal1974},
+\cite[Theorem~10.2.1 and Corollary~10.2.2]{AlbiacKalton2006}. Rosenthal states
+the theorem for real Banach spaces \cite[Main Theorem]{Rosenthal1974}; Albiac and
+Kalton prove it for real and complex scalars
+\cite[Section~10.2]{AlbiacKalton2006}.
+\end{theorem}
+
+Rosenthal deduces that a weakly sequentially complete space is either reflexive
+or contains $\ell^1$, and that every subspace of a space with the Schur
+property contains $\ell^1$ \cite[consequences~I and~II of the Main
+Theorem]{Rosenthal1974}. A space with separable dual contains no copy of
+$\ell^1$; the converse fails for separable spaces, as James's tree space shows
+\cite[Remark~10.2.3]{AlbiacKalton2006}. A separable space contains no copy of
+$\ell^1$ if and only if every element of its bidual is the weak* limit of a
+sequence in the space, a theorem of Odell and Rosenthal as attributed in
+\cite[Theorem~10.2.4]{AlbiacKalton2006}.
+
+\begin{theorem}[Tsirelson, Figiel--Johnson]\label{thm:tsirelson}
+\uses{def:unconditional-basis, def:reflexive}
+There is a reflexive Banach space $T$ with an unconditional basis that contains
+no subspace isomorphic to $c_0$ or to any $\ell^p$, $1\leq p<\infty$
+\cite[Theorem~10.3.2]{AlbiacKalton2006}, \cite[introduction]{FigielJohnson1974}.
+Tsirelson constructed the first such space; the space $T$ usually called
+Tsirelson's space is its dual, as constructed by Figiel and Johnson
+\cite[introduction]{FigielJohnson1974}, \cite[Section~10.3]{AlbiacKalton2006}.
+Figiel and Johnson also construct a uniformly convex space with unconditional
+basis containing no $\ell^p$ \cite[abstract]{FigielJohnson1974}.
+\end{theorem}
+
+Before Tsirelson's example, every space met in this part contains one of the
+spaces $c_0$, $\ell^p$; for instance every subspace of $\ell^p$ contains $\ell^p$
+(Proposition~\ref{prop:sequence-space-subspaces}). By James's $\ell^1$
+distortion theorem, a space that contains $\ell^1$ contains almost isometric
+copies of it \cite[Theorem~10.3.1]{AlbiacKalton2006}.
+
+\begin{definition}[Decomposable and homogeneous spaces]\label{def:hereditarily-indecomposable}
+\uses{def:complemented-subspace}
+A Banach space is \emph{decomposable} if it is the direct sum of two
+infinite-dimensional closed subspaces with bounded projections, and
+\emph{hereditarily indecomposable} if no subspace is decomposable. It is
+\emph{homogeneous} if it is isomorphic to all its subspaces
+\cite[Section~1]{Gowers2002}.
+\end{definition}
+
+\begin{theorem}[Gowers--Maurey]\label{thm:gowers-maurey}
+\uses{def:hereditarily-indecomposable, def:unconditional-basis}
+There are Banach spaces containing no unconditional basic sequence; Gowers and
+Maurey found such spaces, and many of them are hereditarily indecomposable, as
+attributed in \cite[Section~1]{Gowers2002} and
+\cite[Section~3.5]{AlbiacKalton2006}. A hereditarily indecomposable space is
+not isomorphic to any proper subspace of itself, a result of Gowers and
+Maurey quoted in \cite[Theorem~1.3]{Gowers2002}.
+\end{theorem}
+
+\begin{theorem}[Gowers]\label{thm:gowers-hyperplane}
+\uses{def:unconditional-basis}
+There is an infinite-dimensional Banach space with an unconditional basis that
+is not isomorphic to any of its proper subspaces; in particular it is not
+isomorphic to its hyperplanes, which answers Banach's hyperplane problem in the
+negative \cite[abstract and Theorem]{Gowers1994}. Gowers recalls that the
+companion question, whether every infinite-dimensional space is isomorphic to its
+square, had been answered in the negative by James's space
+(Example~\ref{ex:james-space}) \cite[introduction]{Gowers1994}.
+\end{theorem}
+
+\begin{theorem}[Gowers's dichotomy]\label{thm:gowers-dichotomy}
+\uses{def:hereditarily-indecomposable, def:unconditional-basis}
+Every infinite-dimensional Banach space has a subspace that either has an
+unconditional basis or is hereditarily indecomposable
+\cite[Theorem~1.4]{Gowers2002}. Combined with the theorem of Komorowski and
+Tomczak-Jaegermann that a homogeneous space either is isomorphic to $\ell^2$ or
+has no unconditional basis \cite[Theorem~1.1 and Corollary~1.2]{Gowers2002},
+and with Theorem~\ref{thm:gowers-maurey}, this shows that every homogeneous
+Banach space is isomorphic to $\ell^2$, answering a question of Banach
+\cite[abstract and Section~1]{Gowers2002}.
+\end{theorem}
+
+\begin{proof}[Deduction of the homogeneous space theorem]
+\uses{def:hereditarily-indecomposable, def:unconditional-basis, thm:gowers-maurey}
+Let $X$ be homogeneous and not isomorphic to $\ell^2$. By the result of
+Komorowski and Tomczak-Jaegermann, $X$ and hence each of its subspaces has no
+unconditional basis, so by Theorem~\ref{thm:gowers-dichotomy} some subspace is
+hereditarily indecomposable; by homogeneity $X$ is hereditarily indecomposable,
+and then it is not isomorphic to its proper subspaces
+(Theorem~\ref{thm:gowers-maurey}), contradicting homogeneity
+\cite[Section~1]{Gowers2002}.
+\end{proof}

@@ -1,0 +1,111 @@
+\section{The classical spaces}\label{sec:classical-spaces}
+
+The sequence spaces $\ell^p$ and $c_0$, the spaces $L^p(\mu)$ of integrable
+functions and the spaces $C(K)$ of continuous functions are the basic examples
+of Banach spaces; most of the theory was developed to understand them. This
+entry defines them and records which of them are separable. Their duals are
+described in Section~\ref{sec:duality}, and their isomorphic structure in
+Sections~\ref{sec:unconditional-bases} and~\ref{sec:sequence-spaces-structure}.
+
+\begin{example}[Sequence spaces]\label{ex:sequence-spaces}
+\uses{def:normed-space}
+For $1\leq p<\infty$, $\ell^p$ is the space of scalar sequences $(a_i)_{i\geq1}$
+with $\|(a_i)\|_p=(\sum_i|a_i|^p)^{1/p}<\infty$, and $\ell^\infty$ the space of
+bounded sequences with $\|(a_i)\|_\infty=\sup_i|a_i|$; the spaces
+$c=\{(a_i):\lim_ia_i\text{ exists}\}$ and $c_0=\{(a_i):\lim_ia_i=0\}$ carry the
+norm of $\ell^\infty$ \cite[Examples~2.1.2 and~2.1.3]{Davidson2025}. These are
+Banach spaces, $c_0\subseteq c\subseteq\ell^\infty$ with $c_0$ closed in $c$ and
+$c$ closed in $\ell^\infty$, $\ell^2$ is a Hilbert space
+(Section~\ref{sec:hilbert-spaces}), and for $1\leq p\leq q\leq\infty$ one has
+$\ell^p\subseteq\ell^q$ with $\|x\|_q\leq\|x\|_p$; in particular
+$\ell^p\subseteq c_0$ for $p<\infty$ \cite[Section~11.3]{Brezis2011}. The
+\emph{unit vectors} $e_n=(0,\dots,0,1,0,\dots)$, with $1$ in the $n$-th
+place, lie in all these spaces. More generally, for a set $\Gamma$ one defines
+$\ell^p(\Gamma)$ and $c_0(\Gamma)$ in the same way, as the $\ell^p$ and $c_0$
+products of copies of the scalar field indexed by $\Gamma$
+\cite[p.~743]{NamiokaPhelps1975}.
+\end{example}
+
+\begin{theorem}[$L^p$ spaces]\label{thm:lp-spaces}
+\uses{def:normed-space}
+Let $(\Omega,\mathcal{M},\mu)$ be a measure space and $1\leq p\leq\infty$. The
+space $L^p(\mu)$ consists of the classes, modulo equality almost everywhere, of
+measurable functions $f$ with $\|f\|_p=(\int|f|^p\,d\mu)^{1/p}<\infty$ for
+$p<\infty$, and of essentially bounded measurable functions, with
+$\|f\|_\infty=\operatorname{ess\,sup}|f|$, for $p=\infty$
+\cite[Example~2.1.3]{Davidson2025}. Let $p'$ be the conjugate exponent,
+$1/p+1/p'=1$.
+\begin{enumerate}
+\item (H\"older's inequality) If $f\in L^p$ and $g\in L^{p'}$, then $fg\in L^1$
+  and $\int|fg|\leq\|f\|_p\|g\|_{p'}$ \cite[Theorem~4.6]{Brezis2011}.
+\item (Minkowski's inequality) $\|\cdot\|_p$ is a norm on $L^p$
+  \cite[Theorem~4.7]{Brezis2011}.
+\item (Fischer--Riesz) $L^p(\mu)$ is a Banach space
+  \cite[Theorem~4.8]{Brezis2011}.
+\end{enumerate}
+Brezis proves these for $\sigma$-finite measures, an assumption he notes is not
+essential \cite[Chapter~4, introduction]{Brezis2011}. Taking $\mu$ the counting
+measure on $\mathbb{N}$ gives the spaces $\ell^p$ \cite[Section~11.3]{Brezis2011}.
+\end{theorem}
+
+\begin{example}[Spaces of continuous functions]\label{ex:continuous-function-spaces}
+\uses{def:normed-space}
+For a compact Hausdorff space $K$, $C(K)$ is the space of continuous scalar
+functions on $K$ with $\|f\|_\infty=\sup_{x\in K}|f(x)|$; it is a Banach space,
+since uniform limits of continuous functions are continuous. For a locally
+compact Hausdorff space $X$, $C_0(X)$ is the space of continuous functions $f$
+such that $\{x:|f(x)|\geq\varepsilon\}$ is compact for every $\varepsilon>0$,
+again a Banach space for the supremum norm; the space $C_c(X)$ of continuous
+functions with compact support is dense in $C_0(X)$ but is not complete unless
+$X$ is compact. With $X=\mathbb{N}$ discrete, $C_0(\mathbb{N})=c_0$
+\cite[Examples~2.1.2 and~2.1.3]{Davidson2025}.
+\end{example}
+
+\begin{example}[Restriction of continuous functions]\label{ex:quotient-continuous-functions}
+\uses{prop:quotient-space, ex:continuous-function-spaces}
+Let $E$ be a closed subset of a compact Hausdorff space $X$, and
+$I(E)=\{f\in C(X):f|_E=0\}$. Then $I(E)$ is a closed subspace of $C(X)$, and
+$C(X)/I(E)$ is isometrically isomorphic to $C(E)$ via $h+I(E)\mapsto h|_E$;
+that this map is onto is Tietze's extension theorem
+\cite[Example~2.2.11]{Davidson2025}.
+\end{example}
+
+\begin{proposition}[Separability]\label{prop:separability-classical}
+\uses{ex:sequence-spaces, thm:lp-spaces, ex:continuous-function-spaces}
+\begin{enumerate}
+\item The spaces $c_0$, $c$ and $\ell^p$, $1\leq p<\infty$, are separable, and
+  $\ell^\infty$ is not \cite[Propositions~11.16 and~11.17]{Brezis2011}.
+\item If the $\sigma$-algebra of $(\Omega,\mathcal{M},\mu)$ is countably
+  generated, then $L^p(\mu)$ is separable for $1\leq p<\infty$; for example
+  $L^p(\Omega)$ for Borel sets $\Omega\subseteq\mathbb{R}^N$ with Lebesgue
+  measure \cite[Theorem~4.13 and the definition before it]{Brezis2011}.
+  $L^\infty(\Omega)$ is not separable unless $\Omega$ consists of finitely many
+  atoms \cite[Section~4.3, Remark~8]{Brezis2011}.
+\item For a compact Hausdorff space $K$, $C(K)$ is separable if and only if $K$
+  is metrizable \cite[Theorem~4.1.3]{AlbiacKalton2006}.
+\end{enumerate}
+A Banach space with an uncountable family of pairwise disjoint non-empty open
+sets is not separable \cite[Lemma~4.2]{Brezis2011}; this is how
+non-separability of $\ell^\infty$ and $L^\infty$ is usually seen.
+\end{proposition}
+
+\begin{theorem}[Classification of spaces of continuous functions]\label{thm:ck-classification}
+\uses{ex:continuous-function-spaces, prop:separability-classical}
+\begin{enumerate}
+\item (Banach--Stone) If $K$ and $L$ are compact Hausdorff spaces and $C(K)$ and
+  $C(L)$ are isometrically isomorphic, then $K$ and $L$ are homeomorphic. Albiac
+  and Kalton record that the theorem appears for metrizable $K$ and $L$ in
+  Banach's book of 1932 and was proved in general by Stone in 1937
+  \cite[Theorem~4.1.5 and the comment after it]{AlbiacKalton2006}.
+\item If $K$ is an infinite compact metric space, then $C(K)$ is isomorphic to
+  $C(K)\oplus\mathbb{R}$, hence to its hyperplanes
+  \cite[Proposition~4.4.1]{AlbiacKalton2006}.
+\item (Miljutin) If $K$ is an uncountable compact metric space, then $C(K)$ is
+  isomorphic to $C[0,1]$ \cite[Theorem~4.4.8]{AlbiacKalton2006}.
+\end{enumerate}
+So the isomorphism type of $C(K)$ does not determine $K$: for
+$K=[0,1]\cup\{2\}$ one has $C(K)\cong C[0,1]$
+\cite[Remark~4.4.2]{AlbiacKalton2006}. Also $L^\infty[0,1]$ is isomorphic to
+$\ell^\infty$ \cite[Theorem~4.3.10]{AlbiacKalton2006}. These results are stated
+in \cite{AlbiacKalton2006} for real scalars.
+\end{theorem}

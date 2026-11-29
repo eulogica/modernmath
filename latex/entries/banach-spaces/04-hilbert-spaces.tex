@@ -1,0 +1,124 @@
+\section{Hilbert spaces}\label{sec:hilbert-spaces}
+
+A Hilbert space is a Banach space whose norm comes from an inner product.
+Closed convex sets have nearest points, closed subspaces have orthogonal
+complements, every Hilbert space has an orthonormal basis, and every continuous
+linear functional is an inner product with a fixed vector. Hilbert spaces are
+classified up to isometry by the cardinality of an orthonormal basis; they are
+the spaces on which the operators of the part on C*-algebras act
+(Section~\ref{sec:about-cs}).
+
+\begin{definition}[Inner products and Hilbert spaces]\label{def:hilbert-space}
+\uses{def:normed-space}
+An \emph{inner product} on a vector space $V$ over $\mathbb{F}$ is a map
+$\langle\cdot,\cdot\rangle\colon V\times V\to\mathbb{F}$, linear in the first
+variable, with $\langle y,x\rangle=\overline{\langle x,y\rangle}$ and
+$\langle x,x\rangle>0$ for $x\neq0$; so it is conjugate linear in the second
+variable. Then $\|x\|=\langle x,x\rangle^{1/2}$ is a norm, the
+\emph{Cauchy--Schwarz inequality} $|\langle x,y\rangle|\leq\|x\|\,\|y\|$ holds,
+and a \emph{Hilbert space} is an inner product space complete for this norm.
+Examples are $\ell^2$, and $L^2(\mu)$ with
+$\langle f,g\rangle=\int f\bar g\,d\mu$ \cite[Example~2.1.5]{Davidson2025}.
+The inner product is recovered from the norm by the polarization identities
+$\langle x,y\rangle=\frac14\sum_{\varepsilon\in\{\pm1,\pm i\}}\varepsilon\|x+\varepsilon y\|^2$
+(complex case) and $\langle x,y\rangle=\frac12(\|x+y\|^2-\|x\|^2-\|y\|^2)$
+(real case) \cite[Section~2.3]{Davidson2025}, and the norm satisfies the
+\emph{parallelogram law}
+$\|\frac{a+b}{2}\|^2+\|\frac{a-b}{2}\|^2=\frac12(\|a\|^2+\|b\|^2)$
+\cite[Section~5.1]{Brezis2011}.
+\end{definition}
+
+\begin{theorem}[Projection onto a closed convex set]\label{thm:closed-convex-projection}
+\uses{def:hilbert-space}
+Let $K$ be a non-empty closed convex subset of a Hilbert space $H$. For every
+$f\in H$ there is a unique $u\in K$ with $\|f-u\|=\operatorname{dist}(f,K)$,
+and $u$ is characterized by $u\in K$ and
+$\operatorname{Re}\langle f-u,v-u\rangle\leq0$ for all $v\in K$. The map
+$P_K\colon f\mapsto u$ satisfies $\|P_Kf_1-P_Kf_2\|\leq\|f_1-f_2\|$. If $K=M$ is
+a closed subspace, $u=P_Mf$ is characterized by $u\in M$ and $f-u\perp M$, and
+$P_M$ is a linear operator, the \emph{orthogonal projection} onto $M$
+\cite[Theorem~5.2, Proposition~5.3, Corollary~5.4 and
+Proposition~11.26]{Brezis2011}.
+\end{theorem}
+
+\begin{proof}
+\uses{def:hilbert-space}
+For existence, let $v_n\in K$ with $d_n=\|f-v_n\|\to d=\operatorname{dist}(f,K)$.
+The parallelogram law applied to $f-v_n$ and $f-v_m$, together with
+$(v_n+v_m)/2\in K$, gives
+$\|(v_n-v_m)/2\|^2\leq\frac12(d_n^2+d_m^2)-d^2$, so $(v_n)$ is Cauchy and its
+limit is a nearest point. Comparing $u$ with the points $(1-t)u+tw$, $w\in K$,
+$t\to0$, gives the variational inequality, and adding the inequalities for two
+nearest points shows uniqueness
+\cite[proof of Theorem~5.2]{Brezis2011}.
+\end{proof}
+
+\begin{definition}[Orthonormal sets and bases]\label{def:orthonormal-basis}
+\uses{def:hilbert-space}
+Vectors $x,y$ of an inner product space are \emph{orthogonal}, $x\perp y$, if
+$\langle x,y\rangle=0$, and $S^\perp=\{x:x\perp y\text{ for all }y\in S\}$. A
+family $\{e_\alpha:\alpha\in A\}$ is \emph{orthonormal} if
+$\langle e_\alpha,e_\beta\rangle=\delta_{\alpha\beta}$, and an
+\emph{orthonormal basis} of a Hilbert space $H$ is an orthonormal family whose
+closed linear span is $H$ \cite[Definitions~2.3.1 and~2.3.4]{Davidson2025}. A
+sum $\sum_{\alpha\in A}x_\alpha$ converges \emph{unconditionally} if the net of
+finite partial sums, indexed by the finite subsets of $A$, converges
+\cite[Definition~2.3.2]{Davidson2025}.
+\end{definition}
+
+\begin{theorem}\label{thm:orthonormal-sets}
+\uses{def:orthonormal-basis}
+Let $\{e_\alpha:\alpha\in A\}$ be an orthonormal family in a Hilbert space $H$
+and $M$ its closed linear span.
+\begin{enumerate}
+\item (Bessel's inequality) $\sum_\alpha|\langle x,e_\alpha\rangle|^2\leq\|x\|^2$
+  for $x\in H$.
+\item If $\sum_\alpha|a_\alpha|^2<\infty$, then $\sum_\alpha a_\alpha e_\alpha$
+  converges unconditionally to a vector $x$ with
+  $\|x\|^2=\sum_\alpha|a_\alpha|^2$ and $\langle x,e_\alpha\rangle=a_\alpha$.
+\item $Px=\sum_\alpha\langle x,e_\alpha\rangle e_\alpha$ is the orthogonal
+  projection onto $M$, $\ker P=M^\perp$ and $H=M+M^\perp$.
+\item (Parseval's identity) $\|y\|^2=\sum_\alpha|\langle y,e_\alpha\rangle|^2$
+  for $y\in M$.
+\end{enumerate}
+\cite[Theorem~2.3.3]{Davidson2025}. Every Hilbert space has an orthonormal
+basis, by Zorn's lemma \cite[Proposition~2.3.5]{Davidson2025}; a separable
+one has a countable orthonormal basis, obtained by the Gram--Schmidt process
+\cite[Theorem~5.11]{Brezis2011}. If $(e_n)$ is an orthonormal basis, then
+$u=\sum_n\langle u,e_n\rangle e_n$ for every $u\in H$, and every square
+summable sequence of coefficients occurs \cite[Corollary~5.10]{Brezis2011}.
+\end{theorem}
+
+\begin{theorem}[Riesz--Fr\'echet representation theorem]\label{thm:riesz-frechet}
+\uses{thm:orthonormal-sets, def:operator-norm}
+For every $f\in H^*$ there is a unique $y\in H$ with $f(x)=\langle x,y\rangle$
+for all $x\in H$, and $\|y\|=\|f\|$. The map $f\mapsto y$ is a conjugate
+linear isometry of $H^*$ onto $H$, and $H^*$ is a Hilbert space for the
+transported inner product \cite[Theorem~2.3.6]{Davidson2025},
+\cite[Theorem~5.5 and Proposition~11.27]{Brezis2011}.
+\end{theorem}
+
+\begin{proposition}[Dimension]\label{prop:hilbert-dimension}
+\uses{thm:orthonormal-sets}
+All orthonormal bases of a Hilbert space $H$ have the same cardinality, the
+\emph{dimension} of $H$, and two Hilbert spaces are isometrically isomorphic,
+that is, \emph{unitarily equivalent}, if and only if they have the same
+dimension \cite[Definition~2.3.7, Propositions~2.3.8 and~2.3.9,
+Definition~2.3.11]{Davidson2025}. In particular every separable
+infinite-dimensional Hilbert space is isometric to $\ell^2$
+\cite[Section~5.4, Remark~10]{Brezis2011}. For Hilbert spaces $H$ and $K$, the
+direct sum $H\oplus_2K$ is a Hilbert space in which $H$ and $K$ are orthogonal
+complements \cite[Remark~2.3.10]{Davidson2025}.
+\end{proposition}
+
+\begin{remark}[Recognising Hilbert spaces]\label{rem:hilbert-characterisations}
+\uses{def:hilbert-space}
+A norm that satisfies the parallelogram law comes from an inner product
+(Fr\'echet--von Neumann--Jordan). A Banach space in which every closed subspace
+has a closed complement (Definition~\ref{def:complemented-subspace}) is
+isomorphic to a Hilbert space; this theorem of Lindenstrauss and Tzafriri shows
+that every Banach space not isomorphic to a Hilbert space has uncomplemented
+closed subspaces \cite[Comments on Chapter~5, item~1, Theorems~5.12 and~5.15]{Brezis2011},
+\cite[Theorem~12.4.4]{AlbiacKalton2006}. Both attributions are those of the
+cited books.
+\end{remark}

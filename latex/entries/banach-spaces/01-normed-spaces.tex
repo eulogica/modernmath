@@ -1,0 +1,98 @@
+\section{Normed spaces, Banach spaces and operators}\label{sec:normed-spaces}
+
+A Banach space is a vector space with a complete norm. The continuous linear
+maps between normed spaces are the bounded ones; with the operator norm they
+form a normed space, complete when the target is complete. Closed subspaces,
+quotients by closed subspaces and finite direct sums of Banach spaces are
+Banach spaces, and two norms are equivalent when the identity map is an
+isomorphism between them.
+
+\begin{definition}[Normed and Banach spaces]\label{def:normed-space}
+A \emph{norm} on a vector space $V$ over $\mathbb{F}\in\{\mathbb{R},\mathbb{C}\}$
+is a function $\|\cdot\|\colon V\to[0,\infty)$ such that $\|x\|=0$ only for
+$x=0$, $\|\lambda x\|=|\lambda|\,\|x\|$ and $\|x+y\|\leq\|x\|+\|y\|$ for all
+$x,y\in V$ and $\lambda\in\mathbb{F}$. A \emph{normed space} is a vector space
+with a norm, a metric space for $d(x,y)=\|x-y\|$, and a \emph{Banach space} is
+a normed space that is complete for this metric
+\cite[Definition~2.1.1]{Davidson2025}. A closed subspace of a Banach space is a
+Banach space \cite[Section~2.2]{Davidson2025}. The closed and the open unit
+balls of $X$ are $B_X=\{x:\|x\|\leq1\}$ and $\{x:\|x\|<1\}$.
+\end{definition}
+
+\begin{proposition}\label{prop:bounded-operators}
+\uses{def:normed-space}
+For a linear map $T\colon X\to Y$ between normed spaces the following are
+equivalent: $\|T\|=\sup_{\|x\|\leq1}\|Tx\|$ is finite ($T$ is
+\emph{bounded}); $T$ is Lipschitz; $T$ is continuous; $T$ is continuous at
+$0$ \cite[Proposition~2.2.1]{Davidson2025}.
+\end{proposition}
+
+\begin{proof}
+\uses{def:normed-space}
+If $T$ is bounded, then $\|Tx_1-Tx_2\|\leq\|T\|\,\|x_1-x_2\|$. If $T$ is not
+bounded, there are $x_n$ with $\|x_n\|\leq1$ and $\|Tx_n\|>n^2$; then
+$x_n/n\to0$ while $\|T(x_n/n)\|\to\infty$, so $T$ is not continuous at $0$
+\cite[proof of Proposition~2.2.1]{Davidson2025}.
+\end{proof}
+
+\begin{definition}[Operators and dual spaces]\label{def:operator-norm}
+\uses{prop:bounded-operators}
+For normed spaces $X$ and $Y$, $B(X,Y)$ is the space of bounded linear maps,
+or \emph{operators}, from $X$ to $Y$, with the norm
+$\|T\|=\sup_{\|x\|\leq1}\|Tx\|$, and $B(X)=B(X,X)$. The \emph{dual space} of
+$X$ is $X^*=B(X,\mathbb{F})$; its elements are the continuous linear
+functionals on $X$ \cite[Definition~2.2.2]{Davidson2025}. We write $f(x)$ or
+$\langle f,x\rangle$ for the value of $f\in X^*$ at $x\in X$
+\cite[Section~1.1]{Brezis2011}.
+\end{definition}
+
+\begin{proposition}\label{prop:operator-space-complete}
+\uses{def:operator-norm}
+If $X$ is a normed space and $Y$ a Banach space, then $B(X,Y)$ is a Banach
+space. In particular the dual space $X^*$ of every normed space is a Banach
+space \cite[Proposition~2.2.3]{Davidson2025}, \cite[Section~1.1]{Brezis2011}.
+\end{proposition}
+
+\begin{proof}
+\uses{def:operator-norm}
+If $(T_n)$ is Cauchy in $B(X,Y)$, then $(T_nx)$ is Cauchy in $Y$ for every
+$x$, and $Tx=\lim_nT_nx$ defines a linear map. Given $\varepsilon>0$ choose
+$N$ with $\|T_m-T_n\|<\varepsilon$ for $m>n\geq N$; letting $m\to\infty$ gives
+$\|Tx-T_nx\|\leq\varepsilon$ for $\|x\|\leq1$ and $n\geq N$, so $T$ is bounded
+and $\|T-T_n\|\to0$ \cite[proof of Proposition~2.2.3]{Davidson2025}.
+\end{proof}
+
+\begin{definition}[Equivalent norms, isomorphisms and isometries]\label{def:equivalent-norms}
+\uses{def:operator-norm}
+Two norms $\|\cdot\|_1$ and $\|\cdot\|_2$ on a vector space are
+\emph{equivalent} if $C_1\|x\|_2\leq\|x\|_1\leq C_2\|x\|_2$ for some constants
+$0<C_1\leq C_2$; equivalently, the identity map is continuous in both
+directions. Equivalent norms define the same topology and the same Cauchy
+sequences \cite[Definition~2.2.14 and Remark~2.2.15]{Davidson2025}. An
+\emph{isomorphism} of normed spaces is a linear bijection $T$ such that $T$
+and $T^{-1}$ are bounded, and $X$ and $Y$ are \emph{isomorphic}, $X\cong Y$,
+if there is one; a linear map $T$ is an \emph{isometry} if $\|Tx\|=\|x\|$ for
+all $x$ \cite[Sections~1.3 and~3.5]{Brezis2011}, \cite[Section~2.4]{Davidson2025},
+\cite[Section~1.3]{AlbiacKalton2006}.
+An \emph{embedding} is an isomorphism onto a closed subspace, and $X$
+\emph{contains} $Y$ if $X$ has a closed subspace isomorphic to $Y$.
+\end{definition}
+
+\begin{proposition}[Quotient spaces]\label{prop:quotient-space}
+\uses{def:operator-norm}
+Let $M$ be a closed subspace of a Banach space $X$. Then
+$\|x+M\|=\inf\{\|x-m\|:m\in M\}$ is a norm on $X/M$, and $X/M$ is a Banach
+space. The \emph{quotient map} $Q\colon X\to X/M$, $Qx=x+M$, is a bounded
+surjection with kernel $M$, and $\|Q\|=1$ if $M\neq X$
+\cite[Definition~2.2.8, Propositions~2.2.9 and~2.2.10]{Davidson2025}.
+\end{proposition}
+
+\begin{proposition}[Direct sums]\label{prop:direct-sums-banach}
+\uses{def:normed-space}
+For Banach spaces $X$ and $Y$ and $1\leq p\leq\infty$, the direct sum
+$X\oplus_pY$, with $\|(x,y)\|_p=(\|x\|^p+\|y\|^p)^{1/p}$ for $p<\infty$ and
+$\|(x,y)\|_\infty=\max\{\|x\|,\|y\|\}$, is a Banach space, and
+$\|(x,y)\|_\infty\leq\|(x,y)\|_p\leq\|(x,y)\|_1\leq2\|(x,y)\|_\infty$; so all
+these norms are equivalent
+\cite[Definition~2.2.12 and Proposition~2.2.13]{Davidson2025}.
+\end{proposition}
