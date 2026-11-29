@@ -44,6 +44,13 @@ jobs:
       - name: Write formal/data/mathlib-lean.json
         run: python3 formal/tools/lean_data.py output
 
+      - name: Print the data (the same file as in the artifact)
+        if: always()
+        run: |
+          echo '-----BEGIN MATHLIB-LEAN-----'
+          cat formal/data/mathlib-lean.json
+          echo '-----END MATHLIB-LEAN-----'
+
       - uses: actions/upload-artifact@v4
         if: always()
         with:
