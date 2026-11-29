@@ -157,6 +157,7 @@ def plain(tex):
     s = re.sub(r"\\([A-Za-z]+)", lambda k: SYMBOLS.get(k.group(1), k.group(1)), s)
     s = s.replace("{", "").replace("}", "").replace("\\", "").replace("'", "’")
     s = re.sub(r"\(\s*\)", "", re.sub(r"\s+", " ", s))
+    s = re.sub(r" ([,;.:])", r"\1", s)
     return s.strip().rstrip(",;").strip()
 
 

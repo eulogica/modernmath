@@ -118,6 +118,7 @@ img.emblem{width:auto;height:auto;max-width:100%;max-height:200px;margin:.4em 1e
 .status-badge.st-published{background:#9ccc65;color:#1b3a0e}
 .status-badge.st-preprint{background:#f57c00;color:#1f1300}
 .status-line{margin:.5em 0 .9em}.status-line .status-badge{margin-left:0;margin-right:.5em}
+div[class$=_thmheading]>.status-badge,div[class$=_thmheading]>.tag-badge{align-self:flex-start;flex:none;white-space:nowrap;margin-top:.15em}
 .graph-legend i.st-certified{border:2.5px solid #2e7d32;background:#fff}
 .graph-legend i.st-published{border:2.5px solid #9ccc65;background:#fff}
 .graph-legend i.st-preprint{border:2.5px solid #f57c00;background:#fff}
@@ -256,6 +257,7 @@ def describe(el):
             span = el.find("span", class_=lambda c: c and c.endswith(suffix))
             return " ".join(span.get_text(" ").split()) if span else ""
         title = re.sub(r"\s*\[\s*\d+(\s*,\s*\d+)*\s*\]", "", part("_thmtitle")).strip()
+        title = re.sub(r"\s+([,;.:])", r"\1", title)
         return part("_thmcaption"), part("_thmlabel"), title
     text = " ".join(el.get_text(" ").split())
     m = re.match(r"(\d+(?:\.\d+)*)\s+(.*)", text)
