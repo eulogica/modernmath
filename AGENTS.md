@@ -68,6 +68,12 @@ and give it the next free block.
    publisher, MathSciNet, zbMATH or arXiv. Give a DOI only if you confirmed it.
    Put it in the part's `references/<part>.bib`, or in `references/shared.bib`
    when another part cites the same work; a key is defined in one file only.
+   A work a part needs but whose full text cannot be read through the Zotero
+   connector (no file, a DjVu file, a PDF that Zotero has not indexed, or an
+   incomplete scan) goes in `ledger/modernmath.bib`, the single ledger of
+   missing sources (biblatex, with its status in `keywords` and the Zotero
+   records in `annotation`; see the header of the file). Nothing cites its
+   keys. Remove an entry as soon as its full text is readable in Zotero.
 3. **Keep the two versions in sync** while both exist: the same entry, the same
    statements, the same wording.
 4. Language: British English ("neighbourhood", "colouring", "encyclopaedia").
