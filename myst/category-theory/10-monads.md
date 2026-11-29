@@ -43,7 +43,7 @@ is the naturality of $\epsilon$ applied to the components of $\epsilon$
 :::{prf:definition} Eilenberg–Moore category
 :label: def-eilenberg-moore
 
-Let $(T,\eta,\mu)$ be a monad on $\mathcal{C}$. A \emph{$T$-algebra} is a pair
+Let $(T,\eta,\mu)$ be a monad on $\mathcal{C}$. A *$T$-algebra* is a pair
 $(A,a)$ of an object $A$ and a morphism $a\colon TA\to A$ with $a\eta_A=1_A$
 and $a\circ Ta=a\circ\mu_A$, and a morphism of $T$-algebras $f\colon(A,a)\to
 (B,b)$ is a morphism $f\colon A\to B$ with $f a=b\circ Tf$. The $T$-algebras
@@ -97,9 +97,9 @@ $h\colon y\to z$, $s\colon z\to y$ and $t\colon y\to x$ with $hf=hg$,
 $hs=1_z$, $gt=1_y$ and $ft=sh$; then $h$ is a coequaliser of $f$ and $g$, and
 every functor preserves this coequaliser (Definition 5.4.5 and
 Lemma 5.4.6 of {cite}`Riehl2016`). For a functor $U\colon\mathcal{D}\to\mathcal{C}$, a
-\emph{$U$-split pair} is a pair $f,g\colon x\to y$ in $\mathcal{D}$ whose image
-under $U$ extends to a split coequaliser in $\mathcal{C}$, and $U$ \emph{creates
-coequalisers of $U$-split pairs} if every such pair has a coequaliser in
+*$U$-split pair* is a pair $f,g\colon x\to y$ in $\mathcal{D}$ whose image
+under $U$ extends to a split coequaliser in $\mathcal{C}$, and $U$ *creates
+coequalisers of $U$-split pairs* if every such pair has a coequaliser in
 $\mathcal{D}$ that $U$ sends to a coequaliser isomorphic to the given split
 one, and every fork in $\mathcal{D}$ over such a split coequaliser is a
 coequaliser (Definition 5.4.8 of {cite}`Riehl2016`).
