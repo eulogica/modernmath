@@ -27,14 +27,18 @@ import formal  # noqa: E402
 KEYWORDS = ("theorem", "lemma", "def", "abbrev", "instance", "structure", "class",
             "inductive", "irreducible_def", "opaque", "alias")
 DECL = re.compile(
-    r"^(?:@\[.*?\]\s*)*(?:(?:private|protected|noncomputable|partial|unsafe|nonrec|scoped)\s+)*"
+    r"^(?:@\[.*?\]\s*)*(?P<mods>(?:(?:private|public|protected|noncomputable|partial|unsafe|nonrec|scoped)\s+)*)"
     r"(?P<kw>" + "|".join(KEYWORDS) + r")\s+(?:\(priority\s*:=\s*[^)]*\)\s+)?(?P<name>[^\s:({\[⦃]+)")
-SCOPE = re.compile(r"^(namespace|section|end|noncomputable section)\b\s*(\S*)")
+SCOPE = re.compile(r"^(?:@\[.*?\]\s*)*(namespace|end|(?:public |noncomputable |public noncomputable )*section)\b\s*(\S*)")
 
 
 def declarations(path):
-    """(full name, kind, line index) of every named declaration of a Lean file."""
+    """(full name, kind, line index, exported) of every named declaration of a Lean file.
+    In a file of the module system (one that starts with `module`), a declaration is
+    exported, that is visible to other files and in the documentation, only inside a
+    `public section` or when marked `public`."""
     lines = path.read_text().splitlines()
+    is_module = any(l.strip() == "module" for l in lines[:20])
     stack, out, in_comment = [], [], False
     for i, line in enumerate(lines):
         s = line.strip()
@@ -50,8 +54,8 @@ def declarations(path):
             what, name = m.groups()
             if what == "namespace":
                 stack.append(("ns", name))
-            elif what in ("section", "noncomputable section"):
-                stack.append(("sec", name))
+            elif what.endswith("section"):
+                stack.append(("pub" if "public" in what else "sec", name))
             elif stack:
                 stack.pop()
             continue
@@ -64,7 +68,10 @@ def declarations(path):
         else:
             ns = ".".join(n for kind, n in stack if kind == "ns" and n)
             full = f"{ns}.{name}" if ns else name
-        out.append((full, m.group("kw"), i))
+        mods = m.group("mods").split()
+        exported = (not is_module or "public" in mods or any(k == "pub" for k, _ in stack)) \
+            and "private" not in mods
+        out.append((full, m.group("kw"), i, exported))
     return lines, out
 
 
@@ -162,7 +169,7 @@ def main():
     found = {}
     for rel in sorted(files):
         lines, decls = declarations(repo / rel)
-        for full, kind, i in decls:
+        for full, kind, i, exported in decls:
             if full in wanted and full not in found:
                 doc, stmt, end, attrs = excerpt(lines, i)
                 copyright_, authors = header(lines)
@@ -177,6 +184,8 @@ def main():
                     found[full]["wikidata"] = wd
                 if st:
                     found[full]["stacks"] = st
+                if not exported:
+                    found[full]["exported"] = False
     missing = [w for w in wanted if w not in found]
     out = dict(source=name, commit=src["commit"],
                note=f"Excerpts of {src['name']} ({src['repository']}), {src['licence']}; "

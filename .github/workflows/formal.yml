@@ -45,6 +45,7 @@ jobs:
         run: python3 formal/tools/lean_data.py output
 
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: mathlib-lean
           path: |

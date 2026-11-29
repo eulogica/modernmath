@@ -50,8 +50,12 @@ def main():
                     problems.append(f"{where}: the note refers to {ref}, which is not a label")
             if sources[l["source"]].get("kind") == "lean":
                 for d in l["decls"]:
-                    if d not in data.get(l["source"], {}).get("declarations", {}):
+                    info = data.get(l["source"], {}).get("declarations", {}).get(d)
+                    if info is None:
                         problems.append(f"{where}: {d} was not located; run formal/tools/locate.py")
+                    elif info.get("exported") is False:
+                        problems.append(f"{where}: {d} is private to its file (module system), so "
+                                        "readers cannot see it; link an exported declaration")
     for p in problems:
         print(p)
     if problems:

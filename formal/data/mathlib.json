@@ -312,17 +312,6 @@
    "copyright": "2019 Sébastien Gouëzel",
    "authors": "Sébastien Gouëzel"
   },
-  "LittleWedderburn.center_eq_top": {
-   "file": "Mathlib/RingTheory/LittleWedderburn.lean",
-   "module": "Mathlib.RingTheory.LittleWedderburn",
-   "line": 144,
-   "end": 157,
-   "kind": "theorem",
-   "doc": "",
-   "statement": "theorem center_eq_top [Finite D] : Subring.center D = ⊤",
-   "copyright": "2021 Johan Commelin",
-   "authors": "Johan Commelin, Eric Rodriguez"
-  },
   "MonoidAlgebra.Submodule.exists_isCompl": {
    "file": "Mathlib/RepresentationTheory/Maschke.lean",
    "module": "Mathlib.RepresentationTheory.Maschke",

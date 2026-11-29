@@ -46,9 +46,9 @@ thm:jacobson-density:
     checked: 2026-11-29
 
 thm:wedderburn-little:
-  - decl: [littleWedderburn, LittleWedderburn.center_eq_top]
+  - decl: littleWedderburn
     match: same
     note: >-
-      littleWedderburn makes every finite division ring a field;
-      LittleWedderburn.center_eq_top says that its centre is everything.
+      As an instance: every finite division ring is a field, with the same
+      ring structure.
     checked: 2026-11-29
