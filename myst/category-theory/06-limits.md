@@ -53,7 +53,7 @@ the diagrams with finitely many morphisms.
 1. An *equaliser* of a pair of morphisms $f,g\colon A\to B$ is a
    limit of the diagram they form: a morphism $h\colon E\to A$ with $fh=gh$
    through which every $a$ with $fa=ga$ factors uniquely; it is a monomorphism
-   (Definition 3.1.13 and Exercise 3.1.vi of {cite}`Riehl2016`).
+   (Definition 3.1.13 and Exercise 3.1\.vi of {cite}`Riehl2016`).
 1. A *pullback* of $f\colon B\to A$ and $g\colon C\to A$ is a limit of
    the diagram $B\to A\leftarrow C$, a universal commutative square, written
    $B\times_AC$; the pullback of a morphism $f$ along itself is its

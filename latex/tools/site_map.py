@@ -436,7 +436,7 @@ def map_data(src, version):
             current = False
             continue
         if e["file"] in starts:
-            strands.append(dict(title=starts[e["file"]], entries=[]))
+            strands.append(dict(title=starts[e["file"]], entries=[], part=layout.part_of(e["file"])))
             current = True
         if strands and current:
             strands[-1]["entries"].append(e["n"])
@@ -486,7 +486,20 @@ def map_data(src, version):
                     mains=sum(1 for l in main if st[l]["section"] == e["n"]),
                     statements=sum(1 for s in src["statements"] if s["section"] == e["n"]))
                for e in src["entries"] if e["n"] in strand_of]
-    return dict(strands=strands, entries=entries, entryEdges=transitive_reduction(eedges),
+    # The parts, in order, with their strands and introductions; a part rests on another
+    # when a statement or proof of one of its entries uses a statement of the other.
+    slugs = [slug for slug, _, _ in layout.PARTS if any(s["part"] == slug for s in strands)]
+    for s in strands:
+        s["part"] = slugs.index(s["part"])
+    intro = {layout.part_of(e["file"]): e for e in src["entries"] if e["file"].endswith("/00-about")}
+    parts = [dict(title=layout.PART_TITLE[slug], href=href(intro[slug]) if slug in intro else "",
+                  strands=[i for i, s in enumerate(strands) if s["part"] == k])
+             for k, slug in enumerate(slugs)]
+    part_of_entry = {n: strands[i]["part"] for n, i in strand_of.items()}
+    pedges = sorted({(part_of_entry[a], part_of_entry[b]) for a, b in eedges
+                     if part_of_entry[a] != part_of_entry[b]})
+    return dict(parts=parts, partEdges=[list(e) for e in pedges],
+                strands=strands, entries=entries, entryEdges=sorted(reduce_edges(eedges)),
                 nodes=nodes, edges=induced(results, pred), edgesWithDefs=induced(with_defs, pred),
                 proofTree="proof-tree/" if version == "myst" else "../proof-tree/",
                 version=version)

@@ -1,5 +1,5 @@
-// Map of the encyclopaedia: the entries by strand, and for each strand a map of its
-// results. Both versions use this module on their front page: the MyST version through
+// Map of the encyclopaedia: its parts and what each rests on; for each part, its
+// entries by strand; and for each strand, a map of its results. Both versions use this module on their front page: the MyST version through
 // the anywidget directive (myst/tools/site_map.py writes it into index.md at build
 // time), the LaTeX version through a module script (latex/tools/postprocess.py). The
 // data come from latex/tools/site_map.py.
@@ -19,6 +19,21 @@ const CSS = `
   border-bottom:3px solid transparent;padding:.5rem 0 .45rem;cursor:pointer}
 .em-tabs button[aria-pressed=true]{color:var(--ink);border-bottom-color:var(--main)}
 .em-tabs button:hover{color:var(--ink)}
+.em-tabs.sub{gap:.1rem 1rem;margin-top:-.2rem}.em-tabs.sub:empty{display:none}
+.em-tabs.sub button{font-weight:500;font-size:13.5px;padding:.4rem 0 .35rem}
+.em-parts{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:.75rem;padding:.75rem}
+.em-part{border:1px solid var(--box-line);border-radius:6px;background:var(--box);padding:.6rem .8rem .65rem;
+  display:flex;flex-direction:column;gap:.3rem;font-size:13.5px;line-height:1.4}
+.em-part h4{margin:0;font-size:15px;line-height:1.3}
+.em-part button{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;text-align:left;cursor:pointer}
+.em-part h4 button{font-weight:700;color:var(--ink)}.em-part h4 button:hover{color:var(--main)}
+.em-part .meta{color:var(--soft);margin:0}
+.em-part ul{margin:0;padding-left:1.05em}.em-part li{margin:.05rem 0}
+.em-part li button{color:var(--dep);vertical-align:top}.em-part li button:hover{text-decoration:underline}
+.em-part a{color:var(--dep)}
+.em-part.on{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.em-part.dep{border-color:var(--dep);background:var(--dep-wash)}.em-part.use{border-color:var(--use);background:var(--use-wash)}
+.em-part.em-dim{opacity:.45}
 .em button:focus-visible,.em a:focus-visible,.em input:focus-visible{outline:2px solid var(--dep);outline-offset:2px}
 .em-controls{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;align-items:center;min-height:2rem;color:var(--soft);font-size:14px}
 .em-controls label{display:inline-flex;gap:.4rem;align-items:center;cursor:pointer}
@@ -137,6 +152,11 @@ function longestPathLayers(ids, preds) {
   return layer;
 }
 
+function add(map, key, value) {
+  if (!map.has(key)) map.set(key, new Set());
+  map.get(key).add(value);
+}
+
 export default {
   render({ model, el: host }) {
     const D = model.get("data");
@@ -145,7 +165,8 @@ export default {
     root.className = "em";
     root.innerHTML = `<style>${CSS}</style>
       <p class="em-intro"></p>
-      <div class="em-tabs"></div>
+      <div class="em-tabs top" role="group" aria-label="Parts"></div>
+      <div class="em-tabs sub" role="group" aria-label="Strands of the part"></div>
       <div class="em-controls"></div>
       <div class="em-scroll" tabindex="0"></div>
       <p class="em-info" aria-live="polite"></p>
@@ -162,40 +183,64 @@ export default {
     const entries = new Map(D.entries.map(e => [e.n, e]));
     const nodes = new Map(D.nodes.map(n => [n.id, n]));
     const strandOf = n => entries.get(n.entry).strand;
-    const proofStrand = D.strands.findIndex(s => s.title === "Proofs");
-    // The Proofs entries' results are shown with the strand before them.
-    const viewStrand = n => (strandOf(n) === proofStrand ? proofStrand - 1 : strandOf(n));
+    const partOfEntry = n => D.strands[entries.get(n).strand].part;
+    // A strand whose title starts with "Proofs" holds the proofs of its part: it has no
+    // map of its own, and its results are shown with the strand before it.
+    const isProofs = i => D.strands[i].title.startsWith("Proofs");
+    const shownWith = i => (isProofs(i) && i > 0 && D.strands[i - 1].part === D.strands[i].part ? i - 1 : i);
+    const viewStrand = n => shownWith(strandOf(n));
     const label = n => `${n.kind} ${n.num}`;
-    const views = [{ id: "overview", title: "Overview" }].concat(
-      D.strands.map((s, i) => ({ id: "s" + i, title: s.title, strand: i })).filter(v => v.strand !== proofStrand));
-    let current = "overview", showDefs = false, selected = null;
+    const partName = i => esc(D.parts[i].title);
+    const partNames = set => {
+      const names = [...(set || [])].sort((x, y) => x - y).map(partName);
+      return names.length > 1 ? names.slice(0, -1).join(", ") + " and " + names[names.length - 1] : names.join("");
+    };
+    // Part p rests on part q when an entry of p uses a statement of an entry of q.
+    const restsOn = new Map(), usedBy = new Map();
+    for (const [a, b] of D.partEdges) { add(restsOn, b, a); add(usedBy, a, b); }
+    let view = { kind: "parts" }, showDefs = false, subPart = null;
 
-    const tabs = $(".em-tabs");
-    for (const v of views) {
+    const top = $(".em-tabs.top"), sub = $(".em-tabs.sub");
+    function tab(parent, id, text, go) {
       const b = document.createElement("button");
       b.type = "button";
-      b.textContent = v.title;
-      b.dataset.view = v.id;
-      b.addEventListener("click", () => show(v.id));
-      tabs.appendChild(b);
+      b.textContent = text;
+      b.dataset.view = id;
+      b.addEventListener("click", go);
+      parent.appendChild(b);
     }
+    tab(top, "all", "All parts", () => show({ kind: "parts" }));
+    D.parts.forEach((p, i) => tab(top, "p" + i, p.title, () => show({ kind: "part", part: i })));
 
-    function show(id) {
-      current = id;
-      selected = null;
-      for (const b of tabs.children) b.setAttribute("aria-pressed", String(b.dataset.view === id));
-      const v = views.find(x => x.id === id);
-      if (v.id === "overview") overview(); else strand(v);
+    const partOfView = v => (v.kind === "parts" ? null : v.kind === "part" ? v.part : D.strands[v.strand].part);
+    // focus: move the keyboard focus to the chosen tab (after a click in the map itself).
+    function show(v, focus = false) {
+      view = v;
+      const pi = partOfView(v);
+      if (pi !== subPart) {
+        sub.replaceChildren();
+        if (pi !== null) {
+          tab(sub, "o", "Overview", () => show({ kind: "part", part: pi }));
+          for (const s of D.parts[pi].strands)
+            if (!isProofs(s)) tab(sub, "s" + s, D.strands[s].title, () => show({ kind: "strand", strand: s }));
+        }
+        subPart = pi;
+      }
+      for (const b of top.children) b.setAttribute("aria-pressed", String(b.dataset.view === (pi === null ? "all" : "p" + pi)));
+      const here = v.kind === "part" ? "o" : v.kind === "strand" ? "s" + v.strand : "";
+      for (const b of sub.children) b.setAttribute("aria-pressed", String(b.dataset.view === here));
+      if (v.kind === "parts") parts(); else if (v.kind === "part") part(v.part); else strand(v.strand);
+      if (focus) [...top.children, ...sub.children].filter(b => b.getAttribute("aria-pressed") === "true").pop()?.focus();
     }
 
     // Highlighting: what the hovered or focused box rests on (blue) and what uses it (red).
-    function wire(svg, preds, succs, describe) {
-      const boxes = new Map([...svg.querySelectorAll(".em-n")].map(g => [g.dataset.id, g]));
-      const edges = [...svg.querySelectorAll(".em-e")];
+    function wire(box, preds, succs, describe) {
+      const boxes = new Map([...box.querySelectorAll(".em-n")].map(g => [g.dataset.id, g]));
+      const edges = [...box.querySelectorAll(".em-e")];
       const clear = () => {
         for (const g of boxes.values()) g.classList.remove("on", "dep", "use", "em-dim");
         for (const e of edges) e.classList.remove("dep", "use", "em-dim");
-        for (const a of svg.querySelectorAll(".em-a")) a.classList.remove("dep", "use", "em-dim");
+        for (const a of box.querySelectorAll(".em-a")) a.classList.remove("dep", "use", "em-dim");
       };
       const light = id => {
         clear();
@@ -215,17 +260,18 @@ export default {
       };
       for (const [id, g] of boxes) {
         g.addEventListener("mouseenter", () => light(id));
-        g.addEventListener("focus", () => light(id));
+        g.addEventListener("focusin", () => light(id));
         g.addEventListener("mouseleave", () => { clear(); restore(); });
-        g.addEventListener("blur", () => { clear(); restore(); });
+        g.addEventListener("focusout", () => { clear(); restore(); });
       }
     }
 
-    function restore() {
-      $(".em-info").innerHTML = current === "overview"
-        ? "Hover over or focus an entry to see the entries it rests on (blue) and those that rest on it (red). Click to open it; click a strand's name to see its results."
-        : "Hover over or focus a statement to see what it rests on (blue) and what uses it (red). Click to open it.";
-    }
+    const HINT = {
+      parts: "Hover over or focus a part to see the parts it rests on (blue) and those that rest on it (red). Click the name of a part to see its entries, or the name of a strand to see its results.",
+      part: "Hover over or focus an entry to see the entries it rests on (blue) and those that rest on it (red). Click to open it; click a strand's name to see its results.",
+      strand: "Hover over or focus a statement to see what it rests on (blue) and what uses it (red). Click to open it.",
+    };
+    function restore() { $(".em-info").innerHTML = HINT[view.kind]; }
 
     // how: "down" (bottom to top), "right" or "left" (side to side), "bulge" (right side to right side).
     function arrow(svg, x1, y1, x2, y2, s, t, how = "down") {
@@ -256,56 +302,108 @@ export default {
 
     function legend(html) { $(".em-legend").innerHTML = html; }
 
-    // ----- Overview: one column per strand, the entries in order, arrows between entries.
-    function overview() {
-      $(".em-intro").innerHTML = "The entries of the encyclopaedia, by strand. An arrow runs from an entry to each entry with a statement or proof that uses one of its statements. A coloured edge marks the entries with main results: theorems that no other statement uses.";
+    const stringKeys = m => new Map([...m].map(([k, v]) => [String(k), new Set([...v].map(String))]));
+
+    // ----- All parts: one card per part, with its strands and the parts it rests on.
+    function parts() {
+      $(".em-intro").innerHTML = "The parts of the encyclopaedia, in order. A part rests on another when a statement or a proof in one of its entries uses a statement of the other.";
       $(".em-controls").innerHTML = "";
-      const L = D.strands.length, laneW = 196, gap = 26, pad = 16, top = 56, vgap = 26;
-      const W = pad * 2 + L * laneW + (L - 1) * gap;
-      const kickFont = "600 11.5px system-ui,sans-serif", titleFont = "600 13.5px system-ui,sans-serif";
-      const preds = new Map(), succs = new Map();
+      const grid = document.createElement("div");
+      grid.className = "em-parts";
+      const sizes = D.parts.map((p, i) => {
+        const es = D.entries.filter(e => D.strands[e.strand].part === i);
+        return { entries: es.length, statements: es.reduce((t, e) => t + e.statements, 0), mains: es.reduce((t, e) => t + e.mains, 0) };
+      });
+      D.parts.forEach((p, i) => {
+        const z = sizes[i], card = document.createElement("div");
+        card.className = "em-n em-part";
+        card.dataset.id = String(i);
+        card.innerHTML = `<h4><button type="button" data-go="p${i}">${esc(p.title)}</button></h4>` +
+          `<p class="meta">${z.entries} entr${z.entries === 1 ? "y" : "ies"}, ${z.statements} statements` +
+          (z.mains ? `, ${z.mains} main result${z.mains > 1 ? "s" : ""}` : "") + "</p>" +
+          "<ul>" + p.strands.filter(s => !isProofs(s)).map(s => `<li><button type="button" data-go="s${s}">${esc(D.strands[s].title)}</button></li>`).join("") + "</ul>" +
+          `<p class="meta">${restsOn.has(i) ? `Rests on ${partNames(restsOn.get(i))}.` : "Rests on no other part."} ` +
+          `${usedBy.has(i) ? `Used by ${partNames(usedBy.get(i))}.` : "No other part uses it."}</p>` +
+          (p.href ? `<p class="meta"><a href="${esc(p.href)}">Introduction to the part</a></p>` : "");
+        grid.appendChild(card);
+      });
+      grid.addEventListener("click", ev => {
+        const b = ev.target.closest("button[data-go]");
+        if (!b) return;
+        const k = Number(b.dataset.go.slice(1));
+        show(b.dataset.go[0] === "p" ? { kind: "part", part: k } : { kind: "strand", strand: k }, true);
+      });
+      $(".em-scroll").replaceChildren(grid);
+      wire(grid, stringKeys(restsOn), stringKeys(usedBy), id => {
+        const i = Number(id), z = sizes[i];
+        return `<b>${partName(i)}</b>: ${z.entries} entries in ${D.parts[i].strands.filter(s => !isProofs(s)).length} strands. ` +
+          (restsOn.has(i) ? `Rests on ${partNames(restsOn.get(i))}. ` : "Rests on no other part. ") +
+          (usedBy.has(i) ? `Used by ${partNames(usedBy.get(i))}.` : "No other part uses it.");
+      });
+      legend("");
+      textList(D.parts.map((p, i) => `<li><a href="${esc(p.href)}">${esc(p.title)}</a>` +
+        (restsOn.has(i) ? ` rests on ${partNames(restsOn.get(i))}.` : " rests on no other part.") + "</li>"));
+      restore();
+    }
+
+    // ----- One part: one column per strand, the entries in order, arrows between entries.
+    function part(pi) {
+      const P = D.parts[pi], lanes = P.strands, L = lanes.length;
+      const laneOf = s => lanes.indexOf(s);
+      const laneTitle = s => (isProofs(s) ? "Proofs" : D.strands[s].title);
+      const mine = D.entries.filter(e => D.strands[e.strand].part === pi).sort((a, b) => a.n - b.n);
+      const here = new Set(mine.map(e => e.n));
+      const preds = new Map(), succs = new Map(), outside = new Map(), outsideUsers = new Map();
       for (const [a, b] of D.entryEdges) {
-        if (!preds.has(b)) preds.set(b, new Set()); preds.get(b).add(a);
-        if (!succs.has(a)) succs.set(a, new Set()); succs.get(a).add(b);
+        if (here.has(a) && here.has(b)) { add(preds, b, a); add(succs, a, b); }
+        else if (here.has(b)) add(outside, b, a);
+        else if (here.has(a)) add(outsideUsers, a, b);
       }
+      $(".em-intro").innerHTML = `The entries of <b>${esc(P.title)}</b>, by strand. An arrow runs from an entry to each entry with a statement or proof that uses one of its statements. A coloured edge marks the entries with main results: theorems that no other statement uses.` +
+        (restsOn.has(pi) ? ` The entries of other parts are not drawn; this part rests on ${partNames(restsOn.get(pi))}.` : "") +
+        (P.href ? ` <a href="${esc(P.href)}">Introduction to the part</a>.` : "");
+      $(".em-controls").innerHTML = "";
+      const laneW = 196, gap = 26, pad = 16, top = 56, vgap = 26;
+      const W = pad * 2 + L * laneW + (L - 1) * gap + 40;  // room for the arrows that bulge out on the right
+      const titleFont = "600 13.5px system-ui,sans-serif";
       const pos = new Map(), laneBottom = new Array(L).fill(top - vgap);
-      for (const e of [...D.entries].sort((a, b) => a.n - b.n)) {
+      for (const e of mine) {
+        const k = laneOf(e.strand);
         const lines = wrap(e.title, laneW - 28, titleFont, measure, 3);
         const h = 30 + lines.length * 17 + 8;
-        const y = laneBottom[e.strand] + vgap;
-        const x = pad + e.strand * (laneW + gap);
-        pos.set(e.n, { x, y, w: laneW, h, lines });
-        laneBottom[e.strand] = y + h;
+        const y = laneBottom[k] + vgap;
+        pos.set(e.n, { x: pad + k * (laneW + gap), y, w: laneW, h, lines });
+        laneBottom[k] = y + h;
       }
       const H = Math.max(...laneBottom) + pad + 4;
-      const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "Map of the entries by strand" });
-      svg.style.minWidth = "860px";
-      for (let i = 0; i < L; i++) {
-        const x = pad + i * (laneW + gap);
-        if (i > 0) el("line", { x1: x - gap / 2, x2: x - gap / 2, y1: 14, y2: H - 8, class: "em-rule" }, svg);
-        const title = wrap(D.strands[i].title.toUpperCase(), laneW, "700 12.5px system-ui,sans-serif", measure, 2);
-        const t = el("text", { x, y: 22, class: "em-lane", role: i === proofStrand ? null : "button", tabindex: i === proofStrand ? null : "0" }, svg);
-        title.forEach((line, k) => { const s = el("tspan", { x, dy: k ? 15 : 0 }, t); s.textContent = line; });
-        if (i !== proofStrand) {
-          const go = () => show("s" + i);
+      const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": `Map of the entries of ${P.title} by strand` });
+      svg.style.minWidth = Math.min(860, W) + "px";
+      lanes.forEach((s, k) => {
+        const x = pad + k * (laneW + gap);
+        if (k > 0) el("line", { x1: x - gap / 2, x2: x - gap / 2, y1: 14, y2: H - 8, class: "em-rule" }, svg);
+        const title = wrap(laneTitle(s).toUpperCase(), laneW, "700 12.5px system-ui,sans-serif", measure, 2);
+        const t = el("text", { x, y: 22, class: "em-lane", role: isProofs(s) ? null : "button", tabindex: isProofs(s) ? null : "0" }, svg);
+        title.forEach((line, j) => { const sp = el("tspan", { x, dy: j ? 15 : 0 }, t); sp.textContent = line; });
+        if (!isProofs(s)) {
+          const go = () => show({ kind: "strand", strand: s }, true);
           t.addEventListener("click", go);
           t.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); go(); } });
         } else t.style.cursor = "default";
-      }
-      const sorted = [...D.entries].sort((a, b) => a.n - b.n);
+      });
       const laneIndex = new Map();
-      for (const e of sorted) { const arr = laneIndex.get(e.strand) || []; arr.push(e.n); laneIndex.set(e.strand, arr); }
+      for (const e of mine) { const arr = laneIndex.get(e.strand) || []; arr.push(e.n); laneIndex.set(e.strand, arr); }
       for (const [a, b] of D.entryEdges) {
+        if (!here.has(a) || !here.has(b)) continue;
         const p = pos.get(a), q = pos.get(b);
-        const ea = entries.get(a), eb = entries.get(b);
-        const lane = laneIndex.get(ea.strand);
+        const la = laneOf(entries.get(a).strand), lb = laneOf(entries.get(b).strand);
+        const lane = laneIndex.get(entries.get(a).strand);
         const [sa, sb] = [String(a), String(b)];
-        if (ea.strand < eb.strand) arrow(svg, p.x + p.w, p.y + p.h / 2, q.x, q.y + q.h / 2, sa, sb, "right");
-        else if (ea.strand > eb.strand) arrow(svg, p.x, p.y + p.h / 2, q.x + q.w, q.y + q.h / 2, sa, sb, "left");
+        if (la < lb) arrow(svg, p.x + p.w, p.y + p.h / 2, q.x, q.y + q.h / 2, sa, sb, "right");
+        else if (la > lb) arrow(svg, p.x, p.y + p.h / 2, q.x + q.w, q.y + q.h / 2, sa, sb, "left");
         else if (lane.indexOf(b) - lane.indexOf(a) === 1) arrow(svg, p.x + p.w / 2, p.y + p.h, q.x + q.w / 2, q.y, sa, sb);
         else arrow(svg, p.x + p.w, p.y + p.h / 2, q.x + q.w, q.y + q.h / 2, sa, sb, "bulge");
       }
-      for (const e of D.entries) {
+      for (const e of mine) {
         const p = pos.get(e.n);
         const a = el("a", { href: e.href, class: "em-n" + (e.mains ? " has-main" : ""), "data-id": String(e.n),
           "aria-label": `Section ${e.n}, ${e.title}${e.mains ? `, ${e.mains} main result${e.mains > 1 ? "s" : ""}` : ""}` }, svg);
@@ -316,35 +414,42 @@ export default {
         k.textContent = `SECTION ${e.n}` + (e.mains ? ` · ${e.mains} MAIN RESULT${e.mains > 1 ? "S" : ""}` : "");
         p.lines.forEach((line, i) => { const t = el("text", { x: p.x + 14, y: p.y + 38 + i * 17, class: "t" }, a); t.textContent = line; });
       }
-      const box = $(".em-scroll"); box.replaceChildren(svg);
-      const name = n => `Section ${n} (${entries.get(n).title})`;
-      wire(svg, new Map([...preds].map(([k, v]) => [String(k), new Set([...v].map(String))])),
-        new Map([...succs].map(([k, v]) => [String(k), new Set([...v].map(String))])), id => {
-          const n = Number(id), e = entries.get(n);
-          const ps = [...(preds.get(n) || [])].sort((x, y) => x - y), ss = [...(succs.get(n) || [])].sort((x, y) => x - y);
-          return `<b>Section ${n}: ${esc(e.title)}</b>. ${e.statements} statement${e.statements === 1 ? "" : "s"}` +
-            (e.mains ? `, ${e.mains} main result${e.mains > 1 ? "s" : ""}` : "") + ". " +
-            (ps.length ? `Rests on Section${ps.length > 1 ? "s" : ""} ${ps.join(", ")}, and on what ${ps.length > 1 ? "they rest" : "it rests"} on. ` : "Rests on no other entry. ") +
-            (ss.length ? `Used by Sections ${ss.join(", ")}.` : "No other entry uses it.");
-        });
+      $(".em-scroll").replaceChildren(svg);
+      // "Sections 3, 4 (Category theory); Section 60 (Polish groups)": the part is named
+      // for the entries of other parts.
+      const sections = list => {
+        const by = new Map();
+        for (const n of list) add(by, partOfEntry(n), n);
+        return [...by].sort((x, y) => (x[0] === pi ? -1 : y[0] === pi ? 1 : x[0] - y[0])).map(([q, ns]) =>
+          `Section${ns.size > 1 ? "s" : ""} ${[...ns].sort((x, y) => x - y).join(", ")}` + (q === pi ? "" : ` (${partName(q)})`)).join("; ");
+      };
+      wire(svg, stringKeys(preds), stringKeys(succs), id => {
+        const n = Number(id), e = entries.get(n);
+        const rests = [...(preds.get(n) || []), ...(outside.get(n) || [])];
+        const uses = [...(succs.get(n) || []), ...(outsideUsers.get(n) || [])];
+        return `<b>Section ${n}: ${esc(e.title)}</b>. ${e.statements} statement${e.statements === 1 ? "" : "s"}` +
+          (e.mains ? `, ${e.mains} main result${e.mains > 1 ? "s" : ""}` : "") + ". " +
+          (rests.length ? `Rests on ${sections(rests)}, and on what ${rests.length > 1 ? "they rest" : "it rests"} on. ` : "Rests on no other entry. ") +
+          (uses.length ? `Used by ${sections(uses)}.` : "No other entry uses it.");
+      });
       legend('<span><i class="stripe"></i>Entry with main results</span><span><i></i>Entry</span><span>Arrows lead from an entry to the entries that use it; implied arrows are left out.</span>');
-      textList(sorted.map(e => {
-        const ps = [...(preds.get(e.n) || [])].sort((x, y) => x - y);
-        return `<li><a href="${esc(e.href)}">${esc(name(e.n))}</a>` + (ps.length ? ` uses ${ps.map(n => `<a href="${esc(entries.get(n).href)}">Section ${n}</a>`).join(", ")}.` : " uses no other entry.") + "</li>";
+      textList(mine.map(e => {
+        const ps = [...(preds.get(e.n) || []), ...(outside.get(e.n) || [])].sort((x, y) => x - y);
+        return `<li><a href="${esc(e.href)}">Section ${e.n} (${esc(e.title)})</a>` + (ps.length ? ` uses ${ps.map(n => `<a href="${esc(entries.get(n).href)}">Section ${n}</a>`).join(", ")}.` : " uses no other entry.") + "</li>";
       }));
       restore();
     }
 
     // ----- One strand: its results (and definitions, if chosen), with what they rest on.
-    function strand(v) {
-      const s = D.strands[v.strand];
-      $(".em-intro").innerHTML = `The results of the entries in <b>${esc(s.title)}</b>` +
-        (v.strand === proofStrand - 1 ? ", with the main results stated in the Proofs entries" : "") +
+    function strand(si) {
+      const s = D.strands[si];
+      $(".em-intro").innerHTML = `The results of the entries in <b>${esc(s.title)}</b>, in ${partName(s.part)}` +
+        (si + 1 < D.strands.length && shownWith(si + 1) === si ? ", with the main results stated in the part's Proofs entries" : "") +
         ". An arrow runs from a statement to each statement that rests on it, directly or through statements not shown here; implied arrows are left out. Boxes with a dotted border are results from other strands that these rest on.";
       $(".em-controls").innerHTML = `<label><input type="checkbox"${showDefs ? " checked" : ""}> Show definitions</label>`;
-      $(".em-controls input").addEventListener("change", ev => { showDefs = ev.target.checked; strand(v); });
+      $(".em-controls input").addEventListener("change", ev => { showDefs = ev.target.checked; strand(si); });
       const visible = n => showDefs || n.kind !== "Definition";
-      const inView = new Set(D.nodes.filter(n => viewStrand(n) === v.strand && visible(n)).map(n => n.id));
+      const inView = new Set(D.nodes.filter(n => viewStrand(n) === si && visible(n)).map(n => n.id));
       const E = (showDefs ? D.edgesWithDefs : D.edges).filter(([a, b]) => inView.has(b) && nodes.has(a) && visible(nodes.get(a)));
       const stubs = new Set(E.map(([a]) => a).filter(a => !inView.has(a)));
       const ids = [...inView, ...stubs];
@@ -432,7 +537,8 @@ export default {
       wire(svg, preds, succs, id => {
         const n = nodes.get(id), ps = preds.get(id) || new Set(), ss = succs.get(id) || new Set();
         return `<b>${esc(label(n))}${n.title ? " (" + esc(n.title) + ")" : ""}</b>` +
-          (n.main ? ", a main result" : n.cited ? ", quoted from the literature" : "") + `, in Section ${n.entry}. ` +
+          (n.main ? ", a main result" : n.cited ? ", quoted from the literature" : "") + `, in Section ${n.entry}` +
+          (partOfEntry(n.entry) !== s.part ? ` (${partName(partOfEntry(n.entry))}). ` : ". ") +
           (ps.length ? `Rests on ${list(ps)}. ` : "") + (ss.length ? `Used by ${list(ss)}. ` : "") +
           (n.proofIn ? `Its proof is in Section ${n.proofIn}. ` : "") +
           (n.kind !== "Definition" ? `<a href="${esc(D.proofTree)}#tree=${encodeURIComponent(id)}">Its full proof tree</a>.` : "");
@@ -448,6 +554,6 @@ export default {
       restore();
     }
 
-    show("overview");
+    show({ kind: "parts" });
   },
 };

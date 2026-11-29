@@ -1660,7 +1660,9 @@ Use $K_0(\mathcal{O}_n)=\mathbb{Z}/(n-1)\mathbb{Z}$, $K_0(\mathcal{O}_\infty)=\m
 are finite and equal to their own universal minimal flows. [The table below](#eq-cu-cuntz) lists small cases.
 :::
 
-(eq-cu-cuntz)=
+:::{table} Stable Cuntz algebras and the universal minimal flows of their automorphism groups, from {prf:ref}`cor-cu-k1zero`.
+:name: eq-cu-cuntz
+
 | Stable algebra $B$ | $K_0(B)$ | $M(\mathrm{Aut}(B))$ |
 |---|---|---|
 | $\mathcal{O}_2\otimes\mathcal{K}$ | $0$ | singleton |
@@ -1669,8 +1671,7 @@ are finite and equal to their own universal minimal flows. [The table below](#eq
 | $\mathcal{O}_6\otimes\mathcal{K}$ | $\mathbb{Z}/5$ | $C_4$ |
 | $\mathcal{O}_9\otimes\mathcal{K}$ | $\mathbb{Z}/8$ | $C_2\times C_2$ |
 | $\mathcal{O}_\infty\otimes\mathcal{K}$ | $\mathbb{Z}$ | $C_2$ |
-
-Stable Cuntz algebras and the universal minimal flows of their automorphism groups, from {prf:ref}`cor-cu-k1zero`.
+:::
 
 :::{prf:example}
 :label: ex-cu-example-1

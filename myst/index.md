@@ -37,8 +37,9 @@ that it cites with a precise locator; selecting a result shows its statement,
 its proof and its proof tree. The
 [proof trees of the main results](https://modernmath.com/proof-tree/main/),
 the theorems that no other statement uses, are collected on one page. The map
-below shows the entries of each part by strand, with the entries each one
-rests on; selecting a strand shows a map of its results.
+below shows the parts of ModernMath, with the strands of each and the parts it
+rests on; selecting a part shows its entries by strand, with the entries each
+one rests on, and selecting a strand shows a map of its results.
 
 ## The parts
 

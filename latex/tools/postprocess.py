@@ -49,7 +49,7 @@ SITE = Path(sys.argv[1])
 SKIP = {"dep_graph_document.html", "graph.html", "tags.html"}
 KIND_ABBR = {"Definition": "Def.", "Theorem": "Thm.", "Proposition": "Prop.",
              "Corollary": "Cor.", "Lemma": "Lem.", "Remark": "Rem.",
-             "Example": "Ex.", "Conjecture": "Conj.", "Figure": "Fig."}
+             "Example": "Ex.", "Conjecture": "Conj.", "Figure": "Fig.", "Table": "Table"}
 KIND_FILL = {"Definition": "#e8f0e3", "Theorem": "#f6e3d3",
              "Proposition": "#e4ebf4", "Corollary": "#efe6f2",
              "Lemma": "#e4ebf4", "Conjecture": "#f4f0d8"}
@@ -121,7 +121,9 @@ CITE_RE = re.compile(r"\\cite\[([^\]]*)\]\{([^}]*)\}")
 RESULT_LOCATOR = re.compile(r"\b(Theorems?|Lemmas?|Propositions?|Corollar(?:y|ies)|Facts?|Claims?)\b")
 POINTER_BEFORE = re.compile(r"see also|compare|\bcf\.|fuller|for (?:a|another) (?:different|second)|"
                             r"history|in contrast|unlike", re.I)
-TREE_SKIP = {"Section", "Remark", "Example", "Figure"}
+# Items with a tag that are not statements: no proof tree, no links after them.
+NOT_STATEMENTS = {"Section", "Figure", "Table", "Equation", "Item"}
+TREE_SKIP = NOT_STATEMENTS | {"Remark", "Example"}
 LONGEST_LIST = 12  # longer lists of links after a statement end with a link to its tag page
 MAX_TREE = 120
 
@@ -144,11 +146,98 @@ def load_pages():
     return pages
 
 
+def pdf_numbers():
+    """The numbers that the PDF gives to labels, from modernmath.aux (build.sh runs
+    pdflatex before plasTeX)."""
+    aux = ROOT / "modernmath.aux"
+    if not aux.exists():
+        return {}
+    return dict(re.findall(r"\\newlabel\{([^}]+)\}\{\{([^}]*)\}", aux.read_text(errors="replace")))
+
+
+NUMBERS = pdf_numbers()
+THEOREM_ENVS = ("definition", "theorem", "lemma", "proposition", "corollary", "conjecture",
+                "example", "remark")
+LIST_RE = re.compile(r"\\(begin|end)\{(enumerate|itemize)\}|\\item(?![A-Za-z])")
+
+
+def labelled_items():
+    """For each \\label on an \\item of a statement's list: (the statement's label, the
+    position of the list among the statement's lists, the position of the item in it)."""
+    env = re.compile(r"\\begin\{(%s)\*?\}" % "|".join(THEOREM_ENVS))
+    out = {}
+    for f in sorted((ROOT / "entries").rglob("*.tex")):
+        text = f.read_text()
+        for m in re.finditer(r"\\item(?:\[[^\]]*\])?\s*\\label\{([^}]+)\}", text):
+            begin = None
+            for b in env.finditer(text, 0, m.start()):
+                begin = b
+            if not begin or f"\\end{{{begin.group(1)}}}" in text[begin.end():m.start()]:
+                continue
+            own = LABEL_RE.search(text, begin.end(), m.start())
+            if not own:
+                continue
+            stack, lists = [], 0
+            for t in LIST_RE.finditer(text, begin.end(), m.start() + len("\\item")):
+                if t.group(1) == "begin":
+                    stack.append([lists, 0])
+                    lists += 1
+                elif t.group(1) == "end":
+                    stack.pop()
+                elif stack:
+                    stack[-1][1] += 1
+            if stack:
+                out[m.group(1)] = (own.group(1), stack[-1][0], stack[-1][1])
+    return out
+
+
+ITEMS = labelled_items()
+
+
+def anchor_equations_and_items(pages):
+    """plasTeX numbers equations in its own way, not as the PDF does, and the pages show
+    no number on them; it gives an anchor to the first label of a display only, and none
+    to a labelled \\item. Show on each labelled equation its number in the PDF, give
+    references to equations and items that number, and give every label an anchor."""
+    for soup in pages.values():
+        for div in soup.find_all("div", class_="displaymath"):
+            labels = [l for s in div.find_all(string=True) for l in LABEL_RE.findall(s)]
+            for s in list(div.find_all(string=True)):
+                new = LABEL_RE.sub(lambda m: (f"\\tag{{{NUMBERS[m.group(1)]}}}" if m.group(1) in NUMBERS else "")
+                                   + m.group(0), str(s))
+                if new != str(s):
+                    s.replace_with(new)
+            for l in labels:
+                if l != div.get("id") and not soup.find(id=l):
+                    a = soup.new_tag("span", id=l)
+                    a["class"] = ["eq-anchor"]
+                    div.insert_before(a)
+        for label, (owner, k, n) in ITEMS.items():
+            el = soup.find(id=owner)
+            if el is None or soup.find(id=label):
+                continue
+            lists = [x for x in el.find_all(["ol", "ul"]) if "uses" not in (x.get("class") or [])]
+            lis = lists[k].find_all("li", recursive=False) if k < len(lists) else []
+            if 0 < n <= len(lis):
+                lis[n - 1]["id"] = label
+        for a in soup.find_all("a", href=True):
+            frag_ = a["href"].split("#", 1)[1] if "#" in a["href"] else ""
+            if frag_.startswith(("eq:", "item:")) and frag_ in NUMBERS:
+                n = NUMBERS[frag_]
+                a.string = f"({n})" if "eqref" in (a.get("class") or []) else n
+
+
 def describe(el):
-    """(kind, number, title) of a statement block, a figure or a section heading."""
-    if el.name == "figure":
+    """(kind, number, title) of a statement block, a figure, a section heading, an
+    equation or an item of a list."""
+    classes = el.get("class") or []
+    if el.name == "li":
+        return "Item", NUMBERS.get(el["id"], ""), ""
+    if "displaymath" in classes or "eq-anchor" in classes:
+        return "Equation", NUMBERS.get(el["id"], ""), ""
+    if el.name == "figure" or "table" in classes:
         ref = el.find("span", class_="caption_ref")
-        return "Figure", ref.get_text(strip=True) if ref else "", ""
+        return "Figure" if el.name == "figure" else "Table", ref.get_text(strip=True) if ref else "", ""
     classes = " ".join(el.get("class", []))
     if "_thmwrapper" in classes:
         def part(suffix):
@@ -157,7 +246,7 @@ def describe(el):
         title = re.sub(r"\s*\[\s*\d+(\s*,\s*\d+)*\s*\]", "", part("_thmtitle")).strip()
         return part("_thmcaption"), part("_thmlabel"), title
     text = " ".join(el.get_text(" ").split())
-    m = re.match(r"(\d+)\s+(.*)", text)
+    m = re.match(r"(\d+(?:\.\d+)*)\s+(.*)", text)
     return ("Section", m.group(1), m.group(2)) if m else ("Section", "", text)
 
 
@@ -496,6 +585,7 @@ def main():
                 if "emblems" not in img.parent.get("class", []):
                     img.parent["class"] = img.parent.get("class", []) + ["emblems"]
     locs = source_locations()
+    anchor_equations_and_items(pages)
 
     # Locate every tagged item.
     items = {}  # label -> dict
@@ -537,6 +627,11 @@ def main():
         it = items[label]
         if it["kind"] == "Section":
             return f"Section {it['num']}: {it['title']}"
+        if it["kind"] == "Equation":
+            return f"Equation ({it['num']})" if it["num"] else "Equation"
+        if it["kind"] == "Item":
+            owner = ITEMS.get(label, ("",))[0]
+            return f"Item {it['num']} of {name_of(owner)}" if owner in items else f"Item {it['num']}"
         t = f" ({it['title']})" if it["title"] else ""
         return f"{it['kind']} {it['num']}{t}"
 
@@ -666,7 +761,10 @@ def main():
             badge = soup.new_tag("a", href=f"tag/{tag}.html", title=f"Permanent tag {tag}")
             badge["class"] = ["tag-badge"]
             badge.string = f"Tag {tag}"
-            heading = el.find("div", class_=lambda c: c and c.endswith("_thmheading")) or el
+            if "eq-anchor" in (el.get("class") or []):
+                heading = el.find_next_sibling("div", class_="displaymath") or el
+            else:
+                heading = el.find("div", class_=lambda c: c and c.endswith("_thmheading")) or el
             heading.append(badge)
         add_chrome(soup, 0)
 
@@ -679,6 +777,14 @@ def main():
         if it["kind"] == "Section":
             block = soup.new_tag("p")
             block.string = it["title"]
+        elif "eq-anchor" in (block.get("class") or []):
+            block = copy.deepcopy(soup.find(id=label).find_next_sibling("div", class_="displaymath"))
+        elif block.name == "li":
+            div = soup.new_tag("div")
+            div["class"] = ["item-block"]
+            for c in list(block.contents):
+                div.append(c)
+            block = div
         for b in block.find_all("a", class_="tag-badge"):
             b.decompose()
         sec = section_of.get(it["page"], ("", ""))
@@ -741,6 +847,30 @@ def main():
         add_chrome(soup, 1)
         (SITE / "tag" / f"{it['tag']}.html").write_text(str(soup))
 
+    # Tags whose items were removed. latex/tags is append-only and a tag is never given
+    # to another item, so the tag keeps a page, which says that its item is gone. A
+    # label that is still in the sources but has no anchor on the pages is a fault of
+    # this script: stop, so that it is fixed.
+    in_sources = {l for f in (ROOT / "entries").rglob("*.tex") for l in LABEL_RE.findall(f.read_text())}
+    unanchored = sorted(l for _, l in pairs if l not in items and l in in_sources)
+    if unanchored:
+        sys.exit("Labels with no anchor on the pages: " + ", ".join(unanchored))
+    for tag, label in pairs:
+        if label in items:
+            continue
+        soup = copy.deepcopy(pages["index.html"])
+        nodes = frag(f'<h1>Tag {tag}</h1><p class="context">The item that had this tag '
+                     f'(its label was <code>{html.escape(label)}</code>) is no longer part of '
+                     f'{html.escape(TITLE)}. Tags are never reused, so no other item will have '
+                     'this tag.</p><p><a href="tags.html">All tags</a></p>')
+        set_main(soup, nodes, f"Tag {tag}")
+        soup.find("div", class_="main-text")["class"] = ["main-text", "tag-page"]
+        for b in soup.select("nav.toc ul.extra-nav"):
+            b.decompose()
+        prefix_relative(soup, "../")
+        add_chrome(soup, 1)
+        (SITE / "tag" / f"{tag}.html").write_text(str(soup))
+
     # Tag index.
     soup = copy.deepcopy(pages["index.html"])
     rows = "".join(
@@ -770,7 +900,7 @@ def main():
     part_rows = []
     for slug, title, _ in layout.PARTS:
         own = [l for l, it in items.items() if l in locs and f"entries/{slug}/" in locs[l][0]
-               and it["kind"] not in ("Section", "Figure", "Remark", "Example")]
+               and it["kind"] not in TREE_SKIP]
         if not own:
             continue
         linked = [l for l in own if l in F.links]
@@ -965,7 +1095,7 @@ def main():
                 illustrated.setdefault(target, []).append(f["label"])
 
     for label, it in items.items():
-        if it["kind"] in ("Section", "Figure"):
+        if it["kind"] in NOT_STATEMENTS:
             continue
         el = pages[it["page"]].find(id=label)
         nxt = el.find_next_sibling() if el else None

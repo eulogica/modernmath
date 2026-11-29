@@ -67,7 +67,9 @@ Sections 2.1–2.2 of {cite}`LupiniDerivationLength2026`, as recalled in
 Introduction of {cite}`LupiniPolishSubgroups2026`.
 :::
 
-(tab-fractional-classes)=
+:::{table} Fractional indices: $\lambda$ is zero or a countable limit, and $\sigma$ is a countable successor. The last column gives the complexity class of a nonopen Polish subgroup of Borel class $\xi$, by {prf:ref}`thm-cc-polish-subgroup-classification`.
+:name: tab-fractional-classes
+
 | Index $\xi$ | Cumulative pointclass $\Gamma_\xi$ | Exact nonselfdual class |
 |---|---|---|
 | $\lambda$ | $\boldsymbol\Pi^0_{1+\lambda}$ | $\boldsymbol\Pi^0_{1+\lambda}$ |
@@ -77,8 +79,7 @@ Introduction of {cite}`LupiniPolishSubgroups2026`.
 | $\sigma+1/2-\varepsilon$ | $\boldsymbol\Pi^0_{1+\sigma+1}\cup\boldsymbol\Sigma^0_{1+\sigma+1}$ | $\boldsymbol\Sigma^0_{1+\sigma+1}$ |
 | $\sigma+1/2$ | $D(\boldsymbol\Pi^0_{1+\sigma+1})$ | $D(\boldsymbol\Pi^0_{1+\sigma+1})$ |
 | $\sigma+1/2+\varepsilon$ | $D(\boldsymbol\Pi^0_{1+\sigma+1})$ | never a least index |
-
-Fractional indices: $\lambda$ is zero or a countable limit, and $\sigma$ is a countable successor. The last column gives the complexity class of a nonopen Polish subgroup of Borel class $\xi$, by {prf:ref}`thm-cc-polish-subgroup-classification`.
+:::
 
 For example, the complexity classes $\boldsymbol{\Sigma}^0_3$ and
 $D(\boldsymbol{\Pi}^0_3)$ correspond to the indices $1+1/2-\varepsilon$ and
