@@ -12,17 +12,22 @@ project:
   github: https://github.com/eulogica/topdyn-encyclopaedia
   bibliography:
     - ../references/shared.bib
+    - ../references/category-theory.bib
     - ../references/noncommutative-algebra.bib
     - ../references/ordered-algebra.bib
     - ../references/topological-algebra.bib
     - ../references/polish-groups.bib
     - ../references/borel-complexity.bib
+    - ../references/banach-spaces.bib
     - ../references/c-star-algebras.bib
     - ../references/topological-dynamics.bib
   numbering:
     enumerator: "%s"
   toc:
     - file: index.md
+    - file: category-theory/index.md
+      children:
+        - pattern: category-theory/[0-9]*.md
     - file: noncommutative-algebra/index.md
       children:
         - pattern: noncommutative-algebra/[0-9]*.md
@@ -38,6 +43,9 @@ project:
     - file: borel-complexity/index.md
       children:
         - pattern: borel-complexity/[0-9]*.md
+    - file: banach-spaces/index.md
+      children:
+        - pattern: banach-spaces/[0-9]*.md
     - file: c-star-algebras/index.md
       children:
         - pattern: c-star-algebras/[0-9]*.md
