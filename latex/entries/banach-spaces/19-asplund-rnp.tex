@@ -1,0 +1,114 @@
+\section{Asplund spaces and the Radon--Nikod\'ym property}\label{sec:asplund-rnp}
+
+Asplund spaces are the Banach spaces on which continuous convex functions are
+generically Fr\'echet differentiable. Namioka and Phelps characterized them by
+a dentability property of their duals, and Stegall characterized the duals with
+the Radon--Nikod\'ym property by separability of the duals of separable
+subspaces. Together these results tie differentiability, the geometry of dual
+balls and separability.
+
+\begin{definition}[Asplund space]\label{def:asplund}
+\uses{def:normed-space}
+A real Banach space $E$ is an \emph{Asplund space} if every continuous convex
+function on an open convex subset of $E$ is Fr\'echet differentiable on a dense
+$G_\delta$ subset of its domain \cite[introduction]{NamiokaPhelps1975}. Being an
+Asplund space is invariant under isomorphisms
+\cite[introduction]{NamiokaPhelps1975}.
+\end{definition}
+
+\begin{definition}[Weak* dentability]\label{def:weak-star-dentable}
+\uses{def:weak-star-topology}
+For $C\subseteq E^*$, a \emph{weak* slice} of $C$ is a set
+$\{f\in C:f(x)>\sup_{g\in C}g(x)-\alpha\}$ with $x\in E$, $\|x\|=1$ and
+$\alpha>0$; $C$ is \emph{weak* dentable} if it has weak* slices of arbitrarily
+small norm diameter \cite[p.~736, Definition]{NamiokaPhelps1975}.
+\end{definition}
+
+\begin{theorem}[Namioka--Phelps]\label{thm:namioka-phelps}
+\uses{def:asplund, def:weak-star-dentable, thm:krein-milman}
+For a real Banach space $E$ the following are equivalent:
+\begin{enumerate}
+\item $E$ is an Asplund space;
+\item every weak* compact convex subset of $E^*$ is weak* dentable;
+\item every non-empty bounded subset of $E^*$ has non-empty relatively weak*
+  open subsets of arbitrarily small diameter;
+\item every non-empty weak* compact subset of $E^*$ has non-empty relatively weak*
+  open subsets of arbitrarily small diameter.
+\end{enumerate}
+\cite[Lemma~3 and Theorem~6]{NamiokaPhelps1975}. The implication from (1) to the
+other conditions is Asplund's theorem that the dual of an Asplund space is a
+(DA)-space, as attributed in \cite[introduction]{NamiokaPhelps1975}.
+\end{theorem}
+
+\begin{theorem}\label{thm:asplund-examples}
+\uses{thm:namioka-phelps, def:wcg, thm:dual-separable}
+\begin{enumerate}
+\item A separable Banach space is an Asplund space if and only if its dual is
+  separable \cite[Corollary~10]{NamiokaPhelps1975}.
+\item Reflexive spaces, and more generally spaces whose dual is WCG, are
+  Asplund spaces \cite[introduction and Corollary~7]{NamiokaPhelps1975}.
+\item For every set $\Gamma$, $c_0(\Gamma)$ is an Asplund space, a theorem of
+  Asplund as attributed in \cite[p.~741]{NamiokaPhelps1975}.
+\item For a compact Hausdorff space $K$, $C(K)$ is an Asplund space if and only
+  if $K$ is dispersed, that is, every non-empty subset of $K$ has a relatively
+  isolated point \cite[Theorem~18 and p.~746]{NamiokaPhelps1975}.
+\end{enumerate}
+In particular $\ell^1$ and $C[0,1]$ are not Asplund spaces, by (1) and (4).
+\end{theorem}
+
+\begin{theorem}[Permanence]\label{thm:asplund-permanence}
+\uses{thm:namioka-phelps}
+Closed subspaces and quotients of Asplund spaces are Asplund spaces; the $c_0$-sum
+and the $\ell^p$-sum, $1<p<\infty$, of any family of Asplund spaces is an Asplund
+space; and if $F$ is a closed subspace of $E$ such that $F$ and $E/F$ are Asplund
+spaces, then $E$ is an Asplund space \cite[Theorems~11, 12, 13
+and~14]{NamiokaPhelps1975}. The statement on quotients is due to Asplund, as
+attributed in \cite[Theorem~11]{NamiokaPhelps1975}.
+\end{theorem}
+
+\begin{definition}[Radon--Nikod\'ym property]\label{def:rnp}
+\uses{def:normed-space}
+A Banach space $X$ has the \emph{Radon--Nikod\'ym property} (RNP) if for every
+finite measure space $(S,\Sigma,\mu)$, every $X$-valued measure on $\Sigma$ of
+finite total variation that is absolutely continuous with respect to $\mu$ is the
+indefinite integral of a Bochner integrable function
+\cite[introduction]{Stegall1975}. A Banach space has the RNP if and only if every
+bounded subset is dentable, a combination of results of Rieffel, Maynard, and
+Davis and Phelps as attributed in \cite[introduction,
+Theorem~C]{Stegall1975}; Namioka and Phelps use the equivalent formulation by
+slices of small diameter \cite[p.~741]{NamiokaPhelps1975}.
+\end{definition}
+
+\begin{theorem}[Stegall]\label{thm:stegall}
+\uses{def:rnp, thm:dual-separable}
+The dual $X^*$ of a Banach space $X$ has the Radon--Nikod\'ym property if and
+only if every separable closed subspace of $X$ has a separable dual
+\cite[abstract]{Stegall1975}. The implication from the separability condition to
+the RNP of $X^*$ is attributed to Uhl in \cite[introduction,
+Theorem~A]{Stegall1975}; Stegall proves the converse
+\cite[introduction]{Stegall1975}.
+\end{theorem}
+
+\begin{corollary}\label{cor:asplund-rnp}
+\uses{thm:stegall, thm:namioka-phelps, thm:asplund-permanence, thm:asplund-examples}
+If $E$ is an Asplund space, then $E^*$ has the Radon--Nikod\'ym property and
+every separable closed subspace of $E$ has a separable dual
+\cite[Proposition~9]{NamiokaPhelps1975}. For compact Hausdorff spaces $K$, $C(K)$
+is an Asplund space if and only if $C(K)^*$ has the Radon--Nikod\'ym property
+\cite[Corollary~19]{NamiokaPhelps1975}.
+\end{corollary}
+
+Namioka and Phelps asked whether, conversely, every Banach space whose dual has
+the Radon--Nikod\'ym property is an Asplund space
+\cite[p.~745]{NamiokaPhelps1975}; they record that P.~D.~Morris proved this for
+WCG spaces \cite[p.~749]{NamiokaPhelps1975}. H\'ajek, Montesinos, Vanderwerff and
+Zizler call a Banach space Asplund if every separable subspace has a separable
+dual \cite[Section~2.2, p.~53]{HajekMontesinosVanderwerffZizler2008}, and record,
+citing Deville, Godefroy and Zizler, that a Banach space is Asplund in this sense
+if and only if condition (4) of Theorem~\ref{thm:namioka-phelps} holds
+\cite[Section~2.4, p.~63]{HajekMontesinosVanderwerffZizler2008}. Combined with
+Theorem~\ref{thm:namioka-phelps}, this recorded characterization shows that the
+two definitions agree, and then, by Theorem~\ref{thm:stegall}, that a Banach space
+is an Asplund space if and only if its dual has the Radon--Nikod\'ym property;
+this deduction depends on the result of Deville, Godefroy and Zizler, whose
+source has not been read here.

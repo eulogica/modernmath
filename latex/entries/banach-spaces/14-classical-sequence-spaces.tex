@@ -1,0 +1,135 @@
+\section{The classical sequence spaces}\label{sec:sequence-spaces-structure}
+
+The spaces $c_0$ and $\ell^p$, $1\leq p<\infty$, are the simplest
+infinite-dimensional Banach spaces, and the techniques of
+Section~\ref{sec:schauder-bases} determine their subspaces and complemented
+subspaces quite precisely. This section collects these results, together with
+the special properties of $\ell^1$ and $\ell^\infty$ and the theorems of
+Phillips and Sobczyk on complementation of $c_0$.
+
+\begin{proposition}\label{prop:sequence-space-subspaces}
+\uses{def:basic-sequence, ex:schauder-bases, def:complemented-subspace}
+Let $X$ be $c_0$ or $\ell^p$ with $1\leq p<\infty$. A normalized block basic
+sequence of the unit vector basis is isometrically equivalent to the unit
+vector basis and spans the range of a contractive projection. Consequently,
+every infinite-dimensional closed subspace of $X$ contains a closed subspace
+isomorphic to $X$ and complemented in $X$
+\cite[Lemma~2.1.1 and Propositions~2.1.3 and~2.2.1]{AlbiacKalton2006}.
+Every infinite-dimensional closed subspace of $c_0$ or $\ell^1$ is non-reflexive
+\cite[Proposition~2.2.2]{AlbiacKalton2006}.
+\end{proposition}
+
+\begin{theorem}[Pitt]\label{thm:pitt}
+\uses{prop:sequence-space-subspaces, thm:kakutani}
+If $1\leq p<r<\infty$, every bounded operator from a closed subspace of $\ell^r$
+to $\ell^p$, and every bounded operator from a closed subspace of $c_0$ to
+$\ell^p$, is compact \cite[Theorem~2.1.4 and
+Remark~2.1.5]{AlbiacKalton2006}. Consequently no infinite-dimensional subspace
+of one of the spaces $c_0$, $\ell^p$ ($1\leq p<\infty$) is isomorphic to a
+subspace of another; in particular these spaces are mutually non-isomorphic
+\cite[Corollary~2.1.6]{AlbiacKalton2006}.
+\end{theorem}
+
+\begin{definition}[Prime space]\label{def:prime-space}
+\uses{def:complemented-subspace}
+A Banach space is \emph{prime} if each of its infinite-dimensional complemented
+subspaces is isomorphic to it \cite[Definition~2.2.5]{AlbiacKalton2006}.
+\end{definition}
+
+\begin{theorem}[Pe\l{}czy\'nski decomposition method]\label{thm:pelczynski-decomposition}
+\uses{def:complemented-subspace, prop:direct-sums-banach}
+Let $X$ and $Y$ be Banach spaces, each isomorphic to a complemented subspace of
+the other. If $X\cong X\oplus X$ and $Y\cong Y\oplus Y$, or if $X$ is isomorphic
+to the $c_0$-sum or to the $\ell^p$-sum of countably many copies of itself for
+some $1\leq p<\infty$, then $X\cong Y$ \cite[Theorem~2.2.3]{AlbiacKalton2006}.
+\end{theorem}
+
+\begin{proof}[Proof in the first case]
+\uses{def:complemented-subspace, prop:direct-sums-banach}
+Write $X\cong Y\oplus E$ and $Y\cong X\oplus F$. Then
+$X\cong Y\oplus Y\oplus E\cong Y\oplus X$ and
+$Y\cong X\oplus X\oplus F\cong X\oplus Y$, so $X\cong Y$
+\cite[proof of Theorem~2.2.3]{AlbiacKalton2006}.
+\end{proof}
+
+\begin{theorem}[Pe\l{}czy\'nski]\label{thm:pelczynski-prime}
+\uses{prop:sequence-space-subspaces, thm:pelczynski-decomposition, def:prime-space}
+The spaces $c_0$ and $\ell^p$, $1\leq p<\infty$, are prime: every
+infinite-dimensional complemented subspace of one of them is isomorphic to the
+whole space \cite[Theorem~2.2.4]{AlbiacKalton2006}; these results are due to
+Pe\l{}czy\'nski as attributed in \cite[Section~2.2]{AlbiacKalton2006}. The space
+$\ell^\infty$ is also prime \cite[Theorem~5.6.5]{AlbiacKalton2006}, a theorem
+of Lindenstrauss as attributed in \cite[Section~2.2]{AlbiacKalton2006}.
+\end{theorem}
+
+\begin{proposition}[$\ell^1$]\label{prop:ell1}
+\uses{def:weak-topology, thm:eberlein-smulian, thm:quotient-ell1}
+A Banach space has the \emph{Schur property} if weakly convergent sequences
+converge in norm. The space $\ell^1$ has the Schur property, so its weakly
+compact subsets are norm compact; a reflexive space with the Schur property is
+finite-dimensional, and the spaces $\ell^p$, $1<p<\infty$, and $c_0$ fail the
+Schur property \cite[Definition~2.3.4, Example~2.3.5, Theorems~2.3.6
+and~2.3.7 and Corollary~2.3.8]{AlbiacKalton2006}. Spaces with the Schur property
+are \emph{weakly sequentially complete}: weakly Cauchy sequences converge
+weakly; $c_0$ is not \cite[Definitions~2.3.9 and~2.3.10, Example~2.3.11 and
+Proposition~2.3.12]{AlbiacKalton2006}.
+\end{proposition}
+
+\begin{proposition}[$\ell^\infty$ is injective]\label{prop:ell-infinity-injective}
+\uses{thm:hahn-banach, def:complemented-subspace}
+Every bounded operator from a closed subspace $E$ of a Banach space $X$ to
+$\ell^\infty$ extends to an operator on $X$ with the same norm. Hence a subspace
+of a Banach space that is isomorphic to $\ell^\infty$ is complemented
+\cite[Definition~2.5.1 and Proposition~2.5.2]{AlbiacKalton2006}.
+\end{proposition}
+
+\begin{proof}
+\uses{thm:hahn-banach, def:complemented-subspace}
+An operator $T\colon E\to\ell^\infty$ has the form $Te=(e_n^*(e))_n$ with
+$\sup_n\|e_n^*\|=\|T\|$; extend each $e_n^*$ by Theorem~\ref{thm:hahn-banach}
+with the same norm \cite[proof of Proposition~2.5.2]{AlbiacKalton2006}.
+\end{proof}
+
+\begin{theorem}[Phillips]\label{thm:phillips-sobczyk}
+\uses{prop:ell-infinity-injective, def:complemented-subspace}
+There is no bounded projection of $\ell^\infty$ onto $c_0$
+\cite[Theorem~2.5.5]{AlbiacKalton2006}, \cite[Theorem~2.7.4]{Davidson2025}.
+Albiac and Kalton name the theorem after Phillips and Sobczyk
+\cite[Theorem~2.5.5]{AlbiacKalton2006}. Sobczyk, in answer to a question of
+Taylor, observed that this follows from a result of Phillips
+\cite[p.~938]{Sobczyk1941}.
+\end{theorem}
+
+\begin{proof}
+\uses{prop:ell-infinity-injective, def:complemented-subspace}
+There is an uncountable family $(A_i)$ of infinite subsets of $\mathbb{N}$ with
+pairwise finite intersections. If $T\colon\ell^\infty\to\ell^\infty$ is bounded
+and vanishes on $c_0$, then for each $n$ and $k$ only finitely many $i$ admit
+$\xi_i$ in the unit ball of $\ell^\infty(A_i)$ with $|(T\xi_i)(n)|\geq1/k$,
+so $T$ vanishes on $\ell^\infty(A_i)$ for some $i$. For a projection $P$ onto
+$c_0$, apply this to $T=I-P$: then $P$ is the identity on $\ell^\infty(A_i)$,
+which is absurd \cite[Lemma~2.5.3, Theorem~2.5.4 and proof of
+Theorem~2.5.5]{AlbiacKalton2006}.
+\end{proof}
+
+\begin{theorem}[Sobczyk]\label{thm:sobczyk}
+\uses{thm:ball-metrizable, def:complemented-subspace}
+Let $X$ be a separable Banach space and $E$ a closed subspace. Every bounded
+operator $T\colon E\to c_0$ extends to an operator $\widetilde T\colon X\to c_0$
+with $\|\widetilde T\|\leq2\|T\|$. Consequently every subspace of a separable
+Banach space that is isomorphic to $c_0$ is complemented, by a projection of norm
+at most $2$ if the subspace is isometric to $c_0$
+\cite[Theorem~2.5.8 and Corollary~2.5.9]{AlbiacKalton2006}.
+\end{theorem}
+
+\begin{remark}\label{rem:complemented-subspace-problem}
+\uses{def:complemented-subspace, def:hilbert-space}
+By the theorem of Lindenstrauss and Tzafriri, an infinite-dimensional Banach space
+in which every closed subspace is complemented is isomorphic to a Hilbert
+space \cite[Theorem~12.4.4]{AlbiacKalton2006}; compare
+Example~\ref{ex:complemented-subspaces} and
+Remark~\ref{rem:hilbert-characterisations}. In $\ell^1$ there are
+uncomplemented subspaces (Theorem~\ref{thm:quotient-ell1}), and in a separable
+space every copy of $c_0$ is complemented (Theorem~\ref{thm:sobczyk}), while
+$c_0$ is not complemented in $\ell^\infty$ (Theorem~\ref{thm:phillips-sobczyk}).
+\end{remark}
