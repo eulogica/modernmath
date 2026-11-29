@@ -1,0 +1,138 @@
+\section{Adjunctions}\label{sec:adjunctions}
+
+An adjunction is a pair of opposite functors $F\colon\mathcal{C}\to\mathcal{D}$
+and $G\colon\mathcal{D}\to\mathcal{C}$ with a natural bijection between
+morphisms $Fc\to d$ and morphisms $c\to Gd$. Free constructions are left
+adjoint to forgetful functors, tensor products are left adjoint to hom
+functors, and reflections onto full subcategories, such as the Hausdorff
+quotient of a topological group or the sheaf associated with a presheaf, are
+left adjoint to inclusions. Adjoint functors were introduced by Kan, whose
+first examples were the tensor product of abelian groups, left adjoint to the
+hom functor, the product of a space with the unit interval, left adjoint to
+the space of paths, and the realisation of simplicial complexes, left adjoint
+to the singular complex \cite[\S1, pp.~294--295]{Kan1958},
+\cite[p.~115]{Riehl2016}.
+
+\begin{definition}[Adjunction]\label{def:adjunction}
+\uses{def:natural-transformation, def:hom-functors}
+An \emph{adjunction} between categories $\mathcal{C}$ and $\mathcal{D}$
+consists of functors $F\colon\mathcal{C}\to\mathcal{D}$ and
+$G\colon\mathcal{D}\to\mathcal{C}$ and bijections
+\[
+\mathcal{D}(Fc,d)\cong\mathcal{C}(c,Gd)
+\]
+natural in $c$ and in $d$; then $F$ is \emph{left adjoint} to $G$ and $G$
+\emph{right adjoint} to $F$, written $F\dashv G$, and corresponding morphisms
+are \emph{transposes} of each other \cite[Definition~4.1.1 and
+Notation~4.1.5]{Riehl2016}. This is Kan's definition
+\cite[\S1, p.~294]{Kan1958}. Naturality means that for morphisms
+$h\colon c'\to c$ and $k\colon d\to d'$ a square $k\circ f^\sharp=g^\sharp\circ
+Fh$ in $\mathcal{D}$ commutes if and only if the transposed square
+$Gk\circ f^\flat=g^\flat\circ h$ commutes in $\mathcal{C}$
+\cite[Lemma~4.1.3]{Riehl2016}.
+\end{definition}
+
+\begin{definition}[Unit and counit]\label{def:unit-counit}
+\uses{def:adjunction}
+Given an adjunction $F\dashv G$, the transposes of the identities $1_{Fc}$ and
+$1_{Gd}$ are the components of natural transformations
+$\eta\colon1_{\mathcal{C}}\Rightarrow GF$, the \emph{unit}, and
+$\epsilon\colon FG\Rightarrow1_{\mathcal{D}}$, the \emph{counit}
+\cite[Lemmas~4.2.2 and~4.2.3]{Riehl2016}. By the naturality of the
+bijections, the transpose of $f\colon Fc\to d$ is $Gf\circ\eta_c$, and the
+transpose of $g\colon c\to Gd$ is $\epsilon_d\circ Fg$.
+\end{definition}
+
+\begin{theorem}\label{thm:adjunction-unit-counit}
+\uses{def:unit-counit}
+For functors $F\colon\mathcal{C}\to\mathcal{D}$ and
+$G\colon\mathcal{D}\to\mathcal{C}$, there is an adjunction $F\dashv G$ if and
+only if there are natural transformations $\eta\colon1_{\mathcal{C}}\Rightarrow
+GF$ and $\epsilon\colon FG\Rightarrow1_{\mathcal{D}}$ satisfying the
+\emph{triangle identities}
+\[
+\epsilon_{Fc}\circ F\eta_c=1_{Fc},\qquad G\epsilon_d\circ\eta_{Gd}=1_{Gd}
+\]
+for all objects $c$ and $d$ \cite[Definition~4.2.5 and
+Proposition~4.2.6]{Riehl2016}.
+\end{theorem}
+
+\begin{example}\label{ex:adjunctions}
+\uses{def:adjunction, ex:functors}
+\begin{enumerate}
+\item The free group functor is left adjoint to the forgetful functor from
+  groups to sets; the unit sends an element of a set $S$ to the corresponding
+  one-letter word in the free group on $S$, and the counit sends a word in the
+  elements of a group $G$ to their product in $G$
+  \cite[Example~4.2.4]{Riehl2016}.
+\item The forgetful functor from topological spaces to sets has a left
+  adjoint, giving a set the discrete topology, and a right adjoint, giving it
+  the indiscrete topology \cite[Example~4.1.6]{Riehl2016}.
+\item For rings $R$ and $S$ and an $R$-$S$-bimodule $M$, the functor
+  $M\otimes_S-$ from left $S$-modules to left $R$-modules is left adjoint to
+  $\mathrm{Hom}_R(M,-)$ \cite[Corollary~4.5.8]{Riehl2016}.
+\item An adjunction between ordered sets, viewed as categories, is a Galois
+  connection; then $FGF=F$ and $GFG=G$ \cite[Corollary~4.2.8]{Riehl2016}.
+\end{enumerate}
+\end{example}
+
+\begin{proposition}[Adjoints as universal arrows]\label{prop:adjoint-universal-arrows}
+\uses{def:adjunction, def:initial-terminal}
+A functor $U\colon\mathcal{A}\to\mathcal{S}$ has a left adjoint if and only
+if, for every object $s$ of $\mathcal{S}$, the category $s\downarrow U$, whose
+objects are the pairs $(a,f)$ with $f\colon s\to Ua$ and whose morphisms
+$(a,f)\to(a',f')$ are the morphisms $g\colon a\to a'$ with $Ug\circ f=f'$, has
+an initial object; the initial objects are the units $\eta_s\colon s\to UFs$
+\cite[Lemma~4.6.1]{Riehl2016}.
+\end{proposition}
+
+\begin{proposition}\label{prop:adjoints-unique}
+\uses{def:unit-counit, thm:yoneda}
+\begin{enumerate}
+\item Two left adjoints of the same functor are naturally isomorphic, by a
+  unique natural isomorphism compatible with the units and counits; dually
+  for right adjoints \cite[Proposition~4.4.1]{Riehl2016}. Kan already
+  observed that each of two adjoint functors determines the other up to a
+  unique natural equivalence \cite[\S1, p.~294]{Kan1958}.
+\item If $F\dashv G$ and $F'\dashv G'$ with $F\colon\mathcal{C}\to\mathcal{D}$
+  and $F'\colon\mathcal{D}\to\mathcal{E}$, then $F'F\dashv GG'$
+  \cite[Proposition~4.4.4]{Riehl2016}.
+\end{enumerate}
+\end{proposition}
+
+\begin{proposition}\label{prop:adjoint-equivalence}
+\uses{thm:adjunction-unit-counit, def:equivalence-of-categories}
+Every equivalence of categories can be made an \emph{adjoint equivalence}, one
+in which the natural isomorphisms satisfy the triangle identities, by
+replacing either one of the given natural isomorphisms; in particular, every
+functor that is part of an equivalence is both a left and a right adjoint
+\cite[Proposition~4.4.5]{Riehl2016}.
+\end{proposition}
+
+\begin{definition}[Reflective subcategory]\label{def:reflective-subcategory}
+\uses{def:adjunction, def:full-faithful}
+A full subcategory $\mathcal{D}$ of $\mathcal{C}$ is \emph{reflective} if the
+inclusion has a left adjoint $L$, the \emph{reflector}; the unit
+$c\to Lc$ is the reflection of $c$, and the counit $Ld\to d$ is an
+isomorphism for every object $d$ of $\mathcal{D}$
+\cite[Definition~4.5.12 and Lemma~4.5.13]{Riehl2016}. Dually, $\mathcal{D}$ is
+\emph{coreflective} if the inclusion has a right adjoint. The inclusion of a
+reflective subcategory creates all limits that $\mathcal{C}$ has, and the
+subcategory has all colimits that $\mathcal{C}$ has, obtained by applying the
+reflector to the colimits in $\mathcal{C}$ \cite[Proposition~4.5.15]{Riehl2016}.
+\end{definition}
+
+\begin{example}\label{ex:reflective-subcategories}
+\uses{def:reflective-subcategory}
+The compact Hausdorff spaces form a reflective subcategory of the category of
+topological spaces, with the Stone--\v{C}ech compactification as reflector
+(Example~\ref{ex:stone-cech}). The Hausdorff spaces form a reflective
+subcategory of the category of topological spaces
+\cite[Exercise~4.6.ii]{Riehl2016}, and the Hausdorff topological groups form a
+reflective subcategory of the category of topological groups
+(Proposition~\ref{prop:hausdorff-reflection}). The sheaves on a space or on a
+site form a reflective subcategory of the presheaves
+(Theorem~\ref{thm:sheafification-space} and Theorem~\ref{thm:associated-sheaf}),
+and a quasi-abelian category is a reflective subcategory of its left heart
+(Theorem~\ref{thm:left-heart}).
+\end{example}

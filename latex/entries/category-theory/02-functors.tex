@@ -1,0 +1,103 @@
+\section{Functors}\label{sec:functors}
+
+A functor is a morphism of categories: it sends objects to objects and
+morphisms to morphisms, preserving domains, codomains, identities and
+composition. Constructions such as the fundamental group of a pointed space,
+the homology of a chain complex or the free group on a set are functors, and
+the fact that a functor sends isomorphisms to isomorphisms is the source of
+many invariants.
+
+\begin{definition}[Functor]\label{def:functor}
+\uses{def:category, def:opposite-category}
+A \emph{functor} $F\colon\mathcal{C}\to\mathcal{D}$ assigns to each object $c$
+of $\mathcal{C}$ an object $Fc$ of $\mathcal{D}$ and to each morphism
+$f\colon c\to c'$ a morphism $Ff\colon Fc\to Fc'$, so that $F(gf)=Fg\,Ff$ for
+all composable $f,g$ and $F(1_c)=1_{Fc}$ for all objects $c$
+\cite[Definition~1.3.1]{Riehl2016}. A \emph{contravariant functor} from
+$\mathcal{C}$ to $\mathcal{D}$ is a functor $\mathcal{C}^{\mathrm{op}}\to\mathcal{D}$;
+it sends $f\colon c\to c'$ to $Ff\colon Fc'\to Fc$
+\cite[Definition~1.3.5]{Riehl2016}. Functors compose, and the identity
+functors are identities for this composition.
+\end{definition}
+
+\begin{example}\label{ex:functors}
+\uses{def:functor, ex:categories}
+\begin{enumerate}
+\item The forgetful functors $\mathbf{Grp}\to\mathbf{Set}$ and
+  $\mathbf{Top}\to\mathbf{Set}$ send a group or a space to its underlying set,
+  and the free group functor $\mathbf{Set}\to\mathbf{Grp}$ sends a set to the
+  free group on it \cite[Example~1.3.2]{Riehl2016}.
+\item The fundamental group is a functor $\pi_1$ from pointed spaces to
+  groups, and the $n$-th homology is a functor from chain complexes of
+  $R$-modules to $R$-modules \cite[Example~1.3.2]{Riehl2016}.
+\item A functor $BG\to\mathcal{C}$ is an object of $\mathcal{C}$ with a left
+  action of the group $G$; for $\mathcal{C}=\mathbf{Set}$, a $G$-set, and for
+  $\mathcal{C}$ the category of vector spaces, a representation of $G$
+  \cite[Example~1.3.9]{Riehl2016}.
+\item The dual vector space is a contravariant functor from vector spaces to
+  vector spaces \cite[p.~23]{Riehl2016}, and the character group is a
+  contravariant functor on abelian groups, the example with which Eilenberg
+  and Mac Lane introduced functors \cite[\S1]{EilenbergMacLane1942}.
+\end{enumerate}
+\end{example}
+
+\begin{definition}[Hom functors and products of categories]\label{def:hom-functors}
+\uses{def:functor}
+For an object $c$ of a locally small category $\mathcal{C}$, the functor
+$\mathcal{C}(c,-)\colon\mathcal{C}\to\mathbf{Set}$ sends $x$ to
+$\mathcal{C}(c,x)$ and $f\colon x\to y$ to composition with $f$, and the
+contravariant functor $\mathcal{C}(-,c)\colon\mathcal{C}^{\mathrm{op}}\to
+\mathbf{Set}$ sends $f$ to precomposition with $f$; these are the functors
+\emph{represented} by $c$ \cite[Definition~1.3.11]{Riehl2016}. The
+\emph{product} $\mathcal{C}\times\mathcal{D}$ of two categories has as objects
+the pairs $(c,d)$ and as morphisms the pairs of morphisms, composed
+componentwise; a functor on a product is a \emph{bifunctor}, such as the
+two-sided hom functor $\mathcal{C}(-,-)\colon\mathcal{C}^{\mathrm{op}}\times
+\mathcal{C}\to\mathbf{Set}$, which sends $(f,h)$ to $g\mapsto hgf$
+\cite[Definitions~1.3.12 and~1.3.13]{Riehl2016}.
+\end{definition}
+
+\begin{proposition}\label{prop:functors-preserve-isomorphisms}
+\uses{def:functor, def:special-morphisms}
+Every functor sends isomorphisms to isomorphisms, split monomorphisms to split
+monomorphisms and split epimorphisms to split epimorphisms
+\cite[Lemma~1.3.8 and p.~19]{Riehl2016}. In particular, if a group $G$ acts on
+an object $X$ of a category, that is, if $X$ is the image of a functor
+$BG\to\mathcal{C}$, then each element of $G$ acts by an automorphism of $X$
+\cite[Corollary~1.3.10]{Riehl2016}.
+\end{proposition}
+
+\begin{proof}
+If $gf=1_x$ and $fg=1_y$, then $Fg\,Ff=F(gf)=F(1_x)=1_{Fx}$ and likewise
+$Ff\,Fg=1_{Fy}$ \cite[proof of Lemma~1.3.8]{Riehl2016}. If only $rs=1$, the
+same computation gives $Fr\,Fs=1$. Every morphism of $BG$ is an isomorphism,
+with inverse given by the inverse element.
+\end{proof}
+
+A functor need not preserve monomorphisms or epimorphisms that are not split
+\cite[p.~19]{Riehl2016}.
+
+\begin{definition}[Faithful, full and essentially surjective functors]\label{def:full-faithful}
+\uses{def:functor}
+A functor $F\colon\mathcal{C}\to\mathcal{D}$ is \emph{full} (respectively,
+\emph{faithful}) if each map $\mathcal{C}(x,y)\to\mathcal{D}(Fx,Fy)$ is
+surjective (respectively, injective), \emph{fully faithful} if it is both, and
+\emph{essentially surjective} if every object of $\mathcal{D}$ is isomorphic
+to an object $Fc$ \cite[Definition~1.5.7]{Riehl2016}. A faithful functor that
+is injective on objects is an \emph{embedding}; it identifies $\mathcal{C}$
+with a subcategory of $\mathcal{D}$, which is full if the embedding is full
+\cite[Remark~1.5.8]{Riehl2016}. A fully faithful functor reflects
+isomorphisms: if $Ff$ is an isomorphism, so is $f$
+\cite[Exercise~1.5.iv]{Riehl2016}; indeed, an inverse of $Ff$ is $Fh$ for some
+$h$, by fullness, and faithfulness gives $hf=1$ and $fh=1$.
+\end{definition}
+
+\begin{example}\label{ex:concrete-categories}
+\uses{def:full-faithful, ex:functors}
+A \emph{concrete category} is a category with a faithful functor to
+$\mathbf{Set}$, such as the forgetful functors of
+Example~\ref{ex:functors} \cite[Definition~1.6.17]{Riehl2016}. The forgetful
+functor from topological spaces to sets is faithful but not full, and it does
+not reflect isomorphisms: a continuous bijection need not be a homeomorphism
+(Example~\ref{ex:mono-epi-not-iso}).
+\end{example}

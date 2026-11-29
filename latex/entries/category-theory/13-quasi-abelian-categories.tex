@@ -1,53 +1,43 @@
-\section{Additive and quasi-abelian categories}\label{sec:quasi-abelian-categories}
+\section{Quasi-abelian categories and the left heart}\label{sec:quasi-abelian-categories}
 
-The abelian topological groups and the continuous homomorphisms form an
-additive category, but not an abelian one: a continuous injective homomorphism
-with dense image, such as the inclusion of the discrete group $\mathbb{Q}$ in
-$\mathbb{R}$, is both a monomorphism and an epimorphism without being an
-isomorphism (Example~\ref{ex:rationals-in-reals}). The categories of
-Hausdorff, of locally compact and of Polish abelian groups are quasi-abelian,
-and a quasi-abelian category has a canonical completion to an abelian
-category, its left heart. This entry recalls these notions of category theory
-as they are used for topological groups in \cite{Lupini2024Heart} and
-\cite{CasarosaCodenottiLupini2026}, with Bühler's survey \cite{Buhler2010}
-for exact structures. They belong to the part Category theory, which has no
-entries yet, and are stated here briefly, with descriptive labels.
-
-\begin{definition}[Additive category]\label{def:additive-category}
-A category is \emph{preadditive} if each of its sets of morphisms
-$\mathrm{Hom}(A,B)$ is an abelian group and composition is bilinear. In a
-preadditive category, binary products and binary coproducts coincide and are
-called \emph{biproducts}, and an object is initial if and only if it is
-terminal, in which case it is a \emph{zero object}. An \emph{additive category}
-is a preadditive category with a zero object $0$ in which every pair of objects
-$A,B$ has a biproduct $A\oplus B$. A functor $F$ between additive categories is
-\emph{additive} if $F(f_0+f_1)=F(f_0)+F(f_1)$ for all morphisms
-$f_0,f_1\colon A\to B$, equivalently if it preserves biproducts of pairs of
-objects \cite[Section~2.1]{Lupini2024Heart},
-\cite[Section~2.1]{CasarosaCodenottiLupini2026}.
-\end{definition}
+In an additive category with kernels and cokernels, a morphism is strict when
+the canonical morphism from its coimage to its image is an isomorphism; the
+abelian categories are those in which every morphism is strict. In a
+quasi-abelian category, kernels are stable under pushouts and cokernels under
+pullbacks, but a morphism that is monic and epic need not be an isomorphism.
+Banach spaces, Fr\'echet spaces and Hausdorff, locally compact or Polish
+abelian groups form quasi-abelian categories that are not abelian. Schneiders
+developed their homological algebra in his memoir \cite{Schneiders1999}: a
+quasi-abelian category has a canonical completion to an abelian category, its
+left heart, with the same derived category. The notions of this entry are
+used for topological groups in \cite{Lupini2024Heart} and
+\cite{CasarosaCodenottiLupini2026}, whose formulations are followed here,
+with Bühler's survey \cite{Buhler2010} for exact structures.
 
 \begin{definition}[Quasi-abelian category]\label{def:quasi-abelian-category}
-\uses{def:additive-category}
+\uses{def:additive-category, def:exact-structure}
 An additive category $\mathcal{A}$ is \emph{quasi-abelian} if every morphism
 has a kernel and a cokernel, the class of kernels is stable under push-out
 along arbitrary morphisms, and the class of cokernels is stable under
 pull-back along arbitrary morphisms \cite[Definition~4.1]{Buhler2010},
-\cite[Section~2.2]{Lupini2024Heart}; Rump calls such categories almost
+\cite[Section~2.2]{Lupini2024Heart}; Schneiders states the axioms in terms of
+strict monomorphisms and strict epimorphisms (Definition~\ref{def:strict-morphism})
+\cite[Definition~1.1.3]{Schneiders1999}, and Rump calls such categories almost
 abelian \cite[Section~2.2]{Lupini2024Heart}. The opposite of a quasi-abelian
 category is quasi-abelian \cite[Remark~4.2]{Buhler2010}. A
 \emph{kernel--cokernel pair} is a pair $(f,g)$ of morphisms
 $A\xrightarrow{f}B\xrightarrow{g}C$ such that $f$ is a kernel of $g$ and $g$ is
 a cokernel of $f$; in a quasi-abelian category the class of all
 kernel--cokernel pairs is an exact structure in the sense of Quillen
-\cite[Definition~2.1 and Proposition~4.4]{Buhler2010}, and its members are
-the \emph{short exact sequences} $0\to A\to B\to C\to0$ of $\mathcal{A}$
-\cite[Section~2.3]{Lupini2024Heart},
+(Definition~\ref{def:exact-structure}) \cite[Definition~2.1 and
+Proposition~4.4]{Buhler2010}, \cite[Remark~1.1.11]{Schneiders1999}, and its
+members are the \emph{short exact sequences} $0\to A\to B\to C\to0$ of
+$\mathcal{A}$ \cite[Section~2.3]{Lupini2024Heart},
 \cite[Section~2.6]{CasarosaCodenottiLupini2026}.
 \end{definition}
 
 \begin{definition}[Strict morphism]\label{def:strict-morphism}
-\uses{def:quasi-abelian-category}
+\uses{def:quasi-abelian-category, def:abelian-category}
 Let $f\colon A\to B$ be a morphism of a quasi-abelian category. Its
 \emph{image} is the subobject $\mathrm{im}(f)=\ker(\mathrm{coker}(f))$ of $B$
 and its \emph{coimage} is the quotient $\mathrm{coim}(f)=\mathrm{coker}(\ker(f))$
@@ -55,7 +45,8 @@ of $A$. There is a unique morphism $\bar f\colon\mathrm{coim}(f)\to\mathrm{im}(f
 whose composite with the morphisms $A\to\mathrm{coim}(f)$ and
 $\mathrm{im}(f)\to B$ is $f$, and $\bar f$ is monic and epic. The morphism $f$
 is \emph{strict} if $\bar f$ is an isomorphism
-\cite[Section~2.2]{Lupini2024Heart}, \cite[Proposition~4.8]{Buhler2010}.
+\cite[Section~2.2]{Lupini2024Heart}, \cite[Proposition~4.8]{Buhler2010},
+\cite[Definition~1.1.1 and Corollary~1.1.5]{Schneiders1999}.
 \end{definition}
 
 \begin{proposition}\label{prop:quasi-abelian-properties}
@@ -70,19 +61,45 @@ In a quasi-abelian category:
   strict monomorphisms;
 \item all finite limits and all finite colimits exist
 \end{enumerate}
-\cite[Section~2.2]{Lupini2024Heart}.
+\cite[Section~2.2]{Lupini2024Heart}. Items (1) and (2) hold in every additive
+category with kernels and cokernels \cite[Remark~1.1.2]{Schneiders1999}, and
+item (3) is \cite[Proposition~1.1.7]{Schneiders1999}.
 \end{proposition}
 
-\begin{definition}[Abelian category]\label{def:abelian-category}
-\uses{def:quasi-abelian-category, def:strict-morphism}
-An \emph{abelian category} is a quasi-abelian category in which every monic
-morphism is a kernel and every epic morphism is a cokernel, or equivalently
-every morphism is strict \cite[Section~2.3]{Lupini2024Heart},
-\cite[Remark~4.7]{Buhler2010}.
-\end{definition}
+\begin{remark}\label{rem:abelian-quasi-abelian}
+\uses{def:strict-morphism, def:abelian-category, thm:abelian-properties}
+An abelian category is quasi-abelian: kernels and cokernels exist, and in an
+abelian category a pushout of a monomorphism is a monomorphism and every
+monomorphism is a kernel (Theorem~\ref{thm:abelian-properties}), and dually.
+Conversely, a quasi-abelian category is abelian if and only if every morphism
+is strict, or equivalently every monomorphism is a kernel and every
+epimorphism is a cokernel \cite[Remark~4.7]{Buhler2010},
+\cite[Section~2.3]{Lupini2024Heart}; this is Grothendieck's axiom AB~2)
+(Definition~\ref{def:abelian-category}). Bühler records that the additive
+categories with kernels and cokernels in which every $\bar f$ is monic and
+epic have been called semi-abelian, that every quasi-abelian category is of
+this kind, and that Rump found a semi-abelian category in this sense that is
+not quasi-abelian, against a conjecture of Raikov
+\cite[Remark~4.10]{Buhler2010}. These semi-abelian categories are unrelated to
+the semi-abelian categories of Definition~\ref{def:homological-category}.
+\end{remark}
+
+\begin{example}\label{ex:quasi-abelian-categories}
+\uses{def:quasi-abelian-category, rem:abelian-quasi-abelian}
+Abelian categories are quasi-abelian. The categories of Banach spaces and of
+Fr\'echet spaces with the continuous linear maps are quasi-abelian, by the
+open mapping theorem; in the category of Banach spaces, the epimorphisms
+are the maps with dense range \cite[Examples~13.1 and~13.2]{Buhler2010}, so
+an injective map with dense range that is not surjective is monic and epic
+without being an isomorphism. The
+categories of Hausdorff, of locally compact and of Polish abelian groups are
+quasi-abelian and not abelian
+(Propositions~\ref{prop:hausdorff-abelian-quasi-abelian}
+and~\ref{prop:polish-abelian-quasi-abelian}).
+\end{example}
 
 \begin{definition}[Exact functors]\label{def:exact-functors}
-\uses{def:quasi-abelian-category, def:abelian-category}
+\uses{def:quasi-abelian-category, def:abelian-category, def:preserve-reflect-create}
 A functor between categories with finite limits (respectively, finite colimits)
 is \emph{finitely continuous} (respectively, \emph{finitely cocontinuous}) if it
 preserves finite limits (respectively, finite colimits). Let $F$ be a functor
@@ -92,7 +109,14 @@ kernel of $F(B)\to F(C)$; it is \emph{right exact} if $F(B)\to F(C)$ is a
 cokernel of $F(A)\to F(B)$ for every such sequence; and it is \emph{exact} if
 it is both \cite[Section~2.3]{Lupini2024Heart}. Such a functor is exact and
 finitely continuous if and only if it is additive, exact and preserves
-monomorphisms \cite[Corollary~2.2]{Lupini2024Heart}.
+monomorphisms \cite[Corollary~2.2]{Lupini2024Heart}. In this entry and in the
+entries on topological groups that use it, ``left exact'' and ``right exact''
+have this meaning, which follows \cite{Lupini2024Heart} and differs from the
+one of Definition~\ref{def:preserve-reflect-create}; Schneiders distinguishes
+several classes of left exact functors between quasi-abelian categories
+\cite[Definitions~1.1.12--1.1.18 and Proposition~1.1.15]{Schneiders1999}.
+An additive functor between abelian categories that is exact in this sense
+is exact in the sense of Definition~\ref{def:exact-functor-abelian}.
 \end{definition}
 
 \begin{definition}[Thick subcategory of a quasi-abelian category]\label{def:thick-subcategory}
@@ -122,11 +146,12 @@ in $\mathcal{B}$ \cite[Lemma~2.8]{CasarosaCodenottiLupini2026}.
 \end{lemma}
 
 \begin{definition}[Projective and injective objects]\label{def:projective-injective}
-\uses{def:quasi-abelian-category}
+\uses{def:quasi-abelian-category, def:exact-structure}
 Let $\mathcal{A}$ be a quasi-abelian category with its short exact sequences.
 An object $P$ is \emph{projective} if the functor $\mathrm{Hom}(P,-)$ to
 abelian groups is exact, and an object $I$ is \emph{injective} if
-$\mathrm{Hom}(-,I)$ is exact \cite[Definition~11.1]{Buhler2010}. Equivalently,
+$\mathrm{Hom}(-,I)$ is exact; Bühler gives these definitions for every exact
+category \cite[Definition~11.1]{Buhler2010}. Equivalently,
 $P$ is projective if and only if every cokernel with target $P$ has a right
 inverse \cite[Proposition~11.3]{Buhler2010}, and dually for injective objects
 \cite[Remark~11.2]{Buhler2010}. The category $\mathcal{A}$ has \emph{enough
@@ -137,21 +162,26 @@ kernel whose target is injective \cite[Definition~11.9]{Buhler2010},
 dimension} of $\mathcal{A}$ is the least $d$ such that the groups
 $\mathrm{Ext}^n(A,B)$ computed in the derived category of $\mathcal{A}$
 vanish for all objects $A,B$ and all $n>d$, if there is one
-\cite[Section~2.15]{CasarosaCodenottiLupini2026}.
+\cite[Section~2.15]{CasarosaCodenottiLupini2026}. In the category of Banach
+spaces there are enough projectives and enough injectives
+\cite[Example~13.1]{Buhler2010}.
 \end{definition}
 
 \begin{definition}[Left heart]\label{def:left-heart}
 \uses{def:quasi-abelian-category, def:abelian-category}
 Let $\mathcal{A}$ be a quasi-abelian category and $D(\mathcal{A})$ its derived
 category. The \emph{left heart} $\mathrm{LH}(\mathcal{A})$ of $\mathcal{A}$
-is the heart of $D(\mathcal{A})$ for its canonical left truncation structure;
+is the heart of $D(\mathcal{A})$ for its canonical left truncation structure
+\cite[Definition~1.2.18]{Schneiders1999};
 concretely, it is the full subcategory of $D(\mathcal{A})$ of the complexes
 $A$ with $A^n=0$ for $n\notin\{-1,0\}$ whose differential $A^{-1}\to A^0$ is
 monic, and $\mathcal{A}$ is identified with the complexes concentrated in
 degree $0$ \cite[Section~2.18]{CasarosaCodenottiLupini2026},
-\cite[Section~1]{Lupini2024Heart}, following Schneiders. The same category
-appears, under other names, as the left abelian cover of Rump and the right
-abelian envelope of Bodzenta and Bondal \cite[Section~2.3]{Lupini2024Heart}.
+\cite[Section~1]{Lupini2024Heart}; Schneiders describes it as a localisation
+of the category of such complexes \cite[Corollary~1.2.21]{Schneiders1999}.
+The same category appears, under other names, as the left abelian cover of
+Rump and the right abelian envelope of Bodzenta and Bondal
+\cite[Section~2.3]{Lupini2024Heart}.
 \end{definition}
 
 \begin{theorem}\label{thm:left-heart}
@@ -161,38 +191,43 @@ $I\colon\mathcal{A}\to\mathrm{LH}(\mathcal{A})$ the inclusion functor.
 \begin{enumerate}
 \item $\mathrm{LH}(\mathcal{A})$ is an abelian category, and $I$ is fully
   faithful, finitely continuous and exact \cite[Proposition~2.3]{Lupini2024Heart},
-  \cite[Section~2.18]{CasarosaCodenottiLupini2026}.
+  \cite[Section~2.18]{CasarosaCodenottiLupini2026},
+  \cite[Corollary~1.2.28]{Schneiders1999}.
 \item The essential image of $I$ is closed under extensions and under
-  subobjects in $\mathrm{LH}(\mathcal{A})$ \cite[Proposition~2.3]{Lupini2024Heart}.
+  subobjects in $\mathrm{LH}(\mathcal{A})$ \cite[Proposition~2.3]{Lupini2024Heart},
+  \cite[Proposition~1.2.29]{Schneiders1999}.
 \item Every object $M$ of $\mathrm{LH}(\mathcal{A})$ has a presentation by a
   short exact sequence $0\to A_0\to\hat A\to M\to0$ of
   $\mathrm{LH}(\mathcal{A})$ in which $A_0\to\hat A$ is a morphism of
   $\mathcal{A}$, and $M$ is isomorphic to an object of $\mathcal{A}$ if and
   only if $A_0\to\hat A$ is a strict monomorphism of $\mathcal{A}$
-  \cite[Proposition~2.3]{Lupini2024Heart}.
+  \cite[Proposition~2.3]{Lupini2024Heart},
+  \cite[Proposition~1.2.29]{Schneiders1999}.
 \item $I$ has a left adjoint $U$ with $U\circ I$ isomorphic to the identity,
   so that $\mathcal{A}$ is a reflective subcategory of $\mathrm{LH}(\mathcal{A})$
-  \cite[Proposition~2.3]{Lupini2024Heart}.
+  \cite[Proposition~2.3]{Lupini2024Heart},
+  \cite[Proposition~1.2.27]{Schneiders1999}.
 \item For every abelian category $\mathcal{M}$, composition with $I$ is an
   equivalence from the category of right exact functors
   $\mathrm{LH}(\mathcal{A})\to\mathcal{M}$ to that of right exact functors
   $\mathcal{A}\to\mathcal{M}$, and it restricts to an equivalence between the
   finitely continuous exact functors on both sides
-  \cite[Proposition~2.3]{Lupini2024Heart}.
+  \cite[Proposition~2.3]{Lupini2024Heart}; Schneiders proves the first part
+  \cite[Proposition~1.2.34]{Schneiders1999}.
 \item If $\mathcal{B}$ is an abelian category and
   $J\colon\mathcal{A}\to\mathcal{B}$ is a fully faithful functor whose
   essential image is closed under subobjects, and every object of
   $\mathcal{B}$ is the target of an epimorphism from an object $J(A)$, then $J$
   extends to an equivalence of categories
-  $\mathrm{LH}(\mathcal{A})\to\mathcal{B}$ \cite[Proposition~2.3]{Lupini2024Heart}.
+  $\mathrm{LH}(\mathcal{A})\to\mathcal{B}$ \cite[Proposition~2.3]{Lupini2024Heart},
+  \cite[Proposition~1.2.36]{Schneiders1999}.
 \item If $\mathcal{A}$ has countable limits, so does $\mathrm{LH}(\mathcal{A})$,
   and $I$ preserves them \cite[Proposition~6.1]{Lupini2024Heart}.
 \item $I$ induces an equivalence of derived categories
   $D(\mathcal{A})\to D(\mathrm{LH}(\mathcal{A}))$
-  \cite[Section~2.18]{CasarosaCodenottiLupini2026}.
+  \cite[Section~2.18]{CasarosaCodenottiLupini2026},
+  \cite[Proposition~1.2.32]{Schneiders1999}.
 \end{enumerate}
-Lupini collects items (1) to (6) from Schneiders's memoir on quasi-abelian
-categories, and Casarosa, Codenotti and Lupini record item (8) from it.
 \end{theorem}
 
 \begin{remark}\label{rem:left-heart-abelian}
@@ -204,5 +239,7 @@ $\mathrm{LH}(\mathcal{A})\to\mathcal{A}$ whose composite with $I$ is
 isomorphic to the identity. In general the objects of $\mathrm{LH}(\mathcal{A})$
 are formal quotients of objects of $\mathcal{A}$, as item (3) shows; the left
 heart is also described in the literature as a category of formal quotients
-\cite[Section~1]{Lupini2024Heart}.
+\cite[Section~1]{Lupini2024Heart}. For the category of abelian Polish groups,
+the left heart is the category of abelian groups with a Polish cover
+(Theorem~\ref{thm:left-heart-pab}).
 \end{remark}

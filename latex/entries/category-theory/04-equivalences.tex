@@ -1,0 +1,96 @@
+\section{Equivalences of categories}\label{sec:equivalences}
+
+Isomorphism of categories is too strict a notion for most purposes: the
+category of finite-dimensional vector spaces is not isomorphic to the category
+of matrices, yet the two describe the same linear algebra. An equivalence
+asks only for functors in both directions whose composites are naturally
+isomorphic to the identities, and it is detected by a criterion on the functor
+alone.
+
+\begin{definition}[Equivalence of categories]\label{def:equivalence-of-categories}
+\uses{def:natural-transformation}
+An \emph{equivalence} of categories consists of functors
+$F\colon\mathcal{C}\to\mathcal{D}$ and $G\colon\mathcal{D}\to\mathcal{C}$ and
+natural isomorphisms $\eta\colon1_{\mathcal{C}}\Rightarrow GF$ and
+$\epsilon\colon FG\Rightarrow1_{\mathcal{D}}$; then $\mathcal{C}$ and
+$\mathcal{D}$ are \emph{equivalent}, $\mathcal{C}\simeq\mathcal{D}$, and $G$ is
+a \emph{quasi-inverse} of $F$. Equivalence of categories is an equivalence
+relation \cite[Definition~1.5.4 and Lemma~1.5.5]{Riehl2016}. An
+\emph{isomorphism} of categories is a functor with an inverse functor; and a
+\emph{duality}, or \emph{anti-equivalence}, between $\mathcal{C}$ and
+$\mathcal{D}$ is an equivalence $\mathcal{C}^{\mathrm{op}}\simeq\mathcal{D}$.
+\end{definition}
+
+\begin{theorem}\label{thm:equivalence-criterion}
+\uses{def:equivalence-of-categories, def:full-faithful}
+A functor that is part of an equivalence of categories is fully faithful and
+essentially surjective. Conversely, assuming the axiom of choice, every fully
+faithful and essentially surjective functor is part of an equivalence
+\cite[Theorem~1.5.9]{Riehl2016}.
+\end{theorem}
+
+\begin{proof}
+Let $F$, $G$, $\eta$ and $\epsilon$ form an equivalence. The isomorphisms
+$\epsilon_d\colon FGd\to d$ show that $F$ is essentially surjective. Since
+$GFf=\eta_{c'}f\eta_c^{-1}$ for $f\colon c\to c'$, the functor $F$ is faithful,
+and by symmetry so is $G$. Given $k\colon Fc\to Fc'$, put
+$h=\eta_{c'}^{-1}\circ Gk\circ\eta_c$; then $GFh=Gk$, so $Fh=k$ by faithfulness
+of $G$, and $F$ is full. Conversely, let $F$ be fully faithful and essentially
+surjective, and choose for each object $d$ of $\mathcal{D}$ an object $Gd$ and
+an isomorphism $\epsilon_d\colon FGd\to d$. For $\ell\colon d\to d'$ there is,
+by full faithfulness, a unique morphism $G\ell$ with
+$F(G\ell)=\epsilon_{d'}^{-1}\,\ell\,\epsilon_d$; uniqueness makes $G$ a functor
+and $\epsilon$ natural. Finally $\eta_c\colon c\to GFc$ is defined as the
+unique morphism with $F\eta_c=\epsilon_{Fc}^{-1}$; it is an isomorphism because
+$F$ reflects isomorphisms, and it is natural by faithfulness of $F$
+\cite[proof of Theorem~1.5.9]{Riehl2016}.
+\end{proof}
+
+\begin{example}\label{ex:equivalences}
+\uses{thm:equivalence-criterion}
+\begin{enumerate}
+\item For a field $k$, the category of finite-dimensional vector spaces over
+  $k$ is equivalent to the category whose objects are the natural numbers and
+  whose morphisms are the matrices over $k$; the equivalence sends $n$ to
+  $k^n$, and a quasi-inverse requires the choice of a basis of each space
+  \cite[Example~1.5.6 and Corollary~1.5.11]{Riehl2016}.
+\item A groupoid is \emph{connected} if any two objects are joined by a
+  morphism. A connected groupoid is equivalent to the automorphism group of
+  any of its objects, viewed as a one-object category; for the fundamental
+  groupoid of a path-connected space, this shows that the fundamental groups
+  at different base points are isomorphic
+  \cite[Proposition~1.5.12 and Corollary~1.5.13]{Riehl2016}.
+\item The category of pointed sets is equivalent to the category of sets and
+  partially defined functions \cite[Example~1.5.6]{Riehl2016}.
+\item Pontryagin duality is a duality of the category of locally compact
+  abelian groups with itself (Theorem~\ref{thm:pontryagin-duality-equivalence}).
+\end{enumerate}
+\end{example}
+
+\begin{definition}[Skeleton]\label{def:skeleton-category}
+\uses{thm:equivalence-criterion}
+A category is \emph{skeletal} if isomorphic objects in it are equal. Choosing
+one object in each isomorphism class of a category $\mathcal{C}$ and taking
+the full subcategory on these objects gives a skeletal category equivalent to
+$\mathcal{C}$, by Theorem~\ref{thm:equivalence-criterion}; it is the
+\emph{skeleton} of $\mathcal{C}$, unique up to isomorphism. An equivalence
+between skeletal categories is an isomorphism, so two categories are
+equivalent if and only if their skeletons are isomorphic
+\cite[Definition~1.5.15 and Remark~1.5.16]{Riehl2016}.
+\end{definition}
+
+\begin{remark}\label{rem:equivalence-invariance}
+\uses{def:equivalence-of-categories}
+Notions defined by composition and by the existence of morphisms, such as
+isomorphisms, monomorphisms, epimorphisms and the limits and colimits of
+Section~\ref{sec:limits}, are invariant under equivalence: an equivalence
+preserves, reflects and creates all limits and colimits
+(Proposition~\ref{prop:creation}). Riehl notes that Grothendieck introduced
+equivalences of categories in the form of adjoint equivalences
+(Proposition~\ref{prop:adjoint-equivalence}) \cite[p.~30, footnote~37]{Riehl2016}.
+Properties that depend on the objects themselves, such as having exactly one
+object in an isomorphism class, are not invariant; a choice of quasi-inverse
+generally requires the axiom of choice, and even when one functor of an
+equivalence is natural in some parameter the quasi-inverse need not be
+\cite[Remark~1.5.14]{Riehl2016}.
+\end{remark}

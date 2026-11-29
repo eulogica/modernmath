@@ -21,10 +21,10 @@ measure](#sec-locally-compact-groups),
 [Pontryagin duality](#sec-pontryagin-duality). *Topological rings and fields*
 treats [topological rings and modules and their completions](#sec-topological-rings),
 [topological division rings and fields with absolute values](#sec-topological-fields).
-*Categories of topological groups* recalls
+*Categories of topological groups* uses the
 [quasi-abelian categories and their left hearts](#sec-quasi-abelian-categories),
-and [regular, exact and homological categories and their exact completions](#sec-regular-categories);
-shows that [the Hausdorff, the locally compact and the Polish abelian groups](#sec-categories-abelian-groups)
+and the [regular, exact and homological categories and their exact completions](#sec-regular-categories),
+of the part Category theory; shows that [the Hausdorff, the locally compact and the Polish abelian groups](#sec-categories-abelian-groups)
 form quasi-abelian categories that are not abelian, with many thick
 subcategories, Pontryagin duality as an equivalence and the known projective
 and injective objects; describes the
@@ -39,8 +39,8 @@ separable completely metrizable groups, and the part on
 [topological dynamics](#sec-about) uses the right uniformity of
 [](#sec-group-uniformities) for its greatest ambits. The last strand
 uses the Polish subgroups of the part on Borel complexity
-([](#sec-polish-subgroups)); its general categorical notions belong to
-the part Category theory, which has no entries yet, and are recalled briefly in
+([](#sec-polish-subgroups)); its general categorical background is now in
+the part [Category theory](#sec-about-ct), in
 [](#sec-quasi-abelian-categories) and [](#sec-regular-categories).
 
 **Conventions.** Topological groups are not assumed to be Hausdorff,
@@ -76,8 +76,8 @@ publisher's copy of the edition read. Attributions to authors whose works are
 not cited directly are those of the cited works, and say so. The short proofs
 follow the cited sources, except for a few short deductions from cited results,
 such as the proof of {prf:ref}`prop-compact-discrete-abelian`.
-[](#sec-regular-categories) and [](#sec-exact-completion-polish)
-rest on the editor's preprint {cite}`LupiniExactCompletion2026`, read in its
+[](#sec-exact-completion-polish)
+rests on the editor's preprint {cite}`LupiniExactCompletion2026`, read in its
 version 1, which has not been refereed; the other sections of the last strand
 rest on refereed papers and on Bühler's survey. The entries have not yet been
 reviewed by the editor or by experts.

@@ -1,0 +1,164 @@
+\section{Categories}\label{sec:categories}
+
+A category consists of objects and of morphisms between them, with an
+associative composition that has identities. Groups and homomorphisms,
+topological spaces and continuous maps, modules over a ring and linear maps
+form categories, and so do a single group, a partially ordered set or the
+matrices over a ring, whose morphisms are not maps at all. Reversing all the
+morphisms of a category gives its opposite category, so that every notion and
+every theorem of category theory has a dual.
+
+\begin{definition}[Category]\label{def:category}
+A \emph{category} $\mathcal{C}$ consists of a collection of \emph{objects}, a
+collection of \emph{morphisms}, each with a specified \emph{domain} and
+\emph{codomain} (one writes $f\colon X\to Y$ for a morphism with domain $X$
+and codomain $Y$), an \emph{identity morphism} $1_X\colon X\to X$ for each
+object $X$, and for each pair of morphisms $f\colon X\to Y$ and
+$g\colon Y\to Z$ a \emph{composite} $gf=g\circ f\colon X\to Z$, such that
+$1_Yf=f=f1_X$ for every $f\colon X\to Y$ and $h(gf)=(hg)f$ whenever the
+composites are defined \cite[Definition~1.1.1]{Riehl2016}. The collection of
+morphisms from $X$ to $Y$ is written $\mathcal{C}(X,Y)$ or $\mathrm{Hom}(X,Y)$
+\cite[(1.1.8)]{Riehl2016}. A category is \emph{small} if its morphisms form a
+set, and \emph{locally small} if each $\mathcal{C}(X,Y)$ is a set
+\cite[Definitions~1.1.6 and~1.1.7]{Riehl2016}. A \emph{subcategory}
+$\mathcal{D}$ of $\mathcal{C}$ is given by a subcollection of the objects and
+of the morphisms that contains the domain, the codomain and the identities of
+its objects and morphisms and is closed under composition; it is \emph{full}
+if $\mathcal{D}(X,Y)=\mathcal{C}(X,Y)$ for all objects $X,Y$ of $\mathcal{D}$
+\cite[p.~8 and Remark~1.5.8]{Riehl2016}.
+\end{definition}
+
+\begin{example}\label{ex:categories}
+\uses{def:category}
+\begin{enumerate}
+\item The sets and the functions between them form a category
+  $\mathbf{Set}$; so do topological spaces and continuous maps
+  ($\mathbf{Top}$), groups and homomorphisms ($\mathbf{Grp}$), unital rings
+  and unital homomorphisms, and the left modules over a ring $R$ and their
+  homomorphisms ($R\text{-}\mathbf{Mod}$, written $\mathbf{Ab}$ when
+  $R=\mathbb{Z}$) \cite[Example~1.1.3]{Riehl2016}. None of these is small;
+  all are locally small \cite[p.~7]{Riehl2016}.
+\item For a unital ring $R$ there is a category whose objects are the
+  positive integers and whose morphisms $n\to m$ are the $m\times n$ matrices
+  over $R$, composed by matrix multiplication. A monoid, in particular a
+  group $G$, is a category $BG$ with one object whose morphisms are the
+  elements of $G$. A preordered set $(P,\leq)$ is a category with exactly
+  one morphism $x\to y$ when $x\leq y$ and none otherwise
+  \cite[Example~1.1.4]{Riehl2016}.
+\item The small categories and the functors between them
+  (Definition~\ref{def:functor}) form a category $\mathbf{Cat}$
+  \cite[p.~20]{Riehl2016}.
+\end{enumerate}
+\end{example}
+
+\begin{remark}[Size]\label{rem:foundations}
+\uses{def:category}
+The objects of $\mathbf{Set}$ do not form a set, which is why
+Definition~\ref{def:category} speaks of collections. Eilenberg and Mac Lane
+regarded the concept of a category as ``essentially an auxiliary one'', needed
+only so that every functor has a definite class as domain and range, and left
+the reader free to choose a foundation \cite[\S6, pp.~246--247]{EilenbergMacLane1945}.
+A common choice is to work with Grothendieck universes, as in
+\cite[Expos\'e~I, \S\S0--1]{ArtinGrothendieckVerdier1972}; Riehl takes the existence of a sequence of
+inaccessible cardinals as one way of doing so
+\cite[Remark~1.1.5]{Riehl2016}. In this part, the size conditions that matter
+are stated explicitly: smallness of the categories that index diagrams, and
+local smallness of the categories in which representable functors are formed.
+\end{remark}
+
+\begin{definition}[Opposite category and duality]\label{def:opposite-category}
+\uses{def:category}
+The \emph{opposite} $\mathcal{C}^{\mathrm{op}}$ of a category $\mathcal{C}$
+has the same objects and a morphism $f^{\mathrm{op}}\colon Y\to X$ for each
+morphism $f\colon X\to Y$ of $\mathcal{C}$, with $g^{\mathrm{op}}f^{\mathrm{op}}
+=(fg)^{\mathrm{op}}$ \cite[Definition~1.2.1]{Riehl2016}. The axioms of a
+category are self-dual, so every theorem about all categories, applied to the
+opposite categories, gives a \emph{dual} theorem, in which the direction of
+every morphism is reversed \cite[pp.~9--10]{Riehl2016}. For instance, the
+opposite of a group, viewed as a category $BG$, is the category $B(G^{\mathrm{op}})$
+of the opposite group \cite[Example~1.2.2]{Riehl2016}.
+\end{definition}
+
+\begin{definition}[Isomorphisms, monomorphisms and epimorphisms]\label{def:special-morphisms}
+\uses{def:category}
+A morphism $f\colon X\to Y$ is an \emph{isomorphism} if there is a morphism
+$g\colon Y\to X$ with $gf=1_X$ and $fg=1_Y$; then $X$ and $Y$ are
+\emph{isomorphic}, $X\cong Y$. An isomorphism from an object to itself is an
+\emph{automorphism}, and a \emph{groupoid} is a category in which every
+morphism is an isomorphism \cite[Definitions~1.1.9 and~1.1.11]{Riehl2016}.
+The morphism $f$ is a \emph{monomorphism} (or is \emph{monic}) if $fh=fk$
+implies $h=k$ for all morphisms $h,k\colon W\to X$, and an \emph{epimorphism}
+(or \emph{epic}) if $hf=kf$ implies $h=k$ for all $h,k\colon Y\to Z$; these
+notions are dual to each other \cite[Definition~1.2.7]{Riehl2016}. If
+$rs=1_X$ for morphisms $s\colon X\to Y$ and $r\colon Y\to X$, then $s$ is a
+\emph{split monomorphism} (a \emph{section} of $r$) and $r$ is a \emph{split
+epimorphism} (a \emph{retraction} of $s$) \cite[Example~1.2.9]{Riehl2016}.
+\end{definition}
+
+\begin{proposition}\label{prop:special-morphisms}
+\uses{def:special-morphisms, def:opposite-category}
+In any category:
+\begin{enumerate}
+\item a morphism $f\colon X\to Y$ is an isomorphism if and only if, for every
+  object $W$, composition with $f$ is a bijection
+  $\mathcal{C}(W,X)\to\mathcal{C}(W,Y)$, if and only if, for every object
+  $Z$, composition with $f$ is a bijection $\mathcal{C}(Y,Z)\to\mathcal{C}(X,Z)$
+  \cite[Lemma~1.2.3]{Riehl2016};
+\item split monomorphisms are monic and split epimorphisms are epic; in
+  particular every isomorphism is monic and epic
+  \cite[Examples~1.2.9 and~1.2.10]{Riehl2016};
+\item composites of monomorphisms are monomorphisms, and if $gf$ is monic
+  then $f$ is monic; dually, composites of epimorphisms are epimorphisms, and
+  if $gf$ is epic then $g$ is epic \cite[Lemma~1.2.11]{Riehl2016}.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+For (1), if $f$ has an inverse $g$ then composition with $g$ inverts
+composition with $f$. Conversely, if $f_*\colon\mathcal{C}(Y,X)\to\mathcal{C}(Y,Y)$
+is bijective there is $g\colon Y\to X$ with $fg=1_Y$; then $f(gf)=f=f1_X$, and
+injectivity of $f_*\colon\mathcal{C}(X,X)\to\mathcal{C}(X,Y)$ gives $gf=1_X$.
+The second equivalence is the first one in $\mathcal{C}^{\mathrm{op}}$
+\cite[proof of Lemma~1.2.3]{Riehl2016}. For (2), if $rs=1_X$ and $sh=sk$, then
+$h=rsh=rsk=k$, and dually. For (3), if $f$ and $g$ are monic and $gfh=gfk$,
+then $fh=fk$ and $h=k$; if $gf$ is monic and $fh=fk$, then $gfh=gfk$ and
+$h=k$. The statements about epimorphisms are dual.
+\end{proof}
+
+\begin{example}\label{ex:mono-epi-not-iso}
+\uses{prop:special-morphisms, ex:categories}
+In $\mathbf{Set}$ the monomorphisms are the injections, the epimorphisms are
+the surjections and the isomorphisms are the bijections
+\cite[Examples~1.1.10 and~1.2.8]{Riehl2016}. A morphism that is monic and epic
+need not be an isomorphism: the inclusion $\mathbb{Z}\to\mathbb{Q}$ is monic
+and epic in the category of unital rings, but there is no ring homomorphism
+$\mathbb{Q}\to\mathbb{Z}$ \cite[Example~1.2.10]{Riehl2016}. In the category of
+topological spaces the isomorphisms are the homeomorphisms, which is more than
+being a continuous bijection \cite[Example~1.1.10]{Riehl2016}. A similar
+example among topological groups, the inclusion of the discrete group
+$\mathbb{Q}$ in $\mathbb{R}$, is in Example~\ref{ex:rationals-in-reals}.
+\end{example}
+
+\begin{definition}[Initial, terminal and zero objects]\label{def:initial-terminal}
+\uses{def:category}
+An object $I$ is \emph{initial} if for every object $X$ there is exactly one
+morphism $I\to X$, and \emph{terminal} if for every object $X$ there is
+exactly one morphism $X\to I$ \cite[Definition~1.6.14]{Riehl2016}. A
+\emph{zero object} is an object that is both initial and terminal; in a
+category with a zero object $0$, a morphism is a \emph{zero morphism} if it
+factors through $0$, and there is exactly one zero morphism $0\colon X\to Y$
+between any two objects \cite[Definitions~1.1.1 and~1.1.2 and
+Proposition~1.1.3]{Borceux1994Vol2}.
+\end{definition}
+
+\begin{example}\label{ex:initial-terminal}
+\uses{def:initial-terminal, ex:categories}
+The empty set is initial and a one-point set is terminal in $\mathbf{Set}$
+and in $\mathbf{Top}$; the trivial group and the zero module are zero objects
+of $\mathbf{Grp}$ and of $R\text{-}\mathbf{Mod}$; $\mathbb{Z}$ is initial and
+the zero ring is terminal among unital rings; and the category of fields has
+neither an initial nor a terminal object, since there are no homomorphisms
+between fields of different characteristic \cite[Example~1.6.15]{Riehl2016}.
+Any two initial objects, and any two terminal objects, are isomorphic by a
+unique isomorphism (Corollary~\ref{cor:terminal-unique}).
+\end{example}
