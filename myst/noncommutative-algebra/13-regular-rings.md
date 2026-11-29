@@ -7,9 +7,11 @@ semisimple rings and the J-semisimple rings
 ({prf:ref}`prop-semisimple-regular` and {prf:ref}`prop-regular-j-semisimple`),
 and their one-sided ideals are as simple as possible without a chain
 condition: the finitely generated ones are direct summands. Von Neumann
-introduced them in his lectures of 1936–37 on continuous geometry, to
-coordinatise complemented modular lattices
-([](#sec-principal-right-ideals)) (pp. v–vii of {cite}`VonNeumann1960`).
+introduced them in his work on continuous geometry, to coordinatise
+complemented modular lattices ([](#sec-principal-right-ideals)):
+Halperin records a note of 1936 on regular rings and the lectures of
+1936–37, Part II of the book, whose main content they are
+(pp. v–vii of {cite}`VonNeumann1960`).
 This section collects characterisations by idempotents and by flatness, and
 the constructions that preserve regularity. Following von Neumann and
 Tuganbaev it is written for right ideals and right modules; since the
@@ -30,7 +32,7 @@ For a ring $R$ the following are equivalent.
 1. Every factor ring of $R$ is semiprime, and every prime factor ring of
      $R$ is von Neumann regular.
 
-The same holds with ``left'' in place of ``right'' in (2)–(4). The
+The same holds with "left" in place of "right" in (2)–(4). The
 equivalence of (1) and (2) and of their left versions is von Neumann's
 (Part II, Theorem 2.2 of {cite}`VonNeumann1960`); for (3) and (4) see
 (Theorem 4.23 of {cite}`Lam2001`) and (Lemma 6.3 and

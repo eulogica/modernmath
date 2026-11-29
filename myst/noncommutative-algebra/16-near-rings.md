@@ -43,11 +43,15 @@ defined as for rings (Definitions 1.21 and 1.25 of {cite}`Pilz1983`).
      $(f+g)\circ h=f\circ h+g\circ h$ always holds, whereas $f\circ(g+h)=f\circ
      g+f\circ h$ for all $g,h$ only when $f$ is an endomorphism
      (p. ix of {cite}`Pilz1983`).
-1. For a commutative ring $R$ with identity, the polynomials $R[x]$ and
-     the formal power series $R[[x]]$, with addition and substitution
-     $(f\circ g)(x)=f(g(x))$, are near-rings, as are the affine maps of a
-     vector space with pointwise addition and composition
-     (Examples 1.4 of {cite}`Pilz1983`).
+1. For a commutative ring $R$ with identity, the polynomials $R[x]$, with
+     addition and substitution $(f\circ g)(x)=f(g(x))$, form a near-ring, and
+     so do the affine maps of a vector space with pointwise addition and
+     composition (Examples 1.4 of {cite}`Pilz1983`). Pilz lists the formal power
+     series $R[[x]]$ there as well; but $f(g(x))$ is not defined for all series
+     $f$ and $g$ (take $f=\sum_nx^n$ and $g=1+x$ over $\mathbb{Z}$), and it
+     is the series with constant term $0$ that form a near-ring under addition
+     and substitution; over a field, Pilz records Cartan's description of the
+     invertible elements of this near-ring (Examples 1.12 of {cite}`Pilz1983`).
 1. Every ring is a near-ring, and every group $\Gamma$ is a near-ring
      with the zero multiplication $\gamma\delta=o$ (Examples 1.4 of {cite}`Pilz1983`).
 1. The near-fields were the first near-rings to be studied: Dickson

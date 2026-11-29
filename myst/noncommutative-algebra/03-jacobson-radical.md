@@ -124,8 +124,10 @@ for the commutative and noncommutative cases (p. 61 of {cite}`Lam2001`).
 
 :::{prf:proof}
 For (1)$\Rightarrow$(2), suppose $JM=M\neq0$ and let $m_1,\dots,m_k$ be a
-minimal set of generators. Then $m_1=r_1m_1+\dots+r_km_k$ with $r_i\in J$;
-since $1-r_1$ is a unit, $m_1\in Rm_2+\dots+Rm_k$, a contradiction. Applying
+minimal set of generators. Then $m_1=r_1m_1+\dots+r_km_k$ with $r_i\in
+JR\subseteq\mathrm{rad}\,R$, since $\mathrm{rad}\,R$ is an ideal
+({prf:ref}`cor-jacobson-radical`); since $1-r_1$ is a unit,
+$m_1\in Rm_2+\dots+Rm_k$, a contradiction. Applying
 (2) to $M/N$ gives (3). For (3)$\Rightarrow$(1), if $y\in J$ lies outside a
 maximal left ideal $\mathfrak{m}$, then $\mathfrak{m}+JR=R$, and (3) with
 $M=R$ and $N=\mathfrak{m}$ gives $\mathfrak{m}=R$, a contradiction

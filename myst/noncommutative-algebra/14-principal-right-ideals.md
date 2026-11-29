@@ -79,9 +79,9 @@ proof of Theorem 2.4 of {cite}`VonNeumann1960`).
 :label: rem-coordinatisation
 
 Von Neumann constructs the ring in (2) as a matrix ring $M_n(S)$, where $S$
-is a ring of ``$L$-numbers'' defined from a homogeneous basis together with
+is a ring of "$L$-numbers" defined from a homogeneous basis together with
 elements that realise the perspectivities between its members (a
-``normalised frame''); the properties of regular rings and this proof are
+"normalised frame"); the properties of regular rings and this proof are
 the main content of Part II of his notes (Part II,
 Theorem 14.1 of {cite}`VonNeumann1960`; pp. vii and 287 of {cite}`VonNeumann1960`).
 Halperin notes that the coordinatisation

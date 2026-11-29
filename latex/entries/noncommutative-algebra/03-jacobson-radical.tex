@@ -62,7 +62,7 @@ as $R$ \cite[Propositions~4.6 and~4.8]{Lam2001}.
 \end{definition}
 
 \begin{remark}\label{rem:semisimple-terminology}
-\uses{def:j-semisimple, def:semisimple-ring}
+\uses{def:j-semisimple, def:semisimple-ring, cor:jacobson-radical, cor:semisimple}
 Lam warns that many books and papers call J-semisimple rings semisimple; in
 this part, as in his book, a semisimple ring is one whose modules are all
 semisimple (Definition~\ref{def:semisimple-ring}) \cite[p.~52]{Lam2001}. The
@@ -87,6 +87,7 @@ A finite sum of nilpotent left ideals is nilpotent
 \end{lemma}
 
 \begin{proof}
+\uses{cor:jacobson-radical}
 If $\mathfrak{A}$ is a nil left ideal and $y\in\mathfrak{A}$, then $xy$ is
 nilpotent for every $x$, so $1-xy$ is invertible with inverse
 $\sum_i(xy)^i$, and $y\in\mathrm{rad}\,R$ by Lemma~\ref{lem:jacobson-radical};
@@ -116,9 +117,12 @@ for the commutative and noncommutative cases \cite[p.~61]{Lam2001}.
 \end{theorem}
 
 \begin{proof}
+\uses{cor:jacobson-radical}
 For (1)$\Rightarrow$(2), suppose $JM=M\neq0$ and let $m_1,\dots,m_k$ be a
-minimal set of generators. Then $m_1=r_1m_1+\dots+r_km_k$ with $r_i\in J$;
-since $1-r_1$ is a unit, $m_1\in Rm_2+\dots+Rm_k$, a contradiction. Applying
+minimal set of generators. Then $m_1=r_1m_1+\dots+r_km_k$ with $r_i\in
+JR\subseteq\mathrm{rad}\,R$, since $\mathrm{rad}\,R$ is an ideal
+(Corollary~\ref{cor:jacobson-radical}); since $1-r_1$ is a unit,
+$m_1\in Rm_2+\dots+Rm_k$, a contradiction. Applying
 (2) to $M/N$ gives (3). For (3)$\Rightarrow$(1), if $y\in J$ lies outside a
 maximal left ideal $\mathfrak{m}$, then $\mathfrak{m}+JR=R$, and (3) with
 $M=R$ and $N=\mathfrak{m}$ gives $\mathfrak{m}=R$, a contradiction
@@ -137,7 +141,7 @@ For a ring $R$ the following are equivalent
 \end{theorem}
 
 \begin{proof}
-\uses{cor:semisimple-chain, thm:semisimple-ring}
+\uses{cor:semisimple-chain, thm:semisimple-ring, prop:semisimple-module}
 If $R$ is semisimple, write $R=\mathrm{rad}\,R\oplus\mathfrak{B}$; if
 $\mathrm{rad}\,R\neq0$, then $\mathfrak{B}$ lies in a maximal left ideal,
 which then contains $\mathrm{rad}\,R+\mathfrak{B}=R$; and $R$ is left artinian

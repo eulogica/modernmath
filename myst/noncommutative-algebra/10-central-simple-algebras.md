@@ -18,8 +18,9 @@ ideals are $0$ and $A$, and a *division algebra* if every non-zero
 element is invertible; a *central simple algebra* over $k$ is a central
 and simple one (Definition 24.14 of {cite}`Milne2017`). Every simple
 finite-dimensional algebra over $k$ is isomorphic to $M_n(D)$ for a division
-algebra $D$, unique up to isomorphism, and the centre of $M_n(D)$ is that of
-$D$ (Theorem 24.17 and p. 518 of {cite}`Milne2017`); so $A$ is central simple if
+algebra $D$, unique up to isomorphism ({prf:ref}`thm-simple-artinian`), and
+the centre of $M_n(D)$ is that of $D$ (Theorem 24.17 and
+p. 518 of {cite}`Milne2017`); so $A$ is central simple if
 and only if $A\cong M_n(D)$ for a division algebra $D$ with centre $k$
 (Chapter X, Section 5, Proposition 7 of {cite}`Serre1979`).
 :::
@@ -50,7 +51,15 @@ $\alpha(a)=bab^{-1}$ for all $a\in A$ (Theorem 24.23 of {cite}`Milne2017`). In
 particular every automorphism of $M_n(k)$ is inner, and
 $\mathrm{Aut}(M_n(k))\cong GL_n(k)/k^*=PGL_n(k)$
 (Chapter X, Section 5 of {cite}`Serre1979`). Milne attributes the
-theorem to Skolem and Noether (Theorem 24.23 of {cite}`Milne2017`).
+theorem to Skolem and Noether (Theorem 24.23 of {cite}`Milne2017`); his statement
+says "simple algebra", but his proof uses that $A$ is central. Farb and
+Dennis prove the theorem for homomorphisms of a simple algebra into $A$, of
+which automorphisms of $A$ are a case, and note that the hypothesis that
+$A$ is central cannot be dropped: a commutative algebra has no inner
+automorphisms other than the identity, while complex conjugation is an
+$\mathbb{R}$-automorphism of $\mathbb{C}$
+(Theorem 3.14 of {cite}`FarbDennis1993`). Pierce proves it in the same form
+(Section 12.6, p. 230 of {cite}`Pierce1982`).
 :::
 
 :::{prf:proof}
@@ -87,7 +96,9 @@ the class of a central simple algebra $A\cong M_m(D)$ is $[A]=[D]$
 (p. 537 of {cite}`Milne2017`). Serre describes the same group as the set of
 classes of central simple algebras, two being equivalent when their division
 algebras are isomorphic, with the product induced by the tensor product
-(Chapter X, Section 5 of {cite}`Serre1979`).
+(Chapter X, Section 5 of {cite}`Serre1979`); so do Pierce and Farb and Dennis,
+who prove that it is an abelian group (Proposition 12.5a of {cite}`Pierce1982`;
+Proposition 4.3 of {cite}`FarbDennis1993`).
 :::
 
 :::{prf:theorem}
@@ -96,7 +107,9 @@ algebras are isomorphic, with the product induced by the tensor product
 The inverse of the class of a central division algebra $D$ over $k$ in
 $\mathrm{Br}(k)$ is the class of the opposite algebra $D^{\mathrm{op}}$, since
 $D\otimes_kD^{\mathrm{op}}\cong M_n(k)$ with $n=\dim_kD$
-(Corollary 15.5 of {cite}`Lam2001`; p. 537 of {cite}`Milne2017`). Every central
+(Corollary 15.5 of {cite}`Lam2001`; p. 537 of {cite}`Milne2017`;
+Proposition 12.5a of {cite}`Pierce1982`; Proposition 4.3 of {cite}`FarbDennis1993`).
+Every central
 division algebra has dimension $r^2$ over $k$, where $r$ is the degree over
 $k$ of any maximal subfield ({prf:ref}`thm-maximal-subfields`).
 :::
@@ -125,7 +138,12 @@ two elements, $[\mathbb{R}]$ and $[\mathbb{H}]$: by Frobenius's theorem
 $\mathbb{R}$ are $\mathbb{R}$, $\mathbb{C}$ and $\mathbb{H}$, and $\mathbb{C}$
 is not central (Example 24.67 of {cite}`Milne2017`). Milne also records that the
 Brauer group of a non-archimedean local field is $\mathbb{Q}/\mathbb{Z}$, as a
-part of class field theory (Example 24.67 of {cite}`Milne2017`).
+part of class field theory (Example 24.67 of {cite}`Milne2017`). Farb and Dennis
+list the same examples, with $\mathrm{Br}(\mathbb{Q}_p)\cong\mathbb{Q}/\mathbb{Z}$
+for the $p$-adic numbers, whose proof they leave to local class field theory
+(pp. 112–113 of {cite}`FarbDennis1993`); Pierce derives
+$\mathrm{Br}(\mathbb{R})\cong\mathbb{Z}/2\mathbb{Z}$ from Frobenius's theorem
+(Corollary 13.1c of {cite}`Pierce1982`).
 :::
 
 :::{prf:remark}

@@ -19,7 +19,7 @@ sides, $0r=0=r0$ for every $r$, and $1\neq0$; a *hemiring* satisfies
 the same conditions except that $(R,\cdot)$ is only a semigroup, and
 $1\neq0$ is dropped (p. 1 of {cite}`Golan1999`). Golan warns that the
 terminology is not standard: some authors exchange the words semiring and
-hemiring, some use ``halfring'', some require neither a multiplicative
+hemiring, some use "halfring", some require neither a multiplicative
 identity nor even an additive zero, and some require multiplication to be
 commutative as well (p. xi of {cite}`Golan1999`). The absorption law $0r=0=r0$
 does not follow from the other conditions (p. 2 of {cite}`Golan1999`).
@@ -64,7 +64,7 @@ $a=0$.
      commutative, zerosumfree semirings without zero divisors that are not
      additively idempotent (Example 1.3 of {cite}`Golan1999`); $\mathbb{N}$ is
      cancellative (Example 4.15 of {cite}`Golan1999`).
-1. If $S$ is a commutative ring and $P\subseteq S$ satisfies $P\cap-P=
+1. If $S$ is a non-zero commutative ring and $P\subseteq S$ satisfies $P\cap-P=
      \{0\}$, $P+P\subseteq P$, $PP\subseteq P$ and $s^2\in P$ for all $s\in
      S$, then $P$ is a commutative zerosumfree semiring
      (p. 5 of {cite}`Golan1999`). By {prf:ref}`thm-ring-positive-cone` and
