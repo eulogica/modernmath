@@ -54,6 +54,8 @@ topological field \cite[Example~16.1.11]{AussenhoferDikranjanGiordanoBruno2022}.
 For a prime $p$ the \emph{$p$-adic absolute value} on $\mathbb{Q}$ is given by
 $|p^\nu m/n|_p=e^{-\nu}$ for $\nu\in\mathbb{Z}$ and non-zero integers $m,n$
 not divisible by $p$ \cite[Section~1.1]{EnglerPrestel2005}.
+Engler and Prestel normalise it with the base $e$ of the natural logarithms;
+many authors use $p^{-\nu}$ instead, which is its power with exponent $\ln p$.
 \end{definition}
 
 \begin{proposition}\label{prop:absolute-value-basics}
@@ -112,14 +114,28 @@ $\mathbb{C}$, with an absolute value defining their usual topology
 \end{theorem}
 
 \begin{proof}
-A complete field with an Archimedean absolute value has characteristic $0$,
-and by the first statement it contains the completion $\mathbb{R}$ of
-$\mathbb{Q}$. If it contains no square root of $-1$, adjoin one. The result is
-a commutative normed $\mathbb{R}$-algebra containing $\mathbb{C}$ in which
-every non-zero element is invertible, and by the Gelfand--Mazur argument every
+Let $K$ be a field containing $\mathbb{R}$, with an absolute value inducing
+the usual one on $\mathbb{R}$. If $K$ contains no square root $j$ of $-1$,
+adjoin one, with the norm $\|x+yj\|=|x|+|y|$ for $x,y\in K$. The result is a
+commutative normed $\mathbb{R}$-algebra containing $\mathbb{C}$ in which every
+non-zero element is invertible, and by the Gelfand--Mazur argument every
 element $x$ has $x-c$ non-invertible for some $c\in\mathbb{C}$, so the algebra
-is $\mathbb{C}$ \cite[Section~1.2, Proposition~1.2.4 and the proof of
-Theorem~1.2.3]{EnglerPrestel2005}.
+is $\mathbb{C}$ and $K$ is $\mathbb{R}$ or $\mathbb{C}$ \cite[Section~1.2, Proposition~1.2.4 and the proof of
+Theorem~1.2.3]{EnglerPrestel2005}. Now let $K$
+be complete for an Archimedean absolute value $|\cdot|$. By
+Proposition~\ref{prop:absolute-value-basics} and the first statement, $K$ has
+characteristic $0$, and on $\mathbb{Q}$ the absolute value $|\cdot|$ is a power
+$|\cdot|_0^\lambda$, with $\lambda>0$, of the usual one $|\cdot|_0$. The function
+$N=|\cdot|^{1/\lambda}$ is multiplicative, $N(m\cdot1)=m$ for $m\in\mathbb{N}$,
+and $N(a+b)\leq2^{1/\lambda}\max\{N(a),N(b)\}$, so
+$N(a_0+\cdots+a_n)\leq2^{k/\lambda}\max_iN(a_i)$ when $n<2^k$. Expanding
+$(x+y)^n$ by the binomial theorem gives
+$N(x+y)^n\leq2^{k/\lambda}(N(x)+N(y))^n$ for the least such $k$, for which
+$2^k\leq2n+2$, and letting $n\to\infty$ gives $N(x+y)\leq N(x)+N(y)$. So $N$
+is an absolute value defining the same topology as $|\cdot|$ and inducing
+$|\cdot|_0$ on $\mathbb{Q}$; the closure of $\mathbb{Q}$ in $K$ is then
+$\mathbb{R}$ with its usual absolute value (Theorem~\ref{thm:valued-field-completion}), and the
+first part applies.
 \end{proof}
 
 \begin{proposition}[Valuation rings]\label{prop:valuation-ring}

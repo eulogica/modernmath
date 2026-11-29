@@ -72,11 +72,14 @@ completely regular.
 :::
 
 :::{prf:proof}
-Let $F$ be a closed set not containing $e_G$. Choose a chain
-$U_0\supseteq U_1\supseteq\cdots$ of symmetric open neighbourhoods of $e_G$ as
-in {prf:ref}`lem-continuous-pseudonorm` with $U_0\cap F=\emptyset$; the
-pseudonorm $v$ given by the lemma is continuous, $v(e_G)=0$, and $v=1$ on
-$F$ (Theorem 5.2.14 of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
+Singletons are closed because $G$ is Hausdorff, and by homogeneity it
+suffices to separate $e_G$ from a closed set $F$ not containing it. Choose a
+chain $U_0\supseteq U_1\supseteq\cdots$ of symmetric open neighbourhoods of
+$e_G$ as in {prf:ref}`lem-continuous-pseudonorm` with $U_0\cap F=\emptyset$,
+and let $v$ be the continuous pseudonorm given by the lemma. Since $v(x)<1/2$
+implies $x\in U_1\subseteq U_0$, the continuous function $\min\{1,2v\}$
+vanishes at $e_G$ and equals $1$ on $F$. In fact the construction of $v$ gives
+$v=1$ on $F$ (Theorem 5.2.14 of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
 :::
 
 :::{prf:remark}
@@ -108,7 +111,8 @@ Proposition 3.4.2 of {cite}`AussenhoferDikranjanGiordanoBruno2022`). Bourbaki ca
 $G/N$ the *Hausdorff group associated with* $G$
 (Chapter III, §2, no. 6 of {cite}`Bourbaki1989`). The group $G$ is connected if
 and only if $G/N$ is (Corollary 6.1.3 of {cite}`AussenhoferDikranjanGiordanoBruno2022`),
-and compact (respectively, locally compact) if and only if $G/N$ is
+and its underlying space is compact (respectively, locally compact) if and
+only if that of $G/N$ is
 (Chapter 8, introduction of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
 :::
 

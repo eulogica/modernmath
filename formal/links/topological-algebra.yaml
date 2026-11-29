@@ -6,6 +6,8 @@ thm:open-mapping-locally-compact:
     note: >-
       A continuous surjective homomorphism from a σ-compact topological group
       onto a Hausdorff topological group that is a Baire space is open; locally
-      compact Hausdorff groups are Baire spaces. The identification of H with
-      G/ker f is not part of the declaration.
+      compact Hausdorff groups are Baire spaces. It also gives the second
+      assertion, since a compact group is σ-compact and its image in a
+      Hausdorff group is compact, hence a Baire space. The identification of H
+      with G/ker f is not part of the declaration.
     checked: 2026-11-29

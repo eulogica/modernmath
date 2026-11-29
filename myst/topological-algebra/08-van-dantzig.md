@@ -96,7 +96,7 @@ compactness this fails: as Außenhofer, Dikranjan and Giordano Bruno record,
 $\mathbb{R}$ is a quotient of a zero-dimensional metrizable group (Kaplan),
 and every second countable topological group is a quotient of a second
 countable zero-dimensional group (Arhangel'skii)
-(Section 8.5 of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
+(Remark 8.5.8 of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
 :::
 
 :::{prf:remark}

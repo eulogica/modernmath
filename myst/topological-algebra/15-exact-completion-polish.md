@@ -158,7 +158,8 @@ subcategory of $\mathbf{PC}$ of the $\mathcal{S}$-groups with a Polish cover
 (Section 4.7 and Theorem 4.11 of {cite}`LupiniExactCompletion2026`). More generally,
 for a regular subcategory $\mathcal{S}$ of $\mathbf{P}$, the equivalence
 restricts to an equivalence of $\mathrm{Ex}(\mathcal{S})$ with the category of
-$\mathcal{S}$-groups with a Polish cover and the Borel-definable homomorphisms
+$\mathcal{S}$-groups with a Polish cover, those with $G$ and $E^G_N$ in
+$\mathcal{S}$, and the Borel-definable homomorphisms
 whose lifted graph, with its Polish group topology, is isomorphic to an object
 of $\mathcal{S}$ (Definition 4.12 and Theorem 4.13 of {cite}`LupiniExactCompletion2026`).
 :::
@@ -175,10 +176,12 @@ quasi-abelian category is its exact completion as a regular category. The
 preprint also proves that a homomorphism $G/N\to H/M$ of groups with a Polish
 cover with a Borel lift continuous on a neighbourhood of the identity has an
 approximately multiplicative, locally continuous Borel lift, provided that $M$
-has a basis of neighbourhoods of the identity that are closed in $H$, as when
+has a basis of neighbourhoods of the identity that are closed for the
+topology that $M$ inherits from $H$, as when
 $M$ is locally compact (Theorem 5.2 and Corollary 5.3 of {cite}`LupiniExactCompletion2026`).
-It deduces descriptions of the Borel-definable homomorphisms between groups
-with a locally compact or a Lie cover
+It deduces descriptions of the Borel-definable homomorphisms $G/N\to H/M$
+when $G$ and $M$ are locally compact, and between groups with a real Lie
+cover
 (Corollaries 5.5 and 5.6 of {cite}`LupiniExactCompletion2026`), which extend
 results of Lupini for abelian groups
 (Corollaries 6.19 and 6.20 of {cite}`Lupini2024Heart`) to groups that are not

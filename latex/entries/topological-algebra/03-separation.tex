@@ -69,11 +69,14 @@ completely regular.
 \end{theorem}
 
 \begin{proof}
-Let $F$ be a closed set not containing $e_G$. Choose a chain
-$U_0\supseteq U_1\supseteq\cdots$ of symmetric open neighbourhoods of $e_G$ as
-in Lemma~\ref{lem:continuous-pseudonorm} with $U_0\cap F=\emptyset$; the
-pseudonorm $v$ given by the lemma is continuous, $v(e_G)=0$, and $v=1$ on
-$F$ \cite[Theorem~5.2.14]{AussenhoferDikranjanGiordanoBruno2022}.
+Singletons are closed because $G$ is Hausdorff, and by homogeneity it
+suffices to separate $e_G$ from a closed set $F$ not containing it. Choose a
+chain $U_0\supseteq U_1\supseteq\cdots$ of symmetric open neighbourhoods of
+$e_G$ as in Lemma~\ref{lem:continuous-pseudonorm} with $U_0\cap F=\emptyset$,
+and let $v$ be the continuous pseudonorm given by the lemma. Since $v(x)<1/2$
+implies $x\in U_1\subseteq U_0$, the continuous function $\min\{1,2v\}$
+vanishes at $e_G$ and equals $1$ on $F$. In fact the construction of $v$ gives
+$v=1$ on $F$ \cite[Theorem~5.2.14]{AussenhoferDikranjanGiordanoBruno2022}.
 \end{proof}
 
 \begin{remark}\label{rem:birkhoff-kakutani-pseudonorm}
@@ -103,7 +106,8 @@ Proposition~3.4.2]{AussenhoferDikranjanGiordanoBruno2022}. Bourbaki calls
 $G/N$ the \emph{Hausdorff group associated with} $G$
 \cite[Chapter~III, \S2, no.~6]{Bourbaki1989}. The group $G$ is connected if
 and only if $G/N$ is \cite[Corollary~6.1.3]{AussenhoferDikranjanGiordanoBruno2022},
-and compact (respectively, locally compact) if and only if $G/N$ is
+and its underlying space is compact (respectively, locally compact) if and
+only if that of $G/N$ is
 \cite[Chapter~8, introduction]{AussenhoferDikranjanGiordanoBruno2022}.
 \end{proposition}
 
