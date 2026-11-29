@@ -67,7 +67,10 @@ $\mathcal{C}(T,X)$ is an equivalence relation
 *relation* from $X$ to $Y$, in a category with finite limits, is a
 subobject of $X\times Y$ (Section 3.4 of {cite}`LupiniExactCompletion2026`; Definition 2.8.1 of {cite}`Borceux1994Vol2`). The kernel pair of a morphism is an
 equivalence relation; an equivalence relation is *effective* if it is the
-kernel pair of its coequaliser (Definition 2.5.3 of {cite}`Borceux1994Vol2`; (1.2) of {cite}`Barr1971`). A regular category is *exact*, or Barr-exact, if
+kernel pair of some morphism (Definition 2.5.3 of {cite}`Borceux1994Vol2`; (1.2) of {cite}`Barr1971`; Section 3.5 of {cite}`LupiniExactCompletion2026`). In a
+regular category this holds exactly when the relation is the kernel pair of its
+coequaliser, since kernel pairs have coequalisers there and a morphism with
+that kernel pair factors through the coequaliser. A regular category is *exact*, or Barr-exact, if
 every equivalence relation in it is effective
 (Definition 2.6.1 of {cite}`Borceux1994Vol2`; (1.3) of {cite}`Barr1971`; Sections 3.4 and 3.5 of {cite}`LupiniExactCompletion2026`). An *exact
 subcategory* of an exact category is a regular subcategory that is exact

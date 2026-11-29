@@ -31,6 +31,16 @@ dependency graph of ModernMath, to the list of all tags and to a
 sites, each statement is followed by links to what it uses, to what uses it,
 to its tag and to its proof tree.
 
+Every theorem, proposition, lemma and corollary carries a flag that says what
+evidence there is for it: *certified* (full green), when a proof assistant
+certifies it, because a declaration of a formal library such as Lean's Mathlib
+proves it and the library's proofs are checked by machine; *published* (light
+green), when it has appeared in a journal or a book but is not certified; and
+*only in preprints* (orange), when it has so far appeared only in preprints or
+manuscripts. The flag is shown next to each statement, on its tag page, in the
+proof trees and in the maps; [the flags of the results](https://modernmath.com/latex/status.html)
+explains how they are read off the sources and counts them part by part.
+
 The [interactive proof tree](https://modernmath.com/proof-tree/) draws every
 statement with what it rests on, together with the results of other works
 that it cites with a precise locator; selecting a result shows its statement,

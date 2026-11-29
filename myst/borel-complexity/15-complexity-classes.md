@@ -121,7 +121,7 @@ $\boldsymbol{\Sigma}^0_{1+\rho}$ does not occur when $n\geq2$, and the class
 $D(\boldsymbol{\Pi}^0_{1+\rho})$ does not occur when $n=1$.
 :::
 
-:::{prf:theorem} Hjorth–Kechris–Louveau, Lupini
+:::{prf:theorem} Hjorth–Kechris–Louveau {cite:p}`HKL1998`, Lupini {cite:p}`LupiniPolishSubgroups2026`
 :label: thm-cc-classifiable-classes
 
 Let $H$ be a nonopen Polish subgroup of a Polish group $G$. If the coset

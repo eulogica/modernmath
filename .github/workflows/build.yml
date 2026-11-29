@@ -49,6 +49,9 @@ jobs:
       - name: Check the links to formalisations
         run: python3 formal/tools/check.py
 
+      - name: Count the flags of the results (certified, published, preprint)
+        run: python3 latex/tools/status.py
+
       - uses: actions/setup-node@v4
         with:
           node-version: "22"

@@ -27,6 +27,8 @@ can be compared before one is chosen:
   checked with Sphinx, myst-parser and sphinx-proof. Cross-references show a
   preview when you hover over them.
 
+Every result is flagged as certified by a proof assistant, published in the
+literature or only in preprints (<https://modernmath.com/latex/status.html>).
 Statements that have been formalised are linked to the declarations of Mathlib
 (the Lean library) that formalise them, which the site reproduces with credit and
 marks in the proof trees; see [formal/README.md](formal/README.md) and
