@@ -113,7 +113,7 @@ it is prime (Proposition 11.7 of {cite}`Lam2001`).
 Let $R$ be a ring with a minimal left ideal $\mathfrak{A}$. Then $R$ is prime
 if and only if it is left primitive, if and only if it is right primitive. In
 that case $R$ also has a minimal right ideal $\mathfrak{B}$, and every faithful
-simple left (resp. right) $R$-module is isomorphic to $\mathfrak{A}$ (resp.\
+simple left (resp. right) $R$-module is isomorphic to $\mathfrak{A}$ (resp.
 $\mathfrak{B}$) (Theorem 11.11 of {cite}`Lam2001`).
 :::
 
@@ -126,7 +126,7 @@ it has a minimal left ideal, so it is also right primitive, and when
 $\dim V_k$ is infinite it is neither simple nor left or right artinian
 (pp. 174–175 of {cite}`Lam2001`). Lam reports that G. Bergman constructed, in
 1965, a ring that is left primitive but not right primitive
-(p. 172 of {cite}`Lam2001`). Free algebras are primitive: for every field $k$, the
+(p. 172 of {cite}`Lam2001`). Free algebras on at least two generators are primitive: for every field $k$, the
 free algebra in two non-commuting variables is left primitive, by a
 construction of Samuel, and E. Formanek proved that over every field the free
 algebra on at least two generators is left and right primitive

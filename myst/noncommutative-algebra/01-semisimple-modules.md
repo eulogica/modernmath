@@ -98,7 +98,7 @@ is *noetherian* (resp. *artinian*) if its submodules satisfy ACC
 artinian*) if the left module ${}_RR$ is noetherian (resp. artinian), that is,
 if its left ideals satisfy ACC (resp. DCC); right noetherian and right
 artinian rings are defined with right ideals, and a ring is *noetherian*
-(resp. *artinian*) if it is both left and right noetherian (resp.\
+(resp. *artinian*) if it is both left and right noetherian (resp.
 artinian) (pp. 18–19 of {cite}`Lam2001`). A *composition series* of a module
 $M$ is a finite chain $0=M_0\subsetneq M_1\subsetneq\dots\subsetneq M_n=M$ of
 submodules whose factors $M_i/M_{i-1}$ are simple; by the Jordan–Hölder

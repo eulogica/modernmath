@@ -150,7 +150,10 @@ Amitsur and Herstein independently extended it to all uncountable fields of
 characteristic zero, and that Amitsur extended it to all fields of
 characteristic zero that are not algebraic over $\mathbb{Q}$; at the time of
 writing of his book (2001), Lam describes the remaining case of algebraic
-extensions of $\mathbb{Q}$ as unsolved (pp. 81–82 of {cite}`Lam2001`).
+extensions of $\mathbb{Q}$ as unsolved (pp. 81–82 of {cite}`Lam2001`). Passman,
+for whom semisimple means J-semisimple, proves the complex case, attributes
+it to Rickart (1950) and recounts the same history up to 1977
+(Chapter 7, p. 268 and Theorem 1.1 of {cite}`Passman1977`).
 :::
 
 :::{prf:remark}

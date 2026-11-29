@@ -40,11 +40,15 @@ defined as for rings \cite[Definitions~1.21 and~1.25]{Pilz1983}.
   $(f+g)\circ h=f\circ h+g\circ h$ always holds, whereas $f\circ(g+h)=f\circ
   g+f\circ h$ for all $g,h$ only when $f$ is an endomorphism
   \cite[p.~ix]{Pilz1983}.
-\item For a commutative ring $R$ with identity, the polynomials $R[x]$ and
-  the formal power series $R[[x]]$, with addition and substitution
-  $(f\circ g)(x)=f(g(x))$, are near-rings, as are the affine maps of a
-  vector space with pointwise addition and composition
-  \cite[Examples~1.4]{Pilz1983}.
+\item For a commutative ring $R$ with identity, the polynomials $R[x]$, with
+  addition and substitution $(f\circ g)(x)=f(g(x))$, form a near-ring, and
+  so do the affine maps of a vector space with pointwise addition and
+  composition \cite[Examples~1.4]{Pilz1983}. Pilz lists the formal power
+  series $R[[x]]$ there as well; but $f(g(x))$ is not defined for all series
+  $f$ and $g$ (take $f=\sum_nx^n$ and $g=1+x$ over $\mathbb{Z}$), and it
+  is the series with constant term $0$ that form a near-ring under addition
+  and substitution; over a field, Pilz records Cartan's description of the
+  invertible elements of this near-ring \cite[Examples~1.12]{Pilz1983}.
 \item Every ring is a near-ring, and every group $\Gamma$ is a near-ring
   with the zero multiplication $\gamma\delta=o$ \cite[Examples~1.4]{Pilz1983}.
 \item The near-fields were the first near-rings to be studied: Dickson
@@ -100,6 +104,7 @@ the Peirce decomposition of a ring with respect to the idempotent $0$
 \end{proposition}
 
 \begin{proof}
+\uses{prop:near-ring-basic}
 Put $n_c=n0$ and $n_0=n-n0$. Then $n_cn'=n(0n')=n0=n_c$ for every $n'$ by
 Proposition~\ref{prop:near-ring-basic}, so $n_c\in N_c$, and
 $n_00=n0+(-(n0))0=n0-n0=0$, so $n_0\in N_0$. If $n=n_0'+n_c'$ is another

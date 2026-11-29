@@ -22,7 +22,11 @@ right annihilators* if the right ideals of the form $r(X)$ satisfy the
 ascending chain condition (p. 124 of {cite}`Stenstrom1971`). The *singular
 right ideal* is $Z(A)=\{a\in A:r(a)\text{ is essential}\}$, a two-sided
 ideal, and $A$ is *right non-singular* if $Z(A)=0$ (Section 3,
-Proposition 3.3 and pp. 14–17 of {cite}`Stenstrom1971`).
+Proposition 3.3 and pp. 14–17 of {cite}`Stenstrom1971`). Passman says that $A$ has
+max-rc if it is right finite-dimensional and max-ra if the right annihilators
+$r(x)$ of single elements satisfy the ascending chain condition, calls rings
+with both properties Goldie rings, and proves that the singular right ideal
+is an ideal (Chapter 10, pp. 452 and 455, and Lemma 4.6 of {cite}`Passman1977`).
 :::
 
 :::{prf:lemma}
@@ -46,7 +50,8 @@ r(Z^{n-1})$ (Lemma 22.3 of {cite}`Stenstrom1971`).
 
 If $A$ satisfies ACC on right annihilators and has no non-zero nilpotent
 ideals, then every nil right or left ideal of $A$ is zero
-(Lemma 22.7 of {cite}`Stenstrom1971`).
+(Lemma 22.7 of {cite}`Stenstrom1971`). Passman proves this for semiprime rings with
+max-ra, by the argument below (Chapter 10, Lemma 4.7 of {cite}`Passman1977`).
 :::
 
 :::{prf:proof}
@@ -88,7 +93,12 @@ For a ring $A$ the following are equivalent
    contains a non-zero-divisor.
 
 Stenström calls this Goldie's theorem and refers to the work of Goldie
-(p. 126 and Section 22, References of {cite}`Stenstrom1971`).
+(p. 126 and Section 22, References of {cite}`Stenstrom1971`). Passman attributes
+to Goldie the equivalence of (1) with the form of (3) in which the chain
+condition is required only for the right annihilators of single elements:
+the classical right ring of quotients of $A$ exists and is semisimple if and
+only if $A$ is a semiprime ring with max-ra and max-rc
+(Chapter 10, Theorem 4.10 of {cite}`Passman1977`).
 :::
 
 :::{prf:proof}
@@ -113,7 +123,9 @@ and 22.5 of {cite}`Stenstrom1971`).
 
 Every semiprime right noetherian ring has a classical right ring of quotients,
 and it is semisimple. This is a direct consequence of
-{prf:ref}`thm-goldie`, deduced below.
+{prf:ref}`thm-goldie`, deduced below; it also follows from Passman's form
+of the theorem, since every right noetherian ring is a Goldie ring
+(Chapter 10, p. 455 and Theorem 4.10 of {cite}`Passman1977`).
 :::
 
 :::{prf:proof}
