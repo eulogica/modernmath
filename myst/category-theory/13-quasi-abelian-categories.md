@@ -110,7 +110,10 @@ between quasi-abelian categories. Then $F$ is *left exact* if, for every
 short exact sequence $0\to A\to B\to C\to0$, the morphism $F(A)\to F(B)$ is a
 kernel of $F(B)\to F(C)$; it is *right exact* if $F(B)\to F(C)$ is a
 cokernel of $F(A)\to F(B)$ for every such sequence; and it is *exact* if
-it is both (Section 2.3 of {cite}`Lupini2024Heart`). Such a functor is exact and
+it is both (Section 2.3 of {cite}`Lupini2024Heart`); Lupini states these
+definitions for functors with an abelian target and uses them, as here, for
+functors between quasi-abelian categories (Lemma 2.1 of {cite}`Lupini2024Heart`).
+Such a functor is exact and
 finitely continuous if and only if it is additive, exact and preserves
 monomorphisms (Corollary 2.2 of {cite}`Lupini2024Heart`). In this entry and in the
 entries on topological groups that use it, “left exact” and “right exact”
@@ -118,8 +121,11 @@ have this meaning, which follows {cite}`Lupini2024Heart` and differs from the
 one of {prf:ref}`def-preserve-reflect-create`; Schneiders distinguishes
 several classes of left exact functors between quasi-abelian categories
 (Definitions 1.1.12–1.1.18 and Proposition 1.1.15 of {cite}`Schneiders1999`).
-An additive functor between abelian categories that is exact in this sense
-is exact in the sense of {prf:ref}`def-exact-functor-abelian`.
+For an additive functor between abelian categories the two meanings agree:
+it is left exact in this sense if and only if it preserves finite limits,
+right exact if and only if it preserves finite colimits, and exact if and only
+if it is exact in the sense of {prf:ref}`def-exact-functor-abelian`
+(Lemma 2.1, its dual and Corollary 2.2 of {cite}`Lupini2024Heart`; Proposition 1.11.2 of {cite}`Borceux1994Vol2`).
 :::
 
 :::{prf:definition} Thick subcategory of a quasi-abelian category
@@ -177,11 +183,12 @@ spaces there are enough projectives and enough injectives
 Let $\mathcal{A}$ be a quasi-abelian category and $D(\mathcal{A})$ its derived
 category. The *left heart* $\mathrm{LH}(\mathcal{A})$ of $\mathcal{A}$
 is the heart of $D(\mathcal{A})$ for its canonical left truncation structure
-(Definition 1.2.18 of {cite}`Schneiders1999`);
-concretely, it is the full subcategory of $D(\mathcal{A})$ of the complexes
-$A$ with $A^n=0$ for $n\notin\{-1,0\}$ whose differential $A^{-1}\to A^0$ is
-monic, and $\mathcal{A}$ is identified with the complexes concentrated in
-degree $0$ (Section 2.18 of {cite}`CasarosaCodenottiLupini2026`; Section 1 of {cite}`Lupini2024Heart`); Schneiders describes it as a localisation
+(Definition 1.2.18 of {cite}`Schneiders1999`; Section 1 of {cite}`Lupini2024Heart`);
+concretely, it is the full subcategory of $D(\mathcal{A})$ of the objects
+isomorphic to complexes $A$ with $A^n=0$ for $n\notin\{-1,0\}$ whose
+differential $A^{-1}\to A^0$ is monic, and $\mathcal{A}$ is identified with
+the complexes concentrated in degree $0$
+(Section 2.6, after Lemma 2.8 of {cite}`CasarosaCodenottiLupini2026`; Definitions 1.2.22 and 1.2.24 of {cite}`Schneiders1999`); Schneiders describes it as a localisation
 of the category of such complexes (Corollary 1.2.21 of {cite}`Schneiders1999`).
 The same category appears, under other names, as the left abelian cover of
 Rump and the right abelian envelope of Bodzenta and Bondal
@@ -195,7 +202,7 @@ Let $\mathcal{A}$ be a quasi-abelian category and
 $I\colon\mathcal{A}\to\mathrm{LH}(\mathcal{A})$ the inclusion functor.
 
 1. $\mathrm{LH}(\mathcal{A})$ is an abelian category, and $I$ is fully
-   faithful, finitely continuous and exact (Proposition 2.3 of {cite}`Lupini2024Heart`; Section 2.18 of {cite}`CasarosaCodenottiLupini2026`; Corollary 1.2.28 of {cite}`Schneiders1999`).
+   faithful, finitely continuous and exact (Proposition 2.3 of {cite}`Lupini2024Heart`; Section 2.6, after Lemma 2.8 of {cite}`CasarosaCodenottiLupini2026`; Corollary 1.2.28 of {cite}`Schneiders1999`).
 1. The essential image of $I$ is closed under extensions and under
    subobjects in $\mathrm{LH}(\mathcal{A})$ (Proposition 2.3 of {cite}`Lupini2024Heart`; Proposition 1.2.29 of {cite}`Schneiders1999`).
 1. Every object $M$ of $\mathrm{LH}(\mathcal{A})$ has a presentation by a
@@ -203,7 +210,7 @@ $I\colon\mathcal{A}\to\mathrm{LH}(\mathcal{A})$ the inclusion functor.
    $\mathrm{LH}(\mathcal{A})$ in which $A_0\to\hat A$ is a morphism of
    $\mathcal{A}$, and $M$ is isomorphic to an object of $\mathcal{A}$ if and
    only if $A_0\to\hat A$ is a strict monomorphism of $\mathcal{A}$
-   (Proposition 2.3 of {cite}`Lupini2024Heart`; Proposition 1.2.29 of {cite}`Schneiders1999`).
+   (Proposition 2.3 of {cite}`Lupini2024Heart`; Proposition 1.2.29 and the proof of Proposition 1.2.32 of {cite}`Schneiders1999`).
 1. $I$ has a left adjoint $U$ with $U\circ I$ isomorphic to the identity,
    so that $\mathcal{A}$ is a reflective subcategory of $\mathrm{LH}(\mathcal{A})$
    (Proposition 2.3 of {cite}`Lupini2024Heart`; Proposition 1.2.27 of {cite}`Schneiders1999`).
@@ -224,7 +231,7 @@ $I\colon\mathcal{A}\to\mathrm{LH}(\mathcal{A})$ the inclusion functor.
    and $I$ preserves them (Proposition 6.1 of {cite}`Lupini2024Heart`).
 1. $I$ induces an equivalence of derived categories
    $D(\mathcal{A})\to D(\mathrm{LH}(\mathcal{A}))$
-   (Section 2.18 of {cite}`CasarosaCodenottiLupini2026`; Proposition 1.2.32 of {cite}`Schneiders1999`).
+   (Section 2.6, after Lemma 2.8 of {cite}`CasarosaCodenottiLupini2026`; Proposition 1.2.32 of {cite}`Schneiders1999`).
 
 :::
 

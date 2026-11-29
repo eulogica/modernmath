@@ -27,23 +27,30 @@ $p_Bs_B=1_B$, $p_As_B=0$, $p_Bs_A=0$ and $s_Ap_A+s_Bp_B=1_{A\oplus B}$, a
 *biproduct* (Propositions 1.2.3 and 1.2.4 and
 Definition 1.2.5 of {cite}`Borceux1994Vol2`). An *additive category* is a
 preadditive category with a zero object $0$ in which every pair of objects
-$A,B$ has a biproduct $A\oplus B$ (Definition 1.2.6 of {cite}`Borceux1994Vol2`).
+$A,B$ has a biproduct $A\oplus B$ (Definition 1.2.6 of {cite}`Borceux1994Vol2`; Section 2.1 of {cite}`CasarosaCodenottiLupini2026`).
 A functor $F$ between preadditive categories is *additive* if
 $F(f_0+f_1)=F(f_0)+F(f_1)$ for all morphisms $f_0,f_1\colon A\to B$; between
 additive categories this holds if and only if $F$ preserves biproducts of
 pairs of objects, if and only if it preserves finite products
-(Definition 1.3.1 and Proposition 1.3.4 of {cite}`Borceux1994Vol2`; Section 2.1 of {cite}`Lupini2024Heart`; Section 2.1 of {cite}`CasarosaCodenottiLupini2026`).
+(Definition 1.3.1 and Proposition 1.3.4 of {cite}`Borceux1994Vol2`; Section 2.1 of {cite}`Lupini2024Heart`).
 :::
 
 :::{prf:proposition}
 :label: prop-additive-structure-unique
 
-On a category, any two additive structures are equal: if the category has a
-zero object and biproducts, the difference of two morphisms
-$a,b\colon A\to C$ is the composite of $(a,b)\colon A\to C\oplus C$ with the
-cokernel $p_1-p_2$ of the diagonal $C\to C\oplus C$, and so the group
-structure is determined by the limits and colimits of the category
-(Proposition 1.2.7 of {cite}`Borceux1994Vol2`). Thus being additive is a property
+On a category, any two additive structures are equal. Let $C$ be an object,
+$C\oplus C$ a product of $C$ with itself, with projections $p_1,p_2$, and
+$\Delta_C\colon C\to C\oplus C$ the diagonal. For each additive structure,
+$p_1-p_2$ is a cokernel of $\Delta_C$, and the difference of two morphisms
+$a,b\colon A\to C$ is the composite of $(a,b)\colon A\to C\oplus C$ with
+$p_1-p_2$; Borceux concludes that any two additive structures on a category
+are isomorphic (Proposition 1.2.7 and its proof of {cite}`Borceux1994Vol2`). They
+are in fact equal: two cokernels of $\Delta_C$ with codomain $C$ differ by an
+automorphism $\phi$ of $C$, so the differences $a-_1b$ and $a-_2b$ for two
+additive structures satisfy $a-_2b=\phi(a-_1b)$; taking for $b$ the zero morphism, which is the
+neutral element for both ({prf:ref}`def-additive-category`), gives
+$a=\phi a$, so $\phi=1_C$, and the two structures have the same difference,
+hence the same sum $a+b=a-(0-b)$. Thus being additive is a property
 of a category rather than a structure on it. The notion is self-dual.
 :::
 

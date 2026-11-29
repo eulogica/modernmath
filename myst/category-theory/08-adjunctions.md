@@ -10,8 +10,8 @@ quotient of a topological group or the sheaf associated with a presheaf, are
 left adjoint to inclusions. Adjoint functors were introduced by Kan, whose
 first examples were the tensor product of abelian groups, left adjoint to the
 hom functor, the product of a space with the unit interval, left adjoint to
-the space of paths, and the realisation of simplicial complexes, left adjoint
-to the singular complex (§1, pp. 294–295 of {cite}`Kan1958`; p. 115 of {cite}`Riehl2016`).
+the space of paths, and the realisation of c.s.s. complexes, left adjoint
+to the singular functor (§1, pp. 294–295 of {cite}`Kan1958`; p. 115 of {cite}`Riehl2016`).
 
 :::{prf:definition} Adjunction
 :label: def-adjunction
@@ -73,7 +73,7 @@ Proposition 4.2.6 of {cite}`Riehl2016`).
    the indiscrete topology (Example 4.1.6 of {cite}`Riehl2016`).
 1. For rings $R$ and $S$ and an $R$-$S$-bimodule $M$, the functor
    $M\otimes_S-$ from left $S$-modules to left $R$-modules is left adjoint to
-   $\mathrm{Hom}_R(M,-)$ (Corollary 4.5.8 of {cite}`Riehl2016`).
+   $\mathrm{Hom}_R(M,-)$ (proof of Corollary 4.5.8 of {cite}`Riehl2016`).
 1. An adjunction between ordered sets, viewed as categories, is a Galois
    connection; then $FGF=F$ and $GFG=G$ (Corollary 4.2.8 of {cite}`Riehl2016`).
 

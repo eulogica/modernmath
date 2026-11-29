@@ -85,7 +85,7 @@ the semi-abelian categories of Definition~\ref{def:homological-category}.
 \end{remark}
 
 \begin{example}\label{ex:quasi-abelian-categories}
-\uses{def:quasi-abelian-category, rem:abelian-quasi-abelian}
+\uses{def:quasi-abelian-category, rem:abelian-quasi-abelian, prop:hausdorff-abelian-quasi-abelian, prop:polish-abelian-quasi-abelian}
 Abelian categories are quasi-abelian. The categories of Banach spaces and of
 Fr\'echet spaces with the continuous linear maps are quasi-abelian, by the
 open mapping theorem; in the category of Banach spaces, the epimorphisms
@@ -99,7 +99,7 @@ and~\ref{prop:polish-abelian-quasi-abelian}).
 \end{example}
 
 \begin{definition}[Exact functors]\label{def:exact-functors}
-\uses{def:quasi-abelian-category, def:abelian-category, def:preserve-reflect-create}
+\uses{def:quasi-abelian-category, def:abelian-category, def:preserve-reflect-create, def:exact-functor-abelian}
 A functor between categories with finite limits (respectively, finite colimits)
 is \emph{finitely continuous} (respectively, \emph{finitely cocontinuous}) if it
 preserves finite limits (respectively, finite colimits). Let $F$ be a functor
@@ -107,7 +107,10 @@ between quasi-abelian categories. Then $F$ is \emph{left exact} if, for every
 short exact sequence $0\to A\to B\to C\to0$, the morphism $F(A)\to F(B)$ is a
 kernel of $F(B)\to F(C)$; it is \emph{right exact} if $F(B)\to F(C)$ is a
 cokernel of $F(A)\to F(B)$ for every such sequence; and it is \emph{exact} if
-it is both \cite[Section~2.3]{Lupini2024Heart}. Such a functor is exact and
+it is both \cite[Section~2.3]{Lupini2024Heart}; Lupini states these
+definitions for functors with an abelian target and uses them, as here, for
+functors between quasi-abelian categories \cite[Lemma~2.1]{Lupini2024Heart}.
+Such a functor is exact and
 finitely continuous if and only if it is additive, exact and preserves
 monomorphisms \cite[Corollary~2.2]{Lupini2024Heart}. In this entry and in the
 entries on topological groups that use it, ``left exact'' and ``right exact''
@@ -115,8 +118,12 @@ have this meaning, which follows \cite{Lupini2024Heart} and differs from the
 one of Definition~\ref{def:preserve-reflect-create}; Schneiders distinguishes
 several classes of left exact functors between quasi-abelian categories
 \cite[Definitions~1.1.12--1.1.18 and Proposition~1.1.15]{Schneiders1999}.
-An additive functor between abelian categories that is exact in this sense
-is exact in the sense of Definition~\ref{def:exact-functor-abelian}.
+For an additive functor between abelian categories the two meanings agree:
+it is left exact in this sense if and only if it preserves finite limits,
+right exact if and only if it preserves finite colimits, and exact if and only
+if it is exact in the sense of Definition~\ref{def:exact-functor-abelian}
+\cite[Lemma~2.1, its dual and Corollary~2.2]{Lupini2024Heart},
+\cite[Proposition~1.11.2]{Borceux1994Vol2}.
 \end{definition}
 
 \begin{definition}[Thick subcategory of a quasi-abelian category]\label{def:thick-subcategory}
@@ -172,12 +179,13 @@ spaces there are enough projectives and enough injectives
 Let $\mathcal{A}$ be a quasi-abelian category and $D(\mathcal{A})$ its derived
 category. The \emph{left heart} $\mathrm{LH}(\mathcal{A})$ of $\mathcal{A}$
 is the heart of $D(\mathcal{A})$ for its canonical left truncation structure
-\cite[Definition~1.2.18]{Schneiders1999};
-concretely, it is the full subcategory of $D(\mathcal{A})$ of the complexes
-$A$ with $A^n=0$ for $n\notin\{-1,0\}$ whose differential $A^{-1}\to A^0$ is
-monic, and $\mathcal{A}$ is identified with the complexes concentrated in
-degree $0$ \cite[Section~2.18]{CasarosaCodenottiLupini2026},
-\cite[Section~1]{Lupini2024Heart}; Schneiders describes it as a localisation
+\cite[Definition~1.2.18]{Schneiders1999}, \cite[Section~1]{Lupini2024Heart};
+concretely, it is the full subcategory of $D(\mathcal{A})$ of the objects
+isomorphic to complexes $A$ with $A^n=0$ for $n\notin\{-1,0\}$ whose
+differential $A^{-1}\to A^0$ is monic, and $\mathcal{A}$ is identified with
+the complexes concentrated in degree $0$
+\cite[Section~2.6, after Lemma~2.8]{CasarosaCodenottiLupini2026},
+\cite[Definitions~1.2.22 and~1.2.24]{Schneiders1999}; Schneiders describes it as a localisation
 of the category of such complexes \cite[Corollary~1.2.21]{Schneiders1999}.
 The same category appears, under other names, as the left abelian cover of
 Rump and the right abelian envelope of Bodzenta and Bondal
@@ -191,7 +199,7 @@ $I\colon\mathcal{A}\to\mathrm{LH}(\mathcal{A})$ the inclusion functor.
 \begin{enumerate}
 \item $\mathrm{LH}(\mathcal{A})$ is an abelian category, and $I$ is fully
   faithful, finitely continuous and exact \cite[Proposition~2.3]{Lupini2024Heart},
-  \cite[Section~2.18]{CasarosaCodenottiLupini2026},
+  \cite[Section~2.6, after Lemma~2.8]{CasarosaCodenottiLupini2026},
   \cite[Corollary~1.2.28]{Schneiders1999}.
 \item The essential image of $I$ is closed under extensions and under
   subobjects in $\mathrm{LH}(\mathcal{A})$ \cite[Proposition~2.3]{Lupini2024Heart},
@@ -202,7 +210,7 @@ $I\colon\mathcal{A}\to\mathrm{LH}(\mathcal{A})$ the inclusion functor.
   $\mathcal{A}$, and $M$ is isomorphic to an object of $\mathcal{A}$ if and
   only if $A_0\to\hat A$ is a strict monomorphism of $\mathcal{A}$
   \cite[Proposition~2.3]{Lupini2024Heart},
-  \cite[Proposition~1.2.29]{Schneiders1999}.
+  \cite[Proposition~1.2.29 and the proof of Proposition~1.2.32]{Schneiders1999}.
 \item $I$ has a left adjoint $U$ with $U\circ I$ isomorphic to the identity,
   so that $\mathcal{A}$ is a reflective subcategory of $\mathrm{LH}(\mathcal{A})$
   \cite[Proposition~2.3]{Lupini2024Heart},
@@ -225,7 +233,7 @@ $I\colon\mathcal{A}\to\mathrm{LH}(\mathcal{A})$ the inclusion functor.
   and $I$ preserves them \cite[Proposition~6.1]{Lupini2024Heart}.
 \item $I$ induces an equivalence of derived categories
   $D(\mathcal{A})\to D(\mathrm{LH}(\mathcal{A}))$
-  \cite[Section~2.18]{CasarosaCodenottiLupini2026},
+  \cite[Section~2.6, after Lemma~2.8]{CasarosaCodenottiLupini2026},
   \cite[Proposition~1.2.32]{Schneiders1999}.
 \end{enumerate}
 \end{theorem}

@@ -9,8 +9,8 @@ quotient of a topological group or the sheaf associated with a presheaf, are
 left adjoint to inclusions. Adjoint functors were introduced by Kan, whose
 first examples were the tensor product of abelian groups, left adjoint to the
 hom functor, the product of a space with the unit interval, left adjoint to
-the space of paths, and the realisation of simplicial complexes, left adjoint
-to the singular complex \cite[\S1, pp.~294--295]{Kan1958},
+the space of paths, and the realisation of c.s.s.\ complexes, left adjoint
+to the singular functor \cite[\S1, pp.~294--295]{Kan1958},
 \cite[p.~115]{Riehl2016}.
 
 \begin{definition}[Adjunction]\label{def:adjunction}
@@ -70,7 +70,7 @@ Proposition~4.2.6]{Riehl2016}.
   the indiscrete topology \cite[Example~4.1.6]{Riehl2016}.
 \item For rings $R$ and $S$ and an $R$-$S$-bimodule $M$, the functor
   $M\otimes_S-$ from left $S$-modules to left $R$-modules is left adjoint to
-  $\mathrm{Hom}_R(M,-)$ \cite[Corollary~4.5.8]{Riehl2016}.
+  $\mathrm{Hom}_R(M,-)$ \cite[proof of Corollary~4.5.8]{Riehl2016}.
 \item An adjunction between ordered sets, viewed as categories, is a Galois
   connection; then $FGF=F$ and $GFG=G$ \cite[Corollary~4.2.8]{Riehl2016}.
 \end{enumerate}
@@ -123,7 +123,7 @@ reflector to the colimits in $\mathcal{C}$ \cite[Proposition~4.5.15]{Riehl2016}.
 \end{definition}
 
 \begin{example}\label{ex:reflective-subcategories}
-\uses{def:reflective-subcategory}
+\uses{def:reflective-subcategory, ex:stone-cech, prop:hausdorff-reflection, thm:sheafification-space, thm:associated-sheaf, thm:left-heart}
 The compact Hausdorff spaces form a reflective subcategory of the category of
 topological spaces, with the Stone--\v{C}ech compactification as reflector
 (Example~\ref{ex:stone-cech}). The Hausdorff spaces form a reflective

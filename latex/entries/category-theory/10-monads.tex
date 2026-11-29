@@ -93,8 +93,8 @@ Lemma~5.4.6]{Riehl2016}. For a functor $U\colon\mathcal{D}\to\mathcal{C}$, a
 under $U$ extends to a split coequaliser in $\mathcal{C}$, and $U$ \emph{creates
 coequalisers of $U$-split pairs} if every such pair has a coequaliser in
 $\mathcal{D}$ that $U$ sends to a coequaliser isomorphic to the given split
-one, and every fork in $\mathcal{D}$ over such a split coequaliser is a
-coequaliser \cite[Definition~5.4.8]{Riehl2016}.
+one, and every fork in $\mathcal{D}$ on such a pair whose image under $U$ is
+isomorphic to the given split one is a coequaliser \cite[Definition~5.4.8]{Riehl2016}.
 \end{definition}
 
 \begin{theorem}[Beck's monadicity theorem]\label{thm:beck-monadicity}
@@ -107,7 +107,7 @@ characterisations of monadic functors in \cite[Section~4.4]{Borceux1994Vol2}.
 \end{theorem}
 
 \begin{example}\label{ex:monadic-functors}
-\uses{thm:beck-monadicity, ex:adjunctions}
+\uses{thm:beck-monadicity, ex:adjunctions, prop:monadic-properties, ex:mono-epi-not-iso}
 \begin{enumerate}
 \item The forgetful functors to $\mathbf{Set}$ from monoids, groups, abelian
   groups, rings, modules over a ring, lattices, pointed sets and $G$-sets are

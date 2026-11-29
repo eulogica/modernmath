@@ -8,7 +8,8 @@ spaces and have closed image. Quillen axiomatised such classes of sequences
 in his work on higher algebraic $K$-theory; an exact category in his sense is
 an additive category with such a class. This is a different notion from the
 exact categories of Barr in Section~\ref{sec:regular-categories}, which are
-not additive \cite[Section~1]{Buhler2010}.
+defined without additivity; an additive category is exact in the sense of
+Barr if and only if it is abelian \cite[Section~1]{Buhler2010}.
 
 \begin{definition}[Exact structure]\label{def:exact-structure}
 \uses{def:additive-category}
@@ -52,8 +53,11 @@ In an exact category:
   \cite[Remark~2.3 and Lemma~2.7]{Buhler2010};
 \item the direct sum of two short exact sequences is a short exact
   sequence \cite[Proposition~2.9]{Buhler2010};
-\item a commutative square whose horizontal arrows are admissible monics is a
-  pushout if and only if it is both a pushout and a pullback
+\item a commutative square with horizontal arrows admissible monics
+  $i\colon A\to B$ and $i'\colon A'\to B'$ and vertical arrows
+  $f\colon A\to A'$ and $f'\colon B\to B'$ is a pushout if and only if the
+  sequence $A\to B\oplus A'\to B'$ whose morphisms have components $i,-f$ and
+  $f',i'$ is short exact, and then the square is also a pullback
   \cite[Proposition~2.12]{Buhler2010};
 \item if $i$ has a cokernel and $ji$ is an admissible monic for some $j$, then
   $i$ is an admissible monic \cite[Proposition~2.16]{Buhler2010};
@@ -64,7 +68,7 @@ In an exact category:
 \end{proposition}
 
 \begin{example}\label{ex:exact-categories}
-\uses{def:exact-structure, def:abelian-category}
+\uses{def:exact-structure, def:abelian-category, def:quasi-abelian-category}
 \begin{enumerate}
 \item Every additive category is exact with respect to the split exact
   sequences, the smallest exact structure; for it, every object is

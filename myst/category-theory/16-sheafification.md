@@ -31,8 +31,15 @@ such that every point of $U$ has a neighbourhood $V$ and a section
 $t\in F(V)$ with $s(y)=t_y$ for $y\in V$, and let $\theta$ send a section to
 the function $x\mapsto s_x$. Then $F^+$ is a sheaf, $\theta_x$ is bijective for
 every $x$, and so $\theta\colon G\to G^+$ is an isomorphism for every sheaf $G$
-by {prf:ref}`prop-stalks-detect-isomorphisms`; this gives the
-universal property (proof of Proposition 2.2.3 of {cite}`KashiwaraSchapira1990`).
+by {prf:ref}`prop-stalks-detect-isomorphisms`
+(proof of Proposition 2.2.3 of {cite}`KashiwaraSchapira1990`). A morphism
+$\phi\colon F\to G$ induces $\phi^+\colon F^+\to G^+$, sending $s$ to
+$x\mapsto\phi_x(s(x))$, with $\phi^+\theta=\theta\phi$; so, if $G$ is a sheaf, the morphism
+$\theta^{-1}\phi^+\colon F^+\to G$ satisfies $(\theta^{-1}\phi^+)\theta=\phi$.
+The factorisation is unique: if $\psi\theta=\psi'\theta$ for
+$\psi,\psi'\colon F^+\to G$, then $\psi_x=\psi'_x$ for every $x$, because
+$\theta_x$ is bijective, so every section $(\psi-\psi')(s)$ has zero germs and
+is zero, since $G$ is a sheaf.
 :::
 
 :::{prf:theorem}
@@ -70,8 +77,8 @@ to $X$ (Theorem 2.5.10 of {cite}`Borceux1994Vol3`).
 :::{prf:definition} Direct and inverse images
 :label: def-direct-inverse-image
 
-Let $f\colon Y\to X$ be a continuous map. The *direct image* of a sheaf
-$G$ on $Y$ is the sheaf $f_*G\colon U\mapsto G(f^{-1}(U))$ on $X$, and the
+Let $f\colon Y\to X$ be a continuous map. For sheaves of abelian groups, the
+*direct image* of a sheaf $G$ on $Y$ is the sheaf $f_*G\colon U\mapsto G(f^{-1}(U))$ on $X$, and the
 *inverse image* $f^{-1}F$ of a sheaf $F$ on $X$ is the sheaf associated
 with the presheaf $V\mapsto\mathrm{colim}_{U\supseteq f(V)}F(U)$ on $Y$
 (Definition 2.3.1 of {cite}`KashiwaraSchapira1990`). The inverse image functor is

@@ -24,13 +24,21 @@ Let $X$ be a topological space.
 \end{theorem}
 
 \begin{proof}
+\uses{prop:stalks-detect-isomorphisms}
 For (1), let $F^+(U)$ be the set of functions $s$ on $U$ with $s(x)\in F_x$
 such that every point of $U$ has a neighbourhood $V$ and a section
 $t\in F(V)$ with $s(y)=t_y$ for $y\in V$, and let $\theta$ send a section to
 the function $x\mapsto s_x$. Then $F^+$ is a sheaf, $\theta_x$ is bijective for
 every $x$, and so $\theta\colon G\to G^+$ is an isomorphism for every sheaf $G$
-by Proposition~\ref{prop:stalks-detect-isomorphisms}; this gives the
-universal property \cite[proof of Proposition~2.2.3]{KashiwaraSchapira1990}.
+by Proposition~\ref{prop:stalks-detect-isomorphisms}
+\cite[proof of Proposition~2.2.3]{KashiwaraSchapira1990}. A morphism
+$\phi\colon F\to G$ induces $\phi^+\colon F^+\to G^+$, sending $s$ to
+$x\mapsto\phi_x(s(x))$, with $\phi^+\theta=\theta\phi$; so, if $G$ is a sheaf, the morphism
+$\theta^{-1}\phi^+\colon F^+\to G$ satisfies $(\theta^{-1}\phi^+)\theta=\phi$.
+The factorisation is unique: if $\psi\theta=\psi'\theta$ for
+$\psi,\psi'\colon F^+\to G$, then $\psi_x=\psi'_x$ for every $x$, because
+$\theta_x$ is bijective, so every section $(\psi-\psi')(s)$ has zero germs and
+is zero, since $G$ is a sheaf.
 \end{proof}
 
 \begin{theorem}\label{thm:sheaves-abelian}
@@ -65,8 +73,8 @@ to $X$ \cite[Theorem~2.5.10]{Borceux1994Vol3}.
 
 \begin{definition}[Direct and inverse images]\label{def:direct-inverse-image}
 \uses{thm:sheafification-space, def:adjunction}
-Let $f\colon Y\to X$ be a continuous map. The \emph{direct image} of a sheaf
-$G$ on $Y$ is the sheaf $f_*G\colon U\mapsto G(f^{-1}(U))$ on $X$, and the
+Let $f\colon Y\to X$ be a continuous map. For sheaves of abelian groups, the
+\emph{direct image} of a sheaf $G$ on $Y$ is the sheaf $f_*G\colon U\mapsto G(f^{-1}(U))$ on $X$, and the
 \emph{inverse image} $f^{-1}F$ of a sheaf $F$ on $X$ is the sheaf associated
 with the presheaf $V\mapsto\mathrm{colim}_{U\supseteq f(V)}F(U)$ on $Y$
 \cite[Definition~2.3.1]{KashiwaraSchapira1990}. The inverse image functor is
@@ -81,7 +89,7 @@ only left exact \cite[p.~91]{KashiwaraSchapira1990}.
 \end{definition}
 
 \begin{theorem}\label{thm:sheaves-injectives}
-\uses{thm:sheaves-abelian, thm:grothendieck-injectives}
+\uses{thm:sheaves-abelian, thm:grothendieck-injectives, ex:grothendieck-axioms}
 For a sheaf of rings $\mathcal{R}$ on a topological space, the category of
 sheaves of $\mathcal{R}$-modules has enough injectives
 \cite[Proposition~2.4.3]{KashiwaraSchapira1990}; in particular so does the
