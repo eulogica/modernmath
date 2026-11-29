@@ -51,10 +51,12 @@ $\operatorname{ext}K\subseteq E$ (Theorem 3.5.8 of {cite}`Davidson2025`).
 :::{prf:example}
 :label: ex-extreme-points-balls
 
-The extreme points of the unit ball of $C[0,1]^*=M[0,1]$ are the measures
-$e^{i\theta}\delta_x$; their convex hull is the set of atomic measures of norm at
-most one, so the weak\* closure in {prf:ref}`thm-krein-milman` cannot be
-omitted (Example 3.5.6 of {cite}`Davidson2025`). The closed unit balls of $c_0$ and
+For complex scalars, the extreme points of the unit ball of $C[0,1]^*=M[0,1]$
+are the measures $e^{i\theta}\delta_x$, $\theta\in\mathbb{R}$, $x\in[0,1]$;
+their norm-closed convex hull is the set of atomic measures of norm at most one,
+which is not the whole ball, so the weak\* closure in
+{prf:ref}`thm-krein-milman` cannot be replaced by the norm closure
+(Example 3.5.6 of {cite}`Davidson2025`). The closed unit balls of $c_0$ and
 of $L^1(0,1)$ have no extreme points (Corollary 3.5.5 and its
 proof of {cite}`Davidson2025`).
 :::

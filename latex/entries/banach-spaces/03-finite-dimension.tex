@@ -32,12 +32,13 @@ Let $M$ be a closed subspace of a normed space $E$ with $M\neq E$. For every
 $\varepsilon>0$ there is $u\in E$ with $\|u\|=1$ and
 $\operatorname{dist}(u,M)\geq1-\varepsilon$ \cite[Lemma~6.1]{Brezis2011}.
 If $M$ is finite-dimensional one may take $\varepsilon=0$, but not in general
-\cite[Section~6.1, Remark~3]{Brezis2011}.
+\cite[Section~6.2, Remark~3]{Brezis2011}.
 \end{lemma}
 
 \begin{proof}
 \uses{def:normed-space}
-Pick $v\notin M$. Since $M$ is closed, $d=\operatorname{dist}(v,M)>0$; choose
+We may assume $\varepsilon<1$. Pick $v\notin M$. Since $M$ is closed,
+$d=\operatorname{dist}(v,M)>0$; choose
 $m_0\in M$ with $d\leq\|v-m_0\|\leq d/(1-\varepsilon)$ and put
 $u=(v-m_0)/\|v-m_0\|$. For $m\in M$, the vector
 $m_0+\|v-m_0\|m$ lies in $M$, so

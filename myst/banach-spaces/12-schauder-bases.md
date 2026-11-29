@@ -85,11 +85,15 @@ basic sequence equivalent to $(x_n)$, and it is a basis if $(x_n)$ is
 :label: thm-bessaga-pelczynski-selection
 
 Let $(e_n)$ be a basis of $X$ with basis constant $K$ and $(x_n)$ a sequence in
-$X$ with $\inf_n\|x_n\|>0$ and $\lim_ne_k^*(x_n)=0$ for every $k$; for instance
-a sequence converging weakly but not in norm to $0$. Then a subsequence of
-$(x_n)$ is the image of a block basic sequence of $(e_n)$ under an invertible
-operator, and for $\varepsilon>0$ it can be chosen with basis constant at most
-$K+\varepsilon$ (Proposition 1.3.10 of {cite}`AlbiacKalton2006`).
+$X$ with $\inf_n\|x_n\|>0$ and $\lim_ne_k^*(x_n)=0$ for every $k$. Then a
+subsequence of $(x_n)$ is the image of a block basic sequence of $(e_n)$ under an
+invertible operator on $X$, and for $\varepsilon>0$ it can be chosen with basis
+constant at most $K+\varepsilon$ (Proposition 1.3.10 of {cite}`AlbiacKalton2006`).
+The condition $\inf_n\|x_n\|>0$ may be weakened to the condition that $(x_n)$
+does not converge to $0$ in norm, since such a sequence has a subsequence
+bounded away from $0$; in particular the principle applies to every sequence
+converging weakly but not in norm to $0$ (Proposition 1.3.10 of {cite}`AlbiacKalton2006`; 4.3.19 of {cite}`Megginson1998`). Megginson attributes the principle to
+Bessaga and Pełczyński (1958) (4.3.19 of {cite}`Megginson1998`).
 :::
 
 :::{prf:theorem} Existence of basic sequences
@@ -130,7 +134,8 @@ such that every seminormalized basic sequence in a Banach space is equivalent to
 subsequence $(u_{l_n})$ for which the natural projection onto
 $[u_{l_n}]$ has norm one; $U$ is unique up to isomorphism with this property
 (Theorem 1.9 of {cite}`Dodos2010`), where the theorem is attributed to
-Pełczyński. By {prf:ref}`thm-basic-sequences-exist`, every
-infinite-dimensional Banach space contains a subspace isomorphic to a
-complemented subspace of $U$.
+Pełczyński. Since every infinite-dimensional Banach space contains a
+normalized basic sequence ({prf:ref}`thm-basic-sequences-exist`), it
+follows that every infinite-dimensional Banach space contains a subspace
+isomorphic to a complemented subspace of $U$.
 :::

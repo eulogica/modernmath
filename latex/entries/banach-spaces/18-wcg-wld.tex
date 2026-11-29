@@ -31,7 +31,8 @@ subset whose linear span is norm dense \cite[p.~740]{NamiokaPhelps1975}.
   example, as attributed in \cite[introduction to
   Chapter~6]{HajekMontesinosVanderwerffZizler2008}.
 \end{enumerate}
-Statements (1) and (2) follow directly from the definition.
+Megginson and Phelps prove (1) and (2) in this way
+\cite[Proposition~2.8.17]{Megginson1998}, \cite[2.42(a)]{Phelps1993}.
 \end{example}
 
 \begin{definition}[Eberlein and Corson compacta]\label{def:eberlein-corson}
@@ -70,11 +71,18 @@ which is how the last statement follows from Definition~\ref{def:eberlein-corson
 Let $X$ be a nonseparable Banach space and $\mu$ the first ordinal of
 cardinality $\operatorname{dens}X$. A \emph{projectional resolution of the
 identity} (PRI) on $X$ is a family $(P_\alpha)_{\omega\leq\alpha\leq\mu}$ of
-linear projections with $P_\omega=0$ and $P_\mu=I$ such that $\|P_\alpha\|=1$,
-$\operatorname{dens}P_\alpha X\leq\operatorname{card}\alpha$,
+linear projections with $P_\omega=0$ and $P_\mu=I$ such that $\|P_\alpha\|=1$
+for $\alpha>\omega$, $\operatorname{dens}P_\alpha X\leq\operatorname{card}\alpha$,
 $P_\alpha P_\beta=P_\beta P_\alpha=P_\alpha$ for $\alpha\leq\beta$, and
 $\bigcup_{\beta<\alpha}P_{\beta+1}X$ is dense in $P_\alpha X$ for $\alpha>\omega$
-\cite[Definition~3.35]{HajekMontesinosVanderwerffZizler2008}. A Banach space has
+\cite[Definition~3.35]{HajekMontesinosVanderwerffZizler2008}. (As printed
+there, the norm condition is required also for $\alpha=\omega$, which
+contradicts $P_\omega=0$, and the commutation condition is stated for
+$\beta\leq\alpha$, which for $\beta=\omega$ would force $P_\alpha=0$ for all
+$\alpha$; the commutation condition above is the condition
+$P_\alpha P_\beta=P_\beta P_\alpha=P_{\min(\alpha,\beta)}$ that the same book
+states for the projections of a long Schauder basis
+\cite[Lemma~4.3]{HajekMontesinosVanderwerffZizler2008}.) A Banach space has
 the \emph{separable complementation property} if every separable subspace is
 contained in a separable complemented subspace
 \cite[Definition~3.39]{HajekMontesinosVanderwerffZizler2008}.

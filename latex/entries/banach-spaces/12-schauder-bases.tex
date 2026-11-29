@@ -53,7 +53,7 @@ $p_0<p_1<\cdots$; it is basic with basis constant at most that of $(e_n)$
 \end{definition}
 
 \begin{example}\label{ex:schauder-bases}
-\uses{def:schauder-basis, ex:sequence-spaces}
+\uses{def:schauder-basis, ex:sequence-spaces, prop:separability-classical}
 \begin{enumerate}
 \item The unit vectors $e_n$ form a basis of $\ell^p$, $1\leq p<\infty$, and of
   $c_0$ \cite[Section~1.2]{AlbiacKalton2006}.
@@ -79,11 +79,16 @@ basic sequence equivalent to $(x_n)$, and it is a basis if $(x_n)$ is
 \begin{theorem}[Bessaga--Pe\l{}czy\'nski selection principle]\label{thm:bessaga-pelczynski-selection}
 \uses{thm:small-perturbations}
 Let $(e_n)$ be a basis of $X$ with basis constant $K$ and $(x_n)$ a sequence in
-$X$ with $\inf_n\|x_n\|>0$ and $\lim_ne_k^*(x_n)=0$ for every $k$; for instance
-a sequence converging weakly but not in norm to $0$. Then a subsequence of
-$(x_n)$ is the image of a block basic sequence of $(e_n)$ under an invertible
-operator, and for $\varepsilon>0$ it can be chosen with basis constant at most
-$K+\varepsilon$ \cite[Proposition~1.3.10]{AlbiacKalton2006}.
+$X$ with $\inf_n\|x_n\|>0$ and $\lim_ne_k^*(x_n)=0$ for every $k$. Then a
+subsequence of $(x_n)$ is the image of a block basic sequence of $(e_n)$ under an
+invertible operator on $X$, and for $\varepsilon>0$ it can be chosen with basis
+constant at most $K+\varepsilon$ \cite[Proposition~1.3.10]{AlbiacKalton2006}.
+The condition $\inf_n\|x_n\|>0$ may be weakened to the condition that $(x_n)$
+does not converge to $0$ in norm, since such a sequence has a subsequence
+bounded away from $0$; in particular the principle applies to every sequence
+converging weakly but not in norm to $0$ \cite[Proposition~1.3.10]{AlbiacKalton2006},
+\cite[4.3.19]{Megginson1998}. Megginson attributes the principle to
+Bessaga and Pe\l{}czy\'nski (1958) \cite[4.3.19]{Megginson1998}.
 \end{theorem}
 
 \begin{theorem}[Existence of basic sequences]\label{thm:basic-sequences-exist}
@@ -115,13 +120,14 @@ approximation property, through the partial sum projections
 \cite[introduction]{Enflo1973}.
 
 \begin{theorem}[Pe\l{}czy\'nski's universal basis]\label{thm:pelczynski-universal}
-\uses{def:basic-sequence}
+\uses{def:basic-sequence, thm:basic-sequences-exist}
 There is a Banach space $U$ with a normalized bimonotone Schauder basis $(u_n)$
 such that every seminormalized basic sequence in a Banach space is equivalent to a
 subsequence $(u_{l_n})$ for which the natural projection onto
 $[u_{l_n}]$ has norm one; $U$ is unique up to isomorphism with this property
 \cite[Theorem~1.9]{Dodos2010}, where the theorem is attributed to
-Pe\l{}czy\'nski. By Theorem~\ref{thm:basic-sequences-exist}, every
-infinite-dimensional Banach space contains a subspace isomorphic to a
-complemented subspace of $U$.
+Pe\l{}czy\'nski. Since every infinite-dimensional Banach space contains a
+normalized basic sequence (Theorem~\ref{thm:basic-sequences-exist}), it
+follows that every infinite-dimensional Banach space contains a subspace
+isomorphic to a complemented subspace of $U$.
 \end{theorem}

@@ -45,9 +45,11 @@ Figiel and Johnson also construct a uniformly convex space with unconditional
 basis containing no $\ell^p$ (abstract of {cite}`FigielJohnson1974`).
 :::
 
-Before Tsirelson's example, every space met in this part contains one of the
-spaces $c_0$, $\ell^p$; for instance every subspace of $\ell^p$ contains $\ell^p$
-({prf:ref}`prop-sequence-space-subspaces`). By James's $\ell^1$
+Tsirelson's example answers the question whether every Banach space contains
+a copy of $c_0$ or of some $\ell^p$; Albiac and Kalton motivate it by the
+observation that every space met earlier in their book contains one of these
+spaces (Section 10.3 of {cite}`AlbiacKalton2006`), as every subspace of $\ell^p$
+contains $\ell^p$ ({prf:ref}`prop-sequence-space-subspaces`). By James's $\ell^1$
 distortion theorem, a space that contains $\ell^1$ contains almost isometric
 copies of it (Theorem 10.3.1 of {cite}`AlbiacKalton2006`).
 

@@ -119,11 +119,11 @@ complements (Remark 2.3.10 of {cite}`Davidson2025`).
 :::{prf:remark} Recognising Hilbert spaces
 :label: rem-hilbert-characterisations
 
-A norm that satisfies the parallelogram law comes from an inner product
-(Fréchet–von Neumann–Jordan). A Banach space in which every closed subspace
-has a closed complement ({prf:ref}`def-complemented-subspace`) is
-isomorphic to a Hilbert space; this theorem of Lindenstrauss and Tzafriri shows
-that every Banach space not isomorphic to a Hilbert space has uncomplemented
-closed subspaces (Comments on Chapter 5, item 1, Theorems 5.12 and 5.15 of {cite}`Brezis2011`; Theorem 12.4.4 of {cite}`AlbiacKalton2006`). Both attributions are those of the
-cited books.
+A norm that satisfies the parallelogram law comes from an inner product, a
+theorem of Fréchet, von Neumann and Jordan as attributed in
+(Comments on Chapter 5, item 1, Theorem 5.12 of {cite}`Brezis2011`). Lindenstrauss
+and Tzafriri proved that a Banach space in which every closed subspace has a
+closed complement ({prf:ref}`def-complemented-subspace`) is isomorphic
+to a Hilbert space (Theorem 1 of {cite}`LindenstraussTzafriri1971`; Comments on Chapter 5, item 1, Theorem 5.15 of {cite}`Brezis2011`; Theorem 12.4.4 of {cite}`AlbiacKalton2006`); so every Banach space not isomorphic
+to a Hilbert space has uncomplemented closed subspaces.
 :::
