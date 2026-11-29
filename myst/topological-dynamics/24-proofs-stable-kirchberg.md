@@ -436,7 +436,7 @@ and $bQ\cong Q$.
 :::
 
 We also use the Polish open mapping theorem: a continuous surjective
-homomorphism between Polish groups is open {cite}`BeckerKechris1996`. The
+homomorphism between Polish groups is open (Theorem 1.2.6 of {cite}`BeckerKechris1996`). The
 point-norm automorphism group of a separable $C^*$-algebra is Polish; a
 complete compatible metric is obtained by testing automorphisms and their
 inverses on a countable dense subset of its unit ball. Checking openness

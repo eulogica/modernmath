@@ -126,7 +126,7 @@ Samuel compactification is the compact uniform completion.
 
 Polish automorphism groups and their closed quotients obey the open
 mapping theorem: a continuous surjective homomorphism is open
-{cite}`BeckerKechris1996`. This will determine the topology of each
+(Theorem 1.2.6 of {cite}`BeckerKechris1996`). This will determine the topology of each
 classification quotient.
 
 (sec-un-alignment)=
