@@ -1,7 +1,8 @@
 % modernmath.bib: the ledger of missing sources of ModernMath (biblatex).
 %
 % Works that a part of the encyclopaedia needs, or would use, but whose full
-% text cannot be read through the Zotero connector. Nothing in the encyclopaedia
+% text cannot be read through the Zotero connector. Nothing in the
+% encyclopaedia
 % cites these keys or depends on these works; the bibliographies the parts cite
 % are in references/. An entry is removed as soon as its full text is readable
 % in Zotero (see AGENTS.md, "Rules for content").
@@ -9,10 +10,13 @@
 % Each entry has
 %   keywords   = {<status>, <part>}, where <status> is
 %                missing     no file in Zotero;
-%                unreadable  in Zotero, but only as a DjVu file or as a PDF that
+%                unreadable  in Zotero, but only as a DjVu file or as a PDF
+% that
 %                            Zotero has not indexed (a PDF with a text layer,
-%                            or reindexing the PDF in Zotero, makes it readable);
-%                incomplete  in Zotero, but the file lacks the parts named, or is
+%                            or reindexing the PDF in Zotero, makes it
+% readable);
+%                incomplete  in Zotero, but the file lacks the parts named, or
+% is
 %                            another edition than the one listed;
 %   annotation = the Zotero records, and what the part would use the work for.
 %
@@ -28,7 +32,8 @@
 % only) and read there. The DjVu files have a text layer, except KGBDHQKY
 % (Pontryagin1986) and CZYSBWZ6 (McConnellRobson2001); for Lam1999,
 % Goodearl1979 and LindenstraussTzafriri1977 the DjVu copies are the readable
-% ones. None of the PDFs that Zotero has not indexed has a text layer: each is a
+% ones. None of the PDFs that Zotero has not indexed has a text layer: each is
+% a
 % scan, so reindexing it in Zotero will not make it readable, but a copy with a
 % text layer (made by OCR) will.
 % Found then: the PDF 2BP7ILTY on the record of LindenstraussRosenthal1969 is
@@ -42,21 +47,17 @@
 % (LX5F4F6I, PDF NXVGKPJ8), Jacobson1989 (ED5VBS3S, PDF PZENRTH5),
 % McConnellRobson2001 (862B4JHV, PDF KCURVHLH), Pontryagin1986 (MUNLSISI, PDF
 % AHARFNXA).
+%
+% Rechecked at 22:00 by searching each missing work's records and attachments
+% (not the notes) and reading the full text through the connector. Removed
+% because Zotero now has their readable full text: Herstein1968 (FCBD2K98, PDF
+% 9KG4MRES, the fifth printing (2005) of the text of 1968),
+% AmirLindenstrauss1968 (VM74LA2P, PDF 2VE7D6EW), JohnsonRosenthalZippin1971
+% (KF3NM3ME, PDF 8UEHFFXC), Tsirelson1974 (7R5LQIJZ, PDF 8R6PQTQJ), Pisier2016
+% (PC3BDET5, PDF KBDFI9LT), CasazzaShura1989 (ENNJV2LG, PDF WK4B8TPD).
+% Semadeni1971 now has a DjVu file, so it moved to unreadable.
 
 % ----------------------------------------------------------------- missing
-
-@book{Herstein1968,
-  author     = {Herstein, I. N.},
-  title      = {Noncommutative Rings},
-  series     = {Carus Mathematical Monographs},
-  number     = {15},
-  publisher  = {Mathematical Association of America},
-  date       = {1968},
-  keywords   = {missing, noncommutative-algebra},
-  annotation = {Zotero: FCBD2K98, no file. Record not yet checked against
-                MathSciNet. Primitive rings, the density theorem, division
-                rings.},
-}
 
 @book{GoodearlWarfield2004,
   author     = {Goodearl, K. R. and Warfield, Jr., R. B.},
@@ -174,54 +175,9 @@
   date       = {1997},
   isbn       = {978-0-471-16822-5},
   keywords   = {missing, banach-spaces},
-  annotation = {Zotero: BEMEA43Z, no file. Projectional resolutions of the identity
+  annotation = {Zotero: BEMEA43Z and eleven duplicate records made on 28 and
+                29 November 2026, none with a file. Projectional resolutions of the identity
                 and weakly Lindel{\"o}f determined spaces.},
-}
-
-@article{AmirLindenstrauss1968,
-  author     = {Amir, D. and Lindenstrauss, J.},
-  title      = {The structure of weakly compact sets in {B}anach spaces},
-  journaltitle = {Annals of Mathematics. Second Series},
-  volume     = {88},
-  number     = {1},
-  pages      = {35--46},
-  date       = {1968},
-  doi        = {10.2307/1970554},
-  keywords   = {missing, banach-spaces},
-  annotation = {Zotero: VM74LA2P (MR228983), no file. The original source of the
-                Amir--Lindenstrauss theorem on weakly compactly generated spaces,
-                now attributed through H{\'a}jek, Montesinos, Vanderwerff and
-                Zizler.},
-}
-
-@article{JohnsonRosenthalZippin1971,
-  author     = {Johnson, W. B. and Rosenthal, H. P. and Zippin, M.},
-  title      = {On bases, finite dimensional decompositions and weaker
-                structures in {B}anach spaces},
-  journaltitle = {Israel Journal of Mathematics},
-  volume     = {9},
-  number     = {4},
-  pages      = {488--506},
-  date       = {1971},
-  doi        = {10.1007/BF02771464},
-  keywords   = {missing, banach-spaces},
-  annotation = {Zotero: KF3NM3ME (MR280983), no file. Bases and the bounded
-                approximation property, for the strand on bases.},
-}
-
-@article{Tsirelson1974,
-  author     = {Tsirel'son, B. S.},
-  title      = {Not every {B}anach space contains an imbedding of $\ell_p$ or
-                $c_0$},
-  journaltitle = {Functional Analysis and Its Applications},
-  volume     = {8},
-  number     = {2},
-  pages      = {138--141},
-  date       = {1974},
-  doi        = {10.1007/BF01078599},
-  keywords   = {missing, banach-spaces},
-  annotation = {Zotero: 7R5LQIJZ (MR350378), no file. Tsirelson's original space,
-                now attributed through Figiel--Johnson and Albiac--Kalton.},
 }
 
 @article{Stegall1978,
@@ -235,7 +191,8 @@
   date       = {1978},
   doi        = {10.1007/BF02761178},
   keywords   = {missing, banach-spaces},
-  annotation = {Zotero: 5EP9ZR56 (added 29 November 2026), no file; data
+  annotation = {Zotero: no record (5EP9ZR56, added on 29 November 2026, is no
+                longer in the library); data
                 checked against the Springer DOI page and the reference list
                 of Sullivan, Proc. Amer. Math. Soc. 71 (1978), on the AMS site
                 (MR493268). Proves that a Banach space is Asplund if its dual
@@ -274,49 +231,6 @@
   keywords   = {missing, banach-spaces},
   annotation = {Zotero: 2UAQLR98 (MR1070713), no file. A second textbook source for
                 the first two strands.},
-}
-
-@book{Pisier2016,
-  author     = {Pisier, Gilles},
-  title      = {Martingales in Banach Spaces},
-  series     = {Cambridge Studies in Advanced Mathematics},
-  number     = {155},
-  publisher  = {Cambridge University Press},
-  location   = {Cambridge},
-  date       = {2016},
-  isbn       = {978-1-107-13724-0},
-  doi        = {10.1017/CBO9781316480588},
-  keywords   = {missing, banach-spaces},
-  annotation = {Zotero: PC3BDET5 (MR3617459), no file. Uniform convexity,
-                superreflexivity, Pisier's renorming theorem and the
-                Radon--Nikod{\'y}m property.},
-}
-
-@book{Semadeni1971,
-  author     = {Semadeni, Zbigniew},
-  title      = {Banach Spaces of Continuous Functions. {Vol.~I}},
-  series     = {Monografie Matematyczne},
-  number     = {55},
-  publisher  = {PWN -- Polish Scientific Publishers},
-  location   = {Warsaw},
-  date       = {1971},
-  keywords   = {missing, banach-spaces},
-  annotation = {Zotero: Y6NBKDLC (MR296671), no file. The spaces $C(K)$.},
-}
-
-@book{CasazzaShura1989,
-  author     = {Casazza, Peter G. and Shura, Thaddeus J.},
-  title      = {Tsirel'son's Space},
-  series     = {Lecture Notes in Mathematics},
-  number     = {1363},
-  publisher  = {Springer-Verlag},
-  location   = {Berlin},
-  date       = {1989},
-  isbn       = {3-540-50678-0},
-  doi        = {10.1007/BFb0085267},
-  keywords   = {missing, banach-spaces},
-  annotation = {Zotero: ENNJV2LG (MR981801), no file. Tsirelson's space and its
-                variants.},
 }
 
 @article{LindenstraussRosenthal1969,
@@ -611,6 +525,19 @@
   annotation = {Zotero: W6YKXM6K (MR453964) with the DjVu file EQ7B97CI. The
                 Radon--Nikod{\'y}m property, dentability and Uhl's theorem, now
                 attributed through Stegall.},
+}
+
+@book{Semadeni1971,
+  author     = {Semadeni, Zbigniew},
+  title      = {Banach Spaces of Continuous Functions. {Vol.~I}},
+  series     = {Monografie Matematyczne},
+  number     = {55},
+  publisher  = {PWN -- Polish Scientific Publishers},
+  location   = {Warsaw},
+  date       = {1971},
+  keywords   = {unreadable, banach-spaces},
+  annotation = {Zotero: Y6NBKDLC (MR296671) with the DjVu file TWWL6RYQ, added on
+                29 November 2026, which has a text layer. The spaces $C(K)$.},
 }
 
 % ------------------------------------------------------------ incomplete
