@@ -46,8 +46,8 @@ repository under your account, and the pull request comes from there.
 ### Larger changes, on your computer
 
 ```sh
-git clone https://github.com/eulogica/topdyn-encyclopaedia.git
-cd topdyn-encyclopaedia
+git clone https://github.com/eulogica/modernmath.git
+cd modernmath
 git switch -c my-change          # one branch per topic
 # edit latex/entries/<part>/, myst/<part>/ and references/<part>.bib
 (cd latex && ./build.sh)         # LaTeX site and PDF; also assigns new permanent tags
@@ -80,7 +80,7 @@ issue.
   with its author and date, or *Blame* to see when each line was last changed.
   The history links on the website lead to the same list.
 * **Between two points in time**, use the compare view, for example
-  <https://github.com/eulogica/topdyn-encyclopaedia/compare/OLD...NEW>, where
+  <https://github.com/eulogica/modernmath/compare/OLD...NEW>, where
   `OLD` and `NEW` are commits, branches or tags.
 * **Locally**, `git log -p -- myst/topological-dynamics/04-universal-minimal-flow.md` shows
   the history of one entry. `git diff --word-diff OLD NEW -- latex/entries/`

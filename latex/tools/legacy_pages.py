@@ -14,6 +14,8 @@ to the new address, keeping the #fragment:
   /<part>/proof-tree/, /main/        ->  /proof-tree/, /proof-tree/main/
   a MyST page that moved to another part or was removed (legacy/moved-pages.tsv)
 
+It also writes /404.html, which GitHub Pages shows for an address with no page.
+
 Usage: python3 latex/tools/legacy_pages.py SITE    (the folder the workflow publishes)
 """
 
@@ -83,9 +85,34 @@ def moved_pages():
     return written
 
 
+NOT_FOUND = """<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found: ModernMath</title><link rel="icon" type="image/svg+xml" href="/latex/images/logicartificialis/mark.svg">
+<style>body{font:17px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;color:#18212b;max-width:40em;margin:4em auto;padding:0 1.2em}
+a{color:#1f55c8}h1{font-size:1.6em;margin-bottom:.4em}li{margin:.3em 0}code{font-size:.95em}</style></head>
+<body><h1>Page not found</h1>
+<p>There is no page of <a href="/">ModernMath</a> at <code id="address"></code>.</p>
+<p>The pages of the former wikis (topologicaldynamics.org, borelcomplexity.org,
+polishgroups.org, orderedalgebra.org and cstaralgebras.org) are now in the parts of
+ModernMath, at modernmath.com/<i>part</i>/, and their tags now name the same items in
+the LaTeX version.</p>
+<ul>
+<li><a href="/">The front page</a>, with the parts and the map of ModernMath</li>
+<li><a href="/latex/">The LaTeX version</a>, and <a href="/latex/tags.html">the list of all tags</a>, where a tag can be looked up</li>
+<li><a href="/proof-tree/">The interactive proof tree</a></li>
+</ul>
+<script>document.getElementById("address").textContent=location.pathname</script>
+</body></html>
+"""
+
+
 def main():
+    if not (SITE / "404.html").exists():
+        (SITE / "404.html").write_text(NOT_FOUND)
     written = moved_pages()
     where = section_pages()
+    in_sources = {l for f in (ROOT / "latex" / "entries").rglob("*.tex")
+                  for l in re.findall(r"\\label\{([^}]+)\}", f.read_text())}
     lost = []
     for table in sorted((ROOT / "legacy").glob("*.tsv")):
         if table.name == "moved-pages.tsv":
@@ -100,9 +127,11 @@ def main():
             written += 1
             if old_label.startswith("sec:"):
                 target = section_target(new_label, where)
-                if target is None:
+                if target is None and new_label in in_sources:
                     lost.append(f"{part}: {new_label}")
                     continue
+                if target is None:  # a section removed for good: its tag page says so
+                    target = f"/latex/tag/{new_tag}.html"
                 forward(base / "latex" / page(old_label), target)
                 written += 1
         for name in SAME:
