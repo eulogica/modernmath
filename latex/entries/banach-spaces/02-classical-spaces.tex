@@ -55,10 +55,11 @@ functions on $K$ with $\|f\|_\infty=\sup_{x\in K}|f(x)|$; it is a Banach space,
 since uniform limits of continuous functions are continuous. For a locally
 compact Hausdorff space $X$, $C_0(X)$ is the space of continuous functions $f$
 such that $\{x:|f(x)|\geq\varepsilon\}$ is compact for every $\varepsilon>0$,
-again a Banach space for the supremum norm; the space $C_c(X)$ of continuous
-functions with compact support is dense in $C_0(X)$ but is not complete unless
-$X$ is compact. With $X=\mathbb{N}$ discrete, $C_0(\mathbb{N})=c_0$
-\cite[Examples~2.1.2 and~2.1.3]{Davidson2025}.
+again a Banach space for the supremum norm, in which the space $C_c(X)$ of
+continuous functions with compact support is dense; with $X=\mathbb{N}$
+discrete, $C_0(\mathbb{N})=c_0$ \cite[Examples~2.1.2 and~2.1.3]{Davidson2025}.
+Here $C_c(\mathbb{N})$ is the space of finitely supported sequences, a proper
+dense subspace of $c_0$, so $C_c(X)$ need not be complete.
 \end{example}
 
 \begin{example}[Restriction of continuous functions]\label{ex:quotient-continuous-functions}
@@ -75,10 +76,15 @@ that this map is onto is Tietze's extension theorem
 \begin{enumerate}
 \item The spaces $c_0$, $c$ and $\ell^p$, $1\leq p<\infty$, are separable, and
   $\ell^\infty$ is not \cite[Propositions~11.16 and~11.17]{Brezis2011}.
-\item If the $\sigma$-algebra of $(\Omega,\mathcal{M},\mu)$ is countably
-  generated, then $L^p(\mu)$ is separable for $1\leq p<\infty$; for example
+\item If $\mu$ is $\sigma$-finite and the $\sigma$-algebra of
+  $(\Omega,\mathcal{M},\mu)$ is countably generated, then $L^p(\mu)$ is
+  separable for $1\leq p<\infty$; for example
   $L^p(\Omega)$ for Borel sets $\Omega\subseteq\mathbb{R}^N$ with Lebesgue
   measure \cite[Theorem~4.13 and the definition before it]{Brezis2011}.
+  Brezis assumes throughout that $\mu$ is $\sigma$-finite
+  \cite[Chapter~4, introduction]{Brezis2011}, and here the assumption cannot be
+  dropped: counting measure on the Borel sets of $[0,1]$, a countably generated
+  $\sigma$-algebra, gives the non-separable space $\ell^p([0,1])$.
   $L^\infty(\Omega)$ is not separable unless $\Omega$ consists of finitely many
   atoms \cite[Section~4.3, Remark~8]{Brezis2011}.
 \item For a compact Hausdorff space $K$, $C(K)$ is separable if and only if $K$

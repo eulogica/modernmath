@@ -71,10 +71,12 @@ space isomorphic to a uniformly convex or uniformly non-square space is
 superreflexive, and Asplund's averaging theorem for (5), as quoted in
 (statement (1) and p. 287 of {cite}`Enflo1972`); Corollary 4 there is obtained
 from the duality between uniform convexity and uniform Fréchet
-differentiability of the norm. Pisier's theorem that every superreflexive
-space has an equivalent uniformly convex norm with modulus of convexity of power
-type is recorded in (Chapter VIII, Notes and Remarks, p. 143 of {cite}`Diestel1984`)
-and (Problem 11.6 of {cite}`AlbiacKalton2006`).
+differentiability of the norm. Albiac and Kalton attribute the renorming of
+superreflexive spaces by uniformly convex norms to Enflo and Pisier
+(Problem 11.6 of {cite}`AlbiacKalton2006`), and Diestel records Pisier's theorem that
+every uniformly convexifiable space has an equivalent uniformly convex norm with
+modulus of convexity of power type
+(Chapter VIII, Notes and Remarks, p. 143 of {cite}`Diestel1984`).
 
 :::{prf:example}
 :label: ex-superreflexive-spaces

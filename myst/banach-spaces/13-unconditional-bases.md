@@ -73,7 +73,7 @@ basis (Theorem 3.2.10 and Corollary 3.2.11 of {cite}`AlbiacKalton2006`).
 :label: thm-james-bases
 
 A Banach space with a basis is reflexive if and only if the basis is boundedly
-complete and shrinking (Theorem 1 of {cite}`James1950`; Theorem 3.2.13 of {cite}`AlbiacKalton2006`).
+complete and shrinking (Theorem 1 of {cite}`James1950`; Theorem 3.2.13 of {cite}`AlbiacKalton2006`; Theorem 4.4.15 of {cite}`Megginson1998`).
 :::
 
 :::{prf:proof}
@@ -81,9 +81,11 @@ complete and shrinking (Theorem 1 of {cite}`James1950`; Theorem 3.2.13 of {cite}
 Let $X$ be reflexive. If $\sup_N\|\sum_{n\leq N}a_ne_n\|<\infty$, a subsequence
 of the partial sums converges weakly to some $u$, and $e_n^*(u)=a_n$, so
 $\sum_na_ne_n=u$ converges. If some $f\in X^*$ had norm at least $\varepsilon$
-on all tail spaces, there would be unit vectors $v_n$ in the span of
-$e_{p_{n-1}+1},\dots,e_{p_n}$ with $f(v_n)\geq\varepsilon$; a weakly convergent
-subsequence must have limit $0$ since its coordinates vanish, a contradiction
+on all tail spaces, then, since finitely supported vectors are dense in them,
+there would be $p_0<p_1<\cdots$ and unit vectors $v_n$ in the span of
+$e_{p_{n-1}+1},\dots,e_{p_n}$ with $|f(v_n)|\geq\varepsilon/2$; a weakly
+convergent subsequence must have limit $0$ since its coordinates are eventually
+$0$, a contradiction
 (proof of Theorem 1 of {cite}`James1950`). Both steps use
 {prf:ref}`thm-eberlein-smulian`.
 :::
@@ -127,8 +129,9 @@ James introduced this space, with an equivalent norm, and proved that it is
 separable, not reflexive, isomorphic to its bidual and isometric to a
 hyperplane of its bidual, and that neither it nor its dual has an unconditional
 basis (Example of {cite}`James1950`). The isometric version, a non-reflexive space
-isometrically isomorphic to its bidual, is due to James as attributed in
-(Section 3.5, Remark 14 of {cite}`Brezis2011`).
+isometrically isomorphic to its bidual, is due to James, in a paper of 1951, as
+attributed in (Section 3.5, Remark 14 of {cite}`Brezis2011`) and
+(Theorem 4.5.9 and the discussion following it of {cite}`Megginson1998`).
 :::
 
 :::{prf:proposition}

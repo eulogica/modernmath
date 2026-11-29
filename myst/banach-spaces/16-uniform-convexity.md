@@ -68,11 +68,15 @@ $\lim_{t\to0}(\|x+ty\|-\|x\|)/t$ exists uniformly for $x$ and $y$ in the unit
 sphere of $X$ (Chapter VIII, Notes and Remarks, p. 142 of {cite}`Diestel1984`).
 :::
 
-Diestel records the theorem of Šmulian that $X$ is uniformly smooth if and
-only if $X^*$ is uniformly convex, and uniformly convex if and only if $X^*$ is
-uniformly smooth; in particular uniformly smooth spaces are reflexive, by
+By a theorem of Šmulian, a Banach space $X$ is uniformly smooth if and only
+if $X^*$ is uniformly convex, and uniformly convex if and only if $X^*$ is
+uniformly smooth (Chapter VIII, Notes and Remarks, p. 142 of {cite}`Diestel1984`; Proposition 5.5.6 and Theorem 5.5.12 of {cite}`Megginson1998`); in particular
+uniformly smooth Banach spaces are reflexive, by
 {prf:ref}`thm-milman-pettis` and {prf:ref}`prop-reflexive-permanence`
-(Chapter VIII, Notes and Remarks, p. 142 of {cite}`Diestel1984`).
+(Theorem 5.5.13 of {cite}`Megginson1998`). Megginson defines uniform smoothness by
+the modulus of smoothness and shows that it is the condition of
+{prf:ref}`def-uniformly-smooth` (Definitions 5.5.2 and 5.5.4 and
+Proposition 5.5.6 of {cite}`Megginson1998`).
 
 :::{prf:definition} Uniformly non-square space
 :label: def-uniformly-non-square

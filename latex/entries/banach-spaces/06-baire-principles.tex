@@ -143,7 +143,7 @@ P=\operatorname{ran}(I-P)$ is closed, $x=Px+(I-P)x$, and $Y\cap\ker P=\{0\}$
 \end{proof}
 
 \begin{example}\label{ex:complemented-subspaces}
-\uses{def:complemented-subspace, thm:hahn-banach}
+\uses{def:complemented-subspace, thm:hahn-banach, thm:closed-convex-projection}
 \begin{enumerate}
 \item Finite-dimensional subspaces and closed subspaces of finite codimension of
   a Banach space are complemented; for the former, one extends the coordinate
@@ -158,7 +158,10 @@ P=\operatorname{ran}(I-P)$ is closed, $x=Px+(I-P)x$, and $Y\cap\ker P=\{0\}$
 \item $c_0$ is not complemented in $\ell^\infty$
   (Theorem~\ref{thm:phillips-sobczyk}).
 \end{enumerate}
-Brezis records the theorem of Lindenstrauss and Tzafriri that every Banach space
-not isomorphic to a Hilbert space has a closed subspace that is not
-complemented, as attributed in \cite[Section~2.4, Remark~8]{Brezis2011}.
+By a theorem of Lindenstrauss and Tzafriri, a Banach space in which every
+closed subspace is complemented is isomorphic to a Hilbert space
+\cite[Theorem~1]{LindenstraussTzafriri1971}; so every Banach space not
+isomorphic to a Hilbert space has a closed subspace that is not complemented
+\cite[Section~2.4, Remark~8]{Brezis2011}; compare
+Remark~\ref{rem:hilbert-characterisations}.
 \end{example}

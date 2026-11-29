@@ -63,7 +63,7 @@ of Lindenstrauss as attributed in \cite[Section~2.2]{AlbiacKalton2006}.
 \end{theorem}
 
 \begin{proposition}[$\ell^1$]\label{prop:ell1}
-\uses{def:weak-topology, thm:eberlein-smulian, thm:quotient-ell1}
+\uses{def:weak-topology, thm:eberlein-smulian, prop:sequence-space-subspaces}
 A Banach space has the \emph{Schur property} if weakly convergent sequences
 converge in norm. The space $\ell^1$ has the Schur property, so its weakly
 compact subsets are norm compact; a reflexive space with the Schur property is
@@ -95,9 +95,12 @@ with the same norm \cite[proof of Proposition~2.5.2]{AlbiacKalton2006}.
 There is no bounded projection of $\ell^\infty$ onto $c_0$
 \cite[Theorem~2.5.5]{AlbiacKalton2006}, \cite[Theorem~2.7.4]{Davidson2025}.
 Albiac and Kalton name the theorem after Phillips and Sobczyk
-\cite[Theorem~2.5.5]{AlbiacKalton2006}. Sobczyk, in answer to a question of
-Taylor, observed that this follows from a result of Phillips
-\cite[p.~938]{Sobczyk1941}.
+\cite[Theorem~2.5.5]{AlbiacKalton2006}. Phillips proved that there is no
+bounded projection of the space $m=\ell^\infty$ of bounded real sequences onto
+the space $c$ of convergent sequences \cite[7.5, pp.~539--540]{Phillips1940};
+since $c_0$ has codimension one in $c$, a projection of $\ell^\infty$ onto $c_0$
+would give one onto $c$. Sobczyk, in answer to a question of Taylor, observed
+that the theorem follows from this result of Phillips \cite[p.~938]{Sobczyk1941}.
 \end{theorem}
 
 \begin{proof}
@@ -123,10 +126,10 @@ at most $2$ if the subspace is isometric to $c_0$
 \end{theorem}
 
 \begin{remark}\label{rem:complemented-subspace-problem}
-\uses{def:complemented-subspace, def:hilbert-space}
-By the theorem of Lindenstrauss and Tzafriri, an infinite-dimensional Banach space
-in which every closed subspace is complemented is isomorphic to a Hilbert
-space \cite[Theorem~12.4.4]{AlbiacKalton2006}; compare
+\uses{def:complemented-subspace, def:hilbert-space, thm:quotient-ell1, thm:sobczyk, thm:phillips-sobczyk}
+By the theorem of Lindenstrauss and Tzafriri, a Banach space in which every
+closed subspace is complemented is isomorphic to a Hilbert space
+\cite[Theorem~1]{LindenstraussTzafriri1971}, \cite[Theorem~12.4.4]{AlbiacKalton2006}; compare
 Example~\ref{ex:complemented-subspaces} and
 Remark~\ref{rem:hilbert-characterisations}. In $\ell^1$ there are
 uncomplemented subspaces (Theorem~\ref{thm:quotient-ell1}), and in a separable

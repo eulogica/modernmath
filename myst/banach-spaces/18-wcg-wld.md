@@ -33,7 +33,8 @@ subset whose linear span is norm dense (p. 740 of {cite}`NamiokaPhelps1975`).
    example, as attributed in (introduction to
    Chapter 6 of {cite}`HajekMontesinosVanderwerffZizler2008`).
 
-Statements (1) and (2) follow directly from the definition.
+Megginson and Phelps prove (1) and (2) in this way
+(Proposition 2.8.17 of {cite}`Megginson1998`; 2.42(a) of {cite}`Phelps1993`).
 :::
 
 :::{prf:definition} Eberlein and Corson compacta
@@ -76,11 +77,18 @@ which is how the last statement follows from {prf:ref}`def-eberlein-corson`.
 Let $X$ be a nonseparable Banach space and $\mu$ the first ordinal of
 cardinality $\operatorname{dens}X$. A *projectional resolution of the
 identity* (PRI) on $X$ is a family $(P_\alpha)_{\omega\leq\alpha\leq\mu}$ of
-linear projections with $P_\omega=0$ and $P_\mu=I$ such that $\|P_\alpha\|=1$,
-$\operatorname{dens}P_\alpha X\leq\operatorname{card}\alpha$,
+linear projections with $P_\omega=0$ and $P_\mu=I$ such that $\|P_\alpha\|=1$
+for $\alpha>\omega$, $\operatorname{dens}P_\alpha X\leq\operatorname{card}\alpha$,
 $P_\alpha P_\beta=P_\beta P_\alpha=P_\alpha$ for $\alpha\leq\beta$, and
 $\bigcup_{\beta<\alpha}P_{\beta+1}X$ is dense in $P_\alpha X$ for $\alpha>\omega$
-(Definition 3.35 of {cite}`HajekMontesinosVanderwerffZizler2008`). A Banach space has
+(Definition 3.35 of {cite}`HajekMontesinosVanderwerffZizler2008`). (As printed
+there, the norm condition is required also for $\alpha=\omega$, which
+contradicts $P_\omega=0$, and the commutation condition is stated for
+$\beta\leq\alpha$, which for $\beta=\omega$ would force $P_\alpha=0$ for all
+$\alpha$; the commutation condition above is the condition
+$P_\alpha P_\beta=P_\beta P_\alpha=P_{\min(\alpha,\beta)}$ that the same book
+states for the projections of a long Schauder basis
+(Lemma 4.3 of {cite}`HajekMontesinosVanderwerffZizler2008`).) A Banach space has
 the *separable complementation property* if every separable subspace is
 contained in a separable complemented subspace
 (Definition 3.39 of {cite}`HajekMontesinosVanderwerffZizler2008`).

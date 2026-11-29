@@ -103,9 +103,12 @@ with the same norm (proof of Proposition 2.5.2 of {cite}`AlbiacKalton2006`).
 There is no bounded projection of $\ell^\infty$ onto $c_0$
 (Theorem 2.5.5 of {cite}`AlbiacKalton2006`; Theorem 2.7.4 of {cite}`Davidson2025`).
 Albiac and Kalton name the theorem after Phillips and Sobczyk
-(Theorem 2.5.5 of {cite}`AlbiacKalton2006`). Sobczyk, in answer to a question of
-Taylor, observed that this follows from a result of Phillips
-(p. 938 of {cite}`Sobczyk1941`).
+(Theorem 2.5.5 of {cite}`AlbiacKalton2006`). Phillips proved that there is no
+bounded projection of the space $m=\ell^\infty$ of bounded real sequences onto
+the space $c$ of convergent sequences (7.5, pp. 539–540 of {cite}`Phillips1940`);
+since $c_0$ has codimension one in $c$, a projection of $\ell^\infty$ onto $c_0$
+would give one onto $c$. Sobczyk, in answer to a question of Taylor, observed
+that the theorem follows from this result of Phillips (p. 938 of {cite}`Sobczyk1941`).
 :::
 
 :::{prf:proof}
@@ -133,9 +136,9 @@ at most $2$ if the subspace is isometric to $c_0$
 :::{prf:remark}
 :label: rem-complemented-subspace-problem
 
-By the theorem of Lindenstrauss and Tzafriri, an infinite-dimensional Banach space
-in which every closed subspace is complemented is isomorphic to a Hilbert
-space (Theorem 12.4.4 of {cite}`AlbiacKalton2006`); compare
+By the theorem of Lindenstrauss and Tzafriri, a Banach space in which every
+closed subspace is complemented is isomorphic to a Hilbert space
+(Theorem 1 of {cite}`LindenstraussTzafriri1971`; Theorem 12.4.4 of {cite}`AlbiacKalton2006`); compare
 {prf:ref}`ex-complemented-subspaces` and
 {prf:ref}`rem-hilbert-characterisations`. In $\ell^1$ there are
 uncomplemented subspaces ({prf:ref}`thm-quotient-ell1`), and in a separable

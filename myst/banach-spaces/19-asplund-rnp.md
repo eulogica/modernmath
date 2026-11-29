@@ -99,24 +99,34 @@ Theorem A of {cite}`Stegall1975`); Stegall proves the converse
 :::{prf:corollary}
 :label: cor-asplund-rnp
 
-If $E$ is an Asplund space, then $E^*$ has the Radon–Nikodým property and
-every separable closed subspace of $E$ has a separable dual
-(Proposition 9 of {cite}`NamiokaPhelps1975`). For compact Hausdorff spaces $K$, $C(K)$
-is an Asplund space if and only if $C(K)^*$ has the Radon–Nikodým property
-(Corollary 19 of {cite}`NamiokaPhelps1975`).
+For a real Banach space $E$ the following are equivalent:
+
+1. $E$ is an Asplund space;
+1. every separable closed subspace of $E$ has a separable dual;
+1. $E^*$ has the Radon–Nikodým property.
+
+The equivalence of (1) and (2) is proved by Phelps
+(Theorem 2.34 of {cite}`Phelps1993`), and that of (2) and (3) is
+{prf:ref}`thm-stegall`. Namioka and Phelps proved that (1)
+implies (2) and (3) (Proposition 9 of {cite}`NamiokaPhelps1975`), and that for compact
+Hausdorff spaces $K$, $C(K)$ is an Asplund space if and only if $C(K)^*$ has the
+Radon–Nikodým property (Corollary 19 of {cite}`NamiokaPhelps1975`). Phelps also
+proves the equivalence of (1) and (3), with the Radon–Nikodým property
+defined by dentability (Definition 5.2 and Theorem 5.7 of {cite}`Phelps1993`), and
+attributes the implication from (3) to (1) to Stegall
+(Section 5, Remarks, p. 94 of {cite}`Phelps1993`).
 :::
 
-Namioka and Phelps asked whether, conversely, every Banach space whose dual has
-the Radon–Nikodým property is an Asplund space
-(p. 745 of {cite}`NamiokaPhelps1975`); they record that P. D. Morris proved this for
-WCG spaces (p. 749 of {cite}`NamiokaPhelps1975`). Hájek, Montesinos, Vanderwerff and
-Zizler call a Banach space Asplund if every separable subspace has a separable
-dual (Section 2.2, p. 53 of {cite}`HajekMontesinosVanderwerffZizler2008`), and record,
-citing Deville, Godefroy and Zizler, that a Banach space is Asplund in this sense
-if and only if condition (4) of {prf:ref}`thm-namioka-phelps` holds
-(Section 2.4, p. 63 of {cite}`HajekMontesinosVanderwerffZizler2008`). Combined with
-{prf:ref}`thm-namioka-phelps`, this recorded characterization shows that the
-two definitions agree, and then, by {prf:ref}`thm-stegall`, that a Banach space
-is an Asplund space if and only if its dual has the Radon–Nikodým property;
-this deduction depends on the result of Deville, Godefroy and Zizler, whose
-source has not been read here.
+Namioka and Phelps asked whether every Banach space whose dual has the
+Radon–Nikodým property is an Asplund space (p. 745 of {cite}`NamiokaPhelps1975`),
+and recorded that P. D. Morris had proved this for WCG spaces
+(p. 749 of {cite}`NamiokaPhelps1975`); {prf:ref}`cor-asplund-rnp` answers the
+question in the affirmative. Hájek, Montesinos,
+Vanderwerff and Zizler call a Banach space Asplund if every separable subspace
+has a separable dual (Section 2.2, p. 53 of {cite}`HajekMontesinosVanderwerffZizler2008`);
+by {prf:ref}`cor-asplund-rnp` this agrees with
+{prf:ref}`def-asplund`. They also record, citing Deville, Godefroy and
+Zizler, that a Banach space is Asplund if and only if condition (4) of
+{prf:ref}`thm-namioka-phelps` holds
+(Section 2.4, p. 63 of {cite}`HajekMontesinosVanderwerffZizler2008`), in agreement with
+that theorem.

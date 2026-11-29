@@ -155,7 +155,10 @@ P=\operatorname{ran}(I-P)$ is closed, $x=Px+(I-P)x$, and $Y\cap\ker P=\{0\}$
 1. $c_0$ is not complemented in $\ell^\infty$
    ({prf:ref}`thm-phillips-sobczyk`).
 
-Brezis records the theorem of Lindenstrauss and Tzafriri that every Banach space
-not isomorphic to a Hilbert space has a closed subspace that is not
-complemented, as attributed in (Section 2.4, Remark 8 of {cite}`Brezis2011`).
+By a theorem of Lindenstrauss and Tzafriri, a Banach space in which every
+closed subspace is complemented is isomorphic to a Hilbert space
+(Theorem 1 of {cite}`LindenstraussTzafriri1971`); so every Banach space not
+isomorphic to a Hilbert space has a closed subspace that is not complemented
+(Section 2.4, Remark 8 of {cite}`Brezis2011`); compare
+{prf:ref}`rem-hilbert-characterisations`.
 :::
