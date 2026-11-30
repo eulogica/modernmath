@@ -106,13 +106,14 @@ Section~\ref{sec:complexity-classes} concerns nonopen subgroups.
 
 \begin{definition}[Potential complexity]\label{def:cc-potential-complexity}
 \uses{def:cc-complexity-class, def:standard-borel}
-Let $\Gamma$ be one of the classes $\boldsymbol{\Sigma}^0_\xi$,
+Let $\Gamma$ be a class of sets in Polish spaces closed under continuous
+preimages, such as one of the classes $\boldsymbol{\Sigma}^0_\xi$,
 $\boldsymbol{\Pi}^0_\xi$ or $D(\boldsymbol{\Pi}^0_\xi)$ of
 Definition~\ref{def:cc-complexity-class}. An equivalence relation $E$ on a
 Polish space $X$ is \emph{potentially} $\Gamma$ if there is a Polish topology
 on $X$, with the same Borel sets as the given one, in which $E$ belongs to
 $\Gamma(X\times X)$. The notion is due to Louveau
-\cite[Definition~1, p.~152]{Louveau1994}; see also \cite{HKL1998}.
+\cite[Definition~1, p.~152]{Louveau1994}; see also \cite[p.~65]{HKL1998}.
 \end{definition}
 
 \begin{theorem}[Potential complexity of coset relations]\label{thm:cc-potential-coset}
@@ -128,6 +129,10 @@ for every Borel subgroup $H$ of $G$, with no normality assumption
 \cite[Sections~3 and~7]{LupiniPolishSubgroups2026}. For the higher-level classes
 the equivalence is \cite[Propositions~5.1--5.2]{HKL1998}.
 \end{theorem}
+
+A $G_\delta$ Polish subgroup is closed (Theorem~\ref{thm:farah-solecki}), so
+$E_H^G$ is even potentially $\boldsymbol{\Pi}^0_2$ only when $H$ is closed
+(Theorem~\ref{thm:cc-polishable-complexity}(1)).
 
 \begin{definition}[Solecki subgroups and Solecki rank]\label{def:cc-solecki-subgroups}
 \uses{def:cc-polish-subgroup, def:borel-hierarchy}

@@ -115,13 +115,14 @@ Polish group is clopen, so the classification of
 :::{prf:definition} Potential complexity
 :label: def-cc-potential-complexity
 
-Let $\Gamma$ be one of the classes $\boldsymbol{\Sigma}^0_\xi$,
+Let $\Gamma$ be a class of sets in Polish spaces closed under continuous
+preimages, such as one of the classes $\boldsymbol{\Sigma}^0_\xi$,
 $\boldsymbol{\Pi}^0_\xi$ or $D(\boldsymbol{\Pi}^0_\xi)$ of
 {prf:ref}`def-cc-complexity-class`. An equivalence relation $E$ on a
 Polish space $X$ is *potentially* $\Gamma$ if there is a Polish topology
 on $X$, with the same Borel sets as the given one, in which $E$ belongs to
 $\Gamma(X\times X)$. The notion is due to Louveau
-(Definition 1, p. 152 of {cite}`Louveau1994`); see also {cite}`HKL1998`.
+(Definition 1, p. 152 of {cite}`Louveau1994`); see also p. 65 of {cite}`HKL1998`.
 :::
 
 :::{prf:theorem} Potential complexity of coset relations
@@ -138,6 +139,10 @@ for every Borel subgroup $H$ of $G$, with no normality assumption
 (Sections 3 and 7 of {cite}`LupiniPolishSubgroups2026`). For the higher-level classes
 the equivalence is Propositions 5.1–5.2 of {cite}`HKL1998`.
 :::
+
+A $G_\delta$ Polish subgroup is closed ({prf:ref}`thm-farah-solecki`), so
+$E_H^G$ is even potentially $\boldsymbol{\Pi}^0_2$ only when $H$ is closed
+({prf:ref}`thm-cc-polishable-complexity`(1)).
 
 :::{prf:definition} Solecki subgroups and Solecki rank
 :label: def-cc-solecki-subgroups

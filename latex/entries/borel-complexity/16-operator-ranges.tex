@@ -54,11 +54,12 @@ $\boldsymbol{\Pi}^0_\alpha$ in $Y$ \cite[Theorem~1.1]{DingGao2008}.
 \end{theorem}
 
 Malicki showed that every infinite-dimensional separable Banach space has
-Polishable subspaces of arbitrarily high Borel class \cite{Malicki2008}.
+Polishable subspaces of arbitrarily high Borel class
+\cite[Corollary~4]{Malicki2008}.
 
 \begin{theorem}[Lupini \cite{LupiniPolishSubgroups2026}]\label{thm:cc-frechet-classification}
 \uses{def:cc-frechet-banach, def:cc-fractional-classes, thm:cc-polish-subgroup-classification, thm:cc-solecki-minimality}
-The Borel classes of the ranges of nonsurjective continuous linear maps between
+The Borel indices of the ranges of nonsurjective continuous linear maps between
 separable Fr\'echet spaces are exactly the indices in
 $\omega_1^{\boldsymbol\Delta}$, with the complexity classes given by the table
 of fractional indices. For a Fr\'echet subspace $Y$ of a separable Fr\'echet
@@ -69,7 +70,7 @@ containing $Y$.
 
 \begin{theorem}[Lupini \cite{LupiniPolishSubgroups2026}]\label{thm:cc-banach-classification}
 \uses{def:cc-frechet-banach, def:cc-fractional-classes, thm:bdp-restrictions, thm:cc-frechet-classification}
-The Borel classes of the ranges of nonsurjective continuous linear maps between
+The Borel indices of the ranges of nonsurjective continuous linear maps between
 separable Banach spaces are exactly the indices in $\mathcal I_{\mathrm B}$,
 that is, all the indices in $\omega_1^{\boldsymbol\Delta}$ except the positive
 limit ordinals. Every such index occurs in every separable
@@ -88,6 +89,30 @@ arbitrarily complex ranges in fixed targets
 \cite{DingGao2008,Malicki2008}. Two constructions complete the realisations:
 Theorems~\ref{thm:cc-successor-additive} and~\ref{thm:cc-bdp-question}
 \cite[Introduction]{LupiniPolishSubgroups2026}.
+
+\begin{remark}[The questions of Malicki]\label{rem:cc-malicki-questions}
+\uses{thm:cc-banach-classification, thm:farah-solecki}
+Malicki ended his paper, received in January 2007, with two questions
+\cite[p.~322]{Malicki2008}. The first asks whether, for a given Banach space
+$Y$, there is a single Banach space whose images in $Y$ under linear embeddings
+have unbounded Borel complexity. The fixed-domain construction of Banakh,
+Dobrowolski and Plichko, published in 2000, already answers it affirmatively:
+for every separable nonquasireflexive Banach space $X$, every separable Banach
+space $Y$ and every $\alpha<\omega_1$ there is a compact injective dense
+operator $T\colon X\to Y$ with
+$T(X)\in\boldsymbol{\Pi}^0_{1+\alpha+2}(Y)\setminus\boldsymbol{\Pi}^0_{1+\alpha+1}(Y)$
+\cite[Theorem~2.6]{BDP2000}. The second asks whether, for a given
+$\alpha<\omega_1$, some Banach space has all its nontrivial Polishable
+subspaces of Borel class higher than $\alpha$. With nontrivial understood as
+nonclosed, no lower bound beyond the obvious one holds: a nonclosed Polish
+subgroup is never $\boldsymbol{\Pi}^0_2$ (Theorem~\ref{thm:farah-solecki}),
+and every separable infinite-dimensional Banach space $Y$ has a dense Banach
+subspace of complexity class $\boldsymbol{\Sigma}^0_2$, the index $\tfrac12$
+of Theorem~\ref{thm:cc-banach-classification}. This already follows from the
+case $\alpha=0$ of \cite[Theorem~2.7]{BDP2000}
+\cite[Subsection~1.4]{LupiniPolishSubgroups2026b}; see also
+\cite[Section~5.5]{LupiniOperatorImages2026}.
+\end{remark}
 
 \begin{theorem}[Banakh--Dobrowolski--Plichko \cite{BDP2000}, Lupini \cite{LupiniPolishSubgroups2026}]\label{thm:cc-successor-additive}
 \uses{def:cc-frechet-banach, def:cc-solecki-subgroups, thm:cc-solecki-rank-classes}
@@ -108,6 +133,49 @@ norm-closedness and ball-image steps in Case~2 of the proof of
 $\boldsymbol{\Sigma}^0_{1+\lambda+n+1}$ with $n\geq1$. For $n\geq2$ these
 ranges realise the additive alternative in
 Theorem~\ref{thm:cc-solecki-rank-classes}.
+
+\begin{corollary}[A question of Hjorth, Kechris and Louveau]\label{cor:cc-hkl-question}
+\uses{thm:cc-successor-additive, thm:cc-potential-coset, def:cc-potential-complexity}
+Let $\lambda$ be zero or a countable limit and let $2\leq n<\omega$. There is a
+continuous action of a Polish group on a Polish space whose orbit equivalence
+relation is potentially $\boldsymbol{\Sigma}^0_{1+\lambda+n}$ but not
+potentially $\boldsymbol{\Pi}^0_{1+\lambda+n}$; in the terminology of
+\cite[p.~65]{HKL1998}, its potential class is
+$\boldsymbol{\Sigma}^0_{1+\lambda+n}$. In particular, $\boldsymbol{\Sigma}^0_3$
+is the potential class of the orbit equivalence relation of a continuous action
+of a Polish group \cite[Subsection~1.5]{LupiniPolishSubgroups2026b}. None of
+these classes is the potential class of the orbit equivalence relation of a
+Borel action of a closed subgroup of $S_\infty$ \cite[Theorem~1]{HKL1998}.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:cc-successor-additive, thm:cc-potential-coset}
+Put $\beta=1+\lambda+n$, and let $H$ be the range of the operator
+$T\colon X\to\ell_2$ of Theorem~\ref{thm:cc-successor-additive}, so that
+$H\in\boldsymbol{\Sigma}^0_\beta(\ell_2)\setminus\boldsymbol{\Pi}^0_\beta(\ell_2)$.
+The Polish group $H$, with the topology transported from $X$, acts continuously
+on $\ell_2$ by $h\cdot x=x-h$, since the inclusion of $H$ into $\ell_2$ is
+continuous, and the orbit equivalence relation of this action is the coset
+relation $E_H^{\ell_2}$. By Theorem~\ref{thm:cc-potential-coset},
+$E_H^{\ell_2}$ is potentially $\boldsymbol{\Sigma}^0_\beta$ and not potentially
+$\boldsymbol{\Pi}^0_\beta$. The case $\lambda=0$, $n=2$ gives
+$\boldsymbol{\Sigma}^0_3$. The classes $\boldsymbol{\Sigma}^0_{1+\lambda+n}$
+with $n\geq2$ do not occur in the list of \cite[Theorem~1]{HKL1998}.
+\end{proof}
+
+Hjorth, Kechris and Louveau, in their paper received in December 1996,
+remarked that very little was known about the potential Wadge classes of the
+orbit equivalence relations of actions of general Polish groups, and that it
+was unknown, for example, whether $\boldsymbol{\Sigma}^0_3$ can be such a class
+\cite[p.~68]{HKL1998}. Corollary~\ref{cor:cc-hkl-question} answers this. For
+Polish subgroups and classes from the third level on, they had already
+identified the potential class of the coset relation with the complexity class
+of the subgroup \cite[Proposition~5.1, p.~88]{HKL1998}, so within this family
+the question asks for a Polish subgroup of complexity class
+$\boldsymbol{\Sigma}^0_3$. Operator ranges of this class are asserted to exist
+in \cite[Theorem~2.7]{BDP2000}, but in this case the proof there passes through
+the step of \cite[Theorem~1.10]{BDP2000} discussed above
+\cite[Subsection~1.5]{LupiniPolishSubgroups2026b}.
 
 \begin{theorem}[Lupini \cite{LupiniPolishSubgroups2026}]\label{thm:cc-bdp-question}
 \uses{def:cc-frechet-banach, def:cc-complexity-class, thm:farah-solecki}
@@ -132,7 +200,14 @@ Banach construction contains a closed copy of $\ell_1$. The problem is also
 discussed in \cite[Section~7.5]{LupiniCorrigendum2026} and
 \cite[Theorem~B(4), Sections~4.1 and~4.5]{LupiniOperatorImages2026}; the
 latter gives stronger nuclear realisations using the construction of the
-Corrigendum \cite[Introduction]{LupiniPolishSubgroups2026}.
+Corrigendum \cite[Introduction]{LupiniPolishSubgroups2026}. In a problem list
+published in 2007, Banakh, Cauty and Zarichnyi wrote, citing \cite{BDP2000},
+that each Borel class of their list of classes of operator images between
+separable Banach spaces, the difference classes included, contains an operator
+image \cite[p.~615]{BanakhCautyZarichnyi2007}; for the classes
+$D(\boldsymbol{\Pi}^0_{\lambda+1})$ with $\lambda$ a positive limit,
+\cite{BDP2000} gives no construction and asks Question~2.11 instead
+\cite[Subsection~1.5]{LupiniPolishSubgroups2026b}.
 
 \begin{definition}[Coefficient spaces]\label{def:cc-coefficient-space}
 \uses{def:cc-frechet-banach}
