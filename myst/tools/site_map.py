@@ -54,6 +54,7 @@ import site_map  # noqa: E402  (latex/tools/site_map.py)
 import layout  # noqa: E402  (latex/tools/layout.py)
 sys.path.insert(0, str(ROOT / "formal" / "tools"))
 import formal  # noqa: E402  (formal/tools/formal.py)
+import status as result_status  # noqa: E402  (latex/tools/status.py)
 
 SITE = layout.SITE
 FORMAL = formal.Formal()
@@ -94,6 +95,7 @@ class Context:
             self.proofs.setdefault(p["file"], []).append((t, lab, p["section"], p["follows"]))
             self.proof_label.setdefault(t, (lab, p["section"]))
         self.fold = site_map.proof_entries(src)
+        self.flag = result_status.classify(src, FORMAL.links)
         self.src = src
         self.figures = {myst_label(f["label"]): f for f in src["figures"] if f["label"]}
         self.illustrated = {}
@@ -175,7 +177,14 @@ class Context:
         if label in FORMAL.links:
             rows.append(self.lean_row(label))
         rows.append(" · ".join(last))
-        return [":::{div}", ":class: dep-links", ""] + "\n\n".join(rows).split("\n") + [":::"]
+        # The flag of a result (latex/tools/status.py): the first row, shown as a chip, and
+        # the colour of the box's edge.
+        flag = self.flag.get(label)
+        cls = "dep-links"
+        if flag:
+            rows.insert(0, f"[{result_status.LONG[flag]}]({SITE}/latex/status.html)")
+            cls += f" flag-{flag}"
+        return [":::{div}", f":class: {cls}", ""] + "\n\n".join(rows).split("\n") + [":::"]
 
 
 def annotate(path, ctx):

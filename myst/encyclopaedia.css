@@ -16,6 +16,20 @@
 .dark .dep-links { color: #b8c0c8; background: #1e2329; border-left-color: #4b5a6a; }
 .dark .dep-links strong { color: #dde3e8; }
 
+/* The flag of a result (latex/tools/status.py): certified by a proof assistant (full
+   green), published (light green), only in preprints (orange). The first row of the
+   links is the flag, shown as a chip, and the box's edge takes its colour. */
+.dep-links.flag-certified { border-left-color: #2e7d32; }
+.dep-links.flag-published { border-left-color: #9ccc65; }
+.dep-links.flag-preprint { border-left-color: #f57c00; }
+.dep-links[class*="flag-"] > p:first-child { display: inline-block; padding: 0 0.5em;
+  border-radius: 3px; font-size: 0.76rem; font-weight: 600; letter-spacing: 0.02em;
+  margin: 0.15rem 0 0.25rem; }
+.dep-links[class*="flag-"] > p:first-child a { color: inherit; text-decoration: none; }
+.dep-links.flag-certified > p:first-child { background: #2e7d32; color: #ffffff; }
+.dep-links.flag-published > p:first-child { background: #9ccc65; color: #1b3a0e; }
+.dep-links.flag-preprint > p:first-child { background: #f57c00; color: #1f1300; }
+
 /* At the top of each Proofs entry: the statements of other entries it proves. */
 .dep-links.proved-here { margin: 1rem 0 1.5rem; }
 

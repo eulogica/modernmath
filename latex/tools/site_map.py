@@ -46,6 +46,12 @@ ILLUSTRATES = re.compile(r"\\illustrates\{([^}]*)\}")
 IMAGE = re.compile(r"\\includegraphics(?:\[[^\]]*\])?\{([^}]*)\}")
 SUBSECTION = re.compile(r"\\subsection\{")
 NESTED = re.compile(r"\\begin\{")
+CITE = re.compile(r"\\cite[a-zA-Z]*\*?(?:\[[^\]]*\])*\{([^}]*)\}")
+
+
+def cite_keys(text):
+    """The keys that text cites, in order."""
+    return list(dict.fromkeys(k.strip() for c in CITE.findall(text) for k in c.split(",") if k.strip()))
 
 
 def balanced(text, i):
@@ -151,6 +157,7 @@ def plain(tex):
     s = re.sub(r"\\([A-Za-z]+)", lambda k: SYMBOLS.get(k.group(1), k.group(1)), s)
     s = s.replace("{", "").replace("}", "").replace("\\", "").replace("'", "’")
     s = re.sub(r"\(\s*\)", "", re.sub(r"\s+", " ", s))
+    s = re.sub(r" ([,;.:])", r"\1", s)
     return s.strip().rstrip(",;").strip()
 
 
@@ -214,7 +221,7 @@ def read(latex_dir):
                 follows = (target is not None and target == prev_label
                            and not text[prev_end:m.start()].strip())
                 proofs.append(dict(file=stem, target=target, section=section, follows=follows,
-                                   subsection=subsection_at(m.start()),
+                                   subsection=subsection_at(m.start()), cites=cite_keys(body),
                                    uses=[x.strip() for u in USES.findall(body)
                                          for x in u.split(",") if x.strip()]))
                 continue
@@ -234,6 +241,7 @@ def read(latex_dir):
             raw.append((label, "statement", USES.findall(own), section))
             statements.append(dict(label=label, kind=env, num=f"{section}.{counter}",
                                    title=plain(title), cited="\\cite" in title,
+                                   cites=cite_keys(title + body),
                                    section=section, file=stem,
                                    subsection=subsection_at(m.start())))
     for label, where, found, sec in raw:
@@ -466,6 +474,8 @@ def map_data(src, version):
     # proofs those entries hold (the widget shows the Proofs strand's results there).
     results = {l for l in topical if st[l]["kind"] in RESULTS} | (main & in_proofs)
     with_defs = results | {l for l in topical if st[l]["kind"] == "definition"}
+    import status as result_status  # status.py imports this module
+    flag = result_status.classify(src)
     nodes = []
     for s in src["statements"]:
         if s["label"] not in with_defs:
@@ -475,6 +485,7 @@ def map_data(src, version):
                           title=s["title"], entry=s["section"], main=s["label"] in main,
                           cited=s["cited"] and p is None,
                           proofIn=p if p and p != s["section"] else None,
+                          status=flag.get(s["label"]),
                           href=href(entry[s["section"]], s["label"])))
     eedges = set()
     for v, us in pred.items():

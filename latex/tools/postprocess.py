@@ -36,6 +36,7 @@ from bs4 import BeautifulSoup
 import layout
 import proof_tree_page
 import site_map
+import status as result_status
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent.parent / "formal" / "tools"))
 import formal  # noqa: E402  (formal/tools/formal.py: the links to formal proofs)
@@ -110,6 +111,18 @@ img.emblem{width:auto;height:auto;max-width:100%;max-height:200px;margin:.4em 1e
 .formal-table td:nth-child(3){white-space:nowrap}
 .graph-legend i.lean{border:2px solid #2e7d32;background:#fff}
 .graph-legend i.lean-partial{border:2px dashed #2e7d32;background:#fff}
+.status-badge{display:inline-block;margin-left:.6em;padding:0 .5em;border-radius:3px;
+  font:600 .76em/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.02em;
+  vertical-align:.12em;white-space:nowrap}
+.status-badge.st-certified{background:#2e7d32;color:#fff}
+.status-badge.st-published{background:#9ccc65;color:#1b3a0e}
+.status-badge.st-preprint{background:#f57c00;color:#1f1300}
+.status-line{margin:.5em 0 .9em}.status-line .status-badge{margin-left:0;margin-right:.5em}
+div[class$=_thmheading]>.status-badge,div[class$=_thmheading]>.tag-badge{align-self:flex-start;flex:none;white-space:nowrap;margin-top:.15em}
+.graph-legend i.st-certified{border:2.5px solid #2e7d32;background:#fff}
+.graph-legend i.st-published{border:2.5px solid #9ccc65;background:#fff}
+.graph-legend i.st-preprint{border:2.5px solid #f57c00;background:#fff}
+.status-table td:not(:first-child),.status-table th:not(:first-child){text-align:right}
 """
 
 # Proof trees on tag pages.
@@ -244,6 +257,7 @@ def describe(el):
             span = el.find("span", class_=lambda c: c and c.endswith(suffix))
             return " ".join(span.get_text(" ").split()) if span else ""
         title = re.sub(r"\s*\[\s*\d+(\s*,\s*\d+)*\s*\]", "", part("_thmtitle")).strip()
+        title = re.sub(r"\s+([,;.:])", r"\1", title)
         return part("_thmcaption"), part("_thmlabel"), title
     text = " ".join(el.get_text(" ").split())
     m = re.match(r"(\d+(?:\.\d+)*)\s+(.*)", text)
@@ -294,6 +308,29 @@ MATCH_HELP = {
 }
 LEAN_LEGEND = ('<span><i class="lean"></i>Formalised in Lean</span>'
                '<span><i class="lean-partial"></i>Partly formalised</span>')
+# The flags of the results (status.py): certified, published, only in preprints.
+STATUS = {}  # label -> "certified", "published", "preprint" or None
+STATUS_LEGEND = "".join(f'<span><i class="st-{k}"></i>{result_status.LONG[k]}</span>'
+                        for k in result_status.ORDER)
+
+
+def node_style(label):
+    """The outline of a statement in the drawn trees: the flag of a result, and for a
+    definition whether it is formalised."""
+    st = STATUS.get(label)
+    if st:
+        return f', penwidth=2.4, color="{result_status.COLOR[st]}"'
+    return LEAN_STYLE.get(LEAN.get(label), "")
+
+
+def status_badge(soup, label):
+    st = STATUS.get(label)
+    if not st:
+        return None
+    b = soup.new_tag("span", title=result_status.LONG[st] + ": " + result_status.HELP[st])
+    b["class"] = ["status-badge", f"st-{st}"]
+    b.string = result_status.NAME[st]
+    return b
 
 
 def frag(markup):
@@ -323,6 +360,7 @@ def add_chrome(soup, depth):
             f'<li><a href="{p}graph.html"><span class="toc_entry">Dependency graph</span></a></li>'
             f'<li><a href="{p}dep_graph_document.html"><span class="toc_entry">Interactive graph</span></a></li>'
             f'<li><a href="{p}tags.html"><span class="toc_entry">All tags</span></a></li>'
+            f'<li><a href="{p}status.html"><span class="toc_entry">Flags of the results</span></a></li>'
             f'<li><a href="{p}formalisation.html"><span class="toc_entry">Formalisation</span></a></li>'
             f'<li><a href="{p}{layout.PDF}"><span class="toc_entry">PDF version</span></a></li>'
             f'<li><a href="{layout.SITE}/"><span class="toc_entry">MyST version</span></a></li>'
@@ -514,7 +552,7 @@ def proof_tree_svg(root, items, uses, cites, bib, name_of, tag_prefix="", bib_pr
         if it["title"]:
             text += "\\n" + dot_text(it["title"])
         shape = "box" if it["kind"] == "Definition" else "ellipse"
-        extra = ', penwidth=2.2, color="#2e4a6b"' if label == root else LEAN_STYLE.get(LEAN.get(label), "")
+        extra = ', penwidth=2.2, color="#2e4a6b"' if label == root else node_style(label)
         tip = name_of(label).replace('"', "'").replace("\\", "")
         lines.append(f'"{label}" [label="{text}", shape={shape}, style=filled, '
                      f'fillcolor="{KIND_FILL.get(it["kind"], "#ffffff")}", URL="{tag_prefix}{it["tag"]}.html", '
@@ -643,6 +681,8 @@ def main():
             LEAN[label] = "yes"
         elif st == "partial":
             LEAN[label] = "partial"
+    STATUS.update(result_status.classify(site_map.read(ROOT), F.links))
+    status_reasons = {l: r for l, (_, r) in result_status.overrides().items()}
 
     def note_ref(label):
         it = items.get(label)
@@ -769,6 +809,9 @@ def main():
                 heading = el.find_next_sibling("div", class_="displaymath") or el
             else:
                 heading = el.find("div", class_=lambda c: c and c.endswith("_thmheading")) or el
+            flag = status_badge(soup, label)
+            if flag is not None:
+                heading.append(flag)
             heading.append(badge)
         add_chrome(soup, 0)
 
@@ -796,6 +839,16 @@ def main():
                + (f' in Section {sec[0]}, <a href="{it["page"]}">{html.escape(sec[1])}</a>.'
                   if it["kind"] != "Section" else "."))
         nodes = frag(f'<h1>Tag {it["tag"]}</h1><p class="context">{ctx}</p>')
+        st = STATUS.get(label)
+        if st:
+            line = (f'<span class="status-badge st-{st}">{result_status.NAME[st]}</span>'
+                    f'This result is {html.escape(result_status.HELP[st])}.')
+            if st == "certified" and label in F.links:
+                line += ' See <a href="#formalisation">Formalisation</a> below.'
+            if label in status_reasons and status_reasons[label]:
+                line += f' {html.escape(status_reasons[label])}'
+            line += ' <a href="status.html">How results are flagged</a>.'
+            nodes += frag(f'<p class="status-line">{line}</p>')
         nodes.append(block)
         if label in locs:
             path, line = locs[label]
@@ -819,8 +872,9 @@ def main():
                                  for k, c in KIND_FILL.items() if k != "Lemma")
                 legend += ('<span><i class="cited"></i>Cited result</span>'
                            '<span><i class="this"></i>This statement</span>')
-                if any(l in LEAN for l in [label] + uses_all.get(label, [])) or "#2e7d32" in svg:
-                    legend += LEAN_LEGEND
+                legend += STATUS_LEGEND
+                if any(l in LEAN and items[l]["kind"] == "Definition" for l in rests_on_all(label) | {label}):
+                    legend += '<span><i class="lean"></i>Definition formalised in Lean</span>'
                 nodes += frag(
                     f'<h2>{heading}</h2><p class="tree-note">Everything this statement rests on, '
                     'directly or through other statements, as declared in its source and in the '
@@ -935,9 +989,10 @@ def main():
         '<p>Some statements of this encyclopaedia have been formalised: stated, and usually proved, '
         'in a proof assistant, whose kernel checks every step. Below each such statement a line '
         '<b>Lean</b> names the declarations that formalise it, with links to their documentation; '
-        'the statement\'s tag page shows them in full, with their source and their authors. In the '
-        'proof trees and the dependency graph, formalised statements have a green outline (dashed '
-        'when only part of the statement is formalised).</p>'
+        'the statement\'s tag page shows them in full, with their source and their authors. A '
+        'result formalised as stated, or in greater generality, is flagged <span class="status-badge '
+        'st-certified">Certified</span> (<a href="status.html">flags of the results</a>), and has a '
+        'full green outline in the proof trees and the dependency graph.</p>'
         '<p>Every link was checked by hand, by reading the declaration against the statement, at '
         'the commit of the library named below; the note with each link says how they differ. A '
         'link says one of the following.</p>'
@@ -991,6 +1046,59 @@ def main():
     add_chrome(soup, 0)
     (SITE / "formalisation.html").write_text(str(soup))
 
+    # The flags of the results: what each means, how many, and which.
+    soup = copy.deepcopy(pages["index.html"])
+    flagged = {l: STATUS.get(l) for l in items if l in STATUS}
+    rows = []
+    for slug, title, _ in layout.PARTS:
+        own = [l for l in flagged if l in locs and f"entries/{slug}/" in locs[l][0]]
+        if own:
+            rows.append(f'<tr><td>{html.escape(title)}</td><td>{len(own)}</td>'
+                        + "".join(f'<td>{sum(flagged[l] == k for l in own)}</td>' for k in result_status.ORDER)
+                        + f'<td>{sum(flagged[l] is None for l in own)}</td></tr>')
+    rows.append(f'<tr><td><b>All</b></td><td><b>{len(flagged)}</b></td>'
+                + "".join(f'<td><b>{sum(v == k for v in flagged.values())}</b></td>' for k in result_status.ORDER)
+                + f'<td><b>{sum(v is None for v in flagged.values())}</b></td></tr>')
+
+    def flag_list(key, heading):
+        labels = sorted((l for l, v in flagged.items() if v == key), key=lambda l: items[l]["tag"])
+        lis = "".join(f'<li><a href="tag/{items[l]["tag"]}.html">Tag {items[l]["tag"]}</a>: '
+                      f'{html.escape(name_of(l))}</li>' for l in labels)
+        return (f'<details><summary>{heading} ({len(labels)})</summary><ul class="flag-list">{lis}</ul>'
+                '</details>') if labels else ""
+    meaning = "".join(f'<li><span class="status-badge st-{k}" style="margin-left:0">{result_status.NAME[k]}</span> '
+                      f'{html.escape(result_status.HELP[k])}.</li>' for k in result_status.ORDER)
+    nodes = frag(
+        '<h1>Flags of the results</h1>'
+        '<p>Every theorem, proposition, lemma and corollary carries a flag that says what evidence '
+        'there is for it. The flag stands next to the statement, on its tag page and in the map of '
+        'its strand, and colours its outline in the proof trees and the dependency graph:</p>'
+        f'<ul>{meaning}</ul>'
+        '<p>The flag is read off the sources at every build. A result is certified when one of its '
+        '<a href="formalisation.html">formal links</a> formalises it as stated or in greater '
+        'generality. Otherwise the works its statement cites decide: if any of them is a preprint or '
+        'a manuscript, the result is flagged as a preprint, since part of it is not yet published; '
+        'if they are all journal articles, books or chapters of books, it is flagged as published. '
+        'A result whose statement cites nothing takes the flag of the manuscript that its entry '
+        'reproduces, in the Proofs entries, and otherwise that of the works its proof cites. A few '
+        'short consequences proved here and attributed to no work have no flag. When a preprint is '
+        'published, its bibliography entry becomes a journal article, and the results that rest on '
+        'it change flag at the next build. The editor can set the flag of a result whose sources do '
+        f'not decide it, with the reason (<a href="{REPO}/blob/{BRANCH}/references/status.yaml">'
+        'references/status.yaml</a>); its tag page then gives the reason.</p>'
+        '<h2>By part</h2>'
+        '<table class="tag-index status-table"><thead><tr><th>Part</th><th>Results</th>'
+        + "".join(f'<th>{result_status.NAME[k]}</th>' for k in result_status.ORDER)
+        + '<th>No flag</th></tr></thead><tbody>' + "".join(rows) + '</tbody></table>'
+        '<h2>The results, flag by flag</h2>'
+        + "".join(flag_list(k, result_status.LONG[k]) for k in result_status.ORDER)
+        + flag_list(None, "No flag: consequences proved here, attributed to no work")
+        + f'<p>How the flags are computed: <a href="{REPO}/blob/{BRANCH}/latex/tools/status.py">'
+        'latex/tools/status.py</a>.</p>')
+    set_main(soup, nodes, "Flags of the results")
+    add_chrome(soup, 0)
+    (SITE / "status.html").write_text(str(soup))
+
     # Static dependency graph.
     dot = extract_dot()
     if dot:
@@ -1007,7 +1115,7 @@ def main():
             tip = name_of(label).replace('"', "'")
             return (f'"{label}" [label="{text}", shape={shape}, style=filled, fillcolor="{fill}", '
                     f'URL="{it["page"]}#{label}", target="_top", tooltip="{tip} - Tag {it["tag"]}", '
-                    f'fontname="Helvetica", fontsize=10, margin="0.08,0.03"{LEAN_STYLE.get(LEAN.get(label), "")}]')
+                    f'fontname="Helvetica", fontsize=10, margin="0.08,0.03"{node_style(label)}]')
         dot = re.sub(r'"([^"]+)"\s*\[label=[^\]]*\]', relabel, dot)
         dot = dot.replace("graph [bgcolor=transparent];",
                           "graph [bgcolor=transparent, rankdir=TB, nodesep=0.25, ranksep=0.45];")
@@ -1016,7 +1124,7 @@ def main():
         svg = svg[svg.find("<svg"):]
         soup = copy.deepcopy(pages["index.html"])
         legend = "".join(f'<span><i style="background:{c}"></i>{k}</span>'
-                         for k, c in KIND_FILL.items() if k != "Lemma") + LEAN_LEGEND
+                         for k, c in KIND_FILL.items() if k != "Lemma") + STATUS_LEGEND
         nodes = frag(
             '<h1>Dependency graph</h1>'
             '<p>An arrow from one statement to another means that the second uses the '
@@ -1069,7 +1177,8 @@ def main():
         ROOT.parent / "myst", KIND_ABBR,
         trees=lambda label: proof_tree_svg(label, items, uses_all, cites, bib, name_of,
                                            tag_prefix="../../latex/tag/", bib_prefix="../../latex/"),
-        legend=tree_legend + LEAN_LEGEND, sections=section_of, formal_of=formal_of)
+        legend=tree_legend + STATUS_LEGEND, sections=section_of, formal_of=formal_of,
+        status_of=lambda label: STATUS.get(label))
     print("interactive proof tree: %d nodes, %d dependencies, %d main results, in %s" % (count + (out,)))
 
     # Links after every statement on the section pages: what the statement and its

@@ -81,13 +81,14 @@ def bibliography(pages):
 
 
 def write(out_file, items, uses_stmt, uses_proof, cites, bib_links, pages, locs, myst_dir, kind_abbr,
-          trees=None, legend="", sections=None, formal_of=None):
+          trees=None, legend="", sections=None, formal_of=None, status_of=None):
     """items: label -> dict(tag, page, kind, num, title); uses_*: label -> [labels];
     cites: label -> [(key, locator)]; bib_links: key -> (href, number). With trees, also
     write main/index.html beside out_file; legend is the key to the trees' colours and
     sections maps a page to its section's (number, title). formal_of(label) is None or
     (status, phrase, links): how the statement is formalised ("yes" or "partial"), in
-    words, and links to the declarations."""
+    words, and links to the declarations. status_of(label) is the flag of a result
+    (status.py): "certified", "published", "preprint" or None."""
     slugs = myst_slugs(myst_dir)
     bib_text = bibliography(pages)
     keep = [l for l, it in items.items() if it["kind"] in FAMILY]
@@ -149,7 +150,8 @@ def write(out_file, items, uses_stmt, uses_proof, cites, bib_links, pages, locs,
             title=plain(it["title"]), main=False,
             origin="proved" if proved else ("cited" if cited else "stated"),
             order=i, links=links, html=clean(content, ids)[:12000] if content else "", proof=proof_html,
-            **({"lean": dict(s=lean[0], p=lean[1])} if lean else {})))
+            **({"lean": dict(s=lean[0], p=lean[1])} if lean else {}),
+            **({"st": status_of(label)} if status_of and status_of(label) else {})))
     # Main results: theorems that nothing else uses.
     for n in nodes:
         if n["kind"] == "theorem" and not any(items[u]["kind"] in ("Theorem", "Proposition", "Corollary", "Lemma", "Definition")
@@ -275,6 +277,11 @@ main{display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,32%);min-heig
 .n rect{fill:var(--bg);stroke:var(--soft);stroke-width:1}.n text{font:500 12px system-ui,sans-serif;fill:var(--ink);pointer-events:none}.n text.t{font:italic 400 11.5px Georgia,serif;fill:var(--soft)}
 .n.k-theorem rect{stroke:var(--ink);stroke-width:1.6}.n.f-definition rect{fill:var(--def);stroke:var(--faint)}.n.f-external rect{stroke-dasharray:4 3}.n.f-open rect{stroke-dasharray:1.5 2.5;stroke-width:1.8}
 .n .lm{fill:#2e7d32;stroke:var(--bg);stroke-width:1.2}.n.lean-partial .lm{fill:var(--bg);stroke:#2e7d32;stroke-width:1.6}.badge.lean{background:#e7f3e8;color:#1f5f24;border-color:#9cc9a0}
+.n.st-certified rect{stroke:#2e7d32;stroke-width:2.6}.n.st-published rect{stroke:#9ccc65;stroke-width:2.6}.n.st-preprint rect{stroke:#f57c00;stroke-width:2.6}
+.n.main.st-certified rect{stroke:#2e7d32;stroke-width:3.2}.n.main.st-published rect{stroke:#9ccc65;stroke-width:3.2}.n.main.st-preprint rect{stroke:#f57c00;stroke-width:3.2}
+.n .sm{stroke:var(--bg);stroke-width:1.2}.n.st-certified .sm{fill:#2e7d32}.n.st-published .sm{fill:#9ccc65}.n.st-preprint .sm{fill:#f57c00}
+.badge.st-certified{background:#2e7d32;color:#fff;border-color:#2e7d32}.badge.st-published{background:#9ccc65;color:#1b3a0e;border-color:#9ccc65}.badge.st-preprint{background:#f57c00;color:#1f1300;border-color:#f57c00}
+.legend i.st{width:9px;height:9px;border-radius:50%;border:0}.legend i.st.c{background:#2e7d32}.legend i.st.p{background:#9ccc65}.legend i.st.o{background:#f57c00}
 .n.f-aside rect{stroke:var(--rule)}.n.f-aside text{fill:var(--faint)}
 .n.main rect{fill:var(--accent);stroke:var(--accent)}.n.main text{fill:#fff;font-weight:600}.n.main text.t{fill:#dfe5ff}
 .n{cursor:pointer}.n:hover rect{stroke:var(--accent);stroke-width:2}.n:focus{outline:none}.n:focus-visible rect{stroke:var(--accent);stroke-width:3}
@@ -311,7 +318,7 @@ details{margin-top:12px}summary{cursor:pointer;font:500 14px system-ui,sans-seri
 <marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0.5 L9.5,5 L0,9.5 Z"/></marker>
 <marker id="arw-d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0.5 L9.5,5 L0,9.5 Z"/></marker>
 <marker id="arw-u" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0.5 L9.5,5 L0,9.5 Z"/></marker></defs><g id="vp"><g id="eg"></g><g id="ng"></g></g></svg>
-<div class="legend"><span><i class="m"></i>main result</span><span><i></i>result</span><span><i class="d"></i>definition</span><span><i class="x"></i>cited result</span><span><i class="o"></i>conjecture</span><span><s></s>used in a proof</span><span><s class="st"></s>used in a statement</span><span><i class="lean"></i>formalised in Lean</span><span><i class="lean p"></i>partly formalised</span></div>
+<div class="legend"><span><i class="m"></i>main result</span><span><i></i>result</span><span><i class="d"></i>definition</span><span><i class="x"></i>cited result</span><span><i class="o"></i>conjecture</span><span><s></s>used in a proof</span><span><s class="st"></s>used in a statement</span><span><i class="st c"></i>certified by a proof assistant</span><span><i class="st p"></i>published</span><span><i class="st o"></i>only in preprints</span><span><i class="lean"></i>definition formalised in Lean</span></div>
 <div class="zoom"><button class="btn" id="zi" type="button" aria-label="Zoom in">+</button><button class="btn" id="zo" type="button" aria-label="Zoom out">−</button><button class="btn" id="zf" type="button">Fit</button></div></div>
 <aside id="panel" aria-live="polite"></aside></main>
 <section class="below" id="below"></section>
@@ -388,8 +395,8 @@ function draw(){
     let d=`M${ps[0].x},${ps[0].y}`;for(let i=1;i<ps.length;i++){const p=ps[i-1],q=ps[i],m=(p.y-q.y)/2;d+=` C${p.x},${p.y-m} ${q.x},${q.y+m} ${q.x},${q.y}`}
     const c=['e',e.via==='statement'?'st':'',e.basis==='cite'?'ci':'',e.hid?'hid':''].join(' ');
     eg.push(`<path class="${c}" data-s="${esc(e.s)}" data-t="${esc(e.t)}" d="${d}" marker-end="url(#arw)"></path>`)}
-  for(const p of LY.P.values()){const n=p.n;const c=['n','k-'+n.kind,'f-'+n.fam,n.main?'main':'',n.lean?'lean lean-'+n.lean.s:''].join(' ');
-    ng.push(`<g class="${c}" data-id="${esc(n.id)}" tabindex="0" role="button" aria-label="${esc(n.name+(n.title?' ('+n.title+')':''))}" transform="translate(${p.x},${p.y})"><title>${esc(n.name+(n.title?' — '+n.title:''))}</title><rect x="${-p.w/2}" y="${-p.h/2}" width="${p.w}" height="${p.h}" rx="${n.fam==='definition'?12:5}"></rect>${n.lean?`<circle class="lm" cx="${p.w/2-6}" cy="${-p.h/2+6}" r="3.6"></circle>`:''}<text text-anchor="middle" y="${p.t?-3:4}">${esc(n.short)}</text>${p.t?`<text class="t" text-anchor="middle" y="12">${esc(p.t)}</text>`:''}</g>`)}
+  for(const p of LY.P.values()){const n=p.n;const c=['n','k-'+n.kind,'f-'+n.fam,n.main?'main':'',n.st?'st-'+n.st:(n.lean?'lean lean-'+n.lean.s:'')].join(' ');
+    ng.push(`<g class="${c}" data-id="${esc(n.id)}" tabindex="0" role="button" aria-label="${esc(n.name+(n.title?' ('+n.title+')':''))}" transform="translate(${p.x},${p.y})"><title>${esc(n.name+(n.title?' — '+n.title:''))}</title><rect x="${-p.w/2}" y="${-p.h/2}" width="${p.w}" height="${p.h}" rx="${n.fam==='definition'?12:5}"></rect>${n.st?`<circle class="sm" cx="${p.w/2-6}" cy="${-p.h/2+6}" r="3.8"></circle>`:(n.lean?`<circle class="lm" cx="${p.w/2-6}" cy="${-p.h/2+6}" r="3.6"></circle>`:'')}<text text-anchor="middle" y="${p.t?-3:4}">${esc(n.short)}</text>${p.t?`<text class="t" text-anchor="middle" y="12">${esc(p.t)}</text>`:''}</g>`)}
   $('#eg').innerHTML=eg.join('');$('#ng').innerHTML=ng.join('');
   fit(!drawn&&!S.focus);drawn=true;paint();
   const f=$('#focus');f.classList.toggle('on',!!S.focus);if(S.focus){const n=N.get(S.focus.id);$('#focus-t').textContent=(S.focus.dir==='up'?'What ':'What uses ')+n.short+(S.focus.dir==='up'?' rests on':'')+` · ${G.V.length} items`}
@@ -410,6 +417,7 @@ function paint(){
   panel();setHash();
 }
 function origin(n){return{proved:'Proved here',cited:'Quoted from the literature',stated:n.fam==='result'?'No proof here':'',external:'Cited, not proved here'}[n.origin]||''}
+const ST={certified:'Certified by a proof assistant',published:'Published',preprint:'Only in preprints'};
 function chip(id,cls){const n=N.get(id);if(!n)return'';return`<button type="button" class="${cls}" data-go="${esc(id)}" title="${esc(n.name+(n.title?' — '+n.title:''))}">${esc(n.short)}</button>`}
 function chipGroups(es,key,cls,stLabel,prLabel){if(!es.length)return'<div class="chips"><span class="none">nothing</span></div>';const st=es.filter(e=>e.via==='statement'),pr=es.filter(e=>e.via!=='statement');
   const row=(xs,l)=>xs.length?`${st.length&&pr.length?`<div class="via">${l}</div>`:''}<div class="chips">${xs.map(e=>chip(e[key],cls)).join('')}</div>`:'';return row(st,stLabel)+row(pr,prLabel)}
@@ -420,7 +428,7 @@ function panel(){
   const ds=(deps[n.id]||[]).filter(e=>N.get(e.s)),us=(users[n.id]||[]).filter(e=>N.get(e.t));
   const links=(n.links||[]).map(([t,h])=>`<a href="${esc(h)}">${esc(t)}</a>`).join('');
   el.innerHTML=`<h2>${esc(n.name)}${n.title?` <span style="font-weight:400;font-style:italic">(${esc(n.title)})</span>`:''}</h2>
-  <p class="meta">${n.main?'<span class="badge m">Main result</span>':''}${origin(n)?`<span class="badge">${esc(origin(n))}</span>`:''}${n.lean?`<span class="badge lean">${esc(n.lean.p)} in Lean</span>`:''}</p>
+  <p class="meta">${n.main?'<span class="badge m">Main result</span>':''}${origin(n)?`<span class="badge">${esc(origin(n))}</span>`:''}${n.st?`<span class="badge st-${n.st}">${esc(ST[n.st])}</span>`:''}${n.lean?`<span class="badge lean">${esc(n.lean.p)} in Lean</span>`:''}</p>
   ${links?`<p class="links">${links}</p>`:''}
   <div class="stmt">${n.html||''}</div>
   <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap"><button class="btn" type="button" id="f-up">Show what it rests on</button><button class="btn" type="button" id="f-dn">Show what uses it</button></div>
@@ -478,6 +486,7 @@ h1{font-size:clamp(26px,2.8vw,36px);line-height:1.12;margin:18px 0 8px;font-weig
 .legend{display:flex;flex-wrap:wrap;gap:4px 18px;color:var(--soft);font-weight:400;margin:0 0 18px}
 .legend i{display:inline-block;width:1em;height:1em;border:1px solid #888;vertical-align:-.15em;margin-right:.35em}
 .legend i.cited{background:#fff;border-style:dashed}.legend i.this{background:#fff;border:2px solid #2e4a6b}
+.legend i.st-certified{background:#fff;border:2.5px solid #2e7d32}.legend i.st-published{background:#fff;border:2.5px solid #9ccc65}.legend i.st-preprint{background:#fff;border:2.5px solid #f57c00}
 .toc{overflow-x:auto;margin:0 0 8px}
 table{border-collapse:collapse;width:100%;font-weight:400}
 th,td{text-align:left;padding:6px 10px;border-bottom:1px solid var(--rule);vertical-align:top}

@@ -85,6 +85,28 @@ and give it the next free block.
 6. Seed entries were drafted with AI assistance and are marked as not yet
    reviewed in the introduction of their part. Keep that note accurate.
 
+## Flags of the results
+
+Every theorem, proposition, lemma and corollary is flagged on the sites as
+*certified* by a proof assistant (full green), *published* in a journal or a book
+(light green) or *only in preprints* (orange). The flags are read off the sources
+by `latex/tools/status.py`; keep them true by keeping the sources exact:
+
+1. Cite in each result's header or statement the works it comes from. A result
+   whose statement cites a preprint is flagged orange, even if it also cites
+   published works, since part of it then rests on the preprint.
+2. Enter a preprint or a manuscript (arXiv, Zenodo, a manuscript sent by its
+   author) as `@misc` or `@unpublished`, and a published work by its type
+   (`@article`, `@book`, `@incollection`, `@inproceedings`). When a preprint is
+   published, change its entry to the published version: the results that rest
+   on it turn light green at the next build.
+3. A formal link with match `same` or `general` makes a result certified.
+4. Where the works cited do not decide a result's flag, the editor sets it, with
+   the reason, in `references/status.yaml`.
+
+Run `python3 latex/tools/status.py` to see the counts by part and the results
+with no source, hence no flag.
+
 ## Formalisations (`formal/`)
 
 Statements can be linked to the declarations that formalise them in Mathlib (or

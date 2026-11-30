@@ -17,7 +17,7 @@ the *fixed point on compacta property*.
 :label: prop-ea-trivial-umf
 
 A topological group $G$ is extremely amenable if and only if $M(G)$
-({prf:ref}`thm-ellis`) is a single point.
+({prf:ref}`thm-ellis`) is a single point (Section 1(D) of {cite}`KPT2005`).
 :::
 
 :::{prf:proof}

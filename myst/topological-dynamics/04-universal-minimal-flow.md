@@ -31,7 +31,8 @@ by minimality. Uniqueness is the subtle part; see {cite}`Ellis1960`, and
 :::{prf:corollary}
 :label: cor-umf-in-ambit
 
-Every minimal subflow of the greatest ambit $S(G)$ is isomorphic to $M(G)$.
+Every minimal subflow of the greatest ambit $S(G)$ is isomorphic to $M(G)$
+(Corollary 1.4 of {cite}`KPT2005`).
 :::
 
 :::{prf:example}

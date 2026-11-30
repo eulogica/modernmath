@@ -97,7 +97,7 @@ arbitrarily complex ranges in fixed targets
 {prf:ref}`thm-cc-successor-additive` and {prf:ref}`thm-cc-bdp-question`
 (Introduction of {cite}`LupiniPolishSubgroups2026`).
 
-:::{prf:theorem} Banakh–Dobrowolski–Plichko, Lupini
+:::{prf:theorem} Banakh–Dobrowolski–Plichko {cite:p}`BDP2000`, Lupini {cite:p}`LupiniPolishSubgroups2026`
 :label: thm-cc-successor-additive
 
 Let $\lambda$ be zero or a countable limit, let $1\leq n<\omega$, and put
@@ -161,7 +161,7 @@ $\mathbb{R}^{\mathbb{N}}$ (Introduction of {cite}`LupiniPolishSubgroups2026`),
 {cite}`Ding2017`.
 :::
 
-:::{prf:corollary} Ding's question
+:::{prf:corollary} Ding's question; Banakh–Dobrowolski–Plichko {cite:p}`BDP2000`
 :label: cor-cc-coefficient-spaces
 
 If the coefficient space of a Schauder basis of a Banach space is

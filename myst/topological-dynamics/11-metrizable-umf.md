@@ -20,7 +20,8 @@ $G$-flow.
 :label: prop-coprecompact-ea
 
 If $H\leq G$ is closed, co-precompact and extremely amenable, then every
-minimal subflow of $\widehat{G/H}$ is isomorphic to $M(G)$.
+minimal subflow of $\widehat{G/H}$ is isomorphic to $M(G)$
+(Theorem 6.2.9 of {cite}`Pestov2006`).
 :::
 
 :::{prf:proof}
@@ -29,7 +30,9 @@ Let $X$ be a minimal $G$-flow. Since $H$ is extremely amenable
 well defined and uniformly continuous, so it extends to a $G$-map
 $\widehat{G/H}\to X$, which maps every minimal subflow onto $X$. Thus every
 minimal subflow of $\widehat{G/H}$ is a universal minimal flow, and
-{prf:ref}`thm-ellis` identifies it with $M(G)$.
+{prf:ref}`thm-ellis` identifies it with $M(G)$. Pestov states the result for the universal equivariant compactification
+of $G/H$, which is $\widehat{G/H}$ when $H$ is co-precompact, as in the proof
+of his Lemma 6.3.5 (Theorem 6.2.9 of {cite}`Pestov2006`).
 :::
 
 :::{figure} ../../figures/completion-pattern.svg

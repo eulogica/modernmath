@@ -49,6 +49,8 @@ const CSS = `
 .em-n.cited rect{fill:var(--cited);stroke:var(--cited-line);stroke-dasharray:4 2}
 .em-n.stub rect{stroke-dasharray:2 3;stroke:var(--faint)}
 .em-n.stub .t,.em-n.stub .k{fill:var(--soft)}
+.em-n .flag{stroke:var(--box);stroke-width:1.5}.em-n .flag.certified{fill:#2e7d32}.em-n .flag.published{fill:#9ccc65}.em-n .flag.preprint{fill:#f57c00}
+.em-legend i.flag{width:.8em;height:.8em;border-radius:50%;border:0}.em-legend i.flag.certified{background:#2e7d32}.em-legend i.flag.published{background:#9ccc65}.em-legend i.flag.preprint{background:#f57c00}
 .em-n .stripe{fill:var(--main);stroke:none}.em-n.has-main .k{fill:var(--main)}
 .em.dark .em-n.has-main .k{fill:#9db4ff}
 .em-n.main rect{fill:var(--main);stroke:var(--main)}
@@ -84,6 +86,8 @@ const CSS = `
 
 const SVGNS = "http://www.w3.org/2000/svg";
 const KIND_SHORT = { Theorem: "Thm.", Proposition: "Prop.", Corollary: "Cor.", Conjecture: "Conj.", Definition: "Def." };
+// The flags of the results (latex/tools/status.py).
+const FLAG = { certified: "certified by a proof assistant", published: "published", preprint: "only in preprints" };
 
 function esc(s) {
   return String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -528,6 +532,7 @@ export default {
         const k = el("text", { x: p.x + 11, y: p.y + 19, class: "k" }, a);
         k.textContent = label(n).toUpperCase();
         p.lines.forEach((line, i) => { const t = el("text", { x: p.x + 11, y: p.y + 38 + i * 17, class: "t" }, a); t.textContent = line; });
+        if (n.status) el("circle", { cx: p.x + p.w - 9, cy: p.y + 9, r: 4.5, class: `flag ${n.status}` }, a);
         const note = stub ? `in Section ${n.entry}` : n.proofIn ? `proof in Section ${n.proofIn}` : "";
         if (note) { const t = el("text", { x: p.x + 11, y: p.y + 38 + p.lines.length * 17 + (p.lines.length ? 0 : -2), class: "p" }, a); t.textContent = note; }
       }
@@ -537,7 +542,8 @@ export default {
       wire(svg, preds, succs, id => {
         const n = nodes.get(id), ps = preds.get(id) || new Set(), ss = succs.get(id) || new Set();
         return `<b>${esc(label(n))}${n.title ? " (" + esc(n.title) + ")" : ""}</b>` +
-          (n.main ? ", a main result" : n.cited ? ", quoted from the literature" : "") + `, in Section ${n.entry}` +
+          (n.main ? ", a main result" : n.cited ? ", quoted from the literature" : "") +
+          (n.status ? `, ${FLAG[n.status]}` : "") + `, in Section ${n.entry}` +
           (partOfEntry(n.entry) !== s.part ? ` (${partName(partOfEntry(n.entry))}). ` : ". ") +
           (ps.length ? `Rests on ${list(ps)}. ` : "") + (ss.length ? `Used by ${list(ss)}. ` : "") +
           (n.proofIn ? `Its proof is in Section ${n.proofIn}. ` : "") +
@@ -545,7 +551,9 @@ export default {
       });
       legend('<span><i class="main"></i>Main result</span><span><i></i>Result</span>' +
         (showDefs ? '<span><i class="def"></i>Definition</span>' : "") +
-        '<span><i class="cited"></i>Quoted from the literature</span><span><i class="stub"></i>From another strand</span>');
+        '<span><i class="cited"></i>Quoted from the literature</span><span><i class="stub"></i>From another strand</span>' +
+        '<span><i class="flag certified"></i>Certified by a proof assistant</span><span><i class="flag published"></i>Published</span>' +
+        '<span><i class="flag preprint"></i>Only in preprints</span>');
       textList([...inView].sort(byNum).map(id => {
         const ps = preds.get(id);
         return `<li><a href="${esc(nodes.get(id).href)}">${esc(label(nodes.get(id)))}${nodes.get(id).title ? " (" + esc(nodes.get(id).title) + ")" : ""}</a>` +
