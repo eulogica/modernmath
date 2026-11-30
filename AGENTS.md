@@ -262,12 +262,11 @@ changing them.
   "Meaning guides" emblem stand side by side, without captions, at the end of
   the front page (MyST: a `list-table` with class `la-emblems`; LaTeX:
   `\emblem{file}{alt}`, whose alt text `postprocess.py` puts on the web page).
-* The funding block at the end of the front page is text only: the grant
-  (ERC grant DAT, 101077154) and the funding statement in the wording the ERC
-  gives at <https://erc.europa.eu/manage-your-project/communicate-your-research>,
-  kept word for word. The editor removed the DAT logo and the ERC and EU logos
-  from the site on 30 November 2026; do not add logos to it again without the
-  editor's decision.
+* The funding block at the end of the front page is one sentence: "This work
+  is supported by ERC grant DAT (Definable Algebraic Topology), 101077154."
+  The editor removed the DAT logo, the ERC and EU logos and the ERC's standard
+  disclaimer from the site on 30 November 2026; do not add them again without
+  the editor's decision.
 
 ## Workflow
 
