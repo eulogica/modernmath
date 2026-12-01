@@ -1373,14 +1373,19 @@ def main():
     # tree, list the children of the root, the areas of MSC2020 (msc/tools/pages.py).
     sys.path.insert(0, str(ROOT.parent / "msc" / "tools"))
     import pages as msc_pages
-    front = pages["index.html"]
-    heading = next((h for h in front.find_all(["h2", "h3", "h4"])
-                    if h.get_text(" ", strip=True).endswith("The tree of ModernMath")), None)
-    if heading and not front.find(class_="msc-areas"):
+    heading = None
+    for name, soup in pages.items():
+        heading = next((h for h in soup.find_all(re.compile(r"^h[1-6]$"))
+                        if h.get_text(" ", strip=True).endswith("The tree of ModernMath")), None)
+        if heading:
+            break
+    if heading and not heading.find_next(class_="msc-areas"):
         para = heading.find_next("p")
         for node in reversed(frag(msc_pages.areas_html())):
             (para or heading).insert_after(node)
-        print("areas of MSC2020, the children of the root, on the front page")
+        print(f"areas of MSC2020, the children of the root, in {name} (the front matter)")
+    else:
+        print("no section 'The tree of ModernMath' in the front matter: areas of MSC2020 not listed")
 
     (SITE / "styles" / "encyclopaedia.css").write_text(CSS)
     for name, soup in pages.items():
