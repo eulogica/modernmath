@@ -8,6 +8,10 @@ nodes of ranks 1, 2 and 3 are the classes of MSC2020:
   * rank 2, a *sub-area*: a three-character class such as ``46Bxx``;
   * rank 3, a *subject*: a five-character class such as ``46B20``.
 
+The nodes of rank 4 are the entries of ModernMath, each under the subject of its
+primary MSC2020 code, as msc/entries.tsv gives it; their other codes are edges of
+the cross-reference graph (type "secondary code").
+
 The hyphen classes (``46-01`` Introductory exposition, ...) say what kind of work
 something is, not what it is about, so they are kept in the database as *forms* but
 are not nodes of the tree.
@@ -23,7 +27,7 @@ lost restored from msc/encoding-fixes.tsv.
 
 Usage (standard library only):
 
-  python3 msc/tools/msc.py check            # check the data; print the counts
+  python3 msc/tools/msc.py check            # check the data and msc/entries.tsv; print the counts
   python3 msc/tools/msc.py build [OUTDIR]   # write msc.sqlite, msc-tree.json and
                                             # msc-crossref.json (default msc/_build)
 """
@@ -39,6 +43,8 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parents[1]
 CSV = HERE / "MSC_2020.csv"
 FIXES = HERE / "encoding-fixes.tsv"
+ENTRIES = HERE / "entries.tsv"
+LATEX_TOOLS = HERE.parent / "latex" / "tools"
 SHA256 = "f7c889354c202551fe01f89bad2ae95ccadec4c57ac1f6f9de38bbd658d3c78c"
 SOURCE = "https://msc2020.org/MSC_2020.csv"
 LICENCE = ("MSC2020, (c) 2020 Mathematical Reviews and zbMATH, "
@@ -53,8 +59,9 @@ SUBJECT = re.compile(r"\d\d[A-Z]\d\d")
 FORM = re.compile(r"\d\d-\d\d")
 CODE = re.compile(r"(?<![\w-])\d\d(?:-XX|[A-Z]xx|[A-Z]\d\d|-\d\d)(?![\w-])")
 
-KINDS = {1: "area", 2: "sub-area", 3: "subject"}
+KINDS = {1: "area", 2: "sub-area", 3: "subject", 4: "entry"}
 TYPES = ("see also", "see mainly", "for ... see")
+SECONDARY = "secondary code"  # an edge from an entry to one of its other subjects
 
 
 def rank_of(code):
@@ -202,11 +209,57 @@ def cross_references(code, record):
     return out
 
 
+# ------------------------------------------------------------------------- entries
+
+
+def read_entries(classes):
+    """The entries of ModernMath with their codes, in document order, checked against
+    the LaTeX sources (every entry exactly once) and against MSC2020 (subjects only)."""
+    sys.path.insert(0, str(LATEX_TOOLS))
+    import layout
+    import site_map
+    stems = [s for s in layout.stems() if not layout.is_intro(s)]
+    with ENTRIES.open(encoding="utf-8", newline="") as f:
+        lines = [line for line in f if not line.startswith("#")]
+    rows = list(csv.DictReader(lines, delimiter="\t"))
+    problems = []
+    seen = set()
+    out = []
+    for n, row in enumerate(rows, 2):
+        stem = (row.get("stem") or "").strip()
+        primary = (row.get("primary") or "").strip()
+        secondary = (row.get("secondary") or "").split()
+        if stem in seen:
+            problems.append(f"{stem} has two lines")
+        seen.add(stem)
+        if stem not in stems:
+            problems.append(f"{stem} is not an entry of ModernMath (latex/modernmath.tex)")
+            continue
+        for code in [primary] + secondary:
+            if not SUBJECT.fullmatch(code) or code not in classes:
+                problems.append(f"{stem}: {code!r} is not a five-character subject of MSC2020")
+        if primary in secondary:
+            problems.append(f"{stem}: {primary} is both primary and secondary")
+        text = (LATEX_TOOLS.parents[1] / "latex" / "entries" / f"{stem}.tex").read_text()
+        m = re.search(r"\\section\{(.*?)\}\\label", text)
+        out.append({"stem": stem, "title": site_map.plain(m.group(1)) if m else stem,
+                    "url": f"/{site_map.myst_slug(stem)}", "part": layout.PART_TITLE[layout.part_of(stem)],
+                    "primary": primary, "secondary": secondary, "note": (row.get("note") or "").strip()})
+    missing = [s for s in stems if s not in seen]
+    if missing:
+        problems.append("entries with no line, add them with their MSC2020 codes: " + ", ".join(missing))
+    if problems:
+        raise SystemExit(f"{ENTRIES.name}:\n  " + "\n  ".join(problems))
+    order = {s: i for i, s in enumerate(stems)}
+    return sorted(out, key=lambda e: order[e["stem"]])
+
+
 # ---------------------------------------------------------------------- the database
 
 
-def database(classes):
-    """Nodes, tree edges and cross-reference edges."""
+def database(classes, entries=()):
+    """Nodes, tree edges and cross-reference edges; with entries (read_entries), the
+    tree goes down to rank 4 and the entries' secondary codes are cross-references."""
     nodes = [{"id": ROOT, "rank": 0, "kind": "root", "title": ROOT_TITLE, "text": None,
               "description": None, "parent": None}]
     tree = []
@@ -234,6 +287,14 @@ def database(classes):
                 missing.append((code, x["target"]))
                 continue
             crossref.append({"source": code, **x})
+    for e in entries:
+        nodes.append({"id": e["stem"], "rank": 4, "kind": "entry", "title": e["title"], "text": None,
+                      "description": e["note"] or None, "parent": e["primary"], "url": e["url"],
+                      "part": e["part"]})
+        tree.append({"parent": e["primary"], "child": e["stem"]})
+        for code in e["secondary"]:
+            crossref.append({"source": e["stem"], "target": code, "type": SECONDARY, "scope": None,
+                             "qualifier": None, "note": "secondary MSC2020 code of the entry"})
     return nodes, forms, tree, crossref, missing
 
 
@@ -244,6 +305,8 @@ def nested(nodes):
 
     def build(n):
         out = {"id": n["id"], "rank": n["rank"], "title": n["title"]}
+        if n.get("url"):
+            out["url"] = n["url"]
         kids = children.get(n["id"], [])
         if kids:
             out["children"] = [build(k) for k in kids]
@@ -255,24 +318,26 @@ def nested(nodes):
 SCHEMA = """
 CREATE TABLE meta (key TEXT PRIMARY KEY, value TEXT);
 CREATE TABLE node (
-  id TEXT PRIMARY KEY,          -- 'ModernMath' or an MSC2020 code
-  rank INTEGER,                 -- 0 root, 1 area, 2 sub-area, 3 subject; NULL for a form
-  kind TEXT NOT NULL,           -- root, area, sub-area, subject, form
+  id TEXT PRIMARY KEY,          -- 'ModernMath', an MSC2020 code, or an entry's stem
+  rank INTEGER,                 -- 0 root, 1 area, 2 sub-area, 3 subject, 4 entry; NULL for a form
+  kind TEXT NOT NULL,           -- root, area, sub-area, subject, entry, form
   title TEXT NOT NULL,          -- as MSC2020 prints it
   text TEXT, description TEXT,  -- the two columns of the official file
   parent TEXT REFERENCES node(id),
-  in_tree INTEGER NOT NULL      -- 0 for the forms (hyphen classes)
+  in_tree INTEGER NOT NULL,     -- 0 for the forms (hyphen classes)
+  url TEXT,                     -- an entry's page on modernmath.com
+  part TEXT                     -- an entry's part
 );
 CREATE TABLE tree_edge (parent TEXT NOT NULL REFERENCES node(id), child TEXT NOT NULL REFERENCES node(id));
 CREATE TABLE crossref_edge (
   source TEXT NOT NULL REFERENCES node(id),
   target TEXT NOT NULL REFERENCES node(id),
-  type TEXT NOT NULL,           -- 'see also', 'see mainly', 'for ... see'
+  type TEXT NOT NULL,           -- 'see also', 'see mainly', 'for ... see', 'secondary code'
   scope TEXT,                   -- for 'for ... see': the topic A of "For A, see ..."
   qualifier TEXT,               -- also, mainly, especially, in particular, through
   note TEXT NOT NULL            -- the clause of MSC2020 that gives the edge
 );
--- The tree: ranks 0 to 3.
+-- The tree: ranks 0 to 4.
 CREATE VIEW tree_graph AS SELECT parent AS source, child AS target, 'tree' AS type FROM tree_edge;
 -- The cross-reference graph: the tree with the cross-references added.
 CREATE VIEW crossref_graph AS
@@ -295,8 +360,10 @@ def write(outdir, nodes, forms, tree, crossref):
     db.executemany("INSERT INTO meta VALUES (?, ?)", [
         ("source", SOURCE), ("sha256", SHA256), ("licence", LICENCE),
         ("fixes", "msc/encoding-fixes.tsv")])
-    db.executemany("INSERT INTO node VALUES (:id, :rank, :kind, :title, :text, :description, :parent, :in_tree)",
-                   [{**n, "in_tree": 1} for n in nodes] + [{**n, "in_tree": 0} for n in forms])
+    db.executemany("INSERT INTO node VALUES (:id, :rank, :kind, :title, :text, :description, :parent, :in_tree, "
+                   ":url, :part)",
+                   [{"url": None, "part": None, **n, "in_tree": 1} for n in nodes]
+                   + [{"url": None, "part": None, **n, "in_tree": 0} for n in forms])
     db.executemany("INSERT INTO tree_edge VALUES (:parent, :child)", tree)
     db.executemany("INSERT INTO crossref_edge VALUES (:source, :target, :type, :scope, :qualifier, :note)", crossref)
     db.commit()
@@ -305,7 +372,7 @@ def write(outdir, nodes, forms, tree, crossref):
     (outdir / "msc-tree.json").write_text(json.dumps({"meta": meta, "tree": nested(nodes)},
                                                      ensure_ascii=False, separators=(",", ":")))
     used_forms = {e["target"] for e in crossref} | {e["source"] for e in crossref}
-    graph_nodes = [{"id": n["id"], "rank": n["rank"], "kind": n["kind"], "title": n["title"]}
+    graph_nodes = [{k: n[k] for k in ("id", "rank", "kind", "title", "url") if n.get(k) is not None}
                    for n in nodes + [f for f in forms if f["id"] in used_forms]]
     edges = ([{"source": e["parent"], "target": e["child"], "type": "tree"} for e in tree]
              + [{k: v for k, v in e.items() if v is not None} for e in crossref])
@@ -315,10 +382,10 @@ def write(outdir, nodes, forms, tree, crossref):
 
 
 def summary(nodes, forms, tree, crossref, missing):
-    by_rank = {r: sum(1 for n in nodes if n["rank"] == r) for r in range(4)}
-    by_type = {t: sum(1 for e in crossref if e["type"] == t) for t in TYPES}
-    lines = [f"tree: 1 root, {by_rank[1]} areas, {by_rank[2]} sub-areas, {by_rank[3]} subjects "
-             f"({len(tree)} edges); {len(forms)} forms outside the tree",
+    by_rank = {r: sum(1 for n in nodes if n["rank"] == r) for r in range(5)}
+    by_type = {t: sum(1 for e in crossref if e["type"] == t) for t in TYPES + (SECONDARY,)}
+    lines = [f"tree: 1 root, {by_rank[1]} areas, {by_rank[2]} sub-areas, {by_rank[3]} subjects, "
+             f"{by_rank[4]} entries ({len(tree)} edges); {len(forms)} forms outside the tree",
              "cross-references: " + ", ".join(f"{n} {t}" for t, n in by_type.items())
              + f" ({len(crossref)} edges)"]
     if missing:
@@ -332,7 +399,7 @@ def main(argv):
         print(__doc__)
         return 2
     classes = read()
-    nodes, forms, tree, crossref, missing = database(classes)
+    nodes, forms, tree, crossref, missing = database(classes, read_entries(classes))
     expected = (63, 534, 5503, 503)
     got = (sum(n["rank"] == 1 for n in nodes), sum(n["rank"] == 2 for n in nodes),
            sum(n["rank"] == 3 for n in nodes), len(forms))
