@@ -26,6 +26,8 @@ nothing the second time.
     of an entry's main results, which come later, stay open. Each Proofs entry
     opens with the statements of other entries that it proves, with links to their
     proofs and proof trees, and with its roadmap (widgets/entry-roadmap.mjs).
+  * The line "% areas-of-modernmath" in index.md becomes the list of the areas of
+    MSC2020, the children of the root of the tree of ModernMath (msc/tools/pages.py).
   * The line "% map-of-the-encyclopaedia" in index.md becomes the map, drawn by
     widgets/encyclopaedia-map.mjs from data that latex/tools/site_map.py reads
     from the LaTeX sources.
@@ -59,6 +61,7 @@ import status as result_status  # noqa: E402  (latex/tools/status.py)
 SITE = layout.SITE
 FORMAL = formal.Formal()
 MARK = "% map-of-the-encyclopaedia"
+AREAS = "% areas-of-modernmath"
 DONE = "% statement-links"
 DIRECTIVE = re.compile(r"^:::\{prf:(\w+)\}(.*)$")
 FIGURE = re.compile(r"^:::\{figure\}")
@@ -353,6 +356,15 @@ def main():
                  ":class: col-page-right\n" + data + "\n:::")
         index.write_text(text.replace(MARK, block, 1))
         print("Drew the map of the encyclopaedia in index.md")
+
+    # The root of the tree of ModernMath is the home page: list its children, the
+    # areas of MSC2020 (msc/tools/pages.py writes a page for every node at /msc/).
+    text = index.read_text()
+    if AREAS in text:
+        sys.path.insert(0, str(ROOT / "msc" / "tools"))
+        import pages as msc_pages  # noqa: E402  (msc/tools/pages.py)
+        index.write_text(text.replace(AREAS, msc_pages.areas_markdown(), 1))
+        print("Listed the areas of MSC2020, the children of the root, in index.md")
 
     titles = plain_titles([index] + intros + entries)
     if titles:

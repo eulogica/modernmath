@@ -94,8 +94,12 @@ cross-references of MSC2020 ("[See also ...]", "{For ..., see ...}") are the edg
 of a second graph, the cross-reference graph: the tree with these edges added.
 `msc/MSC_2020.csv` is the official file, kept byte for byte; never edit it. Its
 letters lost to the Latin-1 encoding are restored in `msc/encoding-fixes.tsv`.
-`python3 msc/tools/msc.py build` writes the database (SQLite and JSON); see
-`msc/README.md`, which also gives the licence of MSC2020 (CC BY-NC-SA 4.0).
+`python3 msc/tools/msc.py build` writes the database (SQLite and JSON), and the
+workflow runs `msc/tools/pages.py`, which writes a page for every class at
+/msc/<code>/ (its children, its cross-references) and the interactive tree and
+cross-reference graph at /msc/. The root's page is the home page, which lists the
+areas (`% areas-of-modernmath` in `myst/index.md`). See `msc/README.md`, which also
+gives the licence of MSC2020 (CC BY-NC-SA 4.0).
 
 ## Flags of the results
 
