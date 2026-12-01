@@ -102,7 +102,9 @@ with the entry. Choose the codes as for a paper, from the official list.
 workflow runs `msc/tools/pages.py`, which writes a page for every class at
 /msc/<code>/ (its children, its cross-references) and the interactive tree and
 cross-reference graph at /msc/. The root's page is the home page, which lists the
-areas (`% areas-of-modernmath` in `myst/index.md`). See `msc/README.md`, which also
+areas (`% areas-of-modernmath` in `myst/index.md`), and an entry's page is the entry
+itself: the build writes its place in the tree under its title, on both sites, so
+do not write it in the sources. See `msc/README.md`, which also
 gives the licence of MSC2020 (CC BY-NC-SA 4.0).
 
 ## Flags of the results
