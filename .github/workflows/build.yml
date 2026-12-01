@@ -52,6 +52,9 @@ jobs:
       - name: Count the flags of the results (certified, published, preprint)
         run: python3 latex/tools/status.py
 
+      - name: Check the MSC2020 data of the tree of ModernMath
+        run: python3 msc/tools/msc.py check
+
       - uses: actions/setup-node@v4
         with:
           node-version: "22"

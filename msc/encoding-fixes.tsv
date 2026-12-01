@@ -1,0 +1,28 @@
+# Characters lost in msc/MSC_2020.csv, which is Latin-1 and writes '?' for letters outside it.
+# Each line: code, field (text or description), the official value, the value with the letters restored.
+# The letters were taken from MSC2020-SKOS (github.com/runnwerth/MSC2020_SKOS), the same labels in Unicode.
+code	field	official	restored
+03G20	text	Logical aspects of ?ukasiewicz and Post algebras	Logical aspects of Łukasiewicz and Post algebras
+03G20	description	Logical aspects of ?ukasiewicz and Post algebras [See also 06D25, 06D30]	Logical aspects of Łukasiewicz and Post algebras [See also 06D25, 06D30]
+05C09	text	Graphical indices (Wiener index, Zagreb index, Randi? index, etc.)	Graphical indices (Wiener index, Zagreb index, Randić index, etc.)
+05C09	description	Graphical indices (Wiener index, Zagreb index, Randi? index, etc.)	Graphical indices (Wiener index, Zagreb index, Randić index, etc.)
+06D30	text	De Morgan algebras, ?ukasiewicz algebras (lattice-theoretic aspects)	De Morgan algebras, Łukasiewicz algebras (lattice-theoretic aspects)
+06D30	description	De Morgan algebras, ?ukasiewicz algebras (lattice-theoretic aspects) [See also 03G20]	De Morgan algebras, Łukasiewicz algebras (lattice-theoretic aspects) [See also 03G20]
+11G32	text	Arithmetic aspects of dessins d'enfants, Bely? theory	Arithmetic aspects of dessins d'enfants, Belyĭ theory
+11G32	description	Arithmetic aspects of dessins d'enfants, Bely? theory	Arithmetic aspects of dessins d'enfants, Belyĭ theory
+32A25	text	Integral representations; canonical kernels (Szeg?, Bergman, etc.)	Integral representations; canonical kernels (Szegő, Bergman, etc.)
+32A25	description	Integral representations; canonical kernels (Szeg?, Bergman, etc.)	Integral representations; canonical kernels (Szegő, Bergman, etc.)
+41A17	text	Inequalities in approximation (Bernstein, Jackson, Nikol'ski?-type inequalities)	Inequalities in approximation (Bernstein, Jackson, Nikol'skiĭ-type inequalities)
+41A17	description	Inequalities in approximation (Bernstein, Jackson, Nikol'ski?-type inequalities)	Inequalities in approximation (Bernstein, Jackson, Nikol'skiĭ-type inequalities)
+44A40	text	Calculus of Mikusi?ski and other operational calculi	Calculus of Mikusiński and other operational calculi
+44A40	description	Calculus of Mikusi?ski and other operational calculi	Calculus of Mikusiński and other operational calculi
+46B22	text	Radon-Nikodým, Kre?n-Milman and related properties	Radon-Nikodým, Kreĭn-Milman and related properties
+46B22	description	Radon-Nikodým, Kre?n-Milman and related properties [See also 46G10]	Radon-Nikodým, Kreĭn-Milman and related properties [See also 46G10]
+46C20	text	Spaces with indefinite inner product (Kre?n spaces, Pontryagin spaces, etc.)	Spaces with indefinite inner product (Kreĭn spaces, Pontryagin spaces, etc.)
+46C20	description	Spaces with indefinite inner product (Kre?n spaces, Pontryagin spaces, etc.) [See also 47B50]	Spaces with indefinite inner product (Kreĭn spaces, Pontryagin spaces, etc.) [See also 47B50]
+47H30	text	Particular nonlinear operators (superposition, Hammerstein, Nemytski?, Uryson, etc.)	Particular nonlinear operators (superposition, Hammerstein, Nemytskiĭ, Uryson, etc.)
+47H30	description	Particular nonlinear operators (superposition, Hammerstein, Nemytski?, Uryson, etc.) [See also 45Gxx, 45P05]	Particular nonlinear operators (superposition, Hammerstein, Nemytskiĭ, Uryson, etc.) [See also 45Gxx, 45P05]
+52C10	text	Erd?s problems and related topics of discrete geometry	Erdős problems and related topics of discrete geometry
+52C10	description	Erd?s problems and related topics of discrete geometry [See also 11Hxx]	Erdős problems and related topics of discrete geometry [See also 11Hxx]
+55N05	text	?ech types	Čech types
+55N05	description	?ech types	Čech types

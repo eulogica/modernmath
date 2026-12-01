@@ -85,6 +85,18 @@ and give it the next free block.
 6. Seed entries were drafted with AI assistance and are marked as not yet
    reviewed in the introduction of their part. Keep that note accurate.
 
+## The tree of ModernMath (`msc/`)
+
+ModernMath is organised as a tree: its root (rank 0) is the home page, and the
+nodes of ranks 1, 2 and 3 are the classes of MSC2020, the Mathematics Subject
+Classification: areas (`46-XX`), sub-areas (`46Bxx`) and subjects (`46B20`). The
+cross-references of MSC2020 ("[See also ...]", "{For ..., see ...}") are the edges
+of a second graph, the cross-reference graph: the tree with these edges added.
+`msc/MSC_2020.csv` is the official file, kept byte for byte; never edit it. Its
+letters lost to the Latin-1 encoding are restored in `msc/encoding-fixes.tsv`.
+`python3 msc/tools/msc.py build` writes the database (SQLite and JSON); see
+`msc/README.md`, which also gives the licence of MSC2020 (CC BY-NC-SA 4.0).
+
 ## Flags of the results
 
 Every theorem, proposition, lemma and corollary is flagged on the sites as
