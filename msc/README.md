@@ -55,6 +55,26 @@ The output (default `msc/_build/`, not committed):
 * `msc-crossref.json`: the nodes and edges of the cross-reference graph (tree edges
   have type `tree`).
 
+## On the site
+
+`tools/pages.py SITE`, run by the workflow after the two versions are built, writes
+the pages of the tree into the site:
+
+* `/msc/<code>/` for every class (and every hyphen class, which cross-references can
+  point to): its place in the tree, **all its children**, its note, the
+  cross-references from it and to it, and a drawing of its neighbourhood in the
+  cross-reference graph. A subject's children are the entries of ModernMath
+  classified under it (rank 4), once each entry has its MSC2020 code.
+* `/msc/`, the interactive tree and cross-reference graph (`tools/viewer.html`,
+  styled by `tools/msc.css`); `/msc/#class=46B20` opens it at a class.
+* `/msc/data/`: `msc.sqlite`, `msc-tree.json`, `msc-crossref.json`, and `msc.json`,
+  which the interactive page reads.
+
+The root's page is the home page of ModernMath: the line `% areas-of-modernmath` in
+`myst/index.md` becomes the list of its children, the areas (`myst/tools/site_map.py`),
+and `latex/tools/postprocess.py` puts the same list under "The tree of ModernMath" on
+the front page of the LaTeX site.
+
 ## Updating
 
 If MR and zbMATH revise the file, download it again, put the new SHA-256 in

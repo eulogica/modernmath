@@ -1,0 +1,51 @@
+/* The pages of the tree of ModernMath (/msc/), written by msc/tools/pages.py. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#17181a,#ececec);--mute:light-dark(#5d6168,#a3a7ad);--line:light-dark(#dcdde0,#2e3033);--panel:light-dark(#f5f5f3,#1b1c1e);--also:light-dark(#0d7680,#4cc3cc);--mainly:light-dark(#990f3d,#ff6f97);--for:light-dark(#b86200,#ffb35c);--sel:light-dark(#17181a,#ececec)}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+a{color:inherit}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--also);outline-offset:2px}
+header.top{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:center;justify-content:space-between;padding:12px max(4vw,16px);border-bottom:1px solid var(--line)}
+header.top .home{font-weight:800;font-size:18px;text-decoration:none}
+header.top nav{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px}
+header.top nav a{text-decoration:none;color:var(--mute)}
+header.top nav a:hover{color:var(--ink)}
+main{padding:16px max(4vw,16px) 24px;max-width:1240px;margin:0 auto}
+.crumbs{display:flex;flex-wrap:wrap;gap:2px 8px;font-size:14px;color:var(--mute)}
+.crumbs a::after{content:"›";margin-left:8px}
+h1{font-size:clamp(26px,3.4vw,38px);line-height:1.1;letter-spacing:-.015em;margin:6px 0 6px;text-wrap:balance}
+h2{font-size:20px;line-height:1.2;margin:0 0 8px}
+h2 .sub{font-size:14px;font-weight:400;color:var(--mute)}
+h3{font-size:15px;margin:18px 0 6px}
+.code{font-variant-numeric:tabular-nums;font-weight:700;white-space:nowrap}
+.kind{color:var(--mute);margin:0 0 10px}
+.note{border-left:3px solid var(--line);padding:2px 0 2px 12px;margin:0 0 18px;overflow-wrap:anywhere}
+.note .lbl{color:var(--mute)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px;align-items:start}
+.list{list-style:none;margin:0;padding:0}
+.list li{border-top:1px solid var(--line)}
+.list li:last-child{border-bottom:1px solid var(--line)}
+.list a{display:grid;grid-template-columns:4.6em minmax(0,1fr) auto;gap:4px 10px;padding:7px 4px;text-decoration:none;line-height:1.35}
+.list a:hover{background:color-mix(in srgb,var(--ink) 6%,transparent)}
+.list .n{color:var(--mute);font-variant-numeric:tabular-nums;font-size:14px}
+.list .why{grid-column:2/4;font-size:14px;color:var(--mute)}
+.t-also{color:var(--also)}.t-mainly{color:var(--mainly)}.t-for{color:var(--for)}
+.none{color:var(--mute)}
+figure.hood{margin:0 0 6px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px;overflow-x:auto}
+figure.hood svg{display:block;width:100%;min-width:520px;height:auto;font:13px system-ui,sans-serif}
+figure.hood rect{stroke:var(--line);fill:var(--bg)}
+figure.hood rect.anc{fill:var(--panel)}
+figure.hood rect.sel{fill:var(--ink);stroke:var(--ink)}
+figure.hood rect.kid{fill:var(--panel);stroke-dasharray:4 3}
+figure.hood text{fill:var(--ink);font-variant-numeric:tabular-nums}
+figure.hood rect.sel+text{fill:var(--bg);font-weight:700}
+figure.hood text.head,figure.hood text.more{fill:var(--mute)}
+figure.hood line.tree{stroke:var(--mute);stroke-width:1.5}
+figure.hood path.x{fill:none;stroke-width:1.6;stroke-dasharray:5 3}
+figure.hood path.t-also{stroke:var(--also)}figure.hood path.t-mainly{stroke:var(--mainly)}figure.hood path.t-for{stroke:var(--for)}
+figure.hood marker path{stroke:none}
+figure.hood marker path.t-also{fill:var(--also)}figure.hood marker path.t-mainly{fill:var(--mainly)}figure.hood marker path.t-for{fill:var(--for)}
+figure.hood a:hover rect{stroke:var(--ink);stroke-width:2}
+figcaption{font-size:14px;color:var(--mute);margin-top:6px}
+footer{padding:12px max(4vw,16px) 28px;font-size:13px;color:var(--mute);max-width:1240px;margin:0 auto;border-top:1px solid var(--line)}
+@media(max-width:860px){.cols{grid-template-columns:minmax(0,1fr)}}

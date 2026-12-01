@@ -56,6 +56,8 @@ KIND_FILL = {"Definition": "#e8f0e3", "Theorem": "#f6e3d3",
              "Lemma": "#e4ebf4", "Conjecture": "#f4f0d8"}
 
 CSS = """
+.msc-areas { columns: 3 16em; column-gap: 2em; padding-left: 1.2em; }
+.msc-areas li { break-inside: avoid; }
 .tag-badge{display:inline-block;margin-left:.6em;padding:0 .45em;border:1px solid #8a9bb0;
   border-radius:3px;font:600 .75em/1.6 ui-monospace,Menlo,Consolas,monospace;color:#2e4a6b;
   text-decoration:none;vertical-align:.15em;background:#f3f6fa}
@@ -1366,6 +1368,19 @@ def main():
             if wrapper:
                 wrapper["class"] = ["content-wrapper", "wide"]
         print("map of the encyclopaedia on the front page")
+
+    # The root of the tree of ModernMath is the home page: under its section on the
+    # tree, list the children of the root, the areas of MSC2020 (msc/tools/pages.py).
+    sys.path.insert(0, str(ROOT.parent / "msc" / "tools"))
+    import pages as msc_pages
+    front = pages["index.html"]
+    heading = next((h for h in front.find_all(["h2", "h3", "h4"])
+                    if h.get_text(" ", strip=True).endswith("The tree of ModernMath")), None)
+    if heading and not front.find(class_="msc-areas"):
+        para = heading.find_next("p")
+        for node in reversed(frag(msc_pages.areas_html())):
+            (para or heading).insert_after(node)
+        print("areas of MSC2020, the children of the root, on the front page")
 
     (SITE / "styles" / "encyclopaedia.css").write_text(CSS)
     for name, soup in pages.items():

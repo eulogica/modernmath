@@ -168,6 +168,20 @@ reducibility.
 
 % map-of-the-encyclopaedia
 
+## The tree of ModernMath
+
+ModernMath is organised as a tree. Its root is this page. The children of the
+root are the areas of the Mathematics Subject Classification, MSC2020; the
+children of an area are its sub-areas, and theirs are its subjects.
+The entries of ModernMath will be placed under the subjects of their MSC2020
+codes. Every node of the tree has its own page, which lists all its children.
+MSC2020 also points from one class to others ("see also", "see mainly", "for
+…, see"): added to the tree as edges, these cross-references make the
+cross-reference graph. The [tree and the cross-reference graph](https://modernmath.com/msc/)
+are drawn together, and each class can be opened there.
+
+% areas-of-modernmath
+
 ## Sources and contributing
 
 The sources of ModernMath are in the public repository

@@ -4,6 +4,8 @@ name: Build and deploy ModernMath
 #   /                  the MyST version, built with mystmd; each part at /<part>/
 #   /latex/            the LaTeX version (permanent tags, dependency graph, PDF)
 #   /proof-tree/       the interactive proof tree of the whole encyclopaedia
+#   /msc/              the tree of ModernMath (MSC2020) and its cross-reference graph;
+#                      a page for every class at /msc/<code>/
 #   /<part>/latex/...  pages forwarding the addresses of the former wikis
 # The Sphinx build of the MyST files is still run as a check but not published.
 
@@ -76,6 +78,9 @@ jobs:
 
       - name: Forward the addresses of the former wikis
         run: python3 latex/tools/legacy_pages.py _site
+
+      - name: Write the pages of the tree of ModernMath at /msc/
+        run: python3 msc/tools/pages.py _site
 
       - name: Check that no raw TeX shows on the built site
         run: python3 latex/tools/check_site.py _site
