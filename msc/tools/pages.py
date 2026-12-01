@@ -3,7 +3,9 @@
 
 The root of the tree is the home page of ModernMath; its children are the 63 areas
 of MSC2020, listed there (myst/tools/site_map.py and latex/tools/postprocess.py call
-areas_markdown() and areas_html()). This script writes, into SITE/msc/:
+areas_markdown() and areas_html()). The nodes of rank 4 are the entries, whose pages
+are the entries themselves: the same two scripts write each entry's place in the tree
+under its title (place_markdown() and place_html()). This script writes, into SITE/msc/:
 
   * one page for every class of MSC2020, at /msc/<code>/ (46-XX, 46Bxx, 46B20, and
     the hyphen classes such as 46-01, which cross-references can point to): its
@@ -375,6 +377,64 @@ def areas_html():
                    + (f" ({plural(m, 'entry', 'entries')})" if m else "") + "</li>"
                    for c, title, m in areas())
     return f'<ul class="msc-areas">{rows}</ul>'
+
+
+# ------------------------------------------------------------------- the entry pages
+
+
+PLACE = "In the tree of ModernMath:"
+VIEW = "Show it in the tree and the cross-reference graph"
+# CommonMark lets any ASCII punctuation be escaped; these are the ones that would
+# otherwise start markup in a title of MSC2020.
+MARKUP = re.compile(r"([\\`*_{}\[\]<>#+!|~^$&])")
+
+
+def place(t, stem, link, viewer):
+    """The sentence that shows an entry's place in the tree, in the words of both
+    versions: the path from the root to the subject of its primary code, then its
+    secondary codes. link(code) writes a class (None for the root); viewer(text)
+    writes the link to the entry in the interactive page."""
+    e = t.entries[stem]
+    path = [link(None)] + [link(c) for c in t.path(stem)[1:-1]]
+    text = " › ".join(path) + ", the subject of its primary MSC2020 code"
+    sec = [link(c) for c in e["secondary"]]
+    if sec:
+        names = sec[0] if len(sec) == 1 else ", ".join(sec[:-1]) + " and " + sec[-1]
+        text += (f"; its secondary code {names} is a cross-reference" if len(sec) == 1 else
+                 f"; its secondary codes {names} are cross-references")
+    return f"{text}. {viewer(VIEW)}."
+
+
+def markdown(s):
+    """A title of MSC2020 in MyST markdown: its maths as $...$, the rest escaped."""
+    out = []
+    for i, part in enumerate(re.split(r"\\\((.*?)\\\)", s)):
+        if i % 2:
+            out.append(f"${part}$")
+        else:
+            part = part.replace("\\{", "{").replace("\\}", "}").replace("\\dots", "…")
+            out.append(MARKUP.sub(r"\\\1", part))
+    return "".join(out)
+
+
+def place_markdown(t, stem):
+    """An entry's place in the tree, for its MyST page (myst/tools/site_map.py)."""
+    def link(c):
+        if c is None:
+            return f"[ModernMath]({SITE_URL}/)"
+        return f"[{c} {markdown(t.title(c))}]({SITE_URL}{url(c)})"
+    return f"**{PLACE}** " + place(t, stem, link, lambda text: f"[{text}]({SITE_URL}{BASE}#entry={stem})")
+
+
+def place_html(t, stem):
+    """An entry's place in the tree, for its page on the LaTeX site
+    (latex/tools/postprocess.py). Maths stays between \\( \\), for MathJax."""
+    def link(c):
+        if c is None:
+            return '<a href="/">ModernMath</a>'
+        return f'<a href="{url(c)}">{esc(c)} {tex(t.title(c))}</a>'
+    body = place(t, stem, link, lambda text: f'<a href="{BASE}#entry={esc(stem)}">{text}</a>')
+    return f'<p class="msc-path"><b>{PLACE}</b> {body}</p>'
 
 
 # ---------------------------------------------------------------------------- writing

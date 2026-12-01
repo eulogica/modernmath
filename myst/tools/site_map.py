@@ -28,6 +28,9 @@ nothing the second time.
     proofs and proof trees, and with its roadmap (widgets/entry-roadmap.mjs).
   * The line "% areas-of-modernmath" in index.md becomes the list of the areas of
     MSC2020, the children of the root of the tree of ModernMath (msc/tools/pages.py).
+  * Under the title of every entry comes its place in the tree of ModernMath: the
+    path from the root to the subject of its primary MSC2020 code, its secondary
+    codes, and a link to it in the interactive tree (msc/tools/pages.py).
   * The line "% map-of-the-encyclopaedia" in index.md becomes the map, drawn by
     widgets/encyclopaedia-map.mjs from data that latex/tools/site_map.py reads
     from the LaTeX sources.
@@ -62,6 +65,7 @@ SITE = layout.SITE
 FORMAL = formal.Formal()
 MARK = "% map-of-the-encyclopaedia"
 AREAS = "% areas-of-modernmath"
+PLACE = "% place-in-the-tree"
 DONE = "% statement-links"
 DIRECTIVE = re.compile(r"^:::\{prf:(\w+)\}(.*)$")
 FIGURE = re.compile(r"^:::\{figure\}")
@@ -360,11 +364,25 @@ def main():
     # The root of the tree of ModernMath is the home page: list its children, the
     # areas of MSC2020 (msc/tools/pages.py writes a page for every node at /msc/).
     text = index.read_text()
+    sys.path.insert(0, str(ROOT / "msc" / "tools"))
+    import pages as msc_pages  # noqa: E402  (msc/tools/pages.py)
     if AREAS in text:
-        sys.path.insert(0, str(ROOT / "msc" / "tools"))
-        import pages as msc_pages  # noqa: E402  (msc/tools/pages.py)
         index.write_text(text.replace(AREAS, msc_pages.areas_markdown(), 1))
         print("Listed the areas of MSC2020, the children of the root, in index.md")
+
+    # Each entry is a node of the tree (rank 4): under its title, its place in the
+    # tree, from the root down to the subject of its primary MSC2020 code.
+    tree = msc_pages.Tree()
+    placed = 0
+    for path in entries:
+        lines = path.read_text().split("\n")
+        if PLACE in lines:
+            continue
+        title = next(i for i, line in enumerate(lines) if line.startswith("# "))
+        lines[title + 1:title + 1] = ["", PLACE, "", msc_pages.place_markdown(tree, layout.stem_of_myst(path))]
+        path.write_text("\n".join(lines))
+        placed += 1
+    print(f"Showed the place in the tree of ModernMath of {placed} entries")
 
     titles = plain_titles([index] + intros + entries)
     if titles:
