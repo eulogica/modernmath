@@ -7,7 +7,8 @@ areas_markdown() and areas_html()). This script writes, into SITE/msc/:
 
   * one page for every class of MSC2020, at /msc/<code>/ (46-XX, 46Bxx, 46B20, and
     the hyphen classes such as 46-01, which cross-references can point to): its
-    place in the tree, all its children, its note, the cross-references from it and
+    place in the tree, all its children (for a subject, the entries of ModernMath
+    placed under it, msc/entries.tsv), its note, the cross-references from it and
     to it, and a drawing of its neighbourhood in the cross-reference graph;
   * /msc/, the interactive tree and cross-reference graph (msc/tools/viewer.html);
   * /msc/data/: msc.sqlite, msc-tree.json and msc-crossref.json (msc.py build), and
@@ -36,7 +37,7 @@ SITE_URL = "https://modernmath.com"
 BASE = "/msc/"
 TYPE_CLASS = {"see also": "t-also", "see mainly": "t-mainly", "for ... see": "t-for"}
 TYPE_LABEL = {"see also": "see also", "see mainly": "see mainly", "for ... see": "for … see"}
-KIND = {0: "Root", 1: "Area", 2: "Sub-area", 3: "Subject"}
+KIND = {0: "Root", 1: "Area", 2: "Sub-area", 3: "Subject", 4: "Entry"}
 CHILDREN = {0: "Areas", 1: "Sub-areas", 2: "Subjects", 3: "Entries of ModernMath"}
 MATHJAX = ('<script>MathJax={tex:{inlineMath:[["\\\\(","\\\\)"]]},svg:{fontCache:"global"}};</script>\n'
            '<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js" async></script>')
@@ -64,8 +65,11 @@ def url(code):
 class Tree:
     def __init__(self):
         classes = msc.read()
-        nodes, forms, tree, crossref, missing = msc.database(classes)
+        entries = msc.read_entries(classes)
+        nodes, forms, tree, crossref, missing = msc.database(classes, entries)
         self.classes = classes
+        self.entries = {e["stem"]: e for e in entries}
+        self._entries_under = {}
         self.node = {n["id"]: n for n in nodes + forms}
         self.forms = {f["id"] for f in forms}
         self.children = {}
@@ -90,6 +94,24 @@ class Tree:
             return 1
         return sum(self.subjects_under(c) for c in self.children.get(code, []))
 
+    def entries_under(self, code):
+        if code not in self._entries_under:
+            if code in self.entries:
+                self._entries_under[code] = 1
+            else:
+                self._entries_under[code] = sum(self.entries_under(c) for c in self.children.get(code, []))
+        return self._entries_under[code]
+
+    def secondary_of(self, code):
+        """The entries that have this subject as a secondary code."""
+        return [e["source"] for e in self.inc.get(code, []) if e["type"] == msc.SECONDARY]
+
+    def msc_out(self, code):
+        return [e for e in self.out.get(code, []) if e["type"] != msc.SECONDARY]
+
+    def msc_in(self, code):
+        return [e for e in self.inc.get(code, []) if e["type"] != msc.SECONDARY]
+
     def title(self, code):
         return "ModernMath" if code == msc.ROOT else self.node[code]["title"]
 
@@ -102,6 +124,16 @@ def link(t, code, extra=""):
         return f'<a href="/"><span class="code">ModernMath</span></a>'
     return (f'<a href="{url(code)}"><span class="code">{esc(code)}</span>'
             f'<span class="ttl">{tex(t.title(code))}</span>{extra}</a>')
+
+
+def entry_link(t, stem):
+    e = t.entries[stem]
+    return (f'<a href="{esc(e["url"])}"><span class="code ent">Entry</span>'
+            f'<span class="ttl">{esc(e["title"])}<span class="why">{esc(e["part"])}</span></span></a>')
+
+
+def plural(n, one, many):
+    return f"{n} {one if n == 1 else many}"
 
 
 def note_html(t, code):
@@ -132,10 +164,10 @@ def neighbourhood(t, code):
     W, BW, BH, GAP = 660, 150, 28, 8
     path = t.path(code)
     kids = t.children.get(code, [])
-    ins = sorted({e["source"] for e in t.inc.get(code, [])})
-    outs = sorted({e["target"] for e in t.out.get(code, [])})
-    kind_in = {e["source"]: e["type"] for e in t.inc.get(code, [])}
-    kind_out = {e["target"]: e["type"] for e in t.out.get(code, [])}
+    ins = sorted({e["source"] for e in t.msc_in(code)})
+    outs = sorted({e["target"] for e in t.msc_out(code)})
+    kind_in = {e["source"]: e["type"] for e in t.msc_in(code)}
+    kind_out = {e["target"]: e["type"] for e in t.msc_out(code)}
     MAX = 9
     cx = W / 2 - BW / 2
     y = 10
@@ -169,9 +201,11 @@ def neighbourhood(t, code):
         ky = node_y + BH + 18
         parts.append(f'<line class="tree" x1="{W / 2}" y1="{node_y + BH}" x2="{W / 2}" y2="{ky}"/>')
         n = len(kids)
-        label = (f"{n} {CHILDREN[t.node[code]['rank']].lower()}" if n else "entries: none yet")
-        if n == 1:
-            label = label.rstrip("s")
+        rank = t.node[code]["rank"]
+        if rank == 3:
+            label = plural(n, "entry", "entries") if n else "no entries"
+        else:
+            label = plural(n, CHILDREN[rank].lower()[:-1], CHILDREN[rank].lower())
         parts.append(f'<rect class="kid" x="{cx:.0f}" y="{ky:.0f}" width="{BW}" height="{BH}" rx="6"/>'
                      f'<text x="{W / 2:.0f}" y="{ky + BH / 2 + 5:.0f}" text-anchor="middle">{esc(label)}</text>')
     for side, items, kinds in (("in", ins, kind_in), ("out", outs, kind_out)):
@@ -222,26 +256,42 @@ def page(t, code):
         kind = f"{KIND[rank]}, rank {rank}, "
         kind += ("child of the root, the home page of ModernMath" if parent == msc.ROOT else
                  f'in {KIND[rank - 1].lower()} <a href="{url(parent)}">{esc(parent)}</a>')
+        m = t.entries_under(code)
         if rank < 2:
             kind += f"; {len(kids)} {CHILDREN[rank].lower()}, {t.subjects_under(code)} subjects in all"
         elif rank == 2:
             kind += f"; {len(kids)} subjects"
+        kind += "; " + (plural(m, "entry", "entries") + " of ModernMath" if m else "no entry of ModernMath yet")
     blocks = []
     if not form:
         if rank < 3:
-            items = "".join("<li>" + link(t, c, f'<span class="n">{t.subjects_under(c)}</span>' if rank == 1 else "")
-                            + "</li>" for c in kids)
+            def counts(c):
+                m = t.entries_under(c)
+                text = f"{t.subjects_under(c)} subj." if rank == 1 else ""
+                if m:
+                    text += (", " if text else "") + plural(m, "entry", "entries")
+                return f'<span class="n{" has" if m else ""}">{text}</span>' if text else ""
+            items = "".join(f'<li{" class=has" if t.entries_under(c) else ""}>' + link(t, c, counts(c)) + "</li>"
+                            for c in kids)
             head = f"{CHILDREN[rank]} ({len(kids)})"
-            if rank == 1:
-                head += ' <span class="sub">with the number of subjects in each</span>'
+            head += (' <span class="sub">with the number of subjects and of entries of ModernMath in each</span>'
+                     if rank == 1 else ' <span class="sub">with the number of entries of ModernMath in each</span>')
             blocks.append(f'<section class="kids"><h2>{head}</h2><ol class="list">{items}</ol></section>')
         else:
-            blocks.append('<section class="kids"><h2>Entries of ModernMath (0)</h2>'
-                          '<p class="none">No entry of ModernMath is classified under this subject yet. '
-                          'Entries are the nodes of rank 4: each will be placed under the subject of its '
-                          'primary MSC2020 code.</p></section>')
-    out = t.out.get(code, [])
-    inc = t.inc.get(code, [])
+            if kids:
+                items = "".join("<li>" + entry_link(t, c) + "</li>" for c in kids)
+                body = f'<ol class="list">{items}</ol>'
+            else:
+                body = '<p class="none">No entry of ModernMath is placed under this subject.</p>'
+            sec = t.secondary_of(code)
+            if sec:
+                body += (f'<h3>Entries with {esc(code)} as a secondary code ({len(sec)})</h3><ol class="list">'
+                         + "".join("<li>" + entry_link(t, c) + "</li>" for c in sec) + "</ol>")
+            blocks.append(f'<section class="kids"><h2>Entries of ModernMath ({len(kids)})</h2>'
+                          f'<p class="sub">Each entry is placed under the subject of its primary MSC2020 code.</p>'
+                          f'{body}</section>')
+    out = t.msc_out(code)
+    inc = t.msc_in(code)
     xr = '<section class="xref"><h2>Cross-references</h2>'
     xr += f'<figure class="hood">{neighbourhood(t, code)}<figcaption>Its place in the tree and in the cross-reference graph. ' \
           f'<a href="{BASE}#class={esc(code)}">Open it in the interactive graph</a>.</figcaption></figure>'
@@ -294,8 +344,10 @@ def compact(t):
             rest = rec["description"][len(rec["text"]):].strip()
             if rest:
                 notes[code] = rest
-    types = list(msc.TYPES)
-    return {"nodes": [[n["id"], n["title"]] for n in t.nodes[1:]],
+    types = list(msc.TYPES) + [msc.SECONDARY]
+    return {"nodes": [[n["id"], n["title"]] for n in t.nodes[1:] if n["rank"] < 4],
+            "entries": [[e["stem"], e["title"], e["url"], e["part"], e["primary"], e["secondary"]]
+                        for e in t.entries.values()],
             "forms": [[f["id"], f["title"]] for f in t.forms_list],
             "notes": notes, "types": types,
             "edges": [[e["source"], e["target"], types.index(e["type"]), e.get("scope") or "", e.get("qualifier") or ""]
@@ -307,19 +359,21 @@ def compact(t):
 
 def areas(t=None):
     t = t or Tree()
-    return [(c, plain(t.title(c)), t.subjects_under(c)) for c in t.children[msc.ROOT]]
+    return [(c, plain(t.title(c)), t.entries_under(c)) for c in t.children[msc.ROOT]]
 
 
 def areas_markdown():
     """The children of the root, for the MyST home page."""
-    rows = [f"- [{c[:2]} {title}]({SITE_URL}{url(c)})" for c, title, _ in areas()]
+    rows = [f"- [{c[:2]} {title}]({SITE_URL}{url(c)})" + (f" ({plural(m, 'entry', 'entries')})" if m else "")
+            for c, title, m in areas()]
     return "\n".join(rows)
 
 
 def areas_html():
     """The children of the root, for the home page of the LaTeX site."""
-    rows = "".join(f'<li><a href="{url(c)}"><span class="code">{esc(c[:2])}</span> {esc(title)}</a></li>'
-                   for c, title, _ in areas())
+    rows = "".join(f'<li><a href="{url(c)}"><span class="code">{esc(c[:2])}</span> {esc(title)}</a>'
+                   + (f" ({plural(m, 'entry', 'entries')})" if m else "") + "</li>"
+                   for c, title, m in areas())
     return f'<ul class="msc-areas">{rows}</ul>'
 
 
@@ -343,7 +397,7 @@ def main(argv):
     (out / "index.html").write_text(viewer)
     count = 0
     for code in t.node:
-        if code == msc.ROOT:  # the root's page is the home page of ModernMath
+        if code == msc.ROOT or code in t.entries:  # the home page, and the entries' own pages
             continue
         (out / code).mkdir()
         (out / code / "index.html").write_text(page(t, code))

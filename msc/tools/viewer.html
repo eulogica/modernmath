@@ -14,7 +14,7 @@
    COLOUR white ground, ink, area hues on the rings, teal / claret / amber for the three kinds of cross-reference
    TYPE the system sans, 800 for titles, tabular figures for codes
    LAYOUT laptop: wheel left, schedule card right, both in the first screen; phone: title, wheel, card */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#17181a,#ececec);--mute:light-dark(#5d6168,#a3a7ad);--line:light-dark(#dcdde0,#2e3033);--panel:light-dark(#f5f5f3,#1b1c1e);--also:light-dark(#0d7680,#4cc3cc);--mainly:light-dark(#990f3d,#ff6f97);--for:light-dark(#b86200,#ffb35c);--sel:light-dark(#111,#fff)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#17181a,#ececec);--mute:light-dark(#5d6168,#a3a7ad);--line:light-dark(#dcdde0,#2e3033);--panel:light-dark(#f5f5f3,#1b1c1e);--also:light-dark(#0d7680,#4cc3cc);--mainly:light-dark(#990f3d,#ff6f97);--for:light-dark(#b86200,#ffb35c);--sec:light-dark(#5b3fb8,#b9a5ff);--sel:light-dark(#111,#fff)}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -62,6 +62,9 @@ a{color:inherit}
 footer{padding:0 max(4vw,16px) 28px;font-size:13px;color:var(--mute)}
 @media(max-width:860px){main{grid-template-columns:minmax(0,1fr)}aside{position:static;max-height:none}.fig{width:100%}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.seg+.seg{margin-left:4px}
+.t3{color:var(--sec)}
+.ent{color:var(--mute);font-size:13px;font-weight:600}
 </style>
 </head>
 <body>
@@ -69,31 +72,33 @@ footer{padding:0 max(4vw,16px) 28px;font-size:13px;color:var(--mute)}
 <div class="intro">
   <div>
     <h1>The tree of ModernMath</h1>
-    <p>The root of the tree is the <a href="/">home page of ModernMath</a>. Its children, of rank 1, are the areas of MSC2020; theirs, of rank 2, the sub-areas; theirs, of rank 3, the subjects. The entries of ModernMath will be the nodes of rank 4, each under the subject of its MSC2020 code. The <b>cross-reference graph</b> is the tree with the cross-references of MSC2020 added as edges. Every class has its own page, with all its children.</p>
+    <p>The root of the tree is the <a href="/">home page of ModernMath</a>. Its children, of rank 1, are the areas of MSC2020; theirs, of rank 2, the sub-areas; theirs, of rank 3, the subjects; and theirs, of rank 4, the entries of ModernMath, each under the subject of its primary MSC2020 code. The <b>cross-reference graph</b> is the tree with the cross-references of MSC2020, and the entries' other codes, added as edges. Every class has its own page, with all its children.</p>
   </div>
-  <div class="figs" aria-label="Size of the tree">
-    <span><b>63</b>areas, rank 1</span><span><b>534</b>sub-areas, rank 2</span><span><b>5,503</b>subjects, rank 3</span><span><b>3,024</b>cross-references</span>
-  </div>
+  <div class="figs" id="figs" aria-label="Size of the tree"></div>
 </div>
 <main class="viewer">
   <section class="wheel" aria-label="The tree as a wheel">
     <div class="bar">
+      <div class="seg" role="group" aria-label="Which classes">
+        <button id="sMM" aria-pressed="true">ModernMath</button>
+        <button id="sAll" aria-pressed="false">All of MSC2020</button>
+      </div>
       <div class="seg" role="group" aria-label="Graph">
         <button id="mTree" aria-pressed="false">Tree</button>
         <button id="mXref" aria-pressed="true">Cross-reference graph</button>
       </div>
-      <div class="key" id="key"><span><i style="background:var(--also)"></i>see also</span><span><i style="background:var(--mainly)"></i>see mainly</span><span><i style="background:var(--for)"></i>for … see</span></div>
+      <div class="key" id="key"><span><i style="background:var(--also)"></i>see also</span><span><i style="background:var(--mainly)"></i>see mainly</span><span><i style="background:var(--for)"></i>for … see</span><span><i style="background:var(--sec)"></i>secondary code of an entry</span></div>
     </div>
-    <div class="fig" id="fig"><canvas id="cv" aria-label="Sunburst of MSC2020: the root in the centre, then areas, sub-areas and subjects; cross-references drawn through the middle"></canvas><div id="tip"></div><div id="load">Loading MSC2020…</div></div>
+    <div class="fig" id="fig"><canvas id="cv" aria-label="The tree of ModernMath as a wheel: the root in the centre, then areas, sub-areas, subjects and entries; cross-references drawn through the middle"></canvas><div id="tip"></div><div id="load">Loading the tree…</div></div>
   </section>
-  <aside aria-label="Selected class">
-    <label class="s" for="q">Find a class by code or words</label>
-    <input id="q" type="search" placeholder="46B20, Banach, topological dynamics…" autocomplete="off">
+  <aside aria-label="Selected node">
+    <label class="s" for="q">Find a class or an entry by code or words</label>
+    <input id="q" type="search" placeholder="46B20, Banach, universal minimal flow…" autocomplete="off">
     <ul id="hits"></ul>
     <div id="card"></div>
   </aside>
 </main>
-<footer>Click a ring to select a class and to zoom into an area or sub-area; click the centre to go up. <!-- licence --></footer>
+<footer>"ModernMath" shows the classes under which ModernMath's entries are placed or which they name as secondary codes, with the entries as the outer ring; "All of MSC2020" shows every class, with a mark on each subject that has entries. Click a ring to select a node and to zoom into an area or sub-area; click the centre to go up. <!-- licence --></footer>
 <script src="https://cdn.jsdelivr.net/npm/d3@7.8.5/dist/d3.min.js"></script>
 <script>
 {
@@ -103,148 +108,194 @@ const untex = s => String(s).replace(/\\mathbb\{(\w)\}/g,(m,x)=>BB[x]||x).replac
   .replace(/\\infty/g,'∞').replace(/\\(?:le|leq)\b/g,'≤').replace(/\\(?:ge|geq)\b/g,'≥').replace(/\\ne\b/g,'≠').replace(/\\subset/g,'⊂').replace(/\\dots/g,'…').replace(/\\partial/g,'∂')
   .replace(/\\(Gamma|Omega|chi|zeta|sigma|delta|pi|phi|gamma|varepsilon)\b/g,(m,g)=>({Gamma:'Γ',Omega:'Ω',chi:'χ',zeta:'ζ',sigma:'σ',delta:'δ',pi:'π',phi:'φ',gamma:'γ',varepsilon:'ε'}[g]))
   .replace(/\\\(|\\\)|\$/g,'').replace(/\\\{|\\\}/g,m=>m[1]).replace(/\^\{([^}]*)\}/g,'^$1').replace(/_\{([^}]*)\}/g,'_$1').replace(/[{}]/g,'');
-const kindName = ['Root','Area','Sub-area','Subject'];
-const cv = document.getElementById('cv'), fig = document.getElementById('fig'), tip = document.getElementById('tip');
-const card = document.getElementById('card'), hits = document.getElementById('hits'), q = document.getElementById('q');
-let D, root, byId = new Map(), edges = [], mode = 'xref', focus = null, sel = null, hover = null, W = 0, R = 0, rIn = 0;
+const KIND = ['Root','Area','Sub-area','Subject','Entry'];
+const KIDS = ['areas','sub-areas','subjects','entries'];
+const $ = id => document.getElementById(id);
+const cv = $('cv'), fig = $('fig'), tip = $('tip'), card = $('card'), hits = $('hits'), q = $('q');
 const probe = document.createElement('span'); probe.style.display = 'none'; document.body.appendChild(probe);
 const css = n => { probe.style.color = `var(${n})`; return getComputedStyle(probe).color; };
+const plural = (n, one, many) => `${n.toLocaleString('en')} ${n === 1 ? one : many}`;
+let D, root, byId = new Map(), edges = [], entries = new Map(), title = new Map(), forms = new Map();
+let scope = 'mm', mode = 'xref', focus = null, sel = null, W = 0, R = 0, rIn = 0, depthMax = 4;
 
-function fromHash(){ return decodeURIComponent(location.hash.slice(1)).replace(/^class=/, ''); }
 function parentOf(c){ if(/^\d\d-XX$/.test(c)) return 'ModernMath'; if(/^\d\d[A-Z]xx$/.test(c)) return c.slice(0,2)+'-XX'; return c.slice(0,3)+'xx'; }
+function fromHash(){ const h = decodeURIComponent(location.hash.slice(1)); return h.replace(/^(class|entry)=/, ''); }
 
 async function load(){
   const res = await fetch('/msc/data/msc.json'); const reader = res.body.getReader(); const parts = []; let got = 0;
-  for(;;){ const {done, value} = await reader.read(); if(done) break; parts.push(value); got += value.length; document.getElementById('load').textContent = `Loading MSC2020… ${Math.round(got/1024)} KB`; }
+  for(;;){ const {done, value} = await reader.read(); if(done) break; parts.push(value); got += value.length; $('load').textContent = `Loading the tree… ${Math.round(got/1024)} KB`; }
   const buf = new Uint8Array(got); let o = 0; for(const p of parts){ buf.set(p, o); o += p.length; }
   D = JSON.parse(new TextDecoder().decode(buf));
-  const rows = [{id:'ModernMath', title:'ModernMath', parent:null}].concat(D.nodes.map(([id,title]) => ({id, title, parent: parentOf(id)})));
-  root = d3.stratify().id(d=>d.id).parentId(d=>d.parent)(rows).count();
-  d3.partition().size([2*Math.PI, 4])(root);
-  root.each(n => byId.set(n.id, n));
-  const areas = root.children;
-  areas.forEach((a,i) => { const h = d3.interpolateSinebow(i/areas.length); a.each(n => n.hue = h); });
-  D.forms.forEach(([id,title]) => byId.set(id, {id, form:true, title, area: byId.get(id.slice(0,2)+'-XX')}));
+  for(const [id, t] of D.nodes) title.set(id, t);
+  for(const [id, t] of D.forms){ title.set(id, t); forms.set(id, t); }
+  for(const [stem, t, url, part, primary, secondary] of D.entries){ entries.set(stem, {stem, title: t, url, part, primary, secondary}); title.set(stem, t); }
   edges = D.edges.map(([s,t,ty,scope,qual]) => ({s, t, ty, scope, qual}));
-  document.getElementById('load').remove();
+  $('load').remove();
   const h = fromHash();
-  focus = root; select(byId.has(h) ? h : '46-XX', false); resize();
+  if(h && !entries.has(h) && !inMM(h) && title.has(h)) setScope('all', false); else build();
+  select(title.has(h) ? h : 'ModernMath', false); resize();
 }
-
-function node(id){ const n = byId.get(id); return n && n.form ? n.area : n; }
+let mmSet = null;
+function inMM(id){
+  if(!mmSet){ mmSet = new Set(['ModernMath']);
+    const add = c => { while(c && c !== 'ModernMath'){ mmSet.add(c); c = parentOf(c); } };
+    for(const e of entries.values()){ add(e.primary); e.secondary.forEach(add); } }
+  return mmSet.has(id);
+}
+function build(){
+  byId = new Map();
+  let rows = [{id:'ModernMath', parent:null}];
+  for(const [id] of D.nodes) if(scope === 'all' || inMM(id)) rows.push({id, parent: parentOf(id)});
+  if(scope === 'mm') for(const e of entries.values()) rows.push({id: e.stem, parent: e.primary});
+  depthMax = scope === 'mm' ? 4 : 3;
+  root = d3.stratify().id(d => d.id).parentId(d => d.parent)(rows).count();
+  d3.partition().size([2*Math.PI, depthMax + 1])(root);
+  root.each(n => byId.set(n.id, n));
+  root.children.forEach((a, i) => { const h = d3.interpolateSinebow(i/root.children.length); a.each(n => n.hue = h); });
+  focus = root;
+  const nArea = root.children.length, nSub = root.descendants().filter(n => n.depth === 2).length, nSubj = root.descendants().filter(n => n.depth === 3).length;
+  const nX = edges.filter(e => scope === 'all' ? e.ty < 3 : (node(e.s) && node(e.t))).length;
+  $('figs').innerHTML = [[nArea,'areas, rank 1'],[nSub,'sub-areas, rank 2'],[nSubj,'subjects, rank 3'],[entries.size,'entries, rank 4'],[nX,'cross-references']]
+    .map(([n, l]) => `<span><b>${n.toLocaleString('en')}</b>${l}</span>`).join('');
+}
+function setScope(s, redraw = true){
+  scope = s; $('sMM').setAttribute('aria-pressed', s === 'mm'); $('sAll').setAttribute('aria-pressed', s === 'all');
+  build(); if(redraw){ const keep = sel && byId.has(sel.id) ? sel.id : 'ModernMath'; select(keep); }
+}
+function node(id){ if(byId.has(id)) return byId.get(id); if(forms.has(id)) return byId.get(id.slice(0,2) + '-XX'); if(entries.has(id) && scope === 'all') return byId.get(entries.get(id).primary); return null; }
 function inFocus(n){ for(let p = n; p; p = p.parent) if(p === focus) return true; return false; }
-function geom(n){ // angles and radii relative to the focus
-  const a0 = focus.x0, span = focus.x1 - focus.x0, d0 = focus.depth;
-  const k = 2*Math.PI/span, x0 = (n.x0-a0)*k, x1 = (n.x1-a0)*k;
-  const ring = (R - rIn)/(3 - d0 || 1), r0 = rIn + (n.depth-d0-1)*ring, r1 = r0 + ring;
-  return {x0, x1, r0, r1};
+function geom(n){
+  const a0 = focus.x0, k = 2*Math.PI/(focus.x1 - focus.x0), x0 = (n.x0 - a0)*k, x1 = (n.x1 - a0)*k;
+  const ring = (R - rIn)/(depthMax - focus.depth || 1), r0 = rIn + (n.depth - focus.depth - 1)*ring;
+  return {x0, x1, r0, r1: r0 + ring};
 }
+function arc(ctx, g){ ctx.beginPath(); ctx.arc(0,0,g.r1,g.x0-Math.PI/2,g.x1-Math.PI/2); ctx.arc(0,0,g.r0,g.x1-Math.PI/2,g.x0-Math.PI/2,true); ctx.closePath(); }
 function draw(){
   if(!root) return;
   const ctx = cv.getContext('2d'), dpr = devicePixelRatio || 1;
   cv.width = W*dpr; cv.height = W*dpr; ctx.setTransform(dpr,0,0,dpr,W/2*dpr,W/2*dpr); ctx.clearRect(-W/2,-W/2,W,W);
   const bg = css('--bg'), ink = css('--ink'), dark = d3.hsl(bg).l < .5;
-  const fill = n => { const c = d3.hsl(n.hue); c.l = dark ? .62 - (n.depth-1)*.12 : .5 + (n.depth-1)*.14; c.s *= .8; return c + ''; };
+  const fill = n => { const c = d3.hsl(n.hue); c.l = dark ? .62 - (n.depth-1)*.1 : .48 + (n.depth-1)*.11; c.s *= .8; return c + ''; };
   const desc = focus.descendants().filter(n => n !== focus);
   for(const n of desc){
     const g = geom(n); if(g.x1 - g.x0 < .0005 && n.depth > focus.depth + 1) continue;
-    ctx.beginPath(); ctx.arc(0,0,g.r1,g.x0-Math.PI/2,g.x1-Math.PI/2); ctx.arc(0,0,g.r0,g.x1-Math.PI/2,g.x0-Math.PI/2,true); ctx.closePath();
-    ctx.fillStyle = fill(n); ctx.globalAlpha = (sel && !inPath(n)) && mode === 'tree' ? .55 : 1; ctx.fill();
+    arc(ctx, g); ctx.fillStyle = fill(n); ctx.fill();
     if(g.x1 - g.x0 > .004 && g.r1 - g.r0 > 6){ ctx.lineWidth = .6; ctx.strokeStyle = bg; ctx.stroke(); }
   }
-  ctx.globalAlpha = 1;
-  if(sel && inFocus(sel) && sel !== focus){ const g = geom(sel); ctx.beginPath(); ctx.arc(0,0,g.r1,g.x0-Math.PI/2,g.x1-Math.PI/2); ctx.arc(0,0,g.r0,g.x1-Math.PI/2,g.x0-Math.PI/2,true); ctx.closePath(); ctx.lineWidth = 2.5; ctx.strokeStyle = css('--sel'); ctx.stroke(); }
+  if(scope === 'all'){ // a mark on each subject that has entries
+    ctx.fillStyle = ink;
+    const has = new Set([...entries.values()].map(e => e.primary));
+    for(const n of desc) if(n.depth === 3 && has.has(n.id)){ const g = geom(n), a = (g.x0+g.x1)/2 - Math.PI/2; ctx.beginPath(); ctx.arc(Math.cos(a)*(R+3), Math.sin(a)*(R+3), 2.6, 0, 2*Math.PI); ctx.fill(); }
+  }
+  if(sel && inFocus(sel) && sel !== focus){ arc(ctx, geom(sel)); ctx.lineWidth = 2.5; ctx.strokeStyle = css('--sel'); ctx.stroke(); }
   if(mode === 'xref') drawEdges(ctx);
   ctx.font = '600 12px system-ui,sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
-  for(const n of desc.filter(n => n.depth === focus.depth + 1)){
-    const g = geom(n), a = (g.x0+g.x1)/2, r = (g.r0+g.r1)/2, len = (g.x1-g.x0)*r; if(len < 34) continue;
+  for(const n of desc.filter(n => n.depth === focus.depth + 1 && n.depth < 4)){
+    const g = geom(n), a = (g.x0+g.x1)/2, r = (g.r0+g.r1)/2; if((g.x1-g.x0)*r < 34) continue;
     const label = n.id.replace(/(-XX|xx)$/,''); ctx.save(); ctx.rotate(a); ctx.translate(0,-r); ctx.rotate(a > Math.PI ? Math.PI/2 : -Math.PI/2);
     ctx.lineWidth = 3; ctx.strokeStyle = bg; ctx.strokeText(label,0,0); ctx.fillStyle = ink; ctx.fillText(label,0,0); ctx.restore();
   }
-  ctx.fillStyle = ink; ctx.font = '800 15px sans-serif'; ctx.lineWidth = 4; ctx.strokeStyle = bg;
+  ctx.fillStyle = ink; ctx.font = '800 15px system-ui,sans-serif'; ctx.lineWidth = 4; ctx.strokeStyle = bg;
   const ct = focus === root ? 'ModernMath' : focus.id; ctx.strokeText(ct,0,0); ctx.fillText(ct,0,0);
-  if(focus !== root){ ctx.font = '12px sans-serif'; ctx.fillStyle = css('--mute'); ctx.fillText('click to go up',0,18); }
+  if(focus !== root){ ctx.font = '12px system-ui,sans-serif'; ctx.fillStyle = css('--mute'); ctx.fillText('click to go up',0,18); }
 }
-function inPath(n){ for(let p = sel; p; p = p.parent) if(p === n) return true; for(let p = n; p; p = p.parent) if(p === sel) return true; return false; }
 function point(n, rr){ const g = geom(n), a = (g.x0+g.x1)/2 - Math.PI/2; return [Math.cos(a)*rr, Math.sin(a)*rr]; }
+function inSub(n, top){ for(let p = n; p; p = p.parent) if(p === top) return true; return false; }
 function drawEdges(ctx){
-  const cols = [css('--also'), css('--mainly'), css('--for')], line = d3.line().curve(d3.curveBundle.beta(.85)).context(ctx);
-  const radius = n => n === focus ? 0 : rIn*(.25 + .25*(n.depth - focus.depth - 1)) ;
+  const cols = [css('--also'), css('--mainly'), css('--for'), css('--sec')], line = d3.line().curve(d3.curveBundle.beta(.85)).context(ctx);
+  const radius = n => n === focus ? 0 : rIn*(.2 + .2*(n.depth - focus.depth - 1));
   const route = (a, b) => { const pa = a.ancestors(), pb = b.ancestors(), common = pa.find(x => pb.includes(x));
     const up = pa.slice(0, pa.indexOf(common)+1), down = pb.slice(0, pb.indexOf(common)).reverse();
-    return up.concat(down).filter(n => inFocus(n)).map((n,i,arr) => n === a || n === b ? point(n, rIn*.98) : point(n, radius(n))); };
-  const focusSel = sel && inFocus(sel) ? sel : null;
-  for(const pass of [0,1]){
-    for(const e of edges){
-      const a = node(e.s), b = node(e.t); if(!a || !b || !inFocus(a) || !inFocus(b) || a === b) continue;
-      const mine = focusSel && (inSub(a, focusSel) || inSub(b, focusSel)); if((pass === 1) !== !!mine) continue;
-      ctx.beginPath(); line(route(a, b)); ctx.strokeStyle = cols[e.ty];
-      ctx.globalAlpha = pass ? .9 : (focusSel ? .07 : .22); ctx.lineWidth = pass ? 1.6 : .7; ctx.stroke();
-    }
+    return up.concat(down).filter(inFocus).map(n => n === a || n === b ? point(n, rIn*.98) : point(n, radius(n))); };
+  const fs = sel && inFocus(sel) ? sel : null;
+  for(const pass of [0,1]) for(const e of edges){
+    if(scope === 'all' && e.ty === 3) continue;
+    const a = node(e.s), b = node(e.t); if(!a || !b || !inFocus(a) || !inFocus(b) || a === b) continue;
+    const mine = fs && (inSub(a, fs) || inSub(b, fs)); if((pass === 1) !== !!mine) continue;
+    ctx.beginPath(); line(route(a, b)); ctx.strokeStyle = cols[e.ty];
+    ctx.globalAlpha = pass ? .9 : (fs ? .07 : .22); ctx.lineWidth = pass ? 1.6 : .7; ctx.stroke();
   }
   ctx.globalAlpha = 1;
 }
-function inSub(n, top){ for(let p = n; p; p = p.parent) if(p === top) return true; return false; }
-
 function hit(ev){
   const r = cv.getBoundingClientRect(), x = ev.clientX - r.left - W/2, y = ev.clientY - r.top - W/2, d = Math.hypot(x,y);
-  if(d < rIn) return {centre:true};
+  if(d < rIn) return {centre:true}; if(d > R) return null;
   let a = Math.atan2(y,x) + Math.PI/2; if(a < 0) a += 2*Math.PI;
-  const a0 = focus.x0 + a/(2*Math.PI)*(focus.x1-focus.x0), ring = (R-rIn)/(3-focus.depth || 1), depth = focus.depth + 1 + Math.floor((d-rIn)/ring);
-  if(d > R) return null;
+  const a0 = focus.x0 + a/(2*Math.PI)*(focus.x1-focus.x0), ring = (R-rIn)/(depthMax-focus.depth || 1), depth = focus.depth + 1 + Math.floor((d-rIn)/ring);
   let n = focus; while(n.depth < depth && n.children){ n = n.children.find(c => c.x0 <= a0 && a0 < c.x1); if(!n) return null; }
   return {n};
 }
-cv.addEventListener('mousemove', ev => { if(!root) return; const h = hit(ev); const n = h && h.n;
+const nameOf = id => id === 'ModernMath' ? 'ModernMath' : entries.has(id) ? entries.get(id).title : `${id} ${untex(title.get(id) || '')}`;
+cv.addEventListener('mousemove', ev => { if(!root) return; const h = hit(ev), n = h && h.n;
   if(!n){ tip.style.display = 'none'; return; }
-  const fr = fig.getBoundingClientRect(); tip.innerHTML = `<b>${esc(n.id)}</b> ${esc(untex(n.data.title))}`; tip.style.display = 'block';
+  const fr = fig.getBoundingClientRect(); tip.textContent = nameOf(n.id); tip.style.display = 'block';
   tip.style.left = Math.min(ev.clientX - fr.left + 12, fr.width - 290) + 'px'; tip.style.top = (ev.clientY - fr.top + 12) + 'px'; });
 cv.addEventListener('mouseleave', () => tip.style.display = 'none');
 cv.addEventListener('click', ev => { if(!root) return; const h = hit(ev); if(!h) return;
   if(h.centre){ if(focus.parent){ focus = focus.parent; select(focus.id); } return; }
-  const n = h.n; if(n.children && n.depth <= 2 && n !== focus){ focus = n.depth === 3 ? n.parent : n; }
-  select(n.id); });
+  const n = h.n; if(n.children && n.depth <= 2 && n !== focus) focus = n; select(n.id); });
 
+function focusFor(n){ return n.depth >= 3 ? n.parent.parent : n.depth === 2 ? n.parent : root; }
 function select(id, push = true){
-  const n = byId.get(id); if(!n) return; const t = n.form ? n.area : n; sel = t;
-  if(!inFocus(t)) focus = t.depth === 3 ? t.parent : t.depth === 2 ? t : root;
-  if(push) history.replaceState(null, '', '#class=' + encodeURIComponent(id));
-  renderCard(n); draw();
+  if(entries.has(id) && scope === 'all') setScope('mm', false);
+  if(!byId.has(id) && !forms.has(id) && title.has(id)) setScope('all', false);
+  const n = byId.get(id) || node(id); if(!n) return; sel = n;
+  if(!inFocus(n)) focus = focusFor(n);
+  if(push) history.replaceState(null, '', '#' + (entries.has(id) ? 'entry=' : 'class=') + encodeURIComponent(id));
+  renderCard(id); draw();
 }
-function link(id, extra = ''){ const n = byId.get(id); const title = n ? (n.form ? n.title : n.data ? n.data.title : n.title) : id;
-  return `<a href="#class=${esc(id)}" data-id="${esc(id)}"><span class="code">${esc(id)}</span><span>${esc(untex(title))}</span>${extra}</a>`; }
-function renderCard(n){
-  const t = n.form ? null : n, title = n.form ? n.title : n.data.title;
-  const crumbs = t ? t.ancestors().reverse().map(a => `<a href="#class=${esc(a.id)}" data-id="${esc(a.id)}">${esc(a.id === 'ModernMath' ? 'ModernMath' : a.id)}</a>`).join('') : '';
-  const kind = n.form ? 'Form (hyphen class), outside the tree' : `${kindName[t.depth]}, rank ${t.depth}` + (t.children ? `, ${t.children.length} ${t.depth === 0 ? 'areas' : t.depth === 1 ? 'sub-areas' : 'subjects'}` : '');
-  const note = D.notes[n.id];
-  const out = edges.filter(e => e.s === n.id), inc = edges.filter(e => e.t === n.id);
-  const why = e => `<span class="why"><span class="t${e.ty}">${esc(D.types[e.ty])}</span>${e.scope ? ' — for ' + esc(untex(e.scope)) : ''}${e.qual && e.qual !== 'also' ? ' (' + esc(e.qual) + ')' : ''}</span>`;
-  card.innerHTML = `<div class="crumbs">${crumbs}</div>
-    <h2><span class="code">${esc(n.id === 'ModernMath' ? '' : n.id)}</span> ${esc(untex(title))}</h2><p class="kind">${esc(kind)}</p>
-    <p class="open"><a href="${n.id === 'ModernMath' ? '/' : '/msc/' + encodeURIComponent(n.id) + '/'}">${n.id === 'ModernMath' ? 'Go to the home page of ModernMath' : 'Open the page of ' + esc(n.id)} →</a></p>
-    ${note ? `<p class="note">${esc(untex(note))}</p>` : ''}
-    ${t && t.children ? `<h3>${t.depth === 0 ? 'Areas' : t.depth === 1 ? 'Sub-areas' : 'Subjects'}</h3><ul class="list kids">${t.children.map(c => `<li>${link(c.id)}</li>`).join('')}</ul>` : ''}
-    ${t && t.depth === 3 ? `<h3>Entries of ModernMath</h3><p class="kind">None classified here yet.</p>` : ''}
-    <h3>Points to (${out.length})</h3>${out.length ? `<ul class="list">${out.map(e => `<li>${link(e.t, why(e))}</li>`).join('')}</ul>` : '<p class="kind">No cross-references from this class.</p>'}
-    <h3>Pointed to by (${inc.length})</h3>${inc.length ? `<ul class="list">${inc.map(e => `<li>${link(e.s, why(e))}</li>`).join('')}</ul>` : '<p class="kind">No class points here.</p>'}`;
+function link(id, extra = ''){
+  const e = entries.get(id);
+  return `<a href="#${e ? 'entry' : 'class'}=${esc(id)}" data-id="${esc(id)}"><span class="code${e ? ' ent' : ''}">${e ? 'Entry' : esc(id)}</span><span>${esc(e ? e.title : untex(title.get(id) || ''))}${extra}</span></a>`;
+}
+const TYPES = ['see also','see mainly','for … see','secondary code'];
+const why = e => `<span class="why"><span class="t${e.ty}">${TYPES[e.ty]}</span>${e.scope ? ' for ' + esc(untex(e.scope)) : ''}${e.qual && e.qual !== 'also' ? ' (' + esc(e.qual) + ')' : ''}</span>`;
+function renderCard(id){
+  const e = entries.get(id), n = byId.get(id), form = forms.has(id);
+  const path = e ? byId.get(e.stem) || byId.get(e.primary) : n;
+  const anc = path ? path.ancestors().reverse() : [];
+  const crumbs = anc.filter(a => a.id !== id).map(a => `<a href="#class=${esc(a.id)}" data-id="${esc(a.id)}">${esc(a.id)}</a>`).join('');
+  let head, kind, open, body = '';
+  if(e){
+    head = esc(e.title); kind = `Entry, rank 4, in ${esc(e.part)}`;
+    open = `<a href="${esc(e.url)}">Open the entry →</a>`;
+    body += `<h3>Primary code</h3><ul class="list"><li>${link(e.primary)}</li></ul>`;
+    body += `<h3>Secondary codes (${e.secondary.length})</h3>` + (e.secondary.length ? `<ul class="list">${e.secondary.map(c => `<li>${link(c)}</li>`).join('')}</ul>` : '<p class="kind">None.</p>');
+  } else {
+    const t = form ? null : n, depth = t ? t.depth : null, isRoot = id === 'ModernMath';
+    head = isRoot ? 'ModernMath' : `<span class="code">${esc(id)}</span> ${esc(untex(title.get(id)))}`;
+    kind = form ? 'Hyphen class, outside the tree' : `${KIND[depth]}, rank ${depth}` + (t.children ? `, ${plural(t.children.length, KIDS[depth].replace(/ies$/,'y').replace(/s$/,''), KIDS[depth])}` : '');
+    open = isRoot ? '<a href="/">Go to the home page of ModernMath →</a>' : `<a href="/msc/${encodeURIComponent(id)}/">Open the page of ${esc(id)} →</a>`;
+    const note = D.notes[id]; if(note) body += `<p class="note">${esc(untex(note))}</p>`;
+    if(t && t.children) body += `<h3>${KIDS[depth][0].toUpperCase() + KIDS[depth].slice(1)}</h3><ul class="list kids">${t.children.map(c => `<li>${link(c.id)}</li>`).join('')}</ul>`;
+    else if(depth === 3) body += '<h3>Entries</h3><p class="kind">No entry of ModernMath is placed under this subject.</p>';
+    const sec = edges.filter(x => x.ty === 3 && x.t === id);
+    if(sec.length) body += `<h3>Entries with ${esc(id)} as a secondary code (${sec.length})</h3><ul class="list">${sec.map(x => `<li>${link(x.s)}</li>`).join('')}</ul>`;
+    const out = edges.filter(x => x.ty < 3 && x.s === id), inc = edges.filter(x => x.ty < 3 && x.t === id);
+    if(!isRoot) body += `<h3>Points to (${out.length})</h3>` + (out.length ? `<ul class="list">${out.map(x => `<li>${link(x.t, why(x))}</li>`).join('')}</ul>` : '<p class="kind">No cross-reference from this class.</p>');
+    if(!isRoot) body += `<h3>Pointed to by (${inc.length})</h3>` + (inc.length ? `<ul class="list">${inc.map(x => `<li>${link(x.s, why(x))}</li>`).join('')}</ul>` : '<p class="kind">No class points here.</p>');
+  }
+  card.innerHTML = `<div class="crumbs">${crumbs}</div><h2>${head}</h2><p class="kind">${kind}</p><p class="open">${open}</p>${body}`;
 }
 document.addEventListener('click', ev => { const a = ev.target.closest('a[data-id]'); if(!a) return; ev.preventDefault(); const id = a.dataset.id;
-  const n = byId.get(id); if(n && !n.form && n.depth > 0 && n.depth < 3) focus = n; else if(n && !n.form && n.depth === 3) focus = n.parent; else if(id === 'ModernMath') focus = root;
+  const n = byId.get(id); focus = n ? focusFor(n) : focus; if(n && n.children && n.depth <= 2) focus = n;
   select(id); hits.innerHTML = ''; });
 q.addEventListener('input', () => { if(!D) return; const s = q.value.trim().toLowerCase(); if(s.length < 2){ hits.innerHTML = ''; return; }
   const words = s.split(/\s+/), found = [];
-  for(const [id, title] of D.nodes){ const hay = (id + ' ' + untex(title)).toLowerCase(); if(words.every(w => hay.includes(w))) found.push(id); if(found.length > 40) break; }
-  hits.innerHTML = found.length ? found.map(id => `<li>${link(id)}</li>`).join('') : '<li class="kind" style="padding:6px 2px">No class matches.</li>'; });
-for(const [b, m] of [['mTree','tree'],['mXref','xref']]) document.getElementById(b).addEventListener('click', () => { mode = m;
-  document.getElementById('mTree').setAttribute('aria-pressed', m === 'tree'); document.getElementById('mXref').setAttribute('aria-pressed', m === 'xref');
-  document.getElementById('key').style.visibility = m === 'xref' ? 'visible' : 'hidden'; draw(); });
-window.addEventListener('hashchange', () => { const h = fromHash(); if(byId.has(h) && (!sel || sel.id !== h)) select(h, false); });
-function resize(){ W = Math.floor(fig.clientWidth); R = W/2 - 6; rIn = R*.52; draw(); }
+  for(const e of entries.values()){ const hay = e.title.toLowerCase() + ' ' + e.part.toLowerCase(); if(words.every(w => hay.includes(w))) found.push(e.stem); if(found.length > 15) break; }
+  for(const [id, t] of D.nodes){ const hay = (id + ' ' + untex(t)).toLowerCase(); if(words.every(w => hay.includes(w))) found.push(id); if(found.length > 40) break; }
+  hits.innerHTML = found.length ? found.map(id => `<li>${link(id)}</li>`).join('') : '<li class="kind" style="padding:6px 2px">Nothing matches.</li>'; });
+$('sMM').addEventListener('click', () => setScope('mm'));
+$('sAll').addEventListener('click', () => setScope('all'));
+for(const [b, m] of [['mTree','tree'],['mXref','xref']]) $(b).addEventListener('click', () => { mode = m;
+  $('mTree').setAttribute('aria-pressed', m === 'tree'); $('mXref').setAttribute('aria-pressed', m === 'xref');
+  $('key').style.visibility = m === 'xref' ? 'visible' : 'hidden'; draw(); });
+window.addEventListener('hashchange', () => { const h = fromHash(); if(title.has(h) && (!sel || sel.id !== h)) select(h, false); });
+function resize(){ W = Math.floor(fig.clientWidth); R = W/2 - 8; rIn = R*.46; draw(); }
 const ro = new ResizeObserver(resize); ro.observe(fig);
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change', draw);
 new MutationObserver(draw).observe(document.documentElement, {attributes:true, attributeFilter:['data-theme']});
-load().catch(e => { const l = document.getElementById('load'); if(l) l.textContent = 'Could not load the MSC2020 data.'; console.error(e); });
+load().catch(err => { const l = $('load'); if(l) l.textContent = 'Could not load the tree.'; console.error(err); });
 }
 </script>
 </body>

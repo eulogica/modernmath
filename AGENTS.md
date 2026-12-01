@@ -94,6 +94,10 @@ cross-references of MSC2020 ("[See also ...]", "{For ..., see ...}") are the edg
 of a second graph, the cross-reference graph: the tree with these edges added.
 `msc/MSC_2020.csv` is the official file, kept byte for byte; never edit it. Its
 letters lost to the Latin-1 encoding are restored in `msc/encoding-fixes.tsv`.
+The entries are the nodes of rank 4: **every entry has a line in
+`msc/entries.tsv`**, with the MSC2020 subject it is placed under (primary) and its
+other subjects (secondary); the build fails on a new entry without one, so add it
+with the entry. Choose the codes as for a paper, from the official list.
 `python3 msc/tools/msc.py build` writes the database (SQLite and JSON), and the
 workflow runs `msc/tools/pages.py`, which writes a page for every class at
 /msc/<code>/ (its children, its cross-references) and the interactive tree and

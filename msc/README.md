@@ -2,7 +2,7 @@
 
 ModernMath is organised as a tree. Its root, of rank 0, is the home page of
 ModernMath; the nodes of ranks 1 to 3 are the classes of the Mathematics Subject
-Classification, MSC2020:
+Classification, MSC2020, and those of rank 4 its entries:
 
 | Rank | Node | MSC2020 class | Example |
 |---|---|---|---|
@@ -10,6 +10,13 @@ Classification, MSC2020:
 | 1 | area | two digits | `46-XX` Functional analysis |
 | 2 | sub-area | three characters | `46Bxx` Normed linear spaces and Banach spaces; Banach lattices |
 | 3 | subject | five characters | `46B20` Geometry and structure of normed linear spaces |
+| 4 | entry | | Uniform convexity and uniform smoothness, under `46B20` |
+
+The entries of ModernMath are the nodes of rank 4. `entries.tsv` gives, for every
+entry, the subject of its primary MSC2020 code, under which it is placed, and its
+secondary codes, which are edges of the cross-reference graph (type `secondary
+code`). Every entry has exactly one line there: `tools/msc.py check` fails on an
+entry with no line, a line for no entry, or a code that is not a subject.
 
 The hyphen classes (`46-01` Introductory exposition, `46-02` Research exposition,
 ...) say what kind of work something is, not what it is about. The database keeps
@@ -32,6 +39,7 @@ other sections]", gives no edge.
   `.gitattributes`). SHA-256
   `f7c889354c202551fe01f89bad2ae95ccadec4c57ac1f6f9de38bbd658d3c78c`. It has 63
   areas, 534 sub-areas, 5,503 subjects and 503 hyphen classes.
+* `entries.tsv`: the MSC2020 codes of the entries (above).
 * `encoding-fixes.tsv`: the letters that the file's Latin-1 encoding lost, written
   as `?` (Łukasiewicz, Kreĭn, Erdős, Čech, ...): 12 classes, each in its text and
   its description. The restored letters come from MSC2020-SKOS
@@ -63,10 +71,14 @@ the pages of the tree into the site:
 * `/msc/<code>/` for every class (and every hyphen class, which cross-references can
   point to): its place in the tree, **all its children**, its note, the
   cross-references from it and to it, and a drawing of its neighbourhood in the
-  cross-reference graph. A subject's children are the entries of ModernMath
-  classified under it (rank 4), once each entry has its MSC2020 code.
+  cross-reference graph. A subject's children are the entries of ModernMath placed
+  under it (rank 4); its page also lists the entries that have it as a secondary
+  code.
 * `/msc/`, the interactive tree and cross-reference graph (`tools/viewer.html`,
-  styled by `tools/msc.css`); `/msc/#class=46B20` opens it at a class.
+  styled by `tools/msc.css`): "ModernMath" shows the classes that the entries are
+  placed under or name, with the entries as the outer ring, and "All of MSC2020"
+  every class. `/msc/#class=46B20` opens it at a class, and
+  `/msc/#entry=banach-spaces/16-uniform-convexity` at an entry.
 * `/msc/data/`: `msc.sqlite`, `msc-tree.json`, `msc-crossref.json`, and `msc.json`,
   which the interactive page reads.
 

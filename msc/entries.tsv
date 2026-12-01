@@ -1,0 +1,167 @@
+# The entries of ModernMath in its tree (rank 4): for each entry, by its stem (its path
+# under latex/entries/ without .tex), the MSC2020 subject it is placed under (primary),
+# its other subjects (secondary, separated by spaces; cross-references in the graph),
+# and a note on the choice. Every entry has exactly one line, in document order;
+# msc/tools/msc.py check fails otherwise. Codes are five-character subjects of MSC2020.
+stem	primary	secondary	note
+category-theory/01-categories	18A05	18A20	
+category-theory/02-functors	18A22	18A05	
+category-theory/03-natural-transformations	18A23	18A25	
+category-theory/04-equivalences	18A22	18A05	equivalence = full, faithful, essentially surjective
+category-theory/05-yoneda-lemma	18A40	18A25	representability as a universal construction
+category-theory/06-limits	18A30		
+category-theory/07-constructing-limits	18A35	18A30 18A25	
+category-theory/08-adjunctions	18A40		
+category-theory/09-adjoint-functor-theorems	18A40	18A35	
+category-theory/10-monads	18C15	18C20	
+category-theory/11-abelian-categories	18E10	18E05 18E20	Freyd–Mitchell under embedding theorems
+category-theory/12-exact-categories	18E05	18G25 18E20	MSC has no code for Quillen exact categories
+category-theory/13-quasi-abelian-categories	18E05	18E10	MSC has no code for quasi-abelian categories; the left heart is abelian
+category-theory/14-regular-categories	18E08	18E13	
+category-theory/15-sheaves-on-spaces	18F20	54B40	
+category-theory/16-sheafification	18F20	54B40 18A40	
+category-theory/17-sites	18F10	18F20	
+category-theory/18-grothendieck-toposes	18F10	18B25	
+noncommutative-algebra/01-semisimple-modules	16D60		
+noncommutative-algebra/02-wedderburn-artin	16D60	16P20 16S50	semisimple Artinian rings sit in 16D60 and 16P20
+noncommutative-algebra/03-jacobson-radical	16N20		
+noncommutative-algebra/04-hopkins-levitzki	16P20	16P40 16N20	
+noncommutative-algebra/05-maschke	16S34	16D60	
+noncommutative-algebra/06-primitive-rings	16N60	16D60	
+noncommutative-algebra/07-density-theorem	16D60	16N60	MSC puts primitive rings in 16D60
+noncommutative-algebra/08-division-rings	16K40	16K20 12E15	
+noncommutative-algebra/09-maximal-subfields	16K20	16K50	
+noncommutative-algebra/10-central-simple-algebras	16K50	16K20	
+noncommutative-algebra/11-ore-localisation	16U20	16S85	
+noncommutative-algebra/12-goldie	16P60	16U20	
+noncommutative-algebra/13-regular-rings	16E50		
+noncommutative-algebra/14-principal-right-ideals	16E50	06C20	coordinatisation of continuous geometries
+noncommutative-algebra/15-unit-regular	16E50	16U60	
+noncommutative-algebra/16-near-rings	16Y30		
+noncommutative-algebra/17-near-ring-modules	16Y30		
+noncommutative-algebra/18-dg-near-rings	16Y30		
+noncommutative-algebra/19-semirings	16Y60		
+noncommutative-algebra/20-semiring-ideals	16Y60		
+ordered-algebra/01-partially-ordered-groups	06F15	20F60	
+ordered-algebra/02-bi-orderable-groups	06F15	20F60	
+ordered-algebra/03-archimedean-groups	06F15	06F20	Hölder: Archimedean groups are abelian
+ordered-algebra/04-convex-subgroups	06F15	06F20 20F60	Hahn's embedding theorem is for ordered abelian groups
+ordered-algebra/05-lattice-ordered-groups	06F15	06F20	
+ordered-algebra/06-left-orderable-groups	20F60	06F15	one-sided orders are group-theoretic in MSC
+ordered-algebra/07-orderability-criteria	20F60	20F05	one-relator groups
+ordered-algebra/08-dynamical-realisation	20F60	57S25	actions on the line
+ordered-algebra/09-conradian-orders	20F60	06F15	
+ordered-algebra/10-spaces-of-orders	20F60	06F30	
+ordered-algebra/11-group-rings	16S34	20F60 16K40	Malcev–Neumann division rings
+ordered-algebra/12-ordered-rings	06F25	13J25	
+ordered-algebra/13-ordered-fields	12J15	12D15	
+ordered-algebra/14-real-closed-fields	12D15	12J15 03C10	Tarski–Seidenberg under quantifier elimination
+ordered-algebra/15-lattice-ordered-rings	06F25	16W80	
+topological-algebra/01-topological-groups	22A05	54H11	
+topological-algebra/02-subgroups-quotients-products	22A05	54H11	
+topological-algebra/03-separation	22A05	54H11 54D10	
+topological-algebra/04-connectedness	22A05	54H11 54D05	
+topological-algebra/05-group-uniformities	22A05	54E15	
+topological-algebra/06-group-completions	22A05	54E15 54D35	
+topological-algebra/07-locally-compact-groups	22D05	28C10	
+topological-algebra/08-van-dantzig	22D05		
+topological-algebra/09-profinite-groups	20E18	22C05 12F10	
+topological-algebra/10-pontryagin-duality	22B05	43A40 22D35	
+topological-algebra/11-topological-rings	16W80	13J10 54H13	
+topological-algebra/12-topological-fields	12J10	12J05 12J20	
+topological-algebra/13-categories-abelian-groups	22B05	18E05 22D35	
+topological-algebra/14-left-heart-polish	18E10	03E15 22A05	judgement call: categorical or descriptive primary
+topological-algebra/15-exact-completion-polish	18E08	03E15 22A05	exact completion of a regular category
+polish-groups/01-polish-groups	22A05	54H11 03E15	
+polish-groups/02-subgroups-quotients	22A05	54H11 03E15	
+polish-groups/03-automatic-continuity	54H11	22A05 54E52	
+polish-groups/04-universal-groups	22A05	54H11 22F50	
+polish-groups/05-non-archimedean	22A05	20B07 03E15	closed subgroups of S∞
+polish-groups/06-automorphism-groups	20B27	03C15 22F50	
+polish-groups/07-tsi-groups	22A05	54H11	
+polish-groups/08-cli-groups	22A05	54H11 03E15	
+polish-groups/09-locally-compact	22D05	28C10	
+polish-groups/10-abelian	22A05	20K45 54H11	
+polish-groups/11-polish-group-actions	03E15	54H15 22F05	
+borel-complexity/01-polish-spaces	54E50	54E52 03E15	
+borel-complexity/02-standard-borel-spaces	03E15	28A05 54H05	
+borel-complexity/03-analytic-sets	03E15	54H05 28A05	
+borel-complexity/04-borel-hierarchy	03E15	54H05	
+borel-complexity/05-wadge	03E15	03E60 54H05	
+borel-complexity/06-polish-group-actions	03E15	54H15 22F05	
+borel-complexity/07-borel-reducibility	03E15	54H05	
+borel-complexity/08-dichotomies	03E15		
+borel-complexity/09-countable-borel	03E15	37A20	
+borel-complexity/10-orbit-equivalence-relations	03E15	54H15 54H11	
+borel-complexity/11-countable-structures	03E15	03C15	
+borel-complexity/12-turbulence	03E15	54H15 54H11	
+borel-complexity/13-benchmarks	03E15		
+borel-complexity/14-polish-subgroups	03E15	22A05 54H05	
+borel-complexity/15-complexity-classes	03E15	54H05 22A05	
+borel-complexity/16-operator-ranges	03E15	47A05 46A04	ranges of operators; Fréchet subspaces
+borel-complexity/17-proofs-polish-subgroups	03E15	22A05	
+borel-complexity/18-proofs-complexity	03E15	54H05	
+borel-complexity/19-proofs-coset-maps	03E15	22A05	
+borel-complexity/20-proofs-existence	03E15		
+borel-complexity/21-proofs-frechet-banach	03E15	47A05 46A04	
+borel-complexity/22-proofs-operator-ranges	03E15	47A05	
+banach-spaces/01-normed-spaces	46B03	47B01	
+banach-spaces/02-classical-spaces	46B25	46E30 46E15	
+banach-spaces/03-finite-dimension	46B20		
+banach-spaces/04-hilbert-spaces	46C05		
+banach-spaces/05-hahn-banach	46A22	46B10 46A20	
+banach-spaces/06-baire-principles	46A30	46A08	uniform boundedness under barrelled spaces
+banach-spaces/07-duality	46B10	47A05 46E30	
+banach-spaces/08-weak-topologies	46B10	46A20 46B50	
+banach-spaces/09-reflexivity	46B10	46B50	
+banach-spaces/10-separability	46B20	46B04	universal separable spaces (isometric)
+banach-spaces/11-extreme-points	46A55	46B20	the Krein–Milman theorem, not the Krein–Milman property (46B22)
+banach-spaces/12-schauder-bases	46B15	46B28	
+banach-spaces/13-unconditional-bases	46B15	46B03	
+banach-spaces/14-classical-sequence-spaces	46B45	46B25 46B03	
+banach-spaces/15-subspace-structure	46B03	46B20 46B15	
+banach-spaces/16-uniform-convexity	46B20	46B10	
+banach-spaces/17-superreflexivity	46B07	46B10 46B20	finite representability is local theory
+banach-spaces/18-wcg-wld	46B26	46B50 54D30	
+banach-spaces/19-asplund-rnp	46B22	46G05 46B10	
+banach-spaces/20-banach-descriptive	46B20	03E15 54H05	judgement call: Banach or descriptive primary
+c-star-algebras/01-banach-algebras	46H05	46J05 47A10	
+c-star-algebras/02-cstar-algebras	46L05		
+c-star-algebras/03-commutative	46L05	46J10 47A60	
+c-star-algebras/04-positivity	46L05		
+c-star-algebras/05-ideals	46L05	46H10	
+c-star-algebras/06-von-neumann	46L10	46L05	
+c-star-algebras/07-representations	46L05		
+c-star-algebras/08-states	46L30	46L05	
+c-star-algebras/09-compact-operators	46L05	47B07	
+c-star-algebras/10-af-algebras	46L35	46L05 19K14	Elliott's classification, dimension groups
+c-star-algebras/11-multipliers-extensions	46L05	19K33	
+c-star-algebras/12-completely-positive	46L07	46L05	
+c-star-algebras/13-tensor-products	46L06	46L05	
+c-star-algebras/14-cuntz-algebras	46L05	46L35	
+topological-dynamics/01-flows	37B05	54H15	
+topological-dynamics/02-minimal-flows	37B05		
+topological-dynamics/03-greatest-ambit	37B05	54D35 54E15	Samuel compactification, RUC functions
+topological-dynamics/04-universal-minimal-flow	37B05	22A05	
+topological-dynamics/05-extreme-amenability	37B05	43A07	
+topological-dynamics/06-veech	37B05	22D05	
+topological-dynamics/07-gromov-milman	37B05	43A07 22A05	
+topological-dynamics/08-pestov	37B05	43A07 05D10	
+topological-dynamics/09-glasner-weiss	37B05	20B27 05D10	
+topological-dynamics/10-kpt	37B05	05D10 03C15 43A07	
+topological-dynamics/11-metrizable-umf	37B05	22A05 03C15	
+topological-dynamics/12-kpt-umf	37B05	05D10 03C15	
+topological-dynamics/13-maximal-chains	37B05	54B20	
+topological-dynamics/14-zero-dimensional	37B05	57S05	
+topological-dynamics/15-continua	37B05	54F15 57S05	
+topological-dynamics/16-semigroup	37B05	22A15	enveloping semigroup
+topological-dynamics/17-discrete-groups	37B05	54D35	
+topological-dynamics/18-ea-catalogue	37B05	43A07 22A05	
+topological-dynamics/19-maps-and-transformations	37B05	37A15 22A05	
+topological-dynamics/20-operator-algebras	37B05	46L40 43A07	
+topological-dynamics/21-inductive-limits	37B05	22E65 22C05	
+topological-dynamics/22-proofs-maps-and-transformations	37B05	37A15	
+topological-dynamics/23-proofs-cuntz	37B05	46L40 46L05	
+topological-dynamics/24-proofs-stable-kirchberg	37B05	46L40 46L80	
+topological-dynamics/25-proofs-unital-kirchberg-af	37B05	46L40 46L35	
+topological-dynamics/26-proofs-inductive-limits	37B05	22E65 22C05	

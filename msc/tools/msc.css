@@ -49,3 +49,7 @@ figure.hood a:hover rect{stroke:var(--ink);stroke-width:2}
 figcaption{font-size:14px;color:var(--mute);margin-top:6px}
 footer{padding:12px max(4vw,16px) 28px;font-size:13px;color:var(--mute);max-width:1240px;margin:0 auto;border-top:1px solid var(--line)}
 @media(max-width:860px){.cols{grid-template-columns:minmax(0,1fr)}}
+.list li.has .n,.list .n.has{color:var(--ink);font-weight:600}
+.list .code.ent{color:var(--mute);font-weight:600}
+.list .ttl .why{display:block}
+p.sub{color:var(--mute);font-size:14px;margin:-4px 0 8px}
