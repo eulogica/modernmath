@@ -1,0 +1,70 @@
+# The tree of ModernMath: MSC2020
+
+ModernMath is organised as a tree. Its root, of rank 0, is the home page of
+ModernMath; the nodes of ranks 1 to 3 are the classes of the Mathematics Subject
+Classification, MSC2020:
+
+| Rank | Node | MSC2020 class | Example |
+|---|---|---|---|
+| 0 | root | | ModernMath |
+| 1 | area | two digits | `46-XX` Functional analysis |
+| 2 | sub-area | three characters | `46Bxx` Normed linear spaces and Banach spaces; Banach lattices |
+| 3 | subject | five characters | `46B20` Geometry and structure of normed linear spaces |
+
+The hyphen classes (`46-01` Introductory exposition, `46-02` Research exposition,
+...) say what kind of work something is, not what it is about. The database keeps
+them as *forms*, outside the tree.
+
+MSC2020 also points from one class to others, in notes after its title: "[See also
+46G10]", "[See mainly 22Fxx, and also 32M25]", "{For operator ergodic theory, see
+mainly 47A35}". These pointers are the edges of a second graph, the
+**cross-reference graph**: the tree with the cross-references added as edges. Each
+edge has a type, `see also`, `see mainly` or `for ... see`; for the last, its scope
+(the topic after "For"); a qualifier when the note has one (`also`, `mainly`,
+`especially`, `in particular`, `through`); and the clause of MSC2020 that gives
+it. A note without a code, such as "[See also the classification number -03 in the
+other sections]", gives no edge.
+
+## Files
+
+* `MSC_2020.csv`: the official file of MSC2020, from <https://msc2020.org/MSC_2020.csv>,
+  retrieved on 1 December 2026, kept byte for byte (Latin-1, CRLF; see
+  `.gitattributes`). SHA-256
+  `f7c889354c202551fe01f89bad2ae95ccadec4c57ac1f6f9de38bbd658d3c78c`. It has 63
+  areas, 534 sub-areas, 5,503 subjects and 503 hyphen classes.
+* `encoding-fixes.tsv`: the letters that the file's Latin-1 encoding lost, written
+  as `?` (Łukasiewicz, Kreĭn, Erdős, Čech, ...): 12 classes, each in its text and
+  its description. The restored letters come from MSC2020-SKOS
+  (<https://github.com/runnwerth/MSC2020_SKOS>), the Linked Open Data version of
+  MSC2020 (Arndt et al., arXiv:2107.13877).
+* `tools/msc.py`: reads both, checks them and builds the database (standard
+  library only).
+
+```sh
+python3 msc/tools/msc.py check            # check the data, print the counts
+python3 msc/tools/msc.py build [OUTDIR]   # msc.sqlite, msc-tree.json, msc-crossref.json
+```
+
+The output (default `msc/_build/`, not committed):
+
+* `msc.sqlite`: tables `node` (every class, with its rank, kind, title, parent and
+  the two columns of the official file), `tree_edge`, `crossref_edge` and `meta`;
+  views `tree_graph` and `crossref_graph` (the tree edges, then the
+  cross-references).
+* `msc-tree.json`: the tree, nested from the root.
+* `msc-crossref.json`: the nodes and edges of the cross-reference graph (tree edges
+  have type `tree`).
+
+## Updating
+
+If MR and zbMATH revise the file, download it again, put the new SHA-256 in
+`tools/msc.py` and here, and run `check`: it stops on a letter lost to the encoding
+that `encoding-fixes.tsv` does not restore, and on a fix that no longer applies.
+
+## Licence
+
+MSC2020 is © 2020 Mathematical Reviews and zbMATH, published under the Creative
+Commons licence CC BY-NC-SA 4.0
+(<https://creativecommons.org/licenses/by-nc-sa/4.0/>). The files in this folder,
+and the database built from them, are under the same licence, with this
+attribution.
