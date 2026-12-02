@@ -87,6 +87,12 @@ The root's page is the home page of ModernMath: the line `% areas-of-modernmath`
 and `latex/tools/postprocess.py` puts the same list under "The tree of ModernMath" on
 the front page of the LaTeX site.
 
+An entry's page is the entry itself, on both sites. Under its title, the build writes
+its place in the tree: the path from the root to the subject of its primary code,
+each class linked to its page at `/msc/<code>/`, then its secondary codes, and a link
+to the entry in the interactive page (`place_markdown` and `place_html` in
+`tools/pages.py`, called by `myst/tools/site_map.py` and `latex/tools/postprocess.py`).
+
 ## Updating
 
 If MR and zbMATH revise the file, download it again, put the new SHA-256 in

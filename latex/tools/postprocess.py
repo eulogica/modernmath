@@ -14,6 +14,9 @@ Adds, on top of plasTeX + plastexdepgraph:
     time, so it needs no WebAssembly in the browser);
   * links from every section page and tag page to its source files on GitHub
     (LaTeX and MyST twins), their history and the GitHub editor;
+  * under the title of every entry, its place in the tree of ModernMath: the path
+    from the root to the subject of its primary MSC2020 code, and its secondary
+    codes (msc/tools/pages.py);
   * extra navigation links and a small stylesheet;
   * the interactive proof tree of the whole encyclopaedia, written by
     proof_tree_page.py to proof-tree/index.html beside SITE_DIR (so at
@@ -79,6 +82,8 @@ div.content-wrapper.wide{max-width:none}
 nav.toc ul.extra-nav{margin-top:1.2em;padding-top:.8em;border-top:1px solid rgba(0,0,0,.12)}
 .source-links{font-size:.85em;color:#666;margin:.3em 0 1.2em}
 .source-links a{color:#2e4a6b}
+.msc-path{font-size:.9em;color:#4a5560;margin:.3em 0 .2em}
+.msc-path a{color:#2e4a6b}
 .tag-page .tree-note{font-size:.9em;color:#555;margin:.2em 0 .6em}
 .tag-page .graph-wrap{max-height:80vh}
 .graph-wrap svg a{text-decoration:none}
@@ -1386,6 +1391,27 @@ def main():
         print(f"areas of MSC2020, the children of the root, in {name} (the front matter)")
     else:
         print("no section 'The tree of ModernMath' in the front matter: areas of MSC2020 not listed")
+
+    # Each entry is a node of the tree (rank 4): under its title, its place in the
+    # tree, from the root down to the subject of its primary MSC2020 code.
+    tree = msc_pages.Tree()
+    first_section = {}
+    for label, it in items.items():
+        if it["kind"] == "Section" and label in locs:
+            path, line = locs[label]
+            stem = path[len("latex/entries/"):-len(".tex")]
+            if stem in tree.entries and (stem not in first_section or line < first_section[stem][1]):
+                first_section[stem] = (label, line)
+    placed = 0
+    for stem, (label, _) in first_section.items():
+        main_text = pages[items[label]["page"]].find("div", class_="main-text")
+        heading = main_text.find(["h1", "h2"]) if main_text else None
+        if not heading or main_text.find("p", class_="msc-path"):
+            continue
+        for node in reversed(frag(msc_pages.place_html(tree, stem))):
+            heading.insert_after(node)
+        placed += 1
+    print(f"place in the tree of ModernMath under the title of {placed} of {len(tree.entries)} entries")
 
     (SITE / "styles" / "encyclopaedia.css").write_text(CSS)
     for name, soup in pages.items():
