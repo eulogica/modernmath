@@ -91,6 +91,11 @@ nav.toc ul.extra-nav{margin-top:1.2em;padding-top:.8em;border-top:1px solid rgba
   padding:.3em .8em;margin:.3em 0 1.2em}
 .dep-links p{margin:.15em 0}.dep-links b{color:#2b3540;font-weight:600}
 .dep-links.proved-here{margin:.8em 0 1.4em}
+.proofs-section{font-size:.9em;color:#4a5560;margin:.2em 0 .6em}
+.proofs-section b,nav.toc .toc-proofs{display:inline-block;padding:0 .55em;border-radius:3px;
+  background:#5b4a8b;color:#fff;font:600 .78em/1.7 system-ui,sans-serif;letter-spacing:.04em;
+  text-transform:uppercase;margin-right:.5em}
+nav.toc .toc-proofs{font-size:.62em;margin:0 0 0 .5em;vertical-align:.15em}
 figure{margin:1.2em 0 1.4em}
 figure img{display:block;margin:0 auto}
 figure>.tag-badge{align-self:center;margin:.4em 0 0}
@@ -1329,6 +1334,32 @@ def main():
             '});')
         soup.body.append(script)
     print(f"folded {folded} proofs in the Proofs entries")
+
+    # The Proofs entries are proofs sections: a label under the title says so and
+    # names the sections whose results they prove, and the table of contents marks
+    # them. The MyST site labels them alike (myst/tools/site_map.py).
+    proof_pages = {page_of_file[stem] for stem in site_map.proof_entries(src) if stem in page_of_file}
+    for stem in sorted(site_map.proof_entries(src)):
+        soup = pages.get(page_of_file.get(stem))
+        main_text = soup.find("div", class_="main-text") if soup else None
+        heading = main_text.find(["h1", "h2"]) if main_text else None
+        if heading is None or main_text.find("p", class_="proofs-section"):
+            continue
+        targets = [f'<a href="{html.escape(items[t]["page"])}">Section&nbsp;{items[t]["num"]}</a>'
+                   for t in site_map.proofs_label_targets(src, stem) if t in items]
+        where = ""
+        if targets:
+            where = " of results stated in " + (", ".join(targets[:-1]) + " and " + targets[-1]
+                                                  if len(targets) > 1 else targets[0])
+        heading.insert_after(frag(f'<p class="proofs-section"><b>{site_map.PROOFS_LABEL}</b>'
+                                  f'This page holds full proofs{where}.</p>')[0])
+    marked = 0
+    for soup in pages.values():
+        for a in soup.select("nav.toc a[href]"):
+            if a["href"].split("#")[0] in proof_pages and not a.find("span", class_="toc-proofs"):
+                a.append(frag('<span class="toc-proofs">proofs</span>')[0])
+                marked += 1
+    print(f"labelled {len(proof_pages)} Proofs entries as proofs sections ({marked} table-of-contents links)")
 
     # Interactive figures: a figure fig:NAME is followed by the widget
     # myst/widgets/NAME.mjs when there is one, as on the MyST site (tools/site_map.py).

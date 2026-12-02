@@ -33,6 +33,14 @@
 /* At the top of each Proofs entry: the statements of other entries it proves. */
 .dep-links.proved-here { margin: 1rem 0 1.5rem; }
 
+/* The Proofs entries are proofs sections: under the title, a label says so
+   (tools/site_map.py), with the same chip as on the LaTeX site. */
+.proofs-section { font-size: 0.9rem; color: #4a5560; margin: 0.3rem 0 1rem; }
+.proofs-section strong { display: inline-block; padding: 0 0.55em; margin-right: 0.5em;
+  border-radius: 3px; background: #5b4a8b; color: #ffffff; font-size: 0.72rem;
+  font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; }
+.dark .proofs-section { color: #b8c0c8; }
+
 /* Figures (figures/*.svg, drawn by figures/make_figures.py) are dark ink on a
    transparent ground: invert them in dark mode, keeping the hues. */
 .enc-figure img { display: block; margin: 0 auto; }

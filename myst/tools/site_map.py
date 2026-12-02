@@ -69,6 +69,7 @@ FORMAL = formal.Formal()
 MARK = "% map-of-the-encyclopaedia"
 AREAS = "% areas-of-modernmath"
 PLACE = "% place-in-the-tree"
+PROOFS_MARK = "% proofs-section"
 DONE = "% statement-links"
 DIRECTIVE = re.compile(r"^:::\{prf:(\w+)\}(.*)$")
 FIGURE = re.compile(r"^:::\{figure\}")
@@ -412,6 +413,30 @@ def main():
         path.write_text("\n".join(lines))
         placed += 1
     print(f"Showed the place in the tree of ModernMath of {placed} entries")
+
+    # The Proofs entries are proofs sections: a label under the title (after the
+    # place in the tree) says so and names the sections whose results they prove, as
+    # on the LaTeX site (latex/tools/postprocess.py).
+    labelled = 0
+    proof_files = site_map.proof_entries(src)
+    for path in entries:
+        stem = layout.stem_of_myst(path)
+        lines = path.read_text().split("\n")
+        if stem not in proof_files or PROOFS_MARK in lines:
+            continue
+        k = next(i for i, line in enumerate(lines) if line.startswith("# ")) + 1
+        if PLACE in lines:
+            k = lines.index(PLACE) + 3
+        targets = [f"[](#{t.replace(':', '-', 1)})" for t in site_map.proofs_label_targets(src, stem)]
+        where = ""
+        if targets:
+            where = " of results stated in " + (", ".join(targets[:-1]) + " and " + targets[-1]
+                                                  if len(targets) > 1 else targets[0])
+        lines[k:k] = ["", PROOFS_MARK, ":::{div}", ":class: proofs-section", "",
+                      f"**{site_map.PROOFS_LABEL}** This page holds full proofs{where}.", ":::"]
+        path.write_text("\n".join(lines))
+        labelled += 1
+    print(f"Labelled {labelled} Proofs entries as proofs sections")
 
     titles = plain_titles([index] + intros + entries)
     if titles:

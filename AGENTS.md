@@ -242,6 +242,10 @@ changing them.
   and its proof use, what uses it, where its proof is when that is in another
   entry, its tag and its proof tree. On the LaTeX site `postprocess.py` adds
   the same block. Its style is in `myst/encyclopaedia.css`.
+* The Proofs entries are labelled as proofs sections on both sites: a chip
+  "Proofs section" under the title, with the sections whose results the entry
+  proves, and on the LaTeX site a mark in the table of contents
+  (`PROOFS_LABEL` and `proofs_label_targets()` in `latex/tools/site_map.py`).
 * In the Proofs entries, a proof that comes straight after its statement is
   folded (click "Proof" to open it), while the proofs placed elsewhere, such as
   those of an entry's main results, stay open. Each Proofs entry opens with the
