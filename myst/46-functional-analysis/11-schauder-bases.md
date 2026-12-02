@@ -5,7 +5,7 @@ A Schauder basis gives every vector a unique expansion as a norm-convergent
 series. Bases need not exist even in separable spaces, but basic sequences, the
 bases of closed subspaces, exist in every infinite-dimensional Banach space and
 are the basic tool for studying subspaces. Spaces with a Schauder basis also
-provide the coefficient spaces used in the part Borel complexity
+provide the coefficient spaces used in the entries on Borel complexity
 ({prf:ref}`def-cc-coefficient-space`).
 
 :::{prf:definition} Schauder basis

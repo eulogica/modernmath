@@ -7,8 +7,9 @@ topology is determined by the neighbourhoods of the identity, and three
 conditions on a filter characterise the filters that arise in this way. Groups
 in which the identity has a basis of normal subgroups, such as the profinite
 and $p$-adic topologies, are the first examples beyond the classical groups of
-analysis. Topological groups are not assumed to be Hausdorff in this part
-([](#sec-about-ta)); separation is the subject of
+analysis. Topological groups are not assumed to be Hausdorff in this entry
+and in the other entries on topological groups in general
+([](#sec-about-topological-groups)); separation is the subject of
 [](#sec-separation).
 
 :::{prf:definition} Topological group

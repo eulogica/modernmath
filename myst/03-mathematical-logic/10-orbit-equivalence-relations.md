@@ -1,7 +1,7 @@
 (sec-orbit-classes)=
 # Orbit equivalence relations and classes of groups
 
-The classes of Polish groups studied in the Polish groups part, such as the
+The classes of Polish groups studied in the entries on Polish groups, such as the
 TSI, the CLI and the locally compact groups ([](#sec-tsi),
 [](#sec-cli) and [](#sec-locally-compact)), are reflected in the orbit
 equivalence relations of their actions. Actions of locally compact groups

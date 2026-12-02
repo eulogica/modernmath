@@ -8,7 +8,7 @@ not in general; their least upper bound, the two-sided uniformity, governs
 completions ([](#sec-group-completions)), and their greatest lower
 bound, the Roelcke uniformity, gives compactifications of many large groups.
 The right uniformity is the one of the right uniformly continuous functions of
-the part on topological dynamics ({prf:ref}`def-ruc`).
+the entries on topological dynamics ({prf:ref}`def-ruc`).
 
 :::{prf:definition} Uniform structures
 :label: def-uniform-structure

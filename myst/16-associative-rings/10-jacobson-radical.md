@@ -69,9 +69,9 @@ as $R$ (Propositions 4.6 and 4.8 of {cite}`Lam2001`).
 :label: rem-semisimple-terminology
 
 Lam warns that many books and papers call J-semisimple rings semisimple; in
-this part, as in his book, a semisimple ring is one whose modules are all
+the entries on rings and modules, as in his book, a semisimple ring is one whose modules are all
 semisimple ({prf:ref}`def-semisimple-ring`) (p. 52 of {cite}`Lam2001`). The
-C*-algebra part uses the other convention: {prf:ref}`cor-semisimple`
+entries on C*-algebras use the other convention: {prf:ref}`cor-semisimple`
 there says that the kernels of the algebraically irreducible representations
 of a C*-algebra intersect in $0$. For a unital C*-algebra $A$ it follows that
 $\mathrm{rad}\,A=0$: a non-zero algebraically irreducible representation

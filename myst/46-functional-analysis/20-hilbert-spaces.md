@@ -6,8 +6,8 @@ Closed convex sets have nearest points, closed subspaces have orthogonal
 complements, every Hilbert space has an orthonormal basis, and every continuous
 linear functional is an inner product with a fixed vector. Hilbert spaces are
 classified up to isometry by the cardinality of an orthonormal basis; they are
-the spaces on which the operators of the part on C\*-algebras act
-([](#sec-about-cs)).
+the spaces on which the operators of the entries on C\*-algebras act, from
+[](#sec-cstar-algebras) on.
 
 :::{prf:definition} Inner products and Hilbert spaces
 :label: def-hilbert-space

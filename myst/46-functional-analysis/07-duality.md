@@ -53,7 +53,7 @@ $L^1$ (Section 4.3, part C of {cite}`Brezis2011`). Brezis notes that, since
 $L^\infty(\Omega;\mathbb{C})$ is a commutative C\*-algebra, Gelfand's theorem
 identifies it with $C(K;\mathbb{C})$ for a compact space $K$, and hence its dual
 with a space of Radon measures on $K$ (Section 4.3, Remark 7 of {cite}`Brezis2011`);
-compare [](#sec-about-cs).
+compare [](#sec-commutative).
 :::
 
 :::{prf:theorem} Riesz representation theorem

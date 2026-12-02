@@ -65,7 +65,7 @@ the reader free to choose a foundation (§6, pp. 246–247 of {cite}`EilenbergMa
 A common choice is to work with Grothendieck universes, as in
 (Exposé I, §§0–1 of {cite}`ArtinGrothendieckVerdier1972`); Riehl takes the existence of a sequence of
 inaccessible cardinals as one way of doing so
-(Remark 1.1.5 and footnote 13 of {cite}`Riehl2016`). In this part, the size conditions that matter
+(Remark 1.1.5 and footnote 13 of {cite}`Riehl2016`). In the entries on category theory, the size conditions that matter
 are stated explicitly: smallness of the categories that index diagrams, and
 local smallness of the categories in which representable functors are formed.
 :::

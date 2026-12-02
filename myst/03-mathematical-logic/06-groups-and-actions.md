@@ -4,10 +4,12 @@
 Most equivalence relations that arise in classification problems are orbit
 equivalence relations of actions of Polish groups. Such an equivalence relation
 is analytic and its classes are Borel. For the descriptive theory it makes no
-difference whether the action is continuous or merely Borel. Polish groups and
-their actions are the subject of the Polish groups part of ModernMath,
-[](#sec-polish-groups)–[](#sec-actions); this entry lists the
-results of that part on which the Borel complexity part relies.
+difference whether the action is continuous or merely Borel. Polish groups are
+the subject of entries of the area
+[Topological groups, Lie groups](#sec-about-topological-groups), from
+[](#sec-polish-groups) on, and their actions that of [](#sec-actions); this
+entry lists the results of those entries on which the entries on Borel
+complexity rely.
 
 **Polish groups.** A Polish group is a topological group whose
 topology is Polish ({prf:ref}`def-polish-group`). Countable discrete

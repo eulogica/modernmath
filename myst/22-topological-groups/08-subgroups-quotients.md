@@ -7,7 +7,7 @@ space, which is a Polish group when the subgroup is normal. Both facts rest on
 the Baire category theorem: two dense $G_\delta$ cosets must meet. Subgroups
 that carry a Polish group topology of their own, finer than the relative one,
 are a different matter: they are the Polish subgroups, usually called
-Polishable, of the Borel complexity part ([](#sec-polish-subgroups)).
+Polishable, of the entries on Borel complexity ([](#sec-polish-subgroups)).
 
 :::{prf:proposition}
 :label: prop-closed-subgroups

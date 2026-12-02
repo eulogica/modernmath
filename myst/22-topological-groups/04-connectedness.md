@@ -7,8 +7,9 @@ Three further subgroups, the arc component, the quasicomponent and the
 intersection of all open subgroups, refine the picture; for locally compact
 groups the identity component, the quasicomponent and the intersection of all
 open subgroups coincide ({prf:ref}`prop-lc-identity-component`).
-In this part a space is *totally disconnected* if its connected
-components are its points ([](#sec-about-ta)).
+In the entries on topological groups in general a space is *totally
+disconnected* if its connected components are its points
+([](#sec-about-topological-groups)).
 
 :::{prf:proposition}
 :label: prop-connected-products
