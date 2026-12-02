@@ -248,10 +248,45 @@ def read_entries(classes):
     missing = [s for s in stems if s not in seen]
     if missing:
         problems.append("entries with no line, add them with their MSC2020 codes: " + ", ".join(missing))
+    problems += placement(layout, classes, {e["stem"]: e["primary"] for e in out})
     if problems:
         raise SystemExit(f"{ENTRIES.name}:\n  " + "\n  ".join(problems))
     order = {s: i for i, s in enumerate(stems)}
     return sorted(out, key=lambda e: order[e["stem"]])
+
+
+def placement(layout, classes, primary):
+    """Where the entries are: each in the area of its primary code (the folder of the area,
+    whose title is that of MSC2020), in the strand of its sub-area, and the sub-areas of an
+    area in the order of MSC2020 (latex/entries/<area>/part.tex)."""
+    problems = []
+    for folder, title, _ in layout.PARTS:
+        area = f"{folder[:2]}-XX"
+        if area not in classes or classes[area]["text"] != title:
+            problems.append(f"latex/tools/layout.py: {folder} should be named after an area of "
+                            f"MSC2020, as {area} {classes.get(area, {}).get('text', '?')!r}")
+    starts = dict(layout.strands())
+    strand, part, last = None, None, ""
+    for stem in layout.stems():
+        if layout.is_intro(stem):
+            strand, part, last = None, layout.part_of(stem), ""
+            continue
+        strand = starts.get(stem, strand)
+        code = primary.get(stem)
+        if not code:
+            continue
+        sub = f"{code[:3]}xx"
+        if part[:2] != code[:2]:
+            problems.append(f"{stem}: its primary code {code} is in the area {code[:2]}-XX; move it "
+                            f"to the folder of that area")
+        elif not strand or not (strand.startswith(sub + " ") or strand.startswith(f"Proofs ({sub} ")):
+            problems.append(f"{stem}: its primary code {code} is in the sub-area {sub}; put it in "
+                            f"the strand of {sub} in {part}/part.tex")
+        elif sub < last:
+            problems.append(f"{stem}: the sub-areas of {part} should come in the order of MSC2020 "
+                            f"({sub} after {last})")
+        last = max(last, sub)
+    return problems
 
 
 # ---------------------------------------------------------------------- the database

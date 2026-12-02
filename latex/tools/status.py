@@ -147,7 +147,7 @@ def main():
         sys.exit(f"{OVERRIDES.name}: not a result, or not a status: " + ", ".join(bad))
     status = classify(src, types=types)
     part = {s["label"]: layout.part_of(s["file"]) for s in src["statements"]}
-    print(f"{"part":<30}" + "".join(f"{NAME[k]:>11}" for k in ORDER) + f"{'no flag':>9}")
+    print(f"{"area":<30}" + "".join(f"{NAME[k]:>11}" for k in ORDER) + f"{'no flag':>9}")
     for slug, title, _ in layout.PARTS:
         row = [l for l in status if part[l] == slug]
         if row:

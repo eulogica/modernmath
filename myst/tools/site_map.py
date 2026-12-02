@@ -28,6 +28,9 @@ nothing the second time.
     proofs and proof trees, and with its roadmap (widgets/entry-roadmap.mjs).
   * The line "% areas-of-modernmath" in index.md becomes the list of the areas of
     MSC2020, the children of the root of the tree of ModernMath (msc/tools/pages.py).
+  * The table of contents in myst.yml lists each area's entries by pattern; the
+    sidebar groups them by sub-area of MSC2020, as the strands of the area's
+    part.tex do.
   * Under the title of every entry comes its place in the tree of ModernMath: the
     path from the root to the subject of its primary MSC2020 code, its secondary
     codes, and a link to it in the interactive tree (msc/tools/pages.py).
@@ -329,6 +332,32 @@ def plain_bibliography():
     return True
 
 
+def grouped_toc():
+    """Group the entries of each area under its sub-areas in the table of contents of
+    myst.yml (the sidebar), as the strands of part.tex do; the file itself lists each
+    area's entries by pattern, so that a new entry needs no line there."""
+    yml = MYST / "myst.yml"
+    text = yml.read_text()
+    start, end = text.index("  toc:\n"), text.index("  exclude:\n")
+    if "        - title:" in text[start:end]:
+        return False
+    starts = dict(layout.strands())
+    rows = ["  toc:", "    - file: index.md"]
+    group = None
+    for stem in layout.stems():
+        if stem == layout.FRONT:
+            continue
+        if stem.endswith("/00-about"):
+            rows += [f"    - file: {layout.myst_rel(stem)[len('myst/'):]}", "      children:"]
+            continue
+        if stem in starts:
+            group = starts[stem]
+            rows += [f"        - title: {json.dumps(group, ensure_ascii=False)}", "          children:"]
+        rows.append(f"            - file: {layout.myst_rel(stem)[len('myst/'):]}")
+    yml.write_text(text[:start] + "\n".join(rows) + "\n" + text[end:])
+    return True
+
+
 def main():
     src = site_map.read(ROOT / "latex")
     ctx = Context(src)
@@ -387,6 +416,8 @@ def main():
     titles = plain_titles([index] + intros + entries)
     if titles:
         print("Wrote the maths in Unicode in the titles:", "; ".join(titles))
+    if grouped_toc():
+        print("Grouped the entries of each area by sub-area in the table of contents")
     if plain_bibliography():
         print(f"The build reads the bibliography with its maths in Unicode, from {PLAIN_BIBLIOGRAPHY}/")
 

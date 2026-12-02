@@ -93,11 +93,12 @@ a{color:#1f55c8}h1{font-size:1.6em;margin-bottom:.4em}li{margin:.3em 0}code{font
 <body><h1>Page not found</h1>
 <p>There is no page of <a href="/">ModernMath</a> at <code id="address"></code>.</p>
 <p>The pages of the former wikis (topologicaldynamics.org, borelcomplexity.org,
-polishgroups.org, orderedalgebra.org and cstaralgebras.org) are now in the parts of
-ModernMath, at modernmath.com/<i>part</i>/, and their tags now name the same items in
-the LaTeX version.</p>
+polishgroups.org, orderedalgebra.org and cstaralgebras.org) are now in the areas of
+ModernMath, under modernmath.com/<i>area</i>/; the pages that were at
+modernmath.com/<i>part</i>/ forward to their new addresses, and the tags of the former
+wikis now name the same items in the LaTeX version.</p>
 <ul>
-<li><a href="/">The front page</a>, with the parts and the map of ModernMath</li>
+<li><a href="/">The front page</a>, with the areas and the map of ModernMath</li>
 <li><a href="/latex/">The LaTeX version</a>, and <a href="/latex/tags.html">the list of all tags</a>, where a tag can be looked up</li>
 <li><a href="/proof-tree/">The interactive proof tree</a></li>
 </ul>
