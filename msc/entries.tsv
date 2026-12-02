@@ -163,5 +163,7 @@ stem	primary	secondary	note
 46-functional-analysis/32-completely-positive	46L07	46L05	
 46-functional-analysis/33-tensor-products	46L06	46L05	
 46-functional-analysis/34-cuntz-algebras	46L05	46L35	
+46-functional-analysis/35-lengths-primitive-ideal-space	46L40	46L57 03E15 54H05	
+46-functional-analysis/36-proofs-lengths-primitive-ideal-space	46L40	46L57 03E15 54H05	
 54-general-topology/01-polish-spaces	54E50	54E52 03E15	
 54-general-topology/02-automatic-continuity	54H11	22A05 54E52	
