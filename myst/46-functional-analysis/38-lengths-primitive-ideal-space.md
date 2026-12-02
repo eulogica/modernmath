@@ -8,10 +8,10 @@ Somerset computed the best such constant for self-adjoint $a$ from the
 primitive ideal space of $A$; thus a topological invariant of the primitive
 ideal space decides whether the inner derivations are norm closed
 ({prf:ref}`thm-klr-closed` and {prf:ref}`thm-somerset-orc`). The derivation length and
-the automorphism length of LogicArtificialis {cite}`LupiniDerivationLength2026`
-measure, on the scale $\omega_1^{\mathrm{Ph}}$ of
-{prf:ref}`def-cc-fractional-classes`, how far the inner derivations and
-the inner automorphisms are from being closed. The results of this section,
+the automorphism length of LogicArtificialis
+([](#sec-derivation-automorphism-length)) measure, on the scale
+$\omega_1^{\mathrm{Ph}}$, how far the inner derivations and the inner
+automorphisms are from being closed. The results of this section,
 from a preprint of LogicArtificialis posted on Zenodo
 {cite}`LupiniPrimitive2026`, show that the primitive ideal space determines both
 lengths from one upwards, and that, for algebras whose irreducible
@@ -21,89 +21,21 @@ preprint has not
 been refereed; its proofs are reproduced in
 [](#sec-proofs-lengths-primitive-ideal-space).
 
-:::{prf:definition} Phantom length
-:label: def-la-phantom-length
-
-Let $G$ be a Polish group and $N$ a Polish subgroup of $G$. The quotient
-$G/N$ is a *homogeneous space with a Polish cover*. For every
-$\alpha<\omega_1$ there is a least Polish subgroup $G_\alpha$ of $G$
-containing $N$ whose Borel class in $G$ is at most $\alpha$
-(Subsection 2.3 of {cite}`LupiniDerivationLength2026`). The *phantom length*
-$\ell_{\mathrm{Ph}}(G/N)\in\omega_1^{\mathrm{Ph}}$ is the least index
-satisfying the following bounds, where $\alpha<\omega_1$ and the Borel classes
-of $N$ in $G_\alpha$ refer to the Polish topology of $G_\alpha$
-(Definition 2.2 of {cite}`LupiniDerivationLength2026`):
-
-1. $\ell_{\mathrm{Ph}}(G/N)\leq\alpha$ if and only if $G_\alpha=N$;
-2. $\ell_{\mathrm{Ph}}(G/N)\leq\alpha+\tfrac12$ if and only if $N$ is an
-   $F_\sigma$ subset of $G_\alpha$;
-3. $\ell_{\mathrm{Ph}}(G/N)\leq\alpha+\tfrac12+\varepsilon$ if and only if
-   $N$ is the difference of two $G_\delta$ subsets of $G_\alpha$;
-4. for a successor ordinal $\alpha$,
-   $\ell_{\mathrm{Ph}}(G/N)\leq\alpha+\tfrac12-\varepsilon$ if and only if
-   the Borel class of $N$ in $G$ is at most $\alpha+\tfrac12-\varepsilon$.
-
-A *Banach space with a Polish cover* is a quotient $V/L$ of a separable
-Banach space $V$ by a linear subspace $L$ that is a separable Banach space for
-a possibly finer topology making the inclusion continuous; it is
-*phantom* if $L$ is dense in $V$
-(Subsection 2.4 of {cite}`LupiniDerivationLength2026`).
-:::
-
-:::{prf:definition} Dynamical length
-:label: def-la-dynamical-length
-
-Let $A$ be a separable unital C*-algebra. Write $\operatorname{aut}(A)$ for the
-real Banach space of bounded $*$-derivations of $A$ with the operator norm and
-$\operatorname{inn}(A)$ for its subspace of inner $*$-derivations, which carries
-the Banach space topology transported from $A_{\mathrm{sa}}/Z(A)_{\mathrm{sa}}$
-by $a\mapsto\operatorname{ad}(ia)$. Write $\operatorname{Aut}(A)$ for the
-automorphism group of $A$ with the topology of pointwise norm convergence,
-$\operatorname{Inn}(A)=\{\operatorname{Ad}(u):u\in U(A)\}$, where
-$\operatorname{Ad}(u)(b)=ubu^*$, with the Polish group topology of
-$U(A)/U(Z(A))$, and $\operatorname{Out}(A)=\operatorname{Aut}(A)/\operatorname{Inn}(A)$.
-The *residual* of $A$ is the Banach space with a Polish cover
-
-$$
-\mathcal R(A)=\overline{\operatorname{inn}(A)}/\operatorname{inn}(A),
-$$
-
-where the closure is in the operator norm, and its *automorphism residual*
-is $\mathcal R_{\mathbb T}(A)=\overline{\operatorname{Inn}(A)}/\operatorname{Inn}(A)$,
-where the closure is in the uniform metric $\|\alpha-\beta\|$
-(Sections 2 and 5 of {cite}`LupiniPrimitive2026`). The *derivation length*
-$\ell_{\operatorname{aut}}(A)\in\omega_1^{\mathrm{Ph}}$ is $0$ if every
-$*$-derivation of $A$ is inner and $1+\ell_{\mathrm{Ph}}(\mathcal R(A))$
-otherwise, and the *automorphism length*
-$\ell_{\operatorname{Aut}}(A)\in\omega_1^{\mathrm{Ph}}$ is the phantom length
-of $\operatorname{Out}(A)$ (Lemma 6.2, Definitions 6.3
-and 7.1 of {cite}`LupiniDerivationLength2026`). The *dynamical length* of $A$ is the
-pair
-
-$$
-\ell(A)=(\ell_{\operatorname{aut}}(A),\ell_{\operatorname{Aut}}(A))
-$$
-
-(Definition 1.1 of {cite}`LupiniPrimitive2026`).
-:::
-
 :::{prf:remark}
 :label: rem-la-low-lengths
 
 Let $A$ be a separable unital C*-algebra. Then $\ell_{\operatorname{Aut}}(A)=0$
-if and only if $A$ has continuous trace, and
+if and only if $A$ has continuous trace
+({prf:ref}`thm-la-der-continuous-trace`), and
 $\ell_{\operatorname{Aut}}(A)\leq\tfrac12$ if and only if every derivation of
 $A$ is inner. Moreover $\ell_{\operatorname{aut}}(A)\leq1$ if and only if
 $\operatorname{inn}(A)$ is norm closed in $\operatorname{aut}(A)$, if and only
 if $\operatorname{Inn}(A)$ is closed in the uniform metric, if and only if
-$\ell_{\operatorname{Aut}}(A)\leq1$ (Theorems 8.3
-and 8.4 of {cite}`LupiniDerivationLength2026`). If $\ell_{\operatorname{aut}}(A)>0$ then
+$\ell_{\operatorname{Aut}}(A)\leq1$ ({prf:ref}`thm-la-der-unital`). If
+$\ell_{\operatorname{aut}}(A)>0$ then
 $\ell_{\operatorname{Aut}}(A)=\ell_{\operatorname{aut}}(A)$, and if
 $\ell_{\operatorname{aut}}(A)=0$ then $\ell_{\operatorname{Aut}}(A)\in\{0,\tfrac12\}$;
-neither length is a nonzero limit ordinal
-(Theorem 9.29 of {cite}`LupiniDerivationLength2026`). These results of
-LogicArtificialis are proved in the preprint
-{cite}`LupiniDerivationLength2026`.
+neither length is a nonzero limit ordinal ({prf:ref}`thm-la-der-equality`).
 :::
 
 The primitive ideal space $\operatorname{Prim}(A)$ and the connecting order

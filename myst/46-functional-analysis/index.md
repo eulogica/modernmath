@@ -61,10 +61,12 @@ and the classes of C*-algebras defined by their irreducible representations
 ([](#sec-primitive-ideal-space)) lead to the classical results on
 derivations and automorphisms ([](#sec-derivations-automorphisms)).
 Two further entries treat the
-derivation length and automorphism length of separable unital C*-algebras and
-their dependence on the primitive ideal space, from a preprint of
-LogicArtificialis ([](#sec-lengths-primitive-ideal-space)), whose
-proofs are reproduced in [](#sec-proofs-lengths-primitive-ideal-space).
+derivation length and automorphism length of separable unital C*-algebras
+([](#sec-derivation-automorphism-length)) and their dependence on the
+primitive ideal space ([](#sec-lengths-primitive-ideal-space)), from
+preprints of LogicArtificialis whose proofs are reproduced in
+[](#sec-proofs-derivation-automorphism-length)
+and [](#sec-proofs-lengths-primitive-ideal-space).
 
 The entries on Banach spaces use the Baire category theorem
 ({prf:ref}`thm-baire-category`), in the area
