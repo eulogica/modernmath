@@ -22,13 +22,15 @@ Every page links to its sources:
   editor. Each tag page links to the exact line where the statement is
   written.
 
-The two versions of an entry share a file name, in the folder of its part:
-`latex/entries/polish-groups/03-automatic-continuity.tex` and
-`myst/polish-groups/03-automatic-continuity.md`. The introduction of a part is
-`latex/entries/<part>/00-about.tex` and `myst/<part>/index.md`; the front page is
-`latex/entries/00-modernmath.tex` and `myst/index.md`. The bibliography for both is
-in `references/`: one file per part, and `shared.bib` for works cited in several
-parts.
+The two versions of an entry share a file name, in the folder of its area of
+MSC2020, the area of its primary MSC2020 code (`msc/entries.tsv`):
+`latex/entries/54-general-topology/02-automatic-continuity.tex` and
+`myst/54-general-topology/02-automatic-continuity.md`. The introduction of an area
+is `latex/entries/<area>/00-about.tex` and `myst/<area>/index.md`; the front page
+is `latex/entries/00-modernmath.tex` and `myst/index.md`. The bibliography for
+both is in `references/`: one file for each of the nine parts that the areas
+replaced, and `shared.bib` for works cited in several of them. A new entry also
+needs its MSC2020 codes; [AGENTS.md](AGENTS.md) says where it goes.
 
 ## Proposing a change
 
@@ -49,7 +51,7 @@ repository under your account, and the pull request comes from there.
 git clone https://github.com/eulogica/modernmath.git
 cd modernmath
 git switch -c my-change          # one branch per topic
-# edit latex/entries/<part>/, myst/<part>/ and references/<part>.bib
+# edit latex/entries/<area>/, myst/<area>/ and references/*.bib
 (cd latex && ./build.sh)         # LaTeX site and PDF; also assigns new permanent tags
 (cd myst && ./build.sh)          # quick check of the MyST files with Sphinx
 git add -A && git commit -m "Describe the change"

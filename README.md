@@ -1,19 +1,20 @@
 # ModernMath
 
-**Website: <https://modernmath.com>** (MyST version, each part at
-modernmath.com/*part*/; the LaTeX version of the whole encyclopaedia is at
+**Website: <https://modernmath.com>** (MyST version, each area at
+modernmath.com/*area*/; the LaTeX version of the whole encyclopaedia is at
 <https://modernmath.com/latex/>, the interactive proof tree of all statements at
 <https://modernmath.com/proof-tree/>, and the proof trees of the main results at
 <https://modernmath.com/proof-tree/main/>). Every page links to its source file in
 this repository. To propose a change, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 A living, hypertextual encyclopaedia of modern mathematics. Editor:
-LogicArtificialis. Its parts, in an order in which each relies mostly on those
-before it, are category theory, noncommutative algebra, ordered algebraic structures,
-topological algebra, Polish groups, Borel complexity, Banach spaces, C*-algebras
-and topological dynamics. **Prototype**: the seed entries were drafted with AI
+LogicArtificialis. Its entries are arranged in the tree of the Mathematics Subject
+Classification, MSC2020 ([msc/README.md](msc/README.md)): each lies in the area of its
+primary MSC2020 code, and ten areas hold entries so far, from mathematical logic and
+foundations to general topology. **Prototype**: the seed entries were drafted with AI
 assistance from the cited literature and still await expert review. ModernMath
-was formed on 28 November 2026 by merging five wikis, one per part (MERGE-PLAN.md).
+was formed on 28 November 2026 by merging five wikis into nine parts (MERGE-PLAN.md);
+on 2 December 2026 the areas of MSC2020 replaced the parts.
 
 The same entries currently exist in two formats, so that the two toolchains
 can be compared before one is chosen:
@@ -35,13 +36,13 @@ marks in the proof trees; see [formal/README.md](formal/README.md) and
 <https://modernmath.com/latex/formalisation.html>.
 
 Both share the bibliography in `references/`, number every statement alike, and
-show on their front page the same map of ModernMath: the parts and what each rests on,
-the entries of each part by strand, with the entries each one rests on, and for each
-strand a map of its results.
+show on their front page the same map of ModernMath: the areas and what each rests on,
+the entries of each area by sub-area, with the entries each one rests on, and for each
+sub-area a map of its results.
 
 ## Entries
 
-One file per entry in `latex/entries/<part>/` and `myst/<part>/`, with the same file
+One file per entry in `latex/entries/<area>/` and `myst/<area>/`, with the same file
 name in both; the list of entries is the table of contents of the website.
 
 ## Building locally
