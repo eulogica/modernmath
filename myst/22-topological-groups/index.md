@@ -5,8 +5,9 @@ This area of [ModernMath](#sec-modernmath) is the area 22-XX of MSC2020, the
 Mathematics Subject Classification. Its entries treat topological groups: their
 general theory, without assuming them metrizable; Polish groups, the
 topological groups whose topology is separable and completely metrizable, and
-their main classes; and locally compact groups, Pontryagin duality and
-categories of topological abelian groups. Permanent tags assigned in this area
+their main classes; locally compact groups, Pontryagin duality and
+categories of topological abelian groups; and topological groupoids and their
+cohomology. Permanent tags assigned in this area
 begin with F; items that already had a tag keep it.
 
 Its entries are grouped by the sub-areas of MSC2020 that hold their primary
@@ -25,7 +26,11 @@ the [Raikov and Weil completions](#sec-group-completions). It then turns to
 [universal Polish groups](#sec-universal), and takes up the main classes of
 Polish groups in turn: [non-Archimedean groups](#sec-non-archimedean),
 [TSI groups](#sec-tsi), [CLI groups](#sec-cli) and
-[abelian groups](#sec-abelian). *22Bxx Locally compact abelian groups (LCA
+[abelian groups](#sec-abelian). It ends with
+[topological groupoids and their continuous cohomology](#sec-topological-groupoids)
+and, from a preprint of LogicArtificialis whose proofs are reproduced in
+[](#sec-proofs-cohomological-length-groupoids), the
+[cohomological length of groupoids](#sec-cohomological-length-groupoids). *22Bxx Locally compact abelian groups (LCA
 groups)* treats [Pontryagin duality](#sec-pontryagin-duality), and shows that
 [the Hausdorff, the locally compact and the Polish abelian groups](#sec-categories-abelian-groups)
 form quasi-abelian categories that are not abelian, with many thick
@@ -57,6 +62,11 @@ categories of the area
 ([](#sec-quasi-abelian-categories)), which applies them further to
 [the left heart of the category of abelian Polish groups](#sec-left-heart-polish)
 and [the exact completion of the category of all Polish groups](#sec-exact-completion-polish).
+The cohomological length of the Weyl groupoid of a Cartan pair agrees with the
+derivation and automorphism lengths of the area
+[Functional analysis](#sec-about-functional-analysis)
+([](#sec-derivation-automorphism-length)) once it is at least $1$
+({prf:ref}`cor-la-gcl-cartan`).
 
 **Conventions.** The entries on topological groups in general, from
 [](#sec-topological-groups) to [](#sec-group-completions) and from
@@ -102,6 +112,14 @@ cosets (Section 2.2 of {cite}`Gao2009`), and the results quoted from him hold
 for either. We write *non-Archimedean*, *TSI* and *CLI*, as Gao and Xuan do
 {cite}`GaoXuan2014`; Gao writes *cli* (Definition 2.2.5 of {cite}`Gao2009`).
 
+The entries on groupoids, [](#sec-topological-groupoids)
+to [](#sec-proofs-cohomological-length-groupoids), write $s$ and $r$ for the
+source and range maps, let the transformation groupoid of a left action have
+the arrows $(x,h)$ from $x$ to $hx$, and use the sign $b\circ r-b\circ s$ for
+coboundaries in degree one; Renault {cite}`Renault1980` writes $d$ for the source
+map and uses right actions. Phantom lengths are as in
+{prf:ref}`def-la-phantom-length`.
+
 **Status of the seed entries.** The seed entries were drafted with the help of
 an AI assistant from the full texts of the cited books and papers, in the
 editor's reference library. Every statement and attribution was checked
@@ -114,7 +132,10 @@ bibliographic records of the entries on topological groups in general were
 checked against the publisher's record or the publisher's copy of the edition
 read, and these entries were then reviewed against the same sources by a
 second AI assistant, which corrected some proofs, hypotheses and locators. The bibliographic records of the entries on Polish
-groups were checked against MathSciNet, Crossref or the publisher's copy. The
+groups were checked against MathSciNet, Crossref or the publisher's copy. The entries on
+groupoids (2 December 2026) were drafted in the same way, from the full texts of
+the cited works and of the preprint whose results they state; their bibliographic
+records were checked against Crossref, MathSciNet or Zenodo. The
 entries have not yet been reviewed by the editor or by experts.
 
 ```{toctree}
