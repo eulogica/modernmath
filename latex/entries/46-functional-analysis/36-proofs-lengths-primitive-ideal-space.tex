@@ -286,7 +286,8 @@ The positive partition therefore gives
 Thus $\|a-f1\|\leq r$. Letting $r$ decrease proves the upper bound.
 \end{proof}
 
-\begin{remark}
+\begin{remark}\label{rem:pis-positive-partitions}
+\uses{thm:pis-distance, lem:pis-circle-distance}
 The partition above is made of positive elements of ideals and need not
 be central. Such partitions are available on non-Hausdorff primitive
 ideal spaces, where ordinary scalar partitions of unity need not exist.
@@ -957,7 +958,8 @@ statement is at least one, replacing $d(A)$ by $\max\{1,d(A)\}$
 does not change it, including when $d(A)=0$.
 \end{proof}
 
-\begin{remark}[Bounded approximation]
+\begin{remark}[Bounded approximation]\label{rem:pis-bounded-approximation}
+\uses{lem:pis-phantom-cutoffs}
 The half-stage condition says that every sequence in $N_X$ that is
 bounded in its original quotient norm and converges in $H_\beta(X)$
 has its limit in $N_X$. Indeed, each $\mathcal D_\beta(r)$ consists exactly
@@ -1156,7 +1158,8 @@ $d(A)=0\iff q(A)<1$ and equality of the positive lengths,
 proving the assertion about one.
 \end{proof}
 
-\begin{remark}[Ambient complexity and the intrinsic terminal topology]
+\begin{remark}[Ambient complexity and the intrinsic terminal topology]\label{rem:pis-ambient-complexity}
+\uses{cor:pis-lower-fractional}
 The statements hold for all separable unital $C^*$-algebras, without
 assuming they are FDI or scattered. They characterize length
 bounds and exact values; they do not assert that every formal value
@@ -1397,7 +1400,8 @@ They therefore give $\ell_{\operatorname{Aut}}(A)=1/2$.
 Example~\ref{ex:pis-weight} gives $\ell(B)=(1,1)$.
 \end{example}
 
-\begin{remark}[Direct endpoint computation]
+\begin{remark}[Direct endpoint computation]\label{rem:pis-direct-endpoint-computation}
+\uses{lem:pis-group-endpoints}
 For completeness, we verify the latter automorphism computation directly.
 The primitive-fixing automorphisms of $B$ are the sequences in
 $\mathrm{PU}(2)^{\mathbb N}$, with the product topology. The topology

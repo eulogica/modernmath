@@ -1963,3 +1963,7 @@ H02A ex:pis-weight
 H02B sec:pis-positive-automorphism-length-can-vary
 H02C ex:pis-auto-counterexample
 H02D sec:pis-encyclopaedia-proofs
+H02E rem:pis-positive-partitions
+H02F rem:pis-bounded-approximation
+H02G rem:pis-ambient-complexity
+H02H rem:pis-direct-endpoint-computation

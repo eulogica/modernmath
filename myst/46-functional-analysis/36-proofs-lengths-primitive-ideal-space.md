@@ -353,6 +353,7 @@ Thus $\|a-f1\|\leq r$. Letting $r$ decrease proves the upper bound.
 :::
 
 :::{prf:remark}
+:label: rem-pis-positive-partitions
 
 The partition above is made of positive elements of ideals and need not
 be central. Such partitions are available on non-Hausdorff primitive
@@ -1170,6 +1171,7 @@ does not change it, including when $d(A)=0$.
 :::
 
 :::{prf:remark} Bounded approximation
+:label: rem-pis-bounded-approximation
 
 The half-stage condition says that every sequence in $N_X$ that is
 bounded in its original quotient norm and converges in $H_\beta(X)$
@@ -1414,6 +1416,7 @@ proving the assertion about one.
 :::
 
 :::{prf:remark} Ambient complexity and the intrinsic terminal topology
+:label: rem-pis-ambient-complexity
 
 The statements hold for all separable unital $C^*$-algebras, without
 assuming they are FDI or scattered. They characterize length
@@ -1690,6 +1693,7 @@ They therefore give $\ell_{\operatorname{Aut}}(A)=1/2$.
 :::
 
 :::{prf:remark} Direct endpoint computation
+:label: rem-pis-direct-endpoint-computation
 
 For completeness, we verify the latter automorphism computation directly.
 The primitive-fixing automorphisms of $B$ are the sequences in
