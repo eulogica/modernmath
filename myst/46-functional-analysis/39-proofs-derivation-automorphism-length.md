@@ -102,7 +102,7 @@ in such a way that a continuous function $f:X\rightarrow Y$ induces a
 function $\Gamma \left( Y\right) \rightarrow \Gamma \left( X\right) $ by
 taking preimages. We will consider the complexity classes $\boldsymbol{\Pi }
 _{\alpha }^{0}$ and $\boldsymbol{\Sigma }_{\alpha }^{0}$ for $\alpha <\omega
-_{1}$ as defined in {cite}`Kechris1995`; see also {cite}`Gao2009`. For $\alpha <\omega _{1}$ we will also consider the
+_{1}$ as defined in Section 11.B of {cite}`Kechris1995`; see also {cite}`Gao2009`. For $\alpha <\omega _{1}$ we will also consider the
 complexity class $D(\boldsymbol{\Pi }_{\alpha }^{0})$ comprising the sets
 that can be written as the intersection of an element of $\boldsymbol{\Pi }
 _{\alpha }^{0}$ and an element of $\boldsymbol{\Sigma }_{\alpha }^{0}$.
@@ -160,7 +160,7 @@ convention above for the complexity class of a set applies only to the
 non-self-dual classes, while the Borel class is always the least-index
 notion just defined.
 
-The following lemma is established in {cite}`LupiniErratum2026`
+The following lemma is established in Amended Theorem 3.3 and Corollary 1 of {cite}`LupiniErratum2026`
 for each $\Gamma \in \{\boldsymbol{\Sigma }_{\eta }^{0},\boldsymbol{\Pi }_{\eta
 }^{0},D(\boldsymbol{\Pi }_{\eta }^{0})\}$, and hence also for the union
 $\boldsymbol{\Pi }_{\eta }^{0}\cup \boldsymbol{\Sigma }_{\eta }^{0}$ assigned
@@ -199,7 +199,7 @@ the trivial $N$-coset. A *homogeneous subspace* with a Polish cover of
 $G/N$ is a subspace of the form $H/N$ where $H$ is a Polish subgroup of $G$
 containing $N$. In particular, $\left\{ \ast \right\} =N/N$ is a
 homogeneous subspace with a Polish cover. We define the Borel class of $H/N$
-in $G/N$ to be the Borel class of $H$ in $G$. It is proved in {cite}`LupiniJEMS2026` building on {cite}`FarahSolecki2006,Solecki1999` that for every $\alpha \in \omega
+in $G/N$ to be the Borel class of $H$ in $G$. It is proved in Theorem 5.4 of {cite}`LupiniJEMS2026` building on {cite}`FarahSolecki2006,Solecki1999` that for every $\alpha \in \omega
 _{1} $ there exists a *least* homogeneous subspace with a Polish cover $
 \mathrm{Ph}^{\alpha }\left( G/N\right) =G_{\alpha }/N$ of $G/N$ of Borel
 class at most $\alpha $.
@@ -319,11 +319,10 @@ metric; see also Corollary 2.2.2 of {cite}`Gao2009`. However, $G$
 may not admit a compatible metric that is both complete and left-invariant.
 Recall that a Polish group $G$ is:
 
-- non-Archimedean if every identity neighbourhood of $G$ contains
-  an open subgroup {cite}`GaoXuan2014`;
+- non-Archimedean if every identity neighbourhood of $G$ contains an open subgroup (p. 344 of {cite}`GaoXuan2014`);
 - CLI if it admits a compatible complete left-invariant metric (
   Definition 2.2.5 of {cite}`Gao2009`);
-- TSI if it admits a compatible two-sided invariant metric {cite}`GaoXuan2014`.
+- TSI if it admits a compatible two-sided invariant metric (p. 344 of {cite}`GaoXuan2014`).
 
 For example, the Polish group $S_{\infty }$ of permutations of $\mathbb{N}$
 endowed with the topology of pointwise convergence, where $\mathbb{N}$ has
@@ -333,11 +332,10 @@ the discrete topology, is not CLI
 necessarily complete (Corollary 1.2.2 of {cite}`BeckerKechris1996`), every 
 *abelian* Polish group is TSI, and every TSI Polish group is CLI
 
-. A Polish group is TSI if and only if it is SIN {cite}`Rosendal2013`
-, i.e., it admits a basis of *conjugation-invariant* neighbourhoods of
-the identity {cite}`Klee1952`. A Polish group is both TSI and
+. A Polish group is TSI if and only if it is SIN (Section 1.9 of {cite}`Rosendal2013`)
+, i.e., it admits a basis of *conjugation-invariant* neighbourhoods of the identity (1.5 of {cite}`Klee1952`). A Polish group is both TSI and
 non-Archimedean if and only if it admits a basis of neighbourhoods of the
-identity consisting of *open normal subgroups* {cite}`GaoXuan2014`.
+identity consisting of *open normal subgroups* (p. 345 of {cite}`GaoXuan2014`).
 
 Suppose that $X=G/N$ is a homogeneous space with a Polish cover and that $N$
 is non-Archimedean. If $N$ is open in $G$, then it is also closed and the
@@ -409,8 +407,7 @@ Then:
 
 (1) follows from Amended Theorem 3.3 of {cite}`LupiniErratum2026`.
 
-(2) follows from the corollary on nonnormal subgroups and compatible
-lifts in {cite}`LupiniErratum2026`: the multiplicativity
+(2) follows from the corollary on nonnormal subgroups and compatible lifts (Corollary 8 of {cite}`LupiniErratum2026`): the multiplicativity
 assumption maps each canonical stage into the corresponding stage.
 The restrictions induce coset injections, so (1), applied at each stage,
 transfers both relative $\boldsymbol{\Sigma}^0_2$ and relative
@@ -422,7 +419,7 @@ Suppose that $G/N$ and $H/M$ are groups with a Polish cover. It follows from
 {prf:ref}`lem-dal-compare-phantom` that if there exists an *injective
 Borel-definable* *group homomorphism* $G/N\rightarrow H/M$ , then $\ell
 _{\mathrm{Ph}}\left( G/N\right) \leq \ell _{\mathrm{Ph}}\left( H/M\right) $ 
-{cite}`LupiniErratum2026`. Thus, if there exists a bijective
+(Corollary 9 of {cite}`LupiniErratum2026`). Thus, if there exists a bijective
 Borel-definable group homomorphism $G/N\rightarrow H/M$ then $\ell _{\mathrm{
 Ph}}\left( G/N\right) =\ell _{\mathrm{Ph}}\left( H/M\right) $.
 
@@ -702,7 +699,7 @@ for intrinsically open denominators.
 ### Metrics
 
 In a Polish group $G$, one can define the canonical *left*, *right*
-, and *two-sided* uniformities {cite}`Rosendal2013`. A Polish
+, and *two-sided* uniformities (Section 1.1 of {cite}`Rosendal2013`). A Polish
 group $G$ is TSI if and only if these three uniformities coincide, in which
 case we refer to it as *the uniformity* of $G$. For a TSI Polish group 
 $G$, we endow $G^{n}$ with the product uniformity, and a subset $X\subseteq
@@ -2153,8 +2150,7 @@ $$
 :::{prf:proof}
 
 For $x\in M_{\mathrm{sa}}$, regard $\mathrm{ad}(ix)|_A$ initially as
-an operator from $A$ to $M$. The von Neumann algebra norm formula
-{cite}`Zsido1973` and Kaplansky density
+an operator from $A$ to $M$. The von Neumann algebra norm formula (Corollary, p. 148 of {cite}`Zsido1973`) and Kaplansky density
 (I.9.1.3 of {cite}`Blackadar2006`) give
 
 $$
@@ -2600,8 +2596,7 @@ where the first equality holds since $\left\Vert xax^{\ast }-a\right\Vert
 =\left\Vert xa-ax\right\Vert $ for every $a\in A$. By the Kaplansky Density
 Theorem (I.9.1.3 of {cite}`Blackadar2006`), the left-hand side is equal
 to the norm of $\mathrm{ad}\left( x\right) $ regarded as a derivation of $M$
-. Hence, by the formula for the norm of a derivation on a von Neumann
-algebra {cite}`Zsido1973`,
+. Hence, by the formula for the norm of a derivation on a von Neumann algebra (Corollary, p. 148 of {cite}`Zsido1973`),
 
 $$
 2d\left( x,ZM\right) =\left\Vert \mathrm{ad}\left( x\right) \right\Vert <
@@ -2981,9 +2976,7 @@ by (2) and (3).
 
 In this section we obtain a dichotomy for the complexity of the relation of
 unitary equivalence of automorphisms and multiplier equivalence of
-*-derivations of a given C*-algebra, building on previous work of Elliott 
-{cite}`Elliott1977`, Akemann–Pedersen {cite}`AkemannPedersen1979`, and
-the author {cite}`Lupini2014`. In the proof of such a dichotomy, we
+*-derivations of a given C*-algebra, building on previous work of Elliott (Theorem 1 of {cite}`Elliott1977`), Akemann–Pedersen (Theorem 3.9 of {cite}`AkemannPedersen1979`), and the author (Section 6 of {cite}`Lupini2014`). In the proof of such a dichotomy, we
 will apply recent results of Shani (Theorem 1.1 of {cite}`Shani2024`)
 from descriptive set theory.
 
@@ -3008,7 +3001,7 @@ multiplier equivalent to $0$, and *not* that $\mathrm{out}(A)\neq0$.
 We also write $\mathrm{aut}(A)$ for the space of *-derivations of $A$, as in
 [](#sec-dal-derivation); this makes sense for nonunital $A$ as well.
 
-Second, we recall the terminology of {cite}`AkemannPedersen1979`. A bounded
+Second, we recall the terminology of Section 2 of {cite}`AkemannPedersen1979`. A bounded
 sequence $\left( a_{j}\right) $ in $A$ is a *central sequence* if $
 \left\Vert \left[ a_{j},a\right] \right\Vert \rightarrow 0$ for every $a\in
 A$, and it is *trivial* if there is a sequence $\left( z_{j}\right) $ in
@@ -3030,7 +3023,7 @@ restricted to those $z$ with $\left\Vert z\right\Vert \leq \left\Vert
 a_{j}\right\Vert $, so that the resulting sequence is bounded and the
 criterion applies; one may then replace $z$ by its real part.
 
-A major result in the study of derivations is the result from {cite}`Elliott1977,AkemannPedersen1979` characterizing C*-algebras with
+A major result in the study of derivations is the result from Theorem 1 of {cite}`Elliott1977` and Theorem 3.9 of {cite}`AkemannPedersen1979` characterizing C*-algebras with
 only inner derivations.
 
 :::{prf:theorem} Akemann–Elliott–Pedersen
@@ -3090,7 +3083,7 @@ equivalence of countably many binary sequences is Borel reducible to $E$.
 In the proof of {prf:ref}`thm-dal-main` we will provide several
 equivalent characterizations of separable C*-algebras with outer
 derivations; see {prf:ref}`thm-dal-main-long`. One of these is Property
-APE, a variation of Property AEP introduced in {cite}`Lupini2014`. A
+APE, a variation of Property AEP introduced in Definition 4.4 of {cite}`Lupini2014`. A
 major ingredient in the proof of {prf:ref}`thm-dal-main` is Shani's
 Dichotomy Theorem for the relation $E_{0}^{\mathbb{N}}$ (Theorem 1.1 of {cite}`Shani2024`).
 
@@ -3264,7 +3257,7 @@ preparation {cite}`BergfalkLupiniPanagiotopoulos2026`.
 
 *Property AEP* for a separable C*-algebra $A$ was introduced in 
 Definition 4.4 of {cite}`Lupini2014`. This notion is inspired by the work of
-Elliott and Akemann–Pedersen {cite}`Elliott1977,AkemannPedersen1979`
+Elliott and Akemann–Pedersen (Theorem 1 of {cite}`Elliott1977`), Theorem 3.9 of {cite}`AkemannPedersen1979`
 characterizing C*-algebras with only inner derivations. It is asserted in 
 Theorem 4.5 of {cite}`Lupini2014` that Property AEP is equivalent to
 the property of having an outer derivation. A correction needed in the proof
@@ -3287,7 +3280,7 @@ $$
 \left\Vert \left[ x_{n},a_{i}\right] \right\Vert \leq 2^{-n}\text{.}
 $$
 
-As remarked in Theorem 4.5 of {cite}`Lupini2014`, if $\boldsymbol{t}
+As remarked in p. 1015 of {cite}`Lupini2014`, if $\boldsymbol{t}
 \in \left( 0,1\right) ^{\mathbb{N}}$, then the series
 
 $$
@@ -3619,8 +3612,7 @@ As $Y$ is uncountable, this contradicts the separability of $\pi \lbrack A]$.
 (sec-dal-lifting)=
 ### Lifting
 
-A crucial step in the proof of the main result of {cite}`Lupini2014`
-consists of showing that Property AEP is *liftable*. Here we prove that
+A crucial step in the proof of the main result of {cite}`Lupini2014` consists of showing that Property AEP is *liftable* (Lemma 4.7 of {cite}`Lupini2014`). Here we prove that
 the same holds for Property APE.
 
 :::{prf:lemma}
@@ -3740,7 +3732,7 @@ and liftability of Property APE ({prf:ref}`lem-dal-lifting`).
 (sec-dal-a-stronger-property)=
 ### A stronger property
 
-As in the proof of the main result of {cite}`Lupini2014`, it is
+As in the proof of Theorem 4.5 of {cite}`Lupini2014`, it is
 convenient to consider a stronger property, called Property APE$^{+}$. The
 following is a corrected version of Definition 4.9 of {cite}`Lupini2014`.
 
@@ -4726,7 +4718,7 @@ points with comeager section. The former operation preserves
 $\boldsymbol{\Sigma}^0_\eta$ and the latter preserves
 $\boldsymbol{\Pi}^0_\eta$; see the category-quantifier argument in
 proof of Theorem 16.1 of {cite}`Kechris1995`, also used in
-proof of the local coset-complexity corollary of {cite}`LupiniErratum2026`,
+proof of Corollary 1 of {cite}`LupiniErratum2026`,
 which is the source of {prf:ref}`lem-dal-complexity-class`.
 Our section dichotomy gives $N=S^\Delta=S^*$, proving the additive
 and multiplicative cases; the union case follows at once, since a set
@@ -6552,8 +6544,7 @@ potentially $\Gamma$ or neither is potentially $\Gamma$.
 
 :::{prf:proof}
 
-The local coset-complexity corollary of
-{cite}`LupiniErratum2026` identifies each potential bound
+The local coset-complexity corollary (Corollary 1 of {cite}`LupiniErratum2026`) identifies each potential bound
 with membership of the denominator in the same pointclass. Apply {prf:ref}`prop-dal-from-automorphisms-to-derivations`.
 :::
 
