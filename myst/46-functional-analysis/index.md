@@ -56,7 +56,11 @@ operator algebras (C\*-algebras, von Neumann (W\*-) algebras, etc.)* runs from
 [multiplier algebras and extensions](#sec-multipliers),
 [completely positive maps](#sec-completely-positive),
 [tensor products](#sec-tensor-products) and
-[Cuntz algebras](#sec-cuntz-algebras). Two further entries treat the
+[Cuntz algebras](#sec-cuntz-algebras). The primitive ideal space
+and the classes of C*-algebras defined by their irreducible representations
+([](#sec-primitive-ideal-space)) lead to the classical results on
+derivations and automorphisms ([](#sec-derivations-automorphisms)).
+Two further entries treat the
 derivation length and automorphism length of separable unital C*-algebras and
 their dependence on the primitive ideal space, from a preprint of
 LogicArtificialis ([](#sec-lengths-primitive-ideal-space)), whose
