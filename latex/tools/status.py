@@ -147,13 +147,13 @@ def main():
         sys.exit(f"{OVERRIDES.name}: not a result, or not a status: " + ", ".join(bad))
     status = classify(src, types=types)
     part = {s["label"]: layout.part_of(s["file"]) for s in src["statements"]}
-    print(f"{"area":<30}" + "".join(f"{NAME[k]:>11}" for k in ORDER) + f"{'no flag':>9}")
+    print(f"{"area":<46}" + "".join(f"{NAME[k]:>11}" for k in ORDER) + f"{'no flag':>9}")
     for slug, title, _ in layout.PARTS:
         row = [l for l in status if part[l] == slug]
         if row:
-            print(f"{title:<30}" + "".join(f"{sum(status[l] == k for l in row):>11}" for k in ORDER)
+            print(f"{title:<46}" + "".join(f"{sum(status[l] == k for l in row):>11}" for k in ORDER)
                   + f"{sum(status[l] is None for l in row):>9}")
-    print(f"{"all":<30}" + "".join(f"{sum(v == k for v in status.values()):>11}" for k in ORDER)
+    print(f"{"all":<46}" + "".join(f"{sum(v == k for v in status.values()):>11}" for k in ORDER)
           + f"{sum(v is None for v in status.values()):>9}")
     loose = sorted(l for l, v in status.items() if v is None)
     if loose:
