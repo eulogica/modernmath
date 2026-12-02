@@ -1,0 +1,170 @@
+\section{Derivations and automorphisms of C*-algebras}\label{sec:derivations-automorphisms}
+
+A derivation of a C*-algebra is the infinitesimal form of a one-parameter group
+of automorphisms, and an inner derivation is the infinitesimal form of a group
+of inner automorphisms. Whether every derivation of an algebra is inner, and
+whether the inner derivations and the inner automorphisms form closed sets, are
+classical questions, answered for von Neumann algebras by Sakai and Kadison,
+for simple C*-algebras by Sakai, for separable C*-algebras by Elliott and by
+Akemann and Pedersen, and, as far as closedness is concerned, by Kadison,
+Lance and Ringrose and by Somerset, whose answer is read off from the primitive
+ideal space of Section~\ref{sec:primitive-ideal-space}. This section collects
+these results. The derivation and automorphism lengths of
+Section~\ref{sec:lengths-primitive-ideal-space} grade the failure of
+closedness.
+
+\begin{definition}[Derivations]\label{def:derivation}
+\uses{def:cstar-algebra, def:multipliers}
+A \emph{derivation} of a C*-algebra $A$ is a linear map $\delta\colon A\to A$
+such that $\delta(xy)=x\delta(y)+\delta(x)y$ for all $x,y\in A$; it is a
+\emph{$*$-derivation} if moreover $\delta(x^*)=\delta(x)^*$ for every $x\in A$.
+For $d$ in $A$, or more generally in the multiplier algebra $M(A)$, the map
+$\operatorname{ad}(d)(x)=dx-xd$ is a derivation of $A$; a derivation of this
+form with $d\in A$ is \emph{inner}, and one with $d\in M(A)$ is \emph{inner in
+$M(A)$} \cite[8.6.1]{Pedersen2018}. Every derivation is a unique combination
+$\delta=\delta_1+i\delta_2$ of $*$-derivations $\delta_1$ and $\delta_2$
+\cite[8.6.1]{Pedersen2018}.
+\end{definition}
+
+\begin{definition}[Inner and derivable automorphisms]\label{def:inner-derivable-automorphism}
+\uses{def:derivation, def:automorphism-group}
+Let $A$ be a C*-algebra and $\operatorname{Aut}(A)$ the group of its
+$*$-automorphisms. For a unitary $u$ in $M(A)$ the automorphism
+$\operatorname{Ad}(u)(x)=uxu^*$ is \emph{inner}. An automorphism $\alpha$ is
+\emph{derivable} if $\alpha=\exp(\delta)$ for a $*$-derivation $\delta$ of $A$
+\cite[8.6.1 and 8.7.1]{Pedersen2018}. The \emph{uniform topology} on
+$\operatorname{Aut}(A)$ is given by the operator norm $\|\alpha-\beta\|$, and
+$\operatorname{Aut}_{0}(A)$ denotes the connected component of the identity in
+this topology \cite[Corollary~8.7.8]{Pedersen2018}.
+\end{definition}
+
+\begin{theorem}[Sakai]\label{thm:sakai-bounded}
+\uses{def:derivation}
+Every derivation of a C*-algebra is bounded
+\cite[Proposition~8.6.3 and the notes in 8.6.17]{Pedersen2018}.
+\end{theorem}
+
+\begin{theorem}\label{thm:derivations-centre}
+\uses{def:derivation}
+Every derivation of a C*-algebra vanishes on its centre
+\cite[Theorem~2]{Kadison1966}.
+\end{theorem}
+
+\begin{theorem}[Sakai, Kadison]\label{thm:von-neumann-derivations}
+\uses{def:derivation, def:von-neumann-algebra}
+Every derivation of a von Neumann algebra is inner
+\cite[Corollary~8.6.6]{Pedersen2018}; see also \cite[Theorem~15]{Kadison1966}. This
+was proved by Sakai and by Kadison (see the notes in \cite[8.6.17]{Pedersen2018}), from
+Kadison's theorem that every derivation of a C*-algebra acting on a Hilbert
+space $H$ is \emph{spatial}, that is, of the form $\operatorname{ad}(d)$ for a
+bounded operator $d$ on $H$ \cite[p.~281 and Theorem~4]{Kadison1966}.
+\end{theorem}
+
+\begin{theorem}[Sakai]\label{thm:simple-derivations}
+\uses{def:derivation}
+Every derivation of a simple C*-algebra with unit is inner
+\cite[p.~205]{Sakai1968}. More generally, every derivation of a
+simple C*-algebra $A$ is inner in $M(A)$ \cite[Corollary~8.6.10]{Pedersen2018}.
+\end{theorem}
+
+\begin{theorem}\label{thm:continuous-trace-derivations}
+\uses{def:derivation, def:type-i-continuous-trace}
+Every derivation of a $\sigma$-unital C*-algebra with continuous trace is inner
+in $M(A)$ \cite[Proposition~8.6.11]{Pedersen2018}. Every derivation of a unital
+$n$-homogeneous C*-algebra is inner \cite[Theorem~1]{Sproston1976}.
+\end{theorem}
+
+\begin{theorem}[Akemann--Elliott--Pedersen]\label{thm:only-inner-derivations}
+\uses{thm:simple-derivations, thm:continuous-trace-derivations}
+For a separable C*-algebra $A$ the following conditions are equivalent
+\cite[Theorem~3.9]{AkemannPedersen1979}:
+\begin{enumerate}
+\item every derivation of the multiplier algebra $M(A)$ is inner, or
+  equivalently every derivation of $A$ is inner in $M(A)$
+  \cite[p.~1047]{AkemannPedersen1979};
+\item every summable central sequence in $A_+$ is trivial;
+\item $A=A_1\oplus A_2$, where $A_1$ has continuous trace and $A_2$ is the
+  restricted direct sum of simple C*-algebras.
+\end{enumerate}
+If $A$ is unital, then every derivation of $A$ is inner if and only if $A$ is
+the direct sum of finitely many C*-algebras, each simple or homogeneous of
+finite degree.
+\end{theorem}
+
+\begin{proof}
+The equivalence of the three conditions is
+\cite[Theorem~3.9]{AkemannPedersen1979}. Elliott had shown that condition
+(1) holds if and only if $A$ is the direct sum of a family of simple
+C*-algebras and a C*-algebra without nontrivial central sequences
+\cite[Theorem~1]{Elliott1977}, and the latter are the separable C*-algebras
+with continuous trace \cite[Theorem~2.4]{AkemannPedersen1979}. If $A$ is unital and has only inner
+derivations, then it has the stated form
+\cite[Corollary~3.10]{AkemannPedersen1979}. Conversely, simple unital
+summands and homogeneous summands of finite degree have only inner derivations
+by Theorems~\ref{thm:simple-derivations}
+and~\ref{thm:continuous-trace-derivations}, and a derivation of a finite
+direct sum preserves each summand, since it vanishes on the central
+projections (Theorem~\ref{thm:derivations-centre}).
+\end{proof}
+
+\begin{theorem}[Kadison--Lance--Ringrose]\label{thm:klr-closed}
+\uses{def:derivation, def:inner-derivable-automorphism}
+Let $A$ be a unital C*-algebra with centre $Z$. The inner derivations of $A$
+form a norm-closed subspace of the space of derivations if and only if there is
+a constant $k$ such that $d(a,Z)\leq k\|\operatorname{ad}(a)\|$ for every
+$a\in A$ \cite[p.~308]{Somerset1993}. If the inner derivations are norm
+closed, then the inner automorphisms form a closed subgroup of
+$\operatorname{Aut}(A)$ in the uniform topology, and for separable $A$ the
+converse also holds \cite[Theorem~5.3]{KadisonLanceRingrose1967}.
+If $A$ is separable and $\delta$ is a derivation such that $\exp(t\delta)$ is
+inner for uncountably many real $t$, then $\delta$ is inner
+\cite[Theorem~4.3]{KadisonLanceRingrose1967}.
+\end{theorem}
+
+\begin{theorem}[Somerset]\label{thm:somerset-orc}
+\uses{thm:klr-closed, def:connecting-order}
+Let $A$ be a noncommutative unital C*-algebra, and let $K_s(A)$ be the least
+constant in $[0,\infty]$ with $d(a,Z(A))\leq K_s(A)\|\operatorname{ad}(a)\|$
+for every self-adjoint $a\in A$. Then $K_s(A)=\tfrac12\operatorname{Orc}(A)$
+\cite[Theorem~4.4]{Somerset1993}. Consequently the inner derivations of a
+unital C*-algebra $A$ are norm closed if and only if
+$\operatorname{Orc}(A)<\infty$ \cite[Corollary~4.6]{Somerset1993}.
+\end{theorem}
+
+\begin{example}\label{ex:somerset-not-closed}
+\uses{thm:somerset-orc, ex:connecting-order-values}
+The unital subalgebra of continuous functions from $[0,1]$ to the $2\times2$
+matrices with infinite connecting order
+(Example~\ref{ex:connecting-order-values}) is a separable unital C*-algebra
+whose inner derivations are not norm closed
+\cite[Example~2.8 and Corollary~4.6]{Somerset1993}.
+\end{example}
+
+\begin{theorem}[Kadison--Ringrose]\label{thm:kadison-ringrose-log}
+\uses{def:inner-derivable-automorphism}
+If $\alpha$ is an automorphism of a C*-algebra $A$ with $\|\alpha-\iota\|<2$,
+where $\iota$ is the identity, then the principal logarithm
+$\operatorname{Log}\alpha$ is a $*$-derivation of $A$, so $\alpha$ is
+derivable \cite[Theorem~8.7.7]{Pedersen2018}; this is due to Kadison and
+Ringrose (see the notes in \cite[8.7.11]{Pedersen2018}). Every derivable
+automorphism lies in $\operatorname{Aut}_0(A)$, and every element of
+$\operatorname{Aut}_0(A)$ is a product of derivable automorphisms
+\cite[Corollary~8.7.8]{Pedersen2018}; moreover $\operatorname{Aut}_0(A)$ is an
+open subgroup of $\operatorname{Aut}(A)$ in the uniform topology
+\cite[Theorem~7]{KadisonRingrose1967}.
+\end{theorem}
+
+\begin{theorem}[Phillips--Raeburn]\label{thm:phillips-raeburn}
+\uses{def:inner-derivable-automorphism, def:type-i-continuous-trace, thm:dauns-hofmann}
+Let $A$ be a separable C*-algebra with continuous trace and spectrum $X$, and
+let $\operatorname{Aut}_{C_0(X)}(A)$ be the group of automorphisms of $A$ that
+commute with the central multipliers in $C_0(X)$
+(Theorem~\ref{thm:dauns-hofmann}). There is an exact sequence
+\[
+0\to\operatorname{Inn}(A)\to\operatorname{Aut}_{C_0(X)}(A)\to H^2(X,\mathbb Z)
+\]
+whose last map is surjective when $A$ is stable, where $\operatorname{Inn}(A)$
+is the group of automorphisms $\operatorname{Ad}(u)$ with $u$ a unitary
+multiplier and $H^2(X,\mathbb Z)$ is \v{C}ech cohomology
+\cite[1.2 and Theorem~2.1]{PhillipsRaeburn1980}.
+\end{theorem}

@@ -1,18 +1,13 @@
 (sec-lengths-primitive-ideal-space)=
 # Dynamical lengths and the primitive ideal space
 
-A linear map $\delta\colon A\to A$ on a C*-algebra $A$ with
-$\delta(ab)=\delta(a)b+a\delta(b)$ and $\delta(a^*)=\delta(a)^*$ is a
-$*$-*derivation*. The *inner* ones are the maps
-$\operatorname{ad}(ia)(b)=i(ab-ba)$ with $a=a^*\in A$. For a unital
-C*-algebra $A$, a closed-graph argument of Kadison, Lance and Ringrose shows
-that the inner derivations form a norm-closed subspace of the derivations
-exactly when the distance from $a$ to the centre of $A$ is bounded by a
-constant multiple of the norm of $b\mapsto ab-ba$, and Somerset computed the
-best such constant for self-adjoint $a$ from the primitive ideal space of $A$
-(p. 308 and Theorem 4.4 of {cite}`Somerset1993`). Thus a topological
-invariant of the primitive ideal space decides whether the inner derivations
-are norm closed (Corollary 4.6 of {cite}`Somerset1993`). The derivation length and
+For a unital C*-algebra $A$, the inner derivations form a norm-closed subspace
+of the derivations exactly when the distance from $a$ to the centre of $A$ is
+bounded by a constant multiple of the norm of $\operatorname{ad}(a)$, and
+Somerset computed the best such constant for self-adjoint $a$ from the
+primitive ideal space of $A$; thus a topological invariant of the primitive
+ideal space decides whether the inner derivations are norm closed
+({prf:ref}`thm-klr-closed` and {prf:ref}`thm-somerset-orc`). The derivation length and
 the automorphism length of LogicArtificialis {cite}`LupiniDerivationLength2026`
 measure, on the scale $\omega_1^{\mathrm{Ph}}$ of
 {prf:ref}`def-cc-fractional-classes`, how far the inner derivations and
@@ -111,21 +106,8 @@ LogicArtificialis are proved in the preprint
 {cite}`LupiniDerivationLength2026`.
 :::
 
-The *primitive ideal space* $\operatorname{Prim}(A)$ of a C*-algebra $A$ is
-the set of kernels of its irreducible representations
-({prf:ref}`def-representation`) with the hull–kernel topology; it is
-compact when $A$ is unital (p. 313 of {cite}`Somerset1993`).
-
-:::{prf:definition} Connecting order
-:label: def-la-connecting-order
-
-For a topological space $X$, let two points be adjacent if they cannot be
-separated by disjoint open sets. The *connecting order*
-$\operatorname{Orc}(X)$ is the supremum of the diameters of the connected
-components of the resulting graph, where a single point has diameter one
-(Section 2, p. 309 of {cite}`Somerset1993`). In particular
-$\operatorname{Orc}(X)=1$ when $X$ is Hausdorff.
-:::
+The primitive ideal space $\operatorname{Prim}(A)$ and the connecting order
+$\operatorname{Orc}(A)$ are as in [](#sec-primitive-ideal-space).
 
 :::{prf:theorem} LogicArtificialis {cite}`LupiniPrimitive2026`
 :label: thm-la-prim-residuals
