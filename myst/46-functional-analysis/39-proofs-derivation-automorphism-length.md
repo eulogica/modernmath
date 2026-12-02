@@ -1725,7 +1725,7 @@ Let $\mathfrak{g}$ be a Banach–Lie algebra whose norm is compatible with
 its Lie bracket. An *ideal* of $\mathfrak{g}$ is a subspace $\mathfrak{h
 }$ such that for $x\in \mathfrak{h}$ and $a\in \mathfrak{g}$, $\left[ a,x
 \right] \in \mathfrak{h}$. Thus, $\mathfrak{h}$ is invariant with respect to
-all the inner derivations of $\mathfrak{g}$ (Section 1.4 of {cite}`BourbakiLie1989`). A *Banach–Lie ideal* of $\mathfrak{g}$ is a (not
+all the inner derivations of $\mathfrak{g}$. A *Banach–Lie ideal* of $\mathfrak{g}$ is a (not
 necessarily closed) ideal that is also a Banach–Lie algebra, with respect
 to a norm $\left\Vert \cdot \right\Vert _{\mathfrak{h}}$ for which the
 inclusion $\mathfrak{h}\rightarrow \mathfrak{g}$ is continuous and which
