@@ -43,7 +43,7 @@
 /borel-complexity/dichotomies	/mathematical-logic/dichotomies
 /borel-complexity/operator-ranges	/mathematical-logic/operator-ranges
 /borel-complexity/orbit-equivalence-relations	/mathematical-logic/orbit-equivalence-relations
-/borel-complexity/polish-group-actions	/mathematical-logic/polish-group-actions
+/borel-complexity/polish-group-actions	/mathematical-logic/groups-and-actions
 /borel-complexity/polish-spaces	/general-topology/polish-spaces
 /borel-complexity/polish-subgroups	/mathematical-logic/polish-subgroups
 /borel-complexity/proofs-complexity	/mathematical-logic/proofs-complexity
@@ -110,7 +110,7 @@
 /polish-groups/cli-groups	/topological-groups/cli-groups
 /polish-groups/locally-compact	/topological-groups/locally-compact
 /polish-groups/non-archimedean	/topological-groups/non-archimedean
-/polish-groups/polish-group-actions	/mathematical-logic/groups-and-actions
+/polish-groups/polish-group-actions	/mathematical-logic/polish-group-actions
 /polish-groups/polish-groups	/topological-groups/polish-groups
 /polish-groups/subgroups-quotients	/topological-groups/subgroups-quotients
 /polish-groups/tsi-groups	/topological-groups/tsi-groups

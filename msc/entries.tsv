@@ -4,12 +4,12 @@
 # and a note on the choice. Every entry has exactly one line, in document order;
 # msc/tools/msc.py check fails otherwise. Codes are five-character subjects of MSC2020.
 stem	primary	secondary	note
-03-mathematical-logic/01-groups-and-actions	03E15	54H15 22F05	
+03-mathematical-logic/01-polish-group-actions	03E15	54H15 22F05	
 03-mathematical-logic/02-standard-borel-spaces	03E15	28A05 54H05	
 03-mathematical-logic/03-analytic-sets	03E15	54H05 28A05	
 03-mathematical-logic/04-borel-hierarchy	03E15	54H05	
 03-mathematical-logic/05-wadge	03E15	03E60 54H05	
-03-mathematical-logic/06-polish-group-actions	03E15	54H15 22F05	
+03-mathematical-logic/06-groups-and-actions	03E15	54H15 22F05	
 03-mathematical-logic/07-borel-reducibility	03E15	54H05	
 03-mathematical-logic/08-dichotomies	03E15		
 03-mathematical-logic/09-countable-borel	03E15	37A20	
