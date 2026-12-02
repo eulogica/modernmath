@@ -1,0 +1,55 @@
+# Formalisations of statements of the area Associative rings and algebras (16-XX)
+# (see formal/README.md).
+
+def:semisimple-ring:
+  - decl: IsSemisimpleRing
+    match: definition
+    note: >-
+      IsSemisimpleRing R says that R is semisimple as a left module over itself,
+      that is, left semisimple.
+    checked: 2026-11-29
+
+thm:wedderburn-artin:
+  - decl: [IsSemisimpleRing.exists_ringEquiv_pi_matrix_divisionRing, IsSemisimpleRing.exists_algEquiv_pi_matrix_divisionRing]
+    match: partial
+    note: >-
+      The existence of the decomposition, also as algebras over a commutative
+      ring. The uniqueness of the factors and the number of simple modules are
+      not part of these declarations.
+    checked: 2026-11-29
+
+thm:maschke:
+  - decl: MonoidAlgebra.Submodule.exists_isCompl
+    match: partial
+    note: >-
+      The direction "if", over a field k whose characteristic does not divide
+      |G|: every submodule of a k[G]-module has a complement, so every
+      k[G]-module, and k[G] itself, is semisimple. The converse, and the case
+      of a ring k, are not formalised there.
+    checked: 2026-11-29
+
+thm:nakayama:
+  - decl: Submodule.eq_bot_of_le_smul_of_le_jacobson
+    match: partial
+    note: >-
+      For commutative rings, the implication (1) ⇒ (2): if an ideal I is
+      contained in the Jacobson radical and a finitely generated module N
+      satisfies N ⊆ IN, then N = 0.
+    checked: 2026-11-29
+
+thm:jacobson-density:
+  - decl: jacobson_density
+    match: same
+    note: >-
+      For a semisimple left R-module M, every endomorphism of M as a module
+      over End_R(M) agrees on each finite set with the action of an element of
+      R, which is Definition~\ref{def:dense-action}.
+    checked: 2026-11-29
+
+thm:wedderburn-little:
+  - decl: littleWedderburn
+    match: same
+    note: >-
+      As an instance: every finite division ring is a field, with the same
+      ring structure.
+    checked: 2026-11-29

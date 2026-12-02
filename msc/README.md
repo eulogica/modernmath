@@ -78,7 +78,7 @@ the pages of the tree into the site:
   styled by `tools/msc.css`): "ModernMath" shows the classes that the entries are
   placed under or name, with the entries as the outer ring, and "All of MSC2020"
   every class. `/msc/#class=46B20` opens it at a class, and
-  `/msc/#entry=banach-spaces/16-uniform-convexity` at an entry.
+  `/msc/#entry=46-functional-analysis/15-uniform-convexity` at an entry.
 * `/msc/data/`: `msc.sqlite`, `msc-tree.json`, `msc-crossref.json`, and `msc.json`,
   which the interactive page reads.
 

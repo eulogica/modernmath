@@ -25,33 +25,36 @@ project:
     enumerator: "%s"
   toc:
     - file: index.md
-    - file: category-theory/index.md
+    - file: 03-mathematical-logic/index.md
       children:
-        - pattern: category-theory/[0-9]*.md
-    - file: noncommutative-algebra/index.md
+        - pattern: 03-mathematical-logic/[0-9]*.md
+    - file: 06-order/index.md
       children:
-        - pattern: noncommutative-algebra/[0-9]*.md
-    - file: ordered-algebra/index.md
+        - pattern: 06-order/[0-9]*.md
+    - file: 12-field-theory/index.md
       children:
-        - pattern: ordered-algebra/[0-9]*.md
-    - file: topological-algebra/index.md
+        - pattern: 12-field-theory/[0-9]*.md
+    - file: 16-associative-rings/index.md
       children:
-        - pattern: topological-algebra/[0-9]*.md
-    - file: polish-groups/index.md
+        - pattern: 16-associative-rings/[0-9]*.md
+    - file: 18-category-theory/index.md
       children:
-        - pattern: polish-groups/[0-9]*.md
-    - file: borel-complexity/index.md
+        - pattern: 18-category-theory/[0-9]*.md
+    - file: 20-group-theory/index.md
       children:
-        - pattern: borel-complexity/[0-9]*.md
-    - file: banach-spaces/index.md
+        - pattern: 20-group-theory/[0-9]*.md
+    - file: 22-topological-groups/index.md
       children:
-        - pattern: banach-spaces/[0-9]*.md
-    - file: c-star-algebras/index.md
+        - pattern: 22-topological-groups/[0-9]*.md
+    - file: 37-dynamical-systems/index.md
       children:
-        - pattern: c-star-algebras/[0-9]*.md
-    - file: topological-dynamics/index.md
+        - pattern: 37-dynamical-systems/[0-9]*.md
+    - file: 46-functional-analysis/index.md
       children:
-        - pattern: topological-dynamics/[0-9]*.md
+        - pattern: 46-functional-analysis/[0-9]*.md
+    - file: 54-general-topology/index.md
+      children:
+        - pattern: 54-general-topology/[0-9]*.md
   exclude:
     - bibliography.md
 site:
