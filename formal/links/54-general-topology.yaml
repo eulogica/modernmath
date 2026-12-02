@@ -1,0 +1,12 @@
+# Formalisations of statements of the area General topology (54-XX)
+# (see formal/README.md).
+
+thm:baire-category:
+  - decl: [BaireSpace.of_completelyPseudoMetrizable, dense_iInter_of_isOpen]
+    match: general
+    note: >-
+      Every completely pseudo-metrizable space is a Baire space; completely
+      metrizable spaces are the Hausdorff ones. dense_iInter_of_isOpen is the
+      defining property of a Baire space: a countable intersection of dense
+      open sets is dense.
+    checked: 2026-11-29

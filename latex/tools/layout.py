@@ -1,18 +1,26 @@
 #!/usr/bin/env python3
-"""The layout of ModernMath: its parts, and where the files of each entry are.
+"""The layout of ModernMath: its areas, and where the files of each entry are.
 
 Every tool reads the structure of the encyclopaedia from here (standard library only).
 
 An entry is named by its *stem*, its path under latex/entries/ without ".tex":
 
-  * ``00-modernmath``               the front matter, twin of myst/index.md;
-  * ``polish-groups/00-about``      the introduction of a part, twin of myst/polish-groups/index.md;
-  * ``polish-groups/03-automatic-continuity``  an entry, twin of myst/polish-groups/03-automatic-continuity.md.
+  * ``00-modernmath``                          the front matter, twin of myst/index.md;
+  * ``22-topological-groups/00-about``         the introduction of an area, twin of
+                                               myst/22-topological-groups/index.md;
+  * ``22-topological-groups/07-polish-groups`` an entry, twin of
+                                               myst/22-topological-groups/07-polish-groups.md.
 
-latex/modernmath.tex inputs the front matter and one ``entries/<part>/part.tex`` per
-part; each part.tex starts with ``\\part{...}``, names the strands of the map of the
-encyclopaedia in comments (``% strand: 03-automatic-continuity Baire category``) and
-inputs the entries of the part in order.
+ModernMath is a tree whose root is the front matter: below it come the areas of
+MSC2020 (msc/), and each area holds the entries whose primary MSC2020 code lies in it
+(msc/entries.tsv). In the LaTeX document, and in the code of the tools, an area is a
+*part*: latex/modernmath.tex inputs the front matter and one ``entries/<area>/part.tex``
+per area; each part.tex starts with ``\\part{...}``, names the strands of the map of
+the encyclopaedia in comments (``% strand: 04-normed-spaces 46Bxx Normed linear
+spaces ...``: one strand for each sub-area of MSC2020, and one for the entries of
+proofs) and inputs the entries of the area in order: by sub-area, in the order of
+MSC2020, and within a sub-area in an order where each entry relies mostly on those
+before it. msc/tools/msc.py check enforces this placement.
 """
 
 import re
@@ -33,20 +41,24 @@ MAIN = "modernmath.tex"
 PDF = "modernmath.pdf"
 FRONT = "00-modernmath"
 
-# The parts, in the order of the encyclopaedia (each relies mostly on the parts
-# before it): (folder and path, title, tag block).
-# Tags are four characters, digits and capital letters; the first one is the part's
-# block, so that work on different parts never assigns the same tag.
+# The areas of MSC2020 that hold entries, in the order of MSC2020: (folder and path,
+# title as in MSC2020, tag block). The folder is the area's two-digit code and a short
+# name; the MyST site drops the code from addresses (modernmath.com/functional-analysis/).
+# Tags are four characters, digits and capital letters; the first one of a new tag is
+# its area's block, so that work on different areas never assigns the same tag. The
+# blocks 0-8 belonged to the nine parts that the areas replaced (2 December 2026); the
+# tags they assigned keep naming their items.
 PARTS = [
-    ("category-theory", "Category theory", 6),
-    ("noncommutative-algebra", "Noncommutative algebra", 8),
-    ("ordered-algebra", "Ordered algebraic structures", 3),
-    ("topological-algebra", "Topological algebra", 7),
-    ("polish-groups", "Polish groups", 2),
-    ("borel-complexity", "Borel complexity", 1),
-    ("banach-spaces", "Banach spaces", 5),
-    ("c-star-algebras", "C*-algebras", 4),
-    ("topological-dynamics", "Topological dynamics", 0),
+    ("03-mathematical-logic", "Mathematical logic and foundations", 9),  # 03-XX, tags 9...
+    ("06-order", "Order, lattices, ordered algebraic structures", 10),  # 06-XX, tags A...
+    ("12-field-theory", "Field theory and polynomials", 11),  # 12-XX, tags B...
+    ("16-associative-rings", "Associative rings and algebras", 12),  # 16-XX, tags C...
+    ("18-category-theory", "Category theory; homological algebra", 13),  # 18-XX, tags D...
+    ("20-group-theory", "Group theory and generalizations", 14),  # 20-XX, tags E...
+    ("22-topological-groups", "Topological groups, Lie groups", 15),  # 22-XX, tags F...
+    ("37-dynamical-systems", "Dynamical systems and ergodic theory", 16),  # 37-XX, tags G...
+    ("46-functional-analysis", "Functional analysis", 17),  # 46-XX, tags H...
+    ("54-general-topology", "General topology", 19),  # 54-XX, tags J...
 ]
 BLOCK = {slug: block for slug, _, block in PARTS}
 PART_TITLE = {slug: title for slug, title, _ in PARTS}
@@ -119,14 +131,19 @@ def stem_of_tex(path):
     return rel[:-4]
 
 
+def unnumbered(name):
+    """A file or folder name without its leading number, as mystmd writes addresses."""
+    return re.sub(r"^[0-9_.-]+", "", name)
+
+
 def myst_slug(stem):
     """The page of a stem on the MyST site, relative to its front page."""
     if stem == FRONT:
         return ""
     part, name = stem.split("/", 1)
     if name == "00-about":
-        return f"{part}/"
-    return f"{part}/{re.sub(r'^\d+-', '', name)}/"
+        return f"{unnumbered(part)}/"
+    return f"{unnumbered(part)}/{unnumbered(name)}/"
 
 
 def myst_pages(latex_dir=LATEX):
@@ -134,8 +151,14 @@ def myst_pages(latex_dir=LATEX):
     return [ROOT / myst_rel(stem) for stem in stems(latex_dir)]
 
 
+# The .bib files, as listed in latex/modernmath.tex and myst/myst.yml: the shared one,
+# then one for each of the nine former parts (the works cited in its entries).
+BIBLIOGRAPHY_FILES = ["shared", "category-theory", "noncommutative-algebra", "ordered-algebra",
+                      "topological-algebra", "polish-groups", "borel-complexity",
+                      "banach-spaces", "c-star-algebras", "topological-dynamics"]
+
+
 def bibliographies():
-    """The .bib files: the shared one first, then one per part that has one."""
-    files = [ROOT / "references" / "shared.bib"]
-    files += [ROOT / "references" / f"{slug}.bib" for slug, _, _ in PARTS]
+    """The .bib files, the shared one first."""
+    files = [ROOT / "references" / f"{name}.bib" for name in BIBLIOGRAPHY_FILES]
     return [f for f in files if f.exists()]
