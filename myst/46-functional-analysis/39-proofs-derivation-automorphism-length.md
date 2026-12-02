@@ -1273,8 +1273,7 @@ $$
 $$
 
 whenever $x,zx\in W$. Set $\delta :=\eta /2$. Suppose that $x,x^{\prime }\in
-W_{1}$ satisfy $\varrho_{1}\left( x,x^{\prime }\right) \leq \delta $. Since $\eta
->\varrho_{1}\left( x,x^{\prime }\right) $, we have $\eta \in R_{0}(x^{\prime
+W_{1}$ satisfy $\varrho_{1}\left( x,x^{\prime }\right) \leq \delta $. Since $\eta >\varrho_{1}\left( x,x^{\prime }\right) $, we have $\eta \in R_{0}(x^{\prime
 }x^{-1})$. Hence there exists a sequence $\left( w_{n}\right) $ in $N$ such
 that $\varrho_{\infty }\left( w_{n},1\right) \leq \eta $ for every $n$ and, after
 discarding finitely many terms if necessary:
