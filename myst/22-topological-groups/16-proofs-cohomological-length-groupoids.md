@@ -4219,8 +4219,7 @@ be the quotient map. Suppose that
 $$
 \begin{aligned}
 \operatorname{Ph}^{0}Z_{\mathrm{b}}^{1}(G;\mathbb{R})\cap \Lambda & \subseteq
-B_{\mathrm{b}}^{1}(G;\mathbb{R})\quad \text{(this is 
-\eqref{eq:gcl-value-no-integral-infinitesimals-stage-one})},
+B_{\mathrm{b}}^{1}(G;\mathbb{R}),
 \end{aligned}
 $$ (eq-gcl-six-no-integral-infinitesimals)
 
@@ -4232,7 +4231,7 @@ Z_{\mathrm{b}}^{1}(G;\mathbb{R})/\operatorname{Ph}^{0}Z_{\mathrm{b}}^{1}(G;
 \end{aligned}
 $$ (eq-gcl-six-closed-integral-lattice)
 
-Then residual exponentiation is a bijective airomorphism 
+The first of these conditions is {eq}`eq-gcl-value-no-integral-infinitesimals-stage-one`. Then residual exponentiation is a bijective airomorphism 
 
 $$
 \operatorname{Ph}^{0}H_{\mathrm{b}}^{1}(G;\mathbb{R})\cong
