@@ -1265,7 +1265,7 @@ where the direct limit is taken over refinements of finite open covers. We
 use the check accent throughout to distinguish this cohomology of the
 underlying space from the continuous groupoid cohomology $H^{q}(G;M)$.
 Standard references for Čech cohomology and its comparison with other
-cohomology theories include {cite}`Spanier1966`; for the homotopy-classification viewpoint used here, see also Section 5 of {cite}`BergfalkLupiniPanagiotopoulos2024b`.
+cohomology theories include (Sections 6.7–6.9 of {cite}`Spanier1966`); for the homotopy-classification viewpoint used here, see also Section 5 of {cite}`BergfalkLupiniPanagiotopoulos2024b`.
 
 The case relevant to circle-valued cochains is $q=1$ and $M=\mathbb{Z}$. Let 
 $\eta\in\check{\mathrm{H}}^{1}(\mathbb{T};\mathbb{Z})\cong\mathbb{Z}$ be the
