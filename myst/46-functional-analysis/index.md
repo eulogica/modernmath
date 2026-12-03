@@ -66,7 +66,12 @@ derivation length and automorphism length of separable unital C*-algebras
 primitive ideal space ([](#sec-lengths-primitive-ideal-space)), from
 preprints of LogicArtificialis whose proofs are reproduced in
 [](#sec-proofs-derivation-automorphism-length)
-and [](#sec-proofs-lengths-primitive-ideal-space).
+and [](#sec-proofs-lengths-primitive-ideal-space). Cartan pairs and Renault's
+twisted groupoid model ([](#sec-cartan-pairs)) lead to the dynamical
+length of a Cartan pair, which compares the cohomological lengths of its Weyl
+groupoid with these lengths ([](#sec-dynamical-length-cartan-pairs)), from
+a preprint of LogicArtificialis whose proofs are reproduced in
+[](#sec-proofs-dynamical-length-cartan-pairs).
 
 The entries on Banach spaces use the Baire category theorem
 ({prf:ref}`thm-baire-category`), in the area

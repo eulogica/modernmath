@@ -169,6 +169,9 @@ representations, with von Neumann algebras, states, the
 Gelfand–Naimark–Segal construction and compact operators; and the main
 constructions and examples: AF algebras, multiplier algebras and extensions,
 completely positive maps, tensor products and nuclearity, and Cuntz algebras.
+It continues with the primitive ideal space, derivations and automorphisms and
+their lengths, and Cartan pairs, whose dynamical length compares these lengths
+with the cohomological lengths of the Weyl groupoid.
 
 [General topology](#sec-about-general-topology) treats Polish spaces, with the
 Baire category theorem, and Baire category and automatic continuity for Polish
