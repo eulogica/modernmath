@@ -172,8 +172,11 @@ stem	primary	secondary	note
 46-functional-analysis/38-lengths-primitive-ideal-space	46L40	46L57 03E15 54H05	
 46-functional-analysis/39-cartan-pairs	46L05	22A22 46L55	
 46-functional-analysis/40-dynamical-length-cartan-pairs	46L40	46L57 22A22 03E15 54H05	
-46-functional-analysis/41-proofs-derivation-automorphism-length	46L57	46L40 03E15 22A05	
-46-functional-analysis/42-proofs-lengths-primitive-ideal-space	46L40	46L57 03E15 54H05	
-46-functional-analysis/43-proofs-dynamical-length-cartan-pairs	46L40	46L57 22A22 03E15 54H05	
+46-functional-analysis/41-fell-algebras	46L05	46L35 46L45	
+46-functional-analysis/42-dynamical-spectra-af	46L40	46L57 46L35 22A22 03E15	
+46-functional-analysis/43-proofs-derivation-automorphism-length	46L57	46L40 03E15 22A05	
+46-functional-analysis/44-proofs-lengths-primitive-ideal-space	46L40	46L57 03E15 54H05	
+46-functional-analysis/45-proofs-dynamical-length-cartan-pairs	46L40	46L57 22A22 03E15 54H05	
+46-functional-analysis/46-proofs-dynamical-spectra-af	46L40	46L57 46L35 22A22 03E15	
 54-general-topology/01-polish-spaces	54E50	54E52 03E15	
 54-general-topology/02-automatic-continuity	54H11	22A05 54E52	

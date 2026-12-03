@@ -410,6 +410,8 @@ coordinates of the dynamical length of a separable unital Cartan pair, already
 with trivial twist and principal amenable Weyl groupoid: standard AF diagonals of
 $2$-subhomogeneous AF algebras realise every countable successor ordinal and,
 over every nonzero countable ordinal $\mu$, both $\mu+\tfrac12$ and
-$\mu+\tfrac12+\varepsilon$ (Remark 6.27 of {cite}`LupiniCartanLength2026`),
-Theorem 1.4(i) and (iii), Corollaries 8.19 and 9.15 of {cite}`LupiniAFSpectra2026`.
+$\mu+\tfrac12+\varepsilon$ (Remark 6.27 of {cite}`LupiniCartanLength2026`)
+({prf:ref}`thm-la-afs-spectrum` and {prf:ref}`thm-la-afs-realizations`).
+[](#sec-dynamical-spectra-af) computes all the dynamical spectra of AF
+algebras and their Cartan pairs.
 :::
