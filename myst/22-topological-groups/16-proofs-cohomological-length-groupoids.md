@@ -238,7 +238,7 @@ source and range maps, and $G^{(2)}$ for the space of composable pairs. A
 *topological groupoid* is a groupoid for which the arrow and unit
 spaces are topological spaces and all the structure maps are continuous. Source and range are not assumed open in this definition. They are open
 simultaneously, since inversion is a homeomorphism. It
-is *\'{e}tale* when $s$, or equivalently $r$, is a local homeomorphism;
+is *étale* when $s$, or equivalently $r$, is a local homeomorphism;
 in that case both maps are open.
 See Chapter I, Sections 1 and 2 of {cite}`Renault1980`, Section 2.2 of {cite}`Paterson1999` and Chapter 8 of {cite}`Sims2020` for the general theory.
 
@@ -414,7 +414,7 @@ The continuous-cochain theory used here sits alongside sheaf-cohomological
 and homological theories. Tu gave a common sheaf- and
 Čech-cohomological framework on
 the nerve $G_\bullet$, endowed degreewise with its topology, encompassing
-Haefliger's cohomology for \'{e}tale groupoids and Moore's cohomology for locally compact groups (Propositions 6.2 and 7.1 of {cite}`Tu2006`). More precisely, if
+Haefliger's cohomology for étale groupoids and Moore's cohomology for locally compact groups (Propositions 6.2 and 7.1 of {cite}`Tu2006`). More precisely, if
 $\mathcal{T}$ denotes the simplicial sheaf associated with the trivial
 $G$-module $G^{(0)}\times\mathbb{T}$, Tu identifies
 $\check{\mathrm{H}}^2(G_\bullet;\mathcal{T})$ with
@@ -426,9 +426,9 @@ also identified with the Brauer group of $G$
 This degree-two extension cohomology should be distinguished from the
 ordinary degree-one groups used below, which depend only on the base
 groupoid. On the homological side, Crainic and Moerdijk constructed a
-Morita-invariant sheaf homology theory for \'{e}tale groupoids and
+Morita-invariant sheaf homology theory for étale groupoids and
 established its relation by duality to Haefliger cohomology (Section 3, Corollary 4.6 and Section 5 of {cite}`CrainicMoerdijk2000`). Matui developed the constant-coefficient
-homology theory of \'{e}tale groupoids and studied it, for second-countable
+homology theory of étale groupoids and studied it, for second-countable
 ones with compact totally disconnected unit space, in Cantor-dynamical examples (Definition 3.1 and Subsection 4.2 of {cite}`Matui2012`). These homology groups are related to,
 but should not be identified with, the continuous cohomology groups used
 here.
@@ -853,7 +853,7 @@ $$
 \mathbb{R})
 $$
 
-is a continuous linear bijection from a Banach space onto a Fr\'{e}chet
+is a continuous linear bijection from a Banach space onto a Fréchet
 space. The open mapping theorem makes its inverse continuous. A basic
 zero-neighbourhood in the compact-open topology is determined by finitely
 many compact subsets of $G$; replacing them by their union and rescaling
@@ -1145,7 +1145,7 @@ from Subsection [](#sec-gcl-vanishing-at-the-boundary).
 :::{prf:proposition}
 :label: prop-gcl-boundary-long-exact-sequence
 
-Let $V$ be a separable Fr\'{e}chet
+Let $V$ be a separable Fréchet
 space with trivial $G $-action. There is a long exact sequence of groups
 with a Polish cover
 
@@ -3250,8 +3250,8 @@ $$
  F_{\gamma+1}=\bigcap_{t>0}M W_t^\gamma.
 $$ (eq-gcl-groupoid-terminal-successor-formulas)
 
-The real stages $E_\gamma$ are separable Fr\'{e}chet spaces. This is the
-cocycle instance of the Fr\'{e}chet- and Banach-regularity observations for
+The real stages $E_\gamma$ are separable Fréchet spaces. This is the
+cocycle instance of the Fréchet- and Banach-regularity observations for
 Solecki subspaces under suitable hypotheses developed in
 Section 9 of {cite}`LupiniDerivationLength2026`. Indeed,
 joint continuity of scalar multiplication was established in the proof
@@ -3298,7 +3298,7 @@ $av/(a+\delta)\in D_{\gamma,a}$ for every $\delta>0$, and one lets
 $\delta\downarrow0$ in $E_\gamma$.
 
 A $p_\gamma$-Cauchy sequence is Cauchy for every continuous seminorm of
-the Fr\'{e}chet space $E_\gamma$, so has a limit there. Closedness of
+the Fréchet space $E_\gamma$, so has a limit there. Closedness of
 the disks upgrades this convergence to $p_\gamma$-convergence and puts
 the limit in $V_\gamma$. Hence $(V_\gamma,p_\gamma)$ is Banach.
 Since $N\subseteq V_\gamma$, the first formula in
