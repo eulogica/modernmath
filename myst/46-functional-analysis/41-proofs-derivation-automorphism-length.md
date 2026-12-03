@@ -356,7 +356,7 @@ A *Banach space with a Polish cover* is a quotient $V/L$ of a
 separable Banach space by a linear subspace that is itself separable
 Banach for a possibly finer topology making the inclusion continuous.
 It is *phantom* when $L$ is dense in $V$. The analogous terminology
-for Fr\'{e}chet spaces is used at limit stages.
+for Fréchet spaces is used at limit stages.
 
 (sec-dal-homomorphisms)=
 ### Homomorphisms
@@ -1515,8 +1515,8 @@ diffeomorphism.
 
 More generally, one can define *locally convex* Lie groups (Chapter
 5 of {cite}`GlocknerNeeb2026`), that is, locally convex manifolds
-such that the group operations are smooth; a *Fr\'{e}chet–Lie group* is
-one modelled on a Fr\'{e}chet space. Such a group need not be locally
+such that the group operations are smooth; a *Fréchet–Lie group* is
+one modelled on a Fréchet space. Such a group need not be locally
 exponential (Example 5.6.11 of {cite}`GlocknerNeeb2026`).
 
 If $A$ is an associative unital Banach algebra, then one denotes by $\mathrm{
@@ -2025,8 +2025,8 @@ The first phantom subgroup $\mathrm{Ph}^1\mathrm{aut}(A)$ is a separable Banach
 space and $\mathrm{Ph}^1\mathrm{out}(A)$ is a phantom Banach space.
 By Proposition 10.1 of {cite}`LupiniJEMS2026`, every successor
 phantom subgroup $\mathrm{Ph}^\alpha\mathrm{aut}(A)$ is Banach.
-At limit stages the canonical topology is Fr\'{e}chet; being Banach
-is not asserted there. The Fr\'{e}chet assertion follows from
+At limit stages the canonical topology is Fréchet; being Banach
+is not asserted there. The Fréchet assertion follows from
 Theorem 9.3 of {cite}`LupiniJEMS2026`.
 
 :::{prf:definition}
@@ -2773,7 +2773,7 @@ Aut}\left( A\right) \right) $-uniformly continuous, as required in
 is moreover injective; see {prf:ref}`lem-dal-exp-homeomorphism` below, where
 this is proved in the form in which it will be used.
 
-The following argument was suggested by Ilja Gogi\'{c}. Define 
+The following argument was suggested by Ilja Gogić. Define 
 
 $$
 \varsigma :\mathrm{inn}(A)\times \mathrm{aut}(A)\rightarrow \mathrm{Inn}(A)
@@ -4697,7 +4697,7 @@ then $\mathrm{inn}(A)\in\Gamma(\mathrm{Ph}^{1+\beta}\mathrm{aut}(A))$.
 Put $X=\mathrm{Ph}^{1+\beta}\mathrm{aut}(A)$,
 $Y=\mathrm{Ph}^{1+\beta}\mathrm{Aut}(A)$, $N=\mathrm{inn}(A)$, and
 $M=\mathrm{Inn}(A)$. The canonical topology makes $X$ a
-Fr\'{e}chet space, and its inclusion into the operator-norm space
+Fréchet space, and its inclusion into the operator-norm space
 $\mathrm{Ph}^1\mathrm{aut}(A)$ is continuous. For $d\in X$ put
 
 $$
@@ -5781,7 +5781,7 @@ All uses of the classification here refer to
 Amended Theorem 6.1 of {cite}`LupiniErratum2026`.
 If $a$ were a nonzero limit $\lambda$, {prf:ref}`thm-dal-lupini-complexity` would give exact complexity
 $\boldsymbol{\Pi}^0_{1+\lambda}$ for the Banach subspace $N$ of
-the Fr\'{e}chet space $X$. This is excluded by
+the Fréchet space $X$. This is excluded by
 Amended Theorem 10.2 of {cite}`LupiniErratum2026`.
 The table then excludes nonzero limit $b$ as well.
 Finally, when $\beta=0$, the condition $a=0$ says that inner
@@ -6393,7 +6393,7 @@ $s=\mathrm{rk}_{\mathrm{S}}(Q/M)$. The denominator $N$ is Banach.
 By Amended Theorem 10.2 of {cite}`LupiniErratum2026`,
 $r$ cannot be a nonzero limit ordinal: such a rank would give the
 same limit phantom length and exact multiplicative limit complexity,
-which is excluded for a Banach subspace of a Fr\'{e}chet space.
+which is excluded for a Banach subspace of a Fréchet space.
 If $r>0$, write $r=\gamma+1$. {prf:ref}`prop-dal-scalar-integral-saturation-termination` and {prf:ref}`lem-dal-scalar-separable-exponential-lift` give $s\leq r$.
 {prf:ref}`prop-dal-preliminary-stage-bounds` gives
 $r\leq s$, so $r=s$.

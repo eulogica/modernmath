@@ -291,13 +291,17 @@ derivation and automorphism lengths in Theorem 4.1(4) of {cite}`LupiniCartanLeng
 together with {prf:ref}`thm-la-gcl-coefficients`. The proof is in
 [](#sec-proofs-cohomological-length-groupoids).
 
-:::{prf:remark} Open problems
+:::{prf:remark} The two exceptional pairs
 :label: rem-la-gcl-open-problems
 
-It is not known whether a locally compact Polish groupoid with compact unit space
-realizes either of the pairs
+The preprint asks whether a locally compact Polish groupoid with compact unit
+space realizes either of the pairs
 $(\ell^1_{\mathrm b}(G;\mathbb{R}),\ell^1(G;\mathbb{T}))=(1,\tfrac12+\varepsilon)$
 or $(\tfrac32,\tfrac32-\varepsilon)$; by {prf:ref}`thm-la-gcl-open-source` such a
 groupoid would have a source map that is not open
-(Question 3.44 and Problem 4.8 of {cite}`LupiniGroupoidLength2026`).
+(Question 3.44 and Problem 4.8 of {cite}`LupiniGroupoidLength2026`). A later preprint
+of LogicArtificialis answers both questions: the first pair is realized by a
+principal groupoid on the circle whose source map is not open
+({prf:ref}`thm-la-dlc-exceptional-pair`), and the second pair never occurs
+({prf:ref}`cor-la-dlc-no-lower-pair`).
 :::

@@ -1581,7 +1581,7 @@ Giordano–Pestov {cite}`GiordanoPestov2007`, Section 2 and is therefore extreme
 :label: rem-cu-remark-4
 
 The strict topology is essential. This argument concerns point-norm
-automorphisms and does not prove amenability of norm $U(B^+)$. Kučerovsk\'y–Ng {cite}`KucerovskyNg2009`, Theorem 3.11 obtain fixed points on compact
+automorphisms and does not prove amenability of norm $U(B^+)$. Kučerovský–Ng {cite}`KucerovskyNg2009`, Theorem 3.11 obtain fixed points on compact
 metric spaces for the strict unitary group of a stable AH-algebra; that
 statement is close to extreme amenability but is restricted to the AH case.
 The original citation {cite}`KucerovskyNg2010` established nuclearity criteria via
