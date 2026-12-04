@@ -8,7 +8,8 @@ spelling: its sections appear as subsections, its macros are expanded and its
 labels renamed. The preprint says *liminary* for liminal, and writes $r(A)$ and
 $p(A)$ for the Fell rank $\operatorname{rk}_F(A)$ and the Pedersen rank
 $\operatorname{rk}_P(A)$; its citations of {cite}`LupiniPreliminary2026` refer to the
-current version of that preprint. Of its introduction only the
+current version of that preprint, and its references to an earlier version of itself
+are left out. Of its introduction only the
 notation and the statements of the main results are kept, in the first subsection.
 The last subsection derives the statements of [](#sec-spectral-ranks) from those of the
 preprint.
@@ -55,8 +56,7 @@ such a section, and $r(A)$ is the supremum of the point Fell ranks.
 Thus $r(A)=1$ is precisely Fell's local rank-one condition
 (Section 4.1 of {cite}`Fell1961`); the relation with the subsequent
 Fell-algebra terminology is recalled in
-Introduction of {cite}`anHuefKumjianSims2011`. The exact rank pairs were
-determined in the earlier rank paper (Theorem 1.1 of {cite}`LupiniRanks2026`).
+Introduction of {cite}`anHuefKumjianSims2011`.
 [](#sec-spr-ranks) gives the rank arguments and the realising
 algebras, including the additional dynamical information needed here.
 
@@ -495,8 +495,7 @@ $s^N_1(S_{\sigma-1})=N$, contrary to rank $\sigma+1$.
 (sec-spr-ranks)=
 ## The two spectral ranks
 
-The spectral assertions in this section are recalled from
-Sections 2–6 of {cite}`LupiniRanks2026`. We keep the constructions explicit
+We give the constructions explicitly
 because the joint theorem requires more than their rank values: the
 Hilbert-module examples must have length zero, and the recursive
 unitizations must have length one. These dynamical calculations appear

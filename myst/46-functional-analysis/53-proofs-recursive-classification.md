@@ -6,8 +6,9 @@ This section reproduces, from the preprint of LogicArtificialis
 results stated in [](#sec-recursive-classification). The text is that of the preprint, with British
 spelling: its sections appear as subsections, its macros are expanded and its labels
 renamed, and its script letters are set in Fraktur; its citations of
-{cite}`LupiniPreliminary2026` refer to the current version of that preprint. Its
-introduction, which
+{cite}`LupiniPreliminary2026` refer to the current version of that preprint, and its
+references to an earlier version of the preprint of
+[](#sec-spectral-ranks) are left out. Its introduction, which
 surveys the results and compares them with earlier classifications, is not
 reproduced; two sentences comparing the results with a 1978 paper of Dupré, whose
 full text could not be checked here, are left out. The last subsection derives the
@@ -457,8 +458,7 @@ $$
 
 The rank conventions are stated precisely in
 Subsection [](#sec-rcl-rank-definitions); they agree with
-Sections 4.3, 7.1, 7.3, and 7.4 of {cite}`CodenottiLupiniMilizia2026` and with
-the later unpublished manuscript (Sections 2–3 of {cite}`LupiniRanks2026`). In particular, the point
+Sections 4.3, 7.1, 7.3, and 7.4 of {cite}`CodenottiLupiniMilizia2026`. In particular, the point
 order is the unique $\alpha$ with $x\in S_\alpha$, and the
 Pedersen length is the termination ordinal. Fell rank additionally
 uses positive local sections and is not determined by the dimension
@@ -500,12 +500,9 @@ a Morita-equivalence invariant.
 
 We fix the rank conventions explicitly below. The Pedersen rank is
 the rank of the *dimension weight*, as in
-Sections 4.3 and 7.1 of {cite}`CodenottiLupiniMilizia2026`, and Definition 4.1 of {cite}`LupiniPreliminary2026`, not the supremum of the ranks of all element weights. Fell rank uses the minimum over positive
+Sections 4.3 and 7.1 of {cite}`CodenottiLupiniMilizia2026` and Definition 4.1 of {cite}`LupiniPreliminary2026`, not the supremum of the ranks of all element weights. Fell rank uses the minimum over positive
 local sections, as in Sections 7.3–7.4 of {cite}`CodenottiLupiniMilizia2026`.
-These conventions also agree with the October 11, 2026 manuscript
-(Definitions 2.1, 2.4, 3.2, 3.3, and Section 2.2 of {cite}`LupiniRanks2026`),
-cited here for provenance. That manuscript is a saved unpublished
-Zenodo draft, whose reserved DOI does not assert public availability.
+
 The definitions and all rank arguments used here are given in this
 subsection.
 
@@ -656,7 +653,7 @@ $$
 $$
 
 defines a positive element whose rank weight has rank $\omega+1$.
-This is the convention-separating example in Introduction, p. 2 of {cite}`LupiniRanks2026`. Consequently none of the formulas here should be
+ Consequently none of the formulas here should be
 read using a supremum over element weights.
 :::
 
