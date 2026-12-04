@@ -119,7 +119,7 @@ and every separable infinite-dimensional Banach space $Y$ has a dense Banach
 subspace of complexity class $\boldsymbol{\Sigma}^0_2$, the index $\tfrac12$
 of {prf:ref}`thm-cc-banach-classification`. This already follows from the
 case $\alpha=0$ of Theorem 2.7 of {cite}`BDP2000`
-(Subsection 1.4 of {cite}`LupiniPolishSubgroups2026b`); see also
+(Subsection 1.4 of {cite}`LupiniPolishSubgroupsArXiv2026`); see also
 Section 5.5 of {cite}`LupiniOperatorImages2026`.
 :::
 
@@ -154,7 +154,7 @@ potentially $\boldsymbol{\Pi}^0_{1+\lambda+n}$; in the terminology of
 p. 65 of {cite}`HKL1998`, its potential class is
 $\boldsymbol{\Sigma}^0_{1+\lambda+n}$. In particular, $\boldsymbol{\Sigma}^0_3$
 is the potential class of the orbit equivalence relation of a continuous action
-of a Polish group (Subsection 1.5 of {cite}`LupiniPolishSubgroups2026b`). None of
+of a Polish group (Subsection 1.5 of {cite}`LupiniPolishSubgroupsArXiv2026`). None of
 these classes is the potential class of the orbit equivalence relation of a
 Borel action of a closed subgroup of $S_\infty$ (Theorem 1 of {cite}`HKL1998`).
 :::
@@ -185,7 +185,7 @@ the question asks for a Polish subgroup of complexity class
 $\boldsymbol{\Sigma}^0_3$. Operator ranges of this class are asserted to exist
 in Theorem 2.7 of {cite}`BDP2000`, but in this case the proof there passes through
 the step of Theorem 1.10 of {cite}`BDP2000` discussed above
-(Subsection 1.5 of {cite}`LupiniPolishSubgroups2026b`).
+(Subsection 1.5 of {cite}`LupiniPolishSubgroupsArXiv2026`).
 
 :::{prf:theorem} {cite:t}`LupiniPolishSubgroups2026`
 :label: thm-cc-bdp-question
@@ -218,7 +218,7 @@ separable Banach spaces, the difference classes included, contains an operator
 image (p. 615 of {cite}`BanakhCautyZarichnyi2007`); for the classes
 $D(\boldsymbol{\Pi}^0_{\lambda+1})$ with $\lambda$ a positive limit,
 {cite}`BDP2000` gives no construction and asks Question 2.11 instead
-(Subsection 1.5 of {cite}`LupiniPolishSubgroups2026b`).
+(Subsection 1.5 of {cite}`LupiniPolishSubgroupsArXiv2026`).
 
 :::{prf:definition} Coefficient spaces
 :label: def-cc-coefficient-space

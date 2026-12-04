@@ -82,7 +82,8 @@ that incorporates the corrections of its Corrigendum
 {cite}`LupiniCorrigendum2026`; it has not been refereed. They reproduce its
 version of 24 November 2026, while [](#sec-complexity-classes)
 to [](#sec-operator-ranges) also include the results added in its revision of
-25 November 2026 {cite}`LupiniPolishSubgroups2026b`, drafted in the same way on
+25 November 2026, posted on arXiv as the second version of the paper
+{cite}`LupiniPolishSubgroupsArXiv2026` and drafted in the same way on
 30 November 2026.
 
 ```{toctree}

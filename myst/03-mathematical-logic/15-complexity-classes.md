@@ -7,19 +7,19 @@ subgroup determines the least multiplicative class containing it
 ({prf:ref}`thm-cc-solecki-minimality` and {prf:ref}`thm-farah-solecki`). At a
 successor rank three complexity classes remain possible, an additive, a
 difference and a multiplicative one, and the classification of the editor's
-manuscript {cite}`LupiniPolishSubgroups2026b` decides among them by examining
+paper {cite}`LupiniPolishSubgroupsArXiv2026` decides among them by examining
 the subgroup inside its last two Solecki subgroups. The classes that occur form
 a single increasing scale, and the fractional ordinals of the companion paper
 {cite}`LupiniDerivationLength2026` index this scale: each nonopen Polish
 subgroup receives one fractional index, its Borel index, which records its complexity
 class and its Solecki rank. The statements of this section and the next follow
-the version of 25 November 2026 of the manuscript
-{cite}`LupiniPolishSubgroups2026b` where it differs from the version of
+its revision of 25 November 2026, posted on arXiv as its second version
+{cite}`LupiniPolishSubgroupsArXiv2026`, where it differs from the manuscript of
 24 November 2026 {cite}`LupiniPolishSubgroups2026`, whose proofs are reproduced
-in [](#sec-proofs-polish-subgroups)–[](#sec-proofs-operator-ranges).
-The manuscript is an amended edition of the paper {cite}`LupiniJEMS2026`; the
+in [](#sec-proofs-polish-subgroups) to [](#sec-proofs-operator-ranges).
+The paper is an amended edition of the paper {cite}`LupiniJEMS2026`; the
 classification and constructions there require the corrections of the
-Corrigendum {cite}`LupiniCorrigendum2026`, which the manuscript incorporates
+Corrigendum {cite}`LupiniCorrigendum2026`, which the paper incorporates
 with proofs.
 
 :::{prf:theorem} {cite:t}`LupiniPolishSubgroups2026`
@@ -57,7 +57,7 @@ $\rho$ is a successor with $\rho-1$ a successor. Then the complexity class of
 $H$ is $\boldsymbol{\Sigma}^0_{1+\rho}$ if and only if
 $H\in\boldsymbol{\Sigma}^0_3\bigl(s^H_{\rho-2}(G)\bigr)$, and in this case
 $H\in\boldsymbol{\Sigma}^0_2\bigl(s^H_{\rho-1}(G)\bigr)$
-(Theorem 1.1 and the discussion after Theorem 6.7 of {cite}`LupiniPolishSubgroups2026b`).
+(Theorem 1.1 and the discussion after Theorem 6.7 of {cite}`LupiniPolishSubgroupsArXiv2026`).
 :::
 
 :::{prf:proof}
@@ -81,18 +81,18 @@ that is, exactly when $H\in\boldsymbol{\Sigma}^0_3(T)$.
 
 Together, {prf:ref}`thm-cc-solecki-rank-classes` and
 {prf:ref}`cor-cc-two-stage-test` give the classification in the form of
-Theorem 1.1 of {cite}`LupiniPolishSubgroups2026b`: at a successor rank $\rho$ the
+Theorem 1.1 of {cite}`LupiniPolishSubgroupsArXiv2026`: at a successor rank $\rho$ the
 class is $\boldsymbol{\Pi}^0_{1+\rho+1}$ unless
 $H\in D(\boldsymbol{\Pi}^0_2)(S)$; it is $\boldsymbol{\Sigma}^0_{1+\rho}$ if
 and only if $H\in\boldsymbol{\Sigma}^0_2(S)$ when $\rho-1$ is zero or a limit,
 and if and only if $H\in\boldsymbol{\Sigma}^0_3(s^H_{\rho-2}(G))$ when $\rho-1$
 is a successor. In the second case relative $\boldsymbol{\Sigma}^0_2$
 membership in $S$ leaves both alternatives open, and both occur: the summable
-sequence groups of Theorem 9.3(3) of {cite}`LupiniPolishSubgroups2026b` have the
+sequence groups of Theorem 9.3(3) of {cite}`LupiniPolishSubgroupsArXiv2026` have the
 difference class, and the operator ranges of
 {prf:ref}`thm-cc-successor-additive` have the additive class. So the
 two-stage test cannot be shortened
-(Subsection 1.1 of {cite}`LupiniPolishSubgroups2026b`).
+(Subsection 1.1 of {cite}`LupiniPolishSubgroupsArXiv2026`).
 
 Listed rank by rank, the possible complexity classes of nonopen Polish
 subgroups form one increasing sequence of cumulative classes:
@@ -104,13 +104,13 @@ $\boldsymbol{\Sigma}^0_{1+\sigma+1}$ is not comparable with the multiplicative
 class $\boldsymbol{\Pi}^0_{1+\sigma+1}$ of the rank $\sigma$, so the sequence
 continues there with the union of the two, then with
 $D(\boldsymbol{\Pi}^0_{1+\sigma+1})$ and $\boldsymbol{\Pi}^0_{1+\sigma+2}$. To
-index this sequence, the manuscript
-(Subsection 1.2 of {cite}`LupiniPolishSubgroups2026b`) uses the fractional ordinals
+index this sequence, the paper
+(Subsection 1.2 of {cite}`LupiniPolishSubgroupsArXiv2026`) uses the fractional ordinals
 and the cumulative pointclasses of the companion paper
 (Sections 2.1–2.2 of {cite}`LupiniDerivationLength2026`): an ordinal for each
-multiplicative class, a half-step $\alpha+\tfrac12$, and a formal symbol
-$\varepsilon$ to place the remaining classes just before or just after a
-half-step.
+multiplicative class, a half-stage value $\alpha+\tfrac12$, and a formal
+symbol $\varepsilon$ to place the remaining classes just before or just after a
+half-stage value.
 
 :::{prf:definition} Fractional indices and the Borel index
 :label: def-cc-fractional-classes
@@ -127,7 +127,11 @@ $$
 \sigma<\sigma+\tfrac12-\varepsilon<\sigma+\tfrac12<\sigma+\tfrac12+\varepsilon<\sigma+1.
 $$
 
-These are formal symbols, not ordinal fractions or real perturbations; the
+The indices are the \emph{ordinals} $\alpha$, the \emph{half-stage} values
+$\alpha+\tfrac12$, the \emph{upper fractional} values
+$\alpha+\tfrac12+\varepsilon$ and the \emph{lower fractional} values
+$\sigma+\tfrac12-\varepsilon$, $\sigma$ a successor. These are formal symbols,
+not ordinal fractions or real perturbations; the
 symbol $\varepsilon$ occurs only as part of them. Addition on the left by a
 countable ordinal $\beta$ is extended by
 $\beta+(\alpha+\tfrac12)=(\beta+\alpha)+\tfrac12$ and
@@ -147,7 +151,8 @@ so that $\ell_{\boldsymbol\Delta}(A;X)\leq\xi$ exactly when
 $A\in\Gamma_\xi(X)$; it is called the *Borel class* of $A$ in $X$ in
 Section 2.2 of {cite}`LupiniDerivationLength2026`. For every successor $\sigma$
 the pointclasses $\Gamma_{\sigma+1/2}$ and $\Gamma_{\sigma+1/2+\varepsilon}$
-are equal, so the repeated successor upper half-step is never a least index,
+are equal, so the upper fractional value $\sigma+\tfrac12+\varepsilon$ is never
+a least index,
 and the Borel index belongs to
 
 $$
@@ -168,7 +173,7 @@ $$
 
 The fractional ordinals and the cumulative pointclasses are those of
 Sections 2.1–2.2 of {cite}`LupiniDerivationLength2026`, as used in
-Subsection 1.2 of {cite}`LupiniPolishSubgroups2026b`.
+Subsection 1.2 of {cite}`LupiniPolishSubgroupsArXiv2026`.
 :::
 
 :::{table} Fractional indices: $\lambda$ is zero or a countable limit, and $\sigma$ is a countable successor. The last column gives the complexity class of a nonopen Polish subgroup of Borel index $\xi$, by {prf:ref}`thm-cc-polish-subgroup-classification`.
@@ -195,12 +200,12 @@ does, by the theorem below. For example, the complexity classes
 $\boldsymbol{\Sigma}^0_3$ and $D(\boldsymbol{\Pi}^0_3)$ correspond to the
 indices $1+1/2-\varepsilon$ and $1+1/2$, and for a positive countable limit
 $\lambda$ the class $D(\boldsymbol{\Pi}^0_{\lambda+1})$ corresponds to
-$\lambda+1/2+\varepsilon$ (Subsection 1.2 of {cite}`LupiniPolishSubgroups2026b`).
+$\lambda+1/2+\varepsilon$ (Subsection 1.2 of {cite}`LupiniPolishSubgroupsArXiv2026`).
 For every $\xi\in\omega_1^{\mathrm{Ph}}$, the coset relation $E_H^G$ of a
 Polish subgroup $H$ of $G$ is potentially $\Gamma_\xi$
 ({prf:ref}`def-cc-potential-complexity`) exactly when
 $\ell_{\boldsymbol\Delta}(G/H)\leq\xi$
-(Theorem 3.3 of {cite}`LupiniPolishSubgroups2026b`;
+(Theorem 3.3 of {cite}`LupiniPolishSubgroupsArXiv2026`;
 compare {prf:ref}`thm-cc-potential-coset`).
 
 :::{prf:theorem} {cite:t}`LupiniPolishSubgroups2026`
@@ -217,14 +222,14 @@ index of a nonopen Polish subgroup of $\mathbb{Z}^{\mathbb{N}}$.
 
 Rounding the Borel index up to an ordinal recovers the Solecki rank:
 $\operatorname{rank}_{\mathrm{Sol}}(H,G)=\min\{\alpha<\omega_1:\ell_{\boldsymbol\Delta}(G/H)\leq\alpha\}$
-(the discussion after Theorem 6.7 of {cite}`LupiniPolishSubgroups2026b`; see the
+(the discussion after Theorem 6.7 of {cite}`LupiniPolishSubgroupsArXiv2026`; see the
 discussion after {prf:ref}`thm-cc-complexity`). Read through the table, the
 converse assertion therefore says that for every countable ordinal $\rho$
 each class listed for $\rho$ in {prf:ref}`thm-cc-solecki-rank-classes` is
 the complexity class of a nonopen Polish subgroup of Solecki rank $\rho$ of
 some Polish group, and that all of them except $\boldsymbol\Sigma^0_{1+\rho}$
 with $\rho-1$ a successor occur among the Polish subgroups of
-$\mathbb{Z}^{\mathbb{N}}$ (Theorem 1.1 of {cite}`LupiniPolishSubgroups2026b`). The
+$\mathbb{Z}^{\mathbb{N}}$ (Theorem 1.1 of {cite}`LupiniPolishSubgroupsArXiv2026`). The
 indices outside $\mathcal I_{\mathbb Z}$ are the $\sigma+1/2-\varepsilon$ with
 $\sigma$ a successor; each of them is the Borel index of a Banach subspace of
 $\ell_2$ ({prf:ref}`thm-cc-successor-additive`).
@@ -334,7 +339,7 @@ $G^{\mathbb{N}}$ for every nontrivial Polish group $G$; what
 {prf:ref}`thm-cc-powers` adds is the exact complexity class at each rank.
 Since $G^{\mathbb{N}}$ contains an uncountable closed abelian subgroup, these
 results do not bear on the question beyond the abelian case
-(Subsection 1.5 and Remark 9.10 of {cite}`LupiniPolishSubgroups2026b`); see also
+(Subsection 1.5 and Remark 9.10 of {cite}`LupiniPolishSubgroupsArXiv2026`); see also
 Subsection 8.6 of {cite}`LupiniOperatorImages2026`.
 :::
 
@@ -356,5 +361,5 @@ $G^{\mathbb{N}}$ for every nontrivial Polish group $G$
 ({prf:ref}`thm-cc-powers`), where the paper assumes that $G$ admits a
 compatible complete left-invariant metric, and the formulation of the
 classification through the Borel index
-(Subsection 1.6 of {cite}`LupiniPolishSubgroups2026b`).
+(Subsection 1.6 of {cite}`LupiniPolishSubgroupsArXiv2026`).
 :::
