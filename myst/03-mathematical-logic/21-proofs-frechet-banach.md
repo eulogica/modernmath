@@ -2,8 +2,8 @@
 # Proofs: Fréchet and Banach subspaces
 
 This section continues [](#sec-proofs-polish-subgroups). It
-reproduces Sections 10 and 11 of the manuscript {cite}`LupiniPolishSubgroups2026`, in
-its version of 24 November 2026, with the conventions described there.
+reproduces Sections 10 and 11 and Appendix A of the paper {cite}`LupiniPolishSubgroupsArXiv2026`,
+in its second arXiv version, with the conventions described there.
 
 (sec-cc-frechetable)=
 ## Fréchet subspaces
@@ -14,7 +14,8 @@ Recall that a *Fréchet space* is a locally convex topological
 vector space whose topology is induced by a complete, translation-invariant
 metric. Thus, the additive group of a separable Fréchet space is a
 Polish group. In analogy with the notion of Polish subgroup of a Polish
-group, we consider the notion of Fréchet subspace of a separable Fréchet space.
+group, we consider the notion of Fréchet subspace of a separable Fr
+échet space.
 
 :::{prf:definition}
 :label: def-cc-frechetable
@@ -28,9 +29,10 @@ This notion was considered by Saint Raymond in {cite}`SaintRaymond1976`: a subsp
 and only if *it has a separable model* according to Definition 1 of {cite}`SaintRaymond1976`. Notice that a Fréchet subspace of $X$
 is, in particular, a Polish subgroup of the additive group of $X$. Thus,
 if it exists, the separable Fréchet space topology on $Y$ as in
-Definition {prf:ref}`def-cc-frechetable`, is unique; see also Corollary
+{prf:ref}`def-cc-frechetable`, is unique; see also Corollary
 4.38 and Example 5, p. 117 of {cite}`Osborne2014`. A subspace $Y$ of a separable Fréchet
-space $X$ is a Fréchet subspace if and only if there exists a separable Fréchet space $Z$ and a continuous linear map $\varphi :Z\rightarrow X$ with
+space $X$ is a Fréchet subspace if and only if there exists a separable Fré
+chet space $Z$ and a continuous linear map $\varphi :Z\rightarrow X$ with
 image equal to $Y$ (Proposition 4 of {cite}`SaintRaymond1976`). If $Y$
 is a Fréchet subspace of $X$, then the separable Fréchet space
 topology on $Y$ is the Mackey topology $\tau(Y,Y^\sharp)$,
@@ -39,7 +41,7 @@ inherited Borel structure. Thus it is the finest locally convex
 topology whose continuous dual is exactly $Y^\sharp$
 (Théorème 9, p. 215 of {cite}`SaintRaymond1976`). Furthermore, we
 have that a subspace $Y$ of $X$ is a Fréchet subspace if and only if it is a
-Polish subgroup of the additive group of $X$, and the Polish topology on
+Polish subgroup of the additive group of $X$, and the Polish topology on 
 $Y$ has a basis of zero neighbourhoods consisting of absolutely convex sets.
 Here is the step that gives a topological vector space in the reverse
 direction. If $U$ is such a neighbourhood, $L=\operatorname{span}_{\mathbb R}U$
@@ -64,29 +66,30 @@ then give the Fréchet property.
 :label: lem-cc-frechetable-solecki
 
 Suppose that $X$ is a separable Fréchet
-space, and $Y$ a Fréchet subspace of $X$. The first Solecki subgroup
-$s_{1}^{Y}\left( X\right)$ of $X$ relative to $Y$, where $X$ is regarded as
+space, and $Y$ a Fréchet subspace of $X$. The first Solecki subgroup 
+$s_{1}^{Y}\left( X\right) $ of $X$ relative to $Y$, where $X$ is regarded as
 an additive Polish group and $Y$ as a Polish subgroup of $X$, is a Fréchet subspace of $X$.
 :::
 
 :::{prf:proof}
-By the first-stage formula, for $x\in X$, $x\in s_1^Y(X)$ if and only if for every
-open neighbourhood $V$ of zero in $Y$ there exists $z\in Y$ such that $x+z\in
-\overline{V}^{X}$. If $x\in s_1^Y(X)$, $\lambda \in \mathbb{R}$ is nonzero, and $V$
-is an open neighbourhood of zero in $Y$, then there exists $z\in Y$ such that
-$x+z\in \overline{\lambda ^{-1}V}^{X}$, whence $\lambda x+\lambda z\in
-\overline{V}^{X}$. This shows that $\lambda x\in s_{1}^{Y}\left( X\right)$ ,
-whence $s_{1}^{Y}\left( X\right)$ is a subspace of $X$.
 
-We now show that $s_{1}^{Y}\left( X\right)$ is a Fréchet subspace of $X$. Since $Y$
+By the first-stage formula, for $x\in X$, $x\in s_1^Y(X)$ if and only if for every
+open neighbourhood $V$ of zero in $Y$ there exists $z\in Y$ such that $x+z\in 
+\overline{V}^{X}$. If $x\in s_1^Y(X)$, $\lambda \in \mathbb{R}$ is nonzero, and $V$
+is an open neighbourhood of zero in $Y$, then there exists $z\in Y$ such that 
+$x+z\in \overline{\lambda ^{-1}V}^{X}$, whence $\lambda x+\lambda z\in 
+\overline{V}^{X}$. This shows that $\lambda x\in s_{1}^{Y}\left( X\right) $,
+whence $s_{1}^{Y}\left( X\right) $ is a subspace of $X$.
+
+We now show that $s_{1}^{Y}\left( X\right) $ is a Fréchet subspace of $X$. Since $Y$
 is a separable Fréchet space, by the remarks above it has a basis $\left( V_{n}\right) _{n\in \omega }$ of zero neighbourhoods consisting of
 absolutely convex sets. Thus, $(\overline{V}_{n}^{X}\cap s_{1}^{Y}\left(
-X\right) )_{n\in \omega }$ is a basis of zero neighbourhoods in $s_{1}^{Y}\left( X\right)$ consisting of absolutely convex sets. Thus, $s_{1}^{Y}\left( X\right)$ is a Fréchet subspace of $X$ by the
+X\right) )_{n\in \omega }$ is a basis of zero neighbourhoods in $s_{1}^{Y}\left( X\right) $ consisting of absolutely convex sets. Thus, $s_{1}^{Y}\left( X\right) $ is a Fréchet subspace of $X$ by the
 remarks above again.
 :::
 
-As an immediate consequence of Lemma {prf:ref}`lem-cc-frechetable-solecki` and
-Theorem {prf:ref}`thm-cc-characterize-solecki` by induction on $\alpha <\omega
+As an immediate consequence of {prf:ref}`lem-cc-frechetable-solecki` and
+{prf:ref}`thm-cc-characterize-solecki` by induction on $\alpha <\omega
 _{1}$ we have the following.
 
 :::{prf:theorem}
@@ -94,21 +97,22 @@ _{1}$ we have the following.
 
 Suppose that $X$ is a separable
 Fréchet space, $Y$ is a Fréchet subspace of $X$, and $\alpha
-<\omega _{1}$. Then the $\alpha$ -th Solecki subgroup $s_{\alpha }^{Y}\left(
-X\right)$ of $X$ relative to $Y$, where $X$ and $Y$ are regarded as
+<\omega _{1}$. Then the $\alpha $-th Solecki subgroup $s_{\alpha }^{Y}\left(
+X\right) $ of $X$ relative to $Y$, where $X$ and $Y$ are regarded as
 additive groups, is the smallest $\boldsymbol{\Pi }_{1+\alpha +1}^{0}$ Fréchet subspace of $X$ containing $Y$.
 :::
 
 This linear minimality statement is Saint Raymond's
-Corollary 53 of {cite}`SaintRaymond1976`; the proof here
+(Corollaire 53 of {cite}`SaintRaymond1976`); the proof here
 identifies its stages with the group-theoretic Solecki stages.
 Explicitly, if $A:E\to F$ is a continuous linear injection and
 $v_{0,\alpha}:N_\alpha\to F$ is his canonical model, then
 $v_{0,\alpha}(N_\alpha)=s_\alpha^{A(E)}(F)$: both are the smallest
 $\boldsymbol\Pi^0_{1+\alpha+1}$ linear subspace containing $A(E)$,
-by his Corollary 53 and {prf:ref}`thm-cc-characterize-solecki-frechet`.
+by his Corollaire 53 and {prf:ref}`thm-cc-characterize-solecki-frechet`.
 
-A similar proof as Theorem {prf:ref}`thm-cc-main` gives the following.
+The group construction of [](#sec-cc-existence), carried
+out over the base group $(\mathbb R,+)$, gives Fréchet realisations.
 
 :::{prf:theorem}
 :label: thm-cc-complexity-frechetable
@@ -119,6 +123,7 @@ $X^{\mathbb N}$ with $\ell_{\boldsymbol\Delta}(Y;X^{\mathbb N})=\xi$.
 :::
 
 :::{prf:proof}
+
 *Proof of {prf:ref}`thm-cc-complexity-frechetable`.* The closed class $\boldsymbol\Pi^0_1$ is realised by $\{0\}$ in
 the nontrivial space $X^{\mathbb N}$. For the other classes,
 first take the base group in [](#sec-cc-existence) to be
@@ -144,7 +149,31 @@ The additional successor additive classes in {prf:ref}`thm-cc-classification-fre
 (sec-cc-banachable)=
 ## Banach subspaces
 
-Let $V$ be a separable Fréchet space. A subspace $X\subseteq V$ is called a
+This section proves the upper restriction for Banach subspaces in
+{prf:ref}`thm-cc-complexity-banachable`: among the indices of
+$\omega_1^{\boldsymbol\Delta}$, exactly the positive limit ordinals do
+not occur. The restriction is a classical consequence of Saint
+Raymond's rank theory {cite}`SaintRaymond1976`, in the form of
+Theorem 1.1 of {cite}`BDP2000`, which Banakh, Dobrowolski, and Plichko
+attribute to him, and of Theorems 1.2–1.3 of {cite}`BDP2000`; we derive it
+here from the subgroup classification. Successor stages of a Banach
+subspace are again Banach subspaces
+({prf:ref}`prop-cc-banachable-successors`), whereas a limit stage
+can be a Banach space only if the rank is smaller
+({prf:ref}`prop-cc-banachable-limit`); this excludes the
+exact classes $\boldsymbol\Pi^0_\lambda$, $\lambda$ a positive limit
+({prf:ref}`cor-cc-banachable-limit-collapse`). The existence
+statements are also stated in
+Theorems 2.6–2.8 and Proposition 2.10 of {cite}`BDP2000`, except for
+$D(\boldsymbol\Pi^0_{1+\lambda+1})$ with $\lambda$ zero or a countable
+limit, the case $\lambda=0$ being noted there as known; the closed
+case is elementary. [](#sec-cc-additive-ranges)
+and [](#sec-cc-banach-realizations) supply the additive and difference
+realisations, and Appendix [](#sec-cc-tree-spaces) gives explicit
+models of the multiplicative classes, with all their Solecki stages
+computed.
+
+Let $V$ be a separable Fréchet space. A subspace $X\subseteq V$ is called a 
 *Banach subspace* if it is the image of a continuous linear map $T:Z\rightarrow V$ for some separable Banach space $Z$. Equivalently, $X$
 admits a separable Banach space topology that makes the inclusion map $X\rightarrow V$
 continuous. We have that the Solecki subgroups whose index is a successor
@@ -162,31 +191,19 @@ a Banach subspace for every $\alpha <\omega _{1}$.
 :::
 
 In canonical-model form this is
-Theorem 38 of {cite}`SaintRaymond1976`, via the identification
+Théorème 38 of {cite}`SaintRaymond1976`, via the identification
 following {prf:ref}`thm-cc-characterize-solecki-frechet`.
 
 :::{prf:proof}
+
 It suffices to consider the case $\alpha =0$. Let $B$ be a bounded zero
 neighbourhood in $X$. Define $C:=\overline{B}^{V}\cap s_{1}^{X}\left(
-V\right)$ . As $B$ is bounded in $X$, $\left( 2^{-n}B\right) _{n\in \omega }$
+V\right) $. As $B$ is bounded in $X$, $\left( 2^{-n}B\right) _{n\in \omega }$
 is a basis of zero neighbourhoods in $X$. Thus, $\left( 2^{-n}C\right) _{n\in
-\omega }$ is a basis of zero neighbourhoods in $s_{1}^{X}\left( V\right)$ .
-Thus, $C$ is a bounded zero neighbourhood in $s_{1}^{X}\left( V\right)$ .
-Whence, $s_{1}^{X}\left( V\right)$ is a Banach space.
+\omega }$ is a basis of zero neighbourhoods in $s_{1}^{X}\left( V\right) $.
+Thus, $C$ is a bounded zero neighbourhood in $s_{1}^{X}\left( V\right) $.
+Whence, $s_{1}^{X}\left( V\right) $ is a Banach space.
 :::
-
-The upper restrictions are classical consequences of
-Theorems 1.1–1.3 of {cite}`BDP2000`; we derive them here from the
-subgroup classification. The existence statements are also stated
-in Theorems 2.6–2.8 and Proposition 2.10 of {cite}`BDP2000`, except for
-$D(\boldsymbol\Pi^0_{1+\lambda+1})$ with $\lambda$ zero or a
-countable limit; the closed case is elementary.
-The multiplicative tree spaces below give explicit canonical-stage
-models and explain why both limit-stage vanishing conditions are
-needed. These subsections are independent realisations, rather than
-inputs to the final existence proof, which uses Saint Raymond's
-operators in {prf:ref}`cor-cc-banach-realizations`.
-The subsequent two sections supply the additive and difference realisations.
 
 :::{prf:theorem}
 :label: thm-cc-complexity-banachable
@@ -203,20 +220,29 @@ from a separable Banach space. Here $c_0(\mathbb N;Z)$ is the
 supremum-norm space of norm-null sequences in $Z$.
 :::
 
+The upper restriction follows from
+{prf:ref}`cor-cc-banachable-limit-collapse` and
+{prf:ref}`thm-cc-complexity`. The realisations are obtained in
+{prf:ref}`cor-cc-banach-realizations`
+and {prf:ref}`cor-cc-banach-fixed-target`, and the proof is completed in
+Subsection [](#sec-cc-final-proofs).
+
 We begin with showing that a Banach subspace of a separable Fréchet
 space cannot have complexity class $\boldsymbol{\Pi }_{\lambda }^{0}$ for
-some countable limit ordinal $\lambda$ .
+some countable limit ordinal $\lambda $.
 
 :::{prf:proposition}
 :label: prop-cc-banachable-limit
 
-Suppose that $V$ is a separable Fréchet space, and $X\subseteq V$ is a Fréchet subspace. Suppose that $s_{\alpha }^{X}\left( V\right)$ is a Banach space for some positive limit ordinal $\alpha$ . Then $X$ has Solecki rank *less than* $\alpha$ .
+Suppose that $V$ is a separable Fré
+chet space, and $X\subseteq V$ is a Fréchet subspace. Suppose that $s_{\alpha }^{X}\left( V\right) $ is a Banach space for some positive limit ordinal $\alpha $. Then $X$ has Solecki rank *less than* $\alpha $.
 :::
 
 The corresponding canonical-model stabilisation is contained in
-Theorem 38 of {cite}`SaintRaymond1976`.
+Théorème 38 of {cite}`SaintRaymond1976`.
 
 :::{prf:proof}
+
 Put $S=s_\alpha^X(V)$ and choose a bounded zero neighbourhood $B$ in
 the Banach space $S$. The topology on $S$ is the projective
 intersection topology. Hence there are $\beta<\alpha$ and a zero
@@ -241,24 +267,45 @@ that $X=s_\beta^X(V)$, and its rank is at most $\beta<\alpha$.
 Suppose that $V$ is a separable Fréchet space, and $X\subseteq V$ is a
 Banach subspace. If $X$ is $\boldsymbol{\Pi }_{\lambda }^{0}$ for some
 limit ordinal $\lambda <\omega _{1}$, then $X$ is $\boldsymbol{\Pi }_{\beta
-}^{0}$ for some $\beta <\lambda$ .
+}^{0}$ for some $\beta <\lambda $.
 :::
 
 :::{prf:proof}
-By Theorem {prf:ref}`thm-cc-characterize-solecki` we have that $X=s_{\lambda }^{X}\left(
-V\right)$ is a Banach space. Thus, by Proposition {prf:ref}`prop-cc-banachable-limit` we have that $X$ has Solecki rank $\beta$
-for some $\beta <\lambda$ , and hence $X$ is $\boldsymbol{\Pi }_{1+\beta
-+1}^{0}$ by Theorem {prf:ref}`thm-cc-characterize-solecki` again.
+
+By {prf:ref}`thm-cc-characterize-solecki` we have that $X=s_{\lambda }^{X}\left(
+V\right) $ is a Banach space. Thus, by {prf:ref}`prop-cc-banachable-limit` we have that $X$ has Solecki rank $\beta $
+for some $\beta <\lambda $, and hence $X$ is $\boldsymbol{\Pi }_{1+\beta
++1}^{0}$ by {prf:ref}`thm-cc-characterize-solecki` again.
 :::
 
-(sec-cc-printed-banach-spaces)=
-### The Banach tree spaces
+(sec-cc-tree-spaces)=
+## Appendix: Banach tree spaces
 
-Saint Raymond already constructed Banach operator images of the
-multiplicative classes (Theorem 21 and Corollary 24 of {cite}`SaintRaymond1976`).
-The tree construction below gives another family and makes its
-Solecki stages explicit.
-We define the spaces $X_\alpha$ and $X_{<\alpha}$ with both global vanishing conditions needed for the stage calculation. Fix $0<\alpha<\omega_1$ and a nontrivial separable Banach
+This appendix gives explicit Banach-space models of the
+multiplicative classes, with all their Solecki stages computed.
+Saint Raymond constructed Banach operator images of these classes
+(Théorème 21 and Corollaire 24 of {cite}`SaintRaymond1976`),
+and his operators are the ones used in
+{prf:ref}`cor-cc-banach-realizations`; the main theorems do not
+depend on this appendix. Subsection [](#sec-cc-printed-banach-spaces)
+defines the spaces, Subsection [](#sec-cc-printed-approximation)
+constructs norm-controlled finite truncations,
+Subsection [](#sec-cc-relative-multiplicative) computes the relative
+class of each stage, and Subsection [](#sec-cc-printed-solecki-repair)
+identifies the Solecki stages and the complexity classes.
+Subsection [](#sec-cc-banach-limit) shows that at a limit stage the
+condition on all lower rows cannot be replaced by a condition on the
+top row. For $\alpha\geq2$ the inclusion $X_\alpha\to X_0$ is not
+compact. Indeed, fix a node of rank $2$ and a vector $z\in Z$ of norm
+one, and for each child $t$ of that node let $x_t$ have the leaf value
+$z$ at the first child of $t$ and all other leaf values zero. These
+elements have norm one in $X_\alpha$ and are at distance one from one
+another in $X_0$.
+
+(sec-cc-printed-banach-spaces)=
+### The spaces
+
+Fix $0<\alpha<\omega_1$ and a nontrivial separable Banach
 space $Z$. For readability, write $T=I^\alpha$ for the rooted tree
 of node indices, put $r(v)=\gamma$ for $v\in I_\gamma^\alpha$,
 and write $v[k]$ for the child
@@ -269,7 +316,7 @@ Write $T_{\leq\gamma}$ and $T_{<\gamma}$ for the corresponding
 sets of nodes. For every $v$ and every $\gamma<r(v)$, the set
 
 $$
-\{k:r(v[k])<\gamma\}
+ \{k:r(v[k])<\gamma\}
 $$
 
 is finite. Each node has finitely many ancestors. Every
@@ -279,12 +326,12 @@ the descent terminates because ordinals admit no infinite
 strictly decreasing sequence.
 
 The row at a nonleaf $v$ is
-$\boldsymbol{x}(v)=(kx(v[k]))_{k\in\mathbb{N}}$, and $x(v)$ is its limit
+$\boldsymbol{x}(v)=(kx(v[k]))_{k\in\mathbb N}$, and $x(v)$ is its limit
 when this exists. At a leaf, the row is constantly $x(v)$.
 Set
 
 $$
-C_\gamma=\{(v,k):r(v[k])<\gamma<r(v)\}.
+ C_\gamma=\{(v,k):r(v[k])<\gamma<r(v)\}.
 $$
 
 These are the coordinates crossing level $\gamma$. With $X_0=c_0(T_0;Z)$ and
@@ -294,13 +341,18 @@ $$
 \begin{split}
  X_\gamma=\{x\in X_{<\gamma}:\;&
    (\boldsymbol{x}(v))_{v\in T_{\leq\gamma}}
-            \in c_0(T_{\leq\gamma};c(\mathbb{N} ;Z)),\\
+            \in c_0(T_{\leq\gamma};c(\mathbb N;Z)),\\
  & (kx(v[k]))_{(v,k)\in C_\gamma}\in c_0(C_\gamma;Z)\},
   \qquad 0<\gamma\leq\alpha.
 \end{split}
 $$ (eq-cc-printed-full-definition)
 
-Both conditions are retained, including at limits. Denote by
+The first condition requires the rows up to level $\gamma$ to
+converge and to be uniformly small off finite sets of nodes; the
+second controls the coordinates crossing level $\gamma$, and makes
+the norms increase with $\gamma$ ({prf:ref}`lem-cc-printed-banach`).
+Both conditions are imposed at every stage, including limit stages.
+Denote by
 $\|x\|_\gamma$ the maximum of the two displayed $c_0$ norms;
 $\|x\|_0$ is the usual norm on $c_0(T_0;Z)$.
 
@@ -311,7 +363,7 @@ For every $\gamma\leq\alpha$, $X_\gamma$ is a separable Banach
 space. For $\xi<\gamma$ and $x\in X_\gamma$,
 
 $$
-\|x\|_\xi\leq\|x\|_\gamma.
+ \|x\|_\xi\leq\|x\|_\gamma.
 $$
 
 Every node value of rank at most $\gamma$ is continuous on
@@ -319,6 +371,7 @@ $X_\gamma$, and $X_{<\gamma}$ has its projective Fréchet topology.
 :::
 
 :::{prf:proof}
+
 The row coordinates contributing to $\|x\|_\xi$ also occur at
 level $\gamma$. For a crossing coordinate $(v,k)\in C_\xi$,
 either $r(v)\leq\gamma$, in which case
@@ -361,17 +414,19 @@ At every node its value is $x(v)$ if $v\in\downarrow F$, and
 zero otherwise. For every $\xi\leq\gamma$,
 
 $$
-\|P_Fx\|_\xi\leq\|x\|_\xi.
+ \|P_Fx\|_\xi\leq\|x\|_\xi.
 $$
 
 If $\gamma>0$ and $F\subseteq T_{<\gamma}$, then also
 
 $$
-\|P_Fx\|_\alpha\leq\|x\|_\gamma.
+ \|P_Fx\|_\alpha\leq\|x\|_\gamma.
 $$ (eq-cc-printed-truncation-bound)
+
 :::
 
 :::{prf:proof}
+
 Put $D=\downarrow F$ and $y=P_Fx$. Induction on node rank proves
 the asserted formula for the values. At a node in $D$, the entire
 subtree is retained, so its row agrees with the original row.
@@ -413,13 +468,15 @@ The space $X_\alpha$ is dense in $X_\gamma$ for every
 $\gamma<\alpha$. For $0<\gamma<\alpha$ and every $r>0$,
 
 $$
-B_\gamma(r)\subseteq
+ B_\gamma(r)\subseteq
        \overline{B_\alpha(r)}^{\,X_{<\gamma}},
  \qquad B_\xi(r)=\{x\in X_\xi:\|x\|_\xi\leq r\}.
 $$ (eq-cc-printed-ball-closure)
+
 :::
 
 :::{prf:proof}
+
 Fix $x\in X_\gamma$ and $\varepsilon>0$. Choose a finite set
 $E\subseteq T_{\leq\gamma}$ outside which the row norms of $x$
 are at most $\varepsilon$, and a finite set $A\subseteq C_\gamma$
@@ -428,7 +485,7 @@ $\varepsilon$. For $\gamma=0$, take $A=\varnothing$ and let $E$ consist of the
 finitely many leaf coordinates of norm greater than $\varepsilon$. Put
 
 $$
-F=E\cup\{v[k]:(v,k)\in A\}.
+ F=E\cup\{v[k]:(v,k)\in A\}.
 $$
 
 All rows indexed by $E$ are retained in full by $P_F$; all crossing
@@ -455,7 +512,29 @@ $P_Fx\in B_\alpha(r)$, proving the closure assertion.
 
 The defining conditions give a relative multiplicative upper bound
 at each stage. An insertion map from a weighted sequence space
-provides the matching lower bound.
+provides the matching lower bound, through the following fact.
+
+:::{prf:lemma}
+:label: lem-cc-c0-cube-trace
+
+The set $c_0\cap[-1,1]^{\mathbb N}$ is not
+$\boldsymbol\Sigma^0_3$ in the product cube.
+:::
+
+:::{prf:proof}
+
+Indeed, if this trace were $\boldsymbol{\Sigma}^0_3$ in the cube,
+it would be $\boldsymbol{\Sigma}^0_3$ in $\mathbb R^{\mathbb N}$, since the cube is closed. Taking its countably many positive
+integer dilates would make $c_0$ a $\boldsymbol{\Sigma}^0_3$ subgroup of
+$\mathbb R^{\mathbb N}$. Since $c_0$ is $\boldsymbol{\Pi}^0_3$ in $\mathbb R^{\mathbb N}$,
+{prf:ref}`prop-cc-pi3-local`, applied to the supremum-norm balls
+$V_m=c_0\cap[-1/m,1/m]^{\mathbb N}$, would make some $V_m$ a $G_\delta$
+subset of $\mathbb R^{\mathbb N}$. But $V_m$ is dense and meager in the compact
+cube $[-1/m,1/m]^{\mathbb N}$: it is contained in the union over $k$ of
+the closed nowhere dense sets on which $|x_n|\leq1/(2m)$ for all
+$n\geq k$. Thus $V_m$ cannot be $G_\delta$ in that cube, a
+contradiction.
+:::
 
 :::{prf:lemma}
 :label: lem-cc-printed-relative-pi3
@@ -465,14 +544,15 @@ $X_\gamma$ in $X_{<\gamma}$ is $\boldsymbol{\Pi}^0_3$.
 :::
 
 :::{prf:proof}
+
 First, $X_\gamma\in\boldsymbol{\Pi}^0_3(X_{<\gamma})$ follows
 directly from {eq}`eq-cc-printed-full-definition`.
 For a countable set $I$, a family $(z_{i,k})$ belongs to
-$c_0(I;c(\mathbb{N} ;Z))$ precisely when each row converges and
+$c_0(I;c(\mathbb N;Z))$ precisely when each row converges and
 
 $$
-\forall m\in\mathbb{N}\ \exists F\subseteq I\text{ finite}\quad
- \forall i\notin F\ \forall k\in\mathbb{N}\quad
+ \forall m\in\mathbb N\ \exists F\subseteq I\text{ finite}\quad
+ \forall i\notin F\ \forall k\in\mathbb N\quad
  \|z_{i,k}\|\leq2^{-m}.
 $$
 
@@ -490,18 +570,18 @@ along the path from $w$ to $u$, with $p(w,w)=1$.
 For every fixed $w$ and $R\geq1$,
 
 $$
-\{u\leq w:p(w,u)\leq R\}\text{ is finite}.
+ \{u\leq w:p(w,u)\leq R\}\text{ is finite}.
 $$ (eq-cc-printed-finite-products)
 
 Indeed, induction on $r(w)$ applies: apart from $w$, the set is
 a union over the finitely many children $w[k]$ with $k\leq R$
 of the corresponding finite sets with bound $R/k$.
 
-Choose a node $v$ of rank $\gamma$. For $t=(t_k)\in c_0(\mathbb{N} ;Z)$,
+Choose a node $v$ of rank $\gamma$. For $t=(t_k)\in c_0(\mathbb N;Z)$,
 define leaf coordinates $\Phi_v(t)$ by
 
 $$
-\Phi_v(t)(u)=
+ \Phi_v(t)(u)=
  \begin{cases}
   t_k/p(v[k],u),&u\leq v[k]\text{ for some }k,\\
   0,&u\not\leq v.
@@ -524,33 +604,33 @@ those with $r(v[k])<\xi$, and their values are $kt_k$.
 Consequently $\Phi_v(t)\in X_\xi$ and
 
 $$
-\|\Phi_v(t)\|_\xi\leq
+ \|\Phi_v(t)\|_\xi\leq
  \max\bigl\{\|t\|_\infty,
           \max_{r(v[k])<\xi}k\|t_k\|\bigr\},
 $$
 
 where a maximum over an empty set is zero. This proves that
-$\Phi_v:c_0(\mathbb{N} ;Z)\to X_{<\gamma}$ is continuous and linear.
+$\Phi_v:c_0(\mathbb N;Z)\to X_{<\gamma}$ is continuous and linear.
 At level $\gamma$, all defining conditions are already satisfied
 except convergence of the row at $v$. That row is $(kt_k)_k$.
 Thus
 
 $$
-\Phi_v(t)\in X_\gamma
+ \Phi_v(t)\in X_\gamma
        \quad\Longleftrightarrow\quad (kt_k)_k\text{ converges in }Z.
 $$ (eq-cc-printed-insertion)
 
 Choose $z\in Z$ with $\|z\|=1$. The map
-$[-1,1]^\mathbb{N}\to c_0(\mathbb{N} ;Z)$ defined by
+$[-1,1]^\mathbb N\to c_0(\mathbb N;Z)$ defined by
 
 $$
-t_{2j}=\frac{a_jz}{2j},\qquad t_{2j-1}=0
+ t_{2j}=\frac{a_jz}{2j},\qquad t_{2j-1}=0
 $$
 
 is continuous for the product topology on the cube and the norm
 topology on $c_0$. By {eq}`eq-cc-printed-insertion`, the preimage
 of $X_\gamma$ under its composition with $\Phi_v$ is
-$c_0\cap[-1,1]^\mathbb{N}$. {prf:ref}`lem-cc-c0-cube-trace` below proves that this trace
+$c_0\cap[-1,1]^\mathbb N$. {prf:ref}`lem-cc-c0-cube-trace` shows that this trace
 is not $\boldsymbol{\Sigma}^0_3$. Hence
 $X_\gamma\notin\boldsymbol{\Sigma}^0_3(X_{<\gamma})$,
 which proves the assertion at every stage.
@@ -570,7 +650,7 @@ For the spaces defined by {eq}`eq-cc-printed-full-definition`,
 and every countable ordinal $\beta$ with $1+\beta\leq\alpha$,
 
 $$
-s_\beta^{X_\alpha}(X_0)
+ s_\beta^{X_\alpha}(X_0)
    =s_\beta^{X_{<\alpha}}(X_0)
    =X_{<(1+\beta)}.
 $$ (eq-cc-printed-solecki-stages)
@@ -581,10 +661,11 @@ have Solecki ranks $\rho+1$ and $\rho$, respectively, in $X_0$.
 :::
 
 :::{prf:proof}
+
 We first show, for $0<\gamma<\alpha$, that
 
 $$
-s_1^{X_\alpha}(X_{<\gamma})
+ s_1^{X_\alpha}(X_{<\gamma})
     =s_1^{X_{<\alpha}}(X_{<\gamma})=X_\gamma.
 $$ (eq-cc-printed-one-step)
 
@@ -608,7 +689,7 @@ If $\beta=\delta+1$ and $1+\beta\leq\alpha$, then
 $0<1+\delta<\alpha$, and
 
 $$
-s_{\delta+1}^N(X_0)
+ s_{\delta+1}^N(X_0)
   =s_1^N(X_{<(1+\delta)})
   =X_{1+\delta}=X_{<(1+(\delta+1))}
 $$
@@ -616,7 +697,7 @@ $$
 by {eq}`eq-cc-printed-one-step`. At a nonzero limit $\beta$,
 
 $$
-s_\beta^N(X_0)
+ s_\beta^N(X_0)
    =\bigcap_{\delta<\beta}X_{<(1+\delta)}
    =X_{<\beta}=X_{<(1+\beta)}.
 $$
@@ -634,7 +715,7 @@ $s_1^{X_\alpha}(X_{<\alpha})=X_\alpha$. Thus
 {eq}`eq-cc-printed-solecki-stages` gives
 
 $$
-s_\rho^{X_\alpha}(X_0)=X_{<\alpha}\ne X_\alpha,
+ s_\rho^{X_\alpha}(X_0)=X_{<\alpha}\ne X_\alpha,
  \qquad s_{\rho+1}^{X_\alpha}(X_0)=X_\alpha.
 $$
 
@@ -659,6 +740,7 @@ its Solecki rank is $\lambda$.
 :::
 
 :::{prf:proof}
+
 For the first assertion the preceding Solecki subgroup is
 $X_{<\alpha}$, by {prf:ref}`thm-cc-printed-solecki-stages` with
 $\rho=\lambda+n$. {prf:ref}`lem-cc-printed-relative-pi3` implies
@@ -671,62 +753,54 @@ $X_{<\lambda}$ follows from the same theorem, and
 :::
 
 (sec-cc-banach-limit)=
-### Why both vanishing conditions are necessary
+### The condition on all lower rows
 
 The weighted top row is
 
 $$
-q_\alpha(x)=\bigl(kx(k;\alpha_k)\bigr)_{k\in\mathbb N},
+ q_\alpha(x)=\bigl(kx(k;\alpha_k)\bigr)_{k\in\mathbb N},
  \qquad x\in X_{<\alpha}.
 $$
 
-The factor $k$ is part of the definition. A plausible simplification
-would replace the full definition of $X_\alpha$ by the condition
-$q_\alpha(x)\in c(\mathbb N;Z)$, and would try the terminal spaces
-
-$$
-\widehat S_\alpha=\{x\in X_{<\alpha}:q_\alpha(x)\in\ell_1(\mathbb N;Z)\},
- \qquad
- \widehat D_\alpha=\{x\in X_{<\alpha}:q_\alpha(x)\in\mathrm{bv}_0(Z)\}.
-$$
-
-Here $\mathrm{bv}_0(Z)$ consists of norm-null sequences with finite
-total variation. These are the simplified descriptions used in
-p. 2223 of {cite}`LupiniJEMS2026`, with the missing factor restored. At a limit
-stage they do not account for the $c_0$ condition on all lower-node
-rows. Uniform boundedness of the lower norms does not supply that
-condition either. The following example isolates the obstruction.
+At a limit stage, the first condition in
+{eq}`eq-cc-printed-full-definition` concerns the rows at all nodes of
+rank at most $\alpha$, not only the top row. The following example
+shows that convergence of the top row does not imply this condition,
+and that neither does a uniform bound on the lower norms.
 
 :::{prf:example}
 :label: ex-cc-banach-limit
 
-Take $Z=\mathbb{R}$, $\alpha=\omega$, and $\omega_k=k$ in the notation
+Take $Z=\mathbb R$, $\alpha=\omega$, and $\omega_k=k$ in the notation
 of the present tree construction. There is a continuous map
 
 $$
-[-1,1]^{\mathbb{N}}\longrightarrow X_{<\omega},\qquad a\longmapsto x(a),
+ [-1,1]^{\mathbb N}\longrightarrow X_{<\omega},\qquad a\longmapsto x(a),
 $$
 
 such that
 
 $$
-\sup_{j<\omega}\|x(a)\|_{X_j}=\sup_k|a_k|,
+ \sup_{j<\omega}\|x(a)\|_{X_j}=\sup_k|a_k|,
  \qquad \boldsymbol{x(a)}(\omega)=0,
  \qquad x(a)\in X_\omega\ \Longleftrightarrow\ a\in c_0.
 $$
 
-Consequently, $\widehat S_\omega$ and $\widehat D_\omega$ both contain points outside $X_\omega$.
+In particular, for $a=(1,1,\ldots)$, the point $x(a)$ of $X_{<\omega}$
+has bounded norms and zero weighted top row, but does not belong to
+$X_\omega$.
 :::
 
 :::{prf:proof}
+
 Put $M_k=2^k$. Define $u^k$ on the leaf coordinates $I_0^\omega$,
 supported only on the branch with top child $(k;k)$.
 Its nonzero coordinates are
 
 $$
-u^k(j_1,\ldots,j_{k-1},M_k,k;0,1,\ldots,k)
+ u^k(j_1,\ldots,j_{k-1},M_k,k;0,1,\ldots,k)
        =\frac{1}{M_kj_1\cdots j_{k-1}}
-       \qquad(j_1,\ldots,j_{k-1}\in\mathbb{N}).
+       \qquad(j_1,\ldots,j_{k-1}\in\mathbb N).
 $$
 
 For $k=1$ the product and the list of $j$'s are empty. All other
@@ -742,7 +816,7 @@ and its child values vanish. The norms of the rows of rank at most $j$
 give directly
 
 $$
-\|u^k\|_{X_j}=
+ \|u^k\|_{X_j}=
  \begin{cases}
   2^{-k},&j<k,\\
    1,&j\geq k.
@@ -753,13 +827,13 @@ The required $c_0$ conditions hold within each branch: the product
 lengths are bounded by its finite depth, so only finitely many row
 coordinates can exceed any fixed positive threshold.
 
-For $a\in[-1,1]^{\mathbb{N}}$, define $x(a)$ by the disjoint branch sum
+For $a\in[-1,1]^{\mathbb N}$, define $x(a)$ by the disjoint branch sum
 $\sum_k a_ku^k$. For every finite $j$ this series converges in
 $X_j$: after branch $K\geq j$, its tail norm is at most $2^{-(K+1)}$.
 More precisely,
 
 $$
-\|x(a)\|_{X_j}
+ \|x(a)\|_{X_j}
  =\max\left\{\max_{1\leq k\leq j}|a_k|,
              \sup_{k>j}2^{-k}|a_k|\right\},
 $$ (eq-cc-limit-spike-norm)
@@ -775,38 +849,4 @@ $a_k\to0$. Conversely, if $a_k\to0$, the branch contributions
 converge in the $X_\omega$ norm: each individual branch satisfies
 the defining $c_0$ condition, and the tail norm is
 $\sup_{k>K}|a_k|\to0$. Hence $x(a)\in X_\omega$.
-Taking $a=(1,1,\ldots)$ proves the claimed failure of containment.
 :::
-
-Thus convergence of the top row does not characterise $X_\omega$, and neither $\widehat S_\omega$ nor $\widehat D_\omega$ is contained in $X_\omega$. If their proposed norms are interpreted
-using the displayed maximum of lower norms and the top-row norm,
-the same construction for $a\in\ell_\infty$ gives an isometric
-copy of $\ell_\infty$. Those normed spaces are not separable.
-
-:::{prf:lemma}
-:label: lem-cc-c0-cube-trace
-
-The set $c_0\cap[-1,1]^{\mathbb N}$ is not
-$\boldsymbol\Sigma^0_3$ in the product cube.
-:::
-
-:::{prf:proof}
-Indeed, if this trace were $\boldsymbol{\Sigma}^0_3$ in the cube,
-it would be $\boldsymbol{\Sigma}^0_3$ in $\mathbb{R}^{\mathbb{N}}$, since the cube is closed. Taking its countably many positive
-integer dilates would make $c_0$ a $\boldsymbol{\Sigma}^0_3$ subgroup of
-$\mathbb{R}^{\mathbb{N}}$. Since $c_0$ is $\boldsymbol{\Pi}^0_3$ in $\mathbb{R}^{\mathbb{N}}$,
-{prf:ref}`prop-cc-pi3-local`, applied to the supremum-norm balls
-$V_m=c_0\cap[-1/m,1/m]^{\mathbb{N}}$, would make some $V_m$ a $G_\delta$
-subset of $\mathbb{R}^{\mathbb{N}}$. But $V_m$ is dense and meager in the compact
-cube $[-1/m,1/m]^{\mathbb{N}}$: it is contained in the union over $k$ of
-the closed nowhere dense sets on which $|x_n|\leq1/(2m)$ for all
-$n\geq k$. Thus $V_m$ cannot be $G_\delta$ in that cube, a
-contradiction.
-:::
-
-Under the map in {prf:ref}`ex-cc-banach-limit`, either intersection
-of the candidate spaces with $X_\omega$ has preimage
-$c_0\cap[-1,1]^{\mathbb N}$. By {prf:ref}`lem-cc-c0-cube-trace`,
-neither intersection has even the proposed relative
-$\boldsymbol\Sigma^0_3$ bound, and therefore neither has the
-proposed $D(\boldsymbol\Pi^0_2)$ bound.

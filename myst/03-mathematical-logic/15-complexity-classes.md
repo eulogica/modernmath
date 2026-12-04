@@ -13,16 +13,14 @@ a single increasing scale, and the fractional ordinals of the companion paper
 {cite}`LupiniDerivationLength2026` index this scale: each nonopen Polish
 subgroup receives one fractional index, its Borel index, which records its complexity
 class and its Solecki rank. The statements of this section and the next follow
-its revision of 25 November 2026, posted on arXiv as its second version
-{cite}`LupiniPolishSubgroupsArXiv2026`, where it differs from the manuscript of
-24 November 2026 {cite}`LupiniPolishSubgroups2026`, whose proofs are reproduced
+the second arXiv version of the editor's paper, whose proofs are reproduced
 in [](#sec-proofs-polish-subgroups) to [](#sec-proofs-operator-ranges).
 The paper is an amended edition of the paper {cite}`LupiniJEMS2026`; the
 classification and constructions there require the corrections of the
 Corrigendum {cite}`LupiniCorrigendum2026`, which the paper incorporates
 with proofs.
 
-:::{prf:theorem} {cite:t}`LupiniPolishSubgroups2026`
+:::{prf:theorem} {cite:t}`LupiniPolishSubgroupsArXiv2026`
 :label: thm-cc-solecki-rank-classes
 
 Let $H$ be a nonopen Polish subgroup of a Polish group $G$, with Solecki rank
@@ -208,7 +206,7 @@ $\ell_{\boldsymbol\Delta}(G/H)\leq\xi$
 (Theorem 3.3 of {cite}`LupiniPolishSubgroupsArXiv2026`;
 compare {prf:ref}`thm-cc-potential-coset`).
 
-:::{prf:theorem} {cite:t}`LupiniPolishSubgroups2026`
+:::{prf:theorem} {cite:t}`LupiniPolishSubgroupsArXiv2026`
 :label: thm-cc-polish-subgroup-classification
 
 Let $G$ be a Polish group and $H$ a nonopen Polish subgroup of $G$. Then
@@ -234,7 +232,7 @@ indices outside $\mathcal I_{\mathbb Z}$ are the $\sigma+1/2-\varepsilon$ with
 $\sigma$ a successor; each of them is the Borel index of a Banach subspace of
 $\ell_2$ ({prf:ref}`thm-cc-successor-additive`).
 
-:::{prf:theorem} Hjorth–Kechris–Louveau {cite:p}`HKL1998`, Lupini {cite:p}`LupiniPolishSubgroups2026`
+:::{prf:theorem} Hjorth–Kechris–Louveau {cite:p}`HKL1998`, Lupini {cite:p}`LupiniPolishSubgroupsArXiv2026`
 :label: thm-cc-classifiable-classes
 
 Let $H$ be a nonopen Polish subgroup of a Polish group $G$. If the coset
@@ -263,7 +261,7 @@ form an initial segment of the list (Theorem 5.10 of {cite}`Allison2020`). For
 $\Delta=\mathbb{Z}$ they form the whole list (Corollary 5.11 of {cite}`Allison2020`).
 :::
 
-:::{prf:proposition} {cite:t}`LupiniPolishSubgroups2026`
+:::{prf:proposition} {cite:t}`LupiniPolishSubgroupsArXiv2026`
 :label: prop-cc-delta03
 
 Let $H$ be a Polish subgroup of a Polish group $G$. If $H$ is both
@@ -280,7 +278,7 @@ first assertion already follows from a theorem of Banakh, Dobrowolski and
 Plichko ({prf:ref}`thm-bdp-restrictions`); its consequence for coefficient
 spaces of Schauder bases is {prf:ref}`cor-cc-coefficient-spaces`.
 
-:::{prf:theorem} Coset injections {cite:p}`LupiniPolishSubgroups2026`
+:::{prf:theorem} Coset injections {cite:p}`LupiniPolishSubgroupsArXiv2026`
 :label: thm-cc-coset-injections
 
 Let $N\leq G$ and $M\leq H$ be Polish subgroups of Polish groups, and let
@@ -295,12 +293,12 @@ classes and the same Solecki rank.
 :::
 
 Coset bijections need not preserve the individual Solecki subgroups; the
-manuscript gives an example, and a compatibility condition under which the
+paper gives an example, and a compatibility condition under which the
 stages correspond ({prf:ref}`ex-cc-solecki-coset-swap` and
 {prf:ref}`cor-cc-solecki-nonnormal`
 and {prf:ref}`cor-cc-solecki-isomorphism`).
 
-:::{prf:theorem} Saint Raymond rank {cite:p}`LupiniPolishSubgroups2026`
+:::{prf:theorem} Saint Raymond rank {cite:p}`LupiniPolishSubgroupsArXiv2026`
 :label: thm-cc-saint-raymond
 
 Let $H$ be a Polish subgroup of a Polish group $G$. The *Saint Raymond
@@ -310,7 +308,7 @@ $\boldsymbol{\Sigma}^0_{1+\alpha}$ subset of $G$. It equals the Solecki rank
 of $H$ in $G$.
 :::
 
-:::{prf:theorem} Realisations in countable powers {cite:p}`LupiniPolishSubgroups2026`
+:::{prf:theorem} Realisations in countable powers {cite:p}`LupiniPolishSubgroupsArXiv2026`
 :label: thm-cc-powers
 
 Let $G$ be a nontrivial Polish group. For every
@@ -354,11 +352,11 @@ and they occur ({prf:ref}`thm-cc-successor-additive`). The two-stage test of
 {prf:ref}`cor-cc-two-stage-test`, through the subgroup
 $s^H_{\rho-2}(G)$, decides the alternative between the additive and the
 difference class that the Corrigendum leaves open
-(Introduction of {cite}`LupiniPolishSubgroups2026`). The manuscript lists what is
-new relative to the paper and the Corrigendum: besides the two-stage test,
+(Subsection 1.6 of {cite}`LupiniPolishSubgroupsArXiv2026`). The paper lists what is
+new relative to the article {cite}`LupiniJEMS2026` and the Corrigendum: besides the two-stage test,
 the proof of the stage identities for its sequence groups, the realisations in
 $G^{\mathbb{N}}$ for every nontrivial Polish group $G$
-({prf:ref}`thm-cc-powers`), where the paper assumes that $G$ admits a
+({prf:ref}`thm-cc-powers`), where the article assumes that $G$ admits a
 compatible complete left-invariant metric, and the formulation of the
 classification through the Borel index
 (Subsection 1.6 of {cite}`LupiniPolishSubgroupsArXiv2026`).

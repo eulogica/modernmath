@@ -12,8 +12,8 @@ spaces {cite}`SaintRaymond1976`. Banakh, Dobrowolski and Plichko related the
 Borel class of an operator range to the class of its inverse and obtained
 further restrictions in the additive and difference classes
 (Theorems 1.1–1.3 of {cite}`BDP2000`). This section records these restrictions and
-the classification of the ranges in the editor's manuscript
-{cite}`LupiniPolishSubgroups2026`, in the notation of
+the classification of the ranges in the editor's paper
+{cite}`LupiniPolishSubgroupsArXiv2026`, in the notation of
 {prf:ref}`def-cc-fractional-classes`.
 
 :::{prf:definition} Fréchet and Banach subspaces
@@ -23,7 +23,7 @@ Let $V$ be a separable Fréchet space. A linear subspace $Y$ of $V$ is a
 *Fréchet subspace*, respectively a *Banach subspace*, of $V$ if it
 is the range of a continuous injective linear map from a separable Fréchet
 space, respectively from a separable Banach space, into $V$
-(Introduction of {cite}`LupiniPolishSubgroups2026`). Such a subspace is a Polish
+(Subsection 1.4 of {cite}`LupiniPolishSubgroupsArXiv2026`). Such a subspace is a Polish
 subgroup of the additive group of $V$, and the topology transported from the
 domain is its Polish group topology; it need not be the topology inherited
 from $V$. Banach subspaces are called SB subspaces in {cite}`DingGao2008`, and
@@ -63,7 +63,7 @@ Malicki showed that every infinite-dimensional separable Banach space has
 Polishable subspaces of arbitrarily high Borel class
 (Corollary 4 of {cite}`Malicki2008`).
 
-:::{prf:theorem} {cite:t}`LupiniPolishSubgroups2026`
+:::{prf:theorem} {cite:t}`LupiniPolishSubgroupsArXiv2026`
 :label: thm-cc-frechet-classification
 
 The Borel indices of the ranges of nonsurjective continuous linear maps between
@@ -75,7 +75,7 @@ smallest $\boldsymbol{\Pi}^0_{1+\alpha+1}$ Fréchet subspace of $X$
 containing $Y$.
 :::
 
-:::{prf:theorem} {cite:t}`LupiniPolishSubgroups2026`
+:::{prf:theorem} {cite:t}`LupiniPolishSubgroupsArXiv2026`
 :label: thm-cc-banach-classification
 
 The Borel indices of the ranges of nonsurjective continuous linear maps between
@@ -96,7 +96,7 @@ limit; the closed case is elementary. Ding and Gao, and Malicki, constructed
 arbitrarily complex ranges in fixed targets
 {cite}`DingGao2008,Malicki2008`. Two constructions complete the realisations:
 {prf:ref}`thm-cc-successor-additive` and {prf:ref}`thm-cc-bdp-question`
-(Introduction of {cite}`LupiniPolishSubgroups2026`).
+(Subsection 1.4 of {cite}`LupiniPolishSubgroupsArXiv2026`).
 
 :::{prf:remark} The questions of Malicki
 :label: rem-cc-malicki-questions
@@ -123,7 +123,7 @@ case $\alpha=0$ of Theorem 2.7 of {cite}`BDP2000`
 Section 5.5 of {cite}`LupiniOperatorImages2026`.
 :::
 
-:::{prf:theorem} Banakh–Dobrowolski–Plichko {cite:p}`BDP2000`, Lupini {cite:p}`LupiniPolishSubgroups2026`
+:::{prf:theorem} Banakh–Dobrowolski–Plichko {cite:p}`BDP2000`, Lupini {cite:p}`LupiniPolishSubgroupsArXiv2026`
 :label: thm-cc-successor-additive
 
 Let $\lambda$ be zero or a countable limit, let $1\leq n<\omega$, and put
@@ -135,8 +135,8 @@ The Solecki rank of $H$ in $\ell_2$ is $\lambda+n$, and
 $H\in\boldsymbol{\Sigma}^0_2\bigl(s^H_{\lambda+n-1}(\ell_2)\bigr)$.
 :::
 
-The existence assertion is Theorem 2.7 of {cite}`BDP2000`. The manuscript
-{cite}`LupiniPolishSubgroups2026` gives a complete proof, using a
+The existence assertion is Theorem 2.7 of {cite}`BDP2000`. The paper
+{cite}`LupiniPolishSubgroupsArXiv2026` gives a complete proof, using a
 quotient-norm construction and a saturated-fibre calculation in place of the
 norm-closedness and ball-image steps in Case 2 of the proof of
 Theorem 1.10 of {cite}`BDP2000`, which is used for the classes
@@ -187,7 +187,7 @@ in Theorem 2.7 of {cite}`BDP2000`, but in this case the proof there passes throu
 the step of Theorem 1.10 of {cite}`BDP2000` discussed above
 (Subsection 1.5 of {cite}`LupiniPolishSubgroupsArXiv2026`).
 
-:::{prf:theorem} {cite:t}`LupiniPolishSubgroups2026`
+:::{prf:theorem} {cite:t}`LupiniPolishSubgroupsArXiv2026`
 :label: thm-cc-bdp-question
 
 For every positive countable limit ordinal $\lambda$ there are a separable
@@ -211,7 +211,7 @@ Banach construction contains a closed copy of $\ell_1$. The problem is also
 discussed in Section 7.5 of {cite}`LupiniCorrigendum2026` and
 Theorem B(4), Sections 4.1 and 4.5 of {cite}`LupiniOperatorImages2026`; the
 latter gives stronger nuclear realisations using the construction of the
-Corrigendum (Introduction of {cite}`LupiniPolishSubgroups2026`). In a problem list
+Corrigendum (Subsection 1.5 of {cite}`LupiniPolishSubgroupsArXiv2026`). In a problem list
 published in 2007, Banakh, Cauty and Zarichnyi wrote, citing {cite}`BDP2000`,
 that each Borel class of their list of classes of operator images between
 separable Banach spaces, the difference classes included, contains an operator
@@ -233,7 +233,7 @@ $$
 
 The coefficient map $X\to\mathbb{R}^{\mathbb{N}}$ is a continuous injective
 linear map with this range, so the coefficient space is a Banach subspace of
-$\mathbb{R}^{\mathbb{N}}$ (Introduction of {cite}`LupiniPolishSubgroups2026`),
+$\mathbb{R}^{\mathbb{N}}$ (Subsection 1.5 of {cite}`LupiniPolishSubgroupsArXiv2026`),
 {cite}`Ding2017`.
 :::
 
