@@ -4,7 +4,7 @@
 Which Borel complexity classes occur for Polish subgroups, and how is the
 class reflected in the intrinsic topology? The Solecki rank alone does not
 answer the second question at successor stages, where additive and difference
-classes can have the same rank. The classification of the editor's manuscript
+classes can have the same rank. The classification of Lupini's manuscript
 {cite}`LupiniPolishSubgroups2026` resolves this by examining a subgroup inside
 its last two Solecki subgroups. It is stated on a scale of fractional indices,
 which records the exact class of a Polish subgroup as a single index. The

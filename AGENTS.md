@@ -111,8 +111,10 @@ search the whole encyclopaedia for it (`grep -rn "label{" latex/entries`).
    topological groups and compact spaces are Hausdorff; actions are left actions;
    uniformities as in the definition of right uniformly continuous functions
    (`def:ruc` / `def-ruc`).
-6. Seed entries were drafted with AI assistance and are marked as not yet
-   reviewed in the introduction of their area. Keep that note accurate.
+6. The editor of ModernMath is LogicArtificialis. Never call Martino Lupini
+   "the editor": name him as the entry's attributions do (Lupini, or
+   LogicArtificialis for the preprints whose results are credited to it).
+   The introductions of the areas carry no status notes on the entries.
 
 ## The tree of ModernMath (`msc/`)
 

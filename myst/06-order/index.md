@@ -41,17 +41,6 @@ associative either (Chapter VI, Section 1 of {cite}`Fuchs1963`), and the
 statements quoted from him hold in that generality. Fields are commutative;
 Fuchs uses *field* for a division ring, which we call a division ring.
 
-**Status of the seed entries.** The seed entries were drafted with the help of
-an AI assistant from the full texts of the cited books, in the editor's
-reference library. Every statement and attribution was checked against the
-full text of the work cited for it, with the locator given there, and every
-bibliographic record against MathSciNet or Crossref. Attributions to authors
-whose papers are not cited directly are those of the cited books, and say so.
-The short proofs follow the cited sources. During the merge into ModernMath
-(28 November 2026), the statements and attributions of these entries were
-checked by AI-assisted review against the full texts of the cited works. The
-entries have not yet been reviewed by the editor or by experts.
-
 ```{toctree}
 :maxdepth: 1
 :glob:

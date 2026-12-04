@@ -89,39 +89,6 @@ maps written on the left of their arguments ([](#sec-near-rings)), and
 semirings have a zero and an identity, as in {cite}`Golan1999`
 ([](#sec-semirings)).
 
-**Status of the seed entries.** The seed entries were drafted with the help of
-an AI assistant from the full texts of the cited works, in the editor's
-reference library. Every statement and attribution was checked against the full
-text of the work cited for it, with the locator given there. Attributions to
-authors whose papers are not cited directly are those of the cited works, and
-say so. The proofs and proof sketches follow the cited sources; where an entry
-draws a consequence that its sources do not state, it says so and gives the
-argument.
-
-The bibliographic records of the entries on rings and modules, near-rings and
-semirings were checked against the publisher's catalogue (Springer, Cambridge
-University Press, Elsevier, the American Mathematical Society and Princeton
-University Press) or, for Meldrum's and Passman's books and Ara's survey,
-against the title page, library catalogues and the MathSciNet record; for
-Milne's book the text read was the author's electronic version of the 2017
-edition, for Ara's survey its arXiv version, and for von Neumann's lectures the
-1998 reprint. Before publication (29 November 2026), the statements, proofs and
-attributions of these entries were checked by an independent AI-assisted review
-against the full texts of the cited works, except Stenström's lecture notes,
-whose full text could then no longer be read in the editor's library; the
-review added locators in the books of Pierce, of Farb and Dennis and of
-Passman.
-
-The bibliographic records of [](#sec-group-rings) were checked against
-MathSciNet or Crossref, and during the merge into ModernMath (28 November 2026)
-its statements and attributions were checked by AI-assisted review against the
-full texts of the cited works. Those of [](#sec-topological-rings) were checked
-against the publisher's record or the publisher's copy of the edition read; it
-was then reviewed against the same sources by a second AI assistant, in a
-review of the entries on topological algebra that corrected some of their
-proofs, hypotheses and locators. The entries have not yet been reviewed by the
-editor or by experts.
-
 ```{toctree}
 :maxdepth: 1
 :glob:

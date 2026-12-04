@@ -9,7 +9,7 @@ normal subgroup of approximately inner automorphisms is extremely amenable
 and can be divided out ({prf:ref}`prop-ea-normal`). A *Kirchberg
 algebra* is a non-zero separable, simple, nuclear, purely infinite C*-algebra
 (see {prf:ref}`def-nuclear` and {prf:ref}`def-purely-infinite`). The
-results in this section are taken from preprints of the editor posted on
+results in this section are taken from preprints of Lupini posted on
 Zenodo {cite}`LupiniCuntz2026,LupiniStable2026,LupiniUnital2026`; they have
 not been refereed.
 
