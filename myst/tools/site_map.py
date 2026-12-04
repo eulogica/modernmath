@@ -26,6 +26,14 @@ nothing the second time.
     of an entry's main results, which come later, stay open. Each Proofs entry
     opens with the statements of other entries that it proves, with links to their
     proofs and proof trees, and with its roadmap (widgets/entry-roadmap.mjs).
+  * The line "% areas-of-modernmath" in index.md becomes the list of the areas of
+    MSC2020, the children of the root of the tree of ModernMath (msc/tools/pages.py).
+  * The table of contents in myst.yml lists each area's entries by pattern; the
+    sidebar groups them by sub-area of MSC2020, as the strands of the area's
+    part.tex do.
+  * Under the title of every entry comes its place in the tree of ModernMath: the
+    path from the root to the subject of its primary MSC2020 code, its secondary
+    codes, and a link to it in the interactive tree (msc/tools/pages.py).
   * The line "% map-of-the-encyclopaedia" in index.md becomes the map, drawn by
     widgets/encyclopaedia-map.mjs from data that latex/tools/site_map.py reads
     from the LaTeX sources.
@@ -59,6 +67,9 @@ import status as result_status  # noqa: E402  (latex/tools/status.py)
 SITE = layout.SITE
 FORMAL = formal.Formal()
 MARK = "% map-of-the-encyclopaedia"
+AREAS = "% areas-of-modernmath"
+PLACE = "% place-in-the-tree"
+PROOFS_MARK = "% proofs-section"
 DONE = "% statement-links"
 DIRECTIVE = re.compile(r"^:::\{prf:(\w+)\}(.*)$")
 FIGURE = re.compile(r"^:::\{figure\}")
@@ -322,6 +333,32 @@ def plain_bibliography():
     return True
 
 
+def grouped_toc():
+    """Group the entries of each area under its sub-areas in the table of contents of
+    myst.yml (the sidebar), as the strands of part.tex do; the file itself lists each
+    area's entries by pattern, so that a new entry needs no line there."""
+    yml = MYST / "myst.yml"
+    text = yml.read_text()
+    start, end = text.index("  toc:\n"), text.index("  exclude:\n")
+    if "        - title:" in text[start:end]:
+        return False
+    starts = dict(layout.strands())
+    rows = ["  toc:", "    - file: index.md"]
+    group = None
+    for stem in layout.stems():
+        if stem == layout.FRONT:
+            continue
+        if stem.endswith("/00-about"):
+            rows += [f"    - file: {layout.myst_rel(stem)[len('myst/'):]}", "      children:"]
+            continue
+        if stem in starts:
+            group = starts[stem]
+            rows += [f"        - title: {json.dumps(group, ensure_ascii=False)}", "          children:"]
+        rows.append(f"            - file: {layout.myst_rel(stem)[len('myst/'):]}")
+    yml.write_text(text[:start] + "\n".join(rows) + "\n" + text[end:])
+    return True
+
+
 def main():
     src = site_map.read(ROOT / "latex")
     ctx = Context(src)
@@ -354,9 +391,58 @@ def main():
         index.write_text(text.replace(MARK, block, 1))
         print("Drew the map of the encyclopaedia in index.md")
 
+    # The root of the tree of ModernMath is the home page: list its children, the
+    # areas of MSC2020 (msc/tools/pages.py writes a page for every node at /msc/).
+    text = index.read_text()
+    sys.path.insert(0, str(ROOT / "msc" / "tools"))
+    import pages as msc_pages  # noqa: E402  (msc/tools/pages.py)
+    if AREAS in text:
+        index.write_text(text.replace(AREAS, msc_pages.areas_markdown(), 1))
+        print("Listed the areas of MSC2020, the children of the root, in index.md")
+
+    # Each entry is a node of the tree (rank 4): under its title, its place in the
+    # tree, from the root down to the subject of its primary MSC2020 code.
+    tree = msc_pages.Tree()
+    placed = 0
+    for path in entries:
+        lines = path.read_text().split("\n")
+        if PLACE in lines:
+            continue
+        title = next(i for i, line in enumerate(lines) if line.startswith("# "))
+        lines[title + 1:title + 1] = ["", PLACE, "", msc_pages.place_markdown(tree, layout.stem_of_myst(path))]
+        path.write_text("\n".join(lines))
+        placed += 1
+    print(f"Showed the place in the tree of ModernMath of {placed} entries")
+
+    # The Proofs entries are proofs sections: a label under the title (after the
+    # place in the tree) says so and names the sections whose results they prove, as
+    # on the LaTeX site (latex/tools/postprocess.py).
+    labelled = 0
+    proof_files = site_map.proof_entries(src)
+    for path in entries:
+        stem = layout.stem_of_myst(path)
+        lines = path.read_text().split("\n")
+        if stem not in proof_files or PROOFS_MARK in lines:
+            continue
+        k = next(i for i, line in enumerate(lines) if line.startswith("# ")) + 1
+        if PLACE in lines:
+            k = lines.index(PLACE) + 3
+        targets = [f"[](#{t.replace(':', '-', 1)})" for t in site_map.proofs_label_targets(src, stem)]
+        where = ""
+        if targets:
+            where = " of results stated in " + (", ".join(targets[:-1]) + " and " + targets[-1]
+                                                  if len(targets) > 1 else targets[0])
+        lines[k:k] = ["", PROOFS_MARK, ":::{div}", ":class: proofs-section", "",
+                      f"**{site_map.PROOFS_LABEL}** This page holds full proofs{where}.", ":::"]
+        path.write_text("\n".join(lines))
+        labelled += 1
+    print(f"Labelled {labelled} Proofs entries as proofs sections")
+
     titles = plain_titles([index] + intros + entries)
     if titles:
         print("Wrote the maths in Unicode in the titles:", "; ".join(titles))
+    if grouped_toc():
+        print("Grouped the entries of each area by sub-area in the table of contents")
     if plain_bibliography():
         print(f"The build reads the bibliography with its maths in Unicode, from {PLAIN_BIBLIOGRAPHY}/")
 

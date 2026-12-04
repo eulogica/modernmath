@@ -15,7 +15,7 @@ on others. This folder holds the links and the reproduced data. The site shows t
 * in the proof trees (on the tag pages and the interactive one) and in the
   dependency graph, formalised statements have a green outline, dashed when only
   part of the statement is formalised;
-* the page *Formalisation* of the LaTeX site lists every link, part by part. When
+* the page *Formalisation* of the LaTeX site lists every link, area by area. When
   the Lean data are present, it also draws how the formalisations depend on each
   other, and it credits the sources.
 
@@ -24,7 +24,7 @@ on others. This folder holds the links and the reproduced data. The site shows t
 | Path | What it is |
 |---|---|
 | `sources.yaml` | the libraries and lists used, each pinned to a commit, with its licence |
-| `links/<part>.yaml` | for statements of a part, the declarations that formalise them, checked by hand |
+| `links/<area>.yaml` | for statements of the entries of an area, the declarations that formalise them, checked by hand |
 | `data/mathlib.json` | excerpts of the linked declarations, read from the source at the pinned commit (`tools/locate.py`) |
 | `data/mathlib-lean.json` | what Lean itself says about them: full signature, axioms, dependencies (`lean/Extract.lean`) |
 | `vendor/mathlib/` | Mathlib's lists of theorems (`docs/100.yaml`, `1000.yaml`, `overview.yaml`, `undergrad.yaml`), unmodified, with Mathlib's licence |
@@ -78,7 +78,7 @@ The rules are those of the encyclopaedia (AGENTS.md, "Rules for content"):
    leads, as are its documentation search and the
    [1000+ theorems](https://1000-plus.github.io) list.
 2. Read the declaration against the statement, and write the link in
-   `links/<part>.yaml`.
+   `links/<area>.yaml`, the file of the area of the statement's entry.
 3. Run `python3 tools/locate.py <mathlib checkout>` (the checkout at the commit in
    `sources.yaml`; the comment at the top of `locate.py` says how to get it) and
    `python3 tools/check.py`. Commit `links/` and `data/`.

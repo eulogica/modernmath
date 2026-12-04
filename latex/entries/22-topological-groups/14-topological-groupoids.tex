@@ -1,0 +1,166 @@
+\section{Topological groupoids and their cohomology}\label{sec:topological-groupoids}
+
+A groupoid records symmetries that are defined only between specified points:
+group actions, equivalence relations and local symmetries all give groupoids,
+and topological groupoids serve as geometric models of many operator algebras.
+The first cohomology of a groupoid measures the obstruction to writing a
+function on its arrows, additive along composition, as the difference of a
+potential evaluated at the two ends of each arrow. For the groupoid of a single
+homeomorphism this is the classical cohomological equation of topological
+dynamics, which the theorem of Gottschalk and Hedlund solves for bounded data
+over a minimal system, and Renault extended their theorem to minimal groupoids.
+This section collects these notions; the cohomological length of
+Section~\ref{sec:cohomological-length-groupoids} measures how the coboundaries
+sit inside the space of cocycles.
+
+\begin{definition}[Groupoids]\label{def:groupoid}
+\uses{def:special-morphisms}
+A \emph{groupoid} is a small category in which every morphism is an
+isomorphism (Definition~\ref{def:special-morphisms}). Concretely, it is a set
+$G$, whose elements are the \emph{arrows}, with a subset
+$G^{(2)}\subseteq G\times G$ of \emph{composable pairs}, a product
+$(\gamma,\delta)\mapsto\gamma\delta$ on $G^{(2)}$ and an inverse
+$\gamma\mapsto\gamma^{-1}$ on $G$ that satisfy the associativity and inverse
+laws. The \emph{range} and \emph{source} of $\gamma$ are
+$r(\gamma)=\gamma\gamma^{-1}$ and $s(\gamma)=\gamma^{-1}\gamma$; they lie in the
+set $G^{(0)}$ of \emph{units}, and $(\gamma,\delta)$ is composable exactly when
+$s(\gamma)=r(\delta)$. For a unit $x$, the \emph{isotropy group} at $x$ is
+$\{\gamma\in G:r(\gamma)=s(\gamma)=x\}$, and the \emph{orbit} of $x$ is
+$r(s^{-1}(x))$. The groupoid is \emph{principal} if $(r,s)\colon G\to
+G^{(0)}\times G^{(0)}$ is injective, that is, if every isotropy group is
+trivial, and \emph{transitive} if $(r,s)$ is onto
+\cite[Chapter~I, Definition~1.1]{Renault1980}, where the source map is denoted
+$d$.
+\end{definition}
+
+\begin{example}[Basic groupoids]\label{ex:groupoids}
+\uses{def:groupoid, def:orbits}
+A group is a groupoid with a single unit, and a set is a groupoid in which every
+arrow is a unit. If a group $H$ acts on a set $X$ on the left, the
+\emph{transformation groupoid} $X\rtimes H$ has arrows $(x,h)$ from $x$ to $hx$,
+composition $(hx,k)(x,h)=(x,kh)$ and unit space $X$; its orbits are the orbits of
+the action, and it is principal exactly when the action is free
+\cite[Chapter~I, Example~1.2(a)]{Renault1980}, where right actions are used. The
+graph $R\subseteq X\times X$ of an equivalence relation is a principal groupoid
+with $(x,y)(y,z)=(x,z)$ and $(x,y)^{-1}=(y,x)$, whose units form the diagonal,
+identified with $X$; conversely $(r,s)$ identifies every principal groupoid with
+the graph of an equivalence relation on its units
+\cite[Chapter~I, Example~1.2(c)]{Renault1980}.
+\end{example}
+
+\begin{definition}[Topological and étale groupoids]\label{def:topological-groupoid}
+\uses{def:groupoid, def:topological-group, def:polish-space}
+A \emph{topological groupoid} is a groupoid $G$ with a topology for which the
+inverse is continuous on $G$ and the product is continuous on $G^{(2)}$, with the
+topology induced from $G\times G$; then the inverse is a homeomorphism, $r$ and
+$s$ are continuous, and $G^{(0)}$ carries the subspace topology
+\cite[Chapter~I, Definition~2.1]{Renault1980}. Since inversion exchanges $r$ and
+$s$, the range map is open exactly when the source map is. A topological
+groupoid is \emph{locally compact Polish} if its topology is locally compact and
+Polish. It is \emph{étale} if its range map, equivalently its source map, is a
+local homeomorphism \cite[Chapter~8]{Sims2020}; then both maps are open.
+Renault calls a locally compact groupoid \emph{$r$-discrete} if its unit space
+is open, and with a Haar system its range and source maps are then local
+homeomorphisms \cite[Chapter~I, Definition~2.6 and Lemma~2.7]{Renault1980}.
+A topological groupoid is \emph{minimal} if $\varnothing$ and $G^{(0)}$ are the
+only open subsets of $G^{(0)}$ that are unions of orbits
+\cite[Section~1]{Renault2012}. An étale groupoid is \emph{effective} if the
+interior of $\{\gamma\in G:r(\gamma)=s(\gamma)\}$ is $G^{(0)}$, and
+\emph{topologically principal} if the units with trivial isotropy group are
+dense in $G^{(0)}$ \cite[Definitions~3.4 and~3.5]{Renault2008}.
+\end{definition}
+
+\begin{proposition}\label{prop:effective-topologically-principal}
+\uses{def:topological-groupoid}
+Let $G$ be an étale groupoid. If $G$ is Hausdorff and topologically principal,
+then it is effective. If $G$ is second countable and effective and $G^{(0)}$ is a
+Baire space, then $G$ is topologically principal
+\cite[Proposition~3.6]{Renault2008}.
+\end{proposition}
+
+\begin{definition}[Continuous cohomology]\label{def:groupoid-cohomology}
+\uses{def:topological-groupoid}
+Let $G$ be a topological groupoid and $M$ a topological abelian group. For
+$n\geq1$ let $G^{(n)}$ be the space of composable $n$-tuples
+$(\gamma_1,\ldots,\gamma_n)$, with $s(\gamma_i)=r(\gamma_{i+1})$, and the
+topology induced from $G^n$, and put $G^{(0)}$ in degree zero. The
+\emph{continuous $n$-cochains} are the continuous maps $C^n(G;M)=C(G^{(n)},M)$,
+with $(d^0b)(\gamma)=b(r(\gamma))-b(s(\gamma))$ and, for $n\geq1$,
+\[
+(d^nb)(\gamma_1,\ldots,\gamma_{n+1})=b(\gamma_2,\ldots,\gamma_{n+1})
++\sum_{i=1}^{n}(-1)^ib(\gamma_1,\ldots,\gamma_i\gamma_{i+1},\ldots,\gamma_{n+1})
++(-1)^{n+1}b(\gamma_1,\ldots,\gamma_n).
+\]
+The \emph{cocycles} $Z^n(G;M)$ form the kernel of $d^n$, the
+\emph{coboundaries} $B^n(G;M)$ the image of $d^{n-1}$ (with $B^0=0$), and
+$H^n(G;M)=Z^n(G;M)/B^n(G;M)$ is the \emph{continuous cohomology} of $G$ with
+coefficients in $M$ \cite[Chapter~I, Definitions~1.11 and~1.12, and
+2.14]{Renault1980}, where the action of $G$ on its coefficients may be
+nontrivial and the sign in degree zero is the opposite one. The same complex of
+Borel cochains on the composable tuples is Westman's cohomology of Borel
+groupoids \cite[Definition~2.0]{Westman1969}.
+
+In degree zero, $H^0(G;M)$ consists of the continuous functions on $G^{(0)}$
+that are constant on orbits. A continuous $1$-cocycle is a continuous
+homomorphism $c\colon G\to M$, that is, $c(\gamma\delta)=c(\gamma)+c(\delta)$,
+and the $1$-coboundaries are the maps $b\circ r-b\circ s$ with $b\colon
+G^{(0)}\to M$ continuous \cite[Chapter~I, Definition~1.12]{Renault1980}; see
+also \cite[Example~2.1(b), (c)]{Westman1969}. For the circle group $\mathbb{T}$,
+written multiplicatively, the coboundaries are the maps
+$\gamma\mapsto u(r(\gamma))\overline{u(s(\gamma))}$ with $u\colon
+G^{(0)}\to\mathbb{T}$ continuous.
+\end{definition}
+
+\begin{example}[The cohomological equation]\label{ex:cohomological-equation}
+\uses{def:groupoid-cohomology, ex:groupoids}
+Let $T$ be a homeomorphism of a topological space $X$ and let
+$G=X\rtimes_T\mathbb{Z}$ be the transformation groupoid of the action $(n,x)\mapsto
+T^nx$ of $\mathbb{Z}$, with the product topology. Every continuous real
+$1$-cocycle $c$ on $G$ is determined by its \emph{generator}
+$g(x)=c(x,1)$: for $n\geq0$,
+\[
+c(x,n)=\sum_{k=0}^{n-1}g(T^kx),\qquad c(x,-n)=-c(T^{-n}x,n).
+\]
+Conversely every $g\in C(X,\mathbb{R})$ generates a continuous cocycle in this way,
+and $c$ is a coboundary $b\circ r-b\circ s$ if and only if $g=b\circ T-b$.
+Thus $H^1(G;\mathbb{R})$ is the quotient of $C(X,\mathbb{R})$ by the continuous
+solutions of the cohomological equation $g=b\circ T-b$, and $c$ is bounded if and
+only if the Birkhoff sums of $g$ are uniformly bounded.
+\end{example}
+
+\begin{proof}
+The arrow $(x,n)$ goes from $x$ to $T^nx$, and
+$(T^nx,m)(x,n)=(x,m+n)$. The cocycle identity gives $c(x,m+n)=c(T^nx,m)+c(x,n)$;
+with $m=1$ and induction it gives the first formula, and with $m=-n$ it gives
+$0=c(x,0)=c(T^nx,-n)+c(x,n)$, which is the second after replacing $x$ by
+$T^{-n}x$. Conversely, the displayed formulas define a continuous function on
+$X\times\mathbb{Z}$ satisfying the same identity. Finally
+$(b\circ r-b\circ s)(x,1)=b(Tx)-b(x)$, and a cocycle is determined by its
+generator.
+\end{proof}
+
+\begin{theorem}[Gottschalk--Hedlund]\label{thm:gottschalk-hedlund}
+\uses{def:minimal, ex:cohomological-equation}
+Let $Y$ be a compact topological space, let $\theta$ be a homeomorphism of $Y$
+such that $Y$ is the closure of every orbit of $\theta$, and let $f\colon
+Y\to\mathbb{R}$ be continuous. Then $f=g\circ\theta-g$ for a continuous function
+$g\colon Y\to\mathbb{R}$ if and only if the sums
+$\sum_{\nu=0}^{n-1}f(\theta^\nu y)$ are bounded on $Y\times\{1,2,\ldots\}$
+\cite[14.11]{GottschalkHedlund1955}.
+\end{theorem}
+
+\begin{theorem}[Renault]\label{thm:renault-bounded-cocycles}
+\uses{def:groupoid-cohomology, thm:gottschalk-hedlund}
+Let $G$ be a minimal topological groupoid with compact unit space and open range
+and source maps, and let $A$ be a topological abelian group without nontrivial
+compact subgroups. For a continuous $1$-cocycle $c\colon G\to A$ the following
+are equivalent \cite[Theorem~1.2 and Remark~1.1]{Renault2012}:
+\begin{enumerate}
+\item $c=g\circ r-g\circ s$ for a continuous function $g\colon G^{(0)}\to A$;
+\item $c(s^{-1}(x))$ is relatively compact for some unit $x$;
+\item $c(G)$ is relatively compact.
+\end{enumerate}
+In particular every bounded continuous real $1$-cocycle on such a groupoid is a
+coboundary. This is a groupoid form of Theorem~\ref{thm:gottschalk-hedlund}
+\cite[Theorem~1.1]{Renault2012}.
+\end{theorem}

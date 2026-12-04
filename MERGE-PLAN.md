@@ -6,6 +6,12 @@ parts, and Banach spaces, category theory, topological algebra and noncommutativ
 algebra join as new parts. This file is the
 plan and the record of the merge; it is kept until the switch-over is done.
 
+**Later change (2 December 2026).** The parts described here gave way to the areas
+of MSC2020: each entry now lies in the area of its primary MSC2020 code, in
+`latex/entries/<area>/` and `myst/<area>/`, and the old addresses of the parts'
+pages forward to the new ones (`legacy/moved-pages.tsv`). AGENTS.md describes the
+areas; the rest of this file records the merge as it was done.
+
 ## Names
 
 | What | Name |

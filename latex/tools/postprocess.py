@@ -14,6 +14,9 @@ Adds, on top of plasTeX + plastexdepgraph:
     time, so it needs no WebAssembly in the browser);
   * links from every section page and tag page to its source files on GitHub
     (LaTeX and MyST twins), their history and the GitHub editor;
+  * under the title of every entry, its place in the tree of ModernMath: the path
+    from the root to the subject of its primary MSC2020 code, and its secondary
+    codes (msc/tools/pages.py);
   * extra navigation links and a small stylesheet;
   * the interactive proof tree of the whole encyclopaedia, written by
     proof_tree_page.py to proof-tree/index.html beside SITE_DIR (so at
@@ -56,6 +59,8 @@ KIND_FILL = {"Definition": "#e8f0e3", "Theorem": "#f6e3d3",
              "Lemma": "#e4ebf4", "Conjecture": "#f4f0d8"}
 
 CSS = """
+.msc-areas { columns: 3 16em; column-gap: 2em; padding-left: 1.2em; }
+.msc-areas li { break-inside: avoid; }
 .tag-badge{display:inline-block;margin-left:.6em;padding:0 .45em;border:1px solid #8a9bb0;
   border-radius:3px;font:600 .75em/1.6 ui-monospace,Menlo,Consolas,monospace;color:#2e4a6b;
   text-decoration:none;vertical-align:.15em;background:#f3f6fa}
@@ -77,6 +82,8 @@ div.content-wrapper.wide{max-width:none}
 nav.toc ul.extra-nav{margin-top:1.2em;padding-top:.8em;border-top:1px solid rgba(0,0,0,.12)}
 .source-links{font-size:.85em;color:#666;margin:.3em 0 1.2em}
 .source-links a{color:#2e4a6b}
+.msc-path{font-size:.9em;color:#4a5560;margin:.3em 0 .2em}
+.msc-path a{color:#2e4a6b}
 .tag-page .tree-note{font-size:.9em;color:#555;margin:.2em 0 .6em}
 .tag-page .graph-wrap{max-height:80vh}
 .graph-wrap svg a{text-decoration:none}
@@ -84,6 +91,11 @@ nav.toc ul.extra-nav{margin-top:1.2em;padding-top:.8em;border-top:1px solid rgba
   padding:.3em .8em;margin:.3em 0 1.2em}
 .dep-links p{margin:.15em 0}.dep-links b{color:#2b3540;font-weight:600}
 .dep-links.proved-here{margin:.8em 0 1.4em}
+.proofs-section{font-size:.9em;color:#4a5560;margin:.2em 0 .6em}
+.proofs-section b,nav.toc .toc-proofs{display:inline-block;padding:0 .55em;border-radius:3px;
+  background:#5b4a8b;color:#fff;font:600 .78em/1.7 system-ui,sans-serif;letter-spacing:.04em;
+  text-transform:uppercase;margin-right:.5em}
+nav.toc .toc-proofs{font-size:.62em;margin:0 0 0 .5em;vertical-align:.15em}
 figure{margin:1.2em 0 1.4em}
 figure img{display:block;margin:0 auto}
 figure>.tag-badge{align-self:center;margin:.4em 0 0}
@@ -997,8 +1009,8 @@ def main():
         'the commit of the library named below; the note with each link says how they differ. A '
         'link says one of the following.</p>'
         f'<ul>{phrases}</ul>'
-        '<h2>By part</h2>'
-        '<table class="tag-index"><thead><tr><th>Part</th><th>Statements</th><th>Formalised</th>'
+        '<h2>By area</h2>'
+        '<table class="tag-index"><thead><tr><th>Area</th><th>Statements</th><th>Formalised</th>'
         '<th>Partly</th><th>Linked</th></tr></thead><tbody>' + "".join(part_rows) + '</tbody></table>'
         '<h2>All links</h2>'
         '<table class="tag-index formal-table"><thead><tr><th>Tag</th><th>Statement</th><th>Link</th>'
@@ -1072,7 +1084,7 @@ def main():
         '<h1>Flags of the results</h1>'
         '<p>Every theorem, proposition, lemma and corollary carries a flag that says what evidence '
         'there is for it. The flag stands next to the statement, on its tag page and in the map of '
-        'its strand, and colours its outline in the proof trees and the dependency graph:</p>'
+        'its sub-area, and colours its outline in the proof trees and the dependency graph:</p>'
         f'<ul>{meaning}</ul>'
         '<p>The flag is read off the sources at every build. A result is certified when one of its '
         '<a href="formalisation.html">formal links</a> formalises it as stated or in greater '
@@ -1086,8 +1098,8 @@ def main():
         'it change flag at the next build. The editor can set the flag of a result whose sources do '
         f'not decide it, with the reason (<a href="{REPO}/blob/{BRANCH}/references/status.yaml">'
         'references/status.yaml</a>); its tag page then gives the reason.</p>'
-        '<h2>By part</h2>'
-        '<table class="tag-index status-table"><thead><tr><th>Part</th><th>Results</th>'
+        '<h2>By area</h2>'
+        '<table class="tag-index status-table"><thead><tr><th>Area</th><th>Results</th>'
         + "".join(f'<th>{result_status.NAME[k]}</th>' for k in result_status.ORDER)
         + '<th>No flag</th></tr></thead><tbody>' + "".join(rows) + '</tbody></table>'
         '<h2>The results, flag by flag</h2>'
@@ -1323,6 +1335,32 @@ def main():
         soup.body.append(script)
     print(f"folded {folded} proofs in the Proofs entries")
 
+    # The Proofs entries are proofs sections: a label under the title says so and
+    # names the sections whose results they prove, and the table of contents marks
+    # them. The MyST site labels them alike (myst/tools/site_map.py).
+    proof_pages = {page_of_file[stem] for stem in site_map.proof_entries(src) if stem in page_of_file}
+    for stem in sorted(site_map.proof_entries(src)):
+        soup = pages.get(page_of_file.get(stem))
+        main_text = soup.find("div", class_="main-text") if soup else None
+        heading = main_text.find(["h1", "h2"]) if main_text else None
+        if heading is None or main_text.find("p", class_="proofs-section"):
+            continue
+        targets = [f'<a href="{html.escape(items[t]["page"])}">Section&nbsp;{items[t]["num"]}</a>'
+                   for t in site_map.proofs_label_targets(src, stem) if t in items]
+        where = ""
+        if targets:
+            where = " of results stated in " + (", ".join(targets[:-1]) + " and " + targets[-1]
+                                                  if len(targets) > 1 else targets[0])
+        heading.insert_after(frag(f'<p class="proofs-section"><b>{site_map.PROOFS_LABEL}</b>'
+                                  f'This page holds full proofs{where}.</p>')[0])
+    marked = 0
+    for soup in pages.values():
+        for a in soup.select("nav.toc a[href]"):
+            if a["href"].split("#")[0] in proof_pages and not a.find("span", class_="toc-proofs"):
+                a.append(frag('<span class="toc-proofs">proofs</span>')[0])
+                marked += 1
+    print(f"labelled {len(proof_pages)} Proofs entries as proofs sections ({marked} table-of-contents links)")
+
     # Interactive figures: a figure fig:NAME is followed by the widget
     # myst/widgets/NAME.mjs when there is one, as on the MyST site (tools/site_map.py).
     for soup in pages.values():
@@ -1366,6 +1404,45 @@ def main():
             if wrapper:
                 wrapper["class"] = ["content-wrapper", "wide"]
         print("map of the encyclopaedia on the front page")
+
+    # The root of the tree of ModernMath is the home page: under its section on the
+    # tree, list the children of the root, the areas of MSC2020 (msc/tools/pages.py).
+    sys.path.insert(0, str(ROOT.parent / "msc" / "tools"))
+    import pages as msc_pages
+    heading = None
+    for name, soup in pages.items():
+        heading = next((h for h in soup.find_all(re.compile(r"^h[1-6]$"))
+                        if h.get_text(" ", strip=True).endswith("The tree of ModernMath")), None)
+        if heading:
+            break
+    if heading and not heading.find_next(class_="msc-areas"):
+        para = heading.find_next("p")
+        for node in reversed(frag(msc_pages.areas_html())):
+            (para or heading).insert_after(node)
+        print(f"areas of MSC2020, the children of the root, in {name} (the front matter)")
+    else:
+        print("no section 'The tree of ModernMath' in the front matter: areas of MSC2020 not listed")
+
+    # Each entry is a node of the tree (rank 4): under its title, its place in the
+    # tree, from the root down to the subject of its primary MSC2020 code.
+    tree = msc_pages.Tree()
+    first_section = {}
+    for label, it in items.items():
+        if it["kind"] == "Section" and label in locs:
+            path, line = locs[label]
+            stem = path[len("latex/entries/"):-len(".tex")]
+            if stem in tree.entries and (stem not in first_section or line < first_section[stem][1]):
+                first_section[stem] = (label, line)
+    placed = 0
+    for stem, (label, _) in first_section.items():
+        main_text = pages[items[label]["page"]].find("div", class_="main-text")
+        heading = main_text.find(["h1", "h2"]) if main_text else None
+        if not heading or main_text.find("p", class_="msc-path"):
+            continue
+        for node in reversed(frag(msc_pages.place_html(tree, stem))):
+            heading.insert_after(node)
+        placed += 1
+    print(f"place in the tree of ModernMath under the title of {placed} of {len(tree.entries)} entries")
 
     (SITE / "styles" / "encyclopaedia.css").write_text(CSS)
     for name, soup in pages.items():

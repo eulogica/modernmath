@@ -2,8 +2,8 @@
 % Main file for both outputs:
 %   * web: plasTeX + plastexdepgraph  (see build.sh)
 %   * PDF: pdflatex + bibtex
-% Each part is latex/entries/<part>/part.tex; the parts are listed in
-% latex/tools/layout.py. Conventions for authors (human or AI) are in ../AGENTS.md.
+% Each area of MSC2020 is a part, latex/entries/<area>/part.tex; the areas are
+% listed in latex/tools/layout.py. Conventions for authors (human or AI) are in ../AGENTS.md.
 \documentclass[11pt]{article}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
@@ -49,15 +49,16 @@
 \tableofcontents
 
 \input{entries/00-modernmath}
-\input{entries/category-theory/part}
-\input{entries/noncommutative-algebra/part}
-\input{entries/ordered-algebra/part}
-\input{entries/topological-algebra/part}
-\input{entries/polish-groups/part}
-\input{entries/borel-complexity/part}
-\input{entries/banach-spaces/part}
-\input{entries/c-star-algebras/part}
-\input{entries/topological-dynamics/part}
+\input{entries/03-mathematical-logic/part}
+\input{entries/06-order/part}
+\input{entries/12-field-theory/part}
+\input{entries/16-associative-rings/part}
+\input{entries/18-category-theory/part}
+\input{entries/20-group-theory/part}
+\input{entries/22-topological-groups/part}
+\input{entries/37-dynamical-systems/part}
+\input{entries/46-functional-analysis/part}
+\input{entries/54-general-topology/part}
 
 \bibliographystyle{plain}
 \bibliography{references/shared,references/category-theory,references/noncommutative-algebra,references/ordered-algebra,references/topological-algebra,references/polish-groups,references/borel-complexity,references/banach-spaces,references/c-star-algebras,references/topological-dynamics}

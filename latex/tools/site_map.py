@@ -272,6 +272,25 @@ def proof_entries(src):
     return files
 
 
+PROOFS_LABEL = "Proofs section"
+
+
+def proofs_label_targets(src, stem):
+    """For a Proofs entry, which both sites label as a proofs section: the labels of
+    the sections whose results it proves, in the order of the proofs."""
+    st = {s["label"]: s for s in src["statements"]}
+    section = {e["n"]: e for e in src["entries"]}
+    proofs = proof_entries(src)
+    out = []
+    for label in proved_here(src).get(stem, []):
+        sec = section.get(st[label]["section"])
+        # Results stated in another Proofs entry are left out: the label names the
+        # entries where results are stated for readers.
+        if sec and sec["file"] not in proofs and sec["label"] not in out:
+            out.append(sec["label"])
+    return out
+
+
 def proved_here(src):
     """For each entry, the statements of other entries whose proofs it holds, in the
     order of the proofs."""

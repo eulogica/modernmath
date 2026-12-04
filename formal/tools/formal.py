@@ -1,7 +1,7 @@
 """The formalisations that ModernMath links to: one place that reads formal/.
 
     formal/sources.yaml        the libraries and lists, each pinned to a commit
-    formal/links/<part>.yaml   for statements of a part, the declarations that
+    formal/links/<area>.yaml   for statements of an area, the declarations that
                                formalise them, checked by hand (see README.md)
     formal/data/<source>.json  what ModernMath reproduces of those declarations
                                (written by locate.py and by the Lean extraction)
