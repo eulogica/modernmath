@@ -5,7 +5,8 @@ This section reproduces, from the preprint of LogicArtificialis
 {cite}`LupiniAFSpectra2026` in its version of 13 October 2026, the proofs of the
 results stated in [](#sec-dynamical-spectra-af). The text is that of the preprint, with British
 spelling: its sections appear as subsections, its macros are expanded and its
-labels renamed. Of its introduction only the notation and the statements of the main
+labels renamed, and *preliminary* replaces the preprint's FDI. Of its
+introduction only the notation and the statements of the main
 results are kept, in the first subsection; its table of the versions of the
 companion preprints is left out, since the bibliography records them. The last
 subsection derives the statements of [](#sec-dynamical-spectra-af) from those of the preprint.
@@ -195,10 +196,10 @@ occurring in constant tuples form the set $V_{\mathsf{AF}}$ in
 
 {prf:ref}`thm-afs-structural-spectra` gives the spectra for the
 scattered, continuous-trace, simple, and homogeneous classes.
-The scattered result persists under AF, FDI, Fell, and fixed
+The scattered result persists under AF, preliminary, Fell, and fixed
 $n$-subhomogeneous restrictions for $n\geq2$, including their
 intersections. The simple AF class has the same spectra as the
-general simple class. For FDI, Fell, and fixed $n$-subhomogeneous
+general simple class. For preliminary, Fell, and fixed $n$-subhomogeneous
 classes with $n\geq2$, the positive value set is
 {eq}`eq-afs-vaffinal`.
 :::
@@ -574,7 +575,7 @@ can be summarised as follows.
   and 1.2 of {cite}`LupiniScattered2026`; Theorem 1.1 and Corollary 8.2 of {cite}`LupiniFell2026`.
 - Geometric decomposition and residual comparison: Theorem 4.28,
   Proposition 4.33 and Corollary 4.37 of {cite}`LupiniCartanLength2026`;
-  [](#sec-afs-residual-vanishing) and the FDI rows of
+  [](#sec-afs-residual-vanishing) and the preliminary rows of
   {prf:ref}`thm-afs-structural-spectra`.
 
 In particular, the high comparison excludes unequal positive successor
@@ -1602,7 +1603,7 @@ $$
 $$
 
 Its irreducible representations have dimensions exactly $1$ and $2$.
-In particular it is FDI and liminary.
+In particular it is preliminary and liminary.
 :::
 
 :::{prf:proof}
@@ -1613,7 +1614,7 @@ maps. {prf:ref}`lem-afs-boundaryaf` proves the AF assertion. The construction
 has ideal $c_0(\mathbb N,M_2)$ and quotient $C(\widetilde K)$.
 Every irreducible representation is either one of the coordinate
 $M_2$ representations or a character of the quotient. Both kinds occur.
-Thus the algebra is $2$-subhomogeneous, FDI, and liminary.
+Thus the algebra is $2$-subhomogeneous, preliminary, and liminary.
 
 Let $p$ be the boundary projection defined by the function which is
 one on $K\times\{0\}$ and zero on $K\times\{1\}$. At every matrix
@@ -1702,13 +1703,13 @@ automorphism length is zero and every derivation is inner
 :::{prf:remark} The zero–half point and the structural spectrum
 :label: rem-afs-the-zero-half-point-and-the-structural-spectrum
 
-The exceptional absolute value $\ell(A)=(0,\tfrac12)$ has no FDI realisation.
+The exceptional absolute value $\ell(A)=(0,\tfrac12)$ has no preliminary realisation.
 Indeed, the zero-derivation classification
 (Corollary 3.10 of {cite}`AkemannPedersen1979`) writes its ambient algebra as a finite direct
-sum of homogeneous algebras and simple unital algebras. When the algebra is FDI, every simple summand is a matrix algebra, so the
+sum of homogeneous algebras and simple unital algebras. When the algebra is preliminary, every simple summand is a matrix algebra, so the
 whole algebra has continuous trace, so its automorphism length is
 zero, a contradiction. In particular the CAR realisation of this pair is
-neither FDI nor Fell. Combining this observation with
+neither preliminary nor Fell. Combining this observation with
 {prf:ref}`cor-afs-universal-fell-structure`, the positive absolute
 spectrum is unchanged on restricting to $2$-subhomogeneous Fell AF
 algebras; the absolute value $(0,0)$ is retained and $(0,\tfrac12)$ is
@@ -1716,7 +1717,7 @@ removed. This assertion is about $\ell(A)$; excluding a Cartan
 quintuple with $d=1$ requires a separate relative argument.
 :::
 
-:::{prf:proposition} Relative vanishing for FDI Cartan pairs
+:::{prf:proposition} Relative vanishing for preliminary Cartan pairs
 :label: prop-afs-preliminary-relative-zero
 
 Let $(A,D)$ be a separable unital Cartan pair, and suppose every
@@ -1728,7 +1729,7 @@ $$
  \quad\Longleftrightarrow\quad\tau(G)=0.
 $$
 
-In particular neither $\mathbf H$ nor $\mathbf J$ has an FDI Cartan
+In particular neither $\mathbf H$ nor $\mathbf J$ has a preliminary Cartan
 realisation.
 :::
 
@@ -1787,11 +1788,11 @@ $$
 \begin{array}{c|c|c|c}
 \text{class of }A & (d,q) & \text{Cartan}
                          & \text{Kumjian}\\ \hline
-\text{FDI}
+\text{preliminary}
  & \{(0,0)\}\cup\Delta_2(V)
  & \{\Delta_5(0),\mathbf S,\mathbf T\}\cup\Delta_5(V)
  & \{\Delta_5(0)\}\cup\Delta_5(V)\\
-\text{FDI AF}
+\text{preliminary AF}
  & \{(0,0)\}\cup\Delta_2(V)
  & \{\Delta_5(0),\mathbf S\}\cup\Delta_5(V)
  & \{\Delta_5(0)\}\cup\Delta_5(V)\\
@@ -1807,7 +1808,7 @@ $$
 \end{array}
 $$
 
-The first two rows remain valid with FDI replaced by liminary
+The first two rows remain valid with preliminary replaced by liminary
 (CCR), Fell, $n$-subhomogeneous, or $n$-subhomogeneous
 Fell, for any fixed integer $n\geq2$. The largest occurring
 irreducible representation dimension may also be required to equal $n$.
@@ -1822,17 +1823,17 @@ ideal spaces are non-Hausdorff.
 
 :::{prf:proof}
 
-For unital algebras, liminarity is equivalent to being FDI: in a liminary
+For unital algebras, liminarity is equivalent to being preliminary: in a liminary
 irreducible representation the identity operator is compact, so the
 representation is finite dimensional, and conversely an irreducible
 finite-dimensional image is the full matrix algebra.
 Fell algebras are liminary
-(proof of Theorem 5.14(2) of {cite}`anHuefKumjianSims2011`), and $n$-subhomogeneous algebras are FDI.
+(proof of Theorem 5.14(2) of {cite}`anHuefKumjianSims2011`), and $n$-subhomogeneous algebras are preliminary.
 
 The comparisons in {prf:ref}`prop-afs-inputs`, the zero–half
 exclusion above, and
 {prf:ref}`prop-afs-preliminary-relative-zero` give the upper bounds in the
-first row. These FDI algebras are liminary, hence type I and nuclear,
+first row. These preliminary algebras are liminary, hence type I and nuclear,
 so {prf:ref}`prop-afs-inputs`(ii) gives $\rho=d$ for C*-diagonals.
 This excludes $\mathbf S$ and $\mathbf T$ from that column. For AF algebras, {prf:ref}`prop-afs-lowexclude` also excludes
 $\mathbf T$. {prf:ref}`cor-afs-universal-fell-structure`
@@ -1886,13 +1887,13 @@ assertion.
 :label: cor-afs-resolved-structural
 
 The scattered row of {prf:ref}`thm-afs-structural-spectra` remains
-valid after imposing any combination of AF, FDI, liminary,
+valid after imposing any combination of AF, preliminary, liminary,
 Fell, and $n$-subhomogeneous hypotheses, for a fixed $n\geq2$.
 The largest irreducible dimension may be required to equal $n$.
 For standard AF diagonals in these scattered classes the spectrum
 is $\{\Delta_5(0)\}\cup\Delta_5(O)$.
 The simple row remains valid in the simple AF class, including
-standard AF diagonal pairs. In the simple FDI, liminary,
+standard AF diagonal pairs. In the simple preliminary, liminary,
 Fell, and subhomogeneous classes, only matrix algebras occur, so
 their three spectra contain only the corresponding zero tuple.
 The spectra of the continuous-trace, $n$-homogeneous ($n\geq1$),
@@ -1909,7 +1910,7 @@ $2$-subhomogeneous, Fell, and AF, as proved above; the witnesses
 for the Kumjian column have standard AF diagonals. A matrix
 summand supplies any prescribed largest dimension $n\geq2$.
 The simple assertions follow from the preceding proof and the
-fact that a simple FDI unital algebra is a matrix algebra.
+fact that a simple preliminary unital algebra is a matrix algebra.
 The remaining classes have continuous trace. Matrix algebras with
 their coordinate diagonals supply the required homogeneous and
 finite-dimensional witnesses, and $\mathbb C$ supplies the commutative

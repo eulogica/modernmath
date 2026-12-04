@@ -1,13 +1,14 @@
 (sec-proofs-spectral-ranks)=
-# Proofs: spectral ranks and dynamical lengths of FDI algebras
+# Proofs: spectral ranks and dynamical lengths of preliminary algebras
 
 This section reproduces, from the preprint of LogicArtificialis
 {cite}`LupiniSpectralRanks2026` in its version of 15 October 2026, the proofs of the
 results stated in [](#sec-spectral-ranks). The text is that of the preprint, with British
 spelling: its sections appear as subsections, its macros are expanded and its
-labels renamed. The preprint says *preliminary* and *liminary* for FDI and
-liminal, and writes $r(A)$ and $p(A)$ for the Fell rank $\operatorname{rk}_F(A)$
-and the Pedersen rank $\operatorname{rk}_P(A)$. Of its introduction only the
+labels renamed. The preprint says *liminary* for liminal, and writes $r(A)$ and
+$p(A)$ for the Fell rank $\operatorname{rk}_F(A)$ and the Pedersen rank
+$\operatorname{rk}_P(A)$; its citations of {cite}`LupiniPreliminary2026` refer to the
+current version of that preprint. Of its introduction only the
 notation and the statements of the main results are kept, in the first subsection.
 The last subsection derives the statements of [](#sec-spectral-ranks) from those of the
 preprint.
@@ -21,7 +22,7 @@ finite-dimensional irreducibility condition. Courtney and Shulman studied
 this class through norm attainment in finite-dimensional representations
 (Introduction and Theorem 4.4 of {cite}`CourtneyShulman2019`). The terminology
 and the weighted local-section approach used here are developed in
-Definition 2.3 and Sections 5, 7–9 of {cite}`LupiniPreliminary2026`.
+Definitions 2.1, 3.2, 4.1 and 4.5 of {cite}`LupiniPreliminary2026`.
 Neither preliminary algebras nor the spectral-rank framework are new
 notions in this paper.
 
@@ -43,9 +44,8 @@ $$
 The finite part matters: $p(M_n)=n$. This is the rank of one weight,
 rather than the supremum of the ranks of the weights of all
 elements $a\in A$. Restricting the latter supremum to positive elements
-does not change it, since $w_a=w_{a^*a}$. Those two conventions need not agree; the distinction from
-Definitions 7.5, 8.5 and 9.1(2) of {cite}`LupiniPreliminary2026` is made
-explicit in {prf:ref}`rem-spr-dimension-convention`.
+does not change it, since $w_a=w_{a^*a}$. Those two conventions need not agree, as
+{prf:ref}`rem-spr-dimension-convention` shows.
 
 The *Fell rank* permits a local change of the weight. For
 $a\in A_+$ put $w_a(x)=\operatorname{rank}\pi_x(a)$. A positive local section at
@@ -834,8 +834,7 @@ For the zero algebra both values are zero.
 :label: rem-spr-dimension-convention
 
 The rank of the dimension weight differs from the supremum of the ranks
-of all element weights $w_a$, $a\in A$, used in
-Definition 8.5 of {cite}`LupiniPreliminary2026`. The latter supremum is unchanged
+of all element weights $w_a$, $a\in A$. The latter supremum is unchanged
 on restricting to positive elements because $w_a=w_{a^*a}$. For example, $C(\omega+1,M_2)$ has
 constant dimension two, whereas the positive element
 $a(n)=\operatorname{diag}(1,1/(n+1))$ and
@@ -843,8 +842,7 @@ $a(\omega)=\operatorname{diag}(1,0)$ has element-weight rank $\omega+1$.
 Throughout the paper $p(A)=\operatorname{rk}_P(A)$ means the dimension-weight rank.
 In particular, the Hausdorff-spectrum Fell algebras of
 {prf:ref}`thm-spr-fell-arbitrary-pedersen` do not have dimension-weight
-rank one in general; they correct the rank-one assertion in
-Section 10.2 of {cite}`LupiniPreliminary2026`.
+rank one in general.
 :::
 
 The terminology reflects an intrinsic ideal procedure.  The first stratum
@@ -1081,11 +1079,9 @@ point Fell ranks are unchanged.
 We first extract the exact restriction on global Fell ranks from the
 pointwise formula. For example, $\omega$, $\omega\cdot2$, and
 $\omega^2+\omega$ are countable limit ordinals outside $\mathcal F$.
-The restriction also corrects the proposed matrix-amplification values
-$\omega\alpha+d$, $d\geq2$, in
-Section 10.3 of {cite}`LupiniPreliminary2026`. Indeed, a local section $a$
-gives the section $a\otimes e_{11}$ with the same rank weight, so
-matrix amplification cannot increase Fell rank.
+A local section $a$ gives the section $a\otimes e_{11}$ of the matrix
+amplification with the same rank weight, so matrix amplification cannot
+increase Fell rank.
 
 :::{prf:proposition}
 :label: prop-spr-possible-fell-necessary
@@ -1719,11 +1715,7 @@ The preliminary algebras $D_\rho$ are liminary and realise every
 $\rho\in\mathcal F$.
 :::
 
-Thus the only nonzero Fell rank at most $\omega$ is one. In
-particular, the stages defined by Fell rank at most $1+\alpha$ in
-Definition 9.1(3) of {cite}`LupiniPreliminary2026` coincide with the
-Fell-algebra stage for $\alpha\leq\omega$ in the separable liminary
-class.
+Thus the only nonzero Fell rank at most $\omega$ is one.
 
 :::{prf:remark} The zero algebra
 :label: rem-spr-zero
@@ -6985,8 +6977,8 @@ also do not determine every rank profile $(r(A),\ell_P(A),p(A))$.
 (sec-spr-encyclopaedia-proofs)=
 ## Proofs of statements in [](#sec-spectral-ranks)
 
-In the notation of this section, preliminary and liminary algebras are the FDI and
-the liminal algebras of {prf:ref}`def-type-i-continuous-trace`,
+In the notation of this section, preliminary and liminary algebras are the
+preliminary and the liminal algebras of {prf:ref}`def-type-i-continuous-trace`,
 $r(A)=\operatorname{rk}_F(A)$ and $p(A)=\operatorname{rk}_P(A)$ are the ranks of
 {prf:ref}`def-la-spr-ranks`, and $q(A)$ is the automorphism length defined there.
 For unital $A$, $d(A)=\ell_{\operatorname{aut}}(A)$ and $q(A)=\ell_{\operatorname{Aut}}(A)$
@@ -6996,17 +6988,9 @@ For unital $A$, $d(A)=\ell_{\operatorname{aut}}(A)$ and $q(A)=\ell_{\operatornam
 
 :::{prf:proof}
 
-*Proof of {prf:ref}`prop-la-spr-basic`.* Items (1)–(4) are {prf:ref}`lem-spr-termination`,
-{prf:ref}`prop-spr-point-fell-form`, {prf:ref}`prop-spr-comparison`
-with {prf:ref}`lem-spr-direct-sum`, and {prf:ref}`prop-spr-ra-low`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-la-spr-ranks`.* Item (1) is {prf:ref}`prop-spr-possible-fell-necessary` and
-{prf:ref}`cor-spr-liminary-fell-ranks`, item (2) is
-{prf:ref}`prop-spr-rank-pairs`, and item (3) is
-{prf:ref}`thm-spr-fell-arbitrary-pedersen`.
+*Proof of {prf:ref}`thm-la-spr-ranks`.* Item (1) is {prf:ref}`prop-spr-rank-pairs`, item (2) is
+{prf:ref}`thm-spr-fell-arbitrary-pedersen`, and item (3) is
+{prf:ref}`prop-spr-ra-low`.
 :::
 
 :::{prf:proof}

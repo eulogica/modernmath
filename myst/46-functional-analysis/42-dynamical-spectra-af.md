@@ -259,9 +259,9 @@ $$
 \begin{array}{c|c|c|c}
 \text{class} & \ell(A) & \ell(A,D),\ D\text{ Cartan} & \ell(A,D),\ D\text{ C*-diagonal}\\
 \hline
-\text{FDI} & \{(0,0)\}\cup\Delta_2(V) & \{\mathbf Z,\mathbf S,\mathbf T\}\cup\Delta_5(V)
+\text{preliminary} & \{(0,0)\}\cup\Delta_2(V) & \{\mathbf Z,\mathbf S,\mathbf T\}\cup\Delta_5(V)
   & \{\mathbf Z\}\cup\Delta_5(V)\\
-\text{FDI AF} & \{(0,0)\}\cup\Delta_2(V) & \{\mathbf Z,\mathbf S\}\cup\Delta_5(V)
+\text{preliminary AF} & \{(0,0)\}\cup\Delta_2(V) & \{\mathbf Z,\mathbf S\}\cup\Delta_5(V)
   & \{\mathbf Z\}\cup\Delta_5(V)\\
 \text{scattered} & \{(0,0)\}\cup\Delta_2(O) & \{\mathbf Z,\mathbf S\}\cup\Delta_5(O)
   & \{\mathbf Z\}\cup\Delta_5(O)\\
@@ -270,7 +270,7 @@ $$
 \end{array}
 $$
 
-The first two rows remain valid with FDI replaced by liminal, Fell,
+The first two rows remain valid with preliminary replaced by liminal, Fell,
 $n$-subhomogeneous, or $n$-subhomogeneous Fell, for any fixed $n\geq2$, also when
 the largest dimension of an irreducible representation is required to equal $n$;
 the last row applies to $n$-homogeneous algebras for every $n\geq1$. An algebra
@@ -279,14 +279,14 @@ AF realisation, which is liminal, does not have continuous trace and has a
 non-Hausdorff primitive ideal space (Theorem 5.11 of {cite}`LupiniAFSpectra2026`).
 :::
 
-*Proof summary.* A unital algebra is liminal exactly when it is FDI, and Fell
+*Proof summary.* A unital algebra is liminal exactly when it is preliminary, and Fell
 algebras are liminal ({prf:ref}`prop-unital-liminal-fdi` and
-{prf:ref}`thm-fell-algebras`). For FDI Cartan pairs the orbits of the Weyl
+{prf:ref}`thm-fell-algebras`). For preliminary Cartan pairs the orbits of the Weyl
 groupoid are finite, because the vectors obtained from normalisers at a point of the
 orbit are orthogonal in a finite-dimensional irreducible representation; then the
 compact-remainder decomposition of Proposition 4.33 of {cite}`LupiniCartanLength2026`
 shows that $\rho=0$ only for compact Weyl groupoids, which excludes $\mathbf H$ and
-$\mathbf J$. FDI algebras are nuclear, so $\rho=d$ for C*-diagonals. The reflection
+$\mathbf J$. preliminary algebras are nuclear, so $\rho=d$ for C*-diagonals. The reflection
 crossed products realising $\mathbf S$ and $\mathbf T$ are $2$-subhomogeneous and
 Fell, the rank-one projections $(1\pm u)/2$ given by the order-two unitary $u$
 covering the spectrum. The scattered row is the scattered spectrum of
@@ -300,10 +300,10 @@ Hausdorff spectrum exactly when it has continuous trace.
 :label: cor-la-afs-structural-subclasses
 
 The scattered row of {prf:ref}`thm-la-afs-structural` remains valid under any
-combination of the AF, FDI, liminal, Fell and $n$-subhomogeneous conditions, for a
+combination of the AF, preliminary, liminal, Fell and $n$-subhomogeneous conditions, for a
 fixed $n\geq2$, and the spectrum of the standard AF diagonals in these scattered
 classes is $\{\Delta_5(0)\}\cup\Delta_5(O)$. The simple row remains valid in the
-simple AF class, also for standard AF pairs, while simple FDI, liminal, Fell and
+simple AF class, also for standard AF pairs, while simple preliminary, liminal, Fell and
 subhomogeneous algebras are matrix algebras. The continuous-trace, homogeneous,
 commutative and finite-dimensional classes, and their AF subclasses, have spectra
 $\{(0,0)\}$ and $\{\Delta_5(0)\}$ (Corollary 5.12 of {cite}`LupiniAFSpectra2026`).
@@ -311,7 +311,7 @@ $\{(0,0)\}$ and $\{\Delta_5(0)\}$ (Corollary 5.12 of {cite}`LupiniAFSpectra2026`
 
 *Proof summary.* The witnesses of the scattered row can be chosen scattered,
 $2$-subhomogeneous, Fell and AF, with standard AF diagonals, and a matrix summand
-fixes the largest dimension of an irreducible representation. A simple FDI unital
+fixes the largest dimension of an irreducible representation. A simple preliminary unital
 algebra is a matrix algebra, and the remaining classes have continuous trace.
 
 :::{prf:theorem} LogicArtificialis {cite}`LupiniAFSpectra2026`

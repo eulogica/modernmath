@@ -9,7 +9,7 @@ group. This section recalls that classification, the stable invariant of Dixmier
 Douady, the language of prestacks and stacks in which local objects are glued, the
 recursive subhomogeneous algebras of Phillips, and Busby's description of the
 primitive ideal space of an extension. These are the tools behind the recursive
-classification of FDI algebras in [](#sec-recursive-classification).
+classification of preliminary algebras in [](#sec-recursive-classification).
 
 :::{prf:definition} Nonabelian Čech cohomology
 :label: def-nonabelian-cech

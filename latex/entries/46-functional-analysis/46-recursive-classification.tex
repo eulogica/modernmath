@@ -1,25 +1,25 @@
-\section{Recursive classification of FDI algebras}\label{sec:recursive-classification}
+\section{Recursive classification of preliminary algebras}\label{sec:recursive-classification}
 
-The primitive ideal space of a separable FDI algebra $A$ comes with a weight, the
+The primitive ideal space of a separable preliminary algebra $A$ comes with a weight, the
 dimension $w_A(t)$ of the irreducible representation with kernel $t$, and the
 weighted space $(\operatorname{Prim}(A),w_A)$ does not determine $A$: over one weighted
 space there may be continuum many algebras, and even when the weight is constant the
 algebras form the cohomology set $\check H^1(X,\mathcal{PU}(n))$ of
 Theorem~\ref{thm:matrix-bundles-cech}. The results of this section, from a preprint
 of LogicArtificialis posted on Zenodo \cite{LupiniRecursive2026}, classify the
-separable FDI algebras with a prescribed weighted spectrum exactly, up to
+separable preliminary algebras with a prescribed weighted spectrum exactly, up to
 $*$-isomorphisms compatible with the identification of the spectrum. The weighted
 spectrum has a countable filtration by homogeneous layers; an algebra is rebuilt
 layer by layer from matrix bundles and Busby invariants, subject to a test that
 fixes the topology, and local algebras glue to a global one exactly when their Busby
-invariants are orthogonal in the corona of each overlap. The preprint, which has
-not been refereed, calls FDI algebras \emph{preliminary}; its proofs are reproduced
+invariants are orthogonal in the corona of each overlap. The preprint has not
+been refereed; its proofs are reproduced
 in Section~\ref{sec:proofs-recursive-classification}.
 
 \begin{definition}[Markings and the canonical filtration]\label{def:la-rcl-filtration}
 \uses{def:la-spr-weighted-space, thm:prim-ideals-quotients}
 Let $(X,w)$ be a preliminary weighted space (Definition~\ref{def:la-spr-weighted-space}),
-so that $w$ takes values in $\{1,2,\ldots\}$. A \emph{marking} of a separable FDI
+so that $w$ takes values in $\{1,2,\ldots\}$. A \emph{marking} of a separable preliminary
 algebra $A$ over $(X,w)$ is a homeomorphism $\operatorname{Prim}(A)\cong X$ carrying
 $w_A$ to $w$; marked algebras are compared by \emph{marked isomorphisms}, the
 $*$-isomorphisms that induce the identity of $X$, written $A\cong_XB$. For an open set
@@ -37,7 +37,7 @@ $w=n$ \cite[Section~2.2]{LupiniRecursive2026}.
 \begin{proposition}[LogicArtificialis \cite{LupiniRecursive2026}]\label{prop:la-rcl-filtration}
 \uses{def:la-rcl-filtration, def:la-spr-ranks, thm:fell-homogeneous}
 \begin{enumerate}
-\item If $A$ is a separable FDI algebra, then $(\operatorname{Prim}(A),w_A)$ is a
+\item If $A$ is a separable preliminary algebra, then $(\operatorname{Prim}(A),w_A)$ is a
   preliminary weighted space \cite[Proposition~2.2]{LupiniRecursive2026}.
 \item For every preliminary weighted space the canonical filtration reaches $X$ at a
   countable ordinal $\sigma$, and every $S_{\alpha,n}$ is locally compact Hausdorff and
@@ -65,7 +65,7 @@ $S_{\alpha,n}$ Hausdorff.
 
 \begin{theorem}[LogicArtificialis \cite{LupiniRecursive2026}]\label{thm:la-rcl-topology}
 \uses{thm:busby, thm:busby-closure, def:la-rcl-filtration}
-Let $X=U\sqcup F$ with $U$ open and $F$ closed, let $I$ and $B$ be separable FDI
+Let $X=U\sqcup F$ with $U$ open and $F$ closed, let $I$ and $B$ be separable preliminary
 algebras marked over $U$ and $F$, and let $\tau\colon B\to Q(I)=M(I)/I$ be a
 homomorphism, with extension algebra $A_\tau$ (Theorem~\ref{thm:busby}). For $C$ closed
 in $U$ let $r_C\colon I\to I_C$ be the quotient by $I(U\setminus C)$ and
@@ -102,12 +102,12 @@ of extensions with the automorphisms of the two ends allowed.
   $\lambda_1(B_1)\lambda_2(B_2)=0$; it is unique up to the unique isomorphism
   respecting both embeddings \cite[Theorem~5.1]{LupiniRecursive2026}.
 \item (Theorem~A.) Let $(O_i)$ be an open cover of a preliminary weighted space
-  $(X,w)$, let $A_i$ be separable FDI algebras marked over $(O_i,w|_{O_i})$, and let
+  $(X,w)$, let $A_i$ be separable preliminary algebras marked over $(O_i,w|_{O_i})$, and let
   $\phi_{ij}\colon A_j(O_i\cap O_j)\to A_i(O_i\cap O_j)$ be marked isomorphisms with
   $\phi_{ii}=1$ and $\phi_{ij}\phi_{jk}=\phi_{ik}$ on triple overlaps. Identify the
   overlap ideals to $J_{ij}$, with Busby invariants
   $\lambda^{ij}_i\colon A_i/J_{ij}\to Q(J_{ij})$ and
-  $\lambda^{ij}_j\colon A_j/J_{ij}\to Q(J_{ij})$. There is a separable FDI algebra $A$
+  $\lambda^{ij}_j\colon A_j/J_{ij}\to Q(J_{ij})$. There is a separable preliminary algebra $A$
   marked over $(X,w)$ with $A(O_i)\cong A_i$ compatibly with the $\phi_{ij}$ if and only
   if the datum is \emph{descent-admissible}:
   \[
@@ -127,7 +127,7 @@ homomorphism, and its pullback contains the two given extensions as ideals with 
 the whole algebra. For (2), necessity is (1) inside $A(O_i\cup O_j)$. For sufficiency
 the overlap isomorphisms identify the point fibres $M_{w(x)}$, the charts embed
 isometrically into the product of the fibres, and orthogonality makes the closed sum of
-the images an algebra in which each image is an ideal. Thus the separable FDI algebras
+the images an algebra in which each image is an ideal. Thus the separable preliminary algebras
 form a prestack over $X$ whose descent data are effective exactly when they are
 admissible.
 
@@ -150,7 +150,7 @@ $Q(\theta_\alpha)\tau_\alpha=\tau'_\alpha\psi_\alpha$, where $\theta_\alpha\colo
 I'_\alpha$ is the isomorphism induced recursively. Then reconstruction $P\mapsto
 I_\sigma$ and extraction of the canonical ideals $A(U_\alpha)$ give an equivalence
 between the groupoid $\mathsf{PF}(X,w)$ of spectrally admissible presentations and the
-groupoid $\mathsf{Prelim}(X,w)^{\cong}$ of separable FDI algebras marked over $(X,w)$
+groupoid $\mathsf{Prelim}(X,w)^{\cong}$ of separable preliminary algebras marked over $(X,w)$
 with marked isomorphisms \cite[Definition~6.1 and Theorem~6.2]{LupiniRecursive2026}.
 \end{theorem}
 
@@ -178,7 +178,7 @@ equivalence and common refinement. Then descent admissibility is invariant under
 changes and refinement, and $A\mapsto c_{\mathrm{PF}}(A)$, the class of the
 presentations of the chart ideals $A(U_i)$, is a bijection
 \[
-\{\text{separable FDI algebras marked over }(X,w)\}/{\cong_X}\ \longrightarrow\
+\{\text{separable preliminary algebras marked over }(X,w)\}/{\cong_X}\ \longrightarrow\
 \mathcal H_{\mathrm{PF}}(X,w)
 \]
 \cite[Definition~7.2, Lemma~7.3 and Theorem~7.4]{LupiniRecursive2026}. If $w\equiv n$,
@@ -209,7 +209,7 @@ A^{(N)}_{p,q}=\{f\in C([0,1],M_N):f(0)=\operatorname{diag}(\lambda1_p,\mu1_q,0_{
 \text{ for some }\lambda,\mu\in\mathbb C\}.
 \]
 \begin{enumerate}
-\item Every separable FDI algebra marked over $X_N$ is marked-isomorphic to exactly one
+\item Every separable preliminary algebra marked over $X_N$ is marked-isomorphic to exactly one
   $A^{(N)}_{p,q}$, so there are $N(N-1)/2$ marked classes and $\lfloor N^2/4\rfloor$
   unmarked ones; the unital ones are those with $p+q=N$
   \cite[Example~3.4 and Corollary~8.3]{LupiniRecursive2026}. The case $N=2$ is the
@@ -242,7 +242,7 @@ Let $X_\infty=\{1,2,\ldots\}\cup\{\infty\}$ be the one-point compactification of
 positive integers, with $w(n)=n$ and $w(\infty)=1$, and for projections $p_n\in M_n$ of
 ranks $1\leq r_n\leq n$ let $A_r=\bigoplus_nM_n+\mathbb C(p_n)_n\subseteq\prod_nM_n$.
 \begin{enumerate}
-\item Every separable FDI algebra marked over $X_\infty$ is marked-isomorphic to some
+\item Every separable preliminary algebra marked over $X_\infty$ is marked-isomorphic to some
   $A_r$, and $A_r\cong_XA_{r'}$ if and only if $r_n=r'_n$ for all but finitely many $n$;
   so there are continuum many marked classes
   \cite[Proposition~2.5]{LupiniRecursive2026}.

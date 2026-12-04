@@ -120,8 +120,9 @@ representation of class $t$, is finite, bounded and continuous on the spectrum
 of $A$, and $A$ has *continuous trace* if such elements are dense in
 $A_+$ (6.1.9 of {cite}`Pedersen2018`). The algebra $A$ is *homogeneous of
 degree $n$*, or *$n$-homogeneous*, if all its irreducible representations
-have dimension $n$ (10.9.4 of {cite}`Dixmier1977`), and *FDI* if all its
-irreducible representations are finite-dimensional.
+have dimension $n$ (10.9.4 of {cite}`Dixmier1977`), and *preliminary* if all its
+irreducible representations are finite-dimensional; preliminary algebras have also
+been called FDI algebras.
 :::
 
 :::{prf:theorem}
