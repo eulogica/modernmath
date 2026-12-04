@@ -89,7 +89,9 @@ and stacks, and Busby's description of the primitive ideal space of an extension
 preliminary algebras with a prescribed weighted spectrum, by recursion along a canonical
 filtration and by admissible descent ([](#sec-recursive-classification)), from
 a preprint of LogicArtificialis whose proofs are reproduced in
-[](#sec-proofs-recursive-classification).
+[](#sec-proofs-recursive-classification). For the group C*-algebras of Moore groups the
+Fell and Pedersen ranks are determined in the area Topological groups, Lie groups
+([](#sec-ranks-moore-groups)).
 
 The entries on Banach spaces use the Baire category theorem
 ({prf:ref}`thm-baire-category`), in the area

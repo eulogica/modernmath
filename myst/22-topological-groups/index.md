@@ -6,7 +6,8 @@ Mathematics Subject Classification. Its entries treat topological groups: their
 general theory, without assuming them metrizable; Polish groups, the
 topological groups whose topology is separable and completely metrizable, and
 their main classes; locally compact groups, Pontryagin duality and
-categories of topological abelian groups; and topological groupoids and their
+categories of topological abelian groups; unitary representations of locally
+compact groups and Moore groups; and topological groupoids and their
 cohomology. Permanent tags assigned in this area
 begin with F; items that already had a tag keep it.
 
@@ -38,8 +39,14 @@ subcategories, Pontryagin duality as an equivalence and the known projective
 and injective objects. *22Dxx Locally compact groups and their algebras*
 treats [locally compact groups, the open mapping theorem and Haar
 measure](#sec-locally-compact-groups),
-[van Dantzig's theorem on totally disconnected groups](#sec-van-dantzig), and
-[locally compact Polish groups](#sec-locally-compact).
+[van Dantzig's theorem on totally disconnected groups](#sec-van-dantzig),
+[locally compact Polish groups](#sec-locally-compact), [unitary representations,
+group C*-algebras and the dual of a locally compact group](#sec-unitary-representations),
+and [Moore groups](#sec-moore-groups), whose irreducible unitary representations are all
+finite-dimensional. From a manuscript of LogicArtificialis with Alessandro
+Codenotti and Francesco Milizia, whose proofs are reproduced in
+[](#sec-proofs-ranks-moore-groups), it determines [the pairs of Fell and Pedersen
+ranks of Moore groups](#sec-ranks-moore-groups).
 
 The area [Group theory and generalizations](#sec-about-group-theory) treats
 [automorphism groups of countable structures](#sec-automorphism-groups) and
@@ -66,7 +73,9 @@ The cohomological length of the Weyl groupoid of a Cartan pair agrees with the
 derivation and automorphism lengths of the area
 [Functional analysis](#sec-about-functional-analysis)
 ([](#sec-derivation-automorphism-length)) once it is at least $1$
-({prf:ref}`cor-la-gcl-cartan`).
+({prf:ref}`cor-la-gcl-cartan`). The Fell and Pedersen ranks of Moore groups are those
+of their group C*-algebras, defined in the same area
+([](#sec-spectral-ranks)).
 
 **Conventions.** The entries on topological groups in general, from
 [](#sec-topological-groups) to [](#sec-group-completions) and from
