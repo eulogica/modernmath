@@ -1,7 +1,7 @@
 (sec-proofs-unital-kirchberg-af)=
 # Proofs: unital Kirchberg and AF algebras
 
-This section reproduces, from the preprint of the editor {cite}`LupiniUnital2026` in its version of 15 September 2026, the
+This section reproduces, from the preprint of Lupini {cite}`LupiniUnital2026` in its version of 15 September 2026, the
 proofs of the results stated in [](#sec-operator-algebras). The text is that of the
 preprint, with British spelling: its sections appear as subsections, its macros
 are expanded and its labels renamed, and of its introduction only the

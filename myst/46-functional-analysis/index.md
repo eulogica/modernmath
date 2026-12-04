@@ -130,26 +130,6 @@ for the $n\times n$ complex matrices, $\sigma(a)$ for the spectrum and $r(a)$
 for the spectral radius of $a$, and $\widetilde{A}$ for the unitisation of a
 C\*-algebra $A$ without unit (and for $A$ itself if $A$ is unital).
 
-**Status of the seed entries.** The seed entries were drafted with the help of
-an AI assistant from the full texts of the cited books and papers, in the
-editor's reference library. Every statement and attribution was checked against
-the full text of the work cited for it, with the locator given there.
-Attributions to authors whose works are not cited directly are those of the
-cited works, and say so. The short proofs follow the cited sources, except for
-a few short deductions from cited results in the entries on Banach spaces,
-which are marked as such, for instance after
-{prf:ref}`thm-amir-lindenstrauss`. The bibliographic records of the entries on
-Banach spaces were checked against the publisher's record or the publisher's
-copy of the edition read, and before publication (29 November 2026) their
-statements, proofs, locators and attributions were checked again by an
-independent AI-assisted review against the full texts of the cited works, and
-the errors it found were corrected. The bibliographic records of the entries
-on Banach algebras and C\*-algebras were checked against MathSciNet or
-Crossref, and during the merge into ModernMath (28 November 2026) their
-statements and attributions were checked by AI-assisted review against the
-full texts of the cited works. The entries have not yet been reviewed by the
-editor or by experts.
-
 ```{toctree}
 :maxdepth: 1
 :glob:

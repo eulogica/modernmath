@@ -120,24 +120,6 @@ coboundaries in degree one; Renault {cite}`Renault1980` writes $d$ for the sourc
 map and uses right actions. Phantom lengths are as in
 {prf:ref}`def-la-phantom-length`.
 
-**Status of the seed entries.** The seed entries were drafted with the help of
-an AI assistant from the full texts of the cited books and papers, in the
-editor's reference library. Every statement and attribution was checked
-against the full text of the work cited for it, with the locator given there.
-Attributions to authors whose works are not cited directly are those of the
-cited works, and say so. The short proofs follow the cited sources, except for
-a few short deductions from cited results in the entries on topological groups
-in general, such as the proof of {prf:ref}`prop-compact-discrete-abelian`. The
-bibliographic records of the entries on topological groups in general were
-checked against the publisher's record or the publisher's copy of the edition
-read, and these entries were then reviewed against the same sources by a
-second AI assistant, which corrected some proofs, hypotheses and locators. The bibliographic records of the entries on Polish
-groups were checked against MathSciNet, Crossref or the publisher's copy. The entries on
-groupoids (2 December 2026) were drafted in the same way, from the full texts of
-the cited works and of the preprint whose results they state; their bibliographic
-records were checked against Crossref, MathSciNet or Zenodo. The
-entries have not yet been reviewed by the editor or by experts.
-
 ```{toctree}
 :maxdepth: 1
 :glob:

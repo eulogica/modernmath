@@ -33,17 +33,6 @@ identity of a group $G$ is $1_G$, and an isomorphism of topological groups is
 an algebraic isomorphism that is also a homeomorphism (Section 1.2 of
 {cite}`BeckerKechris1996`).
 
-**Status of the seed entries.** The seed entries were drafted with the help of
-an AI assistant from the full texts of the cited books and papers, in the
-editor's reference library. Every statement and attribution was checked
-against the full text of the work cited for it, with the locator given there,
-and every bibliographic record against MathSciNet or Crossref; for
-[](#sec-automatic-continuity), the publisher's copy was also used. In
-[](#sec-automatic-continuity), attributions to authors whose papers are not
-cited directly are those of the cited works, and say so. The short proofs
-follow the cited sources. The entries have not yet been reviewed by the editor
-or by experts.
-
 ```{toctree}
 :maxdepth: 1
 :glob:

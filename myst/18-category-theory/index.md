@@ -91,33 +91,6 @@ groups are the continuous homomorphisms, and a Polish subgroup is as in
 {prf:ref}`def-cc-polish-subgroup`; the cited papers call these subgroups
 Polishable.
 
-**Status of the seed entries.** The seed entries were drafted with the help
-of an AI assistant from the full texts of the cited books, papers and
-preprint, in the editor's reference library. Every statement and attribution
-was checked against the full text of the work cited for it, with the locator
-given there; attributions to authors whose works are not cited directly are
-those of the cited works, and say so. The proofs follow the cited sources,
-or are short verifications of statements that the sources leave as exercises.
-Riehl's book was read in the author's electronic version of the Dover
-edition, SGA 4 in the re-typeset edition of its three volumes, which keeps the
-original numbering, and Grothendieck's Tôhoku paper in the original French.
-[](#sec-quasi-abelian-categories) and [](#sec-regular-categories) were
-written, and checked, with the entries on topological algebra; they keep their
-labels, and some of their statements were restated or extended, with further
-sources, when they moved among the entries on category theory. The statements
-of [](#sec-regular-categories) that cite only the editor's preprint
-{cite}`LupiniExactCompletion2026`, read in its version 1, rest on a work that
-has not been refereed. [](#sec-left-heart-polish) rests on refereed papers and
-on the book {cite}`AussenhoferDikranjanGiordanoBruno2022`, and
-[](#sec-exact-completion-polish) on the editor's preprint
-{cite}`LupiniExactCompletion2026`, read in its version 1, which has not been
-refereed; the bibliographic records of these two entries were checked against
-the publisher's record or the publisher's copy of the edition read, and they
-were then reviewed against the same sources by a second AI assistant, in a
-review of the entries on topological algebra that corrected some of their
-proofs, hypotheses and locators. The entries have not yet been reviewed by the
-editor or by experts.
-
 ```{toctree}
 :maxdepth: 1
 :glob:

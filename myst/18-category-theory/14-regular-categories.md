@@ -14,7 +14,7 @@ of [](#sec-quasi-abelian-categories) has an analogue for categories
 that are not additive, such as the category of all Polish groups: for a
 quasi-abelian category, the exact completion is the left heart
 ({prf:ref}`prop-left-heart-exact-completion`). Some of the statements
-below are taken from Section 3 of the editor's preprint
+below are taken from Section 3 of Lupini's preprint
 {cite}`LupiniExactCompletion2026`, read in its version 1 (arXiv, 13 August
 2026), which has not been refereed; they are marked by citations of it.
 

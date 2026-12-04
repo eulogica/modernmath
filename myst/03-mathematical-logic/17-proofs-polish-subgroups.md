@@ -1,8 +1,7 @@
 (sec-proofs-polish-subgroups)=
 # Proofs: Polish subgroups, potential complexity and Solecki subgroups
 
-This section and the five that follow reproduce, from the manuscript of the
-editor {cite}`LupiniPolishSubgroups2026` in its version of 24 November 2026,
+This section and the five that follow reproduce, from the manuscript of Lupini {cite}`LupiniPolishSubgroups2026` in its version of 24 November 2026,
 the proofs of the results stated in [](#sec-polish-subgroups),
 [](#sec-complexity-classes) and [](#sec-operator-ranges). The manuscript is
 an amended edition of the paper {cite}`LupiniJEMS2026` that incorporates, with

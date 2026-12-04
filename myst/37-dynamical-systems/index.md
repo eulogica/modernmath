@@ -50,21 +50,6 @@ area, are introduced in the area
 are left actions. Conventions on left and right uniform structures differ
 across the literature; the ones used here are fixed in {prf:ref}`def-ruc`.
 
-**Status of the seed entries.** The first entries were drafted with the help
-of an AI assistant from the cited literature. Statements and attributions were
-checked against the original papers' abstracts and statements and against
-standard secondary sources, and every bibliographic record was checked against
-the publisher or arXiv. They have not yet been reviewed by the editor or by
-experts. The entries from [](#sec-kpt-umf) to [](#sec-ea-catalogue) were added
-later in the same way, from the full texts of the cited papers where available
-and otherwise from their abstracts, and have not been reviewed either. The
-entries from [](#sec-maps-transformations) to [](#sec-inductive-limits)
-report results from preprints posted on Zenodo, which have not been refereed.
-The entries from [](#sec-proofs-maps-transformations) to
-[](#sec-proofs-inductive-limits) reproduce the proofs from those preprints, in
-the versions cited in the bibliography; the bibliographic data of the works
-they cite were checked against Crossref, zbMATH or arXiv.
-
 ```{toctree}
 :maxdepth: 1
 :glob:

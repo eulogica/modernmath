@@ -48,23 +48,6 @@ of a group $G$ is $e_G$, or $e$, compact groups are Hausdorff, and a space is
 *totally disconnected* if its connected components are points, as in
 Chapter I, §11, no. 5 of {cite}`Bourbaki1989`.
 
-**Status of the seed entries.** The seed entries were drafted with the help of
-an AI assistant from the full texts of the cited works, in the editor's
-reference library. Every statement and attribution was checked against the
-full text of the work cited for it, with the locator given there. Attributions
-to authors whose works are not cited directly are those of the cited works,
-and say so. The short proofs follow the cited sources. The bibliographic
-records were checked against MathSciNet or Crossref for the entries on orders,
-against MathSciNet, Crossref or the publisher's copy for
-[](#sec-automorphism-groups), and against the publisher's record or the
-publisher's copy of the edition read for [](#sec-profinite).
-During the merge into ModernMath (28 November 2026), the statements and
-attributions of the entries on orders were checked by AI-assisted review
-against the full texts of the cited works; [](#sec-profinite) was reviewed
-against the same sources by a second AI assistant, in a review of the entries
-on topological algebra that corrected some of their proofs, hypotheses and
-locators. The entries have not yet been reviewed by the editor or by experts.
-
 ```{toctree}
 :maxdepth: 1
 :glob:
