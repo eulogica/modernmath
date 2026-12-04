@@ -79,9 +79,17 @@ which already contain every dynamical length of a separable unital C*-algebra
 proofs are reproduced in [](#sec-proofs-dynamical-spectra-af).
 Fell's structure theorem for homogeneous algebras, the topology of the primitive ideal
 space of a separable C*-algebra and Hilbert modules ([](#sec-homogeneous-algebras))
-lead to the Fell and Pedersen ranks of FDI algebras and their joint classification with
-the automorphism length ([](#sec-spectral-ranks)), from a preprint of
-LogicArtificialis whose proofs are reproduced in [](#sec-proofs-spectral-ranks).
+lead to the Fell and Pedersen ranks of preliminary algebras and their joint classification with
+the automorphism length ([](#sec-spectral-ranks)), from two preprints of
+LogicArtificialis whose proofs are reproduced in [](#sec-proofs-fell-pedersen-ranks)
+and [](#sec-proofs-spectral-ranks).
+Matrix bundles and their classification by nonabelian Čech cohomology, prestacks
+and stacks, and Busby's description of the primitive ideal space of an extension
+([](#sec-matrix-bundles)) lead to the exact classification of the separable
+preliminary algebras with a prescribed weighted spectrum, by recursion along a canonical
+filtration and by admissible descent ([](#sec-recursive-classification)), from
+a preprint of LogicArtificialis whose proofs are reproduced in
+[](#sec-proofs-recursive-classification).
 
 The entries on Banach spaces use the Baire category theorem
 ({prf:ref}`thm-baire-category`), in the area

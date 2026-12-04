@@ -172,7 +172,8 @@ completely positive maps, tensor products and nuclearity, and Cuntz algebras.
 It continues with the primitive ideal space, derivations and automorphisms and
 their lengths, Cartan pairs, whose dynamical length compares these lengths
 with the cohomological lengths of the Weyl groupoid, Fell algebras and the
-dynamical spectra of AF algebras, and the spectral ranks of FDI algebras.
+dynamical spectra of AF algebras, and the spectral ranks and the recursive
+classification of preliminary algebras.
 
 [General topology](#sec-about-general-topology) treats Polish spaces, with the
 Baire category theorem, and Baire category and automatic continuity for Polish

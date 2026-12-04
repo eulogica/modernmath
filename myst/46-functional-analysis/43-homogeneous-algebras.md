@@ -1,7 +1,7 @@
 (sec-homogeneous-algebras)=
 # Homogeneous algebras and Hilbert modules
 
-An FDI C*-algebra ({prf:ref}`def-type-i-continuous-trace`) is glued from
+A preliminary C*-algebra ({prf:ref}`def-type-i-continuous-trace`) is glued from
 homogeneous pieces: on the open set where the dimension of the irreducible
 representations is locally constant it is locally a matrix algebra over a space of
 continuous functions. This section recalls Fell's description of homogeneous
@@ -144,7 +144,7 @@ instance, if $U_1\supseteq U_2\supseteq\cdots$ are open subsets of $X$ with
 $U_1=X$, the direct sum $E=\bigoplus_kC_0(U_k)$ is full, and the irreducible
 representation of $\mathcal K(E)$ at $x$ has dimension the number of $k$ with
 $x\in U_k$. Taking $U_k=\{w\geq k\}$ for a lower semicontinuous function
-$w\colon X\to\{1,2,\ldots\}$ gives an FDI algebra with dimension function $w$;
+$w\colon X\to\{1,2,\ldots\}$ gives a preliminary algebra with dimension function $w$;
 LogicArtificialis uses this algebra to realise spectral ranks
 ({prf:ref}`thm-la-spr-ranks`).
 :::
@@ -152,11 +152,11 @@ LogicArtificialis uses this algebra to realise spectral ranks
 :::{prf:theorem} Courtney–Shulman
 :label: thm-courtney-shulman
 
-A C*-algebra is FDI if and only if every element attains its norm in some
+A C*-algebra is preliminary if and only if every element attains its norm in some
 finite-dimensional representation (Introduction and Theorem 4.4 of {cite}`CourtneyShulman2019`).
 :::
 
-*Proof summary.* In an FDI algebra every element attains its norm in an
+*Proof summary.* In a preliminary algebra every element attains its norm in an
 irreducible representation, which is finite-dimensional. Conversely, if the algebra
 has an infinite-dimensional irreducible representation, Courtney and Shulman find a
 C*-subalgebra that surjects onto a simple infinite-dimensional AF algebra, and use

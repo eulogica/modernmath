@@ -16,7 +16,7 @@ dynamical spectra of AF algebras ([](#sec-dynamical-spectra-af)).
 
 The spectrum $\widehat A$ of a C*-algebra $A$, the set of unitary equivalence
 classes of its irreducible representations with the Jacobson topology, and the
-classes of liminal, type I, $n$-homogeneous and FDI algebras are as in
+classes of liminal, type I, $n$-homogeneous and preliminary algebras are as in
 [](#sec-primitive-ideal-space).
 
 :::{prf:definition} Subhomogeneous algebras
@@ -30,8 +30,8 @@ $n$-subhomogeneous for some $n$ (IV.1.4.1 of {cite}`Blackadar2006`).
 :::{prf:proposition}
 :label: prop-unital-liminal-fdi
 
-A unital C*-algebra is liminal if and only if it is FDI. In particular every
-subhomogeneous C*-algebra is FDI, and every unital subhomogeneous C*-algebra is
+A unital C*-algebra is liminal if and only if it is preliminary. In particular every
+subhomogeneous C*-algebra is preliminary, and every unital subhomogeneous C*-algebra is
 liminal.
 :::
 
@@ -79,7 +79,7 @@ it is generated, as a C*-algebra, by its abelian elements
    and only if the algebra has continuous trace
    (Introduction of {cite}`anHuefKumjianSims2011`).
 
-In particular a unital Fell algebra is FDI, by
+In particular a unital Fell algebra is preliminary, by
 {prf:ref}`prop-unital-liminal-fdi`, and a Fell algebra with non-Hausdorff
 spectrum does not have continuous trace.
 :::
