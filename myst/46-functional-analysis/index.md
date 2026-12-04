@@ -77,6 +77,11 @@ subhomogeneous and scattered C*-algebras and the standard diagonals of AF algebr
 which already contain every dynamical length of a separable unital C*-algebra
 ([](#sec-dynamical-spectra-af)), from a preprint of LogicArtificialis whose
 proofs are reproduced in [](#sec-proofs-dynamical-spectra-af).
+Fell's structure theorem for homogeneous algebras, the topology of the primitive ideal
+space of a separable C*-algebra and Hilbert modules ([](#sec-homogeneous-algebras))
+lead to the Fell and Pedersen ranks of FDI algebras and their joint classification with
+the automorphism length ([](#sec-spectral-ranks)), from a preprint of
+LogicArtificialis whose proofs are reproduced in [](#sec-proofs-spectral-ranks).
 
 The entries on Banach spaces use the Baire category theorem
 ({prf:ref}`thm-baire-category`), in the area

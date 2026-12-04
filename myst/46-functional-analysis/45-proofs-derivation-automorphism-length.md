@@ -3251,6 +3251,12 @@ C*-algebra such that $\mathrm{Inn}(A)$ has complexity class $D(\boldsymbol{
 \Pi }_{2}^{0})$ in $\mathrm{Aut}(A)$ is described in work in
 preparation {cite}`BergfalkLupiniPanagiotopoulos2026`.
 
+*Note.* This assertion is corrected in [](#sec-spectral-ranks): by
+{prf:ref}`thm-la-spr-continuous-trace`, the automorphism length of a separable
+continuous-trace C*-algebra is an ordinal or a half-stage value, so its inner
+automorphisms never form a subset of exact class $D(\boldsymbol\Pi^0_2)$ in
+$\operatorname{Aut}(A)$ ({prf:ref}`rem-la-spr-corrections`).
+
 (sec-dal-property-ape)=
 ### Property APE
 
