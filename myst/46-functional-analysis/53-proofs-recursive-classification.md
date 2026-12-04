@@ -8,7 +8,8 @@ spelling: its sections appear as subsections, its macros are expanded and its la
 renamed, and its script letters are set in Fraktur; its citations of
 {cite}`LupiniPreliminary2026` refer to the current version of that preprint, and its
 references to an earlier version of the preprint of
-[](#sec-spectral-ranks) are left out. Its introduction, which
+[](#sec-spectral-ranks) are left out. Its citations of {cite}`CodenottiLupiniMilizia2026` refer to the
+current version of that manuscript, with locators changed accordingly. Its introduction, which
 surveys the results and compares them with earlier classifications, is not
 reproduced; two sentences comparing the results with a 1978 paper of Dupré, whose
 full text could not be checked here, are left out. The last subsection derives the
@@ -62,7 +63,7 @@ formalism for algebras over spaces (Lemma 2.15 of {cite}`MeyerNest2009`).
 
 A *Fell space* is a second-countable, locally compact, sober
 space: each point has a basis of compact (not necessarily closed)
-neighbourhoods. As in Definition 4.2 of {cite}`CodenottiLupiniMilizia2026`, we use a single weight.
+neighbourhoods. As in Definition 3.4 of {cite}`CodenottiLupiniMilizia2026`, we use a single weight.
 We write $\mathbb N=\{0,1,2,\ldots\}$; matrix sizes are positive integers.
 Sobriety is the point-set hypothesis that will supply the
 Baire argument below: for a second-countable locally compact
@@ -81,7 +82,7 @@ $$
 $$ (eq-rcl-fell-weight)
 
 A *preliminary space* is a Fell space with a weight
-satisfying $0<w(x)<\infty$ for every $x$. This is the standing terminology of Definition 4.2 of {cite}`CodenottiLupiniMilizia2026`. Finiteness and positivity of $w$
+satisfying $0<w(x)<\infty$ for every $x$. This is the standing terminology of Definition 3.4 of {cite}`CodenottiLupiniMilizia2026`. Finiteness and positivity of $w$
 are part of the definition. The pair $(X,w)$ is *realisable* if
 there exist a separable preliminary C*-algebra $A$ and a homeomorphism
 $\operatorname{Prim}(A)\cong X$ identifying $w_A(P)=\dim(\pi_P)$ with $w$; equivalently,
@@ -443,22 +444,17 @@ then proves countable termination; this is a consequence of those
 hypotheses, not an additional assumption on $A$ or on its spectrum.
 
 This is exactly the canonical stratification of the weighted spectrum
-used in Section 4.3 of {cite}`CodenottiLupiniMilizia2026`, whose $\delta/\partial/\sigma$
-notation we follow. Weights with this inequality also appear in Definition 2.1 of {cite}`LupiniPreliminary2026`;
-the single-weight preliminary space is
-Definition 4.2 of {cite}`CodenottiLupiniMilizia2026`. The needed lemmas are proved here,
+used in Section 3.1 of {cite}`CodenottiLupiniMilizia2026`. Weights with this inequality also appear in Definition 2.1 of {cite}`LupiniPreliminary2026`;
+the single-weight preliminary space is Definition 3.4 of {cite}`CodenottiLupiniMilizia2026`. The needed lemmas are proved here,
 so these citations record provenance rather than a logical dependence. In the notation used there,
 
 $$
- U_\alpha=\delta_\alpha X,\qquad
- Y_\alpha=\partial_\alpha X,\qquad
- S_{\alpha,n}=\sigma_\alpha^nX,\qquad
- S_\alpha=\sigma_\alpha X.
+ Y_\alpha=\partial_\alpha X,\qquad S_\alpha=\sigma_\alpha X.
 $$
 
 The rank conventions are stated precisely in
 Subsection [](#sec-rcl-rank-definitions); they agree with
-Sections 4.3, 7.1, 7.3, and 7.4 of {cite}`CodenottiLupiniMilizia2026`. In particular, the point
+Sections 3.1–3.3 of {cite}`CodenottiLupiniMilizia2026`. In particular, the point
 order is the unique $\alpha$ with $x\in S_\alpha$, and the
 Pedersen length is the termination ordinal. Fell rank additionally
 uses positive local sections and is not determined by the dimension
@@ -500,8 +496,8 @@ a Morita-equivalence invariant.
 
 We fix the rank conventions explicitly below. The Pedersen rank is
 the rank of the *dimension weight*, as in
-Sections 4.3 and 7.1 of {cite}`CodenottiLupiniMilizia2026` and Definition 4.1 of {cite}`LupiniPreliminary2026`, not the supremum of the ranks of all element weights. Fell rank uses the minimum over positive
-local sections, as in Sections 7.3–7.4 of {cite}`CodenottiLupiniMilizia2026`.
+Sections 3.1 and 3.2 of {cite}`CodenottiLupiniMilizia2026` and Definition 4.1 of {cite}`LupiniPreliminary2026`, not the supremum of the ranks of all element weights. Fell rank uses the minimum over positive
+local sections, as in Section 3.3 of {cite}`CodenottiLupiniMilizia2026`.
 
 The definitions and all rank arguments used here are given in this
 subsection.
@@ -589,8 +585,7 @@ For the zero algebra all three invariants above are zero.
 The minimum at each point is essential: Fell rank is not the
 supremum over all positive local sections. For points admitting a
 positive local section, the facts used below
-have the following direct proofs; compare the public treatments in
-Lemmas 4.4, 7.3, 7.12, Proposition 7.4, and Section 7.4 of {cite}`CodenottiLupiniMilizia2026`.
+have the following direct proofs; compare the treatments in Lemmas 3.7, 3.9, 3.17, and 3.18, Corollary 3.21, and Proposition 5.1 of {cite}`CodenottiLupiniMilizia2026`.
 
 Restriction to an open set commutes with every weighted derivative:
 $\partial_\alpha(V,v|_V)=V\cap\partial_\alpha(Z,v)$. This follows
@@ -3628,7 +3623,7 @@ unbounded there.
 :::{prf:proof}
 
 The first formulas are the definitions; compare
-(Section 4.3 and Proposition 10.2 of {cite}`CodenottiLupiniMilizia2026`) for the bounds
+(Section 3.1 and Lemma 3.6 of {cite}`CodenottiLupiniMilizia2026`) for the bounds
 and terminal-stratum formula. On a residual
 where the weight is at most $q$, its $q$-locus is open and has
 constant weight, so it disappears at the next derivative. Induction
@@ -3783,7 +3778,7 @@ condition holds because this is the actual algebra. This describes
 how to extract the invariant from a concrete representation model;
 it does not assert that the weighted dual alone determines it.
 The group-rank framework and the specific dihedral, $SU(2)$,
-and compact examples are compared with Sections 13 and 14 of {cite}`CodenottiLupiniMilizia2026`; the
+and compact examples are compared with Sections 3 and 6.2 of {cite}`CodenottiLupiniMilizia2026`; the
 general compact-factor calculations below recover and extend that
 paper's dihedral, $SU(2)$, and compact-factor examples.
 
@@ -3910,7 +3905,7 @@ $$
 $$ (eq-rcl-dihedral-product-ranks)
 
 These recover and extend the dihedral-product and $SU(2)$-product
-rank computations in Sections 13 and 14 of {cite}`CodenottiLupiniMilizia2026`, with the attaching maps made
+rank computations in Section 6.2 of {cite}`CodenottiLupiniMilizia2026`, with the attaching maps made
 explicit in the present coordinates.
 
 (sec-rcl-finite-actions-and-branching-multiplicities)=
@@ -3948,7 +3943,7 @@ in such a slice, and induction in stages gives
 $\operatorname{Ind}_L^F\sigma
  =\operatorname{Ind}_K^F\operatorname{Ind}_L^K\sigma$.
 This is the finite-action calculation used in
-Lemma 14.2 of {cite}`CodenottiLupiniMilizia2026`.
+Lemmas 6.5 and 6.7 of {cite}`CodenottiLupiniMilizia2026`.
 For groups with an open normal abelian subgroup of finite index,
 Raeburn's earlier dual-topology criterion describes precisely the
 converging-character, stabiliser, and induced-representation mechanism,

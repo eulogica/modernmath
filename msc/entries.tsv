@@ -106,6 +106,10 @@ stem	primary	secondary	note
 22-topological-groups/19-locally-compact-groups	22D05	28C10	
 22-topological-groups/20-van-dantzig	22D05		
 22-topological-groups/21-locally-compact	22D05	28C10	
+22-topological-groups/22-unitary-representations	22D10	22D25 22D30	
+22-topological-groups/23-moore-groups	22D10	22D05 22D25 46L05	
+22-topological-groups/24-ranks-moore-groups	22D25	22D10 46L05 46L35	
+22-topological-groups/25-proofs-ranks-moore-groups	22D25	22D10 46L05 46L35	
 37-dynamical-systems/01-flows	37B05	54H15	
 37-dynamical-systems/02-minimal-flows	37B05		
 37-dynamical-systems/03-greatest-ambit	37B05	54D35 54E15	Samuel compactification, RUC functions
