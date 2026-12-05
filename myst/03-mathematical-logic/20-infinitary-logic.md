@@ -142,8 +142,12 @@ Let $\varphi$ be an $L_{\omega_1\omega}$ sentence. The following are equivalent
 :::{prf:remark}
 :label: rem-smooth-isomorphism-statement
 
-Gao's statement of condition (3) of {prf:ref}`thm-smooth-isomorphism` reads
-$\mathrm{Mod}(L)$ for $\mathrm{Mod}(\varphi)$; his proof concerns the models of
-$\varphi$, through {prf:ref}`thm-miller-suzuki` applied to the topology
-$t_F$ on $\mathrm{Mod}(\varphi)$ (proof of Theorem 11.5.8 of {cite}`Gao2009`).
+In Gao's statement of {prf:ref}`thm-smooth-isomorphism`, condition (3)
+has $\mathrm{Mod}(L)$, a misprint for $\mathrm{Mod}(\varphi)$: his proof
+concerns the models of $\varphi$, through {prf:ref}`thm-miller-suzuki`
+applied to the topology $t_F$ on $\mathrm{Mod}(\varphi)$
+(proof of Theorem 11.5.8 of {cite}`Gao2009`). With $\mathrm{Mod}(L)$, condition (3)
+would make isomorphism on all of $\mathrm{Mod}(L)$ smooth, by the same proof,
+and this fails for the language of graphs
+({prf:ref}`thm-complete-analytic`) even when $\cong_\varphi$ is smooth.
 :::

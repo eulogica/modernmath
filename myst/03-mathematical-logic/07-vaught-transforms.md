@@ -99,10 +99,14 @@ $V,U\subseteq G$ be nonempty open sets (Proposition 3.2.5 of {cite}`Gao2009`).
 1. (Countable unions) If $A=\bigcup_nA_n$ and $V=\bigcup_mV_m$ with each
    $V_m$ nonempty open, then
    $A^{\triangle V}=\bigcup_nA_n^{\triangle V}=\bigcup_mA^{\triangle V_m}=\bigcup_{n,m}A_n^{\triangle V_m}$.
+1. (Countable intersections) If $A=\bigcap_nA_n$ and $V=\bigcup_mV_m$ with
+   each $V_m$ nonempty open, then
+   $A^{*V}=\bigcap_nA_n^{*V}=\bigcap_mA^{*V_m}=\bigcap_{n,m}A_n^{*V_m}$.
 1. (Translation) $g\cdot A^{\triangle V}=A^{\triangle(Vg^{-1})}$ and
    $g\cdot A^{*V}=A^{*(Vg^{-1})}$ for $g\in G$.
 
-By (2), the dual of (3) holds for intersections and the transform $A^{*V}$.
+In (4) Gao prints $V=\bigcap_mV_m$, a misprint for $V=\bigcup_mV_m$: by (2),
+(4) is the dual of (3).
 :::
 
 :::{prf:proposition}
