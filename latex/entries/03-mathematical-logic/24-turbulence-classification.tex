@@ -1,0 +1,104 @@
+\section{Turbulence and classification by countable structures}\label{sec:turbulence-classification}
+
+Turbulence is not only sufficient for an orbit equivalence relation to resist
+classification by countable structures: for the GE groups, and in a broader
+sense for all Polish groups, it is the only obstruction. This entry collects
+Hjorth's characterisations of generic turbulence, the classifiability of the
+actions of products of locally compact groups, the turbulence of the conjugation
+action of the unitary group, and the results showing that there is no small basis
+of turbulent orbit equivalence relations.
+
+\begin{theorem}[Hjorth]\label{thm:generic-turbulence-equivalences}
+\uses{def:turbulent, def:generically-f-ergodic, def:classifiable, def:jump}
+Let $G$ be a Polish group and $X$ a Polish $G$-space. The following are
+equivalent \cite[Theorem~3.21]{Hjorth2000}.
+\begin{enumerate}
+\item The action is generically turbulent in the sense of
+  \cite[Definition~3.20]{Hjorth2000}.
+\item $E^X_G$ is generically ${=^+}$-ergodic.
+\item For every countable language $L$, $E^X_G$ is generically
+  ${\cong_L}$-ergodic.
+\item Every orbit is meagre, and for comeagre many $x\in X$ the orbit of $x$ is
+  dense and, for all basic open $U\ni x$ in $X$ and $V\ni1_G$ in $G$, the local
+  orbit $O(x,U,V)$ is dense in some nonempty open subset of $U$.
+\item Some orbit is dense, every orbit is meagre, and there is $x\in X$ such
+  that, for all basic open $U\ni x$ in $X$ and $V\ni1_G$ in $G$, the local orbit
+  $O(x,U,V)$ is dense in some nonempty open subset of $U$.
+\item Some invariant dense $G_\delta$ subset of $X$ is a turbulent Polish
+  $G$-space.
+\end{enumerate}
+\end{theorem}
+
+\begin{theorem}[Hjorth]\label{thm:ge-turbulence-dichotomy}
+\uses{def:ge-group, thm:hjorth-turbulence, def:classifiable, def:faithful-reduction}
+Let $G$ be a GE group (Definition~\ref{def:ge-group}), for instance an abelian
+Polish group, and $X$ a Polish $G$-space. The following are equivalent
+\cite[Theorems~1.8 and~6.40]{Hjorth2000}.
+\begin{enumerate}
+\item $E^X_G$ admits classification by countable structures.
+\item There is a countable language $L$ such that
+  $E^X_G\leq_B^f{\cong_L}$ (Definition~\ref{def:faithful-reduction}).
+\item There is no turbulent Polish $G$-space $Y$ with a continuous injective
+  $G$-equivariant map from $Y$ into $X$.
+\end{enumerate}
+\end{theorem}
+
+\begin{theorem}[Hjorth]\label{thm:products-locally-compact}
+\uses{def:classifiable, prop:lc-polish, thm:ge-groups}
+Let $G$ be a countable product of locally compact Polish groups and $X$ a Polish
+$G$-space. Then $E^X_G$ admits classification by countable structures
+\cite[Theorem~1.3 and Corollary~7.43]{Hjorth2000}. In particular the actions of
+locally compact Polish groups are never turbulent \cite[Chapter~7]{Hjorth2000}.
+\end{theorem}
+
+\begin{theorem}[Kechris--Sofronidis]\label{thm:unitary-conjugacy-turbulent}
+\uses{def:turbulent, thm:generic-turbulence-equivalences, lem:generic-ergodicity-nonreduction, ex:polish-groups}
+Let $U_\infty$ be the unitary group of an infinite-dimensional separable Hilbert
+space. The action of $U_\infty$ on itself by conjugation is generically
+turbulent \cite[Theorem~3.27]{Hjorth2000}. Consequently, by
+Theorem~\ref{thm:generic-turbulence-equivalences} and
+Lemma~\ref{lem:generic-ergodicity-nonreduction}, unitary conjugacy of unitary
+operators does not admit classification by countable structures
+\cite[Theorem~1.1]{Hjorth2000}.
+\end{theorem}
+
+\begin{definition}[Minimal turbulent relations]\label{def:minimal-turbulent}
+\uses{def:turbulent, def:classifiable}
+A turbulent orbit equivalence relation is \emph{minimum turbulent} if it is Borel
+reducible to every turbulent orbit equivalence relation. An orbit equivalence
+relation $E^X_G$ is \emph{minimal turbulent} if, for every $E\leq_BE^X_G$,
+either $E$ admits classification by countable structures or
+$E^X_G\leq_BE$ \cite[Definition~3.31]{Hjorth2000}.
+\end{definition}
+
+\begin{theorem}\label{thm:no-basis-turbulence}
+\uses{def:minimal-turbulent, def:ellp}
+The following results are recorded by Hjorth \cite[Section~3.4]{Hjorth2000}.
+\begin{enumerate}
+\item (Hjorth) There is no minimum turbulent orbit equivalence relation
+  \cite[Theorem~3.32]{Hjorth2000}, but $E_{\ell^1}$ is minimal turbulent
+  \cite[Theorem~3.33]{Hjorth2000}.
+\item (Oliver) $E_{c_0}$ is not minimal turbulent
+  \cite[Theorem~3.34]{Hjorth2000}.
+\item (Farah) There is no countable family of turbulent orbit equivalence
+  relations such that every turbulent orbit equivalence relation lies
+  $\leq_B$-above one of them \cite[Theorem~3.35]{Hjorth2000}, and there is a
+  turbulent orbit equivalence relation that is not $\leq_B$-above any minimal
+  turbulent one \cite[Theorem~3.36]{Hjorth2000}.
+\end{enumerate}
+\end{theorem}
+
+\begin{remark}\label{rem:turbulence-dichotomy-general}
+\uses{thm:ge-turbulence-dichotomy, thm:hjorth-turbulence}
+For arbitrary Polish groups Hjorth proves a dichotomy in which classification by
+countable structures is replaced by a weaker, definable notion: for every Polish
+$G$-space $X$, either $E^X_G$ is reducible to equality of hereditarily countable
+sets by an absolutely $\boldsymbol{\Delta}^1_2$ map, or some turbulent Polish
+$G$-space embeds continuously and $G$-equivariantly into $X$
+\cite[Theorem~9.7]{Hjorth2000}. The analogous dichotomy with properly
+generically ergodic spaces in place of turbulent ones yields, for orbit
+equivalence relations, the dichotomy of Becker and of Hjorth and Kechris: either
+$E^X_G$ is reducible by such a map to equality of bounded subsets of
+$\omega_1$, or $E_0\sqsubseteq_cE^X_G$
+\cite[Theorem~9.5 and Corollary~9.6]{Hjorth2000}.
+\end{remark}
