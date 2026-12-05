@@ -12,7 +12,7 @@ spaces {cite}`SaintRaymond1976`. Banakh, Dobrowolski and Plichko related the
 Borel class of an operator range to the class of its inverse and obtained
 further restrictions in the additive and difference classes
 (Theorems 1.1–1.3 of {cite}`BDP2000`). This section records these restrictions and
-the classification of the ranges in the editor's paper
+the classification of the ranges in Lupini's paper
 {cite}`LupiniPolishSubgroupsArXiv2026`, in the notation of
 {prf:ref}`def-cc-fractional-classes`.
 

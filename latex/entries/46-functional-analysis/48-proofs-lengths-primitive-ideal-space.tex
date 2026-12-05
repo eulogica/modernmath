@@ -4,7 +4,8 @@ This section reproduces, from the preprint of LogicArtificialis
 \cite{LupiniPrimitive2026} in its version of 15 November 2026, the proofs of
 the results stated in Section~\ref{sec:lengths-primitive-ideal-space}. The text is that of the
 preprint, with British spelling: its sections appear as subsections, its
-macros are expanded and its labels renamed, and its introduction is reduced
+macros are expanded and its labels renamed, \emph{preliminary} replaces the
+preprint's FDI, and its introduction is reduced
 to the statements of the main results and the notation they use. The
 preprint has not been refereed. The last subsection derives the statements
 of Section~\ref{sec:lengths-primitive-ideal-space} from those of the preprint.
@@ -33,7 +34,7 @@ components of the graph on $X$ in which two points are adjacent when
 they cannot be separated by disjoint open sets, with the convention
 that a single point has diameter one.
 
-A $C^*$-algebra is \emph{FDI} if every irreducible representation
+A $C^*$-algebra is \emph{preliminary} if every irreducible representation
 is finite-dimensional.
 
 \begin{definition}\label{def:pis-dynamical-length}
@@ -67,7 +68,7 @@ primitive ideal spaces. Then
  \max\{1,\ell_{\operatorname{aut}}(A)\}=\max\{1,\ell_{\operatorname{aut}}(B)\}.
 \]
 In particular, if both derivation lengths are positive, they are equal.
-The algebras need not be scattered, type~I, or FDI.
+The algebras need not be scattered, type~I, or preliminary.
 \end{theorem}
 
 \begin{theorem}[Automorphism lengths at least one]\label{thm:pis-automorphism-main}
@@ -91,16 +92,16 @@ homeomorphic primitive ideal spaces and positive derivation lengths. Then
 \]
 \end{corollary}
 
-For an FDI algebra $A$, define its \emph{dimension weight} by
+For a preliminary algebra $A$, define its \emph{dimension weight} by
 \[
  w_A:\operatorname{Prim}(A)\longrightarrow\mathbb N,\qquad
  w_A(x)=n\quad\text{when }A/x\cong M_n.
 \]
 Lemma~\ref{lem:pis-weight} proves that this is well defined.
 
-\begin{corollary}[The zero endpoint for FDI $C^*$-algebras]
+\begin{corollary}[The zero endpoint for preliminary $C^*$-algebras]
 \label{cor:pis-weighted-dynamical}
-Let $A$ and $B$ be separable unital FDI $C^*$-algebras with
+Let $A$ and $B$ be separable unital preliminary $C^*$-algebras with
 homeomorphic primitive ideal spaces. Suppose $w_A$ is locally constant
 if and only if $w_B$ is locally constant. Then
 \[
@@ -112,7 +113,7 @@ The underlying endpoint characterization is
 \[
  d(A)=0\quad\Longleftrightarrow\quad w_A\text{ is locally constant}
 \]
-for separable unital FDI algebras (Proposition~\ref{prop:pis-zero}).
+for separable unital preliminary algebras (Proposition~\ref{prop:pis-zero}).
 
 \subsection{The norm-approximately inner residual}\label{sec:pis-residual}
 
@@ -1161,7 +1162,7 @@ proving the assertion about one.
 \begin{remark}[Ambient complexity and the intrinsic terminal topology]\label{rem:pis-ambient-complexity}
 \uses{cor:pis-lower-fractional}
 The statements hold for all separable unital $C^*$-algebras, without
-assuming they are FDI or scattered. They characterize length
+assuming they are preliminary or scattered. They characterize length
 bounds and exact values; they do not assert that every formal value
 is realised. For an arbitrary phantom presentation at a successor
 residual index $\beta$, the ambient test
@@ -1191,7 +1192,7 @@ Section~\ref{sec:pis-endpoints}.
 \subsection{The dimension weight and the zero endpoint}\label{sec:pis-weight}
 
 \begin{lemma}[The dimension weight]\label{lem:pis-weight}
-Let $A$ be an FDI $C^*$-algebra and let $x\in\operatorname{Prim}(A)$. Then
+Let $A$ be a preliminary $C^*$-algebra and let $x\in\operatorname{Prim}(A)$. Then
 $A/x\cong M_n$ for a unique $n\in\mathbb N$, every irreducible
 representation of $A$ with kernel $x$ has dimension $n$, and any two
 such representations are unitarily equivalent. Consequently
@@ -1215,7 +1216,7 @@ unitary equivalence and has dimension $n$.
 \end{proof}
 
 \begin{proposition}\label{prop:pis-zero}
-For a separable unital FDI $C^*$-algebra $A$,
+For a separable unital preliminary $C^*$-algebra $A$,
 \[
  \ell_{\operatorname{aut}}(A)=0
  \quad\Longleftrightarrow\quad
@@ -1233,9 +1234,9 @@ summand has only inner derivations by \cite[Theorem, p.~205]{Sakai1968},
 and each unital finite-degree homogeneous summand does by
 \cite[Theorem~1]{Sproston1976}. The resulting equivalence
 is also explicitly recalled in \cite[p.~43]{Sproston1981}.
-A simple unital FDI $C^*$-algebra is a full matrix
+A simple unital preliminary $C^*$-algebra is a full matrix
 algebra, by Lemma~\ref{lem:pis-weight} applied to its zero ideal.
-Consequently, in the FDI
+Consequently, in the preliminary
 case this classification reduces to finite direct sums of
 finite-degree homogeneous algebras. Their dimension weight is
 locally constant.
@@ -1252,7 +1253,7 @@ derivations combine to an inner derivation of $A$.
 
 \begin{corollary}\label{cor:pis-weighted-derivation}
 Derivation length is an invariant of the weighted spectrum for
-separable unital FDI $C^*$-algebras, without a scatteredness
+separable unital preliminary $C^*$-algebras, without a scatteredness
 assumption. For arbitrary separable unital $C^*$-algebras with
 homeomorphic unweighted primitive ideal spaces, the only possible
 difference between their derivation lengths is $0$ versus $1$.
@@ -1270,7 +1271,7 @@ Proposition~\ref{prop:pis-zero} and \eqref{eq:pis-length} give
  \qquad D=A,B.
 \]
 Equality of the weighted spectra preserves local constancy, so the
-display gives the first assertion. The final assertion, without an FDI
+display gives the first assertion. The final assertion, without a preliminary
 hypothesis, follows directly from Theorem~\ref{thm:pis-main}: if one length
 is zero, equality of the maxima forces the other to be zero or one.
 \end{proof}
@@ -1295,9 +1296,9 @@ each algebra is a finite direct sum of finite-degree homogeneous
 algebras, hence has continuous trace. Its automorphism length is
 therefore zero by \cite[Theorem~8.3]{LupiniDerivationLength2026}. This also proves
 that the automorphism length $1/2$ cannot occur for separable
-unital FDI $C^*$-algebras: \cite[Theorem~8.4]{LupiniDerivationLength2026} would force
+unital preliminary $C^*$-algebras: \cite[Theorem~8.4]{LupiniDerivationLength2026} would force
 derivation length zero, and then automorphism length zero.
-This FDI exclusion is also recorded in
+This preliminary exclusion is also recorded in
 \cite[Remark~5.9]{LupiniAFSpectra2026}.
 \end{proof}
 
@@ -1316,7 +1317,7 @@ and consider
 \[
  A=C(X),\qquad B=\widetilde{c_0(\mathbb N,M_2)}.
 \]
-Both are separable unital scattered FDI $C^*$-algebras, and their
+Both are separable unital scattered preliminary $C^*$-algebras, and their
 primitive ideal spaces are homeomorphic to $X$. The weight of $A$ is
 constantly one.
 The weight of $B$ is two on $\mathbb N$ and one at $\infty$.
@@ -1357,7 +1358,7 @@ Corollary~\ref{cor:pis-weighted-dynamical}, applied to $(A_2,A)$ and
 $(B_2,B)$, therefore gives
 $\ell(A_2)=(0,0)$ and $\ell(B_2)=(1,1)$, although both
 one-dimensional loci are empty. Thus that locus alone does not
-determine the zero endpoint for general FDI algebras.
+determine the zero endpoint for general preliminary algebras.
 \end{example}
 
 \subsubsection{Positive automorphism length can vary}\label{sec:pis-positive-automorphism-length-can-vary}
@@ -1469,7 +1470,7 @@ primitive ideal spaces.
 Taken together, the results show that the unweighted primitive ideal space
 controls all derivation- and automorphism-length bounds at least one and all
 exact values above one. The endpoint examples locate precisely where this
-fails, while for FDI $C^*$-algebras the dimension weight recovers the
+fails, while for preliminary $C^*$-algebras the dimension weight recovers the
 missing zero-endpoint information and determines the full dynamical length. In this
 sense, Somerset's finite connecting-order criterion is the first stage of
 the transfinite scalar filtrations developed here.
@@ -1509,7 +1510,7 @@ The dimension weight is well defined by Lemma~\ref{lem:pis-weight}. The
 equivalence in part~(1) is Proposition~\ref{prop:pis-zero}, and part~(2) is
 Corollary~\ref{cor:pis-weighted-dynamical}. The proof of that corollary shows
 that the automorphism length vanishes when the derivation length does, and
-that the automorphism length $1/2$ does not occur for separable unital FDI
+that the automorphism length $1/2$ does not occur for separable unital preliminary
 $C^*$-algebras.
 \end{proof}
 

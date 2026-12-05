@@ -79,9 +79,17 @@ which already contain every dynamical length of a separable unital C*-algebra
 proofs are reproduced in [](#sec-proofs-dynamical-spectra-af).
 Fell's structure theorem for homogeneous algebras, the topology of the primitive ideal
 space of a separable C*-algebra and Hilbert modules ([](#sec-homogeneous-algebras))
-lead to the Fell and Pedersen ranks of FDI algebras and their joint classification with
-the automorphism length ([](#sec-spectral-ranks)), from a preprint of
-LogicArtificialis whose proofs are reproduced in [](#sec-proofs-spectral-ranks).
+lead to the Fell and Pedersen ranks of preliminary algebras and their joint classification with
+the automorphism length ([](#sec-spectral-ranks)), from two preprints of
+LogicArtificialis whose proofs are reproduced in [](#sec-proofs-fell-pedersen-ranks)
+and [](#sec-proofs-spectral-ranks).
+Matrix bundles and their classification by nonabelian Čech cohomology, prestacks
+and stacks, and Busby's description of the primitive ideal space of an extension
+([](#sec-matrix-bundles)) lead to the exact classification of the separable
+preliminary algebras with a prescribed weighted spectrum, by recursion along a canonical
+filtration and by admissible descent ([](#sec-recursive-classification)), from
+a preprint of LogicArtificialis whose proofs are reproduced in
+[](#sec-proofs-recursive-classification).
 
 The entries on Banach spaces use the Baire category theorem
 ({prf:ref}`thm-baire-category`), in the area
@@ -129,26 +137,6 @@ operators on $H$, $\mathcal{K}$ for the compact operators on $\ell^2$, $M_n$
 for the $n\times n$ complex matrices, $\sigma(a)$ for the spectrum and $r(a)$
 for the spectral radius of $a$, and $\widetilde{A}$ for the unitisation of a
 C\*-algebra $A$ without unit (and for $A$ itself if $A$ is unital).
-
-**Status of the seed entries.** The seed entries were drafted with the help of
-an AI assistant from the full texts of the cited books and papers, in the
-editor's reference library. Every statement and attribution was checked against
-the full text of the work cited for it, with the locator given there.
-Attributions to authors whose works are not cited directly are those of the
-cited works, and say so. The short proofs follow the cited sources, except for
-a few short deductions from cited results in the entries on Banach spaces,
-which are marked as such, for instance after
-{prf:ref}`thm-amir-lindenstrauss`. The bibliographic records of the entries on
-Banach spaces were checked against the publisher's record or the publisher's
-copy of the edition read, and before publication (29 November 2026) their
-statements, proofs, locators and attributions were checked again by an
-independent AI-assisted review against the full texts of the cited works, and
-the errors it found were corrected. The bibliographic records of the entries
-on Banach algebras and C\*-algebras were checked against MathSciNet or
-Crossref, and during the merge into ModernMath (28 November 2026) their
-statements and attributions were checked by AI-assisted review against the
-full texts of the cited works. The entries have not yet been reviewed by the
-editor or by experts.
 
 ```{toctree}
 :maxdepth: 1

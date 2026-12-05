@@ -1,7 +1,7 @@
 (sec-proofs-maps-transformations)=
 # Proofs: groups of maps and of measure-space transformations
 
-This section reproduces, from the preprint of the editor {cite}`LupiniPointwise2026` in its version of 17 October 2026, the
+This section reproduces, from the preprint of Lupini {cite}`LupiniPointwise2026` in its version of 17 October 2026, the
 proofs of the results stated in [](#sec-maps-transformations). The text is that of the
 preprint, with British spelling: its sections appear as subsections, its macros
 are expanded and its labels renamed, and of its introduction only the

@@ -137,7 +137,7 @@ at least one ({prf:ref}`rem-la-low-lengths`), so
 and {prf:ref}`thm-la-prim-automorphism-length` apply to both coordinates. The
 proof is in [](#sec-proofs-lengths-primitive-ideal-space).
 
-A C*-algebra is *FDI* if all its irreducible representations are
+A C*-algebra is *preliminary* (or FDI) if all its irreducible representations are
 finite-dimensional. Then every primitive quotient of $A$ is a full matrix
 algebra, and the *dimension weight* of $A$ is the function
 $w_A\colon\operatorname{Prim}(A)\to\mathbb N$ with $A/x\cong M_{w_A(x)}$
@@ -146,7 +146,7 @@ $w_A\colon\operatorname{Prim}(A)\to\mathbb N$ with $A/x\cong M_{w_A(x)}$
 :::{prf:theorem} LogicArtificialis {cite}`LupiniPrimitive2026`
 :label: thm-la-prim-fdi
 
-Let $A$ and $B$ be separable unital FDI C*-algebras.
+Let $A$ and $B$ be separable unital preliminary C*-algebras.
 
 1. $\ell_{\operatorname{aut}}(A)=0$ if and only if $w_A$ is locally
    constant, and then $\ell(A)=(0,0)$.
@@ -155,13 +155,13 @@ Let $A$ and $B$ be separable unital FDI C*-algebras.
    $\ell(A)=\ell(B)$.
 
 In particular, the primitive ideal space with its dimension weight determines
-the dynamical length of a separable unital FDI C*-algebra, and the automorphism
+the dynamical length of a separable unital preliminary C*-algebra, and the automorphism
 length $\tfrac12$ does not occur for such algebras.
 :::
 
 *Proof summary.* If every derivation is inner, the algebra is a finite
 direct sum of homogeneous algebras of finite degree and simple algebras, by
-Akemann and Pedersen; in the FDI case the simple summands are matrix
+Akemann and Pedersen; in the preliminary case the simple summands are matrix
 algebras, so the weight is locally constant. Conversely, if the weight is
 locally constant, its finitely many clopen fibres give central projections by
 the Dauns–Hofmann theorem, hence a decomposition into homogeneous summands,

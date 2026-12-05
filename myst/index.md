@@ -172,7 +172,8 @@ completely positive maps, tensor products and nuclearity, and Cuntz algebras.
 It continues with the primitive ideal space, derivations and automorphisms and
 their lengths, Cartan pairs, whose dynamical length compares these lengths
 with the cohomological lengths of the Weyl groupoid, Fell algebras and the
-dynamical spectra of AF algebras, and the spectral ranks of FDI algebras.
+dynamical spectra of AF algebras, and the spectral ranks and the recursive
+classification of preliminary algebras.
 
 [General topology](#sec-about-general-topology) treats Polish spaces, with the
 Baire category theorem, and Baire category and automatic continuity for Polish
@@ -212,16 +213,6 @@ The sources of ModernMath are in the public repository
 its source files there, with their history. Corrections and new entries are
 proposed by pull request and reviewed by the editor, as explained in
 [CONTRIBUTING.md](https://github.com/eulogica/modernmath/blob/main/CONTRIBUTING.md).
-
-## Status of the entries
-
-The seed entries of every area were drafted with the help of an AI assistant
-from the works they cite, and their statements and attributions were checked
-against those works, in the ways that the introduction of each area
-describes. They have not yet been reviewed by the editor or by outside
-experts. Some entries report results of preprints and manuscripts that have
-not been refereed, and reproduce their proofs; the introduction of each area
-says which.
 
 ## The editor
 
