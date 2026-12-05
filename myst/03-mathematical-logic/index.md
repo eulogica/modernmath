@@ -35,7 +35,7 @@ introduce [Polish subgroups](#sec-polish-subgroups), determine
 for the ranges of continuous linear maps between
 [Fréchet and Banach spaces](#sec-operator-ranges). The entries of proofs,
 from [](#sec-proofs-polish-subgroups) to [](#sec-proofs-operator-ranges),
-reproduce the proofs of these last results from the manuscript in which they
+reproduce the proofs of these last results from the paper in which they
 appear.
 
 These entries rely on the area
@@ -55,21 +55,8 @@ $\boldsymbol{\Sigma}^1_1$, as in {cite}`Kechris1995`. In [](#sec-actions)
 the identity of a group $G$ is $1_G$, and for a closed subgroup $H$ of $G$,
 $G/H$ is the space of left cosets $gH$, as in {cite}`BeckerKechris1996`. In
 [](#sec-proofs-polish-subgroups) to [](#sec-proofs-operator-ranges), which
-reproduce the manuscript {cite}`LupiniPolishSubgroups2026`, the conventions of
-the manuscript apply: $\mathbb{N}=\{1,2,\dots\}$ and $\omega=\{0,1,\dots\}$.
-
-**Status of the entries on Polish subgroups.**
-[](#sec-polish-subgroups) to [](#sec-operator-ranges) were drafted with the
-help of an AI assistant from Lupini's manuscript
-{cite}`LupiniPolishSubgroups2026` and from the full texts of the works cited,
-with the attributions and locators checked against the full texts or against
-the manuscript's own record of its verified sources, and the journal records
-against Crossref. Their terminology, in which Polish subgroups are the
-subgroups usually called Polishable, is that of the manuscript.
-[](#sec-proofs-polish-subgroups) to [](#sec-proofs-operator-ranges) reproduce
-the manuscript itself, an amended edition of the paper {cite}`LupiniJEMS2026`
-that incorporates the corrections of its Corrigendum
-{cite}`LupiniCorrigendum2026`; it has not been refereed.
+reproduce the paper {cite}`LupiniPolishSubgroupsArXiv2026`, the conventions of
+the paper apply: $\mathbb{N}=\{1,2,\dots\}$ and $\omega=\{0,1,\dots\}$.
 
 ```{toctree}
 :maxdepth: 1
