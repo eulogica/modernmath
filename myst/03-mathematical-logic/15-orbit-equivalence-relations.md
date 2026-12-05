@@ -98,7 +98,8 @@ $H_n$ is of the form $F\times\mathbb{Z}(p^\infty)^k$ with $F$ a finite $p$-group
 and $k\in\mathbb{N}$ (Theorem 1 of {cite}`Solecki1995`). In particular, for a
 countable abelian group $H$ the group $H^{\mathbb{N}}$ is tame if and only if
 $H\cong\bigoplus_p\bigl(F_p\times\mathbb{Z}(p^\infty)^{n_p}\bigr)$, with $F_p$ a
-finite abelian $p$-group and $n_p\in\mathbb{N}$ (Corollary of Theorem 1 of {cite}`Solecki1995`). Thus $\mathbb{Z}^{\mathbb{N}}$ is wild
+finite abelian $p$-group and $n_p\in\mathbb{N}$ (Corollary of
+Theorem 1 of {cite}`Solecki1995`). Thus $\mathbb{Z}^{\mathbb{N}}$ is wild
 (Corollary 9.4.8 of {cite}`Gao2009`), which answers a question of Sami, while
 $\mathbb{Z}(2^\infty)^{\mathbb{N}}$ is a tame abelian Polish group that is not
 locally compact (Section 1 of {cite}`Solecki1995`).
@@ -121,6 +122,6 @@ first formulated by Miller (Section 9.5 of {cite}`Gao2009`).
 Every CLI Polish group satisfies the topological Vaught conjecture
 (Theorem 9.5.2 of {cite}`Gao2009`). Gao records the earlier cases: tame, in
 particular locally compact, Polish groups, by Silver's dichotomy; abelian
-Polish groups, by Sami; nilpotent Polish groups, by Hjorth and Solecki; and TSI
+Polish groups, by Sami (Theorem 2.1 and Corollary 2.2 of {cite}`Sami1994`); nilpotent Polish groups, by Hjorth and Solecki; and TSI
 Polish groups, by Solecki (Section 9.5 of {cite}`Gao2009`).
 :::

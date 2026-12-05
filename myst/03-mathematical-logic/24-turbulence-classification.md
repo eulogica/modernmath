@@ -87,7 +87,10 @@ The following results are recorded by Hjorth (Section 3.4 of {cite}`Hjorth2000`)
    (Theorem 3.34 of {cite}`Hjorth2000`).
 1. (Farah) There is no countable family of turbulent orbit equivalence
    relations such that every turbulent orbit equivalence relation lies
-   $\leq_B$-above one of them (Theorem 3.35 of {cite}`Hjorth2000`), and there is a
+   $\leq_B$-above one of them (Theorem 3.35 of {cite}`Hjorth2000`); in fact every
+   such family, for the orbit equivalence relations of continuous actions of
+   Polish groups on Polish spaces, has the cardinality of the continuum
+   (Theorem 1.2 of {cite}`Farah2001Basis1`). There is also a
    turbulent orbit equivalence relation that is not $\leq_B$-above any minimal
    turbulent one (Theorem 3.36 of {cite}`Hjorth2000`).
 :::

@@ -45,6 +45,9 @@ for isometry of Polish metric spaces, on either space of codes.
 :label: thm-gromov-compact
 
 Isometry of compact metric spaces is smooth (Theorem 14.2.1 of {cite}`Gao2009`).
+Clemens, Gao and Kechris state it in this form, as concrete classifiability,
+and credit it to Gromov's book on metric structures
+(Theorem 3.9 of {cite}`ClemensGaoKechris2001`).
 :::
 
 :::{prf:theorem}
@@ -68,11 +71,28 @@ Polish group action (Theorem 14.2.3 of {cite}`Gao2009`).
 :label: thm-clemens-gao-kechris
 
 For every Polish group $G$ and Borel $G$-space $X$, $E^X_G\leq_B{\cong_i}$
-(Theorem 14.3.4 of {cite}`Gao2009`). Consequently $E_I$ is a universal orbit
+(Theorem 14.3.4 of {cite}`Gao2009`; Theorem 2.1 of {cite}`ClemensGaoKechris2001`). Consequently $E_I$ is a universal orbit
 equivalence relation, and isometry of Polish metric spaces is Borel bireducible
 with the universal orbit equivalence relation $E_{\mathrm{orb}}$
-(Corollaries 14.3.5 and 14.3.6 of {cite}`Gao2009`). Gao presents Clemens's proof
+(Corollaries 14.3.5 and 14.3.6 of {cite}`Gao2009`). Clemens, Gao and Kechris
+announce that Gao and Kechris proved this and that Clemens independently proved
+the reduction of every orbit equivalence relation to $\cong_i$ by a different
+method (Section 2 of {cite}`ClemensGaoKechris2001`); Gao presents Clemens's proof
 (Section 14.3 of {cite}`Gao2009`).
+:::
+
+:::{prf:remark}
+:label: rem-metric-subclasses
+
+Clemens, Gao and Kechris determine the complexity of isometry on several classes
+of Polish metric spaces (Section 3 of {cite}`ClemensGaoKechris2001`). Isometry of
+ultrametric Polish spaces, and isometry of zero-dimensional locally compact Polish
+metric spaces, are Borel bireducible with isomorphism of countable graphs (Gao
+and Kechris) (Theorems 3.1 and 3.10 of {cite}`ClemensGaoKechris2001`); isometry of
+zero-dimensional Polish metric spaces is not Borel reducible to isomorphism of
+countable graphs (Clemens) (Theorem 3.2 of {cite}`ClemensGaoKechris2001`); and
+isometry of connected locally compact Polish metric spaces is Borel bireducible
+with $E_\infty$ (Hjorth) (Theorem 3.11 of {cite}`ClemensGaoKechris2001`).
 :::
 
 :::{prf:definition} Other classifications of metric spaces

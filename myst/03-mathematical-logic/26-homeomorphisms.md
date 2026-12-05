@@ -81,5 +81,8 @@ of $S_\infty$, so all its orbit equivalence relations admit classification by
 countable structures ({prf:ref}`thm-non-archimedean-classifiable`). Hjorth
 records that Camerlo and Gao proved the converse for conjugacy: ${\cong_L}$ is
 Borel reducible to conjugacy on $\mathrm{Hom}(2^{\mathbb{N}})$ for every countable
-language $L$ (Section 4.4 of {cite}`Hjorth2000`).
+language $L$ (Section 4.4 of {cite}`Hjorth2000`). Camerlo and Gao obtain it from their
+theorem that isomorphism of countable Boolean algebras is Borel complete, which
+by Stone duality is homeomorphism of zero-dimensional compact metrizable spaces
+{cite}`CamerloGao2001`.
 :::

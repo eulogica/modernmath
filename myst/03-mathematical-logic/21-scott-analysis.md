@@ -103,7 +103,9 @@ $\alpha<\omega_1$ (Corollary 12.2.9 of {cite}`Gao2009`).
 :label: rem-scott-rank-bounds
 
 Nadel proved that $\mathrm{sr}(M)$ is at most the least ordinal not computable
-relative to $M$, and Sacks deduced that $\cong_\varphi$ is Borel if and only if,
+relative to $M$; Nadel's own statement bounds the quantifier rank of the
+canonical Scott sentence of $M$ by $o(M)+\omega$, where $o(M)$ is the least
+ordinal of an admissible set on which $M$ lives (Theorem 3.3 of {cite}`Nadel1974`). Sacks deduced that $\cong_\varphi$ is Borel if and only if,
 for some $\alpha<\omega_1$, every model $M$ of $\varphi$ with
 $\mathrm{sr}(M)>\alpha$ has Scott rank below the least ordinal not computable
 relative to $M$
