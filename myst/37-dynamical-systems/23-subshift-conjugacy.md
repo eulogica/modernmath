@@ -45,8 +45,9 @@ that is, if every finite subset generates a finite subgroup, then
 ${\mathrm{TC}}$, ${\mathrm{TC}_F}$, ${\mathrm{TC}_M}$ and ${\mathrm{TC}_{MF}}$ are
 Borel bireducible with $E_0$. If $G$ is not locally finite, then ${\mathrm{TC}}$
 and ${\mathrm{TC}_F}$ are universal countable Borel equivalence relations
-(Theorem 1.5.6 of {cite}`GaoJacksonSeward2016`). For $G=\mathbb{Z}^n$ this is a
-theorem of Clemens (Section 1.5 of {cite}`GaoJacksonSeward2016`; Theorem 11.12 of {cite}`Kechris2024`).
+(Theorem 1.5.6 of {cite}`GaoJacksonSeward2016`). For $G=\mathbb{Z}^n$ the universality
+of ${\mathrm{TC}}$ is a theorem of Clemens, who proves it for $k=2$, first for
+$n=1$ and then for every $n\geq1$ (Theorems 11 and 12 of {cite}`Clemens2009`; Section 1.5 of {cite}`GaoJacksonSeward2016`; Theorem 11.12 of {cite}`Kechris2024`).
 :::
 
 :::{prf:remark} Minimal subshifts
@@ -55,10 +56,12 @@ theorem of Clemens (Section 1.5 of {cite}`GaoJacksonSeward2016`; Theorem 11.12 o
 For minimal subshifts of $k^{\mathbb{Z}}$, topological conjugacy lies between
 $E_0$ and $E_\infty$, and its exact complexity is open
 (Question 1.8 of {cite}`BuzziEtAl2023`). On some classes it is known: Gao and Hill
-showed that topological conjugacy of minimal rank-one systems is Borel
-bireducible with $E_0$, and Thomas that it is not smooth on Toeplitz subshifts,
-the minimal subshifts that contain a sequence in which every block appears
-periodically (Section 1 of {cite}`Kaya2017`).
+showed that topological isomorphism of non-degenerate rank-one systems is Borel
+bireducible with $E_0$, so that topological conjugacy of minimal rank-one
+systems has the complexity of $E_0$ (Theorem 1.3 and Section 1.3 of {cite}`GaoHill2016`),
+and Thomas that it is not smooth on Toeplitz subshifts, the minimal subshifts
+that contain a sequence in which every block appears periodically
+(Section 1 of {cite}`Kaya2017`).
 :::
 
 :::{prf:theorem} Sabok–Tsankov, Kaya
@@ -80,7 +83,9 @@ periodically (Section 1 of {cite}`Kaya2017`).
 :label: rem-cantor-minimal
 
 Kaya proved that topological conjugacy of pointed Cantor minimal systems is Borel
-bireducible with ${=^+}$; whether topological conjugacy, and flip conjugacy, of
+bireducible with ${=^+}$, and that ${=^+}$ is Borel reducible to topological
+conjugacy of Cantor minimal systems (Theorems 1 and 2 of {cite}`Kaya2017Pointed`);
+whether topological conjugacy, and flip conjugacy, of
 Cantor minimal systems are Borel is open (Questions 1.6 and 1.7 of {cite}`BuzziEtAl2023`).
 Conjugacy of all homeomorphisms of the Cantor space is Borel complete
 ({prf:ref}`rem-cantor-homeomorphisms`).

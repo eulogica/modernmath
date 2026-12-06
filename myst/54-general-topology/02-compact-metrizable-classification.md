@@ -46,7 +46,9 @@ equivalence relation of a Polish group action is a theorem of Kechris and
 Solecki, reproved by Farah, Toms and Törnquist
 (Theorem 1.4 of {cite}`FarahTomsTornquist2014`); the reduction of $E_{\mathrm{orb}}$
 to it is Zielinski's, building on Sabok's work on Choquet simplices
-(Section 1 and proof of Proposition 2.1 of {cite}`RosendalZielinski2018`). More
+(Theorem 1 and Section 1 of {cite}`Zielinski2016`; Section 1 and proof of Proposition 2.1 of {cite}`RosendalZielinski2018`). This
+settles an open problem, posed for instance by Gao and Kechris
+(Section 1 of {cite}`Zielinski2016`). More
 generally, for every countable relational language $L$, homeomorphic isomorphism
 of compact metrizable $L$-structures is Borel bireducible with $E_{\mathrm{orb}}$
 (Proposition 2.1 of {cite}`RosendalZielinski2018`). Compare

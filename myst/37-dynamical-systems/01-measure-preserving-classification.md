@@ -64,7 +64,9 @@ actions of a countable group $\Gamma$ is Borel
 
 1. For $\Gamma=\mathbb{Z}$, conjugacy of free ergodic pmp transformations is not
    Borel, by a theorem of Foreman, Rudolph and Weiss, later strengthened by Gerber
-   and Kunde (Section 1.2 of {cite}`GardellaLupini2026`).
+   and Kunde (Section 1.2 of {cite}`GardellaLupini2026`). Foreman, Rudolph and Weiss
+   show that the pairs of conjugate ergodic transformations form a complete
+   analytic set (Corollary 8 of {cite}`ForemanRudolphWeiss2011`).
 1. If $\Gamma$ is nonamenable, conjugacy of free ergodic pmp actions of
    $\Gamma$ on $(X,\mu)$ is not Borel, and the same holds for free weakly mixing
    actions (Theorem A of {cite}`GardellaLupini2026`). Gardella and Lupini reduce
@@ -102,15 +104,24 @@ equivalent, with the non-Borel part (Section 1.3 of {cite}`GardellaLupini2026`).
 :label: rem-orbit-equivalence-history
 
 Gardella and Lupini survey the results that preceded Theorem B
-(Section 1.3 of {cite}`GardellaLupini2026`). Connes and Weiss showed that an infinite
-nonamenable group without property (T) has two free ergodic pmp actions that
-are not orbit equivalent, and Hjorth that a nonamenable group with property (T)
-has uncountably many. Gaboriau and Popa proved that the free groups $F_n$,
+(Section 1.3 of {cite}`GardellaLupini2026`). Connes and Weiss, and Schmidt, showed that
+a nonamenable group without property (T) has two free ergodic pmp actions that
+are not orbit equivalent, and Hjorth that a countably infinite group with
+property (T) has $2^{\aleph_0}$ such actions, pairwise not orbit equivalent
+(Theorems 1.3 and 1.4 of {cite}`Hjorth2005Dye`).
+Gaboriau and Popa proved that the free groups $F_n$,
 $n\geq2$, have uncountably many free ergodic pmp actions up to orbit
 equivalence; Ioana extended this to all groups that contain $F_2$, and Moroz
 (formerly Epstein) to all nonamenable groups. That orbit equivalence is not
-Borel had been shown for groups with property (T), by Hjorth, and for groups that
-contain a free group as an almost normal subgroup, by Moroz and Törnquist.
+Borel had been shown for groups with property (T): Gardella and Lupini credit
+this to Hjorth (Section 1.3 of {cite}`GardellaLupini2026`), while Moroz and Törnquist
+cite Törnquist's proof that, for groups with the relative property (T),
+conjugacy and orbit equivalence of weakly mixing free pmp actions are complete
+analytic (Section 1 of {cite}`MorozTornquist2021`). For groups that contain a
+nonamenable free group $F_n$, $2\leq n\leq\infty$, as a normal subgroup, Moroz and
+Törnquist proved that orbit equivalence of weakly mixing free pmp actions is
+not Borel, and that their conjugacy is a complete analytic set
+(Theorems 1.2 and 1.3 of {cite}`MorozTornquist2021`).
 :::
 
 :::{prf:remark} Kakutani equivalence

@@ -85,11 +85,20 @@ Zielinski give a simpler proof, through compact metrizable structures
 :::{prf:remark} Von Neumann algebras and representations
 :label: rem-von-neumann-classification
 
-Using Hjorth's theory of turbulence, von Neumann factors of every type, the
-ITPFI$_2$ factors, and the spaces of irreducible representations of C*-algebras
-that are not of type I have been shown not to be classifiable by countable
-structures, by Sasyk and Törnquist, and by Farah and by Kerr, Li and Pichot
-(Section 1 of {cite}`ElliottEtAl2013`; Section 1 of {cite}`FarahTomsTornquist2014`).
+Using Hjorth's theory of turbulence, Sasyk and Törnquist showed that the
+separable von Neumann factors of each of the types II$_1$, II$_\infty$ and
+III$_\lambda$, $0\leq\lambda\leq1$, are not classifiable by countable structures,
+and neither are the injective factors of type III$_0$
+(Theorems 1 and 2 of {cite}`SasykTornquist2009`). Isomorphism of II$_1$ factors is
+moreover Borel complete for countable structures, that is, isomorphism on every
+invariant Borel class of countable structures is Borel reducible to it, and it is
+analytic but not Borel (Theorem 3 and abstract of {cite}`SasykTornquist2009`); Moroz and Törnquist
+proved that isomorphism of factors of type II$_\infty$, and of type
+III$_\lambda$ for each $0\leq\lambda\leq1$, is analytic but not Borel either
+(Theorem 1.4 of {cite}`MorozTornquist2021`). The ITPFI$_2$ factors and the spaces of
+irreducible representations of C*-algebras that are not of type I are not
+classifiable by countable structures, by work of Sasyk and Törnquist, and of
+Farah and of Kerr, Li and Pichot (Section 1 of {cite}`ElliottEtAl2013`; Section 1 of {cite}`FarahTomsTornquist2014`).
 :::
 
 :::{prf:theorem} Lupini; Kerr–Lupini–Phillips

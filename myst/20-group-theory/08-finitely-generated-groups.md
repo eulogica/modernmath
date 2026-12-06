@@ -114,11 +114,12 @@ isomorphism class, within each quasi-isometry class
 
 A Borel quasi-order on a standard Borel space is *countable* if every
 element has only countably many predecessors, and a countable Borel quasi-order
-is *universal* if every countable Borel quasi-order is Borel reducible to it.
-The embeddability quasi-order of finitely generated groups is a universal
-countable Borel quasi-order; in particular, bi-embeddability of finitely
-generated groups is a universal countable Borel equivalence relation
-(Theorem 11.17 of {cite}`Kechris2024`).
+is *universal* if every countable Borel quasi-order is Borel reducible to it
+(Section 1 of {cite}`Williams2014`). The embeddability quasi-order of finitely
+generated groups is a universal countable Borel quasi-order; in particular,
+bi-embeddability of finitely generated groups is a universal countable Borel
+equivalence relation (Theorem 1.6 and Corollary 6.10 of {cite}`Williams2014`; Theorem 11.17 of {cite}`Kechris2024`). This answers a question of Louveau and Rosendal
+(Section 1 of {cite}`Williams2014`).
 :::
 
 :::{prf:remark}

@@ -83,7 +83,7 @@ ${\cong^*_{n+1}}$ is not Borel reducible to ${\cong_n}$
 (Theorem 1.2 of {cite}`Thomas2003JAMS`). In particular no ${\cong_n}$ is a universal
 countable Borel equivalence relation, against a conjecture of Hjorth and
 Kechris that ${\cong_n}\sim_BE_\infty$ for $n\geq2$
-(Section 1 of {cite}`Thomas2003JAMS`). The proof uses Zimmer's superrigidity theory
+(Section 1 of {cite}`Thomas2003JAMS`; Conjecture 3 of {cite}`Kechris2000Rank2`). The proof uses Zimmer's superrigidity theory
 (Section 13.4 of {cite}`Gao2009`), and makes essential use of earlier work of Adams
 and Kechris (Section 1 of {cite}`HjorthThomas2006`).
 :::
@@ -93,13 +93,16 @@ and Kechris (Section 1 of {cite}`HjorthThomas2006`).
 
 Thomas recounts the earlier results (Section 1 of {cite}`Thomas2003JAMS`). Hjorth
 proved $E_0<_B{\cong_n}$ for $n\geq2$, so that ${\cong_n}$ is not hyperfinite
-({prf:ref}`thm-djk`), and ${\cong_1}<_B{\cong_2}$; see also
-(Section 6.5 of {cite}`Kechris2024`) and Section 1 of {cite}`HjorthThomas2006`. A countable
-Borel equivalence relation is *treeable* if it is the connectedness
-relation of an acyclic Borel graph. Hjorth proved that ${\cong_n}$ is not treeable
-for $n\geq3$, and Kechris that ${\cong_2}$ is not treeable. Adams and Kechris
-proved that the restrictions ${\cong^*_n}$ to the rigid groups form a strictly
-increasing sequence under $\leq_B$.
+({prf:ref}`thm-djk`), and ${\cong_1}<_B{\cong_2}$: he showed that ${\cong_2}$ is
+not hyperfinite (Section 5 of {cite}`Hjorth1999`; Theorem 4 of {cite}`Kechris2000Rank2`);
+see also (Section 6.5 of {cite}`Kechris2024`) and Section 1 of {cite}`HjorthThomas2006`. A
+countable Borel equivalence relation is *treeable* if it is the
+connectedness relation of an acyclic Borel graph. Hjorth proved that ${\cong_n}$
+is not treeable for $n\geq3$, writing the proof for $n=3$
+(Section 4 and Corollary 4.10 of {cite}`Hjorth1999`; Theorem 4 of {cite}`Kechris2000Rank2`),
+and Kechris that ${\cong_2}$ is not treeable (Theorem 5 of {cite}`Kechris2000Rank2`).
+Adams and Kechris proved that the restrictions ${\cong^*_n}$ to the rigid groups
+form a strictly increasing sequence under $\leq_B$ (Theorem 6.3 of {cite}`Hjorth1999`; Section 1 of {cite}`Kechris2000Rank2`).
 :::
 
 :::{prf:theorem} Hjorth–Thomas, Thomas

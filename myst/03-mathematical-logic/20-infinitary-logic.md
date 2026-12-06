@@ -37,14 +37,18 @@ the orbit equivalence relation of the restriction of the logic action
 (Notation 11.3.7 of {cite}`Gao2009`).
 :::
 
-:::{prf:theorem}
+:::{prf:theorem} Lopez-Escobar
 :label: thm-invariant-borel-classes
 
 A set $C\subseteq\mathrm{Mod}(L)$ is an invariant Borel class if and only if
 $C=\mathrm{Mod}(\varphi)$ for some $L_{\omega_1\omega}$ sentence $\varphi$
 (Theorem 11.3.6 of {cite}`Gao2009`). The proof expresses the Vaught transforms of
 Borel subsets of $\mathrm{Mod}(L)$ by $L_{\omega_1\omega}$ formulas
-(Lemma 11.3.5 of {cite}`Gao2009`).
+(Lemma 11.3.5 of {cite}`Gao2009`). Scott had shown, in unpublished work, that the
+theorem would follow from an interpolation theorem for $L_{\omega_1\omega}$;
+Lopez-Escobar proved the interpolation theorem and, modifying Scott's argument,
+the analogue for invariant Borel functions
+(Section 5 and Theorem 5.3 of {cite}`LopezEscobar1965`).
 :::
 
 :::{prf:theorem}
