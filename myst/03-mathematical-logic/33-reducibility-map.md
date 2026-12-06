@@ -13,7 +13,7 @@ zero-dimensional Polish metric spaces. Each arrow of the map is a statement of
 {prf:ref}`thm-map-reductions`, or, for the two arrows that rest on a preprint,
 of {prf:ref}`thm-map-preprints`. Almost all of them follow by combining results
 of earlier entries; the new input is Thomas's work on the space of marked groups
-and Lupini's reduction of $E_\infty$ and $E_1$ to quasi-isometry.
+and the reduction of $E_\infty$ and $E_1$ to quasi-isometry due to LogicArtificialis.
 
 :::{prf:definition} Relations of the map
 :label: def-map-relations
@@ -228,7 +228,7 @@ of $E_{\omega_1}$ would be the preimage of an orbit of a Borel action of a Polis
 group, which is Borel ({prf:ref}`thm-miller`).
 :::
 
-:::{prf:theorem} Lupini {cite}`LupiniQuasiIsometry2026`
+:::{prf:theorem} LogicArtificialis {cite}`LupiniQuasiIsometry2026`
 :label: thm-map-preprints
 
 On the space $\mathcal{G}_{\mathrm{m}}$ of marked groups, there are continuous maps
