@@ -129,10 +129,11 @@ theorem isComplementedSubspace_iff [CompleteSpace E] (Y : Submodule 𝕜 E)
       ∃ P : E →L[𝕜] E, P.comp P = P ∧ LinearMap.range (P : E →ₗ[𝕜] E) = Y :=
   sorry
 
-/-- The second assertion of `prop:complemented-projections` (ModernMath): for a bounded
-idempotent operator `P` on a Banach space, the kernel of `P` is a closed complement of its
-range, the sum map from the product of the range and the kernel is an isomorphism, and the
-kernel is isomorphic to the quotient by the range. -/
+/-- Complemented subspaces and projections, second assertion (ModernMath,
+`prop:complemented-projections`): for a bounded idempotent operator `P` on a Banach space,
+the kernel of `P` is a closed complement of its range, the sum map from the product of the
+range and the kernel is an isomorphism, and the kernel is isomorphic to the quotient by the
+range. -/
 theorem complement_of_idempotent [CompleteSpace E] (P : E →L[𝕜] E) (hP : P.comp P = P) :
     IsClosed (LinearMap.ker (P : E →ₗ[𝕜] E) : Set E) ∧
       IsCompl (LinearMap.range (P : E →ₗ[𝕜] E)) (LinearMap.ker (P : E →ₗ[𝕜] E)) ∧

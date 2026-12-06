@@ -508,6 +508,12 @@ rendered by a small widget on both sites.
 8. **Ready for Tau Ceti.** Entries and statement files are written so that
    `formal/tools/roadmap.py` can turn them into a roadmap with Lean code that meets Tau
    Ceti's guidance; a roadmap is proposed only after a person has read it in full.
+9. **The ledger.** `formal/LEDGER.md` sorts every declaration of Lean code that
+   ModernMath contains or shows: (1) from Tau Ceti or native to ModernMath, not
+   reviewed by a person; (2) from Tau Ceti or native and reviewed by a person, or from
+   Mathlib. Reviews are recorded in `formal/reviews.yaml` by the reviewers alone, each
+   with the SHA-256 of the code it covers, so a declaration that changes goes back to
+   the first group; the build fails when the ledger is out of date.
 
 ## Steps
 

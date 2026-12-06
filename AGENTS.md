@@ -223,6 +223,14 @@ Mathlib's licence (`formal/lean/LICENSE`), and is written to Mathlib's standards
 (its file header, naming conventions, style and documentation guidelines) so that
 it can be submitted to Mathlib.
 
+`formal/LEDGER.md` keeps the ledger of the Lean code by provenance and human review:
+(1) from Tau Ceti or native to ModernMath, not reviewed by a person; (2) from Tau Ceti
+or native and reviewed by a person, or from Mathlib. Run `python3 formal/tools/ledger.py`
+after changing the Lean library or the links, and commit the result: the build fails
+when the ledger is out of date. A review is recorded in `formal/reviews.yaml` only by
+the person who made it; never add, change or remove a record yourself, and never move
+code into the second group by any other means (formal/README.md, "The ledger").
+
 ## LaTeX version (`latex/`)
 
 * One file per entry in `latex/entries/<area>/`, input in order from the area's

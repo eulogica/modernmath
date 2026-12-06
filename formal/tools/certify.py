@@ -31,6 +31,9 @@ DOC_THEOREM = re.compile(r"/--(?P<doc>(?:(?!-/).)*?)-/\s*theorem\s+(?P<name>[^\s
 LABEL = re.compile(r"ModernMath,\s*`([a-z]+:[\w:.-]+)`")
 NAMESPACE = re.compile(r"^namespace\s+(\S+)", re.M)
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import ledger  # noqa: E402
+
 
 def sha256(text):
     return hashlib.sha256(text.encode("utf-8")).hexdigest()
@@ -120,6 +123,10 @@ def main():
                  config_path]
         files += sorted((LEAN / "ModernMath" / "Defs").rglob("*.lean"))
         sources = {str(f.relative_to(ROOT)): sha256(f.read_text(encoding="utf-8")) for f in files}
+        # The reviews of the statement file's declarations that are current (ledger.py).
+        stmt_file = str(module_file(config["challenge_module"]).relative_to(LEAN))
+        reviewed = {it["decl"]: it["review"] for it in ledger.classify(ledger.native(), ledger.reviews())
+                    if it["file"] == stmt_file and it["group"] == 2}
         by_label = {}
         for name in config["theorem_names"]:
             label, stmt = stmts.get(name, (None, None))
@@ -127,7 +134,8 @@ def main():
                 print(f"{area}/{entry}: {name} names no statement of ModernMath; skipped")
                 continue
             by_label.setdefault(label, []).append(dict(decl=name, statement=stmt,
-                                                       statement_sha256=sha256(stmt)))
+                                                       statement_sha256=sha256(stmt),
+                                                       reviewed=reviewed.get(name)))
         for label, decls in by_label.items():
             all_decls = [n for n, (l, _) in stmts.items() if l == label]
             tag = tag_of.get(label)
@@ -141,10 +149,11 @@ def main():
                 axioms=config["permitted_axioms"],
                 checks=dict(tool="lake comparator --paranoid", sandboxed=report.get("sandboxed"),
                             steps=steps, kernels=kernels, judgement=report.get("judgement")),
-                # Whether a person has read the Lean statements against the entry
-                # (formal/links/, source modernmath); until then the certificate shows that
-                # the Lean statements are proved, not that they say what the entry says.
-                reviewed=None,
+                # Whether a person has read the Lean statements against the entry, from
+                # formal/reviews.yaml (see formal/LEDGER.md): until every certified Lean
+                # statement has a current review, the certificate shows that the Lean
+                # statements are proved, not that they say what the entry says.
+                reviewed=all(d["reviewed"] for d in decls),
                 sources=sources, **common)
             name = f"{tag or label.replace(':', '-')}.json"
             (out / name).write_text(json.dumps(cert, ensure_ascii=False, indent=1) + "\n")
