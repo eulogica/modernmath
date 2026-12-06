@@ -6,8 +6,10 @@ the results stated in Section~\ref{sec:dynamical-length-cartan-pairs}. The text 
 British spelling: its sections appear as subsections, its macros are expanded and
 its labels renamed, and its introduction, which contains no proofs, is left out.
 Two remarks that refer to other preprints of LogicArtificialis cite them by their
-versions posted on Zenodo. The preprint has not been refereed. The last
-subsection derives the statements of Section~\ref{sec:dynamical-length-cartan-pairs} from those of the preprint.
+versions posted on Zenodo. The preprint has not been refereed. Each result of Section~\ref{sec:dynamical-length-cartan-pairs} is proved under its statement there, from those of the preprint.
+As the encyclopaedia requires every result to be proved or sourced, the sources
+of Lemmas~\ref{lem:dlc-airomorphism-transfer} and~\ref{lem:dlc-additive-coefficients} and of Theorems~\ref{thm:dlc-relative-first-dichotomy} and~\ref{thm:dlc-cartan-refined-half-exclusion}, which the preprint names in its text,
+are named in their headers.
 
 \subsection{Background, notation, and imported results}
 
@@ -158,7 +160,7 @@ the length inequalities are also recorded in
 \cite[Subsection~2.5]{LupiniDerivationLength2026} and
 \cite[Lemma~2.5]{LupiniNormalizer2026}.
 
-\begin{lemma}
+\begin{lemma}[{\protect\cite[Corollaries~8--9]{LupiniCorrigendum2026} and \protect\cite[Lemma~2.5]{LupiniNormalizer2026}}]
 \label{lem:dlc-airomorphism-transfer} Let $\varphi :G/N\rightarrow H/M$ be an
 injective Borel-definable homomorphism between groups with a Polish cover.
 Then, for every $\alpha <\omega _{1}$, it restricts to an injective
@@ -374,7 +376,7 @@ Cartan pairs considered here.
 The first-stage comparison that connects these three invariants will be used
 repeatedly \cite[Theorem~5.21]{LupiniNormalizer2026}.
 
-\begin{theorem}[Relative first dichotomy]
+\begin{theorem}[{Relative first dichotomy, \protect\cite[Theorem~5.21]{LupiniNormalizer2026}}]
 \label{thm:dlc-relative-first-dichotomy} Let $A$ be a separable unital
 $C^*$-algebra and let $D\subseteq A$ be a regular masa that is the range of a
 conditional expectation. Then the following conditions are equivalent: 
@@ -391,7 +393,7 @@ in $\operatorname{Aut}(A|D)$, in each case for the point-norm topology.
 The relative comparison also supplies the following unconditional
 Cartan restriction \cite[Theorem~7.8]{LupiniNormalizer2026}.
 
-\begin{theorem}[Cartan initial-fractional exclusion]
+\begin{theorem}[{Cartan initial-fractional exclusion, \protect\cite[Theorem~7.8]{LupiniNormalizer2026}}]
 \label{thm:dlc-cartan-refined-half-exclusion} Let $(A,D)$ be a separable unital
 Cartan pair. Then 
 \begin{equation}
@@ -512,7 +514,7 @@ have the same additive membership thresholds. The length equality is
 therefore recorded as a second assertion of the cited theorem rather
 than deduced from the displayed equivalence.
 
-\begin{lemma}[Additive coefficient transfer between the cocycle Polish groups]
+\begin{lemma}[{Additive coefficient transfer between the cocycle Polish groups, \protect\cite[Theorem~4.1]{LupiniGroupoidLength2026}}]
 \label{lem:dlc-additive-coefficients}
 Let $G$ be a locally compact Polish groupoid with compact unit space $X$.
 Write $E=Z^1(G;\mathbb R)$, $F=Z^1(G;\mathbb T)$,
@@ -7208,109 +7210,3 @@ $n$. The unit space stays compact, but the source map is nonopen.
 Accordingly the realisation violates neither the countable-fibre
 exclusion above nor the open-source exclusion in \cite[Theorem~3.42]{LupiniGroupoidLength2026}.
 \end{remark}
-
-\subsection{Proofs of statements in Section~\ref{sec:dynamical-length-cartan-pairs}}\label{sec:dlc-encyclopaedia-proofs}
-
-\begin{proof}[Proof of Theorem~\ref{thm:la-dlc-comparison}]
-\proves{thm:la-dlc-comparison}
-\uses{thm:dlc-five-length-comparison, thm:renault-cartan}
-Items (1)--(6) are the assertions of
-Theorem~\ref{thm:dlc-five-length-comparison}: (1) is
-\eqref{eq:dlc-five-length-dictionary}; (2) combines
-\eqref{eq:dlc-five-unconditional-cohomological-order},
-\eqref{eq:dlc-five-length-automorphism-chain} and
-\eqref{eq:dlc-five-length-zero-endpoint}; (3) is
-\eqref{eq:dlc-five-length-derivation-alternative}; (4) is
-\eqref{eq:dlc-five-length-complete-low-table} with
-\eqref{eq:dlc-five-length-common-high-threshold}; (5) is
-\eqref{eq:dlc-five-length-high-equality}; and (6) is the last item of that
-theorem. For a separable unital Cartan pair $(A,D)$, Renault's theorem
-(Theorem~\ref{thm:renault-cartan}) identifies $(A,D)$ with
-$(C^*_{\mathrm r}(G;\Sigma),C(G^{(0)}))$ for its Weyl twist $\Sigma\to G$, where
-$G$ is second countable, locally compact, Hausdorff, topologically principal and
-étale, hence Polish and effective; its unit space, the spectrum of $D$, is compact
-because $D$ contains the unit of $A$.
-\end{proof}
-
-\begin{proof}[Proof of Theorem~\ref{thm:la-dlc-small-values}]
-\proves{thm:la-dlc-small-values}
-\uses{thm:dlc-five-small-value-realization-rigidity}
-This is Theorem~\ref{thm:dlc-five-small-value-realization-rigidity} with
-Table~\ref{tab:dlc-small-value-realizations}.
-\end{proof}
-
-\begin{proof}[Proof of Theorem~\ref{thm:la-dlc-successor-exclusion}]
-\proves{thm:la-dlc-successor-exclusion}
-\uses{thm:dlc-absolute-successor-exclusion}
-This is Theorem~\ref{thm:dlc-absolute-successor-exclusion}.
-\end{proof}
-
-\begin{proof}[Proof of Proposition~\ref{prop:la-dlc-direct-sums}]
-\proves{prop:la-dlc-direct-sums}
-\uses{prop:dlc-five-universal-finite-sums}
-This is Proposition~\ref{prop:dlc-five-universal-finite-sums}.
-\end{proof}
-
-\begin{proof}[Proof of Corollary~\ref{cor:la-dlc-twist-rigidity}]
-\proves{cor:la-dlc-twist-rigidity}
-\uses{cor:dlc-five-zero-derivation-twist-rigidity}
-These are the assertions
-\eqref{eq:dlc-five-geometric-absolute-automorphism-formula},
-\eqref{eq:dlc-five-four-twist-independent-coordinates},
-\eqref{eq:dlc-five-only-twist-sensitive-sheets} and
-\eqref{eq:dlc-five-continuous-trace-twist-independence} of
-Corollary~\ref{cor:dlc-five-zero-derivation-twist-rigidity}, together with the
-statement there that $p_\Sigma=\tau$ outside the displayed sheet.
-\end{proof}
-
-\begin{proof}[Proof of Proposition~\ref{prop:la-dlc-twist-dependence}]
-\proves{prop:la-dlc-twist-dependence}
-\uses{prop:dlc-twist-dependent-setwise-length}
-This is Proposition~\ref{prop:dlc-twist-dependent-setwise-length}; its two
-quintuples lie on the sheet $(\tau,d,q)=(0,1,1)$ and differ in the coordinate $p$.
-\end{proof}
-
-\begin{proof}[Proof of Corollary~\ref{cor:la-dlc-residual-collapse}]
-\proves{cor:la-dlc-residual-collapse}
-\uses{cor:dlc-five-length-principal-inner-exact}
-This is Corollary~\ref{cor:dlc-five-length-principal-inner-exact}.
-\end{proof}
-
-\begin{proof}[Proof of Corollary~\ref{cor:la-dlc-outer-vanishing}]
-\proves{cor:la-dlc-outer-vanishing}
-\uses{cor:dlc-five-residual-exact-witness-outer-vanishing}
-This is Corollary~\ref{cor:dlc-five-residual-exact-witness-outer-vanishing}: the
-condition $\operatorname{out}(A)=0$ says that every derivation of $A$ is inner,
-since every derivation of a C*-algebra is a combination of two $*$-derivations,
-and $\operatorname{out}(A|D)=0$ says the same of the derivations vanishing on $D$.
-\end{proof}
-
-\begin{proof}[Proof of Theorem~\ref{thm:la-dlc-categorical-invariance}]
-\proves{thm:la-dlc-categorical-invariance}
-\uses{thm:dlc-five-categorical-equivalence-invariance}
-This is Theorem~\ref{thm:dlc-five-categorical-equivalence-invariance}.
-\end{proof}
-
-\begin{proof}[Proof of Corollary~\ref{cor:la-dlc-morita-kakutani}]
-\proves{cor:la-dlc-morita-kakutani}
-\uses{cor:dlc-five-morita-kakutani-invariance}
-This is Corollary~\ref{cor:dlc-five-morita-kakutani-invariance}.
-\end{proof}
-
-\begin{proof}[Proof of Corollary~\ref{cor:la-dlc-no-lower-pair}]
-\proves{cor:la-dlc-no-lower-pair}
-\uses{cor:dlc-op-cor-no-lower-pair}
-This is Corollary~\ref{cor:dlc-op-cor-no-lower-pair}.
-\end{proof}
-
-\begin{proof}[Proof of Theorem~\ref{thm:la-dlc-exceptional-pair}]
-\proves{thm:la-dlc-exceptional-pair}
-\uses{thm:dlc-op-thm-exceptional-pair-realization, thm:la-gcl-open-source}
-The construction is Theorem~\ref{thm:dlc-op-thm-exceptional-pair-realization};
-$D(\boldsymbol\Pi^0_2)$ is the class of differences of two $G_\delta$ sets and
-$\boldsymbol\Sigma^0_2$ the class of $F_\sigma$ sets. By
-Theorem~\ref{thm:la-gcl-open-source} the pair
-$(\ell^1_{\mathrm b}(G;\mathbb{R}),\ell^1(G;\mathbb{T}))=(1,\tfrac12+\varepsilon)$
-does not occur when the source map is open, and the Weyl groupoid of a Cartan pair
-is étale, so its source map is open.
-\end{proof}

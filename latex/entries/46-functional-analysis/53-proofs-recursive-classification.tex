@@ -10,8 +10,7 @@ references to an earlier version of the preprint of
 Section~\ref{sec:spectral-ranks} are left out. Its introduction, which
 surveys the results and compares them with earlier classifications, is not
 reproduced; two sentences comparing the results with a 1978 paper of Dupr\'e, whose
-full text could not be checked here, are left out. The last subsection derives the
-statements of Section~\ref{sec:recursive-classification} from those of the preprint.
+full text could not be checked here, are left out. Each result of Section~\ref{sec:recursive-classification} is proved under its statement there, from those of the preprint.
 
 \subsection{Preliminary algebras, weighted spectra, and voltage}
 \label{sec:rcl-preliminaries}
@@ -3668,63 +3667,3 @@ isomorphisms. General *-homomorphisms need not induce maps of primitive
 spectra, so the classification does not automatically extend to a
 contravariant equivalence on all morphisms. Developing that functorial
 theory remains a separate task.
-
-\subsection{The results of Section~\ref{sec:recursive-classification}}\label{sec:rcl-derivations}
-
-\begin{proof}[Proof of Proposition~\ref{prop:la-rcl-filtration}]
-\proves{prop:la-rcl-filtration}
-\uses{prop:rcl-spectrum-preliminary, prop:rcl-canonical-filtration, prop:rcl-rank-from-filtration, thm:fell-homogeneous}
-Item (1) is Proposition~\ref{prop:rcl-spectrum-preliminary}, and the first sentence of
-item (2) is Proposition~\ref{prop:rcl-canonical-filtration}. The set $S_{\alpha,n}$ is
-open in the closed set $Y_\alpha$, hence locally closed, and the subquotient
-$A(S_{\alpha,n})$ has primitive ideal space $S_{\alpha,n}$ with all irreducible
-representations of dimension $n$; so it is $n$-homogeneous, and
-Theorem~\ref{thm:fell-homogeneous} applies. Item (3) is
-Proposition~\ref{prop:rcl-rank-from-filtration}.
-\end{proof}
-
-\begin{proof}[Proof of Theorem~\ref{thm:la-rcl-topology}]
-\proves{thm:la-rcl-topology}
-\uses{thm:rcl-topology, lem:rcl-closure}
-This is Theorem~\ref{thm:rcl-topology}, with the localised kernels of
-Lemma~\ref{lem:rcl-closure}.
-\end{proof}
-
-\begin{proof}[Proof of Theorem~\ref{thm:la-rcl-gluing}]
-\proves{thm:la-rcl-gluing}
-\uses{thm:rcl-binary-gluing, def:rcl-gluing-over-an-open-cover, thm:rcl-cover-gluing}
-Item (1) is Theorem~\ref{thm:rcl-binary-gluing}, and item (2) is
-Definition~\ref{def:rcl-gluing-over-an-open-cover} and
-Theorem~\ref{thm:rcl-cover-gluing}.
-\end{proof}
-
-\begin{proof}[Proof of Theorem~\ref{thm:la-rcl-recursive}]
-\proves{thm:la-rcl-recursive}
-\uses{def:rcl-presentation, thm:rcl-recursive}
-This is Definition~\ref{def:rcl-presentation} and Theorem~\ref{thm:rcl-recursive}.
-\end{proof}
-
-\begin{proof}[Proof of Theorem~\ref{thm:la-rcl-cech}]
-\proves{thm:la-rcl-cech}
-\uses{def:rcl-admissible-cocycle, lem:rcl-admissibility-invariant, thm:rcl-complete-cech, prop:rcl-homogeneous, cor:rcl-homogeneous-computations}
-The bijection is Definition~\ref{def:rcl-admissible-cocycle},
-Lemma~\ref{lem:rcl-admissibility-invariant} and Theorem~\ref{thm:rcl-complete-cech};
-the homogeneous case is Proposition~\ref{prop:rcl-homogeneous} and
-Corollary~\ref{cor:rcl-homogeneous-computations}.
-\end{proof}
-
-\begin{proof}[Proof of Example~\ref{ex:la-rcl-doubled}]
-\proves{ex:la-rcl-doubled}
-\uses{ex:rcl-multiplicity, cor:rcl-doubled-complete, ex:rcl-descent-failure, ex:rcl-h1-overcount}
-Item (1) is Example~\ref{ex:rcl-multiplicity} and
-Corollary~\ref{cor:rcl-doubled-complete}, item (2) is
-Example~\ref{ex:rcl-descent-failure}, and item (3) is
-Example~\ref{ex:rcl-h1-overcount}.
-\end{proof}
-
-\begin{proof}[Proof of Proposition~\ref{prop:la-rcl-convergent}]
-\proves{prop:la-rcl-convergent}
-\uses{prop:rcl-convergent-moduli, prop:rcl-convergent-structure, prop:rcl-ranks-convergent}
-Items (1)--(3) are Propositions~\ref{prop:rcl-convergent-moduli},
-\ref{prop:rcl-convergent-structure} and~\ref{prop:rcl-ranks-convergent}.
-\end{proof}

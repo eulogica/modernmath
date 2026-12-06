@@ -6,9 +6,13 @@ This section reproduces, from the preprint of LogicArtificialis
 proofs of the results stated in [](#sec-derivation-automorphism-length). The text is that of the
 preprint, with British spelling: its sections appear as subsections, its
 macros are expanded and its labels renamed, and its introduction, which
-contains no statements, is left out. The preprint has not been refereed. The
-last subsection derives the statements of [](#sec-derivation-automorphism-length) from those of the
-preprint.
+contains no statements, is left out. The preprint has not been refereed. Each result of [](#sec-derivation-automorphism-length) is proved under its statement there, from those of the preprint.
+Where the encyclopaedia requires every statement to be self-contained and every
+result to be proved or sourced, the text is amended: the sources of {prf:ref}`lem-dal-complexity-class`, {prf:ref}`lem-dal-perturbation`
+and {prf:ref}`lem-dal-inner-inner` and {prf:ref}`thm-dal-lupini-complexity`, {prf:ref}`thm-dal-shani`, {prf:ref}`thm-dal-aep` and {prf:ref}`thm-dal-outer-unital`, which the preprint names in its text,
+are named in their headers; {prf:ref}`def-dal-phantom-metrics` and {prf:ref}`def-dal-derivable-reduction` set out a construction and a
+terminology of the text, and {prf:ref}`def-dal-ape-sequence` recalls the conditions on its sequences; and
+{prf:ref}`thm-dal-main` and {prf:ref}`cor-dal-primitive-small-derivations` receive proofs, marked as added.
 
 (sec-dal-phantom)=
 ## Phantom spaces
@@ -168,7 +172,7 @@ at a lower fractional index, since membership in a union of two pointclasses
 is membership in one of them. Applying it separately to the
 assigned pointclasses $\Gamma_\beta$ gives the following threshold form.
 
-:::{prf:lemma}
+:::{prf:lemma} Amended Theorem 3.3 and Corollary 1 of {cite}`LupiniErratum2026`
 :label: lem-dal-complexity-class
 
 Suppose that $G$ is a Polish group, and $H$ is
@@ -266,7 +270,7 @@ Amended Theorem 6.1 of {cite}`LupiniErratum2026` that the phantom
 length of $G/N$ completely determines the Borel length of $\left\{ \ast
 \right\} $ in $G/N$. Thus, in all cases:
 
-:::{prf:theorem}
+:::{prf:theorem} Amended Theorem 6.1 of {cite}`LupiniErratum2026`
 :label: thm-dal-lupini-complexity
 
 Let $G/N$ be a homogeneous space with a
@@ -535,7 +539,7 @@ We recall the statement of Shani's Dichotomy Theorem for the relation $
 E_{0}^{\mathbb{N}}$ on $\left( 2^{\mathbb{N}}\right) ^{\mathbb{N}}$ (
 Theorem 1.1 of {cite}`Shani2024`).
 
-:::{prf:theorem} Shani
+:::{prf:theorem} Shani, Theorem 1.1 of {cite}`Shani2024`
 :label: thm-dal-shani
 
 Let $F$ be an analytic equivalence relation on a Polish
@@ -754,6 +758,14 @@ phantom subgroups and equip it with its projective-limit topology. These facts u
 the canonical construction in Theorem 2.1 and Lemma 2.3 of {cite}`Solecki1999`,
 as recalled in Section 4 of {cite}`LupiniJEMS2026`; they do not
 use the complexity collapses corrected by the erratum.
+
+:::{prf:definition}
+:label: def-dal-phantom-metrics
+
+Let $G/N$ be a group with a TSI Polish cover, as witnessed by metrics
+$\varrho_{\infty }$ and $\varrho_{0}$, let $\varrho_0$ also denote the restriction of
+$\varrho_0$ to $G_0=\overline N^{\,G}$, and write
+$\mathrm{Ph}^{\alpha }\left( G/N\right) =G_{\alpha }/N$ for $\alpha <\omega _{1}$.
 We define recursively two-sided invariant metrics $\varrho_{\alpha }$ on $G_{\alpha }$ for $\alpha
 <\omega _{1}$ by setting
 
@@ -766,22 +778,24 @@ there exists a sequence $\left( w_{n}\right) $ in $N$ such that:
 
 - $\varrho_{\infty }\left( w_{n},1\right) \leq r$ for every $n\in \mathbb{N}$,
   and
-- $\lim_{k}\ \varrho_{\alpha }\left( w_{k},x\right) =0$.
+- $\lim_{k}\ \varrho_{\alpha }\left( w_{k},x\right) =0$,
 
-The set $R_{\alpha }\left( x\right) $ is upward closed, so that $\varrho_{\alpha
-+1}\left( x,1\right) \leq r$ whenever $r\in R_{\alpha }\left( x\right) $,
-and $r\in R_{\alpha }\left( x\right) $ for every $r>\varrho_{\alpha +1}\left(
-x,1\right) $. (We do *not* claim that $R_{\alpha }\left( x\right) $
-contains its infimum, and we will only use the two implications just stated.)
-
-For $\lambda $ a limit ordinal, define
+and, for $\lambda $ a limit ordinal,
 
 $$
 \varrho_{\lambda }=\sum_{n\in \mathbb{N}}2^{-n-1}\varrho_{\lambda _{n}}\text{,}
 $$
 
 where $\left( \lambda _{n}\right) $ is an increasing sequence of successor
-ordinals that is cofinal in $\lambda $. The weights are normalised so that $
+ordinals that is cofinal in $\lambda $.
+:::
+
+The set $R_{\alpha }\left( x\right) $ is upward closed, so that $\varrho_{\alpha
++1}\left( x,1\right) \leq r$ whenever $r\in R_{\alpha }\left( x\right) $,
+and $r\in R_{\alpha }\left( x\right) $ for every $r>\varrho_{\alpha +1}\left(
+x,1\right) $. (We do *not* claim that $R_{\alpha }\left( x\right) $
+contains its infimum, and we will only use the two implications just stated.)
+At a limit ordinal the weights are normalised so that $
 \sum_{n\in \mathbb{N}}2^{-n-1}=1$, whence $\varrho_{\lambda }\leq \varrho_{\infty }\leq
 1 $ on $N$, as required by {prf:ref}`def-dal-tsi`.
 
@@ -791,7 +805,7 @@ ordinals that is cofinal in $\lambda $. The weights are normalised so that $
 Let $G/N$ be a group with a TSI Polish cover, as
 witnessed by metrics $\varrho_{\infty }$ and $\varrho_{0}$. Set $\mathrm{Ph}^{\alpha
 }\left( G/N\right) =G_{\alpha }/N$ and define metrics $\varrho_{\alpha }$ for $
-\alpha <\omega _{1}$ as above. Then $\mathrm{Ph}^{\alpha }\left( G/N\right) $
+\alpha <\omega _{1}$ as in {prf:ref}`def-dal-phantom-metrics`. Then $\mathrm{Ph}^{\alpha }\left( G/N\right) $
 is a *normal* subgroup of $G/N$. The metric $\varrho_\alpha$ is
 compatible and complete, $\varrho_0\leq \varrho_\alpha\leq1$ on $G_\alpha$,
 and $\varrho_\alpha\leq \varrho_\infty$ on $N$.
@@ -2682,6 +2696,14 @@ form $\mathrm{ad}\left( a\right) $ for some $a\in iM\left( A\right) _{
 \mathrm{sa}}$ if and only if $\exp\left( \delta \right) $ is inner.
 :::
 
+:::{prf:proof}
+
+(Added for the encyclopaedia.) Since $A$ is primitive, it has a faithful
+irreducible representation on a Hilbert space $H$, which is nondegenerate.
+By the bicommutant theorem, the $w^{\ast }$-closure $M$ of $A\subseteq B(H)$ is
+$B(H)$, whose centre $\mathbb{C}1$ is contained in $M(A)$. Thus {prf:ref}`prop-dal-derivation-automorphism` applies.
+:::
+
 From Theorem 5.3 and Corollary 5.5 of {cite}`KadisonLanceRingrose1967` one has
 the following:
 
@@ -3025,7 +3047,7 @@ criterion applies; one may then replace $z$ by its real part.
 A major result in the study of derivations is the result from Theorem 1 of {cite}`Elliott1977` and Theorem 3.9 of {cite}`AkemannPedersen1979` characterizing C*-algebras with
 only inner derivations.
 
-:::{prf:theorem} Akemann–Elliott–Pedersen
+:::{prf:theorem} Akemann–Elliott–Pedersen, Theorem 1 of {cite}`Elliott1977` and Theorem 3.9 of {cite}`AkemannPedersen1979`
 :label: thm-dal-aep
 
 Let $A$ be a separable C*-algebra. The following
@@ -3061,13 +3083,18 @@ automorphism of $A$ is derivable if it is of the form $\exp \left( \delta
 
 We do not know whether the set of derivable automorphisms is Borel in $
 \mathrm{Aut}(A)$, and we do not need to know.
-Accordingly, when we say that an equivalence relation is Borel reducible to
-unitary equivalence of derivable automorphisms, we mean that there is a
-Borel map into the Polish space $\mathrm{Aut}(A)$, endowed with the topology
-of pointwise convergence, whose range consists of derivable automorphisms
-and which is a reduction to unitary equivalence. Thus, this terminology does
-not presuppose a standard Borel structure on the set of all derivable
-automorphisms.
+Accordingly, we adopt the following terminology, which does not presuppose a
+standard Borel structure on the set of all derivable automorphisms.
+
+:::{prf:definition}
+:label: def-dal-derivable-reduction
+
+Let $A$ be a separable C*-algebra. An equivalence relation is *Borel
+reducible to unitary equivalence of derivable automorphisms* of $A$ if there
+is a Borel map from its domain into the Polish space $\mathrm{Aut}(A)$,
+endowed with the topology of pointwise convergence, whose range consists of
+derivable automorphisms and which is a reduction to unitary equivalence.
+:::
 
 :::{prf:theorem}
 :label: thm-dal-main
@@ -3096,7 +3123,7 @@ characterizing the separable unital C*-algebras $A$ of automorphism length $
 consequence of Theorem 0.8 of {cite}`RaeburnRosenberg1988`, Theorem 1.2 of {cite}`Lupini2014`, and Theorem 6.3.1 of {cite}`Gao2009`; see
 also Theorem 3.1 of {cite}`Phillips1987`.
 
-:::{prf:theorem}
+:::{prf:theorem} Theorem 0.8 of {cite}`RaeburnRosenberg1988`, Theorem 1.2 of {cite}`Lupini2014` and Theorem 6.3.1 of {cite}`Gao2009`
 :label: thm-dal-outer-unital
 
 Let $A$ be a separable unital C*-algebra. The
@@ -3361,8 +3388,15 @@ $$
 
 Let $A$ be a separable C*-algebra, and $
 \boldsymbol{a}=\left( a_{n}\right) $ be a dense sequence in $\mathrm{
-Ball}(A)$. A sequence $\boldsymbol{x}=\left( x_{n}\right) $ as above is an
-APE sequence for $\boldsymbol{a}$ if for every uncountable well-separated $
+Ball}(A)$. Let $\boldsymbol{x}=\left( x_{n}\right) $ be a sequence of pairwise
+orthogonal positive contractions of $A$ such that
+$\left\Vert \left[ x_{n},a_{i}\right] \right\Vert \leq 2^{-n}$ for every
+$n\in \mathbb{N}$ and $i\leq n$, and, for $\boldsymbol{t}\in \left( 0,1\right) ^{\mathbb{N}}$,
+let $\alpha _{\boldsymbol{t}}=\exp \left( \mathrm{ad}(ix_{\boldsymbol{t}})\right) $,
+where $x_{\boldsymbol{t}}\in A^{\ast \ast }$ is the sum of the series
+$\sum_{n}t_{n}x_{n}$ in the strong operator topology. Then $\boldsymbol{x}$ is an
+APE sequence for $\boldsymbol{a}$ if for every uncountable well-separated (that is,
+$\theta $-separated in the supremum norm for some $\theta >0$) $
 Y\subseteq \left( 0,1\right) ^{\mathbb{N}}$ there exist $\boldsymbol{s},
 \boldsymbol{t}\in Y$ such that $\alpha _{\boldsymbol{t}}$ and $\alpha _{
 \boldsymbol{s}}$ are not unitarily equivalent.
@@ -3418,8 +3452,8 @@ the following conditions:
    many binary sequences is Borel reducible to $E_{\mathrm{aut}}$, that is, to
    the relation of multiplier equivalence of (contractive) *-derivations of $A$,
    and to $E_{\mathrm{Aut}}$, and hence also to the relation of unitary
-   equivalence of derivable automorphisms of $A$ in the sense specified before
-   {prf:ref}`thm-dal-main`.
+   equivalence of derivable automorphisms of $A$ in the sense of
+   {prf:ref}`def-dal-derivable-reduction`.
 
 Then (1)$\Rightarrow $(2)$\Rightarrow $(3).
 :::
@@ -3471,8 +3505,8 @@ N}}$ to multiplier equivalence of contractive *-derivations. Composing the
 second with the exponential map produces a Borel function into $\mathrm{Aut}
 (A)$ whose range is contained in $\exp \left( 2\mathrm{Ball}\left( 
 \mathrm{aut}(A)\right) \right) $. It is a Borel reduction of $E_{0}^{\mathbb{
-N}}$ to unitary equivalence of derivable automorphisms in the sense
-specified before {prf:ref}`thm-dal-main`.
+N}}$ to unitary equivalence of derivable automorphisms in the sense of
+{prf:ref}`def-dal-derivable-reduction`.
 :::
 
 (sec-dal-the-primitive-case)=
@@ -3782,7 +3816,7 @@ source results, with the uniform estimate required by {prf:ref}`def-dal-ape`, ar
 With the caveat from {prf:ref}`rem-dal-ape`, the following perturbation
 lemma is obtained in Lemma 4.10 of {cite}`Lupini2014`.
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 4.10 of {cite}`Lupini2014`
 :label: lem-dal-perturbation
 
 For every $\varepsilon >0$ there exists $\kappa >0$
@@ -4367,8 +4401,8 @@ assertions are equivalent:
    equivalence of (contractive) *-derivations of $A$;
 7. the relation $E_{0}^{\mathbb{N}}$ is Borel reducible to the coded
    relation $E_{\mathrm{Aut}}$ on $2\mathrm{Ball}(\mathrm{aut}(A))$,
-   and hence to unitary equivalence of derivable automorphisms in the sense
-   specified before {prf:ref}`thm-dal-main`.
+   and hence to unitary equivalence of derivable automorphisms in the sense of
+   {prf:ref}`def-dal-derivable-reduction`.
 
 :::
 
@@ -4444,6 +4478,20 @@ then $E_{\mathrm{Aut}}$ has at least two classes, so there are $\delta
 least one of the derivable automorphisms $\exp (\delta )$, $\exp (\delta
 ^{\prime })$ is outer. Finally (2)$\Rightarrow $(1) is immediate, since an
 outer derivable automorphism $\exp (\delta )$ has $\delta $ outer.
+:::
+
+:::{prf:proof}
+
+*Proof of {prf:ref}`thm-dal-main`.* (Added for the encyclopaedia: the preprint obtains {prf:ref}`thm-dal-main` from {prf:ref}`thm-dal-main-long`
+without writing out the deduction.) If $A$ has an outer derivation, the
+implications (1)$\Rightarrow $(6) and (1)$\Rightarrow $(7) of {prf:ref}`thm-dal-main-long` give
+Borel reductions of $E_{0}^{\mathbb{N}}$ to both relations. Otherwise
+every *-derivation of $A$ is multiplier equivalent to $0$, so that multiplier
+equivalence of (contractive) *-derivations of $A$ has a single class; and,
+by (2)$\Rightarrow $(1) of {prf:ref}`thm-dal-main-long`, every derivable automorphism of $A$ is
+inner, so that any two of them are unitarily equivalent, and unitary
+equivalence of derivable automorphisms of $A$ has a single class as well.
+In this case, therefore, $E$ is trivial.
 :::
 
 (sec-dal-comparison)=
@@ -4527,7 +4575,7 @@ canonical metrics from {prf:ref}`lem-dal-metric` by $\varrho_{\xi }^{\mathrm{Ph}
 Adopt the notation from {prf:ref}`prop-dal-local-comparison`. The
 following lemma is the content of Theorem 4.3 of {cite}`KadisonLanceRingrose1967`.
 
-:::{prf:lemma}
+:::{prf:lemma} Theorem 4.3 of {cite}`KadisonLanceRingrose1967`
 :label: lem-dal-inner-inner
 
 Let $A$ be a separable unital C*-algebra. If $
@@ -6593,44 +6641,4 @@ closed exponential chart of {prf:ref}`lem-dal-closed-hull-chart`
 by itself does not show that an inner automorphism in the chart
 has inner principal logarithm. The argument uses only a small
 relative logarithm in the scalar model.
-:::
-
-(sec-dal-encyclopaedia-proofs)=
-## Proofs of statements in [](#sec-derivation-automorphism-length)
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-la-der-dichotomy`.* This is {prf:ref}`thm-dal-main`, proved through
-{prf:ref}`thm-dal-main-long`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-la-der-continuous-trace`.* This is {prf:ref}`thm-dal-outer-unital`, with the references given before
-its statement.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-la-der-unital`.* This is {prf:ref}`thm-dal-main-unital`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`cor-la-der-excluded-values`.* This is {prf:ref}`cor-dal-automorphism-length`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`prop-la-der-stagewise`.* This is {prf:ref}`prop-dal-from-automorphisms-to-derivations`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-la-der-equality`.* This is {prf:ref}`thm-dal-equality`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`cor-la-der-thresholds`.* This is {prf:ref}`cor-dal-length-thresholds`.
 :::
