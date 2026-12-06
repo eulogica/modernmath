@@ -128,5 +128,9 @@ bijection between $\operatorname{Prim}(A\rtimes_\alpha G)$ and the quasi-orbits
 of the action on $\operatorname{Prim}(A)$; in particular, if $G$ acts freely
 and every orbit is dense, $A\rtimes_\alpha G$ is simple
 (II.10.6.1 and II.10.6.2 of {cite}`Blackadar2006`). Blackadar attributes the
-theorem to Green (II.10.6.2 of {cite}`Blackadar2006`).
+theorem to Green (II.10.6.2 of {cite}`Blackadar2006`). Green proved, for separable
+systems in which $G$ acts freely on $\operatorname{Prim}(A)$ and is discrete
+and amenable, that inducing is a homeomorphism from the space of quasi-orbits
+onto $\operatorname{Prim}(A\rtimes_\alpha G)$, and proved the same under other
+hypotheses, for twisted crossed products (Theorem 24 of {cite}`Green1978`).
 :::

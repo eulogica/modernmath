@@ -22,7 +22,9 @@ $A$, the closed hereditary cones in $A_+$ and the closed left ideals of $A$
 closed left ideal corresponding to a hereditary C*-subalgebra $B$ is
 $AB=\{ab:a\in A,\,b\in B\}=\{x\in A:x^*x\in B\}$
 (II.5.3.2(iii) of {cite}`Blackadar2006`). Pedersen traces these correspondences to
-Effros (1.5.12 of {cite}`Pedersen2018`).
+Effros (1.5.12 of {cite}`Pedersen2018`), who proved that $L\mapsto L\cap A_+$ is a
+bijection between the closed left ideals of $A$ and its closed hereditary cones,
+which he calls order ideals (Theorem 2.4 of {cite}`Effros1963`).
 :::
 
 :::{prf:proposition}

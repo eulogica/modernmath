@@ -152,8 +152,9 @@ operators on $H$, $\mathcal{K}$ for the compact operators on $\ell^2$, $M_n$
 for the $n\times n$ complex matrices, $\sigma(a)$ for the spectrum and $r(a)$
 for the spectral radius of $a$, and $\widetilde{A}$ for the unitisation of a
 C\*-algebra $A$ without unit (and for $A$ itself if $A$ is unital). Blackadar's
-{cite}`Blackadar2006` and Pedersen's {cite}`Pedersen2018` books are cited by their
-numbered paragraphs, and Dixmier's book on von Neumann algebras
+{cite}`Blackadar2006` and Pedersen's {cite}`Pedersen2018` books, and Dixmier's
+book on C\*-algebras {cite}`Dixmier1977`, are cited by their numbered paragraphs,
+and Dixmier's book on von Neumann algebras
 {cite}`Dixmier1981` by part, chapter and section, so that III.1.2 is Part III,
 Chapter 1, Section 2.
 
