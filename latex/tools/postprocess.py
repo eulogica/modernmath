@@ -1271,7 +1271,8 @@ def main():
     illustrated = {}
     links_src = site_map.read(ROOT)
     # The source file of each statement, for the link to its place in the dependency
-    # graph of its area (latex/tools/depgraph.py).
+    # graph of its area (latex/tools/depgraph.py); each also links to its place in the
+    # atlas (latex/tools/atlas.py).
     file_of = {s["label"]: s["file"] for s in links_src["statements"]}
     for f in links_src["figures"]:
         for target in f["illustrates"]:
