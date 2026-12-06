@@ -47,7 +47,13 @@ statement with what it rests on, together with the results of other works
 that it cites with a precise locator; selecting a result shows its statement,
 its proof and its proof tree. The
 [proof trees of the main results](https://modernmath.com/proof-tree/main/),
-the theorems that no other statement uses, are collected on one page. The map
+the theorems that no other statement uses, are collected on one page. The
+[dependency graph of each area](https://modernmath.com/depgraph/) draws its
+statements in layers, each above what it rests on, with the links implied by
+others removed: one view shows the entries of the area, one an entry, and one
+the statements that a statement rests on or that rest on it. Each entry shows
+its own graph, folded under its title, and each statement links to its place
+in the graph. The map
 below shows the areas of ModernMath, with the sub-areas of each and the areas
 it rests on; selecting an area shows its entries by sub-area, with the entries
 each one rests on, and selecting a sub-area shows a map of its results.

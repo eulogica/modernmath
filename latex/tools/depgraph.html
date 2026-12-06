@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>%%TITLE%%</title>
+<script src="https://cdn.jsdelivr.net/npm/@dagrejs/dagre@1.1.4/dist/dagre.min.js"></script>
+<style>
+  :root { --ink:#24303b; --soft:#5f6a75; --rule:#d6dbe0; --bg:#fbfbfa; --panel:#ffffff;
+          --pub:#d7ecd0; --pub-e:#5a9a45; --pre:#fae0c8; --pre-e:#c4661f; --cert:#8fd07e; --cert-e:#2f7d1f;
+          --def:#e4e9f1; --def-e:#6c7f99; --rem:#ffffff; --rem-e:#9aa4ad; --grp:#eef0f2; --grp-e:#8a949d;
+          --edge:#4a5561; --hi:#2f63b8; --hi2:#c4661f; --fade:.18; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#dde3e8; --soft:#a6b0b9; --rule:#36404a; --bg:#161a1f; --panel:#1d2228;
+            --pub:#24402a; --pub-e:#7cc06a; --pre:#4a3020; --pre-e:#f0a060; --cert:#2f6a2a; --cert-e:#9be08a;
+            --def:#26303d; --def-e:#8ea2bf; --rem:#1d2228; --rem-e:#6e7882; --grp:#262c33; --grp-e:#7d8790;
+            --edge:#aab4be; --hi:#7fa8ea; --hi2:#f0a060; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); }
+  header { padding:.7rem 1rem .4rem; border-bottom:1px solid var(--rule); }
+  h1 { font-size:1.15rem; margin:0 0 .15rem; font-weight:600; }
+  .sub { color:var(--soft); font-size:.86rem; }
+  .bar { display:flex; flex-wrap:wrap; gap:.4rem .9rem; align-items:center; padding:.5rem 1rem; border-bottom:1px solid var(--rule); }
+  .crumbs button { border:none; background:none; color:var(--hi); cursor:pointer; padding:0; font:inherit; }
+  .crumbs span.sep { color:var(--soft); margin:0 .3rem; }
+  .crumbs .here { font-weight:600; }
+  label { color:var(--soft); cursor:pointer; white-space:nowrap; }
+  input[type=search] { font:inherit; padding:.2rem .45rem; border:1px solid var(--rule); border-radius:5px; background:var(--panel); color:var(--ink); width:15rem; }
+  select, button.b { font:inherit; color:var(--ink); background:var(--panel); border:1px solid var(--rule); border-radius:5px; padding:.15rem .5rem; cursor:pointer; }
+  main { display:grid; grid-template-columns: 1fr 22rem; height: calc(100vh - 8.8rem); min-height: 480px; }
+  #wrap { position:relative; overflow:hidden; }
+  svg#g { width:100%; height:100%; display:block; cursor:grab; user-select:none; }
+  svg#g.dragging { cursor:grabbing; }
+  aside { border-left:1px solid var(--rule); background:var(--panel); overflow:auto; padding:.8rem 1rem 1.5rem; }
+  aside h2 { font-size:1rem; margin:.1rem 0 .3rem; }
+  aside h3 { font-size:.8rem; text-transform:uppercase; letter-spacing:.04em; color:var(--soft); margin:1rem 0 .3rem; }
+  aside ul { list-style:none; padding:0; margin:0; }
+  aside li { margin:.12rem 0; }
+  aside a, aside button.lk { color:var(--hi); text-decoration:none; background:none; border:none; padding:0; font:inherit; cursor:pointer; text-align:left; }
+  .pill { display:inline-block; font-size:.75rem; padding:.05rem .45rem; border-radius:999px; border:1px solid var(--rule); margin-right:.3rem; }
+  .legend { display:flex; flex-wrap:wrap; gap:.3rem .8rem; font-size:.8rem; color:var(--soft); margin-top:.4rem; }
+  .sw { display:inline-block; width:.9rem; height:.7rem; border-radius:3px; vertical-align:-1px; margin-right:.25rem; border:1.5px solid; }
+  .note { color:var(--soft); font-size:.85rem; }
+  #matches button { display:block; margin:.15rem 0; }
+  g.node { cursor:pointer; }
+  g.node text { font-size:12px; fill:var(--ink); pointer-events:none; }
+  g.node text.small { font-size:10.5px; fill:var(--soft); }
+  .zoom { position:absolute; right:.6rem; bottom:.6rem; display:flex; gap:.3rem; }
+  /* Embedded in an entry page (?embed): the graph and the bar only. */
+  body.embed header, body.embed aside, body.embed #q { display:none; }
+  body.embed { display:flex; flex-direction:column; height:100vh; }
+  body.embed main { grid-template-columns: 1fr; flex:1; height:auto; min-height:0; }
+  body.embed .bar { padding:.35rem .6rem; font-size:.85rem; }
+  #full { display:none; margin-left:auto; color:var(--hi); }
+  body.embed #full { display:inline; }
+  @media (max-width: 900px) { main { grid-template-columns: 1fr; height:auto; } #wrap { height:70vh; } aside { border-left:none; border-top:1px solid var(--rule); } }
+</style>
+</head>
+<body>
+<header>
+  <div class="sub"><a href="../../">ModernMath</a> · <a href="../">all areas</a> · <a id="intro" href="#">introduction of the area</a><span id="vaults"></span></div>
+  <h1>Dependency graph: <span id="area"></span></h1>
+  <div class="sub" id="source"></div>
+</header>
+<div class="bar">
+  <div class="crumbs" id="crumbs"></div>
+  <input type="search" id="q" placeholder="Find a statement: number, label or name" aria-label="Find a statement">
+  <label><input type="checkbox" id="defs"> definitions</label>
+  <label><input type="checkbox" id="rems"> remarks and examples</label>
+  <label id="pewrap"><input type="checkbox" id="proofsent"> Proofs entries</label>
+  <label><input type="checkbox" id="implied"> implied links</label>
+  <label id="dirwrap">show <select id="dir"><option value="down">what it rests on</option><option value="up">what rests on it</option><option value="both">both</option></select></label>
+  <a id="full" href="#" target="_top">open the full graph</a>
+  <label id="depthwrap">depth <select id="depth"><option value="0">all</option><option value="1">1</option><option value="2" selected>2</option><option value="3">3</option></select></label>
+</div>
+<main>
+  <div id="wrap">
+    <svg id="g" role="img" aria-label="Dependency graph"></svg>
+    <div class="zoom"><button class="b" id="fit" type="button">Fit</button><button class="b" id="zin" type="button">+</button><button class="b" id="zout" type="button">−</button></div>
+  </div>
+  <aside id="side"></aside>
+</main>
+<script>
+const DATA = %%DATA%%;
+const NS = "http://www.w3.org/2000/svg";
+const KABBR = {theorem:"Thm", proposition:"Prop", corollary:"Cor", lemma:"Lem", definition:"Def", remark:"Rem", example:"Ex", conjecture:"Conj"};
+const KNAME = {theorem:"Theorem", proposition:"Proposition", corollary:"Corollary", lemma:"Lemma", definition:"Definition", remark:"Remark", example:"Example", conjecture:"Conjecture"};
+const FLAG = {published:"published (light green)", preprint:"only in preprints (orange)", certified:"certified by a proof assistant (full green)"};
+const node = Object.fromEntries(DATA.nodes.map(n => [n.id, n]));
+const entry = Object.fromEntries(DATA.entries.map(e => [e.n, e]));
+const pred = {}, succ = {}, rawKind = {};
+for (const [u, v, k] of DATA.edges) {
+  (pred[v] ||= []).push(u); (succ[u] ||= []).push(v);
+  const key = u + "\u0000" + v; if (rawKind[key] !== "s") rawKind[key] = k;
+}
+const $ = (id) => document.getElementById(id);
+const css = (name) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+$("area").textContent = DATA.area;
+$("intro").href = DATA.intro;
+$("vaults").innerHTML = (DATA.vault ? ` · <a href="${DATA.vault}">Obsidian vault of the area</a>` : "") +
+  (DATA.vaultAll ? ` · <a href="${DATA.vaultAll}">of the whole encyclopaedia</a>` : "");
+$("source").innerHTML = `Built on every change from the <code>\\uses</code> lists of the LaTeX sources, at commit <code>${DATA.commit}</code>: ` +
+  `${DATA.nodes.length} statements in ${DATA.entries.length} entries, ${DATA.edges.length} declared links, ` +
+  `${DATA.reduced.length} after removing the links implied by others. Arrows point from a statement to the statements that use it.`;
+
+const EMBED = new URLSearchParams(location.search).has("embed");
+if (EMBED) document.body.classList.add("embed");
+// The view is kept in the address: #entry=<entry> (its source file, as
+// 46-functional-analysis/02-baire-principles, or its number) or #s=<label>, so
+// that a view can be linked to and the back button works.
+function fromHash() {
+  const p = new URLSearchParams(location.hash.slice(1));
+  const s = p.get("s");
+  if (s && node[s]) return { view: "focus", entry: node[s].entry, focus: s };
+  const e = p.get("entry");
+  const en = e && DATA.entries.find(x => x.stem === e || String(x.n) === e);
+  if (en) return { view: "entry", entry: en.n, focus: null };
+  return { view: "overview", entry: null, focus: null };
+}
+function toHash() {
+  const h = state.view === "focus" ? "#s=" + state.focus
+    : state.view === "entry" ? "#entry=" + entry[state.entry].stem : "";
+  if (h !== location.hash) history.replaceState(null, "", h || location.pathname + location.search);
+  $("full").href = location.pathname + h;
+}
+let state = fromHash();
+let transform = { x: 0, y: 0, k: 1 }, bbox = null;
+
+function shownKind(k) {
+  if (k === "definition") return $("defs").checked;
+  if (k === "remark" || k === "example") return $("rems").checked;
+  return true;
+}
+function kept(id, always) { return id === always || shownKind(node[id].kind); }
+
+// Links between kept statements, passing through hidden ones; then remove implied links.
+function induced(keep) {
+  const out = new Map();
+  for (const v of keep) {
+    const seen = new Set(), stack = [...(pred[v] || [])];
+    while (stack.length) {
+      const u = stack.pop();
+      if (seen.has(u) || u === v) continue;
+      seen.add(u);
+      if (keep.has(u)) {
+        const key = u + "\u0000" + v;
+        out.set(key, [u, v, rawKind[key] || "i"]);
+      } else stack.push(...(pred[u] || []));
+    }
+  }
+  return [...out.values()];
+}
+function reduce(edges) {
+  if ($("implied").checked) return edges;
+  const s = {};
+  for (const [u, v] of edges) (s[u] ||= []).push(v);
+  const reaches = (a, b, skip) => {
+    const seen = new Set([a]), st = [a];
+    while (st.length) {
+      const x = st.pop();
+      for (const y of s[x] || []) {
+        if (x === a && y === skip) continue;
+        if (y === b) return true;
+        if (!seen.has(y)) { seen.add(y); st.push(y); }
+      }
+    }
+    return false;
+  };
+  return edges.filter(([u, v]) => !reaches(u, v, v));
+}
+function closure(start, map, depth) {
+  const lev = new Map([[start, 0]]), q = [start];
+  while (q.length) {
+    const x = q.shift(), d = lev.get(x);
+    if (depth && d >= depth) continue;
+    for (const y of map[x] || []) if (!lev.has(y)) { lev.set(y, d + 1); q.push(y); }
+  }
+  return lev;
+}
+
+// ---------- building the three views ----------
+function nodeBox(n) {
+  const label = `${KABBR[n.kind] || n.kind} ${n.num}`;
+  const raw = n.title || n.id.replace(/^[a-z]+:/, "");
+  const title = raw.length > 22 ? raw.slice(0, 21) + "…" : raw;
+  return { id: n.id, type: "stmt", l1: label, l2: title, w: Math.max(84, 6.4 * Math.max(label.length, title.length) + 16), h: 38 };
+}
+function wrap(t, n) {
+  if (t.length <= n) return [t, ""];
+  let i = t.lastIndexOf(" ", n); if (i < 10) i = n;
+  const a = t.slice(0, i), r = t.slice(i).trim();
+  return [a, r.length > n ? r.slice(0, n - 1) + "…" : r];
+}
+function overview() {
+  const nodes = [], edges = [];
+  const showE = (e) => $("proofsent").checked || !e.proofs;
+  for (const e of DATA.entries) if (showE(e)) {
+    const [a, b] = wrap(`§${e.n} ${e.title}`, 26);
+    nodes.push({ id: "E" + e.n, type: "entry", l1: a, l2: b, w: 182, h: 40, proofs: e.proofs });
+  }
+  const shown = new Set(nodes.map(n => n.id));
+  const list = $("implied").checked ? allEntryEdges() : DATA.entryEdges;
+  for (const [a, b, c] of list) if (shown.has("E" + a) && shown.has("E" + b)) edges.push(["E" + a, "E" + b, "s", c]);
+  return { nodes, edges, rank: "BT" };
+}
+function allEntryEdges() {
+  const c = {};
+  for (const [u, v] of DATA.edges) { const a = node[u].entry, b = node[v].entry; if (a !== b) { const k = a + "," + b; c[k] = (c[k] || 0) + 1; } }
+  return Object.entries(c).map(([k, n]) => { const [a, b] = k.split(",").map(Number); return [a, b, n]; });
+}
+function entryView(en) {
+  const keep = new Set(DATA.nodes.filter(n => n.entry === en && shownKind(n.kind)).map(n => n.id));
+  const nodes = [...keep].map(id => nodeBox(node[id]));
+  const edges = reduce(induced(keep)).map(e => [...e]);
+  // Inputs from other entries of the area and from other areas, grouped.
+  const inp = {}, outp = {};
+  for (const id of keep) {
+    for (const u of pred[id] || []) { const e = node[u].entry; if (e !== en) (inp["E" + e] ||= new Set()).add(id); }
+    for (const x of node[id].ext) (inp["A" + x.area] ||= new Set()).add(id);
+    for (const w of succ[id] || []) { const e = node[w].entry; if (e !== en) (outp["U" + e] ||= new Set()).add(id); }
+  }
+  for (const [g, ids] of Object.entries(inp)) {
+    const isE = g[0] === "E", e = isE ? entry[+g.slice(1)] : null;
+    const l1 = isE ? `§${e.n} ${e.title.length > 28 ? e.title.slice(0, 27) + "…" : e.title}` : g.slice(1);
+    nodes.push({ id: g, type: isE ? "group" : "area", l1, l2: isE ? "used by this entry" : "other area", w: 6.6 * l1.length + 26, h: 38 });
+    for (const id of ids) edges.push([g, id, "x"]);
+  }
+  for (const [g, ids] of Object.entries(outp)) {
+    const e = entry[+g.slice(1)];
+    const l1 = `§${e.n} ${e.title.length > 28 ? e.title.slice(0, 27) + "…" : e.title}`;
+    nodes.push({ id: g, type: "group", l1, l2: "uses this entry", w: 6.6 * l1.length + 26, h: 38 });
+    for (const id of ids) edges.push([id, g, "x"]);
+  }
+  return { nodes, edges, rank: "BT" };
+}
+function focusView(x) {
+  const depth = +$("depth").value, dir = $("dir").value;
+  const down = dir !== "up" ? closure(x, pred, depth) : new Map([[x, 0]]);
+  const up = dir !== "down" ? closure(x, succ, depth) : new Map([[x, 0]]);
+  const keep = new Set([...down.keys(), ...up.keys()].filter(id => kept(id, x)));
+  const nodes = [...keep].map(id => ({ ...nodeBox(node[id]), lev: id === x ? 0 : (down.has(id) ? -1 : 1) }));
+  let edges = induced(keep);
+  // Only links inside the cone below or the cone above, not across.
+  edges = edges.filter(([u, v]) => (down.has(u) && down.has(v)) || (up.has(u) && up.has(v)));
+  edges = reduce(edges).map(e => [...e]);
+  const areas = {};
+  for (const id of keep) if (down.has(id)) for (const e of node[id].ext) (areas["A" + e.area] ||= new Set()).add(id);
+  for (const [g, ids] of Object.entries(areas)) {
+    nodes.push({ id: g, type: "area", l1: g.slice(1), l2: "other area", w: 7 * g.length + 30, h: 40 });
+    for (const id of ids) edges.push([g, id, "x"]);
+  }
+  return { nodes, edges, rank: "BT", focus: x, down, up };
+}
+
+// ---------- drawing ----------
+function el(tag, attrs, parent) {
+  const e = document.createElementNS(NS, tag);
+  for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v);
+  if (parent) parent.appendChild(e);
+  return e;
+}
+function colours(n) {
+  if (n.type === "entry") return [n.proofs ? css("--rem") : css("--def"), css("--def-e"), 1.4];
+  if (n.type === "area" || n.type === "group") return [css("--grp"), css("--grp-e"), 1.1];
+  const s = node[n.id];
+  if (s.kind === "definition") return [css("--def"), css("--def-e"), 1.2];
+  if (s.kind === "remark" || s.kind === "example") return [css("--rem"), css("--rem-e"), 1.1];
+  if (s.flag === "certified") return [css("--cert"), css("--cert-e"), 1.4];
+  if (s.flag === "preprint") return [css("--pre"), css("--pre-e"), 1.4];
+  if (s.flag === "published") return [css("--pub"), css("--pub-e"), 1.4];
+  return [css("--rem"), css("--rem-e"), 1.1];
+}
+let current = null;
+function draw() {
+  const spec = state.view === "overview" ? overview() : state.view === "entry" ? entryView(state.entry) : focusView(state.focus);
+  current = spec;
+  const g = new dagre.graphlib.Graph({ multigraph: false });
+  g.setGraph({ rankdir: spec.rank, nodesep: 14, ranksep: state.view === "overview" ? 54 : 42, edgesep: 6, marginx: 20, marginy: 20, ranker: "network-simplex" });
+  g.setDefaultEdgeLabel(() => ({}));
+  for (const n of spec.nodes) g.setNode(n.id, { width: n.w, height: n.h, data: n });
+  for (const [u, v, k, c] of spec.edges) if (g.hasNode(u) && g.hasNode(v)) g.setEdge(u, v, { k, c });
+  dagre.layout(g);
+  const svg = $("g");
+  svg.textContent = "";
+  const defs = el("defs", {}, svg);
+  for (const [id, c] of [["ar", css("--edge")], ["arx", css("--grp-e")]]) {
+    const m = el("marker", { id, viewBox: "0 0 10 10", refX: 9, refY: 5, markerWidth: 6, markerHeight: 6, orient: "auto-start-reverse" }, defs);
+    el("path", { d: "M0,0 L10,5 L0,10 z", fill: c }, m);
+  }
+  const root = el("g", { id: "root" }, svg);
+  const maxC = Math.max(1, ...spec.edges.map(e => e[3] || 1));
+  for (const e of g.edges()) {
+    const ed = g.edge(e), pts = ed.points;
+    const d = "M" + pts.map(p => `${p.x.toFixed(1)},${p.y.toFixed(1)}`).join(" L");
+    const k = ed.k, c = ed.c || 1;
+    el("path", { d, fill: "none", stroke: k === "x" ? css("--grp-e") : css("--edge"),
+      "stroke-width": state.view === "overview" ? (1 + 2.5 * Math.log(c) / Math.log(maxC + 1)).toFixed(2) : 1.2,
+      "stroke-dasharray": k === "p" ? "5 4" : k === "i" ? "1.5 3" : k === "x" ? "2 3" : "none",
+      "marker-end": k === "x" ? "url(#arx)" : "url(#ar)", opacity: k === "x" ? .75 : .9,
+      "data-u": e.v, "data-v": e.w }, root).appendChild(el("title", {})).textContent =
+      state.view === "overview" ? `${c} link${c > 1 ? "s" : ""}` : k === "p" ? "used in the proof" : k === "i" ? "through hidden statements" : k === "s" ? "used in the statement" : "grouped";
+  }
+  for (const id of g.nodes()) {
+    const nd = g.node(id), n = nd.data;
+    const [fill, stroke, sw] = colours(n);
+    const grp = el("g", { class: "node", transform: `translate(${nd.x - nd.width / 2},${nd.y - nd.height / 2})`, tabindex: 0, "data-id": id }, root);
+    const isMain = n.type === "stmt" && node[id].main;
+    const isFocus = spec.focus === id;
+    el("rect", { width: nd.width, height: nd.height, rx: n.type === "stmt" ? 6 : 10, fill, stroke: isFocus ? css("--hi") : stroke, "stroke-width": isFocus ? 3 : isMain ? 2.4 : sw }, grp);
+    el("text", { x: nd.width / 2, y: 16, "text-anchor": "middle", "font-weight": isMain || n.type === "entry" ? 600 : 400 }, grp).textContent = n.l1;
+    if (n.type === "stmt") el("title", {}, grp).textContent = `${KNAME[node[id].kind]} ${node[id].num}${node[id].title ? ": " + node[id].title : ""} (${id})`;
+    if (n.type === "entry") { const e = entry[+id.slice(1)]; el("title", {}, grp).textContent = `§${e.n} ${e.title}: ${DATA.nodes.filter(m => m.entry === e.n).length} statements`; }
+    el("text", { x: nd.width / 2, y: 31, "text-anchor": "middle", class: "small" }, grp).textContent = n.l2;
+    grp.addEventListener("click", () => clickNode(n));
+    grp.addEventListener("keydown", (ev) => { if (ev.key === "Enter") clickNode(n); });
+    grp.addEventListener("mouseenter", () => hover(id, true));
+    grp.addEventListener("mouseleave", () => hover(id, false));
+  }
+  const gr = g.graph();
+  bbox = { w: gr.width || 100, h: gr.height || 100 };
+  fit();
+  crumbs();
+  side();
+  $("dirwrap").style.display = $("depthwrap").style.display = state.view === "focus" ? "" : "none";
+  $("pewrap").style.display = state.view === "overview" ? "" : "none";
+  toHash();
+}
+function hover(id, on) {
+  for (const p of document.querySelectorAll("#root path")) {
+    const rel = p.dataset.u === id || p.dataset.v === id;
+    p.setAttribute("stroke", on && rel ? css("--hi") : (p.getAttribute("marker-end") === "url(#arx)" ? css("--grp-e") : css("--edge")));
+    p.setAttribute("stroke-width", on && rel ? 2.4 : (state.view === "overview" ? p.getAttribute("stroke-width") : 1.2));
+  }
+}
+function clickNode(n) {
+  if (n.type === "entry" || n.type === "group") { state = { view: "entry", entry: +n.id.slice(1), focus: null }; draw(); }
+  else if (n.type === "stmt") { state = { view: "focus", entry: node[n.id].entry, focus: n.id }; draw(); }
+}
+function crumbs() {
+  const c = $("crumbs"); c.innerHTML = "";
+  const add = (txt, fn, here) => {
+    if (c.childNodes.length) { const s = document.createElement("span"); s.className = "sep"; s.textContent = "›"; c.appendChild(s); }
+    const b = document.createElement(here ? "span" : "button"); b.textContent = txt; if (here) b.className = "here"; else b.onclick = fn; c.appendChild(b);
+  };
+  add("Overview", () => { state = { view: "overview" }; draw(); }, state.view === "overview");
+  if (state.entry != null && state.view !== "overview") add(`§${state.entry}`, () => { state = { view: "entry", entry: state.entry }; draw(); }, state.view === "entry");
+  if (state.view === "focus") add(`${KABBR[node[state.focus].kind]} ${node[state.focus].num}`, null, true);
+}
+function byNum(ids) {
+  const key = (id) => node[id].num.split(".").map(Number);
+  return [...ids].sort((a, b) => { const x = key(a), y = key(b); return x[0] - y[0] || x[1] - y[1]; });
+}
+function link(id) {
+  const n = node[id];
+  return `<button class="lk" data-go="${id}">${KNAME[n.kind]} ${n.num}${n.title ? " (" + esc(n.title) + ")" : ""}</button>`;
+}
+function esc(s) { return String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+function legend() {
+  return `<div class="legend">
+    <span><span class="sw" style="background:var(--pub);border-color:var(--pub-e)"></span>published</span>
+    <span><span class="sw" style="background:var(--pre);border-color:var(--pre-e)"></span>only in preprints</span>
+    <span><span class="sw" style="background:var(--cert);border-color:var(--cert-e)"></span>certified</span>
+    <span><span class="sw" style="background:var(--def);border-color:var(--def-e)"></span>definition</span>
+    <span><span class="sw" style="background:var(--rem);border-color:var(--rem-e)"></span>remark, example, no flag</span>
+    <span>— in statement</span><span>- - in proof</span><span>··· through hidden statements</span><span>thick border: main result</span></div>`;
+}
+function otherAreas() {
+  const c = {};
+  for (const n of DATA.nodes) for (const x of n.ext) c[x.area] = (c[x.area] || 0) + 1;
+  return Object.entries(c).sort((a, b) => b[1] - a[1]).map(([a, k]) => `<li>${esc(a)}: ${k} link${k > 1 ? "s" : ""}</li>`).join("") || "<li class=note>none</li>";
+}
+function side() {
+  const s = $("side");
+  if (state.view === "overview") {
+    const shown = current.nodes.filter(n => n.type === "entry").length;
+    s.innerHTML = `<h2>Overview</h2><p class="note">Each box is an entry of the area; an arrow from one entry to another means that a statement or proof of the second uses a statement of the first, and its thickness grows with the number of such links. Arrows implied by others are removed: ${DATA.entryEdges.length} arrows remain of ${DATA.entryEdgesAll}. Links to other areas are counted below. Click an entry to open it.</p>
+      <p class="note">${shown} entries shown${$("proofsent").checked ? "" : "; the entries of proofs are hidden (tick “Proofs entries” to show them)"}.</p>${legend()}
+      <h3>Links to other areas</h3><ul>${otherAreas()}</ul>
+      <h3>Main results of the area</h3><ul>${byNum(DATA.nodes.filter(n => n.main && ($("proofsent").checked || !entry[n.entry].proofs)).map(n => n.id)).map(id => `<li>${link(id)}</li>`).join("")}</ul>`;
+  } else if (state.view === "entry") {
+    const e = entry[state.entry];
+    const ns = DATA.nodes.filter(n => n.entry === e.n);
+    s.innerHTML = `<h2>§${e.n} ${esc(e.title)}</h2><p class="note">${ns.length} statements. Arrows inside the entry are reduced; grey boxes group what the entry uses from other entries and areas, and the entries that use it. Click a statement to see the tree it rests on.</p>
+      <p><a href="${e.href}">Read the entry</a> · <a href="${e.src}" target="_blank" rel="noopener">source</a></p>${legend()}
+      <h3>Main results</h3><ul>${ns.filter(n => n.main).map(n => `<li>${link(n.id)}</li>`).join("") || "<li class=note>none</li>"}</ul>`;
+  } else {
+    const n = node[state.focus];
+    const st = byNum((pred[n.id] || []).filter(u => rawKind[u + "\u0000" + n.id] === "s"));
+    const pr = byNum((pred[n.id] || []).filter(u => rawKind[u + "\u0000" + n.id] === "p"));
+    const by = byNum(succ[n.id] || []);
+    const nd = current.down.size - 1, nu = current.up.size - 1;
+    s.innerHTML = `<h2>${KNAME[n.kind]} ${n.num}${n.title ? ": " + esc(n.title) : ""}</h2>
+      <p><span class="pill">${esc(n.id)}</span>${n.tag ? `<span class="pill">tag ${n.tag}</span>` : ""}${n.main ? `<span class="pill">main result</span>` : ""}</p>
+      <p class="note">${n.flag ? "Flag: " + FLAG[n.flag] + ". " : ""}In <button class="lk" data-entry="${n.entry}">§${n.entry} ${esc(entry[n.entry].title)}</button>.</p>
+      <p><a href="${n.href}">Read it</a>${n.tag ? ` · <a href="../../latex/tag/${n.tag}.html">tag page</a>` : ""} · <a href="${n.src}" target="_blank" rel="noopener">source</a></p>
+      <p class="note">${$("dir").value !== "up" ? `It rests on ${nd} statement${nd === 1 ? "" : "s"} of the area` : ""}${$("dir").value === "both" ? "; " : ""}${$("dir").value !== "down" ? `${nu} statement${nu === 1 ? " rests" : "s rest"} on it` : ""}${+$("depth").value ? ` (within ${$("depth").value} step${$("depth").value === "1" ? "" : "s"})` : ""}.</p>
+      ${legend()}
+      <h3>Uses in its statement</h3><ul>${st.map(u => `<li>${link(u)}</li>`).join("") || "<li class=note>nothing in this area</li>"}</ul>
+      <h3>Uses in its proof</h3><ul>${pr.map(u => `<li>${link(u)}</li>`).join("") || "<li class=note>nothing in this area</li>"}</ul>
+      <h3>From other areas</h3><ul>${n.ext.map(x => `<li><a href="${x.href}">${esc(x.what)} ${x.num}${x.title ? " (" + esc(x.title) + ")" : ""}</a>, ${esc(x.area)}${x.kind === "p" ? ", in the proof" : ""}</li>`).join("") || "<li class=note>none</li>"}</ul>
+      <h3>Used by</h3><ul>${by.map(w => `<li>${link(w)}</li>`).join("") || "<li class=note>nothing in this area</li>"}</ul>`;
+  }
+  for (const b of s.querySelectorAll("[data-go]")) b.onclick = () => { state = { view: "focus", entry: node[b.dataset.go].entry, focus: b.dataset.go }; draw(); };
+  for (const b of s.querySelectorAll("[data-entry]")) b.onclick = () => { state = { view: "entry", entry: +b.dataset.entry }; draw(); };
+}
+
+// ---------- pan and zoom ----------
+function apply() { $("root").setAttribute("transform", `translate(${transform.x},${transform.y}) scale(${transform.k})`); }
+function fit() {
+  const r = $("g").getBoundingClientRect();
+  if (!r.width || !r.height) return;   // hidden, as in a closed dropdown: fit when shown
+  const k = Math.min(1.4, Math.min(r.width / bbox.w, r.height / bbox.h) * 0.96);
+  transform = { k, x: (r.width - bbox.w * k) / 2, y: (r.height - bbox.h * k) / 2 };
+  apply();
+}
+function zoomAt(f, cx, cy) {
+  const k = Math.max(0.05, Math.min(4, transform.k * f));
+  transform.x = cx - (cx - transform.x) * (k / transform.k);
+  transform.y = cy - (cy - transform.y) * (k / transform.k);
+  transform.k = k; apply();
+}
+const svg = $("g");
+svg.addEventListener("wheel", (e) => { e.preventDefault(); const r = svg.getBoundingClientRect(); zoomAt(e.deltaY < 0 ? 1.12 : 1 / 1.12, e.clientX - r.left, e.clientY - r.top); }, { passive: false });
+let drag = null;
+svg.addEventListener("pointerdown", (e) => { if (e.target.closest("g.node")) return; drag = { x: e.clientX, y: e.clientY, tx: transform.x, ty: transform.y }; svg.classList.add("dragging"); svg.setPointerCapture(e.pointerId); });
+svg.addEventListener("pointermove", (e) => { if (!drag) return; transform.x = drag.tx + e.clientX - drag.x; transform.y = drag.ty + e.clientY - drag.y; apply(); });
+svg.addEventListener("pointerup", () => { drag = null; svg.classList.remove("dragging"); });
+$("fit").onclick = fit;
+$("zin").onclick = () => { const r = svg.getBoundingClientRect(); zoomAt(1.25, r.width / 2, r.height / 2); };
+$("zout").onclick = () => { const r = svg.getBoundingClientRect(); zoomAt(0.8, r.width / 2, r.height / 2); };
+
+// ---------- search and controls ----------
+$("q").addEventListener("input", () => {
+  const q = $("q").value.trim().toLowerCase();
+  if (!q) { side(); return; }
+  const hits = DATA.nodes.filter(n => n.num === q || n.id.toLowerCase().includes(q) || (n.title || "").toLowerCase().includes(q) || (n.tag || "").toLowerCase() === q).slice(0, 12);
+  $("side").innerHTML = `<h2>Search</h2><div id="matches">${hits.map(n => link(n.id)).join("") || "<p class=note>No statement found.</p>"}</div>`;
+  for (const b of $("side").querySelectorAll("[data-go]")) b.onclick = () => { $("q").value = ""; state = { view: "focus", entry: node[b.dataset.go].entry, focus: b.dataset.go }; draw(); };
+});
+for (const id of ["defs", "rems", "proofsent", "implied", "dir", "depth"]) $(id).addEventListener("change", draw);
+window.addEventListener("resize", fit);
+window.addEventListener("hashchange", () => { state = fromHash(); draw(); });
+window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", draw);
+draw();
+</script>
+</body>
+</html>

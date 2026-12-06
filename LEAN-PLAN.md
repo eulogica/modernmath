@@ -391,13 +391,19 @@ arguments and 3 have short proofs written for the encyclopaedia and marked as ad
 the 8 statements, 5 now state their hypotheses or name the place that fixes their
 notation, two of them through new definitions, and 3 had been misread by the tool,
 which now reads them as meant. 99 entries now have no finding other than results that
-cite their sources. The rules:
+cite their sources. Its check for dependency cycles, added the same day, found 98
+proofs that listed their own statement among their dependencies and two groups of
+statements that needed each other, in the entries on Cartan pairs and on recursive
+classification; the first were removed and the second untangled, and the check now
+finds none. The rules:
 
 * every statement is unambiguous, with its hypotheses stated, so that a careful reader
   can tell exactly which definition or theorem is meant;
 * no gaps: every statement rests on Mathlib, on Tau Ceti, on earlier statements of
   ModernMath, or on a cited result, and its `\uses` lists all of these; a result that
   ModernMath only cites becomes a target of the roadmap, or comes from a supplier;
+* no cycles: no statement depends on itself through the `\uses` of statements and
+  proofs, so that the roadmap's layers can be formed;
 * a definition comes with its basic theory, not only the lemma that a theorem needs;
 * the notions of Mathlib and Tau Ceti are named as they name them, with links;
 * conventions are fixed in the introduction of the area, before the statements;
@@ -412,7 +418,9 @@ argument the preprint gives in its text becomes the proof; a deduction it leaves
 reader is written out, beginning "(Added for the encyclopaedia.)"; and a statement that
 leans on the text around it states its hypotheses, names the place that fixes its
 notation ("With the notation of Section~\ref{...}"), or uses a definition that sets out
-what the text introduced. The introduction of the Proofs entry lists the amendments.
+what the text introduced; a reference that only points says so ("compare"); and a
+statement that bundles a result with a consequence of later results is split, so that
+no statement depends on itself. The introduction of the Proofs entry lists the amendments.
 Nothing is added to the mathematics of the preprint beyond such deductions.
 
 **What this asks of the Lean code.** The statement files follow Tau Ceti's rules for

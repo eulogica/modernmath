@@ -138,13 +138,18 @@ version" below). Do not copy a proof by hand.
    for new ones: `python3 latex/tools/roadmap_ready.py` reports, entry by entry, what
    can be checked mechanically (references missing from `\uses`, statements that lean
    on text outside them, results with no proof and no source, definitions that no
-   result uses). In a Proofs entry the reproduced text is amended where this rule
+   result uses, statements that depend on themselves through `\uses`: a roadmap is
+   built in layers, so the dependencies have no cycles, and a proof never lists its
+   own statement). In a Proofs entry the reproduced text is amended where this rule
    requires it, and the entry's introduction lists the amendments: a source the
    preprint names in its text goes into the statement's header, an argument it gives
    in its text becomes the proof, a deduction it leaves out is written as a proof that
    begins "(Added for the encyclopaedia.)", and a statement that leans on the text
    around it states its hypotheses, uses a definition, or names the place that fixes
-   its notation ("With the notation of Section~\ref{...}"). Apart from these
+   its notation ("With the notation of Section~\ref{...}"); a reference that only
+   points to another statement says so ("compare", "see also"); and a statement that
+   bundles a result with a consequence of later results, so that it depends on itself
+   through them, is split in two. Apart from these
    amendments and the editorial changes each introduction names (spelling, macros,
    labels), the reproduced text is kept as it is. The export keeps the tree of
    ModernMath: the MSC2020 codes, not Tau Ceti's list of roadmaps, decide where an
@@ -401,7 +406,7 @@ it can be submitted to Mathlib.
   as they are in the repository.
 * **Every push to `main` is published** at <https://modernmath.com> (mystmd build
   at the root, each area at `/<area>/`, LaTeX build at `/latex/`, proof tree at
-  `/proof-tree/`). Until the switch-over in MERGE-PLAN.md, work on the branch
+  `/proof-tree/`, dependency graphs and Obsidian vaults at `/depgraph/`). Until the switch-over in MERGE-PLAN.md, work on the branch
   `modernmath` or on branches made from it. Work on a branch and
   open a pull request; the build workflow in `.github/workflows/build.yml` must
   pass before merging.
@@ -410,4 +415,12 @@ it can be submitted to Mathlib.
   the proofs of an entry are not in the LaTeX order (`myst/tools/site_map.py`);
   or if raw TeX shows anywhere on the built site, such as maths in a MyST page
   title or a stray `\label` in a MyST file (`latex/tools/check_site.py`).
+* The dependency graph of each area (`/depgraph/<area>/`) is written by
+  `latex/tools/depgraph.py` from the same `\uses` lists as the proof trees, with the
+  links implied by others removed; the same step zips the Obsidian vaults of
+  `tools/obsidian/make_vaults.py` for download. At build time, too, the link to the
+  graph goes under the title of each area's introduction, and the graph of each entry
+  is folded under the head of its page, in both versions; the links block of each
+  statement links to its place in the graph (`#s=<label>`), and the menus of both
+  sites link to `/depgraph/`. Nothing in them is edited by hand.
 * Do not commit build output (`_site/`, `*.aux`, `modernmath.pdf`, ...).

@@ -12,6 +12,8 @@ references to an earlier version of the preprint of
 surveys the results and compares them with earlier classifications, is not
 reproduced; two sentences comparing the results with a 1978 paper of Dupré, whose
 full text could not be checked here, are left out. Each result of [](#sec-recursive-classification) is proved under its statement there, from those of the preprint.
+So that no statement depends on itself through others, {prf:ref}`ex-rcl-multiplicity`, whose notation
+{prf:ref}`cor-rcl-doubled-complete` uses, refers to that corollary only as a pointer ("compare").
 
 (sec-rcl-preliminaries)=
 ## Preliminary algebras, weighted spectra, and voltage
@@ -1040,8 +1042,8 @@ unitary conjugation, including a block permutation when the endpoints
 are exchanged. There are therefore $N-1$ marked classes and
 $\lfloor N/2\rfloor$ unmarked classes in this unital family.
 Allowing an additional zero corner yields all marked algebras over
-$X_N$; the exhaustive classification and its larger class count
-are proved in {prf:ref}`cor-rcl-doubled-complete`.
+$X_N$; compare {prf:ref}`cor-rcl-doubled-complete`, which proves the
+exhaustive classification and its larger class count.
 :::
 
 (sec-rcl-localization)=
