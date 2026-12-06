@@ -66,7 +66,8 @@ myst start                   # live preview at http://localhost:3000
 myst build --html            # static site in myst/_build/html
 ```
 
-The GitHub workflow builds everything on every push and publishes the `main`
+The GitHub workflow builds everything on every push to `main` and on every pull
+request (builds of different branches never cancel each other), and publishes the `main`
 branch to <https://modernmath.com> through GitHub Pages: the mystmd
 build at the root and the LaTeX build under `/latex/`.
 
