@@ -1,12 +1,28 @@
 \section{Proofs: Polish subgroups in each complexity class}\label{sec:proofs-existence}
 
 This section continues Section~\ref{sec:proofs-polish-subgroups}. It
-reproduces Section~9 of the manuscript \cite{LupiniPolishSubgroups2026}, in
-its version of 24 November 2026, with the conventions described there.
+reproduces Section~9 of the paper \cite{LupiniPolishSubgroupsArXiv2026},
+in its second arXiv version, with the conventions described there.
 
 \subsection{Polish subgroups in each complexity class}\label{sec:cc-existence}
 
-The goal of this section is to prove the following theorem. Recall that a
+This section realises every index of $\mathcal I_{\mathbb Z}$ by a
+Polish subgroup of $G^{\mathbb N}$, for every nontrivial Polish group
+$G$ (Theorem~\ref{thm:cc-main}), and every index of $\omega_1[1/2]$
+by a non-Archimedean one (Theorems~\ref{thm:cc-nonarch-cli-realization}
+and~\ref{thm:cc-complexitynap}). The examples are tree-indexed
+sequence groups. Over an abelian base, the groups $P_\gamma$ require
+the rows of a tree-indexed array to converge up to level $\gamma$,
+and three conditions on the top row---summability, bounded variation
+with limit zero, and convergence---define the subgroups $S_\alpha$,
+$D_\alpha$, and $P_\alpha$. Subsection~\ref{sec:cc-finite-child-closure}
+computes their Solecki stages by finite-child approximation, and
+Theorem~\ref{thm:cc-complexity} then gives their exact classes
+(Theorem~\ref{thm:cc-complexityp}).
+Subsection~\ref{sec:cc-relative-lower-bounds} removes the assumptions on
+the base and gives the non-Archimedean realisations.
+
+Recall that a
 Polish group is \emph{CLI} if it admits a compatible complete left-invariant
 metric or, equivalently, its left uniformity is complete \cite{Malicki2011}.
 
@@ -43,20 +59,25 @@ gives rise to a left-invariant (pseudo-)metric $d$ defined by setting $d\left( h
 left-invariant metric arises in this fashion.
 
 For the construction, suppose that $G$ is a nondiscrete abelian Polish group, and let $L_{G}$ be a compatible complete invariant length function
-on $G$ that induces the Polish topology on $G$. On $G^{\mathbb{N}}$ define the extended-valued functions
+on $G$ that induces the Polish topology on $G$. On $G^{\mathbb N}$ define the extended-valued functions
 \[
- L_1(g)=\sum_{n\in\mathbb{N}}L_G(g_n),\qquad
- L_\infty(g)=\sup_{n\in\mathbb{N}}L_G(g_n),
- \qquad g=(g_n)_{n\in\mathbb{N}}.
+ L_1(g)=\sum_{n\in\mathbb N}L_G(g_n),\qquad
+ L_\infty(g)=\sup_{n\in\mathbb N}L_G(g_n),
+ \qquad g=(g_n)_{n\in\mathbb N}.
 \]
 For $i\in\{1,\infty\}$, the function $d_i(g,h)=L_i(g^{-1}h)$ is an
-extended left-invariant metric on $G^{\mathbb{N}}$. On the subgroup
+extended left-invariant metric on $G^{\mathbb N}$. On the subgroup
 $\{g:L_i(g)<\infty\}$, the function $L_i$ is a length and $d_i$ is its
 associated metric.
-We say that $\left( g_{n}\right) _{n\in \mathbb{N}}$ is $L_{G}$-summable\emph{\ }if $L_{1}(\left( g_{n}\right) _{n\in \mathbb{N}})<\infty $, and has
-bounded (left) $L_{G}$-variation if $\sum_{n\in \mathbb{N}}L_{G}(g_{n+1}^{-1}g_{n})<\infty $. We let $\ell _{1}\left( G,L_{G}\right)
-\subseteq G^{\mathbb{N}}$ to be the CLI Polish subgroup of $L_{G}$-summable sequences, $\mathrm{bv}_{0}\left( G,L_{G}\right) \subseteq G^{\mathbb{N}}$ to be the CLI Polish subgroup of vanishing sequences of
-bounded $L_{G}$-variation, and $\mathrm{c}\left( G\right) \subseteq G^{\mathbb{N}}$ be the CLI Polish subgroup of convergent sequences.
+We say that $\left( g_{n}\right) _{n\in \mathbb{N}}$ is $L_{G}$-summable
+ if $L_{1}(\left( g_{n}\right) _{n\in \mathbb{N}})<\infty $, and has
+bounded (left) $L_{G}$-variation if $\sum_{n\in \mathbb{N}
+}L_{G}(g_{n+1}^{-1}g_{n})<\infty $. We let $\ell _{1}\left( G,L_{G}\right)
+\subseteq G^{\mathbb{N}}$ to be the CLI Polish subgroup of $L_{G}$
+-summable sequences, $\mathrm{bv}_{0}\left( G,L_{G}\right) \subseteq G^{
+\mathbb{N}}$ to be the CLI Polish subgroup of vanishing sequences of
+bounded $L_{G}$-variation, and $\mathrm{c}\left( G\right) \subseteq G^{
+\mathbb{N}}$ be the CLI Polish subgroup of convergent sequences.
 
 Fix, for each limit ordinal $\lambda <\omega _{1}$, an increasing cofinal
 sequence $\left( \lambda _{i}\right) _{i\in \mathbb{N}}$ in $\lambda $. If $\gamma =\delta +1$ is a successor ordinal, define $\gamma _{i}=\delta $ for
@@ -82,11 +103,14 @@ Thus, for example we have that, for $1\leq k<\omega $, $I_{\gamma }^{\gamma
 +k}$ is the set of tuples 
 \begin{equation*}
 \left( n_{0},\ldots ,n_{k-1};\gamma ,\gamma +1,\ldots ,\gamma +k-1\right)
-\end{equation*}for $n_{0},\ldots ,n_{k-1}\in \mathbb{N}$, and $I_{\gamma }^{\gamma +\omega
-} $ is the set of tuples\begin{equation*}
+\end{equation*}
+for $n_{0},\ldots ,n_{k-1}\in \mathbb{N}$, and $I_{\gamma }^{\gamma +\omega
+} $ is the set of tuples
+\begin{equation*}
 (n_{0},\ldots ,n_{d};\gamma ,\gamma +1,\ldots ,\left( \gamma +\omega \right)
 _{n_{d}})
-\end{equation*}for $d\in \omega $ such that $\left( \gamma +\omega \right) _{n_{d}}\geq
+\end{equation*}
+for $d\in \omega $ such that $\left( \gamma +\omega \right) _{n_{d}}\geq
 \gamma $, and $n_{0},\ldots ,n_{d}\in \mathbb{N}$.
 
 We also define $I_{\alpha }^{\alpha }=\left\{ \left( \varnothing
@@ -112,7 +136,8 @@ k,n;\gamma _{k},\beta \right) \in F_{\downarrow }$ for infinitely many $k\in
 
 Fix a countable ordinal $\alpha $. We define, by recursion on $\gamma
 \leq\alpha $, a decreasing sequence $\left( P_{\gamma }\right) _{\gamma \leq\alpha
-}$ of CLI Polish subgroups of $G^{I_{0}^{\alpha }}$. Furthermore, for $x\in P_{\gamma }$, we define the values $x\left( n;\beta \right) \in G$ for $\left( n;\beta \right) \in I_{\gamma }^{\alpha }$. If $\gamma \geq 1$ and $\left( n;\beta \right) \in I_{\gamma }^{\alpha }$, then we let $\boldsymbol{x}\left( n;\beta \right) $ be the convergent sequence $\left( x\left(
+}$ of CLI Polish subgroups of $G^{I_{0}^{\alpha }}$. Furthermore, for $x\in P_{\gamma }$, we define the values $x\left( n;\beta \right) \in G$ for $\left( n;\beta \right) \in I_{\gamma }^{\alpha }$. If $\gamma \geq 1$ and $\left( n;\beta \right) \in I_{\gamma }^{\alpha }$, then we let $\boldsymbol{x
+}\left( n;\beta \right) $ be the convergent sequence $\left( x\left(
 k,n;\gamma _{k},\beta \right) \right) _{k\in \mathbb{N}}$ in $G$ with limit $x\left( n;\beta \right) $. If $\left( n;\beta \right) \in I_{0}^{\alpha }$,
 then we let $\boldsymbol{x}\left( n;\beta \right) $ be the sequence
 constantly equal to $x\left( n;\beta \right) $.
@@ -122,7 +147,8 @@ topology induced by the pseudo-length functions
 \begin{equation*}
 L_{0}^{\left( n;\beta \right) }\left( x\right) =L_{G}(x\left( n;\beta
 \right) )
-\end{equation*}for $\left( n;\beta \right) \in I_{0}^{\alpha }$. Suppose that $1\leq \gamma
+\end{equation*}
+for $\left( n;\beta \right) \in I_{0}^{\alpha }$. Suppose that $1\leq \gamma
 \leq \alpha $, and that $P_{\delta }$ has been defined for every $\delta
 <\gamma $. Define $P_{<\gamma }=\bigcap_{\delta <\gamma }P_{\delta }$, and $P_{\gamma }\subseteq P_{<\gamma }$ to contain those $x\in P_{<\gamma }$ such
 that, for every $\left( n;\beta \right) \in I_{\gamma }^{\alpha }$, the
@@ -135,7 +161,13 @@ induced by the restriction to $P_{\gamma }$ of the continuous pseudo-length
 functions on $P_{\delta }$ for $\delta <\gamma $, together with the
 pseudo-length functions $L_{\gamma }^{\left( n;\beta \right) }\left(
 x\right) =L_{\infty }(\boldsymbol{x}\left( n;\beta \right) )$ for $\left(
-n;\beta \right) \in I_{\gamma }^{\alpha }$. This concludes the recursive
+n;\beta \right) \in I_{\gamma }^{\alpha }$. Indeed, the map
+$x\mapsto\bigl(x,(\boldsymbol x(n;\beta))_{(n;\beta)\in I_\gamma^\alpha}\bigr)$
+identifies $P_\gamma$ with a closed subgroup of the product of
+$P_{<\gamma}$ with countably many copies of the Polish group
+$\mathrm c(G)$ of convergent sequences, with the supremum length
+$L_\infty$; the displayed pseudo-lengths generate the product
+topology. This concludes the recursive
 definition of the CLI\ Polish subgroups $P_{\gamma }$ of $G^{I_{0}^{\alpha }}$ for $\gamma \leq \alpha $. Notice that in particular $P_{\alpha }$ contains the elements $x\in P_{<\alpha }$ such that the
 sequence $\boldsymbol{x}\left( \alpha \right) :=\left( x\left( n,\alpha
 _{n}\right) \right) _{n\in \mathbb{N}}$ belongs to $\mathrm{c}\left(
@@ -169,19 +201,19 @@ $D(\boldsymbol\Pi^0_{1+\lambda+n+1})$.
 \end{enumerate}
 \end{theorem}
 
-The exact higher $S_\alpha$ class in Item~(3) resolves the ambiguity
-left in the incorporated Corrigendum. The class itself was already
-stated in \cite[Theorem~8.3(3)]{LupiniJEMS2026}; the argument below supplies its
-proof under the corrected classification.
+In Item~(3) the relative classes in the last Solecki stage do not
+decide the class of $S_{1+\lambda+n}$; the proof uses the two-stage
+test of Theorem~\ref{thm:cc-complexity}(2d).
 
 We prove the closure and stage identities by finite-subtree truncations.
 For this argument only, write the abelian group operation additively
 and write $\ell=L_G$. Node notation abbreviates the tuple notation
 already defined; the resulting groups and topologies are the same.
 
-\subsubsection{Finite-child approximation and Solecki stages}\label{sec:cc-finite-child-closure}
+\subsubsection{Finite-child approximation and Solecki stages}
+\label{sec:cc-finite-child-closure}
 \paragraph{The construction and finite truncations.}
-Fix $0<\beta<\omega_1$. We recall the tree form of the index sets $I_\delta^\beta$ defined above. There is a root $r$ of level $\beta$. A node $u$ of positive level $\delta$ has children $u_i$, $i\in\mathbb{N}$, of levels $\delta_i<\delta$. For successor $\delta$, all $\delta_i$ equal its predecessor; for limit $\delta$, the sequence $(\delta_i)$ is increasing and cofinal in $\delta$. Level-zero nodes are leaves. This is the same tree as the finite-tuple construction above, with descent corresponding to extension of tuples. Write $I_{<\gamma}^\beta$ and $I_{\leq\gamma}^\beta$ for unions of levels, and $F_\downarrow$ for the descendants of a set $F$, including $F$ itself.
+Fix $0<\beta<\omega_1$. We recall the tree form of the index sets $I_\delta^\beta$ defined above. There is a root $r$ of level $\beta$. A node $u$ of positive level $\delta$ has children $u_i$, $i\in\mathbb N$, of levels $\delta_i<\delta$. For successor $\delta$, all $\delta_i$ equal its predecessor; for limit $\delta$, the sequence $(\delta_i)$ is increasing and cofinal in $\delta$. Level-zero nodes are leaves. This is the same tree as the finite-tuple construction above, with descent corresponding to extension of tuples. Write $I_{<\gamma}^\beta$ and $I_{\leq\gamma}^\beta$ for unions of levels, and $F_\downarrow$ for the descendants of a set $F$, including $F$ itself.
 
 Set $A=G^{I_0^\beta}=P_0$. Recursively put $P_{<\gamma}=\bigcap_{\delta<\gamma}P_\delta$, and let $P_\gamma$ consist of the $x\in P_{<\gamma}$ for which $(x(u_i))_i$ converges at every node $u$ of level $\gamma$. Define $x(u)=\lim_i x(u_i)$. The Polish topologies from the tuple construction above are generated by the pseudolengths
 \[
@@ -260,37 +292,63 @@ when this set is nonempty. If it is empty then $q_u(z)=0$. Therefore $z\in V\cap
 The range $1\leq\gamma<\beta$ is the one needed in the successor-stage argument. Stage zero is supplied directly by density.
 
 \paragraph{The Solecki-stage identity.}
-We use the notation $s_\xi^{S_\beta}(A)$ of \cite{LupiniJEMS2026} for the Solecki subgroups of $A$ determined by $S_\beta$.
 
 \begin{proposition}\label{prop:cc-solecki-subgroups-p0}
-For every countable ordinal $\xi$ with $1+\xi\leq\beta$,
+Let $N$ be a Polish subgroup of $A$, and let $\xi$ be a countable
+ordinal such that $1+\xi\leq\beta$ and
+$S_\beta\subseteq N\subseteq P_{<(1+\xi)}$. Then
 \[
- s_\xi^{S_\beta}(A)=P_{<(1+\xi)}.
+ s_\eta^{N}(A)=P_{<(1+\eta)}\qquad(\eta\leq\xi).
 \]
-In particular this includes $\xi=\beta$ when $\beta$ is infinite and $1+\beta=\beta$, as specified in the ordinal convention in the Introduction.
+In particular, this holds for $N\in\{S_\beta,D_\beta,P_\beta,P_{<\beta}\}$
+and every $\xi$ with $1+\xi\leq\beta$, including $\xi=\beta$ when
+$\beta$ is infinite, so that $1+\beta=\beta$; and it holds for
+$N=P_{<\mu}$ and $\xi=\mu$, where $\mu\leq\beta$ is a positive limit.
 \end{proposition}
 \begin{proof}
-\uses{lem:cc-construct-element, lem:cc-closure-neighborhood, lem:cc-characterize-solecki}
+\uses{lem:cc-construct-element, lem:cc-closure-neighborhood, lem:cc-characterize-solecki, thm:cc-characterize-solecki}
 For $1\leq\gamma<\beta$, membership in $P_\gamma$ requires countably many sequences of continuous node evaluations to be Cauchy in the complete metric of $G$. Each requirement is of the form
 \[
  \bigcap_{m\geq1}\ \bigcup_N\ \bigcap_{i,j\geq N}
  \{x\in P_{<\gamma}:\ell(x(u_i)-x(u_j))\leq 2^{-m}\}.
 \]
-The innermost sets are closed. Therefore $P_\gamma$ is $\boldsymbol{\Pi}^0_3$ in $P_{<\gamma}$. Lemma~\ref{lem:cc-construct-element} gives density of $S_\beta$ in $P_\gamma$, and Lemma~\ref{lem:cc-closure-neighborhood} gives the neighbourhood-closure hypothesis of Lemma~\ref{lem:cc-characterize-solecki}. That lemma, with ambient group $P_{<\gamma}$, subgroup $N=S_\beta$, and $H=P_\gamma$, yields
+The innermost sets are closed. Therefore $P_\gamma$ is $\boldsymbol\Pi^0_3$ in $P_{<\gamma}$. Lemma~\ref{lem:cc-construct-element} gives density of $S_\beta$ in $P_\gamma$, and Lemma~\ref{lem:cc-closure-neighborhood} gives the neighbourhood-closure hypothesis of Lemma~\ref{lem:cc-characterize-solecki}. That lemma, with ambient group $P_{<\gamma}$, subgroup $N=S_\beta$, and $H=P_\gamma$, yields
 \[
  s_1^{S_\beta}(P_{<\gamma})=P_\gamma.
 \]
 
-Now use transfinite induction on $\xi$. At zero, density in $A$ gives $s_0^{S_\beta}(A)=A=P_{<1}$. At a successor $\xi=\eta+1$ satisfying the stated bound, set $\gamma=1+\eta$. Then $1\leq\gamma<\beta$, so the induction hypothesis and the preceding identity give
+We first prove the identity for $N=S_\beta$ and every $\xi$ with
+$1+\xi\leq\beta$, by transfinite induction on $\xi$. At zero, density in $A$ gives $s_0^{S_\beta}(A)=A=P_{<1}$. At a successor $\xi=\eta+1$ satisfying the stated bound, set $\gamma=1+\eta$. Then $1\leq\gamma<\beta$, so the induction hypothesis and the preceding identity give
 \[
  s_{\eta+1}^{S_\beta}(A)
  =s_1^{S_\beta}(P_{<(1+\eta)})
  =P_{1+\eta}=P_{<(1+\xi)}.
 \]
 At a nonzero limit $\xi$, one has $1+\xi=\xi$, and the ordinals $1+\eta$, $\eta<\xi$, are cofinal in $\xi$. Taking intersections gives $P_{<\xi}$. Uniqueness of the Polish group topology on a Polish subgroup identifies the cover topologies at each step.
-\end{proof}
 
-The other subgroup identities in Proposition~\ref{prop:cc-solecki-subgroups-p0} follow in the same range. Let $N$ be any of $D_\beta$, $P_\beta$, or $P_{<\beta}$. The inclusion $S_\beta\subseteq N$ gives $P_{<(1+\xi)}\subseteq s_\xi^N(A)$ by monotonicity in the generating subgroup. For the reverse inclusion, induct on $\xi$. The zero case is immediate. At a successor $\xi=\eta+1$, put $\gamma=1+\eta$. The preceding induction embeds the current stage in $P_{<\gamma}$, while $P_\gamma$ is a $\boldsymbol{\Pi}^0_3$ Polish subgroup of $P_{<\gamma}$ containing $N$. Functoriality under the inclusion and the minimality of $s_1^N(P_{<\gamma})$ among such subgroups put the next stage inside $P_\gamma$. Limit stages follow by intersections. The abelian hypothesis ensures that the bounded-variation construction defining $D_\beta$ is a subgroup.
+Now let $N$ be as in the statement, and let $\eta\leq\xi$. By
+Theorem~\ref{thm:cc-characterize-solecki}, $s_\eta^N(A)$ is a
+$\boldsymbol\Pi^0_{1+\eta+1}$ subgroup of $A$ containing $S_\beta$, so it
+contains $s_\eta^{S_\beta}(A)=P_{<(1+\eta)}$. For the reverse
+inclusion we induct on $\eta$. The zero case is immediate. At a
+successor $\eta=\zeta+1$, put $\gamma=1+\zeta$. Then
+$\gamma<1+\xi$, so $N\subseteq P_\gamma$, and
+$s_\zeta^N(A)\subseteq P_{<\gamma}$ by the induction hypothesis. Since
+the inclusion of $s_\zeta^N(A)$ into $P_{<\gamma}$ is continuous and
+$P_\gamma$ is $\boldsymbol\Pi^0_3$ in $P_{<\gamma}$, the subgroup
+$P_\gamma\cap s_\zeta^N(A)$ is $\boldsymbol\Pi^0_3$ in $s_\zeta^N(A)$ and
+contains $N$. Theorem~\ref{thm:cc-characterize-solecki} gives
+\[
+ s_{\eta}^N(A)=s_1^N\bigl(s_\zeta^N(A)\bigr)\subseteq P_\gamma
+ =P_{<(1+\eta)}.
+\]
+Limit stages follow by intersections. Finally, the subgroups listed
+in the last assertion satisfy the hypothesis: $D_\beta$ is a subgroup
+because the base is abelian, and $S_\beta\subseteq D_\beta\subseteq
+P_\beta\subseteq P_{<\beta}\subseteq P_{<(1+\xi)}$ when
+$1+\xi\leq\beta$, while $S_\beta\subseteq P_{<\mu}$ and
+$1+\mu=\mu$.
+\end{proof}
 
 \begin{lemma}\label{lem:cc-proper}
 For every $1\leq\gamma \leq \alpha $, there exists a
@@ -304,22 +362,30 @@ G^{I_{<\gamma }^{\alpha }}$, $\left( n;\beta \right) \in I_{\gamma }^{\alpha
 \begin{proof}
 For $z\in G^{I_{<\gamma }^{\alpha }}$, define $\Phi \left( z\right) :=x\in
 G^{I_{0}^{\alpha }}$ by setting, for $\left( m;\tau \right) \in
-I_{0}^{\alpha }$,\begin{equation*}
+I_{0}^{\alpha }$,
+\begin{equation*}
 x\left( m;\tau \right) :=\left\{ 
 \begin{array}{ll}
 z\left( k,n;\gamma _{k},\beta \right) & \text{if }\left( m,\tau \right) \leq
 \left( k,n;\gamma _{k},\beta \right) \text{ for some }k\in \mathbb{N}\text{
 and }\left( n;\beta \right) \in I_{\gamma }^{\alpha }\text{;} \\ 
-1_{G} & \text{otherwise.}\end{array}\right.
-\end{equation*}One can prove by induction on $\delta <\gamma $ that $x\in P_{\delta }$, and
-for $\left( m,\tau \right) \in I_{\delta }^{\alpha }$,\begin{equation*}
+1_{G} & \text{otherwise.}
+\end{array}
+\right.
+\end{equation*}
+One can prove by induction on $\delta <\gamma $ that $x\in P_{\delta }$, and
+for $\left( m,\tau \right) \in I_{\delta }^{\alpha }$,
+\begin{equation*}
 x\left( m;\tau \right) =\left\{ 
 \begin{array}{ll}
 z\left( k,n;\gamma _{k},\beta \right) & \text{if }\left( m,\tau \right) \leq
 \left( k,n;\gamma _{k},\beta \right) \text{ for some }k\in \mathbb{N}\text{
 and }\left( n;\beta \right) \in I_{\gamma }^{\alpha }\text{;} \\ 
-1_{G} & \text{otherwise.}\end{array}\right.
-\end{equation*}Thus, $\Phi :G^{I_{<\gamma }^{\alpha }}\rightarrow P_{<\gamma }$ is a
+1_{G} & \text{otherwise.}
+\end{array}
+\right.
+\end{equation*}
+Thus, $\Phi :G^{I_{<\gamma }^{\alpha }}\rightarrow P_{<\gamma }$ is a
 well-defined group homomorphism. Since $P_{<\gamma }$ is a Polish
 subgroup of $G^{I_{0}^{\alpha }}$, its Borel structure is the one inherited
 from $G^{I_{0}^{\alpha }}$. This easily implies that $\Phi $ is Borel, and
@@ -333,70 +399,107 @@ We have that:
 \item $\boldsymbol{\Sigma }_{2}^{0}$ is the complexity class of $\ell
 _{1}\left( G,L_{G}\right) $ in $G^{\mathbb{N}}$;
 
-\item $D(\boldsymbol{\Pi }_{2}^{0})$ is the complexity class of $\mathrm{bv}_{0}\left( G,L_{G}\right) $ in $G^{\mathbb{N}}$;
+\item $D(\boldsymbol{\Pi }_{2}^{0})$ is the complexity class of $\mathrm{bv}
+_{0}\left( G,L_{G}\right) $ in $G^{\mathbb{N}}$;
 
-\item $\boldsymbol{\Pi }_{3}^{0}$ is the complexity class of $\mathrm{c}\left( G\right) $ in $G^{\mathbb{N}}$.
+\item $\boldsymbol{\Pi }_{3}^{0}$ is the complexity class of $\mathrm{c}
+\left( G\right) $ in $G^{\mathbb{N}}$.
 \end{enumerate}
 \end{lemma}
 
 \begin{proof}
-\uses{thm:cc-characterize-solecki, rem:cc-nondiscrete, thm:cc-polishable-complexity, lem:cc-product2}
-(1): It is clear that $\ell _{1}\left( G,L_{G}\right) $ is $\boldsymbol{\Sigma }_{2}^{0}$ in $G^{\mathbb{N}}$. Since $\ell _{1}\left( G,L_{G}\right) 
+\uses{thm:cc-characterize-solecki, lem:cc-difference, rem:cc-nondiscrete, thm:cc-polishable-complexity, lem:cc-product2}
+(1): It is clear that $\ell _{1}\left( G,L_{G}\right) $ is $\boldsymbol{
+\Sigma }_{2}^{0}$ in $G^{\mathbb{N}}$. Since $\ell _{1}\left( G,L_{G}\right) 
 $ is a dense, proper subgroup of $G^{\mathbb{N}}$, it is not closed.
 A $G_\delta$ subgroup is closed, by the Pettis argument in the proof
 of Theorem~\ref{thm:cc-characterize-solecki}; hence it is not
 $\boldsymbol\Pi^0_2$ either.
 
-(2): We have that $\left( g_{n}\right) _{n\in \mathbb{N}}\in \mathrm{bv}_{0}\left( G,L_{G}\right) $ if and only if\begin{equation*}
+(2): We have that $\left( g_{n}\right) _{n\in \mathbb{N}}\in \mathrm{bv}
+_{0}\left( G,L_{G}\right) $ if and only if
+\begin{equation*}
 \sum_{n\in \mathbb{N}}L_{G}\left( g_{n+1}^{-1}g_{n}\right) <+\infty
-\end{equation*}and for all $\varepsilon >0$ and $n_{0}\in \mathbb{N}$ there exists $n\geq
-n_{0}$ such that $L_{G}\left( g_{n}\right) <\varepsilon $. This shows that $\mathrm{bv}_{0}\left( G,L_{G}\right) $ is $D(\boldsymbol{\Pi }_{2}^{0})$ in $G^{\mathbb{N}}$. It remains to prove that it is not $\boldsymbol{\Sigma }_{2}^{0}$. Suppose by contradiction that\begin{equation*}
+\end{equation*}
+and for all $\varepsilon >0$ and $n_{0}\in \mathbb{N}$ there exists $n\geq
+n_{0}$ such that $L_{G}\left( g_{n}\right) <\varepsilon $. This shows that $\mathrm{bv}_{0}\left( G,L_{G}\right) $ is $D(\boldsymbol{\Pi }_{2}^{0})$ in $G^{\mathbb{N}}$. By Lemma~\ref{lem:cc-difference}, it remains to show
+that it is neither $\boldsymbol\Pi^0_2$ nor $\boldsymbol\Sigma^0_2$.
+It is a dense proper subgroup of $G^{\mathbb N}$, so it is not
+closed, and hence not $\boldsymbol\Pi^0_2$, as in~(1). It remains to
+prove that it is not $\boldsymbol{\Sigma }
+_{2}^{0}$. Suppose by contradiction that
+\begin{equation*}
 \mathrm{bv}_{0}\left( G,L_{G}\right) =\bigcup_{k\in \mathbb{N}}F_{k}
-\end{equation*}where $F_{k}\subseteq G^{\mathbb{N}}$ is closed for every $k\in \mathbb{N}$.
+\end{equation*}
+where $F_{k}\subseteq G^{\mathbb{N}}$ is closed for every $k\in \mathbb{N}$.
 By the Baire Category Theorem, we can assume without loss of generality that 
-$F_{0}$ contains a neighbourhood of the identity. Thus, there exists $\varepsilon >0$ such that\begin{equation*}
+$F_{0}$ contains a neighbourhood of the identity. Thus, there exists $\varepsilon >0$ such that
+\begin{equation*}
 \left\{ \left( g_{n}\right) _{n\in \mathbb{N}}\in \mathrm{bv}_{0}\left(
 G,L_{G}\right) :\sum_{n\in \mathbb{N}}L_{G}\left( g_{n+1}^{-1}g_{n}\right)
 <\varepsilon \text{ and }\mathrm{\mathrm{sup}}_{n\in \mathbb{N}}L_{G}\left(
 g_{n}\right) <\varepsilon \right\} \subseteq F_{0}\text{.}
-\end{equation*}Since we are assuming that $G$ is not discrete---see Remark \ref{rem:cc-nondiscrete}---there exists $g\in G$ such that $0<L_{G}(g)<\varepsilon $. Define for $N\in \mathbb{N}$, $x^{\left( N\right) }\in 
-\mathrm{bv}_{0}\left( G,L_{G}\right) $ by setting\begin{equation*}
+\end{equation*}
+Since we are assuming that $G$ is not discrete---see Remark \ref{rem:cc-nondiscrete}---there exists $g\in G$ such that $0<L_{G}(g)<
+\varepsilon $. Define for $N\in \mathbb{N}$, $x^{\left( N\right) }\in 
+\mathrm{bv}_{0}\left( G,L_{G}\right) $ by setting
+\begin{equation*}
 x_{k}^{\left( N\right) }=\left\{ 
 \begin{array}{cc}
 g & \text{if }k\leq N\text{;} \\ 
-1_{G} & \text{otherwise.}\end{array}\right.
-\end{equation*}Then we have that $x^{\left( N\right) }\in F_{0}$ for every $N\in \mathbb{N}$. The sequence $\left( x^{\left( N\right) }\right) _{N\in \mathbb{N}}$
+1_{G} & \text{otherwise.}
+\end{array}
+\right.
+\end{equation*}
+Then we have that $x^{\left( N\right) }\in F_{0}$ for every $N\in \mathbb{N}$
+. The sequence $\left( x^{\left( N\right) }\right) _{N\in \mathbb{N}}$
 converges in $G^{\mathbb{N}}$ to the element $x\in G^{\mathbb{N}}$ that is
-the sequence constantly equal to $g$. Since $F_{0}$ is closed in $G^{\mathbb{N}}$, we have that $x\in \mathrm{bv}_{0}\left( G,L_{G}\right) $, which is a
+the sequence constantly equal to $g$. Since $F_{0}$ is closed in $G^{\mathbb{
+N}}$, we have that $x\in \mathrm{bv}_{0}\left( G,L_{G}\right) $, which is a
 contradiction to the fact that $L_{G}\left( g\right) >0$.
 
 (3): By definition, we have that $\mathrm{c}\left( G\right) $ is $\boldsymbol{\Pi }_{3}^{0}$ in $G^{\mathbb{N}}$. By Theorem \ref{thm:cc-polishable-complexity}, it suffices to prove that $\mathrm{c}\left(
 G\right) $ is not potentially $\boldsymbol{\Sigma }_{3}^{0}$. Let $E_{0}$ be
-the relation of tail equivalence in $2^{\mathbb{N}}$, and let $E_{0}^{\mathbb{N}}$ be the corresponding product equivalence relation on $\left( 2^{\mathbb{N}}\right) ^{\mathbb{N}}=2^{\mathbb{N}\times \mathbb{N}}$.\ The finite-support subgroup of $(\mathbb Z/2\mathbb Z)^{\mathbb N}$ is dense, proper, and $\boldsymbol\Sigma^0_2$, hence has rank $1$. Lemma~\ref{lem:cc-product2} gives exact $\boldsymbol\Pi^0_3$ complexity for its countable power. Its coset relation is $E_0^{\mathbb N}$, so Theorem~\ref{thm:cc-polishable-complexity} excludes potential $\boldsymbol\Sigma^0_3$ complexity.
+the relation of tail equivalence in $2^{\mathbb{N}}$, and let $E_{0}^{
+\mathbb{N}}$ be the corresponding product equivalence relation on $\left( 2^{
+\mathbb{N}}\right) ^{\mathbb{N}}=2^{\mathbb{N}\times \mathbb{N}}$.\ The finite-support subgroup of $(\mathbb Z/2\mathbb Z)^{\mathbb N}$ is dense, proper, and $\boldsymbol\Sigma^0_2$, hence has rank $1$. Lemma~\ref{lem:cc-product2} gives exact $\boldsymbol\Pi^0_3$ complexity for its countable power. Its coset relation is $E_0^{\mathbb N}$, so Theorem~\ref{thm:cc-polishable-complexity} excludes potential $\boldsymbol\Sigma^0_3$ complexity.
 
-Thus, it suffices to define a Borel function $2^{\mathbb{N}\times \mathbb{N}}\rightarrow G^{\mathbb{N}}$ that is a Borel reduction from $E_{0}^{\mathbb{N}}$ to the coset relation of $\mathrm{c}\left( G\right) $ inside $G^{\mathbb{N}}$. We argue as in \cite[Lemma 8.5.3]{Gao2009}. Fix a bijection 
-$\left\langle \cdot ,\cdot \right\rangle :\mathbb{N}\times \mathbb{N}\rightarrow \mathbb N $ such that, if $n\leq n^{\prime }$ and $m\leq m^{\prime
+Thus, it suffices to define a Borel function $2^{\mathbb{N}\times \mathbb{N}
+}\rightarrow G^{\mathbb{N}}$ that is a Borel reduction from $E_{0}^{\mathbb{N
+}}$ to the coset relation of $\mathrm{c}\left( G\right) $ inside $G^{\mathbb{
+N}}$. We argue as in \cite[Lemma 8.5.3]{Gao2009}. Fix a bijection 
+$\left\langle \cdot ,\cdot \right\rangle :\mathbb{N}\times \mathbb{N}
+\rightarrow \mathbb N $ such that, if $n\leq n^{\prime }$ and $m\leq m^{\prime
 } $, then $\left\langle n,m\right\rangle \leq \left\langle n^{\prime
 },m^{\prime }\right\rangle $. Fix also a sequence $\left( g_{n}\right)
 _{n\in \mathbb{N}}$ in $G$ such that $0<L_{G}\left( g_{n}\right) <2^{-(n+1)}$
-for every $n\in \mathbb{N}$. Define $\Xi :2^{\mathbb{N}\times \mathbb{N}}\rightarrow G^{\mathbb N }$, $\varphi \mapsto a$ by setting\begin{equation*}
+for every $n\in \mathbb{N}$. Define $\Xi :2^{\mathbb{N}\times \mathbb{N}
+}\rightarrow G^{\mathbb N }$, $\varphi \mapsto a$ by setting
+\begin{equation*}
 a_{\left\langle n,m\right\rangle }=\left\{ 
 \begin{array}{cc}
 g_{n} & \varphi \left( n,m\right) =1\text{;} \\ 
-1_{G} & \varphi \left( n,m\right) =0\text{.}\end{array}\right.
-\end{equation*}Fix $\varphi ,\psi \in 2^{\mathbb{N}\times \mathbb{N}}$. Define $\Xi \left(
+1_{G} & \varphi \left( n,m\right) =0\text{.}
+\end{array}
+\right.
+\end{equation*}
+Fix $\varphi ,\psi \in 2^{\mathbb{N}\times \mathbb{N}}$. Define $\Xi \left(
 \varphi \right) =a$ and $\Xi \left( \psi \right) =b$.
 
 Suppose that $\varphi E_{0}^{\mathbb{N}}\psi $. Thus we have that for every $n\in \mathbb{N}$ there exists $M_{n}\in \mathbb{N}$ such that $\varphi
 \left( n,m\right) =\psi \left( n,m\right) $ for $m\geq M_{n}$. Fix $\varepsilon >0$ and fix $N\in \mathbb{N}$ such that $2^{-N}<\varepsilon $.
-Define then\begin{equation*}
+Define then
+\begin{equation*}
 M=\max \left\{ M_{n}:n<N\right\} \text{.}
-\end{equation*}We claim that for $k\geq \left\langle N,M\right\rangle $ we have that $L_{G}\left( a_{k}^{-1}b_{k}\right) <\varepsilon $. Indeed, suppose that $k\geq \left\langle N,M\right\rangle $. Then $k=\left\langle n,m\right\rangle 
-$ for some $n,m\in \mathbb{N}$. If $n\geq N$ then we have that\begin{eqnarray*}
-L_{G}\left( a_{k}^{-1}b_{k}\right) &\leq &L_{G}\left( a_{k}\right)
+\end{equation*}
+We claim that for $k\geq \left\langle N,M\right\rangle $ we have that $L_{G}\left( a_{k}^{-1}b_{k}\right) <\varepsilon $. Indeed, suppose that $k\geq \left\langle N,M\right\rangle $. Then $k=\left\langle n,m\right\rangle 
+$ for some $n,m\in \mathbb{N}$. If $n\geq N$ then we have that
+\begin{align*}
+L_{G}\left( a_{k}^{-1}b_{k}\right) &\leq L_{G}\left( a_{k}\right)
 +L_{G}\left( b_{k}\right) \\
-&\leq &2L_{G}\left( g_{n}\right) <2^{-n}\leq 2^{-N}<\varepsilon \text{.}
-\end{eqnarray*}If $n<N$ then we must have that $m\geq M\geq M_{n}$, and hence $\varphi
+&\leq 2L_{G}\left( g_{n}\right) <2^{-n}\leq 2^{-N}<\varepsilon \text{.}
+\end{align*}
+If $n<N$ then we must have that $m\geq M\geq M_{n}$, and hence $\varphi
 \left( n,m\right) =\psi \left( n,m\right) $ and $a_{k}=b_{k}$. This shows
 that $a^{-1}b\in \mathrm{c}\left( G\right) $.
 
@@ -416,12 +519,14 @@ n_{0},m\right) $ for all $m\geq m_{0}$. As this holds for every $n_{0}\in
 
 \begin{corollary}\label{cor:cc-basic-complexity}
 For every $0<\gamma \leq\alpha $, $P_{\gamma }$
-is a proper subgroup of $P_{<\gamma }$. The complexity class of $S_{\alpha }$, $D_{\alpha }$, $P_{\alpha }$, respectively, inside $P_{<\alpha }$ is $\boldsymbol{\Sigma }_{2}^{0}$, $D(\boldsymbol{\Pi }_{2}^{0})$, and $\boldsymbol{\Pi }_{3}^{0}$, respectively.
+is a proper subgroup of $P_{<\gamma }$. The complexity class of $S_{\alpha }$
+, $D_{\alpha }$, $P_{\alpha }$, respectively, inside $P_{<\alpha }$ is $\boldsymbol{\Sigma }_{2}^{0}$, $D(\boldsymbol{\Pi }_{2}^{0})$, and $\boldsymbol{\Pi }_{3}^{0}$, respectively.
 \end{corollary}
 
 \begin{proof}
 \uses{lem:cc-proper, lem:cc-complexity-sequences}
-Fix $0<\gamma \leq\alpha $ and $\left( n;\beta \right) \in I_{\gamma }^{\alpha }$. By Lemma \ref{lem:cc-proper} there exists $x\in P_{<\gamma }$ such that $\boldsymbol{x}\left( n;\beta \right) $ is not convergent. Such an $x$ does
+Fix $0<\gamma \leq\alpha $ and $\left( n;\beta \right) \in I_{\gamma }^{\alpha }$
+. By Lemma \ref{lem:cc-proper} there exists $x\in P_{<\gamma }$ such that $\boldsymbol{x}\left( n;\beta \right) $ is not convergent. Such an $x$ does
 not belong to $P_{\gamma }$, thus showing that $P_{\gamma }$ is a proper
 subgroup of $P_{<\gamma }$.
 
@@ -429,11 +534,13 @@ We now prove the assertion about $P_{\alpha }$, as the other assertions are
 proved in a similar fashion. Recall that $I_{\alpha }^{\alpha }=\left\{
 \left( \varnothing ;\varnothing \right) \right\} $. Define 
 \begin{equation*}
-H=\left\{ x\in G^{I^{\alpha }}:\left( x\left( k;\alpha _{k}\right) \right)
+H=\left\{ x\in G^{I_{<\alpha }^{\alpha }}:\left( x\left( k;\alpha _{k}\right) \right)
 _{k\in \mathbb{N}}\in \mathrm{c}\left( G\right) \right\} \text{.}
-\end{equation*}By Lemma \ref{lem:cc-complexity-sequences} we have that $\boldsymbol{\Pi }_{3}^{0}$ is the complexity class of $H$ in $G^{I^{\alpha }}$ and of $\mathrm{c}\left( G\right) $ in $G^{\mathbb{N}}$.
+\end{equation*}
+By Lemma \ref{lem:cc-complexity-sequences} we have that $\boldsymbol{\Pi }
+_{3}^{0}$ is the complexity class of $H$ in $G^{I_{<\alpha }^{\alpha }}$ and of $\mathrm{c}\left( G\right) $ in $G^{\mathbb{N}}$.
 
-By Lemma \ref{lem:cc-proper} there exists a continuous group homomorphism $\Phi :G^{I^{\alpha }}\rightarrow P_{<\alpha }$ such that $\Phi \left(
+By Lemma \ref{lem:cc-proper} there exists a continuous group homomorphism $\Phi :G^{I_{<\alpha }^{\alpha }}\rightarrow P_{<\alpha }$ such that $\Phi \left(
 x\right) \left( k;\alpha _{k}\right) =x\left( k;\alpha _{k}\right) $ for
 every $k\in \mathbb{N}$, and hence $\Phi ^{-1}\left( P_{\alpha }\right) =H$.
 Similarly, the function $\Psi :P_{<\alpha }\rightarrow G^{\mathbb{N}}$, $x\mapsto \boldsymbol{x}\left( \alpha \right) $ is a continuous group
@@ -445,10 +552,10 @@ We are now in position to present the proof of Theorem \ref{thm:cc-complexityp}.
 
 \begin{proof}[Proof of Theorem~\ref{thm:cc-complexityp}]
 \proves{thm:cc-complexityp}
-\uses{cor:cc-basic-complexity, thm:cc-complexity, lem:cc-proper, lem:cc-complexity-sequences, cor:cc-relativize}
+\uses{prop:cc-solecki-subgroups-p0, cor:cc-basic-complexity, thm:cc-complexity, lem:cc-proper, lem:cc-complexity-sequences, cor:cc-relativize}
 Put $\rho=\lambda+n$, so $1+\rho=\alpha$.
-The stage identity gives $s_\rho^{S_\alpha}(P_0)=P_{<\alpha}$,
-and the same identity holds for $D_\alpha$ and $P_\alpha$.
+Proposition~\ref{prop:cc-solecki-subgroups-p0} gives
+$s_\rho^{N}(P_0)=P_{<\alpha}$ for $N\in\{S_\alpha,D_\alpha,P_\alpha\}$.
 Corollary~\ref{cor:cc-basic-complexity} gives their properness
 and their relative complexity classes
 $\boldsymbol\Sigma^0_2$, $D(\boldsymbol\Pi^0_2)$, and
@@ -475,41 +582,30 @@ requires convergence of the row at $u$. Thus
 \]
 Lemma~\ref{lem:cc-complexity-sequences} gives
 $\mathrm c(G)\notin\boldsymbol\Sigma^0_3(G^{\mathbb N})$.
-The stage identity identifies
+Proposition~\ref{prop:cc-solecki-subgroups-p0} identifies
 $P_{<\delta}=s_{\lambda+n-1}^{S_\alpha}(P_0)$.
 Hence Theorem~\ref{thm:cc-complexity}(2d), or directly
 Corollary~\ref{cor:cc-relativize}, excludes the global additive
 alternative. The class of $S_\alpha$ is the asserted difference
 class, including when $\delta$ is a limit.
 
-For Item~(1), allow any positive limit $\mu\leq\alpha$ in the
-same tree. The inclusions $S_\alpha\subseteq P_{<\mu}$ and
-$P_{<\mu}\subseteq P_\gamma$ for $\gamma<\mu$, the stage
-calculation for $S_\alpha$, and minimality at each successor give
+For Item~(1), let $\mu\leq\alpha$ be a positive limit.
+Proposition~\ref{prop:cc-solecki-subgroups-p0}, with
+$N=P_{<\mu}$, gives
 \[
  s_\xi^{P_{<\mu}}(P_0)=P_{<(1+\xi)}\quad(\xi\leq\mu).
 \]
-Indeed the lower inclusion follows from monotonicity in the
-generating subgroup; the upper inclusion follows successively
-because $P_\gamma$ is $\boldsymbol\Pi^0_3$ in $P_{<\gamma}$
-and contains $P_{<\mu}$ when $\gamma<\mu$.
-Limits are intersections. Properness of the earlier stages gives
+Properness of the earlier stages gives
 exact rank $\mu$, and Theorem~\ref{thm:cc-complexity}(1) gives
 complexity $\boldsymbol\Pi^0_\mu$. Taking $\mu=\lambda$
 proves Item~(1), also when the root is higher than $\lambda$.
 \end{proof}
 
-\subsubsection{Realization in an arbitrary Polish target}\label{sec:cc-relative-lower-bounds}
-For the abelian bases used above, the top-row map and the insertion
-map of Lemma~\ref{lem:cc-proper} give reductions in both directions
-for each of the three terminal sequence conditions. In particular,
-$D_\alpha$ is not relatively $\boldsymbol\Sigma^0_2$:
-the bounded-variation argument of Lemma~\ref{lem:cc-complexity-sequences}
-and Example~\ref{ex:cc-bv} gives the necessary lower bound directly.
-The realisations with $n=0$, the difference examples, and the
-multiplicative examples cover the entire original sublist in
-Theorem~\ref{thm:cc-classification}.
-
+\subsubsection{Realisation in an arbitrary Polish target}
+\label{sec:cc-relative-lower-bounds}
+Over an abelian base, the groups of Theorem~\ref{thm:cc-complexityp},
+together with $P_{<\lambda}$ and closed subgroups, realise every index
+in $\mathcal I_{\mathbb Z}$. We now remove the assumptions on the base.
 To prove Theorem~\ref{thm:cc-main} for an arbitrary nontrivial
 Polish group $K$, choose $g\ne1_K$ and let
 $A=\overline{\langle g\rangle}^{\,K}$. This is a nontrivial closed
@@ -521,6 +617,32 @@ $(K^{\mathbb N})^{\mathbb N}\cong K^{\mathbb N}$.
 All required upper bounds extend from a closed subspace, and all
 lower bounds persist by restriction. The constructed complete
 invariant metric also proves the CLI assertion.
+
+\begin{remark}[Ranks and classes]\label{rem:cc-hjorth-ranks}
+\uses{thm:cc-characterize-solecki, thm:cc-main}
+For Solecki ranks alone, the existence of subgroups of every rank in
+$K^{\mathbb N}$ also follows from a theorem of Hjorth: every
+uncountable abelian Polish group has Polish subgroups of arbitrarily
+high Borel complexity
+\cite[Introduction and Corollary~3.5]{Hjorth2006}. Indeed,
+$K^{\mathbb N}$ contains the uncountable abelian Polish group
+$A^{\mathbb N}$ as a closed subgroup, and Solecki stages computed in a
+closed subgroup containing $H$ agree with those computed in the
+ambient group, by Theorem~\ref{thm:cc-characterize-solecki}.
+Moreover, if a Polish subgroup $H$ of a Polish group $G$ has Solecki
+rank $\rho$ and $\alpha\leq\rho$, then $s_\alpha^H(G)$ has Solecki
+rank exactly $\alpha$, again by the minimality in
+Theorem~\ref{thm:cc-characterize-solecki}. What
+Theorem~\ref{thm:cc-main} adds is the exact complexity class at
+each rank, that is, every index in $\mathcal I_{\mathbb Z}$. Farah and
+Solecki asked whether every uncountable Polish group contains
+Polish subgroups of every prescribed rank, and noted that Hjorth's
+theorem gives a positive answer for abelian groups
+\cite[Question~6.1, p.~540]{FarahSolecki2006}. The groups
+$K^{\mathbb N}$ contain uncountable closed abelian subgroups, so
+Theorem~\ref{thm:cc-main} does not bear on that question beyond the
+abelian case.
+\end{remark}
 
 The use of an abelian base is needed for the bounded-variation
 subgroup. The following example explains why it cannot simply be
@@ -572,18 +694,23 @@ For this construction we may replace $G$ by any of its nontrivial
 cyclic subgroups: the resulting ambient countable power is a closed
 subgroup of the original target. Thus we may assume that $G$ is
 abelian. Define $H:=G^{\mathbb N}$. This is a non-Archimedean CLI group. The
-topology on $H$ is induced by the ultralength function\begin{equation*}
+topology on $H$ is induced by the ultralength function
+\begin{equation*}
 L_{H}\left( \left( g_{n}\right) _{n\in \mathbb{N}}\right) =\exp \left( -\min
 \left\{ n\in \mathbb{N}:g_{n}\neq 1_{G}\right\} \right) \text{.}
-\end{equation*}Notice that the subgroup $\mathrm{c}\left( H\right) $ of $H^{\mathbb{N}}$ of
-convergent sequences is a non-Archimedean CLI Polish subgroup of $H^{\mathbb{N}}$ of complexity class $\boldsymbol{\Pi }_{3}^{0}$ with topology
+\end{equation*}
+Notice that the subgroup $\mathrm{c}\left( H\right) $ of $H^{\mathbb{N}}$ of
+convergent sequences is a non-Archimedean CLI Polish subgroup of $H^{
+\mathbb{N}}$ of complexity class $\boldsymbol{\Pi }_{3}^{0}$ with topology
 induced by the ultralength function 
 \begin{equation*}
 L_{\infty }\left( \left( h_{n}\right) _{n\in \mathbb{N}}\right) =\max
 \left\{ L_{H}\left( h_{n}\right) :n\in \mathbb{N}\right\} \text{.}
-\end{equation*}The subgroup $\sigma \left( H\right) $ of $H^{\mathbb{N}}$ consisting of
+\end{equation*}
+The subgroup $\sigma \left( H\right) $ of $H^{\mathbb{N}}$ consisting of
 sequences $\left( h_{n}\right) _{n\in \mathbb{N}}$ such that the sequence $\left( h_{n}\left( 1\right) \right) _{n\in \mathbb{N}}$ in $G$ is eventually
-equal to $1_{G}$ is a non-Archimedean CLI Polish subgroup of $H^{\mathbb{N}}$ of complexity class $\boldsymbol{\Sigma }_{2}^{0}$.
+equal to $1_{G}$ is a non-Archimedean CLI Polish subgroup of $H^{\mathbb{
+N}}$ of complexity class $\boldsymbol{\Sigma }_{2}^{0}$.
 Its Polish topology is the product topology under the identification
 \[
  \sigma(H)\cong G^{(\mathbb N)}\times
@@ -598,15 +725,20 @@ Fix $\alpha <\omega _{1}$. We define by recursion on $\gamma \leq \alpha $ a
 decreasing sequence $\left( F_{\gamma }\right) _{\gamma \leq\alpha }$ of
 non-Archimedean Polish subgroups of $H^{I_{0}^{\alpha }}$. We also
 recursively define, for $x\in F_{\gamma }$ and $\left( n;\beta \right) \in
-I_{\leq\gamma}^{\alpha }$, the values $x\left( n;\beta \right) \in H$. We set $F_{0}=H^{I_{0}^{\alpha }}$. If $F_{\delta }$ has been defined for every $\delta <\gamma $, define $F_{<\gamma }=\bigcap_{\delta <\gamma }F_{\delta }$. Let $F_{\gamma }$ contain those $x\in F_{<\gamma }$ such that, for every $\left( n;\beta \right) \in I_{\gamma }^{\alpha }$, the sequence $\boldsymbol{x}\left( n;\beta \right) :=\left( x\left( k,n;\gamma _{k},\beta \right)
+I_{\leq\gamma}^{\alpha }$, the values $x\left( n;\beta \right) \in H$. We set $F_{0}=H^{I_{0}^{\alpha }}$. If $F_{\delta }$ has been defined for every $\delta <\gamma $, define $F_{<\gamma }=\bigcap_{\delta <\gamma }F_{\delta }$
+. Let $F_{\gamma }$ contain those $x\in F_{<\gamma }$ such that, for every $\left( n;\beta \right) \in I_{\gamma }^{\alpha }$, the sequence $\boldsymbol{
+x}\left( n;\beta \right) :=\left( x\left( k,n;\gamma _{k},\beta \right)
 \right) _{k\in \omega }$ is convergent in $H$. For $x\in F_{\gamma }$ and $\left( n;\beta \right) \in I_{\gamma }^{\alpha }$, we define $x\left(
-n;\beta \right) $ to be the limit of $\boldsymbol{x}\left( n;\beta \right) $. Then we have that the non-Archimedean Polish group topology on $F_{\gamma
+n;\beta \right) $ to be the limit of $\boldsymbol{x}\left( n;\beta \right) $
+. Then we have that the non-Archimedean Polish group topology on $F_{\gamma
 } $ is induced by the restriction of the continuous pseudo-ultralength
 functions on $F_{\delta }$ for $\delta <\gamma $ together with the
-pseudo-ultralength function\begin{equation*}
+pseudo-ultralength function
+\begin{equation*}
 L_{\gamma }^{\left( n;\beta \right) }\left( x\right) =L_{\infty }\left( 
 \boldsymbol{x}\left( n;\beta \right) \right)
-\end{equation*}for $\left( n;\beta \right) \in I_{\gamma }^{\alpha }$. This concludes the
+\end{equation*}
+for $\left( n;\beta \right) \in I_{\gamma }^{\alpha }$. This concludes the
 recursive definition of the non-Archimedean Polish subgroups $F_{\gamma
 } $ of $H^{I_{0}^{\alpha }}$ for $\gamma \leq \alpha $. Notice that in
 particular $F_{\alpha }$ contains the elements $x\in F_{<\alpha }$ such that 
@@ -636,11 +768,13 @@ Adopt the notations above. Suppose that $\alpha
 rank $\lambda $ and complexity class $\boldsymbol{\Pi }_{\lambda }^{0}$ in $H^{I_{0}^{\alpha }}$.
 
 \item If $n=0$, then $Z_{1+\lambda }$ and $F_{1+\lambda }$ have Solecki rank 
-$\lambda +1$ in $H^{I_{0}^{\alpha }}$, and complexity class $\boldsymbol{\Sigma }_{1+\lambda +1}^{0}$ and $\boldsymbol{\Pi }_{1+\lambda +2}^{0}$,
+$\lambda +1$ in $H^{I_{0}^{\alpha }}$, and complexity class $\boldsymbol{
+\Sigma }_{1+\lambda +1}^{0}$ and $\boldsymbol{\Pi }_{1+\lambda +2}^{0}$,
 respectively;
 
 \item if $n\geq 1$, then $Z_{1+\lambda+n }$ and $F_{1+\lambda+n }$ have Solecki
-rank $\lambda +n+1$ in $H^{I_{0}^{\alpha }}$, and complexity class $D(\boldsymbol{\Pi }_{1+\lambda +n+1}^{0})$ and $\boldsymbol{\Pi }_{1+\lambda
+rank $\lambda +n+1$ in $H^{I_{0}^{\alpha }}$, and complexity class $D(
+\boldsymbol{\Pi }_{1+\lambda +n+1}^{0})$ and $\boldsymbol{\Pi }_{1+\lambda
 +n+2}^{0}$, respectively.
 \end{enumerate}
 \end{theorem}
@@ -675,8 +809,7 @@ at stage zero use the density of $S_\alpha$ in $F_0$. We have proved
                   \quad(1+\xi\leq\alpha).
 \]
 Thus the required density and interior stage identities follow from
-the finite-child closure argument for $S_\alpha$; they do not
-require $\sigma(H)\subseteq\mathrm c(H)$, which is false.
+the finite-child closure argument for $S_\alpha$.
 The identical sandwich argument applies to $F_\alpha$ and, at
 a positive limit $\mu\leq\alpha$, to $F_{<\mu}$.
 

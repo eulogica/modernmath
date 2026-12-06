@@ -5,12 +5,12 @@ A continuous homomorphism between Polish groups can have a range that is far
 from closed. Its range nevertheless carries a natural Polish group topology,
 inherited from the quotient by the kernel, and is a Borel subset of the
 target. These ranges are the Polish subgroups of this section. The
-terminology is that of Lupini's manuscript {cite}`LupiniPolishSubgroups2026`,
+terminology is that of Lupini's paper {cite}`LupiniPolishSubgroupsArXiv2026`,
 which is adopted throughout the encyclopaedia; in most of the literature these
 subgroups are called Polishable. Solecki's canonical approximation of a Polish
 subgroup by a decreasing transfinite sequence of Polish subgroups connects its
 intrinsic topology with its Borel complexity, which is the subject of
-[](#sec-complexity-classes). The results of the manuscript, with their
+[](#sec-complexity-classes). The results of the paper, with their
 proofs, are reproduced in
 [](#sec-proofs-polish-subgroups)–[](#sec-proofs-operator-ranges).
 
@@ -31,10 +31,9 @@ $$
 
 It is the orbit equivalence relation of the action $h\cdot x=xh^{-1}$ of $H$
 on $G$, which makes $G$ a Polish $H$-space
-(Section 2 of {cite}`LupiniPolishSubgroups2026`); see also
+(Section 2 of {cite}`LupiniPolishSubgroupsArXiv2026`); see also
 Section 2.2 of {cite}`BeckerKechris1996`. Polish subgroups are usually called
-*Polishable subgroups* (Section 1.6 of {cite}`BeckerKechris1996`; Section 1.2 of {cite}`FarahSolecki2006`); the term used here is that of
-{cite}`LupiniPolishSubgroups2026`.
+*Polishable subgroups* (Section 1.6 of {cite}`BeckerKechris1996`; Section 1.2 of {cite}`FarahSolecki2006`); the term used here is that of {cite}`LupiniPolishSubgroupsArXiv2026`.
 :::
 
 :::{prf:proposition} Ranges of continuous homomorphisms
@@ -45,7 +44,7 @@ subgroup of $G$ if and only if there are a Polish group $K$ and a continuous
 homomorphism $\varphi\colon K\to G$ with $\varphi(K)=H$. A Polish group
 topology on $H$ whose open sets are Borel in $G$ is unique, generates the
 Borel structure that $H$ inherits from $G$, and makes the inclusion map
-$H\to G$ continuous (Section 2 of {cite}`LupiniPolishSubgroups2026`).
+$H\to G$ continuous (Section 2 of {cite}`LupiniPolishSubgroupsArXiv2026`).
 :::
 
 :::{prf:proof}
@@ -107,7 +106,7 @@ $\Gamma$ one of $\boldsymbol{\Sigma}^0_\xi$, $\boldsymbol{\Pi}^0_\xi$ and
 $D(\boldsymbol{\Pi}^0_\xi)$, a set $A\subseteq X$ has *complexity class*
 $\Gamma$ if $A\in\Gamma(X)$ and $X\setminus A\notin\Gamma(X)$, that is, if it
 belongs to $\Gamma$ and not to the dual class
-(Introduction of {cite}`LupiniPolishSubgroups2026`). A proper open subgroup of a
+(Subsection 1.1 of {cite}`LupiniPolishSubgroupsArXiv2026`). A proper open subgroup of a
 Polish group is clopen, so the classification of
 [](#sec-complexity-classes) concerns nonopen subgroups.
 :::
@@ -115,13 +114,14 @@ Polish group is clopen, so the classification of
 :::{prf:definition} Potential complexity
 :label: def-cc-potential-complexity
 
-Let $\Gamma$ be one of the classes $\boldsymbol{\Sigma}^0_\xi$,
+Let $\Gamma$ be a class of sets in Polish spaces closed under continuous
+preimages, such as one of the classes $\boldsymbol{\Sigma}^0_\xi$,
 $\boldsymbol{\Pi}^0_\xi$ or $D(\boldsymbol{\Pi}^0_\xi)$ of
 {prf:ref}`def-cc-complexity-class`. An equivalence relation $E$ on a
 Polish space $X$ is *potentially* $\Gamma$ if there is a Polish topology
 on $X$, with the same Borel sets as the given one, in which $E$ belongs to
 $\Gamma(X\times X)$. The notion is due to Louveau
-(Definition 1, p. 152 of {cite}`Louveau1994`); see also {cite}`HKL1998`.
+(Definition 1, p. 152 of {cite}`Louveau1994`); see also p. 65 of {cite}`HKL1998`.
 :::
 
 :::{prf:theorem} Potential complexity of coset relations
@@ -132,12 +132,16 @@ $1\leq\xi<\omega_1$ and every
 $\Gamma\in\{\boldsymbol{\Sigma}^0_\xi,\boldsymbol{\Pi}^0_\xi,
 D(\boldsymbol{\Pi}^0_\xi)\}$, the coset relation $E_H^G$ is potentially
 $\Gamma$ if and only if $H\in\Gamma(G)$. In particular, $E_H^G$ is potentially
-closed exactly when $H$ is closed. For the classes
-$\boldsymbol{\Sigma}^0_2$ and $\boldsymbol{\Pi}^0_\xi$ the equivalence holds
-for every Borel subgroup $H$ of $G$, with no normality assumption
-(Sections 3 and 7 of {cite}`LupiniPolishSubgroups2026`). For the higher-level classes
-the equivalence is Propositions 5.1–5.2 of {cite}`HKL1998`.
+closed exactly when $H$ is closed. The equivalence holds for every Borel
+subgroup $H$ of $G$, with no normality assumption
+(Proposition 3.1 of {cite}`LupiniPolishSubgroupsArXiv2026`); for Polish subgroups and
+$\xi\geq3$ it is due to Hjorth, Kechris and Louveau
+(Propositions 5.1–5.2 of {cite}`HKL1998`).
 :::
+
+A $G_\delta$ Polish subgroup is closed ({prf:ref}`thm-farah-solecki`), so
+$E_H^G$ is even potentially $\boldsymbol{\Pi}^0_2$ only when $H$ is closed
+({prf:ref}`thm-cc-polishable-complexity`(1)).
 
 :::{prf:definition} Solecki subgroups and Solecki rank
 :label: def-cc-solecki-subgroups
@@ -166,7 +170,7 @@ Polish group topology. Each is a Polish subgroup of $G$ containing $H$ as a
 dense subgroup, and the sequence reaches $H$ at a countable stage
 (Theorem 2.1 of {cite}`Solecki1999`); the least such stage is the *Solecki
 rank* of $H$ in $G$, written $\operatorname{rank}_{\mathrm{Sol}}(H,G)$
-(Section 4 of {cite}`LupiniPolishSubgroups2026`). The Solecki subgroups were also
+(Section 4 of {cite}`LupiniPolishSubgroupsArXiv2026`). The Solecki subgroups were also
 studied in {cite}`Solecki2009,FarahSolecki2006`.
 Compare {prf:ref}`rem-solecki-subfunctors`.
 :::
@@ -177,7 +181,7 @@ Compare {prf:ref}`rem-solecki-subfunctors`.
 Let $H$ be a Polish subgroup of a Polish group $G$ and let $\alpha<\omega_1$.
 Then $s_\alpha^H(G)$ is the smallest
 $\boldsymbol{\Pi}^0_{1+\alpha+1}$ subgroup of $G$ containing $H$
-(Section 5 of {cite}`LupiniPolishSubgroups2026`).
+(Theorem 5.4 of {cite}`LupiniPolishSubgroupsArXiv2026`).
 :::
 
 :::{prf:theorem} Farah–Solecki
@@ -197,7 +201,7 @@ is non-Archimedean, and let $\lambda<\omega_1$ be zero or a limit ordinal. If
 $H\in\boldsymbol{\Sigma}^0_{1+\lambda+2}(G)$, then
 $H\in\boldsymbol{\Sigma}^0_{1+\lambda+1}(G)$. For positive limits $\lambda$
 this follows from Theorem 4.1(iii) of {cite}`HKL1998`; the case $\lambda=0$ is
-proved in Section 6 of {cite}`LupiniPolishSubgroups2026`.
+proved in Proposition 6.6 of {cite}`LupiniPolishSubgroupsArXiv2026`.
 :::
 
 :::{prf:theorem} {cite:t}`Hjorth2006`

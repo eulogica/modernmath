@@ -1,8 +1,8 @@
 \section{Proofs: coset maps and the Saint Raymond rank}\label{sec:proofs-coset-maps}
 
 This section continues Section~\ref{sec:proofs-polish-subgroups}. It
-reproduces Sections~7 and~8 of the manuscript \cite{LupiniPolishSubgroups2026}, in
-its version of 24 November 2026, with the conventions described there.
+reproduces Sections~7 and~8 of the paper \cite{LupiniPolishSubgroupsArXiv2026},
+in its second arXiv version, with the conventions described there.
 
 \subsection{Coset maps and canonical approximations}\label{sec:cc-coset-maps}
 Potential complexity translates Borel reductions of coset relations
@@ -34,8 +34,6 @@ In particular, if $\overline f$ is bijective, then
  N\in\Gamma(G)
  \quad\Longleftrightarrow\quad M\in\Gamma(H).
 \]
-The subgroups are not required to be normal, and $f$ is not
-required to be a homomorphism.
 \end{corollary}
 
 \begin{proof}
@@ -84,8 +82,8 @@ the image by $N$.
 \begin{proof}
 Take
 \[
- G=\mathbb{R}\times\mathbb Z/2\mathbb Z,\qquad
- N=\mathbb Q\times\{0\},\qquad S=s_0^N(G)=\mathbb{R}\times\{0\}.
+ G=\mathbb R\times\mathbb Z/2\mathbb Z,\qquad
+ N=\mathbb Q\times\{0\},\qquad S=s_0^N(G)=\mathbb R\times\{0\}.
 \]
 The countable subgroup $N$ is Polish in its discrete topology.
 Put $a=(\sqrt2,0)$, $b=(0,1)$, $C=a+N$, and $D=b+N$, and define
@@ -124,59 +122,9 @@ For nonabelian groups, the left translation $x\mapsto ba^{-1}x$
 maps $aN$ onto $bN$. Thus the same construction works with left
 cosets and is not confined to the zero stage.
 
-To treat quotient homomorphisms without an abelianity assumption,
-we first record a multiplicative-complexity criterion that does not
-require the inverse-image subgroup to be Polish.
-
-\begin{proposition}[Multiplicative complexity for Borel subgroups]\label{prop:cc-borel-multiplicative}
-Let $K$ be a Borel subgroup of a Polish group $P$, and let
-$1\le\xi<\omega_1$. Then $E_K^P$ is potentially $\boldsymbol{\Pi}^0_\xi$
-if and only if $K\in\boldsymbol{\Pi}^0_\xi(P)$.
-Neither normality nor a compatible Polish group topology on $K$ is required.
-\end{proposition}
-\begin{proof}
-The reverse implication follows from continuity of
-$(x,y)\mapsto x^{-1}y$. For the forward implication, let
-$r:P\to Y$ be a Borel reduction to a $\boldsymbol{\Pi}^0_\xi$ equivalence
-relation on a Polish space $Y$. Choose a comeager $G_\delta$
-set $C\subseteq P$ on which $r$ is continuous. There is
-$B\in\boldsymbol{\Pi}^0_\xi(P^2)$ with
-\[
- B\cap C^2=E_K^P\cap C^2.
-\]
-For $u\in P$, define
-\[
- A_u=\{x\in P:(x,xu)\in B\}.
-\]
-On the comeager set $C\cap Cu^{-1}$, membership in $A_u$ holds
-everywhere if $u\in K$ and nowhere if $u\notin K$. Therefore
-\[
- K=\{u\in P:A_u\text{ is comeager in }P\}.
-\]
-The relation $\{(u,x):x\in A_u\}$ is $\boldsymbol{\Pi}^0_\xi$, being a
-continuous preimage of $B$. The comeager-section quantifier
-preserves multiplicative Borel classes, so $K\in\boldsymbol{\Pi}^0_\xi(P)$.
-
-For completeness, this quantifier fact follows by simultaneous
-induction with preservation of additive classes by the
-nonmeager-section quantifier; see \cite[Exercises~22.22--22.23]{Kechris1995}.
-For open sets a nonmeager section is exactly a nonempty section,
-and projection of an open set is open. For
-$A=\bigcup_n B_n$ with $B_n$ in lower multiplicative classes,
-the section $A_u$ is nonmeager exactly when some $(B_n)_u$ is
-comeager in some member of a countable open basis. This proves
-the additive step; complements give the multiplicative step.
-\end{proof}
-
-For a Polish subgroup $N$ of a Polish group $G$, recall that its
-\emph{Solecki rank} is the least countable ordinal at which its
-sequence of Solecki subgroups reaches $N$. We write
-\[
- \operatorname{rank}_{\mathrm{Sol}}(N,G)
- =\min\{\alpha<\omega_1:s_\alpha^N(G)=N\}.
-\]
-Such an ordinal exists for every Polish subgroup, as recalled in Section~\ref{sec:cc-solecki}. Since $s_0^N(G)=\overline N^{\,G}$,
-the rank is zero exactly when $N$ is closed in $G$.
+Coset injections do not increase the Solecki rank
+$\operatorname{rank}_{\mathrm{Sol}}$ defined in
+Section~\ref{sec:cc-solecki}.
 
 \begin{corollary}[Solecki rank under coset injections]\label{cor:cc-solecki-rank-borel}
 Let $N\leq G$ and $M\leq H$ be Polish subgroups of arbitrary
@@ -187,17 +135,15 @@ an injection $\overline f:G/N\to H/M$, $gN\mapsto f(g)M$. Then
  \leq \operatorname{rank}_{\mathrm{Sol}}(M,H).
 \]
 If $\overline f$ is bijective, then the Solecki ranks are equal.
-No normality, multiplicativity, or preservation of the distinguished
-coset is required.
 \end{corollary}
 \begin{proof}
-\uses{thm:cc-characterize-solecki, prop:cc-borel-multiplicative, cor:cc-coset-bijection}
+\uses{thm:cc-characterize-solecki, prop:cc-criterion, cor:cc-coset-bijection}
 The injection hypothesis means that $f$ is a Borel reduction from
 $E_N^G$ to $E_M^H$.
 Put $\rho=\operatorname{rank}_{\mathrm{Sol}}(M,H)$ and
 $\xi=1+\rho+1$. By Theorem~\ref{thm:cc-characterize-solecki},
 $M=s_\rho^M(H)\in\boldsymbol{\Pi}^0_\xi(H)$, so $E_M^H\in\boldsymbol{\Pi}^0_\xi(H^2)$.
-The reduction and Proposition~\ref{prop:cc-borel-multiplicative}
+The reduction and Proposition~\ref{prop:cc-criterion}
 give $N\in\boldsymbol{\Pi}^0_\xi(G)$. Minimality in Theorem~\ref{thm:cc-characterize-solecki}
 therefore gives $s_\rho^N(G)=N$, proving the inequality.
 For a coset bijection, the inverse admits a Borel lift by
@@ -251,7 +197,7 @@ $f(S_\alpha)=T_\alpha$.
 \end{enumerate}
 \end{corollary}
 \begin{proof}
-\uses{thm:cc-characterize-solecki, prop:cc-borel-multiplicative, cor:cc-relativize}
+\uses{cor:cc-solecki-nonnormal, thm:cc-characterize-solecki, prop:cc-criterion}
 For $n\in N$ and $x\in G$, the assumptions give
 $f(xn)M=f(x)f(n)M=f(x)M$. Also $f(1_G)\in M$.
 Thus $F$ is well-defined and pointed.
@@ -276,19 +222,13 @@ Consequently,
 \]
 Thus $f$ reduces $E_K^G$ to $E_{T_\alpha}^H$.
 By Theorem~\ref{thm:cc-characterize-solecki}, $T_\alpha\in\boldsymbol{\Pi}^0_\xi(H)$.
-Proposition~\ref{prop:cc-borel-multiplicative} yields
-$K\in\boldsymbol{\Pi}^0_\xi(G)$, and the minimality assertion of
-Theorem~\ref{thm:cc-characterize-solecki} gives $S_\alpha\subseteq K$.
-This application does not require $K$ to be a Polish subgroup: alternatively,
-Corollary~\ref{cor:cc-relativize} gives
-$K\cap S_\alpha\in\boldsymbol{\Pi}^0_2(S_\alpha)$.
-This is a closed subgroup of $S_\alpha$: a $G_\delta$ subgroup is
-comeager in its closure, and Pettis's theorem makes it open, hence
-closed, there. It contains the dense subgroup $N$, so it equals
-$S_\alpha$.
+Proposition~\ref{prop:cc-criterion}, applied to the Borel subgroup $K$,
+yields $K\in\boldsymbol{\Pi}^0_\xi(G)$. The minimality assertion of
+Theorem~\ref{thm:cc-characterize-solecki} concerns arbitrary
+subgroups in this class, and gives $S_\alpha\subseteq K$.
 This proves Item~(1).
 
-The fiber of $F$ over the distinguished coset is represented
+The fibre of $F$ over the distinguished coset is represented
 by $f^{-1}(M)$. Equation~\eqref{eq:cc-nonnormal-difference} gives
 \[
  x^{-1}y\in f^{-1}(M)
@@ -339,9 +279,12 @@ and, equivalently,
 If in addition $f:G\to H$ is surjective, then
 $f(S_\alpha)=T_\alpha$ for every $\alpha$.
 \end{enumerate}
-No commutativity assumption is needed. In Item~(2), injectivity
-alone does not imply Item~(3), or equality of the stage preimages.
+In Item~(2), injectivity of $\varphi$ alone does not imply Item~(3),
+or equality of the stage preimages.
 \end{corollary}
+
+The abelian instance of Item~(1) is
+\cite[Theorem~4.17, p.~23]{Lupini2024Heart}.
 \begin{proof}
 \uses{cor:cc-solecki-nonnormal, cor:cc-solecki-rank-borel, cor:cc-coset-bijection}
 Conjugations preserve the distinguished normal subgroups and
@@ -365,10 +308,6 @@ Corollary~\ref{cor:cc-solecki-nonnormal}(3).
 That result gives Item~(3), including the assertion for a
 surjective lift.
 
-The abelian instance of Item~(1) is
-\cite[Theorem~4.17, p.~23]{Lupini2024Heart}.
-The proof uses only multiplicative complexity and the
-minimality theorem for Solecki subgroups.
 For the final assertion, take $G=\mathbb R$, $N=\{0\}$,
 $H=\mathbb R^2$, $M=\mathbb Q^2$, and $f(x)=(x,\sqrt2x)$.
 Then $f^{-1}(M)=\{0\}$, so the quotient homomorphism is injective,
@@ -376,10 +315,76 @@ but $T_0=\overline M=H$ and $S_0=\{0\}$, whence
 $f^{-1}(T_0)=\mathbb R\ne S_0$.
 \end{proof}
 
-The next theorem gives the same list under a hypothesis on the coset relation. Recall that a Borel equivalence relation is
-\emph{classifiable by countable structures} if it Borel reduces to
-isomorphism of countable structures in some countable language,
-equivalently to the orbit relation of a Borel $S_\infty$-action.
+The next theorem gives the same list under a hypothesis on the coset
+relation. Recall that an equivalence relation on a standard Borel
+space is \emph{classifiable by countable structures} if it Borel
+reduces to isomorphism of countable structures in some countable
+language, equivalently to isomorphism of binary relations on $\mathbb N$
+\cite[p.~62]{Friedman2000}. To apply the results of Hjorth, Kechris, and
+Louveau on orbit relations, we first replace the target by a Borel
+orbit relation. For an equivalence relation $E$ on a standard Borel
+space $X$, let $E^{+}$ be the equivalence relation on $X^{\mathbb N}$ given
+by $(x_n)_n\mathrel{E^{+}}(y_n)_n$ if and only if every $x_n$ is
+$E$-related to some $y_m$ and every $y_m$ is $E$-related to some
+$x_n$. Friedman defines equivalence relations $T(\alpha)$, for
+$\alpha<\omega_1$, by letting $T(0)$ be equality on $\mathbb N$,
+$T(\alpha+1)=T(\alpha)^{+}$, and letting $T(\lambda)$ be the disjoint
+sum of the relations $T(\alpha)$, $\alpha<\lambda$, at limits $\lambda$
+\cite[p.~62]{Friedman2000}.
+
+\begin{lemma}\label{lem:cc-css-borel-target}
+Let $E$ be a Borel equivalence relation on a standard Borel space $X$.
+If $E$ is classifiable by countable structures, then there are a
+non-Archimedean Polish group $Q$, a standard Borel space $Y$ with a
+Borel action of $Q$ whose orbit equivalence relation $F$ is Borel,
+and a Borel reduction of $E$ to $F$.
+\end{lemma}
+
+\begin{proof}
+By \cite[Theorem~1.5]{Friedman2000}, $E$ is Borel reducible to $T(\alpha)$
+for some $\alpha<\omega_1$. It therefore suffices to show, by
+induction on $\alpha$, that $T(\alpha)$ is Borel reducible to the
+orbit relation $F_\alpha$ of a Borel action of a non-Archimedean
+Polish group $Q_\alpha$ on a standard Borel space $Y_\alpha$, with
+$F_\alpha$ Borel. For $\alpha=0$, let $Q_0$ be trivial and $Y_0=\mathbb N$.
+
+Suppose that $f\colon X_\alpha\to Y_\alpha$ reduces $T(\alpha)$, on
+its domain $X_\alpha$, to $F_\alpha$. Let $Q_{\alpha+1}$ be the
+semidirect product $Q_\alpha^{\mathbb N}\rtimes S_\infty$, in which
+$S_\infty$ permutes the coordinates, acting on $Y_\alpha^{\mathbb N}$ by
+\[
+ \bigl((q_n)_n,\pi\bigr)\cdot(y_n)_n
+   =\bigl(q_{\pi^{-1}(n)}\cdot y_{\pi^{-1}(n)}\bigr)_n.
+\]
+This is a Borel action of a non-Archimedean Polish group: for
+$k\in\mathbb N$ and an open subgroup $V$ of $Q_\alpha$, the elements with
+$q_n\in V$ and $\pi(n)=n$ for $n<k$ form an open subgroup, and these
+subgroups form a basis at the identity. Two sequences $(y_n)_n$ and
+$(z_n)_n$ lie in the same orbit if and only if there is a bijection
+$\pi$ of $\mathbb N$ with $z_n\mathrel{F_\alpha}y_{\pi^{-1}(n)}$ for every $n$,
+that is, if and only if every $F_\alpha$-class contains as many
+terms of $(y_n)_n$ as of $(z_n)_n$. Equivalently, for every $n$ the
+sets $\{m:y_m\mathrel{F_\alpha}y_n\}$ and
+$\{m:z_m\mathrel{F_\alpha}y_n\}$ have the same cardinality, and
+likewise with the roles of the two sequences interchanged. For each
+$k$, the condition that such a set has at least $k$ elements is
+Borel, so the orbit relation $F_{\alpha+1}$ is Borel. Fix a surjection
+$p\colon\mathbb N\to\mathbb N$ whose fibres are all infinite, and put
+$g((x_n)_n)=(f(x_{p(n)}))_n$. Each $F_\alpha$-class meets a sequence
+in the range of $g$ in either no term or infinitely many terms.
+Hence $g((x_n)_n)$ and $g((x'_n)_n)$ lie in the same orbit if and only
+if the terms of the two sequences meet the same $F_\alpha$-classes,
+that is, if and only if $(x_n)_n\mathrel{T(\alpha+1)}(x'_n)_n$.
+
+At a limit $\lambda$, with reductions
+$f_\alpha\colon X_\alpha\to Y_\alpha$ for $\alpha<\lambda$, let
+$Y_\lambda$ be the disjoint sum of the spaces $Y_\alpha$, and let the
+non-Archimedean Polish group $Q_\lambda=\prod_{\alpha<\lambda}Q_\alpha$
+act on $Y_\alpha$ through its $\alpha$-th coordinate. The orbit
+relation is the disjoint sum of the relations $F_\alpha$, which is
+Borel, and the disjoint sum of the maps $f_\alpha$ reduces
+$T(\lambda)$ to it.
+\end{proof}
 
 \begin{theorem}[Coset relations classifiable by countable structures]\label{thm:cc-countable-structures}
 \uses{def:classifiable}
@@ -399,45 +404,29 @@ Moreover, for every Polish subgroup $K$ of $G$ with $N\leq K\leq G$,
  \ell_{\boldsymbol\Delta}(K/N)\leq\tfrac12,
 \end{equation}
 equivalently, $N\in\Gamma_{1/2}(K)=\boldsymbol\Sigma^0_2(K)$.
-These conclusions do not require $G$ to be abelian or $N$ to be normal.
 \end{theorem}
 
-The upper list also follows directly from the potential-complexity
-classification in \cite[Theorem~1]{HKL1998}, together
-with Theorem~\ref{thm:cc-polishable-complexity}. The proof below
-also records the useful relative collapse
+The first step of the proof shows that $E_N^K$ is Borel bireducible
+with the orbit relation of a Polish $Q$-space, where $Q$ is
+isomorphic to a closed subgroup of $S_\infty$. Applied with $K=G$,
+this allows one to read off the list \eqref{eq:cc-countable-structures-list}
+also from the potential-complexity classification
+\cite[Theorem~1]{HKL1998}, together with
+Theorem~\ref{thm:cc-polishable-complexity}. We derive it instead from
+Theorem~\ref{thm:cc-complexity} and the relative collapse
 \eqref{eq:cc-countable-structures-collapse}.
 
 \begin{proof}
-\uses{thm:cc-polishable-complexity, thm:cc-complexity, cor:cc-relativize, thm:cc-classification-nonarchimedean}
+\uses{thm:cc-countable-structures, lem:cc-css-borel-target, thm:cc-polishable-complexity, thm:cc-complexity, cor:cc-relativize, thm:cc-classification-nonarchimedean}
 We first prove \eqref{eq:cc-countable-structures-collapse}.
 The inclusion $K\to G$ is continuous and reduces $E_N^K$ to
 $E_N^G$, so $E_N^K$ is classifiable by countable structures.
 Since $N$ is Polish, $E_N^K$ is a Borel orbit equivalence
 relation, induced by the continuous action $n\cdot x=xn^{-1}$.
 
-We spell out the bounded-rank coding step. Friedman's boundedness
-theorem \cite[Lemma~1.1 and Theorem~1.5]{Friedman2000} reduces the Borel
-relation $E_N^K$ to equality of codes for hereditarily countable sets
-of some fixed countable rank bound. Such a code can be converted
-Borelly into a pointed well-founded extensional membership structure
-on the transitive closure of the singleton containing its coded set,
-rooted at that set. Repeated names for the same element are identified by
-bounded-rank recursion; choosing the least name in each class makes
-this conversion Borel. To allow finite as well as infinite domains,
-use an active subset of $\mathbb N$ and infinitely many unused
-points. The active domain, root, and membership relation are part
-of the countable structure.
-
-For a fixed countable bound on the membership rank, these structures
-form an $S_\infty$-invariant Borel class $Y$. Two structures are
-isomorphic exactly when their roots have the same Mostowski collapse:
-their active domains code precisely the transitive closures, and an
-isomorphism extends to a permutation of $\mathbb N$ using the unused
-points. Equality of the collapses is Borel by recursion on the fixed
-rank bound, so isomorphism on $Y$ is a Borel relation $F$ and
-$E_N^K\leq_B F$. Equivalently one can use the iterated-countable-set
-coding of \cite[Definition~1.1 and Lemmas~1.2--1.4, pp.~71--72]{HKL1998}.
+By Lemma~\ref{lem:cc-css-borel-target}, there are a non-Archimedean
+Polish group $Q$, a standard Borel $Q$-space $Y$ whose orbit relation
+$F$ is Borel, and a Borel reduction $f\colon K\to Y$ of $E_N^K$ to $F$.
 Orbit equivalence relations are idealistic: on each orbit $xN$,
 the subsets $A$ for which
 \[
@@ -449,17 +438,17 @@ parameter space $Z$ and Borel $B\subseteq Z\times K$, the condition
 that $\{n\in N:(z,xn^{-1})\in B\}$ is meager is Borel in $(z,x)$
 by the category quantifier. This is the parameter-dependent definition
 of idealistic in the authors' Corrections note to \cite{KechrisMacdonald2016}.
-Thus the Kechris--Macdonald classwise embedding theorem
-\cite[Lemma~3.8, p.~191, with the authors' Corrections]{KechrisMacdonald2016} applies. It gives an $F$-invariant Borel
-set $Y_0\subseteq Y$ such that $E_N^K$ is classwise Borel
-isomorphic, and hence Borel bireducible, with $F\mathbin{\upharpoonright}Y_0$.
-This restriction is again the orbit relation of a Borel
-$S_\infty$-action. By the Becker--Kechris theorem
-\cite[Theorem~4.4.6]{Gao2009}, the Borel structure of $Y_0$ carries a
-Polish topology, with the same Borel sets, for which that action is
-continuous. This changes neither the Borel structure of
-$F\mathbin{\upharpoonright}Y_0$ nor its potential complexity classes,
-and puts it in the form required by the results cited below.
+Thus \cite[Lemma~3.8, p.~191, with the authors' Corrections]{KechrisMacdonald2016}
+applies. The $F$-saturation $Y_0$ of $f(K)$ is a $Q$-invariant Borel
+subset of $Y$, and $E_N^K$ is classwise Borel isomorphic, and hence
+Borel bireducible, with $F\mathbin{\upharpoonright}Y_0$. This
+restriction is the orbit relation of the Borel action of $Q$ on $Y_0$.
+By the Becker--Kechris theorem \cite[Theorem~4.4.6]{Gao2009},
+$Y_0$ carries a Polish topology, with the same Borel sets, for which
+this action is continuous, and $Q$ is isomorphic to a closed subgroup
+of $S_\infty$ \cite[Theorem~2.4.1]{Gao2009}. The change of
+topology affects neither $F\mathbin{\upharpoonright}Y_0$ nor its
+potential complexity classes.
 
 If $N\in\boldsymbol{\Sigma}^0_3(K)$, continuity of
 $(x,y)\mapsto x^{-1}y$ gives
@@ -502,10 +491,17 @@ are precisely those in \eqref{eq:cc-countable-structures-list}.
 
 Finally, the realisation assertion of Theorem~\ref{thm:cc-classification-nonarchimedean}, with its
 proof in Section~\ref{sec:cc-existence}, supplies a non-Archimedean Polish
-subgroup of $\mathbb Z^\mathbb{N}$ for each listed class.
+subgroup of $\mathbb Z^\mathbb N$ for each listed class.
 Every Borel action of a non-Archimedean Polish group has an
-orbit relation classifiable by countable structures. Applying
-this to the translation action proves the converse.
+orbit relation classifiable by countable structures: up to
+isomorphism the group is a closed subgroup of $S_\infty$
+\cite[Theorem~2.4.1]{Gao2009}, its action extends to a
+Borel $S_\infty$-action in which every orbit contains exactly one of
+the original orbits \cite[Theorem~2.3.5(a)]{BeckerKechris1996},
+and the logic action of a language with symbols of unbounded arity is
+a universal Borel $S_\infty$-action
+\cite[Theorem~2.7.3]{BeckerKechris1996}. Applying this to the
+translation action proves the converse.
 \end{proof}
 
 Relative to \eqref{eq:cc-upper}, Theorem~\ref{thm:cc-countable-structures}
@@ -516,14 +512,14 @@ excludes precisely the least indices
  \lambda+\tfrac12+\varepsilon
  \quad(\lambda\text{ zero or a countable limit}).
 \]
-The exclusion concerns exact Borel classes, not membership in the
-corresponding cumulative pointclasses. The realisation assertion
+The exclusion concerns exact complexity classes, not membership in
+the corresponding cumulative pointclasses. The realisation assertion
 shows that no further index in \eqref{eq:cc-countable-structures-list}
 can be excluded under this hypothesis alone.
 
 \subsection{The Saint Raymond rank}\label{sec:cc-sr}
 
-Saint Raymond introduced in \cite[Definition 18]{SaintRaymond1976}
+Saint Raymond introduced in \cite[D\'efinition~18]{SaintRaymond1976}
 a notion of rank (therein called \emph{degree}) for Fr\'echet
 subspaces of Fr\'{e}chet spaces; see Section \ref{sec:cc-frechetable}. We
 consider in this section the natural generalisation of such a notion to
@@ -531,14 +527,15 @@ Polish subgroups of Polish groups. Recall that for a complexity class $\Gamma $,
 
 \begin{definition}\label{def:cc-degree}
 Suppose that $G$ is a Polish group, and $H\subseteq
-G$ is a Polish subgroup. The \emph{Saint Raymond} \emph{rank }of $H$ is
+G$ is a Polish subgroup. The \emph{Saint Raymond} \emph{rank} of $H$ is
 the least countable ordinal $\alpha $ such that every open subset in the
 Polish group topology of $H$ belongs to $\boldsymbol{\Sigma }_{1+\alpha
 }^{0}(G)|_{H}$.
 \end{definition}
 
 Suppose that $X,Y$ are Polish spaces, and $\alpha $ is a countable ordinal.
-As in \cite[page 216]{SaintRaymond1976}, one can define $\mathcal{B}_{\alpha }\left( X,Y\right) $ to be the set of Borel functions that have
+As in \cite[p.~216]{SaintRaymond1976}, one can define $\mathcal{B
+}_{\alpha }\left( X,Y\right) $ to be the set of Borel functions that have
 class at most $\alpha$, meaning that they are $\boldsymbol{\Sigma }_{1+\alpha }^{0}$-measurable. This is Saint Raymond's indexing convention;
 for infinite $\alpha$ it differs from the usual Baire-class indexing
 in \cite[Definition~24.2 and Theorem~24.3]{Kechris1995}, which uses
@@ -558,9 +555,9 @@ subgroup. Then the Saint Raymond rank is equal to the Solecki rank.
 
 For Fr\'echet subspaces, the underlying linear rank criterion
 is due to Saint Raymond
-\cite[Corollary~45 and Theorem~54]{SaintRaymond1976};
+\cite[Corollaire~45 and Th\'eor\`eme~54]{SaintRaymond1976};
 his canonical approximation is given in
-\cite[Theorem~31 and Corollary~53]{SaintRaymond1976}.
+\cite[Th\'eor\`eme~31 and Corollaire~53]{SaintRaymond1976}.
 The theorem extends this identification to arbitrary Polish subgroups.
 
 \begin{proof}
