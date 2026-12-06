@@ -406,7 +406,7 @@ it can be submitted to Mathlib.
   as they are in the repository.
 * **Every push to `main` is published** at <https://modernmath.com> (mystmd build
   at the root, each area at `/<area>/`, LaTeX build at `/latex/`, proof tree at
-  `/proof-tree/`). Until the switch-over in MERGE-PLAN.md, work on the branch
+  `/proof-tree/`, dependency graphs and Obsidian vaults at `/depgraph/`). Until the switch-over in MERGE-PLAN.md, work on the branch
   `modernmath` or on branches made from it. Work on a branch and
   open a pull request; the build workflow in `.github/workflows/build.yml` must
   pass before merging.
@@ -415,4 +415,12 @@ it can be submitted to Mathlib.
   the proofs of an entry are not in the LaTeX order (`myst/tools/site_map.py`);
   or if raw TeX shows anywhere on the built site, such as maths in a MyST page
   title or a stray `\label` in a MyST file (`latex/tools/check_site.py`).
+* The dependency graph of each area (`/depgraph/<area>/`) is written by
+  `latex/tools/depgraph.py` from the same `\uses` lists as the proof trees, with the
+  links implied by others removed; the same step zips the Obsidian vaults of
+  `tools/obsidian/make_vaults.py` for download. At build time, too, the link to the
+  graph goes under the title of each area's introduction, and the graph of each entry
+  is folded under the head of its page, in both versions; the links block of each
+  statement links to its place in the graph (`#s=<label>`), and the menus of both
+  sites link to `/depgraph/`. Nothing in them is edited by hand.
 * Do not commit build output (`_site/`, `*.aux`, `modernmath.pdf`, ...).

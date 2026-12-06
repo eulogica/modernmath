@@ -59,6 +59,14 @@ project:
     - bibliography.md
 site:
   template: book-theme
+  # Links in the bar at the top of every page.
+  nav:
+    - title: Dependency graphs
+      url: https://modernmath.com/depgraph/
+    - title: Proof trees
+      url: https://modernmath.com/proof-tree/
+    - title: LaTeX version
+      url: https://modernmath.com/latex/
   options:
     # Each part is a folder: modernmath.com/<part>/<entry>.
     folders: true
