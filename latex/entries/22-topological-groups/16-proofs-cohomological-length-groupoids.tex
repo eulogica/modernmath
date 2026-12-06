@@ -5,9 +5,10 @@ This section reproduces, from the preprint of LogicArtificialis
 proofs of the results stated in Section~\ref{sec:cohomological-length-groupoids}. The text is that of the
 preprint, with British spelling: its sections appear as subsections, its
 macros are expanded and its labels renamed, and its introduction, which
-contains no statements, is left out. The preprint has not been refereed. The
-last subsection derives the statements of Section~\ref{sec:cohomological-length-groupoids} from those of the
-preprint.
+contains no statements, is left out. The preprint has not been refereed. Each result of Section~\ref{sec:cohomological-length-groupoids} is proved under its statement there, from those of the preprint.
+As the encyclopaedia requires every result to be proved or sourced, the sources
+of Lemmas~\ref{lem:gcl-phantom-vs-delta} and~\ref{lem:gcl-airo2}, which the
+preprint names in its text, are named in their headers.
 
 \subsection{Background notions}
 
@@ -124,7 +125,7 @@ p, & \text{otherwise}.
 \end{cases}
 \end{equation}
 
-\begin{lemma}
+\begin{lemma}[{\protect\cite[Corollary~2.4]{LupiniNormalizer2026}}]
 \label{lem:gcl-phantom-vs-delta} For every homogeneous space with a Polish
 cover, $\ell _{\mathbf{\Delta }}=\theta \circ \ell _{\mathrm{Ph}}$.
 Equivalently, the Borel and phantom lengths agree except that, for a
@@ -158,7 +159,7 @@ Borel-length assertions, in items (1) and (2), rest on \cite[Amended
 Theorem~3.3]{LupiniErratum2026}, which replaces the
 potential-$\mathbf{\Sigma }_{2}^{0}$ criterion of \cite[Theorem~3.3(2)]{LupiniJEMS2026}; the statement below is \cite[Lemma~2.5]{LupiniNormalizer2026}.
 
-\begin{lemma}
+\begin{lemma}[{\protect\cite[Lemma~2.5]{LupiniNormalizer2026}}]
 \label{lem:gcl-airo2} Let $\varphi :E/N\rightarrow F/M$ be an injective
 Borel-definable map between homogeneous spaces with Polish covers. Then:
 
@@ -4205,67 +4206,3 @@ Theorem~\ref{thm:gcl-value-pairs}. The pair $(0,1/2)$ is realised.
 These questions concern failure of equality between the two lengths;
 determining which common fractional values $(L,L)$ occur is a separate
 realisation problem.
-
-\subsection{Proofs of statements in Section~\ref{sec:cohomological-length-groupoids}}\label{sec:gcl-encyclopaedia-proofs}
-
-\begin{proof}[Proof of Proposition~\ref{prop:la-gcl-first-solecki}]
-\proves{prop:la-gcl-first-solecki}
-\uses{prop:gcl-first-uniform-solecki-subgroups}
-This is Proposition~\ref{prop:gcl-first-uniform-solecki-subgroups}.
-\end{proof}
-
-\begin{proof}[Proof of Theorem~\ref{thm:la-gcl-closed-range}]
-\proves{thm:la-gcl-closed-range}
-\uses{thm:gcl-compact-open-real-closed-range}
-This is Theorem~\ref{thm:gcl-compact-open-real-closed-range}; the projection
-$\pi_{\mathrm c}$ fixes every value at most $1$, so the projected and the
-unprojected lengths vanish together.
-\end{proof}
-
-\begin{proof}[Proof of Proposition~\ref{prop:la-gcl-zero-half}]
-\proves{prop:la-gcl-zero-half}
-\uses{prop:gcl-value-zero-half-equivalence}
-This is Proposition~\ref{prop:gcl-value-zero-half-equivalence}, in which the
-projection $\pi_{\mathrm c}$ fixes every value involved.
-\end{proof}
-
-\begin{proof}[Proof of Theorem~\ref{thm:la-gcl-coefficients}]
-\proves{thm:la-gcl-coefficients}
-\uses{thm:gcl-additive-coefficients}
-This is Theorem~\ref{thm:gcl-additive-coefficients}.
-\end{proof}
-
-\begin{proof}[Proof of Theorem~\ref{thm:la-gcl-open-source}]
-\proves{thm:la-gcl-open-source}
-\uses{thm:gcl-open-source-exclusion}
-This is Theorem~\ref{thm:gcl-open-source-exclusion}; since $\pi_{\mathrm c}$ is
-monotone and fixes $1$, a projected length is at least $1$ exactly when the
-length is.
-\end{proof}
-
-\begin{proof}[Proof of Theorem~\ref{thm:la-gcl-value-pairs}]
-\proves{thm:la-gcl-value-pairs}
-\uses{thm:gcl-value-pairs}
-This is Theorem~\ref{thm:gcl-value-pairs}.
-\end{proof}
-
-\begin{proof}[Proof of Example~\ref{ex:la-gcl-rotation}]
-\proves{ex:la-gcl-rotation}
-\uses{ex:gcl-best-irrational-rotation}
-This is Example~\ref{ex:gcl-best-irrational-rotation}; the projected values
-$0$ and $\tfrac12$ found there are the lengths themselves.
-\end{proof}
-
-\begin{proof}[Proof of Example~\ref{ex:la-gcl-nonopen}]
-\proves{ex:la-gcl-nonopen}
-\uses{ex:gcl-nonopen-source-effective}
-This is Example~\ref{ex:gcl-nonopen-source-effective}.
-\end{proof}
-
-\begin{proof}[Proof of Corollary~\ref{cor:la-gcl-cartan}]
-\proves{cor:la-gcl-cartan}
-\uses{cor:gcl-open-source-cartan-value-pairs, thm:gcl-value-pairs}
-The groupoid assertions are those of Theorem~\ref{thm:gcl-value-pairs} for groupoids
-with open source map, and the rest is
-Corollary~\ref{cor:gcl-open-source-cartan-value-pairs}.
-\end{proof}

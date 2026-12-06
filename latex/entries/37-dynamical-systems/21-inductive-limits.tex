@@ -27,6 +27,14 @@ nonempty compact metrizable space $X$ in which no point is fixed by $K_j$. In
 particular, $G$ is not extremely amenable.
 \end{theorem}
 
+\begin{proof}
+\uses{thm:ind-main}
+This is Theorem~\ref{thm:ind-main}. The two forms of the hypothesis agree: as
+noted after~\eqref{eq:ind-family}, a compact Lie group $H$ is solvable if and
+only if $H^0$ is a torus and $H/H^0$ is solvable, and a compact connected Lie
+group is abelian exactly when it is a torus.
+\end{proof}
+
 The proof is in Section~\ref{sec:proofs-inductive-limits}.
 
 \begin{corollary}[Codenotti--Lupini \cite{LupiniInductive2026}]\label{cor:lupini-inductive}
@@ -34,6 +42,13 @@ The proof is in Section~\ref{sec:proofs-inductive-limits}.
 With the final topology, none of $SU(\infty)$, $SO(\infty)$, $Sp(\infty)$,
 $U(\infty)$ and $O(\infty)$ is extremely amenable.
 \end{corollary}
+
+\begin{proof}
+\uses{cor:ind-classical-intro}
+This is Corollary~\ref{cor:ind-classical-intro}, with
+$\operatorname{SU}(\infty)=\varinjlim\operatorname{SU}(n)$ and so on, as in
+Section~\ref{sec:ind-main-results}.
+\end{proof}
 
 The proof is in Section~\ref{sec:proofs-inductive-limits}.
 
@@ -59,6 +74,11 @@ trivial, and those of $U(\infty)$ and $O(\infty)$ are $\mathbb{T}$ and
 $\{1,-1\}$, through the determinant.
 \end{theorem}
 
+\begin{proof}
+\uses{thm:ind-dynamics-intro}
+This is Theorem~\ref{thm:ind-dynamics-intro}.
+\end{proof}
+
 The proof is in Section~\ref{sec:proofs-inductive-limits}.
 
 \begin{theorem}[Codenotti--Lupini \cite{LupiniInductive2026}]\label{thm:lupini-inductive-free}
@@ -70,6 +90,16 @@ action of $G$ on $M(G)$ is not free. Nevertheless, the points of $M(G)$ with
 trivial stabiliser form a dense $G_\delta$ set, which has full measure for
 every invariant Radon probability measure on $M(G)$, and such measures exist.
 \end{theorem}
+
+\begin{proof}
+\uses{prop:ind-involution-fixed, thm:ind-classical-free-locus}
+By Proposition~\ref{prop:ind-involution-fixed}, every action of $G$ on a nonempty
+compact Hausdorff space has a point fixed by an element of order two; so no
+such action is free, and in particular the action on $M(G)$ is not free. The
+assertions about the points with trivial stabiliser, and the existence of
+invariant Radon probability measures on $M(G)$, are
+Theorem~\ref{thm:ind-classical-free-locus}.
+\end{proof}
 
 The proof is in Section~\ref{sec:proofs-inductive-limits}.
 
@@ -92,6 +122,13 @@ where $\det$ is the Fredholm determinant, is extremely amenable in the
 topology of the trace norm $\|u-v\|_1=\mathrm{Tr}|u-v|$, and so is its dense
 subgroup $\bigcup_nSU(n)$ with the same topology.
 \end{theorem}
+
+\begin{proof}
+\uses{thm:ind-trace-intro}
+This is the first assertion of Theorem~\ref{thm:ind-trace-intro}: the group
+$G_{\mathrm{tr}}$ is $\bigcup_n\operatorname{SU}(n)$ with the trace-norm metric,
+and $\operatorname{SU}_1$ is its completion~\eqref{eq:ind-suone}.
+\end{proof}
 
 The proof is in Section~\ref{sec:proofs-inductive-limits}.
 

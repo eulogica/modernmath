@@ -67,6 +67,10 @@ For every separable unital Cartan pair, $\tau\geq1$ implies
 $\rho=\tau=d=p=q$ (Corollary 1.1 of {cite}`LupiniAFSpectra2026`).
 :::
 
+:::{prf:proof}
+This is {prf:ref}`cor-afs-rigidity`.
+:::
+
 *Proof summary.* The first assertion is the equality of positive derivation
 and automorphism lengths ({prf:ref}`thm-la-der-equality`), which needs no AF
 hypothesis. For a C*-diagonal of a nuclear algebra, the Weyl groupoid is principal
@@ -85,6 +89,10 @@ algebra $A$ and a standard AF diagonal $D$ of $A$ with
 $\ell(A,D)=\Delta_5(v)$; in particular
 $\ell_{\operatorname{aut}}(A)=\ell_{\operatorname{Aut}}(A)=v$
 (Theorem 1.3 of {cite}`LupiniAFSpectra2026`).
+:::
+
+:::{prf:proof}
+This is {prf:ref}`thm-afs-realizations`.
 :::
 
 *Proof summary.* A compact incidence system consists of compact metrizable
@@ -145,6 +153,11 @@ constant.
 
 :::
 
+:::{prf:proof}
+This is {prf:ref}`thm-afs-spectrum`: items (1)–(3) are its items (i)–(iii),
+and item (4) collects {eq}`eq-afs-specabs`–{eq}`eq-afs-speccart`.
+:::
+
 *Proof summary.* The comparison of derivation and automorphism lengths gives
 the two zero-derivation values and the equality of positive values; the exclusions
 on the scale and the exclusion of the lower fractional values over successor bases
@@ -169,6 +182,11 @@ length $\mathbf T=(0,0,1,0,1)$, although $\mathbf T$ is the dynamical length of 
 reflection crossed product $(C([-1,1])\rtimes\mathbb{Z}/2\mathbb{Z},C([-1,1]))$
 ({prf:ref}`thm-la-dlc-small-values`)
 (Proposition 4.5 of {cite}`LupiniAFSpectra2026`).
+:::
+
+:::{prf:proof}
+This is {prf:ref}`prop-afs-lowexclude`; the reflection crossed product of
+the interval realises $\mathbf T$ by {prf:ref}`thm-la-dlc-small-values`.
 :::
 
 *Proof summary.* For $\mathbf T$ the real cohomological length vanishes, so
@@ -199,6 +217,14 @@ $$
 Consequently $\operatorname{Spec}_{\mathrm{dyn}}(\mathcal A)
 =\operatorname{Spec}_{\mathrm{dyn}}(\mathsf{AF})$
 (Proposition 5.3 and Corollaries 5.4 and 5.8 of {cite}`LupiniAFSpectra2026`).
+:::
+
+:::{prf:proof}
+{prf:ref}`prop-afs-universalaf` gives a $2$-subhomogeneous AF algebra with
+a standard AF diagonal and the asserted lengths, and
+{prf:ref}`cor-afs-universal-fell-structure` gives one that is moreover a
+Fell algebra. The equality of spectra is
+{prf:ref}`cor-afs-absolutespectrumuniversal`.
 :::
 
 *Proof summary.* The first derivation residual of $A$ has a scalar
@@ -232,6 +258,11 @@ Every positive value of the derivation length of a separable unital C*-algebra i
 realised by a standard AF pair whose algebra is $2$-subhomogeneous and Fell, and in
 each of the three spectra the positive values of constant tuples form
 $V_{\mathsf{AF}}$ (Theorem 1.5 of {cite}`LupiniAFSpectra2026`).
+:::
+
+:::{prf:proof}
+This is {prf:ref}`thm-afs-generalspectrum`; the C*-diagonal pairs are the
+Kumjian pairs of {eq}`eq-afs-specallkumjian`.
 :::
 
 *Proof summary.* The absolute equality is {prf:ref}`thm-la-afs-transfer`.
@@ -279,6 +310,11 @@ AF realisation, which is liminal, does not have continuous trace and has a
 non-Hausdorff primitive ideal space (Theorem 5.11 of {cite}`LupiniAFSpectra2026`).
 :::
 
+:::{prf:proof}
+This is {prf:ref}`thm-afs-structural-spectra`; liminal and liminary are
+synonyms.
+:::
+
 *Proof summary.* A unital algebra is liminal exactly when it is preliminary, and Fell
 algebras are liminal ({prf:ref}`prop-unital-liminal-fdi` and
 {prf:ref}`thm-fell-algebras`). For preliminary Cartan pairs the orbits of the Weyl
@@ -309,6 +345,10 @@ commutative and finite-dimensional classes, and their AF subclasses, have spectr
 $\{(0,0)\}$ and $\{\Delta_5(0)\}$ (Corollary 5.12 of {cite}`LupiniAFSpectra2026`).
 :::
 
+:::{prf:proof}
+This is {prf:ref}`cor-afs-resolved-structural`.
+:::
+
 *Proof summary.* The witnesses of the scattered row can be chosen scattered,
 $2$-subhomogeneous, Fell and AF, with standard AF diagonals, and a matrix summand
 fixes the largest dimension of an irreducible representation. A simple preliminary unital
@@ -326,6 +366,12 @@ union of the $K_m$, the uniform closure $X$ of the real incidence gradients and 
 space $N$ of gradients have $\ell_{\mathrm{Ph}}(X/N)=2$, and the corresponding
 standard AF pair $(A,D)$ has $\ell(A)=(3,3)$ and $\ell(A,D)=\Delta_5(3)$
 (Theorem 1.7 of {cite}`LupiniAFSpectra2026`).
+:::
+
+:::{prf:proof}
+This is {prf:ref}`thm-afs-corridorintro`, for the wedge of
+[](#sec-afs-corridor); its phantom length is computed in
+{prf:ref}`prop-afs-wedgestage`.
 :::
 
 *Proof summary.* On each block the oscillation norm of a gradient and the
@@ -347,6 +393,10 @@ such that $N_\beta\in\boldsymbol\Sigma^0_{1+\beta+1}(Z_\beta)\setminus
 \boldsymbol\Pi^0_{1+\beta+1}(Z_\beta)$ and
 $\ell_{\mathrm{Ph}}(Z_\beta/N_\beta)=\beta+\tfrac12-\varepsilon$
 (Corollary 10.11 of {cite}`LupiniAFSpectra2026`).
+:::
+
+:::{prf:proof}
+This is {prf:ref}`cor-afs-lr-cor-cantor`.
 :::
 
 *Proof summary.* An injective operator between separable Banach spaces whose
