@@ -9,8 +9,11 @@ name: Build and deploy ModernMath
 #   /<part>/latex/...  pages forwarding the addresses of the former wikis
 # The Sphinx build of the MyST files is still run as a check but not published.
 
+# Pushes to main build and deploy; pull requests build (and upload the site as an
+# artifact) without deploying; any branch can be built by hand (workflow_dispatch).
 on:
   push:
+    branches: [main]
   pull_request:
   workflow_dispatch:
 
@@ -19,9 +22,13 @@ permissions:
   pages: write
   id-token: write
 
+# Builds are grouped by branch: a newer push to a pull request cancels its older
+# build, and builds of different branches never cancel each other. Builds of main are
+# never cancelled, and the deploy job has a single group of its own, so deployments
+# run one at a time and in order.
 concurrency:
-  group: pages
-  cancel-in-progress: false
+  group: build-${{ github.ref }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
 
 jobs:
   build:
@@ -108,6 +115,9 @@ jobs:
     needs: build
     if: github.ref == 'refs/heads/main' && !github.event.repository.private
     runs-on: ubuntu-latest
+    concurrency:
+      group: pages
+      cancel-in-progress: false
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
