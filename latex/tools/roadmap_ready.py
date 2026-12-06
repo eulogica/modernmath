@@ -31,6 +31,11 @@ left to the reader.
     without its basic theory.
   * scope words: "optional", "deferred", "for later", "to be added", "upstream",
     "TODO" and the like, which a roadmap never uses.
+  * cycles: a statement that depends on itself, through the \\uses of statements and
+    proofs. A roadmap is built in layers, each resting on the ones before, so its
+    dependencies have no cycles. A proof never lists its own statement; where two
+    statements need each other, one of them bundles a result with a consequence of
+    later results, and is split.
 
 Usage: python3 latex/tools/roadmap_ready.py                 (summary by area and entry)
        python3 latex/tools/roadmap_ready.py --entry STEM    (every finding of an entry)
@@ -170,10 +175,55 @@ def check(latex_dir):
         for m in SCOPE.finditer(text):
             line = text.count("\n", 0, m.start()) + 1
             add(stem, "scope words", None, f'"{m.group(0)}" near line {line}')
+    graph = {}
+    for k, v in src["deps"].items():
+        graph.setdefault(canon(k), set()).update(canon(x) for x in v["statement"] + v["proof"])
+    for comp in cycles(graph):
+        for lab in sorted(comp):
+            others = sorted(comp - {lab})
+            detail = ("its \\uses or its proof's name it" if not others else
+                      "depends on itself through " + ", ".join(others[:3])
+                      + (f" and {len(others) - 3} more" if len(others) > 3 else ""))
+            add(st.get(lab, {}).get("file"), "cycles", lab, detail)
     return src, found
 
 
-CHECKS = ("uses", "context", "gap", "sourced", "theory", "scope words")
+def cycles(graph):
+    """The strongly connected components of the graph that contain a cycle (Tarjan,
+    without recursion): sets of two or more statements, or one that uses itself."""
+    index, low, on, stack, out, counter = {}, {}, set(), [], [], [0]
+    for root in graph:
+        if root in index:
+            continue
+        work = [(root, iter(graph.get(root, ())))]
+        index[root] = low[root] = counter[0]; counter[0] += 1
+        stack.append(root); on.add(root)
+        while work:
+            v, it = work[-1]
+            w = next(it, None)
+            if w is not None:
+                if w not in index:
+                    index[w] = low[w] = counter[0]; counter[0] += 1
+                    stack.append(w); on.add(w)
+                    work.append((w, iter(graph.get(w, ()))))
+                elif w in on:
+                    low[v] = min(low[v], index[w])
+                continue
+            work.pop()
+            if work:
+                low[work[-1][0]] = min(low[work[-1][0]], low[v])
+            if low[v] == index[v]:
+                comp = set()
+                while True:
+                    w = stack.pop(); on.discard(w); comp.add(w)
+                    if w == v:
+                        break
+                if len(comp) > 1 or v in graph.get(v, ()):
+                    out.append(comp)
+    return out
+
+
+CHECKS = ("uses", "context", "gap", "sourced", "theory", "scope words", "cycles")
 
 
 def main():

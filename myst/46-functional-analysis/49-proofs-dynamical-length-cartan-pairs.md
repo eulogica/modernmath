@@ -11,6 +11,11 @@ versions posted on Zenodo. The preprint has not been refereed. Each result of []
 As the encyclopaedia requires every result to be proved or sourced, the sources
 of {prf:ref}`lem-dlc-airomorphism-transfer` and {prf:ref}`lem-dlc-additive-coefficients` and of {prf:ref}`thm-dlc-relative-first-dichotomy` and {prf:ref}`thm-dlc-cartan-refined-half-exclusion`, which the preprint names in its text,
 are named in their headers.
+So that no result depends on itself through others, two results that the
+preprint states with consequences of later results are split: the consequences
+of {prf:ref}`thm-dlc-absolute-successor-exclusion` for Cartan pairs form {prf:ref}`cor-dlc-cartan-successor-exclusion`, and the pairs realising the values of
+{prf:ref}`thm-dlc-effective-low-endpoint` form {prf:ref}`cor-dlc-effective-low-pairs`; and {prf:ref}`thm-dlc-five-length-comparison` leaves to {prf:ref}`thm-dlc-five-small-value-realization-rigidity`, which follows it, the realisation of the
+values in its table.
 
 (sec-dlc-part-two-input)=
 ## Background, notation, and imported results
@@ -106,7 +111,7 @@ $\Gamma_{\sigma+\frac12-\varepsilon}$ being already excluded by the rank
 hypothesis; otherwise it is
 $\sigma+\tfrac12$. For the operator lengths and the cohomological lengths
 of Weyl groupoids studied here, the first alternative never occurs, by
-{prf:ref}`thm-dlc-absolute-successor-exclusion`; the criterion is recorded
+{prf:ref}`thm-dlc-absolute-successor-exclusion` and {prf:ref}`cor-dlc-cartan-successor-exclusion`; the criterion is recorded
 because the proof of that theorem uses it. A terminal
 $D(\mathbf{\Pi}^0_2)\setminus\mathbf{\Sigma}^0_2$ denominator
 gives $\sigma+\tfrac12+\varepsilon$.
@@ -1705,8 +1710,8 @@ $$
 \mathbb{R})=1.
 $$ (eq-dlc-effective-first-level-real-rigidity)
 
-Consequently the bounded-real–circle pairs with at least one coordinate
-below $1$ are exactly 
+Consequently a bounded-real–circle pair with at least one coordinate
+below $1$ is one of 
 
 $$
 (0,0),\qquad(0,\tfrac12).
@@ -1737,12 +1742,25 @@ comparison {eq}`eq-dlc-cartan-unconditional-forward-comparison` gives $
 \rho\leq1$, while {eq}`eq-dlc-effective-zero-half-equivalence` excludes $
 \rho=0 $. Every nonzero shifted bounded-real length is at least one, so $
 \rho=1$. The zero/half equivalence and the initial-fractional exclusion now give 
-{eq}`eq-dlc-value-effective-low-candidates`. A finite principal groupoid
+{eq}`eq-dlc-value-effective-low-candidates`.
+:::
+
+:::{prf:corollary} Both low pairs occur
+:label: cor-dlc-effective-low-pairs
+
+Let $G$, $\rho$ and $\tau$ be as in {prf:ref}`thm-dlc-effective-low-endpoint`. If $G$ is
+finite and principal, then $(\rho,\tau)=(0,0)$; if $G$ is minimal and its
+unit space is infinite, then $(\rho,\tau)=(0,\tfrac12)$. Thus both pairs in
+{eq}`eq-dlc-value-effective-low-candidates` occur.
+:::
+
+:::{prf:proof}
+A finite principal groupoid
 realises $(0,0)$, and an infinite minimal effective groupoid realises
 $(0,\tfrac12)$ by the cohomological part of
 {prf:ref}`cor-dlc-five-minimal-endpoints`. That argument uses Renault's
 bounded-cocycle theorem and the coefficient comparison, independently of
-the present theorem.
+{prf:ref}`thm-dlc-effective-low-endpoint`.
 :::
 
 (sec-dlc-five-length-comparison)=
@@ -1897,8 +1915,8 @@ Then the following assertions hold.
    $$ (eq-dlc-five-length-complete-low-table)
    
    
-   All six dynamical-length values in the table are realized. In particular, the
-   first two rows give exactly the five values with 
+   In particular, the
+   first two rows give the five possible values with 
    
    $\ell^{1}(G;\mathbb{T}
    )\leq\tfrac12$
@@ -2035,8 +2053,7 @@ $$
 $$
 
 This proves the last row and completes 
-{eq}`eq-dlc-five-length-complete-low-table`. The realizations are established
-in {prf:ref}`thm-dlc-five-small-value-realization-rigidity` below.
+{eq}`eq-dlc-five-length-complete-low-table`.
 
 Suppose now that $\ell^{1}(G;\mathbb{T})\geq1$.
 The dictionary identifies the circle length with the pointwise
@@ -5039,9 +5056,6 @@ $$
  \ell_{\mathrm{Aut}}(A)\ne\sigma+\tfrac12-\varepsilon.
 $$ (eq-dlc-absolute-successor-exclusion)
 
-Consequently, no coordinate of the dynamical length of a separable unital
-Cartan pair has any of these values. The same exclusion holds for the
-ordinary real-valued cohomological length of its Weyl groupoid.
 :::
 
 The proof proceeds through compact incidence ranges. We first establish
@@ -5809,10 +5823,23 @@ $$
 $$
 
 contrary to {prf:ref}`cor-dlc-inc-cor-all-successor-residuals`. This proves
-both absolute exclusions. If a coordinate of a Cartan pair had a listed
+both absolute exclusions.
+:::
+
+:::{prf:corollary} Successor lower-fraction exclusion for Cartan pairs
+:label: cor-dlc-cartan-successor-exclusion
+
+For every separable unital Cartan pair and every countable successor
+ordinal $\sigma$, no coordinate of its dynamical length equals
+$\sigma+\tfrac12-\varepsilon$, and neither does the ordinary real-valued
+cohomological length of its Weyl groupoid.
+:::
+
+:::{prf:proof}
+If a coordinate of a Cartan pair had a listed
 value, it would exceed one, and the high equality in
 {prf:ref}`thm-dlc-five-length-comparison` would force that value for the
-absolute automorphism length. The ordinary real-valued cohomological
+absolute automorphism length, which {prf:ref}`thm-dlc-absolute-successor-exclusion` excludes. The ordinary real-valued cohomological
 length equals the circle-valued length by {prf:ref}`lem-dlc-additive-coefficients`,
 so it is excluded as well.
 :::
@@ -6456,7 +6483,7 @@ its pair with $\operatorname{Inn}^{D}(A)$ is the direct product of the component
 pairs; this recovers, in its operator-algebraic model, the formula for
 $\tau$ already obtained above. The formulas for all five
 coordinates give the operation $\mathcal J$ coordinatewise.
-{prf:ref}`thm-dlc-absolute-successor-exclusion` excludes every lower
+{prf:ref}`cor-dlc-cartan-successor-exclusion` excludes every lower
 fractional value from all summand coordinates. Hence $\mathcal J$ is
 their coordinatewise maximum, proving
 {eq}`eq-dlc-five-universal-finite-sums`.
@@ -6471,7 +6498,7 @@ Theorem 21 and Amended Theorem 1.1 of {cite}`LupiniCorrigendum2026`
 supply factors of lengths $\sigma$ and $\sigma+\tfrac12-\varepsilon$;
 their product has length $\sigma+\tfrac12$ by
 {prf:ref}`lem-dlc-five-finite-product-operation`. For Cartan pairs,
-{prf:ref}`thm-dlc-absolute-successor-exclusion` rules out every summand
+{prf:ref}`cor-dlc-cartan-successor-exclusion` rules out every summand
 coordinate that could trigger it, yielding the unrestricted maximum
 formula {eq}`eq-dlc-five-universal-finite-sums`.
 :::
@@ -7248,7 +7275,7 @@ equivalence (Theorem 4.9 of {cite}`LaLonde2016`).
 sharpness questions. At and above circle length one,
 {prf:ref}`thm-dlc-five-length-comparison` forces a constant quintuple and
 excludes nonzero limit ordinals and $\tfrac12+\varepsilon$.
-{prf:ref}`thm-dlc-absolute-successor-exclusion` further excludes every
+{prf:ref}`cor-dlc-cartan-successor-exclusion` further excludes every
 $\sigma+\tfrac12-\varepsilon$ with $\sigma$ a countable successor.
 Thus every dynamical length with $\ell^1(G;\mathbb{T})\geq1$ has the form
 $(L,L,L,L,L)$, where $L$ is a countable successor ordinal, an ordinary

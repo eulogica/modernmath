@@ -1980,7 +1980,7 @@ constants $M<\infty$, $d>0$ such that
 Consequently $N\in\Sigma^0_3(Y)$ implies $N_Q=P_Q$.
 \end{theorem}
 \begin{proof}
-\uses{thm:spr-co-obstruction, lem:spr-co-graphfacts, lem:spr-ds-lem-frechet}
+\uses{lem:spr-co-graphfacts, lem:spr-ds-lem-frechet}
 We recall the four-step argument of
 \cite[Theorem~5.5]{LupiniCartanLength2026}, making the positive extension
 in the fibre step explicit. We prove the geometric assertion by
@@ -2312,7 +2312,6 @@ The supremum is unchanged on replacing $R\cap K^2$ by its closure
 inside $K^2$.
 \end{lemma}
 \begin{proof}
-\uses{lem:spr-ri-localgauge}
 For necessity, take an $R$-path with endpoints $x,y\in K$;
 intermediate vertices may lie outside $K$. Its edges
 lie in some $F_n$. Convergence in $Y$ implies convergence of its
@@ -2427,7 +2426,6 @@ includes paths of length at most $m$.
 Consequently $Y/V$ is a weighted compact incidence completion.
 \end{lemma}
 \begin{proof}
-\uses{lem:spr-ri-localquotient}
 The restriction map $C(X)\to C(K)$ is a continuous surjective
 linear map of Fr\'echet spaces, by Tietze and the open mapping
 theorem. Its composite with the quotient by $J$ has kernel
@@ -2939,7 +2937,7 @@ the identity, respectively. Then, at every countable stage,
 In particular this cover has no successor lower fractional length.
 \end{theorem}
 \begin{proof}
-\uses{lem:spr-ci-sandwich, thm:spr-ci-transfer, thm:spr-ci-local, prop:spr-ci-chart, cor:spr-ds-cor-closed}
+\uses{lem:spr-ci-sandwich, thm:spr-ci-local, prop:spr-ci-chart, cor:spr-ds-cor-closed}
 The proof of Lemma~\ref{lem:spr-ci-sandwich} uses at stage zero only the two
 maps in \eqref{eq:spr-part7-eq-12}. Starting with those maps constructs continuous maps
 from the real canonical stage to $s_\alpha^{M_X}(Q)$ and from
@@ -3022,7 +3020,6 @@ completion of $U(F)$ is
 \]
 \end{lemma}
 \begin{proof}
-\uses{lem:spr-st-weights}
 For $a\in\mathcal D$, finite rational step approximations using
 the displayed level sets converge uniformly to the norm function.
 For arbitrary $a$, use
@@ -3076,7 +3073,7 @@ There is $z\in U(F)$ such that
 In particular every central multiplier unitary belongs to $S$.
 \end{lemma}
 \begin{proof}
-\uses{lem:spr-st-reconstruction, lem:spr-st-weights}
+\uses{lem:spr-st-weights}
 For $\lambda\in\{1,-1,i,-i\}$, the element
 $(u-\lambda)h$ belongs to $A$. Its fibre norm therefore extends
 to a continuous function $N_\lambda$ on $K$. Define, on $K_*$,
@@ -3173,7 +3170,7 @@ These comparisons preserve canonical stages and relative Borel
 pointclasses. The group $V/U_A$ is abelian.
 \end{theorem}
 \begin{proof}
-\uses{thm:spr-st-cover, lem:spr-st-reconstruction, cor:spr-ds-cor-closed}
+\uses{lem:spr-st-reconstruction, cor:spr-ds-cor-closed}
 The only nonformal issue for \eqref{eq:spr-part8-eq-6} is its scalar kernel. If
 $t\in V$ acts trivially on $A$, irreducibility makes each $t_x$
 scalar. Choose $u_n\in U_A$ and $s_n\in S$ such that
@@ -3291,7 +3288,7 @@ The equality is an infimum assertion; no minimising multiplier
 is claimed.
 \end{theorem}
 \begin{proof}
-\uses{lem:spr-st-unweighted, thm:spr-st-weightedreal}
+\uses{lem:spr-st-unweighted}
 For necessity fix an approximant with error at most $d$.
 If $t$ is a neighbourhood cluster value of $f$ at $x$, lower
 semicontinuity of the norm of $(a-t)h\in A$ gives
@@ -3421,7 +3418,6 @@ an explicitly specified countable weighted compact incidence
 seminorm on the locally compact Stone space.
 \end{proposition}
 \begin{proof}
-\uses{prop:spr-st-stonerelations}
 The compact neighbourhood closures have the finite intersection
 property. Lower semicontinuity of $x\mapsto\|h_x\|$ implies
 $w\geq\|h_x\|$ on their intersection. Since $\|h_x\|>0$,
@@ -3466,7 +3462,7 @@ s_1^{\operatorname{Inn}(A)}(G)\longrightarrow H.
 The inclusion is all that will be needed; equality is not asserted.
 \end{proposition}
 \begin{proof}
-\uses{lem:spr-st-reconstruction, prop:spr-st-roofpi3}
+\uses{lem:spr-st-reconstruction}
 For $g,g'\in G$, choose arbitrary fibre implementers $u_x,v_x$
 and define
 \begin{equation}\label{eq:spr-part8-eq-20}
@@ -3681,7 +3677,6 @@ Since the implementers are self-adjoint, the same bounds hold for
 $\|ha_j\|$ and $\|hb\|$.
 \end{lemma}
 \begin{proof}
-\uses{lem:spr-gd-goldstine}
 Give the real Banach space $A_{\rm sa}$ the equivalent norm
 \[
        \nu(a)=\max\{M^{-1}\|a\|,r^{-1}\|ah\|\}.
@@ -3738,7 +3733,6 @@ The convergence of the automorphisms is uniform for $t$ in a
 fixed compact interval, in each point-norm test.
 \end{corollary}
 \begin{proof}
-\uses{cor:spr-gd-exponential}
 Put $D_j=\operatorname{ad}(ia_j)$. We have $D_j\to\delta$ pointwise and
 \[
  \|D_j\|,\|\delta\|\le2M.
@@ -3774,7 +3768,6 @@ Moreover, for $a_1,\ldots,a_l\in A$ and $g_1,\ldots,g_l\in C(K)$,
 \end{equation}
 \end{lemma}
 \begin{proof}
-\uses{lem:spr-gd-central-stone}
 For an open $U\subseteq X$, write $I_U$ for its ideal and
 $z_U\in Z(A^{**})$ for the support projection, so
 $I_U^{**}=z_UA^{**}$. The correspondence preserves finite unions
@@ -3831,7 +3824,7 @@ gives the initial real-to-circle comparison for the first
 canonical automorphism stage.
 \end{theorem}
 \begin{proof}
-\uses{thm:spr-br-realfirstfactor, lem:spr-st-cutoffexp, lem:spr-gd-central-stone, lem:spr-gd-goldstine}
+\uses{lem:spr-st-cutoffexp, lem:spr-gd-central-stone, lem:spr-gd-goldstine}
 We prove continuity on $B$ for the weaker incidence topology;
 completion then gives \eqref{eq:spr-part10-eq-12}. Let a neighbourhood of the identity
 in $Q_Y$ be given. By the quotient topology it suffices to find
@@ -3939,7 +3932,7 @@ N\in\Sigma^0_3(s_\beta^N(G))
 \end{equation}
 \end{corollary}
 \begin{proof}
-\uses{thm:spr-br-realfirstfactor, thm:spr-ci-transfer, cor:spr-ds-cor-closed, cor:spr-br-firstcollapse}
+\uses{thm:spr-br-realfirstfactor, thm:spr-ci-transfer, cor:spr-ds-cor-closed}
 Theorem~\ref{thm:spr-br-realfirstfactor} and the continuous map $Q_Y\to C$
 satisfy exactly the initial-comparison hypotheses of
 Theorem~\ref{thm:spr-ci-transfer}.
@@ -4947,7 +4940,7 @@ $I=\bigcap_j\ker T_{F_j}$: the first-stage gauge on $f+I$ is
 \end{equation}
 \end{lemma}
 \begin{proof}
-\uses{lem:spr-co-pathgauge, lem:spr-ur-pathgauge}
+\uses{lem:spr-co-pathgauge}
 The closure of the gradient image of the unit ball of $C(K)/I$ equals
 the closure of $T_F\{u:\|u\|_\infty\leq1\}$. Indeed, the image of
 the latter ball lies in the former, and quotient representatives with
@@ -5000,7 +4993,7 @@ and the extended gauge of $\overline{B_{N_F}}^{H_\lambda}$ is
 \end{equation}
 \end{proposition}
 \begin{proof}
-\uses{cor:spr-co-compactcollapse, prop:spr-ur-relationstages}
+\uses{cor:spr-co-compactcollapse}
 The canonical relation model proved in
 Corollary~\ref{cor:spr-co-compactcollapse} gives
 \eqref{eq:spr-ur-relationnorm}, including its factor $\tfrac12$, with the
@@ -5057,7 +5050,6 @@ starting from $B^a_0$ is
 \end{equation}
 \end{lemma}
 \begin{proof}
-\uses{lem:spr-ur-blocks}
 To check compactness, take a convergent sequence of pairs in block
 squares. Their block indices have a subsequence which is constant or
 strictly increasing. A constant subsequence stays in a single closed
@@ -5112,7 +5104,6 @@ for every countable $\beta$, where each side uses
 \eqref{eq:spr-ur-relations} for its respective initial relation.
 \end{lemma}
 \begin{proof}
-\uses{lem:spr-ur-productrelations}
 Use bounded metrics on the factors and product weights $2^{-n}$.
 A sequence of single-coordinate pairs either has a subsequence in
 one fixed closed coordinate relation or has changing coordinate
@@ -5954,7 +5945,7 @@ Pedersen length two. The pair $(1,\omega+1)$ is coordinatewise
 minimal among the franks with positive automorphism length.
 \end{theorem}
 \begin{proof}
-\uses{prop:spr-zero-profile, cor:spr-br-alllower, cor:spr-low-exclusions, thm:spr-upper-carriers, lem:spr-positive-rank-lower-bound, thm:spr-unital-dynamics}
+\uses{prop:spr-zero-profile, cor:spr-br-alllower, cor:spr-low-exclusions, thm:spr-upper-carriers, lem:spr-positive-rank-lower-bound}
 Proposition~\ref{prop:spr-zero-profile} eliminates the exceptional pair
 $(0,\tfrac12)$ in the preliminary class. For positive $d(A)$, the
 comparison theorem gives equality and excludes nonzero limit ordinals.
