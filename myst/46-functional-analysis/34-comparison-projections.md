@@ -23,8 +23,7 @@ factor and $p$ is a projection in $M$ or in $M'$, then $pMp$ is a factor
 the rings $M$ for which $M$ and $M'$ together generate $B(H)$, equivalently
 whose centre is trivial (Section 3.1 of {cite}`MurrayvonNeumann1936`). A von
 Neumann algebra $M$ is a factor if and only if for all nonzero $x,y\in M$
-there is $z\in M$ with $xzy\neq0$ \cite[I.1.4, Proposition 7,
-Corollary 3]{Dixmier1981}.
+there is $z\in M$ with $xzy\neq0$ (I.1.4, Proposition 7, Corollary 3 of {cite}`Dixmier1981`).
 :::
 
 :::{prf:proposition}
@@ -42,8 +41,7 @@ Let $M$ be a von Neumann algebra.
    decomposition $x=u|x|$, are equivalent in $M$ (III.1.1.2 of {cite}`Blackadar2006`; III.1.1, Proposition 2 of {cite}`Dixmier1981`).
 1. For projections $p$, $q$ of $M$,
    $(p\vee q)-p\sim q-(p\wedge q)$: they are the source and range projections
-   of $q(1-p)$ (III.1.1.3 of {cite}`Blackadar2006`), \cite[III.1.1,
-   Proposition 2, Corollary 1]{Dixmier1981}.
+   of $q(1-p)$ (III.1.1.3 of {cite}`Blackadar2006`; III.1.1, Proposition 2, Corollary 1 of {cite}`Dixmier1981`).
 :::
 
 :::{prf:definition} Central support
@@ -52,8 +50,7 @@ Let $M$ be a von Neumann algebra.
 The *central support* (or *central carrier*) of a projection $p$ in
 a von Neumann algebra $M$ is the smallest projection $z_p$ in the centre
 $Z(M)$ such that $p\leq z_p$. If $M$ acts on $H$, $z_p$ is the projection onto
-the closed linear span of $M(pH)$ \cite[I.1.4, Proposition 7,
-Corollary 1]{Dixmier1981}, and $1-z_p=\bigvee\{q\in M:qMp=0\}$
+the closed linear span of $M(pH)$ (I.1.4, Proposition 7, Corollary 1 of {cite}`Dixmier1981`), and $1-z_p=\bigvee\{q\in M:qMp=0\}$
 (III.1.1.5 of {cite}`Blackadar2006`).
 :::
 
@@ -123,8 +120,7 @@ $pz=p'z\sim q'z\leq qz$ and $q(1-z)=q'(1-z)\sim p'(1-z)\leq p(1-z)$
 :label: cor-factor-comparability
 
 If $p$ and $q$ are projections in a factor, then $p\precsim q$ or
-$q\precsim p$ (III.1.1.11 of {cite}`Blackadar2006`), \cite[III.1.2,
-Theorem 1, Corollary 1]{Dixmier1981}. For factors, Murray and von Neumann proved
+$q\precsim p$ (III.1.1.11 of {cite}`Blackadar2006`; III.1.2, Theorem 1, Corollary 1 of {cite}`Dixmier1981`). For factors, Murray and von Neumann proved
 that $\precsim$ is a total preorder whose associated equivalence relation is
 $\sim$ (Lemma 6.2.3 and Theorem VI of {cite}`MurrayvonNeumann1936`).
 :::

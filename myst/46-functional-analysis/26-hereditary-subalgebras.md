@@ -59,8 +59,7 @@ An element $h$ of $A_+$ is *strictly positive* if $\overline{hA}=A$, or
 equivalently $\overline{hAh}=A$; when $\|h\|\leq1$ this holds if and only if
 $(h^{1/n})$ is an approximate unit for $A$ (II.4.2.1 of {cite}`Blackadar2006`).
 Equivalently, $\varphi(h)>0$ for every nonzero positive linear functional
-$\varphi$ on $A$ ([](#sec-states)) \cite[3.10.4 and
-Proposition 3.10.5]{Pedersen2018}, (II.4.2.3 of {cite}`Blackadar2006`). If $A$ is
+$\varphi$ on $A$ ([](#sec-states)) (3.10.4 and Proposition 3.10.5 of {cite}`Pedersen2018`; II.4.2.3 of {cite}`Blackadar2006`). If $A$ is
 unital, $h$ is strictly positive if and only if it is invertible
 (II.4.2.2 of {cite}`Blackadar2006`). A C*-algebra is *$\sigma$-unital* if it
 has a countable approximate unit (II.4.2.4 of {cite}`Blackadar2006`).

@@ -77,6 +77,5 @@ Let $Z$ be abelian on $H$ and $q$ the projection onto a cyclic subspace
 $\overline{Zx}$. Then $q\in Z'$, and $Zq$ has a cyclic vector, so it is a masa
 on $qH$ ({prf:ref}`prop-masa-cyclic`) and $qZ'q=Zq$ is abelian. Every
 nonzero projection of $Z'$ dominates such a nonzero $q$, so $Z'$ is of type I
-(proof of III.1.5.17 of {cite}`Blackadar2006`), \cite[proof of
-Lemma 5.5.10]{Pedersen2018}.
+(proof of III.1.5.17 of {cite}`Blackadar2006`; proof of Lemma 5.5.10 of {cite}`Pedersen2018`).
 :::

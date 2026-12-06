@@ -51,8 +51,7 @@ $\sigma(M,M_*)$-continuity of positive functionals to Dixmier
 A C*-algebra $A$ is *monotone complete* if every bounded increasing net in
 $A_{\mathrm{sa}}$ has a least upper bound in $A_{\mathrm{sa}}$. A monotone
 complete C*-algebra with a separating family of normal states has a normal
-isomorphism onto a von Neumann algebra \cite[3.9.2 and
-Theorem 3.9.3]{Pedersen2018}, and a C*-algebra is a W*-algebra if and only if
+isomorphism onto a von Neumann algebra (3.9.2 and Theorem 3.9.3 of {cite}`Pedersen2018`), and a C*-algebra is a W*-algebra if and only if
 every maximal commutative C*-subalgebra of it is monotone complete and it has
 a separating family of normal states (III.2.4.5 of {cite}`Blackadar2006`).
 Pedersen attributes the first statement to Kadison (3.9.9 of {cite}`Pedersen2018`).
@@ -83,8 +82,7 @@ transpose is an isometric isomorphism of $M$ onto $A^{**}$
 extending that of $A$, that makes it a W*-algebra; Blackadar notes that it is
 the Arens product (III.5.2.8 of {cite}`Blackadar2006`). Sakai attributes the theorem
 that $A^{**}$ is a W*-algebra containing $A$ to Sherman, and its first
-complete proofs to Takeda and to Grothendieck \cite[Theorem 1.17.2 and
-Concluding remarks on 1.17]{Sakai1971}.
+complete proofs to Takeda and to Grothendieck (Theorem 1.17.2 and Concluding remarks on 1.17 of {cite}`Sakai1971`).
 :::
 
 :::{prf:theorem}
