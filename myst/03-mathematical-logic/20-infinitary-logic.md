@@ -48,7 +48,12 @@ Borel subsets of $\mathrm{Mod}(L)$ by $L_{\omega_1\omega}$ formulas
 theorem would follow from an interpolation theorem for $L_{\omega_1\omega}$;
 Lopez-Escobar proved the interpolation theorem and, modifying Scott's argument,
 the analogue for invariant Borel functions
-(Section 5 and Theorem 5.3 of {cite}`LopezEscobar1965`).
+(Section 5 and Theorem 5.3 of {cite}`LopezEscobar1965`). Vaught gave a proof by
+means of the Vaught transforms, which also matches the invariant
+$\boldsymbol{\Sigma}^0_\alpha$ and $\boldsymbol{\Pi}^0_\alpha$ classes with the
+levels of a natural hierarchy of $L_{\omega_1\omega}$ sentences, and observes
+that it yields the first proof of the interpolation theorem from the first
+separation theorem (Theorem 3.2, Corollary 3.3 and Section 3 of {cite}`Vaught1974`).
 :::
 
 :::{prf:theorem}

@@ -26,7 +26,11 @@ same way (Section 11.2.1 of {cite}`Kechris2024`).
 :label: thm-turing-not-hyperfinite
 
 Turing equivalence is not hyperfinite, by a theorem of Slaman and Steel
-(Section 1 of {cite}`JacksonKechrisLouveau2002`). It is neither amenable, by a theorem
+(Section 1 of {cite}`JacksonKechrisLouveau2002`). They proved, assuming that all sets
+of reals are Lebesgue measurable, that no equivalence relation on
+$2^{\mathbb{N}}$ containing recursive isomorphism $\equiv^r_2$, in particular not
+$\equiv_T$, is the union of countably many equivalence relations with finite
+classes (Section 3, Theorem 4 and its Corollary of {cite}`SlamanSteel1988`). It is neither amenable, by a theorem
 of Kechris, nor treeable (Section 4.2 of {cite}`JacksonKechrisLouveau2002`): the orbit
 equivalence relation of the shift action of $F_2$ on $2^{F_2}$ is Borel isomorphic
 to a subequivalence relation of $\equiv_T$, and this rules out treeability; the
