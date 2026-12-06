@@ -100,3 +100,25 @@ among them is Figure 15.1 of {cite}`Gao2009`. Among countable Borel equivalence 
 alone, $\leq_B$ contains every Borel partial order
 ({prf:ref}`thm-adams-kechris`) {cite}`AdamsKechris2000`.
 :::
+
+:::{prf:remark} Benchmarks in mathematics
+:label: rem-benchmarks-in-mathematics
+
+Classification problems from other areas sit at these benchmarks.
+Isomorphism of torsion-free abelian groups of rank one is Borel bireducible with
+$E_0$ ({prf:ref}`thm-baer-rank-one`), and isomorphism of finitely generated
+groups ({prf:ref}`thm-thomas-velickovic`), topological conjugacy of subshifts
+of $k^{\mathbb{Z}}$ ({prf:ref}`thm-subshift-dichotomy`), conformal equivalence of
+Riemann surfaces ({prf:ref}`thm-riemann-universal`) and arithmetical
+equivalence ({prf:ref}`thm-computability-universal`) are Borel bireducible with
+$E_\infty$. Between them lie the isomorphism relations of torsion-free abelian
+groups of finite rank, which form a strictly increasing sequence
+({prf:ref}`thm-thomas-rank`). Isomorphism of countable torsion-free abelian
+groups is Borel complete ({prf:ref}`thm-paolini-shelah`), as is isomorphism of
+AF algebras ({prf:ref}`thm-af-borel-complete`). Isomorphism of separable
+C*-algebras ({prf:ref}`thm-sabok`), homeomorphism of compact metrizable
+spaces ({prf:ref}`thm-zielinski`) and linear isometry of separable Banach
+spaces ({prf:ref}`thm-melleray-isometry`) are Borel bireducible with
+$E_{\mathrm{orb}}$, while conjugacy of ergodic measure-preserving
+transformations is not Borel ({prf:ref}`thm-conjugacy-not-borel`).
+:::

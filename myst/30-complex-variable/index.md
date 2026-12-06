@@ -1,0 +1,40 @@
+(sec-about-complex-variable)=
+# Functions of a complex variable
+
+This area of [ModernMath](#sec-modernmath) is the area 30-XX of MSC2020, the
+Mathematics Subject Classification. Its entry treats the classification of
+Riemann surfaces up to conformal equivalence, measured by Borel reducibility.
+Permanent tags assigned in this area begin with I; items that already had a tag
+keep it.
+
+Its entries are grouped by the sub-areas of MSC2020 that hold their primary
+codes; the map on the [front page](#sec-modernmath) shows these groups, and
+the [tree of ModernMath](https://modernmath.com/msc/30-XX/) shows the area
+with its sub-areas and subjects. *30Fxx Riemann surfaces* treats the
+[classification of Riemann surfaces](#sec-riemann-surfaces-classification),
+with the theorem of Hjorth and Kechris that conformal equivalence of Riemann
+surfaces is Borel bireducible with the universal countable Borel equivalence
+relation.
+
+[](#sec-riemann-surfaces-classification) rests on the
+[countable Borel equivalence relations](#sec-countable-borel) and the
+[turbulence theory](#sec-turbulence) of the area
+[Mathematical logic and foundations](#sec-about-mathematical-logic). The
+[classification of measure-preserving actions](#sec-measure-preserving-classification)
+in the area [Dynamical systems and ergodic theory](#sec-about-dynamical-systems) and
+the [classification of finitely generated groups](#sec-fg-groups-classification)
+in the area [Group theory and generalizations](#sec-about-group-theory) meet the same
+benchmarks.
+
+**Conventions.** A Riemann surface is a connected complex manifold of
+dimension one, and Riemann surfaces are compared up to conformal equivalence,
+that is, biholomorphic bijection. A complex domain is a connected open subset of
+$\mathbb{C}$; $\mathbb{H}$ is the upper half-plane and $\mathbb{D}$ the open unit
+disc.
+
+```{toctree}
+:maxdepth: 1
+:glob:
+
+[0-9]*
+```
