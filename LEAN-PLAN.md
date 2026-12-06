@@ -72,7 +72,8 @@ The PDF does not reproduce Lean code; it keeps the flags as they are.
 The Lean kernel checks every proof when a file is compiled, but a reader of a
 website cannot see that it did, nor what was checked. A certificate says it, in a
 form that anyone can check again. For a result with label `thm:x` and Lean
-declaration `ModernMath.X`, `formal/certificates/<tag>.json` records:
+declaration `ModernMath.X`, `certificates/<tag>.json` on the branch `formal-data` records
+(written by `formal/tools/certify.py` in `.github/workflows/certify.yml`):
 
 | Field | What it holds |
 |---|---|
@@ -80,7 +81,7 @@ declaration `ModernMath.X`, `formal/certificates/<tag>.json` records:
 | `statement` | the Lean statement, as Lean prints it, and the hash of its kernel term |
 | `reviewed` | who read the Lean statement against the text, when, and with which match (`same`, `general`), from `formal/links/` |
 | `axioms` | the axioms the proof rests on (`#print axioms`); a certificate is issued only when these are among propext, Classical.choice and Quot.sound, so that no `sorry` and no added axiom can hide |
-| `checks` | the checks it passed: Comparator (below), the Lean kernel, a second kernel (nanoda), and `leanchecker` on the compiled files |
+| `checks` | the checks it passed: `lake comparator --paranoid` (below), with the Lean kernel and the other checkers bundled with Lean (`leanchecker-paranoid`, `lean4lean`, nanoda, `con-leche`, `con-ron`) |
 | `toolchain`, `mathlib`, `modernmath` | the Lean version and the commits of Mathlib and of this repository |
 | `sources` | the hash of the Lean files read, so that a certificate whose files have changed is known to be stale |
 | `run`, `attestation` | the GitHub Actions run that issued it, and its signed provenance |
@@ -90,16 +91,17 @@ its definitions and the statements of its results with `sorry` in place of the
 proofs, and a **proof file** that proves the same results. The statement file is
 short and is what a person reviews. The proof file may be long, and may be written
 with any help, including AI tools: it is trusted only through the checks.
-[Comparator](https://github.com/leanprover/comparator), the checker maintained by
-the Lean FRO, verifies that each theorem of the proof file proves exactly the
-statement of the statement file, that the definitions it relies on are those of the
-statement file, that the proof uses only the permitted axioms, and that the Lean
-kernel accepts it; it can also replay the proofs in nanoda, an independent kernel
-written in Rust. It compiles the proof file in a sandbox, so that the proof cannot
+`lake comparator`, part of Lean since v4.35.0 (it replaced the Lean FRO's separate
+Comparator, now deprecated), verifies that each theorem of the proof file proves exactly
+the statement of the statement file, that the definitions it relies on are the same,
+that the proof uses only the permitted axioms, and that the Lean kernel accepts it;
+with `--paranoid` it also runs the other checkers bundled with Lean, among them
+nanoda, an independent kernel written in Rust, and lean4lean. It compiles the proof
+file in a bubblewrap sandbox, so that the proof cannot
 change how its statement is read. The Lean reference manual calls it the gold
 standard for validating a proof, above `#print axioms` and `leanchecker`.
 
-Who checks the meaning. Comparator guarantees that the Lean proof proves the Lean
+Who checks the meaning. `lake comparator` guarantees that the Lean proof proves the Lean
 statement. Whether the Lean statement says what the text says is a judgement, made
 by a person, as for the links to Mathlib today: someone reads the statement file
 against the entry and records the match and the date in `formal/links/<area>.yaml`.
@@ -109,7 +111,8 @@ review); when the Lean statement changes, the review must be made again.
 
 How a reader checks a certificate. The page *How to check a certificate* explains,
 in a few commands: clone the repository at the commit named in the certificate, run
-`lake exe cache get` and `lake build`, then run Comparator on the entry; or, more
+`lake exe cache get`, then run `lake comparator --config comparator/<area>/<entry>.json
+--paranoid` in `formal/lean`; or, more
 quickly, verify the signed provenance with `gh attestation verify`, which proves that
 the certificate was issued by this repository's workflow at that commit.
 
@@ -125,10 +128,11 @@ formal/lean/
   lakefile.toml, lean-toolchain, lake-manifest.json
   ModernMath/
     ForMathlib/<path in Mathlib>.lean  definitions and results meant for Mathlib, in its layout and style
+    Defs/<Area>/<Entry>.lean           the entry's definitions, imported by both files below
     Statements/<Area>/<Entry>.lean     the entry's results stated (with sorry), reviewed by people
-    Proofs/<Area>/<Entry>.lean         the same results, proved
+    Proofs/<Area>/<Entry>.lean         the same results, proved, word for word the same statements
   Extract.lean                       reads Mathlib and ModernMath for the site (extended)
-  comparator/<area>/<entry>.json     what Comparator checks for the entry (written by a tool)
+  comparator/<area>/<entry>.json     what `lake comparator` checks for the entry: the proved theorems
 ```
 
 * **`ForMathlib/`** holds what Mathlib may want: definitions, general lemmas and
@@ -148,9 +152,15 @@ formal/lean/
   with an attribute, so that the link sits next to the code: `@[modernmath "thm:ellis"]`.
   The extraction reads these attributes; a declaration without one is an auxiliary
   lemma.
-* A statement file imports Mathlib, individual Tau Ceti modules, `ForMathlib` and the
-  statement files of the entries it uses, never a proof file; a proof file imports
-  its statement file and whatever it needs. A statement file is the `Suggested.lean`
+* An entry's definitions are in its `Defs` file, which both its statement file and its
+  proof file import: the comparison needs the same definitions on both sides, and the
+  same theorem names, so a proof file repeats the statements of the statement file
+  word for word and does not import it. A statement file imports Mathlib, individual
+  Tau Ceti modules, `ForMathlib` and the `Defs` files of the entries it uses, never a
+  proof file; a proof file imports the proof files of the entries it uses and whatever
+  it needs. Until the attribute below exists, a theorem names the statement it
+  formalises in its docstring, "(ModernMath, `thm:open-mapping`)", which
+  `formal/tools/certify.py` reads. A statement file is the `Suggested.lean`
   of the entry's roadmap ("Exporting to Tau Ceti as roadmaps"), so it uses `sorry`
   honestly: a condition that cannot yet be stated is left out, never replaced by a
   `Prop`-valued field or a `def ... : Prop := sorry`, which assert nothing.
@@ -229,7 +239,7 @@ ModernMath builds on Mathlib and Tau Ceti, not beside them.
 * **Certificates for Mathlib's results.** A result linked to Mathlib with match `same`
   or `general` is flagged certified today on the strength of the reviewed link. With
   the library it also gets a certificate: its statement file states it in ModernMath's
-  terms, its proof file applies Mathlib's theorem, and Comparator checks the whole
+  terms, its proof file applies Mathlib's theorem, and `lake comparator` checks the whole
   chain, Mathlib's proof included, against the reviewed statement.
 * **The dependency on Tau Ceti.** Tau Ceti tracks Mathlib's `master` branch, and each
   of its commits builds against the Mathlib commit in its `lake-manifest.json`. Once
@@ -244,7 +254,7 @@ ModernMath builds on Mathlib and Tau Ceti, not beside them.
 * **Tau Ceti's code on the sites.** A statement linked to Tau Ceti shows its code like
   Mathlib's, with the file's notice ("The Tau Ceti contributors") and the Apache
   License; the formalisation page says that Tau Ceti is written by AI contributors.
-  A result proved through Tau Ceti is certified like any other: Comparator checks the
+  A result proved through Tau Ceti is certified like any other: `lake comparator` checks the
   whole chain, Tau Ceti's proofs included, against the reviewed statement (Tau Ceti
   also audits its own axioms and admits no `sorry`).
 * **Moving to newer versions.** One pull request moves Tau Ceti (once it is imported)
@@ -428,8 +438,9 @@ with Lean* (`.github/workflows/formal.yml`) and runs on every push that changes
 1. installs Lean (elan) and gets Mathlib's compiled files (`lake exe cache get`), so
    that only ModernMath's files are compiled;
 2. builds `ModernMath` (`lake build`), which fails on any error;
-3. runs Comparator on every entry whose files changed (all entries on `main`), with
-   nanoda as the second kernel, and `leanchecker` on the compiled files;
+3. runs `lake comparator --paranoid` on every entry with a configuration in
+   `formal/lean/comparator/`, so that the other checkers bundled with Lean, nanoda among
+   them, check the proofs as well as Lean's kernel;
 4. runs the extraction (`Extract.lean`, extended): for every declaration with a
    `@[modernmath ...]` attribute, its code, its statement as Lean prints it, its
    axioms, its dependencies and its file and lines; and, as now, the same for the
@@ -448,7 +459,7 @@ since changed are shown as `stale`. The data that today is committed by hand
 download an artifact and commit it.
 
 Run time: with Mathlib's cache, a build of a few hundred Lean files takes minutes;
-Comparator and nanoda add time in proportion to the proofs checked, which is why
+The comparison and the extra checkers add time in proportion to the proofs checked, which is why
 pull requests check only the entries they change.
 
 The site build adds the Lean blocks, the certificate lines and the statuses on both
@@ -493,12 +504,14 @@ rendered by a small widget on both sites.
 ## Steps
 
 1. **Infrastructure** (one pull request): the library skeleton in `formal/lean/`, the
-   attribute, the extended extraction (reading Tau Ceti as well as Mathlib), Comparator
+   attribute, the extended extraction (reading Tau Ceti as well as Mathlib), `lake comparator`
    and nanoda in the workflow, certificates and their publication, the statuses in
    `status.py`, the Lean blocks on both sites, the page *How to check a certificate*,
    and the rules above in AGENTS.md and formal/README.md. Pilot: one short entry whose notions are all in
    Mathlib, so that the whole path, from statement file to certificate on the site,
-   is exercised end to end.
+   is exercised end to end: the entry on the uniform boundedness principle and the
+   open mapping theorem (`46-functional-analysis/02-baire-principles`), begun on
+   6 December 2026.
 2. **The entries up to rule 7**, area by area, from the report of
    `latex/tools/roadmap_ready.py`: decide each missing `\uses` (dependency or pointer),
    and give each definition its basic theory. The findings in the reproduced preprints
@@ -529,23 +542,34 @@ Some areas will wait for Mathlib: much of the theory of C*-algebras, Polish grou
 actions and Borel reducibility is not in Mathlib yet, so for these the first goal is
 `stated`, with the missing foundations listed as the work to do.
 
+## Decided
+
+Decided on 6 December 2026:
+
+* **Who is named in the headers.** The editor, Martino Lupini, is the copyright holder
+  and the author named in the header of every Lean file written for ModernMath; the
+  module docstring of each file says that it was written with the assistance of an AI
+  model, and names it. Pull requests to Mathlib are opened, and the discussions on the
+  Lean Zulip written, by the editor or by a Lean collaborator he names, after reworking
+  the code, as Mathlib's rules require.
+* **One repository.** The Lean library stays in this repository, in `formal/lean/`, so
+  that a statement and its Lean code change in one pull request; its workflow runs only
+  when `formal/lean/` changes. A folder ready for Mathlib can be split off later if
+  Mathlib's contributors ask for it.
+* **Where the certificates are published.** On the branch `formal-data`, written only
+  by `.github/workflows/certify.yml` on `main` and protected against rewriting
+  (`certificates/<tag>.json`); a release at each move to a newer Mathlib keeps a fixed,
+  citable set.
+* **The second kernel.** `lake comparator --paranoid` runs the checkers bundled with
+  Lean (nanoda, lean4lean and the others) besides Lean's kernel; no checker needs to be
+  installed separately.
+
 ## Decisions for the editor
 
-* **One repository or two.** The plan keeps the Lean library in this repository, so
-  that a statement and its Lean code change in one pull request; a separate
-  repository (`eulogica/modernmath-lean`) would keep the site's builds lighter but
-  would split each change in two.
-* **Who is named in the headers.** Mathlib's header names people in its copyright
-  and `Authors:` lines; decide who is named for code written for ModernMath (its
-  human authors, and whether LogicArtificialis appears), and who opens the pull
-  requests to Mathlib.
 * **How often to move to newer versions** of Mathlib and Tau Ceti (monthly is
   suggested above).
 * **Which route for what**: which material people write for Mathlib, and which is
   proposed to Tau Ceti as roadmaps; which entries become the first roadmaps; and who
   writes and files them.
-* **The second kernel.** nanoda, as Comparator supports it; another independent
-  checker can be added later.
-* **Where the certificates are published**: release assets or a `formal-data` branch.
 * **Who reviews Lean statements**, and whether a review by a person other than the
   author of the Lean code is required for `certified`.

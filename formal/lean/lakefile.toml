@@ -9,3 +9,11 @@ license = "Apache-2.0"
 name = "mathlib"
 git = "https://github.com/leanprover-community/mathlib4"
 rev = "02a839bc624a28155c9f37ede1e7945c955633f4"
+
+# The Lean library of ModernMath (LEAN-PLAN.md, "The Lean library"): for each entry, its
+# definitions (Defs/), the statement file read against the entry (Statements/), and the
+# proofs (Proofs/), which `lake comparator` checks against the statement file
+# (comparator/, and .github/workflows/certify.yml).
+[[lean_lib]]
+name = "ModernMath"
+globs = ["ModernMath.+"]
