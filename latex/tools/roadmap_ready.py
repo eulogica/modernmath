@@ -18,7 +18,9 @@ left to the reader.
     points to it (a contrast, a historical remark, an analogy), and the text should
     say so with "compare" or "see also".
   * context: a definition or result that leans on text outside it ("Then", "as above",
-    "these hypotheses", ...), so that it is not unambiguous on its own.
+    "Under these hypotheses", "With the notation" not followed by a reference, ...), so
+    that it is not unambiguous on its own. A statement may adopt the notation of a
+    place it names ("With the notation of Section~\\ref{...}").
   * gap: a result (theorem, proposition, lemma, corollary) with no proof, no citation
     in its header or statement, and no link to a formal library. In a Proofs entry such
     a result is stated by the reproduced preprint, but its argument is not given here.
@@ -52,9 +54,13 @@ RESULTS = ("theorem", "proposition", "lemma", "corollary")
 CHECKED = RESULTS + ("definition", "example")
 REF = re.compile(r"\\ref\{([^}]*)\}")
 POINTER = re.compile(r"(see also|compare|cf\.)[^.;]{0,60}$", re.I)
+# "With the notation of <a reference>" names the place that fixes the notation, and is
+# allowed; "With the notation" alone, or "these hypotheses" opening the statement, is
+# not. "These hypotheses" inside a statement refers to its own hypotheses.
 CONTEXT_START = re.compile(r"^\s*(Then|Moreover|Furthermore|In addition|Conversely|In this case|"
-                           r"In this setting|In the setting|Under these|With the notation|With this notation)\b")
-CONTEXT_ANY = re.compile(r"\b(as above|the above|above notation|these hypotheses|the same hypotheses|"
+                           r"In this setting|In the setting|Under these|"
+                           r"With (the|this) notation(?!\s+(of|from|in)\s[^.;]{0,60}\\(ref|eqref)\{))\b")
+CONTEXT_ANY = re.compile(r"\b(as above|the above|above notation|the same hypotheses|"
                          r"the previous (result|theorem|lemma|proposition)|the preceding (result|theorem|"
                          r"lemma|proposition))\b", re.I)
 SCOPE = re.compile(r"\b(optional(ly)?|deferred|for later(?! (use|reference))|to be added|will be added|"

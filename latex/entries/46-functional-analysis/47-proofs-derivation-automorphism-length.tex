@@ -6,6 +6,12 @@ proofs of the results stated in Section~\ref{sec:derivation-automorphism-length}
 preprint, with British spelling: its sections appear as subsections, its
 macros are expanded and its labels renamed, and its introduction, which
 contains no statements, is left out. The preprint has not been refereed. Each result of Section~\ref{sec:derivation-automorphism-length} is proved under its statement there, from those of the preprint.
+Where the encyclopaedia requires every statement to be self-contained and every
+result to be proved or sourced, the text is amended: the sources of Lemmas~\ref{lem:dal-complexity-class}, \ref{lem:dal-perturbation}
+and~\ref{lem:dal-inner-inner} and Theorems~\ref{thm:dal-lupini-complexity}, \ref{thm:dal-shani}, \ref{thm:dal-aep} and~\ref{thm:dal-outer-unital}, which the preprint names in its text,
+are named in their headers; Definitions~\ref{def:dal-phantom-metrics} and~\ref{def:dal-derivable-reduction} set out a construction and a
+terminology of the text, and Definition~\ref{def:dal-ape-sequence} recalls the conditions on its sequences; and
+Theorem~\ref{thm:dal-main} and Corollary~\ref{cor:dal-primitive-small-derivations} receive proofs, marked as added.
 
 \subsection{Phantom spaces}\label{sec:dal-phantom}
 
@@ -152,7 +158,7 @@ at a lower fractional index, since membership in a union of two pointclasses
 is membership in one of them. Applying it separately to the
 assigned pointclasses $\Gamma_\beta$ gives the following threshold form.
 
-\begin{lemma}
+\begin{lemma}[{\protect\cite[Amended Theorem~3.3 and Corollary~1]{LupiniErratum2026}}]
 \label{lem:dal-complexity-class}Suppose that $G$ is a Polish group, and $H$ is
 a Polish subgroup of $G$. If $U\subseteq G$ is a nonempty open subset,
 define $E_{H}^{U}$ to be the restriction to $U$ of the coset relation $
@@ -233,7 +239,7 @@ and the Borel length of $G/N$ are zero. If $N$ is not open, it follows from
 length of $G/N$ completely determines the Borel length of $\left\{ \ast
 \right\} $ in $G/N$. Thus, in all cases:
 
-\begin{theorem}
+\begin{theorem}[{\protect\cite[Amended Theorem~6.1]{LupiniErratum2026}}]
 \label{thm:dal-lupini-complexity}Let $G/N$ be a homogeneous space with a
 Polish cover. Then
 \begin{equation*}
@@ -461,7 +467,7 @@ We recall the statement of Shani's Dichotomy Theorem for the relation $
 E_{0}^{\mathbb{N}}$ on $\left( 2^{\mathbb{N}}\right) ^{\mathbb{N}}$ \cite[
 Theorem 1.1]{Shani2024}.
 
-\begin{theorem}[Shani]
+\begin{theorem}[{Shani, \protect\cite[Theorem~1.1]{Shani2024}}]
 \label{thm:dal-shani}Let $F$ be an analytic equivalence relation on a Polish
 space $Y$. Suppose that the relation $E_{0}^{\mathbb{N}}$ of tail
 equivalence of countably many binary sequences is not Borel reducible to $F$
@@ -635,6 +641,13 @@ phantom subgroups and equip it with its projective-limit topology. These facts u
 the canonical construction in \cite[Theorem 2.1 and Lemma 2.3]{Solecki1999},
 as recalled in \cite[Section 4]{LupiniJEMS2026}; they do not
 use the complexity collapses corrected by the erratum.
+
+\begin{definition}\label{def:dal-phantom-metrics}
+\uses{def:dal-tsi}
+Let $G/N$ be a group with a TSI Polish cover, as witnessed by metrics
+$\varrho_{\infty }$ and $\varrho_{0}$, let $\varrho_0$ also denote the restriction of
+$\varrho_0$ to $G_0=\overline N^{\,G}$, and write
+$\mathrm{Ph}^{\alpha }\left( G/N\right) =G_{\alpha }/N$ for $\alpha <\omega _{1}$.
 We define recursively two-sided invariant metrics $\varrho_{\alpha }$ on $G_{\alpha }$ for $\alpha
 <\omega _{1}$ by setting
 \begin{equation*}
@@ -647,29 +660,30 @@ there exists a sequence $\left( w_{n}\right) $ in $N$ such that:
 \item $\varrho_{\infty }\left( w_{n},1\right) \leq r$ for every $n\in \mathbb{N}$,
 and
 
-\item $\lim_{k}\ \varrho_{\alpha }\left( w_{k},x\right) =0$.
+\item $\lim_{k}\ \varrho_{\alpha }\left( w_{k},x\right) =0$,
 \end{itemize}
+and, for $\lambda $ a limit ordinal,
+\begin{equation*}
+\varrho_{\lambda }=\sum_{n\in \mathbb{N}}2^{-n-1}\varrho_{\lambda _{n}}\text{,}
+\end{equation*}
+where $\left( \lambda _{n}\right) $ is an increasing sequence of successor
+ordinals that is cofinal in $\lambda $.
+\end{definition}
 
 The set $R_{\alpha }\left( x\right) $ is upward closed, so that $\varrho_{\alpha
 +1}\left( x,1\right) \leq r$ whenever $r\in R_{\alpha }\left( x\right) $,
 and $r\in R_{\alpha }\left( x\right) $ for every $r>\varrho_{\alpha +1}\left(
 x,1\right) $. (We do \emph{not} claim that $R_{\alpha }\left( x\right) $
 contains its infimum, and we will only use the two implications just stated.)
-
-For $\lambda $ a limit ordinal, define
-\begin{equation*}
-\varrho_{\lambda }=\sum_{n\in \mathbb{N}}2^{-n-1}\varrho_{\lambda _{n}}\text{,}
-\end{equation*}
-where $\left( \lambda _{n}\right) $ is an increasing sequence of successor
-ordinals that is cofinal in $\lambda $. The weights are normalised so that $
+At a limit ordinal the weights are normalised so that $
 \sum_{n\in \mathbb{N}}2^{-n-1}=1$, whence $\varrho_{\lambda }\leq \varrho_{\infty }\leq
 1 $ on $N$, as required by Definition \ref{def:dal-tsi}.
 
 \begin{lemma}
-\label{lem:dal-metric}Let $G/N$ be a group with a TSI Polish cover, as
+\label{lem:dal-metric}\uses{def:dal-phantom-metrics}Let $G/N$ be a group with a TSI Polish cover, as
 witnessed by metrics $\varrho_{\infty }$ and $\varrho_{0}$. Set $\mathrm{Ph}^{\alpha
 }\left( G/N\right) =G_{\alpha }/N$ and define metrics $\varrho_{\alpha }$ for $
-\alpha <\omega _{1}$ as above. Then $\mathrm{Ph}^{\alpha }\left( G/N\right) $
+\alpha <\omega _{1}$ as in Definition~\ref{def:dal-phantom-metrics}. Then $\mathrm{Ph}^{\alpha }\left( G/N\right) $
 is a \emph{normal} subgroup of $G/N$. The metric $\varrho_\alpha$ is
 compatible and complete, $\varrho_0\leq \varrho_\alpha\leq1$ on $G_\alpha$,
 and $\varrho_\alpha\leq \varrho_\infty$ on $N$.
@@ -2260,6 +2274,14 @@ form $\mathrm{ad}\left( a\right) $ for some $a\in iM\left( A\right) _{
 \mathrm{sa}}$ if and only if $\exp\left( \delta \right) $ is inner.
 \end{corollary}
 
+\begin{proof}
+\uses{prop:dal-derivation-automorphism}
+(Added for the encyclopaedia.) Since $A$ is primitive, it has a faithful
+irreducible representation on a Hilbert space $H$, which is nondegenerate.
+By the bicommutant theorem, the $w^{\ast }$-closure $M$ of $A\subseteq B(H)$ is
+$B(H)$, whose centre $\mathbb{C}1$ is contained in $M(A)$. Thus Proposition~\ref{prop:dal-derivation-automorphism} applies.
+\end{proof}
+
 From \cite[Theorem 5.3 and Corollary 5.5]{KadisonLanceRingrose1967} one has
 the following:
 
@@ -2545,7 +2567,7 @@ criterion applies; one may then replace $z$ by its real part.
 A major result in the study of derivations is the result from \cite[Theorem~1]{Elliott1977} and \cite[Theorem~3.9]{AkemannPedersen1979} characterizing C*-algebras with
 only inner derivations.
 
-\begin{theorem}[Akemann--Elliott--Pedersen]
+\begin{theorem}[{Akemann--Elliott--Pedersen, \protect\cite[Theorem~1]{Elliott1977} and \protect\cite[Theorem~3.9]{AkemannPedersen1979}}]
 \label{thm:dal-aep}Let $A$ be a separable C*-algebra. The following
 assertions are equivalent:
 
@@ -2582,16 +2604,19 @@ automorphism of $A$ is derivable if it is of the form $\exp \left( \delta
 
 We do not know whether the set of derivable automorphisms is Borel in $
 \mathrm{Aut}(A)$, and we do not need to know.
-Accordingly, when we say that an equivalence relation is Borel reducible to
-unitary equivalence of derivable automorphisms, we mean that there is a
-Borel map into the Polish space $\mathrm{Aut}(A)$, endowed with the topology
-of pointwise convergence, whose range consists of derivable automorphisms
-and which is a reduction to unitary equivalence. Thus, this terminology does
-not presuppose a standard Borel structure on the set of all derivable
-automorphisms.
+Accordingly, we adopt the following terminology, which does not presuppose a
+standard Borel structure on the set of all derivable automorphisms.
+
+\begin{definition}\label{def:dal-derivable-reduction}
+Let $A$ be a separable C*-algebra. An equivalence relation is \emph{Borel
+reducible to unitary equivalence of derivable automorphisms} of $A$ if there
+is a Borel map from its domain into the Polish space $\mathrm{Aut}(A)$,
+endowed with the topology of pointwise convergence, whose range consists of
+derivable automorphisms and which is a reduction to unitary equivalence.
+\end{definition}
 
 \begin{theorem}
-\label{thm:dal-main}Let $A$ be a separable C*-algebra. Let $E$ be either the
+\label{thm:dal-main}\uses{def:dal-derivable-reduction}Let $A$ be a separable C*-algebra. Let $E$ be either the
 relation of multiplier equivalence of (contractive) *-derivations of $A$, or
 the relation of unitary equivalence of derivable automorphisms of $A$. Then
 either $E$ is trivial, or the relation $E_{0}^{\mathbb{N}}$ of tail
@@ -2614,7 +2639,7 @@ characterizing the separable unital C*-algebras $A$ of automorphism length $
 consequence of \cite[Theorem 0.8]{RaeburnRosenberg1988}, \cite[Theorem 1.2]{Lupini2014}, and \cite[Theorem 6.3.1]{Gao2009}; see
 also \cite[Theorem 3.1]{Phillips1987}.
 
-\begin{theorem}
+\begin{theorem}[{\protect\cite[Theorem~0.8]{RaeburnRosenberg1988}, \protect\cite[Theorem~1.2]{Lupini2014} and \protect\cite[Theorem~6.3.1]{Gao2009}}]
 \label{thm:dal-outer-unital}Let $A$ be a separable unital C*-algebra. The
 following assertions are equivalent:
 
@@ -2850,8 +2875,15 @@ and
 \begin{definition}
 \label{def:dal-ape-sequence}Let $A$ be a separable C*-algebra, and $
 \boldsymbol{a}=\left( a_{n}\right) $ be a dense sequence in $\mathrm{
-Ball}(A)$. A sequence $\boldsymbol{x}=\left( x_{n}\right) $ as above is an
-APE sequence for $\boldsymbol{a}$ if for every uncountable well-separated $
+Ball}(A)$. Let $\boldsymbol{x}=\left( x_{n}\right) $ be a sequence of pairwise
+orthogonal positive contractions of $A$ such that
+$\left\Vert \left[ x_{n},a_{i}\right] \right\Vert \leq 2^{-n}$ for every
+$n\in \mathbb{N}$ and $i\leq n$, and, for $\boldsymbol{t}\in \left( 0,1\right) ^{\mathbb{N}}$,
+let $\alpha _{\boldsymbol{t}}=\exp \left( \mathrm{ad}(ix_{\boldsymbol{t}})\right) $,
+where $x_{\boldsymbol{t}}\in A^{\ast \ast }$ is the sum of the series
+$\sum_{n}t_{n}x_{n}$ in the strong operator topology. Then $\boldsymbol{x}$ is an
+APE sequence for $\boldsymbol{a}$ if for every uncountable well-separated (that is,
+$\theta $-separated in the supremum norm for some $\theta >0$) $
 Y\subseteq \left( 0,1\right) ^{\mathbb{N}}$ there exist $\boldsymbol{s},
 \boldsymbol{t}\in Y$ such that $\alpha _{\boldsymbol{t}}$ and $\alpha _{
 \boldsymbol{s}}$ are not unitarily equivalent.
@@ -2893,7 +2925,7 @@ E_{\mathrm{Aut}}$ is Borel.
 
 \begin{lemma}
 \label{lem:dal-ape-orthogonality}
-\uses{thm:dal-main}Let $A$ be a separable C*-algebra. Consider
+\uses{def:dal-derivable-reduction}Let $A$ be a separable C*-algebra. Consider
 the following conditions:
 
 \begin{enumerate}
@@ -2906,15 +2938,15 @@ the following conditions:
 many binary sequences is Borel reducible to $E_{\mathrm{aut}}$, that is, to
 the relation of multiplier equivalence of (contractive) *-derivations of $A$,
 and to $E_{\mathrm{Aut}}$, and hence also to the relation of unitary
-equivalence of derivable automorphisms of $A$ in the sense specified before
-Theorem \ref{thm:dal-main}.
+equivalence of derivable automorphisms of $A$ in the sense of
+Definition~\ref{def:dal-derivable-reduction}.
 \end{enumerate}
 
 Then (1)$\Rightarrow $(2)$\Rightarrow $(3).
 \end{lemma}
 
 \begin{proof}
-\uses{def:dal-ape-sequence, cor:dal-shani, thm:dal-main}
+\uses{def:dal-ape-sequence, cor:dal-shani, def:dal-derivable-reduction}
 (1)$\Rightarrow $(2). Let $\boldsymbol{a}$ be a dense sequence in $
 \mathrm{Ball}(A)$ and let $\boldsymbol{x}$ be an APE sequence for $
 \boldsymbol{a}$. Since $x_{\boldsymbol{t}}$ is a positive contraction, $
@@ -2958,8 +2990,8 @@ N}}$ to multiplier equivalence of contractive *-derivations. Composing the
 second with the exponential map produces a Borel function into $\mathrm{Aut}
 (A)$ whose range is contained in $\exp \left( 2\mathrm{Ball}\left( 
 \mathrm{aut}(A)\right) \right) $. It is a Borel reduction of $E_{0}^{\mathbb{
-N}}$ to unitary equivalence of derivable automorphisms in the sense
-specified before Theorem \ref{thm:dal-main}.
+N}}$ to unitary equivalence of derivable automorphisms in the sense of
+Definition~\ref{def:dal-derivable-reduction}.
 \end{proof}
 
 \subsubsection{The primitive case}\label{sec:dal-the-primitive-case}
@@ -3216,7 +3248,7 @@ source results, with the uniform estimate required by Definition \ref{def:dal-ap
 With the caveat from Remark \ref{rem:dal-ape}, the following perturbation
 lemma is obtained in \cite[Lemma 4.10]{Lupini2014}.
 
-\begin{lemma}
+\begin{lemma}[{\protect\cite[Lemma~4.10]{Lupini2014}}]
 \label{lem:dal-perturbation}For every $\varepsilon >0$ there exists $\kappa >0$
 such that for every C*-algebra $A$ and every pair of positive contractions $
 x,b$ of $A$ and $\mu \in \mathbb{C}$ such that 
@@ -3675,7 +3707,7 @@ characterizing C*-algebras with outer derivations; see Theorem \ref{thm:dal-aep}
 
 \begin{theorem}
 \label{thm:dal-main-long}
-\uses{thm:dal-main}Let $A$ be a separable C*-algebra. The following
+\uses{def:dal-derivable-reduction}Let $A$ be a separable C*-algebra. The following
 assertions are equivalent:
 
 \begin{enumerate}
@@ -3697,8 +3729,8 @@ equivalence of (contractive) *-derivations of $A$;
 
 \item the relation $E_{0}^{\mathbb{N}}$ is Borel reducible to the coded
 relation $E_{\mathrm{Aut}}$ on $2\mathrm{Ball}(\mathrm{aut}(A))$,
-and hence to unitary equivalence of derivable automorphisms in the sense
-specified before Theorem \ref{thm:dal-main}.
+and hence to unitary equivalence of derivable automorphisms in the sense of
+Definition~\ref{def:dal-derivable-reduction}.
 \end{enumerate}
 \end{theorem}
 
@@ -3776,6 +3808,21 @@ least one of the derivable automorphisms $\exp (\delta )$, $\exp (\delta
 outer derivable automorphism $\exp (\delta )$ has $\delta $ outer.
 \end{proof}
 
+\begin{proof}[Proof of Theorem~\ref{thm:dal-main}]
+\proves{thm:dal-main}
+\uses{thm:dal-main-long}
+(Added for the encyclopaedia: the preprint obtains Theorem~\ref{thm:dal-main} from Theorem~\ref{thm:dal-main-long}
+without writing out the deduction.) If $A$ has an outer derivation, the
+implications (1)$\Rightarrow $(6) and (1)$\Rightarrow $(7) of Theorem~\ref{thm:dal-main-long} give
+Borel reductions of $E_{0}^{\mathbb{N}}$ to both relations. Otherwise
+every *-derivation of $A$ is multiplier equivalent to $0$, so that multiplier
+equivalence of (contractive) *-derivations of $A$ has a single class; and,
+by (2)$\Rightarrow $(1) of Theorem~\ref{thm:dal-main-long}, every derivable automorphism of $A$ is
+inner, so that any two of them are unitarily equivalent, and unitary
+equivalence of derivable automorphisms of $A$ has a single class as well.
+In this case, therefore, $E$ is trivial.
+\end{proof}
+
 \subsection{Comparison}\label{sec:dal-comparison}
 
 We prove equality of positive derivation and automorphism lengths and
@@ -3845,7 +3892,7 @@ canonical metrics from Lemma \ref{lem:dal-metric} by $\varrho_{\xi }^{\mathrm{Ph
 Adopt the notation from Proposition \ref{prop:dal-local-comparison}. The
 following lemma is the content of \cite[Theorem 4.3]{KadisonLanceRingrose1967}.
 
-\begin{lemma}
+\begin{lemma}[{\protect\cite[Theorem~4.3]{KadisonLanceRingrose1967}}]
 \label{lem:dal-inner-inner}Let $A$ be a separable unital C*-algebra. If $
 \delta \in \mathrm{aut}\left( A\right) $ satisfies $\exp \left( t\delta
 \right) \in \mathrm{Inn}\left( A\right) $ for uncountably many $t\in \mathbb{

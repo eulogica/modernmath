@@ -138,8 +138,17 @@ version" below). Do not copy a proof by hand.
    for new ones: `python3 latex/tools/roadmap_ready.py` reports, entry by entry, what
    can be checked mechanically (references missing from `\uses`, statements that lean
    on text outside them, results with no proof and no source, definitions that no
-   result uses). The export keeps the tree of ModernMath: the MSC2020 codes, not Tau
-   Ceti's list of roadmaps, decide where an entry lies.
+   result uses). In a Proofs entry the reproduced text is amended where this rule
+   requires it, and the entry's introduction lists the amendments: a source the
+   preprint names in its text goes into the statement's header, an argument it gives
+   in its text becomes the proof, a deduction it leaves out is written as a proof that
+   begins "(Added for the encyclopaedia.)", and a statement that leans on the text
+   around it states its hypotheses, uses a definition, or names the place that fixes
+   its notation ("With the notation of Section~\ref{...}"). Apart from these
+   amendments and the editorial changes each introduction names (spelling, macros,
+   labels), the reproduced text is kept as it is. The export keeps the tree of
+   ModernMath: the MSC2020 codes, not Tau Ceti's list of roadmaps, decide where an
+   entry lies.
 
 ## The tree of ModernMath (`msc/`)
 
@@ -359,7 +368,8 @@ it can be submitted to Mathlib.
   `myst/widgets/NAME.mjs` (an anywidget module that needs no data): both builds
   put it under the figure. The figure must make sense without it, as in the PDF.
 * The Proofs entries reproduce preprints. A figure there is a supplement placed
-  after the proof it illustrates, never a change to the reproduced text, and
+  after the proof it illustrates, never a change to the reproduced text (rule 7
+  says which changes are made), and
   its caption ends with "(Illustration added for the encyclopaedia.)".
 * Figures follow the rules for content: they show what the text says, with its
   notation, and add no claims of their own.

@@ -1764,14 +1764,15 @@ M(\operatorname{PU}(A)_{\mathrm w})
 $$
 :::
 
-*Proof.*
+:::{prf:proof}
 For $C(X)$, the finite-dimensional irreducible representations are the
 characters indexed by $X$. The second assertion is the empty-product case of
 {prf:ref}`thm-pw-projective-nuclear-weak-umf`. The identification
 $\mathcal Q_A\cong\mathcal B_A$ in the proof of
 {prf:ref}`cor-pw-nuclear-weak-examples` intertwines the two diagonal scalar
 circles, which gives the last formula.
-$\square$
+:::
+
 The weak-topological projective unitary formula is a consequence of the
 preceding completion argument. For $A=M_n(\mathbb C)$,
 the formula reduces, as it should, to the compact group

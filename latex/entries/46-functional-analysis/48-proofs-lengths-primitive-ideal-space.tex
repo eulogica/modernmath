@@ -8,6 +8,11 @@ macros are expanded and its labels renamed, \emph{preliminary} replaces the
 preprint's FDI, and its introduction is reduced
 to the statements of the main results and the notation they use. The
 preprint has not been refereed. Each result of Section~\ref{sec:lengths-primitive-ideal-space} is proved under its statement there, from those of the preprint.
+As the encyclopaedia requires every result to have a proof of its own, the joint
+proof of Corollaries~\ref{cor:pis-positive-dynamical} and~\ref{cor:pis-weighted-dynamical} is split in two, and Theorem~\ref{thm:pis-automorphism-residual} receives a proof of its own,
+marked as added, from the joint proof of Theorems~\ref{thm:pis-residual} and~\ref{thm:pis-automorphism-residual}.
+The remark that Theorem~\ref{thm:pis-automorphism-main} is sharp, which rests on a
+later example, follows the theorem instead of standing in its statement.
 
 \subsection{Main results of the preprint}\label{sec:pis-main-results}
 
@@ -71,17 +76,18 @@ The algebras need not be scattered, type~I, or preliminary.
 \end{theorem}
 
 \begin{theorem}[Automorphism lengths at least one]\label{thm:pis-automorphism-main}
-\uses{ex:pis-auto-counterexample}
 Let $A$ and $B$ be separable unital $C^*$-algebras with homeomorphic
 primitive ideal spaces. Then
 \[
  \max\{1,\ell_{\operatorname{Aut}}(A)\}=\max\{1,\ell_{\operatorname{Aut}}(B)\}.
 \]
 In particular their automorphism lengths agree if both are at least
-one. The analogous assertion with ``positive'' in place of ``at least
+one.
+\end{theorem}
+
+The analogous assertion with ``positive'' in place of ``at least
 one'' is false: Example~\ref{ex:pis-auto-counterexample} has lengths
 $1/2$ and $1$ on homeomorphic primitive ideal spaces.
-\end{theorem}
 
 \begin{corollary}[Dynamical length under positive derivation length]\label{cor:pis-positive-dynamical}
 Let $A$ and $B$ be separable unital $C^*$-algebras with
@@ -614,6 +620,21 @@ $B$ with these same topological models. In the real case the ambient
 identification is topological and linear; in the circle-valued case it
 is a topological group isomorphism. Lemma~\ref{lem:pis-closed-normal}
 supplies all the asserted stage and pointclass preservation.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:pis-automorphism-residual}]
+\proves{thm:pis-automorphism-residual}
+\uses{thm:pis-base-models, lem:pis-closed-normal}
+(Added for the encyclopaedia; compare the joint proof of
+Theorems~\ref{thm:pis-residual} and~\ref{thm:pis-automorphism-residual}, whose
+circle-valued half this sets out.) Let $h:\operatorname{Prim}(A)\to\operatorname{Prim}(B)$ be a
+homeomorphism. Choose a countable base on $\operatorname{Prim}(A)$ and transport it
+by $h$ to one on $\operatorname{Prim}(B)$. Pullback by $h$ is an isometry of the
+corresponding circle-valued step spaces; it identifies $C_{\mathbb T}(X)$, the
+oscillation seminorms, and hence the completed pairs $M_X\subseteq G_0(X)$.
+Theorem~\ref{thm:pis-base-models} identifies the circle-valued residuals of $A$ and $B$ with this same
+topological model, by a topological group isomorphism, and Lemma~\ref{lem:pis-closed-normal} supplies all
+the asserted stage and pointclass preservation.
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{thm:pis-main}]
@@ -1275,18 +1296,21 @@ hypothesis, follows directly from Theorem~\ref{thm:pis-main}: if one length
 is zero, equality of the maxima forces the other to be zero or one.
 \end{proof}
 
-\begin{proof}[Proof of Corollaries~\ref{cor:pis-positive-dynamical}
-and~\ref{cor:pis-weighted-dynamical}]
+\begin{proof}[Proof of Corollary~\ref{cor:pis-positive-dynamical}]
 \proves{cor:pis-positive-dynamical}
-\uses{thm:pis-main, thm:pis-automorphism-main, prop:pis-zero}
+\uses{thm:pis-main, thm:pis-automorphism-main}
 The low-length characterizations
 \cite[Theorem~8.4 and Corollary~8.5]{LupiniDerivationLength2026} give
 $d(D)>0\Rightarrow q(D)\geq1$ for every separable unital $D$.
 Thus, in Corollary~\ref{cor:pis-positive-dynamical},
 Theorem~\ref{thm:pis-main} gives equality of the derivation lengths, and
 Theorem~\ref{thm:pis-automorphism-main} gives equality of the automorphism lengths.
+\end{proof}
 
-For Corollary~\ref{cor:pis-weighted-dynamical}, the hypothesis and
+\begin{proof}[Proof of Corollary~\ref{cor:pis-weighted-dynamical}]
+\proves{cor:pis-weighted-dynamical}
+\uses{cor:pis-positive-dynamical, prop:pis-zero}
+The hypothesis and
 Proposition~\ref{prop:pis-zero} give $d(A)=0\iff d(B)=0$.
 When both are positive, apply Corollary~\ref{cor:pis-positive-dynamical}.
 When both vanish, the proof of

@@ -7,6 +7,9 @@ proofs of the results stated in [](#sec-cohomological-length-groupoids). The tex
 preprint, with British spelling: its sections appear as subsections, its
 macros are expanded and its labels renamed, and its introduction, which
 contains no statements, is left out. The preprint has not been refereed. Each result of [](#sec-cohomological-length-groupoids) is proved under its statement there, from those of the preprint.
+As the encyclopaedia requires every result to be proved or sourced, the sources
+of {prf:ref}`lem-gcl-phantom-vs-delta` and {prf:ref}`lem-gcl-airo2`, which the
+preprint names in its text, are named in their headers.
 
 (sec-gcl-phantom-groups)=
 ## Background notions
@@ -131,7 +134,7 @@ p, & \text{otherwise}.
 \end{cases}
 $$ (eq-gcl-delta-transfer)
 
-:::{prf:lemma}
+:::{prf:lemma} Corollary 2.4 of {cite}`LupiniNormalizer2026`
 :label: lem-gcl-phantom-vs-delta
 
 For every homogeneous space with a Polish
@@ -169,7 +172,7 @@ Borel-length assertions, in items (1) and (2), rest on Amended
 Theorem 3.3 of {cite}`LupiniErratum2026`, which replaces the
 potential-$\mathbf{\Sigma }_{2}^{0}$ criterion of Theorem 3.3(2) of {cite}`LupiniJEMS2026`; the statement below is Lemma 2.5 of {cite}`LupiniNormalizer2026`.
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 2.5 of {cite}`LupiniNormalizer2026`
 :label: lem-gcl-airo2
 
 Let $\varphi :E/N\rightarrow F/M$ be an injective

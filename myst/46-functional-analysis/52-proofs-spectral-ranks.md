@@ -12,6 +12,10 @@ current version of that preprint, and its references to an earlier version of it
 are left out. Of its introduction only the
 notation and the statements of the main results are kept, in the first subsection.
 Each result of [](#sec-spectral-ranks) is proved under its statement there, from those of the preprint; the last subsection matches the notation of the two.
+Where the encyclopaedia requires every statement to be self-contained and every
+result to be proved, the text is amended: the argument for {prf:ref}`cor-spr-weighted-all-ranks`, which the
+preprint gives before it, is set out as its proof; {prf:ref}`lem-spr-ri-localquotient` and {prf:ref}`prop-spr-ci-chart` state their
+hypotheses; and {prf:ref}`def-spr-row-forest` sets out the row forests of {prf:ref}`thm-spr-hg-forest`.
 
 (sec-spr-notation-main-results)=
 ## Notation and main results
@@ -1222,10 +1226,7 @@ component ranks have supremum $\omega\alpha$, again strictly below the
 rank of the distinguished point.  This proves all assertions.
 :::
 
-Every nonzero countable successor ordinal has a unique form
-$\omega\alpha+n$ with $n\geq1$.  Every nonzero countable limit ordinal is
-the supremum of an increasing sequence of successor ordinals.  Therefore
-{prf:ref}`prop-spr-weighted-compacta` and {prf:ref}`lem-spr-clopen-sums` give the following.
+We obtain the following.
 
 :::{prf:corollary}
 :label: cor-spr-weighted-all-ranks
@@ -1235,6 +1236,13 @@ metrizable Hausdorff preliminary weighted space $(X_\beta,w_\beta)$ of
 rank $\beta$. If $\beta=\omega\alpha+n$ is a successor, one may take
 $K_{\alpha,n}$.  If $\beta$ is limit, take the topological sum of spaces
 whose successor ranks increase cofinally to $\beta$.
+:::
+
+:::{prf:proof}
+Every nonzero countable successor ordinal has a unique form
+$\omega\alpha+n$ with $n\geq1$.  Every nonzero countable limit ordinal is
+the supremum of an increasing sequence of successor ordinals.  Therefore
+{prf:ref}`prop-spr-weighted-compacta` and {prf:ref}`lem-spr-clopen-sums` give the assertions.
 :::
 
 We now pass from weighted spaces to C*-algebras.  If $U\subseteq X$ is
@@ -2796,8 +2804,8 @@ induction proves the assertion.
 :::{prf:lemma} Localized quotient seminorm
 :label: lem-spr-ri-localquotient
 
-Suppose $V=\ker p_K$ is closed in an incidence completion $Y$
-as above. Put $J=\overline{I|_K}^{C(K)}$. Then
+Adopt the notation of [](#sec-spr-locally-compact-incidence-spaces), and let $K\subseteq X$ be compact.
+Suppose $V=\ker p_K$ is closed in the incidence completion $Y$. Put $J=\overline{I|_K}^{C(K)}$. Then
 $N/V=C(K,\mathbb R)/J$ with its quotient Banach topology.
 For every compact testing graph $F$, the quotient seminorm is
 
@@ -3005,7 +3013,14 @@ $1/(100C)$. Differences have the same gap, proving closedness.
 :::
 
 Here is a version that does not require a global exponential lift
-of the ambient circle group. Suppose $G$ is a complete separable
+of the ambient circle group.
+
+:::{prf:proposition} Terminal local chart criterion
+:label: prop-spr-ci-chart
+
+With the notation of
+[](#sec-spr-compact-logarithms-and-a-terminal-chart-criterion),
+suppose $G$ is a complete separable
 abelian group containing $M$ continuously and densely. Assume:
 
 1. there are compatible invariant metrics generating its topology
@@ -3015,19 +3030,15 @@ abelian group containing $M$ continuously and densely. Assume:
    $uJ\mapsto u(x)\overline{u(y)}$ is well-defined and extends
    continuously to $G$.
 
-Equality of metric families can be replaced by uniform equivalence
-on every sufficiently small intrinsic ball.
-
-:::{prf:proposition} Terminal local chart criterion
-:label: prop-spr-ci-chart
-
-Under these hypotheses,
+Then
 
 $$
                 M\in\Sigma^0_3(G)\quad\Longrightarrow\quad
                 s_1^M(G)=M.
 $$
 
+Equality of metric families can be replaced by uniform equivalence
+on every sufficiently small intrinsic ball.
 :::
 
 :::{prf:proof}
@@ -4903,7 +4914,10 @@ ambiguity remains.
 (sec-spr-towers-realising-iterated-convergence)=
 ### Towers realising iterated convergence
 
-A row forest will mean a countable set of nodes partitioned into leaves
+:::{prf:definition}
+:label: def-spr-row-forest
+
+A *row forest* is a countable set of nodes partitioned into leaves
 and nonleaves, where each nonleaf $v$ has a sequence of distinct
 children $v[0],v[1],\ldots$, every node has at most one parent, and
 there is a countable ordinal rank strictly decreasing from parent to
@@ -4912,15 +4926,16 @@ a finite or countable disjoint union of such trees, and allow selected
 *nonleaf* roots to have prescribed value zero. (A forced-zero
 isolated leaf would instead be deleted from the ambient leaf index set.)
 
-Let $I$ be the leaf set. Define $H_T\leq\mathbb F_2^I$ to consist of the
+For a row forest $T$, let $I$ be its leaf set. Define $H_T\leq\mathbb F_2^I$ to consist of the
 assignments extending to values on all nodes such that each child row
 is eventually constant with value its parent, and the designated roots
 are zero. Node values, if they exist, are unique, by induction on rank.
+:::
 
 :::{prf:theorem}
 :label: thm-spr-hg-forest
 
-For every row forest as above with countably infinitely many leaves,
+For every row forest $T$ with countably infinitely many leaves,
 there is a tower satisfying {prf:ref}`thm-spr-hg-transport` whose integral
 inverse-limit image is exactly $H_T$.
 :::

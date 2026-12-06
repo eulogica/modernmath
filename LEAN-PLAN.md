@@ -369,12 +369,18 @@ writes the directory of a roadmap from the sources:
 **What this asks of the entries.** Tau Ceti's rules for roadmaps are rules for every
 entry, those already written included (AGENTS.md, rule 7), and most are rules of
 ModernMath already. `python3 latex/tools/roadmap_ready.py` reports what can be
-checked mechanically, entry by entry; on 6 December 2026 it found, in the 183 entries:
+checked mechanically, entry by entry. On 6 December 2026 it found, in the 183 entries:
 80 references missing from `\uses` in the entries for readers and 8 in the Proofs
 entries (each to be decided: a dependency to list, or a pointer to phrase as one); 47
 definitions that no result uses (27 and 20); and, all in the reproduced preprints, 24
 results stated without their argument and 8 statements that lean on text outside them
-("as above", "these hypotheses"). 95 entries had no finding other than results that
+("as above", "Under these hypotheses"). The same day the reproduced text was amended
+where the rule requires it ("The reproduced preprints", below): of the 24 results, 15
+now name their sources in their headers, 6 have proofs set out from the preprints' own
+arguments and 3 have short proofs written for the encyclopaedia and marked as added; of
+the 8 statements, 5 now state their hypotheses or name the place that fixes their
+notation, two of them through new definitions, and 3 had been misread by the tool,
+which now reads them as meant. 99 entries now have no finding other than results that
 cite their sources. The rules:
 
 * every statement is unambiguous, with its hypotheses stated, so that a careful reader
@@ -388,6 +394,16 @@ cite their sources. The rules:
 * the text is timeless and definite: it says what holds, without "optional", "later"
   or accounts of how it was revised;
 * references give precise locators, as ModernMath already asks.
+
+**The reproduced preprints.** The Proofs entries meet the rule as well: their
+reproduced text is amended where the rule requires it (decided on 6 December 2026). A
+result the preprint states with its source named in the text names it in its header; an
+argument the preprint gives in its text becomes the proof; a deduction it leaves to the
+reader is written out, beginning "(Added for the encyclopaedia.)"; and a statement that
+leans on the text around it states its hypotheses, names the place that fixes its
+notation ("With the notation of Section~\ref{...}"), or uses a definition that sets out
+what the text introduced. The introduction of the Proofs entry lists the amendments.
+Nothing is added to the mathematics of the preprint beyond such deductions.
 
 **What this asks of the Lean code.** The statement files follow Tau Ceti's rules for
 `Suggested.lean`: honest `sorry`, conventions pinned, Mathlib's vocabulary, individual
@@ -485,8 +501,8 @@ rendered by a small widget on both sites.
    is exercised end to end.
 2. **The entries up to rule 7**, area by area, from the report of
    `latex/tools/roadmap_ready.py`: decide each missing `\uses` (dependency or pointer),
-   give each definition its basic theory, and settle the findings in the reproduced
-   preprints (see the decisions below).
+   and give each definition its basic theory. The findings in the reproduced preprints
+   were settled on 6 December 2026 by amending the reproduced text.
 3. **Links to Tau Ceti** (Tau Ceti is pinned in `sources.yaml` already): read Tau
    Ceti's declarations against the statements that Mathlib does not formalise and link
    those that match, beginning with descriptive set theory, where Tau Ceti proves
@@ -525,11 +541,6 @@ actions and Borel reducibility is not in Mathlib yet, so for these the first goa
   requests to Mathlib.
 * **How often to move to newer versions** of Mathlib and Tau Ceti (monthly is
   suggested above).
-* **The reproduced preprints and rule 7.** Their findings (results stated without their
-  argument, statements that lean on the text around them) sit in reproduced text, which
-  AGENTS.md says is not changed. Either the reproduced text is amended where rule 7
-  requires it, saying so, or it stays as it is and the export states those results on
-  their own and gives their arguments in the roadmap.
 * **Which route for what**: which material people write for Mathlib, and which is
   proposed to Tau Ceti as roadmaps; which entries become the first roadmaps; and who
   writes and files them.

@@ -8,6 +8,9 @@ are expanded and its labels renamed, and of its introduction only the
 statements of the main results are kept. Citations of the companion preprints
 point to their own proof pages where the cited statement is reproduced there.
 The preprint has not been refereed. Each result of [](#sec-operator-algebras) is proved under its statement there, from those of the preprint.
+As the encyclopaedia requires every result to be proved or sourced, the sources
+of {prf:ref}`prop-un-dynamical-inputs`, which the preprint names in its
+text, are named in its header.
 
 (sec-un-main-results)=
 ## Main results of the preprint
@@ -68,7 +71,7 @@ The following permanence and quotient principles are used in the forms establish
 in {cite}`LupiniCuntz2026`, Section 2 and
 {cite}`LupiniStable2026`, Section 2; they are recalled as inputs.
 
-:::{prf:proposition} Permanence and quotient principles
+:::{prf:proposition} Permanence and quotient principles, {cite}`LupiniCuntz2026`, Section 2 and {cite}`LupiniStable2026`, Section 2
 :label: prop-un-dynamical-inputs
 
 1. Continuous homomorphisms with dense image preserve extreme and
