@@ -10,7 +10,12 @@ how they were done, as MERGE-PLAN.md is for the merge.
 
 Scale, on 6 December 2026: 2187 statements, of which 325 definitions and 1486
 theorems, propositions, lemmas and corollaries (the rest are remarks, examples and
-conjectures); 27 statements are linked to Mathlib so far.
+conjectures); 27 statements are linked to 36 declarations of Mathlib so far, and the
+sites already show the full code of these declarations under the statements.
+
+Two decisions frame the plan. ModernMath's Lean code is released under the Apache
+License 2.0, Mathlib's licence; and it is written to be submitted to Mathlib, the
+official library, wherever Mathlib wants it (see "Licence and the way to Mathlib").
 
 ## What a reader will see
 
@@ -101,25 +106,36 @@ library of ModernMath, `ModernMath`, depending on Mathlib at the commit pinned i
 
 ```
 formal/lean/
+  LICENSE                            the Apache License 2.0 (a copy of Mathlib's)
   lakefile.toml, lean-toolchain, lake-manifest.json
   ModernMath/
-    Statements/<Area>/<Entry>.lean   definitions and statements (with sorry), reviewed by people
-    Proofs/<Area>/<Entry>.lean       the same results, proved
+    ForMathlib/<path in Mathlib>.lean  definitions and results meant for Mathlib, in its layout and style
+    Statements/<Area>/<Entry>.lean     the entry's results stated (with sorry), reviewed by people
+    Proofs/<Area>/<Entry>.lean         the same results, proved
   Extract.lean                       reads Mathlib and ModernMath for the site (extended)
   comparator/<area>/<entry>.json     what Comparator checks for the entry (written by a tool)
 ```
 
-* One pair of files per entry, named as the entry (`46-functional-analysis/15-uniform-convexity`
-  → `ModernMath/Statements/FunctionalAnalysis/UniformConvexity.lean`), so that the
+* **`ForMathlib/`** holds what Mathlib may want: definitions, general lemmas and
+  theorems, each in a file at the path where it would sit in Mathlib, importing only
+  Mathlib and other `ForMathlib` files, with nothing that belongs to ModernMath alone
+  (no attributes of ModernMath, no references to its entries). Such a file can be
+  proposed to Mathlib as it is. Links from statements to its declarations are kept in
+  `formal/links/` (source `modernmath`), like links to Mathlib.
+* **One pair of statement and proof files per entry**, named as the entry
+  (`46-functional-analysis/15-uniform-convexity` →
+  `ModernMath/Statements/FunctionalAnalysis/UniformConvexity.lean`), so that the
   ownership of files by areas (AGENTS.md) extends to Lean: work on an area changes
-  only its own Lean files.
-* A declaration names the statement it formalises with an attribute, so that the
-  link sits next to the code: `@[modernmath "thm:ellis"]`. The extraction reads these
-  attributes; a declaration without one is an auxiliary lemma.
-* Declarations follow Mathlib's naming conventions and style, so that what ModernMath
-  formalises can later be proposed to Mathlib.
-* A statement file imports Mathlib and the statement files of the entries it uses,
-  never a proof file; a proof file imports its statement file and whatever it needs.
+  only its own Lean files. They state ModernMath's results in the terms of Mathlib
+  and `ForMathlib`, and prove them; results that only ModernMath needs (for instance
+  those of the reproduced preprints) are proved here, in Mathlib's style too.
+* In the statement and proof files, a declaration names the statement it formalises
+  with an attribute, so that the link sits next to the code: `@[modernmath "thm:ellis"]`.
+  The extraction reads these attributes; a declaration without one is an auxiliary
+  lemma.
+* A statement file imports Mathlib, `ForMathlib` and the statement files of the
+  entries it uses, never a proof file; a proof file imports its statement file and
+  whatever it needs.
 * A result proved in Mathlib is not proved again: its proof file applies Mathlib's
   theorem, and the existing link records the match.
 * A result cited from the literature without proof in ModernMath may still be
@@ -155,6 +171,89 @@ Each statement has one of these Lean statuses, computed by the tools:
 The existing matches of links to Mathlib (`same`, `general`, `partial`,
 `definition`, `statement`, `related`) stay as they are and are combined with these
 statuses on the sites.
+
+## Importing Mathlib
+
+ModernMath builds on Mathlib, not beside it.
+
+* **The dependency.** `formal/lean/lakefile.toml` requires Mathlib at the commit pinned
+  in `formal/sources.yaml` (the two must stay equal), and `lake-manifest.json` records
+  the versions resolved. The workflows download Mathlib's compiled files
+  (`lake exe cache get`) instead of compiling Mathlib.
+* **Imports.** Each file imports only the Mathlib modules it needs, as Mathlib's own
+  files do: a file proposed to Mathlib cannot `import Mathlib`, and narrow imports
+  keep builds fast.
+* **Reuse, never duplicate.** Before defining a notion or stating a result, search
+  Mathlib: its documentation, Loogle, the tactic `exact?`, the existing links. A notion
+  that Mathlib defines is used as Mathlib defines it; a result that Mathlib proves is
+  proved in one line from Mathlib's theorem, and its link records the match. Where
+  ModernMath's notion must differ (other conventions, more generality), an agreement
+  theorem says how the two relate.
+* **Mathlib's code on the sites.** For every statement linked to Mathlib, both sites
+  show, folded under the statement and on its tag page, the full code of the linked
+  declarations as written in Mathlib (docstring, attributes, statement, and proof or
+  definition), unmodified, with Lean's full statement (which shows the `variable`
+  lines in force) and the credit the Apache License asks for: file, lines, commit,
+  copyright notice, authors and licence. `formal/tools/locate.py` reads the code
+  from a checkout of Mathlib at the pinned commit (only the files it needs); the Lean
+  extraction adds the full statements and the axioms.
+* **Certificates for Mathlib's results.** A result linked to Mathlib with match `same`
+  or `general` is flagged certified today on the strength of the reviewed link. With
+  the library it also gets a certificate: its statement file states it in ModernMath's
+  terms, its proof file applies Mathlib's theorem, and Comparator checks the whole
+  chain, Mathlib's proof included, against the reviewed statement.
+* **Moving to a newer Mathlib.** One pull request changes the commit in `sources.yaml`
+  and `lakefile.toml` and the version in `lean-toolchain`, runs `lake update`,
+  rebuilds, repairs what Mathlib's changes broke (renamed declarations, changed
+  statements), runs `locate.py` again, and reads again every link whose declaration
+  changed (formal/README.md). Certificates issued at the old commit become `stale`
+  until the workflow issues new ones. Moving often, for instance every month, keeps
+  each move small and keeps the code close to what Mathlib would accept.
+
+## Licence and the way to Mathlib
+
+ModernMath's Lean code is released under the Apache License 2.0, Mathlib's licence
+(`formal/lean/LICENSE`, and `license = "Apache-2.0"` in `lakefile.toml`). The aim is
+that it end up in Mathlib, the official library, wherever Mathlib wants it:
+ModernMath is the place where the code is written, used and checked, and from which
+it is proposed to Mathlib when it is ready. This asks of the code, from its first
+line:
+
+* **Mathlib's file header.** Every Lean file starts with
+
+  ```lean
+  /-
+  Copyright (c) 2026 <names>. All rights reserved.
+  Released under Apache 2.0 license as described in the file LICENSE.
+  Authors: <names>
+  -/
+  ```
+
+  then its imports, then a module docstring (`/-! ... -/`) with a title, a summary
+  of its main definitions and results, its notation and its references. Mathlib's
+  header linter checks this format.
+* **Mathlib's standards**: its naming conventions, style guide and documentation
+  guidelines; a docstring for every definition and main theorem; statements in the
+  generality that is natural for them, since Mathlib prefers the general form; no
+  `sorry` and no added axioms in proved code. The workflow runs Mathlib's linters on
+  the library, so that a file needs no rewriting for style when it is proposed.
+* **The layout for upstreaming**: `ForMathlib/`, above, mirrors Mathlib's folders and
+  depends only on Mathlib, so that a file moves to Mathlib without changes to its
+  imports.
+* **The way in.** Proposals follow Mathlib's contribution process
+  (<https://leanprover-community.github.io/contribute/>): discuss on the Lean Zulip
+  before and while working, open small pull requests, and answer the reviews. Each
+  pull request is opened and defended by a person who understands every line of it.
+  Mathlib's guide warns that code written by AI does not, at present, meet its
+  standards of generality, integration and style, and that reaching them takes Lean
+  written and understood by hand; it asks that pull requests with much LLM-generated
+  code carry a label saying so. Code written with AI tools for ModernMath's
+  certificates is therefore reworked and owned by a person before it goes to
+  Mathlib, and its origin is disclosed.
+* **After a merge**, the ModernMath declaration is removed, its uses point to
+  Mathlib's, the statement's link becomes a link to Mathlib (match `same`), and the
+  certificate is issued again at the Mathlib commit that contains it. The sites then
+  show Mathlib's code, with its new copyright notice and authors.
 
 ## The workflow
 
@@ -192,8 +291,8 @@ The site build adds the Lean blocks, the certificate lines and the statuses on b
 sites, from the same data: `myst/tools/site_map.py` and `latex/tools/postprocess.py`,
 as for the links to Mathlib, so that the entries themselves never change.
 
-Highlighting. The first version highlights Lean code with Pygments (its Lean 4
-lexer), which both builds can use. A later version can use
+Highlighting. The sites already highlight the Mathlib code they show: the LaTeX
+site with Pygments (its Lean 4 lexer), the MyST site with mystmd's own highlighter. A later version can use
 [SubVerso](https://github.com/leanprover/subverso), the library behind Verso and
 the Lean reference manual, to extract Lean's own highlighting with hovers (the type
 of every name, and the proof state at every tactic); its JSON output would be
@@ -217,6 +316,10 @@ rendered by a small widget on both sites.
 5. **Areas own their Lean files**, as they own their entries; the shared files
    (`lakefile.toml`, the extraction, the workflow) change only in a pull request of
    their own.
+6. **Mathlib's standards.** Every Lean file has Mathlib's copyright header and a module
+   docstring, and follows Mathlib's naming conventions, style and documentation
+   guidelines; the workflow runs Mathlib's linters. What may go to Mathlib lives in
+   `ForMathlib/` and depends only on Mathlib.
 
 ## Steps
 
@@ -237,8 +340,10 @@ rendered by a small widget on both sites.
    on Mathlib, then the main results of the entries, then the reproduced preprints,
    whose Proofs entries give complete arguments to follow. The draft-formalization
    workflow (Phat and PaperFormalizerToolkit) suits a whole Proofs entry.
-5. **Upstreaming.** Definitions and results that belong in Mathlib are proposed there;
-   once merged, the ModernMath declaration is replaced by a link to Mathlib's.
+5. **Upstreaming**, from the first definitions on, not at the end: when a `ForMathlib`
+   file is stable, used and reviewed, a person discusses it on the Lean Zulip and
+   proposes it to Mathlib in small pull requests; once merged, the ModernMath
+   declaration gives way to Mathlib's (see "Licence and the way to Mathlib").
 
 Some areas will wait for Mathlib: much of the theory of C*-algebras, Polish group
 actions and Borel reducibility is not in Mathlib yet, so for these the first goal is
@@ -250,8 +355,11 @@ actions and Borel reducibility is not in Mathlib yet, so for these the first goa
   that a statement and its Lean code change in one pull request; a separate
   repository (`eulogica/modernmath-lean`) would keep the site's builds lighter but
   would split each change in two.
-* **The licence of the Lean code.** Apache 2.0, Mathlib's licence, would let it be
-  proposed to Mathlib without relicensing.
+* **Who is named in the headers.** Mathlib's header names people in its copyright
+  and `Authors:` lines; decide who is named for code written for ModernMath (its
+  human authors, and whether LogicArtificialis appears), and who opens the pull
+  requests to Mathlib.
+* **How often to move to a newer Mathlib** (monthly is suggested above).
 * **The second kernel.** nanoda, as Comparator supports it; another independent
   checker can be added later.
 * **Where the certificates are published**: release assets or a `formal-data` branch.

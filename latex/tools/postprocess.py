@@ -106,6 +106,12 @@ nav.toc .toc-proofs{font-size:.62em;margin:0 0 0 .5em;vertical-align:.15em}
 .cited-proof .theorem_thmcontent,.cited-proof .lemma_thmcontent,.cited-proof .proposition_thmcontent,
 .cited-proof .corollary_thmcontent{font-style:italic}
 .cited-proof .cited-proof-label{margin:.8em 0 .2em}
+.lean-code pre{font-size:.85em;line-height:1.45;padding:.6em .8em;overflow:auto;max-height:36em;white-space:pre;border-radius:3px;margin:.3em 0 .6em}
+details.lean-code-block{margin:.4em 0 .2em}
+details.lean-code-block>summary{cursor:pointer;font-weight:600;color:#2b3540}
+details.lean-code-block .lean-decl{margin:.6em 0 .2em}
+details.lean-long>summary{cursor:pointer;color:#2e4a6b;margin:.3em 0}
+.lean-signature-head{margin:.4em 0 .1em}
 figure{margin:1.2em 0 1.4em}
 figure img{display:block;margin:0 auto}
 figure>.tag-badge{align-self:center;margin:.4em 0 0}
@@ -721,6 +727,57 @@ def main():
         return ("<b>Lean</b> " + "; ".join(parts)
                 + f' · <a href="tag/{items[label]["tag"]}.html#formalisation">details</a>')
 
+    def lean_code_html(info, open_up_to=0):
+        """The code of a declaration as written in its library (highlighted), then its
+        full statement as Lean prints it, with the variables in force. Code longer than
+        open_up_to lines starts folded."""
+        code = formal.code_of(info)
+        if not code:
+            return ""
+        n = code.count("\n") + 1
+        block = (f'<div class="lean-code"><pre class="lean"><code>{formal.highlighted(code)}</code></pre></div>')
+        if n > open_up_to:
+            block = (f'<details class="lean-long"><summary>The code as written in the library '
+                     f'({n} lines)</summary>{block}</details>')
+        if info.get("signature"):  # from the Lean extraction, when it has run
+            block += ('<p class="lean-signature-head">Its full statement, as Lean prints it, with the '
+                      'variables in force:</p><div class="lean-code"><pre class="lean"><code>'
+                      f'{formal.highlighted(info["signature"])}</code></pre></div>')
+        return block
+
+    def lean_credit(src, info):
+        commit = src.get("commit", "")
+        owner = "; ".join(x for x in (
+            f'Copyright (c) {html.escape(info["copyright"])}' if info.get("copyright") else "",
+            f'authors: {html.escape(info["authors"])}' if info.get("authors") else "") if x)
+        return (f'<p class="credit">Reproduced from {html.escape(src["name"])}, '
+                f'<a href="{html.escape(formal.source_url(src, info))}">{html.escape(info["file"])}, '
+                f'lines {info.get("start", info["line"])}–{info.get("end", info["line"])}</a>, at commit '
+                f'<a href="{html.escape(src["repository"])}/tree/{commit}">{commit[:7]}</a>'
+                + (f" ({owner})" if owner else "")
+                + f', under the <a href="{html.escape(src["licence_url"])}">'
+                  f'{html.escape(src["licence"])}</a>.</p>')
+
+    def lean_code_details(label):
+        """Under a statement on its section page: the Lean code of the declarations
+        linked to it, folded, each with its credit."""
+        parts, names = [], []
+        for l in F.links.get(label, []):
+            src = F.sources[l["source"]]
+            for d in l["decls"]:
+                info = F.info(l["source"], d)
+                if not info.get("file"):
+                    continue
+                names.append(src["name"])
+                parts.append(f'<p class="lean-decl"><code>{html.escape(d)}</code> '
+                             f'<span class="lean-badge {l["match"]}">{formal.MATCHES[l["match"]]}</span></p>'
+                             + lean_code_html(info, open_up_to=10 ** 6) + lean_credit(src, info))
+        if not parts:
+            return ""
+        where = " and ".join(dict.fromkeys(names))
+        return (f'<details class="lean-code-block"><summary>Lean code in {html.escape(where)}</summary>'
+                + "".join(parts) + "</details>")
+
     def formal_section(label):
         """The Formalisation section of a tag page (links relative to the LaTeX site)."""
         out = ['<h2 id="formalisation">Formalisation</h2>']
@@ -742,29 +799,13 @@ def main():
                 refs += [f'Wikidata <a href="https://www.wikidata.org/wiki/{q}">{q}</a>'
                          for q in info.get("wikidata", [])]
                 body.append(f'<p><code>{html.escape(d)}</code> · ' + " · ".join(refs) + "</p>")
-                text = ""
-                if info.get("doc"):
-                    text += "/-- " + info["doc"] + " -/\n"
-                if info.get("statement"):
-                    text += info["statement"]
-                if info.get("signature"):  # from the Lean extraction, when it has run
-                    text += ("\n\n-- Full signature:\n" if text else "") + info["signature"]
-                if text:
-                    body.append(f'<pre class="lean"><code>{html.escape(text)}</code></pre>')
+                body.append(lean_code_html(info, open_up_to=40))
                 if info.get("axioms") is not None:
                     ax = ", ".join(f"<code>{html.escape(a)}</code>" for a in info["axioms"]) or "none"
                     body.append(f'<p>Lean checks this {html.escape(info.get("kind", "declaration"))}; '
                                 f'the axioms it rests on: {ax}.</p>')
                 if info.get("file"):
-                    owner = "; ".join(x for x in (
-                        f'Copyright (c) {html.escape(info["copyright"])}' if info.get("copyright") else "",
-                        f'authors: {html.escape(info["authors"])}' if info.get("authors") else "") if x)
-                    body.append(f'<p class="credit">Reproduced from {html.escape(src["name"])}, '
-                                f'{html.escape(info["file"])} at commit '
-                                f'<a href="{html.escape(src["repository"])}/tree/{commit}">{commit[:7]}</a>'
-                                + (f" ({owner})" if owner else "")
-                                + f', under the <a href="{html.escape(src["licence_url"])}">'
-                                  f'{html.escape(src["licence"])}</a>.</p>')
+                    body.append(lean_credit(src, info))
             listed = F.listed(l["decls"])
             wikidata = sorted({q for d in l["decls"] for q in F.info(l["source"], d).get("wikidata", [])}
                               | {k for n, k, t, u in listed if n == "1000"})
@@ -1246,11 +1287,13 @@ def main():
         if figs:
             last.insert(0, "Illustrated in " + " and ".join([", ".join(figs[:-1]), figs[-1]] if len(figs) > 1 else figs))
         last.append(f'<a href="../proof-tree/#tree={html.escape(label)}">Proof tree</a>')
+        code = ""
         if label in F.links:
             rows.append(lean_row(label))
+            code = lean_code_details(label)
         rows.append(" · ".join(last))
         nav = frag(f'<nav class="dep-links" aria-label="Links for {html.escape(site_map.untex(name_of(label)))}">'
-                   + "".join(f"<p>{r}</p>" for r in rows) + "</nav>")
+                   + "".join(f"<p>{r}</p>" for r in rows) + code + "</nav>")
         el.insert_after(nav[0])
 
     # Every proof is shown under its statement, folded (click its heading to open
@@ -1548,7 +1591,7 @@ def main():
         placed += 1
     print(f"place in the tree of ModernMath under the title of {placed} of {len(tree.entries)} entries")
 
-    (SITE / "styles" / "encyclopaedia.css").write_text(CSS)
+    (SITE / "styles" / "encyclopaedia.css").write_text(CSS + formal.highlight_css(".lean-code pre") + "\n")
     for name, soup in pages.items():
         # Browser tabs and tooltips (such as those of the arrows to the previous and
         # next sections) show titles as they are, so write their maths in Unicode.

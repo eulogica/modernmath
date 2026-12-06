@@ -195,6 +195,40 @@ class Context:
             row += f" · [details]({SITE}/latex/tag/{self.tags[label]}.html#formalisation)"
         return row
 
+    def lean_code(self, label):
+        """The Lean code of the declarations linked to a statement, folded, each with its
+        full statement as Lean prints it and its credit, as on the LaTeX site."""
+        parts, names = [], []
+        for l in FORMAL.links.get(label, []):
+            src = FORMAL.sources[l["source"]]
+            for d in l["decls"]:
+                info = FORMAL.info(l["source"], d)
+                code = formal.code_of(info)
+                if not info.get("file") or not code:
+                    continue
+                names.append(src["name"])
+                texts = [code] + ([info["signature"]] if info.get("signature") else [])
+                fence = "`" * max([3] + [len(r) + 1 for x in texts for r in re.findall(r"`+", x)])
+                parts += ["", f"**`{d}`** ({formal.MATCHES[l['match']]})", "", f"{fence}lean"] \
+                    + code.split("\n") + [fence]
+                if info.get("signature"):
+                    parts += ["", "Its full statement, as Lean prints it, with the variables in force:",
+                              "", f"{fence}lean"] + info["signature"].split("\n") + [fence]
+                owner = "; ".join(x for x in (
+                    f"Copyright (c) {info['copyright']}" if info.get("copyright") else "",
+                    f"authors: {info['authors']}" if info.get("authors") else "") if x)
+                commit = src.get("commit", "")
+                parts += ["", f"Reproduced from {src['name']}, "
+                          f"[{info['file']}, lines {info.get('start', info['line'])}–{info.get('end', info['line'])}]"
+                          f"({formal.source_url(src, info)}), at commit "
+                          f"[{commit[:7]}]({src['repository']}/tree/{commit})"
+                          + (f" ({owner})" if owner else "")
+                          + f", under the [{src['licence']}]({src['licence_url']})."]
+        if not parts:
+            return []
+        where = " and ".join(dict.fromkeys(names))
+        return [f":::{{dropdown}} Lean code in {where}"] + parts + [":::"]
+
     def block(self, label):
         d = self.deps.get(label, {"statement": [], "proof": []})
         rows = []
@@ -224,6 +258,11 @@ class Context:
         if flag:
             rows.insert(0, f"[{result_status.LONG[flag]}]({SITE}/latex/status.html)")
             cls += f" flag-{flag}"
+        code = self.lean_code(label)
+        if code:
+            # The folded Lean code inside the block: its fence needs one colon more.
+            return ["::::{div}", f":class: {cls}", ""] + "\n\n".join(rows).split("\n") + [""] \
+                + code + ["::::"]
         return [":::{div}", f":class: {cls}", ""] + "\n\n".join(rows).split("\n") + [":::"]
 
 

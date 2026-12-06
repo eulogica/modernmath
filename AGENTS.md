@@ -184,8 +184,14 @@ proof trees. `formal/README.md` explains the files and the steps. The rules for
 content apply: link a declaration only after reading it, at the pinned commit,
 against the statement, and say in the link's note how the two differ. Links
 belong to the area of their statement's entry. Run `python3 formal/tools/check.py` after
-changing them. LEAN-PLAN.md plans the next step: Lean code for every definition, and
-Lean code and certificates for every result, in ModernMath's own Lean library.
+changing them. Both sites show the full code of each linked declaration, read by
+`formal/tools/locate.py` from a checkout of the library at the pinned commit, with
+its credit; run it again after changing links. LEAN-PLAN.md plans the next step:
+Lean code for every definition, and Lean code and certificates for every result, in
+ModernMath's own Lean library. That code is released under the Apache License 2.0,
+Mathlib's licence (`formal/lean/LICENSE`), and is written to Mathlib's standards
+(its file header, naming conventions, style and documentation guidelines) so that
+it can be submitted to Mathlib.
 
 ## LaTeX version (`latex/`)
 
