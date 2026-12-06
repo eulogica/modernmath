@@ -84,7 +84,7 @@ $\ell(A,D)$ takes such a value
 
 :::{prf:proof}
 
-This is {prf:ref}`thm-dlc-absolute-successor-exclusion`, proved in
+This is {prf:ref}`thm-dlc-absolute-successor-exclusion` and {prf:ref}`cor-dlc-cartan-successor-exclusion`, proved in
 [](#sec-proofs-dynamical-length-cartan-pairs).
 :::
 

@@ -207,7 +207,7 @@ and neither does the real cohomological length of its Weyl groupoid
 :::
 
 :::{prf:proof}
-This is {prf:ref}`thm-dlc-absolute-successor-exclusion`.
+This is {prf:ref}`thm-dlc-absolute-successor-exclusion` and {prf:ref}`cor-dlc-cartan-successor-exclusion`.
 :::
 
 *Proof summary.* By the absolute comparison

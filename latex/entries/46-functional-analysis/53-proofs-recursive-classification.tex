@@ -11,6 +11,8 @@ Section~\ref{sec:spectral-ranks} are left out. Its introduction, which
 surveys the results and compares them with earlier classifications, is not
 reproduced; two sentences comparing the results with a 1978 paper of Dupr\'e, whose
 full text could not be checked here, are left out. Each result of Section~\ref{sec:recursive-classification} is proved under its statement there, from those of the preprint.
+So that no statement depends on itself through others, Example~\ref{ex:rcl-multiplicity}, whose notation
+Corollary~\ref{cor:rcl-doubled-complete} uses, refers to that corollary only as a pointer ("compare").
 
 \subsection{Preliminary algebras, weighted spectra, and voltage}
 \label{sec:rcl-preliminaries}
@@ -277,7 +279,6 @@ weighted spectrum supports continuum many marked isomorphism classes.
 \end{proposition}
 
 \begin{proof}
-\uses{prop:rcl-convergent-moduli}
 The first canonical layer is
 \[
  I=\bigoplus_{n\geq1}M_n,
@@ -784,7 +785,7 @@ and their induced section maps.
 \end{theorem}
 
 \begin{proof}
-\uses{lem:rcl-closure, thm:rcl-topology}
+\uses{lem:rcl-closure}
 Lemma~\ref{lem:rcl-closure} and the ideal--open-set correspondence make
 \eqref{eq:rcl-admissibility} equivalent to agreement of closures of all
 relatively closed subsets of $U$. This determines every closure:
@@ -845,7 +846,6 @@ spectral admissibility therefore prevents it from acquiring boundary points.
 
 \begin{example}[The doubled-endpoint family and multiplicity]
 \label{ex:rcl-multiplicity}
-\uses{cor:rcl-doubled-complete}
 For positive $p,q$ and $N=p+q$, let
 \[
 P_{p,q}=\operatorname{diag}(1_p,0_q),\qquad
@@ -917,8 +917,8 @@ unitary conjugation, including a block permutation when the endpoints
 are exchanged. There are therefore $N-1$ marked classes and
 $\lfloor N/2\rfloor$ unmarked classes in this unital family.
 Allowing an additional zero corner yields all marked algebras over
-$X_N$; the exhaustive classification and its larger class count
-are proved in Corollary~\ref{cor:rcl-doubled-complete}.
+$X_N$; compare Corollary~\ref{cor:rcl-doubled-complete}, which proves the
+exhaustive classification and its larger class count.
 \end{example}
 
 
@@ -975,7 +975,6 @@ and
 \end{lemma}
 
 \begin{proof}
-\uses{lem:rcl-nested}
 A multiplier supported on $J_1$ is supported on $J_2$, and its
 restriction to $J_2$ multiplies $J_2$ into $J_1$.
 Both sides of \eqref{eq:rcl-nested} restrict the same supported lift
@@ -1005,7 +1004,7 @@ A(O)=\{(a,b)\in A_\tau:a\in R_I(J),\ b\in B(W)\}.
 \end{theorem}
 
 \begin{proof}
-\uses{thm:rcl-open-localization, lem:rcl-supported}
+\uses{lem:rcl-supported}
 The set $D=U\setminus V$ is relatively closed and contained in
 the closed set $X\setminus O$. Its closure misses $W$.
 The spectral admissibility identity \eqref{eq:rcl-admissibility} gives
@@ -1035,7 +1034,6 @@ It is the Busby map of $A_Z$.
 \end{theorem}
 
 \begin{proof}
-\uses{thm:rcl-closed-localization}
 Apply \eqref{eq:rcl-admissibility} to $C=U\cap Z$.
 Its closure is contained in $Z$, so $Q(r)\tau$ annihilates
 $B(F\setminus Z)=\ker s$. This gives the factorisation.
@@ -1131,7 +1129,6 @@ It is unique up to the unique isomorphism respecting both embeddings.
 \end{theorem}
 
 \begin{proof}
-\uses{thm:rcl-binary-gluing}
 In a realisation, $A/J\cong B_1\oplus B_2$.
 Its Busby map restricts to the two given maps, whose ranges must
 therefore multiply to zero.
@@ -2834,7 +2831,6 @@ as a limit of fibre frames preserves this trace.
 \end{proposition}
 
 \begin{proof}
-\uses{prop:rcl-central-fibres}
 For $c\in J_\omega$, $\nu_c(\omega)=0$, first for finite sums
 of central products in \eqref{eq:rcl-central-fibres} and then by
 uniform approximation. The pointwise inequality
@@ -3009,7 +3005,7 @@ The result is separable and preliminary with the stated weights.
 \end{theorem}
 
 \begin{proof}
-\uses{thm:rcl-topology, thm:rcl-geometric}
+\uses{thm:rcl-topology}
 By \eqref{eq:rcl-bundle-corona}, a continuous configuration section
 is exactly a Busby map $B\to Q(I)$: the homomorphism laws are
 pointwise and contractivity supplies the uniform estimate
