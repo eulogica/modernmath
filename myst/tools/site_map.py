@@ -67,6 +67,7 @@ import layout  # noqa: E402  (latex/tools/layout.py)
 sys.path.insert(0, str(ROOT / "formal" / "tools"))
 import formal  # noqa: E402  (formal/tools/formal.py)
 import status as result_status  # noqa: E402  (latex/tools/status.py)
+import depgraph  # noqa: E402  (latex/tools/depgraph.py)
 
 SITE = layout.SITE
 FORMAL = formal.Formal()
@@ -245,6 +246,9 @@ class Context:
         if figs:
             last.insert(0, "Illustrated in " + " and ".join([", ".join(figs[:-1]), figs[-1]] if len(figs) > 1 else figs))
         last.append(f"[Proof tree]({SITE}/proof-tree/#tree={label})")
+        file = self.st.get(label, {}).get("file")
+        if file and depgraph.has_graph(file):
+            last.append(f"[Dependency graph]({depgraph.graph_url(file, label)})")
         if label in self.tags:
             tag = self.tags[label]
             last.append(f"[Tag {tag}]({SITE}/latex/tag/{tag}.html)")

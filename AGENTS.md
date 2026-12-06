@@ -413,7 +413,9 @@ it can be submitted to Mathlib.
 * The dependency graph of each area (`/depgraph/<area>/`) is written by
   `latex/tools/depgraph.py` from the same `\uses` lists as the proof trees, with the
   links implied by others removed; the same step zips the Obsidian vaults of
-  `tools/obsidian/make_vaults.py` for download, and the link to the graph under the
-  title of each area's introduction is added at build time. Nothing in them is edited
-  by hand.
+  `tools/obsidian/make_vaults.py` for download. At build time, too, the link to the
+  graph goes under the title of each area's introduction, and the graph of each entry
+  is folded under the head of its page, in both versions; the links block of each
+  statement links to its place in the graph (`#s=<label>`), and the menus of both
+  sites link to `/depgraph/`. Nothing in them is edited by hand.
 * Do not commit build output (`_site/`, `*.aux`, `modernmath.pdf`, ...).

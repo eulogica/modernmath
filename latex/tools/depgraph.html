@@ -47,6 +47,13 @@
   g.node text { font-size:12px; fill:var(--ink); pointer-events:none; }
   g.node text.small { font-size:10.5px; fill:var(--soft); }
   .zoom { position:absolute; right:.6rem; bottom:.6rem; display:flex; gap:.3rem; }
+  /* Embedded in an entry page (?embed): the graph and the bar only. */
+  body.embed header, body.embed aside, body.embed #q { display:none; }
+  body.embed { display:flex; flex-direction:column; height:100vh; }
+  body.embed main { grid-template-columns: 1fr; flex:1; height:auto; min-height:0; }
+  body.embed .bar { padding:.35rem .6rem; font-size:.85rem; }
+  #full { display:none; margin-left:auto; color:var(--hi); }
+  body.embed #full { display:inline; }
   @media (max-width: 900px) { main { grid-template-columns: 1fr; height:auto; } #wrap { height:70vh; } aside { border-left:none; border-top:1px solid var(--rule); } }
 </style>
 </head>
@@ -64,6 +71,7 @@
   <label id="pewrap"><input type="checkbox" id="proofsent"> Proofs entries</label>
   <label><input type="checkbox" id="implied"> implied links</label>
   <label id="dirwrap">show <select id="dir"><option value="down">what it rests on</option><option value="up">what rests on it</option><option value="both">both</option></select></label>
+  <a id="full" href="#" target="_top">open the full graph</a>
   <label id="depthwrap">depth <select id="depth"><option value="0">all</option><option value="1">1</option><option value="2" selected>2</option><option value="3">3</option></select></label>
 </div>
 <main>
@@ -96,7 +104,27 @@ $("source").innerHTML = `Built on every change from the <code>\\uses</code> list
   `${DATA.nodes.length} statements in ${DATA.entries.length} entries, ${DATA.edges.length} declared links, ` +
   `${DATA.reduced.length} after removing the links implied by others. Arrows point from a statement to the statements that use it.`;
 
-let state = { view: "overview", entry: null, focus: null };
+const EMBED = new URLSearchParams(location.search).has("embed");
+if (EMBED) document.body.classList.add("embed");
+// The view is kept in the address: #entry=<entry> (its source file, as
+// 46-functional-analysis/02-baire-principles, or its number) or #s=<label>, so
+// that a view can be linked to and the back button works.
+function fromHash() {
+  const p = new URLSearchParams(location.hash.slice(1));
+  const s = p.get("s");
+  if (s && node[s]) return { view: "focus", entry: node[s].entry, focus: s };
+  const e = p.get("entry");
+  const en = e && DATA.entries.find(x => x.stem === e || String(x.n) === e);
+  if (en) return { view: "entry", entry: en.n, focus: null };
+  return { view: "overview", entry: null, focus: null };
+}
+function toHash() {
+  const h = state.view === "focus" ? "#s=" + state.focus
+    : state.view === "entry" ? "#entry=" + entry[state.entry].stem : "";
+  if (h !== location.hash) history.replaceState(null, "", h || location.pathname + location.search);
+  $("full").href = location.pathname + h;
+}
+let state = fromHash();
 let transform = { x: 0, y: 0, k: 1 }, bbox = null;
 
 function shownKind(k) {
@@ -296,6 +324,7 @@ function draw() {
   side();
   $("dirwrap").style.display = $("depthwrap").style.display = state.view === "focus" ? "" : "none";
   $("pewrap").style.display = state.view === "overview" ? "" : "none";
+  toHash();
 }
 function hover(id, on) {
   for (const p of document.querySelectorAll("#root path")) {
@@ -380,6 +409,7 @@ function side() {
 function apply() { $("root").setAttribute("transform", `translate(${transform.x},${transform.y}) scale(${transform.k})`); }
 function fit() {
   const r = $("g").getBoundingClientRect();
+  if (!r.width || !r.height) return;   // hidden, as in a closed dropdown: fit when shown
   const k = Math.min(1.4, Math.min(r.width / bbox.w, r.height / bbox.h) * 0.96);
   transform = { k, x: (r.width - bbox.w * k) / 2, y: (r.height - bbox.h * k) / 2 };
   apply();
@@ -410,6 +440,7 @@ $("q").addEventListener("input", () => {
 });
 for (const id of ["defs", "rems", "proofsent", "implied", "dir", "depth"]) $(id).addEventListener("change", draw);
 window.addEventListener("resize", fit);
+window.addEventListener("hashchange", () => { state = fromHash(); draw(); });
 window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", draw);
 draw();
 </script>

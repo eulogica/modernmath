@@ -25,8 +25,14 @@ Usage:
       pages. If SITE/latex/ holds the LaTeX site, the introduction of each area there
       gets a link to its graph.
   python3 latex/tools/depgraph.py --myst-links
-      adds the same link to the introduction of each area in the MyST files; the
-      workflow runs it before `myst build` and restores the files afterwards.
+      adds the same link to the introduction of each area in the MyST files, and folds
+      the graph of each entry under the head of its page; the workflow runs it before
+      `myst build` and restores the files afterwards. The LaTeX run folds the graph of
+      each entry into its page there as well.
+
+The page keeps its view in the address (#entry=<source file of an entry> or
+#s=<label>), so that entries and statements can link to their place in the graph;
+with ?embed it shows only the graph and its bar, as in the entry pages.
 """
 import html
 import json
@@ -42,7 +48,7 @@ sys.path.insert(0, str(HERE))
 import layout  # noqa: E402
 import site_map  # noqa: E402
 
-SITE_URL = "https://modernmath.com"
+SITE_URL = layout.SITE
 REPO_URL = "https://github.com/eulogica/modernmath"
 LINK_TEXT = "its statements and what each rests on, with the links implied by others removed"
 
@@ -121,7 +127,7 @@ def area_data(src, flags, tags, part, commit):
         area=layout.PART_TITLE.get(part, part), code=area_code(part), slug=slug(part),
         commit=commit[:7],
         intro="../../" + layout.myst_slug(f"{part}/00-about"),
-        entries=[dict(n=e["n"], title=site_map.untex(e["title"]), proofs=e["n"] in proofs,
+        entries=[dict(n=e["n"], stem=e["file"], title=site_map.untex(e["title"]), proofs=e["n"] in proofs,
                       href="../../" + layout.myst_slug(e["file"]),
                       src=blob + layout.tex_rel(e["file"])) for e in entries],
         nodes=[dict(id=s["label"], kind=s["kind"], num=s["num"],
@@ -137,6 +143,28 @@ def area_data(src, flags, tags, part, commit):
         entryEdges=[[a, b, ecount[(a, b)]] for a, b in sorted(ekept)],
         entryEdgesAll=len(ecount),
     )
+
+
+def has_graph(file):
+    """Whether the entry with this source file is drawn in its area's graph (every entry
+    is, except the introductions of the areas and the front matter)."""
+    return not layout.is_intro(file) and file != layout.FRONT
+
+
+def graph_url(file, label=None, base=SITE_URL):
+    """The address of the graph of the entry with this source file, opened at the
+    statement `label`, or at the entry itself; `base` is the site's root, absolute or
+    relative ("..", from the LaTeX site)."""
+    where = f"#s={label}" if label else f"#entry={file}"
+    return f"{base}/depgraph/{slug(layout.part_of(file))}/{where}"
+
+
+def embed_url(file, base=SITE_URL):
+    """The address of the entry's graph, embedded (graph and bar only)."""
+    return f"{base}/depgraph/{slug(layout.part_of(file))}/?embed#entry={file}"
+
+
+ENTRY_TEXT = "its statements, what each rests on and what rests on it"
 
 
 def link_html(href):
@@ -168,6 +196,64 @@ def latex_links(site, src):
     return done
 
 
+def latex_entry_graphs(site, src):
+    """Fold the graph of each entry under the head of its page on the LaTeX site."""
+    from bs4 import BeautifulSoup
+    done = 0
+    for e in src["entries"]:
+        if not (has_graph(e["file"]) and e["label"]):
+            continue
+        page = site / "latex" / (e["label"].replace(":", "-") + ".html")
+        if not page.exists():
+            continue
+        soup = BeautifulSoup(page.read_text(encoding="utf-8"), "html.parser")
+        main = soup.select_one("div.main-text")
+        if main is None or main.select_one("details.entry-graph"):
+            continue
+        heading = main.select_one("h1, h2")
+        if heading is None:
+            continue
+        after = heading
+        for sib in heading.find_next_siblings():
+            if sib.name == "p" and set(sib.get("class") or []) & {"msc-path", "source-links", "fold-note"}:
+                after = sib
+            else:
+                break
+        title = html.escape(site_map.untex(e["title"]))
+        after.insert_after(BeautifulSoup(
+            f'<details class="entry-graph"><summary>Dependency graph of this entry</summary>'
+            f'<p>The dependency graph of this entry: {html.escape(ENTRY_TEXT)}. '
+            f'<a href="{graph_url(e["file"], base="..")}">Open it in the graph of the area</a>.</p>'
+            f'<iframe src="{embed_url(e["file"], base="..")}" loading="lazy" '
+            f'title="Dependency graph of {title}" '
+            f'style="width:100%;height:32rem;border:1px solid #d6dbe0;border-radius:6px"></iframe>'
+            f'</details>', "html.parser"))
+        page.write_text(str(soup), encoding="utf-8")
+        done += 1
+    return done
+
+
+def myst_entry_graph(path, file, title):
+    """Fold the graph of the entry under the head of its MyST file (after the place in
+    the tree of ModernMath that tools/site_map.py writes there)."""
+    lines = path.read_text(encoding="utf-8").split("\n")
+    if any("?embed#entry=" in l for l in lines):
+        return False
+    at = next((i for i, l in enumerate(lines) if l.startswith("**In the tree of ModernMath:**")), None)
+    if at is None:
+        at = next((i for i, l in enumerate(lines) if l.startswith("# ")), None)
+    if at is None:
+        return False
+    block = ["", "::::{dropdown} Dependency graph of this entry",
+             f"The dependency graph of this entry: {ENTRY_TEXT}. "
+             f"[Open it in the graph of the area]({graph_url(file)}).", "",
+             f":::{{iframe}} {embed_url(file)}", ":width: 100%",
+             f":title: Dependency graph of {title}", ":::", "::::"]
+    lines[at + 1:at + 1] = block
+    path.write_text("\n".join(lines), encoding="utf-8")
+    return True
+
+
 def myst_links():
     """Add the link under the title of each area's introduction in the MyST files."""
     done = 0
@@ -186,6 +272,13 @@ def myst_links():
         path.write_text("\n".join(lines), encoding="utf-8")
         done += 1
     print(f"Linked the dependency graph from the introductions of {done} areas (MyST)")
+    src = site_map.read(ROOT / "latex")
+    n = 0
+    for e in src["entries"]:
+        path = ROOT / layout.myst_rel(e["file"])
+        if has_graph(e["file"]) and path.exists():
+            n += myst_entry_graph(path, e["file"], site_map.untex(e["title"]))
+    print(f"Folded the dependency graph into {n} entries (MyST)")
 
 
 INDEX = """<!DOCTYPE html>
@@ -268,6 +361,7 @@ def main(argv):
     if (site / "latex").is_dir():
         print(f"Linked the dependency graph from the introductions of {latex_links(site, src)} "
               "areas (LaTeX)")
+        print(f"Folded the dependency graph into {latex_entry_graphs(site, src)} entries (LaTeX)")
 
 
 if __name__ == "__main__":

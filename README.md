@@ -5,7 +5,8 @@ modernmath.com/*area*/; the LaTeX version of the whole encyclopaedia is at
 <https://modernmath.com/latex/>, the interactive proof tree of all statements at
 <https://modernmath.com/proof-tree/>, the proof trees of the main results at
 <https://modernmath.com/proof-tree/main/>, and the dependency graph of each area, with
-the Obsidian vaults to download, at <https://modernmath.com/depgraph/>). Every page links to its source file in
+the Obsidian vaults to download, at <https://modernmath.com/depgraph/>; each entry shows
+its own graph under its title). Every page links to its source file in
 this repository. To propose a change, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 A living, hypertextual encyclopaedia of modern mathematics. Editor:
