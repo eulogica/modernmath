@@ -8,8 +8,7 @@ preprint, with British spelling: its sections appear as subsections, its
 macros are expanded and its labels renamed, *preliminary* replaces the
 preprint's FDI, and its introduction is reduced
 to the statements of the main results and the notation they use. The
-preprint has not been refereed. The last subsection derives the statements
-of [](#sec-lengths-primitive-ideal-space) from those of the preprint.
+preprint has not been refereed. Each result of [](#sec-lengths-primitive-ideal-space) is proved under its statement there, from those of the preprint.
 
 (sec-pis-main-results)=
 ## Main results of the preprint
@@ -1771,43 +1770,3 @@ fails, while for preliminary $C^*$-algebras the dimension weight recovers the
 missing zero-endpoint information and determines the full dynamical length. In this
 sense, Somerset's finite connecting-order criterion is the first stage of
 the transfinite scalar filtrations developed here.
-
-(sec-pis-encyclopaedia-proofs)=
-## Proofs of statements in [](#sec-lengths-primitive-ideal-space)
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-la-prim-derivation-length`.* This is {prf:ref}`thm-pis-main`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-la-prim-automorphism-length`.* The first assertion is {prf:ref}`thm-pis-automorphism-main`, and
-{prf:ref}`ex-pis-auto-counterexample` gives the algebras of the second.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-la-prim-residuals`.* These are {prf:ref}`thm-pis-residual` and {prf:ref}`thm-pis-automorphism-residual`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`cor-la-prim-dynamical-length`.* The first assertion is {prf:ref}`cor-pis-positive-dynamical`, and
-{prf:ref}`ex-pis-weight` gives the algebras of the second.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-la-prim-fdi`.* The dimension weight is well defined by {prf:ref}`lem-pis-weight`. The
-equivalence in part (1) is {prf:ref}`prop-pis-zero`, and part (2) is
-{prf:ref}`cor-pis-weighted-dynamical`. The proof of that corollary shows
-that the automorphism length vanishes when the derivation length does, and
-that the automorphism length $1/2$ does not occur for separable unital preliminary
-$C^*$-algebras.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`cor-la-prim-connecting-order`.* This is part of {prf:ref}`cor-pis-connecting-order`.
-:::

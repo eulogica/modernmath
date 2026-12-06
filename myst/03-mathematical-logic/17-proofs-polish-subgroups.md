@@ -12,10 +12,7 @@ manuscript, with British spelling: its sections appear as subsections, its
 macros are expanded and its labels renamed, and of its introduction only the
 statements of the main results are kept. This section reproduces
 Sections 2–4 of the manuscript. As in the manuscript,
-$\mathbb{N}=\{1,2,\ldots\}$ and $\omega=\{0,1,\ldots\}$. The manuscript has not been refereed. The last
-subsection of [](#sec-proofs-operator-ranges) derives the statements
-of [](#sec-polish-subgroups)–[](#sec-operator-ranges) from those
-of the manuscript.
+$\mathbb{N}=\{1,2,\ldots\}$ and $\omega=\{0,1,\ldots\}$. The manuscript has not been refereed. Each result of [](#sec-polish-subgroups)–[](#sec-operator-ranges) is proved under its statement there, from those of the manuscript.
 
 (sec-cc-main-results)=
 ## Main results of the manuscript

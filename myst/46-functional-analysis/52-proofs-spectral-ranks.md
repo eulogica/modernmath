@@ -11,8 +11,7 @@ $\operatorname{rk}_P(A)$; its citations of {cite}`LupiniPreliminary2026` refer t
 current version of that preprint, and its references to an earlier version of itself
 are left out. Of its introduction only the
 notation and the statements of the main results are kept, in the first subsection.
-The last subsection derives the statements of [](#sec-spectral-ranks) from those of the
-preprint.
+Each result of [](#sec-spectral-ranks) is proved under its statement there, from those of the preprint; the last subsection matches the notation of the two.
 
 (sec-spr-notation-main-results)=
 ## Notation and main results
@@ -6974,7 +6973,7 @@ sums used for the general classification need not be. The constructions
 also do not determine every rank profile $(r(A),\ell_P(A),p(A))$.
 
 (sec-spr-encyclopaedia-proofs)=
-## Proofs of statements in [](#sec-spectral-ranks)
+## The notation of [](#sec-spectral-ranks)
 
 In the notation of this section, preliminary and liminary algebras are the
 preliminary and the liminal algebras of {prf:ref}`def-type-i-continuous-trace`,
@@ -6985,38 +6984,3 @@ For unital $A$, $d(A)=\ell_{\operatorname{aut}}(A)$ and $q(A)=\ell_{\operatornam
 {eq}`eq-spr-positive-dynamical-values` is the set $V_{\mathsf{AF}}$ of
 {prf:ref}`def-la-afs-spectra`.
 
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-la-spr-ranks`.* Item (1) is {prf:ref}`prop-spr-rank-pairs`, item (2) is
-{prf:ref}`thm-spr-fell-arbitrary-pedersen`, and item (3) is
-{prf:ref}`prop-spr-ra-low`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-la-spr-continuous-trace`.* Items (1)–(4) are {prf:ref}`thm-spr-low-complexity` and {prf:ref}`thm-spr-ct-thm-ct`,
-{prf:ref}`cor-spr-low-exclusions` and {prf:ref}`ex-spr-stable-half`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-la-spr-homogeneous`.* Item (1) is {prf:ref}`prop-spr-hg-spectrum`, together with $M_2$ for the value
-$0$, and item (2) is {prf:ref}`cor-spr-ct-nonsmooth`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-la-spr-upper`.* This is {prf:ref}`thm-spr-upper-carriers`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-la-spr-classification`.* This is {prf:ref}`thm-spr-classification`, with {prf:ref}`rem-spr-zero` for the
-zero algebra.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-la-spr-unital`.* Item (1) is {prf:ref}`prop-spr-zero-profile` and item (2) is
-{prf:ref}`thm-spr-unital-dynamics`.
-:::

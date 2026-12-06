@@ -6,9 +6,7 @@ This section reproduces, from the preprint of LogicArtificialis
 proofs of the results stated in [](#sec-derivation-automorphism-length). The text is that of the
 preprint, with British spelling: its sections appear as subsections, its
 macros are expanded and its labels renamed, and its introduction, which
-contains no statements, is left out. The preprint has not been refereed. The
-last subsection derives the statements of [](#sec-derivation-automorphism-length) from those of the
-preprint.
+contains no statements, is left out. The preprint has not been refereed. Each result of [](#sec-derivation-automorphism-length) is proved under its statement there, from those of the preprint.
 
 (sec-dal-phantom)=
 ## Phantom spaces
@@ -6593,44 +6591,4 @@ closed exponential chart of {prf:ref}`lem-dal-closed-hull-chart`
 by itself does not show that an inner automorphism in the chart
 has inner principal logarithm. The argument uses only a small
 relative logarithm in the scalar model.
-:::
-
-(sec-dal-encyclopaedia-proofs)=
-## Proofs of statements in [](#sec-derivation-automorphism-length)
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-la-der-dichotomy`.* This is {prf:ref}`thm-dal-main`, proved through
-{prf:ref}`thm-dal-main-long`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-la-der-continuous-trace`.* This is {prf:ref}`thm-dal-outer-unital`, with the references given before
-its statement.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-la-der-unital`.* This is {prf:ref}`thm-dal-main-unital`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`cor-la-der-excluded-values`.* This is {prf:ref}`cor-dal-automorphism-length`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`prop-la-der-stagewise`.* This is {prf:ref}`prop-dal-from-automorphisms-to-derivations`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-la-der-equality`.* This is {prf:ref}`thm-dal-equality`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`cor-la-der-thresholds`.* This is {prf:ref}`cor-dal-length-thresholds`.
 :::

@@ -7,8 +7,7 @@ the results stated in [](#sec-dynamical-length-cartan-pairs). The text is that o
 British spelling: its sections appear as subsections, its macros are expanded and
 its labels renamed, and its introduction, which contains no proofs, is left out.
 Two remarks that refer to other preprints of LogicArtificialis cite them by their
-versions posted on Zenodo. The preprint has not been refereed. The last
-subsection derives the statements of [](#sec-dynamical-length-cartan-pairs) from those of the preprint.
+versions posted on Zenodo. The preprint has not been refereed. Each result of [](#sec-dynamical-length-cartan-pairs) is proved under its statement there, from those of the preprint.
 
 (sec-dlc-part-two-input)=
 ## Background, notation, and imported results
@@ -8440,99 +8439,4 @@ on all nonunit components: the finite split set $D_n$ depends on
 $n$. The unit space stays compact, but the source map is nonopen.
 Accordingly the realisation violates neither the countable-fibre
 exclusion above nor the open-source exclusion in Theorem 3.42 of {cite}`LupiniGroupoidLength2026`.
-:::
-
-(sec-dlc-encyclopaedia-proofs)=
-## Proofs of statements in [](#sec-dynamical-length-cartan-pairs)
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-la-dlc-comparison`.* Items (1)–(6) are the assertions of
-{prf:ref}`thm-dlc-five-length-comparison`: (1) is
-{eq}`eq-dlc-five-length-dictionary`; (2) combines
-{eq}`eq-dlc-five-unconditional-cohomological-order`,
-{eq}`eq-dlc-five-length-automorphism-chain` and
-{eq}`eq-dlc-five-length-zero-endpoint`; (3) is
-{eq}`eq-dlc-five-length-derivation-alternative`; (4) is
-{eq}`eq-dlc-five-length-complete-low-table` with
-{eq}`eq-dlc-five-length-common-high-threshold`; (5) is
-{eq}`eq-dlc-five-length-high-equality`; and (6) is the last item of that
-theorem. For a separable unital Cartan pair $(A,D)$, Renault's theorem
-({prf:ref}`thm-renault-cartan`) identifies $(A,D)$ with
-$(C^*_{\mathrm r}(G;\Sigma),C(G^{(0)}))$ for its Weyl twist $\Sigma\to G$, where
-$G$ is second countable, locally compact, Hausdorff, topologically principal and
-étale, hence Polish and effective; its unit space, the spectrum of $D$, is compact
-because $D$ contains the unit of $A$.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-la-dlc-small-values`.* This is {prf:ref}`thm-dlc-five-small-value-realization-rigidity` with
-[](#tab-dlc-small-value-realizations).
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-la-dlc-successor-exclusion`.* This is {prf:ref}`thm-dlc-absolute-successor-exclusion`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`prop-la-dlc-direct-sums`.* This is {prf:ref}`prop-dlc-five-universal-finite-sums`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`cor-la-dlc-twist-rigidity`.* These are the assertions
-{eq}`eq-dlc-five-geometric-absolute-automorphism-formula`,
-{eq}`eq-dlc-five-four-twist-independent-coordinates`,
-{eq}`eq-dlc-five-only-twist-sensitive-sheets` and
-{eq}`eq-dlc-five-continuous-trace-twist-independence` of
-{prf:ref}`cor-dlc-five-zero-derivation-twist-rigidity`, together with the
-statement there that $p_\Sigma=\tau$ outside the displayed sheet.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`prop-la-dlc-twist-dependence`.* This is {prf:ref}`prop-dlc-twist-dependent-setwise-length`; its two
-quintuples lie on the sheet $(\tau,d,q)=(0,1,1)$ and differ in the coordinate $p$.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`cor-la-dlc-residual-collapse`.* This is {prf:ref}`cor-dlc-five-length-principal-inner-exact`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`cor-la-dlc-outer-vanishing`.* This is {prf:ref}`cor-dlc-five-residual-exact-witness-outer-vanishing`: the
-condition $\operatorname{out}(A)=0$ says that every derivation of $A$ is inner,
-since every derivation of a C*-algebra is a combination of two $*$-derivations,
-and $\operatorname{out}(A|D)=0$ says the same of the derivations vanishing on $D$.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-la-dlc-categorical-invariance`.* This is {prf:ref}`thm-dlc-five-categorical-equivalence-invariance`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`cor-la-dlc-morita-kakutani`.* This is {prf:ref}`cor-dlc-five-morita-kakutani-invariance`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`cor-la-dlc-no-lower-pair`.* This is {prf:ref}`cor-dlc-op-cor-no-lower-pair`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-la-dlc-exceptional-pair`.* The construction is {prf:ref}`thm-dlc-op-thm-exceptional-pair-realization`;
-$D(\boldsymbol\Pi^0_2)$ is the class of differences of two $G_\delta$ sets and
-$\boldsymbol\Sigma^0_2$ the class of $F_\sigma$ sets. By
-{prf:ref}`thm-la-gcl-open-source` the pair
-$(\ell^1_{\mathrm b}(G;\mathbb{R}),\ell^1(G;\mathbb{T}))=(1,\tfrac12+\varepsilon)$
-does not occur when the source map is open, and the Weyl groupoid of a Cartan pair
-is étale, so its source map is open.
 :::

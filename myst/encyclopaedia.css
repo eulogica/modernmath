@@ -30,8 +30,21 @@
 .dep-links.flag-published > p:first-child { background: #9ccc65; color: #1b3a0e; }
 .dep-links.flag-preprint > p:first-child { background: #f57c00; color: #1f1300; }
 
-/* At the top of each Proofs entry: the statements of other entries it proves. */
+/* At the top of each Proofs entry: a word on the folded proofs, and its roadmap. */
 .dep-links.proved-here { margin: 1rem 0 1.5rem; }
+
+/* Every proof is folded under its statement (tools/site_map.py). Where the
+   sources give a proof elsewhere, a note stays at its old place; a proof on a page
+   for readers shows, inside it, the statements of the Proofs entries it cites,
+   each with its proofs. */
+.moved-proof { font-size: 0.85rem; color: #4a5560; border-left: 3px solid #d5dbe3;
+  padding: 0.1rem 0.8rem; margin: 0.4rem 0 1rem; }
+.moved-proof p { margin: 0.2rem 0; }
+.dark .moved-proof { color: #b8c0c8; border-left-color: #4b5a6a; }
+.cited-proof { border-left: 3px solid #5b4a8b; background: #f7f6fb; padding: 0.4rem 0.9rem;
+  margin: 1rem 0 0.6rem; }
+.cited-proof > p:first-child { margin-top: 0.2rem; }
+.dark .cited-proof { background: #23212b; border-left-color: #8b7bbd; }
 
 /* The Proofs entries are proofs sections: under the title, a label says so
    (tools/site_map.py), with the same chip as on the LaTeX site. */

@@ -15,17 +15,21 @@ nothing the second time.
     from its LaTeX twin (the proofs of an entry come in the same order in both
     versions).
   * After every statement comes a short block of links, from the \\uses lists of
-    the LaTeX sources: what the statement and its proof use, what uses it, where
-    its proof is when that is in another entry, its tag and its proof tree.
+    the LaTeX sources: what the statement and its proof use, what uses it, its tag
+    and its proof tree.
   * Every figure gets its LaTeX twin's number, and the statements its proof
     illustrates (\\illustrates in the LaTeX source) name it in their links. A
     figure fig-NAME is followed by its interactive version, widgets/NAME.mjs,
     when there is one.
-  * In the Proofs entries, a proof that comes straight after its statement is
-    folded (`:class: dropdown`), so that the statements can be scanned; the proofs
-    of an entry's main results, which come later, stay open. Each Proofs entry
-    opens with the statements of other entries that it proves, with links to their
-    proofs and proof trees, and with its roadmap (widgets/entry-roadmap.mjs).
+  * Every proof is shown under its statement, folded (`:class: dropdown`), so that
+    the statements can be scanned. A proof that the sources give elsewhere (the
+    proof of a reproduced preprint's main result, after the lemmas it uses, or a
+    proof that one Proofs entry gives of another's statement) is moved under its
+    statement, and a short note stays where it was (relocate()). A proof on a page
+    for readers also shows, inside it, the statements of the Proofs entries that it
+    uses, each with its proofs, so that the full argument is on the page of the
+    statement (latex/tools/site_map.py, cited_from_proofs()). Each Proofs entry
+    opens with its roadmap (widgets/entry-roadmap.mjs).
   * The line "% areas-of-modernmath" in index.md becomes the list of the areas of
     MSC2020, the children of the root of the tree of ModernMath (msc/tools/pages.py).
   * The table of contents in myst.yml lists each area's entries by pattern; the
@@ -99,13 +103,22 @@ class Context:
                     self.used_by.setdefault(u, set()).add(v)
         # Proofs of each entry, in order, and the label each will carry.
         self.proofs, self.proof_label, seen = {}, {}, {}
-        for p in src["proofs"]:
+        for i, p in enumerate(src["proofs"]):
             t = p["target"]
             seen[t] = seen.get(t, 0) + 1
             lab = "proof-" + myst_label(t) + ("" if seen[t] == 1 else f"-{seen[t]}")
-            self.proofs.setdefault(p["file"], []).append((t, lab, p["section"], p["follows"]))
+            self.proofs.setdefault(p["file"], []).append((t, lab, p["section"], p["follows"], i))
             self.proof_label.setdefault(t, (lab, p["section"]))
         self.fold = site_map.proof_entries(src)
+        # Every proof is shown, folded, under its statement: the proofs that do not
+        # come straight after it in the sources are moved there (relocate()), and a
+        # proof on a page for readers also shows what it cites from the Proofs entries.
+        self.relocated = site_map.relocated(src)
+        self.cited = site_map.cited_from_proofs(src)
+        self.moved = {}        # statement -> [(proof label, body lines)], filled by relocate()
+        self.raw_statement = {}  # statement -> (kind, title, body lines), read by relocate()
+        self.raw_proofs = {}   # statement -> [body lines of each proof], read by relocate()
+        self.entry_label = {e["n"]: e["label"] for e in src["entries"]}
         self.flag = result_status.classify(src, FORMAL.links)
         self.src = src
         self.figures = {myst_label(f["label"]): f for f in src["figures"] if f["label"]}
@@ -113,7 +126,6 @@ class Context:
         for f in src["figures"]:
             for target in f["illustrates"]:
                 self.illustrated.setdefault(target, []).append(f)
-        self.proved_here = site_map.proved_here(src)
         self.tags = {}
         for line in (ROOT / "latex" / "tags").read_text().splitlines():
             parts = line.split()
@@ -133,17 +145,10 @@ class Context:
         return shown
 
     def proved_block(self, stem):
-        """For a Proofs entry: the statements of other entries whose proofs it holds,
-        a word on the folded proofs, and the roadmap of the entry."""
+        """For a Proofs entry: a word on the folded proofs, and the roadmap of the entry."""
         if stem not in self.fold:
             return []
-        items = []
-        for label in self.proved_here.get(stem, []):
-            lab = self.proof_label[label][0]
-            items.append(f"{self.ref(label)} ({{prf:ref}}`proof <{lab}>` · "
-                         f"[proof tree]({SITE}/proof-tree/#tree={label}))")
-        rows = ["**Proved in this entry** " + ", ".join(items)] if items else []
-        rows.append("Proofs that follow their statement are folded: click “Proof” to open one.")
+        rows = ["Every proof is folded under its statement: click “Proof” to open one."]
         out = [":::{div}", ":class: dep-links proved-here", ""] + "\n\n".join(rows).split("\n") \
             + [":::", ""]
         roadmap = site_map.roadmap(self.src, stem, "myst")
@@ -151,6 +156,32 @@ class Context:
             out += [":::{anywidget} ../widgets/entry-roadmap.mjs",
                     json.dumps({"data": roadmap}, ensure_ascii=False), ":::", ""]
         return out
+
+    def cited_block(self, label):
+        """A statement of a Proofs entry and its proofs, as copied into a folded proof
+        that cites it on a page for readers (the statement keeps its number and links
+        to its place in the Proofs entry; equation labels are dropped from the copy,
+        so that references still lead to the originals)."""
+        if label not in self.raw_statement:
+            return []
+        kind, title, body = self.raw_statement[label]
+        s = self.st[label]
+        name = f"{{prf:ref}}`{kind.capitalize()} {s['num']} <{myst_label(label)}>`"
+        where = self.entry_label.get(s["section"], "")
+        head = f"**{name}**" + (f" ({title})" if title else "")
+        if where:
+            head += f", in [](#{myst_label(where)})"
+        out = [":::{div}", ":class: cited-proof", "", head + ".", ""] + strip_labels(body)
+        for proof in self.raw_proofs.get(label, []):
+            proof = strip_labels(proof)
+            k = next((n for n, line in enumerate(proof) if line.strip()), None)
+            if k is not None and re.match(r"[\w(\\{*$]", proof[k].lstrip()) \
+                    and not proof[k].lstrip().startswith("$$"):
+                proof = proof[:k] + ["*Proof.* " + proof[k].lstrip()] + proof[k + 1:]
+            else:
+                proof = ["*Proof.*", ""] + proof
+            out += [""] + proof
+        return out + [":::"]
 
     def lean_row(self, label):
         """The formalisations of a statement (formal/), as on the LaTeX site."""
@@ -165,7 +196,7 @@ class Context:
         return row
 
     def block(self, label):
-        s, d = self.st[label], self.deps.get(label, {"statement": [], "proof": []})
+        d = self.deps.get(label, {"statement": [], "proof": []})
         rows = []
         if self.listing(d["statement"], label):
             rows.append("**Uses** " + self.listing(d["statement"], label))
@@ -173,10 +204,8 @@ class Context:
             rows.append("**Its proof uses** " + self.listing(d["proof"], label))
         if self.listing(self.used_by.get(label, ()), label):
             rows.append("**Used by** " + self.listing(self.used_by[label], label))
+        # (Every proof is under its statement, so no link to it is needed here.)
         last = []
-        if label in self.proof_label and self.proof_label[label][1] != s["section"]:
-            lab, sec = self.proof_label[label]
-            last.append(f"**Proof** in {{prf:ref}}`Section {sec} <{lab}>`")
         figs = [f"[Fig. {f['num']}](#{myst_label(f['label'])})"
                 for f in self.illustrated.get(label, [])]
         if figs:
@@ -198,13 +227,92 @@ class Context:
         return [":::{div}", f":class: {cls}", ""] + "\n\n".join(rows).split("\n") + [":::"]
 
 
+EQ_LABEL = re.compile(r"^(\s*\$\$)\s*\([\w:.-]+\)\s*$")
+NAMED_PROOF = re.compile(r"^\s*\*Proof of \{prf:ref\}`[^`]+`\.?\*\.?\s*")
+
+
+def strip_labels(body):
+    """A copy of MyST lines without the labels of its displayed equations."""
+    return [EQ_LABEL.sub(r"\1", line) for line in body]
+
+
+def directives(lines):
+    """The prf directives of a file: (kind, title, first line, first body line, end)."""
+    i = 0
+    while i < len(lines):
+        m = DIRECTIVE.match(lines[i])
+        if not m:
+            i += 1
+            continue
+        j = i + 1
+        while j < len(lines) and OPTION.match(lines[j]):
+            j += 1
+        end = j
+        while end < len(lines) and lines[end].strip() != ":::":
+            end += 1
+        yield m.group(1), m.group(2).strip(), i, j, end
+        i = end + 1
+
+
+def unnamed(body):
+    """The body of a proof without its "*Proof of X.*" title, if any."""
+    body = list(body)
+    k = next((n for n, line in enumerate(body) if line.strip()), None)
+    if k is not None:
+        body[k] = NAMED_PROOF.sub("", body[k], count=1)
+    return body
+
+
+def relocate(entries, ctx):
+    """Read the statements and proofs that the folded proofs will show, and take out
+    of each file the proofs that do not come straight after their statement: annotate()
+    writes each of them under its statement (in its own file or another), and a short
+    note stays where it was. Runs before annotate(), on all the entries."""
+    pending = []
+    for path in entries:
+        stem = layout.stem_of_myst(path)
+        lines = path.read_text().split("\n")
+        if DONE in lines:
+            continue
+        expected = list(ctx.proofs.get(stem, []))
+        cut = []  # (start, first body line, end, statement, proof label)
+        for kind, title, i, j, end in directives(lines):
+            body = lines[j:end]
+            if kind != "proof":
+                label = next((OPTION.match(x).group(2).strip() for x in lines[i + 1:j]
+                              if OPTION.match(x).group(1) == "label"), "")
+                tex = label.replace("-", ":", 1)
+                tex = tex if tex in ctx.st else ctx.aliases.get(tex)
+                if tex:
+                    ctx.raw_statement[tex] = (kind, title, body)
+                continue
+            if not expected:
+                continue
+            target, lab, _, follows, _ = expected.pop(0)
+            ctx.raw_proofs.setdefault(target, []).append(unnamed(body))
+            if not follows:
+                cut.append((i, j, end, target, lab))
+        if not cut:
+            continue
+        for i, j, end, target, lab in reversed(cut):
+            note = [":::{div}", ":class: moved-proof", "",
+                    f"The proof of {ctx.ref(target)} is shown under its statement "
+                    f"({{prf:ref}}`open it <{lab}>`).", ":::"]
+            ctx.moved.setdefault(target, []).insert(0, (lab, unnamed(lines[j:end])))
+            lines[i:end + 1] = note
+        ctx.proofs[stem] = [p for p in ctx.proofs[stem] if p[3]]
+        pending.append((path, lines))
+    for path, lines in pending:
+        path.write_text("\n".join(lines))
+    return sum(len(v) for v in ctx.moved.values())
+
+
 def annotate(path, ctx):
     """Numbers, proof labels and link blocks for one entry."""
     lines = path.read_text().split("\n")
     if DONE in lines:
         return 0, 0, []
     proofs = list(ctx.proofs.get(layout.stem_of_myst(path), []))
-    fold = layout.stem_of_myst(path) in ctx.fold
     out, numbered, linked, missing = [], 0, 0, []
     i = 0
     while i < len(lines):
@@ -237,20 +345,30 @@ def annotate(path, ctx):
             k, v = OPTION.match(lines[j]).groups()
             options[k] = v.strip()
             j += 1
+        opening = len(out)
         out += lines[i:j]
         end = j
         while end < len(lines) and lines[end].strip() != ":::":
             end += 1
         tex = options.get("label", "").replace("-", ":", 1)
         if kind == "proof":
-            target, lab, _, follows = proofs.pop(0) if proofs else (None, None, None, False)
+            target, lab, _, follows, index = proofs.pop(0) if proofs else (None, None, None, False, None)
             if "label" not in options and lab:
                 out.append(f":label: {lab}")
-            if fold and follows and "class" not in options:
+            # Every proof is folded under its statement (relocate() has moved the
+            # others there), on every page.
+            if "class" not in options:
                 out.append(":class: dropdown")
             if "enumerated" not in options and "nonumber" not in options:
                 out.append(":enumerated: false")
-            out += lines[j:end + 1]
+            cited = [b for u in ctx.cited.get(index, []) for b in [""] + ctx.cited_block(u)]
+            if cited:
+                # The statements and proofs it cites from the Proofs entries, inside
+                # it: the outer fence needs one colon more than theirs.
+                out[opening] = ":" + out[opening]
+                out += lines[j:end] + cited + ["::::"]
+            else:
+                out += lines[j:end + 1]
         else:
             if "label" in options and "enumerator" not in options:
                 if tex in ctx.numbers:
@@ -263,6 +381,10 @@ def annotate(path, ctx):
             if label:
                 out += [""] + ctx.block(label)
                 linked += 1
+                # Its proofs that the sources give elsewhere (relocate()), folded.
+                for lab, body in ctx.moved.get(label, []):
+                    out += ["", ":::{prf:proof}", f":label: {lab}", ":class: dropdown",
+                            ":enumerated: false"] + body + [":::"]
         i = end + 1
     proved = ctx.proved_block(layout.stem_of_myst(path))
     if proved:
@@ -282,6 +404,8 @@ def check_proofs(path, ctx):
     """The proof labels taken from the LaTeX twins, against the MyST text: each MyST
     proof should follow its statement or name it in its title."""
     lines, expected = path.read_text().split("\n"), list(ctx.proofs.get(layout.stem_of_myst(path), []))
+    if DONE in lines:  # already annotated (and its proofs moved): nothing to check
+        return []
     last, odd = None, []
     for k, line in enumerate(lines):
         m = DIRECTIVE.match(line)
@@ -365,6 +489,8 @@ def main():
     entries = [ROOT / layout.myst_rel(s) for s in layout.stems() if not layout.is_intro(s)]
     intros = [ROOT / layout.myst_rel(s) for s in layout.stems() if layout.is_intro(s) and s != layout.FRONT]
     odd = [x for path in entries for x in check_proofs(path, ctx)]
+    if not odd:
+        print(f"Moved {relocate(entries, ctx)} proofs under their statements")
     total_n = total_l = 0
     missing = []
     for path in entries:
@@ -428,12 +554,13 @@ def main():
         if PLACE in lines:
             k = lines.index(PLACE) + 3
         targets = [f"[](#{t.replace(':', '-', 1)})" for t in site_map.proofs_label_targets(src, stem)]
-        where = ""
+        text = "This page holds full proofs."
         if targets:
-            where = " of results stated in " + (", ".join(targets[:-1]) + " and " + targets[-1]
-                                                  if len(targets) > 1 else targets[0])
+            text = ("This page holds in full the proofs of results stated in "
+                    + (", ".join(targets[:-1]) + " and " + targets[-1] if len(targets) > 1 else targets[0])
+                    + ", which also show them under their statements.")
         lines[k:k] = ["", PROOFS_MARK, ":::{div}", ":class: proofs-section", "",
-                      f"**{site_map.PROOFS_LABEL}** This page holds full proofs{where}.", ":::"]
+                      f"**{site_map.PROOFS_LABEL}** {text}", ":::"]
         path.write_text("\n".join(lines))
         labelled += 1
     print(f"Labelled {labelled} Proofs entries as proofs sections")

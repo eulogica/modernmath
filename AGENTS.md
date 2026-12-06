@@ -86,6 +86,19 @@ A result belongs to one entry, the one whose subject it is; other entries cite i
 by its label instead of stating it again. Before adding a definition or theorem,
 search the whole encyclopaedia for it (`grep -rn "label{" latex/entries`).
 
+**Where proofs go.** A proof comes straight after its statement, in the same entry,
+in both versions. The one exception is a Proofs entry, which reproduces a preprint:
+there a proof stays where the preprint puts it (the proof of a main result stated in
+the introduction comes after the lemmas it uses), with `\proves{label}`, and so
+does a proof that one Proofs entry gives of another's statement. A result of an
+entry for readers whose argument is in a Proofs entry is proved under its statement
+by a short proof that cites the results of the Proofs entry ("This is
+Theorem~\ref{...}"), with those results in its `\uses`. Both sites show every proof
+folded under its statement: they move the proofs placed elsewhere there, leaving a
+note at the old place, and show, inside a proof on a page for readers, the
+statements of the Proofs entries in its `\uses` with their proofs (see "MyST
+version" below). Do not copy a proof by hand.
+
 ## Rules for content
 
 1. **Never invent mathematics or attributions.** Every theorem attributed to
@@ -171,7 +184,8 @@ proof trees. `formal/README.md` explains the files and the steps. The rules for
 content apply: link a declaration only after reading it, at the pinned commit,
 against the statement, and say in the link's note how the two differ. Links
 belong to the area of their statement's entry. Run `python3 formal/tools/check.py` after
-changing them.
+changing them. LEAN-PLAN.md plans the next step: Lean code for every definition, and
+Lean code and certificates for every result, in ModernMath's own Lean library.
 
 ## LaTeX version (`latex/`)
 
@@ -241,26 +255,35 @@ changing them.
   same step labels every proof `proof-<label>` (from its LaTeX twin: the proofs
   of an entry come in the same order in both versions) and adds after every
   statement a short block of links, from the `\uses` lists: what the statement
-  and its proof use, what uses it, where its proof is when that is in another
-  entry, its tag and its proof tree. On the LaTeX site `postprocess.py` adds
-  the same block. Its style is in `myst/encyclopaedia.css`.
+  and its proof use, what uses it, its tag and its proof tree. On the LaTeX site
+  `postprocess.py` adds the same block. Its style is in `myst/encyclopaedia.css`.
+* Every proof is shown folded under its statement, on both sites and on every
+  page (click "Proof" to open it; the LaTeX site also has a button that opens all
+  the proofs of a page). The PDF shows the proofs where the sources put them.
+  * A proof that the sources give away from its statement (in a Proofs entry,
+    the proof of a main result after its lemmas, or a proof of another Proofs
+    entry's statement) is moved under its statement, and a note "The proof of
+    Theorem N is shown under its statement" stays where it was
+    (`relocated()` in `latex/tools/site_map.py`).
+  * A proof on a page for readers (an entry outside the Proofs strand) shows,
+    inside it, each statement of a Proofs entry in its `\uses` (definitions
+    apart), with that statement's number, a link to it and its proofs, so that the
+    full argument is on the page of the statement (`cited_from_proofs()`). The
+    copies drop the labels of their equations, so references still lead to the
+    originals.
 * The Proofs entries are labelled as proofs sections on both sites: a chip
-  "Proofs section" under the title, with the sections whose results the entry
-  proves, and on the LaTeX site a mark in the table of contents
+  "Proofs section" under the title, with the sections whose results rest on the
+  entry, and on the LaTeX site a mark in the table of contents
   (`PROOFS_LABEL` and `proofs_label_targets()` in `latex/tools/site_map.py`).
-* In the Proofs entries, a proof that comes straight after its statement is
-  folded (click "Proof" to open it), while the proofs placed elsewhere, such as
-  those of an entry's main results, stay open. Each Proofs entry opens with the
-  statements of other entries that it proves, with links to their proofs and
-  proof trees, and with its roadmap: its subsections in order, with an arrow
-  from one subsection to each subsection that uses one of its results
+  Each Proofs entry opens with its roadmap: its subsections in order, with an
+  arrow from one subsection to each subsection that uses one of its results
   (`myst/widgets/entry-roadmap.mjs`, from `roadmap()` in
   `latex/tools/site_map.py`). A result stated in one subsection and proved in
   another, such as a main result, counts as part of the subsection of its proof.
-  All of this is added at build time from the LaTeX sources, by
-  `myst/tools/site_map.py` and `postprocess.py`: do not add `:class: dropdown`
-  or such lists by hand. Give every subsection of a Proofs entry a `\label`, so
-  that the roadmap can link to it.
+* All of this is added at build time from the LaTeX sources, by
+  `myst/tools/site_map.py` and `postprocess.py`: do not add `:class: dropdown`,
+  copies of proofs or such lists by hand. Give every subsection of a Proofs entry
+  a `\label`, so that the roadmap can link to it.
 * Write maths in titles and in the `.bib` files as TeX, as everywhere else.
   mystmd shows page titles and bibliography entries as plain text, so the same
   step writes the maths in MyST page titles in Unicode ("S∞") and has the build
