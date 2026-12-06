@@ -26,7 +26,7 @@ on others. This folder holds the links and the reproduced data. The site shows t
 
 | Path | What it is |
 |---|---|
-| `sources.yaml` | the libraries and lists used, each pinned to a commit, with its licence |
+| `sources.yaml` | the libraries (Mathlib, Tau Ceti) and lists used, each pinned to a commit, with its licence |
 | `links/<area>.yaml` | for statements of the entries of an area, the declarations that formalise them, checked by hand |
 | `data/mathlib.json` | the code of the linked declarations as written in Mathlib's source at the pinned commit, with their files, lines, docstrings, copyright notices and authors (`tools/locate.py`) |
 | `data/mathlib-lean.json` | what Lean itself says about them: full signature, axioms, dependencies (`lean/Extract.lean`) |
@@ -95,6 +95,26 @@ Change the commit (and the Lean version, from Mathlib's `lean-toolchain`) in
 `sources.yaml` and in `lean/lakefile.toml` and `lean/lean-toolchain`. Run
 `tools/locate.py` and the workflow again. Then read again every link whose
 declaration has changed or moved, and update its `checked` date.
+
+## Mathlib first, then Tau Ceti
+
+A statement is linked, and ModernMath's Lean code imports what it needs, **from
+Mathlib when Mathlib has it, and otherwise from [Tau Ceti](https://github.com/TauCetiProject/TauCeti)**,
+a library downstream of Mathlib written by AI contributors under human-directed
+roadmaps (`sources.yaml`, key `tauceti`, under the Apache License 2.0). Only what
+neither library has is written for ModernMath. When Mathlib later gains something
+that was taken from Tau Ceti, the link and the imports move to Mathlib, as Tau Ceti
+itself defers to Mathlib. A link to Tau Ceti is written and checked like a link to
+Mathlib, with `source: tauceti`; its code is read from a checkout of Tau Ceti at the
+commit pinned in `sources.yaml`:
+
+    git clone --filter=blob:none https://github.com/TauCetiProject/TauCeti t
+    git -C t checkout <commit in formal/sources.yaml>
+    python3 formal/tools/locate.py t tauceti
+
+Both sites then show its code, folded under the statement, with Tau Ceti's notice.
+LEAN-PLAN.md says how the Lean library will import Tau Ceti, and how ModernMath's
+entries are written so that they can be proposed to Tau Ceti as roadmaps.
 
 ## Other libraries
 

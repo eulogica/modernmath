@@ -13,9 +13,24 @@ theorems, propositions, lemmas and corollaries (the rest are remarks, examples a
 conjectures); 27 statements are linked to 36 declarations of Mathlib so far, and the
 sites already show the full code of these declarations under the statements.
 
-Two decisions frame the plan. ModernMath's Lean code is released under the Apache
-License 2.0, Mathlib's licence; and it is written to be submitted to Mathlib, the
-official library, wherever Mathlib wants it (see "Licence and the way to Mathlib").
+Three decisions frame the plan.
+
+1. ModernMath's Lean code is released under the Apache License 2.0, Mathlib's
+   licence, and is written to be submitted to Mathlib, the official library,
+   wherever Mathlib wants it ("Licence and the way to Mathlib").
+2. Lean code is imported from **Mathlib** when Mathlib has it, and otherwise from
+   **[Tau Ceti](https://github.com/TauCetiProject/TauCeti)**, a library downstream of
+   Mathlib that AI contributors write under human-directed roadmaps, incubated by the
+   Lean FRO and the Mathlib Initiative ("Importing Mathlib and Tau Ceti"). Only what
+   neither has is written for ModernMath.
+3. ModernMath's entries and their Lean code are written so that they can be
+   proposed to Tau Ceti as **roadmaps with Lean code** ("Exporting to Tau Ceti as
+   roadmaps").
+
+What neither library has can thus take one of two routes: a person writes it for
+ModernMath to Mathlib's standards and proposes it to Mathlib, or ModernMath proposes
+it to Tau Ceti as a roadmap and imports it once Tau Ceti's contributors have built
+it. Every entry is written so that both routes stay open.
 
 ## What a reader will see
 
@@ -133,9 +148,15 @@ formal/lean/
   with an attribute, so that the link sits next to the code: `@[modernmath "thm:ellis"]`.
   The extraction reads these attributes; a declaration without one is an auxiliary
   lemma.
-* A statement file imports Mathlib, `ForMathlib` and the statement files of the
-  entries it uses, never a proof file; a proof file imports its statement file and
-  whatever it needs.
+* A statement file imports Mathlib, individual Tau Ceti modules, `ForMathlib` and the
+  statement files of the entries it uses, never a proof file; a proof file imports
+  its statement file and whatever it needs. A statement file is the `Suggested.lean`
+  of the entry's roadmap ("Exporting to Tau Ceti as roadmaps"), so it uses `sorry`
+  honestly: a condition that cannot yet be stated is left out, never replaced by a
+  `Prop`-valued field or a `def ... : Prop := sorry`, which assert nothing.
+* Every file opts into Lean's module system (a leading `module`, then `public import`
+  for what it re-exports), as Mathlib's and Tau Ceti's files do, so that each library
+  can import the others' files.
 * A result proved in Mathlib is not proved again: its proof file applies Mathlib's
   theorem, and the existing link records the match.
 * A result cited from the literature without proof in ModernMath may still be
@@ -172,11 +193,19 @@ The existing matches of links to Mathlib (`same`, `general`, `partial`,
 `definition`, `statement`, `related`) stay as they are and are combined with these
 statuses on the sites.
 
-## Importing Mathlib
+## Importing Mathlib and Tau Ceti
 
-ModernMath builds on Mathlib, not beside it.
+ModernMath builds on Mathlib and Tau Ceti, not beside them.
 
-* **The dependency.** `formal/lean/lakefile.toml` requires Mathlib at the commit pinned
+* **Mathlib first, then Tau Ceti.** For every notion and result, the order of
+  preference is: Mathlib; if Mathlib does not have it, Tau Ceti; if neither has it,
+  ModernMath's own code (`ForMathlib/`, or the entry's files), or a roadmap for Tau
+  Ceti. Links follow the same order: a statement is linked to Mathlib's declaration
+  when there is one, and to Tau Ceti's otherwise (`source: tauceti` in
+  `formal/links/`). When Mathlib gains something that was taken from Tau Ceti, the
+  imports and the link move to Mathlib, as Tau Ceti itself adopts Mathlib's design and
+  deletes its own when Mathlib's lands.
+* **The dependency on Mathlib.** `formal/lean/lakefile.toml` requires Mathlib at the commit pinned
   in `formal/sources.yaml` (the two must stay equal), and `lake-manifest.json` records
   the versions resolved. The workflows download Mathlib's compiled files
   (`lake exe cache get`) instead of compiling Mathlib.
@@ -202,13 +231,31 @@ ModernMath builds on Mathlib, not beside it.
   the library it also gets a certificate: its statement file states it in ModernMath's
   terms, its proof file applies Mathlib's theorem, and Comparator checks the whole
   chain, Mathlib's proof included, against the reviewed statement.
-* **Moving to a newer Mathlib.** One pull request changes the commit in `sources.yaml`
-  and `lakefile.toml` and the version in `lean-toolchain`, runs `lake update`,
-  rebuilds, repairs what Mathlib's changes broke (renamed declarations, changed
-  statements), runs `locate.py` again, and reads again every link whose declaration
-  changed (formal/README.md). Certificates issued at the old commit become `stale`
-  until the workflow issues new ones. Moving often, for instance every month, keeps
-  each move small and keeps the code close to what Mathlib would accept.
+* **The dependency on Tau Ceti.** Tau Ceti tracks Mathlib's `master` branch, and each
+  of its commits builds against the Mathlib commit in its `lake-manifest.json`. Once
+  ModernMath's library imports Tau Ceti, `lakefile.toml` requires Tau Ceti at the
+  commit pinned in `formal/sources.yaml` (key `tauceti`), and Mathlib's pin and the
+  Lean version are those of that Tau Ceti commit (recorded there as `mathlib` and
+  `lean`), so that the two libraries are compiled against the same Mathlib.
+  Files import individual Tau Ceti modules: Tau Ceti's root module re-exports
+  nothing, by design. Tau Ceti publishes no compiled files of its own, so the
+  workflows compile the Tau Ceti modules that are imported (with their own imports);
+  narrow imports keep this short.
+* **Tau Ceti's code on the sites.** A statement linked to Tau Ceti shows its code like
+  Mathlib's, with the file's notice ("The Tau Ceti contributors") and the Apache
+  License; the formalisation page says that Tau Ceti is written by AI contributors.
+  A result proved through Tau Ceti is certified like any other: Comparator checks the
+  whole chain, Tau Ceti's proofs included, against the reviewed statement (Tau Ceti
+  also audits its own axioms and admits no `sorry`).
+* **Moving to newer versions.** One pull request moves Tau Ceti (once it is imported)
+  and Mathlib together: it chooses a Tau Ceti commit, takes the Mathlib commit and the
+  Lean version from its manifest, changes them in `sources.yaml`, `lakefile.toml` and
+  `lean-toolchain`, runs `lake update`, rebuilds, repairs what the changes broke
+  (renamed declarations, changed statements), runs `locate.py` again for both
+  libraries, and reads again every link whose declaration changed (formal/README.md).
+  Certificates issued at the old commits become `stale` until the workflow issues new
+  ones. Moving often, for instance every month, keeps each move small and keeps the
+  code close to what Mathlib would accept.
 
 ## Licence and the way to Mathlib
 
@@ -240,20 +287,94 @@ line:
 * **The layout for upstreaming**: `ForMathlib/`, above, mirrors Mathlib's folders and
   depends only on Mathlib, so that a file moves to Mathlib without changes to its
   imports.
-* **The way in.** Proposals follow Mathlib's contribution process
-  (<https://leanprover-community.github.io/contribute/>): discuss on the Lean Zulip
-  before and while working, open small pull requests, and answer the reviews. Each
-  pull request is opened and defended by a person who understands every line of it.
-  Mathlib's guide warns that code written by AI does not, at present, meet its
-  standards of generality, integration and style, and that reaching them takes Lean
-  written and understood by hand; it asks that pull requests with much LLM-generated
-  code carry a label saying so. Code written with AI tools for ModernMath's
-  certificates is therefore reworked and owned by a person before it goes to
-  Mathlib, and its origin is disclosed.
+* **The way in.** Proposals follow Mathlib's contribution guide
+  (<https://mathlib.org/contribute/>, which replaced the pages on
+  leanprover-community.github.io): discuss on the Lean Zulip before and while
+  working, open small pull requests, and answer the reviews. Its rules on AI, as it
+  states them in its mid-2026 version, are part of this plan:
+  * code written by AI without the supervision of a Lean subject expert does not meet
+    Mathlib's standards, and reaching them takes understanding and writing Lean by
+    hand;
+  * the person who opens a pull request must understand everything an AI wrote in it,
+    including every design decision, and be able to justify each to the reviewers
+    without the help of an AI;
+  * the pull request says which AI tools were used and how; one with a substantial
+    amount of LLM-generated code carries the label `LLM-generated`; and text written
+    by an LLM is marked, preferably with a 🤖 before it;
+  * reviewers close low-quality pull requests made with LLMs without comment, and
+    repeated pull requests without the effort of learning lead to suspension from
+    pull requests and from the Zulip;
+  * messages on the Zulip are not written with an LLM.
+
+  Code written with AI tools for ModernMath's certificates is therefore reworked and
+  owned by a person before it goes to Mathlib, with its origin disclosed, and the
+  discussions on the Zulip are written by that person.
+* **Tau Ceti's material and Mathlib.** Tau Ceti does not send its material to Mathlib,
+  but Mathlib contributors may take any of it for their own pull requests. A person
+  working on ModernMath may do so under the same rules: Tau Ceti's code is written by
+  AI, so such a pull request says so and carries the label `LLM-generated` unless the
+  code has been rewritten by hand.
 * **After a merge**, the ModernMath declaration is removed, its uses point to
   Mathlib's, the statement's link becomes a link to Mathlib (match `same`), and the
   certificate is issued again at the Mathlib commit that contains it. The sites then
   show Mathlib's code, with its new copyright notice and authors.
+
+## Exporting to Tau Ceti as roadmaps
+
+Tau Ceti is directed by roadmaps, kept in
+[TauCetiRoadmap](https://github.com/TauCetiProject/TauCetiRoadmap): a roadmap is the
+definitive specification of an area, written so that an AI contributor and its
+reviewers can act on it without guessing, usually with suggested Lean signatures in a
+`Suggested.lean`. Humans write and approve the roadmaps; AI contributors write the
+code in Tau Ceti. ModernMath's entries already hold what a roadmap needs (statements,
+the dependencies between them, references, conventions), so each entry, or a group of
+entries such as a reproduced preprint and the entry that states its results, is
+written so that it can be turned into a roadmap with Lean code by a tool, and
+proposed to Tau Ceti by a person.
+
+**How ModernMath maps to a roadmap.** A planned tool, `formal/tools/roadmap.py`,
+writes the directory of a roadmap from the sources:
+
+| Roadmap | From ModernMath |
+|---|---|
+| `README.md`, `# Roadmap: <title>` and the overview starting **Summary.** (main objects, headline theorems with their real hypotheses, the two to five neighbouring roadmaps or library areas) | the entry's title, its introduction, the statements that no other statement of the group uses, and the strands of its area |
+| `## Conventions` | the conventions in the introduction of the entry's area |
+| `## Layer k: …`, in build order, each with its `### Dependencies` | the statements, in the order of the dependency graph (`\uses`), grouped by subsection |
+| Checks (sanity tests of key definitions and theorems) and `## Worked examples` | the entry's examples |
+| `## Scope and ownership`, `## Exact supplier contracts` (`### From …`) | the links to Mathlib and Tau Ceti of the statements used but not built, and the roadmaps they come from |
+| `## Provenance`, kept secondary | the entry and the works it reproduces or cites |
+| `## References` | the bibliography of the entry |
+| `Suggested.lean`, opened with Tau Ceti's standard note that the `README.md` is definitive | the entry's statement file, with the ModernMath declarations it uses written in place, so that it imports only Mathlib and Tau Ceti |
+| `metadata.toml`, `topic` (an arXiv class) | the primary MSC2020 code of the entry: for instance 03E → math.LO, 37B → math.DS, 46B → math.FA, 46L → math.OA, 22A → math.GR, 18 → math.CT, 16 → math.RA, 54 → math.GN |
+
+**What this asks of the entries.** Tau Ceti's rules for roadmaps become rules for the
+entries meant for it, and most are rules of ModernMath already:
+
+* every statement is unambiguous, with its hypotheses stated, so that a careful reader
+  can tell exactly which definition or theorem is meant;
+* no gaps: every statement rests on Mathlib, on Tau Ceti, on earlier statements of
+  ModernMath, or on a cited result, and its `\uses` lists all of these; a result that
+  ModernMath only cites becomes a target of the roadmap, or comes from a supplier;
+* a definition comes with its basic theory, not only the lemma that a theorem needs;
+* the notions of Mathlib and Tau Ceti are named as they name them, with links;
+* conventions are fixed in the introduction of the area, before the statements;
+* the text is timeless and definite: it says what holds, without "optional", "later"
+  or accounts of how it was revised;
+* references give precise locators, as ModernMath already asks.
+
+**What this asks of the Lean code.** The statement files follow Tau Ceti's rules for
+`Suggested.lean`: honest `sorry`, conventions pinned, Mathlib's vocabulary, individual
+imports of Tau Ceti modules; and ModernMath's own code, under the Apache License 2.0,
+may be reused by Tau Ceti's contributors.
+
+**Proposing a roadmap.** A person reads the exported roadmap in full, checks it
+against Tau Ceti's guidance (the section "Writing a roadmap" of TauCetiRoadmap's
+README and its CONTRIBUTING.md), and opens a pull request to TauCetiRoadmap that adds
+only the roadmap's own directory, says which AI models were used, and is discussed in
+the Tau Ceti channel of the Lean Zulip. A roadmap for Tau Ceti does not speak of
+Mathlib as a destination: Tau Ceti never sends work to Mathlib, and a roadmap item
+is never "to be upstreamed". Once Tau Ceti has built a roadmap's targets, ModernMath
+links its statements to them and imports them, as above.
 
 ## The workflow
 
@@ -320,27 +441,39 @@ rendered by a small widget on both sites.
    docstring, and follows Mathlib's naming conventions, style and documentation
    guidelines; the workflow runs Mathlib's linters. What may go to Mathlib lives in
    `ForMathlib/` and depends only on Mathlib.
+7. **Mathlib first, then Tau Ceti.** Lean code and links come from Mathlib when it has
+   them, otherwise from Tau Ceti; only what neither has is written for ModernMath.
+8. **Ready for Tau Ceti.** Entries and statement files are written so that
+   `formal/tools/roadmap.py` can turn them into a roadmap with Lean code that meets Tau
+   Ceti's guidance; a roadmap is proposed only after a person has read it in full.
 
 ## Steps
 
 1. **Infrastructure** (one pull request): the library skeleton in `formal/lean/`, the
-   attribute, the extended extraction, Comparator and nanoda in the workflow,
-   certificates and their publication, the statuses in `status.py`, the Lean blocks
-   on both sites, the page *How to check a certificate*, and the rules above in
-   AGENTS.md and formal/README.md. Pilot: one short entry whose notions are all in
+   attribute, the extended extraction (reading Tau Ceti as well as Mathlib), Comparator
+   and nanoda in the workflow, certificates and their publication, the statuses in
+   `status.py`, the Lean blocks on both sites, the page *How to check a certificate*,
+   and the rules above in AGENTS.md and formal/README.md. Pilot: one short entry whose notions are all in
    Mathlib, so that the whole path, from statement file to certificate on the site,
    is exercised end to end.
-2. **Definitions**, area by area, starting where Mathlib already has the foundations
+2. **Links to Tau Ceti** (Tau Ceti is pinned in `sources.yaml` already): read Tau
+   Ceti's declarations against the statements that Mathlib does not formalise and link
+   those that match, beginning with descriptive set theory, where Tau Ceti proves
+   Silver's theorem, the G₀ dichotomy and the basic theory of Borel reducibility and
+   E₀, and with C*-algebras and Banach spaces, which have roadmaps there; then the
+   tool `formal/tools/roadmap.py`, and a first roadmap proposed to Tau Ceti from an
+   entry whose foundations are in Mathlib.
+3. **Definitions**, area by area, starting where Mathlib already has the foundations
    (order, general topology, category theory, topological groups, Banach spaces):
    each definition either reuses Mathlib's or is defined, with its agreement theorem
    when Mathlib has an equivalent notion.
-3. **Statements** of the results, entry by entry, in the order of `part.tex` (an entry's
+4. **Statements** of the results, entry by entry, in the order of `part.tex` (an entry's
    statements may use only definitions that are already in Lean), each reviewed.
-4. **Proofs**, starting with the results whose proofs in ModernMath are short and rest
+5. **Proofs**, starting with the results whose proofs in ModernMath are short and rest
    on Mathlib, then the main results of the entries, then the reproduced preprints,
    whose Proofs entries give complete arguments to follow. The draft-formalization
    workflow (Phat and PaperFormalizerToolkit) suits a whole Proofs entry.
-5. **Upstreaming**, from the first definitions on, not at the end: when a `ForMathlib`
+6. **Upstreaming**, from the first definitions on, not at the end: when a `ForMathlib`
    file is stable, used and reviewed, a person discusses it on the Lean Zulip and
    proposes it to Mathlib in small pull requests; once merged, the ModernMath
    declaration gives way to Mathlib's (see "Licence and the way to Mathlib").
@@ -359,7 +492,11 @@ actions and Borel reducibility is not in Mathlib yet, so for these the first goa
   and `Authors:` lines; decide who is named for code written for ModernMath (its
   human authors, and whether LogicArtificialis appears), and who opens the pull
   requests to Mathlib.
-* **How often to move to a newer Mathlib** (monthly is suggested above).
+* **How often to move to newer versions** of Mathlib and Tau Ceti (monthly is
+  suggested above).
+* **Which route for what**: which material people write for Mathlib, and which is
+  proposed to Tau Ceti as roadmaps; which entries become the first roadmaps; and who
+  writes and files them.
 * **The second kernel.** nanoda, as Comparator supports it; another independent
   checker can be added later.
 * **Where the certificates are published**: release assets or a `formal-data` branch.
