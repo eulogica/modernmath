@@ -3646,3 +3646,9 @@ J004 thm:zielinski
 J005 cor:commutative-cstar-complete
 J006 thm:compact-metric-structures
 J007 rem:compact-structures-groups
+9145 sec:reducibility-map
+9146 def:map-relations
+9147 fig:reducibility-map
+9148 thm:map-reductions
+9149 thm:map-preprints
+914A rem:map-thomas-conjectures

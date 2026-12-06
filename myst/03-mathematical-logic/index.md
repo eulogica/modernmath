@@ -51,7 +51,9 @@ introduce [Polish subgroups](#sec-polish-subgroups), determine
 for the ranges of continuous linear maps between
 [Fréchet and Banach spaces](#sec-operator-ranges). Turing equivalence
 and the other equivalence relations of computability theory have an entry of
-[their own](#sec-computability-relations). The entries of proofs,
+[their own](#sec-computability-relations), and
+[a map of Borel reducibility](#sec-reducibility-map) draws the benchmarks together with
+classification problems from algebra, dynamics and geometric group theory. The entries of proofs,
 from [](#sec-proofs-polish-subgroups) to [](#sec-proofs-operator-ranges),
 reproduce the proofs of the results on Polish subgroups and operator ranges from
 the manuscript in which they appear.
