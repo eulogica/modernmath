@@ -20,7 +20,8 @@ permissions:
   id-token: write
 
 concurrency:
-  group: pages
+  # Keep production deployments in one queue and give each PR its own check.
+  group: ${{ github.ref == 'refs/heads/main' && 'pages' || format('pages-{0}', github.ref) }}
   cancel-in-progress: false
 
 jobs:
