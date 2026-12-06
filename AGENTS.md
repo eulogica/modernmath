@@ -134,7 +134,12 @@ version" below). Do not copy a proof by hand.
    rests on; a definition with its basic theory; the notions of Mathlib and Tau Ceti
    named as they name them; conventions fixed in the area's introduction; the text
    timeless and definite (what holds, never "optional" or "later", no account of how
-   it was revised).
+   it was revised). This is the standard for the entries already written as well as
+   for new ones: `python3 latex/tools/roadmap_ready.py` reports, entry by entry, what
+   can be checked mechanically (references missing from `\uses`, statements that lean
+   on text outside them, results with no proof and no source, definitions that no
+   result uses). The export keeps the tree of ModernMath: the MSC2020 codes, not Tau
+   Ceti's list of roadmaps, decide where an entry lies.
 
 ## The tree of ModernMath (`msc/`)
 

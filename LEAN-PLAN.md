@@ -332,12 +332,31 @@ entries such as a reproduced preprint and the entry that states its results, is
 written so that it can be turned into a roadmap with Lean code by a tool, and
 proposed to Tau Ceti by a person.
 
+**Following the tree of ModernMath.** The export keeps the tree that the MSC2020
+codes give ModernMath (AGENTS.md, "The tree of ModernMath"); ModernMath is never
+reorganised to fit Tau Ceti. Tau Ceti nests roadmaps: a top-level roadmap carries the
+arXiv topic in its `metadata.toml`, and its sub-roadmaps, directories inside it,
+inherit that topic. So:
+
+* each **sub-area** of MSC2020 that holds entries (a strand of its area's `part.tex`,
+  such as 46Lxx) becomes a top-level roadmap, whose topic is the arXiv class of that
+  sub-area and whose overview names the area (46-XX) and the sub-area;
+* each **entry** of the sub-area becomes a sub-roadmap inside it, in the order of
+  `part.tex`, and its overview records its MSC2020 subjects, primary and secondary, from
+  `msc/entries.tsv`; a Proofs entry joins the sub-roadmap of the entry whose results
+  it proves;
+* the boundaries of the roadmaps are those of the MSC2020 classes. Where an existing
+  roadmap of Tau Ceti covers part of the same ground (for instance its roadmaps on
+  C*-algebras, their classification, and Banach spaces), the exported roadmap consumes
+  that material through its supplier contracts instead of building it again, as the
+  rule "Mathlib first, then Tau Ceti" asks.
+
 **How ModernMath maps to a roadmap.** A planned tool, `formal/tools/roadmap.py`,
 writes the directory of a roadmap from the sources:
 
 | Roadmap | From ModernMath |
 |---|---|
-| `README.md`, `# Roadmap: <title>` and the overview starting **Summary.** (main objects, headline theorems with their real hypotheses, the two to five neighbouring roadmaps or library areas) | the entry's title, its introduction, the statements that no other statement of the group uses, and the strands of its area |
+| `README.md`, `# Roadmap: <title>` and the overview starting **Summary.** (main objects, headline theorems with their real hypotheses, the two to five neighbouring roadmaps or library areas) | for a sub-area, the introduction of its area and the entries of its strand; for an entry, its title, its introduction, the statements that no other statement of the group uses, and its MSC2020 subjects |
 | `## Conventions` | the conventions in the introduction of the entry's area |
 | `## Layer k: …`, in build order, each with its `### Dependencies` | the statements, in the order of the dependency graph (`\uses`), grouped by subsection |
 | Checks (sanity tests of key definitions and theorems) and `## Worked examples` | the entry's examples |
@@ -345,10 +364,18 @@ writes the directory of a roadmap from the sources:
 | `## Provenance`, kept secondary | the entry and the works it reproduces or cites |
 | `## References` | the bibliography of the entry |
 | `Suggested.lean`, opened with Tau Ceti's standard note that the `README.md` is definitive | the entry's statement file, with the ModernMath declarations it uses written in place, so that it imports only Mathlib and Tau Ceti |
-| `metadata.toml`, `topic` (an arXiv class) | the primary MSC2020 code of the entry: for instance 03E → math.LO, 37B → math.DS, 46B → math.FA, 46L → math.OA, 22A → math.GR, 18 → math.CT, 16 → math.RA, 54 → math.GN |
+| `metadata.toml`, `topic` (an arXiv class), for the sub-area's roadmap only | the sub-area: for instance 03Exx → math.LO, 37Bxx → math.DS, 46Bxx → math.FA, 46Lxx → math.OA, 22Axx → math.GR, 18Axx → math.CT, 16Dxx → math.RA, 54Hxx → math.GN |
 
-**What this asks of the entries.** Tau Ceti's rules for roadmaps become rules for the
-entries meant for it, and most are rules of ModernMath already:
+**What this asks of the entries.** Tau Ceti's rules for roadmaps are rules for every
+entry, those already written included (AGENTS.md, rule 7), and most are rules of
+ModernMath already. `python3 latex/tools/roadmap_ready.py` reports what can be
+checked mechanically, entry by entry; on 6 December 2026 it found, in the 183 entries:
+80 references missing from `\uses` in the entries for readers and 8 in the Proofs
+entries (each to be decided: a dependency to list, or a pointer to phrase as one); 47
+definitions that no result uses (27 and 20); and, all in the reproduced preprints, 24
+results stated without their argument and 8 statements that lean on text outside them
+("as above", "these hypotheses"). 95 entries had no finding other than results that
+cite their sources. The rules:
 
 * every statement is unambiguous, with its hypotheses stated, so that a careful reader
   can tell exactly which definition or theorem is meant;
@@ -456,24 +483,28 @@ rendered by a small widget on both sites.
    and the rules above in AGENTS.md and formal/README.md. Pilot: one short entry whose notions are all in
    Mathlib, so that the whole path, from statement file to certificate on the site,
    is exercised end to end.
-2. **Links to Tau Ceti** (Tau Ceti is pinned in `sources.yaml` already): read Tau
+2. **The entries up to rule 7**, area by area, from the report of
+   `latex/tools/roadmap_ready.py`: decide each missing `\uses` (dependency or pointer),
+   give each definition its basic theory, and settle the findings in the reproduced
+   preprints (see the decisions below).
+3. **Links to Tau Ceti** (Tau Ceti is pinned in `sources.yaml` already): read Tau
    Ceti's declarations against the statements that Mathlib does not formalise and link
    those that match, beginning with descriptive set theory, where Tau Ceti proves
    Silver's theorem, the G₀ dichotomy and the basic theory of Borel reducibility and
    E₀, and with C*-algebras and Banach spaces, which have roadmaps there; then the
    tool `formal/tools/roadmap.py`, and a first roadmap proposed to Tau Ceti from an
    entry whose foundations are in Mathlib.
-3. **Definitions**, area by area, starting where Mathlib already has the foundations
+4. **Definitions**, area by area, starting where Mathlib already has the foundations
    (order, general topology, category theory, topological groups, Banach spaces):
    each definition either reuses Mathlib's or is defined, with its agreement theorem
    when Mathlib has an equivalent notion.
-4. **Statements** of the results, entry by entry, in the order of `part.tex` (an entry's
+5. **Statements** of the results, entry by entry, in the order of `part.tex` (an entry's
    statements may use only definitions that are already in Lean), each reviewed.
-5. **Proofs**, starting with the results whose proofs in ModernMath are short and rest
+6. **Proofs**, starting with the results whose proofs in ModernMath are short and rest
    on Mathlib, then the main results of the entries, then the reproduced preprints,
    whose Proofs entries give complete arguments to follow. The draft-formalization
    workflow (Phat and PaperFormalizerToolkit) suits a whole Proofs entry.
-6. **Upstreaming**, from the first definitions on, not at the end: when a `ForMathlib`
+7. **Upstreaming**, from the first definitions on, not at the end: when a `ForMathlib`
    file is stable, used and reviewed, a person discusses it on the Lean Zulip and
    proposes it to Mathlib in small pull requests; once merged, the ModernMath
    declaration gives way to Mathlib's (see "Licence and the way to Mathlib").
@@ -494,6 +525,11 @@ actions and Borel reducibility is not in Mathlib yet, so for these the first goa
   requests to Mathlib.
 * **How often to move to newer versions** of Mathlib and Tau Ceti (monthly is
   suggested above).
+* **The reproduced preprints and rule 7.** Their findings (results stated without their
+  argument, statements that lean on the text around them) sit in reproduced text, which
+  AGENTS.md says is not changed. Either the reproduced text is amended where rule 7
+  requires it, saying so, or it stays as it is and the export states those results on
+  their own and gives their arguments in the roadmap.
 * **Which route for what**: which material people write for Mathlib, and which is
   proposed to Tau Ceti as roadmaps; which entries become the first roadmaps; and who
   writes and files them.
