@@ -1,0 +1,163 @@
+\section{Selectors, transversals and smoothness}\label{sec:selectors}
+
+A smooth equivalence relation is one whose classes can be told apart by
+countably many Borel sets. A stronger property is to have a Borel selector,
+which picks a point in each class in a Borel way. This entry compares the two,
+following Kechris and Burgess, and collects the characterisations of
+smoothness, and of the relations above $E_0$, that the Glimm--Effros
+dichotomy yields.
+
+\begin{definition}[Transversals and selectors]\label{def:selector}
+\uses{def:borel-reduction}
+Let $E$ be an equivalence relation on a set $X$. For $A\subseteq X$,
+$[A]_E=\{y\in X : \exists x\in A\ x\mathrel{E}y\}$ is the \emph{saturation} of
+$A$; $A$ is \emph{invariant} if $[A]_E=A$, and a \emph{complete section} if
+$[A]_E=X$ \cite[Definition~3.4.1]{Gao2009}. A \emph{transversal} for $E$ is a
+set $T\subseteq X$ that meets every $E$-class in exactly one point, and a
+\emph{selector} for $E$ is a map $s\colon X\to X$ such that $s(x)\mathrel{E}x$
+for all $x$ and $s(x)=s(y)$ whenever $x\mathrel{E}y$
+\cite[Definition~3.4.3]{Gao2009}. If $s$ is a Borel selector, then
+$\{x : s(x)=x\}$ is a Borel transversal; if $E$ is Borel and $T$ is a Borel
+transversal, the map sending $x$ to the unique point of $T\cap[x]_E$ is a Borel
+selector \cite[Section~3.4]{Gao2009}.
+\end{definition}
+
+\begin{proposition}\label{prop:closed-classes-selector}
+\uses{def:selector, def:orbits}
+Let $E$ be an equivalence relation on a Polish space $X$ whose classes are
+closed and such that the saturation of every open set is Borel. Then $E$ has a
+Borel selector. In particular, if $G$ is a Polish group and $X$ a Polish
+$G$-space in which every orbit is closed, then $E^X_G$ has a Borel selector
+\cite[Proposition~3.4.6]{Gao2009}. If moreover the saturation of every closed
+set is closed, then $X/G$ is Polish \cite[Proposition~3.4.7]{Gao2009}.
+\end{proposition}
+
+\begin{proposition}\label{prop:selector-smooth}
+\uses{def:selector, def:smooth, prop:smooth-separating}
+Let $E$ be an equivalence relation on a standard Borel space.
+\begin{enumerate}
+\item If $E$ has a Borel selector, then $E$ is smooth
+  \cite[Proposition~5.4.8]{Gao2009}.
+\item If $E$ is a closed equivalence relation on a Polish space, then $E$ is
+  smooth \cite[Proposition~5.4.7]{Gao2009}.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}[Proof of (1)]
+If $s$ is a Borel selector, then $x\mathrel{E}y$ if and only if $s(x)=s(y)$, so
+$s$ is a Borel reduction of $E$ to the identity relation on $X$, and $E$ is
+smooth by Theorem~\ref{thm:isomorphism-theorem} and
+Proposition~\ref{prop:smooth-separating}.
+\end{proof}
+
+\begin{lemma}\label{lem:invariant-separation}
+\uses{def:selector, thm:lusin-separation}
+Let $E$ be an analytic equivalence relation on a standard Borel space $X$, and
+let $A,B\subseteq X$ be disjoint $E$-invariant analytic sets. Then there is an
+$E$-invariant Borel set $C$ with $A\subseteq C$ and $B\cap C=\emptyset$
+\cite[Lemma~5.4.6]{Gao2009}.
+\end{lemma}
+
+\begin{definition}[Idealistic equivalence relations]\label{def:idealistic}
+\uses{def:selector}
+An equivalence relation $E$ on a standard Borel space $X$ is \emph{idealistic}
+if one can assign to each $E$-class $C$ a $\sigma$-ideal $I_C$ of subsets of
+$C$ with $C\notin I_C$, in such a way that for every Borel set
+$A\subseteq X\times X$ the set
+$\{x\in X : \{y\in[x]_E : (x,y)\in A\}\in I_{[x]_E}\}$ is Borel
+\cite[Definition~5.4.9]{Gao2009}. If $G$ is a Polish group and $X$ a Borel
+$G$-space, then $E^X_G$ is idealistic \cite[Proposition~5.4.10]{Gao2009}.
+\end{definition}
+
+\begin{theorem}[Kechris]\label{thm:kechris-selector}
+\uses{def:idealistic, prop:selector-smooth}
+An equivalence relation on a standard Borel space has a Borel selector if and
+only if it is smooth and idealistic \cite[Theorem~5.4.11]{Gao2009}.
+\end{theorem}
+
+\begin{corollary}[Burgess]\label{cor:burgess-selector}
+\uses{thm:kechris-selector, def:idealistic}
+Let $G$ be a Polish group and $X$ a Borel $G$-space. If $E^X_G$ is smooth, then
+it has a Borel selector, and hence a Borel transversal
+\cite[Corollary~5.4.12]{Gao2009}.
+\end{corollary}
+
+\begin{remark}\label{rem:e0-no-transversal}
+\uses{cor:burgess-selector, prop:e0-not-smooth}
+By Proposition~\ref{prop:selector-smooth}, $E_0$ has no Borel selector and no
+Borel transversal, since it is not smooth
+(Proposition~\ref{prop:e0-not-smooth}).
+\end{remark}
+
+\begin{theorem}[Becker--Kechris]\label{thm:dense-orbit-e0}
+\uses{def:e0, def:baire-property, def:orbits}
+Let $X$ be a Polish space and $G$ a group of homeomorphisms of $X$ such that
+$E^X_G$ is meagre and some orbit is dense. Then $E_0\sqsubseteq_cE^X_G$
+\cite[Theorem~6.2.1]{Gao2009}. Consequently, if $G$ is a Polish group and $X$ a
+Polish $G$-space with no $G_\delta$ orbit, then $E_0\sqsubseteq_cE^X_G$
+\cite[Corollary~6.2.2]{Gao2009}.
+\end{theorem}
+
+\begin{theorem}\label{thm:gdelta-fsigma-orbits}
+\uses{thm:dense-orbit-e0, thm:effros}
+Let $G$ be a Polish group and $X$ a Polish $G$-space in which every $G_\delta$
+orbit is $F_\sigma$. Then either every orbit is $G_\delta$, and $E^X_G$ is
+smooth, or $E_0\sqsubseteq_cE^X_G$ \cite[Theorem~6.2.3]{Gao2009}. Effros's
+dichotomy for $F_\sigma$ orbit equivalence relations
+(Corollary~\ref{cor:effros-dichotomy}) is a special case
+\cite[Corollary~6.2.4]{Gao2009}.
+\end{theorem}
+
+\begin{definition}[Universally measurable sets]\label{def:universally-measurable}
+\uses{def:standard-borel, def:analytic}
+A subset of a standard Borel space $X$ is \emph{universally measurable} if it is
+$\mu$-measurable for every $\sigma$-finite Borel measure $\mu$ on $X$, and a map
+$f\colon X\to Y$ into a standard Borel space is universally measurable if it is
+$\mu$-measurable for every such $\mu$. By a theorem of Lusin, analytic sets are
+universally measurable, hence so is every set in the $\sigma$-algebra
+$\sigma(\boldsymbol{\Sigma}^1_1)$ generated by the analytic sets
+\cite[Definition~6.4.1]{Gao2009}, \cite[Theorem~2.53]{Hjorth2000}. A map is
+$\sigma(\boldsymbol{\Sigma}^1_1)$-measurable if the preimage of every Borel set
+belongs to $\sigma(\boldsymbol{\Sigma}^1_1)$ \cite[Section~6.4]{Gao2009}.
+\end{definition}
+
+\begin{theorem}[Jankov--von Neumann]\label{thm:jankov-von-neumann}
+\uses{def:universally-measurable}
+Let $X,Y$ be standard Borel spaces and $P\subseteq X\times Y$ an analytic set.
+There is a $\sigma(\boldsymbol{\Sigma}^1_1)$-measurable map $f$, defined on the
+projection of $P$ to $X$, with $(x,f(x))\in P$ for all $x$ in its domain
+\cite[Theorem~6.4.3]{Gao2009}. Hjorth states it for Polish $X$ and $Y$, with a
+uniformising map whose preimages of open sets have the Baire property and are
+universally measurable \cite[Theorem~2.54]{Hjorth2000}.
+\end{theorem}
+
+\begin{theorem}\label{thm:smooth-characterisations}
+\uses{thm:hkl, thm:jankov-von-neumann, prop:smooth-separating, def:universally-measurable}
+Let $E$ be a Borel equivalence relation on a standard Borel space $X$. The
+following are equivalent \cite[Theorem~6.4.4]{Gao2009}.
+\begin{enumerate}
+\item $E$ is smooth.
+\item $E$ is closed in $X\times X$ for some Polish topology on $X$ that
+  generates its Borel structure.
+\item $E$ is $G_\delta$ in $X\times X$ for some such topology.
+\item Every $E$-class is $G_\delta$ for some such topology.
+\item $E$ has a countable separating family of analytic sets.
+\item $E$ has a countable separating family of universally measurable sets.
+\item There is a universally measurable reduction of $E$ to
+  $\mathrm{id}(2^{\mathbb{N}})$.
+\item $E$ has a $\sigma(\boldsymbol{\Sigma}^1_1)$-measurable selector.
+\item $E$ has a universally measurable selector.
+\end{enumerate}
+\end{theorem}
+
+\begin{theorem}\label{thm:e0-characterisations}
+\uses{thm:hkl, def:universally-measurable, def:ergodic}
+Let $E$ be a Borel equivalence relation on a Polish space $X$. The following
+are equivalent \cite[Theorem~6.4.5]{Gao2009}.
+\begin{enumerate}
+\item $E_0\sqsubseteq_cE$.
+\item $E_0\leq_BE$.
+\item There is a universally measurable reduction of $E_0$ to $E$.
+\item There is an $E$-nonatomic, $E$-ergodic Borel probability measure on $X$.
+\end{enumerate}
+\end{theorem}
