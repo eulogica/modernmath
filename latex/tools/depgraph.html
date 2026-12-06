@@ -59,7 +59,7 @@
 </head>
 <body>
 <header>
-  <div class="sub"><a href="../../">ModernMath</a> · <a href="../">all areas</a> · <a id="intro" href="#">introduction of the area</a><span id="vaults"></span></div>
+  <div class="sub"><a href="../../">ModernMath</a> · <a href="../">all areas</a> · <a id="intro" href="#">introduction of the area</a> · <a id="atlas" href="../../atlas/">the area in the atlas</a><span id="vaults"></span></div>
   <h1>Dependency graph: <span id="area"></span></h1>
   <div class="sub" id="source"></div>
 </header>
@@ -98,6 +98,7 @@ const $ = (id) => document.getElementById(id);
 const css = (name) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
 $("area").textContent = DATA.area;
 $("intro").href = DATA.intro;
+$("atlas").href = `../../atlas/#area=${DATA.slug}`;
 $("vaults").innerHTML = (DATA.vault ? ` · <a href="${DATA.vault}">Obsidian vault of the area</a>` : "") +
   (DATA.vaultAll ? ` · <a href="${DATA.vaultAll}">of the whole encyclopaedia</a>` : "");
 $("source").innerHTML = `Built on every change from the <code>\\uses</code> lists of the LaTeX sources, at commit <code>${DATA.commit}</code>: ` +
@@ -382,7 +383,7 @@ function side() {
     const e = entry[state.entry];
     const ns = DATA.nodes.filter(n => n.entry === e.n);
     s.innerHTML = `<h2>§${e.n} ${esc(e.title)}</h2><p class="note">${ns.length} statements. Arrows inside the entry are reduced; grey boxes group what the entry uses from other entries and areas, and the entries that use it. Click a statement to see the tree it rests on.</p>
-      <p><a href="${e.href}">Read the entry</a> · <a href="${e.src}" target="_blank" rel="noopener">source</a></p>${legend()}
+      <p><a href="${e.href}">Read the entry</a> · <a href="../../atlas/#entry=${encodeURI(e.stem)}" target="_top">in the atlas</a> · <a href="${e.src}" target="_blank" rel="noopener">source</a></p>${legend()}
       <h3>Main results</h3><ul>${ns.filter(n => n.main).map(n => `<li>${link(n.id)}</li>`).join("") || "<li class=note>none</li>"}</ul>`;
   } else {
     const n = node[state.focus];
@@ -393,7 +394,7 @@ function side() {
     s.innerHTML = `<h2>${KNAME[n.kind]} ${n.num}${n.title ? ": " + esc(n.title) : ""}</h2>
       <p><span class="pill">${esc(n.id)}</span>${n.tag ? `<span class="pill">tag ${n.tag}</span>` : ""}${n.main ? `<span class="pill">main result</span>` : ""}</p>
       <p class="note">${n.flag ? "Flag: " + FLAG[n.flag] + ". " : ""}In <button class="lk" data-entry="${n.entry}">§${n.entry} ${esc(entry[n.entry].title)}</button>.</p>
-      <p><a href="${n.href}">Read it</a>${n.tag ? ` · <a href="../../latex/tag/${n.tag}.html">tag page</a>` : ""} · <a href="${n.src}" target="_blank" rel="noopener">source</a></p>
+      <p><a href="${n.href}">Read it</a>${n.tag ? ` · <a href="../../latex/tag/${n.tag}.html">tag page</a>` : ""} · <a href="../../atlas/#s=${encodeURIComponent(n.id)}" target="_top">in the atlas</a> · <a href="${n.src}" target="_blank" rel="noopener">source</a></p>
       <p class="note">${$("dir").value !== "up" ? `It rests on ${nd} statement${nd === 1 ? "" : "s"} of the area` : ""}${$("dir").value === "both" ? "; " : ""}${$("dir").value !== "down" ? `${nu} statement${nu === 1 ? " rests" : "s rest"} on it` : ""}${+$("depth").value ? ` (within ${$("depth").value} step${$("depth").value === "1" ? "" : "s"})` : ""}.</p>
       ${legend()}
       <h3>Uses in its statement</h3><ul>${st.map(u => `<li>${link(u)}</li>`).join("") || "<li class=note>nothing in this area</li>"}</ul>

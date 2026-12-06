@@ -41,6 +41,7 @@ import proof_tree_page
 import site_map
 import status as result_status
 import depgraph
+import atlas
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent.parent / "formal" / "tools"))
 import formal  # noqa: E402  (formal/tools/formal.py: the links to formal proofs)
@@ -387,6 +388,7 @@ def add_chrome(soup, depth):
         extra = BeautifulSoup(
             f'<ul class="sub-toc-0 extra-nav">'
             f'<li><a href="{layout.SITE}/depgraph/"><span class="toc_entry">Dependency graphs by area</span></a></li>'
+            f'<li><a href="{layout.SITE}/atlas/"><span class="toc_entry">Atlas</span></a></li>'
             f'<li><a href="{p}graph.html"><span class="toc_entry">Dependency graph</span></a></li>'
             f'<li><a href="{p}dep_graph_document.html"><span class="toc_entry">Interactive graph</span></a></li>'
             f'<li><a href="{p}tags.html"><span class="toc_entry">All tags</span></a></li>'
@@ -1296,6 +1298,7 @@ def main():
         if label in file_of and depgraph.has_graph(file_of[label]):
             last.append(f'<a href="{html.escape(depgraph.graph_url(file_of[label], label, base=".."))}">'
                         'Dependency graph</a>')
+            last.append(f'<a href="{html.escape(atlas.atlas_url(label=label, base=".."))}">Atlas</a>')
         code = ""
         if label in F.links:
             rows.append(lean_row(label))

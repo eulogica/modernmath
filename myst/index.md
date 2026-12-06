@@ -53,7 +53,11 @@ statements in layers, each above what it rests on, with the links implied by
 others removed: one view shows the entries of the area, one an entry, and one
 the statements that a statement rests on or that rest on it. Each entry shows
 its own graph, folded under its title, and each statement links to its place
-in the graph. The map
+in the graph. The [atlas](https://modernmath.com/atlas/) draws every statement
+on one map, each area in a sector of its own: what is formalised lies at the
+centre, and everything else farther out the more of what it rests on remains
+to be formalised. Each entry, each statement and each class of MSC2020 that
+holds entries links to its place in the atlas. The map
 below shows the areas of ModernMath, with the sub-areas of each and the areas
 it rests on; selecting an area shows its entries by sub-area, with the entries
 each one rests on, and selecting a sub-area shows a map of its results.
