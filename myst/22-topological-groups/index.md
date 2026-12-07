@@ -41,7 +41,7 @@ treats [locally compact groups, the open mapping theorem and Haar
 measure](#sec-locally-compact-groups),
 [van Dantzig's theorem on totally disconnected groups](#sec-van-dantzig),
 [locally compact Polish groups](#sec-locally-compact), [unitary representations,
-group C*-algebras and the dual of a locally compact group](#sec-unitary-representations),
+group C*-algebras and the dual of a locally compact group](#sec-unitary-duals),
 and [Moore groups](#sec-moore-groups), whose irreducible unitary representations are all
 finite-dimensional. From a manuscript of LogicArtificialis with Alessandro
 Codenotti and Francesco Milizia, whose proofs are reproduced in

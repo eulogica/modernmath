@@ -1,4 +1,4 @@
-(sec-unitary-representations)=
+(sec-unitary-duals)=
 # Unitary representations and the dual of a locally compact group
 
 A unitary representation of a locally compact group is the same thing as a
