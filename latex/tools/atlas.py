@@ -334,6 +334,7 @@ def build(src, flags, links, certs=None, ledger=None, codes=None, titles=None, t
             index[label] = len(st_out)
             st_out.append(label)
     data_st = []
+    libraries = formal.sources()
     for label in st_out:
         s = st[label]
         n = where[("st", label)]
@@ -341,7 +342,9 @@ def build(src, flags, links, certs=None, ledger=None, codes=None, titles=None, t
         for l in links.get(label, []):
             for d in l["decls"]:
                 group = ledger.get((l["source"], d), 2 if l["source"] == "mathlib" else 1)
-                lean.append([d, l["source"], l["match"], group])
+                lib = libraries.get(l["source"])
+                url = formal.docs_url(lib, d) if isinstance(lib, dict) and lib.get("docs") else ""
+                lean.append([d, l["source"], l["match"], group, url])
         item = dict(id=label, k=KABBR.get(s["kind"], "R"), n=s["num"], t=site_map.untex(s["title"]),
                     e=entry_index[s["file"]], x=n["x"], y=n["y"], d=round(sdist[label], 2),
                     w=swork[label], u=[index[u] for u in deps[label] if u in index])
@@ -450,7 +453,8 @@ latex/tools/atlas.py (its docstring says how every number is computed). Commit {
              e (entry, as an index), g (permanent tag), x, y, d, w, u (the statements it
              uses, as indices),
              f (flag: p published, q preprint, c certified), z (1 formalised, 0.5 in part),
-             lean ([declaration, source, match, group of the ledger]), cert (coverage, reviewed)
+             lean ([declaration, source, match, group of the ledger, documentation link]),
+             cert (coverage, reviewed)
 
 Distances: 10 log(1 + work) / log(1 + {largest}), {largest} being the largest work of an entry.
 """
