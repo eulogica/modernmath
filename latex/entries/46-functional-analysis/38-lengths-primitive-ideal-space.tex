@@ -50,6 +50,11 @@ residuals of $A$ and $B$ therefore have the same phantom lengths. No
 hypothesis on the irreducible representations of $A$ and $B$ is needed.
 \end{theorem}
 
+\begin{proof}
+\uses{thm:pis-residual, thm:pis-automorphism-residual}
+These are Theorems~\ref{thm:pis-residual} and~\ref{thm:pis-automorphism-residual}.
+\end{proof}
+
 \emph{Proof summary.} Fix a countable base of $X=\operatorname{Prim}(A)$ and
 let $F_X$ be the uniform closure of the real step functions on the Boolean
 algebra it generates. By the Dauns--Hofmann theorem the bounded continuous
@@ -75,6 +80,11 @@ algebras need not be scattered, of type~I, or with finite-dimensional
 irreducible representations.
 \end{theorem}
 
+\begin{proof}
+\uses{thm:pis-main}
+This is Theorem~\ref{thm:pis-main}.
+\end{proof}
+
 \emph{Proof summary.} By Theorem~\ref{thm:la-prim-residuals} the residuals
 $\mathcal R(A)$ and $\mathcal R(B)$ have the same phantom length $\xi$. A
 positive derivation length is $1+\xi$ by definition, and when the derivation
@@ -98,6 +108,12 @@ $\operatorname{Prim}(A)\cong\operatorname{Prim}(B)$, while
 $\ell_{\operatorname{Aut}}(A)=\tfrac12$ and $\ell_{\operatorname{Aut}}(B)=1$.
 \end{theorem}
 
+\begin{proof}
+\uses{thm:pis-automorphism-main, ex:pis-auto-counterexample}
+The first assertion is Theorem~\ref{thm:pis-automorphism-main}, and
+Example~\ref{ex:pis-auto-counterexample} gives the algebras of the second.
+\end{proof}
+
 \emph{Proof summary.} The first assertion follows from
 Theorem~\ref{thm:la-prim-residuals} as for derivations: an automorphism length
 at least one is one plus the phantom length of $\mathcal R_{\mathbb T}$, and an
@@ -120,6 +136,12 @@ Theorem~\ref{thm:la-prim-automorphism-length}, the algebras $C(X)$ and the
 unitisation of $c_0(\mathbb N,M_2)$ have homeomorphic primitive ideal spaces
 and dynamical lengths $(0,0)$ and $(1,1)$.
 \end{corollary}
+
+\begin{proof}
+\uses{cor:pis-positive-dynamical, ex:pis-weight}
+The first assertion is Corollary~\ref{cor:pis-positive-dynamical}, and
+Example~\ref{ex:pis-weight} gives the algebras of the second.
+\end{proof}
 
 \emph{Proof summary.} A positive derivation length forces automorphism length
 at least one (Remark~\ref{rem:la-low-lengths}), so
@@ -148,6 +170,16 @@ the dynamical length of a separable unital preliminary C*-algebra, and the autom
 length $\tfrac12$ does not occur for such algebras.
 \end{theorem}
 
+\begin{proof}
+\uses{lem:pis-weight, prop:pis-zero, cor:pis-weighted-dynamical}
+The dimension weight is well defined by Lemma~\ref{lem:pis-weight}. The
+equivalence in part~(1) is Proposition~\ref{prop:pis-zero}, and part~(2) is
+Corollary~\ref{cor:pis-weighted-dynamical}. The proof of that corollary shows
+that the automorphism length vanishes when the derivation length does, and
+that the automorphism length $1/2$ does not occur for separable unital preliminary
+$C^*$-algebras.
+\end{proof}
+
 \emph{Proof summary.} If every derivation is inner, the algebra is a finite
 direct sum of homogeneous algebras of finite degree and simple algebras, by
 Akemann and Pedersen; in the preliminary case the simple summands are matrix
@@ -167,6 +199,11 @@ For every separable unital C*-algebra $A$,
 \operatorname{Orc}(\operatorname{Prim}(A))<\infty .
 \]
 \end{corollary}
+
+\begin{proof}
+\uses{cor:pis-connecting-order}
+This is part of Corollary~\ref{cor:pis-connecting-order}.
+\end{proof}
 
 \emph{Proof summary.} By Somerset's theorem, the connecting order of
 $\operatorname{Prim}(A)$ is finite exactly when $\operatorname{inn}(A)$ is

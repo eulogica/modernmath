@@ -33,6 +33,10 @@ unitisation $D^+$.
 
 :::
 
+:::{prf:proof}
+This is {prf:ref}`thm-cu-main`.
+:::
+
 The proof is in [](#sec-proofs-cuntz).
 
 :::{prf:remark}
@@ -81,6 +85,23 @@ Part (3) is proved in {cite}`LupiniCuntz2026`, except for the amenability
 criterion, which is proved in {cite}`LupiniStable2026`.
 :::
 
+:::{prf:proof}
+Part (1) is {prf:ref}`thm-st-kk`; whirly amenability of $N_A$ implies its
+extreme amenability. Part (2) is {prf:ref}`cor-st-closed-preimages` with
+$L=Q_A$. For part (3), the quotient in (2) is the group $Q_B$ of
+{prf:ref}`thm-cu-stable-general`, and {prf:ref}`prop-cu-finite-k`
+shows that it is countable and discrete, finite exactly when both free ranks
+are at most one, and gives the order of the finite group and the
+nonmetrizability in the other case. When $Q_B$ is finite,
+$M(\mathrm{Aut}(A))$ is the translation flow of $Q_B$, by
+{prf:ref}`thm-cu-stable-general` and {prf:ref}`prop-ea-normal`.
+Finally, $\mathrm{Aut}(A)$ is amenable if and only if
+$\mathrm{Aut}(K_0(A))$ and $\mathrm{Aut}(K_1(A))$ are, by
+{prf:ref}`cor-st-amenability-k-groups`; for finitely generated groups
+this means that both free ranks are at most one, as recorded in
+[](#sec-st-computations).
+:::
+
 The proof is in [](#sec-proofs-stable-kirchberg).
 
 :::{prf:example}
@@ -94,6 +115,14 @@ the group $(\mathbb{Z}/(n-1))^\times$ of units of $\mathbb{Z}/(n-1)$; for
 $\mathcal{O}_\infty\otimes\mathcal{K}$, where $K_0=\mathbb{Z}$, it is the
 two-point group $\{1,-1\}$ {cite}`LupiniCuntz2026`. In particular, the automorphism groups of $\mathcal{O}_2\otimes\mathcal{K}$ and
 $\mathcal{O}_3\otimes\mathcal{K}$ are extremely amenable.
+:::
+
+:::{prf:proof}
+By {prf:ref}`cor-cu-k1zero` the quotient is $\mathrm{Aut}(K_0(A))$ when
+$K_1(A)=0$, and {prf:ref}`cor-cu-cuntz-stable` computes the universal
+minimal flows: $(\mathbb{Z}/(n-1))^\times$ for $2\leq n<\infty$, and
+$\{1,-1\}$ for $\mathcal{O}_\infty\otimes\mathcal{K}$. For $n=2$ and $n=3$ the
+group $(\mathbb{Z}/(n-1))^\times$ is trivial.
 :::
 
 The proof is in [](#sec-proofs-cuntz).
@@ -117,6 +146,17 @@ with the actions induced by permutations of the summands and by
 homeomorphisms of $X$.
 :::
 
+:::{prf:proof}
+By {prf:ref}`prop-st-direct-sum`,
+$M(\mathrm{Aut}(c_0(I,B)))\cong M(\mathrm{Sym}(I))$. For finite $I$ this is
+$\mathrm{Sym}(I)$, as for every compact group
+({prf:ref}`prop-ea-normal`), and for $I=\mathbb{N}$ it is
+$\mathrm{LO}(\mathbb{N})$ by {prf:ref}`thm-glasner-weiss`. By
+{prf:ref}`prop-st-field`,
+$M(\mathrm{Aut}(C(X)\otimes B))\cong M(\mathrm{Homeo}(X))$, which is $\Phi(X)$
+for the Cantor set $X$ by {prf:ref}`thm-gw-cantor`.
+:::
+
 The proof is in [](#sec-proofs-stable-kirchberg).
 
 :::{prf:theorem} {cite:t}`LupiniStable2026`
@@ -133,6 +173,12 @@ $$
 with $K_1(C)$ discrete, and $U(B^+)$ acting through the scalar character of
 $B^+$ and the $K_1$-class. For $C=\mathcal{O}_n$, where $K_1=0$, this gives
 $M(U((\mathcal{O}_n\otimes\mathcal{K})^+))\cong\mathbb{T}$ for every $n$.
+:::
+
+:::{prf:proof}
+The first two assertions are {prf:ref}`thm-st-nuclear-norm`. For
+$C=\mathcal{O}_n$ one has $K_1(\mathcal{O}_n)=0$ {cite}`Cuntz1981`, so the
+second factor is a point.
 :::
 
 The proof is in [](#sec-proofs-stable-kirchberg).
@@ -155,6 +201,10 @@ and $K_1(A)=0$, then $Q^0_A$ is the group of automorphisms of $K_0(A)$
 fixing the class of the unit, with the topology of pointwise convergence.
 :::
 
+:::{prf:proof}
+This is part of {prf:ref}`thm-un-main-kirchberg`.
+:::
+
 The proof is in [](#sec-proofs-unital-kirchberg-af).
 
 :::{prf:theorem} {cite:t}`LupiniUnital2026`
@@ -171,6 +221,17 @@ every infinite-dimensional simple separable unital AF algebra. The hypothesis
 on representations cannot be dropped: for the matrix algebra $M_d(\mathbb{C})$
 with $d\geq2$ the group $\Gamma_A$ is trivial, while $\mathrm{Aut}(A)$ is the
 nontrivial compact group $PU(d)$.
+:::
+
+:::{prf:proof}
+The first assertions, including the case of infinite-dimensional simple
+separable unital AF algebras, are {prf:ref}`thm-un-main-af`. Let
+$A=M_d(\mathbb{C})$ with $d\geq2$. Its scaled dimension group is
+$(\mathbb{Z},\mathbb{Z}_{\geq0},d)$, whose only automorphism is the identity,
+so $\Gamma_A$ is trivial. Every automorphism of $M_d(\mathbb{C})$ is inner, so
+$\mathrm{Aut}(A)=PU(d)$, and {prf:ref}`prop-un-finite-simple-sum`, with
+a single summand, gives $M(\mathrm{Aut}(A))\cong PU(d)$, which is not a
+point.
 :::
 
 The proof is in [](#sec-proofs-unital-kirchberg-af).

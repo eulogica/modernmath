@@ -157,6 +157,17 @@ Let $A$ be a separable C*-algebra of type I.
 
 :::
 
+:::{prf:proof}
+Item (1) is {prf:ref}`lem-fpr-exhaustion` and
+{prf:ref}`prop-fpr-homogeneous-filtration`, item (2) is
+{prf:ref}`cor-fpr-fell-point-form`, item (3) is
+{prf:ref}`prop-fpr-fell-locality` and {prf:ref}`lem-fpr-sums`, and item (5) is
+{prf:ref}`prop-fpr-compact-spectrum`. Item (4) is
+{prf:ref}`prop-fpr-finite-pedersen`, with
+{prf:ref}`prop-fpr-homogeneous-filtration` for local constancy; for $n=1$ the
+decomposition makes $A$ a $1$-homogeneous, hence commutative, algebra.
+:::
+
 *Proof summary.* The closed sets $\{w\leq n\}$ cover each nonempty derivative,
 which is a Baire space, so one of them has interior, and each step removes a
 nonempty open set; second countability bounds the length of the derivative. The
@@ -186,6 +197,10 @@ Let $A$ be a separable C*-algebra.
    $\ell_P(A)$ and $\operatorname{rk}_P(A)$ are countable, and $\ell_P(A)$ is the least
    length $\delta$ of such a chain (Theorem 5.2 of {cite}`LupiniPreliminary2026`).
 
+:::
+
+:::{prf:proof}
+Items (1) and (2) are {prf:ref}`thm-fpr-ccr` and {prf:ref}`thm-fpr-preliminary`.
 :::
 
 *Proof summary.* In a liminal algebra, cutting a positive element down by
@@ -221,6 +236,14 @@ $\ell_P(A)$ long.
 
 :::
 
+:::{prf:proof}
+By {prf:ref}`thm-fpr-ccr` the Fell rank of a nonzero separable liminal algebra is a
+nonzero countable ordinal, so item (1) is {prf:ref}`cor-fpr-all-fell`. Item (2) is
+{prf:ref}`cor-fpr-all-pedersen` and {prf:ref}`cor-fpr-independent-pedersen`, and
+item (3) is {prf:ref}`thm-fpr-successor-realization` and
+{prf:ref}`cor-fpr-unital-realizations`.
+:::
+
 *Proof summary.* By {prf:ref}`prop-la-spr-basic`(2) and
 {prf:ref}`thm-la-spr-characterisations`(1) the Fell ranks of liminal algebras lie
 in $\mathcal F$. The algebras $A_\alpha$ start from $\mathbb C$ and iterate the scalar
@@ -244,6 +267,12 @@ semicontinuous $w$ and Fell rank one gives (2), and
 3. If $\operatorname{rk}_P(A)=1$, then $q(A)=0$
    (Proposition 3.20 of {cite}`LupiniSpectralRanks2026`).
 
+:::
+
+:::{prf:proof}
+Item (1) is {prf:ref}`prop-spr-rank-pairs`, item (2) is
+{prf:ref}`thm-spr-fell-arbitrary-pedersen`, and item (3) is
+{prf:ref}`prop-spr-ra-low`.
 :::
 
 *Proof summary.* Necessity in (1) is {prf:ref}`prop-la-spr-basic`(3) and
@@ -275,6 +304,11 @@ $\operatorname{Aut}(A)/\operatorname{Inn}(A)$ is a Polish group.
    $\mathcal K$ the compact operators on $\ell^2$, then $q(C_0(X,\mathcal K))=\tfrac12$
    (Example 4.5 of {cite}`LupiniSpectralRanks2026`).
 
+:::
+
+:::{prf:proof}
+Items (1)–(4) are {prf:ref}`thm-spr-low-complexity` and {prf:ref}`thm-spr-ct-thm-ct`,
+{prf:ref}`cor-spr-low-exclusions` and {prf:ref}`ex-spr-stable-half`.
 :::
 
 *Proof summary.* For (1): if some derivation were not implemented by a
@@ -326,6 +360,11 @@ stable algebras (Theorem 6.11, draft of 2 September 2026 of {cite}`BergfalkLupin
 
 :::
 
+:::{prf:proof}
+Item (1) is {prf:ref}`prop-spr-hg-spectrum`, together with $M_2$ for the value
+$0$, and item (2) is {prf:ref}`cor-spr-ct-nonsmooth`.
+:::
+
 *Proof summary.* Torsion-free integer towers whose reductions modulo two are
 the coordinate restrictions of $\mathbb F_2^{F_n}$, for finite sets $F_n$, are dualised
 to compact connected groups and joined in a proper mapping telescope $X$. The parity
@@ -359,6 +398,10 @@ $\operatorname{frank}^{\mathrm{full}}(U_\alpha)=(1,\omega+1,\alpha+\tfrac12+\var
 (Theorem 11.5 of {cite}`LupiniSpectralRanks2026`).
 :::
 
+:::{prf:proof}
+This is {prf:ref}`thm-spr-upper-carriers`.
+:::
+
 *Proof summary.* The algebra is the polarised boundary algebra of a compact
 zero-dimensional scalar incidence system of the appropriate upper fractional length,
 as in {prf:ref}`thm-la-afs-realizations`. Its first derivation residual is the
@@ -384,6 +427,11 @@ $$
 
 (Theorem 1.1 of {cite}`LupiniSpectralRanks2026`). The zero algebra adds only the triple
 $(0,0,0)$ (Remark 3.36 of {cite}`LupiniSpectralRanks2026`).
+:::
+
+:::{prf:proof}
+This is {prf:ref}`thm-spr-classification`, with {prf:ref}`rem-spr-zero` for the
+zero algebra.
 :::
 
 *Proof summary.* Necessity combines {prf:ref}`thm-la-spr-ranks`, the
@@ -413,6 +461,11 @@ Let $A$ be a nonzero separable unital preliminary C*-algebra.
    coordinatewise minimal among the rank pairs of algebras with positive automorphism
    length (Theorem 13.3 of {cite}`LupiniSpectralRanks2026`).
 
+:::
+
+:::{prf:proof}
+Item (1) is {prf:ref}`prop-spr-zero-profile` and item (2) is
+{prf:ref}`thm-spr-unital-dynamics`.
 :::
 
 *Proof summary.* If the dimension function is locally constant, the algebra is a
