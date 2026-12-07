@@ -41,7 +41,7 @@ Their note of 1942 makes the same point for abelian groups: a locally compact
 abelian group is naturally isomorphic to the character group of its character
 group, while a finite abelian group is isomorphic to its character group, but
 not naturally (§§1 and 5 of {cite}`EilenbergMacLane1942`); the first isomorphism
-is the Pontryagin duality of {prf:ref}`thm-pontryagin-van-kampen`.
+is Pontryagin duality (compare {prf:ref}`thm-pontryagin-van-kampen`).
 :::
 
 :::{prf:proposition}

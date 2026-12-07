@@ -8,7 +8,7 @@ in which exactness is tested on stalks; and through the total space of a
 presheaf, sheaves on a space are the same as \'etale spaces over it.
 
 \begin{theorem}[Associated sheaf]\label{thm:sheafification-space}
-\uses{def:sheaf-on-space, def:stalk, def:reflective-subcategory}
+\uses{def:sheaf-on-space, def:stalk, def:reflective-subcategory, def:presheaf}
 Let $X$ be a topological space.
 \begin{enumerate}
 \item For every presheaf $F$ of abelian groups on $X$ there are a sheaf $F^+$
@@ -42,7 +42,7 @@ is zero, since $G$ is a sheaf.
 \end{proof}
 
 \begin{theorem}\label{thm:sheaves-abelian}
-\uses{thm:sheafification-space, prop:stalks-detect-isomorphisms, def:abelian-category}
+\uses{thm:sheafification-space, prop:stalks-detect-isomorphisms, def:abelian-category, def:presheaf}
 The sheaves of abelian groups on a topological space $X$ form an abelian
 category. The kernel of a morphism of sheaves $\phi$ is the presheaf
 $U\mapsto\ker\phi_U$, which is a sheaf; its cokernel is the sheaf associated
