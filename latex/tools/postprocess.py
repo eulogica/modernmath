@@ -14,6 +14,9 @@ Adds, on top of plasTeX + plastexdepgraph:
     time, so it needs no WebAssembly in the browser);
   * links from every section page and tag page to its source files on GitHub
     (LaTeX and MyST twins), their history and the GitHub editor;
+  * under the title of every entry, its place in the tree of ModernMath: the path
+    from the root to the subject of its primary MSC2020 code, and its secondary
+    codes (msc/tools/pages.py);
   * extra navigation links and a small stylesheet;
   * the interactive proof tree of the whole encyclopaedia, written by
     proof_tree_page.py to proof-tree/index.html beside SITE_DIR (so at
@@ -37,6 +40,8 @@ import layout
 import proof_tree_page
 import site_map
 import status as result_status
+import depgraph
+import atlas
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent.parent / "formal" / "tools"))
 import formal  # noqa: E402  (formal/tools/formal.py: the links to formal proofs)
@@ -56,6 +61,8 @@ KIND_FILL = {"Definition": "#e8f0e3", "Theorem": "#f6e3d3",
              "Lemma": "#e4ebf4", "Conjecture": "#f4f0d8"}
 
 CSS = """
+.msc-areas { columns: 3 16em; column-gap: 2em; padding-left: 1.2em; }
+.msc-areas li { break-inside: avoid; }
 .tag-badge{display:inline-block;margin-left:.6em;padding:0 .45em;border:1px solid #8a9bb0;
   border-radius:3px;font:600 .75em/1.6 ui-monospace,Menlo,Consolas,monospace;color:#2e4a6b;
   text-decoration:none;vertical-align:.15em;background:#f3f6fa}
@@ -77,6 +84,8 @@ div.content-wrapper.wide{max-width:none}
 nav.toc ul.extra-nav{margin-top:1.2em;padding-top:.8em;border-top:1px solid rgba(0,0,0,.12)}
 .source-links{font-size:.85em;color:#666;margin:.3em 0 1.2em}
 .source-links a{color:#2e4a6b}
+.msc-path{font-size:.9em;color:#4a5560;margin:.3em 0 .2em}
+.msc-path a{color:#2e4a6b}
 .tag-page .tree-note{font-size:.9em;color:#555;margin:.2em 0 .6em}
 .tag-page .graph-wrap{max-height:80vh}
 .graph-wrap svg a{text-decoration:none}
@@ -84,6 +93,27 @@ nav.toc ul.extra-nav{margin-top:1.2em;padding-top:.8em;border-top:1px solid rgba
   padding:.3em .8em;margin:.3em 0 1.2em}
 .dep-links p{margin:.15em 0}.dep-links b{color:#2b3540;font-weight:600}
 .dep-links.proved-here{margin:.8em 0 1.4em}
+.proofs-section{font-size:.9em;color:#4a5560;margin:.2em 0 .6em}
+.proofs-section b,nav.toc .toc-proofs{display:inline-block;padding:0 .55em;border-radius:3px;
+  background:#5b4a8b;color:#fff;font:600 .78em/1.7 system-ui,sans-serif;letter-spacing:.04em;
+  text-transform:uppercase;margin-right:.5em}
+nav.toc .toc-proofs{font-size:.62em;margin:0 0 0 .5em;vertical-align:.15em}
+.fold-note{font-size:.85em;color:#4a5560;margin:.2em 0 1em}
+.fold-note button.all-proofs{font:inherit;color:inherit;background:none;border:1px solid #a9b8c9;
+  border-radius:3px;padding:0 .5em;cursor:pointer}
+.moved-proof{font-size:.85em;color:#4a5560;border-left:3px solid #d5dbe3;padding:.1em .8em;margin:.4em 0 1em}
+.moved-proof p{margin:.2em 0}
+.cited-proof{border-left:3px solid #5b4a8b;background:#f7f6fb;padding:.4em .9em;margin:1em 0 .6em}
+.cited-proof .cited-head{font-weight:600;margin:.2em 0 .4em}
+.cited-proof .theorem_thmcontent,.cited-proof .lemma_thmcontent,.cited-proof .proposition_thmcontent,
+.cited-proof .corollary_thmcontent{font-style:italic}
+.cited-proof .cited-proof-label{margin:.8em 0 .2em}
+.lean-code pre{font-size:.85em;line-height:1.45;padding:.6em .8em;overflow:auto;max-height:36em;white-space:pre;border-radius:3px;margin:.3em 0 .6em}
+details.lean-code-block{margin:.4em 0 .2em}
+details.lean-code-block>summary{cursor:pointer;font-weight:600;color:#2b3540}
+details.lean-code-block .lean-decl{margin:.6em 0 .2em}
+details.lean-long>summary{cursor:pointer;color:#2e4a6b;margin:.3em 0}
+.lean-signature-head{margin:.4em 0 .1em}
 figure{margin:1.2em 0 1.4em}
 figure img{display:block;margin:0 auto}
 figure>.tag-badge{align-self:center;margin:.4em 0 0}
@@ -357,6 +387,8 @@ def add_chrome(soup, depth):
             a.parent.decompose() if a.parent.name == "li" else a.decompose()
         extra = BeautifulSoup(
             f'<ul class="sub-toc-0 extra-nav">'
+            f'<li><a href="{layout.SITE}/depgraph/"><span class="toc_entry">Dependency graphs by area</span></a></li>'
+            f'<li><a href="{layout.SITE}/atlas/"><span class="toc_entry">Atlas</span></a></li>'
             f'<li><a href="{p}graph.html"><span class="toc_entry">Dependency graph</span></a></li>'
             f'<li><a href="{p}dep_graph_document.html"><span class="toc_entry">Interactive graph</span></a></li>'
             f'<li><a href="{p}tags.html"><span class="toc_entry">All tags</span></a></li>'
@@ -699,6 +731,57 @@ def main():
         return ("<b>Lean</b> " + "; ".join(parts)
                 + f' · <a href="tag/{items[label]["tag"]}.html#formalisation">details</a>')
 
+    def lean_code_html(info, open_up_to=0):
+        """The code of a declaration as written in its library (highlighted), then its
+        full statement as Lean prints it, with the variables in force. Code longer than
+        open_up_to lines starts folded."""
+        code = formal.code_of(info)
+        if not code:
+            return ""
+        n = code.count("\n") + 1
+        block = (f'<div class="lean-code"><pre class="lean"><code>{formal.highlighted(code)}</code></pre></div>')
+        if n > open_up_to:
+            block = (f'<details class="lean-long"><summary>The code as written in the library '
+                     f'({n} lines)</summary>{block}</details>')
+        if info.get("signature"):  # from the Lean extraction, when it has run
+            block += ('<p class="lean-signature-head">Its full statement, as Lean prints it, with the '
+                      'variables in force:</p><div class="lean-code"><pre class="lean"><code>'
+                      f'{formal.highlighted(info["signature"])}</code></pre></div>')
+        return block
+
+    def lean_credit(src, info):
+        commit = src.get("commit", "")
+        owner = "; ".join(x for x in (
+            f'Copyright (c) {html.escape(info["copyright"])}' if info.get("copyright") else "",
+            f'authors: {html.escape(info["authors"])}' if info.get("authors") else "") if x)
+        return (f'<p class="credit">Reproduced from {html.escape(src["name"])}, '
+                f'<a href="{html.escape(formal.source_url(src, info))}">{html.escape(info["file"])}, '
+                f'lines {info.get("start", info["line"])}–{info.get("end", info["line"])}</a>, at commit '
+                f'<a href="{html.escape(src["repository"])}/tree/{commit}">{commit[:7]}</a>'
+                + (f" ({owner})" if owner else "")
+                + f', under the <a href="{html.escape(src["licence_url"])}">'
+                  f'{html.escape(src["licence"])}</a>.</p>')
+
+    def lean_code_details(label):
+        """Under a statement on its section page: the Lean code of the declarations
+        linked to it, folded, each with its credit."""
+        parts, names = [], []
+        for l in F.links.get(label, []):
+            src = F.sources[l["source"]]
+            for d in l["decls"]:
+                info = F.info(l["source"], d)
+                if not info.get("file"):
+                    continue
+                names.append(src["name"])
+                parts.append(f'<p class="lean-decl"><code>{html.escape(d)}</code> '
+                             f'<span class="lean-badge {l["match"]}">{formal.MATCHES[l["match"]]}</span></p>'
+                             + lean_code_html(info, open_up_to=10 ** 6) + lean_credit(src, info))
+        if not parts:
+            return ""
+        where = " and ".join(dict.fromkeys(names))
+        return (f'<details class="lean-code-block"><summary>Lean code in {html.escape(where)}</summary>'
+                + "".join(parts) + "</details>")
+
     def formal_section(label):
         """The Formalisation section of a tag page (links relative to the LaTeX site)."""
         out = ['<h2 id="formalisation">Formalisation</h2>']
@@ -720,29 +803,13 @@ def main():
                 refs += [f'Wikidata <a href="https://www.wikidata.org/wiki/{q}">{q}</a>'
                          for q in info.get("wikidata", [])]
                 body.append(f'<p><code>{html.escape(d)}</code> · ' + " · ".join(refs) + "</p>")
-                text = ""
-                if info.get("doc"):
-                    text += "/-- " + info["doc"] + " -/\n"
-                if info.get("statement"):
-                    text += info["statement"]
-                if info.get("signature"):  # from the Lean extraction, when it has run
-                    text += ("\n\n-- Full signature:\n" if text else "") + info["signature"]
-                if text:
-                    body.append(f'<pre class="lean"><code>{html.escape(text)}</code></pre>')
+                body.append(lean_code_html(info, open_up_to=40))
                 if info.get("axioms") is not None:
                     ax = ", ".join(f"<code>{html.escape(a)}</code>" for a in info["axioms"]) or "none"
                     body.append(f'<p>Lean checks this {html.escape(info.get("kind", "declaration"))}; '
                                 f'the axioms it rests on: {ax}.</p>')
                 if info.get("file"):
-                    owner = "; ".join(x for x in (
-                        f'Copyright (c) {html.escape(info["copyright"])}' if info.get("copyright") else "",
-                        f'authors: {html.escape(info["authors"])}' if info.get("authors") else "") if x)
-                    body.append(f'<p class="credit">Reproduced from {html.escape(src["name"])}, '
-                                f'{html.escape(info["file"])} at commit '
-                                f'<a href="{html.escape(src["repository"])}/tree/{commit}">{commit[:7]}</a>'
-                                + (f" ({owner})" if owner else "")
-                                + f', under the <a href="{html.escape(src["licence_url"])}">'
-                                  f'{html.escape(src["licence"])}</a>.</p>')
+                    body.append(lean_credit(src, info))
             listed = F.listed(l["decls"])
             wikidata = sorted({q for d in l["decls"] for q in F.info(l["source"], d).get("wikidata", [])}
                               | {k for n, k, t, u in listed if n == "1000"})
@@ -997,8 +1064,8 @@ def main():
         'the commit of the library named below; the note with each link says how they differ. A '
         'link says one of the following.</p>'
         f'<ul>{phrases}</ul>'
-        '<h2>By part</h2>'
-        '<table class="tag-index"><thead><tr><th>Part</th><th>Statements</th><th>Formalised</th>'
+        '<h2>By area</h2>'
+        '<table class="tag-index"><thead><tr><th>Area</th><th>Statements</th><th>Formalised</th>'
         '<th>Partly</th><th>Linked</th></tr></thead><tbody>' + "".join(part_rows) + '</tbody></table>'
         '<h2>All links</h2>'
         '<table class="tag-index formal-table"><thead><tr><th>Tag</th><th>Statement</th><th>Link</th>'
@@ -1072,7 +1139,7 @@ def main():
         '<h1>Flags of the results</h1>'
         '<p>Every theorem, proposition, lemma and corollary carries a flag that says what evidence '
         'there is for it. The flag stands next to the statement, on its tag page and in the map of '
-        'its strand, and colours its outline in the proof trees and the dependency graph:</p>'
+        'its sub-area, and colours its outline in the proof trees and the dependency graph:</p>'
         f'<ul>{meaning}</ul>'
         '<p>The flag is read off the sources at every build. A result is certified when one of its '
         '<a href="formalisation.html">formal links</a> formalises it as stated or in greater '
@@ -1086,8 +1153,8 @@ def main():
         'it change flag at the next build. The editor can set the flag of a result whose sources do '
         f'not decide it, with the reason (<a href="{REPO}/blob/{BRANCH}/references/status.yaml">'
         'references/status.yaml</a>); its tag page then gives the reason.</p>'
-        '<h2>By part</h2>'
-        '<table class="tag-index status-table"><thead><tr><th>Part</th><th>Results</th>'
+        '<h2>By area</h2>'
+        '<table class="tag-index status-table"><thead><tr><th>Area</th><th>Results</th>'
         + "".join(f'<th>{result_status.NAME[k]}</th>' for k in result_status.ORDER)
         + '<th>No flag</th></tr></thead><tbody>' + "".join(rows) + '</tbody></table>'
         '<h2>The results, flag by flag</h2>'
@@ -1202,7 +1269,12 @@ def main():
 
     # The figures that illustrate each statement's proof (\\illustrates in the sources).
     illustrated = {}
-    for f in site_map.read(ROOT)["figures"]:
+    links_src = site_map.read(ROOT)
+    # The source file of each statement, for the link to its place in the dependency
+    # graph of its area (latex/tools/depgraph.py); each also links to its place in the
+    # atlas (latex/tools/atlas.py).
+    file_of = {s["label"]: s["file"] for s in links_src["statements"]}
+    for f in links_src["figures"]:
         for target in f["illustrates"]:
             if f["label"] in items:
                 illustrated.setdefault(target, []).append(f["label"])
@@ -1217,91 +1289,190 @@ def main():
         rows = [f"<b>{title}</b> {listing(ls, label)}" for title, ls in (
             ("Uses", it["uses"]), ("Its proof uses", it["uses_proof"]), ("Used by", used_by[label]))
             if listing(ls, label)]
+        # (Every proof is shown under its statement, so no link to it is needed here.)
         last = []
-        for a in el.select(".thm_header_hidden_extras a[href]"):
-            if a.find("svg") is None and "icon-cogs" not in str(a):
-                continue
-            target = a["href"].split("#")[0] or it["page"]
-            if target != it["page"] and target in section_of:
-                last.append(f'<b>Proof</b> in <a href="{html.escape(a["href"])}">Section {section_of[target][0]}</a>')
-            break
         figs = [f'<a href="{items[fig]["page"]}#{html.escape(fig)}">Fig.&nbsp;{items[fig]["num"]}</a>'
                 for fig in illustrated.get(label, [])]
         if figs:
             last.insert(0, "Illustrated in " + " and ".join([", ".join(figs[:-1]), figs[-1]] if len(figs) > 1 else figs))
         last.append(f'<a href="../proof-tree/#tree={html.escape(label)}">Proof tree</a>')
+        if label in file_of and depgraph.has_graph(file_of[label]):
+            last.append(f'<a href="{html.escape(depgraph.graph_url(file_of[label], label, base=".."))}">'
+                        'Dependency graph</a>')
+            last.append(f'<a href="{html.escape(atlas.atlas_url(label=label, base=".."))}">Atlas</a>')
+        code = ""
         if label in F.links:
             rows.append(lean_row(label))
+            code = lean_code_details(label)
         rows.append(" · ".join(last))
         nav = frag(f'<nav class="dep-links" aria-label="Links for {html.escape(site_map.untex(name_of(label)))}">'
-                   + "".join(f"<p>{r}</p>" for r in rows) + "</nav>")
+                   + "".join(f"<p>{r}</p>" for r in rows) + code + "</nav>")
         el.insert_after(nav[0])
 
-    # The Proofs entries: a proof that comes straight after its statement starts
-    # folded (click its heading to open it), so that the statements can be scanned;
-    # the proofs of an entry's main results, which come later, stay open. Each entry
-    # opens with the statements of other entries that it proves. The same proofs are
-    # folded on the MyST site (myst/tools/site_map.py).
+    # Every proof is shown under its statement, folded (click its heading to open
+    # it), so that the statements can be scanned; the MyST site does the same
+    # (myst/tools/site_map.py). A proof that the sources give elsewhere (the proof
+    # of a reproduced preprint's main result, after the lemmas it uses, or a proof
+    # that one Proofs entry gives of another's statement) is moved under its
+    # statement, and a short note stays where it was. A proof on a page for readers
+    # also shows, inside it, the statements of the Proofs entries that it uses, each
+    # with its proofs (site_map.cited_from_proofs()), so that the full argument is
+    # on the page of the statement. Each Proofs entry opens with its roadmap.
     src = site_map.read(ROOT)
     page_of_file = {e["file"]: e["label"].replace(":", "-") + ".html" for e in src["entries"]}
-    folded = 0
-    for stem in sorted(site_map.proof_entries(src)):
-        soup = pages.get(page_of_file.get(stem))
+    wrapper_of, page_of_proof = {}, {}
+    for stem, name in page_of_file.items():
+        soup = pages.get(name)
         if soup is None:
             continue
         wrappers = soup.select("div.proof_wrapper")
-        proofs = [p for p in src["proofs"] if p["file"] == stem]
-        if len(wrappers) != len(proofs):
-            print(f"{stem}: {len(wrappers)} proofs on the page, {len(proofs)} in the source; "
-                  "none folded")
+        indices = [i for i, p in enumerate(src["proofs"]) if p["file"] == stem]
+        if len(wrappers) != len(indices):
+            print(f"{stem}: {len(wrappers)} proofs on the page, {len(indices)} in the source; "
+                  "its proofs are left as they are")
             continue
-        for w, p in zip(wrappers, proofs):
-            if p["follows"]:
-                w["class"] = w.get("class", []) + ["folded"]
-                content = w.find("div", class_="proof_content")
-                arrow = w.find("span", class_="expand-proof")
+        for i, w in zip(indices, wrappers):
+            wrapper_of[i], page_of_proof[i] = w, name
+    proofs_of = {}
+    for i, p in enumerate(src["proofs"]):
+        if i in wrapper_of:
+            proofs_of.setdefault(p["target"], []).append(i)
+
+    def detached(node, page):
+        """A copy of node for another page: no ids, links within its page made explicit."""
+        node = copy.copy(node)
+        for el in [node] + node.find_all(True):
+            el.attrs.pop("id", None)
+            href = el.get("href")
+            if href and href.startswith("#"):
+                el["href"] = page + href
+        for extra in node.select(".thm_header_hidden_extras, .tag-badge, .status-badge"):
+            extra.decompose()
+        return node
+
+    # The statements and proofs that folded proofs cite, copied before anything moves.
+    cited_html = {}
+    for i, labels in site_map.cited_from_proofs(src).items():
+        for u in labels:
+            if u in cited_html or u not in items:
+                continue
+            page = items[u]["page"]
+            el = pages[page].find(id=u)
+            if el is None:
+                continue
+            head = detached(el.find(class_=re.compile(r"_thmheading$")) or frag("<span></span>")[0], page)
+            body = detached(el.find(class_=re.compile(r"_thmcontent$")) or frag("<div></div>")[0], page)
+            section = section_of.get(page)
+            where = (f', in <a href="{html.escape(page)}">Section&nbsp;{section[0]}</a>'
+                     if section else "")
+            parts = [f'<p class="cited-head"><a href="{html.escape(page)}#{html.escape(u)}">'
+                     f'{head.get_text(" ", strip=True)}</a>{where}.</p>', str(body)]
+            for k in proofs_of.get(u, []):
+                content = wrapper_of[k].find("div", class_="proof_content")
                 if content is not None:
-                    content["style"] = "display:none"
-                if arrow is not None:
-                    arrow.string = "▶"
-                folded += 1
-        rows = []
-        here = site_map.proved_here(src).get(stem, [])
-        if here:
-            links = []
-            for label in here:
-                proof = next((a["href"] for a in pages[items[label]["page"]].find(id=label)
-                              .select(".thm_header_hidden_extras a.proof[href]")
-                              if a.find("svg") is not None), None)
-                extra = f'<a href="{html.escape(proof)}">proof</a> · ' if proof else ""
-                links.append(f'{ref(label)} ({extra}<a href="../proof-tree/#tree='
-                             f'{html.escape(label)}">proof tree</a>)')
-            rows.append("<b>Proved in this entry</b> " + ", ".join(links))
-        rows.append('Proofs that follow their statement are folded: click “Proof” to open one, '
-                    'or <button type="button" class="all-proofs">open all proofs</button>')
-        nav = frag('<nav class="dep-links proved-here" aria-label="About this entry">'
-                   + "".join(f"<p>{r}</p>" for r in rows) + "</nav>")
+                    content = detached(content, page_of_proof[k])
+                    content.attrs.pop("style", None)
+                    content["class"] = ["cited-proof-body"]
+                    parts.append('<p class="cited-proof-label"><i>Proof.</i></p>' + str(content))
+            cited_html[u] = '<div class="cited-proof">' + "".join(parts) + "</div>"
+    shown = 0
+    for i, labels in site_map.cited_from_proofs(src).items():
+        content = wrapper_of[i].find("div", class_="proof_content") if i in wrapper_of else None
+        if content is None:
+            continue
+        for u in labels:
+            if u in cited_html:
+                content.append(frag(cited_html[u])[0])
+                shown += 1
+    print(f"showed {shown} statements of the Proofs entries, with their proofs, inside the proofs that cite them")
+
+    # The proofs given away from their statements, moved under them.
+    moved = 0
+    for target, found in site_map.relocated(src).items():
+        if target not in items:
+            continue
+        here = items[target]["page"]
+        el = pages[here].find(id=target)
+        if el is None:
+            continue
+        after = el.find_next_sibling()
+        anchor = after if after is not None and "dep-links" in (after.get("class") or []) else el
+        for i, p in found:
+            w = wrapper_of.get(i)
+            if w is None:
+                continue
+            there = page_of_proof[i]
+            note = frag(f'<div class="moved-proof"><p>The proof of {ref(target)} is shown under its '
+                        f'statement (<a href="{html.escape(here)}#{html.escape(w.get("id", target))}">open it</a>).'
+                        '</p></div>')[0]
+            if there != here:
+                # Links to the old place still lead somewhere: the note keeps the ids.
+                for k, old in enumerate(([w] if w.get("id") else []) + w.find_all(id=True)):
+                    if k == 0:
+                        note["id"] = old["id"]
+                    else:
+                        note.append(frag(f'<span id="{html.escape(old["id"])}"></span>')[0])
+                for a in w.find_all(href=True):
+                    if a["href"].startswith("#"):
+                        a["href"] = there + a["href"]
+            w.insert_before(note)
+            w.extract()
+            anchor.insert_after(w)
+            anchor = w
+            page_of_proof[i] = here
+            for a in el.select(".thm_header_hidden_extras a.proof[href]"):
+                if a["href"].endswith("#" + w.get("id", "")):
+                    a["href"] = f'{here}#{w["id"]}'
+            moved += 1
+    print(f"moved {moved} proofs under their statements")
+
+    # Fold every proof.
+    folded, folded_pages = 0, set()
+    for i, w in wrapper_of.items():
+        w["class"] = w.get("class", []) + ["folded"]
+        content = w.find("div", class_="proof_content")
+        arrow = w.find("span", class_="expand-proof")
+        if content is not None:
+            content["style"] = "display:none"
+        if arrow is not None:
+            arrow.string = "▶"
+        folded += 1
+        folded_pages.add(page_of_proof[i])
+    note_row = ('Every proof is folded under its statement: click “Proof” to open one, '
+                'or <button type="button" class="all-proofs">open all proofs</button>')
+    for stem, name in page_of_file.items():
+        soup = pages.get(name)
+        if soup is None or name not in folded_pages:
+            continue
         main_text = soup.find("div", class_="main-text")
-        first = main_text.find("h2") if main_text else None
-        if first is not None and not soup.find("nav", class_="proved-here"):
-            first.insert_before(nav[0])
-            # The roadmap of the entry, drawn by the widget that the MyST version also
-            # uses (myst/widgets/entry-roadmap.mjs), after the block above.
-            roadmap = site_map.roadmap(src, stem, "latex")
-            widget = ROOT.parent / "myst" / "widgets" / "entry-roadmap.mjs"
-            if roadmap and widget.exists():
-                (SITE / "widgets").mkdir(exist_ok=True)
-                shutil.copy(widget, SITE / "widgets" / widget.name)
-                data = json.dumps(roadmap, ensure_ascii=False).replace("</", "<\\/")
-                block = frag(
-                    '<div id="entry-roadmap"></div>'
-                    f'<script type="application/json" id="entry-roadmap-data">{data}</script>'
-                    '<script type="module">import roadmap from "./widgets/entry-roadmap.mjs";'
-                    'const data=JSON.parse(document.getElementById("entry-roadmap-data").textContent);'
-                    'roadmap.render({model:{get:k=>k==="data"?data:undefined},'
-                    'el:document.getElementById("entry-roadmap")});</script>')
-                for node in reversed(block):
-                    nav[0].insert_after(node)
+        if stem in site_map.proof_entries(src):
+            nav = frag('<nav class="dep-links proved-here" aria-label="About this entry">'
+                       f'<p>{note_row}</p></nav>')
+            first = main_text.find("h2") if main_text else None
+            if first is not None and not soup.find("nav", class_="proved-here"):
+                first.insert_before(nav[0])
+                # The roadmap of the entry, drawn by the widget that the MyST version also
+                # uses (myst/widgets/entry-roadmap.mjs), after the block above.
+                roadmap = site_map.roadmap(src, stem, "latex")
+                widget = ROOT.parent / "myst" / "widgets" / "entry-roadmap.mjs"
+                if roadmap and widget.exists():
+                    (SITE / "widgets").mkdir(exist_ok=True)
+                    shutil.copy(widget, SITE / "widgets" / widget.name)
+                    data = json.dumps(roadmap, ensure_ascii=False).replace("</", "<\\/")
+                    block = frag(
+                        '<div id="entry-roadmap"></div>'
+                        f'<script type="application/json" id="entry-roadmap-data">{data}</script>'
+                        '<script type="module">import roadmap from "./widgets/entry-roadmap.mjs";'
+                        'const data=JSON.parse(document.getElementById("entry-roadmap-data").textContent);'
+                        'roadmap.render({model:{get:k=>k==="data"?data:undefined},'
+                        'el:document.getElementById("entry-roadmap")});</script>')
+                    for node in reversed(block):
+                        nav[0].insert_after(node)
+        elif main_text is not None and not soup.find("p", class_="fold-note"):
+            where = main_text.find("p", class_="source-links") or main_text.find("p", class_="msc-path") \
+                or main_text.find("h1")
+            if where is not None:
+                where.insert_after(frag(f'<p class="fold-note">{note_row}</p>')[0])
         script = soup.new_tag("script")
         script.string = (
             'document.addEventListener("DOMContentLoaded",function(){'
@@ -1317,11 +1488,38 @@ def main():
             'reveal(decodeURIComponent(location.hash.slice(1)));'
             'window.addEventListener("hashchange",function(){'
             'reveal(decodeURIComponent(location.hash.slice(1)))});'
-            'document.querySelectorAll("a.proof[href]").forEach(function(a){'
+            'document.querySelectorAll("a.proof[href], .moved-proof a[href]").forEach(function(a){'
             'a.addEventListener("click",function(){reveal(a.getAttribute("href").split("#")[1])})});'
             '});')
         soup.body.append(script)
-    print(f"folded {folded} proofs in the Proofs entries")
+    print(f"folded {folded} proofs, on {len(folded_pages)} pages")
+
+    # The Proofs entries are proofs sections: a label under the title says so and
+    # names the sections whose results rest on them, and the table of contents marks
+    # them. The MyST site labels them alike (myst/tools/site_map.py).
+    proof_pages = {page_of_file[stem] for stem in site_map.proof_entries(src) if stem in page_of_file}
+    for stem in sorted(site_map.proof_entries(src)):
+        soup = pages.get(page_of_file.get(stem))
+        main_text = soup.find("div", class_="main-text") if soup else None
+        heading = main_text.find(["h1", "h2"]) if main_text else None
+        if heading is None or main_text.find("p", class_="proofs-section"):
+            continue
+        targets = [f'<a href="{html.escape(items[t]["page"])}">Section&nbsp;{items[t]["num"]}</a>'
+                   for t in site_map.proofs_label_targets(src, stem) if t in items]
+        text = "This page holds full proofs."
+        if targets:
+            text = ("This page holds in full the proofs of results stated in "
+                    + (", ".join(targets[:-1]) + " and " + targets[-1] if len(targets) > 1 else targets[0])
+                    + ", which also show them under their statements.")
+        heading.insert_after(frag(f'<p class="proofs-section"><b>{site_map.PROOFS_LABEL}</b>'
+                                  f'{text}</p>')[0])
+    marked = 0
+    for soup in pages.values():
+        for a in soup.select("nav.toc a[href]"):
+            if a["href"].split("#")[0] in proof_pages and not a.find("span", class_="toc-proofs"):
+                a.append(frag('<span class="toc-proofs">proofs</span>')[0])
+                marked += 1
+    print(f"labelled {len(proof_pages)} Proofs entries as proofs sections ({marked} table-of-contents links)")
 
     # Interactive figures: a figure fig:NAME is followed by the widget
     # myst/widgets/NAME.mjs when there is one, as on the MyST site (tools/site_map.py).
@@ -1367,7 +1565,46 @@ def main():
                 wrapper["class"] = ["content-wrapper", "wide"]
         print("map of the encyclopaedia on the front page")
 
-    (SITE / "styles" / "encyclopaedia.css").write_text(CSS)
+    # The root of the tree of ModernMath is the home page: under its section on the
+    # tree, list the children of the root, the areas of MSC2020 (msc/tools/pages.py).
+    sys.path.insert(0, str(ROOT.parent / "msc" / "tools"))
+    import pages as msc_pages
+    heading = None
+    for name, soup in pages.items():
+        heading = next((h for h in soup.find_all(re.compile(r"^h[1-6]$"))
+                        if h.get_text(" ", strip=True).endswith("The tree of ModernMath")), None)
+        if heading:
+            break
+    if heading and not heading.find_next(class_="msc-areas"):
+        para = heading.find_next("p")
+        for node in reversed(frag(msc_pages.areas_html())):
+            (para or heading).insert_after(node)
+        print(f"areas of MSC2020, the children of the root, in {name} (the front matter)")
+    else:
+        print("no section 'The tree of ModernMath' in the front matter: areas of MSC2020 not listed")
+
+    # Each entry is a node of the tree (rank 4): under its title, its place in the
+    # tree, from the root down to the subject of its primary MSC2020 code.
+    tree = msc_pages.Tree()
+    first_section = {}
+    for label, it in items.items():
+        if it["kind"] == "Section" and label in locs:
+            path, line = locs[label]
+            stem = path[len("latex/entries/"):-len(".tex")]
+            if stem in tree.entries and (stem not in first_section or line < first_section[stem][1]):
+                first_section[stem] = (label, line)
+    placed = 0
+    for stem, (label, _) in first_section.items():
+        main_text = pages[items[label]["page"]].find("div", class_="main-text")
+        heading = main_text.find(["h1", "h2"]) if main_text else None
+        if not heading or main_text.find("p", class_="msc-path"):
+            continue
+        for node in reversed(frag(msc_pages.place_html(tree, stem))):
+            heading.insert_after(node)
+        placed += 1
+    print(f"place in the tree of ModernMath under the title of {placed} of {len(tree.entries)} entries")
+
+    (SITE / "styles" / "encyclopaedia.css").write_text(CSS + formal.highlight_css(".lean-code pre") + "\n")
     for name, soup in pages.items():
         # Browser tabs and tooltips (such as those of the arrows to the previous and
         # next sections) show titles as they are, so write their maths in Unicode.

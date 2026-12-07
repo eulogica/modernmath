@@ -1,0 +1,189 @@
+# The entries of ModernMath in its tree (rank 4): for each entry, by its stem (its path
+# under latex/entries/ without .tex), the MSC2020 subject it is placed under (primary),
+# its other subjects (secondary, separated by spaces; cross-references in the graph),
+# and a note on the choice. Every entry has exactly one line, in document order;
+# msc/tools/msc.py check fails otherwise. Codes are five-character subjects of MSC2020.
+stem	primary	secondary	note
+03-mathematical-logic/01-polish-group-actions	03E15	54H15 22F05	
+03-mathematical-logic/02-standard-borel-spaces	03E15	28A05 54H05	
+03-mathematical-logic/03-analytic-sets	03E15	54H05 28A05	
+03-mathematical-logic/04-borel-hierarchy	03E15	54H05	
+03-mathematical-logic/05-wadge	03E15	03E60 54H05	
+03-mathematical-logic/06-groups-and-actions	03E15	54H15 22F05	
+03-mathematical-logic/07-borel-reducibility	03E15	54H05	
+03-mathematical-logic/08-dichotomies	03E15		
+03-mathematical-logic/09-countable-borel	03E15	37A20	
+03-mathematical-logic/10-orbit-equivalence-relations	03E15	54H15 54H11	
+03-mathematical-logic/11-countable-structures	03E15	03C15	
+03-mathematical-logic/12-turbulence	03E15	54H15 54H11	
+03-mathematical-logic/13-benchmarks	03E15		
+03-mathematical-logic/14-polish-subgroups	03E15	22A05 54H05	
+03-mathematical-logic/15-complexity-classes	03E15	54H05 22A05	
+03-mathematical-logic/16-operator-ranges	03E15	47A05 46A04	ranges of operators; Fréchet subspaces
+03-mathematical-logic/17-proofs-polish-subgroups	03E15	22A05	
+03-mathematical-logic/18-proofs-complexity	03E15	54H05	
+03-mathematical-logic/19-proofs-coset-maps	03E15	22A05	
+03-mathematical-logic/20-proofs-existence	03E15		
+03-mathematical-logic/21-proofs-frechet-banach	03E15	47A05 46A04	
+03-mathematical-logic/22-proofs-operator-ranges	03E15	47A05	
+06-order/01-partially-ordered-groups	06F15	20F60	
+06-order/02-bi-orderable-groups	06F15	20F60	
+06-order/03-archimedean-groups	06F15	06F20	Hölder: Archimedean groups are abelian
+06-order/04-convex-subgroups	06F15	06F20 20F60	Hahn's embedding theorem is for ordered abelian groups
+06-order/05-lattice-ordered-groups	06F15	06F20	
+06-order/06-ordered-rings	06F25	13J25	
+06-order/07-lattice-ordered-rings	06F25	16W80	
+12-field-theory/01-real-closed-fields	12D15	12J15 03C10	Tarski–Seidenberg under quantifier elimination
+12-field-theory/02-ordered-fields	12J15	12D15	
+12-field-theory/03-topological-fields	12J10	12J05 12J20	
+16-associative-rings/01-semisimple-modules	16D60		
+16-associative-rings/02-wedderburn-artin	16D60	16P20 16S50	semisimple Artinian rings sit in 16D60 and 16P20
+16-associative-rings/03-density-theorem	16D60	16N60	MSC puts primitive rings in 16D60
+16-associative-rings/04-regular-rings	16E50		
+16-associative-rings/05-principal-right-ideals	16E50	06C20	coordinatisation of continuous geometries
+16-associative-rings/06-unit-regular	16E50	16U60	
+16-associative-rings/07-division-rings	16K40	16K20 12E15	
+16-associative-rings/08-maximal-subfields	16K20	16K50	
+16-associative-rings/09-central-simple-algebras	16K50	16K20	
+16-associative-rings/10-jacobson-radical	16N20		
+16-associative-rings/11-primitive-rings	16N60	16D60	
+16-associative-rings/12-hopkins-levitzki	16P20	16P40 16N20	
+16-associative-rings/13-goldie	16P60	16U20	
+16-associative-rings/14-maschke	16S34	16D60	
+16-associative-rings/15-group-rings	16S34	20F60 16K40	Malcev–Neumann division rings
+16-associative-rings/16-ore-localisation	16U20	16S85	
+16-associative-rings/17-topological-rings	16W80	13J10 54H13	
+16-associative-rings/18-near-rings	16Y30		
+16-associative-rings/19-near-ring-modules	16Y30		
+16-associative-rings/20-dg-near-rings	16Y30		
+16-associative-rings/21-semirings	16Y60		
+16-associative-rings/22-semiring-ideals	16Y60		
+18-category-theory/01-categories	18A05	18A20	
+18-category-theory/02-functors	18A22	18A05	
+18-category-theory/03-natural-transformations	18A23	18A25	
+18-category-theory/04-equivalences	18A22	18A05	equivalence = full, faithful, essentially surjective
+18-category-theory/05-yoneda-lemma	18A40	18A25	representability as a universal construction
+18-category-theory/06-limits	18A30		
+18-category-theory/07-constructing-limits	18A35	18A30 18A25	
+18-category-theory/08-adjunctions	18A40		
+18-category-theory/09-adjoint-functor-theorems	18A40	18A35	
+18-category-theory/10-monads	18C15	18C20	
+18-category-theory/11-abelian-categories	18E10	18E05 18E20	Freyd–Mitchell under embedding theorems
+18-category-theory/12-exact-categories	18E05	18G25 18E20	MSC has no code for Quillen exact categories
+18-category-theory/13-quasi-abelian-categories	18E05	18E10	MSC has no code for quasi-abelian categories; the left heart is abelian
+18-category-theory/14-regular-categories	18E08	18E13	
+18-category-theory/15-left-heart-polish	18E10	03E15 22A05	judgement call: categorical or descriptive primary
+18-category-theory/16-exact-completion-polish	18E08	03E15 22A05	exact completion of a regular category
+18-category-theory/17-sheaves-on-spaces	18F20	54B40	
+18-category-theory/18-sheafification	18F20	54B40 18A40	
+18-category-theory/19-sites	18F10	18F20	
+18-category-theory/20-grothendieck-toposes	18F10	18B25	
+20-group-theory/01-automorphism-groups	20B27	03C15 22F50	
+20-group-theory/02-profinite-groups	20E18	22C05 12F10	
+20-group-theory/03-left-orderable-groups	20F60	06F15	one-sided orders are group-theoretic in MSC
+20-group-theory/04-orderability-criteria	20F60	20F05	one-relator groups
+20-group-theory/05-dynamical-realisation	20F60	57S25	actions on the line
+20-group-theory/06-conradian-orders	20F60	06F15	
+20-group-theory/07-spaces-of-orders	20F60	06F30	
+22-topological-groups/01-topological-groups	22A05	54H11	
+22-topological-groups/02-subgroups-quotients-products	22A05	54H11	
+22-topological-groups/03-separation	22A05	54H11 54D10	
+22-topological-groups/04-connectedness	22A05	54H11 54D05	
+22-topological-groups/05-group-uniformities	22A05	54E15	
+22-topological-groups/06-group-completions	22A05	54E15 54D35	
+22-topological-groups/07-polish-groups	22A05	54H11 03E15	
+22-topological-groups/08-subgroups-quotients	22A05	54H11 03E15	
+22-topological-groups/09-universal-groups	22A05	54H11 22F50	
+22-topological-groups/10-non-archimedean	22A05	20B07 03E15	closed subgroups of S∞
+22-topological-groups/11-tsi-groups	22A05	54H11	
+22-topological-groups/12-cli-groups	22A05	54H11 03E15	
+22-topological-groups/13-abelian	22A05	20K45 54H11	
+22-topological-groups/14-topological-groupoids	22A22	20L05 37B05	
+22-topological-groups/15-cohomological-length-groupoids	22A22	03E15 18G99 46L40 46L57 54H05	
+22-topological-groups/16-proofs-cohomological-length-groupoids	22A22	03E15 18G99 46L40 46L57 54H05	
+22-topological-groups/17-pontryagin-duality	22B05	43A40 22D35	
+22-topological-groups/18-categories-abelian-groups	22B05	18E05 22D35	
+22-topological-groups/19-locally-compact-groups	22D05	28C10	
+22-topological-groups/20-van-dantzig	22D05		
+22-topological-groups/21-locally-compact	22D05	28C10	
+37-dynamical-systems/01-flows	37B05	54H15	
+37-dynamical-systems/02-minimal-flows	37B05		
+37-dynamical-systems/03-greatest-ambit	37B05	54D35 54E15	Samuel compactification, RUC functions
+37-dynamical-systems/04-universal-minimal-flow	37B05	22A05	
+37-dynamical-systems/05-extreme-amenability	37B05	43A07	
+37-dynamical-systems/06-veech	37B05	22D05	
+37-dynamical-systems/07-gromov-milman	37B05	43A07 22A05	
+37-dynamical-systems/08-pestov	37B05	43A07 05D10	
+37-dynamical-systems/09-glasner-weiss	37B05	20B27 05D10	
+37-dynamical-systems/10-kpt	37B05	05D10 03C15 43A07	
+37-dynamical-systems/11-metrizable-umf	37B05	22A05 03C15	
+37-dynamical-systems/12-kpt-umf	37B05	05D10 03C15	
+37-dynamical-systems/13-maximal-chains	37B05	54B20	
+37-dynamical-systems/14-zero-dimensional	37B05	57S05	
+37-dynamical-systems/15-continua	37B05	54F15 57S05	
+37-dynamical-systems/16-semigroup	37B05	22A15	enveloping semigroup
+37-dynamical-systems/17-discrete-groups	37B05	54D35	
+37-dynamical-systems/18-ea-catalogue	37B05	43A07 22A05	
+37-dynamical-systems/19-maps-and-transformations	37B05	37A15 22A05	
+37-dynamical-systems/20-operator-algebras	37B05	46L40 43A07	
+37-dynamical-systems/21-inductive-limits	37B05	22E65 22C05	
+37-dynamical-systems/22-proofs-maps-and-transformations	37B05	37A15	
+37-dynamical-systems/23-proofs-cuntz	37B05	46L40 46L05	
+37-dynamical-systems/24-proofs-stable-kirchberg	37B05	46L40 46L80	
+37-dynamical-systems/25-proofs-unital-kirchberg-af	37B05	46L40 46L35	
+37-dynamical-systems/26-proofs-inductive-limits	37B05	22E65 22C05	
+46-functional-analysis/01-hahn-banach	46A22	46B10 46A20	
+46-functional-analysis/02-baire-principles	46A30	46A08	uniform boundedness under barrelled spaces
+46-functional-analysis/03-extreme-points	46A55	46B20	the Krein–Milman theorem, not the Krein–Milman property (46B22)
+46-functional-analysis/04-normed-spaces	46B03	47B01	
+46-functional-analysis/05-classical-spaces	46B25	46E30 46E15	
+46-functional-analysis/06-finite-dimension	46B20		
+46-functional-analysis/07-duality	46B10	47A05 46E30	
+46-functional-analysis/08-weak-topologies	46B10	46A20 46B50	
+46-functional-analysis/09-reflexivity	46B10	46B50	
+46-functional-analysis/10-separability	46B20	46B04	universal separable spaces (isometric)
+46-functional-analysis/11-schauder-bases	46B15	46B28	
+46-functional-analysis/12-unconditional-bases	46B15	46B03	
+46-functional-analysis/13-classical-sequence-spaces	46B45	46B25 46B03	
+46-functional-analysis/14-subspace-structure	46B03	46B20 46B15	
+46-functional-analysis/15-uniform-convexity	46B20	46B10	
+46-functional-analysis/16-superreflexivity	46B07	46B10 46B20	finite representability is local theory
+46-functional-analysis/17-wcg-wld	46B26	46B50 54D30	
+46-functional-analysis/18-asplund-rnp	46B22	46G05 46B10	
+46-functional-analysis/19-banach-descriptive	46B20	03E15 54H05	judgement call: Banach or descriptive primary
+46-functional-analysis/20-hilbert-spaces	46C05		
+46-functional-analysis/21-banach-algebras	46H05	46J05 47A10	
+46-functional-analysis/22-cstar-algebras	46L05		
+46-functional-analysis/23-commutative	46L05	46J10 47A60	
+46-functional-analysis/24-positivity	46L05		
+46-functional-analysis/25-ideals	46L05	46H10	
+46-functional-analysis/26-von-neumann	46L10	46L05	
+46-functional-analysis/27-representations	46L05		
+46-functional-analysis/28-states	46L30	46L05	
+46-functional-analysis/29-compact-operators	46L05	47B07	
+46-functional-analysis/30-af-algebras	46L35	46L05 19K14	Elliott's classification, dimension groups
+46-functional-analysis/31-multipliers-extensions	46L05	19K33	
+46-functional-analysis/32-completely-positive	46L07	46L05	
+46-functional-analysis/33-tensor-products	46L06	46L05	
+46-functional-analysis/34-cuntz-algebras	46L05	46L35	
+46-functional-analysis/35-primitive-ideal-space	46L05	46L45 54D10	
+46-functional-analysis/36-derivations-automorphisms	46L57	46L40	
+46-functional-analysis/37-derivation-automorphism-length	46L57	46L40 03E15 22A05	
+46-functional-analysis/38-lengths-primitive-ideal-space	46L40	46L57 03E15 54H05	
+46-functional-analysis/39-cartan-pairs	46L05	22A22 46L55	
+46-functional-analysis/40-dynamical-length-cartan-pairs	46L40	46L57 22A22 03E15 54H05	
+46-functional-analysis/41-fell-algebras	46L05	46L35 46L45	
+46-functional-analysis/42-dynamical-spectra-af	46L40	46L57 46L35 22A22 03E15	
+46-functional-analysis/43-homogeneous-algebras	46L05	46L08 46L35 54E52	
+46-functional-analysis/44-spectral-ranks	46L40	46L05 46L35 46L57 03E15 54H05	
+46-functional-analysis/45-matrix-bundles	46L05	46L35 55R15 18F20	
+46-functional-analysis/46-recursive-classification	46L35	46L05 18F20	
+46-functional-analysis/47-proofs-derivation-automorphism-length	46L57	46L40 03E15 22A05	
+46-functional-analysis/48-proofs-lengths-primitive-ideal-space	46L40	46L57 03E15 54H05	
+46-functional-analysis/49-proofs-dynamical-length-cartan-pairs	46L40	46L57 22A22 03E15 54H05	
+46-functional-analysis/50-proofs-dynamical-spectra-af	46L40	46L57 46L35 22A22 03E15	
+46-functional-analysis/51-proofs-fell-pedersen-ranks	46L05	46L35 54G12	
+46-functional-analysis/52-proofs-spectral-ranks	46L40	46L05 46L35 46L57 03E15 54H05	
+46-functional-analysis/53-proofs-recursive-classification	46L35	46L05 18F20	
+54-general-topology/01-polish-spaces	54E50	54E52 03E15	
+54-general-topology/02-automatic-continuity	54H11	22A05 54E52	

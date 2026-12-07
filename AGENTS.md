@@ -7,8 +7,8 @@ changing anything. (CLAUDE.md and similar files should simply point here.)
 ## What this is
 
 **ModernMath**, a living, hypertextual encyclopaedia of modern mathematics,
-published at <https://modernmath.com>. Editor: LogicArtificialis. Its fields are its
-**parts** (see "Parts and parallel work" below). It is currently a **prototype with
+published at <https://modernmath.com>. Editor: LogicArtificialis. Its entries lie in
+the **areas** of MSC2020 (see "Areas and parallel work" below). It is currently a **prototype with
 two parallel versions of the same entries**, kept so the two toolchains can be
 compared:
 
@@ -20,44 +20,84 @@ compared:
 Both use the bibliography in `references/`. When one version is chosen, delete
 the other and this table.
 
-## Parts and parallel work
+## Areas and parallel work
 
-The parts, their folders and their tag blocks are listed in
-`latex/tools/layout.py`, which every tool reads:
+The entries of ModernMath are arranged in the tree of MSC2020 (see "The tree of
+ModernMath" below): each entry lies in the **area** of its primary MSC2020 code,
+and within the area in the group of its **sub-area**. The areas that hold entries,
+their folders and their tag blocks are listed in `latex/tools/layout.py`, which
+every tool reads; in the LaTeX document and in the code of the tools an area is a
+*part* (`\part{...}`, `layout.PARTS`, `part.tex`).
 
-| Part | Folder | Tag block |
+| Area of MSC2020 | Folder | Tag block |
 |---|---|---|
-| Category theory | `category-theory` | `6` |
-| Noncommutative algebra | `noncommutative-algebra` | `8` |
-| Ordered algebraic structures | `ordered-algebra` | `3` |
-| Topological algebra | `topological-algebra` | `7` |
-| Polish groups | `polish-groups` | `2` |
-| Borel complexity | `borel-complexity` | `1` |
-| Banach spaces | `banach-spaces` | `5` |
-| C*-algebras | `c-star-algebras` | `4` |
-| Topological dynamics | `topological-dynamics` | `0` |
+| 03-XX Mathematical logic and foundations | `03-mathematical-logic` | `9` |
+| 06-XX Order, lattices, ordered algebraic structures | `06-order` | `A` |
+| 12-XX Field theory and polynomials | `12-field-theory` | `B` |
+| 16-XX Associative rings and algebras | `16-associative-rings` | `C` |
+| 18-XX Category theory; homological algebra | `18-category-theory` | `D` |
+| 20-XX Group theory and generalizations | `20-group-theory` | `E` |
+| 22-XX Topological groups, Lie groups | `22-topological-groups` | `F` |
+| 37-XX Dynamical systems and ergodic theory | `37-dynamical-systems` | `G` |
+| 46-XX Functional analysis | `46-functional-analysis` | `H` |
+| 54-XX General topology | `54-general-topology` | `J` |
 
-A part owns these files, and only work on that part changes them:
+The areas replaced, on 2 December 2026, the nine parts into which the former wikis
+had been merged (category theory, noncommutative algebra, ordered algebraic
+structures, topological algebra, Polish groups, Borel complexity, Banach spaces,
+C*-algebras, topological dynamics). The tags those parts assigned (blocks `0`-`8`)
+keep naming their items; `legacy/moved-pages.tsv` forwards their old addresses;
+the `.bib` files in `references/` are still those of the parts; and the
+introductions of the areas, and some entries, still speak of "the entries on
+Banach spaces" and the like.
 
-* `latex/entries/<part>/`: its entries, `00-about.tex` (its introduction) and
+An area owns these files, and only work on that area changes them:
+
+* `latex/entries/<area>/`: its entries, `00-about.tex` (its introduction) and
   `part.tex` (`\part{...}`, the strands of the map, the `\input` lines in order);
-* `myst/<part>/`: the MyST twins, with `index.md` as the twin of `00-about.tex`;
-* `references/<part>.bib`: the works cited only in this part;
+* `myst/<area>/`: the MyST twins, with `index.md` as the twin of `00-about.tex`;
 * the tags of its block in `latex/tags` (`tags.py assign` gives a new label the
-  next tag of its part's block, so parts never assign the same tag);
-* `formal/links/<part>.yaml`: the links from its statements to formal proofs.
+  next tag of its area's block, so areas never assign the same tag);
+* `formal/links/<area>.yaml`: the links from its statements to formal proofs.
 
 Shared files change only with care, in a pull request of their own: the front
 matter (`latex/entries/00-modernmath.tex`, `myst/index.md`), `latex/modernmath.tex`,
-`references/shared.bib` (works cited in more than one part), `myst/myst.yml`, the
-tools and this file. Several sessions can work at once, each on its own branch and
-its own part, without conflicts.
+`references/*.bib`, `myst/myst.yml`, `msc/entries.tsv` (one line per entry, so two
+branches can each add their line), the tools and this file. Several sessions can
+work at once, each on its own branch and its own area, without conflicts.
 
-A result belongs to one part, the one whose subject it is; other parts cite it
+**Adding an entry.** Choose its MSC2020 codes as for a paper, from the official
+list (`msc/MSC_2020.csv`): the primary code decides where it goes. Put its two
+files in the folder of the area of that code, give them the same name, numbered in
+the order of the area's `part.tex`, and add its `\input` line to `part.tex` in the
+strand of its sub-area (the strands are named `% strand: <first entry> 46Bxx
+Normed linear spaces ...`). The sub-areas of an area come in the order of MSC2020;
+within a sub-area, put the entry after the entries it relies on. If its sub-area
+has no strand yet, add one, in order. If its area has no folder yet, add the area:
+its folders, `part.tex`, an introduction in both versions (as the other areas'
+introductions: what its entries treat, the entries by sub-area, its relations to
+other areas, its conventions and the status of its entries), a line in
+`layout.PARTS` with the next free tag block, and its `\input` line in
+`latex/modernmath.tex` and its `toc` entry in `myst/myst.yml`, both in the order of
+MSC2020. Add the entry's line to `msc/entries.tsv`. `python3 msc/tools/msc.py
+check` fails when an entry is not in the area and sub-area of its primary code.
+
+A result belongs to one entry, the one whose subject it is; other entries cite it
 by its label instead of stating it again. Before adding a definition or theorem,
-search the whole encyclopaedia for it (`grep -rn "label{" latex/entries`). To add
-a part, add it to `layout.PARTS` and `latex/modernmath.tex`, create its folders,
-and give it the next free block.
+search the whole encyclopaedia for it (`grep -rn "label{" latex/entries`).
+
+**Where proofs go.** A proof comes straight after its statement, in the same entry,
+in both versions. The one exception is a Proofs entry, which reproduces a preprint:
+there a proof stays where the preprint puts it (the proof of a main result stated in
+the introduction comes after the lemmas it uses), with `\proves{label}`, and so
+does a proof that one Proofs entry gives of another's statement. A result of an
+entry for readers whose argument is in a Proofs entry is proved under its statement
+by a short proof that cites the results of the Proofs entry ("This is
+Theorem~\ref{...}"), with those results in its `\uses`. Both sites show every proof
+folded under its statement: they move the proofs placed elsewhere there, leaving a
+note at the old place, and show, inside a proof on a page for readers, the
+statements of the Proofs entries in its `\uses` with their proofs (see "MyST
+version" below). Do not copy a proof by hand.
 
 ## Rules for content
 
@@ -67,9 +107,10 @@ and give it the next free block.
    claim, do not add it; write it in an issue instead.
 2. **Bibliography.** Add a BibTeX entry only after checking it against the
    publisher, MathSciNet, zbMATH or arXiv. Give a DOI only if you confirmed it.
-   Put it in the part's `references/<part>.bib`, or in `references/shared.bib`
-   when another part cites the same work; a key is defined in one file only.
-   A work a part needs but whose full text cannot be read through the Zotero
+   Put it in `references/shared.bib` when entries of several of the former parts
+   cite it, and otherwise in the `.bib` file of the former part whose entries cite
+   it (a new subject: `references/shared.bib`); a key is defined in one file only.
+   A work an entry needs but whose full text cannot be read through the Zotero
    connector (no file, a DjVu file, a PDF that Zotero has not indexed, or an
    incomplete scan) goes in `ledger/modernmath.bib`, the single ledger of
    missing sources (biblatex, with its status in `keywords` and the Zotero
@@ -78,12 +119,65 @@ and give it the next free block.
 3. **Keep the two versions in sync** while both exist: the same entry, the same
    statements, the same wording.
 4. Language: British English ("neighbourhood", "colouring", "encyclopaedia").
-5. Conventions are fixed in the introduction of each part. In topological
-   dynamics: topological groups and compact spaces are Hausdorff; actions are
-   left actions; uniformities as in the definition of right uniformly continuous
-   functions (`def:ruc` / `def-ruc`).
-6. Seed entries were drafted with AI assistance and are marked as not yet
-   reviewed in the introduction of their part. Keep that note accurate.
+5. Conventions are fixed in the introduction of each area, for the entries they
+   concern; an entry that departs from them says so. In topological dynamics:
+   topological groups and compact spaces are Hausdorff; actions are left actions;
+   uniformities as in the definition of right uniformly continuous functions
+   (`def:ruc` / `def-ruc`).
+6. The editor of ModernMath is LogicArtificialis. Never call Martino Lupini
+   "the editor": name him as the entry's attributions do (Lupini, or
+   LogicArtificialis for the preprints whose results are credited to it).
+   The introductions of the areas carry no status notes on the entries.
+7. **Write every entry so that it can become a roadmap for Tau Ceti** (LEAN-PLAN.md,
+   "Exporting to Tau Ceti as roadmaps"): each statement unambiguous, with its
+   hypotheses stated; no gaps, so every statement's `\uses` lists everything it
+   rests on; a definition with its basic theory; the notions of Mathlib and Tau Ceti
+   named as they name them; conventions fixed in the area's introduction; the text
+   timeless and definite (what holds, never "optional" or "later", no account of how
+   it was revised). This is the standard for the entries already written as well as
+   for new ones: `python3 latex/tools/roadmap_ready.py` reports, entry by entry, what
+   can be checked mechanically (references missing from `\uses`, statements that lean
+   on text outside them, results with no proof and no source, definitions that no
+   result uses, statements that depend on themselves through `\uses`: a roadmap is
+   built in layers, so the dependencies have no cycles, and a proof never lists its
+   own statement). In a Proofs entry the reproduced text is amended where this rule
+   requires it, and the entry's introduction lists the amendments: a source the
+   preprint names in its text goes into the statement's header, an argument it gives
+   in its text becomes the proof, a deduction it leaves out is written as a proof that
+   begins "(Added for the encyclopaedia.)", and a statement that leans on the text
+   around it states its hypotheses, uses a definition, or names the place that fixes
+   its notation ("With the notation of Section~\ref{...}"); a reference that only
+   points to another statement says so ("compare", "see also"); and a statement that
+   bundles a result with a consequence of later results, so that it depends on itself
+   through them, is split in two. Apart from these
+   amendments and the editorial changes each introduction names (spelling, macros,
+   labels), the reproduced text is kept as it is. The export keeps the tree of
+   ModernMath: the MSC2020 codes, not Tau Ceti's list of roadmaps, decide where an
+   entry lies.
+
+## The tree of ModernMath (`msc/`)
+
+ModernMath is organised as a tree: its root (rank 0) is the home page, and the
+nodes of ranks 1, 2 and 3 are the classes of MSC2020, the Mathematics Subject
+Classification: areas (`46-XX`), sub-areas (`46Bxx`) and subjects (`46B20`). The
+cross-references of MSC2020 ("[See also ...]", "{For ..., see ...}") are the edges
+of a second graph, the cross-reference graph: the tree with these edges added.
+`msc/MSC_2020.csv` is the official file, kept byte for byte; never edit it. Its
+letters lost to the Latin-1 encoding are restored in `msc/encoding-fixes.tsv`.
+The entries are the nodes of rank 4: **every entry has a line in
+`msc/entries.tsv`**, with the MSC2020 subject it is placed under (primary) and its
+other subjects (secondary); the build fails on a new entry without one, so add it
+with the entry. Choose the codes as for a paper, from the official list; the
+primary code decides the folder of the entry's area and the strand of its sub-area
+(see "Areas and parallel work").
+`python3 msc/tools/msc.py build` writes the database (SQLite and JSON), and the
+workflow runs `msc/tools/pages.py`, which writes a page for every class at
+/msc/<code>/ (its children, its cross-references) and the interactive tree and
+cross-reference graph at /msc/. The root's page is the home page, which lists the
+areas (`% areas-of-modernmath` in `myst/index.md`), and an entry's page is the entry
+itself: the build writes its place in the tree under its title, on both sites, so
+do not write it in the sources. See `msc/README.md`, which also
+gives the licence of MSC2020 (CC BY-NC-SA 4.0).
 
 ## Flags of the results
 
@@ -104,25 +198,36 @@ by `latex/tools/status.py`; keep them true by keeping the sources exact:
 4. Where the works cited do not decide a result's flag, the editor sets it, with
    the reason, in `references/status.yaml`.
 
-Run `python3 latex/tools/status.py` to see the counts by part and the results
+Run `python3 latex/tools/status.py` to see the counts by area and the results
 with no source, hence no flag.
 
 ## Formalisations (`formal/`)
 
 Statements can be linked to the declarations that formalise them in Mathlib (or
-another Lean library), in `formal/links/<part>.yaml`; the site shows the links,
+another Lean library), in `formal/links/<area>.yaml`; the site shows the links,
 reproduces the declarations with credit and marks formalised statements in the
 proof trees. `formal/README.md` explains the files and the steps. The rules for
 content apply: link a declaration only after reading it, at the pinned commit,
 against the statement, and say in the link's note how the two differ. Links
-belong to their statement's part. Run `python3 formal/tools/check.py` after
-changing them.
+belong to the area of their statement's entry. Run `python3 formal/tools/check.py` after
+changing them. Link to Mathlib when it formalises the statement, and otherwise to
+Tau Ceti (`source: tauceti`), a library downstream of Mathlib written by AI
+contributors under human-directed roadmaps; ModernMath's Lean code imports in the
+same order (formal/README.md, "Mathlib first, then Tau Ceti"). Both sites show the
+full code of each linked declaration, read by `formal/tools/locate.py` from a
+checkout of the library at the pinned commit, with its credit; run it again after
+changing links. LEAN-PLAN.md plans the next step:
+Lean code for every definition, and Lean code and certificates for every result, in
+ModernMath's own Lean library. That code is released under the Apache License 2.0,
+Mathlib's licence (`formal/lean/LICENSE`), and is written to Mathlib's standards
+(its file header, naming conventions, style and documentation guidelines) so that
+it can be submitted to Mathlib.
 
 ## LaTeX version (`latex/`)
 
-* One file per entry in `latex/entries/<part>/`, input in order from the part's
+* One file per entry in `latex/entries/<area>/`, input in order from the area's
   `part.tex`; `latex/modernmath.tex` inputs the front matter
-  (`entries/00-modernmath.tex`) and the parts.
+  (`entries/00-modernmath.tex`) and the areas, in the order of MSC2020.
 * Every section and statement has a `\label`. Prefixes: `sec:`, `def:`,
   `thm:`, `prop:`, `cor:`, `lem:`, `rem:`, `ex:` (and `fig:` for figures),
   followed by a descriptive
@@ -147,9 +252,11 @@ changing them.
   (add with `\newtheorem` if needed), `remark`, `example`, `proof`.
 * **Permanent tags** (`latex/tags`). Each label gets a four-character tag such
   as `000I`, assigned automatically by `latex/tools/tags.py assign` (run by
-  `build.sh`). The first character is the block of the label's part (`2…` for
-  Polish groups); topological dynamics keeps its tags from before the merge, and
-  `legacy/<part>.tsv` records the old tags of the other parts. The file is **append-only**: never edit, reorder, reuse or
+  `build.sh`). The first character of a new tag is the block of the label's area
+  (`H…` for Functional analysis); tags assigned before 2 December 2026 begin with
+  the block of the former part (`2…` for Polish groups) and keep it when their
+  item moves. Topological dynamics keeps its tags from before the merge, and
+  `legacy/<part>.tsv` records the old tags of the other former wikis. The file is **append-only**: never edit, reorder, reuse or
   delete a line, even if a statement is moved, renumbered, reworded or
   removed. Commit the updated `tags` file together with the new labels.
 * **One `\label` per item.** plasTeX keeps only the last label of an item, so a
@@ -160,10 +267,12 @@ changing them.
 
 ## MyST version (`myst/`)
 
-* One Markdown file per entry in `myst/<part>/`, with the same file name as its
-  LaTeX twin; the part's introduction is `myst/<part>/index.md`. Each part is a
-  folder of the site: modernmath.com/<part>/<entry> (the number in front of the
-  file name is dropped).
+* One Markdown file per entry in `myst/<area>/`, with the same file name as its
+  LaTeX twin; the area's introduction is `myst/<area>/index.md`. Each area is a
+  folder of the site: modernmath.com/<area>/<entry>, where mystmd drops the
+  numbers in front of the folder and file names (modernmath.com/functional-analysis/uniform-convexity/).
+  Renaming a file changes its address: add the old address to
+  `legacy/moved-pages.tsv`, so that it forwards to the new one.
 * Statements are `:::{prf:theorem} Title` blocks (also `prf:definition`,
   `prf:proposition`, `prf:corollary`, `prf:lemma`, `prf:remark`,
   `prf:example`, `prf:proof`) with a `:label:` line. Labels use the LaTeX label
@@ -182,22 +291,35 @@ changing them.
   same step labels every proof `proof-<label>` (from its LaTeX twin: the proofs
   of an entry come in the same order in both versions) and adds after every
   statement a short block of links, from the `\uses` lists: what the statement
-  and its proof use, what uses it, where its proof is when that is in another
-  entry, its tag and its proof tree. On the LaTeX site `postprocess.py` adds
-  the same block. Its style is in `myst/encyclopaedia.css`.
-* In the Proofs entries, a proof that comes straight after its statement is
-  folded (click "Proof" to open it), while the proofs placed elsewhere, such as
-  those of an entry's main results, stay open. Each Proofs entry opens with the
-  statements of other entries that it proves, with links to their proofs and
-  proof trees, and with its roadmap: its subsections in order, with an arrow
-  from one subsection to each subsection that uses one of its results
+  and its proof use, what uses it, its tag and its proof tree. On the LaTeX site
+  `postprocess.py` adds the same block. Its style is in `myst/encyclopaedia.css`.
+* Every proof is shown folded under its statement, on both sites and on every
+  page (click "Proof" to open it; the LaTeX site also has a button that opens all
+  the proofs of a page). The PDF shows the proofs where the sources put them.
+  * A proof that the sources give away from its statement (in a Proofs entry,
+    the proof of a main result after its lemmas, or a proof of another Proofs
+    entry's statement) is moved under its statement, and a note "The proof of
+    Theorem N is shown under its statement" stays where it was
+    (`relocated()` in `latex/tools/site_map.py`).
+  * A proof on a page for readers (an entry outside the Proofs strand) shows,
+    inside it, each statement of a Proofs entry in its `\uses` (definitions
+    apart), with that statement's number, a link to it and its proofs, so that the
+    full argument is on the page of the statement (`cited_from_proofs()`). The
+    copies drop the labels of their equations, so references still lead to the
+    originals.
+* The Proofs entries are labelled as proofs sections on both sites: a chip
+  "Proofs section" under the title, with the sections whose results rest on the
+  entry, and on the LaTeX site a mark in the table of contents
+  (`PROOFS_LABEL` and `proofs_label_targets()` in `latex/tools/site_map.py`).
+  Each Proofs entry opens with its roadmap: its subsections in order, with an
+  arrow from one subsection to each subsection that uses one of its results
   (`myst/widgets/entry-roadmap.mjs`, from `roadmap()` in
   `latex/tools/site_map.py`). A result stated in one subsection and proved in
   another, such as a main result, counts as part of the subsection of its proof.
-  All of this is added at build time from the LaTeX sources, by
-  `myst/tools/site_map.py` and `postprocess.py`: do not add `:class: dropdown`
-  or such lists by hand. Give every subsection of a Proofs entry a `\label`, so
-  that the roadmap can link to it.
+* All of this is added at build time from the LaTeX sources, by
+  `myst/tools/site_map.py` and `postprocess.py`: do not add `:class: dropdown`,
+  copies of proofs or such lists by hand. Give every subsection of a Proofs entry
+  a `\label`, so that the roadmap can link to it.
 * Write maths in titles and in the `.bib` files as TeX, as everywhere else.
   mystmd shows page titles and bibliography entries as plain text, so the same
   step writes the maths in MyST page titles in Unicode ("S∞") and has the build
@@ -206,12 +328,13 @@ changing them.
   put Unicode maths in the `.bib` files themselves: pdflatex rejects characters
   such as 𝕊 or ∞.
 * The front page of both versions shows the map of ModernMath, drawn by
-  `myst/widgets/encyclopaedia-map.mjs`: the entries by strand, and for each
-  strand a map of its results. Its data come from the LaTeX sources through
-  `latex/tools/site_map.py`; each part's `part.tex` names the first entry of each
-  of its strands in a `% strand:` line, and a new entry joins the strand of the
-  entry before it. A strand whose title starts with "Proofs" holds the proofs of
-  its part. In
+  `myst/widgets/encyclopaedia-map.mjs`: the areas, the entries of each by
+  sub-area, and for each sub-area a map of its results. Its data come from the
+  LaTeX sources through `latex/tools/site_map.py`; each area's `part.tex` names the
+  first entry of each of its strands, one per sub-area, in a `% strand:` line, and
+  an entry belongs to the strand of the entry before it. The entries of proofs of
+  an area form a strand of their own, whose title starts with "Proofs", after the
+  entries whose results they prove. In
   `myst/index.md` the line `% map-of-the-encyclopaedia` marks where the map
   goes; on the LaTeX site `postprocess.py` puts it under the title.
 * The same files build with two engines:
@@ -219,16 +342,17 @@ changing them.
     `cd myst && ./build.sh` → `_site/myst/index.html`.
   * mystmd (newer engine, Jupyter Book 2, configured in `myst/myst.yml`):
     `cd myst && myst start` for a live preview, `myst build --html` for a
-    static site in `myst/_build/html`. Both pick up the files of each part whose
+    static site in `myst/_build/html`. Both pick up the files of each area whose
     names start with a digit (the `pattern:` lines of `toc:` in `myst.yml`, and a
-    `:glob:` toctree in each part's `index.md`), so a new entry needs no change
-    there. mystmd warns about the toctree directives; that warning is expected
+    `:glob:` toctree in each area's `index.md`), so a new entry needs no change
+    there; at build time `myst/tools/site_map.py` replaces the patterns by the
+    entries grouped by sub-area, in the order of `part.tex`. mystmd warns about the toctree directives; that warning is expected
     while both engines are used.
 
 ## Figures (both versions)
 
 * Figures are SVG files in `figures/`, shared by both versions and drawn by
-  one script per part, `figures/make_<part>.py` (standard library only; run it
+  one script per former part, `figures/make_<part>.py` (standard library only; run it
   and commit the SVGs it writes; a figure's name is unique in the encyclopaedia). Edit the
   script, not the SVGs. Each SVG has a `<title>`, used as the alt text on both
   sites.
@@ -249,7 +373,8 @@ changing them.
   `myst/widgets/NAME.mjs` (an anywidget module that needs no data): both builds
   put it under the figure. The figure must make sense without it, as in the PDF.
 * The Proofs entries reproduce preprints. A figure there is a supplement placed
-  after the proof it illustrates, never a change to the reproduced text, and
+  after the proof it illustrates, never a change to the reproduced text (rule 7
+  says which changes are made), and
   its caption ends with "(Illustration added for the encyclopaedia.)".
 * Figures follow the rules for content: they show what the text says, with its
   notation, and add no claims of their own.
@@ -262,14 +387,11 @@ changing them.
   "Meaning guides" emblem stand side by side, without captions, at the end of
   the front page (MyST: a `list-table` with class `la-emblems`; LaTeX:
   `\emblem{file}{alt}`, whose alt text `postprocess.py` puts on the web page).
-* The funding block at the end of the front page shows the DAT logo
-  (`images/funding/dat-logo.svg`, and `dat-logo.png` drawn from it for LaTeX)
-  and the ERC + EU logo for Horizon Europe projects
-  (`images/funding/erc-eu-logo.png`, the file `LOGO_ERC-FLAG_EU.png` from
-  <https://erc.europa.eu/support/logos>, unchanged), followed by the funding
-  statement in the wording the ERC gives at
-  <https://erc.europa.eu/manage-your-project/communicate-your-research>. Keep
-  the two logos together and the statement word for word.
+* The funding block at the end of the front page is one sentence: "This work
+  is supported by ERC grant DAT (Definable Algebraic Topology), 101077154."
+  The editor removed the DAT logo, the ERC and EU logos and the ERC's standard
+  disclaimer from the site on 30 November 2026; do not add them again without
+  the editor's decision.
 
 ## Workflow
 
@@ -283,8 +405,9 @@ changing them.
   the same point, then restores the MyST files, so the Sphinx check sees them
   as they are in the repository.
 * **Every push to `main` is published** at <https://modernmath.com> (mystmd build
-  at the root, each part at `/<part>/`, LaTeX build at `/latex/`, proof tree at
-  `/proof-tree/`). Until the switch-over in MERGE-PLAN.md, work on the branch
+  at the root, each area at `/<area>/`, LaTeX build at `/latex/`, proof tree at
+  `/proof-tree/`, dependency graphs and Obsidian vaults at `/depgraph/`, the atlas at
+  `/atlas/`). Until the switch-over in MERGE-PLAN.md, work on the branch
   `modernmath` or on branches made from it. Work on a branch and
   open a pull request; the build workflow in `.github/workflows/build.yml` must
   pass before merging.
@@ -293,4 +416,22 @@ changing them.
   the proofs of an entry are not in the LaTeX order (`myst/tools/site_map.py`);
   or if raw TeX shows anywhere on the built site, such as maths in a MyST page
   title or a stray `\label` in a MyST file (`latex/tools/check_site.py`).
+* The dependency graph of each area (`/depgraph/<area>/`) is written by
+  `latex/tools/depgraph.py` from the same `\uses` lists as the proof trees, with the
+  links implied by others removed; the same step zips the Obsidian vaults of
+  `tools/obsidian/make_vaults.py` for download. At build time, too, the link to the
+  graph goes under the title of each area's introduction, and the graph of each entry
+  is folded under the head of its page, in both versions; the links block of each
+  statement links to its place in the graph (`#s=<label>`), and the menus of both
+  sites link to `/depgraph/`. Nothing in them is edited by hand.
+* The atlas (`/atlas/`) is written by `latex/tools/atlas.py` from the same data: the
+  `\uses` lists, the flags, the formal links and, when they are there, the ledger
+  (`formal/ledger.json`) and the certificates. Each statement lies farther from the
+  centre the more of what it rests on remains to be formalised (the docstring of
+  `atlas.py` gives the formula; no distance is set by hand), each area in a sector in
+  the order of MSC2020 and each entry on a ray. The data are also published as
+  `/atlas/atlas.json`. The links block of each statement, the place of each entry in
+  the tree, the pages of the classes of MSC2020 that hold entries, the dependency
+  graphs and the notes of the Obsidian vaults link to their place in the atlas
+  (`#s=<label>`, `#entry=<source file>`, `#msc=<code>`, `#area=<area>`).
 * Do not commit build output (`_site/`, `*.aux`, `modernmath.pdf`, ...).

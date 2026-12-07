@@ -1,0 +1,13 @@
+# Formalisations of statements of the area Order, lattices, ordered algebraic structures (06-XX)
+# (see formal/README.md).
+
+thm:hahn:
+  - decl: hahnEmbedding_isOrderedAddMonoid
+    match: partial
+    note: >-
+      Mathlib embeds every linearly ordered abelian group, as an ordered group,
+      into the Hahn series with real coefficients indexed by its finite
+      Archimedean classes, compatibly with those classes. The theorem here also
+      says that the coefficients at γ can be taken in the rational span of the
+      rib R_γ.
+    checked: 2026-11-29

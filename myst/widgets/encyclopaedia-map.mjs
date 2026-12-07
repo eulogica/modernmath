@@ -169,8 +169,8 @@ export default {
     root.className = "em";
     root.innerHTML = `<style>${CSS}</style>
       <p class="em-intro"></p>
-      <div class="em-tabs top" role="group" aria-label="Parts"></div>
-      <div class="em-tabs sub" role="group" aria-label="Strands of the part"></div>
+      <div class="em-tabs top" role="group" aria-label="Areas"></div>
+      <div class="em-tabs sub" role="group" aria-label="Sub-areas of the area"></div>
       <div class="em-controls"></div>
       <div class="em-scroll" tabindex="0"></div>
       <p class="em-info" aria-live="polite"></p>
@@ -213,7 +213,7 @@ export default {
       b.addEventListener("click", go);
       parent.appendChild(b);
     }
-    tab(top, "all", "All parts", () => show({ kind: "parts" }));
+    tab(top, "all", "All areas", () => show({ kind: "parts" }));
     D.parts.forEach((p, i) => tab(top, "p" + i, p.title, () => show({ kind: "part", part: i })));
 
     const partOfView = v => (v.kind === "parts" ? null : v.kind === "part" ? v.part : D.strands[v.strand].part);
@@ -271,8 +271,8 @@ export default {
     }
 
     const HINT = {
-      parts: "Hover over or focus a part to see the parts it rests on (blue) and those that rest on it (red). Click the name of a part to see its entries, or the name of a strand to see its results.",
-      part: "Hover over or focus an entry to see the entries it rests on (blue) and those that rest on it (red). Click to open it; click a strand's name to see its results.",
+      parts: "Hover over or focus an area to see the areas it rests on (blue) and those that rest on it (red). Click the name of an area to see its entries, or the name of a sub-area to see its results.",
+      part: "Hover over or focus an entry to see the entries it rests on (blue) and those that rest on it (red). Click to open it; click a sub-area's name to see its results.",
       strand: "Hover over or focus a statement to see what it rests on (blue) and what uses it (red). Click to open it.",
     };
     function restore() { $(".em-info").innerHTML = HINT[view.kind]; }
@@ -310,7 +310,7 @@ export default {
 
     // ----- All parts: one card per part, with its strands and the parts it rests on.
     function parts() {
-      $(".em-intro").innerHTML = "The parts of the encyclopaedia, in order. A part rests on another when a statement or a proof in one of its entries uses a statement of the other.";
+      $(".em-intro").innerHTML = "The areas of the encyclopaedia, in the order of MSC2020. An area rests on another when a statement or a proof in one of its entries uses a statement of the other.";
       $(".em-controls").innerHTML = "";
       const grid = document.createElement("div");
       grid.className = "em-parts";
@@ -326,9 +326,9 @@ export default {
           `<p class="meta">${z.entries} entr${z.entries === 1 ? "y" : "ies"}, ${z.statements} statements` +
           (z.mains ? `, ${z.mains} main result${z.mains > 1 ? "s" : ""}` : "") + "</p>" +
           "<ul>" + p.strands.filter(s => !isProofs(s)).map(s => `<li><button type="button" data-go="s${s}">${esc(D.strands[s].title)}</button></li>`).join("") + "</ul>" +
-          `<p class="meta">${restsOn.has(i) ? `Rests on ${partNames(restsOn.get(i))}.` : "Rests on no other part."} ` +
-          `${usedBy.has(i) ? `Used by ${partNames(usedBy.get(i))}.` : "No other part uses it."}</p>` +
-          (p.href ? `<p class="meta"><a href="${esc(p.href)}">Introduction to the part</a></p>` : "");
+          `<p class="meta">${restsOn.has(i) ? `Rests on ${partNames(restsOn.get(i))}.` : "Rests on no other area."} ` +
+          `${usedBy.has(i) ? `Used by ${partNames(usedBy.get(i))}.` : "No other area uses it."}</p>` +
+          (p.href ? `<p class="meta"><a href="${esc(p.href)}">Introduction to the area</a></p>` : "");
         grid.appendChild(card);
       });
       grid.addEventListener("click", ev => {
@@ -340,13 +340,13 @@ export default {
       $(".em-scroll").replaceChildren(grid);
       wire(grid, stringKeys(restsOn), stringKeys(usedBy), id => {
         const i = Number(id), z = sizes[i];
-        return `<b>${partName(i)}</b>: ${z.entries} entries in ${D.parts[i].strands.filter(s => !isProofs(s)).length} strands. ` +
-          (restsOn.has(i) ? `Rests on ${partNames(restsOn.get(i))}. ` : "Rests on no other part. ") +
-          (usedBy.has(i) ? `Used by ${partNames(usedBy.get(i))}.` : "No other part uses it.");
+        return `<b>${partName(i)}</b>: ${z.entries} entries in ${((k) => `${k} sub-area${k === 1 ? "" : "s"}`)(D.parts[i].strands.filter(s => !isProofs(s)).length)}. ` +
+          (restsOn.has(i) ? `Rests on ${partNames(restsOn.get(i))}. ` : "Rests on no other area. ") +
+          (usedBy.has(i) ? `Used by ${partNames(usedBy.get(i))}.` : "No other area uses it.");
       });
       legend("");
       textList(D.parts.map((p, i) => `<li><a href="${esc(p.href)}">${esc(p.title)}</a>` +
-        (restsOn.has(i) ? ` rests on ${partNames(restsOn.get(i))}.` : " rests on no other part.") + "</li>"));
+        (restsOn.has(i) ? ` rests on ${partNames(restsOn.get(i))}.` : " rests on no other area.") + "</li>"));
       restore();
     }
 
@@ -363,9 +363,9 @@ export default {
         else if (here.has(b)) add(outside, b, a);
         else if (here.has(a)) add(outsideUsers, a, b);
       }
-      $(".em-intro").innerHTML = `The entries of <b>${esc(P.title)}</b>, by strand. An arrow runs from an entry to each entry with a statement or proof that uses one of its statements. A coloured edge marks the entries with main results: theorems that no other statement uses.` +
-        (restsOn.has(pi) ? ` The entries of other parts are not drawn; this part rests on ${partNames(restsOn.get(pi))}.` : "") +
-        (P.href ? ` <a href="${esc(P.href)}">Introduction to the part</a>.` : "");
+      $(".em-intro").innerHTML = `The entries of <b>${esc(P.title)}</b>, by sub-area. An arrow runs from an entry to each entry with a statement or proof that uses one of its statements. A coloured edge marks the entries with main results: theorems that no other statement uses.` +
+        (restsOn.has(pi) ? ` The entries of other areas are not drawn; this area rests on ${partNames(restsOn.get(pi))}.` : "") +
+        (P.href ? ` <a href="${esc(P.href)}">Introduction to the area</a>.` : "");
       $(".em-controls").innerHTML = "";
       const laneW = 196, gap = 26, pad = 16, top = 56, vgap = 26;
       const W = pad * 2 + L * laneW + (L - 1) * gap + 40;  // room for the arrows that bulge out on the right
@@ -380,7 +380,7 @@ export default {
         laneBottom[k] = y + h;
       }
       const H = Math.max(...laneBottom) + pad + 4;
-      const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": `Map of the entries of ${P.title} by strand` });
+      const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": `Map of the entries of ${P.title} by sub-area` });
       svg.style.minWidth = Math.min(860, W) + "px";
       lanes.forEach((s, k) => {
         const x = pad + k * (laneW + gap);
@@ -448,8 +448,8 @@ export default {
     function strand(si) {
       const s = D.strands[si];
       $(".em-intro").innerHTML = `The results of the entries in <b>${esc(s.title)}</b>, in ${partName(s.part)}` +
-        (si + 1 < D.strands.length && shownWith(si + 1) === si ? ", with the main results stated in the part's Proofs entries" : "") +
-        ". An arrow runs from a statement to each statement that rests on it, directly or through statements not shown here; implied arrows are left out. Boxes with a dotted border are results from other strands that these rest on.";
+        (si + 1 < D.strands.length && shownWith(si + 1) === si ? ", with the main results stated in the area's entries of proofs" : "") +
+        ". An arrow runs from a statement to each statement that rests on it, directly or through statements not shown here; implied arrows are left out. Boxes with a dotted border are results from other sub-areas that these rest on.";
       $(".em-controls").innerHTML = `<label><input type="checkbox"${showDefs ? " checked" : ""}> Show definitions</label>`;
       $(".em-controls input").addEventListener("change", ev => { showDefs = ev.target.checked; strand(si); });
       const visible = n => showDefs || n.kind !== "Definition";
@@ -516,7 +516,7 @@ export default {
       if (stubs.size) {
         const y0 = Math.min(...bands.map(b => b[0])) - 8, y1 = Math.max(...bands.map(b => b[0] + b[1])) + 8;
         el("rect", { x: 0, y: y0, width: W, height: y1 - y0, class: "em-band" }, svg);
-        const t = el("text", { x: 8, y: y1 + 14, class: "em-row" }, svg); t.textContent = "From other strands";
+        const t = el("text", { x: 8, y: y1 + 14, class: "em-row" }, svg); t.textContent = "From other sub-areas";
       }
       for (const [a, b] of E) {
         const p = pos.get(a), q = pos.get(b);
@@ -551,7 +551,7 @@ export default {
       });
       legend('<span><i class="main"></i>Main result</span><span><i></i>Result</span>' +
         (showDefs ? '<span><i class="def"></i>Definition</span>' : "") +
-        '<span><i class="cited"></i>Quoted from the literature</span><span><i class="stub"></i>From another strand</span>' +
+        '<span><i class="cited"></i>Quoted from the literature</span><span><i class="stub"></i>From another sub-area</span>' +
         '<span><i class="flag certified"></i>Certified by a proof assistant</span><span><i class="flag published"></i>Published</span>' +
         '<span><i class="flag preprint"></i>Only in preprints</span>');
       textList([...inView].sort(byNum).map(id => {

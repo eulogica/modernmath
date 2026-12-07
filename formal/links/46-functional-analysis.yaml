@@ -1,0 +1,62 @@
+# Formalisations of statements of the area Functional analysis (46-XX)
+# (see formal/README.md).
+
+thm:hahn-banach:
+  - decl: exists_extension_norm_eq
+    match: same
+    note: >-
+      Over ℝ or ℂ (any field that is ℝ-like or ℂ-like), and for seminormed
+      spaces.
+    checked: 2026-11-29
+
+thm:uniform-boundedness:
+  - decl: banach_steinhaus
+    match: partial
+    note: >-
+      The principle itself, for families of continuous semilinear maps from a
+      complete seminormed space; the statement on the meagre set of points is
+      not part of the declaration.
+    checked: 2026-11-29
+
+thm:open-mapping:
+  - decl: [ContinuousLinearMap.isOpenMap, ContinuousLinearMap.exists_preimage_norm_le]
+    match: same
+    note: >-
+      For Banach spaces over any nontrivially normed field. isOpenMap gives
+      openness; exists_preimage_norm_le gives preimages of controlled norm,
+      which is the inclusion of balls.
+    checked: 2026-11-29
+
+thm:closed-graph:
+  - decl: LinearMap.continuous_of_isClosed_graph
+    match: same
+    note: >-
+      For linear maps between Banach spaces over any nontrivially normed field.
+    checked: 2026-11-29
+
+thm:banach-alaoglu:
+  - decl: WeakDual.isCompact_closedBall
+    match: general
+    note: >-
+      Every closed ball of the dual of a normed space, complete or not, over a
+      proper field such as ℝ or ℂ, is weak* compact.
+    checked: 2026-11-29
+
+thm:krein-milman:
+  - decl: closure_convexHull_extremePoints
+    match: same
+    note: >-
+      For compact convex subsets of a Hausdorff locally convex real
+      topological vector space, which covers the complex ones; the consequence
+      for the dual ball is not stated separately.
+    checked: 2026-11-29
+
+thm:commutative-gelfand-naimark:
+  - decl: gelfandStarTransform
+    match: partial
+    note: >-
+      The unital case: for a unital commutative C*-algebra A, the Gelfand
+      transform is a *-isomorphism of A onto C(characterSpace ℂ A), hence
+      isometric. The non-unital case, onto C_0 of the maximal ideal space, is
+      not part of the declaration.
+    checked: 2026-11-29

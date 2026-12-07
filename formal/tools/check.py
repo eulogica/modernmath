@@ -37,7 +37,7 @@ def main():
             count += 1
             where = f"formal/links/{l['part']}.yaml, {label}"
             if l["part"] not in parts:
-                problems.append(f"{where}: {l['part']} is not a part (latex/tools/layout.py)")
+                problems.append(f"{where}: {l['part']} is not an area (latex/tools/layout.py)")
             if l["source"] not in sources:
                 problems.append(f"{where}: unknown source {l['source']}")
                 continue
