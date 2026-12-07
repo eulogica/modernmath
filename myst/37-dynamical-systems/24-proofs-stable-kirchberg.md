@@ -10,7 +10,10 @@ point to their own proof pages where the cited statement is reproduced there.
 The preprint has not been refereed. Each result of [](#sec-operator-algebras) is proved under its statement there, from those of the preprint. Where the encyclopaedia requires a reference that only points to another
 statement to say so, the reproduced text is amended: here, the proof of
 {prf:ref}`thm-st-kernel-ea` points to {prf:ref}`rem-st-alternative-whirly`
-with “see also”.
+with “see also”, and the proof of {prf:ref}`lem-st-stable-u0-density` names
+Brown's theorem ({prf:ref}`thm-brown-stable-isomorphism`), on which the step it
+shares with the proof of {prf:ref}`thm-st-kernel-ea` rests, and points to that
+proof with “compare”.
 
 (sec-st-main-results)=
 ## Main results of the preprint
@@ -1259,8 +1262,9 @@ unitaries of the minimal unitisation.
 :::
 
 :::{prf:proof}
-As in the proof of {prf:ref}`thm-st-kernel-ea`, write
-$A\cong B\otimes\mathcal K$ with $B$ a unital Kirchberg algebra.
+Write $A\cong B\otimes\mathcal K$ with $B$ a unital Kirchberg algebra, by
+Brown's theorem ({prf:ref}`thm-brown-stable-isomorphism`); compare the proof of
+{prf:ref}`thm-st-kernel-ea`.
 The strict-density assertion of {prf:ref}`thm-st-multiplier-whirly`
 makes $U_0(1+A)=U_1(A)_0$ strictly dense in $U(M(A))$.
 Continuity of the adjoint map, {prf:ref}`lem-st-adjoint`, then gives
