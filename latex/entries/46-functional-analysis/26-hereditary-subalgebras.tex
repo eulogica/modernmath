@@ -84,7 +84,7 @@ Unitarily equivalent projections are equivalent, but not conversely in
 general. In C*-algebras, $p\precsim q$ and $q\precsim p$ do not imply $p\sim q$,
 for instance in the Cuntz algebras $\mathcal{O}_n$ with $n>2$
 \cite[II.3.3.3]{Blackadar2006}; in von Neumann algebras they do
-(Theorem~\ref{thm:vn-schroeder-bernstein}).
+(compare Theorem~\ref{thm:vn-schroeder-bernstein}).
 \end{definition}
 
 \begin{proposition}\label{prop:close-projections-unitary}
@@ -103,14 +103,19 @@ $(x^*x)^{-1/2}$, and $vpv^*=xpx^{-1}=q$ \cite[proof of II.3.3.4]{Blackadar2006}.
 \end{proof}
 
 \begin{definition}[Subequivalence of positive elements]\label{def:cuntz-subequivalence}
-\uses{def:mvn-equivalence, cor:positive-cone}
+\uses{cor:positive-cone}
 For positive elements $a$, $b$ of a C*-algebra $A$, write $b\precsim a$ if
 there is a sequence $(x_n)$ in $A$ with $x_n^*ax_n\to b$, and $a\approx b$ if
-$a\precsim b$ and $b\precsim a$. The relation $\precsim$ is transitive and
-reflexive, and for projections it coincides with subordination
-(Definition~\ref{def:mvn-equivalence}) \cite[II.3.4.3]{Blackadar2006}. For
-example $x^*ax\precsim a$ for every $x$, $x^*x\approx xx^*$, and $b\leq a$
-implies $b\precsim a$ \cite[II.3.4.5]{Blackadar2006}. Blackadar compares this
+$a\precsim b$ and $b\precsim a$. Blackadar compares this
 relation with the similar relations used by Cuntz and by R{\o}rdam
 \cite[II.3.4.8]{Blackadar2006}.
 \end{definition}
+
+\begin{proposition}\label{prop:cuntz-subequivalence}
+\uses{def:cuntz-subequivalence, def:mvn-equivalence}
+The relation $\precsim$ on the positive elements of a C*-algebra $A$ is
+transitive and reflexive, and for projections it coincides with subordination
+(Definition~\ref{def:mvn-equivalence}) \cite[II.3.4.3]{Blackadar2006}. For
+example $x^*ax\precsim a$ for every $x$, $x^*x\approx xx^*$, and $b\leq a$
+implies $b\precsim a$ \cite[II.3.4.5]{Blackadar2006}.
+\end{proposition}

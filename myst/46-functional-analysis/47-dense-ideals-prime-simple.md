@@ -76,7 +76,7 @@ A C*-algebra $A$ is prime if and only if for all nonzero $x,y\in A$ there is
 $z\in A$ with $xzy\neq0$ (II.5.4.5 of {cite}`Blackadar2006`). In particular, a
 C*-algebra of operators acting irreducibly on a Hilbert space is prime
 (II.5.4.6 of {cite}`Blackadar2006`), so every primitive ideal is prime
-({prf:ref}`prop-primitive-prime`).
+(compare {prf:ref}`prop-primitive-prime`).
 :::
 
 :::{prf:proof}

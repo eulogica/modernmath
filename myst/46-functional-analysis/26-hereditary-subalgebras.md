@@ -89,7 +89,7 @@ Unitarily equivalent projections are equivalent, but not conversely in
 general. In C*-algebras, $p\precsim q$ and $q\precsim p$ do not imply $p\sim q$,
 for instance in the Cuntz algebras $\mathcal{O}_n$ with $n>2$
 (II.3.3.3 of {cite}`Blackadar2006`); in von Neumann algebras they do
-({prf:ref}`thm-vn-schroeder-bernstein`).
+(compare {prf:ref}`thm-vn-schroeder-bernstein`).
 :::
 
 :::{prf:proposition}
@@ -114,11 +114,17 @@ $(x^*x)^{-1/2}$, and $vpv^*=xpx^{-1}=q$ (proof of II.3.3.4 of {cite}`Blackadar20
 
 For positive elements $a$, $b$ of a C*-algebra $A$, write $b\precsim a$ if
 there is a sequence $(x_n)$ in $A$ with $x_n^*ax_n\to b$, and $a\approx b$ if
-$a\precsim b$ and $b\precsim a$. The relation $\precsim$ is transitive and
-reflexive, and for projections it coincides with subordination
-({prf:ref}`def-mvn-equivalence`) (II.3.4.3 of {cite}`Blackadar2006`). For
-example $x^*ax\precsim a$ for every $x$, $x^*x\approx xx^*$, and $b\leq a$
-implies $b\precsim a$ (II.3.4.5 of {cite}`Blackadar2006`). Blackadar compares this
+$a\precsim b$ and $b\precsim a$. Blackadar compares this
 relation with the similar relations used by Cuntz and by Rørdam
 (II.3.4.8 of {cite}`Blackadar2006`).
+:::
+
+:::{prf:proposition}
+:label: prop-cuntz-subequivalence
+
+The relation $\precsim$ on the positive elements of a C*-algebra $A$ is
+transitive and reflexive, and for projections it coincides with subordination
+({prf:ref}`def-mvn-equivalence`) (II.3.4.3 of {cite}`Blackadar2006`). For
+example $x^*ax\precsim a$ for every $x$, $x^*x\approx xx^*$, and $b\leq a$
+implies $b\precsim a$ (II.3.4.5 of {cite}`Blackadar2006`).
 :::

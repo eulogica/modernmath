@@ -3534,3 +3534,4 @@ H22Z thm:amenable-crossed-product
 H230 ex:crossed-products
 H231 thm:takai-duality
 H232 thm:green-simplicity
+H233 prop:cuntz-subequivalence
