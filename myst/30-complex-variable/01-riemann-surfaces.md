@@ -67,7 +67,7 @@ not admit classification by countable structures
 (Theorem 6.1 of {cite}`HjorthKechris2000`). The proof applies Hjorth's theory of
 turbulence (Section 6 of {cite}`HjorthKechris2000`). In particular there is no
 reasonably definable assignment of countable subsets of $\mathbb{C}$ as complete
-invariants for complex manifolds of dimension two, in contrast with
-{prf:ref}`thm-riemann-countable-invariants`
+invariants for complex manifolds of dimension two, in contrast with Riemann
+surfaces (compare {prf:ref}`thm-riemann-countable-invariants`)
 (Theorem 1.4 of {cite}`HjorthKechris2000`).
 :::
