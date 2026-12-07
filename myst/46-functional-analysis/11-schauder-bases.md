@@ -92,8 +92,9 @@ constant at most $K+\varepsilon$ (Proposition 1.3.10 of {cite}`AlbiacKalton2006`
 The condition $\inf_n\|x_n\|>0$ may be weakened to the condition that $(x_n)$
 does not converge to $0$ in norm, since such a sequence has a subsequence
 bounded away from $0$; in particular the principle applies to every sequence
-converging weakly but not in norm to $0$ (Proposition 1.3.10 of {cite}`AlbiacKalton2006`; 4.3.19 of {cite}`Megginson1998`). Megginson attributes the principle to
-Bessaga and Pełczyński (1958) (4.3.19 of {cite}`Megginson1998`).
+converging weakly but not in norm to $0$ (Proposition 1.3.10 of {cite}`AlbiacKalton2006`; 4.3.19 of {cite}`Megginson1998`). Bessaga and Pełczyński proved, for real
+Banach spaces, that a subsequence of $(x_n)$ is a basic sequence equivalent to a block basic sequence of $(e_n)$
+(Theorem 3 of {cite}`BessagaPelczynski1958`).
 :::
 
 :::{prf:theorem} Existence of basic sequences
@@ -105,6 +106,19 @@ sequence $(x_n)$ with $\inf_n\|x_n\|>0$ has a basic subsequence with basis
 constant less than $1+\varepsilon$ (Theorem 1.4.4, Corollary 1.5.3 and
 Proposition 1.5.4 of {cite}`AlbiacKalton2006`).
 :::
+
+Banach stated without proof that every infinite-dimensional Banach space has an
+infinite-dimensional subspace with a basis. Bessaga and Pełczyński deduced
+this from their selection principle, by embedding a separable subspace in
+$C[0,1]$, which has a basis, and showed that every weakly null sequence $(x_n)$
+with $\inf_n\|x_n\|>0$ has a basic subsequence (introduction and
+Corollaries C.1 and C.3 of {cite}`BessagaPelczynski1958`). Pełczyński proves a more
+general selection, first proved by Bessaga in his thesis, with both proofs
+based on an idea of Mazur: if $G\subseteq Y^*$ is a norming set, that is,
+$\|y\|=\sup\{|g(y)|:g\in G,\ \|g\|=1\}$ for every $y\in Y$, and $(y_n)$ is a
+sequence in $Y$ with $0<\inf_n\|y_n\|\leq\sup_n\|y_n\|<\infty$ and
+$\lim_ng(y_n)=0$ for every $g\in G$, then a subsequence of $(y_n)$ is a basic
+sequence (introduction and Proposition of {cite}`Pelczynski1962`).
 
 :::{prf:definition} Approximation property
 :label: def-approximation-property

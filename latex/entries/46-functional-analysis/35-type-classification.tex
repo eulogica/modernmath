@@ -1,0 +1,112 @@
+\section{The type classification of von Neumann algebras}\label{sec:type-classification}
+
+Finiteness of projections, defined through Murray--von Neumann equivalence as
+finiteness of sets is defined through cardinality, divides every von Neumann
+algebra canonically into a direct sum of algebras of types I, II$_1$,
+II$_\infty$ and III; a factor has exactly one type. Murray and von Neumann
+found the types of factors as the possible ranges of a relative dimension
+function on projections \cite[Theorems~VII and~VIII]{MurrayvonNeumann1936};
+the decomposition of arbitrary von Neumann algebras follows by the comparison
+theorem (Theorem~\ref{thm:comparison-theorem}).
+
+\begin{definition}[Finite and abelian projections]\label{def:finite-projection}
+\uses{def:mvn-equivalence}
+A projection $p$ in a C*-algebra $A$ is \emph{abelian} if $pAp$ is
+commutative; \emph{finite} if $p\sim p'\leq p$ implies $p'=p$;
+\emph{infinite} if it is not finite; and \emph{properly infinite} if there
+are mutually orthogonal projections $p_1,p_2\leq p$ with $p\sim p_1$ and
+$p\sim p_2$. A unital C*-algebra is finite, infinite or properly infinite if its
+unit is \cite[III.1.3.1]{Blackadar2006}. Abelian projections are finite, and
+projections equivalent to, or subordinate to, finite (abelian) projections are
+finite (abelian); the finite projections of $B(H)$ are those of finite rank
+\cite[III.1.3.1]{Blackadar2006}.
+\end{definition}
+
+\begin{proposition}\label{prop:infinite-projections}
+\uses{def:finite-projection, thm:comparison-theorem, thm:vn-schroeder-bernstein}
+Let $p$ be a projection in a von Neumann algebra $M$.
+\begin{enumerate}
+\item $p$ is infinite if and only if it has a sequence of mutually orthogonal,
+  equivalent, nonzero subprojections; in a general C*-algebra only the
+  forward implication holds \cite[III.1.3.2]{Blackadar2006}.
+\item If $p$ is infinite, there is a central projection $z$ with $pz$ nonzero
+  and properly infinite \cite[III.1.3.4]{Blackadar2006}; $p$ is properly
+  infinite if and only if $pz$ is $0$ or infinite for every central projection
+  $z$, and then $p=p_1+p_2$ with $p_1\perp p_2$ and $p_1\sim p_2\sim p$
+  \cite[III.1.3.5]{Blackadar2006}.
+\item $p$ is finite if and only if, for subprojections $q$, $r$ of $p$,
+  $q\sim r$ implies $p-q\sim p-r$ \cite[III.1.3.8]{Blackadar2006}.
+\item If $p$ and $q$ are finite, so is $p\vee q$ \cite[III.1.3.9]{Blackadar2006}.
+\item If $p$ is abelian, every subprojection of $p$ has the form $pz$ with
+  $z$ central, and $p\precsim q$ for every projection $q$ with $z_p\leq z_q$
+  \cite[III.1.3.10]{Blackadar2006}.
+\end{enumerate}
+\end{proposition}
+
+\begin{definition}[Types]\label{def:vn-types}
+\uses{def:finite-projection, def:central-support}
+A projection $p$ in a von Neumann algebra $M$ is \emph{semifinite} if every
+nonzero subprojection of $p$ contains a nonzero finite subprojection,
+\emph{purely infinite} if it contains no nonzero finite subprojection,
+\emph{continuous} if it contains no nonzero abelian subprojection, and
+\emph{discrete} if every nonzero subprojection contains a nonzero abelian
+subprojection; $M$ has one of these properties if its unit has it
+\cite[III.1.4.2 and~III.1.4.4]{Blackadar2006}. A von Neumann algebra is of
+\emph{type~I} if it is discrete, of \emph{type~II} if it is continuous and
+semifinite, more precisely of \emph{type~II$_1$} if it is moreover finite and
+of \emph{type~II$_\infty$} if it is moreover properly infinite, and of
+\emph{type~III} if it is purely infinite \cite[III.1.4.7]{Blackadar2006},
+\cite[I.8.4]{Dixmier1981}. For a cardinal $n$, finite or infinite, a type~I
+von Neumann algebra is of \emph{type~I$_n$} if its unit is the sum of $n$
+equivalent abelian projections \cite[III.1.5.12]{Blackadar2006}. A von Neumann algebra and its commutant have the
+same type \cite[I.8.4]{Dixmier1981}.
+\end{definition}
+
+\begin{theorem}[Type decomposition]\label{thm:type-decomposition}
+\uses{def:vn-types, prop:infinite-projections, thm:comparison-theorem, prop:vn-ideals}
+Every von Neumann algebra $M$ has a unique decomposition
+\[
+M=Mz_{\mathrm{I}}\oplus Mz_{\mathrm{II}_1}\oplus Mz_{\mathrm{II}_\infty}\oplus Mz_{\mathrm{III}}
+\]
+by mutually orthogonal central projections with sum $1$, in which
+$Mz_{\mathrm{I}}$ is of type~I, $Mz_{\mathrm{II}_1}$ of type~II$_1$,
+$Mz_{\mathrm{II}_\infty}$ of type~II$_\infty$ and $Mz_{\mathrm{III}}$ of
+type~III; some summands may be zero. Here $z_{\mathrm{I}}$ is the supremum of
+the abelian projections of $M$, $z_{\mathrm{I}}+z_{\mathrm{II}_1}+z_{\mathrm{II}_\infty}$
+is the supremum of its finite projections, and $M$ is similarly the direct sum
+of a finite and a properly infinite part
+\cite[III.1.4.1, III.1.4.3, III.1.4.5, III.1.4.6 and~III.1.4.7]{Blackadar2006}.
+In particular a factor is of exactly one of the types I, II$_1$, II$_\infty$
+and III \cite[III.1.4.7]{Blackadar2006}.
+\end{theorem}
+
+\begin{theorem}[Dimension function of a factor]\label{thm:dimension-function}
+\uses{thm:type-decomposition, cor:factor-comparability}
+Let $M$ be a countably decomposable factor. There is a function $d$ on the
+projections of $M$, unique up to a positive factor, with values in
+$[0,\infty]$, constant on equivalence classes, additive on orthogonal
+projections, and such that $p\precsim q$ if and only if $d(p)\leq d(q)$. Its
+range is, after normalisation,
+\begin{itemize}
+\item $\{0,1,\dots,n\}$ if $M$ is of type~I$_n$ with $n$ finite;
+\item $\{0,1,2,\dots,\infty\}$ if $M$ is of type~I$_\infty$;
+\item $[0,1]$ if $M$ is of type~II$_1$;
+\item $[0,\infty]$ if $M$ is of type~II$_\infty$;
+\item $\{0,\infty\}$ if $M$ is of type~III
+\end{itemize}
+\cite[III.1.7.2, III.1.7.7 and~III.1.7.9]{Blackadar2006}. For factors acting on
+separable Hilbert spaces, this is the classification of Murray and von
+Neumann, who proved the existence and uniqueness of the relative dimension
+function and found these five possible ranges
+\cite[Theorems~VII and~VIII]{MurrayvonNeumann1936}.
+\end{theorem}
+
+\begin{proposition}\label{prop:factor-ideals}
+\uses{thm:dimension-function, def:factor}
+A factor of type~I$_n$ with $n$ finite or of type~II$_1$, and a countably
+decomposable factor of
+type~III, are simple C*-algebras. A countably decomposable factor of
+type~I$_\infty$ or~II$_\infty$ has exactly one nontrivial norm-closed ideal,
+the closure of the set of elements of finite trace
+\cite[III.1.7.11]{Blackadar2006}.
+\end{proposition}
