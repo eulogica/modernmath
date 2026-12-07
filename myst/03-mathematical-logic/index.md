@@ -22,13 +22,29 @@ and [analytic and coanalytic sets](#sec-analytic), ranks sets by
 relations of Polish group actions, which include most of the equivalence
 relations that arise in classification problems: it collects
 [the results on Polish groups and their actions](#sec-groups-and-actions) on
-which these entries rely, and compares classification problems by
-[Borel reducibility](#sec-borel-reducibility), with
+which these entries rely, with the Baire category methods of
+[the Vaught transforms](#sec-vaught-transforms) and
+[finer Polish topologies](#sec-finer-topologies), and compares
+classification problems by
+[Borel reducibility](#sec-borel-reducibility) and
+[faithful reductions](#sec-faithful-reductions), with
 [the Silver and Glimm–Effros dichotomies](#sec-dichotomies),
-[countable Borel equivalence relations](#sec-countable-borel),
+[selectors and transversals](#sec-selectors),
+[countable Borel equivalence relations](#sec-countable-borel) and
+[amenability](#sec-amenable-relations),
 [the way the classes of Polish groups are reflected in their orbit equivalence relations](#sec-orbit-classes),
+[hypersmooth and Borel orbit equivalence relations](#sec-borel-orbit-relations),
+[equivalence relations](#sec-fsigma-pi03-relations) of the classes $F_\sigma$ and $\boldsymbol{\Pi}^0_3$,
+[analytic equivalence relations](#sec-analytic-relations),
 [classification by countable structures](#sec-countable-structures),
-[turbulence](#sec-turbulence) and
+[infinitary logic](#sec-infinitary-logic),
+[the Scott analysis](#sec-scott-analysis),
+[generic ergodicity](#sec-generic-ergodicity),
+[turbulence](#sec-turbulence) and its role in
+[classification](#sec-turbulence-classification), and the
+classification of [Polish metric spaces](#sec-polish-metric-spaces),
+of [homeomorphisms](#sec-homeomorphisms) and of
+[unitary representations](#sec-unitary-representations); it ends with
 [the benchmark equivalence relations](#sec-benchmarks). Its last entries
 introduce [Polish subgroups](#sec-polish-subgroups), determine
 [which Borel classes they can have](#sec-complexity-classes), and do the same
