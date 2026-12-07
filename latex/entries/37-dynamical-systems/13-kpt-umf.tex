@@ -42,7 +42,7 @@ nonempty, it is an $\mathrm{Aut}(\mathbf{F})$-flow.
 \end{definition}
 
 \begin{theorem}[Kechris--Pestov--Todorcevic \cite{KPT2005}]\label{thm:kpt-umf}
-\uses{def:admissible-orders, def:ramsey, thm:kpt, prop:coprecompact-ea}
+\uses{def:admissible-orders, def:ramsey, thm:kpt, prop:coprecompact-ea, def:order-expansion}
 Let $\mathcal{K}$ be a Fraïssé class with Fraïssé limit $\mathbf{F}$, and let
 $\mathcal{K}^*$ be a reasonable order expansion of $\mathcal{K}$ that is itself
 a Fraïssé order class.
@@ -58,6 +58,7 @@ a Fraïssé order class.
 \end{theorem}
 
 \begin{proof}[Proof of (3) from (1) and (2)]
+\uses{def:coprecompact}
 Let $G=\mathrm{Aut}(\mathbf{F})$ and let $H\leq G$ be the stabiliser of
 $\prec_0$, that is, the automorphism group of the Fraïssé limit of
 $\mathcal{K}^*$. It is a closed subgroup, and it is extremely amenable by
@@ -92,7 +93,7 @@ recovers Theorem~\ref{thm:glasner-weiss}.
 \end{example}
 
 \begin{example}[Computations of Kechris, Pestov and Todorcevic]\label{ex:kpt-computations}
-\uses{thm:kpt-umf}
+\uses{thm:kpt-umf, thm:kpt}
 The following universal minimal flows are computed in
 \cite[Section~8]{KPT2005} with Theorem~\ref{thm:kpt-umf}.
 \begin{enumerate}

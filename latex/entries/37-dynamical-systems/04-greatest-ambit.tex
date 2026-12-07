@@ -41,13 +41,14 @@ $(S(G),1)$ is a $G$-ambit.
 \end{definition}
 
 \begin{proposition}[Universal property]\label{prop:greatest-ambit}
-\uses{def:samuel}
+\uses{def:samuel, def:ambit}
 For every $G$-ambit $(X,x_0)$ there is a unique morphism of ambits
 $(S(G),1)\to(X,x_0)$. For this reason $S(G)$ is called the \emph{greatest
 ambit} of $G$.
 \end{proposition}
 
 \begin{proof}[Sketch]
+\uses{def:ruc}
 Continuity of the action and compactness of $X$ give, for every
 $f\in C(X)$ and $\varepsilon>0$, a neighbourhood $V$ of the identity with
 $|f(vx)-f(x)|<\varepsilon$ for all $x\in X$ and $v\in V$. Hence
