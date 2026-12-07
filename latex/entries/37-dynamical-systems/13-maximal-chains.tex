@@ -27,7 +27,7 @@ connected.
 \end{definition}
 
 \begin{proposition}\label{prop:maximal-chains}
-\uses{def:maximal-chain}
+\uses{def:maximal-chain, def:hyperspace}
 Let $X$ be a compact space.
 \begin{enumerate}
 \item Every maximal chain $c$ is a closed subset of $\mathrm{Exp}(X)$. It
@@ -92,6 +92,7 @@ $M(G)$.
 \end{corollary}
 
 \begin{proof}
+\uses{prop:maximal-chains}
 By Proposition~\ref{prop:maximal-chains}, $\Phi(M(G))$ is a $G$-flow. It
 contains a minimal subflow, and $M(G)$ maps onto it, which contradicts
 Theorem~\ref{thm:uspenskij-chains} if the action is $3$-transitive.
