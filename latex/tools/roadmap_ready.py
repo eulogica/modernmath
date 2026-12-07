@@ -12,8 +12,10 @@ left to the reader.
   * uses: a definition, result or example, or a proof, refers with \\ref to a
     statement that its \\uses does not list (for a proof, neither its own \\uses nor its
     statement's). A reference after "see also", "compare" or "cf." is a pointer, not a
-    use, and is left out, as the proof trees do for citations. Each finding needs a
-    decision: either
+    use, and is left out, as the proof trees do for citations. The heading of a proof
+    ("Proof of Theorems~\\ref{...} and~\\ref{...}") names what the proof proves: a
+    statement it names is a target of the proof, not a use, wherever the proof refers
+    to it. Each finding needs a decision: either
     the statement depends on the one it names, and \\uses should list it, or it only
     points to it (a contrast, a historical remark, an analogy), and the text should
     say so with "compare" or "see also".
@@ -98,8 +100,10 @@ def items(latex_dir):
                     refs.append(r.group(1).strip())
             if env == "proof":
                 pv = site_map.PROVES.search(body)
+                heading = site_map.optional_arg(text, m.end()) or ""
+                named = [x.strip() for x in REF.findall(heading)]
                 out.append(dict(file=stem, kind="proof", target=pv.group(1).strip() if pv else last,
-                                uses=uses, refs=refs, body=body))
+                                uses=uses, refs=refs, named=named, body=body))
                 continue
             title = site_map.optional_arg(text, m.end())
             labels = site_map.LABEL.findall(own)
@@ -138,9 +142,10 @@ def check(latex_dir):
         if i["kind"] == "proof":
             target = canon(i["target"] or "")
             listed = {canon(u) for u in i["uses"]} | {canon(u) for u in statements.get(target, {}).get("uses", [])}
+            named = {canon(n) for n in i["named"]}
             for r in dict.fromkeys(i["refs"]):
                 r = canon(r)
-                if r in st and r != target and r not in listed:
+                if r in st and r != target and r not in listed and r not in named:
                     add(stem, "uses", target, f"the proof refers to {r}, not in its \\uses")
             continue
         label = canon(i["label"]) if i["label"] else None
