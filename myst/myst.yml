@@ -63,6 +63,8 @@ site:
   nav:
     - title: Dependency graphs
       url: https://modernmath.com/depgraph/
+    - title: Atlas
+      url: https://modernmath.com/atlas/
     - title: Proof trees
       url: https://modernmath.com/proof-tree/
     - title: LaTeX version

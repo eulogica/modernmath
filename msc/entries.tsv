@@ -10,22 +10,37 @@ stem	primary	secondary	note
 03-mathematical-logic/04-borel-hierarchy	03E15	54H05	
 03-mathematical-logic/05-wadge	03E15	03E60 54H05	
 03-mathematical-logic/06-groups-and-actions	03E15	54H15 22F05	
-03-mathematical-logic/07-borel-reducibility	03E15	54H05	
-03-mathematical-logic/08-dichotomies	03E15		
-03-mathematical-logic/09-countable-borel	03E15	37A20	
-03-mathematical-logic/10-orbit-equivalence-relations	03E15	54H15 54H11	
-03-mathematical-logic/11-countable-structures	03E15	03C15	
-03-mathematical-logic/12-turbulence	03E15	54H15 54H11	
-03-mathematical-logic/13-benchmarks	03E15		
-03-mathematical-logic/14-polish-subgroups	03E15	22A05 54H05	
-03-mathematical-logic/15-complexity-classes	03E15	54H05 22A05	
-03-mathematical-logic/16-operator-ranges	03E15	47A05 46A04	ranges of operators; Fréchet subspaces
-03-mathematical-logic/17-proofs-polish-subgroups	03E15	22A05	
-03-mathematical-logic/18-proofs-complexity	03E15	54H05	
-03-mathematical-logic/19-proofs-coset-maps	03E15	22A05	
-03-mathematical-logic/20-proofs-existence	03E15		
-03-mathematical-logic/21-proofs-frechet-banach	03E15	47A05 46A04	
-03-mathematical-logic/22-proofs-operator-ranges	03E15	47A05	
+03-mathematical-logic/07-vaught-transforms	03E15	54E52 54H15	
+03-mathematical-logic/08-finer-topologies	03E15	54H05 54H15 91A44	
+03-mathematical-logic/09-borel-reducibility	03E15	54H05	
+03-mathematical-logic/10-faithful-reductions	03E15	54E52 54H05	
+03-mathematical-logic/11-dichotomies	03E15		
+03-mathematical-logic/12-selectors	03E15	54H05 28A05	
+03-mathematical-logic/13-countable-borel	03E15	37A20	
+03-mathematical-logic/14-amenable-relations	03E15	43A07 37A20	
+03-mathematical-logic/15-orbit-equivalence-relations	03E15	54H15 54H11	
+03-mathematical-logic/16-borel-orbit-relations	03E15	54H15 54H11	
+03-mathematical-logic/17-fsigma-pi03-relations	03E15	54H05 46B45	
+03-mathematical-logic/18-analytic-relations	03E15	54H05 22F10	
+03-mathematical-logic/19-countable-structures	03E15	03C15	
+03-mathematical-logic/20-infinitary-logic	03E15	03C75 03C15	
+03-mathematical-logic/21-scott-analysis	03E15	03C75 03C15	
+03-mathematical-logic/22-generic-ergodicity	03E15	54H15 54E52	
+03-mathematical-logic/23-turbulence	03E15	54H15 54H11	
+03-mathematical-logic/24-turbulence-classification	03E15	54H15 54H11	
+03-mathematical-logic/25-polish-metric-spaces	03E15	54E50 54E45	
+03-mathematical-logic/26-homeomorphisms	03E15	37E05 37E30	
+03-mathematical-logic/27-unitary-representations	03E15	22D10 20E05	
+03-mathematical-logic/28-benchmarks	03E15		
+03-mathematical-logic/29-polish-subgroups	03E15	22A05 54H05	
+03-mathematical-logic/30-complexity-classes	03E15	54H05 22A05	
+03-mathematical-logic/31-operator-ranges	03E15	47A05 46A04	ranges of operators; Fréchet subspaces
+03-mathematical-logic/32-proofs-polish-subgroups	03E15	22A05	
+03-mathematical-logic/33-proofs-complexity	03E15	54H05	
+03-mathematical-logic/34-proofs-coset-maps	03E15	22A05	
+03-mathematical-logic/35-proofs-existence	03E15		
+03-mathematical-logic/36-proofs-frechet-banach	03E15	47A05 46A04	
+03-mathematical-logic/37-proofs-operator-ranges	03E15	47A05	
 06-order/01-partially-ordered-groups	06F15	20F60	
 06-order/02-bi-orderable-groups	06F15	20F60	
 06-order/03-archimedean-groups	06F15	06F20	Hölder: Archimedean groups are abelian

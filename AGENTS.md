@@ -414,7 +414,8 @@ code into the second group by any other means (formal/README.md, "The ledger").
   as they are in the repository.
 * **Every push to `main` is published** at <https://modernmath.com> (mystmd build
   at the root, each area at `/<area>/`, LaTeX build at `/latex/`, proof tree at
-  `/proof-tree/`, dependency graphs and Obsidian vaults at `/depgraph/`). Until the switch-over in MERGE-PLAN.md, work on the branch
+  `/proof-tree/`, dependency graphs and Obsidian vaults at `/depgraph/`, the atlas at
+  `/atlas/`). Until the switch-over in MERGE-PLAN.md, work on the branch
   `modernmath` or on branches made from it. Work on a branch and
   open a pull request; the build workflow in `.github/workflows/build.yml` must
   pass before merging.
@@ -431,4 +432,14 @@ code into the second group by any other means (formal/README.md, "The ledger").
   is folded under the head of its page, in both versions; the links block of each
   statement links to its place in the graph (`#s=<label>`), and the menus of both
   sites link to `/depgraph/`. Nothing in them is edited by hand.
+* The atlas (`/atlas/`) is written by `latex/tools/atlas.py` from the same data: the
+  `\uses` lists, the flags, the formal links and, when they are there, the ledger
+  (`formal/ledger.json`) and the certificates. Each statement lies farther from the
+  centre the more of what it rests on remains to be formalised (the docstring of
+  `atlas.py` gives the formula; no distance is set by hand), each area in a sector in
+  the order of MSC2020 and each entry on a ray. The data are also published as
+  `/atlas/atlas.json`. The links block of each statement, the place of each entry in
+  the tree, the pages of the classes of MSC2020 that hold entries, the dependency
+  graphs and the notes of the Obsidian vaults link to their place in the atlas
+  (`#s=<label>`, `#entry=<source file>`, `#msc=<code>`, `#area=<area>`).
 * Do not commit build output (`_site/`, `*.aux`, `modernmath.pdf`, ...).

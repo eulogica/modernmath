@@ -296,7 +296,8 @@ td.n {{ text-align: right; }}
 <p>One page for each area of ModernMath: the statements of the area and what each rests on,
 read from the <code>uses</code> lists of the LaTeX sources and rebuilt on every change. Links
 implied by other links are removed, and a statement's own dependencies are told apart from
-those of its proof.{vault}</p>
+those of its proof.{vault} The <a href="../atlas/">atlas</a> draws the statements of every
+area on one map.</p>
 <table><tr><th>Area</th><th>Entries</th><th>Statements</th><th>Links</th><th>After reduction</th><th>Obsidian vault</th></tr>
 {rows}
 </table>

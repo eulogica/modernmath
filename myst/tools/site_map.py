@@ -68,6 +68,7 @@ sys.path.insert(0, str(ROOT / "formal" / "tools"))
 import formal  # noqa: E402  (formal/tools/formal.py)
 import status as result_status  # noqa: E402  (latex/tools/status.py)
 import depgraph  # noqa: E402  (latex/tools/depgraph.py)
+import atlas  # noqa: E402  (latex/tools/atlas.py)
 
 SITE = layout.SITE
 FORMAL = formal.Formal()
@@ -249,6 +250,7 @@ class Context:
         file = self.st.get(label, {}).get("file")
         if file and depgraph.has_graph(file):
             last.append(f"[Dependency graph]({depgraph.graph_url(file, label)})")
+            last.append(f"[Atlas]({atlas.atlas_url(label=label)})")
         if label in self.tags:
             tag = self.tags[label]
             last.append(f"[Tag {tag}]({SITE}/latex/tag/{tag}.html)")

@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlas of ModernMath</title>
+<meta name="description" content="Every statement of ModernMath on one map: what is formalised at the centre, and everything else farther out the more of what it rests on remains to be formalised.">
+<link rel="icon" href="../favicon.ico">
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<style>
+  :root { --ink:#24303b; --soft:#5f6a75; --rule:#d6dbe0; --bg:#fbfbfa; --panel:#ffffff;
+          --pub:#5a9a45; --pre:#c4661f; --cert:#2f7d1f; --def:#6c7f99; --rem:#9aa4ad;
+          --sun:#f3d27a; --sun-e:#d9a93a; --ring:#e3e6e9; --wedge:#f2f4f6; --wedge2:#eaedf0;
+          --hi:#2f63b8; --hi2:#c4661f; --fade:.13; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#dde3e8; --soft:#a6b0b9; --rule:#36404a; --bg:#161a1f; --panel:#1d2228;
+            --pub:#7cc06a; --pre:#f0a060; --cert:#9be08a; --def:#8ea2bf; --rem:#6e7882;
+            --sun:#6b5520; --sun-e:#c9a04a; --ring:#262c33; --wedge:#1b2026; --wedge2:#20262d;
+            --hi:#7fa8ea; --hi2:#f0a060; --fade:.16; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; display:flex; flex-direction:column; height:100vh; font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); }
+  a { color:var(--hi); }
+  header { padding:.7rem 1rem .4rem; border-bottom:1px solid var(--rule); }
+  h1 { font-size:1.15rem; margin:0 0 .15rem; font-weight:600; }
+  .sub { color:var(--soft); font-size:.86rem; }
+  .bar { display:flex; flex-wrap:wrap; gap:.4rem .9rem; align-items:center; padding:.5rem 1rem; border-bottom:1px solid var(--rule); }
+  label { color:var(--soft); cursor:pointer; white-space:nowrap; }
+  input[type=search] { font:inherit; padding:.2rem .45rem; border:1px solid var(--rule); border-radius:5px; background:var(--panel); color:var(--ink); width:19rem; max-width:100%; }
+  button.b { font:inherit; color:var(--ink); background:var(--panel); border:1px solid var(--rule); border-radius:5px; padding:.15rem .5rem; cursor:pointer; }
+  main { display:grid; grid-template-columns: 1fr 23rem; flex:1; min-height: 420px; }
+  #wrap { position:relative; overflow:hidden; }
+  svg#map { width:100%; height:100%; display:block; cursor:grab; user-select:none; touch-action:none; }
+  aside { border-left:1px solid var(--rule); background:var(--panel); overflow:auto; padding:.8rem 1rem 1.5rem; }
+  aside h2 { font-size:1.02rem; margin:.1rem 0 .3rem; }
+  aside h3 { font-size:.8rem; text-transform:uppercase; letter-spacing:.04em; color:var(--soft); margin:1rem 0 .3rem; }
+  aside ul { list-style:none; padding:0; margin:0; }
+  aside li { margin:.14rem 0; }
+  aside p { margin:.35rem 0; }
+  aside code { word-break: break-all; }
+  ul.rows li { display:flex; gap:.6rem; justify-content:space-between; align-items:baseline; }
+  aside a, aside button.lk { color:var(--hi); text-decoration:none; background:none; border:none; padding:0; font:inherit; cursor:pointer; text-align:left; }
+  aside a:hover, aside button.lk:hover { text-decoration:underline; }
+  .d { color:var(--soft); font-variant-numeric: tabular-nums; font-size:.85em; margin-left:.3rem; }
+  .pill { display:inline-block; font-size:.75rem; padding:.05rem .45rem; border-radius:999px; border:1px solid var(--rule); margin:0 .3rem .2rem 0; }
+  .legend { display:grid; grid-template-columns: auto 1fr; gap:.15rem .5rem; font-size:.84rem; color:var(--soft); margin:.3rem 0; align-items:center; }
+  .sw { display:inline-block; width:.75rem; height:.75rem; border-radius:50%; }
+  .sw.star { background:none; border:1.5px solid var(--ink); }
+  .note { color:var(--soft); font-size:.85rem; overflow-wrap:anywhere; }
+  .links a { margin-right:.7rem; white-space:nowrap; }
+  .zoom { position:absolute; right:.6rem; bottom:.6rem; display:flex; gap:.3rem; }
+  #tip { position:absolute; pointer-events:none; background:var(--panel); border:1px solid var(--rule); border-radius:6px; padding:.25rem .5rem; font-size:.82rem; max-width:22rem; box-shadow:0 2px 8px rgba(0,0,0,.12); display:none; }
+  /* The map */
+  .ring { fill:none; stroke:var(--ring); vector-effect:non-scaling-stroke; }
+  .wedge { fill:var(--wedge); stroke:none; cursor:pointer; }
+  .wedge.alt { fill:var(--wedge2); }
+  .bound { stroke:var(--rule); vector-effect:non-scaling-stroke; }
+  .sun { fill:var(--sun); stroke:var(--sun-e); stroke-width:1.5; vector-effect:non-scaling-stroke; cursor:pointer; }
+  .dot { cursor:pointer; stroke:var(--bg); stroke-width:.6; vector-effect:non-scaling-stroke; }
+  .dot.p { fill:var(--pub); } .dot.q { fill:var(--pre); } .dot.c { fill:var(--cert); stroke:var(--ink); stroke-width:1; }
+  .dot.D { fill:var(--def); } .dot.R, .dot.E { fill:var(--rem); } .dot.n { fill:var(--soft); }
+  .star { fill:var(--bg); fill-opacity:.55; stroke:var(--ink); stroke-width:1.3; vector-effect:non-scaling-stroke; cursor:pointer; }
+  .star.pf { stroke-dasharray:3 2; }
+  .link { fill:none; stroke-width:1.4; vector-effect:non-scaling-stroke; opacity:.8; }
+  .link.down { stroke:var(--hi); } .link.up { stroke:var(--hi2); }
+  text { fill:var(--ink); paint-order:stroke; stroke:var(--bg); stroke-width:3px; stroke-linejoin:round; }
+  text.area { font-weight:650; cursor:pointer; }
+  text.subl, text.ringl { fill:var(--soft); }
+  text.subl { cursor:pointer; }
+  text.entl { cursor:pointer; }
+  text.stl { fill:var(--ink); }
+  g#subls { display:none; }
+  svg.lod1 g#subls { display:inline; }
+  svg.sel .dot:not(.on), svg.sel .star:not(.on) { opacity:var(--fade); }
+  .dot.focus { stroke:var(--hi); stroke-width:2.5; }
+  .star.on.focus { stroke:var(--hi); stroke-width:2.5; }
+  .star.msc2 { stroke-dasharray:2 2; }
+  @media (max-width: 900px) { body { height:auto; display:block; } main { grid-template-columns: 1fr; height:auto; } #wrap { height:70vh; } aside { border-left:none; border-top:1px solid var(--rule); } }
+</style>
+</head>
+<body>
+<header>
+  <div class="sub"><a href="../">ModernMath</a> · <a href="../msc/">tree of MSC2020</a> · <a href="../depgraph/">dependency graphs</a> · <a href="../proof-tree/">proof trees</a> · <a href="atlas.json">data</a> (<a href="README.md">what it holds</a>)</div>
+  <h1>Atlas of ModernMath</h1>
+  <div class="sub" id="source"></div>
+</header>
+<div class="bar">
+  <input type="search" id="q" placeholder="Find a statement, an entry, an area or an MSC2020 code" aria-label="Find a statement, an entry, an area or an MSC2020 code">
+  <label><input type="checkbox" id="rems" checked> remarks and examples</label>
+  <label><input type="checkbox" id="closure"> everything the selection rests on</label>
+  <button class="b" id="home" type="button">Whole atlas</button>
+</div>
+<main>
+  <div id="wrap">
+    <svg id="map" role="img" aria-label="Atlas of ModernMath">
+      <g id="world">
+        <g id="bg"></g><g id="links"></g><g id="dots"></g><g id="stars"></g>
+        <g id="subls"></g><g id="entls"></g><g id="stls"></g><g id="areals"></g>
+      </g>
+    </svg>
+    <div id="tip"></div>
+    <div class="zoom"><button class="b" id="fit" type="button" title="Fit the selection">Fit</button><button class="b" id="zin" type="button" aria-label="Zoom in">+</button><button class="b" id="zout" type="button" aria-label="Zoom out">−</button></div>
+  </div>
+  <aside id="side" aria-live="polite"></aside>
+</main>
+<script>
+const DATA = %%DATA%%;
+const KNAME = {T:"Theorem", P:"Proposition", C:"Corollary", L:"Lemma", D:"Definition", R:"Remark", E:"Example", J:"Conjecture"};
+const KABBR = {T:"Thm", P:"Prop", C:"Cor", L:"Lem", D:"Def", R:"Rem", E:"Ex", J:"Conj"};
+const SIZE = {T:3.4, P:2.8, C:2.5, L:2.3, D:2.5, R:1.8, E:1.8, J:3.0};
+const FLAG = {p:"published", q:"only in preprints", c:"certified by a proof assistant"};
+const MATCH = {same:"formalised", general:"formalised in greater generality", partial:"partly formalised",
+               definition:"defined", statement:"stated without proof", related:"related declaration"};
+const GROUP = {1:"not yet reviewed by a person", 2:"reviewed by a person"};
+const ST = DATA.statements, EN = DATA.entries, AR = DATA.areas, SB = DATA.subs;
+const byLabel = new Map(ST.map((s, i) => [s.id, i]));
+const byStem = new Map(EN.map((e, i) => [e.stem, i]));
+const users = ST.map(() => []);
+ST.forEach((s, i) => s.u.forEach(j => users[j].push(i)));
+const members = EN.map(() => []);
+ST.forEach((s, i) => members[s.e].push(i));
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;"}[c]));
+const pt = (r, a) => [r * Math.sin(a * Math.PI / 180), -r * Math.cos(a * Math.PI / 180)];
+const R10 = DATA.rings[10], SUN = DATA.sun;
+const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+$("source").innerHTML = `${ST.length} statements in ${EN.length} entries and ${AR.length} areas, rebuilt with the sites from ` +
+  `the <code>\\uses</code> lists of the LaTeX sources and the formal links, at commit <code>${DATA.commit}</code>. ` +
+  `The farther from the centre, the more of what a statement rests on remains to be formalised.`;
+
+// ------------------------------------------------------------------ drawing
+const svg = d3.select("#map"), world = d3.select("#world");
+function wedge(r0, r1, a0, a1) {
+  const big = a1 - a0 > 180 ? 1 : 0;
+  const [x0, y0] = pt(r0, a0), [x1, y1] = pt(r1, a0), [x2, y2] = pt(r1, a1), [x3, y3] = pt(r0, a1);
+  return `M${x0},${y0}L${x1},${y1}A${r1},${r1} 0 ${big} 1 ${x2},${y2}L${x3},${y3}A${r0},${r0} 0 ${big} 0 ${x0},${y0}Z`;
+}
+const bg = d3.select("#bg");
+let alt = false, lastArea = -1;
+bg.selectAll("path.wedge").data(SB).join("path")
+  .attr("class", (s, i) => { if (s.area !== lastArea) { lastArea = s.area; alt = false; } else alt = !alt; return "wedge" + (alt ? " alt" : ""); })
+  .attr("d", s => wedge(SUN + 8, s.r, s.a0, s.a1))
+  .on("click", (ev, s) => { ev.stopPropagation(); go("msc=" + s.code); });
+bg.selectAll("circle.ring").data(DATA.rings.slice(1)).join("circle").attr("class", "ring").attr("r", r => r);
+bg.selectAll("line.bound").data(AR.flatMap(a => [a.a0, a.a1])).join("line").attr("class", "bound")
+  .each(function (a) { const [x0, y0] = pt(SUN + 8, a), [x1, y1] = pt(R10 + 40, a); d3.select(this).attr("x1", x0).attr("y1", y0).attr("x2", x1).attr("y2", y1); });
+bg.append("circle").attr("class", "sun").attr("r", SUN).on("click", ev => { ev.stopPropagation(); go("sun"); });
+const ringls = bg.selectAll("text.ringl").data([2, 4, 6, 8, 10]).join("text").attr("class", "ringl")
+  .attr("text-anchor", "start").text(d => d === 2 ? "distance 2" : d);
+const sunl = bg.append("text").attr("class", "ringl").attr("text-anchor", "middle").text("formalised");
+
+const dots = d3.select("#dots").selectAll("circle").data(ST).join("circle")
+  .attr("class", s => "dot " + (s.f || (s.k === "D" || s.k === "R" || s.k === "E" ? s.k : "n")))
+  .attr("cx", s => s.x).attr("cy", s => s.y)
+  .on("click", (ev, s) => { ev.stopPropagation(); go("s=" + s.id); })
+  .on("mouseover", (ev, s) => tip(ev, `<b>${KNAME[s.k]} ${esc(s.n)}</b>${s.t ? " " + esc(s.t) : ""}<br><span class="note">${esc(EN[s.e].t)} · distance ${s.d}</span>`))
+  .on("mouseout", untip);
+const stars = d3.select("#stars").selectAll("circle").data(EN).join("circle")
+  .attr("class", e => "star" + (e.p ? " pf" : "")).attr("cx", e => e.x).attr("cy", e => e.y)
+  .on("click", (ev, e) => { ev.stopPropagation(); go("entry=" + e.stem); })
+  .on("mouseover", (ev, e) => tip(ev, `<b>${esc(e.n)}. ${esc(e.t)}</b><br><span class="note">entry · ${e.c[3]} statements · distance ${e.d}</span>`))
+  .on("mouseout", untip);
+
+function side(x) { return x >= 0 ? "start" : "end"; }
+// An area's name, in lines of at most 22 characters, outside the rim of its sector.
+function wrap(t, n = 22) {
+  const out = [];
+  for (const w of t.split(" ")) { if (out.length && (out[out.length - 1] + " " + w).length <= n) out[out.length - 1] += " " + w; else out.push(w); }
+  return out;
+}
+const areals = d3.select("#areals").selectAll("text").data(AR).join("text").attr("class", "area")
+  .attr("text-anchor", a => { const m = (a.a0 + a.a1) / 2; return m < 12 || m > 348 || Math.abs(m - 180) < 12 ? "middle" : side(Math.sin(m * Math.PI / 180)); })
+  .each(function (a) { d3.select(this).append("title").text(`${a.code} ${a.title}`); }).on("click", (ev, a) => { ev.stopPropagation(); go("area=" + a.slug); });
+const subls = d3.select("#subls").selectAll("text").data(SB).join("text").attr("class", "subl")
+  .attr("text-anchor", s => side(Math.sin((s.a0 + s.a1) / 2 * Math.PI / 180)))
+  .text(s => s.code).on("click", (ev, s) => { ev.stopPropagation(); go("msc=" + s.code); });
+subls.append("title").text(s => `${s.code} ${s.title}`);
+const entls = d3.select("#entls").selectAll("text").data(EN).join("text").attr("class", "entl")
+  .attr("text-anchor", e => side(e.x)).text(e => e.t).on("click", (ev, e) => { ev.stopPropagation(); go("entry=" + e.stem); });
+const stls = d3.select("#stls");
+
+// ------------------------------------------------------------------ zoom
+let W = 1, H = 1, K0 = 1, K = 1;
+const zoom = d3.zoom().scaleExtent([0.05, 60]).on("zoom", ev => { world.attr("transform", ev.transform); K = ev.transform.k; schedule(); });
+svg.call(zoom).on("dblclick.zoom", null);
+svg.on("click", () => { if (state.view !== "overview") go(""); });
+let pending = false;
+function schedule() { if (!pending) { pending = true; requestAnimationFrame(() => { pending = false; scaleMarks(); }); } }
+function scaleMarks() {
+  const g = 1.15 / Math.sqrt(K);
+  dots.attr("r", s => SIZE[s.k] * g);
+  stars.attr("r", e => e.z * g);
+  const fs = px => px / K;
+  areals.attr("font-size", fs(14)).each(function (a) {
+    const m = (a.a0 + a.a1) / 2, [x, y] = pt(R10 + 14 / K, m), c = Math.cos(m * Math.PI / 180);
+    const spans = d3.select(this).selectAll("tspan"), n = spans.size(), lh = 17 / K;
+    const y0 = c > 0.5 ? y - (n - 1) * lh - 2 / K : c < -0.5 ? y + 13 / K : y - (n - 1) * lh / 2 + 5 / K;
+    spans.attr("x", x).attr("y", (d, i) => y0 + i * lh);
+  });
+  subls.attr("font-size", fs(11.5)).each(function (s) {
+    const [x, y] = pt(s.r + 6 / K, (s.a0 + s.a1) / 2);
+    d3.select(this).attr("x", x).attr("y", y + 4 / K);
+  });
+  entls.attr("font-size", fs(11)).attr("x", e => e.x + (e.x >= 0 ? 1 : -1) * (e.z * g + 4 / K));
+  stls.selectAll("text").attr("font-size", fs(10.5)).attr("x", d => d.x + (d.x >= 0 ? 1 : -1) * (SIZE[d.k] * g + 3 / K));
+  ringls.attr("font-size", fs(10.5)).attr("x", 4 / K).attr("y", d => -DATA.rings[d] - 3 / K);
+  sunl.attr("font-size", fs(11)).attr("y", -SUN - 4 / K);
+  const rel = K / K0;
+  svg.classed("lod1", rel >= 1.7);
+  layoutLabels(rel >= 4.5);
+  svg.selectAll("text").attr("stroke-width", 3 / K);
+}
+// The names of statements and entries, placed so that they do not overlap: each tries a
+// few heights beside its dot, and is left out if none is free. The selection goes first.
+const LW = (t, px) => t.length * px * 0.56 + 4;
+function layoutLabels(lod2) {
+  const g = 1.15 / Math.sqrt(K), boxes = [], items = [];
+  const free = b => !boxes.some(o => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1]);
+  stls.selectAll("text").each(function (d) {
+    items.push({node: this, x: d.x * K, y: d.y * K, r: SIZE[d.k] * g * K + 3, w: LW(this.textContent, 10.5), h: 11, pri: d.id === focusId ? 0 : 1});
+  });
+  entls.each(function (e, i) {
+    const show = svg.classed("sel") ? onE.has(i) : lod2;
+    this.style.display = show ? "" : "none";
+    if (show) items.push({node: this, x: e.x * K, y: e.y * K, r: e.z * g * K + 4, w: LW(e.t, 11), h: 12, pri: i === focusE ? 0 : 2});
+  });
+  items.sort((a, b) => a.pri - b.pri || a.y - b.y);
+  for (const it of items) {
+    const end = it.x < 0, x0 = end ? it.x - it.r - it.w : it.x + it.r, x1 = x0 + it.w;
+    let placed = false;
+    for (const off of [0, -13, 13, -26, 26, -39, 39]) {
+      const b = [x0, it.y + off - it.h + 3, x1, it.y + off + 3];
+      if (free(b)) { boxes.push(b); it.node.setAttribute("y", (it.y + off + 4) / K); it.node.style.display = ""; placed = true; break; }
+    }
+    if (!placed) it.node.style.display = "none";
+  }
+}
+// On a narrow screen the areas are named by their codes, which fit around the map.
+let narrow = null;
+function areaNames() {
+  if (narrow === (W < 640)) return;
+  narrow = W < 640;
+  areals.each(function (a) {
+    const t = d3.select(this);
+    t.selectAll("tspan").remove();
+    (narrow ? [a.code] : wrap(a.title)).forEach(l => t.append("tspan").text(l));
+  });
+}
+function resize() {
+  const r = $("map").getBoundingClientRect();
+  W = r.width || 800; H = r.height || 600;
+  areaNames();
+  // The whole atlas fits with room for the names of the areas around it.
+  const room = narrow ? 54 : Math.min(170, W * 0.18);
+  K0 = Math.max(0.02, Math.min((W - 2 * room) / (2 * R10), (H - 2 * (narrow ? 30 : 52)) / (2 * R10)));
+  zoom.scaleExtent([K0 * 0.6, K0 * 120]);
+}
+// Zoom so that the points, and the names beside them ([x, y, width in pixels]), are in view.
+function zoomTo(points, maxRel = 14, pad = 36) {
+  if (!points.length) points = [[0, 0]];
+  const ext = k => {
+    let a = Infinity, b = -Infinity, c = Infinity, d = -Infinity;
+    for (const [x, y, w = 0] of points) {
+      const sx = x * k, sy = y * k;
+      a = Math.min(a, sx - (x < 0 ? w + 8 : 4)); b = Math.max(b, sx + (x < 0 ? 4 : w + 8));
+      c = Math.min(c, sy - 10); d = Math.max(d, sy + 10);
+    }
+    return [a, b, c, d];
+  };
+  const fits = k => { const [a, b, c, d] = ext(k); return b - a <= W - 2 * pad && d - c <= H - 2 * pad; };
+  let lo = K0 * 0.6, hi = K0 * maxRel;
+  if (fits(hi)) lo = hi;
+  else for (let i = 0; i < 40; i++) { const m = (lo + hi) / 2; if (fits(m)) lo = m; else hi = m; }
+  const [a, b, c, d] = ext(lo);
+  const t = d3.zoomIdentity.translate(W / 2 - (a + b) / 2, H / 2 - (c + d) / 2).scale(lo);
+  (reduce ? svg : svg.transition().duration(650)).call(zoom.transform, t);
+}
+function home() {
+  const t = d3.zoomIdentity.translate(W / 2, H / 2).scale(K0);
+  (reduce ? svg : svg.transition().duration(650)).call(zoom.transform, t);
+}
+$("zin").onclick = () => svg.transition().duration(250).call(zoom.scaleBy, 1.6);
+$("zout").onclick = () => svg.transition().duration(250).call(zoom.scaleBy, 1 / 1.6);
+$("fit").onclick = () => fitView();
+$("home").onclick = () => go("");
+
+// ------------------------------------------------------------------ tooltip
+const tipEl = $("tip");
+function tip(ev, htmlText) {
+  const r = $("wrap").getBoundingClientRect();
+  tipEl.innerHTML = htmlText; tipEl.style.display = "block";
+  const x = ev.clientX - r.left + 14, y = ev.clientY - r.top + 12;
+  tipEl.style.left = Math.min(x, r.width - tipEl.offsetWidth - 8) + "px";
+  tipEl.style.top = Math.min(y, r.height - tipEl.offsetHeight - 8) + "px";
+}
+function untip() { tipEl.style.display = "none"; }
+
+// ------------------------------------------------------------------ views
+// The view is kept in the address: #s=<label>, #entry=<source file>, #area=<area>,
+// #msc=<class of MSC2020> or #sun, so that the sites can link to a place in the atlas.
+let state = {view: "overview"}, onE = new Set(), focusId = null, focusE = -1;
+function go(h) { if (location.hash.slice(1) !== h) location.hash = h; else render(true); }
+function fromHash() {
+  const p = new URLSearchParams(location.hash.slice(1));
+  if (p.has("s") && byLabel.has(p.get("s"))) return {view: "statement", i: byLabel.get(p.get("s"))};
+  if (p.has("entry")) {
+    const e = p.get("entry"), i = byStem.has(e) ? byStem.get(e) : EN.findIndex(x => String(x.n) === e);
+    if (i >= 0) return {view: "entry", i};
+  }
+  if (p.has("area")) { const i = AR.findIndex(a => a.slug === p.get("area") || a.code === p.get("area")); if (i >= 0) return {view: "area", i}; }
+  if (p.has("msc")) { const code = p.get("msc").trim(); if (mscEntries(code).length) return {view: "msc", code}; }
+  if (p.has("sun")) return {view: "sun"};
+  return {view: "overview"};
+}
+// The entries with a code under an MSC2020 class: 46-XX (area), 46Bxx (sub-area), 46B20 (subject).
+function under(code, c) {
+  if (/^\d\d-XX$/.test(code)) return c.slice(0, 2) === code.slice(0, 2);
+  if (/^\d\d[A-Z]xx$/.test(code)) return c.slice(0, 3) === code.slice(0, 3);
+  return c === code;
+}
+function mscEntries(code) {
+  const out = [];
+  EN.forEach((e, i) => { const k = e.m.findIndex(c => under(code, c)); if (k >= 0) out.push({i, primary: k === 0}); });
+  return out;
+}
+function closureOf(start) {
+  const seen = new Set(start), stack = [...start];
+  while (stack.length) { const x = stack.pop(); if (ST[x].z === 1) continue; for (const u of ST[x].u) if (!seen.has(u)) { seen.add(u); stack.push(u); } }
+  return seen;
+}
+const P = i => [ST[i].x, ST[i].y], PE = i => [EN[i].x, EN[i].y, LW(EN[i].t, 11)];
+const PS = i => [ST[i].x, ST[i].y, LW(KABBR[ST[i].k] + " " + ST[i].n, 10.5)];
+function curve(a, b) {
+  const mx = (a.x + b.x) / 2 * 0.86, my = (a.y + b.y) / 2 * 0.86;
+  return `M${a.x},${a.y}Q${mx},${my} ${b.x},${b.y}`;
+}
+
+function render(zoomIt) {
+  state = fromHash();
+  const showRems = $("rems").checked, closure = $("closure").checked;
+  dots.style("display", s => (!showRems && (s.k === "R" || s.k === "E")) ? "none" : null);
+  const on = new Set(), links = [], labels = new Set();
+  onE = new Set(); focusE = -1;
+  let focus = -1, zoomPts = null, msc2 = new Set();
+  if (state.view === "statement") {
+    const i = focus = state.i;
+    on.add(i); labels.add(i);
+    for (const u of ST[i].u) { on.add(u); labels.add(u); links.push([u, i, "down"]); }
+    for (const v of users[i]) { on.add(v); labels.add(v); links.push([i, v, "up"]); }
+    if (closure) for (const x of closureOf([i])) on.add(x);
+    onE.add(ST[i].e);
+    zoomPts = [...new Set([i, ...ST[i].u, ...users[i]])].map(PS);
+  } else if (state.view === "entry") {
+    const e = focusE = state.i;
+    onE.add(e);
+    for (const i of members[e]) { on.add(i); labels.add(i); }
+    if (closure) for (const x of closureOf(members[e])) on.add(x);
+    zoomPts = [...members[e].map(PS), PE(e)];
+  } else if (state.view === "area") {
+    const a = state.i;
+    EN.forEach((e, i) => { if (e.a === a) { onE.add(i); members[i].forEach(j => on.add(j)); } });
+    const A = AR[a];
+    zoomPts = [pt(SUN, A.a0), pt(SUN, A.a1), ...[...onE].map(PE), ...[...on].map(P)];
+  } else if (state.view === "msc") {
+    for (const {i, primary} of mscEntries(state.code)) { onE.add(i); if (!primary) msc2.add(i); members[i].forEach(j => on.add(j)); }
+    zoomPts = [...[...onE].map(PE), ...[...on].map(P)];
+  } else if (state.view === "sun") {
+    ST.forEach((s, i) => { if (s.z === 1) { on.add(i); labels.add(i); } });
+    zoomPts = [[-SUN - 40, -SUN - 40], [SUN + 40, SUN + 40]];
+  }
+  if (closure && on.size) [...on].forEach(i => onE.add(ST[i].e));
+  const sel = state.view !== "overview";
+  svg.classed("sel", sel);
+  focusId = focus >= 0 ? ST[focus].id : null;
+  dots.classed("on", (s, i) => on.has(i)).classed("focus", (s, i) => i === focus);
+  stars.classed("on", (e, i) => onE.has(i)).classed("focus", (e, i) => i === focusE).classed("msc2", (e, i) => msc2.has(i));
+  entls.classed("on", (e, i) => onE.has(i));
+  d3.select("#links").selectAll("path").data(links).join("path").attr("class", d => "link " + d[2]).attr("d", d => curve(ST[d[0]], ST[d[1]]));
+  const lab = state.view === "area" || state.view === "msc" ? [] : [...labels].map(i => ST[i]);
+  stls.selectAll("text").data(lab, d => d.id).join("text").attr("class", "stl").attr("text-anchor", d => side(d.x)).text(d => `${KABBR[d.k]} ${d.n}`);
+  scaleMarks();
+  panel();
+  if (zoomIt) { if (zoomPts) zoomTo(zoomPts, state.view === "statement" || state.view === "entry" ? 12 : 8); else home(); }
+  lastPts = zoomPts;
+}
+let lastPts = null;
+function fitView() { if (lastPts) zoomTo(lastPts, 14); else home(); }
+
+// ------------------------------------------------------------------ panel
+const sl = i => `<span><button class="lk" data-go="s=${esc(ST[i].id)}">${KNAME[ST[i].k]} ${esc(ST[i].n)}</button>${ST[i].t ? " " + esc(ST[i].t) : ""}</span><span class="d">${ST[i].d}</span>`;
+const elink = i => `<button class="lk" data-go="entry=${esc(EN[i].stem)}">${esc(EN[i].n)}. ${esc(EN[i].t)}</button>`;
+const el = i => `<span>${elink(i)}</span><span class="d">${EN[i].d}</span>`;
+const mscl = c => `<button class="lk" data-go="msc=${c}">${c}</button> ${esc(DATA.msc[c] || "")}`;
+function workText(w, d) {
+  return `distance ${d} (remaining work ${w}: one for each definition or result not yet formalised that it needs, counting itself, a half for one formalised in part)`;
+}
+function legend() {
+  return `<div class="legend">
+    <span class="sw" style="background:var(--pub)"></span><span>published result</span>
+    <span class="sw" style="background:var(--pre)"></span><span>result only in preprints</span>
+    <span class="sw" style="background:var(--cert);box-shadow:0 0 0 1px var(--ink)"></span><span>certified by a proof assistant</span>
+    <span class="sw" style="background:var(--def)"></span><span>definition</span>
+    <span class="sw" style="background:var(--rem)"></span><span>remark or example</span>
+    <span class="sw star"></span><span>an entry, at the distance of all its statements together (dashed: a Proofs entry)</span>
+    <span class="sw" style="background:var(--sun);box-shadow:0 0 0 1px var(--sun-e)"></span><span>the sun: what is formalised</span>
+  </div>`;
+}
+function leanList(s) {
+  if (!s.lean) return "";
+  return `<h3>Formalisation</h3><ul>` + s.lean.map(([d, src, m, g]) => {
+    const info = DATA.sources[src] || {name: src, docs: ""};
+    const url = info.docs ? info.docs.replace("{decl}", encodeURIComponent(d)) : "";
+    const who = src === "mathlib" ? "imported from Mathlib" : GROUP[g];
+    return `<li>${url ? `<a href="${esc(url)}"><code>${esc(d)}</code></a>` : `<code>${esc(d)}</code>`} <span class="note">${esc(info.name)}, ${esc(MATCH[m] || m)}; ${who} (group ${g} of the ledger)</span></li>`;
+  }).join("") + `</ul>` + (s.cert ? `<p class="note">Certificate: ${s.cert[0] === "full" ? "in full" : "in part"}${s.cert[1] ? ", reviewed" : ", not yet reviewed"}.</p>` : "");
+}
+function panel() {
+  const v = state.view;
+  let h = "";
+  if (v === "statement") {
+    const s = ST[state.i], e = EN[s.e], a = AR[e.a], anchor = s.id.replace(":", "-");
+    const uses = [...s.u].sort((x, y) => ST[x].d - ST[y].d), used = [...users[state.i]].sort((x, y) => ST[x].d - ST[y].d);
+    const rest = closureOf([state.i]); rest.delete(state.i);
+    const open = [...rest].filter(x => ST[x].z !== 1 && "TPCLD".includes(ST[x].k)).length;
+    h = `<h2>${KNAME[s.k]} ${esc(s.n)}${s.t ? " " + esc(s.t) : ""}</h2>
+      <p>${s.f ? `<span class="pill">${FLAG[s.f]}</span>` : ""}${s.z === 1 ? `<span class="pill">formalised</span>` : s.z === 0.5 ? `<span class="pill">formalised in part</span>` : ""}
+      in ${elink(s.e)}, ${esc(a.title)}</p>
+      <p class="note">${s.z === 1 ? "In the sun: formalised, so nothing it rests on needs to be formalised for it." : workText(s.w, s.d) + `. It rests on ${open} definitions and results not yet formalised.`}</p>
+      <p class="links"><a href="${e.h}#${esc(anchor)}">Read it</a>${s.g ? `<a href="../latex/tag/${s.g}.html">Tag ${s.g}</a>` : ""}<a href="../proof-tree/#tree=${esc(s.id)}">Proof tree</a><a href="${a.graph}#s=${esc(s.id)}">Dependency graph</a></p>
+      ${leanList(s)}
+      <h3>It uses (${uses.length}, in blue)</h3><ul class="rows">${uses.map(x => `<li>${sl(x)}</li>`).join("") || `<li class="note">nothing</li>`}</ul>
+      <h3>Used by (${used.length}, in orange)</h3><ul class="rows">${used.map(x => `<li>${sl(x)}</li>`).join("") || `<li class="note">nothing</li>`}</ul>
+      <p class="note">The number after each statement is its distance. Tick “everything the selection rests on” to light up all that it needs.</p>`;
+  } else if (v === "entry") {
+    const e = EN[state.i], a = AR[e.a], s = SB[e.s];
+    h = `<h2>${esc(e.n)}. ${esc(e.t)}</h2>
+      <p>${e.p ? `<span class="pill">Proofs entry</span>` : ""}in <button class="lk" data-go="area=${a.slug}">${esc(a.title)}</button> › ${mscl(s.code)}</p>
+      <p class="note">${workText(e.w, e.d)}, for all its statements together.</p>
+      <p>${e.c[3]} statements: ${e.c[0]} certified, ${e.c[1]} published and ${e.c[2]} only in preprints among the results.</p>
+      <p class="links"><a href="${e.h}">Read it</a>${e.l ? `<a href="${e.l}">LaTeX version</a>` : ""}<a href="${a.graph}#entry=${esc(e.stem)}">Dependency graph</a></p>
+      <h3>MSC2020</h3><ul>${e.m.map((c, k) => `<li>${mscl(c)}${k === 0 ? ' <span class="note">primary</span>' : ""}</li>`).join("")}</ul>
+      <h3>Statements, nearest first</h3><ul class="rows">${[...members[state.i]].sort((x, y) => ST[x].d - ST[y].d).map(x => `<li>${sl(x)}</li>`).join("")}</ul>`;
+  } else if (v === "area") {
+    const a = AR[state.i], es = EN.map((e, i) => i).filter(i => EN[i].a === state.i).sort((x, y) => EN[x].d - EN[y].d);
+    h = `<h2>${esc(a.title)}</h2><p class="note">${a.code} · ${es.length} entries · median distance of its entries ${a.d}</p>
+      <p class="links"><a href="${a.href}">Introduction</a><a href="${a.graph}">Dependency graph</a><a href="../msc/${a.code}/">In the tree of MSC2020</a></p>
+      <h3>Sub-areas</h3><ul>${SB.filter(s => s.area === state.i).map(s => `<li>${mscl(s.code)}</li>`).join("")}</ul>
+      <h3>Entries, nearest first</h3><ul class="rows">${es.map(i => `<li>${el(i)}</li>`).join("")}</ul>`;
+  } else if (v === "msc") {
+    const code = state.code, list = mscEntries(code).sort((x, y) => EN[x.i].d - EN[y.i].d);
+    const prim = list.filter(x => x.primary), sec = list.filter(x => !x.primary);
+    h = `<h2>${esc(code)} ${esc(DATA.msc[code] || "")}</h2>
+      <p class="links"><a href="../msc/${esc(code)}/">In the tree of MSC2020</a></p>
+      <h3>Entries with a primary code in it (${prim.length})</h3><ul class="rows">${prim.map(x => `<li>${el(x.i)}</li>`).join("") || `<li class="note">none</li>`}</ul>
+      ${sec.length ? `<h3>With a secondary code in it (${sec.length}, dashed)</h3><ul class="rows">${sec.map(x => `<li>${el(x.i)}</li>`).join("")}</ul>` : ""}`;
+  } else if (v === "sun") {
+    const f = ST.map((s, i) => i).filter(i => ST[i].z === 1), half = ST.map((s, i) => i).filter(i => ST[i].z === 0.5);
+    h = `<h2>The sun: what is formalised</h2>
+      <p>${f.length} statements of ModernMath are formalised in full, by a declaration of a formal library that matches them or by a certificate of ModernMath's own Lean proofs. Nothing they rest on needs to be formalised for them, so they lie at distance 0, in the direction of their area.</p>
+      <ul>${f.map(i => `<li>${sl(i)}<br><span class="note">${(ST[i].lean || []).map(l => l[0]).map(esc).join(", ")}</span></li>`).join("")}</ul>
+      ${half.length ? `<h3>Formalised in part (${half.length})</h3><p class="note">These count a half, and lie outside the sun with the rest.</p><ul class="rows">${half.map(i => `<li>${sl(i)}</li>`).join("")}</ul>` : ""}`;
+  } else {
+    const ars = AR.map((a, i) => i).sort((x, y) => AR[x].d - AR[y].d);
+    h = `<h2>The atlas</h2>
+      <p>Every statement of ModernMath on one map. What is formalised is the sun at the centre; everything else lies farther out the more of what it rests on remains to be formalised.</p>
+      ${legend()}
+      <h3>How it is drawn</h3>
+      <p class="note">Each area is a sector, in the order of MSC2020 clockwise from the top, and each sub-area a narrower sector in it. Each entry is a ray: its statements lie along it at their distances, and the entry itself at the tip.</p>
+      <p class="note">The <b>remaining work</b> of a statement counts one for itself and for each definition or result it rests on, directly or through others (the <code>\\uses</code> lists of statements and proofs), that is not yet formalised, and a half for one formalised in part; the count stops at a formalised statement, since its formalisation needs nothing more. The <b>distance</b> is 10 log(1 + work) / log(1 + ${DATA.largest}), ${DATA.largest} being the largest work of an entry, so the farthest entry lies at 10.</p>
+      <p class="note">Click a dot, an entry, an area or a sub-area, or search above; the address keeps the view, so it can be linked to. Zoom to read the names of the sub-areas and then of the entries.</p>
+      <h3>Areas, nearest first</h3><ul class="rows">${ars.map(i => `<li><button class="lk" data-go="area=${AR[i].slug}">${esc(AR[i].title)}</button><span class="d">${AR[i].d}</span></li>`).join("")}</ul>
+      <p class="note">The picture of a sun and of distances from it comes from the <a href="https://taucetiproject.org/atlas/">Tau Ceti Atlas</a>; the data and the code are ModernMath's own. Built on ${DATA.built} from commit ${DATA.commit}.</p>`;
+  }
+  $("side").innerHTML = h;
+}
+$("side").addEventListener("click", ev => { const b = ev.target.closest("[data-go]"); if (b) go(b.dataset.go); });
+
+// ------------------------------------------------------------------ search
+function search(q) {
+  q = q.trim(); if (!q) { panel(); return; }
+  const lq = q.toLowerCase(), out = [];
+  if (/^\d\d(-XX|[A-Za-z]xx|[A-Za-z]\d\d)$/i.test(q)) {
+    const code = q.slice(0, 2) + (q[2] === "-" ? "-XX" : q[2].toUpperCase() + q.slice(3).replace(/XX/i, "xx"));
+    if (mscEntries(code).length) out.push(`<li>MSC2020 ${mscl(code)}</li>`);
+  }
+  AR.forEach(a => { if (a.title.toLowerCase().includes(lq)) out.push(`<li>Area <button class="lk" data-go="area=${a.slug}">${esc(a.title)}</button></li>`); });
+  EN.forEach((e, i) => { if (e.t.toLowerCase().includes(lq) || String(e.n) === q) out.push(`<li>Entry ${el(i)}</li>`); });
+  ST.forEach((s, i) => {
+    if (out.length > 60) return;
+    if (s.n === q || (s.g && s.g === q.toUpperCase()) || s.id.toLowerCase().includes(lq) || (s.t && s.t.toLowerCase().includes(lq))) out.push(`<li>${sl(i)}</li>`);
+  });
+  $("side").innerHTML = `<h2>Found</h2><ul id="matches">${out.slice(0, 60).join("") || `<li class="note">Nothing matches “${esc(q)}”.</li>`}</ul>`;
+}
+$("q").addEventListener("input", ev => search(ev.target.value));
+$("q").addEventListener("keydown", ev => {
+  if (ev.key === "Enter") { const b = $("side").querySelector("[data-go]"); if (b) { go(b.dataset.go); ev.target.value = ""; } }
+  if (ev.key === "Escape") { ev.target.value = ""; panel(); }
+});
+$("rems").onchange = () => render(false);
+$("closure").onchange = () => render(false);
+document.addEventListener("keydown", ev => { if (ev.key === "Escape" && document.activeElement !== $("q")) go(""); });
+
+window.addEventListener("hashchange", () => render(true));
+window.addEventListener("resize", () => { resize(); scaleMarks(); });
+resize();
+home();
+render(location.hash.length > 1);
+</script>
+</body>
+</html>
