@@ -7,7 +7,8 @@ by the closed subspaces of $C(2^{\mathbb{N}})$. Bossard showed that this
 representation carries a natural standard Borel structure, which makes it
 possible to measure the complexity of classes of Banach spaces and of the
 isomorphism relation with the tools of the entries on Borel complexity, in the
-area [Mathematical logic and foundations](#sec-about-mathematical-logic).
+area Mathematical logic and foundations
+([](#sec-about-mathematical-logic)).
 
 :::{prf:definition} Effros Borel space
 :label: def-effros-borel
@@ -68,7 +69,7 @@ separable reflexive spaces, which solves a problem of Banach and Mazur
 (introduction and Corollary 3.4 of {cite}`Szlenk1968`). Bourgain showed that a separable space containing every separable reflexive
 space
 contains $C(2^\mathbb{N})$ and so is universal for all separable Banach spaces,
-as attributed in (Section 2.6, part A of {cite}`Dodos2010`).
+as attributed in Section 2.6, part A of {cite}`Dodos2010`.
 
 :::{prf:theorem} Bossard
 :label: thm-bossard-universal
@@ -94,3 +95,17 @@ least as complicated as isomorphism of countable structures, compare
 {prf:ref}`thm-complete-analytic`. The entries on Borel complexity study a related
 coding, of the Fréchet and Banach subspaces of a Polish group
 ([](#sec-operator-ranges)).
+
+:::{prf:theorem} Melleray
+:label: thm-melleray-isometry
+
+Linear isometry of separable Banach spaces is Borel bireducible with the
+universal orbit equivalence relation $E_{\mathrm{orb}}$
+({prf:ref}`thm-universal-orbit-er`) (Theorem 3.2 of {cite}`Melleray2007`). Melleray
+reduces isometry of Polish metric spaces to linear isometry by means of
+Lipschitz-free Banach spaces, using results of Weaver and Mayer-Wolf, and
+applies {prf:ref}`thm-clemens-gao-kechris`; conversely, two Banach spaces are
+linearly isometric if and only if they are isometric as metric spaces
+(Section 3 of {cite}`Melleray2007`). Gao credits the result to Melleray and to Weaver
+(Section 15.3 of {cite}`Gao2009`).
+:::
