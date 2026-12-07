@@ -70,6 +70,11 @@ $\operatorname{Ph}^1H^1(G;\mathbb{R})=\operatorname{Ph}^0H^1_{\mathrm b}(G;\math
 \cite[Proposition~3.3]{LupiniGroupoidLength2026}.
 \end{proposition}
 
+\begin{proof}
+\uses{prop:gcl-first-uniform-solecki-subgroups}
+This is Proposition~\ref{prop:gcl-first-uniform-solecki-subgroups}.
+\end{proof}
+
 \emph{Proof summary.} A bounded cocycle $c$ has the potential $h=(p+q)/2$, where
 $p$ and $q$ are the supremum and the infimum of $c$ on the range fibres: $h$ is
 universally measurable, $\|h\|_\infty\leq\|c\|_\infty/2$ and $c=h\circ r-h\circ s$.
@@ -100,6 +105,13 @@ orbits. The following are equivalent
 \end{enumerate}
 \end{theorem}
 
+\begin{proof}
+\uses{thm:gcl-compact-open-real-closed-range}
+This is Theorem~\ref{thm:gcl-compact-open-real-closed-range}; the projection
+$\pi_{\mathrm c}$ fixes every value at most $1$, so the projected and the
+unprojected lengths vanish together.
+\end{proof}
+
 \emph{Proof summary.} If the real coboundaries are closed, the open mapping theorem
 applied to $f\mapsto f\circ r-f\circ s$ on $C(X,\mathbb{R})/I_{\mathbb{R}}$ gives
 the inequality in (2), and conversely the inequality turns a compact-open
@@ -125,6 +137,12 @@ When they hold, $\ell^1(G;\mathbb{R})=\ell^1(G;\mathbb{T})\in\{0,\tfrac12\}$; wh
 they fail, both lengths are at least $\tfrac12+\varepsilon$.
 \end{proposition}
 
+\begin{proof}
+\uses{prop:gcl-value-zero-half-equivalence}
+This is Proposition~\ref{prop:gcl-value-zero-half-equivalence}, in which the
+projection $\pi_{\mathrm c}$ fixes every value involved.
+\end{proof}
+
 \emph{Proof summary.} If every bounded cocycle is a coboundary, $B^1(G;\mathbb{R})$
 is the union of the compact-open closed sets of cocycles of norm at most $n$, and
 exponentiation is a homeomorphism from a small closed ball onto a closed set of
@@ -146,6 +164,11 @@ $\boldsymbol{\Sigma}^0_\eta$ in $F$. Consequently
 $\ell^1(G;\mathbb{R})=\ell^1(G;\mathbb{T})$ in $\omega_1^{\mathrm{Ph}}$
 \cite[Theorem~4.1]{LupiniGroupoidLength2026}.
 \end{theorem}
+
+\begin{proof}
+\uses{thm:gcl-additive-coefficients}
+This is Theorem~\ref{thm:gcl-additive-coefficients}.
+\end{proof}
 
 \emph{Proof summary.} On the closed set of bounded cocycles of norm at most $a<\pi$,
 exponentiation $c\mapsto e^{ic}$ is a homeomorphism onto a closed set of circle
@@ -169,6 +192,13 @@ corresponding cocycle group. In particular $\ell^1(G;\mathbb{R})\geq1$ and
 $\ell^1(G;\mathbb{T})\geq1$. No assumption of effectiveness, étaleness or a Haar
 system is needed \cite[Theorem~3.42]{LupiniGroupoidLength2026}.
 \end{theorem}
+
+\begin{proof}
+\uses{thm:gcl-open-source-exclusion}
+This is Theorem~\ref{thm:gcl-open-source-exclusion}; since $\pi_{\mathrm c}$ is
+monotone and fixes $1$, a projected length is at least $1$ exactly when the
+length is.
+\end{proof}
 
 \emph{Proof summary.} If $H^1_{\mathrm b}(G;\mathbb{R})\neq0$, the bounded map
 $f\mapsto f\circ r-f\circ s$ into the bounded cocycles is not onto, which gives a
@@ -199,6 +229,11 @@ Neither $\rho$ nor $\tau$ is a nonzero limit ordinal
 \cite[Theorem~4.3]{LupiniGroupoidLength2026}.
 \end{theorem}
 
+\begin{proof}
+\uses{thm:gcl-value-pairs}
+This is Theorem~\ref{thm:gcl-value-pairs}.
+\end{proof}
+
 \emph{Proof summary.} Write $Y$ for the norm closure of the real coboundaries in
 the bounded cocycles, so that $\rho=1+b$ with $b=\ell_{\mathrm{Ph}}(Y/B^1(G;\mathbb{R}))$
 when $H^1_{\mathrm b}(G;\mathbb{R})\neq0$. If $H^1_{\mathrm b}(G;\mathbb{R})=0$,
@@ -225,6 +260,12 @@ functions $z\mapsto\operatorname{Re}(z^{n_k})$, where the $n_k$ are the
 denominators of the continued fraction convergents of $\vartheta$.
 \end{example}
 
+\begin{proof}
+\uses{ex:gcl-best-irrational-rotation}
+This is Example~\ref{ex:gcl-best-irrational-rotation}; the projected values
+$0$ and $\tfrac12$ found there are the lengths themselves.
+\end{proof}
+
 \begin{example}[LogicArtificialis \cite{LupiniGroupoidLength2026}]\label{ex:la-gcl-nonopen}
 \uses{thm:la-gcl-open-source}
 Let $X=\{0\}\cup\{1/n:n\geq1\}$, and give the pair groupoid $X\times X$ the
@@ -236,6 +277,11 @@ $h(0)=0$ and $h(1/n)=(-1)^n$, is not lower semicontinuous. Here
 $(\ell^1_{\mathrm b}(G;\mathbb{R}),\ell^1(G;\mathbb{T}))=(1,1)$
 \cite[Example~3.43]{LupiniGroupoidLength2026}.
 \end{example}
+
+\begin{proof}
+\uses{ex:gcl-nonopen-source-effective}
+This is Example~\ref{ex:gcl-nonopen-source-effective}.
+\end{proof}
 
 \begin{corollary}[LogicArtificialis \cite{LupiniGroupoidLength2026}]\label{cor:la-gcl-cartan}
 \uses{thm:la-gcl-value-pairs, prop:effective-topologically-principal, def:la-dynamical-length}
@@ -257,6 +303,13 @@ particular the pair $(\ell^1_{\mathrm b}(G;\mathbb{R}),\ell^1(G;\mathbb{T}))
 =(1,\tfrac12+\varepsilon)$ never occurs for a separable unital Cartan pair
 \cite[Corollary~4.6]{LupiniGroupoidLength2026}.
 \end{corollary}
+
+\begin{proof}
+\uses{cor:gcl-open-source-cartan-value-pairs, thm:gcl-value-pairs}
+The groupoid assertions are those of Theorem~\ref{thm:gcl-value-pairs} for groupoids
+with open source map, and the rest is
+Corollary~\ref{cor:gcl-open-source-cartan-value-pairs}.
+\end{proof}
 
 \emph{Proof summary.} By Renault's reconstruction theorem $(A,D)$ is the reduced
 C*-algebra of a twist over its Weyl groupoid, with $D$ the functions on the unit

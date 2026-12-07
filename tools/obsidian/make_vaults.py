@@ -970,7 +970,7 @@ class Vault:
         ctx = dict(stem=stem, key=key, where=None)
         lines = [frontmatter(fm), "", "# " + self.inline(mm.h1(stem), ctx), "", self.place_line(stem),
                  f"**On modernmath.com** [MyST version]({mm.url(stem)}) · [LaTeX version]({mm.latex_url(stem)})"
-                 f" · [source]({mm.source_url(stem)})"]
+                 f" · [source]({mm.source_url(stem)}) · [atlas]({SITE}/atlas/#entry={stem})"]
         if c["note"]:
             lines.append(f"**Note on the codes** {c['note']}")
         if is_proofs:
@@ -1038,7 +1038,8 @@ class Vault:
         lines = [frontmatter(fm), "", f"# {code} {mm.class_markdown(code)}", ""]
         path = ["[[ModernMath]]"] + [self.class_link(a) for a in anc[:-1]] + [code]
         lines.append(f"**{kind.capitalize()} of MSC2020** " + " › ".join(path) +
-                     f" · [on modernmath.com]({SITE}/msc/{code}/)")
+                     f" · [on modernmath.com]({SITE}/msc/{code}/)" +
+                     (f" · [in the atlas]({SITE}/atlas/#msc={code})" if below or secondary else ""))
         notes = msc.notes(code, {"text": n["text"], "description": n["description"]}) if n.get("text") else []
         for note in notes:
             lines.append(f"**MSC2020 note** {self.linkify_codes(note.replace(chr(92) + '{', '{').replace(chr(92) + '}', '}'))}")
@@ -1247,6 +1248,9 @@ class Vault:
                   " (Graph view → Groups). Useful filters: `tag:#modernmath/entry` for the graph of entries "
                   "alone, `-path:References` to hide the bibliography, `tag:#msc/46-XX` for one area. "
                   "The local graph of a note shows its neighbourhood.", "",
+                  f"Each entry note, and each note of a class with entries, also links to its place in the "
+                  f"[atlas of ModernMath]({SITE}/atlas/), which draws every statement on one map, farther "
+                  "from the centre the more of what it rests on remains to be formalised.", "",
                   "## Tables", "",
                   "`ModernMath entries.base` lists the entries with their codes and the counts of their "
                   "results by flag, grouped by area or by primary code; `References.base` lists the works "

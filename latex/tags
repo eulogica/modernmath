@@ -3418,3 +3418,8 @@ H11V sec:fpr-large-pedersen-rank-with-fell-rank-one
 H11W prop:fpr-fell-one-realization
 H11X cor:fpr-independent-pedersen
 H11Y sec:fpr-derivations
+H11Z def:dal-phantom-metrics
+H120 def:dal-derivable-reduction
+H121 def:spr-row-forest
+H122 cor:dlc-effective-low-pairs
+H123 cor:dlc-cartan-successor-exclusion
