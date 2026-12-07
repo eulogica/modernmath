@@ -10,8 +10,11 @@ $\operatorname{rk}_P(A)$; its citations of \cite{LupiniPreliminary2026} refer to
 current version of that preprint, and its references to an earlier version of itself
 are left out. Of its introduction only the
 notation and the statements of the main results are kept, in the first subsection.
-The last subsection derives the statements of Section~\ref{sec:spectral-ranks} from those of the
-preprint.
+Each result of Section~\ref{sec:spectral-ranks} is proved under its statement there, from those of the preprint; the last subsection matches the notation of the two.
+Where the encyclopaedia requires every statement to be self-contained and every
+result to be proved, the text is amended: the argument for Corollary~\ref{cor:spr-weighted-all-ranks}, which the
+preprint gives before it, is set out as its proof; Lemma~\ref{lem:spr-ri-localquotient} and Proposition~\ref{prop:spr-ci-chart} state their
+hypotheses; and Definition~\ref{def:spr-row-forest} sets out the row forests of Theorem~\ref{thm:spr-hg-forest}.
 
 \subsection{Notation and main results}\label{sec:spr-notation-main-results}
 
@@ -1043,10 +1046,7 @@ component ranks have supremum $\omega\alpha$, again strictly below the
 rank of the distinguished point.  This proves all assertions.
 \end{proof}
 
-Every nonzero countable successor ordinal has a unique form
-$\omega\alpha+n$ with $n\geq1$.  Every nonzero countable limit ordinal is
-the supremum of an increasing sequence of successor ordinals.  Therefore
-Proposition~\ref{prop:spr-weighted-compacta} and Lemma~\ref{lem:spr-clopen-sums} give the following.
+We obtain the following.
 
 \begin{corollary}\label{cor:spr-weighted-all-ranks}
 For every nonzero countable ordinal $\beta$, there is a locally compact
@@ -1055,6 +1055,14 @@ rank $\beta$. If $\beta=\omega\alpha+n$ is a successor, one may take
 $K_{\alpha,n}$.  If $\beta$ is limit, take the topological sum of spaces
 whose successor ranks increase cofinally to $\beta$.
 \end{corollary}
+
+\begin{proof}
+\uses{prop:spr-weighted-compacta, lem:spr-clopen-sums}
+Every nonzero countable successor ordinal has a unique form
+$\omega\alpha+n$ with $n\geq1$.  Every nonzero countable limit ordinal is
+the supremum of an increasing sequence of successor ordinals.  Therefore
+Proposition~\ref{prop:spr-weighted-compacta} and Lemma~\ref{lem:spr-clopen-sums} give the assertions.
+\end{proof}
 
 We now pass from weighted spaces to C*-algebras.  If $U\subseteq X$ is
 open, we regard $C_0(U)$ as an ideal of $C_0(X)$ by extension by zero.
@@ -1972,7 +1980,7 @@ constants $M<\infty$, $d>0$ such that
 Consequently $N\in\Sigma^0_3(Y)$ implies $N_Q=P_Q$.
 \end{theorem}
 \begin{proof}
-\uses{thm:spr-co-obstruction, lem:spr-co-graphfacts, lem:spr-ds-lem-frechet}
+\uses{lem:spr-co-graphfacts, lem:spr-ds-lem-frechet}
 We recall the four-step argument of
 \cite[Theorem~5.5]{LupiniCartanLength2026}, making the positive extension
 in the fibre step explicit. We prove the geometric assertion by
@@ -2304,7 +2312,6 @@ The supremum is unchanged on replacing $R\cap K^2$ by its closure
 inside $K^2$.
 \end{lemma}
 \begin{proof}
-\uses{lem:spr-ri-localgauge}
 For necessity, take an $R$-path with endpoints $x,y\in K$;
 intermediate vertices may lie outside $K$. Its edges
 lie in some $F_n$. Convergence in $Y$ implies convergence of its
@@ -2401,8 +2408,8 @@ induction proves the assertion.
 \end{proof}
 
 \begin{lemma}[Localized quotient seminorm]\label{lem:spr-ri-localquotient}
-Suppose $V=\ker p_K$ is closed in an incidence completion $Y$
-as above. Put $J=\overline{I|_K}^{C(K)}$. Then
+Adopt the notation of Subsection~\ref{sec:spr-locally-compact-incidence-spaces}, and let $K\subseteq X$ be compact.
+Suppose $V=\ker p_K$ is closed in the incidence completion $Y$. Put $J=\overline{I|_K}^{C(K)}$. Then
 $N/V=C(K,\mathbb R)/J$ with its quotient Banach topology.
 For every compact testing graph $F$, the quotient seminorm is
 \begin{equation}\label{eq:spr-part6-eq-2}
@@ -2419,7 +2426,6 @@ includes paths of length at most $m$.
 Consequently $Y/V$ is a weighted compact incidence completion.
 \end{lemma}
 \begin{proof}
-\uses{lem:spr-ri-localquotient}
 The restriction map $C(X)\to C(K)$ is a continuous surjective
 linear map of Fr\'echet spaces, by Tietze and the open mapping
 theorem. Its composite with the quotient by $J$ has kernel
@@ -2582,7 +2588,12 @@ $1/(100C)$. Differences have the same gap, proving closedness.
 \end{proof}
 
 Here is a version that does not require a global exponential lift
-of the ambient circle group. Suppose $G$ is a complete separable
+of the ambient circle group.
+
+\begin{proposition}[Terminal local chart criterion]\label{prop:spr-ci-chart}
+With the notation of
+Subsection~\ref{sec:spr-compact-logarithms-and-a-terminal-chart-criterion},
+suppose $G$ is a complete separable
 abelian group containing $M$ continuously and densely. Assume:
 \begin{enumerate}
 \item there are compatible invariant metrics generating its topology
@@ -2592,15 +2603,13 @@ intrinsic norm of the real argument is less than a fixed $r>0$;
 $uJ\mapsto u(x)\overline{u(y)}$ is well-defined and extends
 continuously to $G$.
 \end{enumerate}
-Equality of metric families can be replaced by uniform equivalence
-on every sufficiently small intrinsic ball.
-
-\begin{proposition}[Terminal local chart criterion]\label{prop:spr-ci-chart}
-Under these hypotheses,
+Then
 \[
                 M\in\Sigma^0_3(G)\quad\Longrightarrow\quad
                 s_1^M(G)=M.
 \]
+Equality of metric families can be replaced by uniform equivalence
+on every sufficiently small intrinsic ball.
 \end{proposition}
 \begin{proof}
 \uses{lem:spr-ci-sep}
@@ -2928,7 +2937,7 @@ the identity, respectively. Then, at every countable stage,
 In particular this cover has no successor lower fractional length.
 \end{theorem}
 \begin{proof}
-\uses{lem:spr-ci-sandwich, thm:spr-ci-transfer, thm:spr-ci-local, prop:spr-ci-chart, cor:spr-ds-cor-closed}
+\uses{lem:spr-ci-sandwich, thm:spr-ci-local, prop:spr-ci-chart, cor:spr-ds-cor-closed}
 The proof of Lemma~\ref{lem:spr-ci-sandwich} uses at stage zero only the two
 maps in \eqref{eq:spr-part7-eq-12}. Starting with those maps constructs continuous maps
 from the real canonical stage to $s_\alpha^{M_X}(Q)$ and from
@@ -3011,7 +3020,6 @@ completion of $U(F)$ is
 \]
 \end{lemma}
 \begin{proof}
-\uses{lem:spr-st-weights}
 For $a\in\mathcal D$, finite rational step approximations using
 the displayed level sets converge uniformly to the norm function.
 For arbitrary $a$, use
@@ -3065,7 +3073,7 @@ There is $z\in U(F)$ such that
 In particular every central multiplier unitary belongs to $S$.
 \end{lemma}
 \begin{proof}
-\uses{lem:spr-st-reconstruction, lem:spr-st-weights}
+\uses{lem:spr-st-weights}
 For $\lambda\in\{1,-1,i,-i\}$, the element
 $(u-\lambda)h$ belongs to $A$. Its fibre norm therefore extends
 to a continuous function $N_\lambda$ on $K$. Define, on $K_*$,
@@ -3162,7 +3170,7 @@ These comparisons preserve canonical stages and relative Borel
 pointclasses. The group $V/U_A$ is abelian.
 \end{theorem}
 \begin{proof}
-\uses{thm:spr-st-cover, lem:spr-st-reconstruction, cor:spr-ds-cor-closed}
+\uses{lem:spr-st-reconstruction, cor:spr-ds-cor-closed}
 The only nonformal issue for \eqref{eq:spr-part8-eq-6} is its scalar kernel. If
 $t\in V$ acts trivially on $A$, irreducibility makes each $t_x$
 scalar. Choose $u_n\in U_A$ and $s_n\in S$ such that
@@ -3280,7 +3288,7 @@ The equality is an infimum assertion; no minimising multiplier
 is claimed.
 \end{theorem}
 \begin{proof}
-\uses{lem:spr-st-unweighted, thm:spr-st-weightedreal}
+\uses{lem:spr-st-unweighted}
 For necessity fix an approximant with error at most $d$.
 If $t$ is a neighbourhood cluster value of $f$ at $x$, lower
 semicontinuity of the norm of $(a-t)h\in A$ gives
@@ -3410,7 +3418,6 @@ an explicitly specified countable weighted compact incidence
 seminorm on the locally compact Stone space.
 \end{proposition}
 \begin{proof}
-\uses{prop:spr-st-stonerelations}
 The compact neighbourhood closures have the finite intersection
 property. Lower semicontinuity of $x\mapsto\|h_x\|$ implies
 $w\geq\|h_x\|$ on their intersection. Since $\|h_x\|>0$,
@@ -3455,7 +3462,7 @@ s_1^{\operatorname{Inn}(A)}(G)\longrightarrow H.
 The inclusion is all that will be needed; equality is not asserted.
 \end{proposition}
 \begin{proof}
-\uses{lem:spr-st-reconstruction, prop:spr-st-roofpi3}
+\uses{lem:spr-st-reconstruction}
 For $g,g'\in G$, choose arbitrary fibre implementers $u_x,v_x$
 and define
 \begin{equation}\label{eq:spr-part8-eq-20}
@@ -3670,7 +3677,6 @@ Since the implementers are self-adjoint, the same bounds hold for
 $\|ha_j\|$ and $\|hb\|$.
 \end{lemma}
 \begin{proof}
-\uses{lem:spr-gd-goldstine}
 Give the real Banach space $A_{\rm sa}$ the equivalent norm
 \[
        \nu(a)=\max\{M^{-1}\|a\|,r^{-1}\|ah\|\}.
@@ -3727,7 +3733,6 @@ The convergence of the automorphisms is uniform for $t$ in a
 fixed compact interval, in each point-norm test.
 \end{corollary}
 \begin{proof}
-\uses{cor:spr-gd-exponential}
 Put $D_j=\operatorname{ad}(ia_j)$. We have $D_j\to\delta$ pointwise and
 \[
  \|D_j\|,\|\delta\|\le2M.
@@ -3763,7 +3768,6 @@ Moreover, for $a_1,\ldots,a_l\in A$ and $g_1,\ldots,g_l\in C(K)$,
 \end{equation}
 \end{lemma}
 \begin{proof}
-\uses{lem:spr-gd-central-stone}
 For an open $U\subseteq X$, write $I_U$ for its ideal and
 $z_U\in Z(A^{**})$ for the support projection, so
 $I_U^{**}=z_UA^{**}$. The correspondence preserves finite unions
@@ -3820,7 +3824,7 @@ gives the initial real-to-circle comparison for the first
 canonical automorphism stage.
 \end{theorem}
 \begin{proof}
-\uses{thm:spr-br-realfirstfactor, lem:spr-st-cutoffexp, lem:spr-gd-central-stone, lem:spr-gd-goldstine}
+\uses{lem:spr-st-cutoffexp, lem:spr-gd-central-stone, lem:spr-gd-goldstine}
 We prove continuity on $B$ for the weaker incidence topology;
 completion then gives \eqref{eq:spr-part10-eq-12}. Let a neighbourhood of the identity
 in $Q_Y$ be given. By the quotient topology it suffices to find
@@ -3928,7 +3932,7 @@ N\in\Sigma^0_3(s_\beta^N(G))
 \end{equation}
 \end{corollary}
 \begin{proof}
-\uses{thm:spr-br-realfirstfactor, thm:spr-ci-transfer, cor:spr-ds-cor-closed, cor:spr-br-firstcollapse}
+\uses{thm:spr-br-realfirstfactor, thm:spr-ci-transfer, cor:spr-ds-cor-closed}
 Theorem~\ref{thm:spr-br-realfirstfactor} and the continuous map $Q_Y\to C$
 satisfy exactly the initial-comparison hypotheses of
 Theorem~\ref{thm:spr-ci-transfer}.
@@ -4189,7 +4193,8 @@ ambiguity remains.
 
 \subsubsection{Towers realising iterated convergence}\label{sec:spr-towers-realising-iterated-convergence}
 
-A row forest will mean a countable set of nodes partitioned into leaves
+\begin{definition}\label{def:spr-row-forest}
+A \emph{row forest} is a countable set of nodes partitioned into leaves
 and nonleaves, where each nonleaf $v$ has a sequence of distinct
 children $v[0],v[1],\ldots$, every node has at most one parent, and
 there is a countable ordinal rank strictly decreasing from parent to
@@ -4198,14 +4203,15 @@ a finite or countable disjoint union of such trees, and allow selected
 \emph{nonleaf} roots to have prescribed value zero. (A forced-zero
 isolated leaf would instead be deleted from the ambient leaf index set.)
 
-Let $I$ be the leaf set. Define $H_T\leq\mathbb F_2^I$ to consist of the
+For a row forest $T$, let $I$ be its leaf set. Define $H_T\leq\mathbb F_2^I$ to consist of the
 assignments extending to values on all nodes such that each child row
 is eventually constant with value its parent, and the designated roots
 are zero. Node values, if they exist, are unique, by induction on rank.
+\end{definition}
 
 \begin{theorem}\label{thm:spr-hg-forest}
-\uses{thm:spr-hg-transport}
-For every row forest as above with countably infinitely many leaves,
+\uses{thm:spr-hg-transport, def:spr-row-forest}
+For every row forest $T$ with countably infinitely many leaves,
 there is a tower satisfying Theorem~\ref{thm:spr-hg-transport} whose integral
 inverse-limit image is exactly $H_T$.
 \end{theorem}
@@ -4934,7 +4940,7 @@ $I=\bigcap_j\ker T_{F_j}$: the first-stage gauge on $f+I$ is
 \end{equation}
 \end{lemma}
 \begin{proof}
-\uses{lem:spr-co-pathgauge, lem:spr-ur-pathgauge}
+\uses{lem:spr-co-pathgauge}
 The closure of the gradient image of the unit ball of $C(K)/I$ equals
 the closure of $T_F\{u:\|u\|_\infty\leq1\}$. Indeed, the image of
 the latter ball lies in the former, and quotient representatives with
@@ -4987,7 +4993,7 @@ and the extended gauge of $\overline{B_{N_F}}^{H_\lambda}$ is
 \end{equation}
 \end{proposition}
 \begin{proof}
-\uses{cor:spr-co-compactcollapse, prop:spr-ur-relationstages}
+\uses{cor:spr-co-compactcollapse}
 The canonical relation model proved in
 Corollary~\ref{cor:spr-co-compactcollapse} gives
 \eqref{eq:spr-ur-relationnorm}, including its factor $\tfrac12$, with the
@@ -5044,7 +5050,6 @@ starting from $B^a_0$ is
 \end{equation}
 \end{lemma}
 \begin{proof}
-\uses{lem:spr-ur-blocks}
 To check compactness, take a convergent sequence of pairs in block
 squares. Their block indices have a subsequence which is constant or
 strictly increasing. A constant subsequence stays in a single closed
@@ -5099,7 +5104,6 @@ for every countable $\beta$, where each side uses
 \eqref{eq:spr-ur-relations} for its respective initial relation.
 \end{lemma}
 \begin{proof}
-\uses{lem:spr-ur-productrelations}
 Use bounded metrics on the factors and product weights $2^{-n}$.
 A sequence of single-coordinate pairs either has a subsequence in
 one fixed closed coordinate relation or has changing coordinate
@@ -5941,7 +5945,7 @@ Pedersen length two. The pair $(1,\omega+1)$ is coordinatewise
 minimal among the franks with positive automorphism length.
 \end{theorem}
 \begin{proof}
-\uses{prop:spr-zero-profile, cor:spr-br-alllower, cor:spr-low-exclusions, thm:spr-upper-carriers, lem:spr-positive-rank-lower-bound, thm:spr-unital-dynamics}
+\uses{prop:spr-zero-profile, cor:spr-br-alllower, cor:spr-low-exclusions, thm:spr-upper-carriers, lem:spr-positive-rank-lower-bound}
 Proposition~\ref{prop:spr-zero-profile} eliminates the exceptional pair
 $(0,\tfrac12)$ in the preliminary class. For positive $d(A)$, the
 comparison theorem gives equality and excludes nonzero limit ordinals.
@@ -5981,7 +5985,7 @@ Proposition~\ref{prop:spr-diagonal-successor-form} and the finite pairs
 realised by $M_n$ are unital; the off-diagonal and limit-rank direct
 sums used for the general classification need not be. The constructions
 also do not determine every rank profile $(r(A),\ell_P(A),p(A))$.
-\subsection{Proofs of statements in Section~\ref{sec:spectral-ranks}}\label{sec:spr-encyclopaedia-proofs}
+\subsection{The notation of Section~\ref{sec:spectral-ranks}}\label{sec:spr-encyclopaedia-proofs}
 
 In the notation of this section, preliminary and liminary algebras are the
 preliminary and the liminal algebras of Definition~\ref{def:type-i-continuous-trace},
@@ -5992,44 +5996,3 @@ For unital $A$, $d(A)=\ell_{\operatorname{aut}}(A)$ and $q(A)=\ell_{\operatornam
 \eqref{eq:spr-positive-dynamical-values} is the set $V_{\mathsf{AF}}$ of
 Definition~\ref{def:la-afs-spectra}.
 
-\begin{proof}[Proof of Theorem~\ref{thm:la-spr-ranks}]
-\proves{thm:la-spr-ranks}
-\uses{prop:spr-rank-pairs, thm:spr-fell-arbitrary-pedersen, prop:spr-ra-low}
-Item (1) is Proposition~\ref{prop:spr-rank-pairs}, item (2) is
-Theorem~\ref{thm:spr-fell-arbitrary-pedersen}, and item (3) is
-Proposition~\ref{prop:spr-ra-low}.
-\end{proof}
-
-\begin{proof}[Proof of Theorem~\ref{thm:la-spr-continuous-trace}]
-\proves{thm:la-spr-continuous-trace}
-\uses{thm:spr-low-complexity, thm:spr-ct-thm-ct, cor:spr-low-exclusions, ex:spr-stable-half}
-Items (1)--(4) are Theorems~\ref{thm:spr-low-complexity} and~\ref{thm:spr-ct-thm-ct},
-Corollary~\ref{cor:spr-low-exclusions} and Example~\ref{ex:spr-stable-half}.
-\end{proof}
-
-\begin{proof}[Proof of Theorem~\ref{thm:la-spr-homogeneous}]
-\proves{thm:la-spr-homogeneous}
-\uses{prop:spr-hg-spectrum, cor:spr-ct-nonsmooth}
-Item (1) is Proposition~\ref{prop:spr-hg-spectrum}, together with $M_2$ for the value
-$0$, and item (2) is Corollary~\ref{cor:spr-ct-nonsmooth}.
-\end{proof}
-
-\begin{proof}[Proof of Theorem~\ref{thm:la-spr-upper}]
-\proves{thm:la-spr-upper}
-\uses{thm:spr-upper-carriers}
-This is Theorem~\ref{thm:spr-upper-carriers}.
-\end{proof}
-
-\begin{proof}[Proof of Theorem~\ref{thm:la-spr-classification}]
-\proves{thm:la-spr-classification}
-\uses{thm:spr-classification, rem:spr-zero}
-This is Theorem~\ref{thm:spr-classification}, with Remark~\ref{rem:spr-zero} for the
-zero algebra.
-\end{proof}
-
-\begin{proof}[Proof of Theorem~\ref{thm:la-spr-unital}]
-\proves{thm:la-spr-unital}
-\uses{prop:spr-zero-profile, thm:spr-unital-dynamics}
-Item (1) is Proposition~\ref{prop:spr-zero-profile} and item (2) is
-Theorem~\ref{thm:spr-unital-dynamics}.
-\end{proof}

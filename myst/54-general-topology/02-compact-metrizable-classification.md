@@ -1,21 +1,24 @@
 (sec-compact-metrizable-classification)=
 # Classification of compact metrizable spaces
 
-Compact metrizable spaces are coded by the compact subsets of the Hilbert cube,
+Nonempty compact metrizable spaces are coded by the nonempty compact subsets of the
+Hilbert cube,
 and homeomorphism becomes an analytic equivalence relation on a standard Borel
 space. Some classes have concrete invariants, such as the genus of a closed
 orientable surface. In general, homeomorphism of compact metrizable spaces is as
 complicated as an orbit equivalence relation of a Polish group action can be
-(Zielinski). Equipping the spaces with metrics changes the picture: isometry is
+({prf:ref}`thm-zielinski-compact-homeomorphism`), and the same holds when the spaces
+carry closed relations. Equipping the spaces with metrics changes the picture: isometry is
 smooth, while bi-Lipschitz homeomorphism is a complete $K_\sigma$ equivalence
 relation.
 
 :::{prf:definition} Compact metrizable structures
 :label: def-compact-metrizable-structure
 
-Every compact metrizable space is homeomorphic to a compact subset of the
-Hilbert cube $Q=[0,1]^{\mathbb{N}}$ ({prf:ref}`thm-hilbert-cube`), and the
-space $K(Q)$ of compact subsets of $Q$, with the Vietoris topology, is compact
+All spaces in this entry are nonempty. Every compact metrizable space is homeomorphic
+to a compact subset of the Hilbert cube $Q=[0,1]^{\mathbb{N}}$
+({prf:ref}`thm-hilbert-cube`), and the space $K(Q)$ of nonempty compact subsets of
+$Q$, with the Vietoris topology ({prf:ref}`prop-homeomorphism-compact`), is compact
 metrizable (Section 1.1 of {cite}`Gao2009`); so homeomorphism of compact metrizable
 spaces is an equivalence relation on $K(Q)$. For a countable relational language
 $L$, a *compact metrizable $L$-structure* is a compact metrizable space $M$
@@ -36,36 +39,35 @@ orientable surfaces is Borel bireducible with $\mathrm{id}(\mathbb{N})$
 (Example 15.1.1 of {cite}`Gao2009`).
 :::
 
-:::{prf:theorem} Kechris–Solecki, Zielinski
+:::{prf:theorem} Rosendal–Zielinski
 :label: thm-zielinski
 
-Homeomorphism of compact metrizable spaces is Borel bireducible with the
-universal orbit equivalence relation $E_{\mathrm{orb}}$
-({prf:ref}`thm-universal-orbit-er`). That it is Borel reducible to an orbit
-equivalence relation of a Polish group action is a theorem of Kechris and
+For every countable relational language $L$, homeomorphic isomorphism of compact
+metrizable $L$-structures is Borel bireducible with the universal orbit equivalence
+relation $E_{\mathrm{orb}}$ ({prf:ref}`thm-universal-orbit-er`)
+(Proposition 2.1 of {cite}`RosendalZielinski2018`). The case of the empty language is
+homeomorphism of compact metrizable spaces
+({prf:ref}`thm-zielinski-compact-homeomorphism`). In that case the reduction to an
+orbit equivalence relation of a Polish group action is a theorem of Kechris and
 Solecki, reproved by Farah, Toms and Törnquist
 (Theorem 1.4 of {cite}`FarahTomsTornquist2014`); the reduction of $E_{\mathrm{orb}}$
-to it is Zielinski's, building on Sabok's work on Choquet simplices
+to homeomorphism is Zielinski's, building on Sabok's work on Choquet simplices
 (Theorem 1 and Section 1 of {cite}`Zielinski2016`; Section 1 and proof of Proposition 2.1 of {cite}`RosendalZielinski2018`). This
 settles an open problem, posed for instance by Gao and Kechris
-(Section 1 of {cite}`Zielinski2016`). More
-generally, for every countable relational language $L$, homeomorphic isomorphism
-of compact metrizable $L$-structures is Borel bireducible with $E_{\mathrm{orb}}$
-(Proposition 2.1 of {cite}`RosendalZielinski2018`). Compare
-{prf:ref}`prop-homeomorphism-compact`, where ${=^+}$ gives the first lower
-bound.
+(Section 1 of {cite}`Zielinski2016`).
 :::
 
 :::{prf:corollary}
 :label: cor-commutative-cstar-complete
 
-The map $K\mapsto C(K)$ is a Borel reduction of $E_{\mathrm{orb}}$ to isomorphism of
-separable unital commutative C*-algebras, and the map taking $K$ to its simplex
-of Borel probability measures is a Borel reduction of $E_{\mathrm{orb}}$ to affine
-homeomorphism of metrizable Choquet simplices (Section 1 of {cite}`RosendalZielinski2018`).
+The map $K\mapsto C(K)$ is a Borel reduction of homeomorphism of compact metrizable
+spaces to isomorphism of separable unital commutative C*-algebras, and the map taking
+$K$ to its simplex of Borel probability measures is a Borel reduction of the same
+relation to affine homeomorphism of metrizable Choquet simplices (Section 1 of {cite}`RosendalZielinski2018`).
 Both relations are Borel reducible to orbit equivalence relations of Polish group
 actions ({prf:ref}`thm-separable-cstar-orbit` and {prf:ref}`thm-nuclear-turbulent`),
-so both are Borel bireducible with $E_{\mathrm{orb}}$. Compare Sabok's theorem for
+so both are Borel bireducible with $E_{\mathrm{orb}}$
+({prf:ref}`thm-zielinski-compact-homeomorphism`). Compare Sabok's theorem for
 simple separable C*-algebras ({prf:ref}`thm-sabok`) and Gelfand duality
 ({prf:ref}`thm-commutative-gelfand-naimark`).
 :::

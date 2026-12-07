@@ -6,9 +6,10 @@ This section reproduces, from the preprint of LogicArtificialis
 proofs of the results stated in [](#sec-cohomological-length-groupoids). The text is that of the
 preprint, with British spelling: its sections appear as subsections, its
 macros are expanded and its labels renamed, and its introduction, which
-contains no statements, is left out. The preprint has not been refereed. The
-last subsection derives the statements of [](#sec-cohomological-length-groupoids) from those of the
-preprint.
+contains no statements, is left out. The preprint has not been refereed. Each result of [](#sec-cohomological-length-groupoids) is proved under its statement there, from those of the preprint.
+As the encyclopaedia requires every result to be proved or sourced, the sources
+of {prf:ref}`lem-gcl-phantom-vs-delta` and {prf:ref}`lem-gcl-airo2`, which the
+preprint names in its text, are named in their headers.
 
 (sec-gcl-phantom-groups)=
 ## Background notions
@@ -133,7 +134,7 @@ p, & \text{otherwise}.
 \end{cases}
 $$ (eq-gcl-delta-transfer)
 
-:::{prf:lemma}
+:::{prf:lemma} Corollary 2.4 of {cite}`LupiniNormalizer2026`
 :label: lem-gcl-phantom-vs-delta
 
 For every homogeneous space with a Polish
@@ -171,7 +172,7 @@ Borel-length assertions, in items (1) and (2), rest on Amended
 Theorem 3.3 of {cite}`LupiniErratum2026`, which replaces the
 potential-$\mathbf{\Sigma }_{2}^{0}$ criterion of Theorem 3.3(2) of {cite}`LupiniJEMS2026`; the statement below is Lemma 2.5 of {cite}`LupiniNormalizer2026`.
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 2.5 of {cite}`LupiniNormalizer2026`
 :label: lem-gcl-airo2
 
 Let $\varphi :E/N\rightarrow F/M$ be an injective
@@ -4983,59 +4984,3 @@ Together these are the only unresolved unequal-pair possibilities in
 These questions concern failure of equality between the two lengths;
 determining which common fractional values $(L,L)$ occur is a separate
 realisation problem.
-
-(sec-gcl-encyclopaedia-proofs)=
-## Proofs of statements in [](#sec-cohomological-length-groupoids)
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`prop-la-gcl-first-solecki`.* This is {prf:ref}`prop-gcl-first-uniform-solecki-subgroups`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-la-gcl-closed-range`.* This is {prf:ref}`thm-gcl-compact-open-real-closed-range`; the projection
-$\pi_{\mathrm c}$ fixes every value at most $1$, so the projected and the
-unprojected lengths vanish together.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`prop-la-gcl-zero-half`.* This is {prf:ref}`prop-gcl-value-zero-half-equivalence`, in which the
-projection $\pi_{\mathrm c}$ fixes every value involved.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-la-gcl-coefficients`.* This is {prf:ref}`thm-gcl-additive-coefficients`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-la-gcl-open-source`.* This is {prf:ref}`thm-gcl-open-source-exclusion`; since $\pi_{\mathrm c}$ is
-monotone and fixes $1$, a projected length is at least $1$ exactly when the
-length is.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-la-gcl-value-pairs`.* This is {prf:ref}`thm-gcl-value-pairs`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`ex-la-gcl-rotation`.* This is {prf:ref}`ex-gcl-best-irrational-rotation`; the projected values
-$0$ and $\tfrac12$ found there are the lengths themselves.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`ex-la-gcl-nonopen`.* This is {prf:ref}`ex-gcl-nonopen-source-effective`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`cor-la-gcl-cartan`.* The groupoid assertions are those of {prf:ref}`thm-gcl-value-pairs` for groupoids
-with open source map, and the rest is
-{prf:ref}`cor-gcl-open-source-cartan-value-pairs`.
-:::

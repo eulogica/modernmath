@@ -3,14 +3,18 @@
 **Website: <https://modernmath.com>** (MyST version, each area at
 modernmath.com/*area*/; the LaTeX version of the whole encyclopaedia is at
 <https://modernmath.com/latex/>, the interactive proof tree of all statements at
-<https://modernmath.com/proof-tree/>, and the proof trees of the main results at
-<https://modernmath.com/proof-tree/main/>). Every page links to its source file in
+<https://modernmath.com/proof-tree/>, the proof trees of the main results at
+<https://modernmath.com/proof-tree/main/>, and the dependency graph of each area, with
+the Obsidian vaults to download, at <https://modernmath.com/depgraph/>; each entry shows
+its own graph under its title; the atlas, every statement on one map by how much of what
+it rests on remains to be formalised, is at <https://modernmath.com/atlas/>). Every page
+links to its source file in
 this repository. To propose a change, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 A living, hypertextual encyclopaedia of modern mathematics. Editor:
 LogicArtificialis. Its entries are arranged in the tree of the Mathematics Subject
 Classification, MSC2020 ([msc/README.md](msc/README.md)): each lies in the area of its
-primary MSC2020 code, and ten areas hold entries so far, from mathematical logic and
+primary MSC2020 code, and eleven areas hold entries so far, from mathematical logic and
 foundations to general topology. **Prototype**: the seed entries were drafted with AI
 assistance from the cited literature and still await expert review. ModernMath
 was formed on 28 November 2026 by merging five wikis into nine parts (MERGE-PLAN.md);
@@ -66,7 +70,8 @@ myst start                   # live preview at http://localhost:3000
 myst build --html            # static site in myst/_build/html
 ```
 
-The GitHub workflow builds everything on every push and publishes the `main`
+The GitHub workflow builds everything on every push to `main` and on every pull
+request (builds of different branches never cancel each other), and publishes the `main`
 branch to <https://modernmath.com> through GitHub Pages: the mystmd
 build at the root and the LaTeX build under `/latex/`.
 

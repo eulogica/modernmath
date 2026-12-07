@@ -1,6 +1,9 @@
 # The Lean project that reads Mathlib for ModernMath (see formal/README.md): it only
 # depends on Mathlib, at the commit pinned in formal/sources.yaml (keep the two equal).
+# ModernMath's Lean code is released under the Apache License 2.0, Mathlib's licence
+# (LICENSE, beside this file), so that it can be proposed to Mathlib (LEAN-PLAN.md).
 name = "modernmath_formal"
+license = "Apache-2.0"
 
 [[require]]
 name = "mathlib"

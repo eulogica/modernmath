@@ -117,7 +117,7 @@ groups of finite rank, which form a strictly increasing sequence
 groups is Borel complete ({prf:ref}`thm-paolini-shelah`), as is isomorphism of
 AF algebras ({prf:ref}`thm-af-borel-complete`). Isomorphism of separable
 C*-algebras ({prf:ref}`thm-sabok`), homeomorphism of compact metrizable
-spaces ({prf:ref}`thm-zielinski`) and linear isometry of separable Banach
+spaces ({prf:ref}`thm-zielinski-compact-homeomorphism`) and linear isometry of separable Banach
 spaces ({prf:ref}`thm-melleray-isometry`) are Borel bireducible with
 $E_{\mathrm{orb}}$, while conjugacy of ergodic measure-preserving
 transformations is not Borel ({prf:ref}`thm-conjugacy-not-borel`).
