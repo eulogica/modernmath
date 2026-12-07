@@ -6,4 +6,21 @@
 #     reason: why, in a sentence (shown on the result's tag page)
 #
 # Leave a result out to keep the flag read off its sources.
-{}
+"lem:block-cube-extension":
+  status: preprint
+  reason: Proved in this entry, after an unpublished manuscript; no published source is cited.
+"lem:hypograph-roofs":
+  status: preprint
+  reason: Proved in this entry, after an unpublished manuscript; no published source is cited.
+"lem:hypograph-star-convex":
+  status: preprint
+  reason: Proved in this entry, after an unpublished manuscript; no published source is cited.
+"lem:hypograph-recovery":
+  status: preprint
+  reason: Proved in this entry, after an unpublished manuscript; no published source is cited.
+"prop:star-convex-coding":
+  status: preprint
+  reason: Proved in this entry, after an unpublished manuscript; no published source is cited.
+"cor:star-convex-continua":
+  status: preprint
+  reason: Proved in this entry, after an unpublished manuscript; no published source is cited.
