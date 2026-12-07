@@ -1207,10 +1207,10 @@ def main():
             it = items[label]
             text = f'{KIND_ABBR.get(it["kind"], it["kind"])} {it["num"]}'
             if it["title"]:
-                text += "\\n" + it["title"]
+                text += "\\n" + dot_text(it["title"])
             fill = KIND_FILL.get(it["kind"], "#ffffff")
             shape = "box" if it["kind"] == "Definition" else "ellipse"
-            tip = name_of(label).replace('"', "'")
+            tip = name_of(label).replace('"', "'").replace("\\", "")
             return (f'"{label}" [label="{text}", shape={shape}, style=filled, fillcolor="{fill}", '
                     f'URL="{it["page"]}#{label}", target="_top", tooltip="{tip} - Tag {it["tag"]}", '
                     f'fontname="Helvetica", fontsize=10, margin="0.08,0.03"{node_style(label)}]')
