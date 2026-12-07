@@ -139,9 +139,9 @@ $$
 \sigma<\sigma+\tfrac12-\varepsilon<\sigma+\tfrac12<\sigma+\tfrac12+\varepsilon<\sigma+1.
 $$
 
-The indices are the \emph{ordinals} $\alpha$, the \emph{half-stage} values
-$\alpha+\tfrac12$, the \emph{upper fractional} values
-$\alpha+\tfrac12+\varepsilon$ and the \emph{lower fractional} values
+The indices are the *ordinals* $\alpha$, the *half-stage* values
+$\alpha+\tfrac12$, the *upper fractional* values
+$\alpha+\tfrac12+\varepsilon$ and the *lower fractional* values
 $\sigma+\tfrac12-\varepsilon$, $\sigma$ a successor. These are formal symbols,
 not ordinal fractions or real perturbations; the
 symbol $\varepsilon$ occurs only as part of them. Addition on the left by a
