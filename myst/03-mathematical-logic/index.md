@@ -87,19 +87,6 @@ $G/H$ is the space of left cosets $gH$, as in {cite}`BeckerKechris1996`. In
 reproduce the manuscript {cite}`LupiniPolishSubgroups2026`, the conventions of
 the manuscript apply: $\mathbb{N}=\{1,2,\dots\}$ and $\omega=\{0,1,\dots\}$.
 
-**Status of the entries on Polish subgroups.**
-[](#sec-polish-subgroups) to [](#sec-operator-ranges) were drafted with the
-help of an AI assistant from Lupini's manuscript
-{cite}`LupiniPolishSubgroups2026` and from the full texts of the works cited,
-with the attributions and locators checked against the full texts or against
-the manuscript's own record of its verified sources, and the journal records
-against Crossref. Their terminology, in which Polish subgroups are the
-subgroups usually called Polishable, is that of the manuscript.
-[](#sec-proofs-polish-subgroups) to [](#sec-proofs-operator-ranges) reproduce
-the manuscript itself, an amended edition of the paper {cite}`LupiniJEMS2026`
-that incorporates the corrections of its Corrigendum
-{cite}`LupiniCorrigendum2026`; it has not been refereed.
-
 ```{toctree}
 :maxdepth: 1
 :glob:
