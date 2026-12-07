@@ -339,8 +339,11 @@ possibly the last two coordinates of block $n$. The *hypograph space* of $K$
 is
 
 $$
-Z_K=(A\times\{0\})\cup\bigcup_{n\geq1}
-\bigl((R_n\times I_n)\cup(S_{K,n}\times J_n)\bigr)\subseteq H\times[0,3]\times D.
+\begin{aligned}
+Z_K&=(A\times\{0\})\cup\bigcup_{n\geq1}
+\bigl((R_n\times I_n)\cup(S_{K,n}\times J_n)\bigr)\\
+&\subseteq H\times[0,3]\times D.
+\end{aligned}
 $$
 
 Its *core* is $A\times\{0\}$, its *pages* of index $n$ are $R_n\times I_n$, attached to
