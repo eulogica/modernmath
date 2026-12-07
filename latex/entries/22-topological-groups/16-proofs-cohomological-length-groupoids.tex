@@ -5,9 +5,10 @@ This section reproduces, from the preprint of LogicArtificialis
 proofs of the results stated in Section~\ref{sec:cohomological-length-groupoids}. The text is that of the
 preprint, with British spelling: its sections appear as subsections, its
 macros are expanded and its labels renamed, and its introduction, which
-contains no statements, is left out. The preprint has not been refereed. The
-last subsection derives the statements of Section~\ref{sec:cohomological-length-groupoids} from those of the
-preprint.
+contains no statements, is left out. The preprint has not been refereed. Each result of Section~\ref{sec:cohomological-length-groupoids} is proved under its statement there, from those of the preprint.
+As the encyclopaedia requires every result to be proved or sourced, the sources
+of Lemmas~\ref{lem:gcl-phantom-vs-delta} and~\ref{lem:gcl-airo2}, which the
+preprint names in its text, are named in their headers.
 
 \subsection{Background notions}
 
@@ -124,7 +125,7 @@ p, & \text{otherwise}.
 \end{cases}
 \end{equation}
 
-\begin{lemma}
+\begin{lemma}[{\protect\cite[Corollary~2.4]{LupiniNormalizer2026}}]
 \label{lem:gcl-phantom-vs-delta} For every homogeneous space with a Polish
 cover, $\ell _{\mathbf{\Delta }}=\theta \circ \ell _{\mathrm{Ph}}$.
 Equivalently, the Borel and phantom lengths agree except that, for a
@@ -158,7 +159,7 @@ Borel-length assertions, in items (1) and (2), rest on \cite[Amended
 Theorem~3.3]{LupiniErratum2026}, which replaces the
 potential-$\mathbf{\Sigma }_{2}^{0}$ criterion of \cite[Theorem~3.3(2)]{LupiniJEMS2026}; the statement below is \cite[Lemma~2.5]{LupiniNormalizer2026}.
 
-\begin{lemma}
+\begin{lemma}[{\protect\cite[Lemma~2.5]{LupiniNormalizer2026}}]
 \label{lem:gcl-airo2} Let $\varphi :E/N\rightarrow F/M$ be an injective
 Borel-definable map between homogeneous spaces with Polish covers. Then:
 
@@ -465,7 +466,6 @@ uniform topologies. Consequently,
 \end{proposition}
 
 \begin{proof}
-\uses{prop:gcl-first-uniform-solecki-subgroups}
 We first prove a bounded approximation claim. Let $c\in Z_{\mathrm{b}}^{1}(G;
 \mathbb{R})$, put $R=\Vert c\Vert _{\infty }$, and, for $x\in G^{(0)}$,
 define 
@@ -711,7 +711,6 @@ K}|f(r(\gamma ))-f(s(\gamma ))|\qquad (f\in C(X,\mathbb{R}));
 \end{theorem}
 
 \begin{proof}
-\uses{thm:gcl-compact-open-real-closed-range}
 By the zero-stage definition of the cohomological length, condition~(1) says
 that $B^{1}(G;\mathbb{R})$ is closed in $Z^{1}(G;\mathbb{R})$, equivalently
 that $H^{1}(G;\mathbb{R})$ is Hausdorff, and condition~(3) says that $
@@ -850,7 +849,6 @@ and $H^{1}(G;\mathbb{T})$ is countable.
 \end{theorem}
 
 \begin{proof}
-\uses{thm:gcl-proper-haar-averaging}
 The Haar system makes the range map open, so the quotient map from
 $G^{(0)}$ onto its orbit space $G\backslash G^{(0)}$ is open. Properness
 makes the orbit space locally compact and Hausdorff; it is second countable
@@ -1259,7 +1257,6 @@ displayed sheaf degree-two term is not asserted.
 \end{proposition}
 
 \begin{proof}
-\uses{prop:gcl-six-tu-mixed-bockstein}
 Every nerve space $G^{(n)}$ is Polish and hence paracompact. The exponential
 sequence of simplicial sheaves 
 \begin{equation*}
@@ -1908,7 +1905,6 @@ distinct representatives $w_k$ are needed, and if $\check{\mathrm{H}}^{1}(X;
 \end{lemma}
 
 \begin{proof}
-\uses{lem:gcl-value-degree-decomposition}
 By \eqref{eq:gcl-bruschlinsky-identification}, $\exp_i C(X,\mathbb{R})$ is an
 open subgroup of $C(X,\mathbb{T})$ whose index is the cardinality of the
 countable group $\check{\mathrm{H}}^{1}(X;\mathbb{Z})$. Choose one $w_k$
@@ -1953,7 +1949,7 @@ B^{1}(G;\mathbb{T})\mathbin{\cdot}\exp _{i}(S_{\mathbb{R}})\subseteq S_{
 \end{theorem}
 
 \begin{proof}
-\uses{lem:gcl-groupoid-local-exponential-comparison, thm:gcl-value-stage-one-exponential-formula, lem:gcl-value-degree-decomposition}
+\uses{lem:gcl-groupoid-local-exponential-comparison, lem:gcl-value-degree-decomposition}
 For $\delta>0$ put
 $\mathcal{U}_{\delta }=\{u\in C(X,\mathbb{T}):\Vert u-1\Vert _{\infty
 }<\delta \}$. The sets $\partial\mathcal{B}_\eta$ and $
@@ -2080,7 +2076,7 @@ S_{\mathbb{T}}=B^{1}(G;\mathbb{T})\mathbin{\cdot}\exp _{i}(S_{\mathbb{R}}).
 \end{corollary}
 
 \begin{proof}
-\uses{lem:gcl-value-degree-decomposition, rem:gcl-value-stage-one-obstructions, cor:gcl-value-stage-one-equality-no-obstructions, thm:gcl-value-stage-one-exponential-formula}
+\uses{lem:gcl-value-degree-decomposition, rem:gcl-value-stage-one-obstructions, thm:gcl-value-stage-one-exponential-formula}
 By the Bruschlinsky identification~\eqref{eq:gcl-bruschlinsky-identification},
 the degree representatives in Lemma~\ref{lem:gcl-value-degree-decomposition} may
 be chosen from a finite list. Fix $\sigma\in S_{\mathbb{T}}$ and a sequence $
@@ -2129,7 +2125,7 @@ Equivalently,
 \end{theorem}
 
 \begin{proof}
-\uses{lem:gcl-groupoid-radial-rigidity, thm:gcl-value-uniform-closed-range, def:gcl-bounded-cohomological-length, prop:gcl-first-uniform-solecki-subgroups}
+\uses{lem:gcl-groupoid-radial-rigidity, def:gcl-bounded-cohomological-length, prop:gcl-first-uniform-solecki-subgroups}
 Suppose first that $B_{\mathrm{b}}^{1}(G;\mathbb{R})$ is uniformly closed.
 The induced continuous linear bijection 
 \begin{equation*}
@@ -2727,7 +2723,6 @@ such that
 \end{lemma}
 
 \begin{proof}
-\uses{lem:gcl-groupoid-terminal-gauges}
 The disks $D_{\gamma,a}$ are closed, balanced and convex, and
 $D_{\gamma,a}=aD_{\gamma,1}$. For every continuous seminorm $h$ of
 $E_\gamma$, continuity of $N\to E_\gamma$ gives a constant $C_h$ with
@@ -2796,7 +2791,7 @@ In particular, if $c\in V_\gamma$, then
 \end{lemma}
 
 \begin{proof}
-\uses{lem:gcl-groupoid-terminal-gauges, lem:gcl-groupoid-terminal-twisted-calculus}
+\uses{lem:gcl-groupoid-terminal-gauges}
 We prove the two assertions simultaneously by transfinite induction.
 At stage zero, assertion (1) follows from
 \eqref{eq:gcl-groupoid-terminal-twisted-pointwise}, since $E_0$ carries the
@@ -3581,7 +3576,7 @@ classes have positive quotient systole:
 \end{proposition}
 
 \begin{proof}
-\uses{prop:gcl-first-uniform-solecki-subgroups, prop:gcl-six-closed-integral-lattice-criterion, lem:gcl-airo2}
+\uses{prop:gcl-first-uniform-solecki-subgroups, lem:gcl-airo2}
 Set 
 \begin{equation*}
 L=B_{\mathrm{b}}^{1}(G;\mathbb{R})+\Lambda ,\qquad B_{\mathbb{T}}=B^{1}(G;
@@ -3704,7 +3699,7 @@ bounded integral classes are torsion.
 \end{corollary}
 
 \begin{proof}
-\uses{prop:gcl-six-closed-integral-lattice-criterion, cor:gcl-six-bounded-integral-torsion-criterion}
+\uses{prop:gcl-six-closed-integral-lattice-criterion}
 The vanishing hypothesis says precisely that every element of $Z_{\mathrm{b}
 }^1(G;2\pi\mathbb{Z})$ is a real coboundary. Thus, in the notation of
 Proposition~\ref{prop:gcl-six-closed-integral-lattice-criterion}, one has $
@@ -4205,67 +4200,3 @@ Theorem~\ref{thm:gcl-value-pairs}. The pair $(0,1/2)$ is realised.
 These questions concern failure of equality between the two lengths;
 determining which common fractional values $(L,L)$ occur is a separate
 realisation problem.
-
-\subsection{Proofs of statements in Section~\ref{sec:cohomological-length-groupoids}}\label{sec:gcl-encyclopaedia-proofs}
-
-\begin{proof}[Proof of Proposition~\ref{prop:la-gcl-first-solecki}]
-\proves{prop:la-gcl-first-solecki}
-\uses{prop:gcl-first-uniform-solecki-subgroups}
-This is Proposition~\ref{prop:gcl-first-uniform-solecki-subgroups}.
-\end{proof}
-
-\begin{proof}[Proof of Theorem~\ref{thm:la-gcl-closed-range}]
-\proves{thm:la-gcl-closed-range}
-\uses{thm:gcl-compact-open-real-closed-range}
-This is Theorem~\ref{thm:gcl-compact-open-real-closed-range}; the projection
-$\pi_{\mathrm c}$ fixes every value at most $1$, so the projected and the
-unprojected lengths vanish together.
-\end{proof}
-
-\begin{proof}[Proof of Proposition~\ref{prop:la-gcl-zero-half}]
-\proves{prop:la-gcl-zero-half}
-\uses{prop:gcl-value-zero-half-equivalence}
-This is Proposition~\ref{prop:gcl-value-zero-half-equivalence}, in which the
-projection $\pi_{\mathrm c}$ fixes every value involved.
-\end{proof}
-
-\begin{proof}[Proof of Theorem~\ref{thm:la-gcl-coefficients}]
-\proves{thm:la-gcl-coefficients}
-\uses{thm:gcl-additive-coefficients}
-This is Theorem~\ref{thm:gcl-additive-coefficients}.
-\end{proof}
-
-\begin{proof}[Proof of Theorem~\ref{thm:la-gcl-open-source}]
-\proves{thm:la-gcl-open-source}
-\uses{thm:gcl-open-source-exclusion}
-This is Theorem~\ref{thm:gcl-open-source-exclusion}; since $\pi_{\mathrm c}$ is
-monotone and fixes $1$, a projected length is at least $1$ exactly when the
-length is.
-\end{proof}
-
-\begin{proof}[Proof of Theorem~\ref{thm:la-gcl-value-pairs}]
-\proves{thm:la-gcl-value-pairs}
-\uses{thm:gcl-value-pairs}
-This is Theorem~\ref{thm:gcl-value-pairs}.
-\end{proof}
-
-\begin{proof}[Proof of Example~\ref{ex:la-gcl-rotation}]
-\proves{ex:la-gcl-rotation}
-\uses{ex:gcl-best-irrational-rotation}
-This is Example~\ref{ex:gcl-best-irrational-rotation}; the projected values
-$0$ and $\tfrac12$ found there are the lengths themselves.
-\end{proof}
-
-\begin{proof}[Proof of Example~\ref{ex:la-gcl-nonopen}]
-\proves{ex:la-gcl-nonopen}
-\uses{ex:gcl-nonopen-source-effective}
-This is Example~\ref{ex:gcl-nonopen-source-effective}.
-\end{proof}
-
-\begin{proof}[Proof of Corollary~\ref{cor:la-gcl-cartan}]
-\proves{cor:la-gcl-cartan}
-\uses{cor:gcl-open-source-cartan-value-pairs, thm:gcl-value-pairs}
-The groupoid assertions are those of Theorem~\ref{thm:gcl-value-pairs} for groupoids
-with open source map, and the rest is
-Corollary~\ref{cor:gcl-open-source-cartan-value-pairs}.
-\end{proof}

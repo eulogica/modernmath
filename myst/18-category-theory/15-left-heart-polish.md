@@ -8,7 +8,7 @@ have Borel lifts, were introduced by Bergfalk, Lupini and Panagiotopoulos
 (Definitions 3.1 and 3.2 of {cite}`BergfalkLupiniPanagiotopoulos2024a`), who showed
 that Ext of countable groups and other invariants of homological algebra and
 algebraic topology are functors with values in them
-(Section 1 of {cite}`Lupini2024Heart`). The editor's paper {cite}`Lupini2024Heart`
+(Section 1 of {cite}`Lupini2024Heart`). Lupini's paper {cite}`Lupini2024Heart`
 shows that the abelian groups with a Polish cover form the left heart of the
 category $\mathbf{PAb}$ of abelian Polish groups
 ([](#sec-categories-abelian-groups)), and that the same holds for its

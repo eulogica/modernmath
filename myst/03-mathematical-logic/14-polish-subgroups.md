@@ -5,7 +5,7 @@ A continuous homomorphism between Polish groups can have a range that is far
 from closed. Its range nevertheless carries a natural Polish group topology,
 inherited from the quotient by the kernel, and is a Borel subset of the
 target. These ranges are the Polish subgroups of this section. The
-terminology is that of the editor's manuscript {cite}`LupiniPolishSubgroups2026`,
+terminology is that of Lupini's manuscript {cite}`LupiniPolishSubgroups2026`,
 which is adopted throughout the encyclopaedia; in most of the literature these
 subgroups are called Polishable. Solecki's canonical approximation of a Polish
 subgroup by a decreasing transfinite sequence of Polish subgroups connects its
@@ -139,6 +139,14 @@ for every Borel subgroup $H$ of $G$, with no normality assumption
 the equivalence is Propositions 5.1–5.2 of {cite}`HKL1998`.
 :::
 
+:::{prf:proof}
+The equivalence is {prf:ref}`thm-cc-polishable-complexity`(3), and its case
+$\Gamma=\boldsymbol{\Pi}^0_1$ is the assertion on closed subgroups. For
+arbitrary Borel subgroups, the cases $\boldsymbol{\Sigma}^0_2$ and
+$\boldsymbol{\Pi}^0_\xi$ are {prf:ref}`prop-cc-criterion`
+and {prf:ref}`prop-cc-borel-multiplicative`.
+:::
+
 :::{prf:definition} Solecki subgroups and Solecki rank
 :label: def-cc-solecki-subgroups
 
@@ -180,6 +188,10 @@ $\boldsymbol{\Pi}^0_{1+\alpha+1}$ subgroup of $G$ containing $H$
 (Section 5 of {cite}`LupiniPolishSubgroups2026`).
 :::
 
+:::{prf:proof}
+This is {prf:ref}`thm-cc-characterize-solecki`.
+:::
+
 :::{prf:theorem} Farah–Solecki
 :label: thm-farah-solecki
 
@@ -198,6 +210,10 @@ $H\in\boldsymbol{\Sigma}^0_{1+\lambda+2}(G)$, then
 $H\in\boldsymbol{\Sigma}^0_{1+\lambda+1}(G)$. For positive limits $\lambda$
 this follows from Theorem 4.1(iii) of {cite}`HKL1998`; the case $\lambda=0$ is
 proved in Section 6 of {cite}`LupiniPolishSubgroups2026`.
+:::
+
+:::{prf:proof}
+This is {prf:ref}`prop-cc-hkl2`.
 :::
 
 :::{prf:theorem} {cite:t}`Hjorth2006`

@@ -86,6 +86,19 @@ A result belongs to one entry, the one whose subject it is; other entries cite i
 by its label instead of stating it again. Before adding a definition or theorem,
 search the whole encyclopaedia for it (`grep -rn "label{" latex/entries`).
 
+**Where proofs go.** A proof comes straight after its statement, in the same entry,
+in both versions. The one exception is a Proofs entry, which reproduces a preprint:
+there a proof stays where the preprint puts it (the proof of a main result stated in
+the introduction comes after the lemmas it uses), with `\proves{label}`, and so
+does a proof that one Proofs entry gives of another's statement. A result of an
+entry for readers whose argument is in a Proofs entry is proved under its statement
+by a short proof that cites the results of the Proofs entry ("This is
+Theorem~\ref{...}"), with those results in its `\uses`. Both sites show every proof
+folded under its statement: they move the proofs placed elsewhere there, leaving a
+note at the old place, and show, inside a proof on a page for readers, the
+statements of the Proofs entries in its `\uses` with their proofs (see "MyST
+version" below). Do not copy a proof by hand.
+
 ## Rules for content
 
 1. **Never invent mathematics or attributions.** Every theorem attributed to
@@ -111,8 +124,36 @@ search the whole encyclopaedia for it (`grep -rn "label{" latex/entries`).
    topological groups and compact spaces are Hausdorff; actions are left actions;
    uniformities as in the definition of right uniformly continuous functions
    (`def:ruc` / `def-ruc`).
-6. Seed entries were drafted with AI assistance and are marked as not yet
-   reviewed in the introduction of their area. Keep that note accurate.
+6. The editor of ModernMath is LogicArtificialis. Never call Martino Lupini
+   "the editor": name him as the entry's attributions do (Lupini, or
+   LogicArtificialis for the preprints whose results are credited to it).
+   The introductions of the areas carry no status notes on the entries.
+7. **Write every entry so that it can become a roadmap for Tau Ceti** (LEAN-PLAN.md,
+   "Exporting to Tau Ceti as roadmaps"): each statement unambiguous, with its
+   hypotheses stated; no gaps, so every statement's `\uses` lists everything it
+   rests on; a definition with its basic theory; the notions of Mathlib and Tau Ceti
+   named as they name them; conventions fixed in the area's introduction; the text
+   timeless and definite (what holds, never "optional" or "later", no account of how
+   it was revised). This is the standard for the entries already written as well as
+   for new ones: `python3 latex/tools/roadmap_ready.py` reports, entry by entry, what
+   can be checked mechanically (references missing from `\uses`, statements that lean
+   on text outside them, results with no proof and no source, definitions that no
+   result uses, statements that depend on themselves through `\uses`: a roadmap is
+   built in layers, so the dependencies have no cycles, and a proof never lists its
+   own statement). In a Proofs entry the reproduced text is amended where this rule
+   requires it, and the entry's introduction lists the amendments: a source the
+   preprint names in its text goes into the statement's header, an argument it gives
+   in its text becomes the proof, a deduction it leaves out is written as a proof that
+   begins "(Added for the encyclopaedia.)", and a statement that leans on the text
+   around it states its hypotheses, uses a definition, or names the place that fixes
+   its notation ("With the notation of Section~\ref{...}"); a reference that only
+   points to another statement says so ("compare", "see also"); and a statement that
+   bundles a result with a consequence of later results, so that it depends on itself
+   through them, is split in two. Apart from these
+   amendments and the editorial changes each introduction names (spelling, macros,
+   labels), the reproduced text is kept as it is. The export keeps the tree of
+   ModernMath: the MSC2020 codes, not Tau Ceti's list of roadmaps, decide where an
+   entry lies.
 
 ## The tree of ModernMath (`msc/`)
 
@@ -169,7 +210,18 @@ proof trees. `formal/README.md` explains the files and the steps. The rules for
 content apply: link a declaration only after reading it, at the pinned commit,
 against the statement, and say in the link's note how the two differ. Links
 belong to the area of their statement's entry. Run `python3 formal/tools/check.py` after
-changing them.
+changing them. Link to Mathlib when it formalises the statement, and otherwise to
+Tau Ceti (`source: tauceti`), a library downstream of Mathlib written by AI
+contributors under human-directed roadmaps; ModernMath's Lean code imports in the
+same order (formal/README.md, "Mathlib first, then Tau Ceti"). Both sites show the
+full code of each linked declaration, read by `formal/tools/locate.py` from a
+checkout of the library at the pinned commit, with its credit; run it again after
+changing links. LEAN-PLAN.md plans the next step:
+Lean code for every definition, and Lean code and certificates for every result, in
+ModernMath's own Lean library. That code is released under the Apache License 2.0,
+Mathlib's licence (`formal/lean/LICENSE`), and is written to Mathlib's standards
+(its file header, naming conventions, style and documentation guidelines) so that
+it can be submitted to Mathlib.
 
 ## LaTeX version (`latex/`)
 
@@ -239,26 +291,35 @@ changing them.
   same step labels every proof `proof-<label>` (from its LaTeX twin: the proofs
   of an entry come in the same order in both versions) and adds after every
   statement a short block of links, from the `\uses` lists: what the statement
-  and its proof use, what uses it, where its proof is when that is in another
-  entry, its tag and its proof tree. On the LaTeX site `postprocess.py` adds
-  the same block. Its style is in `myst/encyclopaedia.css`.
+  and its proof use, what uses it, its tag and its proof tree. On the LaTeX site
+  `postprocess.py` adds the same block. Its style is in `myst/encyclopaedia.css`.
+* Every proof is shown folded under its statement, on both sites and on every
+  page (click "Proof" to open it; the LaTeX site also has a button that opens all
+  the proofs of a page). The PDF shows the proofs where the sources put them.
+  * A proof that the sources give away from its statement (in a Proofs entry,
+    the proof of a main result after its lemmas, or a proof of another Proofs
+    entry's statement) is moved under its statement, and a note "The proof of
+    Theorem N is shown under its statement" stays where it was
+    (`relocated()` in `latex/tools/site_map.py`).
+  * A proof on a page for readers (an entry outside the Proofs strand) shows,
+    inside it, each statement of a Proofs entry in its `\uses` (definitions
+    apart), with that statement's number, a link to it and its proofs, so that the
+    full argument is on the page of the statement (`cited_from_proofs()`). The
+    copies drop the labels of their equations, so references still lead to the
+    originals.
 * The Proofs entries are labelled as proofs sections on both sites: a chip
-  "Proofs section" under the title, with the sections whose results the entry
-  proves, and on the LaTeX site a mark in the table of contents
+  "Proofs section" under the title, with the sections whose results rest on the
+  entry, and on the LaTeX site a mark in the table of contents
   (`PROOFS_LABEL` and `proofs_label_targets()` in `latex/tools/site_map.py`).
-* In the Proofs entries, a proof that comes straight after its statement is
-  folded (click "Proof" to open it), while the proofs placed elsewhere, such as
-  those of an entry's main results, stay open. Each Proofs entry opens with the
-  statements of other entries that it proves, with links to their proofs and
-  proof trees, and with its roadmap: its subsections in order, with an arrow
-  from one subsection to each subsection that uses one of its results
+  Each Proofs entry opens with its roadmap: its subsections in order, with an
+  arrow from one subsection to each subsection that uses one of its results
   (`myst/widgets/entry-roadmap.mjs`, from `roadmap()` in
   `latex/tools/site_map.py`). A result stated in one subsection and proved in
   another, such as a main result, counts as part of the subsection of its proof.
-  All of this is added at build time from the LaTeX sources, by
-  `myst/tools/site_map.py` and `postprocess.py`: do not add `:class: dropdown`
-  or such lists by hand. Give every subsection of a Proofs entry a `\label`, so
-  that the roadmap can link to it.
+* All of this is added at build time from the LaTeX sources, by
+  `myst/tools/site_map.py` and `postprocess.py`: do not add `:class: dropdown`,
+  copies of proofs or such lists by hand. Give every subsection of a Proofs entry
+  a `\label`, so that the roadmap can link to it.
 * Write maths in titles and in the `.bib` files as TeX, as everywhere else.
   mystmd shows page titles and bibliography entries as plain text, so the same
   step writes the maths in MyST page titles in Unicode ("S∞") and has the build
@@ -312,7 +373,8 @@ changing them.
   `myst/widgets/NAME.mjs` (an anywidget module that needs no data): both builds
   put it under the figure. The figure must make sense without it, as in the PDF.
 * The Proofs entries reproduce preprints. A figure there is a supplement placed
-  after the proof it illustrates, never a change to the reproduced text, and
+  after the proof it illustrates, never a change to the reproduced text (rule 7
+  says which changes are made), and
   its caption ends with "(Illustration added for the encyclopaedia.)".
 * Figures follow the rules for content: they show what the text says, with its
   notation, and add no claims of their own.
@@ -344,7 +406,8 @@ changing them.
   as they are in the repository.
 * **Every push to `main` is published** at <https://modernmath.com> (mystmd build
   at the root, each area at `/<area>/`, LaTeX build at `/latex/`, proof tree at
-  `/proof-tree/`). Until the switch-over in MERGE-PLAN.md, work on the branch
+  `/proof-tree/`, dependency graphs and Obsidian vaults at `/depgraph/`, the atlas at
+  `/atlas/`). Until the switch-over in MERGE-PLAN.md, work on the branch
   `modernmath` or on branches made from it. Work on a branch and
   open a pull request; the build workflow in `.github/workflows/build.yml` must
   pass before merging.
@@ -353,4 +416,22 @@ changing them.
   the proofs of an entry are not in the LaTeX order (`myst/tools/site_map.py`);
   or if raw TeX shows anywhere on the built site, such as maths in a MyST page
   title or a stray `\label` in a MyST file (`latex/tools/check_site.py`).
+* The dependency graph of each area (`/depgraph/<area>/`) is written by
+  `latex/tools/depgraph.py` from the same `\uses` lists as the proof trees, with the
+  links implied by others removed; the same step zips the Obsidian vaults of
+  `tools/obsidian/make_vaults.py` for download. At build time, too, the link to the
+  graph goes under the title of each area's introduction, and the graph of each entry
+  is folded under the head of its page, in both versions; the links block of each
+  statement links to its place in the graph (`#s=<label>`), and the menus of both
+  sites link to `/depgraph/`. Nothing in them is edited by hand.
+* The atlas (`/atlas/`) is written by `latex/tools/atlas.py` from the same data: the
+  `\uses` lists, the flags, the formal links and, when they are there, the ledger
+  (`formal/ledger.json`) and the certificates. Each statement lies farther from the
+  centre the more of what it rests on remains to be formalised (the docstring of
+  `atlas.py` gives the formula; no distance is set by hand), each area in a sector in
+  the order of MSC2020 and each entry on a ray. The data are also published as
+  `/atlas/atlas.json`. The links block of each statement, the place of each entry in
+  the tree, the pages of the classes of MSC2020 that hold entries, the dependency
+  graphs and the notes of the Obsidian vaults link to their place in the atlas
+  (`#s=<label>`, `#entry=<source file>`, `#msc=<code>`, `#area=<area>`).
 * Do not commit build output (`_site/`, `*.aux`, `modernmath.pdf`, ...).

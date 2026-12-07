@@ -1,14 +1,16 @@
 (sec-proofs-unital-kirchberg-af)=
 # Proofs: unital Kirchberg and AF algebras
 
-This section reproduces, from the preprint of the editor {cite}`LupiniUnital2026` in its version of 15 September 2026, the
+This section reproduces, from the preprint of Lupini {cite}`LupiniUnital2026` in its version of 15 September 2026, the
 proofs of the results stated in [](#sec-operator-algebras). The text is that of the
 preprint, with British spelling: its sections appear as subsections, its macros
 are expanded and its labels renamed, and of its introduction only the
 statements of the main results are kept. Citations of the companion preprints
 point to their own proof pages where the cited statement is reproduced there.
-The preprint has not been refereed. The last subsection derives the statements
-of [](#sec-operator-algebras) from those of the preprint.
+The preprint has not been refereed. Each result of [](#sec-operator-algebras) is proved under its statement there, from those of the preprint.
+As the encyclopaedia requires every result to be proved or sourced, the sources
+of {prf:ref}`prop-un-dynamical-inputs`, which the preprint names in its
+text, are named in its header.
 
 (sec-un-main-results)=
 ## Main results of the preprint
@@ -69,7 +71,7 @@ The following permanence and quotient principles are used in the forms establish
 in {cite}`LupiniCuntz2026`, Section 2 and
 {cite}`LupiniStable2026`, Section 2; they are recalled as inputs.
 
-:::{prf:proposition} Permanence and quotient principles
+:::{prf:proposition} Permanence and quotient principles, {cite}`LupiniCuntz2026`, Section 2 and {cite}`LupiniStable2026`, Section 2
 :label: prop-un-dynamical-inputs
 
 1. Continuous homomorphisms with dense image preserve extreme and
@@ -1155,21 +1157,3 @@ Thus Problem {prf:ref}`rem-un-general-af` is precisely the part of the
 arbitrary-unital-AF case not covered by {prf:ref}`thm-un-main-af`;
 the general realisation of a UMF as a minimal Samuel subflow does
 not resolve this AF-specific problem.
-
-(sec-un-encyclopaedia-proofs)=
-## Proofs of statements in [](#sec-operator-algebras)
-
-:::{prf:proof}
-*Proof of {prf:ref}`thm-lupini-unital`.* This is part of {prf:ref}`thm-un-main-kirchberg`.
-:::
-
-:::{prf:proof}
-*Proof of {prf:ref}`thm-lupini-af`.* The first assertions, including the case of infinite-dimensional simple
-separable unital AF algebras, are {prf:ref}`thm-un-main-af`. Let
-$A=M_d(\mathbb{C})$ with $d\geq2$. Its scaled dimension group is
-$(\mathbb{Z},\mathbb{Z}_{\geq0},d)$, whose only automorphism is the identity,
-so $\Gamma_A$ is trivial. Every automorphism of $M_d(\mathbb{C})$ is inner, so
-$\mathrm{Aut}(A)=PU(d)$, and {prf:ref}`prop-un-finite-simple-sum`, with
-a single summand, gives $M(\mathrm{Aut}(A))\cong PU(d)$, which is not a
-point.
-:::

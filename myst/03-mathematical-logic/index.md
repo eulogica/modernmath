@@ -58,19 +58,9 @@ $G/H$ is the space of left cosets $gH$, as in {cite}`BeckerKechris1996`. In
 reproduce the manuscript {cite}`LupiniPolishSubgroups2026`, the conventions of
 the manuscript apply: $\mathbb{N}=\{1,2,\dots\}$ and $\omega=\{0,1,\dots\}$.
 
-**Status of the seed entries.** The seed entries were drafted with the help of
-an AI assistant from the full texts of the cited books and papers, in the
-editor's reference library. Every statement and attribution was checked against
-the full text of the work cited for it, with the locator given there, and every
-bibliographic record against MathSciNet or Crossref; for [](#sec-actions), the
-publisher's copy was also used. In [](#sec-actions), attributions to authors
-whose papers are not cited directly are those of the cited works, and say so.
-The short proofs follow the cited sources. The entries have not yet been
-reviewed by the editor or by experts.
-
 **Status of the entries on Polish subgroups.**
 [](#sec-polish-subgroups) to [](#sec-operator-ranges) were drafted with the
-help of an AI assistant from the editor's manuscript
+help of an AI assistant from Lupini's manuscript
 {cite}`LupiniPolishSubgroups2026` and from the full texts of the works cited,
 with the attributions and locators checked against the full texts or against
 the manuscript's own record of its verified sources, and the journal records

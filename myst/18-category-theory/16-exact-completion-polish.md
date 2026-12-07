@@ -8,7 +8,7 @@ a Polish cover and Borel-definable homomorphisms. For abelian groups this
 recovers the description of the left heart of $\mathbf{PAb}$ in
 {prf:ref}`thm-left-heart-pab`, by
 {prf:ref}`prop-left-heart-exact-completion`. The results of this entry
-are taken from the editor's preprint {cite}`LupiniExactCompletion2026`, read in
+are taken from Lupini's preprint {cite}`LupiniExactCompletion2026`, read in
 its version 1 (arXiv, 13 August 2026); it has not been refereed. In the
 abelian case, where Solecki's characterisation of Polish subgroups is
 available, the preprint relies on {cite}`Lupini2024Heart`; for arbitrary Polish

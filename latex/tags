@@ -3418,6 +3418,11 @@ H11V sec:fpr-large-pedersen-rank-with-fell-rank-one
 H11W prop:fpr-fell-one-realization
 H11X cor:fpr-independent-pedersen
 H11Y sec:fpr-derivations
+H11Z def:dal-phantom-metrics
+H120 def:dal-derivable-reduction
+H121 def:spr-row-forest
+H122 cor:dlc-effective-low-pairs
+H123 cor:dlc-cartan-successor-exclusion
 F04V sec:unitary-representations
 F04W def:unitary-representation
 F04X def:group-cstar-algebra
@@ -3502,4 +3507,4 @@ F073 prop:mgr-first-family-pedersen
 F074 prop:mgr-first-family-fell
 F075 prop:mgr-second-family
 F076 sec:mgr-derivations
-H11Z thm:upper-multiplicity
+H300 thm:upper-multiplicity

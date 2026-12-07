@@ -90,8 +90,42 @@ def docs_url(src, decl):
 
 
 def source_url(src, info):
-    return src["source"].format(commit=src["commit"], file=info["file"], line=info["line"],
-                                end=info.get("end", info["line"]))
+    return src["source"].format(commit=src["commit"], file=info["file"],
+                                line=info.get("start", info["line"]), end=info.get("end", info["line"]))
+
+
+def code_of(info):
+    """The Lean code of a declaration as written in its library: the full code when
+    tools/locate.py has read it (docstring, attributes, statement and proof or
+    definition), else the docstring and the statement."""
+    if info.get("code"):
+        return info["code"]
+    text = f"/-- {info['doc']} -/\n" if info.get("doc") else ""
+    return text + info.get("statement", "")
+
+
+def highlighted(code):
+    """The Lean code as HTML, highlighted by Pygments (its Lean 4 lexer) when it is
+    installed, else escaped; to go inside <pre><code>."""
+    import html
+    try:
+        from pygments import highlight
+        from pygments.formatters import HtmlFormatter
+        from pygments.lexers import Lean4Lexer
+    except ImportError:
+        return html.escape(code)
+    return highlight(code, Lean4Lexer(), HtmlFormatter(nowrap=True))
+
+
+def highlight_css(scope):
+    """The stylesheet of the Pygments highlighting, under the CSS selector scope ("" when
+    Pygments is not installed)."""
+    try:
+        from pygments.formatters import HtmlFormatter
+    except ImportError:
+        return ""
+    css = HtmlFormatter(style="friendly").get_style_defs(scope)
+    return "\n".join(line for line in css.splitlines() if line.startswith(scope))
 
 
 def note_html(note, ref):

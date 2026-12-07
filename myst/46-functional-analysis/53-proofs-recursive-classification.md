@@ -12,8 +12,9 @@ references to an earlier version of the preprint of
 current version of that manuscript, with locators changed accordingly. Its introduction, which
 surveys the results and compares them with earlier classifications, is not
 reproduced; two sentences comparing the results with a 1978 paper of Dupré, whose
-full text could not be checked here, are left out. The last subsection derives the
-statements of [](#sec-recursive-classification) from those of the preprint.
+full text could not be checked here, are left out. Each result of [](#sec-recursive-classification) is proved under its statement there, from those of the preprint.
+So that no statement depends on itself through others, {prf:ref}`ex-rcl-multiplicity`, whose notation
+{prf:ref}`cor-rcl-doubled-complete` uses, refers to that corollary only as a pointer ("compare").
 
 (sec-rcl-preliminaries)=
 ## Preliminary algebras, weighted spectra, and voltage
@@ -1036,8 +1037,8 @@ unitary conjugation, including a block permutation when the endpoints
 are exchanged. There are therefore $N-1$ marked classes and
 $\lfloor N/2\rfloor$ unmarked classes in this unital family.
 Allowing an additional zero corner yields all marked algebras over
-$X_N$; the exhaustive classification and its larger class count
-are proved in {prf:ref}`cor-rcl-doubled-complete`.
+$X_N$; compare {prf:ref}`cor-rcl-doubled-complete`, which proves the
+exhaustive classification and its larger class count.
 :::
 
 (sec-rcl-localization)=
@@ -4150,57 +4151,3 @@ isomorphisms. General *-homomorphisms need not induce maps of primitive
 spectra, so the classification does not automatically extend to a
 contravariant equivalence on all morphisms. Developing that functorial
 theory remains a separate task.
-
-(sec-rcl-derivations)=
-## The results of [](#sec-recursive-classification)
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`prop-la-rcl-filtration`.* Item (1) is {prf:ref}`prop-rcl-spectrum-preliminary`, and the first sentence of
-item (2) is {prf:ref}`prop-rcl-canonical-filtration`. The set $S_{\alpha,n}$ is
-open in the closed set $Y_\alpha$, hence locally closed, and the subquotient
-$A(S_{\alpha,n})$ has primitive ideal space $S_{\alpha,n}$ with all irreducible
-representations of dimension $n$; so it is $n$-homogeneous, and
-{prf:ref}`thm-fell-homogeneous` applies. Item (3) is
-{prf:ref}`prop-rcl-rank-from-filtration`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-la-rcl-topology`.* This is {prf:ref}`thm-rcl-topology`, with the localised kernels of
-{prf:ref}`lem-rcl-closure`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-la-rcl-gluing`.* Item (1) is {prf:ref}`thm-rcl-binary-gluing`, and item (2) is
-{prf:ref}`def-rcl-gluing-over-an-open-cover` and
-{prf:ref}`thm-rcl-cover-gluing`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-la-rcl-recursive`.* This is {prf:ref}`def-rcl-presentation` and {prf:ref}`thm-rcl-recursive`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-la-rcl-cech`.* The bijection is {prf:ref}`def-rcl-admissible-cocycle`,
-{prf:ref}`lem-rcl-admissibility-invariant` and {prf:ref}`thm-rcl-complete-cech`;
-the homogeneous case is {prf:ref}`prop-rcl-homogeneous` and
-{prf:ref}`cor-rcl-homogeneous-computations`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`ex-la-rcl-doubled`.* Item (1) is {prf:ref}`ex-rcl-multiplicity` and
-{prf:ref}`cor-rcl-doubled-complete`, item (2) is
-{prf:ref}`ex-rcl-descent-failure`, and item (3) is
-{prf:ref}`ex-rcl-h1-overcount`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`prop-la-rcl-convergent`.* Items (1)–(3) are {prf:ref}`prop-rcl-convergent-moduli`,
-{prf:ref}`prop-rcl-convergent-structure` and {prf:ref}`prop-rcl-ranks-convergent`.
-:::

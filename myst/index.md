@@ -47,7 +47,17 @@ statement with what it rests on, together with the results of other works
 that it cites with a precise locator; selecting a result shows its statement,
 its proof and its proof tree. The
 [proof trees of the main results](https://modernmath.com/proof-tree/main/),
-the theorems that no other statement uses, are collected on one page. The map
+the theorems that no other statement uses, are collected on one page. The
+[dependency graph of each area](https://modernmath.com/depgraph/) draws its
+statements in layers, each above what it rests on, with the links implied by
+others removed: one view shows the entries of the area, one an entry, and one
+the statements that a statement rests on or that rest on it. Each entry shows
+its own graph, folded under its title, and each statement links to its place
+in the graph. The [atlas](https://modernmath.com/atlas/) draws every statement
+on one map, each area in a sector of its own: what is formalised lies at the
+centre, and everything else farther out the more of what it rests on remains
+to be formalised. Each entry, each statement and each class of MSC2020 that
+holds entries links to its place in the atlas. The map
 below shows the areas of ModernMath, with the sub-areas of each and the areas
 it rests on; selecting an area shows its entries by sub-area, with the entries
 each one rests on, and selecting a sub-area shows a map of its results.
@@ -213,16 +223,6 @@ The sources of ModernMath are in the public repository
 its source files there, with their history. Corrections and new entries are
 proposed by pull request and reviewed by the editor, as explained in
 [CONTRIBUTING.md](https://github.com/eulogica/modernmath/blob/main/CONTRIBUTING.md).
-
-## Status of the entries
-
-The seed entries of every area were drafted with the help of an AI assistant
-from the works they cite, and their statements and attributions were checked
-against those works, in the ways that the introduction of each area
-describes. They have not yet been reviewed by the editor or by outside
-experts. Some entries report results of preprints and manuscripts that have
-not been refereed, and reproduce their proofs; the introduction of each area
-says which.
 
 ## The editor
 

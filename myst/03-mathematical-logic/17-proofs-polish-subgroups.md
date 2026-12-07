@@ -1,8 +1,7 @@
 (sec-proofs-polish-subgroups)=
 # Proofs: Polish subgroups, potential complexity and Solecki subgroups
 
-This section and the five that follow reproduce, from the manuscript of the
-editor {cite}`LupiniPolishSubgroups2026` in its version of 24 November 2026,
+This section and the five that follow reproduce, from the manuscript of Lupini {cite}`LupiniPolishSubgroups2026` in its version of 24 November 2026,
 the proofs of the results stated in [](#sec-polish-subgroups),
 [](#sec-complexity-classes) and [](#sec-operator-ranges). The manuscript is
 an amended edition of the paper {cite}`LupiniJEMS2026` that incorporates, with
@@ -13,10 +12,11 @@ manuscript, with British spelling: its sections appear as subsections, its
 macros are expanded and its labels renamed, and of its introduction only the
 statements of the main results are kept. This section reproduces
 Sections 2–4 of the manuscript. As in the manuscript,
-$\mathbb{N}=\{1,2,\ldots\}$ and $\omega=\{0,1,\ldots\}$. The manuscript has not been refereed. The last
-subsection of [](#sec-proofs-operator-ranges) derives the statements
-of [](#sec-polish-subgroups)–[](#sec-operator-ranges) from those
-of the manuscript.
+$\mathbb{N}=\{1,2,\ldots\}$ and $\omega=\{0,1,\ldots\}$. The manuscript has not been refereed. Each result of [](#sec-polish-subgroups)–[](#sec-operator-ranges) is proved under its statement there, from those of the manuscript. Where the
+encyclopaedia requires every statement to be self-contained and every result
+to be proved or sourced, the reproduced text is amended, and the section
+concerned says so: here, the source of {prf:ref}`prop-cc-fs-reduce`
+is named in its header.
 
 (sec-cc-main-results)=
 ## Main results of the manuscript
@@ -587,7 +587,7 @@ $\boldsymbol{\Sigma}^0_2$, and {prf:ref}`prop-cc-criterion` proves the assertion
 We now recall some results concerning the possible complexity classes of
 Polish subgroups. The following proposition is a reformulation of Corollary 3.4 of {cite}`FarahSolecki2006`.
 
-:::{prf:proposition} Farah–Solecki
+:::{prf:proposition} Farah–Solecki, Corollary 3.4 of {cite}`FarahSolecki2006`
 :label: prop-cc-fs-reduce
 
 Suppose that $G$ is a Polish group, and $H$ is

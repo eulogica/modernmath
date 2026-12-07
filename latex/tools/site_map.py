@@ -19,7 +19,10 @@ runs before anything is built) and returns:
 
 map_data() turns these into the widget's data, with links for either version, and
 roadmap() the data of the roadmap at the top of each Proofs entry
-(myst/widgets/entry-roadmap.mjs).
+(myst/widgets/entry-roadmap.mjs). relocated() and cited_from_proofs() tell both
+sites where to show each proof: every proof is shown, folded, under its statement,
+and a proof on a page of statements for readers also shows the statements and
+proofs that it cites from the Proofs entries.
 myst/tools/site_map.py also gives the statements of the MyST version these
 numbers, so that both versions number every statement alike.
 """
@@ -277,30 +280,54 @@ PROOFS_LABEL = "Proofs section"
 
 def proofs_label_targets(src, stem):
     """For a Proofs entry, which both sites label as a proofs section: the labels of
-    the sections whose results it proves, in the order of the proofs."""
+    the sections whose results rest on it, in the order of the proofs. A result of
+    such a section is proved there, under its statement, by citing results of the
+    Proofs entry (cited_from_proofs())."""
     st = {s["label"]: s for s in src["statements"]}
     section = {e["n"]: e for e in src["entries"]}
     proofs = proof_entries(src)
     out = []
-    for label in proved_here(src).get(stem, []):
-        sec = section.get(st[label]["section"])
-        # Results stated in another Proofs entry are left out: the label names the
-        # entries where results are stated for readers.
-        if sec and sec["file"] not in proofs and sec["label"] not in out:
-            out.append(sec["label"])
+    for p in src["proofs"]:
+        if p["file"] in proofs or p["target"] not in st:
+            continue
+        if any(u in st and st[u]["file"] == stem for u in p["uses"]):
+            sec = section.get(st[p["target"]]["section"])
+            if sec and sec["label"] not in out:
+                out.append(sec["label"])
     return out
 
 
-def proved_here(src):
-    """For each entry, the statements of other entries whose proofs it holds, in the
-    order of the proofs."""
+def relocated(src):
+    """The proofs that do not come straight after their statement, which both sites
+    show under it instead (folded, as every proof): for each statement, its proofs of
+    this kind, as (index in src["proofs"], proof). In the sources these are the
+    proofs of a reproduced preprint's main results, which come after the lemmas they
+    use, and the proofs that one Proofs entry gives of another's statements."""
     st = {s["label"]: s for s in src["statements"]}
-    here = {}
-    for p in src["proofs"]:
-        s = st.get(p["target"])
-        if s and s["section"] != p["section"] and p["target"] not in here.get(p["file"], []):
-            here.setdefault(p["file"], []).append(p["target"])
-    return here
+    out = {}
+    for i, p in enumerate(src["proofs"]):
+        if p["target"] in st and not p["follows"]:
+            out.setdefault(p["target"], []).append((i, p))
+    return out
+
+
+def cited_from_proofs(src):
+    """For each proof on a page of statements for readers (an entry outside the
+    Proofs strand), the statements of the Proofs entries that it uses, in the order
+    of its \\uses: both sites show each of them, with its proofs, inside the folded
+    proof, so that the full argument is on the page of the statement. Definitions
+    are left out (they are linked). Keyed by the index of the proof in src["proofs"]."""
+    st = {s["label"]: s for s in src["statements"]}
+    proofs = proof_entries(src)
+    out = {}
+    for i, p in enumerate(src["proofs"]):
+        if p["file"] in proofs:
+            continue
+        cited = [u for u in p["uses"] if u in st and st[u]["file"] in proofs
+                 and st[u]["kind"] != "definition"]
+        if cited:
+            out[i] = cited
+    return out
 
 
 def transitive_reduction(edges):

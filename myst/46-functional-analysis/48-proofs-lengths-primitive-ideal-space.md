@@ -8,8 +8,12 @@ preprint, with British spelling: its sections appear as subsections, its
 macros are expanded and its labels renamed, *preliminary* replaces the
 preprint's FDI, and its introduction is reduced
 to the statements of the main results and the notation they use. The
-preprint has not been refereed. The last subsection derives the statements
-of [](#sec-lengths-primitive-ideal-space) from those of the preprint.
+preprint has not been refereed. Each result of [](#sec-lengths-primitive-ideal-space) is proved under its statement there, from those of the preprint.
+As the encyclopaedia requires every result to have a proof of its own, the joint
+proof of {prf:ref}`cor-pis-positive-dynamical` and {prf:ref}`cor-pis-weighted-dynamical` is split in two, and {prf:ref}`thm-pis-automorphism-residual` receives a proof of its own,
+marked as added, from the joint proof of {prf:ref}`thm-pis-residual` and {prf:ref}`thm-pis-automorphism-residual`.
+The remark that {prf:ref}`thm-pis-automorphism-main` is sharp, which rests on a
+later example, follows the theorem instead of standing in its statement.
 
 (sec-pis-main-results)=
 ## Main results of the preprint
@@ -94,10 +98,12 @@ $$
 $$
 
 In particular their automorphism lengths agree if both are at least
-one. The analogous assertion with “positive” in place of “at least
+one.
+:::
+
+The analogous assertion with “positive” in place of “at least
 one” is false: {prf:ref}`ex-pis-auto-counterexample` has lengths
 $1/2$ and $1$ on homeomorphic primitive ideal spaces.
-:::
 
 :::{prf:corollary} Dynamical length under positive derivation length
 :label: cor-pis-positive-dynamical
@@ -746,6 +752,20 @@ $B$ with these same topological models. In the real case the ambient
 identification is topological and linear; in the circle-valued case it
 is a topological group isomorphism. {prf:ref}`lem-pis-closed-normal`
 supplies all the asserted stage and pointclass preservation.
+:::
+
+:::{prf:proof}
+
+*Proof of {prf:ref}`thm-pis-automorphism-residual`.* (Added for the encyclopaedia; compare the joint proof of
+{prf:ref}`thm-pis-residual` and {prf:ref}`thm-pis-automorphism-residual`, whose
+circle-valued half this sets out.) Let $h:\operatorname{Prim}(A)\to\operatorname{Prim}(B)$ be a
+homeomorphism. Choose a countable base on $\operatorname{Prim}(A)$ and transport it
+by $h$ to one on $\operatorname{Prim}(B)$. Pullback by $h$ is an isometry of the
+corresponding circle-valued step spaces; it identifies $C_{\mathbb T}(X)$, the
+oscillation seminorms, and hence the completed pairs $M_X\subseteq G_0(X)$.
+{prf:ref}`thm-pis-base-models` identifies the circle-valued residuals of $A$ and $B$ with this same
+topological model, by a topological group isomorphism, and {prf:ref}`lem-pis-closed-normal` supplies all
+the asserted stage and pointclass preservation.
 :::
 
 :::{prf:proof}
@@ -1553,15 +1573,17 @@ is zero, equality of the maxima forces the other to be zero or one.
 
 :::{prf:proof}
 
-*Proof of {prf:ref}`cor-pis-positive-dynamical`
-and {prf:ref}`cor-pis-weighted-dynamical`.* The low-length characterizations
+*Proof of {prf:ref}`cor-pis-positive-dynamical`.* The low-length characterizations
 (Theorem 8.4 and Corollary 8.5 of {cite}`LupiniDerivationLength2026`) give
 $d(D)>0\Rightarrow q(D)\geq1$ for every separable unital $D$.
 Thus, in {prf:ref}`cor-pis-positive-dynamical`,
 {prf:ref}`thm-pis-main` gives equality of the derivation lengths, and
 {prf:ref}`thm-pis-automorphism-main` gives equality of the automorphism lengths.
+:::
 
-For {prf:ref}`cor-pis-weighted-dynamical`, the hypothesis and
+:::{prf:proof}
+
+*Proof of {prf:ref}`cor-pis-weighted-dynamical`.* The hypothesis and
 {prf:ref}`prop-pis-zero` give $d(A)=0\iff d(B)=0$.
 When both are positive, apply {prf:ref}`cor-pis-positive-dynamical`.
 When both vanish, the proof of
@@ -1771,43 +1793,3 @@ fails, while for preliminary $C^*$-algebras the dimension weight recovers the
 missing zero-endpoint information and determines the full dynamical length. In this
 sense, Somerset's finite connecting-order criterion is the first stage of
 the transfinite scalar filtrations developed here.
-
-(sec-pis-encyclopaedia-proofs)=
-## Proofs of statements in [](#sec-lengths-primitive-ideal-space)
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-la-prim-derivation-length`.* This is {prf:ref}`thm-pis-main`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-la-prim-automorphism-length`.* The first assertion is {prf:ref}`thm-pis-automorphism-main`, and
-{prf:ref}`ex-pis-auto-counterexample` gives the algebras of the second.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-la-prim-residuals`.* These are {prf:ref}`thm-pis-residual` and {prf:ref}`thm-pis-automorphism-residual`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`cor-la-prim-dynamical-length`.* The first assertion is {prf:ref}`cor-pis-positive-dynamical`, and
-{prf:ref}`ex-pis-weight` gives the algebras of the second.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-la-prim-fdi`.* The dimension weight is well defined by {prf:ref}`lem-pis-weight`. The
-equivalence in part (1) is {prf:ref}`prop-pis-zero`, and part (2) is
-{prf:ref}`cor-pis-weighted-dynamical`. The proof of that corollary shows
-that the automorphism length vanishes when the derivation length does, and
-that the automorphism length $1/2$ does not occur for separable unital preliminary
-$C^*$-algebras.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`cor-la-prim-connecting-order`.* This is part of {prf:ref}`cor-pis-connecting-order`.
-:::
