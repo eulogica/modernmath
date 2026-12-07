@@ -138,6 +138,7 @@ point weights remain the same.
 \end{proof}
 
 \begin{lemma}\label{lem:fpr-rank-neighborhood}
+\uses{def:fpr-canonical-space-rank}
 For each $x\in X$ there is an open neighbourhood $U$ with
 $r(U,w|_U)=r_{(X,w)}(x)$.
 \end{lemma}
@@ -152,6 +153,7 @@ The reverse inequality follows from the rank of $x$ in $U$.
 \end{proof}
 
 \begin{proposition}[Finite-range bound]\label{prop:fpr-finite-range}
+\uses{def:fpr-canonical-space-rank}
 If the values of $w$ belong to $\{v_1<\cdots<v_N\}$, then
 \[
  o(X,w)\leq N,\qquad r(X,w)\leq\omega(N-1)+v_1.
@@ -262,6 +264,7 @@ element with prescribed support. It uses equality of weights rather
 than pointwise domination.
 
 \begin{lemma}[Hereditary realisation]\label{lem:fpr-hereditary-section}
+\uses{def:fpr-local-section}
 Let $(U,a)$ be a local section, let $I$ be the ideal
 corresponding to $U$, and put $B=I\cap\operatorname{Her}(a)$, where
 $\operatorname{Her}(a)=\overline{aAa}$. Then $B$ is preliminary,
@@ -434,6 +437,7 @@ rank zero. Thus nonzero algebras satisfy Fell's condition exactly
 when their Fell rank is one.
 
 \begin{proposition}\label{prop:fpr-fell-locality}
+\uses{def:fpr-fell-rank}
 For an ideal $I$ of type I $A$, the Fell point ranks agree with those
 of $A$ on $\widehat I$. For preliminary $A$,
 \[
@@ -452,6 +456,7 @@ Lemma~\ref{lem:fpr-rank-neighborhood} for the dimension weight.
 \end{proof}
 
 \begin{lemma}[Rank-one reduction]\label{lem:fpr-rank-one-reduction}
+\uses{def:fpr-local-section, def:fpr-fell-rank}
 If $(U,a)$ is a local section at $t$ and
 $\alpha=o_{(U,w_a)}(t)$, then $\operatorname{rk}_{\mathrm F}(t,A)\leq\omega\alpha+1$.
 \end{lemma}
@@ -495,6 +500,7 @@ The positive element $b\in B\subseteq A$ gives the required section.
 \end{proof}
 
 \begin{corollary}\label{cor:fpr-fell-point-form}
+\uses{def:fpr-fell-rank}
 Every ordinal-valued Fell point rank is $\omega\alpha+1$.
 Every nonzero countable global Fell rank is $\omega\alpha+1$, or
 $\omega\lambda$ for a nonzero countable limit ordinal $\lambda$.
@@ -521,6 +527,7 @@ restriction constrain these invariants. The ideal results also
 locate the largest liminary ideal of a type I algebra.
 
 \begin{theorem}\label{thm:fpr-ccr}
+\uses{def:fpr-local-section, def:fpr-fell-rank}
 For a separable type I algebra $A$, the following are equivalent:
 \begin{enumerate}
 \item[(1)] $A$ is liminary;
@@ -640,6 +647,7 @@ rank. Theorem~\ref{thm:fpr-preliminary} characterises preliminarity
 directly by a continuous ideal filtration.
 
 \begin{proposition}[Compact spectra]\label{prop:fpr-compact-spectrum}
+\uses{def:fpr-fell-rank}
 Suppose that $A\ne0$ has compact primitive spectrum.
 \begin{enumerate}
 \item[(1)] If $A$ is preliminary, then for some countable ordinal $\alpha$
@@ -686,6 +694,7 @@ The existence of a largest liminary ideal is classical
 The next proposition describes it in terms of Fell-rank bounds.
 
 \begin{proposition}\label{prop:fpr-fell-ideals}
+\uses{def:fpr-fell-rank}
 Let $A$ be type I and $\gamma<\omega_1$.
 The open set $F_\gamma(A)$ corresponds to the largest ideal
 $I_\gamma(A)$ of Fell rank at most $\gamma$.
@@ -753,6 +762,7 @@ irreducible dimensions by $n$. A finite bound on Pedersen
 rank requires local constancy as well.
 
 \begin{example}\label{ex:fpr-referee}
+\uses{def:fpr-fell-rank}
 Let $X=\{0\}\cup\{1/n:n\geq1\}$ and $A=C(X,M_2)$.
 Its dimension function is constant $2$, giving
 \[
@@ -771,6 +781,7 @@ Pedersen rank than its ambient algebra.
 \end{example}
 
 \begin{example}\label{ex:fpr-scalar-drop}
+\uses{def:fpr-fell-rank}
 For the same $X$ let
 \[
  B=\{f\in C(X,M_2):f(0)\in\mathbb C1_2\}.
@@ -819,6 +830,7 @@ the Pedersen derivative. These formulas let us adjust the ranks of the
 later examples.
 
 \begin{lemma}\label{lem:fpr-sums}
+\uses{def:fpr-fell-rank}
 For countable families of preliminary algebras,
 \[
  \ell_{\mathrm P}\!\left(\bigoplus_iA_i\right)=\sup_i\ell_{\mathrm P}(A_i),\qquad
@@ -890,6 +902,7 @@ one-point compactification neighbourhoods.
 \end{proof}
 
 \begin{theorem}\label{thm:fpr-successor-realization}
+\uses{def:fpr-fell-rank}
 For each $\alpha<\omega_1$, $A_\alpha$ is a separable unital
 preliminary AF algebra with countable compact Hausdorff spectrum,
 and
@@ -984,6 +997,7 @@ $\ell_{\mathrm P}(A_\alpha)=\alpha+1$.
 \end{proof}
 
 \begin{corollary}\label{cor:fpr-all-fell}
+\uses{def:fpr-fell-rank}
 
 The nonzero countable Fell ranks are exactly the ordinals $\omega\alpha+1$ with $\alpha<\omega_1$ and $\omega\lambda$ with $\lambda$ a nonzero countable limit ordinal, and all are realised by
 separable preliminary AF algebras with countable Hausdorff spectrum.
@@ -999,6 +1013,7 @@ rank $\sup_n(\omega\alpha_n+1)=\omega\lambda$.
 
 
 \begin{corollary}[Unital realisations]\label{cor:fpr-unital-realizations}
+\uses{def:fpr-fell-rank}
 Among nonzero separable unital preliminary algebras, the possible
 Pedersen lengths and Pedersen ranks are exactly the nonzero countable
 successor ordinals. Among nonzero separable unital liminary algebras,
@@ -1030,6 +1045,7 @@ sections keep Fell rank one, while the dimension derivative can retain
 arbitrarily large countable rank.
 
 \begin{proposition}\label{prop:fpr-fell-one-realization}
+\uses{def:fpr-fell-rank}
 Let $X$ be a nonempty locally compact second countable Hausdorff
 space and $w:X\to\{1,2,\ldots\}$ a lower semicontinuous function.
 There is a preliminary hereditary subalgebra $B$ of
@@ -1093,6 +1109,7 @@ It is separable, so it is AF
 \end{proof}
 
 \begin{corollary}\label{cor:fpr-independent-pedersen}
+\uses{def:fpr-fell-rank}
 Every nonzero countable ordinal occurs as the Pedersen rank of
 a separable preliminary AF algebra of Fell rank one.
 These algebras can have countable Hausdorff spectra.
