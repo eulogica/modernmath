@@ -3758,3 +3758,6 @@ H230 ex:crossed-products
 H231 thm:takai-duality
 H232 thm:green-simplicity
 H233 prop:cuntz-subequivalence
+H500 prop:finitely-representable
+H501 prop:eberlein-corson
+H502 ex:dimension-drop-intervals

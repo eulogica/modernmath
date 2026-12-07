@@ -57,7 +57,7 @@ $\|x\|=\max\{|f(x)|:f\in X^*,\ \|f\|\leq1\}$ for every $x\in X$, the maximum
 being attained, and $X^*$ separates the points of $X$
 (Corollaries 2.6.7 and 2.6.8 of {cite}`Davidson2025`; Corollaries 1.3 and 1.4 of {cite}`Brezis2011`). On the other hand, the supremum
 defining the norm of $f\in X^*$ need not be attained
-(Section 1.1, Remark 3 of {cite}`Brezis2011`); see {prf:ref}`thm-james`.
+(Section 1.1, Remark 3 of {cite}`Brezis2011`); see also {prf:ref}`thm-james`.
 :::
 
 :::{prf:proof}
@@ -90,7 +90,7 @@ The *bidual* of a normed space $X$ is $X^{**}=(X^*)^*$. The
 is a linear isometry, by {prf:ref}`cor-norming-functionals`
 (Section 1.3 of {cite}`Brezis2011`; Corollary 2.6.9 of {cite}`Davidson2025`). It is
 customary to regard $X$ as a subspace of $X^{**}$ through $J$; when $J$ is onto,
-$X$ is called reflexive ({prf:ref}`def-reflexive`).
+$X$ is called reflexive (see also {prf:ref}`def-reflexive`).
 :::
 
 :::{prf:theorem} Hahn–Banach, geometric forms
@@ -149,7 +149,7 @@ and $Z_\perp$ are norm-closed subspaces of $X^*$ and $X$, and $(Y^\perp)_\perp$
 is the closed linear span of $Y$ (Lemma 2.6.15 of {cite}`Davidson2025`; Proposition 1.9 of {cite}`Brezis2011`). The subspace $(Z_\perp)^\perp$ contains
 the closed linear span of $Z$ and may be strictly larger
 (Proposition 1.9 and Remark 6 of {cite}`Brezis2011`); it is the weak\* closed linear
-span of $Z$ ({prf:ref}`prop-weak-star-closed-subspaces`).
+span of $Z$ (see also {prf:ref}`prop-weak-star-closed-subspaces`).
 :::
 
 :::{prf:proof}
