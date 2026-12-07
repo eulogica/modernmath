@@ -81,8 +81,14 @@ Let $f\colon Y\to X$ be a continuous map. For sheaves of abelian groups, the
 *direct image* of a sheaf $G$ on $Y$ is the sheaf $f_*G\colon U\mapsto G(f^{-1}(U))$ on $X$, and the
 *inverse image* $f^{-1}F$ of a sheaf $F$ on $X$ is the sheaf associated
 with the presheaf $V\mapsto\mathrm{colim}_{U\supseteq f(V)}F(U)$ on $Y$
-(Definition 2.3.1 of {cite}`KashiwaraSchapira1990`). The inverse image functor is
-left adjoint to the direct image functor:
+(Definition 2.3.1 of {cite}`KashiwaraSchapira1990`).
+:::
+
+:::{prf:proposition} Direct and inverse images
+:label: prop-direct-inverse-image
+
+Let $f\colon Y\to X$ be a continuous map. On sheaves of abelian groups, the
+inverse image functor is left adjoint to the direct image functor:
 $\mathrm{Hom}(f^{-1}F,G)\cong\mathrm{Hom}(F,f_*G)$
 (Proposition 2.3.3 of {cite}`KashiwaraSchapira1990`). For the map from $X$ to a
 point, the direct image is the functor of global sections, and the inverse
