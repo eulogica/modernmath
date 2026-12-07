@@ -145,7 +145,7 @@ $8=1+1+1+1+2^2$ (pp. 120–121 of {cite}`Lam2001`).
 For every group $G$, the complex group algebra $\mathbb{C}G$ and the real
 group algebra $\mathbb{R}G$ are J-semisimple (Theorem 6.4 of {cite}`Lam2001`).
 Lam attributes the theorem to C. Rickart (1950), whose proof used Banach
-algebra methods ({prf:ref}`def-banach-algebra`), and reports that
+algebra methods (see also {prf:ref}`def-banach-algebra`), and reports that
 Amitsur and Herstein independently extended it to all uncountable fields of
 characteristic zero, and that Amitsur extended it to all fields of
 characteristic zero that are not algebraic over $\mathbb{Q}$; at the time of
