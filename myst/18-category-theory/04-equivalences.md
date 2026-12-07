@@ -76,11 +76,17 @@ $F$ reflects isomorphisms, and it is natural by faithfulness of $F$
 
 A category is *skeletal* if isomorphic objects in it are equal. Choosing
 one object in each isomorphism class of a category $\mathcal{C}$ and taking
-the full subcategory on these objects gives a skeletal category equivalent to
-$\mathcal{C}$, by {prf:ref}`thm-equivalence-criterion`; it is the
-*skeleton* of $\mathcal{C}$, unique up to isomorphism. An equivalence
-between skeletal categories is an isomorphism, so two categories are
-equivalent if and only if their skeletons are isomorphic
+the full subcategory on these objects gives the *skeleton* of
+$\mathcal{C}$ (Definition 1.5.15 and Remark 1.5.16 of {cite}`Riehl2016`).
+:::
+
+:::{prf:proposition} Skeletons
+:label: prop-skeleton-category
+
+The skeleton of a category $\mathcal{C}$ is a skeletal category equivalent to
+$\mathcal{C}$, by {prf:ref}`thm-equivalence-criterion`, and it is unique up
+to isomorphism. An equivalence between skeletal categories is an isomorphism,
+so two categories are equivalent if and only if their skeletons are isomorphic
 (Definition 1.5.15 and Remark 1.5.16 of {cite}`Riehl2016`).
 :::
 
