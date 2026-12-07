@@ -3,7 +3,9 @@
 
 This area of [ModernMath](#sec-modernmath) is the area 20-XX of MSC2020, the
 Mathematics Subject Classification. Its entries treat automorphism groups of
-countable structures, profinite groups and one-sided orders on groups.
+countable structures, profinite groups and one-sided orders on groups, and the
+classification of finitely generated groups and of countable abelian groups,
+measured by Borel reducibility.
 Permanent tags assigned in this area begin with E; items that already had a
 tag keep it.
 
@@ -17,7 +19,14 @@ with its sub-areas and subjects. *20Bxx Permutation groups* treats
 finite groups* turns to [left-orderable groups](#sec-left-orderable) and
 [the criteria for left-orderability](#sec-orderability-criteria), the
 [realisation of orders by actions on the line](#sec-dynamical-realisation),
-[Conradian orders](#sec-conradian) and [spaces of orders](#sec-spaces-of-orders).
+[Conradian orders](#sec-conradian) and [spaces of orders](#sec-spaces-of-orders),
+and ends with the
+[classification of finitely generated groups](#sec-fg-groups-classification) up to
+isomorphism, commensurability, virtual isomorphism and quasi-isometry.
+*20Kxx Abelian groups* treats the
+[classification of countable abelian groups](#sec-abelian-classification),
+from the Ulm invariants and Baer's types to the torsion-free groups of finite
+rank and the Borel completeness of torsion-free abelian groups.
 
 [](#sec-automorphism-groups) continues the
 [non-Archimedean groups](#sec-non-archimedean) of the area
@@ -29,7 +38,11 @@ automorphism groups of countable structures. The one-sided orders continue the
 [bi-orderable groups](#sec-bi-orderable) of the area
 [Order, lattices, ordered algebraic structures](#sec-about-order), and the
 area [Associative rings and algebras](#sec-about-associative-rings) treats
-[orders and zero divisors in group rings](#sec-group-rings).
+[orders and zero divisors in group rings](#sec-group-rings). The two
+entries on classification rest on the
+[countable Borel equivalence relations](#sec-countable-borel) and the
+[classification by countable structures](#sec-countable-structures) of the area
+[Mathematical logic and foundations](#sec-about-mathematical-logic).
 
 **Conventions.** In the entries on orders, groups are written
 multiplicatively, with identity $1$, except that abelian groups may be written

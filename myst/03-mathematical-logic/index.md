@@ -49,10 +49,12 @@ of [homeomorphisms](#sec-homeomorphisms) and of
 introduce [Polish subgroups](#sec-polish-subgroups), determine
 [which Borel classes they can have](#sec-complexity-classes), and do the same
 for the ranges of continuous linear maps between
-[Fréchet and Banach spaces](#sec-operator-ranges). The entries of proofs,
+[Fréchet and Banach spaces](#sec-operator-ranges). Turing equivalence
+and the other equivalence relations of computability theory have an entry of
+[their own](#sec-computability-relations). The entries of proofs,
 from [](#sec-proofs-polish-subgroups) to [](#sec-proofs-operator-ranges),
-reproduce the proofs of these last results from the paper in which they
-appear.
+reproduce the proofs of the results on Polish subgroups and operator ranges from
+the paper in which they appear.
 
 These entries rely on the area
 [Topological groups, Lie groups](#sec-about-topological-groups) for Polish
@@ -61,6 +63,17 @@ groups, and on the area [General topology](#sec-about-general-topology) for
 [Functional analysis](#sec-about-functional-analysis) uses their analytic sets
 and Borel reductions in its entry on
 [the standard Borel space of separable Banach spaces](#sec-banach-descriptive).
+Other areas measure their own classification problems against the benchmarks of
+these entries: [finitely generated groups](#sec-fg-groups-classification)
+and [countable abelian groups](#sec-abelian-classification) in
+Group theory and generalizations,
+[measure-preserving actions](#sec-measure-preserving-classification) and
+[subshifts](#sec-subshift-conjugacy) in Dynamical systems and ergodic theory,
+[separable operator algebras](#sec-operator-algebra-classification) in
+Functional analysis,
+[compact metrizable spaces](#sec-compact-metrizable-classification) in General topology, and
+[Riemann surfaces](#sec-riemann-surfaces-classification) in Functions of a complex
+variable.
 
 **Conventions.** $\mathbb{N}=\{0,1,2,\dots\}$. The Baire space
 $\mathcal{N}=\mathbb{N}^{\mathbb{N}}$ and the Cantor space $2^{\mathbb{N}}$
