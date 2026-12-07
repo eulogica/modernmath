@@ -9,6 +9,8 @@ subhomogeneous algebras; the second are the Fell algebras, whose spectrum is
 Hausdorff exactly when they have continuous trace, and which are the building
 blocks of type I algebras: every C*-algebra of type I has a canonical composition
 series with Fell algebras as subquotients (Introduction of {cite}`anHuefKumjianSims2011`).
+Archbold's upper multiplicity measures how far an irreducible representation is from
+satisfying Fell's condition.
 This section also recalls scattered C*-algebras, the noncommutative analogues of
 scattered compact spaces, and the standard diagonals of AF algebras
 ([](#sec-af-algebras)). These classes recur in the computation of the
@@ -82,6 +84,20 @@ it is generated, as a C*-algebra, by its abelian elements
 In particular a unital Fell algebra is preliminary, by
 {prf:ref}`prop-unital-liminal-fdi`, and a Fell algebra with non-Hausdorff
 spectrum does not have continuous trace.
+:::
+
+:::{prf:theorem} Upper multiplicity
+:label: thm-upper-multiplicity
+
+Let $A$ be a C*-algebra and $\pi$ an irreducible representation of $A$. Archbold's
+*upper multiplicity* $M_U(\pi)\in\{1,2,\ldots,\infty\}$ is defined through the pure
+states associated with $\pi$ and with the irreducible representations near $\pi$ in
+$\widehat A$ (Section 2 of {cite}`Archbold1994`). For a positive integer $k$, one has
+$M_U(\pi)\leq k$ if and only if there are $a\in A_+$ and an open neighbourhood $V$ of
+$\pi$ in $\widehat A$ such that $\pi(a)\neq0$ and $\operatorname{rank}\sigma(a)\leq k$
+for every $\sigma\in V$ (Theorem 2.5 of {cite}`ArchboldSomersetSpielberg1997`). In
+particular $M_U(\pi)=1$ if and only if $\pi$ satisfies Fell's condition
+(Theorem 4.6 of {cite}`Archbold1994`).
 :::
 
 :::{prf:definition} Scattered C*-algebras
