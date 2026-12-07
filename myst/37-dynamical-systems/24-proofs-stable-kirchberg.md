@@ -7,8 +7,7 @@ preprint, with British spelling: its sections appear as subsections, its macros
 are expanded and its labels renamed, and of its introduction only the
 statements of the main results are kept. Citations of the companion preprints
 point to their own proof pages where the cited statement is reproduced there.
-The preprint has not been refereed. The last subsection derives the statements
-of [](#sec-operator-algebras) from those of the preprint.
+The preprint has not been refereed. Each result of [](#sec-operator-algebras) is proved under its statement there, from those of the preprint.
 
 (sec-st-main-results)=
 ## Main results of the preprint
@@ -2435,40 +2434,3 @@ Brown's theorem therefore lets {prf:ref}`thm-st-nuclear-norm` apply
 to all of them, without UCT. Norm amenability is no longer an unresolved
 input for this class. The conditional real-rank-zero formulation above
 retains its purpose for algebras outside the nuclear class.
-
-(sec-st-encyclopaedia-proofs)=
-## Proofs of statements in [](#sec-operator-algebras)
-
-:::{prf:proof}
-*Proof of {prf:ref}`thm-lupini-stable`.* Part (1) is {prf:ref}`thm-st-kk`; whirly amenability of $N_A$ implies its
-extreme amenability. Part (2) is {prf:ref}`cor-st-closed-preimages` with
-$L=Q_A$. For part (3), the quotient in (2) is the group $Q_B$ of
-{prf:ref}`thm-cu-stable-general`, and {prf:ref}`prop-cu-finite-k`
-shows that it is countable and discrete, finite exactly when both free ranks
-are at most one, and gives the order of the finite group and the
-nonmetrizability in the other case. When $Q_B$ is finite,
-$M(\mathrm{Aut}(A))$ is the translation flow of $Q_B$, by
-{prf:ref}`thm-cu-stable-general` and {prf:ref}`prop-ea-normal`.
-Finally, $\mathrm{Aut}(A)$ is amenable if and only if
-$\mathrm{Aut}(K_0(A))$ and $\mathrm{Aut}(K_1(A))$ are, by
-{prf:ref}`cor-st-amenability-k-groups`; for finitely generated groups
-this means that both free ranks are at most one, as recorded in
-[](#sec-st-computations).
-:::
-
-:::{prf:proof}
-*Proof of {prf:ref}`thm-lupini-stable-geometric`.* By {prf:ref}`prop-st-direct-sum`,
-$M(\mathrm{Aut}(c_0(I,B)))\cong M(\mathrm{Sym}(I))$. For finite $I$ this is
-$\mathrm{Sym}(I)$, as for every compact group
-({prf:ref}`prop-ea-normal`), and for $I=\mathbb{N}$ it is
-$\mathrm{LO}(\mathbb{N})$ by {prf:ref}`thm-glasner-weiss`. By
-{prf:ref}`prop-st-field`,
-$M(\mathrm{Aut}(C(X)\otimes B))\cong M(\mathrm{Homeo}(X))$, which is $\Phi(X)$
-for the Cantor set $X$ by {prf:ref}`thm-gw-cantor`.
-:::
-
-:::{prf:proof}
-*Proof of {prf:ref}`thm-lupini-stable-norm`.* The first two assertions are {prf:ref}`thm-st-nuclear-norm`. For
-$C=\mathcal{O}_n$ one has $K_1(\mathcal{O}_n)=0$ {cite}`Cuntz1981`, so the
-second factor is a point.
-:::

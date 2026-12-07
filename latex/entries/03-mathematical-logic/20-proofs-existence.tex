@@ -2,7 +2,10 @@
 
 This section continues Section~\ref{sec:proofs-polish-subgroups}. It
 reproduces Section~9 of the manuscript \cite{LupiniPolishSubgroups2026}, in
-its version of 24 November 2026, with the conventions described there.
+its version of 24 November 2026, with the conventions described there. As the
+encyclopaedia requires every result to be proved, the arguments for
+Theorems~\ref{thm:cc-main} and~\ref{thm:cc-nonarch-cli-realization}, which the
+manuscript gives in its text, are set out as their proofs.
 
 \subsection{Polish subgroups in each complexity class}\label{sec:cc-existence}
 
@@ -18,7 +21,6 @@ $\ell_{\boldsymbol\Delta}(G^{\mathbb N}/H)=\xi$.
 \end{theorem}
 
 \begin{remark}\label{rem:cc-nondiscrete}
-\uses{thm:cc-main}
 After replacing $G$ with $G^{\mathbb{N}}$, we can
 assume that $G$ is not discrete. We will assume that $G$ is not discrete in
 the rest of this section. The closed class $\boldsymbol\Pi^0_1$ in
@@ -510,6 +512,9 @@ The realisations with $n=0$, the difference examples, and the
 multiplicative examples cover the entire original sublist in
 Theorem~\ref{thm:cc-classification}.
 
+\begin{proof}[Proof of Theorem~\ref{thm:cc-main}]
+\proves{thm:cc-main}
+\uses{thm:cc-complexityp, rem:cc-nondiscrete}
 To prove Theorem~\ref{thm:cc-main} for an arbitrary nontrivial
 Polish group $K$, choose $g\ne1_K$ and let
 $A=\overline{\langle g\rangle}^{\,K}$. This is a nontrivial closed
@@ -521,6 +526,7 @@ $(K^{\mathbb N})^{\mathbb N}\cong K^{\mathbb N}$.
 All required upper bounds extend from a closed subspace, and all
 lower bounds persist by restriction. The constructed complete
 invariant metric also proves the CLI assertion.
+\end{proof}
 
 The use of an abelian base is needed for the bounded-variation
 subgroup. The following example explains why it cannot simply be
@@ -646,7 +652,7 @@ rank $\lambda +n+1$ in $H^{I_{0}^{\alpha }}$, and complexity class $D(\boldsymbo
 \end{theorem}
 
 \begin{proof}
-\uses{prop:cc-solecki-subgroups-p0, lem:cc-proper, lem:cc-complexity-sequences, thm:cc-complexity, thm:cc-nonarch-cli-realization}
+\uses{prop:cc-solecki-subgroups-p0, lem:cc-proper, lem:cc-complexity-sequences, thm:cc-complexity}
 Use the summable construction $S_\alpha$ over the abelian base
 $H$ and the same length $L_H$. Summability forces all but
 finitely many first coordinates of the root row to be the identity,
@@ -696,6 +702,11 @@ non-Archimedean cases of Theorem~\ref{thm:cc-complexity}
 give Items~(2)--(3). At a positive limit, the preceding stage
 identity and properness give exact rank $\lambda$ and class
 $\boldsymbol\Pi^0_\lambda$, proving Item~(1).
-This also proves Theorem~\ref{thm:cc-nonarch-cli-realization}, since
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:cc-nonarch-cli-realization}]
+\proves{thm:cc-nonarch-cli-realization}
+\uses{thm:cc-complexitynap}
+Theorem~\ref{thm:cc-complexitynap} proves Theorem~\ref{thm:cc-nonarch-cli-realization}, since
 a countable power of $H$ is isomorphic to $G^{\mathbb N}$.
 \end{proof}

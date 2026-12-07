@@ -102,6 +102,26 @@ In particular these conclusions hold for every separable unital Cartan pair,
 with $G$ its Weyl groupoid \cite[Theorem~4.1]{LupiniCartanLength2026}.
 \end{theorem}
 
+\begin{proof}
+\uses{thm:dlc-five-length-comparison, thm:renault-cartan}
+Items (1)--(6) are the assertions of
+Theorem~\ref{thm:dlc-five-length-comparison}: (1) is
+\eqref{eq:dlc-five-length-dictionary}; (2) combines
+\eqref{eq:dlc-five-unconditional-cohomological-order},
+\eqref{eq:dlc-five-length-automorphism-chain} and
+\eqref{eq:dlc-five-length-zero-endpoint}; (3) is
+\eqref{eq:dlc-five-length-derivation-alternative}; (4) is
+\eqref{eq:dlc-five-length-complete-low-table} with
+\eqref{eq:dlc-five-length-common-high-threshold}; (5) is
+\eqref{eq:dlc-five-length-high-equality}; and (6) is the last item of that
+theorem. For a separable unital Cartan pair $(A,D)$, Renault's theorem
+(Theorem~\ref{thm:renault-cartan}) identifies $(A,D)$ with
+$(C^*_{\mathrm r}(G;\Sigma),C(G^{(0)}))$ for its Weyl twist $\Sigma\to G$, where
+$G$ is second countable, locally compact, Hausdorff, topologically principal and
+étale, hence Polish and effective; its unit space, the spectrum of $D$, is compact
+because $D$ contains the unit of $A$.
+\end{proof}
+
 \emph{Proof summary.} A bounded real cocycle $c$ on $G$ acts on the sections of
 the line bundle of the twist by multiplication by $ic$; this is a $*$-derivation
 vanishing on $D$, and the map $c\mapsto D_c$ identifies the bounded cocycles,
@@ -142,6 +162,12 @@ where the tilde denotes the unitisation
 \cite[Theorem~4.2 and Table~2]{LupiniCartanLength2026}.
 \end{theorem}
 
+\begin{proof}
+\uses{thm:dlc-five-small-value-realization-rigidity}
+This is Theorem~\ref{thm:dlc-five-small-value-realization-rigidity} with
+Table~\ref{tab:dlc-small-value-realizations}.
+\end{proof}
+
 \emph{Proof summary.} The derivation and automorphism lengths of these algebras,
 absolute and relative, are computed in \cite[Propositions~7.13, 7.14
 and~7.15]{LupiniNormalizer2026}. For the two reflection pairs the relative
@@ -161,6 +187,11 @@ of the dynamical length of a separable unital Cartan pair takes such a value,
 and neither does the real cohomological length of its Weyl groupoid
 \cite[Theorem~5.1]{LupiniCartanLength2026}.
 \end{theorem}
+
+\begin{proof}
+\uses{thm:dlc-absolute-successor-exclusion, cor:dlc-cartan-successor-exclusion}
+This is Theorem~\ref{thm:dlc-absolute-successor-exclusion} and Corollary~\ref{cor:dlc-cartan-successor-exclusion}.
+\end{proof}
 
 \emph{Proof summary.} By the absolute comparison
 (Theorem~\ref{thm:la-der-equality}) it suffices to treat the derivation length,
@@ -185,6 +216,11 @@ For separable unital Cartan pairs $(A_1,D_1),\dots,(A_m,D_m)$,
 the maximum being taken coordinatewise \cite[Proposition~6.12]{LupiniCartanLength2026}.
 \end{proposition}
 
+\begin{proof}
+\uses{prop:dlc-five-universal-finite-sums}
+This is Proposition~\ref{prop:dlc-five-universal-finite-sums}.
+\end{proof}
+
 \emph{Proof summary.} The Weyl groupoid and twist of the sum are the disjoint
 unions of those of the summands, so the cocycle pairs and the derivation and
 automorphism pairs of the sum are finite products of those of the summands. The
@@ -206,6 +242,17 @@ only if it has continuous trace for every twist
 \cite[Corollary~4.14]{LupiniCartanLength2026}.
 \end{corollary}
 
+\begin{proof}
+\uses{cor:dlc-five-zero-derivation-twist-rigidity}
+These are the assertions
+\eqref{eq:dlc-five-geometric-absolute-automorphism-formula},
+\eqref{eq:dlc-five-four-twist-independent-coordinates},
+\eqref{eq:dlc-five-only-twist-sensitive-sheets} and
+\eqref{eq:dlc-five-continuous-trace-twist-independence} of
+Corollary~\ref{cor:dlc-five-zero-derivation-twist-rigidity}, together with the
+statement there that $p_\Sigma=\tau$ outside the displayed sheet.
+\end{proof}
+
 \emph{Proof summary.} When the derivation length is $0$, the groupoid splits into
 a proper principal part and finitely many minimal parts on which every twisted
 algebra is simple and unital, and this geometric decomposition does not refer to
@@ -226,6 +273,12 @@ and a twist $\Sigma_L\to G$ such that, with $D=C(G^{(0)})$,
 \cite[Proposition~6.28]{LupiniCartanLength2026}. Thus the exceptional sheet of
 Corollary~\ref{cor:la-dlc-twist-rigidity} occurs.
 \end{proposition}
+
+\begin{proof}
+\uses{prop:dlc-twist-dependent-setwise-length}
+This is Proposition~\ref{prop:dlc-twist-dependent-setwise-length}; its two
+quintuples lie on the sheet $(\tau,d,q)=(0,1,1)$ and differ in the coordinate $p$.
+\end{proof}
 
 \emph{Proof summary.} Let $Y$ be the real projective plane and
 $S=\{0\}\cup\{\pm1/n:n\geq1\}$, and let $G$ be the transformation groupoid of the
@@ -249,6 +302,11 @@ $(0,0,0,0,0)$, $(0,\tfrac12,0,\tfrac12,\tfrac12)$ or $(1,1,1,1,1)$, and if $d>0$
 all five coordinates agree. No exactness hypothesis is needed, and the dynamical
 length does not depend on the twist \cite[Corollary~4.37]{LupiniCartanLength2026}.
 \end{corollary}
+
+\begin{proof}
+\uses{cor:dlc-five-length-principal-inner-exact}
+This is Corollary~\ref{cor:dlc-five-length-principal-inner-exact}.
+\end{proof}
 
 \emph{Proof summary.} By Theorem~\ref{thm:la-dlc-comparison} the only possible
 failure of $\rho=d$ is $(\rho,d)=(0,1)$. If $\rho=0$, the geometric decomposition
@@ -274,6 +332,14 @@ $\ell_{\operatorname{aut}}(A|D)=\ell_{\operatorname{aut}}(A)=\ell^1_{\mathrm b}(
 \cite[Problem~7.18]{LupiniNormalizer2026}, which asked whether these equivalences
 hold without an exact reference twist.
 \end{corollary}
+
+\begin{proof}
+\uses{cor:dlc-five-residual-exact-witness-outer-vanishing}
+This is Corollary~\ref{cor:dlc-five-residual-exact-witness-outer-vanishing}: the
+condition $\operatorname{out}(A)=0$ says that every derivation of $A$ is inner,
+since every derivation of a C*-algebra is a combination of two $*$-derivations,
+and $\operatorname{out}(A|D)=0$ says the same of the derivations vanishing on $D$.
+\end{proof}
 
 \emph{Proof summary.} The dictionary of
 Theorem~\ref{thm:la-dlc-comparison}(1) and Corollary~\ref{cor:la-dlc-residual-collapse}
@@ -302,6 +368,11 @@ $(\tau,d,q)=(0,1,1)$ for both; this exception disappears if $G$ and $H$ are
 residually topologically principal \cite[Theorem~6.21]{LupiniCartanLength2026}.
 \end{theorem}
 
+\begin{proof}
+\uses{thm:dlc-five-categorical-equivalence-invariance}
+This is Theorem~\ref{thm:dlc-five-categorical-equivalence-invariance}.
+\end{proof}
+
 \emph{Proof summary.} Pullback along $F$ and $K$ maps cocycles to cocycles and
 coboundaries to coboundaries, and the natural isomorphisms provide explicit
 potentials showing that the composites act as the identity on cohomology. The
@@ -316,6 +387,11 @@ compact Polish ample groupoids that are Morita equivalent, Kakutani equivalent o
 weakly Kakutani equivalent in the sense of \cite[Theorem~3.12]{FarsiKumjianPaskSims2019}
 \cite[Corollary~6.25]{LupiniCartanLength2026}.
 \end{corollary}
+
+\begin{proof}
+\uses{cor:dlc-five-morita-kakutani-invariance}
+This is Corollary~\ref{cor:dlc-five-morita-kakutani-invariance}.
+\end{proof}
 
 \emph{Proof summary.} By \cite[Theorem~3.12]{FarsiKumjianPaskSims2019} the two
 groupoids have isomorphic reductions $G|_U\cong H|_V$ to full clopen subsets of
@@ -332,6 +408,11 @@ No locally compact Polish groupoid $G$ with compact unit space has
 $(\ell^1_{\mathrm b}(G;\mathbb{R}),\ell^1(G;\mathbb{T}))=(\tfrac32,\tfrac32-\varepsilon)$
 \cite[Corollary~7.2]{LupiniCartanLength2026}.
 \end{corollary}
+
+\begin{proof}
+\uses{cor:dlc-op-cor-no-lower-pair}
+This is Corollary~\ref{cor:dlc-op-cor-no-lower-pair}.
+\end{proof}
 
 \emph{Proof summary.} Since $\ell^1(G;\mathbb{R})=\ell^1(G;\mathbb{T})$
 (Theorem~\ref{thm:la-gcl-coefficients}), the value $\tfrac32-\varepsilon$ makes the
@@ -357,6 +438,17 @@ subset; consequently
 Theorem~\ref{thm:la-gcl-open-source} such a groupoid cannot have an open source
 map, so it is not the Weyl groupoid of a Cartan pair.
 \end{theorem}
+
+\begin{proof}
+\uses{thm:dlc-op-thm-exceptional-pair-realization, thm:la-gcl-open-source}
+The construction is Theorem~\ref{thm:dlc-op-thm-exceptional-pair-realization};
+$D(\boldsymbol\Pi^0_2)$ is the class of differences of two $G_\delta$ sets and
+$\boldsymbol\Sigma^0_2$ the class of $F_\sigma$ sets. By
+Theorem~\ref{thm:la-gcl-open-source} the pair
+$(\ell^1_{\mathrm b}(G;\mathbb{R}),\ell^1(G;\mathbb{T}))=(1,\tfrac12+\varepsilon)$
+does not occur when the source map is open, and the Weyl groupoid of a Cartan pair
+is étale, so its source map is open.
+\end{proof}
 
 \emph{Proof summary.} The groupoid is the orbit equivalence relation of an
 irrational rotation of the circle, with the usual topology on the unit space but a

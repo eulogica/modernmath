@@ -74,6 +74,11 @@ smallest $\boldsymbol{\Pi}^0_{1+\alpha+1}$ Fréchet subspace of $X$
 containing $Y$.
 :::
 
+:::{prf:proof}
+These are {prf:ref}`thm-cc-classification-frechet`
+and {prf:ref}`thm-cc-characterize-solecki-frechet`.
+:::
+
 :::{prf:theorem} {cite:t}`LupiniPolishSubgroups2026`
 :label: thm-cc-banach-classification
 
@@ -85,6 +90,11 @@ infinite-dimensional Banach space $Y$: for every $\xi\in\mathcal I_{\mathrm B}$
 there are a separable Banach space $X$ and a compact injective linear operator
 $S\colon X\to Y$ with $\ell_{\boldsymbol\Delta}(S(X);Y)=\xi$, and for $\xi>0$
 the range can be chosen dense.
+:::
+
+:::{prf:proof}
+These are {prf:ref}`thm-cc-classification-banach` and
+{prf:ref}`cor-cc-banach-fixed-target`.
 :::
 
 Much of this realisation theory is classical. Banakh, Dobrowolski and Plichko
@@ -109,6 +119,10 @@ The Solecki rank of $H$ in $\ell_2$ is $\lambda+n$, and
 $H\in\boldsymbol{\Sigma}^0_2\bigl(s^H_{\lambda+n-1}(\ell_2)\bigr)$.
 :::
 
+:::{prf:proof}
+This is {prf:ref}`thm-cc-additive-ranges`, with $\alpha=\lambda+n$.
+:::
+
 The existence assertion is Theorem 2.7 of {cite}`BDP2000`. The manuscript
 {cite}`LupiniPolishSubgroups2026` gives a complete proof, using a
 quotient-norm construction and a saturated-fibre calculation in place of the
@@ -128,6 +142,17 @@ $D(\boldsymbol{\Pi}^0_{\lambda+1})$: it belongs to
 $D(\boldsymbol{\Pi}^0_{\lambda+1})(\ell_2)$ but to neither
 $\boldsymbol{\Sigma}^0_{\lambda+1}(\ell_2)$ nor
 $\boldsymbol{\Pi}^0_{\lambda+1}(\ell_2)$. Its Solecki rank is $\lambda+1$.
+:::
+
+:::{prf:proof}
+{prf:ref}`thm-cc-limit-difference` gives a range $N$ of Solecki rank
+$\lambda+1$ with $\ell_{\boldsymbol\Delta}(N;\ell_2)=\lambda+1/2+\varepsilon$.
+Thus $N$ belongs to
+$\Gamma_{\lambda+1/2+\varepsilon}=D(\boldsymbol{\Pi}^0_{\lambda+1})$ and not
+to $\Gamma_{\lambda+1/2}=\boldsymbol{\Sigma}^0_{\lambda+1}$. If $N$ were
+$\boldsymbol{\Pi}^0_{\lambda+1}$, it would be $\boldsymbol{\Pi}^0_\lambda$ by
+{prf:ref}`thm-farah-solecki`, and its Borel class would be at most
+$\lambda$.
 :::
 
 This answers affirmatively a question of Banakh, Dobrowolski and Plichko
@@ -168,6 +193,15 @@ If the coefficient space of a Schauder basis of a Banach space is
 $\boldsymbol{\Delta}^0_3$ in $\mathbb{R}^{\mathbb{N}}$, then it is the
 intersection of an $F_\sigma$ set and a $G_\delta$ set, that is, it belongs to
 $D(\boldsymbol{\Pi}^0_2)=D(\boldsymbol{\Sigma}^0_2)$.
+:::
+
+:::{prf:proof}
+The coefficient space is a Banach subspace, and hence a Polish subgroup, of
+$\mathbb{R}^{\mathbb{N}}$. If it is $\boldsymbol{\Delta}^0_3$,
+{prf:ref}`prop-cc-pi3-local` puts it in
+$D(\boldsymbol{\Pi}^0_2)$. The classes $D(\boldsymbol{\Pi}^0_2)$ and
+$D(\boldsymbol{\Sigma}^0_2)$ coincide, since both consist of the intersections
+of an $F_\sigma$ set and a $G_\delta$ set.
 :::
 
 Ding asked in 2015 whether a coefficient space can be

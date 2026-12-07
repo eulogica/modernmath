@@ -1,7 +1,8 @@
 """Find the declarations linked in formal/links/ in a checkout of a Lean library,
 and write formal/data/<source>.json: for each, its file and lines, its module, its
-docstring and its statement as written in the source, and the file's copyright
-notice and authors. This is what ModernMath reproduces of the library, with that
+docstring, its statement and its full code (docstring, attributes, statement and
+proof or definition) as written in the source, and the file's copyright notice and
+authors. This is what ModernMath reproduces of the library, with that
 notice, under the library's licence (formal/sources.yaml).
 
     git clone --filter=blob:none --sparse https://github.com/leanprover-community/mathlib4 m
@@ -80,7 +81,8 @@ OPEN, CLOSE = "([{⦃⟨", ")]}⦄⟩"
 
 def excerpt(lines, i):
     """The docstring of the declaration at line i, its statement (up to its `:=` or
-    `where` outside brackets) and its last line."""
+    `where` outside brackets), its last line, its attributes and its first line (that
+    of its docstring or attributes, if any)."""
     before = "\n".join(lines[:i])
     pos = len(before.rstrip())
 
@@ -112,10 +114,15 @@ def excerpt(lines, i):
     attrs = before[pos:attrs_end]
     doc = ""
     head = before[:pos]
+    start = pos
     if head.endswith("-/"):
         k = head.rfind("/-")
         if head[k:k + 3] == "/--":
             doc = head[k + 3:-2].strip()
+            start = k
+    while start < len(before) and before[start] in " \n":
+        start += 1
+    first = before[:start].count("\n") if start < len(before) else i
     text = "\n".join(lines[i:i + 60])
     depth, k, stop = 0, 0, len(text)
     while k < len(text):
@@ -135,10 +142,17 @@ def excerpt(lines, i):
         k += 1
     stmt = text[:stop].rstrip()
     last = i + text[:stop].count("\n")
-    # The declaration ends before the next line that starts at the left margin.
-    while last + 1 < len(lines) and (not lines[last + 1].strip() is False) and lines[last + 1][:1].isspace():
-        last += 1
-    return doc, stmt, last, attrs
+    # The declaration ends before the next line that starts at the left margin (blank
+    # lines followed by an indented line belong to it).
+    k = last + 1
+    while k < len(lines):
+        if not lines[k].strip():
+            k += 1
+        elif lines[k][:1].isspace():
+            last, k = k, k + 1
+        else:
+            break
+    return doc, stmt, last, attrs, first
 
 
 def header(lines):
@@ -171,11 +185,12 @@ def main():
         lines, decls = declarations(repo / rel)
         for full, kind, i, exported in decls:
             if full in wanted and full not in found:
-                doc, stmt, end, attrs = excerpt(lines, i)
+                doc, stmt, end, attrs, first = excerpt(lines, i)
                 copyright_, authors = header(lines)
                 rel = rel.removeprefix("./")
                 found[full] = dict(file=rel, module=rel[:-5].replace("/", "."), line=i + 1,
-                                   end=end + 1, kind=kind, doc=doc, statement=stmt,
+                                   end=end + 1, start=first + 1, kind=kind, doc=doc, statement=stmt,
+                                   code="\n".join(lines[first:end + 1]).rstrip(),
                                    copyright=copyright_, authors=authors)
                 # Mathlib's own cross-references: @[wikidata Q...] and @[stacks TAG].
                 wd = re.findall(r"\bwikidata\s+(Q\d+)", attrs)

@@ -22,6 +22,23 @@ mathlib:
     "100": https://leanprover-community.github.io/100.html#{id}
     "1000": https://leanprover-community.github.io/1000.html#{id}
 
+tauceti:
+  name: Tau Ceti
+  about: a library of formal mathematics downstream of Mathlib, written by AI contributors under human-directed roadmaps and incubated by the Lean FRO and the Mathlib Initiative
+  kind: lean
+  repository: https://github.com/TauCetiProject/TauCeti
+  commit: 860c6c9a179f1e0b50ebf0c325d8c7ae5242a0f1
+  date: 2026-12-06
+  lean: leanprover/lean4:v4.37.0-rc1
+  # Tau Ceti tracks Mathlib's master branch; this is the Mathlib commit in the lake-manifest.json
+  # of the commit above, which a Lean project importing both must use (LEAN-PLAN.md).
+  mathlib: 9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52
+  licence: Apache License 2.0
+  licence_url: https://github.com/TauCetiProject/TauCeti/blob/860c6c9a179f1e0b50ebf0c325d8c7ae5242a0f1/LICENSE
+  copyright: each file's own notice (shown with every reproduced statement)
+  docs: https://taucetiproject.github.io/TauCeti/docs/find/#doc/{decl}
+  source: https://github.com/TauCetiProject/TauCeti/blob/{commit}/{file}#L{line}-L{end}
+
 1000-plus:
   name: 1000+ theorems
   about: a list of more than a thousand named theorems, by Wikidata identifier, and of their formalisations in Lean, Isabelle, Rocq, Metamath and other systems

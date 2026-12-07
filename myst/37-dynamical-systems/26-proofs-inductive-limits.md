@@ -7,8 +7,7 @@ the results stated in [](#sec-inductive-limits). The text is that of
 the preprint, with British spelling: its sections appear as subsections, its
 macros are expanded and its labels renamed, and its introduction is reduced to
 the statements of the main results and the notation they use. The preprint has
-not been refereed. The last subsection derives the statements of
-[](#sec-inductive-limits) from those of the preprint.
+not been refereed. Each result of [](#sec-inductive-limits) is proved under its statement there, from those of the preprint; the last subsection proves the remaining main results of the preprint.
 
 (sec-ind-main-results)=
 ## Main results of the preprint
@@ -1594,7 +1593,7 @@ This example separates uniformities; the actual fixed-point
 obstruction is {prf:ref}`prop-ind-obstructing-observables`.
 
 (sec-ind-encyclopaedia-proofs)=
-## Proofs of the statements in [](#sec-inductive-limits)
+## Proofs of the main results of [](#sec-ind-main-results)
 
 :::{prf:proof}
 *Proof of {prf:ref}`cor-ind-classical-intro`.* {prf:ref}`cor-ind-semisimple-classical` covers $\varinjlim\operatorname{SU}(n)$,
@@ -1613,34 +1612,3 @@ $\varinjlim\operatorname{O}(n)$.
 {prf:ref}`thm-ind-classical-free-locus` prove the theorem.
 :::
 
-:::{prf:proof}
-*Proof of {prf:ref}`thm-lupini-inductive`.* This is {prf:ref}`thm-ind-main`. The two forms of the hypothesis agree: as
-noted after {eq}`eq-ind-family`, a compact Lie group $H$ is solvable if and
-only if $H^0$ is a torus and $H/H^0$ is solvable, and a compact connected Lie
-group is abelian exactly when it is a torus.
-:::
-
-:::{prf:proof}
-*Proof of {prf:ref}`cor-lupini-inductive`.* This is {prf:ref}`cor-ind-classical-intro`, with
-$\operatorname{SU}(\infty)=\varinjlim\operatorname{SU}(n)$ and so on, as in
-[](#sec-ind-main-results).
-:::
-
-:::{prf:proof}
-*Proof of {prf:ref}`thm-lupini-inductive-umf`.* This is {prf:ref}`thm-ind-dynamics-intro`.
-:::
-
-:::{prf:proof}
-*Proof of {prf:ref}`thm-lupini-inductive-free`.* By {prf:ref}`prop-ind-involution-fixed`, every action of $G$ on a nonempty
-compact Hausdorff space has a point fixed by an element of order two; so no
-such action is free, and in particular the action on $M(G)$ is not free. The
-assertions about the points with trivial stabiliser, and the existence of
-invariant Radon probability measures on $M(G)$, are
-{prf:ref}`thm-ind-classical-free-locus`.
-:::
-
-:::{prf:proof}
-*Proof of {prf:ref}`thm-lupini-trace-class`.* This is the first assertion of {prf:ref}`thm-ind-trace-intro`: the group
-$G_{\mathrm{tr}}$ is $\bigcup_n\operatorname{SU}(n)$ with the trace-norm metric,
-and $\operatorname{SU}_1$ is its completion {eq}`eq-ind-suone`.
-:::

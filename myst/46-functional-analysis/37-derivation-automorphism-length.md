@@ -102,6 +102,11 @@ the topology of pointwise convergence, whose values are derivable
 (Section 8.1 of {cite}`LupiniDerivationLength2026`).
 :::
 
+:::{prf:proof}
+This is {prf:ref}`thm-dal-main`, proved through
+{prf:ref}`thm-dal-main-long`.
+:::
+
 *Proof summary.* If every derivation is inner in $M(A)$, both relations
 have one class. Otherwise the preprint shows that $A$ has a property it calls
 APE, a variant of a property introduced earlier by the same author for
@@ -133,6 +138,11 @@ For a separable unital C*-algebra $A$ the following are equivalent
 4. $E_0$ is not Borel reducible to unitary equivalence of automorphisms of
    $A$.
 
+:::
+
+:::{prf:proof}
+This is {prf:ref}`thm-dal-outer-unital`, with the references given before
+its statement.
 :::
 
 *Proof summary.* By a theorem of Raeburn and Rosenberg, the inner
@@ -168,6 +178,10 @@ The following are also equivalent:
 
 :::
 
+:::{prf:proof}
+This is {prf:ref}`thm-dal-main-unital`.
+:::
+
 *Proof summary.* If every derivation is inner, then every automorphism
 within distance $2$ of the identity is derivable
 ({prf:ref}`thm-kadison-ringrose-log`), hence inner, so an automorphism is
@@ -189,6 +203,10 @@ $\tfrac12+\varepsilon$ nor $\tfrac32-\varepsilon$, and
 $\ell_{\operatorname{Aut}}(A)\leq1$ implies
 $\ell_{\operatorname{aut}}(A)\leq\ell_{\operatorname{Aut}}(A)$
 (Corollary 8.5 of {cite}`LupiniDerivationLength2026`).
+:::
+
+:::{prf:proof}
+This is {prf:ref}`cor-dal-automorphism-length`.
 :::
 
 *Proof summary.* Below $\tfrac32$ the automorphism length is the Borel
@@ -224,6 +242,10 @@ belongs to the same class in $Y_\beta$
 (Proposition 9.28 of {cite}`LupiniDerivationLength2026`).
 :::
 
+:::{prf:proof}
+This is {prf:ref}`prop-dal-from-automorphisms-to-derivations`.
+:::
+
 *Proof summary.* The exponential map from derivations to automorphisms
 is a morphism of groups with a TSI Polish cover, and a local comparison
 theorem for such groups, with stagewise reflection and estimates on closed
@@ -249,6 +271,10 @@ possible unequal pair of lengths, and neither length is a nonzero limit
 ordinal (Theorem 9.29 of {cite}`LupiniDerivationLength2026`).
 :::
 
+:::{prf:proof}
+This is {prf:ref}`thm-dal-equality`.
+:::
+
 *Proof summary.* The case of length zero is
 {prf:ref}`thm-la-der-unital`. A positive derivation length is one plus the
 phantom length of the first phantom stage of the derivations, the automorphism
@@ -268,6 +294,10 @@ $\ell_{\operatorname{Aut}}(A)\leq\alpha+\tfrac12$, and
 $\ell_{\operatorname{aut}}(A)\in[\alpha,\alpha+1)$ if and only if
 $\ell_{\operatorname{Aut}}(A)\in[\alpha,\alpha+1)$
 (Corollary 9.32 of {cite}`LupiniDerivationLength2026`).
+:::
+
+:::{prf:proof}
+This is {prf:ref}`cor-dal-length-thresholds`.
 :::
 
 *Proof summary.* The lengths agree when the derivation length is
