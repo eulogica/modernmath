@@ -15,6 +15,12 @@ It reads the source as text: it follows `namespace` and `section`, and finds a
 declaration by the name it is declared with. The Lean extraction
 (formal/lean/, run by .github/workflows/formal.yml) adds what needs Lean itself:
 the full signature, the axioms the proof uses, and the dependencies.
+
+In PaperLib (source formal-papers), a declaration made with `megatheorem` (an unproved
+result from the literature, backed by an axiom) is recorded with "megatheorem":
+"megatheorem", and one tagged `@[megatheorem_corollary]` (proved from megatheorems)
+with "megatheorem": "corollary"; formal/tools/check.py refuses to count either as
+formalised.
 """
 import json
 import re
@@ -26,7 +32,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import formal  # noqa: E402
 
 KEYWORDS = ("theorem", "lemma", "def", "abbrev", "instance", "structure", "class",
-            "inductive", "irreducible_def", "opaque", "alias")
+            "inductive", "irreducible_def", "opaque", "alias", "megatheorem")
 DECL = re.compile(
     r"^(?:@\[.*?\]\s*)*(?P<mods>(?:(?:private|public|protected|noncomputable|partial|unsafe|nonrec|scoped)\s+)*)"
     r"(?P<kw>" + "|".join(KEYWORDS) + r")\s+(?:\(priority\s*:=\s*[^)]*\)\s+)?(?P<name>[^\s:({\[⦃]+)")
@@ -123,7 +129,17 @@ def excerpt(lines, i):
     while start < len(before) and before[start] in " \n":
         start += 1
     first = before[:start].count("\n") if start < len(before) else i
-    text = "\n".join(lines[i:i + 60])
+    # The search for the end of the statement stays within the declaration: up to the
+    # next line at the left margin, other than a match alternative (`| ...`), `where` or
+    # `:=`. A declaration that is a signature only, such as PaperLib's `megatheorem`,
+    # then ends there instead of at the `:=` of the next one.
+    e = i + 1
+    while e < len(lines) and (not lines[e].strip() or lines[e][:1].isspace()
+                              or re.match(r"(\||where\b|:=)", lines[e])):
+        e += 1
+    while e - 1 > i and not lines[e - 1].strip():
+        e -= 1
+    text = "\n".join(lines[i:min(i + 60, e)])
     depth, k, stop = 0, 0, len(text)
     while k < len(text):
         c = text[k]
@@ -201,6 +217,11 @@ def main():
                     found[full]["stacks"] = st
                 if not exported:
                     found[full]["exported"] = False
+                # PaperLib's unproved results and what is proved from them.
+                if kind == "megatheorem":
+                    found[full]["megatheorem"] = "megatheorem"
+                elif re.search(r"\bmegatheorem_corollary\b", attrs):
+                    found[full]["megatheorem"] = "corollary"
     missing = [w for w in wanted if w not in found]
     out = dict(source=name, commit=src["commit"],
                note=f"Excerpts of {src['name']} ({src['repository']}), {src['licence']}; "
