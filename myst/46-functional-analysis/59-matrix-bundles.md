@@ -135,7 +135,7 @@ More generally, if $x$ is a global object of a stack, the objects locally isomor
 to $x$ correspond, by $y\mapsto\underline{\operatorname{Isom}}(x,y)$, to the torsors
 under the sheaf of automorphisms of $x$ (III.2.5.1, p. 151 of {cite}`Giraud1971`): the
 *forms* of $x$ are classified by $\check H^1(X,\underline{\operatorname{Aut}}(x))$.
-For the stack of locally trivial $M_n$-bundles and $x=X\times M_n$ this is
+For the stack of locally trivial $M_n$-bundles and $x=X\times M_n$, compare
 {prf:ref}`thm-matrix-bundles-cech`(1).
 :::
 
@@ -153,9 +153,15 @@ $$
 whenever $A\in\mathcal R$, $X$ is compact Hausdorff, $X^{(0)}\subseteq X$ is closed and
 $\varphi\colon A\to C(X^{(0)},M_n)$ is a unital homomorphism (the case
 $X^{(0)}=\varnothing$ is allowed) (Definition 1.1 of {cite}`Phillips2007`). They are
-subhomogeneous. The dimension drop intervals
-$\{f\in C([0,1],M_n):f(0),f(1)\in\mathbb C1\}$ are examples
-(Example 1.5 of {cite}`Phillips2007`).
+subhomogeneous.
+:::
+
+:::{prf:example} Dimension drop intervals
+:label: ex-dimension-drop-intervals
+
+The dimension drop intervals
+$\{f\in C([0,1],M_n):f(0),f(1)\in\mathbb C1\}$ are recursive subhomogeneous
+algebras (Example 1.5 of {cite}`Phillips2007`).
 :::
 
 :::{prf:theorem} Busby

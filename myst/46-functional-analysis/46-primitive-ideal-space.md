@@ -49,7 +49,7 @@ $G\mapsto\ker(\operatorname{Prim}(A)\setminus G)$ is an order-preserving
 bijection from the open subsets of $\operatorname{Prim}(A)$ onto the closed
 ideals of $A$ (Theorem 4.1.3 of {cite}`Pedersen2018`), under which an open set $G$
 corresponds to an ideal $I$ with $\operatorname{Prim}(I)\cong G$
-({prf:ref}`thm-prim-ideals-quotients`). The space
+(see also {prf:ref}`thm-prim-ideals-quotients`). The space
 $\operatorname{Prim}(A)$ is $T_0$, and a point $t$ is closed if and only if
 $t$ is a maximal ideal (4.1.4 of {cite}`Pedersen2018`).
 :::

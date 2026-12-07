@@ -44,8 +44,13 @@ A compact space is an *Eberlein compact* if it is homeomorphic to a
 weakly compact subset of $c_0(\Gamma)$ for some set $\Gamma$, and a *Corson
 compact* if it is homeomorphic to a subset of $[-1,1]^\Gamma$, with the product
 topology, all of whose points have only countably many non-zero coordinates
-(Definition 3.30 of {cite}`HajekMontesinosVanderwerffZizler2008`). Eberlein compacta,
-in particular metrizable compacta, are Corson compacta
+(Definition 3.30 of {cite}`HajekMontesinosVanderwerffZizler2008`).
+:::
+
+:::{prf:proposition} Eberlein compacta are Corson compacta
+:label: prop-eberlein-corson
+
+Eberlein compacta, in particular metrizable compacta, are Corson compacta
 (discussion following Definition 3.30 of {cite}`HajekMontesinosVanderwerffZizler2008`).
 :::
 

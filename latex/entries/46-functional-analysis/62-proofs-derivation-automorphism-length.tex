@@ -240,7 +240,9 @@ length of $G/N$ completely determines the Borel length of $\left\{ \ast
 \right\} $ in $G/N$. Thus, in all cases:
 
 \begin{theorem}[{\protect\cite[Amended Theorem~6.1]{LupiniErratum2026}}]
-\label{thm:dal-lupini-complexity}Let $G/N$ be a homogeneous space with a
+\label{thm:dal-lupini-complexity}
+\uses{def:dal-phantom-length}
+Let $G/N$ be a homogeneous space with a
 Polish cover. Then
 \begin{equation*}
 \ell _{\boldsymbol{\Delta }}\left( G/N\right) \leq \ell _{\mathrm{Ph}}\left(
@@ -341,7 +343,9 @@ bijection, then its inverse is also Borel-definable; see also \cite[Lemma 3.8
 We have the following result:
 
 \begin{lemma}
-\label{lem:dal-compare-phantom}Suppose that $G/N$ and $H/M$ are homogeneous
+\label{lem:dal-compare-phantom}
+\uses{def:dal-phantom-length}
+Suppose that $G/N$ and $H/M$ are homogeneous
 spaces with a Polish cover. Suppose that there exists a Borel function $
 f:G\rightarrow H$ that induces an injective function $G/N\rightarrow H/M$.\
 Then:
@@ -522,7 +526,9 @@ asserted factorization. This yields precisely the formulation stated above.
 We isolate the following consequence of Shani's Dichotomy Theorem.
 
 \begin{corollary}
-\label{cor:dal-shani}Let $F$ be an analytic equivalence relation on a
+\label{cor:dal-shani}
+\uses{def:dal-c0-orthogonal}
+Let $F$ be an analytic equivalence relation on a
 Polish space $Y$. If $F$ is not $c_{0}$-orthogonal, then the relation $
 E_{0}^{\mathbb{N}}$ is Borel reducible to $F$.
 \end{corollary}
@@ -680,7 +686,7 @@ At a limit ordinal the weights are normalised so that $
 1 $ on $N$, as required by Definition \ref{def:dal-tsi}.
 
 \begin{lemma}
-\label{lem:dal-metric}\uses{def:dal-phantom-metrics}Let $G/N$ be a group with a TSI Polish cover, as
+\label{lem:dal-metric}\uses{def:dal-phantom-metrics, def:dal-phantom-length, def:dal-tsi}Let $G/N$ be a group with a TSI Polish cover, as
 witnessed by metrics $\varrho_{\infty }$ and $\varrho_{0}$. Set $\mathrm{Ph}^{\alpha
 }\left( G/N\right) =G_{\alpha }/N$ and define metrics $\varrho_{\alpha }$ for $
 \alpha <\omega _{1}$ as in Definition~\ref{def:dal-phantom-metrics}. Then $\mathrm{Ph}^{\alpha }\left( G/N\right) $
@@ -820,6 +826,7 @@ formula \eqref{eq:dal-tsi-successor-neighborhoods}.
 
 \begin{lemma}[Closed-quotient invariance]
 \label{lem:dal-closed-quotient-invariance}
+\uses{def:dal-phantom-length}
 Let $G/N$ be a group with a Polish cover, and let $K\subseteq N$ be
 a closed normal subgroup of $G$. Let $p:G\to G/K$ be the quotient map,
 and write
@@ -909,6 +916,7 @@ complexity in the corresponding covering Polish group.
 
 \begin{lemma}[Open-denominator closure]
 \label{lem:dal-open-denominator-closure}
+\uses{def:dal-phantom-length}
 Let $F$ be an abelian Polish group, and let $N\subseteq L\subseteq F$
 be Polish subgroups. Suppose that $N$ is open in the intrinsic
 topology of $L$, and that the topology induced on $N$ is its given
@@ -1019,7 +1027,9 @@ first variable, with modulus independent of the second variable.
 \end{definition}
 
 \begin{proposition}
-\label{prop:dal-local-comparison}Let $G/N$ and $H/M$ be groups with a TSI
+\label{prop:dal-local-comparison}
+\uses{def:dal-phantom-length, def:dal-tsi}
+Let $G/N$ and $H/M$ be groups with a TSI
 Polish cover. For $\alpha <\omega _{1}$ write $\mathrm{Ph}^{\alpha }\left(
 G/N\right) =G_{\alpha }/N$ and $\mathrm{Ph}^{\alpha }\left( H/M\right)
 =H_{\alpha }/M$. Suppose that $\left( W,U,\varphi \right) :G/N\rightarrow
@@ -1660,7 +1670,9 @@ in \cite[Section 3]{Elliott1977}, a separable C*-algebra whose space
 of derivations is separable has only inner derivations.
 
 \begin{lemma}
-\label{lem:dal-phantom-derivation-order-1}Let $A$ be a separable \emph{unital}
+\label{lem:dal-phantom-derivation-order-1}
+\uses{def:dal-phantom-length}
+Let $A$ be a separable \emph{unital}
 \ C*-algebra. Then:
 
 \begin{enumerate}
@@ -1812,7 +1824,9 @@ can thus consider the phantom Banach space
 \end{equation*}
 
 \begin{lemma}
-\label{lem:dal-vn-corona}Let $A\subseteq B\left( H\right) $ be a concrete
+\label{lem:dal-vn-corona}
+\uses{def:dal-phantom-length}
+Let $A\subseteq B\left( H\right) $ be a concrete
 separable unital C*-algebra. The continuous linear map
 \begin{equation*}
 L:\delta A\rightarrow \mathrm{Ph}^{1}\mathrm{aut}(A)
@@ -1998,7 +2012,9 @@ Theorem \ref{thm:dal-outer-unital} below. The following is the analogue for
 automorphisms of Lemma \ref{lem:dal-phantom-derivation-order-1}.
 
 \begin{lemma}
-\label{lem:dal-phantom-automorphism-1}Let $A$ be a separable \emph{unital}\
+\label{lem:dal-phantom-automorphism-1}
+\uses{def:dal-phantom-length}
+Let $A$ be a separable \emph{unital}\
 C*-algebra. Then:
 
 \begin{enumerate}
@@ -2139,7 +2155,9 @@ see \cite[Lemma 5.1]{KadisonLanceRingrose1967}. We will use this for $B=A$
 and for $B=M$.
 
 \begin{proposition}
-\label{prop:dal-unitary-corona}Let $A\subseteq B\left( H\right) $ be a
+\label{prop:dal-unitary-corona}
+\uses{def:dal-phantom-length}
+Let $A\subseteq B\left( H\right) $ be a
 concrete separable unital C*-algebra, and denote by $M$ its $w^{\ast }$-closure. The
 continuous homomorphism 
 \begin{equation*}
@@ -2286,7 +2304,9 @@ From \cite[Theorem 5.3 and Corollary 5.5]{KadisonLanceRingrose1967} one has
 the following:
 
 \begin{proposition}
-\label{prop:dal-klr}Let $A$ be a separable \emph{unital} C*-algebra.
+\label{prop:dal-klr}
+\uses{def:dal-automorphism-length}
+Let $A$ be a separable \emph{unital} C*-algebra.
 
 \begin{enumerate}
 \item $\ell _{\mathrm{Aut}}\left( A\right) \leq 1\Leftrightarrow \ell _{
@@ -2378,7 +2398,9 @@ subject to $u_{0}=1$.
 \end{enumerate}
 
 \begin{proposition}
-\label{prop:dal-from-derivation-to-automorphism}Let $A\subseteq B\left(
+\label{prop:dal-from-derivation-to-automorphism}
+\uses{def:dal-phantom-length}
+Let $A\subseteq B\left(
 H\right) $ be a separable unital C*-algebra with $w^{\ast }$-closure $M$.
 Then:
 
@@ -2640,7 +2662,9 @@ consequence of \cite[Theorem 0.8]{RaeburnRosenberg1988}, \cite[Theorem 1.2]{Lupi
 also \cite[Theorem 3.1]{Phillips1987}.
 
 \begin{theorem}[{\protect\cite[Theorem~0.8]{RaeburnRosenberg1988}, \protect\cite[Theorem~1.2]{Lupini2014} and \protect\cite[Theorem~6.3.1]{Gao2009}}]
-\label{thm:dal-outer-unital}Let $A$ be a separable unital C*-algebra. The
+\label{thm:dal-outer-unital}
+\uses{def:dal-automorphism-length}
+Let $A$ be a separable unital C*-algebra. The
 following assertions are equivalent:
 
 \begin{enumerate}
@@ -2662,7 +2686,9 @@ automorphism length is at most $1/2$ or at most $1$, and ruling out $
 1/2+\varepsilon $ as a possible value of the automorphism length.
 
 \begin{theorem}
-\label{thm:dal-main-unital}Let $A$ be a separable unital C*-algebra. The
+\label{thm:dal-main-unital}
+\uses{def:dal-automorphism-length}
+Let $A$ be a separable unital C*-algebra. The
 following assertions are equivalent:
 
 \begin{enumerate}
@@ -2726,7 +2752,9 @@ Lemma \ref{lem:dal-phantom-automorphism-1}.
 \end{proof}
 
 \begin{corollary}
-\label{cor:dal-automorphism-length}The automorphism length of a separable
+\label{cor:dal-automorphism-length}
+\uses{def:dal-automorphism-length}
+The automorphism length of a separable
 unital C*-algebra $A$ cannot be equal to $1/2+\varepsilon$ or
 $3/2-\varepsilon$. Furthermore
 \begin{equation*}
@@ -2925,7 +2953,7 @@ E_{\mathrm{Aut}}$ is Borel.
 
 \begin{lemma}
 \label{lem:dal-ape-orthogonality}
-\uses{def:dal-derivable-reduction}Let $A$ be a separable C*-algebra. Consider
+\uses{def:dal-derivable-reduction, def:dal-ape-property}Let $A$ be a separable C*-algebra. Consider
 the following conditions:
 
 \begin{enumerate}
@@ -3001,7 +3029,9 @@ of an irreducible representation. A C*-algebra is primitive if the trivial
 ideal is primitive, i.e., if it has a faithful irreducible representation.
 
 \begin{lemma}
-\label{lem:dal-primitive}Let $A$ be a separable primitive nonsimple
+\label{lem:dal-primitive}
+\uses{def:dal-ape-property}
+Let $A$ be a separable primitive nonsimple
 C*-algebra. Then $A$ satisfies Property APE. (Such an $A$ is automatically
 infinite-dimensional, since a finite-dimensional primitive C*-algebra is
 isomorphic to a matrix algebra, hence simple.)
@@ -3112,7 +3142,9 @@ A crucial step in the proof of the main result of \cite{Lupini2014} consists of 
 the same holds for Property APE.
 
 \begin{lemma}
-\label{lem:dal-lifting}Let $A$ and $B$ be separable C*-algebras, and $q
+\label{lem:dal-lifting}
+\uses{def:dal-ape-property}
+Let $A$ and $B$ be separable C*-algebras, and $q
 :A\rightarrow B$ be a surjective *-homomorphism. If $B$ satisfies Property
 APE, then so does $A$.
 \end{lemma}
@@ -3199,7 +3231,9 @@ is an APE sequence for $\boldsymbol{a}$.
 \end{proof}
 
 \begin{corollary}
-\label{cor:dal-nott1}If $A$ is a separable C*-algebra whose primitive
+\label{cor:dal-nott1}
+\uses{def:dal-ape-property}
+If $A$ is a separable C*-algebra whose primitive
 spectrum $\mathrm{Prim}(A)$ is not $T_{1}$, then $A$ has Property APE.
 \end{corollary}
 
@@ -3271,7 +3305,9 @@ With this lemma, we can show that Property APE$^{+}$ is indeed stronger than
 Property APE.
 
 \begin{lemma}
-\label{lem:dal-ape}Let $A$ be a separable C*-algebra. If $A$ satisfies
+\label{lem:dal-ape}
+\uses{def:dal-ape-property}
+Let $A$ be a separable C*-algebra. If $A$ satisfies
 Property APE$^{+}$, then it satisfies Property APE.
 \end{lemma}
 
@@ -3707,7 +3743,7 @@ characterizing C*-algebras with outer derivations; see Theorem \ref{thm:dal-aep}
 
 \begin{theorem}
 \label{thm:dal-main-long}
-\uses{def:dal-derivable-reduction}Let $A$ be a separable C*-algebra. The following
+\uses{def:dal-derivable-reduction, def:dal-c0-orthogonal}Let $A$ be a separable C*-algebra. The following
 assertions are equivalent:
 
 \begin{enumerate}
@@ -3900,7 +3936,9 @@ R}$, then $\delta \in \mathrm{inn}\left( A\right) $.
 \end{lemma}
 
 \begin{lemma}
-\label{lem:dal-comparison-ordinal}Let $A$ be a separable unital C*-algebra.
+\label{lem:dal-comparison-ordinal}
+\uses{def:dal-automorphism-length}
+Let $A$ be a separable unital C*-algebra.
 For $\alpha <\omega _{1}$, if $\ell _{\mathrm{Aut}}\left( A\right) \leq
 1+\alpha $ then $\ell _{\mathrm{aut}}\left( A\right) \leq 1+\alpha $.
 \end{lemma}
@@ -3925,7 +3963,9 @@ in every canonical phantom subgroup, it follows that $\mathrm{Ph}^{1+\alpha
 \end{proof}
 
 \begin{lemma}
-\label{lem:dal-comparison-sigma}Let $A$ be a separable unital C*-algebra and $
+\label{lem:dal-comparison-sigma}
+\uses{def:dal-phantom-length}
+Let $A$ be a separable unital C*-algebra and $
 \beta <\omega _{1}$. If 
 \begin{equation*}
 \ell _{\mathrm{Ph}}\left( \mathrm{Ph}^{1}\mathrm{Out}\left( A\right) \right)
@@ -4015,7 +4055,9 @@ implies that $\mathrm{inn}\left( A\right) \in \boldsymbol{\Sigma }_{2}^{0}(
 \end{proof}
 
 \begin{lemma}[Pointclass reflection]
-\label{lem:dal-comparison-pointclass}Let $\beta<\omega_1$,
+\label{lem:dal-comparison-pointclass}
+\uses{def:dal-phantom-length}
+Let $\beta<\omega_1$,
 $1\leq\eta<\omega_1$, and
 \[
 \Gamma\in\{\boldsymbol{\Sigma}^0_\eta,
@@ -4066,7 +4108,9 @@ Both transforms are $\boldsymbol{\Pi}^0_\eta$, proving the claim.
 \end{proof}
 
 \begin{lemma}
-\label{lem:dal-comparison-d}Let $A$ be a separable unital C*-algebra and $
+\label{lem:dal-comparison-d}
+\uses{def:dal-phantom-length}
+Let $A$ be a separable unital C*-algebra and $
 \beta <\omega _{1}$. Suppose that $\ell _{\mathrm{Ph}}\left( \mathrm{Ph}^{1}
 \mathrm{Out}\left( A\right) \right) \leq \beta +1/2+\varepsilon $. Then $
 \ell _{\mathrm{Ph}}\left( \mathrm{Ph}^{1}\mathrm{out}\left( A\right) \right)
@@ -4084,7 +4128,9 @@ for $\mathrm{inn}(A)$, which is the required phantom-length bound.
 \end{proof}
 
 \begin{lemma}
-\label{lem:dal-automorphism-shift}Suppose that $\ell_{\mathrm{Aut}}(A)\geq1$,
+\label{lem:dal-automorphism-shift}
+\uses{def:dal-phantom-length, def:dal-automorphism-length}
+Suppose that $\ell_{\mathrm{Aut}}(A)\geq1$,
 and put $b=\ell_{\mathrm{Ph}}(\mathrm{Ph}^1\mathrm{Out}(A))$.
 Then $\ell_{\mathrm{Aut}}(A)=1+b$.
 \end{lemma}
@@ -4156,7 +4202,9 @@ The definitions in Section \ref{sec:dal-phantom} now give the equality.
 \end{proof}
 
 \begin{proposition}
-\label{prop:dal-from-derivations-to-automorphisms}Let $A$ be a separable
+\label{prop:dal-from-derivations-to-automorphisms}
+\uses{def:dal-phantom-length, def:dal-automorphism-length}
+Let $A$ be a separable
 unital C*-algebra. Then
 \[
 \ell_{\mathrm{Ph}}(\mathrm{Ph}^1\mathrm{out}(A))
@@ -4209,7 +4257,9 @@ continuous on the relevant sets, but a homeomorphism onto a \emph{closed}
 subset of $\mathrm{Ph}^{1}\mathrm{Aut}\left( A\right) $.
 
 \begin{lemma}
-\label{lem:dal-exp-homeomorphism}Let $A$ be a separable unital C*-algebra, and
+\label{lem:dal-exp-homeomorphism}
+\uses{def:dal-phantom-length}
+Let $A$ be a separable unital C*-algebra, and
 let $0<s<\log 2$. Define
 \begin{equation*}
 C_{s}:=\left\{ \delta \in \mathrm{Ph}^{1}\mathrm{aut}\left( A\right)
@@ -4360,7 +4410,9 @@ Lemma \ref{lem:dal-automorphism-shift} supplies that exact identity for
 the automorphism cover using its uniform topology and the unital dichotomy.
 
 \begin{lemma}
-\label{lem:dal-intrinsic-local-estimates}The following assertions hold.
+\label{lem:dal-intrinsic-local-estimates}
+\uses{def:dal-phantom-length}
+The following assertions hold.
 
 \begin{enumerate}
 \item There exist constants $C>0$ and $t_{0}>0$ such that, whenever $w\in 
@@ -4485,7 +4537,9 @@ t\right) :=K_{R}t$.
 \end{proof}
 
 \begin{lemma}
-\label{lem:dal-transfinite-chart-reflection}There exists $R_{\ast }>0$ such
+\label{lem:dal-transfinite-chart-reflection}
+\uses{def:dal-phantom-length}
+There exists $R_{\ast }>0$ such
 that the following holds simultaneously for every countable ordinal $\xi $
 and every $0<R<R_{\ast }$. Suppose that $d_{n}\in \mathrm{inn}\left(
 A\right) $, $\left\Vert d_{n}\right\Vert _{\mathrm{inn}\left( A\right)}\leq
@@ -4608,7 +4662,9 @@ induction.
 
 
 \begin{lemma}[Closed exponential charts at every stage]
-\label{lem:dal-closed-hull-chart}Put $N=\mathrm{inn}(A)$ and
+\label{lem:dal-closed-hull-chart}
+\uses{def:dal-phantom-length}
+Put $N=\mathrm{inn}(A)$ and
 $M=\mathrm{Inn}(A)$. For every countable ordinal $\beta$ and every
 sufficiently small $R>0$, let
 \[
@@ -4653,7 +4709,9 @@ Lemma \ref{lem:dal-exp-homeomorphism}(4).
 \end{proof}
 
 \begin{proposition}
-\label{prop:dal-closed-terminal-exponential-ball}Let $\xi <\omega _{1}$
+\label{prop:dal-closed-terminal-exponential-ball}
+\uses{def:dal-phantom-length}
+Let $\xi <\omega _{1}$
 and suppose that $\mathrm{Ph}^{1+\xi }\mathrm{aut}\left( A\right)=\mathrm{inn
 }\left( A\right)$. For every sufficiently small $R>0$, the set 
 \begin{equation*}
@@ -4714,7 +4772,9 @@ second follows from the definition of phantom length.
 \end{proof}
 
 \begin{proposition}
-\label{prop:dal-half-stage-equivalence}For every countable ordinal $\xi $
+\label{prop:dal-half-stage-equivalence}
+\uses{def:dal-phantom-length}
+For every countable ordinal $\xi $
 , 
 \begin{equation*}
 \mathrm{inn}\left( A\right)\in \boldsymbol{\Sigma }_{2}^{0}\left( \mathrm{Ph}
@@ -4742,7 +4802,9 @@ canonical topology, so $M\in\boldsymbol{\Sigma}^0_2(Y_\xi)$.
 \end{proof}
 
 \begin{corollary}
-\label{cor:dal-half-level-equivalence}Let $A$ be a separable unital
+\label{cor:dal-half-level-equivalence}
+\uses{def:dal-automorphism-length}
+Let $A$ be a separable unital
 C*-algebra. For every countable ordinal $\alpha$,
 \[
 \ell_{\mathrm{aut}}(A)\leq\alpha+1/2
@@ -4770,7 +4832,9 @@ Recall the Solecki rank notation from Section \ref{sec:dal-phantom}.
 The local estimates give the following preliminary bounds.
 
 \begin{corollary}
-\label{cor:dal-solecki-ranks}For every countable ordinal $\xi $, 
+\label{cor:dal-solecki-ranks}
+\uses{def:dal-phantom-length}
+For every countable ordinal $\xi $, 
 \begin{equation*}
 \mathrm{Ph}^{1+\xi }\mathrm{Aut}\left( A\right)=\mathrm{Inn}\left(
 A\right)\quad \Longrightarrow \quad \mathrm{Ph}^{1+\xi }\mathrm{aut}\left(
@@ -4803,7 +4867,9 @@ inequalities follow by taking the least such stages.
 \end{proof}
 
 \begin{lemma}[Additive complexity at every stage]
-\label{lem:dal-complexity}Let $\beta<\omega_1$ and
+\label{lem:dal-complexity}
+\uses{def:dal-phantom-length}
+Let $\beta<\omega_1$ and
 $2\leq\eta<\omega_1$. Put
 $X_\beta=\mathrm{Ph}^{1+\beta}\mathrm{aut}(A)$,
 $Y_\beta=\mathrm{Ph}^{1+\beta}\mathrm{Aut}(A)$,
@@ -4839,7 +4905,9 @@ $\boldsymbol{\Sigma}^0_{\eta+1}$, proving (2).
 \subsubsection{Preliminary stagewise bounds}\label{sec:dal-preliminary-stagewise-bounds}
 
 \begin{proposition}
-\label{prop:dal-preliminary-stage-bounds}For every
+\label{prop:dal-preliminary-stage-bounds}
+\uses{def:dal-phantom-length}
+For every
 countable ordinal $\beta$, put
 \[
 a=\ell_{\mathrm{Ph}}(\mathrm{Ph}^{1+\beta}\mathrm{out}(A)),\qquad
@@ -5069,7 +5137,9 @@ Letting $\eta$ decrease proves the result.
 \end{proof}
 
 \begin{proposition}[Scalar presentations]
-\label{prop:dal-scalar-presentations}Let $H$ be the completion of
+\label{prop:dal-scalar-presentations}
+\uses{def:dal-phantom-length}
+Let $H$ be the completion of
 $\mathcal F_{\mathrm{sa}}/\mathcal C_{\mathrm{sa}}$ for $o_X$, and let
 $G$ be the completion of $U(\mathcal F)/U(\mathcal C)$ for the invariant
 metric induced by $\Omega_X$. Give the denominators their intrinsic
@@ -5434,7 +5504,9 @@ $S_{\gamma+1}=L$.
 \subsubsection{Equality of lengths and complexities}\label{sec:dal-equality-of-lengths-and-complexities}
 
 \begin{proposition}[Equality of the first-phantom ranks]
-\label{prop:dal-equal-residual-ranks}Let $A$ be a separable unital
+\label{prop:dal-equal-residual-ranks}
+\uses{def:dal-phantom-length}
+Let $A$ be a separable unital
 C*-algebra. Then
 \[
 \mathrm{rk}_{\mathrm{S}}(\mathrm{Ph}^1\mathrm{out}(A))
@@ -5462,7 +5534,9 @@ and hence $s=0$.
 \end{proof}
 
 \begin{proposition}[Equality at every canonical stage]
-\label{prop:dal-from-automorphisms-to-derivations}For every countable
+\label{prop:dal-from-automorphisms-to-derivations}
+\uses{def:dal-phantom-length}
+For every countable
 ordinal $\beta$, put
 \[
 X_\beta=\mathrm{Ph}^{1+\beta}\mathrm{aut}(A),\qquad
@@ -5514,7 +5588,9 @@ additive, multiplicative, and difference-class memberships agree.
 \end{proof}
 
 \begin{theorem}
-\label{thm:dal-equality}Let $A$ be a separable unital C*-algebra. If
+\label{thm:dal-equality}
+\uses{def:dal-automorphism-length}
+Let $A$ be a separable unital C*-algebra. If
 $\ell_{\mathrm{aut}}(A)>0$, then
 \[
 \ell_{\mathrm{Aut}}(A)=\ell_{\mathrm{aut}}(A).
@@ -5587,7 +5663,9 @@ with membership of the denominator in the same pointclass. Apply Proposition
 \end{proof}
 
 \begin{corollary}
-\label{cor:dal-length-thresholds}For every countable ordinal $\alpha$,
+\label{cor:dal-length-thresholds}
+\uses{def:dal-automorphism-length}
+For every countable ordinal $\alpha$,
 \[
 \ell_{\mathrm{aut}}(A)\leq\alpha+1/2
 \quad\Longleftrightarrow\quad

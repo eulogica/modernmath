@@ -279,7 +279,8 @@ $$
    and $Q=\operatorname{diag}(0,0,1,1)$, and a unitary $W\in M_4$ with $WQW^*=P$, $\operatorname{Ad}W$ on the overlap is a cocycle with values in the
    sheaf $\mathcal G_{A_0}$ of marked automorphisms of $A_0$ that is not
    descent-admissible. Hence the forms of $A_0$ are classified by a proper subset of
-   $\check H^1(X_4,\mathcal G_{A_0})$, in contrast with {prf:ref}`ex-torsors-forms`
+   $\check H^1(X_4,\mathcal G_{A_0})$, in contrast with the classification of forms by torsors (compare
+   {prf:ref}`ex-torsors-forms`)
    (Example 7.9 of {cite}`LupiniRecursive2026`).
 
 :::

@@ -3866,3 +3866,6 @@ D002 prop:category-of-elements
 D003 prop:direct-inverse-image
 D004 prop:geometric-morphisms
 E100 prop:dynamical-realisation
+H500 prop:finitely-representable
+H501 prop:eberlein-corson
+H502 ex:dimension-drop-intervals

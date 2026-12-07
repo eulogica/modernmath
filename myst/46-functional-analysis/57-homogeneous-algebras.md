@@ -146,7 +146,7 @@ representation of $\mathcal K(E)$ at $x$ has dimension the number of $k$ with
 $x\in U_k$. Taking $U_k=\{w\geq k\}$ for a lower semicontinuous function
 $w\colon X\to\{1,2,\ldots\}$ gives a preliminary algebra with dimension function $w$;
 LogicArtificialis uses this algebra to realise spectral ranks
-({prf:ref}`thm-la-spr-ranks`).
+(see also {prf:ref}`thm-la-spr-ranks`).
 :::
 
 :::{prf:theorem} Courtney–Shulman
