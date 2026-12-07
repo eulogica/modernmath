@@ -10,7 +10,7 @@ are Weil complete. For metrizable groups the Raikov completion is the
 completion of Proposition~\ref{prop:completion}.
 
 \begin{definition}[Cauchy nets]\label{def:cauchy-nets}
-\uses{def:topological-group}
+\uses{def:topological-group, def:group-uniformities}
 A net $(g_\alpha)_{\alpha\in A}$ in a topological group $G$ is \emph{left
 Cauchy} (respectively, \emph{right Cauchy}) if for every
 $U\in\mathcal{V}(e_G)$ there is $\alpha_0$ with $g_\alpha^{-1}g_\beta\in U$
@@ -39,7 +39,7 @@ complete, that is, when it is Weil complete
 \end{definition}
 
 \begin{proposition}\label{prop:completeness-permanence}
-\uses{def:raikov-weil-complete, prop:hausdorff-reflection, prop:product-groups}
+\uses{def:raikov-weil-complete, prop:hausdorff-reflection, prop:product-groups, def:cauchy-nets}
 Let $G$ be a topological group.
 \begin{enumerate}
 \item $G$ is complete if and only if its Hausdorff reflection is complete
@@ -61,7 +61,7 @@ Weil complete group by a closed normal subgroup need not be Weil complete
 \end{proposition}
 
 \begin{proposition}\label{prop:locally-compact-complete}
-\uses{def:raikov-weil-complete, prop:uniformities-properties, def:locally-compact-group, prop:complete-absolutely-closed}
+\uses{def:raikov-weil-complete, prop:uniformities-properties, def:locally-compact-group, prop:complete-absolutely-closed, def:cauchy-nets}
 If some neighbourhood of the identity of a topological group $G$ is complete
 for the left or for the right uniformity, then $G$ is Weil complete. In
 particular every locally compact group is Weil complete, and every locally
@@ -106,7 +106,7 @@ embedding $\iota\colon G\to\widetilde G$ whose image is dense
 \end{definition}
 
 \begin{theorem}[Existence and uniqueness of the Raikov completion]\label{thm:raikov-completion}
-\uses{def:raikov-completion, prop:completeness-permanence, prop:hausdorff-reflection}
+\uses{def:raikov-completion, prop:completeness-permanence, prop:hausdorff-reflection, def:cauchy-nets}
 Every Hausdorff group $G$ has a completion $(\widetilde G,\iota)$, and every
 continuous homomorphism $f$ from $G$ to a complete Hausdorff group $H$ extends
 uniquely to a continuous homomorphism $\widetilde f\colon\widetilde G\to H$
@@ -136,7 +136,7 @@ The completion can also be built from the minimal Cauchy filters on $G$
 \end{proof}
 
 \begin{theorem}[Weil completion]\label{thm:weil-completion}
-\uses{thm:raikov-completion, def:group-uniformities}
+\uses{thm:raikov-completion, def:group-uniformities, def:cauchy-nets}
 A Hausdorff group $G$ is isomorphic to a dense subgroup of a Weil complete
 group if and only if the image under $x\mapsto x^{-1}$ of every Cauchy filter
 for the right uniformity of $G$ is a Cauchy filter for the right uniformity;
@@ -164,7 +164,7 @@ the extension of continuous homomorphisms into complete Hausdorff groups
 \end{proof}
 
 \begin{example}[Symmetric groups]\label{ex:symmetric-group-completion}
-\uses{thm:weil-completion, def:raikov-weil-complete}
+\uses{thm:weil-completion, def:raikov-weil-complete, def:cauchy-nets}
 Let $X$ be an infinite set and $S(X)$ the group of all permutations of $X$
 with the topology of pointwise convergence on the discrete space $X$. Then
 $S(X)$ is Raikov complete, but it is not Weil complete and has no Weil
@@ -172,9 +172,8 @@ completion: for distinct $x_1,x_2,\dots\in X$, the cycles $f_n$ sending
 $x_i$ to $x_{i+1}$ for $i<n$ and $x_n$ to $x_1$ form a left Cauchy sequence
 converging pointwise to a map of $X$ onto $X\setminus\{x_1\}$
 \cite[Proposition~7.1.29]{AussenhoferDikranjanGiordanoBruno2022}. For
-$X=\mathbb{N}$ this is the Polish group $S_\infty$ of
-Example~\ref{ex:s-infinity}, which has no compatible complete left-invariant
-metric.
+$X=\mathbb{N}$ this is the Polish group $S_\infty$, which has no compatible
+complete left-invariant metric; see also Example~\ref{ex:s-infinity}.
 \end{example}
 
 \begin{proposition}[Completions of linear topologies]\label{prop:linear-completion}
