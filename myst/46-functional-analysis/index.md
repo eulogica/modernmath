@@ -39,7 +39,8 @@ theorem](#sec-uniform-convexity),
 [weakly compactly generated and weakly Lindelöf determined spaces and the
 Amir–Lindenstrauss theorem](#sec-wcg-wld),
 [Asplund spaces and the Radon–Nikodým property](#sec-asplund-rnp), and
-[the standard Borel space of separable Banach spaces](#sec-banach-descriptive).
+[the standard Borel space of separable Banach spaces](#sec-banach-descriptive),
+with the complexity of isomorphism and of linear isometry.
 *46Cxx Inner product spaces and their generalizations, Hilbert spaces* treats
 [Hilbert spaces](#sec-hilbert-spaces). *46Hxx Topological algebras, normed
 rings and algebras, Banach algebras* treats
@@ -91,7 +92,12 @@ filtration and by admissible descent ([](#sec-recursive-classification)), from
 a preprint of LogicArtificialis whose proofs are reproduced in
 [](#sec-proofs-recursive-classification). For the group C*-algebras of Moore groups the
 Fell and Pedersen ranks are determined in the area Topological groups, Lie groups
-([](#sec-ranks-moore-groups)).
+([](#sec-ranks-moore-groups)). The last entry of the sub-area
+measures the
+[classification of separable operator algebras](#sec-operator-algebra-classification)
+by Borel reducibility: AF algebras are classified by countable structures,
+simple nuclear C\*-algebras are not, and isomorphism of separable C\*-algebras
+is a complete orbit equivalence relation.
 
 The entries on Banach spaces use the Baire category theorem
 ({prf:ref}`thm-baire-category`), in the area
@@ -108,7 +114,10 @@ build on those on Banach spaces. The area
 [Dynamical systems and ergodic theory](#sec-about-dynamical-systems) studies
 the [automorphism groups of AF algebras and of Kirchberg
 algebras](#sec-operator-algebras), among them the Cuntz algebras, and their
-universal minimal flows.
+universal minimal flows. The
+[classification of compact metrizable spaces](#sec-compact-metrizable-classification),
+in the area General topology, covers isomorphism of separable unital
+commutative C\*-algebras.
 
 **Conventions.** In the entries on Banach spaces, from
 [](#sec-hahn-banach) to [](#sec-hilbert-spaces), the scalar field

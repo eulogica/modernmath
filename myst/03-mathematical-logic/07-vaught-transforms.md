@@ -60,8 +60,8 @@ A^{\triangle V}=\{x\in X : \exists^*g\in V\ g\cdot x\in A\},\qquad
 A^{*V}=\{x\in X : \forall^*g\in V\ g\cdot x\in A\}
 $$
 (Definition 3.2.2 of {cite}`Gao2009`). They were introduced by Vaught
-(Section 3.2 of {cite}`Gao2009`), and Hjorth calls them by the same name and
-notation (Notation 2.51 of {cite}`Hjorth2000`).
+(Definition 1.1 of {cite}`Vaught1974`; Section 3.2 of {cite}`Gao2009`), and Hjorth
+calls them by the same name and notation (Notation 2.51 of {cite}`Hjorth2000`).
 :::
 
 :::{prf:proposition}
@@ -140,7 +140,10 @@ $V\subseteq G$ a nonempty open set.
    then $A^{\triangle V}$ is $\boldsymbol{\Sigma}^0_\alpha$, and if $A$ is
    $\boldsymbol{\Pi}^0_\alpha$ then $A^{*V}$ is $\boldsymbol{\Pi}^0_\alpha$
    (Theorem 3.2.7 of {cite}`Gao2009`). In particular the Vaught transforms of Borel
-   sets are Borel (Lemma 2.50 of {cite}`Hjorth2000`).
+   sets are Borel (Lemma 2.50 of {cite}`Hjorth2000`). Vaught proved both statements
+   (Corollary 1.8 and the remark after Definition 1.1 of {cite}`Vaught1974`), and
+   credits the second, and in essence the first, to Novikov in a special case
+   (Section 1 of {cite}`Vaught1974`).
 1. If $A$ is analytic, then $A^{\triangle V}$ and $A^{*V}$ are analytic
    (Theorem 3.2.9 of {cite}`Gao2009`).
 :::
