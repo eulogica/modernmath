@@ -3646,3 +3646,5 @@ J004 thm:zielinski
 J005 cor:commutative-cstar-complete
 J006 thm:compact-metric-structures
 J007 rem:compact-structures-groups
+920F prop:ellp-not-ksigma
+920G prop:ellp-compact-realisation

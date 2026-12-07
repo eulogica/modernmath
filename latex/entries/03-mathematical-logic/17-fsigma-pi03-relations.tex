@@ -1,30 +1,75 @@
 \section{$F_\sigma$ equivalence relations and countable powers}\label{sec:fsigma-pi03-relations}
 
 Low in the Borel hierarchy there are already many benchmark equivalence
-relations. Among the $F_\sigma$ ones, the coset relation of $\ell^\infty$ is
-universal for the $K_\sigma$ equivalence relations (Rosendal). Countable powers
+relations. Among the $F_\sigma$ ones, every $K_\sigma$ equivalence relation is
+Borel reducible to the coset relation of $\ell^\infty$, which is itself Borel
+bireducible with a $K_\sigma$ equivalence relation (Rosendal). Countable powers
 and Friedman--Stanley jumps of $F_\sigma$ relations give $\boldsymbol{\Pi}^0_3$
 relations, the simplest of which, $E_0^{\mathbb{N}}$, is not reducible to any
 $\boldsymbol{\Sigma}^0_3$ equivalence relation.
 
 \begin{definition}[$K_\sigma$ equivalence relations]\label{def:ell-infinity}
-\uses{def:ellp, def:borel-hierarchy}
+\uses{def:ellp, def:borel-hierarchy, def:e0, def:e-infinity, def:e1}
 An equivalence relation on a Polish space $X$ is $K_\sigma$ if it is a
-countable union of compact subsets of $X\times X$. Let $\ell^\infty$ be the
+countable union of compact subsets of $X\times X$. Then $X$ is
+$\sigma$-compact, since the diagonal $\{(x,x):x\in X\}$ is a closed subset of
+the relation homeomorphic to $X$ \cite[p.~194]{Gao2009}. Let $\ell^\infty$ be the
 set of bounded sequences in $\mathbb{R}^{\mathbb{N}}$. For $1\leq p\leq\infty$,
 $\ell^p$ is an $F_\sigma$ subgroup of $\mathbb{R}^{\mathbb{N}}$, and its coset
 equivalence relation $x\mathrel{E_{\ell^p}}y\iff x-y\in\ell^p$ is an $F_\sigma$
 equivalence relation on $\mathbb{R}^{\mathbb{N}}$ \cite[Section~8.4]{Gao2009}.
-The relations $E_0$, $E_\infty$, $E_1$ and $E_{\ell^p}$ for $1\leq p\leq\infty$
-are $K_\sigma$ \cite[Exercise~8.4.3]{Gao2009}.
+The relations $E_0$ on $2^{\mathbb{N}}$, $E_\infty$ on $2^{F_2}$ and $E_1$ on
+$(2^{\mathbb{N}})^{\mathbb{N}}$ are $K_\sigma$ \cite[Exercise~8.4.3]{Gao2009}.
 \end{definition}
 
 \begin{theorem}[Rosendal]\label{thm:rosendal}
 \uses{def:ell-infinity}
 Every $K_\sigma$ equivalence relation on a Polish space is Borel reducible to
-$E_{\ell^\infty}$ \cite[Theorem~8.4.2]{Gao2009}. Also $E_0\leq_BE_{\ell^p}$ for
-every $1\leq p\leq\infty$ \cite[Lemma~8.4.1]{Gao2009}.
+$E_{\ell^\infty}$ \cite[Theorem~8.4.2]{Gao2009}. Moreover $E_{\ell^\infty}$ is
+Borel bireducible with the relation $E_{K_\sigma}$ on the compact space
+$\prod_{n\geq1}\{0,\dots,n-1\}$ given by $\alpha\mathrel{E_{K_\sigma}}\beta$ if and
+only if there is $N$ with $|\alpha(k)-\beta(k)|\leq N$ for all $k$
+\cite[Definition~18 and Proposition~19]{Rosendal2005}; $E_{K_\sigma}$ is $K_\sigma$, as the union over $N$ of
+the closed, hence compact, sets
+$\{(\alpha,\beta):|\alpha(k)-\beta(k)|\leq N\text{ for all }k\}$. Also
+$E_0\leq_BE_{\ell^p}$ for every $1\leq p\leq\infty$ \cite[Lemma~8.4.1]{Gao2009}.
 \end{theorem}
+
+\begin{proposition}\label{prop:ellp-not-ksigma}
+\uses{def:ell-infinity}
+The space $\mathbb{R}^{\mathbb{N}}$ is not $\sigma$-compact. Hence no
+equivalence relation on $\mathbb{R}^{\mathbb{N}}$ is $K_\sigma$; in particular,
+$E_{\ell^p}$ is not $K_\sigma$ for $1\leq p\leq\infty$.
+\end{proposition}
+
+\begin{proof}
+Let $K_0,K_1,\dots$ be compact subsets of $\mathbb{R}^{\mathbb{N}}$. For every
+$k$, the set of $k$-th coordinates of the points of $K_k$ is a compact subset of
+$\mathbb{R}$, so there is a real number $x_k$ larger than all of them. The point
+$x=(x_k)$ is not in any $K_k$, so $\mathbb{R}^{\mathbb{N}}\neq\bigcup_kK_k$. The
+underlying space of a $K_\sigma$ equivalence relation is $\sigma$-compact
+\cite[p.~194]{Gao2009}.
+\end{proof}
+
+\begin{proposition}\label{prop:ellp-compact-realisation}
+\uses{def:ell-infinity, thm:rosendal, prop:ellp-not-ksigma}
+Let $1\leq p<\infty$, and let $\mathbb{X}=\prod_n\{k/2^n:0\leq k\leq2^n\}$, a
+compact subset of $\mathbb{R}^{\mathbb{N}}$. Then $E_{\ell^p}$ is Borel
+bireducible with its restriction to $\mathbb{X}$
+\cite[Definition~5.4 and Lemma~5.5]{KanoveiVaria2006}, which is $K_\sigma$. Hence
+$E_{\ell^p}\leq_BE_{\ell^\infty}$ \cite[Theorem~5.13]{KanoveiVaria2006}.
+\end{proposition}
+
+\begin{proof}
+The inclusion of $\mathbb{X}$ in $\mathbb{R}^{\mathbb{N}}$ reduces the
+restriction of $E_{\ell^p}$ to $E_{\ell^p}$, and
+\cite[Lemma~5.5]{KanoveiVaria2006} gives a Borel reduction of $E_{\ell^p}$ to the
+restriction. The restriction is the union over $M\in\mathbb{N}$ of the sets
+$\{(x,y)\in\mathbb{X}^2:\sum_{n<m}|x_n-y_n|^p\leq M\text{ for all }m\}$, each an
+intersection of closed subsets of the compact space $\mathbb{X}^2$, hence
+compact; so it is $K_\sigma$. By Theorem~\ref{thm:rosendal}, it is Borel
+reducible to $E_{\ell^\infty}$, and so is $E_{\ell^p}$.
+\end{proof}
 
 \begin{corollary}\label{cor:ell-infinity-not-orbit}
 \uses{thm:rosendal, thm:e1-orbit}
