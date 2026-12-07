@@ -46,6 +46,9 @@ project:
     - file: 22-topological-groups/index.md
       children:
         - pattern: 22-topological-groups/[0-9]*.md
+    - file: 30-complex-variable/index.md
+      children:
+        - pattern: 30-complex-variable/[0-9]*.md
     - file: 37-dynamical-systems/index.md
       children:
         - pattern: 37-dynamical-systems/[0-9]*.md
