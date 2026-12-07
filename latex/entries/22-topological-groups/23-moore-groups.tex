@@ -1,0 +1,89 @@
+\section{Moore groups}\label{sec:moore-groups}
+
+A Moore group is a locally compact group all of whose irreducible unitary
+representations are finite-dimensional. Abelian and compact groups are Moore groups,
+and so are their finite extensions. Moore showed that Moore groups are the projective
+limits of Lie groups that have an open subgroup of finite index with compact quotient
+by its centre, and Robertson that every Moore group has a characteristic subgroup of
+finite index whose derived group has compact closure. The group C*-algebra of a
+second countable Moore group is a separable preliminary C*-algebra
+(Definition~\ref{def:type-i-continuous-trace}), so the Fell and Pedersen ranks of
+Section~\ref{sec:spectral-ranks} apply to it; they are determined in
+Section~\ref{sec:ranks-moore-groups}. This entry recalls the structure theory used
+there, and the formula of Archbold and Kaniuth for the upper multiplicities of the
+irreducible representations of a Moore group.
+
+\begin{definition}[Moore groups]\label{def:moore-group}
+\uses{def:unitary-representation, def:locally-compact-group}
+A locally compact group is a \emph{Moore group} if all its irreducible unitary
+representations are finite-dimensional \cite[p.~594]{Robertson1969},
+\cite[p.~401]{Moore1972}. A locally compact group $G$ is \emph{maximally almost
+periodic} if there is a continuous injective homomorphism of $G$ into a compact group,
+and it is a \emph{$Z$-group} if $G/Z(G)$ is compact, where $Z(G)$ is the centre of $G$
+\cite[pp.~401--402]{Moore1972}. We write $G_F$ for the set of elements of $G$ whose
+conjugacy class has compact closure \cite[p.~695]{ArchboldKaniuth1999}.
+\end{definition}
+
+\begin{example}\label{ex:moore-groups}
+\uses{def:moore-group, thm:unitary-dual}
+\begin{enumerate}
+\item Every abelian locally compact group is a Moore group, since its irreducible
+  unitary representations are its characters (Theorem~\ref{thm:unitary-dual}).
+\item Every compact group is a Moore group. If $K$ is a second countable compact group,
+  then $C^*(K)$ is the direct sum of the matrix algebras $M_{\dim\pi}(\mathbb C)$,
+  $\pi\in\widehat K$, and $\widehat K$ is discrete; this is a form of the Peter--Weyl
+  theorem \cite[p.~169]{Pahor1993}. More generally every $Z$-group is a Moore group
+  \cite[p.~402]{Moore1972}.
+\item A locally compact group has a finite bound on the dimensions of its irreducible
+  unitary representations if and only if it has an open abelian subgroup of finite index
+  \cite[Theorem~1]{Moore1972}. This applies, for instance, to every semidirect product
+  $B\rtimes F$ of an abelian locally compact group $B$ by a finite group $F$, in which
+  $B$ is an open abelian subgroup of finite index.
+\end{enumerate}
+\end{example}
+
+\begin{theorem}[Structure of Moore groups]\label{thm:moore-groups}
+\uses{def:moore-group, def:group-cstar-algebra, thm:unitary-dual}
+Let $G$ be a locally compact group.
+\begin{enumerate}
+\item If $H$ is an open subgroup of $G$ of finite index, then $G$ is a Moore group if and
+  only if $H$ is \cite[Proposition~2.1]{Moore1972}.
+\item (Moore) A Lie group is a Moore group if and only if it has an open subgroup of
+  finite index that is a $Z$-group \cite[Theorem~2]{Moore1972}. The group $G$ is a Moore
+  group if and only if it is a projective limit of Lie groups that are Moore groups, that
+  is, if and only if it has compact normal subgroups $H_\alpha$, directed by inclusion and
+  with trivial intersection, such that every $G/H_\alpha$ is a Lie group and a Moore
+  group \cite[p.~402 and Theorem~3]{Moore1972}.
+\item (Robertson) The group $G$ is a Moore group if and only if it has a characteristic
+  subgroup $H$ of finite index that is maximally almost periodic and whose derived group
+  has compact closure \cite[Theorem~1]{Robertson1969}; one may take $H=G_F$
+  \cite[p.~596]{Robertson1969}. The class of Moore groups is closed under closed
+  subgroups, quotients, projective limits and finite extensions
+  \cite[pp.~594--595]{Robertson1969}.
+\item Every Moore group is of type~I \cite[p.~402]{Moore1972}. Hence, if $G$ is a second
+  countable Moore group, then $C^*(G)$ is a separable preliminary C*-algebra and the kernel
+  map $\widehat G\to\operatorname{Prim}(C^*(G))$ is a homeomorphism
+  (Theorem~\ref{thm:unitary-dual}).
+\end{enumerate}
+\end{theorem}
+
+\begin{theorem}[Pahor]\label{thm:pahor}
+\uses{thm:moore-groups, thm:jacobson-topology, def:type-i-continuous-trace}
+Let $G$ be a second countable locally compact group of type~I with a compact normal
+subgroup $K$ such that $G/K$ is abelian. Then $C^*(G)$ is a direct sum of homogeneous
+C*-algebras \cite[Corollary~4]{Pahor1993}. Hence $\widehat G$ is a disjoint union of open
+subsets on each of which the dimension of the irreducible representations is constant.
+\end{theorem}
+
+\begin{theorem}[Archbold and Kaniuth]\label{thm:archbold-kaniuth}
+\uses{thm:moore-groups, thm:upper-multiplicity, thm:frobenius-reciprocity}
+Let $G$ be a Moore group. Then $G_F$ is an open subgroup of finite index whose derived
+group has compact closure \cite[p.~695]{ArchboldKaniuth1999}. If $\pi\in\widehat G$ and
+$\sigma$ is an irreducible subrepresentation of $\pi|_{G_F}$, then the upper multiplicity
+of $\pi$ as a representation of $C^*(G)$ (Theorem~\ref{thm:upper-multiplicity}) is
+\[
+M_U(\pi)=m\bigl(\pi,\operatorname{Ind}_{G_F}^G\sigma\bigr)
+\]
+\cite[Theorem~2.1]{ArchboldKaniuth1999}, and $M_U(\pi)^2\leq[G:G_F]$
+\cite[Corollary~2.3]{ArchboldKaniuth1999}.
+\end{theorem}

@@ -2,8 +2,10 @@
 # Proofs: operator ranges of successor additive and limit-successor difference classes
 
 This section continues [](#sec-proofs-polish-subgroups). It
-reproduces Sections 12 and 13 of the manuscript {cite}`LupiniPolishSubgroups2026`, in
-its version of 24 November 2026, with the conventions described there. Each result of [](#sec-polish-subgroups)–[](#sec-operator-ranges) is proved under its statement there, from those of the manuscript.
+reproduces Sections 12 and 13 of the paper {cite}`LupiniPolishSubgroupsArXiv2026`,
+in its second arXiv version, with the conventions described there.
+Each result of [](#sec-polish-subgroups)–[](#sec-operator-ranges) is proved
+under its statement there, from those of the paper.
 
 (sec-cc-additive-ranges)=
 ## Operator ranges of every successor additive complexity
@@ -11,11 +13,16 @@ its version of 24 November 2026, with the conventions described there. Each resu
 We construct compact operator ranges in every countable successor
 additive class $\boldsymbol{\Sigma}^0_\beta$, $\beta\geq2$, using
 domains with separable biduals. The existence assertion was already
-stated in Theorem 2.7 of {cite}`BDP2000`. We give a complete proof using
-quotient norms and saturated fibers to avoid the incorrect
-norm-closedness assertion in Theorem 1.10, Case 2 of {cite}`BDP2000`.
-The initial space is $\ell_2(J)$, where $J$ is James space;
-higher weak-star derived ranks provide the transfinite indices.
+stated in Theorem 2.7 of {cite}`BDP2000`. We give a complete proof, based on
+quotient norms and saturated fibres; {prf:ref}`rem-cc-additive-bdp`
+compares it with the argument in {cite}`BDP2000`. The initial space is
+$\ell_2(J)$, where $J$ is James space; higher weak-star derived ranks
+provide the transfinite indices. After recalling the classical inputs
+(Subsection [](#sec-cc-classical-inputs)), we identify the successor
+canonical models with quotient-norm completions, which gives control
+of their biduals (Subsection [](#sec-cc-additive-quotient)), compute the
+images of closed bounded sets, extend a multiplicative operator range
+to an additive one, and construct the initial operators.
 
 :::{prf:theorem}
 :label: thm-cc-additive-ranges
@@ -24,26 +31,26 @@ Let $\lambda$ be zero or a countable limit ordinal, let $1\leq n<\omega$,
 and put
 
 $$
-\alpha=\lambda+n,\qquad \beta=1+\lambda+n=1+\alpha.
+ \alpha=\lambda+n,\qquad \beta=1+\lambda+n=1+\alpha.
 $$
 
 There exist a Banach space $X_\beta$ with separable bidual and a compact
 injective linear operator
 
 $$
-T_\beta:X_\beta\longrightarrow\ell_2
+ T_\beta:X_\beta\longrightarrow\ell_2
 $$
 
 such that
 
 $$
-T_\beta(X_\beta)\in\boldsymbol{\Sigma}^0_\beta(\ell_2)\setminus\boldsymbol{\Pi}^0_\beta(\ell_2).
+ T_\beta(X_\beta)\in\boldsymbol\Sigma^0_\beta(\ell_2)\setminus\boldsymbol\Pi^0_\beta(\ell_2).
 $$
 
-Equivalently, writing $H=T_\beta(X_\beta)$, its Borel class is
+Equivalently, writing $H=T_\beta(X_\beta)$, its Borel index is
 
 $$
-\ell_{\boldsymbol\Delta}(H;\ell_2)=
+ \ell_{\boldsymbol\Delta}(H;\ell_2)=
  \begin{cases}
   \lambda+\tfrac12,&n=1,\\
   \lambda+n-1+\tfrac12-\varepsilon,&n\geq2.
@@ -53,7 +60,7 @@ $$
 The Solecki rank of $H$ in $\ell_2$ is exactly $\alpha$, and
 
 $$
-H\in\boldsymbol{\Sigma}^0_2\bigl(s_{\lambda+n-1}^H(\ell_2)\bigr).
+ H\in\boldsymbol\Sigma^0_2\bigl(s_{\lambda+n-1}^H(\ell_2)\bigr).
 $$
 
 Thus, for $n\geq2$, the additive alternative in
@@ -71,7 +78,7 @@ this section as one of its inputs.
 (sec-cc-classical-inputs)=
 ### Notation and classical inputs
 
-We work over $\mathbb{R}$. The letter $B_E$ denotes the closed unit ball of a
+We work over $\mathbb R$. The letter $B_E$ denotes the closed unit ball of a
 Banach space $E$. For a Fréchet space $F$, its dual $F^*$
 and bidual $F^{**}$ carry the strong dual topologies unless a weak-star
 topology is specified. Original spaces are identified with their canonical
@@ -84,9 +91,9 @@ For historical comparison with
 translates as
 
 $$
-\mathcal{M}_\xi(Z)=\boldsymbol{\Pi}^0_{1+\xi}(Z),\qquad
- \mathcal{A}_\xi(Z)=\boldsymbol{\Sigma}^0_{1+\xi}(Z),\qquad
- \mathcal{M}^2_\xi(Z)=D(\boldsymbol{\Pi}^0_{1+\xi})(Z)
+ \mathcal{M}_\xi(Z)=\boldsymbol\Pi^0_{1+\xi}(Z),\qquad
+ \mathcal{A}_\xi(Z)=\boldsymbol\Sigma^0_{1+\xi}(Z),\qquad
+ \mathcal{M}^2_\xi(Z)=D(\boldsymbol\Pi^0_{1+\xi})(Z)
  \qquad(\xi<\omega_1).
 $$
 
@@ -97,7 +104,7 @@ $1+\xi=\xi$ when $\xi$ is an infinite limit ordinal.
 For a linear subspace $L\subseteq E^*$, with $E$ separable Banach, write
 
 $$
-L_{(0)}=L,\qquad
+ L_{(0)}=L,\qquad
  L_{(1)}=\bigcup_{m\geq1}\overline{L\cap mB_{E^*}}^{\,w^*},\qquad
  L_{(\xi)}=\bigcup_{\zeta<\xi}(L_{(\zeta)})_{(1)}
  \quad(\xi>0).
@@ -115,20 +122,20 @@ Fréchet spaces, {prf:ref}`thm-cc-saint-raymond-rank`
 and {prf:ref}`thm-cc-characterize-solecki` give
 
 $$
-\begin{split}
- A(E)\in\boldsymbol{\Pi}^0_{1+\xi+1}(F)
+ \begin{split}
+ A(E)\in\boldsymbol\Pi^0_{1+\xi+1}(F)
  &\ \Longleftrightarrow\
  A^{-1}:A(E)\to E\text{ is Borel of class at most }\xi.
  \end{split}
 $$ (eq-cc-additive-srcriterion)
 
 Borel class at most $\xi$ means that inverse images of closed sets
-are in $\boldsymbol{\Pi}^0_{1+\xi}$, relative to the domain. If $\xi$ is zero or a limit
-ordinal, these conditions also imply $A(E)\in\boldsymbol{\Pi}^0_{1+\xi}(F)$.
+are in $\boldsymbol\Pi^0_{1+\xi}$, relative to the domain. If $\xi$ is zero or a limit
+ordinal, these conditions also imply $A(E)\in\boldsymbol\Pi^0_{1+\xi}(F)$.
 When $E$ is Banach, these conditions are also equivalent to
 
 $$
-(A^*F^*)_{(\xi)}=E^*,
+ (A^*F^*)_{(\xi)}=E^*,
 $$
 
 with the derived sets defined above.
@@ -137,17 +144,17 @@ is continuous. Every $e^*\in E^*$ gives a continuous functional
 $e^*\circ A^{-1}$ on $A(E)$, which extends to $F$ by the Hahn–Banach
 theorem. Thus $A^*(F^*)=E^*$, and every derived set is $E^*$.
 For an infinite-dimensional Banach domain, injectivity forces $F$ to
-be infinite-dimensional as well, and the adjoint criterion follows from
-Theorem 1.1, p. 39 of {cite}`BDP2000`.
+be infinite-dimensional as well, and the adjoint criterion is Saint
+Raymond's theorem, in the form (Theorem 1.1, p. 39 of {cite}`BDP2000`).
 
 For the classical formulations of the range–inverse equivalence, see
-Corollary 45 and Theorem 54, pp. 242, 249 of {cite}`SaintRaymond1976`.
+Corollaire 45 and Théorème 54, pp. 242, 249 of {cite}`SaintRaymond1976`.
 Saint Raymond's degree is the least $\xi$ at which his canonical
-model is $E$ (Corollary 45). Stabilisation and
+model is $E$ (Corollaire 45). Stabilisation and
 $v_{0,\xi}(N_\xi)=s_\xi^{A(E)}(F)$ give the required bound.
 The multiplicative condition is stated in {cite}`BDP2000` for the absolute
 Borel class of $A(E)$; for the classes occurring here this agrees with
-membership in $\boldsymbol{\Pi}^0_{1+\xi+1}(F)$, by Lavrentiev's theorem.
+membership in $\boldsymbol\Pi^0_{1+\xi+1}(F)$, by Lavrentiev's theorem.
 We use the adjoint formulation only for a Banach domain; the
 range–inverse equivalence in {eq}`eq-cc-additive-srcriterion` also applies
 to Fréchet domains.
@@ -156,7 +163,7 @@ If $E$ is Banach and the inverse of $A$ is Borel of class at most $1$,
 then
 
 $$
-E+\ker A^{**}\text{ is norm closed in }E^{**}.
+ E+\ker A^{**}\text{ is norm closed in }E^{**}.
 $$ (eq-cc-additive-closed-sum)
 
 This is the classical closed-sum characterisation recorded in
@@ -170,7 +177,7 @@ of zero in $E^*$ (take its difference with itself if necessary).
 Taking polars, there is $c>0$ such that
 
 $$
-c\|x\|_E\leq\sup_{f\in M\cap B_{E^*}}|f(x)|
+ c\|x\|_E\leq\sup_{f\in M\cap B_{E^*}}|f(x)|
  \leq\inf_{k\in K}\|x+k\|_{E^{**}}\qquad(x\in E).
 $$
 
@@ -185,7 +192,7 @@ Saint Raymond's canonical models give, for every countable $\xi$,
 a separable Fréchet space $N_\xi$ and continuous injections
 
 $$
-r_\xi:E\longrightarrow N_\xi,\qquad
+ r_\xi:E\longrightarrow N_\xi,\qquad
  v_\xi:N_\xi\longrightarrow F,\qquad
  A=v_\xi r_\xi,
 $$
@@ -193,13 +200,13 @@ $$
 such that $r_\xi(E)$ is dense in $N_\xi$ and
 
 $$
-r_\xi^*(N_\xi^*)=L_{(\xi)},\qquad
+ r_\xi^*(N_\xi^*)=L_{(\xi)},\qquad
  v_\xi^{-1}\text{ is Borel of class at most }\xi.
 $$ (eq-cc-additive-models)
 
 When $E$ is Banach and $\xi$ is a positive successor, $N_\xi$ is
 Banach. At $\xi=0$, $N_0$ is the closure of $A(E)$ in $F$.
-These statements are Theorems 31, 36, and 38 of {cite}`SaintRaymond1976`,
+These statements are Théorèmes 31, 36, and 38 of {cite}`SaintRaymond1976`,
 on pp. 233–237.
 
 Finally, Ostrovskii's theorem says that, for a separable
@@ -207,12 +214,13 @@ nonquasireflexive Banach space $E$ and any countable $\eta$, there is
 a linear subspace $\Gamma\subseteq E^*$ with
 
 $$
-\Gamma_{(\eta)}\ne\Gamma_{(\eta+1)}=E^*;
+ \Gamma_{(\eta)}\ne\Gamma_{(\eta+1)}=E^*;
 $$ (eq-cc-additive-ostrov)
 
 see unnumbered theorem, English translation p. 1 of {cite}`Ostrovskii1987`. Such a subspace is necessarily total.
 
-### The quotient-norm repair
+(sec-cc-additive-quotient)=
+### Successor canonical models as quotient-norm completions
 
 We compare the canonical successor models with completions for a
 norm defined by a total dual subspace. The quotient representation
@@ -226,7 +234,7 @@ Let $E$ be separable Banach and let $M\subseteq E^*$ be a total linear
 subspace, not necessarily norm closed. Define
 
 $$
-p_M(x)=\sup\{\left\lvert f(x)\right\rvert :f\in M,\ \left\lVert f\right\rVert \leq1\},
+ p_M(x)=\sup\{\left\lvert f(x)\right\rvert:f\in M,\ \left\lVert f\right\rVert\leq1\},
  \qquad K=M^\perp\subseteq E^{**}.
 $$
 
@@ -235,7 +243,7 @@ injection $j_M:E\to E_M$. If $q:E^{**}\to E^{**}/K$ is the quotient map,
 then
 
 $$
-E_M\cong\overline{q(E)}\subseteq E^{**}/K,\qquad
+ E_M\cong\overline{q(E)}\subseteq E^{**}/K,\qquad
  j_M^*(E_M^*)=M_{(1)}.
 $$ (eq-cc-additive-quotient-model)
 
@@ -243,18 +251,19 @@ In particular, $E^{****}$ separable implies $E_M^{**}$ separable.
 :::
 
 :::{prf:proof}
+
 Restriction to the norm closure of $M$ is a surjective norm-one
 quotient map
 
 $$
-E^{**}\longrightarrow(\overline M^{\,\left\lVert \cdot\right\rVert })^*
+ E^{**}\longrightarrow(\overline M^{\,\left\lVert\cdot\right\rVert})^*
 $$
 
 by Hahn–Banach. Its kernel is $K$, and its value on $x\in E$ has
 norm $p_M(x)$. Consequently,
 
 $$
-p_M(x)=\left\lVert x+K\right\rVert _{E^{**}/K}.
+ p_M(x)=\left\lVert x+K\right\rVert_{E^{**}/K}.
 $$
 
 This proves the first assertion of {eq}`eq-cc-additive-quotient-model`.
@@ -262,12 +271,11 @@ This proves the first assertion of {eq}`eq-cc-additive-quotient-model`.
 The bipolar theorem gives the precise unit-ball identity
 
 $$
-j_M^*(B_{E_M^*})=\overline{M\cap B_{E^*}}^{\,w^*}.
+ j_M^*(B_{E_M^*})=\overline{M\cap B_{E^*}}^{\,w^*}.
 $$
 
 Taking positive integer dilates gives the second assertion of
-{eq}`eq-cc-additive-quotient-model`. In particular, no equality between this
-weak-star closure and $M_{(1)}\cap B_{E^*}$ is required.
+{eq}`eq-cc-additive-quotient-model`.
 
 Put $Q=E^{**}/K$. The second adjoint of the quotient map is a
 surjection $E^{****}\to Q^{**}$. The closed-subspace inclusion
@@ -282,7 +290,7 @@ Suppose that $j_i:E\to F_i$, $i=1,2$, are continuous dense injections
 into Banach spaces and
 
 $$
-j_1^*(F_1^*)=j_2^*(F_2^*)\subseteq E^*.
+ j_1^*(F_1^*)=j_2^*(F_2^*)\subseteq E^*.
 $$
 
 Then $\left\lVert j_1x\right\rVert$ and $\left\lVert j_2x\right\rVert$ are equivalent norms on $E$.
@@ -291,10 +299,11 @@ identifying their dense copies of $E$.
 :::
 
 :::{prf:proof}
+
 The bijection
 
 $$
-U=(j_2^*)^{-1}j_1^*:F_1^*\longrightarrow F_2^*
+ U=(j_2^*)^{-1}j_1^*:F_1^*\longrightarrow F_2^*
 $$
 
 has closed graph: norm convergence in the two dual spaces gives norm
@@ -303,8 +312,8 @@ also applied to $U^{-1}$, makes $U$ a Banach-space isomorphism.
 Taking suprema over the dual unit balls yields
 
 $$
-\left\lVert j_1x\right\rVert \leq\left\lVert U\right\rVert \,\left\lVert j_2x\right\rVert ,\qquad
- \left\lVert j_2x\right\rVert \leq\left\lVert U^{-1}\right\rVert \,\left\lVert j_1x\right\rVert .
+ \left\lVert j_1x\right\rVert\leq\left\lVert U\right\rVert\,\left\lVert j_2x\right\rVert,\qquad
+ \left\lVert j_2x\right\rVert\leq\left\lVert U^{-1}\right\rVert\,\left\lVert j_1x\right\rVert.
 $$
 
 The equivalent norms have isomorphic completions.
@@ -318,11 +327,12 @@ $N_\xi$ of an injective operator with domain $E$ has separable bidual.
 :::
 
 :::{prf:proof}
+
 Write $\xi=\zeta+1$, and take $M=L_{(\zeta)}$, where $L=A^*(F^*)$.
 The model $N_\xi$ is Banach, and {eq}`eq-cc-additive-models` gives
 
 $$
-r_\xi^*(N_\xi^*)=L_{(\xi)}=M_{(1)}=j_M^*(E_M^*).
+ r_\xi^*(N_\xi^*)=L_{(\xi)}=M_{(1)}=j_M^*(E_M^*).
 $$
 
 The subspace $M$ is total because it contains the total subspace $L$.
@@ -332,26 +342,8 @@ Now apply {prf:ref}`lem-cc-additive-quotient`.
 
 {prf:ref}`cor-cc-additive-successor-bidual` supplies the separable
 bidual of the canonical successor model $N_\xi$ under the stated
-$E^{****}$ hypothesis. This is the point needed in Case 2 of
-Theorem 1.10, p. 44 of {cite}`BDP2000`. It is distinct from the assertion
-about the extended domain, whose separable bidual is justified in
-the proof of {prf:ref}`prop-cc-additive-extension` below.
-
-The printed Case 2 argument asserts that $L_{(\xi)}$ is norm
-closed. In fact a norm-closed first derived set of a total subspace
-$M\subseteq E^*$ must equal $E^*$. To see this, put $D=M_{(1)}$.
-If $D$ is norm closed, Baire category in $D$, applied to
-$D=\bigcup_m\overline{M\cap mB_{E^*}}^{\,w^*}$, shows that
-$B_D$ is contained in a multiple of one of these compact sets.
-Its weak-star closure therefore lies in $D$, and also in $B_{E^*}$,
-so $B_D$ is weak-star closed. Krein–Smulian
-(Corollary 6.8 of {cite}`Osborne2014`) makes $D$ weak-star
-closed. Totality of $M$ forces $D=E^*$. In the Case 2 setting,
-however, $L_{(\xi)}\ne E^*$ by the assumed inverse Borel rank
-and {eq}`eq-cc-additive-srcriterion`. Thus the asserted norm closedness
-cannot hold there. This argument does not require the monograph
-cited in that proof, and it does not settle the extension theorem
-under the weaker hypothesis that merely $E^{**}$ is separable.
+$E^{****}$ hypothesis. The separable bidual of the extended domain is
+justified in the proof of {prf:ref}`prop-cc-additive-extension` below.
 
 ### Images of closed bounded sets
 
@@ -366,20 +358,21 @@ Let $E$ be a Banach space with separable bidual, let $F$ be Fréchet,
 and let $R:E\to F$ be a continuous injection. If
 
 $$
-W=E+\ker R^{**}
+ W=E+\ker R^{**}
 $$
 
-is norm closed in $E^{**}$, then $R(C)\in\boldsymbol{\Pi}^0_2(F)$
+is norm closed in $E^{**}$, then $R(C)\in\boldsymbol\Pi^0_2(F)$
 for every norm-closed bounded subset $C$ of $E$.
 :::
 
 :::{prf:proof}
+
 Put $K=\ker R^{**}$. Since $E\cap K=\{0\}$, the decomposition
 $W=E\oplus K$ gives a bounded projection $P:W\to E$.
 The set
 
 $$
-A=P^{-1}(C)=C+K
+ A=P^{-1}(C)=C+K
 $$
 
 is norm closed in $W$ and hence in $E^{**}$. Choose $r>0$ with
@@ -392,44 +385,21 @@ $R^{**}$ is weak-star continuous, so $R^{**}(D)$ is weak-star compact,
 and $R^{**}(D\setminus A)$ is a countable union of weak-star compact
 sets in $F^{**}$.
 
-The set $A=C+K$ is saturated for the fibers of $R^{**}$.
+The set $A=C+K$ is saturated for the fibres of $R^{**}$.
 Since $C\subseteq D$, this proves the exact identity
 
 $$
-R(C)=R^{**}(D)\setminus R^{**}(D\setminus A).
+ R(C)=R^{**}(D)\setminus R^{**}(D\setminus A).
 $$ (eq-cc-additive-correct-ball)
 
-Indeed, a fiber has a representative in $C$ if and only if all its
-representatives belong to $A$; in that case the fiber meets $D$.
-Otherwise every representative of that fiber in $D$ lies in
+Indeed, a fibre has a representative in $C$ if and only if all its
+representatives belong to $A$; in that case the fibre meets $D$.
+Otherwise every representative of that fibre in $D$ lies in
 $D\setminus A$.
 Weak-star compact sets in $F^{**}$ are closed for its Hausdorff
 weak-star topology. Pulling {eq}`eq-cc-additive-correct-ball` back along the
 continuous canonical map $F\to(F^{**},w^*)$ writes $R(C)$ as a closed
-set minus a $\boldsymbol{\Sigma}^0_2$ set in $F$. It therefore belongs to $\boldsymbol{\Pi}^0_2(F)$.
-:::
-
-:::{prf:remark}
-:label: rem-cc-saturation
-
-The saturation by $C+K$ is essential. Claim D in the proof of
-Theorem 1.10, p. 43 of {cite}`BDP2000` uses $E+K$ in place of $C+K$: in the
-present notation, with $C$ the unit ball of $E$ and $D$ that of
-$E^{**}$, its identity reads
-
-$$
-R^{**}(D)\setminus R(C)=R^{**}\bigl(D\setminus(E+K)\bigr).
-$$
-
-The inclusion $\supseteq$ holds, but $\subseteq$ fails whenever some
-$x\in E$ with $\left\lVert x\right\rVert >1$ satisfies $\left\lVert x+k\right\rVert _{E^{**}}\leq1$ for some
-$k\in K$. The point $R(x)$ then lies on the left, while every
-representative of its fiber lies in $E+K$, so it does not lie on the
-right. Equivalently, the projection onto $E$ along $K$ need not
-preserve the original norm ball.
-Formula {eq}`eq-cc-additive-correct-ball`, in which the given closed bounded
-set is saturated as $C+K$, handles that ball and does not require
-renorming.
+set minus a $\boldsymbol\Sigma^0_2$ set in $F$. It therefore belongs to $\boldsymbol\Pi^0_2(F)$.
 :::
 
 :::{prf:lemma}
@@ -439,23 +409,24 @@ Let $E$ be Banach with separable bidual, let $F$ be separable Fréchet,
 and let $S:E\to F$ be a continuous injection. If
 
 $$
-S(E)\in\boldsymbol{\Pi}^0_{1+\theta+1}(F),\qquad 1\leq\theta<\omega_1,
+ S(E)\in\boldsymbol\Pi^0_{1+\theta+1}(F),\qquad 1\leq\theta<\omega_1,
 $$
 
-then $S(C)\in\boldsymbol{\Pi}^0_{1+\theta}(F)$ for every norm-closed bounded $C\subseteq E$.
+then $S(C)\in\boldsymbol\Pi^0_{1+\theta}(F)$ for every norm-closed bounded $C\subseteq E$.
 :::
 
 :::{prf:proof}
+
 If $\theta$ is a nonzero limit ordinal, {eq}`eq-cc-additive-srcriterion` gives
-$S(E)\in\boldsymbol{\Pi}^0_{1+\theta}(F)$ and $S^{-1}$ of Borel class at most $\theta$.
-Thus $S(C)$ is relatively $\boldsymbol{\Pi}^0_{1+\theta}$ in $S(E)$, and consequently
-belongs to $\boldsymbol{\Pi}^0_{1+\theta}(F)$.
+$S(E)\in\boldsymbol\Pi^0_{1+\theta}(F)$ and $S^{-1}$ of Borel class at most $\theta$.
+Thus $S(C)$ is relatively $\boldsymbol\Pi^0_{1+\theta}$ in $S(E)$, and consequently
+belongs to $\boldsymbol\Pi^0_{1+\theta}(F)$.
 
 Suppose $\theta=\delta+1$. Factor $S=v_\delta r_\delta$ through its
 canonical model. Writing $L=S^*(F^*)$, we have
 
 $$
-(r_\delta^*N_\delta^*)_{(1)}
+ (r_\delta^*N_\delta^*)_{(1)}
  =(L_{(\delta)})_{(1)}
  =L_{(\theta)}=E^*.
 $$
@@ -465,21 +436,19 @@ Therefore $r_\delta^{-1}$ is Borel of class at most $1$, by
 {prf:ref}`lem-cc-additive-gdelta` imply
 
 $$
-r_\delta(C)\in\boldsymbol{\Pi}^0_2(N_\delta).
+ r_\delta(C)\in\boldsymbol\Pi^0_2(N_\delta).
 $$
 
 The inverse of $v_\delta$ has Borel class at most $\delta$.
 Write $r_\delta(C)$ as a countable intersection of open subsets of
-$N_\delta$. Their images are relatively $\boldsymbol{\Sigma}^0_{1+\delta}$ in
+$N_\delta$. Their images are relatively $\boldsymbol\Sigma^0_{1+\delta}$ in
 $v_\delta(N_\delta)$, so $S(C)$ is relatively
-$\boldsymbol{\Pi}^0_{1+\delta+1}=\boldsymbol{\Pi}^0_{1+\theta}$ there.
+$\boldsymbol\Pi^0_{1+\delta+1}=\boldsymbol\Pi^0_{1+\theta}$ there.
 By {eq}`eq-cc-additive-srcriterion`, the range $v_\delta(N_\delta)$ itself belongs
-to $\boldsymbol{\Pi}^0_{1+\delta+1}(F)$. Hence $S(C)\in\boldsymbol{\Pi}^0_{1+\theta}(F)$.
+to $\boldsymbol\Pi^0_{1+\delta+1}(F)$. Hence $S(C)\in\boldsymbol\Pi^0_{1+\theta}(F)$.
 This includes $\delta=0$, when $v_0$ is the inclusion of the closed
 range closure into $F$.
 :::
-
-The last lemma follows directly from Saint Raymond's canonical models; it does not use the extension theorem of {cite}`BDP2000`.
 
 ### The additive extension
 
@@ -495,7 +464,7 @@ fourth dual, $Y$ is separable Banach, and $T:E\to Y$ is an injective
 compact operator with
 
 $$
-T(E)\in\boldsymbol{\Pi}^0_{1+\eta+2}(Y)\setminus\boldsymbol{\Pi}^0_{1+\eta+1}(Y).
+ T(E)\in\boldsymbol\Pi^0_{1+\eta+2}(Y)\setminus\boldsymbol\Pi^0_{1+\eta+1}(Y).
 $$
 
 Then there is a Banach space $\widetilde E$ with separable bidual,
@@ -503,23 +472,25 @@ containing a closed isomorphic copy $i(E)$ of $E$, and an injective
 compact operator $\widetilde T:\widetilde E\to Y$ such that
 
 $$
-\widetilde T i=T,\qquad
+ \widetilde T i=T,\qquad
  \widetilde T(\widetilde E)\in
- \boldsymbol{\Sigma}^0_{1+\eta+1}(Y)\setminus\boldsymbol{\Pi}^0_{1+\eta+1}(Y).
+ \boldsymbol\Sigma^0_{1+\eta+1}(Y)\setminus\boldsymbol\Pi^0_{1+\eta+1}(Y).
 $$
+
 :::
 
 :::{prf:proof}
+
 Use the factorisation
 
 $$
-T=v_\eta r_\eta,\qquad r=r_\eta:E\to N_\eta.
+ T=v_\eta r_\eta,\qquad r=r_\eta:E\to N_\eta.
 $$
 
 The criterion {eq}`eq-cc-additive-srcriterion` gives
 
 $$
-(r^*N_\eta^*)_{(1)}
+ (r^*N_\eta^*)_{(1)}
  =(T^*Y^*)_{(\eta+1)}=E^*.
 $$
 
@@ -530,13 +501,13 @@ The canonical image of a complete Fréchet space in its strong
 bidual is closed, and carries its original topology. Consequently
 
 $$
-Z=(r^{**})^{-1}(N_\eta)\subseteq E^{**}
+ Z=(r^{**})^{-1}(N_\eta)\subseteq E^{**}
 $$
 
 is a norm-closed subspace. Define
 
 $$
-\widetilde E=Z/K,\qquad
+ \widetilde E=Z/K,\qquad
  \widetilde T(w+K)=T^{**}w\quad(w\in Z).
 $$ (eq-cc-additive-extension)
 
@@ -550,7 +521,7 @@ that $\widetilde T$ is compact.
 The map $r^{**}$ induces a continuous injection
 
 $$
-\widetilde r:\widetilde E\to N_\eta,\qquad
+ \widetilde r:\widetilde E\to N_\eta,\qquad
  \widetilde r(w+K)=r^{**}w,
 $$
 
@@ -567,7 +538,7 @@ into $E^{****}$. Therefore $\widetilde E^{**}$ is separable.
 To prove the additive upper bound, put
 
 $$
-F_m=r^{**}(mB_{E^{**}})\cap N_\eta\qquad(m\geq1).
+ F_m=r^{**}(mB_{E^{**}})\cap N_\eta\qquad(m\geq1).
 $$
 
 Each $F_m$ is closed in $N_\eta$: it is the inverse image of a
@@ -579,7 +550,7 @@ induced topology.
 We have
 
 $$
-\begin{split}
+ \begin{split}
  \widetilde r(\widetilde E)
  &=r^{**}(E^{**})\cap N_\eta=\bigcup_{m\geq1}F_m,\\
  \widetilde T(\widetilde E)&=\bigcup_{m\geq1}v_\eta(F_m).
@@ -587,29 +558,29 @@ $$
 $$ (eq-cc-additive-union)
 
 If $\eta$ is a nonzero limit ordinal, {eq}`eq-cc-additive-srcriterion` gives
-$v_\eta(N_\eta)\in\boldsymbol{\Pi}^0_{1+\eta}(Y)$. Since $v_\eta^{-1}$ has Borel class
+$v_\eta(N_\eta)\in\boldsymbol\Pi^0_{1+\eta}(Y)$. Since $v_\eta^{-1}$ has Borel class
 at most $\eta$ and $F_m$ is closed, we obtain
-$v_\eta(F_m)\in\boldsymbol{\Pi}^0_{1+\eta}(Y)$.
+$v_\eta(F_m)\in\boldsymbol\Pi^0_{1+\eta}(Y)$.
 
 If $\eta$ is a successor, $N_\eta$ is Banach and its bidual is separable
 by {prf:ref}`cor-cc-additive-successor-bidual`. Moreover,
-$v_\eta(N_\eta)\in\boldsymbol{\Pi}^0_{1+\eta+1}(Y)$ by {eq}`eq-cc-additive-srcriterion`.
+$v_\eta(N_\eta)\in\boldsymbol\Pi^0_{1+\eta+1}(Y)$ by {eq}`eq-cc-additive-srcriterion`.
 Apply {prf:ref}`lem-cc-additive-bounded-images` to $v_\eta$ and the closed bounded
 set $F_m$ to obtain the same conclusion
-$v_\eta(F_m)\in\boldsymbol{\Pi}^0_{1+\eta}(Y)$.
+$v_\eta(F_m)\in\boldsymbol\Pi^0_{1+\eta}(Y)$.
 In both cases, {eq}`eq-cc-additive-union` proves
 
 $$
-\widetilde T(\widetilde E)\in\boldsymbol{\Sigma}^0_{1+\eta+1}(Y).
+ \widetilde T(\widetilde E)\in\boldsymbol\Sigma^0_{1+\eta+1}(Y).
 $$
 
 Finally, suppose that $\widetilde T(\widetilde E)$ belonged to
-$\boldsymbol{\Pi}^0_{1+\eta+1}(Y)$. Its inverse would be Borel of class at most $\eta$
+$\boldsymbol\Pi^0_{1+\eta+1}(Y)$. Its inverse would be Borel of class at most $\eta$
 by {eq}`eq-cc-additive-srcriterion`. Since $i(E)$ is closed in $\widetilde E$,
 its image $T(E)=\widetilde T(i(E))$ would then be relatively
-$\boldsymbol{\Pi}^0_{1+\eta}$ in $\widetilde T(\widetilde E)$.
-Intersecting a $\boldsymbol{\Pi}^0_{1+\eta}$ representative in $Y$ with a
-$\boldsymbol{\Pi}^0_{1+\eta+1}$ range gives $T(E)\in\boldsymbol{\Pi}^0_{1+\eta+1}(Y)$, contradicting
+$\boldsymbol\Pi^0_{1+\eta}$ in $\widetilde T(\widetilde E)$.
+Intersecting a $\boldsymbol\Pi^0_{1+\eta}$ representative in $Y$ with a
+$\boldsymbol\Pi^0_{1+\eta+1}$ range gives $T(E)\in\boldsymbol\Pi^0_{1+\eta+1}(Y)$, contradicting
 the starting hypothesis.
 :::
 
@@ -625,29 +596,26 @@ dual. We obtain them from weak-star derived subspaces of $\ell_2(J)^*$.
 Let $J$ be separable James space, and put
 
 $$
-E=\bigl(\bigoplus_{n\geq1}J\bigr)_{\ell_2}.
+ E=\bigl(\bigoplus_{n\geq1}J\bigr)_{\ell_2}.
 $$
 
 For every countable $\eta\geq1$, there is an injective nuclear operator
 $T:E\to\ell_2$ with
 
 $$
-T(E)\in\boldsymbol{\Pi}^0_{1+\eta+2}(\ell_2)\setminus\boldsymbol{\Pi}^0_{1+\eta+1}(\ell_2).
+ T(E)\in\boldsymbol\Pi^0_{1+\eta+2}(\ell_2)\setminus\boldsymbol\Pi^0_{1+\eta+1}(\ell_2).
 $$
 
 The space $E^{****}$ is separable.
 :::
 
 This is a variant of the compact-range construction in
-Theorem 2.6 of {cite}`BDP2000`. We include the dual estimates needed here.
-In Claim A of that proof, the bipolar theorem identifies the
-weak-star closure of $M\cap B_{E^*}$, whereas the printed identity
-uses $M_{(1)}\cap B_{E^*}$. The two-sided estimates in
-{prf:ref}`lem-cc-additive-quotient` avoid requiring that unit-ball identity.
+Theorem 2.6 of {cite}`BDP2000`; we include the dual estimates needed here.
 
 :::{prf:proof}
+
 James space has separable dual and is quasi-reflexive of order one
-(p. 176 of {cite}`James1951`). Since its bidual is a finite-dimensional extension
+(Example, item (iii), p. 523 of {cite}`James1950`). Since its bidual is a finite-dimensional extension
 of $J$, repeated dualisation shows that its duals through the fourth are
 separable. Hence the fourth dual of $\ell_2(J)$ is separable. The space
 $E$ is nonquasireflexive because
@@ -655,21 +623,21 @@ $E^{**}/E$ contains the infinitely many independent bidual defects of
 its summands.
 
 Choose $\Gamma\subseteq E^*$ satisfying {eq}`eq-cc-additive-ostrov`, and put
-$M=\overline\Gamma^{\,\left\lVert \cdot\right\rVert }$.
+$M=\overline\Gamma^{\,\left\lVert\cdot\right\rVert}$.
 Since $E^*$ is separable, choose a sequence $(f_k)$ norm dense in
 $B_M$. Define
 
 $$
-Tx=(2^{-k}f_k(x))_{k\geq1}\in\ell_2.
+ Tx=(2^{-k}f_k(x))_{k\geq1}\in\ell_2.
 $$ (eq-cc-additive-seed)
 
 The subspace $M$ is total, so $T$ is injective.
 The formula is a nuclear representation since
-$\sum_k2^{-k}\left\lVert f_k\right\rVert <\infty$.
+$\sum_k2^{-k}\left\lVert f_k\right\rVert<\infty$.
 For $L=T^*(\ell_2)$ we have
 
 $$
-L\subseteq M,\qquad \overline L^{\,\left\lVert \cdot\right\rVert }=M,
+ L\subseteq M,\qquad \overline L^{\,\left\lVert\cdot\right\rVert}=M,
 $$
 
 because $T^*e_k=2^{-k}f_k$.
@@ -678,7 +646,7 @@ We record why taking norm closures causes no difficulty.
 If $A$ is a linear subspace of $E^*$, then
 
 $$
-A_{(1)}=(\overline A^{\,\left\lVert \cdot\right\rVert })_{(1)}.
+ A_{(1)}=(\overline A^{\,\left\lVert\cdot\right\rVert})_{(1)}.
 $$
 
 For the nontrivial inclusion, approximate the $j$th member of any
@@ -688,7 +656,7 @@ and has the same weak-star limit. Applying this identity to
 $L\subseteq M$ and to $\Gamma\subseteq M$ gives
 
 $$
-L_{(1)}=M_{(1)}=\Gamma_{(1)}.
+ L_{(1)}=M_{(1)}=\Gamma_{(1)}.
 $$
 
 Transfinite induction therefore gives
@@ -696,7 +664,7 @@ $L_{(\xi)}=\Gamma_{(\xi)}$ for every $\xi\geq1$.
 In particular,
 
 $$
-L_{(\eta)}\ne L_{(\eta+1)}=E^*.
+ L_{(\eta)}\ne L_{(\eta+1)}=E^*.
 $$
 
 The two applications of {eq}`eq-cc-additive-srcriterion`, at $\eta+1$ and
@@ -704,25 +672,26 @@ at $\eta$, give the asserted multiplicative bounds.
 :::
 
 :::{prf:proof}
+
 *Proof of {prf:ref}`thm-cc-additive-ranges`.* Put $\eta=\lambda+(n-1)$, so $\alpha=\eta+1$ and
 $\beta=1+\eta+1$.
 First suppose $\beta=2$. The compact diagonal operator
 
 $$
-T_2:\ell_2\to\ell_2,\qquad T_2(x)=(2^{-k}x_k)_k,
+ T_2:\ell_2\to\ell_2,\qquad T_2(x)=(2^{-k}x_k)_k,
 $$
 
-has a $\boldsymbol{\Sigma}^0_2$ range: the image of every closed ball is compact.
-Its range is dense and proper, so it is not a $\boldsymbol{\Pi}^0_2$ subgroup.
-Indeed, every $\boldsymbol{\Pi}^0_2$ subgroup of a Polish group is closed.
-Thus the complexity class of $T_2(\ell_2)$ in $\ell_2$ is $\boldsymbol{\Sigma}^0_2$.
+has a $\boldsymbol\Sigma^0_2$ range: the image of every closed ball is compact.
+Its range is dense and proper, so it is not a $\boldsymbol\Pi^0_2$ subgroup.
+Indeed, every $\boldsymbol\Pi^0_2$ subgroup of a Polish group is closed.
+Thus the complexity class of $T_2(\ell_2)$ in $\ell_2$ is $\boldsymbol\Sigma^0_2$.
 
 For all other indices in the theorem, $\eta\geq1$. Apply {prf:ref}`lem-cc-additive-seed` and
 {prf:ref}`prop-cc-additive-extension`. The resulting operator has range in
 
 $$
-\boldsymbol{\Sigma}^0_{1+\eta+1}\setminus\boldsymbol{\Pi}^0_{1+\eta+1}
- =\boldsymbol{\Sigma}^0_\beta\setminus\boldsymbol{\Pi}^0_\beta,
+ \boldsymbol\Sigma^0_{1+\eta+1}\setminus\boldsymbol\Pi^0_{1+\eta+1}
+ =\boldsymbol\Sigma^0_\beta\setminus\boldsymbol\Pi^0_\beta,
 $$
 
 as required.
@@ -730,14 +699,14 @@ as required.
 The range $H$ is Polish by transporting the Banach topology of
 the domain; the Lusin–Souslin theorem identifies its Borel structure
 with the inherited one.
-Since $H\in\boldsymbol{\Sigma}^0_\beta\subseteq\boldsymbol{\Pi}^0_{\beta+1}$, minimality of
+Since $H\in\boldsymbol\Sigma^0_\beta\subseteq\boldsymbol\Pi^0_{\beta+1}$, minimality of
 the Solecki subgroups {prf:ref}`thm-cc-characterize-solecki` gives
 $s_\alpha^H(\ell_2)=H$.
 If its rank were $\rho<\alpha=\eta+1$, then
 
 $$
-H\in\boldsymbol{\Pi}^0_{1+\rho+1}(\ell_2)
- \subseteq\boldsymbol{\Pi}^0_{1+\eta+1}(\ell_2)=\boldsymbol{\Pi}^0_\beta(\ell_2),
+ H\in\boldsymbol\Pi^0_{1+\rho+1}(\ell_2)
+ \subseteq\boldsymbol\Pi^0_{1+\eta+1}(\ell_2)=\boldsymbol\Pi^0_\beta(\ell_2),
 $$
 
 a contradiction. Thus its rank is exactly $\alpha$.
@@ -745,7 +714,7 @@ Finally, {prf:ref}`cor-cc-relativize`, applied at stage $\eta$ to
 the additive upper bound, gives
 
 $$
-H\in\boldsymbol{\Sigma}^0_2(s_\eta^H(\ell_2)).
+ H\in\boldsymbol\Sigma^0_2(s_\eta^H(\ell_2)).
 $$
 
 For $\eta=0$ this also follows immediately by restricting to the
@@ -758,7 +727,7 @@ closed subgroup $\overline H$.
 There is a Banach subspace $H$ of $\ell_2$ with
 
 $$
-H\in\boldsymbol{\Sigma}^0_3(\ell_2)
+ H\in\boldsymbol{\Sigma}^0_3(\ell_2)
        \setminus\boldsymbol{\Pi}^0_3(\ell_2).
 $$
 
@@ -768,36 +737,101 @@ of a $\boldsymbol{\Sigma}^0_2$ set and a $\boldsymbol{\Pi}^0_2$ set.
 :::
 
 :::{prf:proof}
+
 Apply {prf:ref}`thm-cc-additive-ranges` with $\lambda=0$ and $n=2$.
-This also disproves the unrestricted subgroup assertion of
-Lemma 6.5 of {cite}`LupiniJEMS2026`. An intersection of a $\boldsymbol{\Sigma}^0_2$ set and a
+An intersection of a $\boldsymbol{\Sigma}^0_2$ set and a
 $\boldsymbol{\Pi}^0_2$ set belongs to $\boldsymbol{\Delta}^0_3$.
 :::
 
-:::{prf:remark}
-:label: rem-cc-additive-existence
+Replacing the target by the closed subspace
+$\overline{T_\beta(X_\beta)}$ of $\ell_2$ makes the range in
+{prf:ref}`thm-cc-additive-ranges` dense without changing its Borel
+complexity.
 
-The proof supplies a repaired version of the additive existence
-assertion of Theorem 2.7 of {cite}`BDP2000` for a Hilbert target.
-The existence assertion itself was already stated there.
-Replacing the target by the closed infinite-dimensional Hilbert
-subspace $\overline{T_\beta(X_\beta)}$ makes the range dense without
-changing its Borel complexity. The initial space has separable fourth
-dual, while the final domain is asserted to have separable bidual.
-The argument does not establish the full extension theorem under
-the weaker assumption of merely separable bidual.
-It is also independent of the defective limit-stage construction
-discussed in [](#sec-cc-banach-limit).
+:::{prf:remark} The arguments in {cite}`BDP2000`
+:label: rem-cc-additive-bdp
+
+The proof of Theorem 2.7 of {cite}`BDP2000` combines the compact-range
+construction of Theorem 2.6 of {cite}`BDP2000` with the extension theorem
+(Theorem 1.10 of {cite}`BDP2000`). Three steps of these proofs require a
+different argument, which the present proof supplies.
+
+1. Case 2 of the proof of Theorem 1.10, p. 44 of {cite}`BDP2000`, which
+   gives the classes $\boldsymbol\Sigma^0_{1+\lambda+n+1}$ with $n\geq1$, asserts
+   that the derived set $L_{(\xi)}$ is norm closed. A norm-closed first
+   derived set of a total subspace $M\subseteq E^*$ must equal $E^*$.
+   To see this, put $D=M_{(1)}$. If $D$ is norm closed, Baire category
+   in $D$, applied to
+   $D=\bigcup_m\overline{M\cap mB_{E^*}}^{\,w^*}$, shows that $B_D$ is
+   contained in a multiple of one of these weak-star compact sets. Its
+   weak-star closure therefore lies in $D$, and also in $B_{E^*}$, so
+   $B_D$ is weak-star closed. The Krein–Šmulian theorem
+   (Corollary 6.8 of {cite}`Osborne2014`) makes $D$ weak-star
+   closed, and totality of $M$ forces $D=E^*$. In the setting of
+   Case 2, however, $L_{(\xi)}\ne E^*$ by the assumed inverse Borel rank
+   and {eq}`eq-cc-additive-srcriterion`. The step serves to show that the
+   canonical model $N_\xi$ has separable bidual;
+   {prf:ref}`cor-cc-additive-successor-bidual` proves this when $E^{****}$
+   is separable. That hypothesis holds in the application to
+   Theorem 2.7 of {cite}`BDP2000`, by {prf:ref}`lem-cc-additive-seed`, so
+   {prf:ref}`thm-cc-additive-ranges` recovers that existence statement
+   in full. The present argument does not prove
+   (Theorem 1.10(2) of {cite}`BDP2000`) at a double successor index when only
+   $E^{**}$ is assumed separable.
+2. Claim D in the same proof (p. 43 of {cite}`BDP2000`) uses an identity
+   for images of balls. With $R$ as in {prf:ref}`lem-cc-additive-gdelta`, $C$
+   the unit ball of $E$, $D$ that of $E^{**}$, and $K=\ker R^{**}$, it
+   reads
+   
+   
+   $$
+    R^{**}(D)\setminus R(C)=R^{**}\bigl(D\setminus(E+K)\bigr).
+   $$
+   
+   
+   The inclusion $\supseteq$ holds, but $\subseteq$ fails whenever some
+   $x\in E$ with $\left\lVert x\right\rVert>1$ satisfies $\left\lVert x+k\right\rVert_{E^{**}}\leq1$ for
+   some $k\in K$: the point $R(x)$ then lies on the left, while every
+   representative of its fibre lies in $E+K$. Equivalently, the
+   projection onto $E$ along $K$ need not preserve the norm ball. The
+   conclusion of Claim D, that the image of a closed bounded set is a
+   $G_\delta$ set, is {prf:ref}`lem-cc-additive-gdelta`, whose formula
+   {eq}`eq-cc-additive-correct-ball` saturates the given set to $C+K$.
+3. In Claim A of the proof of Theorem 2.6, p. 46 of {cite}`BDP2000`, the
+   bipolar of $M\cap B_{E^*}$ is identified with $M_{(1)}\cap B_{E^*}$.
+   The bipolar theorem gives the weak-star closure of $M\cap B_{E^*}$,
+   which may be smaller. The conclusion used there survives, because it
+   only requires the union of the dilates: this is the second identity
+   in {eq}`eq-cc-additive-quotient-model`.
+
 :::
 
 (sec-cc-banach-realizations)=
 ## Limit-successor difference classes and the complete Banach list
 
-We work over $\mathbb{R}$. For a Banach subspace $A$ of $G$, write
-$H_\gamma=s_\gamma^A(G)$
-for its canonically topologised Solecki subspaces.
-As in {cite}`LupiniJEMS2026`, saying that the complexity class of a subspace is a
-difference class includes nonmembership in the dual class.
+This section completes the Banach list of
+{prf:ref}`thm-cc-classification-banach`. Its main result,
+{prf:ref}`thm-cc-limit-difference`, constructs for every positive
+countable limit $\lambda$ a compact injective operator whose range has
+complexity class $D(\boldsymbol\Pi^0_{\lambda+1})$; this answers
+(Question 2.11 of {cite}`BDP2000`). The idea is to assemble, in an $\ell_1$
+sum, operators whose Solecki ranks are cofinal in $\lambda$, and to cut
+the resulting range by one hyperplane. The hyperplane does not change
+the Solecki stages up to stage $\lambda$ ({prf:ref}`lem-cc-limit-towers`), but
+makes the range a relative difference set that is not relatively
+$\boldsymbol\Sigma^0_2$ in the $\lambda$-th stage
+({prf:ref}`prop-cc-limit-terminal`). Subsection [](#sec-cc-limit-gauges)
+records the successor gauges and the closed-ball test for relative
+$\boldsymbol\Sigma^0_2$ membership; Subsections [](#sec-cc-limit-assembly)
+to [](#sec-cc-limit-terminal) carry out the construction; and
+Subsection [](#sec-cc-consequences) combines it with the classical
+realisations and transfers all classes of the Banach list into an
+arbitrary separable infinite-dimensional Banach target.
+
+We work over $\mathbb R$. From Subsection [](#sec-cc-limit-assembly) on, $G$ is
+the separable Hilbert space and $A$ the Banach subspace of $G$ defined
+in {eq}`eq-cc-limit-assembly`, and $H_\gamma=s_\gamma^A(G)$ denotes the
+Solecki subspaces of $A$ with their canonical topologies.
 
 :::{prf:theorem}
 :label: thm-cc-limit-difference
@@ -806,19 +840,19 @@ For every nonzero countable limit ordinal $\lambda$ there exist a separable
 Banach space $X_\lambda$ and a compact injective linear operator
 
 $$
-T_\lambda:X_\lambda\longrightarrow\ell_2
+ T_\lambda:X_\lambda\longrightarrow\ell_2
 $$
 
 whose range $N$ has Solecki rank exactly $\lambda+1$ and satisfies
 
 $$
-N\in D(\boldsymbol{\Pi}^0_2)\bigl(s_\lambda^N(\ell_2)\bigr)
-       \setminus\boldsymbol{\Sigma}^0_2\bigl(s_\lambda^N(\ell_2)\bigr).
+ N\in D(\boldsymbol\Pi^0_2)\bigl(s_\lambda^N(\ell_2)\bigr)
+       \setminus\boldsymbol\Sigma^0_2\bigl(s_\lambda^N(\ell_2)\bigr).
 $$
 
 Consequently,
 $\ell_{\boldsymbol\Delta}(N;\ell_2)=\lambda+1/2+\varepsilon$;
-its exact nonselfdual complexity class is $D(\boldsymbol{\Pi}^0_{\lambda+1})$.
+its exact nonselfdual complexity class is $D(\boldsymbol\Pi^0_{\lambda+1})$.
 :::
 
 The final implication is {prf:ref}`thm-cc-complexity`(2b), with $n=1$
@@ -837,12 +871,13 @@ corresponding Solecki subgroups
 For linear subspaces the first-stage formula is
 
 $$
-s_1^A(H)=\bigcap_{\varepsilon>0}
+ s_1^A(H)=\bigcap_{\varepsilon>0}
             \bigl(A+\overline{\varepsilon B_A}^{\,H}\bigr),
 $$ (eq-cc-limit-solecki)
 
 where $B_A$ is the closed unit ball of $A$ for its Banach norm.
 
+(sec-cc-limit-gauges)=
 ### Successor gauges and the closed-ball test
 
 We prove the successor-gauge calculation and closed-ball criterion
@@ -856,7 +891,7 @@ Let $A$ be a separable Banach space continuously and injectively included
 in a separable Fréchet space $H$. Put
 
 $$
-C=\overline{B_A}^{\,H},\qquad
+ C=\overline{B_A}^{\,H},\qquad
  V=\bigcup_{m\ge1}mC,\qquad
  p(x)=\inf\{r>0:x\in rC\}.
 $$
@@ -864,15 +899,16 @@ $$
 Then $V$ is Banach for $p$, the inclusion $V\to H$ is continuous, and
 
 $$
-s_1^A(H)=\overline{A}^{\,(V,p)}
+ s_1^A(H)=\overline{A}^{\,(V,p)}
 $$
 
 with the canonical topology. In particular, this stage is a Banach space.
 :::
 
 :::{prf:proof}
+
 Every continuous seminorm $q$ on $H$ satisfies
-$q(a)\le c_q\left\lVert a\right\rVert _A$ on $A$, so $q(x)\le c_q r$ on $rC$.
+$q(a)\le c_q\left\lVert a\right\rVert_A$ on $A$, so $q(x)\le c_q r$ on $rC$.
 These inequalities make $p$ a norm: if $p(x)=0$, every
 continuous seminorm of the Hausdorff space $H$ vanishes at $x$, so $x=0$. The set $C$ is closed, balanced,
 and convex. Its dilates are precisely the closed balls of $p$:
@@ -896,12 +932,14 @@ Let $N$ be a separable Banach space continuously included in a separable
 Fréchet space $H$. Then
 
 $$
-N\in\boldsymbol{\Sigma}^0_2(H)\quad\Longleftrightarrow\quad
+ N\in\boldsymbol\Sigma^0_2(H)\quad\Longleftrightarrow\quad
  \overline{B_N}^{\,H}\subseteq N.
 $$
+
 :::
 
 :::{prf:proof}
+
 If the containment holds, then $N=\bigcup_{m\ge1}m\overline{B_N}^{\,H}$.
 Conversely, if $N=\bigcup_j F_j$ with each $F_j$ closed in $H$,
 Baire category in $N$ gives $a\in N$
@@ -909,23 +947,22 @@ and $r>0$ with $a+rB_N\subseteq F_j$ for some $j$.
 Taking closure in $H$, translating, and scaling gives the containment.
 :::
 
-The closed-ball criterion concerns containment of the closure in $N$;
-it does not assert that every subset closed and bounded in the Banach
-space $N$ is closed in $H$.
-
+(sec-cc-limit-assembly)=
 ### Small vectors in a cofinal assembly
 
+We assemble operators of cofinal Solecki ranks into one operator
+whose range has all its stages below $\lambda$ under control.
 Choose a strictly increasing cofinal sequence of successor ordinals
 
 $$
-\gamma_1<\gamma_2<\cdots<\lambda
+ \gamma_1<\gamma_2<\cdots<\lambda
 $$
 
 and successor ordinals $r_n$ with $\gamma_n<r_n<\lambda$.
 By the realisation input choose compact injective operators
 
 $$
-R_n:E_n\longrightarrow Y_n,\qquad \left\lVert R_n\right\rVert \le1,
+ R_n:E_n\longrightarrow Y_n,\qquad \left\lVert R_n\right\rVert\le1,
 $$
 
 where $E_n$ is separable Banach, $Y_n$ is separable infinite-dimensional
@@ -936,7 +973,7 @@ linear span and identifying that span with a Hilbert space.
 Put
 
 $$
-E=\bigl(\bigoplus_{n\ge1}E_n\bigr)_{\ell_1},\qquad
+ E=\bigl(\bigoplus_{n\ge1}E_n\bigr)_{\ell_1},\qquad
  G=\bigl(\bigoplus_{n\ge1}Y_n\bigr)_{\ell_2},\qquad
  J(x_n)=\bigl(2^{-n}R_nx_n\bigr)_n.
 $$ (eq-cc-limit-assembly)
@@ -953,7 +990,7 @@ Identify $A$ with $E$ through $J$, and write $H_\gamma=s_\gamma^A(G)$.
 There exist vectors $v_n\in A$, supported in coordinate $n$, such that
 
 $$
-\left\lVert v_n\right\rVert _A=1,\qquad v_n\longrightarrow0
+ \left\lVert v_n\right\rVert_A=1,\qquad v_n\longrightarrow0
  \quad\text{in every }H_\gamma,\ \gamma<\lambda.
 $$
 
@@ -961,19 +998,19 @@ The same convergence holds in $H_\lambda$.
 :::
 
 :::{prf:proof}
+
 Each $H_{\gamma_j}$ is a Banach space by {prf:ref}`lem-cc-limit-gauge`, since
 $\gamma_j$ is a successor. Fix a compatible Banach norm on it.
 For each single coordinate $n$, the decomposition
 
 $$
-(G,A)\cong
+ (G,A)\cong
  (Y_n,2^{-n}R_nE_n)\times(G_{\ne n},A_{\ne n})
 $$
 
 is a finite product decomposition of pairs.
 Thus, for every $\gamma$, the coordinate maps between $H_\gamma$
 and $s_\gamma^{2^{-n}R_nE_n}(Y_n)$ are continuous.
-No formula for commuting the tower with an infinite direct sum is assumed.
 
 The block subspace $R_nE_n$ is proper and dense in
 $s_{\gamma_n}^{R_nE_n}(Y_n)$, since its rank exceeds $\gamma_n$.
@@ -985,25 +1022,25 @@ in the Fréchet stage, contradicting properness and density.
 
 For $z\in R_nE_n$, write
 $\widehat z=(0,\ldots,2^{-n}z,\ldots)\in A$ and transport the norm by
-$\left\lVert R_nx\right\rVert _{R_nE_n}=\left\lVert x\right\rVert _{E_n}$; then
-$\left\lVert \widehat z\right\rVert _A=\left\lVert z\right\rVert _{R_nE_n}$. Pull back the finitely many
+$\left\lVert R_nx\right\rVert_{R_nE_n}=\left\lVert x\right\rVert_{E_n}$; then
+$\left\lVert\widehat z\right\rVert_A=\left\lVert z\right\rVert_{R_nE_n}$. Pull back the finitely many
 norms of the global stages $H_{\gamma_j}$, $j\leq n$, to this block
 stage, using the continuous coordinate inclusion and the continuous
 inclusions of later stages into earlier ones. If
 
 $$
-\left\lVert z\right\rVert _{R_nE_n}\leq
- 2^n\max_{j\leq n}\left\lVert \widehat z\right\rVert _{H_{\gamma_j}}
+ \left\lVert z\right\rVert_{R_nE_n}\leq
+ 2^n\max_{j\leq n}\left\lVert\widehat z\right\rVert_{H_{\gamma_j}}
  \qquad(z\in R_nE_n),
 $$
 
 then these finitely many continuous seminorms would control the block
 norm, contrary to the preceding observation. Hence, after
 normalisation, there is $z_n\in R_nE_n$ such that
-$v_n=\widehat z_n$ has $\left\lVert v_n\right\rVert _A=1$ and
+$v_n=\widehat z_n$ has $\left\lVert v_n\right\rVert_A=1$ and
 
 $$
-\left\lVert v_n\right\rVert _{H_{\gamma_j}}<2^{-n}\qquad(j\le n).
+ \left\lVert v_n\right\rVert_{H_{\gamma_j}}<2^{-n}\qquad(j\le n).
 $$
 
 For fixed $j$ this gives convergence in $H_{\gamma_j}$.
@@ -1016,23 +1053,23 @@ The projective topology at $\lambda$ gives the last assertion.
 
 Write $v_n=J(\iota_nu_n)$, where $u_n\in E_n$ has norm one and
 $\iota_n$ is the coordinate inclusion. By Hahn–Banach choose
-$f_n\in E_n^*$ with $\left\lVert f_n\right\rVert =1$ and $f_n(u_n)=1$.
+$f_n\in E_n^*$ with $\left\lVert f_n\right\rVert=1$ and $f_n(u_n)=1$.
 The series
 
 $$
-f(x)=\sum_{n\ge1}f_n(x_n)\qquad(x\in E)
+ f(x)=\sum_{n\ge1}f_n(x_n)\qquad(x\in E)
 $$
 
 defines a bounded linear functional of norm one. Set
 
 $$
-X_\lambda=\ker f,\qquad N=J(X_\lambda),\qquad
+ X_\lambda=\ker f,\qquad N=J(X_\lambda),\qquad
  T_\lambda=J|_{X_\lambda}.
 $$ (eq-cc-limit-kernel)
 
 Then $X_\lambda$ is a closed hyperplane in a separable Banach space,
 and $T_\lambda$ is compact and injective.
-We also regard $f:A\to\mathbb{R}$ as a continuous linear functional,
+We also regard $f:A\to\mathbb R$ as a continuous linear functional,
 so that $f(v_n)=1$.
 
 :::{prf:lemma} Equality of the towers
@@ -1041,15 +1078,16 @@ so that $f(v_n)=1$.
 For every $\gamma\le\lambda$,
 
 $$
-s_\gamma^N(G)=H_\gamma=s_\gamma^A(G)
+ s_\gamma^N(G)=H_\gamma=s_\gamma^A(G)
 $$
 
 with their canonical topologies.
 :::
 
 :::{prf:proof}
+
 For $a\in A$ put $P_n(a)=a-f(a)v_n$.
-Then $P_n(a)\in N$, $\left\lVert P_n(a)\right\rVert _A\le2\left\lVert a\right\rVert _A$, and
+Then $P_n(a)\in N$, $\left\lVert P_n(a)\right\rVert_A\le2\left\lVert a\right\rVert_A$, and
 $P_n(a)\to a$ in every $H_\gamma$ with $\gamma\le\lambda$.
 At stage zero this makes $N$ dense in the dense subspace $A$ of $G$,
 so $s_0^N(G)=G=H_0$.
@@ -1058,13 +1096,13 @@ Suppose equality is proved at $\gamma<\lambda$. In the common
 space $H_\gamma$ let
 
 $$
-C_A=\overline{B_A}^{\,H_\gamma},\qquad C_N=\overline{B_N}^{\,H_\gamma},
+ C_A=\overline{B_A}^{\,H_\gamma},\qquad C_N=\overline{B_N}^{\,H_\gamma},
 $$
 
 where $N$ has the norm inherited from $A$. The correction maps give
 
 $$
-C_N\subseteq C_A\subseteq2C_N.
+ C_N\subseteq C_A\subseteq2C_N.
 $$ (eq-cc-limit-ballcomparison)
 
 Indeed, for $a\in B_A$, the vectors $P_n(a)$ belong to $2B_N$ and
@@ -1095,6 +1133,7 @@ $H_\gamma$, supplies the required density. The fact that $\lambda$
 is a limit makes this available at every successor step of the induction.
 :::
 
+(sec-cc-limit-terminal)=
 ### The terminal difference class
 
 Identify coordinates of $x\in H_\lambda$ with vectors $x_n\in E_n$,
@@ -1111,45 +1150,47 @@ $R_n^{-1}:R_nE_n\to E_n$ is continuous.
 In $H_\lambda$,
 
 $$
-N\in D(\boldsymbol{\Pi}^0_2)(H_\lambda)\setminus\boldsymbol{\Sigma}^0_2(H_\lambda).
+ N\in D(\boldsymbol\Pi^0_2)(H_\lambda)\setminus\boldsymbol\Sigma^0_2(H_\lambda).
 $$
+
 :::
 
 :::{prf:proof}
+
 The coordinate characterisation of the $\ell_1$ sum gives
 
 $$
-A=\left\{x\in H_\lambda:\sum_{n\ge1}\left\lVert x_n\right\rVert _{E_n}<\infty\right\}.
+ A=\left\{x\in H_\lambda:\sum_{n\ge1}\left\lVert x_n\right\rVert_{E_n}<\infty\right\}.
 $$
 
 For each $m\ge1$ the set
 
 $$
-F_m=\bigcap_{k\ge1}
- \left\{x\in H_\lambda:\sum_{n\le k}\left\lVert x_n\right\rVert _{E_n}\le m\right\}
+ F_m=\bigcap_{k\ge1}
+ \left\{x\in H_\lambda:\sum_{n\le k}\left\lVert x_n\right\rVert_{E_n}\le m\right\}
 $$
 
-is closed, and $A=\bigcup_m F_m$. Thus $A\in\boldsymbol{\Sigma}^0_2(H_\lambda)$.
+is closed, and $A=\bigcup_m F_m$. Thus $A\in\boldsymbol\Sigma^0_2(H_\lambda)$.
 The partial sums $q_k(x)=\sum_{n\le k}f_n(x_n)$ are continuous on
 $H_\lambda$. Put
 
 $$
-Q=\bigcap_{j,K\ge1}\ \bigcup_{k\ge K}
+ Q=\bigcap_{j,K\ge1}\ \bigcup_{k\ge K}
        \{x\in H_\lambda:|q_k(x)|<1/j\}.
 $$
 
-This is a $\boldsymbol{\Pi}^0_2$ set. On $A$ the series converges absolutely;
+This is a $\boldsymbol\Pi^0_2$ set. On $A$ the series converges absolutely;
 for a convergent scalar sequence, arbitrarily late values arbitrarily
 close to zero are equivalent to having limit zero. Therefore
 
 $$
-N=A\cap Q\in D(\boldsymbol{\Pi}^0_2)(H_\lambda).
+ N=A\cap Q\in D(\boldsymbol\Pi^0_2)(H_\lambda).
 $$
 
 For every $n\geq2$, however,
 
 $$
-v_1-v_n\in2B_N,\qquad
+ v_1-v_n\in2B_N,\qquad
  v_1-v_n\longrightarrow v_1\text{ in }H_\lambda,\qquad f(v_1)=1.
 $$
 
@@ -1157,25 +1198,91 @@ Thus $\overline{2B_N}^{\,H_\lambda}$ contains the point $v_1\notin N$.
 Scalar multiplication by $2$ is a homeomorphism of $H_\lambda$, so
 $\overline{2B_N}^{\,H_\lambda}=2\overline{B_N}^{\,H_\lambda}$ and
 $v_1/2\in\overline{B_N}^{\,H_\lambda}\setminus N$. {prf:ref}`lem-cc-limit-ball`
-gives $N\notin\boldsymbol{\Sigma}^0_2(H_\lambda)$.
+gives $N\notin\boldsymbol\Sigma^0_2(H_\lambda)$.
 :::
 
 :::{prf:proof}
-*Proof of {prf:ref}`thm-cc-limit-difference`.* We have $s_\lambda^N(G)=H_\lambda\ne N$ and
-$N\in D(\boldsymbol{\Pi}^0_2)(H_\lambda)\subseteq\boldsymbol{\Pi}^0_3(H_\lambda)$.
+
+*Proof of {prf:ref}`thm-cc-limit-difference`.* By {prf:ref}`lem-cc-limit-towers`, $s_\lambda^N(G)=H_\lambda$, and
+$H_\lambda\ne N$ by {prf:ref}`prop-cc-limit-terminal`, which also
+gives $N\in D(\boldsymbol\Pi^0_2)(H_\lambda)\subseteq\boldsymbol\Pi^0_3(H_\lambda)$.
 By {prf:ref}`thm-cc-characterize-solecki` applied inside $H_\lambda$ and the successor recursion,
 $s_{\lambda+1}^N(G)=s_1^N(H_\lambda)=N$. No earlier stage can equal $N$, since
 then all subsequent stages would equal $N$. Hence the rank is exactly
 $\lambda+1$. {prf:ref}`thm-cc-complexity`(2b) shows that the complexity
-class of $N$ in $G$ is $D(\boldsymbol{\Pi}^0_{\lambda+1})$.
+class of $N$ in $G$ is $D(\boldsymbol\Pi^0_{\lambda+1})$.
 Identify the separable infinite-dimensional Hilbert space $G$ with $\ell_2$.
 :::
 
+(sec-cc-consequences)=
 ### Consequences and scope
 
 We combine these constructions with the classical realisations to
 obtain every class in the Banach list. A subsequent transfer argument
 places them in any prescribed separable infinite-dimensional Banach target.
+The multiplicative classes are realised by Saint Raymond's operators,
+whose compactness we verify first.
+
+:::{prf:lemma}
+:label: lem-cc-limit-sr-compact
+
+For every countable ordinal $\alpha$, the injective operator
+$u_{\alpha+1}$ of Théorème 21 of {cite}`SaintRaymond1976`
+has norm at most one and is compact.
+:::
+
+:::{prf:proof}
+
+We recall the recursion of
+pp. 222–225 of {cite}`SaintRaymond1976`; all norms are
+supremum norms. For $\alpha=0$, $K_1=\mathbb N\cup\{a_1\}$ is the one-point
+compactification of $\mathbb N$, and
+
+$$
+ u_1(x)(n)=\frac{x(n)}{n},\qquad u_1(x)(a_1)=0.
+$$
+
+If $\alpha=\beta+1$, then $K_{\alpha+1}$ is the disjoint sum of
+$K_\alpha\times\mathbb N$ and $\mathbb N$, the point $a_{\alpha+1}$ is the point at
+infinity of $\mathbb N$, and, for $\theta\in K_\alpha$ and $n\in\mathbb N$,
+
+$$
+ u_{\alpha+1}(x)(\theta,n)=\frac{u_\alpha(x(\cdot,n))(\theta)}{n},\qquad
+ u_{\alpha+1}(x)(n)=\frac12\Bigl(\frac{x(n)}{n^2}-\frac{x(a_\alpha,n)}{n}\Bigr),
+$$
+
+and $u_{\alpha+1}(x)(a_{\alpha+1})=0$. If $\alpha$ is a limit, let
+$(\beta_k)_{k\in\mathbb N}$ be the increasing sequence cofinal in $\alpha$ used
+there, and put $H_k=K_{\beta_k+1}$, $v_k=u_{\beta_k+1}$ and
+$b_k=a_{\beta_k+1}$. Then $K_{\alpha+1}$ is the disjoint sum of the
+spaces $H_k$ and $\mathbb N$, $a_{\alpha+1}$ is the point at infinity of $\mathbb N$,
+and
+
+$$
+ u_{\alpha+1}(x)(\theta)=\frac{v_k(x|_{H_k})(\theta)}{k}\quad(\theta\in H_k),
+ \qquad
+ u_{\alpha+1}(x)(k)=\frac12\Bigl(\frac{x(k)}{k^2}-\frac{x(b_k)}{k}\Bigr),
+$$
+
+with $u_{\alpha+1}(x)(a_{\alpha+1})=0$. These operators have norm at most
+one (pp. 222, 223, and 226 of {cite}`SaintRaymond1976`); this also
+follows from the formulas by induction.
+
+We prove compactness by induction on $\alpha$. The operator $u_1$ is the
+limit in operator norm of its truncations to the coordinates
+$n\leq N$, which have finite rank and are at distance at most $1/(N+1)$
+from $u_1$. Let $\alpha\geq1$, and suppose that the operators of the
+earlier stages are compact. For $N\in\mathbb N$, let $t_N(x)$ agree with
+$u_{\alpha+1}(x)$ on the blocks and scalar coordinates of index $n\leq N$
+and vanish elsewhere. If $\left\lVert x\right\rVert\leq1$, each omitted block coordinate
+has absolute value at most $1/n$, and each omitted scalar coordinate at
+most $\frac12(1/n^2+1/n)\leq1/n$, where $n>N$. Hence
+$\left\lVert u_{\alpha+1}-t_N\right\rVert\leq1/(N+1)$. Each block of $t_N$ is the
+composition of a restriction map of norm one, a compact operator of an
+earlier stage, and an isometric inclusion, and the retained scalar
+coordinates have finite rank. Thus each $t_N$ is compact, and so is
+$u_{\alpha+1}$.
+:::
 
 :::{prf:corollary}
 :label: cor-cc-banach-realizations
@@ -1183,39 +1290,30 @@ places them in any prescribed separable infinite-dimensional Banach target.
 For every $\xi\in\mathcal I_{\mathrm B}$ there are separable
 Banach spaces $X,Y$ and a compact injective operator $T:X\to Y$
 with proper range and $\ell_{\boldsymbol\Delta}(T(X);Y)=\xi$. Thus every index
-in the Banach classification of
-{prf:ref}`thm-cc-classification-banach` has a compact realisation.
+in the Banach classification (compare
+{prf:ref}`thm-cc-classification-banach`) has a compact realisation.
 :::
 
 :::{prf:proof}
+
 A one-dimensional subspace of $\ell_2$ gives the closed case.
-The additive cases are {prf:ref}`thm-cc-additive-ranges`. The multiplicative cases follow from Saint Raymond's construction (Theorem 21 and Corollary 24, pp. 221–227 of {cite}`SaintRaymond1976`), as formulated in Theorem 2.8 of {cite}`BDP2000`. These are exact multiplicative complexity statements, not merely bounds on adjacent levels.
-For completeness, those operators are compact. The initial
-operator is the diagonal map $(x_n)\mapsto(x_n/n)$ on convergent
-sequences, with a zero coordinate at infinity; its finite-coordinate
-truncations converge in operator norm. At a successor step, Saint
-Raymond's formula has blocks $u_\eta(x(\cdot,n))/n$, and scalar
-coordinates $x(n)/n^2-x(a_\eta,n)/n$; at a limit step it has the same
-form with the cofinal operators $u_{\eta_n}$ in the blocks and
-the corresponding distinguished-point evaluations in the scalar terms.
-The operators in the blocks have norm at most $2$. Deleting the
-blocks and scalar coordinates with $n>N$ has norm at most $2/N$.
-The retained blocks are compact by induction, and the retained
-scalar coordinates have finite rank. Each operator is therefore
-an operator-norm limit of compact operators. The exact complexity
-lower bounds are supplied by the continuous reductions in Saint
-Raymond's Theorem 23 and Corollary 24.
-The multiplicative indices of {cite}`BDP2000` are translated as explained
-in [](#sec-cc-classical-inputs); this input is independent of
-its additive extension argument.
+The additive cases are {prf:ref}`thm-cc-additive-ranges`. The
+multiplicative cases follow from Saint Raymond's construction
+(Théorème 21 and Corollaire 24, pp. 221–227 of {cite}`SaintRaymond1976`),
+as formulated in Theorem 2.8 of {cite}`BDP2000`: the exact lower bounds come
+from the continuous reductions of
+Théorème 23 and Corollaire 24 of {cite}`SaintRaymond1976`,
+and the operators are compact by {prf:ref}`lem-cc-limit-sr-compact`. The
+multiplicative indices of {cite}`BDP2000` are translated as explained in
+Subsection [](#sec-cc-classical-inputs).
 
 For $\beta=1+\lambda+n+2$, take compact injective operators
 $T_\Sigma:X_\Sigma\to Y_\Sigma$ and $T_\Pi:X_\Pi\to Y_\Pi$ whose
-ranges have complexity classes $\boldsymbol{\Sigma}^0_\beta$ and $\boldsymbol{\Pi}^0_\beta$,
+ranges have complexity classes $\boldsymbol\Sigma^0_\beta$ and $\boldsymbol\Pi^0_\beta$,
 respectively. The product operator
 
 $$
-T_\Sigma\times T_\Pi:X_\Sigma\times X_\Pi
+ T_\Sigma\times T_\Pi:X_\Sigma\times X_\Pi
    \longrightarrow Y_\Sigma\oplus_{\ell_2}Y_\Pi
 $$
 
@@ -1225,35 +1323,35 @@ ranges. Writing $R_\Sigma=T_\Sigma(X_\Sigma)$ and
 $R_\Pi=T_\Pi(X_\Pi)$, one has
 
 $$
-R_\Sigma\times R_\Pi
+ R_\Sigma\times R_\Pi
    =(R_\Sigma\times Y_\Pi)\cap(Y_\Sigma\times R_\Pi),
 $$
 
-so the product is the intersection of a $\boldsymbol{\Sigma}^0_\beta$ set and a
-$\boldsymbol{\Pi}^0_\beta$ set. Equivalently,
+so the product is the intersection of a $\boldsymbol\Sigma^0_\beta$ set and a
+$\boldsymbol\Pi^0_\beta$ set. Equivalently,
 
 $$
-R_\Sigma\times R_\Pi
+ R_\Sigma\times R_\Pi
    =(Y_\Sigma\times R_\Pi)\setminus
     \bigl((Y_\Sigma\setminus R_\Sigma)\times R_\Pi\bigr)
 $$
 
-is a difference of two $\boldsymbol{\Pi}^0_\beta$ sets. If the product
-belonged to $\boldsymbol{\Pi}^0_\beta$, a section over a point of $R_\Pi$
-would place $R_\Sigma$ in $\boldsymbol{\Pi}^0_\beta$. If it belonged to
-$\boldsymbol{\Sigma}^0_\beta$, a section over a point of $R_\Sigma$ would place
-$R_\Pi$ in $\boldsymbol{\Sigma}^0_\beta$. Thus the product lies in neither class.
+is a difference of two $\boldsymbol\Pi^0_\beta$ sets. If the product
+belonged to $\boldsymbol\Pi^0_\beta$, a section over a point of $R_\Pi$
+would place $R_\Sigma$ in $\boldsymbol\Pi^0_\beta$. If it belonged to
+$\boldsymbol\Sigma^0_\beta$, a section over a point of $R_\Sigma$ would place
+$R_\Pi$ in $\boldsymbol\Sigma^0_\beta$. Thus the product lies in neither class.
 {prf:ref}`lem-cc-difference` then excludes the dual difference class, so
-the complexity class of the product range is $D(\boldsymbol{\Pi}^0_\beta)$.
+the complexity class of the product range is $D(\boldsymbol\Pi^0_\beta)$.
 This is the product construction of Proposition 2.10 of {cite}`BDP2000`,
 with the additive factor supplied by
 {prf:ref}`thm-cc-additive-ranges`.
 
-The base class $D(\boldsymbol{\Pi}^0_2)$ is realised by the bounded-variation
+The base class $D(\boldsymbol\Pi^0_2)$ is realised by the bounded-variation
 space in {prf:ref}`ex-cc-bv`. For a Banach target, take
 
 $$
-T:\ell_1\to\ell_2,\qquad (Ta)_n=2^{-n}\sum_{k\ge n}a_k,
+ T:\ell_1\to\ell_2,\qquad (Ta)_n=2^{-n}\sum_{k\ge n}a_k,
 $$
 
 whose range is the weighted version of $\mathrm{bv}_0$.
@@ -1263,15 +1361,15 @@ $(\sum_{n>m}4^{-n})^{1/2}\|a\|_1$; hence $T$ is compact.
 For $y\in\ell_2$, put $z_n=2^ny_n$. The conditions
 
 $$
-\sum_n|z_n-z_{n+1}|<\infty,\qquad \liminf_n|z_n|=0
+ \sum_n|z_n-z_{n+1}|<\infty,\qquad \liminf_n|z_n|=0
 $$
 
-are respectively $\boldsymbol{\Sigma}^0_2$ and $\boldsymbol{\Pi}^0_2$ in $\ell_2$ and
+are respectively $\boldsymbol\Sigma^0_2$ and $\boldsymbol\Pi^0_2$ in $\ell_2$ and
 together describe the range. Since $Te_k$ converges in $\ell_2$
 to $(2^{-n})_n$, which is outside the range, the closed-ball test
-excludes $\boldsymbol{\Sigma}^0_2$. Density and properness exclude $\boldsymbol{\Pi}^0_2$;
+excludes $\boldsymbol\Sigma^0_2$. Density and properness exclude $\boldsymbol\Pi^0_2$;
 {prf:ref}`lem-cc-difference` then shows that the complexity class of the range
-in $\ell_2$ is $D(\boldsymbol{\Pi}^0_2)$.
+in $\ell_2$ is $D(\boldsymbol\Pi^0_2)$.
 The remaining difference cases are {prf:ref}`thm-cc-limit-difference`.
 :::
 
@@ -1288,8 +1386,9 @@ $c_0(\mathbb N;Z)$ for every nontrivial separable Banach space $Z$.
 :::
 
 :::{prf:proof}
+
 The complexity class of a one-dimensional subspace of $Y$ in $Y$
-is $\boldsymbol{\Pi}^0_1$.
+is $\boldsymbol\Pi^0_1$.
 For a nonclosed class, take a compact injective operator $T:X\to Y_0$
 from {prf:ref}`cor-cc-banach-realizations`, and replace $Y_0$ by
 $\overline{T(X)}$. This does not change the complexity class of $T(X)$.
@@ -1303,99 +1402,90 @@ We prove directly that this composition preserves the complexity class of the ra
 Put
 
 $$
-A=T(X),\qquad K_m=\overline{T(mB_X)}^{\,Y_0},
+ A=T(X),\qquad K_m=\overline{T(mB_X)}^{\,Y_0},
  \qquad U=\bigcup_{m\ge1}K_m.
 $$
 
 Each $K_m$ is compact and $A\subseteq U$.
-For any $B\subseteq U$ belonging to $\boldsymbol{\Sigma}^0_\beta(Y_0)$, $\beta\ge2$,
+For any $B\subseteq U$ belonging to $\boldsymbol\Sigma^0_\beta(Y_0)$, $\beta\ge2$,
 the identity
 
 $$
-P(B)=\bigcup_{m\ge1}P(B\cap K_m)
+ P(B)=\bigcup_{m\ge1}P(B\cap K_m)
 $$
 
-shows that $P(B)\in\boldsymbol{\Sigma}^0_\beta(Y)$: the restriction of $P$
+shows that $P(B)\in\boldsymbol\Sigma^0_\beta(Y)$: the restriction of $P$
 to $K_m$ is a homeomorphism onto the compact set $P(K_m)$,
-and $\boldsymbol{\Sigma}^0_\beta$ is closed under countable unions and passage
+and $\boldsymbol\Sigma^0_\beta$ is closed under countable unions and passage
 from the closed subspace $P(K_m)$ to $Y$.
 
-If $B\subseteq U$ belongs to $\boldsymbol{\Pi}^0_\beta(Y_0)$ with $\beta\ge3$,
-then $U\setminus B\in\boldsymbol{\Sigma}^0_\beta(Y_0)$, so the preceding
-paragraph gives $P(U\setminus B)\in\boldsymbol{\Sigma}^0_\beta(Y)$.
-The set $P(U)$ is $\sigma$-compact, hence $\boldsymbol{\Sigma}^0_2$, and
-$Y\setminus P(U)\in\boldsymbol{\Pi}^0_2\subseteq\boldsymbol{\Sigma}^0_\beta$.
+If $B\subseteq U$ belongs to $\boldsymbol\Pi^0_\beta(Y_0)$ with $\beta\ge3$,
+then $U\setminus B\in\boldsymbol\Sigma^0_\beta(Y_0)$, so the preceding
+paragraph gives $P(U\setminus B)\in\boldsymbol\Sigma^0_\beta(Y)$.
+The set $P(U)$ is $\sigma$-compact, hence $\boldsymbol\Sigma^0_2$, and
+$Y\setminus P(U)\in\boldsymbol\Pi^0_2\subseteq\boldsymbol\Sigma^0_\beta$.
 Injectivity of $P$ yields the complement identity
 
 $$
-Y\setminus P(B)
-   =(Y\setminus P(U))\cup P(U\setminus B)\in\boldsymbol{\Sigma}^0_\beta(Y),
+ Y\setminus P(B)
+   =(Y\setminus P(U))\cup P(U\setminus B)\in\boldsymbol\Sigma^0_\beta(Y),
 $$
 
-and therefore $P(B)\in\boldsymbol{\Pi}^0_\beta(Y)$.
-(The difference $P(U)\setminus P(U\setminus B)$ alone does not
-exhibit the multiplicative class, since $P(U)$ is merely
-$\boldsymbol{\Sigma}^0_2$.)
+and therefore $P(B)\in\boldsymbol\Pi^0_\beta(Y)$.
 
-For $D(\boldsymbol{\Pi}^0_\beta)$ with $\beta\ge3$, write
-$A=B_1\setminus B_2$ with $B_i\in\boldsymbol{\Pi}^0_\beta(Y_0)$.
-We verify the multiplicative upper bounds of the images of the intersections with $U$ before taking their difference.
-Since $A\subseteq U$, injectivity nevertheless gives
+For $D(\boldsymbol\Pi^0_\beta)$ with $\beta\ge3$, write
+$A=B_1\setminus B_2$ with $B_i\in\boldsymbol\Pi^0_\beta(Y_0)$.
+We bound the images of the intersections with $U$ before taking their
+difference. Since $A\subseteq U$, injectivity gives
 
 $$
-P(A)=P(U\cap B_1)\setminus P(U\cap B_1\cap B_2).
+ P(A)=P(U\cap B_1)\setminus P(U\cap B_1\cap B_2).
 $$
 
-For $\beta\ge3$ one has $U\in\boldsymbol{\Sigma}^0_2(Y_0)\subseteq\boldsymbol{\Sigma}^0_\beta(Y_0)$,
-so $U\setminus B_1\in\boldsymbol{\Sigma}^0_\beta(Y_0)$. The additive transfer
-already proved yields $P(U\setminus B_1)\in\boldsymbol{\Sigma}^0_\beta(Y)$.
+For $\beta\ge3$ one has $U\in\boldsymbol\Sigma^0_2(Y_0)\subseteq\boldsymbol\Sigma^0_\beta(Y_0)$,
+so $U\setminus B_1\in\boldsymbol\Sigma^0_\beta(Y_0)$. The additive transfer
+already proved yields $P(U\setminus B_1)\in\boldsymbol\Sigma^0_\beta(Y)$.
 The complement identity
 
 $$
-Y\setminus P(U\cap B_1)
+ Y\setminus P(U\cap B_1)
    =(Y\setminus P(U))\cup P(U\setminus B_1)
-   \in\boldsymbol{\Sigma}^0_\beta(Y)
+   \in\boldsymbol\Sigma^0_\beta(Y)
 $$
 
-therefore gives $P(U\cap B_1)\in\boldsymbol{\Pi}^0_\beta(Y)$.
+therefore gives $P(U\cap B_1)\in\boldsymbol\Pi^0_\beta(Y)$.
 The same argument with $B_1\cap B_2$ in place of $B_1$ puts
-$P(U\cap B_1\cap B_2)$ in $\boldsymbol{\Pi}^0_\beta(Y)$. Hence
-$P(A)\in D(\boldsymbol{\Pi}^0_\beta)(Y)$.
+$P(U\cap B_1\cap B_2)$ in $\boldsymbol\Pi^0_\beta(Y)$. Hence
+$P(A)\in D(\boldsymbol\Pi^0_\beta)(Y)$.
 
-For $D(\boldsymbol{\Pi}^0_2)$, write $A=F\cap Q$ with $F\in\boldsymbol{\Sigma}^0_2(Y_0)$
-and $Q\in\boldsymbol{\Pi}^0_2(Y_0)$. The sets $F\cap U$ and
+For $D(\boldsymbol\Pi^0_2)$, write $A=F\cap Q$ with $F\in\boldsymbol\Sigma^0_2(Y_0)$
+and $Q\in\boldsymbol\Pi^0_2(Y_0)$. The sets $F\cap U$ and
 $(F\cap U)\setminus A=F\cap U\cap(Y_0\setminus Q)$ are
 $\sigma$-compact. Their continuous images are $\sigma$-compact,
 and injectivity gives
 
 $$
-P(A)=P(F\cap U)\setminus P\bigl((F\cap U)\setminus A\bigr).
+ P(A)=P(F\cap U)\setminus P\bigl((F\cap U)\setminus A\bigr).
 $$
 
-This is the intersection of a $\boldsymbol{\Sigma}^0_2$ set and a $\boldsymbol{\Pi}^0_2$ set.
+This is the intersection of a $\boldsymbol\Sigma^0_2$ set and a $\boldsymbol\Pi^0_2$ set.
 We have therefore transferred every required upper bound.
 All exact lower bounds, including exclusion of the dual difference
 class, transfer by the continuous-preimage identity
 $A=P^{-1}(P(A))$.
 
-Finally, $c_0(\mathbb{N} ;Z)$ is separable and infinite-dimensional for every
+Finally, $c_0(\mathbb N;Z)$ is separable and infinite-dimensional for every
 nontrivial separable Banach space $Z$. For this target one can also
 use the explicit compact injection
 
 $$
-P(y)=\bigl(2^{-n}h_n(y)z_0\bigr)_{n\ge1},
+ P(y)=\bigl(2^{-n}h_n(y)z_0\bigr)_{n\ge1},
 $$
 
-where $\left\lVert z_0\right\rVert =1$ and $(h_n)\subseteq B_{Y_0^*}$ is a countable
-norming family. This formula suffices for existence in $c_0(\mathbb{N} ;Z)$;
+where $\left\lVert z_0\right\rVert=1$ and $(h_n)\subseteq B_{Y_0^*}$ is a countable
+norming family. This formula suffices for existence in $c_0(\mathbb N;Z)$;
 the preceding general construction additionally gives density.
 :::
-
-{prf:ref}`lem-cc-limit-gauge`, {prf:ref}`lem-cc-limit-ball`,
-and {prf:ref}`lem-cc-limit-small` supply the successor-gauge, closed-ball,
-and small-vector arguments used in the construction.
-The $\ell_1$ assembly and a single scalar equation produce the
-relative difference class, with all required properties proved above.
 
 The domain $X_\lambda$ contains a closed copy of $\ell_1$.
 Indeed, the closed linear span of $(\iota_nu_n)$ in $E$ is an isometric copy of
@@ -1406,38 +1496,42 @@ $X_\lambda^{**}$ are nonseparable.
 (Question 2.11, p. 47 of {cite}`BDP2000`) with a Banach domain and a compact
 operator: at a positive limit
 $\lambda$, its multiplicative index $\lambda+1$ corresponds to
-$\boldsymbol{\Pi}^0_{\lambda+1}$ under the historical convention recorded in
-[](#sec-cc-classical-inputs). The question itself permits
+$\boldsymbol\Pi^0_{\lambda+1}$ under the historical convention recorded in
+Subsection [](#sec-cc-classical-inputs). The question itself permits
 a Fréchet domain; {prf:ref}`thm-cc-complexity-frechetable`
 already answers it in that generality. The present construction
 provides a Banach domain and a compact operator.
-The candidate additive and difference spaces discussed in [](#sec-cc-banach-limit) are subject to the limit-stage obstruction proved there. The multiplicative spaces satisfy the stage identities of {prf:ref}`thm-cc-printed-solecki-stages`.
-{prf:ref}`cor-cc-banach-fixed-target` restores the existence assertion
-for subspaces of $c_0(\mathbb{N} ;Z)$, with $Z$ any nontrivial separable
-Banach space, through a separate transfer argument.
+The realisations in $c_0(\mathbb N;Z)$, for every nontrivial separable Banach
+space $Z$, are obtained from {prf:ref}`cor-cc-banach-fixed-target`.
 The remaining questions of {cite}`BDP2000` on the Borel and topological
 classification of operator images are treated in {cite}`LupiniOperatorImages2026`.
 
+(sec-cc-final-proofs)=
 ### Completion of the classification theorems
 
 We finish by combining the upper restrictions with the realisation
 theorems to prove the four classifications stated in the Introduction.
 
 :::{prf:proof}
+
 *Proof of {prf:ref}`thm-cc-classification`.* Translate between indices and their exact pointclasses using
 [the table of fractional indices](#tab-fractional-classes).
-For a nonopen Polish subgroup, {prf:ref}`thm-cc-complexity`
-gives precisely the possible classes listed in
-{prf:ref}`thm-cc-classification`. The abelian constructions of
-{prf:ref}`thm-cc-complexityp`, with a countable discrete abelian
-base replaced first by its countable power, realise the stated
-sublist in $\mathbb Z^{\mathbb N}$. Closed nonopen subgroups give
-the first closed level. {prf:ref}`thm-cc-additive-ranges` supplies
-every additional successor additive class in a Hilbert target.
-This proves both directions of {prf:ref}`thm-cc-classification`.
+For a nonopen Polish subgroup, {prf:ref}`thm-cc-complexity`,
+together with the discussion following it when $\rho-1$ is a
+successor, gives Items (1) and (2) of
+{prf:ref}`thm-cc-classification`. By these items the complexity
+class of a nonopen Polish subgroup determines its Solecki rank, so for
+the converse it suffices to realise each class. The abelian
+constructions of {prf:ref}`thm-cc-complexityp`, with a countable
+discrete abelian base replaced first by its countable power, realise
+every index in $\mathcal I_{\mathbb Z}$ in $\mathbb Z^{\mathbb N}$.
+Closed nonopen subgroups give the first closed level.
+{prf:ref}`thm-cc-additive-ranges` supplies every remaining successor
+additive class in a Hilbert target. This proves {prf:ref}`thm-cc-classification`.
 :::
 
 :::{prf:proof}
+
 *Proof of {prf:ref}`thm-cc-classification-nonarchimedean`.* The non-Archimedean conclusion of {prf:ref}`thm-cc-complexity`
 excludes the additional additive classes and the first difference
 class after each limit. The non-Archimedean construction in
@@ -1447,25 +1541,21 @@ realises every remaining class. This proves
 :::
 
 :::{prf:proof}
+
 *Proof of {prf:ref}`thm-cc-classification-frechet`.* A proper range of a linear map between separable Fréchet spaces
 is a nonopen Polish subgroup. Thus the general upper list
 applies. {prf:ref}`thm-cc-complexity-frechetable` realises
-the original sublist by linear maps; {prf:ref}`thm-cc-additive-ranges`
+every index in $\mathcal I_{\mathbb Z}$ by linear maps; {prf:ref}`thm-cc-additive-ranges`
 realises every additional class by maps between separable Banach
 spaces, hence also between separable Fréchet spaces.
 This proves {prf:ref}`thm-cc-classification-frechet`.
 :::
 
 :::{prf:proof}
-*Proof of {prf:ref}`thm-cc-classification-banach` and {prf:ref}`thm-cc-complexity-banachable`.* For a Banach subspace, the general upper list applies, and the
-limit-rank argument of {prf:ref}`prop-cc-banachable-limit`
-excludes exact multiplicative complexity at a positive limit.
-More explicitly, if the subspace is
-$\boldsymbol\Pi^0_\lambda$ at a positive limit, minimality in
-{prf:ref}`thm-cc-characterize-solecki` gives
-$H=s_\lambda^H(V)$, and the proposition lowers the rank below
-$\lambda$. The same minimality theorem supplies a multiplicative
-bound below $\lambda$, excluding that exact class.
+
+*Proof of {prf:ref}`thm-cc-classification-banach` and {prf:ref}`thm-cc-complexity-banachable`.* For a Banach subspace, the general upper list applies, and
+{prf:ref}`cor-cc-banachable-limit-collapse` excludes the exact
+classes $\boldsymbol\Pi^0_\lambda$ at positive limits $\lambda$.
 The classes left are precisely the Banach list.
 {prf:ref}`cor-cc-banach-realizations` realises every one by a
 compact injective operator between separable Banach spaces.
@@ -1478,6 +1568,7 @@ and {prf:ref}`thm-cc-complexity-banachable`.
 :::
 
 :::{prf:proof}
+
 *Proof of {prf:ref}`thm-cc-complexity-banachable`.* This is proved together with {prf:ref}`thm-cc-classification-banach`
 in the preceding proof.
 :::

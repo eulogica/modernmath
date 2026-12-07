@@ -60,7 +60,7 @@ $$
 $$
 
 (Definition 3.2 of {cite}`LupiniGroupoidLength2026`). The shift by one places it on the
-same scale as $\ell^1(G;\mathbb{R})$ ({prf:ref}`prop-la-gcl-first-solecki`).
+same scale as $\ell^1(G;\mathbb{R})$ (compare {prf:ref}`prop-la-gcl-first-solecki`).
 :::
 
 :::{prf:proposition} LogicArtificialis {cite}`LupiniGroupoidLength2026`
@@ -234,7 +234,7 @@ $$
 (0,\tfrac12),\qquad(1,\tfrac12+\varepsilon),\qquad(\tfrac32,\tfrac32-\varepsilon).
 $$
 
-The first is realized ({prf:ref}`ex-la-gcl-rotation`); the second and the third
+The first is realized (see also {prf:ref}`ex-la-gcl-rotation`); the second and the third
 are excluded when the source map is open, so that for groupoids with open source
 map $\rho>0$ implies $\rho=\tau$, and $\rho=0$ implies $\tau\in\{0,\tfrac12\}$.
 Neither $\rho$ nor $\tau$ is a nonzero limit ordinal
