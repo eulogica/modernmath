@@ -3,7 +3,10 @@
 
 This section continues [](#sec-proofs-polish-subgroups). It
 reproduces Section 9 of the manuscript {cite}`LupiniPolishSubgroups2026`, in
-its version of 24 November 2026, with the conventions described there.
+its version of 24 November 2026, with the conventions described there. As the
+encyclopaedia requires every result to be proved, the arguments for
+{prf:ref}`thm-cc-main` and {prf:ref}`thm-cc-nonarch-cli-realization`, which the
+manuscript gives in its text, are set out as their proofs.
 
 (sec-cc-existence)=
 ## Polish subgroups in each complexity class
@@ -612,7 +615,8 @@ The realisations with $n=0$, the difference examples, and the
 multiplicative examples cover the entire original sublist in
 {prf:ref}`thm-cc-classification`.
 
-To prove {prf:ref}`thm-cc-main` for an arbitrary nontrivial
+:::{prf:proof}
+*Proof of {prf:ref}`thm-cc-main`.* To prove {prf:ref}`thm-cc-main` for an arbitrary nontrivial
 Polish group $K$, choose $g\ne1_K$ and let
 $A=\overline{\langle g\rangle}^{\,K}$. This is a nontrivial closed
 abelian Polish group. Every abelian Polish group admits a compatible
@@ -623,6 +627,7 @@ $(K^{\mathbb N})^{\mathbb N}\cong K^{\mathbb N}$.
 All required upper bounds extend from a closed subspace, and all
 lower bounds persist by restriction. The constructed complete
 invariant metric also proves the CLI assertion.
+:::
 
 The use of an abelian base is needed for the bounded-variation
 subgroup. The following example explains why it cannot simply be
@@ -825,6 +830,9 @@ non-Archimedean cases of {prf:ref}`thm-cc-complexity`
 give Items (2)–(3). At a positive limit, the preceding stage
 identity and properness give exact rank $\lambda$ and class
 $\boldsymbol\Pi^0_\lambda$, proving Item (1).
-This also proves {prf:ref}`thm-cc-nonarch-cli-realization`, since
+:::
+
+:::{prf:proof}
+*Proof of {prf:ref}`thm-cc-nonarch-cli-realization`.* {prf:ref}`thm-cc-complexitynap` proves {prf:ref}`thm-cc-nonarch-cli-realization`, since
 a countable power of $H$ is isomorphic to $G^{\mathbb N}$.
 :::

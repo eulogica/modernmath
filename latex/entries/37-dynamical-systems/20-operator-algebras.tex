@@ -31,6 +31,11 @@ unitisation $D^+$.
 \end{enumerate}
 \end{theorem}
 
+\begin{proof}
+\uses{thm:cu-main}
+This is Theorem~\ref{thm:cu-main}.
+\end{proof}
+
 The proof is in Section~\ref{sec:proofs-cuntz}.
 
 \begin{remark}\label{rem:lupini-cuntz}
@@ -77,6 +82,24 @@ Part~(3) is proved in \cite{LupiniCuntz2026}, except for the amenability
 criterion, which is proved in \cite{LupiniStable2026}.
 \end{theorem}
 
+\begin{proof}
+\uses{thm:st-kk, cor:st-closed-preimages, thm:cu-stable-general, prop:cu-finite-k, cor:st-amenability-k-groups, prop:ea-normal}
+Part~(1) is Theorem~\ref{thm:st-kk}; whirly amenability of $N_A$ implies its
+extreme amenability. Part~(2) is Corollary~\ref{cor:st-closed-preimages} with
+$L=Q_A$. For part~(3), the quotient in~(2) is the group $Q_B$ of
+Theorem~\ref{thm:cu-stable-general}, and Proposition~\ref{prop:cu-finite-k}
+shows that it is countable and discrete, finite exactly when both free ranks
+are at most one, and gives the order of the finite group and the
+nonmetrizability in the other case. When $Q_B$ is finite,
+$M(\mathrm{Aut}(A))$ is the translation flow of $Q_B$, by
+Theorem~\ref{thm:cu-stable-general} and Proposition~\ref{prop:ea-normal}.
+Finally, $\mathrm{Aut}(A)$ is amenable if and only if
+$\mathrm{Aut}(K_0(A))$ and $\mathrm{Aut}(K_1(A))$ are, by
+Corollary~\ref{cor:st-amenability-k-groups}; for finitely generated groups
+this means that both free ranks are at most one, as recorded in
+Section~\ref{sec:st-computations}.
+\end{proof}
+
 The proof is in Section~\ref{sec:proofs-stable-kirchberg}.
 
 \begin{example}\label{ex:lupini-stable-cuntz}
@@ -91,6 +114,15 @@ two-point group $\{1,-1\}$ \cite{LupiniCuntz2026}. In particular, the
 automorphism groups of $\mathcal{O}_2\otimes\mathcal{K}$ and
 $\mathcal{O}_3\otimes\mathcal{K}$ are extremely amenable.
 \end{example}
+
+\begin{proof}
+\uses{cor:cu-k1zero, cor:cu-cuntz-stable}
+By Corollary~\ref{cor:cu-k1zero} the quotient is $\mathrm{Aut}(K_0(A))$ when
+$K_1(A)=0$, and Corollary~\ref{cor:cu-cuntz-stable} computes the universal
+minimal flows: $(\mathbb{Z}/(n-1))^\times$ for $2\leq n<\infty$, and
+$\{1,-1\}$ for $\mathcal{O}_\infty\otimes\mathcal{K}$. For $n=2$ and $n=3$ the
+group $(\mathbb{Z}/(n-1))^\times$ is trivial.
+\end{proof}
 
 The proof is in Section~\ref{sec:proofs-cuntz}.
 
@@ -110,6 +142,18 @@ with the actions induced by permutations of the summands and by
 homeomorphisms of $X$.
 \end{theorem}
 
+\begin{proof}
+\uses{prop:st-direct-sum, prop:st-field, prop:ea-normal, thm:glasner-weiss, thm:gw-cantor}
+By Proposition~\ref{prop:st-direct-sum},
+$M(\mathrm{Aut}(c_0(I,B)))\cong M(\mathrm{Sym}(I))$. For finite $I$ this is
+$\mathrm{Sym}(I)$, as for every compact group
+(Proposition~\ref{prop:ea-normal}), and for $I=\mathbb{N}$ it is
+$\mathrm{LO}(\mathbb{N})$ by Theorem~\ref{thm:glasner-weiss}. By
+Proposition~\ref{prop:st-field},
+$M(\mathrm{Aut}(C(X)\otimes B))\cong M(\mathrm{Homeo}(X))$, which is $\Phi(X)$
+for the Cantor set $X$ by Theorem~\ref{thm:gw-cantor}.
+\end{proof}
+
 The proof is in Section~\ref{sec:proofs-stable-kirchberg}.
 
 \begin{theorem}[Lupini \cite{LupiniStable2026}]\label{thm:lupini-stable-norm}
@@ -124,6 +168,13 @@ with $K_1(C)$ discrete, and $U(B^+)$ acting through the scalar character of
 $B^+$ and the $K_1$-class. For $C=\mathcal{O}_n$, where $K_1=0$, this gives
 $M(U((\mathcal{O}_n\otimes\mathcal{K})^+))\cong\mathbb{T}$ for every $n$.
 \end{theorem}
+
+\begin{proof}
+\uses{thm:st-nuclear-norm}
+The first two assertions are Theorem~\ref{thm:st-nuclear-norm}. For
+$C=\mathcal{O}_n$ one has $K_1(\mathcal{O}_n)=0$ \cite{Cuntz1981}, so the
+second factor is a point.
+\end{proof}
 
 The proof is in Section~\ref{sec:proofs-stable-kirchberg}.
 
@@ -142,6 +193,11 @@ and $K_1(A)=0$, then $Q^0_A$ is the group of automorphisms of $K_0(A)$
 fixing the class of the unit, with the topology of pointwise convergence.
 \end{theorem}
 
+\begin{proof}
+\uses{thm:un-main-kirchberg}
+This is part of Theorem~\ref{thm:un-main-kirchberg}.
+\end{proof}
+
 The proof is in Section~\ref{sec:proofs-unital-kirchberg-af}.
 
 \begin{theorem}[Lupini \cite{LupiniUnital2026}]\label{thm:lupini-af}
@@ -158,6 +214,18 @@ on representations cannot be dropped: for the matrix algebra $M_d(\mathbb{C})$
 with $d\geq2$ the group $\Gamma_A$ is trivial, while $\mathrm{Aut}(A)$ is the
 nontrivial compact group $PU(d)$.
 \end{theorem}
+
+\begin{proof}
+\uses{thm:un-main-af, prop:un-finite-simple-sum}
+The first assertions, including the case of infinite-dimensional simple
+separable unital AF algebras, are Theorem~\ref{thm:un-main-af}. Let
+$A=M_d(\mathbb{C})$ with $d\geq2$. Its scaled dimension group is
+$(\mathbb{Z},\mathbb{Z}_{\geq0},d)$, whose only automorphism is the identity,
+so $\Gamma_A$ is trivial. Every automorphism of $M_d(\mathbb{C})$ is inner, so
+$\mathrm{Aut}(A)=PU(d)$, and Proposition~\ref{prop:un-finite-simple-sum}, with
+a single summand, gives $M(\mathrm{Aut}(A))\cong PU(d)$, which is not a
+point.
+\end{proof}
 
 The proof is in Section~\ref{sec:proofs-unital-kirchberg-af}.
 

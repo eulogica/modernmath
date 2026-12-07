@@ -53,6 +53,10 @@ pointwise multiplication and the topology of pointwise convergence. Then
 $M(C_p(X,K))\cong K^X$, with $C_p(X,K)$ acting by left translation.
 :::
 
+:::{prf:proof}
+This is the first assertion of {prf:ref}`thm-pw-cp-umf`.
+:::
+
 The proof is in [](#sec-proofs-maps-transformations).
 
 :::{prf:remark}
@@ -95,6 +99,10 @@ $\mathrm{Aut}^*(Y,\mu)$ is the group of nonsingular automorphisms, and
 $\mathrm{LO}(A_\mu)$ is the space of linear orders on $A_\mu$.
 :::
 
+:::{prf:proof}
+This is {prf:ref}`thm-pw-measure-aut-umf`.
+:::
+
 The proof is in [](#sec-proofs-maps-transformations).
 
 :::{prf:remark}
@@ -134,6 +142,10 @@ In particular, the isometry group is extremely amenable when $\mu$ has no
 atoms.
 :::
 
+:::{prf:proof}
+This is {prf:ref}`thm-pw-lp-isometry-umf`.
+:::
+
 The proof is in [](#sec-proofs-maps-transformations).
 
 :::{prf:remark}
@@ -159,6 +171,10 @@ $$
 
 with the skew action
 $((f_a)_a,\sigma)\cdot((x_a)_a,<)=((f_a x_{\sigma^{-1}(a)})_a,\sigma\cdot{<})$.
+:::
+
+:::{prf:proof}
+This is {prf:ref}`thm-pw-metrizable-fibre-wreath-umf`.
 :::
 
 The proof is in [](#sec-proofs-maps-transformations).
@@ -201,6 +217,11 @@ $u\in U(A)$ acts through the coordinates $\pi(u)$. In particular, $U(A)$ is
 extremely amenable in this topology when $A$ has no finite-dimensional
 irreducible representations, and $M(U(C(X)))\cong\mathbb{T}^X$ for every
 compact metrizable space $X$.
+:::
+
+:::{prf:proof}
+The formula and the extreme amenability are {prf:ref}`thm-pw-nuclear-weak-umf`;
+the formula for $U(C(X))$ is part (1) of {prf:ref}`cor-pw-nuclear-weak-examples`.
 :::
 
 The proof is in [](#sec-proofs-maps-transformations).

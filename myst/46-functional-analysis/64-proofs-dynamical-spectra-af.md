@@ -8,8 +8,7 @@ spelling: its sections appear as subsections, its macros are expanded and its
 labels renamed, and *preliminary* replaces the preprint's FDI. Of its
 introduction only the notation and the statements of the main
 results are kept, in the first subsection; its table of the versions of the
-companion preprints is left out, since the bibliography records them. The last
-subsection derives the statements of [](#sec-dynamical-spectra-af) from those of the preprint.
+companion preprints is left out, since the bibliography records them. Each result of [](#sec-dynamical-spectra-af) is proved under its statement there, from those of the preprint; the last subsection matches the notation of the two.
 
 (sec-afs-notation-and-main-results)=
 ## Notation and main results
@@ -85,7 +84,7 @@ $\ell(A,D)$ takes such a value
 
 :::{prf:proof}
 
-This is {prf:ref}`thm-dlc-absolute-successor-exclusion`, proved in
+This is {prf:ref}`thm-dlc-absolute-successor-exclusion` and {prf:ref}`cor-dlc-cartan-successor-exclusion`, proved in
 [](#sec-proofs-dynamical-length-cartan-pairs).
 :::
 
@@ -5453,7 +5452,7 @@ for the diagonal classes also follow from {prf:ref}`rem-afs-residual`.
 :::
 
 (sec-afs-encyclopaedia-proofs)=
-## Proofs of statements in [](#sec-dynamical-spectra-af)
+## The notation of [](#sec-dynamical-spectra-af)
 
 In the notation of this section, $d(A)=\ell_{\operatorname{aut}}(A)$ and
 $q(A)=\ell_{\operatorname{Aut}}(A)$, by {eq}`eq-afs-ddef`, {eq}`eq-afs-qdef` and
@@ -5464,62 +5463,3 @@ condition in the sense of [](#sec-afs-structural-realizations) is a Fell
 algebra ({prf:ref}`def-fell-algebra`), and standard AF pairs are those of
 {prf:ref}`def-standard-af-diagonal`.
 
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-la-afs-rigidity`.* This is {prf:ref}`cor-afs-rigidity`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-la-afs-realizations`.* This is {prf:ref}`thm-afs-realizations`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-la-afs-spectrum`.* This is {prf:ref}`thm-afs-spectrum`: items (1)–(3) are its items (i)–(iii),
-and item (4) collects {eq}`eq-afs-specabs`–{eq}`eq-afs-speccart`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`prop-la-afs-low-exclusion`.* This is {prf:ref}`prop-afs-lowexclude`; the reflection crossed product of
-the interval realises $\mathbf T$ by {prf:ref}`thm-la-dlc-small-values`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-la-afs-transfer`.* {prf:ref}`prop-afs-universalaf` gives a $2$-subhomogeneous AF algebra with
-a standard AF diagonal and the asserted lengths, and
-{prf:ref}`cor-afs-universal-fell-structure` gives one that is moreover a
-Fell algebra. The equality of spectra is
-{prf:ref}`cor-afs-absolutespectrumuniversal`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-la-afs-general-spectrum`.* This is {prf:ref}`thm-afs-generalspectrum`; the C*-diagonal pairs are the
-Kumjian pairs of {eq}`eq-afs-specallkumjian`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-la-afs-structural`.* This is {prf:ref}`thm-afs-structural-spectra`; liminal and liminary are
-synonyms.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`cor-la-afs-structural-subclasses`.* This is {prf:ref}`cor-afs-resolved-structural`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-la-afs-corridor`.* This is {prf:ref}`thm-afs-corridorintro`, for the wedge of
-[](#sec-afs-corridor); its phantom length is computed in
-{prf:ref}`prop-afs-wedgestage`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`prop-la-afs-cantor`.* This is {prf:ref}`cor-afs-lr-cor-cantor`.
-:::

@@ -6,11 +6,18 @@ name: Build and deploy ModernMath
 #   /proof-tree/       the interactive proof tree of the whole encyclopaedia
 #   /msc/              the tree of ModernMath (MSC2020) and its cross-reference graph;
 #                      a page for every class at /msc/<code>/
+#   /depgraph/         the dependency graph of each area at /depgraph/<area>/, with the
+#                      Obsidian vaults of tools/obsidian/make_vaults.py to download
+#   /atlas/            every statement on one map, by how much of what it rests on
+#                      remains to be formalised (latex/tools/atlas.py), and its data
 #   /<part>/latex/...  pages forwarding the addresses of the former wikis
 # The Sphinx build of the MyST files is still run as a check but not published.
 
+# Pushes to main build and deploy; pull requests build (and upload the site as an
+# artifact) without deploying; any branch can be built by hand (workflow_dispatch).
 on:
   push:
+    branches: [main]
   pull_request:
   workflow_dispatch:
 
@@ -19,9 +26,13 @@ permissions:
   pages: write
   id-token: write
 
+# Builds are grouped by branch: a newer push to a pull request cancels its older
+# build, and builds of different branches never cancel each other. Builds of main are
+# never cancelled, and the deploy job has a single group of its own, so deployments
+# run one at a time and in order.
 concurrency:
-  group: pages
-  cancel-in-progress: false
+  group: build-${{ github.ref }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
 
 jobs:
   build:
@@ -54,6 +65,9 @@ jobs:
       - name: Count the flags of the results (certified, published, preprint)
         run: python3 latex/tools/status.py
 
+      - name: Report how far the entries are from roadmaps for Tau Ceti (AGENTS.md rule 7; never fails)
+        run: python3 latex/tools/roadmap_ready.py || true
+
       - name: Check the MSC2020 data of the tree of ModernMath
         run: python3 msc/tools/msc.py check
 
@@ -67,6 +81,7 @@ jobs:
           npm install -g mystmd
           python3 tools/source_links.py
           python3 tools/site_map.py
+          python3 ../latex/tools/depgraph.py --myst-links
           myst build --html
           git checkout -- .
           mkdir -p "$GITHUB_WORKSPACE/_site"
@@ -81,6 +96,14 @@ jobs:
 
       - name: Write the pages of the tree of ModernMath at /msc/
         run: python3 msc/tools/pages.py _site
+
+      - name: Write the dependency graphs at /depgraph/ and the Obsidian vaults
+        run: |
+          python3 tools/obsidian/make_vaults.py "$RUNNER_TEMP/vaults"
+          python3 latex/tools/depgraph.py _site --vaults "$RUNNER_TEMP/vaults"
+
+      - name: Write the atlas at /atlas/
+        run: python3 latex/tools/atlas.py _site
 
       - name: Check that no raw TeX shows on the built site
         run: python3 latex/tools/check_site.py _site
@@ -105,6 +128,9 @@ jobs:
     needs: build
     if: github.ref == 'refs/heads/main' && !github.event.repository.private
     runs-on: ubuntu-latest
+    concurrency:
+      group: pages
+      cancel-in-progress: false
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
