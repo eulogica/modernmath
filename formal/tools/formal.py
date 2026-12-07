@@ -10,6 +10,7 @@
 Used by latex/tools/postprocess.py, latex/tools/proof_tree_page.py and
 myst/tools/site_map.py, and by the tools beside this file.
 """
+import functools
 import html
 import json
 import re
@@ -34,7 +35,9 @@ FORMALISED = {"same", "general", "definition"}
 
 
 def sources():
-    return yaml.safe_load((FORMAL / "sources.yaml").read_text())
+    """key -> the entry of sources.yaml, with its key added (formal.docs_url needs it)."""
+    raw = yaml.safe_load((FORMAL / "sources.yaml").read_text())
+    return {k: dict(v, key=k) if isinstance(v, dict) else v for k, v in raw.items()}
 
 
 def links():
@@ -86,7 +89,22 @@ def thousand_plus():
 
 
 def docs_url(src, decl):
-    return src["docs"].format(decl=decl)
+    """The documentation page of a declaration. A pattern with {path} (the declaration's
+    file without `.lean`, for documentation found by module, such as PaperLib's) reads
+    the file from formal/data/; before tools/locate.py has located the declaration it
+    gives the documentation's index."""
+    pattern = src["docs"]
+    if "{path}" not in pattern:
+        return pattern.format(decl=decl)
+    info = _located().get(src.get("key"), {}).get("declarations", {}).get(decl, {})
+    if "file" not in info:
+        return pattern.split("{path}")[0] + "index.html"
+    return pattern.format(decl=decl, path=info["file"].removesuffix(".lean"))
+
+
+@functools.lru_cache(maxsize=None)
+def _located():
+    return data()
 
 
 def source_url(src, info):
