@@ -78,7 +78,7 @@ is relatively convex \cite[Problem~2.16]{ClayRolfsen2016}.
 \begin{proof}
 Choose a well-order $\prec$ of $X$ beginning with the given point $x_0$, and
 for $f\neq g$ compare $f(x)$ and $g(x)$ at the $\prec$-least point $x$ where
-they differ, as in Example~\ref{ex:homeo-line}. This is a left order in which
+they differ (compare Example~\ref{ex:homeo-line}). This is a left order in which
 the stabiliser of $x_0$ is convex \cite[Problem~2.16]{ClayRolfsen2016}.
 \end{proof}
 
@@ -89,6 +89,7 @@ relatively convex \cite[Proposition~2.18]{ClayRolfsen2016}.
 \end{proposition}
 
 \begin{proof}
+\uses{prop:convex-cosets}
 If $C_i$ is convex for a left order $<_i$, order each $G/C_i$ invariantly by
 Proposition~\ref{prop:convex-cosets}, and $\prod_iG/C_i$ lexicographically
 along a well-order of the index set. Adding a copy of $G$ above this product,

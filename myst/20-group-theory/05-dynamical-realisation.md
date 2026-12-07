@@ -86,7 +86,7 @@ is relatively convex (Problem 2.16 of {cite}`ClayRolfsen2016`).
 :::{prf:proof}
 Choose a well-order $\prec$ of $X$ beginning with the given point $x_0$, and
 for $f\neq g$ compare $f(x)$ and $g(x)$ at the $\prec$-least point $x$ where
-they differ, as in {prf:ref}`ex-homeo-line`. This is a left order in which
+they differ (compare {prf:ref}`ex-homeo-line`). This is a left order in which
 the stabiliser of $x_0$ is convex (Problem 2.16 of {cite}`ClayRolfsen2016`).
 :::
 
