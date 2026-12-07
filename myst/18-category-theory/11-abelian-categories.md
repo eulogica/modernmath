@@ -72,7 +72,7 @@ monomorphism is a kernel and every epimorphism is a cokernel
 (Definition 1.4.1, Theorems 1.5.5 and 1.6.4 of {cite}`Borceux1994Vol2`; Definition E.5.1 of {cite}`Riehl2016`). In quasi-abelian terms
 ([](#sec-quasi-abelian-categories)), an abelian category is a
 quasi-abelian category in which every morphism is strict
-({prf:ref}`rem-abelian-quasi-abelian`).
+(compare {prf:ref}`rem-abelian-quasi-abelian`).
 :::
 
 :::{prf:theorem}

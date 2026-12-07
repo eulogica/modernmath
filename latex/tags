@@ -3861,3 +3861,7 @@ H300 thm:upper-multiplicity
 900B sec:cc-consequences
 900C lem:cc-limit-sr-compact
 900D sec:cc-final-proofs
+D001 prop:skeleton-category
+D002 prop:category-of-elements
+D003 prop:direct-inverse-image
+D004 prop:geometric-morphisms

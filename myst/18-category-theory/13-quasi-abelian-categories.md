@@ -22,7 +22,7 @@ An additive category $\mathcal{A}$ is *quasi-abelian* if every morphism
 has a kernel and a cokernel, the class of kernels is stable under push-out
 along arbitrary morphisms, and the class of cokernels is stable under
 pull-back along arbitrary morphisms (Definition 4.1 of {cite}`Buhler2010`; Section 2.2 of {cite}`Lupini2024Heart`); Schneiders states the axioms in terms of
-strict monomorphisms and strict epimorphisms ({prf:ref}`def-strict-morphism`)
+strict monomorphisms and strict epimorphisms (see also {prf:ref}`def-strict-morphism`)
 (Definition 1.1.3 of {cite}`Schneiders1999`), and Rump calls such categories almost
 abelian (Section 2.2 of {cite}`Lupini2024Heart`). The opposite of a quasi-abelian
 category is quasi-abelian (Remark 4.2 of {cite}`Buhler2010`). A
