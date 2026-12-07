@@ -42,18 +42,40 @@ manuscripts. The flag is shown next to each statement, on its tag page, in the
 proof trees and in the maps; [the flags of the results](https://modernmath.com/latex/status.html)
 explains how they are read off the sources and counts them area by area.
 
-The [interactive proof tree](https://modernmath.com/proof-tree/) draws every
-statement with what it rests on, together with the results of other works
-that it cites with a precise locator; selecting a result shows its statement,
-its proof and its proof tree. The
-[proof trees of the main results](https://modernmath.com/proof-tree/main/),
-the theorems that no other statement uses, are collected on one page. The
-[dependency graph of each area](https://modernmath.com/depgraph/) draws its
-statements in layers, each above what it rests on, with the links implied by
-others removed: one view shows the entries of the area, one an entry, and one
-the statements that a statement rests on or that rest on it. Each entry shows
-its own graph, folded under its title, and each statement links to its place
-in the graph. The [atlas](https://modernmath.com/atlas/) draws every statement
+The lists of what each statement uses make up one directed graph, the
+*dependency graph* of ModernMath: an arrow runs from one statement to another
+when the second, in its statement or in its proof, uses the first. No
+statement rests on itself, even through other statements, so the graph has no
+cycles and is drawn in layers, each statement above what it rests on; the
+drawings leave out the arrows implied by others. The *proof tree* of a
+statement is the part of this graph that lies below it: the statement and
+everything it rests on, directly or through other statements, in whatever area,
+together with the results of other works that these statements and their
+proofs cite with a precise locator. Around a statement, the dependency graph
+shows both what it rests on and what rests on it; the proof tree shows only what
+lies below the statement, but all of it, across the areas and out to the works
+cited. A proof tree need not be a tree: a statement reached along two paths is
+drawn once, and the two branches meet there.
+
+The [dependency graph of each area](https://modernmath.com/depgraph/) has
+three views: the entries of the area, one entry, and one statement with what it
+rests on, what rests on it, or both, to a chosen depth. It tells the uses in a
+statement apart from the uses in its proof, and groups by area what the area
+takes from other areas; opened at a statement and followed down to every depth,
+it shows the part of the statement's proof tree that is reached without leaving
+the area. Each entry shows its own graph, folded under its title, and each
+statement links to its place in the graph of its area. The
+[interactive proof tree](https://modernmath.com/proof-tree/) draws the
+dependency graph of the whole encyclopaedia, with the results of other works
+that its statements cite with a precise locator, and with the main results, the
+theorems that no other statement uses, at the top; selecting a statement shows
+it with its proof and marks what it rests on and what rests on it, and “Show
+what it rests on” keeps only its proof tree. The tag page of a statement draws
+its proof tree when it is small enough to be read there, and the
+[proof trees of the main results](https://modernmath.com/proof-tree/main/) are
+collected on one page.
+
+The [atlas](https://modernmath.com/atlas/) draws every statement
 on one map, each area in a sector of its own: what is formalised lies at the
 centre, and everything else farther out the more of what it rests on remains
 to be formalised. Each entry, each statement and each class of MSC2020 that

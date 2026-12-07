@@ -298,6 +298,12 @@ read from the <code>uses</code> lists of the LaTeX sources and rebuilt on every 
 implied by other links are removed, and a statement's own dependencies are told apart from
 those of its proof.{vault} The <a href="../atlas/">atlas</a> draws the statements of every
 area on one map.</p>
+<p>Around a statement, the graph of its area shows both what it rests on and what rests on it,
+within the area. The proof tree of a statement looks only down, but goes all the way: it is the
+part of the dependency graph that lies below the statement, followed into every area, with the
+results of other works that it and what it rests on cite with a precise locator. Each statement
+links to its proof tree; the <a href="../proof-tree/">interactive proof tree</a> draws the
+dependency graph of the whole encyclopaedia, with these cited results.</p>
 <table><tr><th>Area</th><th>Entries</th><th>Statements</th><th>Links</th><th>After reduction</th><th>Obsidian vault</th></tr>
 {rows}
 </table>

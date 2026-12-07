@@ -333,7 +333,7 @@ const N=new Map(D.nodes.map(n=>[n.id,n]));
 const S={def:false,aside:false,ext:true,all:false,focus:null,sel:null,k:1,x:0,y:0};
 const nRes=D.nodes.filter(n=>n.fam==='result').length,nDef=D.nodes.filter(n=>n.fam==='definition').length,nExt=D.nodes.filter(n=>n.fam==='external').length;
 $('#ttl').textContent=D.title;
-$('#sub').textContent='Every statement of the encyclopaedia and what it rests on. An arrow runs from an item to each statement whose statement or proof uses it, as declared in the LaTeX sources; cited results are results of other works that the statements and proofs cite with a precise locator. Main results, the theorems nothing else uses, sit at the top. The page is rebuilt at every update.';
+$('#sub').textContent='The dependency graph of the whole encyclopaedia: every statement and what it rests on, with the cited results, results of other works that the statements and proofs cite with a precise locator. An arrow runs from an item to each statement whose statement or proof uses it, as declared in the LaTeX sources. Main results, the theorems nothing else uses, sit at the top. The proof tree of a statement is the part of the graph that lies below it: select the statement and choose “Show what it rests on”. The page is rebuilt at every update.';
 const mains=D.nodes.filter(n=>n.main);
 $('#counts').innerHTML=[[mains.length,'main results'],[nRes,'results'],[nDef,'definitions'],[nExt,'cited results'],[D.edges.length,'dependencies']].map(([v,l])=>`<div><b>${v}</b>${l}</div>`).join('');
 const users={},deps={};for(const e of D.edges){(users[e.s]??=[]).push(e);(deps[e.t]??=[]).push(e)}
@@ -424,7 +424,7 @@ function chipGroups(es,key,cls,stLabel,prLabel){if(!es.length)return'<div class=
 function panel(){
   const n=S.sel&&N.get(S.sel),el=$('#panel');
   if(!n){const m=mains.map(x=>chip(x.id,'')).join('')||'<span class="none">none</span>';
-    el.innerHTML=`<h2>Reading the map</h2><p class="empty">Main results sit at the top, the statements they rest on below them. <b>Select a box</b> to read the statement: what it rests on turns blue, what uses it turns red. <b>Double-click</b> a box, or choose "Show what it rests on", to keep only its proof tree. Definitions and remarks are hidden until you tick them above.</p><h3>Main results</h3><div class="chips">${m}</div><p class="links"><a href="main/">Their proof trees, one by one</a></p>`;return}
+    el.innerHTML=`<h2>Reading the map</h2><p class="empty">Main results sit at the top, the statements they rest on below them. <b>Select a box</b> to read the statement: what it rests on turns blue, what uses it turns red. <b>Double-click</b> a box, or choose "Show what it rests on", to keep only its proof tree, the part of the map below it. The <a href="../depgraph/">dependency graph of each area</a> draws the same map area by area, with what rests on each statement as well. Definitions and remarks are hidden until you tick them above.</p><h3>Main results</h3><div class="chips">${m}</div><p class="links"><a href="main/">Their proof trees, one by one</a></p>`;return}
   const ds=(deps[n.id]||[]).filter(e=>N.get(e.s)),us=(users[n.id]||[]).filter(e=>N.get(e.t));
   const links=(n.links||[]).map(([t,h])=>`<a href="${esc(h)}">${esc(t)}</a>`).join('');
   el.innerHTML=`<h2>${esc(n.name)}${n.title?` <span style="font-weight:400;font-style:italic">(${esc(n.title)})</span>`:''}</h2>
@@ -460,7 +460,7 @@ q.onkeydown=ev=>{if(ev.key==='Enter'){const h=hits();if(h.length)select(h[0].id,
 function below(){
   const ext=D.nodes.filter(n=>n.fam==='external');
   $('#below').innerHTML=`<div><h3>Results of other works that the proofs rely on (${ext.length})</h3><div class="chips">${ext.map(n=>chip(n.id,'')).join('')||'<span class="none">none</span>'}</div></div>`+
-   `<div><h3>How this page is made</h3><p>Each statement lists what it uses with <code>\\uses</code> in the LaTeX sources, in its statement or in its proof. The build reads these lists, and the citations with a precise locator, at every update of the encyclopaedia. The same data give the proof tree on each <a href="../latex/">tag page</a> and the <a href="../latex/graph.html">dependency graph</a>.</p></div>`;
+   `<div><h3>How this page is made</h3><p>Each statement lists what it uses with <code>\\uses</code> in the LaTeX sources, in its statement or in its proof. The build reads these lists, and the citations with a precise locator, at every update of the encyclopaedia. The same data give the proof tree on each <a href="../latex/">tag page</a>, the <a href="../depgraph/">dependency graph of each area</a> and the <a href="../latex/graph.html">dependency graph</a> of the LaTeX version.</p></div>`;
 }
 let lastW=0;new ResizeObserver(()=>{const w=$('#map').getBoundingClientRect().width;if(LY&&Math.abs(w-lastW)>40){lastW=w;fit(true)}}).observe($('#map'));
 const h0=location.hash;draw();below();try{if(h0)history.replaceState(null,'',h0)}catch(e){}if(!fromHash())panel();
@@ -506,7 +506,7 @@ th{font-weight:600;color:var(--soft)}td.num,th.num{text-align:right;font-variant
 <nav><a href="../../">ModernMath</a><a href="../../latex/">LaTeX version</a><a href="../">Interactive proof tree</a><a href="../../latex/graph.html">Dependency graph</a></nav>
 <div class="page">
 <h1>Proof trees of the main results</h1>
-<p class="intro">The main results are the __COUNT__ theorems of the encyclopaedia that no other statement uses. Each one appears below with its statement and its proof tree: everything it rests on, directly or through other statements, as declared in its source and in the sources of its proof. An arrow means that the second item uses the first; implied arrows are left out. Dashed boxes are results of other works that these statements and proofs cite. Click a box to open its tag page. This page is rebuilt at every update of the encyclopaedia.</p>
+<p class="intro">The main results are the __COUNT__ theorems of the encyclopaedia that no other statement uses. Each one appears below with its statement and its proof tree, the part of the dependency graph of ModernMath that lies below it: everything it rests on, directly or through other statements and in whatever area, as declared in its source and in the sources of its proof. An arrow means that the second item uses the first; implied arrows are left out. Dashed boxes are results of other works that these statements and proofs cite. Click a box to open its tag page. This page is rebuilt at every update of the encyclopaedia.</p>
 <p class="legend">__LEGEND__</p>
 <div class="toc"><table><thead><tr><th>Main result</th><th>Section</th><th class="num">Results</th><th class="num">Definitions</th><th class="num">Cited</th></tr></thead><tbody>__ROWS__</tbody></table></div>
 __BLOCKS__

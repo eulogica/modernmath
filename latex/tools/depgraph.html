@@ -382,7 +382,7 @@ function side() {
   } else if (state.view === "entry") {
     const e = entry[state.entry];
     const ns = DATA.nodes.filter(n => n.entry === e.n);
-    s.innerHTML = `<h2>§${e.n} ${esc(e.title)}</h2><p class="note">${ns.length} statements. Arrows inside the entry are reduced; grey boxes group what the entry uses from other entries and areas, and the entries that use it. Click a statement to see the tree it rests on.</p>
+    s.innerHTML = `<h2>§${e.n} ${esc(e.title)}</h2><p class="note">${ns.length} statements. Arrows inside the entry are reduced; grey boxes group what the entry uses from other entries and areas, and the entries that use it. Click a statement to see what it rests on in this area.</p>
       <p><a href="${e.href}">Read the entry</a> · <a href="../../atlas/#entry=${encodeURI(e.stem)}" target="_top">in the atlas</a> · <a href="${e.src}" target="_blank" rel="noopener">source</a></p>${legend()}
       <h3>Main results</h3><ul>${ns.filter(n => n.main).map(n => `<li>${link(n.id)}</li>`).join("") || "<li class=note>none</li>"}</ul>`;
   } else {
@@ -396,6 +396,7 @@ function side() {
       <p class="note">${n.flag ? "Flag: " + FLAG[n.flag] + ". " : ""}In <button class="lk" data-entry="${n.entry}">§${n.entry} ${esc(entry[n.entry].title)}</button>.</p>
       <p><a href="${n.href}">Read it</a>${n.tag ? ` · <a href="../../latex/tag/${n.tag}.html">tag page</a>` : ""} · <a href="../../atlas/#s=${encodeURIComponent(n.id)}" target="_top">in the atlas</a> · <a href="${n.src}" target="_blank" rel="noopener">source</a></p>
       <p class="note">${$("dir").value !== "up" ? `It rests on ${nd} statement${nd === 1 ? "" : "s"} of the area` : ""}${$("dir").value === "both" ? "; " : ""}${$("dir").value !== "down" ? `${nu} statement${nu === 1 ? " rests" : "s rest"} on it` : ""}${+$("depth").value ? ` (within ${$("depth").value} step${$("depth").value === "1" ? "" : "s"})` : ""}.</p>
+      <p class="note">This graph follows what the statement rests on within the area, and groups by area what comes from other areas. Its <a href="../../proof-tree/#tree=${encodeURIComponent(n.id)}" target="_top">proof tree</a> is all that it rests on, in every area and to every depth, with the results of other works that it and what it rests on cite.</p>
       ${legend()}
       <h3>Uses in its statement</h3><ul>${st.map(u => `<li>${link(u)}</li>`).join("") || "<li class=note>nothing in this area</li>"}</ul>
       <h3>Uses in its proof</h3><ul>${pr.map(u => `<li>${link(u)}</li>`).join("") || "<li class=note>nothing in this area</li>"}</ul>
