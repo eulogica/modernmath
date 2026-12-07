@@ -77,7 +77,7 @@ within a sub-area, put the entry after the entries it relies on. If its sub-area
 has no strand yet, add one, in order. If its area has no folder yet, add the area:
 its folders, `part.tex`, an introduction in both versions (as the other areas'
 introductions: what its entries treat, the entries by sub-area, its relations to
-other areas, its conventions and the status of its entries), a line in
+other areas and its conventions), a line in
 `layout.PARTS` with the next free tag block, and its `\input` line in
 `latex/modernmath.tex` and its `toc` entry in `myst/myst.yml`, both in the order of
 MSC2020. Add the entry's line to `msc/entries.tsv`. `python3 msc/tools/msc.py
