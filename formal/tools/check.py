@@ -1,6 +1,8 @@
 """Check formal/: every link names a statement of the encyclopaedia, a known source,
 an allowed match and a check date, and every linked declaration was located at the
-pinned commit (formal/data/). Run by the build workflow.
+pinned commit (formal/data/). A declaration of PaperLib that rests on a megatheorem
+(an axiom) is never counted as formalising a statement: its link has match `statement`
+or `related`. Run by the build workflow.
 
     python3 formal/tools/check.py
 """
@@ -56,6 +58,12 @@ def main():
                     elif info.get("exported") is False:
                         problems.append(f"{where}: {d} is private to its file (module system), so "
                                         "readers cannot see it; link an exported declaration")
+                    elif info.get("megatheorem") and l["match"] not in ("statement", "related"):
+                        what = ("is a megatheorem, an unproved statement backed by an axiom"
+                                if info["megatheorem"] == "megatheorem"
+                                else "is proved from megatheorems, unproved statements backed by axioms")
+                        problems.append(f"{where}: {d} {what}; give it match statement or related "
+                                        "(formal/README.md)")
     for p in problems:
         print(p)
     if problems:
