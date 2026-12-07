@@ -3,7 +3,10 @@
 
 This section continues [](#sec-proofs-polish-subgroups). It
 reproduces Section 9 of the paper {cite}`LupiniPolishSubgroupsArXiv2026`,
-in its second arXiv version, with the conventions described there.
+in its second arXiv version, with the conventions described there. As the
+encyclopaedia requires every result to be proved, the arguments for
+{prf:ref}`thm-cc-main` and {prf:ref}`thm-cc-nonarch-cli-realization`, which the
+paper gives in its text, are set out as their proofs.
 
 (sec-cc-existence)=
 ## Polish subgroups in each complexity class
@@ -702,7 +705,9 @@ proves Item (1), also when the root is higher than $\lambda$.
 (sec-cc-relative-lower-bounds)=
 ### Realisation in an arbitrary Polish target
 
-Over an abelian base, the groups of {prf:ref}`thm-cc-complexityp`,
+:::{prf:proof}
+
+*Proof of {prf:ref}`thm-cc-main`.* Over an abelian base, the groups of {prf:ref}`thm-cc-complexityp`,
 together with $P_{<\lambda}$ and closed subgroups, realise every index
 in $\mathcal I_{\mathbb Z}$. We now remove the assumptions on the base.
 To prove {prf:ref}`thm-cc-main` for an arbitrary nontrivial
@@ -716,6 +721,7 @@ $(K^{\mathbb N})^{\mathbb N}\cong K^{\mathbb N}$.
 All required upper bounds extend from a closed subspace, and all
 lower bounds persist by restriction. The constructed complete
 invariant metric also proves the CLI assertion.
+:::
 
 :::{prf:remark} Ranks and classes
 :label: rem-cc-hjorth-ranks
@@ -963,6 +969,9 @@ non-Archimedean cases of {prf:ref}`thm-cc-complexity`
 give Items (2)–(3). At a positive limit, the preceding stage
 identity and properness give exact rank $\lambda$ and class
 $\boldsymbol\Pi^0_\lambda$, proving Item (1).
-This also proves {prf:ref}`thm-cc-nonarch-cli-realization`, since
+:::
+
+:::{prf:proof}
+*Proof of {prf:ref}`thm-cc-nonarch-cli-realization`.* {prf:ref}`thm-cc-complexitynap` proves {prf:ref}`thm-cc-nonarch-cli-realization`, since
 a countable power of $H$ is isomorphic to $G^{\mathbb N}$.
 :::

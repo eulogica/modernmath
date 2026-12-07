@@ -139,6 +139,12 @@ $\xi\geq3$ it is due to Hjorth, Kechris and Louveau
 (Propositions 5.1–5.2 of {cite}`HKL1998`).
 :::
 
+:::{prf:proof}
+The equivalence is {prf:ref}`thm-cc-polishable-complexity`(3), and its case
+$\Gamma=\boldsymbol{\Pi}^0_1$ is the assertion on closed subgroups. For
+arbitrary Borel subgroups it is {prf:ref}`prop-cc-criterion`.
+:::
+
 A $G_\delta$ Polish subgroup is closed ({prf:ref}`thm-farah-solecki`), so
 $E_H^G$ is even potentially $\boldsymbol{\Pi}^0_2$ only when $H$ is closed
 ({prf:ref}`thm-cc-polishable-complexity`(1)).
@@ -184,6 +190,10 @@ $\boldsymbol{\Pi}^0_{1+\alpha+1}$ subgroup of $G$ containing $H$
 (Theorem 5.4 of {cite}`LupiniPolishSubgroupsArXiv2026`).
 :::
 
+:::{prf:proof}
+This is {prf:ref}`thm-cc-characterize-solecki`.
+:::
+
 :::{prf:theorem} Farah–Solecki
 :label: thm-farah-solecki
 
@@ -202,6 +212,10 @@ $H\in\boldsymbol{\Sigma}^0_{1+\lambda+2}(G)$, then
 $H\in\boldsymbol{\Sigma}^0_{1+\lambda+1}(G)$. For positive limits $\lambda$
 this follows from Theorem 4.1(iii) of {cite}`HKL1998`; the case $\lambda=0$ is
 proved in Proposition 6.6 of {cite}`LupiniPolishSubgroupsArXiv2026`.
+:::
+
+:::{prf:proof}
+This is {prf:ref}`prop-cc-hkl2`.
 :::
 
 :::{prf:theorem} {cite:t}`Hjorth2006`

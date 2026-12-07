@@ -2,7 +2,10 @@
 
 This section continues Section~\ref{sec:proofs-polish-subgroups}. It
 reproduces Sections~10 and~11 and Appendix~A of the paper \cite{LupiniPolishSubgroupsArXiv2026},
-in its second arXiv version, with the conventions described there.
+in its second arXiv version, with the conventions described there. As the
+encyclopaedia requires every result to be proved, the argument for
+Theorem~\ref{thm:cc-characterize-solecki-frechet}, which the paper gives in the
+sentence before it, is set out as its proof.
 
 \subsection{Fr\'echet subspaces}\label{sec:cc-frechetable}
 
@@ -82,9 +85,7 @@ X\right) )_{n\in \omega }$ is a basis of zero neighbourhoods in $s_{1}^{Y}\left(
 remarks above again.
 \end{proof}
 
-As an immediate consequence of Lemma \ref{lem:cc-frechetable-solecki} and
-Theorem \ref{thm:cc-characterize-solecki} by induction on $\alpha <\omega
-_{1}$ we have the following.
+We have the following.
 
 \begin{theorem}\label{thm:cc-characterize-solecki-frechet}
 Suppose that $X$ is a separable
@@ -93,6 +94,13 @@ Fr\'{e}chet space, $Y$ is a Fr\'echet subspace of $X$, and $\alpha
 X\right) $ of $X$ relative to $Y$, where $X$ and $Y$ are regarded as
 additive groups, is the smallest $\boldsymbol{\Pi }_{1+\alpha +1}^{0}$ Fr\'echet subspace of $X$ containing $Y$.
 \end{theorem}
+
+\begin{proof}
+\uses{lem:cc-frechetable-solecki, thm:cc-characterize-solecki}
+The theorem is an immediate consequence of Lemma \ref{lem:cc-frechetable-solecki} and
+Theorem \ref{thm:cc-characterize-solecki}, by induction on $\alpha <\omega
+_{1}$.
+\end{proof}
 
 This linear minimality statement is Saint Raymond's
 \cite[Corollaire~53]{SaintRaymond1976}; the proof here
@@ -384,7 +392,6 @@ If $\gamma>0$ and $F\subseteq T_{<\gamma}$, then also
 \end{equation}
 \end{lemma}
 \begin{proof}
-\uses{lem:cc-printed-truncation}
 Put $D=\downarrow F$ and $y=P_Fx$. Induction on node rank proves
 the asserted formula for the values. At a node in $D$, the entire
 subtree is retained, so its row agrees with the original row.
@@ -429,7 +436,7 @@ $\gamma<\alpha$. For $0<\gamma<\alpha$ and every $r>0$,
 \end{equation}
 \end{lemma}
 \begin{proof}
-\uses{lem:cc-printed-truncation, lem:cc-printed-density-balls}
+\uses{lem:cc-printed-truncation}
 Fix $x\in X_\gamma$ and $\varepsilon>0$. Choose a finite set
 $E\subseteq T_{\leq\gamma}$ outside which the row norms of $x$
 are at most $\varepsilon$, and a finite set $A\subseteq C_\gamma$
@@ -590,7 +597,7 @@ topologies. If $\alpha=1+\rho$, then $X_\alpha$ and $X_{<\alpha}$
 have Solecki ranks $\rho+1$ and $\rho$, respectively, in $X_0$.
 \end{theorem}
 \begin{proof}
-\uses{lem:cc-characterize-solecki, lem:cc-printed-density-balls, lem:cc-printed-relative-pi3, thm:cc-printed-solecki-stages, thm:cc-characterize-solecki}
+\uses{lem:cc-characterize-solecki, lem:cc-printed-density-balls, lem:cc-printed-relative-pi3, thm:cc-characterize-solecki}
 We first show, for $0<\gamma<\alpha$, that
 \begin{equation}\label{eq:cc-printed-one-step}
  s_1^{X_\alpha}(X_{<\gamma})

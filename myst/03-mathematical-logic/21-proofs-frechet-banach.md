@@ -3,7 +3,10 @@
 
 This section continues [](#sec-proofs-polish-subgroups). It
 reproduces Sections 10 and 11 and Appendix A of the paper {cite}`LupiniPolishSubgroupsArXiv2026`,
-in its second arXiv version, with the conventions described there.
+in its second arXiv version, with the conventions described there. As the
+encyclopaedia requires every result to be proved, the argument for
+{prf:ref}`thm-cc-characterize-solecki-frechet`, which the paper gives in the
+sentence before it, is set out as its proof.
 
 (sec-cc-frechetable)=
 ## Fréchet subspaces
@@ -88,9 +91,7 @@ X\right) )_{n\in \omega }$ is a basis of zero neighbourhoods in $s_{1}^{Y}\left(
 remarks above again.
 :::
 
-As an immediate consequence of {prf:ref}`lem-cc-frechetable-solecki` and
-{prf:ref}`thm-cc-characterize-solecki` by induction on $\alpha <\omega
-_{1}$ we have the following.
+We have the following.
 
 :::{prf:theorem}
 :label: thm-cc-characterize-solecki-frechet
@@ -100,6 +101,12 @@ Fréchet space, $Y$ is a Fréchet subspace of $X$, and $\alpha
 <\omega _{1}$. Then the $\alpha $-th Solecki subgroup $s_{\alpha }^{Y}\left(
 X\right) $ of $X$ relative to $Y$, where $X$ and $Y$ are regarded as
 additive groups, is the smallest $\boldsymbol{\Pi }_{1+\alpha +1}^{0}$ Fréchet subspace of $X$ containing $Y$.
+:::
+
+:::{prf:proof}
+The theorem is an immediate consequence of {prf:ref}`lem-cc-frechetable-solecki` and
+{prf:ref}`thm-cc-characterize-solecki`, by induction on $\alpha <\omega
+_{1}$.
 :::
 
 This linear minimality statement is Saint Raymond's

@@ -14,9 +14,12 @@ spelling and with the names of the fractional indices of
 labels renamed, and of its introduction only the statements of the main results
 are kept. This section reproduces Sections 2–4 of the paper. As in the paper,
 $\mathbb{N}=\{1,2,\ldots\}$ and $\omega=\{0,1,\ldots\}$. The paper has not been
-refereed. The last subsection of [](#sec-proofs-operator-ranges) derives
-the statements of [](#sec-polish-subgroups)–[](#sec-operator-ranges)
-from those of the paper.
+refereed. Each result of [](#sec-polish-subgroups)–[](#sec-operator-ranges)
+is proved under its statement there, from those of the paper. Where the
+encyclopaedia requires every statement to be self-contained and every result
+to be proved or sourced, the reproduced text is amended, and the section
+concerned says so: here, the source of {prf:ref}`prop-cc-fs-reduce`
+is named in its header.
 
 (sec-cc-main-results)=
 ## Main results of the paper
@@ -464,7 +467,7 @@ $\boldsymbol{\Sigma}^0_2$, and
 We now recall some results concerning the possible complexity classes of
 Polish subgroups. The following proposition is a reformulation of Corollary 3.4 of {cite}`FarahSolecki2006`.
 
-:::{prf:proposition} Farah–Solecki
+:::{prf:proposition} Farah–Solecki, Corollary 3.4 of {cite}`FarahSolecki2006`
 :label: prop-cc-fs-reduce
 
 Suppose that $G$ is a Polish group, and $H$ is

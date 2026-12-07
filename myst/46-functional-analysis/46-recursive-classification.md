@@ -63,6 +63,16 @@ $w=n$ (Section 2.2 of {cite}`LupiniRecursive2026`).
 
 :::
 
+:::{prf:proof}
+Item (1) is {prf:ref}`prop-rcl-spectrum-preliminary`, and the first sentence of
+item (2) is {prf:ref}`prop-rcl-canonical-filtration`. The set $S_{\alpha,n}$ is
+open in the closed set $Y_\alpha$, hence locally closed, and the subquotient
+$A(S_{\alpha,n})$ has primitive ideal space $S_{\alpha,n}$ with all irreducible
+representations of dimension $n$; so it is $n$-homogeneous, and
+{prf:ref}`thm-fell-homogeneous` applies. Item (3) is
+{prf:ref}`prop-rcl-rank-from-filtration`.
+:::
+
 *Proof summary.* The lower semicontinuity of $w$ makes each $Y_\alpha$ closed and
 each sublevel set closed, so each nonempty $Y_\alpha$ is a Fell space, hence a Baire
 space by sobriety; the closed sets $\{w\leq n\}\cap Y_\alpha$ cover it, so one of
@@ -91,6 +101,11 @@ algebras if and only if $Q(\alpha)\tau=\tau'\beta$ for automorphisms $\alpha$ of
 and $\beta$ of $B$ that induce the identity on $U$ and $F$. If $I$ and $B$ are
 homogeneous, every marked algebra with these two strata arises in this way
 (Theorem 3.2 of {cite}`LupiniRecursive2026`).
+:::
+
+:::{prf:proof}
+This is {prf:ref}`thm-rcl-topology`, with the localised kernels of
+{prf:ref}`lem-rcl-closure`.
 :::
 
 *Proof summary.* Localising {prf:ref}`thm-busby-closure` at the quotient $I_C$
@@ -135,6 +150,12 @@ of extensions with the automorphisms of the two ends allowed.
 
 :::
 
+:::{prf:proof}
+Item (1) is {prf:ref}`thm-rcl-binary-gluing`, and item (2) is
+{prf:ref}`def-rcl-gluing-over-an-open-cover` and
+{prf:ref}`thm-rcl-cover-gluing`.
+:::
+
 *Proof summary.* In a realisation of (1), $A/J\cong B_1\oplus B_2$ and its Busby
 invariant restricts to $\lambda_1$ and $\lambda_2$, so their ranges multiply to zero.
 Conversely, orthogonality makes $(b_1,b_2)\mapsto\lambda_1(b_1)+\lambda_2(b_2)$ a
@@ -170,6 +191,10 @@ I_\sigma$ and extraction of the canonical ideals $A(U_\alpha)$ give an equivalen
 between the groupoid $\mathsf{PF}(X,w)$ of spectrally admissible presentations and the
 groupoid $\mathsf{Prelim}(X,w)^{\cong}$ of separable preliminary algebras marked over $(X,w)$
 with marked isomorphisms (Definition 6.1 and Theorem 6.2 of {cite}`LupiniRecursive2026`).
+:::
+
+:::{prf:proof}
+This is {prf:ref}`def-rcl-presentation` and {prf:ref}`thm-rcl-recursive`.
 :::
 
 *Proof summary.* At a successor stage {prf:ref}`thm-la-rcl-topology`, which
@@ -208,6 +233,13 @@ $\mathcal H_{\mathrm{PF}}(X,n)\cong\check H^1(X,\mathcal{PU}(n))$; for a finite 
 $X$ of dimension at most three and $n\geq2$ this is $H^2(X,\mathbb Z/n)$, and for the
 spheres $S^1,S^2,S^3,S^4$ it is $\{*\}$, $\mathbb Z/n$, $\{*\}$ and $\mathbb Z$
 (Proposition 7.10 and Corollary 7.11 of {cite}`LupiniRecursive2026`).
+:::
+
+:::{prf:proof}
+The bijection is {prf:ref}`def-rcl-admissible-cocycle`,
+{prf:ref}`lem-rcl-admissibility-invariant` and {prf:ref}`thm-rcl-complete-cech`;
+the homogeneous case is {prf:ref}`prop-rcl-homogeneous` and
+{prf:ref}`cor-rcl-homogeneous-computations`.
 :::
 
 *Proof summary.* The cocycle of a global algebra is admissible by
@@ -252,6 +284,13 @@ $$
 
 :::
 
+:::{prf:proof}
+Item (1) is {prf:ref}`ex-rcl-multiplicity` and
+{prf:ref}`cor-rcl-doubled-complete`, item (2) is
+{prf:ref}`ex-rcl-descent-failure`, and item (3) is
+{prf:ref}`ex-rcl-h1-overcount`.
+:::
+
 *Proof summary.* The localised Busby invariant at a closed set $C\subseteq(0,1]$ is
 zero if $C$ stays away from $0$ and injective if it accumulates at $0$, so every
 admissible map sends the two endpoint characters to orthogonal nonzero projections
@@ -280,6 +319,11 @@ ranks $1\leq r_n\leq n$ let $A_r=\bigoplus_nM_n+\mathbb C(p_n)_n\subseteq\prod_n
    otherwise. So the weighted spectrum, even when Hausdorff, does not determine the
    Fell rank (Proposition 10.2 of {cite}`LupiniRecursive2026`).
 
+:::
+
+:::{prf:proof}
+Items (1)–(3) are {prf:ref}`prop-rcl-convergent-moduli`,
+{prf:ref}`prop-rcl-convergent-structure` and {prf:ref}`prop-rcl-ranks-convergent`.
 :::
 
 *Proof summary.* The first layer is $I=\bigoplus_nM_n$ and the second is $\mathbb C$,

@@ -68,6 +68,12 @@ smallest $\boldsymbol{\Pi}^0_{1+\alpha+1}$ Fr\'echet subspace of $X$
 containing $Y$.
 \end{theorem}
 
+\begin{proof}
+\uses{thm:cc-classification-frechet, thm:cc-characterize-solecki-frechet}
+These are Theorems~\ref{thm:cc-classification-frechet}
+and~\ref{thm:cc-characterize-solecki-frechet}.
+\end{proof}
+
 \begin{theorem}[Lupini \cite{LupiniPolishSubgroupsArXiv2026}]\label{thm:cc-banach-classification}
 \uses{def:cc-frechet-banach, def:cc-fractional-classes, thm:bdp-restrictions, thm:cc-frechet-classification}
 The Borel indices of the ranges of nonsurjective continuous linear maps between
@@ -79,6 +85,12 @@ there are a separable Banach space $X$ and a compact injective linear operator
 $S\colon X\to Y$ with $\ell_{\boldsymbol\Delta}(S(X);Y)=\xi$, and for $\xi>0$
 the range can be chosen dense.
 \end{theorem}
+
+\begin{proof}
+\uses{thm:cc-classification-banach, cor:cc-banach-fixed-target}
+These are Theorem~\ref{thm:cc-classification-banach} and
+Corollary~\ref{cor:cc-banach-fixed-target}.
+\end{proof}
 
 Much of this realisation theory is classical. Banakh, Dobrowolski and Plichko
 stated the fixed-target assertions in
@@ -124,6 +136,11 @@ $H\in\boldsymbol{\Sigma}^0_\beta(\ell_2)\setminus\boldsymbol{\Pi}^0_\beta(\ell_2
 The Solecki rank of $H$ in $\ell_2$ is $\lambda+n$, and
 $H\in\boldsymbol{\Sigma}^0_2\bigl(s^H_{\lambda+n-1}(\ell_2)\bigr)$.
 \end{theorem}
+
+\begin{proof}
+\uses{thm:cc-additive-ranges}
+This is Theorem~\ref{thm:cc-additive-ranges}, with $\alpha=\lambda+n$.
+\end{proof}
 
 The existence assertion is \cite[Theorem~2.7]{BDP2000}. The paper
 \cite{LupiniPolishSubgroupsArXiv2026} gives a complete proof, using a
@@ -188,6 +205,18 @@ $\boldsymbol{\Sigma}^0_{\lambda+1}(\ell_2)$ nor
 $\boldsymbol{\Pi}^0_{\lambda+1}(\ell_2)$. Its Solecki rank is $\lambda+1$.
 \end{theorem}
 
+\begin{proof}
+\uses{thm:farah-solecki, def:cc-fractional-classes, thm:cc-limit-difference}
+Theorem~\ref{thm:cc-limit-difference} gives a range $N$ of Solecki rank
+$\lambda+1$ with $\ell_{\boldsymbol\Delta}(N;\ell_2)=\lambda+1/2+\varepsilon$.
+Thus $N$ belongs to
+$\Gamma_{\lambda+1/2+\varepsilon}=D(\boldsymbol{\Pi}^0_{\lambda+1})$ and not
+to $\Gamma_{\lambda+1/2}=\boldsymbol{\Sigma}^0_{\lambda+1}$. If $N$ were
+$\boldsymbol{\Pi}^0_{\lambda+1}$, it would be $\boldsymbol{\Pi}^0_\lambda$ by
+Theorem~\ref{thm:farah-solecki}, and its Borel class would be at most
+$\lambda$.
+\end{proof}
+
 This answers affirmatively a question of Banakh, Dobrowolski and Plichko
 \cite[Question~2.11, p.~47]{BDP2000}: in the present indexing, whether at
 every positive countable limit $\lambda$ an operator image can belong to
@@ -230,6 +259,16 @@ $\boldsymbol{\Delta}^0_3$ in $\mathbb{R}^{\mathbb{N}}$, then it is the
 intersection of an $F_\sigma$ set and a $G_\delta$ set, that is, it belongs to
 $D(\boldsymbol{\Pi}^0_2)=D(\boldsymbol{\Sigma}^0_2)$.
 \end{corollary}
+
+\begin{proof}
+\uses{def:cc-coefficient-space, prop:cc-pi3-local}
+The coefficient space is a Banach subspace, and hence a Polish subgroup, of
+$\mathbb{R}^{\mathbb{N}}$. If it is $\boldsymbol{\Delta}^0_3$,
+Proposition~\ref{prop:cc-pi3-local} puts it in
+$D(\boldsymbol{\Pi}^0_2)$. The classes $D(\boldsymbol{\Pi}^0_2)$ and
+$D(\boldsymbol{\Sigma}^0_2)$ coincide, since both consist of the intersections
+of an $F_\sigma$ set and a $G_\delta$ set.
+\end{proof}
 
 Ding asked in 2015 whether a coefficient space can be
 $\boldsymbol{\Delta}^0_3$ without being a difference of two

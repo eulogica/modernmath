@@ -4,8 +4,8 @@
 This section continues [](#sec-proofs-polish-subgroups). It
 reproduces Sections 12 and 13 of the paper {cite}`LupiniPolishSubgroupsArXiv2026`,
 in its second arXiv version, with the conventions described there.
-The last subsection derives the statements of
-[](#sec-polish-subgroups)–[](#sec-operator-ranges) from those of the paper.
+Each result of [](#sec-polish-subgroups)–[](#sec-operator-ranges) is proved
+under its statement there, from those of the paper.
 
 (sec-cc-additive-ranges)=
 ## Operator ranges of every successor additive complexity
@@ -1290,8 +1290,8 @@ $u_{\alpha+1}$.
 For every $\xi\in\mathcal I_{\mathrm B}$ there are separable
 Banach spaces $X,Y$ and a compact injective operator $T:X\to Y$
 with proper range and $\ell_{\boldsymbol\Delta}(T(X);Y)=\xi$. Thus every index
-in the Banach classification of
-{prf:ref}`thm-cc-classification-banach` has a compact realisation.
+in the Banach classification (compare
+{prf:ref}`thm-cc-classification-banach`) has a compact realisation.
 :::
 
 :::{prf:proof}
@@ -1571,122 +1571,4 @@ and {prf:ref}`thm-cc-complexity-banachable`.
 
 *Proof of {prf:ref}`thm-cc-complexity-banachable`.* This is proved together with {prf:ref}`thm-cc-classification-banach`
 in the preceding proof.
-:::
-
-(sec-cc-encyclopaedia-proofs)=
-## Proofs of the statements on Polish subgroups and operator ranges
-
-This subsection derives the statements of
-[](#sec-polish-subgroups)–[](#sec-operator-ranges) from those of
-the paper.
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-cc-potential-coset`.* The equivalence is {prf:ref}`thm-cc-polishable-complexity`(3), and its case
-$\Gamma=\boldsymbol{\Pi}^0_1$ is the assertion on closed subgroups. For
-arbitrary Borel subgroups it is {prf:ref}`prop-cc-criterion`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-cc-solecki-minimality`.* This is {prf:ref}`thm-cc-characterize-solecki`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-hkl-nonarchimedean`.* This is {prf:ref}`prop-cc-hkl2`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-cc-polish-subgroup-classification`.* This is the formulation of {prf:ref}`thm-cc-classification` through the
-Borel index, stated after it in Subsection [](#sec-cc-main-results). The
-indices displayed in {prf:ref}`thm-cc-complexity` lie in
-$\omega_1^{\boldsymbol\Delta}$, and the table of fractional indices gives the
-complexity class at each of them. The converse assertions are proved together
-with {prf:ref}`thm-cc-classification`, from
-{prf:ref}`thm-cc-complexityp` and {prf:ref}`thm-cc-additive-ranges`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-cc-solecki-rank-classes`.* Read {prf:ref}`thm-cc-complexity` through the table of fractional indices,
-with $\alpha=\rho$ and $\delta=\rho-1$, so that $1+\delta+1=1+\rho$ and, when
-$n=1$, $1+\lambda+1=1+\rho$. In case (1) the class is
-$\boldsymbol{\Pi}^0_{1+\lambda}=\boldsymbol{\Pi}^0_{1+\rho}$, and in
-case (2a) it is $\boldsymbol{\Pi}^0_{1+\rho+1}$. In case (2b) the index is
-$\lambda+1/2+\varepsilon$ or $\delta+1/2$, and the class is
-$D(\boldsymbol{\Pi}^0_{1+\rho})$. In case (2c), and in the first alternative
-of case (2d), the index is $\lambda+1/2$ or $\delta+1/2-\varepsilon$, and the
-class is $\boldsymbol{\Sigma}^0_{1+\rho}$; in the second alternative of
-case (2d) it is $D(\boldsymbol{\Pi}^0_{1+\rho})$. The last assertion is the
-final sentence of {prf:ref}`thm-cc-complexity`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-cc-classifiable-classes`.* This is {prf:ref}`thm-cc-countable-structures`; for non-Archimedean $H$ it
-is also {prf:ref}`thm-cc-classification-nonarchimedean`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`prop-cc-delta03`.* The first assertion is the last part of {prf:ref}`prop-cc-pi3-local`,
-and the example is {prf:ref}`cor-cc-additive-counterexample`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-cc-coset-injections`.* These are {prf:ref}`cor-cc-coset-bijection`
-and {prf:ref}`cor-cc-solecki-rank-borel`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-cc-saint-raymond`.* The rank is that of {prf:ref}`def-cc-degree`, and the equality is
-{prf:ref}`thm-cc-saint-raymond-rank`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-cc-powers`.* These are {prf:ref}`thm-cc-main` and {prf:ref}`thm-cc-nonarch-cli-realization`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-cc-frechet-classification`.* These are {prf:ref}`thm-cc-classification-frechet`
-and {prf:ref}`thm-cc-characterize-solecki-frechet`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-cc-banach-classification`.* These are {prf:ref}`thm-cc-classification-banach` and
-{prf:ref}`cor-cc-banach-fixed-target`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-cc-successor-additive`.* This is {prf:ref}`thm-cc-additive-ranges`, with $\alpha=\lambda+n$.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-cc-bdp-question`.* {prf:ref}`thm-cc-limit-difference` gives a range $N$ of Solecki rank
-$\lambda+1$ with $\ell_{\boldsymbol\Delta}(N;\ell_2)=\lambda+1/2+\varepsilon$.
-Thus $N$ belongs to
-$\Gamma_{\lambda+1/2+\varepsilon}=D(\boldsymbol{\Pi}^0_{\lambda+1})$ and not
-to $\Gamma_{\lambda+1/2}=\boldsymbol{\Sigma}^0_{\lambda+1}$. If $N$ were
-$\boldsymbol{\Pi}^0_{\lambda+1}$, it would be $\boldsymbol{\Pi}^0_\lambda$ by
-{prf:ref}`thm-farah-solecki`, and its Borel class would be at most
-$\lambda$.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`cor-cc-coefficient-spaces`.* The coefficient space is a Banach subspace, and hence a Polish subgroup, of
-$\mathbb{R}^{\mathbb{N}}$. If it is $\boldsymbol{\Delta}^0_3$,
-{prf:ref}`prop-cc-pi3-local` puts it in
-$D(\boldsymbol{\Pi}^0_2)$. The classes $D(\boldsymbol{\Pi}^0_2)$ and
-$D(\boldsymbol{\Sigma}^0_2)$ coincide, since both consist of the intersections
-of an $F_\sigma$ set and a $G_\delta$ set.
 :::
