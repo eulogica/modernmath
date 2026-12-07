@@ -713,7 +713,12 @@ def main():
             LEAN[label] = "yes"
         elif st == "partial":
             LEAN[label] = "partial"
-    STATUS.update(result_status.classify(site_map.read(ROOT), F.links))
+    sources = site_map.read(ROOT)
+    STATUS.update(result_status.classify(sources, F.links))
+    # The source file of each statement, for the links to its place in the dependency
+    # graph of its area (latex/tools/depgraph.py), from its tag page and from the links
+    # after it; these also link to its place in the atlas (latex/tools/atlas.py).
+    file_of = {s["label"]: s["file"] for s in sources["statements"]}
     status_reasons = {l: r for l, (_, r) in result_status.overrides().items()}
 
     def note_ref(label):
@@ -933,8 +938,22 @@ def main():
             nodes += frag(formal_section(label))
         if it["kind"] not in TREE_SKIP:
             svg = proof_tree_svg(label, items, uses_all, cites, bib, name_of)
+            heading = "Proof tree" if it["kind"] not in ("Definition", "Conjecture") else "What it rests on"
+            interactive = (f'<a href="../proof-tree/#tree={html.escape(label)}">open this tree in the '
+                           'interactive proof tree</a>')
+            # The proof tree is the part of the dependency graph below the statement; the
+            # graph of its area also shows what rests on it.
+            below = "the part of the dependency graph of ModernMath that lies below this statement"
+            if label in file_of and depgraph.has_graph(file_of[label]):
+                below += (f'; <a href="{html.escape(depgraph.graph_url(file_of[label], label, base=".."))}">'
+                             'its place in the dependency graph of its area</a> also shows what rests on it')
+            if not svg and len({u for u in rests_on_all(label)
+                                if u in items and items[u]["kind"] not in TREE_SKIP}) > MAX_TREE:
+                nodes += frag(
+                    f'<h2>{heading}</h2><p class="tree-note">This statement rests on more than '
+                    f'{MAX_TREE} statements, too many for its tree to be drawn on this page: '
+                    f'{interactive}. The tree is {below}.</p>')
             if svg:
-                heading = "Proof tree" if it["kind"] not in ("Definition", "Conjecture") else "What it rests on"
                 legend = "".join(f'<span><i style="background:{c}"></i>{k}</span>'
                                  for k, c in KIND_FILL.items() if k != "Lemma")
                 legend += ('<span><i class="cited"></i>Cited result</span>'
@@ -947,9 +966,8 @@ def main():
                     'directly or through other statements, as declared in its source and in the '
                     'sources of its proof. An arrow means that the second item uses the first; '
                     'implied arrows are left out. Dashed boxes are results of other works that '
-                    'these statements and proofs cite. Click a node to open its tag, or '
-                    f'<a href="../proof-tree/#tree={html.escape(label)}">open this tree in the '
-                    'interactive proof tree</a>.</p>'
+                    f'these statements and proofs cite. This is {below}. Click a node to open its tag, '
+                    f'or {interactive}.</p>'
                     f'<p class="graph-legend">{legend}</p>')
                 wrap = soup.new_tag("div")
                 wrap["class"] = ["graph-wrap"]
@@ -1195,8 +1213,15 @@ def main():
         nodes = frag(
             '<h1>Dependency graph</h1>'
             '<p>An arrow from one statement to another means that the second uses the '
-            'first. Click a node to open the statement. Remarks and examples are not '
-            'shown.</p>'
+            'first, in its statement or in its proof; arrows implied by others are left out. '
+            'Click a node to open the statement. Remarks and examples are not shown.</p>'
+            '<p>The proof tree of a statement, drawn on its tag page, is the part of this graph '
+            'that lies below it, together with the results of other works that it and what it '
+            'rests on cite with a precise locator. The '
+            f'<a href="{layout.SITE}/depgraph/">dependency graphs by area</a> draw this graph '
+            'area by area, and the '
+            f'<a href="{layout.SITE}/proof-tree/">interactive proof tree</a> draws all of it, '
+            'with the cited results.</p>'
             f'<p class="graph-legend">{legend}</p>')
         wrap = soup.new_tag("div")
         wrap["class"] = ["graph-wrap"]
@@ -1269,12 +1294,7 @@ def main():
 
     # The figures that illustrate each statement's proof (\\illustrates in the sources).
     illustrated = {}
-    links_src = site_map.read(ROOT)
-    # The source file of each statement, for the link to its place in the dependency
-    # graph of its area (latex/tools/depgraph.py); each also links to its place in the
-    # atlas (latex/tools/atlas.py).
-    file_of = {s["label"]: s["file"] for s in links_src["statements"]}
-    for f in links_src["figures"]:
+    for f in sources["figures"]:
         for target in f["illustrates"]:
             if f["label"] in items:
                 illustrated.setdefault(target, []).append(f["label"])
