@@ -4,8 +4,8 @@
 This area of [ModernMath](#sec-modernmath) is the area 46-XX of MSC2020, the
 Mathematics Subject Classification. Its entries treat the fundamentals of the
 theory of Banach spaces and some of the main classes of Banach spaces, Hilbert
-spaces, and the fundamentals of the theory of Banach algebras and
-C\*-algebras. Permanent tags assigned in this area begin with H; items that
+spaces, and the fundamentals of the theory of Banach algebras, C\*-algebras
+and von Neumann algebras. Permanent tags assigned in this area begin with H; items that
 already had a tag keep it.
 
 Its entries are grouped by the sub-areas of MSC2020 that hold their primary
@@ -48,18 +48,33 @@ rings and algebras, Banach algebras* treats
 operator algebras (C\*-algebras, von Neumann (W\*-) algebras, etc.)* runs from
 [the C\*-identity](#sec-cstar-algebras) through
 [commutative C\*-algebras and the functional calculus](#sec-commutative) and
-[positivity](#sec-positivity) to [ideals and quotients](#sec-ideals); it treats
+[positivity](#sec-positivity) to [ideals and quotients](#sec-ideals) and
+to [hereditary subalgebras, $\sigma$-unital algebras and the comparison of
+projections and positive elements](#sec-hereditary-subalgebras); it treats
 [von Neumann algebras and the density theorems](#sec-von-neumann),
-[irreducible representations](#sec-representations),
-[states and the Gelfand–Naimark theorem](#sec-states) and
-[compact operators](#sec-compact-operators), and ends with
+[irreducible representations](#sec-representations) and
+[states and the Gelfand–Naimark theorem](#sec-states). The theory of von
+Neumann algebras continues with [the spectral theorem and the Borel functional
+calculus](#sec-spectral-theorem), [normal functionals and the
+predual](#sec-normal-functionals), [Sakai's characterisation of W\*-algebras and the
+enveloping von Neumann algebra of a C\*-algebra](#sec-w-star-algebras),
+[abelian von Neumann algebras](#sec-abelian-von-neumann), [the comparison of
+projections](#sec-comparison-projections), [the type
+classification](#sec-type-classification), [tensor products](#sec-von-neumann-tensor-products),
+[algebras of type I](#sec-type-i-von-neumann), [traces and Dixmier's
+approximation theorem](#sec-traces-von-neumann) and [examples of factors, among
+them the hyperfinite factor of type II$_1$](#sec-factors). The entries then
+treat [compact operators](#sec-compact-operators),
 [AF algebras](#sec-af-algebras),
 [multiplier algebras and extensions](#sec-multipliers),
 [completely positive maps](#sec-completely-positive),
 [tensor products](#sec-tensor-products) and
 [Cuntz algebras](#sec-cuntz-algebras). The primitive ideal space
 and the classes of C*-algebras defined by their irreducible representations
-([](#sec-primitive-ideal-space)) lead to the classical results on
+([](#sec-primitive-ideal-space)) lead to [the Pedersen ideal and prime and simple
+C\*-algebras](#sec-dense-ideals-prime-simple), to [C\*-algebras of type I and
+Glimm's theorem](#sec-type-i-cstar-algebras), to [crossed products by actions of
+locally compact groups](#sec-crossed-products) and to the classical results on
 derivations and automorphisms ([](#sec-derivations-automorphisms)).
 Two further entries treat the
 derivation length and automorphism length of separable unital C*-algebras
@@ -90,7 +105,9 @@ and stacks, and Busby's description of the primitive ideal space of an extension
 preliminary algebras with a prescribed weighted spectrum, by recursion along a canonical
 filtration and by admissible descent ([](#sec-recursive-classification)), from
 a preprint of LogicArtificialis whose proofs are reproduced in
-[](#sec-proofs-recursive-classification). The last entry of the sub-area
+[](#sec-proofs-recursive-classification). For the group C*-algebras of Moore groups the
+Fell and Pedersen ranks are determined in the area Topological groups, Lie groups
+([](#sec-ranks-moore-groups)). The last entry of the sub-area
 measures the
 [classification of separable operator algebras](#sec-operator-algebra-classification)
 by Borel reducibility: AF algebras are classified by countable structures,
@@ -137,7 +154,7 @@ is, that there is a bijective operator between them with bounded inverse
 ({prf:ref}`def-equivalent-norms`). The sources write $E$ or $X$ for Banach
 spaces and $\langle f,x\rangle$, $\langle x,f\rangle$ or $f(x)$ for the
 duality; these are the same notions. In the entries on Banach algebras and
-C\*-algebras, from [](#sec-banach-algebras) to [](#sec-cuntz-algebras),
+C\*-algebras, from [](#sec-banach-algebras) to [](#sec-derivations-automorphisms),
 C\*-algebras are complex. An ideal of a C\*-algebra is a norm-closed two-sided
 ideal, and a representation is a $*$-homomorphism into $B(H)$, the bounded
 operators on a Hilbert space $H$, whose inner product is linear in the first
@@ -145,7 +162,12 @@ variable, as in {cite}`Davidson1996`. We write $\mathcal{K}(H)$ for the compact
 operators on $H$, $\mathcal{K}$ for the compact operators on $\ell^2$, $M_n$
 for the $n\times n$ complex matrices, $\sigma(a)$ for the spectrum and $r(a)$
 for the spectral radius of $a$, and $\widetilde{A}$ for the unitisation of a
-C\*-algebra $A$ without unit (and for $A$ itself if $A$ is unital).
+C\*-algebra $A$ without unit (and for $A$ itself if $A$ is unital). Blackadar's
+{cite}`Blackadar2006` and Pedersen's {cite}`Pedersen2018` books, and Dixmier's
+book on C\*-algebras {cite}`Dixmier1977`, are cited by their numbered paragraphs,
+and Dixmier's book on von Neumann algebras
+{cite}`Dixmier1981` by part, chapter and section, so that III.1.2 is Part III,
+Chapter 1, Section 2.
 
 ```{toctree}
 :maxdepth: 1

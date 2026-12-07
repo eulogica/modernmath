@@ -77,7 +77,7 @@ every equivalence relation in it is effective
 subcategory* of an exact category is a regular subcategory that is exact
 (Definition 3.7 of {cite}`LupiniExactCompletion2026`). Exact categories in this
 sense are different from the exact categories of Quillen
-({prf:ref}`def-exact-structure`) (Section 1 of {cite}`Buhler2010`).
+(compare {prf:ref}`def-exact-structure`) (Section 1 of {cite}`Buhler2010`).
 :::
 
 :::{prf:theorem}

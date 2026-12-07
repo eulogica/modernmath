@@ -8,7 +8,7 @@ in which exactness is tested on stalks; and through the total space of a
 presheaf, sheaves on a space are the same as \'etale spaces over it.
 
 \begin{theorem}[Associated sheaf]\label{thm:sheafification-space}
-\uses{def:sheaf-on-space, def:stalk, def:reflective-subcategory}
+\uses{def:sheaf-on-space, def:stalk, def:reflective-subcategory, def:presheaf}
 Let $X$ be a topological space.
 \begin{enumerate}
 \item For every presheaf $F$ of abelian groups on $X$ there are a sheaf $F^+$
@@ -42,7 +42,7 @@ is zero, since $G$ is a sheaf.
 \end{proof}
 
 \begin{theorem}\label{thm:sheaves-abelian}
-\uses{thm:sheafification-space, prop:stalks-detect-isomorphisms, def:abelian-category}
+\uses{thm:sheafification-space, prop:stalks-detect-isomorphisms, def:abelian-category, def:presheaf}
 The sheaves of abelian groups on a topological space $X$ form an abelian
 category. The kernel of a morphism of sheaves $\phi$ is the presheaf
 $U\mapsto\ker\phi_U$, which is a sheaf; its cokernel is the sheaf associated
@@ -72,13 +72,18 @@ to $X$ \cite[Theorem~2.5.10]{Borceux1994Vol3}.
 \end{theorem}
 
 \begin{definition}[Direct and inverse images]\label{def:direct-inverse-image}
-\uses{thm:sheafification-space, def:adjunction}
+\uses{thm:sheafification-space}
 Let $f\colon Y\to X$ be a continuous map. For sheaves of abelian groups, the
 \emph{direct image} of a sheaf $G$ on $Y$ is the sheaf $f_*G\colon U\mapsto G(f^{-1}(U))$ on $X$, and the
 \emph{inverse image} $f^{-1}F$ of a sheaf $F$ on $X$ is the sheaf associated
 with the presheaf $V\mapsto\mathrm{colim}_{U\supseteq f(V)}F(U)$ on $Y$
-\cite[Definition~2.3.1]{KashiwaraSchapira1990}. The inverse image functor is
-left adjoint to the direct image functor:
+\cite[Definition~2.3.1]{KashiwaraSchapira1990}.
+\end{definition}
+
+\begin{proposition}[Direct and inverse images]\label{prop:direct-inverse-image}
+\uses{def:direct-inverse-image, def:adjunction, def:stalk, thm:sheaves-abelian}
+Let $f\colon Y\to X$ be a continuous map. On sheaves of abelian groups, the
+inverse image functor is left adjoint to the direct image functor:
 $\mathrm{Hom}(f^{-1}F,G)\cong\mathrm{Hom}(F,f_*G)$
 \cite[Proposition~2.3.3]{KashiwaraSchapira1990}. For the map from $X$ to a
 point, the direct image is the functor of global sections, and the inverse
@@ -86,7 +91,7 @@ image of an abelian group $M$ is the constant sheaf $M_X$
 \cite[Example~2.3.2]{KashiwaraSchapira1990}. The inverse image functor is
 exact, since $(f^{-1}F)_y\cong F_{f(y)}$, while the direct image functor is
 only left exact \cite[p.~91]{KashiwaraSchapira1990}.
-\end{definition}
+\end{proposition}
 
 \begin{theorem}\label{thm:sheaves-injectives}
 \uses{thm:sheaves-abelian, thm:grothendieck-injectives, ex:grothendieck-axioms}

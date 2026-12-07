@@ -88,9 +88,9 @@ Compare {prf:ref}`rem-unit-regular-k0`.
 :label: lem-l-group-conjugate
 
 In a lattice-ordered group, if $g^n=h^n$ for some $n>0$, then $g$ and $h$ are
-conjugate (Lemma 2.1.7 of {cite}`Glass1999`). In contrast with
-{prf:ref}`prop-bi-order-properties`, they need not be equal
-(Section 2.1 of {cite}`Glass1999`).
+conjugate (Lemma 2.1.7 of {cite}`Glass1999`). They need not be equal
+(Section 2.1 of {cite}`Glass1999`), unlike in a bi-ordered group (compare
+{prf:ref}`prop-bi-order-properties`).
 :::
 
 :::{prf:theorem} Holland's theorem

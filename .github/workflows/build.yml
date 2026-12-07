@@ -88,6 +88,30 @@ jobs:
           git checkout -- .
           mkdir -p "$GITHUB_WORKSPACE/_site"
           cp -r _build/html/. "$GITHUB_WORKSPACE/_site/"
+          # Replace the MyST prerender origin in the published crawl files.
+          python3 - <<'PY'
+          import os
+          import re
+          from pathlib import Path
+
+          site = Path(os.environ['GITHUB_WORKSPACE']) / '_site'
+          def directory_url(match):
+              url = match.group(1)
+              relative = url.removeprefix('https://modernmath.com').lstrip('/')
+              if (site / relative / 'index.html').is_file():
+                  url = url.rstrip('/') + '/'
+              return f'<loc>{url}</loc>'
+
+          for name in ('robots.txt', 'sitemap.xml'):
+              path = site / name
+              content = path.read_text(encoding='utf-8')
+              updated = content.replace('http://pre.render', 'https://modernmath.com')
+              if name == 'sitemap.xml':
+                  updated = re.sub(r'<loc>(https://modernmath\.com[^<]*)</loc>', directory_url, updated)
+              if name == 'robots.txt' and 'https://modernmath.com/sitemap.xml' not in updated:
+                  raise SystemExit('robots.txt must point to the public sitemap')
+              path.write_text(updated, encoding='utf-8')
+          PY
           rm -rf _build
 
       - name: Build LaTeX version (website and PDF) at /latex/

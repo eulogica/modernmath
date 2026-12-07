@@ -64,8 +64,13 @@ The dual unit ball of a WCG space, with the weak\* topology, is an Eberlein
 compact; hence every WCG space is WLD, and so is every separable space
 (discussion following Definition 3.30 and remark following
 Definition 5.46 of {cite}`HajekMontesinosVanderwerffZizler2008`). The first statement is
-the Amir–Lindenstrauss theorem, as attributed in (discussion following
-Definition 3.30 of {cite}`HajekMontesinosVanderwerffZizler2008`).
+the theorem of Amir and Lindenstrauss: they prove that the dual unit ball of a
+Banach space with a weakly compact linearly dense subset, with the weak*
+topology, is homeomorphic to a weakly compact subset of a Banach space, and that
+every weakly compact subset of a Banach space is homeomorphic to a weakly compact
+subset of some $c_0(\Gamma)$; they work over the real numbers, noting that the
+proofs need only slight changes for complex scalars (introduction,
+Theorem 1 and Corollary 2 of {cite}`AmirLindenstrauss1968`).
 :::
 
 For separable $X$ the dual ball is metrizable ({prf:ref}`thm-ball-metrizable`),
@@ -100,9 +105,13 @@ contained in a separable complemented subspace
 Every nonseparable WCG space and, more generally, every nonseparable WLD space
 admits a PRI, and has the separable complementation property with norm-one
 projections (Theorem 3.42, Proposition 3.43 and
-Theorem 5.36 of {cite}`HajekMontesinosVanderwerffZizler2008`). For WCG spaces this is the
-theorem of Amir and Lindenstrauss, as attributed in (discussion preceding
-Proposition 3.43 of {cite}`HajekMontesinosVanderwerffZizler2008`).
+Theorem 5.36 of {cite}`HajekMontesinosVanderwerffZizler2008`). For WCG spaces this is due
+to Amir and Lindenstrauss: on the linear span of an absolutely convex weakly
+compact linearly dense set they construct norm-one projections
+$(P_\alpha)_{\omega\leq\alpha<\mu}$ with the properties of a PRI, except that
+$P_\omega$ has separable range instead of being $0$, whose ranges have dense
+union, and they extend them to the whole space by continuity (Lemma 6 and proofs of
+Lemma 8 and of the Main Theorem of {cite}`AmirLindenstrauss1968`).
 :::
 
 The proof passes through *projectional generators*: every WCG space and
