@@ -144,8 +144,14 @@ $\mu(A)>1-\varepsilon$. Hence $\mu(A)=1$.
 
 An equivalence relation $E$ on a Polish space is *generically ergodic* if
 every $E$-invariant Borel set is meagre or comeagre
-(Definition 6.1.8 of {cite}`Gao2009`). If $E$ is generically ergodic and has no
-comeagre class, then $E$ is not smooth (Proposition 6.1.10 of {cite}`Gao2009`).
+(Definition 6.1.8 of {cite}`Gao2009`).
+:::
+
+:::{prf:proposition} Generically ergodic relations are not smooth
+:label: prop-generically-ergodic-not-smooth
+
+If an equivalence relation $E$ on a Polish space is generically ergodic and
+has no comeagre class, then $E$ is not smooth (Proposition 6.1.10 of {cite}`Gao2009`).
 :::
 
 :::{prf:theorem}
