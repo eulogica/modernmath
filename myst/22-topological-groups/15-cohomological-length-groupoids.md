@@ -76,6 +76,10 @@ $\operatorname{Ph}^1H^1(G;\mathbb{R})=\operatorname{Ph}^0H^1_{\mathrm b}(G;\math
 (Proposition 3.3 of {cite}`LupiniGroupoidLength2026`).
 :::
 
+:::{prf:proof}
+This is {prf:ref}`prop-gcl-first-uniform-solecki-subgroups`.
+:::
+
 *Proof summary.* A bounded cocycle $c$ has the potential $h=(p+q)/2$, where
 $p$ and $q$ are the supremum and the infimum of $c$ on the range fibres: $h$ is
 universally measurable, $\|h\|_\infty\leq\|c\|_\infty/2$ and $c=h\circ r-h\circ s$.
@@ -111,6 +115,12 @@ orbits. The following are equivalent
 
 :::
 
+:::{prf:proof}
+This is {prf:ref}`thm-gcl-compact-open-real-closed-range`; the projection
+$\pi_{\mathrm c}$ fixes every value at most $1$, so the projected and the
+unprojected lengths vanish together.
+:::
+
 *Proof summary.* If the real coboundaries are closed, the open mapping theorem
 applied to $f\mapsto f\circ r-f\circ s$ on $C(X,\mathbb{R})/I_{\mathbb{R}}$ gives
 the inequality in (2), and conversely the inequality turns a compact-open
@@ -137,6 +147,11 @@ When they hold, $\ell^1(G;\mathbb{R})=\ell^1(G;\mathbb{T})\in\{0,\tfrac12\}$; wh
 they fail, both lengths are at least $\tfrac12+\varepsilon$.
 :::
 
+:::{prf:proof}
+This is {prf:ref}`prop-gcl-value-zero-half-equivalence`, in which the
+projection $\pi_{\mathrm c}$ fixes every value involved.
+:::
+
 *Proof summary.* If every bounded cocycle is a coboundary, $B^1(G;\mathbb{R})$
 is the union of the compact-open closed sets of cocycles of norm at most $n$, and
 exponentiation is a homeomorphism from a small closed ball onto a closed set of
@@ -158,6 +173,10 @@ $\boldsymbol{\Sigma}^0_\eta$ in $E$ if and only if $B^1(G;\mathbb{T})$ is
 $\boldsymbol{\Sigma}^0_\eta$ in $F$. Consequently
 $\ell^1(G;\mathbb{R})=\ell^1(G;\mathbb{T})$ in $\omega_1^{\mathrm{Ph}}$
 (Theorem 4.1 of {cite}`LupiniGroupoidLength2026`).
+:::
+
+:::{prf:proof}
+This is {prf:ref}`thm-gcl-additive-coefficients`.
 :::
 
 *Proof summary.* On the closed set of bounded cocycles of norm at most $a<\pi$,
@@ -182,6 +201,12 @@ $B^1(G;\mathbb{R})$ nor $B^1(G;\mathbb{T})$ is $\boldsymbol{\Sigma}^0_3$ in the
 corresponding cocycle group. In particular $\ell^1(G;\mathbb{R})\geq1$ and
 $\ell^1(G;\mathbb{T})\geq1$. No assumption of effectiveness, étaleness or a Haar
 system is needed (Theorem 3.42 of {cite}`LupiniGroupoidLength2026`).
+:::
+
+:::{prf:proof}
+This is {prf:ref}`thm-gcl-open-source-exclusion`; since $\pi_{\mathrm c}$ is
+monotone and fixes $1$, a projected length is at least $1$ exactly when the
+length is.
 :::
 
 *Proof summary.* If $H^1_{\mathrm b}(G;\mathbb{R})\neq0$, the bounded map
@@ -216,6 +241,10 @@ Neither $\rho$ nor $\tau$ is a nonzero limit ordinal
 (Theorem 4.3 of {cite}`LupiniGroupoidLength2026`).
 :::
 
+:::{prf:proof}
+This is {prf:ref}`thm-gcl-value-pairs`.
+:::
+
 *Proof summary.* Write $Y$ for the norm closure of the real coboundaries in
 the bounded cocycles, so that $\rho=1+b$ with $b=\ell_{\mathrm{Ph}}(Y/B^1(G;\mathbb{R}))$
 when $H^1_{\mathrm b}(G;\mathbb{R})\neq0$. If $H^1_{\mathrm b}(G;\mathbb{R})=0$,
@@ -243,6 +272,11 @@ functions $z\mapsto\operatorname{Re}(z^{n_k})$, where the $n_k$ are the
 denominators of the continued fraction convergents of $\vartheta$.
 :::
 
+:::{prf:proof}
+This is {prf:ref}`ex-gcl-best-irrational-rotation`; the projected values
+$0$ and $\tfrac12$ found there are the lengths themselves.
+:::
+
 :::{prf:example} LogicArtificialis {cite}`LupiniGroupoidLength2026`
 :label: ex-la-gcl-nonopen
 
@@ -254,6 +288,10 @@ $p(x)=\sup_{r(\gamma)=x}c(\gamma)$ of the bounded cocycle $c(x,y)=h(x)-h(y)$, wi
 $h(0)=0$ and $h(1/n)=(-1)^n$, is not lower semicontinuous. Here
 $(\ell^1_{\mathrm b}(G;\mathbb{R}),\ell^1(G;\mathbb{T}))=(1,1)$
 (Example 3.43 of {cite}`LupiniGroupoidLength2026`).
+:::
+
+:::{prf:proof}
+This is {prf:ref}`ex-gcl-nonopen-source-effective`.
 :::
 
 :::{prf:corollary} LogicArtificialis {cite}`LupiniGroupoidLength2026`
@@ -278,6 +316,12 @@ $\ell_{\mathrm{Aut}}(A|D)$ of Section 2 of {cite}`LupiniCartanLength2026`. In
 particular the pair $(\ell^1_{\mathrm b}(G;\mathbb{R}),\ell^1(G;\mathbb{T}))
 =(1,\tfrac12+\varepsilon)$ never occurs for a separable unital Cartan pair
 (Corollary 4.6 of {cite}`LupiniGroupoidLength2026`).
+:::
+
+:::{prf:proof}
+The groupoid assertions are those of {prf:ref}`thm-gcl-value-pairs` for groupoids
+with open source map, and the rest is
+{prf:ref}`cor-gcl-open-source-cartan-value-pairs`.
 :::
 
 *Proof summary.* By Renault's reconstruction theorem $(A,D)$ is the reduced

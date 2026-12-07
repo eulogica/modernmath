@@ -7,8 +7,7 @@ preprint, with British spelling: its sections appear as subsections, its macros
 are expanded and its labels renamed, and of its introduction only the
 statements of the main results are kept. Citations of the companion preprints
 point to their own proof pages where the cited statement is reproduced there.
-The preprint has not been refereed. The last subsection derives the statements
-of [](#sec-operator-algebras) from those of the preprint.
+The preprint has not been refereed. Each result of [](#sec-operator-algebras) is proved under its statement there, from those of the preprint.
 
 (sec-cu-main-results)=
 ## Main results of the preprint
@@ -1767,19 +1766,4 @@ M(\mathrm{Aut}(B_{p,d}))\cong\mathrm{GL}_d(\mathbb{Z}_p)
 $$
 
 as a translation flow. For $d=1$ this is $\mathbb{Z}_p^\times$.
-:::
-
-(sec-cu-encyclopaedia-proofs)=
-## Proofs of statements in [](#sec-operator-algebras)
-
-:::{prf:proof}
-*Proof of {prf:ref}`thm-lupini-cuntz`.* This is {prf:ref}`thm-cu-main`.
-:::
-
-:::{prf:proof}
-*Proof of {prf:ref}`ex-lupini-stable-cuntz`.* By {prf:ref}`cor-cu-k1zero` the quotient is $\mathrm{Aut}(K_0(A))$ when
-$K_1(A)=0$, and {prf:ref}`cor-cu-cuntz-stable` computes the universal
-minimal flows: $(\mathbb{Z}/(n-1))^\times$ for $2\leq n<\infty$, and
-$\{1,-1\}$ for $\mathcal{O}_\infty\otimes\mathcal{K}$. For $n=2$ and $n=3$ the
-group $(\mathbb{Z}/(n-1))^\times$ is trivial.
 :::

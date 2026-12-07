@@ -7,8 +7,7 @@ preprint, with British spelling: its sections appear as subsections, its macros
 are expanded and its labels renamed, and of its introduction only the
 statements of the main results are kept. Citations of the companion preprints
 point to their own proof pages where the cited statement is reproduced there.
-The preprint has not been refereed. The last subsection derives the statements
-of [](#sec-maps-transformations) from those of the preprint.
+The preprint has not been refereed. Each result of [](#sec-maps-transformations) is proved under its statement there, from those of the preprint.
 
 (sec-pw-umf)=
 ## General principles and pointwise completions
@@ -1765,39 +1764,16 @@ M(\operatorname{PU}(A)_{\mathrm w})
 $$
 :::
 
-*Proof.*
+:::{prf:proof}
 For $C(X)$, the finite-dimensional irreducible representations are the
 characters indexed by $X$. The second assertion is the empty-product case of
 {prf:ref}`thm-pw-projective-nuclear-weak-umf`. The identification
 $\mathcal Q_A\cong\mathcal B_A$ in the proof of
 {prf:ref}`cor-pw-nuclear-weak-examples` intertwines the two diagonal scalar
 circles, which gives the last formula.
-$\square$
+:::
+
 The weak-topological projective unitary formula is a consequence of the
 preceding completion argument. For $A=M_n(\mathbb C)$,
 the formula reduces, as it should, to the compact group
 $\operatorname{PU}(n)=\mathrm U(n)/\mathbb T$.
-
-(sec-pw-encyclopaedia-proofs)=
-## Proofs of the statements in [](#sec-maps-transformations)
-
-:::{prf:proof}
-*Proof of {prf:ref}`thm-lupini-cp`.* This is the first assertion of {prf:ref}`thm-pw-cp-umf`.
-:::
-
-:::{prf:proof}
-*Proof of {prf:ref}`thm-lupini-aut-measure`.* This is {prf:ref}`thm-pw-measure-aut-umf`.
-:::
-
-:::{prf:proof}
-*Proof of {prf:ref}`thm-lupini-lp`.* This is {prf:ref}`thm-pw-lp-isometry-umf`.
-:::
-
-:::{prf:proof}
-*Proof of {prf:ref}`thm-lupini-wreath`.* This is {prf:ref}`thm-pw-metrizable-fibre-wreath-umf`.
-:::
-
-:::{prf:proof}
-*Proof of {prf:ref}`thm-lupini-nuclear`.* The formula and the extreme amenability are {prf:ref}`thm-pw-nuclear-weak-umf`;
-the formula for $U(C(X))$ is part (1) of {prf:ref}`cor-pw-nuclear-weak-examples`.
-:::
