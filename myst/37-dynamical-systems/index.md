@@ -2,15 +2,18 @@
 # Dynamical systems and ergodic theory
 
 This area of [ModernMath](#sec-modernmath) is the area 37-XX of MSC2020, the
-Mathematics Subject Classification. Its entries treat the topological dynamics
-of topological groups, in the sub-area 37Bxx Topological dynamics, with an
-emphasis on universal minimal flows. Permanent tags assigned in this area
+Mathematics Subject Classification. Its entries treat the classification of
+measure-preserving actions, in the sub-area 37Axx Ergodic theory, and the
+topological dynamics of topological groups, in the sub-area 37Bxx Topological
+dynamics, with an emphasis on universal minimal flows. Permanent tags assigned in this area
 begin with G; items that already had a tag keep it.
 
 Its entries are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
 the [tree of ModernMath](https://modernmath.com/msc/37-XX/) shows the area
-with its sub-areas and subjects. *37Bxx Topological dynamics* introduces
+with its sub-areas and subjects. *37Axx Ergodic theory* treats the
+[classification of measure-preserving actions](#sec-measure-preserving-classification)
+up to conjugacy and orbit equivalence, measured by Borel reducibility. *37Bxx Topological dynamics* introduces
 [flows](#sec-flows), [minimal flows](#sec-minimal),
 [the greatest ambit](#sec-ambit), [the universal minimal flow](#sec-umf),
 [extremely amenable groups](#sec-ea), whose universal minimal flow is a point,
@@ -32,10 +35,13 @@ groups of [zero-dimensional spaces](#sec-zero-dim) and of
 operator algebras: [a catalogue of extremely amenable groups](#sec-ea-catalogue),
 [groups of maps and of measure-space transformations](#sec-maps-transformations),
 [automorphism groups of C\*-algebras](#sec-operator-algebras) and
-[inductive limits of compact Lie groups](#sec-inductive-limits). The entries
+[inductive limits of compact Lie groups](#sec-inductive-limits), and closes
+with the Borel complexity of
+[topological conjugacy of subshifts](#sec-subshift-conjugacy). The entries
 of proofs, from [](#sec-proofs-maps-transformations) to
 [](#sec-proofs-inductive-limits), reproduce the proofs of the results of the
-last three of these entries.
+entries on groups of maps, on automorphism groups of C\*-algebras and on
+inductive limits.
 
 Many of the groups studied here are Polish groups, the subject of entries of
 the area [Topological groups, Lie groups](#sec-about-topological-groups); the
@@ -44,7 +50,11 @@ on [automorphism groups of countable structures](#sec-automorphism-groups).
 The [AF algebras](#sec-af-algebras) and the
 [Cuntz algebras](#sec-cuntz-algebras), whose automorphism groups appear in this
 area, are introduced in the area
-[Functional analysis](#sec-about-functional-analysis).
+[Functional analysis](#sec-about-functional-analysis). The entries on
+measure-preserving actions and on subshifts measure classification problems by
+the Borel reducibility of the area
+[Mathematical logic and foundations](#sec-about-mathematical-logic), with the
+[countable Borel equivalence relations](#sec-countable-borel) as benchmarks for subshifts.
 
 **Conventions.** Topological groups and compact spaces are Hausdorff. Actions
 are left actions. Conventions on left and right uniform structures differ
