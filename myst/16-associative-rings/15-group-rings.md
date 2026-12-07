@@ -16,7 +16,7 @@ the free left $R$-module with basis $G$, with the multiplication
 $\bigl(\sum_ir_ig_i\bigr)\bigl(\sum_js_jh_j\bigr)=\sum_{i,j}r_is_j\,g_ih_j$. A
 *trivial unit* of $RG$ is an element $rg$ with $r$ a unit of $R$ and
 $g\in G$ (Section 1.8 of {cite}`ClayRolfsen2016`).
-For group rings over fields see also {prf:ref}`thm-maschke`, {prf:ref}`prop-infinite-group-ring` and {prf:ref}`thm-rickart`.
+For group rings over fields see also {prf:ref}`thm-maschke` and {prf:ref}`prop-infinite-group-ring`, and for real and complex group algebras see also {prf:ref}`thm-rickart`.
 :::
 
 :::{prf:example}

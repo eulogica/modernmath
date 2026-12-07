@@ -15,7 +15,7 @@ $\mathrm{LO}(\mathbb{N})$ by transporting orders: $a\mathrel{(g\cdot{<})}b$ if
 and only if $g^{-1}(a)<g^{-1}(b)$. This makes $\mathrm{LO}(\mathbb{N})$ an
 $S_\infty$-flow. For a group $G$, the left orders of $G$, the linear orders of
 the set $G$ invariant under left multiplication, form the space
-$\mathrm{LO}(G)$ of {prf:ref}`def-space-of-orders`.
+$\mathrm{LO}(G)$; see also {prf:ref}`def-space-of-orders`.
 :::
 
 :::{figure} ../../figures/transported-order.svg

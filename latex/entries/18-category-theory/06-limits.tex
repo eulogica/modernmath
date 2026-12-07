@@ -57,7 +57,7 @@ the diagrams with finitely many morphisms.
   \emph{kernel pair} \cite[Definition~3.1.15 and Example~3.5.10]{Riehl2016}.
 \item An \emph{inverse limit} is a limit of a diagram indexed by the opposite
   of the ordered set $\omega$, a tower $\cdots\to F_2\to F_1\to F_0$
-  \cite[Definition~3.1.21]{Riehl2016}; for topological groups, see
+  \cite[Definition~3.1.21]{Riehl2016}; for topological groups, see also
   Definition~\ref{def:inverse-limit}.
 \item Dually, a \emph{coproduct} $\coprod_jF_j$, an \emph{initial object}, a
   \emph{coequaliser} and a \emph{pushout} are colimits of diagrams indexed by
@@ -71,7 +71,7 @@ the diagrams with finitely many morphisms.
 \end{definition}
 
 \begin{example}\label{ex:limits}
-\uses{def:special-limits, ex:categories, ex:initial-terminal}
+\uses{def:special-limits, ex:categories, ex:initial-terminal, def:diagram-cone}
 \begin{enumerate}
 \item In $\mathbf{Set}$, the limit of a diagram $F$ is the set of cones over
   $F$ with summit a one-point set, that is, of the compatible families
@@ -98,7 +98,7 @@ the diagrams with finitely many morphisms.
 \end{example}
 
 \begin{theorem}\label{thm:limits-representable}
-\uses{def:limit, def:hom-functors, ex:limits}
+\uses{def:limit, def:hom-functors, ex:limits, def:diagram-cone}
 Let $\mathcal{C}$ be locally small. For every diagram $F\colon\mathcal{J}\to
 \mathcal{C}$ that has a limit, and every object $X$, there are isomorphisms,
 natural in $X$,
@@ -112,7 +112,7 @@ limits of sets \cite[Theorems~3.4.2 and~3.4.7]{Riehl2016}.
 \end{theorem}
 
 \begin{proposition}[Freyd]\label{prop:freyd-preorder}
-\uses{def:limit, ex:categories}
+\uses{def:limit, ex:categories, def:diagram-cone}
 Let $\kappa$ be a cardinal. A category with fewer than $\kappa$ morphisms in
 which every diagram with fewer than $\kappa$ morphisms has a limit is a
 preorder: it has at most one morphism between any two objects. The same holds

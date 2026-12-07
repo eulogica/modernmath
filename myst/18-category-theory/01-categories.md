@@ -142,9 +142,9 @@ need not be an isomorphism: the inclusion $\mathbb{Z}\to\mathbb{Q}$ is monic
 and epic in the category of unital rings, but there is no ring homomorphism
 $\mathbb{Q}\to\mathbb{Z}$ (Example 1.2.10 of {cite}`Riehl2016`). In the category of
 topological spaces the isomorphisms are the homeomorphisms, which is more than
-being a continuous bijection (Example 1.1.10 of {cite}`Riehl2016`). A similar
+being a continuous bijection (Example 1.1.10 of {cite}`Riehl2016`). For a similar
 example among topological groups, the inclusion of the discrete group
-$\mathbb{Q}$ in $\mathbb{R}$, is in {prf:ref}`ex-rationals-in-reals`.
+$\mathbb{Q}$ in $\mathbb{R}$, see also {prf:ref}`ex-rationals-in-reals`.
 :::
 
 :::{prf:definition} Initial, terminal and zero objects

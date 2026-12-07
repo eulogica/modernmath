@@ -180,9 +180,8 @@ completion: for distinct $x_1,x_2,\dots\in X$, the cycles $f_n$ sending
 $x_i$ to $x_{i+1}$ for $i<n$ and $x_n$ to $x_1$ form a left Cauchy sequence
 converging pointwise to a map of $X$ onto $X\setminus\{x_1\}$
 (Proposition 7.1.29 of {cite}`AussenhoferDikranjanGiordanoBruno2022`). For
-$X=\mathbb{N}$ this is the Polish group $S_\infty$ of
-{prf:ref}`ex-s-infinity`, which has no compatible complete left-invariant
-metric.
+$X=\mathbb{N}$ this is the Polish group $S_\infty$, which has no compatible
+complete left-invariant metric; see also {prf:ref}`ex-s-infinity`.
 :::
 
 :::{prf:proposition} Completions of linear topologies

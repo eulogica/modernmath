@@ -97,7 +97,13 @@ A *geometric morphism* $\phi\colon\mathcal{A}\to\mathcal{B}$ between
 categories with finite limits is a pair of functors $\phi^*\colon\mathcal{B}
 \to\mathcal{A}$ and $\phi_*\colon\mathcal{A}\to\mathcal{B}$ such that $\phi^*$
 is left adjoint to $\phi_*$ and preserves finite limits
-(Definition 2.12.1 of {cite}`Borceux1994Vol3`). For locales $\Omega$ and
+(Definition 2.12.1 of {cite}`Borceux1994Vol3`).
+:::
+
+:::{prf:proposition} Geometric morphisms of locales and of spaces
+:label: prop-geometric-morphisms
+
+For locales $\Omega$ and
 $\mathcal{M}$, the morphisms of locales $\Omega\to\mathcal{M}$ correspond to the
 isomorphism classes of geometric morphisms between their toposes of sheaves,
 and the points of a locale to the isomorphism classes of geometric morphisms
@@ -105,5 +111,5 @@ from $\mathbf{Set}$ to its topos of sheaves
 (Theorem 2.12.2 and Corollary 2.12.3 of {cite}`Borceux1994Vol3`). For sheaves of
 abelian groups on spaces, the inverse and direct images of a continuous map
 ({prf:ref}`def-direct-inverse-image`) form such an adjoint pair, with an
-exact left adjoint.
+exact left adjoint ({prf:ref}`prop-direct-inverse-image`).
 :::

@@ -7,7 +7,10 @@ the results stated in [](#sec-inductive-limits). The text is that of
 the preprint, with British spelling: its sections appear as subsections, its
 macros are expanded and its labels renamed, and its introduction is reduced to
 the statements of the main results and the notation they use. The preprint has
-not been refereed. Each result of [](#sec-inductive-limits) is proved under its statement there, from those of the preprint; the last subsection proves the remaining main results of the preprint.
+not been refereed. Each result of [](#sec-inductive-limits) is proved under its statement there, from those of the preprint; the last subsection proves the remaining main results of the preprint. Where the encyclopaedia requires a reference that only points to another
+statement to say so, the reproduced text is amended: here, the proof of
+{prf:ref}`thm-ind-oliver` refers to the hypotheses of
+{prf:ref}`thm-ind-main` with “compare”.
 
 (sec-ind-main-results)=
 ## Main results of the preprint
@@ -291,7 +294,7 @@ to subgroups {cite}`Oliver1976`, pp. 92–93. Proposition 8 of
 separating family. It is nonempty because it contains the trivial
 subgroup, and it is conjugation invariant because its defining condition
 is intrinsic. Theorem 4 of {cite}`Oliver1976`, p. 94 gives precisely
-{eq}`eq-ind-fixed-sets`. For $K$ as in {prf:ref}`thm-ind-main`, the two
+{eq}`eq-ind-fixed-sets`. For $K$ as in the main theorem (compare {prf:ref}`thm-ind-main`), the two
 statements are combined in Theorem 5 of {cite}`Oliver1976`, p. 96.
 :::
 
