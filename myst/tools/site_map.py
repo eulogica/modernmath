@@ -40,7 +40,9 @@ nothing the second time.
     codes, and a link to it in the interactive tree (msc/tools/pages.py).
   * The line "% map-of-the-encyclopaedia" in index.md becomes the map, drawn by
     widgets/encyclopaedia-map.mjs from data that latex/tools/site_map.py reads
-    from the LaTeX sources.
+    from the LaTeX sources, and the line "% search-of-modernmath" the search box of
+    widgets/search-box.mjs, which loads the search of every view (/search/search.js,
+    latex/tools/search.py).
   * mystmd shows page titles (in the heading, the sidebar, the breadcrumbs, the
     links to other pages and the browser tab) and the titles in its
     bibliographies as plain text, so maths there would appear as raw TeX. Each
@@ -73,6 +75,7 @@ import atlas  # noqa: E402  (latex/tools/atlas.py)
 SITE = layout.SITE
 FORMAL = formal.Formal()
 MARK = "% map-of-the-encyclopaedia"
+SEARCH_MARK = "% search-of-modernmath"
 AREAS = "% areas-of-modernmath"
 PLACE = "% place-in-the-tree"
 PROOFS_MARK = "% proofs-section"
@@ -559,8 +562,12 @@ def main():
         block = ("## Map of ModernMath\n\n"
                  ":::{anywidget} ./widgets/encyclopaedia-map.mjs\n"
                  ":class: col-page-right\n" + data + "\n:::")
-        index.write_text(text.replace(MARK, block, 1))
+        text = text.replace(MARK, block, 1)
         print("Drew the map of the encyclopaedia in index.md")
+    if SEARCH_MARK in text:
+        text = text.replace(SEARCH_MARK, ":::{anywidget} ./widgets/search-box.mjs\n{}\n:::", 1)
+        print("Put the search box on the front page")
+    index.write_text(text)
 
     # The root of the tree of ModernMath is the home page: list its children, the
     # areas of MSC2020 (msc/tools/pages.py writes a page for every node at /msc/).

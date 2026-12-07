@@ -14,6 +14,8 @@ description: A living encyclopaedia of modern mathematics, with linked definitio
 :class: la-monogram
 ```
 
+% search-of-modernmath
+
 ModernMath is a reference work on modern mathematics, made of linked entries.
 They are arranged in the tree of the Mathematics Subject Classification: each
 area covers one field, and each entry one topic within it: its
@@ -36,7 +38,11 @@ cite results by tag, not by number. Its navigation menu leads to the
 dependency graph of ModernMath, to the list of all tags and to a
 [PDF](https://modernmath.com/latex/modernmath.pdf) of the whole work. On both
 sites, each statement is followed by links to what it uses, to what uses it,
-to its tag and to its proof tree.
+to its tag and to its proof tree. The
+[search of ModernMath](https://modernmath.com/search/), also in a box or the
+menu of every page, finds statements by title, tag, label or number, entries,
+areas and classes of MSC2020, and links each result to every view that shows it;
+on this site, Ctrl K or Command K also searches the words of the pages.
 
 Every theorem, proposition, lemma and corollary carries a flag that says what
 evidence there is for it: *certified* (full green), when a proof assistant

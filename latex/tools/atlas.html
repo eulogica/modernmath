@@ -85,7 +85,7 @@
   <div class="sub" id="source"></div>
 </header>
 <div class="bar">
-  <input type="search" id="q" placeholder="Find a statement, an entry, an area or an MSC2020 code" aria-label="Find a statement, an entry, an area or an MSC2020 code">
+  <input type="search" id="q" placeholder="Search ModernMath (/)" aria-label="Search ModernMath: statements, entries, areas and classes of MSC2020">
   <label><input type="checkbox" id="rems" checked> remarks and examples</label>
   <label><input type="checkbox" id="closure"> everything the selection rests on</label>
   <button class="b" id="home" type="button">Whole atlas</button>
@@ -103,6 +103,7 @@
   </div>
   <aside id="side" aria-live="polite"></aside>
 </main>
+<script src="../search/search.js"></script>
 <script>
 const DATA = %%DATA%%;
 const KNAME = {T:"Theorem", P:"Proposition", C:"Corollary", L:"Lemma", D:"Definition", R:"Remark", E:"Example", J:"Conjecture"};
@@ -492,11 +493,22 @@ function search(q) {
   });
   $("side").innerHTML = `<h2>Found</h2><ul id="matches">${out.slice(0, 60).join("") || `<li class="note">Nothing matches “${esc(q)}”.</li>`}</ul>`;
 }
-$("q").addEventListener("input", ev => search(ev.target.value));
-$("q").addEventListener("keydown", ev => {
-  if (ev.key === "Enter") { const b = $("side").querySelector("[data-go]"); if (b) { go(b.dataset.go); ev.target.value = ""; } }
-  if (ev.key === "Escape") { ev.target.value = ""; panel(); }
-});
+// The search of ModernMath (/search/search.js): what the atlas shows opens here (its
+// links to the atlas change only the address); anything else opens in its own view.
+if (window.MMSearch) MMSearch.attach($("q"), { here: "atlas", onPick: (r) => {
+  const h = r.type === "s" ? "s=" + r.id : r.type === "e" ? "entry=" + r.id : r.type === "a" ? "area=" + r.id
+    : r.type === "c" && r.count ? "msc=" + r.id : "";
+  const known = h && (r.type !== "s" || ST.some(s => s.id === r.id));
+  if (!known) return false;
+  $("q").value = ""; go(h); return true;
+} });
+else {
+  $("q").addEventListener("input", ev => search(ev.target.value));
+  $("q").addEventListener("keydown", ev => {
+    if (ev.key === "Enter") { const b = $("side").querySelector("[data-go]"); if (b) { go(b.dataset.go); ev.target.value = ""; } }
+    if (ev.key === "Escape") { ev.target.value = ""; panel(); }
+  });
+}
 $("rems").onchange = () => render(false);
 $("closure").onchange = () => render(false);
 document.addEventListener("keydown", ev => { if (ev.key === "Escape" && document.activeElement !== $("q")) go(""); });

@@ -339,9 +339,10 @@ def page(t, code, catalogue_records=()):
 <meta name="description" content="{esc(f'{code} {title_plain}: its place in the tree of ModernMath (MSC2020), its children and its cross-references.')}">
 <link rel="icon" href="/favicon.ico">
 <link rel="stylesheet" href="{BASE}msc.css">
+<script src="/search/search.js" defer></script>
 {MATHJAX}
 </head><body>
-<header class="top"><a class="home" href="/">ModernMath</a><nav aria-label="ModernMath"><a href="{BASE}">Tree and cross-reference graph</a><a href="/latex/">LaTeX version</a><a href="/proof-tree/">Proof tree</a><a href="/atlas/">Atlas</a></nav></header>
+<header class="top"><a class="home" href="/">ModernMath</a><nav aria-label="ModernMath"><a href="{BASE}">Tree and cross-reference graph</a><a href="/latex/">LaTeX version</a><a href="/proof-tree/">Proof tree</a><a href="/atlas/">Atlas</a></nav><form class="mm-search" action="/search/" role="search"><input type="search" name="q" placeholder="Search ModernMath (/)" aria-label="Search ModernMath"></form></header>
 <main>
 <nav class="crumbs" aria-label="Path from the root">{crumbs}<span>{esc(code)}</span></nav>
 <h1><span class="code">{esc(code)}</span> {tex(t.title(code))}</h1>
