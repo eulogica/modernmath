@@ -1,0 +1,119 @@
+\section{$F_\sigma$ equivalence relations and countable powers}\label{sec:fsigma-pi03-relations}
+
+Low in the Borel hierarchy there are already many benchmark equivalence
+relations. Among the $F_\sigma$ ones, the coset relation of $\ell^\infty$ is
+universal for the $K_\sigma$ equivalence relations (Rosendal). Countable powers
+and Friedman--Stanley jumps of $F_\sigma$ relations give $\boldsymbol{\Pi}^0_3$
+relations, the simplest of which, $E_0^{\mathbb{N}}$, is not reducible to any
+$\boldsymbol{\Sigma}^0_3$ equivalence relation.
+
+\begin{definition}[$K_\sigma$ equivalence relations]\label{def:ell-infinity}
+\uses{def:ellp, def:borel-hierarchy}
+An equivalence relation on a Polish space $X$ is $K_\sigma$ if it is a
+countable union of compact subsets of $X\times X$. Let $\ell^\infty$ be the
+set of bounded sequences in $\mathbb{R}^{\mathbb{N}}$. For $1\leq p\leq\infty$,
+$\ell^p$ is an $F_\sigma$ subgroup of $\mathbb{R}^{\mathbb{N}}$, and its coset
+equivalence relation $x\mathrel{E_{\ell^p}}y\iff x-y\in\ell^p$ is an $F_\sigma$
+equivalence relation on $\mathbb{R}^{\mathbb{N}}$ \cite[Section~8.4]{Gao2009}.
+The relations $E_0$, $E_\infty$, $E_1$ and $E_{\ell^p}$ for $1\leq p\leq\infty$
+are $K_\sigma$ \cite[Exercise~8.4.3]{Gao2009}.
+\end{definition}
+
+\begin{theorem}[Rosendal]\label{thm:rosendal}
+\uses{def:ell-infinity}
+Every $K_\sigma$ equivalence relation on a Polish space is Borel reducible to
+$E_{\ell^\infty}$ \cite[Theorem~8.4.2]{Gao2009}. Also $E_0\leq_BE_{\ell^p}$ for
+every $1\leq p\leq\infty$ \cite[Lemma~8.4.1]{Gao2009}.
+\end{theorem}
+
+\begin{corollary}\label{cor:ell-infinity-not-orbit}
+\uses{thm:rosendal, thm:e1-orbit}
+$E_1\leq_BE_{\ell^\infty}$, so $E_{\ell^\infty}$ is not Borel reducible to the
+orbit equivalence relation of any Borel action of a Polish group, and
+$\ell^\infty$ is not a Polishable subgroup of $\mathbb{R}^{\mathbb{N}}$. For $1\leq p<\infty$, on the other hand,
+$E_1\not\leq_BE_{\ell^p}$ \cite[Section~8.4]{Gao2009}.
+\end{corollary}
+
+\begin{proof}
+$E_1$ is $K_\sigma$, so $E_1\leq_BE_{\ell^\infty}$ by
+Theorem~\ref{thm:rosendal}. By Theorem~\ref{thm:e1-orbit}, $E_1$ is not Borel
+reducible to an orbit equivalence relation of a Borel action of a Polish group,
+hence neither is $E_{\ell^\infty}$. The coset relation of a Polishable subgroup
+is such an orbit equivalence relation, and so is $E_{\ell^p}$ for $p<\infty$,
+since $\ell^p$ is a Polishable subgroup of $\mathbb{R}^{\mathbb{N}}$
+(Definition~\ref{def:ellp}).
+\end{proof}
+
+\begin{definition}[Countable powers]\label{def:power}
+\uses{def:borel-reduction}
+The \emph{power} of an equivalence relation $E$ on a standard Borel space $X$ is
+the equivalence relation $E^{\mathbb{N}}$ on $X^{\mathbb{N}}$ given by
+$(x_n)\mathrel{E^{\mathbb{N}}}(y_n)\iff x_n\mathrel{E}y_n$ for all $n$
+\cite[Definition~8.5.1]{Gao2009}. Then $E\leq_BE^{\mathbb{N}}$, $E\leq_BF$
+implies $E^{\mathbb{N}}\leq_BF^{\mathbb{N}}$, and
+$(E^{\mathbb{N}})^{\mathbb{N}}\sim_BE^{\mathbb{N}}$; if $E$ is
+$\boldsymbol{\Pi}^0_\alpha$, so is $E^{\mathbb{N}}$; and if $E$ is the orbit
+equivalence relation of an action of a Polish group $G$, then $E^{\mathbb{N}}$
+is that of an action of $G^{\mathbb{N}}$ \cite[Section~8.5]{Gao2009}. In
+particular $E_0^{\mathbb{N}}$ is a $\boldsymbol{\Pi}^0_3$ equivalence
+relation.
+\end{definition}
+
+\begin{theorem}\label{thm:e0-power-not-sigma3}
+\uses{def:power, def:e0, def:complete-set}
+$E_0^{\mathbb{N}}$ is not Borel reducible to any $\boldsymbol{\Sigma}^0_3$
+equivalence relation on a Polish space \cite[Theorem~8.5.2]{Gao2009}. Hence
+the same holds for $E^{\mathbb{N}}$ whenever $E_0\leq_BE$.
+\end{theorem}
+
+\begin{proof}[Proof of the second statement]
+If $E_0\leq_BE$, then $E_0^{\mathbb{N}}\leq_BE^{\mathbb{N}}$ by
+Definition~\ref{def:power}, so a reduction of $E^{\mathbb{N}}$ to a
+$\boldsymbol{\Sigma}^0_3$ relation would give one of $E_0^{\mathbb{N}}$.
+\end{proof}
+
+\begin{definition}[Measure equivalence]\label{def:measure-equivalence}
+\uses{def:borel-hierarchy}
+Let $M$ be the Polish space of Borel probability measures on $2^{\mathbb{N}}$.
+For $\mu,\nu\in M$, $\mu\ll\nu$ if $\nu(A)=0$ implies $\mu(A)=0$ for every Borel
+set $A$, and $\mu\equiv_m\nu$ if $\mu\ll\nu$ and $\nu\ll\mu$. The relation
+$\ll$ is $\boldsymbol{\Pi}^0_3$, so the \emph{measure equivalence relation}
+$\equiv_m$ is a $\boldsymbol{\Pi}^0_3$ equivalence relation
+\cite[Section~8.5]{Gao2009}.
+\end{definition}
+
+\begin{proposition}\label{prop:pi03-reductions}
+\uses{def:power, def:measure-equivalence, def:jump, def:ellp}
+The following reductions hold among $\boldsymbol{\Pi}^0_3$ equivalence
+relations.
+\begin{enumerate}
+\item $E_0^{\mathbb{N}}\leq_BE_{c_0}$ \cite[Lemma~8.5.3]{Gao2009}, and
+  $(E_{c_0})^{\mathbb{N}}\sim_BE_{c_0}$ \cite[Exercise~8.5.2]{Gao2009}.
+\item $E_0^{\mathbb{N}}\leq_B{=^+}$ \cite[Lemma~8.5.4]{Gao2009}.
+\item ${=^+}\leq_B{\equiv_m}$ \cite[Lemma~8.5.5]{Gao2009}.
+\item $({=^+})^{\mathbb{N}}\sim_B{=^+}$ and
+  $(\equiv_m)^{\mathbb{N}}\sim_B{\equiv_m}$ \cite[Exercise~8.5.4]{Gao2009}.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}[Proof of (3)]
+Assign to each sequence $(s_n)$ in $2^{\mathbb{N}}$ the probability measure
+$\mu=\sum_n2^{-n-1}\delta_{s_n}$, where $\delta_s$ is the point mass at $s$.
+This map is continuous, and $\mu(A)=0$ exactly when $A$ misses
+$\{s_n : n\in\mathbb{N}\}$, so two such measures are equivalent if and only if
+the sequences enumerate the same set \cite[proof of Lemma~8.5.5]{Gao2009}.
+\end{proof}
+
+\begin{remark}\label{rem:measure-equivalence}
+\uses{def:measure-equivalence, thm:e1-orbit, thm:dougherty-hjorth}
+Gao records, without proof, that the spectral theorem makes $\equiv_m$ Borel
+bireducible with the orbit equivalence relation of the conjugation action of
+the unitary group of a separable Hilbert space on itself, so that $E_1$ is not
+Borel reducible to $\equiv_m$ by Theorem~\ref{thm:e1-orbit}; that Kakutani's
+work on product measures shows $E_{\ell^2}\leq_B{\equiv_m}$, hence
+$E_{\ell^p}\leq_B{\equiv_m}$ for $1\leq p\leq2$ by
+Theorem~\ref{thm:dougherty-hjorth}; and that Hjorth and Kechris proved that an
+equivalence relation Borel reducible to $E_0^{\mathbb{N}}$ is either
+hyperfinite or Borel bireducible with $E_0^{\mathbb{N}}$
+\cite[Section~8.5]{Gao2009}.
+\end{remark}

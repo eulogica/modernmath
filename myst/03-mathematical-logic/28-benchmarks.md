@@ -90,10 +90,13 @@ since a countable Borel equivalence relation that is hypersmooth is hyperfinite
 
 Many more benchmarks are known, among them the relation $E_{\ell^\infty}$,
 which is universal for $K_\sigma$ equivalence relations
-(Theorem 8.4.2 of {cite}`Gao2009`), the relation $E_{c_0}$, the countable power
-$E_0^{\mathbb{N}}$ and the measure equivalence relation $\equiv_m$
-(Section 8.5 of {cite}`Gao2009`); Gao's roadmap of the Borel reductions among them
-is Figure 15.1 of {cite}`Gao2009`. Among countable Borel equivalence relations
+({prf:ref}`thm-rosendal`) (Theorem 8.4.2 of {cite}`Gao2009`), the relation
+$E_{c_0}$, the countable power $E_0^{\mathbb{N}}$ and the measure equivalence
+relation $\equiv_m$ ({prf:ref}`prop-pi03-reductions`)
+(Section 8.5 of {cite}`Gao2009`), and isometry of Polish metric spaces, which is
+Borel bireducible with $E_{\mathrm{orb}}$
+({prf:ref}`thm-clemens-gao-kechris`); Gao's roadmap of the Borel reductions
+among them is Figure 15.1 of {cite}`Gao2009`. Among countable Borel equivalence relations
 alone, $\leq_B$ contains every Borel partial order
 ({prf:ref}`thm-adams-kechris`) {cite}`AdamsKechris2000`.
 :::

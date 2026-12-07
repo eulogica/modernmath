@@ -59,7 +59,7 @@ Theorem~\ref{thm:dougherty-hjorth} and the argument above.
 \end{proof}
 
 \begin{proposition}\label{prop:benchmark-nonreductions}
-\uses{thm:benchmark-reductions, cor:ellp-not-classifiable, thm:e-infinity-not-hyperfinite, def:e1, thm:djk}
+\uses{thm:benchmark-reductions, cor:ellp-not-classifiable, thm:e-infinity-not-hyperfinite, def:e1, thm:djk, thm:e1-orbit, thm:e1-not-countable}
 \begin{enumerate}
 \item $E_1$ is not Borel reducible to any orbit equivalence relation of a Borel
   action of a Polish group, in particular not to $E_{\mathrm{orb}}$ or to any
@@ -84,13 +84,16 @@ Theorem~\ref{thm:e-infinity-not-hyperfinite}.
 \end{proof}
 
 \begin{remark}\label{rem:roadmap}
-\uses{thm:benchmark-reductions, thm:adams-kechris}
+\uses{thm:benchmark-reductions, thm:adams-kechris, thm:rosendal, prop:pi03-reductions, thm:clemens-gao-kechris}
 Many more benchmarks are known, among them the relation $E_{\ell^\infty}$,
 which is universal for $K_\sigma$ equivalence relations
-\cite[Theorem~8.4.2]{Gao2009}, the relation $E_{c_0}$, the countable power
-$E_0^{\mathbb{N}}$ and the measure equivalence relation $\equiv_m$
-\cite[Section~8.5]{Gao2009}; Gao's roadmap of the Borel reductions among them
-is \cite[Figure~15.1]{Gao2009}. Among countable Borel equivalence relations
+(Theorem~\ref{thm:rosendal}) \cite[Theorem~8.4.2]{Gao2009}, the relation
+$E_{c_0}$, the countable power $E_0^{\mathbb{N}}$ and the measure equivalence
+relation $\equiv_m$ (Proposition~\ref{prop:pi03-reductions})
+\cite[Section~8.5]{Gao2009}, and isometry of Polish metric spaces, which is
+Borel bireducible with $E_{\mathrm{orb}}$
+(Theorem~\ref{thm:clemens-gao-kechris}); Gao's roadmap of the Borel reductions
+among them is \cite[Figure~15.1]{Gao2009}. Among countable Borel equivalence relations
 alone, $\leq_B$ contains every Borel partial order
 (Theorem~\ref{thm:adams-kechris}) \cite{AdamsKechris2000}.
 \end{remark}
