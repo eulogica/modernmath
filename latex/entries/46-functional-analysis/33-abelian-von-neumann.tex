@@ -1,0 +1,92 @@
+\section{Abelian von Neumann algebras}\label{sec:abelian-von-neumann}
+
+Abelian von Neumann algebras are the algebras $L^\infty(Z,\nu)$ of measure
+theory, acting by multiplication; a commutative C*-algebra is a $C(X)$, and
+taking its weak closure in a representation replaces continuous functions by
+bounded measurable ones. The maximal abelian subalgebras of a von Neumann
+algebra contain its centre and control it: an algebra of operators is a von
+Neumann algebra as soon as its maximal abelian subalgebras are.
+
+\begin{definition}[Maximal abelian subalgebras]\label{def:masa}
+\uses{def:von-neumann-algebra}
+A commutative C*-subalgebra $A$ of a C*-algebra $B$ is \emph{maximal
+commutative}, or a \emph{maximal abelian subalgebra} (a \emph{masa}), if it
+is not contained in a larger commutative C*-subalgebra of $B$; it then
+contains the centre of $B$. A commutative C*-subalgebra $A$ of a von Neumann
+algebra $M$ is maximal commutative if and only if $A=A'\cap M$; in particular
+$A$ is maximal commutative in $B(H)$ if and only if $A=A'$
+\cite[2.8.1]{Pedersen2018}, and it is then a von Neumann algebra, being a
+commutant (Definition~\ref{def:von-neumann-algebra}).
+\end{definition}
+
+\begin{theorem}[Structure of abelian von Neumann algebras]\label{thm:abelian-vn-structure}
+\uses{def:masa, thm:commutative-gelfand-naimark, thm:borel-functional-calculus}
+Let $Z$ be an abelian von Neumann algebra on a Hilbert space $H$. There are a
+locally compact space $T$ and a positive measure $\nu$ on $T$ with support $T$
+such that $Z$ is isometrically $*$-isomorphic to $L^\infty(T,\nu)$; if $H$ is
+separable, $T$ can be taken compact and second countable
+\cite[I.7.3, Theorem~1]{Dixmier1981}. Pedersen states the separable case with
+$T$ locally compact and second countable and $\nu$ a probability measure
+\cite[Theorem~3.4.4]{Pedersen2018}. Abstractly, every commutative W*-algebra is
+isomorphic to $L^\infty(\Gamma,\nu)$ for a localizable measure space
+$(\Gamma,\nu)$ \cite[Proposition~1.18.1]{Sakai1971}. Pedersen attributes the
+characterisation of arbitrary commutative von Neumann algebras to Segal
+\cite[3.4.5]{Pedersen2018}.
+\end{theorem}
+
+\begin{theorem}[Multiplication algebras]\label{thm:multiplication-masa}
+\uses{def:masa, def:von-neumann-algebra}
+Let $T$ be a locally compact space, $\nu$ a positive measure on $T$ and
+$H=L^2(T,\nu)$. For $f\in L^\infty(T,\nu)$ let $M_f$ be the operator of
+multiplication by $f$ on $H$. Then $\{M_f\}$ is a von Neumann algebra equal to
+its commutant, hence a masa in $B(H)$, and $f\mapsto M_f$ is an isometric
+$*$-isomorphism of $L^\infty(T,\nu)$ onto it
+\cite[I.7.3, Theorem~2]{Dixmier1981}. If $\nu$ is a bounded Radon measure, the
+strong closure of the algebra of multiplications by functions in $C_0(T)$ is
+this algebra \cite[Proposition~3.4.2]{Pedersen2018}.
+\end{theorem}
+
+\begin{proposition}\label{prop:masa-cyclic}
+\uses{def:masa}
+A commutative von Neumann algebra on $H$ with a cyclic vector is maximal
+commutative in $B(H)$, and the converse holds if $H$ is separable
+\cite[Proposition~2.8.3]{Pedersen2018}. More generally, a countably
+decomposable commutative von Neumann algebra (one in which every family of
+mutually orthogonal nonzero projections is countable) is a masa in $B(H)$ if
+and only if it has a cyclic and separating vector
+\cite[III.1.2.1 and~III.1.5.19]{Blackadar2006}.
+\end{proposition}
+
+\begin{theorem}\label{thm:masa-separable}
+\uses{prop:masa-cyclic, thm:multiplication-masa}
+Every maximal commutative von Neumann algebra on a separable Hilbert space is
+spatially isomorphic to an algebra $L^\infty(T,\mu)$ acting by multiplication
+on $L^2(T,\mu)$, for some locally compact, second countable Hausdorff space
+$T$ \cite[Proposition~3.4.3]{Pedersen2018}. More generally, if $Z$ is any
+commutative von Neumann algebra on $H$, then $H$ decomposes uniquely as an
+orthogonal sum $\bigoplus_nH_n$, $1\leq n\leq\infty$, of subspaces invariant
+under $Z$ such that $Z$ restricted to $H_n$ is spatially isomorphic to the
+$n$-fold amplification of $L^\infty(X_n,\mu_n)$ acting on $L^2(X_n,\mu_n)$,
+for locally finite measure spaces $(X_n,\mu_n)$
+\cite[III.1.5.18]{Blackadar2006}.
+\end{theorem}
+
+\begin{theorem}\label{thm:vn-via-masas}
+\uses{def:masa, thm:borel-functional-calculus, prop:vn-projection-lattice}
+For a C*-subalgebra $M$ of $B(H)$ the following are equivalent
+\cite[Theorem~2.8.4]{Pedersen2018}:
+\begin{enumerate}
+\item $M$ is a von Neumann algebra;
+\item $M$ contains the limit of each bounded increasing net of mutually
+  commuting self-adjoint elements of $M$;
+\item each maximal commutative C*-subalgebra of $M$ is a von Neumann
+  algebra;
+\item $M$ contains the spectral projections of each of its self-adjoint
+  elements, and the sum of every family of mutually orthogonal projections of
+  $M$.
+\end{enumerate}
+If $H$ is separable, the first part of the last condition suffices
+\cite[Corollary~2.8.8]{Pedersen2018}. Pedersen traces the idea of
+characterising von Neumann algebras by their maximal commutative subalgebras
+to Kaplansky, and the theorem is his own \cite[2.8.9]{Pedersen2018}.
+\end{theorem}
