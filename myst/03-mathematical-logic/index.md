@@ -54,7 +54,7 @@ and the other equivalence relations of computability theory have an entry of
 [their own](#sec-computability-relations). The entries of proofs,
 from [](#sec-proofs-polish-subgroups) to [](#sec-proofs-operator-ranges),
 reproduce the proofs of the results on Polish subgroups and operator ranges from
-the manuscript in which they appear.
+the paper in which they appear.
 
 These entries rely on the area
 [Topological groups, Lie groups](#sec-about-topological-groups) for Polish
@@ -84,8 +84,8 @@ $\boldsymbol{\Sigma}^1_1$, as in {cite}`Kechris1995`. In [](#sec-actions)
 the identity of a group $G$ is $1_G$, and for a closed subgroup $H$ of $G$,
 $G/H$ is the space of left cosets $gH$, as in {cite}`BeckerKechris1996`. In
 [](#sec-proofs-polish-subgroups) to [](#sec-proofs-operator-ranges), which
-reproduce the manuscript {cite}`LupiniPolishSubgroups2026`, the conventions of
-the manuscript apply: $\mathbb{N}=\{1,2,\dots\}$ and $\omega=\{0,1,\dots\}$.
+reproduce the paper {cite}`LupiniPolishSubgroupsArXiv2026`, the conventions of
+the paper apply: $\mathbb{N}=\{1,2,\dots\}$ and $\omega=\{0,1,\dots\}$.
 
 ```{toctree}
 :maxdepth: 1
