@@ -24,7 +24,7 @@ whenever $(x,y)\in V$ \cite[Chapter~II, \S2, no.~1, Definition~1]{Bourbaki1989}.
 \end{definition}
 
 \begin{definition}[Left, right, two-sided and Roelcke uniformities]\label{def:group-uniformities}
-\uses{def:uniform-structure, thm:identity-neighbourhoods}
+\uses{def:uniform-structure, thm:identity-neighbourhoods, def:ruc, rem:ruc-conventions}
 Let $G$ be a topological group. The \emph{right uniformity} of $G$ is the
 uniformity with fundamental system of entourages the sets
 $\{(x,y):yx^{-1}\in V\}$, and the \emph{left uniformity} the one with the sets
@@ -45,7 +45,7 @@ continuous for the right uniformity (Remark~\ref{rem:ruc-conventions}).
 \end{definition}
 
 \begin{proposition}\label{prop:uniformities-properties}
-\uses{def:group-uniformities, prop:continuous-homomorphisms}
+\uses{def:group-uniformities, prop:continuous-homomorphisms, def:uniform-structure}
 Let $G$ be a topological group.
 \begin{enumerate}
 \item Left and right translations are isomorphisms of the right uniformity
@@ -70,7 +70,7 @@ Let $G$ be a topological group.
 \end{proposition}
 
 \begin{proposition}\label{prop:equal-uniformities}
-\uses{prop:uniformities-properties}
+\uses{prop:uniformities-properties, def:uniform-structure}
 For a topological group $G$ the following are equivalent
 \cite[Chapter~III, \S3, Exercise~3]{Bourbaki1989}.
 \begin{enumerate}

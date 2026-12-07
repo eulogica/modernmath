@@ -25,8 +25,8 @@ group* is a group with a group topology
 that is also a homeomorphism
 (Definition 2.1.19 of {cite}`AussenhoferDikranjanGiordanoBruno2022`; Chapter III, §1, no. 3 of {cite}`Bourbaki1989`). We write $e_G$, or $e$, for
 the identity of $G$ and $\mathcal{V}(e_G)$ for the filter of its
-neighbourhoods. The Polish groups of {prf:ref}`def-polish-group` are
-the topological groups whose topology is Polish.
+neighbourhoods. For the Polish groups, the topological groups whose topology
+is Polish, see also {prf:ref}`def-polish-group`.
 :::
 
 :::{prf:example}
