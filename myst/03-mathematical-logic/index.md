@@ -49,10 +49,12 @@ of [homeomorphisms](#sec-homeomorphisms) and of
 introduce [Polish subgroups](#sec-polish-subgroups), determine
 [which Borel classes they can have](#sec-complexity-classes), and do the same
 for the ranges of continuous linear maps between
-[Fréchet and Banach spaces](#sec-operator-ranges). The entries of proofs,
+[Fréchet and Banach spaces](#sec-operator-ranges). Turing equivalence
+and the other equivalence relations of computability theory have an entry of
+[their own](#sec-computability-relations). The entries of proofs,
 from [](#sec-proofs-polish-subgroups) to [](#sec-proofs-operator-ranges),
-reproduce the proofs of these last results from the manuscript in which they
-appear.
+reproduce the proofs of the results on Polish subgroups and operator ranges from
+the manuscript in which they appear.
 
 These entries rely on the area
 [Topological groups, Lie groups](#sec-about-topological-groups) for Polish
@@ -61,6 +63,17 @@ groups, and on the area [General topology](#sec-about-general-topology) for
 [Functional analysis](#sec-about-functional-analysis) uses their analytic sets
 and Borel reductions in its entry on
 [the standard Borel space of separable Banach spaces](#sec-banach-descriptive).
+Other areas measure their own classification problems against the benchmarks of
+these entries: [finitely generated groups](#sec-fg-groups-classification)
+and [countable abelian groups](#sec-abelian-classification) in
+Group theory and generalizations,
+[measure-preserving actions](#sec-measure-preserving-classification) and
+[subshifts](#sec-subshift-conjugacy) in Dynamical systems and ergodic theory,
+[separable operator algebras](#sec-operator-algebra-classification) in
+Functional analysis,
+[compact metrizable spaces](#sec-compact-metrizable-classification) in General topology, and
+[Riemann surfaces](#sec-riemann-surfaces-classification) in Functions of a complex
+variable.
 
 **Conventions.** $\mathbb{N}=\{0,1,2,\dots\}$. The Baire space
 $\mathcal{N}=\mathbb{N}^{\mathbb{N}}$ and the Cantor space $2^{\mathbb{N}}$
@@ -73,19 +86,6 @@ $G/H$ is the space of left cosets $gH$, as in {cite}`BeckerKechris1996`. In
 [](#sec-proofs-polish-subgroups) to [](#sec-proofs-operator-ranges), which
 reproduce the manuscript {cite}`LupiniPolishSubgroups2026`, the conventions of
 the manuscript apply: $\mathbb{N}=\{1,2,\dots\}$ and $\omega=\{0,1,\dots\}$.
-
-**Status of the entries on Polish subgroups.**
-[](#sec-polish-subgroups) to [](#sec-operator-ranges) were drafted with the
-help of an AI assistant from Lupini's manuscript
-{cite}`LupiniPolishSubgroups2026` and from the full texts of the works cited,
-with the attributions and locators checked against the full texts or against
-the manuscript's own record of its verified sources, and the journal records
-against Crossref. Their terminology, in which Polish subgroups are the
-subgroups usually called Polishable, is that of the manuscript.
-[](#sec-proofs-polish-subgroups) to [](#sec-proofs-operator-ranges) reproduce
-the manuscript itself, an amended edition of the paper {cite}`LupiniJEMS2026`
-that incorporates the corrections of its Corrigendum
-{cite}`LupiniCorrigendum2026`; it has not been refereed.
 
 ```{toctree}
 :maxdepth: 1
