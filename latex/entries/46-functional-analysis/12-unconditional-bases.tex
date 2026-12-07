@@ -22,9 +22,15 @@ Proposition~2.4.4]{AlbiacKalton2006}.
 \uses{def:unconditional-convergence}
 In a Banach space $X$ every WUC series converges unconditionally if and only if
 $X$ contains no subspace isomorphic to $c_0$
-\cite[Theorem~2.4.11]{AlbiacKalton2006}, a theorem of Bessaga and
-Pe\l{}czy\'nski as attributed in \cite[Section~2.4 and
-Remark~2.4.12]{AlbiacKalton2006}. A WUC series is the same as the image of the
+\cite[Theorem~2.4.11]{AlbiacKalton2006}. Bessaga and Pe\l{}czy\'nski proved it
+for real Banach spaces, in the form that $X$ contains a subspace isomorphic to
+$c_0$ if and only if some weakly unconditionally convergent series in $X$ does
+not converge unconditionally \cite[Theorem~5]{BessagaPelczynski1958}. Their
+weakly unconditionally convergent series are those all of whose rearrangements
+are weakly Cauchy \cite[Definition~3]{BessagaPelczynski1958}, and Pe\l{}czy\'nski
+defines weakly unconditionally convergent series by the condition of
+Definition~\ref{def:unconditional-convergence} \cite[p.~220]{Pelczynski1960}.
+A WUC series is the same as the image of the
 unit vector basis of $c_0$ under a bounded operator $c_0\to X$
 \cite[Proposition~2.4.7]{AlbiacKalton2006}.
 \end{theorem}
@@ -63,6 +69,11 @@ basis, then $X$ is isomorphic to a dual space, so $c_0$ has no boundedly complet
 basis \cite[Theorem~3.2.10 and Corollary~3.2.11]{AlbiacKalton2006}.
 \end{definition}
 
+Johnson, Rosenthal and Zippin proved that a Banach space whose dual has a basis
+has a shrinking basis, so that its dual has a boundedly complete basis; this
+answers a question of Karlin \cite[Theorem~1.4 and
+Section~1]{JohnsonRosenthalZippin1971}.
+
 \begin{theorem}[James]\label{thm:james-bases}
 \uses{def:shrinking-basis, def:reflexive, thm:eberlein-smulian}
 A Banach space with a basis is reflexive if and only if the basis is boundedly
@@ -83,6 +94,17 @@ $0$, a contradiction
 \cite[proof of Theorem~1]{James1950}. Both steps use
 Theorem~\ref{thm:eberlein-smulian}.
 \end{proof}
+
+Singer characterizes the reflexivity of a Banach space with a basis by its
+basic sequences: such a space is reflexive if and only if every basic sequence
+in it is boundedly complete, if and only if every basic sequence in it is
+shrinking \cite[Theorem~2 and Corollary~1]{Singer1962}. Answering a question of
+Singer, Pe\l{}czy\'nski extends this to all Banach spaces: a Banach space $X$ is reflexive if and only if every subspace of
+$X$ with a basis is reflexive, if and only if every bounded basic sequence in
+$X$ converges weakly to $0$, if and only if every basic sequence in $X$ is
+shrinking, if and only if every basic sequence in $X$ is boundedly complete
+\cite[introduction and
+Theorem~2]{Pelczynski1962}.
 
 \begin{theorem}[James]\label{thm:james-unconditional}
 \uses{thm:james-bases, def:unconditional-basis, thm:dual-separable}

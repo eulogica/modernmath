@@ -55,9 +55,19 @@ coanalytic, and the Szlenk index is a coanalytic rank on it
 
 Coanalytic ranks give uniform versions of classical non-universality results.
 The Szlenk index of a separable space is countable exactly when its dual is
-separable (Theorem 2.8 of {cite}`Dodos2010`), and Szlenk used it to show that a
-separable space containing every separable reflexive space has non-separable
-dual (Section 2.7, item 4 of {cite}`Dodos2010`). Bourgain showed that such a space
+separable (Theorem 2.8 of {cite}`Dodos2010`). Szlenk introduced an index of this
+kind, an ordinal defined by a transfinite derivation of the dual unit ball, and
+proved that it is countable when the dual is separable and that a separable
+space has index at least that of each of its subspaces (Definitions 1.1 and 2.1
+and Propositions 2.2 and 2.3 of {cite}`Szlenk1968`). Constructing separable
+reflexive spaces of arbitrarily large countable index, he deduced that a Banach
+space containing an isomorphic copy of every separable reflexive space has
+non-separable dual (Proposition 3.2 and
+Theorem 3.3 of {cite}`Szlenk1968`; Section 2.7, item 4 of {cite}`Dodos2010`). In
+particular no separable reflexive space contains isomorphic copies of all
+separable reflexive spaces, which solves a problem of Banach and Mazur
+(introduction and Corollary 3.4 of {cite}`Szlenk1968`). Bourgain showed that a separable space containing every separable reflexive
+space
 contains $C(2^\mathbb{N})$ and so is universal for all separable Banach spaces,
 as attributed in Section 2.6, part A of {cite}`Dodos2010`.
 
