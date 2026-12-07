@@ -40,8 +40,9 @@ dependency graph of ModernMath, to the list of all tags and to a
 sites, each statement is followed by links to what it uses, to what uses it,
 to its tag and to its proof tree. The
 [search of ModernMath](https://modernmath.com/search/), also in a box or the
-menu of every page, finds statements by title, tag, label or number, entries,
-areas and classes of MSC2020, and links each result to every view that shows it;
+menu of every page, finds statements by title, tag, label, number or the words of
+their text and proofs, entries, areas and classes of MSC2020, and links each result
+to every view that shows it;
 on this site, Ctrl K or Command K also searches the words of the pages.
 
 Every theorem, proposition, lemma and corollary carries a flag that says what

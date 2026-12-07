@@ -9,10 +9,10 @@ runs before anything is built) and returns:
 
   * the entries, grouped into the strands below, with their section numbers;
   * every statement with its LaTeX number (one counter for all statements of a
-    section), title, kind and the section where its proof is;
+    section), title, kind, source text and the section where its proof is;
   * what each statement and each proof declares with \\uses;
-  * the proofs in document order, with the statement each one proves and whether
-    the proof comes straight after it;
+  * the proofs in document order, with the statement each one proves, whether the
+    proof comes straight after it, and their source text;
   * the figures, with their numbers, captions and images, and the statements whose
     proofs each one illustrates (\\illustrates);
   * the subsections, and the subsection of each statement and each proof.
@@ -224,7 +224,7 @@ def read(latex_dir):
                 follows = (target is not None and target == prev_label
                            and not text[prev_end:m.start()].strip())
                 proofs.append(dict(file=stem, target=target, section=section, follows=follows,
-                                   subsection=subsection_at(m.start()), cites=cite_keys(body),
+                                   subsection=subsection_at(m.start()), cites=cite_keys(body), text=body,
                                    uses=[x.strip() for u in USES.findall(body)
                                          for x in u.split(",") if x.strip()]))
                 continue
@@ -244,7 +244,7 @@ def read(latex_dir):
             raw.append((label, "statement", USES.findall(own), section))
             statements.append(dict(label=label, kind=env, num=f"{section}.{counter}",
                                    title=plain(title), cited="\\cite" in title,
-                                   cites=cite_keys(title + body),
+                                   cites=cite_keys(title + body), text=body,
                                    section=section, file=stem,
                                    subsection=subsection_at(m.start())))
     for label, where, found, sec in raw:
