@@ -2,7 +2,8 @@
 # General topology
 
 This area of [ModernMath](#sec-modernmath) is the area 54-XX of MSC2020, the
-Mathematics Subject Classification. Its entries treat Polish spaces, and Baire
+Mathematics Subject Classification. Its entries treat Polish spaces, the
+classification of compact metrizable spaces by Borel reducibility, and Baire
 category and automatic continuity for Polish groups. Permanent tags assigned
 in this area begin with J; items that already had a tag keep it.
 
@@ -11,7 +12,9 @@ codes; the map on the [front page](#sec-modernmath) shows these groups, and
 the [tree of ModernMath](https://modernmath.com/msc/54-XX/) shows the area
 with its sub-areas and subjects. *54Exx Topological spaces with richer
 structures* treats [Polish spaces](#sec-polish-spaces), with the Baire category
-theorem. *54Hxx Connections of general topology with other structures,
+theorem, and the
+[classification of compact metrizable spaces](#sec-compact-metrizable-classification),
+where homeomorphism is a complete orbit equivalence relation. *54Hxx Connections of general topology with other structures,
 applications* treats
 [Baire category and automatic continuity](#sec-automatic-continuity) for
 Polish groups, with the open mapping theorem for Polish groups.
@@ -24,6 +27,10 @@ area [Mathematical logic and foundations](#sec-about-mathematical-logic), and
 theorem ({prf:ref}`thm-baire-category`), and the open mapping theorem for
 Polish groups ({prf:ref}`cor-open-mapping`) contains the open mapping theorem
 for separable Banach spaces.
+[](#sec-compact-metrizable-classification) measures homeomorphism by the
+Borel reducibility of the area Mathematical logic and foundations, and it
+continues the [classification of Polish metric spaces](#sec-polish-metric-spaces)
+there.
 
 **Conventions.** $\mathbb{N}=\{0,1,2,\dots\}$, and the Baire space
 $\mathbb{N}^{\mathbb{N}}$ carries the product of the discrete topologies. A

@@ -1,0 +1,117 @@
+\section{W*-algebras and the enveloping von Neumann algebra}\label{sec:w-star-algebras}
+
+Von Neumann algebras can be characterised without reference to a Hilbert
+space: by Sakai's theorem they are exactly the C*-algebras that are dual
+Banach spaces. Every C*-algebra $A$ sits as a weakly dense subalgebra in a
+von Neumann algebra, its enveloping von Neumann algebra, which is the second
+dual $A^{**}$ and through which every representation of $A$ factors. This
+section follows Sakai's book \cite{Sakai1971}, Pedersen's book
+\cite{Pedersen2018} and Blackadar's book \cite{Blackadar2006}.
+
+\begin{definition}[W*-algebra]\label{def:w-star-algebra}
+\uses{def:cstar-algebra, def:predual}
+A \emph{W*-algebra} is a C*-algebra $M$ that is a dual space as a Banach
+space, that is, for which there is a Banach space $M_*$, a \emph{predual} of
+$M$, whose dual is isometrically isomorphic to $M$
+\cite[Definition~1.1.2]{Sakai1971}. Every von Neumann algebra is a
+W*-algebra, with predual the space of normal functionals
+(Definition~\ref{def:predual}).
+\end{definition}
+
+\begin{theorem}[Sakai]\label{thm:sakai-w-star}
+\uses{def:w-star-algebra, thm:normal-functionals}
+Let $A$ be a C*-algebra and $V$ a Banach space such that $A$ is isomorphic, as
+a Banach space, to the dual of $V$. Then $A$ has a faithful representation as
+a von Neumann algebra, in which the elements of $V$ are the normal
+functionals \cite[Theorem~3.9.8]{Pedersen2018},
+\cite[Theorem~1.16.7]{Sakai1971}. Thus the W*-algebras are, up to
+isomorphism, the von Neumann algebras. Pedersen and Blackadar attribute the
+theorem to Sakai \cite[3.9.9]{Pedersen2018}, \cite[III.2.4]{Blackadar2006}.
+\end{theorem}
+
+\begin{theorem}[Uniqueness of the predual]\label{thm:predual-unique}
+\uses{thm:sakai-w-star, def:predual}
+A W*-algebra $M$ has a unique predual: if $X$ is a Banach space whose dual is
+isometrically isomorphic to $M$, then, regarded as a subspace of
+$X^{**}\cong M^*$, $X$ is the space $M_*$ of normal functionals
+\cite[III.2.4.1]{Blackadar2006}, \cite[Corollary~1.13.3]{Sakai1971}. In
+particular the $\sigma$-weak topology of a von Neumann algebra, which is the
+weak* topology for this duality, depends only on its structure as a
+C*-algebra; Sakai attributes the equivalence of normality and
+$\sigma(M,M_*)$-continuity of positive functionals to Dixmier
+\cite[Theorem~1.13.2 and Concluding remarks on~1.13]{Sakai1971}.
+\end{theorem}
+
+\begin{theorem}\label{thm:w-star-monotone}
+\uses{thm:sakai-w-star, def:normal-functional}
+A C*-algebra $A$ is \emph{monotone complete} if every bounded increasing net in
+$A_{\mathrm{sa}}$ has a least upper bound in $A_{\mathrm{sa}}$. A monotone
+complete C*-algebra with a separating family of normal states has a normal
+isomorphism onto a von Neumann algebra \cite[3.9.2 and
+Theorem~3.9.3]{Pedersen2018}, and a C*-algebra is a W*-algebra if and only if
+every maximal commutative C*-subalgebra of it is monotone complete and it has
+a separating family of normal states \cite[III.2.4.5]{Blackadar2006}.
+Pedersen attributes the first statement to Kadison \cite[3.9.9]{Pedersen2018}.
+The hypothesis on normal states cannot be omitted: Dixmier showed that the
+algebra of bounded Borel functions on $\mathbb{R}$ modulo those vanishing
+outside a set of first category is a commutative monotone complete C*-algebra
+with no nonzero normal functionals \cite[3.9.7]{Pedersen2018}.
+\end{theorem}
+
+\begin{definition}[Enveloping von Neumann algebra]\label{def:enveloping-von-neumann}
+\uses{rem:universal-representation, def:von-neumann-algebra}
+Let $A$ be a C*-algebra and $\pi_u$ its universal representation
+(Remark~\ref{rem:universal-representation}), on the universal Hilbert space
+$H_u$. The \emph{enveloping von Neumann algebra} of $A$ is the strong closure
+of $\pi_u(A)$, the von Neumann algebra $\pi_u(A)''$; since $\pi_u$ is
+faithful, $A$ is regarded as a weakly dense C*-subalgebra of it
+\cite[3.7.6]{Pedersen2018}, \cite[III.5.2.5]{Blackadar2006}.
+\end{definition}
+
+\begin{theorem}[The second dual]\label{thm:second-dual}
+\uses{def:enveloping-von-neumann, thm:kaplansky-density, thm:normal-functionals}
+Let $A$ be a C*-algebra and $M$ its enveloping von Neumann algebra.
+Restriction to $A$ is an isometric isomorphism of $M_*$ onto $A^*$, and its
+transpose is an isometric isomorphism of $M$ onto $A^{**}$
+\cite[III.5.2.6 and~III.5.2.7]{Blackadar2006},
+\cite[Proposition~3.7.8]{Pedersen2018}. Thus $A^{**}$ carries a product,
+extending that of $A$, that makes it a W*-algebra; Blackadar notes that it is
+the Arens product \cite[III.5.2.8]{Blackadar2006}. Sakai attributes the theorem
+that $A^{**}$ is a W*-algebra containing $A$ to Sherman, and its first
+complete proofs to Takeda and to Grothendieck \cite[Theorem~1.17.2 and
+Concluding remarks on~1.17]{Sakai1971}.
+\end{theorem}
+
+\begin{theorem}\label{thm:normal-extension-representation}
+\uses{thm:second-dual, def:representation}
+For every nondegenerate representation $\pi$ of a C*-algebra $A$ on a Hilbert
+space $H$ there is a unique normal $*$-homomorphism $\pi''$ of the enveloping
+von Neumann algebra of $A$ onto $\pi(A)''$ that extends $\pi$
+\cite[Theorem~3.7.7]{Pedersen2018}, \cite[III.5.2.9]{Blackadar2006}. Its
+kernel is $A^{**}(1-c(\pi))$ for a unique central projection $c(\pi)$ of
+$A^{**}$, the \emph{central cover} of $\pi$, and $A^{**}c(\pi)\cong\pi(A)''$
+\cite[3.8.1 and proof of Theorem~3.8.11]{Pedersen2018}.
+\end{theorem}
+
+\begin{theorem}\label{thm:central-cover-representations}
+\uses{thm:normal-extension-representation}
+Two nondegenerate representations $\pi_1$ and $\pi_2$ of a C*-algebra $A$ are
+\emph{quasi-equivalent} if there is an isomorphism $\rho$ of $\pi_1(A)''$ onto
+$\pi_2(A)''$ with $\rho\circ\pi_1=\pi_2$ \cite[3.3.6]{Pedersen2018}. They are
+quasi-equivalent if and only if $c(\pi_1)=c(\pi_2)$, and $\pi\mapsto c(\pi)$
+induces a bijection between the quasi-equivalence classes of nondegenerate
+representations of $A$ and the nonzero central projections of $A^{**}$
+\cite[Theorem~3.8.2]{Pedersen2018}. Moreover, $c(\pi_1)c(\pi_2)=0$ if and only if
+$\pi_1$ and $\pi_2$ have no nonzero unitarily equivalent subrepresentations
+\cite[Theorem~3.8.11]{Pedersen2018}, and $\pi$ is a \emph{factor
+representation}, that is, $\pi(A)''$ is a factor, if and only if $c(\pi)$ is a
+minimal projection in the centre of $A^{**}$ \cite[3.8.13]{Pedersen2018}.
+\end{theorem}
+
+\begin{proposition}\label{prop:bidual-ideals}
+\uses{thm:second-dual, thm:quotients-cs}
+If $J$ is a closed ideal of a C*-algebra $A$, then $J^{**}$ is a weakly closed
+ideal of $A^{**}$, of the form $pA^{**}$ for a central projection $p$, the
+strong limit of an increasing approximate unit of $J$, and
+$A^{**}\cong J^{**}\oplus(A/J)^{**}$ \cite[III.5.2.11]{Blackadar2006}.
+\end{proposition}

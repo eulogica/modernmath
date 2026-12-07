@@ -35,12 +35,13 @@ stem	primary	secondary	note
 03-mathematical-logic/29-polish-subgroups	03E15	22A05 54H05	
 03-mathematical-logic/30-complexity-classes	03E15	54H05 22A05	
 03-mathematical-logic/31-operator-ranges	03E15	47A05 46A04	ranges of operators; Fréchet subspaces
-03-mathematical-logic/32-proofs-polish-subgroups	03E15	22A05	
-03-mathematical-logic/33-proofs-complexity	03E15	54H05	
-03-mathematical-logic/34-proofs-coset-maps	03E15	22A05	
-03-mathematical-logic/35-proofs-existence	03E15		
-03-mathematical-logic/36-proofs-frechet-banach	03E15	47A05 46A04	
-03-mathematical-logic/37-proofs-operator-ranges	03E15	47A05	
+03-mathematical-logic/32-computability-relations	03E15	03D30 03D28	Turing equivalence and other computability-theoretic relations as countable Borel equivalence relations
+03-mathematical-logic/33-proofs-polish-subgroups	03E15	22A05	
+03-mathematical-logic/34-proofs-complexity	03E15	54H05	
+03-mathematical-logic/35-proofs-coset-maps	03E15	22A05	
+03-mathematical-logic/36-proofs-existence	03E15		
+03-mathematical-logic/37-proofs-frechet-banach	03E15	47A05 46A04	
+03-mathematical-logic/38-proofs-operator-ranges	03E15	47A05	
 06-order/01-partially-ordered-groups	06F15	20F60	
 06-order/02-bi-orderable-groups	06F15	20F60	
 06-order/03-archimedean-groups	06F15	06F20	Hölder: Archimedean groups are abelian
@@ -100,6 +101,8 @@ stem	primary	secondary	note
 20-group-theory/05-dynamical-realisation	20F60	57S25	actions on the line
 20-group-theory/06-conradian-orders	20F60	06F15	
 20-group-theory/07-spaces-of-orders	20F60	06F30	
+20-group-theory/08-finitely-generated-groups	20F05	03E15 20F65	isomorphism, commensurability, virtual isomorphism and quasi-isometry under Borel reducibility
+20-group-theory/09-countable-abelian-groups	20K15	20K10 20K20 03E15	Ulm and Baer invariants, finite rank, Borel completeness
 22-topological-groups/01-topological-groups	22A05	54H11	
 22-topological-groups/02-subgroups-quotients-products	22A05	54H11	
 22-topological-groups/03-separation	22A05	54H11 54D10	
@@ -121,32 +124,35 @@ stem	primary	secondary	note
 22-topological-groups/19-locally-compact-groups	22D05	28C10	
 22-topological-groups/20-van-dantzig	22D05		
 22-topological-groups/21-locally-compact	22D05	28C10	
-37-dynamical-systems/01-flows	37B05	54H15	
-37-dynamical-systems/02-minimal-flows	37B05		
-37-dynamical-systems/03-greatest-ambit	37B05	54D35 54E15	Samuel compactification, RUC functions
-37-dynamical-systems/04-universal-minimal-flow	37B05	22A05	
-37-dynamical-systems/05-extreme-amenability	37B05	43A07	
-37-dynamical-systems/06-veech	37B05	22D05	
-37-dynamical-systems/07-gromov-milman	37B05	43A07 22A05	
-37-dynamical-systems/08-pestov	37B05	43A07 05D10	
-37-dynamical-systems/09-glasner-weiss	37B05	20B27 05D10	
-37-dynamical-systems/10-kpt	37B05	05D10 03C15 43A07	
-37-dynamical-systems/11-metrizable-umf	37B05	22A05 03C15	
-37-dynamical-systems/12-kpt-umf	37B05	05D10 03C15	
-37-dynamical-systems/13-maximal-chains	37B05	54B20	
-37-dynamical-systems/14-zero-dimensional	37B05	57S05	
-37-dynamical-systems/15-continua	37B05	54F15 57S05	
-37-dynamical-systems/16-semigroup	37B05	22A15	enveloping semigroup
-37-dynamical-systems/17-discrete-groups	37B05	54D35	
-37-dynamical-systems/18-ea-catalogue	37B05	43A07 22A05	
-37-dynamical-systems/19-maps-and-transformations	37B05	37A15 22A05	
-37-dynamical-systems/20-operator-algebras	37B05	46L40 43A07	
-37-dynamical-systems/21-inductive-limits	37B05	22E65 22C05	
-37-dynamical-systems/22-proofs-maps-and-transformations	37B05	37A15	
-37-dynamical-systems/23-proofs-cuntz	37B05	46L40 46L05	
-37-dynamical-systems/24-proofs-stable-kirchberg	37B05	46L40 46L80	
-37-dynamical-systems/25-proofs-unital-kirchberg-af	37B05	46L40 46L35	
-37-dynamical-systems/26-proofs-inductive-limits	37B05	22E65 22C05	
+30-complex-variable/01-riemann-surfaces	30F20	03E15 32Q99	conformal equivalence under Borel reducibility, as Hjorth and Kechris
+37-dynamical-systems/01-measure-preserving-classification	37A35	37A20 03E15	conjugacy and orbit equivalence under Borel reducibility
+37-dynamical-systems/02-flows	37B05	54H15	
+37-dynamical-systems/03-minimal-flows	37B05		
+37-dynamical-systems/04-greatest-ambit	37B05	54D35 54E15	Samuel compactification, RUC functions
+37-dynamical-systems/05-universal-minimal-flow	37B05	22A05	
+37-dynamical-systems/06-extreme-amenability	37B05	43A07	
+37-dynamical-systems/07-veech	37B05	22D05	
+37-dynamical-systems/08-gromov-milman	37B05	43A07 22A05	
+37-dynamical-systems/09-pestov	37B05	43A07 05D10	
+37-dynamical-systems/10-glasner-weiss	37B05	20B27 05D10	
+37-dynamical-systems/11-kpt	37B05	05D10 03C15 43A07	
+37-dynamical-systems/12-metrizable-umf	37B05	22A05 03C15	
+37-dynamical-systems/13-kpt-umf	37B05	05D10 03C15	
+37-dynamical-systems/14-maximal-chains	37B05	54B20	
+37-dynamical-systems/15-zero-dimensional	37B05	57S05	
+37-dynamical-systems/16-continua	37B05	54F15 57S05	
+37-dynamical-systems/17-semigroup	37B05	22A15	enveloping semigroup
+37-dynamical-systems/18-discrete-groups	37B05	54D35	
+37-dynamical-systems/19-ea-catalogue	37B05	43A07 22A05	
+37-dynamical-systems/20-maps-and-transformations	37B05	37A15 22A05	
+37-dynamical-systems/21-operator-algebras	37B05	46L40 43A07	
+37-dynamical-systems/22-inductive-limits	37B05	22E65 22C05	
+37-dynamical-systems/23-subshift-conjugacy	37B10	03E15	topological conjugacy of subshifts as a countable Borel equivalence relation
+37-dynamical-systems/24-proofs-maps-and-transformations	37B05	37A15	
+37-dynamical-systems/25-proofs-cuntz	37B05	46L40 46L05	
+37-dynamical-systems/26-proofs-stable-kirchberg	37B05	46L40 46L80	
+37-dynamical-systems/27-proofs-unital-kirchberg-af	37B05	46L40 46L35	
+37-dynamical-systems/28-proofs-inductive-limits	37B05	22E65 22C05	
 46-functional-analysis/01-hahn-banach	46A22	46B10 46A20	
 46-functional-analysis/02-baire-principles	46A30	46A08	uniform boundedness under barrelled spaces
 46-functional-analysis/03-extreme-points	46A55	46B20	the Krein–Milman theorem, not the Krein–Milman property (46B22)
@@ -172,33 +178,49 @@ stem	primary	secondary	note
 46-functional-analysis/23-commutative	46L05	46J10 47A60	
 46-functional-analysis/24-positivity	46L05		
 46-functional-analysis/25-ideals	46L05	46H10	
-46-functional-analysis/26-von-neumann	46L10	46L05	
-46-functional-analysis/27-representations	46L05		
-46-functional-analysis/28-states	46L30	46L05	
-46-functional-analysis/29-compact-operators	46L05	47B07	
-46-functional-analysis/30-af-algebras	46L35	46L05 19K14	Elliott's classification, dimension groups
-46-functional-analysis/31-multipliers-extensions	46L05	19K33	
-46-functional-analysis/32-completely-positive	46L07	46L05	
-46-functional-analysis/33-tensor-products	46L06	46L05	
-46-functional-analysis/34-cuntz-algebras	46L05	46L35	
-46-functional-analysis/35-primitive-ideal-space	46L05	46L45 54D10	
-46-functional-analysis/36-derivations-automorphisms	46L57	46L40	
-46-functional-analysis/37-derivation-automorphism-length	46L57	46L40 03E15 22A05	
-46-functional-analysis/38-lengths-primitive-ideal-space	46L40	46L57 03E15 54H05	
-46-functional-analysis/39-cartan-pairs	46L05	22A22 46L55	
-46-functional-analysis/40-dynamical-length-cartan-pairs	46L40	46L57 22A22 03E15 54H05	
-46-functional-analysis/41-fell-algebras	46L05	46L35 46L45	
-46-functional-analysis/42-dynamical-spectra-af	46L40	46L57 46L35 22A22 03E15	
-46-functional-analysis/43-homogeneous-algebras	46L05	46L08 46L35 54E52	
-46-functional-analysis/44-spectral-ranks	46L40	46L05 46L35 46L57 03E15 54H05	
-46-functional-analysis/45-matrix-bundles	46L05	46L35 55R15 18F20	
-46-functional-analysis/46-recursive-classification	46L35	46L05 18F20	
-46-functional-analysis/47-proofs-derivation-automorphism-length	46L57	46L40 03E15 22A05	
-46-functional-analysis/48-proofs-lengths-primitive-ideal-space	46L40	46L57 03E15 54H05	
-46-functional-analysis/49-proofs-dynamical-length-cartan-pairs	46L40	46L57 22A22 03E15 54H05	
-46-functional-analysis/50-proofs-dynamical-spectra-af	46L40	46L57 46L35 22A22 03E15	
-46-functional-analysis/51-proofs-fell-pedersen-ranks	46L05	46L35 54G12	
-46-functional-analysis/52-proofs-spectral-ranks	46L40	46L05 46L35 46L57 03E15 54H05	
-46-functional-analysis/53-proofs-recursive-classification	46L35	46L05 18F20	
+46-functional-analysis/26-hereditary-subalgebras	46L05		
+46-functional-analysis/27-von-neumann	46L10	46L05	
+46-functional-analysis/28-representations	46L05		
+46-functional-analysis/29-states	46L30	46L05	
+46-functional-analysis/30-spectral-theorem	46L10	47B15 47A60	
+46-functional-analysis/31-normal-functionals	46L10	46L30	
+46-functional-analysis/32-w-star-algebras	46L10	46L05	Sakai's characterisation, the enveloping von Neumann algebra
+46-functional-analysis/33-abelian-von-neumann	46L10		
+46-functional-analysis/34-comparison-projections	46L10		
+46-functional-analysis/35-type-classification	46L10	46L36	
+46-functional-analysis/36-von-neumann-tensor-products	46L10	46L06	
+46-functional-analysis/37-type-i-von-neumann	46L10		
+46-functional-analysis/38-traces-von-neumann	46L10	46L51	
+46-functional-analysis/39-factors	46L36	46L10 46L55	
+46-functional-analysis/40-compact-operators	46L05	47B07	
+46-functional-analysis/41-af-algebras	46L35	46L05 19K14	Elliott's classification, dimension groups
+46-functional-analysis/42-multipliers-extensions	46L05	19K33	
+46-functional-analysis/43-completely-positive	46L07	46L05	
+46-functional-analysis/44-tensor-products	46L06	46L05	
+46-functional-analysis/45-cuntz-algebras	46L05	46L35	
+46-functional-analysis/46-primitive-ideal-space	46L05	46L45 54D10	
+46-functional-analysis/47-dense-ideals-prime-simple	46L05	46L45	
+46-functional-analysis/48-type-i-cstar-algebras	46L05	46L45 22D25	Glimm's theorem
+46-functional-analysis/49-crossed-products	46L55	46L05 22D25	
+46-functional-analysis/50-derivations-automorphisms	46L57	46L40	
+46-functional-analysis/51-derivation-automorphism-length	46L57	46L40 03E15 22A05	
+46-functional-analysis/52-lengths-primitive-ideal-space	46L40	46L57 03E15 54H05	
+46-functional-analysis/53-cartan-pairs	46L05	22A22 46L55	
+46-functional-analysis/54-dynamical-length-cartan-pairs	46L40	46L57 22A22 03E15 54H05	
+46-functional-analysis/55-fell-algebras	46L05	46L35 46L45	
+46-functional-analysis/56-dynamical-spectra-af	46L40	46L57 46L35 22A22 03E15	
+46-functional-analysis/57-homogeneous-algebras	46L05	46L08 46L35 54E52	
+46-functional-analysis/58-spectral-ranks	46L40	46L05 46L35 46L57 03E15 54H05	
+46-functional-analysis/59-matrix-bundles	46L05	46L35 55R15 18F20	
+46-functional-analysis/60-recursive-classification	46L35	46L05 18F20	
+46-functional-analysis/61-operator-algebra-classification	46L35	46L40 46L36 03E15	Borel complexity of isomorphism of separable operator algebras
+46-functional-analysis/62-proofs-derivation-automorphism-length	46L57	46L40 03E15 22A05	
+46-functional-analysis/63-proofs-lengths-primitive-ideal-space	46L40	46L57 03E15 54H05	
+46-functional-analysis/64-proofs-dynamical-length-cartan-pairs	46L40	46L57 22A22 03E15 54H05	
+46-functional-analysis/65-proofs-dynamical-spectra-af	46L40	46L57 46L35 22A22 03E15	
+46-functional-analysis/66-proofs-fell-pedersen-ranks	46L05	46L35 54G12	
+46-functional-analysis/67-proofs-spectral-ranks	46L40	46L05 46L35 46L57 03E15 54H05	
+46-functional-analysis/68-proofs-recursive-classification	46L35	46L05 18F20	
 54-general-topology/01-polish-spaces	54E50	54E52 03E15	
-54-general-topology/02-automatic-continuity	54H11	22A05 54E52	
+54-general-topology/02-compact-metrizable-classification	54E45	03E15 54F15	homeomorphism of compact metrizable spaces under Borel reducibility
+54-general-topology/03-automatic-continuity	54H11	22A05 54E52	
