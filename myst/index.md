@@ -64,7 +64,7 @@ each one rests on, and selecting a sub-area shows a map of its results.
 
 ## The areas
 
-The entries of ModernMath lie in ten areas of MSC2020, which come in the
+The entries of ModernMath lie in eleven areas of MSC2020, which come in the
 order of MSC2020. Each area opens with an introduction that describes its
 entries, fixes its conventions and states how its entries were written and
 checked.
@@ -125,7 +125,9 @@ sheaves on a space and on a site, Grothendieck toposes and Giraud's theorem.
 [Group theory and generalizations](#sec-about-group-theory) treats
 automorphism groups of countable structures, profinite groups, and one-sided
 orders on groups: the criteria for their existence, their realisation by
-actions on the real line, Conradian orders and spaces of orders.
+actions on the real line, Conradian orders and spaces of orders. It also
+measures the classification of finitely generated groups and of countable
+abelian groups by Borel reducibility.
 
 [Topological groups, Lie groups](#sec-about-topological-groups) studies groups
 with a topology in which their operations are continuous. It treats
@@ -146,16 +148,23 @@ categories that are not abelian; and topological groupoids and their
 continuous cohomology, with the cohomological length of groupoids, which
 compares real, bounded real and circle coefficients.
 
+[Functions of a complex variable](#sec-about-complex-variable) treats the
+classification of Riemann surfaces up to conformal equivalence: by a theorem of
+Hjorth and Kechris it is Borel bireducible with the universal countable Borel
+equivalence relation.
+
 [Dynamical systems and ergodic theory](#sec-about-dynamical-systems) holds the
-entries on topological dynamics, which studies continuous actions of
-topological groups on compact spaces. They centre on the universal minimal
+entries on the classification of measure-preserving actions, and on topological
+dynamics, which studies continuous actions of topological groups on compact
+spaces. They centre on the universal minimal
 flow of a topological group, the minimal flow that maps onto every other: its
 construction from the greatest ambit; the extremely amenable groups, whose
 universal minimal flow is a point, and their sources in concentration of
 measure and, through the Kechris–Pestov–Todorcevic correspondence, in
 structural Ramsey theory; and the computation of universal minimal flows for
 homeomorphism groups, automorphism groups of countable structures, and groups
-from analysis and operator algebras.
+from analysis and operator algebras. A last entry measures topological conjugacy
+of subshifts by Borel reducibility.
 
 [Functional analysis](#sec-about-functional-analysis) treats Banach spaces,
 the complete normed spaces, and C\*-algebras. For Banach spaces it treats the
@@ -183,10 +192,12 @@ It continues with the primitive ideal space, derivations and automorphisms and
 their lengths, Cartan pairs, whose dynamical length compares these lengths
 with the cohomological lengths of the Weyl groupoid, Fell algebras and the
 dynamical spectra of AF algebras, and the spectral ranks and the recursive
-classification of preliminary algebras.
+classification of preliminary algebras, and the Borel complexity of the
+classification of separable operator algebras.
 
 [General topology](#sec-about-general-topology) treats Polish spaces, with the
-Baire category theorem, and Baire category and automatic continuity for Polish
+Baire category theorem, the classification of compact metrizable spaces by
+Borel reducibility, and Baire category and automatic continuity for Polish
 groups.
 
 Each area can be read on its own, and their subjects meet. Many of the groups
@@ -203,7 +214,7 @@ actions under Borel reducibility.
 
 ModernMath is organised as a tree. Its root is this page. The children of the
 root are the areas of the Mathematics Subject Classification, MSC2020; the
-children of an area are its sub-areas, and theirs are its subjects. Ten areas
+children of an area are its sub-areas, and theirs are its subjects. Eleven areas
 hold entries so far; they are described above.
 Each entry of ModernMath is placed under the subject of its primary MSC2020
 code; its other codes are cross-references. Every node of the tree has its own page:
