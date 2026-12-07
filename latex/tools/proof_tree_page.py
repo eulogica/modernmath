@@ -310,7 +310,7 @@ details{margin-top:12px}summary{cursor:pointer;font:500 14px system-ui,sans-seri
 </style></head><body>
 <nav><a href="../">ModernMath</a><a href="../latex/">LaTeX version</a><a href="main/">Proof trees of the main results</a><a href="../latex/graph.html">Dependency graph</a></nav>
 <header><div><h1 id="ttl"></h1><p class="sub" id="sub"></p></div><div class="counts" id="counts"></div></header>
-<div class="bar"><input type="search" id="q" placeholder="Find a statement" aria-label="Find a statement">
+<div class="bar"><input type="search" id="q" placeholder="Search ModernMath (/)" aria-label="Search ModernMath: statements, entries, areas and classes of MSC2020">
 <label class="tg"><input type="checkbox" id="t-def"> Definitions</label><label class="tg"><input type="checkbox" id="t-aside"> Remarks and examples</label>
 <label class="tg"><input type="checkbox" id="t-ext" checked> Cited results</label><label class="tg"><input type="checkbox" id="t-all"> Implied edges</label>
 <span class="focus" id="focus"><span id="focus-t"></span><button class="btn" id="unfocus" type="button">Show all</button></span></div>
@@ -326,6 +326,7 @@ details{margin-top:12px}summary{cursor:pointer;font:500 14px system-ui,sans-seri
 window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']],processEnvironments:true},svg:{fontCache:'global'},startup:{typeset:false,pageReady(){return MathJax.startup.defaultPageReady().then(()=>{const el=document.getElementById('panel');if(el)return MathJax.typesetPromise([el])})}},options:{enableMenu:false}};
 </script>
 <script id="pt-data" type="application/json">__DATA__</script>
+<script src="../search/search.js"></script>
 <script>{
 const D=JSON.parse(document.getElementById('pt-data').textContent);
 const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -455,8 +456,11 @@ $('#unfocus').onclick=()=>{S.focus=null;draw()};
 for(const[id,key]of[['#t-def','def'],['#t-aside','aside'],['#t-ext','ext'],['#t-all','all']])$(id).onchange=e=>{S[key]=e.target.checked;draw()};
 document.addEventListener('click',ev=>{const b=ev.target.closest('[data-go],a.ref[data-id]');if(!b)return;ev.preventDefault();select(b.dataset.go||b.dataset.id,true)});
 const q=$('#q');const hits=()=>{const s=q.value.trim().toLowerCase();return s?D.nodes.filter(n=>(n.name+' '+n.short+' '+(n.title||'')+' '+n.id).toLowerCase().includes(s)):[]};
-q.oninput=()=>{const h=new Set(hits().map(n=>n.id));for(const g of document.querySelectorAll('#ng .n'))g.classList.toggle('hit',h.has(g.dataset.id))};
-q.onkeydown=ev=>{if(ev.key==='Enter'){const h=hits();if(h.length)select(h[0].id,true)}};
+const light=ids=>{const h=new Set(ids);for(const g of document.querySelectorAll('#ng .n'))g.classList.toggle('hit',h.has(g.dataset.id))};
+// The search of ModernMath (/search/search.js): a statement opens here, and the boxes of the
+// statements found are outlined as you type; anything else opens in its own view.
+if(window.MMSearch)MMSearch.attach(q,{here:'tree',onPick:r=>{if(r.type!=='s'||!N.has(r.id))return false;q.value='';light([]);select(r.id,true);panel();return true},onResults:rs=>light(rs.filter(r=>r.type==='s').map(r=>r.id))});
+else{q.oninput=()=>light(hits().map(n=>n.id));q.onkeydown=ev=>{if(ev.key==='Enter'){const h=hits();if(h.length)select(h[0].id,true)}}}
 function below(){
   const ext=D.nodes.filter(n=>n.fam==='external');
   $('#below').innerHTML=`<div><h3>Results of other works that the proofs rely on (${ext.length})</h3><div class="chips">${ext.map(n=>chip(n.id,'')).join('')||'<span class="none">none</span>'}</div></div>`+
@@ -502,8 +506,9 @@ th{font-weight:600;color:var(--soft)}td.num,th.num{text-align:right;font-variant
 .graph-wrap{overflow:auto;max-height:80vh;border:1px solid var(--rule);border-radius:6px;background:#fff;padding:.5em}
 .graph-wrap svg{display:block;margin:auto;max-width:none;height:auto}.graph-wrap.fit svg{max-width:100%}
 .graph-wrap svg a{text-decoration:none}
-</style></head><body>
-<nav><a href="../../">ModernMath</a><a href="../../latex/">LaTeX version</a><a href="../">Interactive proof tree</a><a href="../../latex/graph.html">Dependency graph</a></nav>
+</style><script src="../../search/search.js" defer></script>
+</head><body>
+<nav><a href="../../">ModernMath</a><a href="../../latex/">LaTeX version</a><a href="../">Interactive proof tree</a><a href="../../latex/graph.html">Dependency graph</a><form class="mm-search" action="../../search/" role="search" data-here="tree" style="margin-left:auto;width:min(20rem,100%)"><input type="search" name="q" placeholder="Search ModernMath (/)" aria-label="Search ModernMath"></form></nav>
 <div class="page">
 <h1>Proof trees of the main results</h1>
 <p class="intro">The main results are the __COUNT__ theorems of the encyclopaedia that no other statement uses. Each one appears below with its statement and its proof tree, the part of the dependency graph of ModernMath that lies below it: everything it rests on, directly or through other statements and in whatever area, as declared in its source and in the sources of its proof. An arrow means that the second item uses the first; implied arrows are left out. Dashed boxes are results of other works that these statements and proofs cite. Click a box to open its tag page. This page is rebuilt at every update of the encyclopaedia.</p>

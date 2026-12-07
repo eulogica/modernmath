@@ -381,7 +381,20 @@ def add_chrome(soup, depth):
     if header and not header.find("a", class_="site-mark"):
         header.append(frag(f'<a class="site-mark" href="{p}index.html" title="LogicArtificialis">'
                            f'<img src="{mark}" alt="LogicArtificialis" width="26" height="26"/></a>')[0])
+    # The search of ModernMath (latex/tools/search.py writes /search/ beside latex/): a box
+    # at the top of the navigation; without the script, the box sends its query to /search/.
+    search = f"{p}../search/search.js"
+    if not head.find("script", src=search):
+        head.append(soup.new_tag("script", src=search, defer=""))
     toc = soup.find("nav", class_="toc")
+    form = toc.find("form", class_="mm-search") if toc else None
+    if form is not None:
+        form["action"] = f"{p}../search/"   # prefix_relative() leaves forms alone
+    elif toc:
+        toc.insert(0, frag(f'<form class="mm-search" action="{p}../search/" role="search" '
+                           'style="margin:.4em .6em .8em">'
+                           '<input type="search" name="q" placeholder="Search ModernMath (/)" '
+                           'aria-label="Search ModernMath"/></form>')[0])
     if toc and not toc.find("ul", class_="extra-nav"):
         for a in toc.find_all("a", href=re.compile(r"dep_graph_document\.html$")):
             a.parent.decompose() if a.parent.name == "li" else a.decompose()

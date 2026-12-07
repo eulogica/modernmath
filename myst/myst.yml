@@ -64,6 +64,8 @@ site:
   template: book-theme
   # Links in the bar at the top of every page.
   nav:
+    - title: Search
+      url: https://modernmath.com/search/
     - title: Dependency graphs
       url: https://modernmath.com/depgraph/
     - title: Atlas

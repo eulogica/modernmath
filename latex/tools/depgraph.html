@@ -65,7 +65,7 @@
 </header>
 <div class="bar">
   <div class="crumbs" id="crumbs"></div>
-  <input type="search" id="q" placeholder="Find a statement: number, label or name" aria-label="Find a statement">
+  <input type="search" id="q" placeholder="Search ModernMath (/)" aria-label="Search ModernMath: statements, entries, areas and classes of MSC2020">
   <label><input type="checkbox" id="defs"> definitions</label>
   <label><input type="checkbox" id="rems"> remarks and examples</label>
   <label id="pewrap"><input type="checkbox" id="proofsent"> Proofs entries</label>
@@ -81,6 +81,7 @@
   </div>
   <aside id="side"></aside>
 </main>
+<script src="../../search/search.js"></script>
 <script>
 const DATA = %%DATA%%;
 const NS = "http://www.w3.org/2000/svg";
@@ -433,7 +434,16 @@ $("zin").onclick = () => { const r = svg.getBoundingClientRect(); zoomAt(1.25, r
 $("zout").onclick = () => { const r = svg.getBoundingClientRect(); zoomAt(0.8, r.width / 2, r.height / 2); };
 
 // ---------- search and controls ----------
-$("q").addEventListener("input", () => {
+// The search of ModernMath (/search/search.js): a statement or an entry of this area opens
+// here; anything else opens in its own view, the dependency graph of its area first.
+if (window.MMSearch) MMSearch.attach($("q"), { here: "graph", target: EMBED ? "_top" : "", onPick: (r) => {
+  const e = r.type === "e" && DATA.entries.find(x => x.stem === r.id);
+  if (r.type === "s" && node[r.id]) state = { view: "focus", entry: node[r.id].entry, focus: r.id };
+  else if (e) state = { view: "entry", entry: e.n, focus: null };
+  else return false;
+  $("q").value = ""; draw(); return true;
+} });
+else $("q").addEventListener("input", () => {
   const q = $("q").value.trim().toLowerCase();
   if (!q) { side(); return; }
   const hits = DATA.nodes.filter(n => n.num === q || n.id.toLowerCase().includes(q) || (n.title || "").toLowerCase().includes(q) || (n.tag || "").toLowerCase() === q).slice(0, 12);

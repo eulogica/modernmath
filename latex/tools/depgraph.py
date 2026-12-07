@@ -285,6 +285,7 @@ INDEX = """<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dependency graphs of ModernMath</title>
+<script src="../search/search.js" defer></script>
 <style>
 body {{ font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 52rem; margin: 2rem auto; padding: 0 1rem; color: #24303b; }}
 @media (prefers-color-scheme: dark) {{ body {{ background: #161a1f; color: #dde3e8; }} a {{ color: #7fa8ea; }} }}
@@ -293,6 +294,7 @@ td.n {{ text-align: right; }}
 </style></head><body>
 <p><a href="../">ModernMath</a></p>
 <h1>Dependency graphs</h1>
+<form class="mm-search" action="../search/" role="search" data-here="graph" style="max-width:28rem"><input type="search" name="q" placeholder="Search ModernMath (/)" aria-label="Search ModernMath"></form>
 <p>One page for each area of ModernMath: the statements of the area and what each rests on,
 read from the <code>uses</code> lists of the LaTeX sources and rebuilt on every change. Links
 implied by other links are removed, and a statement's own dependencies are told apart from

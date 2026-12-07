@@ -92,14 +92,15 @@ footer{padding:0 max(4vw,16px) 28px;font-size:13px;color:var(--mute)}
     <div class="fig" id="fig"><canvas id="cv" aria-label="The tree of ModernMath as a wheel: the root in the centre, then areas, sub-areas, subjects and entries; cross-references drawn through the middle"></canvas><div id="tip"></div><div id="load">Loading the tree…</div></div>
   </section>
   <aside aria-label="Selected node">
-    <label class="s" for="q">Find a class or an entry by code or words</label>
-    <input id="q" type="search" placeholder="46B20, Banach, universal minimal flow…" autocomplete="off">
+    <label class="s" for="q">Search ModernMath: classes, entries, statements</label>
+    <input id="q" type="search" placeholder="46B20, Banach, universal minimal flow… (/)" autocomplete="off">
     <ul id="hits"></ul>
     <div id="card"></div>
   </aside>
 </main>
 <footer>"ModernMath" shows the classes under which ModernMath's entries are placed or which they name as secondary codes, with the entries as the outer ring; "All of MSC2020" shows every class, with a mark on each subject that has entries. Click a ring to select a node and to zoom into an area or sub-area; click the centre to go up. <!-- licence --></footer>
 <script src="https://cdn.jsdelivr.net/npm/d3@7.8.5/dist/d3.min.js"></script>
+<script src="/search/search.js"></script>
 <script>
 {
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -280,7 +281,13 @@ function renderCard(id){
 document.addEventListener('click', ev => { const a = ev.target.closest('a[data-id]'); if(!a) return; ev.preventDefault(); const id = a.dataset.id;
   const n = byId.get(id); focus = n ? focusFor(n) : focus; if(n && n.children && n.depth <= 2) focus = n;
   select(id); hits.innerHTML = ''; });
-q.addEventListener('input', () => { if(!D) return; const s = q.value.trim().toLowerCase(); if(s.length < 2){ hits.innerHTML = ''; return; }
+// The search of ModernMath (/search/search.js): a class, an area or an entry opens here; a
+// statement opens on its page.
+if(window.MMSearch) MMSearch.attach(q, { onPick: r => {
+  const id = r.type === 'c' || r.type === 'e' ? r.id : r.type === 'a' ? r.msc : null; if(!D || !id || !title.has(id)) return false;
+  const n = byId.get(id); focus = n ? focusFor(n) : focus; if(n && n.children && n.depth <= 2) focus = n;
+  q.value = ''; select(id); return true; } });
+else q.addEventListener('input', () => { if(!D) return; const s = q.value.trim().toLowerCase(); if(s.length < 2){ hits.innerHTML = ''; return; }
   const words = s.split(/\s+/), found = [];
   for(const e of entries.values()){ const hay = e.title.toLowerCase() + ' ' + e.part.toLowerCase(); if(words.every(w => hay.includes(w))) found.push(e.stem); if(found.length > 15) break; }
   for(const [id, t] of D.nodes){ const hay = (id + ' ' + untex(t)).toLowerCase(); if(words.every(w => hay.includes(w))) found.push(id); if(found.length > 40) break; }
