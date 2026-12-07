@@ -15,8 +15,9 @@ of Rieffel; simple rings in general can be far from artinian.
 
 A ring $R$ is *left semisimple* if the left regular module ${}_RR$ is
 semisimple, and *right semisimple* if $R_R$ is
-(Theorem 2.5 of {cite}`Lam2001`). By {prf:ref}`cor-left-right-semisimple`
-the two notions agree, and such rings are called *semisimple*.
+(Theorem 2.5 of {cite}`Lam2001`). A ring is *semisimple* if it is left
+semisimple; for the equivalence of the two notions, see also
+{prf:ref}`cor-left-right-semisimple`.
 :::
 
 :::{prf:theorem}
