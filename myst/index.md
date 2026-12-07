@@ -23,7 +23,7 @@ on, so that a result can be traced back through the entries to the
 definitions it rests on. ModernMath is meant to grow: entries are added and
 revised over time, and entries in further areas are in preparation.
 
-The [Zenodo paper catalog](https://modern-math.logicorgi.chatgpt.site/catalog) lists Modern Math papers and links to the latest available versions, source files, and supplementary material.
+The [Zenodo paper catalogue](https://modern-math.logicorgi.chatgpt.site/catalog) lists ModernMath papers and links to the latest available versions, source files, and supplementary material.
 
 ## How to read ModernMath
 
