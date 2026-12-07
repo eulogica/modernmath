@@ -451,7 +451,9 @@ class ModernMath:
         self.docs = {}
         for stem in self.stems:
             path = ROOT / layout.myst_rel(stem)
-            self.docs[stem] = parse(path.read_text(encoding="utf-8").split("\n"))
+            # The page's metadata (a front matter of MyST, as in myst/index.md) is not text.
+            text = re.sub(r"\A---\n.*?\n---\n", "", path.read_text(encoding="utf-8"), flags=re.S)
+            self.docs[stem] = parse(text.split("\n"))
         self.anchors = {}
         self.eq_numbers = {}
         self.index()
