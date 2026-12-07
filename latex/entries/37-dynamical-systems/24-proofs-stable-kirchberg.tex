@@ -6,8 +6,7 @@ preprint, with British spelling: its sections appear as subsections, its macros
 are expanded and its labels renamed, and of its introduction only the
 statements of the main results are kept. Citations of the companion preprints
 point to their own proof pages where the cited statement is reproduced there.
-The preprint has not been refereed. The last subsection derives the statements
-of Section~\ref{sec:operator-algebras} from those of the preprint.
+The preprint has not been refereed. Each result of Section~\ref{sec:operator-algebras} is proved under its statement there, from those of the preprint.
 
 \subsection{Main results of the preprint}\label{sec:st-main-results}
 
@@ -2167,45 +2166,3 @@ Brown's theorem therefore lets Theorem~\ref{thm:st-nuclear-norm} apply
 to all of them, without UCT. Norm amenability is no longer an unresolved
 input for this class. The conditional real-rank-zero formulation above
 retains its purpose for algebras outside the nuclear class.
-
-\subsection{Proofs of statements in Section~\ref{sec:operator-algebras}}\label{sec:st-encyclopaedia-proofs}
-
-\begin{proof}[Proof of Theorem~\ref{thm:lupini-stable}]
-\proves{thm:lupini-stable}
-\uses{thm:st-kk, cor:st-closed-preimages, thm:cu-stable-general, prop:cu-finite-k, cor:st-amenability-k-groups, prop:ea-normal}
-Part~(1) is Theorem~\ref{thm:st-kk}; whirly amenability of $N_A$ implies its
-extreme amenability. Part~(2) is Corollary~\ref{cor:st-closed-preimages} with
-$L=Q_A$. For part~(3), the quotient in~(2) is the group $Q_B$ of
-Theorem~\ref{thm:cu-stable-general}, and Proposition~\ref{prop:cu-finite-k}
-shows that it is countable and discrete, finite exactly when both free ranks
-are at most one, and gives the order of the finite group and the
-nonmetrizability in the other case. When $Q_B$ is finite,
-$M(\mathrm{Aut}(A))$ is the translation flow of $Q_B$, by
-Theorem~\ref{thm:cu-stable-general} and Proposition~\ref{prop:ea-normal}.
-Finally, $\mathrm{Aut}(A)$ is amenable if and only if
-$\mathrm{Aut}(K_0(A))$ and $\mathrm{Aut}(K_1(A))$ are, by
-Corollary~\ref{cor:st-amenability-k-groups}; for finitely generated groups
-this means that both free ranks are at most one, as recorded in
-Section~\ref{sec:st-computations}.
-\end{proof}
-
-\begin{proof}[Proof of Theorem~\ref{thm:lupini-stable-geometric}]
-\proves{thm:lupini-stable-geometric}
-\uses{prop:st-direct-sum, prop:st-field, prop:ea-normal, thm:glasner-weiss, thm:gw-cantor}
-By Proposition~\ref{prop:st-direct-sum},
-$M(\mathrm{Aut}(c_0(I,B)))\cong M(\mathrm{Sym}(I))$. For finite $I$ this is
-$\mathrm{Sym}(I)$, as for every compact group
-(Proposition~\ref{prop:ea-normal}), and for $I=\mathbb{N}$ it is
-$\mathrm{LO}(\mathbb{N})$ by Theorem~\ref{thm:glasner-weiss}. By
-Proposition~\ref{prop:st-field},
-$M(\mathrm{Aut}(C(X)\otimes B))\cong M(\mathrm{Homeo}(X))$, which is $\Phi(X)$
-for the Cantor set $X$ by Theorem~\ref{thm:gw-cantor}.
-\end{proof}
-
-\begin{proof}[Proof of Theorem~\ref{thm:lupini-stable-norm}]
-\proves{thm:lupini-stable-norm}
-\uses{thm:st-nuclear-norm}
-The first two assertions are Theorem~\ref{thm:st-nuclear-norm}. For
-$C=\mathcal{O}_n$ one has $K_1(\mathcal{O}_n)=0$ \cite{Cuntz1981}, so the
-second factor is a point.
-\end{proof}

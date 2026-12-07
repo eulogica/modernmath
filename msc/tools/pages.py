@@ -279,6 +279,10 @@ def page(t, code, catalogue_records=()):
         elif rank == 2:
             kind += f"; {len(kids)} subjects"
         kind += "; " + (plural(m, "entry", "entries") + " of ModernMath" if m else "no entry of ModernMath yet")
+        if m:
+            kind += f' (<a href="/atlas/#msc={esc(code)}">show {"it" if m == 1 else "them"} in the atlas</a>)'
+        elif rank == 3 and t.secondary_of(code):
+            kind += f'; <a href="/atlas/#msc={esc(code)}">the entries with it as a secondary code, in the atlas</a>'
     blocks = []
     if not form:
         if rank < 3:
@@ -337,7 +341,7 @@ def page(t, code, catalogue_records=()):
 <link rel="stylesheet" href="{BASE}msc.css">
 {MATHJAX}
 </head><body>
-<header class="top"><a class="home" href="/">ModernMath</a><nav aria-label="ModernMath"><a href="{BASE}">Tree and cross-reference graph</a><a href="/latex/">LaTeX version</a><a href="/proof-tree/">Proof tree</a></nav></header>
+<header class="top"><a class="home" href="/">ModernMath</a><nav aria-label="ModernMath"><a href="{BASE}">Tree and cross-reference graph</a><a href="/latex/">LaTeX version</a><a href="/proof-tree/">Proof tree</a><a href="/atlas/">Atlas</a></nav></header>
 <main>
 <nav class="crumbs" aria-label="Path from the root">{crumbs}<span>{esc(code)}</span></nav>
 <h1><span class="code">{esc(code)}</span> {tex(t.title(code))}</h1>
@@ -405,16 +409,18 @@ def areas_html():
 
 PLACE = "In the tree of ModernMath:"
 VIEW = "Show it in the tree and the cross-reference graph"
+ATLAS = "in the atlas"
 # CommonMark lets any ASCII punctuation be escaped; these are the ones that would
 # otherwise start markup in a title of MSC2020.
 MARKUP = re.compile(r"([\\`*_{}\[\]<>#+!|~^$&])")
 
 
-def place(t, stem, link, viewer):
+def place(t, stem, link, viewer, atlas):
     """The sentence that shows an entry's place in the tree, in the words of both
     versions: the path from the root to the subject of its primary code, then its
     secondary codes. link(code) writes a class (None for the root); viewer(text)
-    writes the link to the entry in the interactive page."""
+    writes the link to the entry in the interactive page, atlas(text) the link to its
+    place in the atlas (latex/tools/atlas.py)."""
     e = t.entries[stem]
     path = [link(None)] + [link(c) for c in t.path(stem)[1:-1]]
     text = " › ".join(path) + ", the subject of its primary MSC2020 code"
@@ -423,7 +429,7 @@ def place(t, stem, link, viewer):
         names = sec[0] if len(sec) == 1 else ", ".join(sec[:-1]) + " and " + sec[-1]
         text += (f"; its secondary code {names} is a cross-reference" if len(sec) == 1 else
                  f"; its secondary codes {names} are cross-references")
-    return f"{text}. {viewer(VIEW)}."
+    return f"{text}. {viewer(VIEW)}, or {atlas(ATLAS)}."
 
 
 def markdown(s):
@@ -444,7 +450,8 @@ def place_markdown(t, stem):
         if c is None:
             return f"[ModernMath]({SITE_URL}/)"
         return f"[{c} {markdown(t.title(c))}]({SITE_URL}{url(c)})"
-    return f"**{PLACE}** " + place(t, stem, link, lambda text: f"[{text}]({SITE_URL}{BASE}#entry={stem})")
+    return f"**{PLACE}** " + place(t, stem, link, lambda text: f"[{text}]({SITE_URL}{BASE}#entry={stem})",
+                                   lambda text: f"[{text}]({SITE_URL}/atlas/#entry={stem})")
 
 
 def place_html(t, stem):
@@ -454,7 +461,8 @@ def place_html(t, stem):
         if c is None:
             return '<a href="/">ModernMath</a>'
         return f'<a href="{url(c)}">{esc(c)} {tex(t.title(c))}</a>'
-    body = place(t, stem, link, lambda text: f'<a href="{BASE}#entry={esc(stem)}">{text}</a>')
+    body = place(t, stem, link, lambda text: f'<a href="{BASE}#entry={esc(stem)}">{text}</a>',
+                 lambda text: f'<a href="/atlas/#entry={esc(stem)}">{text}</a>')
     return f'<p class="msc-path"><b>{PLACE}</b> {body}</p>'
 
 

@@ -101,6 +101,10 @@ of some Polish group, and every index in $\mathcal I_{\mathbb Z}$ is the Borel
 class of a nonopen Polish subgroup of $\mathbb{Z}^{\mathbb{N}}$.
 :::
 
+:::{prf:proof}
+This is {prf:ref}`thm-cc-classification`.
+:::
+
 :::{prf:theorem} {cite:t}`LupiniPolishSubgroups2026`
 :label: thm-cc-solecki-rank-classes
 
@@ -121,6 +125,20 @@ $\boldsymbol{\Sigma}^0_{1+\rho}$ does not occur when $n\geq2$, and the class
 $D(\boldsymbol{\Pi}^0_{1+\rho})$ does not occur when $n=1$.
 :::
 
+:::{prf:proof}
+Read {prf:ref}`thm-cc-complexity` through the table of fractional indices,
+with $\alpha=\rho$ and $\delta=\rho-1$, so that $1+\delta+1=1+\rho$ and, when
+$n=1$, $1+\lambda+1=1+\rho$. In case (1) the class is
+$\boldsymbol{\Pi}^0_{1+\lambda}=\boldsymbol{\Pi}^0_{1+\rho}$, and in
+case (2a) it is $\boldsymbol{\Pi}^0_{1+\rho+1}$. In case (2b) the index is
+$\lambda+1/2+\varepsilon$ or $\delta+1/2$, and the class is
+$D(\boldsymbol{\Pi}^0_{1+\rho})$. In case (2c), and in the first alternative
+of case (2d), the index is $\lambda+1/2$ or $\delta+1/2-\varepsilon$, and the
+class is $\boldsymbol{\Sigma}^0_{1+\rho}$; in the second alternative of
+case (2d) it is $D(\boldsymbol{\Pi}^0_{1+\rho})$. The last assertion is the
+final sentence of {prf:ref}`thm-cc-complexity`.
+:::
+
 :::{prf:theorem} Hjorth–Kechris–Louveau {cite:p}`HKL1998`, Lupini {cite:p}`LupiniPolishSubgroups2026`
 :label: thm-cc-classifiable-classes
 
@@ -130,6 +148,11 @@ the Polish group $H$ is non-Archimedean, then
 $\ell_{\boldsymbol\Delta}(G/H)\in\omega_1[1/2]$; neither $G$ need be abelian
 nor $H$ normal. Conversely, every index in $\omega_1[1/2]$ is the Borel class
 of a nonopen non-Archimedean Polish subgroup of $\mathbb{Z}^{\mathbb{N}}$.
+:::
+
+:::{prf:proof}
+This is {prf:ref}`thm-cc-countable-structures`; for non-Archimedean $H$ it
+is also {prf:ref}`thm-cc-classification-nonarchimedean`.
 :::
 
 For non-Archimedean subgroups this list is implicit in the results of Hjorth,
@@ -148,6 +171,11 @@ set and a $G_\delta$ set. The hypothesis that $H$ is $\boldsymbol{\Pi}^0_3$
 cannot be dropped: there is a Banach subspace of $\ell_2$ that is
 $\boldsymbol{\Sigma}^0_3$ but not $\boldsymbol{\Pi}^0_3$, and hence not the
 intersection of an $F_\sigma$ set and a $G_\delta$ set.
+:::
+
+:::{prf:proof}
+The first assertion is the last part of {prf:ref}`prop-cc-pi3-local`,
+and the example is {prf:ref}`cor-cc-additive-counterexample`.
 :::
 
 For ranges of continuous linear maps between separable Fréchet spaces the
@@ -169,6 +197,11 @@ If the induced map is a bijection, the two subgroups have the same complexity
 classes and the same Solecki rank.
 :::
 
+:::{prf:proof}
+These are {prf:ref}`cor-cc-coset-bijection`
+and {prf:ref}`cor-cc-solecki-rank-borel`.
+:::
+
 Coset bijections need not preserve the individual Solecki subgroups; the
 manuscript gives an example, and a compatibility condition under which the
 stages correspond ({prf:ref}`ex-cc-solecki-coset-swap` and
@@ -185,6 +218,11 @@ $\boldsymbol{\Sigma}^0_{1+\alpha}$ subset of $G$. It equals the Solecki rank
 of $H$ in $G$.
 :::
 
+:::{prf:proof}
+The rank is that of {prf:ref}`def-cc-degree`, and the equality is
+{prf:ref}`thm-cc-saint-raymond-rank`.
+:::
+
 :::{prf:theorem} Realisations in countable powers {cite:p}`LupiniPolishSubgroups2026`
 :label: thm-cc-powers
 
@@ -196,6 +234,10 @@ metric. If $G$ is countable and discrete, then for every
 $\xi\in\omega_1[1/2]$ there is a nonopen non-Archimedean Polish subgroup $N$
 of $G^{\mathbb{N}}$ with $\ell_{\boldsymbol\Delta}(G^{\mathbb{N}}/N)=\xi$,
 again with a compatible complete left-invariant metric.
+:::
+
+:::{prf:proof}
+These are {prf:ref}`thm-cc-main` and {prf:ref}`thm-cc-nonarch-cli-realization`.
 :::
 
 :::{prf:remark} The published classification

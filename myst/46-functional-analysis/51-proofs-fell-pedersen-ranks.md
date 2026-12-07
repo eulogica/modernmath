@@ -7,8 +7,7 @@ This section reproduces, from the arXiv preprint of LogicArtificialis
 Pedersen length stated in [](#sec-spectral-ranks). The text is that of the preprint, with
 British spelling: its sections appear as subsections, its macros are expanded and
 its labels renamed. Its introduction, which states the main results again, is not
-reproduced. The preprint says *liminary* for liminal. The last subsection
-derives the statements of [](#sec-spectral-ranks) from those of the preprint.
+reproduced. The preprint says *liminary* for liminal. Each result of [](#sec-spectral-ranks) is proved under its statement there, from those of the preprint; the last subsection matches the notation of the two.
 
 (sec-fpr-weights)=
 ## Weighted spaces and ranks
@@ -1335,34 +1334,9 @@ exhaust the preliminary algebras. Their finite levels retain the
 local-constancy conditions in {prf:ref}`prop-fpr-finite-pedersen`.
 
 (sec-fpr-derivations)=
-## The results of [](#sec-spectral-ranks)
+## The notation of [](#sec-spectral-ranks)
 
 In the notation of this section, liminary algebras are the liminal algebras of
 {prf:ref}`def-type-i-continuous-trace`, and the weighted spaces, local sections and
 ranks are those of {prf:ref}`def-la-spr-weighted-space` and {prf:ref}`def-la-spr-ranks`.
 
-:::{prf:proof}
-
-*Proof of {prf:ref}`prop-la-spr-basic`.* Item (1) is {prf:ref}`lem-fpr-exhaustion` and
-{prf:ref}`prop-fpr-homogeneous-filtration`, item (2) is
-{prf:ref}`cor-fpr-fell-point-form`, item (3) is
-{prf:ref}`prop-fpr-fell-locality` and {prf:ref}`lem-fpr-sums`, and item (5) is
-{prf:ref}`prop-fpr-compact-spectrum`. Item (4) is
-{prf:ref}`prop-fpr-finite-pedersen`, with
-{prf:ref}`prop-fpr-homogeneous-filtration` for local constancy; for $n=1$ the
-decomposition makes $A$ a $1$-homogeneous, hence commutative, algebra.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-la-spr-characterisations`.* Items (1) and (2) are {prf:ref}`thm-fpr-ccr` and {prf:ref}`thm-fpr-preliminary`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-la-spr-values`.* By {prf:ref}`thm-fpr-ccr` the Fell rank of a nonzero separable liminal algebra is a
-nonzero countable ordinal, so item (1) is {prf:ref}`cor-fpr-all-fell`. Item (2) is
-{prf:ref}`cor-fpr-all-pedersen` and {prf:ref}`cor-fpr-independent-pedersen`, and
-item (3) is {prf:ref}`thm-fpr-successor-realization` and
-{prf:ref}`cor-fpr-unital-realizations`.
-:::
