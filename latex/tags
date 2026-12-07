@@ -3869,3 +3869,5 @@ E100 prop:dynamical-realisation
 H500 prop:finitely-representable
 H501 prop:eberlein-corson
 H502 ex:dimension-drop-intervals
+9300 prop:generically-ergodic-not-smooth
+9301 prop:lo-wo
