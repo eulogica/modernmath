@@ -10,6 +10,12 @@ are kept. Its citations of \cite{LupiniPreliminary2026} refer to the current ver
 that preprint, and a sentence pointing to other definitions of Fell spaces in an earlier
 version of it is left out. The last subsection derives the statements of
 Section~\ref{sec:ranks-moore-groups} from those of the manuscript.
+Where the encyclopaedia requires every result to be proved or sourced, the text is
+amended: the source of Lemma~\ref{lem:mgr-equivalent-subalgebra}, which the manuscript
+names in its text, is named in its header; the argument for
+Theorem~\ref{thm:mgr-pedersen-rank-bound}, which the manuscript gives after the proof of
+Theorem~\ref{thm:mgr-pedersen-length-bound}, is written as its proof; and
+Lemma~\ref{lem:mgr-order-rank-bounds} receives a proof, marked as added.
 
 \subsection{The main result}\label{sec:mgr-introduction}
 
@@ -140,13 +146,22 @@ Moreover, if $o(X)$ is a limit ordinal, then $r(X) = \omega o(X)$.
 If, instead, $o(X) = \beta + 1$ is a successor, then $r(X) = \omega \beta + \sup\{n<\omega \mid \sigma_\beta X \cap \{w_X = n\} \neq\emptyset \}.$
 In particular, the order is determined by the rank, which additionally records the supremum of the values of $w_X$ on the last stratum, if there is one. In all cases, the following inequalities hold:
 \begin{lemma}\label{lem:mgr-order-rank-bounds}
+\uses{def:mgr-preliminary, def:mgr-order-rank}
 Let $X$ be a preliminary space.
 Then, $r(X) \le \omega o(X)$.
 If $o(X) = \beta + 1$, then $\omega \beta + 1 \le r(X) \le \omega(\beta+1)$.
 \end{lemma}
+\begin{proof}
+(Added for the encyclopaedia.) Let $x \in X$. Since $x \in \sigma_{o_X(x)} X \subseteq \partial_{o_X(x)} X$, the set $\partial_{o_X(x)} X$ is nonempty, and as the sets $\partial_\alpha X$ decrease and $\partial_{o(X)} X = \emptyset$, we have $o_X(x) < o(X)$. As the weight is finite, $w_X(x) < \omega$, so
+\[ r_X(x) = \omega o_X(x) + w_X(x) < \omega o_X(x) + \omega = \omega(o_X(x)+1) \le \omega o(X). \]
+Taking the supremum over $x \in X$ gives $r(X) \le \omega o(X)$, which is $\omega(\beta+1)$ if $o(X) = \beta+1$.
+In that case $\partial_\beta X \neq \emptyset$, by the minimality of $o(X)$, while $\partial_{\beta+1} X = \emptyset$, so $\sigma_\beta X = \partial_\beta X$ is nonempty.
+For $x \in \sigma_\beta X$ we have $w_X(x) \ge 1$, because the weight is fully supported, and so $r(X) \ge r_X(x) = \omega\beta + w_X(x) \ge \omega\beta + 1$.
+\end{proof}
 
 The order and rank of any point can be computed inside any of its open neighbourhoods, as stated in the following lemma.
 \begin{lemma}\label{lem:mgr-open-restriction}
+\uses{def:mgr-fell-space, def:mgr-weight, def:mgr-preliminary, def:mgr-order-rank}
 Let $X$ be a preliminary space and $U \subseteq X$ be an open subset, which is a preliminary space with $w_U = {w_X}_{\restriction U}$.
 Then, for every ordinal $\alpha$, $\partial_\alpha U = U \cap \partial_\alpha X$ and $\sigma_\alpha U = U \cap \sigma_\alpha X$.
 In particular, $o_X(u) = o_U(u)$ and $r_X(u) = r_U(u)$ for every $u \in U$.
@@ -161,6 +176,7 @@ In particular, $r(Y) \le r(X)$.
 \end{remark}
 
 \begin{lemma}\label{lem:mgr-neighbourhood-realises}
+\uses{def:mgr-preliminary, def:mgr-order-rank}
 Let $X$ be a preliminary space, $x \in X$.
 Then, there is an open neighbourhood $U$ of $x$ such that $r_X(x) = r(U)$. Here, $U$ is a preliminary space with $w_U = {w_X}_{\restriction U}$.
 \end{lemma}
@@ -177,6 +193,7 @@ On the other hand, by Lemma~\ref{lem:mgr-open-restriction}, we have $r_X(x) = r_
 If the weight has finite range, there are easy bounds on order and rank.
 
 \begin{lemma}\label{lem:mgr-finite-weight}
+\uses{def:mgr-preliminary, def:mgr-order-rank}
 Let $X$ be a preliminary space.
 Suppose that the image of $w_X$ is contained in a finite set $\{v_1, \dots, v_N\} \subseteq \mathbb{N}$, where the numbers $v_1, \dots, v_N$ are listed in increasing order.
 Then, $o(X) \le N$ and $r(X) \le \omega(N-1) + v_1$.
@@ -188,6 +205,7 @@ The two assertions follow.
 \end{proof}
 
 \begin{lemma}\label{lem:mgr-disjoint-open}
+\uses{def:mgr-preliminary, def:mgr-order-rank}
 Let $X$ be a preliminary space.
 Suppose that $X$ is a disjoint union of open subsets, on each of which $w_X$ takes at most $N$ values, for some $N \in \mathbb{N}$.
 Then, $o(X) \le N$.
@@ -246,6 +264,7 @@ If $G$ is a locally compact second countable group, of Type I, then we have the 
 The following lemma proves that, when computing the Fell rank at a point $t \in \widehat{A}$, we can equivalently consider the ranks \emph{of $t$} in the local sections, instead of the ranks of the local sections.
 
 \begin{lemma}\label{lem:mgr-frank-equivalent}
+\uses{def:mgr-fell-rank, def:mgr-local-section, def:mgr-element-weight}
 Let $A$ be a separable Type I C*-algebra.
 Let $t \in \widehat{A}$.
 Then, $\mathrm{rk}_\mathrm{F}(t,A) = \inf\{\omega o_{(U,a)}(t) + w_a(t) \mid (U,a) \text{ positive local section around }t\}$.
@@ -261,7 +280,8 @@ By Lemma~\ref{lem:mgr-neighbourhood-realises}, $t$ has an open neighbourhood $U 
 
 The next lemma, taken from \cite[Lemma~3.3]{LupiniPreliminary2026}, shows that the preliminary space associated to a positive local section $(U,a)$ is isomorphic to the unitary dual of a C*-algebra equipped with its Pedersen weight.
 
-\begin{lemma}\label{lem:mgr-equivalent-subalgebra}
+\begin{lemma}[{\cite[Lemma~3.3]{LupiniPreliminary2026}}]\label{lem:mgr-equivalent-subalgebra}
+\uses{def:mgr-local-section, def:mgr-pedersen-weight}
 Let $A$ be a separable Type I C*-algebra, and
 let $(U,a)$ be a positive local section.
 Let $I$ be the closed ideal of $A$ corresponding to $U \subseteq \mathrm{Prim}(A)\cong\widehat{A}$, and consider the subalgebra $B = I \cap \overline{aAa}$.
@@ -278,12 +298,14 @@ The latter is the restriction of the former, because for every $[\pi] \in U$ we 
 The following lemma provides an estimate for the Fell rank at a point $t \in \widehat{A}$; the key idea is that we can replace a given positive local section with another one assuming weight $1$ at $t$, without increasing its order or rank, see \cite[Lemma~4.7]{LupiniPreliminary2026}.
 
 \begin{lemma}[{\cite[Lemma~4.7]{LupiniPreliminary2026}}]\label{lem:mgr-frank-estimate}
+\uses{def:mgr-fell-rank, def:mgr-local-section}
 Let $A$ be a separable Type I C*-algebra.
 Let $t \in \widehat{A}$ and $(U,a)$ be a positive local section around $t$.
 Then, $\mathrm{rk}_\mathrm{F}(t,A) \le \omega o_{(U,a)}(t) + 1$.
 \end{lemma}
 
 \begin{corollary}[{\cite[Corollary~4.8]{LupiniPreliminary2026}}]\label{cor:mgr-frank-form}
+\uses{def:mgr-fell-rank, def:mgr-local-section}
 Let $A$ be a separable Type I C*-algebra.
 Suppose that $t \in \widehat{A}$ admits positive local sections.
 Then, $\mathrm{rk}_\mathrm{F}(t,A)$ is of the form $\omega\alpha + 1$, for some ordinal $\alpha$.
@@ -296,6 +318,7 @@ By Lemma~\ref{lem:mgr-frank-estimate}, $\mathrm{rk}_\mathrm{F}(t,A)$ is a minimu
 \subsection{Upper bound for the Pedersen rank}\label{sec:mgr-pedersenbound}
 The aim of this section is to prove the following result.
 \begin{theorem}\label{thm:mgr-pedersen-rank-bound}
+\uses{def:mgr-pedersen-rank}
 Let $G$ be a second countable Moore group.
 Then, $\mathrm{rk}_\mathrm{P}(G) < \omega^2$.
 \end{theorem}
@@ -328,6 +351,7 @@ By transitivity of weak containment, we obtain that $\pi_{\restriction H}$ is we
 \end{proof}
 
 \begin{theorem}\label{thm:mgr-pedersen-length-bound}
+\uses{def:mgr-pedersen-rank}
 Let $G$ be a second countable Moore group.
 Then, $\ell_\mathrm{P}(G) < \omega$.
 \end{theorem}
@@ -359,13 +383,18 @@ In light of Lemma~\ref{lem:mgr-disjoint-open}, to conclude we only need to prove
 This follows from Lemma~\ref{lem:mgr-restriction-continuous}, applied to the set $X = \widehat{H}\setminus X_i$.
 \end{proof}
 
+\begin{proof}[Proof of Theorem~\ref{thm:mgr-pedersen-rank-bound}]
+\proves{thm:mgr-pedersen-rank-bound}
+\uses{thm:mgr-pedersen-length-bound, lem:mgr-order-rank-bounds}
 Now, the fact that $\mathrm{rk}_\mathrm{P}(G) < \omega^2$ (Theorem~\ref{thm:mgr-pedersen-rank-bound}) follows readily from $\ell_\mathrm{P}(G) < \omega$ (Theorem~\ref{thm:mgr-pedersen-length-bound}) and the fact that $\mathrm{rk}_\mathrm{P}(G) \le \omega\ell_\mathrm{P}(G)$ (a consequence of Lemma~\ref{lem:mgr-order-rank-bounds}).
+\end{proof}
 
 \subsection{Constraints for the Fell rank}\label{sec:mgr-fellconstraints}
 
 We start by recording an easy constraint which holds, in general, for Fell ranks of C*-algebras, not necessarily coming from Moore groups.
 
 \begin{proposition}[{\cite[Proposition~4.6]{LupiniPreliminary2026}}]\label{prop:mgr-fell-pedersen}
+\uses{def:mgr-fell-rank, def:mgr-pedersen-rank}
 Let $A$ be a separable preliminary C*-algebra.
 For every $t \in \widehat{A}$, it holds $\mathrm{rk}_\mathrm{F}(t,A) \le \mathrm{rk}_\mathrm{P}(t,A)$.
 In particular, $\mathrm{rk}_\mathrm{F}(A) \le \mathrm{rk}_\mathrm{P}(A)$.
@@ -391,6 +420,7 @@ Let $A$ be a C*-algebra, $k$ be a positive integer, and $[\pi] \in \widehat{A}$.
 \end{theorem}
 In particular, we have the following estimate for Fell ranks of points.
 \begin{proposition}\label{prop:mgr-mu-rank}
+\uses{def:mgr-fell-rank}
 Let $A$ be a separable Type I C*-algebra, and $t = [\pi] \in \widehat{A}$.
 If the upper multiplicity of $\pi$ is finite, equal to $M \in \mathbb{N}$, then $\mathrm{rk}_\mathrm{F}(t,A) \le \omega (M-1) + 1$.
 \end{proposition}
@@ -403,6 +433,7 @@ Then, $(U,a)$ is a positive local section around $t$, and $r(U,a) \le \omega (M-
 We know from Theorem~\ref{thm:mgr-pedersen-rank-bound} that $\mathrm{rk}_\mathrm{F}(G) \le \mathrm{rk}_\mathrm{P}(G) < \omega^2$; then, Corollary~\ref{cor:mgr-frank-form} implies that $\mathrm{rk}_\mathrm{F}(G) = \omega M + 1$ for some $M \in \mathbb{N}$.
 
 \begin{proposition}\label{prop:mgr-fell-constraint}
+\uses{def:mgr-fell-rank, def:mgr-pedersen-rank}
 Let $G$ be a second countable Moore group, with $\mathrm{rk}_\mathrm{F}(G) = \omega M + 1$.
 Then, $\mathrm{rk}_\mathrm{P}(G) \ge \omega M + (M + 1)$.
 \end{proposition}
@@ -433,6 +464,7 @@ If $G$ and $L$ are locally compact groups, then the group C*-algebra of $G\times
 Moreover, if either $G$ or $L$ is Type I (here, we are only concerned about Moore groups, which are Type I), then there is a canonical homeomorphism $\widehat{G\times L} \cong \widehat{G} \times \widehat{L}$. For a reference of these facts see, e.g., \cite[Remark~2.14, Proposition~A.1 and Remark~A.3]{Choi2023}.
 
 \begin{lemma}\label{lem:mgr-product-f}
+\uses{def:mgr-fell-rank}
 Let $G$ and $L$ be second countable Moore groups.
 Then, $\mathrm{rk}_\mathrm{F}(G\times L) \ge \mathrm{rk}_\mathrm{F}(G)$.
 If $\mathrm{rk}_\mathrm{F}(L) = 1$, then $\mathrm{rk}_\mathrm{F}(G\times L) = \mathrm{rk}_\mathrm{F}(G)$.
@@ -457,6 +489,7 @@ Therefore, $\mathrm{rk}_\mathrm{F}(([\pi],[\rho]),G\times L) \le \mathrm{rk}_\ma
 The next result allows us to easily compute the Pedersen rank of the product of two Moore groups, if we know in advance the Pedersen ranks of the factors.
 
 \begin{lemma}\label{lem:mgr-product-p}
+\uses{def:mgr-pedersen-rank}
 Let $G$ and $L$ be second countable Moore groups.
 Then, \[\ell_\mathrm{P}((x,y),G\times L) = \ell_\mathrm{P}(x,G) + \ell_\mathrm{P}(y,L)\] for every $(x,y) \in \widehat{G}\times\widehat{L}$.
 \end{lemma}
@@ -569,6 +602,7 @@ proving the assertion.
 The following auxiliary lemmas are used in the subsequent calculations of Pedersen and Fell ranks. Although we apply them only in the case $B = \mathbb{C}^k$, they hold in general.
 
 \begin{lemma}\label{lem:mgr-limits-lie-over}
+\uses{def:mgr-lies-over}
 Let $[\pi_i] \to [\pi]$ be a converging sequence in $\widehat{G}$, and suppose that $[\pi_i]$ lies over some $x_i \in X$.
 Then, the sequence $\{x_i\}$ has accumulation points in $X$ and, for any accumulation point $x$, $\pi$ lies over $x$.
 \end{lemma}
@@ -588,6 +622,7 @@ The convergence $[\pi_i] \to [\pi]$ now implies $\pi_i(h)\neq 0$ eventually, the
 \end{proof}
 
 \begin{lemma}\label{lem:mgr-lifting-limits}
+\uses{def:mgr-lies-over}
 If $[\pi]\in\widehat{G}$ lies over $x$, and $\{x_i\}$ is a sequence in $X$ that converges to $x$, then there exists a sequence $\{[\pi_i]\}$ in $\widehat{G}$, with each $\pi_i$ lying over $x_i$, such that $[\pi_i]\to[\pi]$.
 \end{lemma}
 \begin{proof}

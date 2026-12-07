@@ -11,6 +11,12 @@ are kept. Its citations of {cite}`LupiniPreliminary2026` refer to the current ve
 that preprint, and a sentence pointing to other definitions of Fell spaces in an earlier
 version of it is left out. The last subsection derives the statements of
 [](#sec-ranks-moore-groups) from those of the manuscript.
+Where the encyclopaedia requires every result to be proved or sourced, the text is
+amended: the source of {prf:ref}`lem-mgr-equivalent-subalgebra`, which the manuscript
+names in its text, is named in its header; the argument for
+{prf:ref}`thm-mgr-pedersen-rank-bound`, which the manuscript gives after the proof of
+{prf:ref}`thm-mgr-pedersen-length-bound`, is written as its proof; and
+{prf:ref}`lem-mgr-order-rank-bounds` receives a proof, marked as added.
 
 (sec-mgr-introduction)=
 ## The main result
@@ -180,6 +186,15 @@ Then, $r(X) \le \omega o(X)$.
 If $o(X) = \beta + 1$, then $\omega \beta + 1 \le r(X) \le \omega(\beta+1)$.
 :::
 
+:::{prf:proof}
+
+(Added for the encyclopaedia.) Let $x \in X$. Since $x \in \sigma_{o_X(x)} X \subseteq \partial_{o_X(x)} X$, the set $\partial_{o_X(x)} X$ is nonempty, and as the sets $\partial_\alpha X$ decrease and $\partial_{o(X)} X = \emptyset$, we have $o_X(x) < o(X)$. As the weight is finite, $w_X(x) < \omega$, so
+$$r_X(x) = \omega o_X(x) + w_X(x) < \omega o_X(x) + \omega = \omega(o_X(x)+1) \le \omega o(X).$$
+Taking the supremum over $x \in X$ gives $r(X) \le \omega o(X)$, which is $\omega(\beta+1)$ if $o(X) = \beta+1$.
+In that case $\partial_\beta X \neq \emptyset$, by the minimality of $o(X)$, while $\partial_{\beta+1} X = \emptyset$, so $\sigma_\beta X = \partial_\beta X$ is nonempty.
+For $x \in \sigma_\beta X$ we have $w_X(x) \ge 1$, because the weight is fully supported, and so $r(X) \ge r_X(x) = \omega\beta + w_X(x) \ge \omega\beta + 1$.
+:::
+
 The order and rank of any point can be computed inside any of its open neighbourhoods, as stated in the following lemma.
 
 :::{prf:lemma}
@@ -338,7 +353,7 @@ By {prf:ref}`lem-mgr-neighbourhood-realises`, $t$ has an open neighbourhood $U \
 
 The next lemma, taken from Lemma 3.3 of {cite}`LupiniPreliminary2026`, shows that the preliminary space associated to a positive local section $(U,a)$ is isomorphic to the unitary dual of a C*-algebra equipped with its Pedersen weight.
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 3.3 of {cite}`LupiniPreliminary2026`
 :label: lem-mgr-equivalent-subalgebra
 
 Let $A$ be a separable Type I C*-algebra, and
@@ -476,7 +491,10 @@ In light of {prf:ref}`lem-mgr-disjoint-open`, to conclude we only need to prove 
 This follows from {prf:ref}`lem-mgr-restriction-continuous`, applied to the set $X = \widehat{H}\setminus X_i$.
 :::
 
-Now, the fact that $\mathrm{rk}_\mathrm{P}(G) < \omega^2$ ({prf:ref}`thm-mgr-pedersen-rank-bound`) follows readily from $\ell_\mathrm{P}(G) < \omega$ ({prf:ref}`thm-mgr-pedersen-length-bound`) and the fact that $\mathrm{rk}_\mathrm{P}(G) \le \omega\ell_\mathrm{P}(G)$ (a consequence of {prf:ref}`lem-mgr-order-rank-bounds`).
+:::{prf:proof}
+
+*Proof of {prf:ref}`thm-mgr-pedersen-rank-bound`.* Now, the fact that $\mathrm{rk}_\mathrm{P}(G) < \omega^2$ ({prf:ref}`thm-mgr-pedersen-rank-bound`) follows readily from $\ell_\mathrm{P}(G) < \omega$ ({prf:ref}`thm-mgr-pedersen-length-bound`) and the fact that $\mathrm{rk}_\mathrm{P}(G) \le \omega\ell_\mathrm{P}(G)$ (a consequence of {prf:ref}`lem-mgr-order-rank-bounds`).
+:::
 
 (sec-mgr-fellconstraints)=
 ## Constraints for the Fell rank
