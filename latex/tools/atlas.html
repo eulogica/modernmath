@@ -408,9 +408,9 @@ function legend() {
 }
 function leanList(s) {
   if (!s.lean) return "";
-  return `<h3>Formalisation</h3><ul>` + s.lean.map(([d, src, m, g]) => {
+  return `<h3>Formalisation</h3><ul>` + s.lean.map(([d, src, m, g, u]) => {
     const info = DATA.sources[src] || {name: src, docs: ""};
-    const url = info.docs ? info.docs.replace("{decl}", encodeURIComponent(d)) : "";
+    const url = u || (info.docs ? info.docs.replace("{decl}", encodeURIComponent(d)) : "");
     const who = src === "mathlib" ? "imported from Mathlib" : GROUP[g];
     return `<li>${url ? `<a href="${esc(url)}"><code>${esc(d)}</code></a>` : `<code>${esc(d)}</code>`} <span class="note">${esc(info.name)}, ${esc(MATCH[m] || m)}; ${who} (group ${g} of the ledger)</span></li>`;
   }).join("") + `</ul>` + (s.cert ? `<p class="note">Certificate: ${s.cert[0] === "full" ? "in full" : "in part"}${s.cert[1] ? ", reviewed" : ", not yet reviewed"}.</p>` : "");
