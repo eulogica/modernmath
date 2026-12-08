@@ -105,7 +105,7 @@ group of rank $n$ (Theorem 6.14 of {cite}`DahmaniGuirardelOsin2017`).
 :label: def-suitable-subgroup
 
 Let $G$ be an acylindrically hyperbolic group, $A$ a generating set of $G$ and $S$ a
-subgroup of $G$. Then $S$ is \emph{suitable with respect to $A$} if the Cayley graph
+subgroup of $G$. Then $S$ is *suitable with respect to $A$* if the Cayley graph
 $\Gamma(G,A)$ is hyperbolic and the action of $G$ on it is acylindrical, the induced
 action of $S$ on it is non-elementary, and $S$ normalises no nontrivial finite subgroup
 of $G$; $S$ is *suitable* if it is suitable with respect to some $A$

@@ -16,18 +16,18 @@ symmetric pattern of geodesics. The notation is that of Druţu and Kapovich
 
 Let $(X,d)$ be a metric space. The *Gromov product* of $x,y\in X$ with respect
 to $p\in X$ is $(x,y)_p=\frac12\bigl(d(x,p)+d(y,p)-d(x,y)\bigr)$. For $\delta\geq0$,
-$X$ is \emph{$\delta$-hyperbolic} if
+$X$ is *$\delta$-hyperbolic* if
 $(x,y)_p\geq\min\bigl((x,z)_p,(y,z)_p\bigr)-\delta$ for all $x,y,z,p\in X$
 (Definition 11.24 of {cite}`DrutuKapovich2018`), and *hyperbolic* if it is
 $\delta$-hyperbolic for some $\delta$. A finitely generated group is *hyperbolic*
 if one of its Cayley graphs is hyperbolic, and a hyperbolic group is
 *elementary* if it is virtually cyclic
 (Definition 11.120 of {cite}`DrutuKapovich2018`). A
-\emph{$(\lambda,\varepsilon)$-quasi-geodesic} in $X$ is a
+*$(\lambda,\varepsilon)$-quasi-geodesic* in $X$ is a
 $(\lambda,\varepsilon)$-quasi-isometric embedding of an interval of $\mathbb R$
 ({prf:ref}`def-quasi-isometry`). If $X$ is geodesic, the *quasiconvex hull*
 of a subset $Y$ is the union of all geodesics with end-points in $Y$, and $Y$ is
-\emph{$R$-quasiconvex} if its quasiconvex hull lies in the closed $R$-neighbourhood
+*$R$-quasiconvex* if its quasiconvex hull lies in the closed $R$-neighbourhood
 of $Y$, and *quasiconvex* if it is $R$-quasiconvex for some $R<\infty$
 (Definition 11.47 of {cite}`DrutuKapovich2018`). A subgroup of a hyperbolic group is
 *quasiconvex* if it is a quasiconvex subset of a Cayley graph of the group

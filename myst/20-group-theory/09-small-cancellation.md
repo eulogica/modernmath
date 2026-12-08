@@ -17,7 +17,7 @@ words in $S^{\pm1}$; $|w|$ is the length of the word $w$, and $w$ is
 *cyclically reduced* if every cyclic permutation of $w$ is freely reduced. For a
 subset $R$ of $F$, the group with *presentation* $\langle S\mid R\rangle$ is
 $F/N$, where $N$ is the normal closure of $R$ in $F$. A subset $R$ of $F$ is
-*symmetrized* if its elements are cyclically reduced and, for each $r\in R$, all
+*symmetrised* if its elements are cyclically reduced and, for each $r\in R$, all
 cyclically reduced conjugates of $r$ and of $r^{-1}$ belong to $R$. A nonempty word $b$
 is a *piece* (relative to $R$) if there are distinct elements $r_1,r_2\in R$ with
 $r_1=bc_1$ and $r_2=bc_2$, without cancellation in these products. For a real number
@@ -33,14 +33,14 @@ $\lambda>0$ and a natural number $p$, $R$ satisfies
 :::{prf:proposition}
 :label: prop-metric-small-cancellation
 
-If a symmetrized set $R$ satisfies $C'(\lambda)$ with $\lambda\leq1/(p-1)$, then it
+If a symmetrised set $R$ satisfies $C'(\lambda)$ with $\lambda\leq1/(p-1)$, then it
 satisfies $C(p)$ (Chapter V, §2 of {cite}`LyndonSchupp2001`).
 :::
 
 :::{prf:theorem} Greendlinger's lemma
 :label: thm-greendlinger
 
-Let $R$ be a symmetrized subset of a free group $F$ satisfying $C'(\lambda)$ for some
+Let $R$ be a symmetrised subset of a free group $F$ satisfying $C'(\lambda)$ for some
 $\lambda\leq1/6$, and let $N$ be the normal closure of $R$ in $F$. Then every
 nontrivial element $w$ of $N$ contains a subword $s$ of some $r\in R$ with
 $|s|>(1-3\lambda)|r|$ (Chapter V, Theorem 4.4 of {cite}`LyndonSchupp2001`).

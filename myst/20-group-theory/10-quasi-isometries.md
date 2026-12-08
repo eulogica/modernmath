@@ -13,7 +13,7 @@ The notation is that of Bridson and Haefliger {cite}`BridsonHaefliger1999`.
 :label: def-quasi-isometry
 
 Let $(X_1,d_1)$ and $(X_2,d_2)$ be metric spaces. A map $f\colon X_1\to X_2$, not
-necessarily continuous, is a \emph{$(\lambda,\varepsilon)$-quasi-isometric embedding},
+necessarily continuous, is a *$(\lambda,\varepsilon)$-quasi-isometric embedding*,
 for constants $\lambda\geq1$ and $\varepsilon\geq0$, if
 
 $$
@@ -21,11 +21,11 @@ $$
  \qquad(x,y\in X_1);
 $$
 
-it is a \emph{$(\lambda,\varepsilon)$-quasi-isometry} if moreover there is a constant
+it is a *$(\lambda,\varepsilon)$-quasi-isometry* if moreover there is a constant
 $C\geq0$ such that every point of $X_2$ lies within distance $C$ of the image of $f$.
 The spaces are *quasi-isometric* if there is a quasi-isometry from one to the
 other (Chapter I.8, Definition 8.14 of {cite}`BridsonHaefliger1999`). A map $f$ is
-\emph{$L$-bi-Lipschitz}, for a constant $L\geq1$, if
+*$L$-bi-Lipschitz*, for a constant $L\geq1$, if
 $L^{-1}d_1(x,y)\leq d_2(f(x),f(y))\leq Ld_1(x,y)$ for all $x,y\in X_1$, and the spaces
 are *bi-Lipschitz equivalent* if there is a bi-Lipschitz bijection between them.
 Two maps $f,g\colon X_1\to X_2$ are *at bounded distance* if
