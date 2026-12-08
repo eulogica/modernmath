@@ -60,7 +60,9 @@ jobs:
         run: python3 latex/tools/tags.py check
 
       - name: Check the links to formalisations
-        run: python3 formal/tools/check.py
+        run: |
+          python3 formal/tools/check.py
+          python3 formal/tools/ledger.py --check
 
       - name: Count the flags of the results (certified, published, preprint)
         run: python3 latex/tools/status.py

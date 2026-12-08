@@ -1,0 +1,717 @@
+[
+ {
+  "decl": "ModernMath.IsComplementedSubspace",
+  "source": "modernmath",
+  "file": "ModernMath/Defs/FunctionalAnalysis/BairePrinciples.lean",
+  "kind": "def",
+  "line": 42,
+  "labels": [
+   "def:complemented-subspace"
+  ],
+  "sha256": "b1a0cc9ed441cb0ba74ec582fa063a71a731c299368ce43b1a2d03c8c2c43c04",
+  "group": 1,
+  "review": ""
+ },
+ {
+  "decl": "ModernMath.uniform_boundedness",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean",
+  "kind": "theorem",
+  "line": 42,
+  "labels": [
+   "thm:uniform-boundedness"
+  ],
+  "sha256": "422b9bea7b26f7f75ea601959ffedf91d43e6c66539fc2d98bad15f6e00a63bf",
+  "group": 1,
+  "review": ""
+ },
+ {
+  "decl": "ModernMath.open_mapping",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean",
+  "kind": "theorem",
+  "line": 49,
+  "labels": [
+   "thm:open-mapping"
+  ],
+  "sha256": "78352bf54a5a6cef42acb3ebaf151237cb6eeb6d9342529127691699435cc6b9",
+  "group": 1,
+  "review": ""
+ },
+ {
+  "decl": "ModernMath.inverse_mapping",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean",
+  "kind": "theorem",
+  "line": 60,
+  "labels": [
+   "cor:inverse-mapping"
+  ],
+  "sha256": "021a1def1b7cb470d63bc088e26fee584571932558ae07ac3db125db6d9b42c3",
+  "group": 1,
+  "review": ""
+ },
+ {
+  "decl": "ModernMath.closed_graph",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean",
+  "kind": "theorem",
+  "line": 67,
+  "labels": [
+   "thm:closed-graph"
+  ],
+  "sha256": "5341021c90bde57e687044e13a9f5324a09066dccbff2c39c344967075e12f5b",
+  "group": 1,
+  "review": ""
+ },
+ {
+  "decl": "ModernMath.closed_graph_of_tendsto_zero",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "thm:closed-graph"
+  ],
+  "sha256": "80fe0335f876bb4e268c738c05e93d95a4287e3ec2a962482654dea869825794",
+  "group": 1,
+  "review": ""
+ },
+ {
+  "decl": "ModernMath.uniform_boundedness",
+  "source": "modernmath",
+  "file": "ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean",
+  "kind": "theorem",
+  "line": 57,
+  "labels": [
+   "thm:uniform-boundedness"
+  ],
+  "sha256": "7505f40b01a70b031952db1367aef50718ec52e0e3d105e04515842ea707bccb",
+  "group": 1,
+  "review": ""
+ },
+ {
+  "decl": "ModernMath.uniform_boundedness_isMeagre",
+  "source": "modernmath",
+  "file": "ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean",
+  "kind": "theorem",
+  "line": 64,
+  "labels": [
+   "thm:uniform-boundedness"
+  ],
+  "sha256": "d1cf997c19ec413f2f46471ec98aac8f512e7f4b832b5f3b9c669c74ce423dc6",
+  "group": 1,
+  "review": ""
+ },
+ {
+  "decl": "ModernMath.banach_steinhaus_limit",
+  "source": "modernmath",
+  "file": "ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "cor:banach-steinhaus"
+  ],
+  "sha256": "0ff91b1cf0d686a5bf84eec61a94344a7fc9ef59e716c8bb5b9c67539d668dfb",
+  "group": 1,
+  "review": ""
+ },
+ {
+  "decl": "ModernMath.open_mapping",
+  "source": "modernmath",
+  "file": "ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "thm:open-mapping"
+  ],
+  "sha256": "73dacf4d04592eca6265ed35281e318ac56b9e15276c61ece17fba94d20ab79a",
+  "group": 1,
+  "review": ""
+ },
+ {
+  "decl": "ModernMath.inverse_mapping",
+  "source": "modernmath",
+  "file": "ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "cor:inverse-mapping"
+  ],
+  "sha256": "4ef98729bedfbd1fdb293063785d2d372e80c7a9c2458d475ebe25723f0c4e5d",
+  "group": 1,
+  "review": ""
+ },
+ {
+  "decl": "ModernMath.quotient_ker_equiv",
+  "source": "modernmath",
+  "file": "ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean",
+  "kind": "theorem",
+  "line": 94,
+  "labels": [
+   "cor:inverse-mapping"
+  ],
+  "sha256": "dbae124c60e770cd714ebc83ad4aba8cfe178d775a92cb238b114c6516c4704b",
+  "group": 1,
+  "review": ""
+ },
+ {
+  "decl": "ModernMath.norm_le_of_bounded_linearEquiv",
+  "source": "modernmath",
+  "file": "ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "cor:inverse-mapping"
+  ],
+  "sha256": "b0f0090945ab86b038936cc1202096068ff466035dc95e8f47ab4dc2f613090d",
+  "group": 1,
+  "review": ""
+ },
+ {
+  "decl": "ModernMath.closed_graph",
+  "source": "modernmath",
+  "file": "ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean",
+  "kind": "theorem",
+  "line": 110,
+  "labels": [
+   "thm:closed-graph"
+  ],
+  "sha256": "c268173196b3159cff1b05226ab517aea08c7af64512e3074e4b14a12bc59fbe",
+  "group": 1,
+  "review": ""
+ },
+ {
+  "decl": "ModernMath.closed_graph_of_tendsto_zero",
+  "source": "modernmath",
+  "file": "ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean",
+  "kind": "theorem",
+  "line": 117,
+  "labels": [
+   "thm:closed-graph"
+  ],
+  "sha256": "5e1e1a5653cb7726ce2ee7b9a84132e539f5c2ed0fae8baffc05b67c74f575f0",
+  "group": 1,
+  "review": ""
+ },
+ {
+  "decl": "ModernMath.isComplementedSubspace_iff",
+  "source": "modernmath",
+  "file": "ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean",
+  "kind": "theorem",
+  "line": 126,
+  "labels": [
+   "prop:complemented-projections"
+  ],
+  "sha256": "a61487e5110337b50344270a3a0d7cbbca751a1988165d1da96421c767b1ca70",
+  "group": 1,
+  "review": ""
+ },
+ {
+  "decl": "ModernMath.complement_of_idempotent",
+  "source": "modernmath",
+  "file": "ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean",
+  "kind": "theorem",
+  "line": 137,
+  "labels": [
+   "prop:complemented-projections"
+  ],
+  "sha256": "5a9dfbf7af43f3a81a7d3aa71109977a340ed6288a8e0dc1d33fd0a03634d8f9",
+  "group": 1,
+  "review": ""
+ },
+ {
+  "decl": "ModernMath.isBounded_iff_forall_dual",
+  "source": "modernmath",
+  "file": "ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean",
+  "kind": "theorem",
+  "line": 152,
+  "labels": [
+   "cor:weakly-bounded"
+  ],
+  "sha256": "aa1b1804f66b5b70f19716e8f128b1003e6ef29d70f1bd8bf86156d783588c58",
+  "group": 1,
+  "review": ""
+ },
+ {
+  "decl": "ModernMath.isBounded_iff_forall_apply",
+  "source": "modernmath",
+  "file": "ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean",
+  "kind": "theorem",
+  "line": 159,
+  "labels": [
+   "cor:weakly-bounded"
+  ],
+  "sha256": "a6a44c1da5771fcb59533341b290a2855ef3efd93b9c4be60b135347bcf03450",
+  "group": 1,
+  "review": ""
+ },
+ {
+  "decl": "BaireSpace.of_completelyPseudoMetrizable",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/CompleteMetrizable.lean",
+  "kind": "instance",
+  "line": 30,
+  "labels": [
+   "thm:baire-category"
+  ],
+  "sha256": "f3716a508499008ec497fccf5f5b8d00b73c63e1f25ef95f69c6307751a3b5f3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Abelian",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Abelian/Basic.lean",
+  "kind": "class",
+  "line": 111,
+  "labels": [
+   "def:abelian-category"
+  ],
+  "sha256": "76eb7cb5b1c33431d8fd736c448a9bc1e76c0d8a02e32af888ee8dcaa04983ff",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Abelian.freyd_mitchell",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Abelian/FreydMitchell.lean",
+  "kind": "theorem",
+  "line": 168,
+  "labels": [
+   "thm:freyd-mitchell"
+  ],
+  "sha256": "5642cbdbd2e4fa3eb1dbb1d2119a5ecac7e942d45b4a92d96d1f3c19b98efd4a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Abelian.ofCoimageImageComparisonIsIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Abelian/Basic.lean",
+  "kind": "def",
+  "line": 259,
+  "labels": [
+   "def:abelian-category"
+  ],
+  "sha256": "32399125a1b80be84eb22c3e08075f15a3d06ad1b8aa8b5f74578767bb68a2f2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Adjunction",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Adjunction/Basic.lean",
+  "kind": "structure",
+  "line": 108,
+  "labels": [
+   "def:adjunction"
+  ],
+  "sha256": "96179f60f6ddef366628077c6c4207dfe0ed77b19012deccf6ddf073f042be8a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Adjunction.homEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Adjunction/Basic.lean",
+  "kind": "def",
+  "line": 159,
+  "labels": [
+   "def:adjunction"
+  ],
+  "sha256": "e0e71a047beb181a99c0095ed127a2e70d2d91f7bcddeb003292dd81cebf6237",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Adjunction.leftAdjoint_preservesColimits",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Adjunction/Limits.lean",
+  "kind": "lemma",
+  "line": 87,
+  "labels": [
+   "thm:adjoints-preserve-limits"
+  ],
+  "sha256": "27082c5d16170b4538e740a4701cc985d13415e0cbcefe29e52a4606d548385b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Adjunction.rightAdjoint_preservesLimits",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Adjunction/Limits.lean",
+  "kind": "lemma",
+  "line": 197,
+  "labels": [
+   "thm:adjoints-preserve-limits"
+  ],
+  "sha256": "22aec3df35d7cfaf6751abd9b85c9a8217fa738dccc54a80355246267629b71f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Category",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Category/Basic.lean",
+  "kind": "class",
+  "line": 232,
+  "labels": [
+   "def:category"
+  ],
+  "sha256": "c0fcb9af00723f3e6a96c34ddd1ab2e185faf00e5b31125f3bdc9e289c1bf54e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Basic.lean",
+  "kind": "structure",
+  "line": 40,
+  "labels": [
+   "def:functor"
+  ],
+  "sha256": "f3c4302ae6bd495ffe8f29c9d7ad858791db5212d2ee02b62d44ce7ad3253052",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.GrothendieckTopology",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Sites/Grothendieck.lean",
+  "kind": "structure",
+  "line": 72,
+  "labels": [
+   "def:grothendieck-topology"
+  ],
+  "sha256": "f7662353b86befc7db3aab5ec03bdfbb92d5d120f3f25066a3e4140c8cd97cda",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Monad",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monad/Basic.lean",
+  "kind": "structure",
+  "line": 39,
+  "labels": [
+   "def:monad"
+  ],
+  "sha256": "61212738014d76ff2a503471ebc6b8c232bbf1dd3733fc03f343ff74a7439820",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Monad.createsGSplitCoequalizersOfMonadic",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monad/Monadicity.lean",
+  "kind": "def",
+  "line": 240,
+  "labels": [
+   "thm:beck-monadicity"
+  ],
+  "sha256": "1340cfd81c95e42273027b5032c7979ae5f7eea4ef7ed2e5daf5bb57e910581a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Monad.monadicOfCreatesGSplitCoequalizers",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monad/Monadicity.lean",
+  "kind": "def",
+  "line": 353,
+  "labels": [
+   "thm:beck-monadicity"
+  ],
+  "sha256": "b18f46485504c3483790b2cc33eaef5b47774dc2b60376b254951affb18d4a2c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.NatTrans",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/NatTrans.lean",
+  "kind": "structure",
+  "line": 53,
+  "labels": [
+   "def:natural-transformation"
+  ],
+  "sha256": "104c7b5960122b1764f9bbd76659078a614df7b6c5d046fe953bb8b0bc171f0e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.coyonedaEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Yoneda.lean",
+  "kind": "def",
+  "line": 991,
+  "labels": [
+   "thm:yoneda"
+  ],
+  "sha256": "4ebb14089467fa977d3db4e61d7ed54e00065eb9d06342b849ddbaa60fe241a8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.yonedaEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Yoneda.lean",
+  "kind": "def",
+  "line": 717,
+  "labels": [
+   "thm:yoneda"
+  ],
+  "sha256": "c649a407a9aceb0d3cbc343a78fb7da2a73b6e71f86bcf3d6a110280ee6f2c8c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.yonedaLemma",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Yoneda.lean",
+  "kind": "def",
+  "line": 831,
+  "labels": [
+   "thm:yoneda"
+  ],
+  "sha256": "e6485af7f1049a7aafcc15d210b221f4426b7e6da3a5ddfb7d7463b1bb486ca6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.exists_preimage_norm_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/Banach.lean",
+  "kind": "theorem",
+  "line": 165,
+  "labels": [
+   "thm:open-mapping"
+  ],
+  "sha256": "9584224e4efdb48b122858a4b3a3efb9914e2659cc814ddc09053c777c25fb83",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.isOpenMap",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/Banach.lean",
+  "kind": "theorem",
+  "line": 232,
+  "labels": [
+   "thm:open-mapping"
+  ],
+  "sha256": "d8bb4f67862d0803fdb47e33e491ae487e5e9115046476451a1e2be521f2ee6b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsSemisimpleRing",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/SimpleModule/Basic.lean",
+  "kind": "abbrev",
+  "line": 79,
+  "labels": [
+   "def:semisimple-ring"
+  ],
+  "sha256": "d3f7f48b37e21c9fe92150166a4512d64e0781a1ab39f3d9a1852d3a10537d0a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsSemisimpleRing.exists_algEquiv_pi_matrix_divisionRing",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/SimpleModule/WedderburnArtin.lean",
+  "kind": "theorem",
+  "line": 197,
+  "labels": [
+   "thm:wedderburn-artin"
+  ],
+  "sha256": "7f7ec10dd10474297ef5cf8cedf490ed3506780878e77c264d5a107cd0a74c13",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsSemisimpleRing.exists_ringEquiv_pi_matrix_divisionRing",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/SimpleModule/WedderburnArtin.lean",
+  "kind": "theorem",
+  "line": 229,
+  "labels": [
+   "thm:wedderburn-artin"
+  ],
+  "sha256": "847791409de8df48cfed2e228c98e958f6ad33b66c53d99f9f989a0de63a38b2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.continuous_of_isClosed_graph",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/Banach.lean",
+  "kind": "theorem",
+  "line": 544,
+  "labels": [
+   "thm:closed-graph"
+  ],
+  "sha256": "4cfc92419c1cbd43e19ac7b4591e13adf25ba673cf34cd0cd5a8ec8bdcfd5af3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MonoidAlgebra.Submodule.exists_isCompl",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Maschke.lean",
+  "kind": "theorem",
+  "line": 163,
+  "labels": [
+   "thm:maschke"
+  ],
+  "sha256": "6b20efcb5914195849ee15ef4b85cdd60691fcd55decfbf3b3b42c78105217ae",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MonoidHom.isOpenMap_of_sigmaCompact",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/OpenMapping.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "thm:open-mapping-locally-compact"
+  ],
+  "sha256": "96ffa67e0b2ca41ad14e4b959b95cef618a25483999e2342d85d6bc56de92796",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.eq_bot_of_le_smul_of_le_jacobson",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Nakayama.lean",
+  "kind": "theorem",
+  "line": 120,
+  "labels": [
+   "thm:nakayama"
+  ],
+  "sha256": "8fd36633c41babce76f0a594de20644a06d277dc929147e6ee9924f4e8437bad",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeakDual.isCompact_closedBall",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/WeakDual.lean",
+  "kind": "theorem",
+  "line": 271,
+  "labels": [
+   "thm:banach-alaoglu"
+  ],
+  "sha256": "6334cc293dc2fd9341408924b7eb3222f7fbcba222d6f234491cf6374589975c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "banach_steinhaus",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/BanachSteinhaus.lean",
+  "kind": "theorem",
+  "line": 40,
+  "labels": [
+   "thm:uniform-boundedness"
+  ],
+  "sha256": "402f292a1ae944ae46cf129bc67429888d807a2041fad9e6ce2298fe0ceccf3e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "closure_convexHull_extremePoints",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/KreinMilman.lean",
+  "kind": "theorem",
+  "line": 95,
+  "labels": [
+   "thm:krein-milman"
+  ],
+  "sha256": "a3d0939329461456a15f79e70fcc9f0cfe4468b15e14f8ddc405299cbb87d1ba",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "dense_iInter_of_isOpen",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 167,
+  "labels": [
+   "thm:baire-category"
+  ],
+  "sha256": "48740e9047d406eee00079f5dc5b4c58bca3e3623c7768df150ce85e90dd2d0b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "exists_extension_norm_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/HahnBanach.lean",
+  "kind": "theorem",
+  "line": 43,
+  "labels": [
+   "thm:hahn-banach"
+  ],
+  "sha256": "0cd1605d6938ac84e1f4ada766fdd90cb77b6d845dc36d812107b66d23e30cec",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "gelfandStarTransform",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean",
+  "kind": "def",
+  "line": 191,
+  "labels": [
+   "thm:commutative-gelfand-naimark"
+  ],
+  "sha256": "65c5eaf90b9a0c52cdd0925a099ca088c58e1fe37ead9a9da2e87dc362278f1a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "hahnEmbedding_isOrderedAddMonoid",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/HahnSeries/HahnEmbedding.lean",
+  "kind": "theorem",
+  "line": 58,
+  "labels": [
+   "thm:hahn"
+  ],
+  "sha256": "37d0f043498c5f73bff75e09302d87273eb9ebe5ee706146a90de359cdb313e9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "jacobson_density",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/SimpleModule/Basic.lean",
+  "kind": "theorem",
+  "line": 567,
+  "labels": [
+   "thm:jacobson-density"
+  ],
+  "sha256": "3642b1054fe59febf50aca15454f4484fdd9b8b0612b7f2b9405074a27326876",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "littleWedderburn",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/LittleWedderburn.lean",
+  "kind": "instance",
+  "line": 168,
+  "labels": [
+   "thm:wedderburn-little"
+  ],
+  "sha256": "3df62372c05c896d6f5e507536c38bf829fe1e44eade899bdd0e7000e6a6e290",
+  "group": 2,
+  "review": "Mathlib"
+ }
+]
