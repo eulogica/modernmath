@@ -1,0 +1,58 @@
+{
+ "label": "thm:uniform-boundedness",
+ "tag": "5014",
+ "entry": "46-functional-analysis/02-baire-principles",
+ "coverage": "part",
+ "certified": [
+  {
+   "decl": "ModernMath.uniform_boundedness",
+   "statement": "{ι : Type*} [CompleteSpace E] (T : ι → E →L[𝕜] F) (h : ∀ x, ∃ C, ∀ i, ‖T i x‖ ≤ C) : ∃ C, ∀ i, ‖T i‖ ≤ C",
+   "statement_sha256": "dfd9760e1812de5921837784acf7f51b7c8fe742cc25e1132b889c8faa11ffc8",
+   "reviewed": null
+  }
+ ],
+ "not_yet_proved": [
+  "ModernMath.uniform_boundedness_isMeagre"
+ ],
+ "statement_file": "formal/lean/ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean",
+ "proof_file": "formal/lean/ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean",
+ "axioms": [
+  "propext",
+  "Quot.sound",
+  "Classical.choice"
+ ],
+ "checks": {
+  "tool": "lake comparator --paranoid",
+  "sandboxed": true,
+  "steps": {
+   "resolve_dependencies": "success",
+   "export_solution": "success",
+   "export_challenge": "success",
+   "compare_statements": "success",
+   "check_axioms": "success",
+   "build_solution": "success",
+   "build_challenge": "success"
+  },
+  "kernels": {
+   "nanoda": "success",
+   "lean4lean": "success",
+   "con-ron": "success",
+   "con-leche": "success",
+   "Lean paranoid": "success",
+   "Lean default": "success"
+  },
+  "judgement": "accepted"
+ },
+ "reviewed": false,
+ "sources": {
+  "formal/lean/ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean": "0c6c1eb11ec8648348ff0151c232ba529cd3d1d6a74945fb7be3a298e7d5036f",
+  "formal/lean/ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean": "f48fe02de04bfbe4e4903737434b21984e3fbfcbed9da6080f25ff426342cb9f",
+  "formal/lean/comparator/46-functional-analysis/02-baire-principles.json": "c09cbe991c6551396d4d79612a639976d12ac22861307513a66805e28126c233",
+  "formal/lean/ModernMath/Defs/FunctionalAnalysis/BairePrinciples.lean": "f646db96054c67760663bbef4c527eb95eb6b8a47449dcc0b2443ff528bb5d9f"
+ },
+ "toolchain": "leanprover/lean4:v4.37.0-rc1",
+ "mathlib": "02a839bc624a28155c9f37ede1e7945c955633f4",
+ "modernmath": "012f49f24d49aee4959a46be9e45d11834e31455",
+ "run": "https://github.com/eulogica/modernmath/actions/runs/47991316282",
+ "issued": "2026-12-08T05:08:08Z"
+}

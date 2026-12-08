@@ -1,0 +1,62 @@
+{
+ "label": "thm:closed-graph",
+ "tag": "5019",
+ "entry": "46-functional-analysis/02-baire-principles",
+ "coverage": "full",
+ "certified": [
+  {
+   "decl": "ModernMath.closed_graph",
+   "statement": "[CompleteSpace E] [CompleteSpace F] (T : E →ₗ[𝕜] F) (hT : IsClosed (T.graph : Set (E × F))) : Continuous T",
+   "statement_sha256": "352482d379bfdf71a059c7406363c4f5643d29fabf9785084d3802f42aa40482",
+   "reviewed": null
+  },
+  {
+   "decl": "ModernMath.closed_graph_of_tendsto_zero",
+   "statement": "[CompleteSpace E] [CompleteSpace F] (T : E →ₗ[𝕜] F) (h : ∀ (u : ℕ → E) (y : F), Tendsto u atTop (𝓝 0) → Tendsto (T ∘ u) atTop (𝓝 y) → y = 0) : Continuous T",
+   "statement_sha256": "52a8211b0b85bdf546c00b82ed11184ca7707995c8cb064f36db84e7f9bf5e31",
+   "reviewed": null
+  }
+ ],
+ "not_yet_proved": [],
+ "statement_file": "formal/lean/ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean",
+ "proof_file": "formal/lean/ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean",
+ "axioms": [
+  "propext",
+  "Quot.sound",
+  "Classical.choice"
+ ],
+ "checks": {
+  "tool": "lake comparator --paranoid",
+  "sandboxed": true,
+  "steps": {
+   "resolve_dependencies": "success",
+   "export_solution": "success",
+   "export_challenge": "success",
+   "compare_statements": "success",
+   "check_axioms": "success",
+   "build_solution": "success",
+   "build_challenge": "success"
+  },
+  "kernels": {
+   "nanoda": "success",
+   "lean4lean": "success",
+   "con-ron": "success",
+   "con-leche": "success",
+   "Lean paranoid": "success",
+   "Lean default": "success"
+  },
+  "judgement": "accepted"
+ },
+ "reviewed": false,
+ "sources": {
+  "formal/lean/ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean": "0c6c1eb11ec8648348ff0151c232ba529cd3d1d6a74945fb7be3a298e7d5036f",
+  "formal/lean/ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean": "f48fe02de04bfbe4e4903737434b21984e3fbfcbed9da6080f25ff426342cb9f",
+  "formal/lean/comparator/46-functional-analysis/02-baire-principles.json": "c09cbe991c6551396d4d79612a639976d12ac22861307513a66805e28126c233",
+  "formal/lean/ModernMath/Defs/FunctionalAnalysis/BairePrinciples.lean": "f646db96054c67760663bbef4c527eb95eb6b8a47449dcc0b2443ff528bb5d9f"
+ },
+ "toolchain": "leanprover/lean4:v4.37.0-rc1",
+ "mathlib": "02a839bc624a28155c9f37ede1e7945c955633f4",
+ "modernmath": "012f49f24d49aee4959a46be9e45d11834e31455",
+ "run": "https://github.com/eulogica/modernmath/actions/runs/47991316282",
+ "issued": "2026-12-08T05:08:08Z"
+}
