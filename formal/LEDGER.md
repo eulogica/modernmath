@@ -22,7 +22,7 @@ group.
 
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
-| 1. Not reviewed by a person | 0 | 39 | 19 | 58 |
+| 1. Not reviewed by a person | 0 | 62 | 19 | 81 |
 | 2. Reviewed by a person, or from Mathlib | 36 | 0 | 0 | 36 |
 
 ## 1. Not reviewed by a person (Tau Ceti and ModernMath)
@@ -50,6 +50,8 @@ group.
 | `ModernMath.isBounded_iff_forall_apply` | ModernMath | theorem | `ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean`, line 159 | `cor:weakly-bounded` |  |
 | `BaireMeasurableSet.eventually_eventually_left_iff_mem_residual` | Tau Ceti | theorem | `TauCeti/Topology/Baire/KuratowskiUlam.lean`, line 198 | `thm:kuratowski-ulam` |  |
 | `BaireMeasurableSet.eventually_eventually_right_iff_mem_residual` | Tau Ceti | theorem | `TauCeti/Topology/Baire/KuratowskiUlam.lean`, line 224 | `thm:kuratowski-ulam` |  |
+| `FirstOrder.Language.BoundedFormulaInf` | Tau Ceti | inductive | `TauCeti/ModelTheory/Infinitary/Syntax.lean`, line 75 | `def:infinitary-logic` |  |
+| `FirstOrder.Language.BoundedFormulaω` | Tau Ceti | abbrev | `TauCeti/ModelTheory/Infinitary/Syntax.lean`, line 94 | `def:infinitary-logic` |  |
 | `MeasurableSet.exists_nat_bool_injection_of_not_countable` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Constructions/Polish/Perfect.lean`, line 51 | `thm:perfect-set-borel` |  |
 | `MeasurableSet.mk_eq_continuum_of_not_countable` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Constructions/Polish/Perfect.lean`, line 63 | `thm:perfect-set-borel` |  |
 | `MeasurableSet.vaughtTransform` | Tau Ceti | theorem | `TauCeti/SetTheory/Descriptive/VaughtTransform.lean`, line 153 | `thm:vaught` |  |
@@ -81,11 +83,32 @@ group.
 | `Setoid.not_countablySeparated_quotient_of_isMeagre_or_mem_residual` | Tau Ceti | theorem | `TauCeti/SetTheory/Descriptive/GenericErgodicity.lean`, line 129 | `prop:generically-ergodic-not-smooth` |  |
 | `Setoid.silver_dichotomy` | Tau Ceti | theorem | `TauCeti/SetTheory/Descriptive/Silver.lean`, line 134 | `thm:silver` |  |
 | `Setoid.silver_dichotomy_standardBorel` | Tau Ceti | theorem | `TauCeti/SetTheory/Descriptive/Silver.lean`, line 146 | `thm:silver` |  |
+| `TauCeti.RelationalConfiguration` | Tau Ceti | def | `TauCeti/ModelTheory/RelationalConfiguration/Basic.lean`, line 84 | `def:logic-action` |  |
+| `TauCeti.RelationalConfiguration.BorelComplete` | Tau Ceti | def | `TauCeti/ModelTheory/RelationalConfiguration/BorelComplete.lean`, line 79 | `def:borel-complete` |  |
+| `TauCeti.RelationalConfiguration.analyticSet_compl_wellOrderClass` | Tau Ceti | theorem | `TauCeti/ModelTheory/RelationalConfiguration/WellOrder.lean`, line 215 | `prop:lo-wo` |  |
+| `TauCeti.RelationalConfiguration.analyticSet_setOf_isoSetoid` | Tau Ceti | theorem | `TauCeti/ModelTheory/RelationalConfiguration/Isomorphism.lean`, line 266 | `thm:complete-analytic` |  |
+| `TauCeti.RelationalConfiguration.borelComplete_graphClass` | Tau Ceti | theorem | `TauCeti/ModelTheory/RelationalConfiguration/GraphClass.lean`, line 176 | `thm:complete-analytic`, `thm:graphs-complete` |  |
+| `TauCeti.RelationalConfiguration.borelComplete_linearOrderClass` | Tau Ceti | theorem | `TauCeti/ModelTheory/RelationalConfiguration/UnravelOrder.lean`, line 389 | `thm:friedman-stanley-complete` |  |
+| `TauCeti.RelationalConfiguration.borelComplete_treeClass` | Tau Ceti | theorem | `TauCeti/ModelTheory/RelationalConfiguration/UnravelTree.lean`, line 494 | `thm:friedman-stanley-complete` |  |
+| `TauCeti.RelationalConfiguration.borelReducible_orbitRel_isoSetoid_universalLanguage` | Tau Ceti | theorem | `TauCeti/ModelTheory/RelationalConfiguration/Universal.lean`, line 223 | `thm:non-archimedean-classifiable` |  |
+| `TauCeti.RelationalConfiguration.exists_measurableEmbedding_universalCode` | Tau Ceti | theorem | `TauCeti/ModelTheory/RelationalConfiguration/Universal.lean`, line 212 | `thm:logic-action-universal` |  |
+| `TauCeti.RelationalConfiguration.exists_modelsOf_eq_iff` | Tau Ceti | theorem | `TauCeti/ModelTheory/RelationalConfiguration/LopezEscobar.lean`, line 536 | `thm:invariant-borel-classes` |  |
+| `TauCeti.RelationalConfiguration.instContinuousSMulPerm` | Tau Ceti | instance | `TauCeti/ModelTheory/RelationalConfiguration/Topology.lean`, line 116 | `def:logic-action` |  |
+| `TauCeti.RelationalConfiguration.instMulActionPerm` | Tau Ceti | instance | `TauCeti/ModelTheory/RelationalConfiguration/Basic.lean`, line 422 | `def:logic-action` |  |
+| `TauCeti.RelationalConfiguration.isClosed_linearOrderClass` | Tau Ceti | theorem | `TauCeti/ModelTheory/RelationalConfiguration/OrderClass.lean`, line 101 | `prop:lo-wo` |  |
+| `TauCeti.RelationalConfiguration.isoSetoid_eq_orbitRel` | Tau Ceti | theorem | `TauCeti/ModelTheory/RelationalConfiguration/Isomorphism.lean`, line 157 | `def:logic-action` |  |
+| `TauCeti.RelationalConfiguration.measurableSet_modelsOf` | Tau Ceti | theorem | `TauCeti/ModelTheory/RelationalConfiguration/ModelsOf.lean`, line 286 | `def:infinitary-logic` |  |
+| `TauCeti.RelationalConfiguration.modelsOf` | Tau Ceti | def | `TauCeti/ModelTheory/RelationalConfiguration/ModelsOf.lean`, line 94 | `def:infinitary-logic` |  |
+| `TauCeti.RelationalConfiguration.not_analyticSet_wellOrderClass` | Tau Ceti | theorem | `TauCeti/ModelTheory/RelationalConfiguration/WellOrder.lean`, line 294 | `prop:lo-wo` |  |
+| `TauCeti.RelationalConfiguration.not_measurableSet_classIso_of_borelComplete` | Tau Ceti | theorem | `TauCeti/ModelTheory/RelationalConfiguration/NotBorel.lean`, line 101 | `thm:complete-analytic` |  |
 | `TauCeti.analyticSet_graph_iff_measurable` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Constructions/Polish/Graph.lean`, line 189 | `thm:borel-graph` |  |
+| `TauCeti.countable_infEquivAt_nat_iff_iso` | Tau Ceti | theorem | `TauCeti/ModelTheory/BackAndForth/Karp.lean`, line 397 | `lem:karp` |  |
 | `TauCeti.eZero` | Tau Ceti | def | `TauCeti/SetTheory/Descriptive/EZero.lean`, line 86 | `def:e0` |  |
 | `TauCeti.measurableSet_graph_iff_measurable` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Constructions/Polish/Graph.lean`, line 160 | `thm:borel-graph` |  |
 | `TauCeti.mycielski` | Tau Ceti | theorem | `TauCeti/Topology/Baire/Mycielski.lean`, line 166 | `thm:mycielski` |  |
 | `TauCeti.not_isSmooth_eZero` | Tau Ceti | theorem | `TauCeti/SetTheory/Descriptive/EZero.lean`, line 207 | `prop:e0-not-smooth` |  |
+| `TauCeti.realize_scottSentence_iff` | Tau Ceti | theorem | `TauCeti/ModelTheory/Scott/Isomorphism.lean`, line 79 | `thm:scott` |  |
+| `TauCeti.scott_isomorphism` | Tau Ceti | theorem | `TauCeti/ModelTheory/Scott/Isomorphism.lean`, line 92 | `thm:scott` |  |
 | `TauCeti.vitaliRel` | Tau Ceti | def | `TauCeti/SetTheory/Descriptive/Vitali.lean`, line 76 | `def:e0` |  |
 
 ## 2. Reviewed by a person (Tau Ceti and ModernMath), or from Mathlib

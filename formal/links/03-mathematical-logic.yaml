@@ -12,6 +12,32 @@ prop:orbit-er-analytic:
       are not covered.
     checked: 2026-12-08
 
+def:logic-action:
+  - decl: [TauCeti.RelationalConfiguration, TauCeti.RelationalConfiguration.instMulActionPerm, TauCeti.RelationalConfiguration.instContinuousSMulPerm, TauCeti.RelationalConfiguration.isoSetoid_eq_orbitRel]
+    source: tauceti
+    match: definition
+    note: >-
+      Mod(L) is RelationalConfiguration L ℕ, a truth value for every relation
+      symbol with a tuple of natural numbers, with the product topology, for a
+      relational language of any cardinality. A permutation σ acts by
+      restriction along σ⁻¹, which is the logic action of the definition; the
+      action is continuous, and its orbit equivalence relation is isomorphism.
+    checked: 2026-12-08
+
+thm:logic-action-universal:
+  - decl: TauCeti.RelationalConfiguration.exists_measurableEmbedding_universalCode
+    source: tauceti
+    match: partial
+    note: >-
+      For continuous actions: every second countable T₃ space with a continuous
+      action of S_∞ that is a standard Borel space with its open sets
+      measurable, such as a Polish S_∞-space, has an S_∞-equivariant Borel
+      embedding (the map universalCode S is equivariant by its type) into
+      Mod(L) for the language L with one relation symbol of each arity. This
+      is the result that Hjorth attributes to Becker and Kechris; Borel
+      S_∞-spaces are not covered.
+    checked: 2026-12-08
+
 thm:perfect-set-borel:
   - decl: [MeasurableSet.exists_nat_bool_injection_of_not_countable, MeasurableSet.mk_eq_continuum_of_not_countable]
     source: tauceti
@@ -292,4 +318,121 @@ thm:jankov-von-neumann:
       (x, f(x)) ∈ P for every x in the projection of P. Its restriction to the
       projection is the map of the statement. On standard Borel spaces, take
       Polish topologies generating their Borel sets.
+    checked: 2026-12-08
+
+prop:lo-wo:
+  - decl: [TauCeti.RelationalConfiguration.isClosed_linearOrderClass, TauCeti.RelationalConfiguration.analyticSet_compl_wellOrderClass, TauCeti.RelationalConfiguration.not_analyticSet_wellOrderClass]
+    source: tauceti
+    match: partial
+    note: >-
+      LO is closed, hence Borel, and the well-orders of ℕ are coanalytic and not
+      analytic. Tau Ceti codes the well-orders by strict orders; adding the
+      diagonal maps the strict linear orders of ℕ homeomorphically onto LO,
+      and the strict well-orders onto WO. The statements about E_ω₁ are not
+      formalised there.
+    checked: 2026-12-08
+
+thm:non-archimedean-classifiable:
+  - decl: TauCeti.RelationalConfiguration.borelReducible_orbitRel_isoSetoid_universalLanguage
+    source: tauceti
+    match: partial
+    note: >-
+      The case G = S_∞, for continuous actions on second countable T₃ spaces
+      with their open sets measurable, such as Polish S_∞-spaces: the orbit
+      equivalence relation is Borel reducible to isomorphism of the countable
+      structures of the language with one relation symbol of each arity.
+    checked: 2026-12-08
+
+def:borel-complete:
+  - decl: TauCeti.RelationalConfiguration.BorelComplete
+    source: tauceti
+    match: definition
+    note: >-
+      Friedman and Stanley's definition: isomorphism on every invariant Borel
+      class of countable structures in a countable relational language is
+      Borel reducible to isomorphism on the class, which need not be Borel or
+      invariant there. Gao's definition, by the universal orbit equivalence
+      relation of Borel S_∞-spaces, is not formalised there.
+    checked: 2026-12-08
+
+thm:graphs-complete:
+  - decl: TauCeti.RelationalConfiguration.borelComplete_graphClass
+    source: tauceti
+    match: same
+    note: >-
+      With Friedman and Stanley's definition of Borel completeness, the second
+      in Definition~\ref{def:borel-complete}: the codes of simple graphs on ℕ
+      form a Borel complete class. For invariant Borel classes the two
+      definitions agree, by Theorem~\ref{thm:s-infinity-spaces-sentences}.
+    checked: 2026-12-08
+
+thm:friedman-stanley-complete:
+  - decl: [TauCeti.RelationalConfiguration.borelComplete_treeClass, TauCeti.RelationalConfiguration.borelComplete_linearOrderClass]
+    source: tauceti
+    match: partial
+    note: >-
+      Countable trees and countable linear orders, with Friedman and Stanley's
+      definition. Trees are partial orders on ℕ with a least element in which
+      every element has finitely many predecessors, forming a chain; these are
+      the trees of finite sequences. Groups and fields are not formalised
+      there.
+    checked: 2026-12-08
+
+thm:complete-analytic:
+  - decl: [TauCeti.RelationalConfiguration.not_measurableSet_classIso_of_borelComplete, TauCeti.RelationalConfiguration.borelComplete_graphClass, TauCeti.RelationalConfiguration.analyticSet_setOf_isoSetoid]
+    source: tauceti
+    match: partial
+    note: >-
+      The isomorphism relation of a Borel complete class is not Borel, and
+      isomorphism of countable structures in a countable relational language,
+      in particular of countable graphs, is analytic. That it is a complete
+      analytic set is not formalised there.
+    checked: 2026-12-08
+
+def:infinitary-logic:
+  - decl: [FirstOrder.Language.BoundedFormulaInf, FirstOrder.Language.BoundedFormulaω, TauCeti.RelationalConfiguration.modelsOf, TauCeti.RelationalConfiguration.measurableSet_modelsOf]
+    source: tauceti
+    match: definition
+    note: >-
+      The formulas of L_ω₁ω are those of BoundedFormulaInf with conjunctions and
+      disjunctions indexed by ℕ, built from falsum, equations, relations,
+      implication and universal quantification; negation and existential
+      quantification are defined from these. modelsOf φ is Mod(φ), for
+      sentences only, and it is Borel. The sets Mod(φ, a) for formulas with
+      free variables are not defined there.
+    checked: 2026-12-08
+
+thm:invariant-borel-classes:
+  - decl: TauCeti.RelationalConfiguration.exists_modelsOf_eq_iff
+    source: tauceti
+    match: general
+    note: >-
+      For relational languages of any cardinality and structures on any
+      countable set: the classes Mod(φ), for L_ω₁ω sentences φ, are exactly the
+      isomorphism-invariant measurable sets. For a countable language on ℕ,
+      these are the invariant Borel classes.
+    checked: 2026-12-08
+
+lem:karp:
+  - decl: TauCeti.countable_infEquivAt_nat_iff_iso
+    source: tauceti
+    match: partial
+    note: >-
+      The case of empty tuples, in a relational language: countable structures
+      satisfy the same L_ω₁ω sentences if and only if they are isomorphic. The
+      statement for tuples is not formalised there.
+    checked: 2026-12-08
+
+thm:scott:
+  - decl: [TauCeti.scott_isomorphism, TauCeti.realize_scottSentence_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The equivalence of (1) and (2) for Tau Ceti's canonical Scott sentence
+      TauCeti.scottSentence M, built at an ordinal at which the
+      back-and-forth relations of M stabilise, which need not be the sentence
+      φ_M defined here: for countable structures in a countable relational
+      language, a countable N satisfies it if and only if N ≅ M. The first
+      declaration gives such a sentence for countable languages with function
+      symbols too. (3) is not formalised there.
     checked: 2026-12-08

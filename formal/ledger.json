@@ -741,6 +741,32 @@
   "review": ""
  },
  {
+  "decl": "FirstOrder.Language.BoundedFormulaInf",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/Infinitary/Syntax.lean",
+  "kind": "inductive",
+  "line": 75,
+  "labels": [
+   "def:infinitary-logic"
+  ],
+  "sha256": "5189ca61ca4c53b64ce8a0c68da4cde2dd646e1e6386f05f173c1a4d4c381187",
+  "group": 1,
+  "review": ""
+ },
+ {
+  "decl": "FirstOrder.Language.BoundedFormulaω",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/Infinitary/Syntax.lean",
+  "kind": "abbrev",
+  "line": 94,
+  "labels": [
+   "def:infinitary-logic"
+  ],
+  "sha256": "ac8188ec391bea18573e63b24a420f45b6ac088335d288f7a10ee2a951477357",
+  "group": 1,
+  "review": ""
+ },
+ {
   "decl": "MeasurableSet.exists_nat_bool_injection_of_not_countable",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Constructions/Polish/Perfect.lean",
@@ -1146,6 +1172,241 @@
   "review": ""
  },
  {
+  "decl": "TauCeti.RelationalConfiguration",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/RelationalConfiguration/Basic.lean",
+  "kind": "def",
+  "line": 84,
+  "labels": [
+   "def:logic-action"
+  ],
+  "sha256": "b8eff693e7df416467367cad2e7d5fa3808628821c622fad3b803c664a55c74d",
+  "group": 1,
+  "review": ""
+ },
+ {
+  "decl": "TauCeti.RelationalConfiguration.BorelComplete",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/RelationalConfiguration/BorelComplete.lean",
+  "kind": "def",
+  "line": 79,
+  "labels": [
+   "def:borel-complete"
+  ],
+  "sha256": "00aa58c67327bd528d753819012c7b096b06307f72e3b817327c57fd11ebfe98",
+  "group": 1,
+  "review": ""
+ },
+ {
+  "decl": "TauCeti.RelationalConfiguration.analyticSet_compl_wellOrderClass",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/RelationalConfiguration/WellOrder.lean",
+  "kind": "theorem",
+  "line": 215,
+  "labels": [
+   "prop:lo-wo"
+  ],
+  "sha256": "4319a21cee638746dc3151e3d7aa458e33d127b3dfc9b730412f10aceadeceaa",
+  "group": 1,
+  "review": ""
+ },
+ {
+  "decl": "TauCeti.RelationalConfiguration.analyticSet_setOf_isoSetoid",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/RelationalConfiguration/Isomorphism.lean",
+  "kind": "theorem",
+  "line": 266,
+  "labels": [
+   "thm:complete-analytic"
+  ],
+  "sha256": "5709b9e13183316b19d36bfa7b7b2e1e6bfed4a06cabcd861f0a347fefbe1652",
+  "group": 1,
+  "review": ""
+ },
+ {
+  "decl": "TauCeti.RelationalConfiguration.borelComplete_graphClass",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/RelationalConfiguration/GraphClass.lean",
+  "kind": "theorem",
+  "line": 176,
+  "labels": [
+   "thm:complete-analytic",
+   "thm:graphs-complete"
+  ],
+  "sha256": "b1aab1d150a5e4396c5b92a5e6d24f57cbaa706f9321ae7b1ce7890817da2451",
+  "group": 1,
+  "review": ""
+ },
+ {
+  "decl": "TauCeti.RelationalConfiguration.borelComplete_linearOrderClass",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/RelationalConfiguration/UnravelOrder.lean",
+  "kind": "theorem",
+  "line": 389,
+  "labels": [
+   "thm:friedman-stanley-complete"
+  ],
+  "sha256": "1eb1f59c7a21452046a4e287cc439cfe1cabbb4daebaee54e870e6ddb6763674",
+  "group": 1,
+  "review": ""
+ },
+ {
+  "decl": "TauCeti.RelationalConfiguration.borelComplete_treeClass",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/RelationalConfiguration/UnravelTree.lean",
+  "kind": "theorem",
+  "line": 494,
+  "labels": [
+   "thm:friedman-stanley-complete"
+  ],
+  "sha256": "88d4271fa51a2979b6fb783a95abac2d6a5ecd333193b06385aa094e96e6203f",
+  "group": 1,
+  "review": ""
+ },
+ {
+  "decl": "TauCeti.RelationalConfiguration.borelReducible_orbitRel_isoSetoid_universalLanguage",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/RelationalConfiguration/Universal.lean",
+  "kind": "theorem",
+  "line": 223,
+  "labels": [
+   "thm:non-archimedean-classifiable"
+  ],
+  "sha256": "a849b886b9dc233ee294bf929a37fe9b16a30aeb394764c47cc516ca072576e9",
+  "group": 1,
+  "review": ""
+ },
+ {
+  "decl": "TauCeti.RelationalConfiguration.exists_measurableEmbedding_universalCode",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/RelationalConfiguration/Universal.lean",
+  "kind": "theorem",
+  "line": 212,
+  "labels": [
+   "thm:logic-action-universal"
+  ],
+  "sha256": "a1b1c1469c47c3ac811fae305badc26bcc1dec086d2b9705031f8af26c742a4d",
+  "group": 1,
+  "review": ""
+ },
+ {
+  "decl": "TauCeti.RelationalConfiguration.exists_modelsOf_eq_iff",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/RelationalConfiguration/LopezEscobar.lean",
+  "kind": "theorem",
+  "line": 536,
+  "labels": [
+   "thm:invariant-borel-classes"
+  ],
+  "sha256": "7a807499434a001ad6a9d0c16f06af25ea7ef35f4ec6d90fefd441ec2d3de7f8",
+  "group": 1,
+  "review": ""
+ },
+ {
+  "decl": "TauCeti.RelationalConfiguration.instContinuousSMulPerm",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/RelationalConfiguration/Topology.lean",
+  "kind": "instance",
+  "line": 116,
+  "labels": [
+   "def:logic-action"
+  ],
+  "sha256": "260f2b27c0c153f6ee928aa8a48367d727dd4056e3ad17e132bc765b4c812f58",
+  "group": 1,
+  "review": ""
+ },
+ {
+  "decl": "TauCeti.RelationalConfiguration.instMulActionPerm",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/RelationalConfiguration/Basic.lean",
+  "kind": "instance",
+  "line": 422,
+  "labels": [
+   "def:logic-action"
+  ],
+  "sha256": "f89f8287ee85644633a1854c3836316e75dd4e8396ba774048533f07b760d45d",
+  "group": 1,
+  "review": ""
+ },
+ {
+  "decl": "TauCeti.RelationalConfiguration.isClosed_linearOrderClass",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/RelationalConfiguration/OrderClass.lean",
+  "kind": "theorem",
+  "line": 101,
+  "labels": [
+   "prop:lo-wo"
+  ],
+  "sha256": "6fd7b6726fb91ef3ee7c20342622d3d16c4809c97048ca86e2dd7f1f28d243b6",
+  "group": 1,
+  "review": ""
+ },
+ {
+  "decl": "TauCeti.RelationalConfiguration.isoSetoid_eq_orbitRel",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/RelationalConfiguration/Isomorphism.lean",
+  "kind": "theorem",
+  "line": 157,
+  "labels": [
+   "def:logic-action"
+  ],
+  "sha256": "ff78c8077b56622af60ad2f8e34001bffe2021a6e0fb8e4444c93944d71499d0",
+  "group": 1,
+  "review": ""
+ },
+ {
+  "decl": "TauCeti.RelationalConfiguration.measurableSet_modelsOf",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/RelationalConfiguration/ModelsOf.lean",
+  "kind": "theorem",
+  "line": 286,
+  "labels": [
+   "def:infinitary-logic"
+  ],
+  "sha256": "576a553cba6373a1eaa6d9e411ab1ccb26ed52fe31dbb2b4118d0ef466233a86",
+  "group": 1,
+  "review": ""
+ },
+ {
+  "decl": "TauCeti.RelationalConfiguration.modelsOf",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/RelationalConfiguration/ModelsOf.lean",
+  "kind": "def",
+  "line": 94,
+  "labels": [
+   "def:infinitary-logic"
+  ],
+  "sha256": "e4474b15bd1ca2df16b2890f259c66f889eb76a79624dc8c6150de46fdc8b91e",
+  "group": 1,
+  "review": ""
+ },
+ {
+  "decl": "TauCeti.RelationalConfiguration.not_analyticSet_wellOrderClass",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/RelationalConfiguration/WellOrder.lean",
+  "kind": "theorem",
+  "line": 294,
+  "labels": [
+   "prop:lo-wo"
+  ],
+  "sha256": "1bfd678c6e8622f221957678ae861cdd7230929726edcc1a6aca53504c9133b8",
+  "group": 1,
+  "review": ""
+ },
+ {
+  "decl": "TauCeti.RelationalConfiguration.not_measurableSet_classIso_of_borelComplete",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/RelationalConfiguration/NotBorel.lean",
+  "kind": "theorem",
+  "line": 101,
+  "labels": [
+   "thm:complete-analytic"
+  ],
+  "sha256": "72428de06fe1e303770314124549c01ba2706631a298504ddd5be0c3d64188ea",
+  "group": 1,
+  "review": ""
+ },
+ {
   "decl": "TauCeti.analyticSet_graph_iff_measurable",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Constructions/Polish/Graph.lean",
@@ -1155,6 +1416,19 @@
    "thm:borel-graph"
   ],
   "sha256": "881f119164e1d967b2678006f36f64303973e36c06348a7ab3ca1932348422d7",
+  "group": 1,
+  "review": ""
+ },
+ {
+  "decl": "TauCeti.countable_infEquivAt_nat_iff_iso",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/BackAndForth/Karp.lean",
+  "kind": "theorem",
+  "line": 397,
+  "labels": [
+   "lem:karp"
+  ],
+  "sha256": "916baae752fdb1bc34939fb45799fdb6cd7e89189cbf9f57ebb876ad800f4f51",
   "group": 1,
   "review": ""
  },
@@ -1207,6 +1481,32 @@
    "prop:e0-not-smooth"
   ],
   "sha256": "b508cb6214fe4b232724e2a4e7360668ad09628f1aaae825b95fb8f1d85b4e51",
+  "group": 1,
+  "review": ""
+ },
+ {
+  "decl": "TauCeti.realize_scottSentence_iff",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/Scott/Isomorphism.lean",
+  "kind": "theorem",
+  "line": 79,
+  "labels": [
+   "thm:scott"
+  ],
+  "sha256": "17c51fdcde9ff3233d085d594205c97761d2caa0d75c0c61fc3a69862236f412",
+  "group": 1,
+  "review": ""
+ },
+ {
+  "decl": "TauCeti.scott_isomorphism",
+  "source": "tauceti",
+  "file": "TauCeti/ModelTheory/Scott/Isomorphism.lean",
+  "kind": "theorem",
+  "line": 92,
+  "labels": [
+   "thm:scott"
+  ],
+  "sha256": "7a0f9aceb372748178e3f03b7b5fe4b24305cf92d466cc061f5a8921dd71fc63",
   "group": 1,
   "review": ""
  },
