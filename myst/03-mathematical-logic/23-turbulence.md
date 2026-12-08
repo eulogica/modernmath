@@ -20,10 +20,12 @@ $x_{i+1}=g_i\cdot x_i$ for all $i<l$ (Definition 10.2.1 of {cite}`Gao2009`).
 :::{prf:definition} Turbulent actions
 :label: def-turbulent
 
-The action of a Polish group $G$ on a Polish $G$-space $X$ is *turbulent*
-if every orbit is dense, every orbit is meagre, and every local orbit
-$O(x,U,V)$ is somewhere dense (Definition 10.3.1 of {cite}`Gao2009`); see
-(Definition 3.13 of {cite}`Hjorth2000`) for Hjorth's original formulation. It is
+The action of a Polish group $G$ on a nonempty Polish $G$-space $X$ is
+*turbulent* if every orbit is dense, every orbit is meagre, and every local
+orbit $O(x,U,V)$ is somewhere dense (Definition 10.3.1 of {cite}`Gao2009`); see
+(Definition 3.13 of {cite}`Hjorth2000`) for Hjorth's original formulation. The empty
+space, which satisfies these conditions vacuously, is excluded: Hjorth's
+turbulence theorem fails for it. The action is
 *generically turbulent* if it is turbulent on a comeagre subset of $X$
 (Definition 10.3.2 of {cite}`Gao2009`).
 :::

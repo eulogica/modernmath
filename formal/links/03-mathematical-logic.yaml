@@ -227,11 +227,14 @@ prop:generically-ergodic-not-smooth:
     source: tauceti
     match: partial
     note: >-
-      The case in which every class is meagre, on any nonempty Baire space:
-      the quotient is then not countably separated, that is, E is not smooth.
-      For the Borel σ-algebra the hypothesis on the measurable sets of the
-      quotient says that every E-invariant Borel set is meagre or comeagre.
-      The statement here assumes only that no class is comeagre.
+      The case in which every class is meagre, on any nonempty Baire space,
+      in particular any nonempty Polish space: the quotient is then not
+      countably separated, that is, E is not smooth. For the Borel σ-algebra
+      the hypothesis on the measurable sets of the quotient says that every
+      E-invariant Borel set is meagre or comeagre. The statement here assumes
+      only that no class is comeagre; it follows because the classes of a
+      smooth relation are Borel, hence meagre or comeagre, a step that the
+      declarations do not take.
     checked: 2026-12-08
 
 thm:mycielski:

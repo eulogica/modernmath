@@ -34,9 +34,11 @@ is dense (Theorem 3.2 of {cite}`Hjorth2000`).
 
 :::{prf:proof}
 
-*Proof of Hjorth's version.* Let $C$ be a comeagre set on which $f$ is continuous
-(Lemma 2.49 of {cite}`Hjorth2000`). By {prf:ref}`cor-comeagre-translates`
-there is $x$ with $g\cdot x\in C$ for comeagre many $g\in G$. The orbit of $x$
+*Proof of Hjorth's version.* If $X$ is empty there is nothing to prove. Otherwise let $C$ be a comeagre set
+on which $f$ is continuous (Lemma 2.49 of {cite}`Hjorth2000`). By
+{prf:ref}`cor-comeagre-translates` the points $x$ with $g\cdot x\in C$ for
+comeagre many $g\in G$ form a comeagre set, which is nonempty
+({prf:ref}`thm-baire-category`); fix such an $x$. The orbit of $x$
 is dense, and the points $g\cdot x$ with $g\cdot x\in C$ are dense in it, so
 $[x]_G\cap C$ is dense in $C$. As $f$ is constant on $[x]_G$ and continuous on
 $C$, it is constant on $C$ (Theorem 3.2 of {cite}`Hjorth2000`).
@@ -85,7 +87,8 @@ ergodic if and only if it is generically $\mathrm{id}(2^{\mathbb{N}})$-ergodic
 :::{prf:lemma}
 :label: lem-generic-ergodicity-nonreduction
 
-Let $E$ and $F$ be equivalence relations on Polish spaces $X$ and $Y$. If $E$ is
+Let $E$ and $F$ be equivalence relations on Polish spaces $X$ and $Y$, with $X$
+nonempty. If $E$ is
 properly generically $F$-ergodic, there is no Baire measurable reduction of $E$
 to $F$, nor of the restriction of $E$ to any comeagre subset of $X$; in
 particular $E\not\leq_BF$ (Lemma 10.1.7 of {cite}`Gao2009`).
@@ -94,15 +97,18 @@ particular $E\not\leq_BF$ (Lemma 10.1.7 of {cite}`Gao2009`).
 :::{prf:proof}
 If $f$ were a Baire measurable reduction of $E$ to $F$, it would be a
 homomorphism, so $f(x_1)\mathrel{F}f(x_2)$ for all $x_1,x_2$ in some comeagre set
-$C$. As $f$ is a reduction, $C$ would lie in a single $E$-class, which is meagre,
-a contradiction. The same argument applies on a comeagre subset of $X$.
+$C$. Since $X$ is a nonempty Polish space, $C$ is not meagre, and in particular
+not empty ({prf:ref}`thm-baire-category`). As $f$ is a reduction, $C$ would
+lie in the $E$-class of any of its points, which is meagre, a contradiction.
+The same argument applies on a comeagre subset of $X$.
 :::
 
 :::{prf:remark}
 :label: rem-generic-ergodicity-uses
 
 In this terminology, {prf:ref}`thm-dense-orbit-e0` says that a properly
-generically ergodic orbit equivalence relation continuously embeds $E_0$
+generically ergodic orbit equivalence relation on a nonempty Polish space
+continuously embeds $E_0$
 (Section 10.1 of {cite}`Gao2009`). Hjorth's turbulence theorem
 ({prf:ref}`thm-hjorth-turbulence`) is proved by showing that a turbulent
 orbit equivalence relation is generically $E^Y_{S_\infty}$-ergodic for every

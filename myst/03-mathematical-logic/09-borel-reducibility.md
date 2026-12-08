@@ -45,11 +45,33 @@ $\mathrm{id}(n)$ denotes the identity relation on a set with $n$ elements.
 Let $E$ be an equivalence relation on a Polish space $X$. The following are
 equivalent (Proposition 5.1.12 of {cite}`Gao2009`).
 
-1. There is a perfect set $A\subseteq X$ such that distinct points of $A$
-   are not $E$-equivalent (*$E$ has perfectly many classes*).
+1. There is a nonempty perfect set $A\subseteq X$ such that distinct points
+   of $A$ are not $E$-equivalent (*$E$ has perfectly many classes*).
 1. $\mathrm{id}(Y)\leq_BE$ for some uncountable Polish space $Y$.
 1. $\mathrm{id}(Y)\leq_BE$ for every Polish space $Y$.
 1. $\mathrm{id}(2^{\mathbb{N}})\leq_BE$.
+:::
+
+:::{prf:proof}
+(1)$\Rightarrow$(4): a nonempty perfect set $A$ as in (1), closed in $X$ and
+without isolated points, is a nonempty perfect Polish space
+({prf:ref}`prop-polish-operations`), so it contains a homeomorphic copy
+of $2^{\mathbb{N}}$ ({prf:ref}`thm-perfect-cantor`). The inclusion of this
+copy in $X$ is a continuous injection of $2^{\mathbb{N}}$ with pairwise
+$E$-inequivalent values, that is, a reduction of $\mathrm{id}(2^{\mathbb{N}})$
+to $E$.
+(4)$\Rightarrow$(3): a Polish space $Y$ is Borel isomorphic to a countable
+discrete space or to $2^{\mathbb{N}}$ ({prf:ref}`thm-isomorphism-theorem`),
+so there is a Borel injection of $Y$ into $2^{\mathbb{N}}$, which reduces
+$\mathrm{id}(Y)$ to $\mathrm{id}(2^{\mathbb{N}})$; compose it with a Borel
+reduction of $\mathrm{id}(2^{\mathbb{N}})$ to $E$.
+(3)$\Rightarrow$(2): take $Y=2^{\mathbb{N}}$.
+(2)$\Rightarrow$(1): a Borel reduction $f\colon Y\to X$ of $\mathrm{id}(Y)$ to
+$E$ is injective, with pairwise $E$-inequivalent values, so $f(Y)$ is an
+uncountable analytic subset of $X$ ({prf:ref}`prop-analytic-closure`).
+By {prf:ref}`thm-perfect-set-analytic` it contains a homeomorphic copy $A$
+of $2^{\mathbb{N}}$, which is compact, hence closed in $X$, nonempty and
+without isolated points: a nonempty perfect set as in (1).
 :::
 
 :::{prf:definition} Smooth equivalence relations
@@ -150,8 +172,20 @@ every $E$-invariant Borel set is meagre or comeagre
 :::{prf:proposition} Generically ergodic relations are not smooth
 :label: prop-generically-ergodic-not-smooth
 
-If an equivalence relation $E$ on a Polish space is generically ergodic and
-has no comeagre class, then $E$ is not smooth (Proposition 6.1.10 of {cite}`Gao2009`).
+Let $E$ be an equivalence relation on a nonempty Polish space $X$. If $E$ is
+generically ergodic and has no comeagre class, then $E$ is not smooth
+(Proposition 6.1.10 of {cite}`Gao2009`).
+:::
+
+:::{prf:proof}
+Suppose that $E$ has a countable Borel separating family $\{S_n\}$
+({prf:ref}`prop-smooth-separating`). Each $S_n$ is an $E$-invariant
+Borel set, hence meagre or comeagre. Let $C$ be the intersection of the sets
+$S_n$ that are comeagre and of the complements of the others. This set is
+comeagre and $E$-invariant, and any two of its points are $E$-equivalent.
+Since $X$ is a nonempty Polish space, $C$ is nonempty
+({prf:ref}`thm-baire-category`), so $C$ is an $E$-class, and a comeagre one,
+a contradiction.
 :::
 
 :::{prf:theorem}
