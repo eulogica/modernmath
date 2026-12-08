@@ -89,7 +89,7 @@ since a countable Borel equivalence relation that is hypersmooth is hyperfinite
 :label: rem-roadmap
 
 Many more benchmarks are known, among them the relation $E_{\ell^\infty}$,
-which is universal for $K_\sigma$ equivalence relations
+to which every $K_\sigma$ equivalence relation is Borel reducible
 ({prf:ref}`thm-rosendal`) (Theorem 8.4.2 of {cite}`Gao2009`), the relation
 $E_{c_0}$, the countable power $E_0^{\mathbb{N}}$ and the measure equivalence
 relation $\equiv_m$ ({prf:ref}`prop-pi03-reductions`)

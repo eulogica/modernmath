@@ -36,13 +36,14 @@ stem	primary	secondary	note
 03-mathematical-logic/30-complexity-classes	03E15	54H05 22A05	
 03-mathematical-logic/31-operator-ranges	03E15	47A05 46A04	ranges of operators; Fréchet subspaces
 03-mathematical-logic/32-computability-relations	03E15	03D30 03D28	Turing equivalence and other computability-theoretic relations as countable Borel equivalence relations
-03-mathematical-logic/33-reducibility-map	03E15	20F65 20K15 37B05 37B10	A map of Borel reducibility among benchmarks and classification problems from algebra, dynamics and geometric group theory
-03-mathematical-logic/34-proofs-polish-subgroups	03E15	22A05	
-03-mathematical-logic/35-proofs-complexity	03E15	54H05	
-03-mathematical-logic/36-proofs-coset-maps	03E15	22A05	
-03-mathematical-logic/37-proofs-existence	03E15		
-03-mathematical-logic/38-proofs-frechet-banach	03E15	47A05 46A04	
-03-mathematical-logic/39-proofs-operator-ranges	03E15	47A05	
+03-mathematical-logic/33-compact-realisations	03E15	46B45	ℓ^p equivalence relations on the Hilbert cube and on a dyadic grid; Gao's reduction to ℓ^∞
+03-mathematical-logic/34-reducibility-map	03E15	20F65 20K15 37B05 37B10	A map of Borel reducibility among benchmarks and classification problems from algebra, dynamics and geometric group theory
+03-mathematical-logic/35-proofs-polish-subgroups	03E15	22A05	
+03-mathematical-logic/36-proofs-complexity	03E15	54H05	
+03-mathematical-logic/37-proofs-coset-maps	03E15	22A05	
+03-mathematical-logic/38-proofs-existence	03E15		
+03-mathematical-logic/39-proofs-frechet-banach	03E15	47A05 46A04	
+03-mathematical-logic/40-proofs-operator-ranges	03E15	47A05	
 06-order/01-partially-ordered-groups	06F15	20F60	
 06-order/02-bi-orderable-groups	06F15	20F60	
 06-order/03-archimedean-groups	06F15	06F20	Hölder: Archimedean groups are abelian
