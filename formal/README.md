@@ -180,8 +180,11 @@ a checkout of Tau Ceti at the commit pinned in `sources.yaml`:
     python3 formal/tools/locate.py t tauceti
 
 Both sites then show its code, folded under the statement, with Tau Ceti's notice.
-LEAN-PLAN.md says how the Lean library will import Tau Ceti, and how ModernMath's
-entries are written so that they can be proposed to Tau Ceti as roadmaps.
+The Lean library imports Tau Ceti at that commit, with Mathlib at the commit of Tau
+Ceti's `lake-manifest.json`, so that both are compiled against the same Mathlib
+(`lean/lakefile.toml`; LEAN-PLAN.md, "Importing Mathlib and Tau Ceti"). LEAN-PLAN.md also
+says how ModernMath's entries are written so that they can be proposed to Tau Ceti as
+roadmaps.
 
 ## Other libraries
 
