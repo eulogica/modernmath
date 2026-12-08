@@ -220,7 +220,6 @@ thm:mycielski:
       second sentence for a nonempty perfect completely metrizable space, with
       sets R_n of k_n-tuples for any arities k_n: a continuous injection f of
       2^ℕ, whose range is the set P, that maps no injective tuple into R_n.
-      Both need X to be nonempty.
     checked: 2026-12-08
 
 thm:silver:
@@ -245,8 +244,8 @@ cor:silver-dichotomy:
       For Borel equivalence relations on any standard Borel space: E is Borel
       bireducible with equality on a set of n elements for some n, or with
       id(ℕ), or id(2^ℕ) ≤_B E. This gives the first sentence and the last, and
-      it shows that the list is an initial segment; the case n = 0, the empty
-      space, is tacitly excluded here. The strict inequalities
+      it shows that the list is an initial segment; the case n = 0 is that of
+      the empty space, which the statement excludes. The strict inequalities
       follow from the second declaration: a Borel reduction induces an
       injection between the sets of classes.
     checked: 2026-12-08
