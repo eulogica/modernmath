@@ -4,12 +4,12 @@ This file is written by `formal/tools/ledger.py`; do not edit it by hand. It sor
 declaration of Lean code that ModernMath contains or shows by provenance and human
 review:
 
-1. **Not reviewed by a person:** imported from Tau Ceti, or native to ModernMath (the
-   library in `formal/lean/ModernMath`), with no current review in
-   `formal/reviews.yaml`.
-2. **Reviewed by a person, or from Mathlib:** imported from Tau Ceti, or native to
-   ModernMath, and reviewed by a person; or imported from Mathlib, whose code its own
-   maintainers review before it is merged.
+1. **Not reviewed by a person:** native to ModernMath (the library in
+   `formal/lean/ModernMath`), with no current review in `formal/reviews.yaml`.
+2. **Reviewed by a person, or from Mathlib or Tau Ceti:** native to ModernMath and
+   reviewed by a person; or imported from Mathlib, whose code its own maintainers review
+   before it is merged, or from Tau Ceti, whose code ModernMath accepts without review,
+   as it accepts Mathlib's (`LEAN-PLAN.md`, "Decided").
 
 A review covers a declaration's code as it was when it was made: if the code changes, the
 declaration goes back to the first group until it is reviewed again. Only the person who
@@ -23,9 +23,9 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 19 | 19 |
-| 2. Reviewed by a person, or from Mathlib | 36 | 0 | 0 | 36 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 36 | 0 | 0 | 36 |
 
-## 1. Not reviewed by a person (Tau Ceti and ModernMath)
+## 1. Not reviewed by a person (ModernMath)
 
 | Declaration | Library | Kind | File | ModernMath statements | Review |
 |---|---|---|---|---|---|
@@ -49,7 +49,7 @@ group.
 | `ModernMath.isBounded_iff_forall_dual` | ModernMath | theorem | `ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean`, line 152 | `cor:weakly-bounded` |  |
 | `ModernMath.isBounded_iff_forall_apply` | ModernMath | theorem | `ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean`, line 159 | `cor:weakly-bounded` |  |
 
-## 2. Reviewed by a person (Tau Ceti and ModernMath), or from Mathlib
+## 2. Reviewed by a person (ModernMath), or from Mathlib or Tau Ceti
 
 | Declaration | Library | Kind | File | ModernMath statements | Review |
 |---|---|---|---|---|---|
