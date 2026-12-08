@@ -40,13 +40,36 @@ $\mathrm{id}(n)$ denotes the identity relation on a set with $n$ elements.
 Let $E$ be an equivalence relation on a Polish space $X$. The following are
 equivalent \cite[Proposition~5.1.12]{Gao2009}.
 \begin{enumerate}
-\item There is a perfect set $A\subseteq X$ such that distinct points of $A$
-  are not $E$-equivalent (\emph{$E$ has perfectly many classes}).
+\item There is a nonempty perfect set $A\subseteq X$ such that distinct points
+  of $A$ are not $E$-equivalent (\emph{$E$ has perfectly many classes}).
 \item $\mathrm{id}(Y)\leq_BE$ for some uncountable Polish space $Y$.
 \item $\mathrm{id}(Y)\leq_BE$ for every Polish space $Y$.
 \item $\mathrm{id}(2^{\mathbb{N}})\leq_BE$.
 \end{enumerate}
 \end{proposition}
+
+\begin{proof}
+\uses{prop:polish-operations, thm:perfect-cantor, prop:analytic-closure, thm:perfect-set-analytic}
+(1)$\Rightarrow$(4): a nonempty perfect set $A$ as in (1), closed in $X$ and
+without isolated points, is a nonempty perfect Polish space
+(Proposition~\ref{prop:polish-operations}), so it contains a homeomorphic copy
+of $2^{\mathbb{N}}$ (Theorem~\ref{thm:perfect-cantor}). The inclusion of this
+copy in $X$ is a continuous injection of $2^{\mathbb{N}}$ with pairwise
+$E$-inequivalent values, that is, a reduction of $\mathrm{id}(2^{\mathbb{N}})$
+to $E$.
+(4)$\Rightarrow$(3): a Polish space $Y$ is Borel isomorphic to a countable
+discrete space or to $2^{\mathbb{N}}$ (Theorem~\ref{thm:isomorphism-theorem}),
+so there is a Borel injection of $Y$ into $2^{\mathbb{N}}$, which reduces
+$\mathrm{id}(Y)$ to $\mathrm{id}(2^{\mathbb{N}})$; compose it with a Borel
+reduction of $\mathrm{id}(2^{\mathbb{N}})$ to $E$.
+(3)$\Rightarrow$(2): take $Y=2^{\mathbb{N}}$.
+(2)$\Rightarrow$(1): a Borel reduction $f\colon Y\to X$ of $\mathrm{id}(Y)$ to
+$E$ is injective, with pairwise $E$-inequivalent values, so $f(Y)$ is an
+uncountable analytic subset of $X$ (Proposition~\ref{prop:analytic-closure}).
+By Theorem~\ref{thm:perfect-set-analytic} it contains a homeomorphic copy $A$
+of $2^{\mathbb{N}}$, which is compact, hence closed in $X$, nonempty and
+without isolated points: a nonempty perfect set as in (1).
+\end{proof}
 
 \begin{definition}[Smooth equivalence relations]\label{def:smooth}
 \uses{def:identity-relation, thm:isomorphism-theorem}
@@ -138,9 +161,22 @@ every $E$-invariant Borel set is meagre or comeagre
 
 \begin{proposition}[Generically ergodic relations are not smooth]\label{prop:generically-ergodic-not-smooth}
 \uses{def:generically-ergodic, def:smooth}
-If an equivalence relation $E$ on a Polish space is generically ergodic and
-has no comeagre class, then $E$ is not smooth \cite[Proposition~6.1.10]{Gao2009}.
+Let $E$ be an equivalence relation on a nonempty Polish space $X$. If $E$ is
+generically ergodic and has no comeagre class, then $E$ is not smooth
+\cite[Proposition~6.1.10]{Gao2009}.
 \end{proposition}
+
+\begin{proof}
+\uses{prop:smooth-separating, thm:baire-category}
+Suppose that $E$ has a countable Borel separating family $\{S_n\}$
+(Proposition~\ref{prop:smooth-separating}). Each $S_n$ is an $E$-invariant
+Borel set, hence meagre or comeagre. Let $C$ be the intersection of the sets
+$S_n$ that are comeagre and of the complements of the others. This set is
+comeagre and $E$-invariant, and any two of its points are $E$-equivalent.
+Since $X$ is a nonempty Polish space, $C$ is nonempty
+(Theorem~\ref{thm:baire-category}), so $C$ is an $E$-class, and a comeagre one,
+a contradiction.
+\end{proof}
 
 \begin{theorem}\label{thm:universal-orbit-er}
 \uses{def:borel-reduction, def:orbits, thm:universal-g-space, thm:uspenskij-urysohn, thm:mackey-hjorth}
