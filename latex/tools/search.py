@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """The search of ModernMath: one index and one search box for every part of the site.
 
-Writes SITE/search/: index.json, the index; search.js (next to this file), the search box
-that every view loads; and index.html (template: search.html, next to this file), the
-search page, at /search/?q=... The index is read from the LaTeX sources with
+Writes SITE/search/: index.json, the index; text.json, the text of the statements and
+proofs; search.js (next to this file), the search box that every view loads; and
+index.html (template: search.html, next to this file), the search page, at
+/search/?q=... The index is read from the LaTeX sources with
 site_map.read(), as the map on the front page, the proof trees, the dependency graphs and
 the atlas are, so its statements, numbers and titles are those of both sites. It holds:
 
@@ -15,9 +16,14 @@ the atlas are, so its statements, numbers and titles are those of both sites. It
   * the areas, with their codes, as in latex/tools/layout.py;
   * every class of MSC2020 (msc/MSC_2020.csv), with the number of entries under it.
 
+text.json holds the text of every statement and of every proof, with the statement it
+proves (plain_text(): maths keeps its letters and symbols, references their numbers,
+citations their locators). search.js reads it only once a query is typed.
+
 search.js finds what a query names: every word of the query must begin a word of the
-title of a result, or of its name (kind and number, tag, label, code). An exact tag,
-label or MSC2020 code comes first. Each result links to every view that shows it: its
+title of a result, of its name (kind and number, tag, label, code) or, for a statement,
+of its text or of the text of its proof, in that order of weight; a result found in a
+text shows the words around the match. An exact tag, label or MSC2020 code comes first. Each result links to every view that shows it: its
 page, its tag page, its proof tree, its place in the dependency graph of its area, in the
 tree of ModernMath (/msc/) and in the atlas. The search of the MyST site (Ctrl K or
 Command K) searches the words of the pages themselves.
@@ -27,9 +33,11 @@ Usage:
   python3 latex/tools/search.py --check   builds the index and prints what it holds
 """
 import json
+import re
 import shutil
 import subprocess
 import sys
+import unicodedata
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -43,6 +51,157 @@ import site_map  # noqa: E402
 
 FLAG = {"certified": "c", "published": "p", "preprint": "o"}
 STRONG = ("theorem", "proposition", "corollary", "lemma", "definition")
+
+# ------------------------------------------------------------------ the text of statements
+# The text index holds the statements and proofs as plain text: what search.js matches
+# words against and shows around them. Maths keeps its letters and symbols, with the
+# commonest commands written in Unicode; everything that only lays out the text goes.
+
+GREEK = {name: chr(code) for name, code in (
+    ("alpha", 0x3b1), ("beta", 0x3b2), ("gamma", 0x3b3), ("delta", 0x3b4), ("epsilon", 0x3f5),
+    ("varepsilon", 0x3b5), ("zeta", 0x3b6), ("eta", 0x3b7), ("theta", 0x3b8), ("vartheta", 0x3d1),
+    ("iota", 0x3b9), ("kappa", 0x3ba), ("lambda", 0x3bb), ("mu", 0x3bc), ("nu", 0x3bd), ("xi", 0x3be),
+    ("pi", 0x3c0), ("varpi", 0x3d6), ("rho", 0x3c1), ("varrho", 0x3f1), ("sigma", 0x3c3),
+    ("varsigma", 0x3c2), ("tau", 0x3c4), ("upsilon", 0x3c5), ("phi", 0x3d5), ("varphi", 0x3c6),
+    ("chi", 0x3c7), ("psi", 0x3c8), ("omega", 0x3c9), ("Gamma", 0x393), ("Delta", 0x394),
+    ("Theta", 0x398), ("Lambda", 0x39b), ("Xi", 0x39e), ("Pi", 0x3a0), ("Sigma", 0x3a3),
+    ("Upsilon", 0x3a5), ("Phi", 0x3a6), ("Psi", 0x3a8), ("Omega", 0x3a9))}
+SYMBOL = dict(GREEK, infty="∞", ell="ℓ", aleph="ℵ", partial="∂", nabla="∇", emptyset="∅",
+              varnothing="∅", notin="∉", ni="∋", to="→", rightarrow="→", longrightarrow="⟶",
+              leftarrow="←", mapsto="↦", hookrightarrow="↪", twoheadrightarrow="↠", Rightarrow="⇒",
+              Leftrightarrow="⇔", iff="⇔", implies="⇒", le="≤", leq="≤", ge="≥", geq="≥", ne="≠",
+              neq="≠", lt="<", gt=">", subset="⊂", subseteq="⊆", supset="⊃", supseteq="⊇",
+              subsetneq="⊊", cap="∩", cup="∪", bigcap="⋂", bigcup="⋃", setminus="∖", times="×",
+              otimes="⊗", oplus="⊕", bigoplus="⨁", bigotimes="⨂", rtimes="⋊", ltimes="⋉", circ="∘",
+              cdot="·", ast="*", star="⋆", cong="≅", simeq="≃", approx="≈", sim="∼", equiv="≡",
+              prec="≺", preceq="⪯", succ="≻", perp="⊥", forall="∀", exists="∃", neg="¬", lnot="¬",
+              land="∧", wedge="∧", lor="∨", vee="∨", langle="⟨", rangle="⟩", Vert="‖", vert="|",
+              lVert="‖", rVert="‖", lvert="|", rvert="|", mid="|", colon=":", sum="∑", prod="∏",
+              coprod="∐", int="∫", ldots="…", cdots="⋯", dots="…", vdots="⋮", ddots="⋱", prime="′",
+              triangleleft="◁", trianglelefteq="⊴", lfloor="⌊", rfloor="⌋", lceil="⌈", rceil="⌉",
+              uparrow="↑", downarrow="↓", restriction="↾", upharpoonright="↾", models="⊨", vdash="⊢",
+              top="⊤", bot="⊥", Box="□", Diamond="◇", sqcup="⊔", bigsqcup="⨆", sqcap="⊓", cdotp="·",
+              amalg="⨿", dagger="†", natural="♮", flat="♭", sharp="♯", wp="℘", Re="ℜ", Im="ℑ",
+              hbar="ℏ", circledast="⊛", smallsetminus="∖", lhd="⊲", unlhd="⊴", AA="Å",
+              Longleftrightarrow="⟺", Longrightarrow="⟹", Longleftarrow="⟸", longleftrightarrow="⟷",
+              longmapsto="⟼", xrightarrow="→", xleftarrow="←", leftrightarrow="↔", triangle="△",
+              pm="±", mp="∓", sqrt="√", lbrack="[", rbrack="]", sqsubseteq="⊑", sqsubset="⊏",
+              sqsupseteq="⊒", precsim="≾", succsim="≿", lesssim="≲", gtrsim="≳", leqslant="≤",
+              geqslant="≥", bigvee="⋁", bigwedge="⋀", nsubseteq="⊈", subsetneqq="⫋", vartriangle="△",
+              blacktriangleleft="◂", backslash="∖", angle="∠", bullet="•", diamond="⋄", odot="⊙",
+              boxtimes="⊠", divideontimes="⋇", ominus="⊖", bigodot="⨀", varinjlim="lim", varprojlim="lim",
+              dashv="⊣", nearrow="↗", supsetneq="⊋", rightrightarrows="⇉", rightharpoonup="⇀",
+              ddagger="‡", curvearrowright="↷", pmod="mod", bmod="mod",
+              S="§", ss="ß", o="ø", O="Ø", ae="æ", oe="œ", l="ł", L="Ł", i="ı")
+SYMBOL["in"] = "∈"
+# Commands that only lay out maths or text: dropped.
+LAYOUT = set("""left right bigl bigr Bigl Bigr biggl biggr big Big bigg Bigg middle quad qquad displaystyle
+textstyle scriptstyle limits nolimits mathop mathrel mathbin mathord mathpunct nonumber notag allowbreak
+noindent medskip smallskip bigskip vspace hspace hfill vfill newline linebreak par phantom hphantom
+vphantom smash label tag protect relax centering item footnote enspace thinspace negthinspace
+mathstrut strut displaybreak cr hline rm bf it sf tt cal not boxed substack qedhere smallfrown
+jmath frac tfrac dfrac binom overset underset stackrel""".split())
+# A wrapper left without braces (\boldsymbol\Sigma) lays out what follows it: dropped too.
+LAYOUT |= set("""mathbb mathcal mathscr mathfrak mathrm mathsf mathit mathbf mathnormal operatorname
+boldsymbol bm text textup textrm textit textbf textsf texttt textsc emph mbox hbox overline underline
+widehat widetilde hat tilde bar check vec dot ddot acute grave breve""".split())
+WRAP = re.compile(r"\\(mathbb|mathcal|mathscr|mathfrak|mathrm|mathsf|mathit|mathbf|mathnormal|operatorname\*?|"
+                  r"boldsymbol|bm|text|textup|textrm|textit|textbf|textsf|texttt|textsc|emph|mbox|hbox|"
+                  r"overline|underline|widehat|widetilde|hat|tilde|bar|check|vec|dot|ddot|acute|grave|breve)"
+                  r"\s*\{([^{}]*)\}")
+# The same wrappers around a single letter, with no braces: \mathbb R.
+WRAP1 = re.compile(r"\\(mathbb|mathcal|mathscr|mathfrak|mathrm|mathsf|mathit|mathbf|boldsymbol|bm)\s+(\w)")
+MATH_ENVS = "equation|align|alignat|gather|multline|eqnarray|displaymath|flalign"
+MATH = re.compile(r"\$\$(.+?)\$\$|\\\[(.+?)\\\]|\$(.+?)\$|\\\((.+?)\\\)|"
+                  r"\\begin\{(" + MATH_ENVS + r")\*?\}(.+?)\\end\{\5\*?\}", re.S)
+REF = re.compile(r"\\(?:[cC]ref|ref|eqref|autoref|Cref)\{([^}]*)\}")
+CITE = re.compile(r"~?\\cite[pt]?\*?(?:\[([^\]]*)\])?(?:\[([^\]]*)\])?\{[^}]*\}")
+DROP = re.compile(r"\\(?:label|uses|proves|illustrates|index|tag|hypertarget|phantomsection)\*?\{[^}]*\}")
+
+
+def _wrapped(m):
+    cmd, arg = m.group(1), m.group(2)
+    if cmd == "mathbb":
+        return "".join(site_map.BLACKBOARD.get(c, c) for c in arg)
+    if cmd in ("mathcal", "mathscr"):
+        return "".join(site_map.SCRIPT.get(c, c) for c in arg)
+    return f" {arg} " if cmd.startswith(("text", "operatorname", "mbox", "hbox", "emph")) else arg
+
+
+def _math(t):
+    """Maths as text: its letters and symbols, with no layout."""
+    t = DROP.sub(" ", t)
+    t = re.sub(r"(\\[A-Za-z]+)(?=\\)", r"\1 ", t)   # \in\mathbb{V}: the command ends before the next
+    t = WRAP1.sub(_wrapped, t)
+    t = re.sub(r"\\(?:begin|end)\{[^}]*\}(?:\{[^}]*\})?", " ", t)
+    t = re.sub(r"\\[dt]?frac\s*\{([^{}]*)\}\s*\{([^{}]*)\}", r"(\1)/(\2)", t)
+    t = re.sub(r"\\[dt]?frac\s*(\w)\s*(\w)", r"\1/\2", t)
+    for _ in range(3):   # wrappers inside wrappers
+        t = WRAP.sub(_wrapped, t)
+    t = re.sub(r"\\([A-Za-z]+)\*?", lambda k: f" {SYMBOL[k.group(1)]} " if k.group(1) in SYMBOL
+               else " " if k.group(1) in LAYOUT else f" {k.group(1)} ", t)
+    t = re.sub(r"\\[,;:!> ]|\\\\|&", " ", t)
+    t = t.replace("\\{", "{").replace("\\}", "}").replace("\\|", "‖").replace("\\", " ")
+    t = re.sub(r"(?<![\\])[{}]", "", t)
+    t = re.sub(r"\s*([_^])\s*", r"\1", t)
+    t = re.sub(r"\s+", " ", t)
+    t = re.sub(r"\s+([)\],;:])|([(\[])\s+", lambda k: k.group(1) or k.group(2), t)
+    t = re.sub(r"(?<=[^\s(,=+<>|-])\s+(?=\()", "", t)   # f (x) and π (M): no space before (
+    return t.strip()
+
+
+def _math_in_text(m):
+    inline = m.group(3) if m.group(3) is not None else m.group(4)
+    if inline is not None:
+        return _math(inline)
+    return " " + _math(next(g for g in (m.group(1), m.group(2), m.group(6)) if g is not None)) + " "
+
+
+def skip_title(body):
+    """The body of a statement without its optional [title]."""
+    s = body.lstrip()
+    if not s.startswith("["):
+        return body
+    depth = 0
+    for i, c in enumerate(s):
+        depth += c in "[{"
+        depth -= c in "]}"
+        if depth == 0:
+            return s[i + 1:]
+    return body
+
+
+def plain_text(tex, names):
+    """A statement or proof as plain text; names maps labels to their numbers (names_of)."""
+    s = DROP.sub(" ", skip_title(tex))
+    s = REF.sub(lambda m: names.get(m.group(1).split(",")[0].strip(), ""), s)
+    s = CITE.sub(lambda m: f" [{m.group(2) or m.group(1) or '…'}]", s)
+    s = MATH.sub(_math_in_text, s)
+    s = re.sub(r"\\item(?:\[([^\]]*)\])?", lambda m: f" {m.group(1) or '•'} ", s)
+    s = re.sub(r"\\(?:begin|end)\{[^}]*\}(?:\[[^\]]*\])?", " ", s)
+    s = re.sub(r"\\([`'^\"~=.]|[vuHcr](?=[{\s]))\s*\{?([A-Za-z])\}?",
+               lambda m: unicodedata.normalize("NFC", m.group(2) + site_map.ACCENTS[m.group(1)]), s)
+    for _ in range(3):
+        s = WRAP.sub(_wrapped, s)
+    s = s.replace("---", "—").replace("--", "–").replace("``", "“").replace("''", "”").replace("~", " ")
+    s = re.sub(r"\\([A-Za-z]+)\*?", lambda k: SYMBOL.get(k.group(1), " "), s)
+    s = re.sub(r"\\[,;:!> ]|\\\\", " ", s)
+    s = s.replace("\\&", "&").replace("\\%", "%").replace("\\_", "_").replace("\\", " ")
+    s = s.replace("{", "").replace("}", "")
+    s = re.sub(r"\s+([,.;:)])", r"\1", re.sub(r"\s+", " ", s))
+    return s.strip()
+
+
+def names_of(src):
+    """label -> its number, as \\ref prints it (the sources write "Theorem~\\ref{...}")."""
+    out = {s["label"]: s["num"] for s in src["statements"]}
+    out.update({e["label"]: str(e["n"]) for e in src["entries"] if e["label"]})
+    out.update({s["label"]: s["num"] for s in src["subsections"] if s["label"]})
+    out.update({f["label"]: f["num"] for f in src["figures"] if f["label"]})
+    for alias, label in src["aliases"].items():
+        if label in out:
+            out[alias] = out[label]
+    return out
 
 
 def read_tags():
@@ -134,12 +293,29 @@ def build(src=None, flags=None):
                 areas=areas, entries=entries, statements=statements, classes=rows)
 
 
-def write(site, data=None):
-    data = data or build()
+def build_text(src=None):
+    """The text index, as the data of text.json: the text of each statement, in the order of
+    the statements of index.json, and of each proof, with the statement it proves."""
+    src = src or site_map.read(layout.LATEX)
+    names = names_of(src)
+    number = {s["label"]: i for i, s in enumerate(src["statements"])}
+    proofs = []
+    for p in src["proofs"]:
+        i = number.get(p["target"])
+        text = plain_text(p["text"], names) if i is not None else ""
+        if text:
+            proofs.append([i, text])
+    return dict(statements=[plain_text(s["text"], names) for s in src["statements"]], proofs=proofs)
+
+
+def write(site, data=None, text=None):
+    src = site_map.read(layout.LATEX) if data is None or text is None else None
+    data = data or build(src)
+    text = text or build_text(src)
     out = Path(site) / "search"
     out.mkdir(parents=True, exist_ok=True)
-    (out / "index.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")),
-                                    encoding="utf-8")
+    for name, d in (("index.json", data), ("text.json", text)):
+        (out / name).write_text(json.dumps(d, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     shutil.copyfile(HERE / "search.js", out / "search.js")
     page = (HERE / "search.html").read_text(encoding="utf-8")
     (out / "index.html").write_text(page, encoding="utf-8")
@@ -156,14 +332,20 @@ def summary(data):
 
 def main(argv):
     if argv[:1] == ["--check"]:
-        print(summary(build()))
+        src = site_map.read(layout.LATEX)
+        text = build_text(src)
+        print(summary(build(src)) + f"; text of {len(text['statements'])} statements and "
+              f"{len(text['proofs'])} proofs")
         return
     if not argv or argv[0].startswith("-"):
         sys.exit(__doc__)
-    data = build()
-    out = write(argv[0], data)
+    src = site_map.read(layout.LATEX)
+    data, text = build(src), build_text(src)
+    out = write(argv[0], data, text)
     size = (out / "index.json").stat().st_size
-    print(f"search: {summary(data)}; index {size // 1024} KiB, in {out}")
+    tsize = (out / "text.json").stat().st_size
+    print(f"search: {summary(data)}; index {size // 1024} KiB, text of the statements and "
+          f"{len(text['proofs'])} proofs {tsize // 1024} KiB, in {out}")
 
 
 if __name__ == "__main__":

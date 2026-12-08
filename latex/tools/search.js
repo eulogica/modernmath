@@ -4,22 +4,26 @@
  * (/search/index.json) and the search page (/search/). Every view loads this script:
  * the MyST and LaTeX sites, the proof tree, the dependency graphs, the tree of
  * ModernMath (/msc/) and the atlas. It finds statements by title, tag, label, kind and
- * number; entries by title, number and MSC2020 codes; areas; and the classes of MSC2020
- * by code and title. Every word of the query must begin a word of the title or of the
- * name of a result. Each result links to every view that shows it.
+ * number, and by the words of their text and of their proofs; entries by title, number
+ * and MSC2020 codes; areas; and the classes of MSC2020 by code and title. Every word of
+ * the query must begin a word of the title or of the name of a result, or of the text of
+ * a statement or of its proof, which weigh less; a statement found by its text shows the
+ * words around the match. The text (/search/text.json) is read once a query is typed.
+ * Each result links to every view that shows it.
  *
  *   MMSearch.attach(input, options)  turns a search box into the search of ModernMath:
  *       options.here     the link to follow when a result is chosen: "read" (the page;
  *                        the default), "tree" (the proof tree), "graph" (the dependency
  *                        graph), "msc" (the tree of ModernMath) or "atlas";
  *       options.onPick   function(result): return true if the view shows it itself;
- *       options.onResults function(results): called with the results of each query;
+ *       options.onResults function(results): called with the results of each query
+ *                        (again when the text of the statements has been read);
  *       options.target   "_top" to open other pages in the whole window (in a frame).
  *   Any <form class="mm-search"> is attached on its own, with data-here for options.here;
  *   without the script, the form sends its query to the search page. The key "/" goes
  *   to the first search box of the page.
- *   MMSearch.load(), MMSearch.find(query), MMSearch.links(result), MMSearch.html(result)
- *   serve the search page.
+ *   MMSearch.load(), MMSearch.loadText(), MMSearch.find(query), MMSearch.links(result)
+ *   and MMSearch.html(result, {query}) serve the search page.
  *
  * No library: the script works on every page, whatever else the page loads.
  */
@@ -60,7 +64,7 @@
   }
 
   // ------------------------------------------------------------------ the index
-  let DATA = null, RECS = null, loading = null;
+  let DATA = null, RECS = null, loading = null, TEXT = null, loadingText = null, textFailed = false;
 
   function records(d) {
     const out = [];
@@ -104,6 +108,28 @@
     return loading;
   }
 
+  function unique(list) { return Array.from(new Set(list)); }
+
+  /* The text of the statements and proofs: the words of each statement's text (tw) and of
+     its proofs (pw), for matching, and the texts themselves, for the words around a match. */
+  function loadText() {
+    if (loadingText) return loadingText;
+    loadingText = Promise.all([load(), fetch(BASE + "text.json").then((r) => {
+      if (!r.ok) throw new Error("The text of the statements could not be read (" + r.status + ").");
+      return r.json();
+    })]).then(([, t]) => {
+      const byIndex = new Map(RECS.filter((r) => r.type === "s").map((r) => [r.i, r]));
+      t.statements.forEach((text, i) => { const r = byIndex.get(i); if (r) r.tw = unique(words(text)); });
+      const proofs = new Map();
+      for (const [i, text] of t.proofs) (proofs.get(i) || proofs.set(i, []).get(i)).push(text);
+      for (const [i, texts] of proofs) { const r = byIndex.get(i); if (r) r.pw = unique(words(texts.join(" "))); }
+      TEXT = { statements: t.statements, proofs };
+      return TEXT;
+    });
+    loadingText.catch(() => { loadingText = null; textFailed = true; });
+    return loadingText;
+  }
+
   // ------------------------------------------------------------------ matching
   /* How well one word of the query matches the words of a result: a whole word of the
      title 3, the beginning of one 2; a whole word of the name 2, the beginning of one 1.
@@ -121,10 +147,18 @@
 
   const CODE = /^\d\d(?:-|[a-z](?:\d|x)?)$/;   // the beginning of an MSC2020 code: 46-, 46B, 46B2
 
-  function score(r, ts, q) {
+  /* A word of the query found only in the text of a statement counts 1.5 whole and 1 as a
+     beginning, and only in the text of its proof 1 and 0.5: below its title and name. */
+  function score(r, ts, q, via) {
     let s = r.w;
     for (const t of ts) {
-      const g = Math.max(grade(t, r.k, 3, 2), grade(t, r.x, 2, 1));
+      let g = Math.max(grade(t, r.k, 3, 2), grade(t, r.x, 2, 1));
+      if (!g && r.tw) {
+        g = grade(t, r.tw, 1.5, 1);
+        if (g) via.text = true;
+        else if (r.pw) { g = grade(t, r.pw, 1, 0.5); if (g) via.proof = true; }
+        if (g) (via.words || (via.words = [])).push(t);
+      }
       if (!g) return 0;
       s += g;
     }
@@ -144,11 +178,13 @@
     if (!ts.length) return [];
     const out = [];
     for (const r of RECS) {
-      const s = score(r, ts, q);
-      if (s > 0) out.push([s, r]);
+      const via = {};
+      const s = score(r, ts, q, via);
+      if (s > 0) out.push([s, r, via]);
     }
     out.sort((a, b) => b[0] - a[0] || a[1].order - b[1].order);
-    return out.slice(0, limit || out.length).map(([s, r]) => Object.assign({ score: s }, r));
+    return out.slice(0, limit || out.length).map(([s, r, via]) =>
+      Object.assign({ score: s, via: via.proof ? "proof" : via.text ? "text" : "", vw: via.words || [] }, r));
   }
 
   // ------------------------------------------------------------------ links
@@ -195,9 +231,42 @@
     return (ls.find((l) => l[0] === here) || ls[0] || [null, null, ROOT])[2];
   }
 
-  /* One result as HTML: its name and title, where it lies, and links to every view. */
+  /* The words of a text around a word that a word of the query begins: the first place of
+     the rarest such word in the text ("Pettis" rather than "theorem"). */
+  function snippet(text, ts) {
+    const re = /[\p{L}\p{N}]+/gu;
+    const seen = new Map();   // word of the query -> [times found, first match]
+    let m;
+    while ((m = re.exec(text))) {
+      for (const w of words(m[0])) {
+        for (const t of ts) {
+          if (w === t || (t.length > 1 && w.startsWith(t))) {
+            const e = seen.get(t);
+            if (e) e[0]++; else seen.set(t, [1, m]);
+          }
+        }
+      }
+    }
+    let hit = null, fewest = Infinity;
+    for (const [n, first] of seen.values()) if (n < fewest) { fewest = n; hit = first; }
+    if (!hit) return "";
+    const a = Math.max(0, hit.index - 70), b = Math.min(text.length, hit.index + hit[0].length + 110);
+    let pre = text.slice(a, hit.index), post = text.slice(hit.index + hit[0].length, b);
+    if (a > 0) pre = "…" + pre.replace(/^\S*\s/, "");
+    if (b < text.length) post = post.replace(/\s\S*$/, "") + "…";
+    return esc(pre) + "<mark>" + esc(hit[0]) + "</mark>" + esc(post);
+  }
+
+  /* One result as HTML: its name and title, where it lies, the words around a match in its
+     text (with opts.query), and links to every view. */
   function html(r, opts) {
     opts = opts || {};
+    let snip = "";
+    if (r.via && TEXT && opts.query) {
+      const text = r.via === "text" ? TEXT.statements[r.i] : (TEXT.proofs.get(r.i) || []).join(" ");
+      const found = snippet(text, r.vw && r.vw.length ? r.vw : words(opts.query));   // the words found there
+      if (found) snip = `<span class="mm-s-snip">${r.via === "proof" ? "<i>In its proof:</i> " : ""}${found}</span>`;
+    }
     const ls = links(r);
     const main = primary(r, opts.here);
     const type = r.type === "a" ? "Area" : r.type === "e" ? "Entry" : r.type === "c" ? "MSC2020" : "";
@@ -206,7 +275,7 @@
     const name = r.type === "a" ? esc(r.title) : r.type === "e" ? `${esc(r.name)} ${esc(r.title)}` : `<b>${esc(r.name)}</b>${title}`;
     const tgt = opts.target ? ` target="${esc(opts.target)}"` : "";
     return `<a class="mm-s-main" href="${esc(main)}"${tgt} tabindex="-1">${type ? `<span class="mm-s-type">${type}</span>` : ""}${flag}${name}` +
-      `${r.main ? ' <span class="mm-s-badge">main result</span>' : ""}<span class="mm-s-sub">${esc(r.sub)}</span></a>` +
+      `${r.main ? ' <span class="mm-s-badge">main result</span>' : ""}<span class="mm-s-sub">${esc(r.sub)}</span>${snip}</a>` +
       `<span class="mm-s-links">${ls.map(([, t, h]) => `<a href="${esc(h)}"${tgt} tabindex="-1">${esc(t)}</a>`).join("")}</span>`;
   }
 
@@ -227,6 +296,9 @@ html.dark .mm-s-pop{--mm-s-bg:#1b1f24;--mm-s-ink:#dde3e8;--mm-s-soft:#9aa7b3;--m
 .mm-s-title{font-style:italic}
 .mm-s-badge{font-size:11px;color:var(--mm-s-soft);border:1px solid var(--mm-s-rule);border-radius:9px;padding:0 6px;margin-left:4px}
 .mm-s-sub{display:block;font-size:12.5px;color:var(--mm-s-soft);margin-top:1px}
+.mm-s-snip{display:block;font-size:12.5px;margin-top:2px}
+.mm-s-snip mark{background:#fff0a0;color:inherit;border-radius:2px;padding:0 1px}
+html.dark .mm-s-snip mark{background:#5c4d12}
 .mm-s-links{display:flex;flex-wrap:wrap;gap:1px 12px;margin-top:3px;font-size:12.5px}
 .mm-s-links a{color:var(--mm-s-link)!important;text-decoration:none;white-space:nowrap}
 .mm-s-links a:hover{text-decoration:underline}
@@ -303,14 +375,15 @@ form.mm-search input{box-sizing:border-box;width:100%;font:inherit;font-size:14p
         load().then(show, (err) => { pop.innerHTML = `<div class="mm-s-note">${esc(err.message)}</div>`; });
         return;
       }
+      if (!TEXT) loadText().then(() => { if (input.value.trim() && document.activeElement === input) show(); }, () => {});
       const all = find(q);
       results = all.slice(0, 12);
       if (opts.onResults) opts.onResults(all);
       const more = `<a class="mm-s-all" href="${esc(BASE + "?q=" + encodeURIComponent(q))}"${opts.target ? ` target="${esc(opts.target)}"` : ""}>` +
         (all.length > results.length ? `All ${all.length} results for “${esc(q)}”` : "Open the search page") + " →</a>";
       pop.innerHTML = results.length
-        ? `<ul>${results.map((r, i) => `<li class="mm-s-item" role="option" id="${id}-${i}" data-i="${i}">${html(r, opts)}</li>`).join("")}</ul>${more}`
-        : `<div class="mm-s-note">Nothing in ModernMath matches “${esc(q)}”. The search finds statements by title, tag, label or number, entries, areas and classes of MSC2020.</div>${more}`;
+        ? `<ul>${results.map((r, i) => `<li class="mm-s-item" role="option" id="${id}-${i}" data-i="${i}">${html(r, Object.assign({ query: q }, opts))}</li>`).join("")}</ul>${more}`
+        : `<div class="mm-s-note">${TEXT || textFailed ? `Nothing in ModernMath matches “${esc(q)}”. The search finds statements by title, tag, label, number or text, entries, areas and classes of MSC2020.` : "Reading the text of the statements…"}</div>${more}`;
       open();
       mark(results.length ? 0 : -1);
     }
@@ -367,5 +440,5 @@ form.mm-search input{box-sizing:border-box;width:100%;font:inherit;font-size:14p
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", auto);
   else auto();
 
-  window.MMSearch = { attach, load, find, links, html, words, base: BASE, root: ROOT, data: () => DATA };
+  window.MMSearch = { attach, load, loadText, find, links, html, words, base: BASE, root: ROOT, data: () => DATA };
 })();
