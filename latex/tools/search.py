@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """The search of ModernMath: one index and one search box for every part of the site.
 
-Writes SITE/search/: index.json, the index; text.json, the text of the statements and
-proofs; search.js (next to this file), the search box that every view loads; and
-index.html (template: search.html, next to this file), the search page, at
+Writes SITE/search/: index-v2.json, the index; text-<id>.json, the text of the statements
+and proofs, named by its id; search.js (next to this file), the search box that every view
+loads; and index.html (template: search.html, next to this file), the search page, at
 /search/?q=... The index is read from the LaTeX sources with
 site_map.read(), as the map on the front page, the proof trees, the dependency graphs and
 the atlas are, so its statements, numbers and titles are those of both sites. It holds:
@@ -16,9 +16,22 @@ the atlas are, so its statements, numbers and titles are those of both sites. It
   * the areas, with their codes, as in latex/tools/layout.py;
   * every class of MSC2020 (msc/MSC_2020.csv), with the number of entries under it.
 
-text.json holds the text of every statement and of every proof, with the statement it
-proves (plain_text(): maths keeps its letters and symbols, references their numbers,
-citations their locators). search.js reads it only once a query is typed.
+The text file holds the text of every statement, with its label, in the order of the
+statements of the index, and of every proof, with the statement it proves (plain_text():
+maths keeps its letters and symbols, references their numbers, citations their locators).
+search.js reads it only once a query is typed. Index and text must come from the same
+build: the text's id (text_id()) is the SHA-256 of its labels, its texts and its proofs
+with the statements they prove, anything that can change which statement a text belongs
+to; the index names the text file by that id and gives the id and the numbers of rows;
+and search.js uses a text only if it is the one its index names, with the labels of the
+index in the same order, every row well formed (search.js: mismatch()), and then gives
+each text to the statement with its label. A page whose index is older than the site (a
+page left open across a deployment, or a copy in the browser's cache) asks for a text
+that is no longer there, reads the index again and then its text; meanwhile it searches
+without the text. The index has a name of its own, index-v2.json, so that the search.js
+of an earlier build, which paired index.json and text.json by position alone, finds
+neither file in a site written now. check() refuses to write an index and a text that
+are not of the same build, or labels of more than one statement.
 
 search.js finds what a query names: every word of the query must begin a word of the
 title of a result, of its name (kind and number, tag, label, code) or, for a statement,
@@ -32,6 +45,7 @@ Usage:
   python3 latex/tools/search.py SITE      writes SITE/search/
   python3 latex/tools/search.py --check   builds the index and prints what it holds
 """
+import hashlib
 import json
 import re
 import shutil
@@ -51,6 +65,8 @@ import site_map  # noqa: E402
 
 FLAG = {"certified": "c", "published": "p", "preprint": "o"}
 STRONG = ("theorem", "proposition", "corollary", "lemma", "definition")
+INDEX = "index-v2.json"     # the index; search.js reads it under this name
+TEXT_FORMAT = 2             # the form of the text file: changes its id (text_id) too
 
 # ------------------------------------------------------------------ the text of statements
 # The text index holds the statements and proofs as plain text: what search.js matches
@@ -293,29 +309,87 @@ def build(src=None, flags=None):
                 areas=areas, entries=entries, statements=statements, classes=rows)
 
 
+def text_id(labels, statements, proofs):
+    """The id of a text: the SHA-256 of its labels, in order, the texts of its statements and
+    its proofs with the number of the statement each proves, as one JSON array (UTF-8, no
+    spaces), so the same on every machine and every version of Python."""
+    blob = json.dumps(["modernmath-search-text", TEXT_FORMAT, labels, statements, proofs],
+                      ensure_ascii=False, separators=(",", ":"))
+    return hashlib.sha256(blob.encode("utf-8")).hexdigest()
+
+
+def text_file(tid):
+    return f"text-{tid[:16]}.json"
+
+
 def build_text(src=None):
-    """The text index, as the data of text.json: the text of each statement, in the order of
-    the statements of index.json, and of each proof, with the statement it proves."""
+    """The text index, as the data of the text file: the label and the text of each
+    statement, in the order of the statements of the index, and the text of each proof, with
+    the number of the statement it proves in that order; and its id (text_id)."""
     src = src or site_map.read(layout.LATEX)
     names = names_of(src)
-    number = {s["label"]: i for i, s in enumerate(src["statements"])}
+    labels = [s["label"] for s in src["statements"]]
+    number = {label: i for i, label in enumerate(labels)}
     proofs = []
     for p in src["proofs"]:
         i = number.get(p["target"])
         text = plain_text(p["text"], names) if i is not None else ""
         if text:
             proofs.append([i, text])
-    return dict(statements=[plain_text(s["text"], names) for s in src["statements"]], proofs=proofs)
+    statements = [plain_text(s["text"], names) for s in src["statements"]]
+    return dict(format=TEXT_FORMAT, id=text_id(labels, statements, proofs), labels=labels,
+                statements=statements, proofs=proofs)
+
+
+def check(data, text):
+    """What keeps the index data and the text from being written together: [] if nothing.
+    They must come from the same build (the same labels in the same order) and hold well
+    formed rows, every label once, and the text's id must be that of its contents."""
+    out = []
+    labels = [s[0] if isinstance(s, list) and s else None for s in data.get("statements", [])]
+    if not all(isinstance(x, str) and x for x in labels):
+        out.append("a statement of the index has no label")
+    dup = sorted({x for x in labels if labels.count(x) > 1}) if len(set(labels)) != len(labels) else []
+    if dup:
+        out.append("labels of more than one statement: " + ", ".join(map(str, dup[:10])))
+    t_labels, t_statements, proofs = text.get("labels"), text.get("statements"), text.get("proofs")
+    if text.get("format") != TEXT_FORMAT:
+        out.append(f"the text is not of form {TEXT_FORMAT}")
+    if t_labels != labels:
+        out.append("the labels of the text are not those of the index, in the same order")
+    if not (isinstance(t_statements, list) and len(t_statements) == len(labels)
+            and all(isinstance(x, str) for x in t_statements)):
+        out.append("the text does not hold one text for each statement of the index")
+    if not (isinstance(proofs, list) and all(
+            isinstance(p, list) and len(p) == 2 and type(p[0]) is int and 0 <= p[0] < len(labels)
+            and isinstance(p[1], str) and p[1] for p in proofs)):
+        out.append("a proof of the text is not [number of a statement, text]")
+    if not out and text.get("id") != text_id(t_labels, t_statements, proofs):
+        out.append("the id of the text is not that of its contents")
+    return out
 
 
 def write(site, data=None, text=None):
+    """Writes SITE/search/ and returns it; the index names the text file and gives its id and
+    its numbers of rows. Exits if check() finds anything."""
     src = site_map.read(layout.LATEX) if data is None or text is None else None
     data = data or build(src)
     text = text or build_text(src)
+    problems = check(data, text)
+    if problems:
+        sys.exit("search: the index and the text cannot be written together: " + "; ".join(problems))
+    name = text_file(text["id"])
+    data = dict(data, text=dict(file=name, id=text["id"], statements=len(text["statements"]),
+                                proofs=len(text["proofs"])))
     out = Path(site) / "search"
     out.mkdir(parents=True, exist_ok=True)
-    for name, d in (("index.json", data), ("text.json", text)):
-        (out / name).write_text(json.dumps(d, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    # The files of the form before index-v2.json (index.json, text.json) and the texts of
+    # other builds: never left beside the new ones.
+    for old in [out / "index.json", *out.glob("text*.json")]:
+        if old.name != name:
+            old.unlink(missing_ok=True)
+    for fname, d in ((INDEX, data), (name, text)):
+        (out / fname).write_text(json.dumps(d, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     shutil.copyfile(HERE / "search.js", out / "search.js")
     page = (HERE / "search.html").read_text(encoding="utf-8")
     (out / "index.html").write_text(page, encoding="utf-8")
@@ -333,17 +407,20 @@ def summary(data):
 def main(argv):
     if argv[:1] == ["--check"]:
         src = site_map.read(layout.LATEX)
-        text = build_text(src)
-        print(summary(build(src)) + f"; text of {len(text['statements'])} statements and "
-              f"{len(text['proofs'])} proofs")
+        data, text = build(src), build_text(src)
+        problems = check(data, text)
+        print(summary(data) + f"; text of {len(text['statements'])} statements and "
+              f"{len(text['proofs'])} proofs, {text_file(text['id'])}")
+        if problems:
+            sys.exit("search: " + "; ".join(problems))
         return
     if not argv or argv[0].startswith("-"):
         sys.exit(__doc__)
     src = site_map.read(layout.LATEX)
     data, text = build(src), build_text(src)
     out = write(argv[0], data, text)
-    size = (out / "index.json").stat().st_size
-    tsize = (out / "text.json").stat().st_size
+    size = (out / INDEX).stat().st_size
+    tsize = (out / text_file(text["id"])).stat().st_size
     print(f"search: {summary(data)}; index {size // 1024} KiB, text of the statements and "
           f"{len(text['proofs'])} proofs {tsize // 1024} KiB, in {out}")
 

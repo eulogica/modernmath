@@ -450,9 +450,11 @@ way upstream").
   (`#s=<label>`, `#entry=<source file>`, `#msc=<code>`, `#area=<area>`).
 * The search (`/search/`) is written by `latex/tools/search.py` from the same data: the
   statements (title, tag, label, kind, number, flag), the entries with their MSC2020
-  codes, the areas and every class of MSC2020, in `/search/index.json`; the text of the
-  statements and proofs as plain text, in `/search/text.json`, read once a query is
-  typed (a statement found by its text shows the words around the match); the search
+  codes, the areas and every class of MSC2020, in `/search/index-v2.json`; the text of the
+  statements and proofs as plain text, in `/search/text-<id>.json`, the file that the
+  index names, read once a query is typed and used only with the index of its own build
+  (the docstring of `search.py` says how; a statement found by its text shows the words
+  around the match); the search
   page and `/search/search.js`, the search box that every view loads: the LaTeX site (at
   the top of its navigation, `postprocess.py`), the proof tree, the dependency graphs,
   the tree of ModernMath (`/msc/`), the atlas, and on the MyST site the menu and the

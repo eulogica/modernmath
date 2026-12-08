@@ -1,14 +1,16 @@
 /* The search of ModernMath: one index for every part of the site.
  *
  * Written into the site as /search/search.js by latex/tools/search.py, with the index
- * (/search/index.json) and the search page (/search/). Every view loads this script:
+ * (/search/index-v2.json) and the search page (/search/). Every view loads this script:
  * the MyST and LaTeX sites, the proof tree, the dependency graphs, the tree of
  * ModernMath (/msc/) and the atlas. It finds statements by title, tag, label, kind and
  * number, and by the words of their text and of their proofs; entries by title, number
  * and MSC2020 codes; areas; and the classes of MSC2020 by code and title. Every word of
  * the query must begin a word of the title or of the name of a result, or of the text of
  * a statement or of its proof, which weigh less; a statement found by its text shows the
- * words around the match. The text (/search/text.json) is read once a query is typed.
+ * words around the match. The text (/search/text-<id>.json, the file that the index
+ * /search/index-v2.json names) is read once a query is typed, and used only if it is the
+ * one of the index, from the same build (mismatch(); latex/tools/search.py says why).
  * Each result links to every view that shows it.
  *
  *   MMSearch.attach(input, options)  turns a search box into the search of ModernMath:
@@ -22,8 +24,8 @@
  *   Any <form class="mm-search"> is attached on its own, with data-here for options.here;
  *   without the script, the form sends its query to the search page. The key "/" goes
  *   to the first search box of the page.
- *   MMSearch.load(), MMSearch.loadText(), MMSearch.find(query), MMSearch.links(result)
- *   and MMSearch.html(result, {query}) serve the search page.
+ *   MMSearch.load(), MMSearch.loadText(), MMSearch.find(query), MMSearch.links(result),
+ *   MMSearch.html(result, {query}) and MMSearch.status() serve the search page.
  *
  * No library: the script works on every page, whatever else the page loads.
  */
@@ -64,26 +66,29 @@
   }
 
   // ------------------------------------------------------------------ the index
+  const INDEX = "index-v2.json";
   let DATA = null, RECS = null, loading = null, TEXT = null, loadingText = null, textFailed = false;
 
+  /* Each record keeps the index it comes from (d): its links are read there, even once a
+     newer index has replaced it (loadText). */
   function records(d) {
     const out = [];
     d.areas.forEach((a, i) => {
       const [slug, title, code] = a;
-      out.push({ type: "a", i, id: slug, msc: code, title, name: title, sub: `Area ${code} of MSC2020`, code: code.toLowerCase(),
+      out.push({ type: "a", d, i, id: slug, msc: code, title, name: title, sub: `Area ${code} of MSC2020`, code: code.toLowerCase(),
         k: words(title), x: words(code).concat(["area"], words(slug)), w: 5, order: i });
     });
     d.entries.forEach((e, i) => {
       const [stem, n, title, area, primary, secondary, , , intro, proofs] = e;
       if (intro) return;
       const ar = d.areas[area];
-      out.push({ type: "e", i, id: stem, n, title, name: `§${n}`, sub: [proofs ? "Proofs entry" : "", ar ? ar[1] : "", primary].filter(Boolean).join(" · "),
+      out.push({ type: "e", d, i, id: stem, n, title, name: `§${n}`, sub: [proofs ? "Proofs entry" : "", ar ? ar[1] : "", primary].filter(Boolean).join(" · "),
         k: words(title), x: ["entry", String(n)].concat(words(primary), words(secondary)), w: proofs ? 3.5 : 4, order: 1000 + n });
     });
     d.statements.forEach((s, i) => {
       const [label, kind, num, title, tag, entry, flag, main] = s;
       const e = d.entries[entry] || [];
-      out.push({ type: "s", i, id: label, title, name: `${KIND[kind] || kind} ${num}`, kind, num, tag: tag.toLowerCase(),
+      out.push({ type: "s", d, i, id: label, title, name: `${KIND[kind] || kind} ${num}`, kind, num, tag: tag.toLowerCase(),
         label: label.toLowerCase(), flag, main,
         sub: e.length ? (e[8] ? (d.areas[e[3]] ? `Introduction to ${d.areas[e[3]][1]}` : "About ModernMath") : `§${e[1]} ${e[2]}`) : "",
         k: words(title), x: [kind, ABBR[kind] || "", num, tag.toLowerCase()].concat(words(label)),
@@ -91,43 +96,126 @@
     });
     d.classes.forEach((c, i) => {
       const [code, title, rank, count] = c;
-      out.push({ type: "c", i, id: code, title, name: code, code: code.toLowerCase(), count, rank,
+      out.push({ type: "c", d, i, id: code, title, name: code, code: code.toLowerCase(), count, rank,
         sub: (rank <= 3 ? `${RANK[rank]} of MSC2020` : "Class of MSC2020") + (count ? ` · ${count} entr${count === 1 ? "y" : "ies"} under it` : ""),
         k: words(title), x: [code.toLowerCase()].concat(words(code)), w: count ? 2.5 : rank <= 3 ? 0.5 : 0, order: 100000 + i });
     });
     return out;
   }
 
-  function load() {
-    if (loading) return loading;
-    loading = fetch(BASE + "index.json").then((r) => {
+  /* The index, as [data, records]; fresh: past the browser's cache (asked again of the
+     server, which answers with the file of the latest deployment). */
+  function readIndex(fresh) {
+    return fetch(BASE + INDEX, fresh ? { cache: "no-cache" } : undefined).then((r) => {
       if (!r.ok) throw new Error("The index of the search could not be read (" + r.status + ").");
       return r.json();
-    }).then((d) => { DATA = d; RECS = records(d); return d; });
+    }).then((d) => [d, records(d)]);
+  }
+
+  function use([d, recs]) { DATA = d; RECS = recs; TEXT = null; return d; }
+
+  function load() {
+    if (loading) return loading;
+    loading = readIndex(false).then(use);
     loading.catch(() => { loading = null; });
     return loading;
   }
 
   function unique(list) { return Array.from(new Set(list)); }
 
-  /* The text of the statements and proofs: the words of each statement's text (tw) and of
-     its proofs (pw), for matching, and the texts themselves, for the words around a match. */
+  const FORMAT = 2, FILE = /^text-[0-9a-f]{16}\.json$/, ID = /^[0-9a-f]{64}$/;   // as in search.py
+
+  /* Why the text t is not the one of the index d, or "" if it is: the file and the id that
+     the index gives, the same labels in the same order, every statement once, and every
+     row well formed. Nothing of a text is used unless all of it passes. */
+  function mismatch(t, d) {
+    const x = d.text, st = d.statements, n = Array.isArray(st) ? st.length : -1;
+    if (!x || typeof x.id !== "string" || !ID.test(x.id) || typeof x.file !== "string" || !FILE.test(x.file) ||
+        x.file !== "text-" + x.id.slice(0, 16) + ".json") return "the index names no text";
+    if (!t || typeof t !== "object" || t.id !== x.id || t.format !== FORMAT) return "the text is not the one of the index";
+    const { labels, statements, proofs } = t;
+    if (!Array.isArray(labels) || !Array.isArray(statements) || !Array.isArray(proofs) || labels.length !== n ||
+        statements.length !== n || x.statements !== n || proofs.length !== x.proofs) return "the text does not have the rows of the index";
+    const seen = new Set();
+    for (let i = 0; i < n; i++) {
+      const label = Array.isArray(st[i]) ? st[i][0] : null;
+      if (typeof label !== "string" || labels[i] !== label || seen.has(label)) return `the label of statement ${i + 1} is not that of the index, or is not its own`;
+      if (typeof statements[i] !== "string") return `the text of statement ${i + 1} is not a text`;
+      seen.add(label);
+    }
+    for (const p of proofs) {
+      if (!Array.isArray(p) || p.length !== 2 || !Number.isInteger(p[0]) || p[0] < 0 || p[0] >= n || typeof p[1] !== "string")
+        return "a proof is not [number of a statement, text]";
+    }
+    return "";
+  }
+
+  /* The text that the index d names, checked against it; an error with stale set if the
+     file is not there (404) or is another than the one the index names. */
+  function readText(d) {
+    const x = d.text || {};
+    if (typeof x.file !== "string" || !FILE.test(x.file)) return Promise.reject(new Error("The index of the search names no text of the statements."));
+    return fetch(BASE + x.file).then((r) => {
+      if (!r.ok) {
+        const err = new Error("The text of the statements could not be read (" + r.status + ").");
+        err.stale = r.status === 404;
+        throw err;
+      }
+      return r.json();
+    }).then((t) => {
+      const why = mismatch(t, d);
+      if (!why) return t;
+      const err = new Error("The text of the statements was not used: " + why + ".");
+      err.stale = true;
+      throw err;
+    });
+  }
+
+  /* Gives each text of t to the statement of d with its label: the words of its text (tw)
+     and of its proofs (pw), for matching, and the texts themselves (st, pt), for the words
+     around a match. Every statement is found before any is given its text. */
+  function give(t, d, recs) {
+    const byLabel = new Map(recs.filter((r) => r.type === "s" && r.d === d).map((r) => [r.id, r]));
+    const to = t.labels.map((label) => byLabel.get(label));
+    if (to.some((r) => !r)) throw new Error("The text of the statements was not used: a label is not in the index.");
+    const proofs = new Map();
+    for (const [i, text] of t.proofs) (proofs.get(i) || proofs.set(i, []).get(i)).push(text);
+    t.statements.forEach((text, i) => { to[i].st = text; to[i].tw = unique(words(text)); });
+    for (const [i, texts] of proofs) { to[i].pt = texts; to[i].pw = unique(words(texts.join(" "))); }
+    return { id: t.id, statements: t.statements, proofs };
+  }
+
+  /* The text of the statements and proofs, for the index in use. If the text it names is
+     gone or is another, the index is older than the site (a page left open across a
+     deployment, or the browser's cached copy): the index is read again from the server and,
+     if it names another text, takes the place of the old one, with that text. Until then,
+     and after any failure, the search uses the index alone; the next query tries again. */
   function loadText() {
     if (loadingText) return loadingText;
-    loadingText = Promise.all([load(), fetch(BASE + "text.json").then((r) => {
-      if (!r.ok) throw new Error("The text of the statements could not be read (" + r.status + ").");
-      return r.json();
-    })]).then(([, t]) => {
-      const byIndex = new Map(RECS.filter((r) => r.type === "s").map((r) => [r.i, r]));
-      t.statements.forEach((text, i) => { const r = byIndex.get(i); if (r) r.tw = unique(words(text)); });
-      const proofs = new Map();
-      for (const [i, text] of t.proofs) (proofs.get(i) || proofs.set(i, []).get(i)).push(text);
-      for (const [i, texts] of proofs) { const r = byIndex.get(i); if (r) r.pw = unique(words(texts.join(" "))); }
-      TEXT = { statements: t.statements, proofs };
+    loadingText = load().then((d) => readText(d).then((t) => [t, d], (err) => {
+      if (!err.stale) throw err;
+      return readIndex(true).then(([fresh, recs]) => {
+        if (!fresh.text || !d.text || fresh.text.id === d.text.id) throw err;
+        return readText(fresh).then((t) => {
+          if (DATA === d) { use([fresh, recs]); loading = Promise.resolve(fresh); }
+          return [t, fresh];
+        });
+      });
+    })).then(([t, d]) => {
+      if (DATA !== d) throw new Error("The index of the search changed while its text was read.");
+      TEXT = give(t, d, RECS);
+      textFailed = false;
       return TEXT;
     });
     loadingText.catch(() => { loadingText = null; textFailed = true; });
     return loadingText;
+  }
+
+  /* What is loaded: the index (its commit), and the text: "none", "loading", "ready" or
+     "failed". */
+  function status() {
+    return { index: DATA ? DATA.commit || "" : null, text: TEXT ? "ready" : loadingText ? "loading" : textFailed ? "failed" : "none",
+      id: TEXT ? TEXT.id : null };
   }
 
   // ------------------------------------------------------------------ matching
@@ -192,7 +280,7 @@
 
   /* Every view that shows a result: [[key, text, address]], the page first. */
   function links(r) {
-    const d = DATA, out = [];
+    const d = r.d || DATA, out = [];
     if (r.type === "a") {
       const [slug, , code, intro] = d.areas[r.i];
       out.push(["read", "Introduction", u(intro)]);
@@ -262,8 +350,8 @@
   function html(r, opts) {
     opts = opts || {};
     let snip = "";
-    if (r.via && TEXT && opts.query) {
-      const text = r.via === "text" ? TEXT.statements[r.i] : (TEXT.proofs.get(r.i) || []).join(" ");
+    if (r.via && opts.query) {
+      const text = (r.via === "text" ? r.st : (r.pt || []).join(" ")) || "";
       const found = snippet(text, r.vw && r.vw.length ? r.vw : words(opts.query));   // the words found there
       if (found) snip = `<span class="mm-s-snip">${r.via === "proof" ? "<i>In its proof:</i> " : ""}${found}</span>`;
     }
@@ -366,7 +454,9 @@ form.mm-search input{box-sizing:border-box;width:100%;font:inherit;font-size:14p
       if (opts.target === "_top" && window.top !== window) window.top.location.href = url;
       else location.href = url;
     }
-    function show() {
+    /* retry false: after a failure to read the text, the results without it, and no new
+       attempt until the next query. */
+    function show(retry) {
       const q = input.value.trim();
       if (!q) { results = []; if (opts.onResults) opts.onResults([]); close(); return; }
       if (!RECS) {
@@ -375,7 +465,10 @@ form.mm-search input{box-sizing:border-box;width:100%;font:inherit;font-size:14p
         load().then(show, (err) => { pop.innerHTML = `<div class="mm-s-note">${esc(err.message)}</div>`; });
         return;
       }
-      if (!TEXT) loadText().then(() => { if (input.value.trim() && document.activeElement === input) show(); }, () => {});
+      if (!TEXT && retry !== false) {
+        const again = (r) => () => { if (input.value.trim() && document.activeElement === input) show(r); };
+        loadText().then(again(), again(false));
+      }
       const all = find(q);
       results = all.slice(0, 12);
       if (opts.onResults) opts.onResults(all);
@@ -440,5 +533,5 @@ form.mm-search input{box-sizing:border-box;width:100%;font:inherit;font-size:14p
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", auto);
   else auto();
 
-  window.MMSearch = { attach, load, loadText, find, links, html, words, base: BASE, root: ROOT, data: () => DATA };
+  window.MMSearch = { attach, load, loadText, find, links, html, words, status, base: BASE, root: ROOT, data: () => DATA };
 })();
