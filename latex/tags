@@ -3873,3 +3873,4 @@ H502 ex:dimension-drop-intervals
 9301 prop:lo-wo
 920F prop:ellp-not-ksigma
 920G prop:ellp-compact-realisation
+920H prop:ellp-below-ell-infinity
