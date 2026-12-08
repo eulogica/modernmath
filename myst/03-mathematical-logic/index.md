@@ -53,7 +53,8 @@ for the ranges of continuous linear maps between
 and the other equivalence relations of computability theory have an entry of
 [their own](#sec-computability-relations), and the $\ell^p$
 equivalence relations are realised on [compact spaces](#sec-compact-realisations).
-The entries of proofs,
+[A map of Borel reducibility](#sec-reducibility-map) draws the benchmarks together with
+classification problems from algebra, dynamics and geometric group theory. The entries of proofs,
 from [](#sec-proofs-polish-subgroups) to [](#sec-proofs-operator-ranges),
 reproduce the proofs of the results on Polish subgroups and operator ranges from
 the paper in which they appear.

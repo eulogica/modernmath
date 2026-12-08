@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="1040" viewBox="0 0 1000 1040" role="img" aria-label="A map of Borel reducibility: 32 equivalence relations, from id(1) at the bottom to the complete analytic equivalence relation at the top, with an arrow from a relation to each relation above it to which it is Borel reducible, solid when the reduction is strict, dashed when strictness is not asserted, and orange when it rests on a preprint">
+<title>A map of Borel reducibility: 32 equivalence relations, from id(1) at the bottom to the complete analytic equivalence relation at the top, with an arrow from a relation to each relation above it to which it is Borel reducible, solid when the reduction is strict, dashed when strictness is not asserted, and orange when it rests on a preprint</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#25303b"/></marker><marker id="arrow-pre" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c4661f"/></marker></defs>
+<g font-family="'STIX Two Text','Times New Roman',Times,serif" font-size="17" fill="#25303b">
+<line x1="470.0" y1="986.0" x2="470.0" y2="975.0" stroke="#25303b" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="470.0" y1="936.0" x2="470.0" y2="925.0" stroke="#25303b" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="470.0" y1="886.0" x2="470.0" y2="875.0" stroke="#25303b" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="470.0" y1="836.0" x2="470.0" y2="820.0" stroke="#25303b" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="470.0" y1="781.0" x2="470.0" y2="760.0" stroke="#25303b" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="505.9" y1="846.4" x2="915.1" y2="748.4" stroke="#25303b" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="948.6" y1="721.0" x2="901.4" y2="60.0" stroke="#25303b" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="437.1" y1="730.5" x2="193.8" y2="659.8" stroke="#25303b" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="437.2" y1="726.6" x2="283.7" y2="663.8" stroke="#25303b" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="173.8" y1="631.6" x2="190.6" y2="609.2" stroke="#25303b" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="236.2" y1="631.6" x2="219.4" y2="609.2" stroke="#25303b" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="205.0" y1="571.0" x2="205.0" y2="555.0" stroke="#25303b" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="237.7" y1="520.6" x2="296.3" y2="494.8" stroke="#25303b" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="463.7" y1="721.2" x2="446.6" y2="669.8" stroke="#25303b" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="428.0" y1="631.5" x2="342.5" y2="499.4" stroke="#25303b" stroke-width="1.3" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<line x1="483.3" y1="721.6" x2="521.1" y2="669.2" stroke="#25303b" stroke-width="1.3" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<line x1="513.4" y1="632.1" x2="352.4" y2="498.6" stroke="#25303b" stroke-width="1.3" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<line x1="437.1" y1="732.6" x2="103.9" y2="657.6" stroke="#25303b" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="70.8" y1="631.0" x2="79.1" y2="445.0" stroke="#25303b" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="297.1" y1="472.8" x2="109.9" y2="431.6" stroke="#25303b" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="82.3" y1="406.0" x2="117.6" y2="115.0" stroke="#25303b" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="454.3" y1="721.7" x2="216.3" y2="444.0" stroke="#25303b" stroke-width="1.3" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<line x1="195.4" y1="406.1" x2="124.8" y2="114.9" stroke="#25303b" stroke-width="1.3" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<line x1="297.2" y1="466.1" x2="235.7" y2="440.1" stroke="#c4661f" stroke-width="1.6" marker-end="url(#arrow-pre)"/>
+<line x1="80.7" y1="631.4" x2="188.8" y2="444.5" stroke="#c4661f" stroke-width="1.6" marker-end="url(#arrow-pre)"/>
+<line x1="502.7" y1="724.5" x2="626.4" y2="665.9" stroke="#25303b" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="666.3" y1="631.2" x2="673.4" y2="609.8" stroke="#25303b" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="648.5" y1="631.5" x2="532.1" y2="444.4" stroke="#25303b" stroke-width="1.3" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<line x1="362.9" y1="470.5" x2="483.2" y2="435.7" stroke="#25303b" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="497.3" y1="407.1" x2="473.5" y2="388.5" stroke="#25303b" stroke-width="1.3" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<line x1="450.0" y1="351.0" x2="450.0" y2="335.0" stroke="#25303b" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="450.0" y1="296.0" x2="450.0" y2="280.0" stroke="#25303b" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="466.6" y1="241.8" x2="482.8" y2="224.0" stroke="#25303b" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="483.0" y1="365.1" x2="786.0" y2="320.0" stroke="#25303b" stroke-width="1.3" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<line x1="417.3" y1="355.0" x2="368.5" y2="332.7" stroke="#25303b" stroke-width="1.3" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<line x1="357.2" y1="297.4" x2="471.9" y2="223.2" stroke="#25303b" stroke-width="1.3" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<line x1="502.9" y1="731.0" x2="766.1" y2="659.2" stroke="#25303b" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="800.0" y1="631.0" x2="800.0" y2="610.0" stroke="#25303b" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="793.9" y1="571.1" x2="646.4" y2="114.8" stroke="#25303b" stroke-width="1.3" marker-end="url(#arrow)"/>
+<polyline points="797.0,571.0 730.0,140.0 157.0,97.7" fill="none" stroke="#25303b" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="678.5" y1="571.0" x2="641.6" y2="115.0" stroke="#25303b" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="506.8" y1="186.2" x2="512.8" y2="169.8" stroke="#25303b" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="551.7" y1="135.5" x2="606.4" y2="110.4" stroke="#25303b" stroke-width="1.3" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<line x1="672.9" y1="88.0" x2="863.1" y2="47.8" stroke="#25303b" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="156.0" y1="92.5" x2="863.0" y2="42.6" stroke="#25303b" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="825.5" y1="296.1" x2="894.2" y2="59.8" stroke="#25303b" stroke-width="1.3" marker-end="url(#arrow)"/>
+<rect x="440.0" y="989.0" width="60.0" height="32.0" rx="7" fill="#dbe6f7" stroke="#2f63b8" stroke-width="1.2"/>
+<text x="470.0" y="1011.0" font-size="17" text-anchor="middle" fill="#25303b" font-weight="normal" font-style="italic"><tspan font-style="normal">id(1)</tspan></text>
+<rect x="440.0" y="939.0" width="60.0" height="32.0" rx="7" fill="#dbe6f7" stroke="#2f63b8" stroke-width="1.2"/>
+<text x="470.0" y="961.0" font-size="17" text-anchor="middle" fill="#25303b" font-weight="normal" font-style="italic"><tspan font-style="normal">id(2)</tspan></text>
+<rect x="440.0" y="889.0" width="60.0" height="32.0" rx="7" fill="#dbe6f7" stroke="#2f63b8" stroke-width="1.2"/>
+<text x="470.0" y="911.0" font-size="17" text-anchor="middle" fill="#25303b" font-weight="normal" font-style="italic"><tspan font-style="normal">id(3)</tspan></text>
+<rect x="437.0" y="839.0" width="66.0" height="32.0" rx="7" fill="#dbe6f7" stroke="#2f63b8" stroke-width="1.2"/>
+<text x="470.0" y="861.0" font-size="17" text-anchor="middle" fill="#25303b" font-weight="normal" font-style="italic"><tspan font-style="normal">id(</tspan><tspan font-style="normal">&#8469;</tspan><tspan font-style="normal">)</tspan></text>
+<rect x="431.0" y="784.0" width="78.0" height="32.0" rx="7" fill="#dbe6f7" stroke="#2f63b8" stroke-width="1.2"/>
+<text x="470.0" y="806.0" font-size="17" text-anchor="middle" fill="#25303b" font-weight="normal" font-style="italic"><tspan font-style="normal">id(2</tspan><tspan baseline-shift="super" font-size="12">&#8469;</tspan><tspan font-style="normal">)</tspan></text>
+<rect x="919.0" y="724.0" width="62.0" height="32.0" rx="7" fill="#eceef0" stroke="#5d6873" stroke-width="1.2"/>
+<text x="950.0" y="746.0" font-size="17" text-anchor="middle" fill="#25303b" font-weight="normal" font-style="italic">E<tspan baseline-shift="sub" font-size="12">&#969;<tspan baseline-shift="sub" font-size="12">1</tspan></tspan></text>
+<rect x="440.0" y="724.0" width="60.0" height="32.0" rx="7" fill="#dbe6f7" stroke="#2f63b8" stroke-width="1.2"/>
+<text x="470.0" y="746.0" font-size="17" text-anchor="middle" fill="#25303b" font-weight="normal" font-style="italic">E<tspan baseline-shift="sub" font-size="12">0</tspan></text>
+<rect x="40.0" y="634.0" width="60.0" height="32.0" rx="7" fill="#dbe6f7" stroke="#2f63b8" stroke-width="1.2"/>
+<text x="70.0" y="656.0" font-size="17" text-anchor="middle" fill="#25303b" font-weight="normal" font-style="italic">E<tspan baseline-shift="sub" font-size="12">1</tspan></text>
+<rect x="130.0" y="634.0" width="60.0" height="32.0" rx="7" fill="#dbe6f7" stroke="#2f63b8" stroke-width="1.2"/>
+<text x="160.0" y="656.0" font-size="17" text-anchor="middle" fill="#25303b" font-weight="normal" font-style="italic"><tspan font-style="normal">&#8773;</tspan><tspan baseline-shift="sub" font-size="12">2</tspan><tspan baseline-shift="super" font-size="12">2</tspan></text>
+<rect x="220.0" y="634.0" width="60.0" height="32.0" rx="7" fill="#dbe6f7" stroke="#2f63b8" stroke-width="1.2"/>
+<text x="250.0" y="656.0" font-size="17" text-anchor="middle" fill="#25303b" font-weight="normal" font-style="italic"><tspan font-style="normal">&#8773;</tspan><tspan baseline-shift="sub" font-size="12">2</tspan><tspan baseline-shift="super" font-size="12">3</tspan></text>
+<rect x="410.0" y="634.0" width="60.0" height="32.0" rx="7" fill="#dbe6f7" stroke="#2f63b8" stroke-width="1.2"/>
+<text x="440.0" y="656.0" font-size="17" text-anchor="middle" fill="#25303b" font-weight="normal" font-style="italic"><tspan font-style="normal">&#8801;</tspan><tspan baseline-shift="sub" font-size="12">T</tspan></text>
+<rect x="502.0" y="634.0" width="66.0" height="32.0" rx="7" fill="#dbe6f7" stroke="#2f63b8" stroke-width="1.2"/>
+<text x="535.0" y="656.0" font-size="17" text-anchor="middle" fill="#25303b" font-weight="normal" font-style="italic"><tspan font-style="normal">&#8773;</tspan><tspan baseline-shift="sub" font-size="12"><tspan font-style="normal">min</tspan></tspan></text>
+<rect x="630.0" y="634.0" width="60.0" height="32.0" rx="7" fill="#dbe6f7" stroke="#2f63b8" stroke-width="1.2"/>
+<text x="660.0" y="656.0" font-size="17" text-anchor="middle" fill="#25303b" font-weight="normal" font-style="italic">E<tspan baseline-shift="sub" font-size="12">0</tspan><tspan baseline-shift="super" font-size="12">&#8469;</tspan></text>
+<rect x="770.0" y="634.0" width="60.0" height="32.0" rx="7" fill="#dbe6f7" stroke="#2f63b8" stroke-width="1.2"/>
+<text x="800.0" y="656.0" font-size="17" text-anchor="middle" fill="#25303b" font-weight="normal" font-style="italic">E<tspan baseline-shift="sub" font-size="12">&#8467;<tspan baseline-shift="super" font-size="12">1</tspan></tspan></text>
+<rect x="175.0" y="574.0" width="60.0" height="32.0" rx="7" fill="#dbe6f7" stroke="#2f63b8" stroke-width="1.2"/>
+<text x="205.0" y="596.0" font-size="17" text-anchor="middle" fill="#25303b" font-weight="normal" font-style="italic"><tspan font-style="normal">&#8773;</tspan><tspan baseline-shift="sub" font-size="12">2</tspan></text>
+<rect x="650.0" y="574.0" width="60.0" height="32.0" rx="7" fill="#dbe6f7" stroke="#2f63b8" stroke-width="1.2"/>
+<text x="680.0" y="596.0" font-size="17" text-anchor="middle" fill="#25303b" font-weight="normal" font-style="italic">E<tspan baseline-shift="sub" font-size="12">c<tspan baseline-shift="sub" font-size="12">0</tspan></tspan></text>
+<rect x="770.0" y="574.0" width="60.0" height="32.0" rx="7" fill="#dbe6f7" stroke="#2f63b8" stroke-width="1.2"/>
+<text x="800.0" y="596.0" font-size="17" text-anchor="middle" fill="#25303b" font-weight="normal" font-style="italic">E<tspan baseline-shift="sub" font-size="12">&#8467;<tspan baseline-shift="super" font-size="12">2</tspan></tspan></text>
+<rect x="175.0" y="519.0" width="60.0" height="32.0" rx="7" fill="#dbe6f7" stroke="#2f63b8" stroke-width="1.2"/>
+<text x="205.0" y="541.0" font-size="17" text-anchor="middle" fill="#25303b" font-weight="normal" font-style="italic"><tspan font-style="normal">&#8773;</tspan><tspan baseline-shift="sub" font-size="12">3</tspan></text>
+<rect x="300.0" y="464.0" width="60.0" height="32.0" rx="7" fill="#dbe6f7" stroke="#2f63b8" stroke-width="1.2"/>
+<text x="330.0" y="486.0" font-size="17" text-anchor="middle" fill="#25303b" font-weight="normal" font-style="italic">E<tspan baseline-shift="sub" font-size="12">&#8734;</tspan></text>
+<rect x="168.0" y="409.0" width="64.0" height="32.0" rx="7" fill="#dbe6f7" stroke="#2f63b8" stroke-width="1.2"/>
+<text x="200.0" y="431.0" font-size="17" text-anchor="middle" fill="#25303b" font-weight="normal" font-style="italic"><tspan font-style="normal">&#8764;</tspan><tspan baseline-shift="sub" font-size="12"><tspan font-style="normal">QI</tspan></tspan></text>
+<rect x="54.0" y="409.0" width="52.0" height="32.0" rx="7" fill="#dbe6f7" stroke="#2f63b8" stroke-width="1.2"/>
+<text x="80.0" y="431.0" font-size="17" text-anchor="middle" fill="#25303b" font-weight="normal" font-style="italic"><tspan font-style="normal">&#8776;</tspan></text>
+<rect x="487.0" y="409.0" width="66.0" height="32.0" rx="7" fill="#dbe6f7" stroke="#2f63b8" stroke-width="1.2"/>
+<text x="520.0" y="431.0" font-size="17" text-anchor="middle" fill="#25303b" font-weight="normal" font-style="italic">E<tspan baseline-shift="sub" font-size="12">&#8734;</tspan><tspan baseline-shift="super" font-size="12">&#8469;</tspan></text>
+<rect x="420.0" y="354.0" width="60.0" height="32.0" rx="7" fill="#dbe6f7" stroke="#2f63b8" stroke-width="1.2"/>
+<text x="450.0" y="376.0" font-size="17" text-anchor="middle" fill="#25303b" font-weight="normal" font-style="italic"><tspan font-style="normal">=</tspan><tspan baseline-shift="super" font-size="12">+</tspan></text>
+<rect x="420.0" y="299.0" width="60.0" height="32.0" rx="7" fill="#dbe6f7" stroke="#2f63b8" stroke-width="1.2"/>
+<text x="450.0" y="321.0" font-size="17" text-anchor="middle" fill="#25303b" font-weight="normal" font-style="italic"><tspan font-style="normal">=</tspan><tspan baseline-shift="super" font-size="12">2+</tspan></text>
+<rect x="293.0" y="299.0" width="74.0" height="32.0" rx="7" fill="#ffffff" stroke="#5d6873" stroke-width="1.2"/>
+<text x="330.0" y="321.0" font-size="17" text-anchor="middle" fill="#25303b" font-weight="normal" font-style="italic"><tspan font-style="normal">&#8773;</tspan><tspan baseline-shift="sub" font-size="12"><tspan font-style="normal">CMS</tspan></tspan></text>
+<rect x="790.0" y="299.0" width="60.0" height="32.0" rx="7" fill="#dbe6f7" stroke="#2f63b8" stroke-width="1.2"/>
+<text x="820.0" y="321.0" font-size="17" text-anchor="middle" fill="#25303b" font-weight="normal" font-style="italic"><tspan font-style="normal">&#8801;</tspan><tspan baseline-shift="sub" font-size="12">m</tspan></text>
+<rect x="420.0" y="244.0" width="60.0" height="32.0" rx="7" fill="#dbe6f7" stroke="#2f63b8" stroke-width="1.2"/>
+<text x="450.0" y="266.0" font-size="17" text-anchor="middle" fill="#25303b" font-weight="normal" font-style="italic"><tspan font-style="normal">=</tspan><tspan baseline-shift="super" font-size="12">3+</tspan></text>
+<rect x="382.0" y="189.0" width="236.0" height="32.0" rx="7" fill="#eceef0" stroke="#5d6873" stroke-width="1.2"/>
+<text x="500.0" y="211.0" font-size="17" text-anchor="middle" fill="#25303b" font-weight="normal" font-style="italic"><tspan font-style="normal">&#8773;</tspan><tspan baseline-shift="sub" font-size="12"><tspan font-style="normal">graphs</tspan></tspan><tspan font-style="normal"> &#8764; </tspan><tspan font-style="normal">&#8773;</tspan><tspan baseline-shift="sub" font-size="12"><tspan font-style="normal">LO</tspan></tspan><tspan font-style="normal"> &#8764; </tspan><tspan font-style="normal">&#8773;</tspan><tspan baseline-shift="sub" font-size="12"><tspan font-style="normal">TFA</tspan></tspan></text>
+<rect x="491.0" y="134.0" width="58.0" height="32.0" rx="7" fill="#eceef0" stroke="#5d6873" stroke-width="1.2"/>
+<text x="520.0" y="156.0" font-size="17" text-anchor="middle" fill="#25303b" font-weight="normal" font-style="italic"><tspan font-style="normal">&#8773;</tspan><tspan baseline-shift="sub" font-size="12">i</tspan><tspan baseline-shift="super" font-size="12">0</tspan></text>
+<rect x="87.0" y="79.0" width="66.0" height="32.0" rx="7" fill="#dbe6f7" stroke="#2f63b8" stroke-width="1.2"/>
+<text x="120.0" y="101.0" font-size="17" text-anchor="middle" fill="#25303b" font-weight="normal" font-style="italic">E<tspan baseline-shift="sub" font-size="12">&#8467;<tspan baseline-shift="super" font-size="12">&#8734;</tspan></tspan></text>
+<rect x="610.0" y="79.0" width="60.0" height="32.0" rx="7" fill="#eceef0" stroke="#5d6873" stroke-width="1.2"/>
+<text x="640.0" y="101.0" font-size="17" text-anchor="middle" fill="#25303b" font-weight="normal" font-style="italic">E<tspan baseline-shift="sub" font-size="12"><tspan font-style="normal">orb</tspan></tspan></text>
+<rect x="867.0" y="24.0" width="66.0" height="32.0" rx="7" fill="#eceef0" stroke="#5d6873" stroke-width="1.2"/>
+<text x="900.0" y="46.0" font-size="17" text-anchor="middle" fill="#25303b" font-weight="normal" font-style="italic">E<tspan baseline-shift="sub" font-size="12">&#931;<tspan baseline-shift="super" font-size="12">1</tspan><tspan baseline-shift="sub" font-size="12">1</tspan></tspan></text>
+<line x1="30.0" y1="860.0" x2="76.0" y2="860.0" stroke="#25303b" stroke-width="1.3" marker-end="url(#arrow)"/>
+<text x="88.0" y="865.0" font-size="13" text-anchor="start" fill="#5d6873" font-weight="normal">strictly Borel reducible</text>
+<line x1="30.0" y1="886.0" x2="76.0" y2="886.0" stroke="#25303b" stroke-width="1.3" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<text x="88.0" y="891.0" font-size="13" text-anchor="start" fill="#5d6873" font-weight="normal">Borel reducible, strictness not asserted</text>
+<line x1="30" y1="912" x2="76" y2="912" stroke="#c4661f" stroke-width="1.6" marker-end="url(#arrow-pre)"/>
+<text x="88.0" y="917.0" font-size="13" text-anchor="start" fill="#5d6873" font-weight="normal">strictly reducible, by a preprint</text>
+<rect x="30.0" y="935.0" width="46.0" height="18.0" rx="7" fill="#dbe6f7" stroke="#2f63b8" stroke-width="1.2"/>
+<text x="88.0" y="949.0" font-size="13" text-anchor="start" fill="#5d6873" font-weight="normal">Borel</text>
+<rect x="30.0" y="961.0" width="46.0" height="18.0" rx="7" fill="#eceef0" stroke="#5d6873" stroke-width="1.2"/>
+<text x="88.0" y="975.0" font-size="13" text-anchor="start" fill="#5d6873" font-weight="normal">not Borel</text>
+<rect x="30.0" y="987.0" width="46.0" height="18.0" rx="7" fill="#ffffff" stroke="#5d6873" stroke-width="1.2"/>
+<text x="88.0" y="1001.0" font-size="13" text-anchor="start" fill="#5d6873" font-weight="normal">Borelness not asserted</text>
+</g>
+</svg>
