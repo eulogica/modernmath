@@ -420,7 +420,7 @@ Finally suppose $F(Y)$ lay near distinct vertex spaces $V_v,V_w$. The short-path
 :::{prf:corollary}
 :label: cor-qo-vertices
 
-With the notation of [](#sec-qo-fixed)–[](#sec-qo-vertices), A quasi-isometry $f:X_H\to X_K$ induces a bijection $f_\#$ between their vertex spaces, with uniformly bounded Hausdorff distance between $f(V)$ and $f_\#(V)$. It matches $\Gamma$ spaces to $\Gamma$ spaces and $B$ spaces to $B$ spaces.
+With the notation of [](#sec-qo-fixed)–[](#sec-qo-vertices), a quasi-isometry $f:X_H\to X_K$ induces a bijection $f_\#$ between their vertex spaces, with uniformly bounded Hausdorff distance between $f(V)$ and $f_\#(V)$. It matches $\Gamma$ spaces to $\Gamma$ spaces and $B$ spaces to $B$ spaces.
 :::
 
 :::{prf:proof}

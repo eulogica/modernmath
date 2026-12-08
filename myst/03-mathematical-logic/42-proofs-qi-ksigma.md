@@ -753,19 +753,17 @@ With the notation of [](#sec-qk-vi-fixed) and [](#sec-qk-vi-models), uniformly o
 1. $X_m(H)$ is a connected bounded-valence graph, and labels give a quasi-isometry to $J_m(H)$ with uniform constants.
 2. $\Gamma$- and $B$-charts are isometrically embedded. In a $W_i$-chart,
 
-$$
-   |h^{-1}h'|_\Gamma+|z-z'|\le d((h,z),(h',z'))\le|h^{-1}h'|_\Gamma+|z-z'|+2 ,
-
-$$ (eq-qk-W-metric)
+   $$
+    |h^{-1}h'|_\Gamma+|z-z'|\le d((h,z),(h',z'))\le|h^{-1}h'|_\Gamma+|z-z'|+2 ,
+   $$ (eq-qk-W-metric)
 
    so each flat $\{h\}\times Z_i$ is isometric to $\mathbb Z^m$, and two flats in one $W_i$-chart have finite Hausdorff distance.
 3. Every midpoint fibre, with its induced metric, quasi-isometrically embeds into the Cayley tree $T_*$ of $P$ with uniform constants.
 4. There is a $1$-Lipschitz function $\chi\colon X_m(H)\to\mathbb R$, constant on every endpoint set of an $H$-edge and changing by one at each step along every endpoint line of a $C$-edge, such that for each such endpoint set $E$, each such endpoint line $\ell_C$ and each $r\ge0$,
 
-$$
-   \operatorname{diam}\bigl(N_r(E)\cap N_r(\ell_C)\bigr)\le6r+2 .
-
-$$ (eq-qk-height-intersection)
+   $$
+    \operatorname{diam}\bigl(N_r(E)\cap N_r(\ell_C)\bigr)\le6r+2 .
+   $$ (eq-qk-height-intersection)
 :::
 
 :::{prf:proof}
@@ -778,7 +776,7 @@ All midpoint fibres are modelled on the tree $T_*$, of dimension one, and the ve
 :::{prf:proposition}
 :label: prop-qk-vi-vertices
 
-With the notation of [](#sec-qk-vi-fixed) and [](#sec-qk-vi-models), A quasi-isometry $f\colon X_m(H)\to X_m(K)$ induces a bijection of vertex subsets that preserves the types $\Gamma$, $B$ and $W$ (not necessarily the index $i$ of $W_i$) and moves each vertex subset within a uniform Hausdorff distance of its image.
+With the notation of [](#sec-qk-vi-fixed) and [](#sec-qk-vi-models), a quasi-isometry $f\colon X_m(H)\to X_m(K)$ induces a bijection of vertex subsets that preserves the types $\Gamma$, $B$ and $W$ (not necessarily the index $i$ of $W_i$) and moves each vertex subset within a uniform Hausdorff distance of its image.
 :::
 
 :::{prf:proof}
