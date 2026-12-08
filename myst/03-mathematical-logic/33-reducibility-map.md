@@ -72,7 +72,7 @@ The relations of {prf:ref}`def-map-relations` and of earlier entries, with an ar
    neither of ${\cong^2_2}$ and ${\cong^3_2}$ is Borel reducible to the other.
    Moreover $E_0<_B{\equiv_T}\leq_BE_\infty$ and
    $E_0\leq_B{\cong_{\mathrm{min}}}\leq_BE_\infty$.
-1. $E_\infty<_B{\approx}$ and $E_1<_B{\approx}<_BE_{\ell^\infty}$. On the
+1. $E_0<_BE_1$, $E_\infty<_B{\approx}$ and $E_1<_B{\approx}<_BE_{\ell^\infty}$. On the
    space of marked groups, $E_0\leq_B{\sim_{\mathrm{QI}}}\leq_BE_{\ell^\infty}$
    {cite}`Thomas2008`.
 1. $E_0<_BE_0^{\mathbb{N}}<_BE_{c_0}$ and
@@ -96,7 +96,7 @@ preimage under $f$ of an $F$-class.
 
 (1) The first chain is part of {prf:ref}`cor-e0-successor`. The relation
 $E_{\omega_1}$ has $\aleph_1$ classes and does not have perfectly many classes
-({prf:ref}`def-lo-wo`). Sending $n$ to a well-order of $\mathbb{N}$ of
+({prf:ref}`prop-lo-wo`). Sending $n$ to a well-order of $\mathbb{N}$ of
 order type $\omega+n$ reduces $\mathrm{id}(\mathbb{N})$ to $E_{\omega_1}$, and
 $E_{\omega_1}\not\leq_B\mathrm{id}(\mathbb{N})$ since $E_{\omega_1}$ has
 uncountably many classes. By {prf:ref}`prop-perfectly-many-classes`,
@@ -126,7 +126,8 @@ to $E_0$ ({prf:ref}`thm-djk`), and in particular it is none of the relations of
 reduction is strict. {prf:ref}`rem-minimal-subshifts` records that
 ${\cong_{\mathrm{min}}}$ lies between $E_0$ and $E_\infty$.
 
-(3) Isomorphism ${\cong}$ on $\mathcal{G}$ is Borel bireducible with $E_\infty$
+(3) $E_0<_BE_1$ is part of {prf:ref}`thm-benchmark-reductions`. Isomorphism
+${\cong}$ on $\mathcal{G}$ is Borel bireducible with $E_\infty$
 ({prf:ref}`thm-thomas-velickovic`), and ${\cong}<_B{\approx}$ and
 $E_1\leq_B{\approx}$ ({prf:ref}`thm-virtual-isomorphism`). Hence
 $E_\infty<_B{\approx}$; and ${\approx}\not\leq_BE_1$, since
