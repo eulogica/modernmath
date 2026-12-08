@@ -1,0 +1,295 @@
+# Formalisations of statements of the area Mathematical logic and foundations (03-XX)
+# (see formal/README.md).
+
+prop:orbit-er-analytic:
+  - decl: MeasureTheory.analyticSet_setOf_orbitRel
+    source: tauceti
+    match: partial
+    note: >-
+      For a continuous action of a Polish group G on a Polish space X, the
+      orbit equivalence relation is analytic: it is the image of G × X under
+      (g, x) ↦ (g·x, x). Borel G-spaces, and the Borel case for free actions,
+      are not covered.
+    checked: 2026-12-08
+
+thm:perfect-set-borel:
+  - decl: [MeasurableSet.exists_nat_bool_injection_of_not_countable, MeasurableSet.mk_eq_continuum_of_not_countable]
+    source: tauceti
+    match: same
+    note: >-
+      An uncountable Borel subset of a Polish space contains the range of a
+      continuous injection of 2^ℕ, which is a homeomorphism onto its range since
+      2^ℕ is compact. The second declaration gives the cardinality: an
+      uncountable measurable subset of a standard Borel space, in particular
+      the whole space, has 2^ℵ₀ points.
+    checked: 2026-12-08
+
+thm:borel-graph:
+  - decl: [TauCeti.measurableSet_graph_iff_measurable, TauCeti.analyticSet_graph_iff_measurable]
+    source: tauceti
+    match: partial
+    note: >-
+      The equivalences: a map between standard Borel spaces is Borel if and
+      only if its graph is Borel, and a map between Polish spaces is Borel if
+      and only if its graph is analytic. The last sentence, which follows from
+      the Lusin–Souslin theorem (Theorem~\ref{thm:lusin-souslin}), is not part
+      of these declarations.
+    checked: 2026-12-08
+
+thm:perfect-set-analytic:
+  - decl: MeasureTheory.AnalyticSet.exists_nat_bool_injection_of_not_countable
+    source: tauceti
+    match: general
+    note: >-
+      For analytic subsets of any Hausdorff space (Mathlib's AnalyticSet: an
+      image of 𝒩 under a continuous map, or the empty set, which in a Polish
+      space is Definition~\ref{def:analytic}): an uncountable analytic set
+      contains the range of a continuous injection of 2^ℕ, which is a
+      homeomorphism onto its range since 2^ℕ is compact.
+    checked: 2026-12-08
+
+thm:kuratowski-ulam:
+  - decl: [BaireMeasurableSet.eventually_eventually_left_iff_mem_residual, BaireMeasurableSet.eventually_eventually_right_iff_mem_residual]
+    source: tauceti
+    match: general
+    note: >-
+      For a set with the Baire property in X × Y, each equivalence needs only
+      one factor to be second countable. The first declaration says that the
+      set is comeagre if and only if, for comeagrely many x, its section at x
+      is comeagre in Y, when Y is second countable; the second says the same
+      of the sections at points y, when X is second countable.
+    checked: 2026-12-08
+
+def:vaught-transform:
+  - decl: Set.vaughtTransform
+    source: tauceti
+    match: definition
+    note: >-
+      Set.vaughtTransform A U is the △-transform of A over U: the points x such
+      that g·x ∈ A for a non-meagre set of g ∈ U, for an action of any group
+      with a topology. For open U, a subset of U is meagre in U if and only if
+      it is meagre in G. The ∗-transform is not defined there; the ∗-transform
+      of A over V is the complement of the △-transform of X ∖ A over V.
+    checked: 2026-12-08
+
+prop:vaught-invariant:
+  - decl: [Set.smul_vaughtTransform_univ, Set.vaughtTransform_univ_eq_self]
+    source: tauceti
+    match: partial
+    note: >-
+      The statements about the △-transform over G: it is G-invariant, and, in a
+      Baire group, it equals A when A is invariant. Those about the ∗-transform
+      follow by taking complements but are not stated there.
+    checked: 2026-12-08
+
+prop:vaught-algebra:
+  - decl: [Set.vaughtTransform_subset, Set.vaughtTransform_iUnion_left, Set.vaughtTransform_iUnion_right, Set.smul_vaughtTransform]
+    source: tauceti
+    match: partial
+    note: >-
+      The statements about the △-transform: its monotonicity in A and in V (1),
+      the identities of (3) for countable unions in A and in V, and the first
+      identity of (5). The ∗-transform is not defined there.
+    checked: 2026-12-08
+
+prop:vaught-duality:
+  - decl: Set.vaughtTransform_compl_left
+    source: tauceti
+    match: partial
+    note: >-
+      The first identity, with U ranging over the non-meagre members of a
+      countable base of G contained in V, written with complements: the
+      △-transform of X ∖ A over V is the union over U of the complements of the
+      △-transforms of A over U, which are the ∗-transforms of X ∖ A over U. So
+      this is the first identity for X ∖ A; the second follows by taking
+      complements. It holds for
+      any group with a countable base acting so that each set {g : g·x ∈ A}
+      has the Baire property, as when A is Borel and X is a Polish G-space. In
+      a Polish group the non-meagre open sets are the nonempty ones.
+    checked: 2026-12-08
+
+thm:vaught:
+  - decl: MeasurableSet.vaughtTransform
+    source: tauceti
+    match: partial
+    note: >-
+      That the Vaught transforms of Borel sets are Borel: the △-transform of A
+      over U is Borel for Borel sets A ⊆ X and U ⊆ G, for a jointly measurable
+      action of a second countable group, such as a Polish G-space; hence so is
+      the ∗-transform, the complement of the △-transform of X ∖ A. The bounds in
+      the Borel hierarchy and (2) are not formalised there.
+    checked: 2026-12-08
+
+thm:change-of-topology:
+  - decl: Set.Countable.exists_polishSpace_forall_isClopen
+    source: tauceti
+    match: partial
+    note: >-
+      The second sentence, in a stronger form: for a countable family of Borel
+      subsets of a Polish space there is a finer Polish topology, with the same
+      Borel sets, in which every member of the family is clopen. The bounds in
+      the Borel hierarchy are not formalised there.
+    checked: 2026-12-08
+
+def:borel-reduction:
+  - decl: [Setoid.BorelReducible, Setoid.BorelBireducible]
+    source: tauceti
+    match: definition
+    note: >-
+      E ≤_B F (Setoid.BorelReducible) and E ∼_B F (Setoid.BorelBireducible),
+      for equivalence relations on any measurable spaces. Borel and continuous
+      embeddings, continuous reductions and <_B are not defined there.
+    checked: 2026-12-08
+
+prop:perfectly-many-classes:
+  - decl: [Setoid.hasCantorAntichainOn_iff_hasPerfectAntichainOn, Setoid.HasCantorAntichainOn.borelReducible_bot]
+    source: tauceti
+    match: partial
+    note: >-
+      The implication (1) ⇒ (4): in a completely metrizable space, a nonempty
+      perfect set of pairwise inequivalent points gives a continuous map of 2^ℕ
+      whose distinct points have inequivalent images, and such a map is a
+      Borel reduction of id(2^ℕ) to E. The other implications are not stated
+      there.
+    checked: 2026-12-08
+
+def:smooth:
+  - decl: [Setoid.IsSmooth, Setoid.isSmooth_iff_borelReducible_bot, Setoid.IsSmooth.measurableSet_setOf]
+    source: tauceti
+    match: definition
+    note: >-
+      Setoid.IsSmooth E says that E ≤_B id(2^ℕ), for an equivalence relation on
+      any measurable space. The second declaration gives the equivalent form
+      with any uncountable standard Borel space in place of 2^ℕ, and the third
+      says that smooth equivalence relations are Borel.
+    checked: 2026-12-08
+
+prop:smooth-separating:
+  - decl: Setoid.isSmooth_iff_countablySeparated
+    source: tauceti
+    match: general
+    note: >-
+      For an equivalence relation E on any measurable space: E is smooth if and
+      only if the quotient, with the quotient σ-algebra, is countably
+      separated. The measurable subsets of the quotient are the images of the
+      E-invariant measurable sets, and the sets S_n of a separating family as
+      in the statement are E-invariant, so the two conditions agree.
+    checked: 2026-12-08
+
+def:e0:
+  - decl: [TauCeti.eZero, TauCeti.vitaliRel]
+    source: tauceti
+    match: definition
+    note: >-
+      TauCeti.eZero is E_0, eventual agreement on 2^ℕ (Mathlib's germ relation
+      along the filter atTop), and TauCeti.vitaliRel is the Vitali relation on
+      ℝ. The two bireducibilities are not formalised there.
+    checked: 2026-12-08
+
+prop:e0-not-smooth:
+  - decl: TauCeti.not_isSmooth_eZero
+    source: tauceti
+    match: partial
+    note: >-
+      That E_0 is not smooth, proved by Baire category from the generic
+      ergodicity of E_0 and its countable classes. The product measure and its
+      ergodicity are not formalised there.
+    checked: 2026-12-08
+
+prop:generically-ergodic-not-smooth:
+  - decl: [Setoid.not_countablySeparated_quotient_of_isMeagre_or_mem_residual, Setoid.isSmooth_iff_countablySeparated]
+    source: tauceti
+    match: partial
+    note: >-
+      The case in which every class is meagre, on any nonempty Baire space:
+      the quotient is then not countably separated, that is, E is not smooth.
+      For the Borel σ-algebra the hypothesis on the measurable sets of the
+      quotient says that every E-invariant Borel set is meagre or comeagre.
+      The statement here assumes only that no class is comeagre.
+    checked: 2026-12-08
+
+thm:mycielski:
+  - decl: [Setoid.hasCantorAntichainOn_univ_of_isMeagre, TauCeti.mycielski]
+    source: tauceti
+    match: general
+    note: >-
+      For nonempty completely metrizable spaces, in particular nonempty Polish
+      spaces. The first declaration gives the first sentence: a continuous map
+      of 2^ℕ whose distinct points have E-inequivalent images, hence an
+      injective continuous reduction of id(2^ℕ) to E. The second gives the
+      second sentence for a nonempty perfect completely metrizable space, with
+      sets R_n of k_n-tuples for any arities k_n: a continuous injection f of
+      2^ℕ, whose range is the set P, that maps no injective tuple into R_n.
+      Both need X to be nonempty.
+    checked: 2026-12-08
+
+thm:silver:
+  - decl: [Setoid.silver_dichotomy, Setoid.silver_dichotomy_standardBorel]
+    source: tauceti
+    match: partial
+    note: >-
+      The case of Borel equivalence relations. On a Polish space, a Borel
+      equivalence relation has countably many classes or a continuous map of
+      2^ℕ whose distinct points have inequivalent images; its range,
+      homeomorphic to 2^ℕ, is a perfect set of pairwise inequivalent points. On
+      a standard Borel space, the second declaration gives countably many
+      classes or a Borel embedding of 2^ℕ with pairwise inequivalent values.
+      Coanalytic equivalence relations are not covered.
+    checked: 2026-12-08
+
+cor:silver-dichotomy:
+  - decl: [Setoid.borelReducibility_trichotomy, Setoid.BorelReducible.lift_mk_quotient_le]
+    source: tauceti
+    match: general
+    note: >-
+      For Borel equivalence relations on any standard Borel space: E is Borel
+      bireducible with equality on a set of n elements for some n, or with
+      id(ℕ), or id(2^ℕ) ≤_B E. This gives the first sentence and the last, and
+      it shows that the list is an initial segment; the case n = 0, the empty
+      space, is tacitly excluded here. The strict inequalities
+      follow from the second declaration: a Borel reduction induces an
+      injection between the sets of classes.
+    checked: 2026-12-08
+
+cor:gdelta-smooth:
+  - decl: Setoid.isSmooth_of_isClosed
+    source: tauceti
+    match: partial
+    note: >-
+      The case of closed equivalence relations on a Polish space. The G_δ case
+      is not formalised there.
+    checked: 2026-12-08
+
+prop:selector-smooth:
+  - decl: Setoid.isSmooth_of_isClosed
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2): a closed equivalence relation on a Polish space is smooth. Item
+      (1) is not formalised there.
+    checked: 2026-12-08
+
+lem:invariant-separation:
+  - decl: Setoid.exists_invariant_measurableSet_separating
+    source: tauceti
+    match: general
+    note: >-
+      On any Hausdorff space whose σ-algebra contains the Borel sets, for an
+      equivalence relation E with analytic graph and analytic sets A and B such
+      that no E-class meets both (A and B need not be invariant): some
+      E-invariant measurable set contains A and is disjoint from B. On a
+      standard Borel space, take a Polish topology generating its Borel sets.
+    checked: 2026-12-08
+
+thm:jankov-von-neumann:
+  - decl: MeasureTheory.AnalyticSet.exists_measurable_uniformization
+    source: tauceti
+    match: general
+    note: >-
+      For an analytic set P ⊆ X × Y, where X is a T₁ space and Y a nonempty
+      topological space with its Borel sets: a map f from X to Y, measurable
+      for the σ-algebra generated by the analytic subsets of X, with
+      (x, f(x)) ∈ P for every x in the projection of P. Its restriction to the
+      projection is the map of the statement. On standard Borel spaces, take
+      Polish topologies generating their Borel sets.
+    checked: 2026-12-08
