@@ -35,7 +35,7 @@ on others. This folder holds the links and the reproduced data. The site shows t
 | `tools/` | `formal.py` (read by the site tools), `locate.py`, `check.py`, `suggest.py`, `lean_data.py`, `certify.py`, `ledger.py` |
 | `lean/` | a Lake project that depends on Mathlib at the pinned commit: the extraction script, and ModernMath's own Lean library (`lean/ModernMath`: definitions, statement files and proof files, with `lean/comparator/`), under the Apache License 2.0 (`lean/LICENSE`) |
 | `LEDGER.md`, `ledger.json` | the ledger of ModernMath's Lean code by provenance and human review (`tools/ledger.py`) |
-| `reviews.yaml` | the human reviews of Lean code from Tau Ceti or native to ModernMath, recorded by the reviewers |
+| `reviews.yaml` | the human reviews of Lean code native to ModernMath, recorded by the reviewers |
 
 ## A link
 
@@ -94,9 +94,10 @@ The rules are those of the encyclopaedia (AGENTS.md, "Rules for content"):
 ## The ledger
 
 `LEDGER.md` lists every declaration of Lean code that ModernMath contains or shows, in
-two groups: (1) imported from Tau Ceti or native to ModernMath, and not reviewed by a
-person; (2) imported from Tau Ceti or native to ModernMath and reviewed by a person, or
-imported from Mathlib, whose maintainers review its code before it is merged. It covers
+two groups: (1) native to ModernMath and not reviewed by a person; (2) native to
+ModernMath and reviewed by a person, or imported from Mathlib, whose maintainers review
+its code before it is merged, or from Tau Ceti, whose code ModernMath accepts without
+review, as it accepts Mathlib's (see "Mathlib first, then Tau Ceti" below). It covers
 the Mathlib and Tau Ceti declarations linked in `links/` and every declaration of
 `lean/ModernMath`. `tools/ledger.py` writes it (and `ledger.json`, the same data for
 tools); the build fails when it is out of date, so a change to the Lean code or to the
@@ -127,8 +128,10 @@ roadmaps (`sources.yaml`, key `tauceti`, under the Apache License 2.0). Only wha
 neither library has is written for ModernMath. When Mathlib later gains something
 that was taken from Tau Ceti, the link and the imports move to Mathlib, as Tau Ceti
 itself defers to Mathlib. A link to Tau Ceti is written and checked like a link to
-Mathlib, with `source: tauceti`; its code is read from a checkout of Tau Ceti at the
-commit pinned in `sources.yaml`:
+Mathlib, with `source: tauceti`, and counts like one: ModernMath accepts Tau Ceti's code
+and its checks without review, as it accepts Mathlib's, so a link to Tau Ceti with match
+`same` or `general` certifies its result (LEAN-PLAN.md, "Decided"). Its code is read from
+a checkout of Tau Ceti at the commit pinned in `sources.yaml`:
 
     git clone --filter=blob:none https://github.com/TauCetiProject/TauCeti t
     git -C t checkout <commit in formal/sources.yaml>
