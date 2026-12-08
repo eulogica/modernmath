@@ -15,13 +15,18 @@ infinite-dimensional Banach space $Y$ if for every finite-dimensional subspace
 $E$ of $X$ and $\varepsilon>0$ there are a subspace $F$ of $Y$ with $\dim
 F=\dim E$ and an isomorphism $T\colon E\to F$ with
 $\|T\|\,\|T^{-1}\|<1+\varepsilon$ (Definition 11.1.1 of {cite}`AlbiacKalton2006`).
+The notion is due to James as attributed in (Section 11.1 of {cite}`AlbiacKalton2006`).
+:::
+
+:::{prf:proposition} Finite representability
+:label: prop-finitely-representable
+
 Finite representability is transitive (Proposition 11.1.4 of {cite}`AlbiacKalton2006`);
 $\ell^\infty$ is finitely representable in $c_0$ without embedding in it, and
 $L^p$ is finitely representable in $\ell^p$ for $1\leq p<\infty$
 (Remark 11.1.3(b) and Proposition 11.1.7 of {cite}`AlbiacKalton2006`). A separable
 space finitely representable in $\ell^p$ is isometric to a subspace of $L^p$
-(Theorem 11.1.8 of {cite}`AlbiacKalton2006`). The notion is due to James as
-attributed in (Section 11.1 of {cite}`AlbiacKalton2006`).
+(Theorem 11.1.8 of {cite}`AlbiacKalton2006`).
 :::
 
 :::{prf:definition} Superreflexive space

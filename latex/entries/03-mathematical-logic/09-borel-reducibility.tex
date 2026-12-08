@@ -49,7 +49,7 @@ equivalent \cite[Proposition~5.1.12]{Gao2009}.
 \end{proposition}
 
 \begin{definition}[Smooth equivalence relations]\label{def:smooth}
-\uses{def:identity-relation}
+\uses{def:identity-relation, thm:isomorphism-theorem}
 An equivalence relation $E$ on a standard Borel space is \emph{smooth}, or
 \emph{concretely classifiable}, if $E\leq_B\mathrm{id}(2^{\mathbb{N}})$
 \cite[Definition~5.4.1]{Gao2009}. By Theorem~\ref{thm:isomorphism-theorem}
@@ -133,9 +133,14 @@ $\mu(A)>1-\varepsilon$. Hence $\mu(A)=1$.
 \uses{def:ergodic, thm:baire-category}
 An equivalence relation $E$ on a Polish space is \emph{generically ergodic} if
 every $E$-invariant Borel set is meagre or comeagre
-\cite[Definition~6.1.8]{Gao2009}. If $E$ is generically ergodic and has no
-comeagre class, then $E$ is not smooth \cite[Proposition~6.1.10]{Gao2009}.
+\cite[Definition~6.1.8]{Gao2009}.
 \end{definition}
+
+\begin{proposition}[Generically ergodic relations are not smooth]\label{prop:generically-ergodic-not-smooth}
+\uses{def:generically-ergodic, def:smooth}
+If an equivalence relation $E$ on a Polish space is generically ergodic and
+has no comeagre class, then $E$ is not smooth \cite[Proposition~6.1.10]{Gao2009}.
+\end{proposition}
 
 \begin{theorem}\label{thm:universal-orbit-er}
 \uses{def:borel-reduction, def:orbits, thm:universal-g-space, thm:uspenskij-urysohn, thm:mackey-hjorth}

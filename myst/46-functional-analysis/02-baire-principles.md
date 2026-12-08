@@ -153,7 +153,7 @@ P=\operatorname{ran}(I-P)$ is closed, $x=Px+(I-P)x$, and $Y\cap\ker P=\{0\}$
    canonical embedding is complemented
    (Example 2.7.2 of {cite}`Davidson2025`).
 1. $c_0$ is not complemented in $\ell^\infty$
-   ({prf:ref}`thm-phillips-sobczyk`).
+   (see also {prf:ref}`thm-phillips-sobczyk`).
 
 By a theorem of Lindenstrauss and Tzafriri, a Banach space in which every
 closed subspace is complemented is isomorphic to a Hilbert space

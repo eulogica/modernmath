@@ -106,8 +106,8 @@ satisfies $m(G)=1$; then $m(U)>0$ for every non-empty open set $U$
 (Definition 12.2.12 and Remark 12.2.13 of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
 Außenhofer, Dikranjan and Giordano Bruno refer to Hewitt and Ross for the
 proof in the general case, and prove the abelian case
-({prf:ref}`thm-haar-integral-abelian`). For locally compact Polish groups
-the Haar measure is described in {prf:ref}`thm-haar`.
+(see also {prf:ref}`thm-haar-integral-abelian`). For the Haar measure of
+locally compact Polish groups, see also {prf:ref}`thm-haar`.
 :::
 
 :::{prf:theorem}

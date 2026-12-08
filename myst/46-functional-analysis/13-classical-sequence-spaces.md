@@ -17,6 +17,9 @@ vector basis and spans the range of a contractive projection. Consequently,
 every infinite-dimensional closed subspace of $X$ contains a closed subspace
 isomorphic to $X$ and complemented in $X$
 (Lemma 2.1.1 and Propositions 2.1.3 and 2.2.1 of {cite}`AlbiacKalton2006`).
+Pełczyński proves these two statements for $\ell^p$, $1\leq p<\infty$, and
+notes that the proofs for $c_0$ are analogous (Section 2, Lemmas 1
+and 2 of {cite}`Pelczynski1960`).
 Every infinite-dimensional closed subspace of $c_0$ or $\ell^1$ is non-reflexive
 (Proposition 2.2.2 of {cite}`AlbiacKalton2006`).
 :::
@@ -47,6 +50,11 @@ Let $X$ and $Y$ be Banach spaces, each isomorphic to a complemented subspace of
 the other. If $X\cong X\oplus X$ and $Y\cong Y\oplus Y$, or if $X$ is isomorphic
 to the $c_0$-sum or to the $\ell^p$-sum of countably many copies of itself for
 some $1\leq p<\infty$, then $X\cong Y$ (Theorem 2.2.3 of {cite}`AlbiacKalton2006`).
+Pełczyński introduced the method for $X$ one of the spaces $c_0$, $\ell^p$
+($1\leq p<\infty$) and $\ell^\infty$, each of which is isomorphic to the sum of
+countably many copies of itself in its own norm: a complemented subspace $Y$ of
+such an $X$ that has a complemented subspace isomorphic to $X$ is isomorphic to
+$X$ (Propositions 3 and 4 of {cite}`Pelczynski1960`).
 :::
 
 :::{prf:proof}
@@ -62,8 +70,8 @@ $Y\cong X\oplus X\oplus F\cong X\oplus Y$, so $X\cong Y$
 
 The spaces $c_0$ and $\ell^p$, $1\leq p<\infty$, are prime: every
 infinite-dimensional complemented subspace of one of them is isomorphic to the
-whole space (Theorem 2.2.4 of {cite}`AlbiacKalton2006`); these results are due to
-Pełczyński as attributed in (Section 2.2 of {cite}`AlbiacKalton2006`). The space
+whole space (Theorem 2.2.4 of {cite}`AlbiacKalton2006`), a theorem of
+Pełczyński (Theorem 1 of {cite}`Pelczynski1960`). The space
 $\ell^\infty$ is also prime (Theorem 5.6.5 of {cite}`AlbiacKalton2006`), a theorem
 of Lindenstrauss as attributed in (Section 2.2 of {cite}`AlbiacKalton2006`).
 :::

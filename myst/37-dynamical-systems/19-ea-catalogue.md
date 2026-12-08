@@ -23,8 +23,8 @@ every topological group embeds into an extremely amenable group.
    space with a non-atomic measure, with the weak topology, is extremely
    amenable.
 2. The isometry groups of the spaces $L^p(0,1)$, $1\leq p<\infty$, are
-   extremely amenable. This extends the case $p=2$ of
-   {prf:ref}`thm-gromov-milman`.
+   extremely amenable. For $p=2$, compare
+   {prf:ref}`thm-gromov-milman`, which this extends.
 3. A measure class preserving equivalence relation $R$ on a standard Borel
    space is amenable if and only if its full group $[R]$, with the uniform
    topology, is extremely amenable.

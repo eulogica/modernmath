@@ -22,6 +22,7 @@ tooltips carry Unicode (site_map.untex).
 Usage: python3 msc/tools/pages.py SITE    (the folder the workflow publishes)
 """
 
+import csv
 import html
 import json
 import re
@@ -37,6 +38,7 @@ import site_map  # noqa: E402
 
 SITE_URL = "https://modernmath.com"
 BASE = "/msc/"
+ZENODO_CATALOGUE = "https://modern-math.logicorgi.chatgpt.site/r/"
 TYPE_CLASS = {"see also": "t-also", "see mainly": "t-mainly", "for ... see": "t-for"}
 TYPE_LABEL = {"see also": "see also", "see mainly": "see mainly", "for ... see": "for … see"}
 KIND = {0: "Root", 1: "Area", 2: "Sub-area", 3: "Subject", 4: "Entry"}
@@ -242,7 +244,20 @@ def neighbourhood(t, code):
             f'{heads}{"".join(parts)}</svg>')
 
 
-def page(t, code):
+def read_catalogue_records(t):
+    """Read the manually matched catalogue records for MSC2020 subjects."""
+    records = {}
+    source = HERE.parent / "zenodo-catalogue.tsv"
+    with source.open(encoding="utf-8", newline="") as file:
+        for row in csv.DictReader(file, delimiter="\t"):
+            code, record, title = row["subject"], row["record"], row["title"]
+            if code not in t.node or t.node[code]["rank"] != 3 or not record.isdecimal() or not title:
+                raise ValueError(f"{source.name}: invalid catalogue row {row}")
+            records.setdefault(code, []).append((record, title))
+    return records
+
+
+def page(t, code, catalogue_records=()):
     n = t.node[code]
     form = code in t.forms
     rank = n["rank"]
@@ -296,6 +311,12 @@ def page(t, code):
             blocks.append(f'<section class="kids"><h2>Entries of ModernMath ({len(kids)})</h2>'
                           f'<p class="sub">Each entry is placed under the subject of its primary MSC2020 code.</p>'
                           f'{body}</section>')
+    if catalogue_records:
+        items = "".join(
+            f'<li><a href="{ZENODO_CATALOGUE}{record}"><span class="ttl">{esc(title)}</span></a></li>'
+            for record, title in catalogue_records
+        )
+        blocks.append(f'<section><h2>Related papers in the Zenodo catalogue</h2><ul class="list">{items}</ul></section>')
     out = t.msc_out(code)
     inc = t.msc_in(code)
     xr = '<section class="xref"><h2>Cross-references</h2>'
@@ -318,9 +339,10 @@ def page(t, code):
 <meta name="description" content="{esc(f'{code} {title_plain}: its place in the tree of ModernMath (MSC2020), its children and its cross-references.')}">
 <link rel="icon" href="/favicon.ico">
 <link rel="stylesheet" href="{BASE}msc.css">
+<script src="/search/search.js" defer></script>
 {MATHJAX}
 </head><body>
-<header class="top"><a class="home" href="/">ModernMath</a><nav aria-label="ModernMath"><a href="{BASE}">Tree and cross-reference graph</a><a href="/latex/">LaTeX version</a><a href="/proof-tree/">Proof tree</a><a href="/atlas/">Atlas</a></nav></header>
+<header class="top"><a class="home" href="/">ModernMath</a><nav aria-label="ModernMath"><a href="{BASE}">Tree and cross-reference graph</a><a href="/latex/">LaTeX version</a><a href="/proof-tree/">Proof tree</a><a href="/atlas/">Atlas</a></nav><form class="mm-search" action="/search/" role="search"><input type="search" name="q" placeholder="Search ModernMath (/)" aria-label="Search ModernMath"></form></header>
 <main>
 <nav class="crumbs" aria-label="Path from the root">{crumbs}<span>{esc(code)}</span></nav>
 <h1><span class="code">{esc(code)}</span> {tex(t.title(code))}</h1>
@@ -458,6 +480,7 @@ def main(argv):
         shutil.rmtree(out)
     (out / "data").mkdir(parents=True)
     t = Tree()
+    catalogue_records = read_catalogue_records(t)
     msc.write(out / "data", t.nodes, t.forms_list, t.tree, t.crossref)
     (out / "data" / "msc.json").write_text(json.dumps(compact(t), ensure_ascii=False, separators=(",", ":")))
     shutil.copy(HERE / "msc.css", out / "msc.css")
@@ -468,7 +491,7 @@ def main(argv):
         if code == msc.ROOT or code in t.entries:  # the home page, and the entries' own pages
             continue
         (out / code).mkdir()
-        (out / code / "index.html").write_text(page(t, code))
+        (out / code / "index.html").write_text(page(t, code, catalogue_records.get(code, ())))
         count += 1
     print(f"Wrote the pages of the tree of ModernMath: {count} classes of MSC2020 at /msc/<code>/, "
           f"the interactive tree and cross-reference graph at /msc/, and the data at /msc/data/")

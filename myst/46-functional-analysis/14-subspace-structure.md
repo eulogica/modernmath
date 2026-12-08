@@ -38,15 +38,22 @@ sequence in the space, a theorem of Odell and Rosenthal as attributed in
 There is a reflexive Banach space $T$ with an unconditional basis that contains
 no subspace isomorphic to $c_0$ or to any $\ell^p$, $1\leq p<\infty$
 (Theorem 10.3.2 of {cite}`AlbiacKalton2006`; introduction of {cite}`FigielJohnson1974`).
-Tsirelson constructed the first such space; the space $T$ usually called
-Tsirelson's space is its dual, as constructed by Figiel and Johnson
+Tsirelson constructed the first such space, a reflexive space in which the unit
+vectors form an unconditional basis and every infinite-dimensional subspace is
+finitely universal: for some $C$, every finite-dimensional normed space is
+isomorphic to a subspace of it by an operator $T$ with $\|T\|\|T^{-1}\|\leq C$.
+Since a uniformly convex space is not finitely universal, no
+infinite-dimensional subspace of Tsirelson's example is isomorphic to a
+uniformly convex space (introduction, Definition 1, Lemmas 1 and 4 and
+Theorem of {cite}`Tsirelson1974`). The space $T$ usually called Tsirelson's space is the
+dual of this example, as constructed by Figiel and Johnson
 (introduction of {cite}`FigielJohnson1974`; Section 10.3 of {cite}`AlbiacKalton2006`).
 Figiel and Johnson also construct a uniformly convex space with unconditional
 basis containing no $\ell^p$ (abstract of {cite}`FigielJohnson1974`).
 :::
 
 Tsirelson's example answers the question whether every Banach space contains
-a copy of $c_0$ or of some $\ell^p$; Albiac and Kalton motivate it by the
+a copy of $c_0$ or of some $\ell^p$ (introduction of {cite}`Tsirelson1974`); Albiac and Kalton motivate it by the
 observation that every space met earlier in their book contains one of these
 spaces (Section 10.3 of {cite}`AlbiacKalton2006`), as every subspace of $\ell^p$
 contains $\ell^p$ ({prf:ref}`prop-sequence-space-subspaces`). By James's $\ell^1$
@@ -83,7 +90,7 @@ isomorphic to its hyperplanes, which answers Banach's hyperplane problem in the
 negative (abstract and Theorem of {cite}`Gowers1994`). Gowers recalls that the
 companion question, whether every infinite-dimensional space is isomorphic to its
 square, had been answered in the negative by James's space
-({prf:ref}`ex-james-space`) (introduction of {cite}`Gowers1994`).
+(see also {prf:ref}`ex-james-space`) (introduction of {cite}`Gowers1994`).
 :::
 
 :::{prf:theorem} Gowers's dichotomy

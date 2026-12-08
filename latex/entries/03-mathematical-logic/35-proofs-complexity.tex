@@ -1,10 +1,21 @@
 \section{Proofs: the complexity of Solecki subgroups and of Polish subgroups}\label{sec:proofs-complexity}
 
 This section continues Section~\ref{sec:proofs-polish-subgroups}. It
-reproduces Sections~5 and~6 of the manuscript \cite{LupiniPolishSubgroups2026}, in
-its version of 24 November 2026, with the conventions described there.
+reproduces Sections~5 and~6 of the paper \cite{LupiniPolishSubgroupsArXiv2026},
+in its second arXiv version, with the conventions described there.
 
 \subsection{Complexity of Solecki subgroups}\label{sec:cc-complexity-solecki}
+
+This section bounds the Borel complexity of the Solecki subgroups and
+compares Borel classes computed in a Solecki subgroup with those
+computed in the ambient group. Its main result,
+Theorem~\ref{thm:cc-characterize-solecki}, characterises
+$s_\alpha^H(G)$ as the smallest $\boldsymbol\Pi^0_{1+\alpha+1}$
+subgroup of $G$ containing $H$. Together with the relativisation
+results of Lemma~\ref{lem:cc-relativize} and
+Corollary~\ref{cor:cc-relativize}, it reduces the classification
+of Section~\ref{sec:cc-complexity-polishable} to a question about
+the last two Solecki stages.
 
 Suppose that $G$ is a Polish group, and $H$ is a Polish subgroup of $G$.
 For a complexity class $\Gamma $, we define $\Gamma (G)|_{H}$ to be the
@@ -22,11 +33,14 @@ the subgroup relativisation or canonical approximation statements.
 \begin{lemma}\label{lem:cc-unrelativize}
 Suppose that $G$ is a Polish group, $H$ is a
 Polish subgroup of $G$, and $\alpha ,\beta <\omega _{1}$ are ordinals.
-Then\begin{equation*}
+Then
+\begin{equation*}
 \boldsymbol{\Sigma }_{1+\beta }^{0}\left( s_{\alpha }^{H}(G)\right)
 \subseteq \boldsymbol{\Sigma }_{1+\alpha +\beta }^{0}(G)|_{s_{\alpha
 }^{H}(G)}
-\end{equation*}and\begin{equation*}
+\end{equation*}
+and
+\begin{equation*}
 \boldsymbol{\Pi }_{1+\beta }^{0}\left( s_{\alpha }^{H}(G)\right) \subseteq 
 \boldsymbol{\Pi }_{1+\alpha +\beta }^{0}(G)|_{s_{\alpha }^{H}(G)}\text{.}
 \end{equation*}
@@ -77,7 +91,9 @@ conclusions prove all the asserted bounds beyond $\rho$.
 \begin{corollary}\label{cor:cc-relativize}
 Suppose that $G\ $is a Polish group, $H$ is a
 Polish subgroup of $G$, and $\alpha ,\beta <\omega _{1}$. Let $L$ be a
-Borel subgroup of $G$ containing $H$. If $L\in \boldsymbol{\Sigma }_{1+\alpha +\beta }^{0}(G)$, then $L\cap s_{\alpha }^{H}(G)\in \boldsymbol{\Sigma }_{1+\beta }^{0}\left( s_{\alpha }^{H}(G)\right) $. If $L\in 
+Borel subgroup of $G$ containing $H$. If $L\in \boldsymbol{\Sigma }
+_{1+\alpha +\beta }^{0}(G)$, then $L\cap s_{\alpha }^{H}(G)\in \boldsymbol{
+\Sigma }_{1+\beta }^{0}\left( s_{\alpha }^{H}(G)\right) $. If $L\in 
 \boldsymbol{\Pi }_{1+\alpha +\beta }^{0}(G)$, then $L\cap s_{\alpha
 }^{H}(G)\in \boldsymbol{\Pi }_{1+\beta }^{0}\left( s_{\alpha }^{H}(G)\right) 
 $. If $L\in D(\boldsymbol{\Pi }_{1+\alpha +\beta }^{0})\left( G\right) $,
@@ -93,11 +109,13 @@ s_{\alpha }^{H}(G)=A^{\Delta H}\cap B^{\ast H}\cap s_{\alpha }^{H}(G)$ where
 $A^{\Delta H}\cap s_{\alpha }^{H}(G)\in \boldsymbol{\Sigma }_{1+\beta
 }^{0}\left( s_{\alpha }^{H}(G)\right) $ and $B^{\ast H}\cap s_{\alpha
 }^{H}(G)\in \boldsymbol{\Pi }_{1+\beta }^{0}\left( s_{\alpha }^{H}(G)\right) 
-$ by Lemma \ref{lem:cc-relativize}. Hence, $L\cap s_{\alpha }^{H}(G)\in D(\boldsymbol{\Pi }_{1+\beta }^{0})\left( s_{\alpha }^{H}(G)\right) $.
+$ by Lemma \ref{lem:cc-relativize}. Hence, $L\cap s_{\alpha }^{H}(G)\in D(
+\boldsymbol{\Pi }_{1+\beta }^{0})\left( s_{\alpha }^{H}(G)\right) $.
 \end{proof}
 
 Recall that, by Proposition \ref{prop:cc-fs-reduce}, if $\alpha $ is
-either zero or a countable limit ordinal, and $H$ is a $\boldsymbol{\Pi }_{1+\alpha +1}^{0}$ Polish subgroup of a Polish group, then $H$ is $\boldsymbol{\Pi }_{1+\alpha }^{0}$.
+either zero or a countable limit ordinal, and $H$ is a $\boldsymbol{\Pi }
+_{1+\alpha +1}^{0}$ Polish subgroup of a Polish group, then $H$ is $\boldsymbol{\Pi }_{1+\alpha }^{0}$.
 
 \begin{theorem}\label{thm:cc-characterize-solecki}
 Suppose that $G$ is a Polish group, $H$
@@ -155,37 +173,50 @@ then $L\in \boldsymbol{\Pi }_{1+\alpha +2}^{0}(G)$.
 D(\boldsymbol{\Pi }_{1+\alpha +1}^{0})(G)$.
 
 \item If $L\in \boldsymbol{\Sigma }_{2}^{0}\left( s_{\alpha }^{H}(G)\right) $
-and $\alpha $ is either zero or limit, then $L\in \boldsymbol{\Sigma }_{1+\alpha +1}^{0}(G)$.
+and $\alpha $ is either zero or limit, then $L\in \boldsymbol{\Sigma }
+_{1+\alpha +1}^{0}(G)$.
 \end{enumerate}
 \end{lemma}
 
 \begin{proof}
 \uses{lem:cc-unrelativize, thm:cc-characterize-solecki, prop:cc-fs-reduce}
-By Lemma \ref{lem:cc-unrelativize} we have that\begin{equation*}
+By Lemma \ref{lem:cc-unrelativize} we have that
+\begin{equation*}
 \boldsymbol{\Pi }_{3}^{0}\left( s_{\alpha }^{H}(G)\right) \subseteq 
 \boldsymbol{\Pi }_{1+\alpha +2}^{0}(G)|_{s_{\alpha }^{H}(G)}
-\end{equation*}and\begin{equation*}
+\end{equation*}
+and
+\begin{equation*}
 D(\boldsymbol{\Pi }_{2}^{0})\left( s_{\alpha }^{H}(G)\right) \subseteq
-D\left( \boldsymbol{\Pi }_{1+\alpha +1}^{0}\right) (G)|_{s_{\alpha }^{H}(G)}\text{.}
-\end{equation*}Furthermore, $s_{\alpha }^{H}(G)\in \boldsymbol{\Pi }_{1+\alpha +1}^{0}(G)$
-by Theorem \ref{thm:cc-characterize-solecki}. Therefore, we have that\begin{equation*}
+D\left( \boldsymbol{\Pi }_{1+\alpha +1}^{0}\right) (G)|_{s_{\alpha }^{H}(G)}
+\text{.}
+\end{equation*}
+Furthermore, $s_{\alpha }^{H}(G)\in \boldsymbol{\Pi }_{1+\alpha +1}^{0}(G)$
+by Theorem \ref{thm:cc-characterize-solecki}. Therefore, we have that
+\begin{equation*}
 \boldsymbol{\Pi }_{3}^{0}\left( s_{\alpha }^{H}(G)\right) \subseteq 
 \boldsymbol{\Pi }_{1+\alpha +2}^{0}(G)|_{s_{\alpha }^{H}(G)}\subseteq 
 \boldsymbol{\Pi }_{1+\alpha +2}^{0}(G)
-\end{equation*}and\begin{equation*}
+\end{equation*}
+and
+\begin{equation*}
 D(\boldsymbol{\Pi }_{2}^{0})\left( s_{\alpha }^{H}(G)\right) \subseteq
 D\left( \boldsymbol{\Pi }_{1+\alpha +1}^{0}\right) (G)|_{s_{\alpha
-}^{H}(G)}\subseteq D\left( \boldsymbol{\Pi }_{1+\alpha +1}^{0}\right) (G)\text{.}
-\end{equation*}This concludes the proof of (1) and (2).
+}^{H}(G)}\subseteq D\left( \boldsymbol{\Pi }_{1+\alpha +1}^{0}\right) (G)
+\text{.}
+\end{equation*}
+This concludes the proof of (1) and (2).
 
 When $\alpha $ is either zero or limit, we have by Theorem \ref{thm:cc-characterize-solecki} and Proposition \ref{prop:cc-fs-reduce}
 that $s_{\alpha }^{H}(G)\in \boldsymbol{\Pi }_{1+\alpha }^{0}(G)\subseteq 
 \boldsymbol{\Sigma }_{1+\alpha +1}^{0}(G)$. Therefore, in this case we have
-that\begin{equation*}
+that
+\begin{equation*}
 \boldsymbol{\Sigma }_{2}^{0}\left( s_{\alpha }^{H}(G)\right) \subseteq 
 \boldsymbol{\Sigma }_{1+\alpha +1}^{0}(G)|_{s_{\alpha }^{H}(G)}\subseteq 
 \boldsymbol{\Sigma }_{1+\alpha +1}^{0}(G)\text{.}
-\end{equation*}This concludes the proof of (3).
+\end{equation*}
+This concludes the proof of (3).
 \end{proof}
 
 \begin{lemma}\label{lem:cc-product}
@@ -209,7 +240,7 @@ in each Borel class. Here are the relevant category bounds.
 For $B\subseteq\omega^\omega$ and open $U$, let $B^{\Delta U}$
 be the set of $x$ for which $B\cap U\cap\pi^{-1}(x)$ is
 nonmeager in $U\cap\pi^{-1}(x)$, and define $B^{*U}$ by
-comeagerness. Empty fibers give false and true, respectively.
+comeagerness. Empty fibres give false and true, respectively.
 For open $B$, $B^{\Delta U}=\pi(B\cap U)$ is open.
 Complements exchange the two transforms. If $B=\bigcup_n B_n$,
 with each $B_n$ in a lower multiplicative class, then
@@ -217,7 +248,7 @@ with each $B_n$ in a lower multiplicative class, then
  B^{\Delta U}=\bigcup_{n,V\subseteq U}
      \bigl(\pi(V)\cap B_n^{*V}\bigr),
 \]
-where $V$ runs through a countable open basis. Each fiber is closed
+where $V$ runs through a countable open basis. Each fibre is closed
 in $\omega^\omega$ and hence Polish, so the category argument
 applies. Intersecting an open set with a closed set is
 $\boldsymbol\Sigma^0_2$; intersecting an open set with a
@@ -256,7 +287,8 @@ Suppose that, for every $k\in \omega $, $G_{k}$ is a
 Polish group, $H_{k}$ is a Polish subgroup of $G_{k}$, and $0<\alpha
 <\omega _{1}$. Define $G=\prod_{k\in \omega }G_{k}$ and $H=\prod_{k\in
 \omega }H_{k}$. If $H_{k}$ has Solecki rank $\alpha $ in $G_{k}$ for every $k\in \omega $, then $\boldsymbol{\Pi }_{1+\alpha +1}^{0}$ is the complexity
-class of $H$ in $G$ if $\alpha $ is a successor ordinal, and $\boldsymbol{\Pi }_{1+\alpha }^{0}$ is the complexity class of $H$ in $G$ if $\alpha $ is
+class of $H$ in $G$ if $\alpha $ is a successor ordinal, and $\boldsymbol{
+\Pi }_{1+\alpha }^{0}$ is the complexity class of $H$ in $G$ if $\alpha $ is
 a nonzero limit ordinal.
 \end{lemma}
 
@@ -273,17 +305,23 @@ in $G$.
 If all factors have rank zero, the product is closed. It is nonopen
 exactly when some factor is nonopen or infinitely many factors are
 proper. In that case its complexity class is $\boldsymbol\Pi^0_1$;
-otherwise it is clopen. This qualification is needed for the
-rank-zero clause of \cite[Lemma~5.7]{LupiniJEMS2026}.
+otherwise it is clopen.
 \end{remark}
 
 \subsection{Complexity of Polish subgroups}\label{sec:cc-complexity-polishable}
 The canonical approximation reduces the classification to a local
-question at the last successor step. We first prove the local
-$D(\boldsymbol\Pi^0_2)$ criterion and the valid
-$\boldsymbol\Delta^0_3$ reduction. The distinction between
-$\boldsymbol\Sigma^0_3$ and $\boldsymbol\Delta^0_3$ is needed in
-the subsequent global argument.
+question at the last successor step. We first characterise, by
+countable translates, when a Polish subgroup is $D(\boldsymbol\Pi^0_2)$
+(Proposition~\ref{prop:cc-local}), and show that a Polish subgroup that
+is both $\boldsymbol\Sigma^0_3$ and $\boldsymbol\Pi^0_3$ is
+$D(\boldsymbol\Pi^0_2)$ (Proposition~\ref{prop:cc-pi3-local}). The
+distinction between $\boldsymbol\Sigma^0_3$ and
+$\boldsymbol\Delta^0_3$ matters: a $\boldsymbol\Sigma^0_3$ Polish
+subgroup need not be $\boldsymbol\Pi^0_3$. After a collapse for
+non-Archimedean subgroups (Proposition~\ref{prop:cc-hkl2}), the
+classification theorem (Theorem~\ref{thm:cc-complexity}) reads off
+the complexity class from the position of $H$ in the last two Solecki
+stages.
 
 \subsubsection{A local characterisation by countable translates}
 
@@ -294,7 +332,7 @@ are endowed with the subspace topologies inherited from $G$.
 
 \begin{proposition}\label{prop:cc-local}
 Let $H$ be a Polish subgroup of a Polish group $G$. Fix a countable
-identity neighbourhood basis $(V_n)_{n\in\mathbb{N}}$ in $H$ and a countable
+identity neighbourhood basis $(V_n)_{n\in\mathbb N}$ in $H$ and a countable
 set $D$ dense in $H$. Set
 \[
  K_n=\overline{V_n}^{\,G},\qquad
@@ -307,8 +345,6 @@ equivalent:
 \item for some $n$, $H\cap K_n$ is $G_\delta$ in $K_n$;
 \item for some $n$, $H$ is $G_\delta$ in $P_n$.
 \end{enumerate}
-Neither normality nor a $\boldsymbol{\Pi}^0_3$ hypothesis on $H$ is required.
-The neighbourhoods $V_n$ need not be open.
 \end{proposition}
 
 \begin{proof}
@@ -350,6 +386,53 @@ This proves (3). Finally, (3) implies (1) since $P_n$ is $\boldsymbol{\Sigma}^0_
 For a $\boldsymbol{\Pi}^0_3$ Polish subgroup, a regular neighbourhood
 basis converts an additive bound into a local $G_\delta$ condition.
 This gives the ambiguous-class implication used in the classification.
+The additive bound enters through the following regularisation.
+
+\begin{lemma}\label{lem:cc-sigma3-gdelta}
+Let $H$ be a Polish subgroup of a Polish group $G$ such that
+$H\in\boldsymbol\Sigma^0_3(G)$. Then there is a $G_\delta$ subset $A$
+of $G$ such that $A\subseteq H$ and $A$ contains an identity
+neighbourhood of $H$.
+\end{lemma}
+
+\begin{proof}
+Write $H=\bigcup_jB_j$, with each $B_j$ a $G_\delta$ subset of $G$, and
+fix a countable basis $\mathcal U$ of nonempty open subsets of $H$.
+For $j\in\mathbb N$ and $U\in\mathcal U$ put
+\[
+ A_{j,U}=\{x\in G:\{h\in U:xh^{-1}\in B_j\}
+                  \text{ is comeager in }U\}.
+\]
+These are the Vaught transforms $B_j^{\ast U}$ for the action
+$h\cdot x=xh^{-1}$ of $H$ on $G$. If $x\in A_{j,U}$, then
+$xh^{-1}\in B_j\subseteq H$ for some $h\in U$, so $x\in H$.
+Conversely, if $x\in H$, the Borel sets
+$\{h\in H:xh^{-1}\in B_j\}$, $j\in\mathbb N$, cover $H$; one of them is
+nonmeager in $H$, and hence comeager in some $U\in\mathcal U$.
+Therefore $H=\bigcup_{j,U}A_{j,U}$.
+
+Each $A_{j,U}$ is $G_\delta$ in $G$. Indeed, write
+$B_j=\bigcap_rO_{j,r}$ with $O_{j,r}$ open in $G$. Since the inclusion
+of $H$ into $G$ is continuous, the sets
+$\{h\in U:xh^{-1}\in O_{j,r}\}$ are open in $U$, and their
+intersection over $r$ is comeager in $U$ exactly when each of them is
+dense in $U$. Thus $x\in A_{j,U}$ if and only if, for every $r$ and
+every $W\in\mathcal U$ with $W\subseteq U$, there is $h\in W$ with
+$xh^{-1}\in O_{j,r}$; each of these conditions defines the open set
+$\bigcup_{h\in W}O_{j,r}h$.
+
+Each $A_{j,U}$ is also closed in $H$. For $x\in H$, the map
+$h\mapsto xh^{-1}$ is a homeomorphism of $H$ onto itself, and $B_j$ is
+$G_\delta$ in $H$. Hence $x\in A_{j,U}$ if and only if $B_j$ is
+comeager in the open subset $xU^{-1}$ of $H$, that is, if and only if
+$xU^{-1}\subseteq\overline{B_j}^{\,H}$. This condition defines a
+closed subset of $H$.
+
+By the Baire category theorem in $H$, some $A_{j,U}$ has nonempty
+interior in $H$. If $y$ belongs to this interior, then
+$A=y^{-1}A_{j,U}$ is a $G_\delta$ subset of $G$ contained in $H$ that
+contains an identity neighbourhood of $H$.
+\end{proof}
 
 \begin{proposition}\label{prop:cc-pi3-local}
 Let $H\in\boldsymbol{\Pi}^0_3(G)$ be a Polish subgroup. There is a countable
@@ -367,26 +450,27 @@ In particular, if a Polish subgroup $H$ of a Polish group $G$
 is both $\boldsymbol{\Sigma}^0_3$ and $\boldsymbol{\Pi}^0_3$ in $G$, then
 $H\in D(\boldsymbol{\Pi}^0_2)(G)$: there exist a $\boldsymbol{\Sigma}^0_2$
 subset $A$ of $G$ and a $\boldsymbol{\Pi}^0_2$ subset $B$ of $G$ such
-that $H=A\cap B$. The additional multiplicative hypothesis is essential; see Corollary~\ref{cor:cc-additive-counterexample}.
+that $H=A\cap B$.
 \end{proposition}
 
-For operator ranges between separable Fr\'echet spaces, the
-$\boldsymbol\Delta^0_3$ implication is already
-\cite[Theorem~1.3, $\alpha=1$]{BDP2000}. The present proposition
-applies without a linear structure. Its regular neighbourhood basis
-also follows from \cite[Lemma~4.5 and the proof of Proposition~4.6]{Tsankov2006}.
+The multiplicative hypothesis cannot be omitted: a
+$\boldsymbol\Sigma^0_3$ Polish subgroup need not be
+$D(\boldsymbol\Pi^0_2)$ (Corollary~\ref{cor:cc-additive-counterexample}).
+For ranges of injective operators between separable Fr\'echet spaces,
+the $\boldsymbol\Delta^0_3$ implication is the case $\alpha=1$ of
+\cite[Theorem~1.3]{BDP2000}. The present proposition applies without a
+linear structure. Its regular neighbourhood basis also follows from
+\cite[Lemma~4.5 and the proof of Proposition~4.6]{Tsankov2006}.
 
 \begin{proof}
-\uses{thm:cc-characterize-solecki, lem:cc-non-archimedean-solecki, prop:cc-local}
+\uses{thm:cc-characterize-solecki, prop:cc-local, lem:cc-sigma3-gdelta}
 Since $H$ is a Polish $\boldsymbol{\Pi}^0_3$ subgroup,
 Theorem~\ref{thm:cc-characterize-solecki} gives $H=s_1^H(G)$. Solecki's description of the first
 Solecki subgroup, recalled in Section~\ref{sec:cc-solecki} for an arbitrary
 Polish subgroup, then shows that, for a basis $(W_n)$ of open
 identity neighbourhoods in $H$, the sets
 $V_n=\overline{W_n}^{\,G}\cap H$ form an identity neighbourhood basis
-in $H$. We use the general form of that description;
-Lemma~\ref{lem:cc-non-archimedean-solecki} is its non-Archimedean refinement, in which $W$
-ranges over open subgroups. Since
+in $H$. Since
 $W_n\subseteq V_n\subseteq\overline{W_n}^{\,G}$, their closures in $G$
 agree, proving \eqref{eq:cc-regular-neighborhood}.
 
@@ -396,103 +480,15 @@ relative $G_\delta$ subset of the
 closed set $\overline{V_n}^{\,G}$ is $G_\delta$ in $G$.
 The implication (2)$\Longrightarrow$(1) is immediate.
 
-For completeness, we give the regularisation needed for the converse.
-Suppose (1) holds and write $H=\bigcup_jB_j$, with each $B_j$
-a $G_\delta$ subset of $G$. For every nonempty member $U$ of a
-countable open basis of $H$, put
-\[
- A_{j,U}=\{x\in G:\{h\in U:xh^{-1}\in B_j\}
-                  \text{ is comeager in }U\}.
-\]
-These are the Vaught transforms $B_j^{\ast U}$ for the action
-$h\cdot x=xh^{-1}$.
-They are contained in $H$, and $H=\bigcup_{j,U}A_{j,U}$:
-for $x\in H$, the sets $B_j^{-1}x$ cover the Baire space $H$,
-so one is comeager in some nonempty open subset of $H$.
-
-Each $A_{j,U}$ is $G_\delta$ in $G$. Indeed, writing
-$B_j=\bigcap_r O_{j,r}$ with $O_{j,r}$ open in $G$, its definition
-is equivalent to requiring, for every $r$ and every nonempty basic
-open $W\subseteq U$, some $h\in W$ with $xh^{-1}\in O_{j,r}$.
-Each such condition is open in $G$.
-Each $A_{j,U}$ is also closed in $H$: for $x\in H$,
-since $B_j$ is $G_\delta$ in $H$,
-\[
- x\in A_{j,U}\quad\Longleftrightarrow\quad
- xU^{-1}\subseteq\overline{B_j}^{\,H}.
-\]
-This is an intersection of closed conditions on $x\in H$.
-The section calculation uses only translations and inversion
-within the Polish group $H$.
-
-Baire category in $H$ now supplies a member $A_{j,U}$ with nonempty
-interior in $H$. Translate it by an element of $H$ to obtain a
-$G_\delta$ subset $A$ of $G$ contained in $H$ and containing an
-identity neighbourhood in $H$.
-Choose $n$ with $V_n\subseteq A$. Then
+Conversely, suppose that (1) holds. Lemma~\ref{lem:cc-sigma3-gdelta}
+supplies a $G_\delta$ subset $A$ of $G$ contained in $H$ and
+containing an identity neighbourhood of $H$. Choose $n$ with
+$V_n\subseteq A$. Then
 \[
  V_n=\overline{V_n}^{\,G}\cap H
      =\overline{V_n}^{\,G}\cap A\in\boldsymbol{\Pi}^0_2(G).
 \]
 This proves (3) and the claimed $\boldsymbol\Delta^0_3$ implication.
-\end{proof}
-
-\begin{lemma}\label{lem:cc-pi4}
-If $H$ is $\boldsymbol{\Pi }_{4}^{0}$ in $G$, then $H$ has
-a countable basis of neighbourhoods of the identity consisting of sets that
-are in $\boldsymbol{\Pi }_{2}^{0}\left( G\right) |_{H}$.
-\end{lemma}
-
-\begin{proof}
-\uses{thm:cc-characterize-solecki, lem:cc-unrelativize}
-Define $\tilde{H}=s_{1}^{H}\left( G\right) $. By Theorem \ref{thm:cc-characterize-solecki} we have that $H=s_{2}^{H}\left( G\right)
-=s_{1}^{H}(\tilde{H})$. Thus a neighbourhood basis of the identity in $H$
-consists of sets of the form $\overline{W}^{\tilde{H}}\cap H$ where $W$ is
-an open neighbourhood of the identity in $H$. We have that, by Lemma \ref{lem:cc-unrelativize},\begin{equation*}
-\overline{W}^{\tilde{H}}\in \boldsymbol{\Pi }_{1}^{0}\left(
-s_{1}^{H}(G)\right) \subseteq \boldsymbol{\Pi }_{2}^{0}\left( G\right)
-|_{s_{1}^{H}\left( G\right) }\text{.}
-\end{equation*}Therefore,\begin{equation*}
-\overline{W}^{\tilde{H}}\cap H\in \boldsymbol{\Pi }_{2}^{0}\left( G\right)
-|_{H}\text{.}
-\end{equation*}This concludes the proof.
-\end{proof}
-
-\begin{lemma}\label{lem:cc-sigma3}
-Suppose that $H$ is $\boldsymbol{\Sigma }_{3}^{0}$ in $G$, and define $\tilde{H}=s_{1}^{H}(G)$.\ Then we have that:
-
-\begin{enumerate}
-\item $H=s_{1}^{H}(\tilde{H})$;
-
-\item We can write $H$ as the union of an increasing sequence $\left(
-F_{k}\right) _{k\in \omega }$ such that $F_{k}$ is $\boldsymbol{\Pi }_{2}^{0} $ in $G$ and closed in $\tilde{H}$ for every $k\in \omega $;
-
-\item $H$ has a countable neighbourhood basis of the identity of the
-form $V^{\ast W}$ where $W,V$ are neighbourhoods of the identity in $H$, $W$
-is open in $H$ and $V\in \boldsymbol{\Pi }_{2}^{0}\left( G\right) $.
-\end{enumerate}
-\end{lemma}
-
-\begin{proof}
-\uses{thm:cc-characterize-solecki, lem:cc-relativize, lem:cc-pi4}
-(1): This is a consequence of Theorem \ref{thm:cc-characterize-solecki}.
-
-(2): We can write $H=\bigcup_{k\in \omega }F_{k}$ where $F_{k}$ is $\boldsymbol{\Pi }_{2}^{0}$ in $G$. Fix a countable basis $\left\{ V_{n}:n\in
-\omega \right\} $ for the topology of $H$. Then we have that $H=\bigcup_{n,k\in \omega }F_{k}^{\ast V_{n}}$ where, by Lemma \ref{lem:cc-relativize}, $F_{k}^{\ast V_{n}}$ is closed in $\tilde{H}$ and $\boldsymbol{\Pi }_{2}^{0}$ in $G$. Thus, without loss of generality we can
-assume that $F_{k}$ is closed in $\tilde{H}$ for every $k\in \omega $.
-
-(3): Let $\left( F_{k}\right) _{k\in \omega }$ be as in (2). By the Baire
-Category Theorem, we can assume without loss of generality that $F_{0}$ is a
-neighbourhood of the identity. Fix an open neighbourhood $V_{0}$ of the
-identity in $H$ contained in $F_{0}$. By Lemma \ref{lem:cc-pi4}, there exist
-symmetric neighbourhoods $U,V,W$ of the identity in $H$ such that $W$ is open
-in $H$ and $U,V\in \boldsymbol{\Pi }_{2}^{0}\left( G\right) |_{H}$ and such
-that $WU\subseteq V\subseteq V^{2}\subseteq V_{0}$. Since $U\subseteq
-V\subseteq V_{0}\subseteq F_{0}$ and $F_{0}\in \boldsymbol{\Pi }_{2}^{0}\left( G\right) $, we have that $U,V\in \boldsymbol{\Pi }_{2}^{0}\left( G\right) $. Furthermore, we have that $U\subseteq V^{\ast
-W}\subseteq V^{2}\subseteq V_{0}$. As this holds for every open neighbourhood
-of the identity in $H$ contained in $F_{0}$, this concludes the proof that $H $ has a countable basis of neighbourhoods of the identity consisting of
-sets of the form $V^{\ast W}$ where $V\in \boldsymbol{\Pi }_{2}^{0}\left(
-G\right) $ and $W$ is open in $H$.
 \end{proof}
 
 \begin{lemma}\label{lem:cc-limit-complexity}
@@ -518,45 +514,59 @@ $\mu_k+1<\lambda$.
 \end{proof}
 
 \begin{lemma}\label{lem:cc-delta-complexity2}
-If $H$ is $\boldsymbol{\Delta }_{1+\lambda
-+n+1}^{0}$ in $G$ for some $1\leq n<\omega $ and $\lambda <\omega _{1}$
-either zero or limit, then $H$ is $D(\boldsymbol{\Pi }_{1+\lambda +n}^{0})$
-in $G$.
+Let $H$ be a Polish subgroup of a Polish
+group $G$, let $\lambda<\omega_1$ be zero or a limit ordinal, and let
+$1\leq n<\omega$. If $H\in\boldsymbol\Delta^0_{1+\lambda+n+1}(G)$, then
+$H\in D(\boldsymbol\Pi^0_2)(s_{\lambda+n-1}^H(G))$, and consequently
+$H\in D(\boldsymbol\Pi^0_{1+\lambda+n})(G)$.
 \end{lemma}
 
+For ranges of injective operators between separable Fr\'echet spaces,
+Lemma~\ref{lem:cc-delta-complexity2} is contained in
+\cite[Theorem~1.3]{BDP2000}.
+
 \begin{proof}
-\uses{lem:cc-relativize, prop:cc-pi3-local, lem:cc-unrelativize-subgroup}
-Fix a countable open basis $\left\{ V_{j}:j\in \omega \right\} $ for $H$. We
-have that 
+\uses{thm:cc-characterize-solecki, lem:cc-relativize, prop:cc-pi3-local, lem:cc-unrelativize-subgroup}
+Fix a countable open basis $\left\{ V_{j}:j\in \omega \right\} $ for $H$.
+Since $H\in\boldsymbol\Pi^0_{1+\lambda+n+1}(G)$,
+Theorem~\ref{thm:cc-characterize-solecki} gives
 \begin{equation*}
 H=s_{\lambda +n}^{H}(G)=s_{1}^{H}\left( s_{\lambda +n-1}^{H}(G)\right) \in 
 \boldsymbol{\Pi }_{3}^{0}\left( s_{\lambda +n-1}^{H}(G)\right) \text{.}
-\end{equation*}Furthermore, we can write $H=\bigcup_{k\in \omega }F_{k}$ where $F_{k}$ is $\boldsymbol{\Pi }_{1+\lambda +n}^{0}$ in $G$ for every $k\in \omega $. Thus,
+\end{equation*}
+Furthermore, we can write $H=\bigcup_{k\in \omega }F_{k}$ where $F_{k}$ is $\boldsymbol{\Pi }_{1+\lambda +n}^{0}$ in $G$ for every $k\in \omega $. Thus,
 we have that $H=\bigcup_{k,\ell \in \omega }F_{k}^{\ast V_{\ell }}$, where $F_{k}^{\ast V_{\ell }}\in \boldsymbol{\Pi }_{2}^{0}\left( s_{\lambda
 +n-1}^{H}(G)\right) $ by Lemma \ref{lem:cc-relativize}. Thus, we have that $H\in \boldsymbol{\Sigma }_{3}^{0}\left( s_{\lambda +n-1}^{H}(G)\right) $.
-Hence, by Proposition~\ref{prop:cc-pi3-local} we have that $H\in D(\boldsymbol{\Pi }_{2}^{0})\left( s_{\lambda +n-1}^{H}(G)\right) $.
+Hence, by Proposition~\ref{prop:cc-pi3-local} we have that $H\in D(
+\boldsymbol{\Pi }_{2}^{0})\left( s_{\lambda +n-1}^{H}(G)\right) $.
 Furthermore, $D(\boldsymbol{\Pi }_{2}^{0})\left( s_{\lambda
 +n-1}^{H}(G)\right) $ is contained in $D(\boldsymbol{\Pi }_{1+\lambda
 +n}^{0})(G)$ by Lemma \ref{lem:cc-unrelativize-subgroup}, concluding the
 proof.
 \end{proof}
 
-\subsubsection{The non-Archimedean base case}\label{sec:cc-nonarch-base}
+\subsubsection{The non-Archimedean base case}
+\label{sec:cc-nonarch-base}
 The following collapse uses the non-Archimedean topology on $H$ itself.
 
 \begin{proposition}[Hjorth--Kechris--Louveau]\label{prop:cc-hkl2}
 \uses{def:cc-solecki-subgroups}
-Suppose that $G$ is a Polish group, and $H$ is a\emph{\ non-Archimedean} Polish subgroup of $G$. Suppose that $\lambda
-<\omega _{1}$ is either zero or limit. If $H$ is $\boldsymbol{\Sigma }_{1+\lambda +2}^{0}$, then $H$ is $\boldsymbol{\Sigma }_{1+\lambda +1}^{0}$.
+Suppose that $G$ is a Polish group, and $H$ is a
+ \emph{non-Archimedean} Polish subgroup of $G$. Suppose that $\lambda
+<\omega _{1}$ is either zero or limit. If $H$ is $\boldsymbol{\Sigma }
+_{1+\lambda +2}^{0}$, then $H$ is $\boldsymbol{\Sigma }_{1+\lambda +1}^{0}$.
 \end{proposition}
+For orbit relations of Polish spaces of closed subgroups of
+$S_\infty$, the corresponding collapse of potential classes is
+\cite[Theorem~4.1(ii),(iii)]{HKL1998}.
+
 \begin{proof}
-\uses{prop:cc-hkl, lem:cc-sigma3, thm:cc-characterize-solecki, lem:cc-non-archimedean-solecki, lem:cc-unrelativize}
-For positive limits this follows from \cite[Theorem~4.1(iii)]{HKL1998} and Proposition~\ref{prop:cc-hkl}. We prove the zero-index case.
-Suppose that $G$ is a Polish group and $H\leq G$ is a
-non-Archimedean Polish subgroup with
-$H\in\boldsymbol{\Sigma}^0_3(G)$. The Vaught-transform and Baire category
-argument in Lemma~\ref{lem:cc-sigma3}(2) gives $F\in\boldsymbol{\Pi}^0_2(G)$, with $F\subseteq H$,
-containing an identity neighbourhood in $H$. Put $S=s_1^H(G)$.
+\uses{lem:cc-sigma3-gdelta, thm:cc-characterize-solecki, lem:cc-non-archimedean-solecki, lem:cc-unrelativize, cor:cc-relativize, lem:cc-unrelativize-subgroup}
+We first treat the case $\lambda=0$. Suppose that $G$ is a Polish
+group and $H\leq G$ is a non-Archimedean Polish subgroup with
+$H\in\boldsymbol{\Sigma}^0_3(G)$. Lemma~\ref{lem:cc-sigma3-gdelta} gives
+$F\in\boldsymbol{\Pi}^0_2(G)$, with $F\subseteq H$, containing an
+identity neighbourhood in $H$. Put $S=s_1^H(G)$.
 Then $H=s_1^H(S)$ by Theorem~\ref{thm:cc-characterize-solecki}. Lemma~\ref{lem:cc-non-archimedean-solecki} supplies an open subgroup
 $V\leq H$ such that
 \[
@@ -570,7 +580,15 @@ closure. Pettis's theorem makes it open in its closure; an open
 subgroup is closed there, and density then forces $U$ to equal its
 closure.
 Its countably many cosets in $H$ show that $H\in\boldsymbol{\Sigma}^0_2(G)$.
-This proves the required implication.
+
+Now let $\lambda$ be arbitrary, and put $T=s_\lambda^H(G)$. Since
+$H\in\boldsymbol\Sigma^0_{1+\lambda+2}(G)$,
+Corollary~\ref{cor:cc-relativize} gives
+$H\in\boldsymbol\Sigma^0_3(T)$. The subgroup $H$ is a non-Archimedean
+Polish subgroup of the Polish group $T$, so the case already proved
+gives $H\in\boldsymbol\Sigma^0_2(T)$, and
+Lemma~\ref{lem:cc-unrelativize-subgroup}(3) gives
+$H\in\boldsymbol\Sigma^0_{1+\lambda+1}(G)$.
 \end{proof}
 
 \begin{theorem}\label{thm:cc-complexity}
@@ -609,28 +627,12 @@ $T=s_{\lambda+n-2}^H(G)$. Then
 \end{enumerate}
 The ordinary nonselfdual complexity classes are those in
 Table~\ref{tab:fractional-classes} at the displayed indices.
-For non-Archimedean $H$, case (2b) and the lower-half-step
-alternative in (2d) are excluded.
+For non-Archimedean $H$, case (2b) and the lower fractional alternative in (2d) are excluded.
 \end{theorem}
-
-\begin{remark}[Earlier formulations]\label{rem:cc-earlier-formulations}
-\uses{cor:cc-additive-counterexample, thm:cc-classification, thm:cc-polishable-complexity}
-The additive alternatives in Item~(2d) correct the unrestricted
-successor assertion of \cite[Theorem~6.1(2b)]{LupiniJEMS2026} and its abelian
-restatement in \cite[Theorem~4.18(2b)]{Lupini2024Heart}.
-Corollary~\ref{cor:cc-additive-counterexample} exhibits the missing
-additive case. The additional two-stage test in Item~(2d) settles
-the alternative left undecided by the incorporated Corrigendum.
-The related restatements in \cite[Propositions~4.10 and~4.12]{Lupini2024Heart}
-require, respectively, the additional additive classes in
-Theorem~\ref{thm:cc-classification} and the corrected potential
-$\boldsymbol\Sigma^0_2$ criterion in
-Theorem~\ref{thm:cc-polishable-complexity}(2).
-\end{remark}
 
 \begin{proof}[Proof of Theorem~\ref{thm:cc-complexity}]
 \proves{thm:cc-complexity}
-\uses{thm:cc-characterize-solecki, prop:cc-fs-reduce, lem:cc-limit-complexity, lem:cc-unrelativize-subgroup, cor:cc-relativize, prop:cc-pi3-local, lem:cc-difference, lem:cc-unrelativize, prop:cc-hkl2}
+\uses{thm:cc-characterize-solecki, prop:cc-fs-reduce, lem:cc-limit-complexity, lem:cc-unrelativize-subgroup, lem:cc-delta-complexity2, cor:cc-relativize, lem:cc-difference, lem:cc-unrelativize, prop:cc-hkl2}
 We prove the corresponding exact pointclass statements in
 Table~\ref{tab:fractional-classes}; at a successor rank put
 $\beta=1+\lambda+n$. Their indices are precisely those in the theorem.
@@ -647,12 +649,10 @@ displayed upper bounds.
 
 For (2a), suppose that $H$ also belonged to
 $\boldsymbol{\Sigma}^0_{\beta+1}(G)$. Since
-$1+(\lambda+n-1)+2=\beta+1$, Corollary~\ref{cor:cc-relativize}, applied at stage
-$\lambda+n-1$, would give $H\in\boldsymbol{\Sigma}^0_3(S)$. At a
-successor rank $H\in\boldsymbol{\Pi}^0_3(S)$, so that
-$H\in\boldsymbol{\Delta}^0_3(S)$, and Proposition~\ref{prop:cc-pi3-local} would then give
+$H=s_{\lambda+n}^H(G)\in\boldsymbol\Pi^0_{\beta+1}(G)$, this would give
+$H\in\boldsymbol\Delta^0_{\beta+1}(G)$, and
+Lemma~\ref{lem:cc-delta-complexity2} would give
 $H\in D(\boldsymbol{\Pi}^0_2)(S)$, a contradiction.
-Here the relativisation result is applied to the subgroup $H$ and an additive class, exactly in its stated scope.
 
 For (2b), exact rank excludes $\boldsymbol{\Pi}^0_\beta(G)$ by Theorem~\ref{thm:cc-characterize-solecki}.
 If $H$ belonged to $\boldsymbol{\Sigma}^0_\beta(G)$, Corollary~\ref{cor:cc-relativize}, applied at
@@ -695,11 +695,10 @@ $H\in\boldsymbol{\Sigma}^0_2(T)\subseteq\boldsymbol{\Pi}^0_3(T)$, whence
  H=s_1^H(T)=s_{\lambda+n-1}^H(G).
 \]
 This contradicts the exact rank $\lambda+n$.
-The non-Archimedean hypothesis is imposed on the Polish group $H$.
 \end{proof}
 
 In particular, the Solecki rank is recovered by rounding the Borel
-class up to an ordinal:
+index up to an ordinal:
 \[
  \operatorname{rank}_{\mathrm{Sol}}(H,G)
    =\min\{\alpha<\omega_1:
@@ -708,14 +707,61 @@ class up to an ordinal:
 For open subgroups both sides are zero, so this identity holds
 without the nonopenness assumption.
 
-When $n\geq2$, case~(2b) and the nonadditive alternative in
-case~(2d) both give $\delta+1/2$: the Borel index does not
-distinguish these different terminal relative classes.
+Suppose that $n\geq2$, and put $\beta=1+\lambda+n$. The hypothesis
+$H\in\boldsymbol\Sigma^0_2(S)$ in case~(2d) is implied by the condition $H\in\boldsymbol\Sigma^0_3(T)$
+that decides it. Indeed, the proof of~(2d) shows that
+$H\in\boldsymbol\Sigma^0_3(T)$ implies
+$H\in\boldsymbol\Sigma^0_\beta(G)$, and
+Corollary~\ref{cor:cc-relativize}, applied at stage $\lambda+n-1$,
+then gives $H\in\boldsymbol\Sigma^0_2(S)$. Thus the
+complexity class of $H$ is $\boldsymbol\Sigma^0_\beta$ if
+$H\in\boldsymbol\Sigma^0_3(T)$; otherwise it is
+$D(\boldsymbol\Pi^0_\beta)$ if $H\in D(\boldsymbol\Pi^0_2)(S)$, and
+$\boldsymbol\Pi^0_{\beta+1}$ if not. Case~(2b) and the nonadditive
+alternative in case~(2d) both give $\delta+1/2$: the Borel index does
+not distinguish these different terminal relative classes.
 
-Theorem~\ref{thm:cc-additive-ranges} realises the lower-half-step
-alternative in case~(2d) at every permitted index. The relative
-$\boldsymbol\Sigma^0_2$ condition alone does not choose between the
-two alternatives in that case; the additional condition in the
-theorem decides them. The general and non-Archimedean
-classification lists of the Introduction follow from the theorem;
-their realisation assertions are proved in the later construction sections.
+Theorem~\ref{thm:cc-additive-ranges} realises the lower fractional alternative in case~(2d) at every permitted index. The relative
+$\boldsymbol\Sigma^0_2$ condition alone therefore does not choose
+between the two alternatives in that case. The general and
+non-Archimedean classification lists of the Introduction follow from
+the theorem; their realisation assertions are proved in the later
+construction sections.
+
+\begin{remark}[Earlier formulations]\label{rem:cc-earlier-formulations}
+\uses{thm:cc-polishable-complexity, ex:cc-bv, cor:cc-additive-counterexample, prop:cc-pi3-local, thm:cc-classification, rem:cc-rank-zero-products, thm:cc-complexityp, ex:cc-banach-limit}
+Several statements of the author's article \cite{LupiniJEMS2026} are corrected
+here; the corrections were announced in \cite{LupiniCorrigendum2026}.
+\begin{enumerate}
+\item \cite[Theorem~3.3(2)]{LupiniJEMS2026} asserts that $E_H^G$ is potentially
+$\boldsymbol\Sigma^0_2$ if and only if $H\in D(\boldsymbol\Pi^0_2)(G)$.
+The correct criterion is Theorem~\ref{thm:cc-polishable-complexity}(2),
+and Example~\ref{ex:cc-bv} shows that the two conditions differ.
+\item \cite[Lemma~6.5]{LupiniJEMS2026} asserts that every $\boldsymbol\Sigma^0_3$
+Polish subgroup is $D(\boldsymbol\Pi^0_2)$.
+Corollary~\ref{cor:cc-additive-counterexample} shows that this fails;
+Proposition~\ref{prop:cc-pi3-local} proves it under the additional
+hypothesis $H\in\boldsymbol\Pi^0_3(G)$.
+\item The additive alternatives in Item~(2d) correct the successor
+assertion of \cite[Theorem~6.1(2b)]{LupiniJEMS2026} and its abelian restatement
+in \cite[Theorem~4.18(2b)]{Lupini2024Heart}, and
+Corollary~\ref{cor:cc-additive-counterexample} exhibits the missing
+additive case. The two-stage test in Item~(2d) decides the
+alternative between the additive and the difference class, which
+\cite{LupiniCorrigendum2026} leaves open.
+\item The restatements in \cite[Propositions~4.10 and~4.12]{Lupini2024Heart}
+require, respectively, the additional additive classes in
+Theorem~\ref{thm:cc-classification} and the criterion of
+Theorem~\ref{thm:cc-polishable-complexity}(2).
+\item Remark~\ref{rem:cc-rank-zero-products} records the qualification
+needed in the rank-zero clause of \cite[Lemma~5.7]{LupiniJEMS2026}.
+\item The complexity class of $S_{1+\lambda+n}$, $n\geq1$, in
+Theorem~\ref{thm:cc-complexityp}(3) is stated in
+\cite[Theorem~8.3(3)]{LupiniJEMS2026}; it is proved here.
+\item The Banach tree spaces of \cite[Section~10]{LupiniJEMS2026} require both
+defining $c_0$ conditions at limit stages. Their corrected form is
+given in Appendix~\ref{sec:cc-tree-spaces}, and
+Example~\ref{ex:cc-banach-limit} shows that convergence of the top row
+alone does not characterise the space at the first limit stage.
+\end{enumerate}
+\end{remark}

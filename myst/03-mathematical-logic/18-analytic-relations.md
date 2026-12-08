@@ -12,13 +12,20 @@ analytic equivalence relation.
 :label: def-lo-wo
 
 $\mathrm{LO}\subseteq2^{\mathbb{N}\times\mathbb{N}}$ is the set of linear
-orders of $\mathbb{N}$, a Borel set, and $\mathrm{WO}\subseteq\mathrm{LO}$ the
-set of well-orders of $\mathbb{N}$, which is coanalytic and not analytic
-(Section 1.7 of {cite}`Gao2009`). The equivalence relation $E_{\omega_1}$ on
-$\mathrm{LO}$ identifies two linear orders if both are not well-orders or if
-they are isomorphic. It is an analytic equivalence relation with $\aleph_1$
-classes, one of which, $\mathrm{LO}\setminus\mathrm{WO}$, is not Borel, and it
-does not have perfectly many classes (Section 9.1 of {cite}`Gao2009`).
+orders of $\mathbb{N}$, and $\mathrm{WO}\subseteq\mathrm{LO}$ the
+set of well-orders of $\mathbb{N}$ (Section 1.7 of {cite}`Gao2009`). The equivalence
+relation $E_{\omega_1}$ on $\mathrm{LO}$ identifies two linear orders if both
+are not well-orders or if they are isomorphic (Section 9.1 of {cite}`Gao2009`).
+:::
+
+:::{prf:proposition} Linear orders, well-orders and $E_{\omega_1}$
+:label: prop-lo-wo
+
+The set $\mathrm{LO}$ is Borel, and $\mathrm{WO}$ is coanalytic and not
+analytic (Section 1.7 of {cite}`Gao2009`). The relation $E_{\omega_1}$ is an
+analytic equivalence relation with $\aleph_1$ classes, one of which,
+$\mathrm{LO}\setminus\mathrm{WO}$, is not Borel, and it does not have
+perfectly many classes (Section 9.1 of {cite}`Gao2009`).
 :::
 
 :::{prf:theorem} Burgess

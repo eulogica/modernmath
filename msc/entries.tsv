@@ -125,6 +125,10 @@ stem	primary	secondary	note
 22-topological-groups/19-locally-compact-groups	22D05	28C10	
 22-topological-groups/20-van-dantzig	22D05		
 22-topological-groups/21-locally-compact	22D05	28C10	
+22-topological-groups/22-unitary-representations	22D10	22D25 22D30	
+22-topological-groups/23-moore-groups	22D10	22D05 22D25 46L05	
+22-topological-groups/24-ranks-moore-groups	22D25	22D10 46L05 46L35	
+22-topological-groups/25-proofs-ranks-moore-groups	22D25	22D10 46L05 46L35	
 30-complex-variable/01-riemann-surfaces	30F20	03E15 32Q99	conformal equivalence under Borel reducibility, as Hjorth and Kechris
 37-dynamical-systems/01-measure-preserving-classification	37A35	37A20 03E15	conjugacy and orbit equivalence under Borel reducibility
 37-dynamical-systems/02-flows	37B05	54H15	
@@ -179,35 +183,49 @@ stem	primary	secondary	note
 46-functional-analysis/23-commutative	46L05	46J10 47A60	
 46-functional-analysis/24-positivity	46L05		
 46-functional-analysis/25-ideals	46L05	46H10	
-46-functional-analysis/26-von-neumann	46L10	46L05	
-46-functional-analysis/27-representations	46L05		
-46-functional-analysis/28-states	46L30	46L05	
-46-functional-analysis/29-compact-operators	46L05	47B07	
-46-functional-analysis/30-af-algebras	46L35	46L05 19K14	Elliott's classification, dimension groups
-46-functional-analysis/31-multipliers-extensions	46L05	19K33	
-46-functional-analysis/32-completely-positive	46L07	46L05	
-46-functional-analysis/33-tensor-products	46L06	46L05	
-46-functional-analysis/34-cuntz-algebras	46L05	46L35	
-46-functional-analysis/35-primitive-ideal-space	46L05	46L45 54D10	
-46-functional-analysis/36-derivations-automorphisms	46L57	46L40	
-46-functional-analysis/37-derivation-automorphism-length	46L57	46L40 03E15 22A05	
-46-functional-analysis/38-lengths-primitive-ideal-space	46L40	46L57 03E15 54H05	
-46-functional-analysis/39-cartan-pairs	46L05	22A22 46L55	
-46-functional-analysis/40-dynamical-length-cartan-pairs	46L40	46L57 22A22 03E15 54H05	
-46-functional-analysis/41-fell-algebras	46L05	46L35 46L45	
-46-functional-analysis/42-dynamical-spectra-af	46L40	46L57 46L35 22A22 03E15	
-46-functional-analysis/43-homogeneous-algebras	46L05	46L08 46L35 54E52	
-46-functional-analysis/44-spectral-ranks	46L40	46L05 46L35 46L57 03E15 54H05	
-46-functional-analysis/45-matrix-bundles	46L05	46L35 55R15 18F20	
-46-functional-analysis/46-recursive-classification	46L35	46L05 18F20	
-46-functional-analysis/47-operator-algebra-classification	46L35	46L40 46L36 03E15	Borel complexity of isomorphism of separable operator algebras
-46-functional-analysis/48-proofs-derivation-automorphism-length	46L57	46L40 03E15 22A05	
-46-functional-analysis/49-proofs-lengths-primitive-ideal-space	46L40	46L57 03E15 54H05	
-46-functional-analysis/50-proofs-dynamical-length-cartan-pairs	46L40	46L57 22A22 03E15 54H05	
-46-functional-analysis/51-proofs-dynamical-spectra-af	46L40	46L57 46L35 22A22 03E15	
-46-functional-analysis/52-proofs-fell-pedersen-ranks	46L05	46L35 54G12	
-46-functional-analysis/53-proofs-spectral-ranks	46L40	46L05 46L35 46L57 03E15 54H05	
-46-functional-analysis/54-proofs-recursive-classification	46L35	46L05 18F20	
+46-functional-analysis/26-hereditary-subalgebras	46L05		
+46-functional-analysis/27-von-neumann	46L10	46L05	
+46-functional-analysis/28-representations	46L05		
+46-functional-analysis/29-states	46L30	46L05	
+46-functional-analysis/30-spectral-theorem	46L10	47B15 47A60	
+46-functional-analysis/31-normal-functionals	46L10	46L30	
+46-functional-analysis/32-w-star-algebras	46L10	46L05	Sakai's characterisation, the enveloping von Neumann algebra
+46-functional-analysis/33-abelian-von-neumann	46L10		
+46-functional-analysis/34-comparison-projections	46L10		
+46-functional-analysis/35-type-classification	46L10	46L36	
+46-functional-analysis/36-von-neumann-tensor-products	46L10	46L06	
+46-functional-analysis/37-type-i-von-neumann	46L10		
+46-functional-analysis/38-traces-von-neumann	46L10	46L51	
+46-functional-analysis/39-factors	46L36	46L10 46L55	
+46-functional-analysis/40-compact-operators	46L05	47B07	
+46-functional-analysis/41-af-algebras	46L35	46L05 19K14	Elliott's classification, dimension groups
+46-functional-analysis/42-multipliers-extensions	46L05	19K33	
+46-functional-analysis/43-completely-positive	46L07	46L05	
+46-functional-analysis/44-tensor-products	46L06	46L05	
+46-functional-analysis/45-cuntz-algebras	46L05	46L35	
+46-functional-analysis/46-primitive-ideal-space	46L05	46L45 54D10	
+46-functional-analysis/47-dense-ideals-prime-simple	46L05	46L45	
+46-functional-analysis/48-type-i-cstar-algebras	46L05	46L45 22D25	Glimm's theorem
+46-functional-analysis/49-crossed-products	46L55	46L05 22D25	
+46-functional-analysis/50-derivations-automorphisms	46L57	46L40	
+46-functional-analysis/51-derivation-automorphism-length	46L57	46L40 03E15 22A05	
+46-functional-analysis/52-lengths-primitive-ideal-space	46L40	46L57 03E15 54H05	
+46-functional-analysis/53-cartan-pairs	46L05	22A22 46L55	
+46-functional-analysis/54-dynamical-length-cartan-pairs	46L40	46L57 22A22 03E15 54H05	
+46-functional-analysis/55-fell-algebras	46L05	46L35 46L45	
+46-functional-analysis/56-dynamical-spectra-af	46L40	46L57 46L35 22A22 03E15	
+46-functional-analysis/57-homogeneous-algebras	46L05	46L08 46L35 54E52	
+46-functional-analysis/58-spectral-ranks	46L40	46L05 46L35 46L57 03E15 54H05	
+46-functional-analysis/59-matrix-bundles	46L05	46L35 55R15 18F20	
+46-functional-analysis/60-recursive-classification	46L35	46L05 18F20	
+46-functional-analysis/61-operator-algebra-classification	46L35	46L40 46L36 03E15	Borel complexity of isomorphism of separable operator algebras
+46-functional-analysis/62-proofs-derivation-automorphism-length	46L57	46L40 03E15 22A05	
+46-functional-analysis/63-proofs-lengths-primitive-ideal-space	46L40	46L57 03E15 54H05	
+46-functional-analysis/64-proofs-dynamical-length-cartan-pairs	46L40	46L57 22A22 03E15 54H05	
+46-functional-analysis/65-proofs-dynamical-spectra-af	46L40	46L57 46L35 22A22 03E15	
+46-functional-analysis/66-proofs-fell-pedersen-ranks	46L05	46L35 54G12	
+46-functional-analysis/67-proofs-spectral-ranks	46L40	46L05 46L35 46L57 03E15 54H05	
+46-functional-analysis/68-proofs-recursive-classification	46L35	46L05 18F20	
 54-general-topology/01-polish-spaces	54E50	54E52 03E15	
 54-general-topology/02-compact-metrizable-classification	54E45	03E15 54F15	homeomorphism of compact metrizable spaces under Borel reducibility
 54-general-topology/03-automatic-continuity	54H11	22A05 54E52	

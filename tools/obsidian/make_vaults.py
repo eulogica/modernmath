@@ -332,6 +332,69 @@ def parse(lines):
     return blocks
 
 
+DISPLAY = re.compile(r"\$\$.*?(?:\$\$|\Z)", re.S)
+INLINE = re.compile(r"(?<![\\$])\$(?!\$)((?:\\.|[^$\\])+?)\$(?!\$)", re.S)
+
+
+def tidy_inline_math(text, escape=True):
+    """Inline maths as Obsidian and Quartz read it. MyST takes "$\\delta $" as maths;
+    Obsidian does not let a space follow the opening dollar or precede the closing one,
+    and pairs the dollars differently. The spaces inside the dollars are dropped (they
+    change nothing in the formula); display maths ($$...$$, or an opening $$ whose closing
+    line comes later) is left alone."""
+    def prose(t):
+        # Between the maths: an asterisk next to a hyphen (C*-algebra, weak-*) is escaped,
+        # since it would otherwise pair with another as emphasis across a formula. Asterisks
+        # of emphasis (*uniformly convex*) are never next to a hyphen and are kept.
+        parts = INLINE.split(t)
+        for k in range(0, len(parts) if escape else 0, 2):
+            parts[k] = re.sub(r"(?<!\\)(?:(?<=-)\*|\*(?=-))", r"\\*", parts[k])
+        for k in range(1, len(parts), 2):
+            # An asterisk in inline maths ($*$, $a^*$) is written \ast{}, the same symbol,
+            # so that it cannot pair with an asterisk of emphasis around the formula
+            # (*Banach $*$-algebra*). Starred commands (\operatorname*) keep theirs.
+            math = re.sub(r"(?<![A-Za-z\\])\*", r"\\ast{}", parts[k].strip())
+            parts[k] = "$" + math + "$"
+        return "".join(parts)
+
+    out, pos = [], 0
+    for m in DISPLAY.finditer(text):
+        out.append(prose(text[pos:m.start()]))
+        out.append(m.group())
+        pos = m.end()
+    out.append(prose(text[pos:]))
+    return "".join(out)
+
+
+LIST_ITEM = re.compile(r"^\s*(?:[-*+]|\d+[.)])\s")
+
+
+def unwrap(lines):
+    """Join the lines of each paragraph. The MyST sources wrap paragraphs at about 80
+    characters; CommonMark reads a single line break as a space, but Obsidian's reading
+    view and Quartz show it as a line break. List items, table rows, headings and display
+    maths keep their lines."""
+    out, math = [], False
+    for line in lines:
+        s = line.strip()
+        if math:
+            out.append(line)
+            math = not s.endswith("$$")
+            continue
+        if s.startswith("$$"):
+            out.append(line)
+            math = s == "$$" or not s.endswith("$$")
+            continue
+        prev = out[-1].strip() if out else ""
+        if (not s or not prev or s.startswith(("|", "#", ">", "^", "```", "!["))
+                or prev.startswith(("|", "#", "^", "```", "![")) or prev.endswith("$$")
+                or LIST_ITEM.match(line) or line.endswith("  ")):
+            out.append(line)
+        else:
+            out[-1] = out[-1].rstrip() + " " + s
+    return out
+
+
 # ------------------------------------------------------------------------ the data
 
 class Anchor:
@@ -388,7 +451,9 @@ class ModernMath:
         self.docs = {}
         for stem in self.stems:
             path = ROOT / layout.myst_rel(stem)
-            self.docs[stem] = parse(path.read_text(encoding="utf-8").split("\n"))
+            # The page's metadata (a front matter of MyST, as in myst/index.md) is not text.
+            text = re.sub(r"\A---\n.*?\n---\n", "", path.read_text(encoding="utf-8"), flags=re.S)
+            self.docs[stem] = parse(text.split("\n"))
         self.anchors = {}
         self.eq_numbers = {}
         self.index()
@@ -713,10 +778,11 @@ class Vault:
         s = "; ".join(out)
         return f"({s})" if role == "cite:p" else s
 
-    def inline(self, text, ctx):
+    def inline(self, text, ctx, heading=False):
         # MyST has no wikilinks: a double bracket is maths ($k[[x]]$). An empty group
         # keeps it from reading as a link, and changes nothing in the formula.
         text = text.replace("[[", "[{}[").replace("]]", "]{}]")
+        text = tidy_inline_math(text, escape=not heading)
 
         def role(m):
             r, arg = m.group("role"), m.group("arg").strip()
@@ -737,7 +803,7 @@ class Vault:
         def flush():
             # A paragraph at a time: a link or a role can run over a line break.
             if para:
-                out.extend(self.inline("\n".join(para), ctx).split("\n"))
+                out.extend(unwrap(self.inline("\n".join(para), ctx).split("\n")))
                 para.clear()
 
         for b in blocks:
@@ -751,7 +817,7 @@ class Vault:
                 if b["level"] == 1 and skip_h1:
                     continue
                 level = min(6, b["level"] + shift)
-                out.append("#" * level + " " + self.inline(b["text"], ctx))
+                out.append("#" * level + " " + self.inline(b["text"], ctx, heading=True))
             elif b["t"] == "dir":
                 out.extend(self.render_directive(b, ctx, shift))
         flush()
@@ -964,7 +1030,7 @@ class Vault:
         primary = [s for s in self.own if mm.codes[s]["primary"] == code]
         secondary = [s for s in self.own if code in mm.codes[s]["secondary"]]
         below = [s for s in self.own if code in mm.ancestors(mm.codes[s]["primary"])]
-        fm = OrderedDict(type="msc-class", msc=code, kind=kind, title=mm.class_plain(code),
+        fm = OrderedDict(type="msc-class", msc=code, kind=kind, title=f"{code} {mm.class_plain(code)}",
                          parent=n["parent"] if n["parent"] != msc.ROOT else None,
                          aliases=[code, f"{code} {mm.class_plain(code)}"],
                          entries_below=len(below), url=f"{SITE}/msc/{code}/",
@@ -1073,8 +1139,11 @@ class Vault:
     def root_note(self):
         mm = self.mm
         ctx = dict(stem=layout.FRONT, key="root", where=None)
+        # The alias "index" makes this note the front page when the vault is published
+        # with Quartz (tools/obsidian/quartz/); Obsidian ignores it.
         fm = OrderedDict(type="root", title="ModernMath" + (f" — {self.area}" if self.area else ""),
-                         url=SITE + "/", tags=["modernmath/root"], cssclasses=["modernmath-root"])
+                         aliases=["index"], url=SITE + "/", tags=["modernmath/root"],
+                         cssclasses=["modernmath-root"])
         lines = [frontmatter(fm), ""]
         if self.area:
             lines += [f"# ModernMath — {self.area} {mm.class_markdown(self.area)}", "",
@@ -1095,11 +1164,13 @@ class Vault:
             lines += ["# ModernMath", ""]
             lines += ["> [!tip] This vault\n> Every entry of ModernMath, in the tree of MSC2020. "
                       "Read [[How to use this vault]] first.", ""]
-            for b in body:
+            run = []
+            for b in body + [dict(t="raw", lines=[])]:
                 if b.get("t") == "raw":
-                    lines += b["lines"]
+                    lines += self.render(run, ctx) + b["lines"]
+                    run = []
                 else:
-                    lines += self.render([b], ctx)
+                    run.append(b)
         if self.area:
             lines += ["## Map of the area", ""] + self.tree_map()
         return "\n".join(lines).rstrip() + "\n"

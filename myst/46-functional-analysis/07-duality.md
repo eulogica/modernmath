@@ -75,8 +75,8 @@ Radon measures on $X$ (Remarks 2.2.5 of {cite}`Davidson2025`).
 The *adjoint* of $T\in B(X,Y)$ is $T^*\in B(Y^*,X^*)$, $T^*g=g\circ T$
 (Definition 4.1.1 and Example 2.6.21 of {cite}`Davidson2025`). For operators on a
 Hilbert space this is the Banach space adjoint, which differs from the Hilbert
-space adjoint by the conjugate-linear identifications of
-{prf:ref}`thm-riesz-frechet` (Section 4.2 of {cite}`Davidson2025`).
+space adjoint by conjugate-linear identifications (compare
+{prf:ref}`thm-riesz-frechet`) (Section 4.2 of {cite}`Davidson2025`).
 :::
 
 :::{prf:proposition}

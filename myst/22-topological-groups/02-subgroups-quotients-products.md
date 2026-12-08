@@ -178,8 +178,8 @@ $\prod_i(G_i/H_i)$ are topologically isomorphic
 The product topology is the coarsest group topology on $G$ for which the
 projections are continuous
 (Definition 3.3.2 and Example 3.3.3(b) of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
-Countable products of Polish groups are Polish
-({prf:ref}`prop-products`).
+For countable products of Polish groups, see also
+{prf:ref}`prop-products`.
 :::
 
 :::{prf:definition} Inverse limits

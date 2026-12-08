@@ -10,6 +10,7 @@ header.top .home{font-weight:800;font-size:18px;text-decoration:none}
 header.top nav{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px}
 header.top nav a{text-decoration:none;color:var(--mute)}
 header.top nav a:hover{color:var(--ink)}
+header.top form.mm-search{width:min(18rem,100%)}
 main{padding:16px max(4vw,16px) 24px;max-width:1240px;margin:0 auto}
 .crumbs{display:flex;flex-wrap:wrap;gap:2px 8px;font-size:14px;color:var(--mute)}
 .crumbs a::after{content:"›";margin-left:8px}
