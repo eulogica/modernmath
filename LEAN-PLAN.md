@@ -51,6 +51,14 @@ today, both builds add it from the data in `formal/`.
   > axioms: propext, Classical.choice, Quot.sound · checked by the Lean kernel and
   > by nanoda · [certificate](#) · [how to check it](#)
 
+* **Where the code comes from.** Every Lean declaration shown carries a flag:
+  *Mathlib* or *Tau Ceti*, imported, or *ModernMath*, native. ModernMath's own code
+  also says whether a person has reviewed it (*not reviewed by a person*, *reviewed by
+  NAME, DATE*, *changed since its review*, from `formal/reviews.yaml`) and how far it
+  has gone towards the library it is meant for (*candidate for Mathlib* or *for a Tau
+  Ceti roadmap*, *being revised*, *proposed*, *accepted*, from `formal/upstream.yaml`),
+  and the page Formalisation lists it all (formal/README.md, "What readers see of the
+  Lean code" and "The way upstream").
 * **The flags** (`latex/tools/status.py`): a result is *certified* (full green) when
   it has a valid certificate and a reviewed statement (below), or, as now, a link to
   Mathlib or to Tau Ceti with match `same` or `general`.

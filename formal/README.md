@@ -26,7 +26,7 @@ on others. This folder holds the links and the reproduced data. The site shows t
 
 | Path | What it is |
 |---|---|
-| `sources.yaml` | the libraries (Mathlib, Tau Ceti) and lists used, each pinned to a commit, with its licence |
+| `sources.yaml` | the libraries (Mathlib, Tau Ceti) and lists used, each pinned to a commit, with its licence; and ModernMath's own library (`modernmath`), read from this repository |
 | `links/<area>.yaml` | for statements of the entries of an area, the declarations that formalise them, checked by hand |
 | `data/mathlib.json` | the code of the linked declarations as written in Mathlib's source at the pinned commit, with their files, lines, docstrings, copyright notices and authors (`tools/locate.py`) |
 | `data/mathlib-lean.json` | what Lean itself says about them: full signature, axioms, dependencies (`lean/Extract.lean`) |
@@ -36,6 +36,7 @@ on others. This folder holds the links and the reproduced data. The site shows t
 | `lean/` | a Lake project that depends on Mathlib at the pinned commit: the extraction script, and ModernMath's own Lean library (`lean/ModernMath`: definitions, statement files and proof files, with `lean/comparator/`), under the Apache License 2.0 (`lean/LICENSE`) |
 | `LEDGER.md`, `ledger.json` | the ledger of ModernMath's Lean code by provenance and human review (`tools/ledger.py`) |
 | `reviews.yaml` | the human reviews of Lean code native to ModernMath, recorded by the reviewers |
+| `upstream.yaml` | the way of ModernMath's own Lean code to Mathlib or Tau Ceti: the stages it has reached ("The way upstream") |
 
 ## A link
 
@@ -111,6 +112,47 @@ the declaration's code when it was read, which
 `python3 formal/tools/ledger.py --hash DECL --file FILE` prints with the rest of the
 record; if the code changes, the declaration goes back to the first group until it is
 read again.
+
+## What readers see of the Lean code
+
+Every declaration of Lean code that the sites show carries a flag for where it comes
+from: **Mathlib** or **Tau Ceti**, imported (whose code ModernMath accepts as it is), or
+**ModernMath**, native (`formal.PROVENANCE`). ModernMath's own code carries two more
+flags: its review by a person, from `reviews.yaml` through the ledger (*not reviewed by a
+person*, *reviewed by NAME, DATE*, or *changed since its review*), and its way upstream,
+from `upstream.yaml` (*candidate for a Tau Ceti roadmap*, *being revised for Mathlib*,
+*proposed to Mathlib*, …). The build reads both files again, so a flag changes as soon as
+a review or a stage is recorded. The page *Formalisation* of the LaTeX site lists
+ModernMath's own declarations with these flags, and explains them.
+
+A link to ModernMath's own code (`source: modernmath`, its declaration's name, and the
+statement it formalises) is written like any other; its code is read from `lean/` as it
+is. Such a link shows the code but does not count the statement as formalised: native
+results count through their certificates and reviewed statements (LEAN-PLAN.md).
+
+## The way upstream
+
+ModernMath's own Lean code is written to be proposed, after revision, to Mathlib or to
+Tau Ceti (LEAN-PLAN.md, "Licence and the way to Mathlib" and "Exporting to Tau Ceti as
+roadmaps"). Where a declaration is meant to go follows from its folder: the files of
+`lean/ModernMath/ForMathlib/` go to Mathlib, and the `Defs`, `Statements` and `Proofs`
+files of the entries go to Tau Ceti, as the Lean code of a roadmap. Every declaration
+starts as a *candidate*; `upstream.yaml` records the later stages, for a declaration or
+for a whole file:
+
+```yaml
+upstream:
+  - file: ModernMath/ForMathlib/Analysis/Normed/Operator/Complemented.lean
+    decl: ModernMath.IsComplementedSubspace   # optional: without it, the whole file
+    stage: proposed                           # revising, proposed or accepted
+    link: https://github.com/leanprover-community/mathlib4/pull/00000
+    date: 2027-01-15                          # optional, as are target and note
+```
+
+`proposed` and `accepted` need the link of the pull request or the roadmap. Once the code
+is accepted, ModernMath imports it from there and drops its own copy. An AI tool may add
+or change a record only in a pull request that the editor approves. `tools/check.py`
+checks the records, and `LEDGER.md` shows the stage of every declaration.
 
 ## Moving to a newer Mathlib
 
