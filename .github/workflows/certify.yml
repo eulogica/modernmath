@@ -1,0 +1,156 @@
+# Certificates for the Lean proofs of ModernMath (LEAN-PLAN.md, "What a certificate is").
+#
+# For each entry with a configuration in formal/lean/comparator/, `lake comparator`
+# (part of Lean since v4.35) builds the statement file and, in a bubblewrap sandbox, the
+# proof file, and checks that each listed theorem of the proof file proves exactly the
+# statement of the statement file, with no axiom beyond the three of a clean proof, and
+# that Lean's kernel accepts it; with --paranoid it also runs the other checkers bundled
+# with Lean (among them nanoda and lean4lean). formal/tools/certify.py then writes one
+# certificate per certified statement, and the certificates get a signed provenance
+# (GitHub artifact attestations), which `gh attestation verify` checks.
+#
+# On pull requests the certificates are uploaded as an artifact. On main they are also
+# published on the branch formal-data (certificates/<tag>.json), which the site reads.
+name: Certify the Lean proofs
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "formal/lean/**"
+      - "formal/tools/certify.py"
+      - ".github/workflows/certify.yml"
+  pull_request:
+    paths:
+      - "formal/lean/**"
+      - "formal/tools/certify.py"
+      - ".github/workflows/certify.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write       # to publish the certificates on formal-data (main only)
+  id-token: write       # for the attestations
+  attestations: write
+
+concurrency:
+  group: certify-${{ github.ref }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
+
+jobs:
+  build:
+    # Compiles the whole library, so that errors in the Lean files show in the pull
+    # request. The certificates come from the separate job below, which starts clean.
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install elan, the Lean version manager
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh \
+            | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Get Mathlib at the pinned commit, with its compiled files
+        working-directory: formal/lean
+        run: |
+          lake update
+          lake exe cache get
+
+      - name: Build the library
+        working-directory: formal/lean
+        run: lake build ModernMath
+
+  certify:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Install elan, the Lean version manager
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh \
+            | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Install bubblewrap, the sandbox of lake comparator
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends bubblewrap
+          # Ubuntu 24.04 lets only privileged programs create user namespaces;
+          # bubblewrap needs them to build the proof file in its sandbox.
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 || true
+          bwrap --version
+
+      - name: Get Mathlib at the pinned commit, with its compiled files
+        working-directory: formal/lean
+        run: |
+          lake update
+          lake exe cache get
+
+      - name: Compare each entry's proofs with its statements
+        working-directory: formal/lean
+        run: |
+          mkdir -p "$GITHUB_WORKSPACE/_reports"
+          status=0
+          for config in comparator/*/*.json; do
+            name=$(echo "$config" | sed 's#^comparator/##; s#\.json$##; s#/#__#')
+            echo "::group::$config"
+            lake comparator --config "$config" --paranoid --json \
+              > "$GITHUB_WORKSPACE/_reports/$name.json" || status=$?
+            python3 -c 'import json,sys; r=json.load(open(sys.argv[1])); print(json.dumps(r, indent=1)[:20000])' \
+              "$GITHUB_WORKSPACE/_reports/$name.json" || cat "$GITHUB_WORKSPACE/_reports/$name.json"
+            echo "::endgroup::"
+          done
+          echo "Comparator exit status: $status"
+          echo "COMPARATOR_STATUS=$status" >> "$GITHUB_ENV"
+
+      - name: Write the certificates
+        run: |
+          pip install pyyaml
+          python3 formal/tools/certify.py "$GITHUB_WORKSPACE/_reports" "$GITHUB_WORKSPACE/_certificates" \
+            --run "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          ls -la "$GITHUB_WORKSPACE/_certificates"
+
+      - name: Sign the certificates (artifact attestation)
+        if: hashFiles('_certificates/*.json') != ''
+        uses: actions/attest-build-provenance@v2
+        with:
+          subject-path: _certificates/*.json
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: certificates
+          path: |
+            _certificates
+            _reports
+
+      - name: Publish the certificates on the branch formal-data
+        if: github.ref == 'refs/heads/main' && env.COMPARATOR_STATUS == '0'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code origin formal-data >/dev/null; then
+            git fetch origin formal-data
+            git worktree add "$RUNNER_TEMP/data" origin/formal-data
+            git -C "$RUNNER_TEMP/data" checkout -B formal-data
+          else
+            git worktree add --detach "$RUNNER_TEMP/data"
+            git -C "$RUNNER_TEMP/data" checkout --orphan formal-data
+            git -C "$RUNNER_TEMP/data" rm -rf --quiet .
+          fi
+          mkdir -p "$RUNNER_TEMP/data/certificates"
+          rm -f "$RUNNER_TEMP/data/certificates/"*.json
+          cp "$GITHUB_WORKSPACE/_certificates/"*.json "$RUNNER_TEMP/data/certificates/"
+          cp formal/tools/certificates-README.md "$RUNNER_TEMP/data/README.md"
+          git -C "$RUNNER_TEMP/data" add -A
+          git -C "$RUNNER_TEMP/data" commit -m "Certificates for ${GITHUB_SHA::7}" || exit 0
+          git -C "$RUNNER_TEMP/data" push origin formal-data
+
+      - name: Fail if a comparison failed
+        if: env.COMPARATOR_STATUS != '0'
+        run: exit 1

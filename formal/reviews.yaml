@@ -1,0 +1,21 @@
+# Human reviews of the Lean code that ModernMath imports from Tau Ceti or writes itself
+# (formal/README.md, "The ledger"). Mathlib's code is reviewed by Mathlib's maintainers and
+# needs no record here. formal/tools/ledger.py reads this file to write formal/LEDGER.md.
+#
+# Each record is added by the person who made the review, and by nobody else: an AI tool
+# never adds or changes a record. It covers one declaration as it was when it was reviewed
+# (the SHA-256 of its code, which `python3 formal/tools/ledger.py --hash DECL --file FILE`
+# prints with the rest of the record). Reading a theorem means reading its statement
+# against the statement of ModernMath that it formalises (its proof is checked by machine);
+# reading a definition means reading all of it. `scope` says what was read when it was
+# less, or more, than that.
+#
+#   - decl: ModernMath.open_mapping
+#     source: modernmath          # or tauceti
+#     file: ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean   # modernmath only
+#     sha256: <printed by --hash>
+#     reviewer: <your name>
+#     date: <YYYY-MM-DD>
+#     note: <optional>
+
+reviews: []

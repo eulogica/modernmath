@@ -32,8 +32,10 @@ on others. This folder holds the links and the reproduced data. The site shows t
 | `data/mathlib-lean.json` | what Lean itself says about them: full signature, axioms, dependencies (`lean/Extract.lean`) |
 | `vendor/mathlib/` | Mathlib's lists of theorems (`docs/100.yaml`, `1000.yaml`, `overview.yaml`, `undergrad.yaml`), unmodified, with Mathlib's licence |
 | `vendor/1000-plus/` | the [1000+ theorems](https://1000-plus.github.io) data (public domain), compacted to one JSON file |
-| `tools/` | `formal.py` (read by the site tools), `locate.py`, `check.py`, `suggest.py`, `lean_data.py` |
-| `lean/` | a Lake project that depends only on Mathlib at the pinned commit, and the extraction script; ModernMath's own Lean code will go here, under the Apache License 2.0 (`lean/LICENSE`) |
+| `tools/` | `formal.py` (read by the site tools), `locate.py`, `check.py`, `suggest.py`, `lean_data.py`, `certify.py`, `ledger.py` |
+| `lean/` | a Lake project that depends on Mathlib at the pinned commit: the extraction script, and ModernMath's own Lean library (`lean/ModernMath`: definitions, statement files and proof files, with `lean/comparator/`), under the Apache License 2.0 (`lean/LICENSE`) |
+| `LEDGER.md`, `ledger.json` | the ledger of ModernMath's Lean code by provenance and human review (`tools/ledger.py`) |
+| `reviews.yaml` | the human reviews of Lean code from Tau Ceti or native to ModernMath, recorded by the reviewers |
 
 ## A link
 
@@ -88,6 +90,26 @@ The rules are those of the encyclopaedia (AGENTS.md, "Rules for content"):
 4. A push that changes `links/` runs the workflow *Read Mathlib with Lean*
    (`.github/workflows/formal.yml`). Download its artifact and commit
    `data/mathlib-lean.json`.
+
+## The ledger
+
+`LEDGER.md` lists every declaration of Lean code that ModernMath contains or shows, in
+two groups: (1) imported from Tau Ceti or native to ModernMath, and not reviewed by a
+person; (2) imported from Tau Ceti or native to ModernMath and reviewed by a person, or
+imported from Mathlib, whose maintainers review its code before it is merged. It covers
+the Mathlib and Tau Ceti declarations linked in `links/` and every declaration of
+`lean/ModernMath`. `tools/ledger.py` writes it (and `ledger.json`, the same data for
+tools); the build fails when it is out of date, so a change to the Lean code or to the
+links is committed with the ledger rewritten.
+
+A review is recorded in `reviews.yaml` by the person who made it, and by nobody else:
+an AI tool never adds or changes a record. Reading a theorem means reading its statement
+against the statement of ModernMath that it formalises (its proof is checked by
+machine); reading a definition means reading all of it. The record holds the SHA-256 of
+the declaration's code when it was read, which
+`python3 formal/tools/ledger.py --hash DECL --file FILE` prints with the rest of the
+record; if the code changes, the declaration goes back to the first group until it is
+read again.
 
 ## Moving to a newer Mathlib
 
