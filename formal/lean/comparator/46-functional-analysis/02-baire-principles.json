@@ -1,0 +1,12 @@
+{
+  "challenge_module": "ModernMath.Statements.FunctionalAnalysis.BairePrinciples",
+  "solution_module": "ModernMath.Proofs.FunctionalAnalysis.BairePrinciples",
+  "theorem_names": [
+    "ModernMath.uniform_boundedness",
+    "ModernMath.open_mapping",
+    "ModernMath.inverse_mapping",
+    "ModernMath.closed_graph",
+    "ModernMath.closed_graph_of_tendsto_zero"
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

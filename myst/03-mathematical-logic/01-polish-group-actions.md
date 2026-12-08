@@ -53,8 +53,8 @@ on $X^G$ by the shift, for every topological space $X$
 (Exercises 3.1.1 and 3.1.2 of {cite}`Gao2009`). If a Polish group $G$ acts
 continuously on a compact Polish space $X$, then $g\mapsto(x\mapsto g\cdot x)$
 is an isomorphism of $G$ with a subgroup of $H(X)$
-(Exercise 3.1.3 of {cite}`Gao2009`). The logic action of $S_\infty$ on spaces of
-countable structures is introduced in {prf:ref}`def-logic-action`.
+(Exercise 3.1.3 of {cite}`Gao2009`). For the logic action of $S_\infty$ on spaces of
+countable structures, see also {prf:ref}`def-logic-action`.
 :::
 
 :::{prf:definition} The logic action

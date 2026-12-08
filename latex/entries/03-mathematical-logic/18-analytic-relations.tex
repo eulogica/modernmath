@@ -8,16 +8,22 @@ of a Borel action of a standard Borel group (Shelah), and there is a universal
 analytic equivalence relation.
 
 \begin{definition}[Linear orders and well-orders of $\mathbb{N}$]\label{def:lo-wo}
-\uses{def:analytic, def:standard-borel}
+\uses{def:standard-borel}
 $\mathrm{LO}\subseteq2^{\mathbb{N}\times\mathbb{N}}$ is the set of linear
-orders of $\mathbb{N}$, a Borel set, and $\mathrm{WO}\subseteq\mathrm{LO}$ the
-set of well-orders of $\mathbb{N}$, which is coanalytic and not analytic
-\cite[Section~1.7]{Gao2009}. The equivalence relation $E_{\omega_1}$ on
-$\mathrm{LO}$ identifies two linear orders if both are not well-orders or if
-they are isomorphic. It is an analytic equivalence relation with $\aleph_1$
-classes, one of which, $\mathrm{LO}\setminus\mathrm{WO}$, is not Borel, and it
-does not have perfectly many classes \cite[Section~9.1]{Gao2009}.
+orders of $\mathbb{N}$, and $\mathrm{WO}\subseteq\mathrm{LO}$ the
+set of well-orders of $\mathbb{N}$ \cite[Section~1.7]{Gao2009}. The equivalence
+relation $E_{\omega_1}$ on $\mathrm{LO}$ identifies two linear orders if both
+are not well-orders or if they are isomorphic \cite[Section~9.1]{Gao2009}.
 \end{definition}
+
+\begin{proposition}[Linear orders, well-orders and $E_{\omega_1}$]\label{prop:lo-wo}
+\uses{def:lo-wo, def:analytic, def:standard-borel}
+The set $\mathrm{LO}$ is Borel, and $\mathrm{WO}$ is coanalytic and not
+analytic \cite[Section~1.7]{Gao2009}. The relation $E_{\omega_1}$ is an
+analytic equivalence relation with $\aleph_1$ classes, one of which,
+$\mathrm{LO}\setminus\mathrm{WO}$, is not Borel, and it does not have
+perfectly many classes \cite[Section~9.1]{Gao2009}.
+\end{proposition}
 
 \begin{theorem}[Burgess]\label{thm:burgess-union}
 \uses{def:analytic}
@@ -53,7 +59,7 @@ families of Borel sets in Definition~\ref{def:omega1-smooth}
 \end{theorem}
 
 \begin{remark}\label{rem:aleph1-classes}
-\uses{thm:burgess-trichotomy, def:lo-wo}
+\uses{thm:burgess-trichotomy, def:lo-wo, prop:lo-wo}
 When an analytic equivalence relation has $\aleph_1$ classes, Borel reducibility
 gives no canonical description of it. Gao compares $E_{\omega_1}$ with the
 relation $F_{\omega_1}$ on $2^{\mathbb{N}}$ that identifies $x$ and $y$ when the
