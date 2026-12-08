@@ -3874,3 +3874,5 @@ H502 ex:dimension-drop-intervals
 920F prop:ellp-not-ksigma
 920G prop:ellp-compact-realisation
 920H prop:ellp-below-ell-infinity
+920I sec:compact-realisations
+920J lem:clipping-increments
