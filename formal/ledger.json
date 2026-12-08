@@ -17,6 +17,23 @@
   }
  },
  {
+  "decl": "ModernMath.IsGenericallyErgodic",
+  "source": "modernmath",
+  "file": "ModernMath/Defs/MathematicalLogic/BorelReducibility.lean",
+  "kind": "def",
+  "line": 51,
+  "labels": [
+   "def:generically-ergodic"
+  ],
+  "sha256": "0406483fd9ed4eed69c021385cf997824769336806d379e57d784519c85f7d69",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
   "decl": "ModernMath.uniform_boundedness",
   "source": "modernmath",
   "file": "ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean",
@@ -94,6 +111,23 @@
    "thm:closed-graph"
   ],
   "sha256": "80fe0335f876bb4e268c738c05e93d95a4287e3ec2a962482654dea869825794",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.not_isSmooth_of_isGenericallyErgodic",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/BorelReducibility.lean",
+  "kind": "theorem",
+  "line": 45,
+  "labels": [
+   "prop:generically-ergodic-not-smooth"
+  ],
+  "sha256": "b9ea68eb6ccd5e57551d3876e1feb6a226e38f1a02786106f363b5e6de49277c",
   "group": 1,
   "review": "",
   "upstream": {
@@ -315,6 +349,23 @@
    "cor:weakly-bounded"
   ],
   "sha256": "a6a44c1da5771fcb59533341b290a2855ef3efd93b9c4be60b135347bcf03450",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.not_isSmooth_of_isGenericallyErgodic",
+  "source": "modernmath",
+  "file": "ModernMath/Statements/MathematicalLogic/BorelReducibility.lean",
+  "kind": "theorem",
+  "line": 43,
+  "labels": [
+   "prop:generically-ergodic-not-smooth"
+  ],
+  "sha256": "c947c98bff918982aedaccaee851d4abdab9cd4997974e4d996e733eacaaffcf",
   "group": 1,
   "review": "",
   "upstream": {
