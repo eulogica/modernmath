@@ -57,7 +57,10 @@ equivalence relations are realised on [compact spaces](#sec-compact-realisations
 classification problems from algebra, dynamics and geometric group theory. The entries of proofs,
 from [](#sec-proofs-polish-subgroups) to [](#sec-proofs-operator-ranges),
 reproduce the proofs of the results on Polish subgroups and operator ranges from
-the paper in which they appear.
+the paper in which they appear, and the two that follow them
+([](#sec-proofs-qi-isomorphism) and [](#sec-proofs-qi-ksigma)) the proofs of the
+results on quasi-isometry of finitely generated groups that the map of Borel reducibility
+draws from two papers of LogicArtificialis.
 
 These entries rely on the area
 [Topological groups, Lie groups](#sec-about-topological-groups) for Polish
@@ -89,6 +92,8 @@ $G/H$ is the space of left cosets $gH$, as in {cite}`BeckerKechris1996`. In
 [](#sec-proofs-polish-subgroups) to [](#sec-proofs-operator-ranges), which
 reproduce the paper {cite}`LupiniPolishSubgroupsArXiv2026`, the conventions of
 the paper apply: $\mathbb{N}=\{1,2,\dots\}$ and $\omega=\{0,1,\dots\}$.
+In [](#sec-proofs-qi-isomorphism) and [](#sec-proofs-qi-ksigma) the conventions of
+the papers they reproduce apply, as each of them fixes them in its first subsections.
 
 ```{toctree}
 :maxdepth: 1

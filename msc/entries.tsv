@@ -44,6 +44,8 @@ stem	primary	secondary	note
 03-mathematical-logic/38-proofs-existence	03E15		
 03-mathematical-logic/39-proofs-frechet-banach	03E15	47A05 46A04	
 03-mathematical-logic/40-proofs-operator-ranges	03E15	47A05	
+03-mathematical-logic/41-proofs-qi-isomorphism	03E15	20F65 20F67 20E08	proofs of LogicArtificialis's reductions of E_infinity and E_1 to quasi-isometry of finitely generated groups
+03-mathematical-logic/42-proofs-qi-ksigma	03E15	20F65 20F06 20F67	proofs that quasi-isometry of finitely generated groups is universal K_sigma and that virtual isomorphism reduces continuously to it
 06-order/01-partially-ordered-groups	06F15	20F60	
 06-order/02-bi-orderable-groups	06F15	20F60	
 06-order/03-archimedean-groups	06F15	06F20	Hölder: Archimedean groups are abelian
