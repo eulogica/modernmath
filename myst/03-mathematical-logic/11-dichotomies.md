@@ -23,8 +23,8 @@ Hence
 $$
 \mathrm{id}(1)<_B\mathrm{id}(2)<_B\cdots<_B\mathrm{id}(\mathbb{N})<_B\mathrm{id}(2^{\mathbb{N}})
 $$
-is an initial segment of the Borel equivalence relations under $\leq_B$, and
-every Borel equivalence relation not in this list lies above
+is an initial segment of the Borel equivalence relations on nonempty Polish
+spaces under $\leq_B$, and every such relation not in this list lies above
 $\mathrm{id}(2^{\mathbb{N}})$ {cite}`AdamsKechris2000`,
 (Theorem 5.4.2 of {cite}`Gao2009`).
 :::
@@ -61,8 +61,9 @@ The relations
 $$
 \mathrm{id}(1)<_B\mathrm{id}(2)<_B\cdots<_B\mathrm{id}(\mathbb{N})<_B\mathrm{id}(2^{\mathbb{N}})<_BE_0
 $$
-form an initial segment of the Borel equivalence relations under $\leq_B$, and
-$E_0\leq_BE$ for every Borel equivalence relation $E$ not in this list
+form an initial segment of the Borel equivalence relations on nonempty Polish
+spaces under $\leq_B$, and $E_0\leq_BE$ for every such relation $E$ not in this
+list
 {cite}`AdamsKechris2000`.
 :::
 
@@ -117,8 +118,8 @@ hypersmooth Borel equivalence relations are therefore $E_0$ and $E_1$.
 :::{prf:theorem} {cite:t}`KechrisLouveau1997`
 :label: thm-nodes
 
-Call a Borel equivalence relation $E$ a *node* if $E\leq_BF$ or
-$F\leq_BE$ for every Borel equivalence relation $F$. The only nodes are
+Call a Borel equivalence relation $E$ on a nonempty Polish space a
+*node* if $E\leq_BF$ or $F\leq_BE$ for every such relation $F$. The only nodes are
 $\mathrm{id}(n)$ for $1\leq n\leq\aleph_0$, $\mathrm{id}(2^{\mathbb{N}})$ and
 $E_0$ (Theorem 2 of {cite}`KechrisLouveau1997`).
 :::
@@ -128,7 +129,7 @@ $E_0$ (Theorem 2 of {cite}`KechrisLouveau1997`).
 
 Kechris and Louveau deduce that, apart from the trivial pairs
 $(\mathrm{id}(n),\mathrm{id}(n+1))$, the only pairs $E<_BE^*$ of Borel
-equivalence relations such that every Borel $F$ satisfies $F\leq_BE$ or
+equivalence relations on nonempty Polish spaces such that every such $F$ satisfies $F\leq_BE$ or
 $E^*\leq_BF$ are those given by Silver's theorem and by the
 Harrington–Kechris–Louveau theorem, $(\mathrm{id}(\mathbb{N}),\mathrm{id}(2^{\mathbb{N}}))$
 and $(\mathrm{id}(2^{\mathbb{N}}),E_0)$ {cite}`KechrisLouveau1997`.
