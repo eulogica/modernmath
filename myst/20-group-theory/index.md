@@ -3,9 +3,10 @@
 
 This area of [ModernMath](#sec-modernmath) is the area 20-XX of MSC2020, the
 Mathematics Subject Classification. Its entries treat automorphism groups of
-countable structures, profinite groups and one-sided orders on groups, and the
-classification of finitely generated groups and of countable abelian groups,
-measured by Borel reducibility.
+countable structures, profinite groups, groups acting on trees and one-sided orders on
+groups, the geometric group theory of small cancellation, quasi-isometries and
+hyperbolic groups, and the classification of finitely generated groups and of
+countable abelian groups, measured by Borel reducibility.
 Permanent tags assigned in this area begin with E; items that already had a
 tag keep it.
 
@@ -15,12 +16,16 @@ the [tree of ModernMath](https://modernmath.com/msc/20-XX/) shows the area
 with its sub-areas and subjects. *20Bxx Permutation groups* treats
 [automorphism groups of countable structures](#sec-automorphism-groups).
 *20Exx Structure and classification of infinite or finite groups* treats
-[profinite groups](#sec-profinite). *20Fxx Special aspects of infinite or
+[profinite groups](#sec-profinite) and [groups acting on trees](#sec-groups-acting-on-trees), with
+amalgamated free products, HNN extensions and graphs of groups. *20Fxx Special aspects of infinite or
 finite groups* turns to [left-orderable groups](#sec-left-orderable) and
 [the criteria for left-orderability](#sec-orderability-criteria), the
 [realisation of orders by actions on the line](#sec-dynamical-realisation),
-[Conradian orders](#sec-conradian) and [spaces of orders](#sec-spaces-of-orders),
-and ends with the
+[Conradian orders](#sec-conradian) and [spaces of orders](#sec-spaces-of-orders);
+then to [small cancellation](#sec-small-cancellation),
+[quasi-isometries of finitely generated groups](#sec-quasi-isometries),
+[hyperbolic groups and patterns of geodesics](#sec-hyperbolic-groups) and
+[acylindrically hyperbolic groups](#sec-acylindrically-hyperbolic), and ends with the
 [classification of finitely generated groups](#sec-fg-groups-classification) up to
 isomorphism, commensurability, virtual isomorphism and quasi-isometry.
 *20Kxx Abelian groups* treats the
@@ -60,6 +65,10 @@ group $G$ is $1_G$, and *isomorphic* means isomorphic as topological groups
 of a group $G$ is $e_G$, or $e$, compact groups are Hausdorff, and a space is
 *totally disconnected* if its connected components are points, as in
 Chapter I, §11, no. 5 of {cite}`Bourbaki1989`.
+In [](#sec-groups-acting-on-trees)–[](#sec-acylindrically-hyperbolic),
+graphs are graphs in the sense of Serre ({prf:ref}`def-serre-graph`), with an
+inverse for every edge; metric graphs, such as Cayley graphs, have edges of length one;
+and actions of groups on metric spaces are by isometries.
 
 ```{toctree}
 :maxdepth: 1
