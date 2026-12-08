@@ -86,6 +86,7 @@ const EDGES = [
   ["E0", "l1", "s"],
   ["l1", "l2", "s"],
   ["l2", "orb", "s"],
+  ["l2", "Elinf", "s"],
   ["c0", "orb", "s"],
   ["graphs", "iso0", "s"],
   ["iso0", "orb", "n"],
@@ -93,6 +94,9 @@ const EDGES = [
   ["Elinf", "Sig", "s"],
   ["meas", "Sig", "s"]
 ];
+
+// Bend points of the arrows that would otherwise cross a box (MAP_ROUTES in the script).
+const ROUTES = { "l2>Elinf": [[730, 140]] };
 
 function el(tag, attrs, parent) {
   const e = document.createElementNS(NS, tag);
@@ -183,6 +187,12 @@ function render({ el: host }) {
     const c = (w) => Math.min(ux ? (w / 2) / Math.abs(ux) : 1e9, uy ? (BOX_H / 2) / Math.abs(uy) : 1e9) + 3;
     return [x1 + ux * c(w1), y1 + uy * c(w1), x2 - ux * (c(w2) + 1), y2 - uy * (c(w2) + 1)];
   }
+  function cut(k, p, q, extra) {
+    const w = byId[k][3], dx = q[0] - p[0], dy = q[1] - p[1], L = Math.hypot(dx, dy);
+    const ux = dx / L, uy = dy / L;
+    const c = Math.min(ux ? (w / 2) / Math.abs(ux) : 1e9, uy ? (BOX_H / 2) / Math.abs(uy) : 1e9) + 3 + extra;
+    return [p[0] + ux * c, p[1] + uy * c];
+  }
 
   function update() {
     svg.textContent = "";
@@ -196,13 +206,21 @@ function render({ el: host }) {
     const down = picked ? closure(picked, false) : null, up = picked ? closure(picked, true) : null;
     const lit = (k) => !picked || k === picked || down.has(k) || up.has(k);
     for (const [a, b, st] of edges()) {
-      const [x1, y1, x2, y2] = clip(a, b);
       const on = !picked || ((a === picked || down.has(a)) && (b === picked || down.has(b))) ||
                  ((a === picked || up.has(a)) && (b === picked || up.has(b)));
       const c = !on ? faint : st === "p" ? preC : ink;
-      el("line", { x1, y1, x2, y2, stroke: c, "stroke-width": st === "p" ? 1.6 : 1.3,
-                   "stroke-dasharray": st === "n" ? "5 4" : "none",
-                   "marker-end": `url(#${!on ? "a-faint" : st === "p" ? "a-pre" : "a-ink"})` }, svg);
+      const style = { stroke: c, "stroke-width": st === "p" ? 1.6 : 1.3,
+                      "stroke-dasharray": st === "n" ? "5 4" : "none",
+                      "marker-end": `url(#${!on ? "a-faint" : st === "p" ? "a-pre" : "a-ink"})` };
+      const via = ROUTES[`${a}>${b}`];
+      if (via) {
+        const pa = [byId[a][1], byId[a][2]], pb = [byId[b][1], byId[b][2]];
+        const pts = [cut(a, pa, via[0], 0), ...via, cut(b, pb, via[via.length - 1], 1)];
+        el("polyline", { points: pts.map(([x, y]) => `${x},${y}`).join(" "), fill: "none", ...style }, svg);
+        continue;
+      }
+      const [x1, y1, x2, y2] = clip(a, b);
+      el("line", { x1, y1, x2, y2, ...style }, svg);
     }
     for (const [k, x, y, w, kind, segs, name] of NODES) {
       const g = el("g", { class: "node", tabindex: 0, role: "button", "aria-label": name }, svg);

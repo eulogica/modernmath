@@ -80,7 +80,7 @@ The relations of {prf:ref}`def-map-relations` and of earlier entries, with an ar
    $E_\infty<_BE_\infty^{\mathbb{N}}\leq_B{=^+}<_B{=^{2+}}<_B{=^{3+}}<_B{\cong_{\mathrm{graphs}}}$;
    ${=^+}\leq_B{\equiv_m}$; and
    ${=^+}\leq_B{\cong_{\mathrm{CMS}}}\leq_B{\cong_{\mathrm{graphs}}}$.
-1. $E_0<_BE_{\ell^1}<_BE_{\ell^2}<_BE_{\mathrm{orb}}$ and
+1. $E_0<_BE_{\ell^1}<_BE_{\ell^2}<_BE_{\mathrm{orb}}$, $E_{\ell^2}<_BE_{\ell^\infty}$ and
    $E_{c_0}<_BE_{\mathrm{orb}}$;
    ${\cong_{\mathrm{graphs}}}\sim_B{\cong_{\mathrm{LO}}}\sim_B{\cong_{\mathrm{TFA}}}$;
    and ${\cong_{\mathrm{graphs}}}<_B{\cong^0_i}\leq_BE_{\mathrm{orb}}$.
@@ -204,6 +204,7 @@ action of $c_0$ ({prf:ref}`def-ellp`), hence Borel reducible to
 $E_{\mathrm{orb}}$ ({prf:ref}`thm-universal-orbit-er`); it is Borel, since
 $c_0=\{x : \forall k\,\exists m\,\forall n\geq m\ |x_n|\leq 2^{-k}\}$ is a
 $\boldsymbol{\Pi}^0_3$ subset of $\mathbb{R}^{\mathbb{N}}$, so the reduction is strict.
+By {prf:ref}`prop-ellp-below-ell-infinity`, $E_{\ell^2}<_BE_{\ell^\infty}$.
 The classes of countable graphs and of countable linear orders are Borel complete
 ({prf:ref}`thm-graphs-complete` and {prf:ref}`thm-friedman-stanley-complete`), so
 ${\cong_{\mathrm{graphs}}}\sim_B{\cong_{\mathrm{LO}}}$. By

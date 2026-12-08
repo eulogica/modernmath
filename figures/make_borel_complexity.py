@@ -216,10 +216,17 @@ MAP_EDGES = [
     ("E0", "E0N", "s"), ("E0N", "c0", "s"), ("E0N", "EinfN", "n"), ("Einf", "EinfN", "s"),
     ("EinfN", "plus", "n"), ("plus", "plus2", "s"), ("plus2", "plus3", "s"),
     ("plus3", "graphs", "s"), ("plus", "meas", "n"), ("plus", "CMS", "n"), ("CMS", "graphs", "n"),
-    ("E0", "l1", "s"), ("l1", "l2", "s"), ("l2", "orb", "s"), ("c0", "orb", "s"),
+    ("E0", "l1", "s"), ("l1", "l2", "s"), ("l2", "orb", "s"), ("l2", "Elinf", "s"), ("c0", "orb", "s"),
     ("graphs", "iso0", "s"), ("iso0", "orb", "n"),
     ("orb", "Sig", "s"), ("Elinf", "Sig", "s"), ("meas", "Sig", "s"),
 ]
+
+# Bend points of the arrows that would otherwise cross a box: the arrow runs from its
+# source through these points to its target. myst/widgets/reducibility-map.mjs repeats
+# them (ROUTES).
+MAP_ROUTES = {
+    ("l2", "Elinf"): [(730, 140)],
+}
 
 
 def map_box_width(plain):
@@ -250,7 +257,26 @@ def reducibility_map():
             return min(tx, ty) + 3
         return x1 + ux * c(a), y1 + uy * c(a), x2 - ux * (c(b) + 1), y2 - uy * (c(b) + 1)
 
+    def cut(k, p, q, extra):
+        """The point where the arrow from the centre p of box k towards q leaves it."""
+        dx, dy = q[0] - p[0], q[1] - p[1]
+        L = (dx * dx + dy * dy) ** 0.5
+        ux, uy = dx / L, dy / L
+        tx = (width[k] / 2) / abs(ux) if ux else 1e9
+        ty = (H / 2) / abs(uy) if uy else 1e9
+        c = min(tx, ty) + 3 + extra
+        return p[0] + ux * c, p[1] + uy * c
+
     for a, b, st in MAP_EDGES:
+        if (a, b) in MAP_ROUTES:
+            via = MAP_ROUTES[(a, b)]
+            pts = [cut(a, pos[a], via[0], 0)] + via + [cut(b, pos[b], via[-1], 1)]
+            colour, w, dash, mark = {"s": (INK, 1.3, "", "arrow"), "n": (INK, 1.3, ' stroke-dasharray="5 4"', "arrow"),
+                                     "p": (ORANGE, 1.6, "", "arrow-pre")}[st]
+            coords = " ".join(f"{x:.1f},{y:.1f}" for x, y in pts)
+            body.append(f'<polyline points="{coords}" fill="none" stroke="{colour}" '
+                        f'stroke-width="{w}"{dash} marker-end="url(#{mark})"/>')
+            continue
         x1, y1, x2, y2 = clip(a, b)
         if st == "s":
             body.append(line(x1, y1, x2, y2, width=1.3, arrow=True))
