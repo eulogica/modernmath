@@ -1,0 +1,27 @@
+# The way upstream of ModernMath's own Lean code (formal/README.md, "The way upstream").
+#
+# Where a declaration is meant to go follows from its folder under formal/lean:
+# ModernMath/ForMathlib/ goes to Mathlib, and the Defs, Statements and Proofs files of the
+# entries go to Tau Ceti, as the Lean code of a roadmap (LEAN-PLAN.md). Every declaration
+# starts as a candidate. A record below sets a later stage, for one declaration (decl and
+# file) or for every declaration of a file (file alone); a record for a declaration
+# overrides the record for its file, and a later record overrides an earlier one.
+#
+#   stage: revising   being revised for its target (for instance after a discussion on the
+#                     Lean Zulip, or to meet Tau Ceti's guidance for roadmaps)
+#          proposed   proposed: a pull request to Mathlib, or a roadmap proposed to Tau Ceti
+#          accepted   accepted there; ModernMath then imports it and drops its own copy
+#   link:  the pull request, the roadmap or the discussion (required for proposed and
+#          accepted)
+#   target: mathlib or tauceti, only when the folder does not say it
+#   date, note: optional
+#
+# An AI tool may add or change a record only in a pull request that the editor approves.
+#
+# Example:
+#   - file: ModernMath/ForMathlib/Analysis/Normed/Operator/Complemented.lean
+#     stage: proposed
+#     link: https://github.com/leanprover-community/mathlib4/pull/00000
+#     date: 2027-01-15
+
+upstream: []

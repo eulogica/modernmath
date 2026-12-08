@@ -5,6 +5,9 @@
                                formalise them, checked by hand (see README.md)
     formal/data/<source>.json  what ModernMath reproduces of those declarations
                                (written by locate.py and by the Lean extraction)
+    formal/lean/ModernMath     ModernMath's own Lean code (source "modernmath"), read
+                               as it is, with its reviews (formal/reviews.yaml, through
+                               ledger.py) and its way upstream (formal/upstream.yaml)
     formal/vendor/             unmodified copies of the lists, with their licences
 
 Used by latex/tools/postprocess.py, latex/tools/proof_tree_page.py and
@@ -31,6 +34,86 @@ MATCHES = {
 }
 # The matches that count a statement as formalised (in the proof trees and counts).
 FORMALISED = {"same", "general", "definition"}
+# The libraries whose links count: Mathlib, and Tau Ceti, whose code ModernMath accepts as
+# it is (LEAN-PLAN.md, "Decided"). ModernMath's own code counts through its certificates
+# and reviewed statements, not through a link (LEAN-PLAN.md, "What a reader will see").
+COUNTING_SOURCES = {"mathlib", "tauceti"}
+
+# Where a declaration of Lean code comes from, as told to readers: (flag, explanation).
+PROVENANCE = {
+    "mathlib": ("Mathlib", "imported from Mathlib, the community library of formalised "
+                "mathematics, whose maintainers review its code before it is merged"),
+    "tauceti": ("Tau Ceti", "imported from Tau Ceti, a library downstream of Mathlib written by "
+                "AI contributors and checked by machine, which ModernMath accepts without review"),
+    "modernmath": ("ModernMath", "native to ModernMath: written for the encyclopaedia, in "
+                   "formal/lean, and meant, after revision, for Mathlib or for Tau Ceti"),
+}
+
+# The way upstream of ModernMath's own Lean code (formal/upstream.yaml): where it is meant
+# to go, by its folder, and how far it has gone.
+UPSTREAM = FORMAL / "upstream.yaml"
+TARGETS = {"mathlib": "Mathlib", "tauceti": "Tau Ceti"}
+STAGES = ("candidate", "revising", "proposed", "accepted")
+
+
+def upstream_target(file):
+    """Where a file of formal/lean is meant to go: Mathlib for ModernMath/ForMathlib/, whose
+    files mirror Mathlib's layout and depend only on Mathlib; Tau Ceti, as the Lean code of
+    a roadmap, for the Defs, Statements and Proofs files of the entries."""
+    return "mathlib" if file.startswith("ModernMath/ForMathlib/") else "tauceti"
+
+
+def upstream_records():
+    doc = yaml.safe_load(UPSTREAM.read_text()) if UPSTREAM.exists() else None
+    return (doc or {}).get("upstream") or []
+
+
+def upstream_of(decl, file, records=None):
+    """The way upstream of a declaration of formal/lean in file: the last record for it,
+    else the last record for its whole file, else a candidate for the target of its
+    folder. A dict with target and stage, and link, date and note when the record has
+    them."""
+    records = upstream_records() if records is None else records
+    mine = [r for r in records if isinstance(r, dict) and r.get("file") == file and r.get("decl") == decl]
+    whole = [r for r in records if isinstance(r, dict) and r.get("file") == file and not r.get("decl")]
+    r = (mine or whole or [{}])[-1]
+    out = dict(target=r.get("target") or upstream_target(file), stage=r.get("stage") or "candidate")
+    for k in ("link", "date", "note"):
+        if r.get(k):
+            out[k] = str(r[k])
+    return out
+
+
+def upstream_phrase(u):
+    """How far a declaration has gone upstream, in words."""
+    to = TARGETS[u["target"]]
+    road = "Mathlib" if u["target"] == "mathlib" else "a Tau Ceti roadmap"
+    return {"candidate": f"candidate for {road}",
+            "revising": f"being revised for {road}",
+            "proposed": f"proposed to {to}",
+            "accepted": f"accepted in {to}"}[u["stage"]]
+
+
+def native_flags(it):
+    """The review and the way upstream of a declaration of ModernMath's own code (an item
+    of Formal.native), as flags [(css class, text, explanation, link or None)]."""
+    if it["group"] == 2:
+        review = ("review-done", f"reviewed by {it['review']}",
+                  "a person has read this code against the encyclopaedia (formal/reviews.yaml)",
+                  None)
+    elif it["review"]:
+        review = ("review-none", "changed since its review",
+                  "the code has changed since a person read it, so it awaits a new review "
+                  "(formal/reviews.yaml)", None)
+    else:
+        review = ("review-none", "not reviewed by a person",
+                  "no person has read this code against the encyclopaedia yet "
+                  "(formal/reviews.yaml)", None)
+    u = it["upstream"]
+    upstream = (f"upstream-{u['stage']}", upstream_phrase(u),
+                "the way of this code to Mathlib or Tau Ceti (formal/upstream.yaml)"
+                + (f": {u['note']}" if u.get("note") else ""), u.get("link"))
+    return [review, upstream]
 
 
 def sources():
@@ -63,9 +146,9 @@ def data():
 
 
 def status(label_links):
-    """The strongest match among a statement's links, or None."""
+    """The strongest match among a statement's links to Mathlib and Tau Ceti, or None."""
     order = ["same", "general", "definition", "partial", "statement", "related"]
-    found = [l["match"] for l in label_links]
+    found = [l["match"] for l in label_links if l["source"] in COUNTING_SOURCES]
     return next((m for m in order if m in found), None)
 
 
@@ -141,6 +224,21 @@ def note_html(note, ref):
     return "".join(out)
 
 
+def flags_html(flags):
+    """Flags (Formal.flags, native_flags) as badges, each explained in its title."""
+    out = []
+    for cls, text, about, link in flags:
+        badge = f'<span class="lean-flag {cls}" title="{html.escape(about)}">{html.escape(text)}</span>'
+        out.append(f'<a href="{html.escape(link)}">{badge}</a>' if link else badge)
+    return " ".join(out)
+
+
+def flags_markdown(flags):
+    """Flags as words for MyST, such as "ModernMath; not reviewed by a person; candidate
+    for a Tau Ceti roadmap"."""
+    return "; ".join(f"[{text}]({link})" if link else text for _, text, _, link in flags)
+
+
 def note_markdown(note):
     """A note for MyST: \\ref{label} becomes a reference to the label's anchor."""
     return re.sub(r"(\w+)~\\ref\{([^}]+)\}",
@@ -177,7 +275,50 @@ class Formal:
         return out
 
     def info(self, source, decl):
+        if source == "modernmath":
+            return self.native_info(decl)
         return self.data.get(source, {}).get("declarations", {}).get(decl, {})
+
+    @property
+    def native(self):
+        """Every declaration of ModernMath's own Lean code (formal/lean/ModernMath), as
+        formal/tools/ledger.py reads it: decl, file (under formal/lean), kind, line, start,
+        end, code, labels, copyright, authors, its group and review in the ledger, and its
+        way upstream."""
+        if not hasattr(self, "_native"):
+            import ledger  # here, since ledger imports this module
+            records = upstream_records()
+            self._native = ledger.classify(ledger.native(), ledger.reviews())
+            for it in self._native:
+                it["upstream"] = upstream_of(it["decl"], it["file"], records)
+        return self._native
+
+    def native_info(self, decl):
+        """The declaration of ModernMath's own code named decl: the one in a Defs or
+        Statements file when a Proofs file repeats it, since statements are what readers
+        compare with the encyclopaedia."""
+        found = sorted((it for it in self.native if it["decl"] == decl),
+                       key=lambda it: "/Proofs/" in it["file"])
+        return found[0] if found else {}
+
+    def decl_url(self, source, decl):
+        """Where a reader can read a declaration: its documentation, or, for a library
+        without documentation pages such as ModernMath's own, its source."""
+        src = self.sources[source]
+        if src.get("docs"):
+            return docs_url(src, decl)
+        info = self.info(source, decl)
+        return source_url(src, info) if info.get("file") else src["repository"]
+
+    def flags(self, source, decl):
+        """The flags of a declaration shown to readers: [(css class, text, explanation,
+        link or None)]. Its provenance; for ModernMath's own code, also its review by a
+        person (formal/reviews.yaml) and its way upstream (formal/upstream.yaml)."""
+        name, about = PROVENANCE[source]
+        out = [(f"prov-{source}", name, about, None)]
+        if source == "modernmath" and self.native_info(decl):
+            out += native_flags(self.native_info(decl))
+        return out
 
     def status(self, label):
         return status(self.links.get(label, []))

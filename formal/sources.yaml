@@ -39,6 +39,19 @@ tauceti:
   docs: https://taucetiproject.github.io/TauCeti/docs/find/#doc/{decl}
   source: https://github.com/TauCetiProject/TauCeti/blob/{commit}/{file}#L{line}-L{end}
 
+modernmath:
+  name: ModernMath
+  about: ModernMath's own Lean library (formal/lean), written for the encyclopaedia and meant, after revision, for Mathlib or for Tau Ceti
+  kind: native
+  # Read from this repository as it is, not from a pinned commit: links point to the
+  # files on the main branch.
+  repository: https://github.com/eulogica/modernmath
+  commit: main
+  licence: Apache License 2.0
+  licence_url: https://github.com/eulogica/modernmath/blob/main/formal/lean/LICENSE
+  copyright: each file's own notice (shown with every declaration)
+  source: https://github.com/eulogica/modernmath/blob/{commit}/formal/lean/{file}#L{line}-L{end}
+
 1000-plus:
   name: 1000+ theorems
   about: a list of more than a thousand named theorems, by Wikidata identifier, and of their formalisations in Lean, Isabelle, Rocq, Metamath and other systems

@@ -10,7 +10,11 @@
   ],
   "sha256": "b1a0cc9ed441cb0ba74ec582fa063a71a731c299368ce43b1a2d03c8c2c43c04",
   "group": 1,
-  "review": ""
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
  },
  {
   "decl": "ModernMath.uniform_boundedness",
@@ -23,7 +27,11 @@
   ],
   "sha256": "422b9bea7b26f7f75ea601959ffedf91d43e6c66539fc2d98bad15f6e00a63bf",
   "group": 1,
-  "review": ""
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
  },
  {
   "decl": "ModernMath.open_mapping",
@@ -36,7 +44,11 @@
   ],
   "sha256": "78352bf54a5a6cef42acb3ebaf151237cb6eeb6d9342529127691699435cc6b9",
   "group": 1,
-  "review": ""
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
  },
  {
   "decl": "ModernMath.inverse_mapping",
@@ -49,7 +61,11 @@
   ],
   "sha256": "021a1def1b7cb470d63bc088e26fee584571932558ae07ac3db125db6d9b42c3",
   "group": 1,
-  "review": ""
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
  },
  {
   "decl": "ModernMath.closed_graph",
@@ -62,7 +78,11 @@
   ],
   "sha256": "5341021c90bde57e687044e13a9f5324a09066dccbff2c39c344967075e12f5b",
   "group": 1,
-  "review": ""
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
  },
  {
   "decl": "ModernMath.closed_graph_of_tendsto_zero",
@@ -75,7 +95,11 @@
   ],
   "sha256": "80fe0335f876bb4e268c738c05e93d95a4287e3ec2a962482654dea869825794",
   "group": 1,
-  "review": ""
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
  },
  {
   "decl": "ModernMath.uniform_boundedness",
@@ -88,7 +112,11 @@
   ],
   "sha256": "7505f40b01a70b031952db1367aef50718ec52e0e3d105e04515842ea707bccb",
   "group": 1,
-  "review": ""
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
  },
  {
   "decl": "ModernMath.uniform_boundedness_isMeagre",
@@ -101,7 +129,11 @@
   ],
   "sha256": "d1cf997c19ec413f2f46471ec98aac8f512e7f4b832b5f3b9c669c74ce423dc6",
   "group": 1,
-  "review": ""
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
  },
  {
   "decl": "ModernMath.banach_steinhaus_limit",
@@ -114,7 +146,11 @@
   ],
   "sha256": "0ff91b1cf0d686a5bf84eec61a94344a7fc9ef59e716c8bb5b9c67539d668dfb",
   "group": 1,
-  "review": ""
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
  },
  {
   "decl": "ModernMath.open_mapping",
@@ -127,7 +163,11 @@
   ],
   "sha256": "73dacf4d04592eca6265ed35281e318ac56b9e15276c61ece17fba94d20ab79a",
   "group": 1,
-  "review": ""
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
  },
  {
   "decl": "ModernMath.inverse_mapping",
@@ -140,7 +180,11 @@
   ],
   "sha256": "4ef98729bedfbd1fdb293063785d2d372e80c7a9c2458d475ebe25723f0c4e5d",
   "group": 1,
-  "review": ""
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
  },
  {
   "decl": "ModernMath.quotient_ker_equiv",
@@ -153,7 +197,11 @@
   ],
   "sha256": "dbae124c60e770cd714ebc83ad4aba8cfe178d775a92cb238b114c6516c4704b",
   "group": 1,
-  "review": ""
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
  },
  {
   "decl": "ModernMath.norm_le_of_bounded_linearEquiv",
@@ -166,7 +214,11 @@
   ],
   "sha256": "b0f0090945ab86b038936cc1202096068ff466035dc95e8f47ab4dc2f613090d",
   "group": 1,
-  "review": ""
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
  },
  {
   "decl": "ModernMath.closed_graph",
@@ -179,7 +231,11 @@
   ],
   "sha256": "c268173196b3159cff1b05226ab517aea08c7af64512e3074e4b14a12bc59fbe",
   "group": 1,
-  "review": ""
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
  },
  {
   "decl": "ModernMath.closed_graph_of_tendsto_zero",
@@ -192,7 +248,11 @@
   ],
   "sha256": "5e1e1a5653cb7726ce2ee7b9a84132e539f5c2ed0fae8baffc05b67c74f575f0",
   "group": 1,
-  "review": ""
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
  },
  {
   "decl": "ModernMath.isComplementedSubspace_iff",
@@ -205,7 +265,11 @@
   ],
   "sha256": "a61487e5110337b50344270a3a0d7cbbca751a1988165d1da96421c767b1ca70",
   "group": 1,
-  "review": ""
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
  },
  {
   "decl": "ModernMath.complement_of_idempotent",
@@ -218,7 +282,11 @@
   ],
   "sha256": "5a9dfbf7af43f3a81a7d3aa71109977a340ed6288a8e0dc1d33fd0a03634d8f9",
   "group": 1,
-  "review": ""
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
  },
  {
   "decl": "ModernMath.isBounded_iff_forall_dual",
@@ -231,7 +299,11 @@
   ],
   "sha256": "aa1b1804f66b5b70f19716e8f128b1003e6ef29d70f1bd8bf86156d783588c58",
   "group": 1,
-  "review": ""
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
  },
  {
   "decl": "ModernMath.isBounded_iff_forall_apply",
@@ -244,7 +316,11 @@
   ],
   "sha256": "a6a44c1da5771fcb59533341b290a2855ef3efd93b9c4be60b135347bcf03450",
   "group": 1,
-  "review": ""
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
  },
  {
   "decl": "BaireSpace.of_completelyPseudoMetrizable",

@@ -1,6 +1,8 @@
 """Check formal/: every link names a statement of the encyclopaedia, a known source,
 an allowed match and a check date, and every linked declaration was located at the
-pinned commit (formal/data/). Run by the build workflow.
+pinned commit (formal/data/), or, for ModernMath's own code, exists in formal/lean; and
+every record of formal/upstream.yaml names a file or declaration of formal/lean, a stage,
+and a link where the stage needs one. Run by the build workflow.
 
     python3 formal/tools/check.py
 """
@@ -10,9 +12,41 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import formal  # noqa: E402
+import ledger  # noqa: E402
 
 sys.path.insert(0, str(formal.ROOT / "latex" / "tools"))
 import layout  # noqa: E402
+
+
+def upstream_problems(native):
+    """The records of formal/upstream.yaml that do not name a file or declaration of
+    formal/lean, a stage after candidate, a link for a proposal, or a known target."""
+    files = {it["file"] for it in native}
+    decls = {(it["file"], it["decl"]) for it in native}
+    keys = {"file", "decl", "stage", "target", "link", "date", "note"}
+    out = []
+    for i, r in enumerate(formal.upstream_records(), 1):
+        where = f"formal/upstream.yaml, record {i}"
+        if not isinstance(r, dict):
+            out.append(f"{where}: a record is a mapping (file, stage, ...)")
+            continue
+        if set(r) - keys:
+            out.append(f"{where}: unknown keys {', '.join(sorted(set(r) - keys))}")
+        if r.get("file") not in files:
+            out.append(f"{where}: file {r.get('file')} is not a file of formal/lean/ModernMath "
+                       "(give its path under formal/lean)")
+        elif r.get("decl") and (r["file"], r["decl"]) not in decls:
+            out.append(f"{where}: {r['decl']} is not declared in {r['file']}")
+        if r.get("stage") not in formal.STAGES[1:]:
+            out.append(f"{where}: stage must be one of {', '.join(formal.STAGES[1:])} "
+                       "(a declaration without a record is a candidate)")
+        if r.get("stage") in ("proposed", "accepted") and not r.get("link"):
+            out.append(f"{where}: give the link of the proposal (link: https://...)")
+        if r.get("target") and r["target"] not in formal.TARGETS:
+            out.append(f"{where}: target must be one of {', '.join(formal.TARGETS)}")
+        if r.get("date") and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(r["date"])):
+            out.append(f"{where}: give the date as YYYY-MM-DD")
+    return out
 
 
 def main():
@@ -28,6 +62,8 @@ def main():
         if src in sources and d["commit"] != sources[src].get("commit"):
             problems.append(f"formal/data has {src} at {d['commit']}, sources.yaml pins "
                             f"{sources[src].get('commit')}: run formal/tools/locate.py")
+    native = ledger.native()
+    native_decls = {it["decl"] for it in native}
     links = formal.links()
     count = 0
     for label, ls in links.items():
@@ -56,6 +92,11 @@ def main():
                     elif info.get("exported") is False:
                         problems.append(f"{where}: {d} is private to its file (module system), so "
                                         "readers cannot see it; link an exported declaration")
+            if sources[l["source"]].get("kind") == "native":
+                for d in l["decls"]:
+                    if d not in native_decls:
+                        problems.append(f"{where}: {d} is not a declaration of formal/lean/ModernMath")
+    problems += upstream_problems(native)
     for p in problems:
         print(p)
     if problems:

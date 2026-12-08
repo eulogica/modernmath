@@ -232,6 +232,10 @@ after changing the Lean library or the links, and commit the result: the build f
 when the ledger is out of date. A review is recorded in `formal/reviews.yaml` only by
 the person who made it; never add, change or remove a record yourself, and never move
 code into the second group by any other means (formal/README.md, "The ledger").
+`formal/upstream.yaml` records how far ModernMath's own code has gone towards Mathlib or
+Tau Ceti (revising, proposed, accepted); you may add or change a record, with the link
+of the proposal, only in a pull request that the editor approves (formal/README.md, "The
+way upstream").
 
 ## LaTeX version (`latex/`)
 

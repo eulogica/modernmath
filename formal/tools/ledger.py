@@ -52,16 +52,19 @@ def sha256(code):
 
 def native():
     """Every declaration of formal/lean/ModernMath: dicts with decl, file, kind, line,
-    code, labels."""
+    code, labels, and the lines of its code (start, end) and its file's notice (copyright,
+    authors), which the sites show with it."""
     out = []
     for path in sorted(LIB.rglob("*.lean")):
         lines, decls = locate.declarations(path)
+        copyright_, authors = locate.header(lines)
         for full, kind, i, _ in decls:
             doc, _, end, _, first = locate.excerpt(lines, i)
             code = "\n".join(lines[first:end + 1]).rstrip()
             out.append(dict(decl=full, source="modernmath", file=str(path.relative_to(LEAN)),
                             kind=kind, line=i + 1, code=code,
-                            labels=sorted(set(LABEL.findall(doc)))))
+                            labels=sorted(set(LABEL.findall(doc))), start=first + 1,
+                            end=end + 1, copyright=copyright_, authors=authors))
     return out
 
 
@@ -120,8 +123,13 @@ def rows(items, group):
             continue
         where = f"`{it['file']}`" + (f", line {it['line']}" if it.get("line") else "") if it["file"] else ""
         labels = ", ".join(f"`{l}`" for l in it["labels"]) or ""
+        up = ""
+        if it.get("upstream"):
+            up = formal.upstream_phrase(it["upstream"])
+            if it["upstream"].get("link"):
+                up = f"[{up}]({it['upstream']['link']})"
         out.append(f"| `{it['decl']}` | {NAMES[it['source']]} | {it['kind']} | {where} | "
-                   f"{labels} | {it['review']} |")
+                   f"{labels} | {it['review']} | {up} |")
     return out
 
 
@@ -139,7 +147,10 @@ review:
    as it accepts Mathlib's (`LEAN-PLAN.md`, "Decided").
 
 A review covers a declaration's code as it was when it was made: if the code changes, the
-declaration goes back to the first group until it is reviewed again. Only the person who
+declaration goes back to the first group until it is reviewed again. For ModernMath's own
+code, the last column says how far it has gone towards Mathlib or Tau Ceti: where its folder
+sends it (`ForMathlib/` to Mathlib, the files of the entries to a Tau Ceti roadmap) and the
+stage recorded in `formal/upstream.yaml` (`formal/README.md`, "The way upstream"). Only the person who
 made a review records it (`formal/README.md`, "The ledger"); the proofs themselves are
 checked by machine, by `lake comparator` (`.github/workflows/certify.yml`), whatever the
 group.
@@ -156,8 +167,8 @@ def render(items):
                     (2, "2. Reviewed by a person, or from Mathlib or Tau Ceti")):
         n = [counts.get((g, s), 0) for s in ("mathlib", "tauceti", "modernmath")]
         summary.append(f"| {name} | {n[0]} | {n[1]} | {n[2]} | {sum(n)} |")
-    table = ["| Declaration | Library | Kind | File | ModernMath statements | Review |",
-             "|---|---|---|---|---|---|"]
+    table = ["| Declaration | Library | Kind | File | ModernMath statements | Review | Upstream |",
+             "|---|---|---|---|---|---|---|"]
     out = [HEAD, "## Summary", "", *summary, ""]
     for g, title in ((1, "1. Not reviewed by a person (ModernMath)"),
                      (2, "2. Reviewed by a person (ModernMath), or from Mathlib or Tau Ceti")):
@@ -166,10 +177,18 @@ def render(items):
     return "\n".join(out)
 
 
+# What formal/ledger.json leaves out: the code, and what the sites read from the files.
+NOT_IN_JSON = ("code", "start", "end", "copyright", "authors")
+
+
 def build():
     items = classify(native() + imported(), reviews())
+    records = formal.upstream_records()
+    for it in items:
+        if it["source"] == "modernmath":
+            it["upstream"] = formal.upstream_of(it["decl"], it["file"], records)
     md = render(items)
-    js = json.dumps([{k: v for k, v in it.items() if k != "code"} for it in items],
+    js = json.dumps([{k: v for k, v in it.items() if k not in NOT_IN_JSON} for it in items],
                     ensure_ascii=False, indent=1) + "\n"
     return md, js
 
