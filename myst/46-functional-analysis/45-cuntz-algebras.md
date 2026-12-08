@@ -60,7 +60,7 @@ $1-P$ is isomorphic to the compact operators, and $\mathcal{E}_n/\mathcal{K}$
 is isomorphic to $\mathcal{O}_n$ (Lemma V.5.2 of {cite}`Davidson1996`). So
 $\mathcal{E}_n$ is an extension of $\mathcal{K}$ by $\mathcal{O}_n$, as the
 Toeplitz algebra is an extension of $\mathcal{K}$ by $C(\mathbb{T})$
-({prf:ref}`ex-toeplitz`).
+(compare {prf:ref}`ex-toeplitz`).
 :::
 
 :::{prf:definition} Purely infinite

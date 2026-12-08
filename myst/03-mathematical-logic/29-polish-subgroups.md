@@ -20,7 +20,7 @@ proofs, are reproduced in
 Let $G$ be a Polish group. A subgroup $H$ of $G$ is a *Polish subgroup* of
 $G$ if it is Borel in $G$ and there is a Polish group topology on $H$ whose
 open sets are Borel in $G$. Such a topology is unique
-({prf:ref}`prop-cc-polish-subgroup-ranges`), and $H$ is always regarded
+(see also {prf:ref}`prop-cc-polish-subgroup-ranges`), and $H$ is always regarded
 as a Polish group with it; it is in general finer than the subspace topology.
 The *coset equivalence relation* of $H$ is the equivalence relation
 $E_H^G$ on $G$ given by
@@ -92,7 +92,7 @@ Let $G$ be a Polish group.
 
 1. The intersection of a sequence of Polish subgroups of $G$ is a Polish
    subgroup of $G$, and it is non-Archimedean if all of them are
-   ({prf:ref}`lem-cc-intersection-polishable`).
+   (see also {prf:ref}`lem-cc-intersection-polishable`).
 :::
 
 :::{prf:definition} Complexity classes

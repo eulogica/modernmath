@@ -131,6 +131,9 @@ jobs:
       - name: Write the atlas at /atlas/
         run: python3 latex/tools/atlas.py _site
 
+      - name: Write the search of ModernMath at /search/
+        run: python3 latex/tools/search.py _site
+
       - name: Check that no raw TeX shows on the built site
         run: python3 latex/tools/check_site.py _site
 

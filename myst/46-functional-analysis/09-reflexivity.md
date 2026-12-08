@@ -14,7 +14,7 @@ $J\colon X\to X^{**}$ is surjective (Section 3.5,
 Definition of {cite}`Brezis2011`; Definition 2.6.10 of {cite}`Davidson2025`). It is
 essential to use $J$ here: R. C. James constructed a non-reflexive Banach space
 that is isometrically isomorphic to its bidual, as attributed in
-(Section 3.5, Remark 14 of {cite}`Brezis2011`); see
+(Section 3.5, Remark 14 of {cite}`Brezis2011`); see also
 {prf:ref}`ex-james-space`.
 :::
 

@@ -90,7 +90,7 @@ isomorphic to its hyperplanes, which answers Banach's hyperplane problem in the
 negative (abstract and Theorem of {cite}`Gowers1994`). Gowers recalls that the
 companion question, whether every infinite-dimensional space is isomorphic to its
 square, had been answered in the negative by James's space
-({prf:ref}`ex-james-space`) (introduction of {cite}`Gowers1994`).
+(see also {prf:ref}`ex-james-space`) (introduction of {cite}`Gowers1994`).
 :::
 
 :::{prf:theorem} Gowers's dichotomy

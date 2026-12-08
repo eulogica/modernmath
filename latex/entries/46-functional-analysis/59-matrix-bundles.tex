@@ -127,7 +127,7 @@ More generally, if $x$ is a global object of a stack, the objects locally isomor
 to $x$ correspond, by $y\mapsto\underline{\operatorname{Isom}}(x,y)$, to the torsors
 under the sheaf of automorphisms of $x$ \cite[III.2.5.1, p.~151]{Giraud1971}: the
 \emph{forms} of $x$ are classified by $\check H^1(X,\underline{\operatorname{Aut}}(x))$.
-For the stack of locally trivial $M_n$-bundles and $x=X\times M_n$ this is
+For the stack of locally trivial $M_n$-bundles and $x=X\times M_n$, compare
 Theorem~\ref{thm:matrix-bundles-cech}(1).
 \end{example}
 
@@ -142,10 +142,15 @@ A\oplus_{C(X^{(0)},M_n)}C(X,M_n)=\{(a,f)\in A\oplus C(X,M_n):\varphi(a)=f|_{X^{(
 whenever $A\in\mathcal R$, $X$ is compact Hausdorff, $X^{(0)}\subseteq X$ is closed and
 $\varphi\colon A\to C(X^{(0)},M_n)$ is a unital homomorphism (the case
 $X^{(0)}=\varnothing$ is allowed) \cite[Definition~1.1]{Phillips2007}. They are
-subhomogeneous. The dimension drop intervals
-$\{f\in C([0,1],M_n):f(0),f(1)\in\mathbb C1\}$ are examples
-\cite[Example~1.5]{Phillips2007}.
+subhomogeneous.
 \end{definition}
+
+\begin{example}[Dimension drop intervals]\label{ex:dimension-drop-intervals}
+\uses{def:rsh-algebra}
+The dimension drop intervals
+$\{f\in C([0,1],M_n):f(0),f(1)\in\mathbb C1\}$ are recursive subhomogeneous
+algebras \cite[Example~1.5]{Phillips2007}.
+\end{example}
 
 \begin{theorem}[Busby]\label{thm:busby-closure}
 \uses{thm:busby, thm:prim-ideals-quotients}

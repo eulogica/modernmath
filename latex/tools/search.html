@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Search · ModernMath</title>
+<link rel="icon" type="image/svg+xml" href="../latex/images/logicartificialis/mark.svg">
+<style>
+:root { color-scheme: light dark; --bg:#fff; --ink:#1f2933; --soft:#5b6875; --rule:#d6dbe0; --link:#1f5fbf; --panel:#f6f8fa; }
+@media (prefers-color-scheme: dark) { :root { --bg:#161a1f; --ink:#dde3e8; --soft:#9aa7b3; --rule:#333b44; --link:#7fa8ea; --panel:#1d2228; } }
+body { font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; background: var(--bg); color: var(--ink); margin: 0; }
+a { color: var(--link); }
+nav.top { display: flex; flex-wrap: wrap; gap: .3rem 1.1rem; padding: .6rem 1rem; border-bottom: 1px solid var(--rule); font-size: .9rem; }
+nav.top a { text-decoration: none; }
+nav.top a.home { font-weight: 600; color: var(--ink); }
+main { max-width: 52rem; margin: 1.5rem auto 4rem; padding: 0 1rem; }
+h1 { font-size: 1.6rem; margin: 0 0 .8rem; }
+form { display: flex; gap: .5rem; }
+#q { flex: 1; font: inherit; font-size: 1.05rem; padding: .5rem .7rem; border: 1px solid var(--rule); border-radius: 8px; background: var(--panel); color: var(--ink); }
+p.note { color: var(--soft); font-size: .9rem; }
+h2 { font-size: 1.05rem; margin: 1.6rem 0 .4rem; padding-bottom: .2rem; border-bottom: 1px solid var(--rule); }
+h2 .n { color: var(--soft); font-weight: 400; }
+ul.res { list-style: none; margin: 0; padding: 0; }
+ul.res li { padding: .45rem .3rem; border-bottom: 1px solid var(--rule); }
+button.more { margin-top: .5rem; font: inherit; font-size: .9rem; padding: .25rem .7rem; border: 1px solid var(--rule); border-radius: 6px; background: var(--panel); color: var(--ink); cursor: pointer; }
+.mm-s-main { display: block; color: inherit; text-decoration: none; }
+.mm-s-main:hover b, .mm-s-main:hover { text-decoration: underline; }
+.mm-s-type { display: inline-block; font-size: 11px; text-transform: uppercase; letter-spacing: .04em; color: var(--soft); border: 1px solid var(--rule); border-radius: 4px; padding: 0 4px; margin-right: 6px; vertical-align: 1px; }
+.mm-s-title { font-style: italic; }
+.mm-s-badge { font-size: 11px; color: var(--soft); border: 1px solid var(--rule); border-radius: 9px; padding: 0 6px; margin-left: 4px; }
+.mm-s-sub { display: block; font-size: .85rem; color: var(--soft); }
+.mm-s-links { display: flex; flex-wrap: wrap; gap: 1px 12px; font-size: .85rem; margin-top: 2px; }
+.mm-s-links a { text-decoration: none; white-space: nowrap; }
+.mm-s-links a:hover { text-decoration: underline; }
+.mm-s-flag { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; border: 1px solid; }
+.mm-s-c { background:#8fd07e; border-color:#2f7d1f; } .mm-s-p { background:#d7ecd0; border-color:#5a9a45; } .mm-s-o { background:#fae0c8; border-color:#c4661f; }
+.key span { margin-right: 1rem; white-space: nowrap; }
+</style>
+</head><body>
+<nav class="top" aria-label="ModernMath">
+  <a class="home" href="../">ModernMath</a>
+  <a href="../latex/">LaTeX version</a>
+  <a href="../proof-tree/">Proof tree</a>
+  <a href="../depgraph/">Dependency graphs</a>
+  <a href="../msc/">Tree of ModernMath</a>
+  <a href="../atlas/">Atlas</a>
+</nav>
+<main>
+  <h1>Search</h1>
+  <form role="search" action="./" method="get" onsubmit="return false">
+    <input type="search" id="q" name="q" placeholder="A title, a tag, a label, Theorem 5.2, an entry, an area, 46B20…" aria-label="Search ModernMath" autofocus autocomplete="off">
+  </form>
+  <p class="note">The search finds statements by title, tag, label, kind and number
+  (“Theorem 5.2”, “000I”, “thm:ellis”), entries by title or number, the areas, and the
+  classes of MSC2020 by code or title. Every word of the query must begin a word of the
+  title or of the name of a result; letters are compared without accents, and Greek
+  letters may be written as words (“K sigma” finds K<sub>σ</sub>). Each result links to
+  every view that shows it: its page, its tag page, its proof tree, its place in the
+  dependency graph of its area, in the tree of ModernMath and in the atlas. The search
+  box on every page of ModernMath uses the same index (key <kbd>/</kbd>). To search the
+  words of the entries themselves, use the search of the
+  <a href="../">main site</a> (<kbd>Ctrl</kbd> <kbd>K</kbd> or <kbd>⌘</kbd> <kbd>K</kbd>).</p>
+  <p class="note key"><span><span class="mm-s-flag mm-s-c"></span>certified</span><span><span class="mm-s-flag mm-s-p"></span>published</span><span><span class="mm-s-flag mm-s-o"></span>only in preprints</span></p>
+  <div id="out" aria-live="polite"></div>
+  <p class="note" id="built"></p>
+</main>
+<script src="search.js"></script>
+<script>
+{
+  const q = document.getElementById("q"), out = document.getElementById("out");
+  const GROUPS = [["a", "Areas"], ["e", "Entries"], ["s", "Statements"], ["c", "Classes of MSC2020"]];
+  const FIRST = { a: 20, e: 30, s: 50, c: 30 };
+  const shown = {};
+  function esc(s) { return String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+  function render() {
+    const v = q.value.trim();
+    const url = new URL(location.href);
+    if (v) url.searchParams.set("q", v); else url.searchParams.delete("q");
+    history.replaceState(null, "", url);
+    document.title = (v ? `${v} · ` : "") + "Search · ModernMath";
+    if (!v) { out.innerHTML = ""; return; }
+    const all = MMSearch.find(v);
+    if (!all.length) { out.innerHTML = `<p>Nothing in ModernMath matches “${esc(v)}”.</p>`; return; }
+    let h = `<p class="note">${all.length} result${all.length === 1 ? "" : "s"} for “${esc(v)}”.</p>`;
+    for (const [t, name] of GROUPS) {
+      const rs = all.filter((r) => r.type === t);
+      if (!rs.length) continue;
+      const n = shown[t] || FIRST[t];
+      h += `<h2>${name} <span class="n">(${rs.length})</span></h2><ul class="res">` +
+        rs.slice(0, n).map((r) => `<li>${MMSearch.html(r)}</li>`).join("") + "</ul>" +
+        (rs.length > n ? `<button class="more" type="button" data-t="${t}">Show all ${rs.length}</button>` : "");
+    }
+    out.innerHTML = h;
+  }
+  out.addEventListener("click", (ev) => {
+    const b = ev.target.closest("button.more");
+    if (b) { shown[b.dataset.t] = Infinity; render(); }
+  });
+  let timer = 0;
+  q.addEventListener("input", () => { for (const k in shown) delete shown[k]; clearTimeout(timer); timer = setTimeout(render, 120); });
+  q.value = new URLSearchParams(location.search).get("q") || "";
+  out.innerHTML = q.value ? '<p class="note">Loading the index…</p>' : "";
+  MMSearch.load().then((d) => {
+    document.getElementById("built").textContent = `The index was built on ${d.built} from commit ${d.commit}.`;
+    render();
+  }, (err) => { out.innerHTML = `<p>${esc(err.message)}</p>`; });
+}
+</script>
+</body></html>

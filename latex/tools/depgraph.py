@@ -285,6 +285,7 @@ INDEX = """<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dependency graphs of ModernMath</title>
+<script src="../search/search.js" defer></script>
 <style>
 body {{ font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 52rem; margin: 2rem auto; padding: 0 1rem; color: #24303b; }}
 @media (prefers-color-scheme: dark) {{ body {{ background: #161a1f; color: #dde3e8; }} a {{ color: #7fa8ea; }} }}
@@ -293,11 +294,18 @@ td.n {{ text-align: right; }}
 </style></head><body>
 <p><a href="../">ModernMath</a></p>
 <h1>Dependency graphs</h1>
+<form class="mm-search" action="../search/" role="search" data-here="graph" style="max-width:28rem"><input type="search" name="q" placeholder="Search ModernMath (/)" aria-label="Search ModernMath"></form>
 <p>One page for each area of ModernMath: the statements of the area and what each rests on,
 read from the <code>uses</code> lists of the LaTeX sources and rebuilt on every change. Links
 implied by other links are removed, and a statement's own dependencies are told apart from
 those of its proof.{vault} The <a href="../atlas/">atlas</a> draws the statements of every
 area on one map.</p>
+<p>Around a statement, the graph of its area shows both what it rests on and what rests on it,
+within the area. The proof tree of a statement looks only down, but goes all the way: it is the
+part of the dependency graph that lies below the statement, followed into every area, with the
+results of other works that it and what it rests on cite with a precise locator. Each statement
+links to its proof tree; the <a href="../proof-tree/">interactive proof tree</a> draws the
+dependency graph of the whole encyclopaedia, with these cited results.</p>
 <table><tr><th>Area</th><th>Entries</th><th>Statements</th><th>Links</th><th>After reduction</th><th>Obsidian vault</th></tr>
 {rows}
 </table>

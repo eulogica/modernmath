@@ -584,6 +584,7 @@ $V\cap\partial_\alpha X$ have rank $\omega\alpha+n$.
 \end{proof}
 
 \begin{lemma}[Clopen sums]\label{lem:spr-clopen-sums}
+\uses{def:spr-weighted-rank}
 Suppose that $X=\bigsqcup_{j\in J}X_j$ is a disjoint union of clopen
 subspaces.  Then
 \[
@@ -773,6 +774,7 @@ The following observation allows one to compute a point Fell rank inside a
 local section.
 
 \begin{lemma}\label{lem:spr-fell-point-local}
+\uses{def:spr-fell-rank}
 If $t$ admits a local section, then
 \[
  \operatorname{rk}_F(t)=
@@ -794,6 +796,7 @@ usual open-spectrum correspondence \cite[Proposition~4.1.10]{Pedersen2018}.
 
 \begin{lemma}[Local sections and hereditary algebras]
 \label{lem:spr-section-hereditary}
+\uses{def:spr-fell-rank}
 Let $(U,a)$ be a positive local section for a separable type-I algebra $A$,
 and put
 \[
@@ -848,6 +851,7 @@ of $c$ is the chosen rank-one section.
 \end{proof}
 
 \begin{proposition}\label{prop:spr-point-fell-form}
+\uses{def:spr-fell-rank}
 Let $t$ be a primitive point of a separable type-I algebra and suppose that
 $t$ admits a local section.  If $\alpha$ is the least order of $t$ among
 all local sections, then
@@ -883,6 +887,7 @@ order is exactly $\alpha$, giving the upper bound $\omega\alpha+1$.
 \end{proof}
 
 \begin{proposition}[Comparison]\label{prop:spr-comparison}
+\uses{def:spr-pedersen, def:spr-fell-rank}
 For every separable preliminary algebra $A$,
 \[
  \operatorname{rk}_F(A)\leq\operatorname{rk}_P(A).
@@ -899,6 +904,7 @@ Take suprema.
 \end{proof}
 
 \begin{lemma}\label{lem:spr-direct-sum}
+\uses{def:spr-pedersen, def:spr-fell-rank}
 For a countable family of separable preliminary algebras $(A_j)$,
 \begin{align*}
  \operatorname{rk}_P\Bigl(\bigoplus_jA_j\Bigr)&=\sup_j\operatorname{rk}_P(A_j),\\
@@ -925,6 +931,7 @@ amplification with the same rank weight, so matrix amplification cannot
 increase Fell rank.
 
 \begin{proposition}\label{prop:spr-possible-fell-necessary}
+\uses{def:spr-fell-rank}
 If $A$ is a nonzero separable liminary C*-algebra, then
 $\operatorname{rk}_F(A)\in\mathcal F$.
 \end{proposition}
@@ -1068,6 +1075,7 @@ We now pass from weighted spaces to C*-algebras.  If $U\subseteq X$ is
 open, we regard $C_0(U)$ as an ideal of $C_0(X)$ by extension by zero.
 
 \begin{proposition}[Hilbert-module realisation]\label{prop:spr-module-realization}
+\uses{def:spr-weighted-rank, def:spr-pedersen, def:spr-fell-rank}
 Let $X$ be a nonempty locally compact second countable Hausdorff space and let
 $w:X\to\mathbb N$ be lower semicontinuous.  Put
 \[
@@ -1115,6 +1123,7 @@ follow from the identification of weighted spectra.
 \end{proof}
 
 \begin{theorem}\label{thm:spr-fell-arbitrary-pedersen}
+\uses{def:spr-pedersen}
 For every nonzero countable ordinal $\beta$, there is a separable
 preliminary Fell algebra $B_\beta$ such that
 \[
@@ -1195,6 +1204,7 @@ Proposition~\ref{prop:spr-weighted-compacta}.  Let $\infty_\alpha$ denote the qu
 character of this unitization.
 
 \begin{proposition}\label{prop:spr-diagonal-successor-form}
+\uses{def:spr-pedersen}
 For every countable ordinal $\alpha$,
 \[
  \ell_P(R_\alpha)=\alpha+1,
@@ -1369,6 +1379,7 @@ this with length at most one.
 \end{proof}
 
 \begin{theorem}\label{thm:spr-ra-carriers}
+\uses{def:spr-fell-rank}
 $q(R_0)=0$ and $q(R_\alpha)=1$ for every $\alpha>0$.
 For every allowable Fell rank $\rho$ there is a rank carrier $D_\rho$
 of ranks $(\rho,\rho)$ and length zero if $\rho=1$, and one otherwise.
@@ -1455,6 +1466,7 @@ topological sums of these spectra, preserving Hausdorffness.
 \end{proof}
 
 \begin{corollary}[Liminary Fell ranks]\label{cor:spr-liminary-fell-ranks}
+\uses{def:spr-fell-rank}
 The Fell ranks of nonzero separable liminary C*-algebras are exactly
 the members of $\mathcal F$.
 \end{corollary}
@@ -5837,6 +5849,7 @@ $q(A)\leq1$.
 \subsubsection{The zero endpoint}\label{sec:spr-the-zero-endpoint}
 
 \begin{proposition}\label{prop:spr-zero-profile}
+\uses{def:spr-pedersen}
 For a nonzero separable unital preliminary C*-algebra $A$, the following
 are equivalent:
 \begin{enumerate}
@@ -5902,6 +5915,7 @@ $M_n$ has constant weight $n$ and realises the profile.
 \subsubsection{The least positive frank}\label{sec:spr-the-least-positive-frank}
 
 \begin{lemma}\label{lem:spr-positive-rank-lower-bound}
+\uses{def:spr-pedersen}
 If $A$ is a nonzero separable unital preliminary C*-algebra and $q(A)>0$,
 then
 \[
@@ -5930,6 +5944,7 @@ makes both bounds equalities.
 
 
 \begin{theorem}[Unital dynamics]\label{thm:spr-unital-dynamics}
+\uses{def:spr-pedersen}
 For every nonzero separable unital preliminary C*-algebra,
 \[
                    d(A)=q(A)\in\{0\}\cup\mathcal V,

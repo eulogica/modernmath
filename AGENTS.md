@@ -416,7 +416,7 @@ code into the second group by any other means (formal/README.md, "The ledger").
 * **Every push to `main` is published** at <https://modernmath.com> (mystmd build
   at the root, each area at `/<area>/`, LaTeX build at `/latex/`, proof tree at
   `/proof-tree/`, dependency graphs and Obsidian vaults at `/depgraph/`, the atlas at
-  `/atlas/`). Until the switch-over in MERGE-PLAN.md, work on the branch
+  `/atlas/`, the search at `/search/`). Until the switch-over in MERGE-PLAN.md, work on the branch
   `modernmath` or on branches made from it. Work on a branch and
   open a pull request; the build workflow in `.github/workflows/build.yml` must
   pass before merging.
@@ -443,4 +443,14 @@ code into the second group by any other means (formal/README.md, "The ledger").
   the tree, the pages of the classes of MSC2020 that hold entries, the dependency
   graphs and the notes of the Obsidian vaults link to their place in the atlas
   (`#s=<label>`, `#entry=<source file>`, `#msc=<code>`, `#area=<area>`).
+* The search (`/search/`) is written by `latex/tools/search.py` from the same data: the
+  statements (title, tag, label, kind, number, flag), the entries with their MSC2020
+  codes, the areas and every class of MSC2020, in `/search/index.json`, with the search
+  page and `/search/search.js`, the search box that every view loads: the LaTeX site (at
+  the top of its navigation, `postprocess.py`), the proof tree, the dependency graphs,
+  the tree of ModernMath (`/msc/`), the atlas, and on the MyST site the menu and the
+  front page (`myst/widgets/search-box.mjs`, where `% search-of-modernmath` stands in
+  `myst/index.md`). Each result links to every view that shows it. Nothing in it is
+  edited by hand: a new view loads `/search/search.js` and calls `MMSearch.attach` on
+  its search box (the head of `search.js` gives the options).
 * Do not commit build output (`_site/`, `*.aux`, `modernmath.pdf`, ...).
