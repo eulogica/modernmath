@@ -724,8 +724,8 @@
    "thm:kuratowski-ulam"
   ],
   "sha256": "1f8e3516f7166522262d48b24917a88581ef159ddfc20217eb664eccea03a2b1",
-  "group": 1,
-  "review": ""
+  "group": 2,
+  "review": "Tau Ceti"
  },
  {
   "decl": "BaireMeasurableSet.eventually_eventually_right_iff_mem_residual",
@@ -737,8 +737,8 @@
    "thm:kuratowski-ulam"
   ],
   "sha256": "62c0a2be14e68bffc5eaac29c3b42d8a3b1aef6590c6a1fca402f660ff453b54",
-  "group": 1,
-  "review": ""
+  "group": 2,
+  "review": "Tau Ceti"
  },
  {
   "decl": "MeasurableSet.exists_nat_bool_injection_of_not_countable",
@@ -750,8 +750,8 @@
    "thm:perfect-set-borel"
   ],
   "sha256": "be0106b7acb256c15dcdcff8c13166181d56b4f95de01def6c3fb89142afc32b",
-  "group": 1,
-  "review": ""
+  "group": 2,
+  "review": "Tau Ceti"
  },
  {
   "decl": "MeasurableSet.mk_eq_continuum_of_not_countable",
@@ -763,8 +763,8 @@
    "thm:perfect-set-borel"
   ],
   "sha256": "b6ce8c75b25c73a4652aff24d0d7358580c9437065c855013a229dd1774c238a",
-  "group": 1,
-  "review": ""
+  "group": 2,
+  "review": "Tau Ceti"
  },
  {
   "decl": "MeasurableSet.vaughtTransform",
@@ -776,8 +776,8 @@
    "thm:vaught"
   ],
   "sha256": "6c009b04176ecbfafcfb6f050e79dd84684c57615702be787a2f41c9a134c7cc",
-  "group": 1,
-  "review": ""
+  "group": 2,
+  "review": "Tau Ceti"
  },
  {
   "decl": "MeasureTheory.AnalyticSet.exists_measurable_uniformization",
@@ -789,8 +789,8 @@
    "thm:jankov-von-neumann"
   ],
   "sha256": "c949d00f2c5cb3503f9d8fb5fdd69f33735e7945fa34f1d5a8ee8739b1bfb54b",
-  "group": 1,
-  "review": ""
+  "group": 2,
+  "review": "Tau Ceti"
  },
  {
   "decl": "MeasureTheory.AnalyticSet.exists_nat_bool_injection_of_not_countable",
@@ -802,8 +802,8 @@
    "thm:perfect-set-analytic"
   ],
   "sha256": "23048c32237a42e53c1ec162e62a2922a80d3f11c71610c5b447a62b9ad098af",
-  "group": 1,
-  "review": ""
+  "group": 2,
+  "review": "Tau Ceti"
  },
  {
   "decl": "MeasureTheory.analyticSet_setOf_orbitRel",
@@ -815,8 +815,8 @@
    "prop:orbit-er-analytic"
   ],
   "sha256": "0d69d44374ef5533cdf1c5fa2ab0556c8a6f4bb399756c9816d414a63dea2569",
-  "group": 1,
-  "review": ""
+  "group": 2,
+  "review": "Tau Ceti"
  },
  {
   "decl": "Set.Countable.exists_polishSpace_forall_isClopen",
@@ -828,8 +828,8 @@
    "thm:change-of-topology"
   ],
   "sha256": "9342be94a1adede750a8fa225f0ef85e41ecd785cca8779e31bb99b9eac9c05b",
-  "group": 1,
-  "review": ""
+  "group": 2,
+  "review": "Tau Ceti"
  },
  {
   "decl": "Set.smul_vaughtTransform",
@@ -841,8 +841,8 @@
    "prop:vaught-algebra"
   ],
   "sha256": "55e352fa15d952ba0adf37d02f79db822804a1a6c6876883ae3d39a5a96f0c17",
-  "group": 1,
-  "review": ""
+  "group": 2,
+  "review": "Tau Ceti"
  },
  {
   "decl": "Set.smul_vaughtTransform_univ",
@@ -854,8 +854,8 @@
    "prop:vaught-invariant"
   ],
   "sha256": "f3879f0256a684e24669b608478a2954254dc2efb628e8fc027988c63a5ec5f0",
-  "group": 1,
-  "review": ""
+  "group": 2,
+  "review": "Tau Ceti"
  },
  {
   "decl": "Set.vaughtTransform",
@@ -867,8 +867,8 @@
    "def:vaught-transform"
   ],
   "sha256": "c726130960f8520f4ac90813a5132e62a15caea9bfb306833e32f9d1fba83c99",
-  "group": 1,
-  "review": ""
+  "group": 2,
+  "review": "Tau Ceti"
  },
  {
   "decl": "Set.vaughtTransform_compl_left",
@@ -880,8 +880,8 @@
    "prop:vaught-duality"
   ],
   "sha256": "bdf7925c2645677c4b30cf09d2f17b81a66745ca9ea3af944cd2c5c6bbb3cbaa",
-  "group": 1,
-  "review": ""
+  "group": 2,
+  "review": "Tau Ceti"
  },
  {
   "decl": "Set.vaughtTransform_iUnion_left",
@@ -893,8 +893,8 @@
    "prop:vaught-algebra"
   ],
   "sha256": "81e3e62975c88ee484269a6dcf3bf9bebc185e012e4b816e65b79a6573fd1edc",
-  "group": 1,
-  "review": ""
+  "group": 2,
+  "review": "Tau Ceti"
  },
  {
   "decl": "Set.vaughtTransform_iUnion_right",
@@ -906,8 +906,8 @@
    "prop:vaught-algebra"
   ],
   "sha256": "31a74f5550407470ff32d5e1f9881bc92a430168a1a8aa9baa7552035db8b977",
-  "group": 1,
-  "review": ""
+  "group": 2,
+  "review": "Tau Ceti"
  },
  {
   "decl": "Set.vaughtTransform_subset",
@@ -919,8 +919,8 @@
    "prop:vaught-algebra"
   ],
   "sha256": "e756fd930c52a2199c2c231bcc8f6506b486418f18974189c7ad8f6239ddfb73",
-  "group": 1,
-  "review": ""
+  "group": 2,
+  "review": "Tau Ceti"
  },
  {
   "decl": "Set.vaughtTransform_univ_eq_self",
@@ -932,8 +932,8 @@
    "prop:vaught-invariant"
   ],
   "sha256": "974610b822a4f38fe5eb31cdb4297d316023b935d86050145df2d686f7264768",
-  "group": 1,
-  "review": ""
+  "group": 2,
+  "review": "Tau Ceti"
  },
  {
   "decl": "Setoid.BorelBireducible",
@@ -945,8 +945,8 @@
    "def:borel-reduction"
   ],
   "sha256": "4f4c1dfcde069c17e17cc7be31e4369c23f9975f07bcdd0d4f28f88c605a7108",
-  "group": 1,
-  "review": ""
+  "group": 2,
+  "review": "Tau Ceti"
  },
  {
   "decl": "Setoid.BorelReducible",
@@ -958,8 +958,8 @@
    "def:borel-reduction"
   ],
   "sha256": "e9728a6848327f827d4efa915b6ef2d93dd23b3476ded3607ff50cc27935427a",
-  "group": 1,
-  "review": ""
+  "group": 2,
+  "review": "Tau Ceti"
  },
  {
   "decl": "Setoid.BorelReducible.lift_mk_quotient_le",
@@ -971,8 +971,8 @@
    "cor:silver-dichotomy"
   ],
   "sha256": "e914c80426941c7cd1945eb864d676b6170593450a30be5cb5e40301b2226498",
-  "group": 1,
-  "review": ""
+  "group": 2,
+  "review": "Tau Ceti"
  },
  {
   "decl": "Setoid.HasCantorAntichainOn.borelReducible_bot",
@@ -984,8 +984,8 @@
    "prop:perfectly-many-classes"
   ],
   "sha256": "b6c5f0ecdc1af8e3be4ab400f535570dc5a9e30724c77c42cf5afe6bf16c3d3f",
-  "group": 1,
-  "review": ""
+  "group": 2,
+  "review": "Tau Ceti"
  },
  {
   "decl": "Setoid.IsSmooth",
@@ -997,8 +997,8 @@
    "def:smooth"
   ],
   "sha256": "84e5c7376eaa71c20fcb58001e7624168f49a342c790c3a46920d725c6c9be26",
-  "group": 1,
-  "review": ""
+  "group": 2,
+  "review": "Tau Ceti"
  },
  {
   "decl": "Setoid.IsSmooth.measurableSet_setOf",
@@ -1010,8 +1010,8 @@
    "def:smooth"
   ],
   "sha256": "d8ceefccbda13b370bf3feb908f1a60e9261345e10e1d33c3373f951ee4696e4",
-  "group": 1,
-  "review": ""
+  "group": 2,
+  "review": "Tau Ceti"
  },
  {
   "decl": "Setoid.borelReducibility_trichotomy",
@@ -1023,8 +1023,8 @@
    "cor:silver-dichotomy"
   ],
   "sha256": "45dda73c25b176881c81cf8753b6fd7403ca9664f14498d5387dcb45865c1c0f",
-  "group": 1,
-  "review": ""
+  "group": 2,
+  "review": "Tau Ceti"
  },
  {
   "decl": "Setoid.exists_invariant_measurableSet_separating",
@@ -1036,8 +1036,8 @@
    "lem:invariant-separation"
   ],
   "sha256": "529935e1daadf10c16006ac79ae873da33c2fb82d2151a3c9a109f6ac290c300",
-  "group": 1,
-  "review": ""
+  "group": 2,
+  "review": "Tau Ceti"
  },
  {
   "decl": "Setoid.hasCantorAntichainOn_iff_hasPerfectAntichainOn",
@@ -1049,8 +1049,8 @@
    "prop:perfectly-many-classes"
   ],
   "sha256": "8dd8c6bf87c6f20db76776e939090b3d28e1e22ee2b687db92b5de39912a4fee",
-  "group": 1,
-  "review": ""
+  "group": 2,
+  "review": "Tau Ceti"
  },
  {
   "decl": "Setoid.hasCantorAntichainOn_univ_of_isMeagre",
@@ -1062,8 +1062,8 @@
    "thm:mycielski"
   ],
   "sha256": "879f70e050f7b7571a713278dfed182a8798950bc6b64ecd5fe327ef87c50958",
-  "group": 1,
-  "review": ""
+  "group": 2,
+  "review": "Tau Ceti"
  },
  {
   "decl": "Setoid.isSmooth_iff_borelReducible_bot",
@@ -1075,8 +1075,8 @@
    "def:smooth"
   ],
   "sha256": "e4b6c3fa9614e417ec50a349293d40ddc07cce268bcbc8dc0f769fb7c4923a5f",
-  "group": 1,
-  "review": ""
+  "group": 2,
+  "review": "Tau Ceti"
  },
  {
   "decl": "Setoid.isSmooth_iff_countablySeparated",
@@ -1089,8 +1089,8 @@
    "prop:smooth-separating"
   ],
   "sha256": "d257c60494e5c8f55b2f091d906f5a38abd18e0af4968361c74a6ae928ceeabe",
-  "group": 1,
-  "review": ""
+  "group": 2,
+  "review": "Tau Ceti"
  },
  {
   "decl": "Setoid.isSmooth_of_isClosed",
@@ -1103,8 +1103,8 @@
    "prop:selector-smooth"
   ],
   "sha256": "b0b36f6d71eeb0844dfcfe9f4603104f4ff3860445c57f9da3f98e7febd36528",
-  "group": 1,
-  "review": ""
+  "group": 2,
+  "review": "Tau Ceti"
  },
  {
   "decl": "Setoid.not_countablySeparated_quotient_of_isMeagre_or_mem_residual",
@@ -1116,8 +1116,8 @@
    "prop:generically-ergodic-not-smooth"
   ],
   "sha256": "209b672e25fbe8f56cb6dd6fd77e03eea6db367520907a8e99b0d9f1357ba86d",
-  "group": 1,
-  "review": ""
+  "group": 2,
+  "review": "Tau Ceti"
  },
  {
   "decl": "Setoid.silver_dichotomy",
@@ -1129,8 +1129,8 @@
    "thm:silver"
   ],
   "sha256": "c9069f9388c0cacd3d82dc5dbe780b253c3af89464a41a6c7a29476aa60a6912",
-  "group": 1,
-  "review": ""
+  "group": 2,
+  "review": "Tau Ceti"
  },
  {
   "decl": "Setoid.silver_dichotomy_standardBorel",
@@ -1142,8 +1142,8 @@
    "thm:silver"
   ],
   "sha256": "1a5cef7f58a8d177f785d2a9e9c4c23e8d30d9790f4595e6152293cbea4968ee",
-  "group": 1,
-  "review": ""
+  "group": 2,
+  "review": "Tau Ceti"
  },
  {
   "decl": "TauCeti.analyticSet_graph_iff_measurable",
@@ -1155,8 +1155,8 @@
    "thm:borel-graph"
   ],
   "sha256": "881f119164e1d967b2678006f36f64303973e36c06348a7ab3ca1932348422d7",
-  "group": 1,
-  "review": ""
+  "group": 2,
+  "review": "Tau Ceti"
  },
  {
   "decl": "TauCeti.eZero",
@@ -1168,8 +1168,8 @@
    "def:e0"
   ],
   "sha256": "09d3f458a926db75e536b8da9c008ebffc8a880d25dcd9373fd40536cdcb0b8b",
-  "group": 1,
-  "review": ""
+  "group": 2,
+  "review": "Tau Ceti"
  },
  {
   "decl": "TauCeti.measurableSet_graph_iff_measurable",
@@ -1181,8 +1181,8 @@
    "thm:borel-graph"
   ],
   "sha256": "5d9bf96dde99269b2063e349adf15bdb47af38ed61b4e4b81d9824d363e4aa48",
-  "group": 1,
-  "review": ""
+  "group": 2,
+  "review": "Tau Ceti"
  },
  {
   "decl": "TauCeti.mycielski",
@@ -1194,8 +1194,8 @@
    "thm:mycielski"
   ],
   "sha256": "e462c4b583f9be78af0b3b604426a899b3cccdb7f3476b9534914be03a2bb7be",
-  "group": 1,
-  "review": ""
+  "group": 2,
+  "review": "Tau Ceti"
  },
  {
   "decl": "TauCeti.not_isSmooth_eZero",
@@ -1207,8 +1207,8 @@
    "prop:e0-not-smooth"
   ],
   "sha256": "b508cb6214fe4b232724e2a4e7360668ad09628f1aaae825b95fb8f1d85b4e51",
-  "group": 1,
-  "review": ""
+  "group": 2,
+  "review": "Tau Ceti"
  },
  {
   "decl": "TauCeti.vitaliRel",
@@ -1220,7 +1220,7 @@
    "def:e0"
   ],
   "sha256": "8e8b81814c967f984a831d07cf328e390e4299f21a0659178ffbda9eccfa1a35",
-  "group": 1,
-  "review": ""
+  "group": 2,
+  "review": "Tau Ceti"
  }
 ]
