@@ -165,8 +165,8 @@ $\sum_{\nu=0}^{n-1}f(\theta^\nu y)$ are bounded on $Y\times\{1,2,\ldots\}$
 :::{prf:theorem} Renault
 :label: thm-renault-bounded-cocycles
 
-Let $G$ be a minimal topological groupoid with compact unit space and open range
-and source maps, and let $A$ be a topological abelian group without nontrivial
+Let $G$ be a minimal topological groupoid with nonempty compact unit space and
+open range and source maps, and let $A$ be a topological abelian group without nontrivial
 compact subgroups. For a continuous $1$-cocycle $c\colon G\to A$ the following
 are equivalent (Theorem 1.2 and Remark 1.1 of {cite}`Renault2012`):
 
@@ -176,5 +176,6 @@ are equivalent (Theorem 1.2 and Remark 1.1 of {cite}`Renault2012`):
 
 In particular every bounded continuous real $1$-cocycle on such a groupoid is a
 coboundary. This is a groupoid form of {prf:ref}`thm-gottschalk-hedlund`
-(Theorem 1.1 of {cite}`Renault2012`).
+(Theorem 1.1 of {cite}`Renault2012`). The unit space must be nonempty: for the
+empty groupoid, (1) and (3) hold and (2) fails.
 :::

@@ -17,7 +17,7 @@ $g\neq 1$. In particular, $G$ acts freely on $M(G)$
 :label: rem-veech-history
 
 Veech's theorem shows in particular that every locally compact group admits a
-free action on a compact space; for discrete groups this was proved earlier by
+free action on a nonempty compact space; for discrete groups this was proved earlier by
 Ellis. Pestov's paper {cite}`Pestov1998` starts from the question of which
 other topological groups admit such actions.
 :::
