@@ -120,10 +120,16 @@ unital rings to sets, and a ring homomorphism $\mathbb{Z}[x]\to R$ corresponds
 to its value at $x$ (Example 2.3.4 of {cite}`Riehl2016`). The *category of
 elements* of a functor $F\colon\mathcal{C}\to\mathbf{Set}$ has as objects the
 pairs $(c,x)$ with $x\in Fc$ and as morphisms $(c,x)\to(c',x')$ the morphisms
-$f\colon c\to c'$ with $Ff(x)=x'$; the functor $F$ is representable if and only
-if its category of elements has an initial object, and dually a contravariant
+$f\colon c\to c'$ with $Ff(x)=x'$ (Definition 2.4.1 of {cite}`Riehl2016`).
+:::
+
+:::{prf:proposition} Representability and the category of elements
+:label: prop-category-of-elements
+
+A functor $F\colon\mathcal{C}\to\mathbf{Set}$ is representable if and only if
+its category of elements has an initial object, and dually a contravariant
 functor is representable if and only if its category of elements has a terminal
-object (Definition 2.4.1 and Proposition 2.4.8 of {cite}`Riehl2016`).
+object (Proposition 2.4.8 of {cite}`Riehl2016`).
 :::
 
 :::{prf:corollary} Cayley's theorem

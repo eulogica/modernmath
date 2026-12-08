@@ -60,7 +60,7 @@ the diagrams with finitely many morphisms.
    *kernel pair* (Definition 3.1.15 and Example 3.5.10 of {cite}`Riehl2016`).
 1. An *inverse limit* is a limit of a diagram indexed by the opposite
    of the ordered set $\omega$, a tower $\cdots\to F_2\to F_1\to F_0$
-   (Definition 3.1.21 of {cite}`Riehl2016`); for topological groups, see
+   (Definition 3.1.21 of {cite}`Riehl2016`); for topological groups, see also
    {prf:ref}`def-inverse-limit`.
 1. Dually, a *coproduct* $\coprod_jF_j$, an *initial object*, a
    *coequaliser* and a *pushout* are colimits of diagrams indexed by

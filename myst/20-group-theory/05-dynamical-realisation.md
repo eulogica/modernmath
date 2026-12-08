@@ -47,12 +47,20 @@ $t(g_{i+1})=\max_{j\leq i}t(g_j)+1$ or $\min_{j\leq i}t(g_j)-1$ if $g_{i+1}$
 is greater or smaller than $g_0,\dots,g_i$, and otherwise
 $t(g_{i+1})=(t(g_j)+t(g_k))/2$ for the $g_j<g_{i+1}<g_k$ adjacent among
 $g_0,\dots,g_i$. The action $g\cdot t(h)=t(gh)$ extends to the closure of
-$t(G)$ and affinely to its complementary intervals, giving a faithful
+$t(G)$ and affinely to its complementary intervals, giving a
 homomorphism $\rho\colon G\to\mathrm{Homeo}_+(\mathbb{R})$, the
-*dynamical realisation* of $<$. The order is recovered as $g>1$ if and
-only if $\rho(g)(0)>0$, and $\rho(G)$ has no global fixed point
-(Section 2.4 and Problem 2.25 of {cite}`ClayRolfsen2016`). It depends on the
-enumeration (Section 2.4 of {cite}`ClayRolfsen2016`).
+*dynamical realisation* of $<$
+(Section 2.4 and Problem 2.25 of {cite}`ClayRolfsen2016`).
+:::
+
+:::{prf:proposition} Properties of the dynamical realisation
+:label: prop-dynamical-realisation
+
+Let $(G,<)$ be a non-trivial countable left-ordered group with an enumeration,
+and $\rho$ its dynamical realisation. Then $\rho$ is faithful, the order is
+recovered as $g>1$ if and only if $\rho(g)(0)>0$, and $\rho(G)$ has no global
+fixed point (Section 2.4 and Problem 2.25 of {cite}`ClayRolfsen2016`). The dynamical
+realisation depends on the enumeration (Section 2.4 of {cite}`ClayRolfsen2016`).
 :::
 
 :::{prf:definition} Relatively convex subgroups
@@ -86,7 +94,7 @@ is relatively convex (Problem 2.16 of {cite}`ClayRolfsen2016`).
 :::{prf:proof}
 Choose a well-order $\prec$ of $X$ beginning with the given point $x_0$, and
 for $f\neq g$ compare $f(x)$ and $g(x)$ at the $\prec$-least point $x$ where
-they differ, as in {prf:ref}`ex-homeo-line`. This is a left order in which
+they differ (compare {prf:ref}`ex-homeo-line`). This is a left order in which
 the stabiliser of $x_0$ is convex (Problem 2.16 of {cite}`ClayRolfsen2016`).
 :::
 

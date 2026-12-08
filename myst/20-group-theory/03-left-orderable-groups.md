@@ -19,7 +19,7 @@ $g<h$ implies $fg<fh$ for all $f,g,h\in G$, and $G$ is *left-orderable*
 if it admits one (Section 1.1 of {cite}`ClayRolfsen2016`). A *right order*
 is a strict total order such that $g<h$ implies $gf<hf$, and a group with a
 right order is a *right-ordered group* (Section 1.1 of {cite}`Glass1999`). A
-bi-order is an order that is both ({prf:ref}`def-bi-order`).
+bi-order is an order that is both (compare {prf:ref}`def-bi-order`).
 :::
 
 :::{prf:proposition}

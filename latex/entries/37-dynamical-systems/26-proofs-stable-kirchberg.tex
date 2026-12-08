@@ -6,7 +6,13 @@ preprint, with British spelling: its sections appear as subsections, its macros
 are expanded and its labels renamed, and of its introduction only the
 statements of the main results are kept. Citations of the companion preprints
 point to their own proof pages where the cited statement is reproduced there.
-The preprint has not been refereed. Each result of Section~\ref{sec:operator-algebras} is proved under its statement there, from those of the preprint.
+The preprint has not been refereed. Each result of Section~\ref{sec:operator-algebras} is proved under its statement there, from those of the preprint. Where the encyclopaedia requires a reference that only points to another
+statement to say so, the reproduced text is amended: here, the proof of
+Theorem~\ref{thm:st-kernel-ea} points to Remark~\ref{rem:st-alternative-whirly}
+with ``see also'', and the proof of Lemma~\ref{lem:st-stable-u0-density} names
+Brown's theorem (Theorem~\ref{thm:brown-stable-isomorphism}), on which the step it
+shares with the proof of Theorem~\ref{thm:st-kernel-ea} rests, and points to that
+proof with ``compare''.
 
 \subsection{Main results of the preprint}\label{sec:st-main-results}
 
@@ -494,9 +500,9 @@ gives $B\otimes\mathcal{K}\cong A\otimes\mathcal{K}\cong A$. Apply the first
 assertion to obtain whirly amenability of $N_A$.
 
 Finally,
-Proposition~\ref{prop:st-transfer} gives the quotient-flow formula. A second
-argument for whirliness of $N_A$ in the Kirchberg case is recorded
-in Remark~\ref{rem:st-alternative-whirly} below.
+Proposition~\ref{prop:st-transfer} gives the quotient-flow formula. For a second
+argument for whirliness of $N_A$ in the Kirchberg case, see also
+Remark~\ref{rem:st-alternative-whirly} below.
 \end{proof}
 
 \begin{remark}\label{rem:st-no-norm}
@@ -1109,9 +1115,10 @@ unitaries of the minimal unitisation.
 \end{lemma}
 
 \begin{proof}
-\uses{lem:st-adjoint, thm:st-multiplier-whirly}
-As in the proof of Theorem~\ref{thm:st-kernel-ea}, write
-$A\cong B\otimes\mathcal K$ with $B$ a unital Kirchberg algebra.
+\uses{lem:st-adjoint, thm:st-multiplier-whirly, thm:brown-stable-isomorphism}
+Write $A\cong B\otimes\mathcal K$ with $B$ a unital Kirchberg algebra, by
+Brown's theorem (Theorem~\ref{thm:brown-stable-isomorphism}); compare the proof of
+Theorem~\ref{thm:st-kernel-ea}.
 The strict-density assertion of Theorem~\ref{thm:st-multiplier-whirly}
 makes $U_0(1+A)=U_1(A)_0$ strictly dense in $U(M(A))$.
 Continuity of the adjoint map, Lemma~\ref{lem:st-adjoint}, then gives

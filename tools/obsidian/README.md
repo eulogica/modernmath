@@ -35,5 +35,30 @@ In each vault:
   statements and their flags, bookmarks; `ModernMath entries.base` and `References.base`
   are tables for the Bases core plugin.
 
+## Publishing the vault as a website with Quartz
+
+`quartz/` holds what is needed to publish the vault of the whole encyclopaedia as a
+website with [Quartz](https://quartz.jzhao.xyz) 5, with full-text search, the graph view,
+backlinks and hover previews: its configuration (`quartz.config.yaml`, the "obsidian"
+template with the changes listed at its top), the styles of the statements and their
+flags (`custom.scss`), and for Windows:
+
+* `setup-quartz.ps1` installs Node.js 22.22 or later if needed, clones Quartz into
+  `%USERPROFILE%\Quartz` at the tested commit, copies the configuration in and adds the
+  command `modernmath-brain`:
+
+  ```powershell
+  powershell -ExecutionPolicy Bypass -File tools\obsidian\quartz\setup-quartz.ps1
+  ```
+
+* `brain.ps1`, which `modernmath-brain` runs, generates the vault, copies it into
+  Quartz's `content` folder and previews the site at <http://localhost:8080>
+  (`modernmath-brain -Build` writes the static site to Quartz's `public` folder).
+
+On another system, clone Quartz, run `npm ci`, copy the two files in
+(`quartz.config.yaml` to the top, `custom.scss` to `quartz/styles/`), run
+`npx quartz plugin install --from-config`, put the vault `ModernMath/` in `content/` and
+run `npx quartz build --serve`. `baseUrl` is set for publication at modernmath.com/brain/.
+
 The vaults are build output: do not commit them. MSC2020 is © 2020 Mathematical Reviews
 and zbMATH, under CC BY-NC-SA 4.0 (see `msc/README.md`).

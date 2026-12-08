@@ -115,7 +115,7 @@ Let $G$ be a Polish group and $X$ a Polish $G$-space in which every $G_\delta$
 orbit is $F_\sigma$. Then either every orbit is $G_\delta$, and $E^X_G$ is
 smooth, or $E_0\sqsubseteq_cE^X_G$ (Theorem 6.2.3 of {cite}`Gao2009`). Effros's
 dichotomy for $F_\sigma$ orbit equivalence relations
-({prf:ref}`cor-effros-dichotomy`) is a special case
+(compare {prf:ref}`cor-effros-dichotomy`) is a special case
 (Corollary 6.2.4 of {cite}`Gao2009`).
 :::
 

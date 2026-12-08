@@ -42,13 +42,20 @@ $t(g_{i+1})=\max_{j\leq i}t(g_j)+1$ or $\min_{j\leq i}t(g_j)-1$ if $g_{i+1}$
 is greater or smaller than $g_0,\dots,g_i$, and otherwise
 $t(g_{i+1})=(t(g_j)+t(g_k))/2$ for the $g_j<g_{i+1}<g_k$ adjacent among
 $g_0,\dots,g_i$. The action $g\cdot t(h)=t(gh)$ extends to the closure of
-$t(G)$ and affinely to its complementary intervals, giving a faithful
+$t(G)$ and affinely to its complementary intervals, giving a
 homomorphism $\rho\colon G\to\mathrm{Homeo}_+(\mathbb{R})$, the
-\emph{dynamical realisation} of $<$. The order is recovered as $g>1$ if and
-only if $\rho(g)(0)>0$, and $\rho(G)$ has no global fixed point
-\cite[Section~2.4 and Problem~2.25]{ClayRolfsen2016}. It depends on the
-enumeration \cite[Section~2.4]{ClayRolfsen2016}.
+\emph{dynamical realisation} of $<$
+\cite[Section~2.4 and Problem~2.25]{ClayRolfsen2016}.
 \end{definition}
+
+\begin{proposition}[Properties of the dynamical realisation]\label{prop:dynamical-realisation}
+\uses{def:dynamical-realisation}
+Let $(G,<)$ be a non-trivial countable left-ordered group with an enumeration,
+and $\rho$ its dynamical realisation. Then $\rho$ is faithful, the order is
+recovered as $g>1$ if and only if $\rho(g)(0)>0$, and $\rho(G)$ has no global
+fixed point \cite[Section~2.4 and Problem~2.25]{ClayRolfsen2016}. The dynamical
+realisation depends on the enumeration \cite[Section~2.4]{ClayRolfsen2016}.
+\end{proposition}
 
 \begin{definition}[Relatively convex subgroups]\label{def:relatively-convex}
 \uses{def:convex-subgroup, def:left-order, prop:convex-chain}
@@ -78,7 +85,7 @@ is relatively convex \cite[Problem~2.16]{ClayRolfsen2016}.
 \begin{proof}
 Choose a well-order $\prec$ of $X$ beginning with the given point $x_0$, and
 for $f\neq g$ compare $f(x)$ and $g(x)$ at the $\prec$-least point $x$ where
-they differ, as in Example~\ref{ex:homeo-line}. This is a left order in which
+they differ (compare Example~\ref{ex:homeo-line}). This is a left order in which
 the stabiliser of $x_0$ is convex \cite[Problem~2.16]{ClayRolfsen2016}.
 \end{proof}
 
@@ -89,6 +96,7 @@ relatively convex \cite[Proposition~2.18]{ClayRolfsen2016}.
 \end{proposition}
 
 \begin{proof}
+\uses{prop:convex-cosets}
 If $C_i$ is convex for a left order $<_i$, order each $G/C_i$ invariantly by
 Proposition~\ref{prop:convex-cosets}, and $\prod_iG/C_i$ lexicographically
 along a well-order of the index set. Adding a copy of $G$ above this product,
