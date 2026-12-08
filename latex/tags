@@ -3876,3 +3876,9 @@ H502 ex:dimension-drop-intervals
 920H prop:ellp-below-ell-infinity
 920I sec:compact-realisations
 920J lem:clipping-increments
+9145 sec:reducibility-map
+9146 def:map-relations
+9147 fig:reducibility-map
+9148 thm:map-reductions
+9149 thm:map-preprints
+914A rem:map-thomas-conjectures
