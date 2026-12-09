@@ -11,8 +11,10 @@ Where the encyclopaedia requires every statement to be self-contained and every
 result to be proved or sourced, the text is amended: the sources of {prf:ref}`lem-dal-complexity-class`, {prf:ref}`lem-dal-perturbation`
 and {prf:ref}`lem-dal-inner-inner` and {prf:ref}`thm-dal-lupini-complexity`, {prf:ref}`thm-dal-shani`, {prf:ref}`thm-dal-aep` and {prf:ref}`thm-dal-outer-unital`, which the preprint names in its text,
 are named in their headers; {prf:ref}`def-dal-phantom-metrics` and {prf:ref}`def-dal-derivable-reduction` set out a construction and a
-terminology of the text, and {prf:ref}`def-dal-ape-sequence` recalls the conditions on its sequences; and
-{prf:ref}`thm-dal-main` and {prf:ref}`cor-dal-primitive-small-derivations` receive proofs, marked as added.
+terminology of the text, and {prf:ref}`def-dal-ape-sequence` recalls the conditions on its sequences;
+{prf:ref}`thm-dal-main` and {prf:ref}`cor-dal-primitive-small-derivations` receive proofs, marked as added; and
+{prf:ref}`prop-dal-phantom-derivations` states, with a proof marked as added, the recursive
+characterisation of the phantom derivations that the text announces before {prf:ref}`def-dal-derivations`.
 
 (sec-dal-phantom)=
 ## Phantom spaces
@@ -2094,6 +2096,107 @@ element of $\left[ 0,\infty \right] $. A *-derivation $\delta $ of $A$ is:
 4. phantom of order at least $\alpha $ if and only if it is $\infty $
    -phantom of order at least $\alpha $.
 
+:::
+
+:::{prf:proposition}
+:label: prop-dal-phantom-derivations
+
+With the notation of [](#sec-dal-derivations), let $A$ be a separable
+unital C*-algebra, let $1\leq\alpha<\omega_1$, and for $0<r<\infty$ let
+$V_r=\{\mathrm{ad}(ia):a\in A_{\mathrm{sa}},\ \|a\|<r\}$.
+
+1. A *-derivation of $A$ belongs to $\mathrm{Ph}^{\alpha}\mathrm{aut}(A)$ if
+   and only if it is $\infty$-phantom of order at least $\alpha$ in the sense of
+   {prf:ref}`def-dal-derivations`.
+2. For $0<r<s<\infty$, the closure of $V_r$ in $\mathrm{Ph}^{\alpha}\mathrm{aut}(A)$,
+   with its Polish group topology, is contained in the set of $r$-phantom
+   derivations of order at least $\alpha$, and this set is contained in the
+   closure of $V_s$ in $\mathrm{Ph}^{\alpha}\mathrm{aut}(A)$.
+:::
+
+:::{prf:proof}
+(Added for the encyclopaedia.) Write $G=\mathrm{Ph}^{1}\mathrm{aut}(A)$, with
+the operator norm, and $N=\mathrm{inn}(A)$, with its intrinsic norm $q$. By
+{prf:ref}`lem-dal-phantom-derivation-order-1`, $G$ is a separable Banach space,
+and $N$ is a Polish subgroup of $G$, dense in it. For $\xi<\omega_1$ write
+$G_\xi=\mathrm{Ph}^{1+\xi}\mathrm{aut}(A)$, so that
+$G_\xi/N=\mathrm{Ph}^{\xi}(G/N)$ and $G_0=G$, and write $\overline{X}^{\,\xi}$
+for the closure of a set $X$ in $G_\xi$ with its Polish group topology. By the
+construction recalled in [](#sec-dal-tsi)
+(Theorem 2.1 and Lemma 2.3 of {cite}`Solecki1999`), the groups $G_\xi$ are the
+Solecki subgroups of $N$ in $G$ ({prf:ref}`def-cc-solecki-subgroups`).
+The sets $V_r$, for $r>0$, are the open balls of $q$: $q(\mathrm{ad}(ia))<r$ if
+and only if $\mathrm{ad}(ia)=\mathrm{ad}(ia')$ for some $a'\in A_{\mathrm{sa}}$
+with $\|a'\|<r$. They form a basis of neighbourhoods of $0$ in $N$, so, as $N$ is
+abelian, for every $\xi<\omega_1$:
+
+- (S1) $G_{\xi+1}=\bigcap_{r>0}\bigl(N+\overline{V_r}^{\,\xi}\bigr)$;
+- (S2) the sets $\overline{V_r}^{\,\xi}\cap G_{\xi+1}$, for $r>0$, form a basis
+  of neighbourhoods of $0$ in $G_{\xi+1}$
+  (Claim 2 in the proof of Lemma 2.3 of {cite}`Solecki1999`);
+- (S3) for a limit ordinal $\lambda$, $G_\lambda=\bigcap_{\xi<\lambda}G_\xi$,
+  with the coarsest topology that makes the inclusions into the groups $G_\xi$
+  continuous (Theorem 2.1 of {cite}`Solecki1999` and its proof);
+
+and the inclusion of $G_\eta$ in $G_\xi$ is continuous whenever $\xi\leq\eta$.
+
+For $0<r<\infty$ let $B_r=\{\mathrm{ad}(ia):a\in A_{\mathrm{sa}},\ \|a\|\leq r\}$,
+and let $B_\infty=N$. Then $B_r=-B_r$, and $V_r\subseteq B_r\subseteq V_s$ for
+$r<s$. Let $P_\beta(r)$ be the set of $r$-phantom derivations of order at least
+$\beta$. By {prf:ref}`def-dal-derivations`, $P_1(r)$ is the closure of
+$B_r$ in $\mathrm{aut}(A)$ for the operator norm,
+$P_{\beta+1}(r)=\bigcap_{\eta>0}\bigl(B_r+P_\beta(\eta)\bigr)$ for $\beta\geq1$,
+and $P_\lambda(r)=\bigcap_{1\leq\beta<\lambda}P_\beta(r)$ for a limit ordinal
+$\lambda$. We show by induction on $\xi<\omega_1$ that
+
+$$
+\overline{V_r}^{\,\xi}\subseteq P_{1+\xi}(r)\subseteq\overline{V_s}^{\,\xi}
+\quad(0<r<s<\infty)
+\qquad\text{and}\qquad
+P_{1+\xi}(\infty)=G_\xi;
+$$
+
+since $\mathrm{Ph}^{1+\xi}\mathrm{aut}(A)=G_\xi$, this is the proposition.
+
+For $\xi=0$: $G$ is closed in $\mathrm{aut}(A)$ for the operator norm, which
+gives its topology, so $P_1(r)=\overline{B_r}^{\,0}$, which lies between
+$\overline{V_r}^{\,0}$ and $\overline{V_s}^{\,0}$; and
+$P_1(\infty)=\overline{N}^{\,0}=G_0$, as $N$ is dense in $G$.
+
+Suppose that the claims hold for $\xi$, and let $\beta=1+\xi$, so that
+$\beta+1=1+(\xi+1)$. By the claims for $\xi$, each of the sets $P_\beta(\eta)$
+contains $\overline{V_\eta}^{\,\xi}$ and is contained in
+$\overline{V_{2\eta}}^{\,\xi}$, so
+
+$$
+P_{\beta+1}(r)=\bigcap_{\eta>0}\bigl(B_r+\overline{V_\eta}^{\,\xi}\bigr)
+\qquad(0<r\leq\infty).
+$$
+
+For $r=\infty$, this is $G_{\xi+1}$ by (S1). Let $0<r<s<\infty$. If
+$x\in\overline{V_r}^{\,\xi+1}$ and $\eta>0$, then by (S2) there is
+$v\in V_r\subseteq B_r$ with $x-v\in\overline{V_\eta}^{\,\xi}$, the sets
+$\overline{V_\eta}^{\,\xi}$ being symmetric; so $x\in P_{\beta+1}(r)$.
+Conversely, let $x\in P_{\beta+1}(r)$. Then $x\in G_{\xi+1}$ by (S1), as
+$B_r\subseteq N$, and for every $\eta>0$ there is $b\in B_r\subseteq V_s$ with
+$x-b\in\overline{V_\eta}^{\,\xi}\cap G_{\xi+1}$; by (S2), every neighbourhood
+of $x$ in $G_{\xi+1}$ meets $V_s$, so $x\in\overline{V_s}^{\,\xi+1}$.
+
+Let $\lambda$ be a limit ordinal, and suppose that the claims hold for every
+$\xi<\lambda$; then $1+\lambda=\lambda$, and $1+\xi$ runs over $[1,\lambda)$
+as $\xi$ runs over $[0,\lambda)$. By (S3) and the continuity of the inclusions,
+the sets $U\cap G_\lambda$, with $U$ a neighbourhood of $0$ in some $G_\xi$ with
+$\xi<\lambda$, form a basis of neighbourhoods of $0$ in $G_\lambda$; hence
+$\overline{X}^{\,\lambda}=\bigcap_{\xi<\lambda}\overline{X}^{\,\xi}$ for every
+$X\subseteq N$. So
+
+$$
+\overline{V_r}^{\,\lambda}=\bigcap_{\xi<\lambda}\overline{V_r}^{\,\xi}
+\subseteq\bigcap_{\xi<\lambda}P_{1+\xi}(r)=P_\lambda(r)
+\subseteq\bigcap_{\xi<\lambda}\overline{V_s}^{\,\xi}=\overline{V_s}^{\,\lambda},
+$$
+
+and $P_\lambda(\infty)=\bigcap_{\xi<\lambda}G_\xi=G_\lambda$ by (S3).
 :::
 
 (sec-dal-vn-corona)=
