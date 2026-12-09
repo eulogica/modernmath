@@ -123,7 +123,7 @@ figure>.tag-badge{align-self:center;margin:.4em 0 0}
 .graph-legend i.cited{background:#fff;border-style:dashed}
 .graph-legend i.this{background:#fff;border:2px solid #2e4a6b}
 header .site-mark{margin-left:auto;line-height:0}
-header .site-mark img{display:block;border-radius:5px}
+header .site-mark img{display:block}
 div.centered.emblems,.emblems{display:flex;flex-direction:row;flex-wrap:wrap;justify-content:center;align-items:center}
 img.emblem{width:auto;height:auto;max-width:100%;max-height:200px;margin:.4em 1em;border-radius:4px}
 .titlepage .author img{display:block;margin:.8em auto 0}
@@ -383,15 +383,15 @@ def add_chrome(soup, depth):
     head = soup.head
     if not head.find("link", href=f"{p}styles/encyclopaedia.css"):
         head.append(soup.new_tag("link", rel="stylesheet", href=f"{p}styles/encyclopaedia.css"))
-    # The editor's mark (images/logicartificialis/mark.svg, copied by main()): the
-    # favicon, and a link to the front page at the right of the header.
-    mark = f"{p}images/logicartificialis/mark.svg"
+    # The icon of ModernMath (images/modernmath/icon.svg, its logo on a white tile, copied
+    # by main()): the favicon, and a link to the front page at the right of the header.
+    mark = f"{p}images/modernmath/icon.svg"
     if not head.find("link", rel="icon"):
         head.append(soup.new_tag("link", rel="icon", type="image/svg+xml", href=mark))
     header = soup.find("header")
     if header and not header.find("a", class_="site-mark"):
-        header.append(frag(f'<a class="site-mark" href="{p}index.html" title="LogicArtificialis">'
-                           f'<img src="{mark}" alt="LogicArtificialis" width="26" height="26"/></a>')[0])
+        header.append(frag(f'<a class="site-mark" href="{p}index.html" title="ModernMath">'
+                           f'<img src="{mark}" alt="ModernMath" width="32" height="32"/></a>')[0])
     # The search of ModernMath (latex/tools/search.py writes /search/ beside latex/): a box
     # at the top of the navigation; without the script, the box sends its query to /search/.
     search = f"{p}../search/search.js"
@@ -653,14 +653,15 @@ def main():
             img["alt"] = html.unescape(title.group(1)) if title else ""
             img["style"] = "width:100%;max-width:680px;height:auto"
 
+    # The icon of ModernMath in the header and the tab of every page (add_chrome).
+    (SITE / "images" / "modernmath").mkdir(parents=True, exist_ok=True)
+    shutil.copy(ROOT.parent / "images" / "modernmath" / "icon.svg", SITE / "images" / "modernmath" / "icon.svg")
+
     # The editor's monogram and emblems (../images/logicartificialis, taken from
     # https://logicartificialis.org): plasTeX shows a copy with the whole
     # \includegraphics command as alt text. Use its alt={...} key instead. Outside
     # the title page (the monogram) these are the emblems at the end of Section 1,
     # which the stylesheet shows side by side at the same height.
-    images_dir = ROOT.parent / "images" / "logicartificialis"
-    (SITE / "images" / "logicartificialis").mkdir(parents=True, exist_ok=True)
-    shutil.copy(images_dir / "mark.svg", SITE / "images" / "logicartificialis" / "mark.svg")
     for soup in pages.values():
         for img in soup.find_all("img", alt=re.compile(r"^\\includegraphics")):
             m = re.search(r"alt=\{(.*)\}\]\{[^{}]*\}\s*$", img["alt"], re.S)

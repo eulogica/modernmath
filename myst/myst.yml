@@ -77,10 +77,11 @@ site:
   options:
     # Each part is a folder: modernmath.com/<part>/<entry>.
     folders: true
-    # The editor's mark, from https://logicartificialis.org (see ../images/logicartificialis).
-    logo: ../images/logicartificialis/mark.svg
-    logo_alt: LogicArtificialis
-    favicon: ../images/logicartificialis/mark.ico
+    # The logo of ModernMath (see ../images/modernmath), with a light variant for dark mode.
+    logo: ../images/modernmath/logo.svg
+    logo_dark: ../images/modernmath/logo-dark.svg
+    logo_alt: ModernMath
+    favicon: ../images/modernmath/favicon.ico
     logo_text: ModernMath
     # Styles for the links after each statement (see tools/site_map.py).
     style: ./encyclopaedia.css

@@ -87,7 +87,7 @@ def moved_pages():
 
 NOT_FOUND = """<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Page not found: ModernMath</title><link rel="icon" type="image/svg+xml" href="/latex/images/logicartificialis/mark.svg">
+<title>Page not found: ModernMath</title><link rel="icon" type="image/svg+xml" href="/latex/images/modernmath/icon.svg">
 <style>body{font:17px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;color:#18212b;max-width:40em;margin:4em auto;padding:0 1.2em}
 a{color:#1f55c8}h1{font-size:1.6em;margin-bottom:.4em}li{margin:.3em 0}code{font-size:.95em}</style></head>
 <body><h1>Page not found</h1>

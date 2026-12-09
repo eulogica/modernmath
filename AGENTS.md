@@ -392,15 +392,25 @@ way upstream").
   its caption ends with "(Illustration added for the encyclopaedia.)".
 * Figures follow the rules for content: they show what the text says, with its
   notation, and add no claims of their own.
-* The editor's mark, monogram, seal and emblem are not figures: they are images in
-  `images/logicartificialis/`, taken from <https://logicartificialis.org> and
-  resized, with no number, label or tag. The mark (`mark.svg`, and `mark.ico`
-  drawn from it, since mystmd serves its favicon as `favicon.ico`) is the
-  favicon and the logo in the header of both sites; the monogram is under the
-  editor's name on the front page and the title page; the seal and the
-  "Meaning guides" emblem stand side by side, without captions, at the end of
-  the front page (MyST: a `list-table` with class `la-emblems`; LaTeX:
-  `\emblem{file}{alt}`, whose alt text `postprocess.py` puts on the web page).
+* The logo of ModernMath is not a figure: it is in `images/modernmath/`, drawn as
+  vectors in two colours (navy `#012c68`, green `#098a4d`), with no number, label or
+  tag. `logo.svg` is the logo in the header of the MyST site and `logo-dark.svg`,
+  with light lines for the navy, its dark-mode variant (`logo_dark` in
+  `myst/myst.yml`); `icon.svg` is the logo on a white rounded tile, the favicon of
+  the LaTeX site, the search and the "Page not found" page and the link to the
+  front page at the right of the LaTeX site's header (`add_chrome()` in
+  `postprocess.py`); `favicon.ico`, drawn from `icon.svg` (16 to 256 pixels), is the
+  favicon of the MyST site, which mystmd serves as `/favicon.ico`, and so of the
+  pages that use that address.
+* The editor's mark, monogram, seal and emblem are not figures either: they are
+  images in `images/logicartificialis/`, taken from <https://logicartificialis.org>
+  and resized, with no number, label or tag. The monogram is under the editor's
+  name on the front page and the title page; the seal and the "Meaning guides"
+  emblem stand side by side, without captions, at the end of the front page
+  (MyST: a `list-table` with class `la-emblems`; LaTeX: `\emblem{file}{alt}`, whose
+  alt text `postprocess.py` puts on the web page). The mark (`mark.svg`,
+  `mark.ico`) was the favicon and header logo of both sites until the logo of
+  ModernMath replaced it.
 * The funding block at the end of the front page is one sentence: "This work
   is supported by ERC grant DAT (Definable Algebraic Topology), 101077154."
   The editor removed the DAT logo, the ERC and EU logos and the ERC's standard
