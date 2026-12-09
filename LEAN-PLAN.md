@@ -51,9 +51,17 @@ today, both builds add it from the data in `formal/`.
   > axioms: propext, Classical.choice, Quot.sound · checked by the Lean kernel and
   > by nanoda · [certificate](#) · [how to check it](#)
 
+* **Where the code comes from.** Every Lean declaration shown carries a flag:
+  *Mathlib* or *Tau Ceti*, imported, or *ModernMath*, native. ModernMath's own code
+  also says whether a person has reviewed it (*not reviewed by a person*, *reviewed by
+  NAME, DATE*, *changed since its review*, from `formal/reviews.yaml`) and how far it
+  has gone towards the library it is meant for (*candidate for Mathlib* or *for a Tau
+  Ceti roadmap*, *being revised*, *proposed*, *accepted*, from `formal/upstream.yaml`),
+  and the page Formalisation lists it all (formal/README.md, "What readers see of the
+  Lean code" and "The way upstream").
 * **The flags** (`latex/tools/status.py`): a result is *certified* (full green) when
   it has a valid certificate and a reviewed statement (below), or, as now, a link to
-  Mathlib with match `same` or `general`.
+  Mathlib or to Tau Ceti with match `same` or `general`.
 * **The tag page** of each statement keeps its section *Formalisation*, which now
   also shows the certificate in full, and the Lean declarations that the proof
   depends on.
@@ -254,9 +262,11 @@ ModernMath builds on Mathlib and Tau Ceti, not beside them.
 * **Tau Ceti's code on the sites.** A statement linked to Tau Ceti shows its code like
   Mathlib's, with the file's notice ("The Tau Ceti contributors") and the Apache
   License; the formalisation page says that Tau Ceti is written by AI contributors.
-  A result proved through Tau Ceti is certified like any other: `lake comparator` checks the
-  whole chain, Tau Ceti's proofs included, against the reviewed statement (Tau Ceti
-  also audits its own axioms and admits no `sorry`).
+  ModernMath accepts Tau Ceti's code and its checks without review, as it accepts
+  Mathlib's ("Decided"): Tau Ceti admits no `sorry` and audits its own axioms, and a
+  link to Tau Ceti with match `same` or `general` certifies its result, as a link to
+  Mathlib does. Once the library imports Tau Ceti, `lake comparator` also checks the
+  whole chain, Tau Ceti's proofs included, against the reviewed statement.
 * **Moving to newer versions.** One pull request moves Tau Ceti (once it is imported)
   and Mathlib together: it chooses a Tau Ceti commit, takes the Mathlib commit and the
   Lean version from its manifest, changes them in `sources.yaml`, `lakefile.toml` and
@@ -509,11 +519,12 @@ rendered by a small widget on both sites.
    `formal/tools/roadmap.py` can turn them into a roadmap with Lean code that meets Tau
    Ceti's guidance; a roadmap is proposed only after a person has read it in full.
 9. **The ledger.** `formal/LEDGER.md` sorts every declaration of Lean code that
-   ModernMath contains or shows: (1) from Tau Ceti or native to ModernMath, not
-   reviewed by a person; (2) from Tau Ceti or native and reviewed by a person, or from
-   Mathlib. Reviews are recorded in `formal/reviews.yaml` by the reviewers alone, each
-   with the SHA-256 of the code it covers, so a declaration that changes goes back to
-   the first group; the build fails when the ledger is out of date.
+   ModernMath contains or shows: (1) native to ModernMath, not reviewed by a person;
+   (2) native and reviewed by a person, or from Mathlib or Tau Ceti, whose code is
+   accepted without review ("Decided"). Reviews are recorded in `formal/reviews.yaml`
+   by the reviewers alone, each with the SHA-256 of the code it covers, so a
+   declaration that changes goes back to the first group; the build fails when the
+   ledger is out of date.
 
 ## Steps
 
@@ -577,6 +588,15 @@ Decided on 6 December 2026:
 * **The second kernel.** `lake comparator --paranoid` runs the checkers bundled with
   Lean (nanoda, lean4lean and the others) besides Lean's kernel; no checker needs to be
   installed separately.
+
+Decided on 8 December 2026:
+
+* **Tau Ceti's code is accepted without review**, as Mathlib's is. A link to Tau Ceti
+  with match `same` or `general` certifies its result, as a link to Mathlib does, and
+  Tau Ceti's declarations are in the second group of the ledger, with Mathlib's.
+  Reviews in `formal/reviews.yaml` are for ModernMath's own code. The links themselves
+  are still read against the statements, and the order "Mathlib first, then Tau Ceti"
+  still holds.
 
 ## Decisions for the editor
 

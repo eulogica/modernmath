@@ -27,6 +27,9 @@ button.more { margin-top: .5rem; font: inherit; font-size: .9rem; padding: .25re
 .mm-s-title { font-style: italic; }
 .mm-s-badge { font-size: 11px; color: var(--soft); border: 1px solid var(--rule); border-radius: 9px; padding: 0 6px; margin-left: 4px; }
 .mm-s-sub { display: block; font-size: .85rem; color: var(--soft); }
+.mm-s-snip { display: block; font-size: .88rem; margin-top: 2px; }
+.mm-s-snip mark { background: #fff0a0; color: inherit; border-radius: 2px; padding: 0 1px; }
+@media (prefers-color-scheme: dark) { .mm-s-snip mark { background: #5c4d12; } }
 .mm-s-links { display: flex; flex-wrap: wrap; gap: 1px 12px; font-size: .85rem; margin-top: 2px; }
 .mm-s-links a { text-decoration: none; white-space: nowrap; }
 .mm-s-links a:hover { text-decoration: underline; }
@@ -49,15 +52,17 @@ button.more { margin-top: .5rem; font: inherit; font-size: .9rem; padding: .25re
     <input type="search" id="q" name="q" placeholder="A title, a tag, a label, Theorem 5.2, an entry, an area, 46B20…" aria-label="Search ModernMath" autofocus autocomplete="off">
   </form>
   <p class="note">The search finds statements by title, tag, label, kind and number
-  (“Theorem 5.2”, “000I”, “thm:ellis”), entries by title or number, the areas, and the
-  classes of MSC2020 by code or title. Every word of the query must begin a word of the
-  title or of the name of a result; letters are compared without accents, and Greek
-  letters may be written as words (“K sigma” finds K<sub>σ</sub>). Each result links to
+  (“Theorem 5.2”, “000I”, “thm:ellis”) and by the words of their text and of their
+  proofs, entries by title or number, the areas, and the classes of MSC2020 by code or
+  title. Every word of the query must begin a word of the title or of the name of a
+  result, or of the text of a statement or of its proof, which come after; letters are
+  compared without accents, and Greek letters may be written as words (“K sigma” finds
+  K<sub>σ</sub>). Each result links to
   every view that shows it: its page, its tag page, its proof tree, its place in the
   dependency graph of its area, in the tree of ModernMath and in the atlas. The search
   box on every page of ModernMath uses the same index (key <kbd>/</kbd>). To search the
-  words of the entries themselves, use the search of the
-  <a href="../">main site</a> (<kbd>Ctrl</kbd> <kbd>K</kbd> or <kbd>⌘</kbd> <kbd>K</kbd>).</p>
+  words of the pages themselves, the text between the statements included, use the search
+  of the <a href="../">main site</a> (<kbd>Ctrl</kbd> <kbd>K</kbd> or <kbd>⌘</kbd> <kbd>K</kbd>).</p>
   <p class="note key"><span><span class="mm-s-flag mm-s-c"></span>certified</span><span><span class="mm-s-flag mm-s-p"></span>published</span><span><span class="mm-s-flag mm-s-o"></span>only in preprints</span></p>
   <div id="out" aria-live="polite"></div>
   <p class="note" id="built"></p>
@@ -69,23 +74,41 @@ button.more { margin-top: .5rem; font: inherit; font-size: .9rem; padding: .25re
   const GROUPS = [["a", "Areas"], ["e", "Entries"], ["s", "Statements"], ["c", "Classes of MSC2020"]];
   const FIRST = { a: 20, e: 30, s: 50, c: 30 };
   const shown = {};
+  // The text of the statements is read once there is a query; after a failure, the next
+  // query tries again.
+  let asked = false, failure = null;
   function esc(s) { return String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+  function ask() {
+    if (asked) return;
+    asked = true;
+    MMSearch.loadText().then(() => { failure = null; render(); }, (err) => { failure = err; render(); });
+  }
+  function built() {
+    const d = MMSearch.data();
+    if (d) document.getElementById("built").textContent = `The index was built on ${d.built} from commit ${d.commit}.`;
+  }
   function render() {
     const v = q.value.trim();
     const url = new URL(location.href);
     if (v) url.searchParams.set("q", v); else url.searchParams.delete("q");
     history.replaceState(null, "", url);
     document.title = (v ? `${v} · ` : "") + "Search · ModernMath";
+    built();
     if (!v) { out.innerHTML = ""; return; }
+    ask();
+    if (!MMSearch.data()) { out.innerHTML = failure ? `<p>${esc(failure.message)}</p>` : '<p class="note">Loading the index…</p>'; return; }
     const all = MMSearch.find(v);
-    if (!all.length) { out.innerHTML = `<p>Nothing in ModernMath matches “${esc(v)}”.</p>`; return; }
-    let h = `<p class="note">${all.length} result${all.length === 1 ? "" : "s"} for “${esc(v)}”.</p>`;
+    const lost = failure ? `<p class="note">${esc(failure.message)} The results are those found by title, tag, label, number, entry, area or code.</p>` : "";
+    if (!all.length) { out.innerHTML = `<p>Nothing in ModernMath matches “${esc(v)}”.</p>` + lost; return; }
+    const texts = all.filter((r) => r.via).length;
+    let h = `<p class="note">${all.length} result${all.length === 1 ? "" : "s"} for “${esc(v)}”` +
+      (texts ? `, ${texts} of them statements found by their text or the text of their proofs` : "") + ".</p>" + lost;
     for (const [t, name] of GROUPS) {
       const rs = all.filter((r) => r.type === t);
       if (!rs.length) continue;
       const n = shown[t] || FIRST[t];
       h += `<h2>${name} <span class="n">(${rs.length})</span></h2><ul class="res">` +
-        rs.slice(0, n).map((r) => `<li>${MMSearch.html(r)}</li>`).join("") + "</ul>" +
+        rs.slice(0, n).map((r) => `<li>${MMSearch.html(r, { query: v })}</li>`).join("") + "</ul>" +
         (rs.length > n ? `<button class="more" type="button" data-t="${t}">Show all ${rs.length}</button>` : "");
     }
     out.innerHTML = h;
@@ -95,13 +118,15 @@ button.more { margin-top: .5rem; font: inherit; font-size: .9rem; padding: .25re
     if (b) { shown[b.dataset.t] = Infinity; render(); }
   });
   let timer = 0;
-  q.addEventListener("input", () => { for (const k in shown) delete shown[k]; clearTimeout(timer); timer = setTimeout(render, 120); });
+  q.addEventListener("input", () => {
+    for (const k in shown) delete shown[k];
+    if (failure) asked = false;
+    clearTimeout(timer);
+    timer = setTimeout(render, 120);
+  });
   q.value = new URLSearchParams(location.search).get("q") || "";
   out.innerHTML = q.value ? '<p class="note">Loading the index…</p>' : "";
-  MMSearch.load().then((d) => {
-    document.getElementById("built").textContent = `The index was built on ${d.built} from commit ${d.commit}.`;
-    render();
-  }, (err) => { out.innerHTML = `<p>${esc(err.message)}</p>`; });
+  MMSearch.load().then(render).catch((err) => { out.innerHTML += `<p>${esc(err.message)}</p>`; });
 }
 </script>
 </body></html>

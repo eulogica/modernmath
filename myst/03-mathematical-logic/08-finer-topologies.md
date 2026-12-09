@@ -12,13 +12,14 @@ characterisation of Polish spaces due to Choquet is the common tool.
 :::{prf:definition} Strong Choquet spaces
 :label: def-strong-choquet
 
-Let $X$ be a nonempty topological space. In the *strong Choquet game*
+Let $X$ be a topological space. In the *strong Choquet game*
 $G_X$, players I and II alternate: I plays a point $x_i$ and an open set $U_i$,
 and II answers with an open set $V_i$, subject to $x_i\in V_i\subseteq U_i$ and
 $U_{i+1}\subseteq V_i$ for all $i$. Player II wins a run of the game if
 $\bigcap_iU_i=\bigcap_iV_i\neq\emptyset$. The space $X$ is *strong
-Choquet* if player II has a winning strategy in $G_X$
-(Section 4.1 and Definition 4.1.1 of {cite}`Gao2009`). Completely metrizable spaces
+Choquet* if player II has a winning strategy in $G_X$; if $X$ is empty,
+player I has no legal first move and loses, so the empty space is strong
+Choquet (Section 4.1 and Definition 4.1.1 of {cite}`Gao2009`). Completely metrizable spaces
 and locally compact Hausdorff spaces are strong Choquet, and strong Choquet
 spaces are Baire spaces (Section 4.1 of {cite}`Gao2009`).
 :::

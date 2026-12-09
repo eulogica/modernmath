@@ -225,12 +225,17 @@ Mathlib's licence (`formal/lean/LICENSE`), and is written to Mathlib's standards
 it can be submitted to Mathlib.
 
 `formal/LEDGER.md` keeps the ledger of the Lean code by provenance and human review:
-(1) from Tau Ceti or native to ModernMath, not reviewed by a person; (2) from Tau Ceti
-or native and reviewed by a person, or from Mathlib. Run `python3 formal/tools/ledger.py`
+(1) native to ModernMath, not reviewed by a person; (2) native and reviewed by a person,
+or from Mathlib or Tau Ceti, whose code ModernMath accepts without review (LEAN-PLAN.md,
+"Decided"). Run `python3 formal/tools/ledger.py`
 after changing the Lean library or the links, and commit the result: the build fails
 when the ledger is out of date. A review is recorded in `formal/reviews.yaml` only by
 the person who made it; never add, change or remove a record yourself, and never move
 code into the second group by any other means (formal/README.md, "The ledger").
+`formal/upstream.yaml` records how far ModernMath's own code has gone towards Mathlib or
+Tau Ceti (revising, proposed, accepted); you may add or change a record, with the link
+of the proposal, only in a pull request that the editor approves (formal/README.md, "The
+way upstream").
 
 ## LaTeX version (`latex/`)
 
@@ -445,7 +450,11 @@ code into the second group by any other means (formal/README.md, "The ledger").
   (`#s=<label>`, `#entry=<source file>`, `#msc=<code>`, `#area=<area>`).
 * The search (`/search/`) is written by `latex/tools/search.py` from the same data: the
   statements (title, tag, label, kind, number, flag), the entries with their MSC2020
-  codes, the areas and every class of MSC2020, in `/search/index.json`, with the search
+  codes, the areas and every class of MSC2020, in `/search/index-v2.json`; the text of the
+  statements and proofs as plain text, in `/search/text-<id>.json`, the file that the
+  index names, read once a query is typed and used only with the index of its own build
+  (the docstring of `search.py` says how; a statement found by its text shows the words
+  around the match); the search
   page and `/search/search.js`, the search box that every view loads: the LaTeX site (at
   the top of its navigation, `postprocess.py`), the proof tree, the dependency graphs,
   the tree of ModernMath (`/msc/`), the atlas, and on the MyST site the menu and the

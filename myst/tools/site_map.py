@@ -193,8 +193,13 @@ class Context:
         parts = []
         for l in FORMAL.links[label]:
             src = FORMAL.sources[l["source"]]
-            decls = ", ".join(f"[`{d}`]({formal.docs_url(src, d)})" for d in l["decls"])
-            parts.append(f"*{formal.MATCHES[l['match']]}* in {src['name']}: {decls}")
+            native = l["source"] == "modernmath"
+            decls = ", ".join(
+                f"[`{d}`]({FORMAL.decl_url(l['source'], d)})"
+                + (f" ({formal.flags_markdown(FORMAL.flags(l['source'], d)[1:])})" if native else "")
+                for d in l["decls"])
+            parts.append(f"*{formal.MATCHES[l['match']]}* in {src['name']} "
+                         f"({'native' if native else 'imported'}): {decls}")
         row = "**Lean** " + "; ".join(parts)
         if label in self.tags:
             row += f" · [details]({SITE}/latex/tag/{self.tags[label]}.html#formalisation)"
@@ -214,7 +219,10 @@ class Context:
                 names.append(src["name"])
                 texts = [code] + ([info["signature"]] if info.get("signature") else [])
                 fence = "`" * max([3] + [len(r) + 1 for x in texts for r in re.findall(r"`+", x)])
-                parts += ["", f"**`{d}`** ({formal.MATCHES[l['match']]})", "", f"{fence}lean"] \
+                flags = formal.flags_markdown(FORMAL.flags(l["source"], d))
+                origin = "native" if l["source"] == "modernmath" else "imported"
+                flags = flags.replace(src["name"], f"{src['name']}, {origin}", 1)
+                parts += ["", f"**`{d}`** ({formal.MATCHES[l['match']]}; {flags})", "", f"{fence}lean"] \
                     + code.split("\n") + [fence]
                 if info.get("signature"):
                     parts += ["", "Its full statement, as Lean prints it, with the variables in force:",
@@ -223,6 +231,12 @@ class Context:
                     f"Copyright (c) {info['copyright']}" if info.get("copyright") else "",
                     f"authors: {info['authors']}" if info.get("authors") else "") if x)
                 commit = src.get("commit", "")
+                if src.get("kind") == "native":
+                    parts += ["", f"ModernMath's own code, [formal/lean/{info['file']}, lines "
+                              f"{info.get('start', info['line'])}–{info.get('end', info['line'])}]"
+                              f"({formal.source_url(src, info)})" + (f" ({owner})" if owner else "")
+                              + f", under the [{src['licence']}]({src['licence_url']})."]
+                    continue
                 parts += ["", f"Reproduced from {src['name']}, "
                           f"[{info['file']}, lines {info.get('start', info['line'])}–{info.get('end', info['line'])}]"
                           f"({formal.source_url(src, info)}), at commit "

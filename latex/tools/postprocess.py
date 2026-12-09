@@ -131,6 +131,17 @@ img.emblem{width:auto;height:auto;max-width:100%;max-height:200px;margin:.4em 1e
   background:#e7f3e8;color:#1f5f24;border:1px solid #9cc9a0;white-space:nowrap}
 .lean-badge.partial,.lean-badge.statement{background:#f4f8ee;color:#40602a;border-style:dashed}
 .lean-badge.related{background:#f4f4f4;color:#555;border-color:#ccc}
+.lean-flag{display:inline-block;padding:0 .4em;border-radius:3px;font-size:.8em;line-height:1.5;
+  border:1px solid;white-space:nowrap;vertical-align:.08em}
+.lean-flag.prov-mathlib{background:#eef3fb;color:#1f4a7a;border-color:#a9c1e0}
+.lean-flag.prov-tauceti{background:#f4effb;color:#4a2f7a;border-color:#c6b4e2}
+.lean-flag.prov-modernmath{background:#fbf6ea;color:#6b4a0f;border-color:#dfc68a}
+.lean-flag.review-done{background:#e7f3e8;color:#1f5f24;border-color:#9cc9a0}
+.lean-flag.review-none{background:#fff3e6;color:#8a4b00;border-color:#efbf87}
+.lean-flag[class*=upstream-]{background:#f4f6f8;color:#3c4a57;border-color:#c5ced8}
+.lean-flag.upstream-accepted{background:#e7f3e8;color:#1f5f24;border-color:#9cc9a0}
+a>.lean-flag{text-decoration:underline}
+.native-table td:nth-child(3){font-size:.85em;overflow-wrap:anywhere}
 .dep-links code,.formal code{font-size:.92em}
 .formal{border:1px solid #cfe3d1;border-left:3px solid #2e7d32;background:#fafdfa;padding:.5em .9em;
   margin:.6em 0 1em}
@@ -741,11 +752,12 @@ def main():
     def lean_row(label):
         parts = []
         for l in F.links.get(label, []):
-            src = F.sources[l["source"]]
-            decls = ", ".join(f'<a href="{html.escape(formal.docs_url(src, d))}"><code>{html.escape(d)}</code></a>'
-                              for d in l["decls"])
+            decls = ", ".join(
+                f'<a href="{html.escape(F.decl_url(l["source"], d))}"><code>{html.escape(d)}</code></a>'
+                + (" " + formal.flags_html(F.flags(l["source"], d)[1:]) if l["source"] == "modernmath" else "")
+                for d in l["decls"])
             parts.append(f'<span class="lean-badge {l["match"]}">{formal.MATCHES[l["match"]]}</span> '
-                         f'in {html.escape(src["name"])}: {decls}')
+                         f'in {formal.flags_html(F.flags(l["source"], l["decls"][0])[:1])}: {decls}')
         return ("<b>Lean</b> " + "; ".join(parts)
                 + f' · <a href="tag/{items[label]["tag"]}.html#formalisation">details</a>')
 
@@ -772,6 +784,13 @@ def main():
         owner = "; ".join(x for x in (
             f'Copyright (c) {html.escape(info["copyright"])}' if info.get("copyright") else "",
             f'authors: {html.escape(info["authors"])}' if info.get("authors") else "") if x)
+        if src.get("kind") == "native":
+            return (f'<p class="credit">ModernMath\'s own code, '
+                    f'<a href="{html.escape(formal.source_url(src, info))}">formal/lean/{html.escape(info["file"])}, '
+                    f'lines {info.get("start", info["line"])}–{info.get("end", info["line"])}</a>'
+                    + (f" ({owner})" if owner else "")
+                    + f', under the <a href="{html.escape(src["licence_url"])}">'
+                      f'{html.escape(src["licence"])}</a>.</p>')
         return (f'<p class="credit">Reproduced from {html.escape(src["name"])}, '
                 f'<a href="{html.escape(formal.source_url(src, info))}">{html.escape(info["file"])}, '
                 f'lines {info.get("start", info["line"])}–{info.get("end", info["line"])}</a>, at commit '
@@ -792,7 +811,8 @@ def main():
                     continue
                 names.append(src["name"])
                 parts.append(f'<p class="lean-decl"><code>{html.escape(d)}</code> '
-                             f'<span class="lean-badge {l["match"]}">{formal.MATCHES[l["match"]]}</span></p>'
+                             f'<span class="lean-badge {l["match"]}">{formal.MATCHES[l["match"]]}</span> '
+                             f'{formal.flags_html(F.flags(l["source"], d))}</p>'
                              + lean_code_html(info, open_up_to=10 ** 6) + lean_credit(src, info))
         if not parts:
             return ""
@@ -812,7 +832,9 @@ def main():
                     + (f' {formal.note_html(l["note"], note_ref)}' if l["note"] else "") + "</p>"]
             for d in l["decls"]:
                 info = F.info(l["source"], d)
-                refs = [f'<a href="{html.escape(formal.docs_url(src, d))}">documentation</a>']
+                refs = [formal.flags_html(F.flags(l["source"], d))]
+                if src.get("docs"):
+                    refs.append(f'<a href="{html.escape(formal.docs_url(src, d))}">documentation</a>')
                 if info.get("file"):
                     refs.append(f'<a href="{html.escape(formal.source_url(src, info))}">source</a> '
                                 f'({html.escape(info["file"])}, line {info["line"]})')
@@ -853,9 +875,10 @@ def main():
                     body.append("<p>In Lean, its proof rests on the formalisations of " + ", ".join(
                         f'<a href="tag/{items[u]["tag"]}.html">{html.escape(name_of(u))}</a>'
                         + ("" if u in mine else " (not used here)") for u in labels) + ".</p>")
+            against = ("ModernMath's own code" if src.get("kind") == "native"
+                       else f'{html.escape(src["name"])} at commit {commit[:7]}')
             body.append(f'<p class="checked">Link checked on {html.escape(l["checked"])} against '
-                        f'{html.escape(src["name"])} at commit {commit[:7]}. '
-                        '<a href="formalisation.html">About the formalisations</a>.</p>')
+                        f'{against}. <a href="formalisation.html">About the formalisations</a>.</p>')
             out.append('<div class="formal">' + "".join(body) + "</div>")
         return "".join(out)
 
@@ -872,7 +895,7 @@ def main():
     def formal_of(label):
         if label not in LEAN:
             return None
-        links = [(f'Lean: {d}', formal.docs_url(F.sources[l["source"]], d))
+        links = [(f'Lean: {d}', F.decl_url(l["source"], d))
                  for l in F.links[label] for d in l["decls"]]
         return (LEAN[label], formal.MATCHES[F.status(label)].capitalize(), links)
 
@@ -1067,19 +1090,46 @@ def main():
     for label in sorted((l for l in F.links if l in items), key=lambda l: items[l]["tag"]):
         for l in F.links[label]:
             src = F.sources[l["source"]]
-            decls = "<br>".join(f'<a href="{html.escape(formal.docs_url(src, d))}"><code>{html.escape(d)}</code></a>'
+            decls = "<br>".join(f'<a href="{html.escape(F.decl_url(l["source"], d))}"><code>{html.escape(d)}</code></a>'
                                 for d in l["decls"])
             link_rows.append(
                 f'<tr><td><a href="tag/{items[label]["tag"]}.html#formalisation">{items[label]["tag"]}</a></td>'
                 f'<td>{html.escape(name_of(label))}</td>'
                 f'<td><span class="lean-badge {l["match"]}">{formal.MATCHES[l["match"]]}</span></td>'
-                f'<td>{html.escape(src["name"])}: {decls}</td></tr>')
+                f'<td>{formal.flags_html(F.flags(l["source"], l["decls"][0])[:1])}: {decls}</td></tr>')
     credits = "".join(
         f'<li><a href="{html.escape(src["repository"])}">{html.escape(src["name"])}</a>, {html.escape(src["about"])}: '
         f'commit <a href="{html.escape(src["repository"])}/tree/{src["commit"]}">{src["commit"][:7]}</a> '
         f'({html.escape(str(src.get("date", "")))}), '
         f'<a href="{html.escape(src["licence_url"])}">{html.escape(src["licence"])}</a>.</li>'
-        for src in F.sources.values())
+        for src in F.sources.values() if src.get("kind") != "native")
+    # ModernMath's own Lean code: every declaration of formal/lean/ModernMath, with its
+    # review by a person and its way upstream (formal/LEDGER.md, formal/upstream.yaml).
+    native_rows = []
+    nsrc = F.sources["modernmath"]
+    order = {"ForMathlib": 0, "Defs": 1, "Statements": 2, "Proofs": 3}
+
+    def native_key(it):
+        # By entry, then its definitions, statements and proofs, in the order of the file.
+        _, kind, rest = (it["file"].split("/", 2) + ["", ""])[:3]
+        return (rest, order.get(kind, 4), it["line"])
+
+    for it in sorted(F.native, key=native_key):
+        review, upstream = formal.native_flags(it)
+        stmts = ", ".join(f'<a href="tag/{items[x]["tag"]}.html">{items[x]["tag"]}</a>'
+                          for x in it["labels"] if x in items) or "auxiliary"
+        native_rows.append(
+            f'<tr><td><a href="{html.escape(formal.source_url(nsrc, it))}"><code>{html.escape(it["decl"])}</code></a></td>'
+            f'<td>{html.escape(it["kind"])}</td>'
+            f'<td><code>{html.escape(it["file"].removeprefix("ModernMath/"))}</code></td>'
+            f'<td>{stmts}</td><td>{formal.flags_html([review])}</td><td>{formal.flags_html([upstream])}</td></tr>')
+    native_table = (
+        '<table class="tag-index native-table"><thead><tr><th>Declaration</th><th>Kind</th><th>File</th>'
+        '<th>Statements</th><th>Review</th><th>Upstream</th></tr></thead><tbody>'
+        + "".join(native_rows) + '</tbody></table>') if native_rows else '<p>None yet.</p>'
+    provenance = "".join(
+        f'<li>{formal.flags_html([(f"prov-{k}", name, about, None)])}: {html.escape(about)}.</li>'
+        for k, (name, about) in formal.PROVENANCE.items())
     phrases = "".join(f'<li><span class="lean-badge {k}">{v}</span>: {html.escape(MATCH_HELP[k])}</li>'
                       for k, v in formal.MATCHES.items())
     nodes = frag(
@@ -1101,6 +1151,26 @@ def main():
         '<h2>All links</h2>'
         '<table class="tag-index formal-table"><thead><tr><th>Tag</th><th>Statement</th><th>Link</th>'
         '<th>Declarations</th></tr></thead><tbody>' + "".join(link_rows) + '</tbody></table>'
+        '<h2 id="provenance">Where the Lean code comes from</h2>'
+        '<p>Every declaration of Lean code shown on these pages carries a flag that says where '
+        'it comes from.</p>'
+        f'<ul>{provenance}</ul>'
+        '<p>ModernMath\'s own code carries two more flags. The first says whether a person has '
+        'read it against the encyclopaedia: <span class="lean-flag review-none">not reviewed by a '
+        'person</span> or <span class="lean-flag review-done">reviewed by …</span>, from the '
+        'reviews recorded in formal/reviews.yaml, which go back to <span class="lean-flag '
+        'review-none">changed since its review</span> when the code changes. The second says how '
+        'far it has gone towards the library it is meant for: the files of '
+        '<code>ModernMath/ForMathlib/</code> towards Mathlib, those of the entries towards a Tau '
+        'Ceti roadmap, as a <span class="lean-flag upstream-candidate">candidate</span>, then '
+        '<span class="lean-flag upstream-revising">being revised</span>, <span class="lean-flag '
+        'upstream-proposed">proposed</span> and <span class="lean-flag upstream-accepted">accepted'
+        '</span>, as recorded in formal/upstream.yaml. Both are read again at every build.</p>'
+        '<h2 id="native">ModernMath\'s own Lean code</h2>'
+        '<p>The declarations of ModernMath\'s Lean library (formal/lean), released under the '
+        'Apache License 2.0, as the ledger of the Lean code (formal/LEDGER.md) lists them. A '
+        'theorem appears twice when its proof file repeats the statement of its statement '
+        'file.</p>' + native_table +
         '<h2>Sources and credits</h2>'
         '<p>The links point to, and these pages reproduce excerpts of, the following works. Each '
         'excerpt of a Lean library (a declaration as written in its source file, and its docstring) '

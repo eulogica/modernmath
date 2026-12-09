@@ -40,11 +40,11 @@ reduction of $E^X_G$ to $F$ with $[f(X)]_F=Y$, then $E^X_G\sim_BF$
 :::{prf:theorem} Mycielski
 :label: thm-mycielski
 
-Let $X$ be a Polish space and $E$ an equivalence relation on $X$ that is
-meagre as a subset of $X\times X$. Then $\mathrm{id}(2^{\mathbb{N}})\sqsubseteq_cE$:
+Let $X$ be a nonempty Polish space and $E$ an equivalence relation on $X$
+that is meagre as a subset of $X\times X$. Then $\mathrm{id}(2^{\mathbb{N}})\sqsubseteq_cE$:
 there is a continuous injection $f\colon2^{\mathbb{N}}\to X$ whose values are
-pairwise $E$-inequivalent (Theorem 5.3.1 of {cite}`Gao2009`; Corollary 2.59 of {cite}`Hjorth2000`). More generally, if $X$ has no isolated
-points and $R_n\subseteq X^n$ is meagre in $X^n$ for every $n\geq1$, there is a
+pairwise $E$-inequivalent (Theorem 5.3.1 of {cite}`Gao2009`; Corollary 2.59 of {cite}`Hjorth2000`). More generally, if $X$ is nonempty, has no
+isolated points, and $R_n\subseteq X^n$ is meagre in $X^n$ for every $n\geq1$, there is a
 perfect set $P\subseteq X$, homeomorphic to $2^{\mathbb{N}}$, such that
 $(x_1,\dots,x_n)\notin R_n$ for all $n$ and all pairwise distinct
 $x_1,\dots,x_n\in P$ (Kuratowski, Mycielski) (Theorem 2.58 of {cite}`Hjorth2000`).
@@ -53,7 +53,7 @@ $x_1,\dots,x_n\in P$ (Kuratowski, Mycielski) (Theorem 2.58 of {cite}`Hjorth2000`
 :::{prf:corollary}
 :label: cor-meagre-classes
 
-Let $X$ be a Polish space and $E$ an equivalence relation on $X$.
+Let $X$ be a nonempty Polish space and $E$ an equivalence relation on $X$.
 
 1. If $E\cap(U\times U)$ is meagre in $U\times U$ for some nonempty open
    $U\subseteq X$, then $\mathrm{id}(2^{\mathbb{N}})\sqsubseteq_cE$

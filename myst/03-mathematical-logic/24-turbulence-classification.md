@@ -12,8 +12,8 @@ of turbulent orbit equivalence relations.
 :::{prf:theorem} Hjorth
 :label: thm-generic-turbulence-equivalences
 
-Let $G$ be a Polish group and $X$ a Polish $G$-space. The following are
-equivalent (Theorem 3.21 of {cite}`Hjorth2000`).
+Let $G$ be a Polish group and $X$ a nonempty Polish $G$-space. The following
+are equivalent (Theorem 3.21 of {cite}`Hjorth2000`).
 
 1. The action is generically turbulent in the sense of
    Definition 3.20 of {cite}`Hjorth2000`.
@@ -69,10 +69,14 @@ operators does not admit classification by countable structures
 :label: def-minimal-turbulent
 
 A turbulent orbit equivalence relation is *minimum turbulent* if it is Borel
-reducible to every turbulent orbit equivalence relation. An orbit equivalence
-relation $E^X_G$ is *minimal turbulent* if, for every $E\leq_BE^X_G$,
-either $E$ admits classification by countable structures or
-$E^X_G\leq_BE$ (Definition 3.31 of {cite}`Hjorth2000`).
+reducible to every turbulent orbit equivalence relation. A turbulent orbit
+equivalence relation $E^X_G$ is *minimal turbulent* if, for every
+$E\leq_BE^X_G$, either $E$ admits classification by countable structures or
+$E^X_G\leq_BE$ (Definition 3.31 of {cite}`Hjorth2000`). Hjorth's definition omits the
+requirement that $E^X_G$ be turbulent, which the name and Farah's theorem
+(Theorem 3.36 of {cite}`Hjorth2000`) presuppose: without it, every orbit equivalence
+relation that admits classification by countable structures would be minimal
+turbulent.
 :::
 
 :::{prf:theorem}
@@ -103,8 +107,8 @@ countable structures is replaced by a weaker, definable notion: for every Polish
 $G$-space $X$, either $E^X_G$ is reducible to equality of hereditarily countable
 sets by an absolutely $\boldsymbol{\Delta}^1_2$ map, or some turbulent Polish
 $G$-space embeds continuously and $G$-equivariantly into $X$
-(Theorem 9.7 of {cite}`Hjorth2000`). The analogous dichotomy with properly
-generically ergodic spaces in place of turbulent ones yields, for orbit
+(Theorem 9.7 of {cite}`Hjorth2000`). The analogous dichotomy with nonempty
+properly generically ergodic spaces in place of turbulent ones yields, for orbit
 equivalence relations, the dichotomy of Becker and of Hjorth and Kechris: either
 $E^X_G$ is reducible by such a map to equality of bounded subsets of
 $\omega_1$, or $E_0\sqsubseteq_cE^X_G$

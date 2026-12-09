@@ -10,10 +10,11 @@ virtual isomorphism and quasi-isometry of finitely generated groups, the countab
 powers $E_0^{\mathbb{N}}$ and $E_\infty^{\mathbb{N}}$, the Friedman–Stanley jumps,
 measure equivalence, conjugacy of Cantor minimal systems and isometry of
 zero-dimensional Polish metric spaces. Each arrow of the map is a statement of
-{prf:ref}`thm-map-reductions`, or, for the two arrows that rest on a preprint,
-of {prf:ref}`thm-map-preprints`. Almost all of them follow by combining results
-of earlier entries; the new input is Thomas's work on the space of marked groups
-and the reduction of $E_\infty$ and $E_1$ to quasi-isometry due to LogicArtificialis.
+{prf:ref}`thm-map-reductions`, or, for the three arrows that rest on preprints,
+of {prf:ref}`thm-map-preprints` and {prf:ref}`thm-map-vi-qi`. Almost all of them follow
+by combining results of earlier entries; the new input is Thomas's work on the space of
+marked groups and the reductions of $E_\infty$, $E_1$ and virtual isomorphism to
+quasi-isometry due to LogicArtificialis.
 
 :::{prf:definition} Relations of the map
 :label: def-map-relations
@@ -42,9 +43,10 @@ Besides the relations named in earlier entries, the map uses the following ones.
    $(m+1)$-st generator makes this compact space a clopen subset of the next one,
    and their union is the locally compact Polish space $\mathcal{G}_{\mathrm{m}}$
    of marked groups (Section 2 of {cite}`Thomas2008`). On $\mathcal{G}_{\mathrm{m}}$,
-   two marked groups are isomorphic, or quasi-isometric, if their underlying groups
-   are (Remark 2.3 and Definition 1.1 of {cite}`Thomas2008`); we write ${\cong}$ and
-   ${\sim_{\mathrm{QI}}}$ for these relations. On the space $\mathcal{G}$ of
+   two marked groups are isomorphic, virtually isomorphic or quasi-isometric if their
+   underlying groups are (Definitions 1.1 and 1.2, Notation 1.4 and
+   Remark 2.3 of {cite}`Thomas2008`); we write ${\cong}$ and ${\sim_{\mathrm{QI}}}$ for the first
+   and the last of these relations. On the space $\mathcal{G}$ of
    infinite finitely generated groups with universe $\mathbb{N}$
    ({prf:ref}`def-fg-groups-space`), ${\approx}$ is virtual isomorphism
    ({prf:ref}`thm-virtual-isomorphism`).
@@ -58,7 +60,7 @@ Besides the relations named in earlier entries, the map uses the following ones.
 :alt: A map of Borel reducibility: 32 equivalence relations, from id(1) at the bottom to the complete analytic equivalence relation at the top, with an arrow from a relation to each relation above it to which it is Borel reducible, solid when the reduction is strict, dashed when strictness is not asserted, and orange when it rests on a preprint
 :width: 100%
 
-The relations of {prf:ref}`def-map-relations` and of earlier entries, with an arrow from a relation to a relation above it whenever {prf:ref}`thm-map-reductions` or {prf:ref}`thm-map-preprints` gives a Borel reduction from the first to the second; reductions obtained by composing arrows of {prf:ref}`thm-map-reductions` are not drawn. An arrow is solid when the theorem states that the reduction is strict, and dashed when it does not. The two orange arrows are the reductions of {prf:ref}`thm-map-preprints`, which rest on a preprint; the dashed arrow from $E_0$ to ${\sim_{\mathrm{QI}}}$ is the reduction of {prf:ref}`thm-map-reductions`, which does not. The relations in blue boxes are Borel and those in grey boxes are not; the theorem says nothing about the Borelness of ${\cong_{\mathrm{CMS}}}$. The relations ${\cong^2_2}$ and ${\cong^3_2}$, and the relations $E_{\omega_1}$ and $\mathrm{id}(2^{\mathbb{N}})$, are incomparable.
+The relations of {prf:ref}`def-map-relations` and of earlier entries, with an arrow from a relation to a relation above it whenever {prf:ref}`thm-map-reductions`, {prf:ref}`thm-map-preprints` or {prf:ref}`thm-map-vi-qi` gives a Borel reduction from the first to the second; reductions obtained by composing arrows of {prf:ref}`thm-map-reductions` are not drawn. An arrow is solid when the theorem states that the reduction is strict, and dashed when it does not. The three orange arrows rest on preprints: those from $E_\infty$ and $E_1$ come from {prf:ref}`thm-map-preprints`, and the one from ${\approx}$ from {prf:ref}`thm-map-vi-qi`, by which ${\sim_{\mathrm{QI}}}$ is also Borel bireducible with $E_{\ell^\infty}$. The relations in blue boxes are Borel and those in grey boxes are not; the theorem says nothing about the Borelness of ${\cong_{\mathrm{CMS}}}$. The relations ${\cong^2_2}$ and ${\cong^3_2}$, and the relations $E_{\omega_1}$ and $\mathrm{id}(2^{\mathbb{N}})$, are incomparable.
 :::
 
 :::{prf:theorem}
@@ -253,6 +255,70 @@ since $E_\infty\leq_B{\sim_{\mathrm{QI}}}$ and $E_\infty\not\leq_BE_1$
 ({prf:ref}`prop-benchmark-nonreductions`).
 :::
 
+:::{prf:theorem} LogicArtificialis {cite}`LupiniQIKsigma2026`
+:label: thm-map-vi-qi
+
+On the space $\mathcal{G}_{\mathrm{m}}$ of marked groups, there is a continuous map
+that reduces virtual isomorphism to quasi-isometry
+(Theorem C of {cite}`LupiniQIKsigma2026`). There is also a continuous map from the compact
+space $\prod_{n\geq1}\{0,\dots,n-1\}$ to $\mathcal{G}_{\mathrm{m}}$ that reduces
+$E_{K_\sigma}$ ({prf:ref}`thm-rosendal`) to ${\sim_{\mathrm{QI}}}$
+(Theorem A of {cite}`LupiniQIKsigma2026`). Hence virtual isomorphism is strictly Borel
+reducible to quasi-isometry on $\mathcal{G}_{\mathrm{m}}$, and
+${\approx}<_B{\sim_{\mathrm{QI}}}$; and ${\sim_{\mathrm{QI}}}$ is a universal
+$K_\sigma$ equivalence relation, Borel bireducible with $E_{\ell^\infty}$
+(Corollary B of {cite}`LupiniQIKsigma2026`). This proves Thomas's conjectures that virtual
+isomorphism is strictly Borel reducible to quasi-isometry on the space of marked groups
+and that quasi-isometry is a universal $K_\sigma$ equivalence relation there
+(Conjectures 1.6 and 1.9 of {cite}`Thomas2008`); compare
+Question 1.7 of {cite}`Thomas2003BLMS`.
+:::
+
+:::{prf:proof}
+LogicArtificialis works on the disjoint union of the compact spaces of normal
+subgroups of the free groups $F_d$, $d\geq1$, comparing marked groups through their
+underlying groups (Section 2.1 of {cite}`LupiniQIKsigma2026`). Sending a normal subgroup of
+$F_d$ to the marked group it represents in $\mathcal{G}_{\mathrm{m}}$ is continuous on
+each of these spaces. Conversely, each space of marked groups with $m$ generators is
+compact and open in the next one, and hence in $\mathcal{G}_{\mathrm{m}}$; so
+sending a point of $\mathcal{G}_{\mathrm{m}}$ to the normal subgroup that represents it
+with the least possible number of generators is continuous. Neither map changes the
+underlying group. Composing the continuous reduction of
+Theorem C of {cite}`LupiniQIKsigma2026`, whose values lie in one of these spaces, with
+these two maps gives the first map of the statement; composing the map of
+Theorem A of {cite}`LupiniQIKsigma2026`, defined on $\prod_{i\geq1}\{0,\dots,i\}$ with
+values in one of these spaces, with the first of them and with the homeomorphism
+$(x_n)_{n\geq1}\mapsto(x_{n+1})_{n\geq1}$ of $\prod_{n\geq1}\{0,\dots,n-1\}$ onto
+$\prod_{i\geq1}\{0,\dots,i\}$, which drops the coordinate with one value and carries
+$E_{K_\sigma}$ onto the relation $\sup_i|x_i-y_i|<\infty$ of that theorem, gives the
+second.
+
+In the proof of {prf:ref}`thm-map-reductions`(3), a Borel map from $\mathcal{G}$ to
+$\mathcal{G}_{\mathrm{m}}$ that does not change the underlying group reduces ${\approx}$
+to virtual isomorphism on $\mathcal{G}_{\mathrm{m}}$; composing it with the first map
+gives ${\approx}\leq_B{\sim_{\mathrm{QI}}}$. Thomas proves that virtual isomorphism on
+$\mathcal{G}_{\mathrm{m}}$ is strictly Borel reducible to $E_{K_\sigma}$
+(Theorem 6.11 of {cite}`Thomas2008`), so that $E_{K_\sigma}$ is not Borel reducible to
+virtual isomorphism on $\mathcal{G}_{\mathrm{m}}$; he defines $E_{K_\sigma}$ on
+$\prod_{n\geq1}\{1,\dots,n\}$ (Definition 4.1 of {cite}`Thomas2008`), which the
+homeomorphism $(x_n)\mapsto(x_n-1)$ carries onto $\prod_{n\geq1}\{0,\dots,n-1\}$
+together with the relation. If ${\sim_{\mathrm{QI}}}$ were Borel reducible to virtual
+isomorphism on $\mathcal{G}_{\mathrm{m}}$, then so would be $E_{K_\sigma}$, by the
+second map. Hence virtual isomorphism is strictly Borel reducible to quasi-isometry on
+$\mathcal{G}_{\mathrm{m}}$. Likewise ${\sim_{\mathrm{QI}}}\not\leq_B{\approx}$, since
+otherwise ${\sim_{\mathrm{QI}}}$ would be Borel reducible to virtual isomorphism on
+$\mathcal{G}_{\mathrm{m}}$ through the Borel map above; so
+${\approx}<_B{\sim_{\mathrm{QI}}}$.
+
+The relation ${\sim_{\mathrm{QI}}}$ is a $K_\sigma$ equivalence relation in the sense of
+{prf:ref}`def-ell-infinity` (Theorem 3.2 of {cite}`Thomas2008`). By {prf:ref}`thm-rosendal`, every $K_\sigma$
+equivalence relation is Borel reducible to $E_{\ell^\infty}$, which is Borel
+bireducible with $E_{K_\sigma}$, and hence to ${\sim_{\mathrm{QI}}}$; so
+${\sim_{\mathrm{QI}}}$ is a universal $K_\sigma$ equivalence relation. In particular
+$E_{\ell^\infty}\leq_B{\sim_{\mathrm{QI}}}$, and
+${\sim_{\mathrm{QI}}}\leq_BE_{\ell^\infty}$ by {prf:ref}`thm-map-reductions`(3).
+:::
+
 :::{prf:remark}
 :label: rem-map-thomas-conjectures
 
@@ -263,6 +329,6 @@ that quasi-isometry of connected $4$-regular graphs is a universal $K_\sigma$
 equivalence relation (Theorem 1.10 of {cite}`Thomas2008`), and, since virtual isomorphism
 is not (Theorem 1.11 of {cite}`Thomas2008`), that virtual isomorphism of finitely generated
 groups is strictly Borel reducible to quasi-isometry of connected $4$-regular graphs
-(Theorem 1.12 of {cite}`Thomas2008`).
+(Theorem 1.12 of {cite}`Thomas2008`). {prf:ref}`thm-map-vi-qi` proves both conjectures.
 :::
 

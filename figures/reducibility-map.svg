@@ -23,10 +23,11 @@
 <line x1="70.8" y1="631.0" x2="79.1" y2="445.0" stroke="#25303b" stroke-width="1.3" marker-end="url(#arrow)"/>
 <line x1="297.1" y1="472.8" x2="109.9" y2="431.6" stroke="#25303b" stroke-width="1.3" marker-end="url(#arrow)"/>
 <line x1="82.3" y1="406.0" x2="117.6" y2="115.0" stroke="#25303b" stroke-width="1.3" marker-end="url(#arrow)"/>
-<line x1="454.3" y1="721.7" x2="216.3" y2="444.0" stroke="#25303b" stroke-width="1.3" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
-<line x1="195.4" y1="406.1" x2="124.8" y2="114.9" stroke="#25303b" stroke-width="1.3" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
-<line x1="297.2" y1="466.1" x2="235.7" y2="440.1" stroke="#c4661f" stroke-width="1.6" marker-end="url(#arrow-pre)"/>
-<line x1="80.7" y1="631.4" x2="188.8" y2="444.5" stroke="#c4661f" stroke-width="1.6" marker-end="url(#arrow-pre)"/>
+<polyline points="437.2,726.6 360.0,695.0 209.6,389.6" fill="none" stroke="#25303b" stroke-width="1.3" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<line x1="194.5" y1="351.1" x2="125.8" y2="114.8" stroke="#25303b" stroke-width="1.3" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<line x1="308.8" y1="462.1" x2="222.0" y2="388.6" stroke="#c4661f" stroke-width="1.6" marker-end="url(#arrow-pre)"/>
+<line x1="78.7" y1="631.3" x2="190.9" y2="389.6" stroke="#c4661f" stroke-width="1.6" marker-end="url(#arrow-pre)"/>
+<line x1="108.7" y1="411.8" x2="164.4" y2="386.3" stroke="#c4661f" stroke-width="1.6" marker-end="url(#arrow-pre)"/>
 <line x1="502.7" y1="724.5" x2="626.4" y2="665.9" stroke="#25303b" stroke-width="1.3" marker-end="url(#arrow)"/>
 <line x1="666.3" y1="631.2" x2="673.4" y2="609.8" stroke="#25303b" stroke-width="1.3" marker-end="url(#arrow)"/>
 <line x1="648.5" y1="631.5" x2="532.1" y2="444.4" stroke="#25303b" stroke-width="1.3" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
@@ -86,8 +87,8 @@
 <text x="205.0" y="541.0" font-size="17" text-anchor="middle" fill="#25303b" font-weight="normal" font-style="italic"><tspan font-style="normal">&#8773;</tspan><tspan baseline-shift="sub" font-size="12">3</tspan></text>
 <rect x="300.0" y="464.0" width="60.0" height="32.0" rx="7" fill="#dbe6f7" stroke="#2f63b8" stroke-width="1.2"/>
 <text x="330.0" y="486.0" font-size="17" text-anchor="middle" fill="#25303b" font-weight="normal" font-style="italic">E<tspan baseline-shift="sub" font-size="12">&#8734;</tspan></text>
-<rect x="168.0" y="409.0" width="64.0" height="32.0" rx="7" fill="#dbe6f7" stroke="#2f63b8" stroke-width="1.2"/>
-<text x="200.0" y="431.0" font-size="17" text-anchor="middle" fill="#25303b" font-weight="normal" font-style="italic"><tspan font-style="normal">&#8764;</tspan><tspan baseline-shift="sub" font-size="12"><tspan font-style="normal">QI</tspan></tspan></text>
+<rect x="168.0" y="354.0" width="64.0" height="32.0" rx="7" fill="#dbe6f7" stroke="#2f63b8" stroke-width="1.2"/>
+<text x="200.0" y="376.0" font-size="17" text-anchor="middle" fill="#25303b" font-weight="normal" font-style="italic"><tspan font-style="normal">&#8764;</tspan><tspan baseline-shift="sub" font-size="12"><tspan font-style="normal">QI</tspan></tspan></text>
 <rect x="54.0" y="409.0" width="52.0" height="32.0" rx="7" fill="#dbe6f7" stroke="#2f63b8" stroke-width="1.2"/>
 <text x="80.0" y="431.0" font-size="17" text-anchor="middle" fill="#25303b" font-weight="normal" font-style="italic"><tspan font-style="normal">&#8776;</tspan></text>
 <rect x="487.0" y="409.0" width="66.0" height="32.0" rx="7" fill="#dbe6f7" stroke="#2f63b8" stroke-width="1.2"/>
