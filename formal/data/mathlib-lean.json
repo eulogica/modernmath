@@ -5315,6 +5315,649 @@
     "Dynamics.IsDynNetIn"
    ]
   },
+  "Function.Commute.minimalPeriod_of_comp_dvd_lcm": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "Function.Commute.minimalPeriod_of_comp_dvd_lcm.{u_1} {α : Type u_1} {f : α → α} {x : α} {g : α → α}\n  (h : Function.Commute f g) :\n  Function.minimalPeriod (f ∘ g) x ∣ (Function.minimalPeriod f x).lcm (Function.minimalPeriod g x)",
+   "uses": [
+    "Function.Commute",
+    "Dvd.dvd",
+    "Nat",
+    "Nat.instDvd",
+    "Function.minimalPeriod",
+    "Function.comp",
+    "Nat.lcm",
+    "Eq.mpr",
+    "Function.IsPeriodicPt",
+    "id",
+    "Eq",
+    "congrArg",
+    "Eq.symm",
+    "Function.isPeriodicPt_iff_minimalPeriod_dvd",
+    "Function.IsPeriodicPt.comp_lcm",
+    "Function.isPeriodicPt_minimalPeriod"
+   ],
+   "uses_linked": [
+    "Function.IsFixedPt",
+    "Function.IsPeriodicPt",
+    "Function.periodicPts",
+    "Function.minimalPeriod",
+    "Function.IsPeriodicPt.comp_lcm",
+    "Function.IsPeriodicPt.mul_const",
+    "Function.IsFixedPt.iterate",
+    "Function.isPeriodicPt_iff_minimalPeriod_dvd",
+    "Function.IsPeriodicPt.iterate_mod_apply"
+   ]
+  },
+  "Function.Commute.minimalPeriod_of_comp_eq_mul_of_coprime": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "Function.Commute.minimalPeriod_of_comp_eq_mul_of_coprime.{u_1} {α : Type u_1} {f : α → α} {x : α} {g : α → α}\n  (h : Function.Commute f g) (hco : (Function.minimalPeriod f x).Coprime (Function.minimalPeriod g x)) :\n  Function.minimalPeriod (f ∘ g) x = Function.minimalPeriod f x * Function.minimalPeriod g x",
+   "uses": [
+    "Function.Commute",
+    "Nat.Coprime",
+    "Function.minimalPeriod",
+    "Eq",
+    "Nat",
+    "Function.comp",
+    "HMul.hMul",
+    "instHMul",
+    "instMulNat",
+    "Dvd.dvd.antisymm",
+    "Nat.instCommMonoidWithZero",
+    "Nat.instIsCancelMulZero",
+    "Unique.instSubsingleton",
+    "Units",
+    "MonoidWithZero.toMonoid",
+    "CommMonoidWithZero.toMonoidWithZero",
+    "Nat.unique_units",
+    "Function.Commute.minimalPeriod_of_comp_dvd_mul",
+    "Dvd.dvd",
+    "Nat.instDvd",
+    "Nat.Coprime.dvd_of_dvd_mul_left",
+    "Function.IsPeriodicPt.minimalPeriod_dvd",
+    "Function.IsPeriodicPt.left_of_comp",
+    "Function.IsPeriodicPt.const_mul",
+    "Function.isPeriodicPt_minimalPeriod",
+    "Function.IsPeriodicPt.mul_const",
+    "Nat.Coprime.mul_dvd_of_dvd_of_dvd",
+    "Function.Commute.symm",
+    "Nat.Coprime.symm",
+    "Eq.symm",
+    "Function.Semiconj.comp_eq"
+   ],
+   "uses_linked": [
+    "Function.IsPeriodicPt.mul_const",
+    "Function.IsPeriodicPt",
+    "Function.IsFixedPt",
+    "Function.IsFixedPt.iterate",
+    "Function.periodicPts",
+    "Function.minimalPeriod",
+    "Function.IsFixedPt.left_of_comp",
+    "Function.IsPeriodicPt.iterate_mod_apply",
+    "Function.Commute.minimalPeriod_of_comp_dvd_lcm",
+    "Function.IsPeriodicPt.comp_lcm",
+    "Function.isPeriodicPt_iff_minimalPeriod_dvd"
+   ]
+  },
+  "Function.HasCompactFixedSupport": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "def",
+   "signature": "Function.HasCompactFixedSupport.{u_1} {X : Type u_1} [TopologicalSpace X] (f : X → X) : Prop",
+   "uses": [
+    "TopologicalSpace",
+    "IsCompact",
+    "Function.fixedSupport"
+   ],
+   "uses_linked": [
+    "Function.fixedSupport",
+    "Function.fixedPoints",
+    "Function.IsFixedPt"
+   ]
+  },
+  "Function.HasCompactFixedSupport.comp": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "Function.HasCompactFixedSupport.comp.{u_1} {X : Type u_1} [TopologicalSpace X] {f g : X → X}\n  (hf : Function.HasCompactFixedSupport f) (hg : Function.HasCompactFixedSupport g) :\n  Function.HasCompactFixedSupport (f ∘ g)",
+   "uses": [
+    "TopologicalSpace",
+    "Function.HasCompactFixedSupport",
+    "Function.comp",
+    "Eq.mpr",
+    "Exists",
+    "Set",
+    "And",
+    "IsClosed",
+    "IsCompact",
+    "LE.le",
+    "Set.instLE",
+    "Compl.compl",
+    "Set.instCompl",
+    "Function.fixedPoints",
+    "id",
+    "Eq",
+    "congrArg",
+    "Function.HasCompactFixedSupport_iff'",
+    "Exists.casesOn",
+    "Eq.mp",
+    "And.casesOn",
+    "Max.max",
+    "Set.instMax",
+    "IsClosed.union",
+    "IsCompact.union",
+    "le_imp_le_of_le_of_le",
+    "PartialOrder.toPreorder",
+    "ConditionallyCompletePartialOrderSup.toPartialOrder",
+    "ConditionallyCompletePartialOrder.toConditionallyCompletePartialOrderSup",
+    "ConditionallyCompleteLattice.toConditionallyCompletePartialOrder",
+    "CompleteLattice.toConditionallyCompleteLattice",
+    "CompleteBooleanAlgebra.toCompleteLattice",
+    "CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra",
+    "Set.instCompleteAtomicBooleanAlgebra",
+    "HeytingAlgebra.toCompl",
+    "Order.Frame.toHeytingAlgebra",
+    "CompleteDistribLattice.toFrame",
+    "CompleteBooleanAlgebra.toCompleteDistribLattice",
+    "Min.min",
+    "Set.instMin",
+    "compl_le_compl",
+    "Function.inter_subset_fixedPoints_comp",
+    "le_refl",
+    "Preorder.toLE",
+    "Set.compl_inter",
+    "SemilatticeSup.toMax",
+    "Lattice.toSemilatticeSup",
+    "ConditionallyCompleteLattice.toLattice",
+    "sup_le_sup"
+   ],
+   "uses_linked": [
+    "Function.inter_subset_fixedPoints_comp",
+    "Function.fixedPoints",
+    "Function.IsFixedPt",
+    "Function.HasCompactFixedSupport_iff'",
+    "Function.fixedSupport",
+    "Function.HasCompactFixedSupport"
+   ]
+  },
+  "Function.HasCompactFixedSupport.symm": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "Function.HasCompactFixedSupport.symm.{u_1} {X : Type u_1} [TopologicalSpace X] {f : X ≃ X}\n  (hf : Function.HasCompactFixedSupport ⇑f) : Function.HasCompactFixedSupport ⇑f.symm",
+   "uses": [
+    "TopologicalSpace",
+    "Equiv",
+    "Function.HasCompactFixedSupport",
+    "DFunLike.coe",
+    "EquivLike.toFunLike",
+    "Equiv.instEquivLike",
+    "Equiv.symm",
+    "Eq.mpr",
+    "IsCompact",
+    "Function.fixedSupport",
+    "id",
+    "Eq",
+    "congrArg",
+    "closure",
+    "Compl.compl",
+    "Set",
+    "Set.instCompl",
+    "Function.fixedPoints",
+    "Equiv.Perm",
+    "Function.fixedPoints_symm"
+   ],
+   "uses_linked": [
+    "Function.fixedPoints_symm",
+    "Function.IsFixedPt",
+    "Function.fixedPoints",
+    "Function.fixedSupport",
+    "Function.HasCompactFixedSupport"
+   ]
+  },
+  "Function.HasCompactFixedSupport_iff'": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "Function.HasCompactFixedSupport_iff'.{u_1} {X : Type u_1} [TopologicalSpace X] {f : X → X} :\n  Function.HasCompactFixedSupport f ↔ ∃ K, IsClosed K ∧ IsCompact K ∧ (Function.fixedPoints f)ᶜ ⊆ K",
+   "uses": [
+    "TopologicalSpace",
+    "Iff",
+    "Function.HasCompactFixedSupport",
+    "Exists",
+    "Set",
+    "And",
+    "IsClosed",
+    "IsCompact",
+    "LE.le",
+    "Set.instLE",
+    "Compl.compl",
+    "Set.instCompl",
+    "Function.fixedPoints",
+    "closure",
+    "isClosed_closure",
+    "subset_closure",
+    "IsCompact.of_isClosed_subset",
+    "Function.fixedSupport",
+    "Iff.mpr",
+    "IsClosed.closure_subset_iff"
+   ],
+   "uses_linked": [
+    "Function.fixedSupport",
+    "Function.fixedPoints",
+    "Function.IsFixedPt",
+    "Function.HasCompactFixedSupport"
+   ]
+  },
+  "Function.IsFixedPt": {
+   "axioms": [],
+   "lean_kind": "def",
+   "signature": "Function.IsFixedPt.{u₁} {α : Type u₁} (f : α → α) (x : α) : Prop",
+   "uses": [
+    "Eq"
+   ],
+   "uses_linked": []
+  },
+  "Function.IsFixedPt.iterate": {
+   "axioms": [],
+   "lean_kind": "theorem",
+   "signature": "Function.IsFixedPt.iterate.{u_1} {α : Type u_1} {f : α → α} {x : α} (hf : Function.IsFixedPt f x) (n : ℕ) :\n  Function.IsFixedPt f^[n] x",
+   "uses": [
+    "Function.IsFixedPt",
+    "Nat",
+    "Nat.iterate",
+    "Function.iterate_fixed"
+   ],
+   "uses_linked": [
+    "Function.IsFixedPt"
+   ]
+  },
+  "Function.IsFixedPt.left_of_comp": {
+   "axioms": [],
+   "lean_kind": "theorem",
+   "signature": "Function.IsFixedPt.left_of_comp.{u_1} {α : Type u_1} {f g : α → α} {x : α} (hfg : Function.IsFixedPt (f ∘ g) x)\n  (hg : Function.IsFixedPt g x) : Function.IsFixedPt f x",
+   "uses": [
+    "Function.IsFixedPt",
+    "Function.comp",
+    "Trans.trans",
+    "Eq",
+    "instTransEq",
+    "id",
+    "congrArg",
+    "Eq.symm"
+   ],
+   "uses_linked": [
+    "Function.IsFixedPt"
+   ]
+  },
+  "Function.IsPeriodicPt": {
+   "axioms": [],
+   "lean_kind": "def",
+   "signature": "Function.IsPeriodicPt.{u_1} {α : Type u_1} (f : α → α) (n : ℕ) (x : α) : Prop",
+   "uses": [
+    "Nat",
+    "Function.IsFixedPt",
+    "Nat.iterate"
+   ],
+   "uses_linked": [
+    "Function.IsFixedPt"
+   ]
+  },
+  "Function.IsPeriodicPt.add": {
+   "axioms": [],
+   "lean_kind": "theorem",
+   "signature": "Function.IsPeriodicPt.add.{u_1} {α : Type u_1} {f : α → α} {x : α} {m n : ℕ} (hn : Function.IsPeriodicPt f n x)\n  (hm : Function.IsPeriodicPt f m x) : Function.IsPeriodicPt f (n + m) x",
+   "uses": [
+    "Nat",
+    "Function.IsPeriodicPt",
+    "HAdd.hAdd",
+    "instHAdd",
+    "instAddNat",
+    "Eq.mpr",
+    "Function.IsFixedPt",
+    "Nat.iterate",
+    "id",
+    "Eq",
+    "congrArg",
+    "Function.IsPeriodicPt.eq_1",
+    "Function.comp",
+    "Function.iterate_add",
+    "Function.IsFixedPt.comp"
+   ],
+   "uses_linked": [
+    "Function.IsFixedPt",
+    "Function.IsPeriodicPt"
+   ]
+  },
+  "Function.IsPeriodicPt.apply_iterate": {
+   "axioms": [
+    "propext"
+   ],
+   "lean_kind": "theorem",
+   "signature": "Function.IsPeriodicPt.apply_iterate.{u_1} {α : Type u_1} {f : α → α} {x : α} {n : ℕ} (hx : Function.IsPeriodicPt f n x)\n  (m : ℕ) : Function.IsPeriodicPt f n (f^[m] x)",
+   "uses": [
+    "Nat",
+    "Function.IsPeriodicPt",
+    "Nat.iterate",
+    "Function.IsPeriodicPt.map",
+    "Function.Commute.iterate_self"
+   ],
+   "uses_linked": [
+    "Function.IsFixedPt",
+    "Function.IsPeriodicPt"
+   ]
+  },
+  "Function.IsPeriodicPt.comp_lcm": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "Function.IsPeriodicPt.comp_lcm.{u_1} {α : Type u_1} {f : α → α} {x : α} {m n : ℕ} {g : α → α}\n  (hco : Function.Commute f g) (hf : Function.IsPeriodicPt f m x) (hg : Function.IsPeriodicPt g n x) :\n  Function.IsPeriodicPt (f ∘ g) (m.lcm n) x",
+   "uses": [
+    "Nat",
+    "Function.Commute",
+    "Function.IsPeriodicPt",
+    "Function.comp",
+    "Nat.lcm",
+    "Function.IsPeriodicPt.comp",
+    "Function.IsPeriodicPt.trans_dvd",
+    "Nat.dvd_lcm_left",
+    "Nat.dvd_lcm_right"
+   ],
+   "uses_linked": [
+    "Function.IsPeriodicPt.mul_const",
+    "Function.IsPeriodicPt",
+    "Function.IsFixedPt",
+    "Function.IsFixedPt.iterate"
+   ]
+  },
+  "Function.IsPeriodicPt.eq_of_apply_eq": {
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "Function.IsPeriodicPt.eq_of_apply_eq.{u_1} {α : Type u_1} {f : α → α} {x y : α} {m n : ℕ}\n  (hx : Function.IsPeriodicPt f m x) (hy : Function.IsPeriodicPt f n y) (hm : 0 < m) (hn : 0 < n) (h : f x = f y) :\n  x = y",
+   "uses": [
+    "Nat",
+    "Function.IsPeriodicPt",
+    "LT.lt",
+    "instLTNat",
+    "OfNat.ofNat",
+    "instOfNatNat",
+    "Eq",
+    "Function.IsPeriodicPt.eq_of_apply_eq_same",
+    "HMul.hMul",
+    "instHMul",
+    "instMulNat",
+    "Function.IsPeriodicPt.mul_const",
+    "Function.IsPeriodicPt.const_mul",
+    "Nat.mul_pos"
+   ],
+   "uses_linked": [
+    "Function.IsPeriodicPt.mul_const",
+    "Function.IsPeriodicPt",
+    "Function.IsFixedPt",
+    "Function.IsFixedPt.iterate"
+   ]
+  },
+  "Function.IsPeriodicPt.gcd": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "Function.IsPeriodicPt.gcd.{u_1} {α : Type u_1} {f : α → α} {x : α} {m n : ℕ} (hm : Function.IsPeriodicPt f m x)\n  (hn : Function.IsPeriodicPt f n x) : Function.IsPeriodicPt f (m.gcd n) x",
+   "uses": [
+    "Nat",
+    "Function.IsPeriodicPt",
+    "Nat.gcd",
+    "Nat.gcd.induction",
+    "OfNat.ofNat",
+    "instOfNatNat",
+    "Eq.mpr",
+    "id",
+    "Eq",
+    "congrArg",
+    "Nat.gcd_zero_left",
+    "LT.lt",
+    "instLTNat",
+    "HMod.hMod",
+    "instHMod",
+    "Nat.instMod",
+    "Nat.gcd_rec",
+    "Function.IsPeriodicPt.mod"
+   ],
+   "uses_linked": [
+    "Function.IsPeriodicPt.iterate_mod_apply",
+    "Function.IsPeriodicPt.mul_const",
+    "Function.IsPeriodicPt",
+    "Function.IsFixedPt",
+    "Function.IsFixedPt.iterate"
+   ]
+  },
+  "Function.IsPeriodicPt.iterate_mod_apply": {
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "Function.IsPeriodicPt.iterate_mod_apply.{u_1} {α : Type u_1} {f : α → α} {x : α} {n : ℕ}\n  (h : Function.IsPeriodicPt f n x) (m : ℕ) : f^[m % n] x = f^[m] x",
+   "uses": [
+    "Nat",
+    "Function.IsPeriodicPt",
+    "Eq",
+    "Nat.iterate",
+    "HMod.hMod",
+    "instHMod",
+    "Nat.instMod",
+    "Eq.mpr",
+    "id",
+    "Eq.trans",
+    "HAdd.hAdd",
+    "instHAdd",
+    "instAddNat",
+    "HMul.hMul",
+    "instHMul",
+    "instMulNat",
+    "HDiv.hDiv",
+    "instHDiv",
+    "Nat.instDiv",
+    "congrArg",
+    "Eq.symm",
+    "Nat.mod_add_div",
+    "Function.iterate_add_apply",
+    "Function.IsFixedPt.eq",
+    "Function.IsPeriodicPt.mul_const"
+   ],
+   "uses_linked": [
+    "Function.IsPeriodicPt.mul_const",
+    "Function.IsPeriodicPt",
+    "Function.IsFixedPt",
+    "Function.IsFixedPt.iterate"
+   ]
+  },
+  "Function.IsPeriodicPt.mul_const": {
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "Function.IsPeriodicPt.mul_const.{u_1} {α : Type u_1} {f : α → α} {x : α} {m : ℕ} (hm : Function.IsPeriodicPt f m x)\n  (n : ℕ) : Function.IsPeriodicPt f (m * n) x",
+   "uses": [
+    "Nat",
+    "Function.IsPeriodicPt",
+    "HMul.hMul",
+    "instHMul",
+    "instMulNat",
+    "of_eq_true",
+    "Function.IsFixedPt",
+    "Nat.iterate",
+    "Eq.trans",
+    "True",
+    "congrFun'",
+    "congrArg",
+    "Function.iterate_mul",
+    "eq_true",
+    "Function.IsFixedPt.iterate",
+    "Function.IsPeriodicPt.isFixedPt"
+   ],
+   "uses_linked": [
+    "Function.IsPeriodicPt",
+    "Function.IsFixedPt",
+    "Function.IsFixedPt.iterate"
+   ]
+  },
+  "Function.IsPeriodicPt.sub": {
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "Function.IsPeriodicPt.sub.{u_1} {α : Type u_1} {f : α → α} {x : α} {m n : ℕ} (hm : Function.IsPeriodicPt f m x)\n  (hn : Function.IsPeriodicPt f n x) : Function.IsPeriodicPt f (m - n) x",
+   "uses": [
+    "Nat",
+    "Function.IsPeriodicPt",
+    "HSub.hSub",
+    "instHSub",
+    "instSubNat",
+    "Or.casesOn",
+    "LE.le",
+    "Preorder.toLE",
+    "PartialOrder.toPreorder",
+    "LinearOrder.toPartialOrder",
+    "Nat.instLinearOrder",
+    "Or",
+    "le_total",
+    "Function.IsPeriodicPt.left_of_add",
+    "Eq.mpr",
+    "HAdd.hAdd",
+    "instHAdd",
+    "instAddNat",
+    "id",
+    "Eq",
+    "congrArg",
+    "AddCommMagma.toAdd",
+    "AddCommSemigroup.toAddCommMagma",
+    "Nat.instAddCommSemigroup",
+    "tsub_add_cancel_of_le",
+    "Nat.instPartialOrder",
+    "CanonicallyOrderedAdd.toExistsAddOfLE",
+    "Nat.instCanonicallyOrderedAdd",
+    "IsOrderedAddMonoid.toAddLeftMono",
+    "Nat.instAddCommMonoid",
+    "Nat.instPreorder",
+    "Nat.instIsOrderedAddMonoid",
+    "Nat.instOrderedSub",
+    "OfNat.ofNat",
+    "Zero.toOfNat0",
+    "AddZero.toZero",
+    "AddZeroClass.toAddZero",
+    "AddMonoid.toAddZeroClass",
+    "AddCommMonoid.toAddMonoid",
+    "Iff.mpr",
+    "tsub_eq_zero_iff_le",
+    "Function.isPeriodicPt_zero"
+   ],
+   "uses_linked": [
+    "Function.IsFixedPt",
+    "Function.IsPeriodicPt",
+    "Function.IsFixedPt.left_of_comp"
+   ]
+  },
+  "Function.Semiconj.mapsTo_fixedPoints": {
+   "axioms": [],
+   "lean_kind": "theorem",
+   "signature": "Function.Semiconj.mapsTo_fixedPoints.{u_1, u_2} {α : Type u_1} {β : Type u_2} {fa : α → α} {fb : β → β} {g : α → β}\n  (h : Function.Semiconj g fa fb) : Set.MapsTo g (Function.fixedPoints fa) (Function.fixedPoints fb)",
+   "uses": [
+    "Function.Semiconj",
+    "Set.MapsTo",
+    "Function.fixedPoints",
+    "Membership.mem",
+    "Set",
+    "Set.instMembership",
+    "Function.IsFixedPt.map"
+   ],
+   "uses_linked": [
+    "Function.IsFixedPt",
+    "Function.fixedPoints"
+   ]
+  },
+  "Function.Semiconj.mapsTo_periodicPts": {
+   "axioms": [
+    "propext"
+   ],
+   "lean_kind": "theorem",
+   "signature": "Function.Semiconj.mapsTo_periodicPts.{u_1, u_2} {α : Type u_1} {β : Type u_2} {fa : α → α} {fb : β → β} {g : α → β}\n  (h : Function.Semiconj g fa fb) : Set.MapsTo g (Function.periodicPts fa) (Function.periodicPts fb)",
+   "uses": [
+    "Function.Semiconj",
+    "Set.MapsTo",
+    "Function.periodicPts",
+    "Membership.mem",
+    "Set",
+    "Set.instMembership",
+    "Nat",
+    "GT.gt",
+    "instLTNat",
+    "OfNat.ofNat",
+    "instOfNatNat",
+    "Function.IsPeriodicPt",
+    "And",
+    "Function.IsPeriodicPt.map"
+   ],
+   "uses_linked": [
+    "Function.IsFixedPt",
+    "Function.IsPeriodicPt",
+    "Function.periodicPts"
+   ]
+  },
+  "Function.Semiconj.mapsTo_ptsOfPeriod": {
+   "axioms": [
+    "propext"
+   ],
+   "lean_kind": "theorem",
+   "signature": "Function.Semiconj.mapsTo_ptsOfPeriod.{u_1, u_2} {α : Type u_1} {β : Type u_2} {fa : α → α} {fb : β → β} {g : α → β}\n  (h : Function.Semiconj g fa fb) (n : ℕ) : Set.MapsTo g (Function.ptsOfPeriod fa n) (Function.ptsOfPeriod fb n)",
+   "uses": [
+    "Function.Semiconj",
+    "Nat",
+    "Set.MapsTo",
+    "Function.ptsOfPeriod",
+    "Function.Semiconj.mapsTo_fixedPoints",
+    "Nat.iterate",
+    "Function.Semiconj.iterate_right"
+   ],
+   "uses_linked": [
+    "Function.Semiconj.mapsTo_fixedPoints",
+    "Function.IsFixedPt",
+    "Function.fixedPoints",
+    "Function.ptsOfPeriod",
+    "Function.IsPeriodicPt"
+   ]
+  },
   "Function.Semiconj.preimage_dynEntourage": {
    "axioms": [
     "propext",
@@ -5352,6 +5995,950 @@
    ],
    "uses_linked": [
     "Dynamics.dynEntourage"
+   ]
+  },
+  "Function.bijOn_fixedPoints_comp": {
+   "axioms": [],
+   "lean_kind": "theorem",
+   "signature": "Function.bijOn_fixedPoints_comp.{u_1, u_2} {α : Type u_1} {β : Type u_2} (f : α → β) (g : β → α) :\n  Set.BijOn g (Function.fixedPoints (f ∘ g)) (Function.fixedPoints (g ∘ f))",
+   "uses": [
+    "Set.BijOn",
+    "Function.fixedPoints",
+    "Function.comp",
+    "Set.InvOn.bijOn",
+    "Function.invOn_fixedPoints_comp",
+    "Function.mapsTo_fixedPoints_comp"
+   ],
+   "uses_linked": [
+    "Function.IsFixedPt",
+    "Function.fixedPoints",
+    "Function.invOn_fixedPoints_comp"
+   ]
+  },
+  "Function.bijOn_periodicPts": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "Function.bijOn_periodicPts.{u_1} {α : Type u_1} (f : α → α) :\n  Set.BijOn f (Function.periodicPts f) (Function.periodicPts f)",
+   "uses": [
+    "Set.BijOn",
+    "Function.periodicPts",
+    "Set",
+    "Set.iUnion",
+    "PNat",
+    "Function.ptsOfPeriod",
+    "PNat.val",
+    "Eq",
+    "Set.bijOn_iUnion_of_directed",
+    "Function.directed_ptsOfPeriod_pnat",
+    "Function.bijOn_ptsOfPeriod",
+    "PNat.pos",
+    "Function.iUnion_pnat_ptsOfPeriod"
+   ],
+   "uses_linked": [
+    "Function.periodicPts",
+    "Function.IsPeriodicPt",
+    "Function.IsFixedPt",
+    "Function.ptsOfPeriod",
+    "Function.bijOn_ptsOfPeriod",
+    "Function.IsPeriodicPt.apply_iterate",
+    "Function.Semiconj.mapsTo_ptsOfPeriod",
+    "Function.Semiconj.mapsTo_fixedPoints",
+    "Function.fixedPoints",
+    "Function.IsPeriodicPt.mul_const",
+    "Function.IsFixedPt.iterate"
+   ]
+  },
+  "Function.bijOn_ptsOfPeriod": {
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "Function.bijOn_ptsOfPeriod.{u_1} {α : Type u_1} (f : α → α) {n : ℕ} (hn : 0 < n) :\n  Set.BijOn f (Function.ptsOfPeriod f n) (Function.ptsOfPeriod f n)",
+   "uses": [
+    "Nat",
+    "LT.lt",
+    "instLTNat",
+    "OfNat.ofNat",
+    "instOfNatNat",
+    "Set.BijOn",
+    "Function.ptsOfPeriod",
+    "Set.MapsTo",
+    "And",
+    "Set.InjOn",
+    "Set.SurjOn",
+    "Function.Semiconj.mapsTo_ptsOfPeriod",
+    "Function.Commute.refl",
+    "Membership.mem",
+    "Set",
+    "Set.instMembership",
+    "Eq",
+    "Function.IsPeriodicPt.eq_of_apply_eq_same",
+    "Nat.iterate",
+    "Nat.pred",
+    "Function.IsPeriodicPt.apply_iterate",
+    "Eq.mpr",
+    "Function.comp",
+    "id",
+    "congrArg",
+    "Eq.symm",
+    "Function.comp_apply",
+    "Function.comp_iterate_pred_of_pos",
+    "Function.IsFixedPt.eq"
+   ],
+   "uses_linked": [
+    "Function.IsFixedPt",
+    "Function.IsPeriodicPt.apply_iterate",
+    "Function.IsPeriodicPt",
+    "Function.Semiconj.mapsTo_ptsOfPeriod",
+    "Function.Semiconj.mapsTo_fixedPoints",
+    "Function.fixedPoints",
+    "Function.ptsOfPeriod"
+   ]
+  },
+  "Function.fixedPoints": {
+   "axioms": [],
+   "lean_kind": "def",
+   "signature": "Function.fixedPoints.{u_1} {α : Type u_1} (f : α → α) : Set α",
+   "uses": [
+    "Set",
+    "Function.IsFixedPt"
+   ],
+   "uses_linked": [
+    "Function.IsFixedPt"
+   ]
+  },
+  "Function.fixedPoints_subset_range": {
+   "axioms": [],
+   "lean_kind": "theorem",
+   "signature": "Function.fixedPoints_subset_range.{u_1} {α : Type u_1} {f : α → α} : Function.fixedPoints f ⊆ Set.range f",
+   "uses": [
+    "LE.le",
+    "Set",
+    "Set.instLE",
+    "Function.fixedPoints",
+    "Set.range",
+    "Membership.mem",
+    "Set.instMembership",
+    "Eq"
+   ],
+   "uses_linked": [
+    "Function.fixedPoints",
+    "Function.IsFixedPt"
+   ]
+  },
+  "Function.fixedPoints_symm": {
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "Function.fixedPoints_symm.{u_1} {α : Type u_1} {e : Equiv.Perm α} :\n  Function.fixedPoints ⇑(Equiv.symm e) = Function.fixedPoints ⇑e",
+   "uses": [
+    "Equiv.Perm",
+    "Eq",
+    "Set",
+    "Function.fixedPoints",
+    "DFunLike.coe",
+    "Equiv",
+    "EquivLike.toFunLike",
+    "Equiv.instEquivLike",
+    "Equiv.symm",
+    "of_eq_true",
+    "Eq.trans",
+    "Iff",
+    "Membership.mem",
+    "Set.instMembership",
+    "True",
+    "forall_congr",
+    "Function.IsFixedPt",
+    "congr",
+    "congrArg",
+    "iff_self",
+    "implies_true"
+   ],
+   "uses_linked": [
+    "Function.IsFixedPt",
+    "Function.fixedPoints"
+   ]
+  },
+  "Function.fixedSupport": {
+   "axioms": [],
+   "lean_kind": "def",
+   "signature": "Function.fixedSupport.{u_1} {X : Type u_1} [TopologicalSpace X] (f : X → X) : Set X",
+   "uses": [
+    "TopologicalSpace",
+    "Set",
+    "closure",
+    "Compl.compl",
+    "Set.instCompl",
+    "Function.fixedPoints"
+   ],
+   "uses_linked": [
+    "Function.fixedPoints",
+    "Function.IsFixedPt"
+   ]
+  },
+  "Function.hasCompactFixedSupport_id": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "Function.hasCompactFixedSupport_id.{u_1} (X : Type u_1) [TopologicalSpace X] : Function.HasCompactFixedSupport id",
+   "uses": [
+    "TopologicalSpace",
+    "Function.HasCompactFixedSupport",
+    "id",
+    "of_eq_true",
+    "IsCompact",
+    "Function.fixedSupport",
+    "Eq.trans",
+    "EmptyCollection.emptyCollection",
+    "Set",
+    "Set.instEmptyCollection",
+    "True",
+    "congrArg",
+    "closure",
+    "Compl.compl",
+    "Set.instCompl",
+    "Function.fixedPoints",
+    "Set.univ",
+    "Function.fixedPoints_id",
+    "Set.compl_univ",
+    "IsClosed.closure_eq",
+    "IsClosed",
+    "Set.Finite"
+   ],
+   "uses_linked": [
+    "Function.IsFixedPt",
+    "Function.fixedPoints",
+    "Function.fixedSupport",
+    "Function.HasCompactFixedSupport"
+   ]
+  },
+  "Function.injective_iff_iterate_factorial_card_eq_id": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "Function.injective_iff_iterate_factorial_card_eq_id.{u_1} {α : Type u_1} {f : α → α} [Fintype α] :\n  Function.Injective f ↔ f^[(Fintype.card α).factorial] = id",
+   "uses": [
+    "Fintype",
+    "Iff",
+    "Function.Injective",
+    "Eq",
+    "Nat.iterate",
+    "Nat.factorial",
+    "Fintype.card",
+    "id",
+    "of_eq_true",
+    "Eq.trans",
+    "True",
+    "congr",
+    "congrArg",
+    "Set",
+    "Function.periodicPts",
+    "Set.univ",
+    "Function.IsPeriodicPt",
+    "Finite.of_fintype",
+    "Membership.mem",
+    "Set.instMembership",
+    "forall_congr",
+    "iff_self"
+   ],
+   "uses_linked": [
+    "Function.mem_periodicPts_iff_isPeriodicPt_factorial_card",
+    "Function.IsPeriodicPt",
+    "Function.IsFixedPt",
+    "Function.periodicPts",
+    "Function.minimalPeriod",
+    "Function.minimalPeriod_pos_iff_mem_periodicPts",
+    "Function.minimalPeriod_le_card",
+    "Function.iterate_injOn_Iio_minimalPeriod",
+    "Function.IsPeriodicPt.apply_iterate",
+    "Function.IsFixedPt.iterate",
+    "Function.isPeriodicPt_iff_minimalPeriod_dvd",
+    "Function.IsPeriodicPt.mul_const",
+    "Function.IsPeriodicPt.iterate_mod_apply",
+    "Function.injective_iff_periodicPts_eq_univ"
+   ]
+  },
+  "Function.injective_iff_periodicPts_eq_univ": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "Function.injective_iff_periodicPts_eq_univ.{u_1} {α : Type u_1} {f : α → α} [Finite α] :\n  Function.Injective f ↔ Function.periodicPts f = Set.univ",
+   "uses": [
+    "Finite",
+    "Iff",
+    "Function.Injective",
+    "Eq",
+    "Set",
+    "Function.periodicPts",
+    "Set.univ",
+    "Iff.mpr",
+    "Membership.mem",
+    "Set.instMembership",
+    "Set.eq_univ_iff_forall",
+    "Function.Injective.mem_periodicPts",
+    "Eq.mpr",
+    "Function.Surjective",
+    "id",
+    "congrArg",
+    "Finite.injective_iff_surjective",
+    "Set.range",
+    "Eq.symm",
+    "Set.range_eq_univ",
+    "LE.le",
+    "Set.instLE",
+    "Set.univ_subset_iff",
+    "Function.periodicPts_subset_range"
+   ],
+   "uses_linked": [
+    "Function.periodicPts",
+    "Function.IsPeriodicPt",
+    "Function.IsFixedPt"
+   ]
+  },
+  "Function.inter_subset_fixedPoints_comp": {
+   "axioms": [
+    "propext"
+   ],
+   "lean_kind": "theorem",
+   "signature": "Function.inter_subset_fixedPoints_comp.{u_1} {α : Type u_1} {f g : α → α} :\n  Function.fixedPoints f ∩ Function.fixedPoints g ⊆ Function.fixedPoints (f ∘ g)",
+   "uses": [
+    "LE.le",
+    "Set",
+    "Set.instLE",
+    "Min.min",
+    "Set.instMin",
+    "Function.fixedPoints",
+    "Function.comp",
+    "Membership.mem",
+    "Set.instMembership",
+    "And.casesOn",
+    "Eq.mpr",
+    "Eq",
+    "id",
+    "congrArg",
+    "Function.mem_fixedPoints_iff",
+    "Function.comp_apply",
+    "Eq.mp"
+   ],
+   "uses_linked": [
+    "Function.fixedPoints",
+    "Function.IsFixedPt"
+   ]
+  },
+  "Function.invOn_fixedPoints_comp": {
+   "axioms": [],
+   "lean_kind": "theorem",
+   "signature": "Function.invOn_fixedPoints_comp.{u_1, u_2} {α : Type u_1} {β : Type u_2} (f : α → β) (g : β → α) :\n  Set.InvOn f g (Function.fixedPoints (f ∘ g)) (Function.fixedPoints (g ∘ f))",
+   "uses": [
+    "Set.InvOn",
+    "Function.fixedPoints",
+    "Function.comp",
+    "Set.LeftInvOn",
+    "Set.RightInvOn",
+    "id",
+    "Membership.mem",
+    "Set",
+    "Set.instMembership"
+   ],
+   "uses_linked": [
+    "Function.fixedPoints",
+    "Function.IsFixedPt"
+   ]
+  },
+  "Function.isPeriodicPt_iff_minimalPeriod_dvd": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "Function.isPeriodicPt_iff_minimalPeriod_dvd.{u_1} {α : Type u_1} {f : α → α} {x : α} {n : ℕ} :\n  Function.IsPeriodicPt f n x ↔ Function.minimalPeriod f x ∣ n",
+   "uses": [
+    "Nat",
+    "Iff",
+    "Function.IsPeriodicPt",
+    "Dvd.dvd",
+    "Nat.instDvd",
+    "Function.minimalPeriod",
+    "Function.IsPeriodicPt.minimalPeriod_dvd",
+    "Function.IsPeriodicPt.trans_dvd",
+    "Function.isPeriodicPt_minimalPeriod"
+   ],
+   "uses_linked": [
+    "Function.IsFixedPt",
+    "Function.IsPeriodicPt",
+    "Function.periodicPts",
+    "Function.minimalPeriod",
+    "Function.IsPeriodicPt.mul_const",
+    "Function.IsFixedPt.iterate",
+    "Function.IsPeriodicPt.iterate_mod_apply"
+   ]
+  },
+  "Function.iterate_injOn_Iio_minimalPeriod": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "Function.iterate_injOn_Iio_minimalPeriod.{u_1} {α : Type u_1} {f : α → α} {x : α} :\n  Set.InjOn (fun x_1 => f^[x_1] x) (Set.Iio (Function.minimalPeriod f x))",
+   "uses": [
+    "Set.InjOn",
+    "Nat",
+    "Nat.iterate",
+    "Set.Iio",
+    "Nat.instPreorder",
+    "Function.minimalPeriod",
+    "Membership.mem",
+    "Set",
+    "Set.instMembership",
+    "Eq",
+    "LE.le.antisymm",
+    "Nat.instPartialOrder",
+    "Function.le_of_lt_minimalPeriod_of_iterate_eq",
+    "Eq.symm"
+   ],
+   "uses_linked": [
+    "Function.minimalPeriod_pos_iff_mem_periodicPts",
+    "Function.IsFixedPt",
+    "Function.IsPeriodicPt",
+    "Function.minimalPeriod",
+    "Function.periodicPts",
+    "Function.IsPeriodicPt.apply_iterate",
+    "Function.IsFixedPt.iterate"
+   ]
+  },
+  "Function.iterate_mod_minimalPeriod_eq": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "Function.iterate_mod_minimalPeriod_eq.{u_1} {α : Type u_1} {f : α → α} {x : α} {n : ℕ} :\n  f^[n % Function.minimalPeriod f x] x = f^[n] x",
+   "uses": [
+    "Nat",
+    "Eq",
+    "Nat.iterate",
+    "HMod.hMod",
+    "instHMod",
+    "Nat.instMod",
+    "Function.minimalPeriod",
+    "Function.IsPeriodicPt.iterate_mod_apply",
+    "Function.isPeriodicPt_minimalPeriod"
+   ],
+   "uses_linked": [
+    "Function.IsFixedPt",
+    "Function.IsPeriodicPt",
+    "Function.periodicPts",
+    "Function.minimalPeriod",
+    "Function.IsPeriodicPt.iterate_mod_apply",
+    "Function.IsPeriodicPt.mul_const",
+    "Function.IsFixedPt.iterate"
+   ]
+  },
+  "Function.mem_periodicPts_iff_isPeriodicPt_factorial_card": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "Function.mem_periodicPts_iff_isPeriodicPt_factorial_card.{u_1} {α : Type u_1} {f : α → α} {x : α} [Fintype α] :\n  x ∈ Function.periodicPts f ↔ Function.IsPeriodicPt f (Fintype.card α).factorial x",
+   "uses": [
+    "Fintype",
+    "Iff",
+    "Membership.mem",
+    "Set",
+    "Set.instMembership",
+    "Function.periodicPts",
+    "Function.IsPeriodicPt",
+    "Nat.factorial",
+    "Fintype.card",
+    "Function.isPeriodicPt_factorial_card_of_mem_periodicPts",
+    "Iff.mp",
+    "LT.lt",
+    "Nat",
+    "instLTNat",
+    "OfNat.ofNat",
+    "instOfNatNat",
+    "Function.minimalPeriod",
+    "Function.minimalPeriod_pos_iff_mem_periodicPts",
+    "Function.IsPeriodicPt.minimalPeriod_pos",
+    "Nat.factorial_pos"
+   ],
+   "uses_linked": [
+    "Function.IsPeriodicPt",
+    "Function.IsFixedPt",
+    "Function.periodicPts",
+    "Function.minimalPeriod",
+    "Function.minimalPeriod_pos_iff_mem_periodicPts",
+    "Function.minimalPeriod_le_card",
+    "Function.iterate_injOn_Iio_minimalPeriod",
+    "Function.IsPeriodicPt.apply_iterate",
+    "Function.IsFixedPt.iterate",
+    "Function.isPeriodicPt_iff_minimalPeriod_dvd",
+    "Function.IsPeriodicPt.mul_const",
+    "Function.IsPeriodicPt.iterate_mod_apply"
+   ]
+  },
+  "Function.minimalPeriod": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "def",
+   "signature": "Function.minimalPeriod.{u_1} {α : Type u_1} (f : α → α) (x : α) : ℕ",
+   "uses": [
+    "Nat",
+    "dite",
+    "Membership.mem",
+    "Set",
+    "Set.instMembership",
+    "Function.periodicPts",
+    "Classical.propDecidable",
+    "Nat.find",
+    "And",
+    "GT.gt",
+    "instLTNat",
+    "OfNat.ofNat",
+    "instOfNatNat",
+    "Function.IsPeriodicPt",
+    "instDecidableAnd",
+    "Nat.decLt",
+    "Function.IsPeriodicPt.instDecidableOfDecidableEq",
+    "Eq",
+    "Not"
+   ],
+   "uses_linked": [
+    "Function.IsFixedPt",
+    "Function.IsPeriodicPt",
+    "Function.periodicPts"
+   ]
+  },
+  "Function.minimalPeriod_apply_iterate": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "Function.minimalPeriod_apply_iterate.{u_1} {α : Type u_1} {f : α → α} {x : α} (hx : x ∈ Function.periodicPts f)\n  (n : ℕ) : Function.minimalPeriod f (f^[n] x) = Function.minimalPeriod f x",
+   "uses": [
+    "Membership.mem",
+    "Set",
+    "Set.instMembership",
+    "Function.periodicPts",
+    "Nat",
+    "Eq",
+    "Function.minimalPeriod",
+    "Nat.iterate",
+    "LE.le.antisymm",
+    "Nat.instPartialOrder",
+    "Function.IsPeriodicPt.minimalPeriod_le",
+    "Function.minimalPeriod_pos_of_mem_periodicPts",
+    "Function.IsPeriodicPt.apply_iterate",
+    "Function.isPeriodicPt_minimalPeriod",
+    "Exists.casesOn",
+    "And",
+    "GT.gt",
+    "instLTNat",
+    "OfNat.ofNat",
+    "instOfNatNat",
+    "Function.IsPeriodicPt",
+    "And.casesOn",
+    "Function.isPeriodicPt_of_mem_periodicPts_of_isPeriodicPt_iterate"
+   ],
+   "uses_linked": [
+    "Function.IsPeriodicPt.apply_iterate",
+    "Function.IsFixedPt",
+    "Function.IsPeriodicPt",
+    "Function.IsFixedPt.iterate",
+    "Function.periodicPts",
+    "Function.minimalPeriod"
+   ]
+  },
+  "Function.minimalPeriod_eq_one_iff_isFixedPt": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "Function.minimalPeriod_eq_one_iff_isFixedPt.{u_1} {α : Type u_1} {f : α → α} {x : α} :\n  Function.minimalPeriod f x = 1 ↔ Function.IsFixedPt f x",
+   "uses": [
+    "Iff",
+    "Eq",
+    "Nat",
+    "Function.minimalPeriod",
+    "OfNat.ofNat",
+    "instOfNatNat",
+    "Function.IsFixedPt",
+    "Eq.mpr",
+    "Nat.iterate",
+    "id",
+    "congrArg",
+    "Eq.symm",
+    "Function.iterate_one",
+    "Function.IsPeriodicPt.isFixedPt",
+    "Function.IsPeriodicPt",
+    "Function.isPeriodicPt_minimalPeriod",
+    "LE.le.antisymm",
+    "Nat.instPartialOrder",
+    "Function.IsPeriodicPt.minimalPeriod_le",
+    "Nat.one_pos",
+    "Function.IsFixedPt.isPeriodicPt",
+    "Nat.succ_le_of_lt",
+    "Function.IsPeriodicPt.minimalPeriod_pos"
+   ],
+   "uses_linked": [
+    "Function.IsPeriodicPt",
+    "Function.IsFixedPt",
+    "Function.periodicPts",
+    "Function.minimalPeriod",
+    "Function.IsFixedPt.iterate"
+   ]
+  },
+  "Function.minimalPeriod_eq_prime_iff": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "Function.minimalPeriod_eq_prime_iff.{u_1} {α : Type u_1} {f : α → α} {x : α} {p : ℕ} [hp : Fact (Nat.Prime p)] :\n  Function.minimalPeriod f x = p ↔ Function.IsPeriodicPt f p x ∧ ¬Function.IsFixedPt f x",
+   "uses": [
+    "Nat",
+    "Fact",
+    "Nat.Prime",
+    "Iff",
+    "Eq",
+    "Function.minimalPeriod",
+    "And",
+    "Function.IsPeriodicPt",
+    "Not",
+    "Function.IsFixedPt",
+    "Eq.mpr",
+    "Dvd.dvd",
+    "Nat.instDvd",
+    "id",
+    "congrArg",
+    "Function.isPeriodicPt_iff_minimalPeriod_dvd",
+    "Or",
+    "OfNat.ofNat",
+    "instOfNatNat",
+    "Nat.dvd_prime",
+    "Fact.out",
+    "Eq.symm",
+    "Iff.not",
+    "Function.minimalPeriod_eq_one_iff_isFixedPt",
+    "or_and_right",
+    "False",
+    "and_not_self_iff",
+    "false_or",
+    "iff_self_and",
+    "ne_of_eq_of_ne",
+    "Nat.Prime.ne_one"
+   ],
+   "uses_linked": [
+    "Function.minimalPeriod_eq_one_iff_isFixedPt",
+    "Function.IsPeriodicPt",
+    "Function.IsFixedPt",
+    "Function.periodicPts",
+    "Function.minimalPeriod",
+    "Function.IsFixedPt.iterate",
+    "Function.isPeriodicPt_iff_minimalPeriod_dvd",
+    "Function.IsPeriodicPt.mul_const",
+    "Function.IsPeriodicPt.iterate_mod_apply"
+   ]
+  },
+  "Function.minimalPeriod_iterate_eq_div_gcd": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "Function.minimalPeriod_iterate_eq_div_gcd.{u_1} {α : Type u_1} {f : α → α} {x : α} {n : ℕ} (h : n ≠ 0) :\n  Function.minimalPeriod f^[n] x = Function.minimalPeriod f x / (Function.minimalPeriod f x).gcd n",
+   "uses": [
+    "Nat",
+    "Ne",
+    "OfNat.ofNat",
+    "instOfNatNat",
+    "Eq",
+    "Function.minimalPeriod",
+    "Nat.iterate",
+    "HDiv.hDiv",
+    "instHDiv",
+    "Nat.instDiv",
+    "Nat.gcd",
+    "Nat.gcd_pos_of_pos_right",
+    "Nat.pos_of_ne_zero"
+   ],
+   "uses_linked": [
+    "Function.minimalPeriod",
+    "Function.IsFixedPt",
+    "Function.IsPeriodicPt",
+    "Function.periodicPts",
+    "Function.IsFixedPt.iterate",
+    "Function.IsPeriodicPt.iterate_mod_apply",
+    "Function.IsPeriodicPt.mul_const"
+   ]
+  },
+  "Function.minimalPeriod_le_card": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "Function.minimalPeriod_le_card.{u_1} {α : Type u_1} {f : α → α} {x : α} [Fintype α] :\n  Function.minimalPeriod f x ≤ Fintype.card α",
+   "uses": [
+    "Fintype",
+    "LE.le",
+    "Nat",
+    "instLENat",
+    "Function.minimalPeriod",
+    "Fintype.card",
+    "Eq.mpr",
+    "Cycle.length",
+    "Function.periodicOrbit",
+    "id",
+    "Eq",
+    "congrArg",
+    "Eq.symm",
+    "Function.periodicOrbit_length",
+    "List.Nodup.length_le_card",
+    "List.map",
+    "Nat.iterate",
+    "List.range",
+    "Function.nodup_periodicOrbit"
+   ],
+   "uses_linked": [
+    "Function.iterate_injOn_Iio_minimalPeriod",
+    "Function.minimalPeriod_pos_iff_mem_periodicPts",
+    "Function.IsFixedPt",
+    "Function.IsPeriodicPt",
+    "Function.minimalPeriod",
+    "Function.periodicPts",
+    "Function.IsPeriodicPt.apply_iterate",
+    "Function.IsFixedPt.iterate"
+   ]
+  },
+  "Function.minimalPeriod_piMap_fintype": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "Function.minimalPeriod_piMap_fintype.{u_1, u_2} {ι : Type u_1} {α : ι → Type u_2} {f : (i : ι) → α i → α i}\n  {x : (i : ι) → α i} [Fintype ι] :\n  Function.minimalPeriod (Pi.map f) x = Finset.univ.lcm fun i => Function.minimalPeriod (f i) (x i)",
+   "uses": [
+    "Fintype",
+    "Eq",
+    "Nat",
+    "Function.minimalPeriod",
+    "Pi.map",
+    "Finset.lcm",
+    "Nat.instCommMonoidWithZero",
+    "instNormalizedGCDMonoidOfStrongNormalizedGCDMonoid",
+    "instStrongNormalizedGCDMonoidNat",
+    "Finset.univ",
+    "eq_of_forall_dvd",
+    "Nat.instIsCancelMulZero",
+    "Unique.instSubsingleton",
+    "Units",
+    "MonoidWithZero.toMonoid",
+    "CommMonoidWithZero.toMonoidWithZero",
+    "Nat.unique_units",
+    "of_eq_true",
+    "Iff",
+    "Dvd.dvd",
+    "semigroupDvd",
+    "SemigroupWithZero.toSemigroup",
+    "MonoidWithZero.toSemigroupWithZero",
+    "Eq.trans",
+    "True",
+    "forall_congr",
+    "Function.IsPeriodicPt",
+    "congr",
+    "congrArg",
+    "Nat.instDvd",
+    "Membership.mem",
+    "Finset",
+    "SetLike.instMembership",
+    "Finset.instSetLike",
+    "implies_congr",
+    "instNonemptyOfInhabited",
+    "instInhabitedTrue",
+    "iff_self",
+    "implies_true"
+   ],
+   "uses_linked": [
+    "Function.IsFixedPt",
+    "Function.IsPeriodicPt",
+    "Function.isPeriodicPt_iff_minimalPeriod_dvd",
+    "Function.periodicPts",
+    "Function.minimalPeriod",
+    "Function.IsPeriodicPt.mul_const",
+    "Function.IsFixedPt.iterate",
+    "Function.IsPeriodicPt.iterate_mod_apply"
+   ]
+  },
+  "Function.minimalPeriod_pos_iff_mem_periodicPts": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "Function.minimalPeriod_pos_iff_mem_periodicPts.{u_1} {α : Type u_1} {f : α → α} {x : α} :\n  0 < Function.minimalPeriod f x ↔ x ∈ Function.periodicPts f",
+   "uses": [
+    "Iff",
+    "LT.lt",
+    "Nat",
+    "instLTNat",
+    "OfNat.ofNat",
+    "instOfNatNat",
+    "Function.minimalPeriod",
+    "Membership.mem",
+    "Set",
+    "Set.instMembership",
+    "Function.periodicPts",
+    "Iff.mp",
+    "Not",
+    "not_imp_not",
+    "of_eq_true",
+    "Eq.trans",
+    "False",
+    "True",
+    "congrArg",
+    "Decidable",
+    "dite_eq_right",
+    "Classical.propDecidable",
+    "Nat.find",
+    "And",
+    "GT.gt",
+    "Function.IsPeriodicPt",
+    "instDecidableAnd",
+    "Nat.decLt",
+    "Function.IsPeriodicPt.instDecidableOfDecidableEq",
+    "Eq",
+    "eq_false",
+    "Preorder.toLT",
+    "Nat.instPreorder",
+    "lt_irrefl",
+    "Function.minimalPeriod_pos_of_mem_periodicPts"
+   ],
+   "uses_linked": [
+    "Function.IsFixedPt",
+    "Function.IsPeriodicPt",
+    "Function.minimalPeriod",
+    "Function.periodicPts"
+   ]
+  },
+  "Function.minimalPeriod_prodMap": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "Function.minimalPeriod_prodMap.{u_1, u_2} {α : Type u_1} {β : Type u_2} (f : α → α) (g : β → β) (x : α × β) :\n  Function.minimalPeriod (Prod.map f g) x = (Function.minimalPeriod f x.1).lcm (Function.minimalPeriod g x.2)",
+   "uses": [
+    "Prod",
+    "Eq",
+    "Nat",
+    "Function.minimalPeriod",
+    "Prod.map",
+    "Nat.lcm",
+    "Prod.fst",
+    "Prod.snd",
+    "eq_of_forall_dvd",
+    "Nat.instCommMonoidWithZero",
+    "Nat.instIsCancelMulZero",
+    "Unique.instSubsingleton",
+    "Units",
+    "MonoidWithZero.toMonoid",
+    "CommMonoidWithZero.toMonoidWithZero",
+    "Nat.unique_units",
+    "of_eq_true",
+    "Iff",
+    "Dvd.dvd",
+    "semigroupDvd",
+    "SemigroupWithZero.toSemigroup",
+    "MonoidWithZero.toSemigroupWithZero",
+    "Eq.trans",
+    "True",
+    "forall_congr",
+    "And",
+    "Function.IsPeriodicPt",
+    "congr",
+    "congrArg",
+    "Nat.instDvd",
+    "iff_self",
+    "implies_true"
+   ],
+   "uses_linked": [
+    "Function.IsFixedPt",
+    "Function.IsPeriodicPt",
+    "Function.isPeriodicPt_iff_minimalPeriod_dvd",
+    "Function.periodicPts",
+    "Function.minimalPeriod",
+    "Function.IsPeriodicPt.mul_const",
+    "Function.IsFixedPt.iterate",
+    "Function.IsPeriodicPt.iterate_mod_apply"
+   ]
+  },
+  "Function.periodicPts": {
+   "axioms": [],
+   "lean_kind": "def",
+   "signature": "Function.periodicPts.{u_1} {α : Type u_1} (f : α → α) : Set α",
+   "uses": [
+    "Set",
+    "Exists",
+    "Nat",
+    "And",
+    "GT.gt",
+    "instLTNat",
+    "OfNat.ofNat",
+    "instOfNatNat",
+    "Function.IsPeriodicPt"
+   ],
+   "uses_linked": [
+    "Function.IsPeriodicPt",
+    "Function.IsFixedPt"
+   ]
+  },
+  "Function.ptsOfPeriod": {
+   "axioms": [],
+   "lean_kind": "def",
+   "signature": "Function.ptsOfPeriod.{u_1} {α : Type u_1} (f : α → α) (n : ℕ) : Set α",
+   "uses": [
+    "Nat",
+    "Set",
+    "Function.IsPeriodicPt"
+   ],
+   "uses_linked": [
+    "Function.IsPeriodicPt",
+    "Function.IsFixedPt"
    ]
   },
   "IsClosed.exists_nat_bool_injection_of_not_countable": {
@@ -5480,6 +7067,56 @@
    ],
    "uses_linked": [
     "IsNowhereDense"
+   ]
+  },
+  "IsCompact.exists_finite_cover_smul": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "IsCompact.exists_finite_cover_smul.{u_2, u_3} (G : Type u_2) {α : Type u_3} [Group G] [TopologicalSpace α]\n  [MulAction G α] [MulAction.IsMinimal G α] [ContinuousConstSMul G α] {K U : Set α} (hK : IsCompact K) (hUo : IsOpen U)\n  (hne : U.Nonempty) : ∃ I, K ⊆ ⋃ g ∈ I, g • U",
+   "uses": [
+    "Group",
+    "TopologicalSpace",
+    "MulAction",
+    "DivInvMonoid.toMonoid",
+    "Group.toDivInvMonoid",
+    "MulAction.IsMinimal",
+    "ContinuousConstSMul",
+    "SemigroupAction.toSMul",
+    "Monoid.toSemigroup",
+    "MulAction.toSemigroupAction",
+    "Set",
+    "IsCompact",
+    "IsOpen",
+    "Set.Nonempty",
+    "Exists",
+    "Finset",
+    "LE.le",
+    "Set.instLE",
+    "Set.iUnion",
+    "Membership.mem",
+    "SetLike.instMembership",
+    "Finset.instSetLike",
+    "HSMul.hSMul",
+    "instHSMul",
+    "Set.smulSet",
+    "IsCompact.elim_finite_subcover",
+    "IsOpen.smul",
+    "Trans.trans",
+    "Eq",
+    "instTransEq_1",
+    "Set.univ",
+    "Set.subset_univ",
+    "Eq.symm",
+    "IsOpen.iUnion_smul"
+   ],
+   "uses_linked": [
+    "IsOpen.iUnion_smul",
+    "IsOpen.exists_smul_mem",
+    "MulAction.IsMinimal"
    ]
   },
   "IsGδ": {
@@ -6899,6 +8536,157 @@
     "BaireSpace"
    ]
   },
+  "IsOpen.dense_of_preimage_smul_invariant": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "IsOpen.dense_of_preimage_smul_invariant.{u_1, u_2} (M : Type u_1) {α : Type u_2} [TopologicalSpace α] [Monoid M]\n  [MulAction M α] [MulAction.IsTopologicallyTransitive M α] {U : Set α} (hUo : IsOpen U) (hUne : U.Nonempty)\n  (hUinv : ∀ (m : M), (fun x => m • x) ⁻¹' U ⊆ U) : Dense U",
+   "uses": [
+    "TopologicalSpace",
+    "Monoid",
+    "MulAction",
+    "MulAction.IsTopologicallyTransitive",
+    "Set",
+    "IsOpen",
+    "Set.Nonempty",
+    "LE.le",
+    "Set.instLE",
+    "Set.preimage",
+    "HSMul.hSMul",
+    "instHSMul",
+    "SemigroupAction.toSMul",
+    "Monoid.toSemigroup",
+    "MulAction.toSemigroupAction",
+    "Dense",
+    "Dense.mono",
+    "Set.iUnion",
+    "Eq.mpr",
+    "id",
+    "Eq",
+    "IsOpen.dense_iUnion_preimage_smul"
+   ],
+   "uses_linked": [
+    "MulAction.isTopologicallyTransitive_iff_dense_iUnion_preimage",
+    "MulAction.IsTopologicallyTransitive"
+   ]
+  },
+  "IsOpen.exists_smul_mem": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "IsOpen.exists_smul_mem.{u_1, u_3} (M : Type u_1) {α : Type u_3} [Monoid M] [TopologicalSpace α] [MulAction M α]\n  [MulAction.IsMinimal M α] (x : α) {U : Set α} (hUo : IsOpen U) (hne : U.Nonempty) : ∃ c, c • x ∈ U",
+   "uses": [
+    "Monoid",
+    "TopologicalSpace",
+    "MulAction",
+    "MulAction.IsMinimal",
+    "Set",
+    "IsOpen",
+    "Set.Nonempty",
+    "Exists",
+    "Membership.mem",
+    "Set.instMembership",
+    "HSMul.hSMul",
+    "instHSMul",
+    "SemigroupAction.toSMul",
+    "Monoid.toSemigroup",
+    "MulAction.toSemigroupAction",
+    "DenseRange.exists_mem_open",
+    "denseRange_smul"
+   ],
+   "uses_linked": [
+    "MulAction.IsMinimal"
+   ]
+  },
+  "IsOpen.iUnion_preimage_smul": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "IsOpen.iUnion_preimage_smul.{u_1, u_3} (M : Type u_1) {α : Type u_3} [Monoid M] [TopologicalSpace α] [MulAction M α]\n  [MulAction.IsMinimal M α] {U : Set α} (hUo : IsOpen U) (hne : U.Nonempty) : ⋃ c, (fun x => c • x) ⁻¹' U = Set.univ",
+   "uses": [
+    "Monoid",
+    "TopologicalSpace",
+    "MulAction",
+    "MulAction.IsMinimal",
+    "Set",
+    "IsOpen",
+    "Set.Nonempty",
+    "Eq",
+    "Set.iUnion",
+    "Set.preimage",
+    "HSMul.hSMul",
+    "instHSMul",
+    "SemigroupAction.toSMul",
+    "Monoid.toSemigroup",
+    "MulAction.toSemigroupAction",
+    "Set.univ",
+    "Iff.mpr",
+    "Exists",
+    "Membership.mem",
+    "Set.instMembership",
+    "Set.iUnion_eq_univ_iff",
+    "IsOpen.exists_smul_mem"
+   ],
+   "uses_linked": [
+    "IsOpen.exists_smul_mem",
+    "MulAction.IsMinimal"
+   ]
+  },
+  "IsOpen.iUnion_smul": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "IsOpen.iUnion_smul.{u_2, u_3} (G : Type u_2) {α : Type u_3} [Group G] [TopologicalSpace α] [MulAction G α]\n  [MulAction.IsMinimal G α] {U : Set α} (hUo : IsOpen U) (hne : U.Nonempty) : ⋃ g, g • U = Set.univ",
+   "uses": [
+    "Group",
+    "TopologicalSpace",
+    "MulAction",
+    "DivInvMonoid.toMonoid",
+    "Group.toDivInvMonoid",
+    "MulAction.IsMinimal",
+    "Set",
+    "IsOpen",
+    "Set.Nonempty",
+    "Eq",
+    "Set.iUnion",
+    "HSMul.hSMul",
+    "instHSMul",
+    "Set.smulSet",
+    "SemigroupAction.toSMul",
+    "Monoid.toSemigroup",
+    "MulAction.toSemigroupAction",
+    "Set.univ",
+    "Iff.mpr",
+    "Exists",
+    "Membership.mem",
+    "Set.instMembership",
+    "Set.iUnion_eq_univ_iff",
+    "IsOpen.exists_smul_mem",
+    "Inv.inv",
+    "InvOneClass.toInv",
+    "DivInvOneMonoid.toInvOneClass",
+    "DivisionMonoid.toDivInvOneMonoid",
+    "Group.toDivisionMonoid",
+    "And",
+    "inv_smul_smul"
+   ],
+   "uses_linked": [
+    "IsOpen.exists_smul_mem",
+    "MulAction.IsMinimal"
+   ]
+  },
   "IsOpen.isGδ": {
    "axioms": [
     "propext",
@@ -7637,6 +9425,445 @@
     "BaireSpace",
     "mem_residual_iff",
     "dense_iInter_of_isOpen"
+   ]
+  },
+  "MulAction.IsMinimal": {
+   "axioms": [],
+   "lean_kind": "inductive",
+   "signature": "MulAction.IsMinimal.{u_1, u_2} (M : Type u_1) (α : Type u_2) [Monoid M] [TopologicalSpace α] [MulAction M α] : Prop",
+   "uses": [
+    "Monoid",
+    "TopologicalSpace",
+    "MulAction",
+    "Dense",
+    "MulAction.orbit",
+    "SemigroupAction.toSMul",
+    "Monoid.toSemigroup",
+    "MulAction.toSemigroupAction"
+   ],
+   "uses_linked": []
+  },
+  "MulAction.IsTopologicallyTransitive": {
+   "axioms": [],
+   "lean_kind": "inductive",
+   "signature": "MulAction.IsTopologicallyTransitive.{u_1, u_2} (M : Type u_1) (α : Type u_2) [Monoid M] [TopologicalSpace α]\n  [MulAction M α] : Prop",
+   "uses": [
+    "Monoid",
+    "TopologicalSpace",
+    "MulAction",
+    "Set",
+    "IsOpen",
+    "Set.Nonempty",
+    "Exists",
+    "Min.min",
+    "Set.instMin",
+    "HSMul.hSMul",
+    "instHSMul",
+    "Set.smulSet",
+    "SemigroupAction.toSMul",
+    "Monoid.toSemigroup",
+    "MulAction.toSemigroupAction"
+   ],
+   "uses_linked": []
+  },
+  "MulAction.isMinimal_of_pretransitive": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "MulAction.isMinimal_of_pretransitive.{u_1, u_3} (M : Type u_1) {α : Type u_3} [Monoid M] [TopologicalSpace α]\n  [MulAction M α] [MulAction.IsPretransitive M α] : MulAction.IsMinimal M α",
+   "uses": [
+    "Monoid",
+    "TopologicalSpace",
+    "MulAction",
+    "MulAction.IsPretransitive",
+    "SemigroupAction.toSMul",
+    "Monoid.toSemigroup",
+    "MulAction.toSemigroupAction",
+    "MulAction.IsMinimal",
+    "Function.Surjective.denseRange",
+    "HSMul.hSMul",
+    "instHSMul",
+    "MulAction.surjective_smul"
+   ],
+   "uses_linked": [
+    "MulAction.IsMinimal"
+   ]
+  },
+  "MulAction.isTopologicallyTransitive_iff_dense_iUnion": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "MulAction.isTopologicallyTransitive_iff_dense_iUnion.{u_1, u_2} (M : Type u_1) {α : Type u_2} [TopologicalSpace α]\n  [Monoid M] [MulAction M α] :\n  MulAction.IsTopologicallyTransitive M α ↔ ∀ {U : Set α}, IsOpen U → U.Nonempty → Dense (⋃ m, m • U)",
+   "uses": [
+    "TopologicalSpace",
+    "Monoid",
+    "MulAction",
+    "Iff",
+    "MulAction.IsTopologicallyTransitive",
+    "Set",
+    "IsOpen",
+    "Set.Nonempty",
+    "Dense",
+    "Set.iUnion",
+    "HSMul.hSMul",
+    "instHSMul",
+    "Set.smulSet",
+    "SemigroupAction.toSMul",
+    "Monoid.toSemigroup",
+    "MulAction.toSemigroupAction",
+    "Eq.mpr",
+    "Exists",
+    "Min.min",
+    "Set.instMin",
+    "id",
+    "Eq",
+    "congr",
+    "congrArg",
+    "Eq.trans",
+    "forall_congr",
+    "implies_congr",
+    "funext",
+    "Set.inter_comm",
+    "Set.inter_iUnion"
+   ],
+   "uses_linked": [
+    "MulAction.IsTopologicallyTransitive"
+   ]
+  },
+  "MulAction.isTopologicallyTransitive_iff_dense_iUnion_preimage": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "MulAction.isTopologicallyTransitive_iff_dense_iUnion_preimage.{u_1, u_2} (M : Type u_1) {α : Type u_2}\n  [TopologicalSpace α] [Monoid M] [MulAction M α] :\n  MulAction.IsTopologicallyTransitive M α ↔ ∀ {U : Set α}, IsOpen U → U.Nonempty → Dense (⋃ m, (fun x => m • x) ⁻¹' U)",
+   "uses": [
+    "TopologicalSpace",
+    "Monoid",
+    "MulAction",
+    "Iff",
+    "MulAction.IsTopologicallyTransitive",
+    "Set",
+    "IsOpen",
+    "Set.Nonempty",
+    "Dense",
+    "Set.iUnion",
+    "Set.preimage",
+    "HSMul.hSMul",
+    "instHSMul",
+    "SemigroupAction.toSMul",
+    "Monoid.toSemigroup",
+    "MulAction.toSemigroupAction",
+    "Eq.mpr",
+    "Exists",
+    "Min.min",
+    "Set.instMin",
+    "Set.image",
+    "id",
+    "Eq",
+    "congrArg",
+    "forall_congr",
+    "implies_congr",
+    "Eq.trans",
+    "Set.inter_iUnion",
+    "funext",
+    "MulAction.IsTopologicallyTransitive.exists_smul_inter"
+   ],
+   "uses_linked": [
+    "MulAction.IsTopologicallyTransitive"
+   ]
+  },
+  "MulAction.isTopologicallyTransitive_iff_dense_of_preimage_invariant": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "MulAction.isTopologicallyTransitive_iff_dense_of_preimage_invariant.{u_1, u_2} (M : Type u_1) {α : Type u_2}\n  [TopologicalSpace α] [Monoid M] [MulAction M α] [h : ContinuousConstSMul M α] :\n  MulAction.IsTopologicallyTransitive M α ↔\n    ∀ {U : Set α}, IsOpen U → U.Nonempty → (∀ (m : M), (fun x => m • x) ⁻¹' U ⊆ U) → Dense U",
+   "uses": [
+    "TopologicalSpace",
+    "Monoid",
+    "MulAction",
+    "ContinuousConstSMul",
+    "SemigroupAction.toSMul",
+    "Monoid.toSemigroup",
+    "MulAction.toSemigroupAction",
+    "Iff",
+    "MulAction.IsTopologicallyTransitive",
+    "Set",
+    "IsOpen",
+    "Set.Nonempty",
+    "LE.le",
+    "Set.instLE",
+    "Set.preimage",
+    "HSMul.hSMul",
+    "instHSMul",
+    "Dense",
+    "IsOpen.dense_of_preimage_smul_invariant",
+    "Iff.mpr",
+    "Set.iUnion",
+    "MulAction.isTopologicallyTransitive_iff_dense_iUnion_preimage",
+    "isOpen_iUnion",
+    "IsOpen.preimage",
+    "ContinuousConstSMul.continuous_const_smul",
+    "Exists",
+    "Set.nonempty_iUnion",
+    "OfNat.ofNat",
+    "One.toOfNat1",
+    "MulOne.toOne",
+    "MulOneClass.toMulOne",
+    "Monoid.toMulOneClass",
+    "Eq.mpr",
+    "id",
+    "Eq",
+    "congrArg",
+    "congrFun'",
+    "funext",
+    "one_smul",
+    "Membership.mem",
+    "Set.instMembership",
+    "HMul.hMul",
+    "instHMul",
+    "MulOne.toMul",
+    "Eq.trans",
+    "implies_congr",
+    "Set.preimage_iUnion",
+    "smul_smul"
+   ],
+   "uses_linked": [
+    "MulAction.isTopologicallyTransitive_iff_dense_iUnion_preimage",
+    "MulAction.IsTopologicallyTransitive",
+    "IsOpen.dense_of_preimage_smul_invariant"
+   ]
+  },
+  "MulAction.isTopologicallyTransitive_of_isMinimal": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "MulAction.isTopologicallyTransitive_of_isMinimal.{u_1, u_2} (M : Type u_1) {α : Type u_2} [TopologicalSpace α]\n  [Monoid M] [MulAction M α] [MulAction.IsMinimal M α] : MulAction.IsTopologicallyTransitive M α",
+   "uses": [
+    "TopologicalSpace",
+    "Monoid",
+    "MulAction",
+    "MulAction.IsMinimal",
+    "MulAction.IsTopologicallyTransitive",
+    "Iff.mpr",
+    "Set",
+    "IsOpen",
+    "Set.Nonempty",
+    "Dense",
+    "Set.iUnion",
+    "Set.preimage",
+    "HSMul.hSMul",
+    "instHSMul",
+    "SemigroupAction.toSMul",
+    "Monoid.toSemigroup",
+    "MulAction.toSemigroupAction",
+    "MulAction.isTopologicallyTransitive_iff_dense_iUnion_preimage",
+    "of_eq_true",
+    "Eq.trans",
+    "Set.univ",
+    "True",
+    "congrArg",
+    "IsOpen.iUnion_preimage_smul"
+   ],
+   "uses_linked": [
+    "IsOpen.iUnion_preimage_smul",
+    "IsOpen.exists_smul_mem",
+    "MulAction.IsMinimal",
+    "MulAction.isTopologicallyTransitive_iff_dense_iUnion_preimage",
+    "MulAction.IsTopologicallyTransitive"
+   ]
+  },
+  "MulAction.period": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "def",
+   "signature": "MulAction.period.{u, v} {α : Type v} {M : Type u} [Monoid M] [MulAction M α] (m : M) (a : α) : ℕ",
+   "uses": [
+    "Monoid",
+    "MulAction",
+    "Nat",
+    "Function.minimalPeriod",
+    "HSMul.hSMul",
+    "instHSMul",
+    "SemigroupAction.toSMul",
+    "Monoid.toSemigroup",
+    "MulAction.toSemigroupAction"
+   ],
+   "uses_linked": [
+    "Function.minimalPeriod",
+    "Function.IsFixedPt",
+    "Function.IsPeriodicPt",
+    "Function.periodicPts"
+   ]
+  },
+  "MulAction.period_eq_minimalPeriod": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "MulAction.period_eq_minimalPeriod.{u, v} {α : Type v} {M : Type u} [Monoid M] [MulAction M α] {m : M} {a : α} :\n  MulAction.period m a = Function.minimalPeriod (fun x => m • x) a",
+   "uses": [
+    "Monoid",
+    "MulAction",
+    "Eq",
+    "Nat",
+    "MulAction.period",
+    "Function.minimalPeriod",
+    "HSMul.hSMul",
+    "instHSMul",
+    "SemigroupAction.toSMul",
+    "Monoid.toSemigroup",
+    "MulAction.toSemigroupAction",
+    "rfl"
+   ],
+   "uses_linked": [
+    "MulAction.period",
+    "Function.minimalPeriod",
+    "Function.IsFixedPt",
+    "Function.IsPeriodicPt",
+    "Function.periodicPts"
+   ]
+  },
+  "MulAction.pow_smul_eq_iff_period_dvd": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "MulAction.pow_smul_eq_iff_period_dvd.{u, v} {α : Type v} {M : Type u} [Monoid M] [MulAction M α] {n : ℕ} {m : M}\n  {a : α} : m ^ n • a = a ↔ MulAction.period m a ∣ n",
+   "uses": [
+    "Monoid",
+    "MulAction",
+    "Nat",
+    "Iff",
+    "Eq",
+    "HSMul.hSMul",
+    "instHSMul",
+    "SemigroupAction.toSMul",
+    "Monoid.toSemigroup",
+    "MulAction.toSemigroupAction",
+    "HPow.hPow",
+    "instHPow",
+    "NPow.toPow",
+    "Monoid.toNPow",
+    "Dvd.dvd",
+    "Nat.instDvd",
+    "MulAction.period",
+    "Eq.mpr",
+    "Function.minimalPeriod",
+    "id",
+    "congrArg",
+    "MulAction.period_eq_minimalPeriod",
+    "Function.IsPeriodicPt",
+    "Eq.symm",
+    "Function.isPeriodicPt_iff_minimalPeriod_dvd",
+    "MulAction.isPeriodicPt_smul_iff",
+    "Iff.rfl"
+   ],
+   "uses_linked": [
+    "Function.IsFixedPt",
+    "Function.IsPeriodicPt",
+    "Function.isPeriodicPt_iff_minimalPeriod_dvd",
+    "Function.periodicPts",
+    "Function.minimalPeriod",
+    "Function.IsPeriodicPt.mul_const",
+    "Function.IsFixedPt.iterate",
+    "Function.IsPeriodicPt.iterate_mod_apply",
+    "MulAction.period_eq_minimalPeriod",
+    "MulAction.period"
+   ]
+  },
+  "MulAction.zpow_smul_eq_iff_period_dvd": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "MulAction.zpow_smul_eq_iff_period_dvd.{u, v} {α : Type v} {G : Type u} [Group G] [MulAction G α] {j : ℤ} {g : G}\n  {a : α} : g ^ j • a = a ↔ ↑(MulAction.period g a) ∣ j",
+   "uses": [
+    "Group",
+    "MulAction",
+    "DivInvMonoid.toMonoid",
+    "Group.toDivInvMonoid",
+    "Int",
+    "Iff",
+    "Eq",
+    "HSMul.hSMul",
+    "instHSMul",
+    "SemigroupAction.toSMul",
+    "Monoid.toSemigroup",
+    "MulAction.toSemigroupAction",
+    "HPow.hPow",
+    "instHPow",
+    "ZPow.toPow",
+    "DivInvMonoid.toZPow",
+    "Dvd.dvd",
+    "Int.instDvd",
+    "Nat.cast",
+    "instNatCastInt",
+    "MulAction.period",
+    "Nat",
+    "Eq.mpr",
+    "NPow.toPow",
+    "Monoid.toNPow",
+    "id",
+    "congrArg",
+    "zpow_natCast",
+    "Nat.instDvd",
+    "Int.natCast_dvd_natCast",
+    "MulAction.pow_smul_eq_iff_period_dvd",
+    "Iff.rfl",
+    "Neg.neg",
+    "Int.instNegInt",
+    "HAdd.hAdd",
+    "instHAdd",
+    "instAddNat",
+    "OfNat.ofNat",
+    "instOfNatNat",
+    "Inv.inv",
+    "InvOneClass.toInv",
+    "DivInvOneMonoid.toInvOneClass",
+    "DivisionMonoid.toDivInvOneMonoid",
+    "Group.toDivisionMonoid",
+    "DivisionMonoid.toDivInvMonoid",
+    "zpow_neg",
+    "DivInvMonoid.toInv",
+    "inv_smul_eq_iff",
+    "eq_comm",
+    "Int.dvd_neg"
+   ],
+   "uses_linked": [
+    "MulAction.pow_smul_eq_iff_period_dvd",
+    "Function.IsFixedPt",
+    "Function.IsPeriodicPt",
+    "Function.isPeriodicPt_iff_minimalPeriod_dvd",
+    "Function.periodicPts",
+    "Function.minimalPeriod",
+    "Function.IsPeriodicPt.mul_const",
+    "Function.IsFixedPt.iterate",
+    "Function.IsPeriodicPt.iterate_mod_apply",
+    "MulAction.period_eq_minimalPeriod",
+    "MulAction.period"
    ]
   },
   "Perfect": {
@@ -9766,6 +11993,45 @@
     "mem_residual_iff"
    ]
   },
+  "dense_of_nonempty_smul_invariant": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "dense_of_nonempty_smul_invariant.{u_1, u_3} (M : Type u_1) {α : Type u_3} [Monoid M] [TopologicalSpace α]\n  [MulAction M α] [MulAction.IsMinimal M α] {s : Set α} (hne : s.Nonempty) (hsmul : ∀ (c : M), c • s ⊆ s) : Dense s",
+   "uses": [
+    "Monoid",
+    "TopologicalSpace",
+    "MulAction",
+    "MulAction.IsMinimal",
+    "Set",
+    "Set.Nonempty",
+    "LE.le",
+    "Set.instLE",
+    "HSMul.hSMul",
+    "instHSMul",
+    "Set.smulSet",
+    "SemigroupAction.toSMul",
+    "Monoid.toSemigroup",
+    "MulAction.toSemigroupAction",
+    "Dense",
+    "Membership.mem",
+    "Set.instMembership",
+    "Dense.mono",
+    "Set.range",
+    "Iff.mpr",
+    "Set.range_subset_iff",
+    "And",
+    "Eq",
+    "rfl",
+    "MulAction.dense_orbit"
+   ],
+   "uses_linked": [
+    "MulAction.IsMinimal"
+   ]
+  },
   "dense_sInter_of_Gδ": {
    "axioms": [
     "propext",
@@ -9909,6 +12175,47 @@
     "BaireSpace",
     "mem_residual_iff",
     "dense_iInter_of_isOpen"
+   ]
+  },
+  "eq_empty_or_univ_of_smul_invariant_closed": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "eq_empty_or_univ_of_smul_invariant_closed.{u_1, u_3} (M : Type u_1) {α : Type u_3} [Monoid M] [TopologicalSpace α]\n  [MulAction M α] [MulAction.IsMinimal M α] {s : Set α} (hs : IsClosed s) (hsmul : ∀ (c : M), c • s ⊆ s) :\n  s = ∅ ∨ s = Set.univ",
+   "uses": [
+    "Monoid",
+    "TopologicalSpace",
+    "MulAction",
+    "MulAction.IsMinimal",
+    "Set",
+    "IsClosed",
+    "LE.le",
+    "Set.instLE",
+    "HSMul.hSMul",
+    "instHSMul",
+    "Set.smulSet",
+    "SemigroupAction.toSMul",
+    "Monoid.toSemigroup",
+    "MulAction.toSemigroupAction",
+    "Or",
+    "Eq",
+    "EmptyCollection.emptyCollection",
+    "Set.instEmptyCollection",
+    "Set.univ",
+    "Or.imp_right",
+    "Set.Nonempty",
+    "closure",
+    "Dense.closure_eq",
+    "dense_of_nonempty_smul_invariant",
+    "IsClosed.closure_eq",
+    "Set.eq_empty_or_nonempty"
+   ],
+   "uses_linked": [
+    "dense_of_nonempty_smul_invariant",
+    "MulAction.IsMinimal"
    ]
   },
   "eventually_residual": {
@@ -10566,6 +12873,28 @@
     "cantorSet"
    ]
   },
+  "isClosed_fixedPoints": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "isClosed_fixedPoints.{u_1} {α : Type u_1} [TopologicalSpace α] [T2Space α] {f : α → α} (hf : Continuous f) :\n  IsClosed (Function.fixedPoints f)",
+   "uses": [
+    "TopologicalSpace",
+    "T2Space",
+    "Continuous",
+    "IsClosed",
+    "Function.fixedPoints",
+    "isClosed_eq",
+    "continuous_id"
+   ],
+   "uses_linked": [
+    "Function.fixedPoints",
+    "Function.IsFixedPt"
+   ]
+  },
   "isClosed_isNowhereDense_iff_compl": {
    "axioms": [
     "propext",
@@ -10733,6 +13062,56 @@
     "cantorSet",
     "isClosed_cantorSet",
     "isClosed_preCantorSet"
+   ]
+  },
+  "isFixedPt_of_tendsto_iterate": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "isFixedPt_of_tendsto_iterate.{u_1} {α : Type u_1} [TopologicalSpace α] [T2Space α] {f : α → α} {x y : α}\n  (hy : Filter.Tendsto (fun n => f^[n] x) Filter.atTop (nhds y)) (hf : ContinuousAt f y) : Function.IsFixedPt f y",
+   "uses": [
+    "TopologicalSpace",
+    "T2Space",
+    "Filter.Tendsto",
+    "Nat",
+    "Nat.iterate",
+    "Filter.atTop",
+    "Nat.instPreorder",
+    "nhds",
+    "ContinuousAt",
+    "Function.IsFixedPt",
+    "tendsto_nhds_unique",
+    "Filter.atTop_neBot",
+    "SemilatticeSup.instIsDirectedOrder",
+    "Lattice.toSemilatticeSup",
+    "Nat.instLattice",
+    "instNonemptyOfInhabited",
+    "instInhabitedNat",
+    "Iff.mp",
+    "HAdd.hAdd",
+    "instHAdd",
+    "instAddNat",
+    "OfNat.ofNat",
+    "instOfNatNat",
+    "Filter.tendsto_add_atTop_iff_nat",
+    "Eq.mpr",
+    "Function.comp",
+    "id",
+    "Eq",
+    "congrFun'",
+    "Filter",
+    "congrArg",
+    "funext",
+    "congrFun",
+    "Function.iterate_succ'",
+    "Filter.Tendsto.comp",
+    "ContinuousAt.tendsto"
+   ],
+   "uses_linked": [
+    "Function.IsFixedPt"
    ]
   },
   "isGδ_iff_eq_iInter_nat": {
@@ -11057,6 +13436,55 @@
     "IsMeagre"
    ]
   },
+  "isMinimal_iff_isClosed_smul_invariant": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "isMinimal_iff_isClosed_smul_invariant.{u_1, u_3} (M : Type u_1) {α : Type u_3} [Monoid M] [TopologicalSpace α]\n  [MulAction M α] [ContinuousConstSMul M α] :\n  MulAction.IsMinimal M α ↔ ∀ (s : Set α), IsClosed s → (∀ (c : M), c • s ⊆ s) → s = ∅ ∨ s = Set.univ",
+   "uses": [
+    "Monoid",
+    "TopologicalSpace",
+    "MulAction",
+    "ContinuousConstSMul",
+    "SemigroupAction.toSMul",
+    "Monoid.toSemigroup",
+    "MulAction.toSemigroupAction",
+    "Iff",
+    "MulAction.IsMinimal",
+    "Set",
+    "IsClosed",
+    "LE.le",
+    "Set.instLE",
+    "HSMul.hSMul",
+    "instHSMul",
+    "Set.smulSet",
+    "Or",
+    "Eq",
+    "EmptyCollection.emptyCollection",
+    "Set.instEmptyCollection",
+    "Set.univ",
+    "eq_empty_or_univ_of_smul_invariant_closed",
+    "Iff.mpr",
+    "Dense",
+    "MulAction.orbit",
+    "closure",
+    "dense_iff_closure_eq",
+    "Or.resolve_left",
+    "isClosed_closure",
+    "smul_closure_orbit_subset",
+    "Set.Nonempty.ne_empty",
+    "Set.Nonempty.closure",
+    "MulAction.nonempty_orbit"
+   ],
+   "uses_linked": [
+    "MulAction.IsMinimal",
+    "eq_empty_or_univ_of_smul_invariant_closed",
+    "dense_of_nonempty_smul_invariant"
+   ]
+  },
   "isNowhereDense_empty": {
    "axioms": [
     "propext",
@@ -11309,7 +13737,14 @@
     "DivisionRing.qsmul_def"
    ],
    "uses_linked": [
-    "IsSemisimpleRing"
+    "IsSemisimpleRing",
+    "Function.IsFixedPt",
+    "Function.IsPeriodicPt",
+    "Function.periodicPts",
+    "Function.minimalPeriod",
+    "Function.IsPeriodicPt.iterate_mod_apply",
+    "Function.IsPeriodicPt.mul_const",
+    "Function.IsFixedPt.iterate"
    ]
   },
   "mem_residual": {
@@ -12252,6 +14687,101 @@
    ],
    "uses_linked": [
     "residual"
+   ]
+  },
+  "smul_eq_self_of_preimage_zpow_eq_self": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "smul_eq_self_of_preimage_zpow_eq_self.{u_1} {G : Type u_1} [CommGroup G] {n : ℤ} {s : Set G}\n  (hs : (fun x => x ^ n) ⁻¹' s = s) {g : G} {j : ℕ} (hg : g ^ n ^ j = 1) : g • s = s",
+   "uses": [
+    "CommGroup",
+    "Int",
+    "Set",
+    "Eq",
+    "Set.preimage",
+    "HPow.hPow",
+    "instHPow",
+    "ZPow.toPow",
+    "DivInvMonoid.toZPow",
+    "Group.toDivInvMonoid",
+    "CommGroup.toGroup",
+    "Nat",
+    "instPowNat",
+    "Int.instNatPow",
+    "OfNat.ofNat",
+    "One.toOfNat1",
+    "InvOneClass.toOne",
+    "DivInvOneMonoid.toInvOneClass",
+    "DivisionMonoid.toDivInvOneMonoid",
+    "DivisionCommMonoid.toDivisionMonoid",
+    "CommGroup.toDivisionCommMonoid",
+    "HSMul.hSMul",
+    "instHSMul",
+    "Set.smulSet",
+    "instSMulOfMul",
+    "MulOne.toMul",
+    "MulOneClass.toMulOne",
+    "Monoid.toMulOneClass",
+    "DivInvMonoid.toMonoid",
+    "LE.le",
+    "Set.instLE",
+    "Eq.mpr",
+    "Nat.iterate",
+    "id",
+    "congrArg",
+    "Eq.symm",
+    "Function.IsFixedPt.preimage_iterate",
+    "Membership.mem",
+    "Set.instMembership",
+    "Exists.casesOn",
+    "And",
+    "And.casesOn",
+    "Eq.ndrec",
+    "DFunLike.coe",
+    "MonoidHom",
+    "DivisionMonoid.toDivInvMonoid",
+    "MonoidHom.instFunLike",
+    "zpowGroupHom",
+    "congrFun'",
+    "congrFun",
+    "zpow_iterate",
+    "HMul.hMul",
+    "instHMul",
+    "iterate_map_mul",
+    "MonoidHomClass.toMulHomClass",
+    "MonoidHom.instMonoidHomClass",
+    "MulOne.toOne",
+    "one_mul",
+    "le_antisymm",
+    "CompleteSemilatticeInf.toPartialOrder",
+    "CompleteLattice.toCompleteSemilatticeInf",
+    "CompleteBooleanAlgebra.toCompleteLattice",
+    "CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra",
+    "Set.instCompleteAtomicBooleanAlgebra",
+    "Preorder.toLE",
+    "PartialOrder.toPreorder",
+    "SemigroupAction.toSMul",
+    "Monoid.toSemigroup",
+    "MulAction.toSemigroupAction",
+    "Set.mulActionSet",
+    "Monoid.toMulAction",
+    "Inv.inv",
+    "DivInvMonoid.toInv",
+    "Eq.trans",
+    "smul_inv_smul",
+    "InvOneClass.toInv",
+    "inv_zpow",
+    "inv_one",
+    "of_eq_true",
+    "True"
+   ],
+   "uses_linked": [
+    "Function.IsFixedPt.iterate",
+    "Function.IsFixedPt"
    ]
   },
   "zero_mem_cantorSet": {
