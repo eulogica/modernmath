@@ -2,24 +2,27 @@
 # General topology
 
 This area of [ModernMath](#sec-modernmath) is the area 54-XX of MSC2020, the
-Mathematics Subject Classification. Its entries treat Polish spaces, the
-classification of compact metrizable spaces by Borel reducibility, and Baire
-category and automatic continuity for Polish groups. Permanent tags assigned
+Mathematics Subject Classification. Its entries treat Baire category and Baire
+spaces, Polish spaces, the classification of compact metrizable spaces by Borel
+reducibility, and Baire category and automatic continuity for Polish groups. Permanent tags assigned
 in this area begin with J; items that already had a tag keep it.
 
 Its entries are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
 the [tree of ModernMath](https://modernmath.com/msc/54-XX/) shows the area
 with its sub-areas and subjects. *54Exx Topological spaces with richer
-structures* treats [Polish spaces](#sec-polish-spaces), with the Baire category
-theorem, and the
+structures* treats [Baire category](#sec-baire-category): $G_\delta$ sets,
+nowhere dense, meagre and comeagre sets, and Baire spaces, with the second Baire
+theorem; [Polish spaces](#sec-polish-spaces), with the Baire category
+theorem; and the
 [classification of compact metrizable spaces](#sec-compact-metrizable-classification),
 where homeomorphism is a complete orbit equivalence relation. *54Hxx Connections of general topology with other structures,
 applications* treats
 [Baire category and automatic continuity](#sec-automatic-continuity) for
 Polish groups, with the open mapping theorem for Polish groups.
 
-[](#sec-polish-spaces) sets up the spaces of descriptive set theory, in the
+[](#sec-baire-category) and [](#sec-polish-spaces) set up the spaces and the
+notions of size of descriptive set theory, in the
 area [Mathematical logic and foundations](#sec-about-mathematical-logic), and
 [](#sec-automatic-continuity) belongs with the Polish groups of the area
 [Topological groups, Lie groups](#sec-about-topological-groups). The area
