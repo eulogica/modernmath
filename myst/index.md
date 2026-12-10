@@ -22,7 +22,13 @@ thumbnail: ../images/modernmath/art/social-card.jpg
 ```{image} ../images/logicartificialis/monogram.jpg
 :alt: The LogicArtificialis monogram: navy LA initials with a gold turnstile, above the wordmark LogicArtificialis.
 :width: 150px
-:class: la-monogram
+:class: la-monogram la-monogram-light
+```
+
+```{image} ../images/logicartificialis/monogram-dark.png
+:alt: The LogicArtificialis monogram: light LA initials with a gold turnstile, above the wordmark LogicArtificialis.
+:width: 150px
+:class: la-monogram la-monogram-dark
 ```
 
 % search-of-modernmath

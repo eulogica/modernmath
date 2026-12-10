@@ -100,3 +100,9 @@ img.mm-hero-dark { display: none; }
 .dark .mm-explore .myst-card-title { color: #d6e2f5; }
 .dark .mm-explore .myst-card-header img { filter: brightness(.9); }
 @media (max-width: 639px) { .mm-explore .myst-card-header img { aspect-ratio: 2 / 1; } }
+
+/* The editor's monogram in dark mode: a transparent version in light grey and gold
+   (images/logicartificialis/monogram-dark.png) instead of the white JPEG. */
+img.la-monogram-dark { display: none; }
+.dark img.la-monogram-light { display: none; }
+.dark img.la-monogram-dark { display: block; }
