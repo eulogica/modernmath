@@ -76,7 +76,39 @@ SITE = layout.SITE
 FORMAL = formal.Formal()
 MARK = "% map-of-the-encyclopaedia"
 SEARCH_MARK = "% search-of-modernmath"
+EXPLORE_MARK = "% explore-modernmath"
 AREAS = "% areas-of-modernmath"
+
+# The cards on the front page that lead to the views of ModernMath, each with its
+# artwork (images/modernmath/art; see AGENTS.md): title, address, image, one line.
+EXPLORE = [
+    ("Search", f"{SITE}/search/", "explore-search.jpg",
+     "Statements by title, tag, number or the words of their text; entries, areas "
+     "and classes of MSC2020."),
+    ("Dependency graphs", f"{SITE}/depgraph/", "explore-dependency-graphs.jpg",
+     "For each area: its entries, one entry, or one statement with what it rests on "
+     "and what rests on it."),
+    ("Proof trees", f"{SITE}/proof-tree/", "explore-proof-trees.jpg",
+     "The dependency graph of the whole encyclopaedia, with the main results at the top."),
+    ("Atlas", f"{SITE}/atlas/", "explore-atlas.jpg",
+     "Every statement on one map: what is formalised at the centre, the rest farther "
+     "out the more of what it rests on remains to be formalised."),
+    ("LaTeX version and PDF", f"{SITE}/latex/", "explore-latex.jpg",
+     "A permanent tag for every definition, theorem and remark, and a PDF of the "
+     "whole work."),
+    ("Formalisation", f"{SITE}/latex/formalisation.html", "explore-formalisation.jpg",
+     "The statements linked to the declarations of Mathlib, the Lean library, that "
+     "formalise them."),
+]
+
+
+def explore_cards():
+    """The grid of cards for EXPLORE_MARK (mystmd only: the Sphinx check never sees it)."""
+    out = ["::::{grid} 1 2 2 2", ":class: mm-explore", ""]
+    for title, url, image, line in EXPLORE:
+        out += [f":::{{card}} {title}", f":link: {url}",
+                f"![](../images/modernmath/art/{image})", "^^^", line, ":::", ""]
+    return "\n".join(out + ["::::"])
 PLACE = "% place-in-the-tree"
 PROOFS_MARK = "% proofs-section"
 DONE = "% statement-links"
@@ -581,6 +613,9 @@ def main():
     if SEARCH_MARK in text:
         text = text.replace(SEARCH_MARK, ":::{anywidget} ./widgets/search-box.mjs\n{}\n:::", 1)
         print("Put the search box on the front page")
+    if EXPLORE_MARK in text:
+        text = text.replace(EXPLORE_MARK, explore_cards(), 1)
+        print("Put the cards of the views of ModernMath on the front page")
     index.write_text(text)
 
     # The root of the tree of ModernMath is the home page: list its children, the
