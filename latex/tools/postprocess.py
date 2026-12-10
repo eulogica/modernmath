@@ -127,6 +127,8 @@ header .site-mark img{display:block}
 div.centered.emblems,.emblems{display:flex;flex-direction:row;flex-wrap:wrap;justify-content:center;align-items:center}
 img.emblem{width:auto;height:auto;max-width:100%;max-height:200px;margin:.4em 1em;border-radius:4px}
 .titlepage .author img{display:block;margin:.8em auto 0}
+.titlepage img.mm-hero{display:block;width:100%;max-width:760px;height:auto;margin:.3em auto 1.4em;
+  border-radius:10px;box-shadow:0 1px 2px rgba(1,44,104,.08),0 10px 28px -14px rgba(1,44,104,.35)}
 .lean-badge{display:inline-block;padding:0 .45em;border-radius:3px;font-size:.92em;
   background:#e7f3e8;color:#1f5f24;border:1px solid #9cc9a0;white-space:nowrap}
 .lean-badge.partial,.lean-badge.statement{background:#f4f8ee;color:#40602a;border-style:dashed}
@@ -656,6 +658,21 @@ def main():
     # The icon of ModernMath in the header and the tab of every page (add_chrome).
     (SITE / "images" / "modernmath").mkdir(parents=True, exist_ok=True)
     shutil.copy(ROOT.parent / "images" / "modernmath" / "icon.svg", SITE / "images" / "modernmath" / "icon.svg")
+
+    # The artwork of ModernMath (../images/modernmath/art; see AGENTS.md): the banner at
+    # the top of the title page, as on the MyST front page, and the picture on the
+    # "Page not found" page, which latex/tools/legacy_pages.py writes.
+    art = ROOT.parent / "images" / "modernmath" / "art"
+    (SITE / "images" / "modernmath" / "art").mkdir(exist_ok=True)
+    for name in ("hero-light.jpg", "not-found.jpg"):
+        shutil.copy(art / name, SITE / "images" / "modernmath" / "art" / name)
+    front = pages.get("index.html")
+    titlepage = front.find("div", class_="titlepage") if front else None
+    if titlepage and not titlepage.find("img", class_="mm-hero"):
+        titlepage.insert(0, frag(
+            '<img class="mm-hero" src="images/modernmath/art/hero-light.jpg" width="1168" '
+            'height="540" alt="The emblem of ModernMath: a navy serif M entwined with a '
+            'green leafy stem, in a network of blue and green nodes."/>')[0])
 
     # The editor's monogram and emblems (../images/logicartificialis, taken from
     # https://logicartificialis.org): plasTeX shows a copy with the whole

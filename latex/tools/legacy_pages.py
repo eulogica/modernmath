@@ -89,8 +89,12 @@ NOT_FOUND = """<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Page not found: ModernMath</title><link rel="icon" type="image/svg+xml" href="/latex/images/modernmath/icon.svg">
 <style>body{font:17px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;color:#18212b;max-width:40em;margin:4em auto;padding:0 1.2em}
-a{color:#1f55c8}h1{font-size:1.6em;margin-bottom:.4em}li{margin:.3em 0}code{font-size:.95em}</style></head>
-<body><h1>Page not found</h1>
+a{color:#1f55c8}h1{font-size:1.6em;margin-bottom:.4em}li{margin:.3em 0}code{font-size:.95em}
+img.art{display:block;width:100%;height:auto;border-radius:10px;margin:0 0 1.6em;
+box-shadow:0 1px 2px rgba(1,44,104,.08),0 10px 28px -14px rgba(1,44,104,.35)}</style></head>
+<body><img class="art" src="/latex/images/modernmath/art/not-found.jpg" width="900" height="600"
+alt="An open book from which a navy M rises with a leafy tree, among geometric sketches, a compass and a pen.">
+<h1>Page not found</h1>
 <p>There is no page of <a href="/">ModernMath</a> at <code id="address"></code>.</p>
 <p>The pages of the former wikis (topologicaldynamics.org, borelcomplexity.org,
 polishgroups.org, orderedalgebra.org and cstaralgebras.org) are now in the areas of

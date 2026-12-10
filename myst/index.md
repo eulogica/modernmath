@@ -1,9 +1,20 @@
 ---
 description: A living encyclopaedia of modern mathematics, with linked definitions, theorems, proofs and a subject index based on the Mathematics Subject Classification.
+thumbnail: ../images/modernmath/art/social-card.jpg
 ---
 
 (sec-modernmath)=
 # ModernMath
+
+```{image} ../images/modernmath/art/hero-light.jpg
+:alt: The emblem of ModernMath: a navy serif M entwined with a green leafy stem, in a network of blue and green nodes.
+:class: mm-hero mm-hero-light
+```
+
+```{image} ../images/modernmath/art/hero-dark.jpg
+:alt: The emblem of ModernMath: a navy serif M around a green leafy tree, on a dark blue ground.
+:class: mm-hero mm-hero-dark
+```
 
 *A living, hypertextual encyclopaedia of modern mathematics. Editor:
 [LogicArtificialis](https://logicartificialis.org).*
@@ -26,6 +37,8 @@ definitions it rests on. ModernMath is meant to grow: entries are added and
 revised over time, and entries in further areas are in preparation.
 
 The [Zenodo paper catalogue](https://modern-math.logicorgi.chatgpt.site/catalog) lists ModernMath papers and links to the latest available versions, source files, and supplementary material.
+
+% explore-modernmath
 
 ## How to read ModernMath
 

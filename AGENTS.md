@@ -402,6 +402,23 @@ way upstream").
   `postprocess.py`); `favicon.ico`, drawn from `icon.svg` (16 to 256 pixels), is the
   favicon of the MyST site, which mystmd serves as `/favicon.ico`, and so of the
   pages that use that address.
+* The artwork of ModernMath is not a figure either: it is in `images/modernmath/art/`,
+  raster pictures in the colours of the logo, cropped and compressed from images that
+  the editor chose (and cleaned of generator watermarks), with no number, label or tag.
+  `hero-light.jpg` is the banner under the title of the MyST front page and
+  `hero-dark.jpg` its dark-mode version (two `{image}` blocks with the classes
+  `mm-hero mm-hero-light` and `mm-hero mm-hero-dark`, switched in
+  `myst/encyclopaedia.css`); `postprocess.py` puts `hero-light.jpg` at the top of the
+  LaTeX site's title page, and both head the README. The `explore-*.jpg` pictures head
+  the cards on the MyST front page that lead to the search, the dependency graphs, the
+  proof trees, the atlas, the LaTeX version and the formalisation:
+  `myst/tools/site_map.py` (`EXPLORE`) writes them at the comment
+  `% explore-modernmath` at build time, since the Sphinx check knows no cards.
+  `not-found.jpg` heads the "Page not found" page (`legacy_pages.py`), and
+  `social-card.jpg` (1200 by 630 pixels, the logo's emblem with the name and subtitle
+  of ModernMath) is the `thumbnail` of the MyST front page, which mystmd gives as the
+  picture of links to it (`og:image`). The artwork illustrates nothing in the text, so
+  it never goes into an entry.
 * The editor's mark, monogram, seal and emblem are not figures either: they are
   images in `images/logicartificialis/`, taken from <https://logicartificialis.org>
   and resized, with no number, label or tag. The monogram is under the editor's
