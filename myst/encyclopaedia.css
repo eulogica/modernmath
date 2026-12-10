@@ -106,3 +106,10 @@ img.mm-hero-dark { display: none; }
 img.la-monogram-dark { display: none; }
 .dark img.la-monogram-light { display: none; }
 .dark img.la-monogram-dark { display: block; }
+
+/* The banner of each area under the title of its introduction, written by
+   tools/site_map.py from images/modernmath/art/areas (tools/art/area_art.py). */
+img.mm-area-banner { display: block; width: 100%; height: auto; margin: 0 0 1.6rem !important; }
+img.mm-area-banner-dark { display: none; }
+.dark img.mm-area-banner-light { display: none; }
+.dark img.mm-area-banner-dark { display: block; }

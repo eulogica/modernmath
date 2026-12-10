@@ -7,8 +7,11 @@ MyST build (before the LaTeX version and the other parts are added to it), this 
 gives every MyST page:
 
 * og:image (and image) as a full address: the page's own picture where mystmd chose
-  one, otherwise the social card of the front page (images/modernmath/art/social-card.jpg,
-  its `thumbnail`), with its size and description;
+  one; otherwise, on the pages of an area, the area's card
+  (images/modernmath/art/areas/<area>-card.jpg, drawn by tools/art/area_art.py and
+  copied to the same place in the site), and elsewhere the social card of the front
+  page (images/modernmath/art/social-card.jpg, its `thumbnail`); with its size and
+  description;
 * twitter:card (summary_large_image), og:type, og:site_name, og:url, og:description
   (the page's `description` if it has one, otherwise the subtitle of ModernMath), and
   <meta name="description"> where the page has a description;
@@ -35,6 +38,10 @@ import yaml
 
 MYST = Path(__file__).resolve().parents[1]
 REPO = MYST.parent
+sys.path.insert(0, str(REPO / "latex" / "tools"))
+import layout  # noqa: E402  (latex/tools/layout.py)
+
+AREAS = {folder[3:]: (folder[:2], title) for folder, title, _ in layout.PARTS}
 ORIGIN = "https://modernmath.com"
 SUBTITLE = "A living, hypertextual encyclopaedia of modern mathematics."
 CARD_ALT = ("The emblem of ModernMath, a navy serif M entwined with a green leafy stem, "
@@ -96,6 +103,14 @@ def main():
     shutil.copy(REPO / "images" / "modernmath" / "apple-touch-icon.png",
                 site / "apple-touch-icon.png")
     described = descriptions()
+    area_cards = {}
+    for slug in AREAS:
+        source = REPO / "images" / "modernmath" / "art" / "areas" / f"{slug}-card.jpg"
+        if source.is_file():
+            target = site / "images" / "modernmath" / "art" / "areas"
+            target.mkdir(parents=True, exist_ok=True)
+            shutil.copy(source, target / source.name)
+            area_cards[slug] = f"{ORIGIN}/images/modernmath/art/areas/{source.name}"
     done = 0
     for page in sorted(site.rglob("*.html")):
         text = page.read_text(encoding="utf-8")
@@ -114,15 +129,25 @@ def main():
                       lambda m: f'{m.group(1)}{ORIGIN}{m.group(2)}"', head)
         image = re.search(r'<meta property="og:image" content="([^"]+)"', head)
         tags = [MARK]
+        area = relative.parts[0] if len(relative.parts) > 1 else None
+        own = area_cards.get(area, card)
         if not image:
-            tags += [meta("property", "og:image", card), meta("name", "image", card)]
-            image_url = card
+            tags += [meta("property", "og:image", own), meta("name", "image", own)]
+            image_url = own
+        elif image.group(1) == card and own != card:
+            head = head.replace(f'content="{card}"', f'content="{own}"')
+            image_url = own
         else:
             image_url = image.group(1)
-        if image_url == card:
+        if image_url == own:
+            alt = CARD_ALT
+            if own != card:
+                code, title = AREAS[area]
+                alt = (f"{title}, the area {code}-XX of MSC2020 in ModernMath, beside the "
+                       "emblem of ModernMath.")
             tags += [meta("property", "og:image:width", "1200"),
                      meta("property", "og:image:height", "630"),
-                     meta("property", "og:image:alt", CARD_ALT)]
+                     meta("property", "og:image:alt", alt)]
         description = described.get(relative)
         if description:
             tags.append(meta("name", "description", description))
@@ -137,7 +162,7 @@ def main():
         page.write_text(head + "".join(tags) + rest, encoding="utf-8")
         done += 1
     print(f"Completed the head of {done} MyST pages "
-          f"({len(described)} with a description of their own)")
+          f"({len(described)} with a description of their own, {len(area_cards)} area cards)")
 
 
 if __name__ == "__main__":
