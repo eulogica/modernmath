@@ -417,8 +417,19 @@ way upstream").
   `not-found.jpg` heads the "Page not found" page (`legacy_pages.py`), and
   `social-card.jpg` (1200 by 630 pixels, the logo's emblem with the name and subtitle
   of ModernMath) is the `thumbnail` of the MyST front page, which mystmd gives as the
-  picture of links to it (`og:image`). The artwork illustrates nothing in the text, so
-  it never goes into an entry.
+  picture of links to it (`og:image`) and to every page without a picture of its own.
+  The artwork illustrates nothing in the text, so it never goes into an entry.
+* mystmd writes the `og:image` of a page only as a path within the site and no other
+  tags for link previews, and it opens every full address in a new tab, including
+  the top menu and the links to the search, the graphs, the atlas and the LaTeX
+  version, which are not MyST pages. Right after the MyST build, `myst/tools/head_tags.py`
+  completes the head of every MyST page: `og:image` as a full address,
+  `twitter:card`, `og:url`, `og:description` (the page's `description`, otherwise the
+  subtitle of ModernMath), `<link rel="canonical">`, the home-screen icon
+  `/apple-touch-icon.png` (from `images/modernmath/apple-touch-icon.png`), and a small
+  script that opens links to modernmath.com in the same tab (links to other sites,
+  downloads and clicks with a modifier key keep their behaviour). A page's own
+  `description` in its front matter is used wherever it is given.
 * The editor's mark, monogram, seal and emblem are not figures either: they are
   images in `images/logicartificialis/`, taken from <https://logicartificialis.org>
   and resized, with no number, label or tag. The monogram is under the editor's
