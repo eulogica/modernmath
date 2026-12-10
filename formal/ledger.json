@@ -323,6 +323,98 @@
   }
  },
  {
+  "decl": "BaireMeasurableSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/BaireMeasurable.lean",
+  "kind": "def",
+  "line": 88,
+  "labels": [
+   "def:baire-property"
+  ],
+  "sha256": "1d1621bca793a4febeb6464ecac4de7e718505c644565078264455282e9cc11f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BaireMeasurableSet.compl",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/BaireMeasurable.lean",
+  "kind": "theorem",
+  "line": 107,
+  "labels": [
+   "prop:baire-property"
+  ],
+  "sha256": "b941d4c3dc7c3abad4b67fa9be628801058003a5e95cb22d5c51158542af1419",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BaireMeasurableSet.iUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/BaireMeasurable.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "prop:baire-property"
+  ],
+  "sha256": "177d9609cef818e09d7cf5fa334b56cef208f12593b58b0e69faf64c37624311",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BaireMeasurableSet.iff_residualEq_isOpen",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/BaireMeasurable.lean",
+  "kind": "theorem",
+  "line": 179,
+  "labels": [
+   "def:baire-property",
+   "prop:baire-property"
+  ],
+  "sha256": "8bb695aa4785640542971028c16a07c2df173401171b87a5ac22de8ffd9d6561",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BaireMeasurableSet.preimage",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/BaireMeasurable.lean",
+  "kind": "theorem",
+  "line": 201,
+  "labels": [
+   "prop:baire-property"
+  ],
+  "sha256": "80e7232a190258fdcb26065365628541e9c51abf2c05ef56ee3697960b5013a8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BaireMeasurableSet.residualEq_isOpen",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/BaireMeasurable.lean",
+  "kind": "theorem",
+  "line": 171,
+  "labels": [
+   "prop:baire-property"
+  ],
+  "sha256": "6b3e69780d8a777745c82297b6deb5650d26c411bd24d7c8eea252d83a1f6283",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BaireSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Defs/Basic.lean",
+  "kind": "class",
+  "line": 245,
+  "labels": [
+   "def:baire-space"
+  ],
+  "sha256": "5662aca16d2b6b74eec0bc450c8d8ec0d9a91f139f7b3aee90d01a6ff97412cd",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "BaireSpace.of_completelyPseudoMetrizable",
   "source": "mathlib",
   "file": "Mathlib/Topology/Baire/CompleteMetrizable.lean",
@@ -332,6 +424,19 @@
    "thm:baire-category"
   ],
   "sha256": "f3716a508499008ec497fccf5f5b8d00b73c63e1f25ef95f69c6307751a3b5f3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BaireSpace.of_t2Space_locallyCompactSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/LocallyCompactRegular.lean",
+  "kind": "instance",
+  "line": 27,
+  "labels": [
+   "thm:baire-locally-compact"
+  ],
+  "sha256": "054e1910d92aca29f08644c64ef30ecb1aa86662a0e22d97311b41c8af4361f1",
   "group": 2,
   "review": "Mathlib"
  },
@@ -583,6 +688,539 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Dense.inter_of_Gδ",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 227,
+  "labels": [
+   "prop:baire-countable"
+  ],
+  "sha256": "953d85106c9e47bbbb7e0371ecb5e73bb8c2a92fb4c8042ef332f465273b6c6a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsClosed.isGδ",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/GDelta.lean",
+  "kind": "theorem",
+  "line": 107,
+  "labels": [
+   "prop:closed-gdelta"
+  ],
+  "sha256": "a221167a449cb22e827fd3e488826fd28852bb888408042c4fca7a3152c86672",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsClosed.isNowhereDense_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 241,
+  "labels": [
+   "prop:nowhere-dense"
+  ],
+  "sha256": "f0bb5d0bf1f812ad3796ffc9d2ddfee0217c5bfbd73d9ea6062aa4a3dae00181",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGδ",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "def",
+  "line": 65,
+  "labels": [
+   "def:gdelta"
+  ],
+  "sha256": "2dc75d11c2651dedc92c9cf5e01077673ac59d8b3528cd08c5380ee57e0e1549",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGδ.baireSpace_of_dense",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 86,
+  "labels": [
+   "prop:baire-subspaces"
+  ],
+  "sha256": "829a14f4c1c26a763e3f5873c925d3af65750ffc855cb2398a8333a6130fa997",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGδ.baireSpace_of_t2Space_locallyCompactSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/LocallyCompactRegular.lean",
+  "kind": "theorem",
+  "line": 66,
+  "labels": [
+   "thm:baire-locally-compact"
+  ],
+  "sha256": "da5b1c34a3ee3dfc63737e2e5a8588b03bbc8e4d6c4a6f1f5781f1473eb7e782",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGδ.biInter",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "theorem",
+  "line": 113,
+  "labels": [
+   "prop:gdelta-operations"
+  ],
+  "sha256": "97eee10e03cbfebe3bf3368624da77922c3a763c9ff51b1792230bb3ac48f579",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGδ.biUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "theorem",
+  "line": 147,
+  "labels": [
+   "prop:gdelta-operations"
+  ],
+  "sha256": "b3b3c0f43d5916e4ee3619ed2c7321fa2b13aedc91ef6a77febdfd1c7b94251e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGδ.compl_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/GDelta.lean",
+  "kind": "theorem",
+  "line": 34,
+  "labels": [
+   "prop:gdelta-t1"
+  ],
+  "sha256": "27940f154425a2956c9961d08069876dd7bdaa5482c6acda596f3a874e897d8e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGδ.dense_biUnion_interior_of_closed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 251,
+  "labels": [
+   "thm:baire-closed-cover"
+  ],
+  "sha256": "cf517d7b9c5a8af0f3e063d881f8d6c962a77ffae83b1626cd0269c334319d98",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGδ.dense_iUnion_interior_of_closed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 234,
+  "labels": [
+   "thm:baire-closed-cover"
+  ],
+  "sha256": "e0b4290e11446ae0deb359666c9874dbe86d24ed4d8947746825ec3d8f60eaae",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGδ.dense_sUnion_interior_of_closed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 260,
+  "labels": [
+   "thm:baire-closed-cover"
+  ],
+  "sha256": "999f49e403e3e8357facc8e8ebded4054b6a5da7e7dc8bab1358f27b51d7f678",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGδ.iInter",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "prop:gdelta-operations"
+  ],
+  "sha256": "f87162931793fbae072435063cba65c46c0b3a25091669a7b991944f8f141f04",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGδ.iUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "theorem",
+  "line": 153,
+  "labels": [
+   "prop:gdelta-operations"
+  ],
+  "sha256": "b9e66c7e6a3e907ae896751f61adcb65a20491df1ee015901bfb4138896d5705",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGδ.inter",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "theorem",
+  "line": 125,
+  "labels": [
+   "prop:gdelta-operations"
+  ],
+  "sha256": "1c8d92696b1f56c290942acf50c5e5afb3f7157caca906ce9993a5247e05fb15",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGδ.preimage",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "theorem",
+  "line": 157,
+  "labels": [
+   "prop:gdelta-operations"
+  ],
+  "sha256": "d8e73008f09d667c4525c4abf57ed7a207a5d6de9fa83f8c1d10386afd8f78f0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGδ.sInter",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "theorem",
+  "line": 121,
+  "labels": [
+   "prop:gdelta-operations"
+  ],
+  "sha256": "723e7b9ae1b8402e34c33a7bbb8cb658cf2cdfe1c3c10e91776324a3b09cee93",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGδ.sUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "theorem",
+  "line": 139,
+  "labels": [
+   "prop:gdelta-operations"
+  ],
+  "sha256": "656237472cfd51813488019fda1643e5a1c78302780b972a8554ba68ecbf3099",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGδ.setOfPred_continuousAt",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/MetrizableSpace.lean",
+  "kind": "theorem",
+  "line": 54,
+  "labels": [
+   "prop:continuity-gdelta"
+  ],
+  "sha256": "8fe6e6e40aa6670faf5be5f79cb6bdae34849ad8e7898312f53b66ceeacdf8ec",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGδ.singleton",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/GDelta.lean",
+  "kind": "theorem",
+  "line": 50,
+  "labels": [
+   "prop:gdelta-t1"
+  ],
+  "sha256": "be67b41353cec3b68c6179721fd16fb9993e6cb7c0713a99eabae7cd9195bdee",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGδ.union",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "theorem",
+  "line": 130,
+  "labels": [
+   "prop:gdelta-operations"
+  ],
+  "sha256": "ed042d3371f142967460ccf8515e16bdb502da0900482e1c700ba5a58c6cf299",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsMeagre",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "def",
+  "line": 293,
+  "labels": [
+   "def:baire-property"
+  ],
+  "sha256": "ba3a58e267a1d8866b0b6cda6d9d1989489efe93efa9c94ff8e88fa6342e9c87",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsMeagre.baireMeasurableSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/BaireMeasurable.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "prop:baire-property"
+  ],
+  "sha256": "68989da934f9e24a3b3789d310263795264caef031e3a28cf98bf1840e871d3b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsMeagre.empty",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 296,
+  "labels": [
+   "prop:meagre"
+  ],
+  "sha256": "c28478be86722950103b9dc67a43a3301a27b939f42abec4e5067c2fe02e09e7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsMeagre.image_val",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 381,
+  "labels": [
+   "prop:meagre"
+  ],
+  "sha256": "9ef74a1fc6b80796c4deeb5a40f11ffb4466f5dd0a856f9b7173b5b1d8ae49da",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsMeagre.mono",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 302,
+  "labels": [
+   "prop:meagre"
+  ],
+  "sha256": "3af0fdb9508648e389ba399785e2a7fe273d65c6ef8ce844fd2ab34ac293c64b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsMeagre.preimage_of_isOpenMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/BaireMeasurable.lean",
+  "kind": "theorem",
+  "line": 196,
+  "labels": [
+   "prop:meagre"
+  ],
+  "sha256": "83f643e2940994a3150ab9849fd147e1d73511c546c829d7eae0ebac0e380811",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsMeagre.union",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 310,
+  "labels": [
+   "prop:meagre"
+  ],
+  "sha256": "3c33a1167734bbfd3faf44b4961aad270c7f3fde6e1d4d812a74d4d5f4391360",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsNowhereDense",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "def",
+  "line": 204,
+  "labels": [
+   "def:nowhere-dense"
+  ],
+  "sha256": "a9d46fd8f4e8f17ed1ca5212452af9a237f8b126cc74463c97452563df314d78",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsNowhereDense.biUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 225,
+  "labels": [
+   "prop:nowhere-dense"
+  ],
+  "sha256": "5b2349574d37a4f8a20afcf8a33db1e38d36d5a33b8f3a9724f89394f860736e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsNowhereDense.closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 246,
+  "labels": [
+   "prop:nowhere-dense"
+  ],
+  "sha256": "1c55677c6b037fefe344cc0c38d6c09848b007160e725443dbff25c041afc03b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsNowhereDense.iUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 235,
+  "labels": [
+   "prop:nowhere-dense"
+  ],
+  "sha256": "84697c6ef6c5f3368ee6598f16ab69e73217f3165bdc9330ab3a408d093662e0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsNowhereDense.image_val",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 287,
+  "labels": [
+   "prop:nowhere-dense"
+  ],
+  "sha256": "52c538a86a3bf2800df8d6d34a15a9723b26f013cb4e4c3e2c43b0d7f74a062c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsNowhereDense.isMeagre",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 356,
+  "labels": [
+   "prop:meagre"
+  ],
+  "sha256": "e5ee4103dde3d3327530b64f481d0789d1aa277abf39b4fac77a2b09649a271b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsNowhereDense.mono",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 213,
+  "labels": [
+   "prop:nowhere-dense"
+  ],
+  "sha256": "7a3624fcd2d026eb3a33e4cf8edab424330da91f57557b0bdda628ecf81bbbfb",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsNowhereDense.subset_of_closed_isNowhereDense",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 251,
+  "labels": [
+   "prop:nowhere-dense"
+  ],
+  "sha256": "5d8207cee88710d0a269bcd1c842e30f2f51ca41e0a9f2b340f5ad391824ac1e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsNowhereDense.union",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 217,
+  "labels": [
+   "prop:nowhere-dense"
+  ],
+  "sha256": "66f295506aa53ffb4271de8bc477563800047df300fb5954a837b2d8c7b76c40",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsOpen.baireMeasurableSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/BaireMeasurable.lean",
+  "kind": "theorem",
+  "line": 103,
+  "labels": [
+   "prop:baire-property"
+  ],
+  "sha256": "bcdb24bff2bab2663eb751f5e4b0b85588006cbbfacdeca94fb575a10554fdd1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsOpen.baireSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 127,
+  "labels": [
+   "prop:baire-subspaces"
+  ],
+  "sha256": "7e1876dd5dcec9c5442872db1506cdc217eb22bf7374db1a5e5a9eff78528b0a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsOpen.isGδ",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "theorem",
+  "line": 69,
+  "labels": [
+   "prop:gdelta-operations"
+  ],
+  "sha256": "0d95e329313fa0091cd440c28e5cd303b7872eed56b02b413a38c654857ee35d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsOpenQuotientMap.baireSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 131,
+  "labels": [
+   "prop:baire-subspaces"
+  ],
+  "sha256": "a5dcde159f17a28d0234def6e2144b248c5bc2698111063821f842318eae13b3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsSemisimpleRing",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/SimpleModule/Basic.lean",
@@ -635,6 +1273,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasurableSet.baireMeasurableSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/BaireMeasurable.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "prop:baire-property"
+  ],
+  "sha256": "f14e7ead6196d3eb8c732e6602fa92cc8093ee30132443bfeab583debcc0ac20",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasurableSet.residualEq_isOpen",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/BaireMeasurable.lean",
+  "kind": "theorem",
+  "line": 158,
+  "labels": [
+   "prop:baire-property"
+  ],
+  "sha256": "1532ee648f3af708383f844dc30b053be26bd90cf96c81508f5390272bde07d4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MonoidAlgebra.Submodule.exists_isCompl",
   "source": "mathlib",
   "file": "Mathlib/RepresentationTheory/Maschke.lean",
@@ -661,6 +1325,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "PerfectlyNormalSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/GDelta.lean",
+  "kind": "class",
+  "line": 65,
+  "labels": [
+   "prop:closed-gdelta"
+  ],
+  "sha256": "f70579858ca2619bd12476f2fcb2b7d4f93f3401ac1f9dca4e1281edd876b4db",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Set.Countable.isGδ_compl",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/GDelta.lean",
+  "kind": "theorem",
+  "line": 37,
+  "labels": [
+   "prop:gdelta-t1"
+  ],
+  "sha256": "3b4a48213ca1d4c2a2977ff4ffffb0761c6e6eb753a4fd75b72bd223a1b5530f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Set.Finite.dense_sInter",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 61,
+  "labels": [
+   "lem:finite-dense-open"
+  ],
+  "sha256": "b507ea134b3a405a17f5f0d12fa1dc0ed659b8220fec86722c87267bc5fc92ce",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Set.Finite.isGδ",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/GDelta.lean",
+  "kind": "theorem",
+  "line": 56,
+  "labels": [
+   "prop:gdelta-t1"
+  ],
+  "sha256": "7f143ad37a3784916dfd49d6fe940c9f3a0a29888babcefc9fd7a15d2fa9207c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Set.Finite.isGδ_compl",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/GDelta.lean",
+  "kind": "theorem",
+  "line": 41,
+  "labels": [
+   "prop:gdelta-t1"
+  ],
+  "sha256": "8d3bbd83cd6fe73eaa653907340029287b46b4b90aa6de634bdcde22733d4cc2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Submodule.eq_bot_of_le_smul_of_le_jacobson",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Nakayama.lean",
@@ -674,6 +1403,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Topology.IsInducing.isMeagre_image",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 367,
+  "labels": [
+   "prop:meagre"
+  ],
+  "sha256": "7747989fbeab88ac8cb67f9cc61151a75c30f1e5b5d8bb569f54d3d3e33c20f7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsInducing.isNowhereDense_image",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 280,
+  "labels": [
+   "prop:nowhere-dense"
+  ],
+  "sha256": "5de35b718efcc4d92d1024873cb163f31834194adfc9f0f9ce00b2c7fca32dec",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsOpenEmbedding.baireSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "prop:baire-subspaces"
+  ],
+  "sha256": "f67587208431158695413dd6d5401d8dc30967ebcb27eabf4879da6d26cc4ea0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "WeakDual.isCompact_closedBall",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Module/WeakDual.lean",
@@ -683,6 +1451,32 @@
    "thm:banach-alaoglu"
   ],
   "sha256": "6334cc293dc2fd9341408924b7eb3222f7fbcba222d6f234491cf6374589975c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "baireSpace_iff_interior_iUnion_eq_empty",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 49,
+  "labels": [
+   "prop:baire-space-equivalences"
+  ],
+  "sha256": "aa18c17d77fc16049206bf3903fc1267c7da5be3b4c50311fa8b576ca3af614a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "baire_of_finite",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "lem:finite-dense-open"
+  ],
+  "sha256": "22c361605afbb1901481cd96455904485b9c4475d4a96a0f6800385b50a141ea",
   "group": 2,
   "review": "Mathlib"
  },
@@ -713,15 +1507,211 @@
   "review": "Mathlib"
  },
  {
+  "decl": "closure_residualEq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/BaireMeasurable.lean",
+  "kind": "theorem",
+  "line": 77,
+  "labels": [
+   "lem:locally-closed-boundary"
+  ],
+  "sha256": "ad86c1c45e4b9a6777fabe431a05ebdde907f2ad6ff0c770966adb97e620b737",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "coborder_mem_residual",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/BaireMeasurable.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "lem:locally-closed-boundary"
+  ],
+  "sha256": "87c84f05ffe0b60a7118754ac04336e9699f417674cca25c09bbc8a354ad7a7c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "countableInterFilter_residual",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "instance",
+  "line": 176,
+  "labels": [
+   "prop:comeagre"
+  ],
+  "sha256": "f538dd6c369b2b4de6a515249a6e0394d00415ccaa04089dcaf6f395953a6608",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "dense_biInter_of_Gδ",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 220,
+  "labels": [
+   "prop:baire-countable"
+  ],
+  "sha256": "26c9dd827cfd4d28745606ba99f4f98a8076274dbd1a6ec5fd6fac304973886d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "dense_biInter_of_isOpen",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 155,
+  "labels": [
+   "prop:baire-countable"
+  ],
+  "sha256": "463cd7afbdcb185dc6f0ffa165d47daa0f81af5beaac7457a694b6fc8ee4f2cb",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "dense_biUnion_interior_of_closed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 267,
+  "labels": [
+   "thm:baire-closed-cover"
+  ],
+  "sha256": "6a04f8ee48bf8bdf5f51ffaece9ef65a590860a492d9180b731c41d7542e4dd1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "dense_coborder",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyClosed.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "lem:locally-closed-boundary"
+  ],
+  "sha256": "6a5b686c711d7132c63329ecd6cd99760ee3d7cc3324bedfb5f2d829babe5fc4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "dense_iInter_of_Gδ",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 214,
+  "labels": [
+   "prop:baire-countable"
+  ],
+  "sha256": "bc73e8e33cb3bc28021de2c1b2951c866a675a9946a9c0adbd208a1e2de1bd7b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "dense_iInter_of_isOpen",
   "source": "mathlib",
   "file": "Mathlib/Topology/Baire/Lemmas.lean",
   "kind": "theorem",
   "line": 167,
   "labels": [
+   "prop:baire-countable",
    "thm:baire-category"
   ],
   "sha256": "48740e9047d406eee00079f5dc5b4c58bca3e3623c7768df150ce85e90dd2d0b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "dense_iInter_of_isOpen_nat",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 77,
+  "labels": [
+   "prop:baire-countable"
+  ],
+  "sha256": "91b3705fbe28ca89f8d52876e9678d600611b7874574a0f4a93715494327dd98",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "dense_iUnion_interior_of_closed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 279,
+  "labels": [
+   "thm:baire-closed-cover"
+  ],
+  "sha256": "c12e14af3a8a8f13d3343a513d8e0c8678c732da69435e8239bfec7fe04550b0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "dense_of_mem_residual",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 192,
+  "labels": [
+   "prop:baire-space-equivalences"
+  ],
+  "sha256": "32eb53e1990e17e5d13e7de742b0d15b866778538e2a225421cd42263b030138",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "dense_sInter_of_Gδ",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 207,
+  "labels": [
+   "prop:baire-countable"
+  ],
+  "sha256": "e0b6f0269c33e0ceb0b295b25a01b105c152180f295b7da1bdf3dde206efe339",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "dense_sInter_of_isOpen",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "prop:baire-countable"
+  ],
+  "sha256": "79718060dc769354ddf986ec80a204d40e3dbfc889d54b692dfa8c30ceb8afe5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "dense_sUnion_interior_of_closed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 273,
+  "labels": [
+   "thm:baire-closed-cover"
+  ],
+  "sha256": "83c8c781470d788cc3137fef90f9c6de4f485081b91e6172eb36febfe8294b54",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "eventually_residual",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 187,
+  "labels": [
+   "prop:baire-comeagre"
+  ],
+  "sha256": "ffb75593d5d833b07b59117bf8ef349307a87dd5c753206aa8888ffd7b75bc7b",
   "group": 2,
   "review": "Mathlib"
  },
@@ -765,6 +1755,176 @@
   "review": "Mathlib"
  },
  {
+  "decl": "interior_biUnion_of_isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 160,
+  "labels": [
+   "prop:baire-countable"
+  ],
+  "sha256": "c47a535a85ed3a7652030c874262d49da8d5c6d2a384fdede82409aff75e0676",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "interior_iUnion_eq_empty_of_isClosed_nat",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 81,
+  "labels": [
+   "prop:baire-countable"
+  ],
+  "sha256": "351689f1472f024c424bab469c7460c30ea10c396c3fcc750578ea68c9afaca8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "interior_iUnion_of_isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 171,
+  "labels": [
+   "prop:baire-countable"
+  ],
+  "sha256": "a0682c087e1814a009da938c531bf83acdf40aaa9e0e499b3b188979ebdffc29",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "interior_sUnion_eq_empty_of_isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 147,
+  "labels": [
+   "prop:baire-countable"
+  ],
+  "sha256": "ed940662c0e74dcb718f0cc97e0c2b5d716c53ea0e516467523635c9f8d848fb",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isClosed_isNowhereDense_iff_compl",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 256,
+  "labels": [
+   "prop:nowhere-dense"
+  ],
+  "sha256": "589c5649f2d555bcb1d921122d5f6f2d911efc8a3923b75a3a930dda48dac92e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isGδ_iff_eq_iInter_nat",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 92,
+  "labels": [
+   "def:gdelta"
+  ],
+  "sha256": "7ba16b07bb64c9d68e060606b8a14db328a452944051948d731559b66feefd0d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isLocallyClosed_iff_isOpen_coborder",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyClosed.lean",
+  "kind": "lemma",
+  "line": 374,
+  "labels": [
+   "lem:locally-closed-boundary"
+  ],
+  "sha256": "fb4504eadb00e56e5949d06ee06272a7f1c0fd5694d1f54fe5bc6cf5080ff08b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isMeagre_biUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 320,
+  "labels": [
+   "prop:meagre"
+  ],
+  "sha256": "37942bd48856cb5d0eb72b5f86a08fa6fb224f3eea067e0239fbf43230c6f8ec",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isMeagre_iUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 315,
+  "labels": [
+   "prop:meagre"
+  ],
+  "sha256": "e166767bfd26270b5fa967e5641adf29c41c00291a6dfdbd592170851567a233",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isMeagre_iff_countable_union_isNowhereDense",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 329,
+  "labels": [
+   "def:baire-property",
+   "prop:comeagre"
+  ],
+  "sha256": "15275b76686b86e5d1ae76f2cc793b0720196c272332b7cb9697a04884d045be",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isMeagre_iff_eq_countable_union_isNowhereDense",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "theorem",
+  "line": 343,
+  "labels": [
+   "prop:meagre"
+  ],
+  "sha256": "5ce3dbd1a722ed96fb4bc5a0a4abbb651a0d743d69fa05b8be49243407de1967",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isNowhereDense_empty",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 208,
+  "labels": [
+   "prop:nowhere-dense"
+  ],
+  "sha256": "560aa3f5740bd27bf603c6ebe55137adc19ffce0245588d83d49df72267b1d36",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isNowhereDense_iff_disjoint",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 267,
+  "labels": [
+   "prop:nowhere-dense"
+  ],
+  "sha256": "4081cf6913239314b1fd6abf129d39432300eeaaa92b706771bdb68c41b233df",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "jacobson_density",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/SimpleModule/Basic.lean",
@@ -787,6 +1947,136 @@
    "thm:wedderburn-little"
   ],
   "sha256": "3df62372c05c896d6f5e507536c38bf829fe1e44eade899bdd0e7000e6a6e290",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "mem_residual",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 177,
+  "labels": [
+   "prop:baire-comeagre"
+  ],
+  "sha256": "2c2f7b54daa35721693aeb9f1ded6dd76921d22a7f6ffaaf1d31045da5809bdf",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "mem_residual_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "theorem",
+  "line": 191,
+  "labels": [
+   "prop:comeagre"
+  ],
+  "sha256": "142876245e98a77ccae3146b1a5f6986f654f0228f407bfee1f14f2a544de515",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "nonempty_interior_of_iUnion_of_closed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 287,
+  "labels": [
+   "thm:baire-closed-cover"
+  ],
+  "sha256": "44317f6ff88265757995807aa4f97d69b8a480a941cd370f18647b3f4720ef65",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "nonempty_of_not_isMeagre",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 351,
+  "labels": [
+   "prop:meagre"
+  ],
+  "sha256": "2bb2057fb4b2979346aff669b31ae26ead0ffe8c6f13851e0baba39f0abf34a2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "not_isMeagre_of_isGδ_of_dense",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 292,
+  "labels": [
+   "prop:baire-comeagre"
+  ],
+  "sha256": "8428c8f1c680ac674ba34dfbd50ce82001f5dd3d4b0c9c20973ad5dcaaf78598",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "not_isMeagre_of_isOpen",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 200,
+  "labels": [
+   "prop:baire-space-equivalences"
+  ],
+  "sha256": "40d6ace1223b9f22007d20f40ca38176def1e5756531cd50358d3bff1644c1fa",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "not_isMeagre_of_mem_residual",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 300,
+  "labels": [
+   "prop:baire-comeagre"
+  ],
+  "sha256": "66eb6979e4f28cdf08bb6f5a83fc50a5c625dd28dc849e03e886ab91ba8aae63",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "residual",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "def",
+  "line": 173,
+  "labels": [
+   "def:baire-property"
+  ],
+  "sha256": "7b3ba2b0d335a7513125319a112e79e5825ffd0569216ccc9e2db3fc14c339d9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "residual_of_dense_Gδ",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "theorem",
+  "line": 184,
+  "labels": [
+   "prop:comeagre"
+  ],
+  "sha256": "81c82040da7fab0b6014e6027cd785d6bd85521905315f9ae13101d6ffc363d3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "residual_of_dense_open",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "theorem",
+  "line": 180,
+  "labels": [
+   "prop:comeagre"
+  ],
+  "sha256": "e4cb7e03cd8b4841584028908a2dd25a7de6557d088b29d72cecdc3fa75978e6",
   "group": 2,
   "review": "Mathlib"
  },
