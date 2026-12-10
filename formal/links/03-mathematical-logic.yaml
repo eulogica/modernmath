@@ -74,6 +74,33 @@ thm:perfect-set-analytic:
       homeomorphism onto its range since 2^ℕ is compact.
     checked: 2026-12-08
 
+def:baire-property:
+  - decl: [IsMeagre, residual, isMeagre_iff_countable_union_isNowhereDense, BaireMeasurableSet, BaireMeasurableSet.iff_residualEq_isOpen]
+    match: definition
+    note: >-
+      Mathlib defines IsMeagre s as sᶜ ∈ residual X, where residual X is the
+      filter generated, under countable intersections, by the dense open sets;
+      isMeagre_iff_countable_union_isNowhereDense shows that this is the
+      definition here. BaireMeasurableSet s says that s agrees with a Borel set
+      up to a meagre set, which is equivalent to the definition here by
+      BaireMeasurableSet.iff_residualEq_isOpen. Mathlib's notations ∀ᵇ and ∃ᵇ
+      are ∀* and ∃*. The sentence on analytic and coanalytic sets is not
+      covered.
+    checked: 2026-12-10
+
+prop:baire-property:
+  - decl: [BaireMeasurableSet.compl, BaireMeasurableSet.iUnion, IsOpen.baireMeasurableSet, IsMeagre.baireMeasurableSet, MeasurableSet.baireMeasurableSet, MeasurableSet.residualEq_isOpen, BaireMeasurableSet.residualEq_isOpen, BaireMeasurableSet.iff_residualEq_isOpen, BaireMeasurableSet.preimage]
+    match: general
+    note: >-
+      BaireMeasurableSet is the σ-algebra of sets that agree with a Borel set up
+      to a meagre set, so (2) is its definition together with
+      BaireMeasurableSet.iff_residualEq_isOpen; the closure properties of (1)
+      and the facts that open, meagre and Borel sets are Baire measurable are
+      the next five declarations. The minimality in (1), which is not stated in
+      Mathlib, follows at once: a set equal to an open set U up to a meagre set
+      M is U △ M. BaireMeasurableSet.preimage is (3).
+    checked: 2026-12-10
+
 thm:kuratowski-ulam:
   - decl: [BaireMeasurableSet.eventually_eventually_left_iff_mem_residual, BaireMeasurableSet.eventually_eventually_right_iff_mem_residual]
     source: tauceti

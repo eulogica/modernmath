@@ -78,8 +78,9 @@ rather than through its quotient topology; see
 :::{prf:theorem} Baire category theorem
 :label: thm-baire-category
 
-Every completely metrizable space is a *Baire space*: the intersection of
-a sequence of dense open sets is dense (Theorem 8.4 of {cite}`Kechris1995`).
+Every completely metrizable space is a Baire space
+({prf:ref}`def-baire-space`): the intersection of a sequence of dense open
+sets is dense (Theorem 8.4 of {cite}`Kechris1995`).
 :::
 
 :::{prf:proof}
