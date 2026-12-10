@@ -3997,3 +3997,6 @@ G014 prop:minimal-period-operations
 G015 prop:periodic-finite
 G016 prop:action-period
 G017 prop:invariant-under-power-preimage
+G018 def:minimal-action
+G019 prop:minimal-action
+G01A prop:topologically-transitive

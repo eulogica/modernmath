@@ -2365,6 +2365,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsCompact.exists_finite_cover_smul",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Minimal.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "prop:minimal-action"
+  ],
+  "sha256": "7cf799552e8499d94717219eac59df5224edea6b0c8ec1e5253861559c630dd8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsGδ",
   "source": "mathlib",
   "file": "Mathlib/Topology/GDelta/Basic.lean",
@@ -2833,6 +2846,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsOpen.dense_of_preimage_smul_invariant",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Transitive.lean",
+  "kind": "theorem",
+  "line": 96,
+  "labels": [
+   "prop:topologically-transitive"
+  ],
+  "sha256": "c79be6c7b0c89d6c035a5f62308b3ce20e714c2d7a25ebff61ef1d060fea3804",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsOpen.exists_smul_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Minimal.lean",
+  "kind": "theorem",
+  "line": 63,
+  "labels": [
+   "prop:minimal-action"
+  ],
+  "sha256": "7df64285e91b2fb9af51bb5cfafa47f21898b1983b605e7763f331dcc37383da",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsOpen.iUnion_preimage_smul",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Minimal.lean",
+  "kind": "theorem",
+  "line": 68,
+  "labels": [
+   "prop:minimal-action"
+  ],
+  "sha256": "586fcc28511d3059356cd9d32ac7543ed27c8e0fd820df5bbe8206333c9db889",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsOpen.iUnion_smul",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Minimal.lean",
+  "kind": "theorem",
+  "line": 73,
+  "labels": [
+   "prop:minimal-action"
+  ],
+  "sha256": "dfa5313d1e95d2c447593858281d5d16cec26beaac2411e77994fdc65a6b0fcd",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsOpen.isGδ",
   "source": "mathlib",
   "file": "Mathlib/Topology/GDelta/Basic.lean",
@@ -2998,6 +3063,98 @@
    "thm:open-mapping-locally-compact"
   ],
   "sha256": "96ffa67e0b2ca41ad14e4b959b95cef618a25483999e2342d85d6bc56de92796",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.IsMinimal",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Minimal.lean",
+  "kind": "class",
+  "line": 40,
+  "labels": [
+   "def:minimal",
+   "def:minimal-action"
+  ],
+  "sha256": "83bf992cf1c0153d23177410a30619832e35d0326edc40779666a30d3fb0440c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.IsTopologicallyTransitive",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Transitive.lean",
+  "kind": "class",
+  "line": 40,
+  "labels": [
+   "def:minimal-action"
+  ],
+  "sha256": "76aefa05921d35331dc71e02cc32c1e761e4e132d8b6fa89ca43826647a7eabe",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.isMinimal_of_pretransitive",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Minimal.lean",
+  "kind": "instance",
+  "line": 58,
+  "labels": [
+   "prop:minimal-action"
+  ],
+  "sha256": "cc93baa5d0d6404ca9a299863bd94cad59a7ea172e2101edcce944a58ddf469b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.isTopologicallyTransitive_iff_dense_iUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Transitive.lean",
+  "kind": "theorem",
+  "line": 61,
+  "labels": [
+   "prop:topologically-transitive"
+  ],
+  "sha256": "d9311bbdb074b0a62cfd87ec232fefb13cb174278ff3ba84c8e7a827ecb76e08",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.isTopologicallyTransitive_iff_dense_iUnion_preimage",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Transitive.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "prop:topologically-transitive"
+  ],
+  "sha256": "32a309d5a14d90e698cb455d2c54c48a7d6ee3e6614d257c638489e843547b44",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.isTopologicallyTransitive_iff_dense_of_preimage_invariant",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Transitive.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "prop:topologically-transitive"
+  ],
+  "sha256": "7b9e9c6744b0cf9208cf83610833885db7abe997b6939cc2bc5bfeee52b4e20d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.isTopologicallyTransitive_of_isMinimal",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Transitive.lean",
+  "kind": "instance",
+  "line": 118,
+  "labels": [
+   "prop:topologically-transitive"
+  ],
+  "sha256": "7e5fc32c444f6bf19baf6385a2943ab600085c3389d71a8b0e28e717efdfd109",
   "group": 2,
   "review": "Mathlib"
  },
@@ -3640,6 +3797,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "dense_of_nonempty_smul_invariant",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Minimal.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "prop:minimal-action"
+  ],
+  "sha256": "4dc2f8dc7a768b9954c413b555135b7dfe5d4a090f1af619b59d163d34eae157",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "dense_sInter_of_Gδ",
   "source": "mathlib",
   "file": "Mathlib/Topology/Baire/Lemmas.lean",
@@ -3675,6 +3845,19 @@
    "thm:baire-closed-cover"
   ],
   "sha256": "83c8c781470d788cc3137fef90f9c6de4f485081b91e6172eb36febfe8294b54",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "eq_empty_or_univ_of_smul_invariant_closed",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Minimal.lean",
+  "kind": "theorem",
+  "line": 94,
+  "labels": [
+   "prop:minimal-action"
+  ],
+  "sha256": "68b2077770fda9a70d94a8ae58498b0587a1e04127818c0e3c65ca076127fd5d",
   "group": 2,
   "review": "Mathlib"
  },
@@ -3963,6 +4146,19 @@
    "prop:meagre"
   ],
   "sha256": "5ce3dbd1a722ed96fb4bc5a0a4abbb651a0d743d69fa05b8be49243407de1967",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isMinimal_iff_isClosed_smul_invariant",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Minimal.lean",
+  "kind": "theorem",
+  "line": 100,
+  "labels": [
+   "prop:minimal-action"
+  ],
+  "sha256": "59bd456480d5802c5c5c8f1f7774601eb37ecedd61f9e877486921c6791fc0d9",
   "group": 2,
   "review": "Mathlib"
  },

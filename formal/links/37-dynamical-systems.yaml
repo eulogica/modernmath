@@ -224,3 +224,39 @@ prop:invariant-under-power-preimage:
     note: >-
       Stated with the pointwise translate g • s of s.
     checked: 2026-12-10
+
+def:minimal:
+  - decl: MulAction.IsMinimal
+    match: definition
+    note: >-
+      Mathlib defines a minimal action of a monoid on any topological space,
+      by the density of every orbit; for a G-flow this is the second form of
+      the definition here, and Proposition~\ref{prop:minimal-action} (3) shows
+      that it amounts to the first, as every subflow is a nonempty closed
+      invariant set.
+    checked: 2026-12-10
+
+def:minimal-action:
+  - decl: [MulAction.IsMinimal, MulAction.IsTopologicallyTransitive]
+    match: definition
+    note: >-
+      Invariance is written ∀ m, m • s ⊆ s in the statements that use it, and
+      m⁻¹(U) is the preimage (m • ·) ⁻¹' U.
+    checked: 2026-12-10
+
+prop:minimal-action:
+  - decl: [MulAction.isMinimal_of_pretransitive, dense_of_nonempty_smul_invariant, eq_empty_or_univ_of_smul_invariant_closed, IsOpen.exists_smul_mem, IsOpen.iUnion_preimage_smul, isMinimal_iff_isClosed_smul_invariant, IsOpen.iUnion_smul, IsCompact.exists_finite_cover_smul]
+    match: same
+    note: >-
+      Items (1) to (4) in order; (1) is an instance for pretransitive actions,
+      and the continuity of the maps x ↦ m • x in (3) and (4) is the class
+      ContinuousConstSMul.
+    checked: 2026-12-10
+
+prop:topologically-transitive:
+  - decl: [MulAction.isTopologicallyTransitive_iff_dense_iUnion, MulAction.isTopologicallyTransitive_iff_dense_iUnion_preimage, IsOpen.dense_of_preimage_smul_invariant, MulAction.isTopologicallyTransitive_iff_dense_of_preimage_invariant, MulAction.isTopologicallyTransitive_of_isMinimal]
+    match: same
+    note: >-
+      Items (1) to (3) in order; the continuity of the maps x ↦ m • x in (2) is
+      the class ContinuousConstSMul, and (3) is an instance.
+    checked: 2026-12-10
