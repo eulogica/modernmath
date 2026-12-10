@@ -166,6 +166,22 @@ div[class$=_thmheading]>.status-badge,div[class$=_thmheading]>.tag-badge{align-s
 .graph-legend i.st-published{border:2.5px solid #9ccc65;background:#fff}
 .graph-legend i.st-preprint{border:2.5px solid #f57c00;background:#fff}
 .status-table td:not(:first-child),.status-table th:not(:first-child){text-align:right}
+/* The look of the MyST site, over plasTeX's theme-white.css: a white header with a
+   hairline, navy titles and headings, a light sidebar, navy links that turn green on
+   hover, green proof headings, and a Palatino-like serif for the text. */
+body{font-family:"Palatino Linotype",Palatino,"Book Antiqua","TeX Gyre Pagella",Georgia,serif;color:#1f2933}
+body>header{background:#fff;border-bottom:1px solid #e5e7eb;box-shadow:0 1px 3px rgba(1,44,104,.05)}
+body>header #doc_title,body>header #doc_title a{color:#012c68;font:600 1.12rem/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.01em}
+body>header #toc-toggle{fill:#012c68}
+nav.toc{background:#f7f8fa;border-right:1px solid #e6e9ee}
+nav.toc a,nav.toc a:visited{color:#2b3644}
+nav.toc li.current>a,nav.toc li.current>a .toc_entry{color:#012c68}
+nav.toc .toc_ref{color:#7b8794}
+.main-text h1,.main-text h2,.main-text h3,.main-text h4,.titlepage h1{color:#012c68}
+.main-text a,.main-text a:visited{color:#1f4e9c}
+.main-text a:hover{color:#098a4d}
+[class*="_thmheading"]{color:#012c68}
+.proof_heading{color:#098a4d}
 """
 
 # Proof trees on tag pages.
