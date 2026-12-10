@@ -6,7 +6,8 @@ Mathematics Subject Classification. Its entries treat the classification of
 measure-preserving actions, in the sub-area 37Axx Ergodic theory, and, in the
 sub-area 37Bxx Topological dynamics, the topological dynamics of topological
 groups, with an emphasis on universal minimal flows, and the topological entropy
-of maps. Permanent tags assigned in this area
+of maps, and, in the sub-area 37Cxx Smooth dynamical systems: general theory, the
+fixed points and periodic points of maps. Permanent tags assigned in this area
 begin with G; items that already had a tag keep it.
 
 Its entries are grouped by the sub-areas of MSC2020 that hold their primary
@@ -43,7 +44,8 @@ with the Borel complexity of
 of proofs, from [](#sec-proofs-maps-transformations) to
 [](#sec-proofs-inductive-limits), reproduce the proofs of the results of the
 entries on groups of maps, on automorphism groups of C\*-algebras and on
-inductive limits.
+inductive limits. *37Cxx Smooth dynamical systems: general theory* treats the
+[fixed points and periodic points of maps of sets](#sec-periodic-points).
 
 Many of the groups studied here are Polish groups, the subject of entries of
 the area [Topological groups, Lie groups](#sec-about-topological-groups),
@@ -61,7 +63,8 @@ the Borel reducibility of the area
 [countable Borel equivalence relations](#sec-countable-borel) as benchmarks for subshifts.
 
 **Conventions.** Topological groups and compact spaces are Hausdorff,
-except in the entry on topological entropy, which says so. Actions
+except in the entries on topological entropy and on fixed points and periodic
+points, which say so. Actions
 are left actions. Conventions on left and right uniform structures differ
 across the literature; the ones used here are fixed in {prf:ref}`def-ruc`.
 
