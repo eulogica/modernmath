@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 19 | 19 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 187 | 62 | 0 | 249 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 251 | 62 | 0 | 313 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -98,6 +98,70 @@ group.
 | `ContinuousLinearMap.exists_preimage_norm_le` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/Banach.lean`, line 165 | `thm:open-mapping` | Mathlib |  |
 | `ContinuousLinearMap.isOpenMap` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/Banach.lean`, line 232 | `thm:open-mapping` | Mathlib |  |
 | `Dense.inter_of_Gδ` | Mathlib | theorem | `Mathlib/Topology/Baire/Lemmas.lean`, line 227 | `prop:baire-countable` | Mathlib |  |
+| `Dynamics.IsDynCoverOf` | Mathlib | def | `Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean`, line 84 | `def:dynamical-cover` | Mathlib |  |
+| `Dynamics.IsDynCoverOf.iterate_le_pow` | Mathlib | lemma | `Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean`, line 121 | `lem:cover-multiple` | Mathlib |  |
+| `Dynamics.IsDynNetIn` | Mathlib | def | `Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean`, line 74 | `def:dynamical-cover` | Mathlib |  |
+| `Dynamics.IsDynNetIn.card_le_card_of_isDynCoverOf` | Mathlib | lemma | `Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean`, line 93 | `prop:covers-nets` | Mathlib |  |
+| `Dynamics.coverEntropy` | Mathlib | def | `Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean`, line 438 | `def:topological-entropy` | Mathlib |  |
+| `Dynamics.coverEntropyEntourage` | Mathlib | def | `Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean`, line 342 | `def:topological-entropy` | Mathlib |  |
+| `Dynamics.coverEntropyEntourage_finite_of_isCompact_invariant` | Mathlib | lemma | `Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean`, line 422 | `prop:entropy-compact` | Mathlib |  |
+| `Dynamics.coverEntropyEntourage_le_coverEntropyInfEntourage` | Mathlib | lemma | `Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean`, line 417 | `prop:entropy-upper-bound` | Mathlib |  |
+| `Dynamics.coverEntropyEntourage_le_log_coverMincard_div` | Mathlib | lemma | `Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean`, line 396 | `prop:entropy-upper-bound` | Mathlib |  |
+| `Dynamics.coverEntropyInf` | Mathlib | def | `Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean`, line 445 | `def:topological-entropy` | Mathlib |  |
+| `Dynamics.coverEntropyInfEntourage` | Mathlib | def | `Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean`, line 348 | `def:topological-entropy` | Mathlib |  |
+| `Dynamics.coverEntropyInf_antitone` | Mathlib | lemma | `Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean`, line 448 | `prop:entropy-basic` | Mathlib |  |
+| `Dynamics.coverEntropyInf_closure` | Mathlib | lemma | `Mathlib/Dynamics/TopologicalEntropy/Subset.lean`, line 128 | `thm:entropy-closure` | Mathlib |  |
+| `Dynamics.coverEntropyInf_empty` | Mathlib | lemma | `Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean`, line 496 | `prop:entropy-basic` | Mathlib |  |
+| `Dynamics.coverEntropyInf_eq_coverEntropy` | Mathlib | lemma | `Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean`, line 506 | `thm:entropy-inf-sup` | Mathlib |  |
+| `Dynamics.coverEntropyInf_eq_iSup_basis` | Mathlib | lemma | `Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean`, line 477 | `prop:entropy-basic` | Mathlib |  |
+| `Dynamics.coverEntropyInf_eq_iSup_netEntropyInfEntourage` | Mathlib | theorem | `Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean`, line 337 | `thm:entropy-nets` | Mathlib |  |
+| `Dynamics.coverEntropyInf_image_le_of_uniformContinuous` | Mathlib | theorem | `Mathlib/Dynamics/TopologicalEntropy/Semiconj.lean`, line 206 | `cor:entropy-semiconjugacy` | Mathlib |  |
+| `Dynamics.coverEntropyInf_image_of_comap` | Mathlib | theorem | `Mathlib/Dynamics/TopologicalEntropy/Semiconj.lean`, line 158 | `thm:entropy-semiconjugacy` | Mathlib |  |
+| `Dynamics.coverEntropyInf_le_coverEntropy` | Mathlib | lemma | `Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean`, line 486 | `prop:entropy-basic` | Mathlib |  |
+| `Dynamics.coverEntropyInf_monotone` | Mathlib | lemma | `Mathlib/Dynamics/TopologicalEntropy/Subset.lean`, line 85 | `prop:entropy-basic` | Mathlib |  |
+| `Dynamics.coverEntropyInf_nonneg` | Mathlib | lemma | `Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean`, line 499 | `prop:entropy-basic` | Mathlib |  |
+| `Dynamics.coverEntropyInf_restrict_subset` | Mathlib | lemma | `Mathlib/Dynamics/TopologicalEntropy/Semiconj.lean`, line 185 | `cor:entropy-semiconjugacy` | Mathlib |  |
+| `Dynamics.coverEntropy_antitone` | Mathlib | lemma | `Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean`, line 452 | `prop:entropy-basic` | Mathlib |  |
+| `Dynamics.coverEntropy_biUnion_finset` | Mathlib | lemma | `Mathlib/Dynamics/TopologicalEntropy/Subset.lean`, line 212 | `prop:entropy-basic` | Mathlib |  |
+| `Dynamics.coverEntropy_closure` | Mathlib | theorem | `Mathlib/Dynamics/TopologicalEntropy/Subset.lean`, line 135 | `thm:entropy-closure` | Mathlib |  |
+| `Dynamics.coverEntropy_empty` | Mathlib | lemma | `Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean`, line 492 | `prop:entropy-basic` | Mathlib |  |
+| `Dynamics.coverEntropy_eq_iSup_basis` | Mathlib | lemma | `Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean`, line 468 | `prop:entropy-basic` | Mathlib |  |
+| `Dynamics.coverEntropy_eq_iSup_netEntropyEntourage` | Mathlib | theorem | `Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean`, line 352 | `thm:entropy-nets` | Mathlib |  |
+| `Dynamics.coverEntropy_image_le_of_uniformContinuous` | Mathlib | theorem | `Mathlib/Dynamics/TopologicalEntropy/Semiconj.lean`, line 198 | `cor:entropy-semiconjugacy` | Mathlib |  |
+| `Dynamics.coverEntropy_image_of_comap` | Mathlib | theorem | `Mathlib/Dynamics/TopologicalEntropy/Semiconj.lean`, line 137 | `thm:entropy-semiconjugacy` | Mathlib |  |
+| `Dynamics.coverEntropy_monotone` | Mathlib | lemma | `Mathlib/Dynamics/TopologicalEntropy/Subset.lean`, line 89 | `prop:entropy-basic` | Mathlib |  |
+| `Dynamics.coverEntropy_restrict` | Mathlib | theorem | `Mathlib/Dynamics/TopologicalEntropy/Semiconj.lean`, line 193 | `cor:entropy-semiconjugacy` | Mathlib |  |
+| `Dynamics.coverEntropy_restrict_subset` | Mathlib | lemma | `Mathlib/Dynamics/TopologicalEntropy/Semiconj.lean`, line 179 | `cor:entropy-semiconjugacy` | Mathlib |  |
+| `Dynamics.coverEntropy_union` | Mathlib | lemma | `Mathlib/Dynamics/TopologicalEntropy/Subset.lean`, line 177 | `prop:entropy-basic` | Mathlib |  |
+| `Dynamics.coverMincard` | Mathlib | def | `Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean`, line 217 | `def:dynamical-cover` | Mathlib |  |
+| `Dynamics.coverMincard_antitone` | Mathlib | lemma | `Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean`, line 228 | `prop:cover-numbers` | Mathlib |  |
+| `Dynamics.coverMincard_eq_zero_iff` | Mathlib | lemma | `Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean`, line 257 | `prop:cover-numbers` | Mathlib |  |
+| `Dynamics.coverMincard_finite_of_isCompact_invariant` | Mathlib | lemma | `Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean`, line 306 | `prop:entropy-compact` | Mathlib |  |
+| `Dynamics.coverMincard_finite_of_isCompact_uniformContinuous` | Mathlib | lemma | `Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean`, line 300 | `prop:entropy-compact` | Mathlib |  |
+| `Dynamics.coverMincard_le_netMaxcard` | Mathlib | lemma | `Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean`, line 224 | `prop:covers-nets` | Mathlib |  |
+| `Dynamics.coverMincard_monotone_subset` | Mathlib | lemma | `Mathlib/Dynamics/TopologicalEntropy/Subset.lean`, line 57 | `prop:cover-numbers` | Mathlib |  |
+| `Dynamics.coverMincard_monotone_time` | Mathlib | lemma | `Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean`, line 224 | `prop:cover-numbers` | Mathlib |  |
+| `Dynamics.coverMincard_mul_le_pow` | Mathlib | lemma | `Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean`, line 282 | `lem:cover-multiple` | Mathlib |  |
+| `Dynamics.coverMincard_union_le` | Mathlib | lemma | `Mathlib/Dynamics/TopologicalEntropy/Subset.lean`, line 151 | `prop:cover-numbers` | Mathlib |  |
+| `Dynamics.coverMincard_univ` | Mathlib | lemma | `Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean`, line 274 | `prop:cover-numbers` | Mathlib |  |
+| `Dynamics.coverMincard_zero` | Mathlib | lemma | `Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean`, line 265 | `prop:cover-numbers` | Mathlib |  |
+| `Dynamics.dynEntourage` | Mathlib | def | `Mathlib/Dynamics/TopologicalEntropy/DynamicalEntourage.lean`, line 52 | `def:dynamical-entourage` | Mathlib |  |
+| `Dynamics.dynEntourage_comp_subset` | Mathlib | lemma | `Mathlib/Dynamics/TopologicalEntropy/DynamicalEntourage.lean`, line 99 | `prop:dynamical-entourage` | Mathlib |  |
+| `Dynamics.dynEntourage_mem_uniformity` | Mathlib | lemma | `Mathlib/Dynamics/TopologicalEntropy/DynamicalEntourage.lean`, line 66 | `prop:dynamical-entourage` | Mathlib |  |
+| `Dynamics.dynEntourage_mono` | Mathlib | lemma | `Mathlib/Dynamics/TopologicalEntropy/DynamicalEntourage.lean`, line 123 | `prop:dynamical-entourage` | Mathlib |  |
+| `Dynamics.isRefl_dynEntourage` | Mathlib | instance | `Mathlib/Dynamics/TopologicalEntropy/DynamicalEntourage.lean`, line 91 | `prop:dynamical-entourage` | Mathlib |  |
+| `Dynamics.isSymm_dynEntourage` | Mathlib | instance | `Mathlib/Dynamics/TopologicalEntropy/DynamicalEntourage.lean`, line 95 | `prop:dynamical-entourage` | Mathlib |  |
+| `Dynamics.netEntropyEntourage` | Mathlib | def | `Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean`, line 258 | `def:topological-entropy` | Mathlib |  |
+| `Dynamics.netEntropyInfEntourage` | Mathlib | def | `Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean`, line 264 | `def:topological-entropy` | Mathlib |  |
+| `Dynamics.netMaxcard` | Mathlib | def | `Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean`, line 108 | `def:dynamical-cover` | Mathlib |  |
+| `Dynamics.netMaxcard_antitone` | Mathlib | lemma | `Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean`, line 119 | `prop:cover-numbers` | Mathlib |  |
+| `Dynamics.netMaxcard_eq_zero_iff` | Mathlib | lemma | `Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean`, line 166 | `prop:cover-numbers` | Mathlib |  |
+| `Dynamics.netMaxcard_le_coverMincard` | Mathlib | lemma | `Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean`, line 213 | `prop:covers-nets` | Mathlib |  |
+| `Dynamics.netMaxcard_monotone_subset` | Mathlib | lemma | `Mathlib/Dynamics/TopologicalEntropy/Subset.lean`, line 61 | `prop:cover-numbers` | Mathlib |  |
+| `Dynamics.netMaxcard_monotone_time` | Mathlib | lemma | `Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean`, line 115 | `prop:cover-numbers` | Mathlib |  |
+| `Dynamics.netMaxcard_univ` | Mathlib | lemma | `Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean`, line 189 | `prop:cover-numbers` | Mathlib |  |
+| `Dynamics.netMaxcard_zero` | Mathlib | lemma | `Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean`, line 181 | `prop:cover-numbers` | Mathlib |  |
+| `Function.Semiconj.preimage_dynEntourage` | Mathlib | lemma | `Mathlib/Dynamics/TopologicalEntropy/DynamicalEntourage.lean`, line 141 | `prop:dynamical-entourage` | Mathlib |  |
 | `IsClosed.exists_nat_bool_injection_of_not_countable` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Perfect.lean`, line 136 | `cor:uncountable-polish` | Mathlib |  |
 | `IsClosed.isGδ` | Mathlib | theorem | `Mathlib/Topology/Separation/GDelta.lean`, line 107 | `prop:closed-gdelta` | Mathlib |  |
 | `IsClosed.isNowhereDense_iff` | Mathlib | lemma | `Mathlib/Topology/GDelta/Basic.lean`, line 241 | `prop:nowhere-dense` | Mathlib |  |
