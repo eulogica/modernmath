@@ -296,7 +296,7 @@ def relocated(src):
     this kind, as (index in src["proofs"], proof). In the sources these are the
     proofs that a reproduced preprint gives of its main results, which come after the
     lemmas they use, whether the result is stated in the preprint or, when the
-    preprint only restated it, at the head of the entry."""
+    preprint only restated it, earlier in the entry."""
     st = {s["label"]: s for s in src["statements"]}
     out = {}
     for i, p in enumerate(src["proofs"]):
@@ -396,7 +396,7 @@ def roadmap(src, part, version):
     to another when a statement or proof in the second uses a statement of the first. A
     statement whose proof is in another subsection, such as a main result stated at the
     start, counts as part of the subsection of its proof, which is said to prove it; so
-    does a statement at the head of the entry that the part proves. version is "myst"
+    does a statement earlier in the entry that the part proves. version is "myst"
     or "latex", as for map_data()."""
     entries = {e["n"]: e for e in src["entries"]}
     by_label = {e["label"]: e for e in src["entries"] if e["label"]}

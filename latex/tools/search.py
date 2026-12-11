@@ -12,8 +12,7 @@ the atlas are, so its statements, numbers and titles are those of both sites. It
     permanent tag (latex/tags), entry, flag (status.py) and whether it is a main result,
     a theorem that no other statement uses (as on the page /proof-tree/main/);
   * the entries: number, title, area, MSC2020 codes (msc/entries.tsv), address on the
-    MyST site and page of the LaTeX site, and whether they are in a Proofs strand (none
-    are since the preprints became the reproduced parts of the entries);
+    MyST site and page of the LaTeX site, and whether they are the introduction of an area;
   * the areas, with their codes, as in latex/tools/layout.py;
   * every class of MSC2020 (msc/MSC_2020.csv), with the number of entries under it.
 
@@ -270,15 +269,6 @@ def build(src=None, flags=None):
     codes = {e["stem"]: e for e in msc.read_entries(classes)}
     entries = []
     entry_of = {}
-    proofs, current = set(), False
-    titles = dict(layout.strands())
-    for e in src["entries"]:
-        if e["file"] in titles:
-            current = titles[e["file"]].startswith(layout.PROOFS)
-        if layout.is_intro(e["file"]):
-            current = False
-        elif current:
-            proofs.add(e["file"])
     for e in src["entries"]:
         part = layout.part_of(e["file"])
         c = codes.get(e["file"], {})
@@ -286,7 +276,7 @@ def build(src=None, flags=None):
         entries.append([e["file"], e["n"], site_map.plain(e["title"]),
                         area_of.get(part, -1), c.get("primary", ""), " ".join(c.get("secondary", [])),
                         layout.myst_slug(e["file"]), (e["label"] or "").replace(":", "-"),
-                        1 if layout.is_intro(e["file"]) else 0, 1 if e["file"] in proofs else 0])
+                        1 if layout.is_intro(e["file"]) else 0])
 
     statements = []
     for s in src["statements"]:

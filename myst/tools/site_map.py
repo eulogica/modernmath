@@ -24,7 +24,7 @@ nothing the second time.
   * Every proof is shown under its statement, folded (`:class: dropdown`), so that
     the statements can be scanned. A proof that the sources give elsewhere (the
     proof of a reproduced preprint's main result, after the lemmas it uses, or a
-    proof of a main result that the preprint only restates, at the head of the entry)
+    proof of a main result that the preprint only restates, earlier in the entry)
     is moved under its statement, and a short note stays where it was (relocate()). A
     proof outside the reproduced parts also shows, inside it, the statements of the
     reproduced parts that it uses, each with its proofs, so that the full argument is

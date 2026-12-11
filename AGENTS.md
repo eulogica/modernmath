@@ -557,22 +557,3 @@ way upstream").
   edited by hand: a new view loads `/search/search.js` and calls `MMSearch.attach` on
   its search box (the head of `search.js` gives the options).
 * Do not commit build output (`_site/`, `*.aux`, `modernmath.pdf`, ...).
-
-## Still to do: one kind of entry on the site
-
-The editor decided on 11 December 2026 that ModernMath has one kind of entry ("One
-kind of entry", above). The texts and the entries say so; some views of the site
-still offer to tell the former Proofs entries apart, though none remain. Bring them in
-line in a pull request of its own:
-
-* the "Proofs entry" pill and the dashed stars of the atlas (`latex/tools/atlas.html`,
-  the field `p` of `atlas.py`);
-* the "Proofs entries" checkbox and its note in the dependency graphs
-  (`latex/tools/depgraph.html`, the field `proofs` of `depgraph.py`);
-* the "Proofs entry" label of the search (`latex/tools/search.js`, `search.py`);
-* the words "the area's entries of proofs" on the map
-  (`myst/widgets/encyclopaedia-map.mjs`) and two comments of `myst/encyclopaedia.css`;
-* and decide whether a proof should still show copies of the statements of a
-  reproduced part that it uses when they are on the same page (`cited_from_proofs()`).
-
-Remove this section when that is done.

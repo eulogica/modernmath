@@ -216,18 +216,8 @@ def build(src, flags, links, certs=None, ledger=None, codes=None, titles=None, t
     reach = {label: closure(label, deps, count) for label in st}
     swork = {label: work_of({label}, reach[label], st, count) for label in st}
 
-    starts = dict(layout.strands())
-    proofs, current = set(), False
-    entries = []
-    for e in src["entries"]:
-        if layout.is_intro(e["file"]) or e["file"] == layout.FRONT:
-            current = False
-            continue
-        if e["file"] in starts:
-            current = starts[e["file"]].startswith(layout.PROOFS)
-        if current:
-            proofs.add(e["file"])
-        entries.append(e)
+    entries = [e for e in src["entries"]
+               if not layout.is_intro(e["file"]) and e["file"] != layout.FRONT]
     members = defaultdict(list)
     for s in src["statements"]:
         members[s["file"]].append(s["label"])
@@ -320,7 +310,7 @@ def build(src, flags, links, certs=None, ledger=None, codes=None, titles=None, t
         entry_index[f] = i
         entry_out.append(dict(
             stem=f, n=e["n"], t=site_map.untex(e["title"]), a=ai, s=si, x=n["x"], y=n["y"],
-            d=round(edist[f], 2), w=ework[f], z=round(n["size"], 1), p=f in proofs,
+            d=round(edist[f], 2), w=ework[f], z=round(n["size"], 1),
             m=[primary] + list(secondary),
             c=[flagged.count("certified"), flagged.count("published"), flagged.count("preprint"),
                len(members[f])],
@@ -444,8 +434,7 @@ latex/tools/atlas.py (its docstring says how every number is computed). Commit {
   entries    stem (source file), n (section number), t (title), a and s (area and sub-area,
              as indices), x, y (place on the map), d (distance, 0 to 10), w (remaining work),
              m (MSC2020 codes, primary first), c (certified, published and preprint results,
-             statements), p (an entry of a Proofs strand; there are none since the
-             preprints became the reproduced parts of the entries), h and l (pages of the MyST and LaTeX sites)
+             statements), h and l (pages of the MyST and LaTeX sites)
   statements id (label), k (kind: T theorem, P proposition, C corollary, L lemma,
              D definition, R remark, E example, J conjecture), n (number), t (title),
              e (entry, as an index), g (permanent tag), x, y, d, w, u (the statements it

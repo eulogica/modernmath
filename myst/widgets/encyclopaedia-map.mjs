@@ -188,11 +188,6 @@ export default {
     const nodes = new Map(D.nodes.map(n => [n.id, n]));
     const strandOf = n => entries.get(n.entry).strand;
     const partOfEntry = n => D.strands[entries.get(n).strand].part;
-    // A strand whose title starts with "Proofs" holds the proofs of its part: it has no
-    // map of its own, and its results are shown with the strand before it.
-    const isProofs = i => D.strands[i].title.startsWith("Proofs");
-    const shownWith = i => (isProofs(i) && i > 0 && D.strands[i - 1].part === D.strands[i].part ? i - 1 : i);
-    const viewStrand = n => shownWith(strandOf(n));
     const label = n => `${n.kind} ${n.num}`;
     const partName = i => esc(D.parts[i].title);
     const partNames = set => {
@@ -226,7 +221,7 @@ export default {
         if (pi !== null) {
           tab(sub, "o", "Overview", () => show({ kind: "part", part: pi }));
           for (const s of D.parts[pi].strands)
-            if (!isProofs(s)) tab(sub, "s" + s, D.strands[s].title, () => show({ kind: "strand", strand: s }));
+            tab(sub, "s" + s, D.strands[s].title, () => show({ kind: "strand", strand: s }));
         }
         subPart = pi;
       }
@@ -325,7 +320,7 @@ export default {
         card.innerHTML = `<h4><button type="button" data-go="p${i}">${esc(p.title)}</button></h4>` +
           `<p class="meta">${z.entries} entr${z.entries === 1 ? "y" : "ies"}, ${z.statements} statements` +
           (z.mains ? `, ${z.mains} main result${z.mains > 1 ? "s" : ""}` : "") + "</p>" +
-          "<ul>" + p.strands.filter(s => !isProofs(s)).map(s => `<li><button type="button" data-go="s${s}">${esc(D.strands[s].title)}</button></li>`).join("") + "</ul>" +
+          "<ul>" + p.strands.map(s => `<li><button type="button" data-go="s${s}">${esc(D.strands[s].title)}</button></li>`).join("") + "</ul>" +
           `<p class="meta">${restsOn.has(i) ? `Rests on ${partNames(restsOn.get(i))}.` : "Rests on no other area."} ` +
           `${usedBy.has(i) ? `Used by ${partNames(usedBy.get(i))}.` : "No other area uses it."}</p>` +
           (p.href ? `<p class="meta"><a href="${esc(p.href)}">Introduction to the area</a></p>` : "");
@@ -340,7 +335,7 @@ export default {
       $(".em-scroll").replaceChildren(grid);
       wire(grid, stringKeys(restsOn), stringKeys(usedBy), id => {
         const i = Number(id), z = sizes[i];
-        return `<b>${partName(i)}</b>: ${z.entries} entries in ${((k) => `${k} sub-area${k === 1 ? "" : "s"}`)(D.parts[i].strands.filter(s => !isProofs(s)).length)}. ` +
+        return `<b>${partName(i)}</b>: ${z.entries} entries in ${((k) => `${k} sub-area${k === 1 ? "" : "s"}`)(D.parts[i].strands.length)}. ` +
           (restsOn.has(i) ? `Rests on ${partNames(restsOn.get(i))}. ` : "Rests on no other area. ") +
           (usedBy.has(i) ? `Used by ${partNames(usedBy.get(i))}.` : "No other area uses it.");
       });
@@ -354,7 +349,6 @@ export default {
     function part(pi) {
       const P = D.parts[pi], lanes = P.strands, L = lanes.length;
       const laneOf = s => lanes.indexOf(s);
-      const laneTitle = s => (isProofs(s) ? "Proofs" : D.strands[s].title);
       const mine = D.entries.filter(e => D.strands[e.strand].part === pi).sort((a, b) => a.n - b.n);
       const here = new Set(mine.map(e => e.n));
       const preds = new Map(), succs = new Map(), outside = new Map(), outsideUsers = new Map();
@@ -385,14 +379,12 @@ export default {
       lanes.forEach((s, k) => {
         const x = pad + k * (laneW + gap);
         if (k > 0) el("line", { x1: x - gap / 2, x2: x - gap / 2, y1: 14, y2: H - 8, class: "em-rule" }, svg);
-        const title = wrap(laneTitle(s).toUpperCase(), laneW, "700 12.5px system-ui,sans-serif", measure, 2);
-        const t = el("text", { x, y: 22, class: "em-lane", role: isProofs(s) ? null : "button", tabindex: isProofs(s) ? null : "0" }, svg);
+        const title = wrap(D.strands[s].title.toUpperCase(), laneW, "700 12.5px system-ui,sans-serif", measure, 2);
+        const t = el("text", { x, y: 22, class: "em-lane", role: "button", tabindex: "0" }, svg);
         title.forEach((line, j) => { const sp = el("tspan", { x, dy: j ? 15 : 0 }, t); sp.textContent = line; });
-        if (!isProofs(s)) {
-          const go = () => show({ kind: "strand", strand: s }, true);
-          t.addEventListener("click", go);
-          t.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); go(); } });
-        } else t.style.cursor = "default";
+        const go = () => show({ kind: "strand", strand: s }, true);
+        t.addEventListener("click", go);
+        t.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); go(); } });
       });
       const laneIndex = new Map();
       for (const e of mine) { const arr = laneIndex.get(e.strand) || []; arr.push(e.n); laneIndex.set(e.strand, arr); }
@@ -448,12 +440,11 @@ export default {
     function strand(si) {
       const s = D.strands[si];
       $(".em-intro").innerHTML = `The results of the entries in <b>${esc(s.title)}</b>, in ${partName(s.part)}` +
-        (si + 1 < D.strands.length && shownWith(si + 1) === si ? ", with the main results stated in the area's entries of proofs" : "") +
         ". An arrow runs from a statement to each statement that rests on it, directly or through statements not shown here; implied arrows are left out. Boxes with a dotted border are results from other sub-areas that these rest on.";
       $(".em-controls").innerHTML = `<label><input type="checkbox"${showDefs ? " checked" : ""}> Show definitions</label>`;
       $(".em-controls input").addEventListener("change", ev => { showDefs = ev.target.checked; strand(si); });
       const visible = n => showDefs || n.kind !== "Definition";
-      const inView = new Set(D.nodes.filter(n => viewStrand(n) === si && visible(n)).map(n => n.id));
+      const inView = new Set(D.nodes.filter(n => strandOf(n) === si && visible(n)).map(n => n.id));
       const E = (showDefs ? D.edgesWithDefs : D.edges).filter(([a, b]) => inView.has(b) && nodes.has(a) && visible(nodes.get(a)));
       const stubs = new Set(E.map(([a]) => a).filter(a => !inView.has(a)));
       const ids = [...inView, ...stubs];

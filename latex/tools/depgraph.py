@@ -71,13 +71,6 @@ def area_data(src, flags, tags, part, commit):
     allst = {s["label"]: s for s in src["statements"]}
     entries = [e for e in src["entries"] if layout.part_of(e["file"]) == part
                and not layout.is_intro(e["file"])]
-    titles = dict(layout.strands())
-    proofs, current = set(), False
-    for e in entries:
-        if e["file"] in titles:
-            current = titles[e["file"]].startswith(layout.PROOFS)
-        if current:
-            proofs.add(e["n"])
     sections = {e["n"] for e in entries}
     st = [s for s in src["statements"] if s["section"] in sections]
     labels = {s["label"] for s in st}
@@ -127,7 +120,7 @@ def area_data(src, flags, tags, part, commit):
         area=layout.PART_TITLE.get(part, part), code=area_code(part), slug=slug(part),
         commit=commit[:7],
         intro="../../" + layout.myst_slug(f"{part}/00-about"),
-        entries=[dict(n=e["n"], stem=e["file"], title=site_map.untex(e["title"]), proofs=e["n"] in proofs,
+        entries=[dict(n=e["n"], stem=e["file"], title=site_map.untex(e["title"]),
                       href="../../" + layout.myst_slug(e["file"]),
                       src=blob + layout.tex_rel(e["file"])) for e in entries],
         nodes=[dict(id=s["label"], kind=s["kind"], num=s["num"],

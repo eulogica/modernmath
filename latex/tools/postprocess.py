@@ -1464,7 +1464,7 @@ def main():
     # it), so that the statements can be scanned; the MyST site does the same
     # (myst/tools/site_map.py). A proof that the sources give elsewhere (the proof
     # of a reproduced preprint's main result, after the lemmas it uses, whether the
-    # result is stated in the preprint or at the head of the entry) is moved under its
+    # result is stated in the preprint or earlier in the entry) is moved under its
     # statement, and a short note stays where it was. A proof outside the reproduced
     # parts also shows, inside it, the statements of the reproduced parts that it uses,
     # each with its proofs (site_map.cited_from_proofs()), so that the full argument is
