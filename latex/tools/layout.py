@@ -17,8 +17,7 @@ MSC2020 (msc/), and each area holds the entries whose primary MSC2020 code lies 
 *part*: latex/modernmath.tex inputs the front matter and one ``entries/<area>/part.tex``
 per area; each part.tex starts with ``\\part{...}``, names the strands of the map of
 the encyclopaedia in comments (``% strand: 04-normed-spaces 46Bxx Normed linear
-spaces ...``: one strand for each sub-area of MSC2020, and one for the entries of
-proofs) and inputs the entries of the area in order: by sub-area, in the order of
+spaces ...``: one strand for each sub-area of MSC2020) and inputs the entries of the area in order: by sub-area, in the order of
 MSC2020, and within a sub-area in an order where each entry relies mostly on those
 before it. msc/tools/msc.py check enforces this placement.
 """
@@ -66,7 +65,8 @@ PART_TITLE = {slug: title for slug, title, _ in PARTS}
 
 INPUT = re.compile(r"^\s*\\input\{entries/([^}]+)\}", re.M)
 STRAND = re.compile(r"^%\s*strand:\s*(\S+)\s+(.+?)\s*$", re.M)
-PROOFS = "Proofs"  # a strand whose title starts with this holds the proofs of its part
+PROOFS = "Proofs"  # a strand whose title starts with this would hold the proofs of its part;
+                   # since 11 December 2026 the proofs of a preprint end the entry that rests on it
 
 
 def part_files(latex_dir=LATEX):

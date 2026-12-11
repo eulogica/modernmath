@@ -17,12 +17,17 @@ runs before anything is built) and returns:
     proofs each one illustrates (\\illustrates);
   * the subsections, and the subsection of each statement and each proof.
 
+An entry that rests on a preprint ends with the preprint reproduced: its reproduced
+part opens with a subsection labelled sec:proofs-... and runs to the next such
+subsection or to the end of the entry; every statement and proof records the reproduced
+part it lies in (its "part"), and parts() lists them.
+
 map_data() turns these into the widget's data, with links for either version, and
-roadmap() the data of the roadmap at the top of each Proofs entry
+roadmap() the data of the roadmap at the head of each reproduced part
 (myst/widgets/entry-roadmap.mjs). relocated() and cited_from_proofs() tell both
 sites where to show each proof: every proof is shown, folded, under its statement,
-and a proof on a page of statements for readers also shows the statements and
-proofs that it cites from the Proofs entries.
+and a proof outside the reproduced parts also shows the statements and proofs that
+it cites from them.
 myst/tools/site_map.py also gives the statements of the MyST version these
 numbers, so that both versions number every statement alike.
 """
@@ -48,6 +53,8 @@ FIGURE = re.compile(r"\\begin\{figure\}(.*?)\\end\{figure\}", re.S)
 ILLUSTRATES = re.compile(r"\\illustrates\{([^}]*)\}")
 IMAGE = re.compile(r"\\includegraphics(?:\[[^\]]*\])?\{([^}]*)\}")
 SUBSECTION = re.compile(r"\\subsection\{")
+# The label of the subsection that opens the reproduced text of a preprint.
+PART_PREFIX = "sec:proofs-"
 NESTED = re.compile(r"\\begin\{")
 CITE = re.compile(r"\\cite[a-zA-Z]*\*?(?:\[[^\]]*\])*\{([^}]*)\}")
 
@@ -169,7 +176,7 @@ def read(latex_dir):
     latex_dir = Path(latex_dir)
     files = layout.stems(latex_dir)
     entries, statements, deps, proved_in, aliases, proofs = [], [], {}, {}, {}, []
-    figures, subsections = [], []
+    figures, subsections, parts = [], [], []
     raw = []  # (label, where, uses) before aliases are resolved
     section = 0
     for stem in files:
@@ -188,18 +195,30 @@ def read(latex_dir):
                                              if x.strip()] if ill else []))
         # The subsections of the file, numbered within their section; the file's
         # section starts at its \\section, whose number is the one after the current.
-        subs = []
+        subs, opens = [], []
         for k, sm in enumerate(SUBSECTION.finditer(text), 1):
             title, after = balanced(text, sm.end() - 1)
             lab = re.match(r"\s*\\label\{([^}]*)\}", text[after:])
             subs.append(sm.start())
-            subsections.append(dict(label=lab.group(1) if lab else "", title=title.strip(),
-                                    num=f"{section + 1}.{k}", file=stem, section=section + 1))
+            label = lab.group(1) if lab else ""
+            if label.startswith(PART_PREFIX):
+                opens.append((sm.start(), label))
+                parts.append(dict(label=label, title=title.strip(), file=stem,
+                                  section=section + 1, num=f"{section + 1}.{k}", subsections=[]))
+            subsections.append(dict(label=label, title=title.strip(),
+                                    num=f"{section + 1}.{k}", file=stem, section=section + 1,
+                                    part=opens[-1][1] if opens else None))
+            if opens:
+                parts[-1]["subsections"].append(len(subsections) - 1)
         first_sub = len(subsections) - len(subs)
 
         def subsection_at(pos):
             k = sum(1 for start in subs if start <= pos)
             return first_sub + k - 1 if k else None
+
+        def part_at(pos):
+            inside = [label for start, label in opens if start <= pos]
+            return inside[-1] if inside else None
 
         counter, last = 0, None
         prev_end, prev_label = 0, None  # the statement environment just closed
@@ -224,7 +243,8 @@ def read(latex_dir):
                 follows = (target is not None and target == prev_label
                            and not text[prev_end:m.start()].strip())
                 proofs.append(dict(file=stem, target=target, section=section, follows=follows,
-                                   subsection=subsection_at(m.start()), cites=cite_keys(body), text=body,
+                                   subsection=subsection_at(m.start()), part=part_at(m.start()),
+                                   cites=cite_keys(body), text=body,
                                    uses=[x.strip() for u in USES.findall(body)
                                          for x in u.split(",") if x.strip()]))
                 continue
@@ -246,7 +266,7 @@ def read(latex_dir):
                                    title=plain(title), cited="\\cite" in title,
                                    cites=cite_keys(title + body), text=body,
                                    section=section, file=stem,
-                                   subsection=subsection_at(m.start())))
+                                   subsection=subsection_at(m.start()), part=part_at(m.start())))
     for label, where, found, sec in raw:
         label = aliases.get(label, label)
         d = deps.setdefault(label, {"statement": [], "proof": []})
@@ -262,47 +282,21 @@ def read(latex_dir):
         p["uses"] = list(dict.fromkeys(aliases.get(u, u) for u in p["uses"]))
     return dict(entries=entries, statements=statements, deps=deps, proved_in=proved_in,
                 aliases=aliases, proofs=proofs, figures=figures,
-                subsections=subsections)
+                subsections=subsections, parts=parts)
 
 
-def proof_entries(src):
-    """The files of the entries in the Proofs strand."""
-    starts, strand, files = dict(layout.strands()), None, set()
-    for e in src["entries"]:
-        strand = None if layout.is_intro(e["file"]) else starts.get(e["file"], strand)
-        if strand and strand.startswith(layout.PROOFS):
-            files.add(e["file"])
-    return files
-
-
-PROOFS_LABEL = "Proofs section"
-
-
-def proofs_label_targets(src, stem):
-    """For a Proofs entry, which both sites label as a proofs section: the labels of
-    the sections whose results rest on it, in the order of the proofs. A result of
-    such a section is proved there, under its statement, by citing results of the
-    Proofs entry (cited_from_proofs())."""
-    st = {s["label"]: s for s in src["statements"]}
-    section = {e["n"]: e for e in src["entries"]}
-    proofs = proof_entries(src)
-    out = []
-    for p in src["proofs"]:
-        if p["file"] in proofs or p["target"] not in st:
-            continue
-        if any(u in st and st[u]["file"] == stem for u in p["uses"]):
-            sec = section.get(st[p["target"]]["section"])
-            if sec and sec["label"] not in out:
-                out.append(sec["label"])
-    return out
+def reproduced(src):
+    """The labels of the statements that lie in the reproduced parts of the entries."""
+    return {s["label"] for s in src["statements"] if s["part"]}
 
 
 def relocated(src):
     """The proofs that do not come straight after their statement, which both sites
     show under it instead (folded, as every proof): for each statement, its proofs of
     this kind, as (index in src["proofs"], proof). In the sources these are the
-    proofs of a reproduced preprint's main results, which come after the lemmas they
-    use, and the proofs that one Proofs entry gives of another's statements."""
+    proofs that a reproduced preprint gives of its main results, which come after the
+    lemmas they use, whether the result is stated in the preprint or, when the
+    preprint only restated it, at the head of the entry."""
     st = {s["label"]: s for s in src["statements"]}
     out = {}
     for i, p in enumerate(src["proofs"]):
@@ -312,18 +306,17 @@ def relocated(src):
 
 
 def cited_from_proofs(src):
-    """For each proof on a page of statements for readers (an entry outside the
-    Proofs strand), the statements of the Proofs entries that it uses, in the order
-    of its \\uses: both sites show each of them, with its proofs, inside the folded
-    proof, so that the full argument is on the page of the statement. Definitions
-    are left out (they are linked). Keyed by the index of the proof in src["proofs"]."""
+    """For each proof outside the reproduced parts, the statements of the reproduced
+    parts that it uses, in the order of its \\uses: both sites show each of them, with
+    its proofs, inside the folded proof, so that the full argument is under the
+    statement. Definitions are left out (they are linked). Keyed by the index of the
+    proof in src["proofs"]."""
     st = {s["label"]: s for s in src["statements"]}
-    proofs = proof_entries(src)
     out = {}
     for i, p in enumerate(src["proofs"]):
-        if p["file"] in proofs:
+        if p["part"]:
             continue
-        cited = [u for u in p["uses"] if u in st and st[u]["file"] in proofs
+        cited = [u for u in p["uses"] if u in st and st[u]["part"]
                  and st[u]["kind"] != "definition"]
         if cited:
             out[i] = cited
@@ -397,20 +390,24 @@ def reduce_edges(edges):
     return kept
 
 
-def roadmap(src, stem, version):
-    """The roadmap of a Proofs entry: its subsections in order, and an edge from one
-    subsection to another when a statement or proof in the second uses a statement of
-    the first. A statement whose proof is in another subsection of the entry, such as
-    a main result stated at the start, counts as part of the subsection of its proof,
-    which is said to prove it. version is "myst" or "latex", as for map_data()."""
+def roadmap(src, part, version):
+    """The roadmap of a reproduced part, given by the label of the subsection that opens
+    it: the subsections that follow that one, in order, and an edge from one subsection
+    to another when a statement or proof in the second uses a statement of the first. A
+    statement whose proof is in another subsection, such as a main result stated at the
+    start, counts as part of the subsection of its proof, which is said to prove it; so
+    does a statement at the head of the entry that the part proves. version is "myst"
+    or "latex", as for map_data()."""
     entries = {e["n"]: e for e in src["entries"]}
     by_label = {e["label"]: e for e in src["entries"] if e["label"]}
-    subs = [k for k, sub in enumerate(src["subsections"]) if sub["file"] == stem]
-    if not subs:
+    info = next((p for p in src["parts"] if p["label"] == part), None)
+    if info is None or len(info["subsections"]) < 2:
         return None
+    stem = info["file"]
+    subs = info["subsections"][1:]
     st = {x["label"]: x for x in src["statements"]}
-    mine = {l: x for l, x in st.items() if x["file"] == stem}
-    proofs = [q for q in src["proofs"] if q["file"] == stem and q["subsection"] is not None]
+    mine = {l: x for l, x in st.items() if x["part"] == part}
+    proofs = [q for q in src["proofs"] if q["part"] == part and q["subsection"] in subs]
     home = {l: x["subsection"] for l, x in mine.items() if x["subsection"] is not None}
     moved = {}
     for q in proofs:
@@ -513,11 +510,9 @@ def map_data(src, version):
     main = {l for l, s in st.items() if s["kind"] == "theorem" and not any(
         st[w]["kind"] in ("theorem", "proposition", "corollary", "lemma", "definition")
         for w in users.get(l, ()))}
-    in_proofs = {l for l, s in st.items() if s["section"] in strand_of
-                 and strands[strand_of[s["section"]]]["title"].startswith(layout.PROOFS)}
+    in_proofs = {l for l, s in st.items() if s["part"]}
     topical = {l for l, s in st.items() if s["section"] in strand_of} - in_proofs
-    # The main results stated in the Proofs entries are drawn with the strand whose
-    # proofs those entries hold (the widget shows the Proofs strand's results there).
+    # Of the statements of the reproduced parts, the map draws only the main results.
     results = {l for l in topical if st[l]["kind"] in RESULTS} | (main & in_proofs)
     with_defs = results | {l for l in topical if st[l]["kind"] == "definition"}
     import status as result_status  # status.py imports this module

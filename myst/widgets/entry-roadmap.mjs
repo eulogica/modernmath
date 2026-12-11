@@ -1,9 +1,9 @@
-// Roadmap of a Proofs entry: its subsections in order, with an arrow from one
-// subsection to each later or earlier subsection that uses one of its results. Both
-// versions put it at the top of each Proofs entry: the MyST version through the
-// anywidget directive (myst/tools/site_map.py), the LaTeX version through a module
-// script (latex/tools/postprocess.py). The data come from roadmap() in
-// latex/tools/site_map.py.
+// Roadmap of the reproduced part of an entry (the text of a preprint): its subsections
+// in order, with an arrow from one subsection to each later or earlier subsection that
+// uses one of its results. Both versions put it at the head of each reproduced part,
+// after the paragraph that opens it: the MyST version through the anywidget directive
+// (myst/tools/site_map.py), the LaTeX version through a module script
+// (latex/tools/postprocess.py). The data come from roadmap() in latex/tools/site_map.py.
 
 const CSS = `
 .er{--bg:#fff;--ink:#18212b;--soft:#4f5b66;--rule:#d9dde0;--box:#fff;--box-line:#c3cbd1;

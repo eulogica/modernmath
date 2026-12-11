@@ -92,12 +92,6 @@ nav.toc ul.extra-nav{margin-top:1.2em;padding-top:.8em;border-top:1px solid rgba
 .dep-links{font-size:.85em;line-height:1.5;color:#4a5560;background:#f3f5f8;border-left:3px solid #a9b8c9;
   padding:.3em .8em;margin:.3em 0 1.2em}
 .dep-links p{margin:.15em 0}.dep-links b{color:#2b3540;font-weight:600}
-.dep-links.proved-here{margin:.8em 0 1.4em}
-.proofs-section{font-size:.9em;color:#4a5560;margin:.2em 0 .6em}
-.proofs-section b,nav.toc .toc-proofs{display:inline-block;padding:0 .55em;border-radius:3px;
-  background:#5b4a8b;color:#fff;font:600 .78em/1.7 system-ui,sans-serif;letter-spacing:.04em;
-  text-transform:uppercase;margin-right:.5em}
-nav.toc .toc-proofs{font-size:.62em;margin:0 0 0 .5em;vertical-align:.15em}
 .fold-note{font-size:.85em;color:#4a5560;margin:.2em 0 1em}
 .fold-note button.all-proofs{font:inherit;color:inherit;background:none;border:1px solid #a9b8c9;
   border-radius:3px;padding:0 .5em;cursor:pointer}
@@ -1068,14 +1062,33 @@ def main():
     unanchored = sorted(l for _, l in pairs if l not in items and l in in_sources)
     if unanchored:
         sys.exit("Labels with no anchor on the pages: " + ", ".join(unanchored))
+    # A statement merged into another (legacy/merged-labels.tsv) names the one that holds it.
+    merged = {}
+    table = ROOT.parent / "legacy" / "merged-labels.tsv"
+    if table.exists():
+        for line in table.read_text().splitlines():
+            if line.strip() and not line.startswith("#"):
+                old_label, new_label = line.split("\t")
+                merged[old_label] = new_label.strip()
     for tag, label in pairs:
         if label in items:
             continue
         soup = copy.deepcopy(pages["index.html"])
-        nodes = frag(f'<h1>Tag {tag}</h1><p class="context">The item that had this tag '
-                     f'(its label was <code>{html.escape(label)}</code>) is no longer part of '
-                     f'{html.escape(TITLE)}. Tags are never reused, so no other item will have '
-                     'this tag.</p><p><a href="tags.html">All tags</a></p>')
+        holder = items.get(merged.get(label))
+        if holder is not None:
+            nodes = frag(f'<h1>Tag {tag}</h1><p class="context">The item that had this tag '
+                         f'(its label was <code>{html.escape(label)}</code>) restated a result '
+                         f'that {html.escape(TITLE)} states once: it was merged into '
+                         f'<a href="{html.escape(holder["page"])}#{html.escape(merged[label])}">'
+                         f'{html.escape(name_of(merged[label]))}</a>, tag '
+                         f'<a href="tag/{holder["tag"]}.html">{holder["tag"]}</a>, whose proof is '
+                         'the one it had. Tags are never reused, so no other item will have this '
+                         'tag.</p><p><a href="tags.html">All tags</a></p>')
+        else:
+            nodes = frag(f'<h1>Tag {tag}</h1><p class="context">The item that had this tag '
+                         f'(its label was <code>{html.escape(label)}</code>) is no longer part of '
+                         f'{html.escape(TITLE)}. Tags are never reused, so no other item will have '
+                         'this tag.</p><p><a href="tags.html">All tags</a></p>')
         set_main(soup, nodes, f"Tag {tag}")
         soup.find("div", class_="main-text")["class"] = ["main-text", "tag-page"]
         for b in soup.select("nav.toc ul.extra-nav"):
@@ -1281,8 +1294,9 @@ def main():
         'generality. Otherwise the works its statement cites decide: if any of them is a preprint or '
         'a manuscript, the result is flagged as a preprint, since part of it is not yet published; '
         'if they are all journal articles, books or chapters of books, it is flagged as published. '
-        'A result whose statement cites nothing takes the flag of the manuscript that its entry '
-        'reproduces, in the Proofs entries, and otherwise that of the works its proof cites. A few '
+        'A result whose statement cites nothing takes the flag of the manuscript it is reproduced '
+        'from, in the reproduced parts of the entries, and otherwise that of the works its proof '
+        'cites. A few '
         'short consequences proved here and attributed to no work have no flag. When a preprint is '
         'published, its bibliography entry becomes a journal article, and the results that rest on '
         'it change flag at the next build. The editor can set the flag of a result whose sources do '
@@ -1449,12 +1463,12 @@ def main():
     # Every proof is shown under its statement, folded (click its heading to open
     # it), so that the statements can be scanned; the MyST site does the same
     # (myst/tools/site_map.py). A proof that the sources give elsewhere (the proof
-    # of a reproduced preprint's main result, after the lemmas it uses, or a proof
-    # that one Proofs entry gives of another's statement) is moved under its
-    # statement, and a short note stays where it was. A proof on a page for readers
-    # also shows, inside it, the statements of the Proofs entries that it uses, each
-    # with its proofs (site_map.cited_from_proofs()), so that the full argument is
-    # on the page of the statement. Each Proofs entry opens with its roadmap.
+    # of a reproduced preprint's main result, after the lemmas it uses, whether the
+    # result is stated in the preprint or at the head of the entry) is moved under its
+    # statement, and a short note stays where it was. A proof outside the reproduced
+    # parts also shows, inside it, the statements of the reproduced parts that it uses,
+    # each with its proofs (site_map.cited_from_proofs()), so that the full argument is
+    # under the statement. Each reproduced part opens with its roadmap (below).
     src = site_map.read(ROOT)
     page_of_file = {e["file"]: e["label"].replace(":", "-") + ".html" for e in src["entries"]}
     wrapper_of, page_of_proof = {}, {}
@@ -1521,7 +1535,7 @@ def main():
             if u in cited_html:
                 content.append(frag(cited_html[u])[0])
                 shown += 1
-    print(f"showed {shown} statements of the Proofs entries, with their proofs, inside the proofs that cite them")
+    print(f"showed {shown} statements of the reproduced parts, with their proofs, inside the proofs that cite them")
 
     # The proofs given away from their statements, moved under them.
     moved = 0
@@ -1582,30 +1596,7 @@ def main():
         if soup is None or name not in folded_pages:
             continue
         main_text = soup.find("div", class_="main-text")
-        if stem in site_map.proof_entries(src):
-            nav = frag('<nav class="dep-links proved-here" aria-label="About this entry">'
-                       f'<p>{note_row}</p></nav>')
-            first = main_text.find("h2") if main_text else None
-            if first is not None and not soup.find("nav", class_="proved-here"):
-                first.insert_before(nav[0])
-                # The roadmap of the entry, drawn by the widget that the MyST version also
-                # uses (myst/widgets/entry-roadmap.mjs), after the block above.
-                roadmap = site_map.roadmap(src, stem, "latex")
-                widget = ROOT.parent / "myst" / "widgets" / "entry-roadmap.mjs"
-                if roadmap and widget.exists():
-                    (SITE / "widgets").mkdir(exist_ok=True)
-                    shutil.copy(widget, SITE / "widgets" / widget.name)
-                    data = json.dumps(roadmap, ensure_ascii=False).replace("</", "<\\/")
-                    block = frag(
-                        '<div id="entry-roadmap"></div>'
-                        f'<script type="application/json" id="entry-roadmap-data">{data}</script>'
-                        '<script type="module">import roadmap from "./widgets/entry-roadmap.mjs";'
-                        'const data=JSON.parse(document.getElementById("entry-roadmap-data").textContent);'
-                        'roadmap.render({model:{get:k=>k==="data"?data:undefined},'
-                        'el:document.getElementById("entry-roadmap")});</script>')
-                    for node in reversed(block):
-                        nav[0].insert_after(node)
-        elif main_text is not None and not soup.find("p", class_="fold-note"):
+        if main_text is not None and not soup.find("p", class_="fold-note"):
             where = main_text.find("p", class_="source-links") or main_text.find("p", class_="msc-path") \
                 or main_text.find("h1")
             if where is not None:
@@ -1631,32 +1622,38 @@ def main():
         soup.body.append(script)
     print(f"folded {folded} proofs, on {len(folded_pages)} pages")
 
-    # The Proofs entries are proofs sections: a label under the title says so and
-    # names the sections whose results rest on them, and the table of contents marks
-    # them. The MyST site labels them alike (myst/tools/site_map.py).
-    proof_pages = {page_of_file[stem] for stem in site_map.proof_entries(src) if stem in page_of_file}
-    for stem in sorted(site_map.proof_entries(src)):
-        soup = pages.get(page_of_file.get(stem))
-        main_text = soup.find("div", class_="main-text") if soup else None
-        heading = main_text.find(["h1", "h2"]) if main_text else None
-        if heading is None or main_text.find("p", class_="proofs-section"):
+    # Each reproduced part of an entry opens with its roadmap, drawn by the widget that
+    # the MyST version also uses (myst/widgets/entry-roadmap.mjs): after the paragraph
+    # that introduces the part, before its first subsection.
+    widget = ROOT.parent / "myst" / "widgets" / "entry-roadmap.mjs"
+    drawn = 0
+    for k, part in enumerate(src["parts"]):
+        soup = pages.get(page_of_file.get(part["file"]))
+        roadmap = site_map.roadmap(src, part["label"], "latex")
+        head = soup.find(id=part["label"]) if soup else None
+        if head is None or roadmap is None or not widget.exists():
             continue
-        targets = [f'<a href="{html.escape(items[t]["page"])}">Section&nbsp;{items[t]["num"]}</a>'
-                   for t in site_map.proofs_label_targets(src, stem) if t in items]
-        text = "This page holds full proofs."
-        if targets:
-            text = ("This page holds in full the proofs of results stated in "
-                    + (", ".join(targets[:-1]) + " and " + targets[-1] if len(targets) > 1 else targets[0])
-                    + ", which also show them under their statements.")
-        heading.insert_after(frag(f'<p class="proofs-section"><b>{site_map.PROOFS_LABEL}</b>'
-                                  f'{text}</p>')[0])
-    marked = 0
-    for soup in pages.values():
-        for a in soup.select("nav.toc a[href]"):
-            if a["href"].split("#")[0] in proof_pages and not a.find("span", class_="toc-proofs"):
-                a.append(frag('<span class="toc-proofs">proofs</span>')[0])
-                marked += 1
-    print(f"labelled {len(proof_pages)} Proofs entries as proofs sections ({marked} table-of-contents links)")
+        if head.name not in ("h1", "h2", "h3", "h4"):
+            head = head.find_parent(["h1", "h2", "h3", "h4"]) or head
+        after = head.find_next(["h2", "h3"])
+        (SITE / "widgets").mkdir(exist_ok=True)
+        shutil.copy(widget, SITE / "widgets" / widget.name)
+        data = json.dumps(roadmap, ensure_ascii=False).replace("</", "<\\/")
+        block = frag(
+            f'<div class="entry-roadmap" id="entry-roadmap-{k}"></div>'
+            f'<script type="application/json" id="entry-roadmap-data-{k}">{data}</script>'
+            '<script type="module">import roadmap from "./widgets/entry-roadmap.mjs";'
+            f'const data=JSON.parse(document.getElementById("entry-roadmap-data-{k}").textContent);'
+            'roadmap.render({model:{get:k=>k==="data"?data:undefined},'
+            f'el:document.getElementById("entry-roadmap-{k}")}});</script>')
+        if after is not None:
+            for node in block:
+                after.insert_before(node)
+        else:
+            for node in reversed(block):
+                head.insert_after(node)
+        drawn += 1
+    print(f"drew the roadmaps of {drawn} reproduced parts")
 
     # Interactive figures: a figure fig:NAME is followed by the widget
     # myst/widgets/NAME.mjs when there is one, as on the MyST site (tools/site_map.py).
