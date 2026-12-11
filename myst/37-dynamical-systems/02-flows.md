@@ -7,13 +7,15 @@ on compact spaces. The basic objects and morphisms are the following.
 :::{prf:definition} Flow
 :label: def-flow
 
-Let $G$ be a topological group. A *$G$-flow* is a compact space $X$ together
-with a continuous action $G\times X\to X$, $(g,x)\mapsto gx$. If $X$ and $Y$
+Let $G$ be a topological group. A *$G$-flow* is a nonempty compact space $X$
+together with a continuous action $G\times X\to X$, $(g,x)\mapsto gx$. If $X$ and $Y$
 are $G$-flows, a *$G$-map* is a continuous map $\varphi\colon X\to Y$ such
 that $\varphi(gx)=g\varphi(x)$ for all $g\in G$ and $x\in X$. A *subflow* of
 $X$ is a nonempty closed $G$-invariant subset of $X$. A $G$-flow $Y$ is a
 *factor* of $X$ if there is a surjective $G$-map $X\to Y$, and $X$ and $Y$ are
-*isomorphic* if there is a bijective $G$-map $X\to Y$.
+*isomorphic* if there is a bijective $G$-map $X\to Y$. Flows are nonempty
+(Section 1(A) of {cite}`KPT2005`); the empty space has neither a minimal
+subflow nor a fixed point.
 :::
 
 :::{prf:remark}

@@ -32,7 +32,7 @@ connected.
 :::{prf:proposition}
 :label: prop-maximal-chains
 
-Let $X$ be a compact space.
+Let $X$ be a nonempty compact space.
 
 1. Every maximal chain $c$ is a closed subset of $\mathrm{Exp}(X)$. It
    contains $X$, and it has a least element, which is a singleton
@@ -48,8 +48,8 @@ Let $X$ be a compact space.
 :::{prf:proof}
 (1) The relation $A\subseteq B$ is closed in
 $\mathrm{Exp}(X)\times\mathrm{Exp}(X)$, so the closure of a chain is a chain,
-and a maximal chain is closed. The set $X$ is comparable with every member of
-$c$, so $X\in c$. The intersection $F_0$ of all members of $c$ is nonempty by
+and a maximal chain is closed. The set $X$, which belongs to $\mathrm{Exp}(X)$
+because it is nonempty, is comparable with every member of $c$, so $X\in c$. The intersection $F_0$ of all members of $c$ is nonempty by
 compactness and comparable with every member, so $F_0\in c$. If $x\in F_0$,
 then $\{x\}$ is contained in every member of $c$, so $\{x\}\in c$ and
 $F_0=\{x\}$. Statement (2) is due to Uspenskij; see also
@@ -133,7 +133,8 @@ $\mathrm{Homeo}(X)$ is not the natural action on $X$
 :::{prf:remark} Connected chains
 :label: rem-connected-chains
 
-If $X$ is connected, the connected maximal chains form a nonempty, closed,
+If $X$ is connected and has more than one point, the connected maximal chains
+form a nonempty, closed,
 invariant subset of $\Phi(X)$, so $\Phi(X)$ is not minimal. For the interval,
 the circle and the Lelek fan, the universal minimal flow of the homeomorphism
 group can be realised inside this subspace {cite}`GutmanTsankovZucker2021`; see

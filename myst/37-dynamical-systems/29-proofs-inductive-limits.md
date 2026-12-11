@@ -10,7 +10,9 @@ the statements of the main results and the notation they use. The preprint has
 not been refereed. Each result of [](#sec-inductive-limits) is proved under its statement there, from those of the preprint; the last subsection proves the remaining main results of the preprint. Where the encyclopaedia requires a reference that only points to another
 statement to say so, the reproduced text is amended: here, the proof of
 {prf:ref}`thm-ind-oliver` refers to the hypotheses of
-{prf:ref}`thm-ind-main` with “compare”.
+{prf:ref}`thm-ind-main` with “compare”; and the space is required to be
+nonempty in the statements that these groups admit no free action on a
+compact space, since every group acts freely on the empty space.
 
 (sec-ind-main-results)=
 ## Main results of the preprint
@@ -100,13 +102,13 @@ assertion answers Pestov's Question 4.
 For each of the five classical limits, every jointly continuous action
 on a nonempty compact Hausdorff space has a point with nontrivial
 stabiliser. Consequently, none of these $k_\omega$-groups admits a free
-action on a compact space. Nevertheless, the free locus in $M(G)$ is a
+action on a nonempty compact space. Nevertheless, the free locus in $M(G)$ is a
 proper dense $G_\delta$ and has full measure for every invariant Radon
 probability measure.
 :::
 
 Question 4 asks whether Veech's theorem, that every locally compact
-group admits a free action on a compact space, extends to
+group admits a free action on a nonempty compact space, extends to
 $k_\omega$-groups {cite}`Pestov2007`, p. 440;
 {prf:ref}`thm-ind-free-intro` shows that it does not.
 Nonfreeness follows from McGibbon's theorem on maps from infinite
@@ -947,7 +949,7 @@ Let $G$ be any of the five classical limits. Every nonempty compact
 Hausdorff $G$-flow has a point fixed by a nonidentity involution. For
 $\operatorname{SU}(\infty)$ one may take $a=\operatorname{diag}(-1,-1,1,\ldots)$, and for the
 other groups one may take its image under the embeddings used below.
-Consequently, none of the five groups admits a free compact action, and
+Consequently, none of the five groups admits a free action on a nonempty compact space, and
 their universal minimal actions are nonfree.
 :::
 
