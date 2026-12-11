@@ -230,4 +230,5 @@ stem	primary	secondary	note
 54-general-topology/01-baire-category	54E52	54H05 03E15	G-delta, nowhere dense, meagre and comeagre sets; Baire spaces
 54-general-topology/02-polish-spaces	54E50	54E52 03E15	
 54-general-topology/03-compact-metrizable-classification	54E45	03E15 54F15	homeomorphism of compact metrizable spaces under Borel reducibility
-54-general-topology/04-automatic-continuity	54H11	22A05 54E52	
+54-general-topology/04-perfect-sets	54H05	03E15 54E50	perfect sets, the Cantor-Bendixson theorem and Cantor sets, as in descriptive set theory; schemes in complete metric spaces (54E50)
+54-general-topology/05-automatic-continuity	54H11	22A05 54E52	

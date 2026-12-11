@@ -323,6 +323,32 @@
   }
  },
  {
+  "decl": "AccPt",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Defs/Filter.lean",
+  "kind": "def",
+  "line": 289,
+  "labels": [
+   "def:accumulation-point"
+  ],
+  "sha256": "8ee7501edefbb79ef4a24cd98b3d307d0b7aa17cd304eebc640323e5aa0413b9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AccPt.nhds_inter",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Perfect.lean",
+  "kind": "theorem",
+  "line": 65,
+  "labels": [
+   "prop:preperfect-basic"
+  ],
+  "sha256": "c54eabe81128722cb1b0764fd3a8323298d291f3be5170dbdea034ac6b64dc0c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "BaireMeasurableSet",
   "source": "mathlib",
   "file": "Mathlib/Topology/Baire/BaireMeasurable.lean",
@@ -437,6 +463,149 @@
    "thm:baire-locally-compact"
   ],
   "sha256": "054e1910d92aca29f08644c64ef30ecb1aa86662a0e22d97311b41c8af4361f1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CantorScheme.Antitone",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CantorScheme.lean",
+  "kind": "def",
+  "line": 62,
+  "labels": [
+   "def:scheme"
+  ],
+  "sha256": "7aaaadb28b8c6bc4159041214133a05ab5a22e7f13bee714e1fb0f6e312dcedf",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CantorScheme.Antitone.closureAntitone",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CantorScheme.lean",
+  "kind": "theorem",
+  "line": 86,
+  "labels": [
+   "prop:induced-map"
+  ],
+  "sha256": "5bb2ec6dc7312ea7f0f68ae1b241c1a7ad80c029a008444daa09d27929211b57",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CantorScheme.ClosureAntitone",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CantorScheme.lean",
+  "kind": "def",
+  "line": 67,
+  "labels": [
+   "def:scheme"
+  ],
+  "sha256": "d3ee8b4168f8d2b0cc6a95f6258d1cbd900f4dd7f94d93207e83f8d2c119ecd0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CantorScheme.ClosureAntitone.antitone",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CantorScheme.lean",
+  "kind": "theorem",
+  "line": 83,
+  "labels": [
+   "prop:induced-map"
+  ],
+  "sha256": "944a92469d71229ded8cb76cc2b52b6ed3e0e3a558df333ab5c362a73a49b55f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CantorScheme.ClosureAntitone.map_of_vanishingDiam",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CantorScheme.lean",
+  "kind": "theorem",
+  "line": 157,
+  "labels": [
+   "prop:induced-map"
+  ],
+  "sha256": "d404e00d1c84589eafe6617c82cd108a3991084f1715742cb1a87f1a664d48e1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CantorScheme.Disjoint",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CantorScheme.lean",
+  "kind": "def",
+  "line": 71,
+  "labels": [
+   "def:scheme"
+  ],
+  "sha256": "3483cac57d21df83bccebd90a94d73ceca0341db70e89628e527a2403fe72d13",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CantorScheme.Disjoint.map_injective",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CantorScheme.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "prop:induced-map"
+  ],
+  "sha256": "c4a6764fedc37c1c1d7f158c604d63b658554bba4cff362036d6d4c625e08f95",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CantorScheme.VanishingDiam",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CantorScheme.lean",
+  "kind": "def",
+  "line": 118,
+  "labels": [
+   "def:scheme"
+  ],
+  "sha256": "b8e3af342459a73d6990b2e165b0ec3b60c7a18c1d69091b4b86918b636545de",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CantorScheme.VanishingDiam.map_continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CantorScheme.lean",
+  "kind": "theorem",
+  "line": 138,
+  "labels": [
+   "prop:induced-map"
+  ],
+  "sha256": "7ee05cd2b0052c16a7b441f0cda22d9afdb3c213a01ea99c386dc9546fdcc101",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CantorScheme.inducedMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CantorScheme.lean",
+  "kind": "def",
+  "line": 56,
+  "labels": [
+   "def:induced-map"
+  ],
+  "sha256": "09a22eafff9770cc0db91d750f25718de034bb64a45c1c9d8ec674d8756f7b96",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CantorScheme.map_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CantorScheme.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "def:induced-map"
+  ],
+  "sha256": "07cfda70be4671edab724794042af8b47a8bb7befa3c7c16cfb254cf49bb3f74",
   "group": 2,
   "review": "Mathlib"
  },
@@ -697,6 +866,19 @@
    "prop:baire-countable"
   ],
   "sha256": "953d85106c9e47bbbb7e0371ecb5e73bb8c2a92fb4c8042ef332f465273b6c6a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsClosed.exists_nat_bool_injection_of_not_countable",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Perfect.lean",
+  "kind": "theorem",
+  "line": 136,
+  "labels": [
+   "cor:uncountable-polish"
+  ],
+  "sha256": "2d16353317098dd0974c42d43857b23883dfc65dac0663dc79a1519d7311a0e4",
   "group": 2,
   "review": "Mathlib"
  },
@@ -1208,6 +1390,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsOpen.perfect_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Perfect.lean",
+  "kind": "theorem",
+  "line": 142,
+  "labels": [
+   "prop:perfect-space"
+  ],
+  "sha256": "80eff7efc180587fa339fd22ad0dac4a60bf4b118828dbc9ec79b4fa1fc8f1ae",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsOpen.preperfect",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Perfect.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "prop:perfect-space"
+  ],
+  "sha256": "c6ca81332dba161bacc8f01bab643a4c3cf18383c5fe8b57f3627beb15c39b8e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsOpenQuotientMap.baireSpace",
   "source": "mathlib",
   "file": "Mathlib/Topology/Baire/Lemmas.lean",
@@ -1217,6 +1425,19 @@
    "prop:baire-subspaces"
   ],
   "sha256": "a5dcde159f17a28d0234def6e2144b248c5bc2698111063821f842318eae13b3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsPreconnected.preperfect_of_nontrivial",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Perfect.lean",
+  "kind": "lemma",
+  "line": 192,
+  "labels": [
+   "prop:perfect-space"
+  ],
+  "sha256": "374f345798b042549adc23e05ecfbd184d6c082d88fcb07ba13ece38690acfce",
   "group": 2,
   "review": "Mathlib"
  },
@@ -1325,6 +1546,97 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Perfect",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Perfect.lean",
+  "kind": "structure",
+  "line": 84,
+  "labels": [
+   "def:perfect-set"
+  ],
+  "sha256": "28719bc1ccc2552a46c61eca267e18e58771558857cd4374cd2d9dd4b552ebb5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Perfect.closure_nhds_inter",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Perfect.lean",
+  "kind": "theorem",
+  "line": 161,
+  "labels": [
+   "prop:preperfect-basic"
+  ],
+  "sha256": "b0f100a9c5daef0262ae1014cc9884b0c82bde8a97b10b6c50adde5cd4f54142",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Perfect.exists_nat_bool_injection",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Perfect.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "thm:perfect-cantor"
+  ],
+  "sha256": "54b3f0781606418ca1f46d5faef79a7e379e89a55b8d985d9576a00f029c2c90",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Perfect.small_diam_splitting",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Perfect.lean",
+  "kind": "theorem",
+  "line": 61,
+  "labels": [
+   "lem:perfect-small-diam-splitting"
+  ],
+  "sha256": "d145001782d6a53980364eafd22f0c2b08626e6e7124ca0cfaebf4f9933aca4c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Perfect.splitting",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Perfect.lean",
+  "kind": "theorem",
+  "line": 171,
+  "labels": [
+   "lem:perfect-splitting"
+  ],
+  "sha256": "746d1bc82d05a7c7229cc06224fe19ab370daec640703f3b3c38102e94400463",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PerfectSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Perfect.lean",
+  "kind": "class",
+  "line": 103,
+  "labels": [
+   "def:perfect-set"
+  ],
+  "sha256": "402c15db33176e155c410f3331e7f78ec844cd8a633955a88b9eea54411e0d85",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PerfectSpace.univ_perfect",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Perfect.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "def:perfect-set"
+  ],
+  "sha256": "e2449f35322081f461822f415b3f4f0cabf25b77f1a5d78f12f25910cde3560e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "PerfectlyNormalSpace",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/GDelta.lean",
@@ -1334,6 +1646,45 @@
    "prop:closed-gdelta"
   ],
   "sha256": "f70579858ca2619bd12476f2fcb2b7d4f93f3401ac1f9dca4e1281edd876b4db",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Preperfect",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Perfect.lean",
+  "kind": "def",
+  "line": 77,
+  "labels": [
+   "def:preperfect"
+  ],
+  "sha256": "b0bb95d74b865731d23b90cb80fb298a2f21a4dc2e7ecc982d6ab6daa87b9d14",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Preperfect.open_inter",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Perfect.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "prop:preperfect-basic"
+  ],
+  "sha256": "a5d8980327190151f8b7d99681cdf2c1e86a355d706eda411e1d55760d7edfd5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Preperfect.perfect_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Perfect.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "prop:preperfect-basic"
+  ],
+  "sha256": "cf6ede9d3c3e8059cb9a6256af205b5ae7aac5f1b4c529321f8c691ac006c0cc",
   "group": 2,
   "review": "Mathlib"
  },
@@ -1455,6 +1806,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "accPt_iff_nhds",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ClusterPt.lean",
+  "kind": "theorem",
+  "line": 209,
+  "labels": [
+   "def:accumulation-point"
+  ],
+  "sha256": "0c717dd970947366459f864535b89bf75d0b8600445e30065826e7d12cca7e55",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "baireSpace_iff_interior_iUnion_eq_empty",
   "source": "mathlib",
   "file": "Mathlib/Topology/Baire/Lemmas.lean",
@@ -1490,6 +1854,110 @@
    "thm:uniform-boundedness"
   ],
   "sha256": "402f292a1ae944ae46cf129bc67429888d807a2041fad9e6ce2298fe0ceccf3e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cantorSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/CantorSet.lean",
+  "kind": "def",
+  "line": 57,
+  "labels": [
+   "def:cantor-set"
+  ],
+  "sha256": "5dbaf682afd6862c4de41b90b5c433d813c2e1c0516d3564d6e841c31b41e78d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cantorSetEquivNatToBool",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/CantorSet.lean",
+  "kind": "def",
+  "line": 323,
+  "labels": [
+   "thm:cantor-set-homeomorphic"
+  ],
+  "sha256": "8855370925f159028aedfa704a12ac2047eb7faf2a53b51ac73c62043bf141ed",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cantorSetHomeomorphNatToBool",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/CantorSet.lean",
+  "kind": "def",
+  "line": 345,
+  "labels": [
+   "thm:cantor-set-homeomorphic"
+  ],
+  "sha256": "eb48b4b50d5aac75b7a12da3dfac885bc0b07b53cd4c4d8a69c0815ef75d52d6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cantorSet_eq_union_halves",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/CantorSet.lean",
+  "kind": "theorem",
+  "line": 105,
+  "labels": [
+   "prop:cantor-set-basic"
+  ],
+  "sha256": "de792bf53603ab806459ce9dd67a5066024c644f366a3a8530a7aff7f1f383d3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cantorSet_eq_zero_two_ofDigits",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/CantorSet.lean",
+  "kind": "theorem",
+  "line": 305,
+  "labels": [
+   "thm:cantor-set-ternary"
+  ],
+  "sha256": "36b0b78c51189fb5d14cdb51f420302b9e534adee852bdf197c069be329df49f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cantorSet_subset_unitInterval",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/CantorSet.lean",
+  "kind": "lemma",
+  "line": 101,
+  "labels": [
+   "prop:cantor-set-basic"
+  ],
+  "sha256": "e05e02d6105a74f016f31086dc122978fb317afbd173b38a6e0ff67ea2ffec3b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cantorSpaceHomeomorphNatToCantorSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/CantorSet.lean",
+  "kind": "def",
+  "line": 350,
+  "labels": [
+   "prop:cantor-space-power"
+  ],
+  "sha256": "833eaea7c7a424058babb3928dbde227a70515094a6ad79f485ba5e0adca916b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cantorToTernary_ne_one",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/CantorSet.lean",
+  "kind": "theorem",
+  "line": 252,
+  "labels": [
+   "thm:cantor-set-ternary"
+  ],
+  "sha256": "346d6ebeb982e65c5695fc4239336014aa90ef215016c2ad6d81500a5a3b017a",
   "group": 2,
   "review": "Mathlib"
  },
@@ -1716,6 +2184,20 @@
   "review": "Mathlib"
  },
  {
+  "decl": "exists_countable_union_perfect_of_isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Perfect.lean",
+  "kind": "theorem",
+  "line": 224,
+  "labels": [
+   "thm:cantor-bendixson",
+   "thm:cantor-bendixson-second-countable"
+  ],
+  "sha256": "38927e2890528f544a3f045cd3a7a97484fd3301313ac121a275025a646dca42",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "exists_extension_norm_eq",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Module/HahnBanach.lean",
@@ -1725,6 +2207,19 @@
    "thm:hahn-banach"
   ],
   "sha256": "0cd1605d6938ac84e1f4ada766fdd90cb77b6d845dc36d812107b66d23e30cec",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "exists_perfect_nonempty_of_isClosed_of_not_countable",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Perfect.lean",
+  "kind": "theorem",
+  "line": 259,
+  "labels": [
+   "cor:perfect-subset-closed"
+  ],
+  "sha256": "73197a2b06c41a63a64a9b418325036091826e053dc74c1d2fd3a54d1fd9535b",
   "group": 2,
   "review": "Mathlib"
  },
@@ -1807,6 +2302,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isClosed_cantorSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/CantorSet.lean",
+  "kind": "lemma",
+  "line": 132,
+  "labels": [
+   "prop:cantor-set-basic"
+  ],
+  "sha256": "d2f136f8bdb41c094f63039a46dcfc2ea9bcbbeb6eb66e74e83fbc21fd15e689",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isClosed_isNowhereDense_iff_compl",
   "source": "mathlib",
   "file": "Mathlib/Topology/GDelta/Basic.lean",
@@ -1816,6 +2324,32 @@
    "prop:nowhere-dense"
   ],
   "sha256": "589c5649f2d555bcb1d921122d5f6f2d911efc8a3923b75a3a930dda48dac92e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isClosed_preCantorSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/CantorSet.lean",
+  "kind": "lemma",
+  "line": 121,
+  "labels": [
+   "prop:cantor-set-basic"
+  ],
+  "sha256": "ac0d54627ef934e55412cf64440045162bbc445f0580b276ee6f1c73cbddeb51",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isCompact_cantorSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/CantorSet.lean",
+  "kind": "lemma",
+  "line": 136,
+  "labels": [
+   "prop:cantor-set-basic"
+  ],
+  "sha256": "64cf13012344258969b01fa41d3a62fd2334d892350eb81453888eec3ccd10ed",
   "group": 2,
   "review": "Mathlib"
  },
@@ -1921,6 +2455,19 @@
    "prop:nowhere-dense"
   ],
   "sha256": "4081cf6913239314b1fd6abf129d39432300eeaaa92b706771bdb68c41b233df",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isOpen_singleton_iff_punctured_nhds",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Neighborhoods.lean",
+  "kind": "theorem",
+  "line": 273,
+  "labels": [
+   "def:accumulation-point"
+  ],
+  "sha256": "ed7f015dfd2a3b36f356f16d06241605c7acc528f2eeb29fa3518cfdc9d045dd",
   "group": 2,
   "review": "Mathlib"
  },
@@ -2042,6 +2589,123 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ofDigits_cantorToTernary",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/CantorSet.lean",
+  "kind": "theorem",
+  "line": 289,
+  "labels": [
+   "thm:cantor-set-ternary"
+  ],
+  "sha256": "ec66e7bb19492b7f13df37816dc24d71630d86c121f718f768270fe2e0edf000",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ofDigits_zero_two_sequence_mem_cantorSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/CantorSet.lean",
+  "kind": "theorem",
+  "line": 149,
+  "labels": [
+   "thm:cantor-set-ternary"
+  ],
+  "sha256": "ab0e7d66d09e19340528cc3b539f79156cbb9f008e88538bdb8d247203083cf7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ofDigits_zero_two_sequence_unique",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/CantorSet.lean",
+  "kind": "theorem",
+  "line": 170,
+  "labels": [
+   "thm:cantor-set-ternary"
+  ],
+  "sha256": "5d1230aee17cd95bcd59becd548d46c36ba01ebf33d6daaccfc7aaf0c7860162",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "perfectSpace_iff_forall_not_isolated",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Perfect.lean",
+  "kind": "theorem",
+  "line": 279,
+  "labels": [
+   "def:perfect-set"
+  ],
+  "sha256": "f1c0f2dae8d29267a205a46af84ac81d3a696a41f677a2aaa61bcc10a0a28097",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "preCantorSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/CantorSet.lean",
+  "kind": "def",
+  "line": 42,
+  "labels": [
+   "def:cantor-set"
+  ],
+  "sha256": "e04f1df7e0dcc30472d12d4eb007284fd6171b422022a8cd9dd6045935aa2b75",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "preCantorSet_antitone",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/CantorSet.lean",
+  "kind": "theorem",
+  "line": 92,
+  "labels": [
+   "prop:cantor-set-basic"
+  ],
+  "sha256": "208070160f31d0a27758ab510560ce765213b2161a354cdba11b57b1c166f543",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "preperfect_iff_nhds",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Perfect.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "def:preperfect"
+  ],
+  "sha256": "9612e6dc086b55042f0dff2aa666569fb55a2188faf2a03f5d7c84d826083659",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "preperfect_iff_perfect_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Perfect.lean",
+  "kind": "theorem",
+  "line": 147,
+  "labels": [
+   "thm:preperfect-iff-perfect-closure"
+  ],
+  "sha256": "8d97f8dbc3cdef65710da0322b75e2bf41a419b6487c2be6b8bb826ed1050428",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "quarter_mem_cantorSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/CantorSet.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "prop:cantor-set-basic"
+  ],
+  "sha256": "e2174404ec79cace07aa4ade982e412a3700bd424ff49be4d5b30c3004bbf0ff",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "residual",
   "source": "mathlib",
   "file": "Mathlib/Topology/GDelta/Basic.lean",
@@ -2077,6 +2741,19 @@
    "prop:comeagre"
   ],
   "sha256": "e4cb7e03cd8b4841584028908a2dd25a7de6557d088b29d72cecdc3fa75978e6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "zero_mem_cantorSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/CantorSet.lean",
+  "kind": "theorem",
+  "line": 90,
+  "labels": [
+   "prop:cantor-set-basic"
+  ],
+  "sha256": "5c26b287a234b949aadcee30ec9a02eda128ab0b0e50de7e167c316431660fef",
   "group": 2,
   "review": "Mathlib"
  },
