@@ -446,7 +446,6 @@ class ModernMath:
             self.proofs_by_file[p["file"]].append(p)
         self.figures = {f["label"]: f for f in self.src["figures"] if f["label"]}
         self.stmt_pos = {s["label"]: i for i, s in enumerate(self.src["statements"])}
-        self.with_parts = {part["file"] for part in self.src["parts"]}
         self.stems = layout.stems()
         self.docs = {}
         for stem in self.stems:
@@ -958,16 +957,13 @@ class Vault:
             aliases.insert(0, title)
         tags = ["modernmath/entry", "msc/" + tag_path(c["primary"])]
         tags += ["msc-secondary/" + tag_path(x) for x in c["secondary"]]
-        is_proofs = stem in mm.with_parts
-        if is_proofs:
-            tags.append("modernmath/proofs-section")
         fm = OrderedDict(
             type="entry", title=title, aliases=aliases,
             area=self.area_folder(area_code(layout.part_of(stem))),
             msc_primary=c["primary"], msc_secondary=c["secondary"],
             section=e["n"], statements=len(sts),
             results_certified=flags.count("certified"), results_published=flags.count("published"),
-            results_preprint=flags.count("preprint"), proofs_section=is_proofs,
+            results_preprint=flags.count("preprint"),
             url=mm.url(stem), latex_url=mm.latex_url(stem), source=mm.source_url(stem),
             tags=tags, cssclasses=["modernmath-entry"])
         ctx = dict(stem=stem, key=key, where=None)
@@ -1320,7 +1316,6 @@ views:
       - note.results_certified
       - note.results_published
       - note.results_preprint
-      - note.proofs_section
   - type: table
     name: Entries by primary code
     groupBy:

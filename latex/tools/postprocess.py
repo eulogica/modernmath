@@ -97,11 +97,6 @@ nav.toc ul.extra-nav{margin-top:1.2em;padding-top:.8em;border-top:1px solid rgba
   border-radius:3px;padding:0 .5em;cursor:pointer}
 .moved-proof{font-size:.85em;color:#4a5560;border-left:3px solid #d5dbe3;padding:.1em .8em;margin:.4em 0 1em}
 .moved-proof p{margin:.2em 0}
-.cited-proof{border-left:3px solid #5b4a8b;background:#f7f6fb;padding:.4em .9em;margin:1em 0 .6em}
-.cited-proof .cited-head{font-weight:600;margin:.2em 0 .4em}
-.cited-proof .theorem_thmcontent,.cited-proof .lemma_thmcontent,.cited-proof .proposition_thmcontent,
-.cited-proof .corollary_thmcontent{font-style:italic}
-.cited-proof .cited-proof-label{margin:.8em 0 .2em}
 .lean-code pre{font-size:.85em;line-height:1.45;padding:.6em .8em;overflow:auto;max-height:36em;white-space:pre;border-radius:3px;margin:.3em 0 .6em}
 details.lean-code-block{margin:.4em 0 .2em}
 details.lean-code-block>summary{cursor:pointer;font-weight:600;color:#2b3540}
@@ -1464,11 +1459,10 @@ def main():
     # it), so that the statements can be scanned; the MyST site does the same
     # (myst/tools/site_map.py). A proof that the sources give elsewhere (the proof
     # of a reproduced preprint's main result, after the lemmas it uses, whether the
-    # result is stated in the preprint or at the head of the entry) is moved under its
-    # statement, and a short note stays where it was. A proof outside the reproduced
-    # parts also shows, inside it, the statements of the reproduced parts that it uses,
-    # each with its proofs (site_map.cited_from_proofs()), so that the full argument is
-    # under the statement. Each reproduced part opens with its roadmap (below).
+    # result is stated in the preprint or earlier in the entry) is moved under its
+    # statement, and a short note stays where it was. A proof cites the statements it
+    # uses by link, as everywhere in ModernMath. Each reproduced part opens with its
+    # roadmap (below).
     src = site_map.read(ROOT)
     page_of_file = {e["file"]: e["label"].replace(":", "-") + ".html" for e in src["entries"]}
     wrapper_of, page_of_proof = {}, {}
@@ -1484,59 +1478,6 @@ def main():
             continue
         for i, w in zip(indices, wrappers):
             wrapper_of[i], page_of_proof[i] = w, name
-    proofs_of = {}
-    for i, p in enumerate(src["proofs"]):
-        if i in wrapper_of:
-            proofs_of.setdefault(p["target"], []).append(i)
-
-    def detached(node, page):
-        """A copy of node for another page: no ids, links within its page made explicit."""
-        node = copy.copy(node)
-        for el in [node] + node.find_all(True):
-            el.attrs.pop("id", None)
-            href = el.get("href")
-            if href and href.startswith("#"):
-                el["href"] = page + href
-        for extra in node.select(".thm_header_hidden_extras, .tag-badge, .status-badge"):
-            extra.decompose()
-        return node
-
-    # The statements and proofs that folded proofs cite, copied before anything moves.
-    cited_html = {}
-    for i, labels in site_map.cited_from_proofs(src).items():
-        for u in labels:
-            if u in cited_html or u not in items:
-                continue
-            page = items[u]["page"]
-            el = pages[page].find(id=u)
-            if el is None:
-                continue
-            head = detached(el.find(class_=re.compile(r"_thmheading$")) or frag("<span></span>")[0], page)
-            body = detached(el.find(class_=re.compile(r"_thmcontent$")) or frag("<div></div>")[0], page)
-            section = section_of.get(page)
-            where = (f', in <a href="{html.escape(page)}">Section&nbsp;{section[0]}</a>'
-                     if section else "")
-            parts = [f'<p class="cited-head"><a href="{html.escape(page)}#{html.escape(u)}">'
-                     f'{head.get_text(" ", strip=True)}</a>{where}.</p>', str(body)]
-            for k in proofs_of.get(u, []):
-                content = wrapper_of[k].find("div", class_="proof_content")
-                if content is not None:
-                    content = detached(content, page_of_proof[k])
-                    content.attrs.pop("style", None)
-                    content["class"] = ["cited-proof-body"]
-                    parts.append('<p class="cited-proof-label"><i>Proof.</i></p>' + str(content))
-            cited_html[u] = '<div class="cited-proof">' + "".join(parts) + "</div>"
-    shown = 0
-    for i, labels in site_map.cited_from_proofs(src).items():
-        content = wrapper_of[i].find("div", class_="proof_content") if i in wrapper_of else None
-        if content is None:
-            continue
-        for u in labels:
-            if u in cited_html:
-                content.append(frag(cited_html[u])[0])
-                shown += 1
-    print(f"showed {shown} statements of the reproduced parts, with their proofs, inside the proofs that cite them")
-
     # The proofs given away from their statements, moved under them.
     moved = 0
     for target, found in site_map.relocated(src).items():

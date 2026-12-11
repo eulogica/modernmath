@@ -279,7 +279,7 @@ def placement(layout, classes, primary):
         if part[:2] != code[:2]:
             problems.append(f"{stem}: its primary code {code} is in the area {code[:2]}-XX; move it "
                             f"to the folder of that area")
-        elif not strand or not (strand.startswith(sub + " ") or strand.startswith(f"Proofs ({sub} ")):
+        elif not strand or not strand.startswith(sub + " "):
             problems.append(f"{stem}: its primary code {code} is in the sub-area {sub}; put it in "
                             f"the strand of {sub} in {part}/part.tex")
         elif sub < last:

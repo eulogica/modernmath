@@ -68,7 +68,6 @@
   <input type="search" id="q" placeholder="Search ModernMath (/)" aria-label="Search ModernMath: statements, entries, areas and classes of MSC2020">
   <label><input type="checkbox" id="defs"> definitions</label>
   <label><input type="checkbox" id="rems"> remarks and examples</label>
-  <label id="pewrap"><input type="checkbox" id="proofsent"> Proofs entries</label>
   <label><input type="checkbox" id="implied"> implied links</label>
   <label id="dirwrap">show <select id="dir"><option value="down">what it rests on</option><option value="up">what rests on it</option><option value="both">both</option></select></label>
   <a id="full" href="#" target="_top">open the full graph</a>
@@ -196,10 +195,9 @@ function wrap(t, n) {
 }
 function overview() {
   const nodes = [], edges = [];
-  const showE = (e) => $("proofsent").checked || !e.proofs;
-  for (const e of DATA.entries) if (showE(e)) {
+  for (const e of DATA.entries) {
     const [a, b] = wrap(`§${e.n} ${e.title}`, 26);
-    nodes.push({ id: "E" + e.n, type: "entry", l1: a, l2: b, w: 182, h: 40, proofs: e.proofs });
+    nodes.push({ id: "E" + e.n, type: "entry", l1: a, l2: b, w: 182, h: 40 });
   }
   const shown = new Set(nodes.map(n => n.id));
   const list = $("implied").checked ? allEntryEdges() : DATA.entryEdges;
@@ -263,7 +261,7 @@ function el(tag, attrs, parent) {
   return e;
 }
 function colours(n) {
-  if (n.type === "entry") return [n.proofs ? css("--rem") : css("--def"), css("--def-e"), 1.4];
+  if (n.type === "entry") return [css("--def"), css("--def-e"), 1.4];
   if (n.type === "area" || n.type === "group") return [css("--grp"), css("--grp-e"), 1.1];
   const s = node[n.id];
   if (s.kind === "definition") return [css("--def"), css("--def-e"), 1.2];
@@ -325,7 +323,6 @@ function draw() {
   crumbs();
   side();
   $("dirwrap").style.display = $("depthwrap").style.display = state.view === "focus" ? "" : "none";
-  $("pewrap").style.display = state.view === "overview" ? "" : "none";
   toHash();
 }
 function hover(id, on) {
@@ -375,11 +372,10 @@ function otherAreas() {
 function side() {
   const s = $("side");
   if (state.view === "overview") {
-    const shown = current.nodes.filter(n => n.type === "entry").length;
     s.innerHTML = `<h2>Overview</h2><p class="note">Each box is an entry of the area; an arrow from one entry to another means that a statement or proof of the second uses a statement of the first, and its thickness grows with the number of such links. Arrows implied by others are removed: ${DATA.entryEdges.length} arrows remain of ${DATA.entryEdgesAll}. Links to other areas are counted below. Click an entry to open it.</p>
-      <p class="note">${shown} entries shown${$("proofsent").checked ? "" : "; the entries of proofs are hidden (tick “Proofs entries” to show them)"}.</p>${legend()}
+      ${legend()}
       <h3>Links to other areas</h3><ul>${otherAreas()}</ul>
-      <h3>Main results of the area</h3><ul>${byNum(DATA.nodes.filter(n => n.main && ($("proofsent").checked || !entry[n.entry].proofs)).map(n => n.id)).map(id => `<li>${link(id)}</li>`).join("")}</ul>`;
+      <h3>Main results of the area</h3><ul>${byNum(DATA.nodes.filter(n => n.main).map(n => n.id)).map(id => `<li>${link(id)}</li>`).join("")}</ul>`;
   } else if (state.view === "entry") {
     const e = entry[state.entry];
     const ns = DATA.nodes.filter(n => n.entry === e.n);
@@ -450,7 +446,7 @@ else $("q").addEventListener("input", () => {
   $("side").innerHTML = `<h2>Search</h2><div id="matches">${hits.map(n => link(n.id)).join("") || "<p class=note>No statement found.</p>"}</div>`;
   for (const b of $("side").querySelectorAll("[data-go]")) b.onclick = () => { $("q").value = ""; state = { view: "focus", entry: node[b.dataset.go].entry, focus: b.dataset.go }; draw(); };
 });
-for (const id of ["defs", "rems", "proofsent", "implied", "dir", "depth"]) $(id).addEventListener("change", draw);
+for (const id of ["defs", "rems", "implied", "dir", "depth"]) $(id).addEventListener("change", draw);
 window.addEventListener("resize", fit);
 window.addEventListener("hashchange", () => { state = fromHash(); draw(); });
 window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", draw);
