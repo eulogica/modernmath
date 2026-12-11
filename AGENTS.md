@@ -282,7 +282,13 @@ way upstream").
 ## MyST version (`myst/`)
 
 * One Markdown file per entry in `myst/<area>/`, with the same file name as its
-  LaTeX twin; the area's introduction is `myst/<area>/index.md`. Each area is a
+  LaTeX twin; the area's introduction is `myst/<area>/index.md`. The front page,
+  `myst/index.md`, is kept short: the search, the map of the areas, the cards of the
+  views and the areas of MSC2020 that hold entries. "How to read ModernMath" and the
+  descriptions of the areas are on the guide, `myst/guide.md` (modernmath.com/guide/),
+  which has no LaTeX twin of its own: in the LaTeX version the same text is in the
+  front matter (`latex/entries/00-modernmath.tex`), so a change to one goes into the
+  other. Each area is a
   folder of the site: modernmath.com/<area>/<entry>, where mystmd drops the
   numbers in front of the folder and file names (modernmath.com/functional-analysis/uniform-convexity/).
   Renaming a file changes its address: add the old address to
@@ -441,7 +447,8 @@ way upstream").
   subtitle of ModernMath), `<link rel="canonical">`, the home-screen icon
   `/apple-touch-icon.png` (from `images/modernmath/apple-touch-icon.png`), and a small
   script that opens links to modernmath.com in the same tab (links to other sites,
-  downloads and clicks with a modifier key keep their behaviour). A page's own
+  downloads and clicks with a modifier key keep their behaviour); `myst/encyclopaedia.css`
+  hides mystmd's "external link" icon on these links. A page's own
   `description` in its front matter is used wherever it is given. Once the whole
   site is built, `head_tags.py --rest` gives the other pages (the LaTeX version and
   its tag pages, the search, the graphs, the atlas, the proof trees and `/msc/`) the

@@ -103,8 +103,9 @@ EXPLORE = [
 
 
 def explore_cards():
-    """The grid of cards for EXPLORE_MARK (mystmd only: the Sphinx check never sees it)."""
-    out = ["::::{grid} 1 2 2 2", ":class: mm-explore", ""]
+    """The grid of cards for EXPLORE_MARK (mystmd only: the Sphinx check never sees it):
+    two to a row on a phone, three on wider screens, so that the six fill two rows."""
+    out = ["::::{grid} 2 3 3 3", ":class: mm-explore", ""]
     for title, url, image, line in EXPLORE:
         out += [f":::{{card}} {title}", f":link: {url}",
                 f"![](../images/modernmath/art/{image})", "^^^", line, ":::", ""]
@@ -561,7 +562,10 @@ def grouped_toc():
     if "        - title:" in text[start:end]:
         return False
     starts = dict(layout.strands())
-    rows = ["  toc:", "    - file: index.md"]
+    # Pages at the top of the folder other than the front page (the guide) stay where
+    # myst.yml puts them, after the front page and before the areas.
+    pages = re.findall(r"^    - file: ((?!index\.md$)[^/\n]+\.md)$", text[start:end], re.M)
+    rows = ["  toc:", "    - file: index.md"] + [f"    - file: {page}" for page in pages]
     group = None
     for stem in layout.stems():
         if stem == layout.FRONT:
@@ -627,7 +631,9 @@ def main():
     text = index.read_text()
     if MARK in text:
         data = json.dumps({"data": site_map.map_data(src, "myst")}, ensure_ascii=False)
-        block = ("## Map of ModernMath\n\n"
+        # The map is wider than the text: it runs into the right margin, which the
+        # front page leaves free (`site: hide_outline` in its front matter).
+        block = ("## The areas\n\n"
                  ":::{anywidget} ./widgets/encyclopaedia-map.mjs\n"
                  ":class: col-page-right\n" + data + "\n:::")
         text = text.replace(MARK, block, 1)

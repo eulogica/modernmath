@@ -370,9 +370,16 @@ def areas(t=None):
 
 
 def areas_markdown():
-    """The children of the root, for the MyST home page."""
-    rows = [f"- [{c[:2]} {title}]({SITE_URL}{url(c)})" + (f" ({plural(m, 'entry', 'entries')})" if m else "")
-            for c, title, m in areas()]
+    """The children of the root that hold entries, for the MyST home page, and a line
+    that sends the reader to the tree of ModernMath for the others."""
+    children = areas()
+    rows = [f"- [{c[:2]} {title}]({SITE_URL}{url(c)}) ({plural(m, 'entry', 'entries')})"
+            for c, title, m in children if m]
+    empty = len(children) - len(rows)
+    if empty:
+        rows += ["", f"The other {plural(empty, 'area', 'areas')} of MSC2020 hold no entries yet; "
+                     f"the [tree of ModernMath]({SITE_URL}{BASE}) shows all {len(children)}, "
+                     "with their sub-areas and subjects."]
     return "\n".join(rows)
 
 
