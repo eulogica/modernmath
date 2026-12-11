@@ -273,8 +273,9 @@ def:scheme:
       Mathlib writes a β-scheme on α as a function A : List β → Set α and builds
       finite sequences by adding letters at the front: the children of A l are
       the sets A (a :: l), and the sequence x|n is PiNat.res x n, the list
-      [x (n-1), ..., x 0]. So A (a :: l) is the set written here A_{s⌢a} for s the
-      reverse of l. VanishingDiam is stated for a PseudoMetricSpace, with the
+      [x (n-1), ..., x 0]. So A (a :: l) is the set indexed here by s followed by
+      a, where s is the reverse of l. VanishingDiam is stated for a
+      PseudoMetricSpace, with the
       extended diameter Metric.ediam.
     checked: 2026-12-11
 
