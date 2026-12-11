@@ -349,11 +349,9 @@ way upstream").
     the preprint or earlier in the entry) is moved under its statement, and a
     note "The proof of Theorem N is shown under its statement" stays where it was
     (`relocated()` in `latex/tools/site_map.py`).
-  * A proof outside the reproduced parts shows, inside it, each statement of a
-    reproduced part in its `\uses` (definitions apart), with that statement's
-    number, a link to it and its proofs, so that the full argument is under the
-    statement (`cited_from_proofs()`). The copies drop the labels of their
-    equations, so references still lead to the originals.
+  * A proof cites the statements it uses by link, as everywhere in ModernMath,
+    whether they are in a reproduced part or not: no statement or proof is copied
+    into another proof.
 * Each reproduced part opens with its roadmap, after the paragraph of its opening
   subsection: the subsections of the part in order, with an arrow from one
   subsection to each subsection that uses one of its results
@@ -365,7 +363,7 @@ way upstream").
   there.
 * All of this is added at build time from the LaTeX sources, by
   `myst/tools/site_map.py` and `postprocess.py`: do not add `:class: dropdown`,
-  copies of proofs or such lists by hand. Give every subsection of a reproduced part
+  moved proofs or such lists by hand. Give every subsection of a reproduced part
   a `\label`, so that the roadmap can link to it.
 * Write maths in titles and in the `.bib` files as TeX, as everywhere else.
   mystmd shows page titles and bibliography entries as plain text, so the same
