@@ -165,6 +165,7 @@ stem	primary	secondary	note
 37-dynamical-systems/27-proofs-stable-kirchberg	37B05	46L40 46L80	
 37-dynamical-systems/28-proofs-unital-kirchberg-af	37B05	46L40 46L35	
 37-dynamical-systems/29-proofs-inductive-limits	37B05	22E65 22C05	
+37-dynamical-systems/30-periodic-points	37C25	37B02	
 46-functional-analysis/01-hahn-banach	46A22	46B10 46A20	
 46-functional-analysis/02-baire-principles	46A30	46A08	uniform boundedness under barrelled spaces
 46-functional-analysis/03-extreme-points	46A55	46B20	the Krein–Milman theorem, not the Krein–Milman property (46B22)

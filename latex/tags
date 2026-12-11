@@ -3986,3 +3986,17 @@ G00T thm:entropy-closure
 G00U thm:entropy-semiconjugacy
 G00V cor:entropy-semiconjugacy
 G00W prop:entropy-metric
+G00X sec:periodic-points
+G00Y def:periodic-point
+G00Z prop:fixed-points
+G010 def:fixed-support
+G011 prop:fixed-support
+G012 prop:periodic-points
+G013 thm:minimal-period
+G014 prop:minimal-period-operations
+G015 prop:periodic-finite
+G016 prop:action-period
+G017 prop:invariant-under-power-preimage
+G018 def:minimal-action
+G019 prop:minimal-action
+G01A prop:topologically-transitive

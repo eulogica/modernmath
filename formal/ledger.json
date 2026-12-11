@@ -1689,6 +1689,279 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Function.Commute.minimalPeriod_of_comp_dvd_lcm",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 368,
+  "labels": [
+   "prop:minimal-period-operations"
+  ],
+  "sha256": "6217fcef067b3a258d6d4c11f71ad09188d376b5e3c63008a1ddcc367c09c5c9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.Commute.minimalPeriod_of_comp_eq_mul_of_coprime",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Lemmas.lean",
+  "kind": "theorem",
+  "line": 72,
+  "labels": [
+   "prop:minimal-period-operations"
+  ],
+  "sha256": "89ca9b64d38ef6c4502e327ad256ab0d14c2b4d22f3dd768e11b4fad645c3fea",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.HasCompactFixedSupport",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/FixedPoints/Support.lean",
+  "kind": "def",
+  "line": 36,
+  "labels": [
+   "def:fixed-support"
+  ],
+  "sha256": "66b15fb77dae62c1ff2cc8ac73ed6b0820ec9edaab489d0ee184e8ad3bca31e6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.HasCompactFixedSupport.comp",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/FixedPoints/Support.lean",
+  "kind": "theorem",
+  "line": 60,
+  "labels": [
+   "prop:fixed-support"
+  ],
+  "sha256": "4390c3816eab04002f5789d84eb5e6cef2f6e8fd791950bf5c11d06f4fe32b4e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.HasCompactFixedSupport.symm",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/FixedPoints/Support.lean",
+  "kind": "theorem",
+  "line": 68,
+  "labels": [
+   "prop:fixed-support"
+  ],
+  "sha256": "83f0100c98853c00e625d55c8b3a87d21b1bf35bceedf72ae62aa94188f2d0d5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.HasCompactFixedSupport_iff'",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/FixedPoints/Support.lean",
+  "kind": "theorem",
+  "line": 41,
+  "labels": [
+   "prop:fixed-support"
+  ],
+  "sha256": "77f7b475a58be0c2c36f469e6c195bd46a72ca2c14de6a798f88f5afc6325fb9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.IsFixedPt",
+  "source": "mathlib",
+  "file": "Mathlib/Logic/Function/Defs.lean",
+  "kind": "def",
+  "line": 217,
+  "labels": [
+   "def:periodic-point"
+  ],
+  "sha256": "31afeecb2532b3400a6c806784cbae326094f777459c94aa449bae8efd96371b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.IsFixedPt.iterate",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/FixedPoints/Basic.lean",
+  "kind": "theorem",
+  "line": 47,
+  "labels": [
+   "prop:fixed-points"
+  ],
+  "sha256": "680067b8e1b7d3206a7fa1dd40e7c77151d14454e781a80b22abbca4e6ddde21",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.IsFixedPt.left_of_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/FixedPoints/Basic.lean",
+  "kind": "theorem",
+  "line": 51,
+  "labels": [
+   "prop:fixed-points"
+  ],
+  "sha256": "34c761fd6a54c9722aee14e0aaef31374e279575ab99f074bf73eeb414af6d3f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.IsPeriodicPt",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "def",
+  "line": 62,
+  "labels": [
+   "def:periodic-point"
+  ],
+  "sha256": "0e83de11c0b8333b199e934d2322b18dbcaf65ccbe8269f2a3d81ce528b39027",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.IsPeriodicPt.add",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 99,
+  "labels": [
+   "prop:periodic-points"
+  ],
+  "sha256": "260f9638f97cd63d46db4774c61d804ab57a2b54518042bb6468da4033abc162",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.IsPeriodicPt.apply_iterate",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "prop:periodic-points"
+  ],
+  "sha256": "f9a320fceca11b9269ed1cd8a91dbd80521fd1fe37410fc0e4a601b506e02316",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.IsPeriodicPt.comp_lcm",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 141,
+  "labels": [
+   "prop:periodic-points"
+  ],
+  "sha256": "415a6359414dab535ecebc4f016f14239916cde167931f170c3d03bf6bb93429",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.IsPeriodicPt.eq_of_apply_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 173,
+  "labels": [
+   "prop:periodic-points"
+  ],
+  "sha256": "cf8a6fe8f68de0d27e401207dfef87000523b6a4691ef50e803a2d306622b7d5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.IsPeriodicPt.gcd",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 157,
+  "labels": [
+   "prop:periodic-points"
+  ],
+  "sha256": "c70c96be50cafe405a659b714a7072d014820270ab66cdf4aa53766b912e6a43",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.IsPeriodicPt.iterate_mod_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 150,
+  "labels": [
+   "prop:periodic-points"
+  ],
+  "sha256": "dc5ab0ef687d4a9fcf792432599114d6410b413d4d721b4e9cfd2647227ffc29",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.IsPeriodicPt.mul_const",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "prop:periodic-points"
+  ],
+  "sha256": "20ae29d99b4edb8eef73976058c696febc0f8c6fa4ac3225e1068b37fbaee388",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.IsPeriodicPt.sub",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "prop:periodic-points"
+  ],
+  "sha256": "92f50370064b5938316d2937f996ead55576b42b9a1264f3b6ffe67bfa1cfc65",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.Semiconj.mapsTo_fixedPoints",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/FixedPoints/Basic.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "prop:fixed-points"
+  ],
+  "sha256": "48506972e94dc29ce5d727f0054e619bfd7ce31dd364f99bb4923274a05b0d37",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.Semiconj.mapsTo_periodicPts",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 237,
+  "labels": [
+   "prop:periodic-points"
+  ],
+  "sha256": "f3df23e1da830b1396314cc574b1c2036f025e7eeb72aecbdf294750a56e9c0d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.Semiconj.mapsTo_ptsOfPeriod",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 187,
+  "labels": [
+   "prop:periodic-points"
+  ],
+  "sha256": "a3f776cac9a2df1abfed964fc98fb7ca4f13bc8d784b02faa617f25011928827",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Function.Semiconj.preimage_dynEntourage",
   "source": "mathlib",
   "file": "Mathlib/Dynamics/TopologicalEntropy/DynamicalEntourage.lean",
@@ -1698,6 +1971,357 @@
    "prop:dynamical-entourage"
   ],
   "sha256": "4d4949be832728ec6629f13a5701169c44f3fe1cd1d4d2afb3ece1f34c738de3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.bijOn_fixedPoints_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/FixedPoints/Basic.lean",
+  "kind": "theorem",
+  "line": 126,
+  "labels": [
+   "prop:fixed-points"
+  ],
+  "sha256": "0c2f8b04a94502f54c40d15d1985da5254bbf827a3bb05ec88dab54421676628",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.bijOn_periodicPts",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Lemmas.lean",
+  "kind": "theorem",
+  "line": 35,
+  "labels": [
+   "prop:periodic-points"
+  ],
+  "sha256": "1f208ca702480af47493cc3e9459cde077c8b55bdb6cb5a766a2f13f1d5160e9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.bijOn_ptsOfPeriod",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 191,
+  "labels": [
+   "prop:periodic-points"
+  ],
+  "sha256": "c0c0f914685a5803db0631a0d0fc655e44956ac19914b31b57cab0dadcc2279b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.fixedPoints",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/FixedPoints/Defs.lean",
+  "kind": "def",
+  "line": 31,
+  "labels": [
+   "def:periodic-point"
+  ],
+  "sha256": "3f0e8b749d9404697a8938c4614f24ed0ea941405dd6c6e6ff4404f7392d8cef",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.fixedPoints_subset_range",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/FixedPoints/Defs.lean",
+  "kind": "theorem",
+  "line": 55,
+  "labels": [
+   "prop:fixed-points"
+  ],
+  "sha256": "ff38e0075a53ad5da4eb26b0bf6e85bf2b5ca6132d242e6cadf1ffaa0b299415",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.fixedPoints_symm",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/FixedPoints/Basic.lean",
+  "kind": "theorem",
+  "line": 101,
+  "labels": [
+   "prop:fixed-points"
+  ],
+  "sha256": "8ab48a0ca6ebb8f6a7cadb36dcd0b869c7514811e57a85fd4305bff3dcf285b5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.fixedSupport",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/FixedPoints/Support.lean",
+  "kind": "def",
+  "line": 29,
+  "labels": [
+   "def:fixed-support"
+  ],
+  "sha256": "6c7dd60d7ba40d6f2040ef973a1272fb3327a51306e42494643eb0bf7718efcf",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.hasCompactFixedSupport_id",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/FixedPoints/Support.lean",
+  "kind": "theorem",
+  "line": 56,
+  "labels": [
+   "prop:fixed-support"
+  ],
+  "sha256": "6d0c703a32805cc4bbb96981a16e75d6e8861f8b7ced55311edbd9e971d2ab2e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.injective_iff_iterate_factorial_card_eq_id",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Lemmas.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "prop:periodic-finite"
+  ],
+  "sha256": "a85154d84451b6b8453191c663ab36b5b2684b29b17b0d573aae86d1bb8f47c0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.injective_iff_periodicPts_eq_univ",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Lemmas.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "prop:periodic-finite"
+  ],
+  "sha256": "e95b592b3e41884c050275024408b1f4d26990305ce96c82ad8ce453a883bc77",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.inter_subset_fixedPoints_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/FixedPoints/Defs.lean",
+  "kind": "theorem",
+  "line": 50,
+  "labels": [
+   "prop:fixed-points"
+  ],
+  "sha256": "28ea685f6e2e6041f0fe63a15ae09566a76a5d9073592fe2b1c96a8e91498114",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.invOn_fixedPoints_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/FixedPoints/Basic.lean",
+  "kind": "theorem",
+  "line": 116,
+  "labels": [
+   "prop:fixed-points"
+  ],
+  "sha256": "96057f27c0d667a4371c7d401ff4389559f6920d012252c2659d68e0d9d79853",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.isPeriodicPt_iff_minimalPeriod_dvd",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 359,
+  "labels": [
+   "thm:minimal-period"
+  ],
+  "sha256": "c191909058d531dbdf091b571e5a61901401a3efc2e1cef0faab1bec4b976d7a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.iterate_injOn_Iio_minimalPeriod",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 316,
+  "labels": [
+   "thm:minimal-period"
+  ],
+  "sha256": "68b8b965d4b315aa37811afee7227883eb7d2f3cec9590010897387def81f4a3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.iterate_mod_minimalPeriod_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 266,
+  "labels": [
+   "thm:minimal-period"
+  ],
+  "sha256": "7d95d245f14b1ded3f914ba8deed36f60edce17c07447b980bc8bfed7074b87a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.mem_periodicPts_iff_isPeriodicPt_factorial_card",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Lemmas.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "prop:periodic-finite"
+  ],
+  "sha256": "f807bba7e599a82d013b3494f1ef1a9805d04e6fcf419e50e7437be17eefcd53",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.minimalPeriod",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "def",
+  "line": 245,
+  "labels": [
+   "def:periodic-point"
+  ],
+  "sha256": "fcbc5a66ee0893d6cdeb2c454b8fc34d4904d8739d9e487caa57db4fab9087c6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.minimalPeriod_apply_iterate",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 294,
+  "labels": [
+   "thm:minimal-period"
+  ],
+  "sha256": "a66f7e6eb7352c4fbe3f70301c1a95058d22e93b920340001a88c2a9d4d8d9a0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.minimalPeriod_eq_one_iff_isFixedPt",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 329,
+  "labels": [
+   "thm:minimal-period"
+  ],
+  "sha256": "e75762d3b864125702eb7d483d8f48abc1d3529509f5206031932d58a7a38f37",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.minimalPeriod_eq_prime_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Lemmas.lean",
+  "kind": "theorem",
+  "line": 39,
+  "labels": [
+   "thm:minimal-period"
+  ],
+  "sha256": "54235bf491bf6758e3de1a57e5750b5fe5d36b899fd57e89328aee44f6400fd4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.minimalPeriod_iterate_eq_div_gcd",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 388,
+  "labels": [
+   "prop:minimal-period-operations"
+  ],
+  "sha256": "bcf82d0df55c2043eaa4bd4ddbcac3e4bf7f9a3d8473d16461a8329eec108b52",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.minimalPeriod_le_card",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Lemmas.lean",
+  "kind": "theorem",
+  "line": 113,
+  "labels": [
+   "prop:periodic-finite"
+  ],
+  "sha256": "d518888351ee539e374988477ea3a73309331b6b97a7dc6cd017e580a3c22f0b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.minimalPeriod_piMap_fintype",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Lemmas.lean",
+  "kind": "theorem",
+  "line": 178,
+  "labels": [
+   "prop:minimal-period-operations"
+  ],
+  "sha256": "9397ddeda340db4335ca24a461ab4d07101a326105183a8f7ec1624d90421c09",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.minimalPeriod_pos_iff_mem_periodicPts",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 280,
+  "labels": [
+   "thm:minimal-period"
+  ],
+  "sha256": "5168e6754d1972b1c1a3296cad3c7022ec5569144f20d780fc28fdfd2d6be01c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.minimalPeriod_prodMap",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Lemmas.lean",
+  "kind": "theorem",
+  "line": 155,
+  "labels": [
+   "prop:minimal-period-operations"
+  ],
+  "sha256": "3071827bc3ba34cd5c3b6af209fcf5f36a91e9ab7c791c6122d15991c6cf06fd",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.periodicPts",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "def",
+  "line": 199,
+  "labels": [
+   "def:periodic-point"
+  ],
+  "sha256": "06e1395ed488d9b22d55239ee9a0027bd3a9a51d3703da732b2545aead44a59b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.ptsOfPeriod",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "def",
+  "line": 180,
+  "labels": [
+   "def:periodic-point"
+  ],
+  "sha256": "9de34b43ba0a5c60150c3186abc23717a59e8614d1910cb33270cf68f5eb3b23",
   "group": 2,
   "review": "Mathlib"
  },
@@ -1737,6 +2361,19 @@
    "prop:nowhere-dense"
   ],
   "sha256": "f0bb5d0bf1f812ad3796ffc9d2ddfee0217c5bfbd73d9ea6062aa4a3dae00181",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.exists_finite_cover_smul",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Minimal.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "prop:minimal-action"
+  ],
+  "sha256": "7cf799552e8499d94717219eac59df5224edea6b0c8ec1e5253861559c630dd8",
   "group": 2,
   "review": "Mathlib"
  },
@@ -2209,6 +2846,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsOpen.dense_of_preimage_smul_invariant",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Transitive.lean",
+  "kind": "theorem",
+  "line": 96,
+  "labels": [
+   "prop:topologically-transitive"
+  ],
+  "sha256": "c79be6c7b0c89d6c035a5f62308b3ce20e714c2d7a25ebff61ef1d060fea3804",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsOpen.exists_smul_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Minimal.lean",
+  "kind": "theorem",
+  "line": 63,
+  "labels": [
+   "prop:minimal-action"
+  ],
+  "sha256": "7df64285e91b2fb9af51bb5cfafa47f21898b1983b605e7763f331dcc37383da",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsOpen.iUnion_preimage_smul",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Minimal.lean",
+  "kind": "theorem",
+  "line": 68,
+  "labels": [
+   "prop:minimal-action"
+  ],
+  "sha256": "586fcc28511d3059356cd9d32ac7543ed27c8e0fd820df5bbe8206333c9db889",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsOpen.iUnion_smul",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Minimal.lean",
+  "kind": "theorem",
+  "line": 73,
+  "labels": [
+   "prop:minimal-action"
+  ],
+  "sha256": "dfa5313d1e95d2c447593858281d5d16cec26beaac2411e77994fdc65a6b0fcd",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsOpen.isGδ",
   "source": "mathlib",
   "file": "Mathlib/Topology/GDelta/Basic.lean",
@@ -2374,6 +3063,150 @@
    "thm:open-mapping-locally-compact"
   ],
   "sha256": "96ffa67e0b2ca41ad14e4b959b95cef618a25483999e2342d85d6bc56de92796",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.IsMinimal",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Minimal.lean",
+  "kind": "class",
+  "line": 40,
+  "labels": [
+   "def:minimal",
+   "def:minimal-action"
+  ],
+  "sha256": "83bf992cf1c0153d23177410a30619832e35d0326edc40779666a30d3fb0440c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.IsTopologicallyTransitive",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Transitive.lean",
+  "kind": "class",
+  "line": 40,
+  "labels": [
+   "def:minimal-action"
+  ],
+  "sha256": "76aefa05921d35331dc71e02cc32c1e761e4e132d8b6fa89ca43826647a7eabe",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.isMinimal_of_pretransitive",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Minimal.lean",
+  "kind": "instance",
+  "line": 58,
+  "labels": [
+   "prop:minimal-action"
+  ],
+  "sha256": "cc93baa5d0d6404ca9a299863bd94cad59a7ea172e2101edcce944a58ddf469b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.isTopologicallyTransitive_iff_dense_iUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Transitive.lean",
+  "kind": "theorem",
+  "line": 61,
+  "labels": [
+   "prop:topologically-transitive"
+  ],
+  "sha256": "d9311bbdb074b0a62cfd87ec232fefb13cb174278ff3ba84c8e7a827ecb76e08",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.isTopologicallyTransitive_iff_dense_iUnion_preimage",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Transitive.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "prop:topologically-transitive"
+  ],
+  "sha256": "32a309d5a14d90e698cb455d2c54c48a7d6ee3e6614d257c638489e843547b44",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.isTopologicallyTransitive_iff_dense_of_preimage_invariant",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Transitive.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "prop:topologically-transitive"
+  ],
+  "sha256": "7b9e9c6744b0cf9208cf83610833885db7abe997b6939cc2bc5bfeee52b4e20d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.isTopologicallyTransitive_of_isMinimal",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Transitive.lean",
+  "kind": "instance",
+  "line": 118,
+  "labels": [
+   "prop:topologically-transitive"
+  ],
+  "sha256": "7e5fc32c444f6bf19baf6385a2943ab600085c3389d71a8b0e28e717efdfd109",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.period",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "def",
+  "line": 557,
+  "labels": [
+   "prop:action-period"
+  ],
+  "sha256": "fba58a0667fed855f7e1778c0d46dda753208ecd4bb5003bba0ac33ac7f9e364",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.period_eq_minimalPeriod",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 562,
+  "labels": [
+   "prop:action-period"
+  ],
+  "sha256": "bb1fc3d06a0a80942730b8e80497c99e93a6b2ba21ba2185f2ab2de2f136d7c2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.pow_smul_eq_iff_period_dvd",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 584,
+  "labels": [
+   "prop:action-period"
+  ],
+  "sha256": "d9e3a27cb85f4c0faa18d8363bda4c10e8a7cce678ef78bcd46476abda7d3f4c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.zpow_smul_eq_iff_period_dvd",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 589,
+  "labels": [
+   "prop:action-period"
+  ],
+  "sha256": "faf2d8aed6a5995de976b5bfaff84e50f77dce26fea881cf740831714b470f78",
   "group": 2,
   "review": "Mathlib"
  },
@@ -2964,6 +3797,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "dense_of_nonempty_smul_invariant",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Minimal.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "prop:minimal-action"
+  ],
+  "sha256": "4dc2f8dc7a768b9954c413b555135b7dfe5d4a090f1af619b59d163d34eae157",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "dense_sInter_of_Gδ",
   "source": "mathlib",
   "file": "Mathlib/Topology/Baire/Lemmas.lean",
@@ -2999,6 +3845,19 @@
    "thm:baire-closed-cover"
   ],
   "sha256": "83c8c781470d788cc3137fef90f9c6de4f485081b91e6172eb36febfe8294b54",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "eq_empty_or_univ_of_smul_invariant_closed",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Minimal.lean",
+  "kind": "theorem",
+  "line": 94,
+  "labels": [
+   "prop:minimal-action"
+  ],
+  "sha256": "68b2077770fda9a70d94a8ae58498b0587a1e04127818c0e3c65ca076127fd5d",
   "group": 2,
   "review": "Mathlib"
  },
@@ -3147,6 +4006,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isClosed_fixedPoints",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/FixedPoints/Topology.lean",
+  "kind": "theorem",
+  "line": 42,
+  "labels": [
+   "prop:fixed-points"
+  ],
+  "sha256": "d219aaf2a2829318efaa1e348219b40ab9727133f5b501ad119d5031db954086",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isClosed_isNowhereDense_iff_compl",
   "source": "mathlib",
   "file": "Mathlib/Topology/GDelta/Basic.lean",
@@ -3182,6 +4054,19 @@
    "prop:cantor-set-basic"
   ],
   "sha256": "64cf13012344258969b01fa41d3a62fd2334d892350eb81453888eec3ccd10ed",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isFixedPt_of_tendsto_iterate",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/FixedPoints/Topology.lean",
+  "kind": "theorem",
+  "line": 35,
+  "labels": [
+   "prop:fixed-points"
+  ],
+  "sha256": "20a21a55e711869560d40ffb81c3f478b0569edc621d6923bd2581e0e928fe19",
   "group": 2,
   "review": "Mathlib"
  },
@@ -3261,6 +4146,19 @@
    "prop:meagre"
   ],
   "sha256": "5ce3dbd1a722ed96fb4bc5a0a4abbb651a0d743d69fa05b8be49243407de1967",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isMinimal_iff_isClosed_smul_invariant",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Minimal.lean",
+  "kind": "theorem",
+  "line": 100,
+  "labels": [
+   "prop:minimal-action"
+  ],
+  "sha256": "59bd456480d5802c5c5c8f1f7774601eb37ecedd61f9e877486921c6791fc0d9",
   "group": 2,
   "review": "Mathlib"
  },
@@ -3573,6 +4471,19 @@
    "prop:comeagre"
   ],
   "sha256": "e4cb7e03cd8b4841584028908a2dd25a7de6557d088b29d72cecdc3fa75978e6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "smul_eq_self_of_preimage_zpow_eq_self",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/FixedPoints/Prufer.lean",
+  "kind": "theorem",
+  "line": 36,
+  "labels": [
+   "prop:invariant-under-power-preimage"
+  ],
+  "sha256": "47b66ad44f7eb39ad307a8d99f3b31365bfdea78a5aa830eb555cd8a8554ab34",
   "group": 2,
   "review": "Mathlib"
  },
