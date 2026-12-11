@@ -298,7 +298,7 @@ aside h2{font-size:24px;line-height:1.15;margin:0 0 4px;font-weight:600}aside .m
 .stmt{font-size:17px;line-height:1.6;overflow-x:auto}.stmt a.ref,.proof a.ref,.chips button{color:var(--accent);cursor:pointer;text-decoration:underline;text-underline-offset:2px}
 .stmt a,.proof a{color:var(--accent)}.equation_label{display:none}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 12px}.chips button{font:500 13px system-ui,sans-serif;text-decoration:none;border:1px solid var(--rule);background:var(--bg);border-radius:6px;padding:6px 9px;min-height:34px}
-.chips button.u{color:var(--warm)}.via{font:400 12px system-ui,sans-serif;color:var(--faint);margin-top:4px}.chips .none{font:400 13px system-ui,sans-serif;color:var(--faint)}
+.chips button.u{color:var(--warm)}.chips.mains{flex-direction:column;align-items:stretch;gap:4px}.chips.mains button{text-align:left;min-height:30px;padding:5px 9px}.chips.mains i{font:italic 400 13px Georgia,serif;color:var(--soft)}.via{font:400 12px system-ui,sans-serif;color:var(--faint);margin-top:4px}.chips .none{font:400 13px system-ui,sans-serif;color:var(--faint)}
 h3{font:600 12.5px/1.3 system-ui,sans-serif;color:var(--soft);margin:18px 0 4px;letter-spacing:.01em}
 details{margin-top:12px}summary{cursor:pointer;font:500 14px system-ui,sans-serif;color:var(--soft);min-height:32px}
 .proof{font-size:15.5px;color:var(--soft);border-left:2px solid var(--rule);padding-left:12px;overflow-x:auto}
@@ -404,7 +404,13 @@ function draw(){
 }
 function bbox(){let a=1e9,b=1e9,c=-1e9,d=-1e9;for(const p of LY.P.values()){a=Math.min(a,p.x-p.w/2);c=Math.max(c,p.x+p.w/2);b=Math.min(b,p.y-p.h/2);d=Math.max(d,p.y+p.h/2)}return a>c?[0,0,1,1]:[a,b,c,d]}
 function fit(first){const r=$('#map').getBoundingClientRect(),[a,b,c,d]=bbox(),pad=40;S.k=Math.min((r.width-pad*2)/(c-a||1),(r.height-pad*2-50)/(d-b||1),1.5);S.x=r.width/2-(a+c)/2*S.k;S.y=(r.height-50)/2-(b+d)/2*S.k;
-  if(first&&S.k<.45){const ms=[...LY.P.values()].filter(p=>p.n.main);const pts=ms.length?ms:[...LY.P.values()].filter(p=>p.y<=b+80);const cx=pts.reduce((s,p)=>s+p.x,0)/pts.length,cy=Math.min(...pts.map(p=>p.y));S.k=.7;S.x=r.width/2-cx*S.k;S.y=90-cy*S.k}
+  // Too wide to read whole: open at reading size, with a main result near the top of the view. Take the
+  // main result with the most boxes in the view below it: the mean of all of them can fall in an empty
+  // stretch between the branches, and then the first view shows nothing.
+  if(first&&S.k<.45){const all=[...LY.P.values()],ms=all.filter(p=>p.n.main),pts=ms.length?ms:all.filter(p=>p.y<=b+80);
+    S.k=.7;const W=r.width/S.k,H=(r.height-50)/S.k,top=90/S.k;let p0=pts[0],most=-1;
+    for(const m of pts){const x0=m.x-W/2,y0=m.y-top;let c=0;for(const p of all)if(p.x>x0&&p.x<x0+W&&p.y>y0&&p.y<y0+H)c++;if(c>most){most=c;p0=m}}
+    S.x=r.width/2-p0.x*S.k;S.y=90-p0.y*S.k}
   apply()}
 function apply(){$('#vp').setAttribute('transform',`translate(${S.x},${S.y}) scale(${S.k})`)}
 function zoom(f,cx,cy){const r=$('#map').getBoundingClientRect();cx??=r.width/2;cy??=r.height/2;const k=Math.max(.08,Math.min(4,S.k*f));S.x=cx-(cx-S.x)*k/S.k;S.y=cy-(cy-S.y)*k/S.k;S.k=k;apply()}
@@ -424,8 +430,8 @@ function chipGroups(es,key,cls,stLabel,prLabel){if(!es.length)return'<div class=
   const row=(xs,l)=>xs.length?`${st.length&&pr.length?`<div class="via">${l}</div>`:''}<div class="chips">${xs.map(e=>chip(e[key],cls)).join('')}</div>`:'';return row(st,stLabel)+row(pr,prLabel)}
 function panel(){
   const n=S.sel&&N.get(S.sel),el=$('#panel');
-  if(!n){const m=mains.map(x=>chip(x.id,'')).join('')||'<span class="none">none</span>';
-    el.innerHTML=`<h2>Reading the map</h2><p class="empty">Main results sit at the top, the statements they rest on below them. <b>Select a box</b> to read the statement: what it rests on turns blue, what uses it turns red. <b>Double-click</b> a box, or choose "Show what it rests on", to keep only its proof tree, the part of the map below it. The <a href="../depgraph/">dependency graph of each area</a> draws the same map area by area, with what rests on each statement as well. Definitions and remarks are hidden until you tick them above.</p><h3>Main results</h3><div class="chips">${m}</div><p class="links"><a href="main/">Their proof trees, one by one</a></p>`;return}
+  if(!n){const m=mains.map(x=>`<button type="button" data-go="${esc(x.id)}" title="${esc(x.name)}">${esc(x.short)}${x.title?` <i>${esc(x.title)}</i>`:''}</button>`).join('')||'<span class="none">none</span>';
+    el.innerHTML=`<h2>Reading the map</h2><p class="empty">Main results sit at the top, the statements they rest on below them. <b>Select a box</b> to read the statement: what it rests on turns blue, what uses it turns red. <b>Double-click</b> a box, or choose "Show what it rests on", to keep only its proof tree, the part of the map below it. The <a href="../depgraph/">dependency graph of each area</a> draws the same map area by area, with what rests on each statement as well. Definitions and remarks are hidden until you tick them above.</p><h3>Main results</h3><div class="chips mains">${m}</div><p class="links"><a href="main/">Their proof trees, one by one</a></p>`;return}
   const ds=(deps[n.id]||[]).filter(e=>N.get(e.s)),us=(users[n.id]||[]).filter(e=>N.get(e.t));
   const links=(n.links||[]).map(([t,h])=>`<a href="${esc(h)}">${esc(t)}</a>`).join('');
   el.innerHTML=`<h2>${esc(n.name)}${n.title?` <span style="font-weight:400;font-style:italic">(${esc(n.title)})</span>`:''}</h2>

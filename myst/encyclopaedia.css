@@ -1,5 +1,12 @@
 /* Styles for the mystmd site, loaded through site.options.style in myst.yml. */
 
+/* The links to the other views of modernmath.com (the tree of MSC2020, the search, the
+   dependency graphs, the proof trees, the atlas, the tag pages and the LaTeX version)
+   are full addresses, since those views are not MyST pages, and mystmd marks every full
+   address with the icon of a link that leaves the site. They open in the same tab
+   (tools/head_tags.py), so they drop the icon; links to other sites keep it. */
+a.link[href^="https://modernmath.com/"] > .link-icon { display: none; }
+
 /* The links after each statement, written by tools/site_map.py at build time. */
 .dep-links {
   font-size: 0.86rem;
@@ -78,8 +85,9 @@ img.mm-hero-dark { display: none; }
 .dark img.mm-hero-light { display: none; }
 .dark img.mm-hero-dark { display: block; box-shadow: 0 10px 28px -14px rgba(0, 0, 0, .8); }
 
-/* The cards that lead to the views of ModernMath, written by tools/site_map.py. */
-.mm-explore { gap: 1.1rem; margin: 1.6rem 0 2.2rem; }
+/* The cards that lead to the views of ModernMath, written by tools/site_map.py: a
+   compact grid, three to a row, with low banners. */
+.mm-explore { gap: .8rem; margin: 1rem 0 2rem; }
 .mm-explore .myst-card { margin: 0; border-radius: 10px; border-color: #e3e6ea;
   box-shadow: 0 1px 2px rgba(1, 44, 104, .06); transition: transform .15s ease,
   box-shadow .15s ease, border-color .15s ease; }
@@ -89,17 +97,16 @@ img.mm-hero-dark { display: none; }
 .mm-explore .myst-card-header p { margin: 0; }
 .mm-explore .myst-card-header picture { display: block; }
 .mm-explore .myst-card-header img { display: block; width: 100%; height: auto;
-  aspect-ratio: 3 / 2; object-fit: cover; margin: 0 !important; }
-.mm-explore .myst-card-body { padding: .15rem .95rem .85rem; font-size: .87rem;
-  line-height: 1.45; color: #4a5560; }
-.mm-explore .myst-card-body p { margin: .3rem 0 0; }
-.mm-explore .myst-card-title { padding-top: .6rem; font-size: 1.02rem; color: #012c68; }
+  aspect-ratio: 5 / 2; object-fit: cover; margin: 0 !important; }
+.mm-explore .myst-card-body { padding: .1rem .8rem .7rem; font-size: .82rem;
+  line-height: 1.4; color: #4a5560; }
+.mm-explore .myst-card-body p { margin: .25rem 0 0; }
+.mm-explore .myst-card-title { padding-top: .5rem; font-size: .95rem; color: #012c68; }
 .dark .mm-explore .myst-card { border-color: #2c333b; }
 .dark .mm-explore .myst-card:hover { border-color: #3fb37a; }
 .dark .mm-explore .myst-card-body { color: #b8c0c8; }
 .dark .mm-explore .myst-card-title { color: #d6e2f5; }
 .dark .mm-explore .myst-card-header img { filter: brightness(.9); }
-@media (max-width: 639px) { .mm-explore .myst-card-header img { aspect-ratio: 2 / 1; } }
 
 /* The editor's monogram in dark mode: a transparent version in light grey and gold
    (images/logicartificialis/monogram-dark.png) instead of the white JPEG. */

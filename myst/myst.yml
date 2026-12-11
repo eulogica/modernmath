@@ -25,6 +25,8 @@ project:
     enumerator: "%s"
   toc:
     - file: index.md
+    # How to read ModernMath, and what each area treats: linked from the front page.
+    - file: guide.md
     - file: 03-mathematical-logic/index.md
       children:
         - pattern: 03-mathematical-logic/[0-9]*.md
@@ -64,6 +66,8 @@ site:
   template: book-theme
   # Links in the bar at the top of every page.
   nav:
+    - title: Guide
+      url: /guide
     - title: Search
       url: https://modernmath.com/search/
     - title: Dependency graphs
