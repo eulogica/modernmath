@@ -142,6 +142,9 @@ jobs:
           python3 -m unittest discover -s latex/tools/tests -p 'test_*.py'
           node --test latex/tools/tests/search.test.mjs
 
+      - name: Link previews for the pages that are not MyST pages
+        run: python3 myst/tools/head_tags.py --rest _site
+
       - name: Check that no raw TeX shows on the built site
         run: python3 latex/tools/check_site.py _site
 
