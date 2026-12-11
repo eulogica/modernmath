@@ -254,8 +254,25 @@ def myst_entry_graph(path, file, title):
     return True
 
 
+def below_banner(lines, title):
+    """The line after the title of an area's introduction, or after the area's banner
+    that myst/tools/site_map.py puts under the title (the {image} blocks with the
+    class mm-area-banner), so that the banner comes first, as a chapter opener."""
+    at = title + 1
+    while True:
+        k = at
+        while k < len(lines) and not lines[k].strip():
+            k += 1
+        if k < len(lines) and lines[k].startswith("```{image}"):
+            end = next((m for m in range(k + 1, len(lines)) if lines[m].startswith("```")), None)
+            if end is not None and any("mm-area-banner" in l for l in lines[k:end]):
+                at = end + 1
+                continue
+        return at
+
+
 def myst_links():
-    """Add the link under the title of each area's introduction in the MyST files."""
+    """Add the link under the title (and banner) of each area's introduction in the MyST files."""
     done = 0
     for part, _, _ in layout.PARTS:
         path = ROOT / layout.myst_rel(f"{part}/00-about")
@@ -267,7 +284,8 @@ def myst_links():
         for i, l in enumerate(lines):
             if l.startswith("# "):
                 url = f"{SITE_URL}/depgraph/{slug(part)}/"
-                lines[i + 1:i + 1] = ["", f"[Dependency graph]({url}) of this area: {LINK_TEXT}."]
+                at = below_banner(lines, i)
+                lines[at:at] = ["", f"[Dependency graph]({url}) of this area: {LINK_TEXT}."]
                 break
         path.write_text("\n".join(lines), encoding="utf-8")
         done += 1
