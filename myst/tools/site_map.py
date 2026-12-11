@@ -601,6 +601,28 @@ def main():
         # The two versions have drifted apart: fail, so that it is fixed before merging.
         sys.exit(1)
 
+    # The banner of each area under the title of its introduction, a light and a dark
+    # version switched in encyclopaedia.css (tools/art/area_art.py draws them).
+    banners = 0
+    for path in intros:
+        code, slug = path.parent.name[:2], path.parent.name[3:]
+        if not (ROOT / "images" / "modernmath" / "art" / "areas" / f"{slug}-banner.svg").is_file():
+            continue
+        lines = path.read_text().split("\n")
+        if any("mm-area-banner" in line for line in lines):
+            continue
+        title = next(i for i, line in enumerate(lines) if line.startswith("# "))
+        name = lines[title][2:].strip()
+        block = []
+        for suffix, theme in (("", "light"), ("-dark", "dark")):
+            block += ["", f"```{{image}} ../../images/modernmath/art/areas/{slug}-banner{suffix}.svg",
+                      f":alt: The area {name}: its code {code} in MSC2020, beside a network of nodes.",
+                      f":class: mm-area-banner mm-area-banner-{theme}", "```"]
+        lines[title + 1:title + 1] = block
+        path.write_text("\n".join(lines))
+        banners += 1
+    print(f"Put the banners of {banners} areas under their titles")
+
     index = MYST / "index.md"
     text = index.read_text()
     if MARK in text:

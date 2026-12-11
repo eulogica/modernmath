@@ -394,9 +394,11 @@ way upstream").
   notation, and add no claims of their own.
 * The logo of ModernMath is not a figure: it is in `images/modernmath/`, drawn as
   vectors in two colours (navy `#012c68`, green `#098a4d`), with no number, label or
-  tag. `logo.svg` is the logo in the header of the MyST site and `logo-dark.svg`,
-  with light lines for the navy, its dark-mode variant (`logo_dark` in
-  `myst/myst.yml`); `icon.svg` is the logo on a white rounded tile, the favicon of
+  tag: a solid navy M with a small green tree under its V, traced from the image the
+  editor chose, with the M drawn as an exact polygon (it replaced an outlined M with
+  roots, whose thin lines were lost at small sizes). `logo.svg` is the logo in the
+  header of the MyST site and `logo-dark.svg`, light grey for the navy and a lighter
+  green, its dark-mode variant (`logo_dark` in `myst/myst.yml`); `icon.svg` is the logo on a white rounded tile, the favicon of
   the LaTeX site, the search and the "Page not found" page and the link to the
   front page at the right of the LaTeX site's header (`add_chrome()` in
   `postprocess.py`); `favicon.ico`, drawn from `icon.svg` (16 to 256 pixels), is the
@@ -418,12 +420,23 @@ way upstream").
   `social-card.jpg` (1200 by 630 pixels, the logo's emblem with the name and subtitle
   of ModernMath) is the `thumbnail` of the MyST front page, which mystmd gives as the
   picture of links to it (`og:image`) and to every page without a picture of its own.
-  The artwork illustrates nothing in the text, so it never goes into an entry.
+  `emblem.jpg` is the uncropped picture of the banner, from which the social cards
+  are drawn. Each area has, in `images/modernmath/art/areas/`, a banner
+  (`<area>-banner.svg`, and `<area>-banner-dark.svg` for dark mode: its code in
+  MSC2020 in large numerals beside a network of nodes drawn from a seed made of the
+  code), which `myst/tools/site_map.py` puts under the title of the area's
+  introduction at build time, and a social card (`<area>-card.jpg`, the emblem with
+  the name of ModernMath and the area's title), the picture of links to the area's
+  pages. `tools/art/area_art.py` draws both from `latex/tools/layout.py` (PARTS): run
+  it when an area is added or renamed; an area without them simply has no banner and
+  the card of the front page. The artwork illustrates nothing in the text, so it
+  never goes into an entry.
 * mystmd writes the `og:image` of a page only as a path within the site and no other
   tags for link previews, and it opens every full address in a new tab, including
   the top menu and the links to the search, the graphs, the atlas and the LaTeX
   version, which are not MyST pages. Right after the MyST build, `myst/tools/head_tags.py`
-  completes the head of every MyST page: `og:image` as a full address,
+  completes the head of every MyST page: `og:image` as a full address (the area's
+  card on the pages of an area that have no picture of their own),
   `twitter:card`, `og:url`, `og:description` (the page's `description`, otherwise the
   subtitle of ModernMath), `<link rel="canonical">`, the home-screen icon
   `/apple-touch-icon.png` (from `images/modernmath/apple-touch-icon.png`), and a small
@@ -433,7 +446,9 @@ way upstream").
 * The editor's mark, monogram, seal and emblem are not figures either: they are
   images in `images/logicartificialis/`, taken from <https://logicartificialis.org>
   and resized, with no number, label or tag. The monogram is under the editor's
-  name on the front page and the title page; the seal and the "Meaning guides"
+  name on the front page and the title page (in dark mode the MyST front page shows
+  `monogram-dark.png`, the same monogram in light grey and gold on a transparent
+  ground, switched in `myst/encyclopaedia.css`); the seal and the "Meaning guides"
   emblem stand side by side, without captions, at the end of the front page
   (MyST: a `list-table` with class `la-emblems`; LaTeX: `\emblem{file}{alt}`, whose
   alt text `postprocess.py` puts on the web page). The mark (`mark.svg`,
