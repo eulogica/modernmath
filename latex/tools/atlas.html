@@ -60,7 +60,6 @@
   .dot.p { fill:var(--pub); } .dot.q { fill:var(--pre); } .dot.c { fill:var(--cert); stroke:var(--ink); stroke-width:1; }
   .dot.D { fill:var(--def); } .dot.R, .dot.E { fill:var(--rem); } .dot.n { fill:var(--soft); }
   .star { fill:var(--bg); fill-opacity:.55; stroke:var(--ink); stroke-width:1.3; vector-effect:non-scaling-stroke; cursor:pointer; }
-  .star.pf { stroke-dasharray:3 2; }
   .link { fill:none; stroke-width:1.4; vector-effect:non-scaling-stroke; opacity:.8; }
   .link.down { stroke:var(--hi); } .link.up { stroke:var(--hi2); }
   text { fill:var(--ink); paint-order:stroke; stroke:var(--bg); stroke-width:3px; stroke-linejoin:round; }
@@ -158,7 +157,7 @@ const dots = d3.select("#dots").selectAll("circle").data(ST).join("circle")
   .on("mouseover", (ev, s) => tip(ev, `<b>${KNAME[s.k]} ${esc(s.n)}</b>${s.t ? " " + esc(s.t) : ""}<br><span class="note">${esc(EN[s.e].t)} · distance ${s.d}</span>`))
   .on("mouseout", untip);
 const stars = d3.select("#stars").selectAll("circle").data(EN).join("circle")
-  .attr("class", e => "star" + (e.p ? " pf" : "")).attr("cx", e => e.x).attr("cy", e => e.y)
+  .attr("class", "star").attr("cx", e => e.x).attr("cy", e => e.y)
   .on("click", (ev, e) => { ev.stopPropagation(); go("entry=" + e.stem); })
   .on("mouseover", (ev, e) => tip(ev, `<b>${esc(e.n)}. ${esc(e.t)}</b><br><span class="note">entry · ${e.c[3]} statements · distance ${e.d}</span>`))
   .on("mouseout", untip);
@@ -403,7 +402,7 @@ function legend() {
     <span class="sw" style="background:var(--cert);box-shadow:0 0 0 1px var(--ink)"></span><span>certified by a proof assistant</span>
     <span class="sw" style="background:var(--def)"></span><span>definition</span>
     <span class="sw" style="background:var(--rem)"></span><span>remark or example</span>
-    <span class="sw star"></span><span>an entry, at the distance of all its statements together (dashed: a Proofs entry)</span>
+    <span class="sw star"></span><span>an entry, at the distance of all its statements together</span>
     <span class="sw" style="background:var(--sun);box-shadow:0 0 0 1px var(--sun-e)"></span><span>the sun: what is formalised</span>
   </div>`;
 }
@@ -436,7 +435,7 @@ function panel() {
   } else if (v === "entry") {
     const e = EN[state.i], a = AR[e.a], s = SB[e.s];
     h = `<h2>${esc(e.n)}. ${esc(e.t)}</h2>
-      <p>${e.p ? `<span class="pill">Proofs entry</span>` : ""}in <button class="lk" data-go="area=${a.slug}">${esc(a.title)}</button> › ${mscl(s.code)}</p>
+      <p>in <button class="lk" data-go="area=${a.slug}">${esc(a.title)}</button> › ${mscl(s.code)}</p>
       <p class="note">${workText(e.w, e.d)}, for all its statements together.</p>
       <p>${e.c[3]} statements: ${e.c[0]} certified, ${e.c[1]} published and ${e.c[2]} only in preprints among the results.</p>
       <p class="links"><a href="${e.h}">Read it</a>${e.l ? `<a href="${e.l}">LaTeX version</a>` : ""}<a href="${a.graph}#entry=${esc(e.stem)}">Dependency graph</a></p>

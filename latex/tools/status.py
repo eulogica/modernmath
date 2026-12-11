@@ -6,7 +6,8 @@ sites (next to the statement, on its tag page, in the proof trees and in the map
 
   certified  (full green)   certified by a proof assistant: a declaration of a formal
                             library (formal/links/) formalises it as stated or in greater
-                            generality, and the library's proofs are machine-checked;
+                            generality, and the library's proofs are machine-checked; or
+                            ModernMath's own Lean code proves it, with a certificate;
   published  (light green)  published in a journal or a book, but not certified;
   preprint   (orange)       only in preprints or manuscripts: neither published nor
                             certified.
@@ -14,7 +15,10 @@ sites (next to the statement, on its tag page, in the proof trees and in the map
 The flag is read off the sources, so it needs no upkeep of its own:
 
   1. certified, if the statement's formal links include the match "same" or
-     "general" (formal/README.md);
+     "general" (formal/README.md), or if it has a certificate that counts: one that
+     certifies all its Lean statements, whose Lean files have not changed since it was
+     issued, and whose Lean statements a person has reviewed (formal/tools/formal.py,
+     read_certificates; LEAN-PLAN.md, "What a certificate is");
   2. otherwise from the works the statement cites (its optional argument and its text):
      preprint if any of them is a preprint, so that a result is orange as soon as some
      part of it rests on a preprint; published if all of them are published;
@@ -101,6 +105,7 @@ def classify(src=None, links=None, types=None):
     src = src or site_map.read(layout.LATEX)
     links = formal.Formal().links if links is None else links
     types = bib_types() if types is None else types
+    certified = formal.certified_labels()
     proof_cites = {}
     for p in src["proofs"]:
         proof_cites.setdefault(p["target"], []).extend(p.get("cites", []))
@@ -109,7 +114,7 @@ def classify(src=None, links=None, types=None):
         if s["kind"] not in RESULTS:
             continue
         label = s["label"]
-        if formal.status(links.get(label, [])) in CERTIFIED_MATCHES:
+        if formal.status(links.get(label, [])) in CERTIFIED_MATCHES or label in certified:
             out[label] = "certified"
             continue
         status = kind_of(s.get("cites", []), types)

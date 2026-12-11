@@ -79,11 +79,11 @@
         k: words(title), x: words(code).concat(["area"], words(slug)), w: 5, order: i });
     });
     d.entries.forEach((e, i) => {
-      const [stem, n, title, area, primary, secondary, , , intro, proofs] = e;
+      const [stem, n, title, area, primary, secondary, , , intro] = e;
       if (intro) return;
       const ar = d.areas[area];
-      out.push({ type: "e", d, i, id: stem, n, title, name: `§${n}`, sub: [proofs ? "Proofs entry" : "", ar ? ar[1] : "", primary].filter(Boolean).join(" · "),
-        k: words(title), x: ["entry", String(n)].concat(words(primary), words(secondary)), w: proofs ? 3.5 : 4, order: 1000 + n });
+      out.push({ type: "e", d, i, id: stem, n, title, name: `§${n}`, sub: [ar ? ar[1] : "", primary].filter(Boolean).join(" · "),
+        k: words(title), x: ["entry", String(n)].concat(words(primary), words(secondary)), w: 4, order: 1000 + n });
     });
     d.statements.forEach((s, i) => {
       const [label, kind, num, title, tag, entry, flag, main] = s;

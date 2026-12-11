@@ -65,8 +65,6 @@ PART_TITLE = {slug: title for slug, title, _ in PARTS}
 
 INPUT = re.compile(r"^\s*\\input\{entries/([^}]+)\}", re.M)
 STRAND = re.compile(r"^%\s*strand:\s*(\S+)\s+(.+?)\s*$", re.M)
-PROOFS = "Proofs"  # a strand whose title starts with this would hold the proofs of its part;
-                   # since 11 December 2026 the proofs of a preprint end the entry that rests on it
 
 
 def part_files(latex_dir=LATEX):

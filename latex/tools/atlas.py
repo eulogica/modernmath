@@ -11,7 +11,9 @@ every number comes from what the two sites already compute.
   * the flags of the results: status.py;
   * the formal links (formal/links/) and, when they are there, the ledger of the Lean
     code (formal/ledger.json, written by formal/tools/ledger.py) and the certificates
-    of ModernMath's Lean proofs (--certificates, the folder certify.py writes);
+    of ModernMath's Lean proofs (formal/tools/formal.py, read_certificates: the folder
+    _certificates that the build fetches from the branch formal-data, or the folder
+    given with --certificates); a stale certificate counts for nothing;
   * the place of each entry in the tree of MSC2020: msc/entries.tsv.
 
 The distance of a statement from the sun is the work that remains before it is
@@ -106,19 +108,11 @@ def jitter(key, salt=""):
 # ------------------------------------------------------------------------ reading
 
 
-def read_certificates(folder):
-    """label -> (coverage, reviewed) from the certificates certify.py writes."""
-    out = {}
-    if not folder:
-        return out
-    for path in sorted(Path(folder).glob("*.json")):
-        try:
-            c = json.loads(path.read_text(encoding="utf-8"))
-        except (OSError, json.JSONDecodeError):
-            continue
-        if c.get("label"):
-            out[c["label"]] = (c.get("coverage", "part"), bool(c.get("reviewed")))
-    return out
+def read_certificates(folder=None):
+    """label -> (coverage, reviewed) from the certificates certify.py writes that are not
+    stale (formal.read_certificates; its default folder when folder is None)."""
+    return {label: (c.get("coverage", "part"), c["reviewed"])
+            for label, c in formal.read_certificates(folder).items() if not c["stale"]}
 
 
 def read_ledger():
@@ -216,18 +210,8 @@ def build(src, flags, links, certs=None, ledger=None, codes=None, titles=None, t
     reach = {label: closure(label, deps, count) for label in st}
     swork = {label: work_of({label}, reach[label], st, count) for label in st}
 
-    starts = dict(layout.strands())
-    proofs, current = set(), False
-    entries = []
-    for e in src["entries"]:
-        if layout.is_intro(e["file"]) or e["file"] == layout.FRONT:
-            current = False
-            continue
-        if e["file"] in starts:
-            current = starts[e["file"]].startswith(layout.PROOFS)
-        if current:
-            proofs.add(e["file"])
-        entries.append(e)
+    entries = [e for e in src["entries"]
+               if not layout.is_intro(e["file"]) and e["file"] != layout.FRONT]
     members = defaultdict(list)
     for s in src["statements"]:
         members[s["file"]].append(s["label"])
@@ -320,7 +304,7 @@ def build(src, flags, links, certs=None, ledger=None, codes=None, titles=None, t
         entry_index[f] = i
         entry_out.append(dict(
             stem=f, n=e["n"], t=site_map.untex(e["title"]), a=ai, s=si, x=n["x"], y=n["y"],
-            d=round(edist[f], 2), w=ework[f], z=round(n["size"], 1), p=f in proofs,
+            d=round(edist[f], 2), w=ework[f], z=round(n["size"], 1),
             m=[primary] + list(secondary),
             c=[flagged.count("certified"), flagged.count("published"), flagged.count("preprint"),
                len(members[f])],
@@ -444,8 +428,7 @@ latex/tools/atlas.py (its docstring says how every number is computed). Commit {
   entries    stem (source file), n (section number), t (title), a and s (area and sub-area,
              as indices), x, y (place on the map), d (distance, 0 to 10), w (remaining work),
              m (MSC2020 codes, primary first), c (certified, published and preprint results,
-             statements), p (an entry of a Proofs strand; there are none since the
-             preprints became the reproduced parts of the entries), h and l (pages of the MyST and LaTeX sites)
+             statements), h and l (pages of the MyST and LaTeX sites)
   statements id (label), k (kind: T theorem, P proposition, C corollary, L lemma,
              D definition, R remark, E example, J conjecture), n (number), t (title),
              e (entry, as an index), g (permanent tag), x, y, d, w, u (the statements it

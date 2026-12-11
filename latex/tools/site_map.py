@@ -24,10 +24,9 @@ part it lies in (its "part"), and parts() lists them.
 
 map_data() turns these into the widget's data, with links for either version, and
 roadmap() the data of the roadmap at the head of each reproduced part
-(myst/widgets/entry-roadmap.mjs). relocated() and cited_from_proofs() tell both
-sites where to show each proof: every proof is shown, folded, under its statement,
-and a proof outside the reproduced parts also shows the statements and proofs that
-it cites from them.
+(myst/widgets/entry-roadmap.mjs). relocated() tells both sites where to show each
+proof: every proof is shown, folded, under its statement, and cites the statements it
+uses by link.
 myst/tools/site_map.py also gives the statements of the MyST version these
 numbers, so that both versions number every statement alike.
 """
@@ -296,30 +295,12 @@ def relocated(src):
     this kind, as (index in src["proofs"], proof). In the sources these are the
     proofs that a reproduced preprint gives of its main results, which come after the
     lemmas they use, whether the result is stated in the preprint or, when the
-    preprint only restated it, at the head of the entry."""
+    preprint only restated it, earlier in the entry."""
     st = {s["label"]: s for s in src["statements"]}
     out = {}
     for i, p in enumerate(src["proofs"]):
         if p["target"] in st and not p["follows"]:
             out.setdefault(p["target"], []).append((i, p))
-    return out
-
-
-def cited_from_proofs(src):
-    """For each proof outside the reproduced parts, the statements of the reproduced
-    parts that it uses, in the order of its \\uses: both sites show each of them, with
-    its proofs, inside the folded proof, so that the full argument is under the
-    statement. Definitions are left out (they are linked). Keyed by the index of the
-    proof in src["proofs"]."""
-    st = {s["label"]: s for s in src["statements"]}
-    out = {}
-    for i, p in enumerate(src["proofs"]):
-        if p["part"]:
-            continue
-        cited = [u for u in p["uses"] if u in st and st[u]["part"]
-                 and st[u]["kind"] != "definition"]
-        if cited:
-            out[i] = cited
     return out
 
 
@@ -396,7 +377,7 @@ def roadmap(src, part, version):
     to another when a statement or proof in the second uses a statement of the first. A
     statement whose proof is in another subsection, such as a main result stated at the
     start, counts as part of the subsection of its proof, which is said to prove it; so
-    does a statement at the head of the entry that the part proves. version is "myst"
+    does a statement earlier in the entry that the part proves. version is "myst"
     or "latex", as for map_data()."""
     entries = {e["n"]: e for e in src["entries"]}
     by_label = {e["label"]: e for e in src["entries"] if e["label"]}

@@ -97,11 +97,6 @@ nav.toc ul.extra-nav{margin-top:1.2em;padding-top:.8em;border-top:1px solid rgba
   border-radius:3px;padding:0 .5em;cursor:pointer}
 .moved-proof{font-size:.85em;color:#4a5560;border-left:3px solid #d5dbe3;padding:.1em .8em;margin:.4em 0 1em}
 .moved-proof p{margin:.2em 0}
-.cited-proof{border-left:3px solid #5b4a8b;background:#f7f6fb;padding:.4em .9em;margin:1em 0 .6em}
-.cited-proof .cited-head{font-weight:600;margin:.2em 0 .4em}
-.cited-proof .theorem_thmcontent,.cited-proof .lemma_thmcontent,.cited-proof .proposition_thmcontent,
-.cited-proof .corollary_thmcontent{font-style:italic}
-.cited-proof .cited-proof-label{margin:.8em 0 .2em}
 .lean-code pre{font-size:.85em;line-height:1.45;padding:.6em .8em;overflow:auto;max-height:36em;white-space:pre;border-radius:3px;margin:.3em 0 .6em}
 details.lean-code-block{margin:.4em 0 .2em}
 details.lean-code-block>summary{cursor:pointer;font-weight:600;color:#2b3540}
@@ -138,6 +133,7 @@ img.emblem{width:auto;height:auto;max-width:100%;max-height:200px;margin:.4em 1e
 .lean-flag.upstream-accepted{background:#e7f3e8;color:#1f5f24;border-color:#9cc9a0}
 a>.lean-flag{text-decoration:underline}
 .native-table td:nth-child(3){font-size:.85em;overflow-wrap:anywhere}
+.cert-table td:last-child{white-space:nowrap}
 .dep-links code,.formal code{font-size:.92em}
 .formal{border:1px solid #cfe3d1;border-left:3px solid #2e7d32;background:#fafdfa;padding:.5em .9em;
   margin:.6em 0 1em}
@@ -759,6 +755,8 @@ def main():
 
     # Formalisations (formal/): which statements are formalised, how, and where.
     F = formal.Formal()
+    # The certificates of ModernMath's own Lean proofs (formal.read_certificates).
+    CERTS = formal.certificates()
     for label in items:
         st = F.status(label)
         if st in formal.FORMALISED:
@@ -910,6 +908,85 @@ def main():
             out.append('<div class="formal">' + "".join(body) + "</div>")
         return "".join(out)
 
+    def certificate_row(label):
+        """The line under a statement whose own Lean proof has a certificate that is not
+        stale (a stale one is shown only on the tag page)."""
+        return (f'<b>Certificate</b> {html.escape(formal.certificate_phrase(CERTS[label]))}'
+                f' · <a href="tag/{items[label]["tag"]}.html#certificate">details</a>')
+
+    def certificate_section(label):
+        """The section Certificate of a tag page: what the certificate of ModernMath's own
+        Lean proof says, and how to check it (LEAN-PLAN.md, "What a certificate is")."""
+        c = CERTS[label]
+        at = c.get("modernmath", "")
+        n, rest = len(c.get("certified") or []), c.get("not_yet_proved") or []
+        what = ("ModernMath's own Lean library proves this result"
+                if c.get("coverage") == "full" else
+                f"ModernMath's own Lean library proves {n} of the {n + len(rest)} Lean statements "
+                "that formalise this result")
+        checks = c.get("checks") or {}
+        others = [k for k, v in (checks.get("kernels") or {}).items()
+                  if v == "success" and not k.startswith("Lean")]
+        names = [f"<code>{html.escape(a)}</code>" for a in c.get("axioms") or []]
+        axioms = " and ".join([", ".join(names[:-1]), names[-1]] if len(names) > 1 else names)
+        out = ['<h2 id="certificate">Certificate</h2>',
+               f'<p>{what}, and a machine checked the proof on {html.escape(c.get("issued", "")[:10])}: '
+               f'<code>{html.escape(checks.get("tool", "lake comparator --paranoid"))}</code> verified that '
+               'each Lean theorem below proves exactly its statement in the statement file, using only '
+               f'the axioms {axioms}, and Lean\'s kernel'
+               + (f' and the other checkers bundled with Lean ({html.escape(", ".join(others))})'
+                  if others else '') + ' accepted it.</p>']
+        for d in c.get("certified") or []:
+            code = f'theorem {d.get("decl", "")} {d.get("statement", "")}'
+            out.append(f'<div class="lean-code"><pre class="lean"><code>{formal.highlighted(code)}'
+                       '</code></pre></div>')
+        if rest:
+            out.append('<p>Not yet proved in Lean: '
+                       + ", ".join(f"<code>{html.escape(x)}</code>" for x in rest) + '.</p>')
+        its = "its Lean statement" if n == 1 else "its Lean statements"
+        if c["counts"]:
+            out.append(f'<p>A person has read {its} against the result above (formal/reviews.yaml), '
+                       'so the result is flagged <span class="status-badge st-certified">Certified'
+                       '</span>.</p>')
+        elif c["reviewed"]:
+            out.append(f'<p>A person has read {its} against the result above (formal/reviews.yaml); '
+                       'until every Lean statement of the result is proved, the result keeps the '
+                       'flag that its sources give it.</p>')
+        else:
+            out.append(f'<p>No person has yet read {its} against the result above '
+                       '(formal/reviews.yaml), so the certificate shows that '
+                       + ("the Lean statement is" if n == 1 else "the Lean statements are")
+                       + ' proved, not that ' + ("it says" if n == 1 else "they say")
+                       + ' what the result says. Until a person has, the result keeps the flag '
+                       'that its sources give it.</p>')
+        if c["stale"]:
+            why = (("these files have changed: " + ", ".join(
+                        f"<code>{html.escape(f.removeprefix('formal/lean/'))}</code>" for f in c["changed"]))
+                   if c["changed"] else "ModernMath has moved to another commit of Mathlib")
+            out.append(f'<p class="stale"><b>Stale.</b> Since the certificate was issued, {why}. It is '
+                       'kept for the record and counts for nothing until the workflow issues a new '
+                       'one.</p>')
+        mathlib = c.get("mathlib", "")
+        files = " and ".join(
+            f'<a href="{REPO}/blob/{html.escape(at)}/{html.escape(c[k])}">{html.escape(c[k].removeprefix("formal/lean/"))}</a>'
+            for k in ("statement_file", "proof_file") if c.get(k))
+        out.append(f'<p>Issued on {html.escape(c.get("issued", "")[:10])} by '
+                   f'<a href="{html.escape(c.get("run", REPO))}">a run of the workflow certify.yml</a>, '
+                   f'at commit <a href="{REPO}/tree/{html.escape(at)}">{html.escape(at[:7])}</a> of '
+                   f'ModernMath, with {html.escape(c.get("toolchain", "Lean"))} and Mathlib at commit '
+                   f'<a href="https://github.com/leanprover-community/mathlib4/tree/{html.escape(mathlib)}">'
+                   f'{html.escape(mathlib[:7])}</a>, from {files}.</p>')
+        name = c["url"].rsplit("/", 1)[-1]
+        out.append(f'<p><a href="{html.escape(c["url"])}">The certificate</a> (JSON) is signed with '
+                   'GitHub\'s build provenance. To check that this repository\'s workflow issued it, '
+                   f'download it and run <code>gh attestation verify {html.escape(name)} --repo '
+                   'eulogica/modernmath</code>. To check the proof yourself, clone ModernMath at commit '
+                   f'{html.escape(at[:7])} and, in <code>formal/lean</code>, run <code>lake update</code>, '
+                   '<code>lake exe cache get</code> and <code>lake comparator --config '
+                   f'comparator/{html.escape(c.get("entry", ""))}.json --paranoid</code>. '
+                   '<a href="formalisation.html#certificates">About the certificates</a>.</p>')
+        return '<div class="formal certificate">' + "".join(out) + "</div>"
+
     def rests_on_all(label):
         """Everything a statement rests on here, directly or not."""
         seen, stack = set(), [label]
@@ -981,6 +1058,8 @@ def main():
                     f'This result is {html.escape(result_status.HELP[st])}.')
             if st == "certified" and label in F.links:
                 line += ' See <a href="#formalisation">Formalisation</a> below.'
+            elif st == "certified" and label in CERTS and CERTS[label]["counts"]:
+                line += ' See <a href="#certificate">Certificate</a> below.'
             if label in status_reasons and status_reasons[label]:
                 line += f' {html.escape(status_reasons[label])}'
             line += ' <a href="status.html">How results are flagged</a>.'
@@ -1000,6 +1079,8 @@ def main():
         nodes += frag(listing(used_by[label], "Used by", lambda l: (label, l) in in_proof_of))
         if label in F.links:
             nodes += frag(formal_section(label))
+        if label in CERTS:
+            nodes += frag(certificate_section(label))
         if it["kind"] not in TREE_SKIP:
             svg = proof_tree_svg(label, items, uses_all, cites, bib, name_of)
             heading = "Proof tree" if it["kind"] not in ("Definition", "Conjecture") else "What it rests on"
@@ -1150,6 +1231,24 @@ def main():
         f'({html.escape(str(src.get("date", "")))}), '
         f'<a href="{html.escape(src["licence_url"])}">{html.escape(src["licence"])}</a>.</li>'
         for src in F.sources.values() if src.get("kind") != "native")
+    # The certificates of ModernMath's own Lean proofs (formal.read_certificates).
+    cert_rows = []
+    for label in sorted((l for l in CERTS if l in items), key=lambda l: items[l]["tag"]):
+        c = CERTS[label]
+        n = len(c.get("certified") or [])
+        m = n + len(c.get("not_yet_proved") or [])
+        coverage = "full" if c.get("coverage") == "full" else f"part ({n} of {m})"
+        review = "reviewed" if c["reviewed"] else "not yet reviewed"
+        state = (f'{html.escape(c.get("issued", "")[:10])}'
+                 + (' <span class="lean-flag review-none">stale</span>' if c["stale"] else ""))
+        cert_rows.append(
+            f'<tr><td><a href="tag/{items[label]["tag"]}.html#certificate">{items[label]["tag"]}</a></td>'
+            f'<td>{html.escape(name_of(label))}</td><td>{coverage}</td><td>{review}</td>'
+            f'<td>{state}</td></tr>')
+    cert_table = (
+        '<table class="tag-index cert-table"><thead><tr><th>Tag</th><th>Statement</th><th>Lean statements '
+        'proved</th><th>Review by a person</th><th>Issued</th></tr></thead><tbody>'
+        + "".join(cert_rows) + '</tbody></table>') if cert_rows else '<p>None yet.</p>'
     # ModernMath's own Lean code: every declaration of formal/lean/ModernMath, with its
     # review by a person and its way upstream (formal/LEDGER.md, formal/upstream.yaml).
     native_rows = []
@@ -1187,7 +1286,8 @@ def main():
         'the statement\'s tag page shows them in full, with their source and their authors. A '
         'result formalised as stated, or in greater generality, is flagged <span class="status-badge '
         'st-certified">Certified</span> (<a href="status.html">flags of the results</a>), and has a '
-        'full green outline in the proof trees and the dependency graph.</p>'
+        'full green outline in the proof trees and the dependency graph. A result that '
+        'ModernMath\'s own Lean code proves has a <a href="#certificates">certificate</a>.</p>'
         '<p>Every link was checked by hand, by reading the declaration against the statement, at '
         'the commit of the library named below; the note with each link says how they differ. A '
         'link says one of the following.</p>'
@@ -1198,6 +1298,20 @@ def main():
         '<h2>All links</h2>'
         '<table class="tag-index formal-table"><thead><tr><th>Tag</th><th>Statement</th><th>Link</th>'
         '<th>Declarations</th></tr></thead><tbody>' + "".join(link_rows) + '</tbody></table>'
+        '<h2 id="certificates">Certificates</h2>'
+        '<p>ModernMath\'s own Lean proofs are checked by machine at every change to its Lean '
+        'library: <code>lake comparator --paranoid</code> verifies that each Lean theorem of a '
+        'proof file proves exactly its statement in the statement file, using only the axioms '
+        '<code>propext</code>, <code>Quot.sound</code> and <code>Classical.choice</code>, and '
+        'Lean\'s kernel and the other checkers bundled with Lean accept it. Each result whose '
+        'Lean statements pass gets a certificate, signed with GitHub\'s build provenance, that '
+        'records them, the checks and the commits it was issued at; its tag page shows it and '
+        'says how to check it again. A certificate makes the result <span class="status-badge '
+        'st-certified">Certified</span> once it covers all the Lean statements of the result and a '
+        'person has read them against the encyclopaedia (formal/reviews.yaml). When its Lean '
+        'files change, or ModernMath moves to another commit of Mathlib, a certificate is '
+        '<span class="lean-flag review-none">stale</span> and counts for nothing until the '
+        'workflow issues a new one.</p>' + cert_table +
         '<h2 id="provenance">Where the Lean code comes from</h2>'
         '<p>Every declaration of Lean code shown on these pages carries a flag that says where '
         'it comes from.</p>'
@@ -1291,7 +1405,9 @@ def main():
         f'<ul>{meaning}</ul>'
         '<p>The flag is read off the sources at every build. A result is certified when one of its '
         '<a href="formalisation.html">formal links</a> formalises it as stated or in greater '
-        'generality. Otherwise the works its statement cites decide: if any of them is a preprint or '
+        'generality, or when ModernMath\'s own Lean code proves it with a '
+        '<a href="formalisation.html#certificates">certificate</a> whose Lean statements a person '
+        'has reviewed. Otherwise the works its statement cites decide: if any of them is a preprint or '
         'a manuscript, the result is flagged as a preprint, since part of it is not yet published; '
         'if they are all journal articles, books or chapters of books, it is flagged as published. '
         'A result whose statement cites nothing takes the flag of the manuscript it is reproduced '
@@ -1455,6 +1571,8 @@ def main():
         if label in F.links:
             rows.append(lean_row(label))
             code = lean_code_details(label)
+        if label in CERTS and not CERTS[label]["stale"]:
+            rows.append(certificate_row(label))
         rows.append(" · ".join(last))
         nav = frag(f'<nav class="dep-links" aria-label="Links for {html.escape(site_map.untex(name_of(label)))}">'
                    + "".join(f"<p>{r}</p>" for r in rows) + code + "</nav>")
@@ -1464,11 +1582,10 @@ def main():
     # it), so that the statements can be scanned; the MyST site does the same
     # (myst/tools/site_map.py). A proof that the sources give elsewhere (the proof
     # of a reproduced preprint's main result, after the lemmas it uses, whether the
-    # result is stated in the preprint or at the head of the entry) is moved under its
-    # statement, and a short note stays where it was. A proof outside the reproduced
-    # parts also shows, inside it, the statements of the reproduced parts that it uses,
-    # each with its proofs (site_map.cited_from_proofs()), so that the full argument is
-    # under the statement. Each reproduced part opens with its roadmap (below).
+    # result is stated in the preprint or earlier in the entry) is moved under its
+    # statement, and a short note stays where it was. A proof cites the statements it
+    # uses by link, as everywhere in ModernMath. Each reproduced part opens with its
+    # roadmap (below).
     src = site_map.read(ROOT)
     page_of_file = {e["file"]: e["label"].replace(":", "-") + ".html" for e in src["entries"]}
     wrapper_of, page_of_proof = {}, {}
@@ -1484,59 +1601,6 @@ def main():
             continue
         for i, w in zip(indices, wrappers):
             wrapper_of[i], page_of_proof[i] = w, name
-    proofs_of = {}
-    for i, p in enumerate(src["proofs"]):
-        if i in wrapper_of:
-            proofs_of.setdefault(p["target"], []).append(i)
-
-    def detached(node, page):
-        """A copy of node for another page: no ids, links within its page made explicit."""
-        node = copy.copy(node)
-        for el in [node] + node.find_all(True):
-            el.attrs.pop("id", None)
-            href = el.get("href")
-            if href and href.startswith("#"):
-                el["href"] = page + href
-        for extra in node.select(".thm_header_hidden_extras, .tag-badge, .status-badge"):
-            extra.decompose()
-        return node
-
-    # The statements and proofs that folded proofs cite, copied before anything moves.
-    cited_html = {}
-    for i, labels in site_map.cited_from_proofs(src).items():
-        for u in labels:
-            if u in cited_html or u not in items:
-                continue
-            page = items[u]["page"]
-            el = pages[page].find(id=u)
-            if el is None:
-                continue
-            head = detached(el.find(class_=re.compile(r"_thmheading$")) or frag("<span></span>")[0], page)
-            body = detached(el.find(class_=re.compile(r"_thmcontent$")) or frag("<div></div>")[0], page)
-            section = section_of.get(page)
-            where = (f', in <a href="{html.escape(page)}">Section&nbsp;{section[0]}</a>'
-                     if section else "")
-            parts = [f'<p class="cited-head"><a href="{html.escape(page)}#{html.escape(u)}">'
-                     f'{head.get_text(" ", strip=True)}</a>{where}.</p>', str(body)]
-            for k in proofs_of.get(u, []):
-                content = wrapper_of[k].find("div", class_="proof_content")
-                if content is not None:
-                    content = detached(content, page_of_proof[k])
-                    content.attrs.pop("style", None)
-                    content["class"] = ["cited-proof-body"]
-                    parts.append('<p class="cited-proof-label"><i>Proof.</i></p>' + str(content))
-            cited_html[u] = '<div class="cited-proof">' + "".join(parts) + "</div>"
-    shown = 0
-    for i, labels in site_map.cited_from_proofs(src).items():
-        content = wrapper_of[i].find("div", class_="proof_content") if i in wrapper_of else None
-        if content is None:
-            continue
-        for u in labels:
-            if u in cited_html:
-                content.append(frag(cited_html[u])[0])
-                shown += 1
-    print(f"showed {shown} statements of the reproduced parts, with their proofs, inside the proofs that cite them")
-
     # The proofs given away from their statements, moved under them.
     moved = 0
     for target, found in site_map.relocated(src).items():

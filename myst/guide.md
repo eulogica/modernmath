@@ -11,73 +11,36 @@ sub-area.
 
 ## How to read ModernMath
 
-ModernMath has two versions with the same entries. On this site, hovering over
-a reference to a definition or theorem shows a preview of it. In the
-[LaTeX version](https://modernmath.com/latex/), every definition, theorem and
-remark has a permanent *tag*, a four-character identifier that never changes
-and is never reused, even when the item moves, is renumbered or is reworded;
-cite results by tag, not by number. Its navigation menu leads to the
-dependency graph of ModernMath, to the list of all tags and to a
-[PDF](https://modernmath.com/latex/modernmath.pdf) of the whole work. On both
-sites, each statement is followed by links to what it uses, to what uses it,
-to its tag and to its proof tree. The
-[search of ModernMath](https://modernmath.com/search/), also in a box or the
-menu of every page, finds statements by title, tag, label, number or the words of
-their text and proofs, entries, areas and classes of MSC2020, and links each result
-to every view that shows it;
-on this site, Ctrl K or Command K also searches the words of the pages.
+ModernMath has two versions with the same entries: this site, where hovering over
+a reference to a definition or theorem shows a preview of it, and the
+[LaTeX version](https://modernmath.com/latex/), with a
+[PDF](https://modernmath.com/latex/modernmath.pdf) of the whole work. Every
+definition, theorem and remark has a permanent *tag*, a four-character identifier
+that never changes and is never reused: cite results by tag, not by number. On both
+sites, each statement is followed by links to what it uses, to what uses it, to its
+tag and to its proof tree. The [search](https://modernmath.com/search/), also in a
+box or the menu of every page, finds statements, entries, areas and classes of
+MSC2020; on this site, Ctrl K or Command K also searches the words of the pages.
 
-Every theorem, proposition, lemma and corollary carries a flag that says what
-evidence there is for it: *certified* (full green), when a proof assistant
-certifies it, because a declaration of a formal library such as Lean's Mathlib
-proves it and the library's proofs are checked by machine; *published* (light
-green), when it has appeared in a journal or a book but is not certified; and
-*only in preprints* (orange), when it has so far appeared only in preprints or
-manuscripts. The flag is shown next to each statement, on its tag page, in the
-proof trees and in the maps; [the flags of the results](https://modernmath.com/latex/status.html)
-explains how they are read off the sources and counts them area by area.
+Every theorem, proposition, lemma and corollary carries a flag for the evidence
+there is for it: *certified* (full green) when a declaration of a formal library
+such as Lean's Mathlib proves it, *published* (light green) when it has appeared in
+a journal or a book, and *only in preprints* (orange) when it has so far appeared
+only in preprints or manuscripts.
+[The flags of the results](https://modernmath.com/latex/status.html) explains how
+they are assigned and counts them area by area.
 
-The lists of what each statement uses make up one directed graph, the
-*dependency graph* of ModernMath: an arrow runs from one statement to another
-when the second, in its statement or in its proof, uses the first. No
-statement rests on itself, even through other statements, so the graph has no
-cycles and is drawn in layers, each statement above what it rests on; the
-drawings leave out the arrows implied by others. The *proof tree* of a
-statement is the part of this graph that lies below it: the statement and
-everything it rests on, directly or through other statements, in whatever area,
-together with the results of other works that these statements and their
-proofs cite with a precise locator. Around a statement, the dependency graph
-shows both what it rests on and what rests on it; the proof tree shows only what
-lies below the statement, but all of it, across the areas and out to the works
-cited. A proof tree need not be a tree: a statement reached along two paths is
-drawn once, and the two branches meet there.
-
-The [dependency graph of each area](https://modernmath.com/depgraph/) has
-three views: the entries of the area, one entry, and one statement with what it
-rests on, what rests on it, or both, to a chosen depth. It tells the uses in a
-statement apart from the uses in its proof, and groups by area what the area
-takes from other areas; opened at a statement and followed down to every depth,
-it shows the part of the statement's proof tree that is reached without leaving
-the area. Each entry shows its own graph, folded under its title, and each
-statement links to its place in the graph of its area. The
-[interactive proof tree](https://modernmath.com/proof-tree/) draws the
-dependency graph of the whole encyclopaedia, with the results of other works
-that its statements cite with a precise locator, and with the main results, the
-theorems that no other statement uses, at the top; selecting a statement shows
-it with its proof and marks what it rests on and what rests on it, and “Show
-what it rests on” keeps only its proof tree. The tag page of a statement draws
-its proof tree when it is small enough to be read there, and the
-[proof trees of the main results](https://modernmath.com/proof-tree/main/) are
-collected on one page.
-
-The [atlas](https://modernmath.com/atlas/) draws every statement
-on one map, each area in a sector of its own: what is formalised lies at the
-centre, and everything else farther out the more of what it rests on remains
-to be formalised. Each entry, each statement and each class of MSC2020 that
-holds entries links to its place in the atlas. The map
-on the [front page](index.md) shows the areas of ModernMath, with the sub-areas of each and the areas
-it rests on; selecting an area shows its entries by sub-area, with the entries
-each one rests on, and selecting a sub-area shows a map of its results.
+What each statement uses, in its statement or in its proof, makes up one graph
+without cycles, the *dependency graph* of ModernMath. The *proof tree* of a
+statement is everything it rests on in this graph, in whatever area, together with
+the results of other works that these statements cite with a precise locator. Three
+views draw them: the [dependency graph of each area](https://modernmath.com/depgraph/),
+which each entry also shows folded under its title; the
+[interactive proof tree](https://modernmath.com/proof-tree/) of the whole
+encyclopaedia, with the
+[proof trees of the main results](https://modernmath.com/proof-tree/main/); and the
+[atlas](https://modernmath.com/atlas/), which draws every statement on one map, with
+what is formalised at the centre.
 
 ## The areas
 

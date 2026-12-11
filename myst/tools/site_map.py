@@ -24,11 +24,9 @@ nothing the second time.
   * Every proof is shown under its statement, folded (`:class: dropdown`), so that
     the statements can be scanned. A proof that the sources give elsewhere (the
     proof of a reproduced preprint's main result, after the lemmas it uses, or a
-    proof of a main result that the preprint only restates, at the head of the entry)
+    proof of a main result that the preprint only restates, earlier in the entry)
     is moved under its statement, and a short note stays where it was (relocate()). A
-    proof outside the reproduced parts also shows, inside it, the statements of the
-    reproduced parts that it uses, each with its proofs, so that the full argument is
-    under the statement (latex/tools/site_map.py, cited_from_proofs()). Each
+    proof cites the statements it uses by link, as everywhere in ModernMath. Each
     reproduced part opens with its roadmap (widgets/entry-roadmap.mjs).
   * The line "% areas-of-modernmath" in index.md becomes the list of the areas of
     MSC2020, the children of the root of the tree of ModernMath (msc/tools/pages.py).
@@ -147,13 +145,9 @@ class Context:
             self.proofs.setdefault(p["file"], []).append((t, lab, p["section"], p["follows"], i))
             self.proof_label.setdefault(t, (lab, p["section"]))
         # Every proof is shown, folded, under its statement: the proofs that do not
-        # come straight after it in the sources are moved there (relocate()), and a
-        # proof outside the reproduced parts also shows what it cites from them.
+        # come straight after it in the sources are moved there (relocate()).
         self.relocated = site_map.relocated(src)
-        self.cited = site_map.cited_from_proofs(src)
         self.moved = {}        # statement -> [(proof label, body lines)], filled by relocate()
-        self.raw_statement = {}  # statement -> (kind, title, body lines), read by relocate()
-        self.raw_proofs = {}   # statement -> [body lines of each proof], read by relocate()
         self.entry_label = {e["n"]: e["label"] for e in src["entries"]}
         self.flag = result_status.classify(src, FORMAL.links)
         self.src = src
@@ -193,32 +187,6 @@ class Context:
                                       json.dumps({"data": roadmap}, ensure_ascii=False),
                                       ":::", ""]
         return out
-
-    def cited_block(self, label):
-        """A statement of a reproduced part and its proofs, as copied into a folded proof
-        that cites it outside the reproduced parts (the statement keeps its number and
-        links to its place in the reproduced part; equation labels are dropped from the copy,
-        so that references still lead to the originals)."""
-        if label not in self.raw_statement:
-            return []
-        kind, title, body = self.raw_statement[label]
-        s = self.st[label]
-        name = f"{{prf:ref}}`{kind.capitalize()} {s['num']} <{myst_label(label)}>`"
-        where = self.entry_label.get(s["section"], "")
-        head = f"**{name}**" + (f" ({title})" if title else "")
-        if where:
-            head += f", in [](#{myst_label(where)})"
-        out = [":::{div}", ":class: cited-proof", "", head + ".", ""] + strip_labels(body)
-        for proof in self.raw_proofs.get(label, []):
-            proof = strip_labels(proof)
-            k = next((n for n, line in enumerate(proof) if line.strip()), None)
-            if k is not None and re.match(r"[\w(\\{*$]", proof[k].lstrip()) \
-                    and not proof[k].lstrip().startswith("$$"):
-                proof = proof[:k] + ["*Proof.* " + proof[k].lstrip()] + proof[k + 1:]
-            else:
-                proof = ["*Proof.*", ""] + proof
-            out += [""] + proof
-        return out + [":::"]
 
     def lean_row(self, label):
         """The formalisations of a statement (formal/), as on the LaTeX site."""
@@ -305,6 +273,14 @@ class Context:
             last.append(f"[Tag {tag}]({SITE}/latex/tag/{tag}.html)")
         if label in FORMAL.links:
             rows.append(self.lean_row(label))
+        cert = formal.certificates().get(label)
+        if cert and not cert["stale"]:
+            # ModernMath's own Lean proof, with its certificate (formal.read_certificates);
+            # the LaTeX site's tag page shows it in full.
+            row = f"**Certificate** {formal.certificate_phrase(cert)}"
+            if label in self.tags:
+                row += f" · [details]({SITE}/latex/tag/{self.tags[label]}.html#certificate)"
+            rows.append(row)
         rows.append(" · ".join(last))
         # The flag of a result (latex/tools/status.py): the first row, shown as a chip, and
         # the colour of the box's edge.
@@ -321,13 +297,7 @@ class Context:
         return [":::{div}", f":class: {cls}", ""] + "\n\n".join(rows).split("\n") + [":::"]
 
 
-EQ_LABEL = re.compile(r"^(\s*\$\$)\s*\([\w:.-]+\)\s*$")
 NAMED_PROOF = re.compile(r"^\s*\*Proof of \{prf:ref\}`[^`]+`\.?\*\.?\s*")
-
-
-def strip_labels(body):
-    """A copy of MyST lines without the labels of its displayed equations."""
-    return [EQ_LABEL.sub(r"\1", line) for line in body]
 
 
 def directives(lines):
@@ -358,10 +328,10 @@ def unnamed(body):
 
 
 def relocate(entries, ctx):
-    """Read the statements and proofs that the folded proofs will show, and take out
-    of each file the proofs that do not come straight after their statement: annotate()
-    writes each of them under its statement (in its own file or another), and a short
-    note stays where it was. Runs before annotate(), on all the entries."""
+    """Take out of each file the proofs that do not come straight after their
+    statement: annotate() writes each of them under its statement (in its own file or
+    another), and a short note stays where it was. Runs before annotate(), on all the
+    entries."""
     pending = []
     for path in entries:
         stem = layout.stem_of_myst(path)
@@ -371,19 +341,9 @@ def relocate(entries, ctx):
         expected = list(ctx.proofs.get(stem, []))
         cut = []  # (start, first body line, end, statement, proof label)
         for kind, title, i, j, end in directives(lines):
-            body = lines[j:end]
-            if kind != "proof":
-                label = next((OPTION.match(x).group(2).strip() for x in lines[i + 1:j]
-                              if OPTION.match(x).group(1) == "label"), "")
-                tex = label.replace("-", ":", 1)
-                tex = tex if tex in ctx.st else ctx.aliases.get(tex)
-                if tex:
-                    ctx.raw_statement[tex] = (kind, title, body)
-                continue
-            if not expected:
+            if kind != "proof" or not expected:
                 continue
             target, lab, _, follows, _ = expected.pop(0)
-            ctx.raw_proofs.setdefault(target, []).append(unnamed(body))
             if not follows:
                 cut.append((i, j, end, target, lab))
         if not cut:
@@ -439,14 +399,13 @@ def annotate(path, ctx):
             k, v = OPTION.match(lines[j]).groups()
             options[k] = v.strip()
             j += 1
-        opening = len(out)
         out += lines[i:j]
         end = j
         while end < len(lines) and lines[end].strip() != ":::":
             end += 1
         tex = options.get("label", "").replace("-", ":", 1)
         if kind == "proof":
-            target, lab, _, follows, index = proofs.pop(0) if proofs else (None, None, None, False, None)
+            target, lab, _, follows, _ = proofs.pop(0) if proofs else (None, None, None, False, None)
             if "label" not in options and lab:
                 out.append(f":label: {lab}")
             # Every proof is folded under its statement (relocate() has moved the
@@ -455,14 +414,7 @@ def annotate(path, ctx):
                 out.append(":class: dropdown")
             if "enumerated" not in options and "nonumber" not in options:
                 out.append(":enumerated: false")
-            cited = [b for u in ctx.cited.get(index, []) for b in [""] + ctx.cited_block(u)]
-            if cited:
-                # The statements and proofs it cites from the reproduced parts, inside
-                # it: the outer fence needs one colon more than theirs.
-                out[opening] = ":" + out[opening]
-                out += lines[j:end] + cited + ["::::"]
-            else:
-                out += lines[j:end + 1]
+            out += lines[j:end + 1]
         else:
             if "label" in options and "enumerator" not in options:
                 if tex in ctx.numbers:
