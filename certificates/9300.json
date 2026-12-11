@@ -1,0 +1,57 @@
+{
+ "label": "prop:generically-ergodic-not-smooth",
+ "tag": "9300",
+ "entry": "03-mathematical-logic/09-borel-reducibility",
+ "coverage": "full",
+ "certified": [
+  {
+   "decl": "ModernMath.not_isSmooth_of_isGenericallyErgodic",
+   "statement": "{X : Type*} [TopologicalSpace X] [PolishSpace X] [MeasurableSpace X] [BorelSpace X] [Nonempty X] (E : Setoid X) (hE : IsGenericallyErgodic E) (hclass : ∀ x, {y | E x y} ∉ residual X) : ¬ E.IsSmooth",
+   "statement_sha256": "29487e8c236755247dbd5324eefc3c443dccc13819db34c0c672af8cfb917894",
+   "reviewed": null
+  }
+ ],
+ "not_yet_proved": [],
+ "statement_file": "formal/lean/ModernMath/Statements/MathematicalLogic/BorelReducibility.lean",
+ "proof_file": "formal/lean/ModernMath/Proofs/MathematicalLogic/BorelReducibility.lean",
+ "axioms": [
+  "propext",
+  "Quot.sound",
+  "Classical.choice"
+ ],
+ "checks": {
+  "tool": "lake comparator --paranoid",
+  "sandboxed": true,
+  "steps": {
+   "resolve_dependencies": "success",
+   "export_solution": "success",
+   "export_challenge": "success",
+   "compare_statements": "success",
+   "check_axioms": "success",
+   "build_solution": "success",
+   "build_challenge": "success"
+  },
+  "kernels": {
+   "nanoda": "success",
+   "lean4lean": "success",
+   "con-ron": "success",
+   "con-leche": "success",
+   "Lean paranoid": "success",
+   "Lean default": "success"
+  },
+  "judgement": "accepted"
+ },
+ "reviewed": false,
+ "sources": {
+  "formal/lean/ModernMath/Statements/MathematicalLogic/BorelReducibility.lean": "977d79febddf30352d826d12cbd815bb086067077b785408695a7a25d33eb0b5",
+  "formal/lean/ModernMath/Proofs/MathematicalLogic/BorelReducibility.lean": "2866ee85305821908a5688b54f8c0a558c45f298d9a2ba69b8a4abee9ce24da0",
+  "formal/lean/comparator/03-mathematical-logic/09-borel-reducibility.json": "029d88dc2e7f3e1e293af05e0f1ec37d250328c1dc25edec1307f3fc5aeab0c0",
+  "formal/lean/ModernMath/Defs/FunctionalAnalysis/BairePrinciples.lean": "f646db96054c67760663bbef4c527eb95eb6b8a47449dcc0b2443ff528bb5d9f",
+  "formal/lean/ModernMath/Defs/MathematicalLogic/BorelReducibility.lean": "e2c5a304863484ffebf560870bdfc8a2e6cfbe57df758df1beba630674a6e7aa"
+ },
+ "toolchain": "leanprover/lean4:v4.37.0-rc1",
+ "mathlib": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52",
+ "modernmath": "70baeb14aa8fa26c2ff2438bfca7dee4aa7fe69d",
+ "run": "https://github.com/eulogica/modernmath/actions/runs/48795389616",
+ "issued": "2026-12-11T16:15:58Z"
+}

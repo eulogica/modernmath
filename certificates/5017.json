@@ -46,11 +46,12 @@
   "formal/lean/ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean": "0c6c1eb11ec8648348ff0151c232ba529cd3d1d6a74945fb7be3a298e7d5036f",
   "formal/lean/ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean": "f48fe02de04bfbe4e4903737434b21984e3fbfcbed9da6080f25ff426342cb9f",
   "formal/lean/comparator/46-functional-analysis/02-baire-principles.json": "c09cbe991c6551396d4d79612a639976d12ac22861307513a66805e28126c233",
-  "formal/lean/ModernMath/Defs/FunctionalAnalysis/BairePrinciples.lean": "f646db96054c67760663bbef4c527eb95eb6b8a47449dcc0b2443ff528bb5d9f"
+  "formal/lean/ModernMath/Defs/FunctionalAnalysis/BairePrinciples.lean": "f646db96054c67760663bbef4c527eb95eb6b8a47449dcc0b2443ff528bb5d9f",
+  "formal/lean/ModernMath/Defs/MathematicalLogic/BorelReducibility.lean": "e2c5a304863484ffebf560870bdfc8a2e6cfbe57df758df1beba630674a6e7aa"
  },
  "toolchain": "leanprover/lean4:v4.37.0-rc1",
- "mathlib": "02a839bc624a28155c9f37ede1e7945c955633f4",
- "modernmath": "012f49f24d49aee4959a46be9e45d11834e31455",
- "run": "https://github.com/eulogica/modernmath/actions/runs/47991316282",
- "issued": "2026-12-08T05:08:08Z"
+ "mathlib": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52",
+ "modernmath": "70baeb14aa8fa26c2ff2438bfca7dee4aa7fe69d",
+ "run": "https://github.com/eulogica/modernmath/actions/runs/48795389616",
+ "issued": "2026-12-11T16:15:58Z"
 }
