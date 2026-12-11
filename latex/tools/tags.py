@@ -19,8 +19,11 @@ Rules (also stated in AGENTS.md):
 Usage:
     python3 tools/tags.py assign    # give every new \\label a tag (appends)
     python3 tools/tags.py check     # fail if some \\label has no tag, if an
-                                    # item has two labels, or if two items (in
-                                    # any parts) have the same label
+                                    # item has two labels, if two items (in
+                                    # any parts) have the same label, or if
+                                    # latex/tags gives one tag to two labels or
+                                    # two tags to one label (as when work on the
+                                    # same block, done in parallel, is merged)
 """
 import re
 import sys
@@ -64,6 +67,22 @@ def read_tags():
                 tag, label = line.split()
                 pairs.append((tag, label))
     return pairs
+
+
+def tags_used_twice(pairs):
+    """{tag: labels} for each tag that latex/tags gives to more than one label."""
+    by_tag = {}
+    for tag, label in pairs:
+        by_tag.setdefault(tag, []).append(label)
+    return {tag: labels for tag, labels in by_tag.items() if len(labels) > 1}
+
+
+def labels_tagged_twice(pairs):
+    """{label: tags} for each label that latex/tags gives more than one tag."""
+    by_label = {}
+    for tag, label in pairs:
+        by_label.setdefault(label, []).append(tag)
+    return {label: tags for label, tags in by_label.items() if len(tags) > 1}
 
 
 def entry_files():
@@ -126,7 +145,15 @@ def main():
         if missing:
             print("Labels without a tag:", ", ".join(l for l, _ in missing))
             print("Run: python3 tools/tags.py assign")
-        if doubled or missing or twice:
+        shared = tags_used_twice(pairs)
+        for tag, labels in shared.items():
+            print(f"latex/tags gives the tag {tag} to {', '.join(labels)}: keep the line that a "
+                  "published page uses and give the others new tags (drop their lines, then "
+                  "run tools/tags.py assign)")
+        retagged = labels_tagged_twice(pairs)
+        for label, tags in retagged.items():
+            print(f"latex/tags gives the label {label} the tags {', '.join(tags)}; keep one")
+        if doubled or missing or twice or shared or retagged:
             sys.exit(1)
         print(f"All labels have tags ({len(pairs)} tags).")
         return
