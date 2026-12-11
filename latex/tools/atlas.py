@@ -11,7 +11,9 @@ every number comes from what the two sites already compute.
   * the flags of the results: status.py;
   * the formal links (formal/links/) and, when they are there, the ledger of the Lean
     code (formal/ledger.json, written by formal/tools/ledger.py) and the certificates
-    of ModernMath's Lean proofs (--certificates, the folder certify.py writes);
+    of ModernMath's Lean proofs (formal/tools/formal.py, read_certificates: the folder
+    _certificates that the build fetches from the branch formal-data, or the folder
+    given with --certificates); a stale certificate counts for nothing;
   * the place of each entry in the tree of MSC2020: msc/entries.tsv.
 
 The distance of a statement from the sun is the work that remains before it is
@@ -106,19 +108,11 @@ def jitter(key, salt=""):
 # ------------------------------------------------------------------------ reading
 
 
-def read_certificates(folder):
-    """label -> (coverage, reviewed) from the certificates certify.py writes."""
-    out = {}
-    if not folder:
-        return out
-    for path in sorted(Path(folder).glob("*.json")):
-        try:
-            c = json.loads(path.read_text(encoding="utf-8"))
-        except (OSError, json.JSONDecodeError):
-            continue
-        if c.get("label"):
-            out[c["label"]] = (c.get("coverage", "part"), bool(c.get("reviewed")))
-    return out
+def read_certificates(folder=None):
+    """label -> (coverage, reviewed) from the certificates certify.py writes that are not
+    stale (formal.read_certificates; its default folder when folder is None)."""
+    return {label: (c.get("coverage", "part"), c["reviewed"])
+            for label, c in formal.read_certificates(folder).items() if not c["stale"]}
 
 
 def read_ledger():

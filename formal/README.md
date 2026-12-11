@@ -130,6 +130,32 @@ statement it formalises) is written like any other; its code is read from `lean/
 is. Such a link shows the code but does not count the statement as formalised: native
 results count through their certificates and reviewed statements (LEAN-PLAN.md).
 
+### Certificates
+
+`.github/workflows/certify.yml` checks ModernMath's own Lean proofs at every change to
+`lean/` on `main` and publishes a certificate for each result whose Lean statements pass,
+as `certificates/<tag>.json` on the branch `formal-data` (LEAN-PLAN.md, "What a certificate
+is"). The build of the site fetches them into `_certificates/` (not committed), and
+`tools/formal.py` (`read_certificates`) reads them against the repository as it is:
+
+* a certificate is **stale** when a Lean file it read has changed since it was issued
+  (the SHA-256 in `sources`), or when `sources.yaml` names another Mathlib commit; a stale
+  certificate is shown on the tag page and counts for nothing;
+* it is **reviewed** when every Lean statement it certifies has a current review in
+  `reviews.yaml`, which may be recorded after the certificate was issued;
+* it **counts** when it is not stale, certifies all the Lean statements of its result and
+  is reviewed: the result is then flagged *certified* (`latex/tools/status.py`).
+
+Under each statement with a certificate that is not stale, both sites add a line
+*Certificate*. The tag page has a section *Certificate* with the certified Lean statements,
+the checks, the commits, and how to check it again, and the page *Formalisation* lists
+every certificate. The atlas counts a certificate that is not stale, reviewed or not, as
+formalising its statement (in full or in part). To see the certificates in a local build,
+put them in `_certificates/`:
+
+    mkdir -p _certificates && git fetch origin formal-data && \
+      git archive FETCH_HEAD certificates | tar -x -C _certificates --strip-components=1
+
 ## The way upstream
 
 ModernMath's own Lean code is written to be proposed, after revision, to Mathlib or to
