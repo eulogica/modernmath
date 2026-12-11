@@ -162,6 +162,7 @@ stem	primary	secondary	note
 37-dynamical-systems/22-inductive-limits	37B05	22E65 22C05	
 37-dynamical-systems/23-subshift-conjugacy	37B10	03E15	topological conjugacy of subshifts as a countable Borel equivalence relation
 37-dynamical-systems/24-topological-entropy	37B40	37B02 54E15	
+37-dynamical-systems/31-fixed-infinite-torus-conjugacy	37B05	03E15	conjugacy of minimal homeomorphisms of the fixed infinite torus
 37-dynamical-systems/25-proofs-maps-and-transformations	37B05	37A15	
 37-dynamical-systems/26-proofs-cuntz	37B05	46L40 46L05	
 37-dynamical-systems/27-proofs-stable-kirchberg	37B05	46L40 46L80	
