@@ -174,7 +174,7 @@ of $(U\cap L^{-1}(x))-c(x)$ in direction $v$ has reciprocal
 $$
 \max_e \frac{\max(0,\ell_e^0(v))}{b_e-\ell_e(c(x))}.
 $$
-Take a irredundant facet description. The denominators and the
+Take an irredundant facet description. The denominators and the
 displayed maximum are positive. Thus the radii vary continuously
 in $(x,v)$. Radial parametrisation gives a homeomorphism
 $U'\simeq V'\times I^{m-d}$ over $V'$ (the dimension-zero fibre
@@ -660,7 +660,7 @@ gives continuity of the inverse. This lifts $(\bar p,\mathrm{id})$
 for the single-site composites, so the global extensions are
 conjugate by the coordinatewise construction.
 
-By {prf:ref}`thm-zielinski` of Zielinski, homeomorphism on $\mathcal K(D)$ has the universal Polish group orbit degree (Theorem 1 of {cite}`Zielinski2016`). The reduction just constructed therefore gives $E_{\mathrm{orb}}\le_B E_{\min}(A)$. For the reverse inequality, equip $\operatorname{Homeo}(A)$ with the uniform topology on maps and inverses. Minimality is a $G_\delta$ condition: for each member $U$ of a countable open basis, finitely many integer translates of $U$ must cover $A$, and this condition is open by compactness. The conjugation action on this invariant Polish subspace has orbit relation $E_{\min}(A)$.
+By {prf:ref}`thm-zielinski-compact-homeomorphism` of Zielinski, homeomorphism on $\mathcal K(D)$ has the universal Polish group orbit degree (Theorem 1 of {cite}`Zielinski2016`). The reduction just constructed therefore gives $E_{\mathrm{orb}}\le_B E_{\min}(A)$. For the reverse inequality, equip $\operatorname{Homeo}(A)$ with the uniform topology on maps and inverses. Minimality is a $G_\delta$ condition: for each member $U$ of a countable open basis, finitely many integer translates of $U$ must cover $A$, and this condition is open by compactness. The conjugation action on this invariant Polish subspace has orbit relation $E_{\min}(A)$.
 
 :::
 
