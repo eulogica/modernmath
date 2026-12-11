@@ -466,7 +466,7 @@ form.mm-search input{box-sizing:border-box;width:100%;font:inherit;font-size:14p
         return;
       }
       if (!TEXT && retry !== false) {
-        const again = (r) => () => { if (input.value.trim() && document.activeElement === input) show(r); };
+        const again = (r) => () => { if (input.value.trim() && focused() === input) show(r); };
         loadText().then(again(), again(false));
       }
       const all = find(q);
@@ -511,10 +511,18 @@ form.mm-search input{box-sizing:border-box;width:100%;font:inherit;font-size:14p
       const li = ev.target.closest(".mm-s-item");
       if (li && +li.dataset.i !== active) mark(+li.dataset.i);
     });
-    input.addEventListener("blur", () => setTimeout(() => { if (document.activeElement !== input) close(); }, 150));
+    input.addEventListener("blur", () => setTimeout(() => { if (focused() !== input) close(); }, 150));
     window.addEventListener("resize", () => { if (!pop.hidden) place(); });
     window.addEventListener("scroll", () => { if (!pop.hidden) place(); }, true);
     return { show, close };
+  }
+
+  /* The element with the focus, within shadow roots too: the box of the MyST front page lives
+     in one, where document.activeElement is only the element that holds it. */
+  function focused() {
+    let a = document.activeElement;
+    while (a && a.shadowRoot && a.shadowRoot.activeElement) a = a.shadowRoot.activeElement;
+    return a;
   }
 
   function auto() {
@@ -525,7 +533,7 @@ form.mm-search input{box-sizing:border-box;width:100%;font:inherit;font-size:14p
   }
   document.addEventListener("keydown", (ev) => {
     if (ev.key !== "/" || ev.ctrlKey || ev.metaKey || ev.altKey || !boxes.length) return;
-    const a = document.activeElement;
+    const a = focused();
     if (a && (a.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName))) return;
     const box = boxes.find((b) => b.offsetParent !== null);
     if (box) { ev.preventDefault(); box.focus(); box.select(); }
