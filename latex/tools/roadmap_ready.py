@@ -24,8 +24,9 @@ left to the reader.
     that it is not unambiguous on its own. A statement may adopt the notation of a
     place it names ("With the notation of Section~\\ref{...}").
   * gap: a result (theorem, proposition, lemma, corollary) with no proof, no citation
-    in its header or statement, and no link to a formal library. In a Proofs entry such
-    a result is stated by the reproduced preprint, but its argument is not given here.
+    in its header or statement, and no link to a formal library. In the reproduced part
+    of an entry such a result is stated by the preprint, but its argument is not given
+    here.
   * sourced: a result with no proof that cites the literature or is linked to a formal
     library: in a roadmap it becomes a target, or comes from a supplier (reported, not
     a fault).
@@ -118,7 +119,7 @@ def check(latex_dir):
     src = site_map.read(latex_dir)
     st = {s["label"]: s for s in src["statements"]}
     linked = set(formal.links())
-    proof_entries = site_map.proof_entries(src)
+    in_parts = site_map.reproduced(src)
     aliases = src["aliases"]
     canon = lambda l: aliases.get(l, l)  # noqa: E731
     found = {}  # stem -> list of findings
@@ -166,7 +167,7 @@ def check(latex_dir):
                 add(stem, "sourced", label, "no proof; cites " + ", ".join(keys[:3]))
             elif label in linked:
                 add(stem, "sourced", label, "no proof; linked to a formal library")
-            elif stem in proof_entries:
+            elif label in in_parts:
                 add(stem, "gap", label, "no proof; stated in the reproduced preprint, its argument not given here")
             else:
                 add(stem, "gap", label, "no proof, no citation, no formal link")

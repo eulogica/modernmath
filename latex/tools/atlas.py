@@ -438,7 +438,8 @@ latex/tools/atlas.py (its docstring says how every number is computed). Commit {
   entries    stem (source file), n (section number), t (title), a and s (area and sub-area,
              as indices), x, y (place on the map), d (distance, 0 to 10), w (remaining work),
              m (MSC2020 codes, primary first), c (certified, published and preprint results,
-             statements), p (a Proofs entry), h and l (pages of the MyST and LaTeX sites)
+             statements), p (an entry of a Proofs strand; there are none since the
+             preprints became the reproduced parts of the entries), h and l (pages of the MyST and LaTeX sites)
   statements id (label), k (kind: T theorem, P proposition, C corollary, L lemma,
              D definition, R remark, E example, J conjecture), n (number), t (title),
              e (entry, as an index), g (permanent tag), x, y, d, w, u (the statements it

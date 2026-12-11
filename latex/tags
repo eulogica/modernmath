@@ -4115,3 +4115,5 @@ G01A prop:topologically-transitive
 9338 lem:qk-markers
 9339 sec:qk-vi-realization
 933A thm:qk-realization
+H504 ex:la-prim-automorphism-sharp
+H505 ex:la-prim-positive-lengths

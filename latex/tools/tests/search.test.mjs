@@ -116,7 +116,7 @@ test("exact pointclasses: the proof of thm:cc-classification is its own, and ope
 });
 
 test("stale index with the new text under its name: refused, nothing attached", async () => {
-  const old = without(298);
+  const old = without(263);
   // The server answers the old index's text file with the text of the current build.
   const { S } = boot({ "index-v2.json": (n, init) => (init && init.cache === "no-cache" ? old.index : old.index),
     [old.index.text.file]: TEXT });
@@ -126,14 +126,14 @@ test("stale index with the new text under its name: refused, nothing attached", 
 });
 
 test("new index with a stale text under its name: refused", async () => {
-  const old = without(298);
+  const old = without(263);
   const { S } = boot({ "index-v2.json": INDEX, [FILE]: old.text });
   await assert.rejects(S.loadText(), /not used/);
   assert.ok(S.find("exact pointclasses").every((r) => !r.via));
 });
 
 test("a page whose index is older than the site reads the new index and its text", async () => {
-  const old = without(298);
+  const old = without(263);
   let deployedNow = false;
   const { S, requests } = boot({
     "index-v2.json": () => (deployedNow ? INDEX : old.index),
@@ -141,7 +141,7 @@ test("a page whose index is older than the site reads the new index and its text
     [FILE]: () => (deployedNow ? TEXT : 404),
   });
   await S.load();
-  const before = S.find("Theorem 37.1")[0];
+  const before = S.find("Theorem 31.12")[0];
   assert.equal(before.id, "thm:cc-classification");
   deployedNow = true;                  // a deployment while the page is open
   await S.loadText();
@@ -252,7 +252,7 @@ test("no text is read until it is asked for", async () => {
 test("names, tags, labels, numbers, entries, areas and codes: found first, with or without the text", async () => {
   const area = INDEX.areas[3], entry = INDEX.entries.find((e) => !e[8]);
   const queries = {
-    "104L": "thm:cc-classification", "thm:cc-classification": "thm:cc-classification", "Theorem 37.1": "thm:cc-classification",
+    "104L": "thm:cc-classification", "thm:cc-classification": "thm:cc-classification", "Theorem 31.12": "thm:cc-classification",
     "9146": "def:map-relations", "def:map-relations": "def:map-relations", "Definition 36.1": "def:map-relations",
     [area[1]]: area[0], [entry[2]]: entry[0], "03E15": "03E15", "46B20": "46B20", "Borel": null, "K sigma": null,
   };

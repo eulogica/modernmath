@@ -12,7 +12,8 @@ the atlas are, so its statements, numbers and titles are those of both sites. It
     permanent tag (latex/tags), entry, flag (status.py) and whether it is a main result,
     a theorem that no other statement uses (as on the page /proof-tree/main/);
   * the entries: number, title, area, MSC2020 codes (msc/entries.tsv), address on the
-    MyST site and page of the LaTeX site, and whether they are Proofs entries;
+    MyST site and page of the LaTeX site, and whether they are in a Proofs strand (none
+    are since the preprints became the reproduced parts of the entries);
   * the areas, with their codes, as in latex/tools/layout.py;
   * every class of MSC2020 (msc/MSC_2020.csv), with the number of entries under it.
 

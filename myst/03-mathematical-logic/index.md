@@ -54,13 +54,13 @@ and the other equivalence relations of computability theory have an entry of
 [their own](#sec-computability-relations), and the $\ell^p$
 equivalence relations are realised on [compact spaces](#sec-compact-realisations).
 [A map of Borel reducibility](#sec-reducibility-map) draws the benchmarks together with
-classification problems from algebra, dynamics and geometric group theory. The entries of proofs,
-from [](#sec-proofs-polish-subgroups) to [](#sec-proofs-operator-ranges),
-reproduce the proofs of the results on Polish subgroups and operator ranges from
-the paper in which they appear, and the two that follow them
-([](#sec-proofs-qi-isomorphism) and [](#sec-proofs-qi-ksigma)) the proofs of the
-results on quasi-isometry of finitely generated groups that the map of Borel reducibility
-draws from two papers of LogicArtificialis.
+classification problems from algebra, dynamics and geometric group theory. The entries on
+Polish subgroups and operator ranges end with the proofs of their results, reproduced
+from the paper in which they appear ([](#sec-proofs-polish-subgroups)
+to [](#sec-proofs-operator-ranges)), and the map of Borel reducibility ends with the proofs
+of the results on quasi-isometry of finitely generated groups that it draws from two papers
+of LogicArtificialis ([](#sec-proofs-qi-isomorphism)
+and [](#sec-proofs-qi-ksigma)).
 
 These entries rely on the area
 [Topological groups, Lie groups](#sec-about-topological-groups) for Polish
