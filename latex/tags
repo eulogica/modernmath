@@ -4117,3 +4117,13 @@ G01A prop:topologically-transitive
 933A thm:qk-realization
 H504 ex:la-prim-automorphism-sharp
 H505 ex:la-prim-positive-lengths
+G01B sec:fixed-torus-conjugacy
+G01C lem:fixed-torus-grid-matching
+G01D lem:fixed-torus-symmetries
+G01E lem:fixed-torus-affine-charts
+G01F lem:fixed-torus-probability-paths
+G01G prop:fixed-torus-primary-quotient
+G01H prop:fixed-torus-orbit-repetition
+G01I lem:fixed-torus-borel-family
+G01J thm:fixed-torus-conjugacy
+G01K cor:fixed-torus-null-sequences
