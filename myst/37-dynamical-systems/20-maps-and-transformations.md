@@ -4,10 +4,25 @@
 Two elementary principles compute many universal minimal flows: a group
 that is dense in a compact group has that compact group as its universal
 minimal flow, and a closed normal extremely amenable subgroup can be divided
-out. The computations in this section are collected, with proofs, in a
-preprint of Lupini posted on Zenodo {cite}`LupiniPointwise2026`, which has
-not been refereed. The preprint presents them as consequences and extensions
-of established results, which are credited with each statement below.
+out ({prf:ref}`prop-ea-normal`). The results of this section, from a
+preprint of Lupini posted on Zenodo {cite}`LupiniPointwise2026`, work through
+their consequences for groups of maps and of transformations, keeping the
+topology and the surviving coordinates explicit. For groups of continuous maps
+with the pointwise topology the compact completion is found by finite
+interpolation ({prf:ref}`thm-lupini-cp`). For the automorphism groups of a
+standard probability space and the isometry groups of its $L^p$-spaces, the
+atomless part contributes an extremely amenable factor and the atoms contribute
+permutation and phase coordinates ({prf:ref}`thm-lupini-aut-measure`
+and {prf:ref}`thm-lupini-lp`). The universal minimal flow of a wreath product of a
+Polish group by the symmetric group of a countable set is computed from that of
+the fibre group ({prf:ref}`thm-lupini-wreath`), and that of the unitary group
+of a nuclear C*-algebra with the weak topology from its finite-dimensional
+irreducible representations ({prf:ref}`thm-lupini-nuclear`). The preprint
+presents these results as consequences and extensions of established results,
+which are credited with each statement below, and claims no priority for the
+method or the formulas for wreath products (Section 1 of {cite}`LupiniPointwise2026`).
+The preprint has not been refereed; its proofs are reproduced in
+[](#sec-proofs-maps-transformations).
 
 :::{prf:proposition}
 :label: prop-ea-normal
@@ -18,7 +33,6 @@ Let $N$ be a closed normal subgroup of a topological group $G$.
    $G$-flow, and $M(G)$ is $M(G/N)$ with $G$ acting through the quotient map.
 2. If $G$ is a dense subgroup of a compact group $Q$, with the induced
    topology, then $M(G)$ is $Q$ with $G$ acting by left translation.
-
 :::
 
 :::{prf:proof}
@@ -44,20 +58,28 @@ Lemma 2.1 of {cite}`LupiniPointwise2026`.
 Part (1) of {prf:ref}`prop-ea-normal`. In a minimal $G$-flow $X$, the points fixed by the extremely amenable normal subgroup $N$ form a nonempty, closed and invariant set, hence all of $X$. So $G$ acts through $G/N$, and $M(G)$ is $M(G/N)$. Several other proofs use the same argument; their links name this figure.
 :::
 
-:::{prf:theorem} {cite:t}`HernandezRodenas2007,ShakhmatovSpevak2010`
+:::{prf:theorem} Hernández–Ródenas, Shakhmatov–Spěvák {cite}`HernandezRodenas2007,ShakhmatovSpevak2010`
 :label: thm-lupini-cp
 
 Let $X$ be a Tychonoff space and $K$ a compact path-connected topological
 group, and let $C_p(X,K)$ be the group of continuous maps $X\to K$, with
 pointwise multiplication and the topology of pointwise convergence. Then
-$M(C_p(X,K))\cong K^X$, with $C_p(X,K)$ acting by left translation.
+$M(C_p(X,K))\cong K^X$, with $C_p(X,K)$ acting by left translation
+(Definition 2.1 and Remark 2.2 of {cite}`HernandezRodenas2007`),
+proof of Theorem 3.3, equation (10) of {cite}`ShakhmatovSpevak2010`.
 :::
 
 :::{prf:proof}
 This is the first assertion of {prf:ref}`thm-pw-cp-umf`.
 :::
 
-The proof is in [](#sec-proofs-maps-transformations).
+*Proof summary.* Given finitely many distinct points of $X$ and values in
+$K$, complete regularity gives functions to $[0,1]$ that separate the points, and
+paths from the identity to the values combine them into a continuous map that
+takes the prescribed values. So $C_p(X,K)$ is dense in $K^X$, which is therefore
+its compact completion, and the completion principle
+({prf:ref}`lem-pw-umf-principles`) applies. The proof is in
+[](#sec-pw-umf).
 
 :::{prf:remark}
 :label: rem-lupini-cp
@@ -79,7 +101,7 @@ the target group has nontrivial identity component
 (Section 2 of {cite}`LupiniPointwise2026`).
 :::
 
-:::{prf:theorem} {cite:t}`LupiniPointwise2026`
+:::{prf:theorem} Lupini {cite}`LupiniPointwise2026`
 :label: thm-lupini-aut-measure
 
 Let $(Y,\mu)$ be a standard probability space, let $A_\mu$ be its at most
@@ -96,14 +118,24 @@ $$
 
 where $\mathrm{Aut}(Y,\mu)$ is the group of measure-preserving automorphisms,
 $\mathrm{Aut}^*(Y,\mu)$ is the group of nonsingular automorphisms, and
-$\mathrm{LO}(A_\mu)$ is the space of linear orders on $A_\mu$.
+$\mathrm{LO}(A_\mu)$ is the space of linear orders on $A_\mu$
+(Theorem 3.8 of {cite}`LupiniPointwise2026`).
 :::
 
 :::{prf:proof}
 This is {prf:ref}`thm-pw-measure-aut-umf`.
 :::
 
-The proof is in [](#sec-proofs-maps-transformations).
+*Proof summary.* Restriction to the atoms and to the atomless part splits
+each group as the direct product of the corresponding group of the atomless part
+and a group of permutations of the atoms: those that preserve the masses, for
+$\mathrm{Aut}(Y,\mu)$, and all of them, for $\mathrm{Aut}^*(Y,\mu)$. Giordano and
+Pestov proved both groups of the atomless part extremely amenable
+{cite}`GiordanoPestov2002,GiordanoPestov2007`. The remaining factor is compact in
+the first case; in the second its universal minimal flow is $\mathrm{LO}(A_\mu)$,
+by Glasner and Weiss when $A_\mu$ is infinite {cite}`GlasnerWeiss2002` and because
+the action on the linear orders is simply transitive when $A_\mu$ is finite. The
+proof is in [](#sec-pw-measure).
 
 :::{prf:remark}
 :label: rem-lupini-aut-measure
@@ -126,7 +158,7 @@ classes, and of automorphism groups of von Neumann algebras such as the
 hyperfinite factors (Sections 4 and 5 of {cite}`LupiniPointwise2026`).
 :::
 
-:::{prf:theorem} {cite:t}`LupiniPointwise2026`
+:::{prf:theorem} Lupini {cite}`LupiniPointwise2026`
 :label: thm-lupini-lp
 
 Let $(Y,\mu)$ be a standard probability space with set of atoms $A_\mu$, let
@@ -139,21 +171,28 @@ group $S_{\mathbb{F}}^{A_\mu}\rtimes\mathrm{Sym}(A_\mu)$ of monomial
 isometries of the atomic part; the isometries of the atomless part act
 trivially.
 In particular, the isometry group is extremely amenable when $\mu$ has no
-atoms.
+atoms (Theorem 4.10 of {cite}`LupiniPointwise2026`).
 :::
 
-The proof is in [](#sec-proofs-maps-transformations).
+*Proof summary.* The Banach–Lamperti description of the isometries, in the
+topological form used by Giordano and Pestov {cite}`GiordanoPestov2007`, splits the
+isometry group as the product of the isometry group of the atomless part, which
+they proved extremely amenable, and the group of monomial isometries of the
+atomic part. The formula for semidirect products with a compact normal factor
+{cite}`KechrisSokic2012` and {prf:ref}`thm-lupini-aut-measure` then give the
+universal minimal flow of the monomial isometries. The proof is in
+[](#sec-pw-wreath).
 
 :::{prf:remark}
 :label: rem-lupini-lp
 
 For purely atomic $\mu$ the formula was stated by Pestov
-(Theorem 4.13 and Remark 4.14 of {cite}`PestovRemarks2002`); the preprint
-combines it with the theorem of Giordano and Pestov for the atomless part
+(Theorem 4.13 and Remark 4.14 of {cite}`PestovRemarks2002`); the preprint combines it
+with the theorem of Giordano and Pestov for the atomless part
 {cite}`LupiniPointwise2026`.
 :::
 
-:::{prf:theorem} Wreath products {cite:p}`LupiniPointwise2026`
+:::{prf:theorem} Wreath products {cite}`LupiniPointwise2026`
 :label: thm-lupini-wreath
 
 Let $F$ be a Polish group whose universal minimal flow $X=M(F)$ is
@@ -166,10 +205,20 @@ M\bigl(F^\Omega\rtimes\mathrm{Sym}(\Omega)\bigr)\cong X^\Omega\times\mathrm{LO}(
 $$
 
 with the skew action
-$((f_a)_a,\sigma)\cdot((x_a)_a,<)=((f_a x_{\sigma^{-1}(a)})_a,\sigma\cdot{<})$.
+$((f_a)_a,\sigma)\cdot((x_a)_a,<)=((f_a x_{\sigma^{-1}(a)})_a,\sigma\cdot{<})$
+(Theorem 4.5 of {cite}`LupiniPointwise2026`).
 :::
 
-The proof is in [](#sec-proofs-maps-transformations).
+*Proof summary.* By the theorem of Ben Yaacov, Melleray and Tsankov
+{cite}`BYMT2017`, $F$ has a closed extremely amenable co-precompact subgroup $F^*$,
+the stabiliser of a point of $X$, such that $X$ is the completion of $F/F^*$. For
+a linear order $<_0$ of $\Omega$ of type $\mathbb{Q}$ (any order when $\Omega$ is
+finite), the subgroup $(F^*)^\Omega\rtimes\mathrm{Aut}(\Omega,<_0)$ is extremely
+amenable, as an extension of extremely amenable groups, and is the stabiliser of a
+point of $X^\Omega\times\mathrm{LO}(\Omega)$. A description of the quotient
+uniformity by finitely many coordinates identifies the completion of the quotient
+with $X^\Omega\times\mathrm{LO}(\Omega)$, on which the skew action is minimal, so
+it is the universal minimal flow. The proof is in [](#sec-pw-wreath).
 
 :::{prf:remark}
 :label: rem-lupini-wreath
@@ -193,7 +242,7 @@ it gives explicit wreath-product formulas
 (Corollary 4.6 of {cite}`LupiniPointwise2026`).
 :::
 
-:::{prf:theorem} {cite:t}`GiordanoPestov2002,GiordanoPestov2007,LupiniPointwise2026`
+:::{prf:theorem} Giordano–Pestov, Lupini {cite}`GiordanoPestov2002,GiordanoPestov2007,LupiniPointwise2026`
 :label: thm-lupini-nuclear
 
 Let $A$ be a unital separable nuclear C*-algebra, and give its unitary group
@@ -208,7 +257,8 @@ finite-dimensional irreducible representations $\pi\colon A\to B(H_\pi)$, and
 $u\in U(A)$ acts through the coordinates $\pi(u)$. In particular, $U(A)$ is
 extremely amenable in this topology when $A$ has no finite-dimensional
 irreducible representations, and $M(U(C(X)))\cong\mathbb{T}^X$ for every
-compact metrizable space $X$.
+compact metrizable space $X$
+(Theorem 5.18 and Corollary 5.19 of {cite}`LupiniPointwise2026`).
 :::
 
 :::{prf:proof}
@@ -216,7 +266,15 @@ The formula and the extreme amenability are {prf:ref}`thm-pw-nuclear-weak-umf`;
 the formula for $U(C(X))$ is part (1) of {prf:ref}`cor-pw-nuclear-weak-examples`.
 :::
 
-The proof is in [](#sec-proofs-maps-transformations).
+*Proof summary.* The two-sided completion of $U(A)$ in the weak topology is
+the unitary group of the enveloping von Neumann algebra $A^{**}$ with its strong
+topology {cite}`GiordanoPestov2007`, and universal minimal flows do not change on
+passing to the two-sided completion {cite}`BassoZucker2021`. Nuclearity makes
+$A^{**}$ injective, and its finite-dimensional factor summands correspond to the
+finite-dimensional irreducible representations of $A$; the computation for
+injective von Neumann algebras ({prf:ref}`thm-pw-injective-vn-umf`) then gives
+the product of their unitary groups. The proof is in
+[](#sec-pw-operator).
 
 :::{prf:remark}
 :label: rem-lupini-nuclear
@@ -232,20 +290,25 @@ Theorem 5.18 and Corollary 5.19 of {cite}`LupiniPointwise2026`.
 This subsection and the four that follow reproduce, from the preprint of Lupini
 {cite}`LupiniPointwise2026` in its version of 17 October 2026, the proofs of the results
 stated above. The text is that of the preprint, with British spelling: its sections
-appear as subsections, its macros are expanded and its labels renamed, and of its
-introduction only the statements of the main results are kept. Citations of the companion
-preprints point to the entries where the cited statement is reproduced. The preprint has
-not been refereed. Each result stated above is proved under its statement, from those of
-the preprint. Two results of the preprint are the results stated above as
-{prf:ref}`thm-lupini-lp` and {prf:ref}`thm-lupini-wreath`; they are not stated again, and
-the proofs that the preprint gives of them are their proofs.
+appear as subsections, its macros are expanded and its labels renamed. Left out are its
+introduction, whose results are stated above, and Sections 2.1 (path, loop and gauge
+groups), 2.3 (finite graph and multi-interval systems), 4.2 (vector-valued and
+noncommutative $L^p$-spaces) and 5.1 to 5.4 (automorphism groups of type I, finite
+injective and hyperfinite type III von Neumann algebras, and countable
+operator-algebraic wreath products) of the preprint. Citations of the companion
+preprints point to the entries where the cited statement is reproduced. The preprint
+has not been refereed. Theorems 4.5 and 4.10 of the preprint are
+{prf:ref}`thm-lupini-wreath` and {prf:ref}`thm-lupini-lp` above; they are not stated
+again, and the proofs that the preprint gives of them are their proofs. Each other
+result stated above is proved under its statement, from those of the preprint.
+{numref}`fig-atoms` was added for the encyclopaedia.
 
 (sec-pw-umf)=
 ## General principles and pointwise completions
 
 We recall the standard completion and extremely-amenable-kernel principles
-used throughout; see {cite}`Pestov2006`, Example 6.1.8 and Theorem 6.2.9 and
-{cite}`PestovRemarks2002`, Lemma 2.3 and Corollary 2.5. Recall that $G$ is *extremely amenable* when $M(G)$ is a
+used throughout; see Example 6.1.8 and Theorem 6.2.9 of {cite}`Pestov2006` and
+Lemma 2.3 and Corollary 2.5 of {cite}`PestovRemarks2002`. Recall that $G$ is *extremely amenable* when $M(G)$ is a
 singleton.
 
 :::{prf:lemma}
@@ -258,19 +321,19 @@ Let $G$ be a Hausdorff topological group.
    minimal $G$-flow. Consequently, there is a factor map
 
    $$
-M(G)\longrightarrow Q.
-$$
+   M(G)\longrightarrow Q.
+   $$
 2. If $\iota$ is a topological embedding, so that $Q$ is the compact
    group completion of the precompact group $G$, then
 
    $$
-M(G)\cong Q.
-$$
+   M(G)\cong Q.
+   $$
 3. If $N$ is a closed extremely amenable normal subgroup of $G$, then
 
    $$
-M(G)\cong M(G/N).
-$$
+   M(G)\cong M(G/N).
+   $$
 
    In particular, if $G/N$ is compact, then $M(G)\cong G/N$.
 :::
@@ -281,7 +344,7 @@ $\iota(G)$ is dense. The universal property of $M(G)$ gives the factor
 map.
 
 For the second, every compact $G$-flow extends uniquely to the completion
-$Q$; see {cite}`BassoZucker2021`, Fact 2.3. If $X$ is minimal and $x\in X$, the
+$Q$; see Fact 2.3 of {cite}`BassoZucker2021`. If $X$ is minimal and $x\in X$, the
 extended orbit map $Q\to X$, $q\mapsto qx$, is onto. Thus the minimal
 $G$-flow $Q$ maps onto every minimal $G$-flow.
 
@@ -297,9 +360,9 @@ The pointwise-completion argument only needs the ability to realise arbitrary
 finite prescriptions.  This gives a general function-space statement.  We use
 the standard notation $C_p(X,K)$ for the group of continuous maps endowed
 with pointwise convergence. The separation property in
-{cite}`HernandezRodenas2007`, Definition 2.1 and Remark 2.2 supplies finite interpolation;
-{cite}`ShakhmatovSpevak2010`, Definition 2.2(iii), Proposition 2.3(i), and proof of Theorem 3.3,
-equation (10) records the resulting completion. The next statement is
+Definition 2.1 and Remark 2.2 of {cite}`HernandezRodenas2007` supplies finite interpolation;
+Definition 2.2(iii), Proposition 2.3(i), and proof of Theorem 3.3,
+equation (10) of {cite}`ShakhmatovSpevak2010` records the resulting completion. The next statement is
 its universal-minimal-flow consequence, including the relative version.
 
 :::{prf:theorem}
@@ -356,7 +419,7 @@ both $x,y$ or neither of them. Thus the equivalence classes are the
 quasi-components of $X$. If $A\subseteq X$, put
 
 $$
-\operatorname{bcl}_X(A)
+ \operatorname{bcl}_X(A)
  =\bigcap\{U\subseteq X:U\text{ is clopen and }A\subseteq U\},
 $$
 
@@ -368,7 +431,7 @@ quotient, and define
 
 $$
 \begin{aligned}
-\mathcal B_X(K)
+ \mathcal B_X(K)
  &=\{u\in K^X:q_0(u(x))=q_0(u(y))
           \text{ whenever }x\sim_{\mathrm{clop}}y\},\\
  \mathcal B_{X,A}(K)
@@ -384,13 +447,13 @@ Let $X$ be Tychonoff and let $K$ be a compact Lie group, not necessarily
 connected. Then
 
 $$
-M(C_p(X,K))\cong\mathcal B_X(K).
+ M(C_p(X,K))\cong\mathcal B_X(K).
 $$
 
 If $A\subseteq X$ is closed, then
 
 $$
-M(C_p(X,A;K))\cong\mathcal B_{X,A}(K).
+ M(C_p(X,A;K))\cong\mathcal B_{X,A}(K).
 $$
 
 In particular, the completion is $K^X$ whenever the quasi-components of
@@ -437,7 +500,7 @@ write $\Delta Z$ for the compact subgroup of constant $Z$-valued maps.
 With the quotient of the pointwise topology,
 
 $$
-M\bigl(C_p(X,K)/\Delta Z\bigr)
+ M\bigl(C_p(X,K)/\Delta Z\bigr)
  \cong \mathcal B_X(K)/\Delta Z.
 $$
 
@@ -532,7 +595,7 @@ Let $X$ be any metric space and let $K$ be a compact connected Lie group.
 Then
 
 $$
-M(\operatorname{Lip}_p(X,K))\cong K^X,
+ M(\operatorname{Lip}_p(X,K))\cong K^X,
  \qquad
  M(C_p^{0,\gamma}(X,K))\cong K^X
  \quad(0<\gamma\leq1).
@@ -546,7 +609,7 @@ $\psi_i(x_j)=\delta_{ij}$. Given $k_i\in K$, choose
 $A_i\in\mathfrak k$ with $\exp(A_i)=k_i$. Then
 
 $$
-x\longmapsto\prod_{i=1}^m\exp(\psi_i(x)A_i)
+ x\longmapsto\prod_{i=1}^m\exp(\psi_i(x)A_i)
 $$
 
 is Lipschitz and takes the prescribed values. A bounded Lipschitz map is
@@ -567,7 +630,7 @@ Let $X$ be locally compact Hausdorff and let $K$ be a compact
 path-connected topological group. With pointwise convergence,
 
 $$
-M(C_{c,p}(X,K))\cong K^X.
+ M(C_{c,p}(X,K))\cong K^X.
 $$
 :::
 
@@ -590,13 +653,13 @@ Let $S$ be a Stein manifold and let $T$ be a connected compact complex Lie
 group. Then
 
 $$
-M(\mathcal O_p(S,T))\cong T^S.
+ M(\mathcal O_p(S,T))\cong T^S.
 $$
 
 If $Z\leq T$ is closed and central, then
 
 $$
-M(\mathcal O_p(S,T)/\Delta Z)\cong T^S/\Delta Z.
+ M(\mathcal O_p(S,T)/\Delta Z)\cong T^S/\Delta Z.
 $$
 :::
 
@@ -613,13 +676,13 @@ $i$. Given $t_j\in T$, choose $v_j$ in its Lie algebra with
 $\exp(v_j)=t_j$. Then
 
 $$
-x\longmapsto\exp\!\left(\sum_{j=1}^m h_j(x)v_j\right)
+ x\longmapsto\exp\!\left(\sum_{j=1}^m h_j(x)v_j\right)
 $$
 
 is a holomorphic interpolant. Thus $\mathcal O_p(S,T)$ is dense in
 $T^S$, and {prf:ref}`lem-pw-umf-principles` and the compact central
 quotient give the two formulas. The Oka interpolation theorem
-{cite}`ForstnericPrezelj2001`, Theorem 1.1 provides a more general route, but is unnecessary
+(Theorem 1.1 of {cite}`ForstnericPrezelj2001`) provides a more general route, but is unnecessary
 under the present compact-target hypotheses.
 :::
 
@@ -769,9 +832,9 @@ $$
 $$
 
 which induces the product topology. For the compact target used here, extreme amenability of the atomless
-$L^0$-group is already {cite}`GiordanoPestov2007`, Theorem 2.20; the circle case appears
-in {cite}`Glasner1998`, Theorems 1.2–1.3. Pestov and Schneider prove the more
-general amenable-target theorem {cite}`PestovSchneider2017`, Theorem 1.1. If $\mu(Y_{\mathrm c})>0$, normalise the
+$L^0$-group is already (Theorem 2.20 of {cite}`GiordanoPestov2007`); the circle case appears
+in Theorems 1.2–1.3 of {cite}`Glasner1998`. Pestov and Schneider prove the more
+general amenable-target theorem (Theorem 1.1 of {cite}`PestovSchneider2017`). If $\mu(Y_{\mathrm c})>0$, normalise the
 restriction of $\mu$ to $Y_{\mathrm c}$, which does not change the
 convergence-in-measure topology; the resulting standard atomless probability
 space is isomorphic modulo null sets to the standard model. If
@@ -810,7 +873,7 @@ displayed compact product. Its kernel is the measurable-section group over
 $Y\setminus A_\mu$. After applying the countable trivializing partition,
 this kernel is a product of groups of the form
 $L^0(Y_j\setminus A_\mu,\mu;H_j)$. Each nontrivial factor is extremely
-amenable by {cite}`PestovSchneider2017`, Theorem 1.1, and products of extremely amenable
+amenable by Theorem 1.1 of {cite}`PestovSchneider2017`, and products of extremely amenable
 groups are extremely amenable. Here convergence in measure gives the product
 topology on the partitioned group: after finitely many pieces the remaining
 total measure is arbitrarily small. {prf:ref}`lem-pw-umf-principles` now
@@ -874,7 +937,7 @@ derivative-matching, twisting, and framing conditions can be repaired on
 neighbourhoods whose measures tend to zero. Thus the completion is an
 atomless $L^0$-group, which is extremely amenable by
 {prf:ref}`prop-pw-l0-umf`. Universal minimal flows are unchanged on
-passing to a dense completion by {cite}`BassoZucker2021`, Fact 2.3.
+passing to a dense completion by Fact 2.3 of {cite}`BassoZucker2021`.
 :::
 
 Only the map or section coordinate enters this corollary. For example, in an
@@ -902,7 +965,7 @@ $$
 For a finite endpoint pullback with convergence in Lebesgue measure, the
 completion has an extremely amenable normal $L^0(I,K_0)$-kernel and compact
 quotient $C_L$, and hence its universal minimal flow is $C_L$. By
-{cite}`BassoZucker2021`, Fact 2.3, the original dense endpoint pullback has the same
+Fact 2.3 of {cite}`BassoZucker2021`, the original dense endpoint pullback has the same
 universal minimal flow. Thus unbased paths and ordinary loops give $C$,
 based groups give a point, and an $\alpha$-twisted loop group gives
 $\operatorname{Fix}(\pi_0(\alpha))$.
@@ -956,7 +1019,7 @@ $$
 L^0(X,\mu;K)\times K^D.
 $$
 
-The first factor is extremely amenable by {cite}`PestovSchneider2017`, Theorem 1.1; it is a
+The first factor is extremely amenable by Theorem 1.1 of {cite}`PestovSchneider2017`; it is a
 closed normal subgroup and the quotient is the compact group $K^D$.
 {prf:ref}`lem-pw-umf-principles` gives the formula.
 :::
@@ -967,7 +1030,7 @@ Let $\mathcal M(Y,K)$ be the group of Borel maps $Y\to K$, with no
 almost-everywhere identification. For $D\subseteq Y$, let
 
 $$
-\jmath_{\mu,D}:\mathcal M(Y,K)\longrightarrow
+ \jmath_{\mu,D}:\mathcal M(Y,K)\longrightarrow
  L^0(Y,\mu;K)\times K^D,
  \qquad f\longmapsto([f],f|_D),
 $$
@@ -983,13 +1046,13 @@ Let $(Y,\mu)$ be a standard probability space, let $K$ be a compact
 metrizable group, and let $D\subseteq Y$ be arbitrary. Then
 
 $$
-M(G_{\mu,D}(K))\cong K^{A_\mu\cup D}.
+ M(G_{\mu,D}(K))\cong K^{A_\mu\cup D}.
 $$
 
 More precisely, the two-sided completion of $G_{\mu,D}(K)$ is naturally
 
 $$
-L^0(Y_{\mathrm c},\mu;K)\times K^{A_\mu\cup D},
+ L^0(Y_{\mathrm c},\mu;K)\times K^{A_\mu\cup D},
 $$
 
 where an atomic coordinate occurring also in $D$ is included only once.
@@ -1000,7 +1063,7 @@ An element of $L^0(Y,\mu;K)$ has a well-defined value on every atom. Hence
 the closure of the image of $\jmath_{\mu,D}$ is the closed subgroup
 
 $$
-\{(g,w)\in L^0(Y,\mu;K)\times K^D:
+ \{(g,w)\in L^0(Y,\mu;K)\times K^D:
         w_a=g(a)\text{ for }a\in A_\mu\cap D\}.
 $$
 
@@ -1010,7 +1073,7 @@ coordinates in $D$; changing the representative at the non-atomic points
 among them does not alter its $L^0$-class, while compatibility at the atomic
 points is already part of the definition of the closed subgroup.
 
-By {cite}`PestovSchneider2017`, Theorem 1.1, the first factor is extremely amenable. Projection
+By Theorem 1.1 of {cite}`PestovSchneider2017`, the first factor is extremely amenable. Projection
 onto $K^{A_\mu\cup D}$ therefore has an extremely amenable kernel and compact
 quotient. {prf:ref}`lem-pw-umf-principles`, together with invariance under
 two-sided completion, proves the formula.
@@ -1041,13 +1104,13 @@ the corresponding weak topology. Equivalently, the latter is the topology
 induced by the quasi-regular representation
 
 $$
-U_\tau^{(p)}f=
+ U_\tau^{(p)}f=
  \left(\frac{d(\mu\circ\tau^{-1})}{d\mu}\right)^{1/p}
  f\circ\tau^{-1}
 $$
 
 in the strong operator topology of $L^p(Y,\mu)$, for one (and hence every)
-$1\leq p<\infty$; see {cite}`GiordanoPestov2007`, Section 6.2. This convention will also
+$1\leq p<\infty$; see Section 6.2 of {cite}`GiordanoPestov2007`. This convention will also
 be used below for vector-valued quasi-regular representations.
 
 :::{prf:theorem}
@@ -1056,13 +1119,17 @@ be used below for vector-valued quasi-regular representations.
 There are natural isomorphisms of flows
 
 $$
+\begin{aligned}
 M(\operatorname{Aut}(Y,\mu)_{\mathrm w})
- \cong \prod_{r\in R_\mu}\operatorname{Sym}(A_r),
+ &\cong \prod_{r\in R_\mu}\operatorname{Sym}(A_r),
+\end{aligned}
 $$ (eq-pw-measure-preserving-aut-umf)
 
 $$
+\begin{aligned}
 M(\operatorname{Aut}^*(Y,\mu)_{\mathrm w})
- \cong \operatorname{LO}(A_\mu),
+ &\cong \operatorname{LO}(A_\mu),
+\end{aligned}
 $$ (eq-pw-nonsingular-aut-umf)
 
 where $\operatorname{LO}(A_\mu)$ is the compact space of all linear orders
@@ -1092,8 +1159,8 @@ control of finitely many positive-mass atoms gives a basic coordinate
 condition, and the remaining atomic mass can be made arbitrarily small.
 
 Giordano and Pestov prove that both nonatomic factors above are extremely
-amenable, already in {cite}`GiordanoPestov2002`, Theorems 2.1 and 2.4; see also the fuller
-proofs in {cite}`GiordanoPestov2007`, Theorem 4.2 and Theorem 6.1. The remaining factor in the
+amenable, already in Theorems 2.1 and 2.4 of {cite}`GiordanoPestov2002`; see also the fuller
+proofs in Theorem 4.2 and Theorem 6.1 of {cite}`GiordanoPestov2007`. The remaining factor in the
 first decomposition is compact, which proves
 {eq}`eq-pw-measure-preserving-aut-umf`. If $A_\mu$ is countably infinite,
 Glasner and Weiss compute
@@ -1119,14 +1186,14 @@ The decompositions in the proofs of {prf:ref}`prop-pw-l0-umf` and {prf:ref}`thm-
 Let a nonsingular transformation $T$ act on $L^0(Y,\mu;K)$ by
 
 $$
-(T\mathbin{\cdot}f)(y)=f(T^{-1}y).
+ (T\mathbin{\cdot}f)(y)=f(T^{-1}y).
 $$
 
 For a compact metrizable group $K$, form the measurable wreath products
 
 $$
 \begin{aligned}
-W_\mu(K)
+ W_\mu(K)
   &=L^0(Y,\mu;K)\rtimes\operatorname{Aut}(Y,\mu)_{\mathrm w},\\
  W_\mu^*(K)
   &=L^0(Y,\mu;K)\rtimes\operatorname{Aut}^*(Y,\mu)_{\mathrm w}.
@@ -1139,14 +1206,18 @@ $$
 There are natural isomorphisms of flows
 
 $$
+\begin{aligned}
 M(W_\mu(K))
- \cong K^{A_\mu}\rtimes
+ &\cong K^{A_\mu}\rtimes
        \prod_{r\in R_\mu}\operatorname{Sym}(A_r),
+\end{aligned}
 $$ (eq-pw-preserving-wreath-umf)
 
 $$
+\begin{aligned}
 M(W_\mu^*(K))
- \cong K^{A_\mu}\times\operatorname{LO}(A_\mu).
+ &\cong K^{A_\mu}\times\operatorname{LO}(A_\mu).
+\end{aligned}
 $$ (eq-pw-nonsingular-wreath-umf)
 
 The first compact group acts on itself by left translation. In the second
@@ -1154,7 +1225,7 @@ formula, the atomic subgroup
 $K^{A_\mu}\rtimes\operatorname{Sym}(A_\mu)$ acts by
 
 $$
-(z,\sigma)\mathbin{\cdot}(w,<)
+ (z,\sigma)\mathbin{\cdot}(w,<)
  =\bigl(z(\sigma\mathbin{\cdot}w),\sigma\mathbin{\cdot}<\bigr),
  \qquad
  (\sigma\mathbin{\cdot}w)_a=w_{\sigma^{-1}(a)},
@@ -1169,7 +1240,7 @@ Restriction to the atomic and nonatomic parts gives
 
 $$
 \begin{aligned}
-W_\mu(K)
+ W_\mu(K)
  &\cong
  \bigl(L^0(Y_{\mathrm c},\mu;K)\rtimes
        \operatorname{Aut}(Y_{\mathrm c},\mu)_{\mathrm w}\bigr)
@@ -1186,19 +1257,19 @@ W_\mu(K)
 $$
 
 Each first factor is extremely amenable: its $L^0$-kernel is extremely
-amenable by {cite}`PestovSchneider2017`, Theorem 1.1, its quotient is extremely amenable by
-{cite}`GiordanoPestov2007`, Theorem 4.2 and Theorem 6.1, and
+amenable by Theorem 1.1 of {cite}`PestovSchneider2017`, its quotient is extremely amenable by
+Theorem 4.2 and Theorem 6.1 of {cite}`GiordanoPestov2007`, and
 {prf:ref}`lem-pw-umf-principles` applies twice.
 
 The second factor in the measure-preserving decomposition is compact, which
 gives {eq}`eq-pw-preserving-wreath-umf`. In the nonsingular case,
 $K^{A_\mu}$ is compact and normal. The semidirect-product formula
-{cite}`KechrisSokic2012`, Proposition 6.1, together with
+(Proposition 6.1 of {cite}`KechrisSokic2012`), together with
 $M(\operatorname{Sym}(A_\mu))=\operatorname{LO}(A_\mu)$ from {cite}`GlasnerWeiss2002`,
 gives the phase space and the stated skew action in
 {eq}`eq-pw-nonsingular-wreath-umf`. The extension splits, so no cocycle
 correction is needed here: the skew action is the one produced by the
-splitting, as in the proof of {cite}`KechrisSokic2012`, Proposition 6.1. The extremely amenable direct factors do
+splitting, as in the proof of Proposition 6.1 of {cite}`KechrisSokic2012`. The extremely amenable direct factors do
 not change either universal minimal flow.
 :::
 
@@ -1212,7 +1283,7 @@ A Polish group $F$ is *extremely-amenable-by-compact* if it has a closed
 extremely amenable normal subgroup $F_0$ such that
 
 $$
-Q_F=F/F_0
+ Q_F=F/F_0
 $$
 
 is compact.
@@ -1225,19 +1296,25 @@ Let $F$ be extremely-amenable-by-compact and give $L^0(Y,\mu;F)$
 the topology of convergence in measure. Then
 
 $$
+\begin{aligned}
 M(L^0(Y,\mu;F))
-  \cong Q_F^{A_\mu},
+  &\cong Q_F^{A_\mu},
+\end{aligned}
 $$ (eq-pw-ea-compact-l0-umf)
 
 $$
+\begin{aligned}
 M\!\left(L^0(Y,\mu;F)\rtimes\operatorname{Aut}(Y,\mu)_{\mathrm w}\right)
-  \cong Q_F^{A_\mu}\rtimes
+  &\cong Q_F^{A_\mu}\rtimes
         \prod_{r\in R_\mu}\operatorname{Sym}(A_r),
+\end{aligned}
 $$ (eq-pw-ea-compact-preserving-wreath)
 
 $$
+\begin{aligned}
 M\!\left(L^0(Y,\mu;F)\rtimes\operatorname{Aut}^*(Y,\mu)_{\mathrm w}\right)
-  \cong Q_F^{A_\mu}\times\operatorname{LO}(A_\mu).
+  &\cong Q_F^{A_\mu}\times\operatorname{LO}(A_\mu).
+\end{aligned}
 $$ (eq-pw-ea-compact-nonsingular-wreath)
 
 The compact group in {eq}`eq-pw-ea-compact-preserving-wreath` acts on itself by
@@ -1252,7 +1329,7 @@ extremely amenable when $\mu$ is atomless.
 The group $F$ is amenable, since both $F_0$ and its compact quotient are
 amenable.  On the nonatomic part, Pestov and Schneider's theorem therefore
 makes $L^0(Y_{\mathrm c},\mu;F)$ extremely amenable
-{cite}`PestovSchneider2017`, Theorem 1.1.  On the atoms, the closed normal subgroup
+(Theorem 1.1 of {cite}`PestovSchneider2017`).  On the atoms, the closed normal subgroup
 $F_0^{A_\mu}$ is extremely amenable and the quotient is the compact group
 $Q_F^{A_\mu}$.  Restriction to the two parts, followed by
 {prf:ref}`lem-pw-umf-principles`, proves {eq}`eq-pw-ea-compact-l0-umf`.
@@ -1265,10 +1342,10 @@ remaining group is the compact group displayed in
 {eq}`eq-pw-ea-compact-preserving-wreath`.  In the nonsingular case it is
 
 $$
-Q_F^{A_\mu}\rtimes\operatorname{Sym}(A_\mu).
+ Q_F^{A_\mu}\rtimes\operatorname{Sym}(A_\mu).
 $$
 
-The compact-normal-subgroup formula {cite}`KechrisSokic2012`, Proposition 6.1 and the
+The compact-normal-subgroup formula (Proposition 6.1 of {cite}`KechrisSokic2012`) and the
 Glasner–Weiss computation {cite}`GlasnerWeiss2002` give
 {eq}`eq-pw-ea-compact-nonsingular-wreath` and its skew action.
 :::
@@ -1284,14 +1361,14 @@ $H\leq\operatorname{Sym}(\Omega)$ be closed in the topology of pointwise
 convergence, and let $K$ be compact metrizable. Then
 
 $$
-M(K^\Omega\rtimes H)\cong K^\Omega\times M(H),
+ M(K^\Omega\rtimes H)\cong K^\Omega\times M(H),
 $$
 
 with the standard skew action. Consequently,
 
 $$
 \begin{aligned}
-M(K^{\mathbb Q}\rtimes\operatorname{Aut}(\mathbb Q,<))
+ M(K^{\mathbb Q}\rtimes\operatorname{Aut}(\mathbb Q,<))
  &\cong K^{\mathbb Q},\\
  M(K^{\mathbb N}\rtimes\operatorname{Aut}(\mathcal R))
  &\cong K^{\mathbb N}\times\operatorname{LO}(\mathbb N),
@@ -1303,7 +1380,7 @@ where $\mathcal R$ is the countable random graph.
 
 :::{prf:proof}
 The group $K^\Omega$ is compact and normal, so the first formula is
-{cite}`KechrisSokic2012`, Proposition 6.1. The group
+Proposition 6.1 of {cite}`KechrisSokic2012`. The group
 $\operatorname{Aut}(\mathbb Q,<)$ is extremely amenable, while the universal
 minimal flow of $\operatorname{Aut}(\mathcal R)$ is the space of all linear
 orders on its vertex set; both statements follow from the Ramsey-theoretic
@@ -1314,7 +1391,7 @@ The compactness of the fibre in {prf:ref}`cor-pw-nonarch-wreath-umf` is
 unnecessary when its universal minimal flow is metrizable.  This gives a
 wreath-product construction which is not restricted to compact homogeneous
 spaces. Before giving its stabiliser proof, we record the earlier comparisons.
-Sokić's relational composition theorem {cite}`Sokic2013`, Theorem 6.5(v)
+Sokić's relational composition theorem (Theorem 6.5(v) of {cite}`Sokic2013`)
 identifies the universal flow with admissible convex orders: the fibre class
 has strong amalgamation, at least one class has strong joint embedding, and
 the reasonable ordered expansions have the Ramsey and ordering properties. With finite
@@ -1322,8 +1399,8 @@ sets as the quotient class, a convex order consists of an order on the
 quotient and an admissible order in each fibre; the automorphism group and
 flow are respectively $F^{\mathbb N}\rtimes\operatorname{Sym}(\mathbb N)$ and
 $M(F)^{\mathbb N}\times\operatorname{LO}(\mathbb N)$. Compositions of more general
-expansions are treated in {cite}`PawliukSokic2020`, Proposition 2.2 of the 2017 preprint.
-Jahel and Zucker's {cite}`JahelZucker2026`, Theorem 5.1 instead establishes metrizability
+expansions are treated in Proposition 2.2 of the 2017 preprint of {cite}`PawliukSokic2020`.
+Jahel and Zucker's (Theorem 5.1 of {cite}`JahelZucker2026`) instead establishes metrizability
 and unique ergodicity for Polish wreath products. The next theorem gives the
 explicit flow for arbitrary Polish fibres with metrizable flow, using the
 standard co-precompact stabiliser construction; it does not require an ordered
@@ -1331,11 +1408,11 @@ relational presentation of the fibre group.
 
 :::{prf:proof}
 
-*Proof of {prf:ref}`thm-lupini-wreath`.* By {cite}`BYMT2017`, Theorem 1.1, there are a point $x_0\in X$ and a closed
+*Proof of {prf:ref}`thm-lupini-wreath`.* By Theorem 1.1 of {cite}`BYMT2017`, there are a point $x_0\in X$ and a closed
 extremely amenable co-precompact subgroup
 
 $$
-F^*=\operatorname{Stab}_F(x_0)
+ F^*=\operatorname{Stab}_F(x_0)
 $$
 
 such that the completion of $F/F^*$, for the quotient of the right
@@ -1344,7 +1421,7 @@ $<_0$ of type $\mathbb Q$ on $\Omega$; if it is finite, choose any
 linear order.  The subgroup
 
 $$
-H=(F^*)^\Omega\rtimes\operatorname{Aut}(\Omega,<_0)
+ H=(F^*)^\Omega\rtimes\operatorname{Aut}(\Omega,<_0)
  \leq F^\Omega\rtimes\operatorname{Sym}(\Omega)
 $$
 
@@ -1358,14 +1435,14 @@ $y_0=((x_0)_{a\in\Omega},<_0)$. The stabiliser of $y_0$ is exactly $H$.
 The orbit map
 
 $$
-\Theta:G/H\longrightarrow X^\Omega\times\operatorname{LO}(\Omega),
+ \Theta:G/H\longrightarrow X^\Omega\times\operatorname{LO}(\Omega),
  \qquad \Theta(gH)=g\mathbin{\cdot}y_0,
 $$
 
 is one-to-one, and its image is
 
 $$
-(F\mathbin{\cdot}x_0)^\Omega\times
+ (F\mathbin{\cdot}x_0)^\Omega\times
  \bigl(\operatorname{Sym}(\Omega)\mathbin{\cdot}<_0\bigr).
 $$
 
@@ -1397,7 +1474,7 @@ therefore shows that $H$ is co-precompact and that $\Theta$ extends to a
 $G$-isomorphism
 
 $$
-\widehat{G/H}\cong X^\Omega\times\operatorname{LO}(\Omega).
+ \widehat{G/H}\cong X^\Omega\times\operatorname{LO}(\Omega).
 $$
 
 The displayed skew action is minimal: first use a permutation to meet any
@@ -1421,7 +1498,7 @@ For every countable $\Omega$,
 
 $$
 \begin{aligned}
-M\!\left(\operatorname{Aut}(\mathbb G)^\Omega
+ M\!\left(\operatorname{Aut}(\mathbb G)^\Omega
           \rtimes\operatorname{Sym}(\Omega)\right)
  &\cong\operatorname{LO}(\Omega),\\
  M\!\left(\operatorname{Aut}(\mathbb{NG})^\Omega
@@ -1463,13 +1540,13 @@ the standard probability space $(Y,\mu)$. Its full group $[\mathcal R]$
 is endowed with the uniform metric
 
 $$
-d_{\mathrm u}(S,T)=\mu\{y\in Y:S(y)\ne T(y)\}.
+ d_{\mathrm u}(S,T)=\mu\{y\in Y:S(y)\ne T(y)\}.
 $$
 
 Put $\mathcal R_{\mathrm c}=\mathcal R|_{Y_{\mathrm c}}$, and let
 
 $$
-\mathcal C_{\mathcal R}=A_\mu/\mathcal R
+ \mathcal C_{\mathcal R}=A_\mu/\mathcal R
 $$
 
 be the countable family of $\mathcal R$-classes contained in the atomic
@@ -1482,7 +1559,7 @@ Assume that $[\mathcal R_{\mathrm c}]$, with the uniform topology, is
 extremely amenable. Then
 
 $$
-M([\mathcal R])
+ M([\mathcal R])
  \cong \prod_{C\in\mathcal C_{\mathcal R}}\operatorname{LO}(C),
 $$
 
@@ -1492,7 +1569,7 @@ measure preserving, every atomic class $C$ is finite, and the displayed flow
 is equivariantly isomorphic to the left-translation flow of the compact group
 
 $$
-\prod_{C\in\mathcal C_{\mathcal R}}\operatorname{Sym}(C).
+ \prod_{C\in\mathcal C_{\mathcal R}}\operatorname{Sym}(C).
 $$
 :::
 
@@ -1503,7 +1580,7 @@ therefore cannot contain an atom. Restriction consequently gives a topological
 direct-product decomposition
 
 $$
-[\mathcal R]
+ [\mathcal R]
  \cong [\mathcal R_{\mathrm c}]
  \times\prod_{C\in\mathcal C_{\mathcal R}}\operatorname{Sym}(C).
 $$
@@ -1517,17 +1594,17 @@ choose an order $<_C$ of type $\mathbb Q$, and choose the unique order type
 on each finite $C$. The subgroup
 
 $$
-H^*=\prod_C\operatorname{Aut}(C,<_C)
+ H^*=\prod_C\operatorname{Aut}(C,<_C)
 $$
 
 is extremely amenable by the Ramsey theorem and closure of extreme amenability
 under products. It is co-precompact in $H$, the completion of $H/H^*$ is
 $\prod_C\operatorname{LO}(C)$, and the resulting action is minimal. The
 co-precompact-subgroup description of universal minimal flows
-{cite}`BYMT2017`, Theorem 1.1 therefore gives
+(Theorem 1.1 of {cite}`BYMT2017`) therefore gives
 
 $$
-M(H)=\prod_C\operatorname{LO}(C);
+ M(H)=\prod_C\operatorname{LO}(C);
 $$
 
 equivalently, this is the coordinatewise product of the Glasner–Weiss
@@ -1538,7 +1615,7 @@ If $\mathcal R$ is measure preserving, atoms in the same class have equal
 mass. Such a class is finite, and the action of $\operatorname{Sym}(C)$ on
 $\operatorname{LO}(C)$ is simply transitive. Finally, Giordano and Pestov
 prove the asserted extreme amenability when $\mathcal R_{\mathrm c}$ is
-ergodic and amenable {cite}`GiordanoPestov2007`, Theorem 5.7.
+ergodic and amenable (Theorem 5.7 of {cite}`GiordanoPestov2007`).
 :::
 
 The same calculation allows compact labels along the equivalence relation.
@@ -1550,13 +1627,13 @@ Let $K$ be compact metrizable and retain the assumption of
 {prf:ref}`thm-pw-full-group-atomic-umf`. For the action by precomposition, put
 
 $$
-W_{\mathcal R}(K)=L^0(Y,\mu;K)\rtimes[\mathcal R].
+ W_{\mathcal R}(K)=L^0(Y,\mu;K)\rtimes[\mathcal R].
 $$
 
 Then
 
 $$
-M(W_{\mathcal R}(K))
+ M(W_{\mathcal R}(K))
  \cong K^{A_\mu}\times
        \prod_{C\in\mathcal C_{\mathcal R}}\operatorname{LO}(C).
 $$
@@ -1564,7 +1641,7 @@ $$
 The atomic group
 
 $$
-K^{A_\mu}\rtimes
+ K^{A_\mu}\rtimes
  \prod_{C\in\mathcal C_{\mathcal R}}\operatorname{Sym}(C)
 $$
 
@@ -1576,15 +1653,15 @@ Restriction to $Y_{\mathrm c}$ and $A_\mu$ decomposes
 $W_{\mathcal R}(K)$ as the direct product of
 
 $$
-L^0(Y_{\mathrm c},\mu;K)\rtimes[\mathcal R_{\mathrm c}]
+ L^0(Y_{\mathrm c},\mu;K)\rtimes[\mathcal R_{\mathrm c}]
 $$
 
 and the displayed atomic group. The first factor is extremely amenable: its
-measurable-map kernel is extremely amenable by {cite}`PestovSchneider2017`, Theorem 1.1, its
+measurable-map kernel is extremely amenable by Theorem 1.1 of {cite}`PestovSchneider2017`, its
 quotient is extremely amenable by assumption, and fixed points lift through
 extensions. On the atomic factor, $K^{A_\mu}$ is compact and normal.
 {prf:ref}`thm-pw-full-group-atomic-umf` and the compact semidirect-product
-formula {cite}`KechrisSokic2012`, Proposition 6.1 give the result.
+formula (Proposition 6.1 of {cite}`KechrisSokic2012`) give the result.
 :::
 
 :::{prf:corollary}
@@ -1594,7 +1671,7 @@ Let $F$ be extremely-amenable-by-compact and retain the hypothesis on
 $\mathcal R$ from {prf:ref}`thm-pw-full-group-atomic-umf`. Then
 
 $$
-M\!\left(L^0(Y,\mu;F)\rtimes[\mathcal R]\right)
+ M\!\left(L^0(Y,\mu;F)\rtimes[\mathcal R]\right)
  \cong Q_F^{A_\mu}\times
        \prod_{C\in\mathcal C_{\mathcal R}}\operatorname{LO}(C).
 $$
@@ -1602,7 +1679,7 @@ $$
 The quotient
 
 $$
-Q_F^{A_\mu}\rtimes
+ Q_F^{A_\mu}\rtimes
  \prod_{C\in\mathcal C_{\mathcal R}}\operatorname{Sym}(C)
 $$
 
@@ -1614,7 +1691,7 @@ kernel acts trivially.
 The nonatomic semidirect factor is extremely amenable, as in the proof of
 {prf:ref}`thm-pw-ea-compact-measurable-wreath`.  On the atomic part, divide by
 the extremely amenable normal subgroup $F_0^{A_\mu}$, then apply the compact
-semidirect-product formula {cite}`KechrisSokic2012`, Proposition 6.1 and
+semidirect-product formula (Proposition 6.1 of {cite}`KechrisSokic2012`) and
 {prf:ref}`thm-pw-full-group-atomic-umf`.
 :::
 
@@ -1626,7 +1703,7 @@ the atoms exposes the order flows of the individual atomic equivalence
 classes.
 
 For scalar $\ell^p$, the following atomic skew flow is already stated
-in {cite}`PestovRemarks2002`, Theorem 4.13 and Remark 4.14. Splitting the atomic and
+in Theorem 4.13 and Remark 4.14 of {cite}`PestovRemarks2002`. Splitting the atomic and
 nonatomic bands gives the corresponding mixed-space formula. We record the
 calculation for the isometry groups of $L^p$-spaces. Put
 
@@ -1639,7 +1716,7 @@ $$
 :::{prf:proof}
 
 *Proof of {prf:ref}`thm-lupini-lp`.* The Banach–Lamperti description, in the topological form used in
-{cite}`GiordanoPestov2007`, Section 6.2, preserves the atomic and nonatomic bands and gives
+Section 6.2 of {cite}`GiordanoPestov2007`, preserves the atomic and nonatomic bands and gives
 
 $$
 \operatorname{Iso}(L^p(Y,\mu;\mathbb F))
@@ -1649,14 +1726,14 @@ $$
 $$
 
 Here $E_{\mathrm c}$ is the isometry group of the nonatomic summand and is
-extremely amenable by {cite}`GiordanoPestov2007`, Theorem 6.6. On the atomic summand, after
+extremely amenable by Theorem 6.6 of {cite}`GiordanoPestov2007`. On the atomic summand, after
 normalising the characteristic function of every atom, the strong operator
 topology is the product topology on the scalar coordinates together with
 pointwise convergence on the permutation coordinate.
 
 The group $\mathbb S_{\mathbb F}^{A_\mu}$ is compact and normal. The
 semidirect-product formula for universal minimal flows with a compact normal
-factor {cite}`KechrisSokic2012`, Proposition 6.1, together with {prf:ref}`thm-pw-measure-aut-umf`,
+factor (Proposition 6.1 of {cite}`KechrisSokic2012`), together with {prf:ref}`thm-pw-measure-aut-umf`,
 identifies the phase space with
 $\mathbb S_{\mathbb F}^{A_\mu}\times\operatorname{LO}(A_\mu)$ and supplies
 the stated skew action. The extremely amenable direct factor does not change
@@ -1670,7 +1747,7 @@ the universal minimal flow by {prf:ref}`lem-pw-umf-principles`.
 
 The operator-algebraic compact factor can be identified explicitly.
 The underlying compact-times-extremely-amenable decomposition is already
-{cite}`GiordanoPestov2002`, Corollary 3.6; we record its factor coordinates using the fuller
+(Corollary 3.6 of {cite}`GiordanoPestov2002`); we record its factor coordinates using the fuller
 proof in {cite}`GiordanoPestov2007`. Let $N$
 be an injective von Neumann algebra and let
 $\{z_i:i\in I_{\mathrm{fd}}(N)\}$ be the family of minimal central
@@ -1703,7 +1780,7 @@ $$
 
 gives a topological direct product decomposition of the strong-topological
 unitary group. The first factor is the compact group $\mathcal C_N$.
-Giordano and Pestov's proof of {cite}`GiordanoPestov2007`, Theorem 3.3 shows that the unitary
+Giordano and Pestov's proof of Theorem 3.3 of {cite}`GiordanoPestov2007` shows that the unitary
 group of the complementary summand is extremely amenable: the nonatomic
 finite type-I, finite continuous, and properly infinite injective parts are
 handled in their Proposition 3.4, Proposition 3.7, and Corollary 3.6,
@@ -1717,7 +1794,7 @@ N=L^\infty(Y,\mu)\,\overline\otimes\,M_n(\mathbb C),
 $$
 
 then $\mathrm U(N)_{\mathrm s}=L^0(Y,\mu;\mathrm U(n))$
-{cite}`GiordanoPestov2007`, Lemma 3.2, and {prf:ref}`thm-pw-injective-vn-umf` recovers
+(Lemma 3.2 of {cite}`GiordanoPestov2007`), and {prf:ref}`thm-pw-injective-vn-umf` recovers
 
 $$
 M(\mathrm U(N)_{\mathrm s})\cong\mathrm U(n)^{A_\mu}.
@@ -1738,7 +1815,7 @@ with $\widehat A_{\mathrm{fd}}$. If $z_{\mathrm{fd}}$ is their central
 sum, then
 
 $$
-z_{\mathrm{fd}}A^{**}
+ z_{\mathrm{fd}}A^{**}
  \cong
  \bigoplus_{[\pi]\in\widehat A_{\mathrm{fd}}}^{\ell^\infty}
  \mathcal B(H_\pi),
@@ -1771,7 +1848,7 @@ norm density, so the image is the full matrix algebra. These two constructions
 are inverse. The first displayed decomposition follows by taking the central
 sum. The strong-topological unitary group of a von Neumann direct sum is the
 product of the strong-topological unitary groups of its summands
-{cite}`GiordanoPestov2007`, Lemma 3.1; on each finite-dimensional summand this is the usual
+(Lemma 3.1 of {cite}`GiordanoPestov2007`); on each finite-dimensional summand this is the usual
 compact topology.
 :::
 
@@ -1795,13 +1872,13 @@ $A$ has no finite-dimensional irreducible representations.
 :::{prf:proof}
 The two-sided completion of $\mathrm U(A)$ in the relative weak topology is
 $\mathrm U(A^{**})$ with the $s(A^{**},A^*)$-topology; see the proof of
-{cite}`GiordanoPestov2007`, Theorem 3.8. Nuclearity makes $A^{**}$ injective. Its
+Theorem 3.8 of {cite}`GiordanoPestov2007`. Nuclearity makes $A^{**}$ injective. Its
 finite-dimensional factor summands are indexed precisely by
 $\widehat A_{\mathrm{fd}}$, by
 {prf:ref}`lem-pw-finite-dimensional-envelope-summands`, and their unitary groups
 form the displayed compact product. {prf:ref}`thm-pw-injective-vn-umf` computes the universal
 minimal flow of the completion. Universal minimal flows are unchanged on
-passing to the two-sided completion by {cite}`BassoZucker2021`, Fact 2.3.
+passing to the two-sided completion by Fact 2.3 of {cite}`BassoZucker2021`.
 :::
 
 :::{prf:corollary}
@@ -1816,8 +1893,8 @@ Let $X$ be compact metrizable.
    {prf:ref}`prop-pw-nccw-umf`,
 
    $$
-M(\mathrm U(A)_{\mathrm w})\cong\mathcal B_A.
-$$
+   M(\mathrm U(A)_{\mathrm w})\cong\mathcal B_A.
+   $$
 
    Thus $\mathcal B_A$ is the full universal minimal flow in both the
    pointwise and relative weak topologies, but remains only a known factor in the
@@ -1840,7 +1917,7 @@ $\phi_{\mathrm U}$.
 There is a corresponding formula after dividing by scalar unitaries. Put
 
 $$
-\operatorname{PU}(A)=\mathrm U(A)/(\mathbb T1_A),
+ \operatorname{PU}(A)=\mathrm U(A)/(\mathbb T1_A),
  \qquad
  \mathcal Q_A=
  \prod_{[\pi]\in\widehat A_{\mathrm{fd}}}\mathrm U(H_\pi),
@@ -1849,7 +1926,7 @@ $$
 and, when the product is nonempty, let
 
 $$
-\Delta\mathbb T
+ \Delta\mathbb T
  =\{(\lambda1_{H_\pi})_{[\pi]}:\lambda\in\mathbb T\}
  \leq\mathcal Q_A.
 $$
@@ -1873,7 +1950,7 @@ $\operatorname{PU}(A)$ with the quotient of the relative weak topology on
 $\mathrm U(A)$. Then
 
 $$
-M(\operatorname{PU}(A)_{\mathrm w})
+ M(\operatorname{PU}(A)_{\mathrm w})
  \cong \mathcal Q_A/\Delta\mathbb T.
 $$
 
@@ -1888,7 +1965,7 @@ Let $z\in A^{**}$ be the sum of the finite-dimensional factor summands and
 set
 
 $$
-E_A=\mathrm U((1-z)A^{**}).
+ E_A=\mathrm U((1-z)A^{**}).
 $$
 
 The proof of {prf:ref}`thm-pw-nuclear-weak-umf` identifies the two-sided
@@ -1898,7 +1975,7 @@ $E_A$ is extremely amenable. Since the scalar circle is compact and central,
 the completion of $\operatorname{PU}(A)_{\mathrm w}$ is
 
 $$
-(E_A\times\mathcal Q_A)/\Delta_A\mathbb T,
+ (E_A\times\mathcal Q_A)/\Delta_A\mathbb T,
  \qquad
  \Delta_A\mathbb T
  =\{(\lambda1_{(1-z)A^{**}},
@@ -1912,7 +1989,7 @@ $E_A/(\mathbb T1)$, which is extremely amenable because quotients of
 extremely amenable groups are extremely amenable. Thus in either case the
 displayed compact quotient has an extremely amenable closed normal kernel.
 {prf:ref}`lem-pw-umf-principles`, followed by invariance of the universal minimal
-flow under two-sided completion {cite}`BassoZucker2021`, Fact 2.3, proves the formula.
+flow under two-sided completion (Fact 2.3 of {cite}`BassoZucker2021`), proves the formula.
 :::
 
 :::{prf:corollary}
@@ -1920,10 +1997,12 @@ flow under two-sided completion {cite}`BassoZucker2021`, Fact 2.3, proves the fo
 
 Let $X$ be compact metrizable.
 
-1. $$
-M(\operatorname{PU}(C(X))_{\mathrm w})
- \cong\mathbb T^X/\Delta\mathbb T.
-$$
+1.
+
+   $$
+    M(\operatorname{PU}(C(X))_{\mathrm w})
+    \cong\mathbb T^X/\Delta\mathbb T.
+   $$
 2. If $A$ is unital, separable, nuclear, and has no finite-dimensional
    irreducible representations, then $\operatorname{PU}(A)_{\mathrm w}$ is
    extremely amenable.
@@ -1931,9 +2010,9 @@ $$
    {prf:ref}`prop-pw-nccw-umf`,
 
    $$
-M(\operatorname{PU}(A)_{\mathrm w})
- \cong\mathcal B_A/\Delta\mathbb T.
-$$
+    M(\operatorname{PU}(A)_{\mathrm w})
+    \cong\mathcal B_A/\Delta\mathbb T.
+   $$
 :::
 
 :::{prf:proof}

@@ -3,10 +3,25 @@
 Two elementary principles compute many universal minimal flows: a group
 that is dense in a compact group has that compact group as its universal
 minimal flow, and a closed normal extremely amenable subgroup can be divided
-out. The computations in this section are collected, with proofs, in a
-preprint of Lupini posted on Zenodo \cite{LupiniPointwise2026}, which has
-not been refereed. The preprint presents them as consequences and extensions
-of established results, which are credited with each statement below.
+out (Proposition~\ref{prop:ea-normal}). The results of this section, from a
+preprint of Lupini posted on Zenodo \cite{LupiniPointwise2026}, work through
+their consequences for groups of maps and of transformations, keeping the
+topology and the surviving coordinates explicit. For groups of continuous maps
+with the pointwise topology the compact completion is found by finite
+interpolation (Theorem~\ref{thm:lupini-cp}). For the automorphism groups of a
+standard probability space and the isometry groups of its $L^p$-spaces, the
+atomless part contributes an extremely amenable factor and the atoms contribute
+permutation and phase coordinates (Theorems~\ref{thm:lupini-aut-measure}
+and~\ref{thm:lupini-lp}). The universal minimal flow of a wreath product of a
+Polish group by the symmetric group of a countable set is computed from that of
+the fibre group (Theorem~\ref{thm:lupini-wreath}), and that of the unitary group
+of a nuclear C*-algebra with the weak topology from its finite-dimensional
+irreducible representations (Theorem~\ref{thm:lupini-nuclear}). The preprint
+presents these results as consequences and extensions of established results,
+which are credited with each statement below, and claims no priority for the
+method or the formulas for wreath products \cite[Section~1]{LupiniPointwise2026}.
+The preprint has not been refereed; its proofs are reproduced in
+Section~\ref{sec:proofs-maps-transformations}.
 
 \begin{proposition}\label{prop:ea-normal}
 \uses{def:ea, thm:ellis, def:samuel, cor:umf-in-ambit}
@@ -45,7 +60,9 @@ $M(G)=Q$. Both facts are standard \cite{Pestov2006}; see also
 Let $X$ be a Tychonoff space and $K$ a compact path-connected topological
 group, and let $C_p(X,K)$ be the group of continuous maps $X\to K$, with
 pointwise multiplication and the topology of pointwise convergence. Then
-$M(C_p(X,K))\cong K^X$, with $C_p(X,K)$ acting by left translation.
+$M(C_p(X,K))\cong K^X$, with $C_p(X,K)$ acting by left translation
+\cite[Definition~2.1 and Remark~2.2]{HernandezRodenas2007},
+\cite[proof of Theorem~3.3, equation~(10)]{ShakhmatovSpevak2010}.
 \end{theorem}
 
 \begin{proof}
@@ -53,7 +70,13 @@ $M(C_p(X,K))\cong K^X$, with $C_p(X,K)$ acting by left translation.
 This is the first assertion of Theorem~\ref{thm:pw-cp-umf}.
 \end{proof}
 
-The proof is in Section~\ref{sec:proofs-maps-transformations}.
+\emph{Proof summary.} Given finitely many distinct points of $X$ and values in
+$K$, complete regularity gives functions to $[0,1]$ that separate the points, and
+paths from the identity to the values combine them into a continuous map that
+takes the prescribed values. So $C_p(X,K)$ is dense in $K^X$, which is therefore
+its compact completion, and the completion principle
+(Lemma~\ref{lem:pw-umf-principles}) applies. The proof is in
+Section~\ref{sec:pw-umf}.
 
 \begin{remark}\label{rem:lupini-cp}
 \uses{thm:lupini-cp}
@@ -88,7 +111,8 @@ M(\mathrm{Aut}^*(Y,\mu))\cong\mathrm{LO}(A_\mu),
 \]
 where $\mathrm{Aut}(Y,\mu)$ is the group of measure-preserving automorphisms,
 $\mathrm{Aut}^*(Y,\mu)$ is the group of nonsingular automorphisms, and
-$\mathrm{LO}(A_\mu)$ is the space of linear orders on $A_\mu$.
+$\mathrm{LO}(A_\mu)$ is the space of linear orders on $A_\mu$
+\cite[Theorem~3.8]{LupiniPointwise2026}.
 \end{theorem}
 
 \begin{proof}
@@ -96,7 +120,16 @@ $\mathrm{LO}(A_\mu)$ is the space of linear orders on $A_\mu$.
 This is Theorem~\ref{thm:pw-measure-aut-umf}.
 \end{proof}
 
-The proof is in Section~\ref{sec:proofs-maps-transformations}.
+\emph{Proof summary.} Restriction to the atoms and to the atomless part splits
+each group as the direct product of the corresponding group of the atomless part
+and a group of permutations of the atoms: those that preserve the masses, for
+$\mathrm{Aut}(Y,\mu)$, and all of them, for $\mathrm{Aut}^*(Y,\mu)$. Giordano and
+Pestov proved both groups of the atomless part extremely amenable
+\cite{GiordanoPestov2002,GiordanoPestov2007}. The remaining factor is compact in
+the first case; in the second its universal minimal flow is $\mathrm{LO}(A_\mu)$,
+by Glasner and Weiss when $A_\mu$ is infinite \cite{GlasnerWeiss2002} and because
+the action on the linear orders is simply transitive when $A_\mu$ is finite. The
+proof is in Section~\ref{sec:pw-measure}.
 
 \begin{remark}\label{rem:lupini-aut-measure}
 \uses{thm:lupini-aut-measure}
@@ -130,10 +163,17 @@ group $S_{\mathbb{F}}^{A_\mu}\rtimes\mathrm{Sym}(A_\mu)$ of monomial
 isometries of the atomic part; the isometries of the atomless part act
 trivially.
 In particular, the isometry group is extremely amenable when $\mu$ has no
-atoms.
+atoms \cite[Theorem~4.10]{LupiniPointwise2026}.
 \end{theorem}
 
-The proof is in Section~\ref{sec:proofs-maps-transformations}.
+\emph{Proof summary.} The Banach--Lamperti description of the isometries, in the
+topological form used by Giordano and Pestov \cite{GiordanoPestov2007}, splits the
+isometry group as the product of the isometry group of the atomless part, which
+they proved extremely amenable, and the group of monomial isometries of the
+atomic part. The formula for semidirect products with a compact normal factor
+\cite{KechrisSokic2012} and Theorem~\ref{thm:lupini-aut-measure} then give the
+universal minimal flow of the monomial isometries. The proof is in
+Section~\ref{sec:pw-wreath}.
 
 \begin{remark}\label{rem:lupini-lp}
 \uses{thm:lupini-lp}
@@ -153,10 +193,20 @@ Then
 M\bigl(F^\Omega\rtimes\mathrm{Sym}(\Omega)\bigr)\cong X^\Omega\times\mathrm{LO}(\Omega),
 \]
 with the skew action
-$((f_a)_a,\sigma)\cdot((x_a)_a,<)=((f_a x_{\sigma^{-1}(a)})_a,\sigma\cdot{<})$.
+$((f_a)_a,\sigma)\cdot((x_a)_a,<)=((f_a x_{\sigma^{-1}(a)})_a,\sigma\cdot{<})$
+\cite[Theorem~4.5]{LupiniPointwise2026}.
 \end{theorem}
 
-The proof is in Section~\ref{sec:proofs-maps-transformations}.
+\emph{Proof summary.} By the theorem of Ben Yaacov, Melleray and Tsankov
+\cite{BYMT2017}, $F$ has a closed extremely amenable co-precompact subgroup $F^*$,
+the stabiliser of a point of $X$, such that $X$ is the completion of $F/F^*$. For
+a linear order $<_0$ of $\Omega$ of type $\mathbb{Q}$ (any order when $\Omega$ is
+finite), the subgroup $(F^*)^\Omega\rtimes\mathrm{Aut}(\Omega,<_0)$ is extremely
+amenable, as an extension of extremely amenable groups, and is the stabiliser of a
+point of $X^\Omega\times\mathrm{LO}(\Omega)$. A description of the quotient
+uniformity by finitely many coordinates identifies the completion of the quotient
+with $X^\Omega\times\mathrm{LO}(\Omega)$, on which the skew action is minimal, so
+it is the universal minimal flow. The proof is in Section~\ref{sec:pw-wreath}.
 
 \begin{remark}\label{rem:lupini-wreath}
 \uses{thm:lupini-wreath}
@@ -191,7 +241,8 @@ finite-dimensional irreducible representations $\pi\colon A\to B(H_\pi)$, and
 $u\in U(A)$ acts through the coordinates $\pi(u)$. In particular, $U(A)$ is
 extremely amenable in this topology when $A$ has no finite-dimensional
 irreducible representations, and $M(U(C(X)))\cong\mathbb{T}^X$ for every
-compact metrizable space $X$.
+compact metrizable space $X$
+\cite[Theorem~5.18 and Corollary~5.19]{LupiniPointwise2026}.
 \end{theorem}
 
 \begin{proof}
@@ -200,7 +251,15 @@ The formula and the extreme amenability are Theorem~\ref{thm:pw-nuclear-weak-umf
 the formula for $U(C(X))$ is part~(1) of Corollary~\ref{cor:pw-nuclear-weak-examples}.
 \end{proof}
 
-The proof is in Section~\ref{sec:proofs-maps-transformations}.
+\emph{Proof summary.} The two-sided completion of $U(A)$ in the weak topology is
+the unitary group of the enveloping von Neumann algebra $A^{**}$ with its strong
+topology \cite{GiordanoPestov2007}, and universal minimal flows do not change on
+passing to the two-sided completion \cite{BassoZucker2021}. Nuclearity makes
+$A^{**}$ injective, and its finite-dimensional factor summands correspond to the
+finite-dimensional irreducible representations of $A$; the computation for
+injective von Neumann algebras (Theorem~\ref{thm:pw-injective-vn-umf}) then gives
+the product of their unitary groups. The proof is in
+Section~\ref{sec:pw-operator}.
 
 \begin{remark}\label{rem:lupini-nuclear}
 \uses{thm:lupini-nuclear}
@@ -214,13 +273,18 @@ and Pestov \cite{GiordanoPestov2002,GiordanoPestov2007}; the computation is in
 This subsection and the four that follow reproduce, from the preprint of Lupini
 \cite{LupiniPointwise2026} in its version of 17 October 2026, the proofs of the results
 stated above. The text is that of the preprint, with British spelling: its sections
-appear as subsections, its macros are expanded and its labels renamed, and of its
-introduction only the statements of the main results are kept. Citations of the companion
-preprints point to the entries where the cited statement is reproduced. The preprint has
-not been refereed. Each result stated above is proved under its statement, from those of
-the preprint. Two results of the preprint are the results stated above as
-Theorems~\ref{thm:lupini-lp} and~\ref{thm:lupini-wreath}; they are not stated again, and
-the proofs that the preprint gives of them are their proofs.
+appear as subsections, its macros are expanded and its labels renamed. Left out are its
+introduction, whose results are stated above, and Sections~2.1 (path, loop and gauge
+groups), 2.3 (finite graph and multi-interval systems), 4.2 (vector-valued and
+noncommutative $L^p$-spaces) and~5.1 to~5.4 (automorphism groups of type~I, finite
+injective and hyperfinite type~III von Neumann algebras, and countable
+operator-algebraic wreath products) of the preprint. Citations of the companion
+preprints point to the entries where the cited statement is reproduced. The preprint
+has not been refereed. Theorems~4.5 and~4.10 of the preprint are
+Theorems~\ref{thm:lupini-wreath} and~\ref{thm:lupini-lp} above; they are not stated
+again, and the proofs that the preprint gives of them are their proofs. Each other
+result stated above is proved under its statement, from those of the preprint.
+Figure~\ref{fig:atoms} was added for the encyclopaedia.
 
 \subsection{General principles and pointwise completions}
 \label{sec:pw-umf}
