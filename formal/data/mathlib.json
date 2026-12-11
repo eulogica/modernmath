@@ -3,6 +3,32 @@
  "commit": "02a839bc624a28155c9f37ede1e7945c955633f4",
  "note": "Excerpts of Mathlib (https://github.com/leanprover-community/mathlib4), Apache License 2.0; each with its file's copyright notice.",
  "declarations": {
+  "AccPt": {
+   "file": "Mathlib/Topology/Defs/Filter.lean",
+   "module": "Mathlib.Topology.Defs.Filter",
+   "line": 289,
+   "end": 290,
+   "start": 287,
+   "kind": "def",
+   "doc": "A point `x` is an accumulation point of a filter `F` if `𝓝[≠] x ⊓ F ≠ ⊥`.\nSee also `ClusterPt`.",
+   "statement": "def AccPt (x : X) (F : Filter X) : Prop",
+   "code": "/-- A point `x` is an accumulation point of a filter `F` if `𝓝[≠] x ⊓ F ≠ ⊥`.\nSee also `ClusterPt`. -/\ndef AccPt (x : X) (F : Filter X) : Prop :=\n  NeBot (𝓝[≠] x ⊓ F)",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Jeremy Avigad"
+  },
+  "AccPt.nhds_inter": {
+   "file": "Mathlib/Topology/Perfect.lean",
+   "module": "Mathlib.Topology.Perfect",
+   "line": 65,
+   "end": 71,
+   "start": 63,
+   "kind": "theorem",
+   "doc": "If `x` is an accumulation point of a set `C` and `U` is a neighborhood of `x`,\nthen `x` is an accumulation point of `U ∩ C`.",
+   "statement": "theorem AccPt.nhds_inter {x : α} {U : Set α} (h_acc : AccPt x (𝓟 C)) (hU : U ∈ 𝓝 x) :\n    AccPt x (𝓟 (U ∩ C))",
+   "code": "/-- If `x` is an accumulation point of a set `C` and `U` is a neighborhood of `x`,\nthen `x` is an accumulation point of `U ∩ C`. -/\ntheorem AccPt.nhds_inter {x : α} {U : Set α} (h_acc : AccPt x (𝓟 C)) (hU : U ∈ 𝓝 x) :\n    AccPt x (𝓟 (U ∩ C)) := by\n  have : 𝓝[≠] x ≤ 𝓟 U := by\n    rw [le_principal_iff]\n    exact mem_nhdsWithin_of_mem_nhds hU\n  rw [AccPt, ← inf_principal, ← inf_assoc, inf_of_le_left this]\n  exact h_acc",
+   "copyright": "2022 Felix Weilacher",
+   "authors": "Felix Weilacher"
+  },
   "BaireMeasurableSet": {
    "file": "Mathlib/Topology/Baire/BaireMeasurable.lean",
    "module": "Mathlib.Topology.Baire.BaireMeasurable",
@@ -128,6 +154,149 @@
    "wikidata": [
     "Q1052678"
    ]
+  },
+  "CantorScheme.Antitone": {
+   "file": "Mathlib/Topology/MetricSpace/CantorScheme.lean",
+   "module": "Mathlib.Topology.MetricSpace.CantorScheme",
+   "line": 62,
+   "end": 63,
+   "start": 61,
+   "kind": "def",
+   "doc": "A scheme is antitone if each set contains its children.",
+   "statement": "protected def Antitone : Prop",
+   "code": "/-- A scheme is antitone if each set contains its children. -/\nprotected def Antitone : Prop :=\n  ∀ l : List β, ∀ a : β, A (a :: l) ⊆ A l",
+   "copyright": "2023 Felix Weilacher",
+   "authors": "Felix Weilacher"
+  },
+  "CantorScheme.Antitone.closureAntitone": {
+   "file": "Mathlib/Topology/MetricSpace/CantorScheme.lean",
+   "module": "Mathlib.Topology.MetricSpace.CantorScheme",
+   "line": 86,
+   "end": 88,
+   "start": 86,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "protected theorem Antitone.closureAntitone [TopologicalSpace α] (hanti : CantorScheme.Antitone A)\n    (hclosed : ∀ l, IsClosed (A l)) : ClosureAntitone A",
+   "code": "protected theorem Antitone.closureAntitone [TopologicalSpace α] (hanti : CantorScheme.Antitone A)\n    (hclosed : ∀ l, IsClosed (A l)) : ClosureAntitone A := fun _ _ =>\n  (hclosed _).closure_eq.subset.trans (hanti _ _)",
+   "copyright": "2023 Felix Weilacher",
+   "authors": "Felix Weilacher"
+  },
+  "CantorScheme.ClosureAntitone": {
+   "file": "Mathlib/Topology/MetricSpace/CantorScheme.lean",
+   "module": "Mathlib.Topology.MetricSpace.CantorScheme",
+   "line": 67,
+   "end": 68,
+   "start": 65,
+   "kind": "def",
+   "doc": "A useful strengthening of being antitone is to require that each set contains\nthe closure of each of its children.",
+   "statement": "def ClosureAntitone [TopologicalSpace α] : Prop",
+   "code": "/-- A useful strengthening of being antitone is to require that each set contains\nthe closure of each of its children. -/\ndef ClosureAntitone [TopologicalSpace α] : Prop :=\n  ∀ l : List β, ∀ a : β, closure (A (a :: l)) ⊆ A l",
+   "copyright": "2023 Felix Weilacher",
+   "authors": "Felix Weilacher"
+  },
+  "CantorScheme.ClosureAntitone.antitone": {
+   "file": "Mathlib/Topology/MetricSpace/CantorScheme.lean",
+   "module": "Mathlib.Topology.MetricSpace.CantorScheme",
+   "line": 83,
+   "end": 84,
+   "start": 83,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "protected theorem ClosureAntitone.antitone [TopologicalSpace α] (hA : ClosureAntitone A) :\n    CantorScheme.Antitone A",
+   "code": "protected theorem ClosureAntitone.antitone [TopologicalSpace α] (hA : ClosureAntitone A) :\n    CantorScheme.Antitone A := fun l a => subset_closure.trans (hA l a)",
+   "copyright": "2023 Felix Weilacher",
+   "authors": "Felix Weilacher"
+  },
+  "CantorScheme.ClosureAntitone.map_of_vanishingDiam": {
+   "file": "Mathlib/Topology/MetricSpace/CantorScheme.lean",
+   "module": "Mathlib.Topology.MetricSpace.CantorScheme",
+   "line": 157,
+   "end": 183,
+   "start": 154,
+   "kind": "theorem",
+   "doc": "A scheme on a complete space with vanishing diameter\nsuch that each set contains the closure of its children\ninduces a total map.",
+   "statement": "theorem ClosureAntitone.map_of_vanishingDiam [CompleteSpace α] (hdiam : VanishingDiam A)\n    (hanti : ClosureAntitone A) (hnonempty : ∀ l, (A l).Nonempty) : (inducedMap A).1 = univ",
+   "code": "/-- A scheme on a complete space with vanishing diameter\nsuch that each set contains the closure of its children\ninduces a total map. -/\ntheorem ClosureAntitone.map_of_vanishingDiam [CompleteSpace α] (hdiam : VanishingDiam A)\n    (hanti : ClosureAntitone A) (hnonempty : ∀ l, (A l).Nonempty) : (inducedMap A).1 = univ := by\n  rw [eq_univ_iff_forall]\n  intro x\n  choose u hu using fun n => hnonempty (res x n)\n  have umem : ∀ n m : ℕ, n ≤ m → u m ∈ A (res x n) := by\n    have : Antitone fun n : ℕ => A (res x n) := by\n      refine antitone_nat_of_succ_le ?_\n      intro n\n      apply hanti.antitone\n    intro n m hnm\n    exact this hnm (hu _)\n  have : CauchySeq u := by\n    rw [Metric.cauchySeq_iff]\n    intro ε ε_pos\n    obtain ⟨n, hn⟩ := hdiam.dist_lt _ ε_pos x\n    use n\n    intro m₀ hm₀ m₁ hm₁\n    apply hn <;> apply umem <;> assumption\n  obtain ⟨y, hy⟩ := cauchySeq_tendsto_of_complete this\n  use y\n  rw [mem_iInter]\n  intro n\n  apply hanti _ (x n)\n  apply mem_closure_of_tendsto hy\n  rw [eventually_atTop]\n  exact ⟨n.succ, umem _⟩",
+   "copyright": "2023 Felix Weilacher",
+   "authors": "Felix Weilacher"
+  },
+  "CantorScheme.Disjoint": {
+   "file": "Mathlib/Topology/MetricSpace/CantorScheme.lean",
+   "module": "Mathlib.Topology.MetricSpace.CantorScheme",
+   "line": 71,
+   "end": 72,
+   "start": 70,
+   "kind": "def",
+   "doc": "A scheme is disjoint if the children of each set of pairwise disjoint.",
+   "statement": "protected def Disjoint : Prop",
+   "code": "/-- A scheme is disjoint if the children of each set of pairwise disjoint. -/\nprotected def Disjoint : Prop :=\n  ∀ l : List β, Pairwise fun a b => Disjoint (A (a :: l)) (A (b :: l))",
+   "copyright": "2023 Felix Weilacher",
+   "authors": "Felix Weilacher"
+  },
+  "CantorScheme.Disjoint.map_injective": {
+   "file": "Mathlib/Topology/MetricSpace/CantorScheme.lean",
+   "module": "Mathlib.Topology.MetricSpace.CantorScheme",
+   "line": 91,
+   "end": 109,
+   "start": 90,
+   "kind": "theorem",
+   "doc": "A scheme where the children of each set are pairwise disjoint induces an injective map.",
+   "statement": "theorem Disjoint.map_injective (hA : CantorScheme.Disjoint A) : Injective (inducedMap A).2",
+   "code": "/-- A scheme where the children of each set are pairwise disjoint induces an injective map. -/\ntheorem Disjoint.map_injective (hA : CantorScheme.Disjoint A) : Injective (inducedMap A).2 := by\n  rintro x y hxy\n  ext1\n  apply res_injective\n  ext n : 1\n  induction n with\n  | zero => simp\n  | succ n ih =>\n    simp only [res_succ, cons.injEq]\n    refine ⟨?_, ih⟩\n    contrapose hA\n    simp only [CantorScheme.Disjoint, _root_.Pairwise, Ne, not_forall, exists_prop]\n    refine ⟨res x n, _, _, hA, ?_⟩\n    rw [not_disjoint_iff]\n    refine ⟨(inducedMap A).2 x, ?_, ?_⟩\n    · rw [← res_succ]\n      apply map_mem\n    rw [hxy, ih, ← res_succ]\n    apply map_mem",
+   "copyright": "2023 Felix Weilacher",
+   "authors": "Felix Weilacher"
+  },
+  "CantorScheme.VanishingDiam": {
+   "file": "Mathlib/Topology/MetricSpace/CantorScheme.lean",
+   "module": "Mathlib.Topology.MetricSpace.CantorScheme",
+   "line": 118,
+   "end": 119,
+   "start": 117,
+   "kind": "def",
+   "doc": "A scheme on a metric space has vanishing diameter if diameter approaches 0 along each branch.",
+   "statement": "def VanishingDiam : Prop",
+   "code": "/-- A scheme on a metric space has vanishing diameter if diameter approaches 0 along each branch. -/\ndef VanishingDiam : Prop :=\n  ∀ x : ℕ → β, Tendsto (fun n : ℕ => Metric.ediam (A (res x n))) atTop (𝓝 0)",
+   "copyright": "2023 Felix Weilacher",
+   "authors": "Felix Weilacher"
+  },
+  "CantorScheme.VanishingDiam.map_continuous": {
+   "file": "Mathlib/Topology/MetricSpace/CantorScheme.lean",
+   "module": "Mathlib.Topology.MetricSpace.CantorScheme",
+   "line": 138,
+   "end": 152,
+   "start": 137,
+   "kind": "theorem",
+   "doc": "A scheme with vanishing diameter along each branch induces a continuous map.",
+   "statement": "theorem VanishingDiam.map_continuous [TopologicalSpace β] [DiscreteTopology β]\n    (hA : VanishingDiam A) : Continuous (inducedMap A).2",
+   "code": "/-- A scheme with vanishing diameter along each branch induces a continuous map. -/\ntheorem VanishingDiam.map_continuous [TopologicalSpace β] [DiscreteTopology β]\n    (hA : VanishingDiam A) : Continuous (inducedMap A).2 := by\n  rw [Metric.continuous_iff']\n  rintro x ε ε_pos\n  obtain ⟨n, hn⟩ := hA.dist_lt _ ε_pos x\n  rw [_root_.eventually_nhds_iff]\n  refine ⟨(↑)⁻¹' cylinder x.val n, ?_, ?_, by simp⟩\n  · rintro y hyx\n    rw [mem_preimage, Subtype.coe_mk, cylinder_eq_res, mem_ofPred] at hyx\n    apply hn\n    · rw [← hyx]\n      apply map_mem\n    apply map_mem\n  apply continuous_subtypeVal.isOpen_preimage\n  apply isOpen_cylinder",
+   "copyright": "2023 Felix Weilacher",
+   "authors": "Felix Weilacher"
+  },
+  "CantorScheme.inducedMap": {
+   "file": "Mathlib/Topology/MetricSpace/CantorScheme.lean",
+   "module": "Mathlib.Topology.MetricSpace.CantorScheme",
+   "line": 56,
+   "end": 57,
+   "start": 52,
+   "kind": "def",
+   "doc": "From a `β`-scheme on `α` `A`, we define a partial function from `(ℕ → β)` to `α`\nwhich sends each infinite sequence `x` to an element of the intersection along the\nbranch corresponding to `x`, if it exists.\nWe call this the map induced by the scheme.",
+   "statement": "noncomputable def inducedMap : Σ s : Set (ℕ → β), s → α",
+   "code": "/-- From a `β`-scheme on `α` `A`, we define a partial function from `(ℕ → β)` to `α`\nwhich sends each infinite sequence `x` to an element of the intersection along the\nbranch corresponding to `x`, if it exists.\nWe call this the map induced by the scheme. -/\nnoncomputable def inducedMap : Σ s : Set (ℕ → β), s → α :=\n  ⟨{x | Set.Nonempty (⋂ n : ℕ, A (res x n))}, fun x => x.property.some⟩",
+   "copyright": "2023 Felix Weilacher",
+   "authors": "Felix Weilacher"
+  },
+  "CantorScheme.map_mem": {
+   "file": "Mathlib/Topology/MetricSpace/CantorScheme.lean",
+   "module": "Mathlib.Topology.MetricSpace.CantorScheme",
+   "line": 78,
+   "end": 81,
+   "start": 76,
+   "kind": "theorem",
+   "doc": "If `x` is in the domain of the induced map of a scheme `A`,\nits image under this map is in each set along the corresponding branch.",
+   "statement": "theorem map_mem (x : (inducedMap A).1) (n : ℕ) : (inducedMap A).2 x ∈ A (res x n)",
+   "code": "/-- If `x` is in the domain of the induced map of a scheme `A`,\nits image under this map is in each set along the corresponding branch. -/\ntheorem map_mem (x : (inducedMap A).1) (n : ℕ) : (inducedMap A).2 x ∈ A (res x n) := by\n  have := x.property.some_mem\n  rw [mem_iInter] at this\n  exact this n",
+   "copyright": "2023 Felix Weilacher",
+   "authors": "Felix Weilacher"
   },
   "CategoryTheory.Abelian": {
    "file": "Mathlib/CategoryTheory/Abelian/Basic.lean",
@@ -430,6 +599,19 @@
    "code": "/-- The intersection of two dense Gδ sets is dense. -/\ntheorem Dense.inter_of_Gδ {s t : Set X} (hs : IsGδ s) (ht : IsGδ t) (hsc : Dense s)\n    (htc : Dense t) : Dense (s ∩ t) := by\n  rw [inter_eq_iInter]\n  apply dense_iInter_of_Gδ <;> simp [Bool.forall_bool, *]",
    "copyright": "2019 Sébastien Gouëzel",
    "authors": "Sébastien Gouëzel"
+  },
+  "IsClosed.exists_nat_bool_injection_of_not_countable": {
+   "file": "Mathlib/Topology/MetricSpace/Perfect.lean",
+   "module": "Mathlib.Topology.MetricSpace.Perfect",
+   "line": 136,
+   "end": 142,
+   "start": 134,
+   "kind": "theorem",
+   "doc": "Any closed uncountable subset of a Polish space admits a continuous injection\nfrom the Cantor space `ℕ → Bool`.",
+   "statement": "theorem IsClosed.exists_nat_bool_injection_of_not_countable {α : Type*} [TopologicalSpace α]\n    [PolishSpace α] {C : Set α} (hC : IsClosed C) (hunc : ¬C.Countable) :\n    ∃ f : (ℕ → Bool) → α, range f ⊆ C ∧ Continuous f ∧ Function.Injective f",
+   "code": "/-- Any closed uncountable subset of a Polish space admits a continuous injection\nfrom the Cantor space `ℕ → Bool`. -/\ntheorem IsClosed.exists_nat_bool_injection_of_not_countable {α : Type*} [TopologicalSpace α]\n    [PolishSpace α] {C : Set α} (hC : IsClosed C) (hunc : ¬C.Countable) :\n    ∃ f : (ℕ → Bool) → α, range f ⊆ C ∧ Continuous f ∧ Function.Injective f := by\n  let := TopologicalSpace.upgradeIsCompletelyMetrizable α\n  obtain ⟨D, hD, Dnonempty, hDC⟩ := exists_perfect_nonempty_of_isClosed_of_not_countable hC hunc\n  obtain ⟨f, hfD, hf⟩ := hD.exists_nat_bool_injection Dnonempty\n  exact ⟨f, hfD.trans hDC, hf⟩",
+   "copyright": "2022 Felix Weilacher",
+   "authors": "Felix Weilacher"
   },
   "IsClosed.isGδ": {
    "file": "Mathlib/Topology/Separation/GDelta.lean",
@@ -947,6 +1129,32 @@
    "copyright": "2019 Sébastien Gouëzel",
    "authors": "Sébastien Gouëzel, Yury Kudryashov"
   },
+  "IsOpen.perfect_closure": {
+   "file": "Mathlib/Topology/Perfect.lean",
+   "module": "Mathlib.Topology.Perfect",
+   "line": 142,
+   "end": 144,
+   "start": 142,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem IsOpen.perfect_closure [PerfectSpace α] {U : Set α} (hU : IsOpen U) :\n    Perfect (closure U)",
+   "code": "theorem IsOpen.perfect_closure [PerfectSpace α] {U : Set α} (hU : IsOpen U) :\n    Perfect (closure U) :=\n  hU.preperfect.perfect_closure",
+   "copyright": "2022 Felix Weilacher",
+   "authors": "Felix Weilacher"
+  },
+  "IsOpen.preperfect": {
+   "file": "Mathlib/Topology/Perfect.lean",
+   "module": "Mathlib.Topology.Perfect",
+   "line": 135,
+   "end": 137,
+   "start": 135,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem IsOpen.preperfect [PerfectSpace α] {U : Set α} (hU : IsOpen U) :\n    Preperfect U",
+   "code": "theorem IsOpen.preperfect [PerfectSpace α] {U : Set α} (hU : IsOpen U) :\n    Preperfect U := by\n  simpa using PerfectSpace.univ_preperfect.open_inter hU",
+   "copyright": "2022 Felix Weilacher",
+   "authors": "Felix Weilacher"
+  },
   "IsOpenQuotientMap.baireSpace": {
    "file": "Mathlib/Topology/Baire/Lemmas.lean",
    "module": "Mathlib.Topology.Baire.Lemmas",
@@ -959,6 +1167,19 @@
    "code": "/-- If `f` is an open quotient map and `X` is Baire, then `Y` is Baire. -/\ntheorem IsOpenQuotientMap.baireSpace {Y : Type*} [TopologicalSpace Y] {f : X → Y}\n    (hf : IsOpenQuotientMap f) : BaireSpace Y := by\n  constructor\n  intro u hou hdu\n  have := dense_iInter_of_isOpen_nat (fun n => hf.continuous.isOpen_preimage (u n) (hou n))\n    (fun n => (IsOpenQuotientMap.dense_preimage_iff hf).mpr (hdu n))\n  simp_all [← preimage_iInter, IsOpenQuotientMap.dense_preimage_iff]",
    "copyright": "2019 Sébastien Gouëzel",
    "authors": "Sébastien Gouëzel"
+  },
+  "IsPreconnected.preperfect_of_nontrivial": {
+   "file": "Mathlib/Topology/Perfect.lean",
+   "module": "Mathlib.Topology.Perfect",
+   "line": 192,
+   "end": 210,
+   "start": 192,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "lemma IsPreconnected.preperfect_of_nontrivial [T1Space α] {U : Set α} (hu : U.Nontrivial)\n    (h : IsPreconnected U) : Preperfect U",
+   "code": "lemma IsPreconnected.preperfect_of_nontrivial [T1Space α] {U : Set α} (hu : U.Nontrivial)\n    (h : IsPreconnected U) : Preperfect U := by\n  intro x hx\n  rw [isPreconnected_closed_iff] at h\n  specialize h {x} (closure (U \\ {x})) isClosed_singleton isClosed_closure ?_ ?_ ?_\n  · trans {x} ∪ (U \\ {x})\n    · simp\n    apply Set.union_subset_union_right\n    exact subset_closure\n  · exact Set.inter_singleton_nonempty.mpr hx\n  · obtain ⟨y, hy⟩ := Set.Nontrivial.exists_ne hu x\n    use y\n    simp only [Set.mem_inter_iff, hy, true_and]\n    apply subset_closure\n    simp [hy]\n  · apply Set.Nonempty.right at h\n    rw [Set.singleton_inter_nonempty, mem_closure_iff_clusterPt,\n      ← accPt_principal_iff_clusterPt] at h\n    exact h",
+   "copyright": "2022 Felix Weilacher",
+   "authors": "Felix Weilacher"
   },
   "IsSemisimpleRing": {
    "file": "Mathlib/RingTheory/SimpleModule/Basic.lean",
@@ -1064,6 +1285,97 @@
    "copyright": "2023 Sébastien Gouëzel",
    "authors": "Sébastien Gouëzel"
   },
+  "Perfect": {
+   "file": "Mathlib/Topology/Perfect.lean",
+   "module": "Mathlib.Topology.Perfect",
+   "line": 84,
+   "end": 86,
+   "start": 80,
+   "kind": "structure",
+   "doc": "A set `C` is called perfect if it is closed and all of its\npoints are accumulation points of itself.\nNote that we do not require `C` to be nonempty.",
+   "statement": "structure Perfect (C : Set α) : Prop",
+   "code": "/-- A set `C` is called perfect if it is closed and all of its\npoints are accumulation points of itself.\nNote that we do not require `C` to be nonempty. -/\n@[mk_iff perfect_def]\nstructure Perfect (C : Set α) : Prop where\n  isClosed : IsClosed C\n  preperfect : Preperfect C",
+   "copyright": "2022 Felix Weilacher",
+   "authors": "Felix Weilacher"
+  },
+  "Perfect.closure_nhds_inter": {
+   "file": "Mathlib/Topology/Perfect.lean",
+   "module": "Mathlib.Topology.Perfect",
+   "line": 161,
+   "end": 167,
+   "start": 161,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem Perfect.closure_nhds_inter {U : Set α} (hC : Perfect C) (x : α) (xC : x ∈ C) (xU : x ∈ U)\n    (Uop : IsOpen U) : Perfect (closure (U ∩ C)) ∧ (closure (U ∩ C)).Nonempty",
+   "code": "theorem Perfect.closure_nhds_inter {U : Set α} (hC : Perfect C) (x : α) (xC : x ∈ C) (xU : x ∈ U)\n    (Uop : IsOpen U) : Perfect (closure (U ∩ C)) ∧ (closure (U ∩ C)).Nonempty := by\n  constructor\n  · apply Preperfect.perfect_closure\n    exact hC.preperfect.open_inter Uop\n  apply Nonempty.closure\n  exact ⟨x, ⟨xU, xC⟩⟩",
+   "copyright": "2022 Felix Weilacher",
+   "authors": "Felix Weilacher"
+  },
+  "Perfect.exists_nat_bool_injection": {
+   "file": "Mathlib/Topology/MetricSpace/Perfect.lean",
+   "module": "Mathlib.Topology.MetricSpace.Perfect",
+   "line": 78,
+   "end": 130,
+   "start": 76,
+   "kind": "theorem",
+   "doc": "Any nonempty perfect set in a complete metric space admits a continuous injection\nfrom the Cantor space, `ℕ → Bool`.",
+   "statement": "theorem Perfect.exists_nat_bool_injection\n    (hC : Perfect C) (hnonempty : C.Nonempty) [CompleteSpace α] :\n    ∃ f : (ℕ → Bool) → α, range f ⊆ C ∧ Continuous f ∧ Injective f",
+   "code": "/-- Any nonempty perfect set in a complete metric space admits a continuous injection\nfrom the Cantor space, `ℕ → Bool`. -/\ntheorem Perfect.exists_nat_bool_injection\n    (hC : Perfect C) (hnonempty : C.Nonempty) [CompleteSpace α] :\n    ∃ f : (ℕ → Bool) → α, range f ⊆ C ∧ Continuous f ∧ Injective f := by\n  obtain ⟨u, -, upos', hu⟩ := exists_seq_strictAnti_tendsto' (zero_lt_one' ℝ≥0∞)\n  have upos := fun n => (upos' n).1\n  let P := Subtype fun E : Set α => Perfect E ∧ E.Nonempty\n  choose C0 C1 h0 h1 hdisj using\n    fun {C : Set α} (hC : Perfect C) (hnonempty : C.Nonempty) {ε : ℝ≥0∞} (hε : 0 < ε) =>\n    hC.small_diam_splitting hnonempty hε\n  let DP : List Bool → P := fun l => by\n    induction l with\n    | nil => exact ⟨C, ⟨hC, hnonempty⟩⟩\n    | cons a l ih =>\n      cases a\n      · use C0 ih.property.1 ih.property.2 (upos (l.length + 1))\n        exact ⟨(h0 _ _ _).1, (h0 _ _ _).2.1⟩\n      use C1 ih.property.1 ih.property.2 (upos (l.length + 1))\n      exact ⟨(h1 _ _ _).1, (h1 _ _ _).2.1⟩\n  let D : List Bool → Set α := fun l => (DP l).val\n  have hanti : ClosureAntitone D := by\n    refine Antitone.closureAntitone ?_ fun l => (DP l).property.1.isClosed\n    intro l a\n    cases a\n    · exact (h0 _ _ _).2.2.1\n    exact (h1 _ _ _).2.2.1\n  have hdiam : VanishingDiam D := by\n    intro x\n    apply tendsto_of_tendsto_of_tendsto_of_le_of_le' tendsto_const_nhds hu\n    · simp\n    rw [eventually_atTop]\n    refine ⟨1, fun m (hm : 1 ≤ m) => ?_⟩\n    rw [Nat.one_le_iff_ne_zero] at hm\n    rcases Nat.exists_eq_succ_of_ne_zero hm with ⟨n, rfl⟩\n    dsimp\n    cases x n\n    · convert (h0 _ _ _).2.2.2\n      rw [PiNat.res_length]\n    convert (h1 _ _ _).2.2.2\n    rw [PiNat.res_length]\n  have hdisj' : CantorScheme.Disjoint D := by\n    rintro l (a | a) (b | b) hab <;> try contradiction\n    · exact hdisj _ _ _\n    exact (hdisj _ _ _).symm\n  have hdom : ∀ {x : ℕ → Bool}, x ∈ (inducedMap D).1 := fun {x} => by\n    rw [hanti.map_of_vanishingDiam hdiam fun l => (DP l).property.2]\n    apply mem_univ\n  refine ⟨fun x => (inducedMap D).2 ⟨x, hdom⟩, ?_, ?_, ?_⟩\n  · rintro y ⟨x, rfl⟩\n    exact map_mem ⟨_, hdom⟩ 0\n  · apply hdiam.map_continuous.comp\n    fun_prop\n  intro x y hxy\n  simpa only [← Subtype.val_inj] using hdisj'.map_injective hxy",
+   "copyright": "2022 Felix Weilacher",
+   "authors": "Felix Weilacher"
+  },
+  "Perfect.small_diam_splitting": {
+   "file": "Mathlib/Topology/MetricSpace/Perfect.lean",
+   "module": "Mathlib.Topology.MetricSpace.Perfect",
+   "line": 61,
+   "end": 72,
+   "start": 59,
+   "kind": "theorem",
+   "doc": "A refinement of `Perfect.splitting` for metric spaces, where we also control\nthe diameter of the new perfect sets.",
+   "statement": "theorem Perfect.small_diam_splitting (hC : Perfect C) (hnonempty : C.Nonempty) (ε_pos : 0 < ε) :\n    ∃ C₀ C₁ : Set α, (Perfect C₀ ∧ C₀.Nonempty ∧ C₀ ⊆ C ∧ Metric.ediam C₀ ≤ ε) ∧\n    (Perfect C₁ ∧ C₁.Nonempty ∧ C₁ ⊆ C ∧ Metric.ediam C₁ ≤ ε) ∧ Disjoint C₀ C₁",
+   "code": "/-- A refinement of `Perfect.splitting` for metric spaces, where we also control\nthe diameter of the new perfect sets. -/\ntheorem Perfect.small_diam_splitting (hC : Perfect C) (hnonempty : C.Nonempty) (ε_pos : 0 < ε) :\n    ∃ C₀ C₁ : Set α, (Perfect C₀ ∧ C₀.Nonempty ∧ C₀ ⊆ C ∧ Metric.ediam C₀ ≤ ε) ∧\n    (Perfect C₁ ∧ C₁.Nonempty ∧ C₁ ⊆ C ∧ Metric.ediam C₁ ≤ ε) ∧ Disjoint C₀ C₁ := by\n  rcases hC.splitting hnonempty with ⟨D₀, D₁, ⟨perf0, non0, sub0⟩, ⟨perf1, non1, sub1⟩, hdisj⟩\n  obtain ⟨x₀, hx₀⟩ := non0\n  obtain ⟨x₁, hx₁⟩ := non1\n  rcases perf0.small_diam_aux ε_pos hx₀ with ⟨perf0', non0', sub0', diam0⟩\n  rcases perf1.small_diam_aux ε_pos hx₁ with ⟨perf1', non1', sub1', diam1⟩\n  refine\n    ⟨closure (Metric.eball x₀ (ε / 2) ∩ D₀), closure (Metric.eball x₁ (ε / 2) ∩ D₁),\n      ⟨perf0', non0', sub0'.trans sub0, diam0⟩, ⟨perf1', non1', sub1'.trans sub1, diam1⟩, ?_⟩\n  apply Disjoint.mono _ _ hdisj <;> assumption",
+   "copyright": "2022 Felix Weilacher",
+   "authors": "Felix Weilacher"
+  },
+  "Perfect.splitting": {
+   "file": "Mathlib/Topology/Perfect.lean",
+   "module": "Mathlib.Topology.Perfect",
+   "line": 171,
+   "end": 190,
+   "start": 169,
+   "kind": "theorem",
+   "doc": "Given a perfect nonempty set in a T2.5 space, we can find two disjoint perfect subsets.\nThis is the main inductive step in the proof of the Cantor-Bendixson Theorem.",
+   "statement": "theorem Perfect.splitting [T25Space α] (hC : Perfect C) (hnonempty : C.Nonempty) :\n    ∃ C₀ C₁ : Set α,\n    (Perfect C₀ ∧ C₀.Nonempty ∧ C₀ ⊆ C) ∧ (Perfect C₁ ∧ C₁.Nonempty ∧ C₁ ⊆ C) ∧ Disjoint C₀ C₁",
+   "code": "/-- Given a perfect nonempty set in a T2.5 space, we can find two disjoint perfect subsets.\nThis is the main inductive step in the proof of the Cantor-Bendixson Theorem. -/\ntheorem Perfect.splitting [T25Space α] (hC : Perfect C) (hnonempty : C.Nonempty) :\n    ∃ C₀ C₁ : Set α,\n    (Perfect C₀ ∧ C₀.Nonempty ∧ C₀ ⊆ C) ∧ (Perfect C₁ ∧ C₁.Nonempty ∧ C₁ ⊆ C) ∧ Disjoint C₀ C₁ := by\n  obtain ⟨y, yC⟩ := hnonempty\n  obtain ⟨x, xC, hxy⟩ : ∃ x ∈ C, x ≠ y := by\n    have := hC.preperfect _ yC\n    rw [accPt_iff_nhds] at this\n    rcases this univ univ_mem with ⟨x, xC, hxy⟩\n    exact ⟨x, xC.2, hxy⟩\n  obtain ⟨U, xU, Uop, V, yV, Vop, hUV⟩ := exists_open_nhds_disjoint_closure hxy\n  use closure (U ∩ C), closure (V ∩ C)\n  constructor <;> rw [← and_assoc]\n  · refine ⟨hC.closure_nhds_inter x xC xU Uop, ?_⟩\n    rw [hC.isClosed.closure_subset_iff]\n    exact inter_subset_right\n  constructor\n  · refine ⟨hC.closure_nhds_inter y yC yV Vop, ?_⟩\n    rw [hC.isClosed.closure_subset_iff]\n    exact inter_subset_right\n  apply Disjoint.mono _ _ hUV <;> apply closure_mono <;> exact inter_subset_left",
+   "copyright": "2022 Felix Weilacher",
+   "authors": "Felix Weilacher"
+  },
+  "PerfectSpace": {
+   "file": "Mathlib/Topology/Perfect.lean",
+   "module": "Mathlib.Topology.Perfect",
+   "line": 103,
+   "end": 104,
+   "start": 98,
+   "kind": "class",
+   "doc": "A topological space `X` is said to be perfect if its universe is a perfect set.\nEquivalently, this means that `𝓝[≠] x ≠ ⊥` for every point `x : X`.",
+   "statement": "class PerfectSpace : Prop",
+   "code": "/--\nA topological space `X` is said to be perfect if its universe is a perfect set.\nEquivalently, this means that `𝓝[≠] x ≠ ⊥` for every point `x : X`.\n-/\n@[mk_iff perfectSpace_def]\nclass PerfectSpace : Prop where\n  univ_preperfect : Preperfect (Set.univ : Set α)",
+   "copyright": "2022 Felix Weilacher",
+   "authors": "Felix Weilacher"
+  },
+  "PerfectSpace.univ_perfect": {
+   "file": "Mathlib/Topology/Perfect.lean",
+   "module": "Mathlib.Topology.Perfect",
+   "line": 106,
+   "end": 107,
+   "start": 106,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem PerfectSpace.univ_perfect [PerfectSpace α] : Perfect (Set.univ : Set α)",
+   "code": "theorem PerfectSpace.univ_perfect [PerfectSpace α] : Perfect (Set.univ : Set α) :=\n  ⟨isClosed_univ, PerfectSpace.univ_preperfect⟩",
+   "copyright": "2022 Felix Weilacher",
+   "authors": "Felix Weilacher"
+  },
   "PerfectlyNormalSpace": {
    "file": "Mathlib/Topology/Separation/GDelta.lean",
    "module": "Mathlib.Topology.Separation.GDelta",
@@ -1076,6 +1388,45 @@
    "code": "/-- A topological space `X` is a *perfectly normal space* provided it is normal and\nclosed sets are Gδ. -/\nclass PerfectlyNormalSpace (X : Type u) [TopologicalSpace X] : Prop extends NormalSpace X where\n    closed_gdelta : ∀ ⦃h : Set X⦄, IsClosed h → IsGδ h",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "Preperfect": {
+   "file": "Mathlib/Topology/Perfect.lean",
+   "module": "Mathlib.Topology.Perfect",
+   "line": 77,
+   "end": 78,
+   "start": 73,
+   "kind": "def",
+   "doc": "A set `C` is preperfect if all of its points are accumulation points of itself.\nIf `α` is a T1 space, this is equivalent to the closure of `C` being perfect,\nsee `preperfect_iff_perfect_closure`. This property is also called dense-in-itself.",
+   "statement": "def Preperfect (C : Set α) : Prop",
+   "code": "/-- A set `C` is preperfect if all of its points are accumulation points of itself.\nIf `α` is a T1 space, this is equivalent to the closure of `C` being perfect,\nsee `preperfect_iff_perfect_closure`. This property is also called dense-in-itself. -/\n@[expose]\ndef Preperfect (C : Set α) : Prop :=\n  ∀ x ∈ C, AccPt x (𝓟 C)",
+   "copyright": "2022 Felix Weilacher",
+   "authors": "Felix Weilacher"
+  },
+  "Preperfect.open_inter": {
+   "file": "Mathlib/Topology/Perfect.lean",
+   "module": "Mathlib.Topology.Perfect",
+   "line": 114,
+   "end": 118,
+   "start": 113,
+   "kind": "theorem",
+   "doc": "The intersection of a preperfect set and an open set is preperfect.",
+   "statement": "theorem Preperfect.open_inter {U : Set α} (hC : Preperfect C) (hU : IsOpen U) :\n    Preperfect (U ∩ C)",
+   "code": "/-- The intersection of a preperfect set and an open set is preperfect. -/\ntheorem Preperfect.open_inter {U : Set α} (hC : Preperfect C) (hU : IsOpen U) :\n    Preperfect (U ∩ C) := by\n  rintro x ⟨xU, xC⟩\n  apply (hC _ xC).nhds_inter\n  exact hU.mem_nhds xU",
+   "copyright": "2022 Felix Weilacher",
+   "authors": "Felix Weilacher"
+  },
+  "Preperfect.perfect_closure": {
+   "file": "Mathlib/Topology/Perfect.lean",
+   "module": "Mathlib.Topology.Perfect",
+   "line": 122,
+   "end": 130,
+   "start": 120,
+   "kind": "theorem",
+   "doc": "The closure of a preperfect set is perfect.\nFor a converse, see `preperfect_iff_perfect_closure`.",
+   "statement": "theorem Preperfect.perfect_closure (hC : Preperfect C) : Perfect (closure C)",
+   "code": "/-- The closure of a preperfect set is perfect.\nFor a converse, see `preperfect_iff_perfect_closure`. -/\ntheorem Preperfect.perfect_closure (hC : Preperfect C) : Perfect (closure C) := by\n  constructor; · exact isClosed_closure\n  intro x hx\n  by_cases h : x ∈ C <;> apply AccPt.mono _ (principal_mono.mpr subset_closure)\n  · exact hC _ h\n  have : {x}ᶜ ∩ C = C := by simp [h]\n  rw [AccPt, nhdsWithin, inf_assoc, inf_principal, this]\n  rw [closure_eq_cluster_pts] at hx\n  exact hx",
+   "copyright": "2022 Felix Weilacher",
+   "authors": "Felix Weilacher"
   },
   "Set.Countable.isGδ_compl": {
    "file": "Mathlib/Topology/Separation/GDelta.lean",
@@ -1197,6 +1548,19 @@
    "copyright": "2021 Kalle Kytölä",
    "authors": "Kalle Kytölä, Yury Kudryashov, Michał Świętek"
   },
+  "accPt_iff_nhds": {
+   "file": "Mathlib/Topology/ClusterPt.lean",
+   "module": "Mathlib.Topology.ClusterPt",
+   "line": 209,
+   "end": 211,
+   "start": 207,
+   "kind": "theorem",
+   "doc": "`x` is an accumulation point of a set `C` iff every neighborhood\nof `x` contains a point of `C` other than `x`.",
+   "statement": "theorem accPt_iff_nhds {x : X} {C : Set X} : AccPt x (𝓟 C) ↔ ∀ U ∈ 𝓝 x, ∃ y ∈ U ∩ C, y ≠ x",
+   "code": "/-- `x` is an accumulation point of a set `C` iff every neighborhood\nof `x` contains a point of `C` other than `x`. -/\ntheorem accPt_iff_nhds {x : X} {C : Set X} : AccPt x (𝓟 C) ↔ ∀ U ∈ 𝓝 x, ∃ y ∈ U ∩ C, y ≠ x := by\n  simp [accPt_principal_iff_clusterPt, clusterPt_principal_iff, Set.Nonempty,\n    and_assoc]",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Jeremy Avigad"
+  },
   "baireSpace_iff_interior_iUnion_eq_empty": {
    "file": "Mathlib/Topology/Baire/Lemmas.lean",
    "module": "Mathlib.Topology.Baire.Lemmas",
@@ -1235,6 +1599,110 @@
    "code": "/-- This is the standard Banach-Steinhaus theorem, or Uniform Boundedness Principle.\nIf a family of continuous linear maps from a Banach space into a normed space is pointwise\nbounded, then the norms of these linear maps are uniformly bounded.\n\nSee also `WithSeminorms.banach_steinhaus` for the general statement in barrelled spaces. -/\ntheorem banach_steinhaus {ι : Type*} [CompleteSpace E] {g : ι → E →SL[σ₁₂] F}\n    (h : ∀ x, ∃ C, ∀ i, ‖g i x‖ ≤ C) : ∃ C', ∀ i, ‖g i‖ ≤ C' := by\n  rw [show (∃ C, ∀ i, ‖g i‖ ≤ C) ↔ _ from (NormedSpace.equicontinuous_tfae g).out 6 3]\n  refine (norm_withSeminorms 𝕜₂ F).banach_steinhaus (fun _ x ↦ ?_)\n  simpa [bddAbove_def, forall_mem_range] using h x",
    "copyright": "2021 Jireh Loreaux",
    "authors": "Jireh Loreaux"
+  },
+  "cantorSet": {
+   "file": "Mathlib/Topology/Instances/CantorSet.lean",
+   "module": "Mathlib.Topology.Instances.CantorSet",
+   "line": 57,
+   "end": 57,
+   "start": 51,
+   "kind": "def",
+   "doc": "The Cantor set is the subset of the unit interval obtained as the intersection of all\npre-Cantor sets. This means that the Cantor set is obtained by iteratively removing the\nopen middle third of each subinterval, starting from the unit interval `[0, 1]`.",
+   "statement": "noncomputable def cantorSet : Set ℝ",
+   "code": "/-- The Cantor set is the subset of the unit interval obtained as the intersection of all\npre-Cantor sets. This means that the Cantor set is obtained by iteratively removing the\nopen middle third of each subinterval, starting from the unit interval `[0, 1]`.\n-/\n-- Note: `Set` has no computational content, but Lean still attempts to compile it.\n-- See https://github.com/leanprover/lean4/issues/14084.\nnoncomputable def cantorSet : Set ℝ := ⋂ n, preCantorSet n",
+   "copyright": "2024 Jana Göken",
+   "authors": "Artur Szafarczyk, Suraj Krishna M S, Jean-Baptiste Stiegler, Isabelle Dubois,"
+  },
+  "cantorSetEquivNatToBool": {
+   "file": "Mathlib/Topology/Instances/CantorSet.lean",
+   "module": "Mathlib.Topology.Instances.CantorSet",
+   "line": 323,
+   "end": 342,
+   "start": 322,
+   "kind": "def",
+   "doc": "Canonical bijection between the Cantor set and infinite binary tree.",
+   "statement": "noncomputable def cantorSetEquivNatToBool : cantorSet ≃ (ℕ → Bool)",
+   "code": "/-- Canonical bijection between the Cantor set and infinite binary tree. -/\nnoncomputable def cantorSetEquivNatToBool : cantorSet ≃ (ℕ → Bool) where\n  toFun := fun ⟨x, h⟩ ↦ (cantorToBinary x).get\n  invFun (y : ℕ → Bool) :=\n    ⟨ofDigits (fun i ↦ cond (y i) 2 0), ofDigits_bool_to_fin_three_mem_cantorSet y⟩\n  left_inv := by\n    intro ⟨x, hx⟩\n    simp only [Fin.isValue, Subtype.mk.injEq]\n    exact ofDigits_cantorToTernary hx\n  right_inv := by\n    intro y\n    simp only [Fin.isValue]\n    set x := @ofDigits 3 (fun i ↦ cond (y i) 2 0)\n    have := ofDigits_cantorToTernary (ofDigits_bool_to_fin_three_mem_cantorSet y)\n    apply ofDigits_zero_two_sequence_unique at this\n    rotate_left\n    · exact fun n ↦ cantorToTernary_ne_one\n    · grind\n    ext n\n    apply congrFun (a := n) at this\n    grind [cantorToTernary, Stream'.get_map]",
+   "copyright": "2024 Jana Göken",
+   "authors": "Artur Szafarczyk, Suraj Krishna M S, Jean-Baptiste Stiegler, Isabelle Dubois,"
+  },
+  "cantorSetHomeomorphNatToBool": {
+   "file": "Mathlib/Topology/Instances/CantorSet.lean",
+   "module": "Mathlib.Topology.Instances.CantorSet",
+   "line": 345,
+   "end": 347,
+   "start": 344,
+   "kind": "def",
+   "doc": "Canonical homeomorphism between the Cantor set and `ℕ → Bool`.",
+   "statement": "noncomputable def cantorSetHomeomorphNatToBool : cantorSet ≃ₜ (ℕ → Bool)",
+   "code": "/-- Canonical homeomorphism between the Cantor set and `ℕ → Bool`. -/\nnoncomputable def cantorSetHomeomorphNatToBool : cantorSet ≃ₜ (ℕ → Bool) :=\n  Homeomorph.symm <| Continuous.homeoOfEquivCompactToT2 (f := cantorSetEquivNatToBool.symm)\n    (Continuous.subtype_mk (Continuous.comp continuous_ofDigits (by fun_prop)) _)",
+   "copyright": "2024 Jana Göken",
+   "authors": "Artur Szafarczyk, Suraj Krishna M S, Jean-Baptiste Stiegler, Isabelle Dubois,"
+  },
+  "cantorSet_eq_union_halves": {
+   "file": "Mathlib/Topology/Instances/CantorSet.lean",
+   "module": "Mathlib.Topology.Instances.CantorSet",
+   "line": 105,
+   "end": 117,
+   "start": 104,
+   "kind": "theorem",
+   "doc": "The ternary Cantor set satisfies the equation `C = C / 3 ∪ (2 / 3 + C / 3)`.",
+   "statement": "theorem cantorSet_eq_union_halves :\n    cantorSet = (· / 3) '' cantorSet ∪ (fun x ↦ (2 + x) / 3) '' cantorSet",
+   "code": "/-- The ternary Cantor set satisfies the equation `C = C / 3 ∪ (2 / 3 + C / 3)`. -/\ntheorem cantorSet_eq_union_halves :\n    cantorSet = (· / 3) '' cantorSet ∪ (fun x ↦ (2 + x) / 3) '' cantorSet := by\n  simp only [cantorSet]\n  rw [Set.image_iInter, Set.image_iInter]\n  rotate_left\n  · exact (mulRight_bijective₀ 3⁻¹ (by simp)).comp (AddGroup.addLeft_bijective 2)\n  · exact mulRight_bijective₀ 3⁻¹ (by simp)\n  simp_rw [← Function.comp_def,\n    ← Set.iInter_union_of_antitone\n      (Set.monotone_image.comp_antitone preCantorSet_antitone)\n      (Set.monotone_image.comp_antitone preCantorSet_antitone),\n    Function.comp_def, ← preCantorSet_succ]\n  exact (preCantorSet_antitone.iInter_nat_add _).symm",
+   "copyright": "2024 Jana Göken",
+   "authors": "Artur Szafarczyk, Suraj Krishna M S, Jean-Baptiste Stiegler, Isabelle Dubois,"
+  },
+  "cantorSet_eq_zero_two_ofDigits": {
+   "file": "Mathlib/Topology/Instances/CantorSet.lean",
+   "module": "Mathlib.Topology.Instances.CantorSet",
+   "line": 305,
+   "end": 312,
+   "start": 305,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem cantorSet_eq_zero_two_ofDigits :\n    cantorSet = {x | ∃ a : ℕ → Fin 3, (∀ i, a i ≠ 1) ∧ ofDigits a = x}",
+   "code": "theorem cantorSet_eq_zero_two_ofDigits :\n    cantorSet = {x | ∃ a : ℕ → Fin 3, (∀ i, a i ≠ 1) ∧ ofDigits a = x} := by\n  ext x\n  refine ⟨fun h ↦ ?_, fun ⟨a, ha⟩ ↦ ?_⟩\n  · use cantorToTernary x\n    exact ⟨fun _ ↦ cantorToTernary_ne_one, ofDigits_cantorToTernary h⟩\n  · rw [← ha.right]\n    exact ofDigits_zero_two_sequence_mem_cantorSet ha.left",
+   "copyright": "2024 Jana Göken",
+   "authors": "Artur Szafarczyk, Suraj Krishna M S, Jean-Baptiste Stiegler, Isabelle Dubois,"
+  },
+  "cantorSet_subset_unitInterval": {
+   "file": "Mathlib/Topology/Instances/CantorSet.lean",
+   "module": "Mathlib.Topology.Instances.CantorSet",
+   "line": 101,
+   "end": 102,
+   "start": 100,
+   "kind": "lemma",
+   "doc": "The ternary Cantor set is a subset of [0,1].",
+   "statement": "lemma cantorSet_subset_unitInterval : cantorSet ⊆ Set.Icc 0 1",
+   "code": "/-- The ternary Cantor set is a subset of [0,1]. -/\nlemma cantorSet_subset_unitInterval : cantorSet ⊆ Set.Icc 0 1 :=\n  Set.iInter_subset _ 0",
+   "copyright": "2024 Jana Göken",
+   "authors": "Artur Szafarczyk, Suraj Krishna M S, Jean-Baptiste Stiegler, Isabelle Dubois,"
+  },
+  "cantorSpaceHomeomorphNatToCantorSpace": {
+   "file": "Mathlib/Topology/Instances/CantorSet.lean",
+   "module": "Mathlib.Topology.Instances.CantorSet",
+   "line": 350,
+   "end": 351,
+   "start": 349,
+   "kind": "def",
+   "doc": "The Cantor space is homeomorphic to a countable product of copies of itself.",
+   "statement": "def cantorSpaceHomeomorphNatToCantorSpace : (ℕ → Bool) ≃ₜ (ℕ → ℕ → Bool)",
+   "code": "/-- The Cantor space is homeomorphic to a countable product of copies of itself. -/\ndef cantorSpaceHomeomorphNatToCantorSpace : (ℕ → Bool) ≃ₜ (ℕ → ℕ → Bool) :=\n  (Homeomorph.piCongrLeft Nat.pairEquiv.symm).trans Homeomorph.piCurry",
+   "copyright": "2024 Jana Göken",
+   "authors": "Artur Szafarczyk, Suraj Krishna M S, Jean-Baptiste Stiegler, Isabelle Dubois,"
+  },
+  "cantorToTernary_ne_one": {
+   "file": "Mathlib/Topology/Instances/CantorSet.lean",
+   "module": "Mathlib.Topology.Instances.CantorSet",
+   "line": 252,
+   "end": 253,
+   "start": 252,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem cantorToTernary_ne_one {x : ℝ} {n : ℕ} : (cantorToTernary x).get n ≠ 1",
+   "code": "theorem cantorToTernary_ne_one {x : ℝ} {n : ℕ} : (cantorToTernary x).get n ≠ 1 := by\n  grind [cantorToTernary, Stream'.get_map]",
+   "copyright": "2024 Jana Göken",
+   "authors": "Artur Szafarczyk, Suraj Krishna M S, Jean-Baptiste Stiegler, Isabelle Dubois,"
   },
   "closure_convexHull_extremePoints": {
    "file": "Mathlib/Analysis/Convex/KreinMilman.lean",
@@ -1457,6 +1925,19 @@
    "copyright": "2019 Sébastien Gouëzel",
    "authors": "Sébastien Gouëzel"
   },
+  "exists_countable_union_perfect_of_isClosed": {
+   "file": "Mathlib/Topology/Perfect.lean",
+   "module": "Mathlib.Topology.Perfect",
+   "line": 224,
+   "end": 256,
+   "start": 222,
+   "kind": "theorem",
+   "doc": "The **Cantor-Bendixson Theorem**: Any closed subset of a second countable space\ncan be written as the union of a countable set and a perfect set.",
+   "statement": "theorem exists_countable_union_perfect_of_isClosed [SecondCountableTopology α]\n    (hclosed : IsClosed C) : ∃ V D : Set α, V.Countable ∧ Perfect D ∧ C = V ∪ D",
+   "code": "/-- The **Cantor-Bendixson Theorem**: Any closed subset of a second countable space\ncan be written as the union of a countable set and a perfect set. -/\ntheorem exists_countable_union_perfect_of_isClosed [SecondCountableTopology α]\n    (hclosed : IsClosed C) : ∃ V D : Set α, V.Countable ∧ Perfect D ∧ C = V ∪ D := by\n  obtain ⟨b, bct, _, bbasis⟩ := TopologicalSpace.exists_countable_basis α\n  let v := { U ∈ b | (U ∩ C).Countable }\n  let V := ⋃ U ∈ v, U\n  let D := C \\ V\n  have Vct : (V ∩ C).Countable := by\n    simp only [V, iUnion_inter]\n    apply Countable.biUnion\n    · exact bct.mono (sep_subset _ _)\n    · exact sep_subset_ofPred _ _\n  refine ⟨V ∩ C, D, Vct, ⟨?_, ?_⟩, ?_⟩\n  · refine hclosed.sdiff (isOpen_biUnion fun _ ↦ ?_)\n    exact fun ⟨Ub, _⟩ ↦ IsTopologicalBasis.isOpen bbasis Ub\n  · rw [preperfect_iff_nhds]\n    intro x xD E xE\n    have : ¬(E ∩ D).Countable := by\n      intro h\n      obtain ⟨U, hUb, xU, hU⟩ : ∃ U ∈ b, x ∈ U ∧ U ⊆ E :=\n        (IsTopologicalBasis.mem_nhds_iff bbasis).mp xE\n      have hU_cnt : (U ∩ C).Countable := by\n        apply @Countable.mono _ _ (E ∩ D ∪ V ∩ C)\n        · rintro y ⟨yU, yC⟩\n          by_cases h : y ∈ V\n          · exact mem_union_right _ (mem_inter h yC)\n          · exact mem_union_left _ (mem_inter (hU yU) ⟨yC, h⟩)\n        exact Countable.union h Vct\n      have : U ∈ v := ⟨hUb, hU_cnt⟩\n      apply xD.2\n      exact mem_biUnion this xU\n    by_contra! h\n    exact this <| (Set.countable_singleton x).mono fun y hy ↦ h y hy\n  · rw [inter_comm, inter_union_sdiff]",
+   "copyright": "2022 Felix Weilacher",
+   "authors": "Felix Weilacher"
+  },
   "exists_extension_norm_eq": {
    "file": "Mathlib/Analysis/Normed/Module/HahnBanach.lean",
    "module": "Mathlib.Analysis.Normed.Module.HahnBanach",
@@ -1472,6 +1953,19 @@
    "wikidata": [
     "Q866116"
    ]
+  },
+  "exists_perfect_nonempty_of_isClosed_of_not_countable": {
+   "file": "Mathlib/Topology/Perfect.lean",
+   "module": "Mathlib.Topology.Perfect",
+   "line": 259,
+   "end": 269,
+   "start": 258,
+   "kind": "theorem",
+   "doc": "Any uncountable closed set in a second countable space contains a nonempty perfect subset.",
+   "statement": "theorem exists_perfect_nonempty_of_isClosed_of_not_countable [SecondCountableTopology α]\n    (hclosed : IsClosed C) (hunc : ¬C.Countable) : ∃ D : Set α, Perfect D ∧ D.Nonempty ∧ D ⊆ C",
+   "code": "/-- Any uncountable closed set in a second countable space contains a nonempty perfect subset. -/\ntheorem exists_perfect_nonempty_of_isClosed_of_not_countable [SecondCountableTopology α]\n    (hclosed : IsClosed C) (hunc : ¬C.Countable) : ∃ D : Set α, Perfect D ∧ D.Nonempty ∧ D ⊆ C := by\n  rcases exists_countable_union_perfect_of_isClosed hclosed with ⟨V, D, Vct, Dperf, VD⟩\n  refine ⟨D, ⟨Dperf, ?_⟩⟩\n  constructor\n  · by_contra! h\n    rw [h, union_empty] at VD\n    rw [VD] at hunc\n    contradiction\n  rw [VD]\n  exact subset_union_right",
+   "copyright": "2022 Felix Weilacher",
+   "authors": "Felix Weilacher"
   },
   "gelfandStarTransform": {
    "file": "Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean",
@@ -1551,6 +2045,19 @@
    "copyright": "2019 Sébastien Gouëzel",
    "authors": "Sébastien Gouëzel"
   },
+  "isClosed_cantorSet": {
+   "file": "Mathlib/Topology/Instances/CantorSet.lean",
+   "module": "Mathlib.Topology.Instances.CantorSet",
+   "line": 132,
+   "end": 133,
+   "start": 131,
+   "kind": "lemma",
+   "doc": "The ternary Cantor set is closed.",
+   "statement": "lemma isClosed_cantorSet : IsClosed cantorSet",
+   "code": "/-- The ternary Cantor set is closed. -/\nlemma isClosed_cantorSet : IsClosed cantorSet :=\n  isClosed_iInter isClosed_preCantorSet",
+   "copyright": "2024 Jana Göken",
+   "authors": "Artur Szafarczyk, Suraj Krishna M S, Jean-Baptiste Stiegler, Isabelle Dubois,"
+  },
   "isClosed_isNowhereDense_iff_compl": {
    "file": "Mathlib/Topology/GDelta/Basic.lean",
    "module": "Mathlib.Topology.GDelta.Basic",
@@ -1563,6 +2070,32 @@
    "code": "/-- A set `s` is closed and nowhere dense iff its complement `sᶜ` is open and dense. -/\nlemma isClosed_isNowhereDense_iff_compl {s : Set X} :\n    IsClosed s ∧ IsNowhereDense s ↔ IsOpen sᶜ ∧ Dense sᶜ := by\n  rw [and_congr_right IsClosed.isNowhereDense_iff,\n    isOpen_compl_iff, interior_eq_empty_iff_dense_compl]",
    "copyright": "2019 Sébastien Gouëzel",
    "authors": "Sébastien Gouëzel, Yury Kudryashov"
+  },
+  "isClosed_preCantorSet": {
+   "file": "Mathlib/Topology/Instances/CantorSet.lean",
+   "module": "Mathlib.Topology.Instances.CantorSet",
+   "line": 121,
+   "end": 129,
+   "start": 120,
+   "kind": "lemma",
+   "doc": "The preCantor sets are closed.",
+   "statement": "lemma isClosed_preCantorSet (n : ℕ) : IsClosed (preCantorSet n)",
+   "code": "/-- The preCantor sets are closed. -/\nlemma isClosed_preCantorSet (n : ℕ) : IsClosed (preCantorSet n) := by\n  let f := Homeomorph.mulLeft₀ (1 / 3 : ℝ) (by simp)\n  let g := (Homeomorph.addLeft (2 : ℝ)).trans f\n  induction n with\n  | zero => exact isClosed_Icc\n  | succ n ih =>\n    refine IsClosed.union ?_ ?_\n    · simpa [f, div_eq_inv_mul] using f.isClosedEmbedding.isClosed_iff_image_isClosed.mp ih\n    · simpa [g, f, div_eq_inv_mul] using g.isClosedEmbedding.isClosed_iff_image_isClosed.mp ih",
+   "copyright": "2024 Jana Göken",
+   "authors": "Artur Szafarczyk, Suraj Krishna M S, Jean-Baptiste Stiegler, Isabelle Dubois,"
+  },
+  "isCompact_cantorSet": {
+   "file": "Mathlib/Topology/Instances/CantorSet.lean",
+   "module": "Mathlib.Topology.Instances.CantorSet",
+   "line": 136,
+   "end": 137,
+   "start": 135,
+   "kind": "lemma",
+   "doc": "The ternary Cantor set is compact.",
+   "statement": "lemma isCompact_cantorSet : IsCompact cantorSet",
+   "code": "/-- The ternary Cantor set is compact. -/\nlemma isCompact_cantorSet : IsCompact cantorSet :=\n  isCompact_Icc.of_isClosed_subset isClosed_cantorSet cantorSet_subset_unitInterval",
+   "copyright": "2024 Jana Göken",
+   "authors": "Artur Szafarczyk, Suraj Krishna M S, Jean-Baptiste Stiegler, Isabelle Dubois,"
   },
   "isGδ_iff_eq_iInter_nat": {
    "file": "Mathlib/Topology/GDelta/Basic.lean",
@@ -1667,6 +2200,19 @@
    "code": "/-- To check that `s` is nowhere dense, it suffices to check that no point of `s`\nis in the interior of `closure s`. -/\nlemma isNowhereDense_iff_disjoint {s : Set X} :\n    IsNowhereDense s ↔ Disjoint s (interior (closure s)) :=\n  ⟨fun H ↦ H ▸ disjoint_empty _, fun H ↦\n    H.closure_left isOpen_interior |>.mono_left interior_subset |>.eq_bot_of_self⟩",
    "copyright": "2019 Sébastien Gouëzel",
    "authors": "Sébastien Gouëzel, Yury Kudryashov"
+  },
+  "isOpen_singleton_iff_punctured_nhds": {
+   "file": "Mathlib/Topology/Neighborhoods.lean",
+   "module": "Mathlib.Topology.Neighborhoods",
+   "line": 273,
+   "end": 276,
+   "start": 273,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem isOpen_singleton_iff_punctured_nhds (x : X) : IsOpen ({x} : Set X) ↔ 𝓝[≠] x = ⊥",
+   "code": "theorem isOpen_singleton_iff_punctured_nhds (x : X) : IsOpen ({x} : Set X) ↔ 𝓝[≠] x = ⊥ := by\n  rw [isOpen_singleton_iff_nhds_eq_pure, nhdsWithin, ← mem_iff_inf_principal_compl,\n      le_antisymm_iff]\n  simp [pure_le_nhds x]",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Jeremy Avigad"
   },
   "jacobson_density": {
    "file": "Mathlib/RingTheory/SimpleModule/Basic.lean",
@@ -1785,6 +2331,123 @@
    "copyright": "2019 Sébastien Gouëzel",
    "authors": "Sébastien Gouëzel"
   },
+  "ofDigits_cantorToTernary": {
+   "file": "Mathlib/Topology/Instances/CantorSet.lean",
+   "module": "Mathlib.Topology.Instances.CantorSet",
+   "line": 289,
+   "end": 303,
+   "start": 289,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem ofDigits_cantorToTernary {x : ℝ} (hx : x ∈ cantorSet) :\n    ofDigits (cantorToTernary x).get = x",
+   "code": "theorem ofDigits_cantorToTernary {x : ℝ} (hx : x ∈ cantorSet) :\n    ofDigits (cantorToTernary x).get = x := by\n  simp only [ofDigits]\n  rw [HasSum.tsum_eq]\n  rw [hasSum_iff_tendsto_nat_of_summable_norm]\n  swap\n  · simpa only [norm_of_nonneg ofDigitsTerm_nonneg] using summable_ofDigitsTerm\n  apply tendsto_of_tendsto_of_tendsto_of_le_of_le (g := fun n ↦ x - (3⁻¹ : ℝ) ^ n) (h := fun _ ↦ x)\n  · rw [← tendsto_sub_nhds_zero_iff]\n    simp only [sub_sub_cancel_left]\n    rw [show 0 = -(0 : ℝ) by simp]\n    exact (tendsto_pow_atTop_nhds_zero_of_abs_lt_one (by norm_num)).neg\n  · exact tendsto_const_nhds\n  · exact fun _ ↦ le_ofDigits_cantorToTernary_sum hx\n  · exact fun _ ↦ ofDigits_cantorToTernary_sum_le hx",
+   "copyright": "2024 Jana Göken",
+   "authors": "Artur Szafarczyk, Suraj Krishna M S, Jean-Baptiste Stiegler, Isabelle Dubois,"
+  },
+  "ofDigits_zero_two_sequence_mem_cantorSet": {
+   "file": "Mathlib/Topology/Instances/CantorSet.lean",
+   "module": "Mathlib.Topology.Instances.CantorSet",
+   "line": 149,
+   "end": 165,
+   "start": 147,
+   "kind": "theorem",
+   "doc": "If `x = 0.d₀d₁...` in base-3 (ternary), and none of the digits `dᵢ` is `1`,\nthen `x` belongs to the Cantor set.",
+   "statement": "theorem ofDigits_zero_two_sequence_mem_cantorSet {a : ℕ → Fin 3}\n    (h : ∀ n, a n ≠ 1) : ofDigits a ∈ cantorSet",
+   "code": "/-- If `x = 0.d₀d₁...` in base-3 (ternary), and none of the digits `dᵢ` is `1`,\nthen `x` belongs to the Cantor set. -/\ntheorem ofDigits_zero_two_sequence_mem_cantorSet {a : ℕ → Fin 3}\n    (h : ∀ n, a n ≠ 1) : ofDigits a ∈ cantorSet := by\n  simp only [cantorSet, Set.mem_iInter]\n  intro i\n  induction i generalizing a with\n  | zero =>\n    simp only [preCantorSet_zero, Set.mem_Icc]\n    exact ⟨ofDigits_nonneg a, ofDigits_le_one a⟩\n  | succ i ih =>\n    simp only [preCantorSet, Set.mem_union, Set.mem_image, ← exists_or]\n    use ofDigits (fun i ↦ a (i + 1))\n    have : (ofDigits fun i ↦ a (i + 1)) ∈ preCantorSet i := ih (by solve_by_elim)\n    simp only [this, ofDigits_eq_sum_add_ofDigits a 1, Finset.range_one, ofDigitsTerm,\n      Nat.cast_ofNat, Finset.sum_singleton, zero_add, pow_one, true_and, field]\n    specialize h 0\n    generalize a 0 = x at h\n    fin_cases x <;> simp at ⊢ h",
+   "copyright": "2024 Jana Göken",
+   "authors": "Artur Szafarczyk, Suraj Krishna M S, Jean-Baptiste Stiegler, Isabelle Dubois,"
+  },
+  "ofDigits_zero_two_sequence_unique": {
+   "file": "Mathlib/Topology/Instances/CantorSet.lean",
+   "module": "Mathlib.Topology.Instances.CantorSet",
+   "line": 170,
+   "end": 201,
+   "start": 167,
+   "kind": "theorem",
+   "doc": "If two base-3 representations using only digits `0` and `2` define the same number,\nthen the sequences must be equal.\nThis uniqueness fails for general base-3 representations (e.g. `0.1000... = 0.0222...`).",
+   "statement": "theorem ofDigits_zero_two_sequence_unique {a b : ℕ → Fin 3} (ha : ∀ n, a n ≠ 1) (hb : ∀ n, b n ≠ 1)\n    (h : ofDigits a = ofDigits b) :\n    a = b",
+   "code": "/-- If two base-3 representations using only digits `0` and `2` define the same number,\nthen the sequences must be equal.\nThis uniqueness fails for general base-3 representations (e.g. `0.1000... = 0.0222...`). -/\ntheorem ofDigits_zero_two_sequence_unique {a b : ℕ → Fin 3} (ha : ∀ n, a n ≠ 1) (hb : ∀ n, b n ≠ 1)\n    (h : ofDigits a = ofDigits b) :\n    a = b := by\n  by_contra! h\n  rw [Function.ne_iff] at h\n  let n0 := Nat.find h\n  have h1 (n) (hn : n < n0) : a n = b n := by simpa using Nat.find_min h hn\n  have h2 : a n0 ≠ b n0 := by simpa using Nat.find_spec h\n  generalize n0 = n1 at h1 h2\n  clear h n0\n  wlog h3 : a n1 = 0 ∧ b n1 = 2 generalizing a b\n  · exact this hb ha h.symm (fun n hn ↦ (h1 n hn).symm) h2.symm (by grind)\n  obtain ⟨h3, h4⟩ := h3\n  clear h2\n  have : ∑ x ∈ Finset.range n1, ofDigitsTerm a x = ∑ x ∈ Finset.range n1, ofDigitsTerm b x := by\n    apply Finset.sum_congr rfl\n    grind [ofDigitsTerm]\n  rw [ofDigits_eq_sum_add_ofDigits a (n1 + 1),\n    ofDigits_eq_sum_add_ofDigits b (n1 + 1), Finset.sum_range_succ,\n    Finset.sum_range_succ, this] at h\n  replace h : ofDigitsTerm a n1 + (3⁻¹ ^ n1 * ofDigits fun i ↦ a (1 + n1 + i)) * (1 / 3) =\n      (3⁻¹ ^ n1 * ofDigits fun i ↦ b (1 + n1 + i)) * (1 / 3) + ofDigitsTerm b n1 := by\n    ring_nf at h\n    linarith\n  simp only [ofDigitsTerm, h3, Fin.isValue, Fin.coe_ofNat_eq_mod, Nat.zero_mod, CharP.cast_eq_zero,\n    Nat.cast_ofNat, pow_succ, mul_inv_rev, zero_mul, inv_pow, one_div, zero_add, h4,\n    Nat.mod_succ] at h\n  replace h : (ofDigits fun i ↦ a (1 + n1 + i)) * 3⁻¹ =\n      (ofDigits fun i ↦ b (1 + n1 + i)) * 3⁻¹ + 2 * 3⁻¹ := by\n    rw [← mul_right_inj' (show ((3 : ℝ) ^ n1)⁻¹ ≠ 0 by positivity)]\n    linarith\n  linarith [ofDigits_nonneg (fun i ↦ b (1 + n1 + i)), ofDigits_le_one (fun i ↦ a (1 + n1 + i))]",
+   "copyright": "2024 Jana Göken",
+   "authors": "Artur Szafarczyk, Suraj Krishna M S, Jean-Baptiste Stiegler, Isabelle Dubois,"
+  },
+  "perfectSpace_iff_forall_not_isolated": {
+   "file": "Mathlib/Topology/Perfect.lean",
+   "module": "Mathlib.Topology.Perfect",
+   "line": 279,
+   "end": 280,
+   "start": 279,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem perfectSpace_iff_forall_not_isolated : PerfectSpace X ↔ ∀ x : X, Filter.NeBot (𝓝[≠] x)",
+   "code": "theorem perfectSpace_iff_forall_not_isolated : PerfectSpace X ↔ ∀ x : X, Filter.NeBot (𝓝[≠] x) := by\n  simp [perfectSpace_def, Preperfect, AccPt]",
+   "copyright": "2022 Felix Weilacher",
+   "authors": "Felix Weilacher"
+  },
+  "preCantorSet": {
+   "file": "Mathlib/Topology/Instances/CantorSet.lean",
+   "module": "Mathlib.Topology.Instances.CantorSet",
+   "line": 42,
+   "end": 46,
+   "start": 36,
+   "kind": "def",
+   "doc": "The order `n` pre-Cantor set, defined starting from `[0, 1]` and successively removing the\nmiddle third of each interval. Formally, the order `n + 1` pre-Cantor set is the\nunion of the images under the functions `(· / 3)` and `((2 + ·) / 3)` of `preCantorSet n`.",
+   "statement": "noncomputable def preCantorSet : ℕ → Set ℝ\n  | 0 => Set.Icc 0 1\n  | n + 1 => (· / 3) '' preCantorSet n ∪ (fun x ↦ (2 + x) / 3) '' preCantorSet n\n\n@[simp] lemma preCantorSet_zero : preCantorSet 0 = Set.Icc 0 1",
+   "code": "/-- The order `n` pre-Cantor set, defined starting from `[0, 1]` and successively removing the\nmiddle third of each interval. Formally, the order `n + 1` pre-Cantor set is the\nunion of the images under the functions `(· / 3)` and `((2 + ·) / 3)` of `preCantorSet n`.\n-/\n-- Note: `Set` has no computational content, but Lean still attempts to compile it.\n-- See https://github.com/leanprover/lean4/issues/14084.\nnoncomputable def preCantorSet : ℕ → Set ℝ\n  | 0 => Set.Icc 0 1\n  | n + 1 => (· / 3) '' preCantorSet n ∪ (fun x ↦ (2 + x) / 3) '' preCantorSet n\n\n@[simp] lemma preCantorSet_zero : preCantorSet 0 = Set.Icc 0 1 := rfl",
+   "copyright": "2024 Jana Göken",
+   "authors": "Artur Szafarczyk, Suraj Krishna M S, Jean-Baptiste Stiegler, Isabelle Dubois,"
+  },
+  "preCantorSet_antitone": {
+   "file": "Mathlib/Topology/Instances/CantorSet.lean",
+   "module": "Mathlib.Topology.Instances.CantorSet",
+   "line": 92,
+   "end": 94,
+   "start": 92,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem preCantorSet_antitone : Antitone preCantorSet",
+   "code": "theorem preCantorSet_antitone : Antitone preCantorSet := by\n  refine antitone_nat_of_succ_le fun m ↦ ?_\n  induction m with grind [preCantorSet_zero, preCantorSet_succ]",
+   "copyright": "2024 Jana Göken",
+   "authors": "Artur Szafarczyk, Suraj Krishna M S, Jean-Baptiste Stiegler, Isabelle Dubois,"
+  },
+  "preperfect_iff_nhds": {
+   "file": "Mathlib/Topology/Perfect.lean",
+   "module": "Mathlib.Topology.Perfect",
+   "line": 91,
+   "end": 92,
+   "start": 91,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem preperfect_iff_nhds : Preperfect C ↔ ∀ x ∈ C, ∀ U ∈ 𝓝 x, ∃ y ∈ U ∩ C, y ≠ x",
+   "code": "theorem preperfect_iff_nhds : Preperfect C ↔ ∀ x ∈ C, ∀ U ∈ 𝓝 x, ∃ y ∈ U ∩ C, y ≠ x := by\n  simp only [Preperfect, accPt_iff_nhds]",
+   "copyright": "2022 Felix Weilacher",
+   "authors": "Felix Weilacher"
+  },
+  "preperfect_iff_perfect_closure": {
+   "file": "Mathlib/Topology/Perfect.lean",
+   "module": "Mathlib.Topology.Perfect",
+   "line": 147,
+   "end": 159,
+   "start": 146,
+   "kind": "theorem",
+   "doc": "In a T1 space, being preperfect is equivalent to having perfect closure.",
+   "statement": "theorem preperfect_iff_perfect_closure [T1Space α] : Preperfect C ↔ Perfect (closure C)",
+   "code": "/-- In a T1 space, being preperfect is equivalent to having perfect closure. -/\ntheorem preperfect_iff_perfect_closure [T1Space α] : Preperfect C ↔ Perfect (closure C) := by\n  constructor <;> intro h\n  · exact h.perfect_closure\n  intro x xC\n  have H : AccPt x (𝓟 (closure C)) := h.preperfect _ (subset_closure xC)\n  rw [accPt_iff_frequently] at *\n  have : ∀ y, y ≠ x ∧ y ∈ closure C → ∃ᶠ z in 𝓝 y, z ≠ x ∧ z ∈ C := by\n    rintro y ⟨hyx, yC⟩\n    simp only [← mem_compl_singleton_iff, and_comm, ← frequently_nhdsWithin_iff,\n      hyx.nhdsWithin_compl_singleton, ← mem_closure_iff_frequently]\n    exact yC\n  rw [← frequently_frequently_nhds]\n  exact H.mono this",
+   "copyright": "2022 Felix Weilacher",
+   "authors": "Felix Weilacher"
+  },
+  "quarter_mem_cantorSet": {
+   "file": "Mathlib/Topology/Instances/CantorSet.lean",
+   "module": "Mathlib.Topology.Instances.CantorSet",
+   "line": 80,
+   "end": 81,
+   "start": 80,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem quarter_mem_cantorSet : 1 / 4 ∈ cantorSet",
+   "code": "theorem quarter_mem_cantorSet : 1 / 4 ∈ cantorSet :=\n  Set.mem_iInter.mpr quarter_mem_preCantorSet",
+   "copyright": "2024 Jana Göken",
+   "authors": "Artur Szafarczyk, Suraj Krishna M S, Jean-Baptiste Stiegler, Isabelle Dubois,"
+  },
   "residual": {
    "file": "Mathlib/Topology/GDelta/Basic.lean",
    "module": "Mathlib.Topology.GDelta.Basic",
@@ -1826,6 +2489,19 @@
    "code": "/-- Dense open sets are residual. -/\ntheorem residual_of_dense_open {s : Set X} (ho : IsOpen s) (hd : Dense s) : s ∈ residual X :=\n  CountableGenerateSets.basic ⟨ho, hd⟩",
    "copyright": "2019 Sébastien Gouëzel",
    "authors": "Sébastien Gouëzel, Yury Kudryashov"
+  },
+  "zero_mem_cantorSet": {
+   "file": "Mathlib/Topology/Instances/CantorSet.lean",
+   "module": "Mathlib.Topology.Instances.CantorSet",
+   "line": 90,
+   "end": 90,
+   "start": 90,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem zero_mem_cantorSet : 0 ∈ cantorSet",
+   "code": "theorem zero_mem_cantorSet : 0 ∈ cantorSet := by simp [cantorSet, zero_mem_preCantorSet]",
+   "copyright": "2024 Jana Göken",
+   "authors": "Artur Szafarczyk, Suraj Krishna M S, Jean-Baptiste Stiegler, Isabelle Dubois,"
   }
  }
 }

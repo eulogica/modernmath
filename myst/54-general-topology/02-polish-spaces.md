@@ -110,19 +110,3 @@ zero-dimensional Polish space is homeomorphic to a closed subspace of
 $\mathcal{N}$ and to a $G_\delta$ subspace of $2^{\mathbb{N}}$
 (Theorem 7.8 of {cite}`Kechris1995`).
 :::
-
-:::{prf:theorem}
-:label: thm-perfect-cantor
-
-A topological space is *perfect* if it has no isolated points. Every
-nonempty perfect Polish space contains a homeomorphic copy of
-$2^{\mathbb{N}}$ (Theorem 6.2 of {cite}`Kechris1995`).
-:::
-
-:::{prf:corollary}
-:label: cor-uncountable-polish
-
-Every uncountable Polish space contains a homeomorphic copy of
-$2^{\mathbb{N}}$, and so has cardinality $2^{\aleph_0}$
-(Corollary 6.5 of {cite}`Kechris1995`).
-:::
