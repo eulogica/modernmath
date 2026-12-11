@@ -124,7 +124,7 @@ def main():
                   for l in re.findall(r"\\label\{([^}]+)\}", f.read_text())}
     lost = []
     for table in sorted((ROOT / "legacy").glob("*.tsv")):
-        if table.name == "moved-pages.tsv":
+        if table.name in ("moved-pages.tsv", "merged-labels.tsv"):
             continue
         part = table.stem
         base = SITE / part
