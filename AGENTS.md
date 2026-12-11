@@ -406,11 +406,13 @@ way upstream").
   notation, and add no claims of their own.
 * The logo of ModernMath is not a figure: it is in `images/modernmath/`, drawn as
   vectors in two colours (navy `#012c68`, green `#098a4d`), with no number, label or
-  tag: a solid navy M with a small green tree under its V, traced from the image the
-  editor chose, with the M drawn as an exact polygon (it replaced an outlined M with
-  roots, whose thin lines were lost at small sizes). `logo.svg` is the logo in the
-  header of the MyST site and `logo-dark.svg`, light grey for the navy and a lighter
-  green, its dark-mode variant (`logo_dark` in `myst/myst.yml`); `icon.svg` is the logo on a white rounded tile, the favicon of
+  tag: an outlined navy M whose middle grows into roots with green leaves, traced from
+  the image the editor chose. The editor made it the logo again on 11 December 2026,
+  in place of a solid navy M with a small green tree that had replaced it for a few
+  hours because its thin lines are faint at small sizes; do not change the logo
+  without the editor's decision. `logo.svg` is the logo in the
+  header of the MyST site and `logo-dark.svg`, with light lines for the navy, its
+  dark-mode variant (`logo_dark` in `myst/myst.yml`); `icon.svg` is the logo on a white rounded tile, the favicon of
   the LaTeX site, the search and the "Page not found" page and the link to the
   front page at the right of the LaTeX site's header (`add_chrome()` in
   `postprocess.py`); `favicon.ico`, drawn from `icon.svg` (16 to 256 pixels), is the
