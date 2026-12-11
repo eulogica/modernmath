@@ -374,6 +374,124 @@
   }
  },
  {
+  "decl": "AccPt",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Defs/Filter.lean",
+  "kind": "def",
+  "line": 289,
+  "labels": [
+   "def:accumulation-point"
+  ],
+  "sha256": "8ee7501edefbb79ef4a24cd98b3d307d0b7aa17cd304eebc640323e5aa0413b9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AccPt.nhds_inter",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Perfect.lean",
+  "kind": "theorem",
+  "line": 65,
+  "labels": [
+   "prop:preperfect-basic"
+  ],
+  "sha256": "c54eabe81128722cb1b0764fd3a8323298d291f3be5170dbdea034ac6b64dc0c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BaireMeasurableSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/BaireMeasurable.lean",
+  "kind": "def",
+  "line": 88,
+  "labels": [
+   "def:baire-property"
+  ],
+  "sha256": "1d1621bca793a4febeb6464ecac4de7e718505c644565078264455282e9cc11f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BaireMeasurableSet.compl",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/BaireMeasurable.lean",
+  "kind": "theorem",
+  "line": 107,
+  "labels": [
+   "prop:baire-property"
+  ],
+  "sha256": "b941d4c3dc7c3abad4b67fa9be628801058003a5e95cb22d5c51158542af1419",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BaireMeasurableSet.iUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/BaireMeasurable.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "prop:baire-property"
+  ],
+  "sha256": "177d9609cef818e09d7cf5fa334b56cef208f12593b58b0e69faf64c37624311",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BaireMeasurableSet.iff_residualEq_isOpen",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/BaireMeasurable.lean",
+  "kind": "theorem",
+  "line": 179,
+  "labels": [
+   "def:baire-property",
+   "prop:baire-property"
+  ],
+  "sha256": "8bb695aa4785640542971028c16a07c2df173401171b87a5ac22de8ffd9d6561",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BaireMeasurableSet.preimage",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/BaireMeasurable.lean",
+  "kind": "theorem",
+  "line": 201,
+  "labels": [
+   "prop:baire-property"
+  ],
+  "sha256": "80e7232a190258fdcb26065365628541e9c51abf2c05ef56ee3697960b5013a8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BaireMeasurableSet.residualEq_isOpen",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/BaireMeasurable.lean",
+  "kind": "theorem",
+  "line": 171,
+  "labels": [
+   "prop:baire-property"
+  ],
+  "sha256": "6b3e69780d8a777745c82297b6deb5650d26c411bd24d7c8eea252d83a1f6283",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BaireSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Defs/Basic.lean",
+  "kind": "class",
+  "line": 245,
+  "labels": [
+   "def:baire-space"
+  ],
+  "sha256": "5662aca16d2b6b74eec0bc450c8d8ec0d9a91f139f7b3aee90d01a6ff97412cd",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "BaireSpace.of_completelyPseudoMetrizable",
   "source": "mathlib",
   "file": "Mathlib/Topology/Baire/CompleteMetrizable.lean",
@@ -383,6 +501,162 @@
    "thm:baire-category"
   ],
   "sha256": "f3716a508499008ec497fccf5f5b8d00b73c63e1f25ef95f69c6307751a3b5f3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BaireSpace.of_t2Space_locallyCompactSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/LocallyCompactRegular.lean",
+  "kind": "instance",
+  "line": 27,
+  "labels": [
+   "thm:baire-locally-compact"
+  ],
+  "sha256": "054e1910d92aca29f08644c64ef30ecb1aa86662a0e22d97311b41c8af4361f1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CantorScheme.Antitone",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CantorScheme.lean",
+  "kind": "def",
+  "line": 62,
+  "labels": [
+   "def:scheme"
+  ],
+  "sha256": "7aaaadb28b8c6bc4159041214133a05ab5a22e7f13bee714e1fb0f6e312dcedf",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CantorScheme.Antitone.closureAntitone",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CantorScheme.lean",
+  "kind": "theorem",
+  "line": 86,
+  "labels": [
+   "prop:induced-map"
+  ],
+  "sha256": "5bb2ec6dc7312ea7f0f68ae1b241c1a7ad80c029a008444daa09d27929211b57",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CantorScheme.ClosureAntitone",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CantorScheme.lean",
+  "kind": "def",
+  "line": 67,
+  "labels": [
+   "def:scheme"
+  ],
+  "sha256": "d3ee8b4168f8d2b0cc6a95f6258d1cbd900f4dd7f94d93207e83f8d2c119ecd0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CantorScheme.ClosureAntitone.antitone",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CantorScheme.lean",
+  "kind": "theorem",
+  "line": 83,
+  "labels": [
+   "prop:induced-map"
+  ],
+  "sha256": "944a92469d71229ded8cb76cc2b52b6ed3e0e3a558df333ab5c362a73a49b55f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CantorScheme.ClosureAntitone.map_of_vanishingDiam",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CantorScheme.lean",
+  "kind": "theorem",
+  "line": 157,
+  "labels": [
+   "prop:induced-map"
+  ],
+  "sha256": "d404e00d1c84589eafe6617c82cd108a3991084f1715742cb1a87f1a664d48e1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CantorScheme.Disjoint",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CantorScheme.lean",
+  "kind": "def",
+  "line": 71,
+  "labels": [
+   "def:scheme"
+  ],
+  "sha256": "3483cac57d21df83bccebd90a94d73ceca0341db70e89628e527a2403fe72d13",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CantorScheme.Disjoint.map_injective",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CantorScheme.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "prop:induced-map"
+  ],
+  "sha256": "c4a6764fedc37c1c1d7f158c604d63b658554bba4cff362036d6d4c625e08f95",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CantorScheme.VanishingDiam",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CantorScheme.lean",
+  "kind": "def",
+  "line": 118,
+  "labels": [
+   "def:scheme"
+  ],
+  "sha256": "b8e3af342459a73d6990b2e165b0ec3b60c7a18c1d69091b4b86918b636545de",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CantorScheme.VanishingDiam.map_continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CantorScheme.lean",
+  "kind": "theorem",
+  "line": 138,
+  "labels": [
+   "prop:induced-map"
+  ],
+  "sha256": "7ee05cd2b0052c16a7b441f0cda22d9afdb3c213a01ea99c386dc9546fdcc101",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CantorScheme.inducedMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CantorScheme.lean",
+  "kind": "def",
+  "line": 56,
+  "labels": [
+   "def:induced-map"
+  ],
+  "sha256": "09a22eafff9770cc0db91d750f25718de034bb64a45c1c9d8ec674d8756f7b96",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CantorScheme.map_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CantorScheme.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "def:induced-map"
+  ],
+  "sha256": "07cfda70be4671edab724794042af8b47a8bb7befa3c7c16cfb254cf49bb3f74",
   "group": 2,
   "review": "Mathlib"
  },
@@ -634,6 +908,2112 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Dense.inter_of_Gδ",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 227,
+  "labels": [
+   "prop:baire-countable"
+  ],
+  "sha256": "953d85106c9e47bbbb7e0371ecb5e73bb8c2a92fb4c8042ef332f465273b6c6a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.IsDynCoverOf",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "def",
+  "line": 84,
+  "labels": [
+   "def:dynamical-cover"
+  ],
+  "sha256": "cd28f6aa9a5cb5f8c000ec756097b096535d4d0be9a0957d05622b4c9a5ebf44",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.IsDynCoverOf.iterate_le_pow",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "lemma",
+  "line": 121,
+  "labels": [
+   "lem:cover-multiple"
+  ],
+  "sha256": "0f9f0dddace788cf5726eca7497654911fd1590e33c05bb998de3ed6b2b08e79",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.IsDynNetIn",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean",
+  "kind": "def",
+  "line": 74,
+  "labels": [
+   "def:dynamical-cover"
+  ],
+  "sha256": "f2688f2edf0a78f359edb75b932293cd960489e2f4342e310cdf12cc516ab812",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.IsDynNetIn.card_le_card_of_isDynCoverOf",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean",
+  "kind": "lemma",
+  "line": 93,
+  "labels": [
+   "prop:covers-nets"
+  ],
+  "sha256": "38094494b79be06ff169a896b847dc77b7d54af40b0b1ec0cc706f62d3c8eec9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropy",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "def",
+  "line": 438,
+  "labels": [
+   "def:topological-entropy"
+  ],
+  "sha256": "dd92780c8e9b4d1132487f4b743653f60349d6e4b8f3cbce81c629d916653eef",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropyEntourage",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "def",
+  "line": 342,
+  "labels": [
+   "def:topological-entropy"
+  ],
+  "sha256": "8b7816038f6cc1f2ae76b0965ab4a28d6e4588e47968cf6ac4dba913124a9365",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropyEntourage_finite_of_isCompact_invariant",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "lemma",
+  "line": 422,
+  "labels": [
+   "prop:entropy-compact"
+  ],
+  "sha256": "cb685ff132cb5a694d2cfc38b573effe3d7c13f6ac234aa11ee44c3ab7d3b080",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropyEntourage_le_coverEntropyInfEntourage",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "lemma",
+  "line": 417,
+  "labels": [
+   "prop:entropy-upper-bound"
+  ],
+  "sha256": "c0a9a3466a4e4549bf80697a76aa9bc5b8fc5bc03687229cc380e81f1886cd5a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropyEntourage_le_log_coverMincard_div",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "lemma",
+  "line": 396,
+  "labels": [
+   "prop:entropy-upper-bound"
+  ],
+  "sha256": "bda395defc416b32fa0289ed3d7cec5d3b44edc2ee6667428a09173d56d957ee",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropyInf",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "def",
+  "line": 445,
+  "labels": [
+   "def:topological-entropy"
+  ],
+  "sha256": "75940bc754e3be68f2e5f34badd41da4df5325f17434b2ee3064577575b7b1e1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropyInfEntourage",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "def",
+  "line": 348,
+  "labels": [
+   "def:topological-entropy"
+  ],
+  "sha256": "833f64b69028da5cd59fd5e5e483b6370f6ec6ba2161204594518c214dab6d8a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropyInf_antitone",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "lemma",
+  "line": 448,
+  "labels": [
+   "prop:entropy-basic"
+  ],
+  "sha256": "a5853dc4052869f7bef65b571729bfa73782438a05e08929890dbdc3a1afbddc",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropyInf_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/Subset.lean",
+  "kind": "lemma",
+  "line": 128,
+  "labels": [
+   "thm:entropy-closure"
+  ],
+  "sha256": "39291a6b8dc547b33cd8e7e3fc698227113d0bc5b1e4a93e137375fc508dcdce",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropyInf_empty",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "lemma",
+  "line": 496,
+  "labels": [
+   "prop:entropy-basic"
+  ],
+  "sha256": "024a5b41a3786a8c65eb4562a45fcbb283a070ff7f98089e71b70ef0700483f0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropyInf_eq_coverEntropy",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "lemma",
+  "line": 506,
+  "labels": [
+   "thm:entropy-inf-sup"
+  ],
+  "sha256": "c1f8c87089a72eeb371803c5b5e735bbfc8509047ec95878a3e2163b1c1369bb",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropyInf_eq_iSup_basis",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "lemma",
+  "line": 477,
+  "labels": [
+   "prop:entropy-basic"
+  ],
+  "sha256": "bfa590f6676532ca99478c5c42e9becc3de9faaf9cab4864a3ced3d2612058e4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropyInf_eq_iSup_netEntropyInfEntourage",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean",
+  "kind": "theorem",
+  "line": 337,
+  "labels": [
+   "thm:entropy-nets"
+  ],
+  "sha256": "7d669ca4864735e053a53d243c34d2065e5f4384d634c6db5f1231554079988f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropyInf_image_le_of_uniformContinuous",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/Semiconj.lean",
+  "kind": "theorem",
+  "line": 206,
+  "labels": [
+   "cor:entropy-semiconjugacy"
+  ],
+  "sha256": "8bd8f99c84697c46121f8c8e3b65824e023197fceb78a717a3ebfe9c5bd8281c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropyInf_image_of_comap",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/Semiconj.lean",
+  "kind": "theorem",
+  "line": 158,
+  "labels": [
+   "thm:entropy-semiconjugacy"
+  ],
+  "sha256": "45c17df7d1e84d5c4627332110cc6a46550a365838fe0f2ae64d49adc6e97f83",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropyInf_le_coverEntropy",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "lemma",
+  "line": 486,
+  "labels": [
+   "prop:entropy-basic"
+  ],
+  "sha256": "a9ad1fd5609baa85eb5fa0bd8dbfcd5c7ba1cbd85cb91d9ad51a285be8716617",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropyInf_monotone",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/Subset.lean",
+  "kind": "lemma",
+  "line": 85,
+  "labels": [
+   "prop:entropy-basic"
+  ],
+  "sha256": "2c2a4cb774d37c3fefb265cf829941cfc4347d7b0b90f5348af520871ceccf2d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropyInf_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "lemma",
+  "line": 499,
+  "labels": [
+   "prop:entropy-basic"
+  ],
+  "sha256": "fe0cb6e89ba74e564cb942125ec39458ff835c9eef862e754d529524b73436ff",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropyInf_restrict_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/Semiconj.lean",
+  "kind": "lemma",
+  "line": 185,
+  "labels": [
+   "cor:entropy-semiconjugacy"
+  ],
+  "sha256": "2575410c318014b5b5e3d170964d69e0c0bcb6d0ceefddae9d7c579c56cf2238",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropy_antitone",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "lemma",
+  "line": 452,
+  "labels": [
+   "prop:entropy-basic"
+  ],
+  "sha256": "fa0ef0544fe6e6d9453b2ff90f38303da248363cd21afdc4f7c47b18eef816ad",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropy_biUnion_finset",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/Subset.lean",
+  "kind": "lemma",
+  "line": 212,
+  "labels": [
+   "prop:entropy-basic"
+  ],
+  "sha256": "ab969684ef391d130c5e054c71bafa541079e5e0d01a5c567bdd2ecce7ead342",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropy_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/Subset.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "thm:entropy-closure"
+  ],
+  "sha256": "83207cb1872566f9b53f3cbb425a9acf4501cf774589cfb580a312999e3caf91",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropy_empty",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "lemma",
+  "line": 492,
+  "labels": [
+   "prop:entropy-basic"
+  ],
+  "sha256": "82ec319bcf14fa0b0f79b96d8239ca090807eb4906771d65edce125e49b5e11a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropy_eq_iSup_basis",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "lemma",
+  "line": 468,
+  "labels": [
+   "prop:entropy-basic"
+  ],
+  "sha256": "b692556698c186693b1a2118c8b84bee8559b59ddcc10ebf2ffac77f6db93687",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropy_eq_iSup_netEntropyEntourage",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean",
+  "kind": "theorem",
+  "line": 352,
+  "labels": [
+   "thm:entropy-nets"
+  ],
+  "sha256": "50f43f6aa9d60da26e3498a034b4ceae53ec6e3cd43b32ecf8eaeea9fc99bc2d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropy_image_le_of_uniformContinuous",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/Semiconj.lean",
+  "kind": "theorem",
+  "line": 198,
+  "labels": [
+   "cor:entropy-semiconjugacy"
+  ],
+  "sha256": "ba61c0c158950e072baaffaccded939257d8940edac589e58a26bf9afdbaa087",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropy_image_of_comap",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/Semiconj.lean",
+  "kind": "theorem",
+  "line": 137,
+  "labels": [
+   "thm:entropy-semiconjugacy"
+  ],
+  "sha256": "db75496c0ef6303c8f9e32f73fd48c5aeb1b8e14f95af97b2bd1d1435513d161",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropy_monotone",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/Subset.lean",
+  "kind": "lemma",
+  "line": 89,
+  "labels": [
+   "prop:entropy-basic"
+  ],
+  "sha256": "e36204efa65569f4d2bb1d554ba506108a2d81c95af6ab9fc099fc2030edf5d5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropy_restrict",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/Semiconj.lean",
+  "kind": "theorem",
+  "line": 193,
+  "labels": [
+   "cor:entropy-semiconjugacy"
+  ],
+  "sha256": "bb9e2d57753ae4a788d3d7473eeed6d4681e73c5d8fab4e0010a782faf3a595d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropy_restrict_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/Semiconj.lean",
+  "kind": "lemma",
+  "line": 179,
+  "labels": [
+   "cor:entropy-semiconjugacy"
+  ],
+  "sha256": "4228a840c1a09d073fde6a3a8c7cc316b7858e679779b09309e268dd878fe928",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropy_union",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/Subset.lean",
+  "kind": "lemma",
+  "line": 177,
+  "labels": [
+   "prop:entropy-basic"
+  ],
+  "sha256": "0a2a3e8cd389d53a6606610404d9221c79e279c77bff86d2e26710576ac9dd0f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverMincard",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "def",
+  "line": 217,
+  "labels": [
+   "def:dynamical-cover"
+  ],
+  "sha256": "a6c83c7c4fff5015fcea15efbd5c98d55f37225f17981cb105318bf60e077dd9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverMincard_antitone",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "lemma",
+  "line": 228,
+  "labels": [
+   "prop:cover-numbers"
+  ],
+  "sha256": "992bc87c6186ff7312d0d60ab4ad535768eda3fe2732198da23550b4782b5010",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverMincard_eq_zero_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "lemma",
+  "line": 257,
+  "labels": [
+   "prop:cover-numbers"
+  ],
+  "sha256": "029594c6fbe46aa9ba6b7bebb872d04cf84b47065c8a207d6c7f98be84e8110c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverMincard_finite_of_isCompact_invariant",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "lemma",
+  "line": 306,
+  "labels": [
+   "prop:entropy-compact"
+  ],
+  "sha256": "e62e19a3b905ea43896f88abd7f3f26bf2bb64816eef64b410b929363b4c3186",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverMincard_finite_of_isCompact_uniformContinuous",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "lemma",
+  "line": 300,
+  "labels": [
+   "prop:entropy-compact"
+  ],
+  "sha256": "73cee29962ed888e12a6adca972cafa66c7c8e8aed1eef2631e0dd579c50ff50",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverMincard_le_netMaxcard",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean",
+  "kind": "lemma",
+  "line": 224,
+  "labels": [
+   "prop:covers-nets"
+  ],
+  "sha256": "f8959bd92dcf5a59fbea58c96cbf89ada31f3c02ca730c447e1512f6a903ef7c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverMincard_monotone_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/Subset.lean",
+  "kind": "lemma",
+  "line": 57,
+  "labels": [
+   "prop:cover-numbers"
+  ],
+  "sha256": "55eb3d434ab86dade511204f457a1f33ac88037288663699c58d49ea4aa10ffa",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverMincard_monotone_time",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "lemma",
+  "line": 224,
+  "labels": [
+   "prop:cover-numbers"
+  ],
+  "sha256": "dd08040b1cb8d51147126cb015ed60a410accb7683065497f44cb836651cd765",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverMincard_mul_le_pow",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "lemma",
+  "line": 282,
+  "labels": [
+   "lem:cover-multiple"
+  ],
+  "sha256": "2b1c2bffbc192073bb388264e1773a6ad922b95d3843974337c4655d85f35b5b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverMincard_union_le",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/Subset.lean",
+  "kind": "lemma",
+  "line": 151,
+  "labels": [
+   "prop:cover-numbers"
+  ],
+  "sha256": "eb7ccd63b6f7f7056e443ee08eee78deb3111237ad72d17dabae183fda7aa587",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverMincard_univ",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "lemma",
+  "line": 274,
+  "labels": [
+   "prop:cover-numbers"
+  ],
+  "sha256": "a0de5cf4d33fef526084d1cd8f1ad2bb9aaa85391b8e9ca52a82c67c1f781d5d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverMincard_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "lemma",
+  "line": 265,
+  "labels": [
+   "prop:cover-numbers"
+  ],
+  "sha256": "1460581ba477a35ec45aa7506d54a4c8d643a15eff1153f1303972d764b728ac",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.dynEntourage",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/DynamicalEntourage.lean",
+  "kind": "def",
+  "line": 52,
+  "labels": [
+   "def:dynamical-entourage"
+  ],
+  "sha256": "34361183e5da41aaaf0fc92a91aec00a883cae065565eb4d1af5f5a20b6617d8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.dynEntourage_comp_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/DynamicalEntourage.lean",
+  "kind": "lemma",
+  "line": 99,
+  "labels": [
+   "prop:dynamical-entourage"
+  ],
+  "sha256": "c146a7fc844f02b48aa225137333b27a1ebec945fa72e6c7d68d6058fb153809",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.dynEntourage_mem_uniformity",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/DynamicalEntourage.lean",
+  "kind": "lemma",
+  "line": 66,
+  "labels": [
+   "prop:dynamical-entourage"
+  ],
+  "sha256": "f317ea8c8206304f5c124171efa45129c92707ad89fd260e85e583de22937062",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.dynEntourage_mono",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/DynamicalEntourage.lean",
+  "kind": "lemma",
+  "line": 123,
+  "labels": [
+   "prop:dynamical-entourage"
+  ],
+  "sha256": "045683c06b8e5d400a7fd7168e757e754c9a39d25e9fa2c2c5c818d5e7f150ea",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.isRefl_dynEntourage",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/DynamicalEntourage.lean",
+  "kind": "instance",
+  "line": 91,
+  "labels": [
+   "prop:dynamical-entourage"
+  ],
+  "sha256": "b8fc6d02c0ad0724644d990a2ce942621fb836a589004e82c1a0cf76edb55841",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.isSymm_dynEntourage",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/DynamicalEntourage.lean",
+  "kind": "instance",
+  "line": 95,
+  "labels": [
+   "prop:dynamical-entourage"
+  ],
+  "sha256": "42b2436660446a4559e5d7144d8e99dbab42a3f008562e591eaf90c591999f62",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.netEntropyEntourage",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean",
+  "kind": "def",
+  "line": 258,
+  "labels": [
+   "def:topological-entropy"
+  ],
+  "sha256": "3d3bcce948c6d0563c8872c9dccc2f4f66fc1161265c1e809f4fd1322bc61fa0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.netEntropyInfEntourage",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean",
+  "kind": "def",
+  "line": 264,
+  "labels": [
+   "def:topological-entropy"
+  ],
+  "sha256": "f7b44b9a28222b14d58fd0a1d82bfc26b4a105afe798db582d21cd88a1d61af2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.netMaxcard",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean",
+  "kind": "def",
+  "line": 108,
+  "labels": [
+   "def:dynamical-cover"
+  ],
+  "sha256": "af780dc9820672cb9db7a0a8194caa3df4f24e2827cb026defaac14d2ebed1a9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.netMaxcard_antitone",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean",
+  "kind": "lemma",
+  "line": 119,
+  "labels": [
+   "prop:cover-numbers"
+  ],
+  "sha256": "a69cb37e47a70e61eb9221e5adf02f0dff9d9f09815fd85bbd8fe41bc4017b8e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.netMaxcard_eq_zero_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean",
+  "kind": "lemma",
+  "line": 166,
+  "labels": [
+   "prop:cover-numbers"
+  ],
+  "sha256": "9e8bfdaf25b4e1bc6ce50ab45e4ba8f475e22e80bb14a5a57de2f6274069e2c7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.netMaxcard_le_coverMincard",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean",
+  "kind": "lemma",
+  "line": 213,
+  "labels": [
+   "prop:covers-nets"
+  ],
+  "sha256": "f327325604b902f7edd5867eba64f5c848aa2652a543aebb22709592ffb13773",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.netMaxcard_monotone_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/Subset.lean",
+  "kind": "lemma",
+  "line": 61,
+  "labels": [
+   "prop:cover-numbers"
+  ],
+  "sha256": "66b2ed0bbecf40dbace47531b094609beea62633bf8a53e777f212bbb0c79c33",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.netMaxcard_monotone_time",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean",
+  "kind": "lemma",
+  "line": 115,
+  "labels": [
+   "prop:cover-numbers"
+  ],
+  "sha256": "60ce34e5a9384f90d1aa3a0536c5eb39e11ec75153497b3188efa9d465617b1c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.netMaxcard_univ",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean",
+  "kind": "lemma",
+  "line": 189,
+  "labels": [
+   "prop:cover-numbers"
+  ],
+  "sha256": "d4a95bb7799312b134259853b38a380cc2ceb6ed0b56df7c3481f140f7b31003",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.netMaxcard_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean",
+  "kind": "lemma",
+  "line": 181,
+  "labels": [
+   "prop:cover-numbers"
+  ],
+  "sha256": "8b0621500003e2a305c3a0567411e44063d0430bfcbcf8a8d445e7ee98179ef0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.Commute.minimalPeriod_of_comp_dvd_lcm",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 368,
+  "labels": [
+   "prop:minimal-period-operations"
+  ],
+  "sha256": "6217fcef067b3a258d6d4c11f71ad09188d376b5e3c63008a1ddcc367c09c5c9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.Commute.minimalPeriod_of_comp_eq_mul_of_coprime",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Lemmas.lean",
+  "kind": "theorem",
+  "line": 72,
+  "labels": [
+   "prop:minimal-period-operations"
+  ],
+  "sha256": "89ca9b64d38ef6c4502e327ad256ab0d14c2b4d22f3dd768e11b4fad645c3fea",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.HasCompactFixedSupport",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/FixedPoints/Support.lean",
+  "kind": "def",
+  "line": 36,
+  "labels": [
+   "def:fixed-support"
+  ],
+  "sha256": "66b15fb77dae62c1ff2cc8ac73ed6b0820ec9edaab489d0ee184e8ad3bca31e6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.HasCompactFixedSupport.comp",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/FixedPoints/Support.lean",
+  "kind": "theorem",
+  "line": 60,
+  "labels": [
+   "prop:fixed-support"
+  ],
+  "sha256": "4390c3816eab04002f5789d84eb5e6cef2f6e8fd791950bf5c11d06f4fe32b4e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.HasCompactFixedSupport.symm",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/FixedPoints/Support.lean",
+  "kind": "theorem",
+  "line": 68,
+  "labels": [
+   "prop:fixed-support"
+  ],
+  "sha256": "83f0100c98853c00e625d55c8b3a87d21b1bf35bceedf72ae62aa94188f2d0d5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.HasCompactFixedSupport_iff'",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/FixedPoints/Support.lean",
+  "kind": "theorem",
+  "line": 41,
+  "labels": [
+   "prop:fixed-support"
+  ],
+  "sha256": "77f7b475a58be0c2c36f469e6c195bd46a72ca2c14de6a798f88f5afc6325fb9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.IsFixedPt",
+  "source": "mathlib",
+  "file": "Mathlib/Logic/Function/Defs.lean",
+  "kind": "def",
+  "line": 217,
+  "labels": [
+   "def:periodic-point"
+  ],
+  "sha256": "31afeecb2532b3400a6c806784cbae326094f777459c94aa449bae8efd96371b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.IsFixedPt.iterate",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/FixedPoints/Basic.lean",
+  "kind": "theorem",
+  "line": 47,
+  "labels": [
+   "prop:fixed-points"
+  ],
+  "sha256": "680067b8e1b7d3206a7fa1dd40e7c77151d14454e781a80b22abbca4e6ddde21",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.IsFixedPt.left_of_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/FixedPoints/Basic.lean",
+  "kind": "theorem",
+  "line": 51,
+  "labels": [
+   "prop:fixed-points"
+  ],
+  "sha256": "34c761fd6a54c9722aee14e0aaef31374e279575ab99f074bf73eeb414af6d3f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.IsPeriodicPt",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "def",
+  "line": 62,
+  "labels": [
+   "def:periodic-point"
+  ],
+  "sha256": "0e83de11c0b8333b199e934d2322b18dbcaf65ccbe8269f2a3d81ce528b39027",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.IsPeriodicPt.add",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 99,
+  "labels": [
+   "prop:periodic-points"
+  ],
+  "sha256": "260f9638f97cd63d46db4774c61d804ab57a2b54518042bb6468da4033abc162",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.IsPeriodicPt.apply_iterate",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "prop:periodic-points"
+  ],
+  "sha256": "f9a320fceca11b9269ed1cd8a91dbd80521fd1fe37410fc0e4a601b506e02316",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.IsPeriodicPt.comp_lcm",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 141,
+  "labels": [
+   "prop:periodic-points"
+  ],
+  "sha256": "415a6359414dab535ecebc4f016f14239916cde167931f170c3d03bf6bb93429",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.IsPeriodicPt.eq_of_apply_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 173,
+  "labels": [
+   "prop:periodic-points"
+  ],
+  "sha256": "cf8a6fe8f68de0d27e401207dfef87000523b6a4691ef50e803a2d306622b7d5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.IsPeriodicPt.gcd",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 157,
+  "labels": [
+   "prop:periodic-points"
+  ],
+  "sha256": "c70c96be50cafe405a659b714a7072d014820270ab66cdf4aa53766b912e6a43",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.IsPeriodicPt.iterate_mod_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 150,
+  "labels": [
+   "prop:periodic-points"
+  ],
+  "sha256": "dc5ab0ef687d4a9fcf792432599114d6410b413d4d721b4e9cfd2647227ffc29",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.IsPeriodicPt.mul_const",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "prop:periodic-points"
+  ],
+  "sha256": "20ae29d99b4edb8eef73976058c696febc0f8c6fa4ac3225e1068b37fbaee388",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.IsPeriodicPt.sub",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "prop:periodic-points"
+  ],
+  "sha256": "92f50370064b5938316d2937f996ead55576b42b9a1264f3b6ffe67bfa1cfc65",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.Semiconj.mapsTo_fixedPoints",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/FixedPoints/Basic.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "prop:fixed-points"
+  ],
+  "sha256": "48506972e94dc29ce5d727f0054e619bfd7ce31dd364f99bb4923274a05b0d37",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.Semiconj.mapsTo_periodicPts",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 237,
+  "labels": [
+   "prop:periodic-points"
+  ],
+  "sha256": "f3df23e1da830b1396314cc574b1c2036f025e7eeb72aecbdf294750a56e9c0d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.Semiconj.mapsTo_ptsOfPeriod",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 187,
+  "labels": [
+   "prop:periodic-points"
+  ],
+  "sha256": "a3f776cac9a2df1abfed964fc98fb7ca4f13bc8d784b02faa617f25011928827",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.Semiconj.preimage_dynEntourage",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/DynamicalEntourage.lean",
+  "kind": "lemma",
+  "line": 141,
+  "labels": [
+   "prop:dynamical-entourage"
+  ],
+  "sha256": "4d4949be832728ec6629f13a5701169c44f3fe1cd1d4d2afb3ece1f34c738de3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.bijOn_fixedPoints_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/FixedPoints/Basic.lean",
+  "kind": "theorem",
+  "line": 126,
+  "labels": [
+   "prop:fixed-points"
+  ],
+  "sha256": "0c2f8b04a94502f54c40d15d1985da5254bbf827a3bb05ec88dab54421676628",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.bijOn_periodicPts",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Lemmas.lean",
+  "kind": "theorem",
+  "line": 35,
+  "labels": [
+   "prop:periodic-points"
+  ],
+  "sha256": "1f208ca702480af47493cc3e9459cde077c8b55bdb6cb5a766a2f13f1d5160e9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.bijOn_ptsOfPeriod",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 191,
+  "labels": [
+   "prop:periodic-points"
+  ],
+  "sha256": "c0c0f914685a5803db0631a0d0fc655e44956ac19914b31b57cab0dadcc2279b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.fixedPoints",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/FixedPoints/Defs.lean",
+  "kind": "def",
+  "line": 31,
+  "labels": [
+   "def:periodic-point"
+  ],
+  "sha256": "3f0e8b749d9404697a8938c4614f24ed0ea941405dd6c6e6ff4404f7392d8cef",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.fixedPoints_subset_range",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/FixedPoints/Defs.lean",
+  "kind": "theorem",
+  "line": 55,
+  "labels": [
+   "prop:fixed-points"
+  ],
+  "sha256": "ff38e0075a53ad5da4eb26b0bf6e85bf2b5ca6132d242e6cadf1ffaa0b299415",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.fixedPoints_symm",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/FixedPoints/Basic.lean",
+  "kind": "theorem",
+  "line": 101,
+  "labels": [
+   "prop:fixed-points"
+  ],
+  "sha256": "8ab48a0ca6ebb8f6a7cadb36dcd0b869c7514811e57a85fd4305bff3dcf285b5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.fixedSupport",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/FixedPoints/Support.lean",
+  "kind": "def",
+  "line": 29,
+  "labels": [
+   "def:fixed-support"
+  ],
+  "sha256": "6c7dd60d7ba40d6f2040ef973a1272fb3327a51306e42494643eb0bf7718efcf",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.hasCompactFixedSupport_id",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/FixedPoints/Support.lean",
+  "kind": "theorem",
+  "line": 56,
+  "labels": [
+   "prop:fixed-support"
+  ],
+  "sha256": "6d0c703a32805cc4bbb96981a16e75d6e8861f8b7ced55311edbd9e971d2ab2e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.injective_iff_iterate_factorial_card_eq_id",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Lemmas.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "prop:periodic-finite"
+  ],
+  "sha256": "a85154d84451b6b8453191c663ab36b5b2684b29b17b0d573aae86d1bb8f47c0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.injective_iff_periodicPts_eq_univ",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Lemmas.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "prop:periodic-finite"
+  ],
+  "sha256": "e95b592b3e41884c050275024408b1f4d26990305ce96c82ad8ce453a883bc77",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.inter_subset_fixedPoints_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/FixedPoints/Defs.lean",
+  "kind": "theorem",
+  "line": 50,
+  "labels": [
+   "prop:fixed-points"
+  ],
+  "sha256": "28ea685f6e2e6041f0fe63a15ae09566a76a5d9073592fe2b1c96a8e91498114",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.invOn_fixedPoints_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/FixedPoints/Basic.lean",
+  "kind": "theorem",
+  "line": 116,
+  "labels": [
+   "prop:fixed-points"
+  ],
+  "sha256": "96057f27c0d667a4371c7d401ff4389559f6920d012252c2659d68e0d9d79853",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.isPeriodicPt_iff_minimalPeriod_dvd",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 359,
+  "labels": [
+   "thm:minimal-period"
+  ],
+  "sha256": "c191909058d531dbdf091b571e5a61901401a3efc2e1cef0faab1bec4b976d7a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.iterate_injOn_Iio_minimalPeriod",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 316,
+  "labels": [
+   "thm:minimal-period"
+  ],
+  "sha256": "68b8b965d4b315aa37811afee7227883eb7d2f3cec9590010897387def81f4a3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.iterate_mod_minimalPeriod_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 266,
+  "labels": [
+   "thm:minimal-period"
+  ],
+  "sha256": "7d95d245f14b1ded3f914ba8deed36f60edce17c07447b980bc8bfed7074b87a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.mem_periodicPts_iff_isPeriodicPt_factorial_card",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Lemmas.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "prop:periodic-finite"
+  ],
+  "sha256": "f807bba7e599a82d013b3494f1ef1a9805d04e6fcf419e50e7437be17eefcd53",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.minimalPeriod",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "def",
+  "line": 245,
+  "labels": [
+   "def:periodic-point"
+  ],
+  "sha256": "fcbc5a66ee0893d6cdeb2c454b8fc34d4904d8739d9e487caa57db4fab9087c6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.minimalPeriod_apply_iterate",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 294,
+  "labels": [
+   "thm:minimal-period"
+  ],
+  "sha256": "a66f7e6eb7352c4fbe3f70301c1a95058d22e93b920340001a88c2a9d4d8d9a0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.minimalPeriod_eq_one_iff_isFixedPt",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 329,
+  "labels": [
+   "thm:minimal-period"
+  ],
+  "sha256": "e75762d3b864125702eb7d483d8f48abc1d3529509f5206031932d58a7a38f37",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.minimalPeriod_eq_prime_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Lemmas.lean",
+  "kind": "theorem",
+  "line": 39,
+  "labels": [
+   "thm:minimal-period"
+  ],
+  "sha256": "54235bf491bf6758e3de1a57e5750b5fe5d36b899fd57e89328aee44f6400fd4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.minimalPeriod_iterate_eq_div_gcd",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 388,
+  "labels": [
+   "prop:minimal-period-operations"
+  ],
+  "sha256": "bcf82d0df55c2043eaa4bd4ddbcac3e4bf7f9a3d8473d16461a8329eec108b52",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.minimalPeriod_le_card",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Lemmas.lean",
+  "kind": "theorem",
+  "line": 113,
+  "labels": [
+   "prop:periodic-finite"
+  ],
+  "sha256": "d518888351ee539e374988477ea3a73309331b6b97a7dc6cd017e580a3c22f0b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.minimalPeriod_piMap_fintype",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Lemmas.lean",
+  "kind": "theorem",
+  "line": 178,
+  "labels": [
+   "prop:minimal-period-operations"
+  ],
+  "sha256": "9397ddeda340db4335ca24a461ab4d07101a326105183a8f7ec1624d90421c09",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.minimalPeriod_pos_iff_mem_periodicPts",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 280,
+  "labels": [
+   "thm:minimal-period"
+  ],
+  "sha256": "5168e6754d1972b1c1a3296cad3c7022ec5569144f20d780fc28fdfd2d6be01c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.minimalPeriod_prodMap",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Lemmas.lean",
+  "kind": "theorem",
+  "line": 155,
+  "labels": [
+   "prop:minimal-period-operations"
+  ],
+  "sha256": "3071827bc3ba34cd5c3b6af209fcf5f36a91e9ab7c791c6122d15991c6cf06fd",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.periodicPts",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "def",
+  "line": 199,
+  "labels": [
+   "def:periodic-point"
+  ],
+  "sha256": "06e1395ed488d9b22d55239ee9a0027bd3a9a51d3703da732b2545aead44a59b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.ptsOfPeriod",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "def",
+  "line": 180,
+  "labels": [
+   "def:periodic-point"
+  ],
+  "sha256": "9de34b43ba0a5c60150c3186abc23717a59e8614d1910cb33270cf68f5eb3b23",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsClosed.exists_nat_bool_injection_of_not_countable",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Perfect.lean",
+  "kind": "theorem",
+  "line": 136,
+  "labels": [
+   "cor:uncountable-polish"
+  ],
+  "sha256": "2d16353317098dd0974c42d43857b23883dfc65dac0663dc79a1519d7311a0e4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsClosed.isGδ",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/GDelta.lean",
+  "kind": "theorem",
+  "line": 107,
+  "labels": [
+   "prop:closed-gdelta"
+  ],
+  "sha256": "a221167a449cb22e827fd3e488826fd28852bb888408042c4fca7a3152c86672",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsClosed.isNowhereDense_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 241,
+  "labels": [
+   "prop:nowhere-dense"
+  ],
+  "sha256": "f0bb5d0bf1f812ad3796ffc9d2ddfee0217c5bfbd73d9ea6062aa4a3dae00181",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.exists_finite_cover_smul",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Minimal.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "prop:minimal-action"
+  ],
+  "sha256": "7cf799552e8499d94717219eac59df5224edea6b0c8ec1e5253861559c630dd8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGδ",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "def",
+  "line": 65,
+  "labels": [
+   "def:gdelta"
+  ],
+  "sha256": "2dc75d11c2651dedc92c9cf5e01077673ac59d8b3528cd08c5380ee57e0e1549",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGδ.baireSpace_of_dense",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 86,
+  "labels": [
+   "prop:baire-subspaces"
+  ],
+  "sha256": "829a14f4c1c26a763e3f5873c925d3af65750ffc855cb2398a8333a6130fa997",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGδ.baireSpace_of_t2Space_locallyCompactSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/LocallyCompactRegular.lean",
+  "kind": "theorem",
+  "line": 66,
+  "labels": [
+   "thm:baire-locally-compact"
+  ],
+  "sha256": "da5b1c34a3ee3dfc63737e2e5a8588b03bbc8e4d6c4a6f1f5781f1473eb7e782",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGδ.biInter",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "theorem",
+  "line": 113,
+  "labels": [
+   "prop:gdelta-operations"
+  ],
+  "sha256": "97eee10e03cbfebe3bf3368624da77922c3a763c9ff51b1792230bb3ac48f579",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGδ.biUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "theorem",
+  "line": 147,
+  "labels": [
+   "prop:gdelta-operations"
+  ],
+  "sha256": "b3b3c0f43d5916e4ee3619ed2c7321fa2b13aedc91ef6a77febdfd1c7b94251e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGδ.compl_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/GDelta.lean",
+  "kind": "theorem",
+  "line": 34,
+  "labels": [
+   "prop:gdelta-t1"
+  ],
+  "sha256": "27940f154425a2956c9961d08069876dd7bdaa5482c6acda596f3a874e897d8e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGδ.dense_biUnion_interior_of_closed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 251,
+  "labels": [
+   "thm:baire-closed-cover"
+  ],
+  "sha256": "cf517d7b9c5a8af0f3e063d881f8d6c962a77ffae83b1626cd0269c334319d98",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGδ.dense_iUnion_interior_of_closed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 234,
+  "labels": [
+   "thm:baire-closed-cover"
+  ],
+  "sha256": "e0b4290e11446ae0deb359666c9874dbe86d24ed4d8947746825ec3d8f60eaae",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGδ.dense_sUnion_interior_of_closed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 260,
+  "labels": [
+   "thm:baire-closed-cover"
+  ],
+  "sha256": "999f49e403e3e8357facc8e8ebded4054b6a5da7e7dc8bab1358f27b51d7f678",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGδ.iInter",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "prop:gdelta-operations"
+  ],
+  "sha256": "f87162931793fbae072435063cba65c46c0b3a25091669a7b991944f8f141f04",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGδ.iUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "theorem",
+  "line": 153,
+  "labels": [
+   "prop:gdelta-operations"
+  ],
+  "sha256": "b9e66c7e6a3e907ae896751f61adcb65a20491df1ee015901bfb4138896d5705",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGδ.inter",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "theorem",
+  "line": 125,
+  "labels": [
+   "prop:gdelta-operations"
+  ],
+  "sha256": "1c8d92696b1f56c290942acf50c5e5afb3f7157caca906ce9993a5247e05fb15",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGδ.preimage",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "theorem",
+  "line": 157,
+  "labels": [
+   "prop:gdelta-operations"
+  ],
+  "sha256": "d8e73008f09d667c4525c4abf57ed7a207a5d6de9fa83f8c1d10386afd8f78f0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGδ.sInter",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "theorem",
+  "line": 121,
+  "labels": [
+   "prop:gdelta-operations"
+  ],
+  "sha256": "723e7b9ae1b8402e34c33a7bbb8cb658cf2cdfe1c3c10e91776324a3b09cee93",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGδ.sUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "theorem",
+  "line": 139,
+  "labels": [
+   "prop:gdelta-operations"
+  ],
+  "sha256": "656237472cfd51813488019fda1643e5a1c78302780b972a8554ba68ecbf3099",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGδ.setOfPred_continuousAt",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/MetrizableSpace.lean",
+  "kind": "theorem",
+  "line": 54,
+  "labels": [
+   "prop:continuity-gdelta"
+  ],
+  "sha256": "8fe6e6e40aa6670faf5be5f79cb6bdae34849ad8e7898312f53b66ceeacdf8ec",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGδ.singleton",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/GDelta.lean",
+  "kind": "theorem",
+  "line": 50,
+  "labels": [
+   "prop:gdelta-t1"
+  ],
+  "sha256": "be67b41353cec3b68c6179721fd16fb9993e6cb7c0713a99eabae7cd9195bdee",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGδ.union",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "theorem",
+  "line": 130,
+  "labels": [
+   "prop:gdelta-operations"
+  ],
+  "sha256": "ed042d3371f142967460ccf8515e16bdb502da0900482e1c700ba5a58c6cf299",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsMeagre",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "def",
+  "line": 293,
+  "labels": [
+   "def:baire-property"
+  ],
+  "sha256": "ba3a58e267a1d8866b0b6cda6d9d1989489efe93efa9c94ff8e88fa6342e9c87",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsMeagre.baireMeasurableSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/BaireMeasurable.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "prop:baire-property"
+  ],
+  "sha256": "68989da934f9e24a3b3789d310263795264caef031e3a28cf98bf1840e871d3b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsMeagre.empty",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 296,
+  "labels": [
+   "prop:meagre"
+  ],
+  "sha256": "c28478be86722950103b9dc67a43a3301a27b939f42abec4e5067c2fe02e09e7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsMeagre.image_val",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 381,
+  "labels": [
+   "prop:meagre"
+  ],
+  "sha256": "9ef74a1fc6b80796c4deeb5a40f11ffb4466f5dd0a856f9b7173b5b1d8ae49da",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsMeagre.mono",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 302,
+  "labels": [
+   "prop:meagre"
+  ],
+  "sha256": "3af0fdb9508648e389ba399785e2a7fe273d65c6ef8ce844fd2ab34ac293c64b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsMeagre.preimage_of_isOpenMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/BaireMeasurable.lean",
+  "kind": "theorem",
+  "line": 196,
+  "labels": [
+   "prop:meagre"
+  ],
+  "sha256": "83f643e2940994a3150ab9849fd147e1d73511c546c829d7eae0ebac0e380811",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsMeagre.union",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 310,
+  "labels": [
+   "prop:meagre"
+  ],
+  "sha256": "3c33a1167734bbfd3faf44b4961aad270c7f3fde6e1d4d812a74d4d5f4391360",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsNowhereDense",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "def",
+  "line": 204,
+  "labels": [
+   "def:nowhere-dense"
+  ],
+  "sha256": "a9d46fd8f4e8f17ed1ca5212452af9a237f8b126cc74463c97452563df314d78",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsNowhereDense.biUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 225,
+  "labels": [
+   "prop:nowhere-dense"
+  ],
+  "sha256": "5b2349574d37a4f8a20afcf8a33db1e38d36d5a33b8f3a9724f89394f860736e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsNowhereDense.closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 246,
+  "labels": [
+   "prop:nowhere-dense"
+  ],
+  "sha256": "1c55677c6b037fefe344cc0c38d6c09848b007160e725443dbff25c041afc03b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsNowhereDense.iUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 235,
+  "labels": [
+   "prop:nowhere-dense"
+  ],
+  "sha256": "84697c6ef6c5f3368ee6598f16ab69e73217f3165bdc9330ab3a408d093662e0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsNowhereDense.image_val",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 287,
+  "labels": [
+   "prop:nowhere-dense"
+  ],
+  "sha256": "52c538a86a3bf2800df8d6d34a15a9723b26f013cb4e4c3e2c43b0d7f74a062c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsNowhereDense.isMeagre",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 356,
+  "labels": [
+   "prop:meagre"
+  ],
+  "sha256": "e5ee4103dde3d3327530b64f481d0789d1aa277abf39b4fac77a2b09649a271b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsNowhereDense.mono",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 213,
+  "labels": [
+   "prop:nowhere-dense"
+  ],
+  "sha256": "7a3624fcd2d026eb3a33e4cf8edab424330da91f57557b0bdda628ecf81bbbfb",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsNowhereDense.subset_of_closed_isNowhereDense",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 251,
+  "labels": [
+   "prop:nowhere-dense"
+  ],
+  "sha256": "5d8207cee88710d0a269bcd1c842e30f2f51ca41e0a9f2b340f5ad391824ac1e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsNowhereDense.union",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 217,
+  "labels": [
+   "prop:nowhere-dense"
+  ],
+  "sha256": "66f295506aa53ffb4271de8bc477563800047df300fb5954a837b2d8c7b76c40",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsOpen.baireMeasurableSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/BaireMeasurable.lean",
+  "kind": "theorem",
+  "line": 103,
+  "labels": [
+   "prop:baire-property"
+  ],
+  "sha256": "bcdb24bff2bab2663eb751f5e4b0b85588006cbbfacdeca94fb575a10554fdd1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsOpen.baireSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 127,
+  "labels": [
+   "prop:baire-subspaces"
+  ],
+  "sha256": "7e1876dd5dcec9c5442872db1506cdc217eb22bf7374db1a5e5a9eff78528b0a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsOpen.dense_of_preimage_smul_invariant",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Transitive.lean",
+  "kind": "theorem",
+  "line": 96,
+  "labels": [
+   "prop:topologically-transitive"
+  ],
+  "sha256": "c79be6c7b0c89d6c035a5f62308b3ce20e714c2d7a25ebff61ef1d060fea3804",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsOpen.exists_smul_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Minimal.lean",
+  "kind": "theorem",
+  "line": 63,
+  "labels": [
+   "prop:minimal-action"
+  ],
+  "sha256": "7df64285e91b2fb9af51bb5cfafa47f21898b1983b605e7763f331dcc37383da",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsOpen.iUnion_preimage_smul",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Minimal.lean",
+  "kind": "theorem",
+  "line": 68,
+  "labels": [
+   "prop:minimal-action"
+  ],
+  "sha256": "586fcc28511d3059356cd9d32ac7543ed27c8e0fd820df5bbe8206333c9db889",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsOpen.iUnion_smul",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Minimal.lean",
+  "kind": "theorem",
+  "line": 73,
+  "labels": [
+   "prop:minimal-action"
+  ],
+  "sha256": "dfa5313d1e95d2c447593858281d5d16cec26beaac2411e77994fdc65a6b0fcd",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsOpen.isGδ",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "theorem",
+  "line": 69,
+  "labels": [
+   "prop:gdelta-operations"
+  ],
+  "sha256": "0d95e329313fa0091cd440c28e5cd303b7872eed56b02b413a38c654857ee35d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsOpen.perfect_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Perfect.lean",
+  "kind": "theorem",
+  "line": 142,
+  "labels": [
+   "prop:perfect-space"
+  ],
+  "sha256": "80eff7efc180587fa339fd22ad0dac4a60bf4b118828dbc9ec79b4fa1fc8f1ae",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsOpen.preperfect",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Perfect.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "prop:perfect-space"
+  ],
+  "sha256": "c6ca81332dba161bacc8f01bab643a4c3cf18383c5fe8b57f3627beb15c39b8e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsOpenQuotientMap.baireSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 131,
+  "labels": [
+   "prop:baire-subspaces"
+  ],
+  "sha256": "a5dcde159f17a28d0234def6e2144b248c5bc2698111063821f842318eae13b3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsPreconnected.preperfect_of_nontrivial",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Perfect.lean",
+  "kind": "lemma",
+  "line": 192,
+  "labels": [
+   "prop:perfect-space"
+  ],
+  "sha256": "374f345798b042549adc23e05ecfbd184d6c082d88fcb07ba13ece38690acfce",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsSemisimpleRing",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/SimpleModule/Basic.lean",
@@ -686,6 +3066,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasurableSet.baireMeasurableSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/BaireMeasurable.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "prop:baire-property"
+  ],
+  "sha256": "f14e7ead6196d3eb8c732e6602fa92cc8093ee30132443bfeab583debcc0ac20",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasurableSet.residualEq_isOpen",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/BaireMeasurable.lean",
+  "kind": "theorem",
+  "line": 158,
+  "labels": [
+   "prop:baire-property"
+  ],
+  "sha256": "1532ee648f3af708383f844dc30b053be26bd90cf96c81508f5390272bde07d4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MonoidAlgebra.Submodule.exists_isCompl",
   "source": "mathlib",
   "file": "Mathlib/RepresentationTheory/Maschke.lean",
@@ -712,6 +3118,345 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MulAction.IsMinimal",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Minimal.lean",
+  "kind": "class",
+  "line": 40,
+  "labels": [
+   "def:minimal",
+   "def:minimal-action"
+  ],
+  "sha256": "83bf992cf1c0153d23177410a30619832e35d0326edc40779666a30d3fb0440c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.IsTopologicallyTransitive",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Transitive.lean",
+  "kind": "class",
+  "line": 40,
+  "labels": [
+   "def:minimal-action"
+  ],
+  "sha256": "76aefa05921d35331dc71e02cc32c1e761e4e132d8b6fa89ca43826647a7eabe",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.isMinimal_of_pretransitive",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Minimal.lean",
+  "kind": "instance",
+  "line": 58,
+  "labels": [
+   "prop:minimal-action"
+  ],
+  "sha256": "cc93baa5d0d6404ca9a299863bd94cad59a7ea172e2101edcce944a58ddf469b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.isTopologicallyTransitive_iff_dense_iUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Transitive.lean",
+  "kind": "theorem",
+  "line": 61,
+  "labels": [
+   "prop:topologically-transitive"
+  ],
+  "sha256": "d9311bbdb074b0a62cfd87ec232fefb13cb174278ff3ba84c8e7a827ecb76e08",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.isTopologicallyTransitive_iff_dense_iUnion_preimage",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Transitive.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "prop:topologically-transitive"
+  ],
+  "sha256": "32a309d5a14d90e698cb455d2c54c48a7d6ee3e6614d257c638489e843547b44",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.isTopologicallyTransitive_iff_dense_of_preimage_invariant",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Transitive.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "prop:topologically-transitive"
+  ],
+  "sha256": "7b9e9c6744b0cf9208cf83610833885db7abe997b6939cc2bc5bfeee52b4e20d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.isTopologicallyTransitive_of_isMinimal",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Transitive.lean",
+  "kind": "instance",
+  "line": 118,
+  "labels": [
+   "prop:topologically-transitive"
+  ],
+  "sha256": "7e5fc32c444f6bf19baf6385a2943ab600085c3389d71a8b0e28e717efdfd109",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.period",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "def",
+  "line": 557,
+  "labels": [
+   "prop:action-period"
+  ],
+  "sha256": "fba58a0667fed855f7e1778c0d46dda753208ecd4bb5003bba0ac33ac7f9e364",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.period_eq_minimalPeriod",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 562,
+  "labels": [
+   "prop:action-period"
+  ],
+  "sha256": "bb1fc3d06a0a80942730b8e80497c99e93a6b2ba21ba2185f2ab2de2f136d7c2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.pow_smul_eq_iff_period_dvd",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 584,
+  "labels": [
+   "prop:action-period"
+  ],
+  "sha256": "d9e3a27cb85f4c0faa18d8363bda4c10e8a7cce678ef78bcd46476abda7d3f4c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.zpow_smul_eq_iff_period_dvd",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 589,
+  "labels": [
+   "prop:action-period"
+  ],
+  "sha256": "faf2d8aed6a5995de976b5bfaff84e50f77dce26fea881cf740831714b470f78",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Perfect",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Perfect.lean",
+  "kind": "structure",
+  "line": 84,
+  "labels": [
+   "def:perfect-set"
+  ],
+  "sha256": "28719bc1ccc2552a46c61eca267e18e58771558857cd4374cd2d9dd4b552ebb5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Perfect.closure_nhds_inter",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Perfect.lean",
+  "kind": "theorem",
+  "line": 161,
+  "labels": [
+   "prop:preperfect-basic"
+  ],
+  "sha256": "b0f100a9c5daef0262ae1014cc9884b0c82bde8a97b10b6c50adde5cd4f54142",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Perfect.exists_nat_bool_injection",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Perfect.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "thm:perfect-cantor"
+  ],
+  "sha256": "54b3f0781606418ca1f46d5faef79a7e379e89a55b8d985d9576a00f029c2c90",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Perfect.small_diam_splitting",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Perfect.lean",
+  "kind": "theorem",
+  "line": 61,
+  "labels": [
+   "lem:perfect-small-diam-splitting"
+  ],
+  "sha256": "d145001782d6a53980364eafd22f0c2b08626e6e7124ca0cfaebf4f9933aca4c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Perfect.splitting",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Perfect.lean",
+  "kind": "theorem",
+  "line": 171,
+  "labels": [
+   "lem:perfect-splitting"
+  ],
+  "sha256": "746d1bc82d05a7c7229cc06224fe19ab370daec640703f3b3c38102e94400463",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PerfectSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Perfect.lean",
+  "kind": "class",
+  "line": 103,
+  "labels": [
+   "def:perfect-set"
+  ],
+  "sha256": "402c15db33176e155c410f3331e7f78ec844cd8a633955a88b9eea54411e0d85",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PerfectSpace.univ_perfect",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Perfect.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "def:perfect-set"
+  ],
+  "sha256": "e2449f35322081f461822f415b3f4f0cabf25b77f1a5d78f12f25910cde3560e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PerfectlyNormalSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/GDelta.lean",
+  "kind": "class",
+  "line": 65,
+  "labels": [
+   "prop:closed-gdelta"
+  ],
+  "sha256": "f70579858ca2619bd12476f2fcb2b7d4f93f3401ac1f9dca4e1281edd876b4db",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Preperfect",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Perfect.lean",
+  "kind": "def",
+  "line": 77,
+  "labels": [
+   "def:preperfect"
+  ],
+  "sha256": "b0bb95d74b865731d23b90cb80fb298a2f21a4dc2e7ecc982d6ab6daa87b9d14",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Preperfect.open_inter",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Perfect.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "prop:preperfect-basic"
+  ],
+  "sha256": "a5d8980327190151f8b7d99681cdf2c1e86a355d706eda411e1d55760d7edfd5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Preperfect.perfect_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Perfect.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "prop:preperfect-basic"
+  ],
+  "sha256": "cf6ede9d3c3e8059cb9a6256af205b5ae7aac5f1b4c529321f8c691ac006c0cc",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Set.Countable.isGδ_compl",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/GDelta.lean",
+  "kind": "theorem",
+  "line": 37,
+  "labels": [
+   "prop:gdelta-t1"
+  ],
+  "sha256": "3b4a48213ca1d4c2a2977ff4ffffb0761c6e6eb753a4fd75b72bd223a1b5530f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Set.Finite.dense_sInter",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 61,
+  "labels": [
+   "lem:finite-dense-open"
+  ],
+  "sha256": "b507ea134b3a405a17f5f0d12fa1dc0ed659b8220fec86722c87267bc5fc92ce",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Set.Finite.isGδ",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/GDelta.lean",
+  "kind": "theorem",
+  "line": 56,
+  "labels": [
+   "prop:gdelta-t1"
+  ],
+  "sha256": "7f143ad37a3784916dfd49d6fe940c9f3a0a29888babcefc9fd7a15d2fa9207c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Set.Finite.isGδ_compl",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/GDelta.lean",
+  "kind": "theorem",
+  "line": 41,
+  "labels": [
+   "prop:gdelta-t1"
+  ],
+  "sha256": "8d3bbd83cd6fe73eaa653907340029287b46b4b90aa6de634bdcde22733d4cc2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Submodule.eq_bot_of_le_smul_of_le_jacobson",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Nakayama.lean",
@@ -721,6 +3466,45 @@
    "thm:nakayama"
   ],
   "sha256": "8fd36633c41babce76f0a594de20644a06d277dc929147e6ee9924f4e8437bad",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsInducing.isMeagre_image",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 367,
+  "labels": [
+   "prop:meagre"
+  ],
+  "sha256": "7747989fbeab88ac8cb67f9cc61151a75c30f1e5b5d8bb569f54d3d3e33c20f7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsInducing.isNowhereDense_image",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 280,
+  "labels": [
+   "prop:nowhere-dense"
+  ],
+  "sha256": "5de35b718efcc4d92d1024873cb163f31834194adfc9f0f9ce00b2c7fca32dec",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsOpenEmbedding.baireSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "prop:baire-subspaces"
+  ],
+  "sha256": "f67587208431158695413dd6d5401d8dc30967ebcb27eabf4879da6d26cc4ea0",
   "group": 2,
   "review": "Mathlib"
  },
@@ -738,6 +3522,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "accPt_iff_nhds",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ClusterPt.lean",
+  "kind": "theorem",
+  "line": 209,
+  "labels": [
+   "def:accumulation-point"
+  ],
+  "sha256": "0c717dd970947366459f864535b89bf75d0b8600445e30065826e7d12cca7e55",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "baireSpace_iff_interior_iUnion_eq_empty",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 49,
+  "labels": [
+   "prop:baire-space-equivalences"
+  ],
+  "sha256": "aa18c17d77fc16049206bf3903fc1267c7da5be3b4c50311fa8b576ca3af614a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "baire_of_finite",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "lem:finite-dense-open"
+  ],
+  "sha256": "22c361605afbb1901481cd96455904485b9c4475d4a96a0f6800385b50a141ea",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "banach_steinhaus",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Operator/BanachSteinhaus.lean",
@@ -747,6 +3570,110 @@
    "thm:uniform-boundedness"
   ],
   "sha256": "402f292a1ae944ae46cf129bc67429888d807a2041fad9e6ce2298fe0ceccf3e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cantorSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/CantorSet.lean",
+  "kind": "def",
+  "line": 57,
+  "labels": [
+   "def:cantor-set"
+  ],
+  "sha256": "5dbaf682afd6862c4de41b90b5c433d813c2e1c0516d3564d6e841c31b41e78d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cantorSetEquivNatToBool",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/CantorSet.lean",
+  "kind": "def",
+  "line": 323,
+  "labels": [
+   "thm:cantor-set-homeomorphic"
+  ],
+  "sha256": "8855370925f159028aedfa704a12ac2047eb7faf2a53b51ac73c62043bf141ed",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cantorSetHomeomorphNatToBool",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/CantorSet.lean",
+  "kind": "def",
+  "line": 345,
+  "labels": [
+   "thm:cantor-set-homeomorphic"
+  ],
+  "sha256": "eb48b4b50d5aac75b7a12da3dfac885bc0b07b53cd4c4d8a69c0815ef75d52d6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cantorSet_eq_union_halves",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/CantorSet.lean",
+  "kind": "theorem",
+  "line": 105,
+  "labels": [
+   "prop:cantor-set-basic"
+  ],
+  "sha256": "de792bf53603ab806459ce9dd67a5066024c644f366a3a8530a7aff7f1f383d3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cantorSet_eq_zero_two_ofDigits",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/CantorSet.lean",
+  "kind": "theorem",
+  "line": 305,
+  "labels": [
+   "thm:cantor-set-ternary"
+  ],
+  "sha256": "36b0b78c51189fb5d14cdb51f420302b9e534adee852bdf197c069be329df49f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cantorSet_subset_unitInterval",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/CantorSet.lean",
+  "kind": "lemma",
+  "line": 101,
+  "labels": [
+   "prop:cantor-set-basic"
+  ],
+  "sha256": "e05e02d6105a74f016f31086dc122978fb317afbd173b38a6e0ff67ea2ffec3b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cantorSpaceHomeomorphNatToCantorSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/CantorSet.lean",
+  "kind": "def",
+  "line": 350,
+  "labels": [
+   "prop:cantor-space-power"
+  ],
+  "sha256": "833eaea7c7a424058babb3928dbde227a70515094a6ad79f485ba5e0adca916b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cantorToTernary_ne_one",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/CantorSet.lean",
+  "kind": "theorem",
+  "line": 252,
+  "labels": [
+   "thm:cantor-set-ternary"
+  ],
+  "sha256": "346d6ebeb982e65c5695fc4239336014aa90ef215016c2ad6d81500a5a3b017a",
   "group": 2,
   "review": "Mathlib"
  },
@@ -764,15 +3691,251 @@
   "review": "Mathlib"
  },
  {
+  "decl": "closure_residualEq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/BaireMeasurable.lean",
+  "kind": "theorem",
+  "line": 77,
+  "labels": [
+   "lem:locally-closed-boundary"
+  ],
+  "sha256": "ad86c1c45e4b9a6777fabe431a05ebdde907f2ad6ff0c770966adb97e620b737",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "coborder_mem_residual",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/BaireMeasurable.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "lem:locally-closed-boundary"
+  ],
+  "sha256": "87c84f05ffe0b60a7118754ac04336e9699f417674cca25c09bbc8a354ad7a7c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "countableInterFilter_residual",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "instance",
+  "line": 176,
+  "labels": [
+   "prop:comeagre"
+  ],
+  "sha256": "f538dd6c369b2b4de6a515249a6e0394d00415ccaa04089dcaf6f395953a6608",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "dense_biInter_of_Gδ",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 220,
+  "labels": [
+   "prop:baire-countable"
+  ],
+  "sha256": "26c9dd827cfd4d28745606ba99f4f98a8076274dbd1a6ec5fd6fac304973886d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "dense_biInter_of_isOpen",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 155,
+  "labels": [
+   "prop:baire-countable"
+  ],
+  "sha256": "463cd7afbdcb185dc6f0ffa165d47daa0f81af5beaac7457a694b6fc8ee4f2cb",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "dense_biUnion_interior_of_closed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 267,
+  "labels": [
+   "thm:baire-closed-cover"
+  ],
+  "sha256": "6a04f8ee48bf8bdf5f51ffaece9ef65a590860a492d9180b731c41d7542e4dd1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "dense_coborder",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyClosed.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "lem:locally-closed-boundary"
+  ],
+  "sha256": "6a5b686c711d7132c63329ecd6cd99760ee3d7cc3324bedfb5f2d829babe5fc4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "dense_iInter_of_Gδ",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 214,
+  "labels": [
+   "prop:baire-countable"
+  ],
+  "sha256": "bc73e8e33cb3bc28021de2c1b2951c866a675a9946a9c0adbd208a1e2de1bd7b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "dense_iInter_of_isOpen",
   "source": "mathlib",
   "file": "Mathlib/Topology/Baire/Lemmas.lean",
   "kind": "theorem",
   "line": 167,
   "labels": [
+   "prop:baire-countable",
    "thm:baire-category"
   ],
   "sha256": "48740e9047d406eee00079f5dc5b4c58bca3e3623c7768df150ce85e90dd2d0b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "dense_iInter_of_isOpen_nat",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 77,
+  "labels": [
+   "prop:baire-countable"
+  ],
+  "sha256": "91b3705fbe28ca89f8d52876e9678d600611b7874574a0f4a93715494327dd98",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "dense_iUnion_interior_of_closed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 279,
+  "labels": [
+   "thm:baire-closed-cover"
+  ],
+  "sha256": "c12e14af3a8a8f13d3343a513d8e0c8678c732da69435e8239bfec7fe04550b0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "dense_of_mem_residual",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 192,
+  "labels": [
+   "prop:baire-space-equivalences"
+  ],
+  "sha256": "32eb53e1990e17e5d13e7de742b0d15b866778538e2a225421cd42263b030138",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "dense_of_nonempty_smul_invariant",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Minimal.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "prop:minimal-action"
+  ],
+  "sha256": "4dc2f8dc7a768b9954c413b555135b7dfe5d4a090f1af619b59d163d34eae157",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "dense_sInter_of_Gδ",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 207,
+  "labels": [
+   "prop:baire-countable"
+  ],
+  "sha256": "e0b6f0269c33e0ceb0b295b25a01b105c152180f295b7da1bdf3dde206efe339",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "dense_sInter_of_isOpen",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "prop:baire-countable"
+  ],
+  "sha256": "79718060dc769354ddf986ec80a204d40e3dbfc889d54b692dfa8c30ceb8afe5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "dense_sUnion_interior_of_closed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 273,
+  "labels": [
+   "thm:baire-closed-cover"
+  ],
+  "sha256": "83c8c781470d788cc3137fef90f9c6de4f485081b91e6172eb36febfe8294b54",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "eq_empty_or_univ_of_smul_invariant_closed",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Minimal.lean",
+  "kind": "theorem",
+  "line": 94,
+  "labels": [
+   "prop:minimal-action"
+  ],
+  "sha256": "68b2077770fda9a70d94a8ae58498b0587a1e04127818c0e3c65ca076127fd5d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "eventually_residual",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 187,
+  "labels": [
+   "prop:baire-comeagre"
+  ],
+  "sha256": "ffb75593d5d833b07b59117bf8ef349307a87dd5c753206aa8888ffd7b75bc7b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "exists_countable_union_perfect_of_isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Perfect.lean",
+  "kind": "theorem",
+  "line": 224,
+  "labels": [
+   "thm:cantor-bendixson",
+   "thm:cantor-bendixson-second-countable"
+  ],
+  "sha256": "38927e2890528f544a3f045cd3a7a97484fd3301313ac121a275025a646dca42",
   "group": 2,
   "review": "Mathlib"
  },
@@ -786,6 +3949,19 @@
    "thm:hahn-banach"
   ],
   "sha256": "0cd1605d6938ac84e1f4ada766fdd90cb77b6d845dc36d812107b66d23e30cec",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "exists_perfect_nonempty_of_isClosed_of_not_countable",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Perfect.lean",
+  "kind": "theorem",
+  "line": 259,
+  "labels": [
+   "cor:perfect-subset-closed"
+  ],
+  "sha256": "73197a2b06c41a63a64a9b418325036091826e053dc74c1d2fd3a54d1fd9535b",
   "group": 2,
   "review": "Mathlib"
  },
@@ -816,6 +3992,267 @@
   "review": "Mathlib"
  },
  {
+  "decl": "interior_biUnion_of_isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 160,
+  "labels": [
+   "prop:baire-countable"
+  ],
+  "sha256": "c47a535a85ed3a7652030c874262d49da8d5c6d2a384fdede82409aff75e0676",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "interior_iUnion_eq_empty_of_isClosed_nat",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 81,
+  "labels": [
+   "prop:baire-countable"
+  ],
+  "sha256": "351689f1472f024c424bab469c7460c30ea10c396c3fcc750578ea68c9afaca8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "interior_iUnion_of_isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 171,
+  "labels": [
+   "prop:baire-countable"
+  ],
+  "sha256": "a0682c087e1814a009da938c531bf83acdf40aaa9e0e499b3b188979ebdffc29",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "interior_sUnion_eq_empty_of_isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 147,
+  "labels": [
+   "prop:baire-countable"
+  ],
+  "sha256": "ed940662c0e74dcb718f0cc97e0c2b5d716c53ea0e516467523635c9f8d848fb",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isClosed_cantorSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/CantorSet.lean",
+  "kind": "lemma",
+  "line": 132,
+  "labels": [
+   "prop:cantor-set-basic"
+  ],
+  "sha256": "d2f136f8bdb41c094f63039a46dcfc2ea9bcbbeb6eb66e74e83fbc21fd15e689",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isClosed_fixedPoints",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/FixedPoints/Topology.lean",
+  "kind": "theorem",
+  "line": 42,
+  "labels": [
+   "prop:fixed-points"
+  ],
+  "sha256": "d219aaf2a2829318efaa1e348219b40ab9727133f5b501ad119d5031db954086",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isClosed_isNowhereDense_iff_compl",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 256,
+  "labels": [
+   "prop:nowhere-dense"
+  ],
+  "sha256": "589c5649f2d555bcb1d921122d5f6f2d911efc8a3923b75a3a930dda48dac92e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isClosed_preCantorSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/CantorSet.lean",
+  "kind": "lemma",
+  "line": 121,
+  "labels": [
+   "prop:cantor-set-basic"
+  ],
+  "sha256": "ac0d54627ef934e55412cf64440045162bbc445f0580b276ee6f1c73cbddeb51",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isCompact_cantorSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/CantorSet.lean",
+  "kind": "lemma",
+  "line": 136,
+  "labels": [
+   "prop:cantor-set-basic"
+  ],
+  "sha256": "64cf13012344258969b01fa41d3a62fd2334d892350eb81453888eec3ccd10ed",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isFixedPt_of_tendsto_iterate",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/FixedPoints/Topology.lean",
+  "kind": "theorem",
+  "line": 35,
+  "labels": [
+   "prop:fixed-points"
+  ],
+  "sha256": "20a21a55e711869560d40ffb81c3f478b0569edc621d6923bd2581e0e928fe19",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isGδ_iff_eq_iInter_nat",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 92,
+  "labels": [
+   "def:gdelta"
+  ],
+  "sha256": "7ba16b07bb64c9d68e060606b8a14db328a452944051948d731559b66feefd0d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isLocallyClosed_iff_isOpen_coborder",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyClosed.lean",
+  "kind": "lemma",
+  "line": 374,
+  "labels": [
+   "lem:locally-closed-boundary"
+  ],
+  "sha256": "fb4504eadb00e56e5949d06ee06272a7f1c0fd5694d1f54fe5bc6cf5080ff08b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isMeagre_biUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 320,
+  "labels": [
+   "prop:meagre"
+  ],
+  "sha256": "37942bd48856cb5d0eb72b5f86a08fa6fb224f3eea067e0239fbf43230c6f8ec",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isMeagre_iUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 315,
+  "labels": [
+   "prop:meagre"
+  ],
+  "sha256": "e166767bfd26270b5fa967e5641adf29c41c00291a6dfdbd592170851567a233",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isMeagre_iff_countable_union_isNowhereDense",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 329,
+  "labels": [
+   "def:baire-property",
+   "prop:comeagre"
+  ],
+  "sha256": "15275b76686b86e5d1ae76f2cc793b0720196c272332b7cb9697a04884d045be",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isMeagre_iff_eq_countable_union_isNowhereDense",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "theorem",
+  "line": 343,
+  "labels": [
+   "prop:meagre"
+  ],
+  "sha256": "5ce3dbd1a722ed96fb4bc5a0a4abbb651a0d743d69fa05b8be49243407de1967",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isMinimal_iff_isClosed_smul_invariant",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Minimal.lean",
+  "kind": "theorem",
+  "line": 100,
+  "labels": [
+   "prop:minimal-action"
+  ],
+  "sha256": "59bd456480d5802c5c5c8f1f7774601eb37ecedd61f9e877486921c6791fc0d9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isNowhereDense_empty",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 208,
+  "labels": [
+   "prop:nowhere-dense"
+  ],
+  "sha256": "560aa3f5740bd27bf603c6ebe55137adc19ffce0245588d83d49df72267b1d36",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isNowhereDense_iff_disjoint",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 267,
+  "labels": [
+   "prop:nowhere-dense"
+  ],
+  "sha256": "4081cf6913239314b1fd6abf129d39432300eeaaa92b706771bdb68c41b233df",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isOpen_singleton_iff_punctured_nhds",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Neighborhoods.lean",
+  "kind": "theorem",
+  "line": 273,
+  "labels": [
+   "def:accumulation-point"
+  ],
+  "sha256": "ed7f015dfd2a3b36f356f16d06241605c7acc528f2eeb29fa3518cfdc9d045dd",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "jacobson_density",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/SimpleModule/Basic.lean",
@@ -838,6 +4275,279 @@
    "thm:wedderburn-little"
   ],
   "sha256": "3df62372c05c896d6f5e507536c38bf829fe1e44eade899bdd0e7000e6a6e290",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "mem_residual",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 177,
+  "labels": [
+   "prop:baire-comeagre"
+  ],
+  "sha256": "2c2f7b54daa35721693aeb9f1ded6dd76921d22a7f6ffaaf1d31045da5809bdf",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "mem_residual_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "theorem",
+  "line": 191,
+  "labels": [
+   "prop:comeagre"
+  ],
+  "sha256": "142876245e98a77ccae3146b1a5f6986f654f0228f407bfee1f14f2a544de515",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "nonempty_interior_of_iUnion_of_closed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 287,
+  "labels": [
+   "thm:baire-closed-cover"
+  ],
+  "sha256": "44317f6ff88265757995807aa4f97d69b8a480a941cd370f18647b3f4720ef65",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "nonempty_of_not_isMeagre",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 351,
+  "labels": [
+   "prop:meagre"
+  ],
+  "sha256": "2bb2057fb4b2979346aff669b31ae26ead0ffe8c6f13851e0baba39f0abf34a2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "not_isMeagre_of_isGδ_of_dense",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 292,
+  "labels": [
+   "prop:baire-comeagre"
+  ],
+  "sha256": "8428c8f1c680ac674ba34dfbd50ce82001f5dd3d4b0c9c20973ad5dcaaf78598",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "not_isMeagre_of_isOpen",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 200,
+  "labels": [
+   "prop:baire-space-equivalences"
+  ],
+  "sha256": "40d6ace1223b9f22007d20f40ca38176def1e5756531cd50358d3bff1644c1fa",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "not_isMeagre_of_mem_residual",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Lemmas.lean",
+  "kind": "theorem",
+  "line": 300,
+  "labels": [
+   "prop:baire-comeagre"
+  ],
+  "sha256": "66eb6979e4f28cdf08bb6f5a83fc50a5c625dd28dc849e03e886ab91ba8aae63",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ofDigits_cantorToTernary",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/CantorSet.lean",
+  "kind": "theorem",
+  "line": 289,
+  "labels": [
+   "thm:cantor-set-ternary"
+  ],
+  "sha256": "ec66e7bb19492b7f13df37816dc24d71630d86c121f718f768270fe2e0edf000",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ofDigits_zero_two_sequence_mem_cantorSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/CantorSet.lean",
+  "kind": "theorem",
+  "line": 149,
+  "labels": [
+   "thm:cantor-set-ternary"
+  ],
+  "sha256": "ab0e7d66d09e19340528cc3b539f79156cbb9f008e88538bdb8d247203083cf7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ofDigits_zero_two_sequence_unique",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/CantorSet.lean",
+  "kind": "theorem",
+  "line": 170,
+  "labels": [
+   "thm:cantor-set-ternary"
+  ],
+  "sha256": "5d1230aee17cd95bcd59becd548d46c36ba01ebf33d6daaccfc7aaf0c7860162",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "perfectSpace_iff_forall_not_isolated",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Perfect.lean",
+  "kind": "theorem",
+  "line": 279,
+  "labels": [
+   "def:perfect-set"
+  ],
+  "sha256": "f1c0f2dae8d29267a205a46af84ac81d3a696a41f677a2aaa61bcc10a0a28097",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "preCantorSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/CantorSet.lean",
+  "kind": "def",
+  "line": 42,
+  "labels": [
+   "def:cantor-set"
+  ],
+  "sha256": "e04f1df7e0dcc30472d12d4eb007284fd6171b422022a8cd9dd6045935aa2b75",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "preCantorSet_antitone",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/CantorSet.lean",
+  "kind": "theorem",
+  "line": 92,
+  "labels": [
+   "prop:cantor-set-basic"
+  ],
+  "sha256": "208070160f31d0a27758ab510560ce765213b2161a354cdba11b57b1c166f543",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "preperfect_iff_nhds",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Perfect.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "def:preperfect"
+  ],
+  "sha256": "9612e6dc086b55042f0dff2aa666569fb55a2188faf2a03f5d7c84d826083659",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "preperfect_iff_perfect_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Perfect.lean",
+  "kind": "theorem",
+  "line": 147,
+  "labels": [
+   "thm:preperfect-iff-perfect-closure"
+  ],
+  "sha256": "8d97f8dbc3cdef65710da0322b75e2bf41a419b6487c2be6b8bb826ed1050428",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "quarter_mem_cantorSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/CantorSet.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "prop:cantor-set-basic"
+  ],
+  "sha256": "e2174404ec79cace07aa4ade982e412a3700bd424ff49be4d5b30c3004bbf0ff",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "residual",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "def",
+  "line": 173,
+  "labels": [
+   "def:baire-property"
+  ],
+  "sha256": "7b3ba2b0d335a7513125319a112e79e5825ffd0569216ccc9e2db3fc14c339d9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "residual_of_dense_Gδ",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "theorem",
+  "line": 184,
+  "labels": [
+   "prop:comeagre"
+  ],
+  "sha256": "81c82040da7fab0b6014e6027cd785d6bd85521905315f9ae13101d6ffc363d3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "residual_of_dense_open",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "theorem",
+  "line": 180,
+  "labels": [
+   "prop:comeagre"
+  ],
+  "sha256": "e4cb7e03cd8b4841584028908a2dd25a7de6557d088b29d72cecdc3fa75978e6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "smul_eq_self_of_preimage_zpow_eq_self",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/FixedPoints/Prufer.lean",
+  "kind": "theorem",
+  "line": 36,
+  "labels": [
+   "prop:invariant-under-power-preimage"
+  ],
+  "sha256": "47b66ad44f7eb39ad307a8d99f3b31365bfdea78a5aa830eb555cd8a8554ab34",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "zero_mem_cantorSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/CantorSet.lean",
+  "kind": "theorem",
+  "line": 90,
+  "labels": [
+   "prop:cantor-set-basic"
+  ],
+  "sha256": "5c26b287a234b949aadcee30ec9a02eda128ab0b0e50de7e167c316431660fef",
   "group": 2,
   "review": "Mathlib"
  },

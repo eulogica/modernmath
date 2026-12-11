@@ -10,3 +10,394 @@ thm:baire-category:
       defining property of a Baire space: a countable intersection of dense
       open sets is dense.
     checked: 2026-11-29
+
+def:gdelta:
+  - decl: [IsGδ, isGδ_iff_eq_iInter_nat]
+    match: definition
+    note: >-
+      IsGδ s says that s is the intersection ⋂₀ T of a countable set T of open
+      sets, which is the intersection of a countable family; the empty family
+      gives the whole space. isGδ_iff_eq_iInter_nat is the equivalence with
+      intersections of sequences of open sets.
+    checked: 2026-12-10
+
+prop:gdelta-operations:
+  - decl: [IsOpen.isGδ, IsGδ.iInter, IsGδ.sInter, IsGδ.biInter, IsGδ.inter, IsGδ.union, IsGδ.sUnion, IsGδ.biUnion, IsGδ.iUnion, IsGδ.preimage]
+    match: same
+    note: >-
+      Items (1) to (4) in order. Mathlib states (2) for a family indexed by a
+      countable type, for a countable set of sets and for a family indexed by a
+      countable subset, and (3) for two sets and for finite families in the
+      same three forms.
+    checked: 2026-12-10
+
+prop:gdelta-t1:
+  - decl: [Set.Countable.isGδ_compl, Set.Finite.isGδ_compl, IsGδ.compl_singleton, IsGδ.singleton, Set.Finite.isGδ]
+    match: same
+    note: >-
+      Item (1) is Set.Countable.isGδ_compl, for a T1Space, with the finite case
+      and the complement of a point as special cases; item (2) is
+      IsGδ.singleton and Set.Finite.isGδ, for a FirstCountableTopology that is
+      a T1Space.
+    checked: 2026-12-10
+
+prop:closed-gdelta:
+  - decl: [IsClosed.isGδ, PerfectlyNormalSpace]
+    match: general
+    note: >-
+      IsClosed.isGδ holds in every PerfectlyNormalSpace, a normal space in which
+      every closed set is Gδ. Mathlib registers every pseudometrizable space as
+      perfectly normal by an instance in Mathlib/Topology/GDelta/MetrizableSpace.lean,
+      so the declaration applies to every metrizable space.
+    checked: 2026-12-10
+
+prop:continuity-gdelta:
+  - decl: IsGδ.setOfPred_continuousAt
+    match: general
+    note: >-
+      For any map f from a topological space to a pseudometrizable space, the
+      set { x | ContinuousAt f x } is Gδ. The proof goes through a countable
+      basis of the uniformity of the target, not through the oscillation.
+    checked: 2026-12-10
+
+def:nowhere-dense:
+  - decl: IsNowhereDense
+    match: definition
+    note: >-
+      IsNowhereDense s says that interior (closure s) = ∅.
+    checked: 2026-12-10
+
+prop:nowhere-dense:
+  - decl: [isNowhereDense_empty, IsNowhereDense.mono, IsNowhereDense.union, IsNowhereDense.biUnion, IsNowhereDense.iUnion, IsNowhereDense.closure, IsNowhereDense.subset_of_closed_isNowhereDense, IsClosed.isNowhereDense_iff, isClosed_isNowhereDense_iff_compl, isNowhereDense_iff_disjoint, Topology.IsInducing.isNowhereDense_image, IsNowhereDense.image_val]
+    match: same
+    note: >-
+      Items (1) to (5) in order. In (2) Mathlib states that the closure of a
+      nowhere dense set is nowhere dense; the converse is the monotonicity of
+      (1). Topology.IsInducing f says that the topology of the source is
+      induced by f, which is the inducing maps of this entry.
+    checked: 2026-12-10
+
+prop:meagre:
+  - decl: [IsMeagre.empty, IsMeagre.mono, IsMeagre.union, isMeagre_iUnion, isMeagre_biUnion, IsNowhereDense.isMeagre, isMeagre_iff_eq_countable_union_isNowhereDense, nonempty_of_not_isMeagre, Topology.IsInducing.isMeagre_image, IsMeagre.image_val, IsMeagre.preimage_of_isOpenMap]
+    match: same
+    note: >-
+      Items (1) to (5) in order. Mathlib defines IsMeagre s as sᶜ ∈ residual X;
+      isMeagre_iff_countable_union_isNowhereDense, linked to
+      Definition~\ref{def:baire-property}, shows that this is the definition of
+      this entry, and isMeagre_iff_eq_countable_union_isNowhereDense gives (2)
+      with a countable set of nowhere dense sets in place of a sequence.
+    checked: 2026-12-10
+
+prop:comeagre:
+  - decl: [mem_residual_iff, isMeagre_iff_countable_union_isNowhereDense, residual_of_dense_open, residual_of_dense_Gδ, countableInterFilter_residual]
+    match: same
+    note: >-
+      Mathlib's residual X is the filter generated, under countable
+      intersections, by the dense open sets, and a set is comeagre when it
+      belongs to it; mem_residual_iff is (1), with a countable set of dense open
+      sets. The rest of (2) holds because residual X is a filter closed under
+      countable intersections (the instance countableInterFilter_residual).
+    checked: 2026-12-10
+
+lem:locally-closed-boundary:
+  - decl: [isLocallyClosed_iff_isOpen_coborder, dense_coborder, coborder_mem_residual, closure_residualEq]
+    match: same
+    note: >-
+      Mathlib's coborder s is the complement of closure s \ s. For a locally
+      closed set s (IsLocallyClosed: the intersection of an open and a closed
+      set) it is open and dense, so closure s \ s is closed and nowhere dense
+      (Proposition~\ref{prop:nowhere-dense}, item (3)); coborder_mem_residual says that
+      it is comeagre, and closure_residualEq that closure s and s agree up to a
+      meagre set.
+    checked: 2026-12-10
+
+def:baire-space:
+  - decl: BaireSpace
+    match: definition
+    note: >-
+      BaireSpace X has the single field baire_property: for every sequence
+      f : ℕ → Set X of open dense sets, ⋂ n, f n is dense.
+    checked: 2026-12-10
+
+lem:finite-dense-open:
+  - decl: [Set.Finite.dense_sInter, baire_of_finite]
+    match: same
+    note: >-
+      Set.Finite.dense_sInter gives (1) for a finite set of open dense sets
+      (that the intersection is open is Set.Finite.isOpen_sInter); baire_of_finite
+      is (2).
+    checked: 2026-12-10
+
+prop:baire-space-equivalences:
+  - decl: [baireSpace_iff_interior_iUnion_eq_empty, not_isMeagre_of_isOpen, dense_of_mem_residual]
+    match: partial
+    note: >-
+      The equivalence of (1) and (2) is baireSpace_iff_interior_iUnion_eq_empty;
+      the implications from (1) to (3) and from (1) to (4) are
+      not_isMeagre_of_isOpen and dense_of_mem_residual. The converse
+      implications, from (3) or (4) to (1), are not stated in Mathlib.
+    checked: 2026-12-10
+
+prop:baire-countable:
+  - decl: [dense_iInter_of_isOpen_nat, dense_iInter_of_isOpen, dense_sInter_of_isOpen, dense_biInter_of_isOpen, interior_iUnion_eq_empty_of_isClosed_nat, interior_iUnion_of_isClosed, interior_sUnion_eq_empty_of_isClosed, interior_biUnion_of_isClosed, dense_iInter_of_Gδ, dense_sInter_of_Gδ, dense_biInter_of_Gδ, Dense.inter_of_Gδ]
+    match: same
+    note: >-
+      Items (1) to (3), each for a family indexed by ℕ or by a countable type,
+      for a countable set of sets and for a family indexed by a countable
+      subset. For (3) Mathlib states the density; that the intersection is Gδ
+      is IsGδ.sInter, linked to Proposition~\ref{prop:gdelta-operations}.
+    checked: 2026-12-10
+
+prop:baire-comeagre:
+  - decl: [mem_residual, eventually_residual, not_isMeagre_of_mem_residual, not_isMeagre_of_isGδ_of_dense]
+    match: same
+    note: >-
+      mem_residual is (1), and eventually_residual is (1) for the set where a
+      property holds. not_isMeagre_of_mem_residual and
+      not_isMeagre_of_isGδ_of_dense are (2), in a Baire space with a Nonempty
+      instance.
+    checked: 2026-12-10
+
+thm:baire-closed-cover:
+  - decl: [IsGδ.dense_iUnion_interior_of_closed, IsGδ.dense_biUnion_interior_of_closed, IsGδ.dense_sUnion_interior_of_closed, dense_iUnion_interior_of_closed, dense_biUnion_interior_of_closed, dense_sUnion_interior_of_closed, nonempty_interior_of_iUnion_of_closed]
+    match: same
+    note: >-
+      The first three declarations are the main statement, for families indexed
+      by a countable type, by a countable subset and by a countable set of
+      sets; the next three are the case of a cover of the whole space, and
+      nonempty_interior_of_iUnion_of_closed the last assertion.
+    checked: 2026-12-10
+
+prop:baire-subspaces:
+  - decl: [Topology.IsOpenEmbedding.baireSpace, IsOpen.baireSpace, IsGδ.baireSpace_of_dense, IsOpenQuotientMap.baireSpace]
+    match: same
+    note: >-
+      Items (1) to (3) in order. IsOpenQuotientMap f says that f is surjective,
+      continuous and open.
+    checked: 2026-12-10
+
+thm:baire-locally-compact:
+  - decl: [BaireSpace.of_t2Space_locallyCompactSpace, IsGδ.baireSpace_of_t2Space_locallyCompactSpace]
+    match: general
+    note: >-
+      Mathlib proves both assertions for locally compact R1 spaces, in which any
+      two topologically distinguishable points have disjoint neighbourhoods;
+      Hausdorff spaces are R1. LocallyCompactSpace asks every neighbourhood of
+      every point to contain a compact neighbourhood, which in a Hausdorff space
+      follows from each point having a compact neighbourhood, as the first
+      paragraph of the proof shows.
+    checked: 2026-12-10
+
+def:accumulation-point:
+  - decl: [AccPt, accPt_iff_nhds, isOpen_singleton_iff_punctured_nhds]
+    match: definition
+    note: >-
+      AccPt x F is defined for a filter F, as 𝓝[≠] x ⊓ F ≠ ⊥; for the principal
+      filter 𝓟 C of a set C, accPt_iff_nhds is the form used here, that every
+      neighbourhood of x contains a point of C other than x. Mathlib has no
+      separate notion of an isolated point: that x is isolated is IsOpen {x},
+      equivalent to 𝓝[≠] x = ⊥ by isOpen_singleton_iff_punctured_nhds, and a limit
+      point of X is a point with 𝓝[≠] x ≠ ⊥.
+    checked: 2026-12-11
+
+def:preperfect:
+  - decl: [Preperfect, preperfect_iff_nhds]
+    match: definition
+    note: >-
+      Preperfect C says that AccPt x (𝓟 C) for every x ∈ C; preperfect_iff_nhds
+      unfolds it with neighbourhoods. The docstring gives the name
+      dense-in-itself.
+    checked: 2026-12-11
+
+def:perfect-set:
+  - decl: [Perfect, PerfectSpace, PerfectSpace.univ_perfect, perfectSpace_iff_forall_not_isolated]
+    match: definition
+    note: >-
+      Perfect C is the structure of IsClosed C and Preperfect C, with no
+      nonemptiness condition. The class PerfectSpace X asks that the whole space
+      be preperfect, hence perfect (PerfectSpace.univ_perfect), and
+      perfectSpace_iff_forall_not_isolated restates it as 𝓝[≠] x ≠ ⊥ for every
+      x, that no point is isolated.
+    checked: 2026-12-11
+
+prop:preperfect-basic:
+  - decl: [AccPt.nhds_inter, Preperfect.open_inter, Preperfect.perfect_closure, Perfect.closure_nhds_inter]
+    match: same
+    note: >-
+      Items (1) to (4) in order. Perfect.closure_nhds_inter takes a point x of
+      U ∩ C and concludes that the closure of U ∩ C is perfect and nonempty; that
+      it is contained in the closed set C is IsClosed.closure_subset_iff, as in
+      the proof of Perfect.splitting.
+    checked: 2026-12-11
+
+thm:preperfect-iff-perfect-closure:
+  - decl: preperfect_iff_perfect_closure
+    match: same
+    note: >-
+      For a T1Space.
+    checked: 2026-12-11
+
+prop:perfect-space:
+  - decl: [IsOpen.preperfect, IsOpen.perfect_closure, IsPreconnected.preperfect_of_nontrivial]
+    match: same
+    note: >-
+      Item (1) is IsOpen.preperfect and IsOpen.perfect_closure, for a
+      PerfectSpace. Item (2) is IsPreconnected.preperfect_of_nontrivial, for a
+      T1Space and a set U that is Set.Nontrivial (it has two distinct points) and
+      IsPreconnected (connected in the relative topology, or empty); the case
+      U = X is an instance of PerfectSpace for a T1Space that is a
+      ConnectedSpace and Nontrivial, in Mathlib/Topology/Perfect.lean.
+    checked: 2026-12-11
+
+lem:perfect-splitting:
+  - decl: Perfect.splitting
+    match: same
+    note: >-
+      For a T25Space, Mathlib's name for a space in which distinct points have
+      neighbourhoods with disjoint closures.
+    checked: 2026-12-11
+
+lem:perfect-small-diam-splitting:
+  - decl: Perfect.small_diam_splitting
+    match: same
+    note: >-
+      In a MetricSpace, with the extended diameter Metric.ediam, valued in
+      [0, ∞], and ε a positive element of ℝ≥0∞; ε = ∞ is allowed and gives
+      Lemma~\ref{lem:perfect-splitting} for metric spaces.
+    checked: 2026-12-11
+
+def:scheme:
+  - decl: [CantorScheme.Antitone, CantorScheme.ClosureAntitone, CantorScheme.Disjoint, CantorScheme.VanishingDiam]
+    match: definition
+    note: >-
+      Mathlib writes a β-scheme on α as a function A : List β → Set α and builds
+      finite sequences by adding letters at the front: the children of A l are
+      the sets A (a :: l), and the sequence x|n is PiNat.res x n, the list
+      [x (n-1), ..., x 0]. So A (a :: l) is the set indexed here by s followed by
+      a, where s is the reverse of l. VanishingDiam is stated for a
+      PseudoMetricSpace, with the
+      extended diameter Metric.ediam.
+    checked: 2026-12-11
+
+def:induced-map:
+  - decl: [CantorScheme.inducedMap, CantorScheme.map_mem]
+    match: definition
+    note: >-
+      inducedMap A is a pair: its first component is the domain, the set of
+      x : ℕ → β with ⋂ n, A (res x n) nonempty, and its second the map on the
+      domain sending x to a point of this intersection chosen with Set.Nonempty.some.
+      map_mem says that the image of x lies in A (res x n) for every n.
+    checked: 2026-12-11
+
+prop:induced-map:
+  - decl: [CantorScheme.ClosureAntitone.antitone, CantorScheme.Antitone.closureAntitone, CantorScheme.Disjoint.map_injective, CantorScheme.VanishingDiam.map_continuous, CantorScheme.ClosureAntitone.map_of_vanishingDiam]
+    match: same
+    note: >-
+      Items (1) to (4) in order, the first item being two declarations. Items (3)
+      and (4) are stated for a PseudoMetricSpace; item (3) asks for a
+      TopologicalSpace β with DiscreteTopology β, and item (4) for a CompleteSpace
+      and states that the domain is Set.univ.
+    checked: 2026-12-11
+
+thm:perfect-cantor:
+  - decl: Perfect.exists_nat_bool_injection
+    match: general
+    note: >-
+      For a nonempty perfect set C in a complete MetricSpace (no separability is
+      needed), Mathlib gives a continuous injective f : (ℕ → Bool) → α with range
+      in C, which is the first assertion; a completely metrizable space carries
+      such a metric. The second assertion follows at once, as ℕ → Bool is compact
+      and a continuous injection from a compact space into a Hausdorff space is a
+      closed embedding (Continuous.isClosedEmbedding in Mathlib).
+    checked: 2026-12-11
+
+thm:cantor-bendixson-second-countable:
+  - decl: exists_countable_union_perfect_of_isClosed
+    match: same
+    note: >-
+      For a SecondCountableTopology and a closed set C, there are V and D with
+      V.Countable, Perfect D and C = V ∪ D.
+    checked: 2026-12-11
+
+cor:perfect-subset-closed:
+  - decl: exists_perfect_nonempty_of_isClosed_of_not_countable
+    match: same
+    note: >-
+      For a SecondCountableTopology; the hypothesis that the closed set is
+      uncountable is ¬C.Countable.
+    checked: 2026-12-11
+
+thm:cantor-bendixson:
+  - decl: exists_countable_union_perfect_of_isClosed
+    match: partial
+    note: >-
+      Mathlib gives the existence of a decomposition into a countable set and a
+      perfect set, for every closed subset of a second countable space, from
+      which the existence part follows as in the proof of
+      Theorem~\ref{thm:cantor-bendixson}. The uniqueness, and the choice of a
+      disjoint decomposition with an open countable part, are not formalised.
+    checked: 2026-12-11
+
+cor:uncountable-polish:
+  - decl: IsClosed.exists_nat_bool_injection_of_not_countable
+    match: partial
+    note: >-
+      For a PolishSpace and a closed set C with ¬C.Countable, Mathlib gives a
+      continuous injection of ℕ → Bool with range in C, which is a homeomorphism
+      onto its image by compactness; this is the first assertion. The
+      cardinality 2^ℵ₀ is not formalised.
+    checked: 2026-12-11
+
+def:cantor-set:
+  - decl: [preCantorSet, cantorSet]
+    match: definition
+    note: >-
+      preCantorSet 0 is Set.Icc 0 1 and preCantorSet (n + 1) is the union of the
+      images of preCantorSet n under (· / 3) and ((2 + ·) / 3); cantorSet is the
+      intersection ⋂ n, preCantorSet n.
+    checked: 2026-12-11
+
+prop:cantor-set-basic:
+  - decl: [preCantorSet_antitone, isClosed_preCantorSet, cantorSet_subset_unitInterval, isClosed_cantorSet, isCompact_cantorSet, cantorSet_eq_union_halves, zero_mem_cantorSet, quarter_mem_cantorSet]
+    match: same
+    note: >-
+      Item (1) is preCantorSet_antitone and isClosed_preCantorSet (the inclusion
+      of preCantorSet n in [0, 1] is a lemma preCantorSet_subset_unitInterval of
+      the same file); item (2) is cantorSet_subset_unitInterval,
+      isClosed_cantorSet and isCompact_cantorSet; item (3) is
+      cantorSet_eq_union_halves; item (4) is zero_mem_cantorSet and
+      quarter_mem_cantorSet.
+    checked: 2026-12-11
+
+thm:cantor-set-ternary:
+  - decl: [ofDigits_zero_two_sequence_mem_cantorSet, ofDigits_cantorToTernary, cantorToTernary_ne_one, cantorSet_eq_zero_two_ofDigits, ofDigits_zero_two_sequence_unique]
+    match: same
+    note: >-
+      Real.ofDigits a, for a : ℕ → Fin 3, is the sum of the series
+      Σ a i / 3^(i+1). ofDigits_zero_two_sequence_mem_cantorSet is the implication
+      from right to left; cantorToTernary x is the sequence of digits of a point
+      of the Cantor set, built as in the proof here, and ofDigits_cantorToTernary
+      with cantorToTernary_ne_one gives the converse, summed up in
+      cantorSet_eq_zero_two_ofDigits; ofDigits_zero_two_sequence_unique is the
+      uniqueness.
+    checked: 2026-12-11
+
+thm:cantor-set-homeomorphic:
+  - decl: [cantorSetEquivNatToBool, cantorSetHomeomorphNatToBool]
+    match: same
+    note: >-
+      cantorSetHomeomorphNatToBool : cantorSet ≃ₜ (ℕ → Bool) is the inverse of the
+      map h here: the inverse function of cantorSetEquivNatToBool sends y to
+      ofDigits (fun i ↦ cond (y i) 2 0). Mathlib obtains the homeomorphism from
+      the continuous bijection of a compact space onto a Hausdorff space, as the
+      proof here does.
+    checked: 2026-12-11
+
+prop:cantor-space-power:
+  - decl: cantorSpaceHomeomorphNatToCantorSpace
+    match: same
+    note: >-
+      A homeomorphism (ℕ → Bool) ≃ₜ (ℕ → ℕ → Bool), the composite of the
+      homeomorphism induced by the bijection Nat.pairEquiv of ℕ × ℕ with ℕ and of
+      currying.
+    checked: 2026-12-11

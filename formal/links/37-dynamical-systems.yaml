@@ -1,0 +1,262 @@
+# Formalisations of statements of the area Dynamical systems and ergodic theory (37-XX)
+# (see formal/README.md).
+
+def:dynamical-entourage:
+  - decl: Dynamics.dynEntourage
+    match: definition
+    note: >-
+      For a map T, a relation U (a SetRel X X, that is, a set of pairs) and
+      n : ℕ, dynEntourage T U n is the intersection over k < n of the preimages
+      of U under the k-th iterate of T × T: the pairs (x, y) with
+      (T^k x, T^k y) ∈ U for all k < n (Dynamics.mem_dynEntourage).
+    checked: 2026-12-10
+
+prop:dynamical-entourage:
+  - decl: [Dynamics.dynEntourage_mono, Dynamics.dynEntourage_comp_subset, Dynamics.isRefl_dynEntourage, Dynamics.isSymm_dynEntourage, Dynamics.dynEntourage_mem_uniformity, Function.Semiconj.preimage_dynEntourage]
+    match: same
+    note: >-
+      Items (1) to (5) in order; (3) is stated as the instances that make
+      dynEntourage T U n reflexive or symmetric when U is. Mathlib's composition
+      U ○ V of relations is the relation U ∘ V of this entry, and
+      Function.Semiconj φ S R says that φ ∘ S = R ∘ φ.
+    checked: 2026-12-10
+
+def:dynamical-cover:
+  - decl: [Dynamics.IsDynCoverOf, Dynamics.coverMincard, Dynamics.IsDynNetIn, Dynamics.netMaxcard]
+    match: definition
+    note: >-
+      IsDynCoverOf T F U n s says that every x ∈ F has some y ∈ s with
+      (x, y) ∈ dynEntourage T U n; IsDynNetIn T F U n s says that s ⊆ F and that
+      the sets (dynEntourage T U n).inv.ball x, which are the sets U^T_n(x) of
+      the entry, are pairwise disjoint for x ∈ s. coverMincard is the infimum
+      in ℕ∞ of the cardinalities of the finite dynamical covers (⊤ when there is
+      none), and netMaxcard the supremum in ℕ∞ of those of the finite dynamical
+      nets.
+    checked: 2026-12-10
+
+prop:cover-numbers:
+  - decl: [Dynamics.coverMincard_monotone_time, Dynamics.coverMincard_antitone, Dynamics.coverMincard_monotone_subset, Dynamics.netMaxcard_monotone_time, Dynamics.netMaxcard_antitone, Dynamics.netMaxcard_monotone_subset, Dynamics.coverMincard_eq_zero_iff, Dynamics.netMaxcard_eq_zero_iff, Dynamics.coverMincard_zero, Dynamics.coverMincard_univ, Dynamics.netMaxcard_zero, Dynamics.netMaxcard_univ, Dynamics.coverMincard_union_le]
+    match: same
+    note: >-
+      Mathlib states the monotonicity in the time, in the relation and in the
+      subset separately, which together give (1); the remaining declarations
+      are (2) and (3).
+    checked: 2026-12-10
+
+def:topological-entropy:
+  - decl: [Dynamics.coverEntropyEntourage, Dynamics.coverEntropyInfEntourage, Dynamics.netEntropyEntourage, Dynamics.netEntropyInfEntourage, Dynamics.coverEntropy, Dynamics.coverEntropyInf]
+    match: definition
+    note: >-
+      The cover and net entropies of a relation are expGrowthSup and
+      expGrowthInf of coverMincard and netMaxcard, that is, the upper and lower
+      limits in EReal of log(u n)/n, where log : ℝ≥0∞ → EReal sends 0 to ⊥ and
+      ⊤ to ⊤. coverEntropy T F and coverEntropyInf T F are the suprema of these
+      over the entourages of X; the topological entropy of T is
+      coverEntropy T univ.
+    checked: 2026-12-10
+
+prop:covers-nets:
+  - decl: [Dynamics.IsDynNetIn.card_le_card_of_isDynCoverOf, Dynamics.netMaxcard_le_coverMincard, Dynamics.coverMincard_le_netMaxcard]
+    match: same
+    note: >-
+      (1) is the first two declarations; (2) is the third, for a relation U
+      with U.IsRefl and U.IsSymm.
+    checked: 2026-12-10
+
+thm:entropy-nets:
+  - decl: [Dynamics.coverEntropy_eq_iSup_netEntropyEntourage, Dynamics.coverEntropyInf_eq_iSup_netEntropyInfEntourage]
+    match: same
+    note: >-
+      The equalities for h and for h⁻, for any map T and any subset F.
+    checked: 2026-12-10
+
+lem:cover-multiple:
+  - decl: [Dynamics.IsDynCoverOf.iterate_le_pow, Dynamics.coverMincard_mul_le_pow]
+    match: same
+    note: >-
+      MapsTo T F F is the hypothesis T(F) ⊆ F, and U.IsSymm says that U is
+      symmetric.
+    checked: 2026-12-10
+
+prop:entropy-upper-bound:
+  - decl: [Dynamics.coverEntropyEntourage_le_log_coverMincard_div, Dynamics.coverEntropyEntourage_le_coverEntropyInfEntourage]
+    match: same
+    note: >-
+      The inequality for n ≠ 0, and its consequence, with the division by n
+      taken in EReal.
+    checked: 2026-12-10
+
+thm:entropy-inf-sup:
+  - decl: Dynamics.coverEntropyInf_eq_coverEntropy
+    match: same
+    note: >-
+      For any map T and any F with MapsTo T F F.
+    checked: 2026-12-10
+
+prop:entropy-compact:
+  - decl: [Dynamics.coverMincard_finite_of_isCompact_uniformContinuous, Dynamics.coverMincard_finite_of_isCompact_invariant, Dynamics.coverEntropyEntourage_finite_of_isCompact_invariant]
+    match: same
+    note: >-
+      Mathlib's IsCompact assumes no separation axiom, as this entry does;
+      finiteness is stated as being less than ⊤.
+    checked: 2026-12-10
+
+prop:entropy-basic:
+  - decl: [Dynamics.coverEntropy_empty, Dynamics.coverEntropyInf_empty, Dynamics.coverEntropyInf_nonneg, Dynamics.coverEntropyInf_le_coverEntropy, Dynamics.coverEntropy_monotone, Dynamics.coverEntropyInf_monotone, Dynamics.coverEntropy_union, Dynamics.coverEntropy_biUnion_finset, Dynamics.coverEntropy_eq_iSup_basis, Dynamics.coverEntropyInf_eq_iSup_basis, Dynamics.coverEntropy_antitone, Dynamics.coverEntropyInf_antitone]
+    match: same
+    note: >-
+      Items (1) to (5) in order; finite unions are stated for the sets indexed
+      by a finite set (coverEntropy_biUnion_finset), and a fundamental system of
+      entourages is a basis of the filter of entourages (Filter.HasBasis). In (5),
+      Mathlib orders uniformities so that u ≤ u' when every entourage of u' is
+      an entourage of u, and states that the entropy is antitone.
+    checked: 2026-12-10
+
+thm:entropy-closure:
+  - decl: [Dynamics.coverEntropy_closure, Dynamics.coverEntropyInf_closure]
+    match: same
+    note: >-
+      For a continuous map T of a uniform space.
+    checked: 2026-12-10
+
+thm:entropy-semiconjugacy:
+  - decl: [Dynamics.coverEntropy_image_of_comap, Dynamics.coverEntropyInf_image_of_comap]
+    match: same
+    note: >-
+      UniformSpace.comap φ u is the inverse image of the uniformity u of Y
+      under φ, and Function.Semiconj φ S T says that φ ∘ S = T ∘ φ, where T is
+      the map R of the theorem.
+    checked: 2026-12-10
+
+cor:entropy-semiconjugacy:
+  - decl: [Dynamics.coverEntropy_image_le_of_uniformContinuous, Dynamics.coverEntropyInf_image_le_of_uniformContinuous, Dynamics.coverEntropy_restrict_subset, Dynamics.coverEntropyInf_restrict_subset, Dynamics.coverEntropy_restrict]
+    match: same
+    note: >-
+      (1) is the first two declarations. In (2), the restriction of T to G is
+      MapsTo.restrict T G G on the subtype G, whose uniformity is the one
+      induced by X, and F is seen in G as Subtype.val ⁻¹' F; coverEntropy_restrict
+      is the last statement.
+    checked: 2026-12-10
+
+def:periodic-point:
+  - decl: [Function.IsFixedPt, Function.fixedPoints, Function.IsPeriodicPt, Function.ptsOfPeriod, Function.periodicPts, Function.minimalPeriod]
+    match: definition
+    note: >-
+      IsPeriodicPt f n x says that f^[n] x = x, with n = 0 allowed;
+      ptsOfPeriod f n and periodicPts f are the sets Per_n(f) and Per(f), and
+      minimalPeriod f x is the least n > 0 with f^[n] x = x when x is periodic,
+      and 0 otherwise.
+    checked: 2026-12-10
+
+prop:fixed-points:
+  - decl: [Function.inter_subset_fixedPoints_comp, Function.IsFixedPt.iterate, Function.IsFixedPt.left_of_comp, Function.fixedPoints_subset_range, Function.fixedPoints_symm, Function.Semiconj.mapsTo_fixedPoints, Function.bijOn_fixedPoints_comp, Function.invOn_fixedPoints_comp, isClosed_fixedPoints, isFixedPt_of_tendsto_iterate]
+    match: same
+    note: >-
+      Items (1) to (5) in order; in (2) the bijection is an equivalence
+      e : α ≃ α, whose inverse is e.symm, and in (4) the map g : β → α is
+      bijective from the fixed points of f ∘ g onto those of g ∘ f, with
+      inverse f. The lemmas of (5) assume, as the statement does, that the
+      space is Hausdorff (T2Space).
+    checked: 2026-12-10
+
+def:fixed-support:
+  - decl: [Function.fixedSupport, Function.HasCompactFixedSupport]
+    match: definition
+    note: >-
+      fixedSupport f is the closure of the complement of fixedPoints f.
+    checked: 2026-12-10
+
+prop:fixed-support:
+  - decl: [Function.HasCompactFixedSupport_iff', Function.hasCompactFixedSupport_id, Function.HasCompactFixedSupport.comp, Function.HasCompactFixedSupport.symm]
+    match: same
+    note: >-
+      In (2) the bijection is an equivalence f : X ≃ X. Mathlib also shows
+      (Function.HasCompactFixedSupport_iff) that in an R1 space the set K of
+      (1) need not be closed.
+    checked: 2026-12-10
+
+prop:periodic-points:
+  - decl: [Function.IsPeriodicPt.add, Function.IsPeriodicPt.mul_const, Function.IsPeriodicPt.sub, Function.IsPeriodicPt.gcd, Function.IsPeriodicPt.apply_iterate, Function.IsPeriodicPt.iterate_mod_apply, Function.Semiconj.mapsTo_ptsOfPeriod, Function.Semiconj.mapsTo_periodicPts, Function.IsPeriodicPt.eq_of_apply_eq, Function.bijOn_ptsOfPeriod, Function.bijOn_periodicPts, Function.IsPeriodicPt.comp_lcm]
+    match: same
+    note: >-
+      Items (1) to (5) in order. Mathlib states (1) for m - n without n ≤ m,
+      the truncated difference being 0 when n > m, and (2) without n ≥ 1, the
+      remainder modulo 0 being the number itself.
+    checked: 2026-12-10
+
+thm:minimal-period:
+  - decl: [Function.isPeriodicPt_iff_minimalPeriod_dvd, Function.minimalPeriod_pos_iff_mem_periodicPts, Function.minimalPeriod_eq_one_iff_isFixedPt, Function.minimalPeriod_eq_prime_iff, Function.iterate_injOn_Iio_minimalPeriod, Function.iterate_mod_minimalPeriod_eq, Function.minimalPeriod_apply_iterate]
+    match: same
+    note: >-
+      Items (1) to (3) in order; in (2) the prime is given as an instance
+      Fact p.Prime.
+    checked: 2026-12-10
+
+prop:minimal-period-operations:
+  - decl: [Function.minimalPeriod_iterate_eq_div_gcd, Function.Commute.minimalPeriod_of_comp_dvd_lcm, Function.Commute.minimalPeriod_of_comp_eq_mul_of_coprime, Function.minimalPeriod_prodMap, Function.minimalPeriod_piMap_fintype]
+    match: same
+    note: >-
+      Items (1) to (3) in order; (1) for n ≠ 0, and the finite product of (3)
+      for an index type with a Fintype instance, the least common multiple
+      being Finset.univ.lcm.
+    checked: 2026-12-10
+
+prop:periodic-finite:
+  - decl: [Function.minimalPeriod_le_card, Function.mem_periodicPts_iff_isPeriodicPt_factorial_card, Function.injective_iff_periodicPts_eq_univ, Function.injective_iff_iterate_factorial_card_eq_id]
+    match: same
+    note: >-
+      For a type with a Fintype instance, whose number of elements is card α;
+      (3) is the last two declarations.
+    checked: 2026-12-10
+
+prop:action-period:
+  - decl: [MulAction.period, MulAction.period_eq_minimalPeriod, MulAction.pow_smul_eq_iff_period_dvd, MulAction.zpow_smul_eq_iff_period_dvd]
+    match: same
+    note: >-
+      MulAction.period m a is the minimal period of a for the map x ↦ m • x;
+      the statement for a group is about integer powers, with the period cast
+      to ℤ.
+    checked: 2026-12-10
+
+prop:invariant-under-power-preimage:
+  - decl: smul_eq_self_of_preimage_zpow_eq_self
+    match: same
+    note: >-
+      Stated with the pointwise translate g • s of s.
+    checked: 2026-12-10
+
+def:minimal:
+  - decl: MulAction.IsMinimal
+    match: definition
+    note: >-
+      Mathlib defines a minimal action of a monoid on any topological space,
+      by the density of every orbit; for a G-flow this is the second form of
+      the definition here, and Proposition~\ref{prop:minimal-action} (3) shows
+      that it amounts to the first, as every subflow is a nonempty closed
+      invariant set.
+    checked: 2026-12-10
+
+def:minimal-action:
+  - decl: [MulAction.IsMinimal, MulAction.IsTopologicallyTransitive]
+    match: definition
+    note: >-
+      Invariance is written ∀ m, m • s ⊆ s in the statements that use it, and
+      m⁻¹(U) is the preimage (m • ·) ⁻¹' U.
+    checked: 2026-12-10
+
+prop:minimal-action:
+  - decl: [MulAction.isMinimal_of_pretransitive, dense_of_nonempty_smul_invariant, eq_empty_or_univ_of_smul_invariant_closed, IsOpen.exists_smul_mem, IsOpen.iUnion_preimage_smul, isMinimal_iff_isClosed_smul_invariant, IsOpen.iUnion_smul, IsCompact.exists_finite_cover_smul]
+    match: same
+    note: >-
+      Items (1) to (4) in order; (1) is an instance for pretransitive actions,
+      and the continuity of the maps x ↦ m • x in (3) and (4) is the class
+      ContinuousConstSMul.
+    checked: 2026-12-10
+
+prop:topologically-transitive:
+  - decl: [MulAction.isTopologicallyTransitive_iff_dense_iUnion, MulAction.isTopologicallyTransitive_iff_dense_iUnion_preimage, IsOpen.dense_of_preimage_smul_invariant, MulAction.isTopologicallyTransitive_iff_dense_of_preimage_invariant, MulAction.isTopologicallyTransitive_of_isMinimal]
+    match: same
+    note: >-
+      Items (1) to (3) in order; the continuity of the maps x ↦ m • x in (2) is
+      the class ContinuousConstSMul, and (3) is an instance.
+    checked: 2026-12-10

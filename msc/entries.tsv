@@ -98,13 +98,18 @@ stem	primary	secondary	note
 18-category-theory/20-grothendieck-toposes	18F10	18B25	
 20-group-theory/01-automorphism-groups	20B27	03C15 22F50	
 20-group-theory/02-profinite-groups	20E18	22C05 12F10	
-20-group-theory/03-left-orderable-groups	20F60	06F15	one-sided orders are group-theoretic in MSC
-20-group-theory/04-orderability-criteria	20F60	20F05	one-relator groups
-20-group-theory/05-dynamical-realisation	20F60	57S25	actions on the line
-20-group-theory/06-conradian-orders	20F60	06F15	
-20-group-theory/07-spaces-of-orders	20F60	06F30	
-20-group-theory/08-finitely-generated-groups	20F05	03E15 20F65	isomorphism, commensurability, virtual isomorphism and quasi-isometry under Borel reducibility
-20-group-theory/09-countable-abelian-groups	20K15	20K10 20K20 03E15	Ulm and Baer invariants, finite rank, Borel completeness
+20-group-theory/03-groups-acting-on-trees	20E08	20E05 20E06	amalgams, HNN extensions, graphs of groups and their Bass-Serre trees
+20-group-theory/04-left-orderable-groups	20F60	06F15	one-sided orders are group-theoretic in MSC
+20-group-theory/05-orderability-criteria	20F60	20F05	one-relator groups
+20-group-theory/06-dynamical-realisation	20F60	57S25	actions on the line
+20-group-theory/07-conradian-orders	20F60	06F15	
+20-group-theory/08-spaces-of-orders	20F60	06F30	
+20-group-theory/09-small-cancellation	20F06	20F05 57M07	classical and graphical small cancellation; asphericity
+20-group-theory/10-quasi-isometries	20F65	51F30 43A07	word metrics, quasi-isometries, bi-Lipschitz equivalence of nonamenable groups
+20-group-theory/11-hyperbolic-groups	20F67	20F65 57K32 53C24	hyperbolic groups, Agol's theorem, Schwartz's pattern rigidity
+20-group-theory/12-acylindrically-hyperbolic-groups	20F67	20F65 20E07	acylindrical hyperbolicity, hyperbolically embedded subgroups, malnormal embeddings
+20-group-theory/13-finitely-generated-groups	20F05	03E15 20F65	isomorphism, commensurability, virtual isomorphism and quasi-isometry under Borel reducibility
+20-group-theory/14-countable-abelian-groups	20K15	20K10 20K20 03E15	Ulm and Baer invariants, finite rank, Borel completeness
 22-topological-groups/01-topological-groups	22A05	54H11	
 22-topological-groups/02-subgroups-quotients-products	22A05	54H11	
 22-topological-groups/03-separation	22A05	54H11 54D10	
@@ -154,11 +159,13 @@ stem	primary	secondary	note
 37-dynamical-systems/21-operator-algebras	37B05	46L40 43A07	
 37-dynamical-systems/22-inductive-limits	37B05	22E65 22C05	
 37-dynamical-systems/23-subshift-conjugacy	37B10	03E15	topological conjugacy of subshifts as a countable Borel equivalence relation
-37-dynamical-systems/24-proofs-maps-and-transformations	37B05	37A15	
-37-dynamical-systems/25-proofs-cuntz	37B05	46L40 46L05	
-37-dynamical-systems/26-proofs-stable-kirchberg	37B05	46L40 46L80	
-37-dynamical-systems/27-proofs-unital-kirchberg-af	37B05	46L40 46L35	
-37-dynamical-systems/28-proofs-inductive-limits	37B05	22E65 22C05	
+37-dynamical-systems/24-topological-entropy	37B40	37B02 54E15	
+37-dynamical-systems/25-proofs-maps-and-transformations	37B05	37A15	
+37-dynamical-systems/26-proofs-cuntz	37B05	46L40 46L05	
+37-dynamical-systems/27-proofs-stable-kirchberg	37B05	46L40 46L80	
+37-dynamical-systems/28-proofs-unital-kirchberg-af	37B05	46L40 46L35	
+37-dynamical-systems/29-proofs-inductive-limits	37B05	22E65 22C05	
+37-dynamical-systems/30-periodic-points	37C25	37B02	
 46-functional-analysis/01-hahn-banach	46A22	46B10 46A20	
 46-functional-analysis/02-baire-principles	46A30	46A08	uniform boundedness under barrelled spaces
 46-functional-analysis/03-extreme-points	46A55	46B20	the Krein–Milman theorem, not the Krein–Milman property (46B22)
@@ -227,6 +234,8 @@ stem	primary	secondary	note
 46-functional-analysis/66-proofs-fell-pedersen-ranks	46L05	46L35 54G12	
 46-functional-analysis/67-proofs-spectral-ranks	46L40	46L05 46L35 46L57 03E15 54H05	
 46-functional-analysis/68-proofs-recursive-classification	46L35	46L05 18F20	
-54-general-topology/01-polish-spaces	54E50	54E52 03E15	
-54-general-topology/02-compact-metrizable-classification	54E45	03E15 54F15	homeomorphism of compact metrizable spaces under Borel reducibility
-54-general-topology/03-automatic-continuity	54H11	22A05 54E52	
+54-general-topology/01-baire-category	54E52	54H05 03E15	G-delta, nowhere dense, meagre and comeagre sets; Baire spaces
+54-general-topology/02-polish-spaces	54E50	54E52 03E15	
+54-general-topology/03-compact-metrizable-classification	54E45	03E15 54F15	homeomorphism of compact metrizable spaces under Borel reducibility
+54-general-topology/04-perfect-sets	54H05	03E15 54E50	perfect sets, the Cantor-Bendixson theorem and Cantor sets, as in descriptive set theory; schemes in complete metric spaces (54E50)
+54-general-topology/05-automatic-continuity	54H11	22A05 54E52	

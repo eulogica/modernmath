@@ -123,10 +123,12 @@ figure>.tag-badge{align-self:center;margin:.4em 0 0}
 .graph-legend i.cited{background:#fff;border-style:dashed}
 .graph-legend i.this{background:#fff;border:2px solid #2e4a6b}
 header .site-mark{margin-left:auto;line-height:0}
-header .site-mark img{display:block;border-radius:5px}
+header .site-mark img{display:block}
 div.centered.emblems,.emblems{display:flex;flex-direction:row;flex-wrap:wrap;justify-content:center;align-items:center}
 img.emblem{width:auto;height:auto;max-width:100%;max-height:200px;margin:.4em 1em;border-radius:4px}
 .titlepage .author img{display:block;margin:.8em auto 0}
+.titlepage img.mm-hero{display:block;width:100%;max-width:760px;height:auto;margin:.3em auto 1.4em;
+  border-radius:10px;box-shadow:0 1px 2px rgba(1,44,104,.08),0 10px 28px -14px rgba(1,44,104,.35)}
 .lean-badge{display:inline-block;padding:0 .45em;border-radius:3px;font-size:.92em;
   background:#e7f3e8;color:#1f5f24;border:1px solid #9cc9a0;white-space:nowrap}
 .lean-badge.partial,.lean-badge.statement{background:#f4f8ee;color:#40602a;border-style:dashed}
@@ -164,6 +166,22 @@ div[class$=_thmheading]>.status-badge,div[class$=_thmheading]>.tag-badge{align-s
 .graph-legend i.st-published{border:2.5px solid #9ccc65;background:#fff}
 .graph-legend i.st-preprint{border:2.5px solid #f57c00;background:#fff}
 .status-table td:not(:first-child),.status-table th:not(:first-child){text-align:right}
+/* The look of the MyST site, over plasTeX's theme-white.css: a white header with a
+   hairline, navy titles and headings, a light sidebar, navy links that turn green on
+   hover, green proof headings, and a Palatino-like serif for the text. */
+body{font-family:"Palatino Linotype",Palatino,"Book Antiqua","TeX Gyre Pagella",Georgia,serif;color:#1f2933}
+body>header{background:#fff;border-bottom:1px solid #e5e7eb;box-shadow:0 1px 3px rgba(1,44,104,.05)}
+body>header #doc_title,body>header #doc_title a{color:#012c68;font:600 1.12rem/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.01em}
+body>header #toc-toggle{fill:#012c68}
+nav.toc{background:#f7f8fa;border-right:1px solid #e6e9ee}
+nav.toc a,nav.toc a:visited{color:#2b3644}
+nav.toc li.current>a,nav.toc li.current>a .toc_entry{color:#012c68}
+nav.toc .toc_ref{color:#7b8794}
+.main-text h1,.main-text h2,.main-text h3,.main-text h4,.titlepage h1{color:#012c68}
+.main-text a,.main-text a:visited{color:#1f4e9c}
+.main-text a:hover{color:#098a4d}
+[class*="_thmheading"]{color:#012c68}
+.proof_heading{color:#098a4d}
 """
 
 # Proof trees on tag pages.
@@ -383,15 +401,15 @@ def add_chrome(soup, depth):
     head = soup.head
     if not head.find("link", href=f"{p}styles/encyclopaedia.css"):
         head.append(soup.new_tag("link", rel="stylesheet", href=f"{p}styles/encyclopaedia.css"))
-    # The editor's mark (images/logicartificialis/mark.svg, copied by main()): the
-    # favicon, and a link to the front page at the right of the header.
-    mark = f"{p}images/logicartificialis/mark.svg"
+    # The icon of ModernMath (images/modernmath/icon.svg, its logo on a white tile, copied
+    # by main()): the favicon, and a link to the front page at the right of the header.
+    mark = f"{p}images/modernmath/icon.svg"
     if not head.find("link", rel="icon"):
         head.append(soup.new_tag("link", rel="icon", type="image/svg+xml", href=mark))
     header = soup.find("header")
     if header and not header.find("a", class_="site-mark"):
-        header.append(frag(f'<a class="site-mark" href="{p}index.html" title="LogicArtificialis">'
-                           f'<img src="{mark}" alt="LogicArtificialis" width="26" height="26"/></a>')[0])
+        header.append(frag(f'<a class="site-mark" href="{p}index.html" title="ModernMath">'
+                           f'<img src="{mark}" alt="ModernMath" width="32" height="32"/></a>')[0])
     # The search of ModernMath (latex/tools/search.py writes /search/ beside latex/): a box
     # at the top of the navigation; without the script, the box sends its query to /search/.
     search = f"{p}../search/search.js"
@@ -653,14 +671,30 @@ def main():
             img["alt"] = html.unescape(title.group(1)) if title else ""
             img["style"] = "width:100%;max-width:680px;height:auto"
 
+    # The icon of ModernMath in the header and the tab of every page (add_chrome).
+    (SITE / "images" / "modernmath").mkdir(parents=True, exist_ok=True)
+    shutil.copy(ROOT.parent / "images" / "modernmath" / "icon.svg", SITE / "images" / "modernmath" / "icon.svg")
+
+    # The artwork of ModernMath (../images/modernmath/art; see AGENTS.md): the banner at
+    # the top of the title page, as on the MyST front page, and the picture on the
+    # "Page not found" page, which latex/tools/legacy_pages.py writes.
+    art = ROOT.parent / "images" / "modernmath" / "art"
+    (SITE / "images" / "modernmath" / "art").mkdir(exist_ok=True)
+    for name in ("hero-light.jpg", "not-found.jpg"):
+        shutil.copy(art / name, SITE / "images" / "modernmath" / "art" / name)
+    front = pages.get("index.html")
+    titlepage = front.find("div", class_="titlepage") if front else None
+    if titlepage and not titlepage.find("img", class_="mm-hero"):
+        titlepage.insert(0, frag(
+            '<img class="mm-hero" src="images/modernmath/art/hero-light.jpg" width="1168" '
+            'height="540" alt="The emblem of ModernMath: a navy serif M entwined with a '
+            'green leafy stem, in a network of blue and green nodes."/>')[0])
+
     # The editor's monogram and emblems (../images/logicartificialis, taken from
     # https://logicartificialis.org): plasTeX shows a copy with the whole
     # \includegraphics command as alt text. Use its alt={...} key instead. Outside
     # the title page (the monogram) these are the emblems at the end of Section 1,
     # which the stylesheet shows side by side at the same height.
-    images_dir = ROOT.parent / "images" / "logicartificialis"
-    (SITE / "images" / "logicartificialis").mkdir(parents=True, exist_ok=True)
-    shutil.copy(images_dir / "mark.svg", SITE / "images" / "logicartificialis" / "mark.svg")
     for soup in pages.values():
         for img in soup.find_all("img", alt=re.compile(r"^\\includegraphics")):
             m = re.search(r"alt=\{(.*)\}\]\{[^{}]*\}\s*$", img["alt"], re.S)

@@ -3,9 +3,11 @@
 
 This area of [ModernMath](#sec-modernmath) is the area 37-XX of MSC2020, the
 Mathematics Subject Classification. Its entries treat the classification of
-measure-preserving actions, in the sub-area 37Axx Ergodic theory, and the
-topological dynamics of topological groups, in the sub-area 37Bxx Topological
-dynamics, with an emphasis on universal minimal flows. Permanent tags assigned in this area
+measure-preserving actions, in the sub-area 37Axx Ergodic theory, and, in the
+sub-area 37Bxx Topological dynamics, the topological dynamics of topological
+groups, with an emphasis on universal minimal flows, and the topological entropy
+of maps, and, in the sub-area 37Cxx Smooth dynamical systems: general theory, the
+fixed points and periodic points of maps. Permanent tags assigned in this area
 begin with G; items that already had a tag keep it.
 
 Its entries are grouped by the sub-areas of MSC2020 that hold their primary
@@ -37,14 +39,18 @@ operator algebras: [a catalogue of extremely amenable groups](#sec-ea-catalogue)
 [automorphism groups of C\*-algebras](#sec-operator-algebras) and
 [inductive limits of compact Lie groups](#sec-inductive-limits), and closes
 with the Borel complexity of
-[topological conjugacy of subshifts](#sec-subshift-conjugacy). The entries
+[topological conjugacy of subshifts](#sec-subshift-conjugacy) and with
+[the topological entropy of maps of uniform spaces](#sec-topological-entropy). The entries
 of proofs, from [](#sec-proofs-maps-transformations) to
 [](#sec-proofs-inductive-limits), reproduce the proofs of the results of the
 entries on groups of maps, on automorphism groups of C\*-algebras and on
-inductive limits.
+inductive limits. *37Cxx Smooth dynamical systems: general theory* treats the
+[fixed points and periodic points of maps of sets](#sec-periodic-points).
 
 Many of the groups studied here are Polish groups, the subject of entries of
-the area [Topological groups, Lie groups](#sec-about-topological-groups); the
+the area [Topological groups, Lie groups](#sec-about-topological-groups),
+whose uniform structures ({prf:ref}`def-uniform-structure`) are those of the
+entry on topological entropy; the
 area [Group theory and generalizations](#sec-about-group-theory) has an entry
 on [automorphism groups of countable structures](#sec-automorphism-groups).
 The [AF algebras](#sec-af-algebras) and the
@@ -56,7 +62,9 @@ the Borel reducibility of the area
 [Mathematical logic and foundations](#sec-about-mathematical-logic), with the
 [countable Borel equivalence relations](#sec-countable-borel) as benchmarks for subshifts.
 
-**Conventions.** Topological groups and compact spaces are Hausdorff. Actions
+**Conventions.** Topological groups and compact spaces are Hausdorff,
+except in the entries on topological entropy and on fixed points and periodic
+points, which say so. Actions
 are left actions. Conventions on left and right uniform structures differ
 across the literature; the ones used here are fixed in {prf:ref}`def-ruc`.
 

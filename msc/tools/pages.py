@@ -22,7 +22,6 @@ tooltips carry Unicode (site_map.untex).
 Usage: python3 msc/tools/pages.py SITE    (the folder the workflow publishes)
 """
 
-import csv
 import html
 import json
 import re
@@ -38,7 +37,6 @@ import site_map  # noqa: E402
 
 SITE_URL = "https://modernmath.com"
 BASE = "/msc/"
-ZENODO_CATALOGUE = "https://modern-math.logicorgi.chatgpt.site/r/"
 TYPE_CLASS = {"see also": "t-also", "see mainly": "t-mainly", "for ... see": "t-for"}
 TYPE_LABEL = {"see also": "see also", "see mainly": "see mainly", "for ... see": "for … see"}
 KIND = {0: "Root", 1: "Area", 2: "Sub-area", 3: "Subject", 4: "Entry"}
@@ -244,20 +242,7 @@ def neighbourhood(t, code):
             f'{heads}{"".join(parts)}</svg>')
 
 
-def read_catalogue_records(t):
-    """Read the manually matched catalogue records for MSC2020 subjects."""
-    records = {}
-    source = HERE.parent / "zenodo-catalogue.tsv"
-    with source.open(encoding="utf-8", newline="") as file:
-        for row in csv.DictReader(file, delimiter="\t"):
-            code, record, title = row["subject"], row["record"], row["title"]
-            if code not in t.node or t.node[code]["rank"] != 3 or not record.isdecimal() or not title:
-                raise ValueError(f"{source.name}: invalid catalogue row {row}")
-            records.setdefault(code, []).append((record, title))
-    return records
-
-
-def page(t, code, catalogue_records=()):
+def page(t, code):
     n = t.node[code]
     form = code in t.forms
     rank = n["rank"]
@@ -311,12 +296,6 @@ def page(t, code, catalogue_records=()):
             blocks.append(f'<section class="kids"><h2>Entries of ModernMath ({len(kids)})</h2>'
                           f'<p class="sub">Each entry is placed under the subject of its primary MSC2020 code.</p>'
                           f'{body}</section>')
-    if catalogue_records:
-        items = "".join(
-            f'<li><a href="{ZENODO_CATALOGUE}{record}"><span class="ttl">{esc(title)}</span></a></li>'
-            for record, title in catalogue_records
-        )
-        blocks.append(f'<section><h2>Related papers in the Zenodo catalogue</h2><ul class="list">{items}</ul></section>')
     out = t.msc_out(code)
     inc = t.msc_in(code)
     xr = '<section class="xref"><h2>Cross-references</h2>'
@@ -391,9 +370,16 @@ def areas(t=None):
 
 
 def areas_markdown():
-    """The children of the root, for the MyST home page."""
-    rows = [f"- [{c[:2]} {title}]({SITE_URL}{url(c)})" + (f" ({plural(m, 'entry', 'entries')})" if m else "")
-            for c, title, m in areas()]
+    """The children of the root that hold entries, for the MyST home page, and a line
+    that sends the reader to the tree of ModernMath for the others."""
+    children = areas()
+    rows = [f"- [{c[:2]} {title}]({SITE_URL}{url(c)}) ({plural(m, 'entry', 'entries')})"
+            for c, title, m in children if m]
+    empty = len(children) - len(rows)
+    if empty:
+        rows += ["", f"The other {plural(empty, 'area', 'areas')} of MSC2020 hold no entries yet; "
+                     f"the [tree of ModernMath]({SITE_URL}{BASE}) shows all {len(children)}, "
+                     "with their sub-areas and subjects."]
     return "\n".join(rows)
 
 
@@ -480,7 +466,6 @@ def main(argv):
         shutil.rmtree(out)
     (out / "data").mkdir(parents=True)
     t = Tree()
-    catalogue_records = read_catalogue_records(t)
     msc.write(out / "data", t.nodes, t.forms_list, t.tree, t.crossref)
     (out / "data" / "msc.json").write_text(json.dumps(compact(t), ensure_ascii=False, separators=(",", ":")))
     shutil.copy(HERE / "msc.css", out / "msc.css")
@@ -491,7 +476,7 @@ def main(argv):
         if code == msc.ROOT or code in t.entries:  # the home page, and the entries' own pages
             continue
         (out / code).mkdir()
-        (out / code / "index.html").write_text(page(t, code, catalogue_records.get(code, ())))
+        (out / code / "index.html").write_text(page(t, code))
         count += 1
     print(f"Wrote the pages of the tree of ModernMath: {count} classes of MSC2020 at /msc/<code>/, "
           f"the interactive tree and cross-reference graph at /msc/, and the data at /msc/data/")

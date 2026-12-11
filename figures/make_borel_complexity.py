@@ -183,7 +183,7 @@ def map_nodes():
         "l2": (800, 10, E("&#8467;" + sup("2")), "E_l2", "borel"),
         "iso3": (205, 9, iso("3"), "iso_3", "borel"),
         "Einf": (330, 8, E("&#8734;"), "E_infinity", "borel"),
-        "QI": (200, 7, upright("&#8764;") + sub(upright("QI")), "quasi-isometry", "borel"),
+        "QI": (200, 6, upright("&#8764;") + sub(upright("QI")), "quasi-isometry", "borel"),
         "VI": (80, 7, upright("&#8776;"), "virtual isomorphism", "borel"),
         "EinfN": (520, 7, "E" + sub("&#8734;") + sup("&#8469;"), "E_infinity^N", "borel"),
         "plus": (450, 6, upright("=") + sup("+"), "=+", "borel"),
@@ -213,6 +213,7 @@ MAP_EDGES = [
     ("E0", "min", "n"), ("min", "Einf", "n"),
     ("E0", "E1", "s"), ("E1", "VI", "s"), ("Einf", "VI", "s"), ("VI", "Elinf", "s"),
     ("E0", "QI", "n"), ("QI", "Elinf", "n"), ("Einf", "QI", "p"), ("E1", "QI", "p"),
+    ("VI", "QI", "p"),
     ("E0", "E0N", "s"), ("E0N", "c0", "s"), ("E0N", "EinfN", "n"), ("Einf", "EinfN", "s"),
     ("EinfN", "plus", "n"), ("plus", "plus2", "s"), ("plus2", "plus3", "s"),
     ("plus3", "graphs", "s"), ("plus", "meas", "n"), ("plus", "CMS", "n"), ("CMS", "graphs", "n"),
@@ -226,6 +227,7 @@ MAP_EDGES = [
 # them (ROUTES).
 MAP_ROUTES = {
     ("l2", "Elinf"): [(730, 140)],
+    ("E0", "QI"): [(360, 695)],
 }
 
 

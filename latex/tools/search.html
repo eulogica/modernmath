@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Search · ModernMath</title>
-<link rel="icon" type="image/svg+xml" href="../latex/images/logicartificialis/mark.svg">
+<link rel="icon" type="image/svg+xml" href="../latex/images/modernmath/icon.svg">
 <style>
 :root { color-scheme: light dark; --bg:#fff; --ink:#1f2933; --soft:#5b6875; --rule:#d6dbe0; --link:#1f5fbf; --panel:#f6f8fa; }
 @media (prefers-color-scheme: dark) { :root { --bg:#161a1f; --ink:#dde3e8; --soft:#9aa7b3; --rule:#333b44; --link:#7fa8ea; --panel:#1d2228; } }
@@ -74,19 +74,35 @@ button.more { margin-top: .5rem; font: inherit; font-size: .9rem; padding: .25re
   const GROUPS = [["a", "Areas"], ["e", "Entries"], ["s", "Statements"], ["c", "Classes of MSC2020"]];
   const FIRST = { a: 20, e: 30, s: 50, c: 30 };
   const shown = {};
+  // The text of the statements is read once there is a query; after a failure, the next
+  // query tries again.
+  let asked = false, failure = null;
   function esc(s) { return String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+  function ask() {
+    if (asked) return;
+    asked = true;
+    MMSearch.loadText().then(() => { failure = null; render(); }, (err) => { failure = err; render(); });
+  }
+  function built() {
+    const d = MMSearch.data();
+    if (d) document.getElementById("built").textContent = `The index was built on ${d.built} from commit ${d.commit}.`;
+  }
   function render() {
     const v = q.value.trim();
     const url = new URL(location.href);
     if (v) url.searchParams.set("q", v); else url.searchParams.delete("q");
     history.replaceState(null, "", url);
     document.title = (v ? `${v} · ` : "") + "Search · ModernMath";
+    built();
     if (!v) { out.innerHTML = ""; return; }
+    ask();
+    if (!MMSearch.data()) { out.innerHTML = failure ? `<p>${esc(failure.message)}</p>` : '<p class="note">Loading the index…</p>'; return; }
     const all = MMSearch.find(v);
-    if (!all.length) { out.innerHTML = `<p>Nothing in ModernMath matches “${esc(v)}”.</p>`; return; }
+    const lost = failure ? `<p class="note">${esc(failure.message)} The results are those found by title, tag, label, number, entry, area or code.</p>` : "";
+    if (!all.length) { out.innerHTML = `<p>Nothing in ModernMath matches “${esc(v)}”.</p>` + lost; return; }
     const texts = all.filter((r) => r.via).length;
     let h = `<p class="note">${all.length} result${all.length === 1 ? "" : "s"} for “${esc(v)}”` +
-      (texts ? `, ${texts} of them statements found by their text or the text of their proofs` : "") + ".</p>";
+      (texts ? `, ${texts} of them statements found by their text or the text of their proofs` : "") + ".</p>" + lost;
     for (const [t, name] of GROUPS) {
       const rs = all.filter((r) => r.type === t);
       if (!rs.length) continue;
@@ -102,14 +118,15 @@ button.more { margin-top: .5rem; font: inherit; font-size: .9rem; padding: .25re
     if (b) { shown[b.dataset.t] = Infinity; render(); }
   });
   let timer = 0;
-  q.addEventListener("input", () => { for (const k in shown) delete shown[k]; clearTimeout(timer); timer = setTimeout(render, 120); });
+  q.addEventListener("input", () => {
+    for (const k in shown) delete shown[k];
+    if (failure) asked = false;
+    clearTimeout(timer);
+    timer = setTimeout(render, 120);
+  });
   q.value = new URLSearchParams(location.search).get("q") || "";
   out.innerHTML = q.value ? '<p class="note">Loading the index…</p>' : "";
-  MMSearch.load().then((d) => {
-    document.getElementById("built").textContent = `The index was built on ${d.built} from commit ${d.commit}.`;
-    render();
-    return MMSearch.loadText().then(render);
-  }).catch((err) => { out.innerHTML += `<p>${esc(err.message)}</p>`; });
+  MMSearch.load().then(render).catch((err) => { out.innerHTML += `<p>${esc(err.message)}</p>`; });
 }
 </script>
 </body></html>

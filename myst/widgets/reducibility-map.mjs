@@ -32,7 +32,7 @@ const NODES = [
   ["l2", 800, 590, 60, "borel", ["E", "_ℓ²"], "E_ℓ²"],
   ["iso3", 205, 535, 60, "borel", ["≅", "_3"], "isomorphism of torsion-free abelian groups of rank at most 3"],
   ["Einf", 330, 480, 60, "borel", ["E", "_∞"], "E_∞"],
-  ["QI", 200, 425, 64, "borel", ["∼", "_QI"], "quasi-isometry of finitely generated groups"],
+  ["QI", 200, 370, 64, "borel", ["∼", "_QI"], "quasi-isometry of finitely generated groups"],
   ["VI", 80, 425, 52, "borel", ["≈"], "virtual isomorphism of finitely generated groups"],
   ["EinfN", 520, 425, 66, "borel", ["E", "_∞", "^ℕ"], "E_∞^ℕ"],
   ["plus", 450, 370, 60, "borel", ["=", "^+"], "=⁺"],
@@ -72,6 +72,7 @@ const EDGES = [
   ["QI", "Elinf", "n"],
   ["Einf", "QI", "p"],
   ["E1", "QI", "p"],
+  ["VI", "QI", "p"],
   ["E0", "E0N", "s"],
   ["E0N", "c0", "s"],
   ["E0N", "EinfN", "n"],
@@ -96,7 +97,7 @@ const EDGES = [
 ];
 
 // Bend points of the arrows that would otherwise cross a box (MAP_ROUTES in the script).
-const ROUTES = { "l2>Elinf": [[730, 140]] };
+const ROUTES = { "l2>Elinf": [[730, 140]], "E0>QI": [[360, 695]] };
 
 function el(tag, attrs, parent) {
   const e = document.createElementNS(NS, tag);

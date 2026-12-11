@@ -24,8 +24,8 @@ Every page links to its sources:
 
 The two versions of an entry share a file name, in the folder of its area of
 MSC2020, the area of its primary MSC2020 code (`msc/entries.tsv`):
-`latex/entries/54-general-topology/03-automatic-continuity.tex` and
-`myst/54-general-topology/03-automatic-continuity.md`. The introduction of an area
+`latex/entries/54-general-topology/05-automatic-continuity.tex` and
+`myst/54-general-topology/05-automatic-continuity.md`. The introduction of an area
 is `latex/entries/<area>/00-about.tex` and `myst/<area>/index.md`; the front page
 is `latex/entries/00-modernmath.tex` and `myst/index.md`. The bibliography for
 both is in `references/`: one file for each of the nine parts that the areas

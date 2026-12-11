@@ -112,6 +112,9 @@ jobs:
                   raise SystemExit('robots.txt must point to the public sitemap')
               path.write_text(updated, encoding='utf-8')
           PY
+          # Link previews, canonical addresses, the home-screen icon and same-tab links
+          # within modernmath.com on every MyST page (see tools/head_tags.py).
+          python3 tools/head_tags.py "$GITHUB_WORKSPACE/_site"
           rm -rf _build
 
       - name: Build LaTeX version (website and PDF) at /latex/
@@ -133,6 +136,14 @@ jobs:
 
       - name: Write the search of ModernMath at /search/
         run: python3 latex/tools/search.py _site
+
+      - name: Test the search (its index and text come from one build; ranking as before)
+        run: |
+          python3 -m unittest discover -s latex/tools/tests -p 'test_*.py'
+          node --test latex/tools/tests/search.test.mjs
+
+      - name: Link previews for the pages that are not MyST pages
+        run: python3 myst/tools/head_tags.py --rest _site
 
       - name: Check that no raw TeX shows on the built site
         run: python3 latex/tools/check_site.py _site

@@ -282,7 +282,13 @@ way upstream").
 ## MyST version (`myst/`)
 
 * One Markdown file per entry in `myst/<area>/`, with the same file name as its
-  LaTeX twin; the area's introduction is `myst/<area>/index.md`. Each area is a
+  LaTeX twin; the area's introduction is `myst/<area>/index.md`. The front page,
+  `myst/index.md`, is kept short: the search, the map of the areas, the cards of the
+  views and the areas of MSC2020 that hold entries. "How to read ModernMath" and the
+  descriptions of the areas are on the guide, `myst/guide.md` (modernmath.com/guide/),
+  which has no LaTeX twin of its own: in the LaTeX version the same text is in the
+  front matter (`latex/entries/00-modernmath.tex`), so a change to one goes into the
+  other. Each area is a
   folder of the site: modernmath.com/<area>/<entry>, where mystmd drops the
   numbers in front of the folder and file names (modernmath.com/functional-analysis/uniform-convexity/).
   Renaming a file changes its address: add the old address to
@@ -392,15 +398,75 @@ way upstream").
   its caption ends with "(Illustration added for the encyclopaedia.)".
 * Figures follow the rules for content: they show what the text says, with its
   notation, and add no claims of their own.
-* The editor's mark, monogram, seal and emblem are not figures: they are images in
-  `images/logicartificialis/`, taken from <https://logicartificialis.org> and
-  resized, with no number, label or tag. The mark (`mark.svg`, and `mark.ico`
-  drawn from it, since mystmd serves its favicon as `favicon.ico`) is the
-  favicon and the logo in the header of both sites; the monogram is under the
-  editor's name on the front page and the title page; the seal and the
-  "Meaning guides" emblem stand side by side, without captions, at the end of
-  the front page (MyST: a `list-table` with class `la-emblems`; LaTeX:
-  `\emblem{file}{alt}`, whose alt text `postprocess.py` puts on the web page).
+* The logo of ModernMath is not a figure: it is in `images/modernmath/`, drawn as
+  vectors in two colours (navy `#012c68`, green `#098a4d`), with no number, label or
+  tag: a solid navy M with a small green tree under its V, traced from the image the
+  editor chose, with the M drawn as an exact polygon (it replaced an outlined M with
+  roots, whose thin lines were lost at small sizes). `logo.svg` is the logo in the
+  header of the MyST site and `logo-dark.svg`, light grey for the navy and a lighter
+  green, its dark-mode variant (`logo_dark` in `myst/myst.yml`); `icon.svg` is the logo on a white rounded tile, the favicon of
+  the LaTeX site, the search and the "Page not found" page and the link to the
+  front page at the right of the LaTeX site's header (`add_chrome()` in
+  `postprocess.py`); `favicon.ico`, drawn from `icon.svg` (16 to 256 pixels), is the
+  favicon of the MyST site, which mystmd serves as `/favicon.ico`, and so of the
+  pages that use that address.
+* The artwork of ModernMath is not a figure either: it is in `images/modernmath/art/`,
+  raster pictures in the colours of the logo, cropped and compressed from images that
+  the editor chose (and cleaned of generator watermarks), with no number, label or tag.
+  `hero-light.jpg` is the banner under the title of the MyST front page and
+  `hero-dark.jpg` its dark-mode version (two `{image}` blocks with the classes
+  `mm-hero mm-hero-light` and `mm-hero mm-hero-dark`, switched in
+  `myst/encyclopaedia.css`); `postprocess.py` puts `hero-light.jpg` at the top of the
+  LaTeX site's title page, and both head the README. The `explore-*.jpg` pictures head
+  the cards on the MyST front page that lead to the search, the dependency graphs, the
+  proof trees, the atlas, the LaTeX version and the formalisation:
+  `myst/tools/site_map.py` (`EXPLORE`) writes them at the comment
+  `% explore-modernmath` at build time, since the Sphinx check knows no cards.
+  `not-found.jpg` heads the "Page not found" page (`legacy_pages.py`), and
+  `social-card.jpg` (1200 by 630 pixels, the logo's emblem with the name and subtitle
+  of ModernMath) is the `thumbnail` of the MyST front page, which mystmd gives as the
+  picture of links to it (`og:image`) and to every page without a picture of its own.
+  `emblem.jpg` is the uncropped picture of the banner, from which the social cards
+  are drawn. Each area has, in `images/modernmath/art/areas/`, a banner
+  (`<area>-banner.svg`, and `<area>-banner-dark.svg` for dark mode: its code in
+  MSC2020 in large numerals beside a network of nodes drawn from a seed made of the
+  code), which `myst/tools/site_map.py` puts under the title of the area's
+  introduction at build time, and a social card (`<area>-card.jpg`, the emblem with
+  the name of ModernMath and the area's title), the picture of links to the area's
+  pages. `tools/art/area_art.py` draws both from `latex/tools/layout.py` (PARTS): run
+  it when an area is added or renamed; an area without them simply has no banner and
+  the card of the front page. The artwork illustrates nothing in the text, so it
+  never goes into an entry.
+* mystmd writes the `og:image` of a page only as a path within the site and no other
+  tags for link previews, and it opens every full address in a new tab, including
+  the top menu and the links to the search, the graphs, the atlas and the LaTeX
+  version, which are not MyST pages. Right after the MyST build, `myst/tools/head_tags.py`
+  completes the head of every MyST page: `og:image` as a full address (the area's
+  card on the pages of an area that have no picture of their own),
+  `twitter:card`, `og:url`, `og:description` (the page's `description`, otherwise the
+  subtitle of ModernMath), `<link rel="canonical">`, the home-screen icon
+  `/apple-touch-icon.png` (from `images/modernmath/apple-touch-icon.png`), and a small
+  script that opens links to modernmath.com in the same tab (links to other sites,
+  downloads and clicks with a modifier key keep their behaviour); `myst/encyclopaedia.css`
+  hides mystmd's "external link" icon on these links. A page's own
+  `description` in its front matter is used wherever it is given. Once the whole
+  site is built, `head_tags.py --rest` gives the other pages (the LaTeX version and
+  its tag pages, the search, the graphs, the atlas, the proof trees and `/msc/`) the
+  same link previews: the card of the page's area where it has one (from the source
+  file of a LaTeX page or tag page, the code of a class, or the graph's area),
+  otherwise the social card, and as description a tag page's "How to cite" line, the
+  page's own description or the subtitle, always in Unicode, never TeX.
+* The editor's mark, monogram, seal and emblem are not figures either: they are
+  images in `images/logicartificialis/`, taken from <https://logicartificialis.org>
+  and resized, with no number, label or tag. The monogram is under the editor's
+  name on the front page and the title page (in dark mode the MyST front page shows
+  `monogram-dark.png`, the same monogram in light grey and gold on a transparent
+  ground, switched in `myst/encyclopaedia.css`); the seal and the "Meaning guides"
+  emblem stand side by side, without captions, at the end of the front page
+  (MyST: a `list-table` with class `la-emblems`; LaTeX: `\emblem{file}{alt}`, whose
+  alt text `postprocess.py` puts on the web page). The mark (`mark.svg`,
+  `mark.ico`) was the favicon and header logo of both sites until the logo of
+  ModernMath replaced it.
 * The funding block at the end of the front page is one sentence: "This work
   is supported by ERC grant DAT (Definable Algebraic Topology), 101077154."
   The editor removed the DAT logo, the ERC and EU logos and the ERC's standard
@@ -450,9 +516,11 @@ way upstream").
   (`#s=<label>`, `#entry=<source file>`, `#msc=<code>`, `#area=<area>`).
 * The search (`/search/`) is written by `latex/tools/search.py` from the same data: the
   statements (title, tag, label, kind, number, flag), the entries with their MSC2020
-  codes, the areas and every class of MSC2020, in `/search/index.json`; the text of the
-  statements and proofs as plain text, in `/search/text.json`, read once a query is
-  typed (a statement found by its text shows the words around the match); the search
+  codes, the areas and every class of MSC2020, in `/search/index-v2.json`; the text of the
+  statements and proofs as plain text, in `/search/text-<id>.json`, the file that the
+  index names, read once a query is typed and used only with the index of its own build
+  (the docstring of `search.py` says how; a statement found by its text shows the words
+  around the match); the search
   page and `/search/search.js`, the search box that every view loads: the LaTeX site (at
   the top of its navigation, `postprocess.py`), the proof tree, the dependency graphs,
   the tree of ModernMath (`/msc/`), the atlas, and on the MyST site the menu and the

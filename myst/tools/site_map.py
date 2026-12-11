@@ -76,7 +76,40 @@ SITE = layout.SITE
 FORMAL = formal.Formal()
 MARK = "% map-of-the-encyclopaedia"
 SEARCH_MARK = "% search-of-modernmath"
+EXPLORE_MARK = "% explore-modernmath"
 AREAS = "% areas-of-modernmath"
+
+# The cards on the front page that lead to the views of ModernMath, each with its
+# artwork (images/modernmath/art; see AGENTS.md): title, address, image, one line.
+EXPLORE = [
+    ("Search", f"{SITE}/search/", "explore-search.jpg",
+     "Statements by title, tag, number or the words of their text; entries, areas "
+     "and classes of MSC2020."),
+    ("Dependency graphs", f"{SITE}/depgraph/", "explore-dependency-graphs.jpg",
+     "For each area: its entries, one entry, or one statement with what it rests on "
+     "and what rests on it."),
+    ("Proof trees", f"{SITE}/proof-tree/", "explore-proof-trees.jpg",
+     "The dependency graph of the whole encyclopaedia, with the main results at the top."),
+    ("Atlas", f"{SITE}/atlas/", "explore-atlas.jpg",
+     "Every statement on one map: what is formalised at the centre, the rest farther "
+     "out the more of what it rests on remains to be formalised."),
+    ("LaTeX version and PDF", f"{SITE}/latex/", "explore-latex.jpg",
+     "A permanent tag for every definition, theorem and remark, and a PDF of the "
+     "whole work."),
+    ("Formalisation", f"{SITE}/latex/formalisation.html", "explore-formalisation.jpg",
+     "The statements linked to the declarations of Mathlib, the Lean library, that "
+     "formalise them."),
+]
+
+
+def explore_cards():
+    """The grid of cards for EXPLORE_MARK (mystmd only: the Sphinx check never sees it):
+    two to a row on a phone, three on wider screens, so that the six fill two rows."""
+    out = ["::::{grid} 2 3 3 3", ":class: mm-explore", ""]
+    for title, url, image, line in EXPLORE:
+        out += [f":::{{card}} {title}", f":link: {url}",
+                f"![](../images/modernmath/art/{image})", "^^^", line, ":::", ""]
+    return "\n".join(out + ["::::"])
 PLACE = "% place-in-the-tree"
 PROOFS_MARK = "% proofs-section"
 DONE = "% statement-links"
@@ -529,7 +562,10 @@ def grouped_toc():
     if "        - title:" in text[start:end]:
         return False
     starts = dict(layout.strands())
-    rows = ["  toc:", "    - file: index.md"]
+    # Pages at the top of the folder other than the front page (the guide) stay where
+    # myst.yml puts them, after the front page and before the areas.
+    pages = re.findall(r"^    - file: ((?!index\.md$)[^/\n]+\.md)$", text[start:end], re.M)
+    rows = ["  toc:", "    - file: index.md"] + [f"    - file: {page}" for page in pages]
     group = None
     for stem in layout.stems():
         if stem == layout.FRONT:
@@ -569,11 +605,35 @@ def main():
         # The two versions have drifted apart: fail, so that it is fixed before merging.
         sys.exit(1)
 
+    # The banner of each area under the title of its introduction, a light and a dark
+    # version switched in encyclopaedia.css (tools/art/area_art.py draws them).
+    banners = 0
+    for path in intros:
+        code, slug = path.parent.name[:2], path.parent.name[3:]
+        if not (ROOT / "images" / "modernmath" / "art" / "areas" / f"{slug}-banner.svg").is_file():
+            continue
+        lines = path.read_text().split("\n")
+        if any("mm-area-banner" in line for line in lines):
+            continue
+        title = next(i for i, line in enumerate(lines) if line.startswith("# "))
+        name = lines[title][2:].strip()
+        block = []
+        for suffix, theme in (("", "light"), ("-dark", "dark")):
+            block += ["", f"```{{image}} ../../images/modernmath/art/areas/{slug}-banner{suffix}.svg",
+                      f":alt: The area {name}: its code {code} in MSC2020, beside a network of nodes.",
+                      f":class: mm-area-banner mm-area-banner-{theme}", "```"]
+        lines[title + 1:title + 1] = block
+        path.write_text("\n".join(lines))
+        banners += 1
+    print(f"Put the banners of {banners} areas under their titles")
+
     index = MYST / "index.md"
     text = index.read_text()
     if MARK in text:
         data = json.dumps({"data": site_map.map_data(src, "myst")}, ensure_ascii=False)
-        block = ("## Map of ModernMath\n\n"
+        # The map is wider than the text: it runs into the right margin, which the
+        # front page leaves free (`site: hide_outline` in its front matter).
+        block = ("## The areas\n\n"
                  ":::{anywidget} ./widgets/encyclopaedia-map.mjs\n"
                  ":class: col-page-right\n" + data + "\n:::")
         text = text.replace(MARK, block, 1)
@@ -581,6 +641,9 @@ def main():
     if SEARCH_MARK in text:
         text = text.replace(SEARCH_MARK, ":::{anywidget} ./widgets/search-box.mjs\n{}\n:::", 1)
         print("Put the search box on the front page")
+    if EXPLORE_MARK in text:
+        text = text.replace(EXPLORE_MARK, explore_cards(), 1)
+        print("Put the cards of the views of ModernMath on the front page")
     index.write_text(text)
 
     # The root of the tree of ModernMath is the home page: list its children, the
