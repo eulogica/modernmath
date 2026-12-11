@@ -1,0 +1,8 @@
+{
+  "challenge_module": "ModernMath.Statements.MathematicalLogic.BorelReducibility",
+  "solution_module": "ModernMath.Proofs.MathematicalLogic.BorelReducibility",
+  "theorem_names": [
+    "ModernMath.not_isSmooth_of_isGenericallyErgodic"
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}
