@@ -1,0 +1,139 @@
+# Formalisations of statements of the area Dynamical systems and ergodic theory (37-XX)
+# (see formal/README.md).
+
+def:dynamical-entourage:
+  - decl: Dynamics.dynEntourage
+    match: definition
+    note: >-
+      For a map T, a relation U (a SetRel X X, that is, a set of pairs) and
+      n : ℕ, dynEntourage T U n is the intersection over k < n of the preimages
+      of U under the k-th iterate of T × T: the pairs (x, y) with
+      (T^k x, T^k y) ∈ U for all k < n (Dynamics.mem_dynEntourage).
+    checked: 2026-12-10
+
+prop:dynamical-entourage:
+  - decl: [Dynamics.dynEntourage_mono, Dynamics.dynEntourage_comp_subset, Dynamics.isRefl_dynEntourage, Dynamics.isSymm_dynEntourage, Dynamics.dynEntourage_mem_uniformity, Function.Semiconj.preimage_dynEntourage]
+    match: same
+    note: >-
+      Items (1) to (5) in order; (3) is stated as the instances that make
+      dynEntourage T U n reflexive or symmetric when U is. Mathlib's composition
+      U ○ V of relations is the relation U ∘ V of this entry, and
+      Function.Semiconj φ S R says that φ ∘ S = R ∘ φ.
+    checked: 2026-12-10
+
+def:dynamical-cover:
+  - decl: [Dynamics.IsDynCoverOf, Dynamics.coverMincard, Dynamics.IsDynNetIn, Dynamics.netMaxcard]
+    match: definition
+    note: >-
+      IsDynCoverOf T F U n s says that every x ∈ F has some y ∈ s with
+      (x, y) ∈ dynEntourage T U n; IsDynNetIn T F U n s says that s ⊆ F and that
+      the sets (dynEntourage T U n).inv.ball x, which are the sets U^T_n(x) of
+      the entry, are pairwise disjoint for x ∈ s. coverMincard is the infimum
+      in ℕ∞ of the cardinalities of the finite dynamical covers (⊤ when there is
+      none), and netMaxcard the supremum in ℕ∞ of those of the finite dynamical
+      nets.
+    checked: 2026-12-10
+
+prop:cover-numbers:
+  - decl: [Dynamics.coverMincard_monotone_time, Dynamics.coverMincard_antitone, Dynamics.coverMincard_monotone_subset, Dynamics.netMaxcard_monotone_time, Dynamics.netMaxcard_antitone, Dynamics.netMaxcard_monotone_subset, Dynamics.coverMincard_eq_zero_iff, Dynamics.netMaxcard_eq_zero_iff, Dynamics.coverMincard_zero, Dynamics.coverMincard_univ, Dynamics.netMaxcard_zero, Dynamics.netMaxcard_univ, Dynamics.coverMincard_union_le]
+    match: same
+    note: >-
+      Mathlib states the monotonicity in the time, in the relation and in the
+      subset separately, which together give (1); the remaining declarations
+      are (2) and (3).
+    checked: 2026-12-10
+
+def:topological-entropy:
+  - decl: [Dynamics.coverEntropyEntourage, Dynamics.coverEntropyInfEntourage, Dynamics.netEntropyEntourage, Dynamics.netEntropyInfEntourage, Dynamics.coverEntropy, Dynamics.coverEntropyInf]
+    match: definition
+    note: >-
+      The cover and net entropies of a relation are expGrowthSup and
+      expGrowthInf of coverMincard and netMaxcard, that is, the upper and lower
+      limits in EReal of log(u n)/n, where log : ℝ≥0∞ → EReal sends 0 to ⊥ and
+      ⊤ to ⊤. coverEntropy T F and coverEntropyInf T F are the suprema of these
+      over the entourages of X; the topological entropy of T is
+      coverEntropy T univ.
+    checked: 2026-12-10
+
+prop:covers-nets:
+  - decl: [Dynamics.IsDynNetIn.card_le_card_of_isDynCoverOf, Dynamics.netMaxcard_le_coverMincard, Dynamics.coverMincard_le_netMaxcard]
+    match: same
+    note: >-
+      (1) is the first two declarations; (2) is the third, for a relation U
+      with U.IsRefl and U.IsSymm.
+    checked: 2026-12-10
+
+thm:entropy-nets:
+  - decl: [Dynamics.coverEntropy_eq_iSup_netEntropyEntourage, Dynamics.coverEntropyInf_eq_iSup_netEntropyInfEntourage]
+    match: same
+    note: >-
+      The equalities for h and for h⁻, for any map T and any subset F.
+    checked: 2026-12-10
+
+lem:cover-multiple:
+  - decl: [Dynamics.IsDynCoverOf.iterate_le_pow, Dynamics.coverMincard_mul_le_pow]
+    match: same
+    note: >-
+      MapsTo T F F is the hypothesis T(F) ⊆ F, and U.IsSymm says that U is
+      symmetric.
+    checked: 2026-12-10
+
+prop:entropy-upper-bound:
+  - decl: [Dynamics.coverEntropyEntourage_le_log_coverMincard_div, Dynamics.coverEntropyEntourage_le_coverEntropyInfEntourage]
+    match: same
+    note: >-
+      The inequality for n ≠ 0, and its consequence, with the division by n
+      taken in EReal.
+    checked: 2026-12-10
+
+thm:entropy-inf-sup:
+  - decl: Dynamics.coverEntropyInf_eq_coverEntropy
+    match: same
+    note: >-
+      For any map T and any F with MapsTo T F F.
+    checked: 2026-12-10
+
+prop:entropy-compact:
+  - decl: [Dynamics.coverMincard_finite_of_isCompact_uniformContinuous, Dynamics.coverMincard_finite_of_isCompact_invariant, Dynamics.coverEntropyEntourage_finite_of_isCompact_invariant]
+    match: same
+    note: >-
+      Mathlib's IsCompact assumes no separation axiom, as this entry does;
+      finiteness is stated as being less than ⊤.
+    checked: 2026-12-10
+
+prop:entropy-basic:
+  - decl: [Dynamics.coverEntropy_empty, Dynamics.coverEntropyInf_empty, Dynamics.coverEntropyInf_nonneg, Dynamics.coverEntropyInf_le_coverEntropy, Dynamics.coverEntropy_monotone, Dynamics.coverEntropyInf_monotone, Dynamics.coverEntropy_union, Dynamics.coverEntropy_biUnion_finset, Dynamics.coverEntropy_eq_iSup_basis, Dynamics.coverEntropyInf_eq_iSup_basis, Dynamics.coverEntropy_antitone, Dynamics.coverEntropyInf_antitone]
+    match: same
+    note: >-
+      Items (1) to (5) in order; finite unions are stated for the sets indexed
+      by a finite set (coverEntropy_biUnion_finset), and a fundamental system of
+      entourages is a basis of the filter of entourages (Filter.HasBasis). In (5),
+      Mathlib orders uniformities so that u ≤ u' when every entourage of u' is
+      an entourage of u, and states that the entropy is antitone.
+    checked: 2026-12-10
+
+thm:entropy-closure:
+  - decl: [Dynamics.coverEntropy_closure, Dynamics.coverEntropyInf_closure]
+    match: same
+    note: >-
+      For a continuous map T of a uniform space.
+    checked: 2026-12-10
+
+thm:entropy-semiconjugacy:
+  - decl: [Dynamics.coverEntropy_image_of_comap, Dynamics.coverEntropyInf_image_of_comap]
+    match: same
+    note: >-
+      UniformSpace.comap φ u is the inverse image of the uniformity u of Y
+      under φ, and Function.Semiconj φ S T says that φ ∘ S = T ∘ φ, where T is
+      the map R of the theorem.
+    checked: 2026-12-10
+
+cor:entropy-semiconjugacy:
+  - decl: [Dynamics.coverEntropy_image_le_of_uniformContinuous, Dynamics.coverEntropyInf_image_le_of_uniformContinuous, Dynamics.coverEntropy_restrict_subset, Dynamics.coverEntropyInf_restrict_subset, Dynamics.coverEntropy_restrict]
+    match: same
+    note: >-
+      (1) is the first two declarations. In (2), the restriction of T to G is
+      MapsTo.restrict T G G on the subtype G, whose uniformity is the one
+      induced by X, and F is seen in G as Subtype.val ⁻¹' F; coverEntropy_restrict
+      is the last statement.
+    checked: 2026-12-10

@@ -870,6 +870,838 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Dynamics.IsDynCoverOf",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "def",
+  "line": 84,
+  "labels": [
+   "def:dynamical-cover"
+  ],
+  "sha256": "cd28f6aa9a5cb5f8c000ec756097b096535d4d0be9a0957d05622b4c9a5ebf44",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.IsDynCoverOf.iterate_le_pow",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "lemma",
+  "line": 121,
+  "labels": [
+   "lem:cover-multiple"
+  ],
+  "sha256": "0f9f0dddace788cf5726eca7497654911fd1590e33c05bb998de3ed6b2b08e79",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.IsDynNetIn",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean",
+  "kind": "def",
+  "line": 74,
+  "labels": [
+   "def:dynamical-cover"
+  ],
+  "sha256": "f2688f2edf0a78f359edb75b932293cd960489e2f4342e310cdf12cc516ab812",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.IsDynNetIn.card_le_card_of_isDynCoverOf",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean",
+  "kind": "lemma",
+  "line": 93,
+  "labels": [
+   "prop:covers-nets"
+  ],
+  "sha256": "38094494b79be06ff169a896b847dc77b7d54af40b0b1ec0cc706f62d3c8eec9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropy",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "def",
+  "line": 438,
+  "labels": [
+   "def:topological-entropy"
+  ],
+  "sha256": "dd92780c8e9b4d1132487f4b743653f60349d6e4b8f3cbce81c629d916653eef",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropyEntourage",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "def",
+  "line": 342,
+  "labels": [
+   "def:topological-entropy"
+  ],
+  "sha256": "8b7816038f6cc1f2ae76b0965ab4a28d6e4588e47968cf6ac4dba913124a9365",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropyEntourage_finite_of_isCompact_invariant",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "lemma",
+  "line": 422,
+  "labels": [
+   "prop:entropy-compact"
+  ],
+  "sha256": "cb685ff132cb5a694d2cfc38b573effe3d7c13f6ac234aa11ee44c3ab7d3b080",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropyEntourage_le_coverEntropyInfEntourage",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "lemma",
+  "line": 417,
+  "labels": [
+   "prop:entropy-upper-bound"
+  ],
+  "sha256": "c0a9a3466a4e4549bf80697a76aa9bc5b8fc5bc03687229cc380e81f1886cd5a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropyEntourage_le_log_coverMincard_div",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "lemma",
+  "line": 396,
+  "labels": [
+   "prop:entropy-upper-bound"
+  ],
+  "sha256": "bda395defc416b32fa0289ed3d7cec5d3b44edc2ee6667428a09173d56d957ee",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropyInf",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "def",
+  "line": 445,
+  "labels": [
+   "def:topological-entropy"
+  ],
+  "sha256": "75940bc754e3be68f2e5f34badd41da4df5325f17434b2ee3064577575b7b1e1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropyInfEntourage",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "def",
+  "line": 348,
+  "labels": [
+   "def:topological-entropy"
+  ],
+  "sha256": "833f64b69028da5cd59fd5e5e483b6370f6ec6ba2161204594518c214dab6d8a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropyInf_antitone",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "lemma",
+  "line": 448,
+  "labels": [
+   "prop:entropy-basic"
+  ],
+  "sha256": "a5853dc4052869f7bef65b571729bfa73782438a05e08929890dbdc3a1afbddc",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropyInf_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/Subset.lean",
+  "kind": "lemma",
+  "line": 128,
+  "labels": [
+   "thm:entropy-closure"
+  ],
+  "sha256": "39291a6b8dc547b33cd8e7e3fc698227113d0bc5b1e4a93e137375fc508dcdce",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropyInf_empty",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "lemma",
+  "line": 496,
+  "labels": [
+   "prop:entropy-basic"
+  ],
+  "sha256": "024a5b41a3786a8c65eb4562a45fcbb283a070ff7f98089e71b70ef0700483f0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropyInf_eq_coverEntropy",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "lemma",
+  "line": 506,
+  "labels": [
+   "thm:entropy-inf-sup"
+  ],
+  "sha256": "c1f8c87089a72eeb371803c5b5e735bbfc8509047ec95878a3e2163b1c1369bb",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropyInf_eq_iSup_basis",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "lemma",
+  "line": 477,
+  "labels": [
+   "prop:entropy-basic"
+  ],
+  "sha256": "bfa590f6676532ca99478c5c42e9becc3de9faaf9cab4864a3ced3d2612058e4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropyInf_eq_iSup_netEntropyInfEntourage",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean",
+  "kind": "theorem",
+  "line": 337,
+  "labels": [
+   "thm:entropy-nets"
+  ],
+  "sha256": "7d669ca4864735e053a53d243c34d2065e5f4384d634c6db5f1231554079988f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropyInf_image_le_of_uniformContinuous",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/Semiconj.lean",
+  "kind": "theorem",
+  "line": 206,
+  "labels": [
+   "cor:entropy-semiconjugacy"
+  ],
+  "sha256": "8bd8f99c84697c46121f8c8e3b65824e023197fceb78a717a3ebfe9c5bd8281c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropyInf_image_of_comap",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/Semiconj.lean",
+  "kind": "theorem",
+  "line": 158,
+  "labels": [
+   "thm:entropy-semiconjugacy"
+  ],
+  "sha256": "45c17df7d1e84d5c4627332110cc6a46550a365838fe0f2ae64d49adc6e97f83",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropyInf_le_coverEntropy",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "lemma",
+  "line": 486,
+  "labels": [
+   "prop:entropy-basic"
+  ],
+  "sha256": "a9ad1fd5609baa85eb5fa0bd8dbfcd5c7ba1cbd85cb91d9ad51a285be8716617",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropyInf_monotone",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/Subset.lean",
+  "kind": "lemma",
+  "line": 85,
+  "labels": [
+   "prop:entropy-basic"
+  ],
+  "sha256": "2c2a4cb774d37c3fefb265cf829941cfc4347d7b0b90f5348af520871ceccf2d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropyInf_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "lemma",
+  "line": 499,
+  "labels": [
+   "prop:entropy-basic"
+  ],
+  "sha256": "fe0cb6e89ba74e564cb942125ec39458ff835c9eef862e754d529524b73436ff",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropyInf_restrict_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/Semiconj.lean",
+  "kind": "lemma",
+  "line": 185,
+  "labels": [
+   "cor:entropy-semiconjugacy"
+  ],
+  "sha256": "2575410c318014b5b5e3d170964d69e0c0bcb6d0ceefddae9d7c579c56cf2238",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropy_antitone",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "lemma",
+  "line": 452,
+  "labels": [
+   "prop:entropy-basic"
+  ],
+  "sha256": "fa0ef0544fe6e6d9453b2ff90f38303da248363cd21afdc4f7c47b18eef816ad",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropy_biUnion_finset",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/Subset.lean",
+  "kind": "lemma",
+  "line": 212,
+  "labels": [
+   "prop:entropy-basic"
+  ],
+  "sha256": "ab969684ef391d130c5e054c71bafa541079e5e0d01a5c567bdd2ecce7ead342",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropy_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/Subset.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "thm:entropy-closure"
+  ],
+  "sha256": "83207cb1872566f9b53f3cbb425a9acf4501cf774589cfb580a312999e3caf91",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropy_empty",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "lemma",
+  "line": 492,
+  "labels": [
+   "prop:entropy-basic"
+  ],
+  "sha256": "82ec319bcf14fa0b0f79b96d8239ca090807eb4906771d65edce125e49b5e11a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropy_eq_iSup_basis",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "lemma",
+  "line": 468,
+  "labels": [
+   "prop:entropy-basic"
+  ],
+  "sha256": "b692556698c186693b1a2118c8b84bee8559b59ddcc10ebf2ffac77f6db93687",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropy_eq_iSup_netEntropyEntourage",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean",
+  "kind": "theorem",
+  "line": 352,
+  "labels": [
+   "thm:entropy-nets"
+  ],
+  "sha256": "50f43f6aa9d60da26e3498a034b4ceae53ec6e3cd43b32ecf8eaeea9fc99bc2d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropy_image_le_of_uniformContinuous",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/Semiconj.lean",
+  "kind": "theorem",
+  "line": 198,
+  "labels": [
+   "cor:entropy-semiconjugacy"
+  ],
+  "sha256": "ba61c0c158950e072baaffaccded939257d8940edac589e58a26bf9afdbaa087",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropy_image_of_comap",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/Semiconj.lean",
+  "kind": "theorem",
+  "line": 137,
+  "labels": [
+   "thm:entropy-semiconjugacy"
+  ],
+  "sha256": "db75496c0ef6303c8f9e32f73fd48c5aeb1b8e14f95af97b2bd1d1435513d161",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropy_monotone",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/Subset.lean",
+  "kind": "lemma",
+  "line": 89,
+  "labels": [
+   "prop:entropy-basic"
+  ],
+  "sha256": "e36204efa65569f4d2bb1d554ba506108a2d81c95af6ab9fc099fc2030edf5d5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropy_restrict",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/Semiconj.lean",
+  "kind": "theorem",
+  "line": 193,
+  "labels": [
+   "cor:entropy-semiconjugacy"
+  ],
+  "sha256": "bb9e2d57753ae4a788d3d7473eeed6d4681e73c5d8fab4e0010a782faf3a595d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropy_restrict_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/Semiconj.lean",
+  "kind": "lemma",
+  "line": 179,
+  "labels": [
+   "cor:entropy-semiconjugacy"
+  ],
+  "sha256": "4228a840c1a09d073fde6a3a8c7cc316b7858e679779b09309e268dd878fe928",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverEntropy_union",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/Subset.lean",
+  "kind": "lemma",
+  "line": 177,
+  "labels": [
+   "prop:entropy-basic"
+  ],
+  "sha256": "0a2a3e8cd389d53a6606610404d9221c79e279c77bff86d2e26710576ac9dd0f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverMincard",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "def",
+  "line": 217,
+  "labels": [
+   "def:dynamical-cover"
+  ],
+  "sha256": "a6c83c7c4fff5015fcea15efbd5c98d55f37225f17981cb105318bf60e077dd9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverMincard_antitone",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "lemma",
+  "line": 228,
+  "labels": [
+   "prop:cover-numbers"
+  ],
+  "sha256": "992bc87c6186ff7312d0d60ab4ad535768eda3fe2732198da23550b4782b5010",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverMincard_eq_zero_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "lemma",
+  "line": 257,
+  "labels": [
+   "prop:cover-numbers"
+  ],
+  "sha256": "029594c6fbe46aa9ba6b7bebb872d04cf84b47065c8a207d6c7f98be84e8110c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverMincard_finite_of_isCompact_invariant",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "lemma",
+  "line": 306,
+  "labels": [
+   "prop:entropy-compact"
+  ],
+  "sha256": "e62e19a3b905ea43896f88abd7f3f26bf2bb64816eef64b410b929363b4c3186",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverMincard_finite_of_isCompact_uniformContinuous",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "lemma",
+  "line": 300,
+  "labels": [
+   "prop:entropy-compact"
+  ],
+  "sha256": "73cee29962ed888e12a6adca972cafa66c7c8e8aed1eef2631e0dd579c50ff50",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverMincard_le_netMaxcard",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean",
+  "kind": "lemma",
+  "line": 224,
+  "labels": [
+   "prop:covers-nets"
+  ],
+  "sha256": "f8959bd92dcf5a59fbea58c96cbf89ada31f3c02ca730c447e1512f6a903ef7c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverMincard_monotone_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/Subset.lean",
+  "kind": "lemma",
+  "line": 57,
+  "labels": [
+   "prop:cover-numbers"
+  ],
+  "sha256": "55eb3d434ab86dade511204f457a1f33ac88037288663699c58d49ea4aa10ffa",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverMincard_monotone_time",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "lemma",
+  "line": 224,
+  "labels": [
+   "prop:cover-numbers"
+  ],
+  "sha256": "dd08040b1cb8d51147126cb015ed60a410accb7683065497f44cb836651cd765",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverMincard_mul_le_pow",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "lemma",
+  "line": 282,
+  "labels": [
+   "lem:cover-multiple"
+  ],
+  "sha256": "2b1c2bffbc192073bb388264e1773a6ad922b95d3843974337c4655d85f35b5b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverMincard_union_le",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/Subset.lean",
+  "kind": "lemma",
+  "line": 151,
+  "labels": [
+   "prop:cover-numbers"
+  ],
+  "sha256": "eb7ccd63b6f7f7056e443ee08eee78deb3111237ad72d17dabae183fda7aa587",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverMincard_univ",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "lemma",
+  "line": 274,
+  "labels": [
+   "prop:cover-numbers"
+  ],
+  "sha256": "a0de5cf4d33fef526084d1cd8f1ad2bb9aaa85391b8e9ca52a82c67c1f781d5d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.coverMincard_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+  "kind": "lemma",
+  "line": 265,
+  "labels": [
+   "prop:cover-numbers"
+  ],
+  "sha256": "1460581ba477a35ec45aa7506d54a4c8d643a15eff1153f1303972d764b728ac",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.dynEntourage",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/DynamicalEntourage.lean",
+  "kind": "def",
+  "line": 52,
+  "labels": [
+   "def:dynamical-entourage"
+  ],
+  "sha256": "34361183e5da41aaaf0fc92a91aec00a883cae065565eb4d1af5f5a20b6617d8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.dynEntourage_comp_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/DynamicalEntourage.lean",
+  "kind": "lemma",
+  "line": 99,
+  "labels": [
+   "prop:dynamical-entourage"
+  ],
+  "sha256": "c146a7fc844f02b48aa225137333b27a1ebec945fa72e6c7d68d6058fb153809",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.dynEntourage_mem_uniformity",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/DynamicalEntourage.lean",
+  "kind": "lemma",
+  "line": 66,
+  "labels": [
+   "prop:dynamical-entourage"
+  ],
+  "sha256": "f317ea8c8206304f5c124171efa45129c92707ad89fd260e85e583de22937062",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.dynEntourage_mono",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/DynamicalEntourage.lean",
+  "kind": "lemma",
+  "line": 123,
+  "labels": [
+   "prop:dynamical-entourage"
+  ],
+  "sha256": "045683c06b8e5d400a7fd7168e757e754c9a39d25e9fa2c2c5c818d5e7f150ea",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.isRefl_dynEntourage",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/DynamicalEntourage.lean",
+  "kind": "instance",
+  "line": 91,
+  "labels": [
+   "prop:dynamical-entourage"
+  ],
+  "sha256": "b8fc6d02c0ad0724644d990a2ce942621fb836a589004e82c1a0cf76edb55841",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.isSymm_dynEntourage",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/DynamicalEntourage.lean",
+  "kind": "instance",
+  "line": 95,
+  "labels": [
+   "prop:dynamical-entourage"
+  ],
+  "sha256": "42b2436660446a4559e5d7144d8e99dbab42a3f008562e591eaf90c591999f62",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.netEntropyEntourage",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean",
+  "kind": "def",
+  "line": 258,
+  "labels": [
+   "def:topological-entropy"
+  ],
+  "sha256": "3d3bcce948c6d0563c8872c9dccc2f4f66fc1161265c1e809f4fd1322bc61fa0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.netEntropyInfEntourage",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean",
+  "kind": "def",
+  "line": 264,
+  "labels": [
+   "def:topological-entropy"
+  ],
+  "sha256": "f7b44b9a28222b14d58fd0a1d82bfc26b4a105afe798db582d21cd88a1d61af2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.netMaxcard",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean",
+  "kind": "def",
+  "line": 108,
+  "labels": [
+   "def:dynamical-cover"
+  ],
+  "sha256": "af780dc9820672cb9db7a0a8194caa3df4f24e2827cb026defaac14d2ebed1a9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.netMaxcard_antitone",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean",
+  "kind": "lemma",
+  "line": 119,
+  "labels": [
+   "prop:cover-numbers"
+  ],
+  "sha256": "a69cb37e47a70e61eb9221e5adf02f0dff9d9f09815fd85bbd8fe41bc4017b8e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.netMaxcard_eq_zero_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean",
+  "kind": "lemma",
+  "line": 166,
+  "labels": [
+   "prop:cover-numbers"
+  ],
+  "sha256": "9e8bfdaf25b4e1bc6ce50ab45e4ba8f475e22e80bb14a5a57de2f6274069e2c7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.netMaxcard_le_coverMincard",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean",
+  "kind": "lemma",
+  "line": 213,
+  "labels": [
+   "prop:covers-nets"
+  ],
+  "sha256": "f327325604b902f7edd5867eba64f5c848aa2652a543aebb22709592ffb13773",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.netMaxcard_monotone_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/Subset.lean",
+  "kind": "lemma",
+  "line": 61,
+  "labels": [
+   "prop:cover-numbers"
+  ],
+  "sha256": "66b2ed0bbecf40dbace47531b094609beea62633bf8a53e777f212bbb0c79c33",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.netMaxcard_monotone_time",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean",
+  "kind": "lemma",
+  "line": 115,
+  "labels": [
+   "prop:cover-numbers"
+  ],
+  "sha256": "60ce34e5a9384f90d1aa3a0536c5eb39e11ec75153497b3188efa9d465617b1c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.netMaxcard_univ",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean",
+  "kind": "lemma",
+  "line": 189,
+  "labels": [
+   "prop:cover-numbers"
+  ],
+  "sha256": "d4a95bb7799312b134259853b38a380cc2ceb6ed0b56df7c3481f140f7b31003",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dynamics.netMaxcard_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean",
+  "kind": "lemma",
+  "line": 181,
+  "labels": [
+   "prop:cover-numbers"
+  ],
+  "sha256": "8b0621500003e2a305c3a0567411e44063d0430bfcbcf8a8d445e7ee98179ef0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.Semiconj.preimage_dynEntourage",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/TopologicalEntropy/DynamicalEntourage.lean",
+  "kind": "lemma",
+  "line": 141,
+  "labels": [
+   "prop:dynamical-entourage"
+  ],
+  "sha256": "4d4949be832728ec6629f13a5701169c44f3fe1cd1d4d2afb3ece1f34c738de3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsClosed.exists_nat_bool_injection_of_not_countable",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Perfect.lean",
