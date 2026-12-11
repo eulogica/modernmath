@@ -106,7 +106,11 @@ isomorphism is strictly Borel reducible to quasi-isometry on $\mathcal{G}$
 virtual isomorphism (Question 1.7 of {cite}`Thomas2003BLMS`). He also conjectured
 that there is no Borel way of selecting an isomorphism class, or a virtual
 isomorphism class, within each quasi-isometry class
-(Conjectures 4.1 and 4.2 of {cite}`Thomas2009`).
+(Conjectures 4.1 and 4.2 of {cite}`Thomas2009`). LogicArtificialis proved the first conjecture
+({prf:ref}`thm-map-preprints`) and the first non-selection conjecture
+({prf:ref}`cor-qo-nonselection`), answered the question affirmatively
+({prf:ref}`thm-map-vi-qi`), and proved the second non-selection conjecture
+({prf:ref}`cor-qk-answers`).
 :::
 
 :::{prf:theorem} Williams

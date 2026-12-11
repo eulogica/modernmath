@@ -249,6 +249,21 @@ $E_\infty<_B{\sim_{\mathrm{QI}}}$ and $E_1<_B{\sim_{\mathrm{QI}}}$.
 :::
 
 :::{prf:proof}
+
+The first assertion is {prf:ref}`thm-qo-continuous`, and the second is
+{prf:ref}`thm-qo-main`, on the disjoint union of the compact spaces of normal subgroups
+of the free groups $F_d$, $d\geq1$, on which LogicArtificialis compares marked groups
+through their underlying groups ([](#sec-qo-background)). Sending a normal subgroup
+of $F_d$ to the marked group it represents in $\mathcal{G}_{\mathrm{m}}$ is continuous on each
+of these spaces. Conversely, each space of marked groups with $m$ generators is compact and
+open in the next one, and hence in $\mathcal{G}_{\mathrm{m}}$; so sending a point of
+$\mathcal{G}_{\mathrm{m}}$ to the normal subgroup that represents it with the least possible
+number of generators is continuous. Neither map changes the underlying group, so each is a
+Borel reduction of isomorphism, and of quasi-isometry, to the same relation on the other space.
+Composing the maps of {prf:ref}`thm-qo-continuous`, whose values lie in one of these spaces,
+with the first map gives the continuous maps of the statement, and the reducibilities of
+{prf:ref}`thm-qo-main` hold on $\mathcal{G}_{\mathrm{m}}$.
+
 The relation $E_\infty$ is an orbit equivalence relation, so the second statement
 gives ${\sim_{\mathrm{QI}}}\not\leq_BE_\infty$. And ${\sim_{\mathrm{QI}}}\not\leq_BE_1$,
 since $E_\infty\leq_B{\sim_{\mathrm{QI}}}$ and $E_\infty\not\leq_BE_1$
@@ -275,18 +290,20 @@ Question 1.7 of {cite}`Thomas2003BLMS`.
 :::
 
 :::{prf:proof}
+
+The two continuous maps come from {prf:ref}`thm-qk-vi` and {prf:ref}`thm-qk-universal`.
 LogicArtificialis works on the disjoint union of the compact spaces of normal
 subgroups of the free groups $F_d$, $d\geq1$, comparing marked groups through their
-underlying groups (Section 2.1 of {cite}`LupiniQIKsigma2026`). Sending a normal subgroup of
+underlying groups ([](#sec-qk-marked)). Sending a normal subgroup of
 $F_d$ to the marked group it represents in $\mathcal{G}_{\mathrm{m}}$ is continuous on
 each of these spaces. Conversely, each space of marked groups with $m$ generators is
 compact and open in the next one, and hence in $\mathcal{G}_{\mathrm{m}}$; so
 sending a point of $\mathcal{G}_{\mathrm{m}}$ to the normal subgroup that represents it
 with the least possible number of generators is continuous. Neither map changes the
 underlying group. Composing the continuous reduction of
-Theorem C of {cite}`LupiniQIKsigma2026`, whose values lie in one of these spaces, with
+{prf:ref}`thm-qk-vi`, whose values lie in one of these spaces, with
 these two maps gives the first map of the statement; composing the map of
-Theorem A of {cite}`LupiniQIKsigma2026`, defined on $\prod_{i\geq1}\{0,\dots,i\}$ with
+{prf:ref}`thm-qk-universal`, defined on $\prod_{i\geq1}\{0,\dots,i\}$ with
 values in one of these spaces, with the first of them and with the homeomorphism
 $(x_n)_{n\geq1}\mapsto(x_{n+1})_{n\geq1}$ of $\prod_{n\geq1}\{0,\dots,n-1\}$ onto
 $\prod_{i\geq1}\{0,\dots,i\}$, which drops the coordinate with one value and carries
