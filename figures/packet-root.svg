@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="555" height="247" viewBox="0 0 555 247" role="img" aria-label="Two adjacent boxes P and Q sharing a vertical side, the seam, whose top end is the vertex v. The last edge, an arrow along the top of P, ends at v; the first edge, an arrow along the top of Q, starts at v. Below P: terminal copy |p|; below Q: initial copy 0">
+<title>Two adjacent boxes P and Q sharing a vertical side, the seam, whose top end is the vertex v. The last edge, an arrow along the top of P, ends at v; the first edge, an arrow along the top of Q, starts at v. Below P: terminal copy |p|; below Q: initial copy 0</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#25303b"/></marker></defs>
+<g font-family="'STIX Two Text','Times New Roman',Times,serif" font-size="17" fill="#25303b">
+<rect x="105.0" y="63.0" width="150.0" height="135.0" fill="none" stroke="#25303b" stroke-width="1.4"/>
+<rect x="255.0" y="63.0" width="150.0" height="135.0" fill="none" stroke="#25303b" stroke-width="1.4"/>
+<text x="180.0" y="136.5" font-size="20" text-anchor="middle" fill="#25303b" font-weight="normal" font-style="italic">P</text>
+<text x="330.0" y="136.5" font-size="20" text-anchor="middle" fill="#25303b" font-weight="normal" font-style="italic">Q</text>
+<line x1="130.0" y1="63.0" x2="220.0" y2="63.0" stroke="#25303b" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="255.0" y1="63.0" x2="345.0" y2="63.0" stroke="#25303b" stroke-width="2" marker-end="url(#arrow)"/>
+<circle cx="255.0" cy="63.0" r="4" fill="#25303b" stroke="#25303b" stroke-width="1.5"/>
+<text x="245.0" y="48.0" font-size="18" text-anchor="start" fill="#25303b" font-weight="normal" font-style="italic">v</text>
+<text x="110.0" y="48.0" font-size="15" text-anchor="start" fill="#25303b" font-weight="normal">last edge</text>
+<text x="285.0" y="48.0" font-size="15" text-anchor="start" fill="#25303b" font-weight="normal">first edge</text>
+<text x="265.0" y="183.0" font-size="15" text-anchor="start" fill="#25303b" font-weight="normal">seam</text>
+<text x="95.0" y="233.0" font-size="15" text-anchor="start" fill="#25303b" font-weight="normal">terminal copy |<tspan font-style="italic">p</tspan>|</text>
+<text x="325.0" y="233.0" font-size="15" text-anchor="start" fill="#25303b" font-weight="normal">initial copy 0</text>
+</g>
+</svg>

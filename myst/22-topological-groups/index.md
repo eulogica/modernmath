@@ -31,7 +31,11 @@ Polish groups in turn: [non-Archimedean groups](#sec-non-archimedean),
 [topological groupoids and their continuous cohomology](#sec-topological-groupoids)
 and, from a preprint of LogicArtificialis whose proofs are reproduced in
 [](#sec-proofs-cohomological-length-groupoids), the
-[cohomological length of groupoids](#sec-cohomological-length-groupoids). *22Bxx Locally compact abelian groups (LCA
+[cohomological length of groupoids](#sec-cohomological-length-groupoids), and, from a preprint
+of LogicArtificialis whose proofs are reproduced in
+[](#sec-proofs-exactness-amenability-groupoids), the equivalence of
+[exactness and amenability at infinity](#sec-exactness-amenability-groupoids) for étale
+groupoids. *22Bxx Locally compact abelian groups (LCA
 groups)* treats [Pontryagin duality](#sec-pontryagin-duality), and shows that
 [the Hausdorff, the locally compact and the Polish abelian groups](#sec-categories-abelian-groups)
 form quasi-abelian categories that are not abelian, with many thick
@@ -127,7 +131,10 @@ source and range maps, let the transformation groupoid of a left action have
 the arrows $(x,h)$ from $x$ to $hx$, and use the sign $b\circ r-b\circ s$ for
 coboundaries in degree one; Renault {cite}`Renault1980` writes $d$ for the source
 map and uses right actions. Phantom lengths are as in
-{prf:ref}`def-la-phantom-length`.
+{prf:ref}`def-la-phantom-length`. The entry on exactness,
+[](#sec-exactness-amenability-groupoids), writes the transformation groupoid
+of a left action as the set of pairs $(y,g)$ with $p(y)=r(g)$, from $g^{-1}y$ to $y$, as
+its source does ({prf:ref}`def-gex-amenable`).
 
 ```{toctree}
 :maxdepth: 1
