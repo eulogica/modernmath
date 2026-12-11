@@ -442,7 +442,13 @@ way upstream").
   `/apple-touch-icon.png` (from `images/modernmath/apple-touch-icon.png`), and a small
   script that opens links to modernmath.com in the same tab (links to other sites,
   downloads and clicks with a modifier key keep their behaviour). A page's own
-  `description` in its front matter is used wherever it is given.
+  `description` in its front matter is used wherever it is given. Once the whole
+  site is built, `head_tags.py --rest` gives the other pages (the LaTeX version and
+  its tag pages, the search, the graphs, the atlas, the proof trees and `/msc/`) the
+  same link previews: the card of the page's area where it has one (from the source
+  file of a LaTeX page or tag page, the code of a class, or the graph's area),
+  otherwise the social card, and as description a tag page's "How to cite" line, the
+  page's own description or the subtitle, always in Unicode, never TeX.
 * The editor's mark, monogram, seal and emblem are not figures either: they are
   images in `images/logicartificialis/`, taken from <https://logicartificialis.org>
   and resized, with no number, label or tag. The monogram is under the editor's
