@@ -147,8 +147,37 @@ def bratteli():
                "the Cantor set, with 1, 2, 4, 8 vertices of size 1, each splitting into two")
 
 
+def packet_root():
+    """The figure of the preprint on exactness of groupoids (Lemma gex-packet-reconstruction),
+    redrawn from its picture environment: one unit of the picture is 5 pixels."""
+    k, h = 5.0, 43
+    X = lambda x: 20 + k * x
+    Y = lambda y: 18 + k * (h - y)
+    frame = lambda x, y: (f'<rect x="{X(x):.1f}" y="{Y(y + 27):.1f}" width="{k * 30:.1f}" '
+                          f'height="{k * 27:.1f}" fill="none" stroke="{INK}" stroke-width="1.4"/>')
+    body = [frame(17, 7), frame(47, 7)]
+    body.append(math(X(32), Y(20.5) + 6, "P", 20))
+    body.append(math(X(62), Y(20.5) + 6, "Q", 20))
+    body.append(line(X(22), Y(34), X(40), Y(34), width=2, arrow=True))
+    body.append(line(X(47), Y(34), X(65), Y(34), width=2, arrow=True))
+    body.append(circle(X(47), Y(34), 4, fill=INK))
+    body.append(math(X(45), Y(37), "v", 18, anchor="start"))
+    body.append(text(X(18), Y(37), "last edge", 15, anchor="start"))
+    body.append(text(X(53), Y(37), "first edge", 15, anchor="start"))
+    body.append(text(X(49), Y(10), "seam", 15, anchor="start"))
+    body.append(text(X(15), Y(0), "terminal copy |" + '<tspan font-style="italic">p</tspan>|', 15,
+                     anchor="start"))
+    body.append(text(X(61), Y(0), "initial copy 0", 15, anchor="start"))
+    return svg(int(X(105)) + 10, int(Y(0)) + 14, "\n".join(body),
+               "Two adjacent boxes P and Q sharing a vertical side, the seam, whose top end is the "
+               "vertex v. The last edge, an arrow along the top of P, ends at v; the first edge, an "
+               "arrow along the top of Q, starts at v. Below P: terminal copy |p|; below Q: initial "
+               "copy 0")
+
+
 FIGURES = {
     "bratteli": bratteli,
+    "packet-root": packet_root,
 }
 
 if __name__ == "__main__":
