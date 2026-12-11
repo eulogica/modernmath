@@ -40,7 +40,7 @@ of {prf:ref}`def-nrl-Cartan` is one in the sense of
 :label: thm-nrl-normalizer-gap
 
 With the notation of [](#sec-nrl-notation), let $A$ be a separable unital C*-algebra, let $D\subseteq A$ be a masa, and let $u\in U(A|D)\setminus U(D)$. There is a
-character $\chi $ of $D$ such that
+character $\chi$ of $D$ such that
 
 $$
 \Vert u-d\Vert ^{2}\geq 1+|\chi (d)|^{2}\qquad (d\in D).
@@ -53,8 +53,7 @@ $$
 u-\lambda 1\Vert \geq \sqrt{1+|\lambda |^{2}},
 $$
 
-for $\lambda \in \mathbb{C}$, and in particular $\Vert u-1\Vert \geq \sqrt{2}
-$.
+for $\lambda \in \mathbb{C}$, and in particular $\Vert u-1\Vert \geq \sqrt{2}$.
 :::
 
 *Proof summary.* Evaluation at a point that the homeomorphism induced by $u$ on the spectrum of $D$ moves extends to a state of $A$, which vanishes on $u$ ({prf:ref}`lem-nrl-normalizer-state`). The gap makes the Weyl group $U(A|D)/U(D)$ discrete, and countable when $A$ is separable. The proof is in [](#sec-nrl-normalizer-sheets).
@@ -73,12 +72,12 @@ extension property in $A$. The following are equivalent:
    \overline{\{\mathrm{Ad}(v):v\in U(A),\ \Vert v-1\Vert\leq\eta\}}^{\mathrm{Ph}^{1}\mathrm{Aut}(A)}
    $$
 
-   in $\mathrm{Ph}^{1}\mathrm{Aut}(A)$ is contained in $\mathrm{Inn}(A) $;
-3. $\mathrm{Inn}\left( A\right) $ is $\boldsymbol{\Sigma }_{2}^{0}$ in $\mathrm{Ph}^{1}\mathrm{Aut}\left( A\right) $, with respect to the uniform
+   in $\mathrm{Ph}^{1}\mathrm{Aut}(A)$ is contained in $\mathrm{Inn}(A)$;
+3. $\mathrm{Inn}\left( A\right)$ is $\boldsymbol{\Sigma }_{2}^{0}$ in $\mathrm{Ph}^{1}\mathrm{Aut}\left( A\right)$, with respect to the uniform
    topology;
 4. $A$ has automorphism length at most $3/2$.
 
-Moreover, if $\varepsilon $ witnesses (LC), then one may take $\eta
+Moreover, if $\varepsilon$ witnesses (LC), then one may take $\eta
 =\varepsilon /3$ in (2).
 :::
 
@@ -93,7 +92,7 @@ $$
 J=\bigoplus_{\alpha\in\Lambda}K(H_{\alpha}),\qquad A=\widetilde{J},
 $$
 
-where $K(H_{\alpha})$ denotes the algebra of compact operators on $H_{\alpha} $, the direct sum is the $c_{0}$-direct sum, and $\widetilde{J}$
+where $K(H_{\alpha})$ denotes the algebra of compact operators on $H_{\alpha}$, the direct sum is the $c_{0}$-direct sum, and $\widetilde{J}$
 denotes the unitisation. Then every masa $B\subseteq A$ has the unique
 extension property. Consequently, every masa in $A$ satisfies metric
 normality with constant $1$.
@@ -109,7 +108,7 @@ let $B\subseteq A$ be a unital C*-subalgebra. Then the following are
 equivalent:
 
 1. $B$ satisfies the normaliser-correction property (NC);
-2. $\mathrm{Aut}(A\Vert B)=\langle \mathrm{Inn}(A),\mathrm{Aut}(A|B)\rangle $ is closed in $\mathrm{Aut}(A)$ for the uniform topology.
+2. $\mathrm{Aut}(A\Vert B)=\langle \mathrm{Inn}(A),\mathrm{Aut}(A|B)\rangle$ is closed in $\mathrm{Aut}(A)$ for the uniform topology.
 :::
 
 *Proof summary.* The proof is in [](#sec-nrl-normalizer-correction).
@@ -135,10 +134,10 @@ there exists a conditional expectation $E:A\rightarrow B$. Then exactly one
 of the following holds:
 
 1. $\ell _{\mathrm{aut}}\left( A|B\right) =\ell _{\mathrm{aut}}\left(
-   A\right) $;
+   A\right)$;
 2. $\ell _{\mathrm{aut}}\left( A|B\right) =0$ and $\ell _{\mathrm{aut}}\left( A\right) =1$.
 
-The second alternative occurs precisely when $A$ has an outer bounded $\ast $-derivation while every bounded $\ast $-derivation of $A$ mapping $B$ into $B $ is of the form $\mathrm{ad}(b)$ for some $b\in iB_{\mathrm{sa}}$.
+The second alternative occurs precisely when $A$ has an outer bounded $\ast$-derivation while every bounded $\ast$-derivation of $A$ mapping $B$ into $B$ is of the form $\mathrm{ad}(b)$ for some $b\in iB_{\mathrm{sa}}$.
 :::
 
 *Proof summary.* The proof is in [](#sec-nrl-relative-derivation-length).
@@ -257,7 +256,8 @@ This subsection and the six that follow reproduce, from the preprint of
 LogicArtificialis {cite}`LupiniNormalizer2026` in its version of 10 September 2026, the
 proofs of the results stated above. The text is that of the preprint, with British
 spelling: its sections appear as subsections, its macros are expanded, its labels
-renamed, and its tables are ruled with plain lines; its introduction, whose results
+renamed, its tables are ruled with plain lines, and two citation locators say in words
+the implications they write with arrows; its introduction, whose results
 are summarised above, is left out, with the acknowledgments it contains. The preprint
 has not been refereed. Its Theorems 3.2, 3.12, 4.7, 4.18, 5.10, 6.19, 7.8 and 7.9 and
 its Corollaries 4.24, 5.27, 6.14 and 6.24 are the results stated above; they are not
@@ -860,7 +860,7 @@ below for $B$ applies equally with $D$ in place of $B$.
 Suppose that $A$ is a separable unital C*-algebra and that $B\subseteq A$ is
 a unital abelian C*-subalgebra. We denote the centre of a C*-algebra $C$ by $ZC$; in particular, the centre of $A$ is $ZA$. Let $\mathrm{Aut}(A)$ be the group of
 automorphisms of $A$, and let $\mathrm{aut}(A)$ be the real Banach space of
-bounded $\ast $-derivations of $A$. For a skew-adjoint element $k\in iA_{\mathrm{sa}}$ put
+bounded $\ast$-derivations of $A$. For a skew-adjoint element $k\in iA_{\mathrm{sa}}$ put
 
 $$
 \mathrm{ad}(k):=[k,\mathord\cdot ],\qquad \mathrm{inn}(A):=\{\mathrm{ad}(k):k\in iA_{\mathrm{sa}}\}.
@@ -879,7 +879,7 @@ $$
 \mathrm{Ph}^{1}\mathrm{out}\left( A\right) :=\frac{\mathrm{Ph}^{1}\mathrm{aut}\left( A\right) }{\mathrm{inn}\left( A\right) }
 $$
 
-which is a phantom Banach space with a Polish cover. The derivation length $\ell _{\mathrm{aut}}\left( A\right) $ of $A$ is defined to be $0$ if $\mathrm{out}\left(
+which is a phantom Banach space with a Polish cover. The derivation length $\ell _{\mathrm{aut}}\left( A\right)$ of $A$ is defined to be $0$ if $\mathrm{out}\left(
 A\right) =0$, and equal to $1+\ell _{\mathrm{Ph}}(\mathrm{Ph}^{1}\mathrm{out}\left( A\right) )$ otherwise; see Section 6 of {cite}`LupiniDerivationLength2026v3`.
 
 Define now
@@ -920,9 +920,9 @@ $$
 \mathrm{aut}\left( A\Vert B\right) :=\mathrm{inn}(A)+\mathrm{aut}(A|B)\text{.}
 $$
 
-Analogously, we define $U\left( A\right) $ to be the unitary group of $A$,
-and $U\left( A|B\right) $ to be the closed subgroup consisting of those $u\in U\left( A\right) $ such that $uBu^{\ast }=B$. For $u\in U\left(
-A\right) $, define the corresponding inner automorphism $\mathrm{Ad}\left(
+Analogously, we define $U\left( A\right)$ to be the unitary group of $A$,
+and $U\left( A|B\right)$ to be the closed subgroup consisting of those $u\in U\left( A\right)$ such that $uBu^{\ast }=B$. For $u\in U\left(
+A\right)$, define the corresponding inner automorphism $\mathrm{Ad}\left(
 u\right) :=u\left( \cdot \right) u^{\ast }$ of $A$. Define thus
 
 $$
@@ -930,24 +930,24 @@ $$
 U\left( A\right) \right\} \text{.}
 $$
 
-Then $\mathrm{Aut}\left( A\right) $ is a Polish group with respect to the
-point-norm topology, and $\mathrm{Inn}\left( A\right) $ is a normal Polish
-subgroup of $\mathrm{Aut}\left( A\right) $ with respect to the quotient
-topology induced from $U\left( A\right) $. We record once and for all that $\mathrm{Aut}\left( A|B\right) $ is a *closed* subgroup of $\mathrm{Aut}\left( A\right) $ for the point-norm topology, and hence is itself a Polish
-group: convergence in $\mathrm{Aut}\left( A\right) $ entails pointwise
+Then $\mathrm{Aut}\left( A\right)$ is a Polish group with respect to the
+point-norm topology, and $\mathrm{Inn}\left( A\right)$ is a normal Polish
+subgroup of $\mathrm{Aut}\left( A\right)$ with respect to the quotient
+topology induced from $U\left( A\right)$. We record once and for all that $\mathrm{Aut}\left( A|B\right)$ is a *closed* subgroup of $\mathrm{Aut}\left( A\right)$ for the point-norm topology, and hence is itself a Polish
+group: convergence in $\mathrm{Aut}\left( A\right)$ entails pointwise
 convergence of the automorphisms together with their inverses, and both $\alpha \left( B\right) \subseteq B$ and $\alpha ^{-1}\left( B\right)
-\subseteq B$ pass to such limits. Likewise $U\left( A|B\right) $ is a closed
-subgroup of $U\left( A\right) $, the kernel of $\mathrm{Ad}:U(A|B)\rightarrow \mathrm{Aut}(A|B)$ is the closed subgroup $U\left(
-ZA \right) $, and therefore
+\subseteq B$ pass to such limits. Likewise $U\left( A|B\right)$ is a closed
+subgroup of $U\left( A\right)$, the kernel of $\mathrm{Ad}:U(A|B)\rightarrow \mathrm{Aut}(A|B)$ is the closed subgroup $U\left(
+ZA \right)$, and therefore
 
 $$
 \mathrm{Inn}\left( A|B\right) \cong U\left( A|B\right) /U\left( ZA \right)
 $$
 
-is a Polish subgroup of $\mathrm{Aut}\left( A|B\right) $, with continuous
-inclusion. Define also $\mathrm{Ph}^{1}\mathrm{Aut}\left( A\right) $ to be
-the uniform closure of $\mathrm{Inn}\left( A\right) $ in $\mathrm{Aut}\left(
-A\right) $, which is a Polish subgroup of $\mathrm{Aut}\left( A\right) $
+is a Polish subgroup of $\mathrm{Aut}\left( A|B\right)$, with continuous
+inclusion. Define also $\mathrm{Ph}^{1}\mathrm{Aut}\left( A\right)$ to be
+the uniform closure of $\mathrm{Inn}\left( A\right)$ in $\mathrm{Aut}\left(
+A\right)$, which is a Polish subgroup of $\mathrm{Aut}\left( A\right)$
 with respect to the uniform topology.
 
 Then
@@ -956,8 +956,8 @@ $$
 \mathrm{Out}\left( A\right) :=\frac{\mathrm{Aut}\left( A\right) }{\mathrm{Inn}\left( A\right) }
 $$
 
-is a group with a Polish cover. The automorphism length $\ell _{\mathrm{Aut}}\left( A\right) $ of $A$ is by definition the phantom length of $\mathrm{Out}\left( A\right) $; see Section 7 of {cite}`LupiniDerivationLength2026v3`. Then the
-phantom subgroup $\mathrm{Ph}^{1}\mathrm{Out}\left( A\right) $ is equal to
+is a group with a Polish cover. The automorphism length $\ell _{\mathrm{Aut}}\left( A\right)$ of $A$ is by definition the phantom length of $\mathrm{Out}\left( A\right)$; see Section 7 of {cite}`LupiniDerivationLength2026v3`. Then the
+phantom subgroup $\mathrm{Ph}^{1}\mathrm{Out}\left( A\right)$ is equal to
 
 $$
 \frac{\mathrm{Ph}^{1}\mathrm{Aut}\left( A\right) }{\mathrm{Inn}\left(
@@ -976,7 +976,7 @@ and the exact shift identity is Lemma 9.6 of {cite}`LupiniDerivationLength2026v3
 The latter is specific to the automorphism presentation: canonical iteration
 alone does not give an exact shift at lower fractional values.
 Here Lemma 7.2 of {cite}`LupiniDerivationLength2026v3` identifies $\mathrm{Ph}^{1}\mathrm{Aut}\left(
-A\right) $ with the uniform closure of $\mathrm{Inn}\left( A\right) $.
+A\right)$ with the uniform closure of $\mathrm{Inn}\left( A\right)$.
 
 We use the revised absolute comparison theorem throughout:
 
@@ -998,13 +998,13 @@ multiplicative, and difference Borel class, for every countable $\beta$
 
 Define then:
 
-- $\mathrm{Aut}^{B}\left( A\right) :=\left\{ \alpha \in \mathrm{Aut}\left( A\right) :\alpha |_{B}=\mathrm{id}_{B}\right\} $;
+- $\mathrm{Aut}^{B}\left( A\right) :=\left\{ \alpha \in \mathrm{Aut}\left( A\right) :\alpha |_{B}=\mathrm{id}_{B}\right\}$;
 - $\mathrm{Aut}\left( A|B\right) :=\left\{ \alpha \in \mathrm{Aut}\left(
-  A\right) :\alpha \left( B\right) =B\right\} $;
-- $\mathrm{Aut}(A\Vert B):=\langle \mathrm{Inn}(A),\mathrm{Aut}(A|B)\rangle \subseteq \mathrm{Aut}\left( A\right) $.
+  A\right) :\alpha \left( B\right) =B\right\}$;
+- $\mathrm{Aut}(A\Vert B):=\langle \mathrm{Inn}(A),\mathrm{Aut}(A|B)\rangle \subseteq \mathrm{Aut}\left( A\right)$.
 
-Since $\mathrm{Inn}\left( A\right) $ is normal in $\mathrm{Aut}\left(
-A\right) $, we have
+Since $\mathrm{Inn}\left( A\right)$ is normal in $\mathrm{Aut}\left(
+A\right)$, we have
 
 $$
 \mathrm{Aut}\left( A\Vert B\right) =\mathrm{Inn}(A)\mathrm{Aut}(A|B)\text{.}
@@ -1013,9 +1013,9 @@ $$
 Define also:
 
 - $\mathrm{Inn}^{B}\left( A\right) :=\left\{ \mathrm{Ad}\left( u\right)
-  \in \mathrm{Inn}\left( A\right) :u\in U\left( B\right) \right\} $;
+  \in \mathrm{Inn}\left( A\right) :u\in U\left( B\right) \right\}$;
 - $\mathrm{Inn}\left( A|B\right) :=\left\{ \mathrm{Ad}\left( u\right)
-  \in \mathrm{Inn}\left( A\right) :u\in U\left( A|B\right) \right\} =\mathrm{Inn}\left( A\right) \cap \mathrm{Aut}\left( A|B\right) $.
+  \in \mathrm{Inn}\left( A\right) :u\in U\left( A|B\right) \right\} =\mathrm{Inn}\left( A\right) \cap \mathrm{Aut}\left( A|B\right)$.
 
 For any unital C*-subalgebra $B\subseteq A$, the definitions of $U(A|B)$, $\mathrm{Aut}(A|B)$, $\mathrm{Aut}(A\Vert B)$, and $\mathrm{Inn}(A|B)$
 require no commutativity assumption. In this generality, put
@@ -1071,7 +1071,7 @@ used throughout.
   - setwise stabiliser of $B$
   - $\mathrm{Out}(A|B)=\mathrm{Aut}(A|B)/\mathrm{Inn}(A|B)$
 * - $\mathrm{Aut}(A\Vert B)$
-  - $\langle \mathrm{Inn}(A),\mathrm{Aut}(A|B)\rangle $
+  - $\langle \mathrm{Inn}(A),\mathrm{Aut}(A|B)\rangle$
   - —
 * - $A\ddagger B$
   - $\mathrm{Aut}(A|B)$ modulo $\mathrm{Inn}^{B}(A)$
@@ -1138,8 +1138,8 @@ We isolate the following multiplicative-domain observation.
 :::{prf:lemma}
 :label: lem-nrl-normalizer-state
 
-Let $A$ be a separable unital C*-algebra, let $D\subseteq A$ be a unital C*-subalgebra, let $\chi $ be a character of $D$,
-and let $\omega $ be a state of $A$ extending $\chi $. Then
+Let $A$ be a separable unital C*-algebra, let $D\subseteq A$ be a unital C*-subalgebra, let $\chi$ be a character of $D$,
+and let $\omega$ be a state of $A$ extending $\chi$. Then
 
 $$
 \omega (da)=\omega (ad)=\chi (d)\omega (a)\qquad (d\in D,\ a\in A).
@@ -1160,8 +1160,8 @@ and similarly $\omega(ad)=0$. Apply this to $d-\chi(d)1$.
 :::{prf:proof}
 
 *Proof of {prf:ref}`thm-nrl-normalizer-gap`.* Since $u\notin U(D)$ and $D$ is a masa, $\beta _{u}\neq \mathrm{id}_{D}$ and
-hence $\varphi _{u}\neq \mathrm{id}_{X}$. Choose $x_{0}\in X$ with $y_{0}:=\varphi _{u}(x_{0})\neq x_{0}$, let $\chi $ be evaluation at $y_{0}$,
-and extend $\chi $ to a state $\omega $ of $A$. Choose $d_{0}\in C(X)$ with $d_{0}(x_{0})=1$ and $d_{0}(y_{0})=0$. Since $ud_{0}=\beta _{u}(d_{0})u$,
+hence $\varphi _{u}\neq \mathrm{id}_{X}$. Choose $x_{0}\in X$ with $y_{0}:=\varphi _{u}(x_{0})\neq x_{0}$, let $\chi$ be evaluation at $y_{0}$,
+and extend $\chi$ to a state $\omega$ of $A$. Choose $d_{0}\in C(X)$ with $d_{0}(x_{0})=1$ and $d_{0}(y_{0})=0$. Since $ud_{0}=\beta _{u}(d_{0})u$,
 {prf:ref}`lem-nrl-normalizer-state` gives
 
 $$
@@ -1198,7 +1198,7 @@ Only the nontrivial case needs proof. Write $\beta (f)=f\circ \varphi ^{-1}$
 with $\varphi \neq \mathrm{id}_{X}$, and choose $x_{0}$ with $y_{0}=\varphi
 (x_{0})\neq x_{0}$. Urysohn's lemma gives $f\in C(X)$ with $\Vert f\Vert
 \leq 1$, $f(x_{0})=1$, and $f(y_{0})=-1$. Then $|\beta
-(f)(y_{0})-f(y_{0})|=2 $.
+(f)(y_{0})-f(y_{0})|=2$.
 :::
 
 :::{prf:remark}
@@ -1297,7 +1297,7 @@ parts (a) and (c).
 
 There is also a von Neumann-algebraic antecedent to the above results. For a
 faithful normal conditional expectation $E\colon M\rightarrow N$,
-Argerami–Stojanoff identify the connected components of the normaliser of $E $ and prove that the associated Weyl quotient is discrete (Proposition 2.6 of {cite}`ArgeramiStojanoff1999`).
+Argerami–Stojanoff identify the connected components of the normaliser of $E$ and prove that the associated Weyl quotient is discrete (Proposition 2.6 of {cite}`ArgeramiStojanoff1999`).
 :::
 
 :::{prf:remark}
@@ -1378,15 +1378,15 @@ using $1-\sqrt{1-s}\leq s$ and $\sqrt{1+s}-1\leq s/2$ for $s\in \lbrack 0,1]$. T
 
 :::{prf:proof}
 
-*Proof of {prf:ref}`thm-nrl-local-closure-characterization`.* (1)$\Rightarrow $(2). This is the only inclusion-specific implication. Its
+*Proof of {prf:ref}`thm-nrl-local-closure-characterization`.* (1)$\Rightarrow$(2). This is the only inclusion-specific implication. Its
 UEP input is the Archbold–Bunce–Gregson averaging theorem (Corollary 2.7 of {cite}`ArchboldBunceGregson1982`), used through the constant-one
 metric-normality estimate of {prf:ref}`lem-nrl-uep-estimate` below, which is
 stated and proved in [](#sec-nrl-dixmier) and is independent
 of the present subsection; compare the terminology of {cite}`HadwinShen2014`.
 
-Let $\varepsilon $ witness (LC), put $\eta :=\varepsilon /3$, and
-let $v_{j}\in U(A)$ satisfy $\Vert v_{j}-1\Vert \leq \eta $ and $\mathrm{Ad}(v_{j})\rightarrow \beta $ in norm; in particular $(\mathrm{Ad}(v_{j}))_{j}$
-is Cauchy. Write $c_{jk}:=v_{j}^{\ast }v_{k}\in U(A) $ and
+Let $\varepsilon$ witness (LC), put $\eta :=\varepsilon /3$, and
+let $v_{j}\in U(A)$ satisfy $\Vert v_{j}-1\Vert \leq \eta$ and $\mathrm{Ad}(v_{j})\rightarrow \beta$ in norm; in particular $(\mathrm{Ad}(v_{j}))_{j}$
+is Cauchy. Write $c_{jk}:=v_{j}^{\ast }v_{k}\in U(A)$ and
 
 $$
 s_{jk}:=\Vert \mathrm{Ad}(v_{j})-\mathrm{Ad}(v_{k})\Vert =\Vert \mathrm{Ad}(c_{jk})-\mathrm{id}\Vert =\sup_{\Vert a\Vert \leq 1}\Vert
@@ -1414,7 +1414,7 @@ $$
 v_{j}^{\ast }v_{k}-d_{jk}\Vert \;\leq \;8s_{jk}\;\longrightarrow \;0.
 $$
 
-The quotient metric on $U\left( A\right) /U\left( D\right) $ is complete,
+The quotient metric on $U\left( A\right) /U\left( D\right)$ is complete,
 being the quotient of a complete bi-invariant metric by a closed subgroup
 (Section 2.2 of {cite}`Gao2009`). Therefore $[v_{k}]\rightarrow
 \lbrack v]$ for some $v\in U(A)$; choosing near-optimal coset
@@ -1440,7 +1440,7 @@ v_{k}-v_{l}\Vert +\Vert v-v_{l}e_{l}\Vert \;\leq \;\Vert v_{k}e_{k}-v\Vert
 $$
 
 where we used $\Vert v_{k}^{\ast }v-v_{l}^{\ast }v\Vert =\Vert
-v_{k}-v_{l}\Vert \leq \Vert v_{k}-1\Vert +\Vert 1-v_{l}\Vert \leq 2\eta $.
+v_{k}-v_{l}\Vert \leq \Vert v_{k}-1\Vert +\Vert 1-v_{l}\Vert \leq 2\eta$.
 Fix $N$ with $\Vert v_{j}e_{j}-v\Vert \leq \varepsilon /6$ for all $j\geq N$; then for $k\geq N$,
 
 $$
@@ -1448,7 +1448,7 @@ $$
 $$
 
 The unitaries $f_{k}:=e_{k}e_{N}^{\ast }$ ($k\geq N$) lie in $U(D)$ and
-satisfy $\Vert f_{k}-1\Vert \leq \varepsilon $, and
+satisfy $\Vert f_{k}-1\Vert \leq \varepsilon$, and
 
 $$
 \mathrm{Ad}(f_{k})\;=\;\mathrm{Ad}(e_{k})\circ (\mathrm{Ad}(e_{N}))^{-1}\;\longrightarrow \gamma \circ (\mathrm{Ad}(e_{N}))^{-1}.
@@ -1462,18 +1462,18 @@ $$
 }\,w^{\ast })\;\in \;\mathrm{Inn}(A).
 $$
 
-(2)$\Rightarrow $(1). If $u\in U(D)$ and $\Vert u-1\Vert\leq\eta$, then $\mathrm{Ad}(u)$ belongs to the set whose closure occurs in (2). Therefore
+(2)$\Rightarrow$(1). If $u\in U(D)$ and $\Vert u-1\Vert\leq\eta$, then $\mathrm{Ad}(u)$ belongs to the set whose closure occurs in (2). Therefore
 (2), with $\varepsilon=\eta$, implies (LC).
 
-(2)$\Leftrightarrow $(3). We use the standard Baire-category criterion for a
+(2)$\Leftrightarrow$(3). We use the standard Baire-category criterion for a
 dense Polish subgroup $N$ of a Polish group $H$: $N$ is $\boldsymbol{\Sigma }_{2}^{0}$ in $H$ if and only if some intrinsic identity neighbourhood has $H$-closure contained in $N$. Indeed, the forward implication follows by
 writing $N$ as a countable union of $H$-closed sets and applying the Baire
 category theorem, while the converse follows by covering $N$ with countably
 many translates of that closure. Apply the criterion to $N=\mathrm{Inn}(A)$
-and $H=\mathrm{Ph}^{1}\mathrm{Aut}(A)$. The images of the norm balls about $1 $ in $U(A)$ form an identity-neighbourhood basis for the quotient Polish
+and $H=\mathrm{Ph}^{1}\mathrm{Aut}(A)$. The images of the norm balls about $1$ in $U(A)$ form an identity-neighbourhood basis for the quotient Polish
 topology of $\mathrm{Inn}(A)$, so the criterion is exactly (2).
 
-(3)$\Leftrightarrow $(4). This follows from the fact that
+(3)$\Leftrightarrow$(4). This follows from the fact that
 
 $$
 \mathrm{Ph}^{1}\mathrm{Aut}\left( A\right) =s_{1}^{\mathrm{Inn}(A)}(\mathrm{Aut}(A))
@@ -1532,7 +1532,7 @@ $$
 }:v\in U(B)\}.
 $$
 
-Thus, $\mathcal{D}_{B}\left( a\right) $ is the closed convex hull of the
+Thus, $\mathcal{D}_{B}\left( a\right)$ is the closed convex hull of the
 orbit of $a$ under the canonical action $U(B)\curvearrowright A$ by
 conjugation. The inclusion has the *relative Dixmier property* if
 
@@ -1590,10 +1590,10 @@ normality with constant $C$ for some $C>0$.
 
 The condition in {prf:ref}`def-nrl-metric-normality` admits an
 equivalent formulation as a closed-range condition, which we record for
-later use. Recall that, for a Banach $B$-bimodule $X$, a *derivation* $B\rightarrow X$ is a bounded linear map $\delta $ satisfying $\delta \left(
+later use. Recall that, for a Banach $B$-bimodule $X$, a *derivation* $B\rightarrow X$ is a bounded linear map $\delta$ satisfying $\delta \left(
 bb^{\prime }\right) =\delta \left( b\right) b^{\prime }+b\delta \left(
-b^{\prime }\right) $. We write $\mathcal{Z}^{1}(B,X)$ for the space of such
-maps, which is a closed subspace of $\mathcal{B}\left( B,X\right) $; $\mathcal{B}^{1}(B,X)$ for the subspace of *inner* derivations $b\mapsto
+b^{\prime }\right)$. We write $\mathcal{Z}^{1}(B,X)$ for the space of such
+maps, which is a closed subspace of $\mathcal{B}\left( B,X\right)$; $\mathcal{B}^{1}(B,X)$ for the subspace of *inner* derivations $b\mapsto
 xb-bx$ with $x\in X$; and
 
 $$
@@ -1619,26 +1619,26 @@ range $\mathcal{B}^{1}(B,A)$. Moreover, the following assertions are
 equivalent:
 
 1. $B$ satisfies metric normality;
-2. $\Phi $ is bounded below;
+2. $\Phi$ is bounded below;
 3. $\mathcal{B}^{1}(B,A)$ is norm-closed in $\mathcal{Z}^{1}(B,A)$;
-4. $H^{1}\left( B,A\right) $ is Hausdorff;
-5. there is no bounded sequence $\left( a_{n}\right) $ in $A$ such that $\sup_{u\in U(B)}\Vert ua_{n}-a_{n}u\Vert \rightarrow 0$ and $\mathrm{dist}(a_{n},B)=1$ for every $n$.
+4. $H^{1}\left( B,A\right)$ is Hausdorff;
+5. there is no bounded sequence $\left( a_{n}\right)$ in $A$ such that $\sup_{u\in U(B)}\Vert ua_{n}-a_{n}u\Vert \rightarrow 0$ and $\mathrm{dist}(a_{n},B)=1$ for every $n$.
 
 When these hold, the least constant $C$ in {eq}`eq-nrl-finite-metric-normality`
-is the norm of the inverse of $\Phi $ on its range; it satisfies $C\geq 1/2$
+is the norm of the inverse of $\Phi$ on its range; it satisfies $C\geq 1/2$
 whenever $B\neq A$, with equality for the diagonal masa in $M_{2}\left(
-\mathbb{C}\right) $.
+\mathbb{C}\right)$.
 :::
 
 :::{prf:proof}
 Since $B$ is abelian, $\mathrm{ad}(a)|_{B}$ depends only on the coset $a+B$,
 and it is a derivation of $B$ into $A$ because $\mathrm{ad}(a)$ is a
 derivation of $A$. Conversely, an inner derivation of $B$ into $A$ is by
-definition of the form $\mathrm{ad}(a)|_{B}$ with $a\in A$. Thus $\Phi $ is
+definition of the form $\mathrm{ad}(a)|_{B}$ with $a\in A$. Thus $\Phi$ is
 well defined with range $\mathcal{B}^{1}(B,A)$.
 
-Write $n\left( a\right) :=\sup_{u\in U(B)}\Vert ua-au\Vert $. By the
-Russo–Dye theorem the closed unit ball of $B$ is the closed convex hull of $U(B)$, and $b\mapsto \Vert ab-ba\Vert $ is convex and continuous, so that
+Write $n\left( a\right) :=\sup_{u\in U(B)}\Vert ua-au\Vert$. By the
+Russo–Dye theorem the closed unit ball of $B$ is the closed convex hull of $U(B)$, and $b\mapsto \Vert ab-ba\Vert$ is convex and continuous, so that
 
 $$
 \left\Vert \Phi \left( a+B\right) \right\Vert =\sup_{\Vert b\Vert \leq
@@ -1646,28 +1646,28 @@ $$
 $$
 
 For $b\in B$ we have $n\left( a\right) =n\left( a-b\right) \leq 2\Vert
-a-b\Vert $, whence $n\left( a\right) \leq 2\,\mathrm{dist}(a,B)=2\Vert
-a+B\Vert $ and $\Vert \Phi \Vert \leq 2$. If $n\left( a\right) =0$, then $a$
+a-b\Vert$, whence $n\left( a\right) \leq 2\,\mathrm{dist}(a,B)=2\Vert
+a+B\Vert$ and $\Vert \Phi \Vert \leq 2$. If $n\left( a\right) =0$, then $a$
 commutes with every unitary of $B$ and hence with $B$, so that $a\in
-B^{\prime }\cap A=B$ by maximal abelianness; thus $\Phi $ is injective.
+B^{\prime }\cap A=B$ by maximal abelianness; thus $\Phi$ is injective.
 
 By definition, {eq}`eq-nrl-finite-metric-normality` holds with constant $C$ if
-and only if $\Vert a+B\Vert \leq C\Vert \Phi \left( a+B\right) \Vert $ for
+and only if $\Vert a+B\Vert \leq C\Vert \Phi \left( a+B\right) \Vert$ for
 every $a\in A$, which is (2). Since $B$ is closed, $A/B$ is a Banach space,
 and $\mathcal{Z}^{1}(B,A)$ is a Banach space; an injective bounded linear
 map between Banach spaces is bounded below if and only if it has closed
 range, so (2) and (3) are equivalent. Assertion (4) is a restatement of (3),
-the quotient seminorm on $H^{1}\left( B,A\right) $ being a norm precisely
+the quotient seminorm on $H^{1}\left( B,A\right)$ being a norm precisely
 when $\mathcal{B}^{1}(B,A)$ is closed.
 
 If (2) fails, choose $a_{n}\in A$ with $\Vert a_{n}+B\Vert =1$ and $n\left(
 a_{n}\right) \rightarrow 0$; replacing $a_{n}$ by $a_{n}-b_{n}$ for suitable
 $b_{n}\in B$ changes neither quantity and gives $\Vert a_{n}\Vert \leq 2$,
-so (5) fails. Conversely, a sequence as in (5) witnesses that $\Phi $ is not
+so (5) fails. Conversely, a sequence as in (5) witnesses that $\Phi$ is not
 bounded below.
 
 Finally, $n\leq 2\,\mathrm{dist}(\cdot ,B)$ forces $\mathrm{dist}(a,B)\leq
-C\,n\left( a\right) \leq 2C\,\mathrm{dist}(a,B)$, so $C\geq 1/2$ as soon as $\mathrm{dist}(a,B)>0$ for some $a\in A$. For the diagonal masa $B$ in $M_{2}\left( \mathbb{C}\right) $ and $a$ with off-diagonal entries $x$ and $y$
+C\,n\left( a\right) \leq 2C\,\mathrm{dist}(a,B)$, so $C\geq 1/2$ as soon as $\mathrm{dist}(a,B)>0$ for some $a\in A$. For the diagonal masa $B$ in $M_{2}\left( \mathbb{C}\right)$ and $a$ with off-diagonal entries $x$ and $y$
 one computes $\mathrm{dist}(a,B)=\max \{\left\vert x\right\vert ,\left\vert
 y\right\vert \}$ and, taking $u=\mathrm{diag}(1,-1)$, $n\left( a\right)
 =2\max \{\left\vert x\right\vert ,\left\vert y\right\vert \}$; hence $C=1/2$.
@@ -1693,14 +1693,14 @@ $$
 U(B)}\Vert ku-uk\Vert =C\Vert S\left( k\right) \Vert \qquad (k\in iA_{\mathrm{sa}})\text{.}
 $$ (eq-nrl-metric-normality-skew-estimate)
 
-In particular, $S$ induces a bounded-below map on $iA_{\mathrm{sa}}/iB_{\mathrm{sa}}$, and $\mathrm{ran}\left( S\right) $ is closed in $\mathcal{B}(B,A)$.
+In particular, $S$ induces a bounded-below map on $iA_{\mathrm{sa}}/iB_{\mathrm{sa}}$, and $\mathrm{ran}\left( S\right)$ is closed in $\mathcal{B}(B,A)$.
 :::
 
 :::{prf:proof}
 By {prf:ref}`prop-nrl-metric-normality-closed-range`, $\mathrm{ad}\left(
 k\right) |_{B}=0$ if and only if $k\in B$, so that $\ker \left( S\right)
 =iA_{\mathrm{sa}}\cap B=iB_{\mathrm{sa}}$, and $\Vert S\left( k\right) \Vert
-=\sup_{u\in U(B)}\Vert ku-uk\Vert $. If $k\in iA_{\mathrm{sa}}$ and $b\in B$, then $\left( b-b^{\ast }\right) /2\in iB_{\mathrm{sa}}$ and
+=\sup_{u\in U(B)}\Vert ku-uk\Vert$. If $k\in iA_{\mathrm{sa}}$ and $b\in B$, then $\left( b-b^{\ast }\right) /2\in iB_{\mathrm{sa}}$ and
 
 $$
 \left\Vert k-\frac{b-b^{\ast }}{2}\right\Vert =\left\Vert \frac{(k-b)-(k-b)^{\ast }}{2}\right\Vert \leq \Vert k-b\Vert \text{,}
@@ -1728,7 +1728,7 @@ H^{1}\left( B,A\right) \cong \{x\in A^{\ast\ast}:[x,B]\subseteq A\}\bigl/\bigl(A
 $$
 
 Under this algebraic identification, give the displayed quotient the
-quotient seminorm transported from $H^{1}\left( B,A\right) $. Metric
+quotient seminorm transported from $H^{1}\left( B,A\right)$. Metric
 normality is precisely the assertion that this seminorm is a norm,
 equivalently that the quotient is Hausdorff.
 :::
@@ -1749,7 +1749,7 @@ normal (Question 2, p. 551 of {cite}`HadwinShen2014`). In the general
 form of their definition (p. 530 of {cite}`HadwinShen2014`) the supremum
 in {eq}`eq-nrl-finite-metric-normality` is taken over the unitaries of the
 relative commutant of $B$ in $A$, which is $B$ itself when $B$ is a masa.
-Taking instead $B=ZA $, so that the distance is measured to
+Taking instead $B=ZA$, so that the distance is measured to
 the centre and the supremum is taken over $U(A)$, one recovers the constant
 treated by Somerset, who showed that it is finite if and only if the
 primitive spectrum of $A$ has finite connecting order (Theorem 4.4 and
@@ -1868,7 +1868,7 @@ $$
 \leq\varphi(e_{F})\varphi(x^{\ast}x)=0.
 $$
 
-Since $e_{F}x\rightarrow x$ in norm, $\varphi$ annihilates $J$. Thus $\varphi $ is the quotient character $A\rightarrow A/J\cong\mathbb{C}$. This
+Since $e_{F}x\rightarrow x$ in norm, $\varphi$ annihilates $J$. Thus $\varphi$ is the quotient character $A\rightarrow A/J\cong\mathbb{C}$. This
 proves the unique extension property. The final assertion follows from {prf:ref}`lem-nrl-uep-estimate`(2).
 :::
 
@@ -1878,7 +1878,7 @@ proves the unique extension property. The final assertion follows from {prf:ref}
 In the finite-factor perturbation literature the conclusion analogous to
 that in {prf:ref}`def-nrl-normalizer-correction`, where the operator norm
 is replaced by the $2$-norm, is described by saying that a unitary which
-\textquotedblleft almost normalises\textquotedblright a masa is close to a
+“ almost normalises” a masa is close to a
 normalising unitary {cite}`SinclairSmith2001,PopaSinclairSmith2004`.
 :::
 
@@ -1898,9 +1898,9 @@ $$
 N_{\mathrm{f}}\left( A|B\right) =\{n\in N\left( A|B\right) :n^{2}=0\}\text{.}
 $$
 
-Notice that $N\left( A|B\right) \cap U\left( A\right) =U\left( A|B\right) $.
-The elements of $N\left( A|B\right) $ are called *normalisers*, and the
-elements of $N_{\mathrm{f}}\left( A|B\right) $ are called *free
+Notice that $N\left( A|B\right) \cap U\left( A\right) =U\left( A|B\right)$.
+The elements of $N\left( A|B\right)$ are called *normalisers*, and the
+elements of $N_{\mathrm{f}}\left( A|B\right)$ are called *free
 normalisers*.
 
 We now recall the notion of *regular* masa in a C*-algebra; see Definition 4.5(ii) of {cite}`Renault2008` and Definition 3.8 and
@@ -1911,8 +1911,8 @@ condition defining a diagonal, but not regularity as such.)
 :label: def-nrl-regular-masa
 
 Let $A$ be a unital C*-algebra and let $B\subseteq
-A $ be a masa. We say that $B$ is *regular* in $A$ if $N\left(
-A|B\right) $ has dense linear span in $A$.
+A$ be a masa. We say that $B$ is *regular* in $A$ if $N\left(
+A|B\right)$ has dense linear span in $A$.
 :::
 
 Since $N(A|B)$ is a $\ast$-semigroup containing $B$, this is equivalent to
@@ -1934,7 +1934,7 @@ $$ (eq-nrl-invariant-expectation)
 
 The terminology follows
 Brown–Fuller–Pitts–Reznikoff: if $\mathcal{S}\subseteq N(A|B)$ is a
-generating $\ast $-semigroup, a conditional expectation satisfying {eq}`eq-nrl-invariant-expectation` for every $x\in \mathcal{S}$ is called an $\mathcal{S}$-invariant conditional expectation; when $\mathcal{S}=N(A|B)$,
+generating $\ast$-semigroup, a conditional expectation satisfying {eq}`eq-nrl-invariant-expectation` for every $x\in \mathcal{S}$ is called an $\mathcal{S}$-invariant conditional expectation; when $\mathcal{S}=N(A|B)$,
 it is called simply an invariant conditional expectation (Definition 3.13 of {cite}`BrownFullerPittsReznikoff2024`). The same terminology is used in their
 sequel (Example 3.8 and the discussion following Notation 3.9 of {cite}`BrownFullerPittsReznikoff2025`). The covariance identity itself appeared earlier
 under the terminology that the expectation is *normalised by a
@@ -2048,23 +2048,23 @@ Let $A$ be a unital C*-algebra, and let $B\subseteq A$ be a unital C*-subalgebra
   \Vert \mathrm{Ad}(u)\circ \beta -\mathrm{id}_{A}\Vert <\delta ,
   $$
 
-  there is $w\in U(A|B)$ such that $\Vert u-w\Vert <\varepsilon $.
+  there is $w\in U(A|B)$ such that $\Vert u-w\Vert <\varepsilon$.
 :::
 
 :::{prf:proof}
 
-*Proof of {prf:ref}`thm-nrl-nc-characterization`.* (1)$\Rightarrow $(2). We first record the local factorisation furnished by
+*Proof of {prf:ref}`thm-nrl-nc-characterization`.* (1)$\Rightarrow$(2). We first record the local factorisation furnished by
 (NC). Given $\varepsilon >0$, choose a corresponding $\delta >0$.
-If $\gamma \in \mathrm{Aut}(A\Vert B)$ and $\Vert \gamma -\mathrm{id}_{A}\Vert <\delta $, write $\gamma =\mathrm{Ad}(u)\circ \beta $ with $u\in
+If $\gamma \in \mathrm{Aut}(A\Vert B)$ and $\Vert \gamma -\mathrm{id}_{A}\Vert <\delta$, write $\gamma =\mathrm{Ad}(u)\circ \beta$ with $u\in
 U(A)$ and $\beta \in \mathrm{Aut}(A|B)$. Choose $n\in U(A|B)$ with $\Vert
-u-n\Vert <\varepsilon $ and put
+u-n\Vert <\varepsilon$ and put
 
 $$
 v:=un^{\ast },\qquad \sigma :=\mathrm{Ad}(n)\circ \beta .
 $$
 
-Then $\sigma \in \mathrm{Aut}(A|B)$, $\gamma =\mathrm{Ad}(v)\circ \sigma $,
-and $\Vert v-1\Vert =\Vert u-n\Vert <\varepsilon $.
+Then $\sigma \in \mathrm{Aut}(A|B)$, $\gamma =\mathrm{Ad}(v)\circ \sigma$,
+and $\Vert v-1\Vert =\Vert u-n\Vert <\varepsilon$.
 
 Let $(\alpha _{j})$ be a sequence in $\mathrm{Aut}(A\Vert B)$ such that $\Vert \alpha _{j}-\alpha \Vert \rightarrow 0$ for some $\alpha \in \mathrm{Aut}(A)$. It suffices to prove that $\alpha \in \mathrm{Aut}(A\Vert B)$.
 
@@ -2154,10 +2154,10 @@ $$
 
 as required.
 
-(2)$\Rightarrow $(1). Assume that $\mathrm{Aut}(A\Vert B)$ is uniformly
+(2)$\Rightarrow$(1). Assume that $\mathrm{Aut}(A\Vert B)$ is uniformly
 closed. Let $X:=\mathrm{Aut}(A\Vert B)/\mathrm{Aut}(A|B)$ be the space of
 left cosets $\alpha \mathrm{Aut}(A|B)$. Let $d_{0}$ be the (two-sided
-invariant) uniform metric on $\mathrm{Aut}\left( A\right) $. Since $\mathrm{Aut}(A|B)$ is closed,
+invariant) uniform metric on $\mathrm{Aut}\left( A\right)$. Since $\mathrm{Aut}(A|B)$ is closed,
 
 $$
 \bar{d}(\alpha \mathrm{Aut}(A|B),\gamma \mathrm{Aut}(A|B)):=\inf_{\beta \in
@@ -2179,7 +2179,7 @@ $$
 v\cdot (\alpha \mathrm{Aut}(A|B)):=(\mathrm{Ad}(v)\circ \alpha )\mathrm{Aut}(A|B).
 $$
 
-The Effros Open Mapping Theorem (Theorem 2.1, the implication (2)$\Rightarrow $(1) of {cite}`Effros1965`) therefore shows that the orbit
+The Effros Open Mapping Theorem (Theorem 2.1, the implication from (2) to (1) of {cite}`Effros1965`) therefore shows that the orbit
 map $p$ is open, its hypothesis being automatic here since the single orbit $X$ is Polish. Given $\varepsilon >0$, the set
 
 $$
@@ -2188,22 +2188,22 @@ $$
 
 is consequently a neighbourhood of $\mathrm{Aut}(A|B)$ in $X$. By continuity
 of the quotient map $\mathrm{Aut}(A\Vert B)\rightarrow X$, there is $\delta
->0$ such that every $\gamma \in \mathrm{Aut}(A\Vert B)$ with $\Vert \gamma -\mathrm{id}_{A}\Vert <\delta $ can be written
+>0$ such that every $\gamma \in \mathrm{Aut}(A\Vert B)$ with $\Vert \gamma -\mathrm{id}_{A}\Vert <\delta$ can be written
 
 $$
 \gamma =\mathrm{Ad}(v)\circ \sigma ,\qquad \Vert v-1\Vert <\varepsilon
 ,\quad \sigma \in \mathrm{Aut}(A|B).
 $$
 
-Now suppose that $u\in U(A)$ and $\beta \in \mathrm{Aut}(A|B)$ satisfy $\Vert \mathrm{Ad}(u)\circ \beta -\mathrm{id}_{A}\Vert <\delta $. Apply the
-preceding factorisation to $\gamma =\mathrm{Ad}(u)\circ \beta $. Then
+Now suppose that $u\in U(A)$ and $\beta \in \mathrm{Aut}(A|B)$ satisfy $\Vert \mathrm{Ad}(u)\circ \beta -\mathrm{id}_{A}\Vert <\delta$. Apply the
+preceding factorisation to $\gamma =\mathrm{Ad}(u)\circ \beta$. Then
 
 $$
 \mathrm{Ad}(v^{\ast }u)=\sigma \circ \beta ^{-1}\in \mathrm{Aut}(A|B).
 $$
 
 Thus $w:=v^{\ast }u$ belongs to $U(A|B)$ and $\Vert u-w\Vert =\Vert
-1-v^{\ast }\Vert <\varepsilon $. This concludes the proof that (NC) holds.
+1-v^{\ast }\Vert <\varepsilon$. This concludes the proof that (NC) holds.
 :::
 
 (sec-nrl-examples)=
@@ -2222,19 +2222,19 @@ $$
 \Vert \mathrm{Ad}(u)\circ \beta -\mathrm{id}_{A}\Vert <\delta ,
 $$
 
-then there is $w\in U(A|B)$ such that $\Vert u-w\Vert <2\delta $.
+then there is $w\in U(A|B)$ such that $\Vert u-w\Vert <2\delta$.
 :::
 
 :::{prf:proof}
-Put $\gamma :=\mathrm{Ad}(u)\circ \beta $, let $\mu $ be normalised Haar
+Put $\gamma :=\mathrm{Ad}(u)\circ \beta$, let $\mu$ be normalised Haar
 measure on the compact group $U(B)$, and set
 
 $$
 x:=\int_{U(B)}\gamma (z)z^{\ast }\,d\mu (z).
 $$
 
-Since $\Vert \gamma (z)-z\Vert <\delta $ for $z\in U(B)$, one has $\Vert
-x-1\Vert <\delta $. Moreover, invariance of Haar measure gives
+Since $\Vert \gamma (z)-z\Vert <\delta$ for $z\in U(B)$, one has $\Vert
+x-1\Vert <\delta$. Moreover, invariance of Haar measure gives
 
 $$
 \gamma (y)xy^{\ast }=x\qquad (y\in U(B)),
@@ -2247,14 +2247,14 @@ $$
 \gamma (b)v=vb\qquad (b\in B).
 $$
 
-If $\eta :=\Vert x-1\Vert $, then the spectrum of $|x|$ is contained in $[1-\eta ,1+\eta ]$. Therefore
+If $\eta :=\Vert x-1\Vert$, then the spectrum of $|x|$ is contained in $[1-\eta ,1+\eta ]$. Therefore
 
 $$
 \Vert v-x\Vert=\Vert 1-|x|\Vert\leq\eta, \qquad \Vert v-1\Vert \leq
 2\eta<2\delta .
 $$
 
-Thus $vBv^{\ast }=\gamma (B)=uBu^{\ast }$, and $w:=v^{\ast }u$ belongs to $U(A|B)$ with $\Vert u-w\Vert =\Vert v-1\Vert <2\delta $.
+Thus $vBv^{\ast }=\gamma (B)=uBu^{\ast }$, and $w:=v^{\ast }u$ belongs to $U(A|B)$ with $\Vert u-w\Vert =\Vert v-1\Vert <2\delta$.
 :::
 
 :::{prf:proposition}
@@ -2272,9 +2272,9 @@ Then $B$ satisfies (NC). In particular, the standard diagonal $C(X)\otimes D_{m}
 
 :::{prf:proof}
 Fix $\varepsilon >0$. Choose $0<\eta <1$ so small that the polar unitary of
-any $x$ with $\Vert x-1\Vert <\eta $ is within $\varepsilon $ of $1$, and
+any $x$ with $\Vert x-1\Vert <\eta$ is within $\varepsilon$ of $1$, and
 put $\delta :=\eta /m$. Given $u\in U(A)$ and $\beta \in \mathrm{Aut}(A|B)$,
-put $\gamma :=\mathrm{Ad}(u)\circ \beta $ and assume that $\Vert \gamma -\mathrm{id}_{A}\Vert <\delta $. For $q_{i}:=\gamma (p_{i})$, set $x:=\sum_{i}q_{i}p_{i}$. Then $\Vert x-1\Vert <m\delta =\eta $ and $xp_{i}=q_{i}x$. The polar unitary $v$ of $x$ therefore satisfies
+put $\gamma :=\mathrm{Ad}(u)\circ \beta$ and assume that $\Vert \gamma -\mathrm{id}_{A}\Vert <\delta$. For $q_{i}:=\gamma (p_{i})$, set $x:=\sum_{i}q_{i}p_{i}$. Then $\Vert x-1\Vert <m\delta =\eta$ and $xp_{i}=q_{i}x$. The polar unitary $v$ of $x$ therefore satisfies
 
 $$
 \Vert v-1\Vert <\varepsilon ,\qquad vp_{i}v^{\ast }=q_{i}\quad (1\leq i\leq
@@ -2288,7 +2288,7 @@ $$
 $$
 
 Since $\gamma (B)=uBu^{\ast }$, the unitary $v^{\ast }u$ normalises $B$ and
-is within $\varepsilon $ of $u$.
+is within $\varepsilon$ of $u$.
 :::
 
 :::{prf:remark}
@@ -2311,13 +2311,13 @@ on topological groupoids, twists, and their C*-algebras, see {cite}`Kumjian1986,
 
 Let $G$ be a second-countable
 locally compact Hausdorff effective étale groupoid with compact unit
-space $X$, let $\Sigma $ be a twist over $G$, and put
+space $X$, let $\Sigma$ be a twist over $G$, and put
 
 $$
 A=C_{r}^{\ast }(G;\Sigma ),\qquad D=C(X).
 $$
 
-Let $L\rightarrow G$ be the line bundle associated with $\Sigma $. Using the
+Let $L\rightarrow G$ be the line bundle associated with $\Sigma$. Using the
 canonical identification $L|_{X}\cong X\times\mathbb{C}$, the canonical
 expectation is the faithful conditional expectation $E:A\rightarrow D$
 determined on $C_{c}(G,L)$ by
@@ -2352,7 +2352,7 @@ $$
 
 is relatively closed in the open set $s(U_j)$, and it has empty interior:
 otherwise, after restricting $U_j$, one would obtain a nonempty open subset
-of $\mathrm{Iso}(G)\setminus X$, contrary to effectiveness. It follows that $F_j$ is nowhere dense in $X$. Since $X$ is a Baire space, the complement of $\bigcup_j F_j$ is dense, and this complement is precisely $X_0 $. The
+of $\mathrm{Iso}(G)\setminus X$, contrary to effectiveness. It follows that $F_j$ is nowhere dense in $X$. Since $X$ is a Baire space, the complement of $\bigcup_j F_j$ is dense, and this complement is precisely $X_0$. The
 representation
 
 $$
@@ -2374,7 +2374,7 @@ $$ (eq-nrl-free-regular-faithful)
 
 Fix $x\in X_0$. Triviality of $G_x^x$ implies that $r:G_x\to Gx$ is
 injective. On $\ell^2(G_x,L)$, let $\mathcal{M}_x$ be the algebra of all
-operators diagonal with respect to the one-dimensional fibres indexed by $G_x $, and let
+operators diagonal with respect to the one-dimensional fibres indexed by $G_x$, and let
 
 $$
 Q_x:\mathcal{B}(\ell^2(G_x,L))\longrightarrow\mathcal{M}_x
@@ -2414,7 +2414,7 @@ Taking the supremum over $x\in X_0$ and using {eq}`eq-nrl-free-regular-faithful`
 :label: thm-nrl-effective-twist-nc
 
 Let $G$ be a second-countable locally compact
-Hausdorff effective étale groupoid with compact unit space $X$, let $\Sigma $ be a twist over $G$, and put
+Hausdorff effective étale groupoid with compact unit space $X$, let $\Sigma$ be a twist over $G$, and put
 
 $$
 A=C_{r}^{\ast }(G;\Sigma ),\qquad D=C(X).
@@ -2436,7 +2436,7 @@ Consequently, $D$ has the normaliser-correction property.
 :::
 
 :::{prf:proof}
-Let $L\rightarrow G$ be the line bundle associated with $\Sigma $, and use
+Let $L\rightarrow G$ be the line bundle associated with $\Sigma$, and use
 the canonical contractive coefficient map
 
 $$
@@ -2456,7 +2456,7 @@ $$
 \Vert u\beta (f)-fu\Vert \leq \rho \qquad (f\in C(X),\ \Vert f\Vert \leq 1).
 $$ (eq-nrl-effective-twist-intertwining-defect)
 
-Let $\varphi :X\rightarrow X$ be the homeomorphism induced by $\beta $, so
+Let $\varphi :X\rightarrow X$ be the homeomorphism induced by $\beta$, so
 that, in the convention of [](#sec-nrl-notation),
 
 $$
@@ -2466,7 +2466,7 @@ $$
 
 For $x\in X$, let $\lambda _{x}$ be the regular representation on $\ell
 ^{2}(G_{x},L)$ and put $\xi _{x}:=\lambda _{x}(u)\delta _{x}$. This is a
-unit vector whose $\gamma $-coordinate is $\widehat{u}(\gamma )$. Applying {eq}`eq-nrl-effective-twist-intertwining-defect` to $\delta _{x}$ gives
+unit vector whose $\gamma$-coordinate is $\widehat{u}(\gamma )$. Applying {eq}`eq-nrl-effective-twist-intertwining-defect` to $\delta _{x}$ gives
 
 $$
 \biggl(\sum_{\gamma \in G_{x}}|f(\varphi ^{-1}(x))-f(r(\gamma ))|^{2}|\widehat{u}(\gamma )|^{2}\biggr)^{1/2}\leq \rho
@@ -2482,7 +2482,7 @@ $$
 
 This set is dense by effectiveness; see {prf:ref}`lem-nrl-effective-distance-estimate`. Fix $x\in X_{0}$. A finite-set
 approximation in {eq}`eq-nrl-effective-twist-column-estimate` shows first that
-$\varphi ^{-1}(x)\in Gx$. Indeed, if this failed, then for every finite $F\subseteq G_{x}$ one could choose $f$ in the unit ball of $C(X)$ which is $1 $ at $\varphi ^{-1} (x)$ and $-1$ on $r(F)$. Equation {eq}`eq-nrl-effective-twist-column-estimate` would give
+$\varphi ^{-1}(x)\in Gx$. Indeed, if this failed, then for every finite $F\subseteq G_{x}$ one could choose $f$ in the unit ball of $C(X)$ which is $1$ at $\varphi ^{-1} (x)$ and $-1$ on $r(F)$. Equation {eq}`eq-nrl-effective-twist-column-estimate` would give
 
 $$
 4\sum_{\gamma \in F}|\widehat{u}(\gamma )|^{2}\leq \rho ^{2}.
@@ -2516,8 +2516,8 @@ $$
 is compact. Since $G$ is second-countable, this compact space is metrizable.
 Fix $x\in X$, choose a sequence $(x_{k})$ in $X_{0}$ converging to $x$, and
 consider the arrows $\gamma _{x_{k}}\in K_{q}$. After passing to a
-subsequence, compactness gives $\gamma _{x_{k}}\rightarrow \gamma $ for some
-$\gamma \in K_{q}$. Continuity of $s$, $r$, $\varphi $, and $|\widehat{u}|$
+subsequence, compactness gives $\gamma _{x_{k}}\rightarrow \gamma$ for some
+$\gamma \in K_{q}$. Continuity of $s$, $r$, $\varphi$, and $|\widehat{u}|$
 gives
 
 $$
@@ -2533,7 +2533,7 @@ $$
 
 If $r(\gamma )\neq \varphi ^{-1}(s(\gamma ))$, choose $f$ in the unit ball
 of $C(X)$ which is $1$ at $\varphi ^{-1}(s(\gamma ))$ and $-1$ at $r(\gamma
-) $. Taking the $\gamma $-coefficient in {eq}`eq-nrl-effective-twist-intertwining-defect` and using contractivity of
+)$. Taking the $\gamma$-coefficient in {eq}`eq-nrl-effective-twist-intertwining-defect` and using contractivity of
 the coefficient map gives
 
 $$
@@ -2550,7 +2550,7 @@ The set $T$ is open, and {eq}`eq-nrl-effective-twist-extension-to-isotropy`
 shows that it contains at least one arrow with each source.
 
 Effectiveness shows that it contains at most one. Indeed, if distinct $\gamma ,\eta \in T$ had the same source, then {eq}`eq-nrl-effective-twist-matching-set` would give them the same range.
-Choose disjoint open bisections $U,V\subseteq T$ through $\gamma ,\eta $ and
+Choose disjoint open bisections $U,V\subseteq T$ through $\gamma ,\eta$ and
 restrict them to have the same source. Corresponding arrows then have the
 same range, so
 
@@ -2559,8 +2559,8 @@ UV^{-1}\subseteq \mathrm{Iso}(G)
 $$
 
 would be an open set containing the nonunit isotropy arrow $\gamma \eta
-^{-1} $, a contradiction. Thus $T$ contains exactly one arrow with each
-source. Since $\varphi $ is a homeomorphism, it also contains exactly one
+^{-1}$, a contradiction. Thus $T$ contains exactly one arrow with each
+source. Since $\varphi$ is a homeomorphism, it also contains exactly one
 arrow with each range. It is therefore an open full bisection. The map $s|_{T}:T\rightarrow X$ is a homeomorphism, so $T$ is compact and hence
 clopen.
 
@@ -2595,7 +2595,7 @@ $$
 
 Put $d:=E(a)$. Since $a$ is unitary and $\Vert a-d\Vert <1$, $d$ is
 invertible. Its polar unitary $z:=d|d|^{-1}$ belongs to $U(D)$. If $\eta
-:=\Vert a-d\Vert $, then
+:=\Vert a-d\Vert$, then
 
 $$
 1-\eta \leq |d|\leq 1+\eta ,
@@ -2613,7 +2613,7 @@ $$
 \Vert u-n\Vert =\Vert a-z\Vert \leq 2\eta \leq 2\rho <2\delta .
 $$
 
-For a prescribed (NC) tolerance $\varepsilon $, choose
+For a prescribed (NC) tolerance $\varepsilon$, choose
 
 $$
 \delta <\min \left\{ 1,\frac{\varepsilon }{2}\right\} .
@@ -2666,8 +2666,7 @@ For C*-subalgebras $C_{1},C_{2}$ of a fixed C*-algebra,
 their *Kadison–Kastler distance *$d_{\mathrm{KK}}$ is the Hausdorff
 distance between their closed unit balls. This metric was introduced by
 Kadison–Kastler (Definition A, p. 39 of {cite}`KadisonKastler1972`). In the context of
-{prf:ref}`thm-nrl-effective-twist-nc`, put $\gamma =\mathrm{Ad}(u)\circ \beta
-$ and $\rho =\Vert \gamma -\mathrm{id}_{A}\Vert $ as in the theorem. Since $\gamma (D)=uDu^{\ast }$ and $\Vert \gamma ^{-1}-\mathrm{id}_{A}\Vert =\rho $, the hypothesis implies the two-sided estimate
+{prf:ref}`thm-nrl-effective-twist-nc`, put $\gamma =\mathrm{Ad}(u)\circ \beta$ and $\rho =\Vert \gamma -\mathrm{id}_{A}\Vert$ as in the theorem. Since $\gamma (D)=uDu^{\ast }$ and $\Vert \gamma ^{-1}-\mathrm{id}_{A}\Vert =\rho$, the hypothesis implies the two-sided estimate
 
 $$
 d_{\mathrm{KK}}(D,uDu^{\ast })\leq \rho .
@@ -2847,7 +2846,7 @@ $$
 
 Let $A$ be a separable unital
 C*-algebra, and let $B\subseteq A$ be a unital abelian C*-subalgebra. Then
-the $B$-invariant derivation length $\ell _{\mathrm{aut}}\left( A|B\right) $
+the $B$-invariant derivation length $\ell _{\mathrm{aut}}\left( A|B\right)$
 is $0$ if $\mathrm{out}(A|B)=0$, and $1+\ell _{\mathrm{Ph}}(\mathrm{Ph}^{1}\mathrm{out}(A|B))$ otherwise.
 :::
 
@@ -2855,12 +2854,12 @@ is $0$ if $\mathrm{out}(A|B)=0$, and $1+\ell _{\mathrm{Ph}}(\mathrm{Ph}^{1}\math
 :label: lem-nrl-inner-implies-relative-vanishing
 
 Let $A$ be a separable unital
-C*-algebra and let $B\subseteq A$ be a masa. If every $\ast$-derivation of $A $ is inner, then $\mathrm{out}\left( A|B\right) =0$. More precisely, if $\delta $ is a $\ast$-derivation of $A$ with $\delta \left( B\right)
-\subseteq B$ and $\delta =\mathrm{ad}\left( x\right) $ for some $x\in iA_{\mathrm{sa}}$, then $x\in iB_{\mathrm{sa}}$, so that $\delta \in \mathrm{inn}\left( A|B\right) $.
+C*-algebra and let $B\subseteq A$ be a masa. If every $\ast$-derivation of $A$ is inner, then $\mathrm{out}\left( A|B\right) =0$. More precisely, if $\delta$ is a $\ast$-derivation of $A$ with $\delta \left( B\right)
+\subseteq B$ and $\delta =\mathrm{ad}\left( x\right)$ for some $x\in iA_{\mathrm{sa}}$, then $x\in iB_{\mathrm{sa}}$, so that $\delta \in \mathrm{inn}\left( A|B\right)$.
 :::
 
 :::{prf:proof}
-By hypothesis, $\delta =\mathrm{ad}\left( x\right) $ for some $x\in iA_{\mathrm{sa}}$. For every $b\in B$ we have $\left[ x,b\right] =\delta \left(
+By hypothesis, $\delta =\mathrm{ad}\left( x\right)$ for some $x\in iA_{\mathrm{sa}}$. For every $b\in B$ we have $\left[ x,b\right] =\delta \left(
 b\right) =0$, so $x\in B^{\prime }\cap A$. Since $B$ is a masa, $B^{\prime
 }\cap A=B$, and hence $x\in iB_{\mathrm{sa}}$.
 :::
@@ -2911,8 +2910,7 @@ in $n$, convergence extends by density to every element of $A$.
 
 Let $A$ be a unital C*-algebra
 and suppose that $B\subseteq A$ is a regular masa that is the range of a
-conditional expectation $E:A\rightarrow B$. Let $\delta $ be a bounded $\ast
-$-derivation of $A$ that vanishes on $B$, and suppose that $h_{n}\in iA_{\mathrm{sa}}$ satisfy
+conditional expectation $E:A\rightarrow B$. Let $\delta$ be a bounded $\ast$-derivation of $A$ that vanishes on $B$, and suppose that $h_{n}\in iA_{\mathrm{sa}}$ satisfy
 
 $$
 \sup_{n}\Vert h_{n}\Vert <\infty ,\qquad \mathrm{ad}(h_{n})\longrightarrow
@@ -2928,7 +2926,7 @@ $$
 
 :::{prf:proof}
 By {prf:ref}`lem-nrl-regular-expected-invariant`, $E$ is invariant. Put $b_n:=E(h_n)$. Fix $x\in N(A|B)$. We claim that $\mathrm{exp}(t\delta
-)(x)x^{\ast }\in B$ for every $t\in \mathbb{R}$. Put $\alpha :=\mathrm{exp}(t\delta )$, which is an automorphism of $A$ fixing $B$ pointwise, and $y:=\alpha (x)x^{\ast }$. For every $b\in B$, since $xbx^{\ast }$ and $x^{\ast }bx$ belong to $B$ and are fixed by $\alpha $,
+)(x)x^{\ast }\in B$ for every $t\in \mathbb{R}$. Put $\alpha :=\mathrm{exp}(t\delta )$, which is an automorphism of $A$ fixing $B$ pointwise, and $y:=\alpha (x)x^{\ast }$. For every $b\in B$, since $xbx^{\ast }$ and $x^{\ast }bx$ belong to $B$ and are fixed by $\alpha$,
 
 $$
 \alpha (x)b\alpha (x)^{\ast }=\alpha (xbx^{\ast })=xbx^{\ast },\qquad \alpha
@@ -2993,9 +2991,9 @@ boundedness extends it to all of $A$.
 :::{prf:remark}
 :label: rem-nrl-expected-derivation-literature
 
-Together with {prf:ref}`lem-nrl-bounded-inner-derivation-approximation`, {prf:ref}`lem-nrl-expected-derivation-approximation` shows that every bounded $\ast $-derivation $\delta $ of $A$ that vanishes on a regular masa $B$ in the
+Together with {prf:ref}`lem-nrl-bounded-inner-derivation-approximation`, {prf:ref}`lem-nrl-expected-derivation-approximation` shows that every bounded $\ast$-derivation $\delta$ of $A$ that vanishes on a regular masa $B$ in the
 range of a conditional expectation is the pointwise limit of a sequence of
-inner derivations $\mathrm{ad}(b_{n})$ with $b_{n}\in iB_{\mathrm{sa}}$ and $\Vert b_{n}\Vert \leq \Vert \delta \Vert $. For Cartan pairs this conclusion
+inner derivations $\mathrm{ad}(b_{n})$ with $b_{n}\in iB_{\mathrm{sa}}$ and $\Vert b_{n}\Vert \leq \Vert \delta \Vert$. For Cartan pairs this conclusion
 can be compared with Renault's scalar-cocycle construction. For a locally
 compact groupoid $G$ with Haar system, a continuous real-valued cocycle $c:G\rightarrow\mathbb{R}$ gives on $C_{c}(G)$ the derivation
 
@@ -3066,9 +3064,8 @@ Thus $z$ and $z_{n}:=\mathrm{ad}(b_n)$ are as required in (2).
 
 Assume that $A$ is a separable unital C*-algebra, and $B\subseteq A$ is a masa that satisfies metric normality. Then:
 
-1. $\mathrm{aut}\left( A\Vert B\right) $ is norm closed in $\mathrm{aut}\left( A\right) $;
-2. $\mathrm{inn}(A)+\overline{\mathrm{inn}(A|B)}^{\Vert\cdot\Vert} =\mathrm{Ph}^{1}\mathrm{aut}\left( A\Vert B\right) =\mathrm{Ph}^{1}\mathrm{aut}\left( A\right) $, where $\mathrm{Ph}^{1}\mathrm{aut}\left( A\Vert B\right)
-   $ denotes the norm closure of $\mathrm{inn}\left( A\right) $ in $\mathrm{aut}\left( A\Vert B\right) $;
+1. $\mathrm{aut}\left( A\Vert B\right)$ is norm closed in $\mathrm{aut}\left( A\right)$;
+2. $\mathrm{inn}(A)+\overline{\mathrm{inn}(A|B)}^{\Vert\cdot\Vert} =\mathrm{Ph}^{1}\mathrm{aut}\left( A\Vert B\right) =\mathrm{Ph}^{1}\mathrm{aut}\left( A\right)$, where $\mathrm{Ph}^{1}\mathrm{aut}\left( A\Vert B\right)$ denotes the norm closure of $\mathrm{inn}\left( A\right)$ in $\mathrm{aut}\left( A\Vert B\right)$;
 3. $\mathrm{inn}(A|B)=\mathrm{inn}(A)\cap \mathrm{aut}(A|B)$.
 :::
 
@@ -3107,13 +3104,13 @@ $$
 \mathrm{Ph}^{1}\mathrm{aut}(A\Vert B).
 $$
 
-For the reverse inclusion, let $\delta \in \mathrm{Ph}^{1}\mathrm{aut}(A\Vert B)$. Choose $h_{n}\in iA_{\mathrm{sa}}$ such that $\mathrm{ad}(h_{n})\rightarrow \delta $ in norm. Since
+For the reverse inclusion, let $\delta \in \mathrm{Ph}^{1}\mathrm{aut}(A\Vert B)$. Choose $h_{n}\in iA_{\mathrm{sa}}$ such that $\mathrm{ad}(h_{n})\rightarrow \delta$ in norm. Since
 
 $$
 X=\mathrm{inn}(A)+\mathrm{aut}(A|B),
 $$
 
-we may write $\delta =\mathrm{ad}\left( h\right) +\eta $, where $h\in iA_{\mathrm{sa}}$ and $\eta \in \mathrm{aut}(A|B)$. In particular, $\eta |_{B}=0$. Set $k_{n}:=h_{n}-h$. Then
+we may write $\delta =\mathrm{ad}\left( h\right) +\eta$, where $h\in iA_{\mathrm{sa}}$ and $\eta \in \mathrm{aut}(A|B)$. In particular, $\eta |_{B}=0$. Set $k_{n}:=h_{n}-h$. Then
 
 $$
 \mathrm{ad}\left( k_{n}\right) \longrightarrow \eta \quad \text{and}\quad
@@ -3134,7 +3131,7 @@ $$
 +\frac{1}{n}.
 $$
 
-Since $B$ is abelian, $\mathrm{ad}\left( b_{n}\right) $ vanishes on $B$, and
+Since $B$ is abelian, $\mathrm{ad}\left( b_{n}\right)$ vanishes on $B$, and
 hence $\mathrm{ad}\left( b_{n}\right) \in \mathrm{inn}(A|B)$. Moreover,
 
 $$
@@ -3142,7 +3139,7 @@ $$
 k_{n}-b_{n}\Vert \longrightarrow 0.
 $$
 
-It follows that $\mathrm{ad}\left( b_{n}\right) \rightarrow \eta $, so $\eta\in\overline{\mathrm{inn}(A|B)}^{\Vert\cdot\Vert}$. Therefore
+It follows that $\mathrm{ad}\left( b_{n}\right) \rightarrow \eta$, so $\eta\in\overline{\mathrm{inn}(A|B)}^{\Vert\cdot\Vert}$. Therefore
 
 $$
 \delta =\mathrm{ad}\left( h\right) +\eta \in \mathrm{inn}(A)+\overline{\mathrm{inn}(A|B)}^{\Vert\cdot\Vert},
@@ -3163,7 +3160,7 @@ $$
 as required.
 
 (3) Let $h\in iA_{\mathrm{sa}}$. The inner derivation $\mathrm{ad}\left(
-h\right) $ belongs to $\mathrm{aut}(A|B)$ if and only if it vanishes on $B$,
+h\right)$ belongs to $\mathrm{aut}(A|B)$ if and only if it vanishes on $B$,
 equivalently $h\in B^{\prime }\cap A$. Since $B$ is a masa, $B^{\prime }\cap
 A=B$, and hence $\mathrm{ad}\left( h\right) \in \mathrm{inn}(A|B)$. The
 reverse inclusion is immediate.
@@ -3220,10 +3217,10 @@ $$
 \ker (R)=V,\qquad R(W)=R(\mathrm{inn}(A)).
 $$ (eq-nrl-phout-restriction-sequence)
 
-The inclusion $V\subseteq \ker \left( R\right) $ holds because $V\subseteq
+The inclusion $V\subseteq \ker \left( R\right)$ holds because $V\subseteq
 \mathrm{aut}(A|B)$. Conversely, let $\delta \in W$ satisfy $R\left( \delta
-\right) =0$, and write $\delta =\mathrm{ad}\left( h\right) +\eta $ with $h\in iA_{\mathrm{sa}}$ and $\eta \in V$. Since $\eta $ vanishes on $B$, so
-does $\mathrm{ad}\left( h\right) $; hence $h\in B^{\prime }\cap A=B$, so
+\right) =0$, and write $\delta =\mathrm{ad}\left( h\right) +\eta$ with $h\in iA_{\mathrm{sa}}$ and $\eta \in V$. Since $\eta$ vanishes on $B$, so
+does $\mathrm{ad}\left( h\right)$; hence $h\in B^{\prime }\cap A=B$, so
 that
 
 $$
@@ -3367,7 +3364,7 @@ $$
 giving (1) again.
 
 Suppose finally that $\mathrm{out}(A)\neq 0$ and $\mathrm{out}(A|B)=0$. Then
-$\ell _{\mathrm{aut}}(A|B)=0$, while $\mathrm{Ph}^{1}\mathrm{out}(A|B)=0 $
+$\ell _{\mathrm{aut}}(A|B)=0$, while $\mathrm{Ph}^{1}\mathrm{out}(A|B)=0$
 and the isomorphism of {prf:ref}`cor-nrl-Cartan-relative-length` give
 $\mathrm{Ph}^{1}\mathrm{out}(A)=0$, whence $\ell _{\mathrm{aut}}(A)=1+0=1$.
 This is (2), and the description of when it occurs is immediate from the
@@ -3395,15 +3392,15 @@ considered above have a number of antecedents in the literature, which we
 briefly recall. Throughout this subsection, $A$ is a separable unital
 C*-algebra, $B\subseteq A$ is a masa, and a *derivation* is an
 everywhere-defined derivation of $A$. The elements of $\mathrm{aut}\left(
-A|B\right) $ are precisely the elements of $\mathrm{aut}\left( A\right) $
+A|B\right)$ are precisely the elements of $\mathrm{aut}\left( A\right)$
 that are also $B$-module maps, i.e., satisfy $\delta (bx)=b\delta (x)$ and $\delta (xb)=\delta (x)b$ for $b\in B$ and $x\in A$.
 
 Kadison proved that a derivation of a C*-algebra $A\subseteq B(H)$ is
 spatial, $\delta =\mathrm{ad}(T)|_{A}$ for some $T\in B(H)$, and that $T$
 can be chosen to commute with any prescribed masa of the commutant $A^{\prime }$ (Theorem 4 of {cite}`Kadison1966`). Kadison's argument
-gives an ultraweakly continuous extension of $\delta $ to the weak closure $M$ in any faithful representation, and Sakai then showed
+gives an ultraweakly continuous extension of $\delta$ to the weak closure $M$ in any faithful representation, and Sakai then showed
 that every derivation of a von Neumann algebra is inner, so that this
-extension is $\mathrm{ad}(T)$ for some $T\in M$ {cite}`Sakai1966`; see also {cite}`KadisonRingrose1967,KadisonLanceRingrose1967`. If $\delta $
+extension is $\mathrm{ad}(T)$ for some $T\in M$ {cite}`Sakai1966`; see also {cite}`KadisonRingrose1967,KadisonLanceRingrose1967`. If $\delta$
 vanishes on $B$, then $T$ can be
 taken in $B^{\prime }\cap M$. Since $B$ is in general not maximal abelian in
 $M$, this does not force $T$ to lie in $B^{\prime \prime }$, let alone in $B$. The relative derivation length $\ell _{\mathrm{aut}}(A|B)$ quantifies the
@@ -3436,8 +3433,8 @@ subtracting an inner derivation, be chosen to vanish on the distinguished
 masa, and is then a bimodule map over it (pp. 441–442; see also
 pp. 449–451 of {cite}`GilfeatherSmith1999`). Finally, a purely algebraic
 counterpart of the space $\mathrm{aut}(A\Vert B)=\mathrm{inn}(A)+\mathrm{aut}(A|B)$ appears in Baclawski's theorem that every derivation of an incidence
-algebra is the sum of an inner derivation and of an \textquotedblleft
-additive\textquotedblright derivation, namely one that vanishes on the
+algebra is the sum of an inner derivation and of an “
+additive” derivation, namely one that vanishes on the
 diagonal idempotents and acts on the matrix units by multiplication by a $1$-cocycle {cite}`Baclawski1972`.
 
 (sec-nrl-fixed-and-invariant-automorphism-lengths)=
@@ -3504,8 +3501,8 @@ let $B\subseteq A$ be a unital abelian C*-subalgebra. Define:
 
 1. the $B$-*fixed* automorphism length $\ell _{\mathrm{Aut}}^{B}(A)$
    to be the phantom length of $\mathrm{Out}^{B}(A)$;
-2. the $B$-*invariant* automorphism length $\ell _{\mathrm{Aut}}\left( A|B\right) $ to be the phantom length of $\mathrm{Out}\left(
-   A|B\right) $.
+2. the $B$-*invariant* automorphism length $\ell _{\mathrm{Aut}}\left( A|B\right)$ to be the phantom length of $\mathrm{Out}\left(
+   A|B\right)$.
 :::
 
 The definition in item (2) applies verbatim to an arbitrary unital
@@ -3528,7 +3525,7 @@ Suppose that $A$ is a separable unital
 C*-algebra and that $B\subseteq A$ is a masa. The following assertions hold.
 
 1. $\mathrm{Aut}^{B}(A)\cap \mathrm{Inn}(A)=\mathrm{Inn}^{B}(A)$;
-2. $\mathrm{Inn}^{B}(A)$ is an open normal subgroup of $\mathrm{Inn}\left( A|B\right) $, such that
+2. $\mathrm{Inn}^{B}(A)$ is an open normal subgroup of $\mathrm{Inn}\left( A|B\right)$, such that
 
    $$
    \mathrm{Inn}(A|B)/\mathrm{Inn}^{B}(A)
@@ -3688,7 +3685,7 @@ $$
 \mathrm{Ph}^{1}\mathrm{Aut}(A|B) \subseteq\overline{\mathrm{Inn}(A|B)}^{\Vert\cdot\Vert}.
 $$
 
-For the reverse inclusion, fix $\alpha\in\overline{\mathrm{Inn}(A|B)}^{\Vert\cdot\Vert}$ and $\varepsilon>0$. Choose $\xi>0$ such that $|\mathrm{exp}(i\lambda)-1|<\varepsilon $ whenever $\lambda\in\mathbb{R}$ and $|\lambda|\leq\xi$, and choose $0<\eta<1$ such that $-\log(1-\eta)<\xi$.
+For the reverse inclusion, fix $\alpha\in\overline{\mathrm{Inn}(A|B)}^{\Vert\cdot\Vert}$ and $\varepsilon>0$. Choose $\xi>0$ such that $|\mathrm{exp}(i\lambda)-1|<\varepsilon$ whenever $\lambda\in\mathbb{R}$ and $|\lambda|\leq\xi$, and choose $0<\eta<1$ such that $-\log(1-\eta)<\xi$.
 Choose $u\in U(A|B)$ so that
 
 $$
@@ -3751,7 +3748,7 @@ $$
 
 of $\mathrm{Inn}(A|B)$.
 
-We now verify the hypothesis of {prf:ref}`lem-nrl-neighborhood-criterion` for $\alpha $, with $z:=\mathrm{Ad}(u)\in \mathrm{Inn}(A|B)$. On the one hand,
+We now verify the hypothesis of {prf:ref}`lem-nrl-neighborhood-criterion` for $\alpha$, with $z:=\mathrm{Ad}(u)\in \mathrm{Inn}(A|B)$. On the one hand,
 
 $$
 z\alpha =\gamma =\lim_{n}\mathrm{Ad}(\mathrm{exp}(b_{n}))\in \overline{V_{\varepsilon }}^{\,\mathrm{Aut}(A|B)}\text{.}
@@ -3759,7 +3756,7 @@ $$
 
 On the other hand, $u^{\ast }\mathrm{exp}(b_{n})u\in U(A|B)$ and $\Vert
 u^{\ast }\mathrm{exp}(b_{n})u-1\Vert =\Vert \mathrm{exp}(b_{n})-1\Vert
-<\varepsilon $, so $\mathrm{Ad}(u^{\ast }\mathrm{exp}(b_{n})u)\in
+<\varepsilon$, so $\mathrm{Ad}(u^{\ast }\mathrm{exp}(b_{n})u)\in
 V_{\varepsilon }$ as well, while
 
 $$
@@ -3812,7 +3809,7 @@ so $\alpha\in\mathrm{Ph}^{1}\mathrm{Aut}(A|B)$. This proves {eq}`eq-nrl-relative
 The induced map in {eq}`eq-nrl-relative-first-stage-bijection` is injective
 because $\mathrm{Inn}(A)\cap \mathrm{Aut}(A|B)=\mathrm{Inn}(A|B)$. It is
 surjective as well. {prf:ref}`thm-nrl-nc-characterization` shows that $\mathrm{Aut}(A\Vert B)$ is uniformly closed and contains $\mathrm{Inn}(A)$,
-hence it contains $\mathrm{Ph}^{1}\mathrm{Aut}(A)$. If $\alpha \in \mathrm{Ph}^{1}\mathrm{Aut}(A)$, write $\alpha =\theta \beta $ with $\theta \in
+hence it contains $\mathrm{Ph}^{1}\mathrm{Aut}(A)$. If $\alpha \in \mathrm{Ph}^{1}\mathrm{Aut}(A)$, write $\alpha =\theta \beta$ with $\theta \in
 \mathrm{Inn}(A)$ and $\beta \in \mathrm{Aut}(A|B)$. Then $\beta =\theta
 ^{-1}\alpha \in \mathrm{Ph}^{1}\mathrm{Aut}(A)$, so {eq}`eq-nrl-relative-uniform-first-stage` gives $\beta \in \mathrm{Ph}^{1}\mathrm{Aut}(A|B)$. Finally, inclusion of $\mathrm{Ph}^{1}\mathrm{Aut}(A|B)$
 into $\mathrm{Ph}^{1}\mathrm{Aut}(A)$ is a continuous homomorphic lift,
@@ -3942,8 +3939,7 @@ Suppose that $A$ is a separable
 unital C*-algebra, $B\subseteq A$ is a masa, $\delta\in\mathrm{aut}(A|B)$,
 and $b=b^{*}\in B$. Then
 
-1. $\mathrm{exp}(t\delta)\in\mathrm{Aut}^{B}(A)$ for every $t\in\mathbb{R}
-   $;
+1. $\mathrm{exp}(t\delta)\in\mathrm{Aut}^{B}(A)$ for every $t\in\mathbb{R}$;
 2.
 
    $$
@@ -4024,7 +4020,7 @@ $\mathrm{Inn}^{B}(A)$ is central in $\mathrm{Aut}^{B}(A)$, since an
 automorphism fixing $B$ pointwise commutes with every $\mathrm{Ad}(v)$ for $v\in U(B)$, and hence so is its uniform closure $\mathrm{Ph}^{1}\mathrm{Aut}^{B}(A)$.
 
 By {prf:ref}`lem-nrl-relative-exponential-identities`(1) and (2), $\mathrm{exp}(\delta )\in \mathrm{Aut}^{B}(A)$ for every $\delta \in \mathrm{aut}(A|B)$,
-and $\mathrm{exp}(\mathrm{ad}(ib))=\mathrm{Ad}(e^{ib})\in \mathrm{Inn}^{B}(A) $ for $b\in B_{\mathrm{sa}}$. The exponential map is norm-continuous
+and $\mathrm{exp}(\mathrm{ad}(ib))=\mathrm{Ad}(e^{ib})\in \mathrm{Inn}^{B}(A)$ for $b\in B_{\mathrm{sa}}$. The exponential map is norm-continuous
 on the bounded operators on $A$, because $\Vert \mathrm{exp}(x)-\mathrm{exp}(y)\Vert \leq \Vert x-y\Vert \,e^{\max \{\Vert x\Vert ,\Vert y\Vert \}}$.
 Hence $\mathrm{exp}$ maps the norm closure $\mathrm{Ph}^{1}\mathrm{aut}(A|B)$
 of $\mathrm{inn}(A|B)$ into the uniform closure $\mathrm{Ph}^{1}\mathrm{Aut}^{B}(A)$ of $\mathrm{Inn}^{B}(A)$, and it maps $\mathrm{inn}(A|B)$ into $\mathrm{Inn}^{B}(A)$. Thus $\delta \mapsto \mathrm{exp}(\delta )$ is a
@@ -4161,7 +4157,7 @@ neighbourhood of $P$. A countable intrinsic dense subset of $P$ therefore
 shows that countably many translates of $C_r$ cover $P$. Thus $P$ is $\boldsymbol{\Sigma}_{2}^{0}$ in $G$, proving both (2) and (3).
 
 Conversely, suppose that either (2) or (3) holds, and let $(G,P)$ denote the
-corresponding pair above. Write $P=\bigcup_kF_k$ with each $F_k$ closed in $G $. Baire category in the intrinsic Polish topology of $P$, followed by a
+corresponding pair above. Write $P=\bigcup_kF_k$ with each $F_k$ closed in $G$. Baire category in the intrinsic Polish topology of $P$, followed by a
 translation, gives $\varepsilon>0$ such that
 
 $$
@@ -4688,7 +4684,7 @@ We say that $G$ is *inner exact* when its trivial twist is exact.
 
 Recall that $G$ is *residually topologically principal* if $G|_F$ is
 topologically principal for every closed invariant subset $F\subseteq
-G^{(0)} $. For second-countable locally compact Hausdorff étale
+G^{(0)}$. For second-countable locally compact Hausdorff étale
 groupoids this is equivalent to *strong effectiveness*, namely
 effectiveness of every such reduction (Proposition 3.6 of {cite}`Renault2008`). Principality implies residual topological
 principality. Residual topological principality is the exact freeness
@@ -4723,7 +4719,7 @@ invariant reduction of the Weyl twist.
 :::
 
 :::{prf:proof}
-Suppose first that $G$ is residually topologically principal and that $\Sigma $ is exact. Let $I\triangleleft A$ be proper and identify
+Suppose first that $G$ is residually topologically principal and that $\Sigma$ is exact. Let $I\triangleleft A$ be proper and identify
 
 $$
 (A,D)=\bigl(C_r^{\ast}(G;\Sigma),C_0(G^{(0)})\bigr).
@@ -4981,7 +4977,7 @@ $$ (eq-nrl-slow-functions-nontrivial)
 :::
 
 :::{prf:proof}
-Let $(K_n)$ be an increasing sequence of symmetric compact sets containing $X $ whose interiors exhaust $G$.
+Let $(K_n)$ be an increasing sequence of symmetric compact sets containing $X$ whose interiors exhaust $G$.
 
 Assume first that (1) holds. Fix a symmetric compact set $K\supseteq X$ and $N\geq1$, and put
 
@@ -4991,13 +4987,13 @@ $$
 
 This is compact, so $G\setminus H_N$ is a nonempty open set. Since the
 source map is open and the units with trivial isotropy are dense, there are $\gamma\in G\setminus H_N$ and a free unit $x$ such that $s(\gamma)=x$. Put $y=r(\gamma)$. Every unit in the orbit $Gx$ is free, so there is at most one
-arrow between two prescribed points of this orbit. Let $F_x$ be the $K$-component of $x$. If $\mathrm{diam}_K(F_x)>N$, choose $x_0,y_0\in F_x$ at $K $-graph distance greater than $N$ and use the first tower alternative in
+arrow between two prescribed points of this orbit. Let $F_x$ be the $K$-component of $x$. If $\mathrm{diam}_K(F_x)>N$, choose $x_0,y_0\in F_x$ at $K$-graph distance greater than $N$ and use the first tower alternative in
 the construction below. If $\mathrm{diam}_K(F_x)\leq N$, then $F_x$ is
 finite, since the $K$-graph has uniformly finite degree. Moreover $y\notin
 F_x$: otherwise a shortest $K$-path from $x$ to $y$ would have length at
 most $N$ and give $\eta\in H_N$ with the same source and range as $\gamma$,
 and freeness would force $\eta=\gamma$. Use the second tower alternative
-with $x_0=x$, $F=F_x$, constant weight $c\equiv1$, and the already chosen $y$. In either case the construction produces an arrow $\gamma^{\prime }$ and $f $ with
+with $x_0=x$, $F=F_x$, constant weight $c\equiv1$, and the already chosen $y$. In either case the construction produces an arrow $\gamma^{\prime }$ and $f$ with
 
 $$
 f(s(\gamma^{\prime }))=1,\qquad f(r(\gamma^{\prime }))=0,\qquad
@@ -5008,7 +5004,7 @@ Applying this with $K=K_n$ and $N=n$ proves {eq}`eq-nrl-diagonal-slow-functions-
 
 Assume now that (2) holds, and fix a unit $x$ with trivial isotropy and
 infinite orbit $\mathcal{O}:=Gx$. Fix a symmetric compact $K\supseteq X$ and
-$N\geq1$. The undirected $K$-graph on $\mathcal{O} $ has uniformly finite
+$N\geq1$. The undirected $K$-graph on $\mathcal{O}$ has uniformly finite
 degree, because $K$ is covered by finitely many open bisections. Every point
 of $\mathcal{O}$ has trivial isotropy, and hence there is at most one arrow
 between two prescribed points of $\mathcal{O}$.
@@ -5041,7 +5037,7 @@ $$
 
 whose images are pairwise disjoint and avoid $y$. We may shrink $U$ so that
 this tower is compatible with the relevant arrows in $K$. Indeed, for $v\in
-F $ with $c(v)>0$, the set $K\cap s^{-1}(v)$ is finite. If $\eta\in K\cap
+F$ with $c(v)>0$, the set $K\cap s^{-1}(v)$ is finite. If $\eta\in K\cap
 s^{-1}(v)$ and $w=r(\eta)$, uniqueness gives $\eta=\alpha_w\alpha_v^{-1}$.
 Choose an open bisection
 
@@ -5192,7 +5188,7 @@ and is a bounded $\ast$-derivation. Its exponential is $\mathrm{Ad}(\mathrm{exp}
 estimates, first on the dense sequence and then on all of $A$, show
 continuity in $\boldsymbol{t}$. Since all the strong sums belong to the
 abelian von Neumann algebra $B^{\ast\ast}$, their exponentials commute,
-which gives {eq}`eq-nrl-diagonal-ape-difference`. Moreover, since $-1<t_n-s_n<1 $ and $\sum_nx_n\leq1$ strongly in $B^{\ast\ast}$,
+which gives {eq}`eq-nrl-diagonal-ape-difference`. Moreover, since $-1<t_n-s_n<1$ and $\sum_nx_n\leq1$ strongly in $B^{\ast\ast}$,
 
 $$
 -1\leq x_{\boldsymbol{t}-\boldsymbol{s}}\leq1, \qquad \Vert x_{\boldsymbol{t}-\boldsymbol{s}}\Vert\leq1.
@@ -5209,7 +5205,7 @@ Thus $\sum_nr_nx_n$ converges in norm in $B$; this proves (2).
 
 Finally, the automorphism in {eq}`eq-nrl-diagonal-ape-difference` fixes $B$
 pointwise. If it is implemented by a unitary $u\in U(A)$, then $u$ commutes
-with $B$, and maximal abelianness gives $u\in U(B)$. Two unitaries in $A^{\ast\ast} $ implement the same automorphism of $A$ precisely when their
+with $B$, and maximal abelianness gives $u\in U(B)$. Two unitaries in $A^{\ast\ast}$ implement the same automorphism of $A$ precisely when their
 quotient belongs to $U(A^{\prime}\cap A^{\ast\ast})=U(Z(A^{\ast\ast}))$.
 This proves (3).
 :::
@@ -5288,8 +5284,7 @@ This gives an uncountable separated subset of the separable algebra $\pi(A)$, a 
 Suppose now that {eq}`eq-nrl-diagonal-ape-disjoint-fibers` and {eq}`eq-nrl-diagonal-ape-fiber-separation` hold. Suppose, towards a
 contradiction, that all the automorphisms associated with pairs of points of
 $Y$ are relatively inner. Fix $\boldsymbol{s}\in Y$ and choose $v_{\boldsymbol{t}}\in U(B)$ implementing $\alpha_{\boldsymbol{t}}\alpha_{\boldsymbol{s}}^{-1}$ for each $\boldsymbol{t}\in Y$. For distinct $\boldsymbol{t},\boldsymbol{t}^{\prime }\in Y$, choose $m$ with $|t_m-t^{\prime }_m|>\eta$. Equation {eq}`eq-nrl-diagonal-ape-central-coset`,
-followed by the normal extension of $\pi_m$, gives a scalar $\mu\in\mathbb{T}
-$ such that
+followed by the normal extension of $\pi_m$, gives a scalar $\mu\in\mathbb{T}$ such that
 
 $$
 \pi_m(v_{\boldsymbol{t}}v_{\boldsymbol{t}^{\prime }}^{\ast}) =\mu\mathrm{exp}\bigl(i(t_m-t^{\prime }_m)\pi_m(x_m)\bigr).
@@ -5371,11 +5366,11 @@ f:(0,1)^{\mathbb{N}}\longrightarrow Y
 $$
 
 which sends $c_{0}$-equivalent parameters to $F$-equivalent points, there is
-an uncountable well-separated set $S\subseteq \left( 0,1\right) ^{\mathbb{N}} $ such that $f\left( S\right) $ is contained in a single $F$-class; see
+an uncountable well-separated set $S\subseteq \left( 0,1\right) ^{\mathbb{N}}$ such that $f\left( S\right)$ is contained in a single $F$-class; see
 Section 3 of {cite}`LupiniDerivationLength2026v3`. We write $E_{0}$ for tail
 equivalence on $2^{\mathbb{N}}$ and $E_{0}^{\mathbb{N}}$ for its countable
-product. Given a Polish subgroup $N$ of a Polish group $G$, we let $E_{N}^{G} $ be the coset relation of $N$ in $G$. In particular, for
-automorphisms $\alpha ,\beta $ of $A$ fixing $B$,
+product. Given a Polish subgroup $N$ of a Polish group $G$, we let $E_{N}^{G}$ be the coset relation of $N$ in $G$. In particular, for
+automorphisms $\alpha ,\beta$ of $A$ fixing $B$,
 
 $$
 \begin{aligned}
@@ -5481,7 +5476,7 @@ $\boldsymbol{\Sigma}_3^0$.
 :::{prf:lemma} The bounded real-cocycle dictionary
 :label: lem-nrl-bounded-real-cocycle-dictionary
 
-Let $(A,D)=(C_r^*(G;\Sigma),C(X)) $ be the Weyl realisation of a separable unital Cartan pair.
+Let $(A,D)=(C_r^*(G;\Sigma),C(X))$ be the Weyl realisation of a separable unital Cartan pair.
 Write
 
 $$
@@ -5528,8 +5523,8 @@ assertion.
 
 Let $G$ be a
 second-countable locally compact Hausdorff étale groupoid with compact
-unit space $X$, and let $c\in Z_b^1(G;\mathbb{R})$ satisfy $\|c\|_\infty\leq1 $. There are $q_n\in C(X,[0,1])$ such that $q_n\leq
-q_{n+1} $ and, for an increasing compact exhaustion $(K_n)$ of $G$,
+unit space $X$, and let $c\in Z_b^1(G;\mathbb{R})$ satisfy $\|c\|_\infty\leq1$. There are $q_n\in C(X,[0,1])$ such that $q_n\leq
+q_{n+1}$ and, for an increasing compact exhaustion $(K_n)$ of $G$,
 
 $$
 \|\partial q_n-c\|_{K_n}<2^{-n}.
@@ -5925,7 +5920,7 @@ $$ (eq-nrl-no-relative-derivations-half-bound)
 :::{prf:proof}
 Put $G:=\mathrm{Aut}(A|B)$ and $N:=\mathrm{Inn}(A|B)$. If $\alpha \in G$ and
 $\Vert \alpha -\mathrm{id}_{A}\Vert <1$, then $\delta :=\mathrm{Log}(\alpha
-) $ is a bounded $\ast$-derivation and $\alpha =\mathrm{exp}(\delta )$ by
+)$ is a bounded $\ast$-derivation and $\alpha =\mathrm{exp}(\delta )$ by
 Theorem 8.7.7 of {cite}`Pedersen1979`. The convergent power series
 defining the logarithm shows that $\delta (B)\subseteq B$. Since $B$ is
 commutative, $\delta |_{B}=0$, so $\delta \in \mathrm{aut}(A|B)$ and the
@@ -5993,12 +5988,12 @@ C*-algebra.
   of the spectrum $\omega +1$ is needed below, and that is the case actually
   proved there.
 - (E2) *Reduction to the spectrum *$\omega +1$ (Theorem 16 of {cite}`Elliott1977`)*.* If $C$ is unital with Hausdorff
-  primitive spectrum and has an outer bounded $\ast $-derivation, then $C$ has
-  a quotient $Q$ which has an outer bounded $\ast $-derivation and whose
+  primitive spectrum and has an outer bounded $\ast$-derivation, then $C$ has
+  a quotient $Q$ which has an outer bounded $\ast$-derivation and whose
   primitive spectrum is homeomorphic to $\omega +1$.
 - (E3) *Reduction to a convergent sequence of isolated
   points *(Lemma 12 of {cite}`Elliott1977`)*.* Suppose that $\mathrm{Prim}(C)$ is $T_{1}$ but not Hausdorff. Then there are a sequence $\left(
-  P_{n}\right) $ of distinct closed separated points of $\mathrm{Prim}(C)$ and
+  P_{n}\right)$ of distinct closed separated points of $\mathrm{Prim}(C)$ and
   a set $F\subseteq \mathrm{Prim}(C)$ containing at least two points such that
   the union
 
@@ -6008,16 +6003,16 @@ C*-algebra.
 
   is disjoint and *closed* in $\mathrm{Prim}(C)$, each $P_{n}$ is
   isolated in $S$, and $F$ is *precisely* the set of limits of every
-  subsequence of $\left( P_{n}\right) $. Elliott's lemma is stated for a
+  subsequence of $\left( P_{n}\right)$. Elliott's lemma is stated for a
   locally compact space with a countable basis which is not separated but has
   a dense set of closed separated points; $\mathrm{Prim}(C)$ is such a space,
   the density of the separated points being (Proposition 1 of {cite}`Dixmier1961`), a result stated there for the spectrum $\hat{C}$ and
   applied to $\mathrm{Prim}(C)$ in the proof of Lemma 13 of {cite}`Elliott1977`. Only the following consequence is used below: every
-  point of $F$ is a limit of every subsequence of $\left( P_{n}\right) $. All
-  these properties are inherited by every subsequence of $\left( P_{n}\right) $, and so persist through the further passages to subsequences performed
+  point of $F$ is a limit of every subsequence of $\left( P_{n}\right)$. All
+  these properties are inherited by every subsequence of $\left( P_{n}\right)$, and so persist through the further passages to subsequences performed
   below.
 - (AP1) *Order lifting *(the proof of Lemma 3.4 of {cite}`AkemannPedersen1979`)*.* Let $q:C\rightarrow C/I$ be a quotient map
-  and let $\left( b_{n}\right) $ be a sequence in $\left( C/I\right) _{+}$
+  and let $\left( b_{n}\right)$ be a sequence in $\left( C/I\right) _{+}$
   with $\sum_{n\leq N}b_{n}\leq 1$ for every $N$. Then there are $c_{n}\in
   C_{+}$ with $q(c_{n})=b_{n}$ and $\sum_{n\leq N}c_{n}\leq 1$ for every $N$.
   The statement of that lemma concerns the lifting of central sequences; the
@@ -6030,13 +6025,13 @@ C*-algebra.
 - (AP3) *Non-Hausdorff spectra *(the proof of
   Proposition 3.8 of {cite}`AkemannPedersen1979`)*.* If $\mathrm{Prim}(C)$ is $T_{1}$ but not
   Hausdorff, then there are a closed subset $F\subseteq \mathrm{Prim}(C)$
-  containing at least two points and a sequence $\left( P_{n}\right) $ of
+  containing at least two points and a sequence $\left( P_{n}\right)$ of
   distinct pairwise separated points of $\mathrm{Prim}(C)$ such that every
-  subsequence of $\left( P_{n}\right) $ converges to every point of $F$. The
+  subsequence of $\left( P_{n}\right)$ converges to every point of $F$. The
   statement of that proposition is that $\mathrm{Prim}(C)$ is Hausdorff when
   every derivation of $C$ is inner; the assertion above is what its proof
   constructs, taking $F$ to be the set of limit points of
-  $\left( P_{n}\right) $, which is the sharper form recorded in (E3);
+  $\left( P_{n}\right)$, which is the sharper form recorded in (E3);
   either form suffices for the argument below.
 
 The first main theorem of this section needs only the diagonal generation of
@@ -6141,9 +6136,9 @@ is complete.
 :::
 
 We shall also use the two theorems of Akemann–Pedersen that every central
-sequence of a separable unital continuous-trace C*-algebra is trivial (Theorem 2.4 of {cite}`AkemannPedersen1979`), and that every bounded $\ast $-derivation of such an algebra is determined by a multiplier (Theorem 3.9, (C)$\Rightarrow $(B) of {cite}`AkemannPedersen1979`);
+sequence of a separable unital continuous-trace C*-algebra is trivial (Theorem 2.4 of {cite}`AkemannPedersen1979`), and that every bounded $\ast$-derivation of such an algebra is determined by a multiplier (Theorem 3.9, the implication from (C) to (B) of {cite}`AkemannPedersen1979`);
 for a *unital* algebra, which is the only case we use, multipliers are
-elements and this says that every bounded $\ast $-derivation is inner.
+elements and this says that every bounded $\ast$-derivation is inner.
 
 (sec-nrl-transfer-between-twists-and-the-main-theorem)=
 ### Transfer between twists and the main theorem
@@ -6184,7 +6179,7 @@ $$
 $$
 
 The cocycle law makes this a $\ast$-homomorphism, with inverse $\alpha_{\overline c}$. In each regular representation it is implemented by
-the diagonal unitary that multiplies the coordinate at $\gamma$ by $c(\gamma) $. It therefore preserves the reduced norm and extends to an
+the diagonal unitary that multiplies the coordinate at $\gamma$ by $c(\gamma)$. It therefore preserves the reduced norm and extends to an
 automorphism of $A_\Sigma$ fixing $D$ pointwise.
 
 Conversely, Weyl reconstruction associates to a $D$-fixed automorphism a
@@ -6194,7 +6189,7 @@ automorphism is the identity. Indeed, effectiveness and second countability
 make $G$ topologically principal. An arrow with free source is uniquely
 determined by its source and range, so such an arrow is fixed. These arrows
 are dense because the source map is open, and continuity and the Hausdorff
-property give the assertion on all of $G$. On each one-dimensional fibre of $L$, the twist automorphism is thus multiplication by a scalar in $\mathbb{T}$. Local trivialisations show that these scalars form a continuous function $c $ on $G$, and preservation of multiplication is exactly the cocycle
+property give the assertion on all of $G$. On each one-dimensional fibre of $L$, the twist automorphism is thus multiplication by a scalar in $\mathbb{T}$. Local trivialisations show that these scalars form a continuous function $c$ on $G$, and preservation of multiplication is exactly the cocycle
 identity. This recovers the original automorphism as $\alpha_c$.
 
 If $a$ is supported on an open bisection, the reduced norm is the supremum
@@ -6389,7 +6384,7 @@ need not be exact. Then the following assertions are equivalent:
 6. $\ell_{\mathrm{Aut}}^{D}(A)\leq\frac12$;
 7. $\mathrm{Inn}^{D}(A)$ is $\boldsymbol{\Sigma}_{2}^{0}$ in $\mathrm{Aut}^{D}(A)$;
 8. $\mathrm{Inn}^{D}(A)$ is $\boldsymbol{\Sigma}_{3}^{0}$ in $\mathrm{Aut}^{D}(A)$;
-9. $\left( A,D\right) $ does *not* have the diagonal APE property.
+9. $\left( A,D\right)$ does *not* have the diagonal APE property.
 
 Furthermore,
 
@@ -6399,7 +6394,7 @@ $$ (eq-nrl-inner-exact-diagonal-equal-derivation-length)
 :::
 
 :::{prf:proof}
-We first prove the implication (9)$\Rightarrow $(1) in its contrapositive
+We first prove the implication (9)$\Rightarrow$(1) in its contrapositive
 form,
 
 $$
@@ -6527,9 +6522,9 @@ $$
 
 we have just shown that every $S_{m}$ is nonempty and that every fixed $n$
 lies in $S_{m}$ for only finitely many $m$. A greedy recursion therefore
-produces $m_{1}<m_{2}<\cdots $ and pairwise distinct indices $n(m_{k})\in
+produces $m_{1}<m_{2}<\cdots$ and pairwise distinct indices $n(m_{k})\in
 S_{m_{k}}$: having chosen $n(m_{1}),\ldots ,n(m_{k})$, each of these
-finitely many indices belongs to only finitely many $S_{m}$, so there is $m_{k+1}>m_{k} $ with $S_{m_{k+1}}\nsubseteq \{n(m_{1}),\ldots ,n(m_{k})\}$.
+finitely many indices belongs to only finitely many $S_{m}$, so there is $m_{k+1}>m_{k}$ with $S_{m_{k+1}}\nsubseteq \{n(m_{1}),\ldots ,n(m_{k})\}$.
 Relabeling the resulting subsequence, we obtain distinct indices $n(m)$ such
 that
 
@@ -6583,8 +6578,8 @@ contrary to the assumed condition. Likewise, if (8) held while (1) failed,
 the same proposition would give a contradiction. Thus (3), (5), and (8)
 imply (1), and assertions (1)–(8) are equivalent.
 
-It remains to prove (1)$\Rightarrow $(9). Suppose that (1) holds. The
-equivalence already proved gives $\ell_{\mathrm{Aut}}(A|D)\leq1/2 $. If $(A,D)$ had the diagonal APE property, {prf:ref}`prop-nrl-diagonal-ape-complexity` would give $\ell_{\mathrm{Aut}}(A|D)\geq1$, a
+It remains to prove (1)$\Rightarrow$(9). Suppose that (1) holds. The
+equivalence already proved gives $\ell_{\mathrm{Aut}}(A|D)\leq1/2$. If $(A,D)$ had the diagonal APE property, {prf:ref}`prop-nrl-diagonal-ape-complexity` would give $\ell_{\mathrm{Aut}}(A|D)\geq1$, a
 contradiction. Thus (1) implies (9), and all nine assertions are equivalent.
 
 Finally, a Cartan subalgebra is a regular masa satisfying metric normality
@@ -6613,7 +6608,7 @@ exact trivial twist for which $\mathrm{out}(A|D)=0\neq\mathrm{out}(A)$.
 
 The conditional expectation
 cannot simply be applied to a sequence witnessing the APE property for $A$
-to get a witness for the diagonal APE property for $\left( A,D\right) $.
+to get a witness for the diagonal APE property for $\left( A,D\right)$.
 For example, let
 
 $$
@@ -6712,7 +6707,7 @@ $$
 which proves {eq}`eq-nrl-semiregular-diagonal-ideal-generation`.
 
 Finally, let $K\triangleleft A/I$ and let $L=q_I^{-1}(K)$. If $K\cap
-q_I(D)=0 $, then $L\cap D=I\cap D$. Applying {eq}`eq-nrl-semiregular-diagonal-ideal-generation` to both $I$ and $L$ gives $I=L$, and hence $K=0$. Thus $q_I(D)$ detects ideals in $A/I$.
+q_I(D)=0$, then $L\cap D=I\cap D$. Applying {eq}`eq-nrl-semiregular-diagonal-ideal-generation` to both $I$ and $L$ gives $I=L$, and hence $K=0$. Thus $q_I(D)$ detects ideals in $A/I$.
 :::
 
 The last conclusion does not assert that $q_I(D)$ is a masa, or that the
@@ -6741,7 +6736,7 @@ Combine {prf:ref}`prop-nrl-semiregular-diagonal-ideal-generation`,
 
 In this section we record some further relations that exist among the
 derivation and automorphism lengths of $A$ and of the pair $\left(
-A,D\right) $ whenever they are at most $1$.
+A,D\right)$ whenever they are at most $1$.
 
 (sec-nrl-automorphism-length-zero)=
 ### Automorphism length zero
@@ -6859,12 +6854,12 @@ $(u_{n})$ is trivial.
 :label: rem-nrl-relative-phillips-cartan
 
 Suppose that $B$ is a Cartan subalgebra
-of $A$, realised by Renault's reconstruction theorem as the canonical masa $C(X)\subseteq C_{r}^{\ast }(G;\Sigma )$ of a twist over an effective étale groupoid $G$ with compact unit space $X$, and recall that $ZA\subseteq B $ consists of the $G$-invariant functions in $C(X)$. The two
+of $A$, realised by Renault's reconstruction theorem as the canonical masa $C(X)\subseteq C_{r}^{\ast }(G;\Sigma )$ of a twist over an effective étale groupoid $G$ with compact unit space $X$, and recall that $ZA\subseteq B$ consists of the $G$-invariant functions in $C(X)$. The two
 conditions of {prf:ref}`prop-nrl-relative-phillips-masa`(2) then acquire
 a dynamical meaning. Condition (b) concerns sequences $(b_{n})$ of unitaries
 of $C(X)$: for a *unitary* normaliser $v\in U(A|B)$ one has $\Vert
-\lbrack b_{n},v]\Vert =\Vert b_{n}-vb_{n}v^{\ast }\Vert $, the displacement
-of $b_{n} $ along the homeomorphism of $X$ associated with $v$, and general
+\lbrack b_{n},v]\Vert =\Vert b_{n}-vb_{n}v^{\ast }\Vert$, the displacement
+of $b_{n}$ along the homeomorphism of $X$ associated with $v$, and general
 normalisers are controlled similarly on their supports; thus (b) asserts
 that every sequence of unitaries of $C(X)$ that is asymptotically invariant
 under the Weyl groupoid action is a vanishing perturbation of a sequence of
@@ -6899,13 +6894,13 @@ the following assertions are equivalent:
 :::
 
 :::{prf:proof}
-We prove (1)$\Rightarrow $(3)$\Rightarrow $(2)$\Rightarrow $(1). Note that
-(2)$\Rightarrow $(1) follows from {prf:ref}`lem-nrl-upper-bound-automorphism`(1), or directly: if $\mathrm{Inn}(A)$ is point-norm closed in $\mathrm{Aut}(A)$, then $\mathrm{Inn}(A|D)=\mathrm{Inn}(A)\cap \mathrm{Aut}(A|D)$ is
+We prove (1)$\Rightarrow$(3)$\Rightarrow$(2)$\Rightarrow$(1). Note that
+(2)$\Rightarrow$(1) follows from {prf:ref}`lem-nrl-upper-bound-automorphism`(1), or directly: if $\mathrm{Inn}(A)$ is point-norm closed in $\mathrm{Aut}(A)$, then $\mathrm{Inn}(A|D)=\mathrm{Inn}(A)\cap \mathrm{Aut}(A|D)$ is
 point-norm closed in $\mathrm{Aut}(A|D)$.
 
-(1)$\Rightarrow $(3). By {prf:ref}`prop-nrl-cstar-diagonal-uep`, Proposition 5.11 of {cite}`Renault2008`, and Renault's reconstruction
+(1)$\Rightarrow$(3). By {prf:ref}`prop-nrl-cstar-diagonal-uep`, Proposition 5.11 of {cite}`Renault2008`, and Renault's reconstruction
 theorem, there are a second-countable locally compact Hausdorff principal
-étale groupoid $G$ and a twist $\Sigma $ over $G$ such that, with $X:=G^{(0)}$,
+étale groupoid $G$ and a twist $\Sigma$ over $G$ such that, with $X:=G^{(0)}$,
 
 $$
 (A,D)\cong \bigl(C_{r}^{\ast }(G;\Sigma ),C(X)\bigr).
@@ -6953,9 +6948,9 @@ groupoid $G$ is proper, hence amenable and therefore measurewise amenable
 Hence the full and reduced C*-algebras of the associated Fell line bundle
 agree (Theorem 1 of {cite}`SimsWilliams2013`), and the continuous-trace
 theorem for twisted principal groupoids, which concerns the full twisted
-algebra, now implies that $A$ has continuous trace (Theorem 4.2 of {cite}`MuhlyWilliams1992`). This proves (1)$\Rightarrow $(3).
+algebra, now implies that $A$ has continuous trace (Theorem 4.2 of {cite}`MuhlyWilliams1992`). This proves (1)$\Rightarrow$(3).
 
-(3)$\Rightarrow $(2). By the Akemann–Pedersen characterisation, every
+(3)$\Rightarrow$(2). By the Akemann–Pedersen characterisation, every
 central sequence in the separable continuous-trace C*-algebra $A$ is trivial
 (Theorem 2.4 of {cite}`AkemannPedersen1979`). In particular, if $(u_{n})$ is a
 central sequence of unitaries in $U(A)$, there are $c_{n}\in ZA$ with $\Vert u_{n}-c_{n}\Vert \rightarrow 0$; for all sufficiently large $n$ the
@@ -6969,7 +6964,7 @@ that is, $\ell _{\mathrm{Aut}}(A)=0$.
 :::{prf:remark}
 :label: rem-nrl-equivalence-recovers-theorem-lupini-derivation
 
-The equivalence of (2) and (3) recovers (Theorem 8.3 of {cite}`LupiniDerivationLength2026v3`); the proof of (3)$\Rightarrow $(2) via {prf:ref}`prop-nrl-relative-phillips` is a rendering of the argument of Theorem 3.1 of {cite}`Phillips1987`.
+The equivalence of (2) and (3) recovers (Theorem 8.3 of {cite}`LupiniDerivationLength2026v3`); the proof of (3)$\Rightarrow$(2) via {prf:ref}`prop-nrl-relative-phillips` is a rendering of the argument of Theorem 3.1 of {cite}`Phillips1987`.
 :::
 
 (sec-nrl-small-values-bounds)=
@@ -7008,7 +7003,7 @@ $$
 :::
 
 :::{prf:proof}
-By Theorems 8.3 and 8.4 of {cite}`LupiniDerivationLength2026v3`, every bounded $\ast $-derivation of $A$ is inner, while $A$ does not have continuous trace. The
+By Theorems 8.3 and 8.4 of {cite}`LupiniDerivationLength2026v3`, every bounded $\ast$-derivation of $A$ is inner, while $A$ does not have continuous trace. The
 Akemann–Elliott–Pedersen characterisation (Theorem 8.1 of {cite}`LupiniDerivationLength2026v3`) therefore writes $A$ as the direct sum of a
 continuous-trace algebra and a $c_{0}$-direct sum of simple C*-algebras.
 Since $A$ is unital, only finitely many nonzero simple summands occur. Thus
@@ -7308,7 +7303,7 @@ Taking diagonal matrix entries gives a faithful conditional expectation onto
 $D_{\varphi}$. Every element of $D_{\varphi}$ or $D_{\varphi}v$ is a
 normaliser, so the inclusion is regular. Thus $(A_{\varphi},D_{\varphi})$ is a
 Cartan pair. Its Weyl groupoid is $X\rtimes_{\varphi}\mathbb{Z}/2\mathbb{Z}$:
-the action is topologically free, since its nonidentity element fixes only $0 $, and its transformation groupoid agrees with its groupoid of germs. This
+the action is topologically free, since its nonidentity element fixes only $0$, and its transformation groupoid agrees with its groupoid of germs. This
 is also the groupoid obtained from Cartan reconstruction (Section 5 of {cite}`Renault2008`). It is compact and amenable. For every invariant open $U\subseteq X$, the kernel of the restriction to $X\setminus U$ consists
 precisely of $f+gv$ with $f,g\in C_0(U)$, so the trivial twist is exact.
 Moreover, evaluation at zero in {eq}`eq-nrl-reflection-matrix-model`
@@ -7516,7 +7511,7 @@ The following table gives the examples. Here $D_2$ is the diagonal masa of $M_2$
 * - $(\tfrac12,1)$
   - $(A_0,D_0)$
 * - $(1,1)$
-  - $(\widetilde{c_0(\mathbb{N},M_2)}, \widetilde{c_0(\mathbb{N},D_2)}) $
+  - $(\widetilde{c_0(\mathbb{N},M_2)}, \widetilde{c_0(\mathbb{N},D_2)})$
 :::
 
 The finite-dimensional row is immediate. The two reflection rows are
@@ -7638,7 +7633,7 @@ and let $D\subseteq A$ be a Cartan subalgebra.
    $$
 
    The only pairs occurring in this class with the common length at most $1$
-   are $(0,0)$, $\left( 1/2,1/2\right) $ and $(1,1)$.
+   are $(0,0)$, $\left( 1/2,1/2\right)$ and $(1,1)$.
 :::
 
 :::{prf:proof}
@@ -7658,13 +7653,13 @@ $$
 \ell _{\boldsymbol{\Delta }}\bigl(\mathrm{Out}(A|D)\bigr)=\tau \left( \ell _{\mathrm{Aut}}(A|D)\right) \text{,}\qquad \ell _{\boldsymbol{\Delta }}\bigl(\mathrm{Out}(A)\bigr)=\tau \left( \ell _{\mathrm{Aut}}(A)\right) \text{,}
 $$
 
-and $\tau $ is the identity on $[0,1]$ by part (3) of that corollary. This
+and $\tau$ is the identity on $[0,1]$ by part (3) of that corollary. This
 gives the displayed equalities. For the converse implications involving the
-Borel lengths, note that an element $r$ of $\omega _{1}^{\mathrm{Ph}}$ with $r>1$ satisfies $r\geq 1+\frac{1}{2}-\varepsilon$, whence monotonicity of $\tau $ and $\tau \bigl(1+\frac{1}{2}-\varepsilon\bigr)=1+\frac{1}{2}-\varepsilon$ give $\tau \left( r\right) >1$. Thus $\tau \left( r\right) \leq 1$ if and only if $r\leq 1$, and the four
+Borel lengths, note that an element $r$ of $\omega _{1}^{\mathrm{Ph}}$ with $r>1$ satisfies $r\geq 1+\frac{1}{2}-\varepsilon$, whence monotonicity of $\tau$ and $\tau \bigl(1+\frac{1}{2}-\varepsilon\bigr)=1+\frac{1}{2}-\varepsilon$ give $\tau \left( r\right) >1$. Thus $\tau \left( r\right) \leq 1$ if and only if $r\leq 1$, and the four
 conditions are equivalent.
 
 (2) {prf:ref}`cor-nrl-automorphism-main` gives $\ell _{\mathrm{Aut}}(A|D)\leq\ell _{\mathrm{Aut}}(A)$. The automorphism length of a separable
-unital C*-algebra is never equal to $\frac{1}{2}+\varepsilon $ (Corollary 8.5 of {cite}`LupiniDerivationLength2026v3`), so
+unital C*-algebra is never equal to $\frac{1}{2}+\varepsilon$ (Corollary 8.5 of {cite}`LupiniDerivationLength2026v3`), so
 
 $$
 \ell _{\mathrm{Aut}}(A)\in\{0,1/2,1\}.
@@ -7682,8 +7677,8 @@ asserts that $\ell_{\mathrm{Aut}}(A)=\frac12$ implies $\ell_{\mathrm{Aut}}(A|D)=
 {prf:ref}`thm-nrl-high-relative-collapse` gives
 $\ell_{\mathrm{Aut}}(A|D)=\ell_{\mathrm{Aut}}(A)$, and the Borel lengths
 agree by the transfer rule. It remains to
-consider $\ell _{\mathrm{Aut}}(A|D)\leq1$. By {prf:ref}`thm-nrl-inner-exact-diagonal-derivation-zero`, the conditions $\mathrm{out}(A)=0 $ and $\ell _{\mathrm{Aut}}(A|D)\leq\frac{1}{2}$ are equivalent, and
-so are $\ell _{\mathrm{Aut}}(A|D)<1$ and $\ell _{\mathrm{Aut}}(A|D)\leq\frac{1}{2}$; the latter equivalence rules out $\ell _{\mathrm{Aut}}(A|D)=\frac{1}{2}+\varepsilon $. By Theorem 8.4 of {cite}`LupiniDerivationLength2026v3`, the
+consider $\ell _{\mathrm{Aut}}(A|D)\leq1$. By {prf:ref}`thm-nrl-inner-exact-diagonal-derivation-zero`, the conditions $\mathrm{out}(A)=0$ and $\ell _{\mathrm{Aut}}(A|D)\leq\frac{1}{2}$ are equivalent, and
+so are $\ell _{\mathrm{Aut}}(A|D)<1$ and $\ell _{\mathrm{Aut}}(A|D)\leq\frac{1}{2}$; the latter equivalence rules out $\ell _{\mathrm{Aut}}(A|D)=\frac{1}{2}+\varepsilon$. By Theorem 8.4 of {cite}`LupiniDerivationLength2026v3`, the
 condition $\mathrm{out}(A)=0$ is also equivalent to $\ell _{\mathrm{Aut}}(A)\leq\frac{1}{2}$. Hence
 
 $$
