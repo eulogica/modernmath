@@ -217,7 +217,7 @@ h(T,F)=\sup_U h_{\mathrm{net}}(T,F,U)\quad\text{and}\quad
 h^-(T,F)=\sup_U h^-_{\mathrm{net}}(T,F,U),
 $$
 where $U$ ranges over the entourages of $X$. Compare (Lemma 1 of {cite}`Bowen1971`),
-which relates spanning and separated sets in metric spaces, and
+which relates spanning and separated sets in metric spaces; compare also
 (Lemma 1 of {cite}`Hood1974`), which does so in uniform spaces.
 :::
 
@@ -506,8 +506,8 @@ equality for $h^-$.
    entropy of $T|_F$ is $h(T,F)$.
 
 Compare (1) with (Theorem 5 of {cite}`AdlerKonheimMcAndrew1965`), for a quotient of a
-compact space, and with (Theorem 5 of {cite}`Hood1974`), for a quotient of a uniform
-space whose quotient map is compact-covering.
+compact space; compare it also with (Theorem 5 of {cite}`Hood1974`), for a quotient of
+a uniform space whose quotient map is compact-covering.
 :::
 
 :::{prf:proof}
