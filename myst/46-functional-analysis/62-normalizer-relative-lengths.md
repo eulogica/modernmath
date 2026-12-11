@@ -1100,9 +1100,6 @@ used throughout.
 * - $\ell _{\mathrm{aut}}(A|B)$
   - $B$-invariant derivation length
   - see {prf:ref}`def-nrl-relative-derivation-length`
-* - 
-  - 
-  - 
 :::
 
 (sec-nrl-normalizer-sheets)=
@@ -2187,8 +2184,7 @@ p(\{v\in U(A):\Vert v-1\Vert <\varepsilon \})
 $$
 
 is consequently a neighbourhood of $\mathrm{Aut}(A|B)$ in $X$. By continuity
-of the quotient map $\mathrm{Aut}(A\Vert B)\rightarrow X$, there is $\delta
->0$ such that every $\gamma \in \mathrm{Aut}(A\Vert B)$ with $\Vert \gamma -\mathrm{id}_{A}\Vert <\delta$ can be written
+of the quotient map $\mathrm{Aut}(A\Vert B)\rightarrow X$, there is $\delta >0$ such that every $\gamma \in \mathrm{Aut}(A\Vert B)$ with $\Vert \gamma -\mathrm{id}_{A}\Vert <\delta$ can be written
 
 $$
 \gamma =\mathrm{Ad}(v)\circ \sigma ,\qquad \Vert v-1\Vert <\varepsilon
