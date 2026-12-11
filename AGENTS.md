@@ -87,30 +87,33 @@ A result belongs to one entry, the one whose subject it is; other entries cite i
 by its label instead of stating it again. Before adding a definition or theorem,
 search the whole encyclopaedia for it (`grep -rn "label{" latex/entries`).
 
-**Reproduced preprints.** An entry whose results come from a preprint (or a paper)
-is one text: it states the results for readers, with their attributions, and ends
-with the preprint reproduced. The reproduced part opens with a subsection labelled
-`sec:proofs-<slug>` and titled "Proofs: ...", whose paragraph says what is reproduced,
-from which version, and every amendment (rule 7); the preprint's sections follow as
-subsections, and the part runs to the next such subsection or to the end of the
-entry. An entry may reproduce several preprints, one part each, and a long paper may
-be reproduced across consecutive entries, whose openers say so. A result is stated
-once: where the preprint restates a result stated at the head of the entry, the
+**One kind of entry.** All entries are of one kind and follow the same rules; none
+is set apart for readers or for proofs. An entry states its definitions and results,
+with the works they come from and, where it gives them, their proofs.
+
+**Reproduced preprints.** An entry may reproduce, at its end, the preprints (or
+papers) its results come from, one part for each. A reproduced part opens with a
+subsection labelled `sec:proofs-<slug>` and titled "Proofs: ...", whose paragraph
+says what is reproduced, from which version, and every amendment (rule 7); the
+preprint's sections follow as subsections, and the part runs to the next such
+subsection or to the end of the entry. A long paper may be reproduced across
+consecutive entries, whose openers say so. A result is stated once: where the
+preprint restates a result that the entry states before the reproduced part, the
 restatement is left out, the preprint's proof of it becomes the proof of the entry's
 statement (`\proves{label}`), and references to the preprint's label point to the
 entry's; when the preprint's statement says more than the entry's, both stay and the
-entry's statement is proved from the preprint's. A retired label keeps its tag and is
-recorded in `legacy/merged-labels.tsv` (old label, label that holds it), so that its
-tag page names the statement that holds it. The reproduced parts replaced, on
+entry's statement is proved from the preprint's. A retired label keeps its tag and
+is recorded in `legacy/merged-labels.tsv` (old label, label that holds it), so that
+its tag page names the statement that holds it. The reproduced parts replaced, on
 11 December 2026, the Proofs entries, which had pages of their own;
 `legacy/moved-pages.tsv` forwards their addresses.
 
 **Where proofs go.** A proof comes straight after its statement, in the same entry,
 in both versions. The one exception is the reproduced part of an entry: there a
 proof stays where the preprint puts it (the proof of a main result comes after the
-lemmas it uses, whether the result is stated in the preprint or at the head of the
-entry), with `\proves{label}`. A result stated at the head of an entry whose argument
-is in a reproduced part, and which the preprint does not state as such, is proved
+lemmas it uses, whether the result is stated in the preprint or earlier in the
+entry), with `\proves{label}`. A result stated outside a reproduced part whose
+argument is in one, and which the preprint does not state as such, is proved
 under its statement by a short proof that cites the results of the reproduced part
 ("This is Theorem~\ref{...}"), with those results in its `\uses`. Both sites show
 every proof folded under its statement: they move the proofs placed elsewhere there,
@@ -343,7 +346,7 @@ way upstream").
   the proofs of a page). The PDF shows the proofs where the sources put them.
   * A proof that the sources give away from its statement (in a reproduced part,
     the proof of a main result after its lemmas, whether the result is stated in
-    the preprint or at the head of the entry) is moved under its statement, and a
+    the preprint or earlier in the entry) is moved under its statement, and a
     note "The proof of Theorem N is shown under its statement" stays where it was
     (`relocated()` in `latex/tools/site_map.py`).
   * A proof outside the reproduced parts shows, inside it, each statement of a
@@ -358,7 +361,7 @@ way upstream").
   `latex/tools/site_map.py`, which reads the parts with `parts` and the part of each
   statement and proof). A result stated in one subsection and proved in another,
   such as a main result, counts as part of the subsection of its proof, and a
-  result stated at the head of the entry and proved in the part is listed as proved
+  result stated earlier in the entry and proved in the part is listed as proved
   there.
 * All of this is added at build time from the LaTeX sources, by
   `myst/tools/site_map.py` and `postprocess.py`: do not add `:class: dropdown`,
@@ -554,3 +557,22 @@ way upstream").
   edited by hand: a new view loads `/search/search.js` and calls `MMSearch.attach` on
   its search box (the head of `search.js` gives the options).
 * Do not commit build output (`_site/`, `*.aux`, `modernmath.pdf`, ...).
+
+## Still to do: one kind of entry on the site
+
+The editor decided on 11 December 2026 that ModernMath has one kind of entry ("One
+kind of entry", above). The texts and the entries say so; some views of the site
+still offer to tell the former Proofs entries apart, though none remain. Bring them in
+line in a pull request of its own:
+
+* the "Proofs entry" pill and the dashed stars of the atlas (`latex/tools/atlas.html`,
+  the field `p` of `atlas.py`);
+* the "Proofs entries" checkbox and its note in the dependency graphs
+  (`latex/tools/depgraph.html`, the field `proofs` of `depgraph.py`);
+* the "Proofs entry" label of the search (`latex/tools/search.js`, `search.py`);
+* the words "the area's entries of proofs" on the map
+  (`myst/widgets/encyclopaedia-map.mjs`) and two comments of `myst/encyclopaedia.css`;
+* and decide whether a proof should still show copies of the statements of a
+  reproduced part that it uses when they are on the same page (`cited_from_proofs()`).
+
+Remove this section when that is done.

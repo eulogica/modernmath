@@ -390,8 +390,8 @@ writes the directory of a roadmap from the sources:
 entry, those already written included (AGENTS.md, rule 7), and most are rules of
 ModernMath already. `python3 latex/tools/roadmap_ready.py` reports what can be
 checked mechanically, entry by entry. On 6 December 2026 it found, in the 183 entries:
-80 references missing from `\uses` in the entries for readers and 8 in the Proofs
-entries (each to be decided: a dependency to list, or a pointer to phrase as one); 47
+80 references missing from `\uses` in the text written for ModernMath and 8 in the
+reproduced preprints (each to be decided: a dependency to list, or a pointer to phrase as one); 47
 definitions that no result uses (27 and 20); and, all in the reproduced preprints, 24
 results stated without their argument and 8 statements that lean on text outside them
 ("as above", "Under these hypotheses"). The same day the reproduced text was amended
