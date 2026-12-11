@@ -272,7 +272,13 @@ way upstream").
   item moves. Topological dynamics keeps its tags from before the merge, and
   `legacy/<part>.tsv` records the old tags of the other former wikis. The file is **append-only**: never edit, reorder, reuse or
   delete a line, even if a statement is moved, renumbered, reworded or
-  removed. Commit the updated `tags` file together with the new labels.
+  removed. Commit the updated `tags` file together with the new labels. Work on
+  the same block done in parallel can take the same next tags; `tags.py check`
+  (run by the build, on a pull request as merged with `main`) fails when `latex/tags`
+  gives one tag to two labels or two tags to one label. The lines of the work not
+  yet merged are the ones to change, since no published page uses them yet: drop
+  them and run `tags.py assign` again, which gives their labels the next free tags
+  in the same order.
 * **One `\label` per item.** plasTeX keeps only the last label of an item, so a
   `\uses` of another one is lost and the dependency drops out of the proof
   trees. `tags.py check` fails on an item with two labels.
