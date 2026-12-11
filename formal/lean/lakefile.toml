@@ -1,5 +1,7 @@
-# The Lean project that reads Mathlib for ModernMath (see formal/README.md): it only
-# depends on Mathlib, at the commit pinned in formal/sources.yaml (keep the two equal).
+# The Lean project of ModernMath (see formal/README.md): it depends on Mathlib and on Tau
+# Ceti, at the commits pinned in formal/sources.yaml. Mathlib is at the commit of Tau Ceti's
+# lake-manifest.json, so that both libraries are compiled against the same Mathlib
+# (LEAN-PLAN.md, "Importing Mathlib and Tau Ceti"); keep the three pins equal.
 # ModernMath's Lean code is released under the Apache License 2.0, Mathlib's licence
 # (LICENSE, beside this file), so that it can be proposed to Mathlib (LEAN-PLAN.md).
 name = "modernmath_formal"
@@ -8,7 +10,15 @@ license = "Apache-2.0"
 [[require]]
 name = "mathlib"
 git = "https://github.com/leanprover-community/mathlib4"
-rev = "02a839bc624a28155c9f37ede1e7945c955633f4"
+rev = "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52"
+
+# Tau Ceti publishes no compiled files: Lake compiles the Tau Ceti modules that the library
+# imports, with their imports. Files import individual Tau Ceti modules (its root module
+# re-exports nothing).
+[[require]]
+name = "TauCeti"
+git = "https://github.com/TauCetiProject/TauCeti"
+rev = "860c6c9a179f1e0b50ebf0c325d8c7ae5242a0f1"
 
 # The Lean library of ModernMath (LEAN-PLAN.md, "The Lean library"): for each entry, its
 # definitions (Defs/), the statement file read against the entry (Statements/), and the

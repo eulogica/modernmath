@@ -1,6 +1,6 @@
 {
  "source": "mathlib",
- "commit": "02a839bc624a28155c9f37ede1e7945c955633f4",
+ "commit": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52",
  "note": "Excerpts of Mathlib (https://github.com/leanprover-community/mathlib4), Apache License 2.0; each with its file's copyright notice.",
  "declarations": {
   "AccPt": {
