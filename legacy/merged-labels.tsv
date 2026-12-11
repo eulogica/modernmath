@@ -1,0 +1,33 @@
+# Statements merged into others: old label, label of the statement that now holds it.
+# When a preprint reproduced in ModernMath restated a result that an entry already
+# states for readers, the two were merged on 11 December 2026: the entry's statement
+# kept its label and received the preprint's proof. The old label's tag stays in
+# latex/tags (append-only); its tag page forwards to the statement that holds it.
+thm:gcl-additive-coefficients	thm:la-gcl-coefficients
+thm:gcl-value-pairs	thm:la-gcl-value-pairs
+thm:pw-lp-isometry-umf	thm:lupini-lp
+thm:pw-metrizable-fibre-wreath-umf	thm:lupini-wreath
+thm:cu-main	thm:lupini-cuntz
+thm:ind-dynamics-intro	thm:lupini-inductive-umf
+thm:dal-main-unital	thm:la-der-unital
+cor:dal-automorphism-length	cor:la-der-excluded-values
+prop:dal-from-automorphisms-to-derivations	prop:la-der-stagewise
+thm:dal-equality	thm:la-der-equality
+cor:dal-length-thresholds	cor:la-der-thresholds
+thm:pis-main	thm:la-prim-derivation-length
+cor:dlc-op-cor-no-lower-pair	cor:la-dlc-no-lower-pair
+cor:afs-rigidity	thm:la-afs-rigidity
+thm:afs-realizations	thm:la-afs-realizations
+thm:spr-upper-carriers	thm:la-spr-upper
+prop:cc-hkl2	thm:hkl-nonarchimedean
+thm:ind-main	thm:lupini-inductive
+cor:ind-classical-intro	cor:lupini-inductive
+thm:pis-automorphism-main	thm:la-prim-automorphism-length
+cor:pis-positive-dynamical	cor:la-prim-dynamical-length
+thm:afs-corridorintro	thm:la-afs-corridor
+thm:spr-classification	thm:la-spr-classification
+cor:pis-weighted-dynamical	thm:la-prim-fdi
+def:pis-dynamical-length	def:la-dynamical-length
+thm:mgr-classification	thm:la-mgr-classification
+thm:afs-spectrum	thm:la-afs-spectrum
+thm:afs-generalspectrum	thm:la-afs-general-spectrum

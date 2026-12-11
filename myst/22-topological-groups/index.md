@@ -122,7 +122,7 @@ for either. We write *non-Archimedean*, *TSI* and *CLI*, as Gao and Xuan do
 {cite}`GaoXuan2014`; Gao writes *cli* (Definition 2.2.5 of {cite}`Gao2009`).
 
 The entries on groupoids, [](#sec-topological-groupoids)
-to [](#sec-proofs-cohomological-length-groupoids), write $s$ and $r$ for the
+and [](#sec-cohomological-length-groupoids), write $s$ and $r$ for the
 source and range maps, let the transformation groupoid of a left action have
 the arrows $(x,h)$ from $x$ to $hx$, and use the sign $b\circ r-b\circ s$ for
 coboundaries in degree one; Renault {cite}`Renault1980` writes $d$ for the source

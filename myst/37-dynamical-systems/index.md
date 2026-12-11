@@ -41,10 +41,9 @@ operator algebras: [a catalogue of extremely amenable groups](#sec-ea-catalogue)
 with the Borel complexity of
 [topological conjugacy of subshifts](#sec-subshift-conjugacy) and with
 [the topological entropy of maps of uniform spaces](#sec-topological-entropy). The entries
-of proofs, from [](#sec-proofs-maps-transformations) to
-[](#sec-proofs-inductive-limits), reproduce the proofs of the results of the
-entries on groups of maps, on automorphism groups of C\*-algebras and on
-inductive limits. *37Cxx Smooth dynamical systems: general theory* treats the
+on groups of maps, on automorphism groups of C\*-algebras and on inductive limits end
+with the proofs of their results, reproduced from the preprints in which they appear
+([](#sec-proofs-maps-transformations) to [](#sec-proofs-inductive-limits)). *37Cxx Smooth dynamical systems: general theory* treats the
 [fixed points and periodic points of maps of sets](#sec-periodic-points).
 
 Many of the groups studied here are Polish groups, the subject of entries of
