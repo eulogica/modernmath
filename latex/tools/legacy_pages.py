@@ -69,7 +69,9 @@ def section_target(label, where):
 
 
 def moved_pages():
-    """MyST pages that left their part or were removed: legacy/moved-pages.tsv."""
+    """MyST pages that left their part or were removed, and pages of the LaTeX version
+    whose section became a subsection of another: legacy/moved-pages.tsv. An old address
+    ending in .html is a file; any other is a folder, whose index.html forwards."""
     written = 0
     table = ROOT / "legacy" / "moved-pages.tsv"
     if table.exists():
@@ -77,7 +79,9 @@ def moved_pages():
             if line.startswith("#") or not line.strip():
                 continue
             old, new = line.split("\t")
-            target = SITE / old.strip("/") / "index.html"
+            target = SITE / old.strip("/")
+            if not old.endswith(".html"):
+                target = target / "index.html"
             if target.exists():  # a page of the encyclopaedia has this address again
                 continue
             forward(target, new)

@@ -363,8 +363,8 @@ inherit that topic. So:
   sub-area and whose overview names the area (46-XX) and the sub-area;
 * each **entry** of the sub-area becomes a sub-roadmap inside it, in the order of
   `part.tex`, and its overview records its MSC2020 subjects, primary and secondary, from
-  `msc/entries.tsv`; a Proofs entry joins the sub-roadmap of the entry whose results
-  it proves;
+  `msc/entries.tsv`, and the reproduced parts of an entry (the preprints it rests on)
+  belong to its sub-roadmap;
 * the boundaries of the roadmaps are those of the MSC2020 classes. Where an existing
   roadmap of Tau Ceti covers part of the same ground (for instance its roadmaps on
   C*-algebras, their classification, and Banach spaces), the exported roadmap consumes
@@ -421,7 +421,7 @@ finds none. The rules:
   or accounts of how it was revised;
 * references give precise locators, as ModernMath already asks.
 
-**The reproduced preprints.** The Proofs entries meet the rule as well: their
+**The reproduced preprints.** The reproduced parts of the entries meet the rule as well: their
 reproduced text is amended where the rule requires it (decided on 6 December 2026). A
 result the preprint states with its source named in the text names it in its header; an
 argument the preprint gives in its text becomes the proof; a deduction it leaves to the
@@ -430,7 +430,8 @@ leans on the text around it states its hypotheses, names the place that fixes it
 notation ("With the notation of Section~\ref{...}"), or uses a definition that sets out
 what the text introduced; a reference that only points says so ("compare"); and a
 statement that bundles a result with a consequence of later results is split, so that
-no statement depends on itself. The introduction of the Proofs entry lists the amendments.
+no statement depends on itself. The paragraph that opens each reproduced part lists the
+amendments.
 Nothing is added to the mathematics of the preprint beyond such deductions.
 
 **What this asks of the Lean code.** The statement files follow Tau Ceti's rules for
@@ -556,8 +557,8 @@ rendered by a small widget on both sites.
    statements may use only definitions that are already in Lean), each reviewed.
 6. **Proofs**, starting with the results whose proofs in ModernMath are short and rest
    on Mathlib, then the main results of the entries, then the reproduced preprints,
-   whose Proofs entries give complete arguments to follow. The draft-formalization
-   workflow (Phat and PaperFormalizerToolkit) suits a whole Proofs entry.
+   whose reproduced parts give complete arguments to follow. The draft-formalization
+   workflow (Phat and PaperFormalizerToolkit) suits a whole reproduced preprint.
 7. **Upstreaming**, from the first definitions on, not at the end: when a `ForMathlib`
    file is stable, used and reviewed, a person discusses it on the Lean Zulip and
    proposes it to Mathlib in small pull requests; once merged, the ModernMath

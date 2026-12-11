@@ -24,12 +24,12 @@ nothing the second time.
   * Every proof is shown under its statement, folded (`:class: dropdown`), so that
     the statements can be scanned. A proof that the sources give elsewhere (the
     proof of a reproduced preprint's main result, after the lemmas it uses, or a
-    proof that one Proofs entry gives of another's statement) is moved under its
-    statement, and a short note stays where it was (relocate()). A proof on a page
-    for readers also shows, inside it, the statements of the Proofs entries that it
-    uses, each with its proofs, so that the full argument is on the page of the
-    statement (latex/tools/site_map.py, cited_from_proofs()). Each Proofs entry
-    opens with its roadmap (widgets/entry-roadmap.mjs).
+    proof of a main result that the preprint only restates, at the head of the entry)
+    is moved under its statement, and a short note stays where it was (relocate()). A
+    proof outside the reproduced parts also shows, inside it, the statements of the
+    reproduced parts that it uses, each with its proofs, so that the full argument is
+    under the statement (latex/tools/site_map.py, cited_from_proofs()). Each
+    reproduced part opens with its roadmap (widgets/entry-roadmap.mjs).
   * The line "% areas-of-modernmath" in index.md becomes the list of the areas of
     MSC2020, the children of the root of the tree of ModernMath (msc/tools/pages.py).
   * The table of contents in myst.yml lists each area's entries by pattern; the
@@ -111,7 +111,6 @@ def explore_cards():
                 f"![](../images/modernmath/art/{image})", "^^^", line, ":::", ""]
     return "\n".join(out + ["::::"])
 PLACE = "% place-in-the-tree"
-PROOFS_MARK = "% proofs-section"
 DONE = "% statement-links"
 DIRECTIVE = re.compile(r"^:::\{prf:(\w+)\}(.*)$")
 FIGURE = re.compile(r"^:::\{figure\}")
@@ -147,10 +146,9 @@ class Context:
             lab = "proof-" + myst_label(t) + ("" if seen[t] == 1 else f"-{seen[t]}")
             self.proofs.setdefault(p["file"], []).append((t, lab, p["section"], p["follows"], i))
             self.proof_label.setdefault(t, (lab, p["section"]))
-        self.fold = site_map.proof_entries(src)
         # Every proof is shown, folded, under its statement: the proofs that do not
         # come straight after it in the sources are moved there (relocate()), and a
-        # proof on a page for readers also shows what it cites from the Proofs entries.
+        # proof outside the reproduced parts also shows what it cites from them.
         self.relocated = site_map.relocated(src)
         self.cited = site_map.cited_from_proofs(src)
         self.moved = {}        # statement -> [(proof label, body lines)], filled by relocate()
@@ -182,23 +180,24 @@ class Context:
             shown += f", [and {len(keys) - LONGEST} more]({SITE}/latex/tag/{self.tags[label]}.html)"
         return shown
 
-    def proved_block(self, stem):
-        """For a Proofs entry: a word on the folded proofs, and the roadmap of the entry."""
-        if stem not in self.fold:
-            return []
-        rows = ["Every proof is folded under its statement: click “Proof” to open one."]
-        out = [":::{div}", ":class: dep-links proved-here", ""] + "\n\n".join(rows).split("\n") \
-            + [":::", ""]
-        roadmap = site_map.roadmap(self.src, stem, "myst")
-        if roadmap:
-            out += [":::{anywidget} ../widgets/entry-roadmap.mjs",
-                    json.dumps({"data": roadmap}, ensure_ascii=False), ":::", ""]
+    def roadmaps(self, stem):
+        """The roadmap of each reproduced part of an entry, by the label of the
+        subsection that opens the part."""
+        out = {}
+        for part in self.src["parts"]:
+            if part["file"] != stem:
+                continue
+            roadmap = site_map.roadmap(self.src, part["label"], "myst")
+            if roadmap:
+                out[part["label"]] = [":::{anywidget} ../widgets/entry-roadmap.mjs",
+                                      json.dumps({"data": roadmap}, ensure_ascii=False),
+                                      ":::", ""]
         return out
 
     def cited_block(self, label):
-        """A statement of a Proofs entry and its proofs, as copied into a folded proof
-        that cites it on a page for readers (the statement keeps its number and links
-        to its place in the Proofs entry; equation labels are dropped from the copy,
+        """A statement of a reproduced part and its proofs, as copied into a folded proof
+        that cites it outside the reproduced parts (the statement keeps its number and
+        links to its place in the reproduced part; equation labels are dropped from the copy,
         so that references still lead to the originals)."""
         if label not in self.raw_statement:
             return []
@@ -458,7 +457,7 @@ def annotate(path, ctx):
                 out.append(":enumerated: false")
             cited = [b for u in ctx.cited.get(index, []) for b in [""] + ctx.cited_block(u)]
             if cited:
-                # The statements and proofs it cites from the Proofs entries, inside
+                # The statements and proofs it cites from the reproduced parts, inside
                 # it: the outer fence needs one colon more than theirs.
                 out[opening] = ":" + out[opening]
                 out += lines[j:end] + cited + ["::::"]
@@ -481,13 +480,14 @@ def annotate(path, ctx):
                     out += ["", ":::{prf:proof}", f":label: {lab}", ":class: dropdown",
                             ":enumerated: false"] + body + [":::"]
         i = end + 1
-    proved = ctx.proved_block(layout.stem_of_myst(path))
-    if proved:
-        # Before the first subsection (and the label line above its heading).
-        k = next((n for n, line in enumerate(out) if line.startswith("## ")), len(out))
-        if k and re.match(r"^\(.+\)=$", out[k - 1]):
+    for label, block in ctx.roadmaps(layout.stem_of_myst(path)).items():
+        # After the paragraph that opens the reproduced part: before the next heading
+        # (and the label line above it).
+        head = out.index(f"({myst_label(label)})=")
+        k = next((n for n in range(head + 2, len(out)) if out[n].startswith("## ")), len(out))
+        if re.match(r"^\(.+\)=$", out[k - 1]):
             k -= 1
-        out[k:k] = proved
+        out[k:k] = block + [""]
     out += ["", DONE]
     path.write_text("\n".join(out))
     if proofs:
@@ -668,31 +668,6 @@ def main():
         path.write_text("\n".join(lines))
         placed += 1
     print(f"Showed the place in the tree of ModernMath of {placed} entries")
-
-    # The Proofs entries are proofs sections: a label under the title (after the
-    # place in the tree) says so and names the sections whose results they prove, as
-    # on the LaTeX site (latex/tools/postprocess.py).
-    labelled = 0
-    proof_files = site_map.proof_entries(src)
-    for path in entries:
-        stem = layout.stem_of_myst(path)
-        lines = path.read_text().split("\n")
-        if stem not in proof_files or PROOFS_MARK in lines:
-            continue
-        k = next(i for i, line in enumerate(lines) if line.startswith("# ")) + 1
-        if PLACE in lines:
-            k = lines.index(PLACE) + 3
-        targets = [f"[](#{t.replace(':', '-', 1)})" for t in site_map.proofs_label_targets(src, stem)]
-        text = "This page holds full proofs."
-        if targets:
-            text = ("This page holds in full the proofs of results stated in "
-                    + (", ".join(targets[:-1]) + " and " + targets[-1] if len(targets) > 1 else targets[0])
-                    + ", which also show them under their statements.")
-        lines[k:k] = ["", PROOFS_MARK, ":::{div}", ":class: proofs-section", "",
-                      f"**{site_map.PROOFS_LABEL}** {text}", ":::"]
-        path.write_text("\n".join(lines))
-        labelled += 1
-    print(f"Labelled {labelled} Proofs entries as proofs sections")
 
     titles = plain_titles([index] + intros + entries)
     if titles:

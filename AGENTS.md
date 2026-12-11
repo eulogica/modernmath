@@ -87,18 +87,36 @@ A result belongs to one entry, the one whose subject it is; other entries cite i
 by its label instead of stating it again. Before adding a definition or theorem,
 search the whole encyclopaedia for it (`grep -rn "label{" latex/entries`).
 
+**Reproduced preprints.** An entry whose results come from a preprint (or a paper)
+is one text: it states the results for readers, with their attributions, and ends
+with the preprint reproduced. The reproduced part opens with a subsection labelled
+`sec:proofs-<slug>` and titled "Proofs: ...", whose paragraph says what is reproduced,
+from which version, and every amendment (rule 7); the preprint's sections follow as
+subsections, and the part runs to the next such subsection or to the end of the
+entry. An entry may reproduce several preprints, one part each, and a long paper may
+be reproduced across consecutive entries, whose openers say so. A result is stated
+once: where the preprint restates a result stated at the head of the entry, the
+restatement is left out, the preprint's proof of it becomes the proof of the entry's
+statement (`\proves{label}`), and references to the preprint's label point to the
+entry's; when the preprint's statement says more than the entry's, both stay and the
+entry's statement is proved from the preprint's. A retired label keeps its tag and is
+recorded in `legacy/merged-labels.tsv` (old label, label that holds it), so that its
+tag page names the statement that holds it. The reproduced parts replaced, on
+11 December 2026, the Proofs entries, which had pages of their own;
+`legacy/moved-pages.tsv` forwards their addresses.
+
 **Where proofs go.** A proof comes straight after its statement, in the same entry,
-in both versions. The one exception is a Proofs entry, which reproduces a preprint:
-there a proof stays where the preprint puts it (the proof of a main result stated in
-the introduction comes after the lemmas it uses), with `\proves{label}`, and so
-does a proof that one Proofs entry gives of another's statement. A result of an
-entry for readers whose argument is in a Proofs entry is proved under its statement
-by a short proof that cites the results of the Proofs entry ("This is
-Theorem~\ref{...}"), with those results in its `\uses`. Both sites show every proof
-folded under its statement: they move the proofs placed elsewhere there, leaving a
-note at the old place, and show, inside a proof on a page for readers, the
-statements of the Proofs entries in its `\uses` with their proofs (see "MyST
-version" below). Do not copy a proof by hand.
+in both versions. The one exception is the reproduced part of an entry: there a
+proof stays where the preprint puts it (the proof of a main result comes after the
+lemmas it uses, whether the result is stated in the preprint or at the head of the
+entry), with `\proves{label}`. A result stated at the head of an entry whose argument
+is in a reproduced part, and which the preprint does not state as such, is proved
+under its statement by a short proof that cites the results of the reproduced part
+("This is Theorem~\ref{...}"), with those results in its `\uses`. Both sites show
+every proof folded under its statement: they move the proofs placed elsewhere there,
+leaving a note at the old place, and show, inside a proof outside the reproduced
+parts, the statements of the reproduced parts in its `\uses` with their proofs (see
+"MyST version" below). Do not copy a proof by hand.
 
 ## Rules for content
 
@@ -141,8 +159,9 @@ version" below). Do not copy a proof by hand.
    on text outside them, results with no proof and no source, definitions that no
    result uses, statements that depend on themselves through `\uses`: a roadmap is
    built in layers, so the dependencies have no cycles, and a proof never lists its
-   own statement). In a Proofs entry the reproduced text is amended where this rule
-   requires it, and the entry's introduction lists the amendments: a source the
+   own statement). In the reproduced part of an entry the reproduced text is amended
+   where this rule requires it, and the paragraph that opens the part lists the
+   amendments: a source the
    preprint names in its text goes into the statement's header, an argument it gives
    in its text becomes the proof, a deduction it leaves out is written as a proof that
    begins "(Added for the encyclopaedia.)", and a statement that leans on the text
@@ -322,29 +341,28 @@ way upstream").
 * Every proof is shown folded under its statement, on both sites and on every
   page (click "Proof" to open it; the LaTeX site also has a button that opens all
   the proofs of a page). The PDF shows the proofs where the sources put them.
-  * A proof that the sources give away from its statement (in a Proofs entry,
-    the proof of a main result after its lemmas, or a proof of another Proofs
-    entry's statement) is moved under its statement, and a note "The proof of
-    Theorem N is shown under its statement" stays where it was
+  * A proof that the sources give away from its statement (in a reproduced part,
+    the proof of a main result after its lemmas, whether the result is stated in
+    the preprint or at the head of the entry) is moved under its statement, and a
+    note "The proof of Theorem N is shown under its statement" stays where it was
     (`relocated()` in `latex/tools/site_map.py`).
-  * A proof on a page for readers (an entry outside the Proofs strand) shows,
-    inside it, each statement of a Proofs entry in its `\uses` (definitions
-    apart), with that statement's number, a link to it and its proofs, so that the
-    full argument is on the page of the statement (`cited_from_proofs()`). The
-    copies drop the labels of their equations, so references still lead to the
-    originals.
-* The Proofs entries are labelled as proofs sections on both sites: a chip
-  "Proofs section" under the title, with the sections whose results rest on the
-  entry, and on the LaTeX site a mark in the table of contents
-  (`PROOFS_LABEL` and `proofs_label_targets()` in `latex/tools/site_map.py`).
-  Each Proofs entry opens with its roadmap: its subsections in order, with an
-  arrow from one subsection to each subsection that uses one of its results
+  * A proof outside the reproduced parts shows, inside it, each statement of a
+    reproduced part in its `\uses` (definitions apart), with that statement's
+    number, a link to it and its proofs, so that the full argument is under the
+    statement (`cited_from_proofs()`). The copies drop the labels of their
+    equations, so references still lead to the originals.
+* Each reproduced part opens with its roadmap, after the paragraph of its opening
+  subsection: the subsections of the part in order, with an arrow from one
+  subsection to each subsection that uses one of its results
   (`myst/widgets/entry-roadmap.mjs`, from `roadmap()` in
-  `latex/tools/site_map.py`). A result stated in one subsection and proved in
-  another, such as a main result, counts as part of the subsection of its proof.
+  `latex/tools/site_map.py`, which reads the parts with `parts` and the part of each
+  statement and proof). A result stated in one subsection and proved in another,
+  such as a main result, counts as part of the subsection of its proof, and a
+  result stated at the head of the entry and proved in the part is listed as proved
+  there.
 * All of this is added at build time from the LaTeX sources, by
   `myst/tools/site_map.py` and `postprocess.py`: do not add `:class: dropdown`,
-  copies of proofs or such lists by hand. Give every subsection of a Proofs entry
+  copies of proofs or such lists by hand. Give every subsection of a reproduced part
   a `\label`, so that the roadmap can link to it.
 * Write maths in titles and in the `.bib` files as TeX, as everywhere else.
   mystmd shows page titles and bibliography entries as plain text, so the same
@@ -358,9 +376,8 @@ way upstream").
   sub-area, and for each sub-area a map of its results. Its data come from the
   LaTeX sources through `latex/tools/site_map.py`; each area's `part.tex` names the
   first entry of each of its strands, one per sub-area, in a `% strand:` line, and
-  an entry belongs to the strand of the entry before it. The entries of proofs of
-  an area form a strand of their own, whose title starts with "Proofs", after the
-  entries whose results they prove. In
+  an entry belongs to the strand of the entry before it. The map draws the main
+  results of the reproduced parts, not their lemmas. In
   `myst/index.md` the line `% map-of-the-encyclopaedia` marks where the map
   goes; on the LaTeX site `postprocess.py` puts it under the title.
 * The same files build with two engines:
@@ -398,7 +415,7 @@ way upstream").
 * A figure `fig:NAME` gets an interactive version when there is a widget
   `myst/widgets/NAME.mjs` (an anywidget module that needs no data): both builds
   put it under the figure. The figure must make sense without it, as in the PDF.
-* The Proofs entries reproduce preprints. A figure there is a supplement placed
+* The reproduced parts of the entries reproduce preprints. A figure there is a supplement placed
   after the proof it illustrates, never a change to the reproduced text (rule 7
   says which changes are made), and
   its caption ends with "(Illustration added for the encyclopaedia.)".

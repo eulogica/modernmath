@@ -446,7 +446,7 @@ class ModernMath:
             self.proofs_by_file[p["file"]].append(p)
         self.figures = {f["label"]: f for f in self.src["figures"] if f["label"]}
         self.stmt_pos = {s["label"]: i for i, s in enumerate(self.src["statements"])}
-        self.proofs_strand = site_map.proof_entries(self.src)
+        self.with_parts = {part["file"] for part in self.src["parts"]}
         self.stems = layout.stems()
         self.docs = {}
         for stem in self.stems:
@@ -484,6 +484,7 @@ class ModernMath:
                             target = proofs[k]["target"] if k < len(proofs) else None
                             b["proof_of"] = target
                             b["proof_follows"] = proofs[k]["follows"] if k < len(proofs) else False
+                            b["proof_part"] = proofs[k]["part"] if k < len(proofs) else None
                             if target:
                                 mylabel = target.replace(":", "-", 1)
                                 bid = "proof-" + block_id(mylabel)
@@ -904,7 +905,7 @@ class Vault:
                     title += f" ({self.inline(mm_title_of(mm, target, s), ctx)})"
             else:
                 title = "Proof"
-            fold = "-" if (ctx["stem"] in mm.proofs_strand and b.get("proof_follows")) else "+"
+            fold = "-" if (b.get("proof_part") and b.get("proof_follows")) else "+"
             inner = dict(ctx, where=("proof", target))
             body = self.render(b["body"], inner, shift)
             head = f"> [!proof]{fold} {title}"
@@ -957,7 +958,7 @@ class Vault:
             aliases.insert(0, title)
         tags = ["modernmath/entry", "msc/" + tag_path(c["primary"])]
         tags += ["msc-secondary/" + tag_path(x) for x in c["secondary"]]
-        is_proofs = stem in mm.proofs_strand
+        is_proofs = stem in mm.with_parts
         if is_proofs:
             tags.append("modernmath/proofs-section")
         fm = OrderedDict(
@@ -975,11 +976,6 @@ class Vault:
                  f" · [source]({mm.source_url(stem)}) · [atlas]({SITE}/atlas/#entry={stem})"]
         if c["note"]:
             lines.append(f"**Note on the codes** {c['note']}")
-        if is_proofs:
-            targets = site_map.proofs_label_targets(mm.src, stem)
-            if targets:
-                lines.append("**Proofs section** for " + ", ".join(
-                    self.anchor_link(t.replace(":", "-", 1), None, ctx) for t in targets))
         lines.append("")
         lines += self.render(mm.docs[stem], ctx)
         lines += ["", "## Connections in ModernMath", ""]

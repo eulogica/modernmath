@@ -156,3 +156,46 @@
 /topological-dynamics/universal-minimal-flow	/dynamical-systems/universal-minimal-flow
 /topological-dynamics/veech	/dynamical-systems/veech
 /topological-dynamics/zero-dimensional	/dynamical-systems/zero-dimensional
+# On 11 December 2026 the Proofs entries, which reproduced preprints, became the last
+# subsections of the entries that rest on them: their MyST pages and the pages of the
+# LaTeX version that held them forward to the subsection that opens each preprint.
+/mathematical-logic/proofs-polish-subgroups	/mathematical-logic/polish-subgroups#sec-proofs-polish-subgroups
+/latex/sec-proofs-polish-subgroups.html	/latex/sec-polish-subgroups.html#sec:proofs-polish-subgroups
+/mathematical-logic/proofs-complexity	/mathematical-logic/complexity-classes#sec-proofs-complexity
+/latex/sec-proofs-complexity.html	/latex/sec-complexity-classes.html#sec:proofs-complexity
+/mathematical-logic/proofs-coset-maps	/mathematical-logic/complexity-classes#sec-proofs-coset-maps
+/latex/sec-proofs-coset-maps.html	/latex/sec-complexity-classes.html#sec:proofs-coset-maps
+/mathematical-logic/proofs-existence	/mathematical-logic/complexity-classes#sec-proofs-existence
+/latex/sec-proofs-existence.html	/latex/sec-complexity-classes.html#sec:proofs-existence
+/mathematical-logic/proofs-frechet-banach	/mathematical-logic/operator-ranges#sec-proofs-frechet-banach
+/latex/sec-proofs-frechet-banach.html	/latex/sec-operator-ranges.html#sec:proofs-frechet-banach
+/mathematical-logic/proofs-operator-ranges	/mathematical-logic/operator-ranges#sec-proofs-operator-ranges
+/latex/sec-proofs-operator-ranges.html	/latex/sec-operator-ranges.html#sec:proofs-operator-ranges
+/topological-groups/proofs-cohomological-length-groupoids	/topological-groups/cohomological-length-groupoids#sec-proofs-cohomological-length-groupoids
+/latex/sec-proofs-cohomological-length-groupoids.html	/latex/sec-cohomological-length-groupoids.html#sec:proofs-cohomological-length-groupoids
+/topological-groups/proofs-ranks-moore-groups	/topological-groups/ranks-moore-groups#sec-proofs-ranks-moore-groups
+/latex/sec-proofs-ranks-moore-groups.html	/latex/sec-ranks-moore-groups.html#sec:proofs-ranks-moore-groups
+/dynamical-systems/proofs-maps-and-transformations	/dynamical-systems/maps-and-transformations#sec-proofs-maps-transformations
+/latex/sec-proofs-maps-transformations.html	/latex/sec-maps-transformations.html#sec:proofs-maps-transformations
+/dynamical-systems/proofs-cuntz	/dynamical-systems/operator-algebras#sec-proofs-cuntz
+/latex/sec-proofs-cuntz.html	/latex/sec-operator-algebras.html#sec:proofs-cuntz
+/dynamical-systems/proofs-stable-kirchberg	/dynamical-systems/operator-algebras#sec-proofs-stable-kirchberg
+/latex/sec-proofs-stable-kirchberg.html	/latex/sec-operator-algebras.html#sec:proofs-stable-kirchberg
+/dynamical-systems/proofs-unital-kirchberg-af	/dynamical-systems/operator-algebras#sec-proofs-unital-kirchberg-af
+/latex/sec-proofs-unital-kirchberg-af.html	/latex/sec-operator-algebras.html#sec:proofs-unital-kirchberg-af
+/dynamical-systems/proofs-inductive-limits	/dynamical-systems/inductive-limits#sec-proofs-inductive-limits
+/latex/sec-proofs-inductive-limits.html	/latex/sec-inductive-limits.html#sec:proofs-inductive-limits
+/functional-analysis/proofs-derivation-automorphism-length	/functional-analysis/derivation-automorphism-length#sec-proofs-derivation-automorphism-length
+/latex/sec-proofs-derivation-automorphism-length.html	/latex/sec-derivation-automorphism-length.html#sec:proofs-derivation-automorphism-length
+/functional-analysis/proofs-lengths-primitive-ideal-space	/functional-analysis/lengths-primitive-ideal-space#sec-proofs-lengths-primitive-ideal-space
+/latex/sec-proofs-lengths-primitive-ideal-space.html	/latex/sec-lengths-primitive-ideal-space.html#sec:proofs-lengths-primitive-ideal-space
+/functional-analysis/proofs-dynamical-length-cartan-pairs	/functional-analysis/dynamical-length-cartan-pairs#sec-proofs-dynamical-length-cartan-pairs
+/latex/sec-proofs-dynamical-length-cartan-pairs.html	/latex/sec-dynamical-length-cartan-pairs.html#sec:proofs-dynamical-length-cartan-pairs
+/functional-analysis/proofs-dynamical-spectra-af	/functional-analysis/dynamical-spectra-af#sec-proofs-dynamical-spectra-af
+/latex/sec-proofs-dynamical-spectra-af.html	/latex/sec-dynamical-spectra-af.html#sec:proofs-dynamical-spectra-af
+/functional-analysis/proofs-fell-pedersen-ranks	/functional-analysis/spectral-ranks#sec-proofs-fell-pedersen-ranks
+/latex/sec-proofs-fell-pedersen-ranks.html	/latex/sec-spectral-ranks.html#sec:proofs-fell-pedersen-ranks
+/functional-analysis/proofs-spectral-ranks	/functional-analysis/spectral-ranks#sec-proofs-spectral-ranks
+/latex/sec-proofs-spectral-ranks.html	/latex/sec-spectral-ranks.html#sec:proofs-spectral-ranks
+/functional-analysis/proofs-recursive-classification	/functional-analysis/recursive-classification#sec-proofs-recursive-classification
+/latex/sec-proofs-recursive-classification.html	/latex/sec-recursive-classification.html#sec:proofs-recursive-classification
