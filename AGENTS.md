@@ -8,8 +8,8 @@ changing anything. (CLAUDE.md and similar files should simply point here.)
 
 **ModernMath**, a living, hypertextual encyclopaedia of modern mathematics,
 published at <https://modernmath.com>. Editor: LogicArtificialis. Its entries lie in
-the **areas** of MSC2020 (see "Areas and parallel work" below). It is currently a **prototype with
-two parallel versions of the same entries**, kept so the two toolchains can be
+the **areas** of MSC2020 (see "Areas and parallel work" below). It currently has **two
+parallel versions of the same entries**, kept so the two toolchains can be
 compared:
 
 | Folder   | Source format  | Built with                         | Extras                                         |
