@@ -306,6 +306,14 @@ class Context:
             last.append(f"[Tag {tag}]({SITE}/latex/tag/{tag}.html)")
         if label in FORMAL.links:
             rows.append(self.lean_row(label))
+        cert = formal.certificates().get(label)
+        if cert and not cert["stale"]:
+            # ModernMath's own Lean proof, with its certificate (formal.read_certificates);
+            # the LaTeX site's tag page shows it in full.
+            row = f"**Certificate** {formal.certificate_phrase(cert)}"
+            if label in self.tags:
+                row += f" · [details]({SITE}/latex/tag/{self.tags[label]}.html#certificate)"
+            rows.append(row)
         rows.append(" · ".join(last))
         # The flag of a result (latex/tools/status.py): the first row, shown as a chip, and
         # the colour of the box's edge.

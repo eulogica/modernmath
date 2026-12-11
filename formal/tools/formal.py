@@ -9,12 +9,18 @@
                                as it is, with its reviews (formal/reviews.yaml, through
                                ledger.py) and its way upstream (formal/upstream.yaml)
     formal/vendor/             unmodified copies of the lists, with their licences
+    _certificates/             the certificates of ModernMath's Lean proofs, fetched by
+                               the build of the site from the branch formal-data, where
+                               .github/workflows/certify.yml writes them (another folder
+                               can be named in MODERNMATH_CERTIFICATES)
 
 Used by latex/tools/postprocess.py, latex/tools/proof_tree_page.py and
 myst/tools/site_map.py, and by the tools beside this file.
 """
+import hashlib
 import html
 import json
+import os
 import re
 from pathlib import Path
 
@@ -114,6 +120,85 @@ def native_flags(it):
                 "the way of this code to Mathlib or Tau Ceti (formal/upstream.yaml)"
                 + (f": {u['note']}" if u.get("note") else ""), u.get("link"))
     return [review, upstream]
+
+
+# The certificates of ModernMath's Lean proofs (LEAN-PLAN.md, "What a certificate is").
+CERTIFICATES = Path(os.environ.get("MODERNMATH_CERTIFICATES") or ROOT / "_certificates")
+CERTIFICATE_URL = "https://github.com/eulogica/modernmath/blob/formal-data/certificates/{name}"
+
+
+def read_certificates(folder=None):
+    """label -> certificate, as certify.py wrote it, with what the build reads off the
+    repository as it is now:
+
+      changed   the Lean files the certificate read whose text has changed since;
+      stale     whether those files, or the Mathlib commit of formal/sources.yaml, have
+                changed: a stale certificate is shown for the record and counts for
+                nothing until the workflow issues a new one;
+      reviewed  whether a person has read every certified Lean statement as it is now
+                (formal/reviews.yaml, through ledger.py), which may have happened after
+                the certificate was issued;
+      counts    a certificate that is not stale, certifies every Lean statement of its
+                result and is reviewed: the result is then flagged certified (status.py);
+      url       where the certificate can be read and downloaded."""
+    folder = Path(folder) if folder else CERTIFICATES
+    out = {}
+    if not folder.is_dir():
+        return out
+    mathlib = sources().get("mathlib", {}).get("commit")
+    native = None
+    for path in sorted(folder.glob("*.json")):
+        try:
+            c = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            continue
+        if not isinstance(c, dict) or not c.get("label"):
+            continue
+        c["changed"] = [f for f, h in sorted((c.get("sources") or {}).items())
+                        if not (ROOT / f).is_file() or hashlib.sha256(
+                            (ROOT / f).read_text(encoding="utf-8").encode("utf-8")).hexdigest() != h]
+        c["stale"] = bool(c["changed"]) or c.get("mathlib") != mathlib
+        if native is None:
+            import ledger  # here, since ledger imports this module
+            native = ledger.classify(ledger.native(), ledger.reviews())
+        stmt_file = (c.get("statement_file") or "").removeprefix("formal/lean/")
+        current = {it["decl"] for it in native if it["file"] == stmt_file and it["group"] == 2}
+        certified = c.get("certified") or []
+        c["reviewed"] = bool(certified) and all(d.get("decl") in current for d in certified)
+        c["counts"] = not c["stale"] and c.get("coverage") == "full" and c["reviewed"]
+        c["url"] = CERTIFICATE_URL.format(name=path.name)
+        out[c["label"]] = c
+    return out
+
+
+def certificates():
+    """read_certificates() of the build's folder, read once."""
+    global _CERTIFICATES
+    if _CERTIFICATES is None:
+        _CERTIFICATES = read_certificates()
+    return _CERTIFICATES
+
+
+_CERTIFICATES = None
+
+
+def certified_labels():
+    """The results whose certificates count for the flags (read_certificates)."""
+    return {label for label, c in certificates().items() if c["counts"]}
+
+
+def certificate_phrase(c):
+    """What a certificate says, in one phrase for the line under its statement on both
+    sites: "proved in ModernMath's Lean library and checked by machine; its Lean
+    statement is not yet reviewed by a person"."""
+    n = len(c.get("certified") or [])
+    m = n + len(c.get("not_yet_proved") or [])
+    what = ("proved in ModernMath's Lean library" if c.get("coverage") == "full"
+            else f"proved in part in ModernMath's Lean library ({n} of {m} Lean statements)")
+    its = "its Lean statement" if n == 1 else "its Lean statements"
+    review = (f"{its} reviewed by a person" if c.get("reviewed")
+              else f"{its} {'is' if n == 1 else 'are'} not yet reviewed by a person")
+    return f"{what} and checked by machine; {review}"
 
 
 def sources():

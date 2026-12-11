@@ -64,6 +64,17 @@ jobs:
           python3 formal/tools/check.py
           python3 formal/tools/ledger.py --check
 
+      - name: Get the certificates of the Lean proofs (branch formal-data)
+        # Written by certify.yml; both sites show them, the atlas counts them, and a result
+        # with a reviewed certificate in full is flagged certified (formal/README.md,
+        # "Certificates"). Read from _certificates by formal/tools/formal.py.
+        run: |
+          mkdir -p _certificates
+          if git fetch --depth=1 origin formal-data; then
+            git archive FETCH_HEAD certificates | tar -x -C _certificates --strip-components=1
+          fi
+          ls _certificates
+
       - name: Count the flags of the results (certified, published, preprint)
         run: python3 latex/tools/status.py
 

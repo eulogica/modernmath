@@ -1,4 +1,5 @@
 _site/
+_certificates/
 myst/_build/
 latex/*.aux
 latex/*.log
