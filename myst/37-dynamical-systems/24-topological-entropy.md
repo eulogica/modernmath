@@ -3,12 +3,22 @@
 
 The topological entropy of a map $T\colon X\to X$ measures the exponential rate
 at which the number of orbit segments of length $n$ that can be told apart at a
-fixed resolution grows with $n$. Bowen defined it for uniformly continuous maps
-of metric spaces, by counting spanning sets and separated sets
-(Section 1 of {cite}`Bowen1971`), and notes that on compact metric spaces it is the
-topological entropy that Adler, Konheim and McAndrew had defined for continuous
-maps of compact spaces (pp. 401 and 403 of {cite}`Bowen1971`). This entry works in
-uniform spaces, with entourages in place of distances, as Mathlib does. It
+fixed resolution grows with $n$. Adler, Konheim and McAndrew introduced it as an
+invariant of continuous maps of compact spaces, defined through the numbers of
+sets in minimal subcovers of open covers
+(Introduction and Section 1 of {cite}`AdlerKonheimMcAndrew1965`). For a homeomorphism
+$T$ of a compact metric space $(E,\rho)$, Dinaburg expressed it through the
+metrics $\rho_n(x,y)=\max_{0\leq i<n}\rho(T^ix,T^iy)$: it is
+$\lim_{\varepsilon\to0}\lim_{n\to\infty}H_n(\varepsilon)/n$, where
+$H_n(\varepsilon)$ is the $\varepsilon$-entropy of $(E,\rho_n)$, an idea that he
+credits to Kolmogorov (Theorem 1 of {cite}`Dinaburg1970`). Bowen defined it for
+uniformly continuous maps of metric spaces, by counting spanning sets and
+separated sets (Section 1 of {cite}`Bowen1971`), and notes that on compact metric
+spaces it is the topological entropy of Adler, Konheim and McAndrew
+(pp. 401 and 403 of {cite}`Bowen1971`). Hood showed that Bowen's approach carries
+over to uniformly continuous maps of uniform spaces, with uniform neighbourhoods
+in place of balls (Section 2 and Definition 2 of {cite}`Hood1974`). This entry works
+in uniform spaces, with entourages in place of distances, as Mathlib does. It
 defines the entropy $h(T,F)$ of a map on an arbitrary subset $F$ of the space,
 with values in $[-\infty,+\infty]$, so that the empty set has entropy $-\infty$;
 the entropy of the restriction of $T$ to an invariant subset $F$ is then
@@ -207,7 +217,8 @@ h(T,F)=\sup_U h_{\mathrm{net}}(T,F,U)\quad\text{and}\quad
 h^-(T,F)=\sup_U h^-_{\mathrm{net}}(T,F,U),
 $$
 where $U$ ranges over the entourages of $X$. Compare (Lemma 1 of {cite}`Bowen1971`),
-which relates spanning and separated sets in metric spaces.
+which relates spanning and separated sets in metric spaces, and
+(Lemma 1 of {cite}`Hood1974`), which does so in uniform spaces.
 :::
 
 :::{prf:proof}
@@ -361,6 +372,9 @@ Let $X$ be a uniform space, $T\colon X\to X$ a map and $F,G\subseteq X$.
    entourage of $\mathcal{U}'$ is an entourage of $\mathcal{U}$. Then the
    topological entropy of $T$ on $F$ for $\mathcal{U}'$ is at most that for
    $\mathcal{U}$, and likewise for $h^-$.
+
+Compare (3) with (Theorem 4 of {cite}`AdlerKonheimMcAndrew1965`), for a compact space
+that is the union of two closed sets mapped into themselves.
 :::
 
 :::{prf:proof}
@@ -490,6 +504,10 @@ equality for $h^-$.
    $T|_G\colon G\to G$ be the restriction of $T$. Then $h(T|_G,F)=h(T,F)$ and
    $h^-(T|_G,F)=h^-(T,F)$. In particular, if $T(F)\subseteq F$, then the topological
    entropy of $T|_F$ is $h(T,F)$.
+
+Compare (1) with (Theorem 5 of {cite}`AdlerKonheimMcAndrew1965`), for a quotient of a
+compact space, and with (Theorem 5 of {cite}`Hood1974`), for a quotient of a uniform
+space whose quotient map is compact-covering.
 :::
 
 :::{prf:proof}
