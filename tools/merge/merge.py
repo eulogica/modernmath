@@ -250,7 +250,7 @@ def write_main(parts):
   \\href{{https://logicartificialis.org}}{{LogicArtificialis}}\\\\[2ex]
   \\includegraphics[width=4cm,alt={{The LogicArtificialis monogram: navy LA initials
   with a gold turnstile, above the wordmark LogicArtificialis.}}]{{monogram}}}}
-\\date{{Prototype}}
+\\date{{}}
 
 \\begin{{document}}
 \\maketitle
