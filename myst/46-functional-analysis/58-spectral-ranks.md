@@ -18,7 +18,7 @@ exactly which triples of the three invariants occur: every ordinal and every
 half-stage value of the automorphism length already occurs for algebras whose
 irreducible representations all have dimension two, the upper fractional values
 need a genuine jump of the dimension, and a Fell rank larger than one forces length
-at least one. Its proofs are reproduced in [](#sec-proofs-spectral-ranks).
+at least one. They are proved below by its arguments.
 Neither preprint has been refereed.
 
 :::{prf:definition} Weighted spaces and their ranks
@@ -118,225 +118,6 @@ Pedersen rank $\omega+1$, larger than that of $A$. The unital
 $2$-subhomogeneous algebra $\{f\in C(X,M_2):f(0)\in\mathbb C1_2\}$ has Pedersen length two
 and Pedersen and Fell rank $\omega+1$ (Examples 6.2 and 6.3 of {cite}`LupiniPreliminary2026`).
 :::
-
-:::{prf:theorem} LogicArtificialis {cite}`LupiniSpectralRanks2026`
-:label: thm-la-spr-ranks
-
-1. The pairs $(\operatorname{rk}_F(A),\operatorname{rk}_P(A))$ of the nonzero
-   separable preliminary algebras are exactly the pairs $(\rho,\beta)$ with
-   $\rho\in\mathcal F$ and $\rho\leq\beta<\omega_1$; each is realised by an algebra with
-   Hausdorff primitive ideal space (Proposition 3.34 of {cite}`LupiniSpectralRanks2026`).
-2. For every nonzero countable ordinal $\beta$ there is a separable preliminary Fell
-   algebra of Pedersen length $\beta$ (Theorem 3.24 of {cite}`LupiniSpectralRanks2026`).
-3. If $\operatorname{rk}_P(A)=1$, then $q(A)=0$
-   (Proposition 3.20 of {cite}`LupiniSpectralRanks2026`).
-
-:::
-
-:::{prf:proof}
-Item (1) is {prf:ref}`prop-spr-rank-pairs`, item (2) is
-{prf:ref}`thm-spr-fell-arbitrary-pedersen`, and item (3) is
-{prf:ref}`prop-spr-ra-low`.
-:::
-
-*Proof summary.* Necessity in (1) is {prf:ref}`prop-la-spr-basic`(3) and
-{prf:ref}`thm-la-spr-values`(1). One-point compactifications of sums of weighted
-compacta give a compact metrisable weighted space of each rank $\omega\alpha+n$, and
-the algebra of compact operators on the Hilbert module of
-{prf:ref}`ex-hilbert-module-dimensions` realises its weight as the dimension
-function of a Fell algebra $B_\beta$ of ranks $(1,\beta)$; sums $D_\rho\oplus B_\beta$ with
-algebras $D_\rho$ of ranks $(\rho,\rho)$ realise every pair. For (3), an algebra of
-Pedersen rank one is commutative, so $\operatorname{Inn}(A)$ is trivial and
-$\operatorname{Aut}(A)/\operatorname{Inn}(A)$ is a Polish group.
-
-:::{prf:theorem} LogicArtificialis {cite}`LupiniSpectralRanks2026`
-:label: thm-la-spr-continuous-trace
-
-1. If $A$ is a separable preliminary algebra and $\operatorname{Inn}(A)$ is a
-   $\boldsymbol\Sigma^0_3$ subset of $\operatorname{Aut}(A)$, then $A$ has continuous
-   trace; in particular $q(A)<1$ implies $\operatorname{rk}_F(A)=1$
-   (Theorem 4.1 of {cite}`LupiniSpectralRanks2026`).
-2. For every separable C*-algebra $A$ with continuous trace,
-   $\ell_{\mathrm{Ph}}(\operatorname{Aut}(A)/\operatorname{Inn}(A))$ is a countable
-   ordinal or a half-stage value $\alpha+\tfrac12$, without any assumption of
-   stability, unitality or constant dimension
-   (Theorem 4.2 of {cite}`LupiniSpectralRanks2026`).
-3. The value $\tfrac12+\varepsilon$ is not the automorphism length of a preliminary algebra,
-   and $\operatorname{rk}_P(A)\leq\omega$ implies $\operatorname{rk}_F(A)=1$ and
-   $q(A)\in\mathcal Q_0$ (Corollary 4.6 of {cite}`LupiniSpectralRanks2026`).
-4. If $X$ is the mapping telescope of the maps $S^1\to S^1$ of degree two and
-   $\mathcal K$ the compact operators on $\ell^2$, then $q(C_0(X,\mathcal K))=\tfrac12$
-   (Example 4.5 of {cite}`LupiniSpectralRanks2026`).
-
-:::
-
-:::{prf:proof}
-Items (1)–(4) are {prf:ref}`thm-spr-low-complexity` and {prf:ref}`thm-spr-ct-thm-ct`,
-{prf:ref}`cor-spr-low-exclusions` and {prf:ref}`ex-spr-stable-half`.
-:::
-
-*Proof summary.* For (1): if some derivation were not implemented by a
-multiplier, the derivation dichotomy ({prf:ref}`thm-la-der-dichotomy`) would reduce
-$E_0^{\mathbb N}$, which is not reducible to a $\boldsymbol\Sigma^0_3$ equivalence
-relation, to inner equivalence of automorphisms; so every derivation is implemented by
-a multiplier, the Akemann–Pedersen theorem makes $A$ a sum of a continuous-trace
-algebra and simple algebras, and a simple preliminary algebra is a matrix algebra. For (2),
-exhaust the spectrum by compact sets $X_n$; every automorphism in the closure of
-$\operatorname{Inn}(A)$ restricts to an inner automorphism over each $X_n$, because
-the obstruction group of the exact sequence of Phillips and Raeburn
-({prf:ref}`thm-phillips-raeburn`) is countable over a compact space
-(Lemma 0.3 and Theorem 0.8 of {cite}`RaeburnRosenberg1988`). Comparing successive local implementers gives
-central transition scalars, classes in the discrete groups
-$\check H^1(X_n,\mathbb Z)$, and an automorphism is multiplier inner exactly when its
-classes form a coboundary, after which the local implementers glue. This reduces the
-coset relation to a translation action of a non-Archimedean Polish group, which is
-classifiable by countable structures, and the corrigendum to the classification of
-Polishable subgroups then excludes the fractional values with $\varepsilon$. For (4),
-the coboundaries form the $F_\sigma$ subgroup of the sequences $(b_n)$ with
-$\sum_n2^nb_n\in\mathbb Z$ in the $2$-adic integers.
-
-:::{prf:remark}
-:label: rem-la-spr-corrections
-
-{prf:ref}`thm-la-spr-continuous-trace`(2) corrects the assertion, in the version of
-{cite}`LupiniDerivationLength2026` on which
-[](#sec-derivation-automorphism-length) draws, that a separable
-continuous-trace algebra can have inner automorphism group of exact class
-$D(\boldsymbol\Pi^0_2)$, which would give length $\tfrac12+\varepsilon$; part (4)
-corrects the exclusion of the stable value $\tfrac12$ in a draft of Bergfalk, Lupini
-and Panagiotopoulos (Theorem 8.5, draft of 4 August 2026 of {cite}`BergfalkLupiniPanagiotopoulos2026`)
-(Remark 4.4 of {cite}`LupiniSpectralRanks2026`). That inner equivalence of automorphisms of a
-separable continuous-trace algebra is classifiable by countable structures was stated
-in the same draft (Theorem 8.4, draft of 4 August 2026 of {cite}`BergfalkLupiniPanagiotopoulos2026`);
-the proof of {prf:ref}`thm-la-spr-continuous-trace`(2) adapts their comparison for
-stable algebras (Theorem 6.11, draft of 2 September 2026 of {cite}`BergfalkLupiniPanagiotopoulos2026`).
-:::
-
-:::{prf:theorem} LogicArtificialis {cite}`LupiniSpectralRanks2026`
-:label: thm-la-spr-homogeneous
-
-1. Every value in $\mathcal Q_0$ is the automorphism length of a separable
-   $2$-homogeneous C*-algebra, which has Fell rank $1$ and Pedersen rank $2$
-   (Proposition 9.5 of {cite}`LupiniSpectralRanks2026`).
-2. There is a separable $2$-homogeneous C*-algebra whose automorphisms, up to
-   multiplier-inner equivalence, are classifiable by countable structures but not
-   smoothly classifiable (Corollary 9.6 of {cite}`LupiniSpectralRanks2026`).
-
-:::
-
-:::{prf:proof}
-Item (1) is {prf:ref}`prop-spr-hg-spectrum`, together with $M_2$ for the value
-$0$, and item (2) is {prf:ref}`cor-spr-ct-nonsmooth`.
-:::
-
-*Proof summary.* Torsion-free integer towers whose reductions modulo two are
-the coordinate restrictions of $\mathbb F_2^{F_n}$, for finite sets $F_n$, are dualised
-to compact connected groups and joined in a proper mapping telescope $X$. The parity
-obstruction to lifting a continuous map $X\to\operatorname{PU}(2)$ to $U(2)$ gives a
-continuous surjection $\Phi$ from the spectrum-fixing automorphisms of $C_0(X,M_2)$
-onto $\mathbb F_2^{\mathbb N}$, with a continuous section, under which
-$\operatorname{Inn}(C_0(X,M_2))$ is the inverse image of the image $H$ of the inverse
-limit of the tower. Choosing the tower from a forest realises as $H$ the
-non-Archimedean subgroups of the JEMS paper on Polishable subgroups, with the
-corrected indices (Theorems 8.11 and 8.12 of {cite}`LupiniJEMS2026`)
-(Section 4.1 of {cite}`LupiniCorrigendum2026`), whose phantom lengths are every ordinal and
-every half-stage value; the section transports all canonical stages. For (2), the
-example of length $\tfrac12$ has a nonclosed, hence nonsmooth, inner subgroup, while
-part (2) of {prf:ref}`thm-la-spr-continuous-trace` reduces its coset relation to a
-non-Archimedean translation relation.
-
-Part (2) answers a question of Lupini (Question 7.1 of {cite}`Lupini2014`): whether the
-automorphisms of some C*-algebra are classifiable by countable structures but not
-concretely classifiable up to unitary equivalence. The preprint notes that the stable
-example of {prf:ref}`thm-la-spr-continuous-trace`(4), with the comparison of
-Bergfalk, Lupini and Panagiotopoulos, already gives an affirmative answer; the
-homogeneous examples keep every irreducible dimension equal to two
-(Section 1.4 of {cite}`LupiniSpectralRanks2026`).
-
-:::{prf:theorem} LogicArtificialis {cite}`LupiniSpectralRanks2026`
-:label: thm-la-spr-upper
-
-For every countable ordinal $\alpha>0$ there is a separable unital $2$-subhomogeneous
-AF Fell algebra $U_\alpha$ with
-$\operatorname{frank}^{\mathrm{full}}(U_\alpha)=(1,\omega+1,\alpha+\tfrac12+\varepsilon)$
-(Theorem 11.5 of {cite}`LupiniSpectralRanks2026`).
-:::
-
-*Proof summary.* The algebra is the polarised boundary algebra of a compact
-zero-dimensional scalar incidence system of the appropriate upper fractional length,
-as in {prf:ref}`thm-la-afs-realizations`. Its first derivation residual is the
-scalar incidence cover; a comparison through small logarithm charts leaves for the
-automorphism residual the upper fractional value or the next lower fractional value,
-and the latter is excluded by a first-stage comparison of strict multiplier
-automorphisms with a weighted scalar Stone model, valid for every separable preliminary
-algebra. The dimension is two off a closed set and one on it, so the ranks are
-$(1,\omega+1)$.
-
-:::{prf:theorem} LogicArtificialis {cite}`LupiniSpectralRanks2026`
-:label: thm-la-spr-classification
-
-A triple $(\rho,\beta,q)$ is the full frank of a nonzero separable preliminary C*-algebra if
-and only if $\rho\in\mathcal F$, $\rho\leq\beta<\omega_1$ and
-$q\in\mathcal Q_0\cup\mathcal Q_+$, subject to the three conditions
-
-$$
-\beta=1\Rightarrow q=0,\qquad
-\rho>1\Rightarrow q\geq1,\qquad
-q\in\mathcal Q_+\Rightarrow\beta>\omega
-$$
-
-(Theorem 1.1 of {cite}`LupiniSpectralRanks2026`). The zero algebra adds only the triple
-$(0,0,0)$ (Remark 3.36 of {cite}`LupiniSpectralRanks2026`).
-:::
-
-
-*Proof summary.* Necessity combines {prf:ref}`thm-la-spr-ranks`, the
-commutativity of algebras of Pedersen rank one, {prf:ref}`thm-la-spr-continuous-trace`
-and the exclusion of every lower fractional value for separable preliminary algebras. For
-sufficiency, the rank carriers $D_\rho$ have length zero for $\rho=1$ and one
-otherwise, and the Fell algebras $B_\beta$ of {prf:ref}`thm-la-spr-ranks` have
-length zero. Direct sums of these with a homogeneous algebra of
-{prf:ref}`thm-la-spr-homogeneous` or an algebra $U_\alpha$ of
-{prf:ref}`thm-la-spr-upper` adjust the ranks, while the canonical Solecki stages of
-a product are the products of the stages, so that the length is preserved.
-
-:::{prf:theorem} LogicArtificialis {cite}`LupiniSpectralRanks2026`
-:label: thm-la-spr-unital
-
-Let $A$ be a nonzero separable unital preliminary C*-algebra.
-
-1. The conditions $\ell_{\operatorname{aut}}(A)=0$, $\ell_{\operatorname{Aut}}(A)=0$,
-   that the dimension function is locally constant, and $\ell_P(A)=1$ are equivalent,
-   and then $\operatorname{frank}^{\mathrm{full}}(A)=(1,n,0)$ for some $n\geq1$; each of
-   these occurs, for $A=M_n$ (Proposition 13.1 of {cite}`LupiniSpectralRanks2026`).
-2. $\ell_{\operatorname{aut}}(A)=\ell_{\operatorname{Aut}}(A)\in\{0\}\cup V_{\mathsf{AF}}$,
-   with $V_{\mathsf{AF}}$ as in {prf:ref}`def-la-afs-spectra`. The full franks of
-   these algebras with $(\operatorname{rk}_F(A),\operatorname{rk}_P(A))=(1,\omega+1)$ are
-   exactly the triples $(1,\omega+1,v)$, $v\in V_{\mathsf{AF}}$, each realised by a
-   $2$-subhomogeneous AF Fell algebra of Pedersen length two, and $(1,\omega+1)$ is
-   coordinatewise minimal among the rank pairs of algebras with positive automorphism
-   length (Theorem 13.3 of {cite}`LupiniSpectralRanks2026`).
-
-:::
-
-:::{prf:proof}
-Item (1) is {prf:ref}`prop-spr-zero-profile` and item (2) is
-{prf:ref}`thm-spr-unital-dynamics`.
-:::
-
-*Proof summary.* If the dimension function is locally constant, the algebra is a
-finite sum of unital homogeneous algebras, whose derivations are inner by Sproston's
-theorem ({prf:ref}`thm-continuous-trace-derivations`) and whose inner automorphisms
-form a closed subgroup by the theorem of Raeburn and Rosenberg, the spectrum being
-compact (Theorem 0.8 of {cite}`RaeburnRosenberg1988`). Conversely, length zero forces
-continuous trace (Theorem 3.1 of {cite}`Phillips1987`), and then Fell's condition and the
-Hausdorff spectrum make the dimension locally constant. Otherwise the first residual
-$\partial_1\operatorname{Prim}(A)$ is nonempty, so the Pedersen length is at least two
-and the Pedersen rank at least $\omega+1$. Positive derivation and automorphism lengths
-agree for unital algebras ({prf:ref}`thm-la-der-equality`). The general exclusions leave the values in
-$V_{\mathsf{AF}}$, and the AF realisations of
-[](#sec-dynamical-spectra-af) and {prf:ref}`thm-la-spr-upper` have ranks
-$(1,\omega+1)$.
 
 (sec-fpr-derivations)=
 ## Notation
@@ -1770,32 +1551,17 @@ subalgebra of $C_0(X)\otimes\mathcal K$ with spectrum $X$, dimension function an
 semicontinuous $w$ and Fell rank one gives (2), and
 {prf:ref}`prop-la-spr-basic`(5) gives the restrictions in the unital case.
 
-(sec-proofs-spectral-ranks)=
-## Proofs: spectral ranks and dynamical lengths of preliminary algebras
-
-This subsection and the fourteen that follow reproduce, from the preprint of
-LogicArtificialis {cite}`LupiniSpectralRanks2026` in its version of 15 October 2026, the
-proofs of the other results stated above. The text is that of the preprint, with British
-spelling: its sections appear as subsections, its macros are expanded and its labels
-renamed. The preprint says *liminary* for liminal, and writes $r(A)$ and $p(A)$ for
-the Fell rank $\operatorname{rk}_F(A)$ and the Pedersen rank $\operatorname{rk}_P(A)$; its
-citations of {cite}`LupiniPreliminary2026` refer to the current version of that preprint,
-and its references to an earlier version of itself are left out. Of its introduction only
-the notation and the discussion of the main results are kept, in the first subsection: its main result is
-{prf:ref}`thm-la-spr-classification`, and its upper-fractional carriers are those of
-{prf:ref}`thm-la-spr-upper`; these are not stated again, and the proofs that the
-preprint gives of them are their proofs. Each result stated above is proved under its
-statement, from those of the preprint; the last subsection matches the notation of the
-two. Where the encyclopaedia requires every statement to be self-contained and every
-result to be proved, the text is amended: the argument for
-{prf:ref}`cor-spr-weighted-all-ranks`, which the preprint gives before it, is set out
-as its proof; {prf:ref}`lem-spr-ri-localquotient` and {prf:ref}`prop-spr-ci-chart`
-state their hypotheses; {prf:ref}`def-spr-row-forest` sets out the row forests of
-{prf:ref}`thm-spr-hg-forest`; and the proof of {prf:ref}`thm-la-spr-classification`
-ends with a sentence, marked as added, on the zero algebra.
-
 (sec-spr-notation-main-results)=
 ## Notation and main results
+
+In this subsection and those that follow, preliminary and liminary algebras are the
+preliminary and the liminal algebras of {prf:ref}`def-type-i-continuous-trace`,
+$r(A)=\operatorname{rk}_F(A)$ and $p(A)=\operatorname{rk}_P(A)$ are the ranks of
+{prf:ref}`def-la-spr-ranks`, and $q(A)$ is the automorphism length defined there.
+For unital $A$, $d(A)=\ell_{\operatorname{aut}}(A)$ and $q(A)=\ell_{\operatorname{Aut}}(A)$
+({prf:ref}`def-la-dynamical-length`), and the set $\mathcal V$ of
+{eq}`eq-spr-positive-dynamical-values` below is the set $V_{\mathsf{AF}}$ of
+{prf:ref}`def-la-afs-spectra`.
 
 Throughout the paper, C*-algebras are separable, and the algebras occurring
 in the classification are nonzero. We use *preliminary* for the
@@ -2070,7 +1836,7 @@ $(\ell_\Delta,\ell_{\operatorname{Ph}})
 $\sigma$. In particular, a global difference class alone does not
 identify the terminal relative class.
 
-:::{prf:proposition}
+:::{prf:proposition} Proposition 2.1 of {cite}`LupiniSpectralRanks2026`
 :label: prop-spr-ds-prop-na
 
 If $N$ is intrinsically non-Archimedean, the only possible phantom
@@ -2080,7 +1846,6 @@ Polishable subgroup of $(\mathbb Z/2)^{\mathbb N}$.
 :::
 
 :::{prf:proof}
-
 The exclusion is the non-Archimedean clause of Amended Theorem 6.1 of {cite}`LupiniCorrigendum2026`. It excludes both terminal
 $D(\Pi^0_2)\setminus\Sigma^0_2$ and the additional successor additive
 case. For existence, apply Theorems 8.11–8.12 of {cite}`LupiniJEMS2026`, with
@@ -2093,7 +1858,7 @@ difference complexity together with the excluded successor additive
 case gives $\lambda+n+\tfrac12$. Zero is supplied by a closed subgroup.
 :::
 
-:::{prf:remark}
+:::{prf:remark} Remark 2.2 of {cite}`LupiniSpectralRanks2026`
 :label: rem-spr-the-scale-and-endpoint-dictionary
 
 We observe that the published Theorem 8.11 needs the additional
@@ -2112,7 +1877,7 @@ Proposition 8.7 and Theorems 8.11–8.12 of {cite}`LupiniJEMS2026`, with
 Section 4.1 of {cite}`LupiniCorrigendum2026`; the new part there is the
 C*-algebraic realisation and its exact transport of the denominator.
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 2.3 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-ds-lem-borel
 
 Suppose a Borel map $f:G\to H$ induces a homomorphism
@@ -2134,7 +1899,6 @@ The same equivalence holds in the original ambient groups $G$ and $H$.
 :::
 
 :::{prf:proof}
-
 Set $K=f^{-1}(T_\alpha)$. The quotient homomorphism identity, rather
 than any continuity of $f$, makes $K$ a Borel subgroup and gives
 
@@ -2165,7 +1929,7 @@ criterion to the original maps gives the ambient equivalences.
 Thus all the tests defining phantom length are preserved.
 :::
 
-:::{prf:corollary} Closed-quotient comparison
+:::{prf:corollary} Closed-quotient comparison, Corollary 2.4 of {cite}`LupiniSpectralRanks2026`
 :label: cor-spr-ds-cor-closed
 
 Let $K\subseteq N$ be a closed normal subgroup of the Polish group $G$,
@@ -2189,7 +1953,6 @@ also with the original ambient groups in place of the stages.
 :::
 
 :::{prf:proof}
-
 This is Lemma 4.5 of {cite}`LupiniDerivationLength2026`; see also
 Lemma 4.1 of {cite}`LupiniPrimitive2026`. The subgroup $K$ is closed in the
 intrinsic topology of $N$, so $N/K$ is Polishable. Apply
@@ -2200,7 +1963,7 @@ automatic continuity and the open mapping theorem. This also identifies
 the stage topologies.
 :::
 
-:::{prf:remark}
+:::{prf:remark} Remark 2.5 of {cite}`LupiniSpectralRanks2026`
 :label: rem-spr-the-scale-and-endpoint-dictionary-2
 
 No homomorphic refinement of the Borel lift is asserted or needed.
@@ -2214,7 +1977,7 @@ conclusion.
 (sec-spr-countable-structure-quotients)=
 ### Countable-structure quotients
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 2.6 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-ds-lem-cs
 
 If the coset relation $E_N^G$ is classifiable by countable structures,
@@ -2222,7 +1985,6 @@ then $\ell_{\operatorname{Ph}}(G/N)$ is an ordinal or an half-stage value.
 :::
 
 :::{prf:proof}
-
 The relative assertion in Theorem 13, equation (19) of {cite}`LupiniCorrigendum2026` says
 that for every Polishable subgroup $K$ with $N\leq K\leq G$,
 
@@ -2279,7 +2041,7 @@ is Fell-convergent with empty limit set.
 
 Put $\overline{\mathbb N}_0=\mathbb N_0\cup\{\infty\}$.
 
-:::{prf:definition}
+:::{prf:definition} Definition 3.1 of {cite}`LupiniSpectralRanks2026`
 :label: def-spr-weight
 
 Let $X$ be a Fell space.  A *weight* is a function
@@ -2295,7 +2057,7 @@ supremum of its finite subsums.  The support of $w$ is $\{w>0\}$.  A
 taking values in $\mathbb N$.
 :::
 
-:::{prf:remark}
+:::{prf:remark} Remark 3.2 of {cite}`LupiniSpectralRanks2026`
 :label: rem-spr-fell-spaces-and-weights
 
 A preliminary weighted space is automatically $T_1$. If a
@@ -2308,7 +2070,7 @@ On a Hausdorff space a sequence has at most one limit, so an
 $\mathbb N$-valued function is a weight exactly when it is lower
 semicontinuous.
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 3.3 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-weight-basic
 
 Every sequence in a second countable space has a Fell-convergent
@@ -2318,7 +2080,6 @@ restriction to an open or closed subspace is again a weight.
 :::
 
 :::{prf:proof}
-
 Enumerate a countable basis and successively pass to subsequences which,
 for each basic open set, are either contained in it or avoid it.  A diagonal
 subsequence is eventually inside or eventually outside every basic open
@@ -2361,7 +2122,7 @@ $$
  \sigma_\alpha^nX=\sigma_\alpha X\cap\{w=n\}.
 $$
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 3.4 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-termination
 
 There is a countable ordinal $\eta$ such that
@@ -2370,7 +2131,6 @@ $\partial_\alpha X$ is closed and $\delta_\alpha X$ is open.
 :::
 
 :::{prf:proof}
-
 The topological assertions follow by transfinite induction.  Suppose that
 $Y=\partial_\alpha X$ is nonempty.  By {prf:ref}`lem-spr-weight-basic`,
 $w|_Y$ is lower semicontinuous, and
@@ -2389,7 +2149,7 @@ at every strict successor choose a new element of a fixed countable basis.
 The derivative therefore terminates before $\omega_1$.
 :::
 
-:::{prf:definition}
+:::{prf:definition} Definition 3.5 of {cite}`LupiniSpectralRanks2026`
 :label: def-spr-weighted-rank
 
 The *order* of $x$ is the unique ordinal $o_w(x)$ such that
@@ -2410,7 +2170,7 @@ $$
 Both invariants of the empty space are zero.
 :::
 
-:::{prf:lemma} Open localisation
+:::{prf:lemma} Open localisation, Lemma 3.6 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-localization
 
 If $V\subseteq X$ is open, then, for every ordinal $\alpha$,
@@ -2427,7 +2187,6 @@ satisfies $\operatorname{rk}(V,w|_V)=\omega\alpha+n$.
 :::
 
 :::{prf:proof}
-
 The derivative identities follow simultaneously by transfinite induction.
 Local constancy is preserved on passing to an open subspace, and limit
 stages are intersections.  If $x\in\sigma_\alpha^nX$, choose an open
@@ -2437,7 +2196,7 @@ $\partial_\alpha X$ have rank below $\omega\alpha$, while points in
 $V\cap\partial_\alpha X$ have rank $\omega\alpha+n$.
 :::
 
-:::{prf:lemma} Clopen sums
+:::{prf:lemma} Clopen sums, Lemma 3.7 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-clopen-sums
 
 Suppose that $X=\bigsqcup_{j\in J}X_j$ is a disjoint union of clopen
@@ -2454,14 +2213,13 @@ derivative or point order.
 :::
 
 :::{prf:proof}
-
 The first identity follows by induction, since local constancy can be
 checked independently on the clopen components.  The rank formula is then
 immediate.  The final assertion follows because $w$ and $kw$ have the same
 locally constant loci on every residual space.
 :::
 
-:::{prf:lemma} The added point
+:::{prf:lemma} The added point, Lemma 3.8 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-added-point
 
 Let $(X,w)$ be a preliminary weighted space with
@@ -2485,7 +2243,6 @@ their orders from $Y_j$.
 :::
 
 :::{prf:proof}
-
 The ordinal $\theta$ exists and is countable by
 {prf:ref}`lem-spr-termination`, since the component orders have a countable
 supremum.  Open localisation computes the residuals on each $Y_j$.
@@ -2526,7 +2283,7 @@ $$
  X_a=\{t:\pi_t(a)\neq0\}.
 $$
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 3.9 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-rank-weight
 
 Let $A$ be separable and type I.  Then $w_a$ is a weight on $\operatorname{Prim}(A)$ for
@@ -2540,7 +2297,6 @@ is a weight taking values in $\mathbb N$.
 :::
 
 :::{prf:proof}
-
 We first record the finite-dimensional multiplicity argument.  Suppose that
 $\pi_j$ are $d$-dimensional irreducible representations of a separable
 C*-algebra and that the sequence is Fell-convergent with distinct limits
@@ -2569,7 +2325,7 @@ representation of a preliminary algebra, $\pi_t(h)$ is invertible.  Thus
 $w_h(t)=\dim H_t$, and the last assertion follows from the first.
 :::
 
-:::{prf:definition}
+:::{prf:definition} Definition 3.10 of {cite}`LupiniSpectralRanks2026`
 :label: def-spr-pedersen
 
 For a separable preliminary C*-algebra $A$, its *Pedersen length* and
@@ -2584,7 +2340,7 @@ $$
 For the zero algebra both values are zero.
 :::
 
-:::{prf:remark} Dimension-weight convention
+:::{prf:remark} Dimension-weight convention, Remark 3.11 of {cite}`LupiniSpectralRanks2026`
 :label: rem-spr-dimension-convention
 
 The rank of the dimension weight differs from the supremum of the ranks
@@ -2624,7 +2380,7 @@ a continuous function that is zero at
 zero and one on $[\varepsilon,\infty)$. Its image is a rank-one
 projection on the smaller neighbourhood.
 
-:::{prf:definition}
+:::{prf:definition} Definition 3.12 of {cite}`LupiniSpectralRanks2026`
 :label: def-spr-fell-rank
 
 Let $A$ be a separable type-I C*-algebra.  A *positive local section*
@@ -2653,7 +2409,7 @@ counted with multiplicity, and is therefore finite.
 The following observation allows one to compute a point Fell rank inside a
 local section.
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 3.13 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-fell-point-local
 
 If $t$ admits a local section, then
@@ -2662,11 +2418,9 @@ $$
  \operatorname{rk}_F(t)=
  \min_{(U,a)}\bigl(\omega o_{w_a|_U}(t)+w_a(t)\bigr).
 $$
-
 :::
 
 :::{prf:proof}
-
 The rank of a point is at most the rank of the space.  Conversely, if $t$
 has rank $\omega\alpha+n$ in a local section, open localisation gives a
 smaller section whose whole weighted rank is $\omega\alpha+n$.
@@ -2678,7 +2432,7 @@ is locally a section algebra $C_0(V,M_n)$; this is Fell's local structure
 theorem (Theorem 3.2 of {cite}`Fell1961`).  Also, hereditary subalgebras have the
 usual open-spectrum correspondence (Proposition 4.1.10 of {cite}`Pedersen2018`).
 
-:::{prf:lemma} Local sections and hereditary algebras
+:::{prf:lemma} Local sections and hereditary algebras, Lemma 3.14 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-section-hereditary
 
 Let $(U,a)$ be a positive local section for a separable type-I algebra $A$,
@@ -2694,7 +2448,6 @@ irreducible representation at $t\in U$ is $w_a(t)$.
 :::
 
 :::{prf:proof}
-
 The standard hereditary-ideal identity
 
 $$
@@ -2711,7 +2464,7 @@ therefore identifies $\operatorname{Prim}(B_{U,a})$ with $U$, and the correspond
 irreducible dimension is $\operatorname{rank}\pi_t(a)=w_a(t)$.
 :::
 
-:::{prf:lemma} Rank-one lifting
+:::{prf:lemma} Rank-one lifting, Lemma 3.15 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-rank-one-lift
 
 Let $B$ be a separable preliminary algebra, let $J\lhd B$, and identify
@@ -2723,11 +2476,9 @@ $b\in B_+$ such that:
 - (b) on a neighbourhood of $t$ in $\operatorname{Prim}(B/J)$, the image of $b$ has
   rank one wherever it is nonzero;
 - (c) $\pi_t(b)\neq0$.
-
 :::
 
 :::{prf:proof}
-
 Choose a neighbourhood $W$ of $t$ in $\operatorname{Prim}(B/J)$ on which the
 irreducible dimension is a constant $n$, and pass to the ideal
 $(B/J)^W$ supported on $W$. This ideal is homogeneous; applying
@@ -2742,7 +2493,7 @@ $b$ has full rank.  In the quotient the image of $j$ vanishes and the image
 of $c$ is the chosen rank-one section.
 :::
 
-:::{prf:proposition}
+:::{prf:proposition} Proposition 3.16 of {cite}`LupiniSpectralRanks2026`
 :label: prop-spr-point-fell-form
 
 Let $t$ be a primitive point of a separable type-I algebra and suppose that
@@ -2757,7 +2508,6 @@ In particular, a point is a Fell point exactly when its Fell rank is one.
 :::
 
 :::{prf:proof}
-
 The lower bound follows from {prf:ref}`lem-spr-fell-point-local`.  Choose a local
 section $(U,a)$ in which $t$ has order $\alpha$, and replace it, using
 {prf:ref}`lem-spr-section-hereditary`, by the hereditary preliminary algebra
@@ -2781,7 +2531,7 @@ $\alpha$ and weight one in this new local section.  By minimality its
 order is exactly $\alpha$, giving the upper bound $\omega\alpha+1$.
 :::
 
-:::{prf:proposition} Comparison
+:::{prf:proposition} Comparison, Proposition 3.17 of {cite}`LupiniSpectralRanks2026`
 :label: prop-spr-comparison
 
 For every separable preliminary algebra $A$,
@@ -2789,11 +2539,9 @@ For every separable preliminary algebra $A$,
 $$
  \operatorname{rk}_F(A)\leq\operatorname{rk}_P(A).
 $$
-
 :::
 
 :::{prf:proof}
-
 Let $h$ be strictly positive.  The pair $(\operatorname{Prim}(A),h)$ is a local section
 whose weight is the dimension function.  Thus, pointwise,
 
@@ -2804,7 +2552,7 @@ $$
 Take suprema.
 :::
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 3.18 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-direct-sum
 
 For a countable family of separable preliminary algebras $(A_j)$,
@@ -2820,7 +2568,6 @@ The same componentwise rule holds for the Pedersen length.
 :::
 
 :::{prf:proof}
-
 The primitive spectrum is the disjoint union of the clopen spectra of the
 summands.  The Pedersen assertions follow from {prf:ref}`lem-spr-clopen-sums`.
 Local sections restrict to and extend by zero from clopen components, so
@@ -2837,7 +2584,7 @@ A local section $a$ gives the section $a\otimes e_{11}$ of the matrix
 amplification with the same rank weight, so matrix amplification cannot
 increase Fell rank.
 
-:::{prf:proposition}
+:::{prf:proposition} Proposition 3.19 of {cite}`LupiniSpectralRanks2026`
 :label: prop-spr-possible-fell-necessary
 
 If $A$ is a nonzero separable liminary C*-algebra, then
@@ -2845,7 +2592,6 @@ $\operatorname{rk}_F(A)\in\mathcal F$.
 :::
 
 :::{prf:proof}
-
 The algebra is liminary, so every primitive point admits a local section.
 By {prf:ref}`prop-spr-point-fell-form`, for each $t\in\operatorname{Prim}(A)$ there is a countable
 ordinal $\alpha_t$ such that
@@ -2879,7 +2625,7 @@ Both alternatives belong to $\mathcal F$.
 Write $w(x)=\dim\pi_x$ and $o(x)$ for the local-constancy derivative
 order of $w$. Thus the Pedersen point rank is $\omega o(x)+w(x)$.
 
-:::{prf:proposition}
+:::{prf:proposition} Proposition 3.20 of {cite}`LupiniSpectralRanks2026`
 :label: prop-spr-ra-low
 
 For a nonzero preliminary algebra $A$, the following are equivalent:
@@ -2895,7 +2641,6 @@ $A$ commutative and $q(A)=0$.
 :::
 
 :::{prf:proof}
-
 If the dimension is not locally constant at $x$, then $o(x)\geq1$ and
 $\omega o(x)+w(x)\geq\omega+1$. Conversely local constancy makes every
 point order zero, so the rank is the supremum of the finite dimensions.
@@ -2925,7 +2670,7 @@ $\alpha[j]<\alpha$ as follows:
 - if $\alpha$ is limit, choose $\alpha[j]$ increasing and cofinal in
   $\alpha$.
 
-:::{prf:proposition}
+:::{prf:proposition} Proposition 3.21 of {cite}`LupiniSpectralRanks2026`
 :label: prop-spr-weighted-compacta
 
 For every countable ordinal $\alpha$ and every $n\geq1$, there is a compact
@@ -2943,13 +2688,9 @@ distinguished point $\infty_{\alpha,n}$ such that
    \qquad
    \operatorname{rk}(K_{\alpha,n},w_{\alpha,n})=\omega\alpha+n.
   $$
-  
-  
-
 :::
 
 :::{prf:proof}
-
 Proceed by transfinite induction.  Let $K_{0,n}$ be a singleton of weight
 $n$.  Suppose that $\alpha>0$ and that the spaces at smaller ordinals have
 been constructed.  Form the locally compact metrizable topological sum
@@ -2980,7 +2721,7 @@ rank of the distinguished point.  This proves all assertions.
 
 We obtain the following.
 
-:::{prf:corollary}
+:::{prf:corollary} Corollary 3.22 of {cite}`LupiniSpectralRanks2026`
 :label: cor-spr-weighted-all-ranks
 
 For every nonzero countable ordinal $\beta$, there is a locally compact
@@ -3000,7 +2741,7 @@ the supremum of an increasing sequence of successor ordinals.  Therefore
 We now pass from weighted spaces to C*-algebras.  If $U\subseteq X$ is
 open, we regard $C_0(U)$ as an ideal of $C_0(X)$ by extension by zero.
 
-:::{prf:proposition} Hilbert-module realisation
+:::{prf:proposition} Hilbert-module realisation, Proposition 3.23 of {cite}`LupiniSpectralRanks2026`
 :label: prop-spr-module-realization
 
 Let $X$ be a nonempty locally compact second countable Hausdorff space and let
@@ -3029,11 +2770,9 @@ $$
  \ell_P(A_w)=o(X,w),\qquad
  \operatorname{rk}_P(A_w)=\operatorname{rk}(X,w).
 $$
-
 :::
 
 :::{prf:proof}
-
 The sets $U_k$ are open.  Since $U_1=X$, the Hilbert $C_0(X)$-module
 $E_w$ is full.  Standard Hilbert-module Morita theory identifies
 $\mathcal K(E_w)$ and $C_0(X)$ as strongly Morita equivalent
@@ -3058,7 +2797,7 @@ every point is a Fell point.  The formulas for the Pedersen invariants
 follow from the identification of weighted spectra.
 :::
 
-:::{prf:theorem}
+:::{prf:theorem} Theorem 3.24 of {cite}`LupiniSpectralRanks2026`
 :label: thm-spr-fell-arbitrary-pedersen
 
 For every nonzero countable ordinal $\beta$, there is a separable
@@ -3073,7 +2812,6 @@ separable preliminary Fell algebra.
 :::
 
 :::{prf:proof}
-
 Apply {prf:ref}`prop-spr-module-realization` to the weighted space from
 {prf:ref}`cor-spr-weighted-all-ranks`.  For the length assertion, use
 $K_{\alpha,1}$ for a successor length $\alpha+1$ and a clopen sum of a
@@ -3088,7 +2826,7 @@ ranks agree at every allowable successor value.
 
 **Unitizations of $c_0$-sums.** 
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 3.25 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-unitization-spectrum
 
 Let $(C_j)_{j\geq1}$ be nonzero unital separable C*-algebras, put
@@ -3113,7 +2851,6 @@ $C_j$ is invertible and hence has full rank.
 :::
 
 :::{prf:proof}
-
 The description of the irreducible representations follows from the ideal
 $J$ and its one-dimensional quotient.  The unit of the $j$th summand is a
 central projection of $A$, so the corresponding primitive component is
@@ -3150,7 +2887,7 @@ where the fundamental sequence $\alpha[j]$ is the one fixed before
 {prf:ref}`prop-spr-weighted-compacta`.  Let $\infty_\alpha$ denote the quotient
 character of this unitization.
 
-:::{prf:proposition}
+:::{prf:proposition} Proposition 3.26 of {cite}`LupiniSpectralRanks2026`
 :label: prop-spr-diagonal-successor-form
 
 For every countable ordinal $\alpha$,
@@ -3167,7 +2904,6 @@ compact Hausdorff.
 :::
 
 :::{prf:proof}
-
 We argue by induction on $\alpha$.  The assertion is immediate for
 $R_0=\mathbb C$.  Suppose that $\alpha>0$ and the result holds below $\alpha$.
 Every irreducible representation of $R_\alpha$ is either the quotient
@@ -3219,7 +2955,7 @@ inequality, proving the claimed rank pair.
 
 The remaining allowable Fell ranks are unattained suprema.
 
-:::{prf:proposition}
+:::{prf:proposition} Proposition 3.27 of {cite}`LupiniSpectralRanks2026`
 :label: prop-spr-diagonal-limit
 
 Let $0<\lambda<\omega_1$ be a limit ordinal.  There is a separable
@@ -3228,11 +2964,9 @@ preliminary algebra $D_{\omega\lambda}$ such that
 $$
  \bigl(r(D_{\omega\lambda}),p(D_{\omega\lambda})\bigr)=(\omega\lambda,\omega\lambda).
 $$
-
 :::
 
 :::{prf:proof}
-
 Choose an increasing sequence $\lambda_j\uparrow\lambda$ and put
 
 $$
@@ -3244,7 +2978,6 @@ By {prf:ref}`prop-spr-diagonal-successor-form` and {prf:ref}`lem-spr-direct-sum`
 $$
  \sup_j(\omega\lambda_j+1)=\omega\lambda.
 $$
-
 :::
 
 Combining the last two propositions, define $D_{\omega\alpha+1}=R_\alpha$
@@ -3256,7 +2989,7 @@ $$
  \bigl(r(D_\rho),p(D_\rho)\bigr)=(\rho,\rho).
 $$ (eq-spr-diagonal-realization)
 
-:::{prf:example}
+:::{prf:example} Example 3.28 of {cite}`LupiniSpectralRanks2026`
 :label: ex-spr-omega-plus-one
 
 The first non-Fell example in the recursion is
@@ -3273,7 +3006,6 @@ summands.  Hence
 $$
  \bigl(r(R_1),p(R_1)\bigr)=(\omega+1,\omega+1).
 $$
-
 :::
 
 (sec-spr-automorphism-lengths-of-the-rank-examples)=
@@ -3284,7 +3016,7 @@ On a unital preliminary algebra with Hausdorff spectrum, normalised
 matrix traces select central phases continuously. This produces the
 uniform estimate needed for the recursive unitizations.
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 3.29 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-ra-traces
 
 Let $R$ be unital and preliminary with Hausdorff primitive spectrum $X$.
@@ -3292,7 +3024,6 @@ The normalised matrix traces $\tau_x$ are weak-* continuous in $x$.
 :::
 
 :::{prf:proof}
-
 The norm functions $x\mapsto\|a_x\|$ are continuous on a Hausdorff
 primitive spectrum. For completeness, lower semicontinuity holds for
 every primitive spectrum, and the norm superlevel sets are
@@ -3305,7 +3036,7 @@ unique. Every cluster point equals $\tau_x$. Compactness of the state
 space gives convergence of the original net.
 :::
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 3.30 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-ra-unitary-estimate
 
 Under the hypotheses of {prf:ref}`lem-spr-ra-traces`, if $u\in U(R)$ and
@@ -3314,7 +3045,6 @@ $c\in U(Z(R))$ with $\|u-c\|\leq2\delta$.
 :::
 
 :::{prf:proof}
-
 In any matrix fibre, test the commutator with matrix units between
 eigenvectors of $u_x$. Lifting matrix contractions through the quotient
 shows that every two eigenvalues of $u_x$ differ by less than $\delta$.
@@ -3327,7 +3057,7 @@ $u_x$ lies within $2\delta$ of $c(x)$, proving the estimate fibrewise
 and then globally.
 :::
 
-:::{prf:proposition}
+:::{prf:proposition} Proposition 3.31 of {cite}`LupiniSpectralRanks2026`
 :label: prop-spr-ra-pi3
 
 If $R$ is separable, unital, preliminary and has Hausdorff primitive
@@ -3336,7 +3066,6 @@ and is $\Pi^0_3$ in the point-norm automorphism group. Hence $q(R)\leq1$.
 :::
 
 :::{prf:proof}
-
 Suppose $\operatorname{Ad} u_j$ converges uniformly to $\alpha\in\operatorname{Aut}(R)$.
 Pass to a subsequence such that
 $\|\operatorname{Ad} u_{j+1}-\operatorname{Ad} u_j\|<2^{-j-2}$. Starting with $v_1=u_1$,
@@ -3360,7 +3089,7 @@ $\Pi^0_3$ membership. The standard phantom dictionary identifies
 this with length at most one.
 :::
 
-:::{prf:theorem}
+:::{prf:theorem} Theorem 3.32 of {cite}`LupiniSpectralRanks2026`
 :label: thm-spr-ra-carriers
 
 $q(R_0)=0$ and $q(R_\alpha)=1$ for every $\alpha>0$.
@@ -3369,7 +3098,6 @@ of ranks $(\rho,\rho)$ and length zero if $\rho=1$, and one otherwise.
 :::
 
 :::{prf:proof}
-
 {prf:ref}`prop-spr-ra-pi3` gives the upper bound. We give a direct lower
 bound, independent of the multiplier derivation dichotomy. For
 $\alpha>0$, write $C_j=M_2(R_{\alpha[j]})$. For $z=(z_j)\in\mathbb T^\mathbb N$
@@ -3407,7 +3135,7 @@ individual denominators. It is $\Pi^0_3$, and restriction to a
 nonzero-order coordinate supplies the matching lower bound.
 :::
 
-:::{prf:proposition} Zero-length rank carriers
+:::{prf:proposition} Zero-length rank carriers, Proposition 3.33 of {cite}`LupiniSpectralRanks2026`
 :label: prop-spr-zero-carrier
 
 For each $0<\beta<\omega_1$, the algebra $B_\beta$ constructed above
@@ -3415,7 +3143,6 @@ has $(r(B_\beta),p(B_\beta),q(B_\beta))=(1,\beta,0)$.
 :::
 
 :::{prf:proof}
-
 The spaces used in the construction are countable, zero-dimensional,
 locally compact and Hausdorff. The compact module algebra is continuous
 trace: for a module vector $\xi$,
@@ -3433,7 +3160,7 @@ multiplier inner. The subgroup fixing all primitive ideals is closed,
 so its inner subgroup is closed and has length zero.
 :::
 
-:::{prf:proposition} The rank pairs
+:::{prf:proposition} The rank pairs, Proposition 3.34 of {cite}`LupiniSpectralRanks2026`
 :label: prop-spr-rank-pairs
 
 For nonzero separable preliminary C*-algebras, the possible rank pairs
@@ -3447,7 +3174,6 @@ Every pair has a realisation with Hausdorff primitive spectrum.
 :::
 
 :::{prf:proof}
-
 The dimension-weight derivative terminates at a countable ordinal
 $\eta$, by {prf:ref}`lem-spr-termination`. Since its weights are finite,
 $0<p(A)\leq\omega\eta<\omega_1$. The point-rank formula gives
@@ -3459,7 +3185,36 @@ spectrum. The construction of $D_\rho$ and the final direct sum take
 topological sums of these spectra, preserving Hausdorffness.
 :::
 
-:::{prf:corollary} Liminary Fell ranks
+:::{prf:theorem} LogicArtificialis, Proposition 3.34, Theorem 3.24, Proposition 3.20 of {cite}`LupiniSpectralRanks2026`
+:label: thm-la-spr-ranks
+
+1. The pairs $(\operatorname{rk}_F(A),\operatorname{rk}_P(A))$ of the nonzero
+   separable preliminary algebras are exactly the pairs $(\rho,\beta)$ with
+   $\rho\in\mathcal F$ and $\rho\leq\beta<\omega_1$; each is realised by an algebra with
+   Hausdorff primitive ideal space (Proposition 3.34 of {cite}`LupiniSpectralRanks2026`).
+2. For every nonzero countable ordinal $\beta$ there is a separable preliminary Fell
+   algebra of Pedersen length $\beta$ (Theorem 3.24 of {cite}`LupiniSpectralRanks2026`).
+3. If $\operatorname{rk}_P(A)=1$, then $q(A)=0$
+   (Proposition 3.20 of {cite}`LupiniSpectralRanks2026`).
+:::
+
+:::{prf:proof}
+Item (1) is {prf:ref}`prop-spr-rank-pairs`, item (2) is
+{prf:ref}`thm-spr-fell-arbitrary-pedersen`, and item (3) is
+{prf:ref}`prop-spr-ra-low`.
+:::
+
+*Proof summary.* Necessity in (1) is {prf:ref}`prop-la-spr-basic`(3) and
+{prf:ref}`thm-la-spr-values`(1). One-point compactifications of sums of weighted
+compacta give a compact metrisable weighted space of each rank $\omega\alpha+n$, and
+the algebra of compact operators on the Hilbert module of
+{prf:ref}`ex-hilbert-module-dimensions` realises its weight as the dimension
+function of a Fell algebra $B_\beta$ of ranks $(1,\beta)$; sums $D_\rho\oplus B_\beta$ with
+algebras $D_\rho$ of ranks $(\rho,\rho)$ realise every pair. For (3), an algebra of
+Pedersen rank one is commutative, so $\operatorname{Inn}(A)$ is trivial and
+$\operatorname{Aut}(A)/\operatorname{Inn}(A)$ is a Polish group.
+
+:::{prf:corollary} Liminary Fell ranks, Corollary 3.35 of {cite}`LupiniSpectralRanks2026`
 :label: cor-spr-liminary-fell-ranks
 
 The Fell ranks of nonzero separable liminary C*-algebras are exactly
@@ -3467,7 +3222,6 @@ the members of $\mathcal F$.
 :::
 
 :::{prf:proof}
-
 {prf:ref}`prop-spr-possible-fell-necessary` gives the restriction.
 The preliminary algebras $D_\rho$ are liminary and realise every
 $\rho\in\mathcal F$.
@@ -3475,7 +3229,7 @@ $\rho\in\mathcal F$.
 
 Thus the only nonzero Fell rank at most $\omega$ is one.
 
-:::{prf:remark} The zero algebra
+:::{prf:remark} The zero algebra, Remark 3.36 of {cite}`LupiniSpectralRanks2026`
 :label: rem-spr-zero
 
 Our classification excludes the zero algebra. With the empty-spectrum
@@ -3494,7 +3248,7 @@ argument then converts the remaining continuous-trace obstruction into
 an inverse-limit difference subgroup. This gives the full endpoint
 restriction in that class and disposes of the small Pedersen ranks.
 
-:::{prf:theorem} Multiplier low-complexity restriction
+:::{prf:theorem} Multiplier low-complexity restriction, Theorem 4.1 of {cite}`LupiniSpectralRanks2026`
 :label: thm-spr-low-complexity
 
 If $A$ is a separable preliminary algebra and $\operatorname{Inn}(A)$ is $\Sigma^0_3$ in
@@ -3503,7 +3257,6 @@ implies $r(A)=1$.
 :::
 
 :::{prf:proof}
-
 We use the following precise nonunital form of the multiplier
 derivation dichotomy (Theorems 8.1, 8.2 and 8.18 of {cite}`LupiniDerivationLength2026`):
 if some derivation of a separable C*-algebra is not implemented by a
@@ -3549,7 +3302,7 @@ coset relations. Applying (Theorem 6.11, draft of 2 September 2026 of {cite}`Ber
 Theorem 13 of {cite}`LupiniCorrigendum2026` proves the restriction.
 We retain the direct proof to exhibit the nonstable implementing data.
 
-:::{prf:theorem}
+:::{prf:theorem} Theorem 4.2 of {cite}`LupiniSpectralRanks2026`
 :label: thm-spr-ct-thm-ct
 
 Let $A$ be any separable continuous-trace C*-algebra. Then
@@ -3565,7 +3318,6 @@ assumption is required.
 :::
 
 :::{prf:proof}
-
 We adapt the construction of Theorem 6.11, draft of 2 September 2026 of {cite}`BergfalkLupiniPanagiotopoulos2026`; only its one-sided reduction is needed.
 Let $X$ be the spectrum, let $X_n$ be a compact exhaustion with
 $X_n\subseteq\operatorname{int}X_{n+1}$, and set $A_n=A|_{X_n}$.
@@ -3677,7 +3429,7 @@ is classifiable by countable structures. {prf:ref}`lem-spr-ds-lem-cs` proves
 the conclusion.
 :::
 
-:::{prf:remark}
+:::{prf:remark} Remark 4.3 of {cite}`LupiniSpectralRanks2026`
 :label: rem-spr-continuous-trace-and-the-low-endpoints
 
 Surjectivity of $q$ is neither claimed nor used. In particular, the proof
@@ -3688,7 +3440,7 @@ on actual implementing data, so its multiplicative identity follows
 from centrality of the transition scalars.
 :::
 
-:::{prf:remark} Comparison with the cited companion version
+:::{prf:remark} Comparison with the cited companion version, Remark 4.4 of {cite}`LupiniSpectralRanks2026`
 :label: rem-spr-companion-conflict
 
 {prf:ref}`thm-spr-ct-thm-ct` corrects the claim, following (Corollary 8.5 of {cite}`LupiniDerivationLength2026`), that a separable
@@ -3708,7 +3460,7 @@ The qualitative classifiability result and the degree-two example
 cited from that draft remain valid inputs.
 :::
 
-:::{prf:example} A stable half-stage
+:::{prf:example} A stable half-stage, Example 4.5 of {cite}`LupiniSpectralRanks2026`
 :label: ex-spr-stable-half
 
 Let $X$ be the mapping telescope of the degree-two maps
@@ -3737,7 +3489,7 @@ gives $q(A)=\tfrac12$. Thus stability does allow the half-stage
 $\tfrac12$.
 :::
 
-:::{prf:corollary}
+:::{prf:corollary} Corollary 4.6 of {cite}`LupiniSpectralRanks2026`
 :label: cor-spr-low-exclusions
 
 The value $\frac12+\varepsilon$ does not occur for a preliminary algebra.
@@ -3745,11 +3497,72 @@ If $p(A)\leq\omega$, then $r(A)=1$ and $q(A)\in\mathcal Q_0$.
 :::
 
 :::{prf:proof}
-
 The first claim follows from {prf:ref}`thm-spr-low-complexity` and
 the continuous-trace theorem. The low dimension-weight proposition
 expresses $A$ as a $c_0$ sum of homogeneous algebras, hence as a
 continuous-trace algebra, proving the second claim.
+:::
+
+:::{prf:theorem} LogicArtificialis, Theorem 4.1, Theorem 4.2, Corollary 4.6, Example 4.5 of {cite}`LupiniSpectralRanks2026`
+:label: thm-la-spr-continuous-trace
+
+1. If $A$ is a separable preliminary algebra and $\operatorname{Inn}(A)$ is a
+   $\boldsymbol\Sigma^0_3$ subset of $\operatorname{Aut}(A)$, then $A$ has continuous
+   trace; in particular $q(A)<1$ implies $\operatorname{rk}_F(A)=1$
+   (Theorem 4.1 of {cite}`LupiniSpectralRanks2026`).
+2. For every separable C*-algebra $A$ with continuous trace,
+   $\ell_{\mathrm{Ph}}(\operatorname{Aut}(A)/\operatorname{Inn}(A))$ is a countable
+   ordinal or a half-stage value $\alpha+\tfrac12$, without any assumption of
+   stability, unitality or constant dimension
+   (Theorem 4.2 of {cite}`LupiniSpectralRanks2026`).
+3. The value $\tfrac12+\varepsilon$ is not the automorphism length of a preliminary algebra,
+   and $\operatorname{rk}_P(A)\leq\omega$ implies $\operatorname{rk}_F(A)=1$ and
+   $q(A)\in\mathcal Q_0$ (Corollary 4.6 of {cite}`LupiniSpectralRanks2026`).
+4. If $X$ is the mapping telescope of the maps $S^1\to S^1$ of degree two and
+   $\mathcal K$ the compact operators on $\ell^2$, then $q(C_0(X,\mathcal K))=\tfrac12$
+   (Example 4.5 of {cite}`LupiniSpectralRanks2026`).
+:::
+
+:::{prf:proof}
+Items (1)–(4) are {prf:ref}`thm-spr-low-complexity` and {prf:ref}`thm-spr-ct-thm-ct`,
+{prf:ref}`cor-spr-low-exclusions` and {prf:ref}`ex-spr-stable-half`.
+:::
+
+*Proof summary.* For (1): if some derivation were not implemented by a
+multiplier, the derivation dichotomy ({prf:ref}`thm-la-der-dichotomy`) would reduce
+$E_0^{\mathbb N}$, which is not reducible to a $\boldsymbol\Sigma^0_3$ equivalence
+relation, to inner equivalence of automorphisms; so every derivation is implemented by
+a multiplier, the Akemann–Pedersen theorem makes $A$ a sum of a continuous-trace
+algebra and simple algebras, and a simple preliminary algebra is a matrix algebra. For (2),
+exhaust the spectrum by compact sets $X_n$; every automorphism in the closure of
+$\operatorname{Inn}(A)$ restricts to an inner automorphism over each $X_n$, because
+the obstruction group of the exact sequence of Phillips and Raeburn
+({prf:ref}`thm-phillips-raeburn`) is countable over a compact space
+(Lemma 0.3 and Theorem 0.8 of {cite}`RaeburnRosenberg1988`). Comparing successive local implementers gives
+central transition scalars, classes in the discrete groups
+$\check H^1(X_n,\mathbb Z)$, and an automorphism is multiplier inner exactly when its
+classes form a coboundary, after which the local implementers glue. This reduces the
+coset relation to a translation action of a non-Archimedean Polish group, which is
+classifiable by countable structures, and the corrigendum to the classification of
+Polishable subgroups then excludes the fractional values with $\varepsilon$. For (4),
+the coboundaries form the $F_\sigma$ subgroup of the sequences $(b_n)$ with
+$\sum_n2^nb_n\in\mathbb Z$ in the $2$-adic integers.
+
+:::{prf:remark}
+:label: rem-la-spr-corrections
+
+{prf:ref}`thm-la-spr-continuous-trace`(2) corrects the assertion, in the version of
+{cite}`LupiniDerivationLength2026` on which
+[](#sec-derivation-automorphism-length) draws, that a separable
+continuous-trace algebra can have inner automorphism group of exact class
+$D(\boldsymbol\Pi^0_2)$, which would give length $\tfrac12+\varepsilon$; part (4)
+corrects the exclusion of the stable value $\tfrac12$ in a draft of Bergfalk, Lupini
+and Panagiotopoulos (Theorem 8.5, draft of 4 August 2026 of {cite}`BergfalkLupiniPanagiotopoulos2026`)
+(Remark 4.4 of {cite}`LupiniSpectralRanks2026`). That inner equivalence of automorphisms of a
+separable continuous-trace algebra is classifiable by countable structures was stated
+in the same draft (Theorem 8.4, draft of 4 August 2026 of {cite}`BergfalkLupiniPanagiotopoulos2026`);
+the proof of {prf:ref}`thm-la-spr-continuous-trace`(2) adapts their comparison for
+stable algebras (Theorem 6.11, draft of 2 September 2026 of {cite}`BergfalkLupiniPanagiotopoulos2026`).
 :::
 
 (sec-spr-real-incidence)=
@@ -3781,7 +3594,7 @@ with precise references below. The weighted families and locally
 compact restriction quotients provide the additional steps needed for
 the strict multiplier application.
 
-:::{prf:lemma} Fréchet terminal $c_0$ obstruction
+:::{prf:lemma} Fréchet terminal $c_0$ obstruction, Lemma 5.1 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-ds-lem-frechet
 
 Let $N\hookrightarrow Y$ be a continuous linear injection of separable
@@ -3794,7 +3607,6 @@ Then $N\notin\Sigma^0_3(Y)$.
 :::
 
 :::{prf:proof}
-
 Suppose that $N\in\Sigma^0_3(Y)$. We first obtain a $G_\delta$
 set $F$ in $Y$ such that $U\subseteq F\subseteq N$ for an intrinsic
 neighbourhood $U$ of zero. Write $N=\bigcup_j B_j$, where each $B_j$
@@ -3839,7 +3651,7 @@ cylinder and gives two points in this inverse image whose difference
 has $p$-seminorm $tp(u_j)\geq t\delta$, a contradiction.
 :::
 
-:::{prf:lemma} Localization forced by additive membership
+:::{prf:lemma} Localization forced by additive membership, Lemma 5.2 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-ds-lem-local
 
 Let $N\hookrightarrow Y$ be a continuous linear injection of separable
@@ -3858,7 +3670,6 @@ space $C(K,\mathbb R)/\overline{I|_K}$.
 :::
 
 :::{prf:proof}
-
 Obtain $F$ and $U$ by the same regularization, and choose $p,r$ with
 $\{p<r\}\subseteq U$. Put $V=\ker p$ and $L=\overline V^Y$.
 The set $F\cap L$ is dense $G_\delta$ in $L$, so its differences
@@ -3875,7 +3686,7 @@ The quotient by the kernel of $p_K$ is consequently the displayed
 Banach quotient, with its quotient norm.
 :::
 
-:::{prf:theorem}
+:::{prf:theorem} Theorem 5.3 of {cite}`LupiniSpectralRanks2026`
 :label: thm-spr-ds-thm-frechetgauge
 
 Let $N\hookrightarrow Y$ be a continuous injective linear map between
@@ -3903,7 +3714,6 @@ intrinsic seminorms $g_n|_N$.
 :::
 
 :::{prf:proof}
-
 Each $C_n$ is closed, balanced and convex; their sequence is
 decreasing. Its gauge has closed sublevel sets
 $\{y:g_n(y)\leq r\}=rC_n$ for $r>0$, by scaling and closedness.
@@ -3945,7 +3755,7 @@ closed-set approximation, gives $H=s^N_1(Y)$. Uniqueness of the
 Polishable topology gives the asserted canonical topology.
 :::
 
-:::{prf:lemma} Closed-subgroup localisation
+:::{prf:lemma} Closed-subgroup localisation, Lemma 5.4 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-ds-lem-grouplocal
 
 Let $M\leq Y$ be a Polishable subgroup of a Polish group and suppose
@@ -3955,7 +3765,6 @@ $V\leq M$ contained in $U$ is closed in $Y$.
 :::
 
 :::{prf:proof}
-
 The Vaught regularization used in {prf:ref}`lem-spr-ds-lem-local` works for
 Polish groups and yields a $G_\delta$ set $F\subseteq Y$ with
 $U\subseteq F\subseteq M$. Put $L=\overline V^{\,Y}$. The set
@@ -3997,7 +3806,7 @@ Ben Yaacov's topometric Urysohn theorem (Theorem 1.6 of {cite}`BenYaacov2013`), 
 topometric space $(K,d_F)$; the metric topology is discrete and
 refines the compact topology. The statement permits infinite distance.
 
-:::{prf:lemma} Two compact graph facts
+:::{prf:lemma} Two compact graph facts, Lemma 5.5 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-co-graphfacts
 
 Let $R$ be an equivalence relation on $K$ and $Q=\overline R$.
@@ -4045,7 +3854,7 @@ Continuous $R$-invariance and continuous $Q$-invariance coincide,
 so $T_Q$ has the same kernel $I$. Write
 $N_Q=T_QC(K)$ and $P_Q=\overline{N_Q}^{\,C(Q)}$.
 
-:::{prf:theorem} Increasing-incidence obstruction
+:::{prf:theorem} Increasing-incidence obstruction, Theorem 5.6 of {cite}`LupiniSpectralRanks2026`
 :label: thm-spr-co-obstruction
 
 If $N_Q\ne P_Q$, there exist nonnegative $v_j\in C(K)$ and
@@ -4062,7 +3871,6 @@ Consequently $N\in\Sigma^0_3(Y)$ implies $N_Q=P_Q$.
 :::
 
 :::{prf:proof}
-
 We recall the four-step argument of
 Theorem 5.5 of {cite}`LupiniCartanLength2026`, making the positive extension
 in the fibre step explicit. We prove the geometric assertion by
@@ -4213,7 +4021,7 @@ for finite scalar sums. {prf:ref}`lem-spr-ds-lem-frechet` therefore gives
 $N\notin\Sigma^0_3(Y)$, as required.
 :::
 
-:::{prf:lemma} Closed-ball path gauge
+:::{prf:lemma} Closed-ball path gauge, Lemma 5.7 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-co-pathgauge
 
 Let $F$ be a compact reflexive symmetric relation, let
@@ -4230,7 +4038,6 @@ $N$ is $W_F(c)/2$, with infinite values allowed.
 :::
 
 :::{prf:proof}
-
 This is Lemma 5.7 of {cite}`LupiniCartanLength2026`.
 Uniform limits of gradients are antisymmetric and have zero
 sums on finite cycles. The closure of the intrinsic quotient
@@ -4263,7 +4070,7 @@ gradient this gauge is
 $\tfrac12\sup_{\operatorname{Eq}(F)}|f(x)-f(y)|$.
 :::
 
-:::{prf:corollary} All-stage compact incidence collapse
+:::{prf:corollary} All-stage compact incidence collapse, Corollary 5.8 of {cite}`LupiniSpectralRanks2026`
 :label: cor-spr-co-compactcollapse
 
 Let $F\subseteq K^2$ be compact, reflexive and symmetric, put
@@ -4274,11 +4081,9 @@ $$
  N\in\Sigma^0_3(s_\alpha^N(P_F))
                  \quad\Longrightarrow\quad s_{\alpha+1}^N(P_F)=N.
 $$
-
 :::
 
 :::{prf:proof}
-
 We use the relation tower of Proposition 5.8 and
 Corollary 5.9 of {cite}`LupiniCartanLength2026`. For clarity, its canonical
 relation model is as follows:
@@ -4323,7 +4128,7 @@ family theorem therefore gives $N_{Q_\lambda}=P_{Q_\lambda}$,
 which is precisely $H_{\lambda+1}=N$.
 :::
 
-:::{prf:corollary} Weighted compact incidence families
+:::{prf:corollary} Weighted compact incidence families, Corollary 5.9 of {cite}`LupiniSpectralRanks2026`
 :label: cor-spr-co-weightedcollapse
 
 Let $R_{n,m}\subseteq K^2$ be compact symmetric relations, let
@@ -4342,11 +4147,9 @@ $$
  N\in\Sigma^0_3(s_\alpha^N(P_w))
              \quad\Longrightarrow\quad s_{\alpha+1}^N(P_w)=N.
 $$
-
 :::
 
 :::{prf:proof}
-
 Enumerate the relations into increasing finite unions $F_l$,
 adding the diagonal. They can be chosen to contain $R_{n,m}$
 whenever $n\leq l$ and $m\leq L(n,l)$, where $L(n,l)\geq l$
@@ -4428,7 +4231,7 @@ Let $Y$ be the completion of $N$ for the incidence seminorms
 $\|T_{F_n}f\|_\infty$. This is a Hausdorff separable Fréchet
 space. Its dense intrinsic subgroup is $N$.
 
-:::{prf:lemma} Relaxed local gauge
+:::{prf:lemma} Relaxed local gauge, Lemma 5.10 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-ri-localgauge
 
 Let $K\subseteq X$ be compact and let $C_K$ be the closure in $Y$
@@ -4444,7 +4247,6 @@ inside $K^2$.
 :::
 
 :::{prf:proof}
-
 For necessity, take an $R$-path with endpoints $x,y\in K$;
 intermediate vertices may lie outside $K$. Its edges
 lie in some $F_n$. Convergence in $Y$ implies convergence of its
@@ -4504,7 +4306,7 @@ $t$, giving the upper bound in {eq}`eq-spr-part6-eq`. The final statement follow
 from continuity of $f|_K$.
 :::
 
-:::{prf:proposition} Preservation of incidence presentations
+:::{prf:proposition} Preservation of incidence presentations, Proposition 5.11 of {cite}`LupiniSpectralRanks2026`
 :label: prop-spr-ri-localstages
 
 Every canonical Solecki stage of $N$ in $Y$ is the completion of
@@ -4515,11 +4317,9 @@ compact-open incidence completion on
 $$
                          Q=\overline{\operatorname{Eq}(E)}^{X^2}.
 $$
-
 :::
 
 :::{prf:proof}
-
 Use {prf:ref}`thm-spr-ds-thm-frechetgauge`: the first Solecki stage is the
 completion of $N$ for the relaxed gauges of the increasing
 intrinsic seminorm balls $p_{K_n}$. {prf:ref}`lem-spr-ri-localgauge` identifies
@@ -4553,7 +4353,7 @@ dense. Its completion is exactly the limit stage. Transfinite
 induction proves the assertion.
 :::
 
-:::{prf:lemma} Localized quotient seminorm
+:::{prf:lemma} Localized quotient seminorm, Lemma 5.12 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-ri-localquotient
 
 Adopt the notation of [](#sec-spr-locally-compact-incidence-spaces), and let $K\subseteq X$ be compact.
@@ -4577,7 +4377,6 @@ Consequently $Y/V$ is a weighted compact incidence completion.
 :::
 
 :::{prf:proof}
-
 The restriction map $C(X)\to C(K)$ is a continuous surjective
 linear map of Fréchet spaces, by Tietze and the open mapping
 theorem. Its composite with the quotient by $J$ has kernel
@@ -4609,7 +4408,7 @@ that their common kernel on $C(K)$ is exactly $J$.
 Thus this is precisely the weighted completion considered above.
 :::
 
-:::{prf:theorem} Noncompact real incidence exclusion
+:::{prf:theorem} Noncompact real incidence exclusion, Theorem 5.13 of {cite}`LupiniSpectralRanks2026`
 :label: thm-spr-ri-noncompactexclusion
 
 Let $N\subseteq Y$ be a locally compact real incidence pair as
@@ -4624,7 +4423,6 @@ In particular $Y/N$ has no successor lower fractional phantom length.
 :::
 
 :::{prf:proof}
-
 By {prf:ref}`prop-spr-ri-localstages`, the current stage still has an
 incidence presentation on $X$, with the same intrinsic source
 $C(X)/I$. {prf:ref}`lem-spr-ds-lem-local` says that the assumed $\Sigma^0_3$
@@ -4709,7 +4507,7 @@ $$ (eq-spr-part7-eq-3)
 
 This follows first on intrinsic balls and then by their closure.
 
-:::{prf:lemma} Integral separation at a terminal real chart
+:::{prf:lemma} Integral separation at a terminal real chart, Lemma 6.1 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-ci-sep
 
 If $s_1^B(P)=B$, then the classes in $V/B$ represented by
@@ -4718,7 +4516,6 @@ subgroup consisting of such classes is therefore closed.
 :::
 
 :::{prf:proof}
-
 The intrinsic Banach norm and $p|_B$ are equivalent; choose
 $C\geq1$ with $\|b\|\leq Cp(b)$. For an integer-valued
 $k\in V$, a real $f\in C(K)$, and a Lipschitz one-periodic
@@ -4767,7 +4564,7 @@ $1/(100C)$. Differences have the same gap, proving closedness.
 Here is a version that does not require a global exponential lift
 of the ambient circle group.
 
-:::{prf:proposition} Terminal local chart criterion
+:::{prf:proposition} Terminal local chart criterion, Proposition 6.2 of {cite}`LupiniSpectralRanks2026`
 :label: prop-spr-ci-chart
 
 With the notation of
@@ -4794,7 +4591,6 @@ on every sufficiently small intrinsic ball.
 :::
 
 :::{prf:proof}
-
 First the real weighted first stage must be $B$. Otherwise the
 weighted incidence obstruction in [](#sec-spr-real-incidence)
 supplies nonnegative $v_j\in C(K)$ with
@@ -4878,7 +4674,7 @@ differences, and every endpoint evaluation is controlled by its
 positive-weight coordinate. Hence $M\in\Sigma^0_3(G_w)$
 implies $s_1^M(G_w)=M$.
 
-:::{prf:lemma} First compact circle stage
+:::{prf:lemma} First compact circle stage, Lemma 6.3 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-ci-compactstage
 
 Put $R=\operatorname{Eq}(\bigcup_{n,m}R_{n,m})$ and $Q=\overline R^{K^2}$.
@@ -4887,7 +4683,6 @@ group $M$ for $q_Q$.
 :::
 
 :::{prf:proof}
-
 Let $C_\epsilon$ be the closure in $G_w$ of an intrinsic circle
 ball of radius $\epsilon$. Finite-path multiplication shows
 
@@ -4939,7 +4734,7 @@ Continuous invariance is unchanged by equivalence and
 topological closure, so the intrinsic group remains $M$.
 :::
 
-:::{prf:theorem} Compact weighted circle exclusion
+:::{prf:theorem} Compact weighted circle exclusion, Theorem 6.4 of {cite}`LupiniSpectralRanks2026`
 :label: thm-spr-ci-compact
 
 For every countable $\alpha$,
@@ -4953,7 +4748,6 @@ Thus no successor lower fractional phantom length occurs.
 :::
 
 :::{prf:proof}
-
 At the original stage use {prf:ref}`prop-spr-ci-chart`.
 {prf:ref}`lem-spr-ci-compactstage` makes the first stage ordinary compact
 circle incidence. Repeating it handles successors. At a countable
@@ -4993,7 +4787,7 @@ recursively: at a successor take the compact-open relations on
 $\overline{\operatorname{Eq}(\cup_nF_{\alpha,n})}^{X^2}$, and at a limit
 combine a countable cofinal collection of earlier families.
 
-:::{prf:lemma} One-sided stage comparisons
+:::{prf:lemma} One-sided stage comparisons, Lemma 6.5 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-ci-sandwich
 
 At every countable stage there are continuous homomorphisms
@@ -5008,7 +4802,6 @@ respectively. Neither map is asserted to be surjective.
 :::
 
 :::{prf:proof}
-
 At stage zero exponentiation is continuous in every compact
 incidence seminorm, hence extends from $N_X$ to $P_X$; its image
 lies in $G_X$ by density. The identity gives the other map.
@@ -5053,7 +4846,7 @@ At a countable limit, the projective topology supplies all the
 cofinal earlier maps, hence their combined incidence map.
 :::
 
-:::{prf:theorem} Locally compact circle exclusion
+:::{prf:theorem} Locally compact circle exclusion, Theorem 6.6 of {cite}`LupiniSpectralRanks2026`
 :label: thm-spr-ci-local
 
 For every countable $\alpha$,
@@ -5068,7 +4861,6 @@ fractional phantom length.
 :::
 
 :::{prf:proof}
-
 Closed-subgroup localisation supplies a compact $K\subseteq X$
 such that the kernel $W$ of
 
@@ -5143,7 +4935,7 @@ returns the asserted collapse to $G_\alpha$.
 The relative additive test excludes every successor lower fractional value.
 :::
 
-:::{prf:theorem} Transfer from initial one-sided comparisons
+:::{prf:theorem} Transfer from initial one-sided comparisons, Theorem 6.7 of {cite}`LupiniSpectralRanks2026`
 :label: thm-spr-ci-transfer
 
 Retain the locally compact space, compact relations, intrinsic real
@@ -5167,7 +4959,6 @@ In particular this cover has no successor lower fractional length.
 :::
 
 :::{prf:proof}
-
 The proof of {prf:ref}`lem-spr-ci-sandwich` uses at stage zero only the two
 maps in {eq}`eq-spr-part7-eq-12`. Starting with those maps constructs continuous maps
 from the real canonical stage to $s_\alpha^{M_X}(Q)$ and from
@@ -5239,7 +5030,7 @@ No continuity of $j$ for the primitive topology is asserted.
 Let $F=C(K)$, identified with the uniform closure in
 $\ell^\infty(X)$ of the Boolean step functions.
 
-:::{prf:lemma} Continuous weights and the locally compact part
+:::{prf:lemma} Continuous weights and the locally compact part, Lemma 7.1 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-st-weights
 
 For every $a\in A$, the function $x\mapsto\|a_x\|$ extends
@@ -5259,11 +5050,9 @@ completion of $U(F)$ is
 $$
                          S=C(K_*,\mathbb T).
 $$
-
 :::
 
 :::{prf:proof}
-
 For $a\in\mathcal D$, finite rational step approximations using
 the displayed level sets converge uniformly to the norm function.
 For arbitrary $a$, use
@@ -5308,7 +5097,7 @@ belongs to $U(C(K))$ and has weighted error at most $2\epsilon$.
 (sec-spr-reconstructing-a-phase-from-multiplier-norm-data)=
 ### Reconstructing a phase from multiplier norm data
 
-:::{prf:lemma} Weighted scalar reconstruction
+:::{prf:lemma} Weighted scalar reconstruction, Lemma 7.2 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-st-reconstruction
 
 Let $u\in U(M(A))$, let $t:X\to\mathbb T$ be any scalar field, and
@@ -5329,7 +5118,6 @@ In particular every central multiplier unitary belongs to $S$.
 :::
 
 :::{prf:proof}
-
 For $\lambda\in\{1,-1,i,-i\}$, the element
 $(u-\lambda)h$ belongs to $A$. Its fibre norm therefore extends
 to a continuous function $N_\lambda$ on $K$. Define, on $K_*$,
@@ -5420,7 +5208,7 @@ dense family in $A$ embed it in a countable product of separable
 spaces. Thus $U_A S$ is separable and its closure $V$ is a
 Polish group.
 
-:::{prf:theorem} Strict scalar cover
+:::{prf:theorem} Strict scalar cover, Theorem 7.3 of {cite}`LupiniSpectralRanks2026`
 :label: thm-spr-st-cover
 
 Conjugation gives a continuous injective homomorphism
@@ -5448,7 +5236,6 @@ pointclasses. The group $V/U_A$ is abelian.
 :::
 
 :::{prf:proof}
-
 The only nonformal issue for {eq}`eq-spr-part8-eq-6` is its scalar kernel. If
 $t\in V$ acts trivially on $A$, irreducibility makes each $t_x$
 scalar. Choose $u_n\in U_A$ and $s_n\in S$ such that
@@ -5492,7 +5279,7 @@ The upper regularization is upper semicontinuous, and the lower
 regularization is lower semicontinuous. Multiplication by the
 scalar field $f$ is understood in the full fibre product.
 
-:::{prf:lemma} Finite multiplier partitions
+:::{prf:lemma} Finite multiplier partitions, Lemma 7.4 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-st-partition
 
 Let $B$ be a separable C*-algebra and let ideals $J_1,\ldots,J_l$
@@ -5501,7 +5288,6 @@ such that $\sum_i e_i=1$ and $e_iB\subseteq J_i$.
 :::
 
 :::{prf:proof}
-
 For two ideals, Chinese remainders give the surjection
 $B\to B/J_1\oplus B/J_2$. The noncommutative Tietze theorem
 extends this to a surjection of multiplier algebras. Lift the
@@ -5525,7 +5311,7 @@ The factor $\tfrac12$ in the following distance formula has the same
 oscillation interpretation as the classical function-algebra distance
 principle (Section 4, Lemma 1, p. 208 of {cite}`MarshallOFarrell1979`).
 
-:::{prf:lemma} Unweighted multiplier scalar distance
+:::{prf:lemma} Unweighted multiplier scalar distance, Lemma 7.5 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-st-unweighted
 
 For a bounded real $f$ on the primitive spectrum of any separable
@@ -5541,7 +5327,6 @@ $\|b\|\leq\|f\|_\infty$.
 :::
 
 :::{prf:proof}
-
 Write the right side as $o$, fix $r>o$, and choose a sufficiently
 fine finite grid of centres $c_i$ in $[-\|f\|_\infty,\|f\|_\infty]$.
 The open sets
@@ -5571,7 +5356,7 @@ $\|b_x-t\|\leq d$. Apply this to the two extreme cluster
 values to get $f^*(x)-f_*(x)\leq2d$.
 :::
 
-:::{prf:theorem} Weighted multiplier scalar distance
+:::{prf:theorem} Weighted multiplier scalar distance, Theorem 7.6 of {cite}`LupiniSpectralRanks2026`
 :label: thm-spr-st-weightedreal
 
 For every bounded real function $f$ on $X$,
@@ -5587,7 +5372,6 @@ is claimed.
 :::
 
 :::{prf:proof}
-
 For necessity fix an approximant with error at most $d$.
 If $t$ is a neighbourhood cluster value of $f$ at $x$, lower
 semicontinuity of the norm of $(a-t)h\in A$ gives
@@ -5672,7 +5456,7 @@ strict limit in {eq}`eq-spr-part8-eq-16` gives $\|(f1-a)h\|\leq cr$.
 Let $c\downarrow1$ and $r\downarrow O_h(f)$ to prove {eq}`eq-spr-part8-eq-13`.
 :::
 
-:::{prf:lemma} Uniformly small scalar logarithms
+:::{prf:lemma} Uniformly small scalar logarithms, Lemma 7.7 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-st-smalllogs
 
 Fix $0<a<\pi$. There is $L_a<\infty$ such that every bounded
@@ -5688,7 +5472,6 @@ as the weighted real scalar distance.
 :::
 
 :::{prf:proof}
-
 Choose a real Lipschitz function $\chi$ on $\mathbb T$, for its chord
 metric, satisfying $\chi(e^{it})=t$ for $|t|\leq a$, and let
 $L_a$ be a Lipschitz constant. For each such $t$, the divided
@@ -5716,7 +5499,7 @@ gives $q_h(e^{ib}-e^{if})\leq q_h(b-f1)$. Taking the
 infimum over $b$ proves the second inequality.
 :::
 
-:::{prf:proposition} Compact weighted Stone relations
+:::{prf:proposition} Compact weighted Stone relations, Proposition 7.8 of {cite}`LupiniSpectralRanks2026`
 :label: prop-spr-st-stonerelations
 
 For $x\in X$ put
@@ -5747,7 +5530,6 @@ seminorm on the locally compact Stone space.
 :::
 
 :::{prf:proof}
-
 The compact neighbourhood closures have the finite intersection
 property. Lower semicontinuity of $x\mapsto\|h_x\|$ implies
 $w\geq\|h_x\|$ on their intersection. Since $\|h_x\|>0$,
@@ -5767,7 +5549,7 @@ $2^{-m}\leq\|h_x\|$, giving the other inequality. Taking the
 closure in {eq}`eq-spr-part8-eq-17` does not change the supremum for continuous $f$.
 :::
 
-:::{prf:remark} Bounded charts
+:::{prf:remark} Bounded charts, Remark 7.9 of {cite}`LupiniSpectralRanks2026`
 :label: rem-spr-bounded-charts
 
 The weighted distance theorem applies to bounded real functions.
@@ -5788,7 +5570,7 @@ by taking point-norm limits on each ideal, for the automorphisms
 and their inverses. Thus it induces an automorphism of each
 matrix fibre.
 
-:::{prf:proposition} The cover is a $\Pi^0_3$ subgroup
+:::{prf:proposition} The cover is a $\Pi^0_3$ subgroup, Proposition 7.10 of {cite}`LupiniSpectralRanks2026`
 :label: prop-spr-st-roofpi3
 
 The subgroup $H$ is $\Pi^0_3$ in $G$. In particular the identity
@@ -5802,7 +5584,6 @@ The inclusion is all that will be needed; equality is not asserted.
 :::
 
 :::{prf:proof}
-
 For $g,g'\in G$, choose arbitrary fibre implementers $u_x,v_x$
 and define
 
@@ -5894,7 +5675,7 @@ Let $P$ be the real incidence completion of
 $C(K_*,\mathbb R)/I$ for $\|\delta_{R_m}f\|_\infty$, and let $C$
 be the corresponding circle incidence completion.
 
-:::{prf:lemma} The intrinsic scalar kernel
+:::{prf:lemma} The intrinsic scalar kernel, Lemma 7.11 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-st-scalarkernel
 
 The group $J$ consists exactly of the continuous circle functions
@@ -5903,7 +5684,6 @@ and real and imaginary parts of members of $J$ belong to $I$.
 :::
 
 :::{prf:proof}
-
 Suppose $s\in S$, $u\in U_A$, and $q_h(s-u)<\eta$.
 For $x\in X$ and $t\in s(K_x)$ choose a net $x_i\to x$
 such that $s(j(x_i))\to t$. Such a net exists by the definition
@@ -5937,7 +5717,7 @@ and $\Im s$ are scalar multipliers, and $s\in J$.
 This also proves the final assertions, directly from invariance.
 :::
 
-:::{prf:lemma} Spectral cutoff exponential comparison
+:::{prf:lemma} Spectral cutoff exponential comparison, Lemma 7.12 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-st-cutoffexp
 
 Exponentiation extends to a continuous homomorphism $P\to Q$.
@@ -5946,7 +5726,6 @@ to the identity on the intrinsic circle source $M$.
 :::
 
 :::{prf:proof}
-
 We first prove continuity of exponentiation from the real
 incidence source into $Q$. Fix $\epsilon,\delta>0$, with
 $3\epsilon<1$, and choose $m$ so that $2^{-m}<\epsilon$.
@@ -6032,7 +5811,7 @@ of $s_1^N(G)$. A norm bound on a real implementer may depend on the
 individual source element. The continuity estimate will instead use
 a fixed positive spectral cutoff, followed by exponentiation.
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 8.1 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-gd-goldstine
 
 Let $A$ be a separable C*-algebra, let $h\in A_+$, and suppose that
@@ -6057,7 +5836,6 @@ $\|ha_j\|$ and $\|hb\|$.
 :::
 
 :::{prf:proof}
-
 Give the real Banach space $A_{\rm sa}$ the equivalent norm
 
 $$
@@ -6109,7 +5887,7 @@ approximation on that dense sequence implies point-norm
 convergence on all of $A$.
 :::
 
-:::{prf:corollary}
+:::{prf:corollary} Corollary 8.2 of {cite}`LupiniSpectralRanks2026`
 :label: cor-spr-gd-exponential
 
 Under the hypotheses of {prf:ref}`lem-spr-gd-goldstine`, for every $t\in\mathbb R$
@@ -6126,7 +5904,6 @@ fixed compact interval, in each point-norm test.
 :::
 
 :::{prf:proof}
-
 Put $D_j=\operatorname{ad}(ia_j)$. We have $D_j\to\delta$ pointwise and
 
 $$
@@ -6149,7 +5926,7 @@ The left bound follows by adjoints. The same argument works
 with $-t$, so inverses converge as well.
 :::
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 8.3 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-gd-central-stone
 
 Let $X=\operatorname{Prim}(A)$, let $\mathcal B$ be a Boolean algebra
@@ -6169,11 +5946,9 @@ $$
 \left\|\sum_{i=1}^l a_i\iota(g_i)\right\|
    =\sup_{x\in X}\left\|\sum_{i=1}^l (a_i)_x g_i(j(x))\right\|.
 $$ (eq-spr-part10-eq-6)
-
 :::
 
 :::{prf:proof}
-
 For an open $U\subseteq X$, write $I_U$ for its ideal and
 $z_U\in Z(A^{**})$ for the support projection, so
 $I_U^{**}=z_UA^{**}$. The correspondence preserves finite unions
@@ -6223,7 +5998,7 @@ $T_Y\to Y$ is open as a pullback of the open quotient
 $V\to H$, and $N$ is dense in $Y$; points over $N$ map
 precisely into $M$ after quotienting by $U_A$.
 
-:::{prf:theorem} Real first-stage factorization
+:::{prf:theorem} Real first-stage factorization, Theorem 8.4 of {cite}`LupiniSpectralRanks2026`
 :label: thm-spr-br-realfirstfactor
 
 Exponentiation on the intrinsic source extends to a continuous
@@ -6239,7 +6014,6 @@ canonical automorphism stage.
 :::
 
 :::{prf:proof}
-
 We prove continuity on $B$ for the weaker incidence topology;
 completion then gives {eq}`eq-spr-part10-eq-12`. Let a neighbourhood of the identity
 in $Q_Y$ be given. By the quotient topology it suffices to find
@@ -6345,7 +6119,7 @@ The source homomorphism kills $I$ and extends uniquely to $P$,
 since $Q_Y$ is a complete Polish abelian group.
 :::
 
-:::{prf:corollary} Additive collapse after the first stage
+:::{prf:corollary} Additive collapse after the first stage, Corollary 8.5 of {cite}`LupiniSpectralRanks2026`
 :label: cor-spr-br-firstcollapse
 
 For every countable ordinal $\alpha$,
@@ -6361,11 +6135,9 @@ $$
 N\in\Sigma^0_3(s_\beta^N(G))
              \quad\Longrightarrow\quad s_{\beta+1}^N(G)=N.
 $$ (eq-spr-part10-eq-16)
-
 :::
 
 :::{prf:proof}
-
 {prf:ref}`thm-spr-br-realfirstfactor` and the continuous map $Q_Y\to C$
 satisfy exactly the initial-comparison hypotheses of
 {prf:ref}`thm-spr-ci-transfer`.
@@ -6389,7 +6161,7 @@ for positive finite $\beta$, and $\alpha=\beta$ for infinite
 $\beta$. The same identity with $\alpha+1$ proves {eq}`eq-spr-part10-eq-16`.
 :::
 
-:::{prf:corollary} All successor lower fractional values are excluded
+:::{prf:corollary} All successor lower fractional values are excluded, Corollary 8.6 of {cite}`LupiniSpectralRanks2026`
 :label: cor-spr-br-alllower
 
 For every nonzero separable preliminary C*-algebra, including nonunital
@@ -6403,7 +6175,6 @@ for a countable successor ordinal $\sigma$.
 :::
 
 :::{prf:proof}
-
 Write $\sigma=\beta+1$. The corrected phantom-length test
 requires $N\in\Sigma^0_3(s_\beta^N(G))$ together with
 $s_{\beta+1}^N(G)\ne N$. If $\beta>0$, this contradicts
@@ -6441,7 +6212,7 @@ nullhomotopy: it lifts to the loop
 $\operatorname{diag}(z,z^{-1})$ in $\operatorname{SU}(2)\cong S^3$.
 Fix one such based nullhomotopy once and for all.
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 9.1 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-hg-dual
 
 Let $A$ be a countable torsion-free abelian group and
@@ -6458,7 +6229,6 @@ character $\chi_a:K\to\mathbb T$, $\chi_a(x)=x(a)$.
 :::
 
 :::{prf:proof}
-
 Write $A=\bigcup_j A_j$, where the $A_j$ are finitely generated subgroups.
 They are free abelian. Every character of $A_j$ extends to $A_{j+1}$,
 since $\mathbb T$ is divisible (equivalently, solve the finite diagonal integer
@@ -6473,7 +6243,7 @@ now gives the two formulas. The character representatives and
 naturality are already true on each finite torus and pass to the limit.
 :::
 
-:::{prf:theorem}
+:::{prf:theorem} Theorem 9.2 of {cite}`LupiniSpectralRanks2026`
 :label: thm-spr-hg-transport
 
 Let
@@ -6518,7 +6288,6 @@ are respectively $1$ and $2$.
 :::
 
 :::{prf:proof}
-
 The inverse limit $L=\varprojlim A_n$ is a closed subgroup of a
 countable product of countable discrete groups, hence is non-Archimedean
 Polish. The reduction map $L\to B$ is a continuous homomorphism with
@@ -6611,7 +6380,7 @@ homogeneity.
 (sec-spr-exact-transport-of-the-canonical-filtration)=
 ### Exact transport of the canonical filtration
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 9.3 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-hg-exact
 
 Suppose $\pi:G\to B$ is a continuous surjective homomorphism of Polish
@@ -6629,7 +6398,6 @@ is the same. In particular their phantom lengths agree.
 :::
 
 :::{prf:proof}
-
 Put $K=\ker\pi$. The map
 $(b,k)\mapsto s(b)k$ is a homeomorphism from $B\times K$ onto $G$.
 Its multiplication is expressed using the continuous conjugation action
@@ -6666,7 +6434,7 @@ ambiguity remains.
 (sec-spr-towers-realising-iterated-convergence)=
 ### Towers realising iterated convergence
 
-:::{prf:definition}
+:::{prf:definition} Section 9.3, before Theorem 9.4 of {cite}`LupiniSpectralRanks2026`
 :label: def-spr-row-forest
 
 A *row forest* is a countable set of nodes partitioned into leaves
@@ -6684,7 +6452,7 @@ is eventually constant with value its parent, and the designated roots
 are zero. Node values, if they exist, are unique, by induction on rank.
 :::
 
-:::{prf:theorem}
+:::{prf:theorem} Theorem 9.4 of {cite}`LupiniSpectralRanks2026`
 :label: thm-spr-hg-forest
 
 For every row forest $T$ with countably infinitely many leaves,
@@ -6693,7 +6461,6 @@ inverse-limit image is exactly $H_T$.
 :::
 
 :::{prf:proof}
-
 Enumerate the leaves, rows, and designated roots. Let $E_n$ consist
 of the first $n$ whole rows, the first $n$ leaves, and the first $n$
 designated roots. Each row is topologized as a convergent sequence
@@ -6800,7 +6567,7 @@ We use its corrected Solecki-stage calculation as the foundational
 input stated in [](#sec-spr-solecki); the row forests and the
 associated towers are fully specified here.
 
-:::{prf:proposition} The homogeneous length spectrum
+:::{prf:proposition} The homogeneous length spectrum, Proposition 9.5 of {cite}`LupiniSpectralRanks2026`
 :label: prop-spr-hg-spectrum
 
 Let $\alpha=1+\lambda+n$ and $\rho=\lambda+n$, where $\lambda$ is zero
@@ -6824,7 +6591,6 @@ $\rho+\tfrac12$ occurs at rank pair $(1,2)$.
 :::
 
 :::{prf:proof}
-
 The forest identifications were just given. The corrected calculation
 in JEMS Theorems 8.11–8.12, with the corrected subscripts in Section 4.1
 of its corrigendum, gives the indicated ranks. The correction replaces
@@ -6863,7 +6629,7 @@ classes. In particular no inference from the global difference class
 of $Z_\alpha$ to an upper fractional value is being made. The corrected stage computation was given in [](#sec-spr-solecki).
 :::
 
-:::{prf:corollary}
+:::{prf:corollary} Corollary 9.6 of {cite}`LupiniSpectralRanks2026`
 :label: cor-spr-ct-nonsmooth
 
 There is a separable degree-two homogeneous C*-algebra whose
@@ -6872,7 +6638,6 @@ countable structures but are not smoothly classifiable.
 :::
 
 :::{prf:proof}
-
 Choose the homogeneous example with $q=\tfrac12$ from
 {prf:ref}`prop-spr-hg-spectrum`. Its inner subgroup
 is not closed, so its coset relation is not smooth. On the closure of
@@ -6883,6 +6648,46 @@ $\overline{\operatorname{Inn}(A)}$. The coset relation then splits into equality
 the quotient coordinate and the inner-equivalence relation inside that
 closed subgroup. This is still classifiable by countable structures.
 :::
+
+:::{prf:theorem} LogicArtificialis, Proposition 9.5, Corollary 9.6 of {cite}`LupiniSpectralRanks2026`
+:label: thm-la-spr-homogeneous
+
+1. Every value in $\mathcal Q_0$ is the automorphism length of a separable
+   $2$-homogeneous C*-algebra, which has Fell rank $1$ and Pedersen rank $2$
+   (Proposition 9.5 of {cite}`LupiniSpectralRanks2026`).
+2. There is a separable $2$-homogeneous C*-algebra whose automorphisms, up to
+   multiplier-inner equivalence, are classifiable by countable structures but not
+   smoothly classifiable (Corollary 9.6 of {cite}`LupiniSpectralRanks2026`).
+:::
+
+:::{prf:proof}
+Item (1) is {prf:ref}`prop-spr-hg-spectrum`, together with $M_2$ for the value
+$0$, and item (2) is {prf:ref}`cor-spr-ct-nonsmooth`.
+:::
+
+*Proof summary.* Torsion-free integer towers whose reductions modulo two are
+the coordinate restrictions of $\mathbb F_2^{F_n}$, for finite sets $F_n$, are dualised
+to compact connected groups and joined in a proper mapping telescope $X$. The parity
+obstruction to lifting a continuous map $X\to\operatorname{PU}(2)$ to $U(2)$ gives a
+continuous surjection $\Phi$ from the spectrum-fixing automorphisms of $C_0(X,M_2)$
+onto $\mathbb F_2^{\mathbb N}$, with a continuous section, under which
+$\operatorname{Inn}(C_0(X,M_2))$ is the inverse image of the image $H$ of the inverse
+limit of the tower. Choosing the tower from a forest realises as $H$ the
+non-Archimedean subgroups of the JEMS paper on Polishable subgroups, with the
+corrected indices (Theorems 8.11 and 8.12 of {cite}`LupiniJEMS2026`)
+(Section 4.1 of {cite}`LupiniCorrigendum2026`), whose phantom lengths are every ordinal and
+every half-stage value; the section transports all canonical stages. For (2), the
+example of length $\tfrac12$ has a nonclosed, hence nonsmooth, inner subgroup, while
+part (2) of {prf:ref}`thm-la-spr-continuous-trace` reduces its coset relation to a
+non-Archimedean translation relation.
+
+Part (2) answers a question of Lupini (Question 7.1 of {cite}`Lupini2014`): whether the
+automorphisms of some C*-algebra are classifiable by countable structures but not
+concretely classifiable up to unitary equivalence. The preprint notes that the stable
+example of {prf:ref}`thm-la-spr-continuous-trace`(4), with the comparison of
+Bergfalk, Lupini and Panagiotopoulos, already gives an affirmative answer; the
+homogeneous examples keep every irreducible dimension equal to two
+(Section 1.4 of {cite}`LupiniSpectralRanks2026`).
 
 The degree-two nonsmooth classifiable example is already stated in
 Proposition 7.13, draft of 4 August 2026 of {cite}`BergfalkLupiniPanagiotopoulos2026`.
@@ -6940,7 +6745,7 @@ terminal $F_\sigma$ denominator instead has length
 $\lambda+\tfrac12$. These are relative terminal tests; no ambient
 successor additive test is needed for the upper fractional value.
 
-:::{prf:lemma} Closed-ball test
+:::{prf:lemma} Closed-ball test, Lemma 10.1 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-ur-balltest
 
 The subspace $N$ is $F_\sigma$ in $E$ if and only if
@@ -6948,7 +6753,6 @@ $\overline{B_N}^{E}\subseteq N$.
 :::
 
 :::{prf:proof}
-
 The containment gives $N=\bigcup_{j\geq1}j\overline{B_N}^{E}$.
 Conversely, if $N=\bigcup_j F_j$ with $F_j$ closed in $E$, Baire's
 theorem in the Banach topology of $N$ gives
@@ -6966,7 +6770,7 @@ The single-homeomorphism case and the minimal skew-product argument
 are classical (Theorem 14.11, pp. 135–136 of {cite}`GottschalkHedlund1955`).
 We include the short scalar proof.
 
-:::{prf:lemma} Bounded cocycles on a minimal action
+:::{prf:lemma} Bounded cocycles on a minimal action, Lemma 10.2 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-ur-cocycle
 
 Let a countable group $\Gamma$ act minimally on a compact metrizable
@@ -6976,7 +6780,6 @@ with $b(g,x)=f(gx)-f(x)$.
 :::
 
 :::{prf:proof}
-
 The skew action $g(x,t)=(gx,t+b(g,x))$ has a bounded orbit, whose
 closure is compact and invariant. Choose a nonempty minimal compact
 invariant subset $Z$. Its projection onto $K$ is onto. If one fibre
@@ -7029,7 +6832,7 @@ $L(DF)=F(\xi^+)-F(\xi^-)$, and put $N=\ker L$ with the inherited
 norm. Equivalently $N=D(X_0)$, where
 $X_0=\{F:F(\xi^+)=F(\xi^-)\}$.
 
-:::{prf:proposition}
+:::{prf:proposition} Proposition 10.3 of {cite}`LupiniSpectralRanks2026`
 :label: prop-spr-ur-base
 
 The space $N$ is dense in $P$ and is
@@ -7039,7 +6842,6 @@ $\ell_{\operatorname{Ph}}(P/N)=\tfrac12+\varepsilon$.
 :::
 
 :::{prf:proof}
-
 For $g\in P$ define the lower semicontinuous extended seminorm
 
 $$
@@ -7181,7 +6983,7 @@ $$
 
 with the projective topology in the limit case.
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 10.4 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-ur-gapbanach
 
 Every $H_\delta$ is a separable Banach space. For $\eta<\delta$,
@@ -7196,7 +6998,6 @@ Each $E_\delta$ is a separable Fréchet space.
 :::
 
 :::{prf:proof}
-
 Below the top, $H_\delta$ is the closed graph subspace of
 $Z\oplus_\infty c_0\text{-}\bigoplus_J C(J,Y)$ defined by the
 normalisation and increment equations. At the top use the closed
@@ -7219,14 +7020,13 @@ intersection is a closed diagonal in a countable product of Banach
 spaces, since all inclusions into $Z$ are continuous.
 :::
 
-:::{prf:lemma} Density at each gap rank
+:::{prf:lemma} Density at each gap rank, Lemma 10.5 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-ur-gapdense
 
 $N_\beta(B)$ is dense in $H_\delta$ for every $0\leq\delta\leq\beta$.
 :::
 
 :::{prf:proof}
-
 For $\delta<\beta$, retain the finitely many gap primitives whose
 norm exceeds $\eta$ and set all other increments to zero. The error
 in $\|\cdot\|_\delta$ is at most $2\eta$. Concatenate the retained
@@ -7243,7 +7043,7 @@ It is continuous because $\{0\}$ is clopen. This changes the top norm
 by $\|b-x\|$ and gives endpoint in $B$.
 :::
 
-:::{prf:lemma} Continuity before the right endpoint
+:::{prf:lemma} Continuity before the right endpoint, Lemma 10.6 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-ur-partial
 
 If $J=[a,b]$ is a $\delta$-gap and $a\leq\xi<b$, then there are
@@ -7252,7 +7052,6 @@ $\|P_Jd(\xi)\|\leq c\|d\|_\eta$ for $d\in H_\delta$.
 :::
 
 :::{prf:proof}
-
 For $\delta=\eta+1$, the $\eta$-gaps in $J$ have endpoints
 $a+\omega^\eta k$, $k<\omega$. If $\xi$ is in their $k$-th gap,
 $P_Jd(\xi)$ is the sum of the $k$ preceding endpoint increments and
@@ -7261,7 +7060,7 @@ write $\xi=a+\zeta$ with $\zeta<\omega^\delta$, choose $\eta<\delta$
 with $\zeta<\omega^\eta$, and use the first $\eta$-gap, with $c=1$.
 :::
 
-:::{prf:proposition} The complete successor calculation
+:::{prf:proposition} The complete successor calculation, Proposition 10.7 of {cite}`LupiniSpectralRanks2026`
 :label: prop-spr-ur-gapfirst
 
 For every $0<\delta\leq\beta$,
@@ -7269,7 +7068,6 @@ $s_1^{N_\beta(B)}(E_\delta)=H_\delta$ with its displayed Banach topology.
 :::
 
 :::{prf:proof}
-
 Let $C_\delta$ be the closure in $E_\delta$ of the intrinsic unit ball
 of $N_\beta(B)$, and $p_\delta$ its gauge. We prove
 
@@ -7332,7 +7130,7 @@ $$
 where an empty intersection is $Z$ and intersections have the
 projective topology.
 
-:::{prf:theorem} Exact transfinite indexing
+:::{prf:theorem} Exact transfinite indexing, Theorem 10.8 of {cite}`LupiniSpectralRanks2026`
 :label: thm-spr-ur-gapindices
 
 For every $\gamma\leq\operatorname{ind}(\beta)$,
@@ -7341,7 +7139,6 @@ $s_{\operatorname{ind}(\beta)}^{N_\beta(B)}(Z)=H_\beta$.
 :::
 
 :::{prf:proof}
-
 The zero stage is $Z$ by {prf:ref}`lem-spr-ur-gapdense`. No $\operatorname{ind}(\delta)$ is
 a limit ordinal, so at a limit $\gamma$ the intersection of earlier
 $Q_\xi$ is exactly $Q_\gamma$, with the same projective topology.
@@ -7379,7 +7176,7 @@ may be taken between $a+\omega^{\eta_n}$ and
 $a+\omega^{\eta_{n+1}}$, starting with $a$; refining the cofinal
 sequence ensures $\eta_n+1\leq\eta_{n+1}$.
 
-:::{prf:proposition} Terminal upper class
+:::{prf:proposition} Terminal upper class, Proposition 10.9 of {cite}`LupiniSpectralRanks2026`
 :label: prop-spr-ur-gapupper
 
 If $B\in D(\Pi^0_2)(X)\setminus F_\sigma(X)$, then
@@ -7388,11 +7185,9 @@ $$
  \ell_{\operatorname{Ph}}\bigl(Z/N_\beta(B)\bigr)
        =\operatorname{ind}(\beta)+\tfrac12+\varepsilon.
 $$
-
 :::
 
 :::{prf:proof}
-
 The bounded endpoint map $q:H_\beta\to X$, $q(\Delta F)=F(\Omega)$,
 has bounded section $x\mapsto\Delta F_x$, where $F_x$ is zero at
 $0$ and $x$ on $(0,\Omega]$. Moreover $q^{-1}(B)=N_\beta(B)$.
@@ -7509,7 +7304,7 @@ $T_Ff(x,y)=f(x)-f(y)$ and write $\operatorname{Eq}(F)$ for the equivalence relat
 generated by finite $F$-paths. Products of relations mean relational
 composition; $F^m$ is compact, by projection of a compact path space.
 
-:::{prf:lemma} Gauge on continuous gradients
+:::{prf:lemma} Gauge on continuous gradients, Lemma 10.10 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-ur-pathgauge
 
 Let $I$ be any closed subspace of $\ker T_F$, and give
@@ -7529,11 +7324,9 @@ $$
  \tfrac12\|T_Qf\|_\infty,
  \qquad Q=\overline{\operatorname{Eq}(\bigcup_jF_j)}.
 $$ (eq-spr-ur-increasinggauge)
-
 :::
 
 :::{prf:proof}
-
 The closure of the gradient image of the unit ball of $C(K)/I$ equals
 the closure of $T_F\{u:\|u\|_\infty\leq1\}$. Indeed, the image of
 the latter ball lies in the former, and quotient representatives with
@@ -7568,7 +7361,7 @@ Every continuous $F$-invariant function is invariant under all these
 relations, and conversely. Thus their intrinsic quotient spaces are
 the same $C(K,\mathbb R)/\ker T_F$.
 
-:::{prf:proposition} Full relation-stage induction
+:::{prf:proposition} Full relation-stage induction, Proposition 10.11 of {cite}`LupiniSpectralRanks2026`
 :label: prop-spr-ur-relationstages
 
 For every countable $\beta$,
@@ -7591,11 +7384,9 @@ $$
  p_{\lambda+1}(h)=\sup_{\beta<\lambda}p_{\beta+1}(h)
                  =\tfrac12\sup_{Q_{<\lambda}}|c|.
 $$ (eq-spr-ur-limitgauge)
-
 :::
 
 :::{prf:proof}
-
 The canonical relation model proved in
 {prf:ref}`cor-spr-co-compactcollapse` gives
 {eq}`eq-spr-ur-relationnorm`, including its factor $\tfrac12$, with the
@@ -7641,7 +7432,7 @@ $$
 including the last singleton block. In particular $B^a_0$ contains
 the diagonal and the adjacent pairs in both directions.
 
-:::{prf:lemma} Block computations
+:::{prf:lemma} Block computations, Lemma 10.12 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-ur-blocks
 
 These relations are compact, reflexive, and symmetric, and
@@ -7658,11 +7449,9 @@ starting from $B^a_0$ is
 $$
  Q_\beta=B^a_{\min\{a,1+\beta\}}.
 $$ (eq-spr-ur-blockiteration)
-
 :::
 
 :::{prf:proof}
-
 To check compactness, take a convergent sequence of pairs in block
 squares. Their block indices have a subsequence which is constant or
 strictly increasing. A constant subsequence stays in a single closed
@@ -7707,7 +7496,7 @@ closed $\omega^\eta$-block sees at most one jump: the jump just
 after its left endpoint is inside it, while the jump just after its
 right endpoint is outside it.
 
-:::{prf:lemma} Product relation iteration
+:::{prf:lemma} Product relation iteration, Lemma 10.13 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-ur-productrelations
 
 Let $Z_n$ be compact metrizable spaces with compact reflexive symmetric
@@ -7724,7 +7513,6 @@ for every countable $\beta$, where each side uses
 :::
 
 :::{prf:proof}
-
 Use bounded metrics on the factors and product weights $2^{-n}$.
 A sequence of single-coordinate pairs either has a subsequence in
 one fixed closed coordinate relation or has changing coordinate
@@ -7796,7 +7584,7 @@ Let $T_m\subseteq K^2$ consist of pairs agreeing after coordinate
 $m$. By {eq}`eq-spr-ur-factorformula`, for each $m$ there is $\kappa_m<\lambda$
 with $T_m\subseteq Q_{\kappa_m}$.
 
-:::{prf:theorem} Identification of the finite terminal gauge
+:::{prf:theorem} Identification of the finite terminal gauge, Theorem 10.14 of {cite}`LupiniSpectralRanks2026`
 :label: thm-spr-ur-terminalm
 
 In $H_\lambda$, the finite-gauge domain is exactly $M$, and
@@ -7810,7 +7598,6 @@ $H_\lambda\ne M$. Consequently $\ell_{\operatorname{Ph}}(P/M)=\lambda+\tfrac12$.
 :::
 
 :::{prf:proof}
-
 Let $h\in H_\lambda$ have bounded earlier gauges. By
 {prf:ref}`prop-spr-ur-relationstages` it determines a bounded cocycle
 $c$ on $Q_{<\lambda}$, continuous on each $Q_\beta$. Choose a minimal
@@ -7874,7 +7661,7 @@ half-value is used only to prepare the upper refinement.
 (sec-spr-a-hyperplane-changes-the-terminal-class-not-the-earlier-stages)=
 ### A hyperplane changes the terminal class, not the earlier stages
 
-:::{prf:lemma} Full hyperplane induction
+:::{prf:lemma} Full hyperplane induction, Lemma 10.15 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-ur-hyperplane
 
 Let $M$ be a dense Banachable subspace of a separable Banach space $P$,
@@ -7897,11 +7684,9 @@ $$
  s_{\lambda+1}^N(P)=N,\qquad
  \ell_{\operatorname{Ph}}(P/N)=\lambda+\tfrac12+\varepsilon.
 $$
-
 :::
 
 :::{prf:proof}
-
 Put $a=1+\|L\|C$. For $m\in M$, the corrections
 
 $$
@@ -8009,7 +7794,7 @@ We give the small-chart argument, following
 lower fractional exclusion to select the upper alternative. This order
 keeps the exclusion independent of the realisation theorem.
 
-:::{prf:lemma} The first unital automorphism stage
+:::{prf:lemma} The first unital automorphism stage, Lemma 11.1 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-unital-first
 
 For a separable unital algebra $B$, the group $s_1^{\operatorname{Inn}(B)}(\operatorname{Aut}(B))$
@@ -8017,7 +7802,6 @@ is the uniform closure $H$ of $\operatorname{Inn}(B)$, with its uniform topology
 :::
 
 :::{prf:proof}
-
 This is Lemma 7.2 of {cite}`LupiniDerivationLength2026`; we recall its proof.
 The uniform automorphism metric is complete: uniform limits of an
 automorphism Cauchy sequence and of its inverse sequence are inverse
@@ -8076,7 +7860,7 @@ $P=\overline N^{\|\cdot\|_\infty}$. Give $N$ its quotient Banach norm.
 Set $C_0=c_0(\mathbb N,(M_2)_{\rm sa}^0)$ and
 $R(g)_n=\operatorname{diag}(g(e_n),-g(e_n))$.
 
-:::{prf:proposition}
+:::{prf:proposition} Proposition 11.2 of {cite}`LupiniSpectralRanks2026`
 :label: prop-spr-up-boundary
 
 The norm completion of the inner derivations of $B$, with its intrinsic
@@ -8091,7 +7875,6 @@ the canonical Polish topologies and all relative endpoint tests.
 :::
 
 :::{prf:proof}
-
 Every derivation preserves each matrix-coordinate ideal, where it has a
 unique traceless self-adjoint implementer $h_n$. The norm of the
 coordinate derivation is $2\|h_n\|$. A derivation is determined by these
@@ -8207,7 +7990,7 @@ By {prf:ref}`lem-spr-unital-first`, $Y_\beta$ is the actual
 $1+\beta$ automorphism stage. At $\beta=0$, both ambient
 topologies are the operator norm topologies.
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 11.3 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-up-small
 
 For sufficiently small fixed $R>0$, exponentiation is a homeomorphism
@@ -8224,7 +8007,6 @@ identity neighbourhood of $M_A$.
 :::
 
 :::{prf:proof}
-
 We use the chart induction of
 Lemmas 9.8–9.11 of {cite}`LupiniDerivationLength2026`, including the intrinsic
 correction estimate which makes the successor step work.
@@ -8303,7 +8085,7 @@ membership and convergence criterion. Limit stages are projective.
 This proves the lemma, including closedness of the image.
 :::
 
-:::{prf:proposition} Upper-endpoint comparison
+:::{prf:proposition} Upper-endpoint comparison, Proposition 11.4 of {cite}`LupiniSpectralRanks2026`
 :label: prop-spr-upper-comparison
 
 With the preceding notation, if the real residual at stage $\beta$
@@ -8313,7 +8095,6 @@ $(\xi+1)+\tfrac12-\varepsilon$.
 :::
 
 :::{prf:proof}
-
 We first need reflection of innerness, the criterion of
 Theorem 4.3 of {cite}`KadisonLanceRingrose1967`. Here is its short proof. If $\exp(t\delta)$ is inner for uncountably many
 $t$, separability of $A$ permits two arbitrarily close distinct times
@@ -8388,9 +8169,17 @@ global additive test as well as the terminal difference test; the latter
 alone would leave an additional possibility.
 :::
 
-:::{prf:proof}
+:::{prf:theorem} LogicArtificialis, Theorem 11.5 of {cite}`LupiniSpectralRanks2026`
+:label: thm-la-spr-upper
 
-*Proof of {prf:ref}`thm-la-spr-upper`.* Choose a compact zero-dimensional scalar incidence system of residual
+For every countable ordinal $\alpha>0$ there is a separable unital $2$-subhomogeneous
+AF Fell algebra $U_\alpha$ with
+$\operatorname{frank}^{\mathrm{full}}(U_\alpha)=(1,\omega+1,\alpha+\tfrac12+\varepsilon)$
+(Theorem 11.5 of {cite}`LupiniSpectralRanks2026`).
+:::
+
+:::{prf:proof}
+Choose a compact zero-dimensional scalar incidence system of residual
 length $\xi+\tfrac12+\varepsilon$, where $1+\xi=\alpha$.
 For positive finite $\alpha$ take $\xi=\alpha-1$; for infinite
 $\alpha$ take $\xi=\alpha$. The preceding scalar construction
@@ -8406,6 +8195,16 @@ The first automorphism residual therefore has exactly the upper fractional value
 The canonical first-stage shift is left addition by one, so
 $q(U_\alpha)=\alpha+\frac12+\varepsilon$.
 :::
+
+*Proof summary.* The algebra is the polarised boundary algebra of a compact
+zero-dimensional scalar incidence system of the appropriate upper fractional length,
+as in {prf:ref}`thm-la-afs-realizations`. Its first derivation residual is the
+scalar incidence cover; a comparison through small logarithm charts leaves for the
+automorphism residual the upper fractional value or the next lower fractional value,
+and the latter is excluded by a first-stage comparison of strict multiplier
+automorphisms with a weighted scalar Stone model, valid for every separable preliminary
+algebra. The dimension is two off a closed set and one on it, so the ranks are
+$(1,\omega+1)$.
 
 (sec-spr-assembly)=
 ## Assembly of the full franks
@@ -8448,9 +8247,25 @@ automorphism group preserves all the canonical stages and the lengths.
 This argument does not assert a maximum rule for arbitrary phantom
 lengths of arbitrary products.
 
-:::{prf:proof}
+:::{prf:theorem} LogicArtificialis, Theorem 1.1 of {cite}`LupiniSpectralRanks2026`
+:label: thm-la-spr-classification
 
-*Proof of {prf:ref}`thm-la-spr-classification`.* For necessity, {prf:ref}`prop-spr-rank-pairs` gives exactly the
+A triple $(\rho,\beta,q)$ is the full frank of a nonzero separable preliminary C*-algebra if
+and only if $\rho\in\mathcal F$, $\rho\leq\beta<\omega_1$ and
+$q\in\mathcal Q_0\cup\mathcal Q_+$, subject to the three conditions
+
+$$
+\beta=1\Rightarrow q=0,\qquad
+\rho>1\Rightarrow q\geq1,\qquad
+q\in\mathcal Q_+\Rightarrow\beta>\omega
+$$
+
+(Theorem 1.1 of {cite}`LupiniSpectralRanks2026`). The zero algebra adds only the triple
+$(0,0,0)$ (Remark 3.36 of {cite}`LupiniSpectralRanks2026`).
+:::
+
+:::{prf:proof}
+For necessity, {prf:ref}`prop-spr-rank-pairs` gives exactly the
 restrictions on $\rho$ and $\beta$. If $\beta=1$, every irreducible
 representation is one-dimensional, so the algebra is commutative and
 the triple is $(1,1,0)$. Suppose $\beta\geq2$. The general phantom-length
@@ -8493,7 +8308,17 @@ algebras are separable and preliminary.
 {prf:ref}`rem-spr-zero`.
 :::
 
-:::{prf:remark} Two sharp boundaries
+*Proof summary.* Necessity combines {prf:ref}`thm-la-spr-ranks`, the
+commutativity of algebras of Pedersen rank one, {prf:ref}`thm-la-spr-continuous-trace`
+and the exclusion of every lower fractional value for separable preliminary algebras. For
+sufficiency, the rank carriers $D_\rho$ have length zero for $\rho=1$ and one
+otherwise, and the Fell algebras $B_\beta$ of {prf:ref}`thm-la-spr-ranks` have
+length zero. Direct sums of these with a homogeneous algebra of
+{prf:ref}`thm-la-spr-homogeneous` or an algebra $U_\alpha$ of
+{prf:ref}`thm-la-spr-upper` adjust the ranks, while the canonical Solecki stages of
+a product are the products of the stages, so that the length is preserved.
+
+:::{prf:remark} Two sharp boundaries, Remark 12.1 of {cite}`LupiniSpectralRanks2026`
 :label: rem-spr-two-sharp-boundaries
 
 Nonunital homogeneous algebras already realise all ordinal and half-stage
@@ -8562,7 +8387,7 @@ $q(A)\leq1$.
 (sec-spr-the-zero-endpoint)=
 ### The zero endpoint
 
-:::{prf:proposition}
+:::{prf:proposition} Proposition 13.1 of {cite}`LupiniSpectralRanks2026`
 :label: prop-spr-zero-profile
 
 For a nonzero separable unital preliminary C*-algebra $A$, the following
@@ -8584,7 +8409,6 @@ Conversely every displayed profile occurs, already for $A=M_n$.
 :::
 
 :::{prf:proof}
-
 If $d(A)=0$, Corollary 3.10 of {cite}`AkemannPedersen1979` gives a finite
 direct sum of homogeneous and simple algebras. A simple preliminary
 algebra is a matrix algebra: any irreducible representation is faithful
@@ -8634,7 +8458,7 @@ $M_n$ has constant weight $n$ and realises the profile.
 (sec-spr-the-least-positive-frank)=
 ### The least positive frank
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 13.2 of {cite}`LupiniSpectralRanks2026`
 :label: lem-spr-positive-rank-lower-bound
 
 If $A$ is a nonzero separable unital preliminary C*-algebra and $q(A)>0$,
@@ -8645,11 +8469,9 @@ $$
              \ell_P(A)\geq2,\qquad
              p(A)\geq\omega+1.
 $$
-
 :::
 
 :::{prf:proof}
-
 The first inequality is immediate.  By
 {prf:ref}`prop-spr-zero-profile`, the dimension weight is not locally
 constant.  Thus the first residual $\partial_1\operatorname{Prim}(A)$ is nonempty and
@@ -8665,7 +8487,7 @@ empty. Consequently $\ell_P(A)\leq2$ and $p(A)\leq\omega+1$; if $A$
 is unital and $q(A)>0$, {prf:ref}`lem-spr-positive-rank-lower-bound`
 makes both bounds equalities.
 
-:::{prf:theorem} Unital dynamics
+:::{prf:theorem} Unital dynamics, Theorem 13.3 of {cite}`LupiniSpectralRanks2026`
 :label: thm-spr-unital-dynamics
 
 For every nonzero separable unital preliminary C*-algebra,
@@ -8688,7 +8510,6 @@ minimal among the franks with positive automorphism length.
 :::
 
 :::{prf:proof}
-
 {prf:ref}`prop-spr-zero-profile` eliminates the exceptional pair
 $(0,\tfrac12)$ in the preliminary class. For positive $d(A)$, the
 comparison theorem gives equality and excludes nonzero limit ordinals.
@@ -8714,6 +8535,43 @@ cannot have zero dynamical length by
 therefore proves that the displayed list is exhaustive.
 :::
 
+:::{prf:theorem} LogicArtificialis, Proposition 13.1, Theorem 13.3 of {cite}`LupiniSpectralRanks2026`
+:label: thm-la-spr-unital
+
+Let $A$ be a nonzero separable unital preliminary C*-algebra.
+
+1. The conditions $\ell_{\operatorname{aut}}(A)=0$, $\ell_{\operatorname{Aut}}(A)=0$,
+   that the dimension function is locally constant, and $\ell_P(A)=1$ are equivalent,
+   and then $\operatorname{frank}^{\mathrm{full}}(A)=(1,n,0)$ for some $n\geq1$; each of
+   these occurs, for $A=M_n$ (Proposition 13.1 of {cite}`LupiniSpectralRanks2026`).
+2. $\ell_{\operatorname{aut}}(A)=\ell_{\operatorname{Aut}}(A)\in\{0\}\cup V_{\mathsf{AF}}$,
+   with $V_{\mathsf{AF}}$ as in {prf:ref}`def-la-afs-spectra`. The full franks of
+   these algebras with $(\operatorname{rk}_F(A),\operatorname{rk}_P(A))=(1,\omega+1)$ are
+   exactly the triples $(1,\omega+1,v)$, $v\in V_{\mathsf{AF}}$, each realised by a
+   $2$-subhomogeneous AF Fell algebra of Pedersen length two, and $(1,\omega+1)$ is
+   coordinatewise minimal among the rank pairs of algebras with positive automorphism
+   length (Theorem 13.3 of {cite}`LupiniSpectralRanks2026`).
+:::
+
+:::{prf:proof}
+Item (1) is {prf:ref}`prop-spr-zero-profile` and item (2) is
+{prf:ref}`thm-spr-unital-dynamics`.
+:::
+
+*Proof summary.* If the dimension function is locally constant, the algebra is a
+finite sum of unital homogeneous algebras, whose derivations are inner by Sproston's
+theorem ({prf:ref}`thm-continuous-trace-derivations`) and whose inner automorphisms
+form a closed subgroup by the theorem of Raeburn and Rosenberg, the spectrum being
+compact (Theorem 0.8 of {cite}`RaeburnRosenberg1988`). Conversely, length zero forces
+continuous trace (Theorem 3.1 of {cite}`Phillips1987`), and then Fell's condition and the
+Hausdorff spectrum make the dimension locally constant. Otherwise the first residual
+$\partial_1\operatorname{Prim}(A)$ is nonempty, so the Pedersen length is at least two
+and the Pedersen rank at least $\omega+1$. Positive derivation and automorphism lengths
+agree for unital algebras ({prf:ref}`thm-la-der-equality`). The general exclusions leave the values in
+$V_{\mathsf{AF}}$, and the AF realisations of
+[](#sec-dynamical-spectra-af) and {prf:ref}`thm-la-spr-upper` have ranks
+$(1,\omega+1)$.
+
 The fractional realisations at a nonzero limit base are genuine
 constructions, not a consequence of continuity of lengths. The AF
 construction uses cofinal delayed ordinal blocks and an additional
@@ -8728,15 +8586,3 @@ is visible in the constructions. The diagonal pairs of
 realised by $M_n$ are unital; the off-diagonal and limit-rank direct
 sums used for the general classification need not be. The constructions
 also do not determine every rank profile $(r(A),\ell_P(A),p(A))$.
-
-(sec-spr-encyclopaedia-proofs)=
-## The notation of [](#sec-spectral-ranks)
-
-In the notation of this section, preliminary and liminary algebras are the
-preliminary and the liminal algebras of {prf:ref}`def-type-i-continuous-trace`,
-$r(A)=\operatorname{rk}_F(A)$ and $p(A)=\operatorname{rk}_P(A)$ are the ranks of
-{prf:ref}`def-la-spr-ranks`, and $q(A)$ is the automorphism length defined there.
-For unital $A$, $d(A)=\ell_{\operatorname{aut}}(A)$ and $q(A)=\ell_{\operatorname{Aut}}(A)$
-({prf:ref}`def-la-dynamical-length`), and the set $\mathcal V$ of
-{eq}`eq-spr-positive-dynamical-values` is the set $V_{\mathsf{AF}}$ of
-{prf:ref}`def-la-afs-spectra`.
