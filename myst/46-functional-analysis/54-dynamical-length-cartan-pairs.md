@@ -10916,32 +10916,9 @@ continuous real logarithm, which proves
 {eq}`eq-dlc-five-degreewise-exponential-exactness` in all degrees.
 :::
 
-:::{prf:corollary} Bounded integral torsion and residual exponentiation, Corollary 6.5 of {cite}`LupiniCartanLength2026`
-:label: cor-dlc-five-bounded-integral-torsion-residual-exponentiation
-
-Let $G$ be a
-locally compact Polish effective étale groupoid with compact unit space $X$. Suppose that $\check{\mathrm{H}}^1(X;\mathbb{Z})=0$ and that the
-coefficient homomorphism
-
-$$
-H^1(G;2\pi\mathbb{Z})\longrightarrow H^1(G;\mathbb{R})
-$$
-
-vanishes on every class represented by a bounded cocycle. The latter
-hypothesis holds, in particular, if every boundedly represented integral
-class is torsion. Then residual exponentiation
-
-$$
-\operatorname{Ph}^{0}H_{\mathrm b}^{1}(G;\mathbb R)
-\longrightarrow\operatorname{Ph}^{1}H^{1}(G;\mathbb T)
-$$
-
-is a bijective airomorphism and preserves every phantom subgroup.
-:::
-
-:::{prf:proof}
-The residual assertion is Corollary 3.46 of {cite}`LupiniGroupoidLength2026`.
-:::
+Corollary 6.5 of {cite}`LupiniCartanLength2026` is the case of effective étale
+groupoids of {prf:ref}`cor-gcl-six-bounded-integral-torsion-criterion`, on
+residual exponentiation under bounded integral torsion.
 
 :::{prf:corollary} Closed-lattice residual identification, Corollary 6.6 of {cite}`LupiniCartanLength2026`
 :label: cor-dlc-five-closed-lattice-residual-identification
