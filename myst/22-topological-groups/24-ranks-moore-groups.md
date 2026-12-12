@@ -43,7 +43,7 @@ $\operatorname{rk}_F(t,G)=\operatorname{rk}_F(t,A)$
 A locally compact group is a *Moore group* if all its irreducible unitary representations are finite dimensional. Compact groups and Abelian locally compact groups are basic examples, and finite extensions of groups in these classes provide many others.
 The condition imposes strong restrictions on the group: Moore described such groups as inverse limits of finite extensions of groups with cocompact centre (Theorem 3 of {cite}`Moore1972`), and Robertson proved that every Moore group has a characteristic subgroup of finite index whose commutator subgroup has compact closure (Theorem 1 of {cite}`Robertson1969`).
 
-The joint restriction of {prf:ref}`thm-la-mgr-classification` is stronger than the general inequality $\mathrm{rk}_\mathrm{F}(G)\leq\mathrm{rk}_\mathrm{P}(G)$, which is easy to prove ({prf:ref}`prop-mgr-fell-pedersen`).
+The joint restriction of {prf:ref}`thm-la-mgr-classification` is stronger than the general inequality $\mathrm{rk}_\mathrm{F}(G)\leq\mathrm{rk}_\mathrm{P}(G)$, which is easy to prove ({prf:ref}`prop-fpr-fell-locality`).
 By contrast, it has been shown in Corollaries 7.4 and 7.5 of {cite}`LupiniPreliminary2026` that there are separable C*-algebras without infinite-dimensional irreducible representations whose Fell or Pedersen ranks are arbitrarily high countable ordinals.
 
 (sec-mgr-prerequisites)=
@@ -98,48 +98,24 @@ the local sections of {prf:ref}`def-la-spr-ranks`.
 (sec-mgr-fell-spaces-and-weights)=
 ### Fell spaces and weights
 
-Recall that a Baire space is a topological space in which every countable union of closed subsets with empty interiors has empty interior.
-The following notion is a weakening of the property of being a locally compact Polish space, in which the Hausdorff property is not enforced.
-
-:::{prf:definition} Definition 3.1 of {cite}`CodenottiLupiniMilizia2026`
-:label: def-mgr-fell-space
-
-A Fell space is a $T_0$ topological space which is second countable (it has a countable basis of open subsets), locally compact (every point has a neighbourhood basis consisting of compact sets) and hereditarily Baire (every closed subspace is Baire, with respect to the subspace topology).
-The space is not required to be Hausdorff.
-:::
-
-Both open and closed subsets of a Fell space are Fell themselves, when endowed with the subspace topology.
-We use the term *weight* with the following definition.
-
-:::{prf:definition} Definition 2.1 of {cite}`LupiniPreliminary2026`
-:label: def-mgr-weight
-
-A weight on a second countable topological space $X$ is a function $w\colon X\to\mathbb{N}\cup\{\infty\}$ such that, for every sequence $(x_i)_{i=0}^\infty$ in $X$,
-
-$$
-\sum_{x \in L} w(x) \le \liminf_{i\to\infty}w(x_i)
-$$ (eq-mgr-weight)
-
-where $L$ is the set of limits of $(x_i)_{i=0}^\infty$.
-The support of $w$ is $\{x \in X \mid w(x) > 0\}$; we say that $w$ is finite if it has values in $\mathbb{N}$, and that $w$ is fully supported if its support is $X$.
-:::
+Fell spaces, weights and preliminary spaces are those of {prf:ref}`def-fpr-fell-space`
+(Definitions 3.1, 3.2 and 3.4 of {cite}`CodenottiLupiniMilizia2026`). A Fell space weakens the property of being a
+locally compact Polish space: the Hausdorff property is not enforced. Both open and closed
+subsets of a Fell space are Fell themselves, with the subspace topology. The *support*
+of a weight $w$ on $X$ is $\{x\in X\mid w(x)>0\}$, so that $w$ is fully supported when its
+support is $X$, and a preliminary space $X$ carries its fully supported finite weight $w_X$.
 
 :::{prf:remark} Remark 3.3 of {cite}`CodenottiLupiniMilizia2026`
 :label: rem-mgr-weight-sequences
 
-Equivalently, one could impose the inequality {eq}`eq-mgr-weight` only on sequences whose accumulation points (i.e., limits of subsequences) are all limits.
+Equivalently, one could impose the inequality {eq}`eq-fpr-weight` only on sequences whose accumulation points (i.e., limits of subsequences) are all limits.
 Indeed, suppose that $w$ satisfies the inequality for such sequences, and let $(x_i)$ be any sequence. If $q = \liminf_i w(x_i)$ is infinite, the required inequality is automatic. Otherwise, pass to a subsequence on which $w$ is constantly $q$.
 Then, pass to a further subsequence for which all accumulation points are limits (use that $X$ has a countable basis: extract subsequences so that $x_i$ either all belong to or are all outside the $n$-th basic open subset, and then extract a diagonal subsequence so that this assertion becomes true for all $n$).
-Every limit of the original sequence remains a limit in the extracted subsequence. Applying the inequality to this subsequence proves {eq}`eq-mgr-weight` for the original sequence. The converse implication is immediate.
+Every limit of the original sequence remains a limit in the extracted subsequence. Applying the inequality to this subsequence proves {eq}`eq-fpr-weight` for the original sequence. The converse implication is immediate.
 :::
 
 It is clear from the definition that $w$ is lower semicontinuous; moreover, if $w$ is a finite weight on a space $X$, and $Y$ is any subspace of $X$, then the restriction $w_{\restriction Y}$ is a finite weight on $Y$.
 
-:::{prf:definition} Definition 2.1 of {cite}`LupiniPreliminary2026`
-:label: def-mgr-preliminary
-
-A *preliminary space* $X$ is a Fell space endowed with a fully supported finite weight $w_X$.
-:::
 
 If $X$ is a preliminary space, then any open or closed subset of $X$ is again a preliminary space, endowed with the subspace topology and the restriction of $w_X$.
 If $X$ is a preliminary space with a locally constant weight, then $X$ is Polish; see Lemma 2.2 of {cite}`LupiniPreliminary2026`.
@@ -157,22 +133,12 @@ The strata are $\sigma_\alpha X = \partial_\alpha X \setminus \partial_{\alpha+1
 
 The process exhausts $X$ at a countable stage (Lemma 2.3 of {cite}`LupiniPreliminary2026`): whenever $\partial_\alpha X$ is nonempty, select, from a countable basis, an open set $B_\alpha$ meeting $\partial_\alpha X$ but disjoint from $\partial_{\alpha+1} X$. If $\alpha < \beta$, then $B_\alpha$ misses $\partial_\beta X$, whereas $B_\beta$ meets it, so the sets $B_\alpha$ are distinct. Since the basis is countable, there can be only countably many nonempty strata.
 
-:::{prf:definition} Definition 3.5 of {cite}`CodenottiLupiniMilizia2026`
-:label: def-mgr-order-rank
-
-Let $X$ be a preliminary space.
-For every $x \in X$, we define:
-
-- The order $o_X(x)$ to be the ordinal $\alpha$ such that $x \in \sigma_\alpha X$;
-- The rank $r_X(x)$ to be the ordinal $\omega o_X(x) + w_X(x)$.
-
-Then, we define the order and rank of $X$:
-
-- The order $o(X)$ is the least $\alpha$ such that $\partial_\alpha X = \emptyset$.
-  Equivalently, it is the least ordinal $\alpha$ such that $\alpha > o_X(x)$ for every $x \in X$;
-- The rank is $r(X) = \sup\{r_X(x) \mid x \in X\}$.
-  That is, $r(X)$ is the least ordinal $\alpha$ such that $\alpha \ge r_X(x)$ for every $x \in X$.
-:::
+For $x\in X$, the *order* $o_X(x)$ is the ordinal $\alpha$ with $x\in\sigma_\alpha X$ and
+the *rank* is $r_X(x)=\omega o_X(x)+w_X(x)$; the order $o(X)$ of $X$ is the least
+$\alpha$ with $\partial_\alpha X=\emptyset$, and its rank is $r(X)=\sup_{x\in X}r_X(x)$. These
+are the invariants of {prf:ref}`def-fpr-canonical-space-rank`, written there
+$o_{(X,w_X)}(x)$, $r_{(X,w_X)}(x)$, $o(X,w_X)$ and $r(X,w_X)$, where $o(X,w_X)$ is called the
+length (Definition 3.5 of {cite}`CodenottiLupiniMilizia2026`).
 
 It follows from the second countability assumption of $X$ that orders and ranks are countable ordinals.
 Unless $X$ is empty, $o(X)$ and $r(X)$ are nonzero ordinals.
@@ -201,59 +167,15 @@ In that case $\partial_\beta X \neq \emptyset$, by the minimality of $o(X)$, whi
 For $x \in \sigma_\beta X$ we have $w_X(x) \ge 1$, because the weight is fully supported, and so $r(X) \ge r_X(x) = \omega\beta + w_X(x) \ge \omega\beta + 1$.
 :::
 
-The order and rank of any point can be computed inside any of its open neighbourhoods, as stated in the following lemma.
+The order and rank of any point can be computed inside any of its open neighbourhoods,
+and passing to a subspace that is a Fell space does not increase the rank: this is
+{prf:ref}`lem-fpr-open-locality` (Lemma 3.7 and Remark 3.8 of {cite}`CodenottiLupiniMilizia2026`). Every point
+$x\in X$ has an open neighbourhood $U$ with $r_X(x)=r(U)$, by
+{prf:ref}`lem-fpr-rank-neighborhood` (Lemma 3.9 of {cite}`CodenottiLupiniMilizia2026`).
 
-:::{prf:lemma} Lemma 3.7 of {cite}`CodenottiLupiniMilizia2026`
-:label: lem-mgr-open-restriction
-
-Let $X$ be a preliminary space and $U \subseteq X$ be an open subset, which is a preliminary space with $w_U = {w_X}_{\restriction U}$.
-Then, for every ordinal $\alpha$, $\partial_\alpha U = U \cap \partial_\alpha X$ and $\sigma_\alpha U = U \cap \sigma_\alpha X$.
-In particular, $o_X(u) = o_U(u)$ and $r_X(u) = r_U(u)$ for every $u \in U$.
-:::
-
-:::{prf:proof}
-This is proved by transfinite induction on $\alpha$.
-:::
-
-:::{prf:remark} Remark 3.8 of {cite}`CodenottiLupiniMilizia2026`
-:label: rem-mgr-restriction
-
-In the same spirit, suppose that $X$ is a preliminary space and that $Y \subseteq X$ is a subspace which is itself a Fell space, thus a preliminary space with $w_Y = {w_X}_{\restriction Y}$.
-Then, $\partial_\alpha Y \subseteq \partial_\alpha X$ for every ordinal $\alpha$.
-In particular, $r(Y) \le r(X)$.
-:::
-
-:::{prf:lemma} Lemma 3.9 of {cite}`CodenottiLupiniMilizia2026`
-:label: lem-mgr-neighbourhood-realises
-
-Let $X$ be a preliminary space, $x \in X$.
-Then, there is an open neighbourhood $U$ of $x$ such that $r_X(x) = r(U)$. Here, $U$ is a preliminary space with $w_U = {w_X}_{\restriction U}$.
-:::
-
-:::{prf:proof}
-Let $\alpha = o_X(x)$ and $n = w_X(x)$.
-Then, $x \in \sigma_\alpha X = (\partial_\alpha X)_\mathrm{lc}$, and the latter is an open subset of $\partial_\alpha X$.
-Let $U$ be an open neighbourhood of $x$ in $X$ such that $U \cap \partial_\alpha X \subseteq \sigma_\alpha X \cap \{w_X = n\}$.
-Then, every point in $U$ has order at most $\alpha$, and among those having order $\alpha$, the maximum weight is $n$.
-Hence, $r(U) \le r_X(x)$.
-On the other hand, by {prf:ref}`lem-mgr-open-restriction`, we have $r_X(x) = r_U(x)$, and by definition, $r_U(x) \le r(U)$, thus, $r_X(x) = r(U)$.
-:::
-
-If the weight has finite range, there are easy bounds on order and rank.
-
-:::{prf:lemma} Lemma 3.10 of {cite}`CodenottiLupiniMilizia2026`
-:label: lem-mgr-finite-weight
-
-Let $X$ be a preliminary space.
-Suppose that the image of $w_X$ is contained in a finite set $\{v_1, \dots, v_N\} \subseteq \mathbb{N}$, where the numbers $v_1, \dots, v_N$ are listed in increasing order.
-Then, $o(X) \le N$ and $r(X) \le \omega(N-1) + v_1$.
-:::
-
-:::{prf:proof}
-The lower semicontinuity of the weight implies that, for any subspace $Y \subseteq X$, the subset $Y_\mathrm{lc}$ contains all the points of maximum weight among those in $Y$.
-Applying this fact iteratively on $Y = \partial_i X$, we have that $\partial_N X = \emptyset$, and that $\partial_{N-1} X$ is either empty, or it only contains points of weight $v_1$.
-The two assertions follow.
-:::
+If the weight has finite range, there are easy bounds on order and rank: if its values
+are $v_1<\dots<v_N$, then $o(X)\leq N$ and $r(X)\leq\omega(N-1)+v_1$, by
+{prf:ref}`prop-fpr-finite-range` (Lemma 3.10 of {cite}`CodenottiLupiniMilizia2026`).
 
 :::{prf:lemma} Lemma 3.11 of {cite}`CodenottiLupiniMilizia2026`
 :label: lem-mgr-disjoint-open
@@ -264,7 +186,7 @@ Then, $o(X) \le N$.
 :::
 
 :::{prf:proof}
-By {prf:ref}`lem-mgr-open-restriction`, it is enough to prove that the order of each of the open subsets $Y$ of the partition is at most $N$. This is a consequence of {prf:ref}`lem-mgr-finite-weight`.
+By {prf:ref}`lem-fpr-open-locality`, it is enough to prove that the order of each of the open subsets $Y$ of the partition is at most $N$. This is a consequence of {prf:ref}`prop-fpr-finite-range`.
 :::
 
 (sec-mgr-pedersen-rank-of-a-c-algebra)=
@@ -273,20 +195,13 @@ By {prf:ref}`lem-mgr-open-restriction`, it is enough to prove that the order of 
 For any separable C*-algebra $A$, the primitive dual $\mathrm{Prim}(A)$ is a Fell space, see Section 3 of {cite}`LupiniPreliminary2026`.
 In particular, if $A$ is a separable Type I C*-algebra, then $\widehat{A} \cong \mathrm{Prim}(A)$ is a Fell space.
 
-:::{prf:definition} Definition 3.12 of {cite}`CodenottiLupiniMilizia2026`
-:label: def-mgr-pedersen-weight
-
-Suppose that $A$ is separable and preliminary (in particular, it is Type I).
-The *Pedersen weight* of $A$ is the function $w_A\colon\widehat A \to \mathbb{N}$ sending $[\pi]$ to $\dim(\pi)$.
-It is a fully supported finite weight on $\widehat{A}$ (see Proposition 3.1 of {cite}`LupiniPreliminary2026`), making $\widehat{A}$ a preliminary space ({prf:ref}`def-mgr-preliminary`).
-:::
-
-:::{prf:definition} Definition 4.1 of {cite}`LupiniPreliminary2026`
-:label: def-mgr-pedersen-rank
-
-Let $A$ be a separable preliminary C*-algebra, and endow $\widehat{A}$ with the Pedersen weight. The *Pedersen length* of $A$ is $\ell_\mathrm{P}(A) = o(\widehat{A})$ and the *Pedersen rank* of $A$ is $\mathrm{rk}_\mathrm{P}(A) = r(\widehat{A})$.
-We also set, for every $t \in \widehat{A}$, the Pedersen length and rank $\ell_\mathrm{P}(t,A) = o_{\widehat{A}}(t)$, $\mathrm{rk}_\mathrm{P}(t,A) = r_{\widehat{A}}(t)$.
-:::
+For a separable preliminary C*-algebra $A$, the *Pedersen weight*
+$w_A([\pi])=\dim(\pi)$ is a fully supported finite weight on $\widehat A$, making
+$\widehat A$ a preliminary space; the Pedersen length $\ell_\mathrm{P}(A)=o(\widehat A)$, the
+Pedersen rank $\mathrm{rk}_\mathrm{P}(A)=r(\widehat A)$ and their values
+$\ell_\mathrm{P}(t,A)=o_{\widehat A}(t)$ and $\mathrm{rk}_\mathrm{P}(t,A)=r_{\widehat A}(t)$ at
+$t\in\widehat A$ are those of {prf:ref}`def-fpr-pedersen`
+(Definitions 3.12 and 3.13 of {cite}`CodenottiLupiniMilizia2026`).
 
 If $G$ is a second countable Moore group, then $A = C^*(G)$ is separable and preliminary, and we identify $\widehat{G}$ with $\widehat{A}$.
 Then, $\widehat{G}$ becomes a preliminary space, and we have the Pedersen length $\ell_\mathrm{P}(G) = o(\widehat{G})$ and Pedersen rank $\mathrm{rk}_\mathrm{P}(G) = r(\widehat{G})$, as well as, for every $t \in \widehat{G}$, $\ell_\mathrm{P}(t,G) = o_{\widehat{G}}(t)$ and $\mathrm{rk}_\mathrm{P}(t,G) = r_{\widehat{G}}(t)$.
@@ -296,41 +211,15 @@ Then, $\widehat{G}$ becomes a preliminary space, and we have the Pedersen length
 
 Let $A$ be a separable Type I C*-algebra.
 
-:::{prf:definition} Definition 3.14 of {cite}`CodenottiLupiniMilizia2026`
-:label: def-mgr-element-weight
-
-For every positive element $a \in A_+$, consider the function
-$w_a\colon\widehat{A}\to\mathbb{N}\cup\{\infty\}$ sending $[\pi]$ to $\mathrm{rank}(\pi(a)) = \dim(\overline{\pi(a)\mathcal{H}_\pi})$.
-This is a weight on $\widehat{A}$, see Proposition 3.1 of {cite}`LupiniPreliminary2026`.
-:::
-
-:::{prf:definition} Definition 3.2 of {cite}`LupiniPreliminary2026`
-:label: def-mgr-local-section
-
-Let $t \in \widehat{A}$.
-A *positive local section* around $t$ is a pair $(U,a)$ where $U \subseteq \widehat{A}$ is an open neighbourhood of $t$ and $a \in A_+$ is such that ${w_a}_{\restriction U}$ is a fully supported finite weight on $U$.
-We define the rank $r(U,a)$ as the rank of $U$, as a preliminary space endowed with the subspace topology and the restriction of $w_a$.
-Analogously, $o(U,a)$ is its order.
-:::
-
-:::{prf:definition} Definition 4.5 of {cite}`LupiniPreliminary2026`
-:label: def-mgr-fell-rank
-
-For every $t \in \widehat{A}$, we define the Fell rank at $t$ as
-
-$$
-\mathrm{rk}_\mathrm{F}(t,A) = \inf\{r(U,a) \mid (U,a)\text{ positive local section around }t\},
-$$
-
-setting $\mathrm{rk}_\mathrm{F}(t,A) = \infty$ if there is no positive local section around $t$. Here, $\infty$ is an additional symbol, not an ordinal.
-The Fell rank of $A$ is
-
-$$
-\mathrm{rk}_\mathrm{F}(A) = \sup\{\mathrm{rk}_\mathrm{F}(t,A) \mid t \in \widehat{A}\},
-$$
-
- setting $\mathrm{rk}_\mathrm{F}(A) = \infty$ if there is a point $t$ with $\mathrm{rk}_\mathrm{F}(t,A) = \infty$.
-:::
+For $a\in A_+$, the weight $w_a([\pi])=\mathrm{rank}(\pi(a))$ on $\widehat A$ is that of
+{prf:ref}`prop-fpr-representation-weights`. A *positive local section*
+around $t\in\widehat A$ is a local section at $t$ in the sense of
+{prf:ref}`def-fpr-local-section`: a pair $(U,a)$ with $U$ an open neighbourhood of $t$
+and $a\in A_+$ such that ${w_a}_{\restriction U}$ is a fully supported finite weight on $U$;
+its rank $r(U,a)$ and order $o(U,a)$ are those of $U$ with this weight. The Fell rank
+$\mathrm{rk}_\mathrm{F}(t,A)$ at $t$ and the Fell rank $\mathrm{rk}_\mathrm{F}(A)$ are those of
+{prf:ref}`def-fpr-fell-rank`, where $\infty$ is an additional symbol, not an ordinal
+(Definitions 3.14–3.16 of {cite}`CodenottiLupiniMilizia2026`).
 
 If $G$ is a locally compact second countable group, of Type I, then we have the corresponding notions $\mathrm{rk}_\mathrm{F}(t,G) = \mathrm{rk}_\mathrm{F}(t,A)$ and $\mathrm{rk}_\mathrm{F}(G) = \mathrm{rk}_\mathrm{F}(A)$, where $A = C^*(G)$ and $t \in \widehat{G}\cong\widehat{A}$.
 
@@ -349,49 +238,30 @@ Here, $o_{(U,a)}(t)$ denotes the order of $t$ in the preliminary space $U$ with 
 Since $r(U,a) \ge \omega o_{(U,a)}(t) + w_a(t)$, we immediately have the inequality $\mathrm{rk}_\mathrm{F}(t,A) \ge \inf\{\omega o_{(U,a)}(t) + w_a(t) \mid (U,a) \text{ positive local section around }t\}$.
 
 On the other hand, suppose that $(V,a)$ is a positive local section around $t$.
-By {prf:ref}`lem-mgr-neighbourhood-realises`, $t$ has an open neighbourhood $U \subseteq V$ such that $r(U,a) = \omega o_{(U,a)}(t) + w_a(t)$. This implies the remaining inequality.
+By {prf:ref}`lem-fpr-rank-neighborhood`, $t$ has an open neighbourhood $U \subseteq V$ such that $r(U,a) = \omega o_{(U,a)}(t) + w_a(t)$. This implies the remaining inequality.
 :::
 
-The next lemma, taken from Lemma 3.3 of {cite}`LupiniPreliminary2026`, shows that the preliminary space associated to a positive local section $(U,a)$ is isomorphic to the unitary dual of a C*-algebra equipped with its Pedersen weight.
-
-:::{prf:lemma} Lemma 3.3 of {cite}`LupiniPreliminary2026`
-:label: lem-mgr-equivalent-subalgebra
-
-Let $A$ be a separable Type I C*-algebra, and
-let $(U,a)$ be a positive local section.
-Let $I$ be the closed ideal of $A$ corresponding to $U \subseteq \mathrm{Prim}(A)\cong\widehat{A}$, and consider the subalgebra $B = I \cap \overline{aAa}$.
-Then, $\widehat{B}$ is homeomorphic to $U$, with the Pedersen weight $w_B$ corresponding to ${w_a}_{\restriction U}$.
-:::
+By {prf:ref}`lem-fpr-hereditary-section` (Lemma 3.18 of {cite}`CodenottiLupiniMilizia2026`), the preliminary space
+associated to a positive local section $(U,a)$ is isomorphic to the unitary dual of a
+C*-algebra with its Pedersen weight: if $I$ is the ideal of $A$ corresponding to $U$ and
+$B=I\cap\overline{aAa}$, then $\widehat B$ is homeomorphic to $U$, with $w_B$ corresponding to
+${w_a}_{\restriction U}$.
 
 :::{prf:remark} Remark 3.19 of {cite}`CodenottiLupiniMilizia2026`
 :label: rem-mgr-subalgebra-weight
 
-Let $B$ be the subalgebra of {prf:ref}`lem-mgr-equivalent-subalgebra`, and consider a positive element $b \in B_+ \subseteq A_+$.
-According to {prf:ref}`def-mgr-element-weight`, this element gives a weight on $\widehat{A}$, but also a weight on $\widehat{B}\cong U$.
+Let $B$ be the subalgebra of {prf:ref}`lem-fpr-hereditary-section`, and consider a positive element $b \in B_+ \subseteq A_+$.
+According to {prf:ref}`prop-fpr-representation-weights`, this element gives a weight on $\widehat{A}$, but also a weight on $\widehat{B}\cong U$.
 The latter is the restriction of the former, because for every $[\pi] \in U$ we have $\overline{\pi(b)\mathcal{H}_\pi} = \overline{\pi(b)\pi(B)\mathcal{H}_\pi}$.
 :::
 
-The following lemma provides an estimate for the Fell rank at a point $t \in \widehat{A}$; the key idea is that we can replace a given positive local section with another one assuming weight $1$ at $t$, without increasing its order or rank, see Lemma 4.7 of {cite}`LupiniPreliminary2026`.
-
-:::{prf:lemma} Lemma 4.7 of {cite}`LupiniPreliminary2026`
-:label: lem-mgr-frank-estimate
-
-Let $A$ be a separable Type I C*-algebra.
-Let $t \in \widehat{A}$ and $(U,a)$ be a positive local section around $t$.
-Then, $\mathrm{rk}_\mathrm{F}(t,A) \le \omega o_{(U,a)}(t) + 1$.
-:::
-
-:::{prf:corollary} Corollary 4.8 of {cite}`LupiniPreliminary2026`
-:label: cor-mgr-frank-form
-
-Let $A$ be a separable Type I C*-algebra.
-Suppose that $t \in \widehat{A}$ admits positive local sections.
-Then, $\mathrm{rk}_\mathrm{F}(t,A)$ is of the form $\omega\alpha + 1$, for some ordinal $\alpha$.
-:::
-
-:::{prf:proof}
-By {prf:ref}`lem-mgr-frank-estimate`, $\mathrm{rk}_\mathrm{F}(t,A)$ is a minimum of a set of ordinals of the same form.
-:::
+The Fell rank at a point $t\in\widehat{A}$ can be estimated by replacing a given positive
+local section with another one assuming weight $1$ at $t$, without increasing its order or
+rank: if $(U,a)$ is a positive local section around $t$, then
+$\mathrm{rk}_\mathrm{F}(t,A)\leq\omega o_{(U,a)}(t)+1$, by {prf:ref}`lem-fpr-rank-one-reduction`
+(Lemma 3.20 of {cite}`CodenottiLupiniMilizia2026`). Hence, if $t$ admits positive local sections, then
+$\mathrm{rk}_\mathrm{F}(t,A)$ is of the form $\omega\alpha+1$ for some ordinal $\alpha$, by
+{prf:ref}`cor-fpr-fell-point-form` (Corollary 3.21 of {cite}`CodenottiLupiniMilizia2026`).
 
 (sec-mgr-pedersenbound)=
 ## Upper bound for the Pedersen rank
@@ -405,23 +275,17 @@ Let $G$ be a second countable Moore group.
 Then, $\mathrm{rk}_\mathrm{P}(G) < \omega^2$.
 :::
 
-The main structural result about Moore groups that we use in the proof is the following theorem by Robertson.
+The main structural result about Moore groups that we use in the proof is Robertson's
+theorem, {prf:ref}`thm-moore-groups`(3) (Theorem 4.2 of {cite}`CodenottiLupiniMilizia2026`): a locally compact
+group $G$ is Moore if and only if it has a characteristic subgroup $H$ of finite index,
+admitting a monomorphism into a compact group, such that $[H,H]$ has compact closure
+in $H$.
 
-:::{prf:theorem} Theorem 1 of {cite}`Robertson1969`
-:label: thm-mgr-robertson
-
-Let $G$ be a locally compact group.
-Then, $G$ is Moore if and only if $G$ has a characteristic subgroup $H$ of finite index, admitting a monomorphism into a compact group, such that $[H,H]$ has compact closure in $H$.
-:::
-
-The other key ingredient is the following result of Pahor, which implies that the characteristic subgroup $H$ of {prf:ref}`thm-mgr-robertson` has a particularly nice unitary dual.
-
-:::{prf:theorem} Corollary 4 of {cite}`Pahor1993`
-:label: thm-mgr-pahor
-
-Let $H$ be a locally compact second countable group, of Type I, admitting a compact normal subgroup $K$ such that $H/K$ is Abelian.
-Then, $\widehat{H}$ is a disjoint union of open subsets where the dimension weight is constant; equivalently, $C^*(H)$ is a $c_0$-sum of homogeneous C*-algebras.
-:::
+The other key ingredient is Pahor's theorem, {prf:ref}`thm-pahor`
+(Theorem 4.3 of {cite}`CodenottiLupiniMilizia2026`): if $H$ is a second countable locally compact group of type I with
+a compact normal subgroup $K$ such that $H/K$ is abelian, then $\widehat H$ is a disjoint
+union of open subsets on which the dimension is constant. It implies that the characteristic
+subgroup $H$ of Robertson's theorem has a particularly nice unitary dual.
 
 Now, we can obtain an upper bound for the Pedersen length of a second countable Moore group.
 In the proof, we use a basic property of weak containment between (not necessarily irreducible) representations: continuity of the restriction operation (Proposition F.3.4 of {cite}`BekkaHarpeValette2008`). This means that, if $H$ is a closed subgroup of $G$, and $\pi$ is a unitary representation of $G$ weakly contained in $\mathcal{S}$, a set of unitary representations of $G$, then $\pi_{\restriction H}$ is weakly contained in $\{\sigma_{\restriction H} \mid \sigma \in \mathcal{S}\}$.
@@ -455,10 +319,11 @@ Then, $\ell_\mathrm{P}(G) < \omega$.
 :::
 
 :::{prf:proof}
-Let $H$ be the characteristic (hence, normal) subgroup given by {prf:ref}`thm-mgr-robertson`.
+Let $H$ be the characteristic (hence, normal) subgroup given by Robertson's theorem,
+{prf:ref}`thm-moore-groups`(3).
 Up to substituting $H$ with its closure, we can assume that $H$ is closed (still satisfying the condition that $[H,H]$ has compact closure).
 Being a finite-index subgroup of a Moore group, $H$ is itself Moore and in particular it is Type I (Proposition 2.1 and p. 402 of {cite}`Moore1972`).
-Moreover, its subgroup $K = \overline{[H,H]}$ satisfies the hypotheses of {prf:ref}`thm-mgr-pahor`.
+Moreover, its subgroup $K = \overline{[H,H]}$ satisfies the hypotheses of {prf:ref}`thm-pahor`.
 Therefore, if we write
 
 $$
@@ -526,22 +391,11 @@ partition is exhausted by the derivative after at most $N$ steps.
 (sec-mgr-fellconstraints)=
 ## Constraints for the Fell rank
 
-We start by recording an easy constraint which holds, in general, for Fell ranks of C*-algebras, not necessarily coming from Moore groups.
-
-:::{prf:proposition} Proposition 4.6 of {cite}`LupiniPreliminary2026`
-:label: prop-mgr-fell-pedersen
-
-Let $A$ be a separable preliminary C*-algebra.
-For every $t \in \widehat{A}$, it holds $\mathrm{rk}_\mathrm{F}(t,A) \le \mathrm{rk}_\mathrm{P}(t,A)$.
-In particular, $\mathrm{rk}_\mathrm{F}(A) \le \mathrm{rk}_\mathrm{P}(A)$.
-:::
-
-:::{prf:proof}
-Let $h\in A_+$ be a *strictly positive* element of $A$, which exists because $A$ is separable (paragraph 3.10.6 of {cite}`Pedersen2018`).
-It has the property that $\mathrm{rank}(\pi(h)) = \dim(\pi)$ for every irreducible representation $\pi$ of $A$, thus, $w_A = w_h$.
-The inequality $\mathrm{rk}_\mathrm{F}(t,A) \le \mathrm{rk}_\mathrm{P}(t,A)$ follows from {prf:ref}`lem-mgr-frank-equivalent`, considering the positive local section $(\widehat{A},h)$.
-The last assertion follows by taking the supremum over $t \in \widehat{A}$.
-:::
+We start by recording an easy constraint which holds, in general, for Fell ranks of
+C*-algebras, not necessarily coming from Moore groups: for a separable preliminary
+C*-algebra $A$ and $t\in\widehat A$, one has $\mathrm{rk}_\mathrm{F}(t,A)\leq\mathrm{rk}_\mathrm{P}(t,A)$,
+and hence $\mathrm{rk}_\mathrm{F}(A)\leq\mathrm{rk}_\mathrm{P}(A)$, by
+{prf:ref}`prop-fpr-fell-locality` (Proposition 5.1 of {cite}`CodenottiLupiniMilizia2026`).
 
 In particular, for any second countable Moore group $G$, we have $\mathrm{rk}_\mathrm{F}(G) \le \mathrm{rk}_\mathrm{P}(G)$.
 We will see in {prf:ref}`prop-mgr-fell-constraint` that this inequality can be refined further.
@@ -569,10 +423,10 @@ If the upper multiplicity of $\pi$ is finite, equal to $M \in \mathbb{N}$, then 
 
 :::{prf:proof}
 Take $U$ and $a$ given by {prf:ref}`thm-mgr-upper-multiplicity`, with $k = M$.
-Then, $(U,a)$ is a positive local section around $t$, and $r(U,a) \le \omega (M-1) + 1$ by {prf:ref}`lem-mgr-finite-weight`.
+Then, $(U,a)$ is a positive local section around $t$, and $r(U,a) \le \omega (M-1) + 1$ by {prf:ref}`prop-fpr-finite-range`.
 :::
 
-We know from {prf:ref}`thm-mgr-pedersen-rank-bound` that $\mathrm{rk}_\mathrm{F}(G) \le \mathrm{rk}_\mathrm{P}(G) < \omega^2$; then, {prf:ref}`cor-mgr-frank-form` implies that $\mathrm{rk}_\mathrm{F}(G) = \omega M + 1$ for some $M \in \mathbb{N}$.
+We know from {prf:ref}`thm-mgr-pedersen-rank-bound` that $\mathrm{rk}_\mathrm{F}(G) \le \mathrm{rk}_\mathrm{P}(G) < \omega^2$; then, {prf:ref}`cor-fpr-fell-point-form` implies that $\mathrm{rk}_\mathrm{F}(G) = \omega M + 1$ for some $M \in \mathbb{N}$.
 
 :::{prf:proposition} Proposition 5.4 of {cite}`CodenottiLupiniMilizia2026`
 :label: prop-mgr-fell-constraint
@@ -595,7 +449,7 @@ $$ (eq-mgr-bound-with-dim)
 
 Fix $t = [\pi]$ such that $\mathrm{rk}_\mathrm{F}(t,G) = \omega M + 1$. Considering {eq}`eq-mgr-bound-with-dim`, we have $\dim(\pi) \ge M + 1$.
 
-The pointwise estimate in {prf:ref}`prop-mgr-fell-pedersen` implies that $\omega M + 1 \le \mathrm{rk}_\mathrm{P}(t,G)$.
+The pointwise estimate in {prf:ref}`prop-fpr-fell-locality` implies that $\omega M + 1 \le \mathrm{rk}_\mathrm{P}(t,G)$.
 The latter, by definition, is $\mathrm{rk}_\mathrm{P}(t,G) = \omega \ell_\mathrm{P}(t,G) + \dim(\pi)$.
 We deduce that $\mathrm{rk}_\mathrm{P}(t,G) \ge \omega M + \dim(\pi) \ge \omega M + (M + 1)$.
 The conclusion follows, since $\mathrm{rk}_\mathrm{P}(G) = \sup\{\mathrm{rk}_\mathrm{P}(t,G) \mid t \in \widehat{G}\}$.
@@ -624,8 +478,8 @@ Item (1) is {prf:ref}`prop-mgr-mu-rank`. In item (2), the bound on the Fell rank
 a point is {eq}`eq-mgr-bound-with-dim`, proved in the proof of
 {prf:ref}`prop-mgr-fell-constraint`; the form of the Fell rank of $G$ is the
 paragraph before {prf:ref}`prop-mgr-fell-constraint`, which uses
-{prf:ref}`prop-mgr-fell-pedersen`, {prf:ref}`thm-mgr-pedersen-rank-bound` and
-{prf:ref}`cor-mgr-frank-form`; and the lower bound on the Pedersen rank is
+{prf:ref}`prop-fpr-fell-locality`, {prf:ref}`thm-mgr-pedersen-rank-bound` and
+{prf:ref}`cor-fpr-fell-point-form`; and the lower bound on the Pedersen rank is
 {prf:ref}`prop-mgr-fell-constraint`.
 :::
 
@@ -672,7 +526,7 @@ Now, for any $[\pi] \in \widehat{G}$, and any $a \in C^*(G\times L)_+$, we have 
 Let $(U,a)$ be a positive local section for $G\times L$, around a point of the form $([\pi],[\mathrm{triv}_L]) \in \widehat{G}\times\widehat{L} \cong \widehat{G\times L}$.
 Consider $V = \{ t \in \widehat{G} \mid (t,[\mathrm{triv}_L]) \in U \}$.
 Then, $(V, p(a))$ is a positive local section around $[\pi] \in \widehat{G}$, whose weight coincides with the weight $w_a$ restricted to $V\times\{[\mathrm{triv}_L]\} \cong V$.
-It follows from {prf:ref}`rem-mgr-restriction` that $r(U,a) \ge r(V,p(a))$; thus, $r(U,a) \ge \mathrm{rk}_\mathrm{F}([\pi],G)$. This holds for all positive local sections around $([\pi],[\mathrm{triv}_L])$, hence, $\mathrm{rk}_\mathrm{F}(([\pi],[\mathrm{triv}_L]),G\times L) \ge \mathrm{rk}_\mathrm{F}([\pi],G)$, and this implies the first assertion of the statement, by taking the supremum over $[\pi] \in \widehat{G}$.
+It follows from {prf:ref}`lem-fpr-open-locality` that $r(U,a) \ge r(V,p(a))$; thus, $r(U,a) \ge \mathrm{rk}_\mathrm{F}([\pi],G)$. This holds for all positive local sections around $([\pi],[\mathrm{triv}_L])$, hence, $\mathrm{rk}_\mathrm{F}(([\pi],[\mathrm{triv}_L]),G\times L) \ge \mathrm{rk}_\mathrm{F}([\pi],G)$, and this implies the first assertion of the statement, by taking the supremum over $[\pi] \in \widehat{G}$.
 
 Suppose now that $\mathrm{rk}_\mathrm{F}(L) = 1$.
 Given any point $([\pi],[\rho]) \in \widehat{G}\times\widehat{L}$, and a positive local section $(U,a)$ around $[\pi]$, there is a positive local section $(V,b)$ around $[\rho]$ with $r(V,b) = 1$, and we can consider $(U\times V, a\otimes b)$ which gives a positive local section around $([\pi],[\rho])$.
@@ -787,7 +641,7 @@ with $i+j=k$.
 
 :::{prf:proof}
 These are the computations of Subsection [](#sec-mgr-examples-with-fell-rank-1), which
-use {prf:ref}`prop-mgr-fell-constraint` and {prf:ref}`prop-mgr-fell-pedersen` for the Fell ranks
+use {prf:ref}`prop-mgr-fell-constraint` and {prf:ref}`prop-fpr-fell-locality` for the Fell ranks
 and {prf:ref}`lem-mgr-product-f` and {prf:ref}`lem-mgr-product-p` for the products.
 :::
 
@@ -1077,7 +931,7 @@ $\mathrm{rk}_\mathrm{F}(A_{m,k}) = \omega m + 1$.
 :::
 
 :::{prf:proof}
-Since $\mathrm{rk}_\mathrm{P}(A_{m,k}) = \omega m + k$, we know from {prf:ref}`prop-mgr-fell-pedersen` and {prf:ref}`cor-mgr-frank-form` that $\mathrm{rk}_\mathrm{F}(A_{m,k}) \le \omega m + 1$.
+Since $\mathrm{rk}_\mathrm{P}(A_{m,k}) = \omega m + k$, we know from {prf:ref}`prop-fpr-fell-locality` and {prf:ref}`cor-fpr-fell-point-form` that $\mathrm{rk}_\mathrm{F}(A_{m,k}) \le \omega m + 1$.
 Let $(U,a)$ be a positive local section around $[\tau]$.
 To prove the proposition, it is enough to show that
 $[\tau] \in \partial_m U$, where $U$ is endowed with the weight $w_a$.
@@ -1132,8 +986,8 @@ Exactly as in the computation of $\mathrm{rk}_\mathrm{P}(A_{m,k})$, we have that
 Thus, $\partial_m\widehat{B_m}$ consists of the representations lying over points of the form $(0,w)$, which have dimensions $1$ and $k$.
 The next step removes the representations having dimension $k$, leaving in the $(m+1)$-th stratum the one dimensional representations. Therefore, $\mathrm{rk}_\mathrm{P}(B_m) = \omega(m+1)+1$.
 
-{prf:ref}`cor-mgr-frank-form` and {prf:ref}`prop-mgr-fell-constraint` imply that $\mathrm{rk}_\mathrm{F}(B_m) \le \omega m + 1$.
-On the other hand, $\mathrm{rk}_\mathrm{F}(B_m) \ge \mathrm{rk}_\mathrm{F}(A_{m,k}) = \omega m + 1$, because $\widehat{B_m}$ contains $\widehat{A_{m,k}}$ as a closed subspace, corresponding to representations lying over $X\times\{0\}$ (and positive local sections for $B_m$ restrict to positive local sections for $A_{m,k}$, with the same weights), thus the inequality follows from {prf:ref}`rem-mgr-restriction`.
+{prf:ref}`cor-fpr-fell-point-form` and {prf:ref}`prop-mgr-fell-constraint` imply that $\mathrm{rk}_\mathrm{F}(B_m) \le \omega m + 1$.
+On the other hand, $\mathrm{rk}_\mathrm{F}(B_m) \ge \mathrm{rk}_\mathrm{F}(A_{m,k}) = \omega m + 1$, because $\widehat{B_m}$ contains $\widehat{A_{m,k}}$ as a closed subspace, corresponding to representations lying over $X\times\{0\}$ (and positive local sections for $B_m$ restrict to positive local sections for $A_{m,k}$, with the same weights), thus the inequality follows from {prf:ref}`lem-fpr-open-locality`.
 :::
 
 :::{prf:proposition} LogicArtificialis, with Alessandro Codenotti and Francesco Milizia, Proposition 6.10, Proposition 6.11, Proposition 6.12, Lemma 6.1, Lemma 6.2 of {cite}`CodenottiLupiniMilizia2026`
