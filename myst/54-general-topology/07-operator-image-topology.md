@@ -1246,3 +1246,115 @@ subspace $\bigcup_{0<q<p}\ell^q$ of $\ell^p$, and show that it can be chosen
 arbitrarily close to the norm of $\ell^p$ {cite}`DantasHajekRusso2024`. Its
 restriction to $S_\alpha(\ell^1)$ has the required properties.
 :::
+
+:::{prf:corollary} Smooth norms with a prescribed range topology, Corollary 4.22 of {cite}`LupiniOperatorImages2026`
+:label: cor-toi-all-compact-smooth
+
+Let $T\colon X\to Y$ be a compact injective operator from an infinite-dimensional
+separable real Banach space into a separable real Fréchet space, and let
+$1\leq p<\infty$. There is an injective nuclear operator $S\colon X\to\ell^p$ with
+dense range $N$ homeomorphic to $T(X)$ and contained in $\bigcap_{q>0}\ell^q$. For every
+$\eta>0$, $N$ admits a norm $\nu$ that is $C^\infty$-smooth away from $0$, locally
+depends on finitely many continuous linear functionals, and satisfies
+$\|x\|_p\leq\nu(x)\leq(1+\eta)\|x\|_p$ for $x\in N$. Consequently, every nonzero index
+of $\mathcal I_{\mathrm B}$ is the Borel index of such a range in $\ell^p$.
+:::
+
+:::{prf:proof}
+{prf:ref}`lem-toi-nuclear-transfer` gives an injective nuclear operator
+$S_0\colon X\to\ell^p$ with dense range $N_0$ homeomorphic to $T(X)$. Let
+$D\colon\ell^p\to\ell^p$ be the diagonal operator $D(x)=(2^{-n}x_n)_n$ and $S=DS_0$.
+Then $S$ is injective and nuclear, and its range $N$ is dense, as $N_0$ is dense and
+$D(\ell^p)$ contains the finitely supported sequences. Since
+$|(Dx)_n|\leq2^{-n}\|x\|_p$, $D(\ell^p)\subseteq\bigcap_{q>0}\ell^q$. For
+$K_j=\overline{S_0(jB_X)}$ and $C_j=K_j\cap N_0$, compactness and injectivity give
+$D(C_j)=D(K_j)\cap N$, and $D$ restricts to homeomorphisms of the compact sets $K_j$.
+So $N_0$ and $N$ are covered by corresponding closed totally bounded pieces, and, both
+being noncomplete, they are homeomorphic by
+{prf:ref}`prop-toi-operator-small-universal` and
+Corollary 2.5 of {cite}`BanakhCauty1997`, as in the proof of
+{prf:ref}`lem-toi-nuclear-transfer`. Restricting to $N$ a norm of Dantas, Hájek and
+Russo on $\bigcup_{0<q<p}\ell^q$ {cite}`DantasHajekRusso2024`, rescaled, gives $\nu$.
+The last assertion follows from the compact realisations of
+{prf:ref}`thm-cc-banach-classification` and
+{prf:ref}`rem-toi-nuclear-complexity`; see also {prf:ref}`cor-cc-banach-list`.
+:::
+
+(sec-toi-census)=
+## Counting homeomorphism types
+
+Banakh, Dobrowolski and Plichko asked whether the Borel type of an
+infinite-dimensional operator image determines its topology, and how many
+homeomorphism types each exact class contains (Section 1 of {cite}`BDP2000`). They
+answered the first question negatively, with two operator images of
+$\boldsymbol\Pi^0_3\setminus\boldsymbol\Sigma^0_3$ that are not homeomorphic, one of them
+universal for this absolute class and the other not (Theorem 3.7 of {cite}`BDP2000`).
+The next proposition determines which exact classes are empty.
+
+:::{prf:proposition} Nonempty classes, Proposition 4.1 of {cite}`LupiniOperatorImages2026`
+:label: prop-toi-census
+
+For $1\leq\alpha<\omega_1$, let $m_\alpha$, $a_\alpha$ and $d_\alpha$ be the numbers of
+homeomorphism types of infinite-dimensional operator images of separable Fréchet
+spaces in the differences of absolute classes
+
+$$
+ \boldsymbol\Pi^0_{1+\alpha}\setminus\boldsymbol\Sigma^0_{1+\alpha},\qquad
+ \boldsymbol\Sigma^0_{1+\alpha}\setminus\boldsymbol\Pi^0_{1+\alpha},\qquad
+ \mathrm D(\boldsymbol\Pi^0_{1+\alpha})\setminus(\boldsymbol\Pi^0_{1+\alpha}\cup\boldsymbol\Sigma^0_{1+\alpha}),
+$$
+
+respectively. With $\lambda$ a nonzero countable limit ordinal and $\beta\geq1$,
+
+$$
+\begin{array}{c|ccc}
+ \alpha & m_\alpha & a_\alpha & d_\alpha\\ \hline
+ 1 & 1 & 1 & 1\\
+ 2 & \geq2 & \geq1 & \geq1\\
+ \beta+2 & \geq1 & \geq1 & \geq1\\
+ \lambda & \geq1 & 0 & 0\\
+ \lambda+1 & 0 & \geq1 & \geq1
+\end{array}
+$$
+
+For operators between Banach spaces the same table holds, except that $m_\lambda=0$.
+The lower bounds are not asserted to be sharp.
+:::
+
+:::{prf:proof}
+The first row is Theorem 3.1 of {cite}`BDP2000`, with the models $s=(-1,1)^{\mathbb N}$,
+$\Sigma$ and $\Sigma\times s$, all of which are ranges of operators between Banach
+spaces; the bound $m_2\geq2$ is Theorem 3.7 of {cite}`BDP2000`. For $\alpha\geq1$, a
+subspace of a Polish space belongs to one of these absolute classes exactly when it
+belongs to the corresponding class of the Polish space, by
+{prf:ref}`lem-toi-absolute`, except for the absolute class $\boldsymbol\Sigma^0_2$ of
+$\sigma$-compact spaces, which is contained in the relative class.
+
+If $N$ is an operator image in $\boldsymbol\Sigma^0_\lambda=\boldsymbol\Sigma^0_{1+\lambda}$,
+it belongs to $\boldsymbol\Pi^0_{1+\xi}\subseteq\boldsymbol\Pi^0_\lambda$ for some
+$\xi<\lambda$ ({prf:ref}`cor-cc-additive-limit`), so $a_\lambda=0$. An operator
+image in $\boldsymbol\Pi^0_{1+\lambda+1}$ belongs to $\boldsymbol\Pi^0_{1+\lambda}$, which is
+contained in $\boldsymbol\Sigma^0_{1+\lambda+1}$, by
+{prf:ref}`thm-bdp-restrictions`(1); so $m_{\lambda+1}=0$, and, as
+$\mathrm D(\boldsymbol\Pi^0_{1+\lambda})\subseteq\boldsymbol\Pi^0_{1+\lambda+1}$, also
+$d_\lambda=0$. For operators from Banach spaces,
+{prf:ref}`thm-bdp-restrictions`(2) excludes the exact class
+$\boldsymbol\Pi^0_{1+\lambda}$, so $m_\lambda=0$.
+
+The remaining positive entries, at $\alpha\geq2$, are complexity classes of ranges
+of nuclear operators between Banach spaces given by {prf:ref}`cor-cc-banach-list`,
+by the table of fractional indices ({prf:ref}`def-cc-fractional-classes`): for
+$\alpha=\beta+2$ with $\beta\geq0$, the class $\boldsymbol\Pi^0_{1+\alpha}$ is
+$\Gamma_{\beta+1}$; for $\alpha=\gamma+1$, the class $\boldsymbol\Sigma^0_{1+\alpha}$ is
+$\Gamma_{\gamma+1/2}$ when $\gamma$ is zero or a limit and the additive component of
+$\Gamma_{\gamma+1/2-\varepsilon}$ when $\gamma$ is a successor, and
+$\mathrm D(\boldsymbol\Pi^0_{1+\alpha})$ is $\Gamma_{\gamma+1/2+\varepsilon}$ when $\gamma$ is
+zero or a limit and $\Gamma_{\gamma+1/2}$ when $\gamma$ is a successor; all these indices
+lie in $\mathcal I_{\mathrm B}$. For a limit $\lambda$, an operator image of exact class
+$\boldsymbol\Pi^0_{1+\lambda}$ between Fréchet spaces is given by
+{prf:ref}`thm-cc-frechet-classification`, with the index $\lambda$.
+:::
+
+This does not decide the remaining counts. In particular, constructing another range
+of class $\boldsymbol\Pi^0_4\setminus\boldsymbol\Sigma^0_4$ does not show $m_3\geq2$ without a
+topological invariant that separates it from the universal one.

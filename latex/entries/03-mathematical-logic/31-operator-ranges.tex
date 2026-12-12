@@ -20,8 +20,9 @@ LogicArtificialis posted on Zenodo \cite{LupiniFell2026}. Saint Raymond's dual
 criterion with its canonical models, the ranges that are closed or have
 piecewise-continuous inverses, the phantom lengths of Fr\'echet subspaces, the
 nuclear realisations of the Banach list, the additive classes on a fixed James-space
-sum, and the failure of norm closedness in the argument of Banakh, Dobrowolski and
-Plichko are from a preprint of Lupini posted on
+sum, the failure of norm closedness in the argument of Banakh, Dobrowolski and
+Plichko, the images of bounded sets, Malicki's questions and the projections of
+ranges in $\ell^2$ are from a preprint of Lupini posted on
 Zenodo \cite{LupiniOperatorImages2026}. The paper, in its second arXiv version, and
 the preprints have not been refereed; their results are proved here by their
 arguments.
@@ -2329,7 +2330,15 @@ Remark~\ref{rem:toi-nuclear-complexity}, as $1+\eta+1\geq3$.
 
 For $\eta=0$, the operator $S_0\colon\ell^1\to F$ of
 Theorem~\ref{thm:toi-all-additive-universal} is nuclear and injective, with dense
-range in $\boldsymbol\Sigma^0_2(F)\setminus\boldsymbol\Pi^0_2(F)$.
+range in $\boldsymbol\Sigma^0_2(F)\setminus\boldsymbol\Pi^0_2(F)$; with the domain
+$\ell^2$, which has separable bidual, see Proposition~\ref{prop:cc-malicki-low}. For
+$\eta=1$, Corollary~\ref{cor:cc-fixed-james-additive} shows that the class
+$\boldsymbol\Sigma^0_3\setminus\boldsymbol\Pi^0_3$, about which Banakh, Dobrowolski and
+Plichko asked whether it contains two operator images that are not homeomorphic
+\cite[Question~3.8]{BDP2000}, contains the range of a nuclear operator from
+$E_{\mathrm J}$ in every infinite-dimensional separable Banach space
+\cite[Corollary~4.2]{LupiniOperatorImages2026}; that question remains open
+(Remark~\ref{rem:toi-bv-existence-versus-classification}).
 
 \begin{lemma}[Balls in the extension {\cite[Lemma~6.7]{LupiniOperatorImages2026}}]\label{lem:cc-extension-balls}
 \uses{prop:cc-additive-extension}
@@ -3368,3 +3377,228 @@ case $\alpha=0$ of \cite[Theorem~2.7]{BDP2000}
 \cite[Subsection~1.4]{LupiniPolishSubgroupsArXiv2026}; see also
 \cite[Section~5.5]{LupiniOperatorImages2026}.
 \end{remark}
+
+\begin{proposition}[A fixed domain for Malicki's first question {\cite[Proposition~5.17]{LupiniOperatorImages2026}}]\label{prop:cc-malicki-fixed}
+\uses{def:toi-nuclear, def:borel-hierarchy}
+For every infinite-dimensional separable Banach space $Y$ and every countable ordinal
+$\alpha$, there is an injective nuclear operator $T_\alpha\colon\ell^1\to Y$ with dense
+range such that
+\[
+ T_\alpha(\ell^1)\in\boldsymbol\Pi^0_{1+\alpha+2}(Y)\setminus\boldsymbol\Pi^0_{1+\alpha+1}(Y).
+\]
+Thus the images of the single domain $\ell^1$ in each such $Y$ have unbounded Borel
+complexity.
+\end{proposition}
+
+\begin{proof}
+\uses{thm:toi-all-additive-universal, prop:hierarchy-inclusions}
+Theorem~\ref{thm:toi-all-additive-universal} gives an injective nuclear operator
+$T_\alpha\colon\ell^1\to Y$ with dense range in
+$\boldsymbol\Sigma^0_{1+\alpha+1}(Y)\setminus\boldsymbol\Pi^0_{1+\alpha+1}(Y)$, and
+$\boldsymbol\Sigma^0_{1+\alpha+1}(Y)\subseteq\boldsymbol\Pi^0_{1+\alpha+2}(Y)$
+(Proposition~\ref{prop:hierarchy-inclusions}).
+\end{proof}
+
+\begin{proposition}[Dense $F_\sigma$ Banach subspaces {\cite[Proposition~5.18]{LupiniOperatorImages2026}}]\label{prop:cc-malicki-low}
+\uses{def:toi-nuclear, def:cc-complexity-class}
+Every infinite-dimensional separable Banach space $Y$ is the target of an injective
+nuclear operator $S\colon\ell^2\to Y$ with dense range of complexity class
+$\boldsymbol\Sigma^0_2$ in $Y$.
+\end{proposition}
+
+\begin{proof}
+\uses{lem:cc-closed-image, thm:open-mapping}
+By the theorem of Ovsepian and Pełczyński \cite{OvsepianPelczynski1975}, $Y$ has a
+bounded biorthogonal system $(y_n,y_n^*)_{n\geq1}$ such that the span of the $y_n$ is
+dense; normalise so that $\|y_n\|=1$. Put $S(a)=\sum_{n\geq1}2^{-n}a_ny_n$ for
+$a\in\ell^2$. This series of rank-one operators converges absolutely in norm, so $S$
+is nuclear. Its range contains every $y_n$, so it is dense, and $S$ is injective, as
+$y_n^*(S(a))=2^{-n}a_n$. It is not surjective, since a compact operator onto an
+infinite-dimensional Banach space would be open (Theorem~\ref{thm:open-mapping}) and
+map the unit ball onto a relatively compact neighbourhood of $0$. As $\ell^2$ is
+reflexive, its balls are weakly compact, and $S$ maps them to norm compact sets, so
+$S(\ell^2)=\bigcup_mS(mB_{\ell^2})$ is $\sigma$-compact and belongs to
+$\boldsymbol\Sigma^0_2(Y)$. By Lemma~\ref{lem:cc-closed-image}, the dense proper range is
+not in $\boldsymbol\Pi^0_2(Y)$.
+\end{proof}
+
+\begin{remark}[A question of Banakh, Dobrowolski and Plichko on difference classes {\cite[Theorem~4.26]{LupiniOperatorImages2026}}]\label{rem:cc-q211}
+\uses{cor:cc-banach-list, thm:cc-complexity-frechetable}
+Banakh, Dobrowolski and Plichko asked whether, for a limit ordinal $\alpha$, some
+operator image has complexity class $\mathrm D(\boldsymbol\Pi^0_{1+\alpha+1})$, the answer
+being positive for $\alpha=0$ \cite[Question~2.11]{BDP2000}. As
+$\alpha+\tfrac12+\varepsilon\in\mathcal I_{\mathrm B}$, Corollary~\ref{cor:cc-banach-list}
+answers it positively for every countable limit $\alpha$, with the range of an
+injective nuclear operator with dense range in every infinite-dimensional separable
+Banach space, in particular in $c_0(\mathbb N;Z)$ for every nontrivial separable
+Banach space $Z$; and Theorem~\ref{thm:cc-complexity-frechetable} gives such ranges in
+$W^{\mathbb N}$ for every nontrivial separable Fr\'echet space $W$.
+\end{remark}
+
+\subsubsection{Images of bounded sets}\label{sec:cc-bounded-images}
+
+Banakh, Dobrowolski and Plichko asked whether an injective operator
+$T\colon X\to Y$ between separable Banach spaces such that
+$TB\in\boldsymbol\Pi^0_{1+\alpha+1}(Y)$ for every closed bounded set $B\subseteq X$ must
+satisfy $TX\in\boldsymbol\Pi^0_{1+\alpha+2}(Y)$ \cite[Question~1.9]{BDP2000}. The
+results below answer it for $\alpha=0$, give a criterion under a multiplicative
+bound, and show that the images of the balls of one norm do not suffice. They also
+show that a compact operator that preserves the weak topology of the unit ball has a
+$\boldsymbol\Pi^0_3$ range.
+
+\begin{proposition}[Preserving the weak topology of the unit ball {\cite[Proposition~4.3]{LupiniOperatorImages2026}}]\label{prop:cc-weak-ball-adjoint}
+\uses{def:wsd-norming, def:weak-topology}
+Let $T\colon X\to Y$ be a compact injective operator between Banach spaces, and put
+$M=\overline{T^*(Y^*)}$, the norm closure. The following are equivalent:
+\begin{enumerate}
+\item[(i)] $T$ restricts to a homeomorphism of the unit ball $B_X$, with the weak
+      topology, onto $T(B_X)$, with the norm topology;
+\item[(ii)] $M=X^*$;
+\item[(iii)] $T^{**}$ is injective.
+\end{enumerate}
+If $X$ and $Y$ are separable, these conditions imply $TX\in\boldsymbol\Pi^0_3(Y)$, and
+$TX\in\boldsymbol\Sigma^0_3(Y)\setminus\boldsymbol\Pi^0_3(Y)$ requires $M$ not to be
+norming.
+\end{proposition}
+
+\begin{proof}
+\uses{lem:wsd-norming, thm:cc-oi-saint-raymond, thm:hahn-banach}
+Since $\ker T^{**}$ is the annihilator of $T^*(Y^*)$, (ii) and (iii) are equivalent.
+As $T$ is compact, it is continuous from the weak topology of $B_X$ to the norm
+topology: a bounded weakly convergent net has a norm convergent image. Assume (ii),
+and let $x_i,x\in B_X$ with $Tx_i\to Tx$ in norm. For $f\in X^*$ and $\varepsilon>0$
+choose $g\in Y^*$ with $\|f-T^*g\|<\varepsilon$; then
+$|f(x_i-x)|\leq2\varepsilon+|g(Tx_i-Tx)|$, so $x_i\to x$ weakly, which proves (i).
+If $M\neq X^*$, the Hahn--Banach theorem gives a nonzero $z\in B_{X^{**}}$ vanishing
+on $M$. By Goldstine's theorem choose a net $x_i\in B_X$ converging weak-star to $z$.
+As $T$ is compact, $T^{**}$ takes values in $Y$, and $Tx_i\to T^{**}z=0$ in norm: the
+net $(Tx_i)$ is relatively norm compact, and every cluster point has the values on
+$Y^*$ prescribed by $T^{**}z$. If (i) held, $x_i$ would converge weakly to $0$,
+contradicting $f(x_i)\to z(f)\neq0$ for a suitable $f\in X^*$.
+
+Let $X$ and $Y$ be separable and $N=T^*(Y^*)$. Approximating in norm the terms of
+a bounded weak-star convergent sequence gives $N_{(1)}=M_{(1)}$. By
+Lemma~\ref{lem:wsd-norming}(b) and Theorem~\ref{thm:cc-oi-saint-raymond}, $M$ is
+norming if and only if $N_{(1)}=X^*$, if and only if $TX\in\boldsymbol\Pi^0_3(Y)$. In
+particular (ii) gives $TX\in\boldsymbol\Pi^0_3(Y)$.
+\end{proof}
+
+\begin{corollary}[The unconditional bounded-set bound {\cite[Corollary~4.4]{LupiniOperatorImages2026}}]\label{cor:cc-q19}
+\uses{def:borel-hierarchy, def:cc-complexity-class}
+Let $T\colon X\to Y$ be an injective operator from a separable Banach space into a
+separable Fr\'echet space, and let $\theta=1+\alpha+1$ with $\alpha<\omega_1$. If
+$TB\in\boldsymbol\Pi^0_\theta(Y)$ for some closed bounded neighbourhood $B$ of $0$ in
+$X$, then $TX\in\boldsymbol\Sigma^0_{\theta+1}(Y)\subseteq\boldsymbol\Pi^0_{\theta+2}(Y)$.
+If the image of every closed bounded subset of $X$ is a $G_\delta$ subset of $Y$, then
+$TX\in\mathrm D(\boldsymbol\Pi^0_2)(Y)$; thus Question~1.9 of Banakh, Dobrowolski and
+Plichko has a positive answer for $\alpha=0$.
+\end{corollary}
+
+\begin{proof}
+\uses{prop:hierarchy-inclusions}
+The first assertion follows from $TX=\bigcup_{m\geq1}mTB$. If the images of all
+closed bounded sets are $G_\delta$, then $T$ is a strong $G_\delta$-embedding, taking
+for $U$ the closed unit ball, and the range of a strong $G_\delta$-embedding belongs to
+$\mathrm D(\boldsymbol\Pi^0_2)(Y)\subseteq\boldsymbol\Pi^0_3(Y)$ \cite[Theorem~1.8]{BDP2000}
+\cite[Corollary~4.4]{LupiniOperatorImages2026}.
+\end{proof}
+
+\begin{theorem}[A conditional bounded-set criterion {\cite[Theorem~4.5]{LupiniOperatorImages2026}}]\label{thm:cc-q19-sharp}
+\uses{def:borel-hierarchy, def:cc-complexity-class, def:toi-nuclear}
+Let $T\colon X\to Y$ be an injective operator from a separable Banach space into a
+separable Fr\'echet space, let $B_X$ be the closed unit ball of an equivalent norm on
+$X$, let $\theta=1+\alpha+1$ with $\alpha<\omega_1$, and assume
+$TX\in\boldsymbol\Pi^0_{\theta+1}(Y)$. The following are equivalent:
+\begin{enumerate}
+\item[(i)] $T(B_X)\in\boldsymbol\Pi^0_\theta(Y)$;
+\item[(ii)] $TF\in\boldsymbol\Pi^0_\theta(Y)$ for every closed bounded set $F\subseteq X$;
+\item[(iii)] $TX\in\mathrm D(\boldsymbol\Pi^0_\theta)(Y)$;
+\item[(iv)] $TX\in\boldsymbol\Sigma^0_{\theta+1}(Y)$.
+\end{enumerate}
+For every $\alpha$ there is an injective nuclear operator between separable Banach
+spaces whose range has complexity class $\mathrm D(\boldsymbol\Pi^0_\theta)$, and for every
+such operator the image of the closed unit ball of every equivalent norm belongs to
+$\boldsymbol\Pi^0_\theta\setminus\boldsymbol\Sigma^0_\theta$.
+\end{theorem}
+
+\begin{proof}
+\uses{thm:bdp-restrictions, cor:cc-bdp13, cor:cc-banach-list}
+Clearly (ii) implies (i), and (i) implies (iv) by taking the multiples of the ball.
+Under the assumed bound, (iv) implies (iii) by Theorem~\ref{thm:bdp-restrictions}(3).
+Corollary~\ref{cor:cc-bdp13}, with $\xi=\alpha+1$, gives (iii)$\Rightarrow$(ii): it
+bounds the images of the closed subsets of a neighbourhood of $0$, and every closed
+bounded set is mapped into that neighbourhood by a dilation. The realisations are
+given by Corollary~\ref{cor:cc-banach-list}, with the index
+$\alpha+\tfrac12+\varepsilon$ or $(\alpha+1)+\tfrac12$ according as $\alpha$ is zero or
+a limit, or a successor. If the image of a ball of such an operator were also in
+$\boldsymbol\Sigma^0_\theta$, so would be the union of its multiples, the range, which
+has complexity class $\mathrm D(\boldsymbol\Pi^0_\theta)$.
+\end{proof}
+
+The criterion does not settle Question~1.9 for positive $\alpha$; the next corollary
+shows that the balls of a single norm are not enough.
+
+\begin{corollary}[The balls of one norm do not suffice {\cite[Corollary~4.6]{LupiniOperatorImages2026}}]\label{cor:cc-all-ball-obstruction}
+\uses{def:toi-nuclear, def:borel-hierarchy}
+For every countable ordinal $\alpha$ and every infinite-dimensional separable Banach
+space $Y$ there are an equivalent norm on $X=\ell^1$, with closed unit ball $B_X$, and
+an injective nuclear operator $T\colon X\to Y$ with dense range such that
+\[
+ T(x+rB_X)\in\boldsymbol\Pi^0_{1+\alpha+1}(Y)\setminus\boldsymbol\Sigma^0_{1+\alpha+1}(Y)
+ \quad(x\in X,\ r>0),\qquad
+ TX\in\boldsymbol\Sigma^0_{1+\alpha+2}(Y)\setminus\boldsymbol\Pi^0_{1+\alpha+2}(Y).
+\]
+\end{corollary}
+
+\begin{proof}
+\uses{thm:toi-all-additive-universal}
+Apply Theorem~\ref{thm:toi-all-additive-universal} with the parameter $\alpha+1$. Its
+assertion on balls gives the class of $T(rB_X)$, and
+$T(x+rB_X)=Tx+rT(B_X)$, with translations homeomorphisms of $Y$. Its assertion on the
+range gives the second formula.
+\end{proof}
+
+These examples do not answer Question~1.9 itself, since closed bounded sets need not
+be balls; for $\alpha=0$, by Corollary~\ref{cor:cc-q19}, some closed bounded set has an
+image that is not $G_\delta$.
+
+\subsubsection{Projections of ranges}\label{sec:cc-projections}
+
+Banakh, Cauty and Zarichnyi asked questions about the decompositions and projections
+of proper analytic linear subspaces \cite[Problems~1007 and~1008]{BanakhCautyZarichnyi2007}.
+For ranges of operators from Banach spaces into $\ell^2$, the required projections
+also follow from the theorem of Fonf, Lajara, Troyanski and Zanco on operator ranges
+\cite{FonfLajaraTroyanskiZanco2019}.
+
+\begin{proposition}[Proper projections of ranges {\cite[Proposition~5.5]{LupiniOperatorImages2026}}]\label{prop:cc-projections}
+\uses{def:cc-frechet-banach}
+Let $T\colon X\to\ell^2$ be an injective operator from a separable Banach space $X$
+with nonclosed range $N$. There are infinite-dimensional closed subspaces $H_1$ and
+$H_2$ with $\ell^2=H_1\oplus H_2$ orthogonally such that the orthogonal projections
+$P_i$ onto $H_i$ satisfy $P_iN\neq H_i$; if $N$ is dense, each $P_iN$ is dense and
+proper. If $T\colon X\to\mathbb R^{\mathbb N}$ is an operator from a Banach space,
+splitting the coordinates into two infinite sets gives two proper projected ranges in
+the corresponding copies of $\mathbb R^{\mathbb N}$.
+\end{proposition}
+
+\begin{proof}
+\uses{thm:closed-range, cor:open-mapping}
+Suppose first that $N$ is dense. Then $T^*\colon\ell^2\to X^*$ is injective, and it is
+not bounded below, by the closed range theorem (Theorem~\ref{thm:closed-range}). Its
+restriction to every finite-codimensional subspace fails to be bounded below as well:
+otherwise a sequence of unit vectors $u_n$ with $T^*u_n\to0$, decomposed along a
+finite-dimensional complement, would have a subsequence whose finite-dimensional
+components converge, and the lower bound on the other components would make it
+Cauchy; its limit would be a unit vector in $\ker T^*$. So we can choose recursively an
+orthonormal sequence $(e_n)$ with $\|T^*e_n\|<2^{-n}$. Let $H_2$ be the closed span of
+the $e_{2n}$ and $H_1=H_2^\perp$; both are infinite-dimensional, as $H_1$ contains the
+$e_{2n+1}$. If $P_iT$ were surjective onto $H_i$, its adjoint, the restriction of
+$T^*$ to $H_i$, would be bounded below (Theorem~\ref{thm:closed-range}), contrary to the
+choice of the $e_n$. The projected ranges are dense, as images of a dense set. For a
+general nonclosed $N$, apply this argument in the infinite-dimensional space
+$\overline N$, and add $\overline N^\perp$ to one of the two summands; both projected
+ranges remain proper by the same argument. For $\mathbb R^{\mathbb N}$, a continuous
+linear surjection from a Banach space would induce, by the open mapping theorem
+(Corollary~\ref{cor:open-mapping}), an isomorphism of a Banach quotient onto $\mathbb R^{\mathbb N}$, which
+is not normable; apply this to the two coordinate projections of $T$.
+\end{proof}
