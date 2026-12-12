@@ -17,9 +17,13 @@ the classification of the ranges in Lupini's paper
 {prf:ref}`def-cc-fractional-classes`. The description of the definable linear
 maps between quotients by Banach subspaces, and of the first half-step of their
 Solecki filtration ([](#sec-cc-banach-cover)), is from a preprint of
-LogicArtificialis posted on Zenodo {cite}`LupiniFell2026`. The paper, in its second
-arXiv version, and the preprint have not been refereed; their results are proved
-here by their arguments.
+LogicArtificialis posted on Zenodo {cite}`LupiniFell2026`. Saint Raymond's dual
+criterion with its canonical models, the ranges that are closed or have
+piecewise-continuous inverses, the phantom lengths of Fréchet subspaces, and the
+nuclear realisations of the Banach list are from a preprint of Lupini posted on
+Zenodo {cite}`LupiniOperatorImages2026`. The paper, in its second arXiv version, and
+the preprints have not been refereed; their results are proved here by their
+arguments.
 
 :::{prf:definition} Fréchet and Banach subspaces
 :label: def-cc-frechet-banach
@@ -53,6 +57,131 @@ infinite-dimensional Fréchet spaces, and let $\alpha<\omega_1$.
 These are Theorems 1.2 and 1.3 of {cite}`BDP2000`, in the notation used here;
 the first two go back to Saint Raymond (Theorem 38 of {cite}`SaintRaymond1976`).
 :::
+
+For a subset $F$ of the dual $X^*$ of a separable Fréchet space $X$, put
+$F_{(0)}=F$, let $F_{(\alpha+1)}$ be the set of limits of weak-star convergent
+sequences in $F_{(\alpha)}$, and let $F_{(\lambda)}=\bigcup_{\alpha<\lambda}F_{(\alpha)}$
+for nonzero limit ordinals $\lambda$. If $F$ is a linear subspace, so are all
+$F_{(\alpha)}$. For a Banach space $X$ these are the weak-star derived sets of
+{prf:ref}`def-wsd-derived-sets`.
+
+:::{prf:theorem} Saint Raymond's dual criterion, Theorem 1.1 of {cite}`BDP2000`
+:label: thm-cc-oi-saint-raymond
+
+Let $T\colon X\to Y$ be an injective operator between separable Fréchet spaces
+and $\alpha$ a countable ordinal, and let $T^*\colon Y^*\to X^*$ be its adjoint.
+The following are equivalent:
+
+- (1) $TX\in\boldsymbol\Pi^0_{1+\alpha+1}(Y)$;
+- (2) $T^{-1}\colon TX\to X$ is Borel of class $\alpha$, that is,
+  $TF\in\boldsymbol\Pi^0_{1+\alpha}(TX)$ for every closed set $F\subseteq X$;
+- (3) $(T^*Y^*)_{(\alpha)}=X^*$.
+
+If $\alpha$ is zero or a limit ordinal, these conditions are also equivalent to
+$TX\in\boldsymbol\Pi^0_{1+\alpha}(Y)$. Moreover, for every countable ordinal $\beta$
+there are a separable Fréchet space $N_\beta$, an injective operator
+$r_\beta\colon X\to N_\beta$ with dense range, and an injective operator
+$v_{0,\beta}\colon N_\beta\to Y$ such that
+
+$$
+ v_{0,\beta}\circ r_\beta=T,\qquad
+ r_\beta^*(N_\beta^*)=(T^*Y^*)_{(\beta)},\qquad
+ v_{0,\beta}^{-1}\text{ is Borel of class }\beta;
+$$
+
+if $X$ is a Banach space and $\beta$ is a successor ordinal, $N_\beta$ is a Banach
+space.
+:::
+
+:::{prf:proof}
+The equivalence of (1), (2) and (3), and of $TX\in\boldsymbol\Pi^0_{1+\alpha}(Y)$
+when $\alpha$ is zero or a limit, is Theorem 1.1 of {cite}`BDP2000`, where it is
+derived from Proposition 19, Théorèmes 31, 44, 47 and 54, and
+Corollaire 45 of {cite}`SaintRaymond1976`; condition (3) is condition (5) there. The models
+are constructed in Théorème 31 of {cite}`SaintRaymond1976`; for $\beta=0$ one may
+take $N_0=\overline{TX}$, $r_0=T$ and $v_{0,0}$ the inclusion. There $r_\beta$ is
+the canonical injection of $X$ into the model of order $\beta$, and the identity
+$r_\beta^*(N_\beta^*)=(T^*Y^*)_{(\beta)}$ is the description of the space of linear
+forms of linear class $\beta$: by Théorème 25 and
+Corollaire 26 of {cite}`SaintRaymond1976`, these are $T^*Y^*$ for $\beta=0$, the pointwise
+limits of sequences of forms of class $\beta$ at $\beta+1$, and the union of the
+earlier classes at limits. That $v_{0,\beta}^{-1}$ is Borel of class $\beta$ is
+Théorème 36 of {cite}`SaintRaymond1976`, and the assertion on Banach spaces is
+Théorème 38 of {cite}`SaintRaymond1976`; the first paragraph of the proof of
+Theorem 1.10 of {cite}`BDP2000` refers to Théorème 35 for the class of
+$v_{0,\beta}^{-1}$, which is Théorème 36 (Theorem 2.9 of {cite}`LupiniOperatorImages2026`).
+:::
+
+:::{prf:corollary} Saint Raymond's models are the Solecki subspaces, Section 2.4 of {cite}`LupiniOperatorImages2026`
+:label: cor-cc-oi-solecki-models
+
+In {prf:ref}`thm-cc-oi-saint-raymond`, $v_{0,\beta}(N_\beta)$ is the Solecki
+subgroup $s^{TX}_\beta(Y)$ for every countable ordinal $\beta$, and its Polish
+topology is the one transported from $N_\beta$ by $v_{0,\beta}$.
+:::
+
+:::{prf:proof}
+The range $v_{0,\beta}(N_\beta)$ is a Fréchet subspace of $Y$ containing $TX$,
+and it belongs to $\boldsymbol\Pi^0_{1+\beta+1}(Y)$ by the equivalence of (1) and
+(2) applied to $v_{0,\beta}$. By {prf:ref}`thm-cc-characterize-solecki-frechet`,
+$s^{TX}_\beta(Y)$ is the smallest such Fréchet subspace, so
+$s^{TX}_\beta(Y)\subseteq v_{0,\beta}(N_\beta)$. Conversely,
+$v_{0,\beta}(N_\beta)$ is the smallest Borel linear subspace of $\overline{TX}$ of
+relative class $\boldsymbol\Pi^0_{1+\beta+1}$ containing $TX$
+(Corollaire 53 of {cite}`SaintRaymond1976`), and
+$s^{TX}_\beta(Y)\cap\overline{TX}=s^{TX}_\beta(Y)$ is such a subspace. Hence the two
+are equal, and the Polish topology of $s^{TX}_\beta(Y)$, being unique, is the one
+transported from $N_\beta$ (Section 2.4 of {cite}`LupiniOperatorImages2026`).
+:::
+
+:::{prf:lemma} Closed ranges, Lemma 2.3 of {cite}`LupiniOperatorImages2026`
+:label: lem-cc-closed-image
+
+Let $T\colon X\to Y$ be an injective operator between Fréchet spaces. Then $TX$
+is closed in $Y$ if and only if $T$ is an isomorphism of $X$ onto $TX$. If $TX$ is
+dense in $Y$ and $TX\in\boldsymbol\Pi^0_2(Y)$, then $TX=Y$.
+:::
+
+:::{prf:proof}
+If $TX$ is closed in $Y$, it is a Fréchet space, and $T\colon X\to TX$ is a
+continuous bijective homomorphism of Polish groups, hence an isomorphism
+({prf:ref}`cor-open-mapping`). Conversely, the range of an isomorphism onto
+its image is complete for the uniformity of $Y$, hence closed. If $TX$ is a dense
+$G_\delta$ subset of $Y$ and $y\in Y\setminus TX$, then $y+TX$ is a dense $G_\delta$
+subset of $Y$ disjoint from $TX$, contrary to the Baire category theorem
+({prf:ref}`thm-baire-category`).
+:::
+
+:::{prf:proposition} Piecewise-continuous inverses, Proposition 2.10 of {cite}`LupiniOperatorImages2026`
+:label: prop-cc-piecewise-inverse
+
+Let $T\colon X\to Y$ be an injective operator between separable Fréchet spaces,
+and give $N=TX$ the topology inherited from $Y$. The following are equivalent:
+
+- (i) $N$ is closed in $Y$;
+- (ii) $T^{-1}\colon N\to X$ is continuous;
+- (iii) $N$ has a countable cover by relatively closed sets $C_j$ such that
+  each restriction $T^{-1}|_{C_j}$ is continuous.
+:::
+
+:::{prf:proof}
+{prf:ref}`lem-cc-closed-image` gives (i)$\Rightarrow$(ii), and (ii)$\Rightarrow$(iii)
+is immediate. Suppose (iii). The closed sets $T^{-1}(C_j)$ cover $X$, so by the
+Baire category theorem ({prf:ref}`thm-baire-category`) one of them contains
+$x_0+\{x:p(x)<1\}$ for some $x_0\in X$ and some continuous seminorm $p$ on $X$. Let
+$Tx_n\to0$ in $Y$, and put $a_n=\max\{1,2p(x_n)\}$ and $u_n=x_n/a_n$. Then
+$p(u_n)\leq1/2$ and $Tu_n\to0$. The points $T(x_0+u_n)$ lie in the selected
+$C_j$ and converge to $Tx_0\in C_j$, so $u_n\to0$ by the continuity of
+$T^{-1}|_{C_j}$. If $a_n>1$ for infinitely many $n$, then $p(u_n)=1/2$ along these
+$n$, which is impossible; so $a_n=1$ eventually, and $x_n\to0$. As $T^{-1}$ is linear
+and $N$ is metrizable, $T^{-1}$ is continuous, hence uniformly continuous. A Cauchy
+sequence in $N$ is mapped to a Cauchy sequence in the complete space $X$, so $N$ is
+complete, and closed in $Y$.
+:::
+
+Thus a nonclosed range never has a piecewise-continuous inverse in the sense
+of (iii), even when its inverse is of Borel class one; the pieces must be
+relatively closed for the Baire argument.
 
 :::{prf:theorem} Ding–Gao
 :label: thm-ding-gao
@@ -3126,7 +3255,9 @@ complexity class given by the table of fractional indices
 $\mathcal I_{\mathbb Z}$ by linear maps; {prf:ref}`thm-cc-additive-ranges`
 realises every other index by maps between separable Banach spaces, hence also
 between separable Fréchet spaces. The assertion on the Solecki subgroups is
-{prf:ref}`thm-cc-characterize-solecki-frechet`.
+{prf:ref}`thm-cc-characterize-solecki-frechet`. The classification of the
+ranges is also stated for operator images in
+Theorem 2.11 of {cite}`LupiniOperatorImages2026`.
 :::
 
 :::{prf:theorem} Theorem 11.2 of {cite}`LupiniPolishSubgroupsArXiv2026`
@@ -3180,6 +3311,166 @@ Borel index lies in $\mathcal I_{\mathrm B}$ by
 $\mathcal I_{\mathrm B}$ by a compact injective operator between separable
 Banach spaces, and {prf:ref}`cor-cc-banach-fixed-target` gives the
 assertions on a fixed target.
+:::
+
+:::{prf:corollary} Nuclear realisations of the Banach list, Corollary 3.6 of {cite}`LupiniOperatorImages2026`
+:label: cor-cc-banach-list
+
+Let $F$ be an infinite-dimensional separable Banach space, let
+$\xi\in\mathcal I_{\mathrm B}$ with $\xi>0$, and let $\varepsilon_n\downarrow0$ be
+positive numbers. There are a separable Banach space $X$ and an injective nuclear
+operator $S\colon X\to F$ with dense range such that
+$\ell_{\boldsymbol\Delta}(S(X);F)=\xi$ and $a_n(S)\leq\varepsilon_n$ for every
+$n\geq1$.
+:::
+
+:::{prf:proof}
+By {prf:ref}`thm-cc-banach-classification` there are a separable Banach space
+$X$ and a compact injective operator $T\colon X\to F$ with
+$\ell_{\boldsymbol\Delta}(T(X);F)=\xi$. As $\xi>0$, the range is not closed, so $X$
+is infinite-dimensional. {prf:ref}`lem-toi-nuclear-transfer` gives an injective
+nuclear operator $S\colon X\to F$ with dense range, approximation numbers bounded
+by the $\varepsilon_n$, and range homeomorphic to $T(X)$; by
+{prf:ref}`rem-toi-nuclear-complexity`, $\ell_{\boldsymbol\Delta}(S(X);F)=\xi$.
+:::
+
+:::{prf:corollary} Additive ranges at limit levels, Theorem 3.1(ii) of {cite}`LupiniOperatorImages2026`
+:label: cor-cc-additive-limit
+
+Let $T\colon X\to Y$ be an injective operator between separable Fréchet spaces
+and let $\lambda$ be a nonzero countable limit ordinal. If
+$TX\in\boldsymbol\Sigma^0_{1+\lambda}(Y)$, then $TX\in\boldsymbol\Pi^0_{1+\xi}(Y)$ for
+some $\xi<\lambda$.
+:::
+
+:::{prf:proof}
+Let $\rho$ be the Solecki rank of $N=TX$ in $Y$, so that $N=s^N_\rho(Y)$ belongs to
+$\boldsymbol\Pi^0_{1+\rho+1}(Y)$ by {prf:ref}`thm-cc-solecki-minimality`. If
+$\rho<\lambda$, take $\xi=\rho+1<\lambda$. Otherwise, as
+$N\in\boldsymbol\Sigma^0_{1+\lambda}(Y)\subseteq\boldsymbol\Pi^0_{1+\lambda+1}(Y)$
+({prf:ref}`prop-hierarchy-inclusions`), the minimality of
+$s^N_\lambda(Y)$ gives $s^N_\lambda(Y)=N$, so $\rho=\lambda$. Then $N$ is not closed,
+and by {prf:ref}`thm-cc-solecki-rank-classes` its complexity class is
+$\boldsymbol\Pi^0_{1+\lambda}$, so $N\notin\boldsymbol\Sigma^0_{1+\lambda}(Y)$, a
+contradiction.
+:::
+
+The phantom length of {prf:ref}`def-la-phantom-length` refines the Borel
+index of a Fréchet subspace. For a Fréchet subspace $N$ of a separable
+Fréchet space $Y$, the least Polish subgroup of $Y$ containing $N$ of Borel class
+at most $\alpha$ is the Solecki subgroup $s^N_\alpha(Y)$: by
+{prf:ref}`thm-cc-solecki-minimality` it is the least
+$\boldsymbol\Pi^0_{1+\alpha+1}$ subgroup containing $N$, and when $\alpha$ is zero or a
+limit it belongs to $\boldsymbol\Pi^0_{1+\alpha}(Y)$ by
+{prf:ref}`thm-farah-solecki`.
+
+:::{prf:proposition} Phantom length and complexity class, Proposition 2.13 of {cite}`LupiniOperatorImages2026`
+:label: prop-cc-phantom-dictionary
+
+Let $N$ be a nonclosed Fréchet subspace of a separable Fréchet space $Y$, with
+Solecki rank $\lambda+n$, where $\lambda$ is zero or a countable limit and
+$n<\omega$, and put $H=s^N_{\lambda+n-1}(Y)$ when $n\geq1$. Then
+
+$$
+ \ell_{\mathrm{Ph}}(Y/N)=
+ \begin{cases}
+  \lambda,&n=0,\\
+  \lambda+n,&n\geq1,\ N\notin\mathrm D(\boldsymbol\Pi^0_2)(H),\\
+  (\lambda+n-1)+\tfrac12+\varepsilon,
+    &n\geq1,\ N\in\mathrm D(\boldsymbol\Pi^0_2)(H)\setminus\boldsymbol\Sigma^0_2(H),\\
+  \lambda+\tfrac12,&n=1,\ N\in\boldsymbol\Sigma^0_2(H),\\
+  (\lambda+n-1)+\tfrac12-\varepsilon,
+    &n\geq2,\ N\in\boldsymbol\Sigma^0_2(H),\ N\in\boldsymbol\Sigma^0_{1+\lambda+n}(Y),\\
+  (\lambda+n-1)+\tfrac12,
+    &n\geq2,\ N\in\boldsymbol\Sigma^0_2(H),\ N\notin\boldsymbol\Sigma^0_{1+\lambda+n}(Y),
+ \end{cases}
+$$
+
+with the relative classes taken for the Polish topology of $H$. Moreover
+$N\in\Gamma_{\ell_{\mathrm{Ph}}(Y/N)}(Y)$, and the complexity class of $N$ in $Y$ is
+$\Gamma_{\ell_{\mathrm{Ph}}(Y/N)}$, except when $\ell_{\mathrm{Ph}}(Y/N)$ is a lower
+fractional index $\sigma+\tfrac12-\varepsilon$, in which case it is
+$\boldsymbol\Sigma^0_{1+\sigma+1}$.
+:::
+
+:::{prf:proof}
+Write $\rho=\lambda+n$. By the paragraph before the proposition, the bounds of
+{prf:ref}`def-la-phantom-length` read: $\ell_{\mathrm{Ph}}(Y/N)\leq\alpha$ if
+and only if $s^N_\alpha(Y)=N$, that is, $\rho\leq\alpha$;
+$\ell_{\mathrm{Ph}}(Y/N)\leq\alpha+\tfrac12$ if and only if
+$N\in\boldsymbol\Sigma^0_2(s^N_\alpha(Y))$;
+$\ell_{\mathrm{Ph}}(Y/N)\leq\alpha+\tfrac12+\varepsilon$ if and only if
+$N\in\mathrm D(\boldsymbol\Pi^0_2)(s^N_\alpha(Y))$; and, for a successor $\sigma$,
+$\ell_{\mathrm{Ph}}(Y/N)\leq\sigma+\tfrac12-\varepsilon$ if and only if
+$N\in\Gamma_{\sigma+1/2-\varepsilon}(Y)$. In particular
+$\ell_{\mathrm{Ph}}(Y/N)\leq\rho$, and $\ell_{\mathrm{Ph}}(Y/N)>\alpha$ for every
+ordinal $\alpha<\rho$. If $\sigma<\rho$ is a successor, then
+$N\notin\boldsymbol\Pi^0_{1+\sigma+1}(Y)$, by the minimality of $s^N_\sigma(Y)\neq N$, so
+the last bound at $\sigma$ holds if and only if
+$N\in\boldsymbol\Sigma^0_{1+\sigma+1}(Y)$.
+
+If $n=0$, then $\lambda=\rho$ is a nonzero limit, as $N$ is not closed, and no bound
+at an index below $\lambda$ holds. A bound $\alpha+\tfrac12$ or
+$\alpha+\tfrac12+\varepsilon$ with $\alpha<\lambda$ would give
+$N\in\mathrm D(\boldsymbol\Pi^0_2)(s^N_\alpha(Y))\subseteq\boldsymbol\Pi^0_3(s^N_\alpha(Y))$,
+hence $s^N_{\alpha+1}(Y)=s^N_1(s^N_\alpha(Y))=N$ by minimality, and $\rho\leq\alpha+1$;
+a bound $\sigma+\tfrac12-\varepsilon$ with $\sigma<\lambda$ would give
+$N\in\boldsymbol\Sigma^0_{1+\sigma+1}(Y)\subseteq\boldsymbol\Pi^0_{1+\sigma+2}(Y)$, and
+$\rho\leq\sigma+1$. Both contradict $\rho=\lambda$. So
+$\ell_{\mathrm{Ph}}(Y/N)=\lambda$.
+
+Let $n\geq1$ and $\alpha=\rho-1=\lambda+n-1$. The indices strictly between $\alpha$
+and $\rho$ are $\alpha+\tfrac12$ and $\alpha+\tfrac12+\varepsilon$, preceded by
+$\alpha+\tfrac12-\varepsilon$ when $\alpha$ is a successor, that is, when $n\geq2$.
+By {prf:ref}`thm-cc-solecki-rank-classes`, if $N\notin\mathrm D(\boldsymbol\Pi^0_2)(H)$
+its complexity class is $\boldsymbol\Pi^0_{1+\rho+1}$, so
+$N\notin\boldsymbol\Sigma^0_{1+\rho}(Y)$; the bounds at $\alpha+\tfrac12$ and
+$\alpha+\tfrac12+\varepsilon$ fail too, as
+$\boldsymbol\Sigma^0_2(H)\subseteq\mathrm D(\boldsymbol\Pi^0_2)(H)$, so
+$\ell_{\mathrm{Ph}}(Y/N)=\rho$. If
+$N\in\mathrm D(\boldsymbol\Pi^0_2)(H)\setminus\boldsymbol\Sigma^0_2(H)$, its complexity
+class is $\mathrm D(\boldsymbol\Pi^0_{1+\rho})$, so again
+$N\notin\boldsymbol\Sigma^0_{1+\rho}(Y)$; the bound at $\alpha+\tfrac12+\varepsilon$
+holds and those below it fail. If $N\in\boldsymbol\Sigma^0_2(H)$, the bound at
+$\alpha+\tfrac12$ holds; when $n=1$ there is no lower fractional index, and when
+$n\geq2$ the bound at $\alpha+\tfrac12-\varepsilon$ holds if and only if
+$N\in\boldsymbol\Sigma^0_{1+\alpha+1}(Y)=\boldsymbol\Sigma^0_{1+\lambda+n}(Y)$. This
+proves the formula.
+
+The last assertion follows by comparing the formula with the table of fractional
+indices ({prf:ref}`def-cc-fractional-classes`) and with the complexity classes
+of {prf:ref}`thm-cc-solecki-rank-classes`: the class is
+$\boldsymbol\Pi^0_{1+\lambda}=\Gamma_\lambda$ when $n=0$,
+$\boldsymbol\Pi^0_{1+\rho+1}=\Gamma_\rho$ in the second case,
+$\mathrm D(\boldsymbol\Pi^0_{1+\rho})=\Gamma_{\alpha+1/2+\varepsilon}$ in the third and
+sixth cases, where also
+$\Gamma_{\alpha+1/2}=\Gamma_{\alpha+1/2+\varepsilon}$, and
+$\boldsymbol\Sigma^0_{1+\lambda+1}=\Gamma_{\lambda+1/2}$ in the fourth case; in the
+fifth case it is $\boldsymbol\Sigma^0_{1+\rho}=\boldsymbol\Sigma^0_{1+\alpha+1}$, since $N$
+belongs to $\boldsymbol\Sigma^0_{1+\rho}(Y)$ and its class is
+$\boldsymbol\Sigma^0_{1+\rho}$ or $\mathrm D(\boldsymbol\Pi^0_{1+\rho})$.
+:::
+
+:::{prf:remark} What the phantom length records, Remarks 2.14 and 2.15 of {cite}`LupiniOperatorImages2026`
+:label: rem-cc-phantom-not-injective
+
+The assignment $\xi\mapsto\Gamma_\xi$ is not injective: at a successor $\sigma$,
+the indices $\sigma+\tfrac12$ and $\sigma+\tfrac12+\varepsilon$ carry the same class
+$\mathrm D(\boldsymbol\Pi^0_{1+\sigma+1})$, and by
+{prf:ref}`prop-cc-phantom-dictionary` they are told apart by the class of $N$
+in $s^N_\sigma(Y)$, not by its class in $Y$. Thus the complexity class of $N$ in $Y$
+determines only its Borel index, which is the image of $\ell_{\mathrm{Ph}}(Y/N)$
+under the map $\omega_1^{\mathrm{Ph}}\to\omega_1^{\boldsymbol\Delta}$ sending
+$\sigma+\tfrac12+\varepsilon$ to $\sigma+\tfrac12$ at every successor $\sigma$ and
+fixing the other indices. Realisation theorems that prescribe complexity classes,
+such as {prf:ref}`thm-cc-frechet-classification`, do not decide which of the two
+indices above a successor is attained. Grouped by unit intervals, the complexity
+classes of nonclosed Fréchet subspaces give the trichotomy of Banakh, Dobrowolski
+and Plichko: the indices $\xi$ with $\alpha<\xi\leq\alpha+1$ carry exactly the classes
+$\boldsymbol\Sigma^0_{1+\alpha+1}$, $\mathrm D(\boldsymbol\Pi^0_{1+\alpha+1})$ and
+$\boldsymbol\Pi^0_{1+\alpha+2}$, the lower fractional index
+$\alpha+\tfrac12-\varepsilon$, present when $\alpha$ is a successor, carrying the
+additive class.
 :::
 
 Much of this realisation theory is classical. Banakh, Dobrowolski and Plichko

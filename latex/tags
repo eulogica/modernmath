@@ -4913,3 +4913,14 @@ J02S rem:toi-bv-domains-and-balls
 J02T rem:toi-bv-existence-versus-classification
 J02U cor:toi-bv-frechet-targets
 J02V cor:toi-bv-smooth-lp
+933T thm:cc-oi-saint-raymond
+933U lem:cc-closed-image
+933V prop:cc-piecewise-inverse
+933W cor:cc-banach-list
+933X cor:cc-additive-limit
+933Y prop:cc-phantom-dictionary
+933Z rem:cc-phantom-not-injective
+J02W sec:toi-nuclear
+J02X lem:toi-nuclear-transfer
+J02Y rem:toi-nuclear-complexity
+9340 cor:cc-oi-solecki-models
