@@ -2664,6 +2664,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "HasCountableSeparatingOn",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Filter/CountableSeparatingOn.lean",
+  "kind": "class",
+  "line": 87,
+  "labels": [
+   "def:countably-generated"
+  ],
+  "sha256": "b036180ed01b4b7f30ecaa49fbf717d6d2c53725a1e25798d824dc4dac18c1e4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsClosed.exists_nat_bool_injection_of_not_countable",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Perfect.lean",
@@ -3611,6 +3624,136 @@
    "cor:borel-subspace-standard"
   ],
   "sha256": "2950fa849f0b1711163f66dfbce75af82bc504095ad4d6227d56e674296bdc12",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasurableSpace.CountablyGenerated",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/MeasurableSpace/CountablyGenerated.lean",
+  "kind": "class",
+  "line": 56,
+  "labels": [
+   "def:countably-generated"
+  ],
+  "sha256": "9686a0e620850e9a1db7e648b1af75e3c33cff3aa042391ca673295f5c194052",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasurableSpace.CountablySeparated",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/MeasurableSpace/CountablyGenerated.lean",
+  "kind": "class",
+  "line": 321,
+  "labels": [
+   "def:countably-generated"
+  ],
+  "sha256": "9b56a2d5305f4fd56939c995530e6c75531a9f3e49af5813a0c4a5b4844c9cf5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasurableSpace.SeparatesPoints",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/MeasurableSpace/CountablyGenerated.lean",
+  "kind": "class",
+  "line": 273,
+  "labels": [
+   "def:countably-generated"
+  ],
+  "sha256": "5c4b18115ca1df5a34ff0f2ae517bb772589f02f43c4abb8ea6b855f5024cd50",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasurableSpace.countableGeneratingSet",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/MeasurableSpace/CountablyGenerated.lean",
+  "kind": "def",
+  "line": 64,
+  "labels": [
+   "def:countably-generated"
+  ],
+  "sha256": "1d39834fa88a6841b2fea087d29b9923ddb997bba2a06fe1aeb2476b46b75ad2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasurableSpace.countablySeparated_of_separatesPoints",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/MeasurableSpace/CountablyGenerated.lean",
+  "kind": "instance",
+  "line": 382,
+  "labels": [
+   "prop:countably-generated"
+  ],
+  "sha256": "804df9c4e471f210427eca001e76eb088faf30cb2ab808b699415a496b5af436",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasurableSpace.exists_countablyGenerated_le_of_countablySeparated",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/MeasurableSpace/CountablyGenerated.lean",
+  "kind": "theorem",
+  "line": 394,
+  "labels": [
+   "prop:countably-generated"
+  ],
+  "sha256": "0ffd8e52cc22a8032bc78c1247c4a74ad52d21f67b908e8946e2d2d1115a422f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasurableSpace.measurableEquiv_nat_bool_of_countablyGenerated",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/MeasurableSpace/CountablyGenerated.lean",
+  "kind": "theorem",
+  "line": 433,
+  "labels": [
+   "prop:countably-generated-cantor"
+  ],
+  "sha256": "e68b1f16b974098115867060da8e541b0c151160fc121a355e05658283166b27",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasurableSpace.measurable_injection_nat_bool_of_countablySeparated",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/MeasurableSpace/CountablyGenerated.lean",
+  "kind": "theorem",
+  "line": 450,
+  "labels": [
+   "prop:countably-generated"
+  ],
+  "sha256": "86e5328585294861d98a8399b72187d331d27a02fd9a1d9e182c443e8309c057",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasurableSpace.separatesPoints_of_measurableSingletonClass",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/MeasurableSpace/CountablyGenerated.lean",
+  "kind": "instance",
+  "line": 356,
+  "labels": [
+   "prop:countably-generated"
+  ],
+  "sha256": "9327c6abe4819c7cbdd7f3366d319cd8f1f1354ac6d8ede4ddc9d100155779ff",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasurableSpace.separating_of_generateFrom",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/MeasurableSpace/CountablyGenerated.lean",
+  "kind": "theorem",
+  "line": 292,
+  "labels": [
+   "prop:countably-generated"
+  ],
+  "sha256": "52eb3ff47d5e6f259f9a5e3790cd7e62db8d4f472686aace744a4c2b62d00663",
   "group": 2,
   "review": "Mathlib"
  },
@@ -5385,6 +5528,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "countablyGenerated_of_standardBorel",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "instance",
+  "line": 131,
+  "labels": [
+   "prop:countably-generated"
+  ],
+  "sha256": "ee31932223dcbfee42b3bafcf0280dbfa914c19de8051e44a4cfbdc67cebb66a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "dense_biInter_of_Gδ",
   "source": "mathlib",
   "file": "Mathlib/Topology/Baire/Lemmas.lean",
@@ -5956,6 +6112,19 @@
    "thm:wedderburn-little"
   ],
   "sha256": "3df62372c05c896d6f5e507536c38bf829fe1e44eade899bdd0e7000e6a6e290",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "measurableSingleton_of_standardBorel",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "instance",
+  "line": 137,
+  "labels": [
+   "prop:countably-generated"
+  ],
+  "sha256": "c021f14fced8673ccee61969d77963a3254a3419cb9e2d67b992ae72a9ffa3a8",
   "group": 2,
   "review": "Mathlib"
  },

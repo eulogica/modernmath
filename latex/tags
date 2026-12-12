@@ -4740,3 +4740,6 @@ J01P prop:tree-operations
 933H thm:borel-schroeder-bernstein
 933I cor:standard-borel-real
 933J thm:borel-continuous
+933K def:countably-generated
+933L prop:countably-generated
+933M prop:countably-generated-cantor
