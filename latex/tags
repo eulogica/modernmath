@@ -4213,3 +4213,11 @@ F09H sec:gex-from-positive-walks-to-all-scalar-norms
 F09I lem:gex-scalar-positivization
 F09J sec:gex-bundle-example
 F09K lem:gex-finite-core
+G01L sec:nccw-umf
+G01M sec:measurable-umf
+G01N sec:mixed-sampling-umf
+G01O sec:measure-aut-umf
+G01P sec:full-groups-umf
+G01Q sec:wreath-umf
+G01R sec:metrizable-wreath-umf
+G01S sec:decorated-full-groups-umf
