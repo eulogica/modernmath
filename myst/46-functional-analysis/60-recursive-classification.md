@@ -14,8 +14,7 @@ spectrum has a countable filtration by homogeneous layers; an algebra is rebuilt
 layer by layer from matrix bundles and Busby invariants, subject to a test that
 fixes the topology, and local algebras glue to a global one exactly when their Busby
 invariants are orthogonal in the corona of each overlap. The preprint has not
-been refereed; its proofs are reproduced
-in [](#sec-proofs-recursive-classification).
+been refereed; its results are proved below by its arguments.
 
 :::{prf:definition} Markings and the canonical filtration
 :label: def-la-rcl-filtration
@@ -37,347 +36,6 @@ $$
 where $S_{\alpha,n}$ is the largest relatively open subset of $Y_\alpha$ on which
 $w=n$ (Section 2.2 of {cite}`LupiniRecursive2026`).
 :::
-
-:::{prf:proposition} LogicArtificialis {cite}`LupiniRecursive2026`
-:label: prop-la-rcl-filtration
-
-1. If $A$ is a separable preliminary algebra, then $(\operatorname{Prim}(A),w_A)$ is a
-   preliminary weighted space (Proposition 2.2 of {cite}`LupiniRecursive2026`).
-2. For every preliminary weighted space the canonical filtration reaches $X$ at a
-   countable ordinal $\sigma$, and every $S_{\alpha,n}$ is locally compact Hausdorff and
-   clopen in $S_\alpha$ (Proposition 2.3 of {cite}`LupiniRecursive2026`). For a marked
-   algebra $A$, the subquotient $A(S_{\alpha,n})$ is $n$-homogeneous, hence the algebra
-   of sections of a matrix bundle over $S_{\alpha,n}$.
-3. The Pedersen length and rank of $A$ are read off the filtration:
-   
-   
-   $$
-     \ell_P(A)=\min\{\alpha:Y_\alpha=\varnothing\},\qquad
-     \operatorname{rk}_P(A)=\sup\{\omega\alpha+w(x):x\in S_\alpha\},
-   $$
-   
-   
-   and an $n$-subhomogeneous $A\neq0$ has $\ell_P(A)\leq n$ and
-   $\operatorname{rk}_F(A)\leq\operatorname{rk}_P(A)\leq\omega(n-1)+1$
-   (Proposition 10.1 of {cite}`LupiniRecursive2026`).
-
-:::
-
-:::{prf:proof}
-Item (1) is {prf:ref}`prop-rcl-spectrum-preliminary`, and the first sentence of
-item (2) is {prf:ref}`prop-rcl-canonical-filtration`. The set $S_{\alpha,n}$ is
-open in the closed set $Y_\alpha$, hence locally closed, and the subquotient
-$A(S_{\alpha,n})$ has primitive ideal space $S_{\alpha,n}$ with all irreducible
-representations of dimension $n$; so it is $n$-homogeneous, and
-{prf:ref}`thm-fell-homogeneous` applies. Item (3) is
-{prf:ref}`prop-rcl-rank-from-filtration`.
-:::
-
-*Proof summary.* The lower semicontinuity of $w$ makes each $Y_\alpha$ closed and
-each sublevel set closed, so each nonempty $Y_\alpha$ is a Fell space, hence a Baire
-space by sobriety; the closed sets $\{w\leq n\}\cap Y_\alpha$ cover it, so one of
-them has interior, and $S_\alpha\neq\varnothing$. A strictly increasing chain of open
-sets in a second countable space is countable. The weight inequality allows at most
-one limit for a Fell-convergent sequence inside a set of constant weight, which makes
-$S_{\alpha,n}$ Hausdorff.
-
-:::{prf:theorem} LogicArtificialis {cite}`LupiniRecursive2026`
-:label: thm-la-rcl-topology
-
-Let $X=U\sqcup F$ with $U$ open and $F$ closed, let $I$ and $B$ be separable preliminary
-algebras marked over $U$ and $F$, and let $\tau\colon B\to Q(I)=M(I)/I$ be a
-homomorphism, with extension algebra $A_\tau$ ({prf:ref}`thm-busby`). For $C$ closed
-in $U$ let $r_C\colon I\to I_C$ be the quotient by $I(U\setminus C)$ and
-$\tau_C=Q(r_C)\tau$. The identification $\operatorname{Prim}(A_\tau)=U\sqcup F$ is a
-homeomorphism onto $X$ if and only if
-
-$$
-\ker\tau_C=B\bigl(F\setminus(\overline C\cap F)\bigr)\qquad\text{for every closed }C\subseteq U,
-$$
-
-where $\overline C$ is the closure in $X$; $\tau$ is then called
-*$X$-admissible*. Two admissible maps $\tau,\tau'$ give marked-isomorphic
-algebras if and only if $Q(\alpha)\tau=\tau'\beta$ for automorphisms $\alpha$ of $I$
-and $\beta$ of $B$ that induce the identity on $U$ and $F$. If $I$ and $B$ are
-homogeneous, every marked algebra with these two strata arises in this way
-(Theorem 3.2 of {cite}`LupiniRecursive2026`).
-:::
-
-:::{prf:proof}
-This is {prf:ref}`thm-rcl-topology`, with the localised kernels of
-{prf:ref}`lem-rcl-closure`.
-:::
-
-*Proof summary.* Localising {prf:ref}`thm-busby-closure` at the quotient $I_C$
-shows that the closure of $C$ in $\operatorname{Prim}(A_\tau)$ meets $F$ in the hull of
-$\ker\tau_C$. A topology on $U\sqcup F$ that restricts to the given ones on the open
-set $U$ and the closed set $F$ is determined by the closures of the closed subsets of
-$U$, so the displayed condition is equivalent to the identification being a
-homeomorphism. Every irreducible representation of $A_\tau$ either factors through
-$B$ or restricts to an irreducible representation of $I$ on the same space, so the
-weights are those of $I$ and $B$. The isomorphism criterion is Busby's equivalence
-of extensions with the automorphisms of the two ends allowed.
-
-:::{prf:theorem} LogicArtificialis {cite}`LupiniRecursive2026`
-:label: thm-la-rcl-gluing
-
-1. Let $A_1,A_2$ be C*-algebras containing a common closed ideal $J$, with
-   quotients $B_i=A_i/J$ and Busby invariants $\lambda_i\colon B_i\to Q(J)$. There is a
-   C*-algebra $A$ containing $A_1$ and $A_2$ as ideals, compatibly with $J$, with
-   $A=A_1+A_2$ and $A_1\cap A_2=J$, if and only if
-   $\lambda_1(B_1)\lambda_2(B_2)=0$; it is unique up to the unique isomorphism
-   respecting both embeddings (Theorem 5.1 of {cite}`LupiniRecursive2026`).
-2. (Theorem A.) Let $(O_i)$ be an open cover of a preliminary weighted space
-   $(X,w)$, let $A_i$ be separable preliminary algebras marked over $(O_i,w|_{O_i})$, and let
-   $\phi_{ij}\colon A_j(O_i\cap O_j)\to A_i(O_i\cap O_j)$ be marked isomorphisms with
-   $\phi_{ii}=1$ and $\phi_{ij}\phi_{jk}=\phi_{ik}$ on triple overlaps. Identify the
-   overlap ideals to $J_{ij}$, with Busby invariants
-   $\lambda^{ij}_i\colon A_i/J_{ij}\to Q(J_{ij})$ and
-   $\lambda^{ij}_j\colon A_j/J_{ij}\to Q(J_{ij})$. There is a separable preliminary algebra $A$
-   marked over $(X,w)$ with $A(O_i)\cong A_i$ compatibly with the $\phi_{ij}$ if and only
-   if the datum is *descent-admissible*:
-   
-   
-   $$
-     \lambda^{ij}_i(A_i/J_{ij})\,\lambda^{ij}_j(A_j/J_{ij})=0\qquad\text{in }Q(J_{ij})
-     \text{ for all }i,j.
-   $$
-   
-   
-   The realisation is unique up to a unique isomorphism respecting the charts, and
-   compatible local isomorphisms between admissible data glue uniquely
-   (Theorem 5.4 of {cite}`LupiniRecursive2026`).
-
-:::
-
-:::{prf:proof}
-Item (1) is {prf:ref}`thm-rcl-binary-gluing`, and item (2) is
-{prf:ref}`def-rcl-gluing-over-an-open-cover` and
-{prf:ref}`thm-rcl-cover-gluing`.
-:::
-
-*Proof summary.* In a realisation of (1), $A/J\cong B_1\oplus B_2$ and its Busby
-invariant restricts to $\lambda_1$ and $\lambda_2$, so their ranges multiply to zero.
-Conversely, orthogonality makes $(b_1,b_2)\mapsto\lambda_1(b_1)+\lambda_2(b_2)$ a
-homomorphism, and its pullback contains the two given extensions as ideals with sum
-the whole algebra. For (2), necessity is (1) inside $A(O_i\cup O_j)$. For sufficiency
-the overlap isomorphisms identify the point fibres $M_{w(x)}$, the charts embed
-isometrically into the product of the fibres, and orthogonality makes the closed sum of
-the images an algebra in which each image is an ideal. Thus the separable preliminary algebras
-form a prestack over $X$ whose descent data are effective exactly when they are
-admissible.
-
-:::{prf:theorem} LogicArtificialis {cite}`LupiniRecursive2026`
-:label: thm-la-rcl-recursive
-
-(Theorem B.) Let $(X,w)$ be a preliminary weighted space with canonical filtration of
-length $\sigma$. A *recursive presentation* over $(X,w)$ consists of locally
-trivial $M_n$-bundles $\mathcal E_{\alpha,n}$ over the layers $S_{\alpha,n}$, with
-
-$$
-B_\alpha=\textstyle\bigoplus^{c_0}_{n\geq1}\Gamma_0(S_{\alpha,n},\mathcal E_{\alpha,n}),
-$$
-
-and homomorphisms $\tau_\alpha\colon B_\alpha\to Q(I_\alpha)$ chosen recursively, where
-$I_0=0$, $I_{\alpha+1}$ is the extension of $B_\alpha$ by $I_\alpha$ with Busby invariant
-$\tau_\alpha$, and $I_\lambda$ is the closure of $\bigcup_{\alpha<\lambda}I_\alpha$ at
-limits. It is *spectrally admissible* if each $\tau_\alpha$ is
-$U_{\alpha+1}$-admissible in the sense of {prf:ref}`thm-la-rcl-topology`, for the
-decomposition $U_{\alpha+1}=U_\alpha\sqcup S_\alpha$. Morphisms of presentations are
-families of marked isomorphisms $\psi_\alpha\colon B_\alpha\to B'_\alpha$ with
-$Q(\theta_\alpha)\tau_\alpha=\tau'_\alpha\psi_\alpha$, where $\theta_\alpha\colon I_\alpha\to
-I'_\alpha$ is the isomorphism induced recursively. Then reconstruction $P\mapsto
-I_\sigma$ and extraction of the canonical ideals $A(U_\alpha)$ give an equivalence
-between the groupoid $\mathsf{PF}(X,w)$ of spectrally admissible presentations and the
-groupoid $\mathsf{Prelim}(X,w)^{\cong}$ of separable preliminary algebras marked over $(X,w)$
-with marked isomorphisms (Definition 6.1 and Theorem 6.2 of {cite}`LupiniRecursive2026`).
-:::
-
-:::{prf:proof}
-This is {prf:ref}`def-rcl-presentation` and {prf:ref}`thm-rcl-recursive`.
-:::
-
-*Proof summary.* At a successor stage {prf:ref}`thm-la-rcl-topology`, which
-needs no homogeneity of the ideal for this direction, identifies the spectrum of the
-new extension with $U_{\alpha+1}$ and shows that no point changes its weight. At a
-limit stage every earlier algebra stays an ideal of the closed union, and a nonzero
-irreducible representation of the union is nonzero on an earlier stage, so the
-spectrum is $U_\lambda$. Conversely the canonical ideals $A(U_\alpha)$ of a marked algebra
-form such a tower, the layers $A(S_{\alpha,n})$ are homogeneous with Fell's bundles,
-and the Busby invariants of the successive extensions form a presentation;
-uniqueness of extensions of isomorphisms through multipliers gives full faithfulness.
-
-:::{prf:theorem} LogicArtificialis {cite}`LupiniRecursive2026`
-:label: thm-la-rcl-cech
-
-(Theorem C.) For an open set $V\subseteq X$ let $\mathfrak P_w(V)$ be the groupoid of
-spectrally admissible presentations over $(V,w|_V)$, restricted to smaller open sets by
-localising the Busby invariants. A $\mathfrak P_w$-valued cocycle on an open cover
-$(U_i)$ consists of $P_i\in\mathfrak P_w(U_i)$ and isomorphisms $g_{ij}$ between their
-restrictions to $U_i\cap U_j$ satisfying the cocycle equations; it is
-*descent-admissible* if the algebras reconstructed from the $P_i$ and glued along
-the $g_{ij}$ satisfy the orthogonality of {prf:ref}`thm-la-rcl-gluing`(2). Let
-$\mathcal H_{\mathrm{PF}}(X,w)$ be the set of descent-admissible cocycles modulo gauge
-equivalence and common refinement. Then descent admissibility is invariant under gauge
-changes and refinement, and $A\mapsto c_{\mathrm{PF}}(A)$, the class of the
-presentations of the chart ideals $A(U_i)$, is a bijection
-
-$$
-\{\text{separable preliminary algebras marked over }(X,w)\}/{\cong_X}\ \longrightarrow\
-\mathcal H_{\mathrm{PF}}(X,w)
-$$
-
-(Definition 7.2, Lemma 7.3 and Theorem 7.4 of {cite}`LupiniRecursive2026`). If $w\equiv n$,
-then $X$ is locally compact Hausdorff, descent admissibility is automatic and
-$\mathcal H_{\mathrm{PF}}(X,n)\cong\check H^1(X,\mathcal{PU}(n))$; for a finite CW complex
-$X$ of dimension at most three and $n\geq2$ this is $H^2(X,\mathbb Z/n)$, and for the
-spheres $S^1,S^2,S^3,S^4$ it is $\{*\}$, $\mathbb Z/n$, $\{*\}$ and $\mathbb Z$
-(Proposition 7.10 and Corollary 7.11 of {cite}`LupiniRecursive2026`).
-:::
-
-:::{prf:proof}
-The bijection is {prf:ref}`def-rcl-admissible-cocycle`,
-{prf:ref}`lem-rcl-admissibility-invariant` and {prf:ref}`thm-rcl-complete-cech`;
-the homogeneous case is {prf:ref}`prop-rcl-homogeneous` and
-{prf:ref}`cor-rcl-homogeneous-computations`.
-:::
-
-*Proof summary.* The cocycle of a global algebra is admissible by
-{prf:ref}`thm-la-rcl-gluing`(1) inside $A(U_i\cup U_j)$; a realisation of a gauge
-change or of a refinement of a datum is a realisation of the datum itself, so
-admissibility is invariant and $c_{\mathrm{PF}}$ is well defined. Surjectivity
-reconstructs the charts by {prf:ref}`thm-la-rcl-recursive` and glues them by
-{prf:ref}`thm-la-rcl-gluing`(2); injectivity glues compatible chart isomorphisms. In
-the homogeneous case a presentation is a matrix bundle and a cocycle is a family of
-transition functions with values in $\operatorname{PU}(n)$. The computations use the
-isomorphisms $\pi_1(\operatorname{PU}(n))\cong\mathbb Z/n$,
-$\pi_2(\operatorname{PU}(n))=0$ and $\pi_3(\operatorname{PU}(n))\cong\mathbb Z$.
-
-:::{prf:example} LogicArtificialis {cite}`LupiniRecursive2026`
-:label: ex-la-rcl-doubled
-
-For $N\geq2$ let $X_N=(0,1]\sqcup\{0_+,0_-\}$, where both endpoints are limits of
-$t\to0$, with weight $N$ on $(0,1]$ and $1$ at $0_\pm$. For $p,q\geq1$ with $p+q\leq N$ put
-
-$$
-A^{(N)}_{p,q}=\{f\in C([0,1],M_N):f(0)=\operatorname{diag}(\lambda1_p,\mu1_q,0_{N-p-q})
-\text{ for some }\lambda,\mu\in\mathbb C\}.
-$$
-
-1. Every separable preliminary algebra marked over $X_N$ is marked-isomorphic to exactly one
-   $A^{(N)}_{p,q}$, so there are $N(N-1)/2$ marked classes and $\lfloor N^2/4\rfloor$
-   unmarked ones; the unital ones are those with $p+q=N$
-   (Example 3.4 and Corollary 8.3 of {cite}`LupiniRecursive2026`). The case $N=2$ is the
-   first example in Section 6, p. 147 of {cite}`Vasilev1966`.
-2. On the cover $U_\pm=X_4\setminus\{0_\mp\}$, the chart algebras
-   $\{f\in C([0,1],M_4):f(0)\in\mathbb CR\}$, for one projection $R$ of rank three,
-   have the right local weighted spectra and the same overlap ideal $C_0((0,1],M_4)$,
-   but no gauge on the overlap makes them glue: two three-dimensional subspaces of
-   $\mathbb C^4$ always meet, so the corona classes are never orthogonal
-   (Example 5.5 of {cite}`LupiniRecursive2026`).
-3. For $A_0=A^{(4)}_{2,2}$, with diagonal projections $P=\operatorname{diag}(1,1,0,0)$
-   and $Q=\operatorname{diag}(0,0,1,1)$, and a unitary $W\in M_4$ with $WQW^*=P$, $\operatorname{Ad}W$ on the overlap is a cocycle with values in the
-   sheaf $\mathcal G_{A_0}$ of marked automorphisms of $A_0$ that is not
-   descent-admissible. Hence the forms of $A_0$ are classified by a proper subset of
-   $\check H^1(X_4,\mathcal G_{A_0})$, in contrast with the classification of forms by torsors (compare
-   {prf:ref}`ex-torsors-forms`)
-   (Example 7.9 of {cite}`LupiniRecursive2026`).
-
-:::
-
-:::{prf:proof}
-Item (1) is {prf:ref}`ex-rcl-multiplicity` and
-{prf:ref}`cor-rcl-doubled-complete`, item (2) is
-{prf:ref}`ex-rcl-descent-failure`, and item (3) is
-{prf:ref}`ex-rcl-h1-overcount`.
-:::
-
-*Proof summary.* The localised Busby invariant at a closed set $C\subseteq(0,1]$ is
-zero if $C$ stays away from $0$ and injective if it accumulates at $0$, so every
-admissible map sends the two endpoint characters to orthogonal nonzero projections
-$P,Q$ of $M_N$; marked isomorphisms of the trivial bundles conjugate them by unitary
-paths, so only the ranks $p,q$ survive. In (3) the product of the two Busby ranges is the class of
-$P\cdot WQW^*=P\neq0$.
-
-:::{prf:proposition} LogicArtificialis {cite}`LupiniRecursive2026`
-:label: prop-la-rcl-convergent
-
-Let $X_\infty=\{1,2,\ldots\}\cup\{\infty\}$ be the one-point compactification of the
-positive integers, with $w(n)=n$ and $w(\infty)=1$, and for projections $p_n\in M_n$ of
-ranks $1\leq r_n\leq n$ let $A_r=\bigoplus_nM_n+\mathbb C(p_n)_n\subseteq\prod_nM_n$.
-
-1. Every separable preliminary algebra marked over $X_\infty$ is marked-isomorphic to some
-   $A_r$, and $A_r\cong_XA_{r'}$ if and only if $r_n=r'_n$ for all but finitely many $n$;
-   so there are continuum many marked classes
-   (Proposition 2.5 of {cite}`LupiniRecursive2026`).
-2. Each $A_r$ is AF, with $K_0(A_r)=\bigoplus_n\mathbb Z\oplus\mathbb Z$ and
-   $K_1(A_r)=0$; it is unital exactly when $r_n=n$ eventually, and no $A_r$ is a
-   shrinking algebra in the sense of Definition 6.1 of {cite}`Niemiec2013`. The positive
-   cone and the scale of $K_0$ depend on $r$
-   (Proposition 2.6 of {cite}`LupiniRecursive2026`).
-3. $\ell_P(A_r)=2$ and $\operatorname{rk}_P(A_r)=\omega+1$, while
-   $\operatorname{rk}_F(A_r)=1$ if $r_n=1$ eventually and $\operatorname{rk}_F(A_r)=\omega+1$
-   otherwise. So the weighted spectrum, even when Hausdorff, does not determine the
-   Fell rank (Proposition 10.2 of {cite}`LupiniRecursive2026`).
-
-:::
-
-:::{prf:proof}
-Items (1)–(3) are {prf:ref}`prop-rcl-convergent-moduli`,
-{prf:ref}`prop-rcl-convergent-structure` and {prf:ref}`prop-rcl-ranks-convergent`.
-:::
-
-*Proof summary.* The first layer is $I=\bigoplus_nM_n$ and the second is $\mathbb C$,
-so a presentation is a projection in $Q(I)=\prod_nM_n/\bigoplus_nM_n$, which lifts to a
-sequence of projections $(p_n)$. Every infinite set $C$ of integers accumulates at
-$\infty$, and the localised map is injective because each compression $p_n$ with
-$n\in C$ is nonzero, so every presentation is admissible. Marked automorphisms of $I$
-act by unitaries in each $M_n$, which preserve the ranks, and equality in the corona
-ignores finitely many $n$. A positive local section at $\infty$ of weight one exists
-exactly when $r_n=1$ eventually.
-
-:::{prf:remark} Two strata, comparisons and an open problem
-:label: rem-la-rcl-comparisons
-
-When both strata are homogeneous, the Busby invariant of
-{prf:ref}`thm-la-rcl-topology` is a continuous field of boundary configurations
-over the Stone–Čech remainder of the open stratum, and the topology test becomes a
-support condition on this field; the extensions with prescribed layer bundles are
-classified by such fields modulo bundle automorphisms
-(Theorems 8.6 and 9.3 of {cite}`LupiniRecursive2026`). Over $S^4$ with weight $2$, the
-algebras $C(S^4,M_2)$ and the sections of the bundle clutched by a generator of
-$\pi_3(\operatorname{PU}(2))$ are not marked-isomorphic (Example 8.7 of {cite}`LupiniRecursive2026`),
-although $H^3(S^4,\mathbb Z)=0$, so that the Dixmier–Douady class of
-{prf:ref}`rem-dixmier-douady` cannot tell them apart. Earlier classifications cover parts of this
-problem: unital algebras with a bound on the dimensions (Theorem 4,
-pp. 153–155 of {cite}`Vasilev1966`), the recursive subhomogeneous algebras of
-{prf:ref}`def-rsh-algebra`, the subhomogeneous algebras through proper pointed
-$m$-towers (Theorems 1.1 and 1.2 of {cite}`Niemiec2021`), Hausdorff spectra with unbounded
-dimension (Theorem 3.1 and Proposition 3.4 of {cite}`Lazar2008`), and variable-fibre bundles
-(Main Theorem of {cite}`Dupre1979`), Theorem 11.4 of {cite}`Evans1982`, II.2 of {cite}`Muller1990`.
-The preprint asks for a coefficient defined directly from $(X,w)$, with a geometric
-compatibility condition, whose global objects form a groupoid equivalent to
-$\mathsf{PF}(X,w)$ (Problem 11.1 of {cite}`LupiniRecursive2026`).
-:::
-
-(sec-proofs-recursive-classification)=
-## Proofs: recursive classification of preliminary algebras
-
-This subsection and the ten that follow reproduce, from the preprint of
-LogicArtificialis {cite}`LupiniRecursive2026` in its version of 15 October 2026, the proofs
-of the results stated above. The text is that of the preprint, with British spelling: its
-sections appear as subsections, its macros are expanded and its labels renamed, and its
-script letters are set in Fraktur; its citations of {cite}`LupiniPreliminary2026` refer to
-the current version of that preprint, and its references to an earlier version of the
-preprint of [](#sec-spectral-ranks) are left out. Its citations of
-{cite}`CodenottiLupiniMilizia2026` refer to the current version of that manuscript, with
-locators changed accordingly. Its introduction, which surveys the results and compares
-them with earlier classifications, is not reproduced; two sentences comparing the results
-with a 1978 paper of Dupré, whose full text could not be checked here, are left out.
-Each result stated above is proved under its statement, from those of the preprint. So
-that no statement depends on itself through others, {prf:ref}`ex-rcl-multiplicity`,
-whose notation {prf:ref}`cor-rcl-doubled-complete` uses, refers to that corollary only
-as a pointer (“compare”).
 
 (sec-rcl-preliminaries)=
 ## Preliminary algebras, weighted spectra, and voltage
@@ -458,7 +116,7 @@ has a realisable base and a nonrealisable cocycle.
 We record the elementary consequences needed later so that no
 result about preliminary spaces is being imported from another manuscript.
 
-:::{prf:lemma} Basic facts about weights
+:::{prf:lemma} Basic facts about weights, Lemma 2.1 of {cite}`LupiniRecursive2026`
 :label: lem-rcl-weight-basic
 
 Let $(X,w)$ be a preliminary space.
@@ -469,11 +127,9 @@ Let $(X,w)$ be a preliminary space.
 3. If $Y\subseteq X$ is a subspace that is itself a Fell space,
    then $w|_Y$ is a weight. This applies in particular to open and
    closed subspaces.
-
 :::
 
 :::{prf:proof}
-
 The Fell hyperspace is compact Hausdorff by
 Theorem 1, p. 473 of {cite}`Fell1962`, and second countable by
 its Remark (III), p. 474. The closure of the singleton closures
@@ -507,7 +163,7 @@ The weight inequality and positivity give
 $\sum_{y\in\overline{\{x\}}}w(y)\leq w(x)$, so this closure contains
 no point other than $x$.
 
-:::{prf:proposition} Spectra are preliminary spaces
+:::{prf:proposition} Spectra are preliminary spaces, Proposition 2.2 of {cite}`LupiniRecursive2026`
 :label: prop-rcl-spectrum-preliminary
 
 If $A$ is a separable preliminary C*-algebra, then
@@ -515,7 +171,6 @@ $(\operatorname{Prim}(A),w_A)$ is a preliminary space.
 :::
 
 :::{prf:proof}
-
 The primitive spectrum of a separable C*-algebra is second countable
 and locally compact (Proposition II.6.5.6 and Corollary II.6.5.7 of {cite}`Blackadar2006`). It is
 sober: closed prime ideals of a separable C*-algebra
@@ -548,7 +203,7 @@ U_{\alpha+1}=U_\alpha\cup S_\alpha,\qquad
 U_\lambda=\bigcup_{\alpha<\lambda}U_\alpha.
 $$ (eq-rcl-canonical-filtration)
 
-:::{prf:proposition} Countable canonical homogeneous filtration
+:::{prf:proposition} Countable canonical homogeneous filtration, Proposition 2.3 of {cite}`LupiniRecursive2026`
 :label: prop-rcl-canonical-filtration
 
 For every preliminary space $(X,w)$, the recursion
@@ -558,7 +213,6 @@ compact Hausdorff and clopen in $S_\alpha$.
 :::
 
 :::{prf:proof}
-
 Inductively, $U_\alpha$ is open and $Y_\alpha$ is closed. Hence
 $Y_\alpha$ is a Fell space and, by sobriety, is Baire
 (Theorem F (Isbell), p. 267 of {cite}`Hofmann1980`). By
@@ -594,7 +248,47 @@ contradiction. Hence $S_{\alpha,n}$ is locally compact Hausdorff. The pieces are
 disjoint, so each is clopen in their union $S_\alpha$.
 :::
 
-:::{prf:example} Unbounded rank remains in scope
+:::{prf:proposition} LogicArtificialis, Proposition 2.2, Proposition 2.3, Proposition 10.1 of {cite}`LupiniRecursive2026`
+:label: prop-la-rcl-filtration
+
+1. If $A$ is a separable preliminary algebra, then $(\operatorname{Prim}(A),w_A)$ is a
+   preliminary weighted space (Proposition 2.2 of {cite}`LupiniRecursive2026`).
+2. For every preliminary weighted space the canonical filtration reaches $X$ at a
+   countable ordinal $\sigma$, and every $S_{\alpha,n}$ is locally compact Hausdorff and
+   clopen in $S_\alpha$ (Proposition 2.3 of {cite}`LupiniRecursive2026`). For a marked
+   algebra $A$, the subquotient $A(S_{\alpha,n})$ is $n$-homogeneous, hence the algebra
+   of sections of a matrix bundle over $S_{\alpha,n}$.
+3. The Pedersen length and rank of $A$ are read off the filtration:
+
+   $$
+     \ell_P(A)=\min\{\alpha:Y_\alpha=\varnothing\},\qquad
+     \operatorname{rk}_P(A)=\sup\{\omega\alpha+w(x):x\in S_\alpha\},
+   $$
+
+   and an $n$-subhomogeneous $A\neq0$ has $\ell_P(A)\leq n$ and
+   $\operatorname{rk}_F(A)\leq\operatorname{rk}_P(A)\leq\omega(n-1)+1$
+   (Proposition 10.1 of {cite}`LupiniRecursive2026`).
+:::
+
+:::{prf:proof}
+Item (1) is {prf:ref}`prop-rcl-spectrum-preliminary`, and the first sentence of
+item (2) is {prf:ref}`prop-rcl-canonical-filtration`. The set $S_{\alpha,n}$ is
+open in the closed set $Y_\alpha$, hence locally closed, and the subquotient
+$A(S_{\alpha,n})$ has primitive ideal space $S_{\alpha,n}$ with all irreducible
+representations of dimension $n$; so it is $n$-homogeneous, and
+{prf:ref}`thm-fell-homogeneous` applies. Item (3) is
+{prf:ref}`prop-rcl-rank-from-filtration`.
+:::
+
+*Proof summary.* The lower semicontinuity of $w$ makes each $Y_\alpha$ closed and
+each sublevel set closed, so each nonempty $Y_\alpha$ is a Fell space, hence a Baire
+space by sobriety; the closed sets $\{w\leq n\}\cap Y_\alpha$ cover it, so one of
+them has interior, and $S_\alpha\neq\varnothing$. A strictly increasing chain of open
+sets in a second countable space is countable. The weight inequality allows at most
+one limit for a Fell-convergent sequence inside a set of constant weight, which makes
+$S_{\alpha,n}$ Hausdorff.
+
+:::{prf:example} Unbounded rank remains in scope, Example 2.4 of {cite}`LupiniRecursive2026`
 :label: ex-rcl-unbounded
 
 Let $B=\bigoplus_{n\geq1}C_0(\mathbb R,M_n)$. Then
@@ -616,8 +310,8 @@ $X=\{1/n:n\geq1\}\cup\{0\}$ with $w(1/n)=n$ and $w(0)=1$. The
 points $1/n$ are isolated of unbounded weight, and $\{0\}$ is the
 next stratum. For the unitisation of $I=\bigoplus_n M_n$, the
 attaching map is the unital Busby homomorphism $\mathbb C\to Q(I)$ sending $1$ to the class
- of the unit sequence in $\prod_n M_n$. Only this second example has
- a nontrivial attaching map; both are preliminary of unbounded rank.
+of the unit sequence in $\prod_n M_n$. Only this second example has
+a nontrivial attaching map; both are preliminary of unbounded rank.
 :::
 
 The closest earlier projection-sequence calculation is Busby's
@@ -647,7 +341,7 @@ between multiplier-sheaf stalks and primitive quotients. Here the
 matrix sizes grow, and the following proposition computes the
 marked extension classes through their projection ranks.
 
-:::{prf:proposition} An explicitly computable unbounded moduli set
+:::{prf:proposition} An explicitly computable unbounded moduli set, Proposition 2.5 of {cite}`LupiniRecursive2026`
 :label: prop-rcl-convergent-moduli
 
 Let
@@ -671,7 +365,6 @@ weighted spectrum supports continuum many marked isomorphism classes.
 :::
 
 :::{prf:proof}
-
 The first canonical layer is
 
 $$
@@ -718,7 +411,7 @@ $r_n\in\{1,2\}$ for $n\geq2$ give continuum many eventual-equivalence
 classes.
 :::
 
-:::{prf:proposition} Structure and ordered $K$-theory of the convergent family
+:::{prf:proposition} Structure and ordered $K$-theory of the convergent family, Proposition 2.6 of {cite}`LupiniRecursive2026`
 :label: prop-rcl-convergent-structure
 
 Choose projections $p_n\in M_n$ of ranks $1\leq r_n\leq n$, and
@@ -754,7 +447,6 @@ scaled $K_0$-data.
 :::
 
 :::{prf:proof}
-
 The Busby pullback embeds faithfully into $M(I)=\prod_nM_n$, with
 the displayed image. Let $p^{>m}$ be $p$ with its first $m$
 coordinates zero. The finite-dimensional subalgebras
@@ -795,7 +487,8 @@ each isolated point has its own weight. Hence its marked and unmarked
 classification sets coincide.
 :::
 
-:::{prf:remark} Automatic hypotheses and comparison with the Moore stratification
+:::{prf:remark} Automatic hypotheses and comparison with the Moore
+stratification
 :label: rem-rcl-automatic-hypotheses
 
 Let $A$ be a separable preliminary C*-algebra and give
@@ -817,7 +510,7 @@ $$
 $$
 
 The rank conventions are stated precisely in
-Subsection [](#sec-rcl-rank-definitions); they agree with
+[](#sec-rcl-rank-definitions); they agree with
 Sections 3.1–3.3 of {cite}`CodenottiLupiniMilizia2026`. In particular, the point
 order is the unique $\alpha$ with $x\in S_\alpha$, and the
 Pedersen length is the termination ordinal. Fell rank additionally
@@ -918,7 +611,7 @@ hypothesis required in the rank definition below. The standard
 hereditary correspondence is also recalled in
 Section II.7.6, especially II.7.6.14 of {cite}`Blackadar2006`.
 
-:::{prf:definition} Rank conventions
+:::{prf:definition} Rank conventions, Definition 2.9 of {cite}`LupiniRecursive2026`
 :label: def-rcl-imported-ranks
 
 Let $A$ be separable and preliminary, with $X=\operatorname{Prim}(A)$ and
@@ -1012,7 +705,7 @@ $$
 $$
 
 defines a positive element whose rank weight has rank $\omega+1$.
- Consequently none of the formulas here should be
+Consequently none of the formulas here should be
 read using a supremum over element weights.
 :::
 
@@ -1035,7 +728,7 @@ with two refinements $\mathcal C_+$ and $\mathcal C_-$, whose
 arrows are called positive and negative. Write
 $\underline{\mathcal C}$ for the underlying category.
 
-:::{prf:definition} Voltage
+:::{prf:definition} Voltage, Definition 2.11 of {cite}`LupiniRecursive2026`
 :label: def-rcl-voltage
 
 A voltage on a polarity $\mathcal C$ consists of an object
@@ -1054,21 +747,20 @@ with that object assignment, and arrows $\eta_x:x\to Ex$, such that
    $g:x\to y$;
 3. $\eta_{Ex}:Ex\to EEx$ is invertible; and
 4. $E_-(\eta_x)=\eta_{Ex}$ whenever $\eta_x$ is negative.
-
 :::
 
 The first two identities encode two extension operations of opposite
 variance. The last two make the common object assignment idempotent
 and well pointed. The maps $\eta_x$ are not required to be negative.
 
-:::{prf:proposition} The multiplier voltage
+:::{prf:proposition} The multiplier voltage, Proposition 2.12 of {cite}`LupiniRecursive2026`
 :label: prop-rcl-multiplier-voltage
 
 Let $\mathcal C$ be the category whose objects are C*-algebras and
 whose arrows are *-homomorphisms. Declare essential-ideal embeddings
 positive and nondegenerate homomorphisms negative. These two
 refinements define a polarity; compare
-(Section 7.2, Proposition 7.1, and Theorem 3.14(1) of {cite}`DiLibertiLupini2026`).
+Section 7.2, Proposition 7.1, and Theorem 3.14(1) of {cite}`DiLibertiLupini2026`.
 The assignments
 
 $$
@@ -1080,7 +772,6 @@ canonical multiplier extension on negative arrows, form a voltage.
 :::
 
 :::{prf:proof}
-
 Both classes contain the isomorphisms and are closed under composition.
 For the positive class, if $I\triangleleft J\triangleleft A$ and both
 inclusions are essential, an approximate identity for $J$ shows that
@@ -1171,7 +862,7 @@ quotient extension by $I(U\setminus C)$, whose ideal is $I_C$
 and whose Busby map is $\tau_C$. We include a direct proof to make
 the localised-kernel calculation explicit.
 
-:::{prf:lemma} Localised closure
+:::{prf:lemma} Localised closure, Lemma 3.1 of {cite}`LupiniRecursive2026`
 :label: lem-rcl-closure
 
 Under this set identification,
@@ -1180,11 +871,9 @@ $$
 \overline{C}^{\,\operatorname{Prim}(A_\tau)}
 =C\cup\operatorname{hull}_B(\ker\tau_C).
 $$ (eq-rcl-closure)
-
 :::
 
 :::{prf:proof}
-
 Let $p:A_\tau\to B$ be the quotient and let $L_C$ be the
 intersection of the primitive kernels over $C$. The irreducible
 representations of $I_C$ jointly detect its multipliers: if a
@@ -1220,7 +909,7 @@ $$
 \qquad(C\text{ closed in }U).
 $$ (eq-rcl-admissibility)
 
-:::{prf:theorem} Topology and two-stratum classification
+:::{prf:theorem} Topology and two-stratum classification, Theorem 3.2 of {cite}`LupiniRecursive2026`
 :label: thm-rcl-topology
 
 The set marking $\operatorname{Prim}(A_\tau)\cong U\sqcup F$ realises $X$
@@ -1244,7 +933,6 @@ and their induced section maps.
 :::
 
 :::{prf:proof}
-
 {prf:ref}`lem-rcl-closure` and the ideal–open-set correspondence make
 {eq}`eq-rcl-admissibility` equivalent to agreement of closures of all
 relatively closed subsets of $U$. This determines every closure:
@@ -1275,11 +963,48 @@ automorphisms in {eq}`eq-rcl-extension-equivalence`. Conversely that
 identity makes
 $(a,b)\mapsto(M(\alpha)(a),\beta(b))$
 an isomorphism of the pullbacks. Its ideal and quotient maps
- determine it: multiplication on $I$ determines the multiplier
- coordinate, and the quotient determines the other coordinate.
+determine it: multiplication on $I$ determines the multiplier
+coordinate, and the quotient determines the other coordinate.
 :::
 
-:::{prf:corollary} Automorphisms as a stabiliser
+:::{prf:theorem} LogicArtificialis, Theorem 3.2, Lemma 3.1 of {cite}`LupiniRecursive2026`
+:label: thm-la-rcl-topology
+
+Let $X=U\sqcup F$ with $U$ open and $F$ closed, let $I$ and $B$ be separable preliminary
+algebras marked over $U$ and $F$, and let $\tau\colon B\to Q(I)=M(I)/I$ be a
+homomorphism, with extension algebra $A_\tau$ ({prf:ref}`thm-busby`). For $C$ closed
+in $U$ let $r_C\colon I\to I_C$ be the quotient by $I(U\setminus C)$ and
+$\tau_C=Q(r_C)\tau$. The identification $\operatorname{Prim}(A_\tau)=U\sqcup F$ is a
+homeomorphism onto $X$ if and only if
+
+$$
+\ker\tau_C=B\bigl(F\setminus(\overline C\cap F)\bigr)\qquad\text{for every closed }C\subseteq U,
+$$
+
+where $\overline C$ is the closure in $X$; $\tau$ is then called
+*$X$-admissible*. Two admissible maps $\tau,\tau'$ give marked-isomorphic
+algebras if and only if $Q(\alpha)\tau=\tau'\beta$ for automorphisms $\alpha$ of $I$
+and $\beta$ of $B$ that induce the identity on $U$ and $F$. If $I$ and $B$ are
+homogeneous, every marked algebra with these two strata arises in this way
+(Theorem 3.2 of {cite}`LupiniRecursive2026`).
+:::
+
+:::{prf:proof}
+This is {prf:ref}`thm-rcl-topology`, with the localised kernels of
+{prf:ref}`lem-rcl-closure`.
+:::
+
+*Proof summary.* Localising {prf:ref}`thm-busby-closure` at the quotient $I_C$
+shows that the closure of $C$ in $\operatorname{Prim}(A_\tau)$ meets $F$ in the hull of
+$\ker\tau_C$. A topology on $U\sqcup F$ that restricts to the given ones on the open
+set $U$ and the closed set $F$ is determined by the closures of the closed subsets of
+$U$, so the displayed condition is equivalent to the identification being a
+homeomorphism. Every irreducible representation of $A_\tau$ either factors through
+$B$ or restricts to an irreducible representation of $I$ on the same space, so the
+weights are those of $I$ and $B$. The isomorphism criterion is Busby's equivalence
+of extensions with the automorphisms of the two ends allowed.
+
+:::{prf:corollary} Automorphisms as a stabiliser, Corollary 3.3 of {cite}`LupiniRecursive2026`
 :label: cor-rcl-automorphism-stabilizer
 
 For fixed layer algebras $I,B$ and an admissible Busby map
@@ -1296,7 +1021,6 @@ automorphism group.
 :::
 
 :::{prf:proof}
-
 Apply {eq}`eq-rcl-extension-equivalence` with $\tau'=\tau$. The proof of
 {prf:ref}`thm-rcl-topology` shows that every stabilising pair has a unique
 lift to the pullback and that every marked automorphism arises this way.
@@ -1308,7 +1032,7 @@ $\tau=0$, giving $I\oplus B$. In the homogeneous case, a compact
 subset $C\subset U$ has unital $I_C$, hence $Q(I_C)=0$;
 spectral admissibility therefore prevents it from acquiring boundary points.
 
-:::{prf:example} The doubled-endpoint family and multiplicity
+:::{prf:example} The doubled-endpoint family and multiplicity, Example 3.4 of {cite}`LupiniRecursive2026`
 :label: ex-rcl-multiplicity
 
 For positive $p,q$ and $N=p+q$, let
@@ -1416,7 +1140,7 @@ but the class of $f|_{(0,1)}$ in $Q(J)$ is the unit.
 Consequently multiplier restriction does not descend to a map on
 the entire corona for an arbitrary open ideal.
 
-:::{prf:lemma} Supported corona restriction
+:::{prf:lemma} Supported corona restriction, Lemma 4.1 of {cite}`LupiniRecursive2026`
 :label: lem-rcl-supported
 
 For a closed ideal $J\triangleleft I$, let $p:I\to I/J$ and set
@@ -1439,7 +1163,6 @@ obtained by restricting a supported multiplier lift to $J$.
 :::
 
 :::{prf:proof}
-
 Clearly $R_I(J)\cap I=J$. Moreover
 $q_I(R_I(J))=\ker Q(p)$: if $M(p)(a)\in I/J$, lift it to
 $i\in I$, so that $a-i\in R_I(J)$.
@@ -1452,7 +1175,7 @@ the same argument shows $a\in J$. This proves injectivity after
 passing to the quotient.
 :::
 
-:::{prf:lemma} Nested restriction
+:::{prf:lemma} Nested restriction, Lemma 4.2 of {cite}`LupiniRecursive2026`
 :label: lem-rcl-nested
 
 For ideals $J_1\subset J_2\subset I$,
@@ -1468,11 +1191,9 @@ $$
 \ell_{J_1}^I=\ell_{J_1}^{J_2}\ell_{J_2}^I
 \quad\text{on }K_I(J_1).
 $$ (eq-rcl-nested)
-
 :::
 
 :::{prf:proof}
-
 A multiplier supported on $J_1$ is supported on $J_2$, and its
 restriction to $J_2$ multiplies $J_2$ into $J_1$.
 Both sides of {eq}`eq-rcl-nested` restrict the same supported lift
@@ -1486,7 +1207,7 @@ Let $A=A_\tau$ be marked over $X=U\sqcup F$, where $I=A(U)$
 and $B=A/I$. The following results do not require homogeneous
 strata.
 
-:::{prf:theorem} Open localisation
+:::{prf:theorem} Open localisation, Theorem 4.3 of {cite}`LupiniRecursive2026`
 :label: thm-rcl-open-localization
 
 For $O\subset X$ open, put $V=O\cap U$, $W=O\cap F$,
@@ -1507,11 +1228,9 @@ In the original pullback,
 $$
 A(O)=\{(a,b)\in A_\tau:a\in R_I(J),\ b\in B(W)\}.
 $$ (eq-rcl-open-pullback)
-
 :::
 
 :::{prf:proof}
-
 The set $D=U\setminus V$ is relatively closed and contained in
 the closed set $X\setminus O$. Its closure misses $W$.
 The spectral admissibility identity {eq}`eq-rcl-admissibility` gives
@@ -1527,7 +1246,7 @@ $h-a_0|_J\in J$. Adding this element to $a_0$ produces a
 preimage, proving surjectivity and the asserted extension.
 :::
 
-:::{prf:theorem} Closed localisation
+:::{prf:theorem} Closed localisation, Theorem 4.4 of {cite}`LupiniRecursive2026`
 :label: thm-rcl-closed-localization
 
 For $Z\subset X$ closed, put
@@ -1547,7 +1266,6 @@ It is the Busby map of $A_Z$.
 :::
 
 :::{prf:proof}
-
 Apply {eq}`eq-rcl-admissibility` to $C=U\cap Z$.
 Its closure is contained in $Z$, so $Q(r)\tau$ annihilates
 $B(F\setminus Z)=\ker s$. This gives the factorisation.
@@ -1636,7 +1354,7 @@ ideals. Write $B_i=A_i/J$ and let
 $\lambda_i:B_i\to Q(J)$ be the two Busby maps, using the
 specified identification of $J$.
 
-:::{prf:theorem} Binary gluing
+:::{prf:theorem} Binary gluing, Theorem 5.1 of {cite}`LupiniRecursive2026`
 :label: thm-rcl-binary-gluing
 
 There is a C*-algebra $A$ containing $A_1,A_2$ as ideals,
@@ -1656,7 +1374,6 @@ It is unique up to the unique isomorphism respecting both embeddings.
 :::
 
 :::{prf:proof}
-
 In a realisation, $A/J\cong B_1\oplus B_2$.
 Its Busby map restricts to the two given maps, whose ranges must
 therefore multiply to zero.
@@ -1692,7 +1409,7 @@ are separable and preliminary, the realisation has those properties:
 every nonzero irreducible is nonzero on at least one generating
 ideal and restricts there irreducibly on the same Hilbert space.
 
-:::{prf:lemma} Irreducible representations and ideals
+:::{prf:lemma} Irreducible representations and ideals, Lemma 5.2 of {cite}`LupiniRecursive2026`
 :label: lem-rcl-ideal-irrep
 
 Let $I\triangleleft A$ and let $\pi:A\to B(H)$ be irreducible. If
@@ -1703,7 +1420,6 @@ to $A$.
 :::
 
 :::{prf:proof}
-
 The closed subspace $\overline{\pi(I)H}$ is nonzero and invariant under
 $\pi(A)$, so it is all of $H$. If $T$ commutes with $\pi(I)$, then
 for $a\in A$ and $c\in I$,
@@ -1747,7 +1463,7 @@ $$
 
 be the transported Busby maps.
 
-:::{prf:definition}
+:::{prf:definition} Definition 5.3 of {cite}`LupiniRecursive2026`
 :label: def-rcl-gluing-over-an-open-cover
 
 The gluing datum is *descent-admissible*, or simply
@@ -1756,10 +1472,9 @@ The gluing datum is *descent-admissible*, or simply
 $$
 \lambda_i^{ij}(A_i/J_{ij})\lambda_j^{ij}(A_j/J_{ij})=0.
 $$ (eq-rcl-cover-orthogonality)
-
 :::
 
-:::{prf:theorem} Effective gluing—Theorem A
+:::{prf:theorem} Effective gluing—Theorem A, Theorem 5.4 of {cite}`LupiniRecursive2026`
 :label: thm-rcl-cover-gluing
 
 The datum is realised by a separable preliminary algebra $A$
@@ -1770,7 +1485,6 @@ between admissible data glue uniquely.
 :::
 
 :::{prf:proof}
-
 Necessity follows from {prf:ref}`thm-rcl-binary-gluing` inside
 $A(O_i\cup O_j)$.
 
@@ -1895,6 +1609,52 @@ agree. The same argument, applied to compatible local isomorphisms, gives
 a unique global isomorphism and proves functoriality.
 :::
 
+:::{prf:theorem} LogicArtificialis, Theorem 5.1, Definition 5.3, Theorem 5.4 of {cite}`LupiniRecursive2026`
+:label: thm-la-rcl-gluing
+
+1. Let $A_1,A_2$ be C*-algebras containing a common closed ideal $J$, with
+   quotients $B_i=A_i/J$ and Busby invariants $\lambda_i\colon B_i\to Q(J)$. There is a
+   C*-algebra $A$ containing $A_1$ and $A_2$ as ideals, compatibly with $J$, with
+   $A=A_1+A_2$ and $A_1\cap A_2=J$, if and only if
+   $\lambda_1(B_1)\lambda_2(B_2)=0$; it is unique up to the unique isomorphism
+   respecting both embeddings (Theorem 5.1 of {cite}`LupiniRecursive2026`).
+2. (Theorem A.) Let $(O_i)$ be an open cover of a preliminary weighted space
+   $(X,w)$, let $A_i$ be separable preliminary algebras marked over $(O_i,w|_{O_i})$, and let
+   $\phi_{ij}\colon A_j(O_i\cap O_j)\to A_i(O_i\cap O_j)$ be marked isomorphisms with
+   $\phi_{ii}=1$ and $\phi_{ij}\phi_{jk}=\phi_{ik}$ on triple overlaps. Identify the
+   overlap ideals to $J_{ij}$, with Busby invariants
+   $\lambda^{ij}_i\colon A_i/J_{ij}\to Q(J_{ij})$ and
+   $\lambda^{ij}_j\colon A_j/J_{ij}\to Q(J_{ij})$. There is a separable preliminary algebra $A$
+   marked over $(X,w)$ with $A(O_i)\cong A_i$ compatibly with the $\phi_{ij}$ if and only
+   if the datum is *descent-admissible*:
+
+   $$
+     \lambda^{ij}_i(A_i/J_{ij})\,\lambda^{ij}_j(A_j/J_{ij})=0\qquad\text{in }Q(J_{ij})
+     \text{ for all }i,j.
+   $$
+
+   The realisation is unique up to a unique isomorphism respecting the charts, and
+   compatible local isomorphisms between admissible data glue uniquely
+   (Theorem 5.4 of {cite}`LupiniRecursive2026`).
+:::
+
+:::{prf:proof}
+Item (1) is {prf:ref}`thm-rcl-binary-gluing`, and item (2) is
+{prf:ref}`def-rcl-gluing-over-an-open-cover` and
+{prf:ref}`thm-rcl-cover-gluing`.
+:::
+
+*Proof summary.* In a realisation of (1), $A/J\cong B_1\oplus B_2$ and its Busby
+invariant restricts to $\lambda_1$ and $\lambda_2$, so their ranges multiply to zero.
+Conversely, orthogonality makes $(b_1,b_2)\mapsto\lambda_1(b_1)+\lambda_2(b_2)$ a
+homomorphism, and its pullback contains the two given extensions as ideals with sum
+the whole algebra. For (2), necessity is (1) inside $A(O_i\cup O_j)$. For sufficiency
+the overlap isomorphisms identify the point fibres $M_{w(x)}$, the charts embed
+isometrically into the product of the fibres, and orthogonality makes the closed sum of
+the images an algebra in which each image is an ideal. Thus the separable preliminary algebras
+form a prestack over $X$ whose descent data are effective exactly when they are
+admissible.
+
 Thus restriction to a fixed cover identifies the groupoid of
 marked preliminary algebras with the groupoid of *descent-admissible*
 gluing data. Refinement of a realised cover preserves the
@@ -1904,7 +1664,7 @@ is effective.
 (sec-rcl-a-counterexample-over-an-already-realisable-base)=
 ### A counterexample over an already realisable base
 
-:::{prf:example}
+:::{prf:example} Example 5.5 of {cite}`LupiniRecursive2026`
 :label: ex-rcl-descent-failure
 
 Return to $X_4$ and its canonical cover $U_\pm$ from
@@ -1985,7 +1745,7 @@ $$
 \tau_\alpha.
 $$
 
-:::{prf:definition} Polarised Fell presentation
+:::{prf:definition} Polarised Fell presentation, Definition 6.1 of {cite}`LupiniRecursive2026`
 :label: def-rcl-presentation
 
 A recursive presentation over $(X,w)$ is *spectrally admissible*,
@@ -2011,7 +1771,7 @@ At limits, coherence means extension of the same map on the
 increasing ideal union.
 :::
 
-:::{prf:theorem} Recursive classification—Theorem B
+:::{prf:theorem} Recursive classification—Theorem B, Theorem 6.2 of {cite}`LupiniRecursive2026`
 :label: thm-rcl-recursive
 
 Admissible polarised Fell presentations over $(X,w)$ classify
@@ -2022,11 +1782,9 @@ extraction of the canonical ideals and reconstruction
 $$
 \mathsf{PF}(X,w)\simeq\mathsf{Prelim}(X,w)^{\cong}.
 $$
-
 :::
 
 :::{prf:proof}
-
 At a successor, {prf:ref}`lem-rcl-closure` applies without a
 homogeneity assumption on $I_\alpha$. Condition
 {eq}`eq-rcl-recursive-admissibility` is exactly the topology criterion
@@ -2102,13 +1860,54 @@ The constructions are inverse up to the canonical compatible
 isomorphisms, proving the groupoid equivalence.
 :::
 
+:::{prf:theorem} LogicArtificialis, Definition 6.1, Theorem 6.2 of {cite}`LupiniRecursive2026`
+:label: thm-la-rcl-recursive
+
+(Theorem B.) Let $(X,w)$ be a preliminary weighted space with canonical filtration of
+length $\sigma$. A *recursive presentation* over $(X,w)$ consists of locally
+trivial $M_n$-bundles $\mathcal E_{\alpha,n}$ over the layers $S_{\alpha,n}$, with
+
+$$
+B_\alpha=\textstyle\bigoplus^{c_0}_{n\geq1}\Gamma_0(S_{\alpha,n},\mathcal E_{\alpha,n}),
+$$
+
+and homomorphisms $\tau_\alpha\colon B_\alpha\to Q(I_\alpha)$ chosen recursively, where
+$I_0=0$, $I_{\alpha+1}$ is the extension of $B_\alpha$ by $I_\alpha$ with Busby invariant
+$\tau_\alpha$, and $I_\lambda$ is the closure of $\bigcup_{\alpha<\lambda}I_\alpha$ at
+limits. It is *spectrally admissible* if each $\tau_\alpha$ is
+$U_{\alpha+1}$-admissible in the sense of {prf:ref}`thm-la-rcl-topology`, for the
+decomposition $U_{\alpha+1}=U_\alpha\sqcup S_\alpha$. Morphisms of presentations are
+families of marked isomorphisms $\psi_\alpha\colon B_\alpha\to B'_\alpha$ with
+$Q(\theta_\alpha)\tau_\alpha=\tau'_\alpha\psi_\alpha$, where $\theta_\alpha\colon I_\alpha\to
+I'_\alpha$ is the isomorphism induced recursively. Then reconstruction $P\mapsto
+I_\sigma$ and extraction of the canonical ideals $A(U_\alpha)$ give an equivalence
+between the groupoid $\mathsf{PF}(X,w)$ of spectrally admissible presentations and the
+groupoid $\mathsf{Prelim}(X,w)^{\cong}$ of separable preliminary algebras marked over $(X,w)$
+with marked isomorphisms (Definition 6.1 and Theorem 6.2 of {cite}`LupiniRecursive2026`).
+:::
+
+:::{prf:proof}
+This is {prf:ref}`def-rcl-presentation` and {prf:ref}`thm-rcl-recursive`.
+:::
+
+*Proof summary.* At a successor stage {prf:ref}`thm-la-rcl-topology`, which
+needs no homogeneity of the ideal for this direction, identifies the spectrum of the
+new extension with $U_{\alpha+1}$ and shows that no point changes its weight. At a
+limit stage every earlier algebra stays an ideal of the closed union, and a nonzero
+irreducible representation of the union is nonzero on an earlier stage, so the
+spectrum is $U_\lambda$. Conversely the canonical ideals $A(U_\alpha)$ of a marked algebra
+form such a tower, the layers $A(S_{\alpha,n})$ are homogeneous with Fell's bundles,
+and the Busby invariants of the successive extensions form a presentation;
+uniqueness of extensions of isomorphisms through multipliers gives full faithfulness.
+
 For unmarked isomorphism, additionally allow weight-preserving
 homeomorphisms of the bases and transport all data along them.
 They preserve the canonical filtration. If $w\equiv n$, the
 filtration has one layer, no nontrivial attaching map remains,
 and the theorem is exactly Fell's matrix bundle classification.
 
-:::{prf:remark} The geometric boundary model is an additional specialisation
+:::{prf:remark} The geometric boundary model is an additional
+specialisation
 :label: rem-rcl-boundary-specialization
 
 Although {prf:ref}`rem-rcl-automatic-hypotheses` makes the recursive Busby
@@ -2154,7 +1953,7 @@ $$
 and the same equality holds on arrows. Thus $V\mapsto\mathfrak A_w(V)$
 is a contravariant pseudofunctor (indeed, after the displayed
 identifications it is strict), or equivalently a category fibred in
-groupoids over the open-set site; compare (Tags 003S and 0049 of {cite}`StacksProject`).
+groupoids over the open-set site; compare Tags 003S and 0049 of {cite}`StacksProject`.
 We use a universe, or a fixed small collection of representatives, to
 suppress size issues.
 
@@ -2163,7 +1962,7 @@ $\underline{\operatorname{Isom}}_V(A,B)$ for the presheaf whose value at
 $W\subseteq V$ is the set of marked isomorphisms
 $A(W)\to B(W)$.
 
-:::{prf:lemma} Isomorphisms form sheaves
+:::{prf:lemma} Isomorphisms form sheaves, Lemma 7.1 of {cite}`LupiniRecursive2026`
 :label: lem-rcl-isom-sheaf
 
 For every $A,B\in\mathfrak A_w(V)$, the presheaf
@@ -2172,7 +1971,6 @@ $\mathfrak A_w$ is a prestack in groupoids.
 :::
 
 :::{prf:proof}
-
 Suppose $\{V_i\}$ covers $V$ and
 
 $$
@@ -2324,7 +2122,7 @@ $$
 
 be the Busby maps of the two chart extensions.
 
-:::{prf:definition} Descent-admissible cocycle
+:::{prf:definition} Descent-admissible cocycle, Definition 7.2 of {cite}`LupiniRecursive2026`
 :label: def-rcl-admissible-cocycle
 
 The cocycle $(P_i,g_{ij})$ is *descent-admissible*, or simply
@@ -2336,7 +2134,6 @@ $$
 Q(g_{ij})\bigl(\lambda_j^{ij}(B_j^{ij})\bigr)=0
 \qquad\text{in }Q(J_i).
 $$ (eq-rcl-cohomological-orthogonality)
-
 :::
 
 This is a condition on the displayed local objects and transition
@@ -2356,7 +2153,7 @@ We also allow passage to refinements of the cover. Two cocycles are
 *equivalent* when they become gauge equivalent on a common
 refinement.
 
-:::{prf:lemma} Invariance under gauge and refinement
+:::{prf:lemma} Invariance under gauge and refinement, Lemma 7.3 of {cite}`LupiniRecursive2026`
 :label: lem-rcl-admissibility-invariant
 
 Admissibility is invariant under gauge change. It is preserved and
@@ -2365,7 +2162,6 @@ class of presentation-valued Čech cocycles.
 :::
 
 :::{prf:proof}
-
 If a cocycle is descent-admissible, {prf:ref}`thm-rcl-cover-gluing` realises it
 by a global algebra. A gauge change only replaces the chosen
 identifications of its chart ideals, so the changed datum is realised
@@ -2411,7 +2207,7 @@ c_{\mathrm{PF}}(A)=[(P_i(A),g_{ij}(A))]
 \in\mathcal H_{\mathrm{PF}}(X,w).
 $$ (eq-rcl-class-map)
 
-:::{prf:theorem} Admissible descent reformulation—Theorem C
+:::{prf:theorem} Admissible descent reformulation—Theorem C, Theorem 7.4 of {cite}`LupiniRecursive2026`
 :label: thm-rcl-complete-cech
 
 The class {eq}`eq-rcl-class-map` is independent of all choices, and the
@@ -2430,11 +2226,9 @@ $$
 A\cong_X B\quad\Longleftrightarrow\quad
 c_{\mathrm{PF}}(A)=c_{\mathrm{PF}}(B).
 $$
-
 :::
 
 :::{prf:proof}
-
 The cocycle extracted from a global algebra is descent-admissible: inside the
 ideal $A(U_i\cup U_j)$, the product of the two chart ideals lies in
 their intersection, so {prf:ref}`thm-rcl-binary-gluing` gives
@@ -2470,7 +2264,7 @@ The data remain explicit—the layer bundles and Busby maps of
 homomorphisms need not be easy to enumerate.
 :::
 
-:::{prf:example} A worked descent-admissible cocycle
+:::{prf:example} A worked descent-admissible cocycle, Example 7.6 of {cite}`LupiniRecursive2026`
 :label: ex-rcl-worked-cocycle
 
 Fix positive integers $p,q$, put $N=p+q$, and abbreviate
@@ -2533,7 +2327,7 @@ $\pi_0\mathfrak D(X,\mathfrak P_w)$ is the unrestricted cover-level quotient. Th
 {eq}`eq-rcl-hpf-definition` is its descent-admissible subset, obtained by
 imposing corona orthogonality.
 
-:::{prf:proposition} Cover model for stackification
+:::{prf:proposition} Cover model for stackification, Proposition 7.7 of {cite}`LupiniRecursive2026`
 :label: prop-rcl-cover-stackification
 
 For any stackification $a\mathfrak P_w$, there is an equivalence,
@@ -2542,11 +2336,9 @@ canonical up to natural isomorphism,
 $$
  \mathfrak D(X,\mathfrak P_w)\simeq(a\mathfrak P_w)(X).
 $$
-
 :::
 
 :::{prf:proof}
-
 {prf:ref}`lem-rcl-isom-sheaf` and the equivalence
 {eq}`eq-rcl-local-equivalence` show that the isomorphism presheaves of
 $\mathfrak P_w$ are sheaves. This is precisely the prestack
@@ -2594,7 +2386,7 @@ $\mathcal G$, let $B\mathcal G$ denote the one-object prestack
 with automorphism sheaf $\mathcal G$. Its stackification is the
 stack of $\mathcal G$-torsors: the trivial torsors give a fully
 faithful local presentation and every torsor is locally trivial;
-compare (III.2.3.1.1, pp. 140–141 of {cite}`Giraud1971`).
+compare III.2.3.1.1, pp. 140–141 of {cite}`Giraud1971`.
 Thus the classical cocycle–torsor
 correspondence gives
 
@@ -2646,7 +2438,7 @@ $$ (eq-rcl-admissible-h1)
 be the subset of classes that satisfy corona orthogonality. The trivial
 class is descent-admissible because it is realised by $A_0$.
 
-:::{prf:corollary} Cohomology of local forms
+:::{prf:corollary} Cohomology of local forms, Corollary 7.8 of {cite}`LupiniRecursive2026`
 :label: cor-rcl-local-forms
 
 There is a natural bijection
@@ -2657,11 +2449,9 @@ $$
 \ \cong\
 \check H^1_{\mathrm{ad}}(X,\mathcal G_{A_0}).
 $$ (eq-rcl-local-forms)
-
 :::
 
 :::{prf:proof}
-
 Local identifications give the cocycle, and changing the
 identifications gives the usual nonabelian coboundary. A class is
 realised precisely when {eq}`eq-rcl-cohomological-orthogonality` holds.
@@ -2724,7 +2514,7 @@ Ordinary first cohomology classifies all forms in the stackification.
 The following example shows that some of those forms have no algebraic
 realisation, even for one fixed local model.
 
-:::{prf:example} A nonrealisable automorphism cocycle
+:::{prf:example} A nonrealisable automorphism cocycle, Example 7.9 of {cite}`LupiniRecursive2026`
 :label: ex-rcl-h1-overcount
 
 Specialise the doubled-endpoint family of
@@ -2762,7 +2552,6 @@ $$
 \check H^1_{\mathrm{ad}}(X,\mathcal G_{A_0})
 \ne\check H^1(X,\mathcal G_{A_0}).
 $$ (eq-rcl-h1-proper-subset)
-
 :::
 
 The example rules out the assertion that unrestricted
@@ -2777,7 +2566,7 @@ retain this distinction; see [](#sec-rcl-conclusion).
 (sec-rcl-the-homogeneous-case-and-information-retained)=
 ### The homogeneous case and information retained
 
-:::{prf:proposition} Homogeneous specialisation
+:::{prf:proposition} Homogeneous specialisation, Proposition 7.10 of {cite}`LupiniRecursive2026`
 :label: prop-rcl-homogeneous
 
 If $w\equiv n$, then $X$ is locally compact Hausdorff,
@@ -2796,7 +2585,6 @@ pointed set.
 :::
 
 :::{prf:proof}
-
 The weight inequality permits at most one limit for a Fell-convergent
 sequence in $X$; the proof of
 {prf:ref}`prop-rcl-canonical-filtration` therefore shows that $X$
@@ -2816,10 +2604,10 @@ algebra realises the chart ideals. The necessity direction of
 automatic. Complementary quotient pieces need not be zero, even in
 the homogeneous case.
 Gauge and refinement are precisely the usual equivalence relation for
- nonabelian Čech $H^1$, proving the formula.
+nonabelian Čech $H^1$, proving the formula.
 :::
 
-:::{prf:corollary} Low-dimensional homogeneous computations
+:::{prf:corollary} Low-dimensional homogeneous computations, Corollary 7.11 of {cite}`LupiniRecursive2026`
 :label: cor-rcl-homogeneous-computations
 
 Let $n\geq2$. If $X$ is a finite CW complex of dimension at most
@@ -2838,11 +2626,9 @@ X&S^1&S^2&S^3&S^4\\ \hline
 &\{*\}&\mathbb Z/n&\{*\}&\mathbb Z .
 \end{array}
 $$
-
 :::
 
 :::{prf:proof}
-
 On a paracompact base, $\check H^1(X,\mathcal{PU}(n))$ classifies
 principal $\operatorname{PU}(n)$-bundles and hence agrees with
 $[X,B\operatorname{PU}(n)]$; see
@@ -2866,7 +2652,53 @@ $$
 Bundles over $S^1$ are trivial because $\operatorname{PU}(n)$ is connected.
 :::
 
-:::{prf:example} Explicit sphere bundles and forgetting the marking
+:::{prf:theorem} LogicArtificialis, Definition 7.2, Lemma 7.3, Theorem 7.4, Proposition 7.10, Corollary 7.11 of {cite}`LupiniRecursive2026`
+:label: thm-la-rcl-cech
+
+(Theorem C.) For an open set $V\subseteq X$ let $\mathfrak P_w(V)$ be the groupoid of
+spectrally admissible presentations over $(V,w|_V)$, restricted to smaller open sets by
+localising the Busby invariants. A $\mathfrak P_w$-valued cocycle on an open cover
+$(U_i)$ consists of $P_i\in\mathfrak P_w(U_i)$ and isomorphisms $g_{ij}$ between their
+restrictions to $U_i\cap U_j$ satisfying the cocycle equations; it is
+*descent-admissible* if the algebras reconstructed from the $P_i$ and glued along
+the $g_{ij}$ satisfy the orthogonality of {prf:ref}`thm-la-rcl-gluing`(2). Let
+$\mathcal H_{\mathrm{PF}}(X,w)$ be the set of descent-admissible cocycles modulo gauge
+equivalence and common refinement. Then descent admissibility is invariant under gauge
+changes and refinement, and $A\mapsto c_{\mathrm{PF}}(A)$, the class of the
+presentations of the chart ideals $A(U_i)$, is a bijection
+
+$$
+\{\text{separable preliminary algebras marked over }(X,w)\}/{\cong_X}\ \longrightarrow\
+\mathcal H_{\mathrm{PF}}(X,w)
+$$
+
+Definition 7.2, Lemma 7.3 and Theorem 7.4 of {cite}`LupiniRecursive2026`. If $w\equiv n$,
+then $X$ is locally compact Hausdorff, descent admissibility is automatic and
+$\mathcal H_{\mathrm{PF}}(X,n)\cong\check H^1(X,\mathcal{PU}(n))$; for a finite CW complex
+$X$ of dimension at most three and $n\geq2$ this is $H^2(X,\mathbb Z/n)$, and for the
+spheres $S^1,S^2,S^3,S^4$ it is $\{*\}$, $\mathbb Z/n$, $\{*\}$ and $\mathbb Z$
+(Proposition 7.10 and Corollary 7.11 of {cite}`LupiniRecursive2026`).
+:::
+
+:::{prf:proof}
+The bijection is {prf:ref}`def-rcl-admissible-cocycle`,
+{prf:ref}`lem-rcl-admissibility-invariant` and {prf:ref}`thm-rcl-complete-cech`;
+the homogeneous case is {prf:ref}`prop-rcl-homogeneous` and
+{prf:ref}`cor-rcl-homogeneous-computations`.
+:::
+
+*Proof summary.* The cocycle of a global algebra is admissible by
+{prf:ref}`thm-la-rcl-gluing`(1) inside $A(U_i\cup U_j)$; a realisation of a gauge
+change or of a refinement of a datum is a realisation of the datum itself, so
+admissibility is invariant and $c_{\mathrm{PF}}$ is well defined. Surjectivity
+reconstructs the charts by {prf:ref}`thm-la-rcl-recursive` and glues them by
+{prf:ref}`thm-la-rcl-gluing`(2); injectivity glues compatible chart isomorphisms. In
+the homogeneous case a presentation is a matrix bundle and a cocycle is a family of
+transition functions with values in $\operatorname{PU}(n)$. The computations use the
+isomorphisms $\pi_1(\operatorname{PU}(n))\cong\mathbb Z/n$,
+$\pi_2(\operatorname{PU}(n))=0$ and $\pi_3(\operatorname{PU}(n))\cong\mathbb Z$.
+
+:::{prf:example} Explicit sphere bundles and forgetting the marking, Example 7.12 of {cite}`LupiniRecursive2026`
 :label: ex-rcl-sphere-explicit
 
 The $S^2$ calculation is already in
@@ -2962,7 +2794,7 @@ Let $F^\dagger=F\cup\{\infty\}$ be the one-point compactification,
 with an isolated added point if $F$ is compact, and put
 $b(\infty)=0$.
 
-:::{prf:proposition} Configuration topology
+:::{prf:proposition} Configuration topology, Proposition 8.1 of {cite}`LupiniRecursive2026`
 :label: prop-rcl-configurations
 
 The map
@@ -2980,7 +2812,6 @@ Hausdorff and metrizable.
 :::
 
 :::{prf:proof}
-
 The homomorphism space is closed in
 
 $$
@@ -3030,7 +2861,7 @@ unitary gauges on the contractible collars; for two ends the lifts can
 be joined through the middle by a path in $U(n)$. We give a
 self-contained proof using the representation orbits.
 
-:::{prf:lemma} Straightening finite-dimensional boundary fields
+:::{prf:lemma} Straightening finite-dimensional boundary fields, Lemma 8.2 of {cite}`LupiniRecursive2026`
 :label: lem-rcl-interval-straightening
 
 Let $B$ be finite-dimensional and let $U=(0,1]$ or $U=(0,1)$.
@@ -3048,7 +2879,6 @@ including the dimension of the zero summand.
 :::
 
 :::{prf:proof}
-
 The remainder of $(0,1]$ at zero is connected. Otherwise a nontrivial
 clopen partition would give a continuous $f:\beta U\to[0,1]$
 whose restriction to $U^*$ takes both values zero and one and no
@@ -3098,7 +2928,7 @@ quotient and acts on the ideal by a pointwise projective-unitary gauge
 The following corollary records the resulting marked and unmarked
 counts explicitly.
 
-:::{prf:corollary} All marked algebras over the doubled endpoint
+:::{prf:corollary} All marked algebras over the doubled endpoint, Corollary 8.3 of {cite}`LupiniRecursive2026`
 :label: cor-rcl-doubled-complete
 
 Fix $N\geq2$. Every separable preliminary algebra marked over
@@ -3118,7 +2948,6 @@ family $p+q=N$.
 :::
 
 :::{prf:proof}
-
 The open ideal is $C_0((0,1],M_N)$, since its matrix bundle is
 trivial on the contractible interval; the quotient is $\mathbb C^2$.
 {prf:ref}`lem-rcl-interval-straightening` makes its Busby map constant
@@ -3135,6 +2964,51 @@ $(N(N-1)/2+\lfloor N/2\rfloor)/2=\lfloor N^2/4\rfloor$.
 The multiplier identity belongs to the pullback exactly when the
 zero summand has dimension zero, proving the unital assertion.
 :::
+
+:::{prf:example} LogicArtificialis, Example 3.4, Corollary 8.3, Example 5.5, Example 7.9 of {cite}`LupiniRecursive2026`
+:label: ex-la-rcl-doubled
+
+For $N\geq2$ let $X_N=(0,1]\sqcup\{0_+,0_-\}$, where both endpoints are limits of
+$t\to0$, with weight $N$ on $(0,1]$ and $1$ at $0_\pm$. For $p,q\geq1$ with $p+q\leq N$ put
+
+$$
+A^{(N)}_{p,q}=\{f\in C([0,1],M_N):f(0)=\operatorname{diag}(\lambda1_p,\mu1_q,0_{N-p-q})
+\text{ for some }\lambda,\mu\in\mathbb C\}.
+$$
+
+1. Every separable preliminary algebra marked over $X_N$ is marked-isomorphic to exactly one
+   $A^{(N)}_{p,q}$, so there are $N(N-1)/2$ marked classes and $\lfloor N^2/4\rfloor$
+   unmarked ones; the unital ones are those with $p+q=N$
+   (Example 3.4 and Corollary 8.3 of {cite}`LupiniRecursive2026`). The case $N=2$ is the
+   first example in Section 6, p. 147 of {cite}`Vasilev1966`.
+2. On the cover $U_\pm=X_4\setminus\{0_\mp\}$, the chart algebras
+   $\{f\in C([0,1],M_4):f(0)\in\mathbb CR\}$, for one projection $R$ of rank three,
+   have the right local weighted spectra and the same overlap ideal $C_0((0,1],M_4)$,
+   but no gauge on the overlap makes them glue: two three-dimensional subspaces of
+   $\mathbb C^4$ always meet, so the corona classes are never orthogonal
+   (Example 5.5 of {cite}`LupiniRecursive2026`).
+3. For $A_0=A^{(4)}_{2,2}$, with diagonal projections $P=\operatorname{diag}(1,1,0,0)$
+   and $Q=\operatorname{diag}(0,0,1,1)$, and a unitary $W\in M_4$ with $WQW^*=P$, $\operatorname{Ad}W$ on the overlap is a cocycle with values in the
+   sheaf $\mathcal G_{A_0}$ of marked automorphisms of $A_0$ that is not
+   descent-admissible. Hence the forms of $A_0$ are classified by a proper subset of
+   $\check H^1(X_4,\mathcal G_{A_0})$, in contrast with the classification of forms by torsors (compare
+   {prf:ref}`ex-torsors-forms`)
+   (Example 7.9 of {cite}`LupiniRecursive2026`).
+:::
+
+:::{prf:proof}
+Item (1) is {prf:ref}`ex-rcl-multiplicity` and
+{prf:ref}`cor-rcl-doubled-complete`, item (2) is
+{prf:ref}`ex-rcl-descent-failure`, and item (3) is
+{prf:ref}`ex-rcl-h1-overcount`.
+:::
+
+*Proof summary.* The localised Busby invariant at a closed set $C\subseteq(0,1]$ is
+zero if $C$ stays away from $0$ and injective if it accumulates at $0$, so every
+admissible map sends the two endpoint characters to orthogonal nonzero projections
+$P,Q$ of $M_N$; marked isomorphisms of the trivial bundles conjugate them by unitary
+paths, so only the ranks $p,q$ survive. In (3) the product of the two Busby ranges is the class of
+$P\cdot WQW^*=P\neq0$.
 
 :::{prf:remark} Finite boundary and one-dimensional NCCW data
 :label: rem-rcl-finite-boundary
@@ -3174,7 +3048,7 @@ displayed commutant unitary group. The ranks of the images of the
 central unit projections are locally constant, so these finitely many
 compact orbits are clopen components of $\operatorname{Hom}_*(B,M_n)$.
 This is classical finite-dimensional representation theory; compare
-(Property C*5 and Propositions 1–2, pp. 138–139 of {cite}`Vasilev1966`)
+Property C*5 and Propositions 1–2, pp. 138–139 of {cite}`Vasilev1966`
 for the unital case. Dupré identifies the finite-dimensional
 homomorphism spaces as finite unions of compact homogeneous spaces
 and includes the simple-source zero-corner stabiliser
@@ -3188,7 +3062,7 @@ maps of dimension-drop intervals and one-dimensional NCCW building
 blocks are recorded by the same multiplicity vectors, or
 by multiplicity matrices when several target blocks occur. For the
 usual unital endpoint maps, the displayed inequality is an equality in
-each target block; compare (Example 1.5 of {cite}`Phillips2007`). The present
+each target block; compare Example 1.5 of {cite}`Phillips2007`. The present
 invariant classifies the resulting marked building blocks themselves.
 In fact {prf:ref}`lem-rcl-interval-straightening`, applied separately
 to each open interval, shows that every extension with these open
@@ -3213,7 +3087,7 @@ $(\lambda,\mu)\mapsto\operatorname{diag}(\lambda,\mu)$ have the same active
 projection but different multiplicities.
 :::
 
-:::{prf:example} Endpoint matrices and dimension-drop $K$-theory
+:::{prf:example} Endpoint matrices and dimension-drop $K$-theory, Example 8.5 of {cite}`LupiniRecursive2026`
 :label: ex-rcl-nccw-computation
 
 Let $B=\bigoplus_{j=1}^sM_{m_j}$, $D=\bigoplus_{i=1}^tM_{n_i}$,
@@ -3343,7 +3217,7 @@ Here $C^*$-embedded is the standard topological term about
 bounded scalar functions; it is unrelated to the C*-algebra
 notation.
 
-:::{prf:theorem} Boundary support criterion
+:::{prf:theorem} Boundary support criterion, Theorem 8.6 of {cite}`LupiniRecursive2026`
 :label: thm-rcl-flat-support
 
 For a prescribed $X=U\sqcup F$ with $U$ open and $F$ closed,
@@ -3355,11 +3229,9 @@ $$
 =\overline{\bigcup_{\omega\in C^*}\operatorname{supp}(r_\omega)}^{\,F}
 \qquad(C\text{ closed in }U).
 $$ (eq-rcl-boundary-support)
-
 :::
 
 :::{prf:proof}
-
 The localised corona map is restriction to $C^*$, whence
 
 $$
@@ -3421,7 +3293,7 @@ formulation, without their geometric base hypotheses.
 The following example proves that enlarging this group can
 destroy the classification.
 
-:::{prf:example} Boundary gauge versus Fell twisting
+:::{prf:example} Boundary gauge versus Fell twisting, Example 8.7 of {cite}`LupiniRecursive2026`
 :label: ex-rcl-sphere
 
 Take $U=\mathbb R^4$, $F=\{p\}$, and $n=m=2$.
@@ -3572,7 +3444,7 @@ field $\mathcal D$ retains its possibly singular fibres over the remainder.
 The following compactness argument records a finite-dimensional model
 of each such fibre, refining the continuous-field description above.
 
-:::{prf:proposition} Finite-dimensional boundary fibres
+:::{prf:proposition} Finite-dimensional boundary fibres, Proposition 9.1 of {cite}`LupiniRecursive2026`
 :label: prop-rcl-central-fibres
 
 For $a\in M$, let $\nu_a\in C(\beta U)$ extend
@@ -3590,7 +3462,6 @@ as a limit of fibre frames preserves this trace.
 :::
 
 :::{prf:proof}
-
 For $c\in J_\omega$, $\nu_c(\omega)=0$, first for finite sums
 of central products in {eq}`eq-rcl-central-fibres` and then by
 uniform approximation. The pointwise inequality
@@ -3666,7 +3537,7 @@ summands. The abstract fibre alone need not fix them.
 The auxiliary matrix embeddings are not claimed to admit a
 continuous global choice.
 
-:::{prf:lemma} Extension from a closed subset
+:::{prf:lemma} Extension from a closed subset, Lemma 9.2 of {cite}`LupiniRecursive2026`
 :label: lem-rcl-section-extension
 
 Let $K$ be compact Hausdorff, let $\mathcal F\to K$ be a continuous Banach
@@ -3677,11 +3548,9 @@ surjective:
 $$
  \Gamma(K,\mathcal F)\longrightarrow\Gamma(L,\mathcal F|_L).
 $$
-
 :::
 
 :::{prf:proof}
-
 This is the compact-base case of
 Vol. I, Theorem II.14.8, pp. 140–141 of {cite}`FellDoran1988`, whose
 standing bundle hypotheses are given on p. 136. Compactness makes
@@ -3758,7 +3627,7 @@ $$
 No local triviality or compactness of the total configuration
 space is required.
 
-:::{prf:theorem} Geometric two-stratum classification
+:::{prf:theorem} Geometric two-stratum classification, Theorem 9.3 of {cite}`LupiniRecursive2026`
 :label: thm-rcl-geometric
 
 Fix $X=U\sqcup F$, with $U$ open, $F$ closed, and both
@@ -3796,7 +3665,6 @@ The result is separable and preliminary with the stated weights.
 :::
 
 :::{prf:proof}
-
 By {eq}`eq-rcl-bundle-corona`, a continuous configuration section
 is exactly a Busby map $B\to Q(I)$: the homomorphism laws are
 pointwise and contractivity supplies the uniform estimate
@@ -3959,7 +3827,7 @@ the bounded class, including nonunital algebras (Theorem 4, pp. 153–155 of {ci
 the present invariant organises marked isomorphisms and exact
 extension coordinates.
 
-:::{prf:proposition} Computing the Pedersen invariants
+:::{prf:proposition} Computing the Pedersen invariants, Proposition 10.1 of {cite}`LupiniRecursive2026`
 :label: prop-rcl-rank-from-filtration
 
 For the canonical filtration $(Y_\alpha,S_\alpha)$ of a marked
@@ -3985,9 +3853,8 @@ unbounded there.
 :::
 
 :::{prf:proof}
-
 The first formulas are the definitions; compare
-(Section 3.1 and Lemma 3.6 of {cite}`CodenottiLupiniMilizia2026`) for the bounds
+Section 3.1 and Lemma 3.6 of {cite}`CodenottiLupiniMilizia2026` for the bounds
 and terminal-stratum formula. On a residual
 where the weight is at most $q$, its $q$-locus is open and has
 constant weight, so it disappears at the next derivative. Induction
@@ -3996,7 +3863,7 @@ $n$ and the stated rank bound, including $n=1$. When the last
 nonempty stratum has order $m$, all earlier point ranks are at
 most $\omega m$, whereas its ranks are $\omega m+w(x)$.
 Taking the supremum proves the last assertion. The Fell bound was
-proved in Subsection [](#sec-rcl-rank-definitions).
+proved in [](#sec-rcl-rank-definitions).
 :::
 
 (sec-rcl-how-the-attaching-data-enter-fell-rank)=
@@ -4021,7 +3888,7 @@ does not turn it into a numerical algorithm. At limit stages one
 must use positive elements of the norm completion, rather than
 assume an ordinal rank is preserved by norm approximation.
 
-:::{prf:proposition} Fell rank is not a weighted-spectrum invariant
+:::{prf:proposition} Fell rank is not a weighted-spectrum invariant, Proposition 10.2 of {cite}`LupiniRecursive2026`
 :label: prop-rcl-ranks-convergent
 
 For the family $A_r$ of {prf:ref}`prop-rcl-convergent-structure`,
@@ -4044,7 +3911,6 @@ Thus even Hausdorff weighted spectrum does not determine Fell rank.
 :::
 
 :::{prf:proof}
-
 All finite points are isolated, and their weights $n$ are
 unbounded in every neighbourhood of $\infty$, whose weight is
 one. The dimension derivative leaves $\{\infty\}$ after one
@@ -4069,6 +3935,66 @@ The section $p$ has weight $r_n$ at $n$ and one at
 $\infty$; its point order at $\infty$ is one and its
 whole weighted rank is $\omega+1$. This gives the matching
 upper bound.
+:::
+
+:::{prf:proposition} LogicArtificialis, Proposition 2.5, Proposition 2.6, Proposition 10.2 of {cite}`LupiniRecursive2026`
+:label: prop-la-rcl-convergent
+
+Let $X_\infty=\{1,2,\ldots\}\cup\{\infty\}$ be the one-point compactification of the
+positive integers, with $w(n)=n$ and $w(\infty)=1$, and for projections $p_n\in M_n$ of
+ranks $1\leq r_n\leq n$ let $A_r=\bigoplus_nM_n+\mathbb C(p_n)_n\subseteq\prod_nM_n$.
+
+1. Every separable preliminary algebra marked over $X_\infty$ is marked-isomorphic to some
+   $A_r$, and $A_r\cong_XA_{r'}$ if and only if $r_n=r'_n$ for all but finitely many $n$;
+   so there are continuum many marked classes
+   (Proposition 2.5 of {cite}`LupiniRecursive2026`).
+2. Each $A_r$ is AF, with $K_0(A_r)=\bigoplus_n\mathbb Z\oplus\mathbb Z$ and
+   $K_1(A_r)=0$; it is unital exactly when $r_n=n$ eventually, and no $A_r$ is a
+   shrinking algebra in the sense of Definition 6.1 of {cite}`Niemiec2013`. The positive
+   cone and the scale of $K_0$ depend on $r$
+   (Proposition 2.6 of {cite}`LupiniRecursive2026`).
+3. $\ell_P(A_r)=2$ and $\operatorname{rk}_P(A_r)=\omega+1$, while
+   $\operatorname{rk}_F(A_r)=1$ if $r_n=1$ eventually and $\operatorname{rk}_F(A_r)=\omega+1$
+   otherwise. So the weighted spectrum, even when Hausdorff, does not determine the
+   Fell rank (Proposition 10.2 of {cite}`LupiniRecursive2026`).
+:::
+
+:::{prf:proof}
+Items (1)–(3) are {prf:ref}`prop-rcl-convergent-moduli`,
+{prf:ref}`prop-rcl-convergent-structure` and {prf:ref}`prop-rcl-ranks-convergent`.
+:::
+
+*Proof summary.* The first layer is $I=\bigoplus_nM_n$ and the second is $\mathbb C$,
+so a presentation is a projection in $Q(I)=\prod_nM_n/\bigoplus_nM_n$, which lifts to a
+sequence of projections $(p_n)$. Every infinite set $C$ of integers accumulates at
+$\infty$, and the localised map is injective because each compression $p_n$ with
+$n\in C$ is nonzero, so every presentation is admissible. Marked automorphisms of $I$
+act by unitaries in each $M_n$, which preserve the ranks, and equality in the corona
+ignores finitely many $n$. A positive local section at $\infty$ of weight one exists
+exactly when $r_n=1$ eventually.
+
+:::{prf:remark} Two strata, comparisons and an open problem
+:label: rem-la-rcl-comparisons
+
+When both strata are homogeneous, the Busby invariant of
+{prf:ref}`thm-la-rcl-topology` is a continuous field of boundary configurations
+over the Stone–Čech remainder of the open stratum, and the topology test becomes a
+support condition on this field; the extensions with prescribed layer bundles are
+classified by such fields modulo bundle automorphisms
+(Theorems 8.6 and 9.3 of {cite}`LupiniRecursive2026`). Over $S^4$ with weight $2$, the
+algebras $C(S^4,M_2)$ and the sections of the bundle clutched by a generator of
+$\pi_3(\operatorname{PU}(2))$ are not marked-isomorphic (Example 8.7 of {cite}`LupiniRecursive2026`),
+although $H^3(S^4,\mathbb Z)=0$, so that the Dixmier–Douady class of
+{prf:ref}`rem-dixmier-douady` cannot tell them apart. Earlier classifications cover parts of this
+problem: unital algebras with a bound on the dimensions (Theorem 4,
+pp. 153–155 of {cite}`Vasilev1966`), the recursive subhomogeneous algebras of
+{prf:ref}`def-rsh-algebra`, the subhomogeneous algebras through proper pointed
+$m$-towers (Theorems 1.1 and 1.2 of {cite}`Niemiec2021`), Hausdorff spectra with unbounded
+dimension (Theorem 3.1 and Proposition 3.4 of {cite}`Lazar2008`), and variable-fibre bundles
+(Main Theorem of {cite}`Dupre1979`), Theorem 11.4 of {cite}`Evans1982`, II.2 of {cite}`Muller1990`.
+The preprint asks for a coefficient defined directly from $(X,w)$, with a geometric
+compatibility condition, whose global objects form a groupoid equivalent to
+$\mathsf{PF}(X,w)$ (Problem 11.1 of {cite}`LupiniRecursive2026`).
 :::
 
 The two choices $r_n=1$ and $r_n=n$ already prove the
@@ -4170,7 +4096,7 @@ groups. For instance $C^*(S_3)=\mathbb C\oplus\mathbb C\oplus M_2$ has
 $(\ell_P,\mathrm{rk}_{P},\mathrm{rk}_{F})=(1,2,1)$, whereas $SU(2)$, whose
 irreducible degrees are $1,2,3,\ldots$, gives $(1,\omega,1)$.
 
-:::{prf:example} The infinite dihedral group
+:::{prf:example} The infinite dihedral group, Example 10.3 of {cite}`LupiniRecursive2026`
 :label: ex-rcl-dihedral-invariant
 
 Let $D_\infty=\mathbb Z\rtimes C_2$, with inversion action.
@@ -4287,7 +4213,7 @@ $$
 
 This follows directly on an orbit from
 $C(Fx)\rtimes F\cong
- M_{[F:F_x]}(C^*(F_x))$. Near a point with stabiliser $K$,
+M_{[F:F_x]}(C^*(F_x))$. Near a point with stabiliser $K$,
 choose a slice and a sequence of points with common stabiliser
 $L\leq K$. The limiting representation of a label
 $\sigma\in\operatorname{Irr}(L)$ decomposes with multiplicities
@@ -4305,7 +4231,7 @@ unitary conjugacy, and hence the local boundary configurations.
 Indeed the induced matrices depend continuously on the base point
 in such a slice, and induction in stages gives
 $\operatorname{Ind}_L^F\sigma
- =\operatorname{Ind}_K^F\operatorname{Ind}_L^K\sigma$.
+=\operatorname{Ind}_K^F\operatorname{Ind}_L^K\sigma$.
 This is the finite-action calculation used in
 Lemmas 6.5 and 6.7 of {cite}`CodenottiLupiniMilizia2026`.
 For groups with an open normal abelian subgroup of finite index,
@@ -4333,10 +4259,10 @@ two-dimensional real reflection representation, generic stabiliser
 is trivial, wall stabiliser is $C_2$, and the origin stabiliser
 is $S_3$. The generic-to-origin branching is
 $\operatorname{Ind}_{1}^{S_3}1=1\oplus\mathrm{sgn}
- \oplus2\,\mathrm{std}$; the two wall labels branch as
+\oplus2\,\mathrm{std}$; the two wall labels branch as
 $\operatorname{Ind}_{C_2}^{S_3}1=1\oplus\mathrm{std}$ and
 $\operatorname{Ind}_{C_2}^{S_3}\mathrm{sgn}
- =\mathrm{sgn}\oplus\mathrm{std}$.
+=\mathrm{sgn}\oplus\mathrm{std}$.
 This illustrates both the extra multiplicity information invisible
 to incidence alone and the calculations needed beyond the weights.
 
