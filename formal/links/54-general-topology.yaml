@@ -307,6 +307,37 @@ prop:tree-operations:
       order. That subAt and pullSub give trees is built into their definitions.
     checked: 2026-12-12
 
+def:polish-space:
+  - decl: [PolishSpace, TopologicalSpace.IsCompletelyMetrizableSpace, TopologicalSpace.upgradeIsCompletelyMetrizable]
+    match: definition
+    note: >-
+      PolishSpace asks for a second countable topology with a compatible
+      complete metric, which for a metrizable space is the same as separability
+      (Kechris, Section 1.B). IsCompletelyMetrizableSpace is complete
+      metrizability, and upgradeIsCompletelyMetrizable chooses a compatible
+      complete metric.
+    checked: 2026-12-12
+
+prop:polish-operations:
+  - decl: [IsClosed.polishSpace, Topology.IsClosedEmbedding.polishSpace, TopologicalSpace.IsCompletelyMetrizableSpace.pi_countable, TopologicalSpace.IsCompletelyMetrizableSpace.sigma]
+    match: partial
+    note: >-
+      Item (2), also for a space with a closed embedding into a Polish space.
+      For item (3), the instances pi_countable and sigma give complete
+      metrizability of countable products and of sums; with the instances for
+      separability, the products and sums of sequences of Polish spaces are
+      Polish by instance search. Item (1), the completion, is not stated.
+    checked: 2026-12-12
+
+thm:gdelta-polish:
+  - decl: [IsGδ.isCompletelyMetrizableSpace, IsGδ.polishSpace, IsOpen.polishSpace]
+    match: partial
+    note: >-
+      The second claim, and the Gδ subspaces of a Polish space are Polish; the
+      first claim, that a completely metrizable subspace of a metrizable space
+      is Gδ, is not formalised.
+    checked: 2026-12-12
+
 thm:hilbert-cube:
   - decl: [Metric.PiNatEmbed.exists_embedding_to_hilbert_cube, Metric.PiNatEmbed.distDenseSeq]
     match: partial
