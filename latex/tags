@@ -4229,12 +4229,6 @@ H506 sec:fpr-summary
 F09L sec:gcl-compact-scattered-unit-spaces
 F09M thm:gcl-scattered-real-rigidity
 H507 cor:dal-type-i-zero
-H508 sec:afs-periodic-functional-calculus
-H509 thm:afs-periodic-calculus
-H50A thm:afs-integral-gap
-H50B cor:afs-integral-internal
-H50C lem:afs-open-closure
-H50D thm:afs-saturated-termination
 H50E sec:afs-scattered-algebras
 H50F lem:afs-scattered-basics
 H50G cor:afs-scattered-derivation-length

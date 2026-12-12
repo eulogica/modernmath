@@ -1125,6 +1125,7 @@ projective-limit topology of $H_\lambda$. Any finite family of
 predecessor neighbourhoods is controlled by one later predecessor.
 Density of $N$ in that predecessor therefore implies density in
 $H_\lambda$, proving the assertion at the limit as well.
+This lemma is also Lemma 4.5 of {cite}`LupiniScattered2026`, with the same argument.
 :::
 
 (sec-dal-pseudomorphisms)=
@@ -6046,6 +6047,8 @@ square from $C(K,\mathbb R)$. Thus $L/\Lambda$ has the prescribed
 intrinsic topology of $M$. The last assertion now follows from
 {prf:ref}`lem-dal-closed-quotient-invariance` applied to
 $\Lambda\subseteq L\subseteq F_0$.
+For the coboundaries of a principal AF groupoid with compact countable unit space,
+the same covering is Lemma 5.2 of {cite}`LupiniScattered2026`.
 :::
 
 For the remainder of this subsection, write
@@ -6104,6 +6107,7 @@ identifies this stage with the gauge closure of $N$, with the same
 neighbourhood basis and hence the same topology. When this closure
 is $N$, the Banach open mapping theorem gives
 {eq}`eq-dal-scalar-terminal-gauge-constant`.
+The same gauges are Lemma 4.1 of {cite}`LupiniScattered2026`.
 :::
 
 :::{prf:lemma} Periodic calculus, Lemma 9.24 of {cite}`LupiniDerivationLength2026`
@@ -6156,6 +6160,8 @@ $p_\gamma(\partial f-k)$. Together with
 convergence assertion at $\gamma+1$. At a countable limit use the
 projective-limit topology. This proves both assertions by
 transfinite induction.
+The same calculus, by the same induction, is
+Theorem 4.2 of {cite}`LupiniScattered2026`.
 :::
 
 :::{prf:lemma} Terminal integral separation, Lemma 9.25 of {cite}`LupiniDerivationLength2026`
@@ -6208,6 +6214,10 @@ $k\in N$. The asserted gap follows. Differences of distinct
 classes have the same gap, so every convergent sequence in any
 subgroup of these classes is eventually constant; each such
 subgroup is therefore closed.
+For countable $K$, Theorem 4.3 and Corollary 4.4 of {cite}`LupiniScattered2026`
+obtain the same gap by taking a continuous invariant logarithm of $v$ itself, which
+exists because the quotient of $K$ by the invariant functions is countable, hence
+zero-dimensional.
 :::
 
 Write $S_\gamma/L=\mathrm{Ph}^{\gamma}(F_0/L)$ for the canonical phantom
@@ -6248,6 +6258,10 @@ $p_\gamma(v-(l_a-l))\leq a$. Therefore
 $v+N\in\overline{\mathcal K}=\mathcal K$, whence $v\in L$ and
 $x\in L$. The canonical successor formula proves
 $S_{\gamma+1}=L$.
+For countable $K$, Theorem 4.6 of {cite}`LupiniScattered2026` gives the same
+conclusion, by the same argument, for every additive subgroup of $C_b(E,\mathbb R)$
+that is Polish for the uniform metric and contains a dense subgroup $N+\Lambda$ with
+$\Lambda$ a countable group of integer-valued functions.
 :::
 
 (sec-dal-equality-of-lengths-and-complexities)=

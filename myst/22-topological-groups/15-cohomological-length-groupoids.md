@@ -3353,8 +3353,9 @@ Proposition 5.3 of {cite}`LupiniScattered2026` reaches the same conclusion by
 another route: exponentiation is an open covering of the uniform circle
 coboundary closure by a separable group of bounded real cocycles, with a
 countable uniformly discrete kernel of integral cocycles
-(Lemma 5.2 of {cite}`LupiniScattered2026`), and the periodic functional calculus (see also
-{prf:ref}`thm-afs-saturated-termination`) shows that the lifted denominator
+(Lemma 5.2 of {cite}`LupiniScattered2026`), and the periodic functional calculus of
+Theorems 4.2–4.6 of {cite}`LupiniScattered2026` (see also
+{prf:ref}`prop-dal-scalar-integral-saturation-termination`) shows that the lifted denominator
 terminates at the same stage as the real one.
 :::
 
