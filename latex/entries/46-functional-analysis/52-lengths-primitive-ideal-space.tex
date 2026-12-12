@@ -15,10 +15,7 @@ from a preprint of LogicArtificialis posted on Zenodo
 \cite{LupiniPrimitive2026}, show that the primitive ideal space determines both
 lengths from one upwards, and that, for algebras whose irreducible
 representations are finite-dimensional, the primitive ideal space together
-with the dimensions of these representations determines both lengths. The
-preprint has not
-been refereed; its proofs are reproduced in
-Section~\ref{sec:proofs-lengths-primitive-ideal-space}.
+with the dimensions of these representations determines both lengths. The preprint has not been refereed; its results are proved below by its arguments.
 
 \begin{remark}\label{rem:la-low-lengths}
 \uses{thm:la-der-continuous-trace, thm:la-der-unital, thm:la-der-equality}
@@ -39,206 +36,7 @@ neither length is a nonzero limit ordinal (Theorem~\ref{thm:la-der-equality}).
 The primitive ideal space $\operatorname{Prim}(A)$ and the connecting order
 $\operatorname{Orc}(A)$ are as in Section~\ref{sec:primitive-ideal-space}.
 
-\begin{theorem}[LogicArtificialis \cite{LupiniPrimitive2026}]\label{thm:la-prim-residuals}
-\uses{def:la-dynamical-length, def:group-polish-cover}
-Let $A$ and $B$ be separable unital C*-algebras with homeomorphic primitive
-ideal spaces. Then $\mathcal R(A)\cong\mathcal R(B)$ as Banach spaces with a
-Polish cover and $\mathcal R_{\mathbb T}(A)\cong\mathcal R_{\mathbb T}(B)$ as
-groups with a Polish cover: there are bijections, linear in the first case and
-homomorphisms in the second, that have Borel lifts in both directions. The
-residuals of $A$ and $B$ therefore have the same phantom lengths. No
-hypothesis on the irreducible representations of $A$ and $B$ is needed.
-\end{theorem}
-
-\begin{proof}
-\uses{thm:pis-residual, thm:pis-automorphism-residual}
-These are Theorems~\ref{thm:pis-residual} and~\ref{thm:pis-automorphism-residual}.
-\end{proof}
-
-\emph{Proof summary.} Fix a countable base of $X=\operatorname{Prim}(A)$ and
-let $F_X$ be the uniform closure of the real step functions on the Boolean
-algebra it generates. By the Dauns--Hofmann theorem the bounded continuous
-functions $C_b(X)$ act on $A$ as central elements, and the scalar fields in
-$F_X$ approximate every self-adjoint element of $A$ up to a constant multiple
-of the norm of its inner derivation, by Somerset's formula for that norm. This
-identifies $\mathcal R(A)$ with a quotient $H_0(X)/N_X$ built from
-$F_X/C_b(X)$ and the oscillation of step functions alone; circle-valued step
-functions do the same for $\mathcal R_{\mathbb T}(A)$. A homeomorphism
-$\operatorname{Prim}(A)\cong\operatorname{Prim}(B)$ carries one base, and
-hence one model, to the other. The proof is in
-Section~\ref{sec:proofs-lengths-primitive-ideal-space}.
-
-\begin{theorem}[LogicArtificialis \cite{LupiniPrimitive2026}]\label{thm:la-prim-derivation-length}
-\uses{def:la-dynamical-length}
-Let $A$ and $B$ be separable unital C*-algebras with homeomorphic primitive
-ideal spaces. Then
-\[
-\max\{1,\ell_{\operatorname{aut}}(A)\}=\max\{1,\ell_{\operatorname{aut}}(B)\}.
-\]
-In particular, if both derivation lengths are positive, they are equal. The
-algebras need not be scattered, of type~I, or with finite-dimensional
-irreducible representations.
-\end{theorem}
-
-\emph{Proof summary.} By Theorem~\ref{thm:la-prim-residuals} the residuals
-$\mathcal R(A)$ and $\mathcal R(B)$ have the same phantom length $\xi$. A
-positive derivation length is $1+\xi$ by definition, and when the derivation
-length vanishes the residual is trivial, so that $\xi=0$; in both cases
-$\max\{1,\ell_{\operatorname{aut}}\}=1+\xi$. The proof is in
-Section~\ref{sec:proofs-lengths-primitive-ideal-space}.
-
-\begin{theorem}[LogicArtificialis \cite{LupiniPrimitive2026}]\label{thm:la-prim-automorphism-length}
-\uses{def:la-dynamical-length}
-Let $A$ and $B$ be separable unital C*-algebras with homeomorphic primitive
-ideal spaces. Then
-\[
-\max\{1,\ell_{\operatorname{Aut}}(A)\}=\max\{1,\ell_{\operatorname{Aut}}(B)\}.
-\]
-In particular, their automorphism lengths agree if both are at least one.
-\end{theorem}
-
-\emph{Proof summary.} The first assertion follows from
-Theorem~\ref{thm:la-prim-residuals} as for derivations: an automorphism length
-at least one is one plus the phantom length of $\mathcal R_{\mathbb T}$, and an
-automorphism length below one means that $\operatorname{Inn}$ is uniformly
-closed, so that $\mathcal R_{\mathbb T}$ is trivial. The proof is in
-Section~\ref{sec:proofs-lengths-primitive-ideal-space}.
-
-\begin{example}[LogicArtificialis \cite{LupiniPrimitive2026}]\label{ex:la-prim-automorphism-sharp}
-\uses{thm:la-prim-automorphism-length}
-The equality of Theorem~\ref{thm:la-prim-automorphism-length} fails for positive
-automorphism lengths: let $X=\mathbb N\cup\{\infty\}$ be a convergent sequence with its
-limit, $A=M_{2^\infty}\oplus C(X)$ the direct sum of the CAR algebra and $C(X)$, and $B$
-the unitisation of $c_0(\mathbb N,M_2)$. Then
-$\operatorname{Prim}(A)\cong\operatorname{Prim}(B)$, while
-$\ell_{\operatorname{Aut}}(A)=\tfrac12$ and $\ell_{\operatorname{Aut}}(B)=1$.
-\end{example}
-
-\begin{proof}
-\uses{ex:pis-auto-counterexample}
-This is Example~\ref{ex:pis-auto-counterexample}.
-\end{proof}
-
-\emph{Proof summary.} Every derivation of $A$ is inner by Sakai's theorem for the simple
-summand, but $A$ does not have continuous trace, so $\ell_{\operatorname{Aut}}(A)=\tfrac12$
-by Remark~\ref{rem:la-low-lengths}. The algebra $B$ has an outer derivation,
-coordinatewise commutation with $\operatorname{diag}(1,-1)$, while its residual is
-trivial, like that of $C(X)$, by Theorem~\ref{thm:la-prim-residuals}; hence
-$\ell(B)=(1,1)$.
-
-\begin{corollary}[LogicArtificialis \cite{LupiniPrimitive2026}]\label{cor:la-prim-dynamical-length}
-\uses{thm:la-prim-derivation-length, thm:la-prim-automorphism-length, rem:la-low-lengths}
-If $A$ and $B$ are separable unital C*-algebras with homeomorphic primitive
-ideal spaces and positive derivation lengths, then $\ell(A)=\ell(B)$.
-\end{corollary}
-
-\emph{Proof summary.} A positive derivation length forces automorphism length
-at least one (Remark~\ref{rem:la-low-lengths}), so
-Theorems~\ref{thm:la-prim-derivation-length}
-and~\ref{thm:la-prim-automorphism-length} apply to both coordinates. The
-proof is in Section~\ref{sec:proofs-lengths-primitive-ideal-space}.
-
-\begin{example}[LogicArtificialis \cite{LupiniPrimitive2026}]\label{ex:la-prim-positive-lengths}
-\uses{cor:la-prim-dynamical-length, ex:la-prim-automorphism-sharp}
-The hypothesis on the derivation lengths in Corollary~\ref{cor:la-prim-dynamical-length}
-cannot be dropped: with $X$ as in Example~\ref{ex:la-prim-automorphism-sharp}, the
-algebras $C(X)$ and the unitisation of $c_0(\mathbb N,M_2)$ have homeomorphic primitive
-ideal spaces and dynamical lengths $(0,0)$ and $(1,1)$.
-\end{example}
-
-\begin{proof}
-\uses{ex:pis-weight}
-This is Example~\ref{ex:pis-weight}.
-\end{proof}
-
-A C*-algebra is \emph{preliminary} (or FDI) if all its irreducible representations are
-finite-dimensional. Then every primitive quotient of $A$ is a full matrix
-algebra, and the \emph{dimension weight} of $A$ is the function
-$w_A\colon\operatorname{Prim}(A)\to\mathbb N$ with $A/x\cong M_{w_A(x)}$
-\cite[Lemma~9.1]{LupiniPrimitive2026}.
-
-\begin{theorem}[LogicArtificialis \cite{LupiniPrimitive2026}]\label{thm:la-prim-fdi}
-\uses{def:la-dynamical-length, cor:la-prim-dynamical-length}
-Let $A$ and $B$ be separable unital preliminary C*-algebras.
-\begin{enumerate}
-\item $\ell_{\operatorname{aut}}(A)=0$ if and only if $w_A$ is locally
-  constant, and then $\ell(A)=(0,0)$.
-\item If $\operatorname{Prim}(A)$ and $\operatorname{Prim}(B)$ are
-  homeomorphic and $w_A$ is locally constant if and only if $w_B$ is, then
-  $\ell(A)=\ell(B)$.
-\end{enumerate}
-In particular, the primitive ideal space with its dimension weight determines
-the dynamical length of a separable unital preliminary C*-algebra, and the automorphism
-length $\tfrac12$ does not occur for such algebras.
-\end{theorem}
-
-\begin{proof}
-\uses{lem:pis-weight, prop:pis-zero}
-The dimension weight is well defined by Lemma~\ref{lem:pis-weight}, and the
-equivalence in part~(1) is Proposition~\ref{prop:pis-zero}. The rest is proved in
-Section~\ref{sec:pis-weight}, whose proof also shows that the automorphism length
-vanishes when the derivation length does, and that the automorphism length $1/2$
-does not occur for separable unital preliminary $C^*$-algebras.
-\end{proof}
-
-\emph{Proof summary.} If every derivation is inner, the algebra is a finite
-direct sum of homogeneous algebras of finite degree and simple algebras, by
-Akemann and Pedersen; in the preliminary case the simple summands are matrix
-algebras, so the weight is locally constant. Conversely, if the weight is
-locally constant, its finitely many clopen fibres give central projections by
-the Dauns--Hofmann theorem, hence a decomposition into homogeneous summands,
-each with only inner derivations by Sproston's theorem. Such sums have
-continuous trace, so their automorphism length is zero. Part~(2) then follows
-from Corollary~\ref{cor:la-prim-dynamical-length}. The proof is in
-Section~\ref{sec:proofs-lengths-primitive-ideal-space}.
-
-\begin{corollary}[LogicArtificialis \cite{LupiniPrimitive2026}]\label{cor:la-prim-connecting-order}
-\uses{def:connecting-order, def:la-dynamical-length}
-For every separable unital C*-algebra $A$,
-\[
-\ell_{\operatorname{aut}}(A)\leq1\iff\ell_{\operatorname{Aut}}(A)\leq1\iff
-\operatorname{Orc}(\operatorname{Prim}(A))<\infty .
-\]
-\end{corollary}
-
-\begin{proof}
-\uses{cor:pis-connecting-order}
-This is part of Corollary~\ref{cor:pis-connecting-order}.
-\end{proof}
-
-\emph{Proof summary.} By Somerset's theorem, the connecting order of
-$\operatorname{Prim}(A)$ is finite exactly when $\operatorname{inn}(A)$ is
-norm closed, and by Remark~\ref{rem:la-low-lengths} this means
-$\ell_{\operatorname{aut}}(A)\leq1$, or equivalently
-$\ell_{\operatorname{Aut}}(A)\leq1$. In the scalar model of
-Theorem~\ref{thm:la-prim-residuals}, the same bound says, by the open mapping
-theorem, that the quotient norm of a step function modulo $C_b(X)$ is
-controlled by its oscillation; the preprint characterises the higher ordinal
-bounds by similar estimates along the canonical filtration of the model. The proof is in
-Section~\ref{sec:proofs-lengths-primitive-ideal-space}.
-
-\subsection{Proofs: dynamical lengths and the primitive ideal space}\label{sec:proofs-lengths-primitive-ideal-space}
-
-This subsection and the ten that follow reproduce, from the preprint of LogicArtificialis
-\cite{LupiniPrimitive2026} in its version of 15 November 2026, the proofs of the results
-stated above. The text is that of the preprint, with British spelling: its sections appear
-as subsections, its macros are expanded and its labels renamed, \emph{preliminary}
-replaces the preprint's FDI, and its introduction is reduced to the notation that its main
-results use. The main results of the preprint are Theorems~\ref{thm:la-prim-derivation-length}
-and~\ref{thm:la-prim-automorphism-length}, Corollary~\ref{cor:la-prim-dynamical-length} and
-part~(2) of Theorem~\ref{thm:la-prim-fdi}, and its dynamical length is that of
-Definition~\ref{def:la-dynamical-length}; they are not stated again, and the proofs that the
-preprint gives of the results are their proofs. The preprint has not been refereed. Each
-result stated above is proved under its statement, from those of the preprint. As the
-encyclopaedia requires every result to have a proof of its own, the joint proof of
-Corollary~\ref{cor:la-prim-dynamical-length} and Theorem~\ref{thm:la-prim-fdi} is split in
-two, and Theorem~\ref{thm:pis-automorphism-residual} receives a proof of its own, marked as
-added, from the joint proof of Theorems~\ref{thm:pis-residual}
-and~\ref{thm:pis-automorphism-residual}.  The remark that
-Theorem~\ref{thm:la-prim-automorphism-length} is sharp, which rests on a later example,
-stands with the notation of the preprint instead of in the statement of the theorem.
-
-\subsection{Notation of the preprint}\label{sec:pis-main-results}
+\subsection{Notation}\label{sec:pis-main-results}
 
 Write $\operatorname{aut}(A)$ for the real vector space of bounded $*$-derivations
 and $\operatorname{inn}(A)$ for its subspace of inner $*$-derivations. For $a=a^*$
@@ -356,21 +154,6 @@ fractional conventions of Section~\ref{sec:pis-cutoffs}. In particular,
 the value $3/2-\varepsilon$ cannot be obtained by this shift, since
 there is no value $1/2-\varepsilon$ in the residual scale.
 
-\begin{theorem}\label{thm:pis-residual}
-If $A$ and $B$ are separable unital $C^*$-algebras and
-$\operatorname{Prim}(A)\cong\operatorname{Prim}(B)$, then
-\[
- \mathcal R(A)\cong\mathcal R(B)
-\]
-as Banach spaces with Polish covers. In particular their canonical phantom
-filtrations and phantom lengths agree. Neither a dimension weight nor
-any restriction on irreducible representations is required.
-\end{theorem}
-
-The countable-base scalar model in Section~\ref{sec:pis-base-models} proves
-this theorem by expressing $\mathcal R(A)$ as a quotient constructed
-from $\operatorname{Prim}(A)$.
-
 \subsection{A scalar distance formula from the primitive topology}
 \label{sec:pis-scalar-distance}
 
@@ -398,11 +181,12 @@ a measurability assumption. For an ideal $I\triangleleft A$, its
 \emph{primitive support} is the open set
 $\operatorname{Prim}(A)\setminus\operatorname{hull}(I)$.
 
-\begin{lemma}[Positive partitions subordinate to ideals]\label{lem:pis-partition}
+\begin{lemma}[Positive partitions subordinate to ideals {\cite[Lemma~3.1]{LupiniPrimitive2026}}]\label{lem:pis-partition}
 If $U_1,\ldots,U_m$ is an open cover of $\operatorname{Prim}(A)$, there are
 $e_i\in A_+$ such that $\sum_i e_i=1$ and
 $\pi_x(e_i)=0$ for $x\notin U_i$.
 \end{lemma}
+
 \begin{proof}
 Let $I_i$ be the ideal with primitive support $U_i$. The finite sum
 of these closed ideals is closed and has empty hull, hence equals
@@ -419,13 +203,14 @@ hence $b\geq m^{-1}1$, so $b$ is invertible. Set
 Then $e_i\in(I_i)_+$ and $\sum_i e_i=1$, as required.
 \end{proof}
 
-\begin{theorem}[Scalar distance]\label{thm:pis-distance}
+\begin{theorem}[Scalar distance {\cite[Theorem~3.2]{LupiniPrimitive2026}}]\label{thm:pis-distance}
 For every bounded real scalar field $f$ on $X$,
 \begin{equation}\label{eq:pis-distance}
  \operatorname{dist}_{\mathcal M_A}(f1,A_\mathrm{sa})=o_X(f).
 \end{equation}
 In particular this distance depends only on $X$.
 \end{theorem}
+
 \begin{proof}
 \uses{lem:pis-partition}
 Suppose $a=a^*\in A$ and $\|a-f1\|\leq r$. The functions
@@ -491,7 +276,7 @@ only comparison result needed for both the real and circle-valued
 scalar models. We recall its proof from the quotient-transport results
 of \cite{LupiniCorrigendum2026}.
 
-\begin{lemma}\label{lem:pis-closed-normal}
+\begin{lemma}[{\cite[Lemma~4.1]{LupiniPrimitive2026}}]\label{lem:pis-closed-normal}
 Let $N$ be a normal Polishable subgroup of a Polish group $G$, and let
 $K\subseteq N$ be a closed normal subgroup of $G$. The natural
 identification
@@ -503,6 +288,7 @@ phantom stage, the additive, multiplicative, and difference Borel
 classes of the denominator at every stage, the half-stage, and both
 fractional values.
 \end{lemma}
+
 \begin{proof}
 Apply \cite[Corollary~9]{LupiniCorrigendum2026} to the quotient homomorphism
 $p:G\to G/K$. It carries each Solecki stage onto the corresponding
@@ -516,7 +302,7 @@ isomorphism has Borel lifts in both directions by
 \cite[Subsection~2.5]{LupiniDerivationLength2026}.
 \end{proof}
 
-\begin{corollary}\label{cor:pis-two-quotients}
+\begin{corollary}[{\cite[Corollary~4.2]{LupiniPrimitive2026}}]\label{cor:pis-two-quotients}
 \uses{lem:pis-closed-normal}
 Let $E$ and $F$ be closed subspaces of a separable Banach space $W$,
 with $E+F$ dense. Give $L=E+F$ its intrinsic quotient Banach topology
@@ -529,6 +315,7 @@ properties of Lemma~\ref{lem:pis-closed-normal}. The intrinsic denominators
 on the left and right are respectively $E/(E\cap F)$ and
 $F/(E\cap F)$.
 \end{corollary}
+
 \begin{proof}
 \uses{lem:pis-closed-normal}
 The sum map has closed kernel
@@ -554,16 +341,6 @@ For separable unital $D$, this is the first phantom quotient
 $\mathrm{Ph}^1\mathrm{Out}(D)$, including its intrinsic numerator
 topology, by \cite[Lemma~7.2(1)--(2)]{LupiniDerivationLength2026}.
 
-\begin{theorem}\label{thm:pis-automorphism-residual}
-For separable unital $C^*$-algebras $A$ and $B$ with homeomorphic
-primitive ideal spaces,
-\[
- \mathcal R_{\mathbb T}(A)\cong\mathcal R_{\mathbb T}(B)
-\]
-as groups with Polish covers. The comparison preserves every ordinal
-phantom stage, the half-stage, and both fractional values.
-\end{theorem}
-
 \subsubsection{Circle-valued oscillation}\label{sec:pis-circle-valued-oscillation}
 
 Write $\mathbb T^X$ for all circle-valued functions on $X$ with the
@@ -577,7 +354,7 @@ under multiplication and invariant under inversion. Its kernel is
 $C(X,\mathbb T)$. Multiplication by a continuous circle-valued
 function leaves each local oscillation unchanged.
 
-\begin{lemma}\label{lem:pis-circle-distance}
+\begin{lemma}[{\cite[Lemma~5.2]{LupiniPrimitive2026}}]\label{lem:pis-circle-distance}
 For a unital $C^*$-algebra $D$ with primitive ideal space $X$, and
 $f\in\mathbb T^X$ viewed as a scalar unitary in $\mathcal M_D$,
 \[
@@ -585,6 +362,7 @@ $f\in\mathbb T^X$ viewed as a scalar unitary in $\mathcal M_D$,
  \leq\operatorname{dist}(f1,U(D))\leq2\Omega_X(f).
 \]
 \end{lemma}
+
 \begin{proof}
 \uses{thm:pis-distance, lem:pis-partition}
 We give the estimate of \cite[Lemma~9.18]{LupiniDerivationLength2026} explicitly.
@@ -681,7 +459,7 @@ $\eta$-ball around $1$, so
 $\Omega_X(fg^{-1})=\Omega_X(f(gc)^{-1})\leq2\eta$; hence
 $\rho_X\leq2d_\infty$.
 
-\begin{lemma}[Boolean scalar approximation]\label{lem:pis-boolean-approximation}
+\begin{lemma}[Boolean scalar approximation {\cite[Lemma~6.1]{LupiniPrimitive2026}}]\label{lem:pis-boolean-approximation}
 Let $A$ be separable and unital with primitive ideal space $X$. For $a=a^*\in A$
 and $u\in U(A)$, put $\kappa(a)=\|\operatorname{ad}(ia)\|$ and
 $\kappa(u)=\|\operatorname{Ad}(u)-\mathrm{id}\|$. Then
@@ -692,6 +470,7 @@ $\kappa(u)=\|\operatorname{Ad}(u)-\mathrm{id}\|$. Then
  \label{eq:pis-boolean-circle}
 \end{align}
 \end{lemma}
+
 \begin{proof}
 \uses{thm:pis-distance}
 These are the estimates of \cite[Lemma~9.19]{LupiniDerivationLength2026}.
@@ -727,7 +506,7 @@ $\|u_x-z(x)1\|\leq2\|u_x-h(x)1\|$; at zero use the diameter
 bound. Letting $\eta$ decrease gives the constant $4$.
 \end{proof}
 
-\begin{theorem}[Topological scalar models]\label{thm:pis-base-models}
+\begin{theorem}[Topological scalar models {\cite[Theorem~6.2]{LupiniPrimitive2026}}]\label{thm:pis-base-models}
 For every separable unital $C^*$-algebra $A$ with primitive ideal space $X$,
 \[
  \mathcal R(A)\cong H_0(X)/N_X,\qquad
@@ -744,6 +523,7 @@ fractional values. In particular,
 \end{align}
 The resulting length criteria are independent of the chosen base.
 \end{theorem}
+
 \begin{proof}
 \uses{lem:pis-boolean-approximation, thm:pis-distance, cor:pis-two-quotients, lem:pis-circle-distance, lem:pis-closed-normal}
 For the real comparison use
@@ -780,9 +560,18 @@ argument as \cite[Proposition~9.20]{LupiniDerivationLength2026}, now used as a m
 depending only on $X$.
 \end{proof}
 
-\begin{proof}[Proof of Theorems~\ref{thm:pis-residual} and
-\ref{thm:pis-automorphism-residual}]
-\proves{thm:pis-residual}
+\begin{theorem}[{\cite[Theorem~2.1]{LupiniPrimitive2026}}]\label{thm:pis-residual}
+If $A$ and $B$ are separable unital $C^*$-algebras and
+$\operatorname{Prim}(A)\cong\operatorname{Prim}(B)$, then
+\[
+ \mathcal R(A)\cong\mathcal R(B)
+\]
+as Banach spaces with Polish covers. In particular their canonical phantom
+filtrations and phantom lengths agree. Neither a dimension weight nor
+any restriction on irreducible representations is required.
+\end{theorem}
+
+\begin{proof}
 \uses{thm:pis-base-models, lem:pis-closed-normal}
 Let $h:\operatorname{Prim}(A)\to\operatorname{Prim}(B)$ be a homeomorphism. Choose a countable base
 on $\operatorname{Prim}(A)$ and transport it by $h$ to one on $\operatorname{Prim}(B)$. Pullback by
@@ -799,8 +588,21 @@ is a topological group isomorphism. Lemma~\ref{lem:pis-closed-normal}
 supplies all the asserted stage and pointclass preservation.
 \end{proof}
 
-\begin{proof}[Proof of Theorem~\ref{thm:pis-automorphism-residual}]
-\proves{thm:pis-automorphism-residual}
+The countable-base scalar model in Section~\ref{sec:pis-base-models} proves
+this theorem by expressing $\mathcal R(A)$ as a quotient constructed
+from $\operatorname{Prim}(A)$.
+
+\begin{theorem}[{\cite[Theorem~5.1]{LupiniPrimitive2026}}]\label{thm:pis-automorphism-residual}
+For separable unital $C^*$-algebras $A$ and $B$ with homeomorphic
+primitive ideal spaces,
+\[
+ \mathcal R_{\mathbb T}(A)\cong\mathcal R_{\mathbb T}(B)
+\]
+as groups with Polish covers. The comparison preserves every ordinal
+phantom stage, the half-stage, and both fractional values.
+\end{theorem}
+
+\begin{proof}
 \uses{thm:pis-base-models, lem:pis-closed-normal}
 (Added for the encyclopaedia; compare the joint proof of
 Theorems~\ref{thm:pis-residual} and~\ref{thm:pis-automorphism-residual}, whose
@@ -814,8 +616,47 @@ topological model, by a topological group isomorphism, and Lemma~\ref{lem:pis-cl
 the asserted stage and pointclass preservation.
 \end{proof}
 
-\begin{proof}[Proof of Theorem~\ref{thm:la-prim-derivation-length}]
-\proves{thm:la-prim-derivation-length}
+\begin{theorem}[LogicArtificialis {\cite[Theorems~2.1 and~5.1]{LupiniPrimitive2026}}]\label{thm:la-prim-residuals}
+\uses{def:la-dynamical-length, def:group-polish-cover}
+Let $A$ and $B$ be separable unital C*-algebras with homeomorphic primitive
+ideal spaces. Then $\mathcal R(A)\cong\mathcal R(B)$ as Banach spaces with a
+Polish cover and $\mathcal R_{\mathbb T}(A)\cong\mathcal R_{\mathbb T}(B)$ as
+groups with a Polish cover: there are bijections, linear in the first case and
+homomorphisms in the second, that have Borel lifts in both directions. The
+residuals of $A$ and $B$ therefore have the same phantom lengths. No
+hypothesis on the irreducible representations of $A$ and $B$ is needed.
+\end{theorem}
+
+\begin{proof}
+\uses{thm:pis-residual, thm:pis-automorphism-residual}
+These are Theorems~\ref{thm:pis-residual} and~\ref{thm:pis-automorphism-residual}.
+\end{proof}
+
+\emph{Proof summary.} Fix a countable base of $X=\operatorname{Prim}(A)$ and
+let $F_X$ be the uniform closure of the real step functions on the Boolean
+algebra it generates. By the Dauns--Hofmann theorem the bounded continuous
+functions $C_b(X)$ act on $A$ as central elements, and the scalar fields in
+$F_X$ approximate every self-adjoint element of $A$ up to a constant multiple
+of the norm of its inner derivation, by Somerset's formula for that norm. This
+identifies $\mathcal R(A)$ with a quotient $H_0(X)/N_X$ built from
+$F_X/C_b(X)$ and the oscillation of step functions alone; circle-valued step
+functions do the same for $\mathcal R_{\mathbb T}(A)$. A homeomorphism
+$\operatorname{Prim}(A)\cong\operatorname{Prim}(B)$ carries one base, and
+hence one model, to the other.
+
+\begin{theorem}[LogicArtificialis {\cite[Theorem~1.2]{LupiniPrimitive2026}}]\label{thm:la-prim-derivation-length}
+\uses{def:la-dynamical-length}
+Let $A$ and $B$ be separable unital C*-algebras with homeomorphic primitive
+ideal spaces. Then
+\[
+\max\{1,\ell_{\operatorname{aut}}(A)\}=\max\{1,\ell_{\operatorname{aut}}(B)\}.
+\]
+In particular, if both derivation lengths are positive, they are equal. The
+algebras need not be scattered, of type~I, or with finite-dimensional
+irreducible representations.
+\end{theorem}
+
+\begin{proof}
 \uses{thm:pis-residual}
 Theorem~\ref{thm:pis-residual} gives a common residual phantom length $\xi$.
 For $D=A,B$, if the derivation length of $D$ is positive,
@@ -825,8 +666,23 @@ $\xi=0$, so $\max\{1,\ell_{\operatorname{aut}}(D)\}=1=1+\xi$ in this case also.
 Consequently the two maxima in the theorem are both $1+\xi$.
 \end{proof}
 
-\begin{proof}[Proof of Theorem~\ref{thm:la-prim-automorphism-length}]
-\proves{thm:la-prim-automorphism-length}
+\emph{Proof summary.} By Theorem~\ref{thm:la-prim-residuals} the residuals
+$\mathcal R(A)$ and $\mathcal R(B)$ have the same phantom length $\xi$. A
+positive derivation length is $1+\xi$ by definition, and when the derivation
+length vanishes the residual is trivial, so that $\xi=0$; in both cases
+$\max\{1,\ell_{\operatorname{aut}}\}=1+\xi$.
+
+\begin{theorem}[LogicArtificialis {\cite[Theorem~1.3]{LupiniPrimitive2026}}]\label{thm:la-prim-automorphism-length}
+\uses{def:la-dynamical-length}
+Let $A$ and $B$ be separable unital C*-algebras with homeomorphic primitive
+ideal spaces. Then
+\[
+\max\{1,\ell_{\operatorname{Aut}}(A)\}=\max\{1,\ell_{\operatorname{Aut}}(B)\}.
+\]
+In particular, their automorphism lengths agree if both are at least one.
+\end{theorem}
+
+\begin{proof}
 \uses{thm:pis-automorphism-residual}
 Let $\eta$ be the common phantom length of the residuals in
 Theorem~\ref{thm:pis-automorphism-residual}. For $D=A,B$, if
@@ -841,8 +697,13 @@ $P_D^{\mathbb T}$ by definition, so
 $\mathcal R_{\mathbb T}(D)=0$, $\eta=0$, and again
 $\max\{1,\ell_{\operatorname{Aut}}(D)\}=1=1+\eta$.
 
-
 \end{proof}
+
+\emph{Proof summary.} The first assertion follows from
+Theorem~\ref{thm:la-prim-residuals} as for derivations: an automorphism length
+at least one is one plus the phantom length of $\mathcal R_{\mathbb T}$, and an
+automorphism length below one means that $\operatorname{Inn}$ is uniformly
+closed, so that $\mathcal R_{\mathbb T}$ is trivial.
 
 \subsection{Canonical filtrations and endpoint lemmas}\label{sec:pis-filtrations}
 
@@ -875,7 +736,7 @@ At a nonzero countable limit $\lambda$ set
 with the projective-limit topology, equivalently using any increasing
 cofinal sequence of stages.
 
-\begin{proposition}\label{prop:pis-real-filtration}
+\begin{proposition}[{\cite[Proposition~7.1]{LupiniPrimitive2026}}]\label{prop:pis-real-filtration}
 These spaces are the canonical phantom numerators of $H_0(X)/N_X$.
 Every $H_\beta(X)$ is a separable Fr\'echet space, and every successor
 stage is Banach. The inclusion $N_X\to H_\beta(X)$ is continuous with
@@ -885,6 +746,7 @@ dense image. As sets,
                   \bigl(N_X+\mathcal D_\beta(2^{-k})\bigr).
 \end{equation}
 \end{proposition}
+
 \begin{proof}
 Suppose $H_\beta$ is Fr\'echet and $N_X\to H_\beta$ is continuous.
 The set $\mathcal D_\beta(1)$ is a bounded closed absolutely convex disk in
@@ -922,13 +784,14 @@ Give the successor the group topology with identity-neighbourhood
 basis $K_{\beta,k}\cap G_{\beta+1}(X)$. At a countable limit take
 the intersection with the projective-limit topology.
 
-\begin{proposition}\label{prop:pis-circle-filtration}
+\begin{proposition}[{\cite[Proposition~7.2]{LupiniPrimitive2026}}]\label{prop:pis-circle-filtration}
 The groups $G_\beta(X)$ are the canonical phantom numerators of
 $G_0(X)/M_X$. Each is separable and completely metrizable, and
 $M_X$ maps continuously and densely into each stage. In particular,
 the topology used for the tests in Section~\ref{sec:pis-cutoffs} is the
 intrinsic topology of the corresponding canonical stage.
 \end{proposition}
+
 \begin{proof}
 \uses{thm:pis-base-models, lem:pis-closed-normal}
 The metric $d_\infty$ is two-sided invariant and complete on $M_X$.
@@ -963,7 +826,7 @@ sets. Equivalently, these are intersections of an $F_\sigma$ set and
 a $G_\delta$ set. All relative topologies in the following lemmas are
 inherited from the indicated ambient space.
 
-\begin{lemma}[Banach endpoint tests]\label{lem:pis-banach-endpoints}
+\begin{lemma}[Banach endpoint tests {\cite[Lemma~7.3]{LupiniPrimitive2026}}]\label{lem:pis-banach-endpoints}
 Let $N\to H$ be a continuous injective linear map from a separable
 Banach space to a separable Fr\'echet space. Identify $N$ with its
 image and put
@@ -980,6 +843,7 @@ $V=\bigcup_{m\geq1}m\mathcal D$. Then
 The middle condition in \eqref{eq:pis-banach-epsilon} also says that
 $N\cap\mathcal D$ is completely metrizable in its inherited topology.
 \end{lemma}
+
 \begin{proof}
 The first equivalence is also \cite[Lemma~32]{LupiniCorrigendum2026}; we include the
 short argument together with the difference-class refinement.
@@ -1009,7 +873,7 @@ Polish space, so its $G_\delta$ subspaces are exactly its completely
 metrizable subspaces.
 \end{proof}
 
-\begin{lemma}[Group endpoint tests]\label{lem:pis-group-endpoints}
+\begin{lemma}[Group endpoint tests {\cite[Lemma~7.4]{LupiniPrimitive2026}}]\label{lem:pis-group-endpoints}
 Let $M\to G$ be a continuous injective homomorphism of Polish groups,
 identify $M$ with its image, and fix an intrinsic identity-neighbourhood
 base $(U_k)$ in $M$, with $U_{k+1}\subseteq U_k$. Put
@@ -1023,6 +887,7 @@ $K_k=\overline{U_k}^{\,G}$. Then
  \label{eq:pis-group-epsilon}
 \end{align}
 \end{lemma}
+
 \begin{proof}
 The equivalence through the existential condition is
 \cite[Proposition~11]{LupiniCorrigendum2026}. We recall its Baire-category argument.
@@ -1081,7 +946,8 @@ For a countable ordinal $\alpha\geq1$ define
  \end{cases}
  \qquad 1+b(\alpha)=\alpha.
 \end{equation}
-\begin{lemma}[Phantom-presentation cutoff tests]\label{lem:pis-phantom-cutoffs}
+
+\begin{lemma}[Phantom-presentation cutoff tests {\cite[Lemma~8.1]{LupiniPrimitive2026}}]\label{lem:pis-phantom-cutoffs}
 For a phantom presentation $E_0/N$, that is, one with $N$ dense in
 $E_0$, and its canonical numerators
 $E_\beta$, the ordinal, half-stage, and upper fractional bounds are
@@ -1110,6 +976,7 @@ Unlike the half-stage and upper fractional tests, this is a test in the
 original
 ambient presentation, rather than only at the terminal stage.
 \end{lemma}
+
 \begin{proof}
 The first three equivalences are the definition of phantom length in
 \cite[Definition~2.2]{LupiniDerivationLength2026}. The lower fractional equivalence is
@@ -1127,7 +994,7 @@ stage tests hold directly. A terminal
 $\boldsymbol\Sigma^0_2$ test alone does not distinguish the new
 ambient case from the ordinary half-stage.
 
-\begin{theorem}[Derivation-length cutoffs]\label{thm:pis-derivation-cutoffs}
+\begin{theorem}[Derivation-length cutoffs {\cite[Theorem~8.2]{LupiniPrimitive2026}}]\label{thm:pis-derivation-cutoffs}
 Let $A$ be a separable unital $C^*$-algebra, $X=\operatorname{Prim}(A)$, and
 $1\leq\alpha<\omega_1$. Put $\beta=b(\alpha)$. In the real
 filtration of Section~\ref{sec:pis-filtrations},
@@ -1146,6 +1013,7 @@ in $V_\beta$ with the topology inherited from $H_\beta(X)$ (rather
 than its gauge Banach topology), and to complete metrizability of $N_X\cap \mathcal D_\beta(1)$
 in the topology inherited from $H_\beta(X)$.
 \end{theorem}
+
 \begin{proof}
 \uses{thm:pis-base-models, lem:pis-banach-endpoints}
 Equation~\eqref{eq:pis-base-real-shift} and the left shift
@@ -1169,7 +1037,7 @@ Lemma~\ref{lem:pis-phantom-cutoffs} instead examines the ambient Borel
 complexity; it is not another closed-ball condition at $H_\beta(X)$.
 \end{remark}
 
-\begin{corollary}[Ordinal bounds and connecting order]\label{cor:pis-connecting-order}
+\begin{corollary}[Ordinal bounds and connecting order {\cite[Corollary~8.4]{LupiniPrimitive2026}}]\label{cor:pis-connecting-order}
 For every separable unital $C^*$-algebra $A$ with primitive ideal space $X$,
 \begin{align*}
  d(A)\leq1
@@ -1187,6 +1055,7 @@ If $H_\lambda(X)=N_X$ for a nonzero countable limit $\lambda$, then
 $H_\gamma(X)=N_X$ for some $\gamma<\lambda$. Consequently neither
 $d(A)$ nor $q(A)$ is a nonzero limit ordinal.
 \end{corollary}
+
 \begin{proof}
 \uses{thm:pis-derivation-cutoffs}
 Equality $H_0(X)=N_X$ is equivalent, by the Banach open mapping
@@ -1216,7 +1085,31 @@ length at least one equals the derivation length. This proves the
 automorphism assertion as well.
 \end{proof}
 
-\begin{theorem}[Automorphism-length cutoffs]\label{thm:pis-automorphism-cutoffs}
+\begin{corollary}[LogicArtificialis {\cite[Corollary~8.4]{LupiniPrimitive2026}}]\label{cor:la-prim-connecting-order}
+\uses{def:connecting-order, def:la-dynamical-length}
+For every separable unital C*-algebra $A$,
+\[
+\ell_{\operatorname{aut}}(A)\leq1\iff\ell_{\operatorname{Aut}}(A)\leq1\iff
+\operatorname{Orc}(\operatorname{Prim}(A))<\infty .
+\]
+\end{corollary}
+
+\begin{proof}
+\uses{cor:pis-connecting-order}
+This is part of Corollary~\ref{cor:pis-connecting-order}.
+\end{proof}
+
+\emph{Proof summary.} By Somerset's theorem, the connecting order of
+$\operatorname{Prim}(A)$ is finite exactly when $\operatorname{inn}(A)$ is
+norm closed, and by Remark~\ref{rem:la-low-lengths} this means
+$\ell_{\operatorname{aut}}(A)\leq1$, or equivalently
+$\ell_{\operatorname{Aut}}(A)\leq1$. In the scalar model of
+Theorem~\ref{thm:la-prim-residuals}, the same bound says, by the open mapping
+theorem, that the quotient norm of a step function modulo $C_b(X)$ is
+controlled by its oscillation; the preprint characterises the higher ordinal
+bounds by similar estimates along the canonical filtration of the model.
+
+\begin{theorem}[Automorphism-length cutoffs {\cite[Theorem~8.5]{LupiniPrimitive2026}}]\label{thm:pis-automorphism-cutoffs}
 Let $A$ be a separable unital $C^*$-algebra, $X=\operatorname{Prim}(A)$, and
 $1\leq\alpha<\omega_1$. Put $\beta=b(\alpha)$. In the circle-valued
 filtration of Section~\ref{sec:pis-filtrations},
@@ -1236,6 +1129,7 @@ $G_\beta(X)$. Its condition is equivalently complete metrizability
 of $M_X\cap K_{\beta,k}$ in that topology for some, equivalently all
 sufficiently large, $k$.
 \end{theorem}
+
 \begin{proof}
 \uses{thm:pis-base-models, lem:pis-group-endpoints, thm:pis-derivation-cutoffs}
 Use \eqref{eq:pis-base-circle-shift} and \eqref{eq:pis-index-shift}, then
@@ -1244,7 +1138,7 @@ $G_\beta(X)$. As in Theorem~\ref{thm:pis-derivation-cutoffs}, the
 normalised maximum also handles algebras whose length is below one.
 \end{proof}
 
-\begin{corollary}[Lower fractional bounds]\label{cor:pis-lower-fractional}
+\begin{corollary}[Lower fractional bounds {\cite[Corollary~8.6]{LupiniPrimitive2026}}]\label{cor:pis-lower-fractional}
 \uses{lem:pis-phantom-cutoffs}
 Let $L$ denote either $d$ or $q$. For every countable successor
 $\alpha\geq1$,
@@ -1264,6 +1158,7 @@ test of Lemma~\ref{lem:pis-phantom-cutoffs} specialises to
 \end{align*}
 At $\alpha=1$ the same bound is simply the ordinal bound at one.
 \end{corollary}
+
 \begin{proof}
 \uses{lem:pis-phantom-cutoffs, thm:pis-derivation-cutoffs, thm:pis-automorphism-cutoffs}
 No separable unital $C^*$-algebra has derivation or automorphism length
@@ -1275,7 +1170,7 @@ equivalences follow from Lemma~\ref{lem:pis-phantom-cutoffs}, the left shift
 and~\ref{thm:pis-automorphism-cutoffs}.
 \end{proof}
 
-\begin{corollary}[Agreement of scalar cutoff tests]\label{cor:pis-shared-fractional}
+\begin{corollary}[Agreement of scalar cutoff tests {\cite[Corollary~8.7]{LupiniPrimitive2026}}]\label{cor:pis-shared-fractional}
 For every separable unital $A$, with $X=\operatorname{Prim}(A)$, and every
 $\theta\in\omega_1^{\mathrm{Ph}}$ with $\theta\geq1$,
 \[
@@ -1298,6 +1193,7 @@ D(\boldsymbol\Pi^0_\eta)\}$,
  \quad\Longleftrightarrow\quad M_X\in\Gamma(G_\gamma(X)).
 \]
 \end{corollary}
+
 \begin{proof}
 \uses{thm:pis-base-models, cor:pis-two-quotients, lem:pis-closed-normal}
 If $d(A)>0$, the two absolute lengths agree by
@@ -1311,7 +1207,7 @@ intrinsic stage, as proved in Lemmas~\ref{cor:pis-two-quotients}
 and~\ref{lem:pis-closed-normal}.
 \end{proof}
 
-\begin{corollary}[Exact values and the endpoint one]\label{cor:pis-exact-values}
+\begin{corollary}[Exact values and the endpoint one {\cite[Corollary~8.8]{LupiniPrimitive2026}}]\label{cor:pis-exact-values}
 \uses{lem:pis-phantom-cutoffs}
 The tests above characterize every exact derivation or automorphism
 length greater than one. More explicitly, let $L$ denote either $d$
@@ -1339,6 +1235,7 @@ greater than one are determined by $X$. The exact value one needs
 the additional endpoint condition unless the length is already known
 to be at least one.
 \end{corollary}
+
 \begin{proof}
 \uses{cor:pis-connecting-order}
 The adjacent values in the scale are those displayed at the start of
@@ -1388,7 +1285,7 @@ Section~\ref{sec:pis-endpoints}.
 
 \subsection{The dimension weight and the zero endpoint}\label{sec:pis-weight}
 
-\begin{lemma}[The dimension weight]\label{lem:pis-weight}
+\begin{lemma}[The dimension weight {\cite[Example~10.1]{LupiniPrimitive2026}}]\label{lem:pis-weight}
 Let $A$ be a preliminary $C^*$-algebra and let $x\in\operatorname{Prim}(A)$. Then
 $A/x\cong M_n$ for a unique $n\in\mathbb N$, every irreducible
 representation of $A$ with kernel $x$ has dimension $n$, and any two
@@ -1400,6 +1297,7 @@ such representations are unitarily equivalent. Consequently
 is a well-defined finite weight, and every primitive ideal of $A$ is
 maximal.
 \end{lemma}
+
 \begin{proof}
 Let $\pi$ be an irreducible representation of $A$ with kernel $x$,
 acting on $H_\pi$ with $n=\dim H_\pi<\infty$. Then $\pi(A)$ is a
@@ -1412,7 +1310,7 @@ irreducible representation of $M_n$, and the latter is unique up to
 unitary equivalence and has dimension $n$.
 \end{proof}
 
-\begin{proposition}\label{prop:pis-zero}
+\begin{proposition}[{\cite[Proposition~9.2]{LupiniPrimitive2026}}]\label{prop:pis-zero}
 For a separable unital preliminary $C^*$-algebra $A$,
 \[
  \ell_{\operatorname{aut}}(A)=0
@@ -1420,6 +1318,7 @@ For a separable unital preliminary $C^*$-algebra $A$,
  w_A:\operatorname{Prim}(A)\to\mathbb N\text{ is locally constant}.
 \]
 \end{proposition}
+
 \begin{proof}
 \uses{lem:pis-weight}
 For a separable unital algebra with only inner derivations,
@@ -1448,13 +1347,14 @@ projections \cite[Theorem~2]{Kadison1966}, so the summandwise inner
 derivations combine to an inner derivation of $A$.
 \end{proof}
 
-\begin{corollary}\label{cor:pis-weighted-derivation}
+\begin{corollary}[{\cite[Corollary~9.3]{LupiniPrimitive2026}}]\label{cor:pis-weighted-derivation}
 Derivation length is an invariant of the weighted spectrum for
 separable unital preliminary $C^*$-algebras, without a scatteredness
 assumption. For arbitrary separable unital $C^*$-algebras with
 homeomorphic unweighted primitive ideal spaces, the only possible
 difference between their derivation lengths is $0$ versus $1$.
 \end{corollary}
+
 \begin{proof}
 \uses{thm:pis-residual, prop:pis-zero, thm:la-prim-derivation-length}
 Theorem~\ref{thm:pis-residual} gives a common residual length $\xi$.
@@ -1473,8 +1373,13 @@ hypothesis, follows directly from Theorem~\ref{thm:la-prim-derivation-length}: i
 is zero, equality of the maxima forces the other to be zero or one.
 \end{proof}
 
-\begin{proof}[Proof of Corollary~\ref{cor:la-prim-dynamical-length}]
-\proves{cor:la-prim-dynamical-length}
+\begin{corollary}[LogicArtificialis {\cite[Corollary~1.4]{LupiniPrimitive2026}}]\label{cor:la-prim-dynamical-length}
+\uses{thm:la-prim-derivation-length, thm:la-prim-automorphism-length, rem:la-low-lengths}
+If $A$ and $B$ are separable unital C*-algebras with homeomorphic primitive
+ideal spaces and positive derivation lengths, then $\ell(A)=\ell(B)$.
+\end{corollary}
+
+\begin{proof}
 \uses{thm:la-prim-derivation-length, thm:la-prim-automorphism-length}
 The low-length characterizations
 \cite[Theorem~8.4 and Corollary~8.5]{LupiniDerivationLength2026} give
@@ -1483,12 +1388,38 @@ Thus, in Corollary~\ref{cor:la-prim-dynamical-length},
 Theorem~\ref{thm:la-prim-derivation-length} gives equality of the derivation lengths, and
 Theorem~\ref{thm:la-prim-automorphism-length} gives equality of the automorphism lengths.
 
-
 \end{proof}
 
-\begin{proof}[Proof of Theorem~\ref{thm:la-prim-fdi}]
-\proves{thm:la-prim-fdi}
-\uses{cor:la-prim-dynamical-length, prop:pis-zero}
+\emph{Proof summary.} A positive derivation length forces automorphism length
+at least one (Remark~\ref{rem:la-low-lengths}), so
+Theorems~\ref{thm:la-prim-derivation-length}
+and~\ref{thm:la-prim-automorphism-length} apply to both coordinates.
+
+A C*-algebra is \emph{preliminary} (or FDI) if all its irreducible representations are
+finite-dimensional. Then every primitive quotient of $A$ is a full matrix
+algebra, and the \emph{dimension weight} of $A$ is the function
+$w_A\colon\operatorname{Prim}(A)\to\mathbb N$ with $A/x\cong M_{w_A(x)}$
+\cite[Lemma~9.1]{LupiniPrimitive2026}.
+
+\begin{theorem}[LogicArtificialis {\cite[Corollary~1.5]{LupiniPrimitive2026}}]\label{thm:la-prim-fdi}
+\uses{def:la-dynamical-length, cor:la-prim-dynamical-length}
+Let $A$ and $B$ be separable unital preliminary C*-algebras.
+\begin{enumerate}
+\item $\ell_{\operatorname{aut}}(A)=0$ if and only if $w_A$ is locally
+  constant, and then $\ell(A)=(0,0)$.
+\item If $\operatorname{Prim}(A)$ and $\operatorname{Prim}(B)$ are
+  homeomorphic and $w_A$ is locally constant if and only if $w_B$ is, then
+  $\ell(A)=\ell(B)$.
+\end{enumerate}
+In particular, the primitive ideal space with its dimension weight determines
+the dynamical length of a separable unital preliminary C*-algebra, and the automorphism
+length $\tfrac12$ does not occur for such algebras.
+\end{theorem}
+
+\begin{proof}
+\uses{lem:pis-weight, prop:pis-zero, cor:la-prim-dynamical-length}
+The dimension weight is well defined by Lemma~\ref{lem:pis-weight}, and the
+equivalence in part~(1) is Proposition~\ref{prop:pis-zero}.
 The hypothesis and
 Proposition~\ref{prop:pis-zero} give $d(A)=0\iff d(B)=0$.
 When both are positive, apply Corollary~\ref{cor:la-prim-dynamical-length}.
@@ -1504,6 +1435,16 @@ This preliminary exclusion is also recorded in
 \cite[Remark~5.9]{LupiniAFSpectra2026}.
 \end{proof}
 
+\emph{Proof summary.} If every derivation is inner, the algebra is a finite
+direct sum of homogeneous algebras of finite degree and simple algebras, by
+Akemann and Pedersen; in the preliminary case the simple summands are matrix
+algebras, so the weight is locally constant. Conversely, if the weight is
+locally constant, its finitely many clopen fibres give central projections by
+the Dauns--Hofmann theorem, hence a decomposition into homogeneous summands,
+each with only inner derivations by Sproston's theorem. Such sums have
+continuous trace, so their automorphism length is zero. Part~(2) then follows
+from Corollary~\ref{cor:la-prim-dynamical-length}.
+
 \subsection{Endpoint counterexamples}\label{sec:pis-endpoints}
 
 The dimension weight is needed to distinguish derivation lengths zero
@@ -1512,7 +1453,7 @@ the corresponding ambiguity for automorphisms.
 
 \subsubsection{The zero endpoint for derivations}\label{sec:pis-the-zero-endpoint-for-derivations}
 
-\begin{example}\label{ex:pis-weight}
+\begin{example}[{\cite[Example~10.1]{LupiniPrimitive2026}}]\label{ex:pis-weight}
 \uses{prop:pis-zero, thm:pis-residual, thm:la-prim-fdi, def:la-dynamical-length}
 Let $X=\mathbb N\cup\{\infty\}$ be the convergent-sequence compactum,
 and consider
@@ -1565,7 +1506,7 @@ determine the zero endpoint for general preliminary algebras.
 
 \subsubsection{Positive automorphism length can vary}\label{sec:pis-positive-automorphism-length-can-vary}
 
-\begin{example}\label{ex:pis-auto-counterexample}
+\begin{example}[{\cite[Example~10.2]{LupiniPrimitive2026}}]\label{ex:pis-auto-counterexample}
 \uses{ex:pis-weight}
 Let $S=M_{2^\infty}$ be the CAR algebra, let
 $X=\mathbb N\cup\{\infty\}$ be the convergent-sequence compactum,
@@ -1602,6 +1543,41 @@ characterizations in \cite[Theorems~8.3 and~8.4]{LupiniDerivationLength2026} say
 They therefore give $\ell_{\operatorname{Aut}}(A)=1/2$.
 Example~\ref{ex:pis-weight} gives $\ell(B)=(1,1)$.
 \end{example}
+
+\begin{example}[LogicArtificialis {\cite[Example~10.2]{LupiniPrimitive2026}}]\label{ex:la-prim-automorphism-sharp}
+\uses{thm:la-prim-automorphism-length}
+The equality of Theorem~\ref{thm:la-prim-automorphism-length} fails for positive
+automorphism lengths: let $X=\mathbb N\cup\{\infty\}$ be a convergent sequence with its
+limit, $A=M_{2^\infty}\oplus C(X)$ the direct sum of the CAR algebra and $C(X)$, and $B$
+the unitisation of $c_0(\mathbb N,M_2)$. Then
+$\operatorname{Prim}(A)\cong\operatorname{Prim}(B)$, while
+$\ell_{\operatorname{Aut}}(A)=\tfrac12$ and $\ell_{\operatorname{Aut}}(B)=1$.
+\end{example}
+
+\begin{proof}
+\uses{ex:pis-auto-counterexample}
+This is Example~\ref{ex:pis-auto-counterexample}.
+\end{proof}
+
+\emph{Proof summary.} Every derivation of $A$ is inner by Sakai's theorem for the simple
+summand, but $A$ does not have continuous trace, so $\ell_{\operatorname{Aut}}(A)=\tfrac12$
+by Remark~\ref{rem:la-low-lengths}. The algebra $B$ has an outer derivation,
+coordinatewise commutation with $\operatorname{diag}(1,-1)$, while its residual is
+trivial, like that of $C(X)$, by Theorem~\ref{thm:la-prim-residuals}; hence
+$\ell(B)=(1,1)$.
+
+\begin{example}[LogicArtificialis {\cite[Example~10.1]{LupiniPrimitive2026}}]\label{ex:la-prim-positive-lengths}
+\uses{cor:la-prim-dynamical-length, ex:la-prim-automorphism-sharp}
+The hypothesis on the derivation lengths in Corollary~\ref{cor:la-prim-dynamical-length}
+cannot be dropped: with $X$ as in Example~\ref{ex:la-prim-automorphism-sharp}, the
+algebras $C(X)$ and the unitisation of $c_0(\mathbb N,M_2)$ have homeomorphic primitive
+ideal spaces and dynamical lengths $(0,0)$ and $(1,1)$.
+\end{example}
+
+\begin{proof}
+\uses{ex:pis-weight}
+This is Example~\ref{ex:pis-weight}.
+\end{proof}
 
 \begin{remark}[Direct endpoint computation]\label{rem:pis-direct-endpoint-computation}
 \uses{lem:pis-group-endpoints}
