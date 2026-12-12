@@ -12,76 +12,6 @@ results in this section are taken from preprints of Lupini posted on
 Zenodo \cite{LupiniCuntz2026,LupiniStable2026,LupiniUnital2026}; they have
 not been refereed.
 
-\begin{theorem}[Lupini \cite{LupiniUnital2026}]\label{thm:lupini-unital}
-\uses{prop:ea-normal, def:state, def:nuclear, def:purely-infinite}
-Let $A$ be a unital Kirchberg algebra, let $N^0_A$ be the closure of the
-group of automorphisms $\mathrm{Ad}(u)$ with $u$ in the identity component
-of the unitary group of $A$, and let $q\colon\mathrm{Aut}(A)\to
-Q^0_A=\mathrm{Aut}(A)/N^0_A$ be the quotient map. Then
-\[
-M(\mathrm{Aut}(A))\cong S(A)\times M(Q^0_A),
-\qquad \alpha\cdot(\rho,x)=(\rho\circ\alpha^{-1},q(\alpha)x),
-\]
-and $M(N^0_A)=S(A)$. No UCT assumption is needed. If $A$ satisfies the UCT
-and $K_1(A)=0$, then $Q^0_A$ is the group of automorphisms of $K_0(A)$
-fixing the class of the unit, with the topology of pointwise convergence.
-\end{theorem}
-
-\begin{proof}
-\uses{thm:un-main-kirchberg}
-This is part of Theorem~\ref{thm:un-main-kirchberg}.
-\end{proof}
-
-The proof is in Section~\ref{sec:proofs-unital-kirchberg-af}.
-
-\begin{theorem}[Lupini \cite{LupiniUnital2026}]\label{thm:lupini-af}
-\uses{prop:ea-normal, def:af-algebra, def:dimension-group, cor:af-automorphisms, cor:automorphisms-compacts}
-Let $A$ be a separable unital AF algebra with no nonzero finite-dimensional
-representations, and let $\Gamma_A$ be the group of automorphisms of the
-scaled dimension group $(K_0(A),K_0(A)^+,[1_A])$, with the topology of
-pointwise convergence. Then the closure of the group of inner automorphisms of
-$A$ is extremely amenable, and $M(\mathrm{Aut}(A))$ is $M(\Gamma_A)$ with
-$\mathrm{Aut}(A)$ acting through $\alpha\mapsto K_0(\alpha)$
-(Corollary~\ref{cor:af-automorphisms}). This applies to
-every infinite-dimensional simple separable unital AF algebra. The hypothesis
-on representations cannot be dropped: for the matrix algebra $M_d(\mathbb{C})$
-with $d\geq2$ the group $\Gamma_A$ is trivial, while $\mathrm{Aut}(A)$ is the
-nontrivial compact group $PU(d)$.
-\end{theorem}
-
-\begin{proof}
-\uses{thm:un-main-af, prop:un-finite-simple-sum}
-The first assertions, including the case of infinite-dimensional simple
-separable unital AF algebras, are Theorem~\ref{thm:un-main-af}. Let
-$A=M_d(\mathbb{C})$ with $d\geq2$. Its scaled dimension group is
-$(\mathbb{Z},\mathbb{Z}_{\geq0},d)$, whose only automorphism is the identity,
-so $\Gamma_A$ is trivial. Every automorphism of $M_d(\mathbb{C})$ is inner, so
-$\mathrm{Aut}(A)=PU(d)$, and Proposition~\ref{prop:un-finite-simple-sum}, with
-a single summand, gives $M(\mathrm{Aut}(A))\cong PU(d)$, which is not a
-point.
-\end{proof}
-
-The proof is in Section~\ref{sec:proofs-unital-kirchberg-af}.
-
-\begin{remark}\label{rem:lupini-unital}
-\uses{thm:lupini-unital, thm:lupini-cuntz}
-For $A=\mathcal{O}_2$ the group $Q^0_A$ is trivial, and
-Theorem~\ref{thm:lupini-unital} recovers part~(3) of
-Theorem~\ref{thm:lupini-cuntz}. The same holds for $\mathcal{O}_n$ with
-$3\leq n\leq\infty$, and for every purely infinite strongly self-absorbing
-C*-algebra $A$: then $\mathrm{Aut}(A)=N^0_A$ and
-$M(\mathrm{Aut}(A))\cong S(A)$. For separable stable AF algebras $B$, the map
-$\mathrm{Aut}(B)\to\mathrm{Aut}(K_0(B),K_0(B)^+)$ is continuous, open and
-surjective with extremely amenable kernel, so $M(\mathrm{Aut}(B))$ is again
-computed from the ordered $K_0$-group \cite{LupiniStable2026}; see also Corollary~\ref{cor:af-automorphisms}. The proofs give more
-\cite{LupiniUnital2026}. In the AF case the unitary group, in the norm
-topology, and the inner automorphism group are \emph{whirly amenable}, a
-property stronger than extreme amenability. In the Kirchberg case $N^0_A$ is
-not amenable; the whirly amenable kernel is the stabiliser in $N^0_A$ of a
-pure state, and the state space, the universal minimal flow of $N^0_A$,
-accounts for the rest.
-\end{remark}
-
 \subsection{Unitary groups with the weak topology}\label{sec:pw-operator}
 
 The universal minimal flows of the unitary groups of injective von Neumann algebras,
@@ -4127,57 +4057,12 @@ to all of them, without UCT. Norm amenability is no longer an unresolved
 input for this class. The conditional real-rank-zero formulation above
 retains its purpose for algebras outside the nuclear class.
 
-\subsection{Proofs: unital Kirchberg and AF algebras}\label{sec:proofs-unital-kirchberg-af}
-
-This subsection and the eight that follow reproduce, from the preprint of Lupini
-\cite{LupiniUnital2026} in its version of 15 September 2026, the proofs of the results
-stated above that rest on it. The text is that of the preprint, with British spelling: its
-sections appear as subsections, its macros are expanded and its labels renamed, and of its
-introduction only the statements of the main results are kept. Citations of the companion
-preprints point to the entries where the cited statement is reproduced. The preprint has
-not been refereed. Each result stated above is proved under its statement, from those of
-the preprint. As the encyclopaedia requires every result to be proved or sourced, the
-sources of Proposition~\ref{prop:un-dynamical-inputs}, which the preprint names in its
-text, are named in its header.
-
-\subsection{Main results of the preprint}\label{sec:un-main-results}
-
-\begin{theorem}[Unital Kirchberg automorphisms]\label{thm:un-main-kirchberg}
-\uses{thm:ellis}
-For every unital Kirchberg algebra \(A\),
-\begin{equation}\label{eq:un-main-kirchberg}
- M(\operatorname{Aut}(A))\cong S(A)\times M(Q_A^0),
-\end{equation}
-where \(\alpha\cdot(\rho,x)=(\rho\circ\alpha^{-1},q_A^0(\alpha)\cdot x)\).
-Moreover \(M(N_A^0)=S(A)\), and \(S(A)\) is the Furstenberg boundary
-of \(N_A^0\). If \(\varphi\) is pure, the restriction
-\[
- \operatorname{Aut}(A,\varphi)\longrightarrow Q_A^0
-\]
-is an open surjection with whirly amenable kernel. If \(A\) satisfies
-the UCT and \(K_1(A)=0\), then
-\[
- Q_A^0\cong\operatorname{Aut}(K_0(A),[1_A])
-\]
-with pointwise convergence on the countable discrete group \(K_0(A)\).
-\end{theorem}
-
-\begin{theorem}[Unital AF automorphisms]\label{thm:un-main-af}
-\uses{def:cu-definition-1, thm:ellis}
-Suppose that \(A\) is separable, unital and AF, and has no nonzero
-finite-dimensional representations. Then \(U(A)\) is whirly amenable
-in norm, \(\overline{\operatorname{Inn}(A)}\) is whirly amenable in the point-norm
-topology, and
-\begin{equation}\label{eq:un-main-af}
- M(\operatorname{Aut}(A))\cong q_A^*M(\Gamma_A),
- \qquad q_A(\alpha)=K_0(\alpha).
-\end{equation}
-In particular \eqref{eq:un-main-af} applies to every infinite-dimensional
-simple separable unital AF algebra.
-Moreover, \(\operatorname{Aut}(A)\) is whirly amenable if and only if \(\Gamma_A=1\).
-\end{theorem}
-
 \subsection{Dynamical inputs}\label{sec:un-prelim}
+
+This subsection and the six that follow prove Theorems~\ref{thm:un-main-kirchberg}
+and~\ref{thm:un-main-af}, following the preprint of Lupini \cite{LupiniUnital2026} in its
+version of 15 September 2026, which has not been refereed. Citations of the companion
+preprints point to the entries where the cited statement is proved.
 
 We use continuous actions on nonempty compact Hausdorff spaces. Extreme
 amenability means that every such action has a fixed point. Whirly
@@ -4223,7 +4108,7 @@ Schneider's criterion \cite[Corollary~5.7]{Schneider2019} implies that every
 Polish L\'evy group is whirly amenable: the Haar measures of its increasing
 compact subgroups concentrate and UEB-converge to invariance.
 
-\begin{lemma}[Samuel-space criterion]\label{lem:un-samuel}
+\begin{lemma}[Samuel-space criterion {\cite[Lemma~2.2]{LupiniUnital2026}}]\label{lem:un-samuel}
 \uses{def:ea, thm:ellis}
 Let \(H\leq G\) be extremely amenable. Every minimal subflow of
 \(\operatorname{Samuel}(G/H)\) is a model of \(M(G)\).
@@ -4296,7 +4181,7 @@ For \(A=\mathcal O_2\), the following hereditary-algebra identification
 is Lemma~\ref{lem:cu-hereditary}; the point here is its form for every
 unital Kirchberg algebra.
 
-\begin{lemma}\label{lem:un-hereditary}
+\begin{lemma}[{\cite[Lemma~4.1]{LupiniUnital2026}}]\label{lem:un-hereditary}
 \uses{def:pure-state, def:hereditary, def:purely-infinite}
 The hereditary algebra \(D_\varphi\) is a full, nonunital, stable
 Kirchberg algebra, and
@@ -4338,7 +4223,7 @@ Since the inclusion induces a \(K_1\)-isomorphism, the final equality
 follows.
 \end{proof}
 
-\begin{lemma}[Relative inner approximation]\label{lem:un-marked-inner}
+\begin{lemma}[Relative inner approximation {\cite[Lemma~4.2]{LupiniUnital2026}}]\label{lem:un-marked-inner}
 One has
 \[
  H^0=\overline{\operatorname{Ad} U_1(D_\varphi)_0}.
@@ -4369,7 +4254,7 @@ Lemma~\ref{lem:un-hereditary} puts \(z\) in \(U_1(D_\varphi)_0\).
 The reverse inclusion in the asserted equality is immediate.
 \end{proof}
 
-\begin{theorem}\label{thm:un-marked-whirly}
+\begin{theorem}[{\cite[Theorem~4.3]{LupiniUnital2026}}]\label{thm:un-marked-whirly}
 The group \(H^0=\operatorname{Aut}(A,\varphi)\cap\overline{\operatorname{Ad} U_0(A)}\)
 is whirly amenable in the point-norm topology, and hence extremely
 amenable.
@@ -4396,7 +4281,7 @@ group. Its dense adjoint image gives the pure-state stabiliser in
 \subsection{The state space and the Kirchberg product formula}
 \label{sec:un-kirchberg-product}
 
-\begin{lemma}\label{lem:un-state-minimal}
+\begin{lemma}[{\cite[Lemma~5.1]{LupiniUnital2026}}]\label{lem:un-state-minimal}
 The action \(N^0\curvearrowright S(A)\),
 \(\alpha\cdot\rho=\rho\circ\alpha^{-1}\), is minimal and strongly
 proximal. Its pure states form a comeager orbit.
@@ -4455,7 +4340,7 @@ Extreme points of a compact metrizable convex set form a \(G_\delta\).
 Their density then makes this orbit comeager.
 \end{proof}
 
-\begin{proposition}\label{prop:un-state-completion}
+\begin{proposition}[{\cite[Proposition~5.2]{LupiniUnital2026}}]\label{prop:un-state-completion}
 The orbit map
 \[
  N^0/H^0\longrightarrow P(A),\qquad
@@ -4482,8 +4367,27 @@ Now use Theorem~\ref{thm:un-marked-whirly},
 Lemma~\ref{lem:un-state-minimal}, and Lemma~\ref{lem:un-samuel}.
 \end{proof}
 
-\begin{proof}[Proof of Theorem~\ref{thm:un-main-kirchberg}]
-\proves{thm:un-main-kirchberg}
+\begin{theorem}[Unital Kirchberg automorphisms {\cite[Theorem~1.1]{LupiniUnital2026}}]\label{thm:un-main-kirchberg}
+\uses{thm:ellis}
+For every unital Kirchberg algebra \(A\),
+\begin{equation}\label{eq:un-main-kirchberg}
+ M(\operatorname{Aut}(A))\cong S(A)\times M(Q_A^0),
+\end{equation}
+where \(\alpha\cdot(\rho,x)=(\rho\circ\alpha^{-1},q_A^0(\alpha)\cdot x)\).
+Moreover \(M(N_A^0)=S(A)\), and \(S(A)\) is the Furstenberg boundary
+of \(N_A^0\). If \(\varphi\) is pure, the restriction
+\[
+ \operatorname{Aut}(A,\varphi)\longrightarrow Q_A^0
+\]
+is an open surjection with whirly amenable kernel. If \(A\) satisfies
+the UCT and \(K_1(A)=0\), then
+\[
+ Q_A^0\cong\operatorname{Aut}(K_0(A),[1_A])
+\]
+with pointwise convergence on the countable discrete group \(K_0(A)\).
+\end{theorem}
+
+\begin{proof}
 \uses{lem:un-samuel, prop:un-dynamical-inputs, thm:un-marked-whirly, thm:un-uct, prop:un-state-completion}
 The preceding proposition gives \(M(N^0)=S(A)\).
 Since this flow is strongly proximal, it is also the Furstenberg
@@ -4545,7 +4449,46 @@ in the first coordinate. It is minimal exactly when \(Y\) is
 The UCT assertion follows from Theorem~\ref{thm:un-uct} below.
 \end{proof}
 
-\begin{corollary}[Invariant measures for pure-state stabilisers]\label{cor:un-marked-measures}
+\begin{theorem}[Lupini {\cite[Theorem~1.1]{LupiniUnital2026}}]\label{thm:lupini-unital}
+\uses{prop:ea-normal, def:state, def:nuclear, def:purely-infinite}
+Let $A$ be a unital Kirchberg algebra, let $N^0_A$ be the closure of the
+group of automorphisms $\mathrm{Ad}(u)$ with $u$ in the identity component
+of the unitary group of $A$, and let $q\colon\mathrm{Aut}(A)\to
+Q^0_A=\mathrm{Aut}(A)/N^0_A$ be the quotient map. Then
+\[
+M(\mathrm{Aut}(A))\cong S(A)\times M(Q^0_A),
+\qquad \alpha\cdot(\rho,x)=(\rho\circ\alpha^{-1},q(\alpha)x),
+\]
+and $M(N^0_A)=S(A)$. No UCT assumption is needed. If $A$ satisfies the UCT
+and $K_1(A)=0$, then $Q^0_A$ is the group of automorphisms of $K_0(A)$
+fixing the class of the unit, with the topology of pointwise convergence.
+\end{theorem}
+
+\begin{proof}
+\uses{thm:un-main-kirchberg}
+This is part of Theorem~\ref{thm:un-main-kirchberg}.
+\end{proof}
+
+\begin{remark}\label{rem:lupini-unital}
+\uses{thm:lupini-unital, thm:lupini-cuntz}
+For $A=\mathcal{O}_2$ the group $Q^0_A$ is trivial, and
+Theorem~\ref{thm:lupini-unital} recovers part~(3) of
+Theorem~\ref{thm:lupini-cuntz}. The same holds for $\mathcal{O}_n$ with
+$3\leq n\leq\infty$, and for every purely infinite strongly self-absorbing
+C*-algebra $A$: then $\mathrm{Aut}(A)=N^0_A$ and
+$M(\mathrm{Aut}(A))\cong S(A)$. For separable stable AF algebras $B$, the map
+$\mathrm{Aut}(B)\to\mathrm{Aut}(K_0(B),K_0(B)^+)$ is continuous, open and
+surjective with extremely amenable kernel, so $M(\mathrm{Aut}(B))$ is again
+computed from the ordered $K_0$-group \cite{LupiniStable2026}; see also Corollary~\ref{cor:af-automorphisms}. The proofs give more
+\cite{LupiniUnital2026}. In the AF case the unitary group, in the norm
+topology, and the inner automorphism group are \emph{whirly amenable}, a
+property stronger than extreme amenability. In the Kirchberg case $N^0_A$ is
+not amenable; the whirly amenable kernel is the stabiliser in $N^0_A$ of a
+pure state, and the state space, the universal minimal flow of $N^0_A$,
+accounts for the rest.
+\end{remark}
+
+\begin{corollary}[Invariant measures for pure-state stabilisers {\cite[Corollary~5.3]{LupiniUnital2026}}]\label{cor:un-marked-measures}
 Let \(A\) be a unital Kirchberg algebra and \(\varphi\) a pure state.
 Put \(H=\operatorname{Aut}(A,\varphi)\) and \(H^0=H\cap N_A^0\).
 In every compact \(H\)-flow \(X\), any invariant regular probability
@@ -4572,7 +4515,7 @@ For the final assertions use Proposition~\ref{prop:un-dynamical-inputs}\ref{item
 quotient identification in Theorem~\ref{thm:un-main-kirchberg}.
 \end{proof}
 
-\begin{corollary}\label{cor:un-kirchberg-dynamics}
+\begin{corollary}[{\cite[Corollary~5.4]{LupiniUnital2026}}]\label{cor:un-kirchberg-dynamics}
 \uses{thm:ellis}
 For a unital Kirchberg algebra \(A\):
 \begin{enumerate}
@@ -4635,7 +4578,7 @@ Its topology is pointwise convergence on this countable collection
 of countable discrete groups. Preservation of operations and of the
 unit is closed, so \(T_A\) is a non-Archimedean Polish group.
 
-\begin{theorem}[The unit obstruction]\label{thm:un-uct}
+\begin{theorem}[The unit obstruction {\cite[Theorem~6.1]{LupiniUnital2026}}]\label{thm:un-uct}
 There is an exact sequence of Polish groups
 \begin{equation}\label{eq:un-uct-sequence}
  1\longrightarrow L_A\longrightarrow Q_A^0
@@ -4702,7 +4645,7 @@ topology and conjugation action. These data alone do not supply a
 splitting or determine its extension class.
 \end{remark}
 
-\begin{proposition}[Computing \(L_A\)]\label{prop:un-l-computation}
+\begin{proposition}[Computing \(L_A\) {\cite[Proposition~6.3]{LupiniUnital2026}}]\label{prop:un-l-computation}
 If \(G_0\) is finitely generated, then
 \[
  L_A=G_1/H_u(G_0,G_1)
@@ -4731,7 +4674,7 @@ If a homomorphism \(r:G_0\to\mathbb Z\) satisfies \(r(u)=1\), the maps
 restriction to each \(F_n\). If \(u=0\), all \(H_n=0\).
 \end{proof}
 
-\begin{proposition}[Finite \(K\)-groups]\label{prop:un-finite-k}
+\begin{proposition}[Finite \(K\)-groups {\cite[Proposition~6.4]{LupiniUnital2026}}]\label{prop:un-finite-k}
 If \(G_0,G_1\) are finite, \(Q_A^0\) is finite, with
 \[
  \begin{split}
@@ -4764,7 +4707,7 @@ Counting this exact sequence and \eqref{eq:un-uct-sequence} gives
 the formula. The UMF assertion follows from Theorem~\ref{thm:un-main-kirchberg}.
 \end{proof}
 
-\begin{example}[Two different component effects]\label{ex:un-two-components}
+\begin{example}[Two different component effects {\cite[Example~6.5]{LupiniUnital2026}}]\label{ex:un-two-components}
 The range theorem for UCT Kirchberg algebras \cite[Theorem~4.2.5(1)]{Phillips2000} realises
 \((G_0,u,G_1)=(0,0,\mathbb Z/2)\). Here \(T_A=1\), while \(L_A=\mathbb Z/2\).
 All automorphisms are approximately inner, but \(N_A^0\) has index two:
@@ -4775,7 +4718,7 @@ The example shows why \(\overline{\operatorname{Inn}(A)}\) cannot simply replace
 \(\overline{\operatorname{Ad} U_0(A)}\) in the unital Kirchberg product formula.
 \end{example}
 
-\begin{example}[A profinite unit obstruction]\label{ex:un-profinite}
+\begin{example}[A profinite unit obstruction {\cite[Example~6.6]{LupiniUnital2026}}]\label{ex:un-profinite}
 Let \(p\) be prime, and take
 \[
  (G_0,u,G_1)=(\mathbb Z[1/p],1,\mathbb Z).
@@ -4809,7 +4752,7 @@ It is compact. The automorphism UMF is the metrizable space
 The AF argument uses the following estimate, whose independence of the
 number of factors is essential.
 
-\begin{lemma}[Product concentration]\label{lem:un-product-concentration}
+\begin{lemma}[Product concentration {\cite[Lemma~8.1]{LupiniUnital2026}}]\label{lem:un-product-concentration}
 For positive integers \(d_1,\ldots,d_k\), put
 \[
  K=\prod_{j=1}^k U(d_j),\quad d_*=\min_jd_j,\quad
@@ -4842,7 +4785,7 @@ the upper tail estimate makes the measure outside any fixed
 positive neighbourhood tend to zero.
 \end{proof}
 
-\begin{lemma}[Growing block sizes]\label{lem:un-block-growth}
+\begin{lemma}[Growing block sizes {\cite[Lemma~8.2]{LupiniUnital2026}}]\label{lem:un-block-growth}
 \uses{def:af-algebra, def:representation}
 Let \(A=\overline{\bigcup_n F_n}\) be a unital AF algebra, with
 \(F_n\subseteq F_{n+1}\) finite dimensional and containing \(1_A\).
@@ -4880,7 +4823,7 @@ always be restricted to its support and regarded as unital.
 \illustrates{lem:un-block-growth, thm:un-af-unitary}
 \end{figure}
 
-\begin{theorem}\label{thm:un-af-unitary}
+\begin{theorem}[{\cite[Theorem~8.3]{LupiniUnital2026}}]\label{thm:un-af-unitary}
 \uses{def:cu-definition-1, def:ea, def:af-algebra}
 For a separable unital AF algebra \(A\), the following are equivalent:
 \begin{enumerate}
@@ -4942,7 +4885,7 @@ with kernel
 \cite{Elliott1976}; see also \cite[Exercise~7.7.5]{Blackadar1998}. In particular the inner groups used in
 this formula are not equipped with their discrete topology.
 
-\begin{proposition}\label{prop:un-af-quotient}
+\begin{proposition}[{\cite[Proposition~8.4]{LupiniUnital2026}}]\label{prop:un-af-quotient}
 The map \eqref{eq:un-af-quotient} is continuous and open.
 Its target is a non-Archimedean Polish group. Its kernel is always
 amenable. If \(A\) has no nonzero finite-dimensional representations,
@@ -4971,8 +4914,22 @@ Theorem~\ref{thm:un-af-unitary} and the continuous adjoint map
 gives whirly amenability of \(N_A\).
 \end{proof}
 
-\begin{proof}[Proof of Theorem~\ref{thm:un-main-af}]
-\proves{thm:un-main-af}
+\begin{theorem}[Unital AF automorphisms {\cite[Theorem~1.2]{LupiniUnital2026}}]\label{thm:un-main-af}
+\uses{def:cu-definition-1, thm:ellis}
+Suppose that \(A\) is separable, unital and AF, and has no nonzero
+finite-dimensional representations. Then \(U(A)\) is whirly amenable
+in norm, \(\overline{\operatorname{Inn}(A)}\) is whirly amenable in the point-norm
+topology, and
+\begin{equation}\label{eq:un-main-af}
+ M(\operatorname{Aut}(A))\cong q_A^*M(\Gamma_A),
+ \qquad q_A(\alpha)=K_0(\alpha).
+\end{equation}
+In particular \eqref{eq:un-main-af} applies to every infinite-dimensional
+simple separable unital AF algebra.
+Moreover, \(\operatorname{Aut}(A)\) is whirly amenable if and only if \(\Gamma_A=1\).
+\end{theorem}
+
+\begin{proof}
 \uses{prop:un-af-quotient, prop:un-dynamical-inputs}
 Combine Proposition~\ref{prop:un-af-quotient} with
 Proposition~\ref{prop:un-dynamical-inputs}\ref{item:un-kernel-principle};
@@ -4983,7 +4940,7 @@ finite-dimensional representation would be injective, which is
 impossible; thus the representation hypothesis holds.
 \end{proof}
 
-\begin{corollary}\label{cor:un-af-consequences}
+\begin{corollary}[{\cite[Corollary~8.5]{LupiniUnital2026}}]\label{cor:un-af-consequences}
 \uses{thm:un-main-af}
 For the unital AF algebras in Theorem~\ref{thm:un-main-af},
 \[
@@ -5006,7 +4963,7 @@ Apply Proposition~\ref{prop:un-dynamical-inputs}\ref{item:un-kernel-principle}--
 
 \subsubsection{Finite-dimensional algebras and finite sums of simple algebras}
 
-\begin{lemma}\label{lem:un-finite-af}
+\begin{lemma}[{\cite[Lemma~8.7]{LupiniUnital2026}}]\label{lem:un-finite-af}
 Let \(A\) be finite dimensional and write
 \(A=\bigoplus_{d\in J}M_d(\mathbb C)^{m_d}\), where \(J\) is a finite set of
 distinct positive integers. Then
@@ -5030,7 +4987,7 @@ The finite-dimensional case of the next proposition then returns
 \(M(\operatorname{Aut}(A))=\operatorname{Aut}(A)\) itself, a compact group acting on itself by left
 translation.
 
-\begin{proposition}[Finite sums of simple unital AF algebras]\label{prop:un-finite-simple-sum}
+\begin{proposition}[Finite sums of simple unital AF algebras {\cite[Proposition~8.8]{LupiniUnital2026}}]\label{prop:un-finite-simple-sum}
 Let
 \[
  A=\bigoplus_{t=1}^s B_t^{m_t}
@@ -5067,6 +5024,33 @@ Proposition~\ref{prop:un-dynamical-inputs}\ref{item:un-dense-permanence}.
 It is open, and Proposition~\ref{prop:un-dynamical-inputs}\ref{item:un-kernel-principle} applies.
 \end{proof}
 
+\begin{theorem}[Lupini {\cite[Theorem~1.2]{LupiniUnital2026}}]\label{thm:lupini-af}
+\uses{prop:ea-normal, def:af-algebra, def:dimension-group, cor:af-automorphisms, cor:automorphisms-compacts}
+Let $A$ be a separable unital AF algebra with no nonzero finite-dimensional
+representations, and let $\Gamma_A$ be the group of automorphisms of the
+scaled dimension group $(K_0(A),K_0(A)^+,[1_A])$, with the topology of
+pointwise convergence. Then the closure of the group of inner automorphisms of
+$A$ is extremely amenable, and $M(\mathrm{Aut}(A))$ is $M(\Gamma_A)$ with
+$\mathrm{Aut}(A)$ acting through $\alpha\mapsto K_0(\alpha)$
+(Corollary~\ref{cor:af-automorphisms}). This applies to
+every infinite-dimensional simple separable unital AF algebra. The hypothesis
+on representations cannot be dropped: for the matrix algebra $M_d(\mathbb{C})$
+with $d\geq2$ the group $\Gamma_A$ is trivial, while $\mathrm{Aut}(A)$ is the
+nontrivial compact group $PU(d)$.
+\end{theorem}
+
+\begin{proof}
+\uses{thm:un-main-af, prop:un-finite-simple-sum}
+The first assertions, including the case of infinite-dimensional simple
+separable unital AF algebras, are Theorem~\ref{thm:un-main-af}. Let
+$A=M_d(\mathbb{C})$ with $d\geq2$. Its scaled dimension group is
+$(\mathbb{Z},\mathbb{Z}_{\geq0},d)$, whose only automorphism is the identity,
+so $\Gamma_A$ is trivial. Every automorphism of $M_d(\mathbb{C})$ is inner, so
+$\mathrm{Aut}(A)=PU(d)$, and Proposition~\ref{prop:un-finite-simple-sum}, with
+a single summand, gives $M(\mathrm{Aut}(A))\cong PU(d)$, which is not a
+point.
+\end{proof}
+
 \subsection{What remains for arbitrary separable unital AF automorphisms}
 \label{sec:un-af-gap}
 
@@ -5078,7 +5062,7 @@ groups, despite having many characters. At the other extreme,
 matrix algebras retain nontrivial compact inner groups.
 In general these behaviours occur over a nontrivial space of ideals.
 
-\begin{proposition}[A finite-dimensional obstruction in the kernel]\label{prop:un-fd-obstruction}
+\begin{proposition}[A finite-dimensional obstruction in the kernel {\cite[Proposition~9.1]{LupiniUnital2026}}]\label{prop:un-fd-obstruction}
 \uses{def:ea}
 If a unital AF algebra \(A\) has an irreducible representation
 \(\pi:A\to M_d\) with \(d\geq2\), then \(N_A=\overline{\operatorname{Inn}(A)}\)
@@ -5102,7 +5086,7 @@ Even this obstruction does not describe all residual dynamics of
 \(N_A\). A basic test class is a continuous matrix bundle over a
 zero-dimensional compact space.
 
-\begin{proposition}[The homogeneous AF test class]\label{prop:un-gauge}
+\begin{proposition}[The homogeneous AF test class {\cite[Proposition~9.2]{LupiniUnital2026}}]\label{prop:un-gauge}
 Let \(X\) be a nonempty compact metrizable zero-dimensional space
 and \(d\geq2\). For \(A=C(X,M_d)\), one has topological isomorphisms
 \[
