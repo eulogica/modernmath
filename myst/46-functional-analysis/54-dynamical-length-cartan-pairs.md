@@ -16,9 +16,8 @@ depend on the twist, and only on one sheet. The comparison yields exclusions of
 values on the scale for every separable unital C*-algebra, rigidity results for
 residually topologically principal Weyl groupoids, invariance under groupoid
 equivalence, and answers to two questions on cohomological lengths of groupoids
-({prf:ref}`rem-la-gcl-open-problems`). The preprint has not been refereed;
-its proofs are reproduced in
-[](#sec-proofs-dynamical-length-cartan-pairs).
+({prf:ref}`rem-la-gcl-open-problems`). The preprint has not been refereed; the results are proved below by its
+arguments.
 
 The cohomological lengths $\ell^1(G;\mathbb{R})$, $\ell^1(G;\mathbb{T})$ and
 $\ell^1_{\mathrm b}(G;\mathbb{R})$ of a groupoid are those of
@@ -78,445 +77,6 @@ the Weyl twist is unique up to isomorphism; the pair $(d,q)$ is the dynamical
 length $\ell(A)$ of $A$ ({prf:ref}`def-la-dynamical-length`). Tuples are
 compared coordinatewise.
 :::
-
-:::{prf:theorem} LogicArtificialis {cite}`LupiniCartanLength2026`
-:label: thm-la-dlc-comparison
-
-Let $\Sigma\to G$ be a twist over an effective locally compact Polish étale
-groupoid with compact unit space, and put $A=C^*_{\mathrm{r}}(G;\Sigma)$ and
-$D=C(G^{(0)})$.
-
-1. $\ell^1_{\mathrm b}(G;\mathbb{R})=\ell_{\operatorname{aut}}(A|D)$ and
-   $\ell^1(G;\mathbb{T})=\ell^D_{\operatorname{Aut}}(A)$.
-2. 
-   
-   $\ell^1_{\mathrm b}(G;\mathbb{R})\leq\ell^1(G;\mathbb{R})=\ell^1(G;\mathbb{T})
-     \leq\ell_{\operatorname{Aut}}(A|D)\leq\ell_{\operatorname{Aut}}(A)$
-   
-   , and
-   $\ell^1(G;\mathbb{T})=0$ if and only if $\ell^1(G;\mathbb{R})=0$, if and only if
-   $\ell^1_{\mathrm b}(G;\mathbb{R})=\ell^1(G;\mathbb{T})=0$.
-3. Either $\ell_{\operatorname{aut}}(A)=\ell^1_{\mathrm b}(G;\mathbb{R})$, or
-   $(\ell^1_{\mathrm b}(G;\mathbb{R}),\ell_{\operatorname{aut}}(A))=(0,1)$.
-4. At or below the first level the dynamical length is one of
-   
-   
-   $$
-     (0,0,0,0,0),\ (0,0,1,0,1),\ (0,0,1,\tfrac12,1),\
-     (0,\tfrac12,0,\tfrac12,\tfrac12),\ (0,\tfrac12,1,\tfrac12,1),\ (1,1,1,1,1),
-   $$
-   
-   
-   the first three when $\tau=0$, the next two when $\tau=\tfrac12$ and the last
-   when $\tau=1$; and the five coordinates exceed $1$ together.
-5. If $\ell^1(G;\mathbb{T})=L\geq1$, then $\ell(A,D)=(L,L,L,L,L)$.
-6. No coordinate of $\ell(A,D)$ is a nonzero limit ordinal, equals
-   $\tfrac12+\varepsilon$, or equals $\sigma+\tfrac12-\varepsilon$ for a countable
-   successor ordinal $\sigma$.
-
-In particular these conclusions hold for every separable unital Cartan pair,
-with $G$ its Weyl groupoid (Theorem 4.1 of {cite}`LupiniCartanLength2026`).
-:::
-
-:::{prf:proof}
-Items (1)–(6) are the assertions of
-{prf:ref}`thm-dlc-five-length-comparison`: (1) is
-{eq}`eq-dlc-five-length-dictionary`; (2) combines
-{eq}`eq-dlc-five-unconditional-cohomological-order`,
-{eq}`eq-dlc-five-length-automorphism-chain` and
-{eq}`eq-dlc-five-length-zero-endpoint`; (3) is
-{eq}`eq-dlc-five-length-derivation-alternative`; (4) is
-{eq}`eq-dlc-five-length-complete-low-table` with
-{eq}`eq-dlc-five-length-common-high-threshold`; (5) is
-{eq}`eq-dlc-five-length-high-equality`; and (6) is the last item of that
-theorem. For a separable unital Cartan pair $(A,D)$, Renault's theorem
-({prf:ref}`thm-renault-cartan`) identifies $(A,D)$ with
-$(C^*_{\mathrm r}(G;\Sigma),C(G^{(0)}))$ for its Weyl twist $\Sigma\to G$, where
-$G$ is second countable, locally compact, Hausdorff, topologically principal and
-étale, hence Polish and effective; its unit space, the spectrum of $D$, is compact
-because $D$ contains the unit of $A$.
-:::
-
-*Proof summary.* A bounded real cocycle $c$ on $G$ acts on the sections of
-the line bundle of the twist by multiplication by $ic$; this is a $*$-derivation
-vanishing on $D$, and the map $c\mapsto D_c$ identifies the bounded cocycles,
-the coboundaries and the norm closure of the coboundaries with
-$\operatorname{aut}(A|D)$, $\operatorname{inn}(A|D)$ and its closure, because $G$
-is effective. Multiplication by circle cocycles identifies $Z^1(G;\mathbb{T})$
-with $\operatorname{Aut}^D(A)$ as Polish groups, carrying $B^1(G;\mathbb{T})$ onto
-$\operatorname{Inn}^D(A)$. This gives (1). The remaining comparisons combine this
-dictionary with the relative comparison theorems for Cartan inclusions of
-{cite}`LupiniNormalizer2026` (the relative first dichotomy and the threshold above
-which relative and absolute lengths agree), the absolute comparison of derivation
-and automorphism lengths ({prf:ref}`thm-la-der-equality`), the comparison of
-coefficients ({prf:ref}`thm-la-gcl-coefficients`) and the zero–half
-equivalence ({prf:ref}`prop-la-gcl-zero-half`). The excluded values in (6)
-come from the same sources and from
-{prf:ref}`thm-la-dlc-successor-exclusion`. That all six quintuples in (4)
-occur is {prf:ref}`thm-la-dlc-small-values`.
-
-:::{prf:theorem} LogicArtificialis {cite}`LupiniCartanLength2026`
-:label: thm-la-dlc-small-values
-
-Each of the six quintuples of {prf:ref}`thm-la-dlc-comparison`(4) is the
-dynamical length of a nuclear Cartan pair with trivial twist. Let $D_2$ be the
-diagonal subalgebra of $M_2$, let $(A_{\mathrm{CAR}},D_{\mathrm{CAR}})$ be the CAR
-algebra with its canonical tensor-product diagonal, and let
-$(A_Y,D_Y)=(C(Y)\rtimes_\sigma\mathbb{Z}/2\mathbb{Z},C(Y))$ with $\sigma(x)=-x$, for
-$Y=[-1,1]$ or $Y=X_0=\{0\}\cup\{\pm1/n:n\geq1\}$. Then
-
-$$
-\begin{array}{ll}
-\ell(M_2,D_2)=(0,0,0,0,0), & \ell(A_{[-1,1]},D_{[-1,1]})=(0,0,1,0,1),\\
-\ell(A_{X_0},D_{X_0})=(0,0,1,\tfrac12,1), &
-\ell(A_{\mathrm{CAR}},D_{\mathrm{CAR}})=(0,\tfrac12,0,\tfrac12,\tfrac12),\\
-\ell(A_{\mathrm{CAR}}\oplus A_{[-1,1]},D_{\mathrm{CAR}}\oplus D_{[-1,1]})
-=(0,\tfrac12,1,\tfrac12,1), &
-\ell(\widetilde{c_0(\mathbb{N},M_2)},\widetilde{c_0(\mathbb{N},D_2)})=(1,1,1,1,1),
-\end{array}
-$$
-
-where the tilde denotes the unitisation
-(Theorem 4.2 and Table 2 of {cite}`LupiniCartanLength2026`).
-:::
-
-:::{prf:proof}
-This is {prf:ref}`thm-dlc-five-small-value-realization-rigidity` with
-[](#tab-dlc-small-value-realizations).
-:::
-
-*Proof summary.* The derivation and automorphism lengths of these algebras,
-absolute and relative, are computed in Propositions 7.13, 7.14
-and 7.15 of {cite}`LupiniNormalizer2026`. For the two reflection pairs the relative
-derivation and pointwise relative automorphism lengths vanish, so the dictionary
-of {prf:ref}`thm-la-dlc-comparison`(1) gives $\rho=\tau=0$. The quintuple
-$(0,\tfrac12,1,\tfrac12,1)$ comes from the direct-sum formula of
-{prf:ref}`prop-la-dlc-direct-sums`, and the last example has setwise and
-absolute automorphism lengths $1$, which the list of
-{prf:ref}`thm-la-dlc-comparison`(4) completes to $(1,1,1,1,1)$.
-
-:::{prf:theorem} LogicArtificialis {cite}`LupiniCartanLength2026`
-:label: thm-la-dlc-successor-exclusion
-
-Let $A$ be a separable unital C*-algebra and $\sigma$ a countable successor
-ordinal. Then $\ell_{\operatorname{aut}}(A)\neq\sigma+\tfrac12-\varepsilon$ and
-$\ell_{\operatorname{Aut}}(A)\neq\sigma+\tfrac12-\varepsilon$. Hence no coordinate
-of the dynamical length of a separable unital Cartan pair takes such a value,
-and neither does the real cohomological length of its Weyl groupoid
-(Theorem 5.1 of {cite}`LupiniCartanLength2026`).
-:::
-
-:::{prf:proof}
-This is {prf:ref}`thm-dlc-absolute-successor-exclusion` and {prf:ref}`cor-dlc-cartan-successor-exclusion`.
-:::
-
-*Proof summary.* By the absolute comparison
-({prf:ref}`thm-la-der-equality`) it suffices to treat the derivation length,
-and the case $\sigma=1$ was known (Corollary 8.5 of {cite}`LupiniDerivationLength2026`).
-The residual of the inner derivations has a scalar presentation by the gradients
-of continuous real functions on a compact metrizable space along a closed
-symmetric incidence relation (Proposition 9.20 and
-Lemma 9.21 of {cite}`LupiniDerivationLength2026`). The proof then works with such compact
-incidence ranges: a $\boldsymbol\Sigma^0_3$ obstruction for a Banach space
-continuously included in a Fréchet space, proved by a Vaught regularisation
-argument; compact graph separation, which produces this obstruction whenever the
-next incidence completion is proper; increasing countable families of compact
-relations for the canonical limit topologies; and additive relativisation at all
-canonical stages.
-
-:::{prf:proposition} LogicArtificialis {cite}`LupiniCartanLength2026`
-:label: prop-la-dlc-direct-sums
-
-For separable unital Cartan pairs $(A_1,D_1),\dots,(A_m,D_m)$,
-
-$$
-\ell\Bigl(\bigoplus_{j=1}^mA_j,\bigoplus_{j=1}^mD_j\Bigr)=\max_{1\leq j\leq m}\ell(A_j,D_j),
-$$
-
-the maximum being taken coordinatewise (Proposition 6.12 of {cite}`LupiniCartanLength2026`).
-:::
-
-:::{prf:proof}
-This is {prf:ref}`prop-dlc-five-universal-finite-sums`.
-:::
-
-*Proof summary.* The Weyl groupoid and twist of the sum are the disjoint
-unions of those of the summands, so the cocycle pairs and the derivation and
-automorphism pairs of the sum are finite products of those of the summands. The
-phantom length of a finite product is computed by an operation on the scale that
-agrees with the maximum except at lower fractional values, and these are excluded
-by {prf:ref}`thm-la-dlc-successor-exclusion`.
-
-:::{prf:corollary} LogicArtificialis {cite}`LupiniCartanLength2026`
-:label: cor-la-dlc-twist-rigidity
-
-Let $G$ be an effective locally compact Polish étale groupoid with compact unit
-space, and for a twist $\Sigma\to G$ write
-$\ell(C^*_{\mathrm r}(G;\Sigma),C(G^{(0)}))=(\rho,\tau,d_\Sigma,p_\Sigma,q_\Sigma)$.
-Then $d_\Sigma$ and $q_\Sigma=\max\{d_\Sigma,\tau\}$ do not depend on $\Sigma$, so
-the four coordinates $(\rho,\tau,d_\Sigma,q_\Sigma)$ depend only on $G$. The
-coordinate $p_\Sigma$ equals $\tau$ unless $(\tau,d_\Sigma,q_\Sigma)=(0,1,1)$, in
-which case it is $0$ or $\tfrac12$. Moreover $C^*_{\mathrm r}(G;\Sigma)$ has
-continuous trace for some twist if and only if $G$ is proper and principal, if and
-only if it has continuous trace for every twist
-(Corollary 4.14 of {cite}`LupiniCartanLength2026`).
-:::
-
-:::{prf:proof}
-These are the assertions
-{eq}`eq-dlc-five-geometric-absolute-automorphism-formula`,
-{eq}`eq-dlc-five-four-twist-independent-coordinates`,
-{eq}`eq-dlc-five-only-twist-sensitive-sheets` and
-{eq}`eq-dlc-five-continuous-trace-twist-independence` of
-{prf:ref}`cor-dlc-five-zero-derivation-twist-rigidity`, together with the
-statement there that $p_\Sigma=\tau$ outside the displayed sheet.
-:::
-
-*Proof summary.* When the derivation length is $0$, the groupoid splits into
-a proper principal part and finitely many minimal parts on which every twisted
-algebra is simple and unital, and this geometric decomposition does not refer to
-the twist; when it is positive, the comparison theorem expresses it through $\rho$.
-Proper principal groupoids are amenable, so full and reduced twisted algebras
-agree and have continuous trace, while continuous trace forces properness. The
-remaining coordinates are then read off the list in
-{prf:ref}`thm-la-dlc-comparison`(4).
-
-:::{prf:proposition} LogicArtificialis {cite}`LupiniCartanLength2026`
-:label: prop-la-dlc-twist-dependence
-
-There are a compact metrizable, effective, amenable Hausdorff étale groupoid $G$
-and a twist $\Sigma_L\to G$ such that, with $D=C(G^{(0)})$,
-
-$$
-\ell(C^*_{\mathrm r}(G;\Sigma_L),D)=(0,0,1,0,1),\qquad
-\ell(C^*_{\mathrm r}(G),D)=(0,0,1,\tfrac12,1)
-$$
-
-(Proposition 6.28 of {cite}`LupiniCartanLength2026`). Thus the exceptional sheet of
-{prf:ref}`cor-la-dlc-twist-rigidity` occurs.
-:::
-
-:::{prf:proof}
-This is {prf:ref}`prop-dlc-twist-dependent-setwise-length`; its two
-quintuples lie on the sheet $(\tau,d,q)=(0,1,1)$ and differ in the coordinate $p$.
-:::
-
-*Proof summary.* Let $Y$ be the real projective plane and
-$S=\{0\}\cup\{\pm1/n:n\geq1\}$, and let $G$ be the transformation groupoid of the
-action of $\mathbb{Z}/2\mathbb{Z}$ on $Y\times S$ by $(y,x)\mapsto(y,-x)$. The twist
-$\Sigma_L$ is built from the Hermitian line bundle $L$ on $Y$ obtained from the
-trivial bundle on the sphere by the antipodal identification $(z,w)\sim(-z,-w)$;
-its square is trivial, but it has no nowhere-zero continuous section. For this
-reason every unitary normaliser of $D$ in $C^*_{\mathrm r}(G;\Sigma_L)$ lies in
-$D$, so the setwise relative inner automorphisms coincide with the pointwise ones,
-which form a closed subgroup, and $p=0$. For the trivial twist, automorphisms that
-flip infinitely many of the pairs $\{1/n,-1/n\}$ are limits of inner ones without
-being inner, and $p=\tfrac12$. The other coordinates are computed directly.
-
-:::{prf:corollary} LogicArtificialis {cite}`LupiniCartanLength2026`
-:label: cor-la-dlc-residual-collapse
-
-Let $G$ be a residually topologically principal locally compact Polish étale
-groupoid with compact unit space. For every twist $\Sigma\to G$, writing
-$\ell(C^*_{\mathrm r}(G;\Sigma),C(G^{(0)}))=(\rho,\tau,d,p,q)$, one has $\rho=d$
-and $\tau=p=q$; at or below the first level the dynamical length is
-$(0,0,0,0,0)$, $(0,\tfrac12,0,\tfrac12,\tfrac12)$ or $(1,1,1,1,1)$, and if $d>0$
-all five coordinates agree. No exactness hypothesis is needed, and the dynamical
-length does not depend on the twist (Corollary 4.37 of {cite}`LupiniCartanLength2026`).
-:::
-
-:::{prf:proof}
-This is {prf:ref}`cor-dlc-five-length-principal-inner-exact`.
-:::
-
-*Proof summary.* By {prf:ref}`thm-la-dlc-comparison` the only possible
-failure of $\rho=d$ is $(\rho,d)=(0,1)$. If $\rho=0$, the geometric decomposition
-of a residually topologically principal groupoid with vanishing bounded cohomology
-into a compact principal part and finitely many minimal parts makes every twisted
-algebra a finite direct sum of a unital continuous-trace algebra and simple unital
-algebras, so all its derivations are inner and $d=0$. The list of
-{prf:ref}`thm-la-dlc-comparison`(4) then gives the rest.
-
-:::{prf:corollary} LogicArtificialis {cite}`LupiniCartanLength2026`
-:label: cor-la-dlc-outer-vanishing
-
-Let $G$ be as in {prf:ref}`cor-la-dlc-residual-collapse`, let $\Omega\to G$ be
-a twist, and put $A=C^*_{\mathrm r}(G;\Omega)$ and $D=C(G^{(0)})$. The following
-are equivalent: $\ell^1_{\mathrm b}(G;\mathbb{R})=0$; every derivation of $A$ is
-inner; every derivation of $A$ vanishing on $D$ is inner;
-$\ell^D_{\operatorname{Aut}}(A)\leq\tfrac12$; $\ell_{\operatorname{Aut}}(A|D)\leq\tfrac12$;
-$\ell_{\operatorname{Aut}}(A)\leq\tfrac12$; $\operatorname{Inn}^D(A)$ is a
-$\boldsymbol\Sigma^0_3$ subset of $\operatorname{Aut}^D(A)$; the pair $(A,D)$ does
-not have the diagonal Akemann–Pedersen–Elliott property of
-Definition 6.5 of {cite}`LupiniNormalizer2026`. Moreover
-$\ell_{\operatorname{aut}}(A|D)=\ell_{\operatorname{aut}}(A)=\ell^1_{\mathrm b}(G;\mathbb{R})$
-(Corollary 4.38 of {cite}`LupiniCartanLength2026`). This answers
-(Problem 7.18 of {cite}`LupiniNormalizer2026`), which asked whether these equivalences
-hold without an exact reference twist.
-:::
-
-:::{prf:proof}
-This is {prf:ref}`cor-dlc-five-residual-exact-witness-outer-vanishing`: the
-condition $\operatorname{out}(A)=0$ says that every derivation of $A$ is inner,
-since every derivation of a C*-algebra is a combination of two $*$-derivations,
-and $\operatorname{out}(A|D)=0$ says the same of the derivations vanishing on $D$.
-:::
-
-*Proof summary.* The dictionary of
-{prf:ref}`thm-la-dlc-comparison`(1) and {prf:ref}`cor-la-dlc-residual-collapse`
-give $\ell_{\operatorname{aut}}(A|D)=\ell^1_{\mathrm b}(G;\mathbb{R})=\ell_{\operatorname{aut}}(A)$
-and $\ell^D_{\operatorname{Aut}}(A)=\ell^1(G;\mathbb{T})=\ell_{\operatorname{Aut}}(A|D)
-=\ell_{\operatorname{Aut}}(A)$. The relative first dichotomy for Cartan inclusions
-(Theorem 5.21 of {cite}`LupiniNormalizer2026`) identifies the vanishing of
-$\operatorname{out}(A|D)$ with the bounds by $\tfrac12$. If
-$\operatorname{out}(A|D)\neq0$ the pair has the diagonal APE property
-(Proposition 6.13 of {cite}`LupiniNormalizer2026`), and the diagonal APE property forces
-$\ell^D_{\operatorname{Aut}}(A)\geq1$ and prevents $\operatorname{Inn}^D(A)$ from being
-$\boldsymbol\Sigma^0_3$ (Proposition 6.9 of {cite}`LupiniNormalizer2026`).
-
-:::{prf:theorem} LogicArtificialis {cite}`LupiniCartanLength2026`
-:label: thm-la-dlc-categorical-invariance
-
-Let $G$ and $H$ be locally compact Polish groupoids, and suppose there are
-continuous functors $F\colon G\to H$ and $K\colon H\to G$ with continuous natural
-isomorphisms $\operatorname{id}_G\Rightarrow KF$ and $\operatorname{id}_H\Rightarrow FK$.
-Then $\ell^1(G;\mathbb{R})=\ell^1(H;\mathbb{R})$ and
-$\ell^1(G;\mathbb{T})=\ell^1(H;\mathbb{T})$, and if both unit spaces are compact,
-$\ell^1_{\mathrm b}(G;\mathbb{R})=\ell^1_{\mathrm b}(H;\mathbb{R})$. If moreover $G$
-and $H$ are effective and étale, then for all twists $\Sigma\to G$ and
-$\Omega\to H$ the associated Cartan pairs have the same coordinates $\rho$,
-$\tau$, $d$, $q$, and the same dynamical length unless
-$(\tau,d,q)=(0,1,1)$ for both; this exception disappears if $G$ and $H$ are
-residually topologically principal (Theorem 6.21 of {cite}`LupiniCartanLength2026`).
-:::
-
-:::{prf:proof}
-This is {prf:ref}`thm-dlc-five-categorical-equivalence-invariance`.
-:::
-
-*Proof summary.* Pullback along $F$ and $K$ maps cocycles to cocycles and
-coboundaries to coboundaries, and the natural isomorphisms provide explicit
-potentials showing that the composites act as the identity on cohomology. The
-resulting isomorphisms of groups with a Polish cover preserve phantom lengths.
-The statements on Cartan pairs follow from
-{prf:ref}`cor-la-dlc-twist-rigidity` and {prf:ref}`cor-la-dlc-residual-collapse`.
-
-:::{prf:corollary} LogicArtificialis {cite}`LupiniCartanLength2026`
-:label: cor-la-dlc-morita-kakutani
-
-The conclusions of {prf:ref}`thm-la-dlc-categorical-invariance` hold for locally
-compact Polish ample groupoids that are Morita equivalent, Kakutani equivalent or
-weakly Kakutani equivalent in the sense of Theorem 3.12 of {cite}`FarsiKumjianPaskSims2019`
-(Corollary 6.25 of {cite}`LupiniCartanLength2026`).
-:::
-
-:::{prf:proof}
-This is {prf:ref}`cor-dlc-five-morita-kakutani-invariance`.
-:::
-
-*Proof summary.* By Theorem 3.12 of {cite}`FarsiKumjianPaskSims2019` the two
-groupoids have isomorphic reductions $G|_U\cong H|_V$ to full clopen subsets of
-their unit spaces. For an ample groupoid, reduction to a full open subset of the
-unit space preserves the cohomology and, under the hypotheses of the
-theorem, the dynamical length, and
-{prf:ref}`thm-la-dlc-categorical-invariance` applies to the isomorphism of the
-reductions. Residual topological principality is preserved by groupoid
-equivalence (Theorem 3.4(ii) of {cite}`VanWykWilliams2024`).
-
-:::{prf:corollary} LogicArtificialis {cite}`LupiniCartanLength2026`
-:label: cor-la-dlc-no-lower-pair
-
-No locally compact Polish groupoid $G$ with compact unit space has
-$(\ell^1_{\mathrm b}(G;\mathbb{R}),\ell^1(G;\mathbb{T}))=(\tfrac32,\tfrac32-\varepsilon)$
-(Corollary 7.2 of {cite}`LupiniCartanLength2026`).
-:::
-
-*Proof summary.* Since $\ell^1(G;\mathbb{R})=\ell^1(G;\mathbb{T})$
-({prf:ref}`thm-la-gcl-coefficients`), the value $\tfrac32-\varepsilon$ makes the
-real coboundaries a $\boldsymbol\Sigma^0_3$ subset of the cocycles. The norms of
-coboundaries on an increasing sequence of compact sets of arrows are the norms of
-gradients along compact incidence relations on the unit space, and the incidence
-theorem behind {prf:ref}`thm-la-dlc-successor-exclusion` shows that a
-$\boldsymbol\Sigma^0_3$ space of coboundaries is closed in the bounded cocycles for
-the uniform norm, which forces $\ell^1_{\mathrm b}(G;\mathbb{R})\leq1$.
-
-:::{prf:theorem} LogicArtificialis {cite}`LupiniCartanLength2026`
-:label: thm-la-dlc-exceptional-pair
-
-There is a locally compact Polish principal groupoid $G$ with unit space
-$\mathbb{R}/\mathbb{Z}$ and nonopen source map such that
-$H^1_{\mathrm b}(G;\mathbb{R})\cong\mathbb{R}$ and the real coboundaries are the
-difference of two $G_\delta$ subsets of the real cocycles but not an $F_\sigma$
-subset; consequently
-
-$$
-\bigl(\ell^1_{\mathrm b}(G;\mathbb{R}),\ell^1(G;\mathbb{R}),\ell^1(G;\mathbb{T})\bigr)
-=(1,\tfrac12+\varepsilon,\tfrac12+\varepsilon)
-$$
-
-(Theorem 7.14 of {cite}`LupiniCartanLength2026`). By
-{prf:ref}`thm-la-gcl-open-source` such a groupoid cannot have an open source
-map, so it is not the Weyl groupoid of a Cartan pair.
-:::
-
-:::{prf:proof}
-The construction is {prf:ref}`thm-dlc-op-thm-exceptional-pair-realization`;
-$D(\boldsymbol\Pi^0_2)$ is the class of differences of two $G_\delta$ sets and
-$\boldsymbol\Sigma^0_2$ the class of $F_\sigma$ sets. By
-{prf:ref}`thm-la-gcl-open-source` the pair
-$(\ell^1_{\mathrm b}(G;\mathbb{R}),\ell^1(G;\mathbb{T}))=(1,\tfrac12+\varepsilon)$
-does not occur when the source map is open, and the Weyl groupoid of a Cartan pair
-is étale, so its source map is open.
-:::
-
-*Proof summary.* The groupoid is the orbit equivalence relation of an
-irrational rotation of the circle, with the usual topology on the unit space but a
-finer topology on the arrows of each length $n$, obtained by splitting them at a
-finite set of points that depends on $n$; this makes the source map nonopen. Its bounded real cohomology is spanned by one cocycle, the
-coboundaries are uniformly closed in the bounded cocycles, which gives
-$\ell^1_{\mathrm b}=1$, and an exact computation of the Borel class of the
-coboundaries in the cocycles gives the value $\tfrac12+\varepsilon$.
-
-:::{prf:remark}
-:label: rem-la-dlc-af
-
-Every value $L>1$ of the scale not excluded by
-{prf:ref}`thm-la-dlc-comparison`(6) is the common value of all five
-coordinates of the dynamical length of a separable unital Cartan pair, already
-with trivial twist and principal amenable Weyl groupoid: standard AF diagonals of
-$2$-subhomogeneous AF algebras realise every countable successor ordinal and,
-over every nonzero countable ordinal $\mu$, both $\mu+\tfrac12$ and
-$\mu+\tfrac12+\varepsilon$ (Remark 6.27 of {cite}`LupiniCartanLength2026`)
-({prf:ref}`thm-la-afs-spectrum` and {prf:ref}`thm-la-afs-realizations`).
-[](#sec-dynamical-spectra-af) computes all the dynamical spectra of AF
-algebras and their Cartan pairs.
-:::
-
-(sec-proofs-dynamical-length-cartan-pairs)=
-## Proofs: dynamical length of Cartan pairs
-
-This subsection and the six that follow reproduce, from the preprint of LogicArtificialis
-{cite}`LupiniCartanLength2026` in its version of 13 October 2026, the proofs of the results
-stated above. The text is that of the preprint, with British spelling: its sections appear
-as subsections, its macros are expanded and its labels renamed, and its introduction,
-which contains no proofs, is left out. Two remarks that refer to other preprints of
-LogicArtificialis cite them by their versions posted on Zenodo. The preprint has not been
-refereed. Each result stated above is proved under its statement, from those of the
-preprint. One result of the preprint is {prf:ref}`cor-la-dlc-no-lower-pair`, which is
-not stated again: the proof that the preprint gives of it is its proof. As the
-encyclopaedia requires every result to be proved or sourced, the sources of
-{prf:ref}`lem-dlc-airomorphism-transfer` and {prf:ref}`lem-dlc-additive-coefficients` and of
-{prf:ref}`thm-dlc-relative-first-dichotomy`
-and {prf:ref}`thm-dlc-cartan-refined-half-exclusion`, which the preprint names in its text, are
-named in their headers. So that no result depends on itself through others, two results
-that the preprint states with consequences of later results are split: the consequences
-of {prf:ref}`thm-dlc-absolute-successor-exclusion` for Cartan pairs form
-{prf:ref}`cor-dlc-cartan-successor-exclusion`, and the pairs realising the values of
-{prf:ref}`thm-dlc-effective-low-endpoint` form
-{prf:ref}`cor-dlc-effective-low-pairs`; and
-{prf:ref}`thm-dlc-five-length-comparison` leaves to
-{prf:ref}`thm-dlc-five-small-value-realization-rigidity`, which follows it, the
-realisation of the values in its table.
 
 (sec-dlc-part-two-input)=
 ## Background, notation, and imported results
@@ -980,7 +540,6 @@ $$
 \ell_{\mathrm{aut}}(A|D)\leq\ell_{\mathrm{Aut}}^D(A) \leq\ell_{\mathrm{Aut}
 }(A|D).
 $$ (eq-dlc-cartan-unconditional-forward-comparison)
-
 :::
 
 The exclusion of $\tfrac32-\varepsilon$ in
@@ -1117,13 +676,10 @@ $\omega_1^{\mathrm{Ph}}$:
 $$
  \ell^1(G;\mathbb R)=\ell^1(G;\mathbb T).
 $$
-
 :::
 
 (sec-dlc-cohomological-dictionary)=
 ## The cocycle–operator-algebra dictionary
-
- 
 
 (sec-dlc-cohomological-identifications)=
 ### The two cohomological identifications
@@ -1138,7 +694,7 @@ $$
 The next two propositions prove, uniformly over the twist, the covered-pair
 identifications used throughout the paper.
 
-:::{prf:proposition} Cohomology and relative derivations
+:::{prf:proposition} Cohomology and relative derivations, Proposition 3.1 of {cite}`LupiniCartanLength2026`
 :label: prop-dlc-cohomological
 
 For a continuous function $c:G\to\mathbb{R}$,
@@ -1174,8 +730,6 @@ Then the following hold.
    $$
    D_c=\operatorname{ad}(ib)\quad\Longleftrightarrow\quad c=\partial b.
    $$
-   
-   
 3. If $G$ is effective, then $c\mapsto D_c$ is a Banach-space isomorphism
    
    
@@ -1208,27 +762,18 @@ Then the following hold.
    $$
    \operatorname{Ph}^0H_{\mathrm{b}}^1(G;\mathbb{R}) \cong \operatorname{Ph}^{1}\operatorname{out}(A|D).
    $$
-   
-   
 4. If $G$ is effective, then
    
    
    $$
    \ell_{\mathrm{aut}}(A|D)=\ell_{\mathrm{b}}^1(G;\mathbb{R}).
    $$ (eq-dlc-cohomological-relative-derivation-length)
-   
-   
-   Moreover, this length is greater than $1$ if and only if 
-   
-   $\ell^1(G;\mathbb{R}
-   )>1$
-   
-   , and in that case the two lengths are equal.
 
+   Moreover, this length is greater than $1$ if and only if $\ell^1(G;\mathbb{R}
+   )>1$, and in that case the two lengths are equal.
 :::
 
 :::{prf:proof}
-
 For $f,g\in C_c(G,L)$, the Leibniz identity for $D_c$ is equivalent,
 fibrewise, to 
 
@@ -1287,7 +832,7 @@ from {prf:ref}`lem-dlc-additive-coefficients` and Theorem 4.3 of {cite}`LupiniGr
 of an étale groupoid is open.
 :::
 
-:::{prf:proposition} Cohomology and pointwise relative automorphisms
+:::{prf:proposition} Cohomology and pointwise relative automorphisms, Proposition 3.2 of {cite}`LupiniCartanLength2026`
 :label: prop-dlc-cohomological-circle
 
 For a continuous function $\sigma:G\to
@@ -1312,8 +857,6 @@ Then the following hold.
    \|\sigma-\tau\|_\infty \leq\|\alpha_\sigma-\alpha_\tau\|_{\mathcal{B}(A)}
    \leq2\|\sigma-\tau\|_\infty.
    $$ (eq-dlc-twisted-circle-uniform-norms)
-   
-   
 2. For $\sigma\in Z^1(G;\mathbb{T})$ and $u\in U(D)$,
    
    
@@ -1321,8 +864,6 @@ Then the following hold.
    \alpha_\sigma=\operatorname{Ad}(u) \quad\Longleftrightarrow\quad
    \sigma=\partial^\times u.
    $$
-   
-   
 3. If $G$ is effective, then
    
    
@@ -1343,21 +884,15 @@ Then the following hold.
    $$
    H^1(G;\mathbb{T})\cong\operatorname{Out}^{D}(A).
    $$
-   
-   
 4. If $G$ is effective, then
    
    
    $$
    \ell_{\mathrm{Aut}}^{D}(A)=\ell^1(G;\mathbb{T}).
    $$ (eq-dlc-cohomological-relative-automorphism-length)
-   
-   
-
 :::
 
 :::{prf:proof}
-
 Multiplicativity on $C_c(G,L)$ is equivalent, by the same bisection test as
 above, to $\sigma(\alpha\beta)=\sigma(\alpha)\sigma(\beta)$. A circle-valued
 cocycle is $1$ on units and satisfies $\sigma(\gamma^{-1})=\overline{
@@ -1402,7 +937,7 @@ filtration of phantom subgroups and yields (4).
 These identifications immediately give their twist-uniform consequences at
 the level of the covered pairs.
 
-:::{prf:corollary} Twist independence of the pointwise covered pairs
+:::{prf:corollary} Twist independence of the pointwise covered pairs, Corollary 3.3 of {cite}`LupiniCartanLength2026`
 :label: cor-dlc-five-pointwise-covered-pair-twist-independence
 
 Let $G$ be an
@@ -1498,7 +1033,7 @@ u_\Sigma:\operatorname{Aut}(G)_{[\Sigma]}\longrightarrow \operatorname{Homeo}
 (G^{(0)}),\qquad \Phi\longmapsto\Phi^{(0)}.
 $$
 
-:::{prf:proposition} Twisted Weyl extensions
+:::{prf:proposition} Twisted Weyl extensions, Proposition 3.4 of {cite}`LupiniCartanLength2026`
 :label: prop-dlc-twisted-weyl-extensions
 
 Let $[[G]]_\Sigma$ be the image of $
@@ -1546,8 +1081,6 @@ O $ for which $L_\Sigma|_O$ admits a continuous unit-norm section. Then:
    1\longrightarrow H^1(G;\mathbb{T}) \longrightarrow\operatorname{Out}(A|D)
    \longrightarrow\operatorname{Aut}(G)_{[\Sigma]}/[[G]]_\Sigma \longrightarrow1.
    $$ (eq-dlc-twisted-weyl-outer)
-   
-   
 4. Inclusion induces a canonical bijective airomorphism
    
    
@@ -1555,14 +1088,11 @@ O $ for which $L_\Sigma|_O$ admits a continuous unit-norm section. Then:
    \frac{\operatorname{Ph}^{1}Z^1(G;\mathbb{T})}{B^1(G;\mathbb{T})} \cong \frac{\operatorname{Ph
    }^{1}\operatorname{Aut}(A|D)}{\operatorname{Inn}(A|D)}.
    $$ (eq-dlc-twisted-uniform-first-sheet)
-   
-   
 
 No splitting is asserted for a general twist.
 :::
 
 :::{prf:proof}
-
 Taylor's twisted Weyl reconstruction identifies $\operatorname{Aut}(A|D)$ with
 $\operatorname{Aut}(\Sigma;G)$ (Theorem 5.10 of {cite}`Taylor2025`); see also
 Theorem 2.1.16 of {cite}`Komura2026`. The surjection
@@ -1618,7 +1148,7 @@ The second isomorphism theorem, using $K$ as a homomorphic lift, gives
 {eq}`eq-dlc-twisted-uniform-first-sheet`.
 :::
 
-:::{prf:corollary} Trivial-twist Weyl decomposition
+:::{prf:corollary} Trivial-twist Weyl decomposition, Corollary 3.5 of {cite}`LupiniCartanLength2026`
 :label: cor-dlc-trivial-twist-weyl-decomposition
 
 Suppose that the twist is
@@ -1668,8 +1198,6 @@ Then:
    $$
    \Psi^{-1}(\operatorname{Inn}(A|D))=[[G]]\ltimes B^1(G;\mathbb{T}).
    $$ (eq-dlc-weyl-inner-pair)
-   
-   
 3. The group $[[G]]$ is countable and normal in $\operatorname{Aut}(G)$ and acts
    trivially on $H^1(G;\mathbb{T})$. There is a split exact sequence of groups
    with a Polish cover, whose structural maps are airomorphisms,
@@ -1691,7 +1219,6 @@ Then:
    
    
    as groups with a Polish cover.
-
 :::
 
 :::{prf:proof}
@@ -1754,7 +1281,7 @@ the circle-valued cohomological length, equivalently the pointwise relative
 automorphism length, is not formally the same invariant as the phantom
 length of $\operatorname{Out}(A|D)$.
 
-:::{prf:lemma} Countable extension sheets
+:::{prf:lemma} Countable extension sheets, Lemma 3.6 of {cite}`LupiniCartanLength2026`
 :label: lem-dlc-countable-discrete-sheets
 
 Let $Z\triangleleft P$ be an abelian
@@ -1830,7 +1357,7 @@ induction proves the assertion. The final semidirect-product formula is
 immediate.
 :::
 
-:::{prf:proposition} Twisted and split sheetwise filtrations of phantom subgroups
+:::{prf:proposition} Twisted and split sheetwise filtrations of phantom subgroups, Proposition 3.7 of {cite}`LupiniCartanLength2026`
 :label: prop-dlc-effective-sheetwise-solecki-tower
 
 Let $\Sigma\to G$ be a twist
@@ -1856,8 +1383,7 @@ s_\gamma^{\mathcal{N}}(\mathcal{P}) =\mathcal{N}\,s_\gamma^{\mathcal{B}}(
 \mathcal{Z}),
 $$ (eq-dlc-twisted-sheetwise-solecki-tower)
 
-where $\mathcal{Z}$ is identified with $Z^1(G;\mathbb{T})$ by Proposition 
-{prf:ref}`prop-dlc-cohomological-circle`. The canonical topology is the topological
+where $\mathcal{Z}$ is identified with $Z^1(G;\mathbb{T})$ by {prf:ref}`prop-dlc-cohomological-circle`. The canonical topology is the topological
 sum of the sheets indexed by the discrete countable group $[[G]]_\Sigma$.
 Moreover,
 
@@ -1932,11 +1458,9 @@ p=
 \tfrac12, & \tau=0\text{ and }[[G]]\text{ is not closed in } \operatorname{Aut}(G).
 \end{cases}
 $$ (eq-dlc-effective-setwise-pointwise-exact-length)
-
 :::
 
 :::{prf:proof}
-
 By {prf:ref}`prop-dlc-twisted-weyl-extensions`, $\mathcal{Z}$ is an
 abelian closed normal subgroup of $\mathcal{P}$, $\mathcal{B}=\mathcal{N}\cap
 \mathcal{Z}$, and 
@@ -2014,7 +1538,7 @@ but not closed and so has exact length $\tfrac12$. This proves
 (sec-dlc-operator-consequences-of-the-cohomological-comparisons)=
 ### Operator consequences of the cohomological comparisons
 
-:::{prf:corollary} Twist-uniform operator closed-range criteria
+:::{prf:corollary} Twist-uniform operator closed-range criteria, Corollary 3.8 of {cite}`LupiniCartanLength2026`
 :label: cor-dlc-five-twist-uniform-operator-closed-range
 
 Let $G$ be an effective
@@ -2054,7 +1578,6 @@ Under conditions (a)–(e),
 $$
 \operatorname{out}(A_\Omega|D)=0 \qquad\text{for every twist }\Omega\to G.
 $$
-
 :::
 
 :::{prf:proof}
@@ -2069,14 +1592,13 @@ for every twist $\Omega$. Thus conditions (2)–(4) are
 equivalent, and Theorem 3.22 of {cite}`LupiniGroupoidLength2026` identifies them with
 condition (1).
 
-The same dictionary identifies conditions (a) and (b) with 
-$\ell^1(G;\mathbb{T})=0$. (Theorem 3.6 and Proposition 3.23 of {cite}`LupiniGroupoidLength2026`) give the remaining
-equivalences and also give $H_{\mathrm{b}}^1(G;\mathbb{R})=0$. Proposition 
-{prf:ref}`prop-dlc-cohomological`(3) then yields $\operatorname{out}(A_\Omega|D)=0$ for every
+The same dictionary identifies conditions (a) and (b) with
+$\ell^1(G;\mathbb{T})=0$. Theorem 3.6 and Proposition 3.23 of {cite}`LupiniGroupoidLength2026` give the remaining
+equivalences and also give $H_{\mathrm{b}}^1(G;\mathbb{R})=0$. {prf:ref}`prop-dlc-cohomological`(3) then yields $\operatorname{out}(A_\Omega|D)=0$ for every
 twist.
 :::
 
-:::{prf:proposition} Outer bounded cocycles and diagonal APE
+:::{prf:proposition} Outer bounded cocycles and diagonal APE, Proposition 3.9 of {cite}`LupiniCartanLength2026`
 :label: prop-dlc-uniformly-outer-cohomological-lower-bounds
 
 Let $G$ be an
@@ -2163,7 +1685,7 @@ Theorem 3.42 and Corollary 4.6 of {cite}`LupiniGroupoidLength2026`.
 For effective étale groupoids the Cartan dictionary also identifies
 the corresponding relative operator conditions.
 
-:::{prf:theorem} The effective low endpoint
+:::{prf:theorem} The effective low endpoint, Theorem 3.10 of {cite}`LupiniCartanLength2026`
 :label: thm-dlc-effective-low-endpoint
 
 Let $G$ be an effective locally compact
@@ -2217,11 +1739,9 @@ below $1$ is one of
 $$
 (0,0),\qquad(0,\tfrac12).
 $$ (eq-dlc-value-effective-low-candidates)
-
 :::
 
 :::{prf:proof}
-
 Fix an arbitrary twist $\Omega\to G$. {prf:ref}`prop-dlc-cohomological`
 and {prf:ref}`prop-dlc-cohomological-circle` identify $\rho$ with $\ell_{\mathrm{aut}
 }(A_\Omega|D)$ and $\tau$ with $\ell_{\mathrm{Aut}}^{D}(A_\Omega) $. Hence
@@ -2246,7 +1766,7 @@ comparison {eq}`eq-dlc-cartan-unconditional-forward-comparison` gives $
 {eq}`eq-dlc-value-effective-low-candidates`.
 :::
 
-:::{prf:corollary} Both low pairs occur
+:::{prf:corollary} Both low pairs occur, Theorem 3.10 of {cite}`LupiniCartanLength2026`
 :label: cor-dlc-effective-low-pairs
 
 Let $G$, $\rho$ and $\tau$ be as in {prf:ref}`thm-dlc-effective-low-endpoint`. If $G$ is
@@ -2267,8 +1787,6 @@ bounded-cocycle theorem and the coefficient comparison, independently of
 (sec-dlc-five-length-comparison)=
 ## The dynamical-length comparison theorem
 
- 
-
 (sec-dlc-universal-comparison-and-recovery-formulas)=
 ### Universal comparison and recovery formulas
 
@@ -2288,7 +1806,7 @@ $$
 \ell(A,D)=(0,\tfrac12,0,\tfrac12,\tfrac12).
 $$
 
-:::{prf:theorem} Complete dynamical-length comparison
+:::{prf:theorem} Complete dynamical-length comparison, Theorem 4.1 of {cite}`LupiniCartanLength2026`
 :label: thm-dlc-five-length-comparison
 
 Let $\Sigma\to G$ be a twist over an
@@ -2347,8 +1865,6 @@ Then the following assertions hold.
    \ell_{\mathrm{Ph}}\bigl(\operatorname{Out}(A\ddagger D)\bigr) =\ell^{1}(G;\mathbb{T}
    ).
    $$ (eq-dlc-five-length-intermediate-relative)
-   
-   
 2. Independently of the size of the lengths,
    
    
@@ -2391,17 +1907,13 @@ Then the following assertions hold.
    
    
    $$
-   \begin{gathered}
    \ell_{\mathrm{b}}^{1}(G;\mathbb{R})>1 \quad\Longleftrightarrow\quad
    \ell^{1}(G;\mathbb{T}
    )>1 \\
    \Longleftrightarrow\quad \ell_{\mathrm{aut}}(A)>1
    \quad\Longleftrightarrow\quad \ell_{\mathrm{Aut}}(A|D)>1
    \quad\Longleftrightarrow\quad \ell_{\mathrm{Aut}}(A)>1.
-   \end{gathered}
    $$ (eq-dlc-five-length-common-high-threshold)
-   
-   
 3. At or below the first level, the following are the exhaustive forced
    alternatives for the dynamical length:
    
@@ -2464,13 +1976,9 @@ Then the following assertions hold.
    \alpha+\tfrac12+\varepsilon,\alpha+\tfrac12+\varepsilon,
    \alpha+\tfrac12+\varepsilon,\alpha+\tfrac12+\varepsilon).
    $$ (eq-dlc-five-length-high-refined-collapse)
-   
-   
-
 :::
 
 :::{prf:proof}
-
 {prf:ref}`prop-dlc-cohomological` and {prf:ref}`prop-dlc-cohomological-circle`
 give {eq}`eq-dlc-five-length-dictionary`. First,
 {eq}`eq-dlc-cartan-unconditional-forward-comparison` gives $\rho\leq\tau$.
@@ -2593,13 +2101,83 @@ entries equal. This proves
 {eq}`eq-dlc-five-length-high-refined-collapse`.
 :::
 
+:::{prf:theorem} LogicArtificialis, Theorem 4.1 of {cite}`LupiniCartanLength2026`
+:label: thm-la-dlc-comparison
+
+Let $\Sigma\to G$ be a twist over an effective locally compact Polish étale
+groupoid with compact unit space, and put $A=C^*_{\mathrm{r}}(G;\Sigma)$ and
+$D=C(G^{(0)})$.
+
+1. $\ell^1_{\mathrm b}(G;\mathbb{R})=\ell_{\operatorname{aut}}(A|D)$ and
+   $\ell^1(G;\mathbb{T})=\ell^D_{\operatorname{Aut}}(A)$.
+2. $\ell^1_{\mathrm b}(G;\mathbb{R})\leq\ell^1(G;\mathbb{R})=\ell^1(G;\mathbb{T})
+   \leq\ell_{\operatorname{Aut}}(A|D)\leq\ell_{\operatorname{Aut}}(A)$, and
+   $\ell^1(G;\mathbb{T})=0$ if and only if $\ell^1(G;\mathbb{R})=0$, if and only if
+   $\ell^1_{\mathrm b}(G;\mathbb{R})=\ell^1(G;\mathbb{T})=0$.
+3. Either $\ell_{\operatorname{aut}}(A)=\ell^1_{\mathrm b}(G;\mathbb{R})$, or
+   $(\ell^1_{\mathrm b}(G;\mathbb{R}),\ell_{\operatorname{aut}}(A))=(0,1)$.
+4. At or below the first level the dynamical length is one of
+
+   $$
+     (0,0,0,0,0),\ (0,0,1,0,1),\ (0,0,1,\tfrac12,1),\
+     (0,\tfrac12,0,\tfrac12,\tfrac12),\ (0,\tfrac12,1,\tfrac12,1),\ (1,1,1,1,1),
+   $$
+
+   the first three when $\tau=0$, the next two when $\tau=\tfrac12$ and the last
+   when $\tau=1$; and the five coordinates exceed $1$ together.
+5. If $\ell^1(G;\mathbb{T})=L\geq1$, then $\ell(A,D)=(L,L,L,L,L)$.
+6. No coordinate of $\ell(A,D)$ is a nonzero limit ordinal, equals
+   $\tfrac12+\varepsilon$, or equals $\sigma+\tfrac12-\varepsilon$ for a countable
+   successor ordinal $\sigma$.
+
+In particular these conclusions hold for every separable unital Cartan pair,
+with $G$ its Weyl groupoid (Theorem 4.1 of {cite}`LupiniCartanLength2026`).
+:::
+
+:::{prf:proof}
+Items (1)–(6) are the assertions of
+{prf:ref}`thm-dlc-five-length-comparison`: (1) is
+{eq}`eq-dlc-five-length-dictionary`; (2) combines
+{eq}`eq-dlc-five-unconditional-cohomological-order`,
+{eq}`eq-dlc-five-length-automorphism-chain` and
+{eq}`eq-dlc-five-length-zero-endpoint`; (3) is
+{eq}`eq-dlc-five-length-derivation-alternative`; (4) is
+{eq}`eq-dlc-five-length-complete-low-table` with
+{eq}`eq-dlc-five-length-common-high-threshold`; (5) is
+{eq}`eq-dlc-five-length-high-equality`; and (6) is the last item of that
+theorem. For a separable unital Cartan pair $(A,D)$, Renault's theorem
+({prf:ref}`thm-renault-cartan`) identifies $(A,D)$ with
+$(C^*_{\mathrm r}(G;\Sigma),C(G^{(0)}))$ for its Weyl twist $\Sigma\to G$, where
+$G$ is second countable, locally compact, Hausdorff, topologically principal and
+étale, hence Polish and effective; its unit space, the spectrum of $D$, is compact
+because $D$ contains the unit of $A$.
+:::
+
+*Proof summary.* A bounded real cocycle $c$ on $G$ acts on the sections of
+the line bundle of the twist by multiplication by $ic$; this is a $*$-derivation
+vanishing on $D$, and the map $c\mapsto D_c$ identifies the bounded cocycles,
+the coboundaries and the norm closure of the coboundaries with
+$\operatorname{aut}(A|D)$, $\operatorname{inn}(A|D)$ and its closure, because $G$
+is effective. Multiplication by circle cocycles identifies $Z^1(G;\mathbb{T})$
+with $\operatorname{Aut}^D(A)$ as Polish groups, carrying $B^1(G;\mathbb{T})$ onto
+$\operatorname{Inn}^D(A)$. This gives (1). The remaining comparisons combine this
+dictionary with the relative comparison theorems for Cartan inclusions of
+{cite}`LupiniNormalizer2026` (the relative first dichotomy and the threshold above
+which relative and absolute lengths agree), the absolute comparison of derivation
+and automorphism lengths ({prf:ref}`thm-la-der-equality`), the comparison of
+coefficients ({prf:ref}`thm-la-gcl-coefficients`) and the zero–half
+equivalence ({prf:ref}`prop-la-gcl-zero-half`). The excluded values in (6)
+come from the same sources and from
+{prf:ref}`thm-la-dlc-successor-exclusion`. That all six quintuples in (4)
+occur is {prf:ref}`thm-la-dlc-small-values`.
+
 For a fixed effective groupoid $G$, {prf:ref}`thm-dlc-five-length-comparison`
 applies to every twist and places them in the same cohomological row. The
 absolute twist-rigidity is proved in {prf:ref}`cor-dlc-five-zero-derivation-twist-rigidity`; for the trivial twist,
 {eq}`eq-dlc-effective-setwise-pointwise-exact-length` shows that closedness of
 $[[G]]$ decides the setwise choice in the row $\tau=0$.
 
-:::{prf:theorem} Small-value realization and rigidity
+:::{prf:theorem} Small-value realization and rigidity, Theorem 4.2 of {cite}`LupiniCartanLength2026`
 :label: thm-dlc-five-small-value-realization-rigidity
 
 The six dynamical-length values
@@ -2640,7 +2218,6 @@ liftable topological full group downstairs is sufficient and is equivalent when 
 :::
 
 :::{prf:proof}
-
 The exhaustive restriction is {prf:ref}`thm-dlc-five-length-comparison`. The
 operator lengths of the interval and countable reflection pairs are computed
 in Propositions 7.13 and 7.14 of {cite}`LupiniNormalizer2026`. Both
@@ -2665,7 +2242,47 @@ pairs have untwisted groupoid models. The full-group assertions are
 {prf:ref}`prop-dlc-effective-sheetwise-solecki-tower`.
 :::
 
-:::{prf:theorem} Coordinate recovery and three-coordinate determination
+:::{prf:theorem} LogicArtificialis, Theorem 4.2 of {cite}`LupiniCartanLength2026`
+:label: thm-la-dlc-small-values
+
+Each of the six quintuples of {prf:ref}`thm-la-dlc-comparison`(4) is the
+dynamical length of a nuclear Cartan pair with trivial twist. Let $D_2$ be the
+diagonal subalgebra of $M_2$, let $(A_{\mathrm{CAR}},D_{\mathrm{CAR}})$ be the CAR
+algebra with its canonical tensor-product diagonal, and let
+$(A_Y,D_Y)=(C(Y)\rtimes_\sigma\mathbb{Z}/2\mathbb{Z},C(Y))$ with $\sigma(x)=-x$, for
+$Y=[-1,1]$ or $Y=X_0=\{0\}\cup\{\pm1/n:n\geq1\}$. Then
+
+$$
+\begin{array}{ll}
+\ell(M_2,D_2)=(0,0,0,0,0), & \ell(A_{[-1,1]},D_{[-1,1]})=(0,0,1,0,1),\\
+\ell(A_{X_0},D_{X_0})=(0,0,1,\tfrac12,1), &
+\ell(A_{\mathrm{CAR}},D_{\mathrm{CAR}})=(0,\tfrac12,0,\tfrac12,\tfrac12),\\
+\ell(A_{\mathrm{CAR}}\oplus A_{[-1,1]},D_{\mathrm{CAR}}\oplus D_{[-1,1]})
+=(0,\tfrac12,1,\tfrac12,1), &
+\ell(\widetilde{c_0(\mathbb{N},M_2)},\widetilde{c_0(\mathbb{N},D_2)})=(1,1,1,1,1),
+\end{array}
+$$
+
+where the tilde denotes the unitisation
+(Theorem 4.2 and Table 2 of {cite}`LupiniCartanLength2026`).
+:::
+
+:::{prf:proof}
+This is {prf:ref}`thm-dlc-five-small-value-realization-rigidity` with
+[](#tab-dlc-small-value-realizations).
+:::
+
+*Proof summary.* The derivation and automorphism lengths of these algebras,
+absolute and relative, are computed in Propositions 7.13, 7.14
+and 7.15 of {cite}`LupiniNormalizer2026`. For the two reflection pairs the relative
+derivation and pointwise relative automorphism lengths vanish, so the dictionary
+of {prf:ref}`thm-la-dlc-comparison`(1) gives $\rho=\tau=0$. The quintuple
+$(0,\tfrac12,1,\tfrac12,1)$ comes from the direct-sum formula of
+{prf:ref}`prop-la-dlc-direct-sums`, and the last example has setwise and
+absolute automorphism lengths $1$, which the list of
+{prf:ref}`thm-la-dlc-comparison`(4) completes to $(1,1,1,1,1)$.
+
+:::{prf:theorem} Coordinate recovery and three-coordinate determination, Theorem 4.3 of {cite}`LupiniCartanLength2026`
 :label: thm-dlc-dynamical-coordinate-recovery
 
 Let $(A,D)$ be a separable unital
@@ -2701,7 +2318,6 @@ length $\ell(A,D)$.
 :::
 
 :::{prf:proof}
-
 Equation {eq}`eq-dlc-dynamical-recover-ordinary-real` is
 {prf:ref}`lem-dlc-additive-coefficients` applied to the Weyl groupoid;
 its additive test in the Polish cocycle groups $Z^1(G;\mathbb R)$ and
@@ -2713,7 +2329,7 @@ zero–half equivalence {eq}`eq-dlc-effective-zero-half-equivalence` and
 excluded initial fractional value leaves no cases between $\tfrac12$ and $1$.
 :::
 
-:::{prf:corollary} Sharp absolute small fibres
+:::{prf:corollary} Sharp absolute small fibres, Corollary 4.4 of {cite}`LupiniCartanLength2026`
 :label: cor-dlc-five-exact-absolute-small-fibres
 
 Let $(A,D)$ be a separable
@@ -2744,11 +2360,9 @@ In particular,
 $$
 \tau=0\quad\Longrightarrow\quad d=q\in\{0,1\}.
 $$ (eq-dlc-five-tau-zero-absolute-collapse)
-
 :::
 
 :::{prf:proof}
-
 If $q=0$, then $d=0$ by the absolute comparison, while $\tau\leq p\leq q$
 gives $p=\tau=0$. The derivation alternative gives $\rho=0$, and the zero
 bounded-real endpoint gives $r=\tau=0$. Conversely, if the dynamical length
@@ -2768,7 +2382,7 @@ comparison says that $d=0$ exactly when $q\in\{0,\tfrac12\}$, proving
 {eq}`eq-dlc-five-tau-zero-absolute-collapse` follows from the low table.
 :::
 
-:::{prf:corollary} Universal maximum and exact gap loci
+:::{prf:corollary} Universal maximum and exact gap loci, Corollary 4.5 of {cite}`LupiniCartanLength2026`
 :label: cor-dlc-five-universal-maximum-gap-loci
 
 Let $(A,D)$ be a separable unital
@@ -2815,7 +2429,6 @@ $$
 (0,0,1,0,1),(0,0,1,\tfrac12,1), (0,\tfrac12,1,\tfrac12,1)\bigr\}
 .
 $$ (eq-dlc-five-derivation-gap-locus)
-
 :::
 
 :::{prf:proof}
@@ -2847,7 +2460,7 @@ exactly the three dynamical lengths in {eq}`eq-dlc-five-derivation-gap-locus`.
 Conversely, all three have $\rho<d$.
 :::
 
-:::{prf:corollary} Endpoint bands and remaining strict-order loci
+:::{prf:corollary} Endpoint bands and remaining strict-order loci, Corollary 4.6 of {cite}`LupiniCartanLength2026`
 :label: cor-dlc-five-endpoint-bands-order-loci
 
 Let $(A,D)$ be a separable unital
@@ -2893,11 +2506,9 @@ In particular,
 $$
 p<q\ \Longrightarrow\ d=q=1, \qquad \tau<p\ \Longrightarrow\ d=q=1.
 $$ (eq-dlc-five-relative-strictness-first-level)
-
 :::
 
 :::{prf:proof}
-
 The three rows of {eq}`eq-dlc-five-length-complete-low-table` and the common
 high threshold give {eq}`eq-dlc-five-rho-endpoint-bands`. {prf:ref}`cor-dlc-five-exact-absolute-small-fibres` and the same high threshold give 
 {eq}`eq-dlc-five-d-endpoint-bands`. Equation 
@@ -2913,7 +2524,7 @@ requires $d=q=1$.
 (sec-dlc-connecting-order-primeness-and-twist-rigidity)=
 ### Connecting order, primeness, and twist rigidity
 
-:::{prf:definition} Connecting order
+:::{prf:definition} Connecting order, Definition 4.7 of {cite}`LupiniCartanLength2026`
 :label: def-dlc-connecting-order
 
 Let $Y$ be a topological space. Two points of $Y$ are *adjacent* if
@@ -2925,7 +2536,7 @@ diameter one. Thus $Y$ has *finite connecting order* when $\operatorname{Orc}
 \operatorname{Prim}(A))$.
 :::
 
-:::{prf:corollary} Universal first-level criterion
+:::{prf:corollary} Universal first-level criterion, Corollary 4.8 of {cite}`LupiniCartanLength2026`
 :label: cor-dlc-five-universal-first-level
 
 Let $(A,D)$ be a separable unital
@@ -2967,11 +2578,9 @@ the dynamical lengths of the Cartan pairs associated with all twists over $G$
 . Equivalently, 
 
 $$
-\begin{gathered}
 \operatorname{Orc}(\operatorname{Prim}(A_\Omega))<\infty \text{ for some twist }\Omega \\
 \Longleftrightarrow \operatorname{Orc}(\operatorname{Prim}(A_\Omega))<\infty \text{ for
 every twist }\Omega.
-\end{gathered}
 $$
 
 The two derivation-length conditions above are likewise independent of the
@@ -2979,7 +2588,6 @@ twist.
 :::
 
 :::{prf:proof}
-
 The classical Kadison–Lance–Ringrose and Somerset criteria (
 Theorem 5.3 of {cite}`KadisonLanceRingrose1967`) (Corollary 4.6 of {cite}`Somerset1993`) give the equivalence of finite connecting order with $d\leq1$, while 
 (Proposition 7.6 of {cite}`LupiniDerivationLength2026`) gives $d\leq1\Leftrightarrow q\leq1$. Together they give 
@@ -3023,7 +2631,7 @@ The algebra has the *Dixmier property* when $\mathcal{D}_A(a)\cap
 Z(A)\neq\varnothing$ for every $a$. It has the *centre-quotient property*
 when $Z(A/I)=(Z(A)+I)/I$ for every closed two-sided ideal $I\triangleleft A$.
 
-:::{prf:proposition} Closed inner derivations and weak centrality
+:::{prf:proposition} Closed inner derivations and weak centrality, Proposition 4.9 of {cite}`LupiniCartanLength2026`
 :label: prop-dlc-five-weak-central-first-band
 
 Let $(A,D)$ be a separable unital
@@ -3051,7 +2659,6 @@ length, which is one of the three dynamical lengths in
 :::
 
 :::{prf:proof}
-
 The first conclusion, including its propagation to every twist, follows
 directly from {prf:ref}`cor-dlc-five-universal-first-level`. It remains to
 verify the stated sufficient conditions. Somerset proved that a weakly
@@ -3083,7 +2690,7 @@ with all twists have the same dynamical length and reduces this common
 first-band value to the stated three possibilities.
 :::
 
-:::{prf:proposition} Twist-uniform primeness and prime Cartan pairs
+:::{prf:proposition} Twist-uniform primeness and prime Cartan pairs, Proposition 4.10 of {cite}`LupiniCartanLength2026`
 :label: prop-dlc-five-prime-cartan-pairs
 
 Let $(A,D)$ be a separable unital Cartan
@@ -3121,7 +2728,6 @@ prime and nonsimple.
 :::
 
 :::{prf:proof}
-
 Put $X=G^{(0)}$. Suppose first that $G$ is not topologically transitive.
 Then there are disjoint nonempty invariant open subsets $U,V\subseteq X$.
 For every twist $\Omega\to G$, extension by zero identifies 
@@ -3194,7 +2800,7 @@ all entries of the dynamical length from below by one, while
 proves the final row of {eq}`eq-dlc-five-prime-trichotomy`.
 :::
 
-:::{prf:remark}
+:::{prf:remark} Remark 4.11 of {cite}`LupiniCartanLength2026`
 :label: rem-dlc-connecting-order-primeness-and-twist-rigidity
 
 The first-band conclusion above uses only primeness, through irreducibility
@@ -3205,7 +2811,7 @@ The prime–topological-transitivity equivalence remains valid under any
 hypotheses that supply the twisted diagonal ideal-intersection property.
 :::
 
-:::{prf:corollary} Operator-algebraic zero-derivation fibre
+:::{prf:corollary} Operator-algebraic zero-derivation fibre, Corollary 4.12 of {cite}`LupiniCartanLength2026`
 :label: cor-dlc-five-zero-derivation-structural
 
 Let $(A,D)$ be a separable unital
@@ -3234,7 +2840,6 @@ basic-half dynamical length.
 :::
 
 :::{prf:proof}
-
 By the normalization of derivation length, $\ell_{\mathrm{aut}}(A)=0$ means
 that every bounded $*$-derivation of $A$ is inner. The Akemann–Pedersen
 decomposition theorem (Theorem 3.9 and Corollary 3.10 of {cite}`AkemannPedersen1979`) characterizes this condition by a decomposition of $A$
@@ -3256,7 +2861,7 @@ I, then every simple unital summand $A_j$ is a matrix algebra, so the basic
 half alternative is impossible.
 :::
 
-:::{prf:theorem} Twist-uniform geometric zero-derivation theorem
+:::{prf:theorem} Twist-uniform geometric zero-derivation theorem, Theorem 4.13 of {cite}`LupiniCartanLength2026`
 :label: thm-dlc-five-universal-zero-derivation-geometry
 
 Let $G$ be a locally
@@ -3358,7 +2963,7 @@ this proves (3)$\Rightarrow$(2); the remaining implication
 is immediate.
 :::
 
-:::{prf:corollary} Geometric formulas and twist rigidity
+:::{prf:corollary} Geometric formulas and twist rigidity, Corollary 4.14 of {cite}`LupiniCartanLength2026`
 :label: cor-dlc-five-zero-derivation-twist-rigidity
 
 Retain the hypotheses of
@@ -3426,12 +3031,10 @@ $$ (eq-dlc-five-geometric-q-half)
 Equivalently, 
 
 $$
-\begin{gathered}
 C_{\mathrm{r}}^*(G;\Omega)\text{ has continuous trace for some twist }
 \Omega\to G \quad\Longleftrightarrow\quad G\text{ is proper and principal} \\
 \quad\Longleftrightarrow\quad C_{\mathrm{r}}^*(G;\Omega)\text{ has
 continuous trace for every twist } \Omega.
-\end{gathered}
 $$ (eq-dlc-five-continuous-trace-twist-independence)
 
 When {eq}`eq-dlc-five-universal-zero-derivation-decomposition` exists, every
@@ -3476,7 +3079,6 @@ twist-independent.
 :::
 
 :::{prf:proof}
-
 The derivation alternative in Theorem 5.10 of {cite}`LupiniNormalizer2026`, together with the twisted dictionary,
 says that either $d_\Sigma=\rho$ or $(\rho,d_\Sigma)=(0,1)$. The preceding
 theorem decides which alternative occurs when $\rho=0$, proving 
@@ -3514,10 +3116,44 @@ from the independence of these four entries and from
 , while on that sheet it always holds.
 :::
 
+:::{prf:corollary} LogicArtificialis, Corollary 4.14 of {cite}`LupiniCartanLength2026`
+:label: cor-la-dlc-twist-rigidity
+
+Let $G$ be an effective locally compact Polish étale groupoid with compact unit
+space, and for a twist $\Sigma\to G$ write
+$\ell(C^*_{\mathrm r}(G;\Sigma),C(G^{(0)}))=(\rho,\tau,d_\Sigma,p_\Sigma,q_\Sigma)$.
+Then $d_\Sigma$ and $q_\Sigma=\max\{d_\Sigma,\tau\}$ do not depend on $\Sigma$, so
+the four coordinates $(\rho,\tau,d_\Sigma,q_\Sigma)$ depend only on $G$. The
+coordinate $p_\Sigma$ equals $\tau$ unless $(\tau,d_\Sigma,q_\Sigma)=(0,1,1)$, in
+which case it is $0$ or $\tfrac12$. Moreover $C^*_{\mathrm r}(G;\Sigma)$ has
+continuous trace for some twist if and only if $G$ is proper and principal, if and
+only if it has continuous trace for every twist
+(Corollary 4.14 of {cite}`LupiniCartanLength2026`).
+:::
+
+:::{prf:proof}
+These are the assertions
+{eq}`eq-dlc-five-geometric-absolute-automorphism-formula`,
+{eq}`eq-dlc-five-four-twist-independent-coordinates`,
+{eq}`eq-dlc-five-only-twist-sensitive-sheets` and
+{eq}`eq-dlc-five-continuous-trace-twist-independence` of
+{prf:ref}`cor-dlc-five-zero-derivation-twist-rigidity`, together with the
+statement there that $p_\Sigma=\tau$ outside the displayed sheet.
+:::
+
+*Proof summary.* When the derivation length is $0$, the groupoid splits into
+a proper principal part and finitely many minimal parts on which every twisted
+algebra is simple and unital, and this geometric decomposition does not refer to
+the twist; when it is positive, the comparison theorem expresses it through $\rho$.
+Proper principal groupoids are amenable, so full and reduced twisted algebras
+agree and have continuous trace, while continuous trace forces properness. The
+remaining coordinates are then read off the list in
+{prf:ref}`thm-la-dlc-comparison`(4).
+
 (sec-dlc-compactness-and-finite-dimensional-consequences)=
 ### Compactness and finite-dimensional consequences
 
-:::{prf:corollary} Compact effective groupoids
+:::{prf:corollary} Compact effective groupoids, Corollary 4.15 of {cite}`LupiniCartanLength2026`
 :label: cor-dlc-five-compact-effective-classification
 
 Let $G$ be a compact Polish
@@ -3549,7 +3185,6 @@ case occur already for untwisted compact examples; see {prf:ref}`thm-dlc-five-sm
 :::
 
 :::{prf:proof}
-
 The source map of a compact étale groupoid is a proper local
 homeomorphism, hence a finite covering map. Its fibres are therefore finite
 and their cardinalities are locally constant. If $c\in Z^1(G;\mathbb{R})$,
@@ -3591,7 +3226,7 @@ gives $\ell_{\mathrm{Aut}}(A_\Sigma)=1$. The first row of
 possibilities for the setwise relative automorphism length.
 :::
 
-:::{prf:corollary} Twist-uniform finite-dimensionality
+:::{prf:corollary} Twist-uniform finite-dimensionality, Corollary 4.16 of {cite}`LupiniCartanLength2026`
 :label: cor-dlc-five-finite-dimensional-twist-rigidity
 
 Let $G$ be a locally
@@ -3658,7 +3293,7 @@ is compact and principal, {prf:ref}`cor-dlc-five-compact-effective-classificatio
 every associated Cartan pair.
 :::
 
-:::{prf:corollary} Twist-uniform finite Hausdorff primitive spectrum
+:::{prf:corollary} Twist-uniform finite Hausdorff primitive spectrum, Corollary 4.17 of {cite}`LupiniCartanLength2026`
 :label: cor-dlc-five-finite-hausdorff-primitive
 
 Let $(A,D)$ be a separable unital
@@ -3704,7 +3339,6 @@ length.
 :::
 
 :::{prf:proof}
-
 Since $\operatorname{Prim}(A)$ is finite and Hausdorff, it is discrete. Its clopen
 singleton sets give a finite central decomposition 
 
@@ -3766,7 +3400,7 @@ finite-dimensional case; otherwise it selects the basic-half dynamical
 length.
 :::
 
-:::{prf:corollary} Finite-component compact rigidity
+:::{prf:corollary} Finite-component compact rigidity, Corollary 4.18 of {cite}`LupiniCartanLength2026`
 :label: cor-dlc-five-compact-finite-component-rigidity
 
 Let $G$ be a compact
@@ -3798,7 +3432,6 @@ requires infinitely many connected components of the unit space.
 :::
 
 :::{prf:proof}
-
 Put $X=G^{(0)}$. Fix a twist $\Sigma\to G$, and put $A=C_{\mathrm{r}
 }^*(G;\Sigma)$. {prf:ref}`cor-dlc-five-compact-effective-classification`
 already gives three vanishing cohomological lengths and leaves only the
@@ -3832,7 +3465,7 @@ a closed subgroup of $\operatorname{Aut}^{D}(A)$. The latter is closed in $\oper
 {prf:ref}`cor-dlc-five-compact-effective-classification`.
 :::
 
-:::{prf:proposition} Finite expectation modules characterize compactness
+:::{prf:proposition} Finite expectation modules characterize compactness, Proposition 4.19 of {cite}`LupiniCartanLength2026`
 :label: prop-dlc-five-finite-quasibasis-compactness
 
 Let $(A,D)$ be a separable
@@ -3887,7 +3520,6 @@ If, in addition, $X$ has finitely many connected components, then $\ell_{
 :::
 
 :::{prf:proof}
-
 If $\{(v_i,w_i)\}_{i=1}^{N}$ is a finite Watatani quasi-basis, then, on the
 expectation Hilbert module, 
 
@@ -3973,7 +3605,7 @@ Finally, compactness is a property of $G$, so {prf:ref}`cor-dlc-five-compact-eff
 \Omega\to G$, give the length assertions.
 :::
 
-:::{prf:remark}
+:::{prf:remark} Remark 4.20 of {cite}`LupiniCartanLength2026`
 :label: rem-dlc-compactness-and-finite-dimensional-consequences
 
 For canonical expectations of separable unital Cartan pairs, the preceding
@@ -3987,7 +3619,7 @@ Pimsner–Popa index $2$ but no finite Watatani quasi-basis
 (sec-dlc-multiplicity-and-borel-length-consequences)=
 ### Multiplicity and Borel-length consequences
 
-:::{prf:corollary} Sharp multiplicity bounds
+:::{prf:corollary} Sharp multiplicity bounds, Corollary 4.21 of {cite}`LupiniCartanLength2026`
 :label: cor-dlc-five-sharp-multiplicity-bounds
 
 Let $(A,D)$ be a separable
@@ -4006,7 +3638,6 @@ every separable unital Cartan pair.
 :::
 
 :::{prf:proof}
-
 The low-value table in {prf:ref}`thm-dlc-five-length-comparison` and the
 high-range equality {eq}`eq-dlc-five-length-high-chain` prove both
 inequalities. The countable reflection pair in
@@ -4030,7 +3661,7 @@ entries.
 The comparison theorem also determines the Borel lengths of the four
 natural outer automorphism quotients.
 
-:::{prf:corollary} Borel-length transfer
+:::{prf:corollary} Borel-length transfer, Corollary 4.22 of {cite}`LupiniCartanLength2026`
 :label: cor-dlc-five-length-borel-transfer
 
 Let $\theta:\omega_1^{\mathrm{Ph}}\to
@@ -4108,7 +3739,7 @@ The zero endpoint is especially rigid for residually topologically principal
 groupoids. The next proposition also records the corresponding closed-sheet
 phenomenon.
 
-:::{prf:proposition} Compactness detection and the zero sheet
+:::{prf:proposition} Compactness detection and the zero sheet, Proposition 4.23 of {cite}`LupiniCartanLength2026`
 :label: prop-dlc-principal-compactness-zero-sheet
 
 Let $G$ be a residually
@@ -4127,7 +3758,6 @@ full group $[[G]]_\Omega$ is closed and discrete in $\operatorname{Aut}
 :::
 
 :::{prf:proof}
-
 Suppose first that $G$ is compact. Then $G$ is principal. Indeed, every
 orbit is finite and closed; residual topological principality applied to the
 closed invariant orbit says that its transitive reduction is topologically
@@ -4231,7 +3861,7 @@ is closed in the quotient Polish topology of $\operatorname{Aut}(G)_{[\Omega]}$;
 being countable and closed in a Polish group, it is discrete.
 :::
 
-:::{prf:corollary} Residual zero-sheet dynamical-length collapse
+:::{prf:corollary} Residual zero-sheet dynamical-length collapse, Corollary 4.24 of {cite}`LupiniCartanLength2026`
 :label: cor-dlc-five-principal-zero-sheet-collapse
 
 Let $G$ be a locally compact
@@ -4264,7 +3894,6 @@ No inner-exactness hypothesis is required.
 :::
 
 :::{prf:proof}
-
 {prf:ref}`prop-dlc-principal-compactness-zero-sheet` gives the first
 three equivalences. If $G$ is compact, residual topological principality
 makes it principal; it is therefore proper and amenable. For every twist $
@@ -4280,7 +3909,7 @@ pointwise and setwise relative automorphism lengths vanish as well. Hence $
 \ell^1(G;\mathbb{T})=0$, and {prf:ref}`prop-dlc-principal-compactness-zero-sheet` makes $G$ compact.
 :::
 
-:::{prf:theorem} Disjoint slow localization without exactness
+:::{prf:theorem} Disjoint slow localization without exactness, Theorem 4.25 of {cite}`LupiniCartanLength2026`
 :label: thm-dlc-five-disjoint-slow-localization
 
 Let $G$ be a locally compact
@@ -4368,7 +3997,7 @@ follow from {prf:ref}`cor-dlc-five-universal-first-level`. Since $\Omega$
 was arbitrary, the APE and length conclusions hold for every twist.
 :::
 
-:::{prf:corollary} Diagonal APE endpoint collapse
+:::{prf:corollary} Diagonal APE endpoint collapse, Corollary 4.26 of {cite}`LupiniCartanLength2026`
 :label: cor-dlc-five-diagonal-ape-endpoint-collapse
 
 Let $G$ be a locally compact
@@ -4421,7 +4050,7 @@ length. At $\tau=1$ all five coordinates equal one; above one they satisfy
 the equality in {eq}`eq-dlc-five-length-high-equality`.
 :::
 
-:::{prf:corollary} Primitive-quotient and spectral criteria
+:::{prf:corollary} Primitive-quotient and spectral criteria, Corollary 4.27 of {cite}`LupiniCartanLength2026`
 :label: cor-dlc-five-visible-ideal-spectral-criteria
 
 Let $(A,D)$ be a separable
@@ -4448,7 +4077,6 @@ $\ell(A_\Omega,D)=(1,1,1,1,1)$ for every twist $\Omega\to G$.
 :::
 
 :::{prf:proof}
-
 The first two hypotheses give diagonal APE by Proposition 6.16 and
 Theorem 6.19 of {cite}`LupiniNormalizer2026`, respectively. Under the
 third hypothesis, Proposition 6.27 of {cite}`LupiniNormalizer2026`
@@ -4475,7 +4103,7 @@ $\partial f(\gamma)=f(r\gamma)-f(s\gamma)$ for the degree-zero
 coboundary. In particular, $H_b^1(G;\mathbb R)=0$ means that every
 bounded continuous real cocycle has a continuous real primitive on $X$.
 
-:::{prf:theorem} Geometric structure at vanishing bounded cohomology
+:::{prf:theorem} Geometric structure at vanishing bounded cohomology, Theorem 4.28 of {cite}`LupiniCartanLength2026`
 :label: thm-dlc-geo-thm-main
 
 Suppose that $G$ is residually topologically principal and that $H_b^1(G;\mathbb R)=0$.
@@ -4499,14 +4127,11 @@ $G|_{M_j}$ is minimal. For every twist $\Sigma\to G$:
                             \Sigma|_{G|_{X\setminus U}})
     \longrightarrow0;
    $$ (eq-dlc-geo-eq-exact)
-   
-   
 2. $C^*_{\mathrm r}(G;\Sigma)$ is a finite direct sum of a unital continuous-trace
    algebra and simple unital algebras, and all its bounded derivations are inner.
-
 :::
 
-:::{prf:remark}
+:::{prf:remark} Remark 4.29 of {cite}`LupiniCartanLength2026`
 :label: rem-dlc-geo-rem-separable
 
 If $H_b^1(G;\mathbb R)=0$, then $Z_b^1(G;\mathbb R)$ is separable in its uniform norm: the bounded linear
@@ -4524,7 +4149,7 @@ denotes all products of $N$ composable arrows from $K$. Since $X\subseteq K$,
 it also contains all products with fewer than $N$ factors. For
 $W\subseteq X$, write $KW=r(K\cap s^{-1}(W))$.
 
-:::{prf:lemma} Localized slow function
+:::{prf:lemma} Localized slow function, Lemma 4.30 of {cite}`LupiniCartanLength2026`
 :label: lem-dlc-geo-lem-tower
 
 Let $K\subseteq G$ be a compact symmetric set containing $X$, and let
@@ -4548,7 +4173,6 @@ In particular, the support is a compact subset of the prescribed open set.
 :::
 
 :::{prf:proof}
-
 A finite cover of $K$ by open bisections bounds the cardinality of every
 $K$-source fibre. Thus the $K$-graph has uniformly finite degree and $F$
 is finite. Every unit in $Gx$ is free, and there is exactly one arrow
@@ -4635,7 +4259,7 @@ meeting the boundary of the support. Finally $f(x)=c_xh(x)=1$ and
 $y$ is outside the support.
 :::
 
-:::{prf:lemma} Disjoint slow functions
+:::{prf:lemma} Disjoint slow functions, Lemma 4.31 of {cite}`LupiniCartanLength2026`
 :label: lem-dlc-geo-lem-linfty
 
 Let $f_n\in C(X,[0,1])$ have pairwise disjoint supports. Suppose there
@@ -4651,7 +4275,6 @@ $K\subseteq G$. Then $H_b^1(G;\mathbb R)\ne0$.
 :::
 
 :::{prf:proof}
-
 For $a=(a_n)\in\ell^\infty$ the series
 
 $$
@@ -4690,14 +4313,13 @@ compact subset of $G$.
 
 **Minimal orbit closures** 
 
-:::{prf:proposition}
+:::{prf:proposition} Proposition 4.32 of {cite}`LupiniCartanLength2026`
 :label: prop-dlc-geo-prop-minimal
 
 If $G$ is effective and $H_b^1(G;\mathbb R)=0$, every orbit closure is minimal.
 :::
 
 :::{prf:proof}
-
 Effectiveness gives a dense set of free units
 (Proposition 3.6 of {cite}`Renault2008`). Suppose that
 $F=\overline{Gx}$ is not minimal, and choose a nonempty proper closed
@@ -4743,7 +4365,7 @@ The following geometric decomposition requires only effectiveness.
 Residual topological principality will be used afterwards to make its
 compact part principal.
 
-:::{prf:proposition} Compact remainder from minimal orbit closures
+:::{prf:proposition} Compact remainder from minimal orbit closures, Proposition 4.33 of {cite}`LupiniCartanLength2026`
 :label: prop-dlc-geo-prop-compact-remainder
 
 Suppose that $G$ is effective and $H_b^1(G;\mathbb R)=0$. Then there is a finite invariant clopen decomposition
@@ -4762,14 +4384,13 @@ effectiveness implies topological principality
 Write $R\subseteq X\times X$ for the equivalence relation of belonging
 to the same minimal orbit closure and $q_0:X\to Q=X/R$ for its quotient.
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 4.34 of {cite}`LupiniCartanLength2026`
 :label: lem-dlc-geo-lem-minimal-classes
 
 The quotient map $q_0$ is open, and $Q$ is $T_1$.
 :::
 
 :::{prf:proof}
-
 Two minimal orbit closures that intersect are equal, so they partition
 $X$. Their classes are closed, which makes the quotient $Q$ a $T_1$
 space. If $O\subseteq X$ is open, a minimal class meeting $O$ has every
@@ -4784,7 +4405,7 @@ The right side is open because $G$ is étale. The quotient topology
 now says that $q_0(O)$ is open.
 :::
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 4.35 of {cite}`LupiniCartanLength2026`
 :label: lem-dlc-geo-lem-hausdorff
 
 Under the assumptions of {prf:ref}`prop-dlc-geo-prop-compact-remainder`, $R$ is closed.
@@ -4792,7 +4413,6 @@ Consequently $Q$ is compact Hausdorff and metrizable.
 :::
 
 :::{prf:proof}
-
 Suppose $R$ is not closed. Since $X$ is metrizable, there are
 $(x_i,y_i)\in R$ converging to $(x,y)\notin R$. Put
 $F=\overline{Gx}$ and $L=\overline{Gy}$. These are disjoint compact
@@ -4867,14 +4487,13 @@ $$
 
 Each $S_n$ is open in $Q$.
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 4.36 of {cite}`LupiniCartanLength2026`
 :label: lem-dlc-geo-lem-finite
 
 Some $S_n$ is finite.
 :::
 
 :::{prf:proof}
-
 Suppose every $S_n$ is infinite. Choose successively
 $\gamma_n\in G\setminus H_n$ with free source, in such a way that
 $z_n=q_G(\gamma_n)$ are distinct. At stage $n$, the open set
@@ -4964,7 +4583,7 @@ of these sequences is {eq}`eq-dlc-geo-eq-exact`. This proves assertion (1).
 
 **Unconditional residual comparison** 
 
-:::{prf:corollary} Residual full collapse
+:::{prf:corollary} Residual full collapse, Corollary 4.37 of {cite}`LupiniCartanLength2026`
 :label: cor-dlc-five-length-principal-inner-exact
 
 Let $G$ be a locally compact
@@ -4994,7 +4613,6 @@ required, and the dynamical length is independent of the twist.
 :::
 
 :::{prf:proof}
-
 {prf:ref}`thm-dlc-five-length-comparison` leaves only
 $(\rho,d_\Sigma)=(0,1)$ as a possible failure of $\rho=d_\Sigma$.
 In that case $H_b^1(G;\mathbb R)=0$, and
@@ -5010,7 +4628,31 @@ equalities and the low trichotomy. Since $\rho$ and $\tau$ depend only
 on $G$, the entire quintuple is independent of the twist.
 :::
 
-:::{prf:corollary} Residual outer-vanishing criterion
+:::{prf:corollary} LogicArtificialis, Corollary 4.37 of {cite}`LupiniCartanLength2026`
+:label: cor-la-dlc-residual-collapse
+
+Let $G$ be a residually topologically principal locally compact Polish étale
+groupoid with compact unit space. For every twist $\Sigma\to G$, writing
+$\ell(C^*_{\mathrm r}(G;\Sigma),C(G^{(0)}))=(\rho,\tau,d,p,q)$, one has $\rho=d$
+and $\tau=p=q$; at or below the first level the dynamical length is
+$(0,0,0,0,0)$, $(0,\tfrac12,0,\tfrac12,\tfrac12)$ or $(1,1,1,1,1)$, and if $d>0$
+all five coordinates agree. No exactness hypothesis is needed, and the dynamical
+length does not depend on the twist (Corollary 4.37 of {cite}`LupiniCartanLength2026`).
+:::
+
+:::{prf:proof}
+This is {prf:ref}`cor-dlc-five-length-principal-inner-exact`.
+:::
+
+*Proof summary.* By {prf:ref}`thm-la-dlc-comparison` the only possible
+failure of $\rho=d$ is $(\rho,d)=(0,1)$. If $\rho=0$, the geometric decomposition
+of a residually topologically principal groupoid with vanishing bounded cohomology
+into a compact principal part and finitely many minimal parts makes every twisted
+algebra a finite direct sum of a unital continuous-trace algebra and simple unital
+algebras, so all its derivations are inner and $d=0$. The list of
+{prf:ref}`thm-la-dlc-comparison`(4) then gives the rest.
+
+:::{prf:corollary} Residual outer-vanishing criterion, Corollary 4.38 of {cite}`LupiniCartanLength2026`
 :label: cor-dlc-five-residual-exact-witness-outer-vanishing
 
 Let $G$ be a locally
@@ -5096,7 +4738,44 @@ $\mathbf{\Sigma}^0_3$ condition. The strict relative bounds follow
 from {prf:ref}`thm-dlc-cartan-refined-half-exclusion`.
 :::
 
-:::{prf:remark}
+:::{prf:corollary} LogicArtificialis, Corollary 4.38 of {cite}`LupiniCartanLength2026`
+:label: cor-la-dlc-outer-vanishing
+
+Let $G$ be as in {prf:ref}`cor-la-dlc-residual-collapse`, let $\Omega\to G$ be
+a twist, and put $A=C^*_{\mathrm r}(G;\Omega)$ and $D=C(G^{(0)})$. The following
+are equivalent: $\ell^1_{\mathrm b}(G;\mathbb{R})=0$; every derivation of $A$ is
+inner; every derivation of $A$ vanishing on $D$ is inner;
+$\ell^D_{\operatorname{Aut}}(A)\leq\tfrac12$; $\ell_{\operatorname{Aut}}(A|D)\leq\tfrac12$;
+$\ell_{\operatorname{Aut}}(A)\leq\tfrac12$; $\operatorname{Inn}^D(A)$ is a
+$\boldsymbol\Sigma^0_3$ subset of $\operatorname{Aut}^D(A)$; the pair $(A,D)$ does
+not have the diagonal Akemann–Pedersen–Elliott property of
+Definition 6.5 of {cite}`LupiniNormalizer2026`. Moreover
+$\ell_{\operatorname{aut}}(A|D)=\ell_{\operatorname{aut}}(A)=\ell^1_{\mathrm b}(G;\mathbb{R})$
+(Corollary 4.38 of {cite}`LupiniCartanLength2026`). This answers
+(Problem 7.18 of {cite}`LupiniNormalizer2026`), which asked whether these equivalences
+hold without an exact reference twist.
+:::
+
+:::{prf:proof}
+This is {prf:ref}`cor-dlc-five-residual-exact-witness-outer-vanishing`: the
+condition $\operatorname{out}(A)=0$ says that every derivation of $A$ is inner,
+since every derivation of a C*-algebra is a combination of two $*$-derivations,
+and $\operatorname{out}(A|D)=0$ says the same of the derivations vanishing on $D$.
+:::
+
+*Proof summary.* The dictionary of
+{prf:ref}`thm-la-dlc-comparison`(1) and {prf:ref}`cor-la-dlc-residual-collapse`
+give $\ell_{\operatorname{aut}}(A|D)=\ell^1_{\mathrm b}(G;\mathbb{R})=\ell_{\operatorname{aut}}(A)$
+and $\ell^D_{\operatorname{Aut}}(A)=\ell^1(G;\mathbb{T})=\ell_{\operatorname{Aut}}(A|D)
+=\ell_{\operatorname{Aut}}(A)$. The relative first dichotomy for Cartan inclusions
+(Theorem 5.21 of {cite}`LupiniNormalizer2026`) identifies the vanishing of
+$\operatorname{out}(A|D)$ with the bounds by $\tfrac12$. If
+$\operatorname{out}(A|D)\neq0$ the pair has the diagonal APE property
+(Proposition 6.13 of {cite}`LupiniNormalizer2026`), and the diagonal APE property forces
+$\ell^D_{\operatorname{Aut}}(A)\geq1$ and prevents $\operatorname{Inn}^D(A)$ from being
+$\boldsymbol\Sigma^0_3$ (Proposition 6.9 of {cite}`LupiniNormalizer2026`).
+
+:::{prf:remark} Remark 4.39 of {cite}`LupiniCartanLength2026`
 :label: rem-dlc-unconditional-residual-comparison
 
 {prf:ref}`cor-dlc-five-residual-exact-witness-outer-vanishing` removes
@@ -5107,7 +4786,7 @@ in full. The diagonal APE property is also independent of the twist by
 Lemma 6.21 of {cite}`LupiniNormalizer2026`.
 :::
 
-:::{prf:remark} Sharpness of residual topological principality
+:::{prf:remark} Sharpness of residual topological principality, Remark 4.40 of {cite}`LupiniCartanLength2026`
 :label: rem-dlc-five-residual-effectiveness-sharpness
 
 Residual topological
@@ -5134,7 +4813,7 @@ its reduced crossed-product functor preserves short exact sequences of
 $G$-$C^*$-algebras
 (Definition 8.3 of {cite}`AnantharamanDelaroche2026`).
 
-:::{prf:proposition} Twist-uniform nuclearity
+:::{prf:proposition} Twist-uniform nuclearity, Proposition 4.41 of {cite}`LupiniCartanLength2026`
 :label: prop-dlc-five-twist-uniform-nuclearity
 
 Let $G$ be a locally compact
@@ -5148,11 +4827,9 @@ is nuclear for some twist }\Omega\to G \\
 twist }\Omega\to G.
 \end{split}
 $$ (eq-dlc-five-nuclearity-some-every-twist)
-
 :::
 
 :::{prf:proof}
-
 This is Theorem 5.4 of {cite}`Takeishi2014`, applied to Fell line
 bundles.
 :::
@@ -5164,7 +4841,7 @@ the sense of Definition 1.25 of {cite}`AnantharamanDelaroche2026`:
 the unit map is surjective, each range fibre maps onto the corresponding
 range fibre, and $(r,c)$ is open onto the appropriate fibre product.
 
-:::{prf:corollary} Exactness and nuclearity in the residual setting
+:::{prf:corollary} Exactness and nuclearity in the residual setting, Corollary 4.42 of {cite}`LupiniCartanLength2026`
 :label: cor-dlc-five-sources-residual-collapse
 
 Let $(A,D)$ be a separable
@@ -5211,7 +4888,6 @@ and all the conclusions of {prf:ref}`cor-dlc-five-length-principal-inner-exact` 
 :::
 
 :::{prf:proof}
-
 In case (i), {prf:ref}`prop-dlc-five-twist-uniform-nuclearity`,
 applied to the Weyl twist, makes $G$ amenable and makes every $A_\Omega$
 nuclear. Amenability also makes every twist exact
@@ -5250,7 +4926,7 @@ equalities are {prf:ref}`cor-dlc-five-length-principal-inner-exact`,
 which now applies without any of the additional hypotheses.
 :::
 
-:::{prf:remark} Additional implications
+:::{prf:remark} Additional implications, Remark 4.43 of {cite}`LupiniCartanLength2026`
 :label: rem-dlc-newex-scope
 
 A further preprint of LogicArtificialis {cite}`LupiniExactness2026` gives the
@@ -5290,7 +4966,7 @@ open kernel nor an étale source or target. It asserts amenability
 at infinity, without an additional claim of strong amenability at infinity.
 :::
 
-:::{prf:remark} Length comparison without an exact reference twist
+:::{prf:remark} Length comparison without an exact reference twist, Remark 4.44 of {cite}`LupiniCartanLength2026`
 :label: rem-dlc-five-no-exact-reference-twist
 
 {prf:ref}`cor-dlc-five-length-principal-inner-exact`
@@ -5312,7 +4988,7 @@ identify it with this quotient. The exactness conclusion of
 {prf:ref}`thm-dlc-geo-thm-main` applies when $H_b^1(G;\mathbb R)=0$.
 :::
 
-:::{prf:corollary} Postliminary finite-connecting-order dichotomy
+:::{prf:corollary} Postliminary finite-connecting-order dichotomy, Corollary 4.45 of {cite}`LupiniCartanLength2026`
 :label: cor-dlc-five-postliminary-finite-orc-dichotomy
 
 Let $(A,D)$ be a separable
@@ -5325,9 +5001,8 @@ $$
 $$
 
 This norm-closedness hypothesis holds, in particular, when $A$ has the
-centre-quotient property: that property is equivalent to weak centrality 
-(Corollary 3.9 of {cite}`ArchboldGogic2022`), and Proposition 
-{prf:ref}`prop-dlc-five-weak-central-first-band` deduces norm closedness from weak
+centre-quotient property: that property is equivalent to weak centrality
+(Corollary 3.9 of {cite}`ArchboldGogic2022`), and {prf:ref}`prop-dlc-five-weak-central-first-band` deduces norm closedness from weak
 centrality. For every twist $\Omega\to G$, put $A_\Omega=C_{\mathrm{r}
 }^*(G;\Omega)$. Then 
 
@@ -5344,10 +5019,8 @@ none does.
 :::
 
 :::{prf:proof}
-
 {prf:ref}`prop-dlc-five-weak-central-first-band` bounds all five entries of
-the dynamical length by one. Corollary 
-{prf:ref}`cor-dlc-five-length-principal-inner-exact` applies simultaneously to all
+the dynamical length by one. {prf:ref}`cor-dlc-five-length-principal-inner-exact` applies simultaneously to all
 twists, makes the dynamical lengths of their associated Cartan pairs equal,
 and restricts the common value to 
 
@@ -5370,7 +5043,7 @@ The continuous-trace assertion for the other twists also follows from
 {eq}`eq-dlc-five-continuous-trace-twist-independence`.
 :::
 
-:::{prf:proposition} Residual topological principality cannot be omitted
+:::{prf:proposition} Residual topological principality cannot be omitted, Proposition 4.46 of {cite}`LupiniCartanLength2026`
 :label: prop-dlc-five-postliminary-residual-sharpness
 
 There is a separable unital
@@ -5390,7 +5063,6 @@ amenable case.
 :::
 
 :::{prf:proof}
-
 Let $H=(\mathbb{Z}/2\mathbb{Z})^2$, written additively, and take the
 normalized scalar cocycle 
 
@@ -5492,7 +5164,7 @@ twisted algebras agree, and the full restriction sequence is exact
 completes the proof.
 :::
 
-:::{prf:corollary} Finite primitive spectrum with twist-uniform conclusion
+:::{prf:corollary} Finite primitive spectrum with twist-uniform conclusion, Corollary 4.47 of {cite}`LupiniCartanLength2026`
 :label: cor-dlc-five-principal-inner-exact-finite-primitive
 
 Let $G$ be a locally
@@ -5515,7 +5187,6 @@ No amenability hypothesis is required.
 :::
 
 :::{prf:proof}
-
 Since $\operatorname{Prim}(A_\Sigma)$ is finite, it has finite connecting order.
 Hence {prf:ref}`cor-dlc-five-universal-first-level` bounds every entry of $
 \ell(A_\Sigma,C(G^{(0)}))$ by one; {prf:ref}`cor-dlc-five-length-principal-inner-exact` then restricts the common dynamical
@@ -5545,7 +5216,7 @@ We now exclude all the lower successor fractions on the scale fixed in
 [](#sec-dlc-part-two-input). The absolute assertion requires no Cartan
 subalgebra or additional regularity hypothesis on the algebra.
 
-:::{prf:theorem} Successor lower-fraction exclusion
+:::{prf:theorem} Successor lower-fraction exclusion, Theorem 5.1 of {cite}`LupiniCartanLength2026`
 :label: thm-dlc-absolute-successor-exclusion
 
 For every separable unital $C^*$-algebra $A$ and every countable successor
@@ -5556,7 +5227,6 @@ $$
  \qquad
  \ell_{\mathrm{Aut}}(A)\ne\sigma+\tfrac12-\varepsilon.
 $$ (eq-dlc-absolute-successor-exclusion)
-
 :::
 
 The proof proceeds through compact incidence ranges. We first establish
@@ -5575,7 +5245,7 @@ carries its intrinsic Banach topology. The next lemma isolates the Vaught
 regularization argument in proof of Proposition 12, Section 2.2 of {cite}`LupiniCorrigendum2026`.
 Its proof uses only additive membership and is included in full.
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 5.2 of {cite}`LupiniCartanLength2026`
 :label: lem-dlc-inc-lem-regularization
 
 Let $N$ be a separable Banach space continuously and injectively
@@ -5586,11 +5256,9 @@ and $t_0>0$ such that
 $$
 B_N(0,t_0)\subseteq \mathcal F\subseteq N.
 $$
-
 :::
 
 :::{prf:proof}
-
 Write $N=\bigcup_j B_j$, with each $B_j$ a $G_\delta$ subset
 of $Y$. For each nonempty member $U$ of a countable open basis
 of intrinsic $N$, define
@@ -5624,7 +5292,7 @@ intrinsic interior. Translate that set by a point of its interior
 to obtain $\mathcal F$ containing a ball about zero.
 :::
 
-:::{prf:theorem} Terminal $c_0$ obstruction
+:::{prf:theorem} Terminal $c_0$ obstruction, Theorem 5.3 of {cite}`LupiniCartanLength2026`
 :label: thm-dlc-inc-thm-terminal
 
 Let $N$ be a separable Banach space continuously and injectively
@@ -5643,7 +5311,6 @@ Then $N\notin\mathbf{\Sigma}^0_3(Y)$.
 :::
 
 :::{prf:proof}
-
 Suppose otherwise and choose $\mathcal F,t_0$ as in
 {prf:ref}`lem-dlc-inc-lem-regularization`. Put $t=t_0/(2C)>0$ and
 $\mathcal K=[-t,t]^{\mathbb N}$. The series
@@ -5736,7 +5403,7 @@ The intrinsic norm on $N_F$ is the quotient norm of $C(K)/I_F$.
 If $R$ is an equivalence relation and $Q=\overline R$, then continuous
 $R$-invariance is equivalent to continuous $Q$-invariance.
 
-:::{prf:lemma} Compact graph geometry
+:::{prf:lemma} Compact graph geometry, Lemma 5.4 of {cite}`LupiniCartanLength2026`
 :label: lem-dlc-inc-lem-graph-geometry
 
 Let $R$ be an equivalence relation on $K$ and $Q=\overline R$.
@@ -5747,11 +5414,9 @@ Let $R$ be an equivalence relation on $K$ and $Q=\overline R$.
 - (ii) If $\mathsf d_Q(x_n,x_m)>4$ whenever $n\ne m$, then, after passing to a
   subsequence, the sets $\overline{R[x_n]}$ have open neighbourhoods with
   pairwise disjoint closures.
-
 :::
 
 :::{prf:proof}
-
 For (i), every class contains one of the finitely many centres. In each
 class choose a centre as representative and finite $Q$-paths joining the
 other centres to it. A common finite bound $m_0$ for their lengths shows
@@ -5804,7 +5469,7 @@ $$
 Since the continuous invariant kernels of $R$ and $Q$ coincide,
 $N_Q$ is the same intrinsic Banach space $N$.
 
-:::{prf:theorem} Increasing incidence obstruction
+:::{prf:theorem} Increasing incidence obstruction, Theorem 5.5 of {cite}`LupiniCartanLength2026`
 :label: thm-dlc-inc-thm-directed-incidence
 
 If $N_Q\subsetneq P_Q$, there are nonnegative $v_n\in C(K)$
@@ -5823,11 +5488,9 @@ Consequently,
 $$
  N\in\mathbf{\Sigma}^0_3(Y)\quad\Longrightarrow\quad N_Q=P_Q.
 $$ (eq-dlc-inc-eq-directed-additive)
-
 :::
 
 :::{prf:proof}
-
 We prove the geometric assertion by contraposition. Assume no sequence
 satisfying {eq}`eq-dlc-inc-eq-directed-certificate` exists. The kernel $I$
 is a closed unital real subalgebra of $C(K)$. The Gelfand representation
@@ -6036,7 +5699,7 @@ $N=N_F$, $P=P_F$, and $H_\alpha=s_\alpha^N(P)$, with $H_0=P$.
 At a limit ordinal the topology is the projective topology. We record
 the relation model, including the gauge calculation needed at limits.
 
-:::{prf:lemma} Successor gauges
+:::{prf:lemma} Successor gauges, Lemma 5.6 of {cite}`LupiniCartanLength2026`
 :label: lem-dlc-inc-lem-gauges
 
 Let $B_N$ be the intrinsic closed unit ball of $N$, and put
@@ -6057,7 +5720,6 @@ This equality respects the canonical topology.
 :::
 
 :::{prf:proof}
-
 Every continuous seminorm $\mathfrak q$ on $H_\alpha$ is bounded by a constant
 times the intrinsic norm on $N$, and hence by the same constant times
 the gauge on $V_\alpha$. The ambient norm on $P$ is at most twice the
@@ -6078,7 +5740,7 @@ The right side is the gauge closure of $N$. It is separable Banach;
 uniqueness of Polishable group topologies identifies the canonical topology.
 :::
 
-:::{prf:lemma} The path gauge
+:::{prf:lemma} The path gauge, Lemma 5.7 of {cite}`LupiniCartanLength2026`
 :label: lem-dlc-inc-lem-path-gauge
 
 For $c\in P_F$ define
@@ -6093,11 +5755,9 @@ Then $\mathfrak p_1(c)=\tfrac12W_F(c)$, allowing infinite values. In particular,
 $$
  \mathfrak p_1(T_Ff)=\frac12\sup_{(x,y)\in\operatorname{Eq}(F)}|f(x)-f(y)|.
 $$
-
 :::
 
 :::{prf:proof}
-
 Uniform limits of gradients are antisymmetric and have zero sums around
 finite cycles. Telescoping gives $\mathfrak p_1(c)\geq W_F(c)/2$: the closures of
 the quotient unit ball and of $T_F\{f:\|f\|_\infty\leq1\}$ coincide,
@@ -6138,7 +5798,7 @@ $$ (eq-dlc-inc-eq-relation-recursion)
 All closures are in $K^2$. The invariant kernels all equal $I_F$,
 because continuous invariance extends along paths and through closure.
 
-:::{prf:proposition} The relation model of the tower
+:::{prf:proposition} The relation model of the tower, Proposition 5.8 of {cite}`LupiniCartanLength2026`
 :label: prop-dlc-inc-prop-relation-tower
 
 For every countable ordinal $\beta$, the identification on intrinsic
@@ -6154,7 +5814,6 @@ successor stages correspond to restriction of gradients.
 :::
 
 :::{prf:proof}
-
 {prf:ref}`lem-dlc-inc-lem-gauges` and {prf:ref}`lem-dlc-inc-lem-path-gauge` prove the
 first successor case. Applied to $Q_\beta$, they also prove the
 successor-of-successor step; scaling the ambient norm leaves closures
@@ -6187,7 +5846,7 @@ identifies its completion with $H_{\lambda+1}$, proving
 gradients, and hence on their completions.
 :::
 
-:::{prf:corollary} Additive collapse at every stage
+:::{prf:corollary} Additive collapse at every stage, Corollary 5.9 of {cite}`LupiniCartanLength2026`
 :label: cor-dlc-inc-cor-all-stage-obstruction
 
 For every countable ordinal $\alpha$,
@@ -6196,11 +5855,9 @@ $$
  N\in\mathbf{\Sigma}^0_3(H_\alpha)
  \quad\Longrightarrow\quad H_{\alpha+1}=N.
 $$ (eq-dlc-inc-eq-all-stage-obstruction)
-
 :::
 
 :::{prf:proof}
-
 For $\alpha=0$, apply {prf:ref}`thm-dlc-inc-thm-directed-incidence` to the
 constant family $F_k=F$, and use
 {prf:ref}`prop-dlc-inc-prop-relation-tower`. For a successor $\alpha$,
@@ -6233,7 +5890,7 @@ is precisely $H_{\lambda+1}=N$ by
 (sec-dlc-additive-relativization-and-the-absolute-lengths)=
 ### Additive relativization and the absolute lengths
 
-:::{prf:corollary} Exclusion for compact incidence residuals
+:::{prf:corollary} Exclusion for compact incidence residuals, Corollary 5.10 of {cite}`LupiniCartanLength2026`
 :label: cor-dlc-inc-cor-all-successor-residuals
 
 For every compact incidence pair $N\subseteq P$ and every countable
@@ -6249,7 +5906,6 @@ $\nu+\tfrac12-\varepsilon$ for any countable successor ordinal $\nu$.
 :::
 
 :::{prf:proof}
-
 The additive part of Corollary 5.3 of {cite}`LupiniJEMS2026`, applied
 to the subgroup $N$, at stage $\beta$ and with residual index $2$, gives
 
@@ -6327,7 +5983,7 @@ contrary to {prf:ref}`cor-dlc-inc-cor-all-successor-residuals`. This proves
 both absolute exclusions.
 :::
 
-:::{prf:corollary} Successor lower-fraction exclusion for Cartan pairs
+:::{prf:corollary} Successor lower-fraction exclusion for Cartan pairs, Theorem 5.1 of {cite}`LupiniCartanLength2026`
 :label: cor-dlc-cartan-successor-exclusion
 
 For every separable unital Cartan pair and every countable successor
@@ -6344,6 +6000,35 @@ absolute automorphism length, which {prf:ref}`thm-dlc-absolute-successor-exclusi
 length equals the circle-valued length by {prf:ref}`lem-dlc-additive-coefficients`,
 so it is excluded as well.
 :::
+
+:::{prf:theorem} LogicArtificialis, Theorem 5.1 of {cite}`LupiniCartanLength2026`
+:label: thm-la-dlc-successor-exclusion
+
+Let $A$ be a separable unital C*-algebra and $\sigma$ a countable successor
+ordinal. Then $\ell_{\operatorname{aut}}(A)\neq\sigma+\tfrac12-\varepsilon$ and
+$\ell_{\operatorname{Aut}}(A)\neq\sigma+\tfrac12-\varepsilon$. Hence no coordinate
+of the dynamical length of a separable unital Cartan pair takes such a value,
+and neither does the real cohomological length of its Weyl groupoid
+(Theorem 5.1 of {cite}`LupiniCartanLength2026`).
+:::
+
+:::{prf:proof}
+This is {prf:ref}`thm-dlc-absolute-successor-exclusion` and {prf:ref}`cor-dlc-cartan-successor-exclusion`.
+:::
+
+*Proof summary.* By the absolute comparison
+({prf:ref}`thm-la-der-equality`) it suffices to treat the derivation length,
+and the case $\sigma=1$ was known (Corollary 8.5 of {cite}`LupiniDerivationLength2026`).
+The residual of the inner derivations has a scalar presentation by the gradients
+of continuous real functions on a compact metrizable space along a closed
+symmetric incidence relation (Proposition 9.20 and
+Lemma 9.21 of {cite}`LupiniDerivationLength2026`). The proof then works with such compact
+incidence ranges: a $\boldsymbol\Sigma^0_3$ obstruction for a Banach space
+continuously included in a Fréchet space, proved by a Vaught regularisation
+argument; compact graph separation, which produces this obstruction whenever the
+next incidence completion is proper; increasing countable families of compact
+relations for the canonical limit topologies; and additive relativisation at all
+canonical stages.
 
 The limit case of {prf:ref}`cor-dlc-inc-cor-all-stage-obstruction` is essential
 for successors immediately following a nonzero limit. It uses all the
@@ -6393,7 +6078,7 @@ have the more general groupoid hypotheses specified in their statements.
 The cohomology companion's successor-termination theorem gives the following
 statement about the canonical Solecki subgroups.
 
-:::{prf:proposition} Transfer of successor termination
+:::{prf:proposition} Transfer of successor termination, Proposition 6.1 of {cite}`LupiniCartanLength2026`
 :label: prop-dlc-five-transfer-successor-termination
 
 Let $G$ be a locally
@@ -6416,18 +6101,16 @@ R_{\gamma+1}=B^1(G;\mathbb R)
 T_{\gamma+1}=B^1(G;\mathbb T)
 =B^1(G;\mathbb T)\exp_i(R_{\gamma+1}).
 $$ (eq-dlc-five-terminal-absorption)
-
 :::
 
 :::{prf:proof}
-
 The implication between the first two equalities is precisely
 (Proposition 3.34 of {cite}`LupiniGroupoidLength2026`).
 Exponentiation sends real coboundaries to circle coboundaries, which gives
 the last equality in {eq}`eq-dlc-five-terminal-absorption`.
 :::
 
-:::{prf:remark}
+:::{prf:remark} Remark 6.2 of {cite}`LupiniCartanLength2026`
 :label: rem-dlc-successor-termination
 
 Equality of numerical lengths does not assert that exponentiation gives a
@@ -6444,7 +6127,7 @@ Proposition 3.11 and Corollary 3.12 of {cite}`LupiniGroupoidLength2026`. We reco
 consequences for the covered cohomology groups; the numerical equality
 $r=\tau$ is already unconditional for compact unit space.
 
-:::{prf:corollary} Sheaf–Bockstein identification
+:::{prf:corollary} Sheaf–Bockstein identification, Corollary 6.3 of {cite}`LupiniCartanLength2026`
 :label: cor-dlc-five-sheaf-bockstein-identification
 
 Let $G$ be a locally
@@ -6461,14 +6144,13 @@ phantom subgroup, and hence the phantom lengths.
 :::
 
 :::{prf:proof}
-
 Exponentiation has a continuous homomorphic lift on cocycles, so its
 algebraic bijectivity makes it a bijective airomorphism. The bijective
 clause of {prf:ref}`lem-dlc-airomorphism-transfer` gives equality of all
 phantom subgroups and of the phantom lengths.
 :::
 
-:::{prf:proposition} Coefficient comparison under degreewise exactness
+:::{prf:proposition} Coefficient comparison under degreewise exactness, Proposition 6.4 of {cite}`LupiniCartanLength2026`
 :label: prop-dlc-five-ample-integral-image-equality
 
 Let $G$ be a locally compact
@@ -6512,7 +6194,6 @@ exactness hypothesis is automatic when $G$ is ample.
 :::
 
 :::{prf:proof}
-
 We give the continuous-bar argument directly. For
 $\sigma\in Z^1(G;\mathbb T)$, degree-one exactness supplies
 $a\in C^1(G;\mathbb R)$ with $\exp_i(a)=\sigma$. Then
@@ -6574,7 +6255,7 @@ continuous real logarithm, which proves
 {eq}`eq-dlc-five-degreewise-exponential-exactness` in all degrees.
 :::
 
-:::{prf:corollary} Bounded integral torsion and residual exponentiation
+:::{prf:corollary} Bounded integral torsion and residual exponentiation, Corollary 6.5 of {cite}`LupiniCartanLength2026`
 :label: cor-dlc-five-bounded-integral-torsion-residual-exponentiation
 
 Let $G$ be a
@@ -6599,11 +6280,10 @@ is a bijective airomorphism and preserves every phantom subgroup.
 :::
 
 :::{prf:proof}
-
 The residual assertion is Corollary 3.46 of {cite}`LupiniGroupoidLength2026`.
 :::
 
-:::{prf:corollary} Closed-lattice residual identification
+:::{prf:corollary} Closed-lattice residual identification, Corollary 6.6 of {cite}`LupiniCartanLength2026`
 :label: cor-dlc-five-closed-lattice-residual-identification
 
 Let $G$ be a locally compact
@@ -6645,13 +6325,12 @@ preserves every phantom subgroup.
 :::
 
 :::{prf:proof}
-
 The residual identification is Proposition 3.45 of {cite}`LupiniGroupoidLength2026`, using the circle
 residual model transported by exponentiation. Its bijective airomorphism
 preserves all phantom subgroups by {prf:ref}`lem-dlc-airomorphism-transfer`.
 :::
 
-:::{prf:corollary} A free infinite orbit at the bounded-zero endpoint
+:::{prf:corollary} A free infinite orbit at the bounded-zero endpoint, Corollary 6.7 of {cite}`LupiniCartanLength2026`
 :label: cor-dlc-five-free-infinite-orbit-endpoint
 
 Let $G$ be a locally compact
@@ -6677,11 +6356,8 @@ topologically principal, every such Cartan pair has the first dynamical length.
 :::
 
 :::{prf:proof}
-
-(Proposition 3.23 of {cite}`LupiniGroupoidLength2026`)
-gives $r=\tau\in\{0,\tfrac12\}$. (Lemma 6.4(2) of {cite}`LupiniNormalizer2026`) supplies $f_n\in C(G^{(0)},[0,1])$ with $
-\partial f_n\to0$ compact-open and with two points of one orbit on which $
-f_n $ takes the values zero and one. Therefore 
+Proposition 3.23 of {cite}`LupiniGroupoidLength2026`
+gives $r=\tau\in\{0,\tfrac12\}$. Lemma 6.4(2) of {cite}`LupiniNormalizer2026` supplies $f_n\in C(G^{(0)},[0,1])$ with $\partial f_n\to0$ compact-open and with two points of one orbit on which $f_n$ takes the values zero and one. Therefore
 
 $$
 \operatorname{dist}_\infty \bigl(f_n,C(G^{(0)},\mathbb{R})^G\bigr)\geq\tfrac12.
@@ -6707,7 +6383,7 @@ have the same dynamical length for every twist. Under residual topological
 principality, {prf:ref}`cor-dlc-five-length-principal-inner-exact` excludes the second dynamical length.
 :::
 
-:::{prf:proposition} Minimal bounded cocycles
+:::{prf:proposition} Minimal bounded cocycles, Proposition 6.8 of {cite}`LupiniCartanLength2026`
 :label: prop-dlc-five-minimal-bounded-cocycle-vanishing
 
 Let $G$ be a minimal
@@ -6717,11 +6393,9 @@ Then every bounded continuous real cocycle is a coboundary. In particular,
 $$
 H_{\mathrm{b}}^1(G;\mathbb{R})=0, \qquad \ell_{\mathrm{b}}^1(G;\mathbb{R})=0.
 $$
-
 :::
 
 :::{prf:proof}
-
 Renault's bounded-cocycle theorem (Theorem 1.2 of {cite}`Renault2012`)
 gives a continuous transfer function for every bounded continuous real
 cocycle. The transfer function is bounded because $G^{(0)}$ is compact. Thus
@@ -6729,7 +6403,7 @@ the bounded cocycle group equals its coboundary subgroup, and both displayed
 conclusions follow.
 :::
 
-:::{prf:corollary} Minimal-groupoid endpoint classification
+:::{prf:corollary} Minimal-groupoid endpoint classification, Corollary 6.9 of {cite}`LupiniCartanLength2026`
 :label: cor-dlc-five-minimal-endpoints
 
 Let $G$ be a minimal effective locally
@@ -6755,12 +6429,9 @@ The corresponding dynamical lengths are those in the minimal case of
 :::
 
 :::{prf:proof}
-
 {prf:ref}`prop-dlc-five-minimal-bounded-cocycle-vanishing` gives $\rho=0$.
-Hence (Proposition 3.23 of {cite}`LupiniGroupoidLength2026`) gives $
-r=\tau\in\{0,\tfrac12\}$. If the unit space is finite, effectiveness and
-minimality make $G$ a finite transitive principal groupoid, so Proposition 
-{prf:ref}`prop-dlc-principal-compactness-zero-sheet` gives $r=\tau=0$.
+Hence (Proposition 3.23 of {cite}`LupiniGroupoidLength2026`) gives $r=\tau\in\{0,\tfrac12\}$. If the unit space is finite, effectiveness and
+minimality make $G$ a finite transitive principal groupoid, so {prf:ref}`prop-dlc-principal-compactness-zero-sheet` gives $r=\tau=0$.
 
 Suppose that the unit space is infinite. Effectiveness supplies a unit with
 trivial isotropy; its orbit is dense by minimality and hence infinite.
@@ -6771,7 +6442,7 @@ The assertion about dynamical lengths is the minimal case of
 {prf:ref}`prop-dlc-five-prime-cartan-pairs`.
 :::
 
-:::{prf:corollary} Property-(T) zero rigidity
+:::{prf:corollary} Property-(T) zero rigidity, Corollary 6.10 of {cite}`LupiniCartanLength2026`
 :label: cor-dlc-five-property-t-zero-rigidity
 
 Let $G$ be a locally compact Polish 
@@ -6803,11 +6474,9 @@ $$
 (A,D)\cong\bigl(M_n(\mathbb{C}),\mathbb{C}^n\bigr),\qquad \ell
 (A,D)=(0,0,0,0,0).
 $$
-
 :::
 
 :::{prf:proof}
-
 Dell'Aiera and Willett prove that a minimal a-T-menable groupoid with
 topological property (T) and an invariant probability measure is
 finite (Theorem 6.1 of {cite}`DellAieraWillett2022`). Minimality
@@ -6845,7 +6514,7 @@ first assertion now applies; since $|G^{(0)}|=\dim_{\mathbb{C}}D$, it gives
 the displayed Cartan-pair isomorphism and zero dynamical length.
 :::
 
-:::{prf:lemma} Finite products on the phantom scale
+:::{prf:lemma} Finite products on the phantom scale, Lemma 6.11 of {cite}`LupiniCartanLength2026`
 :label: lem-dlc-five-finite-product-operation
 
 For a finite nonempty list $v_1,\ldots,v_m\in\omega_1^{\mathrm{Ph}}$,
@@ -6869,11 +6538,9 @@ $$
 =\mathcal J\left(\ell_{\mathrm{Ph}}(E_1/N_1),\ldots,
                   \ell_{\mathrm{Ph}}(E_m/N_m)\right).
 $$
-
 :::
 
 :::{prf:proof}
-
 The canonical stages and their topologies commute with finite products:
 
 $$
@@ -6910,7 +6577,7 @@ These are precisely the alternatives in
 {eq}`eq-dlc-five-finite-product-operation`.
 :::
 
-:::{prf:proposition} Universal finite direct-sum formula
+:::{prf:proposition} Universal finite direct-sum formula, Proposition 6.12 of {cite}`LupiniCartanLength2026`
 :label: prop-dlc-five-universal-finite-sums
 
 Let $(A_j,D_j)$, $1\leq j\leq m$, be
@@ -6930,7 +6597,6 @@ exactness assumption, or existence of an exact twist is required.
 :::
 
 :::{prf:proof}
-
 The Weyl groupoid and twist of the sum are the finite disjoint unions of
 those of the summands. Hence each real or circle cocycle pair is the finite
 product of the corresponding component pairs. {prf:ref}`lem-dlc-five-finite-product-operation` first computes the ordinary circle
@@ -6990,7 +6656,30 @@ their coordinatewise maximum, proving
 {eq}`eq-dlc-five-universal-finite-sums`.
 :::
 
-:::{prf:remark}
+:::{prf:proposition} LogicArtificialis, Proposition 6.12 of {cite}`LupiniCartanLength2026`
+:label: prop-la-dlc-direct-sums
+
+For separable unital Cartan pairs $(A_1,D_1),\dots,(A_m,D_m)$,
+
+$$
+\ell\Bigl(\bigoplus_{j=1}^mA_j,\bigoplus_{j=1}^mD_j\Bigr)=\max_{1\leq j\leq m}\ell(A_j,D_j),
+$$
+
+the maximum being taken coordinatewise (Proposition 6.12 of {cite}`LupiniCartanLength2026`).
+:::
+
+:::{prf:proof}
+This is {prf:ref}`prop-dlc-five-universal-finite-sums`.
+:::
+
+*Proof summary.* The Weyl groupoid and twist of the sum are the disjoint
+unions of those of the summands, so the cocycle pairs and the derivation and
+automorphism pairs of the sum are finite products of those of the summands. The
+phantom length of a finite product is computed by an operation on the scale that
+agrees with the maximum except at lower fractional values, and these are excluded
+by {prf:ref}`thm-la-dlc-successor-exclusion`.
+
+:::{prf:remark} Remark 6.13 of {cite}`LupiniCartanLength2026`
 :label: rem-dlc-covered-coefficient-identifications-and-minimal-groupoids
 
 The correction in {eq}`eq-dlc-five-finite-product-operation` remains
@@ -7004,7 +6693,7 @@ coordinate that could trigger it, yielding the unrestricted maximum
 formula {eq}`eq-dlc-five-universal-finite-sums`.
 :::
 
-:::{prf:corollary} Finite sums of prime Cartan pairs
+:::{prf:corollary} Finite sums of prime Cartan pairs, Corollary 6.14 of {cite}`LupiniCartanLength2026`
 :label: cor-dlc-five-finite-prime-sum-trichotomy
 
 Let $(A,D)$ be a separable
@@ -7051,7 +6740,7 @@ coordinatewise.
 The zero-endpoint compactness criterion does not require principality for
 finitely generated transformation groupoids.
 
-:::{prf:corollary} Cohomological stability of finitely generated actions
+:::{prf:corollary} Cohomological stability of finitely generated actions, Corollary 6.15 of {cite}`LupiniCartanLength2026`
 :label: cor-dlc-five-finitely-generated-action-zero-criterion
 
 Let a finitely
@@ -7081,11 +6770,9 @@ $$
 (0,0,1,p_\Sigma,1),\quad p_\Sigma\in\{0,\tfrac12\}, & \text{otherwise}.
 \end{cases}
 $$ (eq-dlc-five-effective-finitely-generated-twisted-tuples)
-
 :::
 
 :::{prf:proof}
-
 Fix a finite symmetric generating set $S$ of $\Gamma$. A real cocycle is
 determined by its restrictions to $X\times S$, and the norm 
 
@@ -7118,7 +6805,7 @@ formula follows from {prf:ref}`cor-dlc-five-compact-effective-classification`
 action.
 :::
 
-:::{prf:remark}
+:::{prf:remark} Remark 6.16 of {cite}`LupiniCartanLength2026`
 :label: rem-dlc-finitely-generated-transformation-groupoids
 
 The Cartan-pair dynamical length $(0,0,1,0,1)$ shows why freeness is
@@ -7141,7 +6828,7 @@ trichotomy. The length comparison uses residual topological principality
 alone; exact twists are used below to identify primitive spectra with
 quasi-orbit spaces and obtain the finite-connecting-order bound.
 
-:::{prf:corollary} Finite Hausdorff quasi-orbit spaces
+:::{prf:corollary} Finite Hausdorff quasi-orbit spaces, Corollary 6.17 of {cite}`LupiniCartanLength2026`
 :label: cor-dlc-five-finite-hausdorff-quasi-orbit
 
 Let $G$ be a locally compact
@@ -7180,7 +6867,7 @@ is compact. Formula {eq}`eq-dlc-five-geometric-zero-derivation-tuples` proves
 the dichotomy.
 :::
 
-:::{prf:corollary} Bounded-cohomology zero sheet under residual topological principality
+:::{prf:corollary} Bounded-cohomology zero sheet under residual topological principality, Corollary 6.18 of {cite}`LupiniCartanLength2026`
 :label: cor-dlc-five-exact-witness-zero-sheet-decomposition
 
 Let $G$ be a locally
@@ -7209,7 +6896,6 @@ and basic-half dynamical length if $G$ is noncompact.
 :::
 
 :::{prf:proof}
-
 {prf:ref}`cor-dlc-five-length-principal-inner-exact` gives $d_\Sigma=\rho$
 for every twist, so (1)–(3) are equivalent. {prf:ref}`thm-dlc-five-universal-zero-derivation-geometry` identifies them with (4). Finally, a proper groupoid with compact unit space is compact, while a
 compact residually topologically principal groupoid is principal. The final
@@ -7217,7 +6903,7 @@ length assertion is therefore {eq}`eq-dlc-five-geometric-zero-derivation-tuples`
 Exactness of every twist follows from {prf:ref}`thm-dlc-geo-thm-main`.
 :::
 
-:::{prf:theorem} Structural dynamical-length trichotomy at finite connecting order
+:::{prf:theorem} Structural dynamical-length trichotomy at finite connecting order, Theorem 6.19 of {cite}`LupiniCartanLength2026`
 :label: thm-dlc-five-finite-connecting-structural-trichotomy
 
 Let $G$ be a locally
@@ -7234,11 +6920,9 @@ noncompact}, \\
 (1,1,1,1,1), & \text{if it does not exist}.
 \end{cases}
 $$ (eq-dlc-five-finite-connecting-exact-trichotomy)
-
 :::
 
 :::{prf:proof}
-
 Choose an exact twist $\Sigma _0\to G$ and put $A_0=C_{\mathrm{r}
 }^*(G;\Sigma _0)$. For the Fell line bundle of $\Sigma_0$, the unit-fibre
 algebra is $C(X)$, its primitive spectrum is $X$, and its dual groupoid
@@ -7268,7 +6952,7 @@ and only $(1,1,1,1,1)$ remains. This is precisely
 {eq}`eq-dlc-five-finite-connecting-exact-trichotomy`.
 :::
 
-:::{prf:corollary} Exact quasi-orbit correspondence and finite-space trichotomy
+:::{prf:corollary} Exact quasi-orbit correspondence and finite-space trichotomy, Corollary 6.20 of {cite}`LupiniCartanLength2026`
 :label: cor-dlc-five-finite-quasi-orbit-exact-trichotomy
 
 Let $G$ be a locally
@@ -7310,7 +6994,6 @@ conclusions.
 :::
 
 :::{prf:proof}
-
 Assume first that $Q(G)$ is finite. If it is Hausdorff, {prf:ref}`cor-dlc-five-finite-hausdorff-quasi-orbit` already gives the first two rows,
 without residual topological principality or the existence of an exact twist.
 
@@ -7341,7 +7024,7 @@ of every twist in the Kirchberg–Wassermann exact or amenable cases.
 (sec-dlc-categorical-equivalence-and-ample-reductions)=
 ### Categorical equivalence and ample reductions
 
-:::{prf:theorem} Continuous categorical-equivalence invariance
+:::{prf:theorem} Continuous categorical-equivalence invariance, Theorem 6.21 of {cite}`LupiniCartanLength2026`
 :label: thm-dlc-five-categorical-equivalence-invariance
 
 Let $G$ and $H$ be
@@ -7415,7 +7098,6 @@ topologically principal.
 :::
 
 :::{prf:proof}
-
 Pullback by $F$ and $K$ gives continuous homomorphisms on cocycle groups and
 carries coboundaries to coboundaries. Let $\eta:\operatorname{id}_G\Rightarrow KF$
 and $\zeta:\operatorname{id}_H\Rightarrow FK$ be the given natural isomorphisms. For 
@@ -7541,7 +7223,34 @@ for every twist $\Sigma\to G$, and gives the analogous identities for every $
 holds on the exceptional sheet.
 :::
 
-:::{prf:remark} Categorical equivalence versus Morita equivalence
+:::{prf:theorem} LogicArtificialis, Theorem 6.21 of {cite}`LupiniCartanLength2026`
+:label: thm-la-dlc-categorical-invariance
+
+Let $G$ and $H$ be locally compact Polish groupoids, and suppose there are
+continuous functors $F\colon G\to H$ and $K\colon H\to G$ with continuous natural
+isomorphisms $\operatorname{id}_G\Rightarrow KF$ and $\operatorname{id}_H\Rightarrow FK$.
+Then $\ell^1(G;\mathbb{R})=\ell^1(H;\mathbb{R})$ and
+$\ell^1(G;\mathbb{T})=\ell^1(H;\mathbb{T})$, and if both unit spaces are compact,
+$\ell^1_{\mathrm b}(G;\mathbb{R})=\ell^1_{\mathrm b}(H;\mathbb{R})$. If moreover $G$
+and $H$ are effective and étale, then for all twists $\Sigma\to G$ and
+$\Omega\to H$ the associated Cartan pairs have the same coordinates $\rho$,
+$\tau$, $d$, $q$, and the same dynamical length unless
+$(\tau,d,q)=(0,1,1)$ for both; this exception disappears if $G$ and $H$ are
+residually topologically principal (Theorem 6.21 of {cite}`LupiniCartanLength2026`).
+:::
+
+:::{prf:proof}
+This is {prf:ref}`thm-dlc-five-categorical-equivalence-invariance`.
+:::
+
+*Proof summary.* Pullback along $F$ and $K$ maps cocycles to cocycles and
+coboundaries to coboundaries, and the natural isomorphisms provide explicit
+potentials showing that the composites act as the identity on cohomology. The
+resulting isomorphisms of groups with a Polish cover preserve phantom lengths.
+The statements on Cartan pairs follow from
+{prf:ref}`cor-la-dlc-twist-rigidity` and {prf:ref}`cor-la-dlc-residual-collapse`.
+
+:::{prf:remark} Categorical equivalence versus Morita equivalence, Remark 6.22 of {cite}`LupiniCartanLength2026`
 :label: rem-dlc-five-bar-cohomology-not-general-morita
 
 {prf:ref}`thm-dlc-five-categorical-equivalence-invariance` is not a general
@@ -7583,7 +7292,7 @@ This does not affect the full-open ample result below, whose return-section
 argument directly preserves the continuous-bar subgroups.
 :::
 
-:::{prf:theorem} Return-section invariance
+:::{prf:theorem} Return-section invariance, Theorem 6.23 of {cite}`LupiniCartanLength2026`
 :label: thm-dlc-five-return-section-invariance
 
 Let $G$ be a locally compact
@@ -7638,7 +7347,6 @@ topologically principal.
 :::
 
 :::{prf:proof}
-
 Put $\kappa=s\circ\eta:X\to U$, let $i:G|_U\hookrightarrow G$ be inclusion,
 and define 
 
@@ -7656,7 +7364,7 @@ that theorem for the four twist-independent entries of the dynamical length
 and for its off-sheet invariance apply.
 :::
 
-:::{prf:corollary} Full-open cohomological invariance
+:::{prf:corollary} Full-open cohomological invariance, Corollary 6.24 of {cite}`LupiniCartanLength2026`
 :label: cor-dlc-five-full-open-cohomological-invariance
 
 Let $G$ be a locally
@@ -7669,7 +7377,6 @@ its dynamical conclusions.
 :::
 
 :::{prf:proof}
-
 Fullness and ampleness give compact open bisections $B_n$, $n\in\mathbb{N}$,
 such that $s(B_n)\subseteq U$ and the sets $r(B_n)$ cover $X$. Put 
 
@@ -7690,7 +7397,7 @@ iso-airomorphisms and all the additional conclusions under the theorem's
 hypotheses.
 :::
 
-:::{prf:corollary} Morita–Kakutani invariance
+:::{prf:corollary} Morita–Kakutani invariance, Corollary 6.25 of {cite}`LupiniCartanLength2026`
 :label: cor-dlc-five-morita-kakutani-invariance
 
 Let $G$ and $H$ be locally
@@ -7732,7 +7439,6 @@ topologically principal.
 :::
 
 :::{prf:proof}
-
 The cited equivalence theorem, whose ampleness and $\sigma$-compact unit space hypotheses hold here, supplies through its Kakutani clause full clopen subsets $U\subseteq
 G^{(0)}$ and $V\subseteq H^{(0)}$ such that $G|_U\cong H|_V$. Apply
 {prf:ref}`cor-dlc-five-full-open-cohomological-invariance` on both sides and
@@ -7757,7 +7463,29 @@ dynamical lengths of the
 associated Cartan pairs also on the exceptional sheet.
 :::
 
-:::{prf:remark}
+:::{prf:corollary} LogicArtificialis, Corollary 6.25 of {cite}`LupiniCartanLength2026`
+:label: cor-la-dlc-morita-kakutani
+
+The conclusions of {prf:ref}`thm-la-dlc-categorical-invariance` hold for locally
+compact Polish ample groupoids that are Morita equivalent, Kakutani equivalent or
+weakly Kakutani equivalent in the sense of Theorem 3.12 of {cite}`FarsiKumjianPaskSims2019`
+(Corollary 6.25 of {cite}`LupiniCartanLength2026`).
+:::
+
+:::{prf:proof}
+This is {prf:ref}`cor-dlc-five-morita-kakutani-invariance`.
+:::
+
+*Proof summary.* By Theorem 3.12 of {cite}`FarsiKumjianPaskSims2019` the two
+groupoids have isomorphic reductions $G|_U\cong H|_V$ to full clopen subsets of
+their unit spaces. For an ample groupoid, reduction to a full open subset of the
+unit space preserves the cohomology and, under the hypotheses of the
+theorem, the dynamical length, and
+{prf:ref}`thm-la-dlc-categorical-invariance` applies to the isomorphism of the
+reductions. Residual topological principality is preserved by groupoid
+equivalence (Theorem 3.4(ii) of {cite}`VanWykWilliams2024`).
+
+:::{prf:remark} Remark 6.26 of {cite}`LupiniCartanLength2026`
 :label: rem-dlc-categorical-equivalence-and-ample-reductions
 
 The residual-principality conclusion of
@@ -7783,7 +7511,7 @@ $(L,L,L,L,L)$, where $L$ is a countable successor ordinal, an ordinary
 half-value $\alpha+\tfrac12>1$, or an upper half-value
 $\alpha+\tfrac12+\varepsilon>1$.
 
-:::{prf:remark} Common values above the first level
+:::{prf:remark} Common values above the first level, Remark 6.27 of {cite}`LupiniCartanLength2026`
 :label: rem-dlc-fractional-common-values
 
 Every value $L>1$ allowed by the preceding exclusions is realized as
@@ -7796,6 +7524,21 @@ half-values over every nonzero countable ordinal
 transfinite constructions are contained in that preprint. Those results apply the comparison and exclusion
 theorems proved here; they are recorded for completeness and are not
 used in any proof in the present paper.
+:::
+
+:::{prf:remark}
+:label: rem-la-dlc-af
+
+Every value $L>1$ of the scale not excluded by
+{prf:ref}`thm-la-dlc-comparison`(6) is the common value of all five
+coordinates of the dynamical length of a separable unital Cartan pair, already
+with trivial twist and principal amenable Weyl groupoid: standard AF diagonals of
+$2$-subhomogeneous AF algebras realise every countable successor ordinal and,
+over every nonzero countable ordinal $\mu$, both $\mu+\tfrac12$ and
+$\mu+\tfrac12+\varepsilon$ (Remark 6.27 of {cite}`LupiniCartanLength2026`)
+({prf:ref}`thm-la-afs-spectrum` and {prf:ref}`thm-la-afs-realizations`).
+[](#sec-dynamical-spectra-af) computes all the dynamical spectra of AF
+algebras and their Cartan pairs.
 :::
 
 The two exceptional general-groupoid pairs from
@@ -7814,7 +7557,7 @@ principality without an exact reference twist.
 The remaining possible twist dependence does occur, even for a compact
 amenable groupoid.
 
-:::{prf:proposition} Twist dependence at the zero circle endpoint
+:::{prf:proposition} Twist dependence at the zero circle endpoint, Proposition 6.28 of {cite}`LupiniCartanLength2026`
 :label: prop-dlc-twist-dependent-setwise-length
 
 There is a compact metrizable effective Hausdorff étale groupoid $G$
@@ -7837,7 +7580,6 @@ $A_L$ belongs to $D$.
 :::
 
 :::{prf:proof}
-
 Let $Y=\mathbb{RP}^2$, let $\pi:S^2\to Y$ be the antipodal double cover,
 and consider the Hermitian complex line bundle
 
@@ -7998,6 +7740,38 @@ Finally, $G$ is compact, effective, and nonprincipal, so
 for both twists. This proves the two asserted quintuples.
 :::
 
+:::{prf:proposition} LogicArtificialis, Proposition 6.28 of {cite}`LupiniCartanLength2026`
+:label: prop-la-dlc-twist-dependence
+
+There are a compact metrizable, effective, amenable Hausdorff étale groupoid $G$
+and a twist $\Sigma_L\to G$ such that, with $D=C(G^{(0)})$,
+
+$$
+\ell(C^*_{\mathrm r}(G;\Sigma_L),D)=(0,0,1,0,1),\qquad
+\ell(C^*_{\mathrm r}(G),D)=(0,0,1,\tfrac12,1)
+$$
+
+(Proposition 6.28 of {cite}`LupiniCartanLength2026`). Thus the exceptional sheet of
+{prf:ref}`cor-la-dlc-twist-rigidity` occurs.
+:::
+
+:::{prf:proof}
+This is {prf:ref}`prop-dlc-twist-dependent-setwise-length`; its two
+quintuples lie on the sheet $(\tau,d,q)=(0,1,1)$ and differ in the coordinate $p$.
+:::
+
+*Proof summary.* Let $Y$ be the real projective plane and
+$S=\{0\}\cup\{\pm1/n:n\geq1\}$, and let $G$ be the transformation groupoid of the
+action of $\mathbb{Z}/2\mathbb{Z}$ on $Y\times S$ by $(y,x)\mapsto(y,-x)$. The twist
+$\Sigma_L$ is built from the Hermitian line bundle $L$ on $Y$ obtained from the
+trivial bundle on the sphere by the antipodal identification $(z,w)\sim(-z,-w)$;
+its square is trivial, but it has no nowhere-zero continuous section. For this
+reason every unitary normaliser of $D$ in $C^*_{\mathrm r}(G;\Sigma_L)$ lies in
+$D$, so the setwise relative inner automorphisms coincide with the pointwise ones,
+which form a closed subgroup, and $p=0$. For the trivial twist, automorphisms that
+flip infinitely many of the pairs $\{1/n,-1/n\}$ are limits of inner ones without
+being inner, and $p=\tfrac12$. The other coordinates are computed directly.
+
 (sec-dlc-op-sec-exceptional-groupoid-pairs)=
 ## Exceptional cohomological pairs beyond open source maps
 
@@ -8025,7 +7799,7 @@ $$
 where $E$ has its compact-open Fréchet topology and $B$ its
 intrinsic quotient Banach norm from $C(X,\mathbb R)/I$.
 
-:::{prf:proposition}
+:::{prf:proposition} Proposition 7.1 of {cite}`LupiniCartanLength2026`
 :label: prop-dlc-op-prop-sigma-three-closed
 
 If $B\in\boldsymbol\Sigma^0_3(E)$, then $B$ is closed in the
@@ -8033,7 +7807,6 @@ uniform norm on $Z_b^1(G;\mathbb R)$.
 :::
 
 :::{prf:proof}
-
 Choose increasing compact subsets $H_k$ whose interiors cover $G$,
 and set
 
@@ -8080,9 +7853,16 @@ The equality $N_Q=P_Q$ says exactly that $B$ is already complete,
 and hence uniformly closed in $Z_b^1(G;\mathbb R)$.
 :::
 
-:::{prf:proof}
+:::{prf:corollary} LogicArtificialis, Corollary 7.2 of {cite}`LupiniCartanLength2026`
+:label: cor-la-dlc-no-lower-pair
 
-*Proof of {prf:ref}`cor-la-dlc-no-lower-pair`.* The ordinary real and circle lengths are equal by
+No locally compact Polish groupoid $G$ with compact unit space has
+$(\ell^1_{\mathrm b}(G;\mathbb{R}),\ell^1(G;\mathbb{T}))=(\tfrac32,\tfrac32-\varepsilon)$
+(Corollary 7.2 of {cite}`LupiniCartanLength2026`).
+:::
+
+:::{prf:proof}
+The ordinary real and circle lengths are equal by
 Theorem 4.1 of {cite}`LupiniGroupoidLength2026`. The proposed ordinary length
 $\tfrac32-\varepsilon$ therefore puts $B$ in
 $\boldsymbol\Sigma^0_3(E)$, as also recorded in
@@ -8099,7 +7879,16 @@ Uniform closedness makes this at most one, contradicting
 $\rho=\tfrac32$.
 :::
 
-:::{prf:remark} Proof dependency
+*Proof summary.* Since $\ell^1(G;\mathbb{R})=\ell^1(G;\mathbb{T})$
+({prf:ref}`thm-la-gcl-coefficients`), the value $\tfrac32-\varepsilon$ makes the
+real coboundaries a $\boldsymbol\Sigma^0_3$ subset of the cocycles. The norms of
+coboundaries on an increasing sequence of compact sets of arrows are the norms of
+gradients along compact incidence relations on the unit space, and the incidence
+theorem behind {prf:ref}`thm-la-dlc-successor-exclusion` shows that a
+$\boldsymbol\Sigma^0_3$ space of coboundaries is closed in the bounded cocycles for
+the uniform norm, which forces $\ell^1_{\mathrm b}(G;\mathbb{R})\leq1$.
+
+:::{prf:remark} Proof dependency, Remark 7.3 of {cite}`LupiniCartanLength2026`
 :label: rem-dlc-proof-dependency
 
 {prf:ref}`cor-la-dlc-no-lower-pair` answers (Problem 4.8 of {cite}`LupiniGroupoidLength2026`)
@@ -8117,7 +7906,7 @@ is already required to be a proper uniformly closed subspace of
 $Z_b^1(G;\mathbb R)$. The following obstruction strengthens the
 open-source argument without assuming openness.
 
-:::{prf:proposition} A bounded-variation primitive obstruction
+:::{prf:proposition} A bounded-variation primitive obstruction, Proposition 7.4 of {cite}`LupiniCartanLength2026`
 :label: prop-dlc-op-prop-dbsc-obstruction
 
 Suppose that a bounded continuous real cocycle $c\notin B$ has
@@ -8128,7 +7917,6 @@ pair $(1,\tfrac12+\varepsilon)$ cannot occur under this hypothesis.
 :::
 
 :::{prf:proof}
-
 Write $a_n\uparrow a$ and $b_n\uparrow b$ with bounded continuous
 functions, all uniformly bounded, and put $f_n=a_n-b_n$.
 On each compact $H\subseteq G$, the functions $\partial f_n$
@@ -8178,7 +7966,7 @@ pair would require the smaller class $D(\boldsymbol\Pi^0_2)$,
 so is excluded as well.
 :::
 
-:::{prf:corollary}
+:::{prf:corollary} Corollary 7.5 of {cite}`LupiniCartanLength2026`
 :label: cor-dlc-op-cor-finite-height
 
 If $X$ has finite Cantor–Bendixson height, the exceptional pair
@@ -8187,7 +7975,6 @@ groupoid topology on $G$.
 :::
 
 :::{prf:proof}
-
 Every bounded function on such $X$ is a difference of bounded
 lower semicontinuous functions. Here is an induction on the
 height. The assertion is immediate for finite $X$. Put $F=X'$.
@@ -8216,7 +8003,7 @@ If $H_b^1(G;\mathbb R)=0$, then $\rho=0$ and the proposed pair is
 again impossible.
 :::
 
-:::{prf:proposition} A discrete nonunit component
+:::{prf:proposition} A discrete nonunit component, Proposition 7.6 of {cite}`LupiniCartanLength2026`
 :label: prop-dlc-op-prop-discrete-nonunits
 
 Suppose that $G$, as a topological space, is the disjoint union
@@ -8227,7 +8014,6 @@ pair $(1,\tfrac12+\varepsilon)$ cannot occur in this class either.
 :::
 
 :::{prf:proof}
-
 Let $S\subseteq X$ consist of the units whose orbits have at least
 two points. Suppose first that $S$ is infinite. Choose distinct
 $x_n\in S$ converging to a point $x_*$, with $x_n\ne x_*$.
@@ -8273,7 +8059,7 @@ $H_b^1(G;\mathbb R)=0$ in this case. The two alternatives prove the
 proposition and exclude the exceptional pair.
 :::
 
-:::{prf:remark} The limitation of these obstructions
+:::{prf:remark} The limitation of these obstructions, Remark 7.7 of {cite}`LupiniCartanLength2026`
 :label: rem-dlc-the-limitation-of-these-obstructions
 
 For general compact metrizable $X$, a bounded primitive obtained
@@ -8318,7 +8104,7 @@ metrizable $K$: such $K$ is scattered, and this is the implication
 (a)$\Rightarrow$(d) of
 Main Theorem 11, pp. 237–238 of {cite}`LotzPeckPorta1979`.
 
-:::{prf:lemma} Small images of $c_0$-saturated spaces
+:::{prf:lemma} Small images of $c_0$-saturated spaces, Lemma 7.8 of {cite}`LupiniCartanLength2026`
 :label: lem-dlc-op-lem-c0-small-image
 
 Let $V$ be a separable $c_0$-saturated Banach space and let
@@ -8328,7 +8114,6 @@ $A$ is an isomorphic embedding and $A(V)$ is closed in $W$.
 :::
 
 :::{prf:proof}
-
 Finite-dimensional $V$ causes no difficulty. Otherwise, suppose
 that $A$ is not an isomorphic embedding. By
 Lemma 1.10, p. 65 of {cite}`Banakh2000`, there is an infinite-dimensional
@@ -8353,7 +8138,7 @@ $A(V)\in\boldsymbol\Sigma^0_3(W)$.
 An isomorphic embedding of the complete space $V$ has closed image.
 :::
 
-:::{prf:lemma} The invariant quotient norm
+:::{prf:lemma} The invariant quotient norm, Lemma 7.9 of {cite}`LupiniCartanLength2026`
 :label: lem-dlc-op-lem-fiber-quotient-norm
 
 For every $f\in C(X,\mathbb R)$,
@@ -8372,7 +8157,6 @@ is an isometric embedding of $N$ as a closed subspace of $C(F_\pi,\mathbb R)$.
 :::
 
 :::{prf:proof}
-
 Every member of $I$ is constant on each $K_z$, giving the lower
 bound in the norm formula. Let $t$ be its right-hand side and
 fix $\theta>0$. For each $z$, choose the midpoint $c_z$ of the
@@ -8386,7 +8170,7 @@ The asserted embedding follows immediately; completeness of $N$
 makes its image closed.
 :::
 
-:::{prf:corollary} Countable compact unit spaces
+:::{prf:corollary} Countable compact unit spaces, Corollary 7.10 of {cite}`LupiniCartanLength2026`
 :label: cor-dlc-op-cor-countable-units
 
 If $X$ is countable, then
@@ -8401,7 +8185,6 @@ cannot equal $(1,\tfrac12+\varepsilon)$.
 :::
 
 :::{prf:proof}
-
 The closed subspace $F_\pi$ of $X^2$ is countable and compact.
 {prf:ref}`lem-dlc-op-lem-fiber-quotient-norm` and $c_0$-saturation of
 $C(F_\pi,\mathbb R)$ show that $N$ is $c_0$-saturated.
@@ -8414,7 +8197,7 @@ see Question 3.44 and Theorem 4.1 of {cite}`LupiniGroupoidLength2026`.
 To treat countable fibers when $X$ itself is uncountable, we
 need a descriptive-set-theoretic quotient observation.
 
-:::{prf:lemma} Descent through an open quotient
+:::{prf:lemma} Descent through an open quotient, Lemma 7.11 of {cite}`LupiniCartanLength2026`
 :label: lem-dlc-op-lem-sigma-three-descent
 
 Let $q:P\to Q$ be a continuous open surjection of Polish spaces.
@@ -8424,7 +8207,6 @@ $q(A)\in\boldsymbol\Sigma^0_3(Q)$.
 :::
 
 :::{prf:proof}
-
 Write $A=\bigcup_n G_n$, where $G_n=\bigcap_m V_{nm}$ and all
 $V_{nm}$ are open. Let $(U_j)$ be a countable base of $P$.
 Define
@@ -8453,7 +8235,7 @@ $G_n\subseteq A$, so $y\in q(A)$. Therefore
 $q(A)=\bigcup_{n,j}C_{nj}$, as required.
 :::
 
-:::{prf:theorem} Countable fibers suffice
+:::{prf:theorem} Countable fibers suffice, Theorem 7.12 of {cite}`LupiniCartanLength2026`
 :label: thm-dlc-op-thm-countable-fibers
 
 If every fiber $K_z$ of the continuous invariant quotient is
@@ -8469,7 +8251,6 @@ impossible under this hypothesis.
 :::
 
 :::{prf:proof}
-
 Choose an increasing compact exhaustion $(H_k)$ of $G$, cofinal
 among its compact subsets, and put
 
@@ -8539,7 +8320,7 @@ The exclusion of the exceptional pair follows as in
 {prf:ref}`cor-dlc-op-cor-countable-units`.
 :::
 
-:::{prf:remark} Necessary geometry of a realising example
+:::{prf:remark} Necessary geometry of a realising example, Remark 7.13 of {cite}`LupiniCartanLength2026`
 :label: rem-dlc-necessary-geometry-of-a-realizing-example
 
 The theorem strengthens {prf:ref}`cor-dlc-op-cor-finite-height` to
@@ -8564,7 +8345,7 @@ construction changes the topology of the arrow components of an
 irrational rotation while retaining the usual compact topology
 on the unit space.
 
-:::{prf:theorem}
+:::{prf:theorem} Theorem 7.14 of {cite}`LupiniCartanLength2026`
 :label: thm-dlc-op-thm-exceptional-pair-realization
 
 There is a locally compact Polish principal groupoid $G$ with
@@ -8587,6 +8368,43 @@ $$
 
 In particular $G$ realises $(\rho,\tau)=(1,\tfrac12+\varepsilon)$.
 :::
+
+:::{prf:theorem} LogicArtificialis, Theorem 7.14 of {cite}`LupiniCartanLength2026`
+:label: thm-la-dlc-exceptional-pair
+
+There is a locally compact Polish principal groupoid $G$ with unit space
+$\mathbb{R}/\mathbb{Z}$ and nonopen source map such that
+$H^1_{\mathrm b}(G;\mathbb{R})\cong\mathbb{R}$ and the real coboundaries are the
+difference of two $G_\delta$ subsets of the real cocycles but not an $F_\sigma$
+subset; consequently
+
+$$
+\bigl(\ell^1_{\mathrm b}(G;\mathbb{R}),\ell^1(G;\mathbb{R}),\ell^1(G;\mathbb{T})\bigr)
+=(1,\tfrac12+\varepsilon,\tfrac12+\varepsilon)
+$$
+
+(Theorem 7.14 of {cite}`LupiniCartanLength2026`). By
+{prf:ref}`thm-la-gcl-open-source` such a groupoid cannot have an open source
+map, so it is not the Weyl groupoid of a Cartan pair.
+:::
+
+:::{prf:proof}
+The construction is {prf:ref}`thm-dlc-op-thm-exceptional-pair-realization`;
+$D(\boldsymbol\Pi^0_2)$ is the class of differences of two $G_\delta$ sets and
+$\boldsymbol\Sigma^0_2$ the class of $F_\sigma$ sets. By
+{prf:ref}`thm-la-gcl-open-source` the pair
+$(\ell^1_{\mathrm b}(G;\mathbb{R}),\ell^1(G;\mathbb{T}))=(1,\tfrac12+\varepsilon)$
+does not occur when the source map is open, and the Weyl groupoid of a Cartan pair
+is étale, so its source map is open.
+:::
+
+*Proof summary.* The groupoid is the orbit equivalence relation of an
+irrational rotation of the circle, with the usual topology on the unit space but a
+finer topology on the arrows of each length $n$, obtained by splitting them at a
+finite set of points that depends on $n$; this makes the source map nonopen. Its bounded real cohomology is spanned by one cocycle, the
+coboundaries are uniformly closed in the bounded cocycles, which gives
+$\ell^1_{\mathrm b}=1$, and an exact computation of the Borel class of the
+coboundaries in the cocycles gives the value $\tfrac12+\varepsilon$.
 
 **The groupoid topology and cocycle coordinates** 
 
@@ -8640,7 +8458,7 @@ These sums satisfy
 $S_{n+m}\psi(x)=S_n\psi(x)+S_m\psi(T^nx)$ for all integers
 $m,n$.
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 7.15 of {cite}`LupiniCartanLength2026`
 :label: lem-dlc-op-lem-split-point-topology
 
 The preceding topology makes $G$ a locally compact Polish
@@ -8658,7 +8476,6 @@ $c_\psi(n,x)=S_n\psi(x)$.
 :::
 
 :::{prf:proof}
-
 Each $X_n$ is locally compact and Polish, so their countable
 topological disjoint union is locally compact and Polish.
 The source and range maps are continuous because each $X_n$
@@ -8719,7 +8536,7 @@ orbit segment, so $\|c_a\|_\infty=1$.
 
 **Removal of the puncture for bounded cocycles** 
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 7.16 of {cite}`LupiniCartanLength2026`
 :label: lem-dlc-op-lem-one-puncture-removal
 
 Suppose $\psi:X\to\mathbb R$ is continuous on $X\setminus\{a\}$
@@ -8735,7 +8552,6 @@ The scalar $\lambda$ is unique, and $u$ is unique up to a constant.
 :::
 
 :::{prf:proof}
-
 Choose $M$ with $|S_n\psi(x)|\leq M$ for all $n,x$, and put
 
 $$
@@ -8803,7 +8619,7 @@ continuous transfer function is $T$-invariant and therefore
 constant by density of the orbits.
 :::
 
-:::{prf:proposition}
+:::{prf:proposition} Proposition 7.17 of {cite}`LupiniCartanLength2026`
 :label: prop-dlc-op-prop-split-bounded-cohomology
 
 For the split-point groupoid,
@@ -8817,7 +8633,6 @@ $H_b^1(G;\mathbb R)$ is a one-dimensional Banach space.
 :::
 
 :::{prf:proof}
-
 {prf:ref}`lem-dlc-op-lem-one-puncture-removal` proves the direct-sum
 decomposition in generator coordinates. Fix any sequence
 $x_j\in X\setminus\{a\}$ converging to $a$. For every
@@ -8837,7 +8652,7 @@ uniform norm, so these facts prove all assertions.
 
 **The exact Borel class** 
 
-:::{prf:proposition}
+:::{prf:proposition} Proposition 7.18 of {cite}`LupiniCartanLength2026`
 :label: prop-dlc-op-prop-split-exact-borel
 
 In the compact-open cocycle space $E$ of the split-point groupoid,
@@ -8846,11 +8661,9 @@ $$
  B\in D(\boldsymbol\Pi^0_2)(E)
             \setminus\boldsymbol\Sigma^0_2(E).
 $$
-
 :::
 
 :::{prf:proof}
-
 First, $V$ is $F_\sigma$ in $E$, since
 
 $$
@@ -8946,7 +8759,7 @@ circle length. This comparison does not assume an answer to
 the realisation question, so the proof has no circular dependency.
 :::
 
-:::{prf:remark} Compatibility with the preceding obstructions
+:::{prf:remark} Compatibility with the preceding obstructions, Remark 7.19 of {cite}`LupiniCartanLength2026`
 :label: rem-dlc-compatibility-with-the-preceding-obstructions
 
 Every continuous invariant function for this groupoid is constant,
