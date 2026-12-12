@@ -3806,39 +3806,9 @@ Ben Yaacov's topometric Urysohn theorem (Theorem 1.6 of {cite}`BenYaacov2013`), 
 topometric space $(K,d_F)$; the metric topology is discrete and
 refines the compact topology. The statement permits infinite distance.
 
-:::{prf:lemma} Two compact graph facts, Lemma 5.5 of {cite}`LupiniSpectralRanks2026`
-:label: lem-spr-co-graphfacts
-
-Let $R$ be an equivalence relation on $K$ and $Q=\overline R$.
-If finitely many radius-four $Q$-balls cover $K$, then $\operatorname{Eq}(Q)$
-has finitely many clopen classes, each of finite $Q$-diameter.
-If $d_Q(x_n,x_m)>4$ for distinct $n,m$, then a subsequence of
-the compact sets $\overline{R[x_n]}$ has open neighbourhoods
-with pairwise disjoint closures.
-:::
-
-:::{prf:proof}
-
-We recall (Lemma 5.4 of {cite}`LupiniCartanLength2026`).
-Every $\operatorname{Eq}(Q)$-class contains one of the finitely many centres.
-In each class choose one centre, and choose finite paths to the
-other centres in that class. A common bound on their lengths,
-plus four, shows the class is a closed graph ball of finite radius,
-hence compact. There are finitely many classes, so each is clopen.
-The triangle inequality gives finite diameter.
-
-For the second assertion set $C_n=\overline{R[x_n]}$. Then
-$C_n^2\subseteq Q$. Compactness of the hyperspace gives a
-subsequence converging in Hausdorff distance to a nonempty compact
-set $L$, and closedness of $Q$ gives $L^2\subseteq Q$.
-The set $L$ meets at most one $C_n$: two such intersections
-would give a $Q$-path of length at most four between the centres.
-Discard that term. Choose an open neighbourhood of one remaining
-$C_n$ whose closure misses $L$. All sufficiently late $C_m$ miss
-that closure, by Hausdorff convergence. Recursion chooses a later
-term and a neighbourhood whose closure misses $L$ and all previous
-closures. This gives the claimed subsequence.
-:::
+Lemma 5.5 of {cite}`LupiniSpectralRanks2026` is {prf:ref}`lem-dlc-inc-lem-graph-geometry`,
+on finite radius-four covers and separated sequences for the closure
+$Q=\overline R$ of an equivalence relation $R$ on $K$.
 
 Let $F_1\subseteq F_2\subseteq\cdots$ be compact reflexive
 symmetric relations on $K$. Define
@@ -3949,7 +3919,7 @@ This is again a contradiction.
 Third, every $K_z$ has finite $Q_z$-diameter. If no finite
 collection of radius-four $Q_z$-balls covers $K_z$, choose
 centres mutually at distance greater than four. By
-{prf:ref}`lem-spr-co-graphfacts`, their closed $R_z$-classes have
+{prf:ref}`lem-dlc-inc-lem-graph-geometry`, their closed $R_z$-classes have
 neighbourhoods $U_n$ with disjoint closures. Every finite
 $F_{n,z}$-path from the $n$th centre stays in its $R_z$-class,
 so has infinite graph distance from $K_z\setminus U_n$.
@@ -3958,7 +3928,7 @@ equal to one at that centre and zero off $U_n$, with
 $\|T_{F_{n,z}}u_n\|\leq2^{-n}$. Their sum is at most one
 and their quotient norms, modulo constants, are $1/2$.
 The preceding lifting paragraph gives a contradiction.
-Thus a finite radius-four cover exists. {prf:ref}`lem-spr-co-graphfacts`
+Thus a finite radius-four cover exists. {prf:ref}`lem-dlc-inc-lem-graph-geometry`
 makes the graph components finitely many clopen sets of finite
 diameter. Their indicators are continuous $R_z$-invariants,
 so there is only one component. We have proved
@@ -6745,22 +6715,10 @@ terminal $F_\sigma$ denominator instead has length
 $\lambda+\tfrac12$. These are relative terminal tests; no ambient
 successor additive test is needed for the upper fractional value.
 
-:::{prf:lemma} Closed-ball test, Lemma 10.1 of {cite}`LupiniSpectralRanks2026`
-:label: lem-spr-ur-balltest
-
-The subspace $N$ is $F_\sigma$ in $E$ if and only if
-$\overline{B_N}^{E}\subseteq N$.
-:::
-
-:::{prf:proof}
-The containment gives $N=\bigcup_{j\geq1}j\overline{B_N}^{E}$.
-Conversely, if $N=\bigcup_j F_j$ with $F_j$ closed in $E$, Baire's
-theorem in the Banach topology of $N$ gives
-$n_0+rB_N\subseteq F_j$ for some $n_0\in N$, $r>0$.
-Taking closure in $E$, translating, and scaling gives the containment.
-Thus a bounded intrinsic sequence in $N$ converging in $E$ to a point
-outside $N$ disproves $F_\sigma$ membership.
-:::
+Lemma 10.1 of {cite}`LupiniSpectralRanks2026` is the closed-ball test of
+{prf:ref}`lem-afs-fsigmatest`: $N$ is $F_\sigma$ in $E$ if and only if
+$\overline{B_N}^{E}\subseteq N$. Thus a bounded intrinsic sequence in $N$
+converging in $E$ to a point outside $N$ disproves $F_\sigma$ membership.
 
 The following is the real-valued case of
 Theorem 1.2, p. 120 of {cite}`Renault2012`. For a countable discrete group,
@@ -6900,7 +6858,7 @@ $$
 For every $m\in M$, $m-L(m)u_n\in N$ converges uniformly to $m$.
 Thus $\overline N=P$. Taking $m=u_1$, the sequence $m-u_n\in N$ is
 bounded in the intrinsic norm and converges to $m\notin N$.
-{prf:ref}`lem-spr-ur-balltest` proves that $N$ is not $F_\sigma$.
+{prf:ref}`lem-afs-fsigmatest` proves that $N$ is not $F_\sigma$.
 
 Finally let $q:\widetilde K\to K$ identify precisely $\xi^+$ and
 $\xi^-$; let $E=\widetilde K$, $s=q$, and $t=q\theta$.
@@ -7661,81 +7619,9 @@ half-value is used only to prepare the upper refinement.
 (sec-spr-a-hyperplane-changes-the-terminal-class-not-the-earlier-stages)=
 ### A hyperplane changes the terminal class, not the earlier stages
 
-:::{prf:lemma} Full hyperplane induction, Lemma 10.15 of {cite}`LupiniSpectralRanks2026`
-:label: lem-spr-ur-hyperplane
-
-Let $M$ be a dense Banachable subspace of a separable Banach space $P$,
-and let $H_\beta=s_\beta^M(P)$. Let $\lambda>0$ be a countable limit.
-Assume $M\ne H_\lambda$ and the intrinsic unit ball $B_M$ is closed
-in $H_\lambda$. Suppose $L:M\to\mathbb R$ is continuous and there are
-$u_n\in M$ with $L(u_n)=1$, $\sup_n\|u_n\|_M=C<\infty$, and
-$u_n\to0$ in $H_\lambda$. Suppose also that continuous linear
-$L_j:H_\lambda\to\mathbb R$ converge to $L$ at every point of $M$.
-Then $N=\ker L$, with its inherited Banach norm, is dense in $P$,
-
-$$
- s_\beta^N(P)=H_\beta\quad(0\leq\beta\leq\lambda)
-$$
-
-with their canonical topologies, and
-
-$$
- N\in D(\Pi^0_2)(H_\lambda)\setminus F_\sigma(H_\lambda),\qquad
- s_{\lambda+1}^N(P)=N,\qquad
- \ell_{\operatorname{Ph}}(P/N)=\lambda+\tfrac12+\varepsilon.
-$$
-:::
-
-:::{prf:proof}
-Put $a=1+\|L\|C$. For $m\in M$, the corrections
-
-$$
- n_{m,k}=m-L(m)u_k\in N,
- \qquad\|n_{m,k}\|_M\leq a\|m\|_M,
- \qquad n_{m,k}\to m\text{ in }H_\lambda
-$$ (eq-spr-ur-corrections)
-
-first show that $N$ is dense in $P$. Suppose the $N$ and $M$ stages
-agree through some $\beta<\lambda$. In their common stage $H_\beta$,
-write $C_M=\overline{B_M}^{H_\beta}$ and
-$C_N=\overline{B_N}^{H_\beta}$. Equation {eq}`eq-spr-ur-corrections` gives
-
-$$
- C_N\subseteq C_M\subseteq aC_N.
-$$
-
-Their finite-gauge spaces coincide, with gauges
-$p_M\leq p_N\leq ap_M$. Since $\lambda$ is a limit,
-$\beta+1<\lambda$, and $u_k\to0$ in $H_{\beta+1}$, which is the
-$p_M$-closure of $M$. Therefore the corrections converge in $p_M$
-as well: $N$ is dense in $M$ for this norm. Equivalent gauges and
-{eq}`eq-spr-ur-first` show that their next stages are the same topological
-space. At a limit the equalities persist under the projective
-intersection. This proves the full induction through $\lambda$.
-
-At $H_\lambda$, closedness of $B_M$ gives finite-gauge space $M$
-with its intrinsic norm. The same ball comparison still holds, so
-the $N$ finite-gauge space is $M$ with an equivalent norm. Since
-$N=\ker L$ is closed in that norm, {eq}`eq-spr-ur-first` gives
-$s_{\lambda+1}^N(P)=N$.
-Also $M=\bigcup_{r\geq1}rB_M$ is $F_\sigma$ in $H_\lambda$, and
-
-$$
- G=\bigcap_{r,j\geq1}\ \bigcup_{k\geq j}
-             \{h:|L_k(h)|<1/r\}
-$$
-
-is $G_\delta$. On $M$, the sequence $L_k$ converges to $L$, so
-$N=M\cap G\in D(\Pi^0_2)$. For any $m$ with $L(m)=1$, the bounded
-intrinsic sequence $m-u_k\in N$ converges in $H_\lambda$ to
-$m\notin N$. {prf:ref}`lem-spr-ur-balltest` excludes $F_\sigma$ membership.
-The terminal dictionary gives the stated length. Notice why the
-limit hypothesis is indispensable: the corrections converge at
-every successor below $\lambda$, but not in the terminal intrinsic
-norm, on which $L(u_k)=1$.
-:::
-
-Apply this to the preceding product construction. Fix $w_n\in2^\mathbb N$
+The hyperplane refinement is {prf:ref}`lem-afs-limref-hyperplane`, which is also
+Lemma 10.15 of {cite}`LupiniSpectralRanks2026`. We apply it to the preceding product
+construction. Fix $w_n\in2^\mathbb N$
 and put
 
 $$
@@ -7762,7 +7648,7 @@ $$
 $$
 
 by {eq}`eq-spr-ur-earlierdecay`. Thus all hypotheses of
-{prf:ref}`lem-spr-ur-hyperplane` hold.
+{prf:ref}`lem-afs-limref-hyperplane` hold.
 
 Finally identify precisely $v_0,v_1$ in the vertex space, with
 quotient $q:K\to K^\sharp$, keep the old edge space $F$, and replace
@@ -7777,7 +7663,7 @@ so its incidence range is exactly $N=\ker L\subseteq C(F,\mathbb R)$.
 Its invariant continuous functions are constants, and pullback
 preserves suprema and infima. Its intrinsic norm is therefore
 exactly the inherited norm of $N$. Density was proved in
-{prf:ref}`lem-spr-ur-hyperplane`. We have constructed, for every nonzero
+{prf:ref}`lem-afs-limref-hyperplane`. We have constructed, for every nonzero
 countable limit $\lambda$, an actual compact zero-dimensional
 incidence cover with length $\lambda+\tfrac12+\varepsilon$.
 

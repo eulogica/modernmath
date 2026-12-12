@@ -82,6 +82,13 @@ sec:spr-encyclopaedia-proofs	sec:spr-notation-main-results
 sec:proofs-dynamical-length-cartan-pairs	sec:dlc-part-two-input
 lem:dlc-additive-coefficients	thm:la-gcl-coefficients
 lem:dlc-airomorphism-transfer	lem:gcl-airo2
+cor:dlc-five-bounded-integral-torsion-residual-exponentiation	cor:gcl-six-bounded-integral-torsion-criterion
+lem:afs-lim-lem-path-gauge	lem:dlc-inc-lem-path-gauge
+eq:afs-lim-eq-path-gauge	lem:dlc-inc-lem-path-gauge
+eq:afs-lim-eq-path-gauge-on-n	lem:dlc-inc-lem-path-gauge
+lem:spr-co-graphfacts	lem:dlc-inc-lem-graph-geometry
+lem:spr-ur-balltest	lem:afs-fsigmatest
+lem:spr-ur-hyperplane	lem:afs-limref-hyperplane
 # The entry on normaliser correction and relative lengths (46-functional-analysis/62,
 # #121) reproduced the preprint LupiniNormalizer2026 and was published on 12 December
 # 2026; its results were then stated in the entries of their topics (51, 53, 54).
