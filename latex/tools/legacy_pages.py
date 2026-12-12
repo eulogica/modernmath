@@ -68,12 +68,63 @@ def section_target(label, where):
     return None
 
 
+def merged_labels():
+    """Old label -> the label that holds it now (legacy/merged-labels.tsv), with chains
+    followed to their end."""
+    merged = {}
+    table = ROOT / "legacy" / "merged-labels.tsv"
+    if table.exists():
+        for line in table.read_text().splitlines():
+            if line.startswith("#") or not line.strip():
+                continue
+            old, new = line.split("\t")[:2]
+            merged[old.strip()] = new.strip()
+    for old in list(merged):
+        seen = {old}
+        while merged[old] in merged and merged[old] not in seen:
+            seen.add(merged[old])
+            merged[old] = merged[merged[old]]
+    return merged
+
+
+def ids_of(address):
+    """The ids of the page at an address of the site ("/latex/x.html", "/area/page"),
+    or None if there is no such page."""
+    path = SITE / address.strip("/")
+    if not address.endswith(".html"):
+        path = path / "index.html"
+    if not path.exists():
+        return None
+    return set(re.findall(r'\sid="([^"]+)"', path.read_text(errors="replace")))
+
+
+def settled(new, merged):
+    """new, or, when its #fragment names a section that is no longer on its page (as when
+    a Proofs section is folded into the statements it proves), the fragment of the label
+    that now holds that section (legacy/merged-labels.tsv), or else the page itself."""
+    if "#" not in new:
+        return new
+    address, fragment = new.split("#", 1)
+    ids = ids_of(address)
+    if ids is None or fragment in ids:
+        return new
+    label = fragment if ":" in fragment else fragment.replace("-", ":", 1)
+    holder = merged.get(label)
+    if holder:
+        for anchor in (holder, holder.replace(":", "-")):
+            if anchor in ids:
+                return f"{address}#{anchor}"
+    return address
+
+
 def moved_pages():
     """MyST pages that left their part or were removed, and pages of the LaTeX version
     whose section became a subsection of another: legacy/moved-pages.tsv. An old address
-    ending in .html is a file; any other is a folder, whose index.html forwards."""
+    ending in .html is a file; any other is a folder, whose index.html forwards. A target
+    whose section has since left its page is settled() through legacy/merged-labels.tsv."""
     written = 0
     table = ROOT / "legacy" / "moved-pages.tsv"
+    merged = merged_labels()
     if table.exists():
         for line in table.read_text().splitlines():
             if line.startswith("#") or not line.strip():
@@ -84,7 +135,7 @@ def moved_pages():
                 target = target / "index.html"
             if target.exists():  # a page of the encyclopaedia has this address again
                 continue
-            forward(target, new)
+            forward(target, settled(new, merged))
             written += 1
     return written
 

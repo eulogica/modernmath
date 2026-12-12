@@ -1410,9 +1410,7 @@ def main():
         'has reviewed. Otherwise the works its statement cites decide: if any of them is a preprint or '
         'a manuscript, the result is flagged as a preprint, since part of it is not yet published; '
         'if they are all journal articles, books or chapters of books, it is flagged as published. '
-        'A result whose statement cites nothing takes the flag of the manuscript it is reproduced '
-        'from, in the reproduced parts of the entries, and otherwise that of the works its proof '
-        'cites. A few '
+        'A result whose statement cites nothing takes the flag of the works its proof cites. A few '
         'short consequences proved here and attributed to no work have no flag. When a preprint is '
         'published, its bibliography entry becomes a journal article, and the results that rest on '
         'it change flag at the next build. The editor can set the flag of a result whose sources do '
@@ -1580,12 +1578,10 @@ def main():
 
     # Every proof is shown under its statement, folded (click its heading to open
     # it), so that the statements can be scanned; the MyST site does the same
-    # (myst/tools/site_map.py). A proof that the sources give elsewhere (the proof
-    # of a reproduced preprint's main result, after the lemmas it uses, whether the
-    # result is stated in the preprint or earlier in the entry) is moved under its
-    # statement, and a short note stays where it was. A proof cites the statements it
-    # uses by link, as everywhere in ModernMath. Each reproduced part opens with its
-    # roadmap (below).
+    # (myst/tools/site_map.py). A proof that the sources give elsewhere (a proof that
+    # a preprint gives after the lemmas it uses) is moved under its statement, and a
+    # short note stays where it was. A proof cites the statements it uses by link, as
+    # everywhere in ModernMath.
     src = site_map.read(ROOT)
     page_of_file = {e["file"]: e["label"].replace(":", "-") + ".html" for e in src["entries"]}
     wrapper_of, page_of_proof = {}, {}
@@ -1685,39 +1681,6 @@ def main():
             '});')
         soup.body.append(script)
     print(f"folded {folded} proofs, on {len(folded_pages)} pages")
-
-    # Each reproduced part of an entry opens with its roadmap, drawn by the widget that
-    # the MyST version also uses (myst/widgets/entry-roadmap.mjs): after the paragraph
-    # that introduces the part, before its first subsection.
-    widget = ROOT.parent / "myst" / "widgets" / "entry-roadmap.mjs"
-    drawn = 0
-    for k, part in enumerate(src["parts"]):
-        soup = pages.get(page_of_file.get(part["file"]))
-        roadmap = site_map.roadmap(src, part["label"], "latex")
-        head = soup.find(id=part["label"]) if soup else None
-        if head is None or roadmap is None or not widget.exists():
-            continue
-        if head.name not in ("h1", "h2", "h3", "h4"):
-            head = head.find_parent(["h1", "h2", "h3", "h4"]) or head
-        after = head.find_next(["h2", "h3"])
-        (SITE / "widgets").mkdir(exist_ok=True)
-        shutil.copy(widget, SITE / "widgets" / widget.name)
-        data = json.dumps(roadmap, ensure_ascii=False).replace("</", "<\\/")
-        block = frag(
-            f'<div class="entry-roadmap" id="entry-roadmap-{k}"></div>'
-            f'<script type="application/json" id="entry-roadmap-data-{k}">{data}</script>'
-            '<script type="module">import roadmap from "./widgets/entry-roadmap.mjs";'
-            f'const data=JSON.parse(document.getElementById("entry-roadmap-data-{k}").textContent);'
-            'roadmap.render({model:{get:k=>k==="data"?data:undefined},'
-            f'el:document.getElementById("entry-roadmap-{k}")}});</script>')
-        if after is not None:
-            for node in block:
-                after.insert_before(node)
-        else:
-            for node in reversed(block):
-                head.insert_after(node)
-        drawn += 1
-    print(f"drew the roadmaps of {drawn} reproduced parts")
 
     # Interactive figures: a figure fig:NAME is followed by the widget
     # myst/widgets/NAME.mjs when there is one, as on the MyST site (tools/site_map.py).

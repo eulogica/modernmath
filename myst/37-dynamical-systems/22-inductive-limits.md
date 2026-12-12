@@ -3,11 +3,16 @@
 
 Increasing unions of compact Lie groups, such as the infinite unitary group,
 can carry several natural group topologies, and extreme amenability depends on
-the choice. Concentration of measure gives extreme amenability for the
-coarser operator topologies ([](#sec-gromov-milman)); for the finest
-topology the answer is negative. The results in this section are taken from
-a preprint of Codenotti and Lupini posted on Zenodo
-{cite}`LupiniInductive2026`; it has not been refereed.
+the choice. Concentration of measure gives extreme amenability for coarser
+operator topologies ([](#sec-gromov-milman)), such as the trace norm
+({prf:ref}`thm-lupini-trace-class`); for the finest topology, the final
+topology, the answer is negative. This entry treats the dynamics of these groups
+with the final topology: they act without fixed points on compact metrizable
+spaces, their universal minimal flows are not metrizable, and they admit no free
+action on a compact space, although their universal minimal flows are free on a
+large set. The results are due to Codenotti, Geiß and Lupini. They come from a preprint
+posted on Zenodo {cite}`LupiniInductive2026`, which has not been refereed; its posted
+version, of 13 September 2026, lists Codenotti and Lupini as its authors.
 
 :::{prf:definition} Final topology
 :label: def-final-topology
@@ -20,256 +25,22 @@ $u\mapsto\mathrm{diag}(u,1)$ this defines the groups $SU(\infty)$,
 $SO(\infty)$, $Sp(\infty)$, $U(\infty)$ and $O(\infty)$.
 :::
 
-:::{prf:theorem} {cite:t}`LupiniInductive2026`
-:label: thm-lupini-inductive
-
-Let $G=\bigcup_nK_n$ have the final topology, and suppose that, for some $j$,
-the identity component $K_j^0$ is nonabelian or the finite group $K_j/K_j^0$
-is not solvable; equivalently, $K_j$ is not solvable, since a compact
-connected solvable Lie group is a torus. Then $G$ acts continuously on a
-nonempty compact metrizable space $X$ in which no point is fixed by $K_j$. In
-particular, $G$ is not extremely amenable.
-:::
-
-
-The proof is in [](#sec-proofs-inductive-limits).
-
-:::{prf:corollary} {cite:t}`LupiniInductive2026`
-:label: cor-lupini-inductive
-
-With the final topology, none of $SU(\infty)$, $SO(\infty)$, $Sp(\infty)$,
-$U(\infty)$ and $O(\infty)$ is extremely amenable.
-:::
-
-
-The proof is in [](#sec-proofs-inductive-limits).
-
-:::{prf:remark}
-:label: rem-lupini-inductive
-
-For $SU(\infty)$ this answers negatively Question 19 in Pestov's list of open
-problems on large topological groups {cite}`LupiniInductive2026`. The proof of
-{prf:ref}`thm-lupini-inductive` uses Oliver's smooth actions of compact Lie
-groups on disks with prescribed fixed-point sets, joined into an inverse
-system of equivariant maps. For $U(\infty)$ and $O(\infty)$ the determinant
-already gives a nontrivial compact quotient. The preprint leaves open the
-case of solvable stages: if every $K_n$ is solvable and $G$ is minimally
-almost periodic, is $G$ extremely amenable?
-:::
-
-:::{prf:theorem} {cite:t}`LupiniInductive2026`
-:label: thm-lupini-inductive-umf
-
-For each of $SU(\infty)$, $SO(\infty)$, $Sp(\infty)$, $U(\infty)$ and
-$O(\infty)$, with the final topology, the universal minimal flow contains a
-homeomorphic copy of $\beta\mathbb{N}$, and is therefore not metrizable. The
-Bohr compactifications of $SU(\infty)$, $SO(\infty)$ and $Sp(\infty)$ are
-trivial, and those of $U(\infty)$ and $O(\infty)$ are $\mathbb{T}$ and
-$\{1,-1\}$, through the determinant.
-:::
-
-The proof is in [](#sec-proofs-inductive-limits).
-
-:::{prf:theorem} {cite:t}`LupiniInductive2026`
-:label: thm-lupini-inductive-free
-
-Let $G$ be one of $SU(\infty)$, $SO(\infty)$, $Sp(\infty)$, $U(\infty)$ and
-$O(\infty)$, with the final topology. Every continuous action of $G$ on a
-nonempty compact Hausdorff space has a point fixed by an element of order
-two; in particular, $G$ admits no free action on a nonempty compact space, and the
-action of $G$ on $M(G)$ is not free. Nevertheless, the points of $M(G)$ with
-trivial stabiliser form a dense $G_\delta$ set, which has full measure for
-every invariant Radon probability measure on $M(G)$, and such measures exist.
-:::
-
-:::{prf:proof}
-By {prf:ref}`prop-ind-involution-fixed`, every action of $G$ on a nonempty
-compact Hausdorff space has a point fixed by an element of order two; so no
-such action is free, and in particular the action on $M(G)$ is not free. The
-assertions about the points with trivial stabiliser, and the existence of
-invariant Radon probability measures on $M(G)$, are
-{prf:ref}`thm-ind-classical-free-locus`.
-:::
-
-The proof is in [](#sec-proofs-inductive-limits).
-
-:::{prf:remark}
-:label: rem-lupini-inductive-free
-
-These groups are $k_\omega$-groups: each carries the final topology of an
-increasing sequence of compact subsets that cover it. Pestov's Question 4 asks whether
-Veech's theorem, that every locally compact group acts freely on a nonempty
-compact space, extends to $k_\omega$-groups; {prf:ref}`thm-lupini-inductive-free`
-answers it negatively {cite}`LupiniInductive2026`.
-:::
-
-:::{prf:theorem} {cite:t}`LupiniInductive2026`
-:label: thm-lupini-trace-class
-
-The group
-
-$$
-SU_1=\{u\in U(\ell^2) : u-I \text{ is trace class and } \det(u)=1\},
-$$
-
-where $\det$ is the Fredholm determinant, is extremely amenable in the
-topology of the trace norm $\|u-v\|_1=\mathrm{Tr}|u-v|$, and so is its dense
-subgroup $\bigcup_nSU(n)$ with the same topology.
-:::
-
-:::{prf:proof}
-This is the first assertion of {prf:ref}`thm-ind-trace-intro`: the group
-$G_{\mathrm{tr}}$ is $\bigcup_n\operatorname{SU}(n)$ with the trace-norm metric,
-and $\operatorname{SU}_1$ is its completion {eq}`eq-ind-suone`.
-:::
-
-The proof is in [](#sec-proofs-inductive-limits).
-
-:::{prf:remark}
-:label: rem-lupini-trace-class
-
-The final topology on $\bigcup_nSU(n)$ is strictly finer than the trace-norm
-topology. The determinant-one condition is needed in
-{prf:ref}`thm-lupini-trace-class`: on the full group of trace-class
-perturbations of the identity, the Fredholm determinant is a nontrivial
-compact quotient {cite}`LupiniInductive2026`.
-:::
-
-(sec-proofs-inductive-limits)=
-## Proofs: inductive limits of compact Lie groups
-
-This subsection and the twelve that follow reproduce, from the preprint of Codenotti and
-Lupini {cite}`LupiniInductive2026` in its version of 13 September 2026, the proofs of the
-results stated above. The text is that of the preprint, with British spelling: its
-sections appear as subsections, its macros are expanded and its labels renamed, and its
-introduction is reduced to the statements of the main results and the notation they use.
-Three of its main results are {prf:ref}`thm-lupini-inductive`,
-{prf:ref}`cor-lupini-inductive` and {prf:ref}`thm-lupini-inductive-umf`, which are
-not stated again: the proofs that the preprint gives of them are their proofs. The
-preprint has not been refereed. Each result stated above is proved under its statement,
-from those of the preprint; the last subsection proves the remaining main results of the
-preprint. Where the encyclopaedia requires a reference that only points to another
-statement to say so, the reproduced text is amended: here, the proof of
-{prf:ref}`thm-ind-oliver` refers to the hypotheses of
-{prf:ref}`thm-lupini-inductive` with “compare”; and the space is required to be
-nonempty in the statements that these groups admit no free action on a
-compact space, since every group acts freely on the empty space.
-
-(sec-ind-main-results)=
-## Main results of the preprint
-
-In {prf:ref}`thm-lupini-inductive`, $K^0$ denotes the identity component. For a compact Lie group,
-$K/K^0$ is finite, and an abelian identity component is a torus, with
-the trivial group allowed as a zero-dimensional torus. The hypothesis on
-$K_j$ therefore says exactly that $K_j$ is not solvable.
-
-Throughout, $\operatorname{SU}(\infty)$ denotes $\varinjlim\operatorname{SU}(n)$, and analogously
-for $\operatorname{SO}(\infty)$, $\operatorname{Sp}(\infty)$, $\operatorname{U}(\infty)$, and $\operatorname{O}(\infty)$.
-Unless another topology is explicitly specified, these symbols carry
-the final topology for the standard block embeddings.
-
-The proof of {prf:ref}`thm-lupini-inductive` uses the full fixed-set prescription
-in Oliver's Theorem 4 and Proposition 8, combined in his Theorem 5
-{cite}`Oliver1976`. Its role is
-to provide equivariant maps between successive disks. An inverse limit
-then carries the action of the whole union. Ordinary existence of a
-fixed-point-free disk for each stage would not by itself provide those
-maps. [](#sec-ind-observables) gives a finite-observable version
-of the obstruction.
-
-Write $M(G)$ for the universal minimal flow and $bG$ for the Bohr
-compactification of a topological group $G$; the definitions are recalled
-in [](#sec-ind-bohr) and [](#sec-ind-umf).
-
-In {prf:ref}`thm-lupini-inductive-umf`, the Bohr calculation uses only finite-dimensional
-representations.
-The assertion about $M(G)$ uses the compact metrizable actions above,
-a separation lemma specific to the final topology, and a criterion of
-Basso–Zucker valid for arbitrary topological groups
-{cite}`BassoZucker2021`. A compact metrizable action without fixed points
-alone would not imply nonmetrizability of $M(G)$.
-
-The universal minimal actions also exhibit a distinction between
-freeness everywhere and freeness on a large subset. In
-[](#sec-ind-free-locus) we prove the following result, whose first
-assertion answers Pestov's Question 4.
-
-:::{prf:theorem}
-:label: thm-ind-free-intro
-
-For each of the five classical limits, every jointly continuous action
-on a nonempty compact Hausdorff space has a point with nontrivial
-stabiliser. Consequently, none of these $k_\omega$-groups admits a free
-action on a nonempty compact space. Nevertheless, the free locus in $M(G)$ is a
-proper dense $G_\delta$ and has full measure for every invariant Radon
-probability measure.
-:::
-
-Question 4 asks whether Veech's theorem, that every locally compact
-group admits a free action on a nonempty compact space, extends to
-$k_\omega$-groups {cite}`Pestov2007`, p. 440;
-{prf:ref}`thm-ind-free-intro` shows that it does not.
-Nonfreeness follows from McGibbon's theorem on maps from infinite
-loop spaces and the Zabrodsky lemma. The assertion about the free
-locus uses the stage stabilisers supplied by the Oliver construction
-and a generic-vector argument.
-
-[](#sec-ind-relative)–11 of {cite}`LupiniInductive2026` and
-[](#sec-ind-separation) compare these final-topology results with
-a coarser trace-norm topology. Let
-$G_{\mathrm{alg}}=\bigcup_n\operatorname{SU}(n)$ denote the canonical algebraic union. We write
-$G_{\mathrm{fin}}$ for $G_{\mathrm{alg}}$ with the final topology and $G_{\mathrm{tr}}$ for
-$G_{\mathrm{alg}}$ with the topology of the unnormalized trace-norm metric
-$d_1(g,h)=\operatorname{Tr}\lvert g-h\rvert$. The completion of $G_{\mathrm{tr}}$ is
-
-$$
-\operatorname{SU}_1=\{u\in\operatorname{U}(\ell^2):u-I\in\mathcal S_1,\ \det_F(u)=1\},
-$$ (eq-ind-suone)
-
-where $\det_F$ is the Fredholm determinant.
-
-Throughout we write $e$ for the identity element of a group and $I$ for
-the identity operator on a Hilbert space. Identity components of compact
-Lie groups are written $K^0$. The symbol $\mathcal F(K)$ is reserved for
-Oliver's family of closed solvable subgroups. Averaging over a compact
-subgroup $K$ is written $\operatorname{Avg}_K$; the orthogonal projection onto
-$K$-fixed vectors in a unitary representation is written $\operatorname{P}^{\mathrm{fix}}_K$.
-
-For a compact group $K$ with normalised Haar measure, we use
-
-$$
-\operatorname{Var}_{k\in K}\phi(k)
-:=\int_K\lvert\phi(k)-\int_K\phi(k')\,\mathrm d k'\rvert^2\,\mathrm d k.
-$$ (eq-ind-variance-convention)
-
-:::{prf:theorem}
-:label: thm-ind-trace-intro
-
-The groups $G_{\mathrm{tr}}$ and $\operatorname{SU}_1$, each with its trace-norm topology, are
-extremely amenable. More precisely, if
-$N>m\ge2$ and $f:\operatorname{SU}(N)\to\mathbb R$ is $L$-Lipschitz for $d_1$, then
-
-$$
-\int_{\operatorname{SU}(N)}\operatorname{Var}_{k\in\operatorname{SU}(m)}f(kh)\,\mathrm d h
-\le \frac{2mL^2}{N-m}.
-$$ (eq-ind-variance-intro)
-
-All Haar measures are normalised to have mass one.
-:::
-
-The estimate concerns variance along a fixed subgroup. It does not
-assert concentration of $f$ around its mean over the entire large
-group. The final topology in {prf:ref}`thm-lupini-inductive` is strictly finer;
-[](#sec-ind-separation) gives an explicit function separating
-the two right uniformities.
+For a compact Lie group $K$, write $K^0$ for its identity component. Since
+$K/K^0$ is finite and an abelian identity component is a torus (the trivial
+group allowed as a zero-dimensional torus), a compact Lie group $K$ is solvable
+exactly when $K^0$ is abelian and $K/K^0$ is solvable. The symbols
+$\operatorname{SU}(\infty)$, $\operatorname{SO}(\infty)$, $\operatorname{Sp}(\infty)$,
+$\operatorname{U}(\infty)$ and $\operatorname{O}(\infty)$ denote the increasing unions
+$\varinjlim\operatorname{SU}(n)$, and so on, with the final topology for the
+standard block embeddings ({prf:ref}`def-final-topology`), unless another
+topology is specified.
 
 (sec-ind-inverse)=
 ## Inverse limits of compact actions
 
-We first isolate the topological construction. No smoothness is needed
-in this section.
+The following construction needs no smoothness.
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 2.1 of {cite}`LupiniInductive2026`
 :label: lem-ind-inverse-action
 
 Let $G=\bigcup_{n\ge1}K_n$ be a topological group with the final
@@ -381,24 +152,25 @@ $$ (eq-ind-fixed-sets)
 :::
 
 :::{prf:proof}
+
 *Reference.* We recall Oliver's terminology. A compact Lie group is *$p$-toral*
 if its identity component is a torus and its component group is a
 $p$-group, and *prime toral* if it is $p$-toral for some prime $p$
-{cite}`Oliver1976`, p. 80. A family $\mathcal G$ of closed subgroups is
+(p. 80 of {cite}`Oliver1976`). A family $\mathcal G$ of closed subgroups is
 *separating* if, for every pair $H\trianglelefteq L$ of closed
 subgroups with $L/H$ prime toral, either both $H$ and $L$ lie in
 $\mathcal G$ or neither does; *closed* refers to the Hausdorff
 topology on the space of closed subgroups, not to closure under passage
-to subgroups {cite}`Oliver1976`, pp. 92–93. Proposition 8 of
-{cite}`Oliver1976`, p. 95 states that {eq}`eq-ind-family` is a closed
+to subgroups (pp. 92–93 of {cite}`Oliver1976`). Proposition 8 of
+p. 95 of {cite}`Oliver1976` states that {eq}`eq-ind-family` is a closed
 separating family. It is nonempty because it contains the trivial
 subgroup, and it is conjugation invariant because its defining condition
-is intrinsic. Theorem 4 of {cite}`Oliver1976`, p. 94 gives precisely
+is intrinsic. Theorem 4 of (p. 94 of {cite}`Oliver1976`) gives precisely
 {eq}`eq-ind-fixed-sets`. For $K$ as in the main theorem (compare {prf:ref}`thm-lupini-inductive`), the two
-statements are combined in Theorem 5 of {cite}`Oliver1976`, p. 96.
+statements are combined in Theorem 5 of (p. 96 of {cite}`Oliver1976`).
 :::
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 3.2 of {cite}`LupiniInductive2026`
 :label: lem-ind-bonding
 
 If $K\le L$ are compact Lie groups and $D_K,D_L$ are chosen as in
@@ -410,9 +182,9 @@ $D_L\to D_K$.
 The restricted smooth action of $K$ on $D_L$ admits a $K$-CW
 structure, by equivariant triangulation for smooth compact Lie group
 actions, including the boundary case
-{cite}`Illman1983`, Section 7, especially Theorem 7.1 and Corollary 7.2.
+(Section 7, especially Theorem 7.1 and Corollary 7.2 of {cite}`Illman1983`).
 Illman uses his own notion of an equivariant CW complex, which differs in
-general from Matumoto's {cite}`Illman1983`, Remark 6.2; the two agree for a
+general from Matumoto's (Remark 6.2 of {cite}`Illman1983`); the two agree for a
 smooth compact manifold, and all that is used below is the decomposition
 into equivariant cells $K/H\times B^q$ with closed stabilisers $H$.
 For a cell stabiliser $H$, the fixed set $D_L^H$ is nonempty. Hence
@@ -435,12 +207,31 @@ surjective bonding maps.
 The two $K$-disks in {prf:ref}`lem-ind-bonding` have exactly the same
 fixed-set prescription. Oliver observes, without proof, that two
 disk actions corresponding to the same family are equivariantly homotopy
-equivalent {cite}`Oliver1976`, p. 96. The cellular proof above spells out the
+equivalent (p. 96 of {cite}`Oliver1976`). The cellular proof above spells out the
 existence of the map needed here.
 :::
 
+The proof of {prf:ref}`thm-lupini-inductive` below uses the full fixed-set
+prescription in Oliver's Theorem 4 and Proposition 8, combined in his Theorem 5
+{cite}`Oliver1976`, to provide equivariant maps between successive disks; an inverse
+limit ({prf:ref}`lem-ind-inverse-action`) then carries the action of the whole
+union. The existence of a fixed-point-free disk for each stage would not by itself
+provide those maps. {prf:ref}`prop-ind-obstructing-observables` gives a
+finite-observable version of the obstruction.
+
+:::{prf:theorem} Codenotti–Geiß–Lupini, Theorem 1.1 of {cite}`LupiniInductive2026`
+:label: thm-lupini-inductive
+
+Let $G=\bigcup_nK_n$ have the final topology, and suppose that, for some $j$,
+the identity component $K_j^0$ is nonabelian or the finite group $K_j/K_j^0$
+is not solvable; equivalently, $K_j$ is not solvable, since a compact
+connected solvable Lie group is a torus. Then $G$ acts continuously on a
+nonempty compact metrizable space $X$ in which no point is fixed by $K_j$. In
+particular, $G$ is not extremely amenable.
+:::
+
 :::{prf:proof}
-*Proof of {prf:ref}`thm-lupini-inductive`.* Discarding the finitely many stages before $K_j$ does not change the
+Discarding the finitely many stages before $K_j$ does not change the
 union or its final topology. Choose $D_n=D_{K_n}$ for $n\ge j$.
 {prf:ref}`lem-ind-bonding` provides $K_n$-equivariant maps
 $p_n:D_{n+1}\to D_n$. {prf:ref}`lem-ind-inverse-action` yields a
@@ -465,6 +256,19 @@ The proof of {prf:ref}`thm-lupini-inductive`. {prf:ref}`lem-ind-bonding` gives $
 :::
 
 :::{prf:remark}
+:label: rem-lupini-inductive
+
+For $SU(\infty)$ this answers negatively Question 19 in Pestov's list of open
+problems on large topological groups {cite}`LupiniInductive2026`. The proof of
+{prf:ref}`thm-lupini-inductive` uses Oliver's smooth actions of compact Lie
+groups on disks with prescribed fixed-point sets, joined into an inverse
+system of equivariant maps. For $U(\infty)$ and $O(\infty)$ the determinant
+already gives a nontrivial compact quotient. Codenotti, Geiß and Lupini leave
+open the case of solvable stages: if every $K_n$ is solvable and $G$ is minimally
+almost periodic, is $G$ extremely amenable?
+:::
+
+:::{prf:remark}
 :label: rem-ind-sharpness
 
 The hypothesis of {prf:ref}`thm-lupini-inductive` says exactly that some stage is
@@ -477,7 +281,7 @@ $K^0=N_0\trianglelefteq\cdots\trianglelefteq N_m=K$ with each $N_{i+1}/N_i$
 a finite elementary abelian $p$-group, hence prime toral. Applying the
 separating property along the chain gives $K\in\mathcal F(K)$, so the disk of
 {prf:ref}`thm-ind-oliver` satisfies $D_K^K\ne\varnothing$. This is the
-observation recorded after Theorem 4 in {cite}`Oliver1976`, p. 94. It does
+observation recorded after Theorem 4 in (p. 94 of {cite}`Oliver1976`). It does
 not say that a solvable compact Lie group admits no fixed-point-free smooth
 action on a disk, only that no such action has all of its subgroup fixed
 sets disks or empty.
@@ -508,7 +312,7 @@ by that elementary quotient.
 The embeddings are the standard block inclusions over
 $\mathbb R$, $\mathbb C$, or the quaternions, as appropriate.
 
-:::{prf:corollary}
+:::{prf:corollary} Corollary 4.1 of {cite}`LupiniInductive2026`
 :label: cor-ind-semisimple-classical
 
 The groups $\varinjlim\operatorname{SU}(n)$, $\varinjlim\operatorname{SO}(n)$, and
@@ -530,7 +334,7 @@ The special orthogonal and symplectic cases are instances of the
 same obstruction. For the full unitary and orthogonal groups there
 are simpler obstructions.
 
-:::{prf:proposition}
+:::{prf:proposition} Proposition 4.2 of {cite}`LupiniInductive2026`
 :label: prop-ind-determinants
 
 The final-topology groups $\varinjlim\operatorname{U}(n)$ and
@@ -560,6 +364,20 @@ elementary reason specific to the standard embeddings. The unitary
 case was already noted in {cite}`CacciatoriUrsino2023`; these quotient
 arguments are included for context rather than as novelty claims.
 
+:::{prf:corollary} Codenotti–Geiß–Lupini, Corollary 1.2 of {cite}`LupiniInductive2026`
+:label: cor-lupini-inductive
+
+With the final topology, none of $SU(\infty)$, $SO(\infty)$, $Sp(\infty)$,
+$U(\infty)$ and $O(\infty)$ is extremely amenable.
+:::
+
+:::{prf:proof}
+{prf:ref}`cor-ind-semisimple-classical` covers $\varinjlim\operatorname{SU}(n)$,
+$\varinjlim\operatorname{SO}(n)$ and $\varinjlim\operatorname{Sp}(n)$, and
+{prf:ref}`prop-ind-determinants` covers $\varinjlim\operatorname{U}(n)$ and
+$\varinjlim\operatorname{O}(n)$.
+:::
+
 (sec-ind-bohr)=
 ## Bohr compactifications
 
@@ -570,7 +388,7 @@ to a compact Hausdorff group factors uniquely through $\eta_G$ by a
 continuous homomorphism. A group with $bG=\{1\}$ is called
 *minimally almost periodic*.
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 5.1 of {cite}`LupiniInductive2026`
 :label: lem-ind-no-finite-representations
 
 Every continuous finite-dimensional unitary representation of
@@ -600,16 +418,16 @@ Every element of $G$ belongs to an arbitrarily large stage, proving
 the assertion.
 :::
 
-:::{prf:proposition}
+:::{prf:proposition} Proposition 5.2 of {cite}`LupiniInductive2026`
 :label: prop-ind-bohr-classical
 
 For the standard classical limits with their final topologies,
 
 $$
-\begin{gathered}
+\begin{aligned}
 b\operatorname{SU}(\infty)=b\operatorname{SO}(\infty)=b\operatorname{Sp}(\infty)=\{1\},\\
 b\operatorname{U}(\infty)\cong\mathbb T,\qquad b\operatorname{O}(\infty)\cong\{1,-1\}.
-\end{gathered}
+\end{aligned}
 $$
 
 The last two Bohr maps are the determinants.
@@ -651,7 +469,7 @@ no prescribed action on $\beta\mathbb N$ is asserted.
 
 ### Finite-stage orbits and commuting tails
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 6.1 of {cite}`LupiniInductive2026`
 :label: lem-ind-compact-centralizer
 
 Suppose a compact Hausdorff group $K$ acts transitively on a compact
@@ -690,7 +508,7 @@ G&G_{\mathrm{ss}}&L_0\\\hline
 \end{array}
 $$
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 6.2 of {cite}`LupiniInductive2026`
 :label: lem-ind-stage-orbits-nowhere-dense
 
 Let $Y$ be a minimal $G$-flow on which $G_{\mathrm{ss}}$ acts nontrivially.
@@ -721,7 +539,7 @@ the hypothesis. Finally, $K_ny$ is compact and therefore closed, so
 empty interior implies that it is nowhere dense.
 :::
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 6.3 of {cite}`LupiniInductive2026`
 :label: lem-ind-semisimple-witness
 
 For every triple above there is a nonempty compact metrizable minimal
@@ -752,7 +570,7 @@ subflow remains metrizable and has no $L_0$-fixed point.
 The next lemma isolates the topological step. It does not require
 minimality or any Lie structure on the stages.
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 6.4 of {cite}`LupiniInductive2026`
 :label: lem-ind-final-open-separation
 
 Let $G=\bigcup_{n\ge1}K_n$ be a topological group with the final
@@ -837,7 +655,7 @@ $w_j^{-1}w_iQ_i\cap Q_j\ne\varnothing$, contrary to the choice of
 $W$. Hence the sets $WA_n$ are pairwise disjoint.
 :::
 
-:::{prf:proposition} Consequence of Basso–Zucker
+:::{prf:proposition} Consequence of Basso–Zucker, Proposition 6.5 of {cite}`LupiniInductive2026`
 :label: prop-ind-basso-zucker
 
 Let $G$ be any topological group. Suppose some minimal $G$-flow $Y$
@@ -860,7 +678,7 @@ the corollary then embeds $\beta\mathbb N$ in $M(G)$. The statements
 apply to arbitrary topological groups.
 :::
 
-:::{prf:theorem}
+:::{prf:theorem} Theorem 6.6 of {cite}`LupiniInductive2026`
 :label: thm-ind-classical-umf
 
 With their standard block embeddings and final topologies, each of
@@ -885,13 +703,33 @@ Apply {prf:ref}`lem-ind-final-open-separation` at any point of $Y$, then
 nonmetrizable, so no compact metrizable space can contain it.
 :::
 
-Together, {prf:ref}`prop-ind-bohr-classical` and
-{prf:ref}`thm-ind-classical-umf` prove
-{prf:ref}`thm-lupini-inductive-umf`. The Bohr calculation is independent
-of the Oliver construction. In the unitary and orthogonal cases,
-determinant actions alone would not suffice for the nonmetrizability
-proof: the witnesses in {prf:ref}`lem-ind-semisimple-witness` detect
-$\operatorname{SU}(2)$ and $\operatorname{SO}(3)$ inside the determinant kernels.
+:::{prf:theorem} Codenotti–Geiß–Lupini, Theorem 1.3 of {cite}`LupiniInductive2026`
+:label: thm-lupini-inductive-umf
+
+For each of $SU(\infty)$, $SO(\infty)$, $Sp(\infty)$, $U(\infty)$ and
+$O(\infty)$, with the final topology, the universal minimal flow contains a
+homeomorphic copy of $\beta\mathbb{N}$, and is therefore not metrizable. The
+Bohr compactifications of $SU(\infty)$, $SO(\infty)$ and $Sp(\infty)$ are
+trivial, and those of $U(\infty)$ and $O(\infty)$ are $\mathbb{T}$ and
+$\{1,-1\}$, through the determinant.
+:::
+
+:::{prf:proof}
+The assertion on the Bohr compactifications is
+{prf:ref}`prop-ind-bohr-classical`, and the assertion on the universal minimal
+flows is {prf:ref}`thm-ind-classical-umf`.
+:::
+
+The Bohr calculation uses only finite-dimensional representations and is
+independent of the Oliver construction. The assertion about $M(G)$ uses the
+compact metrizable actions of {prf:ref}`thm-lupini-inductive`, a separation
+lemma specific to the final topology ({prf:ref}`lem-ind-final-open-separation`),
+and a criterion of Basso and Zucker valid for arbitrary topological groups
+{cite}`BassoZucker2021`; a compact metrizable action without fixed points alone
+would not imply that $M(G)$ is not metrizable. In the unitary and orthogonal cases,
+determinant actions alone would not suffice: the witnesses in
+{prf:ref}`lem-ind-semisimple-witness` detect $\operatorname{SU}(2)$ and
+$\operatorname{SO}(3)$ inside the determinant kernels.
 
 (sec-ind-free-locus)=
 ## Nonfreeness and the free locus
@@ -907,20 +745,9 @@ it has measure one for every $G$-invariant Radon probability measure
 on $Z$. The invariance qualification is essential: a proper subset
 cannot have full measure for every Radon probability measure.
 
-:::{prf:theorem}
-:label: thm-ind-classical-free-locus
-
-Let $G$ be any of the five classical limits in
-{prf:ref}`cor-lupini-inductive`, with its standard final topology.
-Then $\operatorname{Free}(M(G))$ is a proper dense $G_\delta$ and is
-universally invariant-conull. Invariant Radon probability measures
-on $M(G)$ exist. The nonfree locus is an invariant dense meager
-$F_\sigma$ and is null for every such measure.
-:::
-
 ### An involution with fixed points in every compact flow
 
-We first prove nonfreeness. For a nilpotent finite CW complex $P$,
+For a nilpotent finite CW complex $P$,
 write $\widehat P$ for its Sullivan profinite completion.
 McGibbon's theorem states that
 
@@ -929,9 +756,9 @@ $$
 $$ (eq-ind-mcgibbon-null)
 
 whenever $W$ is a connected infinite loop space with torsion
-fundamental group {cite}`McGibbon1996`, Theorem 3; the precise
+fundamental group (Theorem 3 of {cite}`McGibbon1996`); the precise
 formulation is also recorded in
-{cite}`KiharaOda2012`, Example 1.6(iii), p. 68.
+Example 1.6(iii), p. 68 of {cite}`KiharaOda2012`.
 Here $\operatorname{Map}_*$ denotes the pointed mapping space,
 and weak contractibility includes the assertion that it has only
 one path component. We also use the Zabrodsky lemma in the following
@@ -943,10 +770,10 @@ $$
 \operatorname{Map}_*(B,Y)\longrightarrow\operatorname{Map}_*(E,Y)
 $$ (eq-ind-zabrodsky-mapping)
 
-is a weak equivalence {cite}`CenceljEtAl2007`, Lemma 2.1.
+is a weak equivalence (Lemma 2.1 of {cite}`CenceljEtAl2007`).
 This formulation requires neither $B$ nor $Y$ to be simply connected.
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 7.2 of {cite}`LupiniInductive2026`
 :label: lem-ind-no-odd-stable-su
 
 Put $a=\operatorname{diag}(-1,-1,1,\ldots)\in\operatorname{SU}(\infty)$. There is no
@@ -1040,7 +867,7 @@ height of $w$ can exclude an odd map to a finite-dimensional sphere.
 The homotopy-theoretic input above is not a convenience.
 :::
 
-:::{prf:proposition}
+:::{prf:proposition} Proposition 7.4 of {cite}`LupiniInductive2026`
 :label: prop-ind-involution-fixed
 
 Let $G$ be any of the five classical limits. Every nonempty compact
@@ -1088,7 +915,7 @@ minimal flow of each group.
 The final-topology group $\operatorname{SU}(\infty)=\bigcup_n\operatorname{SU}(n)$ is a
 $k_\omega$-space, since the stages are compact and determine its closed
 sets. {prf:ref}`prop-ind-involution-fixed` therefore gives a negative
-answer to Pestov's Question 4 {cite}`Pestov2007`, p. 440: this
+answer to Pestov's Question 4 (p. 440 of {cite}`Pestov2007`): this
 $k_\omega$-group admits no free action on a nonempty compact Hausdorff
 space. The proof gives the same conclusion for all five classical
 limits. Thus the paper answers Question 4 in addition to Question 19.
@@ -1096,7 +923,7 @@ limits. Thus the paper answers Question 4 in addition to Question 19.
 
 ### Generic vectors and stage stabilisers
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 7.6 of {cite}`LupiniInductive2026`
 :label: lem-ind-generic-free-vectors
 
 Let $L\le\operatorname{U}(V)$ be a compact subgroup whose identity component is
@@ -1135,7 +962,7 @@ giving the invariant distribution on ordered orthonormal
 two-frames.
 :::
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 7.7 of {cite}`LupiniInductive2026`
 :label: lem-ind-compact-free-open
 
 For a continuous action of a compact Lie group $K$ on a compact
@@ -1159,7 +986,7 @@ identity implies $\rho(h)=I$, hence $h=e$. Invertibility therefore
 provides the required open neighbourhood of $z$.
 :::
 
-:::{prf:proposition}
+:::{prf:proposition} Proposition 7.8 of {cite}`LupiniInductive2026`
 :label: prop-ind-generic-free-locus
 
 Let $G$ be one of the five classical final-topology unions, with
@@ -1222,8 +1049,19 @@ open rectangles because $K_m$ has a countable base. Taking the
 countable intersection gives $\mu(\operatorname{Free}(Z))=1$.
 :::
 
+:::{prf:theorem} Theorem 7.1 of {cite}`LupiniInductive2026`
+:label: thm-ind-classical-free-locus
+
+Let $G$ be any of the five classical limits in
+{prf:ref}`cor-lupini-inductive`, with its standard final topology.
+Then $\operatorname{Free}(M(G))$ is a proper dense $G_\delta$ and is
+universally invariant-conull. Invariant Radon probability measures
+on $M(G)$ exist. The nonfree locus is an invariant dense meager
+$F_\sigma$ and is null for every such measure.
+:::
+
 :::{prf:proof}
-*Proof of {prf:ref}`thm-ind-classical-free-locus`.* Let $X=\varprojlim D_m$ be the Oliver flow constructed in the proof
+Let $X=\varprojlim D_m$ be the Oliver flow constructed in the proof
 of {prf:ref}`thm-lupini-inductive`. A minimal subflow of $X$ is a factor of
 $M(G)$, so there is a $G$-map $q:M(G)\to X$. For $z\in M(G)$,
 the compact subgroup $L=G_z\cap K_m$ fixes $\pi_m(q(z))$.
@@ -1248,9 +1086,41 @@ the orbit of a nonfree point consists of nonfree points and is
 dense by minimality.
 :::
 
-Together, {prf:ref}`prop-ind-involution-fixed` and
-{prf:ref}`thm-ind-classical-free-locus` prove
-{prf:ref}`thm-ind-free-intro`.
+:::{prf:theorem} Codenotti–Geiß–Lupini, Theorem 1.4 of {cite}`LupiniInductive2026`
+:label: thm-lupini-inductive-free
+
+Let $G$ be one of $SU(\infty)$, $SO(\infty)$, $Sp(\infty)$, $U(\infty)$ and
+$O(\infty)$, with the final topology. Every continuous action of $G$ on a
+nonempty compact Hausdorff space has a point fixed by an element of order
+two; in particular, $G$ admits no free action on a nonempty compact space, and the
+action of $G$ on $M(G)$ is not free. Nevertheless, the points of $M(G)$ with
+trivial stabiliser form a dense $G_\delta$ set, which has full measure for
+every invariant Radon probability measure on $M(G)$, and such measures exist.
+:::
+
+:::{prf:proof}
+By {prf:ref}`prop-ind-involution-fixed`, every action of $G$ on a nonempty
+compact Hausdorff space has a point fixed by an element of order two; so no
+such action is free, and in particular the action on $M(G)$ is not free. The
+assertions about the points with trivial stabiliser, and the existence of
+invariant Radon probability measures on $M(G)$, are
+{prf:ref}`thm-ind-classical-free-locus`.
+:::
+
+:::{prf:remark}
+:label: rem-lupini-inductive-free
+
+These groups are $k_\omega$-groups: each carries the final topology of an
+increasing sequence of compact subsets that cover it. Pestov's Question 4 asks whether
+Veech's theorem, that every locally compact group acts freely on a nonempty
+compact space, extends to $k_\omega$-groups; {prf:ref}`thm-lupini-inductive-free`
+answers it negatively {cite}`LupiniInductive2026`.
+:::
+
+Nonfreeness follows from McGibbon's theorem on maps from infinite loop spaces and
+the Zabrodsky lemma ({prf:ref}`prop-ind-involution-fixed`); the assertion
+about the free locus uses the stage stabilisers supplied by the Oliver construction
+and a generic-vector argument ({prf:ref}`prop-ind-generic-free-locus`).
 
 :::{prf:remark}
 :label: rem-ind-remark-3
@@ -1276,9 +1146,9 @@ f\text{ is bounded and }
 \sup_{h\in G}\lvert f(uh)-f(h)\rvert\longrightarrow0\quad(u\to e).
 $$ (eq-ind-ruc-convention)
 
-All functions in this section are real-valued.
+All functions in this subsection are real-valued.
 
-:::{prf:proposition}
+:::{prf:proposition} Proposition 8.1 of {cite}`LupiniInductive2026`
 :label: prop-ind-obstructing-observables
 
 Under the hypotheses of {prf:ref}`thm-lupini-inductive`, there are finitely
@@ -1327,329 +1197,13 @@ failure of extreme amenability is witnessed by a fixed finite family
 of observables, rather than by a family whose size grows with the
 ambient stage.
 
-(sec-ind-relative)=
-## A relative variance estimate in trace norm
-
-We now work in the compact group $\operatorname{SU}(N)$ with
-$d_1(g,h)=\operatorname{Tr}\lvert g-h\rvert$, without normalising by $N$. Fix $N>m\ge2$
-and write $K=\operatorname{SU}(m)$ for the upper-left block subgroup.
-
-### A representation inequality
-
-Let $e_{ij}$ be matrix units. In a finite-dimensional unitary
-representation $\pi$ of $\operatorname{SU}(N)$, extend the differential complex
-linearly to $\mathfrak{sl}_N(\mathbb C)$ and write
-$E_{ij}=d\pi(e_{ij})$ for $i\ne j$. Then
-$E_{ij}^*=E_{ji}$. Define
-
-$$
-Q=\sum_{i=1}^m\sum_{a=m+1}^N
-\bigl(E_{ia}E_{ai}+E_{ai}E_{ia}\bigr).
-$$ (eq-ind-cross-casimir)
-
-The operator is positive and commutes with $K$: its summands form the
-sum of squares over an orthonormal basis of the cross-block subspace,
-which is invariant under conjugation by $K$.
-
-:::{prf:lemma}
-:label: lem-ind-relative-gap
-
-Let $\operatorname{P}^{\mathrm{fix}}_K$ be the orthogonal projection onto the $K$-fixed vectors.
-Then
-
-$$
-Q\ge(N-m)(I-\operatorname{P}^{\mathrm{fix}}_K).
-$$ (eq-ind-relative-gap)
-
-More precisely, on a $K$-isotypic component of highest weight
-$\lambda$, $Q\ge(N-m)R$, where
-$R=\lambda_1-\lambda_m$ is the highest-weight spread.
-:::
-
-:::{prf:proof}
-Set $Z=d\pi(e_{11}-e_{mm})$. Matrix-unit commutators give the
-following identity of self-adjoint operators:
-
-$$
-\begin{aligned}
-Q-(N-m)Z
-={}&2\sum_{a>m}\bigl(E_{a1}E_{1a}+E_{ma}E_{am}\bigr)\\
-&+\sum_{i=2}^{m-1}\sum_{a>m}
-\bigl(E_{ia}E_{ai}+E_{ai}E_{ia}\bigr)\ge0.
-\end{aligned}
-$$ (eq-ind-positive-identity)
-
-The second sum is empty if $m=2$. Each term on the right is of the
-form $T^*T$ or $TT^*$. For example, the identity follows by subtracting
-
-$$
-\sum_{a>m}\bigl([E_{1a},E_{a1}]-[E_{ma},E_{am}]\bigr)=(N-m)Z
-$$
-
-from {eq}`eq-ind-cross-casimir`.
-
-On a highest-weight vector of an irreducible $K$-type, $Z$ acts by
-$R=\lambda_1-\lambda_m$. For a nontrivial type, $R$ is a positive
-integer. Since $Q$ is self-adjoint and commutes with $K$, each
-eigenspace of $Q$ is $K$-invariant. Apply
-{eq}`eq-ind-positive-identity` to a highest-weight vector in each
-irreducible summand of each eigenspace. It follows that the
-corresponding eigenvalue of $Q$ is at least $(N-m)R$. This also
-handles multiplicities. Positivity on the trivial type completes
-{eq}`eq-ind-relative-gap`.
-:::
-
-### Cross-block energy
-
-For $i\le m<a$, put
-
-$$
-X_{ia}=\frac{e_{ia}-e_{ai}}{\sqrt2},\qquad
-Y_{ia}=\frac{\mathrm i(e_{ia}+e_{ai})}{\sqrt2}.
-$$
-
-These are Hilbert–Schmidt orthonormal in $\mathfrak{su}(N)$ for
-$\langle X,Y\rangle=-\operatorname{Tr}(XY)$. Write
-$D_Xf(g)=\left.\frac{\mathrm d}{\mathrm dt}\right|_{t=0}f(e^{tX}g)$.
-
-:::{prf:lemma}
-:label: lem-ind-energy
-
-If $f$ is smooth, real, and $L$-Lipschitz for $d_1$, then at every
-$g\in\operatorname{SU}(N)$,
-
-$$
-\sum_{i\le m<a}\bigl(\lvert D_{X_{ia}}f(g)\rvert^2+
-\lvert D_{Y_{ia}}f(g)\rvert^2\bigr)\le2mL^2.
-$$ (eq-ind-energy-bound)
-:::
-
-:::{prf:proof}
-For traceless Hermitian $A$,
-$\lvert df_g(\mathrm iAg)\rvert\le L\lVert A\rVert_1$.
-Extend this real linear functional from the traceless Hermitian
-subspace by Hahn–Banach. Trace-norm duality gives a Hermitian
-matrix $B$ with
-
-$$
-df_g(\mathrm iAg)=\operatorname{Tr}(BA),\qquad \lVert B\rVert_{\mathrm{op}}\le L.
-$$
-
-The extension is determined only up to adding a real multiple of the
-identity, since the trace annihilates the traceless Hermitian subspace;
-the entries $B_{ia}$ with $i\le m<a$, which are the only ones used
-below, are the same for every admissible extension. The choice of $B$ is
-pointwise; no measurable choice is required.
-Let $P_m$ be projection onto the first $m$ coordinates. Direct
-calculation gives
-
-$$
-\begin{aligned}
-\sum_{i\le m<a}\bigl(\lvert D_{X_{ia}}f(g)\rvert^2+
-\lvert D_{Y_{ia}}f(g)\rvert^2\bigr)
-&=2\sum_{i\le m<a}\lvert B_{ia}\rvert^2\\
-&=2\lVert P_mB(I-P_m)\rVert_{\mathrm{HS}}^2\le2mL^2.
-\end{aligned}
-$$
-:::
-
-:::{prf:theorem}
-:label: thm-ind-variance
-
-Every real $L$-Lipschitz $f$ on $(\operatorname{SU}(N),d_1)$ satisfies
-
-$$
-\int_{\operatorname{SU}(N)}\operatorname{Var}_{k\in K}f(kh)\,\mathrm d h\le\frac{2mL^2}{N-m}.
-$$ (eq-ind-variance)
-
-For a finite collection $f_1,\ldots,f_r$ with respective Lipschitz
-constants $L_1,\ldots,L_r$, some $h\in\operatorname{SU}(N)$ satisfies
-
-$$
-\sum_{i=1}^r\operatorname{Var}_{k\in K}f_i(kh)
-\le\frac{2m}{N-m}\sum_{i=1}^rL_i^2.
-$$ (eq-ind-finite-variance)
-:::
-
-:::{prf:proof}
-Use the left regular representation $U(k)f(g)=f(k^{-1}g)$.
-Its differential is $-D_X$, so the operator in
-{eq}`eq-ind-cross-casimir` is
-
-$$
-Q=-\sum_{i\le m<a}(D_{X_{ia}}^2+D_{Y_{ia}}^2).
-$$
-
-Peter–Weyl decomposition applies {prf:ref}`lem-ind-relative-gap` to
-each finite-dimensional summand. Summing the resulting quadratic-form
-inequality and integrating by parts gives, for smooth $f$,
-
-$$
-\lVert f-\operatorname{Avg}_Kf\rVert_2^2\le\frac{1}{N-m}
-\int_{\operatorname{SU}(N)}\sum_{i\le m<a}
-\bigl(\lvert D_{X_{ia}}f\rvert^2+\lvert D_{Y_{ia}}f\rvert^2\bigr)\,\mathrm d g.
-$$ (eq-ind-form-bound)
-
-Here $(\operatorname{Avg}_Kf)(g)=\int_Kf(kg)\,\mathrm d k$, which is the projection
-$\operatorname{P}^{\mathrm{fix}}_K$ of {prf:ref}`lem-ind-relative-gap` for the left regular
-representation. Haar invariance shows that
-
-$$
-\lVert f-\operatorname{Avg}_Kf\rVert_2^2=\int_{\operatorname{SU}(N)}\operatorname{Var}_{k\in K}f(kg)\,\mathrm d g.
-$$
-
-{prf:ref}`lem-ind-energy` proves {eq}`eq-ind-variance` for smooth functions.
-The quadratic-form passage can equivalently be obtained first for
-finite Peter–Weyl sums and then by their convergence in the relevant
-first-order Sobolev norm.
-
-For general Lipschitz $f$, pass to the right convolutions
-$f_\varepsilon(g)=\int_{\operatorname{SU}(N)}f(gu)\varphi_\varepsilon(u)\,\mathrm d u$ with a
-smooth nonnegative Haar approximate identity $\varphi_\varepsilon$.
-Right convolution is smooth in the left translation directions
-differentiated above. Right invariance of $d_1$ preserves the Lipschitz
-constant, and the convolutions converge uniformly. Their variances
-therefore converge uniformly, proving {eq}`eq-ind-variance`. Sum the
-inequality over $i$ and choose a point where the sum is no greater
-than its average to obtain {eq}`eq-ind-finite-variance`.
-:::
-
-In particular, if
-
-$$
-\Delta_{m,r}(N)=
-\sup_{\substack{f_i:\operatorname{SU}(N)\to[0,1]\\\operatorname{Lip}_{d_1}(f_i)\le1}}
-\min_{h\in\operatorname{SU}(N)}\sum_{i=1}^r\operatorname{Var}_{k\in\operatorname{SU}(m)}f_i(kh),
-$$
-
-then $\Delta_{m,r}(N)\le2mr/(N-m)$. The functions in the supremum
-may depend on $N$.
-
-(sec-ind-trace-ea)=
-## Extreme amenability in trace norm
-
-The following elementary dynamical lemma makes the passage from
-finite observables to fixed points explicit.
-
-:::{prf:lemma}
-:label: lem-ind-variance-to-fixed
-
-Let a metrizable topological group $\Gamma$ have a compatible right-invariant
-metric and contain an increasing sequence of compact subgroups $K_m$
-with dense union. Suppose that for each $m$ and every finite family
-of bounded real Lipschitz functions $b_1,\ldots,b_r$ on $\Gamma$,
-
-$$
-\inf_{h\in\Gamma}\sum_i\operatorname{Var}_{k\in K_m}b_i(kh)=0.
-$$ (eq-ind-flatness-hyp)
-
-Then $\Gamma$ is extremely amenable.
-:::
-
-:::{prf:proof}
-Consider a continuous action of $\Gamma$ on a nonempty compact Hausdorff
-space $Z$, and fix $z_*\in Z$. If $A\in C(Z,\mathbb R)$, the orbit
-function $a(g)=A(gz_*)$ is bounded and right-uniformly continuous,
-since
-
-$$
-\sup_g\lvert a(ug)-a(g)\rvert\le
-\sup_{z\in Z}\lvert A(uz)-A(z)\rvert\longrightarrow0.
-$$
-
-For a compatible right-invariant metric this is ordinary uniform
-continuity, since $d(ug,g)=d(u,e)$ for all $g$. Every bounded uniformly continuous real function on a
-metric space is uniformly approximable by bounded Lipschitz
-functions. For example, the functions
-$a_L(x)=\inf_y\{a(y)+L d(x,y)\}$ are bounded and $L$-Lipschitz
-and converge uniformly to $a$ as $L\to\infty$. Uniform continuity
-controls points with $d(x,y)$ small, and boundedness excludes all
-other points once $L$ is large.
-
-Fix a finite subset $S\subseteq K_m$, finitely many
-$A_1,\ldots,A_r\in C(Z,\mathbb R)$, and $\varepsilon>0$. Approximate the
-associated orbit functions $a_i$ uniformly by bounded Lipschitz
-functions $b_i$. Given $h$, let $c_i=\int_{K_m}b_i(kh)\,\mathrm d k$.
-For $s\in S$, Haar invariance and $\lvert v-w\rvert^2\le
-2\lvert v-c_i\rvert^2+2\lvert w-c_i\rvert^2$ give
-
-$$
-\int_{K_m}\sum_{s\in S}\sum_i
-\lvert b_i(skh)-b_i(kh)\rvert^2\,\mathrm d k
-\le4\lvert S\rvert\sum_i\operatorname{Var}_{k\in K_m}b_i(kh).
-$$
-
-By {eq}`eq-ind-flatness-hyp`, choose $h$ making the right side
-arbitrarily small and then a $k$ where the integrand is small.
-Choosing the uniform approximations sufficiently accurate produces
-$z=khz_*$ such that
-
-$$
-\lvert A_i(sz)-A_i(z)\rvert<\varepsilon\qquad(s\in S,\ 1\le i\le r).
-$$
-
-Every finite subset of $\bigcup_mK_m$ lies in a common stage.
-Compactness of $Z$, applied to the closed finite sets of approximate
-fixed-point conditions, now gives a point at which
-$A(sz)=A(z)$ for every $A\in C(Z,\mathbb R)$ and every
-$s\in\bigcup_mK_m$. Continuous real functions separate points of
-$Z$, so this point is fixed by the dense union. Continuity makes it
-fixed by all of $\Gamma$.
-:::
-
-:::{prf:lemma}
-:label: lem-ind-density
-
-The trace-norm completion of $G_{\mathrm{tr}}$ is $\operatorname{SU}_1$.
-:::
-
-:::{prf:proof}
-The set $\operatorname{SU}_1$ is closed in $I+\mathcal S_1$ for the trace norm:
-unitarity is closed under operator-norm convergence, and the
-Fredholm determinant is trace-norm continuous. Thus it is complete.
-
-Let $u\in\operatorname{SU}_1$. Functional calculus gives $u=e^{\mathrm iA}$
-with $A=A^*\in\mathcal S_1$: choose principal arguments for the eigenvalues
-of $u$, which accumulate only at $1$ because $u-I$ is compact
-(so only finitely many eigenvalues can lie near $-1$), using
-$\lvert t\rvert\le(\pi/2)\lvert e^{\mathrm it}-1\rvert$ for $\lvert t\rvert\le\pi$.
-The identity $\det_F(e^{\mathrm iA})=e^{\mathrm i\operatorname{Tr} A}$ gives
-$\operatorname{Tr} A\in2\pi\mathbb Z$.
-
-Let $P_n$ be the standard coordinate projection and put
-$A_n=P_nAP_n$. Define $h_n$ on the first $n+1$ coordinates by
-
-$$
-h_n=e^{\mathrm iA_n|_{P_n\ell^2}}
-\oplus e^{-\mathrm i\operatorname{Tr} A_n},
-$$
-
-and extend it by the identity. Then $h_n\in\operatorname{SU}(n+1)$.
-Since $A_n\to A$ in trace norm, the integral formula for the
-difference of two exponentials gives
-$\lVert e^{\mathrm iA_n}-e^{\mathrm iA}\rVert_1\le\lVert A_n-A\rVert_1$.
-Also $e^{-\mathrm i\operatorname{Tr} A_n}\to1$. The triangle inequality therefore
-gives $h_n\to u$ in trace norm.
-:::
-
-:::{prf:proof}
-*Proof of {prf:ref}`thm-ind-trace-intro`.* The estimate is {prf:ref}`thm-ind-variance`. For either
-$\Gamma=G_{\mathrm{tr}}$ or $\Gamma=\operatorname{SU}_1$, restrict any finite
-family of bounded Lipschitz functions on $\Gamma$ to $\operatorname{SU}(N)$.
-For each fixed $m$, inequality {eq}`eq-ind-finite-variance` tends to
-zero as $N\to\infty$. Thus {eq}`eq-ind-flatness-hyp` holds.
-The trace-norm metric is bi-invariant, in particular right-invariant,
-and the compact subgroups
-$\operatorname{SU}(m)$ have dense union in $\Gamma$, by {prf:ref}`lem-ind-density` in
-the second case. {prf:ref}`lem-ind-variance-to-fixed` proves extreme
-amenability.
-:::
-
 (sec-ind-separation)=
 ## An explicit separation of the right uniformities
 
-The difference between the final and trace-norm topologies on $G_{\mathrm{alg}}$
-can be seen directly at
+Let $G_{\mathrm{alg}}=\bigcup_n\operatorname{SU}(n)$, and write $G_{\mathrm{fin}}$ and
+$G_{\mathrm{tr}}$ for $G_{\mathrm{alg}}$ with the final topology and with the trace-norm
+metric $d_1(g,h)=\operatorname{Tr}\lvert g-h\rvert$ ([](#sec-ind-trace-ea)). The
+difference between the two topologies can be seen directly at
 the level of bounded right-uniformly continuous functions. On
 
 $$
@@ -1695,22 +1249,12 @@ functions.
 This example separates uniformities; the actual fixed-point
 obstruction is {prf:ref}`prop-ind-obstructing-observables`.
 
-(sec-ind-encyclopaedia-proofs)=
-## Proofs of the main results of [](#sec-ind-main-results)
+:::{prf:remark}
+:label: rem-lupini-trace-class
 
-:::{prf:proof}
-*Proof of {prf:ref}`cor-lupini-inductive`.* {prf:ref}`cor-ind-semisimple-classical` covers $\varinjlim\operatorname{SU}(n)$,
-$\varinjlim\operatorname{SO}(n)$ and $\varinjlim\operatorname{Sp}(n)$, and
-{prf:ref}`prop-ind-determinants` covers $\varinjlim\operatorname{U}(n)$ and
-$\varinjlim\operatorname{O}(n)$.
-:::
-
-:::{prf:proof}
-*Proof of {prf:ref}`thm-lupini-inductive-umf`.* Together, {prf:ref}`prop-ind-bohr-classical` and
-{prf:ref}`thm-ind-classical-umf` prove the theorem.
-:::
-
-:::{prf:proof}
-*Proof of {prf:ref}`thm-ind-free-intro`.* Together, {prf:ref}`prop-ind-involution-fixed` and
-{prf:ref}`thm-ind-classical-free-locus` prove the theorem.
+The final topology on $\bigcup_nSU(n)$ is strictly finer than the trace-norm
+topology. The determinant-one condition is needed in
+{prf:ref}`thm-lupini-trace-class`: on the full group of trace-class
+perturbations of the identity, the Fredholm determinant is a nontrivial
+compact quotient {cite}`LupiniInductive2026`.
 :::

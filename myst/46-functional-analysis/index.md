@@ -84,42 +84,34 @@ Two further entries treat the
 derivation length and automorphism length of separable unital C*-algebras
 ([](#sec-derivation-automorphism-length)) and their dependence on the
 primitive ideal space ([](#sec-lengths-primitive-ideal-space)), from
-preprints of LogicArtificialis whose proofs are reproduced in
-[](#sec-proofs-derivation-automorphism-length)
-and [](#sec-proofs-lengths-primitive-ideal-space). Cartan pairs and Renault's
+preprints of LogicArtificialis. Cartan pairs and Renault's
 twisted groupoid model ([](#sec-cartan-pairs)) lead to the dynamical
 length of a Cartan pair, which compares the cohomological lengths of its Weyl
 groupoid with these lengths ([](#sec-dynamical-length-cartan-pairs)), from
-a preprint of LogicArtificialis whose proofs are reproduced in
-[](#sec-proofs-dynamical-length-cartan-pairs). Fell algebras,
+a preprint of LogicArtificialis. Fell algebras,
 subhomogeneous and scattered C*-algebras and the standard diagonals of AF algebras
 ([](#sec-fell-algebras)) lead to the dynamical spectra of AF algebras,
-which already contain every dynamical length of a separable unital C*-algebra
-([](#sec-dynamical-spectra-af)), from a preprint of LogicArtificialis whose
-proofs are reproduced in [](#sec-proofs-dynamical-spectra-af).
+which already contain every dynamical length of a separable unital C*-algebra,
+and of scattered algebras ([](#sec-dynamical-spectra-af)), from two
+preprints of LogicArtificialis.
 Fell's structure theorem for homogeneous algebras, the topology of the primitive ideal
 space of a separable C*-algebra and Hilbert modules ([](#sec-homogeneous-algebras))
 lead to the Fell and Pedersen ranks of preliminary algebras and their joint classification with
 the automorphism length ([](#sec-spectral-ranks)), from two preprints of
-LogicArtificialis whose proofs are reproduced in [](#sec-proofs-fell-pedersen-ranks)
-and [](#sec-proofs-spectral-ranks).
+LogicArtificialis.
 Matrix bundles and their classification by nonabelian Čech cohomology, prestacks
 and stacks, and Busby's description of the primitive ideal space of an extension
 ([](#sec-matrix-bundles)) lead to the exact classification of the separable
 preliminary algebras with a prescribed weighted spectrum, by recursion along a canonical
 filtration and by admissible descent ([](#sec-recursive-classification)), from
-a preprint of LogicArtificialis whose proofs are reproduced in
-[](#sec-proofs-recursive-classification). For the group C*-algebras of Moore groups the
+a preprint of LogicArtificialis. For the group C*-algebras of Moore groups the
 Fell and Pedersen ranks are determined in the area Topological groups, Lie groups
-([](#sec-ranks-moore-groups)). The
+([](#sec-ranks-moore-groups)). The last entry of the sub-area
+measures the
 [classification of separable operator algebras](#sec-operator-algebra-classification)
-by Borel reducibility is measured next: AF algebras are classified by countable
-structures, simple nuclear C\*-algebras are not, and isomorphism of separable
-C\*-algebras is a complete orbit equivalence relation. The last entry of the
-sub-area, from a preprint of LogicArtificialis whose proofs are reproduced in
-[](#sec-proofs-normalizer-relative-lengths), compares the derivation and
-automorphism lengths relative to a maximal abelian subalgebra with the absolute ones,
-through [normaliser correction](#sec-normalizer-relative-lengths).
+by Borel reducibility: AF algebras are classified by countable structures,
+simple nuclear C\*-algebras are not, and isomorphism of separable C\*-algebras
+is a complete orbit equivalence relation.
 
 The entries on Banach spaces use the Baire category theorem
 ({prf:ref}`thm-baire-category`), in the area

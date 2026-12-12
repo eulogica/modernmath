@@ -100,17 +100,17 @@ test("matching index and text: every text goes to the statement with its label",
   assert.deepEqual(attribution(S), []);
 });
 
-test("exact pointclasses: the proof of thm:cc-classification is its own, and opens it", async () => {
+test("exact pointclasses: the proof of thm:cc-polish-subgroup-classification is its own, and opens it", async () => {
   const { S } = boot(deployed(INDEX, TEXT));
   await S.loadText();
   const all = S.find("exact pointclasses");
-  const r = all.find((x) => x.id === "thm:cc-classification");
-  assert.ok(r, "thm:cc-classification is found");
+  const r = all.find((x) => x.id === "thm:cc-polish-subgroup-classification");
+  assert.ok(r, "thm:cc-polish-subgroup-classification is found");
   assert.equal(r.via, "proof");
   const html = S.html(r, { query: "exact pointclasses" });
   assert.match(html, /In its proof:/);
   assert.match(html, /Translate between indices and their <mark>exact<\/mark> pointclasses/);
-  assert.match(S.links(r)[0][2], /#thm-cc-classification$/);
+  assert.match(S.links(r)[0][2], /#thm-cc-polish-subgroup-classification$/);
   const wrong = all.find((x) => x.id === "def:map-relations");
   if (wrong) assert.notEqual(wrong.via, "proof");
 });
@@ -141,19 +141,19 @@ test("a page whose index is older than the site reads the new index and its text
     [FILE]: () => (deployedNow ? TEXT : 404),
   });
   await S.load();
-  const before = S.find("Theorem 31.12")[0];
-  assert.equal(before.id, "thm:cc-classification");
+  const before = S.find("Theorem 32.47")[0];
+  assert.equal(before.id, "thm:cc-polish-subgroup-classification");
   deployedNow = true;                  // a deployment while the page is open
   await S.loadText();
   assert.equal(S.status().id, TEXT.id);
   assert.equal(S.data(), (await S.load()));
   assert.deepEqual(requests.filter((r) => r.name === "index-v2.json").map((r) => r.cache), [undefined, "no-cache"]);
-  const r = S.find("exact pointclasses").find((x) => x.id === "thm:cc-classification");
+  const r = S.find("exact pointclasses").find((x) => x.id === "thm:cc-polish-subgroup-classification");
   assert.equal(r.via, "proof");
   // A result shown before the deployment still links to its own statement, though the
   // statement has another position in the new index.
-  assert.notEqual(INDEX.statements[before.i][0], "thm:cc-classification");
-  assert.match(S.links(before)[0][2], /#thm-cc-classification$/);
+  assert.notEqual(INDEX.statements[before.i][0], "thm:cc-polish-subgroup-classification");
+  assert.match(S.links(before)[0][2], /#thm-cc-polish-subgroup-classification$/);
   assert.deepEqual(attribution(S), []);
 });
 
@@ -180,7 +180,7 @@ test("404 with no newer index: the index alone, then a retry", async () => {
   await assert.rejects(S.loadText(), /404/);
   assert.equal(S.status().text, "failed");
   assert.deepEqual(requests.map((r) => [r.name, r.cache]), [["index-v2.json", undefined], [FILE, undefined], ["index-v2.json", "no-cache"]]);
-  assert.ok(S.find("104L").length);
+  assert.ok(S.find("1041").length);
   await S.loadText();
   assert.equal(S.status().text, "ready");
 });
@@ -192,7 +192,7 @@ for (const [what, answer] of [["HTTP 503", () => 503], ["a network failure", () 
     await assert.rejects(S.loadText());
     assert.equal(S.status().text, "failed");
     assert.equal(requests.filter((r) => r.name === "index-v2.json").length, 1);
-    assert.equal(S.find("104L")[0].id, "thm:cc-classification");
+    assert.equal(S.find("1041")[0].id, "thm:cc-polish-subgroup-classification");
     await S.loadText();
     assert.equal(S.status().text, "ready");
   });
@@ -252,7 +252,7 @@ test("no text is read until it is asked for", async () => {
 test("names, tags, labels, numbers, entries, areas and codes: found first, with or without the text", async () => {
   const area = INDEX.areas[3], entry = INDEX.entries.find((e) => !e[8]);
   const queries = {
-    "104L": "thm:cc-classification", "thm:cc-classification": "thm:cc-classification", "Theorem 31.12": "thm:cc-classification",
+    "1041": "thm:cc-polish-subgroup-classification", "thm:cc-polish-subgroup-classification": "thm:cc-polish-subgroup-classification", "Theorem 32.47": "thm:cc-polish-subgroup-classification",
     "9146": "def:map-relations", "def:map-relations": "def:map-relations", "Definition 36.1": "def:map-relations",
     [area[1]]: area[0], [entry[2]]: entry[0], "03E15": "03E15", "46B20": "46B20", "Borel": null, "K sigma": null,
   };
@@ -296,7 +296,7 @@ function variant(edit) {
 }
 
 test("a proof moved to another statement: its new statement in its own build, refused across builds", async () => {
-  const k = TEXT.proofs.findIndex(([i]) => TEXT.labels[i] === "thm:cc-classification");
+  const k = TEXT.proofs.findIndex(([i]) => TEXT.labels[i] === "thm:cc-polish-subgroup-classification");
   const to = TEXT.labels.indexOf("def:map-relations");
   const moved = variant((d, t) => { t.proofs[k][0] = to; });
   const own = boot(deployed(moved.index, moved.text)).S;

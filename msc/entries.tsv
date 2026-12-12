@@ -37,7 +37,7 @@ stem	primary	secondary	note
 03-mathematical-logic/31-operator-ranges	03E15	47A05 46A04	ranges of operators; Fréchet subspaces
 03-mathematical-logic/32-computability-relations	03E15	03D30 03D28	Turing equivalence and other computability-theoretic relations as countable Borel equivalence relations
 03-mathematical-logic/33-compact-realisations	03E15	46B45	ℓ^p equivalence relations on the Hilbert cube and on a dyadic grid; Gao's reduction to ℓ^∞
-03-mathematical-logic/34-reducibility-map	03E15	20F65 20K15 37B05 37B10 20F67 20E08 20F06	A map of Borel reducibility among benchmarks and classification problems from algebra, dynamics and geometric group theory
+03-mathematical-logic/34-reducibility-map	03E15	20F65 20K15 37B05 37B10	A map of Borel reducibility among benchmarks and classification problems from algebra, dynamics and geometric group theory
 06-order/01-partially-ordered-groups	06F15	20F60	
 06-order/02-bi-orderable-groups	06F15	20F60	
 06-order/03-archimedean-groups	06F15	06F20	Hölder: Archimedean groups are abelian
@@ -102,7 +102,7 @@ stem	primary	secondary	note
 20-group-theory/10-quasi-isometries	20F65	51F30 43A07	word metrics, quasi-isometries, bi-Lipschitz equivalence of nonamenable groups
 20-group-theory/11-hyperbolic-groups	20F67	20F65 57K32 53C24	hyperbolic groups, Agol's theorem, Schwartz's pattern rigidity
 20-group-theory/12-acylindrically-hyperbolic-groups	20F67	20F65 20E07	acylindrical hyperbolicity, hyperbolically embedded subgroups, malnormal embeddings
-20-group-theory/13-finitely-generated-groups	20F05	03E15 20F65	isomorphism, commensurability, virtual isomorphism and quasi-isometry under Borel reducibility
+20-group-theory/13-finitely-generated-groups	20F05	03E15 20F65 20F67 20E08 20F06	isomorphism, commensurability, virtual isomorphism and quasi-isometry under Borel reducibility
 20-group-theory/14-countable-abelian-groups	20K15	20K10 20K20 03E15	Ulm and Baer invariants, finite rank, Borel completeness
 22-topological-groups/01-topological-groups	22A05	54H11	
 22-topological-groups/02-subgroups-quotients-products	22A05	54H11	
@@ -148,12 +148,14 @@ stem	primary	secondary	note
 37-dynamical-systems/17-semigroup	37B05	22A15	enveloping semigroup
 37-dynamical-systems/18-discrete-groups	37B05	54D35	
 37-dynamical-systems/19-ea-catalogue	37B05	43A07 22A05	
-37-dynamical-systems/20-maps-and-transformations	37B05	37A15 22A05	
+37-dynamical-systems/20-maps-and-transformations	37B05	22A05	
 37-dynamical-systems/21-operator-algebras	37B05	46L40 43A07 46L05 46L80 46L35	
 37-dynamical-systems/22-inductive-limits	37B05	22E65 22C05	
 37-dynamical-systems/23-subshift-conjugacy	37B10	03E15	topological conjugacy of subshifts as a countable Borel equivalence relation
 37-dynamical-systems/24-topological-entropy	37B40	37B02 54E15	
 37-dynamical-systems/31-fixed-infinite-torus-conjugacy	37B05	03E15	conjugacy of minimal homeomorphisms of the fixed infinite torus
+37-dynamical-systems/32-measurable-maps-umf	37B05	37A15 22A05	
+37-dynamical-systems/33-wreath-products-umf	37B05	22A05	
 37-dynamical-systems/30-periodic-points	37C25	37B02	
 46-functional-analysis/01-hahn-banach	46A22	46B10 46A20	
 46-functional-analysis/02-baire-principles	46A30	46A08	uniform boundedness under barrelled spaces
@@ -216,7 +218,6 @@ stem	primary	secondary	note
 46-functional-analysis/59-matrix-bundles	46L05	46L35 55R15 18F20	
 46-functional-analysis/60-recursive-classification	46L35	46L05 18F20	
 46-functional-analysis/61-operator-algebra-classification	46L35	46L40 46L36 03E15	Borel complexity of isomorphism of separable operator algebras
-46-functional-analysis/62-normalizer-relative-lengths	46L40	46L05 22A22 46L57 03E15 54H05	
 54-general-topology/01-baire-category	54E52	54H05 03E15	G-delta, nowhere dense, meagre and comeagre sets; Baire spaces
 54-general-topology/02-polish-spaces	54E50	54E52 03E15	
 54-general-topology/03-compact-metrizable-classification	54E45	03E15 54F15	homeomorphism of compact metrizable spaces under Borel reducibility

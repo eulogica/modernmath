@@ -483,7 +483,6 @@ class ModernMath:
                             target = proofs[k]["target"] if k < len(proofs) else None
                             b["proof_of"] = target
                             b["proof_follows"] = proofs[k]["follows"] if k < len(proofs) else False
-                            b["proof_part"] = proofs[k]["part"] if k < len(proofs) else None
                             if target:
                                 mylabel = target.replace(":", "-", 1)
                                 bid = "proof-" + block_id(mylabel)
@@ -904,7 +903,7 @@ class Vault:
                     title += f" ({self.inline(mm_title_of(mm, target, s), ctx)})"
             else:
                 title = "Proof"
-            fold = "-" if (b.get("proof_part") and b.get("proof_follows")) else "+"
+            fold = "+"
             inner = dict(ctx, where=("proof", target))
             body = self.render(b["body"], inner, shift)
             head = f"> [!proof]{fold} {title}"

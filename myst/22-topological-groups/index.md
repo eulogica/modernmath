@@ -33,11 +33,9 @@ Polish groups in turn: [non-Archimedean groups](#sec-non-archimedean),
 [TSI groups](#sec-tsi), [CLI groups](#sec-cli) and
 [abelian groups](#sec-abelian). It ends with
 [topological groupoids and their continuous cohomology](#sec-topological-groupoids)
-and, from a preprint of LogicArtificialis whose proofs are reproduced in
-[](#sec-proofs-cohomological-length-groupoids), the
+and, from a preprint of LogicArtificialis, the
 [cohomological length of groupoids](#sec-cohomological-length-groupoids), and, from a preprint
-of LogicArtificialis whose proofs are reproduced in
-[](#sec-proofs-exactness-amenability-groupoids), the equivalence of
+of LogicArtificialis, the equivalence of
 [exactness and amenability at infinity](#sec-exactness-amenability-groupoids) for étale
 groupoids. *22Bxx Locally compact abelian groups (LCA
 groups)* treats [Pontryagin duality](#sec-pontryagin-duality), and shows that
@@ -51,9 +49,8 @@ measure](#sec-locally-compact-groups),
 [locally compact Polish groups](#sec-locally-compact), [unitary representations,
 group C*-algebras and the dual of a locally compact group](#sec-unitary-duals),
 and [Moore groups](#sec-moore-groups), whose irreducible unitary representations are all
-finite-dimensional. From a manuscript of LogicArtificialis with Alessandro
-Codenotti and Francesco Milizia, whose proofs are reproduced in
-[](#sec-proofs-ranks-moore-groups), it determines [the pairs of Fell and Pedersen
+finite-dimensional. From a preprint of LogicArtificialis with Alessandro
+Codenotti and Francesco Milizia, it determines [the pairs of Fell and Pedersen
 ranks of Moore groups](#sec-ranks-moore-groups).
 
 The area [Group theory and generalizations](#sec-about-group-theory) treats
