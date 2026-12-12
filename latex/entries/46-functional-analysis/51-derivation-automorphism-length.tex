@@ -18,7 +18,9 @@ outer derivation always produces the complexity of tail equivalence of
 countably many binary sequences. The consequence for unital algebras of type~I
 (Corollary~\ref{cor:dal-type-i-zero}) is from a second preprint of
 LogicArtificialis posted on Zenodo, on scattered C*-algebras
-\cite{LupiniScattered2026}. The preprints have not been refereed; their results
+\cite{LupiniScattered2026}, and the comparisons of
+Section~\ref{sec:dal-closed-open-subgroups} are from a third, on normaliser correction
+\cite{LupiniNormalizer2026}. The preprints have not been refereed; their results
 are proved below by their arguments.
 
 \begin{definition}[Phantom length]\label{def:la-phantom-length}
@@ -985,6 +987,241 @@ Density of $N$ in that predecessor therefore implies density in
 $H_\lambda$, proving the assertion at the limit as well.
 This lemma is also \cite[Lemma~4.5]{LupiniScattered2026}, with the same argument.
 \end{proof}
+\subsubsection{Closed subgroups, open subgroups and the additive index}\label{sec:dal-closed-open-subgroups}
+
+The following comparisons of phantom and Borel lengths are from a preprint of
+LogicArtificialis on normaliser correction \cite[Section~2]{LupiniNormalizer2026}. For a
+Polish subgroup $N$ of a Polish group $G$ write $G_\alpha=s_\alpha^N(G)$ for its Solecki
+subgroups (Definition~\ref{def:cc-solecki-subgroups}) and
+$\operatorname{rk}_{\mathrm S}(G/N)=\min\{\alpha:G_\alpha=N\}$ for its Solecki rank. It equals
+the Saint-Raymond rank, the least $\alpha$ such that every open subset of the Polish
+group $N$ is $N\cap B$ for some $B\in\boldsymbol\Sigma^0_{1+\alpha}(G)$
+\cite[Theorem~7.2]{LupiniJEMS2026}.
+Canonical iteration gives, for ordinals $\beta,\eta$ and
+$i\in\{0,\tfrac12,\tfrac12+\varepsilon\}$,
+\[
+ \ell_{\mathrm{Ph}}\bigl(\operatorname{Ph}^\beta(G/N)\bigr)\leq\eta+i
+ \quad\Longleftrightarrow\quad
+ \ell_{\mathrm{Ph}}(G/N)\leq\beta+\eta+i;
+\]
+there is no such equivalence for the lower fractional offset, whose definition
+involves the ambient Borel class, so the identity
+$\ell_{\mathrm{Ph}}(G/N)=\beta+\ell_{\mathrm{Ph}}(\operatorname{Ph}^\beta(G/N))$ needs a
+separate argument. Airomorphisms are as in Definition~\ref{def:gcl-airomorphism}; the
+comparison of lengths along Borel-definable maps is
+Lemma~\ref{lem:dal-compare-phantom} (also \cite[Lemma~2.5]{LupiniNormalizer2026}), and the
+relation between phantom and Borel length is Lemma~\ref{lem:gcl-phantom-vs-delta}
+(also \cite[Corollary~2.4]{LupiniNormalizer2026}).
+
+
+\begin{lemma}[{\cite[Lemma~2.3]{LupiniNormalizer2026}}]\label{lem:dal-phantom-rank}
+\uses{def:cc-solecki-subgroups, def:la-phantom-length, def:dal-phantom-length}
+Let $N$ be a Polish subgroup of a Polish group $G$, write
+$G_\alpha=s_\alpha^N(G)$, and let $p=\ell_{\mathrm{Ph}}(G/N)$, $d=\ell_{\boldsymbol{\Delta}}(G/N)$,
+and $r=\mathrm{rk}_{\mathrm S}(G/N)$. Then:
+\begin{enumerate}
+\item The rank $r$ is the least ordinal greater than or equal to $p$.
+If $p$ is an ordinal $\alpha$, then $r=d=\alpha$.
+If $r$ is zero or limit, then $p=d=r$.
+If $r=\alpha+1$, then $p=\alpha+1$ precisely when
+$N\notin D(\boldsymbol{\Pi}^0_2)(G_\alpha)$.
+\item Suppose $r=\alpha+1$. If
+$N\in D(\boldsymbol{\Pi}^0_2)(G_\alpha)
+\setminus\boldsymbol{\Sigma}^0_2(G_\alpha)$, then
+$p=\alpha+1/2+\varepsilon$.
+If $N\in\boldsymbol{\Sigma}^0_2(G_\alpha)$, then
+$p=\alpha+1/2$ when $\alpha$ is zero or limit. At a successor
+$\alpha$, the two possibilities are
+\[
+p=\begin{cases}
+\alpha+1/2-\varepsilon,&
+ N\in\boldsymbol{\Sigma}^0_{1+\alpha+1}(G),\\
+\alpha+1/2,&
+ N\notin\boldsymbol{\Sigma}^0_{1+\alpha+1}(G).
+\end{cases}
+\]
+\item One has $d=p$, except that $d=\sigma+1/2$ when
+$p=\sigma+1/2+\varepsilon$ for a successor ordinal $\sigma$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+If $N$ is open, both lengths and the rank are zero. Otherwise apply
+\cite[Amended Theorem~6.1]{LupiniErratum2026}.
+At rank $\lambda+n$, its cases (2a), (2b), and (2c) give respectively
+the terminal multiplicative, difference, and zero-or-limit additive
+alternatives. In case (2d), the ambient additive alternative gives
+the lower fractional value, while the ambient difference alternative
+with a terminal $\boldsymbol{\Sigma}^0_2$ subgroup gives the ordinary
+half. Comparing the displayed pointclasses $\Gamma_\xi$ proves (3).
+\end{proof}
+
+\begin{lemma}[{\cite[Lemma~2.6]{LupiniNormalizer2026}}]\label{lem:dal-phantom-closed-subgroup}
+\uses{def:la-phantom-length}
+If $G/N$ is a group with a Polish cover and $H$ is a closed subgroup
+of $G$, then
+\[
+\ell_{\mathrm{Ph}}(H/(N\cap H))\leq\ell_{\mathrm{Ph}}(G/N).
+\]
+\end{lemma}
+
+\begin{proof}
+\uses{lem:dal-compare-phantom}
+The inclusion $H\to G$ lifts an injective homomorphism of the quotient
+groups, so Lemma~\ref{lem:dal-compare-phantom} applies.
+\end{proof}
+
+\begin{lemma}[{\cite[Lemma~2.7]{LupiniNormalizer2026}}]\label{lem:dal-closed-ambient-solecki}
+\uses{def:cc-solecki-subgroups, def:la-phantom-length}
+Let $H$ be a closed subgroup of a Polish group $G$, and let $N$ be a
+Polish subgroup of $H$. For every countable ordinal $\alpha$,
+\[
+s_\alpha^N(G)=s_\alpha^N(H)
+\]
+with the same canonical Polish topology. Consequently
+\[
+\ell_{\mathrm{Ph}}(G/N)=\ell_{\mathrm{Ph}}(H/N),\qquad
+\ell_{\boldsymbol{\Delta}}(G/N)=\ell_{\boldsymbol{\Delta}}(H/N).
+\]
+Normality of $N$ is not required.
+\end{lemma}
+
+\begin{proof}
+\uses{thm:cc-characterize-solecki}
+The least-subgroup characterisation shows that $s_\alpha^N(G)$ is
+contained in $H$. A $\boldsymbol{\Pi}^0_{1+\alpha+1}$ subset of the
+closed subspace $H$ has the same pointclass in $G$, and restriction
+also preserves this pointclass. Minimality in the two ambient groups
+therefore gives equality of the subgroups. Uniqueness of the Polish
+group topology making inclusion continuous identifies their topologies.
+For a closed ambient subspace, additive pointclasses of level at least
+two, multiplicative pointclasses of level at least one, and the
+difference classes used here are preserved and reflected. Thus both the terminal relative conditions and
+the ambient lower fractional conditions agree, proving both length
+equalities.
+\end{proof}
+
+\begin{lemma}[{\cite[Lemma~2.8]{LupiniNormalizer2026}}]\label{lem:dal-borel-vs-phantom}
+\uses{def:la-phantom-length}
+Let $K$ be a Polish subgroup of a Polish group $G$, and let
+$a(G/K)=\min\{\gamma:K\in\boldsymbol{\Sigma}^0_{1+\gamma}(G)\}$ be its \emph{additive
+index}, which is zero exactly when $K$ is open in $G$. Suppose that $K$ is not open in $G$, and put
+$p=\ell_{\mathrm{Ph}}(G/K)$. For $\lambda$ zero or limit and
+$1\leq n<\omega$, one has
+\begin{enumerate}
+\item $a(G/K)=\lambda+1$ if and only if
+$p\in\{\lambda,\lambda+1/2\}$;
+\item $a(G/K)=\lambda+2$ if and only if
+$p\in\{\lambda+1/2+\varepsilon,\lambda+3/2-\varepsilon\}$;
+\item $a(G/K)=\lambda+n+2$ if and only if
+\[
+p\in\{\lambda+n,\lambda+n+1/2,\lambda+n+1/2+\varepsilon,
+          \lambda+n+3/2-\varepsilon\}.
+\]
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+\uses{lem:dal-phantom-rank}
+Use Lemma~\ref{lem:dal-phantom-rank} and the displayed definition of
+$\Gamma_\xi$. An exact multiplicative or difference class at Borel
+level $\zeta$ first belongs to the additive hierarchy at level
+$\zeta+1$, while an exact additive class first belongs at level
+$\zeta$. The zero-or-limit multiplicative classes, together with the
+two additive alternatives and the difference alternatives of the
+amended classification, give exactly the three displayed lists.
+\end{proof}
+
+\begin{lemma}[{\cite[Lemma~2.9]{LupiniNormalizer2026}}]\label{lem:dal-relative-open}
+\uses{lem:dal-borel-vs-phantom, def:la-phantom-length}
+Let $G/N$ be a group with a Polish cover, and suppose that $L$ is open
+in the intrinsic Polish topology of $N$ and normal in $G$.
+Write $p_L=\ell_{\mathrm{Ph}}(G/L)$, $p_N=\ell_{\mathrm{Ph}}(G/N)$,
+and $d_L=\ell_{\boldsymbol{\Delta}}(G/L)$,
+$d_N=\ell_{\boldsymbol{\Delta}}(G/N)$. Let $a(\cdot)$ be the additive index of Lemma~\ref{lem:dal-borel-vs-phantom}. Then:
+\begin{enumerate}
+\item $a(G/L)=a(G/N)$ and $p_L\leq p_N$.
+\item If $p_N$ is an ordinal, then $p_L=p_N$. If neither denominator
+is open in $G$, the two phantom lengths belong to the same one of the
+sets in Lemma~\ref{lem:dal-borel-vs-phantom}, and satisfy $p_L\leq p_N$.
+\item One has $d_L\leq d_N$, with equality if $d_N$ is an ordinal.
+More precisely, when the denominators are not open in $G$, $d_L$ and
+$d_N$ belong to the same one of the following sets, and $d_L\leq d_N$:
+\[
+\begin{gathered}
+\{\lambda,\lambda+1/2\},\\
+\{\lambda+1/2+\varepsilon,\lambda+3/2-\varepsilon\},\\
+\{\lambda+n,\lambda+n+1/2,\lambda+n+3/2-\varepsilon\}
+\quad(1\leq n<\omega),
+\end{gathered}
+\]
+where $\lambda$ is zero or limit. The relevant set is determined by
+the common additive index as in Lemma~\ref{lem:dal-borel-vs-phantom}.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+\uses{lem:dal-borel-vs-phantom}
+The subgroup $L$ is open in $G$ exactly when $N$ is open in $G$;
+in that case every asserted length and additive index is zero.
+Otherwise, choose countably many left coset representatives $x_m$ for
+$L$ in $N$. For every $\gamma<\omega_1$ we claim
+\begin{equation}
+L\in\boldsymbol{\Sigma}^0_{1+\gamma}(G)
+\quad\Longleftrightarrow\quad
+N\in\boldsymbol{\Sigma}^0_{1+\gamma}(G).
+\label{eq:dal-relative-open-additive}
+\end{equation}
+The forward implication follows from $N=\bigcup_m x_mL$.
+Conversely, the assumed additive bound on $N$ gives Solecki rank at
+most $\gamma$. Equality with the Saint-Raymond rank supplies
+$A\in\boldsymbol{\Sigma}^0_{1+\gamma}(G)$ with $L=N\cap A$.
+Finite intersections preserve this additive class, proving the claim.
+
+For each $\alpha$, minimality gives a continuous inclusion
+$s_\alpha^L(G)\subseteq s_\alpha^N(G)$. If $p_N\leq\alpha$, then
+$s_\alpha^L(G)\subseteq N$. In its intrinsic topology $L$ is both open
+and dense, hence equals $s_\alpha^L(G)$. Thus $p_L\leq\alpha$.
+If $p_N\leq\alpha+1/2$ or $p_N\leq\alpha+1/2+\varepsilon$, then
+$N$ belongs, respectively, to $\boldsymbol{\Sigma}^0_2$ or
+$D(\boldsymbol{\Pi}^0_2)$ in $s_\alpha^N(G)$.
+In either case its rank there is at most one. The Saint-Raymond
+description therefore writes $L=N\cap A$ for an
+$A\in\boldsymbol{\Sigma}^0_2(s_\alpha^N(G))$.
+Intersecting with $A$ and restricting to $s_\alpha^L(G)$ preserves
+each of these two relative pointclasses. This proves the corresponding
+upper bound for $p_L$.
+Finally, if $p_N=\sigma+1/2-\varepsilon$, then
+$N\in\boldsymbol{\Sigma}^0_{1+\sigma+1}(G)$; by
+\eqref{eq:dal-relative-open-additive} the same holds for $L$, so
+$p_L\leq\sigma+1/2-\varepsilon$ by the lower fractional definition.
+All possible exact values of $p_N$ have now been considered, proving (1).
+
+The common additive index and Lemma~\ref{lem:dal-borel-vs-phantom} put the
+two phantom lengths in the same displayed set. In each such set an
+ordinal, if present, is its least element. Thus $p_N$ ordinal and
+$p_L\leq p_N$ force equality, proving (2).
+Apply the monotone transfer rule $\tau$ to those sets to obtain (3).
+\end{proof}
+
+\begin{proposition}[{\cite[Proposition~2.10]{LupiniNormalizer2026}}]\label{prop:dal-closed-product-comparison}
+\uses{def:gcl-airomorphism}
+Let $G/N$ be a group with a Polish cover, let $H$ be a closed subgroup
+of $G$, and suppose that $HN$ is closed in $G$. Then
+\[
+\vartheta:H/(N\cap H)\longrightarrow HN/N,
+\qquad h(N\cap H)\longmapsto hN
+\]
+is a bijective airomorphism, and it preserves both phantom length and
+Borel length.
+\end{proposition}
+
+\begin{proof}
+\uses{lem:dal-compare-phantom}
+The inclusion $H\to HN$ is a continuous homomorphic lift.
+Apply Lemma~\ref{lem:dal-compare-phantom} to the induced bijective group homomorphism.
+\end{proof}
+
 \subsubsection{Pseudomorphisms}\label{sec:dal-pseudomorphisms}
 We prove that in the context of groups with a TSI Polish cover, locally
 defined uniformly continuous functions must map phantom subgroups to phantom

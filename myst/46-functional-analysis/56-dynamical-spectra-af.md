@@ -433,14 +433,14 @@ with the shifted derivation definition. The bounded-real dictionary
 is an isomorphism of Banach covers
 (Proposition 3.1 of {cite}`LupiniCartanLength2026`); it therefore identifies the
 length $\rho$ with the relative derivation length. Part (ii) follows
-from Theorem 5.10 of {cite}`LupiniNormalizer2026` for general Cartan pairs;
-metric normality is supplied by Corollary 4.24(1) of {cite}`LupiniNormalizer2026`.
+from {prf:ref}`thm-dlc-main-derivation` for general Cartan pairs;
+metric normality is supplied by {prf:ref}`cor-cp-cartan-nc`(1).
 For the
 nuclear C*-diagonal clause, the Weyl groupoid is principal
 (Proposition 5.11 of {cite}`Renault2008`), hence residually topologically
 principal, and nuclearity makes its twist exact, as recorded in
-Proposition 6.27 of {cite}`LupiniNormalizer2026`. Thus
-(Theorem 6.23 of {cite}`LupiniNormalizer2026`) applies.
+{prf:ref}`prop-dlc-semiregular-diagonal-ideal-generation`. Thus
+{prf:ref}`thm-dlc-inner-exact-diagonal-derivation-zero` applies.
 
 The circle dictionary is an isomorphism of Polish covers, so it
 identifies $\tau$ with the pointwise relative
@@ -448,17 +448,17 @@ automorphism length. Apply Theorems 5.25 and 5.26 and Corollary 5.27 of {cite}`L
 parts (1) and (3) of Theorem 5.26 identify the first
 residuals and the global lengths above the first level; the Cartan
 clause is Corollary 5.27. The inequalities $\rho\leq\tau\leq p$ and the initial exclusions are
-in Theorem 7.8 of {cite}`LupiniNormalizer2026`; $p\leq q$ is
-Proposition 5.18(1) of {cite}`LupiniNormalizer2026`.
+in {prf:ref}`thm-dlc-cartan-refined-half-exclusion`; $p\leq q$ is
+{prf:ref}`prop-dlc-relative-basic-comparisons`(1).
 Together with part (ii) and the relative first dichotomy
-(Theorem 5.21 of {cite}`LupiniNormalizer2026`), these give both the high equality
+{prf:ref}`thm-dlc-relative-first-dichotomy`, these give both the high equality
 and the assertion that if one coordinate exceeds $1$, all five do.
 These statements use the scale, including its ambient tests.
 
 The six low quintuples are the list in
 Theorem 4.2 of {cite}`LupiniCartanLength2026`, stated there on the same scale.
 The initial relative fractional exclusions are also proved
-directly in Theorem 7.8 of {cite}`LupiniNormalizer2026`. The assertion about $r=0$
+directly in {prf:ref}`thm-dlc-cartan-refined-half-exclusion`. The assertion about $r=0$
 follows from Theorem 3.6 of {cite}`LupiniGroupoidLength2026`.
 :::
 
@@ -470,11 +470,12 @@ can be summarised as follows.
   {prf:ref}`prop-afs-inputs`(i).
 - Real and circle dictionaries: Propositions 3.1 and 3.2 of {cite}`LupiniCartanLength2026`;
   coefficient stability: Theorem 4.1 of {cite}`LupiniGroupoidLength2026`.
-- High comparison and independent low list: Theorems 5.21, 5.26
-  and 7.8, Proposition 5.18(1) and Corollary 5.27 of {cite}`LupiniNormalizer2026`;
+- High comparison and independent low list: {prf:ref}`thm-dlc-relative-first-dichotomy`,
+  {prf:ref}`thm-dlc-high-relative-collapse` and {prf:ref}`thm-dlc-cartan-refined-half-exclusion`,
+  {prf:ref}`prop-dlc-relative-basic-comparisons`(1) and
+  {prf:ref}`cor-dlc-automorphism-main`;
   Theorem 4.2 of {cite}`LupiniCartanLength2026`.
-- Relative cocycle dichotomy: Proposition 6.13 and
-  Corollary 6.14 of {cite}`LupiniNormalizer2026`.
+- Relative cocycle dichotomy: {prf:ref}`prop-dlc-relative-outer-diagonal-ape` and {prf:ref}`cor-dlc-relative-elliott-dichotomy`.
 - Boundary lifts and scalar terminal hardness: Propositions 6.1
   and 6.2, Lemma 8.1, equations (50)–(51) and Theorem 7.12 of {cite}`LupiniFell2026`.
 - General lower-fraction exclusion: Theorem 5.1 of {cite}`LupiniCartanLength2026`; compact
@@ -5746,9 +5747,9 @@ For absolute derivation length, $1+\tfrac12-\varepsilon$ is excluded by the
 shifted definition {eq}`eq-afs-ddef`, since there is no lower symbol
 at residual base $0$. The absolute automorphism conclusion follows
 from positive equality in {prf:ref}`prop-afs-inputs`(i). The
-relative derivation dichotomy is Theorem 5.10 of {cite}`LupiniNormalizer2026`;
-the cocycle argument is Proposition 6.13 and Corollary 6.14 of {cite}`LupiniNormalizer2026`,
-and the initial fractional exclusions are Theorem 7.8 of {cite}`LupiniNormalizer2026`.
+relative derivation dichotomy is {prf:ref}`thm-dlc-main-derivation`;
+the cocycle argument is {prf:ref}`prop-dlc-relative-outer-diagonal-ape` and {prf:ref}`cor-dlc-relative-elliott-dichotomy`,
+and the initial fractional exclusions are {prf:ref}`thm-dlc-cartan-refined-half-exclusion`.
 
 For a residual pair with a putative lower value
 $\sigma+\tfrac12-\varepsilon$, where $\sigma=\beta+1$, the relevant
