@@ -561,6 +561,19 @@
     "001P"
    ]
   },
+  "CompletePseudometrizable.iInf": {
+   "file": "Mathlib/Topology/MetricSpace/Polish.lean",
+   "module": "Mathlib.Topology.MetricSpace.Polish",
+   "line": 104,
+   "end": 114,
+   "start": 104,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "protected theorem _root_.CompletePseudometrizable.iInf {ι : Type*} [Countable ι]\n    {t : ι → TopologicalSpace α} (ht₀ : ∃ t₀, @T2Space α t₀ ∧ ∀ i, t i ≤ t₀)\n    (ht : ∀ i, ∃ u : UniformSpace α, CompleteSpace α ∧ 𝓤[u].IsCountablyGenerated ∧\n      u.toTopologicalSpace = t i) :\n    ∃ u : UniformSpace α, CompleteSpace α ∧\n      𝓤[u].IsCountablyGenerated ∧ u.toTopologicalSpace = ⨅ i, t i",
+   "code": "protected theorem _root_.CompletePseudometrizable.iInf {ι : Type*} [Countable ι]\n    {t : ι → TopologicalSpace α} (ht₀ : ∃ t₀, @T2Space α t₀ ∧ ∀ i, t i ≤ t₀)\n    (ht : ∀ i, ∃ u : UniformSpace α, CompleteSpace α ∧ 𝓤[u].IsCountablyGenerated ∧\n      u.toTopologicalSpace = t i) :\n    ∃ u : UniformSpace α, CompleteSpace α ∧\n      𝓤[u].IsCountablyGenerated ∧ u.toTopologicalSpace = ⨅ i, t i := by\n  choose u hcomp hcount hut using ht\n  obtain rfl : t = fun i ↦ (u i).toTopologicalSpace := (funext hut).symm\n  refine ⟨⨅ i, u i, .iInf hcomp ht₀, ?_, UniformSpace.toTopologicalSpace_iInf⟩\n  rw [iInf_uniformity]\n  infer_instance",
+   "copyright": "2022 Sébastien Gouëzel",
+   "authors": "Sébastien Gouëzel, Justin Palumbo"
+  },
   "ContinuousLinearMap.exists_preimage_norm_le": {
    "file": "Mathlib/Analysis/Normed/Operator/Banach.lean",
    "module": "Mathlib.Analysis.Normed.Operator.Banach",
@@ -2303,6 +2316,19 @@
    "copyright": "2022 Felix Weilacher",
    "authors": "Felix Weilacher"
   },
+  "IsClosed.isClopenable": {
+   "file": "Mathlib/Topology/MetricSpace/Polish.lean",
+   "module": "Mathlib.Topology.MetricSpace.Polish",
+   "line": 339,
+   "end": 357,
+   "start": 337,
+   "kind": "theorem",
+   "doc": "Given a closed set `s` in a Polish space, one can construct a finer Polish topology for\nwhich `s` is both open and closed.",
+   "statement": "theorem _root_.IsClosed.isClopenable [TopologicalSpace α] [PolishSpace α] {s : Set α}\n    (hs : IsClosed s) : IsClopenable s",
+   "code": "/-- Given a closed set `s` in a Polish space, one can construct a finer Polish topology for\nwhich `s` is both open and closed. -/\ntheorem _root_.IsClosed.isClopenable [TopologicalSpace α] [PolishSpace α] {s : Set α}\n    (hs : IsClosed s) : IsClopenable s := by\n  /- Both sets `s` and `sᶜ` admit a Polish topology. So does their disjoint union `s ⊕ sᶜ`.\n    Pulling back this topology by the canonical bijection with `α` gives the desired Polish\n    topology in which `s` is both open and closed. -/\n  classical\n  have : PolishSpace s := hs.polishSpace\n  let t : Set α := sᶜ\n  have : PolishSpace t := hs.isOpen_compl.polishSpace\n  let f : s ⊕ t ≃ α := Equiv.Set.sumCompl s\n  have hle : TopologicalSpace.coinduced f instTopologicalSpaceSum ≤ ‹_› := by\n    simp only [instTopologicalSpaceSum, coinduced_sup, coinduced_compose, sup_le_iff,\n      ← continuous_iff_coinduced_le]\n    exact ⟨continuous_subtypeVal, continuous_subtypeVal⟩\n  refine ⟨.coinduced f instTopologicalSpaceSum, hle, ?_, hs.mono hle, ?_⟩\n  · rw [← f.induced_symm]\n    exact f.symm.polishSpace_induced\n  · rw [isOpen_coinduced, isOpen_sum_iff]\n    simp [preimage_preimage, f, t]",
+   "copyright": "2022 Sébastien Gouëzel",
+   "authors": "Sébastien Gouëzel, Justin Palumbo"
+  },
   "IsClosed.isGδ": {
    "file": "Mathlib/Topology/Separation/GDelta.lean",
    "module": "Mathlib.Topology.Separation.GDelta",
@@ -2328,6 +2354,19 @@
    "code": "/-- A closed set is nowhere dense iff its interior is empty. -/\nlemma IsClosed.isNowhereDense_iff {s : Set X} (hs : IsClosed s) :\n    IsNowhereDense s ↔ interior s = ∅ := by\n  rw [IsNowhereDense, IsClosed.closure_eq hs]",
    "copyright": "2019 Sébastien Gouëzel",
    "authors": "Sébastien Gouëzel, Yury Kudryashov"
+  },
+  "IsClosed.polishSpace": {
+   "file": "Mathlib/Topology/MetricSpace/Polish.lean",
+   "module": "Mathlib.Topology.MetricSpace.Polish",
+   "line": 100,
+   "end": 102,
+   "start": 99,
+   "kind": "theorem",
+   "doc": "A closed subset of a Polish space is also Polish.",
+   "statement": "theorem _root_.IsClosed.polishSpace [TopologicalSpace α] [PolishSpace α] {s : Set α}\n    (hs : IsClosed s) : PolishSpace s",
+   "code": "/-- A closed subset of a Polish space is also Polish. -/\ntheorem _root_.IsClosed.polishSpace [TopologicalSpace α] [PolishSpace α] {s : Set α}\n    (hs : IsClosed s) : PolishSpace s :=\n  hs.isClosedEmbedding_subtypeVal.polishSpace",
+   "copyright": "2022 Sébastien Gouëzel",
+   "authors": "Sébastien Gouëzel, Justin Palumbo"
   },
   "IsCompact.exists_finite_cover_smul": {
    "file": "Mathlib/Dynamics/Minimal.lean",
@@ -2500,6 +2539,32 @@
    "code": "theorem IsGδ.inter {s t : Set X} (hs : IsGδ s) (ht : IsGδ t) : IsGδ (s ∩ t) := by\n  rw [inter_eq_iInter]\n  exact .iInter (Bool.forall_bool.2 ⟨ht, hs⟩)",
    "copyright": "2019 Sébastien Gouëzel",
    "authors": "Sébastien Gouëzel, Yury Kudryashov"
+  },
+  "IsGδ.isCompletelyMetrizableSpace": {
+   "file": "Mathlib/Topology/MetricSpace/Polish.lean",
+   "module": "Mathlib.Topology.MetricSpace.Polish",
+   "line": 304,
+   "end": 308,
+   "start": 303,
+   "kind": "theorem",
+   "doc": "A Gδ subset of a completely metrizable space is also completely metrizable.",
+   "statement": "theorem _root_.IsGδ.isCompletelyMetrizableSpace {α : Type*} [TopologicalSpace α]\n    [IsCompletelyMetrizableSpace α] {s : Set α} (hs : IsGδ s) : IsCompletelyMetrizableSpace s",
+   "code": "/-- A Gδ subset of a completely metrizable space is also completely metrizable. -/\ntheorem _root_.IsGδ.isCompletelyMetrizableSpace {α : Type*} [TopologicalSpace α]\n    [IsCompletelyMetrizableSpace α] {s : Set α} (hs : IsGδ s) : IsCompletelyMetrizableSpace s := by\n  let := upgradeIsCompletelyMetrizable α\n  obtain ⟨V, V_open, rfl⟩ := hs.eq_iInter_nat\n  exact (isClosedEmbedding_gδEmbedding V_open).IsCompletelyMetrizableSpace",
+   "copyright": "2022 Sébastien Gouëzel",
+   "authors": "Sébastien Gouëzel, Justin Palumbo"
+  },
+  "IsGδ.polishSpace": {
+   "file": "Mathlib/Topology/MetricSpace/Polish.lean",
+   "module": "Mathlib.Topology.MetricSpace.Polish",
+   "line": 311,
+   "end": 313,
+   "start": 310,
+   "kind": "theorem",
+   "doc": "A Gδ subset of a Polish space is also Polish.",
+   "statement": "theorem _root_.IsGδ.polishSpace {α : Type*} [TopologicalSpace α] [PolishSpace α] {s : Set α}\n    (hs : IsGδ s) : PolishSpace s",
+   "code": "/-- A Gδ subset of a Polish space is also Polish. -/\ntheorem _root_.IsGδ.polishSpace {α : Type*} [TopologicalSpace α] [PolishSpace α] {s : Set α}\n    (hs : IsGδ s) : PolishSpace s where\n  __ := hs.isCompletelyMetrizableSpace",
+   "copyright": "2022 Sébastien Gouëzel",
+   "authors": "Sébastien Gouëzel, Justin Palumbo"
   },
   "IsGδ.preimage": {
    "file": "Mathlib/Topology/GDelta/Basic.lean",
@@ -2871,6 +2936,19 @@
    "copyright": "2021 Yury Kudryashov",
    "authors": "Yury Kudryashov"
   },
+  "IsOpen.isClopenable": {
+   "file": "Mathlib/Topology/MetricSpace/Polish.lean",
+   "module": "Mathlib.Topology.MetricSpace.Polish",
+   "line": 364,
+   "end": 366,
+   "start": 364,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem _root_.IsOpen.isClopenable [TopologicalSpace α] [PolishSpace α] {s : Set α}\n    (hs : IsOpen s) : IsClopenable s",
+   "code": "theorem _root_.IsOpen.isClopenable [TopologicalSpace α] [PolishSpace α] {s : Set α}\n    (hs : IsOpen s) : IsClopenable s := by\n  simpa using hs.isClosed_compl.isClopenable.compl",
+   "copyright": "2022 Sébastien Gouëzel",
+   "authors": "Sébastien Gouëzel, Justin Palumbo"
+  },
   "IsOpen.isGδ": {
    "file": "Mathlib/Topology/GDelta/Basic.lean",
    "module": "Mathlib.Topology.GDelta.Basic",
@@ -2896,6 +2974,19 @@
    "code": "theorem IsOpen.perfect_closure [PerfectSpace α] {U : Set α} (hU : IsOpen U) :\n    Perfect (closure U) :=\n  hU.preperfect.perfect_closure",
    "copyright": "2022 Felix Weilacher",
    "authors": "Felix Weilacher"
+  },
+  "IsOpen.polishSpace": {
+   "file": "Mathlib/Topology/MetricSpace/Polish.lean",
+   "module": "Mathlib.Topology.MetricSpace.Polish",
+   "line": 321,
+   "end": 323,
+   "start": 320,
+   "kind": "theorem",
+   "doc": "An open subset of a Polish space is also Polish.",
+   "statement": "theorem _root_.IsOpen.polishSpace {α : Type*} [TopologicalSpace α] [PolishSpace α] {s : Set α}\n    (hs : IsOpen s) : PolishSpace s",
+   "code": "/-- An open subset of a Polish space is also Polish. -/\ntheorem _root_.IsOpen.polishSpace {α : Type*} [TopologicalSpace α] [PolishSpace α] {s : Set α}\n    (hs : IsOpen s) : PolishSpace s :=\n  hs.isGδ.polishSpace",
+   "copyright": "2022 Sébastien Gouëzel",
+   "authors": "Sébastien Gouëzel, Justin Palumbo"
   },
   "IsOpen.preperfect": {
    "file": "Mathlib/Topology/Perfect.lean",
@@ -3001,6 +3092,32 @@
    "copyright": "2024 Felix Weilacher",
    "authors": "Felix Weilacher"
   },
+  "MeasurableSet.isClopenable": {
+   "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Constructions.Polish.Basic",
+   "line": 309,
+   "end": 315,
+   "start": 307,
+   "kind": "theorem",
+   "doc": "Given a Borel-measurable set in a Polish space, there exists a finer Polish topology making\nit clopen. This is in fact an equivalence, see `isClopenable_iff_measurableSet`.",
+   "statement": "theorem _root_.MeasurableSet.isClopenable [PolishSpace α] [MeasurableSpace α] [BorelSpace α]\n    {s : Set α} (hs : MeasurableSet s) : IsClopenable s",
+   "code": "/-- Given a Borel-measurable set in a Polish space, there exists a finer Polish topology making\nit clopen. This is in fact an equivalence, see `isClopenable_iff_measurableSet`. -/\ntheorem _root_.MeasurableSet.isClopenable [PolishSpace α] [MeasurableSpace α] [BorelSpace α]\n    {s : Set α} (hs : MeasurableSet s) : IsClopenable s := by\n  revert s\n  apply MeasurableSet.induction_on_open\n  · exact fun u hu => hu.isClopenable\n  · exact fun u _ h'u => h'u.compl\n  · exact fun f _ _ hf => IsClopenable.iUnion hf",
+   "copyright": "2022 Sébastien Gouëzel",
+   "authors": "Sébastien Gouëzel, Felix Weilacher"
+  },
+  "MeasurableSet.isClopenable'": {
+   "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Constructions.Polish.Basic",
+   "line": 1100,
+   "end": 1107,
+   "start": 1098,
+   "kind": "theorem",
+   "doc": "If `s` is a measurable set in a standard Borel space, there is a compatible Polish topology\nmaking `s` clopen.",
+   "statement": "theorem MeasurableSet.isClopenable' {s : Set α} (hs : MeasurableSet s) :\n    ∃ _ : TopologicalSpace α, BorelSpace α ∧ PolishSpace α ∧ IsClosed s ∧ IsOpen s",
+   "code": "/-- If `s` is a measurable set in a standard Borel space, there is a compatible Polish topology\nmaking `s` clopen. -/\ntheorem MeasurableSet.isClopenable' {s : Set α} (hs : MeasurableSet s) :\n    ∃ _ : TopologicalSpace α, BorelSpace α ∧ PolishSpace α ∧ IsClosed s ∧ IsOpen s := by\n  let := upgradeStandardBorel α\n  obtain ⟨t, hle, ht, s_clopen⟩ := hs.isClopenable\n  refine ⟨t, ?_, ht, s_clopen⟩\n  constructor\n  rw [eq_borel_upgradeStandardBorel α, borel_eq_borel_of_le ht _ hle]\n  infer_instance",
+   "copyright": "2022 Sébastien Gouëzel",
+   "authors": "Sébastien Gouëzel, Felix Weilacher"
+  },
   "MeasurableSet.residualEq_isOpen": {
    "file": "Mathlib/Topology/Baire/BaireMeasurable.lean",
    "module": "Mathlib.Topology.Baire.BaireMeasurable",
@@ -3013,6 +3130,32 @@
    "code": "/-- Any Borel set differs from some open set by a meager set. -/\ntheorem MeasurableSet.residualEq_isOpen [MeasurableSpace α] [BorelSpace α] (h : MeasurableSet s) :\n    ∃ u : Set α, IsOpen u ∧ s =ᵇ u := by\n  induction s, h using MeasurableSet.induction_on_open with\n  | isOpen U hU => exact ⟨U, hU, .rfl⟩\n  | compl s _ ihs =>\n    obtain ⟨U, Uo, hsU⟩ := ihs\n    use (closure U)ᶜ, isClosed_closure.isOpen_compl\n    exact .compl <| hsU.trans <| .symm <| closure_residualEq Uo.isLocallyClosed\n  | iUnion f _ _ ihf =>\n    choose u uo su using ihf\n    exact ⟨⋃ i, u i, isOpen_iUnion uo, .countable_iUnion su⟩",
    "copyright": "2024 Felix Weilacher",
    "authors": "Felix Weilacher"
+  },
+  "MeasureTheory.borel_eq_borel_of_le": {
+   "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Constructions.Polish.Basic",
+   "line": 891,
+   "end": 900,
+   "start": 890,
+   "kind": "theorem",
+   "doc": "If one Polish topology on a type refines another, they have the same Borel sets.",
+   "statement": "theorem MeasureTheory.borel_eq_borel_of_le {t t' : TopologicalSpace γ}\n    (ht : PolishSpace (h := t)) (ht' : PolishSpace (h := t')) (hle : t ≤ t') :\n    @borel _ t = @borel _ t'",
+   "code": "/-- If one Polish topology on a type refines another, they have the same Borel sets. -/\ntheorem MeasureTheory.borel_eq_borel_of_le {t t' : TopologicalSpace γ}\n    (ht : PolishSpace (h := t)) (ht' : PolishSpace (h := t')) (hle : t ≤ t') :\n    @borel _ t = @borel _ t' := by\n  refine le_antisymm ?_ (borel_anti hle)\n  intro s hs\n  have e := @Continuous.measurableEmbedding\n    _ _ (@borel _ t') t' _ _ (@BorelSpace.mk _ _ (borel γ) rfl)\n    t _ (@borel _ t) (@BorelSpace.mk _ t (@borel _ t) rfl) (continuous_id_of_le hle) injective_id\n  convert e.measurableSet_image.2 hs\n  simp only [id_eq, image_id']",
+   "copyright": "2022 Sébastien Gouëzel",
+   "authors": "Sébastien Gouëzel, Felix Weilacher"
+  },
+  "MeasureTheory.isClopenable_iff_measurableSet": {
+   "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Constructions.Polish.Basic",
+   "line": 903,
+   "end": 914,
+   "start": 902,
+   "kind": "theorem",
+   "doc": "In a Polish space, a set is clopenable if and only if it is Borel-measurable.",
+   "statement": "theorem MeasureTheory.isClopenable_iff_measurableSet\n    [tγ : TopologicalSpace γ] [PolishSpace γ] [MeasurableSpace γ] [BorelSpace γ] :\n    IsClopenable s ↔ MeasurableSet s",
+   "code": "/-- In a Polish space, a set is clopenable if and only if it is Borel-measurable. -/\ntheorem MeasureTheory.isClopenable_iff_measurableSet\n    [tγ : TopologicalSpace γ] [PolishSpace γ] [MeasurableSpace γ] [BorelSpace γ] :\n    IsClopenable s ↔ MeasurableSet s := by\n  -- we already know that a measurable set is clopenable. Conversely, assume that `s` is clopenable.\n  refine ⟨fun hs => ?_, fun hs => hs.isClopenable⟩\n  borelize γ\n  -- consider a finer topology `t'` in which `s` is open and closed.\n  obtain ⟨t', t't, t'_polish, _, s_open⟩ :\n    ∃ t' : TopologicalSpace γ, t' ≤ tγ ∧ @PolishSpace γ t' ∧ IsClosed[t'] s ∧ IsOpen[t'] s := hs\n  rw [← borel_eq_borel_of_le t'_polish _ t't]\n  · exact MeasurableSpace.measurableSet_generateFrom s_open\n  infer_instance",
+   "copyright": "2022 Sébastien Gouëzel",
+   "authors": "Sébastien Gouëzel, Felix Weilacher"
   },
   "Metric.PiNatEmbed": {
    "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
@@ -3924,6 +4067,58 @@
    "copyright": "2022 Sébastien Gouëzel",
    "authors": "Sébastien Gouëzel"
   },
+  "PolishSpace": {
+   "file": "Mathlib/Topology/MetricSpace/Polish.lean",
+   "module": "Mathlib.Topology.MetricSpace.Polish",
+   "line": 65,
+   "end": 72,
+   "start": 59,
+   "kind": "class",
+   "doc": "A Polish space is a topological space with second countable topology, that can be endowed\nwith a metric for which it is complete.\n\nTo endow a Polish space with a complete metric space structure, do\n`letI := upgradeIsCompletelyMetrizable α`.",
+   "statement": "class PolishSpace (α : Type*) [h : TopologicalSpace α] : Prop\n    extends SecondCountableTopology α, IsCompletelyMetrizableSpace α\n\ninstance [TopologicalSpace α] [SeparableSpace α] [IsCompletelyMetrizableSpace α] :\n    PolishSpace α",
+   "code": "/-- A Polish space is a topological space with second countable topology, that can be endowed\nwith a metric for which it is complete.\n\nTo endow a Polish space with a complete metric space structure, do\n`letI := upgradeIsCompletelyMetrizable α`.\n-/\nclass PolishSpace (α : Type*) [h : TopologicalSpace α] : Prop\n    extends SecondCountableTopology α, IsCompletelyMetrizableSpace α\n\ninstance [TopologicalSpace α] [SeparableSpace α] [IsCompletelyMetrizableSpace α] :\n    PolishSpace α := by\n  let := upgradeIsCompletelyMetrizable α\n  have := UniformSpace.secondCountable_of_separable α\n  constructor",
+   "copyright": "2022 Sébastien Gouëzel",
+   "authors": "Sébastien Gouëzel, Justin Palumbo"
+  },
+  "PolishSpace.IsClopenable": {
+   "file": "Mathlib/Topology/MetricSpace/Polish.lean",
+   "module": "Mathlib.Topology.MetricSpace.Polish",
+   "line": 334,
+   "end": 335,
+   "start": 331,
+   "kind": "def",
+   "doc": "A set in a topological space is clopenable if there exists a finer Polish topology for which\nthis set is open and closed. It turns out that this notion is equivalent to being Borel-measurable,\nbut this is nontrivial (see `isClopenable_iff_measurableSet`).",
+   "statement": "def IsClopenable [t : TopologicalSpace α] (s : Set α) : Prop",
+   "code": "/-- A set in a topological space is clopenable if there exists a finer Polish topology for which\nthis set is open and closed. It turns out that this notion is equivalent to being Borel-measurable,\nbut this is nontrivial (see `isClopenable_iff_measurableSet`). -/\ndef IsClopenable [t : TopologicalSpace α] (s : Set α) : Prop :=\n  ∃ t' : TopologicalSpace α, t' ≤ t ∧ @PolishSpace α t' ∧ IsClosed[t'] s ∧ IsOpen[t'] s",
+   "copyright": "2022 Sébastien Gouëzel",
+   "authors": "Sébastien Gouëzel, Justin Palumbo"
+  },
+  "PolishSpace.IsClopenable.compl": {
+   "file": "Mathlib/Topology/MetricSpace/Polish.lean",
+   "module": "Mathlib.Topology.MetricSpace.Polish",
+   "line": 359,
+   "end": 362,
+   "start": 359,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem IsClopenable.compl [TopologicalSpace α] {s : Set α} (hs : IsClopenable s) :\n    IsClopenable sᶜ",
+   "code": "theorem IsClopenable.compl [TopologicalSpace α] {s : Set α} (hs : IsClopenable s) :\n    IsClopenable sᶜ := by\n  rcases hs with ⟨t, t_le, t_polish, h, h'⟩\n  exact ⟨t, t_le, t_polish, @IsOpen.isClosed_compl α t s h', @IsClosed.isOpen_compl α t s h⟩",
+   "copyright": "2022 Sébastien Gouëzel",
+   "authors": "Sébastien Gouëzel, Justin Palumbo"
+  },
+  "PolishSpace.IsClopenable.iUnion": {
+   "file": "Mathlib/Topology/MetricSpace/Polish.lean",
+   "module": "Mathlib.Topology.MetricSpace.Polish",
+   "line": 369,
+   "end": 383,
+   "start": 368,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem IsClopenable.iUnion [t : TopologicalSpace α] [PolishSpace α] {s : ℕ → Set α}\n    (hs : ∀ n, IsClopenable (s n)) : IsClopenable (⋃ n, s n)",
+   "code": "-- TODO: generalize for free to `[Countable ι] {s : ι → Set α}`\ntheorem IsClopenable.iUnion [t : TopologicalSpace α] [PolishSpace α] {s : ℕ → Set α}\n    (hs : ∀ n, IsClopenable (s n)) : IsClopenable (⋃ n, s n) := by\n  choose m mt m_polish _ m_open using hs\n  obtain ⟨t', t'm, -, t'_polish⟩ :\n      ∃ t' : TopologicalSpace α, (∀ n : ℕ, t' ≤ m n) ∧ t' ≤ t ∧ @PolishSpace α t' :=\n    exists_polishSpace_forall_le m mt m_polish\n  have A : IsOpen[t'] (⋃ n, s n) := by\n    apply isOpen_iUnion\n    intro n\n    apply t'm n\n    exact m_open n\n  obtain ⟨t'', t''_le, t''_polish, h1, h2⟩ : ∃ t'' : TopologicalSpace α,\n      t'' ≤ t' ∧ @PolishSpace α t'' ∧ IsClosed[t''] (⋃ n, s n) ∧ IsOpen[t''] (⋃ n, s n) :=\n    @IsOpen.isClopenable α t' t'_polish _ A\n  exact ⟨t'', t''_le.trans ((t'm 0).trans (mt 0)), t''_polish, h1, h2⟩",
+   "copyright": "2022 Sébastien Gouëzel",
+   "authors": "Sébastien Gouëzel, Justin Palumbo"
+  },
   "PolishSpace.exists_nat_nat_continuous_surjective": {
    "file": "Mathlib/Topology/MetricSpace/Polish.lean",
    "module": "Mathlib.Topology.MetricSpace.Polish",
@@ -3934,6 +4129,32 @@
    "doc": "Any nonempty Polish space is the continuous image of the fundamental space `ℕ → ℕ`.",
    "statement": "theorem exists_nat_nat_continuous_surjective (α : Type*) [TopologicalSpace α] [PolishSpace α]\n    [Nonempty α] : ∃ f : (ℕ → ℕ) → α, Continuous f ∧ Surjective f",
    "code": "/-- Any nonempty Polish space is the continuous image of the fundamental space `ℕ → ℕ`. -/\ntheorem exists_nat_nat_continuous_surjective (α : Type*) [TopologicalSpace α] [PolishSpace α]\n    [Nonempty α] : ∃ f : (ℕ → ℕ) → α, Continuous f ∧ Surjective f :=\n  letI := upgradeIsCompletelyMetrizable α\n  exists_nat_nat_continuous_surjective_of_completeSpace α",
+   "copyright": "2022 Sébastien Gouëzel",
+   "authors": "Sébastien Gouëzel, Justin Palumbo"
+  },
+  "PolishSpace.exists_polishSpace_forall_le": {
+   "file": "Mathlib/Topology/MetricSpace/Polish.lean",
+   "module": "Mathlib.Topology.MetricSpace.Polish",
+   "line": 133,
+   "end": 138,
+   "start": 131,
+   "kind": "theorem",
+   "doc": "Given a Polish space, and countably many finer Polish topologies, there exists another Polish\ntopology which is finer than all of them.",
+   "statement": "theorem exists_polishSpace_forall_le {ι : Type*} [Countable ι] [t : TopologicalSpace α]\n    [p : PolishSpace α] (m : ι → TopologicalSpace α) (hm : ∀ n, m n ≤ t)\n    (h'm : ∀ n, @PolishSpace α (m n)) :\n    ∃ t' : TopologicalSpace α, (∀ n, t' ≤ m n) ∧ t' ≤ t ∧ @PolishSpace α t'",
+   "code": "/-- Given a Polish space, and countably many finer Polish topologies, there exists another Polish\ntopology which is finer than all of them. -/\ntheorem exists_polishSpace_forall_le {ι : Type*} [Countable ι] [t : TopologicalSpace α]\n    [p : PolishSpace α] (m : ι → TopologicalSpace α) (hm : ∀ n, m n ≤ t)\n    (h'm : ∀ n, @PolishSpace α (m n)) :\n    ∃ t' : TopologicalSpace α, (∀ n, t' ≤ m n) ∧ t' ≤ t ∧ @PolishSpace α t' :=\n  ⟨⨅ i : Option ι, i.elim t m, fun i ↦ iInf_le _ (some i), iInf_le _ none,\n    .iInf ⟨none, Option.forall.2 ⟨le_rfl, hm⟩⟩ <| Option.forall.2 ⟨p, h'm⟩⟩",
+   "copyright": "2022 Sébastien Gouëzel",
+   "authors": "Sébastien Gouëzel, Justin Palumbo"
+  },
+  "PolishSpace.iInf": {
+   "file": "Mathlib/Topology/MetricSpace/Polish.lean",
+   "module": "Mathlib.Topology.MetricSpace.Polish",
+   "line": 116,
+   "end": 129,
+   "start": 116,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "protected theorem iInf {ι : Type*} [Countable ι] {t : ι → TopologicalSpace α}\n    (ht₀ : ∃ i₀, ∀ i, t i ≤ t i₀) (ht : ∀ i, @PolishSpace α (t i)) : @PolishSpace α (⨅ i, t i)",
+   "code": "protected theorem iInf {ι : Type*} [Countable ι] {t : ι → TopologicalSpace α}\n    (ht₀ : ∃ i₀, ∀ i, t i ≤ t i₀) (ht : ∀ i, @PolishSpace α (t i)) : @PolishSpace α (⨅ i, t i) := by\n  rcases ht₀ with ⟨i₀, hi₀⟩\n  rcases CompletePseudometrizable.iInf ⟨t i₀, letI := t i₀; haveI := ht i₀; inferInstance, hi₀⟩\n    fun i ↦\n      letI := t i; haveI := ht i; letI := upgradeIsCompletelyMetrizable α\n      ⟨inferInstance, inferInstance, inferInstance, rfl⟩\n    with ⟨u, hcomp, hcount, htop⟩\n  rw [← htop]\n  have : @SecondCountableTopology α u.toTopologicalSpace :=\n    htop.symm ▸ secondCountableTopology_iInf fun i ↦ letI := t i; (ht i).toSecondCountableTopology\n  have : @T1Space α u.toTopologicalSpace :=\n    htop.symm ▸ t1Space_antitone (iInf_le _ i₀) (by let := t i₀; have := ht i₀; infer_instance)\n  infer_instance",
    "copyright": "2022 Sébastien Gouëzel",
    "authors": "Sébastien Gouëzel, Justin Palumbo"
   },
@@ -4043,6 +4264,71 @@
    "stacks": [
     "00DV"
    ]
+  },
+  "TopologicalSpace.IsCompletelyMetrizableSpace": {
+   "file": "Mathlib/Topology/Metrizable/CompletelyMetrizable.lean",
+   "module": "Mathlib.Topology.Metrizable.CompletelyMetrizable",
+   "line": 159,
+   "end": 161,
+   "start": 155,
+   "kind": "class",
+   "doc": "A topological space is completely metrizable if there exists a metric space structure\ncompatible with the topology which makes the space complete.\nTo endow such a space with a compatible distance, use\n`letI := upgradeIsCompletelyMetrizable X`.",
+   "statement": "class IsCompletelyMetrizableSpace (X : Type*) [t : TopologicalSpace X] : Prop",
+   "code": "/-- A topological space is completely metrizable if there exists a metric space structure\ncompatible with the topology which makes the space complete.\nTo endow such a space with a compatible distance, use\n`letI := upgradeIsCompletelyMetrizable X`. -/\nclass IsCompletelyMetrizableSpace (X : Type*) [t : TopologicalSpace X] : Prop where\n  complete : ∃ m : MetricSpace X, m.toUniformSpace.toTopologicalSpace = t ∧\n    @CompleteSpace X m.toUniformSpace",
+   "copyright": "2025 Etienne Marion",
+   "authors": "Etienne Marion"
+  },
+  "TopologicalSpace.IsCompletelyMetrizableSpace.pi_countable": {
+   "file": "Mathlib/Topology/Metrizable/CompletelyMetrizable.lean",
+   "module": "Mathlib.Topology.Metrizable.CompletelyMetrizable",
+   "line": 225,
+   "end": 228,
+   "start": 224,
+   "kind": "instance",
+   "doc": "A countable product of completely metrizable spaces is completely metrizable.",
+   "statement": "instance pi_countable {ι : Type*} [Countable ι] {X : ι → Type*} [∀ i, TopologicalSpace (X i)]\n    [∀ i, IsCompletelyMetrizableSpace (X i)] : IsCompletelyMetrizableSpace (Π i, X i)",
+   "code": "/-- A countable product of completely metrizable spaces is completely metrizable. -/\ninstance pi_countable {ι : Type*} [Countable ι] {X : ι → Type*} [∀ i, TopologicalSpace (X i)]\n    [∀ i, IsCompletelyMetrizableSpace (X i)] : IsCompletelyMetrizableSpace (Π i, X i) := by\n  let := fun i ↦ upgradeIsCompletelyMetrizable (X i)\n  infer_instance",
+   "copyright": "2025 Etienne Marion",
+   "authors": "Etienne Marion"
+  },
+  "TopologicalSpace.IsCompletelyMetrizableSpace.sigma": {
+   "file": "Mathlib/Topology/Metrizable/CompletelyMetrizable.lean",
+   "module": "Mathlib.Topology.Metrizable.CompletelyMetrizable",
+   "line": 231,
+   "end": 236,
+   "start": 230,
+   "kind": "instance",
+   "doc": "A disjoint union of completely metrizable spaces is completely metrizable.",
+   "statement": "instance sigma {ι : Type*} {X : ι → Type*} [∀ n, TopologicalSpace (X n)]\n    [∀ n, IsCompletelyMetrizableSpace (X n)] : IsCompletelyMetrizableSpace (Σ n, X n)",
+   "code": "/-- A disjoint union of completely metrizable spaces is completely metrizable. -/\ninstance sigma {ι : Type*} {X : ι → Type*} [∀ n, TopologicalSpace (X n)]\n    [∀ n, IsCompletelyMetrizableSpace (X n)] : IsCompletelyMetrizableSpace (Σ n, X n) :=\n  letI := fun n ↦ upgradeIsCompletelyMetrizable (X n)\n  letI : MetricSpace (Σ n, X n) := Metric.Sigma.metricSpace\n  haveI : CompleteSpace (Σ n, X n) := Metric.Sigma.completeSpace\n  inferInstance",
+   "copyright": "2025 Etienne Marion",
+   "authors": "Etienne Marion"
+  },
+  "TopologicalSpace.upgradeIsCompletelyMetrizable": {
+   "file": "Mathlib/Topology/Metrizable/CompletelyMetrizable.lean",
+   "module": "Mathlib.Topology.Metrizable.CompletelyMetrizable",
+   "line": 210,
+   "end": 213,
+   "start": 210,
+   "kind": "def",
+   "doc": "",
+   "statement": "def upgradeIsCompletelyMetrizable (X : Type*) [TopologicalSpace X] [IsCompletelyMetrizableSpace X] :\n    UpgradedIsCompletelyMetrizableSpace X",
+   "code": "def upgradeIsCompletelyMetrizable (X : Type*) [TopologicalSpace X] [IsCompletelyMetrizableSpace X] :\n    UpgradedIsCompletelyMetrizableSpace X :=\n  letI := completelyMetrizableMetric X\n  { complete_completelyMetrizableMetric X with }",
+   "copyright": "2025 Etienne Marion",
+   "authors": "Etienne Marion"
+  },
+  "Topology.IsClosedEmbedding.polishSpace": {
+   "file": "Mathlib/Topology/MetricSpace/Polish.lean",
+   "module": "Mathlib.Topology.MetricSpace.Polish",
+   "line": 83,
+   "end": 91,
+   "start": 82,
+   "kind": "theorem",
+   "doc": "Given a closed embedding into a Polish space, the source space is also Polish.",
+   "statement": "theorem _root_.Topology.IsClosedEmbedding.polishSpace [TopologicalSpace α] [TopologicalSpace β]\n    [PolishSpace β] {f : α → β} (hf : IsClosedEmbedding f) : PolishSpace α",
+   "code": "/-- Given a closed embedding into a Polish space, the source space is also Polish. -/\ntheorem _root_.Topology.IsClosedEmbedding.polishSpace [TopologicalSpace α] [TopologicalSpace β]\n    [PolishSpace β] {f : α → β} (hf : IsClosedEmbedding f) : PolishSpace α := by\n  let := upgradeIsCompletelyMetrizable β\n  let : MetricSpace α := hf.isEmbedding.comapMetricSpace f\n  have : SecondCountableTopology α := hf.isEmbedding.secondCountableTopology\n  have : CompleteSpace α := by\n    rw [completeSpace_iff_isComplete_range hf.isEmbedding.to_isometry.isUniformInducing]\n    exact hf.isClosed_range.isComplete\n  infer_instance",
+   "copyright": "2022 Sébastien Gouëzel",
+   "authors": "Sébastien Gouëzel, Justin Palumbo"
   },
   "Topology.IsInducing.isMeagre_image": {
    "file": "Mathlib/Topology/GDelta/Basic.lean",
