@@ -181,7 +181,7 @@ to the separable first residual specified below.
 
 All five coordinates and all Borel lengths in this paper use this
 scale. Borel-definable isomorphisms preserve these invariants, and
-Lemma~\ref{lem:dlc-additive-coefficients} supplies the additional test
+Theorem~\ref{thm:la-gcl-coefficients} supplies the additional test
 in the Polish cocycle groups $Z^1(G;\mathbb R)$ and $Z^1(G;\mathbb T)$ for
 the ordinary real--circle equality. No projection is applied to the five
 coordinates.
@@ -225,23 +225,19 @@ classification is used in the corrected form of
 \cite[Amended Theorems~3.3 and~6.1]{LupiniCorrigendum2026}.
 
 We shall use the following functorial consequences of the Solecki
-construction. Stagewise functoriality for Borel-definable group
-homomorphisms is given in \cite[Corollaries~8--9]{LupiniCorrigendum2026};
-the length inequalities are also recorded in
+construction. Let $\varphi :G/N\rightarrow H/M$ be an injective
+Borel-definable homomorphism between groups with a Polish cover. By
+Corollary~\ref{cor:cc-solecki-isomorphism}(2), for every $\alpha <\omega _{1}$
+it restricts to an injective homomorphism
+$\operatorname{Ph}^{\alpha }(G/N)=s_{\alpha }^{N}(G)/N\rightarrow
+\operatorname{Ph}^{\alpha }(H/M)=s_{\alpha }^{M}(H)/M$, and these restrictions
+are bijective when $\varphi $ is, by item~(3). By
+Lemma~\ref{lem:gcl-airo2}(3) and~(4),
+$\ell _{\mathrm{Ph}}(G/N)\leq \ell _{\mathrm{Ph}}(H/M)$, with equality when
+$\varphi $ is bijective; the length inequalities are also recorded in
 \cite[Subsection~2.5]{LupiniDerivationLength2026} and
-Lemma~\ref{lem:dal-compare-phantom}.
-
-\begin{lemma}[{\protect\cite[Corollaries~8--9]{LupiniCorrigendum2026} and \protect\cite[Lemma~2.5]{LupiniNormalizer2026}}]
-\label{lem:dlc-airomorphism-transfer} Let $\varphi :G/N\rightarrow H/M$ be an
-injective Borel-definable homomorphism between groups with a Polish cover.
-Then, for every $\alpha <\omega _{1}$, it restricts to an injective
-Borel-definable homomorphism
-$\operatorname{Ph}^{\alpha }(G/N)\rightarrow \operatorname{Ph}^{\alpha }(H/M)$, and
-$\ell _{\mathrm{Ph}}(G/N)\leq \ell _{\mathrm{Ph}}(H/M)$.
-If $\varphi $ is bijective, these restrictions are bijective for every
-$\alpha <\omega _{1}$, and
-$\ell _{\mathrm{Ph}}(G/N)=\ell _{\mathrm{Ph}}(H/M)$.
-\end{lemma}
+Lemma~\ref{lem:dal-compare-phantom}. Stagewise functoriality was first given
+in \cite[Corollaries~8--9]{LupiniCorrigendum2026}.
 
 We write $\omega_1^{\mathrm{Ph}}$ for the phantom scale and
 $\omega_1^{\mathbf{\Delta}}=\theta(\omega_1^{\mathrm{Ph}})$ for the
@@ -466,7 +462,7 @@ We retain $r=\ell^1(G;\mathbb R)$ as auxiliary notation for ordinary real
 cohomology. This auxiliary length is not
 an entry of $\ell(A,D)$. Since the unit space is
 compact, $r=\tau$ in $\omega_1^{\mathrm{Ph}}$ by
-Lemma~\ref{lem:dlc-additive-coefficients}.
+Theorem~\ref{thm:la-gcl-coefficients}.
 
 A subset $U\subseteq G^{(0)}$ is \emph{full} if it meets every orbit,
 equivalently $r(s^{-1}(U))=G^{(0)}$. For an effective groupoid, the
@@ -502,40 +498,23 @@ In particular, the cohomological inputs are
 and the groupoid-level assertions of Corollary~4.6 of that paper: ordinary
 real--circle coefficient stability, the bounded-real--circle value pairs,
 and exclusion of the exceptional low pairs for open source maps.
-In $\omega_1^{\mathrm{Ph}}$, Lemma~\ref{lem:dlc-additive-coefficients}
+In $\omega_1^{\mathrm{Ph}}$, Theorem~\ref{thm:la-gcl-coefficients}
 supplies ordinary coefficient equality, while the relative operator
 theorem supplies positive bounded-real--circle equality for the
 effective \'etale groupoids considered here. Numbered references to the
 cohomology companion refer to the Zenodo version of September~10, 2026.
 
-The following result is \cite[Theorem~4.1]{LupiniGroupoidLength2026}; we record its
-precise form for later use. The displayed additive tests separate
+Theorem~\ref{thm:la-gcl-coefficients}, which is
+\cite[Theorem~4.1]{LupiniGroupoidLength2026}, compares $B^1(G;\mathbb R)$ in
+$Z^1(G;\mathbb R)$ with $B^1(G;\mathbb T)$ in $Z^1(G;\mathbb T)$ for a locally
+compact Polish groupoid $G$ with compact unit space. Its additive tests separate
 $\sigma+\tfrac12-\varepsilon$ from both $\sigma$ and $\sigma+\tfrac12$,
 but do not separate $\sigma$ from $\sigma+\tfrac12$, nor $\lambda$ from
 $\lambda+\tfrac12$ at a zero or limit base. Indeed, the exact classes
 $\mathbf{\Pi}^0_{1+\sigma+1}$ and $D(\mathbf{\Pi}^0_{1+\sigma+1})$
 have the same additive membership thresholds. The length equality is
-therefore recorded as a second assertion of the cited theorem rather
-than deduced from the displayed equivalence.
-
-\begin{lemma}[{Additive coefficient transfer between the cocycle Polish groups, \protect\cite[Theorem~4.1]{LupiniGroupoidLength2026}}]
-\label{lem:dlc-additive-coefficients}
-Let $G$ be a locally compact Polish groupoid with compact unit space $X$.
-Write $E=Z^1(G;\mathbb R)$, $F=Z^1(G;\mathbb T)$,
-$N=B^1(G;\mathbb R)$, and $M=B^1(G;\mathbb T)$, where $E$ and $F$ carry
-their compact-open Polish group topologies. For every
-$2\leq\eta<\omega_1$,
-\[
- N\in\mathbf{\Sigma}^0_\eta(E)
- \quad\Longleftrightarrow\quad
- M\in\mathbf{\Sigma}^0_\eta(F).
-\]
-Moreover the two ordinary cohomological lengths agree in
-$\omega_1^{\mathrm{Ph}}$:
-\[
- \ell^1(G;\mathbb R)=\ell^1(G;\mathbb T).
-\]
-\end{lemma}
+therefore a second assertion of that theorem rather than a consequence of
+its additive equivalence.
 
 \subsection{Relative lengths of a subalgebra}
 
@@ -4897,7 +4876,7 @@ Moreover, this length is greater than $1$ if and only if $\ell^1(G;\mathbb{R}
 \end{proposition}
 
 \begin{proof}
-\uses{lem:dlc-additive-coefficients}
+\uses{thm:la-gcl-coefficients}
 For $f,g\in C_c(G,L)$, the Leibniz identity for $D_c$ is equivalent,
 fibrewise, to 
 \begin{equation*}
@@ -4944,7 +4923,7 @@ bisection-supported sections gives $\delta=D_c$. This proves surjectivity.
 The norm comparison and (2) then identify the two covered pairs, their
 closures, and their first residual quotients. The equality of the normalised
 lengths follows. The final comparison with ordinary real cohomology follows
-from Lemma~\ref{lem:dlc-additive-coefficients} and \cite[Theorem~4.3]{LupiniGroupoidLength2026}, since the source map
+from Theorem~\ref{thm:la-gcl-coefficients} and \cite[Theorem~4.3]{LupiniGroupoidLength2026}, since the source map
 of an \'etale groupoid is open.
 \end{proof}
 
@@ -5907,14 +5886,14 @@ dynamical length equals $\alpha+\tfrac12+\varepsilon$, then
 \end{theorem}
 
 \begin{proof}
-\uses{prop:dlc-cohomological, prop:dlc-cohomological-circle, thm:dlc-cartan-refined-half-exclusion, lem:dlc-additive-coefficients, thm:dlc-effective-low-endpoint, prop:dlc-effective-sheetwise-solecki-tower, thm:dlc-absolute-successor-exclusion, thm:dlc-high-relative-collapse, cor:dlc-automorphism-main, cor:dlc-fixed-quotient-presentations, prop:dlc-relative-basic-comparisons, thm:dlc-main-derivation, prop:dlc-cartan-half-length-rigidity}
+\uses{prop:dlc-cohomological, prop:dlc-cohomological-circle, thm:dlc-cartan-refined-half-exclusion, thm:la-gcl-coefficients, thm:dlc-effective-low-endpoint, prop:dlc-effective-sheetwise-solecki-tower, thm:dlc-absolute-successor-exclusion, thm:dlc-high-relative-collapse, cor:dlc-automorphism-main, cor:dlc-fixed-quotient-presentations, prop:dlc-relative-basic-comparisons, thm:dlc-main-derivation, prop:dlc-cartan-half-length-rigidity}
 Propositions~\ref{prop:dlc-cohomological} and~\ref{prop:dlc-cohomological-circle}
 give \eqref{eq:dlc-five-length-dictionary}. First,
 \eqref{eq:dlc-cartan-unconditional-forward-comparison} gives $\rho\leq\tau$.
 Thus $\rho>1$ implies $\tau>1$, so the relative-automorphism threshold in
 Theorem~\ref{thm:dlc-high-relative-collapse}(3) is met.
 That theorem, Corollary~\ref{cor:dlc-automorphism-main},
-and Lemma~\ref{lem:dlc-additive-coefficients} give
+and Theorem~\ref{thm:la-gcl-coefficients} give
 \eqref{eq:dlc-five-length-bounded-unbounded} above $1$ in
 $\omega_1^{\mathrm{Ph}}$. Equation~\eqref{eq:dlc-effective-first-level-real-rigidity}
 supplies the endpoint $1$.
@@ -5938,7 +5917,7 @@ Theorem~9.29]{LupiniDerivationLength2026}. If the equality in
 \mathrm{aut}}(A)=\ell_{\mathrm{Aut}}(A)$.
 
 The ordinary real--circle equality follows from
-Lemma~\ref{lem:dlc-additive-coefficients}. The high
+Theorem~\ref{thm:la-gcl-coefficients}. The high
 operator equality follows directly from
 Theorem~\ref{thm:dlc-high-relative-collapse}(3) and Corollary~\ref{cor:dlc-automorphism-main}
 through the two cover dictionaries and preserves the whole
@@ -5947,7 +5926,7 @@ in Section~\ref{sec:dlc-successor-exclusion}.
 
 The bounded-real--circle value-pair theorem \cite[Theorem~4.3]{LupiniGroupoidLength2026}, applicable because the
 source map of an \'etale groupoid is open, together with
-Lemma~\ref{lem:dlc-additive-coefficients}, gives the simultaneous
+Theorem~\ref{thm:la-gcl-coefficients}, gives the simultaneous
 first-level threshold for the bounded-real, ordinary real, and circle-valued
 cohomological lengths. Equation 
 \eqref{eq:dlc-five-length-derivation-alternative} gives the same threshold for
@@ -6232,9 +6211,9 @@ length $\ell(A,D)$.
 \end{theorem}
 
 \begin{proof}
-\uses{lem:dlc-additive-coefficients, thm:dlc-five-length-comparison, thm:dlc-effective-low-endpoint}
+\uses{thm:la-gcl-coefficients, thm:dlc-five-length-comparison, thm:dlc-effective-low-endpoint}
 Equation~\eqref{eq:dlc-dynamical-recover-ordinary-real} is
-Lemma~\ref{lem:dlc-additive-coefficients} applied to the Weyl groupoid;
+Theorem~\ref{thm:la-gcl-coefficients} applied to the Weyl groupoid;
 its additive test in the Polish cocycle groups $Z^1(G;\mathbb R)$ and
 $Z^1(G;\mathbb T)$ retains the distinction between the two successor
 half-values. The absolute comparison
@@ -9477,12 +9456,12 @@ cohomological length of its Weyl groupoid.
 \end{corollary}
 
 \begin{proof}
-\uses{thm:dlc-absolute-successor-exclusion, thm:dlc-five-length-comparison, lem:dlc-additive-coefficients}
+\uses{thm:dlc-absolute-successor-exclusion, thm:dlc-five-length-comparison, thm:la-gcl-coefficients}
 If a coordinate of a Cartan pair had a listed
 value, it would exceed one, and the high equality in
 Theorem~\ref{thm:dlc-five-length-comparison} would force that value for the
 absolute automorphism length, which Theorem~\ref{thm:dlc-absolute-successor-exclusion} excludes. The ordinary real-valued cohomological
-length equals the circle-valued length by Lemma~\ref{lem:dlc-additive-coefficients},
+length equals the circle-valued length by Theorem~\ref{thm:la-gcl-coefficients},
 so it is excluded as well.
 \end{proof}
 
@@ -9609,11 +9588,11 @@ phantom subgroup, and hence the phantom lengths.
 \end{corollary}
 
 \begin{proof}
-\uses{lem:dlc-airomorphism-transfer}
+\uses{cor:cc-solecki-isomorphism, lem:gcl-airo2}
 Exponentiation has a continuous homomorphic lift on cocycles, so its
-algebraic bijectivity makes it a bijective airomorphism. The bijective
-clause of Lemma~\ref{lem:dlc-airomorphism-transfer} gives equality of all
-phantom subgroups and of the phantom lengths.
+algebraic bijectivity makes it a bijective airomorphism.
+Corollary~\ref{cor:cc-solecki-isomorphism}(3) gives equality of all phantom
+subgroups, and Lemma~\ref{lem:gcl-airo2}(4) equality of the phantom lengths.
 \end{proof}
 
 \begin{proposition}[Coefficient comparison under degreewise exactness {\cite[Proposition~6.4]{LupiniCartanLength2026}}]
@@ -9653,7 +9632,7 @@ exactness hypothesis is automatic when $G$ is ample.
 \end{proposition}
 
 \begin{proof}
-\uses{cor:dlc-five-sheaf-bockstein-identification, lem:dlc-airomorphism-transfer}
+\uses{cor:dlc-five-sheaf-bockstein-identification, lem:gcl-airo2}
 We give the continuous-bar argument directly. For
 $\sigma\in Z^1(G;\mathbb T)$, degree-one exactness supplies
 $a\in C^1(G;\mathbb R)$ with $\exp_i(a)=\sigma$. Then
@@ -9700,8 +9679,7 @@ homomorphic lift of the algebraic bijection
 an airomorphism. Notice that quotienting numerator and denominator by the
 same closed kernel does not, by itself, provide a continuous homomorphic
 lift in the reverse direction. Such a lift is not needed for equality
-of phantom lengths: the bijective clause of
-Lemma~\ref{lem:dlc-airomorphism-transfer} gives
+of phantom lengths: Lemma~\ref{lem:gcl-airo2}(4) gives
 \eqref{eq:dlc-five-ample-r-equals-tau} directly. A continuous homomorphic
 logarithm supplies the stronger iso-airomorphism conclusion.
 
@@ -9765,10 +9743,11 @@ preserves every phantom subgroup.
 \end{corollary}
 
 \begin{proof}
-\uses{lem:dlc-airomorphism-transfer}
+\uses{cor:cc-solecki-isomorphism}
 The residual identification is \cite[Proposition~3.45]{LupiniGroupoidLength2026}, using the circle
 residual model transported by exponentiation. Its bijective airomorphism
-preserves all phantom subgroups by Lemma~\ref{lem:dlc-airomorphism-transfer}.
+preserves all phantom subgroups by
+Corollary~\ref{cor:cc-solecki-isomorphism}(3).
 \end{proof}
 
 \begin{corollary}[A free infinite orbit at the bounded-zero endpoint {\cite[Corollary~6.7]{LupiniCartanLength2026}}]

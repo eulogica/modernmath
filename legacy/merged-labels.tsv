@@ -80,6 +80,8 @@ sec:proofs-fell-pedersen-ranks	sec:fpr-derivations
 sec:proofs-spectral-ranks	sec:spr-notation-main-results
 sec:spr-encyclopaedia-proofs	sec:spr-notation-main-results
 sec:proofs-dynamical-length-cartan-pairs	sec:dlc-part-two-input
+lem:dlc-additive-coefficients	thm:la-gcl-coefficients
+lem:dlc-airomorphism-transfer	lem:gcl-airo2
 # The entry on normaliser correction and relative lengths (46-functional-analysis/62,
 # #121) reproduced the preprint LupiniNormalizer2026 and was published on 12 December
 # 2026; its results were then stated in the entries of their topics (51, 53, 54).
