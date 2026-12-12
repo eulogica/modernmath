@@ -89,6 +89,8 @@ eq:afs-lim-eq-path-gauge-on-n	lem:dlc-inc-lem-path-gauge
 lem:spr-co-graphfacts	lem:dlc-inc-lem-graph-geometry
 lem:spr-ur-balltest	lem:afs-fsigmatest
 lem:spr-ur-hyperplane	lem:afs-limref-hyperplane
+sec:proofs-ranks-moore-groups	sec:mgr-introduction
+sec:mgr-derivations	sec:mgr-weights
 # The entry on normaliser correction and relative lengths (46-functional-analysis/62,
 # #121) reproduced the preprint LupiniNormalizer2026 and was published on 12 December
 # 2026; its results were then stated in the entries of their topics (51, 53, 54).
