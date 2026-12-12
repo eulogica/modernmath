@@ -16,7 +16,11 @@ of this section, from a preprint of LogicArtificialis posted on Zenodo
 one case, that neither is a nonzero limit ordinal, and that the low values
 are characterised by the classical conditions. They rest on a dichotomy: an
 outer derivation always produces the complexity of tail equivalence of
-countably many binary sequences. The preprint has not been refereed; its results are proved below by its arguments.
+countably many binary sequences. The consequence for unital algebras of type I
+({prf:ref}`cor-dal-type-i-zero`) is from a second preprint of
+LogicArtificialis posted on Zenodo, on scattered C*-algebras
+{cite}`LupiniScattered2026`. The preprints have not been refereed; their results
+are proved below by their arguments.
 
 :::{prf:definition} Phantom length
 :label: def-la-phantom-length
@@ -1121,6 +1125,7 @@ projective-limit topology of $H_\lambda$. Any finite family of
 predecessor neighbourhoods is controlled by one later predecessor.
 Density of $N$ in that predecessor therefore implies density in
 $H_\lambda$, proving the assertion at the limit as well.
+This lemma is also Lemma 4.5 of {cite}`LupiniScattered2026`, with the same argument.
 :::
 
 (sec-dal-pseudomorphisms)=
@@ -4395,6 +4400,47 @@ continuous-trace C*-algebra is an ordinal or a half-stage value, so its inner
 automorphisms never form a subset of exact class $D(\boldsymbol\Pi^0_2)$ in
 $\operatorname{Aut}(A)$ ({prf:ref}`rem-la-spr-corrections`).
 
+For algebras of type I the two low values of the dynamical length cannot
+separate.
+
+:::{prf:corollary} Unital type I algebras, Remark 2.3 of {cite}`LupiniScattered2026`
+:label: cor-dal-type-i-zero
+
+Let $A$ be a separable unital C*-algebra of type I. If
+$\ell_{\operatorname{aut}}(A)=0$, that is, every $*$-derivation of $A$ is
+inner, then $A$ has continuous trace and $\operatorname{Inn}(A)$ is closed in
+$\operatorname{Aut}(A)$. Consequently $\ell(A)\neq(0,\tfrac12)$: either
+$\ell(A)=(0,0)$ or $\ell_{\operatorname{aut}}(A)\geq1$.
+:::
+
+:::{prf:proof}
+Every bounded derivation $\delta$ of $A$ is $\delta_1+i\delta_2$, where
+$\delta^*(a)=\delta(a^*)^*$, $\delta_1=(\delta+\delta^*)/2$ and
+$\delta_2=(\delta-\delta^*)/(2i)$ are $*$-derivations; so every derivation of
+$A$ is inner. By {prf:ref}`thm-dal-aep`, $A=B\oplus C$, where $B$ has continuous trace and
+$C$ is the $c_0$-direct sum of a family $(C_i)_{i\in I}$ of simple C*-algebras.
+The algebra $C$ is a quotient of the unital algebra $A$, so it is unital; the
+unit of a $c_0$-direct sum has norm one in every coordinate, so the family is
+finite. Each $C_i$ is a quotient of $A$. Since $A$ is separable and of type I,
+it is postliminal by {prf:ref}`thm-glimm-type-i`, so every quotient of $A$
+is postliminal ({prf:ref}`prop-type-i-elementary`), hence of type I by
+{prf:ref}`thm-glimm-type-i` again. A simple C*-algebra of type I is
+isomorphic to $\mathcal K(H)$ for a Hilbert space $H$
+({prf:ref}`prop-type-i-elementary`); as $C_i$ is unital, the identity
+of $H$ is compact and $H$ is finite-dimensional, so $C_i$ is a matrix algebra.
+
+A matrix algebra has continuous trace: its spectrum is a single point, and
+every positive element has finite trace in its irreducible representation.
+A finite direct sum of algebras with continuous trace has continuous trace,
+since its spectrum is the disjoint union of the spectra of the summands, each
+open and closed, and the trace function of a positive element is computed on
+each summand separately. Hence $A$ has continuous trace, and
+{prf:ref}`thm-la-der-continuous-trace` gives $\ell_{\operatorname{Aut}}(A)=0$,
+that is, $\operatorname{Inn}(A)$ is closed in $\operatorname{Aut}(A)$, and
+$\ell(A)=(0,0)$. When $\ell_{\operatorname{aut}}(A)\neq0$, the definition of the
+derivation length gives $\ell_{\operatorname{aut}}(A)\geq1$.
+:::
+
 (sec-dal-comparison)=
 ## Comparison
 
@@ -6001,6 +6047,8 @@ square from $C(K,\mathbb R)$. Thus $L/\Lambda$ has the prescribed
 intrinsic topology of $M$. The last assertion now follows from
 {prf:ref}`lem-dal-closed-quotient-invariance` applied to
 $\Lambda\subseteq L\subseteq F_0$.
+For the coboundaries of a principal AF groupoid with compact countable unit space,
+the same covering is Lemma 5.2 of {cite}`LupiniScattered2026`.
 :::
 
 For the remainder of this subsection, write
@@ -6059,6 +6107,7 @@ identifies this stage with the gauge closure of $N$, with the same
 neighbourhood basis and hence the same topology. When this closure
 is $N$, the Banach open mapping theorem gives
 {eq}`eq-dal-scalar-terminal-gauge-constant`.
+The same gauges are Lemma 4.1 of {cite}`LupiniScattered2026`.
 :::
 
 :::{prf:lemma} Periodic calculus, Lemma 9.24 of {cite}`LupiniDerivationLength2026`
@@ -6111,6 +6160,8 @@ $p_\gamma(\partial f-k)$. Together with
 convergence assertion at $\gamma+1$. At a countable limit use the
 projective-limit topology. This proves both assertions by
 transfinite induction.
+The same calculus, by the same induction, is
+Theorem 4.2 of {cite}`LupiniScattered2026`.
 :::
 
 :::{prf:lemma} Terminal integral separation, Lemma 9.25 of {cite}`LupiniDerivationLength2026`
@@ -6163,6 +6214,10 @@ $k\in N$. The asserted gap follows. Differences of distinct
 classes have the same gap, so every convergent sequence in any
 subgroup of these classes is eventually constant; each such
 subgroup is therefore closed.
+For countable $K$, Theorem 4.3 and Corollary 4.4 of {cite}`LupiniScattered2026`
+obtain the same gap by taking a continuous invariant logarithm of $v$ itself, which
+exists because the quotient of $K$ by the invariant functions is countable, hence
+zero-dimensional.
 :::
 
 Write $S_\gamma/L=\mathrm{Ph}^{\gamma}(F_0/L)$ for the canonical phantom
@@ -6203,6 +6258,10 @@ $p_\gamma(v-(l_a-l))\leq a$. Therefore
 $v+N\in\overline{\mathcal K}=\mathcal K$, whence $v\in L$ and
 $x\in L$. The canonical successor formula proves
 $S_{\gamma+1}=L$.
+For countable $K$, Theorem 4.6 of {cite}`LupiniScattered2026` gives the same
+conclusion, by the same argument, for every additive subgroup of $C_b(E,\mathbb R)$
+that is Polish for the uniform metric and contains a dense subgroup $N+\Lambda$ with
+$\Lambda$ a countable group of integer-valued functions.
 :::
 
 (sec-dal-equality-of-lengths-and-complexities)=

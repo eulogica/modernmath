@@ -4482,3 +4482,15 @@ G01S sec:decorated-full-groups-umf
 933D sec:cc-classification-subspaces
 E119 sec:qo-reductions
 H57A sec:fpr-summary
+F09L sec:gcl-compact-scattered-unit-spaces
+F09M thm:gcl-scattered-real-rigidity
+H57B cor:dal-type-i-zero
+H57C sec:afs-scattered-algebras
+H57D lem:afs-scattered-basics
+H57E cor:afs-scattered-derivation-length
+H57F prop:afs-scattered-compact-endpoint
+H57G sec:afs-the-structural-spectra
+H57H cor:afs-scattered-trichotomy
+H57I rem:afs-scattered-low-tuples
+H57J cor:afs-scattered-two-cartan
+H57K cor:afs-scattered-successor-pairs
