@@ -23,8 +23,7 @@ extensions whose kernel and quotient have them. Finally, exactness of the fibres
 not make an étale group bundle exact, even when the bundle is inner exact: this
 answers negatively a question of LaLonde
 \cite[Question~3, p.~27 of the author version]{LaLonde2020}. The preprint has not been
-refereed; its proofs are reproduced in
-Section~\ref{sec:proofs-exactness-amenability-groupoids}.
+refereed; its results are proved below by its arguments.
 
 Throughout this section, locally compact groupoids are Hausdorff, with open range
 and source maps.
@@ -128,187 +127,6 @@ is an open surjection; surjectivity on arrows alone does not suffice. Its
 \cite[Definitions~1.25 and~1.27]{AnantharamanDelaroche2026}.
 \end{definition}
 
-\begin{theorem}[LogicArtificialis \cite{LupiniExactness2026}]\label{thm:gex-general-etale-exactness}
-\uses{def:gex-amenable-at-infinity, def:gex-exact}
-Let $G$ be a second-countable locally compact Hausdorff étale groupoid. If
-$C_r^*(G)$ is exact, then $G$ admits an amenable action on a second-countable locally
-compact Hausdorff space with proper open surjective anchor admitting a continuous
-section. In particular, $G$ is strongly amenable at infinity and KW-exact
-\cite[Theorem~1.1]{LupiniExactness2026}.
-\end{theorem}
-
-\emph{Proof summary.} Nishikawa's partial-translation criterion relates exactness to
-property~A \cite[Theorem~A and Proposition~19]{Nishikawa2025}. In an étale groupoid
-the characteristic functions of bisections need not lie in $C^*_{\mathrm{r}}(G)$, so
-they are replaced by continuous contractions that agree locally with the
-translations; two controlled graphs keep a ghost operator in a smaller Roe algebra
-and the contractions in a larger one, and exactness gives property~A of the range
-fibres, uniformly on compact sets. The admissible kernels on the range fibres then
-form a fibre space with proper anchor; a perturbation to kernels with strict margins
-and an interpolation between nearby fibres make the anchor open, and a continuous
-selection of probabilities gives the section. The proof is in
-Section~\ref{sec:gex-range-fibers}.
-
-\begin{theorem}[LogicArtificialis \cite{LupiniExactness2026}]\label{thm:gex-twisted-exactness}
-\uses{def:twist, def:gex-exact}
-Let $G$ be a second-countable locally compact Hausdorff étale groupoid and $L\to G$
-a Fell line bundle, that is, the line bundle of a twist over $G$
-(Definition~\ref{def:twist}), with reduced C*-algebra $C^*_{\mathrm{r}}(G,L)$. If
-$C^*_{\mathrm{r}}(G,L)$ is exact, then $C^*_{\mathrm{r}}(G)$ is exact
-\cite[Theorem~1.2]{LupiniExactness2026}.
-\end{theorem}
-
-\emph{Proof summary.} The reduced algebra of the exterior product of $L$ and its
-conjugate over $G\times G$ is the minimal tensor product of $C^*_{\mathrm{r}}(G,L)$
-and its conjugate, hence exact. The union of the sets $U\times U$ over the open
-bisections $U$ of $G$ is an open subgroupoid of $G\times G$ in which the diagonal
-of the units is closed and invariant, and restriction to it makes
-$C^*_{\mathrm{r}}(G)$ a subquotient of that tensor product; exactness passes to
-subalgebras and to quotients. The proof is in
-Section~\ref{sec:gex-twisted-exactness}.
-
-\begin{corollary}[LogicArtificialis \cite{LupiniExactness2026}]\label{cor:gex-exactness-equivalences}
-\uses{thm:gex-general-etale-exactness, thm:gex-twisted-exactness, def:gex-amenable-at-infinity, def:gex-exact, def:nuclear}
-For a second-countable locally compact Hausdorff étale groupoid $G$, with $\beta_rG$
-the fibrewise Stone--Čech compactification of its range map
-(Definition~\ref{def:gex-amenable-at-infinity}), the following conditions are
-equivalent \cite[Corollary~1.3]{LupiniExactness2026}:
-\begin{enumerate}
-\item[(i)] $G$ is amenable at infinity;
-\item[(ii)] $G$ is strongly amenable at infinity;
-\item[(iii)] $G$ admits a second-countable amenable action with proper open
-surjective anchor admitting a continuous section;
-\item[(iv)] $G$ is KW-exact;
-\item[(v)] $C_r^*(G)$ is exact;
-\item[(vi)] $C_r^*(G,L)$ is exact for some Fell line bundle $L\to G$;
-\item[(vii)] $C_r^*(G,L)$ is exact for every Fell line bundle $L\to G$;
-\item[(viii)] the action of $G$ on $\beta_rG$ is amenable;
-\item[(ix)] $C_r^*(\beta_rG\rtimes G)$ is nuclear;
-\item[(x)] $C_r^*(\beta_rG\rtimes G)$ is exact.
-\end{enumerate}
-\end{corollary}
-
-\emph{Proof summary.} Amenability at infinity gives KW-exactness and KW-exactness
-gives C*-exactness \cite[Propositions~9.1 and~9.2]{AnantharamanDelaroche2026};
-Theorem~\ref{thm:gex-general-etale-exactness} closes the circle and gives (ii)
-and~(iii). LaLonde's theorem on Fell bundles over exact groupoids
-\cite[Theorem~3.2]{LaLonde2019} gives (vii) from KW-exactness, and
-Theorem~\ref{thm:gex-twisted-exactness} returns from (vi) to~(v). The last three
-conditions are linked to strong amenability at infinity by
-\cite[Proposition~6.16 and Theorem~9.5]{AnantharamanDelaroche2026}. The proof is in
-Section~\ref{sec:gex-twisted-exactness}.
-
-\begin{theorem}[LogicArtificialis \cite{LupiniExactness2026}]\label{thm:gex-weak-containment}
-\uses{def:gex-haar-system, def:gex-amenable, def:gex-exact, def:twist}
-Let $G$ be a second-countable locally compact Hausdorff étale groupoid with the weak
-containment property. If $C_r^*(G)$ is exact, or if $C_r^*(G,L)$ is exact for some
-Fell line bundle $L\to G$, then $G$ is amenable
-\cite[Theorem~1.4(i)]{LupiniExactness2026}.
-\end{theorem}
-
-\emph{Proof summary.} Exactness gives strong amenability at infinity
-(Theorem~\ref{thm:gex-general-etale-exactness}), and Kranz proved that strong
-amenability at infinity and the weak containment property imply amenability
-\cite[Theorem~5.6]{Kranz2023}. The proof is in Section~\ref{sec:gex-weak-boundary}.
-
-\begin{theorem}[LogicArtificialis \cite{LupiniExactness2026}]\label{thm:gex-furstenberg-boundary}
-\uses{def:gex-amenable, def:gex-exact}
-Let $G$ be a second-countable locally compact Hausdorff étale groupoid with compact
-unit space $X$, and let $\partial_FG$ be its \emph{Furstenberg boundary}, the
-spectrum of the $G$-injective envelope of $C(X)$, a compact $G$-space
-\cite[Theorems~4.9 and~4.19]{KennedyKimLiRaumUrsu2024}, which agrees with the
-boundary constructed by Borys \cite[Theorem~4.11]{Borys2020},
-\cite[Theorem~4.20]{KennedyKimLiRaumUrsu2024}. Then $C_r^*(G)$ is exact if and only if
-the action of $G$ on $\partial_FG$ is amenable. No metrizability of $\partial_FG$ is
-assumed \cite[Theorem~1.4(ii)]{LupiniExactness2026}.
-\end{theorem}
-
-\emph{Proof summary.} This extends the theorem of Kalantar and Kennedy for discrete
-groups \cite[Theorem~4.5]{KalantarKennedy2017}. If $C_r^*(G)$ is exact, injectivity
-of the boundary maps a second-countable amenable witness of
-Theorem~\ref{thm:gex-general-etale-exactness} to $\partial_FG$ through probability
-measures, which carry the approximately invariant densities across. Conversely, an
-amenable action on $\partial_FG$ makes $C^*_{\mathrm{r}}(\partial_FG\rtimes G)$ nuclear,
-and $C^*_{\mathrm{r}}(G)$ embeds in it. The proof is in
-Section~\ref{sec:gex-weak-boundary}.
-
-\begin{theorem}[LogicArtificialis \cite{LupiniExactness2026}]\label{thm:gex-general-kernel-infinity}
-\uses{def:gex-strongly-surjective, def:gex-amenable-at-infinity, def:gex-haar-system}
-Let $c\colon G\to H$ be a continuous strongly surjective homomorphism between
-second-countable locally compact Hausdorff groupoids with open range and source maps,
-and suppose that $H$ has a Haar system. If $\ker c$ and $H$ are amenable at infinity,
-then $G$ is amenable at infinity \cite[Theorem~1.5]{LupiniExactness2026}.
-\end{theorem}
-
-\begin{theorem}[LogicArtificialis \cite{LupiniExactness2026}]\label{thm:gex-strong-kernel-infinity}
-\uses{def:gex-strongly-surjective, def:gex-amenable-at-infinity, def:gex-haar-system}
-Let $c\colon G\to H$ be a continuous strongly surjective homomorphism between
-second-countable locally compact Hausdorff groupoids with Haar systems. If $\ker c$
-and $H$ are strongly amenable at infinity, then $G$ is strongly amenable at infinity.
-No Haar system on $\ker c$ is required, and its strong amenable witness need not be
-second countable. Alternatively, the Haar system on $G$ may be omitted if $G$ has open
-range and source maps and $\ker c$ admits a second-countable strong amenable witness
-\cite[Theorem~1.6]{LupiniExactness2026}.
-\end{theorem}
-
-\emph{Proof summary of the two theorems.} The kernel acts amenably on a witness;
-probability measures with prescribed marginals on the coset space $\ker c\backslash G$,
-whose continuous density ratio defines the action, induce from it a space on which $G$ acts
-so that its restriction to the kernel is amenable, and amenability of the kernel
-action together with amenability at infinity of $H$ gives amenability at infinity of
-$G$ \cite[Proposition~6.11]{AnantharamanDelaroche2026}. In the strong version, a
-selection of probabilities on an equivalence space provides the section. For locally
-compact groups this permanence follows from the extension theorem of Kirchberg and
-Wassermann \cite[Theorem~5.1]{KirchbergWassermann1999} and the equivalence of
-KW-exactness with amenability at infinity proved by Brodzki, Cave and Li
-\cite[Theorem~A]{BrodzkiCaveLi2017}. The proofs are in
-Section~\ref{sec:gex-probability-extension}.
-
-\begin{theorem}[LogicArtificialis \cite{LupiniExactness2026}]\label{thm:gex-bundle-counterexample}
-\uses{def:gex-exact, def:topological-groupoid}
-There is a second-countable locally compact Hausdorff étale group bundle
-$\mathcal G$ over $\mathbb{N}\cup\{\infty\}$, the one-point compactification of
-$\mathbb{N}$, which is inner exact and whose fibre groups are exact, but for which
-$C_r^*(\mathcal G)$ is not exact. The isolated fibres can be chosen hyperbolic and the
-fibre at infinity a fixed finitely generated free group. In particular, $\mathcal G$
-is not KW-exact \cite[Theorem~1.7]{LupiniExactness2026}.
-\end{theorem}
-
-\emph{Proof summary.} Finite graphs of increasing girth, labelled over one fixed free
-alphabet, give graphical small cancellation presentations of hyperbolic groups
-\cite[Theorem~2.16]{Gruber2015}. Every scalar reduced group-ring norm of these
-groups converges to the norm of the free group: random proper labels make a local
-face activity small, and planar diagram counting with a tree recursion bounds the
-Green functions of all finite-range symmetric walks over the whole normal closure.
-This strong convergence gives inner exactness of the bundle, while finite subgraphs
-of minimum degree three obstruct uniform property~A of the Cayley graphs of the
-fibres, hence exactness of $C^*_{\mathrm{r}}(\mathcal G)$, by a variant of Willett's
-theorem on graphs of large girth \cite[Theorem~1.2]{Willett2011}. The proof is in
-Section~\ref{sec:gex-bundle-example}.
-
-\subsection{Proofs: exactness and amenability at infinity for groupoids}\label{sec:proofs-exactness-amenability-groupoids}
-
-This subsection and the eight that follow reproduce, from the preprint of
-LogicArtificialis \cite{LupiniExactness2026} in its version of 14 October 2026, the
-proofs of the results stated above. The text is that of the preprint, with British
-spelling: its sections appear as subsections, its macros are expanded, its labels
-renamed and its figure redrawn; its introduction, whose results are stated above and
-whose account of the questions they answer is summarised there, is left out, and so
-are its acknowledgments. The preprint has not been refereed. Its
-Theorems~1.1, 1.2, 1.5, 1.6 and~1.7 and its Corollary~1.3 are the results stated above
-as Theorems~\ref{thm:gex-general-etale-exactness}, \ref{thm:gex-twisted-exactness},
-\ref{thm:gex-general-kernel-infinity}, \ref{thm:gex-strong-kernel-infinity}
-and~\ref{thm:gex-bundle-counterexample} and
-Corollary~\ref{cor:gex-exactness-equivalences}, and its Theorem~1.4 is stated above as
-Theorems~\ref{thm:gex-weak-containment} and~\ref{thm:gex-furstenberg-boundary}, its
-parts (i) and~(ii); they are not stated again, and the proofs that the preprint gives
-of them are their proofs.
-As the encyclopaedia requires a statement to name the place that fixes its notation,
-twenty-two statements open with ``With the notation of Section~\dots'', which in
-Proposition~\ref{prop:gex-fixed-marginal-space} replaces ``With the preceding
-notation'', and Remark~\ref{rem:gex-diagonal-argument} names the proof whose argument
-it discusses.
-
 \subsection{Preliminaries and a countability reduction}
 \label{sec:gex-preliminaries}
 
@@ -393,7 +211,7 @@ infinity in that setting. The proof retains countably
 many evaluations of the approximate means, so that those means
 descend along the resulting quotient.
 
-\begin{lemma}\label{lem:gex-general-metrizable-witness}
+\begin{lemma}[{\cite[Lemma~2.1]{LupiniExactness2026}}]\label{lem:gex-general-metrizable-witness}
 Let $L$ be a second-countable locally compact Hausdorff groupoid
 with a Haar system, and put $X=L^{(0)}$.
 Suppose $L$ has an amenable action on a locally compact Hausdorff
@@ -402,6 +220,7 @@ Then it has a second-countable locally compact Hausdorff amenable
 $L$-space with proper surjective anchor. If the original anchor has
 a continuous section, the new anchor can be chosen to have one.
 \end{lemma}
+
 \begin{proof}
 Let $p:Y\to X$ be a proper surjective anchor of an amenable
 $L$-space. We do not initially assume that $Y$ is second countable.
@@ -526,7 +345,7 @@ of controlled support, with diagonal one, uniformly close to one
 at that scale. Normalisation of kernels whose diagonal is uniformly
 close to one gives the diagonal-one convention.
 
-\begin{lemma}[Ghost vectors]\label{lem:gex-two-graph-ghosts}
+\begin{lemma}[Ghost vectors {\cite[Lemma~3.1]{LupiniExactness2026}}]\label{lem:gex-two-graph-ghosts}
 With the notation of Section~\ref{sec:gex-a-localized-translation-criterion}, let $E$ be a bounded-degree graph on $S$ such that
 $(S,E)$ does not have property A. Given $0<\delta<1$, there are
 a positive norm-one ghost $T\in D_E$ and nonnegative unit vectors
@@ -541,6 +360,7 @@ there is a positive invertible $h_\sigma\in\ell^\infty(S)$ such that
  \qquad U_\sigma\delta_x=\delta_{\sigma x}.
 \]
 \end{lemma}
+
 \begin{proof}
 We first reduce the ghost theorem to a countable space with a
 finite-valued metric. Fix a scale $R$ and tolerance $\varepsilon>0$ witnessing
@@ -625,7 +445,7 @@ This proves the assertion. The smoothing is the argument of
 \cite[Lemma 5 and Proposition 6]{Nishikawa2025}.
 \end{proof}
 
-\begin{proposition}[Local agreement with contractions]\label{prop:gex-localized-translations}
+\begin{proposition}[Local agreement with contractions {\cite[Proposition~3.2]{LupiniExactness2026}}]\label{prop:gex-localized-translations}
 With the notation of Section~\ref{sec:gex-a-localized-translation-criterion}, let $E\subseteq F$ be bounded-degree graphs on a set $S$.
 Let $\sigma_1,\ldots,\sigma_d$ be involutions whose graphs cover
 $E$ and are contained in $E$. Suppose $B\subseteq D_F$ is an exact
@@ -638,6 +458,7 @@ $a_{j,k}\in B$ satisfying
 \end{equation}
 Then $(S,E)$ has property A.
 \end{proposition}
+
 \begin{proof}
 \uses{lem:gex-two-graph-ghosts}
 Suppose otherwise, and apply Lemma~\ref{lem:gex-two-graph-ghosts} to $E$
@@ -791,6 +612,7 @@ is a contradiction.
 \end{proof}
 
 \subsection{Range fibres and an amenable action}\label{sec:gex-range-fibers}
+
 \subsubsection{Property A of the range fibres}\label{sec:gex-property-a-of-the-range-fibers}
 
 Let $G$ be second-countable, locally compact, Hausdorff and \'etale,
@@ -804,11 +626,12 @@ This is a bounded-degree graph: a compact set is covered by
 finitely many bisections. The relations $E_K$ generate the
 compact-controlled coarse structure of the range fibres.
 
-\begin{proposition}\label{prop:gex-exact-range-fiber-A}
+\begin{proposition}[{\cite[Proposition~4.1]{LupiniExactness2026}}]\label{prop:gex-exact-range-fiber-A}
 With the notation of Section~\ref{sec:gex-property-a-of-the-range-fibers}, if $C_r^*(G)$ is exact, $(S,E_K)$ has property A for every compact
 symmetric $K$. In particular, the compact-controlled coarse
 structure on $S$ has property A.
 \end{proposition}
+
 \begin{proof}
 \uses{prop:gex-localized-translations}
 Use the faithful direct sum of the range-fibre regular
@@ -867,7 +690,7 @@ The weighted constraints below give this space an open anchor;
 passing to fibrewise probability measures then supplies a continuous
 section and hence strong amenability at infinity.
 
-\begin{lemma}[A compact space of fibrewise functions]\label{lem:gex-fiberwise-function-space}
+\begin{lemma}[A compact space of fibrewise functions {\cite[Lemma~4.2]{LupiniExactness2026}}]\label{lem:gex-fiberwise-function-space}
 With the notation of Section~\ref{sec:gex-property-a-of-the-range-fibers}, let $t:I\to X$ be a surjective local homeomorphism between
 second-countable locally compact Hausdorff spaces, and let $D$
 be nonempty compact metrizable. There is a second-countable locally compact
@@ -877,6 +700,7 @@ Evaluation $\mathcal Q\times_X I\to D$ is continuous.
 If $I$ is a continuous $G$-space over $X$, precomposition by the
 inverse action defines a continuous action on $\mathcal Q$.
 \end{lemma}
+
 \begin{proof}
 For a second-countable locally compact Hausdorff space $W$, its Fell
 space $\mathcal F(W)$ of closed subsets, including the empty set, is
@@ -917,7 +741,7 @@ to $F$. These two assertions verify respectively the Fell hit
 and compact miss conditions. The action is therefore continuous.
 \end{proof}
 
-\begin{lemma}[Openness of weighted kernel spaces]\label{lem:gex-open-kernel-space}
+\begin{lemma}[Openness of weighted kernel spaces {\cite[Lemma~4.3]{LupiniExactness2026}}]\label{lem:gex-open-kernel-space}
 \uses{lem:gex-fiberwise-function-space}
 With the notation of Section~\ref{sec:gex-property-a-of-the-range-fibers}, suppose the compact-controlled range-fibre coarse structure of $G$
 has property A. Given a symmetric $\phi\in C_c(G,[0,1])$ and
@@ -932,6 +756,7 @@ has a proper open surjective anchor to $X$ in the topology of
 Lemma~\ref{lem:gex-fiberwise-function-space}. It is a second-countable
 locally compact Hausdorff $G$-space under simultaneous translation.
 \end{lemma}
+
 \begin{proof}
 \uses{lem:gex-fiberwise-function-space}
 Put $K=\operatorname{supp}\phi$. Property A gives normalised positive definite
@@ -1068,12 +893,13 @@ neighbourhood of every admissible kernel is a neighbourhood.
 This proves openness of the entire closed space $\mathcal F$.
 \end{proof}
 
-\begin{proposition}\label{prop:gex-coarse-A-to-infinity}
+\begin{proposition}[{\cite[Proposition~4.4]{LupiniExactness2026}}]\label{prop:gex-coarse-A-to-infinity}
 With the notation of Section~\ref{sec:gex-property-a-of-the-range-fibers}, if the compact-controlled range-fibre coarse structure of $G$
 has property A, then $G$ has a second-countable amenable action
 with proper open surjective anchor admitting a continuous section.
 In particular, it is strongly amenable at infinity.
 \end{proposition}
+
 \begin{proof}
 \uses{lem:gex-open-kernel-space, lem:gex-probability-convexification}
 Choose an increasing compact exhaustion $C_n$ of $G$ with
@@ -1117,14 +943,35 @@ fibrewise probability space whose anchor is still proper and open
 and has a continuous section.
 \end{proof}
 
-\begin{proof}[Proof of Theorem~\ref{thm:gex-general-etale-exactness}]
-\proves{thm:gex-general-etale-exactness}
+\begin{theorem}[LogicArtificialis {\cite[Theorem~1.1]{LupiniExactness2026}}]\label{thm:gex-general-etale-exactness}
+\uses{def:gex-amenable-at-infinity, def:gex-exact}
+Let $G$ be a second-countable locally compact Hausdorff étale groupoid. If
+$C_r^*(G)$ is exact, then $G$ admits an amenable action on a second-countable locally
+compact Hausdorff space with proper open surjective anchor admitting a continuous
+section. In particular, $G$ is strongly amenable at infinity and KW-exact
+\cite[Theorem~1.1]{LupiniExactness2026}.
+\end{theorem}
+
+\begin{proof}
 \uses{prop:gex-exact-range-fiber-A, prop:gex-coarse-A-to-infinity}
 Combine Propositions~\ref{prop:gex-exact-range-fiber-A}
 and~\ref{prop:gex-coarse-A-to-infinity}. The witness in the latter is
 second countable, so \cite[Proposition 9.2]{AnantharamanDelaroche2026} gives
 Kirchberg--Wassermann exactness.
 \end{proof}
+
+\emph{Proof summary.} Nishikawa's partial-translation criterion relates exactness to
+property~A \cite[Theorem~A and Proposition~19]{Nishikawa2025}. In an étale groupoid
+the characteristic functions of bisections need not lie in $C^*_{\mathrm{r}}(G)$, so
+they are replaced by continuous contractions that agree locally with the
+translations; two controlled graphs keep a ghost operator in a smaller Roe algebra
+and the contractions in a larger one, and exactness gives property~A of the range
+fibres, uniformly on compact sets. The admissible kernels on the range fibres then
+form a fibre space with proper anchor; a perturbation to kernels with strict margins
+and an interpolation between nearby fibres make the anchor open, and a continuous
+selection of probabilities gives the section. The proof is in
+Section~\ref{sec:gex-range-fibers}.
+
 \subsection{Exactness and twists}
 \label{sec:gex-twisted-exactness}
 
@@ -1143,8 +990,16 @@ assuming exactness of a restriction sequence. Passing first to an
 open subgroupoid makes the diagonal unit subset invariant; this is
 what permits the quotient construction.
 
-\begin{proof}[Proof of Theorem~\ref{thm:gex-twisted-exactness}]
-\proves{thm:gex-twisted-exactness}
+\begin{theorem}[LogicArtificialis {\cite[Theorem~1.2]{LupiniExactness2026}}]\label{thm:gex-twisted-exactness}
+\uses{def:twist, def:gex-exact}
+Let $G$ be a second-countable locally compact Hausdorff étale groupoid and $L\to G$
+a Fell line bundle, that is, the line bundle of a twist over $G$
+(Definition~\ref{def:twist}), with reduced C*-algebra $C^*_{\mathrm{r}}(G,L)$. If
+$C^*_{\mathrm{r}}(G,L)$ is exact, then $C^*_{\mathrm{r}}(G)$ is exact
+\cite[Theorem~1.2]{LupiniExactness2026}.
+\end{theorem}
+
+\begin{proof}
 Write $X=G^{(0)}$, $A=C_r^*(G,L)$, and let $\overline L$ be the
 conjugate Fell line bundle. The exterior product
 $\mathcal L=L\boxtimes\overline L$ over $G\times G$ satisfies
@@ -1214,8 +1069,37 @@ applying it to unitizations when necessary. All algebras here are
 separable. This proves the assertion.
 \end{proof}
 
-\begin{proof}[Proof of Corollary~\ref{cor:gex-exactness-equivalences}]
-\proves{cor:gex-exactness-equivalences}
+\emph{Proof summary.} The reduced algebra of the exterior product of $L$ and its
+conjugate over $G\times G$ is the minimal tensor product of $C^*_{\mathrm{r}}(G,L)$
+and its conjugate, hence exact. The union of the sets $U\times U$ over the open
+bisections $U$ of $G$ is an open subgroupoid of $G\times G$ in which the diagonal
+of the units is closed and invariant, and restriction to it makes
+$C^*_{\mathrm{r}}(G)$ a subquotient of that tensor product; exactness passes to
+subalgebras and to quotients. The proof is in
+Section~\ref{sec:gex-twisted-exactness}.
+
+\begin{corollary}[LogicArtificialis {\cite[Corollary~1.3]{LupiniExactness2026}}]\label{cor:gex-exactness-equivalences}
+\uses{thm:gex-general-etale-exactness, thm:gex-twisted-exactness, def:gex-amenable-at-infinity, def:gex-exact, def:nuclear}
+For a second-countable locally compact Hausdorff étale groupoid $G$, with $\beta_rG$
+the fibrewise Stone--Čech compactification of its range map
+(Definition~\ref{def:gex-amenable-at-infinity}), the following conditions are
+equivalent \cite[Corollary~1.3]{LupiniExactness2026}:
+\begin{enumerate}
+\item[(i)] $G$ is amenable at infinity;
+\item[(ii)] $G$ is strongly amenable at infinity;
+\item[(iii)] $G$ admits a second-countable amenable action with proper open
+surjective anchor admitting a continuous section;
+\item[(iv)] $G$ is KW-exact;
+\item[(v)] $C_r^*(G)$ is exact;
+\item[(vi)] $C_r^*(G,L)$ is exact for some Fell line bundle $L\to G$;
+\item[(vii)] $C_r^*(G,L)$ is exact for every Fell line bundle $L\to G$;
+\item[(viii)] the action of $G$ on $\beta_rG$ is amenable;
+\item[(ix)] $C_r^*(\beta_rG\rtimes G)$ is nuclear;
+\item[(x)] $C_r^*(\beta_rG\rtimes G)$ is exact.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
 \uses{thm:gex-general-etale-exactness, thm:gex-twisted-exactness}
 If $G$ is amenable at infinity, its action witness is second countable
 by our convention, so
@@ -1242,6 +1126,16 @@ This proves the last three equivalences, without assuming that
 $\beta_rG$ is metrizable.
 \end{proof}
 
+\emph{Proof summary.} Amenability at infinity gives KW-exactness and KW-exactness
+gives C*-exactness \cite[Propositions~9.1 and~9.2]{AnantharamanDelaroche2026};
+Theorem~\ref{thm:gex-general-etale-exactness} closes the circle and gives (ii)
+and~(iii). LaLonde's theorem on Fell bundles over exact groupoids
+\cite[Theorem~3.2]{LaLonde2019} gives (vii) from KW-exactness, and
+Theorem~\ref{thm:gex-twisted-exactness} returns from (vi) to~(v). The last three
+conditions are linked to strong amenability at infinity by
+\cite[Proposition~6.16 and Theorem~9.5]{AnantharamanDelaroche2026}. The proof is in
+Section~\ref{sec:gex-twisted-exactness}.
+
 \begin{remark}\label{rem:gex-diagonal-argument}
 \uses{thm:gex-twisted-exactness}
 The diagonal argument of the proof of Theorem~\ref{thm:gex-twisted-exactness} uses only the \'etale topology and exactness of
@@ -1259,8 +1153,15 @@ weak-containment theorem. The following proof invokes his theorem in
 its strong-amenability form, rather than assuming that weak containment
 alone supplies amenability.
 
-\begin{proof}[Proof of Theorem~\ref{thm:gex-weak-containment}]
-\proves{thm:gex-weak-containment}
+\begin{theorem}[LogicArtificialis {\cite[Theorem~1.4(i)]{LupiniExactness2026}}]\label{thm:gex-weak-containment}
+\uses{def:gex-haar-system, def:gex-amenable, def:gex-exact, def:twist}
+Let $G$ be a second-countable locally compact Hausdorff étale groupoid with the weak
+containment property. If $C_r^*(G)$ is exact, or if $C_r^*(G,L)$ is exact for some
+Fell line bundle $L\to G$, then $G$ is amenable
+\cite[Theorem~1.4(i)]{LupiniExactness2026}.
+\end{theorem}
+
+\begin{proof}
 \uses{thm:gex-general-etale-exactness, thm:gex-twisted-exactness}
 Exactness of $C_r^*(G)$ gives strong amenability at infinity by
 Theorem~\ref{thm:gex-general-etale-exactness}. By
@@ -1275,11 +1176,17 @@ exactness of $C_r^*(G)$. The weak-containment hypothesis used
 in both cases is the untwisted one.
 \end{proof}
 
-\begin{lemma}\label{lem:gex-proper-action-embedding}
+\emph{Proof summary.} Exactness gives strong amenability at infinity
+(Theorem~\ref{thm:gex-general-etale-exactness}), and Kranz proved that strong
+amenability at infinity and the weak containment property imply amenability
+\cite[Theorem~5.6]{Kranz2023}. The proof is in Section~\ref{sec:gex-weak-boundary}.
+
+\begin{lemma}[{\cite[Lemma~6.1]{LupiniExactness2026}}]\label{lem:gex-proper-action-embedding}
 Let an \'etale groupoid $G$ act on a locally compact Hausdorff
 space $Y$ with proper surjective anchor $p$. Pullback defines
 an isometric inclusion $C_r^*(G)\hookrightarrow C_r^*(Y\rtimes G)$.
 \end{lemma}
+
 \begin{proof}
 The projection $Y\rtimes G\to G$ is proper, being the pullback
 of $p$ along $r$, so $f(g)$ defines a compactly supported
@@ -1304,8 +1211,19 @@ commutative algebras are understood as $C(X)$-maps, as in
 \cite[Proposition 3.10]{KennedyKimLiRaumUrsu2024}. In particular, evaluating such
 a map gives probabilities on the correct anchor fibres.
 
-\begin{proof}[Proof of Theorem~\ref{thm:gex-furstenberg-boundary}]
-\proves{thm:gex-furstenberg-boundary}
+\begin{theorem}[LogicArtificialis {\cite[Theorem~1.4(ii)]{LupiniExactness2026}}]\label{thm:gex-furstenberg-boundary}
+\uses{def:gex-amenable, def:gex-exact}
+Let $G$ be a second-countable locally compact Hausdorff étale groupoid with compact
+unit space $X$, and let $\partial_FG$ be its \emph{Furstenberg boundary}, the
+spectrum of the $G$-injective envelope of $C(X)$, a compact $G$-space
+\cite[Theorems~4.9 and~4.19]{KennedyKimLiRaumUrsu2024}, which agrees with the
+boundary constructed by Borys \cite[Theorem~4.11]{Borys2020},
+\cite[Theorem~4.20]{KennedyKimLiRaumUrsu2024}. Then $C_r^*(G)$ is exact if and only if
+the action of $G$ on $\partial_FG$ is amenable. No metrizability of $\partial_FG$ is
+assumed \cite[Theorem~1.4(ii)]{LupiniExactness2026}.
+\end{theorem}
+
+\begin{proof}
 \uses{thm:gex-general-etale-exactness, lem:gex-proper-action-embedding, lem:gex-general-metrizable-witness}
 If $C_r^*(G)$ is exact, choose a second-countable amenable
 witness $p:Y\to X$ by Theorem~\ref{thm:gex-general-etale-exactness}.
@@ -1363,7 +1281,16 @@ amenable witness is desired, Lemma~\ref{lem:gex-general-metrizable-witness}
 applies to $G$; no assertion that $Z$ itself is metrizable follows.
 \end{proof}
 
-\begin{corollary}\label{cor:gex-exact-action-descent}
+\emph{Proof summary.} This extends the theorem of Kalantar and Kennedy for discrete
+groups \cite[Theorem~4.5]{KalantarKennedy2017}. If $C_r^*(G)$ is exact, injectivity
+of the boundary maps a second-countable amenable witness of
+Theorem~\ref{thm:gex-general-etale-exactness} to $\partial_FG$ through probability
+measures, which carry the approximately invariant densities across. Conversely, an
+amenable action on $\partial_FG$ makes $C^*_{\mathrm{r}}(\partial_FG\rtimes G)$ nuclear,
+and $C^*_{\mathrm{r}}(G)$ embeds in it. The proof is in
+Section~\ref{sec:gex-weak-boundary}.
+
+\begin{corollary}[{\cite[Corollary~6.2]{LupiniExactness2026}}]\label{cor:gex-exact-action-descent}
 Let $G$ be a second-countable locally compact Hausdorff \'etale
 groupoid and $Y$ a locally compact Hausdorff $G$-space with
 proper surjective anchor. If $C_r^*(Y\rtimes G)$ is exact,
@@ -1373,6 +1300,7 @@ anchor admitting a continuous section. In particular, this holds
 when $Y$ is second countable
 and $Y\rtimes G$ is KW-exact.
 \end{corollary}
+
 \begin{proof}
 \uses{lem:gex-proper-action-embedding, thm:gex-general-etale-exactness}
 Lemma~\ref{lem:gex-proper-action-embedding} gives exactness of
@@ -1424,7 +1352,7 @@ hypotheses. The subsequent induction argument handles a possibly
 nonmetrizable strong witness by selecting probabilities on the
 second-countable equivalence space.
 
-\begin{lemma}\label{lem:gex-probability-amenability-transfer}
+\begin{lemma}[{\cite[Lemma~7.1]{LupiniExactness2026}}]\label{lem:gex-probability-amenability-transfer}
 With the notation of Section~\ref{sec:gex-probability-extension}, let $L$ act on $E$ and $Z$, with anchors $a:E\to L^{(0)}$ and
 $\pi:Z\to L^{(0)}$. Suppose $E\rtimes L$ is amenable and there is
 a continuous map $z\mapsto\nu_z\in\mathcal P(E)$ such that
@@ -1435,6 +1363,7 @@ a continuous map $z\mapsto\nu_z\in\mathcal P(E)$ such that
 Then $Z\rtimes L$ is amenable. A Haar system on $L$ is not needed
 for this assertion.
 \end{lemma}
+
 \begin{proof}
 Use continuous approximate invariant probability means, as in
 \cite[Definition 4.1]{AnantharamanDelaroche2026}. Projecting the means for $E\rtimes L$
@@ -1479,7 +1408,7 @@ supremum at most $2\varepsilon$, uniformly on $K$. Since $\varepsilon$ is
 arbitrary, the means $B_i$ prove amenability.
 \end{proof}
 
-\begin{lemma}[Fibrewise probabilities and sections]\label{lem:gex-probability-convexification}
+\begin{lemma}[Fibrewise probabilities and sections {\cite[Lemma~7.2]{LupiniExactness2026}}]\label{lem:gex-probability-convexification}
 Let $p:S\to B$ be a proper surjection of locally compact
 Hausdorff spaces. Then
 \[
@@ -1494,6 +1423,7 @@ is amenable. If $S,B$ are second countable and $p$ is open,
 the probability anchor is open and has a continuous section,
 and its space is second countable.
 \end{lemma}
+
 \begin{proof}
 \uses{lem:gex-probability-amenability-transfer}
 Properness of $p$ makes $p_*$ weak-$*$ continuous, so the
@@ -1537,7 +1467,7 @@ open-anchor-to-section implication discussed in
 are noted.
 \end{proof}
 
-\begin{lemma}[Strong induction through an equivalence]\label{lem:gex-strong-equivalence}
+\begin{lemma}[Strong induction through an equivalence {\cite[Lemma~7.3]{LupiniExactness2026}}]\label{lem:gex-strong-equivalence}
 With the notation of Section~\ref{sec:gex-probability-extension}, let $T$ be a second-countable locally compact Hausdorff
 $(L,N)$-equivalence, with open anchors $b:T\to L^{(0)}$
 and $d:T\to N^{(0)}$. If $N$ has a proper amenable witness
@@ -1546,6 +1476,7 @@ such a witness, not necessarily second countable. The original
 $W$ need not be second countable. If $W$ is second countable,
 the induced witness can also be chosen second countable.
 \end{lemma}
+
 \begin{proof}
 \uses{lem:gex-probability-convexification}
 Induce the space
@@ -1701,7 +1632,7 @@ For $n\in N$, that ratio is one, so
 
 \subsubsection{Compact fibres with a weighted action}\label{sec:gex-compact-fibers-with-a-weighted-action}
 
-\begin{proposition}\label{prop:gex-fixed-marginal-space}
+\begin{proposition}[{\cite[Proposition~7.4]{LupiniExactness2026}}]\label{prop:gex-fixed-marginal-space}
 With the notation of Section~\ref{sec:gex-the-coset-space-and-its-continuous-probability-m}, let $E$ be a second-countable
 locally compact $G$-space and let $q:E\to M$ be a continuous
 $G$-equivariant proper surjection. There is a second-countable
@@ -1712,6 +1643,7 @@ on the corresponding anchor fibres of $E$.
 If $q$ has a continuous section $u:M\to E$, then $\pi$
 has the continuous section $x\mapsto(x,u_*\mu_x)$.
 \end{proposition}
+
 \begin{proof}
 Let $B_+(E)$ denote the weak-$*$ compact positive part of the
 unit ball of $C_0(E)^*$. Define
@@ -1792,8 +1724,15 @@ of $u$ is not needed.
 
 \subsubsection{The general kernel theorem}\label{sec:gex-the-general-kernel-theorem}
 
-\begin{proof}[Proof of Theorem~\ref{thm:gex-general-kernel-infinity}]
-\proves{thm:gex-general-kernel-infinity}
+\begin{theorem}[LogicArtificialis {\cite[Theorem~1.5]{LupiniExactness2026}}]\label{thm:gex-general-kernel-infinity}
+\uses{def:gex-strongly-surjective, def:gex-amenable-at-infinity, def:gex-haar-system}
+Let $c\colon G\to H$ be a continuous strongly surjective homomorphism between
+second-countable locally compact Hausdorff groupoids with open range and source maps,
+and suppose that $H$ has a Haar system. If $\ker c$ and $H$ are amenable at infinity,
+then $G$ is amenable at infinity \cite[Theorem~1.5]{LupiniExactness2026}.
+\end{theorem}
+
+\begin{proof}
 \uses{prop:gex-fixed-marginal-space, lem:gex-probability-amenability-transfer}
 Use the coset $G$-space $M$ constructed above, and set $L=M\rtimes G$.
 It is second countable with open range and source maps.
@@ -1848,8 +1787,18 @@ Since $\pi$ is proper and surjective,
 \cite[Proposition 6.4(ii)]{AnantharamanDelaroche2026} implies that $G$ is amenable at infinity.
 \end{proof}
 
-\begin{proof}[Proof of Theorem~\ref{thm:gex-strong-kernel-infinity}]
-\proves{thm:gex-strong-kernel-infinity}
+\begin{theorem}[LogicArtificialis {\cite[Theorem~1.6]{LupiniExactness2026}}]\label{thm:gex-strong-kernel-infinity}
+\uses{def:gex-strongly-surjective, def:gex-amenable-at-infinity, def:gex-haar-system}
+Let $c\colon G\to H$ be a continuous strongly surjective homomorphism between
+second-countable locally compact Hausdorff groupoids with Haar systems. If $\ker c$
+and $H$ are strongly amenable at infinity, then $G$ is strongly amenable at infinity.
+No Haar system on $\ker c$ is required, and its strong amenable witness need not be
+second countable. Alternatively, the Haar system on $G$ may be omitted if $G$ has open
+range and source maps and $\ker c$ admits a second-countable strong amenable witness
+\cite[Theorem~1.6]{LupiniExactness2026}.
+\end{theorem}
+
+\begin{proof}
 \uses{lem:gex-strong-equivalence, lem:gex-general-metrizable-witness, prop:gex-fixed-marginal-space, lem:gex-probability-amenability-transfer}
 Use the same coset space $M=N\backslash G$ and put $L=M\rtimes G$.
 Its equivalence with $N$ has the second-countable bibundle $G$.
@@ -1886,13 +1835,27 @@ This proves the assertion without openness of $c^{(0)}$
 or a Haar system on the kernel.
 \end{proof}
 
-\begin{corollary}\label{cor:gex-etale-extension-exactness}
+\emph{Proof summary of the two theorems.} The kernel acts amenably on a witness;
+probability measures with prescribed marginals on the coset space $\ker c\backslash G$,
+whose continuous density ratio defines the action, induce from it a space on which $G$ acts
+so that its restriction to the kernel is amenable, and amenability of the kernel
+action together with amenability at infinity of $H$ gives amenability at infinity of
+$G$ \cite[Proposition~6.11]{AnantharamanDelaroche2026}. In the strong version, a
+selection of probabilities on an equivalence space provides the section. For locally
+compact groups this permanence follows from the extension theorem of Kirchberg and
+Wassermann \cite[Theorem~5.1]{KirchbergWassermann1999} and the equivalence of
+KW-exactness with amenability at infinity proved by Brodzki, Cave and Li
+\cite[Theorem~A]{BrodzkiCaveLi2017}. The proofs are in
+Section~\ref{sec:gex-probability-extension}.
+
+\begin{corollary}[{\cite[Corollary~7.5]{LupiniExactness2026}}]\label{cor:gex-etale-extension-exactness}
 \uses{thm:gex-general-kernel-infinity}
 Let $c:G\to H$ be as in Theorem~\ref{thm:gex-general-kernel-infinity},
 and suppose that $G$ and $H$ are \'etale and that $\ker c$ is KW-exact.
 If $H$ is KW-exact, then $G$ is KW-exact, and every twisted reduced
 algebra of $G$ is exact.
 \end{corollary}
+
 \begin{proof}
 \uses{cor:gex-exactness-equivalences, thm:gex-general-kernel-infinity}
 Since $H^{(0)}$ is open, the kernel is an open \'etale subgroupoid
@@ -1952,24 +1915,8 @@ twice the support radius as propagation. This argument works
 componentwise and needs no metric assigning finite distances
 between different graphs.
 
-\begin{theorem}\label{thm:gex-strong-graphical-limit}
-With the notation of Section~\ref{sec:gex-graphical-convergence}, for some fixed finite $d\geq2$ there are quotients
-$p_n:F_d\to\Gamma_n$ with the following properties:
-\begin{enumerate}
-\item[(i)] each $\Gamma_n$ is hyperbolic;
-\item[(ii)] the marked groups $\Gamma_n$ converge to $F_d$, and
-for every $f\in\mathbb C[F_d]$,
-\[
- \|\lambda_{\Gamma_n}(p_n(f))\|
-       \longrightarrow\|\lambda_{F_d}(f)\|;
-\]
-\item[(iii)] the marked Cayley graphs of $\Gamma_n$ do not have
-uniform property A.
-\end{enumerate}
-\end{theorem}
-
 We first establish the analytic and combinatorial estimates
-which yield the strong convergence in part (ii).
+which yield the strong convergence in part~(ii) of Theorem~\ref{thm:gex-strong-graphical-limit} below.
 
 \subsubsection{Proper labels over one fixed alphabet}\label{sec:gex-proper-labels-over-one-fixed-alphabet}
 
@@ -1981,7 +1928,7 @@ $A=Q-2(q-1)>1$. The set of proper labellings is nonempty:
 successively labelling edges excludes at most $2(q-1)$
 letters at each step.
 
-\begin{lemma}\label{lem:gex-proper-labels}
+\begin{lemma}[{\cite[Lemma~8.2]{LupiniExactness2026}}]\label{lem:gex-proper-labels}
 With the notation of Section~\ref{sec:gex-graphical-convergence}, conditional on any prescribed collection of other edge
 variables, every atom of one unexposed variable has
 probability at most $A^{-1}$. For distinct immersed
@@ -1996,6 +1943,7 @@ with probability tending to one if $0<\lambda<1/2$ and
        2b+2\lambda\log(q-1).
 \end{equation}
 \end{lemma}
+
 \begin{proof}
 Given all other variables, the remaining edge is uniform
 on its legal letters, at least $A$ in number. Conditioning
@@ -2056,7 +2004,7 @@ of the Markovian linearisation of \cite{BordenaveDubail2023}.
 The following constant-clock version records the precise
 resolvent parameter.
 
-\begin{lemma}\label{lem:gex-first-hit}
+\begin{lemma}[{\cite[Lemma~8.3]{LupiniExactness2026}}]\label{lem:gex-first-hit}
 With the notation of Section~\ref{sec:gex-graphical-convergence}, there are nonnegative finite matrices $\mathsf K$ and $F_w$,
 indexed by reduced words $w\in F_d$, such that, with
 $f(w)=\|F_w\|$,
@@ -2070,6 +2018,7 @@ $f(w)=\|F_w\|$,
 \end{gather}
 whenever the displayed concatenation is literally reduced.
 \end{lemma}
+
 \begin{proof}
 Let $R_\mu\geq1$ bound the length of every increment in $\operatorname{supp}\mu$.
 Write each increment in reduced letters and pad it by
@@ -2113,7 +2062,7 @@ the operator norm and the estimate for $B$ from
 Cauchy--Schwarz.
 \end{proof}
 
-\begin{lemma}[Removing conjugating stems]\label{lem:gex-green-rotation}
+\begin{lemma}[Removing conjugating stems {\cite[Lemma~8.4]{LupiniExactness2026}}]\label{lem:gex-green-rotation}
 With the notation of Section~\ref{sec:gex-graphical-convergence}, let $\mathcal W$ be a set of nonempty cyclically reduced
 words closed under cyclic rotation, and let $\mathcal M$
 be the union of their conjugacy classes. If $R$ bounds
@@ -2126,6 +2075,7 @@ the range of $\mu$, then
 In particular this is at most a finite constant depending
 on $\mu,s_0,s$ times $\sum_{w\in\mathcal W}G_{\mu,s_0}(w)$.
 \end{lemma}
+
 \begin{proof}
 Consider an increment tuple $(a_1,\ldots,a_k)$ with
 product $h\in\mathcal M$ and prefixes $x_j$.
@@ -2177,7 +2127,7 @@ We call a nonsingular disk made of these faces a
 \emph{disk packet}. This term will only keep track
 of the blocks in a possibly singular diagram.
 
-\begin{lemma}\label{lem:gex-ownership}
+\begin{lemma}[{\cite[Lemma~8.5]{LupiniExactness2026}}]\label{lem:gex-ownership}
 With the notation of Section~\ref{sec:gex-graphical-convergence}, a disk packet with $F$ faces admits a decomposition of
 its interior edges into oriented seams. Every seam
 is an arc between two faces and has length less than
@@ -2198,6 +2148,7 @@ boundary has positive length and
                   \geq(1-6\lambda)\sum_PL_P.
 \end{equation}
 \end{lemma}
+
 \begin{proof}
 Repeatedly remove a boundary shell with at most three
 current interior arcs. If the residual diagram has cut
@@ -2231,7 +2182,7 @@ $F$ vertices and at most $3F$ edges. We will need an
 exponential count which includes arbitrary cycles and
 multiple contacts in this graph.
 
-\begin{lemma}\label{lem:gex-plane-map-count}
+\begin{lemma}[{\cite[Lemma~8.6]{LupiniExactness2026}}]\label{lem:gex-plane-map-count}
 With the notation of Section~\ref{sec:gex-graphical-convergence}, the oriented plane seam maps with $F$ vertices arising above,
 with a starting incident dart at each nonisolated vertex and
 an ordered pair of exterior corners (possibly equal), admit
@@ -2241,6 +2192,7 @@ and last edges of the rooted outer boundary; its direction
 is also recorded. Lengths and positions along face cycles
 are not part of the map code.
 \end{lemma}
+
 \begin{proof}
 For a connected plane multigraph with $m$ edges and
 $F\geq2$ vertices, choose a spanning tree canonically.
@@ -2313,7 +2265,7 @@ $\Phi_\Theta(u)=\sum_{p\in\mathcal P_\Theta}\widehat J(p;u)$.
 Words are not identified by free reduction. For each
 formal word choose one packet representing it.
 
-\begin{lemma}[Reconstructing a cut packet]\label{lem:gex-packet-reconstruction}
+\begin{lemma}[Reconstructing a cut packet {\cite[Lemma~8.7]{LupiniExactness2026}}]\label{lem:gex-packet-reconstruction}
 \uses{lem:gex-plane-map-count}
 With the notation of Section~\ref{sec:gex-graphical-convergence}, choose one representing disk packet for each
 $p\in\mathcal P_\Theta$. Every term of $\widehat J(p;u)$
@@ -2324,6 +2276,7 @@ determines $p$ and its original weakly ordered cuts, including
 their multiplicities and the distinction between $0$ and $|p|$.
 The number of local cut marks equals the number of original cuts.
 \end{lemma}
+
 \begin{proof}
 \uses{lem:gex-ownership}
 Orient the face boundaries consistently with the plane and
@@ -2394,7 +2347,7 @@ the two linear copies of the root.}\label{fig:gex-packet-root}
 \illustrates{lem:gex-packet-reconstruction}
 \end{figure}
 
-\begin{proposition}[Summation over disk packets]\label{prop:gex-disk-activity}
+\begin{proposition}[Summation over disk packets {\cite[Proposition~8.8]{LupiniExactness2026}}]\label{prop:gex-disk-activity}
 With the notation of Section~\ref{sec:gex-graphical-convergence}, for fixed labels satisfying $C'(\lambda)$, if
 $\eta=C_0t^{-3}Z_\Theta(t,u)<1$, then
 \begin{equation}\label{eq:gex-disk-bound}
@@ -2412,6 +2365,7 @@ $2\sqrt{\sigma t}+2\sigma u<1$, then
 \end{equation}
 The expectation is not conditioned on small cancellation.
 \end{proposition}
+
 \begin{proof}
 \uses{lem:gex-ownership, lem:gex-packet-reconstruction}
 Use the ownership of Lemma~\ref{lem:gex-ownership} and the
@@ -2494,7 +2448,7 @@ labelling has been chosen.
 
 \subsubsection{Singular diagrams and the full normal closure}\label{sec:gex-singular-diagrams-and-the-full-normal-closure}
 
-\begin{lemma}[Existence of contour codes]\label{lem:gex-contour-code}
+\begin{lemma}[Existence of contour codes {\cite[Lemma~8.9]{LupiniExactness2026}}]\label{lem:gex-contour-code}
 With the notation of Section~\ref{sec:gex-graphical-convergence}, every nonempty cyclically reduced word in $N_\Theta$ has a
 finite rooted ordered code whose nodes are disk packets or
 face-free branching vertices. Each non-root branching vertex
@@ -2505,6 +2459,7 @@ weakly ordered positions in its formal boundary interval
 $[0,|p|]$, with $0$ and $|p|$ distinguished. Reading the code
 recovers the original word literally, without free reduction.
 \end{lemma}
+
 \begin{proof}
 Choose the graphical diagram supplied by
 \cite[Lemma 2.13 and its proof]{Gruber2015}: faces lift to simple
@@ -2562,7 +2517,7 @@ packet, respectively. This is exactly the outer contour
 of the original diagram and proves the assertion.
 \end{proof}
 
-\begin{lemma}[Formal packets joined by trees]\label{lem:gex-formal-packets}
+\begin{lemma}[Formal packets joined by trees {\cite[Lemma~8.10]{LupiniExactness2026}}]\label{lem:gex-formal-packets}
 With the notation of Section~\ref{sec:gex-graphical-convergence}, let $\mathcal P$ be any countable set of nonempty formal
 words closed under rotations and inversions. Define
 $\Phi(u)=\sum_{p\in\mathcal P}\widehat J(p;u)$.
@@ -2576,6 +2531,7 @@ $\mathcal P$ have total $G_{\mu,s_0}$ mass at most
 $2\|\mathsf K\|\Phi(u)$. Connections can be arbitrary reduced
 words, including the empty word, and packets may repeat.
 \end{lemma}
+
 \begin{proof}
 Suppress degree-two connecting vertices except the
 root, retaining the entire reduced word on each
@@ -2624,6 +2580,7 @@ been used.
 \end{proof}
 
 \paragraph{A contour code with repeated endpoint cuts.}\label{sec:gex-a-contour-code-with-repeated-endpoint-cuts}
+
 Here is an example of the factors in the preceding recursion.
 Take reduced packet words $p,q_1,\ldots,q_4\in\mathcal P$.
 At $p$, attach three leaf excursions with reduced connection
@@ -2655,7 +2612,7 @@ Choices for which $w$ is not cyclically reduced are simply
 among the extra nonnegative terms in the majorizing code sum;
 no cancellation of this literal reading is used.
 
-\begin{proposition}[Full Green summability]\label{prop:gex-full-green}
+\begin{proposition}[Full Green summability {\cite[Proposition~8.11]{LupiniExactness2026}}]\label{prop:gex-full-green}
 With the notation of Section~\ref{sec:gex-graphical-convergence}, let $\Theta_n$ have degrees at most $q$, girths
 $g_n\to\infty$, and orders $V_n\leq Ce^{bg_n}$.
 Choose one fixed even $Q$ so large that
@@ -2674,6 +2631,7 @@ eventually for each test,
 For each fixed test the contribution from $h\ne e$
 can be made to tend to zero.
 \end{proposition}
+
 \begin{proof}
 \uses{lem:gex-first-hit, prop:gex-disk-activity, lem:gex-contour-code, lem:gex-formal-packets, lem:gex-green-rotation, lem:gex-proper-labels}
 Fix one test, choose $\rho<s_0<s$, and use
@@ -2731,7 +2689,7 @@ form of positivization; compare
 \cite[Section 2.6, Lemma 2.26]{vanHandel2026}.
 It uses rapid decay only for the limiting free group.
 
-\begin{lemma}\label{lem:gex-scalar-positivization}
+\begin{lemma}[{\cite[Lemma~8.12]{LupiniExactness2026}}]\label{lem:gex-scalar-positivization}
 With the notation of Section~\ref{sec:gex-graphical-convergence}, suppose marked quotients $\Gamma_n$ converge to $F_d$
 and, for every symmetric finitely supported probability
 $\mu$ on $F_d$,
@@ -2742,6 +2700,7 @@ $\mu$ on $F_d$,
 Then their regular representations converge strongly
 on every scalar element of $\mathbb C[F_d]$.
 \end{lemma}
+
 \begin{proof}
 For $f$ supported in the word ball of radius $R$,
 let $|f|$ denote coefficientwise absolute value.
@@ -2777,8 +2736,80 @@ Faithfulness of the free regular trace gives
 and hence the required lower limit.
 \end{proof}
 
-\begin{proof}[Proof of Theorem~\ref{thm:gex-strong-graphical-limit}]
-\proves{thm:gex-strong-graphical-limit}
+\begin{lemma}[{\cite[Lemma~9.1]{LupiniExactness2026}}]\label{lem:gex-finite-core}
+With the notation of Section~\ref{sec:gex-graphical-convergence}, a family of simple graphs of uniformly bounded
+degree, whose girths tend to infinity and which
+has uniform property A, eventually contains
+no nonempty finite subgraph of minimum degree
+at least three.
+\end{lemma}
+
+\begin{proof}
+We use the unit-vector formulation of property A
+\cite[Proposition 2.4]{Sako2014}, with uniform constants as justified
+at the start of Section~\ref{sec:gex-graphical-convergence}.
+At edge scale choose
+nonnegative unit vectors $\eta_x$ supported
+in $B_R(x)$, with common $R$, and
+$\|\eta_x-\eta_y\|_2<1/4$ on edges.
+Taking coordinatewise absolute values preserves
+these properties. Choose a graph with girth
+greater than $2R+1$, so every radius-$R$ ball
+is a tree.
+
+Suppose it contains a finite subgraph $F$
+with degrees $d_x\geq3$, and put $D=\sum_{x\in F}d_x$.
+Its normalised adjacency $P$, extended by
+zero outside $F$, has entries
+$1/\sqrt{d_xd_y}$ on its edges.
+It has norm one and fixes the unit vector
+$v(x)=\sqrt{d_x/D}$. For each coordinate
+$z$ put $u_z(x)=v(x)\eta_x(z)$.
+Then $\sum_z\|u_z\|^2=1$, and each $u_z$
+is supported in a forest inside $B_R(z)$.
+
+The compression of $P$ to such a forest has
+norm at most $c=2\sqrt2/3$. To see this,
+root its components and put
+$y_x=|u(x)|/\sqrt{d_x}$. On a parent-child
+edge use
+$2y_xy_w\leq y_x^2/\sqrt2+\sqrt2\,y_w^2$.
+A nonroot vertex has at most $d_x-1$ children,
+so its coefficient, divided by $d_x$, is
+at most $(d_x+1)/(\sqrt2d_x)\leq c$.
+At a root it is at most $1/\sqrt2$.
+Crucially these are the original degrees
+in $F$, not the smaller compressed degrees.
+Thus $\sum_z\langle Pu_z,u_z\rangle\leq c$.
+On the other hand,
+\[
+ \sum_z\langle Pu_z,u_z\rangle
+ =D^{-1}\sum_{(x,y)\in E(F)_{\rm or}}
+                     \langle\eta_y,\eta_x\rangle
+ >1-\frac1{32}=\frac{31}{32}>c.
+\]
+There are $D$ oriented edges. This contradiction
+proves the assertion without an expansion or
+isometric-embedding hypothesis on $F$.
+\end{proof}
+
+\begin{theorem}[{\cite[Theorem~8.1]{LupiniExactness2026}}]\label{thm:gex-strong-graphical-limit}
+With the notation of Section~\ref{sec:gex-graphical-convergence}, for some fixed finite $d\geq2$ there are quotients
+$p_n:F_d\to\Gamma_n$ with the following properties:
+\begin{enumerate}
+\item[(i)] each $\Gamma_n$ is hyperbolic;
+\item[(ii)] the marked groups $\Gamma_n$ converge to $F_d$, and
+for every $f\in\mathbb C[F_d]$,
+\[
+ \|\lambda_{\Gamma_n}(p_n(f))\|
+       \longrightarrow\|\lambda_{F_d}(f)\|;
+\]
+\item[(iii)] the marked Cayley graphs of $\Gamma_n$ do not have
+uniform property A.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
 \uses{prop:gex-full-green, lem:gex-scalar-positivization, lem:gex-finite-core}
 We first specify the finite graphs. Let
 \[
@@ -2864,7 +2895,7 @@ give distinct nonidentity neighbors at the
 image of each vertex. The finite image
 subgraph has minimum degree at least four,
 even if distant vertices fold together.
-Lemma~\ref{lem:gex-finite-core} below excludes
+Lemma~\ref{lem:gex-finite-core} excludes
 uniform property A for such a family with
 girth tending to infinity. This proves (iii).
 \end{proof}
@@ -2889,64 +2920,17 @@ embedded, since paths outside a core can shorten distances.
 The proof therefore uses balls in the ambient graph and retains
 the core's original degrees when compressing its adjacency operator.
 
-\begin{lemma}\label{lem:gex-finite-core}
-With the notation of Section~\ref{sec:gex-graphical-convergence}, a family of simple graphs of uniformly bounded
-degree, whose girths tend to infinity and which
-has uniform property A, eventually contains
-no nonempty finite subgraph of minimum degree
-at least three.
-\end{lemma}
+\begin{theorem}[LogicArtificialis {\cite[Theorem~1.7]{LupiniExactness2026}}]\label{thm:gex-bundle-counterexample}
+\uses{def:gex-exact, def:topological-groupoid}
+There is a second-countable locally compact Hausdorff étale group bundle
+$\mathcal G$ over $\mathbb{N}\cup\{\infty\}$, the one-point compactification of
+$\mathbb{N}$, which is inner exact and whose fibre groups are exact, but for which
+$C_r^*(\mathcal G)$ is not exact. The isolated fibres can be chosen hyperbolic and the
+fibre at infinity a fixed finitely generated free group. In particular, $\mathcal G$
+is not KW-exact \cite[Theorem~1.7]{LupiniExactness2026}.
+\end{theorem}
+
 \begin{proof}
-We use the unit-vector formulation of property A
-\cite[Proposition 2.4]{Sako2014}, with uniform constants as justified
-at the start of Section~\ref{sec:gex-graphical-convergence}.
-At edge scale choose
-nonnegative unit vectors $\eta_x$ supported
-in $B_R(x)$, with common $R$, and
-$\|\eta_x-\eta_y\|_2<1/4$ on edges.
-Taking coordinatewise absolute values preserves
-these properties. Choose a graph with girth
-greater than $2R+1$, so every radius-$R$ ball
-is a tree.
-
-Suppose it contains a finite subgraph $F$
-with degrees $d_x\geq3$, and put $D=\sum_{x\in F}d_x$.
-Its normalised adjacency $P$, extended by
-zero outside $F$, has entries
-$1/\sqrt{d_xd_y}$ on its edges.
-It has norm one and fixes the unit vector
-$v(x)=\sqrt{d_x/D}$. For each coordinate
-$z$ put $u_z(x)=v(x)\eta_x(z)$.
-Then $\sum_z\|u_z\|^2=1$, and each $u_z$
-is supported in a forest inside $B_R(z)$.
-
-The compression of $P$ to such a forest has
-norm at most $c=2\sqrt2/3$. To see this,
-root its components and put
-$y_x=|u(x)|/\sqrt{d_x}$. On a parent-child
-edge use
-$2y_xy_w\leq y_x^2/\sqrt2+\sqrt2\,y_w^2$.
-A nonroot vertex has at most $d_x-1$ children,
-so its coefficient, divided by $d_x$, is
-at most $(d_x+1)/(\sqrt2d_x)\leq c$.
-At a root it is at most $1/\sqrt2$.
-Crucially these are the original degrees
-in $F$, not the smaller compressed degrees.
-Thus $\sum_z\langle Pu_z,u_z\rangle\leq c$.
-On the other hand,
-\[
- \sum_z\langle Pu_z,u_z\rangle
- =D^{-1}\sum_{(x,y)\in E(F)_{\rm or}}
-                     \langle\eta_y,\eta_x\rangle
- >1-\frac1{32}=\frac{31}{32}>c.
-\]
-There are $D$ oriented edges. This contradiction
-proves the assertion without an expansion or
-isometric-embedding hypothesis on $F$.
-\end{proof}
-
-\begin{proof}[Proof of Theorem~\ref{thm:gex-bundle-counterexample}]
-\proves{thm:gex-bundle-counterexample}
 \uses{thm:gex-strong-graphical-limit, prop:gex-exact-range-fiber-A}
 Let $\Gamma_n$ and $p_n:F_d\to\Gamma_n$ be given by
 Theorem~\ref{thm:gex-strong-graphical-limit}, and let
@@ -3035,6 +3019,18 @@ KW-exactness would imply its exactness by
 \cite[Proposition 9.1]{AnantharamanDelaroche2026}, so $\mathcal G$
 is not KW-exact.
 \end{proof}
+
+\emph{Proof summary.} Finite graphs of increasing girth, labelled over one fixed free
+alphabet, give graphical small cancellation presentations of hyperbolic groups
+\cite[Theorem~2.16]{Gruber2015}. Every scalar reduced group-ring norm of these
+groups converges to the norm of the free group: random proper labels make a local
+face activity small, and planar diagram counting with a tree recursion bounds the
+Green functions of all finite-range symmetric walks over the whole normal closure.
+This strong convergence gives inner exactness of the bundle, while finite subgraphs
+of minimum degree three obstruct uniform property~A of the Cayley graphs of the
+fibres, hence exactness of $C^*_{\mathrm{r}}(\mathcal G)$, by a variant of Willett's
+theorem on graphs of large girth \cite[Theorem~1.2]{Willett2011}. The proof is in
+Section~\ref{sec:gex-bundle-example}.
 
 The example answers LaLonde's Question 3 negatively
 already among \'etale group bundles
