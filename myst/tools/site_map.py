@@ -22,12 +22,10 @@ nothing the second time.
     figure fig-NAME is followed by its interactive version, widgets/NAME.mjs,
     when there is one.
   * Every proof is shown under its statement, folded (`:class: dropdown`), so that
-    the statements can be scanned. A proof that the sources give elsewhere (the
-    proof of a reproduced preprint's main result, after the lemmas it uses, or a
-    proof of a main result that the preprint only restates, earlier in the entry)
-    is moved under its statement, and a short note stays where it was (relocate()). A
-    proof cites the statements it uses by link, as everywhere in ModernMath. Each
-    reproduced part opens with its roadmap (widgets/entry-roadmap.mjs).
+    the statements can be scanned. A proof that the sources give elsewhere (a proof
+    that a preprint gives after the lemmas it uses) is moved under its statement, and
+    a short note stays where it was (relocate()). A proof cites the statements it uses
+    by link, as everywhere in ModernMath.
   * The line "% areas-of-modernmath" in index.md becomes the list of the areas of
     MSC2020, the children of the root of the tree of ModernMath (msc/tools/pages.py).
   * The table of contents in myst.yml lists each area's entries by pattern; the
@@ -173,20 +171,6 @@ class Context:
         if len(keys) > LONGEST and label in self.tags:
             shown += f", [and {len(keys) - LONGEST} more]({SITE}/latex/tag/{self.tags[label]}.html)"
         return shown
-
-    def roadmaps(self, stem):
-        """The roadmap of each reproduced part of an entry, by the label of the
-        subsection that opens the part."""
-        out = {}
-        for part in self.src["parts"]:
-            if part["file"] != stem:
-                continue
-            roadmap = site_map.roadmap(self.src, part["label"], "myst")
-            if roadmap:
-                out[part["label"]] = [":::{anywidget} ../widgets/entry-roadmap.mjs",
-                                      json.dumps({"data": roadmap}, ensure_ascii=False),
-                                      ":::", ""]
-        return out
 
     def lean_row(self, label):
         """The formalisations of a statement (formal/), as on the LaTeX site."""
@@ -432,14 +416,6 @@ def annotate(path, ctx):
                     out += ["", ":::{prf:proof}", f":label: {lab}", ":class: dropdown",
                             ":enumerated: false"] + body + [":::"]
         i = end + 1
-    for label, block in ctx.roadmaps(layout.stem_of_myst(path)).items():
-        # After the paragraph that opens the reproduced part: before the next heading
-        # (and the label line above it).
-        head = out.index(f"({myst_label(label)})=")
-        k = next((n for n in range(head + 2, len(out)) if out[n].startswith("## ")), len(out))
-        if re.match(r"^\(.+\)=$", out[k - 1]):
-            k -= 1
-        out[k:k] = block + [""]
     out += ["", DONE]
     path.write_text("\n".join(out))
     if proofs:
