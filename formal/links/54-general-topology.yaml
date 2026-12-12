@@ -188,6 +188,147 @@ thm:baire-locally-compact:
       paragraph of the proof shows.
     checked: 2026-12-10
 
+def:cylinder:
+  - decl: [PiNat.firstDiff, PiNat.cylinder, PiNat.mem_cylinder_iff, PiNat.res, PiNat.cylinder_eq_res]
+    match: definition
+    note: >-
+      firstDiff x y is the least n with x n ≠ y n when x ≠ y, and 0 when x = y;
+      cylinder x n is the set of y with y i = x i for all i < n. For a constant
+      family E n = α, res x n is the list of the first n terms of x, written in
+      reverse order ([x (n-1), ..., x 0]), and cylinder_eq_res describes the
+      cylinder with it.
+    checked: 2026-12-12
+
+prop:cylinders:
+  - decl: [PiNat.cylinder_zero, PiNat.cylinder_anti, PiNat.mem_cylinder_comm, PiNat.mem_cylinder_iff_eq, PiNat.firstDiff_comm, PiNat.mem_cylinder_iff_le_firstDiff, PiNat.min_firstDiff_le, PiNat.isOpen_cylinder, PiNat.isTopologicalBasis_cylinders]
+    match: same
+    note: >-
+      Items (1) to (4) in order. Item (4) asks for a topological space E n with
+      DiscreteTopology for every n.
+    checked: 2026-12-12
+
+def:first-difference-metric:
+  - decl: [PiNat.dist, PiNat.dist_eq_of_ne, PiNat.metricSpace, PiNat.metricSpaceOfDiscreteUniformity, PiNat.metricSpaceNatNat]
+    match: definition
+    note: >-
+      PiNat.dist is (1/2)^firstDiff x y for x ≠ y and 0 for x = y. Neither it nor
+      the metric spaces built from it is a global instance. PiNat.metricSpace
+      keeps the product topology when the E n are discrete, and
+      metricSpaceOfDiscreteUniformity keeps the product uniformity when the E n
+      carry the discrete uniformity; metricSpaceNatNat is the latter on ℕ → ℕ.
+    checked: 2026-12-12
+
+prop:first-difference-metric:
+  - decl: [PiNat.dist_comm, PiNat.dist_triangle_nonarch, PiNat.dist_le_one, PiNat.mem_cylinder_iff_dist_le, PiNat.isOpen_iff_dist, PiNat.completeSpace]
+    match: same
+    note: >-
+      Items (1) to (3) in order. isOpen_iff_dist characterises the open sets of
+      the product topology by the distance, which is the compatibility of item
+      (3); completeSpace is stated for the metric space PiNat.metricSpace.
+    checked: 2026-12-12
+
+prop:lipschitz-cylinders:
+  - decl: [PiNat.lipschitz_with_one_iff_forall_dist_image_le_of_mem_cylinder]
+    match: same
+    note: >-
+      Stated for a map into a pseudometric space, without a metric space
+      structure on the product.
+    checked: 2026-12-12
+
+thm:retraction:
+  - decl: [PiNat.exists_lipschitz_retraction_of_isClosed, PiNat.exists_retraction_of_isClosed, PiNat.exists_retraction_subtype_of_isClosed]
+    match: same
+    note: >-
+      The retraction is a map f of the product into itself with f x = x on the
+      closed set, range f equal to the set and LipschitzWith 1 f; the second
+      declaration gives a continuous map and the third a map onto the subtype.
+      Mathlib's proof sends x outside the set to a point of the set that shares
+      with x a longest possible initial segment (PiNat.longestPrefix), instead of
+      the tree construction followed here.
+    checked: 2026-12-12
+
+def:countable-product-metric:
+  - decl: [PiCountable.dist, PiCountable.dist_eq_tsum, PiCountable.dist_summable, PiCountable.edist]
+    match: definition
+    note: >-
+      Stated for an Encodable index type ι, with encode as the injection into ℕ:
+      dist x y is the sum over i of min ((1/2)^encode i) (dist (x i) (y i)).
+      PiCountable.edist is the same sum for extended distances.
+    checked: 2026-12-12
+
+prop:countable-product-metric:
+  - decl: [PiCountable.metricSpace, PiCountable.pseudoMetricSpace, PiCountable.emetricSpace, PiCountable.min_dist_le_dist_pi, PiCountable.dist_le_dist_pi_of_dist_lt]
+    match: same
+    note: >-
+      Item (1) is PiCountable.metricSpace with the two inequalities. For item (2),
+      the metric space structures are built from PiCountable.pseudoEMetricSpace,
+      whose uniform structure is by construction the product uniformity
+      Pi.uniformSpace, so the metric is compatible with the product topology.
+    checked: 2026-12-12
+
+prop:separating-embedding:
+  - decl: [Metric.PiNatEmbed, Metric.PiNatEmbed.embed, Metric.PiNatEmbed.embed_injective, Metric.PiNatEmbed.metricSpace, Metric.PiNatEmbed.isometry_embed, Metric.PiNatEmbed.continuous_toPiNat, Metric.PiNatEmbed.isHomeomorph_toPiNat, Metric.PiNatEmbed.toPiNatHomeo, Metric.PiNatEmbed.TopologicalSpace.MetrizableSpace.of_countable_separating]
+    match: same
+    note: >-
+      PiNatEmbed X Y f is a copy of X, with toPiNat and ofPiNat the passages back
+      and forth; embed is the map z ↦ (f i z) on it, and metricSpace the metric
+      carried over by embed, for which embed is an isometry. For a compact space,
+      isHomeomorph_toPiNat and toPiNatHomeo say that the identity of X is a
+      homeomorphism onto the copy with this metric, which is item (2). The index
+      type is Encodable.
+    checked: 2026-12-12
+
+def:tree:
+  - decl: [Descriptive.tree, Descriptive.Tree.mem_of_append, Descriptive.Tree.mem_of_prefix]
+    match: definition
+    note: >-
+      Descriptive.tree A is the complete sublattice of Set (List A) of the sets T
+      such that x ++ [a] ∈ T implies x ∈ T; mem_of_prefix is closure under
+      initial segments. Mathlib defines neither the body of a tree nor pruned
+      trees.
+    checked: 2026-12-12
+
+def:tree-operations:
+  - decl: [Descriptive.Tree.subAt, Descriptive.Tree.mem_subAt, Descriptive.Tree.pullSub, Descriptive.Tree.mem_pullSub_short, Descriptive.Tree.mem_pullSub_long]
+    match: definition
+    note: >-
+      subAt T x is the subtree at x and pullSub T x the tree grafted at x, the set
+      of y with y.take x.length an initial segment of x and y.drop x.length ∈ T;
+      mem_pullSub_short and mem_pullSub_long are the description of its elements
+      given after the definition.
+    checked: 2026-12-12
+
+prop:tree-operations:
+  - decl: [Descriptive.tree, Descriptive.Tree.tree_eq_bot, Descriptive.Tree.subAt_nil, Descriptive.Tree.subAt_append, Descriptive.Tree.pullSub_nil, Descriptive.Tree.pullSub_append, Descriptive.Tree.subAt_mono, Descriptive.Tree.pullSub_mono, Descriptive.Tree.subAt_pullSub, Descriptive.Tree.pullSub_subAt, Descriptive.Tree.pullSub_adjunction]
+    match: same
+    note: >-
+      Item (1) is that Descriptive.tree A is a complete sublattice of
+      Set (List A), with tree_eq_bot for the empty tree; items (2) and (3) in
+      order. That subAt and pullSub give trees is built into their definitions.
+    checked: 2026-12-12
+
+thm:hilbert-cube:
+  - decl: [Metric.PiNatEmbed.exists_embedding_to_hilbert_cube, Metric.PiNatEmbed.distDenseSeq]
+    match: partial
+    note: >-
+      The first claim, for a separable metric space X: the embedding is
+      x ↦ (min (dist x (u n)) 1)_n for a dense sequence u, given by distDenseSeq.
+      The characterisation of the Polish spaces as the G-delta subspaces of the
+      Hilbert cube is not part of this declaration.
+    checked: 2026-12-12
+
+thm:baire-space-surjection:
+  - decl: [PolishSpace.exists_nat_nat_continuous_surjective, exists_nat_nat_continuous_surjective_of_completeSpace]
+    match: partial
+    note: >-
+      The continuous surjection of ℕ → ℕ onto a nonempty Polish space, the second
+      claim, through a complete second countable metric space; as in the proof
+      given here, it is a continuous map from a closed set composed with a
+      retraction (PiNat.exists_retraction_subtype_of_isClosed). The map from the
+      closed set is onto but not shown to be injective, so the first claim, with a
+      continuous bijection, is not formalised.
+    checked: 2026-12-12
+
 def:accumulation-point:
   - decl: [AccPt, accPt_iff_nhds, isOpen_singleton_iff_punctured_nhds]
     match: definition
