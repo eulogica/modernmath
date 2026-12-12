@@ -21,8 +21,9 @@ criterion with its canonical models, the ranges that are closed or have
 piecewise-continuous inverses, the phantom lengths of Fr\'echet subspaces, the
 nuclear realisations of the Banach list, the additive classes on a fixed James-space
 sum, the failure of norm closedness in the argument of Banakh, Dobrowolski and
-Plichko, the images of bounded sets, Malicki's questions and the projections of
-ranges in $\ell^2$ are from a preprint of Lupini posted on
+Plichko, the images of bounded sets, Malicki's questions, the projections of ranges
+in $\ell^2$, and the coefficient spaces of Schauder bases with their equivalence
+relations (Section~\ref{sec:cc-schauder}) are from a preprint of Lupini posted on
 Zenodo \cite{LupiniOperatorImages2026}. The paper, in its second arXiv version, and
 the preprints have not been refereed; their results are proved here by their
 arguments.
@@ -3602,3 +3603,397 @@ linear surjection from a Banach space would induce, by the open mapping theorem
 (Corollary~\ref{cor:open-mapping}), an isomorphism of a Banach quotient onto $\mathbb R^{\mathbb N}$, which
 is not normable; apply this to the two coordinate projections of $T$.
 \end{proof}
+
+\subsection{Coefficient spaces of Schauder bases}\label{sec:cc-schauder}
+
+In this subsection Banach spaces are real. For a sequence $(x_n)$ of nonzero vectors
+of a Banach space $X$, put
+\[
+ A_X=\operatorname{coef}(X,(x_n))=\Bigl\{a\in\mathbb R^{\mathbb N}:
+ \sum_na_nx_n\text{ converges in }X\Bigr\},
+\]
+as in Definition~\ref{def:cc-coefficient-space}. By the Cauchy criterion,
+\begin{equation}\label{eq:cc-schauder-cauchy}
+ A_X=\bigcap_{r\geq1}\bigcup_{N\in\mathbb N}\bigcap_{m>n\geq N}
+ \Bigl\{a:\Bigl\|\sum_{i=n+1}^ma_ix_i\Bigr\|\leq2^{-r}\Bigr\}
+ \in\boldsymbol\Pi^0_3(\mathbb R^{\mathbb N}).
+\end{equation}
+Ding asked two questions about these sets \cite[Question~6.3]{Ding2017}. The first is
+answered by Corollary~\ref{cor:cc-coefficient-spaces}, also for coefficient spaces of
+arbitrary sequences of nonzero vectors \cite[Proposition~5.6]{LupiniOperatorImages2026}.
+The second asks whether, for a Schauder basis, $\boldsymbol\Pi^0_3$-completeness of $A_X$
+implies that the equivalence relation $E_{c_0}$ of Definition~\ref{def:ellp} is Borel
+reducible to the coset relation of $A_X$; Theorem~\ref{thm:cc-ding-ii} answers it
+negatively.
+
+\begin{remark}[Coefficient images of filter bases {\cite[Remark~5.7]{LupiniOperatorImages2026}}]\label{rem:cc-filter-coefficient-images}
+\uses{def:cc-frechet-banach, thm:bdp-restrictions}
+Let $X$ be a separable Banach space, $\mathcal F$ a proper filter on $\mathbb N$
+containing the cofinite sets, and $(e_n,e_n^\sharp)$ a filter basis system with
+$e_n^\sharp\in X^*$: every $x\in X$ is the limit along $\mathcal F$ of
+$\sum_{n\leq m}e_n^\sharp(x)e_n$, and the coefficients are unique. The coefficient map
+$x\mapsto(e_n^\sharp(x))_n$ from $X$ to $\mathbb R^{\mathbb N}$ is continuous and
+injective, so its range $A$ is a Banach subspace of $\mathbb R^{\mathbb N}$, and the
+results of this section apply to it; for instance, if $A$ is $\boldsymbol\Delta^0_3$ in
+$\mathbb R^{\mathbb N}$, then $A\in\mathrm D(\boldsymbol\Pi^0_2)(\mathbb R^{\mathbb N})$, by
+Theorem~\ref{thm:bdp-restrictions}(3). Avil\'es, Rosendal, Taylor and Tradacete show
+that the coordinate functionals of a filter basis system are continuous if and only if
+it has a compatible Borel filter \cite[Theorem~1.18]{AvilesRosendalTaylorTradacete2026},
+and relate the complexity of the coefficient image to that of a compatible filter
+\cite[Remark~3.2]{AvilesRosendalTaylorTradacete2026}. The implication above concerns
+$A$ as a subset of $\mathbb R^{\mathbb N}$, not the complexity of $\mathcal F$.
+\end{remark}
+
+\begin{definition}[Schauder equivalence relations {\cite[Section~5.4]{LupiniOperatorImages2026}}]\label{def:cc-schauder-relations}
+\uses{def:schauder-basis, def:ellp, def:borel-reduction}
+For a Schauder basis $(x_n)$ of a Banach space $X$, the equivalence relation
+$E(X,(x_n))$ on $\mathbb R^{\mathbb N}$ is $a\mathrel{E(X,(x_n))}b$ if and only if
+$a-b\in A_X$ \cite{Ding2017}. For a Schauder decomposition $(X_n)_{n\in\mathbb N}$ of a
+separable Banach space $X$, with partial-sum projections $P_m$, the equivalence
+relation $E_{(X_n)}$ on the Polish space $\prod_nX_n$ is $a\mathrel{E_{(X_n)}}b$ if and
+only if $\sum_n(a_n-b_n)$ converges in $X$ \cite[Definition~2.2]{Ding2017}; a
+\emph{successive block sequence} of the decomposition consists of nonzero vectors
+$w_j\in\sum_{n\in I_j}X_n$ for successive finite intervals $I_j$ of $\mathbb N$. These
+are the \emph{Schauder equivalence relations}; two of them are \emph{compatible} if
+some Schauder equivalence relation is Borel reducible to both. For a Banach space $X$,
+let $c(X)$ be the space of norm convergent sequences in $X^{\mathbb N}$, and let
+$E_{\mathrm{conv}}(X)$ be the coset relation of $c(X)$ on $X^{\mathbb N}$
+\cite{DingZheng2025}.
+\end{definition}
+
+\begin{theorem}[Coefficient relations above $E_{c_0}$ {\cite[Theorem~5.8]{LupiniOperatorImages2026}}]\label{thm:cc-schauder-c0-criterion}
+\uses{def:cc-schauder-relations}
+Let $(x_n)$ be a Schauder basis of a Banach space $X$. Then
+$E_{c_0}\leq_BE(X,(x_n))$ if and only if $X$ contains a subspace isomorphic to $c_0$.
+In that case $(x_n)$ has a block basis equivalent to the unit vector basis of $c_0$.
+\end{theorem}
+
+\begin{proof}
+\uses{def:borel-reduction}
+Let $P_m$ be the basis projections and $B=\sup_m\|P_m\|$, so that every interval
+projection has norm at most $2B$. If $(z_k)$ is a sequence of successive finite blocks
+of $(x_n)$, then $\sum_kz_k$ converges if and only if the full series of its
+coefficients converges: one direction follows by taking partial sums at the ends of
+the blocks; for the other, the convergence of $\sum_kz_k$ gives $\|z_k\|\to0$, and every
+partial sum within the $k$th block has norm at most $2B\|z_k\|$.
+
+Suppose that $E_{c_0}\leq_BE(X,(x_n))$, and restrict a reduction to the product of the
+finite dyadic grids $F_n=\{j2^{-n}:0\leq j\leq2^n\}$. The restricted relation contains
+eventual equality, so \cite[Lemma~4.2]{Ding2017} gives an infinite subsequence
+$(n_k)$ and an additive reduction on $\prod_kF_{n_k}$; the coordinates fixed off the
+subsequence cancel in differences. With the observation above, this gives successive
+finite intervals $I_k$ of coordinates and maps
+$h_k\colon F_{n_k}\to\operatorname{span}\{x_i:i\in I_k\}$ such that
+\begin{equation}\label{eq:cc-schauder-additive-blocks}
+ |a_k-b_k|\to0
+ \quad\Longleftrightarrow\quad
+ \sum_k\bigl(h_k(a_k)-h_k(b_k)\bigr)\text{ converges in }X.
+\end{equation}
+For $s,t\in F_{n_k}$ put $v_k(s,t)=h_k(s)-h_k(t)$. We claim that there are $\delta>0$
+and $k_0$ such that
+\begin{equation}\label{eq:cc-schauder-small-increments}
+ \Bigl\|\sum_{k\in F}v_k(s_k,t_k)\Bigr\|\leq1
+\end{equation}
+for every finite set $F$ of integers $k\geq k_0$ and all $s_k,t_k\in F_{n_k}$ with
+$|s_k-t_k|\leq\delta$. Otherwise there are nonempty finite sets $F_j$, $j\geq1$, with
+$\max F_j<\min F_{j+1}$, and pairs with $|s_k-t_k|\leq2^{-j}$ for $k\in F_j$ and
+$\|\sum_{k\in F_j}v_k(s_k,t_k)\|>1$. Setting both source sequences equal to $0$ off
+$\bigcup_jF_j$, their difference tends to $0$, so the series in
+\eqref{eq:cc-schauder-additive-blocks} converges; but its sums over the intervals
+$[\min F_j,\max F_j]$ have norm greater than one, as the other blocks in these
+intervals vanish, contrary to the Cauchy criterion.
+
+Choose a dyadic partition $0=t_0<t_1<\dots<t_M=1$ of mesh at most $\delta$; after
+discarding finitely many indices, its points belong to every $F_{n_k}$. For each $j$,
+\eqref{eq:cc-schauder-small-increments} bounds the finite signed sums of the vectors
+$v_k(t_j,t_{j-1})$, as exchanging the two entries changes the sign, and convexity gives
+the same bound for coefficients in $[-1,1]$. Since
+$z_k=v_k(1,0)=\sum_{j=1}^Mv_k(t_j,t_{j-1})$,
+\begin{equation}\label{eq:cc-schauder-upper-c0}
+ \Bigl\|\sum_ka_kz_k\Bigr\|\leq M\sup_k|a_k|
+ \qquad(a\text{ finitely supported}),
+\end{equation}
+while $\sum_kz_k$ diverges, by \eqref{eq:cc-schauder-additive-blocks} applied to the
+constant sequences $1$ and $0$. So there are $\varepsilon>0$ and successive finite
+intervals $J_j$ of indices with $w_j=\sum_{k\in J_j}z_k$ of norm at least
+$\varepsilon$. These are nonzero successive blocks of $(x_n)$, and
+\eqref{eq:cc-schauder-upper-c0} and the interval projections give
+\begin{equation}\label{eq:cc-schauder-c0-estimates}
+ \frac{\varepsilon}{2B}\sup_j|a_j|
+ \leq\Bigl\|\sum_ja_jw_j\Bigr\|
+ \leq M\sup_j|a_j|
+ \qquad(a\text{ finitely supported}).
+\end{equation}
+Thus $(w_j)$ is equivalent to the unit vector basis of $c_0$.
+
+Conversely, let $U\colon c_0\to X$ be an isomorphism onto its range. The vectors $Ue_n$
+are weakly null. Choose positive numbers $\varepsilon_j$ with
+$\sum_j\varepsilon_j<1/(2\|U^{-1}\|)$, the inverse being taken on $U(c_0)$, and
+choose successively a subsequence $(Ue_{n_j})$ and finite blocks $w_j$ of $(x_n)$ with
+$\|Ue_{n_j}-w_j\|<\varepsilon_j$: each fixed initial projection of $Ue_n$ tends to $0$,
+and the tails of the expansion of each selected vector tend to $0$. By the summable
+error bound, $(w_j)$ is equivalent to the unit vector basis of $c_0$. Write
+$w_j=\sum_{i\in I_j}b_ix_i$, and define the continuous linear map
+$\theta\colon\mathbb R^{\mathbb N}\to\mathbb R^{\mathbb N}$ by $\theta(a)_i=a_jb_i$ for
+$i\in I_j$ and $\theta(a)_i=0$ off $\bigcup_jI_j$. The equivalence of $(w_j)$ with the
+$c_0$ basis and the observation at the start give $a-b\in c_0$ if and only if
+$\theta(a)-\theta(b)\in A_X$, so $\theta$ is a reduction. This implication is also a
+case of \cite[Theorem~1.1]{Ma2017}.
+\end{proof}
+
+\begin{corollary}[Schauder decompositions {\cite[Corollary~5.9]{LupiniOperatorImages2026}}]\label{cor:cc-decomposition-c0}
+\uses{def:cc-schauder-relations}
+For a Schauder decomposition $(X_n)$ of a separable Banach space $X$, the following are
+equivalent:
+\begin{enumerate}
+\item[(i)] $E_{c_0}\leq_BE_{(X_n)}$;
+\item[(ii)] $(X_n)$ has a successive block sequence equivalent to the unit vector basis
+      of $c_0$.
+\end{enumerate}
+If every $X_n$ is finite-dimensional, they are also equivalent to $X$ containing a
+subspace isomorphic to $c_0$. A reduction, when it exists, can be chosen continuous and
+linear.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:cc-schauder-c0-criterion}
+With $B=\sup_m\|P_m\|$, the interval projections have norm at most $2B$, so convergence
+at the ends of successive blocks is equivalent to convergence of the series of the
+decomposition, as in the proof of Theorem~\ref{thm:cc-schauder-c0-criterion}.
+\cite[Lemma~4.2]{Ding2017} applies to Schauder decompositions, so a reduction of
+$E_{c_0}$ gives maps $h_k\colon F_{n_k}\to\sum_{i\in I_k}X_i$ with
+\eqref{eq:cc-schauder-additive-blocks}. The proofs of
+\eqref{eq:cc-schauder-small-increments} and \eqref{eq:cc-schauder-upper-c0} use only
+this equivalence and the linearity of $X$, and grouping the divergent increments gives
+vectors $w_j$ with the estimates \eqref{eq:cc-schauder-c0-estimates}, the lower one
+by the interval projections of the decomposition. Conversely, write a
+$c_0$-equivalent successive block sequence as $w_j=\sum_{i\in I_j}w_{j,i}$ with
+$w_{j,i}\in X_i$; the continuous linear map
+$\theta\colon\mathbb R^{\mathbb N}\to\prod_iX_i$, with $\theta(a)_i=a_jw_{j,i}$ for
+$i\in I_j$ and $0$ off $\bigcup_jI_j$, is a reduction, since $\sum_i\theta(a)_i$
+converges if and only if $a\in c_0$. If the $X_n$ are finite-dimensional and
+$U\colon c_0\to X$ is an isomorphism onto its range, then $\|P_mUe_j\|\to0$ for each
+$m$, as $P_m$ has finite rank and $(Ue_j)$ is weakly null; choosing a subsequence and
+ends of blocks successively gives blocks $w_j$ with
+$\sum_j\|Ue_{n_j}-w_j\|<1/(2\|U^{-1}\|)$, which are equivalent to the $c_0$ basis.
+The converse holds since $c_0$ is spanned by such a block sequence.
+\end{proof}
+
+The hypothesis of finite dimension cannot be dropped. For $X=c_0\oplus\ell^2$, with
+$X_0=c_0$ followed by the one-dimensional coordinate spaces of $\ell^2$, the relation
+$E_{(X_n)}$ ignores the coordinate in $X_0$ and is bireducible with the coset relation
+of $\ell^2$ on $\mathbb R^{\mathbb N}$; all blocks but the first lie in $\ell^2$, so none
+is equivalent to the $c_0$ basis, and $E_{c_0}\not\leq_BE_{(X_n)}$, although $X$
+contains $c_0$.
+
+\begin{corollary}[Compatibility with $E_{c_0}$ {\cite[Corollary~5.10]{LupiniOperatorImages2026}}]\label{cor:cc-schauder-c0-compatible}
+\uses{def:cc-schauder-relations}
+Let $(x_n)$ be a Schauder basis of a Banach space $X$. Then $E(X,(x_n))$ is compatible
+with $E_{c_0}$ if and only if $X$ contains a subspace isomorphic to $c_0$. In particular,
+if $X$ is hereditarily indecomposable, that is, no infinite-dimensional closed subspace
+of $X$ is the direct sum of two infinite-dimensional closed subspaces, then
+$E(X,(x_n))$ is not compatible with $E_{c_0}$.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:cc-schauder-c0-criterion}
+By \cite[Theorem~1.3]{Ma2017}, $E_{c_0}$ is minimal among the Schauder equivalence
+relations: a Schauder relation Borel reducible to $E_{c_0}$ is bireducible with it. So
+$E(X,(x_n))$ and $E_{c_0}$ have a common Schauder lower bound exactly when
+$E_{c_0}\leq_BE(X,(x_n))$, and Theorem~\ref{thm:cc-schauder-c0-criterion} applies. A
+hereditarily indecomposable space contains no copy of $c_0$, which is the direct sum
+of its subspaces of even and of odd coordinates.
+\end{proof}
+
+This answers negatively the case of \cite[Question~6.5]{Ding2017} in which the
+unconditional basis is the unit vector basis of $c_0$; it does not decide the
+compatibility of an arbitrary unconditional basis with a basis of a hereditarily
+indecomposable space.
+
+\begin{corollary}[Strictly below the convergence relation {\cite[Corollary~5.11]{LupiniOperatorImages2026}}]\label{cor:cc-schauder-convergence-strict}
+\uses{def:cc-schauder-relations}
+Let $X\neq\{0\}$ be a Banach space with no subspace isomorphic to $c_0$. For every
+Schauder basis $(x_n)$ of $X$, $E(X,(x_n))<_BE_{\mathrm{conv}}(X)$, and the same holds for
+$E_{(X_n)}$, for every Schauder decomposition $(X_n)$ of $X$.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:cc-schauder-c0-criterion, cor:cc-decomposition-c0}
+The map sending a coefficient sequence to its sequence of partial sums
+$(\sum_{n\leq m}a_nx_n)_m$ is a continuous reduction of $E(X,(x_n))$ to
+$E_{\mathrm{conv}}(X)$. For $x\neq0$, the continuous map
+$(a_n)\mapsto(a_0x,0,a_1x,0,\dots)$ reduces $E_{c_0}$ to $E_{\mathrm{conv}}(X)$: the
+difference of two such interleaved sequences converges exactly when its nonzero terms
+tend to $0$. A reduction in the other direction would give
+$E_{c_0}\leq_BE(X,(x_n))$, contrary to Theorem~\ref{thm:cc-schauder-c0-criterion}. For
+a decomposition, use its partial sums and Corollary~\ref{cor:cc-decomposition-c0}.
+\end{proof}
+
+\begin{proposition}[The parameters with block witnesses are analytic {\cite[Proposition~5.12]{LupiniOperatorImages2026}}]\label{prop:cc-analytic-c0-basis-parameters}
+\uses{def:cc-schauder-relations, def:analytic}
+Consider the normalised basic sequences $(x_n)$ in $C[0,1]$ as a standard Borel subset
+of $C[0,1]^{\mathbb N}$. The set of those $(x_n)$ with
+$E_{c_0}\leq_BE(\overline{\operatorname{span}}\{x_n\},(x_n))$ is analytic.
+\end{proposition}
+
+\begin{proof}
+\uses{thm:cc-schauder-c0-criterion}
+By Theorem~\ref{thm:cc-schauder-c0-criterion}, the condition holds if and only if there
+are successive blocks of $(x_n)$ equivalent to the unit vector basis of $c_0$; by a
+summable perturbation, their coefficients may be taken rational. Such sequences of
+blocks form a standard Borel space of codes. For a fixed code, being successive and
+satisfying, for some integer $C\geq1$,
+\[
+ C^{-1}\max_{j\leq m}|a_j|\leq\Bigl\|\sum_{j\leq m}a_jw_j\Bigr\|\leq C\max_{j\leq m}|a_j|
+ \qquad(m\in\mathbb N,\ a_0,\dots,a_m\in\mathbb Q)
+\]
+is a Borel condition on the basic sequence and the code, and by continuity it extends to
+real coefficients. Projecting along the codes and $C$ gives an analytic set.
+\end{proof}
+
+\begin{definition}[Point of continuity property {\cite[Section~5.4]{LupiniOperatorImages2026}}]\label{def:cc-pcp}
+\uses{def:weak-topology}
+A Banach space has the \emph{point of continuity property} if every nonempty bounded
+weakly closed subset $C$ has a point at which the identity map of $C$ from the weak
+topology to the norm topology is continuous.
+\end{definition}
+
+\begin{lemma}[Completeness from the failure of the point of continuity property {\cite[Lemma~5.13]{LupiniOperatorImages2026}}]\label{lem:cc-schauder-pcp}
+\uses{def:cc-pcp, def:shrinking-basis, def:complete-set}
+Let $(x_n)$ be a shrinking Schauder basis of a Banach space $X$ that fails the point of
+continuity property. Then $\operatorname{coef}(X,(x_n))$ is $\boldsymbol\Pi^0_3$-complete.
+\end{lemma}
+
+\begin{proof}
+\uses{def:complete-set}
+As the basis is shrinking, $X^*$ is the closed span of the coordinate functionals $x_n^*$.
+Give $B_{X^{**}}$ the weak-star topology and identify $X$ with its image in $X^{**}$. The
+map $\widetilde C\colon B_{X^{**}}\to\mathbb R^{\mathbb N}$,
+$\widetilde C(z)=(z(x_n^*))_n$, is continuous, and
+\begin{equation}\label{eq:cc-schauder-bidual-test}
+ \widetilde C^{-1}\bigl(\operatorname{coef}(X,(x_n))\bigr)=B_X:
+\end{equation}
+if the coefficient sequence of $z$ belongs to the coefficient space, there is $x\in X$
+with the same values on all $x_n^*$, whose span is dense in $X^*$, so $z=x$. Let $P$ be
+a $\boldsymbol\Pi^0_3$-complete subset of the Cantor space $K$. By
+\cite[Theorem~1.27(3)]{Banakh2000WeakBalls}, as $X$ fails the point of continuity
+property, there is a continuous embedding $f\colon K\to B_{X^{**}}$ with
+$f^{-1}(B_X)=P$, and by \eqref{eq:cc-schauder-bidual-test}, $\widetilde C\circ f$ reduces $P$
+to the coefficient space, which is $\boldsymbol\Pi^0_3$ by \eqref{eq:cc-schauder-cauchy}.
+\end{proof}
+
+\begin{definition}[The James tree space $JT_\infty$ and its predual {\cite[Section~5.4]{LupiniOperatorImages2026}}]\label{def:cc-jt-infty}
+Let $T=\mathbb N^{<\mathbb N}$, ordered by extension $\preceq$, with the empty sequence
+as root; a \emph{segment} is an interval of a branch of $T$. For finitely supported
+$x\colon T\to\mathbb R$ put
+\begin{equation}\label{eq:cc-jt-infty-norm}
+ \|x\|_{JT_\infty}=\sup\Bigl\{\Bigl(\sum_{j=1}^m\Bigl|\sum_{t\in S_j}x(t)\Bigr|^2\Bigr)^{1/2}:
+ S_1,\dots,S_m\text{ pairwise disjoint finite segments}\Bigr\}.
+\end{equation}
+Let $Z=JT_\infty$ be the completion, $(e_t)_{t\in T}$ its unit vectors, and
+$B_\infty$ the closed span of the coordinate functionals $e_t^*$ in $Z^*$. This is the
+space of \cite{GhoussoubMaurey1985,GhoussoubMaureySchachermayer1987}; see also
+\cite[Section~2.II]{Banakh2000WeakBalls}.
+\end{definition}
+
+\begin{lemma}[The predual of the James tree space {\cite[Lemma~5.14]{LupiniOperatorImages2026}}]\label{lem:cc-jt-infty-predual}
+\uses{def:cc-jt-infty, def:cc-pcp, def:shrinking-basis}
+The coordinate functionals $(e_t^*)$, suitably enumerated, form a normalised shrinking
+Schauder basis of $B_\infty$. The dual of $B_\infty$ is $JT_\infty$, and $B_\infty$
+contains no subspace isomorphic to $c_0$ and fails the point of continuity property.
+\end{lemma}
+
+\begin{proof}
+\uses{thm:open-mapping}
+Code $n\in\mathbb N$ by the binary word $1^n0$ and a finite sequence by the concatenation
+of the codes of its terms; this preserves and reflects the order of extension. Extend
+functions by zero off the coded nodes of the binary tree. The intersection of a binary
+segment with the coded nodes is empty or the image of a segment of $T$, and the binary
+hulls of disjoint segments of $T$ are disjoint: if two hulls meet, their first nodes are
+comparable, and the later one lies in the earlier segment. So the norms
+\eqref{eq:cc-jt-infty-norm} give an isometric embedding of $JT_\infty$ into the binary
+James tree space $JT$. The unit vector basis of $JT$ is normalised, monotone and
+boundedly complete, and $JT$ contains no copy of $\ell^1$
+\cite[Section~3.1 and Theorem~3.7]{ArgyrosGonzalezMotakis2026}. Enumerating $T$ in the
+order induced by the code, the basis $(e_t)$ of $Z$ is a subsequence of that basis, so it
+is normalised, monotone and boundedly complete, and $\ell^1$ does not embed into $Z$.
+
+Let $Y=B_\infty$ and let $P_n$ be the basis projections of $Z$. The restrictions of the
+$P_n^*$ to $Y$ converge pointwise to the identity, so $(e_t^*)$ is a basis of $Y$. The
+subspace $Y$ norms $Z$: a norm-one functional norming $P_nz$, composed with $P_n$, lies
+in $B_Y$ and takes the value $\|P_nz\|$ at $z$. So evaluation embeds $Z$ isometrically
+into $Y^*$. If $F\in Y^*$ and $a_n=F(e_n^*)$, then
+$f(\sum_{i\leq n}a_ie_i)=F(P_n^*f)$ for $f\in B_{Z^*}$, so these partial sums are bounded
+by $\|F\|$; by bounded completeness $z=\sum_ia_ie_i\in Z$, and evaluation at $z$ agrees
+with $F$ on the dense span of the $e_i^*$. Thus $Y^*=Z$, the coordinate functionals of
+$(e_n^*)$ are the $e_n$, and $(e_n^*)$ is shrinking. If $c_0$ embedded into $Y$,
+restriction would give a bounded surjection $Q\colon Z\to\ell^1$; by the open mapping
+theorem (Theorem~\ref{thm:open-mapping}) there is a bounded sequence $(z_n)$ with
+$Qz_n=e_n$, and $a\mapsto\sum_na_nz_n$ would embed $\ell^1$ into $Z$.
+
+Finally, for $t\in T$ put $s_t=\sum_{u\preceq t}e_u^*$ and $S=\{s_t:t\in T\}$. These are
+norm-one segment functionals, at mutual distance at least one, as one sees on a unit
+vector where their chains differ. For the children $t^\frown n$ of a node $t$,
+$s_{t^\frown n}=s_t+e_{t^\frown n}^*\to s_t$ weakly, since for $x\in Y^*=Z$ the
+coefficients $x(t^\frown n)$ tend to $0$, the norm \eqref{eq:cc-jt-infty-norm} dominating
+the norm of $\ell^2(T)$. So $S$ has no weakly isolated points. It is weakly closed: its
+closure in the coordinatewise topology consists of the indicators of finite initial
+chains and of infinite branches, and an element of $Y$, a norm limit of finitely
+supported functionals, has coordinates in $c_0(T)$, so no branch indicator lies in $Y$.
+The bounded weakly closed set $S$ is norm discrete without weakly isolated points, so it
+has no point of continuity from the weak to the norm topology.
+\end{proof}
+
+\begin{theorem}[Ding's second question {\cite[Theorem~5.15]{LupiniOperatorImages2026}}]\label{thm:cc-ding-ii}
+\uses{def:cc-jt-infty, def:cc-schauder-relations, lem:cc-jt-infty-predual, def:complete-set}
+Let $(y_n)$ be the shrinking basis of $B_\infty$ of Lemma~\ref{lem:cc-jt-infty-predual}.
+Then $\operatorname{coef}(B_\infty,(y_n))$ is $\boldsymbol\Pi^0_3$-complete, and
+$E_{c_0}\not\leq_BE(B_\infty,(y_n))$. Consequently, Ding's Question~6.3(II)
+\cite{Ding2017} has a negative answer.
+\end{theorem}
+
+\begin{proof}
+\uses{lem:cc-jt-infty-predual, lem:cc-schauder-pcp, thm:cc-schauder-c0-criterion}
+Lemmas~\ref{lem:cc-jt-infty-predual} and~\ref{lem:cc-schauder-pcp} give the
+completeness. As $B_\infty$ contains no copy of $c_0$,
+Theorem~\ref{thm:cc-schauder-c0-criterion} gives the nonreducibility.
+\end{proof}
+
+Thus the $\boldsymbol\Pi^0_3$-completeness of a coefficient space does not decide whether
+$E_{c_0}$ is Borel reducible to its coset relation. The next proposition restricts the
+possible examples.
+
+\begin{proposition}[Separable bounded partial sums {\cite[Proposition~5.16]{LupiniOperatorImages2026}}]\label{prop:cc-schauder-separable-envelope}
+\uses{def:schauder-basis, def:cc-complexity-class}
+For a Schauder basis $(x_n)$ of a Banach space $X$, let
+\[
+ \widehat A_X=\Bigl\{a\in\mathbb R^{\mathbb N}:\|a\|_{\mathrm{ps}}=
+ \sup_m\Bigl\|\sum_{n\leq m}a_nx_n\Bigr\|<\infty\Bigr\}.
+\]
+If $\widehat A_X$ is separable for the norm $\|\cdot\|_{\mathrm{ps}}$, then
+$A_X\in\mathrm D(\boldsymbol\Pi^0_2)(\mathbb R^{\mathbb N})$. This holds for every Schauder
+basis of a Banach space with separable bidual.
+\end{proposition}
+
+\begin{proof}
+\uses{thm:hahn-banach}
+The space $\widehat A_X$ is a Banach space, and $A_X$ is a closed subspace of it by the
+Cauchy criterion. The closed balls of $\widehat A_X$ are closed in
+$\mathbb R^{\mathbb N}$, being defined by conditions on finite partial sums, so
+$\widehat A_X\in\boldsymbol\Sigma^0_2(\mathbb R^{\mathbb N})$. If $\widehat A_X$ is
+separable, the open set $\widehat A_X\setminus A_X$ is a countable union of closed balls
+contained in it, hence is in $\boldsymbol\Sigma^0_2(\mathbb R^{\mathbb N})$ too, and
+$A_X=\widehat A_X\setminus(\widehat A_X\setminus A_X)$ is in
+$\mathrm D(\boldsymbol\Pi^0_2)(\mathbb R^{\mathbb N})$. For the last assertion, let $W$ be the
+closed span of the $x_n^*$ in $X^*$. A bounded sequence of partial sums defines a
+functional on $W$ by taking limits, which exist by approximation with finite
+combinations of the $x_n^*$; conversely, for $F\in W^*$ and $a_n=F(x_n^*)$, the identity
+$f(\sum_{i\leq n}a_ix_i)=F(P_n^*f)$ for $f\in X^*$ gives
+$\|a\|_{\mathrm{ps}}\leq(\sup_n\|P_n\|)\|F\|$. So $\widehat A_X\cong W^*$. Restriction maps
+$X^{**}$ onto $W^*$ by the Hahn--Banach theorem, so if $X^{**}$ is separable, so is
+$\widehat A_X$.
+\end{proof}
+
+In particular, no Schauder basis of James space has a $\boldsymbol\Pi^0_3$-complete
+coefficient space, while for the basis of Theorem~\ref{thm:cc-ding-ii} the space
+$\widehat A_{B_\infty}$ is not separable.
