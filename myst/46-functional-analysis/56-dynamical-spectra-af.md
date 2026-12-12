@@ -1,5 +1,5 @@
 (sec-dynamical-spectra-af)=
-# Dynamical spectra of AF algebras
+# Dynamical spectra of AF and scattered C*-algebras
 
 The dynamical spectrum of a class of separable unital C*-algebras is the set of
 the dynamical lengths $\ell(A)=(\ell_{\operatorname{aut}}(A),\ell_{\operatorname{Aut}}(A))$
@@ -21,7 +21,16 @@ values come from zero-dimensional incidence systems: suspended along ordinal
 intervals over successor bases, and multiplied along cofinal ordinal blocks over
 limit bases. The section also computes the spectra of the scattered,
 continuous-trace, simple and homogeneous classes, and shows that a calculation on
-finite blocks need not determine the length of their compact wedge. It has not been refereed; its results are proved below by its arguments.
+finite blocks need not determine the length of their compact wedge. The
+computation for scattered algebras, the periodic functional calculus on incidence
+ranges ([](#sec-afs-periodic-functional-calculus)) and the compact endpoint
+of the Cartan spectrum of scattered algebras
+([](#sec-afs-scattered-algebras)) are from a second preprint of
+LogicArtificialis posted on Zenodo {cite}`LupiniScattered2026`: for scattered
+algebras the five coordinates are a common countable successor ordinal, except at
+the zero tuple and at the single tuple $\mathbf S$ of a compact Weyl groupoid with
+isotropy. The preprints have not been refereed; their results are proved below by
+their arguments.
 
 :::{prf:definition} Dynamical spectra
 :label: def-la-afs-spectra
@@ -477,8 +486,11 @@ can be summarised as follows.
   {prf:ref}`prop-afs-lim-prop-relation-tower`.
 - Finite products: Lemma 6.11 of {cite}`LupiniCartanLength2026`;
   {prf:ref}`lem-afs-directsum`.
-- Scattered rigidity and ordinal witnesses: Theorems 1.1
-  and 1.2 of {cite}`LupiniScattered2026`; Theorem 1.1 and Corollary 8.2 of {cite}`LupiniFell2026`.
+- Scattered rigidity and ordinal witnesses:
+  {prf:ref}`thm-gcl-scattered-real-rigidity`,
+  {prf:ref}`prop-afs-scattered-compact-endpoint` and
+  Theorems 1.1 and 1.2 of {cite}`LupiniScattered2026`;
+  Theorem 1.1 and Corollary 8.2 of {cite}`LupiniFell2026`.
 - Geometric decomposition and residual comparison: Theorem 4.28,
   Proposition 4.33 and Corollary 4.37 of {cite}`LupiniCartanLength2026`;
   [](#sec-afs-residual-vanishing) and the preliminary rows of
@@ -620,7 +632,291 @@ $$ (eq-afs-terminalconstant)
 
 The ball is closed in stage $\alpha$, while its gauge $p_{\alpha+1}$
 induces the topology of stage $\alpha+1$. In particular, $p_1$ is
-the gauge of the intrinsic ball closed in $H_0=P$.
+the gauge of the intrinsic ball closed in $H_0=P$. These facts are also
+Lemma 4.1 of {cite}`LupiniScattered2026`.
+
+(sec-afs-periodic-functional-calculus)=
+### Periodic functional calculus on incidence ranges
+
+Composition with a periodic Lipschitz function is continuous at every stage of
+an incidence range, at integer-valued limits. When the potential space is
+countable, this separates the integer-valued fields at the last nontrivial
+stage by a uniform gap, so that adjoining a countable group of integer-valued
+fields to the range does not delay its termination. These results are from a
+preprint of LogicArtificialis on scattered C*-algebras
+{cite}`LupiniScattered2026`.
+
+:::{prf:theorem} Periodic functional calculus, Theorem 4.2 of {cite}`LupiniScattered2026`
+:label: thm-afs-periodic-calculus
+
+Let $K$ be a compact metrizable space, $E$ a topological space and
+$s,t\colon E\to K$ continuous maps, and let $\partial$, $N=\partial C(K,\mathbb R)$,
+$P$, the stages $H_\alpha$, the sets $D_{\alpha,a}$ and $V_\alpha$ and the gauges
+$p_{\alpha+1}$ be as in [](#sec-afs-successor-gauges-for-incidence-ranges).
+Let $\varphi\colon\mathbb R\to\mathbb R$ be a $1$-periodic Lipschitz function with
+Lipschitz constant $\operatorname{Lip}(\varphi)$, let $\alpha<\omega_1$, and let
+$k\in H_\alpha$ be integer-valued.
+
+1. If $f_j\in C(K,\mathbb R)$ and $\partial f_j\to k$ in $H_\alpha$, then
+   $\partial(\varphi\circ f_j)\to0$ in $H_\alpha$.
+2. If $f\in C(K,\mathbb R)$ and $\partial f-k\in V_\alpha$, then
+
+   $$
+      p_{\alpha+1}\bigl(\partial(\varphi\circ f)\bigr)
+      \leq\operatorname{Lip}(\varphi)\,p_{\alpha+1}(\partial f-k).
+   $$
+:::
+
+:::{prf:proof}
+If $\varphi$ is constant, both assertions are trivial, so let
+$\operatorname{Lip}(\varphi)>0$. We show that (1) at a stage $\alpha$ implies (2) at
+$\alpha$, and prove (1) at every stage by induction on $\alpha$.
+
+*Stage zero.* The stage $H_0=P$ carries the uniform norm. For $e\in E$ and
+every integer $m$, periodicity gives
+$|\partial(\varphi\circ f)(e)|=|\varphi(f(s(e)))-\varphi(f(t(e))+m)|
+\leq\operatorname{Lip}(\varphi)\,|\partial f(e)-m|$, so
+
+$$
+ |\partial(\varphi\circ f)(e)|\leq\operatorname{Lip}(\varphi)
+ \operatorname{dist}\bigl(\partial f(e),\mathbb Z\bigr)
+ \leq\operatorname{Lip}(\varphi)\,|\partial f(e)-k(e)|.
+$$
+
+Hence uniform convergence of $\partial f_j$ to $k$ gives uniform convergence of
+$\partial(\varphi\circ f_j)$ to $0$.
+
+*(1) at $\alpha$ implies (2) at $\alpha$.* Let
+$r>p_{\alpha+1}(\partial f-k)$. Then $\partial f-k\in D_{\alpha,a}$ for some $a<r$,
+so it is the limit in $H_\alpha$ of elements of $N$ of norm less than $r$; by the
+definition of the quotient norm, these are $\partial g_l$ with
+$g_l\in C(K,\mathbb R)$ and $\|g_l\|_\infty<r$. Then
+$\partial(f-g_l)=k+(\partial f-k-\partial g_l)\to k$ in $H_\alpha$, and (1) gives
+$\partial(\varphi\circ(f-g_l))\to0$ in $H_\alpha$. Moreover
+$\|\varphi\circ f-\varphi\circ(f-g_l)\|_\infty\leq\operatorname{Lip}(\varphi)r$, so
+$b_l=\partial(\varphi\circ f-\varphi\circ(f-g_l))$ lies in $N$ with
+$\|b_l\|_N\leq\operatorname{Lip}(\varphi)r$, and $b_l\to\partial(\varphi\circ f)$ in
+$H_\alpha$. For every $\delta>0$ this places $\partial(\varphi\circ f)$ in
+$D_{\alpha,\operatorname{Lip}(\varphi)r+\delta}$, so
+$p_{\alpha+1}(\partial(\varphi\circ f))\leq\operatorname{Lip}(\varphi)r$. Letting $r$
+decrease to $p_{\alpha+1}(\partial f-k)$ proves (2).
+
+*Successor stages.* Suppose that (1), hence (2), holds at $\alpha$, and let
+$\partial f_j\to k$ in $H_{\alpha+1}$, with $k\in H_{\alpha+1}$ integer-valued. By
+{prf:ref}`lem-afs-suc-lem-completion`, as recalled in
+[](#sec-afs-successor-gauges-for-incidence-ranges), the canonical topology of
+$H_{\alpha+1}\subseteq V_\alpha$ is given by $p_{\alpha+1}$, so
+$p_{\alpha+1}(\partial f_j-k)\to0$. Since $k\in H_\alpha$, (2) at $\alpha$ gives
+$p_{\alpha+1}(\partial(\varphi\circ f_j))\to0$, that is, $\partial(\varphi\circ f_j)\to0$
+in $H_{\alpha+1}$.
+
+*Limit stages.* Let $\lambda$ be a countable limit ordinal and suppose that (1)
+holds at every $\beta<\lambda$. If $\partial f_j\to k$ in $H_\lambda$, then
+$\partial f_j\to k$ in every $H_\beta$, $\beta<\lambda$, since the inclusions are
+continuous; so $\partial(\varphi\circ f_j)\to0$ in every $H_\beta$, hence in the
+projective-limit topology of $H_\lambda$
+([](#sec-afs-polish-covers-and-the-scale)).
+:::
+
+:::{prf:theorem} A uniform gap for integral classes, Theorem 4.3 of {cite}`LupiniScattered2026`
+:label: thm-afs-integral-gap
+
+Let $K$, $E$, $s$, $t$, $N$, $P$, $H_\alpha$, $V_\alpha$ and $p_{\alpha+1}$ be as in
+{prf:ref}`thm-afs-periodic-calculus`, and suppose moreover that $K$ is countable.
+Let $\alpha<\omega_1$ be such that $H_{\alpha+1}=N$, and let $C\geq1$ satisfy
+{eq}`eq-afs-terminalconstant`. Put
+
+$$
+ \Lambda_\alpha=H_\alpha\cap C_b(E,\mathbb Z),\qquad L_\alpha=N+\Lambda_\alpha,
+$$
+
+and let $\bar p$ be the quotient norm on $V_\alpha/N$ induced by $p_{\alpha+1}$. Then
+every nonzero element of $(L_\alpha\cap V_\alpha)/N$ has $\bar p$-norm at least
+$1/(32C)$. In particular, $(L_\alpha\cap V_\alpha)/N$ is closed in $V_\alpha/N$.
+:::
+
+:::{prf:proof}
+The subspace $N$ is closed in $(V_\alpha,p_{\alpha+1})$, being equal to
+$H_{\alpha+1}$, the closure of $N$ there; so $\bar p$ is a norm.
+
+*Invariant functions.* The kernel $I=\ker\partial$ consists of the
+$f\in C(K,\mathbb R)$ with $f\circ s=f\circ t$; it is closed under products and
+contains the constants, so $I+iI$ is a unital C*-subalgebra of $C(K)$. By the
+Gelfand–Naimark theorem ({prf:ref}`thm-commutative-gelfand-naimark`),
+$I+iI=\{g\circ q:g\in C(Y)\}$ for a continuous surjection $q\colon K\to Y$ onto a
+compact metrizable space $Y$, which is countable as $K$ is. A countable compact
+metrizable space is zero-dimensional: if $f\colon Y\to[0,1]$ is continuous, $f(y)=0$
+and $f=1$ off an open set $W$, then for $c\in(0,1)\setminus f(Y)$ the set
+$\{f<c\}$ is clopen, contains $y$ and lies in $W$. Consequently every continuous
+$v\colon K\to\mathbb T$ with $v\circ s=v\circ t$ is $e^{2\pi ih}$ for some $h\in I$:
+write $v=w\circ q$ with $w\in C(Y,\mathbb T)$, cover $Y$ by finitely many open sets on
+each of which $w$ takes values in an arc of length less than $2\pi$, refine to a
+finite clopen partition, and choose a continuous branch of $\log w/(2\pi i)$ on
+each piece.
+
+*The gap.* Every class in $(L_\alpha\cap V_\alpha)/N$ has a representative
+$k\in\Lambda_\alpha\cap V_\alpha$: if $n+k\in V_\alpha$ with $n\in N$ and
+$k\in\Lambda_\alpha$, then $k\in V_\alpha$, as $N\subseteq V_\alpha$. Suppose that
+$\bar p(k+N)<\eta<1/(32C)$. Choose $f\in C(K,\mathbb R)$ with
+$p_{\alpha+1}(k-\partial f)<\eta$. {prf:ref}`thm-afs-periodic-calculus`(2), applied
+to the functions $t\mapsto\cos(2\pi t)$ and $t\mapsto\sin(2\pi t)$, which have
+Lipschitz constant $2\pi$, gives
+
+$$
+ p_{\alpha+1}\bigl(\partial\cos(2\pi f)\bigr)\leq2\pi\eta,\qquad
+ p_{\alpha+1}\bigl(\partial\sin(2\pi f)\bigr)\leq2\pi\eta.
+$$
+
+By {eq}`eq-afs-terminalconstant` the quotient norms of these coboundaries are at
+most $2\pi C\eta$, so there are $a,b\in I$ with
+$\|a-\cos(2\pi f)\|_\infty<3\pi C\eta$ and $\|b-\sin(2\pi f)\|_\infty<3\pi C\eta$.
+Put $u=e^{2\pi if}$, $w=a+ib$ and $\eta'=3\sqrt2\pi C\eta$; then $\eta'<\tfrac12$
+and $\|w-u\|_\infty<\eta'$. Thus $w$ has no zero, and $v=w/|w|$ satisfies
+$v\circ s=v\circ t$ and
+
+$$
+ \|v-u\|_\infty\leq\bigl\||w|-1\bigr\|_\infty+\|w-u\|_\infty\leq2\|w-u\|_\infty<2\eta'.
+$$
+
+Write $v=e^{2\pi ih}$ with $h\in I$. Then $\|e^{2\pi i(f-h)}-1\|_\infty<2\eta'<1$.
+Since $|e^{2\pi i\theta}-1|=2|\sin\pi\theta|$, every value of $f-h$ lies within
+$\tfrac16$ of an integer, so rounding to the nearest integer defines a continuous
+integer-valued function $j$ on $K$; and as $|e^{2\pi i\theta}-1|\geq4|\theta|$ for
+$|\theta|\leq\tfrac12$, we get $\|f-h-j\|_\infty<\eta'/2<7C\eta$. Since
+$\partial h=0$, $\|x\|_\infty\leq2p_{\alpha+1}(x)$ on $V_\alpha$ and
+$\|\partial g\|_\infty\leq2\|g\|_\infty$,
+
+$$
+ \|k-\partial j\|_\infty\leq\|k-\partial f\|_\infty+\|\partial(f-h-j)\|_\infty
+ <2\eta+14C\eta\leq16C\eta<1.
+$$
+
+The field $k-\partial j$ is integer-valued, so it vanishes and $k\in N$. Hence every
+nonzero class has norm at least $1/(32C)$. A subgroup of a normed group with such a
+gap is closed, since its convergent sequences are eventually constant.
+:::
+
+:::{prf:corollary} Corollary 4.4 of {cite}`LupiniScattered2026`
+:label: cor-afs-integral-internal
+
+In the setting of {prf:ref}`thm-afs-integral-gap`, give $L_\alpha$ the quotient
+topology of $N\times\Lambda_\alpha$ under addition, with $\Lambda_\alpha$ discrete.
+Then $L_\alpha$ is a Polish subgroup of $H_\alpha$ and
+$s_1^{L_\alpha}(H_\alpha)=L_\alpha$; in particular
+$\ell_{\mathrm{Ph}}(H_\alpha/L_\alpha)\leq1$.
+:::
+
+:::{prf:proof}
+Distinct integer-valued functions are at uniform distance at least $1$, so the
+subset $\Lambda_\alpha$ of the separable metric space $P$ is countable. The
+addition map $N\times\Lambda_\alpha\to L_\alpha$ is a continuous homomorphism from
+a Polish group onto $L_\alpha$, whose kernel is closed, being the preimage of $0$
+under the continuous map into $C_b(E,\mathbb R)$; so $L_\alpha$ is a Polish group,
+continuously included in $H_\alpha$. The quotient map is open, so $N$ is an open
+subgroup of $L_\alpha$, and its subspace topology is its own. Hence the open balls
+$B_N(r)$, $r>0$, form a neighbourhood base of $0$ in $L_\alpha$, and the
+first-stage formula {eq}`eq-afs-solecki` gives
+
+$$
+ s_1^{L_\alpha}(H_\alpha)=\bigcap_{r>0}\bigl(L_\alpha+D_{\alpha,r}\bigr).
+$$
+
+Let $x$ belong to the right-hand side. Write $x=l+a$ with $l\in L_\alpha$ and
+$a\in D_{\alpha,1}\subseteq V_\alpha$, and, for each $r>0$, $x=l_r+a_r$ with
+$l_r\in L_\alpha$ and $a_r\in D_{\alpha,r}$. Then $c_r=l_r-l=a-a_r$ lies in
+$L_\alpha\cap V_\alpha$, and $\bar p\bigl((a-c_r)+N\bigr)\leq p_{\alpha+1}(a_r)\leq r$.
+For $r,r'<1/(64C)$ the class of $c_r-c_{r'}$ has norm less than $1/(32C)$, so it
+vanishes by {prf:ref}`thm-afs-integral-gap`. Hence the classes $c_r+N$ are
+equal for small $r$, and their common value is $a+N$. Thus $a\in c_r+N\subseteq
+L_\alpha$ and $x\in L_\alpha$. The reverse inclusion is immediate.
+:::
+
+:::{prf:lemma} Lemma 4.5 of {cite}`LupiniScattered2026`
+:label: lem-afs-open-closure
+
+Let $F$ be an abelian Polish group and let $N\subseteq L$ be Polish subgroups of $F$
+such that $N$ is an open subgroup of $L$ whose Polish topology is its subspace
+topology from $L$. For every countable ordinal $\beta$, the stage $s_\beta^N(F)$ is
+the closure of $N$ in $s_\beta^L(F)$, and its canonical topology is its subspace
+topology from $s_\beta^L(F)$.
+:::
+
+:::{prf:proof}
+Write $H_\beta=s_\beta^N(F)$ and $S_\beta=s_\beta^L(F)$. We use the first-stage formula
+{eq}`eq-afs-solecki` and Solecki's description of the canonical topology of a first
+stage: the sets $\overline U^{\,H}\cap s_1^N(H)$, for $U$ ranging over the
+neighbourhoods of the identity in $N$, form a neighbourhood base of the identity in
+$s_1^N(H)$ (proof of Lemma 2.3 of {cite}`Solecki1999`). At a limit stage, the stage is
+the intersection of the earlier ones with the projective-limit topology
+(Theorem 2.1 and its proof of {cite}`Solecki1999`).
+
+For $\beta=0$, $H_0=\overline N^{\,F}$ is the closure of $N$ in
+$S_0=\overline L^{\,F}$, and both carry their subspace topologies from $F$.
+
+Suppose that the assertion holds at $\beta$. Choose a decreasing base $(U_j)$ of
+symmetric neighbourhoods of the identity in $N$; as $N$ is open in $L$ with its own
+topology, it is also a base of neighbourhoods of the identity in $L$. Since $H_\beta$
+is closed in $S_\beta$ and carries the subspace topology,
+$D_j=\overline{U_j}^{\,S_\beta}=\overline{U_j}^{\,H_\beta}$, and
+
+$$
+ S_{\beta+1}=\bigcap_j(L+D_j),\qquad H_{\beta+1}=\bigcap_j(N+D_j)\subseteq S_{\beta+1}.
+$$
+
+The sets $D_j\cap S_{\beta+1}$ form a neighbourhood base of the identity in
+$S_{\beta+1}$. So $x\in S_{\beta+1}$ lies in the closure of $N$ there if and only if,
+for every $j$, some $n\in N$ satisfies $x-n\in D_j$ (the $D_j$ are symmetric), that
+is, if and only if $x\in H_{\beta+1}$. The traces on $H_{\beta+1}$ of these
+neighbourhoods are the sets $D_j\cap H_{\beta+1}$, which form a neighbourhood base of
+the identity for the canonical topology of $H_{\beta+1}$.
+
+Let $\lambda$ be a countable limit ordinal and suppose that the assertion holds below
+$\lambda$. Then $H_\lambda=\bigcap_{\beta<\lambda}H_\beta=S_\lambda\cap\bigcap_\beta H_\beta$
+is closed in $S_\lambda$, whose projective-limit topology induces on $H_\lambda$ the
+projective limit of the subspace topologies of the $H_\beta$, that is, the canonical
+topology of $H_\lambda$. As $N$ is dense in $H_\lambda$, $H_\lambda$ is the closure of $N$
+in $S_\lambda$.
+:::
+
+:::{prf:theorem} Saturated termination, Theorem 4.6 of {cite}`LupiniScattered2026`
+:label: thm-afs-saturated-termination
+
+Let $K$, $E$, $s$, $t$, $N$, $P$ and $H_\alpha$ be as in
+{prf:ref}`thm-afs-integral-gap`, with $K$ countable. Let $F$ be an additive
+subgroup of $C_b(E,\mathbb R)$ that contains $N$ and is Polish for the uniform metric,
+and let $\Lambda\subseteq F$ be a countable subgroup of integer-valued functions such
+that $L=N+\Lambda$ is dense in $F$; give $L$ the quotient topology of
+$N\times\Lambda$ under addition, with $\Lambda$ discrete. If $H_{\gamma+1}=N$ for a
+countable ordinal $\gamma$, then
+
+$$
+ s_{\gamma+1}^L(F)=L.
+$$
+:::
+
+:::{prf:proof}
+As in the proof of {prf:ref}`cor-afs-integral-internal`, $L$ is a Polish group,
+continuously included in $F$, in which $N$ is an open subgroup carrying its own
+topology. The group $F$ is complete, hence closed in $C_b(E,\mathbb R)$, so it
+contains $P$, and the closure of $N$ in $F$ is $P$; hence $s_\beta^N(F)=H_\beta$ for
+every $\beta$, with the same canonical topologies. Put $S=s_\gamma^L(F)$. By
+{prf:ref}`lem-afs-open-closure`, $H_\gamma$ is closed in $S$ and carries the subspace
+topology, so $\overline{B_N(r)}^{\,S}=D_{\gamma,r}$ for $r>0$. The balls
+$B_N(r)$ form a neighbourhood base of $0$ in $L$, so {eq}`eq-afs-solecki` gives
+
+$$
+ s_{\gamma+1}^L(F)=s_1^L(S)=\bigcap_{r>0}\bigl(L+D_{\gamma,r}\bigr).
+$$
+
+Let $x$ belong to the right-hand side, and write $x=l+a=l_r+a_r$ with $l,l_r\in L$,
+$a\in D_{\gamma,1}$ and $a_r\in D_{\gamma,r}$. Then $c_r=l_r-l=a-a_r$ lies in
+$L\cap V_\gamma$. Writing $c_r=n+\mu$ with $n\in N$ and $\mu\in\Lambda$, we get
+$\mu=c_r-n\in V_\gamma\subseteq H_\gamma$, so $\mu\in\Lambda_\gamma$ and
+$c_r\in L_\gamma\cap V_\gamma$, in the notation of {prf:ref}`thm-afs-integral-gap`.
+As $\bar p((a-c_r)+N)\leq r$, the gap of that theorem makes the classes $c_r+N$ equal
+for $r<1/(64C)$, and equal to $a+N$. Hence $a\in c_r+N\subseteq L$ and $x\in L$. The
+reverse inclusion is immediate.
+:::
 
 (sec-afs-an-exact-test-for-a-limit-half-step)=
 ### An exact test for a limit half-step
@@ -837,7 +1133,9 @@ $\eta$ is a bijection $G_y\to G_x$ and
 $c(\gamma\eta)=c(\gamma)+c(\eta)$. Hence
 $f(x)=f(y)+c(\eta)$, so, for the convention
 $\partial f(\eta)=f(r\eta)-f(s\eta)$ used here, $c=-\partial f$.
-Thus all real cocycles are coboundaries.
+Thus all real cocycles are coboundaries. For zero-dimensional unit spaces the
+same argument, with clopen sets in place of the functions $f_j$, is
+Proposition 6.1 of {cite}`LupiniScattered2026`.
 :::
 
 :::{prf:lemma} Compact groupoids with AF twisted algebras, Lemma 4.2 of {cite}`LupiniAFSpectra2026`
@@ -983,7 +1281,9 @@ compact open bisections. If $N_0$ were closed in $P$, this
 quotient would be a countable Polish group, hence discrete.
 But the nonidentity classes of $\operatorname{Ad}(u_n)$ converge to its
 identity. This contradiction proves $N_0$ is not closed,
-or equivalently $p>0$.
+or equivalently $p>0$. For scattered unit spaces the argument is
+Proposition 6.2 of {cite}`LupiniScattered2026`, where the free units $y_n$ can be
+chosen isolated, with pairwise distinct finite orbits.
 :::
 
 :::{prf:proposition} The additional low tuple is excluded in AF algebras, Proposition 4.5 of {cite}`LupiniAFSpectra2026`
@@ -1708,6 +2008,121 @@ comparison $\rho\leq\tau$ gives the converse. The argument uses the
 given twist throughout and assumes no residual principality.
 :::
 
+(sec-afs-scattered-algebras)=
+### Scattered algebras
+
+For scattered algebras the dynamical spectra are those of the scattered row of
+{prf:ref}`thm-afs-structural-spectra`. The results of this subsection are from a
+preprint of LogicArtificialis on scattered C*-algebras {cite}`LupiniScattered2026`:
+the real rigidity of groupoids with compact scattered unit space
+({prf:ref}`thm-gcl-scattered-real-rigidity`) leaves only ordinal derivation
+lengths, and the compact Weyl groupoids give the bottom of the Cartan spectrum.
+
+:::{prf:lemma} Lemma 5.1 of {cite}`Lin1989` and Theorem 2.2 of {cite}`HidaKoszmider2020`
+:label: lem-afs-scattered-basics
+
+Let $A$ be a separable unital scattered C*-algebra.
+
+1. $A$ is AF and of type I.
+2. Every C*-subalgebra of $A$ containing its unit is scattered.
+3. If $D$ is an abelian C*-subalgebra of $A$ containing its unit, in particular a
+   Cartan subalgebra, then $D\cong C(X)$ for a compact metrizable space $X$ that is
+   scattered, countable and zero-dimensional.
+:::
+
+:::{prf:proof}
+(1) Every scattered C*-algebra is AF in the local sense: for every
+$\varepsilon>0$ and $a_1,\ldots,a_n\in A$ there is a finite-dimensional
+C*-subalgebra $B$ of $A$ with $\operatorname{dist}(a_i,B)<\varepsilon$ for all $i$
+(Lemma 5.1 of {cite}`Lin1989`). As $A$ is separable, it is AF by
+{prf:ref}`thm-af-local`. It is of type I by {prf:ref}`thm-scattered-cstar`.
+
+(2) A C*-algebra is scattered if and only if every self-adjoint element has
+countable spectrum (Theorem 2.2 of {cite}`HidaKoszmider2020`). If $B$ is a C*-subalgebra
+of $A$ containing its unit, the spectrum of a self-adjoint element of $B$ is the
+same in $B$ and in $A$ ({prf:ref}`cor-spectral-permanence`), so it is
+countable, and $B$ is scattered.
+
+(3) By the Gelfand–Naimark theorem ({prf:ref}`thm-commutative-gelfand-naimark`),
+$D\cong C(X)$ with $X$ compact Hausdorff, and $X$ is metrizable because $D$ is
+separable. By (2) $D$ is scattered, hence so is $X$
+({prf:ref}`thm-scattered-cstar`). By
+{prf:ref}`thm-cantor-bendixson-second-countable`, $X=V\cup D_0$ with $V$
+countable and $D_0$ perfect; since every nonempty closed subset of $X$ has an
+isolated point, $D_0=\varnothing$ and $X$ is countable. Finally $X$ is
+zero-dimensional: if $x\in W$ with $W$ open, choose a continuous
+$f\colon X\to[0,1]$ with $f(x)=0$ and $f=1$ off $W$, and $c\in(0,1)\setminus f(X)$;
+then $\{f<c\}$ is a clopen neighbourhood of $x$ contained in $W$.
+:::
+
+:::{prf:corollary} Corollary 3.4 of {cite}`LupiniScattered2026`
+:label: cor-afs-scattered-derivation-length
+
+If $A$ is a separable unital scattered C*-algebra, then $d(A)$ is $0$ or a
+countable successor ordinal.
+:::
+
+:::{prf:proof}
+By {prf:ref}`lem-afs-scattered-basics`(1), $A$ is a unital AF algebra, so it has a
+standard AF diagonal $D$ ({prf:ref}`def-standard-af-diagonal`), which is a
+C*-diagonal ({prf:ref}`prop-standard-af-diagonal`). Let $G$ be the Weyl
+groupoid of $(A,D)$. {prf:ref}`cor-afs-rt-cor-comparison` gives
+$d(A)=\rho(G)$, and $\rho(G)$ is the bounded-real cohomological length
+$\ell^1_{\mathrm b}(G;\mathbb R)$ of
+{prf:ref}`def-la-bounded-cohomological-length`. The groupoid $G$ is
+second-countable, locally compact, Hausdorff and étale, so it is a locally
+compact Polish groupoid, and its unit space, the spectrum of $D$, is compact and
+scattered by {prf:ref}`lem-afs-scattered-basics`(3). By
+{prf:ref}`thm-gcl-scattered-real-rigidity`, $\rho(G)$ is $0$ or a countable
+successor ordinal.
+:::
+
+:::{prf:proposition} The compact endpoint, Proposition 6.3 of {cite}`LupiniScattered2026`
+:label: prop-afs-scattered-compact-endpoint
+
+Let $(A,D)$ be a separable unital Cartan pair with $A$ scattered, with Weyl groupoid
+$G$, and put $r(G)=\ell^1(G;\mathbb R)$. The following are equivalent:
+
+1. $G$ is compact;
+2. $r(G)=0$;
+3. $\tau(G)=0$;
+4. $\rho(G)=0$.
+
+When they hold, $\ell(A,D)=\Delta_5(0)$ if $G$ is principal and
+$\ell(A,D)=\mathbf S$ otherwise.
+:::
+
+:::{prf:proof}
+By {prf:ref}`lem-afs-scattered-basics`(3), the unit space $X$ of $G$ is compact,
+countable and zero-dimensional; $G$ is effective
+([](#sec-afs-the-five-cartan-coordinates)). {prf:ref}`lem-afs-compact`
+gives the equivalence of (1) and (2), and {prf:ref}`prop-afs-inputs`(iv) that
+of (2) and (3). By {prf:ref}`prop-afs-inputs`(iii), $\rho(G)\leq\tau(G)$, so
+(3) implies (4). Conversely, if $\rho(G)=0$, then $\tau(G)\in\{0,\tfrac12\}$ by
+{prf:ref}`thm-la-gcl-value-pairs`, since the source map of an étale groupoid
+is open; and $\tau(G)=r(G)$ by {prf:ref}`thm-la-gcl-coefficients`, which is $0$
+or a successor ordinal by {prf:ref}`thm-gcl-scattered-real-rigidity`. Hence
+$\tau(G)=0$.
+
+Suppose now that these conditions hold. By {prf:ref}`prop-afs-inputs`(ii),
+$\rho=d$ or $(\rho,d)=(0,1)$, so $d(A)\in\{0,1\}$. If $d(A)=0$, then $q(A)=0$ by
+{prf:ref}`cor-dal-type-i-zero`, since $A$ is of type I
+({prf:ref}`lem-afs-scattered-basics`(1)); if $d(A)=1$, then $q(A)=1$ by
+{prf:ref}`prop-afs-inputs`(i). As $\rho\leq\tau\leq p\leq q$, every coordinate is
+at most $1$, so by {prf:ref}`prop-afs-inputs`(iv) the tuple is one of
+$\Delta_5(0)$, $\mathbf H$, $\mathbf S$, $\mathbf J$, $\Delta_5(1)$ and $\mathbf T$;
+since $\rho=\tau=0$, it is $\Delta_5(0)$, $\mathbf S$ or $\mathbf T$, and $\mathbf T$
+is excluded by {prf:ref}`prop-afs-lowexclude`, $A$ being AF. If $G$ is
+principal, $D$ is a C*-diagonal ({prf:ref}`prop-cstar-diagonal`), and
+{prf:ref}`cor-afs-rt-cor-comparison` leaves only $\Delta_5(0)$. If $G$ is not
+principal, {prf:ref}`lem-afs-normalizers`, applied to the compact effective étale
+groupoid $G$ with zero-dimensional unit space and the twist of $(A,D)$, gives
+$p(A;D)>0$, so the tuple is $\mathbf S$.
+:::
+
+(sec-afs-the-structural-spectra)=
+### The structural spectra
+
 :::{prf:theorem} Structural spectra, Theorem 5.11 of {cite}`LupiniAFSpectra2026`
 :label: thm-afs-structural-spectra
 
@@ -1787,10 +2202,21 @@ condition. The countable reflection model is AF. Adding a matrix
 summand with its coordinate diagonal gives any prescribed largest
 dimension $n\geq2$ without changing a listed value.
 
-The scattered row follows from the independent rigidity proof in
-Theorems 1.1 and 1.2 of {cite}`LupiniScattered2026`; its positive ordinal values
-have scattered $2$-subhomogeneous Fell AF realisations by
-Theorem 1.1 and Corollary 8.2 of {cite}`LupiniFell2026`.
+The scattered row is Theorems 1.1 and 1.2 of {cite}`LupiniScattered2026`, by the
+following argument. Let $A$ be a separable unital scattered C*-algebra. By
+{prf:ref}`cor-afs-scattered-derivation-length`, $d(A)$ is $0$ or a successor
+ordinal. If $d(A)=0$, then $q(A)=0$ by {prf:ref}`cor-dal-type-i-zero`, as $A$
+is of type I ({prf:ref}`lem-afs-scattered-basics`); if $d(A)>0$, then
+$q(A)=d(A)$ by {prf:ref}`prop-afs-inputs`(i). For a Cartan subalgebra $D$ of
+$A$, {prf:ref}`cor-afs-scattered-trichotomy` gives
+$\ell(A,D)\in\{\Delta_5(0),\mathbf S\}\cup\Delta_5(O)$, where $\mathbf S$ occurs only
+when the Weyl groupoid is not principal, that is, when $D$ is not a C*-diagonal
+({prf:ref}`prop-cstar-diagonal`). A matrix algebra with its diagonal realises
+$(0,0)$ and $\Delta_5(0)$ ({prf:ref}`ex-afs-car`); {prf:ref}`ex-afs-reflection`
+realises $\mathbf S$ with a scattered algebra; and {prf:ref}`prop-afs-realize`
+and {prf:ref}`cor-afs-scattered-successor-pairs` realise $\Delta_2(O)$ and
+$\Delta_5(O)$ by scattered $2$-subhomogeneous Fell AF algebras, with standard AF
+diagonals, which are C*-diagonals.
 For simple unital algebras, Sakai's theorem gives $d=0$ (Theorem, p. 205 of {cite}`Sakai1968`); see also Theorem 8.1 of {cite}`LupiniDerivationLength2026`.
 By Theorems 8.3 and 8.4 of {cite}`LupiniDerivationLength2026`, $q=0$ exactly in the
 continuous-trace case, and $q=\tfrac12$ otherwise. A simple unital
@@ -1847,6 +2273,65 @@ finite-dimensional witnesses, and $\mathbb C$ supplies the commutative
 witness.
 :::
 
+:::{prf:corollary} Geometric trichotomy, Corollary 7.4 of {cite}`LupiniScattered2026`
+:label: cor-afs-scattered-trichotomy
+
+Let $(A,D)$ be a separable unital Cartan pair with $A$ scattered, and let $G$ be its
+Weyl groupoid. Exactly one of the following holds:
+
+1. $G$ is compact and principal, and $\ell(A,D)=\Delta_5(0)$;
+2. $G$ is compact and not principal, and $\ell(A,D)=\mathbf S$;
+3. $G$ is not compact, and $\ell(A,D)=\Delta_5(\alpha)$ for a countable successor
+   ordinal $\alpha$.
+:::
+
+:::{prf:proof}
+The three cases are mutually exclusive. If $G$ is compact,
+{prf:ref}`prop-afs-scattered-compact-endpoint` gives (1) or (2). If $G$ is not
+compact, the same proposition gives $\tau(G)\neq0$. The unit space of $G$ is compact
+and scattered ({prf:ref}`lem-afs-scattered-basics`(3)), so
+$\tau(G)=\ell^1(G;\mathbb R)$ ({prf:ref}`thm-la-gcl-coefficients`) is a countable
+successor ordinal $\alpha$ by {prf:ref}`thm-gcl-scattered-real-rigidity`. As
+$\tau(G)\geq1$, {prf:ref}`prop-afs-inputs`(iii) gives
+$\rho=\tau=d=p=q=\alpha$.
+:::
+
+:::{prf:remark} The low tuples of scattered algebras, Remark 7.5 of {cite}`LupiniScattered2026`
+:label: rem-afs-scattered-low-tuples
+
+Of the six tuples of {prf:ref}`prop-afs-inputs`(iv), exactly $\Delta_5(0)$,
+$\mathbf S$ and $\Delta_5(1)$ are dynamical lengths of Cartan pairs with scattered
+ambient algebra. By {prf:ref}`cor-afs-scattered-trichotomy`, the circle
+coordinate of such a pair is $0$ or a successor ordinal, and the tuples with circle
+coordinate $0$ are $\Delta_5(0)$ and $\mathbf S$; this excludes $\mathbf H$ and
+$\mathbf J$, whose circle coordinate is $\tfrac12$, and $\mathbf T$. Matrix
+algebras with their diagonals, {prf:ref}`ex-afs-reflection` and
+{prf:ref}`cor-afs-scattered-successor-pairs` realise the other three.
+:::
+
+:::{prf:corollary} Two Cartan subalgebras of one algebra, Corollary 7.3 of {cite}`LupiniScattered2026`
+:label: cor-afs-scattered-two-cartan
+
+The algebra $A_0$ of {prf:ref}`ex-afs-reflection` has a Cartan subalgebra $D$ and a
+standard AF diagonal $D'$ with
+
+$$
+ \ell(A_0,D)=\mathbf S,\qquad \ell(A_0,D')=\Delta_5(1).
+$$
+
+In particular, the Cartan pairs $(A_0,D)$ and $(A_0,D')$ are not isomorphic.
+:::
+
+:::{prf:proof}
+{prf:ref}`ex-afs-reflection` gives $\ell(A_0,C(X))=\mathbf S$; take $D=C(X)$. In
+particular $d(A_0)=1$. As $A_0$ is unital and AF, it has a standard AF diagonal
+$D'$, which is a C*-diagonal ({prf:ref}`prop-standard-af-diagonal`), so
+{prf:ref}`cor-afs-rt-cor-comparison` makes all five coordinates of
+$\ell(A_0,D')$ equal to $d(A_0)=1$. An isomorphism of Cartan pairs carries the
+derivations, automorphisms and Weyl twist of one pair onto those of the other, so it
+preserves the five coordinates; the two pairs are therefore not isomorphic.
+:::
+
 :::{prf:proposition} Ordinal realisations, Proposition 5.13 of {cite}`LupiniAFSpectra2026`
 :label: prop-afs-realize
 
@@ -1863,6 +2348,22 @@ omitted. The values in that corollary are successor ordinals, so no
 fractional convention is involved. See also
 Theorem 1.2 of {cite}`LupiniScattered2026` for the corresponding constant Cartan
 quintuples.
+:::
+
+:::{prf:corollary} Successor Cartan realisations, Proposition 7.1 of {cite}`LupiniScattered2026`
+:label: cor-afs-scattered-successor-pairs
+
+For every countable successor ordinal $\alpha$ there are a separable unital scattered
+$2$-subhomogeneous Fell AF algebra $A$ and a standard AF diagonal $D$ of $A$ with
+$\ell(A,D)=\Delta_5(\alpha)$.
+:::
+
+:::{prf:proof}
+{prf:ref}`prop-afs-realize` gives such an algebra $A$ with $d(A)=q(A)=\alpha$.
+Let $D$ be a standard AF diagonal of $A$. It is a C*-diagonal
+({prf:ref}`prop-standard-af-diagonal`), and since $d(A)>0$,
+{prf:ref}`cor-afs-rt-cor-comparison` makes all five coordinates of $\ell(A,D)$
+equal to $\alpha$.
 :::
 
 :::{prf:theorem} LogicArtificialis, Theorem 1.4 of {cite}`LupiniAFSpectra2026`

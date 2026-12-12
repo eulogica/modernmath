@@ -16,7 +16,12 @@ the bounded real length differs from it only in three low pairs of values, two
 of which cannot occur when the source map is open, in particular for étale
 groupoids and so for the Weyl groupoids of Cartan pairs. For these, once the
 circle length is at least $1$, all the lengths agree with the derivation and
-automorphism lengths of Section~\ref{sec:derivation-automorphism-length}. The preprint has not been refereed; its results are proved below by its arguments.
+automorphism lengths of Section~\ref{sec:derivation-automorphism-length}. When
+the unit space is compact and scattered, the real lengths are $0$ or successor
+ordinals (Theorem~\ref{thm:gcl-scattered-real-rigidity}), by a result of a
+second preprint of LogicArtificialis posted on Zenodo, on scattered C*-algebras
+\cite{LupiniScattered2026}. The preprints have not been refereed; their results
+are proved below by their arguments.
 
 \begin{definition}[Cohomological length]\label{def:la-cohomological-length}
 \uses{def:groupoid-cohomology, def:la-phantom-length}
@@ -628,7 +633,10 @@ $\sigma\in\operatorname{Ph}^{1}Z^{1}(G;\mathbb T)$, proving
 $B^{1}(G;\mathbb T)$ is a separable complete group whose inclusion into the
 compact-open cocycle group is continuous. The same Lusin--Souslin and
 uniqueness argument used above identifies its uniform topology with the
-canonical topology.
+canonical topology. For a principal AF groupoid with compact countable unit
+space, the same two identities are \cite[Lemma~5.1]{LupiniScattered2026}, where
+the bounded transfers are obtained on each compact open elementary subgroupoid
+from a continuous selector of its finite orbits.
 \end{proof}
 
 \begin{remark}[The compact-open and uniform topologies]\label{rem:gcl-the-compact-open-and-uniform-topologies}
@@ -3027,6 +3035,15 @@ $(V_\gamma,p)$. Since $N$ is closed there by
 Lemma~\ref{lem:gcl-groupoid-terminal-gauges}, one has $d_j\in N$ and
 therefore $z=m_jq(d_j)\in M$. The inclusion $M\subseteq F_{\gamma+1}$
 is automatic.
+
+For a principal AF groupoid with compact countable unit space,
+\cite[Proposition~5.3]{LupiniScattered2026} reaches the same conclusion by
+another route: exponentiation is an open covering of the uniform circle
+coboundary closure by a separable group of bounded real cocycles, with a
+countable uniformly discrete kernel of integral cocycles
+\cite[Lemma~5.2]{LupiniScattered2026}, and the periodic functional calculus (see also
+Theorem~\ref{thm:afs-saturated-termination}) shows that the lifted denominator
+terminates at the same stage as the real one.
 \end{proof}
 
 The preceding stagewise results will be assembled on the scale $\omega_1^{\mathrm{Ph}}$ in
@@ -4398,6 +4415,96 @@ At higher successor bases the uniform change-of-topology argument
 in Lemma~\ref{lem:gcl-uniform-shift} handles the lower
 fractional values as well.
 \end{remark}
+
+\subsubsection{Compact scattered unit spaces}\label{sec:gcl-compact-scattered-unit-spaces}
+
+A topological space is \emph{scattered} if each of its nonempty subsets has an
+isolated point. When the unit space is compact and scattered, the real
+coboundaries form the image of a space of continuous functions on a countable
+compact space, and classical rigidity of such operators leaves only ordinal
+values of the real lengths, which are moreover not limits. A Banach space is
+\emph{$c_0$-saturated} if each of its infinite-dimensional closed subspaces
+contains a closed subspace isomorphic to $c_0$.
+
+\begin{theorem}[Real rigidity {\cite[Theorem~3.3]{LupiniScattered2026}}]\label{thm:gcl-scattered-real-rigidity}
+\uses{def:la-cohomological-length, def:la-bounded-cohomological-length}
+Let $G$ be a locally compact Polish groupoid whose unit space $G^{(0)}$ is
+compact and scattered. Then each of $\ell^1_{\mathrm b}(G;\mathbb R)$ and
+$\ell^1(G;\mathbb R)$ is either $0$ or a countable successor ordinal
+$\beta+1$.
+\end{theorem}
+
+\begin{proof}
+\uses{lem:dlc-op-lem-fiber-quotient-norm, lem:dlc-op-lem-c0-small-image, thm:cantor-bendixson-second-countable, thm:cc-characterize-solecki-frechet, cor:cc-relativize, prop:cc-banachable-limit, def:cc-solecki-subgroups, def:la-phantom-length}
+Put $K=G^{(0)}$, $I=C(K,\mathbb R)^G$ and $U=C(K,\mathbb R)/I$, a separable Banach
+space with the quotient norm, and let $N=B^1(G;\mathbb R)$, a Banach space for the
+norm $\|\partial f\|_N=\operatorname{dist}(f,I)$ that gives its Polish topology.
+The coboundary map induces an isometric isomorphism $U\to N$.
+
+\emph{The space $U$ is $c_0$-saturated.} The space $K$ is compact metrizable, being
+the unit space of a locally compact Polish groupoid. By
+Theorem~\ref{thm:cantor-bendixson-second-countable}, $K=V\cup D$ with $V$
+countable and $D$ perfect; a nonempty perfect set has no isolated point, so
+$D=\varnothing$ and $K$ is countable. By
+Lemma~\ref{lem:dlc-op-lem-fiber-quotient-norm}, $U$ is isometric to a closed
+subspace of $C(F_\pi,\mathbb R)$, where $F_\pi$ is a closed subset of $K^2$, hence a
+countable compact metrizable space. A countable compact Hausdorff space is
+scattered: each nonempty closed subset is a countable compact Hausdorff space,
+which has an isolated point by the Baire category theorem. Thus every
+infinite-dimensional closed subspace of $C(F_\pi,\mathbb R)$ contains a closed
+subspace isomorphic to $c_0$
+\cite[Main Theorem~11, implication from (a) to (d)]{LotzPeckPorta1979}, and so does
+every infinite-dimensional closed subspace of $U$.
+
+\emph{Terminal stages.} Let $Y$ be a separable Fr\'echet space containing $N$,
+with continuous inclusion, and write $Y_\gamma=s_\gamma^N(Y)$ for the canonical
+stages. By Theorem~\ref{thm:cc-characterize-solecki-frechet}, each $Y_\gamma$ is a
+Fr\'echet subspace of $Y$, so its canonical topology is that of a separable
+Fr\'echet space; $N$ is dense in $Y_\gamma$, and the inclusion of $N$ into
+$Y_\gamma$ is continuous, since both are Polish subgroups of $Y$ and a Borel
+homomorphism between Polish groups is continuous \cite[Theorem~9.10]{Kechris1995}.
+We show that $\xi=\ell_{\mathrm{Ph}}(Y/N)$ is $0$ or a countable successor ordinal.
+
+Suppose first that $\xi$ is fractional, with base $\gamma$; that is,
+$\xi\in\{\gamma+\tfrac12,\gamma+\tfrac12+\varepsilon\}$, or $\gamma$ is a successor
+and $\xi=\gamma+\tfrac12-\varepsilon$. In the first two cases the thresholds of
+Section~\ref{sec:gcl-groups-with-a-polish-cover} give
+$N\in D(\mathbf\Pi^0_2)(Y_\gamma)$. In the third,
+$\ell_{\mathbf\Delta}(Y/N)\leq\gamma+\tfrac12-\varepsilon$, so $N$ is
+$\mathbf\Pi^0_{1+\gamma+1}$ or $\mathbf\Sigma^0_{1+\gamma+1}$ in $Y$, and
+Corollary~\ref{cor:cc-relativize}, applied with the subgroup $N$ and the indices
+$\gamma$ and $1$, makes $N$ a $\mathbf\Pi^0_2$ or $\mathbf\Sigma^0_2$ subset of
+$Y_\gamma$; in all cases $N\in D(\mathbf\Pi^0_2)(Y_\gamma)\subseteq
+\mathbf\Sigma^0_3(Y_\gamma)$. Since $\xi>\gamma$, $Y_\gamma\neq N$. The map
+$U\to Y_\gamma$ induced by the coboundary is a continuous linear injection of a
+separable $c_0$-saturated Banach space into a separable Fr\'echet space, with
+image $N$. Lemma~\ref{lem:dlc-op-lem-c0-small-image} makes $N$ closed in
+$Y_\gamma$; being dense, it equals $Y_\gamma$, a contradiction. So $\xi$ is an
+ordinal.
+
+Suppose next that $\xi=\lambda$ is a nonzero limit ordinal. Then
+$Y_\lambda=N$, whose canonical topology is its Banach topology, so the stage
+$s_\lambda^N(Y)$ is a Banach space and Proposition~\ref{prop:cc-banachable-limit}
+gives $s_\beta^N(Y)=N$ for some $\beta<\lambda$, that is,
+$\xi\leq\beta<\lambda$, a contradiction. Hence $\xi$ is $0$ or a successor.
+
+\emph{The two lengths.} For $Y=Z^1(G;\mathbb R)$, a separable Fr\'echet space for
+the compact-open topology, $\ell^1(G;\mathbb R)=\ell_{\mathrm{Ph}}(Y/N)$ is $0$ or a
+countable successor ordinal. For the bounded-real length, let $Y$ be the norm
+closure of $N$ in $Z^1_{\mathrm b}(G;\mathbb R)$, a separable Banach space
+containing $N$ continuously, since $\|\partial f\|_\infty\leq2\|\partial f\|_N$. If
+$H^1_{\mathrm b}(G;\mathbb R)=0$, then $\ell^1_{\mathrm b}(G;\mathbb R)=0$. Otherwise
+$\ell^1_{\mathrm b}(G;\mathbb R)=1+\xi$ with $\xi=\ell_{\mathrm{Ph}}(Y/N)$
+(Definition~\ref{def:la-bounded-cohomological-length}); since $\xi$ is $0$ or a
+successor ordinal, so is $1+\xi$ a successor ordinal. The argument is that of
+\cite[Theorem~3.3]{LupiniScattered2026}; its potential quotient
+\cite[Lemma~3.1]{LupiniScattered2026} is the isometry of
+Lemma~\ref{lem:dlc-op-lem-fiber-quotient-norm}, and its operator-range input
+\cite[Lemma~3.2]{LupiniScattered2026} is the case of
+Lemma~\ref{lem:dlc-op-lem-c0-small-image} with
+$D(\mathbf\Pi^0_2)$ ranges and domains embedded in $C(\Omega,\mathbb R)$ for a
+scattered compact space $\Omega$.
+\end{proof}
 
 \subsubsection{Open realisation problems}\label{sec:gcl-open-realisation-problems}
 

@@ -17,7 +17,12 @@ the bounded real length differs from it only in three low pairs of values, two
 of which cannot occur when the source map is open, in particular for étale
 groupoids and so for the Weyl groupoids of Cartan pairs. For these, once the
 circle length is at least $1$, all the lengths agree with the derivation and
-automorphism lengths of [](#sec-derivation-automorphism-length). The preprint has not been refereed; its results are proved below by its arguments.
+automorphism lengths of [](#sec-derivation-automorphism-length). When
+the unit space is compact and scattered, the real lengths are $0$ or successor
+ordinals ({prf:ref}`thm-gcl-scattered-real-rigidity`), by a result of a
+second preprint of LogicArtificialis posted on Zenodo, on scattered C*-algebras
+{cite}`LupiniScattered2026`. The preprints have not been refereed; their results
+are proved below by their arguments.
 
 :::{prf:definition} Cohomological length
 :label: def-la-cohomological-length
@@ -705,7 +710,10 @@ $\sigma\in\operatorname{Ph}^{1}Z^{1}(G;\mathbb T)$, proving
 $B^{1}(G;\mathbb T)$ is a separable complete group whose inclusion into the
 compact-open cocycle group is continuous. The same Lusin–Souslin and
 uniqueness argument used above identifies its uniform topology with the
-canonical topology.
+canonical topology. For a principal AF groupoid with compact countable unit
+space, the same two identities are Lemma 5.1 of {cite}`LupiniScattered2026`, where
+the bounded transfers are obtained on each compact open elementary subgroupoid
+from a continuous selector of its finite orbits.
 :::
 
 :::{prf:remark} The compact-open and uniform topologies
@@ -3339,6 +3347,15 @@ $(V_\gamma,p)$. Since $N$ is closed there by
 {prf:ref}`lem-gcl-groupoid-terminal-gauges`, one has $d_j\in N$ and
 therefore $z=m_jq(d_j)\in M$. The inclusion $M\subseteq F_{\gamma+1}$
 is automatic.
+
+For a principal AF groupoid with compact countable unit space,
+Proposition 5.3 of {cite}`LupiniScattered2026` reaches the same conclusion by
+another route: exponentiation is an open covering of the uniform circle
+coboundary closure by a separable group of bounded real cocycles, with a
+countable uniformly discrete kernel of integral cocycles
+(Lemma 5.2 of {cite}`LupiniScattered2026`), and the periodic functional calculus (see also
+{prf:ref}`thm-afs-saturated-termination`) shows that the lifted denominator
+terminates at the same stage as the real one.
 :::
 
 The preceding stagewise results will be assembled on the scale $\omega_1^{\mathrm{Ph}}$ in
@@ -4872,6 +4889,97 @@ supplies its exclusion.
 At higher successor bases the uniform change-of-topology argument
 in {prf:ref}`lem-gcl-uniform-shift` handles the lower
 fractional values as well.
+:::
+
+(sec-gcl-compact-scattered-unit-spaces)=
+### Compact scattered unit spaces
+
+A topological space is *scattered* if each of its nonempty subsets has an
+isolated point. When the unit space is compact and scattered, the real
+coboundaries form the image of a space of continuous functions on a countable
+compact space, and classical rigidity of such operators leaves only ordinal
+values of the real lengths, which are moreover not limits. A Banach space is
+*$c_0$-saturated* if each of its infinite-dimensional closed subspaces
+contains a closed subspace isomorphic to $c_0$.
+
+:::{prf:theorem} Real rigidity, Theorem 3.3 of {cite}`LupiniScattered2026`
+:label: thm-gcl-scattered-real-rigidity
+
+Let $G$ be a locally compact Polish groupoid whose unit space $G^{(0)}$ is
+compact and scattered. Then each of $\ell^1_{\mathrm b}(G;\mathbb R)$ and
+$\ell^1(G;\mathbb R)$ is either $0$ or a countable successor ordinal
+$\beta+1$.
+:::
+
+:::{prf:proof}
+Put $K=G^{(0)}$, $I=C(K,\mathbb R)^G$ and $U=C(K,\mathbb R)/I$, a separable Banach
+space with the quotient norm, and let $N=B^1(G;\mathbb R)$, a Banach space for the
+norm $\|\partial f\|_N=\operatorname{dist}(f,I)$ that gives its Polish topology.
+The coboundary map induces an isometric isomorphism $U\to N$.
+
+*The space $U$ is $c_0$-saturated.* The space $K$ is compact metrizable, being
+the unit space of a locally compact Polish groupoid. By
+{prf:ref}`thm-cantor-bendixson-second-countable`, $K=V\cup D$ with $V$
+countable and $D$ perfect; a nonempty perfect set has no isolated point, so
+$D=\varnothing$ and $K$ is countable. By
+{prf:ref}`lem-dlc-op-lem-fiber-quotient-norm`, $U$ is isometric to a closed
+subspace of $C(F_\pi,\mathbb R)$, where $F_\pi$ is a closed subset of $K^2$, hence a
+countable compact metrizable space. A countable compact Hausdorff space is
+scattered: each nonempty closed subset is a countable compact Hausdorff space,
+which has an isolated point by the Baire category theorem. Thus every
+infinite-dimensional closed subspace of $C(F_\pi,\mathbb R)$ contains a closed
+subspace isomorphic to $c_0$
+(Main Theorem 11, implication from (a) to (d) of {cite}`LotzPeckPorta1979`), and so does
+every infinite-dimensional closed subspace of $U$.
+
+*Terminal stages.* Let $Y$ be a separable Fréchet space containing $N$,
+with continuous inclusion, and write $Y_\gamma=s_\gamma^N(Y)$ for the canonical
+stages. By {prf:ref}`thm-cc-characterize-solecki-frechet`, each $Y_\gamma$ is a
+Fréchet subspace of $Y$, so its canonical topology is that of a separable
+Fréchet space; $N$ is dense in $Y_\gamma$, and the inclusion of $N$ into
+$Y_\gamma$ is continuous, since both are Polish subgroups of $Y$ and a Borel
+homomorphism between Polish groups is continuous (Theorem 9.10 of {cite}`Kechris1995`).
+We show that $\xi=\ell_{\mathrm{Ph}}(Y/N)$ is $0$ or a countable successor ordinal.
+
+Suppose first that $\xi$ is fractional, with base $\gamma$; that is,
+$\xi\in\{\gamma+\tfrac12,\gamma+\tfrac12+\varepsilon\}$, or $\gamma$ is a successor
+and $\xi=\gamma+\tfrac12-\varepsilon$. In the first two cases the thresholds of
+[](#sec-gcl-groups-with-a-polish-cover) give
+$N\in D(\mathbf\Pi^0_2)(Y_\gamma)$. In the third,
+$\ell_{\mathbf\Delta}(Y/N)\leq\gamma+\tfrac12-\varepsilon$, so $N$ is
+$\mathbf\Pi^0_{1+\gamma+1}$ or $\mathbf\Sigma^0_{1+\gamma+1}$ in $Y$, and
+{prf:ref}`cor-cc-relativize`, applied with the subgroup $N$ and the indices
+$\gamma$ and $1$, makes $N$ a $\mathbf\Pi^0_2$ or $\mathbf\Sigma^0_2$ subset of
+$Y_\gamma$; in all cases $N\in D(\mathbf\Pi^0_2)(Y_\gamma)\subseteq
+\mathbf\Sigma^0_3(Y_\gamma)$. Since $\xi>\gamma$, $Y_\gamma\neq N$. The map
+$U\to Y_\gamma$ induced by the coboundary is a continuous linear injection of a
+separable $c_0$-saturated Banach space into a separable Fréchet space, with
+image $N$. {prf:ref}`lem-dlc-op-lem-c0-small-image` makes $N$ closed in
+$Y_\gamma$; being dense, it equals $Y_\gamma$, a contradiction. So $\xi$ is an
+ordinal.
+
+Suppose next that $\xi=\lambda$ is a nonzero limit ordinal. Then
+$Y_\lambda=N$, whose canonical topology is its Banach topology, so the stage
+$s_\lambda^N(Y)$ is a Banach space and {prf:ref}`prop-cc-banachable-limit`
+gives $s_\beta^N(Y)=N$ for some $\beta<\lambda$, that is,
+$\xi\leq\beta<\lambda$, a contradiction. Hence $\xi$ is $0$ or a successor.
+
+*The two lengths.* For $Y=Z^1(G;\mathbb R)$, a separable Fréchet space for
+the compact-open topology, $\ell^1(G;\mathbb R)=\ell_{\mathrm{Ph}}(Y/N)$ is $0$ or a
+countable successor ordinal. For the bounded-real length, let $Y$ be the norm
+closure of $N$ in $Z^1_{\mathrm b}(G;\mathbb R)$, a separable Banach space
+containing $N$ continuously, since $\|\partial f\|_\infty\leq2\|\partial f\|_N$. If
+$H^1_{\mathrm b}(G;\mathbb R)=0$, then $\ell^1_{\mathrm b}(G;\mathbb R)=0$. Otherwise
+$\ell^1_{\mathrm b}(G;\mathbb R)=1+\xi$ with $\xi=\ell_{\mathrm{Ph}}(Y/N)$
+({prf:ref}`def-la-bounded-cohomological-length`); since $\xi$ is $0$ or a
+successor ordinal, so is $1+\xi$ a successor ordinal. The argument is that of
+Theorem 3.3 of {cite}`LupiniScattered2026`; its potential quotient
+(Lemma 3.1 of {cite}`LupiniScattered2026`) is the isometry of
+{prf:ref}`lem-dlc-op-lem-fiber-quotient-norm`, and its operator-range input
+(Lemma 3.2 of {cite}`LupiniScattered2026`) is the case of
+{prf:ref}`lem-dlc-op-lem-c0-small-image` with
+$D(\mathbf\Pi^0_2)$ ranges and domains embedded in $C(\Omega,\mathbb R)$ for a
+scattered compact space $\Omega$.
 :::
 
 (sec-gcl-open-realisation-problems)=

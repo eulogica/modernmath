@@ -14,7 +14,8 @@ satisfying Fell's condition.
 This section also recalls scattered C*-algebras, the noncommutative analogues of
 scattered compact spaces, and the standard diagonals of AF algebras
 ([](#sec-af-algebras)). These classes recur in the computation of the
-dynamical spectra of AF algebras ([](#sec-dynamical-spectra-af)).
+dynamical spectra of AF and scattered algebras
+([](#sec-dynamical-spectra-af)).
 
 The spectrum $\widehat A$ of a C*-algebra $A$, the set of unitary equivalence
 classes of its irreducible representations with the Jacobson topology, and the

@@ -16,7 +16,11 @@ of this section, from a preprint of LogicArtificialis posted on Zenodo
 one case, that neither is a nonzero limit ordinal, and that the low values
 are characterised by the classical conditions. They rest on a dichotomy: an
 outer derivation always produces the complexity of tail equivalence of
-countably many binary sequences. The preprint has not been refereed; its results are proved below by its arguments.
+countably many binary sequences. The consequence for unital algebras of type I
+({prf:ref}`cor-dal-type-i-zero`) is from a second preprint of
+LogicArtificialis posted on Zenodo, on scattered C*-algebras
+{cite}`LupiniScattered2026`. The preprints have not been refereed; their results
+are proved below by their arguments.
 
 :::{prf:definition} Phantom length
 :label: def-la-phantom-length
@@ -4394,6 +4398,47 @@ preparation {cite}`BergfalkLupiniPanagiotopoulos2026`.
 continuous-trace C*-algebra is an ordinal or a half-stage value, so its inner
 automorphisms never form a subset of exact class $D(\boldsymbol\Pi^0_2)$ in
 $\operatorname{Aut}(A)$ ({prf:ref}`rem-la-spr-corrections`).
+
+For algebras of type I the two low values of the dynamical length cannot
+separate.
+
+:::{prf:corollary} Unital type I algebras, Remark 2.3 of {cite}`LupiniScattered2026`
+:label: cor-dal-type-i-zero
+
+Let $A$ be a separable unital C*-algebra of type I. If
+$\ell_{\operatorname{aut}}(A)=0$, that is, every $*$-derivation of $A$ is
+inner, then $A$ has continuous trace and $\operatorname{Inn}(A)$ is closed in
+$\operatorname{Aut}(A)$. Consequently $\ell(A)\neq(0,\tfrac12)$: either
+$\ell(A)=(0,0)$ or $\ell_{\operatorname{aut}}(A)\geq1$.
+:::
+
+:::{prf:proof}
+Every bounded derivation $\delta$ of $A$ is $\delta_1+i\delta_2$, where
+$\delta^*(a)=\delta(a^*)^*$, $\delta_1=(\delta+\delta^*)/2$ and
+$\delta_2=(\delta-\delta^*)/(2i)$ are $*$-derivations; so every derivation of
+$A$ is inner. By {prf:ref}`thm-dal-aep`, $A=B\oplus C$, where $B$ has continuous trace and
+$C$ is the $c_0$-direct sum of a family $(C_i)_{i\in I}$ of simple C*-algebras.
+The algebra $C$ is a quotient of the unital algebra $A$, so it is unital; the
+unit of a $c_0$-direct sum has norm one in every coordinate, so the family is
+finite. Each $C_i$ is a quotient of $A$. Since $A$ is separable and of type I,
+it is postliminal by {prf:ref}`thm-glimm-type-i`, so every quotient of $A$
+is postliminal ({prf:ref}`prop-type-i-elementary`), hence of type I by
+{prf:ref}`thm-glimm-type-i` again. A simple C*-algebra of type I is
+isomorphic to $\mathcal K(H)$ for a Hilbert space $H$
+({prf:ref}`prop-type-i-elementary`); as $C_i$ is unital, the identity
+of $H$ is compact and $H$ is finite-dimensional, so $C_i$ is a matrix algebra.
+
+A matrix algebra has continuous trace: its spectrum is a single point, and
+every positive element has finite trace in its irreducible representation.
+A finite direct sum of algebras with continuous trace has continuous trace,
+since its spectrum is the disjoint union of the spectra of the summands, each
+open and closed, and the trace function of a positive element is computed on
+each summand separately. Hence $A$ has continuous trace, and
+{prf:ref}`thm-la-der-continuous-trace` gives $\ell_{\operatorname{Aut}}(A)=0$,
+that is, $\operatorname{Inn}(A)$ is closed in $\operatorname{Aut}(A)$, and
+$\ell(A)=(0,0)$. When $\ell_{\operatorname{aut}}(A)\neq0$, the definition of the
+derivation length gives $\ell_{\operatorname{aut}}(A)\geq1$.
+:::
 
 (sec-dal-comparison)=
 ## Comparison
