@@ -19,8 +19,10 @@ maps between quotients by Banach subspaces, and of the first half-step of their
 Solecki filtration ([](#sec-cc-banach-cover)), is from a preprint of
 LogicArtificialis posted on Zenodo {cite}`LupiniFell2026`. Saint Raymond's dual
 criterion with its canonical models, the ranges that are closed or have
-piecewise-continuous inverses, the phantom lengths of Fréchet subspaces, and the
-nuclear realisations of the Banach list are from a preprint of Lupini posted on
+piecewise-continuous inverses, the phantom lengths of Fréchet subspaces, the
+nuclear realisations of the Banach list, the additive classes on a fixed James-space
+sum, and the failure of norm closedness in the argument of Banakh, Dobrowolski and
+Plichko are from a preprint of Lupini posted on
 Zenodo {cite}`LupiniOperatorImages2026`. The paper, in its second arXiv version, and
 the preprints have not been refereed; their results are proved here by their
 arguments.
@@ -57,6 +59,36 @@ infinite-dimensional Fréchet spaces, and let $\alpha<\omega_1$.
 These are Theorems 1.2 and 1.3 of {cite}`BDP2000`, in the notation used here;
 the first two go back to Saint Raymond (Theorem 38 of {cite}`SaintRaymond1976`).
 :::
+
+Following p. 42 of {cite}`BDP2000`, an injective operator $T\colon X\to Y$ between
+Fréchet spaces is a *strong $G_\delta$-embedding* if there is a closed
+neighbourhood $U$ of $0$ in $X$ such that $T(B)$ is a $G_\delta$ subset of $Y$ for
+every closed set $B\subseteq U$ (Section 2.2 of {cite}`LupiniOperatorImages2026`).
+
+:::{prf:corollary} The multiplicative hypothesis of Banakh–Dobrowolski–Plichko, Theorems 1.3 and 1.8 of {cite}`BDP2000`
+:label: cor-cc-bdp13
+
+Let $1\leq\xi<\omega_1$ and let $T\colon X\to Y$ be an injective operator between
+separable Fréchet spaces with $TX\in\boldsymbol\Pi^0_{1+\xi+1}(Y)$. The following
+are equivalent:
+
+- (1) $TX\in\boldsymbol\Sigma^0_{1+\xi+1}(Y)$;
+- (2) $TX\in\mathrm D(\boldsymbol\Pi^0_{1+\xi})(Y)$;
+- (3) some neighbourhood $B$ of $0$ in $X$ satisfies
+  $TF\in\boldsymbol\Pi^0_{1+\xi}(Y)$ for every closed set $F\subseteq B$.
+
+For $\xi=1$ they are also equivalent to $T$ being a strong $G_\delta$-embedding.
+:::
+
+:::{prf:proof}
+These are Theorems 1.3 and 1.8 of {cite}`BDP2000`, as recorded in
+Corollary 3.5 of {cite}`LupiniOperatorImages2026`.
+:::
+
+The hypothesis $TX\in\boldsymbol\Pi^0_{1+\xi+1}(Y)$ cannot be dropped: there are
+compact operators between separable Banach spaces whose ranges belong to
+$\boldsymbol\Sigma^0_{1+\xi+1}\setminus\boldsymbol\Pi^0_{1+\xi+1}$ for every $\xi\geq1$
+({prf:ref}`thm-cc-additive-ranges`).
 
 For a subset $F$ of the dual $X^*$ of a separable Fréchet space $X$, put
 $F_{(0)}=F$, let $F_{(\alpha+1)}$ be the set of limits of weak-star convergent
@@ -2156,7 +2188,9 @@ its image $T(E)=\widetilde T(i(E))$ would then be relatively
 $\boldsymbol\Pi^0_{1+\eta}$ in $\widetilde T(\widetilde E)$.
 Intersecting a $\boldsymbol\Pi^0_{1+\eta}$ representative in $Y$ with a
 $\boldsymbol\Pi^0_{1+\eta+1}$ range gives $T(E)\in\boldsymbol\Pi^0_{1+\eta+1}(Y)$, contradicting
-the starting hypothesis.
+the starting hypothesis. The same extension is
+Lemma 6.4 of {cite}`LupiniOperatorImages2026`; as $\widetilde T$ extends $T$, its range
+is dense when that of $T$ is.
 :::
 
 ### Constructing the input operators
@@ -2492,6 +2526,263 @@ different argument, which the present proof supplies.
    which may be smaller. The conclusion used there survives, because it
    only requires the union of the dilates: this is the second identity
    in {eq}`eq-cc-additive-quotient-model`.
+
+The same three corrections are made in Section 6 of {cite}`LupiniOperatorImages2026`.
+{prf:ref}`prop-cc-case2-never` below shows that the norm-closedness
+assertion of the first item fails in every instance of that case.
+:::
+
+(sec-cc-fixed-james)=
+### Fixed domains and the norm closedness of derived subspaces
+
+The extension of {prf:ref}`prop-cc-additive-extension` can be carried out on
+a single domain, the $\ell^2$-sum of copies of James space, because that space
+absorbs the Hilbert space that the extension adds. The derived subspaces met in the
+extension are never norm closed.
+
+:::{prf:remark} Real and complex scalars, Remark 2.4 of {cite}`LupiniOperatorImages2026`
+:label: rem-cc-complex
+
+A complex Fréchet space is a real Fréchet space, and a complex-linear operator
+$T$ is real-linear. The Borel classes of $TX$, its closedness, its Solecki
+subgroups and Solecki rank, and the property of being an isomorphism onto the
+range do not depend on the field of scalars, so results proved for real spaces, as
+in {cite}`SaintRaymond1976` and {cite}`BDP2000`, apply to complex spaces through
+their underlying real spaces. In the dual, a real-linear continuous functional $v$
+on a complex space is the real part of the unique complex-linear continuous
+functional $\tilde v(x)=v(x)-iv(ix)$, and $v\mapsto\tilde v$ is a homeomorphism for
+the weak-star topologies, so the weak-star sequential closures of
+{prf:ref}`thm-cc-oi-saint-raymond` may be computed in either dual.
+
+Let $J_{\mathbb C}$ be the complexification of James space $J$, and
+$E_{\mathrm J,\mathbb C}=(\bigoplus_nJ_{\mathbb C})_{\ell^2}$ that of
+$E_{\mathrm J}=(\bigoplus_nJ)_{\ell^2}$. For a total norm-closed subspace
+$M\subseteq E_{\mathrm J}^*$, its complexification $M_{\mathbb C}$ is a total
+norm-closed subspace of $E_{\mathrm J,\mathbb C}^*\cong(E_{\mathrm J}^*)_{\mathbb C}$, an
+identification that is a weak-star homeomorphism for the product weak-star topology
+on the right. By transfinite induction,
+$(M_{\mathbb C})_{(\eta)}=(M_{(\eta)})_{\mathbb C}$ for every countable $\eta$: at
+successors, weak-star convergence is convergence of the two components, and at
+limits the derived sets form increasing unions. Hence the proofs of
+Proposition 2.1 and Theorem 2.6 of {cite}`BDP2000`, on which
+{prf:ref}`lem-cc-additive-seed` rests, work over $\mathbb C$: for every countable $\eta\geq1$ and every
+infinite-dimensional separable complex Banach space $Y$ there is a compact
+injective complex-linear operator $T\colon E_{\mathrm J,\mathbb C}\to Y$ with dense range
+and $TE_{\mathrm J,\mathbb C}\in\boldsymbol\Pi^0_{1+\eta+2}(Y)\setminus\boldsymbol\Pi^0_{1+\eta+1}(Y)$.
+The space $E_{\mathrm J,\mathbb C}$, like $E_{\mathrm J}$, has a separable fourth dual.
+:::
+
+:::{prf:lemma} Straightening the quotient kernel, Lemma 6.5 of {cite}`LupiniOperatorImages2026`
+:label: lem-cc-hilbert-defect-quotient
+
+Let $X$ be a Banach space that is complemented in $X^{**}$, with $X^{**}/X$
+isomorphic to a Hilbert space $H$. Let $K$ and $Z$ be norm-closed subspaces of
+$X^{**}$ with
+
+$$
+ K\cap X=\{0\},\qquad X+K\text{ norm closed},\qquad X+K\subseteq Z.
+$$
+
+Then there are a Hilbert space $H'$ isomorphic to a closed subspace of $H$ and an
+isomorphism $Z/K\cong X\oplus H'$ that maps $(X+K)/K$ onto $X\oplus\{0\}$, by
+$x+K\mapsto(x,0)$.
+:::
+
+:::{prf:proof}
+Choose a decomposition $X^{**}=X\oplus H$ into closed subspaces, with $H$ carrying a
+Hilbert norm equivalent to the norm of $X^{**}$, and let $P_X$ and $P_H$ be the
+corresponding bounded projections. Put $L=P_H(K)$. Since $X+K=P_H^{-1}(L)$, the
+subspace $L=(X+K)\cap H$ is closed. The restriction $P_H|_K\colon K\to L$ is a
+bounded bijection, as $K\cap X=\{0\}$, so its inverse is bounded by the open mapping
+theorem ({prf:ref}`thm-open-mapping`), and
+$\phi=P_X(P_H|_K)^{-1}\colon L\to X$ is bounded, with $K=\{\phi(h)+h:h\in L\}$. Let
+$Q\colon H\to L$ be the orthogonal projection. The automorphism
+$x+h\mapsto(x-\phi(Qh))+h$ of $X^{**}$ fixes $X$ and maps $K$ onto $L$, so it
+identifies $X^{**}/K$ with $X\oplus L^\perp$, preserving the copy of $X$. The image
+$W$ of $Z/K$ is a closed subspace of $X\oplus L^\perp$ containing $X\oplus\{0\}$;
+subtracting $(x,0)$ from $(x,h)\in W$ shows that $W=X\oplus H'$, where
+$H'=\{h\in L^\perp:(0,h)\in W\}$ is closed.
+:::
+
+:::{prf:corollary} Additive classes on a fixed James-space sum, Corollary 6.6 and Corollary 3.4 of {cite}`LupiniOperatorImages2026`
+:label: cor-cc-fixed-james-additive
+
+Let $J$ be James space over $\mathbb K=\mathbb R$ or $\mathbb C$, and
+$E_{\mathrm J}=(\bigoplus_nJ)_{\ell^2}$, a Banach space with separable fourth dual.
+For every countable ordinal $\eta\geq1$, every infinite-dimensional separable
+Banach space $F$ over $\mathbb K$ and every sequence of positive numbers
+$\varepsilon_n\downarrow0$, there is an injective nuclear operator
+$S\colon E_{\mathrm J}\to F$ with dense range such that
+
+$$
+ S(E_{\mathrm J})\in\boldsymbol\Sigma^0_{1+\eta+1}(F)\setminus\boldsymbol\Pi^0_{1+\eta+1}(F)
+$$
+
+and $a_n(S)\leq\varepsilon_n$ for every $n\geq1$.
+:::
+
+:::{prf:proof}
+James space is quasireflexive: $J^{**}=J\oplus H_0$ with $H_0$ finite-dimensional
+(Example, item (iii), p. 523 of {cite}`James1950`). Taking $\ell^2$-sums with the same
+coordinate projections gives $E_{\mathrm J}^{**}\cong E_{\mathrm J}\oplus\ell^2$, so
+$E_{\mathrm J}$ is complemented in its bidual with Hilbertian quotient, and its
+fourth dual is separable.
+
+By {prf:ref}`lem-cc-additive-seed` over $\mathbb R$, and by
+{prf:ref}`rem-cc-complex` over $\mathbb C$, there are a separable Banach space $Y$
+and a compact injective operator $T\colon E_{\mathrm J}\to Y$ with
+$T(E_{\mathrm J})\in\boldsymbol\Pi^0_{1+\eta+2}(Y)\setminus\boldsymbol\Pi^0_{1+\eta+1}(Y)$.
+In the proof of {prf:ref}`prop-cc-additive-extension`, the extension is
+$\widetilde E=Z/K$, where $K=\ker r^{**}$ and $Z=(r^{**})^{-1}(N_\eta)$ are
+norm-closed subspaces of $E_{\mathrm J}^{**}$ with $K\cap E_{\mathrm J}=\{0\}$,
+$E_{\mathrm J}+K$ norm closed and $E_{\mathrm J}+K\subseteq Z$. By
+{prf:ref}`lem-cc-hilbert-defect-quotient`, $\widetilde E\cong E_{\mathrm J}\oplus H'$
+for a separable Hilbert space $H'$. This Hilbert summand is absorbed: a bounded
+projection onto a one-dimensional subspace gives $J\cong\mathbb K\oplus J_0$, whence
+$E_{\mathrm J}\cong\ell^2\oplus(\bigoplus_nJ_0)_{\ell^2}$, and
+$\ell^2\oplus H'\cong\ell^2$, so $E_{\mathrm J}\oplus H'\cong E_{\mathrm J}$.
+Composing the compact injection $\widetilde T\colon\widetilde E\to Y$ of
+{prf:ref}`prop-cc-additive-extension` with an isomorphism
+$E_{\mathrm J}\to\widetilde E$ gives a compact injection on $E_{\mathrm J}$ with range
+$\widetilde T(\widetilde E)\in\boldsymbol\Sigma^0_{1+\eta+1}(Y)\setminus\boldsymbol\Pi^0_{1+\eta+1}(Y)$.
+{prf:ref}`lem-toi-nuclear-transfer` gives an injective nuclear operator
+$S\colon E_{\mathrm J}\to F$ with dense range, the prescribed approximation numbers
+and a homeomorphic range, which lies in the same classes of $F$ by
+{prf:ref}`rem-toi-nuclear-complexity`, as $1+\eta+1\geq3$.
+:::
+
+For $\eta=0$, the operator $S_0\colon\ell^1\to F$ of
+{prf:ref}`thm-toi-all-additive-universal` is nuclear and injective, with dense
+range in $\boldsymbol\Sigma^0_2(F)\setminus\boldsymbol\Pi^0_2(F)$.
+
+:::{prf:lemma} Balls in the extension, Lemma 6.7 of {cite}`LupiniOperatorImages2026`
+:label: lem-cc-extension-balls
+
+Let $\widetilde E=Z/K$ and $\widetilde T\colon\widetilde E\to Y$ be the extension
+constructed in the proof of {prf:ref}`prop-cc-additive-extension`, with the
+quotient norm on $\widetilde E$. Then
+
+$$
+ \widetilde T(B_{\widetilde E})=v_\eta\bigl(N_\eta\cap r^{**}(B_{E^{**}})\bigr)
+ \in\boldsymbol\Pi^0_{1+\eta}(Y)\setminus\boldsymbol\Sigma^0_{1+\eta}(Y),
+$$
+
+and the image of every translate of every positive multiple of $B_{\widetilde E}$
+has the same complexity class.
+:::
+
+:::{prf:proof}
+The subspace $K=\ker r^{**}$ is weak-star closed in $E^{**}$. For
+$z+K\in B_{\widetilde E}$, the sets $(z+K)\cap(1+1/n)B_{E^{**}}$, $n\geq1$, are
+nonempty, weak-star compact and decreasing, so their intersection is nonempty; its
+points lie in $z+K\subseteq Z$ and have norm at most one. So the quotient map
+$Z\to Z/K$ maps $Z\cap B_{E^{**}}$ onto $B_{\widetilde E}$, which proves the identity.
+The upper bound is the bound on $v_\eta(F_1)$ in the proof of
+{prf:ref}`prop-cc-additive-extension`. If the image of the ball were also in
+$\boldsymbol\Sigma^0_{1+\eta}(Y)$, then so would be
+$\widetilde T(\widetilde E)=\bigcup_mm\widetilde T(B_{\widetilde E})$, hence in
+$\boldsymbol\Pi^0_{1+\eta+1}(Y)$, contrary to that proposition. Translations and
+dilations of $Y$ preserve the classes.
+:::
+
+:::{prf:proposition} Derived subspaces in the successor case are not norm closed, Proposition 6.8 of {cite}`LupiniOperatorImages2026`
+:label: prop-cc-case2-never
+
+Let $X$ be a Banach space with separable bidual, $Y$ a separable Fréchet space,
+$\gamma$ a countable ordinal, and $T\colon X\to Y$ an injective operator with
+$TX\in\boldsymbol\Pi^0_{1+\gamma+3}(Y)\setminus\boldsymbol\Pi^0_{1+\gamma+2}(Y)$. Then the
+subspace $(T^*Y^*)_{(\gamma+1)}$ of $X^*$ is not norm closed. Consequently the
+norm-closedness assertion in Case 2 of the proof of Theorem 1.10 of {cite}`BDP2000`
+fails in every instance of that case.
+:::
+
+:::{prf:proof}
+Put $\beta=\gamma+1$, and let $r_\beta\colon X\to N_\beta$ and $v_{0,\beta}$ be as in
+{prf:ref}`thm-cc-oi-saint-raymond`; as $\beta$ is a successor, $N_\beta$ is a Banach
+space, and $r_\beta$ is injective with dense range. If
+$r_\beta^*(N_\beta^*)=(T^*Y^*)_{(\beta)}$ were norm closed, the closed range theorem
+({prf:ref}`thm-closed-range`) would make $r_\beta(X)$ closed in $N_\beta$, hence
+equal to $N_\beta$, and $r_\beta$ would be an isomorphism. Then $T^{-1}$, which is
+$r_\beta^{-1}\circ v_{0,\beta}^{-1}$, would be Borel of class at most $\beta$, and
+{prf:ref}`thm-cc-oi-saint-raymond` would give
+$TX\in\boldsymbol\Pi^0_{1+\beta+1}(Y)$, contrary to the hypothesis. The separability
+of $X^{**}$ is not used.
+:::
+
+:::{prf:corollary} Derived subspaces that are not norm closed, Corollary 6.9 of {cite}`LupiniOperatorImages2026`
+:label: cor-cc-examples-not-closed
+
+Let $J$ be James space, $X=(\bigoplus_nJ)_{\ell^2}$, and $Y$ an infinite-dimensional
+separable Banach space. For every countable ordinal $\gamma$ there is an injective
+compact operator $T\colon X\to Y$ with dense range such that
+$(T^*Y^*)_{(\gamma+1)}$ is not norm closed in $X^*$. In particular, for some
+operators from a Banach space with separable bidual, the weak-star sequential
+closure $(T^*Y^*)_{(1)}$ of the range of the adjoint is not norm closed.
+:::
+
+:::{prf:proof}
+The space $X$ is separable, with separable fourth dual, hence separable bidual, by
+{prf:ref}`lem-cc-additive-seed`, and it is not quasireflexive, as $X^{**}/X$ is
+isomorphic to $\ell^2$ (proof of {prf:ref}`cor-cc-fixed-james-additive`). By Theorem 2.6 of {cite}`BDP2000`, applied
+with $\alpha=\gamma+1$, there is an injective compact operator $T\colon X\to Y$
+with dense range and
+$TX\in\boldsymbol\Pi^0_{1+\gamma+3}(Y)\setminus\boldsymbol\Pi^0_{1+\gamma+2}(Y)$, and
+{prf:ref}`prop-cc-case2-never` applies.
+:::
+
+:::{prf:remark} A Fréchet example, Remark 6.2 of {cite}`LupiniOperatorImages2026`
+:label: rem-cc-example-operator
+
+The subspace $M$ of {prf:ref}`prop-wsd-not-closed` is spanned by countably
+many functionals $v_{n,k}\in\ell^\infty=(\ell^1)^*$, $n,k\geq1$, in its proof. Let
+$Y=\mathbb K^{\mathbb N\times\mathbb N}$, a separable Fréchet space, and
+$T\colon\ell^1\to Y$, $x\mapsto(v_{n,k}(x))_{n,k}$. It is injective because $M$ is
+total, and $T^*Y^*=M$: the dual of $Y$ consists of the finitely supported families
+$(c_{n,k})$, and $T^*$ maps such a family to $\sum c_{n,k}v_{n,k}$. As
+$M_{(1)}\neq\ell^\infty=M_{(2)}$, {prf:ref}`thm-cc-oi-saint-raymond` gives
+$T\ell^1\in\boldsymbol\Pi^0_4(Y)\setminus\boldsymbol\Pi^0_3(Y)$. The model $N_1$ of that
+theorem is a Banach space whose dual is identified by $r_1^*$ with $M_{(1)}$, which is
+not norm closed; so $r_1^*$ is not an isomorphism onto its range. Since $\ell^1$ does
+not have a separable bidual, this is not an instance of Theorem 1.10 of {cite}`BDP2000`,
+but it shows that the norm closedness of a derived subspace cannot be assumed;
+{prf:ref}`prop-cc-case2-never` shows that it fails in the situation of that
+theorem.
+:::
+
+:::{prf:proposition} Difference classes with separable-dual domains, Proposition 6.10 of {cite}`LupiniOperatorImages2026`
+:label: prop-cc-bdp210
+
+For every countable ordinal $\alpha$ and every infinite-dimensional separable
+Banach space $Y$ there are a Banach space $X$ with separable dual and an injective
+nuclear operator $T\colon X\to Y$ with dense range whose range has complexity class
+$\mathrm D(\boldsymbol\Pi^0_{1+\alpha+2})$ in $Y$.
+:::
+
+:::{prf:proof}
+Put $\theta=1+\alpha+2$. {prf:ref}`cor-cc-fixed-james-additive`, with
+$\eta=\alpha+1$, gives a compact injective operator $T_1$ from $E_{\mathrm J}$, which has
+separable dual, into a separable Banach space $Y_1$, with range
+$A\in\boldsymbol\Sigma^0_\theta(Y_1)\setminus\boldsymbol\Pi^0_\theta(Y_1)$.
+By Theorem 2.8 of {cite}`BDP2000` there is a compact injective operator $T_2$ from a
+Banach space with separable dual into a separable Banach space $Y_2$, with range
+$B\in\boldsymbol\Pi^0_\theta(Y_2)\setminus\boldsymbol\Sigma^0_\theta(Y_2)$. The product
+operator $T_1\times T_2$ is compact and injective, its domain has separable dual, and
+its range is
+
+$$
+ A\times B=(Y_1\times B)\setminus\bigl((Y_1\setminus A)\times Y_2\bigr)
+ \in\mathrm D(\boldsymbol\Pi^0_\theta)(Y_1\times Y_2).
+$$
+
+If $A\times B$ were in $\boldsymbol\Pi^0_\theta(Y_1\times Y_2)$, its section at a point
+of $B$, which is $A$, would be in $\boldsymbol\Pi^0_\theta(Y_1)$, by
+{prf:ref}`prop-hierarchy-closure`; similarly, a section at a point of $A$
+shows that $A\times B\notin\boldsymbol\Sigma^0_\theta(Y_1\times Y_2)$. By
+{prf:ref}`lem-cc-difference`, the complexity class of the Polish subgroup
+$A\times B$ is $\mathrm D(\boldsymbol\Pi^0_\theta)$. {prf:ref}`lem-toi-nuclear-transfer`
+gives an injective nuclear operator from the same domain into $Y$, with dense range
+homeomorphic to $A\times B$, and by {prf:ref}`rem-toi-nuclear-complexity` its
+complexity class is the same, as $\theta\geq3$.
 :::
 
 (sec-cc-banach-realizations)=

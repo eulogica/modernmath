@@ -4924,3 +4924,13 @@ J02W sec:toi-nuclear
 J02X lem:toi-nuclear-transfer
 J02Y rem:toi-nuclear-complexity
 9340 cor:cc-oi-solecki-models
+9341 cor:cc-bdp13
+9342 sec:cc-fixed-james
+9343 rem:cc-complex
+9344 lem:cc-hilbert-defect-quotient
+9345 cor:cc-fixed-james-additive
+9346 lem:cc-extension-balls
+9347 prop:cc-case2-never
+9348 cor:cc-examples-not-closed
+9349 rem:cc-example-operator
+934A prop:cc-bdp210
