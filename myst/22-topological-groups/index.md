@@ -32,8 +32,7 @@ Polish groups in turn: [non-Archimedean groups](#sec-non-archimedean),
 and, from a preprint of LogicArtificialis whose proofs are reproduced in
 [](#sec-proofs-cohomological-length-groupoids), the
 [cohomological length of groupoids](#sec-cohomological-length-groupoids), and, from a preprint
-of LogicArtificialis whose proofs are reproduced in
-[](#sec-proofs-exactness-amenability-groupoids), the equivalence of
+of LogicArtificialis, the equivalence of
 [exactness and amenability at infinity](#sec-exactness-amenability-groupoids) for étale
 groupoids. *22Bxx Locally compact abelian groups (LCA
 groups)* treats [Pontryagin duality](#sec-pontryagin-duality), and shows that
