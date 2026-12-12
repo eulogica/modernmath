@@ -51,8 +51,9 @@ infinite monothetic extremely amenable Polish group
 The unitary groups of trace-class perturbations of the identity are extremely
 amenable in the trace norm, by a variance estimate for Lipschitz functions along
 the subgroups $\operatorname{SU}(m)$ of $\operatorname{SU}(N)$. The results of this
-subsection are from a preprint of Codenotti and Lupini posted on Zenodo
-{cite}`LupiniInductive2026`, which has not been refereed. The same union of the
+subsection are due to Codenotti, Geiß and Lupini, from a preprint posted on
+Zenodo {cite}`LupiniInductive2026`, which has not been refereed; its posted version,
+of 13 September 2026, lists Codenotti and Lupini as its authors. The same union of the
 groups $\operatorname{SU}(n)$ with its finest group topology, the final topology,
 is not extremely amenable ([](#sec-inductive-limits)).
 
@@ -380,7 +381,7 @@ Also $e^{-\mathrm i\operatorname{Tr} A_n}\to1$. The triangle inequality therefor
 gives $h_n\to u$ in trace norm.
 :::
 
-:::{prf:theorem} Codenotti–Lupini, Theorem 1.5 of {cite}`LupiniInductive2026`
+:::{prf:theorem} Codenotti–Geiß–Lupini, Theorem 1.5 of {cite}`LupiniInductive2026`
 :label: thm-lupini-trace-class
 
 The group
