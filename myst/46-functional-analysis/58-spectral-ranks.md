@@ -335,8 +335,8 @@ $\sum_n2^nb_n\in\mathbb Z$ in the $2$-adic integers.
 :label: rem-la-spr-corrections
 
 {prf:ref}`thm-la-spr-continuous-trace`(2) corrects the assertion, in the version of
-{cite}`LupiniDerivationLength2026` reproduced in
-[](#sec-proofs-derivation-automorphism-length), that a separable
+{cite}`LupiniDerivationLength2026` on which
+[](#sec-derivation-automorphism-length) draws, that a separable
 continuous-trace algebra can have inner automorphism group of exact class
 $D(\boldsymbol\Pi^0_2)$, which would give length $\tfrac12+\varepsilon$; part (4)
 corrects the exclusion of the stable value $\tfrac12$ in a draft of Bergfalk, Lupini
