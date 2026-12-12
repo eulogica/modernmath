@@ -68,3 +68,5 @@ def:gcl-bounded-cohomological-length	def:la-bounded-cohomological-length
 eq:gcl-bounded-cohomological-length-normalization	def:la-bounded-cohomological-length
 sec:proofs-cuntz	sec:cu-prelim
 sec:cu-main-results	sec:cu-prelim
+sec:proofs-stable-kirchberg	sec:st-dynamics
+sec:st-main-results	sec:st-dynamics
