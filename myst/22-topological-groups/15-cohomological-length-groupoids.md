@@ -1849,7 +1849,7 @@ function in that neighbourhood has a principal logarithm $f$ with $\Vert
 f\Vert _\infty<s/2$, and
 
 $$
-\partial ^{\times}\exp_i(f)=\exp_i(\partial f)\in\exp_i(O_{s}).\qedhere
+\partial ^{\times}\exp_i(f)=\exp_i(\partial f)\in\exp_i(O_{s}).
 $$
 :::
 
