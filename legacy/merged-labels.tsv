@@ -38,3 +38,11 @@ thm:pw-measure-aut-umf	thm:lupini-aut-measure
 rem:lupini-aut-measure	thm:lupini-aut-measure
 thm:lupini-nuclear	thm:pw-nuclear-weak-umf
 sec:proofs-maps-transformations	sec:maps-transformations
+# 12 December 2026: the entry on inductive limits of compact Lie groups was rewritten by
+# topic; its trace-norm results moved to the catalogue of extremely amenable groups.
+thm:ind-free-intro	thm:lupini-inductive-free
+thm:ind-trace-intro	thm:lupini-trace-class
+eq:ind-variance-intro	thm:ind-variance
+sec:proofs-inductive-limits	sec:inductive-limits
+sec:ind-main-results	sec:inductive-limits
+sec:ind-encyclopaedia-proofs	sec:inductive-limits
