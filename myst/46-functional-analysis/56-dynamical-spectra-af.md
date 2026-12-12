@@ -8141,7 +8141,7 @@ permit the companion exclusion.
 The available realisation tools have complementary roles. The
 additive-range theorem (Theorem 21 of {cite}`LupiniCorrigendum2026`) establishes the exact
 additive alternative and its terminal $F_\sigma$ condition.
-Theorem 4.15 of {cite}`LupiniOperatorImages2026` additionally realises these
+{prf:ref}`thm-toi-all-additive-universal` additionally realises these
 classes on a fixed $\ell^1$ domain in every infinite-dimensional
 separable Banach target, with simultaneous compact tests of range
 and ball membership. The operators may be chosen $r$-nuclear for
@@ -8233,7 +8233,7 @@ $$
 where $a_k=0$ beyond its support. This is a bounded-variation
 estimate, and does not give an estimate in $\|a\|_\infty$.
 Bounded-variation constructions also occur in the additive operator
-ranges of Theorem 4.15 of {cite}`LupiniOperatorImages2026`.
+ranges of {prf:ref}`thm-toi-all-additive-universal`.
 :::
 
 (sec-afs-transfer-and-exclusion-across-the-classes)=

@@ -1,5 +1,5 @@
 ---
-description: "General topology, including spaces of sequences and trees, Polish and compact metrizable spaces, Baire category, perfect sets, and automatic continuity."
+description: "General topology, including spaces of sequences and trees, Polish and compact metrizable spaces, Baire category, perfect sets, automatic continuity, and the topology of operator images."
 ---
 
 (sec-about-general-topology)=
@@ -8,8 +8,8 @@ description: "General topology, including spaces of sequences and trees, Polish 
 This area of [ModernMath](#sec-modernmath) is the area 54-XX of MSC2020, the
 Mathematics Subject Classification. Its entries treat Baire category and Baire
 spaces, spaces of sequences and trees, Polish spaces, the classification of compact metrizable spaces by Borel
-reducibility, perfect sets and the Cantor set, and Baire category and automatic
-continuity for Polish groups. Permanent tags assigned
+reducibility, perfect sets and the Cantor set, Baire category and automatic
+continuity for Polish groups, and the topology of operator images. Permanent tags assigned
 in this area begin with J; items that already had a tag keep it.
 
 Its entries are grouped by the sub-areas of MSC2020 that hold their primary
@@ -27,9 +27,12 @@ theorem; and the
 where homeomorphism is a complete orbit equivalence relation. *54Hxx Connections of general topology with other structures,
 applications* treats [perfect sets](#sec-perfect-sets), with the
 Cantor–Bendixson theorem, the embedding of the Cantor space into nonempty perfect
-complete metric spaces and the ternary Cantor set; and
+complete metric spaces and the ternary Cantor set;
 [Baire category and automatic continuity](#sec-automatic-continuity) for
-Polish groups, with the open mapping theorem for Polish groups.
+Polish groups, with the open mapping theorem for Polish groups; and the
+[topology of operator images](#sec-operator-image-topology): their absolute Borel
+classes, $Z$-sets, strong universality and absorbing spaces, with universal operator
+images of $\ell^1$ in every additive class.
 
 [](#sec-baire-category), [](#sec-sequence-spaces), [](#sec-polish-spaces)
 and [](#sec-perfect-sets) set up the spaces and the
@@ -44,7 +47,9 @@ for separable Banach spaces.
 [](#sec-compact-metrizable-classification) measures homeomorphism by the
 Borel reducibility of the area Mathematical logic and foundations, and it
 continues the [classification of Polish metric spaces](#sec-polish-metric-spaces)
-there.
+there. The operator images of [](#sec-operator-image-topology) are the
+[Fréchet subspaces](#sec-operator-ranges) of the area Mathematical logic and
+foundations, seen with the topology inherited from their targets.
 
 **Conventions.** $\mathbb{N}=\{0,1,2,\dots\}$, and the Baire space
 $\mathbb{N}^{\mathbb{N}}$ carries the product of the discrete topologies. A
