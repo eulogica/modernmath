@@ -518,6 +518,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "BorelSpace",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/BorelSpace/Basic.lean",
+  "kind": "class",
+  "line": 114,
+  "labels": [
+   "def:borel-sets"
+  ],
+  "sha256": "4249d0fd3160f191501f2ce4ae6aaed2c32c9cd1d691d6367c22852e6a737880",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CantorScheme.Antitone",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/CantorScheme.lean",
@@ -895,6 +908,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Continuous.measurableEmbedding",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "theorem",
+  "line": 854,
+  "labels": [
+   "thm:lusin-souslin"
+  ],
+  "sha256": "ab0a8127b6a8d5588bf51c04417a3681cdba0842c8ab409a0e0ab1e0bc799fdc",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousLinearMap.exists_preimage_norm_le",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Operator/Banach.lean",
@@ -917,6 +943,19 @@
    "thm:open-mapping"
   ],
   "sha256": "d8bb4f67862d0803fdb47e33e491ae487e5e9115046476451a1e2be521f2ee6b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousOn.measurableEmbedding",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "theorem",
+  "line": 865,
+  "labels": [
+   "thm:lusin-souslin"
+  ],
+  "sha256": "fd9ebb9dc1c8ec0897ee21c2f4ed98975a0fd1ba4b4e897cb645d4e904734e7d",
   "group": 2,
   "review": "Mathlib"
  },
@@ -3393,6 +3432,98 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Measurable",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/MeasurableSpace/Defs.lean",
+  "kind": "def",
+  "line": 492,
+  "labels": [
+   "def:borel-sets"
+  ],
+  "sha256": "28609f431f60cb549c399135fd949f32d07c08e782d039b0745ebab6802a8646",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Measurable.exists_continuous",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "theorem",
+  "line": 332,
+  "labels": [
+   "thm:borel-continuous"
+  ],
+  "sha256": "847b77e3649f78e32c4b22bacbc9a2523d134378a07d8f8ab866c88e437d5a8d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Measurable.measurableEmbedding",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "theorem",
+  "line": 882,
+  "labels": [
+   "thm:lusin-souslin"
+  ],
+  "sha256": "e53e1e85e3845ecf44dd917d4cac0756fac8b036e6c8e3ca82e5aba794ff81b8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasurableEmbedding.schroederBernstein",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/MeasurableSpace/Embedding.lean",
+  "kind": "def",
+  "line": 727,
+  "labels": [
+   "thm:borel-schroeder-bernstein"
+  ],
+  "sha256": "9675d7a1c3cf3cc6f404970a2de34c2f5ee75ef129e2ee166785166a8af9999c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasurableEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/MeasurableSpace/Embedding.lean",
+  "kind": "structure",
+  "line": 180,
+  "labels": [
+   "def:borel-sets"
+  ],
+  "sha256": "4f654c6bd061ed69fbca6d3ee2ce91b73278522fec9aacf7e3d023d9defa133b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasurableSet.analyticSet",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "theorem",
+  "line": 318,
+  "labels": [
+   "prop:analytic-closure",
+   "thm:souslin"
+  ],
+  "sha256": "8ecf43e717c35eda224ccc39cb56759e53eb5dcf7f29a836e6ae93dc3363c637",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasurableSet.analyticSet_image",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "theorem",
+  "line": 354,
+  "labels": [
+   "def:analytic"
+  ],
+  "sha256": "1670012ac3f214300bb9ef0b713402e9a60f7f4499184353efbb0f1cf5806752",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasurableSet.baireMeasurableSet",
   "source": "mathlib",
   "file": "Mathlib/Topology/Baire/BaireMeasurable.lean",
@@ -3402,6 +3533,32 @@
    "prop:baire-property"
   ],
   "sha256": "f14e7ead6196d3eb8c732e6602fa92cc8093ee30132443bfeab583debcc0ac20",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasurableSet.image_of_continuousOn_injOn",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "theorem",
+  "line": 821,
+  "labels": [
+   "thm:lusin-souslin"
+  ],
+  "sha256": "fc5022c5ac5e58a27f753d762f9417118aa393df19e273979676689380e6b273",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasurableSet.image_of_measurable_injOn",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "theorem",
+  "line": 835,
+  "labels": [
+   "thm:lusin-souslin"
+  ],
+  "sha256": "e0326a2555020f6a2807d2cfcf0b04596fd9fd98cb4bd5fd461b2f118677649d",
   "group": 2,
   "review": "Mathlib"
  },
@@ -3445,15 +3602,198 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasurableSet.standardBorel",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "theorem",
+  "line": 1110,
+  "labels": [
+   "cor:borel-subspace-standard"
+  ],
+  "sha256": "2950fa849f0b1711163f66dfbce75af82bc504095ad4d6227d56e674296bdc12",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.AnalyticSet",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "def",
+  "line": 187,
+  "labels": [
+   "def:analytic"
+  ],
+  "sha256": "d6005c1c2413b0b6658161fa8cbf72ce32b0263d34fab1ddf1246ebecd18ddc5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.AnalyticSet.iInter",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "theorem",
+  "line": 245,
+  "labels": [
+   "prop:analytic-closure"
+  ],
+  "sha256": "d1a96f75edb85a54450a90051784375445bae3bd338f165d3b25190e9c119753",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.AnalyticSet.iUnion",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "theorem",
+  "line": 286,
+  "labels": [
+   "prop:analytic-closure"
+  ],
+  "sha256": "a4fc6ccfbe163496a2417deb0902bf80bb6a07cbdb26a489af8ebaa5c251c8d4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.AnalyticSet.image_of_continuous",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "theorem",
+  "line": 240,
+  "labels": [
+   "prop:analytic-closure"
+  ],
+  "sha256": "a77f24a06ff3dd397146e7e722ae52644f823193ae23c3eb90e749636408990e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.AnalyticSet.image_of_continuousOn",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "theorem",
+  "line": 230,
+  "labels": [
+   "prop:analytic-closure"
+  ],
+  "sha256": "c0332465a73b09bc0a76d2b2789c91294f3b79cf4d92180c805d7fc5cf2a0234",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.AnalyticSet.measurableSet_of_compl",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "theorem",
+  "line": 526,
+  "labels": [
+   "thm:souslin"
+  ],
+  "sha256": "b2996ef4f6253879dbd8bfb37e1b07d9e62f3d4810d41bf93f274eeca2a010f0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.AnalyticSet.measurablySeparable",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "theorem",
+  "line": 514,
+  "labels": [
+   "thm:lusin-separation"
+  ],
+  "sha256": "bf323c49afcfd8457c9718b6c2d92a6ecdee27017d0e4b700ec0afe8cdd8bb46",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.AnalyticSet.preimage",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "lemma",
+  "line": 367,
+  "labels": [
+   "prop:analytic-closure"
+  ],
+  "sha256": "91644343ea3ab43425736f672e5f7446a520baf6eab8c00b83ffcab19b992bf3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.MeasurablySeparable",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "def",
+  "line": 381,
+  "labels": [
+   "thm:lusin-separation"
+  ],
+  "sha256": "a2853db17e77494572cfac0e89f6bc975100d42508553e31a80ff8e9db1daf7a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.analyticSet_iff_exists_polishSpace_range",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "theorem",
+  "line": 213,
+  "labels": [
+   "def:analytic"
+  ],
+  "sha256": "d164b31c0fb0008c410ba7640be0dee93f7e77de75690879b3b7f262670b361f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.borel_eq_borel_of_le",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
   "kind": "theorem",
   "line": 891,
   "labels": [
+   "thm:borel-continuous",
    "thm:clopen-topology"
   ],
   "sha256": "a407a3120f76b866f660e0df51681e07c0665c622714b4e9bfc88d608ea20b69",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.embeddingReal",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/EmbeddingReal.lean",
+  "kind": "def",
+  "line": 67,
+  "labels": [
+   "cor:standard-borel-real"
+  ],
+  "sha256": "1c5ab824743da96076a69c0604d7b8d0ad6250b06b6a0792acd6bbbe5ac4bc4a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.exists_measurableEmbedding_real",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/EmbeddingReal.lean",
+  "kind": "theorem",
+  "line": 61,
+  "labels": [
+   "cor:standard-borel-real"
+  ],
+  "sha256": "f8fbf77d918497915ea50e859eb97b2378e54b7118acb62a1ab75b8c33ecb7a1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.exists_subset_real_measurableEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/EmbeddingReal.lean",
+  "kind": "theorem",
+  "line": 46,
+  "labels": [
+   "cor:standard-borel-real"
+  ],
+  "sha256": "f811cd6e9d91d9d09736a5a56956f8e5847bb69c0f2611b36a2eacd0bf462508",
   "group": 2,
   "review": "Mathlib"
  },
@@ -3467,6 +3807,45 @@
    "cor:clopenable-borel"
   ],
   "sha256": "87486e4238facb9deff2acdf85768d4da73e7283499a192035da9c1f56e5b48d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.measurableEmbedding_embeddingReal",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/EmbeddingReal.lean",
+  "kind": "lemma",
+  "line": 70,
+  "labels": [
+   "cor:standard-borel-real"
+  ],
+  "sha256": "1da25eec8ce7e4bacc98bb4f2c05969f2d781bee81dfb1e2154bfcf3492d85b5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.measurableSet_range_of_continuous_injective",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "theorem",
+  "line": 662,
+  "labels": [
+   "thm:lusin-souslin"
+  ],
+  "sha256": "0b8a769de5176be5daaee56416bcc99bf14a7df275afa83858647b9f001d9463",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.measurablySeparable_range_of_disjoint",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "theorem",
+  "line": 401,
+  "labels": [
+   "thm:lusin-separation"
+  ],
+  "sha256": "bbf8af3f0a4d049ef0c3ca0a0526a6470c57f0e555755f1cebc59479de9ada88",
   "group": 2,
   "review": "Mathlib"
  },
@@ -4395,6 +4774,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "PolishSpace.Equiv.measurableEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "def",
+  "line": 1210,
+  "labels": [
+   "thm:isomorphism-theorem"
+  ],
+  "sha256": "af4bc77e10c389191677dd81e1dd7a7ea5563a477368f2d0944a1ed6183967ba",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "PolishSpace.IsClopenable",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Polish.lean",
@@ -4434,6 +4826,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "PolishSpace.borelSchroederBernstein",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "def",
+  "line": 1186,
+  "labels": [
+   "thm:borel-schroeder-bernstein"
+  ],
+  "sha256": "c3fd8398152813055a86b83028daa6558d365f797c6b0b46053343cb5e44b8dc",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "PolishSpace.exists_nat_nat_continuous_surjective",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Polish.lean",
@@ -4469,6 +4874,32 @@
    "lem:join-polish-topologies"
   ],
   "sha256": "dc1ee1d6c443bd15152412203b7400e47de0bf2947bfbab29990b5ffaf4199ea",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PolishSpace.measurableEquivNatBoolOfNotCountable",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "def",
+  "line": 1193,
+  "labels": [
+   "thm:isomorphism-theorem"
+  ],
+  "sha256": "a41ee37dd053abbcbc1209bbccf8fd230f4d868528b455faf680533ce6b90315",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PolishSpace.measurableEquivOfNotCountable",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "def",
+  "line": 1205,
+  "labels": [
+   "thm:isomorphism-theorem"
+  ],
+  "sha256": "309d3ccb8e01297fd674b4c8311c9339bc5aadd7e7f85789ec7ddcc523565358",
   "group": 2,
   "review": "Mathlib"
  },
@@ -4560,6 +4991,45 @@
    "prop:gdelta-t1"
   ],
   "sha256": "8d3bbd83cd6fe73eaa653907340029287b46b4b90aa6de634bdcde22733d4cc2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StandardBorelSpace",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "class",
+  "line": 84,
+  "labels": [
+   "def:standard-borel"
+  ],
+  "sha256": "d6d287c78c37ead675f2272be7201131ff2c15120241c3d07fb54eff88271a36",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StandardBorelSpace.pi_countable",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "instance",
+  "line": 155,
+  "labels": [
+   "def:standard-borel"
+  ],
+  "sha256": "7c7ddcdc50eceb28122d7f9e9b80de21c759da3d02be3dbf2bec4e8920a452ab",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StandardBorelSpace.prod",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "instance",
+  "line": 149,
+  "labels": [
+   "def:standard-borel"
+  ],
+  "sha256": "bbf081bfb37ccfdb92e979e783f5e6c0d1d3060f8d31c16dc9aa82a07a8c18bf",
   "group": 2,
   "review": "Mathlib"
  },
@@ -4742,6 +5212,19 @@
    "thm:uniform-boundedness"
   ],
   "sha256": "402f292a1ae944ae46cf129bc67429888d807a2041fad9e6ce2298fe0ceccf3e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "borel",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/BorelSpace/Basic.lean",
+  "kind": "def",
+  "line": 51,
+  "labels": [
+   "def:borel-sets"
+  ],
+  "sha256": "fca98a6e102e1f98cd93d6bda0efaf8e9fd8cc1029db9b27ebe1ebbe78a311ae",
   "group": 2,
   "review": "Mathlib"
  },
@@ -5068,6 +5551,19 @@
    "thm:baire-closed-cover"
   ],
   "sha256": "83c8c781470d788cc3137fef90f9c6de4f485081b91e6172eb36febfe8294b54",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "eq_borel_upgradeStandardBorel",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "def:standard-borel"
+  ],
+  "sha256": "c20ad026e53a7e67f80ed1810aeef113dc9bff23d7dd00d1ea5a17ef35dd9b6f",
   "group": 2,
   "review": "Mathlib"
  },
@@ -5720,6 +6216,19 @@
    "prop:invariant-under-power-preimage"
   ],
   "sha256": "47b66ad44f7eb39ad307a8d99f3b31365bfdea78a5aa830eb555cd8a8554ab34",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "upgradeStandardBorel",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "def",
+  "line": 101,
+  "labels": [
+   "def:standard-borel"
+  ],
+  "sha256": "4d63854dace74f2a23b19fdcbbcd6bb0475fd1cbe59cf1baf798d8c7312b7721",
   "group": 2,
   "review": "Mathlib"
  },
