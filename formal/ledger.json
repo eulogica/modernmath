@@ -882,6 +882,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CompletePseudometrizable.iInf",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Polish.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "lem:join-polish-topologies"
+  ],
+  "sha256": "b04be8fa6e7d460e2d708cc906adfefb58880b8146228ada4dd9f985a64c5c3d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousLinearMap.exists_preimage_norm_le",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Operator/Banach.lean",
@@ -2625,6 +2638,20 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsClosed.isClopenable",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Polish.lean",
+  "kind": "theorem",
+  "line": 339,
+  "labels": [
+   "lem:join-polish-topologies",
+   "prop:clopenable"
+  ],
+  "sha256": "e78724a3b864dbe411a1751d6af2bb11d46545c349064c2043b68606a84f11ce",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsClosed.isGδ",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/GDelta.lean",
@@ -2647,6 +2674,19 @@
    "prop:nowhere-dense"
   ],
   "sha256": "f0bb5d0bf1f812ad3796ffc9d2ddfee0217c5bfbd73d9ea6062aa4a3dae00181",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsClosed.polishSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Polish.lean",
+  "kind": "theorem",
+  "line": 100,
+  "labels": [
+   "prop:polish-operations"
+  ],
+  "sha256": "d6483bdea726efd5b519fd43ce0d665698a6c61509fdf779e5664d929440852a",
   "group": 2,
   "review": "Mathlib"
  },
@@ -2816,6 +2856,32 @@
    "prop:gdelta-operations"
   ],
   "sha256": "1c8d92696b1f56c290942acf50c5e5afb3f7157caca906ce9993a5247e05fb15",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGδ.isCompletelyMetrizableSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Polish.lean",
+  "kind": "theorem",
+  "line": 304,
+  "labels": [
+   "thm:gdelta-polish"
+  ],
+  "sha256": "2772c0302952921cf61aea05ae82393c02bd5c52caffcb733f23c49f1c511e15",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGδ.polishSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Polish.lean",
+  "kind": "theorem",
+  "line": 311,
+  "labels": [
+   "thm:gdelta-polish"
+  ],
+  "sha256": "83506b1bedea62f3b7cb84cc2fd8380424913d2193b44b75f9128162977cad29",
   "group": 2,
   "review": "Mathlib"
  },
@@ -3184,6 +3250,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsOpen.isClopenable",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Polish.lean",
+  "kind": "theorem",
+  "line": 364,
+  "labels": [
+   "prop:clopenable"
+  ],
+  "sha256": "ad6436c20797f3db2026d2859c9cba55df84ee05897333d6d89f77debb4c2b8a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsOpen.isGδ",
   "source": "mathlib",
   "file": "Mathlib/Topology/GDelta/Basic.lean",
@@ -3206,6 +3285,19 @@
    "prop:perfect-space"
   ],
   "sha256": "80eff7efc180587fa339fd22ad0dac4a60bf4b118828dbc9ec79b4fa1fc8f1ae",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsOpen.polishSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Polish.lean",
+  "kind": "theorem",
+  "line": 321,
+  "labels": [
+   "thm:gdelta-polish"
+  ],
+  "sha256": "e26eba267d8a9fb76ae5066ad41433ad6de74a7e3bf5ad263df912e3dd1e8bc3",
   "group": 2,
   "review": "Mathlib"
  },
@@ -3314,6 +3406,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasurableSet.isClopenable",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "theorem",
+  "line": 309,
+  "labels": [
+   "thm:clopen-topology"
+  ],
+  "sha256": "085960f9af4a4f28c9413681d1daa5323bd14f65f221a7149ada3a3c84b12dda",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasurableSet.isClopenable'",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "theorem",
+  "line": 1100,
+  "labels": [
+   "thm:clopen-topology"
+  ],
+  "sha256": "7f1c5f2fa33758bb4edee849a72546fbb1e70d38f5732b1a83b5e796624932a5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasurableSet.residualEq_isOpen",
   "source": "mathlib",
   "file": "Mathlib/Topology/Baire/BaireMeasurable.lean",
@@ -3323,6 +3441,32 @@
    "prop:baire-property"
   ],
   "sha256": "1532ee648f3af708383f844dc30b053be26bd90cf96c81508f5390272bde07d4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.borel_eq_borel_of_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "theorem",
+  "line": 891,
+  "labels": [
+   "thm:clopen-topology"
+  ],
+  "sha256": "a407a3120f76b866f660e0df51681e07c0665c622714b4e9bfc88d608ea20b69",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.isClopenable_iff_measurableSet",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "theorem",
+  "line": 903,
+  "labels": [
+   "cor:clopenable-borel"
+  ],
+  "sha256": "87486e4238facb9deff2acdf85768d4da73e7283499a192035da9c1f56e5b48d",
   "group": 2,
   "review": "Mathlib"
  },
@@ -4238,6 +4382,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "PolishSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Polish.lean",
+  "kind": "class",
+  "line": 65,
+  "labels": [
+   "def:polish-space"
+  ],
+  "sha256": "518464b7ec9bfd1647189138cf6a06727b02146d587dc9145dfeb57425a7078b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PolishSpace.IsClopenable",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Polish.lean",
+  "kind": "def",
+  "line": 334,
+  "labels": [
+   "def:clopenable"
+  ],
+  "sha256": "66a4166dd5fc36f5b2ae53cb148aaeb18502cda8f82de306c9c8f08350a2f595",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PolishSpace.IsClopenable.compl",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Polish.lean",
+  "kind": "theorem",
+  "line": 359,
+  "labels": [
+   "prop:clopenable"
+  ],
+  "sha256": "5cadcd33e51d0b260b7b6f9fd76185ad2c4bc8e8a806efbc71188f4e1a212bdd",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PolishSpace.IsClopenable.iUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Polish.lean",
+  "kind": "theorem",
+  "line": 369,
+  "labels": [
+   "prop:clopenable"
+  ],
+  "sha256": "ab69edcf2fe20d146e4d42f09bc9a432c1c11103d827b4bb7d91cc40e16afa07",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "PolishSpace.exists_nat_nat_continuous_surjective",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Polish.lean",
@@ -4247,6 +4443,32 @@
    "thm:baire-space-surjection"
   ],
   "sha256": "0bdb6fefacc3872dbb60be1f9f86a6067915a6c43454a7cd49fb829e324ad01a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PolishSpace.exists_polishSpace_forall_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Polish.lean",
+  "kind": "theorem",
+  "line": 133,
+  "labels": [
+   "lem:join-polish-topologies"
+  ],
+  "sha256": "079302412f44a3e56a724fc624d6389f6057d5850012dc8e2fa8fef2ab765b05",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PolishSpace.iInf",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Polish.lean",
+  "kind": "theorem",
+  "line": 116,
+  "labels": [
+   "lem:join-polish-topologies"
+  ],
+  "sha256": "dc1ee1d6c443bd15152412203b7400e47de0bf2947bfbab29990b5ffaf4199ea",
   "group": 2,
   "review": "Mathlib"
  },
@@ -4351,6 +4573,71 @@
    "thm:nakayama"
   ],
   "sha256": "8fd36633c41babce76f0a594de20644a06d277dc929147e6ee9924f4e8437bad",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsCompletelyMetrizableSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/CompletelyMetrizable.lean",
+  "kind": "class",
+  "line": 159,
+  "labels": [
+   "def:polish-space"
+  ],
+  "sha256": "2203e67c298ea0b45a1897b1ded20fbcdd5c55a63bbbc33d82a56e15cc60e1c3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsCompletelyMetrizableSpace.pi_countable",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/CompletelyMetrizable.lean",
+  "kind": "instance",
+  "line": 225,
+  "labels": [
+   "prop:polish-operations"
+  ],
+  "sha256": "53352696fd02af620c50822448c0255924f57a5dea6cec12d738a35fd4d035fa",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsCompletelyMetrizableSpace.sigma",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/CompletelyMetrizable.lean",
+  "kind": "instance",
+  "line": 231,
+  "labels": [
+   "prop:polish-operations"
+  ],
+  "sha256": "ce9ae531ac55f035abeae0f44a0578e0953db22d99d57c8de5feac715c76e0dc",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.upgradeIsCompletelyMetrizable",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/CompletelyMetrizable.lean",
+  "kind": "def",
+  "line": 210,
+  "labels": [
+   "def:polish-space"
+  ],
+  "sha256": "ad8054a1f8c437c68da08ca13e17b73c5482c1e1f52de4abc25b63f14ecf4666",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsClosedEmbedding.polishSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Polish.lean",
+  "kind": "theorem",
+  "line": 83,
+  "labels": [
+   "prop:polish-operations"
+  ],
+  "sha256": "2f80d4e2e8aaa15320e479df8df27fc760605b8924880a0ec31f8e64160fd162",
   "group": 2,
   "review": "Mathlib"
  },

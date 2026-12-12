@@ -4734,3 +4734,6 @@ J01M def:tree
 J01N prop:tree-closed-sets
 J01O def:tree-operations
 J01P prop:tree-operations
+933E def:clopenable
+933F prop:clopenable
+933G cor:clopenable-borel
