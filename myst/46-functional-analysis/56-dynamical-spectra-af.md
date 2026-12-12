@@ -1,5 +1,5 @@
 (sec-dynamical-spectra-af)=
-# Dynamical spectra of AF algebras
+# Dynamical spectra of AF and scattered C*-algebras
 
 The dynamical spectrum of a class of separable unital C*-algebras is the set of
 the dynamical lengths $\ell(A)=(\ell_{\operatorname{aut}}(A),\ell_{\operatorname{Aut}}(A))$
@@ -21,7 +21,14 @@ values come from zero-dimensional incidence systems: suspended along ordinal
 intervals over successor bases, and multiplied along cofinal ordinal blocks over
 limit bases. The section also computes the spectra of the scattered,
 continuous-trace, simple and homogeneous classes, and shows that a calculation on
-finite blocks need not determine the length of their compact wedge. It has not been refereed; its results are proved below by its arguments.
+finite blocks need not determine the length of their compact wedge. The
+computation for scattered algebras and the compact endpoint of their Cartan
+spectrum ([](#sec-afs-scattered-algebras)) are from a second preprint of
+LogicArtificialis posted on Zenodo {cite}`LupiniScattered2026`: for scattered
+algebras the five coordinates are a common countable successor ordinal, except at
+the zero tuple and at the single tuple $\mathbf S$ of a compact Weyl groupoid with
+isotropy. The preprints have not been refereed; their results are proved below by
+their arguments.
 
 :::{prf:definition} Dynamical spectra
 :label: def-la-afs-spectra
@@ -477,8 +484,11 @@ can be summarised as follows.
   {prf:ref}`prop-afs-lim-prop-relation-tower`.
 - Finite products: Lemma 6.11 of {cite}`LupiniCartanLength2026`;
   {prf:ref}`lem-afs-directsum`.
-- Scattered rigidity and ordinal witnesses: Theorems 1.1
-  and 1.2 of {cite}`LupiniScattered2026`; Theorem 1.1 and Corollary 8.2 of {cite}`LupiniFell2026`.
+- Scattered rigidity and ordinal witnesses:
+  {prf:ref}`thm-gcl-scattered-real-rigidity`,
+  {prf:ref}`prop-afs-scattered-compact-endpoint` and
+  Theorems 1.1 and 1.2 of {cite}`LupiniScattered2026`;
+  Theorem 1.1 and Corollary 8.2 of {cite}`LupiniFell2026`.
 - Geometric decomposition and residual comparison: Theorem 4.28,
   Proposition 4.33 and Corollary 4.37 of {cite}`LupiniCartanLength2026`;
   [](#sec-afs-residual-vanishing) and the preliminary rows of
@@ -620,7 +630,8 @@ $$ (eq-afs-terminalconstant)
 
 The ball is closed in stage $\alpha$, while its gauge $p_{\alpha+1}$
 induces the topology of stage $\alpha+1$. In particular, $p_1$ is
-the gauge of the intrinsic ball closed in $H_0=P$.
+the gauge of the intrinsic ball closed in $H_0=P$. These facts are also
+Lemma 4.1 of {cite}`LupiniScattered2026`.
 
 (sec-afs-an-exact-test-for-a-limit-half-step)=
 ### An exact test for a limit half-step
@@ -837,7 +848,9 @@ $\eta$ is a bijection $G_y\to G_x$ and
 $c(\gamma\eta)=c(\gamma)+c(\eta)$. Hence
 $f(x)=f(y)+c(\eta)$, so, for the convention
 $\partial f(\eta)=f(r\eta)-f(s\eta)$ used here, $c=-\partial f$.
-Thus all real cocycles are coboundaries.
+Thus all real cocycles are coboundaries. For zero-dimensional unit spaces the
+same argument, with clopen sets in place of the functions $f_j$, is
+Proposition 6.1 of {cite}`LupiniScattered2026`.
 :::
 
 :::{prf:lemma} Compact groupoids with AF twisted algebras, Lemma 4.2 of {cite}`LupiniAFSpectra2026`
@@ -983,7 +996,9 @@ compact open bisections. If $N_0$ were closed in $P$, this
 quotient would be a countable Polish group, hence discrete.
 But the nonidentity classes of $\operatorname{Ad}(u_n)$ converge to its
 identity. This contradiction proves $N_0$ is not closed,
-or equivalently $p>0$.
+or equivalently $p>0$. For scattered unit spaces the argument is
+Proposition 6.2 of {cite}`LupiniScattered2026`, where the free units $y_n$ can be
+chosen isolated, with pairwise distinct finite orbits.
 :::
 
 :::{prf:proposition} The additional low tuple is excluded in AF algebras, Proposition 4.5 of {cite}`LupiniAFSpectra2026`
@@ -1708,6 +1723,121 @@ comparison $\rho\leq\tau$ gives the converse. The argument uses the
 given twist throughout and assumes no residual principality.
 :::
 
+(sec-afs-scattered-algebras)=
+### Scattered algebras
+
+For scattered algebras the dynamical spectra are those of the scattered row of
+{prf:ref}`thm-afs-structural-spectra`. The results of this subsection are from a
+preprint of LogicArtificialis on scattered C*-algebras {cite}`LupiniScattered2026`:
+the real rigidity of groupoids with compact scattered unit space
+({prf:ref}`thm-gcl-scattered-real-rigidity`) leaves only ordinal derivation
+lengths, and the compact Weyl groupoids give the bottom of the Cartan spectrum.
+
+:::{prf:lemma} Lemma 5.1 of {cite}`Lin1989` and Theorem 2.2 of {cite}`HidaKoszmider2020`
+:label: lem-afs-scattered-basics
+
+Let $A$ be a separable unital scattered C*-algebra.
+
+1. $A$ is AF and of type I.
+2. Every C*-subalgebra of $A$ containing its unit is scattered.
+3. If $D$ is an abelian C*-subalgebra of $A$ containing its unit, in particular a
+   Cartan subalgebra, then $D\cong C(X)$ for a compact metrizable space $X$ that is
+   scattered, countable and zero-dimensional.
+:::
+
+:::{prf:proof}
+(1) Every scattered C*-algebra is AF in the local sense: for every
+$\varepsilon>0$ and $a_1,\ldots,a_n\in A$ there is a finite-dimensional
+C*-subalgebra $B$ of $A$ with $\operatorname{dist}(a_i,B)<\varepsilon$ for all $i$
+(Lemma 5.1 of {cite}`Lin1989`). As $A$ is separable, it is AF by
+{prf:ref}`thm-af-local`. It is of type I by {prf:ref}`thm-scattered-cstar`.
+
+(2) A C*-algebra is scattered if and only if every self-adjoint element has
+countable spectrum (Theorem 2.2 of {cite}`HidaKoszmider2020`). If $B$ is a C*-subalgebra
+of $A$ containing its unit, the spectrum of a self-adjoint element of $B$ is the
+same in $B$ and in $A$ ({prf:ref}`cor-spectral-permanence`), so it is
+countable, and $B$ is scattered.
+
+(3) By the Gelfand–Naimark theorem ({prf:ref}`thm-commutative-gelfand-naimark`),
+$D\cong C(X)$ with $X$ compact Hausdorff, and $X$ is metrizable because $D$ is
+separable. By (2) $D$ is scattered, hence so is $X$
+({prf:ref}`thm-scattered-cstar`). By
+{prf:ref}`thm-cantor-bendixson-second-countable`, $X=V\cup D_0$ with $V$
+countable and $D_0$ perfect; since every nonempty closed subset of $X$ has an
+isolated point, $D_0=\varnothing$ and $X$ is countable. Finally $X$ is
+zero-dimensional: if $x\in W$ with $W$ open, choose a continuous
+$f\colon X\to[0,1]$ with $f(x)=0$ and $f=1$ off $W$, and $c\in(0,1)\setminus f(X)$;
+then $\{f<c\}$ is a clopen neighbourhood of $x$ contained in $W$.
+:::
+
+:::{prf:corollary} Corollary 3.4 of {cite}`LupiniScattered2026`
+:label: cor-afs-scattered-derivation-length
+
+If $A$ is a separable unital scattered C*-algebra, then $d(A)$ is $0$ or a
+countable successor ordinal.
+:::
+
+:::{prf:proof}
+By {prf:ref}`lem-afs-scattered-basics`(1), $A$ is a unital AF algebra, so it has a
+standard AF diagonal $D$ ({prf:ref}`def-standard-af-diagonal`), which is a
+C*-diagonal ({prf:ref}`prop-standard-af-diagonal`). Let $G$ be the Weyl
+groupoid of $(A,D)$. {prf:ref}`cor-afs-rt-cor-comparison` gives
+$d(A)=\rho(G)$, and $\rho(G)$ is the bounded-real cohomological length
+$\ell^1_{\mathrm b}(G;\mathbb R)$ of
+{prf:ref}`def-la-bounded-cohomological-length`. The groupoid $G$ is
+second-countable, locally compact, Hausdorff and étale, so it is a locally
+compact Polish groupoid, and its unit space, the spectrum of $D$, is compact and
+scattered by {prf:ref}`lem-afs-scattered-basics`(3). By
+{prf:ref}`thm-gcl-scattered-real-rigidity`, $\rho(G)$ is $0$ or a countable
+successor ordinal.
+:::
+
+:::{prf:proposition} The compact endpoint, Proposition 6.3 of {cite}`LupiniScattered2026`
+:label: prop-afs-scattered-compact-endpoint
+
+Let $(A,D)$ be a separable unital Cartan pair with $A$ scattered, with Weyl groupoid
+$G$, and put $r(G)=\ell^1(G;\mathbb R)$. The following are equivalent:
+
+1. $G$ is compact;
+2. $r(G)=0$;
+3. $\tau(G)=0$;
+4. $\rho(G)=0$.
+
+When they hold, $\ell(A,D)=\Delta_5(0)$ if $G$ is principal and
+$\ell(A,D)=\mathbf S$ otherwise.
+:::
+
+:::{prf:proof}
+By {prf:ref}`lem-afs-scattered-basics`(3), the unit space $X$ of $G$ is compact,
+countable and zero-dimensional; $G$ is effective
+([](#sec-afs-the-five-cartan-coordinates)). {prf:ref}`lem-afs-compact`
+gives the equivalence of (1) and (2), and {prf:ref}`prop-afs-inputs`(iv) that
+of (2) and (3). By {prf:ref}`prop-afs-inputs`(iii), $\rho(G)\leq\tau(G)$, so
+(3) implies (4). Conversely, if $\rho(G)=0$, then $\tau(G)\in\{0,\tfrac12\}$ by
+{prf:ref}`thm-la-gcl-value-pairs`, since the source map of an étale groupoid
+is open; and $\tau(G)=r(G)$ by {prf:ref}`thm-la-gcl-coefficients`, which is $0$
+or a successor ordinal by {prf:ref}`thm-gcl-scattered-real-rigidity`. Hence
+$\tau(G)=0$.
+
+Suppose now that these conditions hold. By {prf:ref}`prop-afs-inputs`(ii),
+$\rho=d$ or $(\rho,d)=(0,1)$, so $d(A)\in\{0,1\}$. If $d(A)=0$, then $q(A)=0$ by
+{prf:ref}`cor-dal-type-i-zero`, since $A$ is of type I
+({prf:ref}`lem-afs-scattered-basics`(1)); if $d(A)=1$, then $q(A)=1$ by
+{prf:ref}`prop-afs-inputs`(i). As $\rho\leq\tau\leq p\leq q$, every coordinate is
+at most $1$, so by {prf:ref}`prop-afs-inputs`(iv) the tuple is one of
+$\Delta_5(0)$, $\mathbf H$, $\mathbf S$, $\mathbf J$, $\Delta_5(1)$ and $\mathbf T$;
+since $\rho=\tau=0$, it is $\Delta_5(0)$, $\mathbf S$ or $\mathbf T$, and $\mathbf T$
+is excluded by {prf:ref}`prop-afs-lowexclude`, $A$ being AF. If $G$ is
+principal, $D$ is a C*-diagonal ({prf:ref}`prop-cstar-diagonal`), and
+{prf:ref}`cor-afs-rt-cor-comparison` leaves only $\Delta_5(0)$. If $G$ is not
+principal, {prf:ref}`lem-afs-normalizers`, applied to the compact effective étale
+groupoid $G$ with zero-dimensional unit space and the twist of $(A,D)$, gives
+$p(A;D)>0$, so the tuple is $\mathbf S$.
+:::
+
+(sec-afs-the-structural-spectra)=
+### The structural spectra
+
 :::{prf:theorem} Structural spectra, Theorem 5.11 of {cite}`LupiniAFSpectra2026`
 :label: thm-afs-structural-spectra
 
@@ -1787,10 +1917,21 @@ condition. The countable reflection model is AF. Adding a matrix
 summand with its coordinate diagonal gives any prescribed largest
 dimension $n\geq2$ without changing a listed value.
 
-The scattered row follows from the independent rigidity proof in
-Theorems 1.1 and 1.2 of {cite}`LupiniScattered2026`; its positive ordinal values
-have scattered $2$-subhomogeneous Fell AF realisations by
-Theorem 1.1 and Corollary 8.2 of {cite}`LupiniFell2026`.
+The scattered row is Theorems 1.1 and 1.2 of {cite}`LupiniScattered2026`, by the
+following argument. Let $A$ be a separable unital scattered C*-algebra. By
+{prf:ref}`cor-afs-scattered-derivation-length`, $d(A)$ is $0$ or a successor
+ordinal. If $d(A)=0$, then $q(A)=0$ by {prf:ref}`cor-dal-type-i-zero`, as $A$
+is of type I ({prf:ref}`lem-afs-scattered-basics`); if $d(A)>0$, then
+$q(A)=d(A)$ by {prf:ref}`prop-afs-inputs`(i). For a Cartan subalgebra $D$ of
+$A$, {prf:ref}`cor-afs-scattered-trichotomy` gives
+$\ell(A,D)\in\{\Delta_5(0),\mathbf S\}\cup\Delta_5(O)$, where $\mathbf S$ occurs only
+when the Weyl groupoid is not principal, that is, when $D$ is not a C*-diagonal
+({prf:ref}`prop-cstar-diagonal`). A matrix algebra with its diagonal realises
+$(0,0)$ and $\Delta_5(0)$ ({prf:ref}`ex-afs-car`); {prf:ref}`ex-afs-reflection`
+realises $\mathbf S$ with a scattered algebra; and {prf:ref}`prop-afs-realize`
+and {prf:ref}`cor-afs-scattered-successor-pairs` realise $\Delta_2(O)$ and
+$\Delta_5(O)$ by scattered $2$-subhomogeneous Fell AF algebras, with standard AF
+diagonals, which are C*-diagonals.
 For simple unital algebras, Sakai's theorem gives $d=0$ (Theorem, p. 205 of {cite}`Sakai1968`); see also Theorem 8.1 of {cite}`LupiniDerivationLength2026`.
 By Theorems 8.3 and 8.4 of {cite}`LupiniDerivationLength2026`, $q=0$ exactly in the
 continuous-trace case, and $q=\tfrac12$ otherwise. A simple unital
@@ -1847,6 +1988,65 @@ finite-dimensional witnesses, and $\mathbb C$ supplies the commutative
 witness.
 :::
 
+:::{prf:corollary} Geometric trichotomy, Corollary 7.4 of {cite}`LupiniScattered2026`
+:label: cor-afs-scattered-trichotomy
+
+Let $(A,D)$ be a separable unital Cartan pair with $A$ scattered, and let $G$ be its
+Weyl groupoid. Exactly one of the following holds:
+
+1. $G$ is compact and principal, and $\ell(A,D)=\Delta_5(0)$;
+2. $G$ is compact and not principal, and $\ell(A,D)=\mathbf S$;
+3. $G$ is not compact, and $\ell(A,D)=\Delta_5(\alpha)$ for a countable successor
+   ordinal $\alpha$.
+:::
+
+:::{prf:proof}
+The three cases are mutually exclusive. If $G$ is compact,
+{prf:ref}`prop-afs-scattered-compact-endpoint` gives (1) or (2). If $G$ is not
+compact, the same proposition gives $\tau(G)\neq0$. The unit space of $G$ is compact
+and scattered ({prf:ref}`lem-afs-scattered-basics`(3)), so
+$\tau(G)=\ell^1(G;\mathbb R)$ ({prf:ref}`thm-la-gcl-coefficients`) is a countable
+successor ordinal $\alpha$ by {prf:ref}`thm-gcl-scattered-real-rigidity`. As
+$\tau(G)\geq1$, {prf:ref}`prop-afs-inputs`(iii) gives
+$\rho=\tau=d=p=q=\alpha$.
+:::
+
+:::{prf:remark} The low tuples of scattered algebras, Remark 7.5 of {cite}`LupiniScattered2026`
+:label: rem-afs-scattered-low-tuples
+
+Of the six tuples of {prf:ref}`prop-afs-inputs`(iv), exactly $\Delta_5(0)$,
+$\mathbf S$ and $\Delta_5(1)$ are dynamical lengths of Cartan pairs with scattered
+ambient algebra. By {prf:ref}`cor-afs-scattered-trichotomy`, the circle
+coordinate of such a pair is $0$ or a successor ordinal, and the tuples with circle
+coordinate $0$ are $\Delta_5(0)$ and $\mathbf S$; this excludes $\mathbf H$ and
+$\mathbf J$, whose circle coordinate is $\tfrac12$, and $\mathbf T$. Matrix
+algebras with their diagonals, {prf:ref}`ex-afs-reflection` and
+{prf:ref}`cor-afs-scattered-successor-pairs` realise the other three.
+:::
+
+:::{prf:corollary} Two Cartan subalgebras of one algebra, Corollary 7.3 of {cite}`LupiniScattered2026`
+:label: cor-afs-scattered-two-cartan
+
+The algebra $A_0$ of {prf:ref}`ex-afs-reflection` has a Cartan subalgebra $D$ and a
+standard AF diagonal $D'$ with
+
+$$
+ \ell(A_0,D)=\mathbf S,\qquad \ell(A_0,D')=\Delta_5(1).
+$$
+
+In particular, the Cartan pairs $(A_0,D)$ and $(A_0,D')$ are not isomorphic.
+:::
+
+:::{prf:proof}
+{prf:ref}`ex-afs-reflection` gives $\ell(A_0,C(X))=\mathbf S$; take $D=C(X)$. In
+particular $d(A_0)=1$. As $A_0$ is unital and AF, it has a standard AF diagonal
+$D'$, which is a C*-diagonal ({prf:ref}`prop-standard-af-diagonal`), so
+{prf:ref}`cor-afs-rt-cor-comparison` makes all five coordinates of
+$\ell(A_0,D')$ equal to $d(A_0)=1$. An isomorphism of Cartan pairs carries the
+derivations, automorphisms and Weyl twist of one pair onto those of the other, so it
+preserves the five coordinates; the two pairs are therefore not isomorphic.
+:::
+
 :::{prf:proposition} Ordinal realisations, Proposition 5.13 of {cite}`LupiniAFSpectra2026`
 :label: prop-afs-realize
 
@@ -1863,6 +2063,22 @@ omitted. The values in that corollary are successor ordinals, so no
 fractional convention is involved. See also
 Theorem 1.2 of {cite}`LupiniScattered2026` for the corresponding constant Cartan
 quintuples.
+:::
+
+:::{prf:corollary} Successor Cartan realisations, Proposition 7.1 of {cite}`LupiniScattered2026`
+:label: cor-afs-scattered-successor-pairs
+
+For every countable successor ordinal $\alpha$ there are a separable unital scattered
+$2$-subhomogeneous Fell AF algebra $A$ and a standard AF diagonal $D$ of $A$ with
+$\ell(A,D)=\Delta_5(\alpha)$.
+:::
+
+:::{prf:proof}
+{prf:ref}`prop-afs-realize` gives such an algebra $A$ with $d(A)=q(A)=\alpha$.
+Let $D$ be a standard AF diagonal of $A$. It is a C*-diagonal
+({prf:ref}`prop-standard-af-diagonal`), and since $d(A)>0$,
+{prf:ref}`cor-afs-rt-cor-comparison` makes all five coordinates of $\ell(A,D)$
+equal to $\alpha$.
 :::
 
 :::{prf:theorem} LogicArtificialis, Theorem 1.4 of {cite}`LupiniAFSpectra2026`
