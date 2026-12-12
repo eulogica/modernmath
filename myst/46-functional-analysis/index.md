@@ -102,12 +102,15 @@ preliminary algebras with a prescribed weighted spectrum, by recursion along a c
 filtration and by admissible descent ([](#sec-recursive-classification)), from
 a preprint of LogicArtificialis. For the group C*-algebras of Moore groups the
 Fell and Pedersen ranks are determined in the area Topological groups, Lie groups
-([](#sec-ranks-moore-groups)). The last entry of the sub-area
-measures the
+([](#sec-ranks-moore-groups)). The
 [classification of separable operator algebras](#sec-operator-algebra-classification)
-by Borel reducibility: AF algebras are classified by countable structures,
-simple nuclear C\*-algebras are not, and isomorphism of separable C\*-algebras
-is a complete orbit equivalence relation.
+by Borel reducibility is measured next: AF algebras are classified by countable
+structures, simple nuclear C\*-algebras are not, and isomorphism of separable
+C\*-algebras is a complete orbit equivalence relation. The last entry of the
+sub-area, from a preprint of LogicArtificialis whose proofs are reproduced in
+[](#sec-proofs-normalizer-relative-lengths), compares the derivation and
+automorphism lengths relative to a maximal abelian subalgebra with the absolute ones,
+through [normaliser correction](#sec-normalizer-relative-lengths).
 
 The entries on Banach spaces use the Baire category theorem
 ({prf:ref}`thm-baire-category`), in the area
