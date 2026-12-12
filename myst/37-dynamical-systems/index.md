@@ -43,10 +43,7 @@ with the Borel complexity of
 [the topological entropy of maps of uniform spaces](#sec-topological-entropy), followed by the universal minimal
 flows of [groups of measurable maps and of measure-space transformations](#sec-measurable-umf)
 and of [wreath products](#sec-wreath-umf).
-The entry on automorphism groups of C\*-algebras ends
-with the proofs of its results on unital Kirchberg algebras and AF algebras,
-reproduced from the preprint in which they appear
-([](#sec-proofs-unital-kirchberg-af)). *37Cxx Smooth dynamical systems: general theory* treats the
+*37Cxx Smooth dynamical systems: general theory* treats the
 [fixed points and periodic points of maps of sets](#sec-periodic-points).
 
 Many of the groups studied here are Polish groups, the subject of entries of
