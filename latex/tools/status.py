@@ -22,9 +22,7 @@ The flag is read off the sources, so it needs no upkeep of its own:
   2. otherwise from the works the statement cites (its optional argument and its text):
      preprint if any of them is a preprint, so that a result is orange as soon as some
      part of it rests on a preprint; published if all of them are published;
-  3. a statement that cites nothing takes the flag of the work it is reproduced from, in
-     the reproduced parts of the entries (which reproduce manuscripts: preprint unless
-     it cites a published work), and otherwise the flag of the works its proof cites;
+  3. a statement that cites nothing takes the flag of the works its proof cites;
   4. a result with no source at all, a short consequence proved here, gets no flag:
      `python3 latex/tools/status.py` lists these, so that a source can be added;
   5. the editor can set the flag of a result where the works it cites do not decide it,
@@ -118,8 +116,6 @@ def classify(src=None, links=None, types=None):
             out[label] = "certified"
             continue
         status = kind_of(s.get("cites", []), types)
-        if status is None and s["part"]:
-            status = "preprint"
         if status is None:
             status = kind_of(proof_cites.get(label, []), types)
         out[label] = status

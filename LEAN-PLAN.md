@@ -420,21 +420,22 @@ finds none. The rules:
   or accounts of how it was revised;
 * references give precise locators, as ModernMath already asks.
 
-**The reproduced preprints.** The reproduced parts of the entries meet the rule as well: their
-reproduced text is amended where the rule requires it (decided on 6 December 2026). A
-result the preprint states with its source named in the text names it in its header; an
-argument the preprint gives in its text becomes the proof; a deduction it leaves to the
-reader is written out, beginning "(Added for the encyclopaedia.)"; and a statement that
-leans on the text around it states its hypotheses, names the place that fixes its
-notation ("With the notation of Section~\ref{...}"), or uses a definition that sets out
-what the text introduced; a reference that only points says so ("compare"); and a
-statement that bundles a result with a consequence of later results is split, so that
-no statement depends on itself. The paragraph that opens each reproduced part lists the
-amendments.
-Nothing is added to the mathematics of the preprint beyond such deductions. Since 12
+**The reproduced preprints.** The reproduced parts of the entries met the rule as well: their
+reproduced text was amended where the rule required it (decided on 6 December 2026). A
+result the preprint stated with its source named in the text named it in its header; an
+argument the preprint gave in its text became the proof; a deduction it left to the
+reader was written out, beginning "(Added for the encyclopaedia.)"; a statement that
+leaned on the text around it stated its hypotheses, named the place that fixed its
+notation ("With the notation of Section~\ref{...}"), or used a definition that set out
+what the text introduced; a reference that only pointed said so ("compare"); and a
+statement that bundled a result with a consequence of later results was split, so that
+no statement depended on itself. The paragraph that opened each reproduced part listed
+the amendments.
+Nothing was added to the mathematics of the preprint beyond such deductions. Since 12
 December 2026 no entry reproduces a preprint: the theorems of a preprint are stated and
 proved, with adapted proofs, in the entries of their topics (AGENTS.md, "Results from
-preprints"), and the entries that still have reproduced parts are being rewritten so.
+preprints"); the entries that still had reproduced parts were rewritten so that day, and
+the sites no longer handle such parts.
 
 **What this asks of the Lean code.** The statement files follow Tau Ceti's rules for
 `Suggested.lean`: honest `sorry`, conventions pinned, Mathlib's vocabulary, individual

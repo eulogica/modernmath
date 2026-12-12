@@ -17,16 +17,9 @@ runs before anything is built) and returns:
     proofs each one illustrates (\\illustrates);
   * the subsections, and the subsection of each statement and each proof.
 
-An entry that rests on a preprint ends with the preprint reproduced: its reproduced
-part opens with a subsection labelled sec:proofs-... and runs to the next such
-subsection or to the end of the entry; every statement and proof records the reproduced
-part it lies in (its "part"), and parts() lists them.
-
-map_data() turns these into the widget's data, with links for either version, and
-roadmap() the data of the roadmap at the head of each reproduced part
-(myst/widgets/entry-roadmap.mjs). relocated() tells both sites where to show each
-proof: every proof is shown, folded, under its statement, and cites the statements it
-uses by link.
+map_data() turns these into the widget's data, with links for either version.
+relocated() tells both sites where to show each proof: every proof is shown, folded,
+under its statement, and cites the statements it uses by link.
 myst/tools/site_map.py also gives the statements of the MyST version these
 numbers, so that both versions number every statement alike.
 """
@@ -52,8 +45,6 @@ FIGURE = re.compile(r"\\begin\{figure\}(.*?)\\end\{figure\}", re.S)
 ILLUSTRATES = re.compile(r"\\illustrates\{([^}]*)\}")
 IMAGE = re.compile(r"\\includegraphics(?:\[[^\]]*\])?\{([^}]*)\}")
 SUBSECTION = re.compile(r"\\subsection\{")
-# The label of the subsection that opens the reproduced text of a preprint.
-PART_PREFIX = "sec:proofs-"
 NESTED = re.compile(r"\\begin\{")
 CITE = re.compile(r"\\cite[a-zA-Z]*\*?(?:\[[^\]]*\])*\{([^}]*)\}")
 
@@ -175,7 +166,7 @@ def read(latex_dir):
     latex_dir = Path(latex_dir)
     files = layout.stems(latex_dir)
     entries, statements, deps, proved_in, aliases, proofs = [], [], {}, {}, {}, []
-    figures, subsections, parts = [], [], []
+    figures, subsections = [], []
     raw = []  # (label, where, uses) before aliases are resolved
     section = 0
     for stem in files:
@@ -194,30 +185,19 @@ def read(latex_dir):
                                              if x.strip()] if ill else []))
         # The subsections of the file, numbered within their section; the file's
         # section starts at its \\section, whose number is the one after the current.
-        subs, opens = [], []
+        subs = []
         for k, sm in enumerate(SUBSECTION.finditer(text), 1):
             title, after = balanced(text, sm.end() - 1)
             lab = re.match(r"\s*\\label\{([^}]*)\}", text[after:])
             subs.append(sm.start())
             label = lab.group(1) if lab else ""
-            if label.startswith(PART_PREFIX):
-                opens.append((sm.start(), label))
-                parts.append(dict(label=label, title=title.strip(), file=stem,
-                                  section=section + 1, num=f"{section + 1}.{k}", subsections=[]))
             subsections.append(dict(label=label, title=title.strip(),
-                                    num=f"{section + 1}.{k}", file=stem, section=section + 1,
-                                    part=opens[-1][1] if opens else None))
-            if opens:
-                parts[-1]["subsections"].append(len(subsections) - 1)
+                                    num=f"{section + 1}.{k}", file=stem, section=section + 1))
         first_sub = len(subsections) - len(subs)
 
         def subsection_at(pos):
             k = sum(1 for start in subs if start <= pos)
             return first_sub + k - 1 if k else None
-
-        def part_at(pos):
-            inside = [label for start, label in opens if start <= pos]
-            return inside[-1] if inside else None
 
         counter, last = 0, None
         prev_end, prev_label = 0, None  # the statement environment just closed
@@ -242,7 +222,7 @@ def read(latex_dir):
                 follows = (target is not None and target == prev_label
                            and not text[prev_end:m.start()].strip())
                 proofs.append(dict(file=stem, target=target, section=section, follows=follows,
-                                   subsection=subsection_at(m.start()), part=part_at(m.start()),
+                                   subsection=subsection_at(m.start()),
                                    cites=cite_keys(body), text=body,
                                    uses=[x.strip() for u in USES.findall(body)
                                          for x in u.split(",") if x.strip()]))
@@ -265,7 +245,7 @@ def read(latex_dir):
                                    title=plain(title), cited="\\cite" in title,
                                    cites=cite_keys(title + body), text=body,
                                    section=section, file=stem,
-                                   subsection=subsection_at(m.start()), part=part_at(m.start())))
+                                   subsection=subsection_at(m.start())))
     for label, where, found, sec in raw:
         label = aliases.get(label, label)
         d = deps.setdefault(label, {"statement": [], "proof": []})
@@ -281,21 +261,15 @@ def read(latex_dir):
         p["uses"] = list(dict.fromkeys(aliases.get(u, u) for u in p["uses"]))
     return dict(entries=entries, statements=statements, deps=deps, proved_in=proved_in,
                 aliases=aliases, proofs=proofs, figures=figures,
-                subsections=subsections, parts=parts)
-
-
-def reproduced(src):
-    """The labels of the statements that lie in the reproduced parts of the entries."""
-    return {s["label"] for s in src["statements"] if s["part"]}
+                subsections=subsections)
 
 
 def relocated(src):
     """The proofs that do not come straight after their statement, which both sites
     show under it instead (folded, as every proof): for each statement, its proofs of
-    this kind, as (index in src["proofs"], proof). In the sources these are the
-    proofs that a reproduced preprint gives of its main results, which come after the
-    lemmas they use, whether the result is stated in the preprint or, when the
-    preprint only restated it, earlier in the entry."""
+    this kind, as (index in src["proofs"], proof). In the sources these are proofs
+    that a preprint gives after the lemmas they use, as the entries adapted from it
+    keep them."""
     st = {s["label"]: s for s in src["statements"]}
     out = {}
     for i, p in enumerate(src["proofs"]):
@@ -371,88 +345,6 @@ def reduce_edges(edges):
     return kept
 
 
-def roadmap(src, part, version):
-    """The roadmap of a reproduced part, given by the label of the subsection that opens
-    it: the subsections that follow that one, in order, and an edge from one subsection
-    to another when a statement or proof in the second uses a statement of the first. A
-    statement whose proof is in another subsection, such as a main result stated at the
-    start, counts as part of the subsection of its proof, which is said to prove it; so
-    does a statement earlier in the entry that the part proves. version is "myst"
-    or "latex", as for map_data()."""
-    entries = {e["n"]: e for e in src["entries"]}
-    by_label = {e["label"]: e for e in src["entries"] if e["label"]}
-    info = next((p for p in src["parts"] if p["label"] == part), None)
-    if info is None or len(info["subsections"]) < 2:
-        return None
-    stem = info["file"]
-    subs = info["subsections"][1:]
-    st = {x["label"]: x for x in src["statements"]}
-    mine = {l: x for l, x in st.items() if x["part"] == part}
-    proofs = [q for q in src["proofs"] if q["part"] == part and q["subsection"] in subs]
-    home = {l: x["subsection"] for l, x in mine.items() if x["subsection"] is not None}
-    moved = {}
-    for q in proofs:
-        t = q["target"]
-        if t in mine and home.get(t) is not None and q["subsection"] != home[t] and t not in moved:
-            moved[t] = home[t]
-            home[t] = q["subsection"]
-
-    def page(n):
-        e = entries[n]
-        if version == "myst":
-            return "/" + myst_slug(e["file"]).rstrip("/")
-        return e["label"].replace(":", "-") + ".html"
-
-    def link(label):
-        x = st[label]
-        anchor = label.replace(":", "-", 1) if version == "myst" else label
-        here = x["file"] == stem
-        name = f'{KIND_NAME.get(x["kind"], x["kind"].capitalize())} {x["num"]}'
-        return dict(text=name, href=("" if here else page(x["section"])) + "#" + anchor)
-
-    def title(sub):
-        t = re.sub(r"Section~?\\ref\{([^}]*)\}",
-                   lambda m: f'Section {by_label[m.group(1)]["n"]}' if m.group(1) in by_label
-                   else "another section", sub["title"])
-        return plain(untex(t))
-
-    # Remarks and examples are left out: they comment on the results rather than
-    # build on them.
-    edges = set()
-    for l, x in mine.items():
-        if x["kind"] in ("remark", "example"):
-            continue
-        for u in src["deps"].get(l, {}).get("statement", []):
-            if u in home and l in home and home[u] != home[l]:
-                edges.add((home[u], home[l]))
-    for q in proofs:
-        if q["target"] in st and st[q["target"]]["kind"] in ("remark", "example"):
-            continue
-        for u in q["uses"]:
-            if u in home and home[u] != q["subsection"]:
-                edges.add((home[u], q["subsection"]))
-    rows = []
-    for k in subs:
-        sub = src["subsections"][k]
-        anchor = sub["label"].replace(":", "-", 1) if version == "myst" else sub["label"]
-        stated = [l for l, x in mine.items() if x["subsection"] == k]
-        others = []
-        for q in proofs:
-            if (q["subsection"] == k and q["target"] in st and q["target"] not in mine
-                    and q["target"] not in others):
-                others.append(q["target"])
-        rows.append(dict(
-            title=title(sub), num=sub["num"] if version == "latex" else "",
-            href="#" + anchor if sub["label"] else "",
-            statements=sum(1 for l in stated if st[l]["kind"] not in ("remark", "example")),
-            states=[link(l) for l in stated if l in moved],
-            proves=[link(l) for l, h in home.items() if h == k and l in moved],
-            provesElsewhere=[link(l) for l in others]))
-    index = {k: i for i, k in enumerate(subs)}
-    return dict(version=version, rows=rows,
-                edges=sorted([index[a], index[b]] for a, b in reduce_edges(edges)))
-
-
 def myst_slug(stem):
     return layout.myst_slug(stem)
 
@@ -491,10 +383,8 @@ def map_data(src, version):
     main = {l for l, s in st.items() if s["kind"] == "theorem" and not any(
         st[w]["kind"] in ("theorem", "proposition", "corollary", "lemma", "definition")
         for w in users.get(l, ()))}
-    in_proofs = {l for l, s in st.items() if s["part"]}
-    topical = {l for l, s in st.items() if s["section"] in strand_of} - in_proofs
-    # Of the statements of the reproduced parts, the map draws only the main results.
-    results = {l for l in topical if st[l]["kind"] in RESULTS} | (main & in_proofs)
+    topical = {l for l, s in st.items() if s["section"] in strand_of}
+    results = {l for l in topical if st[l]["kind"] in RESULTS}
     with_defs = results | {l for l in topical if st[l]["kind"] == "definition"}
     import status as result_status  # status.py imports this module
     flag = result_status.classify(src)
