@@ -66,3 +66,5 @@ sec:proofs-cohomological-length-groupoids	sec:cohomological-length-groupoids
 def:gcl-cohomological-length	def:la-cohomological-length
 def:gcl-bounded-cohomological-length	def:la-bounded-cohomological-length
 eq:gcl-bounded-cohomological-length-normalization	def:la-bounded-cohomological-length
+sec:proofs-cuntz	sec:cu-prelim
+sec:cu-main-results	sec:cu-prelim
