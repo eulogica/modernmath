@@ -89,8 +89,7 @@ a preprint of LogicArtificialis whose proofs are reproduced in
 subhomogeneous and scattered C*-algebras and the standard diagonals of AF algebras
 ([](#sec-fell-algebras)) lead to the dynamical spectra of AF algebras,
 which already contain every dynamical length of a separable unital C*-algebra
-([](#sec-dynamical-spectra-af)), from a preprint of LogicArtificialis whose
-proofs are reproduced in [](#sec-proofs-dynamical-spectra-af).
+([](#sec-dynamical-spectra-af)), from a preprint of LogicArtificialis.
 Fell's structure theorem for homogeneous algebras, the topology of the primitive ideal
 space of a separable C*-algebra and Hilbert modules ([](#sec-homogeneous-algebras))
 lead to the Fell and Pedersen ranks of preliminary algebras and their joint classification with
