@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 22 | 22 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 321 | 62 | 0 | 383 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 390 | 62 | 0 | 452 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -101,6 +101,24 @@ group.
 | `ContinuousLinearMap.exists_preimage_norm_le` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/Banach.lean`, line 165 | `thm:open-mapping` | Mathlib |  |
 | `ContinuousLinearMap.isOpenMap` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/Banach.lean`, line 232 | `thm:open-mapping` | Mathlib |  |
 | `Dense.inter_of_Gδ` | Mathlib | theorem | `Mathlib/Topology/Baire/Lemmas.lean`, line 227 | `prop:baire-countable` | Mathlib |  |
+| `Descriptive.Tree.mem_of_append` | Mathlib | lemma | `Mathlib/SetTheory/Descriptive/Tree.lean`, line 44 | `def:tree` | Mathlib |  |
+| `Descriptive.Tree.mem_of_prefix` | Mathlib | lemma | `Mathlib/SetTheory/Descriptive/Tree.lean`, line 49 | `def:tree` | Mathlib |  |
+| `Descriptive.Tree.mem_pullSub_long` | Mathlib | lemma | `Mathlib/SetTheory/Descriptive/Tree.lean`, line 112 | `def:tree-operations` | Mathlib |  |
+| `Descriptive.Tree.mem_pullSub_short` | Mathlib | lemma | `Mathlib/SetTheory/Descriptive/Tree.lean`, line 108 | `def:tree-operations` | Mathlib |  |
+| `Descriptive.Tree.mem_subAt` | Mathlib | lemma | `Mathlib/SetTheory/Descriptive/Tree.lean`, line 82 | `def:tree-operations` | Mathlib |  |
+| `Descriptive.Tree.pullSub` | Mathlib | def | `Mathlib/SetTheory/Descriptive/Tree.lean`, line 99 | `def:tree-operations` | Mathlib |  |
+| `Descriptive.Tree.pullSub_adjunction` | Mathlib | lemma | `Mathlib/SetTheory/Descriptive/Tree.lean`, line 138 | `prop:tree-operations` | Mathlib |  |
+| `Descriptive.Tree.pullSub_append` | Mathlib | lemma | `Mathlib/SetTheory/Descriptive/Tree.lean`, line 145 | `prop:tree-operations` | Mathlib |  |
+| `Descriptive.Tree.pullSub_mono` | Mathlib | lemma | `Mathlib/SetTheory/Descriptive/Tree.lean`, line 135 | `prop:tree-operations` | Mathlib |  |
+| `Descriptive.Tree.pullSub_nil` | Mathlib | lemma | `Mathlib/SetTheory/Descriptive/Tree.lean`, line 142 | `prop:tree-operations` | Mathlib |  |
+| `Descriptive.Tree.pullSub_subAt` | Mathlib | lemma | `Mathlib/SetTheory/Descriptive/Tree.lean`, line 127 | `prop:tree-operations` | Mathlib |  |
+| `Descriptive.Tree.subAt` | Mathlib | def | `Mathlib/SetTheory/Descriptive/Tree.lean`, line 79 | `def:tree-operations` | Mathlib |  |
+| `Descriptive.Tree.subAt_append` | Mathlib | lemma | `Mathlib/SetTheory/Descriptive/Tree.lean`, line 86 | `prop:tree-operations` | Mathlib |  |
+| `Descriptive.Tree.subAt_mono` | Mathlib | lemma | `Mathlib/SetTheory/Descriptive/Tree.lean`, line 88 | `prop:tree-operations` | Mathlib |  |
+| `Descriptive.Tree.subAt_nil` | Mathlib | lemma | `Mathlib/SetTheory/Descriptive/Tree.lean`, line 84 | `prop:tree-operations` | Mathlib |  |
+| `Descriptive.Tree.subAt_pullSub` | Mathlib | lemma | `Mathlib/SetTheory/Descriptive/Tree.lean`, line 132 | `prop:tree-operations` | Mathlib |  |
+| `Descriptive.Tree.tree_eq_bot` | Mathlib | lemma | `Mathlib/SetTheory/Descriptive/Tree.lean`, line 58 | `prop:tree-operations` | Mathlib |  |
+| `Descriptive.tree` | Mathlib | def | `Mathlib/SetTheory/Descriptive/Tree.lean`, line 32 | `def:tree`, `prop:tree-operations` | Mathlib |  |
 | `Dynamics.IsDynCoverOf` | Mathlib | def | `Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean`, line 84 | `def:dynamical-cover` | Mathlib |  |
 | `Dynamics.IsDynCoverOf.iterate_le_pow` | Mathlib | lemma | `Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean`, line 121 | `lem:cover-multiple` | Mathlib |  |
 | `Dynamics.IsDynNetIn` | Mathlib | def | `Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean`, line 74 | `def:dynamical-cover` | Mathlib |  |
@@ -268,6 +286,17 @@ group.
 | `LinearMap.continuous_of_isClosed_graph` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/Banach.lean`, line 544 | `thm:closed-graph` | Mathlib |  |
 | `MeasurableSet.baireMeasurableSet` | Mathlib | theorem | `Mathlib/Topology/Baire/BaireMeasurable.lean`, line 98 | `prop:baire-property` | Mathlib |  |
 | `MeasurableSet.residualEq_isOpen` | Mathlib | theorem | `Mathlib/Topology/Baire/BaireMeasurable.lean`, line 158 | `prop:baire-property` | Mathlib |  |
+| `Metric.PiNatEmbed` | Mathlib | structure | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 987 | `prop:separating-embedding` | Mathlib |  |
+| `Metric.PiNatEmbed.TopologicalSpace.MetrizableSpace.of_countable_separating` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 1102 | `prop:separating-embedding` | Mathlib |  |
+| `Metric.PiNatEmbed.continuous_toPiNat` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 1047 | `prop:separating-embedding` | Mathlib |  |
+| `Metric.PiNatEmbed.distDenseSeq` | Mathlib | abbrev | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 1121 | `thm:hilbert-cube` | Mathlib |  |
+| `Metric.PiNatEmbed.embed` | Mathlib | def | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 1015 | `prop:separating-embedding` | Mathlib |  |
+| `Metric.PiNatEmbed.embed_injective` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 1017 | `prop:separating-embedding` | Mathlib |  |
+| `Metric.PiNatEmbed.exists_embedding_to_hilbert_cube` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 1160 | `thm:hilbert-cube` | Mathlib |  |
+| `Metric.PiNatEmbed.isHomeomorph_toPiNat` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 1083 | `prop:separating-embedding` | Mathlib |  |
+| `Metric.PiNatEmbed.isometry_embed` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 1032 | `prop:separating-embedding` | Mathlib |  |
+| `Metric.PiNatEmbed.metricSpace` | Mathlib | abbrev | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 1076 | `prop:separating-embedding` | Mathlib |  |
+| `Metric.PiNatEmbed.toPiNatHomeo` | Mathlib | def | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 1094 | `prop:separating-embedding` | Mathlib |  |
 | `MonoidAlgebra.Submodule.exists_isCompl` | Mathlib | theorem | `Mathlib/RepresentationTheory/Maschke.lean`, line 163 | `thm:maschke` | Mathlib |  |
 | `MonoidHom.isOpenMap_of_sigmaCompact` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/OpenMapping.lean`, line 114 | `thm:open-mapping-locally-compact` | Mathlib |  |
 | `MulAction.IsMinimal` | Mathlib | class | `Mathlib/Dynamics/Minimal.lean`, line 40 | `def:minimal`, `def:minimal-action` | Mathlib |  |
@@ -289,6 +318,45 @@ group.
 | `PerfectSpace` | Mathlib | class | `Mathlib/Topology/Perfect.lean`, line 103 | `def:perfect-set` | Mathlib |  |
 | `PerfectSpace.univ_perfect` | Mathlib | theorem | `Mathlib/Topology/Perfect.lean`, line 106 | `def:perfect-set` | Mathlib |  |
 | `PerfectlyNormalSpace` | Mathlib | class | `Mathlib/Topology/Separation/GDelta.lean`, line 65 | `prop:closed-gdelta` | Mathlib |  |
+| `PiCountable.dist` | Mathlib | def | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 923 | `def:countable-product-metric` | Mathlib |  |
+| `PiCountable.dist_eq_tsum` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 928 | `def:countable-product-metric` | Mathlib |  |
+| `PiCountable.dist_le_dist_pi_of_dist_lt` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 941 | `prop:countable-product-metric` | Mathlib |  |
+| `PiCountable.dist_summable` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 931 | `def:countable-product-metric` | Mathlib |  |
+| `PiCountable.edist` | Mathlib | def | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 808 | `def:countable-product-metric` | Mathlib |  |
+| `PiCountable.emetricSpace` | Mathlib | def | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 907 | `prop:countable-product-metric` | Mathlib |  |
+| `PiCountable.metricSpace` | Mathlib | def | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 968 | `prop:countable-product-metric` | Mathlib |  |
+| `PiCountable.min_dist_le_dist_pi` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 937 | `prop:countable-product-metric` | Mathlib |  |
+| `PiCountable.pseudoMetricSpace` | Mathlib | def | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 949 | `prop:countable-product-metric` | Mathlib |  |
+| `PiNat.completeSpace` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 454 | `prop:first-difference-metric` | Mathlib |  |
+| `PiNat.cylinder` | Mathlib | def | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 116 | `def:cylinder` | Mathlib |  |
+| `PiNat.cylinder_anti` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 127 | `prop:cylinders` | Mathlib |  |
+| `PiNat.cylinder_eq_res` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 241 | `def:cylinder` | Mathlib |  |
+| `PiNat.cylinder_zero` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 125 | `prop:cylinders` | Mathlib |  |
+| `PiNat.dist` | Mathlib | def | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 263 | `def:first-difference-metric` | Mathlib |  |
+| `PiNat.dist_comm` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 273 | `prop:first-difference-metric` | Mathlib |  |
+| `PiNat.dist_eq_of_ne` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 268 | `def:first-difference-metric` | Mathlib |  |
+| `PiNat.dist_le_one` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 282 | `prop:first-difference-metric` | Mathlib |  |
+| `PiNat.dist_triangle_nonarch` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 288 | `prop:first-difference-metric` | Mathlib |  |
+| `PiNat.exists_lipschitz_retraction_of_isClosed` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 579 | `thm:retraction` | Mathlib |  |
+| `PiNat.exists_retraction_of_isClosed` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 683 | `thm:retraction` | Mathlib |  |
+| `PiNat.exists_retraction_subtype_of_isClosed` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 688 | `thm:retraction` | Mathlib |  |
+| `PiNat.firstDiff` | Mathlib | def | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 79 | `def:cylinder` | Mathlib |  |
+| `PiNat.firstDiff_comm` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 97 | `prop:cylinders` | Mathlib |  |
+| `PiNat.isOpen_cylinder` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 351 | `prop:cylinders` | Mathlib |  |
+| `PiNat.isOpen_iff_dist` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 379 | `prop:first-difference-metric` | Mathlib |  |
+| `PiNat.isTopologicalBasis_cylinders` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 355 | `prop:cylinders` | Mathlib |  |
+| `PiNat.lipschitz_with_one_iff_forall_dist_image_le_of_mem_cylinder` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 331 | `prop:lipschitz-cylinders` | Mathlib |  |
+| `PiNat.mem_cylinder_comm` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 151 | `prop:cylinders` | Mathlib |  |
+| `PiNat.mem_cylinder_iff` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 131 | `def:cylinder` | Mathlib |  |
+| `PiNat.mem_cylinder_iff_dist_le` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 308 | `prop:first-difference-metric` | Mathlib |  |
+| `PiNat.mem_cylinder_iff_eq` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 136 | `prop:cylinders` | Mathlib |  |
+| `PiNat.mem_cylinder_iff_le_firstDiff` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 154 | `prop:cylinders` | Mathlib |  |
+| `PiNat.metricSpace` | Mathlib | def | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 405 | `def:first-difference-metric` | Mathlib |  |
+| `PiNat.metricSpaceNatNat` | Mathlib | def | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 449 | `def:first-difference-metric` | Mathlib |  |
+| `PiNat.metricSpaceOfDiscreteUniformity` | Mathlib | def | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 413 | `def:first-difference-metric` | Mathlib |  |
+| `PiNat.min_firstDiff_le` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 101 | `prop:cylinders` | Mathlib |  |
+| `PiNat.res` | Mathlib | def | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 198 | `def:cylinder` | Mathlib |  |
+| `PolishSpace.exists_nat_nat_continuous_surjective` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Polish.lean`, line 77 | `thm:baire-space-surjection` | Mathlib |  |
 | `Preperfect` | Mathlib | def | `Mathlib/Topology/Perfect.lean`, line 77 | `def:preperfect` | Mathlib |  |
 | `Preperfect.open_inter` | Mathlib | theorem | `Mathlib/Topology/Perfect.lean`, line 114 | `prop:preperfect-basic` | Mathlib |  |
 | `Preperfect.perfect_closure` | Mathlib | theorem | `Mathlib/Topology/Perfect.lean`, line 122 | `prop:preperfect-basic` | Mathlib |  |
@@ -334,6 +402,7 @@ group.
 | `eventually_residual` | Mathlib | theorem | `Mathlib/Topology/Baire/Lemmas.lean`, line 187 | `prop:baire-comeagre` | Mathlib |  |
 | `exists_countable_union_perfect_of_isClosed` | Mathlib | theorem | `Mathlib/Topology/Perfect.lean`, line 224 | `thm:cantor-bendixson`, `thm:cantor-bendixson-second-countable` | Mathlib |  |
 | `exists_extension_norm_eq` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/HahnBanach.lean`, line 43 | `thm:hahn-banach` | Mathlib |  |
+| `exists_nat_nat_continuous_surjective_of_completeSpace` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 704 | `thm:baire-space-surjection` | Mathlib |  |
 | `exists_perfect_nonempty_of_isClosed_of_not_countable` | Mathlib | theorem | `Mathlib/Topology/Perfect.lean`, line 259 | `cor:perfect-subset-closed` | Mathlib |  |
 | `gelfandStarTransform` | Mathlib | def | `Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean`, line 191 | `thm:commutative-gelfand-naimark` | Mathlib |  |
 | `hahnEmbedding_isOrderedAddMonoid` | Mathlib | theorem | `Mathlib/RingTheory/HahnSeries/HahnEmbedding.lean`, line 58 | `thm:hahn` | Mathlib |  |

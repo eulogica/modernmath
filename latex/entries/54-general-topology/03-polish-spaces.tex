@@ -94,6 +94,15 @@ there is a continuous surjection $g\colon\mathcal{N}\to X$ extending $f$
 \cite[Theorem~7.9]{Kechris1995}.
 \end{theorem}
 
+\begin{proof}
+\uses{thm:retraction}
+The first claim is Theorem~7.9 of \cite{Kechris1995}. For the second, $F$ is
+nonempty, as $f$ maps it onto the nonempty space $X$, and $\mathcal{N}$ is a
+product of discrete spaces. By Theorem~\ref{thm:retraction} there is a
+continuous map $r\colon\mathcal{N}\to F$ with $r(x)=x$ for every $x\in F$, and
+$g=f\circ r$ is a continuous surjection extending $f$.
+\end{proof}
+
 \begin{theorem}\label{thm:zero-dimensional}
 \uses{def:polish-space, ex:polish-spaces}
 A space is \emph{zero-dimensional} if it has a basis of clopen sets. Every
