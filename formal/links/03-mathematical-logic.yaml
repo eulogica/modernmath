@@ -58,6 +58,36 @@ def:standard-borel:
       not covered.
     checked: 2026-12-12
 
+def:countably-generated:
+  - decl: [MeasurableSpace.CountablyGenerated, MeasurableSpace.countableGeneratingSet, MeasurableSpace.SeparatesPoints, MeasurableSpace.CountablySeparated, HasCountableSeparatingOn]
+    match: definition
+    note: >-
+      SeparatesPoints says that two points lying in the same measurable sets
+      are equal; CountablySeparated is HasCountableSeparatingOn for the
+      measurable sets and the whole space, a countable family of measurable
+      sets that separates points. countableGeneratingSet chooses a countable
+      generating family, with ∅ added.
+    checked: 2026-12-12
+
+prop:countably-generated:
+  - decl: [MeasurableSpace.separating_of_generateFrom, MeasurableSpace.countablySeparated_of_separatesPoints, MeasurableSpace.measurable_injection_nat_bool_of_countablySeparated, MeasurableSpace.exists_countablyGenerated_le_of_countablySeparated, countablyGenerated_of_standardBorel, measurableSingleton_of_standardBorel, MeasurableSpace.separatesPoints_of_measurableSingletonClass]
+    match: same
+    note: >-
+      Items (1) to (3) in order, item (1) being two declarations. For item (3),
+      Mathlib gives a standard Borel space measurable singletons, which separate
+      points. The map into 2^ℕ is a map into ℕ → Bool.
+    checked: 2026-12-12
+
+prop:countably-generated-cantor:
+  - decl: [MeasurableSpace.measurableEquiv_nat_bool_of_countablyGenerated]
+    match: partial
+    note: >-
+      The implication from (3) to (2): a countably generated measurable space
+      that separates points is isomorphic to a subset of ℕ → Bool, with the
+      σ-algebra induced by the product σ-algebra. The other implications are
+      not stated.
+    checked: 2026-12-12
+
 thm:clopen-topology:
   - decl: [MeasurableSet.isClopenable, MeasureTheory.borel_eq_borel_of_le, MeasurableSet.isClopenable']
     match: same
