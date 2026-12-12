@@ -35,15 +35,17 @@ groups of [zero-dimensional spaces](#sec-zero-dim) and of
 [the semigroup structure of the greatest ambit](#sec-semigroup) and
 [discrete groups](#sec-discrete). It ends with groups from analysis and
 operator algebras: [a catalogue of extremely amenable groups](#sec-ea-catalogue),
-[groups of maps and of measure-space transformations](#sec-maps-transformations),
+[groups of continuous maps](#sec-maps-transformations),
 [automorphism groups of C\*-algebras](#sec-operator-algebras) and
 [inductive limits of compact Lie groups](#sec-inductive-limits), and closes
 with the Borel complexity of
 [topological conjugacy of subshifts](#sec-subshift-conjugacy) and with
-[the topological entropy of maps of uniform spaces](#sec-topological-entropy). The entries
-on groups of maps, on automorphism groups of C\*-algebras and on inductive limits end
+[the topological entropy of maps of uniform spaces](#sec-topological-entropy), followed by the universal minimal
+flows of [groups of measurable maps and of measure-space transformations](#sec-measurable-umf)
+and of [wreath products](#sec-wreath-umf).
+The entries on automorphism groups of C\*-algebras and on inductive limits end
 with the proofs of their results, reproduced from the preprints in which they appear
-([](#sec-proofs-maps-transformations) to [](#sec-proofs-inductive-limits)). *37Cxx Smooth dynamical systems: general theory* treats the
+([](#sec-proofs-cuntz) to [](#sec-proofs-inductive-limits)). *37Cxx Smooth dynamical systems: general theory* treats the
 [fixed points and periodic points of maps of sets](#sec-periodic-points).
 
 Many of the groups studied here are Polish groups, the subject of entries of

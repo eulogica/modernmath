@@ -4469,3 +4469,11 @@ H576 cor:nrl-small-values-summary
 H577 rem:nrl-theorem-excludes-upper-fractional-value
 H578 sec:nrl-remaining-questions
 H579 rem:nrl-no-exact-reference-twist
+G01L sec:nccw-umf
+G01M sec:measurable-umf
+G01N sec:mixed-sampling-umf
+G01O sec:measure-aut-umf
+G01P sec:full-groups-umf
+G01Q sec:wreath-umf
+G01R sec:metrizable-wreath-umf
+G01S sec:decorated-full-groups-umf

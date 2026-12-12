@@ -252,6 +252,306 @@ pure state, and the state space, the universal minimal flow of $N^0_A$,
 accounts for the rest.
 :::
 
+(sec-pw-operator)=
+## Unitary groups with the weak topology
+
+The universal minimal flows of the unitary groups of injective von Neumann algebras,
+with the strong topology, and of separable nuclear C*-algebras, with the weak
+topology, are products of the unitary groups of their finite-dimensional summands.
+The results of this subsection are from a preprint of Lupini posted on Zenodo
+{cite}`LupiniPointwise2026`, which has not been refereed.
+
+The decomposition of these unitary groups as a compact group times an extremely
+amenable group is due to Giordano and Pestov (Corollary 3.6 of {cite}`GiordanoPestov2002`),
+with a fuller proof in {cite}`GiordanoPestov2007`; the compact factor can be
+identified explicitly. Let $N$
+be an injective von Neumann algebra and let
+$\{z_i:i\in I_{\mathrm{fd}}(N)\}$ be the family of minimal central
+projections for which $z_iN$ is finite-dimensional. Write
+$z_iN\cong M_{n_i}(\mathbb C)$ and put
+
+$$
+\mathcal C_N=\prod_{i\in I_{\mathrm{fd}}(N)}\mathrm U(n_i).
+$$
+
+:::{prf:theorem} Theorem 5.16 of {cite}`LupiniPointwise2026`
+:label: thm-pw-injective-vn-umf
+
+For the $s(N,N_{\ast})$-topology,
+
+$$
+M(\mathrm U(N)_{\mathrm s})\cong\mathcal C_N.
+$$
+
+Thus $\mathrm U(N)_{\mathrm s}$ is extremely amenable precisely when $N$ has no
+nonzero finite-dimensional factor summand.
+:::
+
+:::{prf:proof}
+Let $z=\sum_{i\in I_{\mathrm{fd}}(N)}z_i$. The central decomposition
+
+$$
+N=zN\oplus(1-z)N
+$$
+
+gives a topological direct product decomposition of the strong-topological
+unitary group. The first factor is the compact group $\mathcal C_N$.
+Giordano and Pestov's proof of Theorem 3.3 of {cite}`GiordanoPestov2007` shows that the unitary
+group of the complementary summand is extremely amenable: the nonatomic
+finite type-I, finite continuous, and properly infinite injective parts are
+handled in their Proposition 3.4, Proposition 3.7, and Corollary 3.6,
+respectively. {prf:ref}`prop-ea-normal` gives the formula.
+:::
+
+For example, if
+
+$$
+N=L^\infty(Y,\mu)\,\overline\otimes\,M_n(\mathbb C),
+$$
+
+then $\mathrm U(N)_{\mathrm s}=L^0(Y,\mu;\mathrm U(n))$, where $A_\mu$ is the set of atoms of $\mu$,
+Lemma 3.2 of {cite}`GiordanoPestov2007`, and {prf:ref}`thm-pw-injective-vn-umf` recovers
+
+$$
+M(\mathrm U(N)_{\mathrm s})\cong\mathrm U(n)^{A_\mu}.
+$$
+
+{prf:ref}`thm-pw-injective-vn-umf` also gives a formula directly at the $C^*$-algebra
+level. For a unital $C^*$-algebra $A$, let
+$\widehat A_{\mathrm{fd}}$ be the set of unitary-equivalence classes of
+finite-dimensional irreducible representations, and choose a representative
+$\pi:A\to\mathcal B(H_\pi)$ in each class.
+
+:::{prf:lemma} Lemma 5.17 of {cite}`LupiniPointwise2026`
+:label: lem-pw-finite-dimensional-envelope-summands
+
+Let $A$ be a unital $C^*$-algebra. The finite-dimensional factor summands
+of its universal von Neumann envelope $A^{**}$ are in canonical bijection
+with $\widehat A_{\mathrm{fd}}$. If $z_{\mathrm{fd}}$ is their central
+sum, then
+
+$$
+ z_{\mathrm{fd}}A^{**}
+ \cong
+ \bigoplus_{[\pi]\in\widehat A_{\mathrm{fd}}}^{\ell^\infty}
+ \mathcal B(H_\pi),
+\qquad
+ \mathrm U(z_{\mathrm{fd}}A^{**})_{\mathrm s}
+ \cong
+ \prod_{[\pi]\in\widehat A_{\mathrm{fd}}}\mathrm U(H_\pi),
+$$
+
+where the last group has the product topology.
+:::
+
+:::{prf:proof}
+A finite-dimensional irreducible representation $\pi$ has a normal
+surjective extension
+$\widetilde\pi:A^{**}\to\mathcal B(H_\pi)$. Its kernel is a weak-star
+closed ideal, hence has the form $(1-z_\pi)A^{**}$ for a central projection
+$z_\pi$, and
+$z_\pi A^{**}\cong\mathcal B(H_\pi)$. In particular, $z_\pi$ is a
+minimal nonzero central projection. Hence two such central projections are
+either orthogonal or equal. If two such central summands agree,
+the corresponding finite-dimensional quotient representations differ by an
+automorphism of a full matrix algebra and are therefore unitarily equivalent.
+Thus inequivalent irreducible representations give orthogonal summands.
+
+Conversely, restricting a finite-dimensional factor-summand representation of
+$A^{**}$ to the weak-star dense copy of $A$ gives an irreducible
+finite-dimensional representation: in finite dimension weak-star density is
+norm density, so the image is the full matrix algebra. These two constructions
+are inverse. The first displayed decomposition follows by taking the central
+sum. The strong-topological unitary group of a von Neumann direct sum is the
+product of the strong-topological unitary groups of its summands
+(Lemma 3.1 of {cite}`GiordanoPestov2007`); on each finite-dimensional summand this is the usual
+compact topology.
+:::
+
+:::{prf:theorem} Theorem 5.18 of {cite}`LupiniPointwise2026`
+:label: thm-pw-nuclear-weak-umf
+
+Let $A$ be a unital separable nuclear $C^*$-algebra. Equip
+$\mathrm U(A)$ with the relative weak topology $\sigma(A,A^*)$. Then
+
+$$
+M(\mathrm U(A)_{\mathrm w})
+ \cong
+ \prod_{[\pi]\in\widehat A_{\mathrm{fd}}}\mathrm U(H_\pi),
+$$
+
+where $u\in\mathrm U(A)$ acts through the coordinates $\pi(u)$.
+In particular, $\mathrm U(A)_{\mathrm w}$ is extremely amenable when
+$A$ has no finite-dimensional irreducible representations.
+:::
+
+:::{prf:proof}
+The two-sided completion of $\mathrm U(A)$ in the relative weak topology is
+$\mathrm U(A^{**})$ with the $s(A^{**},A^*)$-topology; see the proof of
+Theorem 3.8 of {cite}`GiordanoPestov2007`. Nuclearity makes $A^{**}$ injective. Its
+finite-dimensional factor summands are indexed precisely by
+$\widehat A_{\mathrm{fd}}$, by
+{prf:ref}`lem-pw-finite-dimensional-envelope-summands`, and their unitary groups
+form the displayed compact product. {prf:ref}`thm-pw-injective-vn-umf` computes the universal
+minimal flow of the completion. Universal minimal flows are unchanged on
+passing to the two-sided completion by Fact 2.3 of {cite}`BassoZucker2021`.
+:::
+
+:::{prf:remark}
+:label: rem-lupini-nuclear
+
+{prf:ref}`thm-pw-nuclear-weak-umf` makes explicit the compact factors in a
+decomposition of Giordano and Pestov {cite}`GiordanoPestov2002,GiordanoPestov2007`.
+:::
+
+:::{prf:corollary} Corollary 5.19 of {cite}`LupiniPointwise2026`
+:label: cor-pw-nuclear-weak-examples
+
+Let $X$ be compact metrizable.
+
+1. $M(\mathrm U(C(X))_{\mathrm w})\cong\mathbb T^X$.
+2. If $A$ is unital, separable, nuclear, and has no finite-dimensional
+   representations, then $M(\mathrm U(A)_{\mathrm w})$ is a point.
+3. For the one-dimensional NCCW algebra in
+   {prf:ref}`prop-pw-nccw-umf`,
+
+   $$
+   M(\mathrm U(A)_{\mathrm w})\cong\mathcal B_A.
+   $$
+
+   Thus $\mathcal B_A$ is the full universal minimal flow in both the
+   pointwise and relative weak topologies, but remains only a known factor in the
+   norm topology.
+:::
+
+:::{prf:proof}
+The irreducible representations of $C(X)$ are its characters, indexed by
+$X$. The second assertion is the empty-product case of
+{prf:ref}`thm-pw-nuclear-weak-umf`. For a one-dimensional NCCW algebra, the
+finite-dimensional irreducible representations consist of the interior fibre
+representations together with the representations of the finite-dimensional
+quotient $E$. Consequently, the product in
+{prf:ref}`thm-pw-nuclear-weak-umf` is naturally
+$\mathrm U(E)\times\mathrm U(F)^{(0,1)}$, which is isomorphic to
+$\mathcal B_A$ by filling in the endpoint coordinates using
+$\phi_{\mathrm U}$.
+:::
+
+There is a corresponding formula after dividing by scalar unitaries. Put
+
+$$
+ \operatorname{PU}(A)=\mathrm U(A)/(\mathbb T1_A),
+ \qquad
+ \mathcal Q_A=
+ \prod_{[\pi]\in\widehat A_{\mathrm{fd}}}\mathrm U(H_\pi),
+$$
+
+and, when the product is nonempty, let
+
+$$
+ \Delta\mathbb T
+ =\{(\lambda1_{H_\pi})_{[\pi]}:\lambda\in\mathbb T\}
+ \leq\mathcal Q_A.
+$$
+
+For the empty product, $\mathcal Q_A/\Delta\mathbb T$ is understood to be a
+point.
+
+The following elementary completion fact is used below. If $G$ is a Hausdorff
+topological group with two-sided completion $\widehat G$, and $C\leq G$
+is compact and central, then the two-sided completion of $G/C$ is
+$\widehat G/C$. Indeed, compactness makes $C$ closed in $\widehat G$;
+the quotient uniformity on $G/C$ is the restriction of that on
+$\widehat G/C$, and the image of $G/C$ is dense. This also shows that no
+additional kernel appears when the scalar circle is removed.
+
+:::{prf:theorem} Theorem 5.20 of {cite}`LupiniPointwise2026`
+:label: thm-pw-projective-nuclear-weak-umf
+
+Let $A$ be a unital separable nuclear $C^*$-algebra, and equip
+$\operatorname{PU}(A)$ with the quotient of the relative weak topology on
+$\mathrm U(A)$. Then
+
+$$
+ M(\operatorname{PU}(A)_{\mathrm w})
+ \cong \mathcal Q_A/\Delta\mathbb T.
+$$
+
+The action is induced coordinatewise by the finite-dimensional irreducible
+representations: the class of $u\in\mathrm U(A)$ sends the class of
+$(v_\pi)_{[\pi]}$ to the class of
+$(\pi(u)v_\pi)_{[\pi]}$.
+:::
+
+:::{prf:proof}
+Let $z\in A^{**}$ be the sum of the finite-dimensional factor summands and
+set
+
+$$
+ E_A=\mathrm U((1-z)A^{**}).
+$$
+
+The proof of {prf:ref}`thm-pw-nuclear-weak-umf` identifies the two-sided
+completion of $\mathrm U(A)_{\mathrm w}$ with
+$E_A\times\mathcal Q_A$, and {prf:ref}`thm-pw-injective-vn-umf` shows that
+$E_A$ is extremely amenable. Since the scalar circle is compact and central,
+the completion of $\operatorname{PU}(A)_{\mathrm w}$ is
+
+$$
+ (E_A\times\mathcal Q_A)/\Delta_A\mathbb T,
+ \qquad
+ \Delta_A\mathbb T
+ =\{(\lambda1_{(1-z)A^{**}},
+       (\lambda1_{H_\pi})_{[\pi]}):\lambda\in\mathbb T\}.
+$$
+
+If $\mathcal Q_A$ is nontrivial, projection onto the second coordinate
+induces a quotient onto $\mathcal Q_A/\Delta\mathbb T$ whose kernel is
+isomorphic to $E_A$. If $\mathcal Q_A$ is trivial, the completion is
+$E_A/(\mathbb T1)$, which is extremely amenable because quotients of
+extremely amenable groups are extremely amenable. Thus in either case the
+displayed compact quotient has an extremely amenable closed normal kernel.
+{prf:ref}`prop-ea-normal`, followed by invariance of the universal minimal
+flow under two-sided completion (Fact 2.3 of {cite}`BassoZucker2021`), proves the formula.
+:::
+
+:::{prf:corollary} Corollary 5.21 of {cite}`LupiniPointwise2026`
+:label: cor-pw-projective-nuclear-weak-examples
+
+Let $X$ be compact metrizable.
+
+1.
+
+   $$
+    M(\operatorname{PU}(C(X))_{\mathrm w})
+    \cong\mathbb T^X/\Delta\mathbb T.
+   $$
+2. If $A$ is unital, separable, nuclear, and has no finite-dimensional
+   irreducible representations, then $\operatorname{PU}(A)_{\mathrm w}$ is
+   extremely amenable.
+3. For the one-dimensional NCCW algebra in
+   {prf:ref}`prop-pw-nccw-umf`,
+
+   $$
+    M(\operatorname{PU}(A)_{\mathrm w})
+    \cong\mathcal B_A/\Delta\mathbb T.
+   $$
+:::
+
+:::{prf:proof}
+For $C(X)$, the finite-dimensional irreducible representations are the
+characters indexed by $X$. The second assertion is the empty-product case of
+{prf:ref}`thm-pw-projective-nuclear-weak-umf`. The identification
+$\mathcal Q_A\cong\mathcal B_A$ in the proof of
+{prf:ref}`cor-pw-nuclear-weak-examples` intertwines the two diagonal scalar
+circles, which gives the last formula.
+:::
+
+The projective unitary formula of {prf:ref}`thm-pw-projective-nuclear-weak-umf` is a
+consequence of the completion argument above. For $A=M_n(\mathbb C)$,
+the formula reduces, as it should, to the compact group
+$\operatorname{PU}(n)=\mathrm U(n)/\mathbb T$.
+
 (sec-proofs-cuntz)=
 ## Proofs: automorphism and unitary groups of Cuntz algebras
 
