@@ -921,6 +921,241 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Descriptive.Tree.mem_of_append",
+  "source": "mathlib",
+  "file": "Mathlib/SetTheory/Descriptive/Tree.lean",
+  "kind": "lemma",
+  "line": 44,
+  "labels": [
+   "def:tree"
+  ],
+  "sha256": "1a7729227b5fcb5c43b1c948b2f8d0947aa835adfe3f23c5b156395c62f7556d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Descriptive.Tree.mem_of_prefix",
+  "source": "mathlib",
+  "file": "Mathlib/SetTheory/Descriptive/Tree.lean",
+  "kind": "lemma",
+  "line": 49,
+  "labels": [
+   "def:tree"
+  ],
+  "sha256": "501d8591655b9d2727e602ac7fa8be262c6502510878d588c58dfc68010b9d20",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Descriptive.Tree.mem_pullSub_long",
+  "source": "mathlib",
+  "file": "Mathlib/SetTheory/Descriptive/Tree.lean",
+  "kind": "lemma",
+  "line": 112,
+  "labels": [
+   "def:tree-operations"
+  ],
+  "sha256": "c99c8f171d273fcbe123d203655ee3ece32a3fe7d904d41d0bfcb001b5ed744f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Descriptive.Tree.mem_pullSub_short",
+  "source": "mathlib",
+  "file": "Mathlib/SetTheory/Descriptive/Tree.lean",
+  "kind": "lemma",
+  "line": 108,
+  "labels": [
+   "def:tree-operations"
+  ],
+  "sha256": "aab9d8232ac0318ccfd2a87e89f5ace662e424f679c07f6f17495014f1ef5c07",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Descriptive.Tree.mem_subAt",
+  "source": "mathlib",
+  "file": "Mathlib/SetTheory/Descriptive/Tree.lean",
+  "kind": "lemma",
+  "line": 82,
+  "labels": [
+   "def:tree-operations"
+  ],
+  "sha256": "200ab3ef04c98dbc16b8d13fae9a9b3af951a7712a53c1dbe29039c1e87cf3e3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Descriptive.Tree.pullSub",
+  "source": "mathlib",
+  "file": "Mathlib/SetTheory/Descriptive/Tree.lean",
+  "kind": "def",
+  "line": 99,
+  "labels": [
+   "def:tree-operations"
+  ],
+  "sha256": "931682614060b3f970d08cb11927cfd579bd2ac26d3fcbcd540fe1dcba625320",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Descriptive.Tree.pullSub_adjunction",
+  "source": "mathlib",
+  "file": "Mathlib/SetTheory/Descriptive/Tree.lean",
+  "kind": "lemma",
+  "line": 138,
+  "labels": [
+   "prop:tree-operations"
+  ],
+  "sha256": "1af2bd4c5e404dbbed6656d013b70d8d7872b1fe405053ea3d752975d5a84f66",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Descriptive.Tree.pullSub_append",
+  "source": "mathlib",
+  "file": "Mathlib/SetTheory/Descriptive/Tree.lean",
+  "kind": "lemma",
+  "line": 145,
+  "labels": [
+   "prop:tree-operations"
+  ],
+  "sha256": "618c996b6c3998d37a9c36ec78007f76205560df79d1f17d58e237d3622ba438",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Descriptive.Tree.pullSub_mono",
+  "source": "mathlib",
+  "file": "Mathlib/SetTheory/Descriptive/Tree.lean",
+  "kind": "lemma",
+  "line": 135,
+  "labels": [
+   "prop:tree-operations"
+  ],
+  "sha256": "5bd52b36643a66084e2599600803fbfc9cad5142f1028463edf056aae4612c73",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Descriptive.Tree.pullSub_nil",
+  "source": "mathlib",
+  "file": "Mathlib/SetTheory/Descriptive/Tree.lean",
+  "kind": "lemma",
+  "line": 142,
+  "labels": [
+   "prop:tree-operations"
+  ],
+  "sha256": "36616a1008434f5c5fa130cd3746bb7eaf339f7eb40eb4c5baec85268b2f1bf1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Descriptive.Tree.pullSub_subAt",
+  "source": "mathlib",
+  "file": "Mathlib/SetTheory/Descriptive/Tree.lean",
+  "kind": "lemma",
+  "line": 127,
+  "labels": [
+   "prop:tree-operations"
+  ],
+  "sha256": "4d9dd40f1ea28ba8a10a00bb2b84b011da23905de47626f8e47693701c7c2a8f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Descriptive.Tree.subAt",
+  "source": "mathlib",
+  "file": "Mathlib/SetTheory/Descriptive/Tree.lean",
+  "kind": "def",
+  "line": 79,
+  "labels": [
+   "def:tree-operations"
+  ],
+  "sha256": "c6afc079ab76722732314e2ce2b5dea1ca297539334e25f4cb85298ffee25ad0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Descriptive.Tree.subAt_append",
+  "source": "mathlib",
+  "file": "Mathlib/SetTheory/Descriptive/Tree.lean",
+  "kind": "lemma",
+  "line": 86,
+  "labels": [
+   "prop:tree-operations"
+  ],
+  "sha256": "ea246be631fb2268c247b3c274de84ca607e00447cd4189878d78bcbf66cb1fa",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Descriptive.Tree.subAt_mono",
+  "source": "mathlib",
+  "file": "Mathlib/SetTheory/Descriptive/Tree.lean",
+  "kind": "lemma",
+  "line": 88,
+  "labels": [
+   "prop:tree-operations"
+  ],
+  "sha256": "6703953e91e3788b212d626757dc5d6b4a5c03782170ccb90e6488a26b74563a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Descriptive.Tree.subAt_nil",
+  "source": "mathlib",
+  "file": "Mathlib/SetTheory/Descriptive/Tree.lean",
+  "kind": "lemma",
+  "line": 84,
+  "labels": [
+   "prop:tree-operations"
+  ],
+  "sha256": "765e26009c402315597321eb64d509f111623d2a21cd63ddc467f8a0c4e9889c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Descriptive.Tree.subAt_pullSub",
+  "source": "mathlib",
+  "file": "Mathlib/SetTheory/Descriptive/Tree.lean",
+  "kind": "lemma",
+  "line": 132,
+  "labels": [
+   "prop:tree-operations"
+  ],
+  "sha256": "52241722e9913d8afb0e96f7ee663c49a9b9a22229b8489f4e2e752229c10ac0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Descriptive.Tree.tree_eq_bot",
+  "source": "mathlib",
+  "file": "Mathlib/SetTheory/Descriptive/Tree.lean",
+  "kind": "lemma",
+  "line": 58,
+  "labels": [
+   "prop:tree-operations"
+  ],
+  "sha256": "d21c48d4b36453ed11295b8d6c165da03beb7278a653382adf7e57d8e399178b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Descriptive.tree",
+  "source": "mathlib",
+  "file": "Mathlib/SetTheory/Descriptive/Tree.lean",
+  "kind": "def",
+  "line": 32,
+  "labels": [
+   "def:tree",
+   "prop:tree-operations"
+  ],
+  "sha256": "09227f9121d220fe81a722d38889a851f7cbfc1e67446aacd8c9f30ce99f2107",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Dynamics.IsDynCoverOf",
   "source": "mathlib",
   "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
@@ -3092,6 +3327,149 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Metric.PiNatEmbed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "structure",
+  "line": 987,
+  "labels": [
+   "prop:separating-embedding"
+  ],
+  "sha256": "ba0fe8b79a3b1e3230c61d58d2f85ece576bae2d0191f6dc15768e4703cb468e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.PiNatEmbed.TopologicalSpace.MetrizableSpace.of_countable_separating",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "lemma",
+  "line": 1102,
+  "labels": [
+   "prop:separating-embedding"
+  ],
+  "sha256": "20b27c1634f0c50c90e7707d1ada21545063ffae7a8b23366a33b21a62d33e8c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.PiNatEmbed.continuous_toPiNat",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "lemma",
+  "line": 1047,
+  "labels": [
+   "prop:separating-embedding"
+  ],
+  "sha256": "58a2fb37928056964bef1829007b241232d3f832ddf848f0755ff4fe6eba5e06",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.PiNatEmbed.distDenseSeq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "abbrev",
+  "line": 1121,
+  "labels": [
+   "thm:hilbert-cube"
+  ],
+  "sha256": "8897dc3c48221c630aa484e38f8b369637a5cb632227913a376e63687eac7046",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.PiNatEmbed.embed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "def",
+  "line": 1015,
+  "labels": [
+   "prop:separating-embedding"
+  ],
+  "sha256": "49148cbed81451828cbd69b4e5eeaedeccd41a8c2cb822cd0005da783b55ff96",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.PiNatEmbed.embed_injective",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "lemma",
+  "line": 1017,
+  "labels": [
+   "prop:separating-embedding"
+  ],
+  "sha256": "2cf8925fb599398501d654c0b2522ac42cbfa81641dc9c4b930f314d57e43c9d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.PiNatEmbed.exists_embedding_to_hilbert_cube",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "theorem",
+  "line": 1160,
+  "labels": [
+   "thm:hilbert-cube"
+  ],
+  "sha256": "f5822e2c66f099f50745bb66e47ea853fcdae265db93ec3cfbea192efd5e0b3f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.PiNatEmbed.isHomeomorph_toPiNat",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "lemma",
+  "line": 1083,
+  "labels": [
+   "prop:separating-embedding"
+  ],
+  "sha256": "635d5d000055ed74b5ec9c33cc6100c9b7e5c2f0448cb3d82431d3c3c3e89b0c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.PiNatEmbed.isometry_embed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "lemma",
+  "line": 1032,
+  "labels": [
+   "prop:separating-embedding"
+  ],
+  "sha256": "8ca13bdcb53221708d8dbad99f07b320ca425e30aa2a6b8222f0264f97977645",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.PiNatEmbed.metricSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "abbrev",
+  "line": 1076,
+  "labels": [
+   "prop:separating-embedding"
+  ],
+  "sha256": "f64a5f26138d65063604a5785c121fb5ae1060dbdcfd71eb352fae7b750f6eee",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.PiNatEmbed.toPiNatHomeo",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "def",
+  "line": 1094,
+  "labels": [
+   "prop:separating-embedding"
+  ],
+  "sha256": "ab5ac002a98a4c2f38434dd694b250f1e55d577537af9c6297197385bedd1403",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MonoidAlgebra.Submodule.exists_isCompl",
   "source": "mathlib",
   "file": "Mathlib/RepresentationTheory/Maschke.lean",
@@ -3362,6 +3740,513 @@
    "prop:closed-gdelta"
   ],
   "sha256": "f70579858ca2619bd12476f2fcb2b7d4f93f3401ac1f9dca4e1281edd876b4db",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiCountable.dist",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "def",
+  "line": 923,
+  "labels": [
+   "def:countable-product-metric"
+  ],
+  "sha256": "79d1130f9cdac03a37c19d863fb90c76c614e70cb62bc819052e00a70998464e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiCountable.dist_eq_tsum",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "lemma",
+  "line": 928,
+  "labels": [
+   "def:countable-product-metric"
+  ],
+  "sha256": "cac6799819c569e5d90f79290d963b97ca9e554f4f4bb5170d09c2d0415a2610",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiCountable.dist_le_dist_pi_of_dist_lt",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "lemma",
+  "line": 941,
+  "labels": [
+   "prop:countable-product-metric"
+  ],
+  "sha256": "8690c94e279e28af4fea0b085d0514f1f95efea7403bc561678f555915847072",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiCountable.dist_summable",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "lemma",
+  "line": 931,
+  "labels": [
+   "def:countable-product-metric"
+  ],
+  "sha256": "eb5a2090987c4123fe85433189270b6f837eba8c7286199ff08a0ed8f50f9f20",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiCountable.edist",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "def",
+  "line": 808,
+  "labels": [
+   "def:countable-product-metric"
+  ],
+  "sha256": "311d564670e5f9bf87ce8161e2b80023c0f3fa029aff47fef2da55cea7a52911",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiCountable.emetricSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "def",
+  "line": 907,
+  "labels": [
+   "prop:countable-product-metric"
+  ],
+  "sha256": "87d514c2943558ace8c07ee78b7f466fcd08810aebb600ff62c13a6c1b648a56",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiCountable.metricSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "def",
+  "line": 968,
+  "labels": [
+   "prop:countable-product-metric"
+  ],
+  "sha256": "efcc5ed3130acd783617c37209265fc22c47ea6ec34911265e45fd1e7bdef2dc",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiCountable.min_dist_le_dist_pi",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "lemma",
+  "line": 937,
+  "labels": [
+   "prop:countable-product-metric"
+  ],
+  "sha256": "0b0be7d7a5f8cc6533d0a504741869c63e8bfc945f5db4805a05c9c965a7bfa1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiCountable.pseudoMetricSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "def",
+  "line": 949,
+  "labels": [
+   "prop:countable-product-metric"
+  ],
+  "sha256": "c7321ae8e2822596f9befaa77fbaf8e6f1ab0c38d0689934bf86bc14b25e747d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiNat.completeSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "theorem",
+  "line": 454,
+  "labels": [
+   "prop:first-difference-metric"
+  ],
+  "sha256": "03791f03b1c42237cd161988efdf86b8c00b00ae2e93884d7ef9112f01269fa3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiNat.cylinder",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "def",
+  "line": 116,
+  "labels": [
+   "def:cylinder"
+  ],
+  "sha256": "8dfa5280976a2888bc96f669c89a4bf919974ea58c14eb24a2a164b257ad70c2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiNat.cylinder_anti",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "theorem",
+  "line": 127,
+  "labels": [
+   "prop:cylinders"
+  ],
+  "sha256": "316b54a429d3b715e6f6d3bc16c74ead3f55faf63683d005929d589bae9a6295",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiNat.cylinder_eq_res",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "theorem",
+  "line": 241,
+  "labels": [
+   "def:cylinder"
+  ],
+  "sha256": "d3ed5f76713aad7298d1403c1f5ee8ece95d5518c678947530ba663442cdf7de",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiNat.cylinder_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "theorem",
+  "line": 125,
+  "labels": [
+   "prop:cylinders"
+  ],
+  "sha256": "f6838937d9e18b161c28bd05373b85919b82c873836abe73f2c6873eac3c9db1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiNat.dist",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "def",
+  "line": 263,
+  "labels": [
+   "def:first-difference-metric"
+  ],
+  "sha256": "b10b3f260cd29aa0774604dfbba2e70acbb1feda15fec9543c9ea2b4ae384e7e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiNat.dist_comm",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "theorem",
+  "line": 273,
+  "labels": [
+   "prop:first-difference-metric"
+  ],
+  "sha256": "3224a50fcc059396b7498c25e236c60b9b957136841f8b12054a1c11f34b280b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiNat.dist_eq_of_ne",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "theorem",
+  "line": 268,
+  "labels": [
+   "def:first-difference-metric"
+  ],
+  "sha256": "3a04733abc39720ff3d85cae6cfb2049927a418edaec600279af50c6e63a7e3c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiNat.dist_le_one",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "theorem",
+  "line": 282,
+  "labels": [
+   "prop:first-difference-metric"
+  ],
+  "sha256": "02db5f894f24db9113ef5593010c987772d86c4e9c58998584cd6013dd08ed9d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiNat.dist_triangle_nonarch",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "theorem",
+  "line": 288,
+  "labels": [
+   "prop:first-difference-metric"
+  ],
+  "sha256": "eedc7d9035ba5b4714f314fdbcc29f090b2d83c2d4e8c6a37854fc4e6502a546",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiNat.exists_lipschitz_retraction_of_isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "theorem",
+  "line": 579,
+  "labels": [
+   "thm:retraction"
+  ],
+  "sha256": "3b17414c3dd59cbb1b7e6a41ab7ce8b2624ecf0bab8d255e382b3d0c6e063f3a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiNat.exists_retraction_of_isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "theorem",
+  "line": 683,
+  "labels": [
+   "thm:retraction"
+  ],
+  "sha256": "7ffd5cd0c758674a030d755ec27237e9bc2d1ac0ce53dc77703a6e01dab511ba",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiNat.exists_retraction_subtype_of_isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "theorem",
+  "line": 688,
+  "labels": [
+   "thm:retraction"
+  ],
+  "sha256": "bdcfec248f9731b40a3644ad8eeaf937523ad27c267728d94d84c8abfb57c0cf",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiNat.firstDiff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "def",
+  "line": 79,
+  "labels": [
+   "def:cylinder"
+  ],
+  "sha256": "816ccdb52494c4c373e47d52ead8876950d376c4a8976b6e4f6ef6e56396d09b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiNat.firstDiff_comm",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "theorem",
+  "line": 97,
+  "labels": [
+   "prop:cylinders"
+  ],
+  "sha256": "56d5e9a344dfb48e0c36a3ccacde6fd56d7c20670bbfb39597892cad320e973c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiNat.isOpen_cylinder",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "theorem",
+  "line": 351,
+  "labels": [
+   "prop:cylinders"
+  ],
+  "sha256": "b52ffdf53d7dfae58cd4687cba7a9fc5cd0d776964fcd83fb0aa5faf720cb657",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiNat.isOpen_iff_dist",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "theorem",
+  "line": 379,
+  "labels": [
+   "prop:first-difference-metric"
+  ],
+  "sha256": "6c487b015f28bf093192d36434971e8a6bfa95c621a697b6fe7e854ccd96ff3b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiNat.isTopologicalBasis_cylinders",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "theorem",
+  "line": 355,
+  "labels": [
+   "prop:cylinders"
+  ],
+  "sha256": "794237c42a95a3ae2a55e40654ccb33008874e7cde1ab9f4b8f66f1ecc85b813",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiNat.lipschitz_with_one_iff_forall_dist_image_le_of_mem_cylinder",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "theorem",
+  "line": 331,
+  "labels": [
+   "prop:lipschitz-cylinders"
+  ],
+  "sha256": "b13b0df2fc90e18a63317d5047000aea18b44545706806cd9183432e92104bee",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiNat.mem_cylinder_comm",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "theorem",
+  "line": 151,
+  "labels": [
+   "prop:cylinders"
+  ],
+  "sha256": "852bc8b16962e631db63c9176b5873b56790019eba0e45c4f6cdc6a75ddd6837",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiNat.mem_cylinder_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "theorem",
+  "line": 131,
+  "labels": [
+   "def:cylinder"
+  ],
+  "sha256": "500f191efca3145cd61d212ec51d5da50c586f5aac7e8d6c78e14a044fa03ba7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiNat.mem_cylinder_iff_dist_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "theorem",
+  "line": 308,
+  "labels": [
+   "prop:first-difference-metric"
+  ],
+  "sha256": "19e1f746d0691a213bf8f7e10c7e104947ea8526d62ddb047c560a3f0e9a168f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiNat.mem_cylinder_iff_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "theorem",
+  "line": 136,
+  "labels": [
+   "prop:cylinders"
+  ],
+  "sha256": "8ca82a7e94c7a5b6bf1081f2c46c914e2c3fdd914b266c7efdc4e5cd0efdf323",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiNat.mem_cylinder_iff_le_firstDiff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "theorem",
+  "line": 154,
+  "labels": [
+   "prop:cylinders"
+  ],
+  "sha256": "2c3b4d4a6cfe61aa66d6d02280ce1f0467ff79a4868bbdbd28e566302e62a272",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiNat.metricSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "def",
+  "line": 405,
+  "labels": [
+   "def:first-difference-metric"
+  ],
+  "sha256": "1759e4d43a1d7cfa1b07602d481565eb5f057455ad7ee4f574392c4ae07b9eae",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiNat.metricSpaceNatNat",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "def",
+  "line": 449,
+  "labels": [
+   "def:first-difference-metric"
+  ],
+  "sha256": "81b4d2833dfb60f103ac0949c0443173145bfd8e59d083f5fe6919ed2458daa1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiNat.metricSpaceOfDiscreteUniformity",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "def",
+  "line": 413,
+  "labels": [
+   "def:first-difference-metric"
+  ],
+  "sha256": "1a28871e5bea0baf867e0c3e7db05d243385a290c20eaac36955e7bdc5fe04d7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiNat.min_firstDiff_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "theorem",
+  "line": 101,
+  "labels": [
+   "prop:cylinders"
+  ],
+  "sha256": "d7dba894fcfd6132ec73d6f7ad2c5f3120aacf8d3616e78d688f226f70f2d029",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiNat.res",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "def",
+  "line": 198,
+  "labels": [
+   "def:cylinder"
+  ],
+  "sha256": "6ac445a04563d5b96150e47c1f7edab277394de6e233dd44f25b90667c71dde0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PolishSpace.exists_nat_nat_continuous_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Polish.lean",
+  "kind": "theorem",
+  "line": 77,
+  "labels": [
+   "thm:baire-space-surjection"
+  ],
+  "sha256": "0bdb6fefacc3872dbb60be1f9f86a6067915a6c43454a7cd49fb829e324ad01a",
   "group": 2,
   "review": "Mathlib"
  },
@@ -3949,6 +4834,19 @@
    "thm:hahn-banach"
   ],
   "sha256": "0cd1605d6938ac84e1f4ada766fdd90cb77b6d845dc36d812107b66d23e30cec",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "exists_nat_nat_continuous_surjective_of_completeSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "theorem",
+  "line": 704,
+  "labels": [
+   "thm:baire-space-surjection"
+  ],
+  "sha256": "4117efe4f6e4b8d91e7c4b66cfe83873bd9edc5fa320baae09f1650c8e99c6e2",
   "group": 2,
   "review": "Mathlib"
  },

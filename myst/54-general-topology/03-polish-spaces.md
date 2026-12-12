@@ -102,6 +102,14 @@ there is a continuous surjection $g\colon\mathcal{N}\to X$ extending $f$
 (Theorem 7.9 of {cite}`Kechris1995`).
 :::
 
+:::{prf:proof}
+The first claim is Theorem 7.9 of {cite}`Kechris1995`. For the second, $F$ is
+nonempty, as $f$ maps it onto the nonempty space $X$, and $\mathcal{N}$ is a
+product of discrete spaces. By {prf:ref}`thm-retraction` there is a
+continuous map $r\colon\mathcal{N}\to F$ with $r(x)=x$ for every $x\in F$, and
+$g=f\circ r$ is a continuous surjection extending $f$.
+:::
+
 :::{prf:theorem}
 :label: thm-zero-dimensional
 
