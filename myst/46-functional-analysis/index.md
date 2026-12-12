@@ -94,8 +94,7 @@ Fell's structure theorem for homogeneous algebras, the topology of the primitive
 space of a separable C*-algebra and Hilbert modules ([](#sec-homogeneous-algebras))
 lead to the Fell and Pedersen ranks of preliminary algebras and their joint classification with
 the automorphism length ([](#sec-spectral-ranks)), from two preprints of
-LogicArtificialis; the proofs of the second are reproduced in
-[](#sec-proofs-spectral-ranks).
+LogicArtificialis.
 Matrix bundles and their classification by nonabelian Čech cohomology, prestacks
 and stacks, and Busby's description of the primitive ideal space of an extension
 ([](#sec-matrix-bundles)) lead to the exact classification of the separable
