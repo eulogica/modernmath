@@ -114,24 +114,18 @@ have not been refereed. A retired label keeps its tag and is recorded in
 `legacy/merged-labels.tsv` (old label, label that holds it), so that its tag page
 names the statement that holds it.
 
-**Entries that still reproduce a preprint.** Before 12 December 2026 an entry could
-reproduce the preprints its results come from, at its end, each in a part that
-opens with a subsection labelled `sec:proofs-<slug>` and titled "Proofs: ...". These
-entries (`site_map.read("latex")["parts"]` lists their parts) are being rewritten by
-topic under the rule above, one source at a time; until then their reproduced
-parts are kept as they are, apart from the amendments of rule 7, and the sites
-handle them as "MyST version" describes. Do not add a reproduced part. The
-reproduced parts replaced, on 11 December 2026, the Proofs entries, which had pages
-of their own; `legacy/moved-pages.tsv` forwards their addresses.
+**Reproduced preprints.** Before 12 December 2026 an entry could reproduce the
+preprints its results come from, at its end, each in a part that opened with a
+subsection labelled `sec:proofs-<slug>` and titled "Proofs: ...". On 12 December 2026
+all of them were rewritten by topic under the rule above, and the sites no longer
+handle such parts. Do not add a reproduced part. The reproduced parts had replaced,
+on 11 December 2026, the Proofs entries, which had pages of their own;
+`legacy/moved-pages.tsv` forwards their addresses.
 
 **Where proofs go.** A proof comes straight after its statement, in the same entry,
-in both versions. The one exception is a reproduced part not yet rewritten: there a
-proof stays where the preprint puts it, with `\proves{label}`, and a result stated
-earlier in the entry whose argument is in the part is proved under its statement by
-a short proof that cites the results of the part ("This is Theorem~\ref{...}"),
-with those results in its `\uses`. Both sites show every proof folded under its
-statement: they move a proof placed elsewhere there, leaving a note at the old
-place (see "MyST version" below). Do not copy a proof by hand.
+in both versions. Both sites show every proof folded under its statement: a proof
+that the sources still give elsewhere, with `\proves{label}`, is moved there, and a
+note stays at the old place (see "MyST version" below). Do not copy a proof by hand.
 
 ## Rules for content
 
@@ -181,10 +175,7 @@ place (see "MyST version" below). Do not copy a proof by hand.
    leaning on the text around it, a reference that only points to another statement
    says so ("compare", "see also"), and a statement that bundles a result with a
    consequence of later results, so that it depends on itself through them, is
-   split in two. In a reproduced part not yet rewritten (see "Entries that still
-   reproduce a preprint"), the reproduced text is amended in the same way, a
-   deduction added there begins "(Added for the encyclopaedia.)", and the paragraph
-   that opens the part lists the amendments. The export keeps the tree of
+   split in two. The export keeps the tree of
    ModernMath: the MSC2020 codes, not Tau Ceti's list of roadmaps, decide where an
    entry lies.
 
@@ -354,28 +345,15 @@ way upstream").
 * Every proof is shown folded under its statement, on both sites and on every
   page (click "Proof" to open it; the LaTeX site also has a button that opens all
   the proofs of a page). The PDF shows the proofs where the sources put them.
-  * A proof that the sources give away from its statement (in a reproduced part
-    not yet rewritten, the proof of a main result after its lemmas, whether the
-    result is stated in the preprint or earlier in the entry) is moved under its
-    statement, and a
+  * A proof that the sources give away from its statement (with `\proves{label}`)
+    is moved under its statement, and a
     note "The proof of Theorem N is shown under its statement" stays where it was
     (`relocated()` in `latex/tools/site_map.py`).
-  * A proof cites the statements it uses by link, as everywhere in ModernMath,
-    whether they are in a reproduced part or not: no statement or proof is copied
-    into another proof.
-* Each reproduced part not yet rewritten opens with its roadmap, after the paragraph of its opening
-  subsection: the subsections of the part in order, with an arrow from one
-  subsection to each subsection that uses one of its results
-  (`myst/widgets/entry-roadmap.mjs`, from `roadmap()` in
-  `latex/tools/site_map.py`, which reads the parts with `parts` and the part of each
-  statement and proof). A result stated in one subsection and proved in another,
-  such as a main result, counts as part of the subsection of its proof, and a
-  result stated earlier in the entry and proved in the part is listed as proved
-  there.
+  * A proof cites the statements it uses by link, as everywhere in ModernMath: no
+    statement or proof is copied into another proof.
 * All of this is added at build time from the LaTeX sources, by
   `myst/tools/site_map.py` and `postprocess.py`: do not add `:class: dropdown`,
-  moved proofs or such lists by hand. Give every subsection of a reproduced part
-  a `\label`, so that the roadmap can link to it.
+  moved proofs or such lists by hand.
 * Write maths in titles and in the `.bib` files as TeX, as everywhere else.
   mystmd shows page titles and bibliography entries as plain text, so the same
   step writes the maths in MyST page titles in Unicode ("S∞") and has the build
@@ -388,8 +366,7 @@ way upstream").
   sub-area, and for each sub-area a map of its results. Its data come from the
   LaTeX sources through `latex/tools/site_map.py`; each area's `part.tex` names the
   first entry of each of its strands, one per sub-area, in a `% strand:` line, and
-  an entry belongs to the strand of the entry before it. The map draws the main
-  results of the reproduced parts, not their lemmas. In
+  an entry belongs to the strand of the entry before it. In
   `myst/index.md` the line `% map-of-the-encyclopaedia` marks where the map
   goes; on the LaTeX site `postprocess.py` puts it under the title.
 * The same files build with two engines:
@@ -427,10 +404,6 @@ way upstream").
 * A figure `fig:NAME` gets an interactive version when there is a widget
   `myst/widgets/NAME.mjs` (an anywidget module that needs no data): both builds
   put it under the figure. The figure must make sense without it, as in the PDF.
-* In a reproduced part not yet rewritten, a figure is a supplement placed after
-  the proof it illustrates, never a change to the reproduced text (rule 7 says
-  which changes are made), and its caption ends with "(Illustration added for the
-  encyclopaedia.)".
 * Figures follow the rules for content: they show what the text says, with its
   notation, and add no claims of their own.
 * The logo of ModernMath is not a figure: it is in `images/modernmath/`, drawn as
