@@ -1,3 +1,7 @@
+---
+description: "Complex analysis and Riemann surfaces, including conformal equivalence and the classification of Riemann surfaces by Borel reducibility."
+---
+
 (sec-about-complex-variable)=
 # Functions of a complex variable
 

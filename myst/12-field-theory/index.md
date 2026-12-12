@@ -1,3 +1,7 @@
+---
+description: "Field theory and polynomials, with definitions, theorems, and proofs on real closed fields, ordered fields, and topological fields."
+---
+
 (sec-about-field-theory)=
 # Field theory and polynomials
 

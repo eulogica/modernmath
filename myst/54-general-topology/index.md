@@ -1,3 +1,7 @@
+---
+description: "General topology, including Polish and compact metrizable spaces, Baire category, perfect sets, and automatic continuity."
+---
+
 (sec-about-general-topology)=
 # General topology
 

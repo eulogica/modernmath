@@ -156,6 +156,9 @@ jobs:
       - name: Link previews for the pages that are not MyST pages
         run: python3 myst/tools/head_tags.py --rest _site
 
+      - name: Add canonical subject pages to the sitemap
+        run: python3 msc/tools/sitemap.py _site
+
       - name: Check that no raw TeX shows on the built site
         run: python3 latex/tools/check_site.py _site
 

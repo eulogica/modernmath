@@ -1,3 +1,7 @@
+---
+description: "Topological and Polish groups, locally compact groups, Pontryagin duality, unitary representations, and topological groupoids."
+---
+
 (sec-about-topological-groups)=
 # Topological groups, Lie groups
 

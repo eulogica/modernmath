@@ -1,3 +1,7 @@
+---
+description: "Mathematical logic and descriptive set theory, including Polish group actions, standard Borel spaces, and classification by Borel reducibility."
+---
+
 (sec-about-mathematical-logic)=
 # Mathematical logic and foundations
 
