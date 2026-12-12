@@ -89,3 +89,5 @@ eq:afs-lim-eq-path-gauge-on-n	lem:dlc-inc-lem-path-gauge
 lem:spr-co-graphfacts	lem:dlc-inc-lem-graph-geometry
 lem:spr-ur-balltest	lem:afs-fsigmatest
 lem:spr-ur-hyperplane	lem:afs-limref-hyperplane
+sec:proofs-ranks-moore-groups	sec:mgr-introduction
+sec:mgr-derivations	sec:mgr-weights

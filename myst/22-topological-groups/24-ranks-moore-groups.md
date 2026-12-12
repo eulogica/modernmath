@@ -8,13 +8,13 @@ and the Pedersen length, the Pedersen rank and the Fell rank of
 representations drops in the limit. For C*-algebras in general these invariants take
 arbitrarily large countable values; for Moore groups the structure theory of
 [](#sec-moore-groups) confines them below $\omega^2$ and ties them together. The
-results of this section, from a manuscript of LogicArtificialis with Alessandro
-Codenotti and Francesco Milizia {cite}`CodenottiLupiniMilizia2026`, determine exactly
+results of this section, from a preprint of LogicArtificialis with Alessandro Codenotti and Francesco Milizia
+posted on Zenodo {cite}`CodenottiLupiniMilizia2026`, determine exactly
 which pairs of Fell and Pedersen ranks occur: they are the pairs $(\omega m+1,\beta)$ with
 $m\geq0$ an integer and $\omega m+(m+1)\leq\beta<\omega^2$. Every pair is realised by a
 finite product of finite groups, $SU(2)$, infinite dihedral groups and semidirect
-products $\mathbb C^d\rtimes F$ with $F$ finite. The manuscript has not been refereed;
-its proofs are reproduced in [](#sec-proofs-ranks-moore-groups).
+products $\mathbb C^d\rtimes F$ with $F$ finite. The preprint has not been refereed; the results are proved below by its
+arguments.
 
 :::{prf:definition} Ranks of Moore groups
 :label: def-la-mgr-ranks
@@ -36,223 +36,6 @@ $\operatorname{rk}_P(t,G)=\omega\,\ell_P(t,G)+w_G(t)$ and
 $\operatorname{rk}_F(t,G)=\operatorname{rk}_F(t,A)$
 (Section 3 of {cite}`CodenottiLupiniMilizia2026`).
 :::
-
-:::{prf:theorem} LogicArtificialis, with Alessandro Codenotti and Francesco Milizia {cite}`CodenottiLupiniMilizia2026`
-:label: thm-la-mgr-classification
-
-Let $\alpha$ and $\beta$ be ordinals. There is a second countable Moore group $G$ with
-
-$$
-(\operatorname{rk}_F(G),\operatorname{rk}_P(G))=(\alpha,\beta)
-$$
-
-if and only if there is an integer $m\geq0$ such that
-
-$$
-\alpha=\omega m+1\qquad\text{and}\qquad\omega m+(m+1)\leq\beta<\omega^2.
-$$
-
-Every such pair is realised by a finite direct product of finite groups, $SU(2)$,
-infinite dihedral groups and semidirect products $\mathbb C^d\rtimes F$ with $F$ finite
-(Theorem 1.1 of {cite}`CodenottiLupiniMilizia2026`). In particular the Pedersen ranks of
-second countable Moore groups are exactly the nonzero ordinals below $\omega^2$, and
-their Fell ranks are exactly the ordinals $\omega m+1$ with $m\geq0$ an integer
-(Section 1 of {cite}`CodenottiLupiniMilizia2026`).
-:::
-
-*Proof summary.* The Pedersen rank is below $\omega^2$ by
-{prf:ref}`thm-la-mgr-pedersen`, and {prf:ref}`prop-la-mgr-fell` gives the form of
-the Fell rank and the lower bound on the Pedersen rank. Conversely, the groups of
-{prf:ref}`prop-la-mgr-fell-one` realise every pair with Fell rank one, those of
-{prf:ref}`prop-la-mgr-higher` the pairs $(\omega m+1,\omega m+k)$ with $k>m$ and the
-pair $(\omega m+1,\omega(m+1)+1)$, and their products with $SU(2)$, with powers of the
-infinite dihedral group and with finite groups, computed with
-{prf:ref}`prop-la-mgr-products`, realise the others.
-
-:::{prf:theorem} LogicArtificialis, with Alessandro Codenotti and Francesco Milizia {cite}`CodenottiLupiniMilizia2026`
-:label: thm-la-mgr-pedersen
-
-Let $G$ be a second countable Moore group, and let $H$ be a closed normal subgroup of
-finite index with relatively compact derived group, as in
-{prf:ref}`thm-moore-groups`. Then $\widehat G$ is a disjoint union of open subsets
-$Y_1,Y_2,\ldots$ such that the dimensions of the representations in $Y_i$ belong to
-$\{i,2i,\ldots,[G:H]\,i\}$. Consequently $\ell_P(G)\leq[G:H]<\omega$ and
-$\operatorname{rk}_P(G)<\omega^2$ (Theorems 4.1 and 4.5 of {cite}`CodenottiLupiniMilizia2026`).
-:::
-
-*Proof summary.* By Pahor's theorem ({prf:ref}`thm-pahor`) the dimension is locally
-constant on $\widehat H$, so $\widehat H$ is the disjoint union of the clopen sets $X_i$ of
-its representations of dimension $i$. The constituents of the restriction to $H$ of an
-irreducible representation $\pi$ of $G$ are conjugate, hence lie in one $X_i$, and $Y_i$
-collects the $\pi$ of this kind; $Y_i$ is open because restriction to $H$ preserves weak
-containment ({prf:ref}`thm-unitary-dual`). Frobenius reciprocity
-({prf:ref}`thm-frobenius-reciprocity`) embeds $\pi$ in a representation induced from
-$H$, of dimension $[G:H]\,i$. A weight with at most $N$ values on each piece of an open
-partition is exhausted by the derivative after at most $N$ steps.
-
-:::{prf:proposition} LogicArtificialis, with Alessandro Codenotti and Francesco Milizia {cite}`CodenottiLupiniMilizia2026`
-:label: prop-la-mgr-fell
-
-1. Let $A$ be a separable C*-algebra of type I and $t=[\pi]\in\widehat A$. If the upper
-   multiplicity of $\pi$ is a finite number $M$, then
-   $\operatorname{rk}_F(t,A)\leq\omega(M-1)+1$
-   (Proposition 5.3 of {cite}`CodenottiLupiniMilizia2026`).
-2. Let $G$ be a second countable Moore group. Then
-   $\operatorname{rk}_F(t,G)\leq\omega(\dim\pi-1)+1$ for every $t=[\pi]\in\widehat G$, and
-   $\operatorname{rk}_F(G)=\omega M+1$ for an integer $M\geq0$; moreover
-   
-   
-   $$
-     \operatorname{rk}_P(G)\geq\omega M+(M+1)
-   $$
-   
-   
-   (Proposition 5.4 of {cite}`CodenottiLupiniMilizia2026`).
-
-:::
-
-*Proof summary.* By the characterisation of upper multiplicity
-({prf:ref}`thm-upper-multiplicity`) there is a local section at $t$ whose weight takes
-values in $\{1,\ldots,M\}$, and such a weight has rank at most $\omega(M-1)+1$. For a Moore
-group the formula of Archbold and Kaniuth ({prf:ref}`thm-archbold-kaniuth`) and
-Frobenius reciprocity bound the upper multiplicity of $\pi$ by $\dim\pi$. The Fell rank of
-$G$ is at most its Pedersen rank, hence below $\omega^2$, and every Fell rank of a point is
-of the form $\omega\alpha+1$ ({prf:ref}`prop-la-spr-basic`), so
-$\operatorname{rk}_F(G)=\omega M+1$. A point $t=[\pi]$ of Fell rank $\omega M+1$ has
-$\dim\pi\geq M+1$, and its Pedersen rank $\omega\,\ell_P(t,G)+\dim\pi$ is at least its Fell
-rank, hence at least $\omega M+(M+1)$.
-
-:::{prf:proposition} LogicArtificialis, with Alessandro Codenotti and Francesco Milizia {cite}`CodenottiLupiniMilizia2026`
-:label: prop-la-mgr-products
-
-Let $G$ and $L$ be second countable Moore groups, and identify
-$(G\times L)^\wedge$ with $\widehat G\times\widehat L$ ({prf:ref}`thm-dual-products`).
-
-1. $\operatorname{rk}_F(G\times L)\geq\operatorname{rk}_F(G)$, with equality if
-   $\operatorname{rk}_F(L)=1$ (Lemma 6.1 of {cite}`CodenottiLupiniMilizia2026`).
-2. The dimension weight of $G\times L$ is $w_G(x)\,w_L(y)$ at $(x,y)$, and
-   
-   
-   $$
-     \ell_P((x,y),G\times L)=\ell_P(x,G)+\ell_P(y,L)
-   $$
-   
-   
-   for all $x\in\widehat G$ and $y\in\widehat L$
-   (Lemma 6.2 of {cite}`CodenottiLupiniMilizia2026`).
-
-:::
-
-*Proof summary.* A local section at $(x,\mathrm{triv})$ restricts, through the
-homomorphism $C^*(G\times L)\to C^*(G)$ given by the trivial representation of $L$, to a
-local section at $x$ with the same weights on $\widehat G\times\{\mathrm{triv}\}$, whose rank
-is not larger. If $L$ has Fell rank one, tensoring a local section of $G$ with a local
-section of $L$ of constant weight one gives a local section of $G\times L$ of the same
-rank. For (2), induction on $k$ shows that the $k$-th derivative of
-$\widehat G\times\widehat L$ is the union of the products of the $i$-th and $j$-th derivatives
-with $i+j=k$.
-
-:::{prf:proposition} LogicArtificialis, with Alessandro Codenotti and Francesco Milizia {cite}`CodenottiLupiniMilizia2026`
-:label: prop-la-mgr-fell-one
-
-1. Every second countable compact group $K$ has Fell rank one, and
-   $\operatorname{rk}_P(K)\leq\omega$ is the supremum of the dimensions of its irreducible
-   representations; in particular $\operatorname{rk}_P(SU(2))=\omega$.
-2. For $k\geq1$ let $\Gamma_k=(C_2)^k\rtimes C_k$, the cyclic group $C_k$ of order $k$
-   permuting the coordinates cyclically. The dimensions of the irreducible representations
-   of $\Gamma_k$ are the divisors of $k$, and $\operatorname{rk}_P(\Gamma_k)=k$.
-3. The dual of the infinite dihedral group
-   $D_\infty=\langle t,r\mid r^2,\,rtrt\rangle$ is a non-Hausdorff segment whose two
-   endpoints are doubled, with dimension two inside and one at the four endpoints; so
-   $\ell_P(D_\infty)=2$, $\operatorname{rk}_P(D_\infty)=\omega+1$ and
-   $\operatorname{rk}_F(D_\infty)=1$.
-4. For all integers $m\geq0$ and $k\geq1$ the groups $D_\infty^m\times SU(2)$ and
-   $D_\infty^m\times\Gamma_k$ have Fell rank one and Pedersen ranks $\omega(m+1)$ and
-   $\omega m+k$.
-
-(Section 6.2 of {cite}`CodenottiLupiniMilizia2026`).
-:::
-
-*Proof summary.* The dual of a compact group is discrete, so its Pedersen rank is the
-supremum of the dimensions, and the lower bound of {prf:ref}`prop-la-mgr-fell`
-forces Fell rank one whenever the Pedersen rank is at most $\omega+1$. The irreducible
-representations of $D_\infty$ are two-dimensional for the parameters $u\in(0,\pi)$ of the
-rotation, and split into two characters at $u=0$ and $u=\pi$. Products are computed with
-{prf:ref}`prop-la-mgr-products`.
-
-:::{prf:proposition} LogicArtificialis, with Alessandro Codenotti and Francesco Milizia {cite}`CodenottiLupiniMilizia2026`
-:label: prop-la-mgr-higher
-
-Let $m\geq1$ and $k>m$ be integers, $p$ a prime with $p\equiv1\pmod k$ and $r$ an element
-of order $k$ of $\mathbb F_p^\times$. Let $N=\mathbb F_p^m$ and
-$F=N\rtimes\langle b\rangle$, where $b$ has order $k^2$ and
-$bnb^{-1}=(rn_1,r^2n_2,\ldots,r^mn_m)$. With
-$v_j(n)=\sum_{i=1}^mr^{ij}n_i$ and $\lambda_j=v_j-v_{j+1}$, let $F$ act linearly on
-$\mathbb C^k$ by
-
-$$
-n\cdot(x_0,\ldots,x_{k-1})=\bigl(e^{2\pi i\lambda_0(n)/p}x_0,\ldots,e^{2\pi i\lambda_{k-1}(n)/p}x_{k-1}\bigr),
-\qquad
-b\cdot(x_0,\ldots,x_{k-1})=e^{2\pi i/k^2}(x_1,\ldots,x_{k-1},x_0),
-$$
-
-and let $A_{m,k}=\mathbb C^k\rtimes F$ be the semidirect product whose action of $F$ on
-the dual $\mathbb C^k$ of the normal subgroup is this one.
-
-1. $\operatorname{rk}_P(A_{m,k})=\omega m+k$ and $\operatorname{rk}_F(A_{m,k})=\omega m+1$
-   (Propositions 6.10 and 6.11 of {cite}`CodenottiLupiniMilizia2026`).
-2. If $k$ is a prime larger than $m$, extend the action to $\mathbb C^k\oplus\mathbb C$,
-   with $N$ acting trivially and $b$ by $e^{2\pi i/k}$ on the last coordinate, and let
-   $B_m=\mathbb C^{k+1}\rtimes F$. Then $\operatorname{rk}_P(B_m)=\omega(m+1)+1$ and
-   $\operatorname{rk}_F(B_m)=\omega m+1$
-   (Proposition 6.12 of {cite}`CodenottiLupiniMilizia2026`).
-3. For $m\geq1$, $k>m$, $n\geq0$ and $l\geq1$ the pairs
-   $(\operatorname{rk}_F,\operatorname{rk}_P)$ of $A_{m,k}\times SU(2)$,
-   $B_m\times D_\infty^n\times SU(2)$ and $B_m\times D_\infty^n\times\Gamma_l$ are
-   $(\omega m+1,\omega(m+1))$, $(\omega m+1,\omega(m+n+2))$ and
-   $(\omega m+1,\omega(m+n+1)+l)$ (Section 6.3 of {cite}`CodenottiLupiniMilizia2026`).
-
-:::
-
-*Proof summary.* The stabiliser in $F$ of a nonzero point $x$ of $\mathbb C^k$ is the
-subgroup of $N$ on which the $\lambda_j$ with $x_j\neq0$ vanish, and the $\lambda_j$ span the
-dual of $N$ because $k>m$; so the representations over $x$ have dimension $k^2p^c$, with
-$c$ the codimension of the stabiliser, and adding nonzero coordinates raises $c$ by one at a
-time. Hence the representations over $x$ have order $m-c$, those over $0$, which are the
-representations of $F$ and have dimension at most $k$, have order $m$, and the
-$k$-dimensional representation $\tau$ of $F$ gives $\operatorname{rk}_P=\omega m+k$. For the
-Fell rank, a downward induction on $c$ shows that, for every local section at $\tau$, the
-representations over small nonzero points induced from the characters of the stabiliser
-lie in the derivatives of the expected order and carry strictly larger weights than their
-limits, so $\tau$ lies in the $m$-th derivative. The extra coordinate of $B_m$ adds the
-representations over the points $(0,w)$, of dimension $k$, which push the one-dimensional
-representations of $F$ one stratum further; $\widehat{A_{m,k}}$ is a closed subset of
-$\widehat{B_m}$. The products are computed with {prf:ref}`prop-la-mgr-products`.
-
-(sec-proofs-ranks-moore-groups)=
-## Proofs: Fell and Pedersen ranks of Moore groups
-
-This subsection and the seven that follow reproduce, from the manuscript of
-LogicArtificialis with Alessandro Codenotti and Francesco Milizia
-{cite}`CodenottiLupiniMilizia2026`, in the version supplied by its authors on 4 December
-2026, the proofs of the results stated above. The text is that of the manuscript, with
-British spelling: its sections appear as subsections, its macros are expanded and its
-labels renamed. Of its introduction only the definition of Moore groups and the remarks
-around its main result are kept: its main result is
-{prf:ref}`thm-la-mgr-classification`, which is not stated again, and the proof that the
-manuscript gives of it is its proof; the sentence that reads off the possible ranks from
-the theorem is left out. Its citations of
-{cite}`LupiniPreliminary2026` refer to the current version of that preprint, and a sentence
-pointing to other definitions of Fell spaces in an earlier version of it is left out. The
-last subsection derives the other statements of [](#sec-ranks-moore-groups) from
-those of the manuscript. Where the encyclopaedia requires every result to be proved or
-sourced, the text is amended: the source of {prf:ref}`lem-mgr-equivalent-subalgebra`,
-which the manuscript names in its text, is named in its header; the argument for
-{prf:ref}`thm-mgr-pedersen-rank-bound`, which the manuscript gives after the proof of
-{prf:ref}`thm-mgr-pedersen-length-bound`, is written as its proof;
-{prf:ref}`lem-mgr-order-rank-bounds` receives a proof, marked as added; and the proof of
-{prf:ref}`thm-la-mgr-classification` ends with the deduction, marked as added, of its
-last assertion, which the manuscript states after the theorem.
 
 (sec-mgr-introduction)=
 ## Moore groups
@@ -308,13 +91,17 @@ A Moore group is a locally compact group whose irreducible unitary representatio
 In this section, mostly following (Sections 2–4 of {cite}`LupiniPreliminary2026`), we give the definitions concerning weighted spaces, their ranks, and the Pedersen and Fell ranks of (primitive duals of) C*-algebras that are needed here.
 We also prove some lemmas and propositions that are used in subsequent sections.
 
+In the notation of this section, the Pedersen and Fell ranks of a second countable Moore
+group are those of {prf:ref}`def-la-mgr-ranks`, and the positive local sections are
+the local sections of {prf:ref}`def-la-spr-ranks`.
+
 (sec-mgr-fell-spaces-and-weights)=
 ### Fell spaces and weights
 
 Recall that a Baire space is a topological space in which every countable union of closed subsets with empty interiors has empty interior.
 The following notion is a weakening of the property of being a locally compact Polish space, in which the Hausdorff property is not enforced.
 
-:::{prf:definition}
+:::{prf:definition} Definition 3.1 of {cite}`CodenottiLupiniMilizia2026`
 :label: def-mgr-fell-space
 
 A Fell space is a $T_0$ topological space which is second countable (it has a countable basis of open subsets), locally compact (every point has a neighbourhood basis consisting of compact sets) and hereditarily Baire (every closed subspace is Baire, with respect to the subspace topology).
@@ -337,7 +124,7 @@ where $L$ is the set of limits of $(x_i)_{i=0}^\infty$.
 The support of $w$ is $\{x \in X \mid w(x) > 0\}$; we say that $w$ is finite if it has values in $\mathbb{N}$, and that $w$ is fully supported if its support is $X$.
 :::
 
-:::{prf:remark}
+:::{prf:remark} Remark 3.3 of {cite}`CodenottiLupiniMilizia2026`
 :label: rem-mgr-weight-sequences
 
 Equivalently, one could impose the inequality {eq}`eq-mgr-weight` only on sequences whose accumulation points (i.e., limits of subsequences) are all limits.
@@ -370,7 +157,7 @@ The strata are $\sigma_\alpha X = \partial_\alpha X \setminus \partial_{\alpha+1
 
 The process exhausts $X$ at a countable stage (Lemma 2.3 of {cite}`LupiniPreliminary2026`): whenever $\partial_\alpha X$ is nonempty, select, from a countable basis, an open set $B_\alpha$ meeting $\partial_\alpha X$ but disjoint from $\partial_{\alpha+1} X$. If $\alpha < \beta$, then $B_\alpha$ misses $\partial_\beta X$, whereas $B_\beta$ meets it, so the sets $B_\alpha$ are distinct. Since the basis is countable, there can be only countably many nonempty strata.
 
-:::{prf:definition}
+:::{prf:definition} Definition 3.5 of {cite}`CodenottiLupiniMilizia2026`
 :label: def-mgr-order-rank
 
 Let $X$ be a preliminary space.
@@ -385,7 +172,6 @@ Then, we define the order and rank of $X$:
   Equivalently, it is the least ordinal $\alpha$ such that $\alpha > o_X(x)$ for every $x \in X$;
 - The rank is $r(X) = \sup\{r_X(x) \mid x \in X\}$.
   That is, $r(X)$ is the least ordinal $\alpha$ such that $\alpha \ge r_X(x)$ for every $x \in X$.
-
 :::
 
 It follows from the second countability assumption of $X$ that orders and ranks are countable ordinals.
@@ -395,7 +181,7 @@ Moreover, if $o(X)$ is a limit ordinal, then $r(X) = \omega o(X)$.
 If, instead, $o(X) = \beta + 1$ is a successor, then $r(X) = \omega \beta + \sup\{n<\omega \mid \sigma_\beta X \cap \{w_X = n\} \neq\emptyset \}.$
 In particular, the order is determined by the rank, which additionally records the supremum of the values of $w_X$ on the last stratum, if there is one. In all cases, the following inequalities hold:
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 3.6 of {cite}`CodenottiLupiniMilizia2026`
 :label: lem-mgr-order-rank-bounds
 
 Let $X$ be a preliminary space.
@@ -404,9 +190,12 @@ If $o(X) = \beta + 1$, then $\omega \beta + 1 \le r(X) \le \omega(\beta+1)$.
 :::
 
 :::{prf:proof}
-
 (Added for the encyclopaedia.) Let $x \in X$. Since $x \in \sigma_{o_X(x)} X \subseteq \partial_{o_X(x)} X$, the set $\partial_{o_X(x)} X$ is nonempty, and as the sets $\partial_\alpha X$ decrease and $\partial_{o(X)} X = \emptyset$, we have $o_X(x) < o(X)$. As the weight is finite, $w_X(x) < \omega$, so
-$$r_X(x) = \omega o_X(x) + w_X(x) < \omega o_X(x) + \omega = \omega(o_X(x)+1) \le \omega o(X).$$
+
+$$
+ r_X(x) = \omega o_X(x) + w_X(x) < \omega o_X(x) + \omega = \omega(o_X(x)+1) \le \omega o(X).
+$$
+
 Taking the supremum over $x \in X$ gives $r(X) \le \omega o(X)$, which is $\omega(\beta+1)$ if $o(X) = \beta+1$.
 In that case $\partial_\beta X \neq \emptyset$, by the minimality of $o(X)$, while $\partial_{\beta+1} X = \emptyset$, so $\sigma_\beta X = \partial_\beta X$ is nonempty.
 For $x \in \sigma_\beta X$ we have $w_X(x) \ge 1$, because the weight is fully supported, and so $r(X) \ge r_X(x) = \omega\beta + w_X(x) \ge \omega\beta + 1$.
@@ -414,7 +203,7 @@ For $x \in \sigma_\beta X$ we have $w_X(x) \ge 1$, because the weight is fully s
 
 The order and rank of any point can be computed inside any of its open neighbourhoods, as stated in the following lemma.
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 3.7 of {cite}`CodenottiLupiniMilizia2026`
 :label: lem-mgr-open-restriction
 
 Let $X$ be a preliminary space and $U \subseteq X$ be an open subset, which is a preliminary space with $w_U = {w_X}_{\restriction U}$.
@@ -423,11 +212,10 @@ In particular, $o_X(u) = o_U(u)$ and $r_X(u) = r_U(u)$ for every $u \in U$.
 :::
 
 :::{prf:proof}
-
 This is proved by transfinite induction on $\alpha$.
 :::
 
-:::{prf:remark}
+:::{prf:remark} Remark 3.8 of {cite}`CodenottiLupiniMilizia2026`
 :label: rem-mgr-restriction
 
 In the same spirit, suppose that $X$ is a preliminary space and that $Y \subseteq X$ is a subspace which is itself a Fell space, thus a preliminary space with $w_Y = {w_X}_{\restriction Y}$.
@@ -435,7 +223,7 @@ Then, $\partial_\alpha Y \subseteq \partial_\alpha X$ for every ordinal $\alpha$
 In particular, $r(Y) \le r(X)$.
 :::
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 3.9 of {cite}`CodenottiLupiniMilizia2026`
 :label: lem-mgr-neighbourhood-realises
 
 Let $X$ be a preliminary space, $x \in X$.
@@ -443,7 +231,6 @@ Then, there is an open neighbourhood $U$ of $x$ such that $r_X(x) = r(U)$. Here,
 :::
 
 :::{prf:proof}
-
 Let $\alpha = o_X(x)$ and $n = w_X(x)$.
 Then, $x \in \sigma_\alpha X = (\partial_\alpha X)_\mathrm{lc}$, and the latter is an open subset of $\partial_\alpha X$.
 Let $U$ be an open neighbourhood of $x$ in $X$ such that $U \cap \partial_\alpha X \subseteq \sigma_\alpha X \cap \{w_X = n\}$.
@@ -454,7 +241,7 @@ On the other hand, by {prf:ref}`lem-mgr-open-restriction`, we have $r_X(x) = r_U
 
 If the weight has finite range, there are easy bounds on order and rank.
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 3.10 of {cite}`CodenottiLupiniMilizia2026`
 :label: lem-mgr-finite-weight
 
 Let $X$ be a preliminary space.
@@ -463,13 +250,12 @@ Then, $o(X) \le N$ and $r(X) \le \omega(N-1) + v_1$.
 :::
 
 :::{prf:proof}
-
 The lower semicontinuity of the weight implies that, for any subspace $Y \subseteq X$, the subset $Y_\mathrm{lc}$ contains all the points of maximum weight among those in $Y$.
 Applying this fact iteratively on $Y = \partial_i X$, we have that $\partial_N X = \emptyset$, and that $\partial_{N-1} X$ is either empty, or it only contains points of weight $v_1$.
 The two assertions follow.
 :::
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 3.11 of {cite}`CodenottiLupiniMilizia2026`
 :label: lem-mgr-disjoint-open
 
 Let $X$ be a preliminary space.
@@ -478,7 +264,6 @@ Then, $o(X) \le N$.
 :::
 
 :::{prf:proof}
-
 By {prf:ref}`lem-mgr-open-restriction`, it is enough to prove that the order of each of the open subsets $Y$ of the partition is at most $N$. This is a consequence of {prf:ref}`lem-mgr-finite-weight`.
 :::
 
@@ -488,7 +273,7 @@ By {prf:ref}`lem-mgr-open-restriction`, it is enough to prove that the order of 
 For any separable C*-algebra $A$, the primitive dual $\mathrm{Prim}(A)$ is a Fell space, see Section 3 of {cite}`LupiniPreliminary2026`.
 In particular, if $A$ is a separable Type I C*-algebra, then $\widehat{A} \cong \mathrm{Prim}(A)$ is a Fell space.
 
-:::{prf:definition}
+:::{prf:definition} Definition 3.12 of {cite}`CodenottiLupiniMilizia2026`
 :label: def-mgr-pedersen-weight
 
 Suppose that $A$ is separable and preliminary (in particular, it is Type I).
@@ -511,7 +296,7 @@ Then, $\widehat{G}$ becomes a preliminary space, and we have the Pedersen length
 
 Let $A$ be a separable Type I C*-algebra.
 
-:::{prf:definition}
+:::{prf:definition} Definition 3.14 of {cite}`CodenottiLupiniMilizia2026`
 :label: def-mgr-element-weight
 
 For every positive element $a \in A_+$, consider the function
@@ -551,7 +336,7 @@ If $G$ is a locally compact second countable group, of Type I, then we have the 
 
 The following lemma proves that, when computing the Fell rank at a point $t \in \widehat{A}$, we can equivalently consider the ranks *of $t$* in the local sections, instead of the ranks of the local sections.
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 3.17 of {cite}`CodenottiLupiniMilizia2026`
 :label: lem-mgr-frank-equivalent
 
 Let $A$ be a separable Type I C*-algebra.
@@ -561,7 +346,6 @@ Here, $o_{(U,a)}(t)$ denotes the order of $t$ in the preliminary space $U$ with 
 :::
 
 :::{prf:proof}
-
 Since $r(U,a) \ge \omega o_{(U,a)}(t) + w_a(t)$, we immediately have the inequality $\mathrm{rk}_\mathrm{F}(t,A) \ge \inf\{\omega o_{(U,a)}(t) + w_a(t) \mid (U,a) \text{ positive local section around }t\}$.
 
 On the other hand, suppose that $(V,a)$ is a positive local section around $t$.
@@ -579,7 +363,7 @@ Let $I$ be the closed ideal of $A$ corresponding to $U \subseteq \mathrm{Prim}(A
 Then, $\widehat{B}$ is homeomorphic to $U$, with the Pedersen weight $w_B$ corresponding to ${w_a}_{\restriction U}$.
 :::
 
-:::{prf:remark}
+:::{prf:remark} Remark 3.19 of {cite}`CodenottiLupiniMilizia2026`
 :label: rem-mgr-subalgebra-weight
 
 Let $B$ be the subalgebra of {prf:ref}`lem-mgr-equivalent-subalgebra`, and consider a positive element $b \in B_+ \subseteq A_+$.
@@ -606,7 +390,6 @@ Then, $\mathrm{rk}_\mathrm{F}(t,A)$ is of the form $\omega\alpha + 1$, for some 
 :::
 
 :::{prf:proof}
-
 By {prf:ref}`lem-mgr-frank-estimate`, $\mathrm{rk}_\mathrm{F}(t,A)$ is a minimum of a set of ordinals of the same form.
 :::
 
@@ -615,7 +398,7 @@ By {prf:ref}`lem-mgr-frank-estimate`, $\mathrm{rk}_\mathrm{F}(t,A)$ is a minimum
 
 The aim of this section is to prove the following result.
 
-:::{prf:theorem}
+:::{prf:theorem} Theorem 4.1 of {cite}`CodenottiLupiniMilizia2026`
 :label: thm-mgr-pedersen-rank-bound
 
 Let $G$ be a second countable Moore group.
@@ -644,7 +427,7 @@ Now, we can obtain an upper bound for the Pedersen length of a second countable 
 In the proof, we use a basic property of weak containment between (not necessarily irreducible) representations: continuity of the restriction operation (Proposition F.3.4 of {cite}`BekkaHarpeValette2008`). This means that, if $H$ is a closed subgroup of $G$, and $\pi$ is a unitary representation of $G$ weakly contained in $\mathcal{S}$, a set of unitary representations of $G$, then $\pi_{\restriction H}$ is weakly contained in $\{\sigma_{\restriction H} \mid \sigma \in \mathcal{S}\}$.
 More precisely, we use this fact in the following form, which we record separately for convenience.
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 4.4 of {cite}`CodenottiLupiniMilizia2026`
 :label: lem-mgr-restriction-continuous
 
 Let $G$ be a locally compact group, and $H$ be a closed subgroup of $G$.
@@ -658,14 +441,13 @@ Then, $Y$ is a closed subset of $\widehat{G}$.
 :::
 
 :::{prf:proof}
-
 Suppose that $[\pi]$ lies in the closure of $Y$, which means that $\pi$ is weakly contained in a set of representatives for $Y$.
 Then, $\pi_{\restriction H}$ is weakly contained in $\{\rho_{\restriction H} \mid [\rho] \in Y\}$.
 By definition, for each $[\rho] \in Y$ the restriction $\rho_{\restriction H}$ is weakly contained in $X$.
 By transitivity of weak containment, we obtain that $\pi_{\restriction H}$ is weakly contained in $X$, which means that $[\pi] \in Y$.
 :::
 
-:::{prf:theorem}
+:::{prf:theorem} Theorem 4.5 of {cite}`CodenottiLupiniMilizia2026`
 :label: thm-mgr-pedersen-length-bound
 
 Let $G$ be a second countable Moore group.
@@ -673,7 +455,6 @@ Then, $\ell_\mathrm{P}(G) < \omega$.
 :::
 
 :::{prf:proof}
-
 Let $H$ be the characteristic (hence, normal) subgroup given by {prf:ref}`thm-mgr-robertson`.
 Up to substituting $H$ with its closure, we can assume that $H$ is closed (still satisfying the condition that $[H,H]$ has compact closure).
 Being a finite-index subgroup of a Moore group, $H$ is itself Moore and in particular it is Type I (Proposition 2.1 and p. 402 of {cite}`Moore1972`).
@@ -713,6 +494,35 @@ This follows from {prf:ref}`lem-mgr-restriction-continuous`, applied to the set 
 *Proof of {prf:ref}`thm-mgr-pedersen-rank-bound`.* Now, the fact that $\mathrm{rk}_\mathrm{P}(G) < \omega^2$ ({prf:ref}`thm-mgr-pedersen-rank-bound`) follows readily from $\ell_\mathrm{P}(G) < \omega$ ({prf:ref}`thm-mgr-pedersen-length-bound`) and the fact that $\mathrm{rk}_\mathrm{P}(G) \le \omega\ell_\mathrm{P}(G)$ (a consequence of {prf:ref}`lem-mgr-order-rank-bounds`).
 :::
 
+:::{prf:theorem} LogicArtificialis, with Alessandro Codenotti and Francesco Milizia, Theorem 4.5, Theorem 4.1, Lemma 3.11 of {cite}`CodenottiLupiniMilizia2026`
+:label: thm-la-mgr-pedersen
+
+Let $G$ be a second countable Moore group, and let $H$ be a closed normal subgroup of
+finite index with relatively compact derived group, as in
+{prf:ref}`thm-moore-groups`. Then $\widehat G$ is a disjoint union of open subsets
+$Y_1,Y_2,\ldots$ such that the dimensions of the representations in $Y_i$ belong to
+$\{i,2i,\ldots,[G:H]\,i\}$. Consequently $\ell_P(G)\leq[G:H]<\omega$ and
+$\operatorname{rk}_P(G)<\omega^2$ (Theorems 4.1 and 4.5 of {cite}`CodenottiLupiniMilizia2026`).
+:::
+
+:::{prf:proof}
+The decomposition of $\widehat G$ into the open sets $Y_i$, with the dimensions in $Y_i$
+taken in $\{i,2i,\ldots,[G:H]\,i\}$, is the one in the proof of
+{prf:ref}`thm-mgr-pedersen-length-bound`, where {prf:ref}`lem-mgr-disjoint-open` gives
+$\ell_P(G)\leq[G:H]$; the bound $\operatorname{rk}_P(G)<\omega^2$ is
+{prf:ref}`thm-mgr-pedersen-rank-bound`.
+:::
+
+*Proof summary.* By Pahor's theorem ({prf:ref}`thm-pahor`) the dimension is locally
+constant on $\widehat H$, so $\widehat H$ is the disjoint union of the clopen sets $X_i$ of
+its representations of dimension $i$. The constituents of the restriction to $H$ of an
+irreducible representation $\pi$ of $G$ are conjugate, hence lie in one $X_i$, and $Y_i$
+collects the $\pi$ of this kind; $Y_i$ is open because restriction to $H$ preserves weak
+containment ({prf:ref}`thm-unitary-dual`). Frobenius reciprocity
+({prf:ref}`thm-frobenius-reciprocity`) embeds $\pi$ in a representation induced from
+$H$, of dimension $[G:H]\,i$. A weight with at most $N$ values on each piece of an open
+partition is exhausted by the derivative after at most $N$ steps.
+
 (sec-mgr-fellconstraints)=
 ## Constraints for the Fell rank
 
@@ -727,7 +537,6 @@ In particular, $\mathrm{rk}_\mathrm{F}(A) \le \mathrm{rk}_\mathrm{P}(A)$.
 :::
 
 :::{prf:proof}
-
 Let $h\in A_+$ be a *strictly positive* element of $A$, which exists because $A$ is separable (paragraph 3.10.6 of {cite}`Pedersen2018`).
 It has the property that $\mathrm{rank}(\pi(h)) = \dim(\pi)$ for every irreducible representation $\pi$ of $A$, thus, $w_A = w_h$.
 The inequality $\mathrm{rk}_\mathrm{F}(t,A) \le \mathrm{rk}_\mathrm{P}(t,A)$ follows from {prf:ref}`lem-mgr-frank-equivalent`, considering the positive local section $(\widehat{A},h)$.
@@ -747,12 +556,11 @@ Let $A$ be a C*-algebra, $k$ be a positive integer, and $[\pi] \in \widehat{A}$.
 
 - The upper multiplicity of $\pi$ is at most $k$;
 - There exist $a \in A_+$ and an open neighbourhood $U$ of $[\pi] \in \widehat{A}$ such that $1 \le \mathrm{rank}(\sigma(a)) \le k$ for every $[\sigma] \in U$.
-
 :::
 
 In particular, we have the following estimate for Fell ranks of points.
 
-:::{prf:proposition}
+:::{prf:proposition} Proposition 5.3 of {cite}`CodenottiLupiniMilizia2026`
 :label: prop-mgr-mu-rank
 
 Let $A$ be a separable Type I C*-algebra, and $t = [\pi] \in \widehat{A}$.
@@ -760,14 +568,13 @@ If the upper multiplicity of $\pi$ is finite, equal to $M \in \mathbb{N}$, then 
 :::
 
 :::{prf:proof}
-
 Take $U$ and $a$ given by {prf:ref}`thm-mgr-upper-multiplicity`, with $k = M$.
 Then, $(U,a)$ is a positive local section around $t$, and $r(U,a) \le \omega (M-1) + 1$ by {prf:ref}`lem-mgr-finite-weight`.
 :::
 
 We know from {prf:ref}`thm-mgr-pedersen-rank-bound` that $\mathrm{rk}_\mathrm{F}(G) \le \mathrm{rk}_\mathrm{P}(G) < \omega^2$; then, {prf:ref}`cor-mgr-frank-form` implies that $\mathrm{rk}_\mathrm{F}(G) = \omega M + 1$ for some $M \in \mathbb{N}$.
 
-:::{prf:proposition}
+:::{prf:proposition} Proposition 5.4 of {cite}`CodenottiLupiniMilizia2026`
 :label: prop-mgr-fell-constraint
 
 Let $G$ be a second countable Moore group, with $\mathrm{rk}_\mathrm{F}(G) = \omega M + 1$.
@@ -794,6 +601,45 @@ We deduce that $\mathrm{rk}_\mathrm{P}(t,G) \ge \omega M + \dim(\pi) \ge \omega 
 The conclusion follows, since $\mathrm{rk}_\mathrm{P}(G) = \sup\{\mathrm{rk}_\mathrm{P}(t,G) \mid t \in \widehat{G}\}$.
 :::
 
+:::{prf:proposition} LogicArtificialis, with Alessandro Codenotti and Francesco Milizia, Proposition 5.3, Proposition 5.4, Corollary 3.21, Proposition 5.1, Theorem 4.1 of {cite}`CodenottiLupiniMilizia2026`
+:label: prop-la-mgr-fell
+
+1. Let $A$ be a separable C*-algebra of type I and $t=[\pi]\in\widehat A$. If the upper
+   multiplicity of $\pi$ is a finite number $M$, then
+   $\operatorname{rk}_F(t,A)\leq\omega(M-1)+1$
+   (Proposition 5.3 of {cite}`CodenottiLupiniMilizia2026`).
+2. Let $G$ be a second countable Moore group. Then
+   $\operatorname{rk}_F(t,G)\leq\omega(\dim\pi-1)+1$ for every $t=[\pi]\in\widehat G$, and
+   $\operatorname{rk}_F(G)=\omega M+1$ for an integer $M\geq0$; moreover
+
+   $$
+     \operatorname{rk}_P(G)\geq\omega M+(M+1)
+   $$
+
+   (Proposition 5.4 of {cite}`CodenottiLupiniMilizia2026`).
+:::
+
+:::{prf:proof}
+Item (1) is {prf:ref}`prop-mgr-mu-rank`. In item (2), the bound on the Fell rank of
+a point is {eq}`eq-mgr-bound-with-dim`, proved in the proof of
+{prf:ref}`prop-mgr-fell-constraint`; the form of the Fell rank of $G$ is the
+paragraph before {prf:ref}`prop-mgr-fell-constraint`, which uses
+{prf:ref}`prop-mgr-fell-pedersen`, {prf:ref}`thm-mgr-pedersen-rank-bound` and
+{prf:ref}`cor-mgr-frank-form`; and the lower bound on the Pedersen rank is
+{prf:ref}`prop-mgr-fell-constraint`.
+:::
+
+*Proof summary.* By the characterisation of upper multiplicity
+({prf:ref}`thm-upper-multiplicity`) there is a local section at $t$ whose weight takes
+values in $\{1,\ldots,M\}$, and such a weight has rank at most $\omega(M-1)+1$. For a Moore
+group the formula of Archbold and Kaniuth ({prf:ref}`thm-archbold-kaniuth`) and
+Frobenius reciprocity bound the upper multiplicity of $\pi$ by $\dim\pi$. The Fell rank of
+$G$ is at most its Pedersen rank, hence below $\omega^2$, and every Fell rank of a point is
+of the form $\omega\alpha+1$ ({prf:ref}`prop-la-spr-basic`), so
+$\operatorname{rk}_F(G)=\omega M+1$. A point $t=[\pi]$ of Fell rank $\omega M+1$ has
+$\dim\pi\geq M+1$, and its Pedersen rank $\omega\,\ell_P(t,G)+\dim\pi$ is at least its Fell
+rank, hence at least $\omega M+(M+1)$.
+
 (sec-mgr-realizations)=
 ## Realising all allowed rank pairs
 
@@ -811,7 +657,7 @@ $$
 
 Moreover, if either $G$ or $L$ is Type I (here, we are only concerned about Moore groups, which are Type I), then there is a canonical homeomorphism $\widehat{G\times L} \cong \widehat{G} \times \widehat{L}$. For a reference of these facts see, e.g., Remark 2.14, Proposition A.1 and Remark A.3 of {cite}`Choi2023`.
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 6.1 of {cite}`CodenottiLupiniMilizia2026`
 :label: lem-mgr-product-f
 
 Let $G$ and $L$ be second countable Moore groups.
@@ -820,7 +666,6 @@ If $\mathrm{rk}_\mathrm{F}(L) = 1$, then $\mathrm{rk}_\mathrm{F}(G\times L) = \m
 :::
 
 :::{prf:proof}
-
 Denote by $p:C^*(G\times L)\cong C^*(G) \otimes_{\mathrm{max}} C^*(L) \to C^*(G)$ the morphism induced by the identity on the $C^*(G)$ factor and the trivial representation $\mathrm{triv}_L:C^*(L) \to \mathbb{C}$.
 Now, for any $[\pi] \in \widehat{G}$, and any $a \in C^*(G\times L)_+$, we have that $p(a) \in C^*(G)_+$ and $\mathrm{rank}((\pi\otimes\mathrm{triv}_L) (a)) = \mathrm{rank}(\pi(p(a)))$.
 
@@ -838,7 +683,7 @@ Therefore, $\mathrm{rk}_\mathrm{F}(([\pi],[\rho]),G\times L) \le \mathrm{rk}_\ma
 
 The next result allows us to easily compute the Pedersen rank of the product of two Moore groups, if we know in advance the Pedersen ranks of the factors.
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 6.2 of {cite}`CodenottiLupiniMilizia2026`
 :label: lem-mgr-product-p
 
 Let $G$ and $L$ be second countable Moore groups.
@@ -852,7 +697,6 @@ $$
 :::
 
 :::{prf:proof}
-
 For simplicity, write $X = \widehat{G}$ and $Y = \widehat{L}$ to denote the two preliminary spaces, endowed with the Pedersen weights.
 Hereafter, we will only use that $X$ and $Y$ are preliminary spaces in which all points have finite order, and that $X\times Y$ endowed with the product weight $w(x,y) = w_X(x)w_Y(y)$ is also a preliminary space.
 
@@ -885,6 +729,74 @@ $$
 
 which is equivalent to the statement we wanted to prove.
 :::
+
+:::{prf:proposition} LogicArtificialis, with Alessandro Codenotti and Francesco Milizia, Lemma 6.1, Lemma 6.2 of {cite}`CodenottiLupiniMilizia2026`
+:label: prop-la-mgr-products
+
+Let $G$ and $L$ be second countable Moore groups, and identify
+$(G\times L)^\wedge$ with $\widehat G\times\widehat L$ ({prf:ref}`thm-dual-products`).
+
+1. $\operatorname{rk}_F(G\times L)\geq\operatorname{rk}_F(G)$, with equality if
+   $\operatorname{rk}_F(L)=1$ (Lemma 6.1 of {cite}`CodenottiLupiniMilizia2026`).
+2. The dimension weight of $G\times L$ is $w_G(x)\,w_L(y)$ at $(x,y)$, and
+
+   $$
+     \ell_P((x,y),G\times L)=\ell_P(x,G)+\ell_P(y,L)
+   $$
+
+   for all $x\in\widehat G$ and $y\in\widehat L$
+   (Lemma 6.2 of {cite}`CodenottiLupiniMilizia2026`).
+:::
+
+:::{prf:proof}
+Item (1) is {prf:ref}`lem-mgr-product-f`. In item (2), the irreducible representations of
+$G\times L$ are the products $\pi\otimes\rho$, of dimension $\dim\pi\cdot\dim\rho$, by the
+identification recalled in Subsection [](#sec-mgr-direct-products), and the formula for the
+Pedersen lengths of points is {prf:ref}`lem-mgr-product-p`.
+:::
+
+*Proof summary.* A local section at $(x,\mathrm{triv})$ restricts, through the
+homomorphism $C^*(G\times L)\to C^*(G)$ given by the trivial representation of $L$, to a
+local section at $x$ with the same weights on $\widehat G\times\{\mathrm{triv}\}$, whose rank
+is not larger. If $L$ has Fell rank one, tensoring a local section of $G$ with a local
+section of $L$ of constant weight one gives a local section of $G\times L$ of the same
+rank. For (2), induction on $k$ shows that the $k$-th derivative of
+$\widehat G\times\widehat L$ is the union of the products of the $i$-th and $j$-th derivatives
+with $i+j=k$.
+
+:::{prf:proposition} LogicArtificialis, with Alessandro Codenotti and Francesco Milizia, Proposition 5.4, Proposition 5.1, Lemma 6.1, Lemma 6.2 of {cite}`CodenottiLupiniMilizia2026`
+:label: prop-la-mgr-fell-one
+
+1. Every second countable compact group $K$ has Fell rank one, and
+   $\operatorname{rk}_P(K)\leq\omega$ is the supremum of the dimensions of its irreducible
+   representations; in particular $\operatorname{rk}_P(SU(2))=\omega$.
+2. For $k\geq1$ let $\Gamma_k=(C_2)^k\rtimes C_k$, the cyclic group $C_k$ of order $k$
+   permuting the coordinates cyclically. The dimensions of the irreducible representations
+   of $\Gamma_k$ are the divisors of $k$, and $\operatorname{rk}_P(\Gamma_k)=k$.
+3. The dual of the infinite dihedral group
+   $D_\infty=\langle t,r\mid r^2,\,rtrt\rangle$ is a non-Hausdorff segment whose two
+   endpoints are doubled, with dimension two inside and one at the four endpoints; so
+   $\ell_P(D_\infty)=2$, $\operatorname{rk}_P(D_\infty)=\omega+1$ and
+   $\operatorname{rk}_F(D_\infty)=1$.
+4. For all integers $m\geq0$ and $k\geq1$ the groups $D_\infty^m\times SU(2)$ and
+   $D_\infty^m\times\Gamma_k$ have Fell rank one and Pedersen ranks $\omega(m+1)$ and
+   $\omega m+k$.
+
+(Section 6.2 of {cite}`CodenottiLupiniMilizia2026`).
+:::
+
+:::{prf:proof}
+These are the computations of Subsection [](#sec-mgr-examples-with-fell-rank-1), which
+use {prf:ref}`prop-mgr-fell-constraint` and {prf:ref}`prop-mgr-fell-pedersen` for the Fell ranks
+and {prf:ref}`lem-mgr-product-f` and {prf:ref}`lem-mgr-product-p` for the products.
+:::
+
+*Proof summary.* The dual of a compact group is discrete, so its Pedersen rank is the
+supremum of the dimensions, and the lower bound of {prf:ref}`prop-la-mgr-fell`
+forces Fell rank one whenever the Pedersen rank is at most $\omega+1$. The irreducible
+representations of $D_\infty$ are two-dimensional for the parameters $u\in(0,\pi)$ of the
+rotation, and split into two characters at $u=0$ and $u=\pi$. Products are computed with
+{prf:ref}`prop-la-mgr-products`.
 
 (sec-mgr-examples-with-fell-rank-1)=
 ### Examples with Fell rank 1
@@ -930,7 +842,7 @@ giving a semidirect product $G = B \rtimes F$. Such a group $G$ is Moore because
 Let $X$ be the unitary dual of $B$; every $x \in X$ is represented by a character $\chi_x:B\to U(1)\subset\mathbb{C}$.
 The group $F$ acts on $X$ as usual, with $\chi_{f\cdot x}(t) = (f\cdot\chi_x)(t) = \chi_x(f^{-1}tf)$ for every $f \in F$ and $t \in B$.
 
-:::{prf:definition}
+:::{prf:definition} Definition 6.3 of {cite}`CodenottiLupiniMilizia2026`
 :label: def-mgr-lies-over
 
 Let $x \in X$ and let $\pi$ be an irreducible representation of $G$. We say that $\pi$ (or $[\pi] \in \widehat{G}$) lies over $x$ if the restriction $\pi_{\restriction B}$ contains $\chi_x$ as an irreducible summand.
@@ -941,7 +853,7 @@ We have that $\pi(f)V_x = V_{f\cdot x}$ for every $f \in F$.
 In particular, the dimension of $V_x$ is constant as $x$ varies in a $F$-orbit, and if $\pi$ is irreducible then there must be exactly one such orbit with $V_x \neq \{0\}$.
 In particular, we have the following observation.
 
-:::{prf:remark}
+:::{prf:remark} Remark 6.4 of {cite}`CodenottiLupiniMilizia2026`
 :label: rem-mgr-lies-over
 
 For every $[\pi] \in \widehat{G}$ there is $x \in X$ such that $[\pi]$ lies over $x$.
@@ -962,7 +874,7 @@ Notice that $\dim(\pi_{x,\sigma}) = [F:H]\dim(\sigma)$.
 
 The following lemma describes how $\pi_{x,\sigma}$ decomposes when $\sigma$ is an irreducible representation of a proper subgroup $H<H_x$.
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 6.5 of {cite}`CodenottiLupiniMilizia2026`
 :label: lem-mgr-decomposition
 
 Let $x \in X$, let $H$ be a subgroup of $H_x$, and let $\sigma$ be an irreducible representation of $H$.
@@ -992,7 +904,7 @@ proving the assertion.
 
 The following auxiliary lemmas are used in the subsequent calculations of Pedersen and Fell ranks. Although we apply them only in the case $B = \mathbb{C}^k$, they hold in general.
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 6.6 of {cite}`CodenottiLupiniMilizia2026`
 :label: lem-mgr-limits-lie-over
 
 Let $[\pi_i] \to [\pi]$ be a converging sequence in $\widehat{G}$, and suppose that $[\pi_i]$ lies over some $x_i \in X$.
@@ -1000,7 +912,6 @@ Then, the sequence $\{x_i\}$ has accumulation points in $X$ and, for any accumul
 :::
 
 :::{prf:proof}
-
 It is enough to prove that, if $\pi$ lies over some $x \in X$, then the distance from $x_i$ to $Fx$ tends to $0$.
 
 We have an isomorphism $C^*(B) \cong C_0(X)$;
@@ -1019,14 +930,13 @@ The set $\mathcal{O}_h = \{[\rho] \in \widehat{G}\mid \rho(h)\neq 0\}$ is open, 
 The convergence $[\pi_i] \to [\pi]$ now implies $\pi_i(h)\neq 0$ eventually, therefore $x_i$ is eventually contained in the support of $h$, proving the lemma.
 :::
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 6.7 of {cite}`CodenottiLupiniMilizia2026`
 :label: lem-mgr-lifting-limits
 
 If $[\pi]\in\widehat{G}$ lies over $x$, and $\{x_i\}$ is a sequence in $X$ that converges to $x$, then there exists a sequence $\{[\pi_i]\}$ in $\widehat{G}$, with each $\pi_i$ lying over $x_i$, such that $[\pi_i]\to[\pi]$.
 :::
 
 :::{prf:proof}
-
 Eventually, we have $H_{x_i}\le H_x$; without loss of generality we can assume this is the case for every $i$.
 Also, there is only a finite number of possibilities for $H_{x_i}$, therefore, we can even assume that $H_{x_i} = H \le H_x$ does not depend on $i$ (this amounts to analysing separately a finite number of subsequences).
 
@@ -1074,7 +984,7 @@ Then, set $\lambda_j = v_j - v_{j+1}$.
 Notice that, for every $j \in \mathbb{Z}$ and $n \in N$, it holds $v_j(bnb^{-1}) = v_{j+1}(n)$.
 Hence, we also have $\lambda_j(bnb^{-1}) = \lambda_{j+1}(n)$.
 
-:::{prf:remark}
+:::{prf:remark} Remark 6.8 of {cite}`CodenottiLupiniMilizia2026`
 :label: rem-mgr-span
 
 The functionals $\lambda_j$ span the whole $N^*$. In fact, let $n \in N$ be such that $v_j(n)$ does not depend on $j$; then, the polynomial $P(T) = \sum_{i=1}^m n_i T^i$ outputs the same value when evaluated at $r^0, \dots, r^{k-1}$, which are $k>m$ distinct points, implying that $P(T)$ is constant and, therefore, that $n = 0$.
@@ -1092,7 +1002,7 @@ $$
 The fact that the definition of the action is well posed follows from the equality $\lambda_j(bnb^{-1}) = \lambda_{j+1}(n)$.
 This completes the definition of the group $A_{m,k}$.
 
-:::{prf:lemma}
+:::{prf:lemma} Lemma 6.9 of {cite}`CodenottiLupiniMilizia2026`
 :label: lem-mgr-stabiliser
 
 Let $0 \neq x \in X$.
@@ -1100,7 +1010,6 @@ Then, $H_x$ (the stabiliser of $x$ in $F$) is contained in $N$. In particular, i
 :::
 
 :::{prf:proof}
-
 We have to prove that an element $nb^s \in F$, with $s \in \mathbb{Z}$ not divisible by $k^2$, fixes only the point $0 \in X$.
 Suppose that it fixes some $x = (x_0, \dots, x_{k-1})$.
 Then, we have
@@ -1145,14 +1054,13 @@ $$
 where the index $j$ is considered modulo $k$.
 This representation is irreducible: it corresponds to the representation lying over the point $(1,\dots,1) \in \mathbb{F}_p^m \cong \widehat{N}$, whose stabiliser in $\langle b\rangle$ is $\langle b^k \rangle$, on which we consider the trivial representation.
 
-:::{prf:proposition}
+:::{prf:proposition} Proposition 6.10 of {cite}`CodenottiLupiniMilizia2026`
 :label: prop-mgr-first-family-pedersen
 
 $\mathrm{rk}_\mathrm{P}(A_{m,k}) = \omega m + k$.
 :::
 
 :::{prf:proof}
-
 It follows from {eq}`eq-mgr-stabiliser` and {prf:ref}`rem-mgr-span` that, if $x \in X\setminus\{0\}$ has $r(x) < m$, then it is a limit of points $y \in X$ with $r(y)=r(x)+1$.
 Moreover, $0 \in X$ is a limit of points $y \in X\setminus\{0\}$ with $r(y) = 1$.
 It follows from {prf:ref}`lem-mgr-lifting-limits` that $\ell_\mathrm{P}(A_{m,k}) \ge m + 1$, and more precisely that $\partial_m\widehat{A_{m,k}}$ contains all representations lying over $0$.
@@ -1162,14 +1070,13 @@ By {prf:ref}`lem-mgr-limits-lie-over`, this implies that every $[\pi]$ lying ove
 Thus $\partial_m \widehat{A_{m,k}}$ consists precisely of the classes of representations lying over $0$, thus is homeomorphic to $\widehat{F}$, which is discrete; all these points belong to the stratum $\sigma_m \widehat{A_{m,k}}$, and they have Pedersen weight at most $k$, with $[\tau]$ having weight exactly $k$. This proves that $\mathrm{rk}_\mathrm{P}(A_{m,k}) = \omega m + k$.
 :::
 
-:::{prf:proposition}
+:::{prf:proposition} Proposition 6.11 of {cite}`CodenottiLupiniMilizia2026`
 :label: prop-mgr-first-family-fell
 
 $\mathrm{rk}_\mathrm{F}(A_{m,k}) = \omega m + 1$.
 :::
 
 :::{prf:proof}
-
 Since $\mathrm{rk}_\mathrm{P}(A_{m,k}) = \omega m + k$, we know from {prf:ref}`prop-mgr-fell-pedersen` and {prf:ref}`cor-mgr-frank-form` that $\mathrm{rk}_\mathrm{F}(A_{m,k}) \le \omega m + 1$.
 Let $(U,a)$ be a positive local section around $[\tau]$.
 To prove the proposition, it is enough to show that
@@ -1214,14 +1121,13 @@ If $\pi$ lies over a point $(x,w) \in X\oplus\mathbb{C}$, with $x\neq 0$, then i
 If $\pi$ lies over $(0,w)$, with $w\neq 0$, then it has dimension $k$, because the stabiliser of $(0,w)$ is the Abelian group $N\times\langle b^k \rangle$.
 Instead, since the stabiliser of $(0,0)$ is $F$, the representations over it correspond to irreducible representations of $F$; these have dimensions $1$ and $k$ (recall that $k$ is prime).
 
-:::{prf:proposition}
+:::{prf:proposition} Proposition 6.12 of {cite}`CodenottiLupiniMilizia2026`
 :label: prop-mgr-second-family
 
 $\mathrm{rk}_\mathrm{P}(B_m) = \omega(m+1) + 1$ and $\mathrm{rk}_\mathrm{F}(B_m) = \omega m + 1$.
 :::
 
 :::{prf:proof}
-
 Exactly as in the computation of $\mathrm{rk}_\mathrm{P}(A_{m,k})$, we have that a representation over $(x,w)$ with $x\neq 0$ lies in stratum number $m-r(x) \in \{0,\dots,m-1\}$.
 Thus, $\partial_m\widehat{B_m}$ consists of the representations lying over points of the form $(0,w)$, which have dimensions $1$ and $k$.
 The next step removes the representations having dimension $k$, leaving in the $(m+1)$-th stratum the one dimensional representations. Therefore, $\mathrm{rk}_\mathrm{P}(B_m) = \omega(m+1)+1$.
@@ -1229,6 +1135,63 @@ The next step removes the representations having dimension $k$, leaving in the $
 {prf:ref}`cor-mgr-frank-form` and {prf:ref}`prop-mgr-fell-constraint` imply that $\mathrm{rk}_\mathrm{F}(B_m) \le \omega m + 1$.
 On the other hand, $\mathrm{rk}_\mathrm{F}(B_m) \ge \mathrm{rk}_\mathrm{F}(A_{m,k}) = \omega m + 1$, because $\widehat{B_m}$ contains $\widehat{A_{m,k}}$ as a closed subspace, corresponding to representations lying over $X\times\{0\}$ (and positive local sections for $B_m$ restrict to positive local sections for $A_{m,k}$, with the same weights), thus the inequality follows from {prf:ref}`rem-mgr-restriction`.
 :::
+
+:::{prf:proposition} LogicArtificialis, with Alessandro Codenotti and Francesco Milizia, Proposition 6.10, Proposition 6.11, Proposition 6.12, Lemma 6.1, Lemma 6.2 of {cite}`CodenottiLupiniMilizia2026`
+:label: prop-la-mgr-higher
+
+Let $m\geq1$ and $k>m$ be integers, $p$ a prime with $p\equiv1\pmod k$ and $r$ an element
+of order $k$ of $\mathbb F_p^\times$. Let $N=\mathbb F_p^m$ and
+$F=N\rtimes\langle b\rangle$, where $b$ has order $k^2$ and
+$bnb^{-1}=(rn_1,r^2n_2,\ldots,r^mn_m)$. With
+$v_j(n)=\sum_{i=1}^mr^{ij}n_i$ and $\lambda_j=v_j-v_{j+1}$, let $F$ act linearly on
+$\mathbb C^k$ by
+
+$$
+n\cdot(x_0,\ldots,x_{k-1})=\bigl(e^{2\pi i\lambda_0(n)/p}x_0,\ldots,e^{2\pi i\lambda_{k-1}(n)/p}x_{k-1}\bigr),
+\qquad
+b\cdot(x_0,\ldots,x_{k-1})=e^{2\pi i/k^2}(x_1,\ldots,x_{k-1},x_0),
+$$
+
+and let $A_{m,k}=\mathbb C^k\rtimes F$ be the semidirect product whose action of $F$ on
+the dual $\mathbb C^k$ of the normal subgroup is this one.
+
+1. $\operatorname{rk}_P(A_{m,k})=\omega m+k$ and $\operatorname{rk}_F(A_{m,k})=\omega m+1$
+   (Propositions 6.10 and 6.11 of {cite}`CodenottiLupiniMilizia2026`).
+2. If $k$ is a prime larger than $m$, extend the action to $\mathbb C^k\oplus\mathbb C$,
+   with $N$ acting trivially and $b$ by $e^{2\pi i/k}$ on the last coordinate, and let
+   $B_m=\mathbb C^{k+1}\rtimes F$. Then $\operatorname{rk}_P(B_m)=\omega(m+1)+1$ and
+   $\operatorname{rk}_F(B_m)=\omega m+1$
+   (Proposition 6.12 of {cite}`CodenottiLupiniMilizia2026`).
+3. For $m\geq1$, $k>m$, $n\geq0$ and $l\geq1$ the pairs
+   $(\operatorname{rk}_F,\operatorname{rk}_P)$ of $A_{m,k}\times SU(2)$,
+   $B_m\times D_\infty^n\times SU(2)$ and $B_m\times D_\infty^n\times\Gamma_l$ are
+   $(\omega m+1,\omega(m+1))$, $(\omega m+1,\omega(m+n+2))$ and
+   $(\omega m+1,\omega(m+n+1)+l)$ (Section 6.3 of {cite}`CodenottiLupiniMilizia2026`).
+:::
+
+:::{prf:proof}
+Item (1) is {prf:ref}`prop-mgr-first-family-pedersen`
+and {prf:ref}`prop-mgr-first-family-fell`, and item (2) is
+{prf:ref}`prop-mgr-second-family`. Item (3) is the table at the end of
+Subsection [](#sec-mgr-higher-fell-ranks), obtained from these propositions, the groups of
+Subsection [](#sec-mgr-examples-with-fell-rank-1) and
+{prf:ref}`lem-mgr-product-f` and {prf:ref}`lem-mgr-product-p`.
+:::
+
+*Proof summary.* The stabiliser in $F$ of a nonzero point $x$ of $\mathbb C^k$ is the
+subgroup of $N$ on which the $\lambda_j$ with $x_j\neq0$ vanish, and the $\lambda_j$ span the
+dual of $N$ because $k>m$; so the representations over $x$ have dimension $k^2p^c$, with
+$c$ the codimension of the stabiliser, and adding nonzero coordinates raises $c$ by one at a
+time. Hence the representations over $x$ have order $m-c$, those over $0$, which are the
+representations of $F$ and have dimension at most $k$, have order $m$, and the
+$k$-dimensional representation $\tau$ of $F$ gives $\operatorname{rk}_P=\omega m+k$. For the
+Fell rank, a downward induction on $c$ shows that, for every local section at $\tau$, the
+representations over small nonzero points induced from the characters of the stabiliser
+lie in the derivatives of the expected order and carry strictly larger weights than their
+limits, so $\tau$ lies in the $m$-th derivative. The extra coordinate of $B_m$ adds the
+representations over the points $(0,w)$, of dimension $k$, which push the one-dimensional
+representations of $F$ one stratum further; $\widehat{A_{m,k}}$ is a closed subset of
+$\widehat{B_m}$. The products are computed with {prf:ref}`prop-la-mgr-products`.
 
 **The remaining pairs.** 
 All the remaining pairs of allowed Fell and Pedersen ranks are obtained by taking direct products of the groups considered so far. More precisely, we have, using {prf:ref}`lem-mgr-product-f` and {prf:ref}`lem-mgr-product-p`:
@@ -1240,62 +1203,31 @@ All the remaining pairs of allowed Fell and Pedersen ranks are obtained by takin
 | $m\ge 1, n\ge 0$ | $B_m\times D_\infty^n\times SU(2)$ | $\omega m + 1$ | $\omega(m+n+2)$ |
 | $m\ge 1, n\ge 0, k\ge 1$ | $B_m\times D_\infty^n\times \Gamma_k$ | $\omega m + 1$ | $\omega(m+n+1)+k$ |
 
+:::{prf:theorem} LogicArtificialis, with Alessandro Codenotti and Francesco Milizia, Theorem 1.1 of {cite}`CodenottiLupiniMilizia2026`
+:label: thm-la-mgr-classification
 
-(sec-mgr-derivations)=
-## The results of [](#sec-ranks-moore-groups)
+Let $\alpha$ and $\beta$ be ordinals. There is a second countable Moore group $G$ with
 
-In the notation of this section, the Pedersen and Fell ranks of a second countable Moore
-group are those of {prf:ref}`def-la-mgr-ranks`, and the positive local sections are
-the local sections of {prf:ref}`def-la-spr-ranks`.
+$$
+(\operatorname{rk}_F(G),\operatorname{rk}_P(G))=(\alpha,\beta)
+$$
 
-:::{prf:proof}
+if and only if there is an integer $m\geq0$ such that
 
-*Proof of {prf:ref}`thm-la-mgr-pedersen`.* The decomposition of $\widehat G$ into the open sets $Y_i$, with the dimensions in $Y_i$
-taken in $\{i,2i,\ldots,[G:H]\,i\}$, is the one in the proof of
-{prf:ref}`thm-mgr-pedersen-length-bound`, where {prf:ref}`lem-mgr-disjoint-open` gives
-$\ell_P(G)\leq[G:H]$; the bound $\operatorname{rk}_P(G)<\omega^2$ is
-{prf:ref}`thm-mgr-pedersen-rank-bound`.
+$$
+\alpha=\omega m+1\qquad\text{and}\qquad\omega m+(m+1)\leq\beta<\omega^2.
+$$
+
+Every such pair is realised by a finite direct product of finite groups, $SU(2)$,
+infinite dihedral groups and semidirect products $\mathbb C^d\rtimes F$ with $F$ finite
+(Theorem 1.1 of {cite}`CodenottiLupiniMilizia2026`). In particular the Pedersen ranks of
+second countable Moore groups are exactly the nonzero ordinals below $\omega^2$, and
+their Fell ranks are exactly the ordinals $\omega m+1$ with $m\geq0$ an integer
+(Section 1 of {cite}`CodenottiLupiniMilizia2026`).
 :::
 
 :::{prf:proof}
-
-*Proof of {prf:ref}`prop-la-mgr-fell`.* Item (1) is {prf:ref}`prop-mgr-mu-rank`. In item (2), the bound on the Fell rank of
-a point is {eq}`eq-mgr-bound-with-dim`, proved in the proof of
-{prf:ref}`prop-mgr-fell-constraint`; the form of the Fell rank of $G$ is the
-paragraph before {prf:ref}`prop-mgr-fell-constraint`, which uses
-{prf:ref}`prop-mgr-fell-pedersen`, {prf:ref}`thm-mgr-pedersen-rank-bound` and
-{prf:ref}`cor-mgr-frank-form`; and the lower bound on the Pedersen rank is
-{prf:ref}`prop-mgr-fell-constraint`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`prop-la-mgr-products`.* Item (1) is {prf:ref}`lem-mgr-product-f`. In item (2), the irreducible representations of
-$G\times L$ are the products $\pi\otimes\rho$, of dimension $\dim\pi\cdot\dim\rho$, by the
-identification recalled in Subsection [](#sec-mgr-direct-products), and the formula for the
-Pedersen lengths of points is {prf:ref}`lem-mgr-product-p`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`prop-la-mgr-fell-one`.* These are the computations of Subsection [](#sec-mgr-examples-with-fell-rank-1), which
-use {prf:ref}`prop-mgr-fell-constraint` and {prf:ref}`prop-mgr-fell-pedersen` for the Fell ranks
-and {prf:ref}`lem-mgr-product-f` and {prf:ref}`lem-mgr-product-p` for the products.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`prop-la-mgr-higher`.* Item (1) is {prf:ref}`prop-mgr-first-family-pedersen`
-and {prf:ref}`prop-mgr-first-family-fell`, and item (2) is
-{prf:ref}`prop-mgr-second-family`. Item (3) is the table at the end of
-Subsection [](#sec-mgr-higher-fell-ranks), obtained from these propositions, the groups of
-Subsection [](#sec-mgr-examples-with-fell-rank-1) and
-{prf:ref}`lem-mgr-product-f` and {prf:ref}`lem-mgr-product-p`.
-:::
-
-:::{prf:proof}
-
-*Proof of {prf:ref}`thm-la-mgr-classification`.* The manuscript proves {prf:ref}`thm-la-mgr-classification` in
+The preprint proves this theorem in
 Subsections [](#sec-mgr-pedersenbound) to [](#sec-mgr-realizations); we collect the
 argument. If $G$ is a second countable Moore group, then $\mathrm{rk}_\mathrm{P}(G)<\omega^2$
 by {prf:ref}`thm-mgr-pedersen-rank-bound`, $\mathrm{rk}_\mathrm{F}(G)=\omega m+1$ for an
@@ -1316,4 +1248,11 @@ $\omega m+(m+1)\geq1$; every ordinal $\omega m+1$ with $m\geq0$ is a Fell rank, 
 $\beta=\omega m+m+1$. This is the last assertion of the theorem.
 :::
 
-
+*Proof summary.* The Pedersen rank is below $\omega^2$ by
+{prf:ref}`thm-la-mgr-pedersen`, and {prf:ref}`prop-la-mgr-fell` gives the form of
+the Fell rank and the lower bound on the Pedersen rank. Conversely, the groups of
+{prf:ref}`prop-la-mgr-fell-one` realise every pair with Fell rank one, those of
+{prf:ref}`prop-la-mgr-higher` the pairs $(\omega m+1,\omega m+k)$ with $k>m$ and the
+pair $(\omega m+1,\omega(m+1)+1)$, and their products with $SU(2)$, with powers of the
+infinite dihedral group and with finite groups, computed with
+{prf:ref}`prop-la-mgr-products`, realise the others.
