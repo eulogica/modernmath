@@ -41,3 +41,44 @@ together the two properties make them extremely amenable. Natural examples
 came later: see Sections~\ref{sec:gromov-milman}, \ref{sec:pestov}
 and~\ref{sec:kpt}, and the monograph \cite{Pestov2006}.
 \end{remark}
+
+\begin{proposition}[Pestov \cite{Pestov2006,PestovRemarks2002}]\label{prop:ea-normal}
+\uses{def:ea, thm:ellis, def:samuel, cor:umf-in-ambit, ex:umf-compact}
+Let $G$ be a Hausdorff topological group.
+\begin{enumerate}
+\item If $N$ is a closed extremely amenable normal subgroup of $G$, then $N$ acts
+  trivially on every minimal $G$-flow, and $M(G)$ is $M(G/N)$ with $G$ acting
+  through the quotient map. In particular, if $G/N$ is compact, then $M(G)$ is
+  $G/N$ with $G$ acting by left translation.
+\item If $G$ is a dense subgroup of a compact group $Q$, with the induced
+  topology, then $M(G)$ is $Q$ with $G$ acting by left translation.
+\item If $\iota\colon G\to Q$ is a continuous homomorphism with dense image in a
+  compact group $Q$, then left translation through $\iota$ makes $Q$ a minimal
+  $G$-flow, and there is a factor map $M(G)\to Q$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(1) In a minimal $G$-flow $X$, the set of $N$-fixed points is nonempty by
+extreme amenability, closed, and $G$-invariant because $N$ is normal, so it
+is all of $X$. The action of $G$ therefore factors through $G/N$, and the
+factored action is continuous because the quotient map $G\to G/N$ is open.
+Thus minimal $G$-flows and minimal $G/N$-flows are the same. When $G/N$ is
+compact, its universal minimal flow is $G/N$ itself
+(Example~\ref{ex:umf-compact}). (2) The right uniform structure of $G$ is the one
+induced by the unique uniform structure of $Q$, so every bounded right uniformly
+continuous function on $G$ extends uniquely to a continuous function on $Q$.
+Hence $S(G)=Q$, which is a minimal $G$-flow because $G$ is dense, and
+Corollary~\ref{cor:umf-in-ambit} gives $M(G)=Q$. (3) Every $G$-orbit in $Q$ is
+dense because $\iota(G)$ is dense, so $Q$ is a minimal $G$-flow, and the
+universal property of $M(G)$ gives the factor map. All three facts are standard
+\cite{Pestov2006,PestovRemarks2002}; the argument for (1) and (3) is that of
+\cite[Lemma~2.1]{LupiniPointwise2026}.
+\end{proof}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{kernel-pattern}
+\caption{Part (1) of Proposition~\ref{prop:ea-normal}. In a minimal $G$-flow $X$, the points fixed by the extremely amenable normal subgroup $N$ form a nonempty, closed and invariant set, hence all of $X$. So $G$ acts through $G/N$, and $M(G)$ is $M(G/N)$. Several other proofs use the same argument; their links name this figure.}\label{fig:kernel-pattern}
+\illustrates{prop:ea-normal, lem:cu-kernel, prop:st-transfer, prop:un-dynamical-inputs, prop:pw-l0-umf, thm:pw-measurable-wreath-umf, thm:pw-ea-compact-measurable-wreath, thm:cu-stable-general, prop:st-direct-sum, prop:st-field, thm:un-main-kirchberg}
+\end{figure}

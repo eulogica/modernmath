@@ -31,3 +31,10 @@ def:pis-dynamical-length	def:la-dynamical-length
 thm:mgr-classification	thm:la-mgr-classification
 thm:afs-spectrum	thm:la-afs-spectrum
 thm:afs-generalspectrum	thm:la-afs-general-spectrum
+# 12 December 2026: the entry that reproduced the preprint on universal minimal flows
+# from pointwise completions was divided by topic; its duplicate statements were merged.
+lem:pw-umf-principles	prop:ea-normal
+thm:pw-measure-aut-umf	thm:lupini-aut-measure
+rem:lupini-aut-measure	thm:lupini-aut-measure
+thm:lupini-nuclear	thm:pw-nuclear-weak-umf
+sec:proofs-maps-transformations	sec:maps-transformations
