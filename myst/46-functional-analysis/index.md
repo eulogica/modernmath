@@ -80,8 +80,7 @@ Two further entries treat the
 derivation length and automorphism length of separable unital C*-algebras
 ([](#sec-derivation-automorphism-length)) and their dependence on the
 primitive ideal space ([](#sec-lengths-primitive-ideal-space)), from
-preprints of LogicArtificialis; the proofs of the first are reproduced in
-[](#sec-proofs-derivation-automorphism-length). Cartan pairs and Renault's
+preprints of LogicArtificialis. Cartan pairs and Renault's
 twisted groupoid model ([](#sec-cartan-pairs)) lead to the dynamical
 length of a Cartan pair, which compares the cohomological lengths of its Weyl
 groupoid with these lengths ([](#sec-dynamical-length-cartan-pairs)), from

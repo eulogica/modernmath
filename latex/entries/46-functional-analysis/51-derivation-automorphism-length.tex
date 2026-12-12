@@ -15,8 +15,7 @@ of this section, from a preprint of LogicArtificialis posted on Zenodo
 one case, that neither is a nonzero limit ordinal, and that the low values
 are characterised by the classical conditions. They rest on a dichotomy: an
 outer derivation always produces the complexity of tail equivalence of
-countably many binary sequences. The preprint has not been refereed; its
-proofs are reproduced in Section~\ref{sec:proofs-derivation-automorphism-length}.
+countably many binary sequences. The preprint has not been refereed; its results are proved below by its arguments.
 
 \begin{definition}[Phantom length]\label{def:la-phantom-length}
 \uses{def:cc-polish-subgroup, def:cc-fractional-classes}
@@ -77,224 +76,6 @@ pair
 \]
 \cite[Definition~1.1]{LupiniPrimitive2026}.
 \end{definition}
-
-\begin{theorem}[LogicArtificialis \cite{LupiniDerivationLength2026}]\label{thm:la-der-dichotomy}
-\uses{def:derivation, def:inner-derivable-automorphism, def:borel-reduction, def:e0}
-Let $A$ be a separable C*-algebra. Call two $*$-derivations of $A$
-\emph{multiplier equivalent} if their difference is inner in $M(A)$, and two
-automorphisms \emph{unitarily equivalent} if they differ by an inner
-automorphism. Let $E$ be either multiplier equivalence of contractive
-$*$-derivations of $A$, or unitary equivalence of derivable automorphisms of
-$A$. Then either $E$ has a single class, or the relation
-$E_0^{\mathbb N}$ on $(2^{\mathbb N})^{\mathbb N}$, the product of countably
-many copies of $E_0$, is Borel reducible to $E$
-\cite[Theorems~8.2 and~8.18]{LupiniDerivationLength2026}. For derivable
-automorphisms, a reduction is a Borel map into $\operatorname{Aut}(A)$, with
-the topology of pointwise convergence, whose values are derivable
-\cite[Section~8.1]{LupiniDerivationLength2026}.
-\end{theorem}
-
-\begin{proof}
-\uses{thm:dal-main, thm:dal-main-long}
-This is Theorem~\ref{thm:dal-main}, proved through
-Theorem~\ref{thm:dal-main-long}.
-\end{proof}
-
-\emph{Proof summary.} If every derivation is inner in $M(A)$, both relations
-have one class. Otherwise the preprint shows that $A$ has a property it calls
-APE, a variant of a property introduced earlier by the same author for
-automorphisms. When $\operatorname{Prim}(A)$ is not $T_1$, or when a quotient
-of $A$ with primitive ideal space homeomorphic to $\omega+1$ has an outer
-derivation, this is direct. Otherwise Elliott's characterisation of the
-separable C*-algebras whose derivations are all given by multipliers
-\cite[Theorem~16]{Elliott1977} leaves the case of a non-Hausdorff
-$T_1$ primitive ideal space, where the density of separated points and a
-compactness argument \cite[Lemma~12]{Elliott1977} give a properly convergent
-sequence of separated points with at least two limits; the quotient at these
-limits either has nontrivial centre or fails to have continuous trace
-\cite[Lemma~3.1 and Theorems~2.4 and~3.9]{AkemannPedersen1979}. Property APE
-makes the two relations non-orthogonal in the sense of $c_0(\mathbb R)$, and a
-dichotomy theorem of Shani for $E_0^{\mathbb N}$ then gives the reduction. The
-proof is in Section~\ref{sec:proofs-derivation-automorphism-length}.
-
-\begin{theorem}[LogicArtificialis \cite{LupiniDerivationLength2026}]\label{thm:la-der-continuous-trace}
-\uses{def:la-dynamical-length, def:type-i-continuous-trace, def:classifiable}
-For a separable unital C*-algebra $A$ the following are equivalent
-\cite[Theorem~8.3]{LupiniDerivationLength2026}:
-\begin{enumerate}
-\item $A$ has continuous trace;
-\item $\ell_{\operatorname{Aut}}(A)=0$, that is, $\operatorname{Inn}(A)$ is
-  closed in $\operatorname{Aut}(A)$;
-\item unitary equivalence of automorphisms of $A$ is classifiable by countable
-  structures;
-\item $E_0$ is not Borel reducible to unitary equivalence of automorphisms of
-  $A$.
-\end{enumerate}
-\end{theorem}
-
-\begin{proof}
-\uses{thm:dal-outer-unital}
-This is Theorem~\ref{thm:dal-outer-unital}, with the references given before
-its statement.
-\end{proof}
-
-\emph{Proof summary.} By a theorem of Raeburn and Rosenberg, the inner
-automorphisms of a separable continuous-trace C*-algebra with compact
-spectrum form a closed subgroup of the automorphism group
-\cite[Theorem~0.8]{RaeburnRosenberg1988}. The preprint combines this with an
-earlier dichotomy of the same author for unitary equivalence of automorphisms
-and with the analysis of equivalence relations classifiable by countable
-structures; the references are given in
-Section~\ref{sec:proofs-derivation-automorphism-length}.
-
-\begin{theorem}[LogicArtificialis \cite{LupiniDerivationLength2026}]\label{thm:la-der-unital}
-\uses{def:la-dynamical-length, thm:la-der-dichotomy, thm:klr-closed}
-Let $A$ be a separable unital C*-algebra. The following are equivalent
-\cite[Theorem~8.4]{LupiniDerivationLength2026}:
-\begin{enumerate}
-\item every derivation of $A$ is inner, that is, $\ell_{\operatorname{aut}}(A)=0$;
-\item $\ell_{\operatorname{Aut}}(A)\leq\tfrac12$, that is,
-  $\operatorname{Inn}(A)$ is $\boldsymbol\Sigma^0_2$ in $\operatorname{Aut}(A)$;
-\item $\operatorname{Inn}(A)$ is $\boldsymbol\Sigma^0_3$ in $\operatorname{Aut}(A)$;
-\item $E_0^{\mathbb N}$ is not Borel reducible to the coset relation of
-  $\operatorname{Inn}(A)$ in $\operatorname{Aut}(A)$.
-\end{enumerate}
-The following are also equivalent:
-\begin{enumerate}
-\item[(a)] $\ell_{\operatorname{aut}}(A)\leq1$, that is,
-  $\operatorname{inn}(A)$ is norm closed in $\operatorname{aut}(A)$;
-\item[(b)] $\operatorname{Inn}(A)$ is closed in the uniform topology of
-  $\operatorname{Aut}(A)$;
-\item[(c)] $\ell_{\operatorname{Aut}}(A)\leq1$, that is,
-  $\operatorname{Inn}(A)$ is $\boldsymbol\Pi^0_3$ in $\operatorname{Aut}(A)$.
-\end{enumerate}
-\end{theorem}
-
-\emph{Proof summary.} If every derivation is inner, then every automorphism
-within distance $2$ of the identity is derivable
-(Theorem~\ref{thm:kadison-ringrose-log}), hence inner, so an automorphism is
-inner exactly when it is within distance $1$ of some $\operatorname{Ad}(u_n)$
-for a dense sequence $(u_n)$ of unitaries, a $\boldsymbol\Sigma^0_2$
-condition. A $\boldsymbol\Sigma^0_3$ equivalence relation does not reduce
-$E_0^{\mathbb N}$, while an outer derivation reduces $E_0^{\mathbb N}$ to the
-coset relation by Theorem~\ref{thm:la-der-dichotomy}. The
-equivalence of (a) and (b) is the theorem of Kadison, Lance and Ringrose
-(Theorem~\ref{thm:klr-closed}), and that of (b) and (c) is a computation with
-the first phantom subgroup of $\operatorname{Out}(A)$. The proof is in
-Section~\ref{sec:proofs-derivation-automorphism-length}.
-
-\begin{corollary}[LogicArtificialis \cite{LupiniDerivationLength2026}]\label{cor:la-der-excluded-values}
-\uses{thm:la-der-unital}
-The automorphism length of a separable unital C*-algebra $A$ is neither
-$\tfrac12+\varepsilon$ nor $\tfrac32-\varepsilon$, and
-$\ell_{\operatorname{Aut}}(A)\leq1$ implies
-$\ell_{\operatorname{aut}}(A)\leq\ell_{\operatorname{Aut}}(A)$
-\cite[Corollary~8.5]{LupiniDerivationLength2026}.
-\end{corollary}
-
-\emph{Proof summary.} Below $\tfrac32$ the automorphism length is the Borel
-class of $\operatorname{Inn}(A)$ in $\operatorname{Aut}(A)$. The value
-$\tfrac32-\varepsilon$ would make $\operatorname{Inn}(A)$ a
-$\boldsymbol\Sigma^0_3$ set, and the value $\tfrac12+\varepsilon$ a
-$D(\boldsymbol\Pi^0_2)$ set, hence again $\boldsymbol\Sigma^0_3$; by
-Theorem~\ref{thm:la-der-unital} both force every derivation to be inner and
-the length to be at most $\tfrac12$. The amended classification of the
-complexity classes of Polishable subgroups lists the classes that remain. The
-proof is in
-Section~\ref{sec:proofs-derivation-automorphism-length}.
-
-\begin{proposition}[LogicArtificialis \cite{LupiniDerivationLength2026}]\label{prop:la-der-stagewise}
-\uses{def:la-dynamical-length, def:cc-complexity-class}
-Let $A$ be a separable unital C*-algebra and, for every countable ordinal
-$\beta$, let $X_\beta$ and $Y_\beta$ be the phantom subgroups of index
-$1+\beta$ of the derivations and of the automorphisms of $A$, so that
-$X_0$ and $Y_0$ are the closures of $\operatorname{inn}(A)$ and
-$\operatorname{Inn}(A)$. Then
-\[
-\ell_{\mathrm{Ph}}(X_\beta/\operatorname{inn}(A))
-=\ell_{\mathrm{Ph}}(Y_\beta/\operatorname{Inn}(A)),
-\]
-and for $1\leq\eta<\omega_1$ the subgroup $\operatorname{inn}(A)$ belongs to
-$\boldsymbol\Sigma^0_\eta$, $\boldsymbol\Pi^0_\eta$,
-$\boldsymbol\Pi^0_\eta\cup\boldsymbol\Sigma^0_\eta$ or
-$D(\boldsymbol\Pi^0_\eta)$ in $X_\beta$ if and only if $\operatorname{Inn}(A)$
-belongs to the same class in $Y_\beta$
-\cite[Proposition~9.28]{LupiniDerivationLength2026}.
-\end{proposition}
-
-\emph{Proof summary.} The exponential map from derivations to automorphisms
-is a morphism of groups with a TSI Polish cover, and a local comparison
-theorem for such groups, with stagewise reflection and estimates on closed
-exponential charts, shows that the two phantom lengths can differ only by one
-step at each stage. The first phantom covers are then presented by scalar
-functions on the primitive ideal space, and their metrics are realised as real
-and circle-valued coboundary norms on one compact zero-dimensional space.
-Exponentiation turns the circle-valued denominator into an integral saturation
-of the real one, and a periodic Lipschitz calculus with a uniform estimate of
-integral separation shows that this saturation does not delay termination at a
-successor Solecki rank. Hence the first-phantom ranks agree, and the bounds
-force equality at every stage. The proof is in
-Section~\ref{sec:proofs-derivation-automorphism-length}.
-
-\begin{theorem}[LogicArtificialis \cite{LupiniDerivationLength2026}]\label{thm:la-der-equality}
-\uses{prop:la-der-stagewise, thm:la-der-unital}
-Let $A$ be a separable unital C*-algebra. If $\ell_{\operatorname{aut}}(A)>0$,
-then $\ell_{\operatorname{Aut}}(A)=\ell_{\operatorname{aut}}(A)$; if
-$\ell_{\operatorname{aut}}(A)=0$, then
-$\ell_{\operatorname{Aut}}(A)\in\{0,\tfrac12\}$. Thus $(0,\tfrac12)$ is the only
-possible unequal pair of lengths, and neither length is a nonzero limit
-ordinal \cite[Theorem~9.29]{LupiniDerivationLength2026}.
-\end{theorem}
-
-\emph{Proof summary.} The case of length zero is
-Theorem~\ref{thm:la-der-unital}. A positive derivation length is one plus the
-phantom length of the first phantom stage of the derivations, the automorphism
-length is then at least one and equal to one plus the corresponding length on
-the automorphism side, and these agree by
-Proposition~\ref{prop:la-der-stagewise}. Nonzero limit values are excluded on
-the derivation side by the classification of Banach spaces with a Polish cover,
-and transfer through the equality. The proof is in
-Section~\ref{sec:proofs-derivation-automorphism-length}.
-
-\begin{corollary}[LogicArtificialis \cite{LupiniDerivationLength2026}]\label{cor:la-der-thresholds}
-\uses{thm:la-der-equality}
-For a separable unital C*-algebra $A$ and every countable ordinal $\alpha$,
-$\ell_{\operatorname{aut}}(A)\leq\alpha+\tfrac12$ if and only if
-$\ell_{\operatorname{Aut}}(A)\leq\alpha+\tfrac12$, and
-$\ell_{\operatorname{aut}}(A)\in[\alpha,\alpha+1)$ if and only if
-$\ell_{\operatorname{Aut}}(A)\in[\alpha,\alpha+1)$
-\cite[Corollary~9.32]{LupiniDerivationLength2026}.
-\end{corollary}
-
-\emph{Proof summary.} The lengths agree when the derivation length is
-positive, and the only unequal pair, $(0,\tfrac12)$, satisfies the same bounds
-and lies in $[0,1)$. The proof is in
-Section~\ref{sec:proofs-derivation-automorphism-length}.
-
-\subsection{Proofs: derivation length and automorphism length}\label{sec:proofs-derivation-automorphism-length}
-
-This subsection and the eight that follow reproduce, from the preprint of
-LogicArtificialis \cite{LupiniDerivationLength2026} in its version of 10 September 2026,
-the proofs of the results stated above. The text is that of the preprint, with British
-spelling: its sections appear as subsections, its macros are expanded and its labels
-renamed, and its introduction, which contains no statements, is left out. The preprint has
-not been refereed. Each result stated above is proved under its statement, from those of
-the preprint. Five results of the preprint are the results stated above as
-Theorem~\ref{thm:la-der-unital}, Corollary~\ref{cor:la-der-excluded-values},
-Proposition~\ref{prop:la-der-stagewise}, Theorem~\ref{thm:la-der-equality} and
-Corollary~\ref{cor:la-der-thresholds}; they are not stated again, and the proofs that the
-preprint gives of them are their proofs. Where the encyclopaedia requires every statement
-to be self-contained and every result to be proved or sourced, the text is amended: the
-sources of Lemmas~\ref{lem:dal-complexity-class}, \ref{lem:dal-perturbation}
-and~\ref{lem:dal-inner-inner} and Theorems~\ref{thm:dal-lupini-complexity},
-\ref{thm:dal-shani}, \ref{thm:dal-aep} and~\ref{thm:dal-outer-unital}, which the preprint
-names in its text, are named in their headers; Definitions~\ref{def:dal-phantom-metrics}
-and~\ref{def:dal-derivable-reduction} set out a construction and a terminology of the
-text, and Definition~\ref{def:dal-ape-sequence} recalls the conditions on its sequences;
-Theorem~\ref{thm:dal-main} and Corollary~\ref{cor:dal-primitive-small-derivations} receive
-proofs, marked as added; and Proposition~\ref{prop:dal-phantom-derivations} states, with a
-proof marked as added, the recursive characterisation of the phantom derivations that the
-text announces before Definition~\ref{def:dal-derivations}.
 
 \subsection{Phantom spaces}\label{sec:dal-phantom}
 
@@ -440,7 +221,6 @@ $\boldsymbol{\Pi }_{\eta }^{0}\cup \boldsymbol{\Sigma }_{\eta }^{0}$ assigned
 at a lower fractional index, since membership in a union of two pointclasses
 is membership in one of them. Applying it separately to the
 assigned pointclasses $\Gamma_\beta$ gives the following threshold form.
-
 \begin{lemma}[{\protect\cite[Amended Theorem~3.3 and Corollary~1]{LupiniErratum2026}}]
 \label{lem:dal-complexity-class}Suppose that $G$ is a Polish group, and $H$ is
 a Polish subgroup of $G$. If $U\subseteq G$ is a nonempty open subset,
@@ -455,9 +235,7 @@ $\Gamma_\beta$;
 \item $\ell _{\boldsymbol{\Delta }}\left( G/H\right) \leq \alpha $.
 \end{enumerate}
 \end{lemma}
-
 \subsubsection{Homogeneous spaces with a Polish cover}\label{sec:dal-homogeneous-spaces-with-a-polish-cover}
-
 Let $G$ be a Polish group. We call a subgroup $N$ of $G$ a \emph{Polish
 subgroup} if it is a Polish group with respect to a (necessarily unique)
 Polish group topology that makes the inclusion $N\rightarrow G$ continuous.
@@ -481,8 +259,7 @@ G/N\right) \in \omega _{1}^{\boldsymbol{\Delta }}$ of $G/N$ to be the Borel
 class of $\left\{ \ast \right\} $ in $G/N$ or, equivalently, the Borel class
 of $N$ in $G$. One defines the \emph{phantom length} $\ell _{\mathrm{Ph}
 }\left( G/N\right) \in \omega _{1}^{\mathrm{Ph}}$ of $G/N$ as follows:
-
-\begin{definition}\label{def:dal-phantom-length}
+\begin{definition}[{\cite[Definition~2.2]{LupiniDerivationLength2026}}]\label{def:dal-phantom-length}
 Let $G/N$ be a homogeneous space with a Polish cover. Set $\mathrm{Ph}
 ^{\alpha }\left( G/N\right) :=G_{\alpha }/N$. For $\alpha <\omega _{1}$ define the first three conditions below;
 the fourth condition is imposed only when $\alpha$ is a successor ordinal:
@@ -504,7 +281,6 @@ the fourth condition is imposed only when $\alpha$ is a successor ordinal:
 +1/2-\varepsilon $.
 \end{itemize}
 \end{definition}
-
 The \emph{Solecki rank} of $G/N$ is
 \[
 \mathrm{rk}_{\mathrm{S}}(G/N)
@@ -521,7 +297,6 @@ and the Borel length of $G/N$ are zero. If $N$ is not open, it follows from
 \cite[Amended Theorem 6.1]{LupiniErratum2026} that the phantom
 length of $G/N$ completely determines the Borel length of $\left\{ \ast
 \right\} $ in $G/N$. Thus, in all cases:
-
 \begin{theorem}[{\protect\cite[Amended Theorem~6.1]{LupiniErratum2026}}]
 \label{thm:dal-lupini-complexity}
 \uses{def:dal-phantom-length}
@@ -552,7 +327,6 @@ $D(\boldsymbol{\Pi}^0_2)\setminus\boldsymbol{\Sigma}^0_2$, and hence does
 not determine the phantom length.
 
 \end{theorem}
-
 One defines a group with a Polish cover to be a homogeneous space with a
 Polish cover $G/N$ where $N$ is furthermore normal in $G$. In this case, a
 subgroup with a Polish cover is a homogeneous subspace with a Polish cover $
@@ -560,9 +334,7 @@ H/N$ with $H$ a Polish subgroup of $G$ containing $N$; it is normal
 when $H$ is normal in $G$. When $G/N$ is a group with a Polish
 cover, $\mathrm{Ph}^{\alpha }\left( G/N\right) $ is a subgroup with a Polish
 cover for every $\alpha <\omega _{1}$.
-
 \subsubsection{Classes of Polish groups}\label{sec:dal-classes-of-polish-groups}
-
 Let $G$ be a Polish group. Then $G$ admits a compatible left-invariant
 metric \cite[Theorem 2.1.1]{Gao2009}, and a compatible complete
 metric; see also \cite[Corollary 2.2.2]{Gao2009}. However, $G$
@@ -611,9 +383,7 @@ separable Banach space by a linear subspace that is itself separable
 Banach for a possibly finer topology making the inclusion continuous.
 It is \emph{phantom} when $L$ is dense in $V$. The analogous terminology
 for Fr\'{e}chet spaces is used at limit stages.
-
 \subsubsection{Homomorphisms}\label{sec:dal-homomorphisms}
-
 Suppose that $G/N$ and $H/M$ are homogeneous spaces with a Polish cover.
 Then a \emph{
 Borel-definable }function $f:G/N\rightarrow H/M$ is a function that admits a 
@@ -624,9 +394,7 @@ bijection, then its inverse is also Borel-definable; see also \cite[Lemma 3.8
 ]{KechrisMacdonald2016}.
 
 We have the following result:
-
-\begin{lemma}
-\label{lem:dal-compare-phantom}
+\begin{lemma}[{\cite[Lemma~2.4]{LupiniDerivationLength2026}}]\label{lem:dal-compare-phantom}
 \uses{def:dal-phantom-length}
 Suppose that $G/N$ and $H/M$ are homogeneous
 spaces with a Polish cover. Suppose that there exists a Borel function $
@@ -646,7 +414,6 @@ then $\ell _{\mathrm{Ph}}\left( G/N\right) \leq \ell _{\mathrm{Ph}}\left(
 H/M\right) $.
 \end{enumerate}
 \end{lemma}
-
 \begin{proof}
 (1) follows from \cite[Amended Theorem 3.3]{LupiniErratum2026}.
 
@@ -657,7 +424,6 @@ transfers both relative $\boldsymbol{\Sigma}^0_2$ and relative
 $D(\boldsymbol{\Pi}^0_2)$ membership. The ordinal and lower fractional
 conditions follow from stage inclusion and (1), respectively.
 \end{proof}
-
 Suppose that $G/N$ and $H/M$ are groups with a Polish cover. It follows from
 Lemma \ref{lem:dal-compare-phantom} that if there exists an \emph{injective
 Borel-definable} \emph{group homomorphism} $G/N\rightarrow H/M$ , then $\ell
@@ -670,14 +436,10 @@ We say that a function $f:G/N\rightarrow H/M$ is an \emph{airomorphism} if
 it admits a lift $\varphi :G\rightarrow H$ that is a continuous group
 homomorphism, and an iso-airomorphism if it is an airomorphism, it is
 bijective, and its inverse is also an airomorphism.
-
 \subsection{Dichotomy}\label{sec:dal-shani}
-
 In this section we recall Shani's Dichotomy Theorem from \cite[Theorem 1.1]{Shani2024}. We use it to obtain a sufficient criterion to
 establish a lower bound to the complexity of certain equivalence relations.
-
 \subsubsection{$c_{0}\left( \mathbb{R}\right) $-orthogonality}\label{sec:dal-orthogonality}
-
 To simplify the statement and proofs of our main results, we introduce a new
 notion concerning equivalence relations on Polish spaces. Denote by $c_{0}$
 the separable Banach space of vanishing sequences of real numbers, endowed
@@ -699,9 +461,7 @@ s}\in Y$, $\left\Vert \boldsymbol{t}-\boldsymbol{s}\right\Vert _{\infty
 
 \item well-separated if it is $\theta $-separated for some $\theta >0$.
 \end{itemize}
-
-\begin{definition}
-\label{def:dal-c0-orthogonal}An equivalence relation $E$ on a Polish
+\begin{definition}[{\cite[Definition~3.1]{LupiniDerivationLength2026}}]\label{def:dal-c0-orthogonal}An equivalence relation $E$ on a Polish
 space $X$ is $c_{0}$-\emph{orthogonal} if for every Borel function 
 \begin{equation*}
 f:\left( 0,1\right) ^{\mathbb{N}}\rightarrow X
@@ -713,12 +473,9 @@ f_{0}:\left( 0,1\right) ^{\mathbb{N}}/c_{0}\rightarrow X/E\text{,}
 there exists an uncountable well-separated $Y\subseteq \left( 0,1\right) ^{
 \mathbb{N}}$ such that $f_{0}$ is constant on $Y/c_{0}$.
 \end{definition}
-
 Clearly, in the definition of $c_{0}$-orthogonal one can replace $\left(
 0,1\right) $ with any other open interval.
-
 \subsubsection{Tail equivalence and dichotomy}\label{sec:dal-tail-equivalence-and-dichotomy}
-
 We now establish a relation between the notion of $c_{0}$-orthogonality and
 the relation of tail equivalence of countably many binary sequences. Recall
 that $E_{0}$ denotes the relation on $2^{\mathbb{N}}$ of \emph{tail
@@ -753,7 +510,6 @@ thus, $\varphi $ induces an injective function
 We recall the statement of Shani's Dichotomy Theorem for the relation $
 E_{0}^{\mathbb{N}}$ on $\left( 2^{\mathbb{N}}\right) ^{\mathbb{N}}$ \cite[
 Theorem 1.1]{Shani2024}.
-
 \begin{theorem}[{Shani, \protect\cite[Theorem~1.1]{Shani2024}}]
 \label{thm:dal-shani}Let $F$ be an analytic equivalence relation on a Polish
 space $Y$. Suppose that the relation $E_{0}^{\mathbb{N}}$ of tail
@@ -785,7 +541,6 @@ where
 \end{equation*}
 is the projection on the first $k$ coordinates.
 \end{theorem}
-
 The formulation above is the totalized form of Shani's theorem. Indeed, \cite[Theorem 1.1]{Shani2024} initially provides a Borel homomorphism $
 \widetilde{g}:C\rightarrow Y$ on a comeager Borel subset $C$ of $\left( 2^{
 \mathbb{N}}\right) ^{k}$. Let 
@@ -807,15 +562,12 @@ projection onto the first $k$ coordinates preserves comeagerness and the
 asserted factorization. This yields precisely the formulation stated above.
 
 We isolate the following consequence of Shani's Dichotomy Theorem.
-
-\begin{corollary}
-\label{cor:dal-shani}
+\begin{corollary}[{\cite[Corollary~3.3]{LupiniDerivationLength2026}}]\label{cor:dal-shani}
 \uses{def:dal-c0-orthogonal}
 Let $F$ be an analytic equivalence relation on a
 Polish space $Y$. If $F$ is not $c_{0}$-orthogonal, then the relation $
 E_{0}^{\mathbb{N}}$ is Borel reducible to $F$.
 \end{corollary}
-
 \begin{proof}
 We prove the contrapositive. Suppose that the relation $E_{0}^{\mathbb{N}}$
 of tail equivalence of countably many binary sequences is \emph{not Borel
@@ -869,17 +621,13 @@ x^{\prime }\right) =\left( h_{0}\circ \varphi _{0}\right) \left( x^{\prime
 \end{equation*}
 This concludes the proof.
 \end{proof}
-
 \subsection{Groups with a TSI Polish cover}\label{sec:dal-tsi}
-
 In this section we introduce \emph{groups with a TSI Polish cover}. We
 consider a natural notion of \emph{pseudomorphism} between such groups,
 which we use to obtain a comparison criterion for their phantom lengths.
 We also establish invariance under closed quotients and a closure identity
 for intrinsically open denominators.
-
 \subsubsection{Metrics}\label{sec:dal-metrics}
-
 In a Polish group $G$, one can define the canonical \emph{left}, \emph{right}
 , and \emph{two-sided} uniformities \cite[Section~1.1]{Rosendal2013}. A Polish
 group $G$ is TSI if and only if these three uniformities coincide, in which
@@ -893,9 +641,7 @@ invariant metric $\varrho$ we define, for $\varepsilon >0$,
 \mathrm{Ball}_{\varepsilon }\left( G\right) :=\left\{ g\in
 G:\varrho\left( g,1\right) <\varepsilon \right\} \text{.}
 \end{equation*}
-
-\begin{definition}
-\label{def:dal-tsi}A group with a Polish cover $G/N$ has a \emph{TSI
+\begin{definition}[{\cite[Definition~4.1]{LupiniDerivationLength2026}}]\label{def:dal-tsi}A group with a Polish cover $G/N$ has a \emph{TSI
 Polish cover} if
 there exist compatible two-sided invariant metrics $\varrho_{\infty }$ and $\varrho_{0}$
 on $N$ and $G$, respectively, such that $\varrho_0\leq1$ on $G$,
@@ -903,7 +649,6 @@ $\varrho_{0}\leq \varrho_{\infty }\leq 1$ on $N$, and
 the canonical action $G\curvearrowright \left( N,\varrho_{\infty }\right) $ by
 conjugation is isometric.
 \end{definition}
-
 Suppose that $G/N$ is a group with a TSI Polish cover. Write $\mathrm{Ph}
 ^{\alpha }\left( G/N\right) =G_{\alpha }/N$ for $\alpha <\omega _{1}$. Let $
 \varrho_{\infty }$ be a compatible two-sided invariant metric on $N$ and $\varrho_{0}$
@@ -930,8 +675,7 @@ phantom subgroups and equip it with its projective-limit topology. These facts u
 the canonical construction in \cite[Theorem 2.1 and Lemma 2.3]{Solecki1999},
 as recalled in \cite[Section 4]{LupiniJEMS2026}; they do not
 use the complexity collapses corrected by the erratum.
-
-\begin{definition}\label{def:dal-phantom-metrics}
+\begin{definition}[{\cite[Section~4]{LupiniDerivationLength2026}}]\label{def:dal-phantom-metrics}
 \uses{def:dal-tsi}
 Let $G/N$ be a group with a TSI Polish cover, as witnessed by metrics
 $\varrho_{\infty }$ and $\varrho_{0}$, let $\varrho_0$ also denote the restriction of
@@ -958,7 +702,6 @@ and, for $\lambda $ a limit ordinal,
 where $\left( \lambda _{n}\right) $ is an increasing sequence of successor
 ordinals that is cofinal in $\lambda $.
 \end{definition}
-
 The set $R_{\alpha }\left( x\right) $ is upward closed, so that $\varrho_{\alpha
 +1}\left( x,1\right) \leq r$ whenever $r\in R_{\alpha }\left( x\right) $,
 and $r\in R_{\alpha }\left( x\right) $ for every $r>\varrho_{\alpha +1}\left(
@@ -967,9 +710,7 @@ contains its infimum, and we will only use the two implications just stated.)
 At a limit ordinal the weights are normalised so that $
 \sum_{n\in \mathbb{N}}2^{-n-1}=1$, whence $\varrho_{\lambda }\leq \varrho_{\infty }\leq
 1 $ on $N$, as required by Definition \ref{def:dal-tsi}.
-
-\begin{lemma}
-\label{lem:dal-metric}\uses{def:dal-phantom-metrics, def:dal-phantom-length, def:dal-tsi}Let $G/N$ be a group with a TSI Polish cover, as
+\begin{lemma}[{\cite[Lemma~4.2]{LupiniDerivationLength2026}}]\label{lem:dal-metric}\uses{def:dal-phantom-metrics, def:dal-phantom-length, def:dal-tsi}Let $G/N$ be a group with a TSI Polish cover, as
 witnessed by metrics $\varrho_{\infty }$ and $\varrho_{0}$. Set $\mathrm{Ph}^{\alpha
 }\left( G/N\right) =G_{\alpha }/N$ and define metrics $\varrho_{\alpha }$ for $
 \alpha <\omega _{1}$ as in Definition~\ref{def:dal-phantom-metrics}. Then $\mathrm{Ph}^{\alpha }\left( G/N\right) $
@@ -980,7 +721,6 @@ Thus $\varrho_{\infty }$ and $\varrho_{\alpha }$
 witness that $\mathrm{Ph}^{\alpha }\left( G/N\right) $ is a group with a TSI
 Polish cover.
 \end{lemma}
-
 \begin{proof}
 Consider initially the case when $\alpha =1$. We need to verify that, for $
 x,x^{\prime }\in G_{1}$ and $g\in G$:
@@ -1061,9 +801,7 @@ $\varrho_{\alpha+1}\leq1$. At limits the normalised sum preserves these
 bounds. Finally, a compatible two-sided invariant metric on a Polish
 group is complete, as recalled in Section \ref{sec:dal-phantom}.
 \end{proof}
-
-\begin{lemma}
-\label{lem:dal-terminal-complexity-tests}Let $N$ be a Polish subgroup of
+\begin{lemma}[{\cite[Lemma~4.3]{LupiniDerivationLength2026}}]\label{lem:dal-terminal-complexity-tests}Let $N$ be a Polish subgroup of
 a Polish group $G$.
 \begin{enumerate}
 \item $N\in\boldsymbol{\Sigma}^0_2(G)$ if and only if some identity
@@ -1087,7 +825,6 @@ Part (2) is the valid $\boldsymbol{\Delta}^0_3$ replacement proved in
 \cite[Section 1]{LupiniErratum2026}.
 Part (3) is the local neighbourhood criterion in the same section.
 \end{proof}
-
 \begin{remark}\label{rem:dal-pi03-hypothesis}
 \uses{prop:dal-local-comparison}
 The $\boldsymbol{\Pi}^0_3$ hypothesis in (2) is essential.
@@ -1099,16 +836,12 @@ relations compares Borel lengths; comparing phantom lengths additionally
 requires control of the canonical stages and their relative terminal
 classes, as in Proposition \ref{prop:dal-local-comparison}.
 \end{remark}
-
 \subsubsection{Quotients and open denominators}\label{sec:dal-quotients-and-open-denominators}
-
 We record two changes of presentation that preserve the canonical
 information used below. The first applies to arbitrary Polish groups;
 the second concerns abelian groups and uses the successor neighbourhood
 formula \eqref{eq:dal-tsi-successor-neighborhoods}.
-
-\begin{lemma}[Closed-quotient invariance]
-\label{lem:dal-closed-quotient-invariance}
+\begin{lemma}[Closed-quotient invariance {\cite[Lemma~4.5]{LupiniDerivationLength2026}}]\label{lem:dal-closed-quotient-invariance}
 \uses{def:dal-phantom-length}
 Let $G/N$ be a group with a Polish cover, and let $K\subseteq N$ be
 a closed normal subgroup of $G$. Let $p:G\to G/K$ be the quotient map,
@@ -1135,7 +868,6 @@ The same equivalence holds in the original covering groups $G$ and
 $G/K$. In particular, the natural identification
 $G/N\cong(G/K)/(N/K)$ preserves phantom length and Borel length.
 \end{lemma}
-
 \begin{proof}
 First, inverse image under $p$ gives a correspondence between Polish
 subgroups of $G/K$ containing $N/K$ and Polish subgroups of $G$
@@ -1196,9 +928,7 @@ All ordinal and fractional conditions defining phantom length are
 preserved, including the lower fractional conditions defined by the Borel
 complexity in the corresponding covering Polish group.
 \end{proof}
-
-\begin{lemma}[Open-denominator closure]
-\label{lem:dal-open-denominator-closure}
+\begin{lemma}[Open-denominator closure {\cite[Lemma~4.6]{LupiniDerivationLength2026}}]\label{lem:dal-open-denominator-closure}
 \uses{def:dal-phantom-length}
 Let $F$ be an abelian Polish group, and let $N\subseteq L\subseteq F$
 be Polish subgroups. Suppose that $N$ is open in the intrinsic
@@ -1212,7 +942,6 @@ Then, for every countable ordinal $\alpha$, $H_\alpha$ is the
 closure of $N$ in $G_\alpha$, with the topology induced by the
 canonical Polish topology of $G_\alpha$.
 \end{lemma}
-
 \begin{proof}
 At zero, $H_0=\overline N^{\,F}$ and $G_0=\overline L^{\,F}$,
 so the assertion is immediate. Suppose it holds at $\alpha$.
@@ -1251,16 +980,12 @@ predecessor neighbourhoods is controlled by one later predecessor.
 Density of $N$ in that predecessor therefore implies density in
 $H_\lambda$, proving the assertion at the limit as well.
 \end{proof}
-
 \subsubsection{Pseudomorphisms}\label{sec:dal-pseudomorphisms}
-
 We prove that in the context of groups with a TSI Polish cover, locally
 defined uniformly continuous functions must map phantom subgroups to phantom
 subgroups. In the following definitions, we assume that $G/N$ and $H/M$ are
 groups with a TSI Polish cover.
-
-\begin{definition}
-\label{def:dal-local-uniformly-continuous}A local uniformly continuous
+\begin{definition}[{\cite[Definition~4.7]{LupiniDerivationLength2026}}]\label{def:dal-local-uniformly-continuous}A local uniformly continuous
 map $G/N\rightarrow H/M$ is given by:
 
 \begin{itemize}
@@ -1286,9 +1011,7 @@ such that, setting $W_{\infty }:=W\cap N$:
 \item $\varphi |_{U}$ is $\left( N,M\right) $-uniformly continuous.
 \end{enumerate}
 \end{definition}
-
-\begin{definition}
-\label{def:dal-pseudomorphism}A \emph{pseudomorphism} $G/N\rightarrow H/M$
+\begin{definition}[{\cite[Definition~4.8]{LupiniDerivationLength2026}}]\label{def:dal-pseudomorphism}A \emph{pseudomorphism} $G/N\rightarrow H/M$
 is given by a local uniformly continuous map $\left( W,U,\varphi \right)
 :G/N\rightarrow H/M$ for which there exists a function $\varsigma :D\rightarrow
 M$ where
@@ -1308,9 +1031,7 @@ x\right) $ for $\left( z,x\right) \in D$;
 first variable, with modulus independent of the second variable.
 \end{itemize}
 \end{definition}
-
-\begin{proposition}
-\label{prop:dal-local-comparison}
+\begin{proposition}[{\cite[Proposition~4.9]{LupiniDerivationLength2026}}]\label{prop:dal-local-comparison}
 \uses{def:dal-phantom-length, def:dal-tsi}
 Let $G/N$ and $H/M$ be groups with a TSI
 Polish cover. For $\alpha <\omega _{1}$ write $\mathrm{Ph}^{\alpha }\left(
@@ -1329,7 +1050,6 @@ Then, for every $\alpha <\omega _{1}$:
 -uniformly continuous.
 \end{enumerate}
 \end{proposition}
-
 \begin{proof}
 \uses{lem:dal-metric, def:dal-local-uniformly-continuous, def:dal-pseudomorphism}
 (1) and (2): Let us fix compatible two-sided invariant metrics $\varrho_{0}$ and $
@@ -1520,16 +1240,12 @@ x,x^{\prime }\right) \leq \delta _{n}$ and therefore $\varrho_{\mu _{n}}^{H}\lef
 \end{equation*}
 This proves (2) at $\lambda $ and completes the induction.
 \end{proof}
-
 \subsection{Banach--Lie groups}\label{sec:dal-banach-lie}
-
 In this section, we recall some notions pertaining to Lie groups modelled
 over possibly infinite-dimensional Banach spaces, known as Banach--Lie
 groups; see \cite{GlocknerNeeb2026,GlocknerNeeb2003,AndoDouchaMatsuzawa2022,Pestov1993,Omori1978,Neeb2004,AndoDoucha2025}
 . The theory of Lie groups and Lie algebras is also treated in \cite{BourbakiLie1989,BourbakiLie2002,BourbakiLie2005,Serre2006}.
-
 \subsubsection{Banach--Lie algebras}\label{sec:dal-banach-lie-algebras}
-
 Recall that a Lie algebra \cite[Section 2]{Upmeier1985} is a
 vector space $X$ endowed with a binary operation $[\cdot ,\cdot ]$ (Lie
 bracket) that is linear in each variable and satisfies, for $x,y,z\in X$,
@@ -1566,9 +1282,7 @@ for $x,y\in A$ \cite[Example 2.14]{Upmeier1985}. For a Banach
 space $X$ one lets $L\left( X\right) $ be the space of bounded linear
 operators on $X$ and $\mathrm{gl}\left( X\right) $ be $\mathrm{g}\left(
 L\left( X\right) \right) $.
-
 \subsubsection{Banach--Lie groups}\label{sec:dal-banach-lie-groups}
-
 Recall that a \emph{Banach manifold} is a Hausdorff topological space $X$ together
 with a Banach space $Z$, an open cover $\mathcal{U}$ of $X$ and, for $U\in 
 \mathcal{U}$, a homeomorphism $\varphi _{U}$ (\emph{chart}) between $U$ and
@@ -1615,9 +1329,7 @@ If $X$ is a Banach space, we set
 \end{equation*}
 The Lie algebra of $\mathrm{GL}\left( X\right) $ is then $\mathrm{gl}\left(
 X\right) $.
-
 \subsubsection{Derivations of Banach algebras}\label{sec:dal-derivations-of-banach-algebras}
-
 If $A$ is a (not necessarily associative) algebra, then a bimodule over $A$
 is a vector space $X$ endowed with bilinear operations $A\times X\rightarrow
 X$ and $X\times A\rightarrow X$. A \emph{derivation} of $A$ into $X$ is then
@@ -1689,9 +1401,7 @@ The diagram
 \end{array}
 \end{equation*}
 commutes \cite[Proposition 2.18]{Upmeier1985}.
-
 \subsubsection{The Baker--Campbell--Hausdorff Formula}\label{sec:dal-bch}
-
 Let $\mathfrak{g}$ be a Banach--Lie algebra whose norm is \emph{compatible} 
 with the Lie bracket. We adopt the notation from \cite[Section 5.2.2]{BonfiglioliFulci2012}, where the convergence domain is the set 
 \begin{equation*}
@@ -1767,9 +1477,7 @@ such that
 whenever $\left\Vert a\right\Vert ,\left\Vert b\right\Vert \leq \rho $. This
 is the only form of the Banach--Lie Baker--Campbell--Hausdorff theorem that
 will be used below.
-
 \subsubsection{Ideals}\label{sec:dal-ideals}
-
 Let $\mathfrak{g}$ be a Banach--Lie algebra whose norm is compatible with
 its Lie bracket. An \emph{ideal} of $\mathfrak{g}$ is a subspace $\mathfrak{h
 }$ such that for $x\in \mathfrak{h}$ and $a\in \mathfrak{g}$, $\left[ a,x
@@ -1820,7 +1528,6 @@ is continuous. The same multilinear estimate used above shows that its
 restriction to every subdomain obtained by replacing the strict bound in the
 definition of $\Delta _{\mathfrak{h}}$ by $\leq r$, where $0<r<2^{-1}\log 2$
 , is uniformly continuous with respect to the product uniform structure.
-
 \subsubsection{Unitary groups of C*-algebras}
 \label{sec:dal-cstar-lie}
 
@@ -1848,15 +1555,11 @@ is a local chart at the identity inverse to the exponential map; see \cite[
 Theorem 8.7.7]{Pedersen2018}. By definition, the *-derivations are
 the derivations mapping self-adjoint elements to self-adjoint elements \cite[
 Section 8.6]{Pedersen2018}.
-
 \subsection{Derivation length}\label{sec:dal-derivation}
-
 In this section, we define the notion of \emph{derivation length} of a
 unital C*-algebra, which measures the complexity of its space of
 *-derivations modulo inner ones.
-
 \subsubsection{Derivations}\label{sec:dal-derivations}
-
 Let $A$ be a separable unital C*-algebra. If $M$ is the double dual of $A$,
 or any von Neumann algebra that contains $A$ as a $\sigma $-weakly dense
 subalgebra, every *-derivation of $A$ extends to a $\sigma $-weakly
@@ -1892,7 +1595,6 @@ an increasing sequence $(h_n)$ in $A_+$ with $h_n\nearrow h$ and
 $\|\mathrm{ad}(ih_n)(a)-\delta(a)\|\to0$ for every $a\in A$; subtracting the
 scalar $\|\delta\|1/2$, which does not change the associated derivations,
 gives self-adjoint elements $h_n$ with $\|h_n\|\leq\|\delta\|/2$.
-
 \begin{remark}
 \label{rem:dal-aut-not-polish}
 \uses{lem:dal-phantom-derivation-order-1}The pair $\left( \mathrm{aut}(A),\mathrm{inn}
@@ -1918,7 +1620,6 @@ subspace, where it does apply; see Lemma \ref{lem:dal-phantom-derivation-order-1
 below. This is no loss, since all the invariants considered in this paper
 are computed inside $\mathrm{Ph}^{1}\mathrm{out}\left( A\right) $.
 \end{remark}
-
 We warn the reader that, on the derivation side, $\mathrm{Ph}^{0}$ is
 \emph{not} the operation $\mathrm{Ph}^{0}$ of Section \ref{sec:dal-phantom}:
 the analogue of the latter is $\mathrm{Ph}^{1}\mathrm{aut}(A)$, the closure
@@ -1951,9 +1652,7 @@ in $\mathrm{aut}(A)$, then $\mathrm{aut}(A)$ would be separable, being the
 norm-closure of the separable space $\mathrm{inn}(A)$; and by the theorem
 in \cite[Section 3]{Elliott1977}, a separable C*-algebra whose space
 of derivations is separable has only inner derivations.
-
-\begin{lemma}
-\label{lem:dal-phantom-derivation-order-1}
+\begin{lemma}[{\cite[Lemma~6.2]{LupiniDerivationLength2026}}]\label{lem:dal-phantom-derivation-order-1}
 \uses{def:dal-phantom-length}
 Let $A$ be a separable \emph{unital}
 \ C*-algebra. Then:
@@ -1976,7 +1675,6 @@ continuous, where $\mathrm{aut}\left( A\right) $ is endowed with the strong
 operator topology.
 \end{enumerate}
 \end{lemma}
-
 \begin{proof}
 (1) For $k\in \mathbb{N}$ let $V_{k}$ be the set of inner derivations of $A$ of
 the form $\mathrm{ad}\left( ix\right) $ for some $x\in A_{\mathrm{sa}}$ with 
@@ -2028,7 +1726,6 @@ inverses of these projections are Borel. Therefore the identity map between
 the two topologies is Borel in both directions. By \cite[Theorem 9.10]{Kechris1995}, a Borel---hence Baire measurable---group
 homomorphism between Polish groups is continuous, so $\tau =\tau _{0}$.
 \end{proof}
-
 The first phantom subgroup $\mathrm{Ph}^1\mathrm{aut}(A)$ is a separable Banach
 space and $\mathrm{Ph}^1\mathrm{out}(A)$ is a phantom Banach space.
 By \cite[Proposition 10.1]{LupiniJEMS2026}, every successor
@@ -2036,9 +1733,7 @@ phantom subgroup $\mathrm{Ph}^\alpha\mathrm{aut}(A)$ is Banach.
 At limit stages the canonical topology is Fr\'{e}chet; being Banach
 is not asserted there. The Fr\'{e}chet assertion follows from
 \cite[Theorem 9.3]{LupiniJEMS2026}.
-
-\begin{definition}
-\label{def:dal-derivation-length} Let $A$ be a separable unital
+\begin{definition}[{\cite[Definition~6.3]{LupiniDerivationLength2026}}]\label{def:dal-derivation-length} Let $A$ be a separable unital
 C*-algebra. The \emph{derivation length} $\ell _{\mathrm{aut}}(A)\in \omega
 _{1}^{\mathrm{Ph}}$ of $A$ is:
 
@@ -2049,11 +1744,9 @@ _{1}^{\mathrm{Ph}}$ of $A$ is:
 \mathrm{out}\left( A\right) $, if $A$ has outer derivations.
 \end{itemize}
 \end{definition}
-
 One can recursively characterize the phantom derivations of order $\alpha $
 as follows:
-
-\begin{definition}\label{def:dal-derivations}
+\begin{definition}[{\cite[Definition~6.4]{LupiniDerivationLength2026}}]\label{def:dal-derivations}
 Suppose that $A$ is a separable unital C*-algebra. We denote by $r$ an
 element of $\left[ 0,\infty \right] $. A *-derivation $\delta $ of $A$ is:
 
@@ -2075,8 +1768,7 @@ is $\eta $-phantom of order at least $\beta $;
 -phantom of order at least $\alpha $.
 \end{enumerate}
 \end{definition}
-
-\begin{proposition}\label{prop:dal-phantom-derivations}
+\begin{proposition}[{\cite[Section~6]{LupiniDerivationLength2026}}]\label{prop:dal-phantom-derivations}
 \uses{def:dal-derivations, def:dal-phantom-length, lem:dal-phantom-derivation-order-1, def:cc-solecki-subgroups}
 With the notation of Section~\ref{sec:dal-derivations}, let $A$ be a separable
 unital C*-algebra, let $1\leq\alpha<\omega_1$, and for $0<r<\infty$ let
@@ -2091,7 +1783,6 @@ $V_r=\{\mathrm{ad}(ia):a\in A_{\mathrm{sa}},\ \|a\|<r\}$.
   closure of $V_s$ in $\mathrm{Ph}^{\alpha}\mathrm{aut}(A)$.
 \end{enumerate}
 \end{proposition}
-
 \begin{proof}
 (Added for the encyclopaedia.) Write $G=\mathrm{Ph}^{1}\mathrm{aut}(A)$, with
 the operator norm, and $N=\mathrm{inn}(A)$, with its intrinsic norm $q$. By
@@ -2170,9 +1861,7 @@ $X\subseteq N$. So
 \]
 and $P_\lambda(\infty)=\bigcap_{\xi<\lambda}G_\xi=G_\lambda$ by (S3).
 \end{proof}
-
 \subsubsection{The von Neumann corona}\label{sec:dal-vn-corona}
-
 The next two subsections give a concrete model of $\mathrm{Ph}^{1}\mathrm{out}
 (A)$ and, later, of $\mathrm{Ph}^{1}\mathrm{Out}(A)$, in terms of the
 enveloping von Neumann algebra. They are not used in the sequel: the
@@ -2200,9 +1889,7 @@ can thus consider the phantom Banach space
 \begin{equation*}
 \partial A:=\delta A/\rho A\text{.}
 \end{equation*}
-
-\begin{lemma}
-\label{lem:dal-vn-corona}
+\begin{lemma}[{\cite[Lemma~6.5]{LupiniDerivationLength2026}}]\label{lem:dal-vn-corona}
 \uses{def:dal-phantom-length}
 Let $A\subseteq B\left( H\right) $ be a concrete
 separable unital C*-algebra. The continuous linear map
@@ -2222,7 +1909,6 @@ and, in particular,
 \mathrm{Ph}^{1}\mathrm{out}(A)\right) \text{.}
 \end{equation*}
 \end{lemma}
-
 \begin{proof}
 For $x\in M_{\mathrm{sa}}$, regard $\mathrm{ad}(ix)|_A$ initially as
 an operator from $A$ to $M$. The von Neumann algebra norm formula \cite[Corollary, p.~148]{Zsido1973} and Kaplansky density
@@ -2250,9 +1936,7 @@ homomorphism lifts of the induced bijection and its inverse.
 This is an iso-airomorphism, and the equality of phantom lengths
 follows from Subsection \ref{sec:dal-homomorphisms}.
 \end{proof}
-
 \subsubsection{Multipliers}\label{sec:dal-multipliers}
-
 Suppose now that $A$ is a (not necessarily unital) separable C*-algebra. Let 
 $M(A)$ be the \emph{multiplier algebra} of $A$ \cite[Section\ II.7.3]{Blackadar2006}. Then $\mathrm{Ball}\left( M(A)\right) $
 is a Polish space with respect to the \emph{strict topology}, generated by
@@ -2286,14 +1970,11 @@ projection $p$ of $M$,
 \left\Vert pa\right\Vert =\frac{1}{2}\left\Vert \delta |_{pM}\right\Vert 
 \text{.}
 \end{equation*}
-
-\begin{proposition}
-\label{prop:dal-multiplier-equivalence-derivations-analytic}Let $A$ be a
+\begin{proposition}[{\cite[Proposition~6.6]{LupiniDerivationLength2026}}]\label{prop:dal-multiplier-equivalence-derivations-analytic}Let $A$ be a
 separable C*-algebra. For every $n\in \mathbb{N}$, the relation of
 multiplier equivalence on the closed ball $n\mathrm{Ball}(\mathrm{
 aut}(A))$ is analytic.
 \end{proposition}
-
 \begin{proof}
 Fix $n,m\in \mathbb{N}$. The space $n\mathrm{Ball}(\mathrm{aut}(A))$
 , with the strong operator topology, is Polish: it is a closed subspace of
@@ -2321,17 +2002,13 @@ aut}(A))$ is the analytic set
 \end{equation*}
 which concludes the proof.
 \end{proof}
-
 \subsection{Automorphism length}\label{sec:dal-automorphism}
-
 We now recall the definition of the \emph{automorphism length} of a
 separable unital C*-algebra $A$ used in work in preparation by Bergfalk,
 Lupini, and Panagiotopoulos \cite{BergfalkLupiniPanagiotopoulos2026}.\ This measures
 the complexity of describing the group of automorphisms of $A$ modulo inner
 ones.
-
 \subsubsection{Automorphisms}\label{sec:dal-automorphisms}
-
 Let $A$ be a separable C*-algebra, and let $M(A)$ be its multiplier algebra.
 We write $U(A):=U(M(A))$ for the unitary group of $M(A)$, consistently with
 the notation of Section \ref{sec:dal-banach-lie} when $A$ is unital. On the
@@ -2376,21 +2053,17 @@ particular, $\mathrm{Ph}^{0}\mathrm{Aut}(A)$ is the closure of $
 \mathrm{Inn}(A)$ within $\mathrm{Aut}(A)$ with respect to the
 topology of pointwise convergence. The elements of $\mathrm{Ph}^{0}\mathrm{
 \mathrm{Aut}}(A)$ are also called \emph{approximately inner} automorphisms.
-
-\begin{definition}\label{def:dal-automorphism-length}
+\begin{definition}[{\cite[Corollary~8.5]{LupiniDerivationLength2026}}]\label{def:dal-automorphism-length}
 Let $A$ be a separable C*-algebra. The \emph{automorphism length} $\ell _{
 \mathrm{Aut}}(A)\in \omega _{1}^{\mathrm{Ph}}$ of $A$ is the phantom length
 of $\mathrm{Out}(A)$.
 \end{definition}
-
 A \emph{unital} separable C*-algebra has automorphism length zero if and
 only if every central sequence is trivial or, equivalently, if and only if
 it has continuous trace; see \cite[Theorem 2.4]{AkemannPedersen1979} and
 Theorem \ref{thm:dal-outer-unital} below. The following is the analogue for
 automorphisms of Lemma \ref{lem:dal-phantom-derivation-order-1}.
-
-\begin{lemma}
-\label{lem:dal-phantom-automorphism-1}
+\begin{lemma}[{\cite[Lemma~7.2]{LupiniDerivationLength2026}}]\label{lem:dal-phantom-automorphism-1}
 \uses{def:dal-phantom-length}
 Let $A$ be a separable \emph{unital}\
 C*-algebra. Then:
@@ -2403,7 +2076,6 @@ in the uniform topology;
 uniform topology.
 \end{enumerate}
 \end{lemma}
-
 \begin{proof}
 For $k\in \mathbb{N}$ let $V_{k}$ be the set of inner automorphisms $\beta $ of 
 $A$ such that $\beta =\mathrm{Ad}\left( u\right) $ for some $u\in U(A)$ with 
@@ -2493,9 +2165,7 @@ makes $H=\mathrm{Ph}^{1}\mathrm{Aut}(A)$ a Polish group whose inclusion into
 $\mathrm{Aut}(A)$ is continuous, and by uniqueness of the Polish subgroup
 topology this is the canonical topology on $\mathrm{Ph}^1\mathrm{Aut}(A)$.
 \end{proof}
-
 \subsubsection{The unitary corona}\label{sec:dal-the-unitary-corona}
-
 This is the automorphism counterpart of Subsection \ref{sec:dal-vn-corona};
 as there, it is recorded for orientation and is not used later.
 
@@ -2531,9 +2201,7 @@ d\left( u,ZB\right) \leq d\left( u,U(ZB)\right) \leq 2d\left( u,ZB\right)
 \end{equation*}
 see \cite[Lemma 5.1]{KadisonLanceRingrose1967}. We will use this for $B=A$
 and for $B=M$.
-
-\begin{proposition}
-\label{prop:dal-unitary-corona}
+\begin{proposition}[{\cite[Proposition~7.3]{LupiniDerivationLength2026}}]\label{prop:dal-unitary-corona}
 \uses{def:dal-phantom-length}
 Let $A\subseteq B\left( H\right) $ be a
 concrete separable unital C*-algebra, and denote by $M$ its $w^{\ast }$-closure. The
@@ -2554,7 +2222,6 @@ and, in particular,
 \mathrm{Ph}^{1}\mathrm{Out}(A)\right) \text{.}
 \end{equation*}
 \end{proposition}
-
 \begin{proof}
 Choose a representative $u\in U(M)$ of a class in $\delta U(A)$.
 Then for every $\varepsilon >0$ there exist $w\in
@@ -2619,18 +2286,14 @@ homomorphism lifts of the induced bijection and its inverse. The induced map
 is therefore an iso-airomorphism, and the equality of phantom lengths
 follows from Subsection \ref{sec:dal-homomorphisms}.
 \end{proof}
-
 \subsubsection{Phantom length one}\label{sec:dal-phantom-length-one}
-
 Let $A$ be a C*-algebra. If a *-derivation $\delta $ is of the form $\mathrm{
 ad}\left( a\right) $ for some $a\in iM\left( A\right) _{\mathrm{sa}}$, then 
 \begin{equation*}
 \exp \left( \delta \right) =\mathrm{Ad}\left( \exp \left( a\right) \right)
 \end{equation*}
 is an inner automorphism of $A$. The converse holds in certain cases.
-
-\begin{proposition}
-\label{prop:dal-derivation-automorphism}Let $A\subseteq B\left( H\right) $
+\begin{proposition}[{\cite[Proposition~7.4]{LupiniDerivationLength2026}}]\label{prop:dal-derivation-automorphism}Let $A\subseteq B\left( H\right) $
 be a concrete C*-algebra acting nondegenerately, and let $M$ be its $w^{\ast
 }$-closure. Suppose that the centre $ZM$ of $M$ is contained in $M(A)$. Then
 a *-derivation $\delta $ of $A$ satisfying $\left\Vert \delta \right\Vert
@@ -2638,7 +2301,6 @@ a *-derivation $\delta $ of $A$ satisfying $\left\Vert \delta \right\Vert
 A\right) _{\mathrm{sa}}$ if and only if $\exp\left( \delta \right) 
 $ is an inner automorphism.
 \end{proposition}
-
 \begin{proof}
 The proof is similar to that of \cite[Theorem 4.6]{KadisonLanceRingrose1967}
 . Let $U(A)$ be the unitary group of $M(A)$. Let $\delta $ be a *-derivation
@@ -2662,14 +2324,12 @@ the spectrum of $\exp \left( ib\right) $. Hence, by continuous functional
 calculus we have $b\in M(A)$, concluding the proof. The other implication is
 obvious.
 \end{proof}
-
-\begin{corollary}\label{cor:dal-primitive-small-derivations}
+\begin{corollary}[{\cite[Corollary~7.5]{LupiniDerivationLength2026}}]\label{cor:dal-primitive-small-derivations}
 Let $A$ be a separable \emph{primitive} C*-algebra. Then a *-derivation $
 \delta $ of $A$ satisfying $\left\Vert \delta \right\Vert <2\pi $ is of the
 form $\mathrm{ad}\left( a\right) $ for some $a\in iM\left( A\right) _{
 \mathrm{sa}}$ if and only if $\exp\left( \delta \right) $ is inner.
 \end{corollary}
-
 \begin{proof}
 \uses{prop:dal-derivation-automorphism}
 (Added for the encyclopaedia.) Since $A$ is primitive, it has a faithful
@@ -2677,12 +2337,9 @@ irreducible representation on a Hilbert space $H$, which is nondegenerate.
 By the bicommutant theorem, the $w^{\ast }$-closure $M$ of $A\subseteq B(H)$ is
 $B(H)$, whose centre $\mathbb{C}1$ is contained in $M(A)$. Thus Proposition~\ref{prop:dal-derivation-automorphism} applies.
 \end{proof}
-
 From \cite[Theorem 5.3 and Corollary 5.5]{KadisonLanceRingrose1967} one has
 the following:
-
-\begin{proposition}
-\label{prop:dal-klr}
+\begin{proposition}[{\cite[Proposition~7.6]{LupiniDerivationLength2026}}]\label{prop:dal-klr}
 \uses{def:dal-automorphism-length}
 Let $A$ be a separable \emph{unital} C*-algebra.
 
@@ -2695,15 +2352,12 @@ Let $A$ be a separable \emph{unital} C*-algebra.
 \mathrm{aut}}\left( A\right) \leq 1$.
 \end{enumerate}
 \end{proposition}
-
 \begin{proof}
 (1) is the content of the equivalence of (i) and (iv) in \cite[Theorem 5.3]{KadisonLanceRingrose1967}.
 
 (2) follows from \cite[Corollary 5.5]{KadisonLanceRingrose1967}.
 \end{proof}
-
 \subsubsection{The exponential pseudomorphism}\label{sec:dal-from-derivations-to-automorphisms}
-
 Let $A$ be a separable unital C*-algebra. We now construct a pseudomorphism $
 \mathrm{Ph}^{1}\mathrm{out}(A)\rightarrow \mathrm{Ph}^{1}\mathrm{Out}(A)$ in
 the sense of Definition \ref{def:dal-pseudomorphism}. Recall that $
@@ -2774,9 +2428,7 @@ where:
 \end{equation*}
 subject to $u_{0}=1$.
 \end{enumerate}
-
-\begin{proposition}
-\label{prop:dal-from-derivation-to-automorphism}
+\begin{proposition}[{\cite[Proposition~7.7]{LupiniDerivationLength2026}}]\label{prop:dal-from-derivation-to-automorphism}
 \uses{def:dal-phantom-length}
 Let $A\subseteq B\left(
 H\right) $ be a separable unital C*-algebra with $w^{\ast }$-closure $M$.
@@ -2812,7 +2464,6 @@ A\right) \rightarrow \mathrm{Ph}^{1}\mathrm{Out}\left( A\right) $ is a
 pseudomorphism.
 \end{enumerate}
 \end{proposition}
-
 \begin{proof}
 \uses{def:dal-local-uniformly-continuous, def:dal-pseudomorphism}
 The differential equation 
@@ -2913,17 +2564,13 @@ continuous map in the sense of Definition \ref{def:dal-local-uniformly-continuou
 a pseudomorphism in the sense of Definition \ref{def:dal-pseudomorphism}
 by (2) and (3).
 \end{proof}
-
 \subsection{A dichotomy for derivations and automorphisms}\label{sec:dal-dichotomy}
-
 In this section we obtain a dichotomy for the complexity of the relation of
 unitary equivalence of automorphisms and multiplier equivalence of
 *-derivations of a given C*-algebra, building on previous work of Elliott \cite[Theorem~1]{Elliott1977}, Akemann--Pedersen \cite[Theorem~3.9]{AkemannPedersen1979}, and the author \cite[Section~6]{Lupini2014}. In the proof of such a dichotomy, we
 will apply recent results of Shani \cite[Theorem 1.1]{Shani2024}
 from descriptive set theory.
-
 \subsubsection{Only inner derivations}\label{sec:dal-only-inner-derivations}
-
 Throughout this section $A$ is a separable, and \emph{not necessarily unital},
 C*-algebra. We adopt the following two conventions.
 
@@ -2966,7 +2613,6 @@ criterion applies; one may then replace $z$ by its real part.
 
 A major result in the study of derivations is the result from \cite[Theorem~1]{Elliott1977} and \cite[Theorem~3.9]{AkemannPedersen1979} characterizing C*-algebras with
 only inner derivations.
-
 \begin{theorem}[{Akemann--Elliott--Pedersen, \protect\cite[Theorem~1]{Elliott1977} and \protect\cite[Theorem~3.9]{AkemannPedersen1979}}]
 \label{thm:dal-aep}Let $A$ be a separable C*-algebra. The following
 assertions are equivalent:
@@ -2980,7 +2626,6 @@ assertions are equivalent:
 of simple C*-algebras.
 \end{enumerate}
 \end{theorem}
-
 In item (3), ``direct sum'' means the restricted (that is, $c_{0}$-) direct
 sum, as in \cite[Theorem 3.9]{AkemannPedersen1979}. Item (1) is the
 condition, denoted (B) in \cite[Theorem 3.9]{AkemannPedersen1979}, that
@@ -3006,149 +2651,14 @@ We do not know whether the set of derivable automorphisms is Borel in $
 \mathrm{Aut}(A)$, and we do not need to know.
 Accordingly, we adopt the following terminology, which does not presuppose a
 standard Borel structure on the set of all derivable automorphisms.
-
-\begin{definition}\label{def:dal-derivable-reduction}
+\begin{definition}[{\cite[Section~8, before Theorem~8.2]{LupiniDerivationLength2026}}]\label{def:dal-derivable-reduction}
 Let $A$ be a separable C*-algebra. An equivalence relation is \emph{Borel
 reducible to unitary equivalence of derivable automorphisms} of $A$ if there
 is a Borel map from its domain into the Polish space $\mathrm{Aut}(A)$,
 endowed with the topology of pointwise convergence, whose range consists of
 derivable automorphisms and which is a reduction to unitary equivalence.
 \end{definition}
-
-\begin{theorem}
-\label{thm:dal-main}\uses{def:dal-derivable-reduction}Let $A$ be a separable C*-algebra. Let $E$ be either the
-relation of multiplier equivalence of (contractive) *-derivations of $A$, or
-the relation of unitary equivalence of derivable automorphisms of $A$. Then
-either $E$ is trivial, or the relation $E_{0}^{\mathbb{N}}$ of tail
-equivalence of countably many binary sequences is Borel reducible to $E$.
-\end{theorem}
-
-In the proof of Theorem \ref{thm:dal-main} we will provide several
-equivalent characterizations of separable C*-algebras with outer
-derivations; see Theorem \ref{thm:dal-main-long}.\ One of these is Property
-APE, a variation of Property AEP introduced in \cite[Definition~4.4]{Lupini2014}. A
-major ingredient in the proof of Theorem \ref{thm:dal-main} is Shani's
-Dichotomy Theorem for the relation $E_{0}^{\mathbb{N}}$ \cite[Theorem 1.1]{Shani2024}.
-
-\subsubsection{Derivation and automorphism lengths}\label{sec:dal-derivation-and-automorphism-lengths}
-
-In the \emph{unital} case, one can rephrase Theorem \ref{thm:dal-main} in
-terms of derivation and automorphism length. The following result
-characterizing the separable unital C*-algebras $A$ of automorphism length $
-0 $, i.e., such that $\mathrm{Inn}(A)$ is closed in $\mathrm{Aut}(A)$, is a
-consequence of \cite[Theorem 0.8]{RaeburnRosenberg1988}, \cite[Theorem 1.2]{Lupini2014}, and \cite[Theorem 6.3.1]{Gao2009}; see
-also \cite[Theorem 3.1]{Phillips1987}.
-
-\begin{theorem}[{\protect\cite[Theorem~0.8]{RaeburnRosenberg1988}, \protect\cite[Theorem~1.2]{Lupini2014} and \protect\cite[Theorem~6.3.1]{Gao2009}}]
-\label{thm:dal-outer-unital}
-\uses{def:dal-automorphism-length}
-Let $A$ be a separable unital C*-algebra. The
-following assertions are equivalent:
-
-\begin{enumerate}
-\item $A$ has continuous trace;
-
-\item $A$ has automorphism length $0$, i.e., $\mathrm{Inn}(A)$ is closed in $
-\mathrm{Aut}(A)$;
-
-\item the relation of unitary equivalence of automorphisms of $A$ is
-classifiable by countable structures;
-
-\item $E_{0}$ is not Borel reducible to the relation of unitary equivalence
-of automorphisms of $A$.
-\end{enumerate}
-\end{theorem}
-
-We extend this by characterizing the separable unital C*-algebras $A$ whose
-automorphism length is at most $1/2$ or at most $1$, and ruling out $
-1/2+\varepsilon $ as a possible value of the automorphism length.
-
-\begin{proof}[Proof of Theorem~\ref{thm:la-der-unital}]
-\proves{thm:la-der-unital}
-\uses{thm:dal-main, prop:dal-klr, lem:dal-phantom-automorphism-1}
-(1)$\Rightarrow $(2). If $\alpha $ is an automorphism of $A$ such that $
-\left\Vert \alpha -\mathrm{id}_{A}\right\Vert <2$, then $\alpha $ is \emph{
-derivable }\cite[Theorem 8.7.7]{Pedersen2018}. Thus, there exists
-a *-derivation $\delta $ of $A$ such that $\alpha =\exp \left( \delta
-\right) $. Since by assumption $\delta $ is inner, also $\alpha $ must be
-inner. Let $\left( u_{n}\right) $ be a dense sequence in $U(A)$.\ Then we
-have that an automorphism $\alpha $ of $A$ is inner if and only if there
-exists $n\in \mathbb{N}$ such that $\left\Vert \mathrm{Ad}\left(
-u_{n}\right) -\alpha \right\Vert \leq 1$.\ This shows that $\mathrm{Inn}(A)$
-is $\boldsymbol{\Sigma }_{2}^{0}$ in $\mathrm{Aut}(A)$.
-
-(2)$\Rightarrow $(3). Obvious.
-
-(3)$\Rightarrow $(4). By \cite[Theorem 8.5.2]{Gao2009},
-$E_0^{\mathbb{N}}$ is not Borel reducible to any
-$\boldsymbol\Sigma^0_3$ equivalence relation. If
-$\mathrm{Inn}(A)\in\boldsymbol\Sigma^0_3(\mathrm{Aut}(A))$,
-continuity of $(\alpha,\beta)\mapsto\alpha^{-1}\beta$ makes its
-coset relation $\boldsymbol\Sigma^0_3$. The required nonreducibility
-follows directly.
-
-(4)$\Rightarrow $(1). If $A$ has an outer derivation, then by Theorem \ref{thm:dal-main}, $E_{0}^{\mathbb{N}}$ is Borel reducible to the relation of
-unitary equivalence of automorphisms of $A$.
-
-The equivalence of (a) and (b) is the equivalence of (i) and (iv) in \cite[
-Theorem 5.3]{KadisonLanceRingrose1967}; in the language of lengths this is
-Proposition \ref{prop:dal-klr}(1), which asserts the equivalence of (a)
-and (c). The equivalence of (b) and (c) follows from
-Lemma \ref{lem:dal-phantom-automorphism-1}.
-\end{proof}
-
-\begin{proof}[Proof of Corollary~\ref{cor:la-der-excluded-values}]
-\proves{cor:la-der-excluded-values}
-\uses{thm:dal-lupini-complexity, thm:la-der-unital, prop:dal-klr}
-We first observe that below the value $3/2$ the automorphism length
-coincides with the Borel class of $\mathrm{Inn}(A)$ in $\mathrm{Aut}(A)$: by
-Theorem \ref{thm:dal-lupini-complexity} the two can differ only at the pair $
-\left( \sigma +1/2,\sigma +1/2+\varepsilon \right) $ with $\sigma $ a
-\emph{successor} ordinal, and no such value is smaller than $3/2$.
-
-We treat the two excluded values separately, beginning with $
-3/2-\varepsilon $, whose exclusion does not use any assumption on $\mathrm{
-Inn}(A)$. An exact value $\ell _{\mathrm{Aut}}(A)=3/2-\varepsilon $ means
-that $\mathrm{Inn}(A)$ belongs to $\Gamma _{3/2-\varepsilon }=
-\boldsymbol{\Pi }_{3}^{0}\cup \boldsymbol{\Sigma }_{3}^{0}$ but not to $
-\Gamma _{1}=\boldsymbol{\Pi }_{3}^{0}$; so $\mathrm{Inn}(A)\in \boldsymbol{\Sigma }
-_{3}^{0}(\mathrm{Aut}(A))$, and Theorem \ref{thm:la-der-unital} gives $
-\mathrm{out}(A)=0$ and hence $\ell _{\mathrm{Aut}}(A)\leq 1/2$, contradicting 
-$3/2-\varepsilon >1$.
-
-For the value $1/2+\varepsilon $ we may assume that $\mathrm{Inn}(A)$ is $
-\boldsymbol{\Pi }_{3}^{0}$, since otherwise $\ell _{\mathrm{Aut}}(A)>1$.
-By \cite[Amended Theorem 1.1]{LupiniErratum2026}, if $\mathrm{Inn}(A)$ is $
-\boldsymbol{\Pi }_{3}^{0}$ and not closed, then its complexity class is
-either $\boldsymbol{\Sigma }_{2}^{0}$, or $D(\boldsymbol{\Pi }_{2}^{0})$, or 
-$\boldsymbol{\Pi }_{3}^{0}$, corresponding to the values $1/2$, $
-1/2+\varepsilon $, and $1$ for the automorphism length. By Theorem \ref{thm:la-der-unital}, such a complexity class cannot be $D(\boldsymbol{\Pi }
-_{2}^{0})$, since $D(\boldsymbol{\Pi }_{2}^{0})\subseteq \boldsymbol{\Sigma }
-_{3}^{0}$ would force $\mathrm{out}(A)=0$ and hence the exact class $
-\boldsymbol{\Sigma }_{2}^{0}$.
-
-If $\ell _{\mathrm{Aut}}\left( A\right) \leq 1/2+\varepsilon $ then 
-$\ell _{\mathrm{Aut}}\left( A\right) \leq 1/2$ as just established.
-This implies $\mathrm{out}\left( A\right) =0$ and $\ell _{\mathrm{aut}
-}\left( A\right) =0$ by Theorem \ref{thm:la-der-unital}. If $\ell _{
-\mathrm{Aut}}\left( A\right) \leq 1$ then $\ell _{\mathrm{aut}
-}\left( A\right) \leq 1$ by Proposition \ref{prop:dal-klr}.
-\end{proof}
-
-The conclusion of Corollary \ref{cor:la-der-excluded-values} does not
-hold if $A$ is not unital. A construction of a separable continuous trace
-C*-algebra such that $\mathrm{Inn}(A)$ has complexity class $D(\boldsymbol{
-\Pi }_{2}^{0})$ in $\mathrm{Aut}(A)$ is described in work in
-preparation \cite{BergfalkLupiniPanagiotopoulos2026}.
-
-\emph{Note.} This assertion is corrected in Section~\ref{sec:spectral-ranks}: by
-Theorem~\ref{thm:la-spr-continuous-trace}, the automorphism length of a separable
-continuous-trace C*-algebra is an ordinal or a half-stage value, so its inner
-automorphisms never form a subset of exact class $D(\boldsymbol\Pi^0_2)$ in
-$\operatorname{Aut}(A)$ (Remark~\ref{rem:la-spr-corrections}).
-
 \subsubsection{Property APE}\label{sec:dal-property-ape}
-
 \emph{Property AEP} for a separable C*-algebra $A$ was introduced in \cite[
 Definition 4.4]{Lupini2014}. This notion is inspired by the work of
 Elliott and Akemann--Pedersen \cite[Theorem~1]{Elliott1977}, \cite[Theorem~3.9]{AkemannPedersen1979}
@@ -3233,9 +2743,7 @@ and
 \boldsymbol{t}-\boldsymbol{s}}\right) \right) \circ \alpha _{\boldsymbol{s}}
 \text{.}
 \end{equation*}
-
-\begin{definition}
-\label{def:dal-ape-sequence}Let $A$ be a separable C*-algebra, and $
+\begin{definition}[{\cite[Definition~8.6]{LupiniDerivationLength2026}}]\label{def:dal-ape-sequence}Let $A$ be a separable C*-algebra, and $
 \boldsymbol{a}=\left( a_{n}\right) $ be a dense sequence in $\mathrm{
 Ball}(A)$. Let $\boldsymbol{x}=\left( x_{n}\right) $ be a sequence of pairwise
 orthogonal positive contractions of $A$ such that
@@ -3250,13 +2758,10 @@ Y\subseteq \left( 0,1\right) ^{\mathbb{N}}$ there exist $\boldsymbol{s},
 \boldsymbol{t}\in Y$ such that $\alpha _{\boldsymbol{t}}$ and $\alpha _{
 \boldsymbol{s}}$ are not unitarily equivalent.
 \end{definition}
-
-\begin{definition}
-\label{def:dal-ape-property}Let $A$ be a separable C*-algebra.\ Then $A$
+\begin{definition}[{\cite[Definition~8.7]{LupiniDerivationLength2026}}]\label{def:dal-ape-property}Let $A$ be a separable C*-algebra.\ Then $A$
 satisfies Property APE if for every dense sequence $\boldsymbol{a}$ in $
 \mathrm{Ball}(A)$ there exists an APE sequence for $\boldsymbol{a}$.
 \end{definition}
-
 We now consider the implications that Property APE has for the relations of
 multiplier equivalence of derivations and unitary equivalence of
 automorphisms.
@@ -3284,9 +2789,7 @@ Therefore the map $\left( \delta ,\delta ^{\prime }\right)\mapsto \exp
 continuous on $2\mathrm{Ball}(\mathrm{aut}(A))^{2}$. The subgroup $\mathrm{
 Inn}(A)$ is Borel in $\mathrm{Aut}(A)$, as observed above, so its preimage $
 E_{\mathrm{Aut}}$ is Borel.
-
-\begin{lemma}
-\label{lem:dal-ape-orthogonality}
+\begin{lemma}[{\cite[Lemma~8.8]{LupiniDerivationLength2026}}]\label{lem:dal-ape-orthogonality}
 \uses{def:dal-derivable-reduction, def:dal-ape-property}Let $A$ be a separable C*-algebra. Consider
 the following conditions:
 
@@ -3306,7 +2809,6 @@ Definition~\ref{def:dal-derivable-reduction}.
 
 Then (1)$\Rightarrow $(2)$\Rightarrow $(3).
 \end{lemma}
-
 \begin{proof}
 \uses{def:dal-ape-sequence, cor:dal-shani, def:dal-derivable-reduction}
 (1)$\Rightarrow $(2). Let $\boldsymbol{a}$ be a dense sequence in $
@@ -3355,22 +2857,17 @@ second with the exponential map produces a Borel function into $\mathrm{Aut}
 N}}$ to unitary equivalence of derivable automorphisms in the sense of
 Definition~\ref{def:dal-derivable-reduction}.
 \end{proof}
-
 \subsubsection{The primitive case}\label{sec:dal-the-primitive-case}
-
 Recall that an ideal of a C*-algebra is \emph{primitive} if it is the kernel
 of an irreducible representation. A C*-algebra is primitive if the trivial
 ideal is primitive, i.e., if it has a faithful irreducible representation.
-
-\begin{lemma}
-\label{lem:dal-primitive}
+\begin{lemma}[{\cite[Lemma~8.9]{LupiniDerivationLength2026}}]\label{lem:dal-primitive}
 \uses{def:dal-ape-property}
 Let $A$ be a separable primitive nonsimple
 C*-algebra. Then $A$ satisfies Property APE. (Such an $A$ is automatically
 infinite-dimensional, since a finite-dimensional primitive C*-algebra is
 isomorphic to a matrix algebra, hence simple.)
 \end{lemma}
-
 \begin{proof}
 \uses{prop:dal-derivation-automorphism}
 We follow the ideas of \cite[Lemma 4.6]{Lupini2014}. Since $A$ is
@@ -3469,20 +2966,15 @@ b_{0}x_{m}^{2}\right\Vert \geq \varepsilon ^{2}\theta \text{.}
 \end{align*}
 As $Y$ is uncountable, this contradicts the separability of $\pi \lbrack A]$.
 \end{proof}
-
 \subsubsection{Lifting}\label{sec:dal-lifting}
-
 A crucial step in the proof of the main result of \cite{Lupini2014} consists of showing that Property AEP is \emph{liftable} \cite[Lemma~4.7]{Lupini2014}. Here we prove that
 the same holds for Property APE.
-
-\begin{lemma}
-\label{lem:dal-lifting}
+\begin{lemma}[{\cite[Lemma~8.10]{LupiniDerivationLength2026}}]\label{lem:dal-lifting}
 \uses{def:dal-ape-property}
 Let $A$ and $B$ be separable C*-algebras, and $q
 :A\rightarrow B$ be a surjective *-homomorphism. If $B$ satisfies Property
 APE, then so does $A$.
 \end{lemma}
-
 \begin{proof}
 Denote by $J$ the kernel of $q $. Let $\boldsymbol{a}=\left( a_{n}\right) $
 be a dense sequence in $\mathrm{Ball}(A)$. Observe that $q \left( 
@@ -3563,29 +3055,22 @@ for $\beta _{\boldsymbol{s}},\beta _{\boldsymbol{t}}$. Since $\boldsymbol{y}$ is
 APE\ sequence for $q (\boldsymbol{a})$, this implies that $\boldsymbol{x}$
 is an APE sequence for $\boldsymbol{a}$.
 \end{proof}
-
-\begin{corollary}
-\label{cor:dal-nott1}
+\begin{corollary}[{\cite[Corollary~8.11]{LupiniDerivationLength2026}}]\label{cor:dal-nott1}
 \uses{def:dal-ape-property}
 If $A$ is a separable C*-algebra whose primitive
 spectrum $\mathrm{Prim}(A)$ is not $T_{1}$, then $A$ has Property APE.
 \end{corollary}
-
 \begin{proof}
 \uses{lem:dal-primitive, lem:dal-lifting}
 Since the primitive spectrum of $A$ is not $T_{1}$, $A$ has a nonsimple
 primitive quotient. The conclusion follows from Lemma \ref{lem:dal-primitive}
 and liftability of Property APE (Lemma \ref{lem:dal-lifting}).
 \end{proof}
-
 \subsubsection{A stronger property}\label{sec:dal-a-stronger-property}
-
 As in the proof of \cite[Theorem~4.5]{Lupini2014}, it is
 convenient to consider a stronger property, called Property APE$^{+}$. The
 following is a corrected version of \cite[Definition 4.9]{Lupini2014}.
-
-\begin{definition}
-\label{def:dal-ape}A C*-algebra $A$ has Property APE$^{+}$ if there
+\begin{definition}[{\cite[Lemma~8.15]{LupiniDerivationLength2026}}]\label{def:dal-ape}A C*-algebra $A$ has Property APE$^{+}$ if there
 exist a sequence $\left( \pi _{n}\right) $ of irreducible representations of 
 $A$, a positive contraction $b_{0}$ of $A$, and a central sequence $\left(
 x_{n}\right) $ of pairwise orthogonal positive contractions of $A$, such
@@ -3602,7 +3087,6 @@ that:
 x_{n}\in \ker\left( \pi _{m}\right) $.
 \end{enumerate}
 \end{definition}
-
 \begin{remark}
 \label{rem:dal-ape}
 \uses{def:dal-ape, lem:dal-quotient, lem:dal-omega}The condition in \cite[Definition 4.9]{Lupini2014} needs to be strengthened: condition (1) there requires
@@ -3612,10 +3096,8 @@ zero''. The stronger condition in Definition \ref{def:dal-ape} is the one needed
 APE$^{+}$ (for example, consider $C(\omega +1)$). Corrected versions of the
 source results, with the uniform estimate required by Definition \ref{def:dal-ape}, are given in Lemmas \ref{lem:dal-quotient} and \ref{lem:dal-omega} below.
 \end{remark}
-
 With the caveat from Remark \ref{rem:dal-ape}, the following perturbation
 lemma is obtained in \cite[Lemma 4.10]{Lupini2014}.
-
 \begin{lemma}[{\protect\cite[Lemma~4.10]{Lupini2014}}]
 \label{lem:dal-perturbation}For every $\varepsilon >0$ there exists $\kappa >0$
 such that for every C*-algebra $A$ and every pair of positive contractions $
@@ -3634,17 +3116,13 @@ one must have that
 \end{equation*}
 for some $\lambda \in \mathbb{C}$.
 \end{lemma}
-
 With this lemma, we can show that Property APE$^{+}$ is indeed stronger than
 Property APE.
-
-\begin{lemma}
-\label{lem:dal-ape}
+\begin{lemma}[{\cite[Lemma~8.15]{LupiniDerivationLength2026}}]\label{lem:dal-ape}
 \uses{def:dal-ape-property}
 Let $A$ be a separable C*-algebra. If $A$ satisfies
 Property APE$^{+}$, then it satisfies Property APE.
 \end{lemma}
-
 \begin{proof}
 \uses{def:dal-ape, lem:dal-perturbation}
 We follow the outline of the proof of \cite[Proposition 4.11]{Lupini2014}. Let $\left( \pi _{n}\right) $ be a sequence of
@@ -3763,13 +3241,10 @@ As this holds for every distinct $\boldsymbol{t}$ and $\boldsymbol{t}
 ^{\prime }$ in $Y$, it contradicts the separability of $A$, concluding the
 proof.
 \end{proof}
-
 The following two lemmas are corrected forms of \cite[Lemmas 4.12 and 4.13]{Lupini2014}. The first follows from the constructions in \cite[
 Lemmas 3.6 and 3.7]{AkemannPedersen1979}; the second uses the construction
 in the proof of \cite[Theorem 1, pp. 139--141]{Elliott1977}.
-
-\begin{lemma}
-\label{lem:dal-quotient}Let $A$ be a separable C*-algebra with $T_{1}$
+\begin{lemma}[{\cite[Lemma~8.16]{LupiniDerivationLength2026}}]\label{lem:dal-quotient}Let $A$ be a separable C*-algebra with $T_{1}$
 primitive spectrum $\mathrm{Prim}(A)$. Let $\left( \xi _{n}\right) $ be a
 convergent sequence of pairwise distinct separated points in $\mathrm{Prim}
 (A)$, where separated is meant in the sense of \cite[Section 1]{Dixmier1961}. Assume that the sequence is \emph{properly
@@ -3783,7 +3258,6 @@ corresponding to $F$. If either the quotient $A/I$ does not have continuous
 trace, or the multiplier algebra of $A/I$ has nontrivial centre, then $A$
 has Property \emph{APE}$^{+}$.
 \end{lemma}
-
 \begin{proof}
 Put $B=A/I$, and let $q:A\rightarrow B$ be the quotient map. We give the
 quantitative part of the constructions in \cite[Lemmas 3.6 and 3.7]{AkemannPedersen1979}, since this is where the uniformity in the scalar is
@@ -3967,14 +3441,11 @@ Discarding the finitely many $k$ for which
 Together with \eqref{eq:dal-quotient-final-separation}, which was established
 under the other hypothesis, this proves Property APE$^{+}$ in either case.
 \end{proof}
-
-\begin{lemma}
-\label{lem:dal-omega}Let $A$ be a separable C*-algebra with $\mathrm{Prim}(A)$
+\begin{lemma}[{\cite[Lemma~8.17]{LupiniDerivationLength2026}}]\label{lem:dal-omega}Let $A$ be a separable C*-algebra with $\mathrm{Prim}(A)$
 homeomorphic to $\omega +1$, i.e., the one-point compactification of a
 countable discrete space. If $A$ has an outer derivation, then $A$ has
 Property \emph{APE}$^{+}$.
 \end{lemma}
-
 \begin{proof}
 \uses{thm:dal-aep}
 Write 
@@ -4069,14 +3540,10 @@ x_{j}-\lambda\right)b_{0}\right) \right\Vert \geq\varepsilon.
 Thus $\left( \pi _{k(j)}\right) $, $b_{0}$, and $\left( x_{j}\right) $
 witness Property APE$^{+}$.
 \end{proof}
-
-\subsubsection{Proof of Theorem \ref{thm:dal-main}}\label{sec:dal-proof-of-dichotomy}
-
+\subsubsection{The dichotomy theorem}\label{sec:dal-proof-of-dichotomy}
 The following result provides in particular a proof of Theorem \ref{thm:dal-main}. It is a refinement of the Akemann--Elliott--Pedersen Theorem
 characterizing C*-algebras with outer derivations; see Theorem \ref{thm:dal-aep}.
-
-\begin{theorem}
-\label{thm:dal-main-long}
+\begin{theorem}[{\cite[Theorem~8.18]{LupiniDerivationLength2026}}]\label{thm:dal-main-long}
 \uses{def:dal-derivable-reduction, def:dal-c0-orthogonal}Let $A$ be a separable C*-algebra. The following
 assertions are equivalent:
 
@@ -4103,7 +3570,6 @@ and hence to unitary equivalence of derivable automorphisms in the sense of
 Definition~\ref{def:dal-derivable-reduction}.
 \end{enumerate}
 \end{theorem}
-
 \begin{proof}
 \uses{cor:dal-nott1, lem:dal-omega, lem:dal-ape, lem:dal-lifting, lem:dal-quotient, lem:dal-ape-orthogonality, cor:dal-shani}
 (1)$\Rightarrow $(3). Suppose that $A$ has an outer derivation. If $\mathrm{
@@ -4177,9 +3643,13 @@ least one of the derivable automorphisms $\exp (\delta )$, $\exp (\delta
 ^{\prime })$ is outer. Finally (2)$\Rightarrow $(1) is immediate, since an
 outer derivable automorphism $\exp (\delta )$ has $\delta $ outer.
 \end{proof}
-
-\begin{proof}[Proof of Theorem~\ref{thm:dal-main}]
-\proves{thm:dal-main}
+\begin{theorem}[{\cite[Theorem~8.2]{LupiniDerivationLength2026}}]\label{thm:dal-main}\uses{def:dal-derivable-reduction}Let $A$ be a separable C*-algebra. Let $E$ be either the
+relation of multiplier equivalence of (contractive) *-derivations of $A$, or
+the relation of unitary equivalence of derivable automorphisms of $A$. Then
+either $E$ is trivial, or the relation $E_{0}^{\mathbb{N}}$ of tail
+equivalence of countably many binary sequences is Borel reducible to $E$.
+\end{theorem}
+\begin{proof}
 \uses{thm:dal-main-long}
 (Added for the encyclopaedia: the preprint obtains Theorem~\ref{thm:dal-main} from Theorem~\ref{thm:dal-main-long}
 without writing out the deduction.) If $A$ has an outer derivation, the
@@ -4192,9 +3662,231 @@ inner, so that any two of them are unitarily equivalent, and unitary
 equivalence of derivable automorphisms of $A$ has a single class as well.
 In this case, therefore, $E$ is trivial.
 \end{proof}
+In the proof of Theorem \ref{thm:dal-main} we will provide several
+equivalent characterizations of separable C*-algebras with outer
+derivations; see Theorem \ref{thm:dal-main-long}.\ One of these is Property
+APE, a variation of Property AEP introduced in \cite[Definition~4.4]{Lupini2014}. A
+major ingredient in the proof of Theorem \ref{thm:dal-main} is Shani's
+Dichotomy Theorem for the relation $E_{0}^{\mathbb{N}}$ \cite[Theorem 1.1]{Shani2024}.
+\begin{theorem}[LogicArtificialis {\cite[Theorem~8.2]{LupiniDerivationLength2026}}]\label{thm:la-der-dichotomy}
+\uses{def:derivation, def:inner-derivable-automorphism, def:borel-reduction, def:e0}
+Let $A$ be a separable C*-algebra. Call two $*$-derivations of $A$
+\emph{multiplier equivalent} if their difference is inner in $M(A)$, and two
+automorphisms \emph{unitarily equivalent} if they differ by an inner
+automorphism. Let $E$ be either multiplier equivalence of contractive
+$*$-derivations of $A$, or unitary equivalence of derivable automorphisms of
+$A$. Then either $E$ has a single class, or the relation
+$E_0^{\mathbb N}$ on $(2^{\mathbb N})^{\mathbb N}$, the product of countably
+many copies of $E_0$, is Borel reducible to $E$
+\cite[Theorems~8.2 and~8.18]{LupiniDerivationLength2026}. For derivable
+automorphisms, a reduction is a Borel map into $\operatorname{Aut}(A)$, with
+the topology of pointwise convergence, whose values are derivable
+\cite[Section~8.1]{LupiniDerivationLength2026}.
+\end{theorem}
+\begin{proof}
+\uses{thm:dal-main, thm:dal-main-long}
+This is Theorem~\ref{thm:dal-main}, proved through
+Theorem~\ref{thm:dal-main-long}.
+\end{proof}
+\emph{Proof summary.} If every derivation is inner in $M(A)$, both relations
+have one class. Otherwise the preprint shows that $A$ has a property it calls
+APE, a variant of a property introduced earlier by the same author for
+automorphisms. When $\operatorname{Prim}(A)$ is not $T_1$, or when a quotient
+of $A$ with primitive ideal space homeomorphic to $\omega+1$ has an outer
+derivation, this is direct. Otherwise Elliott's characterisation of the
+separable C*-algebras whose derivations are all given by multipliers
+\cite[Theorem~16]{Elliott1977} leaves the case of a non-Hausdorff
+$T_1$ primitive ideal space, where the density of separated points and a
+compactness argument \cite[Lemma~12]{Elliott1977} give a properly convergent
+sequence of separated points with at least two limits; the quotient at these
+limits either has nontrivial centre or fails to have continuous trace
+\cite[Lemma~3.1 and Theorems~2.4 and~3.9]{AkemannPedersen1979}. Property APE
+makes the two relations non-orthogonal in the sense of $c_0(\mathbb R)$, and a
+dichotomy theorem of Shani for $E_0^{\mathbb N}$ then gives the reduction.
+\subsubsection{Derivation and automorphism lengths}\label{sec:dal-derivation-and-automorphism-lengths}
+In the \emph{unital} case, one can rephrase Theorem \ref{thm:dal-main} in
+terms of derivation and automorphism length. The following result
+characterizing the separable unital C*-algebras $A$ of automorphism length $
+0 $, i.e., such that $\mathrm{Inn}(A)$ is closed in $\mathrm{Aut}(A)$, is a
+consequence of \cite[Theorem 0.8]{RaeburnRosenberg1988}, \cite[Theorem 1.2]{Lupini2014}, and \cite[Theorem 6.3.1]{Gao2009}; see
+also \cite[Theorem 3.1]{Phillips1987}.
+\begin{theorem}[{\protect\cite[Theorem~0.8]{RaeburnRosenberg1988}, \protect\cite[Theorem~1.2]{Lupini2014} and \protect\cite[Theorem~6.3.1]{Gao2009}}]
+\label{thm:dal-outer-unital}
+\uses{def:dal-automorphism-length}
+Let $A$ be a separable unital C*-algebra. The
+following assertions are equivalent:
 
+\begin{enumerate}
+\item $A$ has continuous trace;
+
+\item $A$ has automorphism length $0$, i.e., $\mathrm{Inn}(A)$ is closed in $
+\mathrm{Aut}(A)$;
+
+\item the relation of unitary equivalence of automorphisms of $A$ is
+classifiable by countable structures;
+
+\item $E_{0}$ is not Borel reducible to the relation of unitary equivalence
+of automorphisms of $A$.
+\end{enumerate}
+\end{theorem}
+We extend this by characterizing the separable unital C*-algebras $A$ whose
+automorphism length is at most $1/2$ or at most $1$, and ruling out $
+1/2+\varepsilon $ as a possible value of the automorphism length.
+\begin{theorem}[LogicArtificialis {\cite[Theorem~8.4]{LupiniDerivationLength2026}}]\label{thm:la-der-unital}
+\uses{def:la-dynamical-length, thm:la-der-dichotomy, thm:klr-closed}
+Let $A$ be a separable unital C*-algebra. The following are equivalent
+\cite[Theorem~8.4]{LupiniDerivationLength2026}:
+\begin{enumerate}
+\item every derivation of $A$ is inner, that is, $\ell_{\operatorname{aut}}(A)=0$;
+\item $\ell_{\operatorname{Aut}}(A)\leq\tfrac12$, that is,
+  $\operatorname{Inn}(A)$ is $\boldsymbol\Sigma^0_2$ in $\operatorname{Aut}(A)$;
+\item $\operatorname{Inn}(A)$ is $\boldsymbol\Sigma^0_3$ in $\operatorname{Aut}(A)$;
+\item $E_0^{\mathbb N}$ is not Borel reducible to the coset relation of
+  $\operatorname{Inn}(A)$ in $\operatorname{Aut}(A)$.
+\end{enumerate}
+The following are also equivalent:
+\begin{enumerate}
+\item[(a)] $\ell_{\operatorname{aut}}(A)\leq1$, that is,
+  $\operatorname{inn}(A)$ is norm closed in $\operatorname{aut}(A)$;
+\item[(b)] $\operatorname{Inn}(A)$ is closed in the uniform topology of
+  $\operatorname{Aut}(A)$;
+\item[(c)] $\ell_{\operatorname{Aut}}(A)\leq1$, that is,
+  $\operatorname{Inn}(A)$ is $\boldsymbol\Pi^0_3$ in $\operatorname{Aut}(A)$.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+\uses{thm:dal-main, prop:dal-klr, lem:dal-phantom-automorphism-1}
+(1)$\Rightarrow $(2). If $\alpha $ is an automorphism of $A$ such that $
+\left\Vert \alpha -\mathrm{id}_{A}\right\Vert <2$, then $\alpha $ is \emph{
+derivable }\cite[Theorem 8.7.7]{Pedersen2018}. Thus, there exists
+a *-derivation $\delta $ of $A$ such that $\alpha =\exp \left( \delta
+\right) $. Since by assumption $\delta $ is inner, also $\alpha $ must be
+inner. Let $\left( u_{n}\right) $ be a dense sequence in $U(A)$.\ Then we
+have that an automorphism $\alpha $ of $A$ is inner if and only if there
+exists $n\in \mathbb{N}$ such that $\left\Vert \mathrm{Ad}\left(
+u_{n}\right) -\alpha \right\Vert \leq 1$.\ This shows that $\mathrm{Inn}(A)$
+is $\boldsymbol{\Sigma }_{2}^{0}$ in $\mathrm{Aut}(A)$.
+
+(2)$\Rightarrow $(3). Obvious.
+
+(3)$\Rightarrow $(4). By \cite[Theorem 8.5.2]{Gao2009},
+$E_0^{\mathbb{N}}$ is not Borel reducible to any
+$\boldsymbol\Sigma^0_3$ equivalence relation. If
+$\mathrm{Inn}(A)\in\boldsymbol\Sigma^0_3(\mathrm{Aut}(A))$,
+continuity of $(\alpha,\beta)\mapsto\alpha^{-1}\beta$ makes its
+coset relation $\boldsymbol\Sigma^0_3$. The required nonreducibility
+follows directly.
+
+(4)$\Rightarrow $(1). If $A$ has an outer derivation, then by Theorem \ref{thm:dal-main}, $E_{0}^{\mathbb{N}}$ is Borel reducible to the relation of
+unitary equivalence of automorphisms of $A$.
+
+The equivalence of (a) and (b) is the equivalence of (i) and (iv) in \cite[
+Theorem 5.3]{KadisonLanceRingrose1967}; in the language of lengths this is
+Proposition \ref{prop:dal-klr}(1), which asserts the equivalence of (a)
+and (c). The equivalence of (b) and (c) follows from
+Lemma \ref{lem:dal-phantom-automorphism-1}.
+\end{proof}
+\emph{Proof summary.} If every derivation is inner, then every automorphism
+within distance $2$ of the identity is derivable
+(Theorem~\ref{thm:kadison-ringrose-log}), hence inner, so an automorphism is
+inner exactly when it is within distance $1$ of some $\operatorname{Ad}(u_n)$
+for a dense sequence $(u_n)$ of unitaries, a $\boldsymbol\Sigma^0_2$
+condition. A $\boldsymbol\Sigma^0_3$ equivalence relation does not reduce
+$E_0^{\mathbb N}$, while an outer derivation reduces $E_0^{\mathbb N}$ to the
+coset relation by Theorem~\ref{thm:la-der-dichotomy}. The
+equivalence of (a) and (b) is the theorem of Kadison, Lance and Ringrose
+(Theorem~\ref{thm:klr-closed}), and that of (b) and (c) is a computation with
+the first phantom subgroup of $\operatorname{Out}(A)$.
+\begin{corollary}[LogicArtificialis {\cite[Corollary~8.5]{LupiniDerivationLength2026}}]\label{cor:la-der-excluded-values}
+\uses{thm:la-der-unital}
+The automorphism length of a separable unital C*-algebra $A$ is neither
+$\tfrac12+\varepsilon$ nor $\tfrac32-\varepsilon$, and
+$\ell_{\operatorname{Aut}}(A)\leq1$ implies
+$\ell_{\operatorname{aut}}(A)\leq\ell_{\operatorname{Aut}}(A)$
+\cite[Corollary~8.5]{LupiniDerivationLength2026}.
+\end{corollary}
+\begin{proof}
+\uses{thm:dal-lupini-complexity, thm:la-der-unital, prop:dal-klr}
+We first observe that below the value $3/2$ the automorphism length
+coincides with the Borel class of $\mathrm{Inn}(A)$ in $\mathrm{Aut}(A)$: by
+Theorem \ref{thm:dal-lupini-complexity} the two can differ only at the pair $
+\left( \sigma +1/2,\sigma +1/2+\varepsilon \right) $ with $\sigma $ a
+\emph{successor} ordinal, and no such value is smaller than $3/2$.
+
+We treat the two excluded values separately, beginning with $
+3/2-\varepsilon $, whose exclusion does not use any assumption on $\mathrm{
+Inn}(A)$. An exact value $\ell _{\mathrm{Aut}}(A)=3/2-\varepsilon $ means
+that $\mathrm{Inn}(A)$ belongs to $\Gamma _{3/2-\varepsilon }=
+\boldsymbol{\Pi }_{3}^{0}\cup \boldsymbol{\Sigma }_{3}^{0}$ but not to $
+\Gamma _{1}=\boldsymbol{\Pi }_{3}^{0}$; so $\mathrm{Inn}(A)\in \boldsymbol{\Sigma }
+_{3}^{0}(\mathrm{Aut}(A))$, and Theorem \ref{thm:la-der-unital} gives $
+\mathrm{out}(A)=0$ and hence $\ell _{\mathrm{Aut}}(A)\leq 1/2$, contradicting 
+$3/2-\varepsilon >1$.
+
+For the value $1/2+\varepsilon $ we may assume that $\mathrm{Inn}(A)$ is $
+\boldsymbol{\Pi }_{3}^{0}$, since otherwise $\ell _{\mathrm{Aut}}(A)>1$.
+By \cite[Amended Theorem 1.1]{LupiniErratum2026}, if $\mathrm{Inn}(A)$ is $
+\boldsymbol{\Pi }_{3}^{0}$ and not closed, then its complexity class is
+either $\boldsymbol{\Sigma }_{2}^{0}$, or $D(\boldsymbol{\Pi }_{2}^{0})$, or 
+$\boldsymbol{\Pi }_{3}^{0}$, corresponding to the values $1/2$, $
+1/2+\varepsilon $, and $1$ for the automorphism length. By Theorem \ref{thm:la-der-unital}, such a complexity class cannot be $D(\boldsymbol{\Pi }
+_{2}^{0})$, since $D(\boldsymbol{\Pi }_{2}^{0})\subseteq \boldsymbol{\Sigma }
+_{3}^{0}$ would force $\mathrm{out}(A)=0$ and hence the exact class $
+\boldsymbol{\Sigma }_{2}^{0}$.
+
+If $\ell _{\mathrm{Aut}}\left( A\right) \leq 1/2+\varepsilon $ then 
+$\ell _{\mathrm{Aut}}\left( A\right) \leq 1/2$ as just established.
+This implies $\mathrm{out}\left( A\right) =0$ and $\ell _{\mathrm{aut}
+}\left( A\right) =0$ by Theorem \ref{thm:la-der-unital}. If $\ell _{
+\mathrm{Aut}}\left( A\right) \leq 1$ then $\ell _{\mathrm{aut}
+}\left( A\right) \leq 1$ by Proposition \ref{prop:dal-klr}.
+\end{proof}
+\emph{Proof summary.} Below $\tfrac32$ the automorphism length is the Borel
+class of $\operatorname{Inn}(A)$ in $\operatorname{Aut}(A)$. The value
+$\tfrac32-\varepsilon$ would make $\operatorname{Inn}(A)$ a
+$\boldsymbol\Sigma^0_3$ set, and the value $\tfrac12+\varepsilon$ a
+$D(\boldsymbol\Pi^0_2)$ set, hence again $\boldsymbol\Sigma^0_3$; by
+Theorem~\ref{thm:la-der-unital} both force every derivation to be inner and
+the length to be at most $\tfrac12$. The amended classification of the
+complexity classes of Polishable subgroups lists the classes that remain.
+\begin{theorem}[LogicArtificialis {\cite[Theorem~8.3]{LupiniDerivationLength2026}}]\label{thm:la-der-continuous-trace}
+\uses{def:la-dynamical-length, def:type-i-continuous-trace, def:classifiable}
+For a separable unital C*-algebra $A$ the following are equivalent
+\cite[Theorem~8.3]{LupiniDerivationLength2026}:
+\begin{enumerate}
+\item $A$ has continuous trace;
+\item $\ell_{\operatorname{Aut}}(A)=0$, that is, $\operatorname{Inn}(A)$ is
+  closed in $\operatorname{Aut}(A)$;
+\item unitary equivalence of automorphisms of $A$ is classifiable by countable
+  structures;
+\item $E_0$ is not Borel reducible to unitary equivalence of automorphisms of
+  $A$.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+\uses{thm:dal-outer-unital}
+This is Theorem~\ref{thm:dal-outer-unital}, with the references given before
+its statement.
+\end{proof}
+\emph{Proof summary.} By a theorem of Raeburn and Rosenberg, the inner
+automorphisms of a separable continuous-trace C*-algebra with compact
+spectrum form a closed subgroup of the automorphism group
+\cite[Theorem~0.8]{RaeburnRosenberg1988}. The preprint combines this with an
+earlier dichotomy of the same author for unitary equivalence of automorphisms
+and with the analysis of equivalence relations classifiable by countable
+structures.
+The conclusion of Corollary \ref{cor:la-der-excluded-values} does not
+hold if $A$ is not unital. A construction of a separable continuous trace
+C*-algebra such that $\mathrm{Inn}(A)$ has complexity class $D(\boldsymbol{
+\Pi }_{2}^{0})$ in $\mathrm{Aut}(A)$ is described in work in
+preparation \cite{BergfalkLupiniPanagiotopoulos2026}.
+
+\emph{Note.} This assertion is corrected in Section~\ref{sec:spectral-ranks}: by
+Theorem~\ref{thm:la-spr-continuous-trace}, the automorphism length of a separable
+continuous-trace C*-algebra is an ordinal or a half-stage value, so its inner
+automorphisms never form a subset of exact class $D(\boldsymbol\Pi^0_2)$ in
+$\operatorname{Aut}(A)$ (Remark~\ref{rem:la-spr-corrections}).
 \subsection{Comparison}\label{sec:dal-comparison}
-
 We prove equality of positive derivation and automorphism lengths and
 of the relative Borel complexities at every canonical stage. The local
 comparison estimates yield preliminary bounds. Scalar coboundary models
@@ -4202,9 +3894,7 @@ and integral separation then give equality of the first-phantom Solecki
 ranks, which removes both strict alternatives in those bounds.
 The final conclusions are Theorem \ref{thm:la-der-equality} and Proposition
 \ref{prop:la-der-stagewise}.
-
 \subsubsection{From derivations to automorphisms}\label{sec:dal-comparison-from-derivations-to-automorphisms}
-
 Let $A$ be a separable unital C*-algebra. We now establish that the
 derivation length of $A$ is less than or equal to the automorphism length of 
 $A$. In the proof of the following lemmas, we consider the pseudomorphism 
@@ -4261,22 +3951,18 @@ canonical metrics from Lemma \ref{lem:dal-metric} by $\varrho_{\xi }^{\mathrm{Ph
 
 Adopt the notation from Proposition \ref{prop:dal-local-comparison}. The
 following lemma is the content of \cite[Theorem 4.3]{KadisonLanceRingrose1967}.
-
 \begin{lemma}[{\protect\cite[Theorem~4.3]{KadisonLanceRingrose1967}}]
 \label{lem:dal-inner-inner}Let $A$ be a separable unital C*-algebra. If $
 \delta \in \mathrm{aut}\left( A\right) $ satisfies $\exp \left( t\delta
 \right) \in \mathrm{Inn}\left( A\right) $ for uncountably many $t\in \mathbb{
 R}$, then $\delta \in \mathrm{inn}\left( A\right) $.
 \end{lemma}
-
-\begin{lemma}
-\label{lem:dal-comparison-ordinal}
+\begin{lemma}[{\cite[Lemma~9.2]{LupiniDerivationLength2026}}]\label{lem:dal-comparison-ordinal}
 \uses{def:dal-automorphism-length}
 Let $A$ be a separable unital C*-algebra.
 For $\alpha <\omega _{1}$, if $\ell _{\mathrm{Aut}}\left( A\right) \leq
 1+\alpha $ then $\ell _{\mathrm{aut}}\left( A\right) \leq 1+\alpha $.
 \end{lemma}
-
 \begin{proof}
 \uses{lem:dal-inner-inner}
 Suppose that $\delta \in W_{\alpha }\subseteq \mathrm{Ph}^{1+\alpha }\mathrm{
@@ -4295,9 +3981,7 @@ W_{\alpha }$ and $W_{\alpha }$ is an open subset of $\mathrm{Ph}^{1+\alpha }
 in every canonical phantom subgroup, it follows that $\mathrm{Ph}^{1+\alpha
 }\mathrm{aut}\left( A\right) =\mathrm{inn}\left( A\right) $.
 \end{proof}
-
-\begin{lemma}
-\label{lem:dal-comparison-sigma}
+\begin{lemma}[{\cite[Lemma~9.3]{LupiniDerivationLength2026}}]\label{lem:dal-comparison-sigma}
 \uses{def:dal-phantom-length}
 Let $A$ be a separable unital C*-algebra and $
 \beta <\omega _{1}$. If 
@@ -4311,7 +3995,6 @@ then
 \leq \beta +1/2.
 \end{equation*}
 \end{lemma}
-
 \begin{proof}
 \uses{lem:dal-terminal-complexity-tests, prop:dal-local-comparison, lem:dal-inner-inner}
 Since $\mathrm{Inn}\left( A\right) $ is $\boldsymbol{\Sigma }_{2}^{0}$ in $
@@ -4387,9 +4070,7 @@ is closed in $\mathrm{Ph}^{1+\beta }\mathrm{aut}\left( A\right) $. This
 implies that $\mathrm{inn}\left( A\right) \in \boldsymbol{\Sigma }_{2}^{0}(
 \mathrm{Ph}^{1+\beta }\mathrm{aut}\left( A\right) )$, concluding the proof.
 \end{proof}
-
-\begin{lemma}[Pointclass reflection]
-\label{lem:dal-comparison-pointclass}
+\begin{lemma}[Pointclass reflection {\cite[Lemma~9.4]{LupiniDerivationLength2026}}]\label{lem:dal-comparison-pointclass}
 \uses{def:dal-phantom-length}
 Let $\beta<\omega_1$,
 $1\leq\eta<\omega_1$, and
@@ -4440,9 +4121,7 @@ If $d\notin N$ and $P_d$ is comeager, then the meagerness of
 $P_d\setminus Q_d$ forces $Q_d$ to be comeager too.
 Both transforms are $\boldsymbol{\Pi}^0_\eta$, proving the claim.
 \end{proof}
-
-\begin{lemma}
-\label{lem:dal-comparison-d}
+\begin{lemma}[{\cite[Lemma~9.5]{LupiniDerivationLength2026}}]\label{lem:dal-comparison-d}
 \uses{def:dal-phantom-length}
 Let $A$ be a separable unital C*-algebra and $
 \beta <\omega _{1}$. Suppose that $\ell _{\mathrm{Ph}}\left( \mathrm{Ph}^{1}
@@ -4450,7 +4129,6 @@ Let $A$ be a separable unital C*-algebra and $
 \ell _{\mathrm{Ph}}\left( \mathrm{Ph}^{1}\mathrm{out}\left( A\right) \right)
 \leq \beta +1/2+\varepsilon $.
 \end{lemma}
-
 \begin{proof}
 \uses{lem:dal-comparison-pointclass}
 The hypothesis says that
@@ -4460,9 +4138,7 @@ Lemma \ref{lem:dal-comparison-pointclass}, with
 $\Gamma=D(\boldsymbol{\Pi}^0_2)$, gives the same relative membership
 for $\mathrm{inn}(A)$, which is the required phantom-length bound.
 \end{proof}
-
-\begin{lemma}
-\label{lem:dal-automorphism-shift}
+\begin{lemma}[{\cite[Lemma~9.6]{LupiniDerivationLength2026}}]\label{lem:dal-automorphism-shift}
 \uses{def:dal-phantom-length, def:dal-automorphism-length}
 Suppose that $\ell_{\mathrm{Aut}}(A)\geq1$,
 and put $b=\ell_{\mathrm{Ph}}(\mathrm{Ph}^1\mathrm{Out}(A))$.
@@ -4534,9 +4210,7 @@ $\ell_{\mathrm{Aut}}(A)=3/2-\varepsilon$, by
 Corollary \ref{cor:la-der-excluded-values}.
 The definitions in Section \ref{sec:dal-phantom} now give the equality.
 \end{proof}
-
-\begin{proposition}
-\label{prop:dal-from-derivations-to-automorphisms}
+\begin{proposition}[{\cite[Proposition~9.7]{LupiniDerivationLength2026}}]\label{prop:dal-from-derivations-to-automorphisms}
 \uses{def:dal-phantom-length, def:dal-automorphism-length}
 Let $A$ be a separable
 unital C*-algebra. Then
@@ -4566,9 +4240,7 @@ Corollary \ref{cor:la-der-excluded-values}. Otherwise apply the first
 inequality, Definition \ref{def:dal-derivation-length}, and
 Lemma \ref{lem:dal-automorphism-shift}.
 \end{proof}
-
 \subsubsection{From automorphisms to derivations}\label{sec:dal-from-automorphisms-to-derivations}
-
 We continue to denote by $A$ a separable unital C*-algebra. We also consider
 the pseudomorphism 
 \begin{equation*}
@@ -4589,9 +4261,7 @@ allows one to transfer complexity classes from $\mathrm{Ph}^{1}\mathrm{aut}
 along $\varphi $. Its point is that $\varphi $ is not merely injective and
 continuous on the relevant sets, but a homeomorphism onto a \emph{closed} 
 subset of $\mathrm{Ph}^{1}\mathrm{Aut}\left( A\right) $.
-
-\begin{lemma}
-\label{lem:dal-exp-homeomorphism}
+\begin{lemma}[{\cite[Lemma~9.8]{LupiniDerivationLength2026}}]\label{lem:dal-exp-homeomorphism}
 \uses{def:dal-phantom-length}
 Let $A$ be a separable unital C*-algebra, and
 let $0<s<\log 2$. Define
@@ -4622,7 +4292,6 @@ C_{s}$ onto $\exp \left( C_{s}\right) $ with respect to the topologies of $
 neighbourhood in $\mathrm{Inn}\left( A\right) $.
 \end{enumerate}
 \end{lemma}
-
 \begin{proof}
 Throughout the proof we use that $\mathrm{Ph}^{1}\mathrm{aut}\left( A\right) 
 $ is norm-closed in $\mathrm{aut}\left( A\right) $, and hence that $C_{s}$
@@ -4702,7 +4371,6 @@ homomorphism $U(A)\rightarrow \mathrm{Inn}(A)$, $v\mapsto \mathrm{Ad}\left(
 v\right) $, which is therefore an open map, this shows that $\exp \left(
 O_{s}\right) $ is an identity neighbourhood in $\mathrm{Inn}\left( A\right) $.
 \end{proof}
-
 For $\xi <\omega _{1}$, the recursive identity for phantom subgroups
 recalled in Lemma \ref{lem:dal-metric} gives
 \begin{equation*}
@@ -4742,9 +4410,7 @@ values: their definition also involves the Borel class in the original
 covering Polish group.
 Lemma \ref{lem:dal-automorphism-shift} supplies that exact identity for
 the automorphism cover using its uniform topology and the unital dichotomy.
-
-\begin{lemma}
-\label{lem:dal-intrinsic-local-estimates}
+\begin{lemma}[{\cite[Lemma~9.9]{LupiniDerivationLength2026}}]\label{lem:dal-intrinsic-local-estimates}
 \uses{def:dal-phantom-length}
 The following assertions hold.
 
@@ -4780,7 +4446,6 @@ whenever $d\in \mathrm{inn}\left( A\right) $, $\left\Vert d\right\Vert _{
 is sufficiently small.
 \end{enumerate}
 \end{lemma}
-
 \begin{proof}
 (1) Write $w=\mathrm{Ad}\left( u\right) $. By the definition of $q$, after
 replacing a central unitary by its adjoint if necessary, there exists $z\in
@@ -4869,9 +4534,7 @@ for a constant $K_{R}$ depending only on $R$. This gives
 \eqref{eq:dal-intrinsic-bch-modulus} with the linear modulus $\omega _{R}\left(
 t\right) :=K_{R}t$.
 \end{proof}
-
-\begin{lemma}
-\label{lem:dal-transfinite-chart-reflection}
+\begin{lemma}[{\cite[Lemma~9.10]{LupiniDerivationLength2026}}]\label{lem:dal-transfinite-chart-reflection}
 \uses{def:dal-phantom-length}
 There exists $R_{\ast }>0$ such
 that the following holds simultaneously for every countable ordinal $\xi $
@@ -4886,7 +4549,6 @@ A\right)\text{, and }d_{n}\longrightarrow d\quad \text{in }\mathrm{Ph}
 ^{1+\xi }\mathrm{aut}\left( A\right)\text{.}
 \end{equation*}
 \end{lemma}
-
 \begin{proof}
 \uses{lem:dal-exp-homeomorphism, lem:dal-intrinsic-local-estimates, lem:dal-metric}
 Choose $R_{\ast }>0$ so small that the closed operator-norm ball of radius $
@@ -4993,10 +4655,7 @@ The projective-limit formula for $\varrho_{\lambda }^{\mathrm{Ph}^{1}\mathrm{out
 \mathrm{Ph}^{1+\lambda }\mathrm{aut}\left( A\right)$. This completes the
 induction.
 \end{proof}
-
-
-\begin{lemma}[Closed exponential charts at every stage]
-\label{lem:dal-closed-hull-chart}
+\begin{lemma}[Closed exponential charts at every stage {\cite[Lemma~9.11]{LupiniDerivationLength2026}}]\label{lem:dal-closed-hull-chart}
 \uses{def:dal-phantom-length}
 Put $N=\mathrm{inn}(A)$ and
 $M=\mathrm{Inn}(A)$. For every countable ordinal $\beta$ and every
@@ -5041,9 +4700,7 @@ Finally $B_R\subseteq N\cap K_{\beta,R}$, and $\exp(B_R)$ contains
 an intrinsic identity neighbourhood in $M$ by
 Lemma \ref{lem:dal-exp-homeomorphism}(4).
 \end{proof}
-
-\begin{proposition}
-\label{prop:dal-closed-terminal-exponential-ball}
+\begin{proposition}[{\cite[Proposition~9.12]{LupiniDerivationLength2026}}]\label{prop:dal-closed-terminal-exponential-ball}
 \uses{def:dal-phantom-length}
 Let $\xi <\omega _{1}$
 and suppose that $\mathrm{Ph}^{1+\xi }\mathrm{aut}\left( A\right)=\mathrm{inn
@@ -5061,7 +4718,6 @@ Consequently,
 \xi +1/2\text{.}
 \end{equation*}
 \end{proposition}
-
 \begin{proof}
 \uses{lem:dal-transfinite-chart-reflection, lem:dal-exp-homeomorphism}
 Suppose that $\exp \left( d_{n}\right) \in F_{R}$ converges to $a$ in $
@@ -5104,9 +4760,7 @@ expresses $\mathrm{Inn}\left( A\right) $ as a countable union of closed
 subsets of $\mathrm{Aut}(A)$. This proves the first conclusion, and the
 second follows from the definition of phantom length.
 \end{proof}
-
-\begin{proposition}
-\label{prop:dal-half-stage-equivalence}
+\begin{proposition}[{\cite[Proposition~9.13]{LupiniDerivationLength2026}}]\label{prop:dal-half-stage-equivalence}
 \uses{def:dal-phantom-length}
 For every countable ordinal $\xi $
 , 
@@ -5117,7 +4771,6 @@ For every countable ordinal $\xi $
 ^{1+\xi }\mathrm{Aut}\left( A\right)\right) \text{.}
 \end{equation*}
 \end{proposition}
-
 \begin{proof}
 \uses{lem:dal-comparison-pointclass, lem:dal-closed-hull-chart}
 The reverse implication is Lemma \ref{lem:dal-comparison-pointclass}.
@@ -5134,9 +4787,7 @@ neighbourhood in $M$. Separability of $M$ therefore expresses $M$
 as a countable union of its translates. Translations preserve the
 canonical topology, so $M\in\boldsymbol{\Sigma}^0_2(Y_\xi)$.
 \end{proof}
-
-\begin{corollary}
-\label{cor:dal-half-level-equivalence}
+\begin{corollary}[{\cite[Corollary~9.14]{LupiniDerivationLength2026}}]\label{cor:dal-half-level-equivalence}
 \uses{def:dal-automorphism-length}
 Let $A$ be a separable unital
 C*-algebra. For every countable ordinal $\alpha$,
@@ -5161,12 +4812,9 @@ relative membership for $\mathrm{Inn}(A)$ in
 $\mathrm{Ph}^{1+\xi}\mathrm{Aut}(A)$, which is exactly the desired
 automorphism-length bound. Only the half-stage threshold is used.
 \end{proof}
-
 Recall the Solecki rank notation from Section \ref{sec:dal-phantom}.
 The local estimates give the following preliminary bounds.
-
-\begin{corollary}
-\label{cor:dal-solecki-ranks}
+\begin{corollary}[{\cite[Corollary~9.15]{LupiniDerivationLength2026}}]\label{cor:dal-solecki-ranks}
 \uses{def:dal-phantom-length}
 For every countable ordinal $\xi $, 
 \begin{equation*}
@@ -5183,7 +4831,6 @@ Consequently,
 .}
 \end{equation*}
 \end{corollary}
-
 \begin{proof}
 \uses{lem:dal-comparison-ordinal, prop:dal-closed-terminal-exponential-ball, lem:dal-metric}
 If $\mathrm{Ph}^{1+\xi }\mathrm{Aut}\left( A\right)=\mathrm{Inn}\left(
@@ -5199,9 +4846,7 @@ so the recursive identity in Lemma \ref{lem:dal-metric} gives $\mathrm{Ph}
 ^{1+\xi +1}\mathrm{Aut}\left( A\right)=\mathrm{Inn}\left( A\right)$. The
 inequalities follow by taking the least such stages.
 \end{proof}
-
-\begin{lemma}[Additive complexity at every stage]
-\label{lem:dal-complexity}
+\begin{lemma}[Additive complexity at every stage {\cite[Lemma~9.16]{LupiniDerivationLength2026}}]\label{lem:dal-complexity}
 \uses{def:dal-phantom-length}
 Let $\beta<\omega_1$ and
 $2\leq\eta<\omega_1$. Put
@@ -5235,11 +4880,8 @@ Finally, both $\boldsymbol{\Pi}^0_\eta$ and
 $D(\boldsymbol{\Pi}^0_\eta)$ are contained in
 $\boldsymbol{\Sigma}^0_{\eta+1}$, proving (2).
 \end{proof}
-
 \subsubsection{Preliminary stagewise bounds}\label{sec:dal-preliminary-stagewise-bounds}
-
-\begin{proposition}
-\label{prop:dal-preliminary-stage-bounds}
+\begin{proposition}[{\cite[Proposition~9.17]{LupiniDerivationLength2026}}]\label{prop:dal-preliminary-stage-bounds}
 \uses{def:dal-phantom-length}
 For every
 countable ordinal $\beta$, put
@@ -5331,9 +4973,7 @@ Finally, when $\beta=0$, the condition $a=0$ says that inner
 derivations are norm-closed. Proposition \ref{prop:dal-klr}
 implies that inner automorphisms are closed in the uniform topology, so $b=0$.
 \end{proof}
-
 \subsubsection{Scalar presentations on the primitive spectrum}\label{sec:dal-scalar-presentations}
-
 We replace the two first phantom spaces by scalar presentations over a
 common compact space. This makes it possible to compare their ranks
 using periodic functions, without requiring an inner principal logarithm
@@ -5360,9 +5000,7 @@ o_X(f)=\frac12\sup_{x\in X}(f^*(x)-f_*(x)),\qquad
 where $U$ ranges over open neighbourhoods. The kernels are respectively
 $C_b(X,\mathbb R)$ and $C(X,\mathbb T)$. Multiplication by a continuous
 circle-valued function leaves $\Omega_X$ unchanged.
-
-\begin{lemma}[Scalar distance]
-\label{lem:dal-scalar-distance}For every bounded real function $f$ and
+\begin{lemma}[Scalar distance {\cite[Lemma~9.18]{LupiniDerivationLength2026}}]\label{lem:dal-scalar-distance}For every bounded real function $f$ and
 every circle-valued function $u$ on $X$,
 \[
 \operatorname{dist}_{\mathcal M}(f1,A_{\mathrm{sa}})=o_X(f),\qquad
@@ -5414,7 +5052,6 @@ in $A$. Its polar unitary $z=a|a|^{-1}$ satisfies
 $\|z-a\|\leq r$, since the singular values of $a$ lie in $[1-r,1+r]$.
 Thus $\|z-u1\|\leq2r$, proving the assertion.
 \end{proof}
-
 Choose a countable base for $X$, and let $\mathcal B$ be the Boolean
 algebra of subsets it generates. Let $\mathcal F$ be the uniform closure
 of the complex Boolean step functions. This is a separable unital
@@ -5425,9 +5062,7 @@ oscillation, and its first-member Boolean partition gives a uniform
 step approximation. The Dauns--Hofmann theorem identifies $\mathcal C1$
 with $ZA$; see \cite[Theorem 3]{ElliottOlesen1974}. In particular
 $A\cap\mathcal F1=\mathcal C1$ inside $\mathcal M$.
-
-\begin{lemma}[Boolean approximation]
-\label{lem:dal-scalar-boolean}For $a=a^*\in A$ and $u\in U(A)$,
+\begin{lemma}[Boolean approximation {\cite[Lemma~9.19]{LupiniDerivationLength2026}}]\label{lem:dal-scalar-boolean}For $a=a^*\in A$ and $u\in U(A)$,
 \[
 \frac12\|\mathrm{ad}(ia)\|\leq
 \operatorname{dist}(a,\mathcal F_{\mathrm{sa}}1)
@@ -5469,9 +5104,7 @@ For $h(x)\ne0$ this follows from
 $|1-|h(x)||\leq\|u_x-h(x)1\|$; for $h(x)=0$ use the diameter bound.
 Letting $\eta$ decrease proves the result.
 \end{proof}
-
-\begin{proposition}[Scalar presentations]
-\label{prop:dal-scalar-presentations}
+\begin{proposition}[Scalar presentations {\cite[Proposition~9.20]{LupiniDerivationLength2026}}]\label{prop:dal-scalar-presentations}
 \uses{def:dal-phantom-length}
 Let $H$ be the completion of
 $\mathcal F_{\mathrm{sa}}/\mathcal C_{\mathrm{sa}}$ for $o_X$, and let
@@ -5531,7 +5164,6 @@ with $U(\mathcal F)/U(\mathcal C)$. Applying Lemma
 \ref{lem:dal-closed-quotient-invariance} to both factors proves the
 second identification and all the asserted preservation statements.
 \end{proof}
-
 We now express these scalar metrics as coboundary metrics. Let $K$ be
 the Stone space of $\mathcal B$. It is compact, metrizable, and
 zero-dimensional, and the uniform step-function identification gives
@@ -5546,9 +5178,7 @@ Each $K_x$ is nonempty and compact. Give $E$ its subspace topology
 and denote its coordinate maps by $s,t:E\to K$. Although $E$ need
 not be closed or locally compact, $C_b(E,\mathbb R)$ is a Banach
 space for the uniform norm.
-
-\begin{lemma}[Oscillation as a coboundary norm]
-\label{lem:dal-scalar-coboundary}
+\begin{lemma}[Oscillation as a coboundary norm {\cite[Lemma~9.21]{LupiniDerivationLength2026}}]\label{lem:dal-scalar-coboundary}
 \uses{prop:dal-scalar-presentations}For $f\in C(K,\mathbb R)$ and
 $u\in C(K,\mathbb T)$ define
 \[
@@ -5590,7 +5220,6 @@ oscillation at every point is equivalent to continuity on $X$, giving
 the kernel assertions. The completion and denominator identifications
 now follow from Proposition \ref{prop:dal-scalar-presentations}.
 \end{proof}
-
 \subsubsection{Integral saturation of scalar coboundaries}
 \label{sec:dal-scalar-integral-saturation}
 
@@ -5602,9 +5231,7 @@ quotient Banach norm
 \]
 and give $M$ its intrinsic quotient topology from $C(K,\mathbb T)$.
 In particular, $\|n\|_\infty\leq2\|n\|_N$ for $n\in N$.
-
-\begin{lemma}[Separable exponential lift]
-\label{lem:dal-scalar-separable-exponential-lift}
+\begin{lemma}[Separable exponential lift {\cite[Lemma~9.22]{LupiniDerivationLength2026}}]\label{lem:dal-scalar-separable-exponential-lift}
 There is a uniformly closed separable additive subgroup
 $F_0\subseteq C_b(E,\mathbb R)$ containing $P$ such that
 \[
@@ -5617,7 +5244,6 @@ is Polish, $N$ is open in $L$ with its original topology, and
 $F_0/L\cong Q/M$ preserves canonical stages and relative Borel
 pointclasses.
 \end{lemma}
-
 \begin{proof}
 \uses{lem:dal-closed-quotient-invariance}
 Exponentiation on $C_b(E,\mathbb R)$ has open image in
@@ -5652,7 +5278,6 @@ intrinsic topology of $M$. The last assertion now follows from
 Lemma \ref{lem:dal-closed-quotient-invariance} applied to
 $\Lambda\subseteq L\subseteq F_0$.
 \end{proof}
-
 For the remainder of this subsection, write
 \[
 H_\gamma/N=\mathrm{Ph}^{\gamma}(P/N).
@@ -5665,9 +5290,7 @@ D_{\gamma,a}=
 V_\gamma=\bigcup_{a>0}D_{\gamma,a},\qquad
 p_\gamma(v)=\inf\{a>0:v\in D_{\gamma,a}\}.
 \]
-
-\begin{lemma}[Successor gauges]
-\label{lem:dal-scalar-successor-gauges}
+\begin{lemma}[Successor gauges {\cite[Lemma~9.23]{LupiniDerivationLength2026}}]\label{lem:dal-scalar-successor-gauges}
 The gauge $p_\gamma$ makes $V_\gamma$ a Banach space continuously
 included in $H_\gamma$, and
 \begin{equation}
@@ -5682,7 +5305,6 @@ $H_{\gamma+1}=N$, there is $C\geq1$ such that
 \|n\|_N\leq C p_\gamma(n)\qquad(n\in N).
 \end{equation}
 \end{lemma}
-
 \begin{proof}
 The canonical real stages are separable Fr\'echet spaces. Every
 continuous seminorm $q$ on $H_\gamma$ satisfies
@@ -5703,9 +5325,7 @@ neighbourhood basis and hence the same topology. When this closure
 is $N$, the Banach open mapping theorem gives
 \eqref{eq:dal-scalar-terminal-gauge-constant}.
 \end{proof}
-
-\begin{lemma}[Periodic calculus]
-\label{lem:dal-scalar-periodic-calculus}
+\begin{lemma}[Periodic calculus {\cite[Lemma~9.24]{LupiniDerivationLength2026}}]\label{lem:dal-scalar-periodic-calculus}
 Let $\phi:\mathbb R\to\mathbb R$ be Lipschitz and $1$-periodic.
 For every countable ordinal $\gamma$ and every integral-valued
 $k\in H_\gamma$,
@@ -5721,7 +5341,6 @@ p_\gamma\bigl(\partial(\phi\circ f)\bigr)
 \leq\operatorname{Lip}(\phi)\,p_\gamma(\partial f-k).
 \end{equation}
 \end{lemma}
-
 \begin{proof}
 \uses{lem:dal-scalar-successor-gauges}
 At stage zero use
@@ -5749,9 +5368,7 @@ convergence assertion at $\gamma+1$. At a countable limit use the
 projective-limit topology. This proves both assertions by
 transfinite induction.
 \end{proof}
-
-\begin{lemma}[Terminal integral separation]
-\label{lem:dal-scalar-terminal-integral-gap}
+\begin{lemma}[Terminal integral separation {\cite[Lemma~9.25]{LupiniDerivationLength2026}}]\label{lem:dal-scalar-terminal-integral-gap}
 \uses{lem:dal-scalar-successor-gauges}
 Suppose $H_{\gamma+1}=N$, and choose $C$ as in
 \eqref{eq:dal-scalar-terminal-gauge-constant}. In the Banach quotient
@@ -5759,7 +5376,6 @@ $V_\gamma/N$, every nonzero class represented by an integral-valued
 element has norm at least $1/(32C)$. In particular the subgroup of
 such classes, and each of its subgroups, is closed.
 \end{lemma}
-
 \begin{proof}
 \uses{lem:dal-scalar-successor-gauges}
 Write $p=p_\gamma$. Suppose that an integral-valued $k\in V_\gamma$
@@ -5796,19 +5412,15 @@ classes have the same gap, so every convergent sequence in any
 subgroup of these classes is eventually constant; each such
 subgroup is therefore closed.
 \end{proof}
-
 Write $S_\gamma/L=\mathrm{Ph}^{\gamma}(F_0/L)$ for the canonical phantom
 subgroups associated with the lift in
 Lemma \ref{lem:dal-scalar-separable-exponential-lift}.
-
-\begin{proposition}[Successor termination under integral saturation]
-\label{prop:dal-scalar-integral-saturation-termination}
+\begin{proposition}[Successor termination under integral saturation {\cite[Proposition~9.26]{LupiniDerivationLength2026}}]\label{prop:dal-scalar-integral-saturation-termination}
 For every countable ordinal $\gamma$,
 \[
 H_{\gamma+1}=N\quad\Longrightarrow\quad S_{\gamma+1}=L.
 \]
 \end{proposition}
-
 \begin{proof}
 \uses{lem:dal-open-denominator-closure, lem:dal-scalar-terminal-integral-gap}
 Suppose $H_{\gamma+1}=N$. Since $N$ is intrinsically open in $L$,
@@ -5834,11 +5446,8 @@ $v+N\in\overline{\mathcal K}=\mathcal K$, whence $v\in L$ and
 $x\in L$. The canonical successor formula proves
 $S_{\gamma+1}=L$.
 \end{proof}
-
 \subsubsection{Equality of lengths and complexities}\label{sec:dal-equality-of-lengths-and-complexities}
-
-\begin{proposition}[Equality of the first-phantom ranks]
-\label{prop:dal-equal-residual-ranks}
+\begin{proposition}[Equality of the first-phantom ranks {\cite[Proposition~9.27]{LupiniDerivationLength2026}}]\label{prop:dal-equal-residual-ranks}
 \uses{def:dal-phantom-length}
 Let $A$ be a separable unital
 C*-algebra. Then
@@ -5866,9 +5475,25 @@ If $r=0$, inner derivations are norm-closed; Proposition
 topology as well,
 and hence $s=0$.
 \end{proof}
-
-\begin{proof}[Proof of Proposition~\ref{prop:la-der-stagewise}]
-\proves{prop:la-der-stagewise}
+\begin{proposition}[LogicArtificialis {\cite[Section~9]{LupiniDerivationLength2026}}]\label{prop:la-der-stagewise}
+\uses{def:la-dynamical-length, def:cc-complexity-class}
+Let $A$ be a separable unital C*-algebra and, for every countable ordinal
+$\beta$, let $X_\beta$ and $Y_\beta$ be the phantom subgroups of index
+$1+\beta$ of the derivations and of the automorphisms of $A$, so that
+$X_0$ and $Y_0$ are the closures of $\operatorname{inn}(A)$ and
+$\operatorname{Inn}(A)$. Then
+\[
+\ell_{\mathrm{Ph}}(X_\beta/\operatorname{inn}(A))
+=\ell_{\mathrm{Ph}}(Y_\beta/\operatorname{Inn}(A)),
+\]
+and for $1\leq\eta<\omega_1$ the subgroup $\operatorname{inn}(A)$ belongs to
+$\boldsymbol\Sigma^0_\eta$, $\boldsymbol\Pi^0_\eta$,
+$\boldsymbol\Pi^0_\eta\cup\boldsymbol\Sigma^0_\eta$ or
+$D(\boldsymbol\Pi^0_\eta)$ in $X_\beta$ if and only if $\operatorname{Inn}(A)$
+belongs to the same class in $Y_\beta$
+\cite[Proposition~9.28]{LupiniDerivationLength2026}.
+\end{proposition}
+\begin{proof}
 \uses{prop:dal-equal-residual-ranks, cor:dal-solecki-ranks, prop:dal-preliminary-stage-bounds, lem:dal-complexity}
 Let $r$ be the common rank from Proposition
 \ref{prop:dal-equal-residual-ranks}. Canonical iteration gives the
@@ -5896,9 +5521,28 @@ additive equivalence in Lemma \ref{lem:dal-complexity}(1) give the same
 exact denominator pointclasses. Consequently all the asserted
 additive, multiplicative, and difference-class memberships agree.
 \end{proof}
-
-\begin{proof}[Proof of Theorem~\ref{thm:la-der-equality}]
-\proves{thm:la-der-equality}
+\emph{Proof summary.} The exponential map from derivations to automorphisms
+is a morphism of groups with a TSI Polish cover, and a local comparison
+theorem for such groups, with stagewise reflection and estimates on closed
+exponential charts, shows that the two phantom lengths can differ only by one
+step at each stage. The first phantom covers are then presented by scalar
+functions on the primitive ideal space, and their metrics are realised as real
+and circle-valued coboundary norms on one compact zero-dimensional space.
+Exponentiation turns the circle-valued denominator into an integral saturation
+of the real one, and a periodic Lipschitz calculus with a uniform estimate of
+integral separation shows that this saturation does not delay termination at a
+successor Solecki rank. Hence the first-phantom ranks agree, and the bounds
+force equality at every stage.
+\begin{theorem}[LogicArtificialis {\cite[Theorem~9.29]{LupiniDerivationLength2026}}]\label{thm:la-der-equality}
+\uses{prop:la-der-stagewise, thm:la-der-unital}
+Let $A$ be a separable unital C*-algebra. If $\ell_{\operatorname{aut}}(A)>0$,
+then $\ell_{\operatorname{Aut}}(A)=\ell_{\operatorname{aut}}(A)$; if
+$\ell_{\operatorname{aut}}(A)=0$, then
+$\ell_{\operatorname{Aut}}(A)\in\{0,\tfrac12\}$. Thus $(0,\tfrac12)$ is the only
+possible unequal pair of lengths, and neither length is a nonzero limit
+ordinal \cite[Theorem~9.29]{LupiniDerivationLength2026}.
+\end{theorem}
+\begin{proof}
 \uses{thm:la-der-unital, def:dal-derivation-length, prop:dal-from-derivations-to-automorphisms, lem:dal-automorphism-shift, prop:la-der-stagewise, prop:dal-preliminary-stage-bounds}
 The zero case is Theorem \ref{thm:la-der-unital}. Suppose the
 derivation length is positive, and put
@@ -5918,9 +5562,15 @@ nonzero limit values of $a$. If the positive common global length
 were a nonzero limit $\lambda$, the exact shift formula would force
 $a=\lambda$, a contradiction.
 \end{proof}
-
-\begin{corollary}
-\label{cor:dal-relative-complexity-ranks}
+\emph{Proof summary.} The case of length zero is
+Theorem~\ref{thm:la-der-unital}. A positive derivation length is one plus the
+phantom length of the first phantom stage of the derivations, the automorphism
+length is then at least one and equal to one plus the corresponding length on
+the automorphism side, and these agree by
+Proposition~\ref{prop:la-der-stagewise}. Nonzero limit values are excluded on
+the derivation side by the classification of Banach spaces with a Polish cover,
+and transfer through the equality.
+\begin{corollary}[{\cite[Corollary~9.30]{LupiniDerivationLength2026}}]\label{cor:dal-relative-complexity-ranks}
 \uses{prop:la-der-stagewise}With the notation of
 Proposition \ref{prop:la-der-stagewise},
 \[
@@ -5940,9 +5590,7 @@ Apply the pointclass equivalences in Proposition
 \ref{prop:la-der-stagewise} and the definition
 of Borel length.
 \end{proof}
-
-\begin{corollary}
-\label{cor:dal-local-coset-comparison}Let $U\subseteq X_\beta$ and
+\begin{corollary}[{\cite[Corollary~9.31]{LupiniDerivationLength2026}}]\label{cor:dal-local-coset-comparison}Let $U\subseteq X_\beta$ and
 $V\subseteq Y_\beta$ be nonempty open sets. For
 $1\leq\eta<\omega_1$ and
 $\Gamma\in\{\boldsymbol{\Sigma}^0_\eta,
@@ -5959,16 +5607,25 @@ The local coset-complexity corollary \cite[Corollary~1]{LupiniErratum2026} ident
 with membership of the denominator in the same pointclass. Apply Proposition
 \ref{prop:la-der-stagewise}.
 \end{proof}
-
-\begin{proof}[Proof of Corollary~\ref{cor:la-der-thresholds}]
-\proves{cor:la-der-thresholds}
+\begin{corollary}[LogicArtificialis {\cite[Corollary~9.32]{LupiniDerivationLength2026}}]\label{cor:la-der-thresholds}
+\uses{thm:la-der-equality}
+For a separable unital C*-algebra $A$ and every countable ordinal $\alpha$,
+$\ell_{\operatorname{aut}}(A)\leq\alpha+\tfrac12$ if and only if
+$\ell_{\operatorname{Aut}}(A)\leq\alpha+\tfrac12$, and
+$\ell_{\operatorname{aut}}(A)\in[\alpha,\alpha+1)$ if and only if
+$\ell_{\operatorname{Aut}}(A)\in[\alpha,\alpha+1)$
+\cite[Corollary~9.32]{LupiniDerivationLength2026}.
+\end{corollary}
+\begin{proof}
 \uses{cor:dal-half-level-equivalence}
 The lengths agree when positive on the derivation side. The only
 possible unequal pair, $(0,1/2)$, satisfies the same bounds and
 belongs to the same interval $[0,1)$. (The first equivalence was already
 obtained, without the equality theorem, in Corollary \ref{cor:dal-half-level-equivalence}.)
 \end{proof}
-
+\emph{Proof summary.} The lengths agree when the derivation length is
+positive, and the only unequal pair, $(0,\tfrac12)$, satisfies the same bounds
+and lies in $[0,1)$.
 \begin{remark}
 \label{rem:dal-comparison-scope}
 \uses{prop:dal-preliminary-stage-bounds, lem:dal-closed-hull-chart}The integral-separation argument
