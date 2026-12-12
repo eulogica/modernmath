@@ -54,10 +54,10 @@ and the other equivalence relations of computability theory have an entry of
 [their own](#sec-computability-relations), and the $\ell^p$
 equivalence relations are realised on [compact spaces](#sec-compact-realisations).
 [A map of Borel reducibility](#sec-reducibility-map) draws the benchmarks together with
-classification problems from algebra, dynamics and geometric group theory. The map of Borel reducibility ends with the proofs
-of the results on quasi-isometry of finitely generated groups that it draws from two papers
-of LogicArtificialis ([](#sec-proofs-qi-isomorphism)
-and [](#sec-proofs-qi-ksigma)).
+classification problems from algebra, dynamics and geometric group theory; the results on
+quasi-isometry of finitely generated groups that it draws from two papers of
+LogicArtificialis are proved in the entry on the classification of finitely generated
+groups ([](#sec-fg-groups-classification)).
 
 These entries rely on the area
 [Topological groups, Lie groups](#sec-about-topological-groups) for Polish
@@ -89,8 +89,6 @@ $G/H$ is the space of left cosets $gH$, as in {cite}`BeckerKechris1996`. In
 [](#sec-polish-subgroups) to [](#sec-operator-ranges), whose results
 come from the paper {cite}`LupiniPolishSubgroupsArXiv2026`, the conventions of
 the paper apply: $\mathbb{N}=\{1,2,\dots\}$ and $\omega=\{0,1,\dots\}$.
-In [](#sec-proofs-qi-isomorphism) and [](#sec-proofs-qi-ksigma) the conventions of
-the papers they reproduce apply, as each of them fixes them in its first subsections.
 
 ```{toctree}
 :maxdepth: 1
