@@ -16,9 +16,7 @@ the bounded real length differs from it only in three low pairs of values, two
 of which cannot occur when the source map is open, in particular for étale
 groupoids and so for the Weyl groupoids of Cartan pairs. For these, once the
 circle length is at least $1$, all the lengths agree with the derivation and
-automorphism lengths of Section~\ref{sec:derivation-automorphism-length}. The preprint has not been
-refereed; its proofs are reproduced in
-Section~\ref{sec:proofs-cohomological-length-groupoids}.
+automorphism lengths of Section~\ref{sec:derivation-automorphism-length}. The preprint has not been refereed; its results are proved below by its arguments.
 
 \begin{definition}[Cohomological length]\label{def:la-cohomological-length}
 \uses{def:groupoid-cohomology, def:la-phantom-length}
@@ -58,295 +56,10 @@ otherwise
 same scale as $\ell^1(G;\mathbb{R})$ (compare Proposition~\ref{prop:la-gcl-first-solecki}).
 \end{definition}
 
-\begin{proposition}[LogicArtificialis \cite{LupiniGroupoidLength2026}]\label{prop:la-gcl-first-solecki}
-\uses{def:la-bounded-cohomological-length, def:cc-solecki-subgroups}
-Let $G$ be a locally compact Polish groupoid with compact unit space. The first
-Solecki subgroup of $B^1(G;\mathbb{R})$ in $Z^1(G;\mathbb{R})$ is the norm closure
-$\operatorname{Ph}^0Z^1_{\mathrm b}(G;\mathbb{R})$ of $B^1(G;\mathbb{R})$ in the
-bounded cocycles, and the first Solecki subgroup of $B^1(G;\mathbb{T})$ in
-$Z^1(G;\mathbb{T})$ is the closure of $B^1(G;\mathbb{T})$ for the uniform metric;
-in both cases the canonical Polish topology is the uniform one. Consequently
-$\operatorname{Ph}^1H^1(G;\mathbb{R})=\operatorname{Ph}^0H^1_{\mathrm b}(G;\mathbb{R})$
-\cite[Proposition~3.3]{LupiniGroupoidLength2026}.
-\end{proposition}
-
-\begin{proof}
-\uses{prop:gcl-first-uniform-solecki-subgroups}
-This is Proposition~\ref{prop:gcl-first-uniform-solecki-subgroups}.
-\end{proof}
-
-\emph{Proof summary.} A bounded cocycle $c$ has the potential $h=(p+q)/2$, where
-$p$ and $q$ are the supremum and the infimum of $c$ on the range fibres: $h$ is
-universally measurable, $\|h\|_\infty\leq\|c\|_\infty/2$ and $c=h\circ r-h\circ s$.
-Integrating $h$ against the measures that represent continuous functionals,
-the Hahn--Banach theorem places $c$ in the compact-open closure of the
-coboundaries of continuous functions of norm at most $\|c\|_\infty/2$. Solecki's
-formula for the first Solecki subgroup then identifies it with the norm closure
-of the coboundaries, and the Lusin--Souslin theorem and the uniqueness of Polish
-group topologies identify the canonical topology with the uniform one. The circle
-case reduces to the real one through the principal argument of cocycles close
-to $1$. The proof is in
-Section~\ref{sec:proofs-cohomological-length-groupoids}.
-
-\begin{theorem}[LogicArtificialis \cite{LupiniGroupoidLength2026}]\label{thm:la-gcl-closed-range}
-\uses{def:la-cohomological-length}
-Let $G$ be a locally compact Polish groupoid with compact unit space $X$, and let
-$I_{\mathbb{R}}$ be the continuous real functions on $X$ that are constant on
-orbits. The following are equivalent
-\cite[Theorem~3.6]{LupiniGroupoidLength2026}:
-\begin{enumerate}
-\item $\ell^1(G;\mathbb{R})=0$, that is, $B^1(G;\mathbb{R})$ is closed in
-  $Z^1(G;\mathbb{R})$;
-\item there are a compact set $K\subseteq G$ and a constant $C>0$ such that
-  $\inf_{a\in I_{\mathbb{R}}}\|f-a\|_\infty\leq
-  C\sup_{\gamma\in K}|f(r(\gamma))-f(s(\gamma))|$ for every $f\in C(X,\mathbb{R})$;
-\item $\ell^1(G;\mathbb{T})=0$, that is, $B^1(G;\mathbb{T})$ is closed in
-  $Z^1(G;\mathbb{T})$.
-\end{enumerate}
-\end{theorem}
-
-\begin{proof}
-\uses{thm:gcl-compact-open-real-closed-range}
-This is Theorem~\ref{thm:gcl-compact-open-real-closed-range}; the projection
-$\pi_{\mathrm c}$ fixes every value at most $1$, so the projected and the
-unprojected lengths vanish together.
-\end{proof}
-
-\emph{Proof summary.} If the real coboundaries are closed, the open mapping theorem
-applied to $f\mapsto f\circ r-f\circ s$ on $C(X,\mathbb{R})/I_{\mathbb{R}}$ gives
-the inequality in (2), and conversely the inequality turns a compact-open
-convergent sequence of coboundaries into a uniformly convergent sequence of
-potentials. For the circle, the inequality lets one correct the potentials by
-invariant functions so that they converge uniformly; conversely, if (2) failed,
-exponentiating suitable small real functions would contradict the continuity of
-the inverse of the quotient map onto the closed group $B^1(G;\mathbb{T})$. The
-proof is in Section~\ref{sec:proofs-cohomological-length-groupoids}.
-
-\begin{proposition}[LogicArtificialis \cite{LupiniGroupoidLength2026}]\label{prop:la-gcl-zero-half}
-\uses{def:la-bounded-cohomological-length, thm:la-gcl-closed-range}
-Let $G$ be a locally compact Polish groupoid with compact unit space. The
-following are equivalent \cite[Proposition~3.23]{LupiniGroupoidLength2026}:
-\begin{enumerate}
-\item $H^1_{\mathrm b}(G;\mathbb{R})=0$, that is, $\ell^1_{\mathrm b}(G;\mathbb{R})=0$;
-\item $B^1(G;\mathbb{R})$ is an $F_\sigma$ subset of $Z^1(G;\mathbb{R})$, that is,
-  $\ell^1(G;\mathbb{R})\leq\tfrac12$;
-\item $B^1(G;\mathbb{T})$ is an $F_\sigma$ subset of $Z^1(G;\mathbb{T})$, that is,
-  $\ell^1(G;\mathbb{T})\leq\tfrac12$.
-\end{enumerate}
-When they hold, $\ell^1(G;\mathbb{R})=\ell^1(G;\mathbb{T})\in\{0,\tfrac12\}$; when
-they fail, both lengths are at least $\tfrac12+\varepsilon$.
-\end{proposition}
-
-\begin{proof}
-\uses{prop:gcl-value-zero-half-equivalence}
-This is Proposition~\ref{prop:gcl-value-zero-half-equivalence}, in which the
-projection $\pi_{\mathrm c}$ fixes every value involved.
-\end{proof}
-
-\emph{Proof summary.} If every bounded cocycle is a coboundary, $B^1(G;\mathbb{R})$
-is the union of the compact-open closed sets of cocycles of norm at most $n$, and
-exponentiation is a homeomorphism from a small closed ball onto a closed set of
-circle cocycles, so both coboundary groups are $F_\sigma$. Conversely, the Baire
-category theorem gives a closed identity neighbourhood of the coboundaries; the
-approximation of Proposition~\ref{prop:la-gcl-first-solecki} then puts $e^{itc}$
-among the circle coboundaries for uncountably many $t$, for every bounded cocycle
-$c$, and a radial rigidity lemma gives that $c$ is a coboundary. Equality at $0$
-is Theorem~\ref{thm:la-gcl-closed-range}. The proof is in
-Section~\ref{sec:proofs-cohomological-length-groupoids}.
-
-\begin{theorem}[LogicArtificialis \cite{LupiniGroupoidLength2026}]\label{thm:la-gcl-coefficients}
-\uses{prop:la-gcl-first-solecki, prop:la-gcl-zero-half, def:cc-fractional-classes}
-Let $G$ be a locally compact Polish groupoid with compact unit space, and give the
-cocycle groups $E=Z^1(G;\mathbb{R})$ and $F=Z^1(G;\mathbb{T})$ the compact-open
-topology. For every $2\leq\eta<\omega_1$, $B^1(G;\mathbb{R})$ is
-$\boldsymbol{\Sigma}^0_\eta$ in $E$ if and only if $B^1(G;\mathbb{T})$ is
-$\boldsymbol{\Sigma}^0_\eta$ in $F$. Consequently
-$\ell^1(G;\mathbb{R})=\ell^1(G;\mathbb{T})$ in $\omega_1^{\mathrm{Ph}}$
-\cite[Theorem~4.1]{LupiniGroupoidLength2026}.
-\end{theorem}
-
-\emph{Proof summary.} On the closed set of bounded cocycles of norm at most $a<\pi$,
-exponentiation $c\mapsto e^{ic}$ is a homeomorphism onto a closed set of circle
-cocycles whose image of the real coboundaries contains an identity neighbourhood
-of the circle coboundaries; countably many translates give the forward
-implication. For the converse, a real cocycle $c$ with $e^{itc}$ a circle
-coboundary for uncountably many $t$ is a coboundary, and the category quantifier
-transfers the Borel class back. The equality of the lengths is first proved up to
-the projection that identifies $\sigma+\tfrac12-\varepsilon$ with
-$\sigma+\tfrac12$ for successors $\sigma$, from a stagewise comparison of the
-canonical filtrations under exponentiation; the additive equivalence then
-separates the two values in each identified pair. The proof is in
-Section~\ref{sec:proofs-cohomological-length-groupoids}.
-
-\begin{theorem}[LogicArtificialis \cite{LupiniGroupoidLength2026}]\label{thm:la-gcl-open-source}
-\uses{def:la-bounded-cohomological-length, def:topological-groupoid}
-Let $G$ be a locally compact Polish groupoid with compact unit space and open
-source map. If $H^1_{\mathrm b}(G;\mathbb{R})\neq0$, then neither
-$B^1(G;\mathbb{R})$ nor $B^1(G;\mathbb{T})$ is $\boldsymbol{\Sigma}^0_3$ in the
-corresponding cocycle group. In particular $\ell^1(G;\mathbb{R})\geq1$ and
-$\ell^1(G;\mathbb{T})\geq1$. No assumption of effectiveness, étaleness or a Haar
-system is needed \cite[Theorem~3.42]{LupiniGroupoidLength2026}.
-\end{theorem}
-
-\begin{proof}
-\uses{thm:gcl-open-source-exclusion}
-This is Theorem~\ref{thm:gcl-open-source-exclusion}; since $\pi_{\mathrm c}$ is
-monotone and fixes $1$, a projected length is at least $1$ exactly when the
-length is.
-\end{proof}
-
-\emph{Proof summary.} If $H^1_{\mathrm b}(G;\mathbb{R})\neq0$, the bounded map
-$f\mapsto f\circ r-f\circ s$ into the bounded cocycles is not onto, which gives a
-bounded cocycle $c$ at positive distance from the coboundaries of functions in the
-unit ball. Openness of the source map makes the potential
-$p(x)=\sup_{r(\gamma)=x}c(\gamma)$ lower semicontinuous, hence an increasing limit
-of continuous functions. Disjoint positive blocks of these approximations,
-selected with Rosenthal's disjointness lemma, give a map $T$ from the bounded real
-sequences to the cocycles that sends the null sequences to coboundaries and is
-bounded below. If the coboundaries were $\boldsymbol{\Sigma}^0_3$, the Baire
-category theorem on a product cube would make a norm-separable set comeager,
-which is impossible. The proof is in
-Section~\ref{sec:proofs-cohomological-length-groupoids}.
-
-\begin{theorem}[LogicArtificialis \cite{LupiniGroupoidLength2026}]\label{thm:la-gcl-value-pairs}
-\uses{thm:la-gcl-coefficients, thm:la-gcl-open-source, prop:la-gcl-zero-half}
-Let $G$ be a locally compact Polish groupoid with compact unit space, and put
-$\rho=\ell^1_{\mathrm b}(G;\mathbb{R})$ and $\tau=\ell^1(G;\mathbb{T})$, which
-equals $\ell^1(G;\mathbb{R})$. The only possible pairs $(\rho,\tau)$ with
-$\rho\neq\tau$ are
-\[
-(0,\tfrac12),\qquad(1,\tfrac12+\varepsilon),\qquad(\tfrac32,\tfrac32-\varepsilon).
-\]
-The first is realized (see also Example~\ref{ex:la-gcl-rotation}); the second and the third
-are excluded when the source map is open, so that for groupoids with open source
-map $\rho>0$ implies $\rho=\tau$, and $\rho=0$ implies $\tau\in\{0,\tfrac12\}$.
-Neither $\rho$ nor $\tau$ is a nonzero limit ordinal
-\cite[Theorem~4.3]{LupiniGroupoidLength2026}.
-\end{theorem}
-
-\emph{Proof summary.} Write $Y$ for the norm closure of the real coboundaries in
-the bounded cocycles, so that $\rho=1+b$ with $b=\ell_{\mathrm{Ph}}(Y/B^1(G;\mathbb{R}))$
-when $H^1_{\mathrm b}(G;\mathbb{R})\neq0$. If $H^1_{\mathrm b}(G;\mathbb{R})=0$,
-Proposition~\ref{prop:la-gcl-zero-half} gives $\tau\in\{0,\tfrac12\}$. If $b=0$,
-the real coboundaries are closed in $Y$, which forces $\tau\in\{\tfrac12+\varepsilon,1\}$.
-If $b>0$, a first-stage shift lemma for the uniform topology of $Y$ gives
-$\tau=1+b=\rho$, except possibly for the pair $(\tfrac32,\tfrac32-\varepsilon)$.
-In the two exceptional pairs above $0$ the coboundaries are
-$\boldsymbol{\Sigma}^0_3$, which Theorem~\ref{thm:la-gcl-open-source} excludes for
-an open source map. A lemma on the bounded residual excludes nonzero limit
-values. The proof is in Section~\ref{sec:proofs-cohomological-length-groupoids}.
-
-\begin{example}[LogicArtificialis \cite{LupiniGroupoidLength2026}]\label{ex:la-gcl-rotation}
-\uses{thm:la-gcl-value-pairs, thm:la-gcl-closed-range, thm:gottschalk-hedlund, thm:renault-bounded-cocycles, ex:cohomological-equation}
-Let $\vartheta$ be irrational, let $T$ be the rotation of the circle $X=\mathbb{T}$ by
-$e^{2\pi i\vartheta}$ and let $G=X\rtimes_T\mathbb{Z}$. Then
-$\ell^1_{\mathrm b}(G;\mathbb{R})=0$ and
-$\ell^1(G;\mathbb{R})=\ell^1(G;\mathbb{T})=\tfrac12$, which realizes the pair
-$(0,\tfrac12)$ \cite[Example~3.24]{LupiniGroupoidLength2026}. Indeed $G$ is
-minimal, so every bounded continuous real cocycle is a coboundary
-(Theorems~\ref{thm:gottschalk-hedlund} and~\ref{thm:renault-bounded-cocycles}),
-while condition~(2) of Theorem~\ref{thm:la-gcl-closed-range} fails for the
-functions $z\mapsto\operatorname{Re}(z^{n_k})$, where the $n_k$ are the
-denominators of the continued fraction convergents of $\vartheta$.
-\end{example}
-
-\begin{proof}
-\uses{ex:gcl-best-irrational-rotation}
-This is Example~\ref{ex:gcl-best-irrational-rotation}; the projected values
-$0$ and $\tfrac12$ found there are the lengths themselves.
-\end{proof}
-
-\begin{example}[LogicArtificialis \cite{LupiniGroupoidLength2026}]\label{ex:la-gcl-nonopen}
-\uses{thm:la-gcl-open-source}
-Let $X=\{0\}\cup\{1/n:n\geq1\}$, and give the pair groupoid $X\times X$ the
-topology in which the units $\{(x,x):x\in X\}$ keep the topology of $X$ and every
-other arrow is isolated. This is a principal, hence effective, locally compact
-Polish groupoid whose source map is not open, and the potential
-$p(x)=\sup_{r(\gamma)=x}c(\gamma)$ of the bounded cocycle $c(x,y)=h(x)-h(y)$, with
-$h(0)=0$ and $h(1/n)=(-1)^n$, is not lower semicontinuous. Here
-$(\ell^1_{\mathrm b}(G;\mathbb{R}),\ell^1(G;\mathbb{T}))=(1,1)$
-\cite[Example~3.43]{LupiniGroupoidLength2026}.
-\end{example}
-
-\begin{proof}
-\uses{ex:gcl-nonopen-source-effective}
-This is Example~\ref{ex:gcl-nonopen-source-effective}.
-\end{proof}
-
-\begin{corollary}[LogicArtificialis \cite{LupiniGroupoidLength2026}]\label{cor:la-gcl-cartan}
-\uses{thm:la-gcl-value-pairs, prop:effective-topologically-principal, def:la-dynamical-length}
-Let $A$ be a separable unital C*-algebra, let $D$ be a Cartan subalgebra of $A$
-\cite[Definition~5.1]{Renault2008}, and let $G$ be the Weyl groupoid of the pair
-$(A,D)$ \cite[Definition~4.11]{Renault2008}. Then $G$ is a second countable,
-locally compact Hausdorff, topologically principal étale groupoid
-\cite[Theorem~5.9]{Renault2008}, whose unit space, the spectrum of $D$, is compact
-because $D$ contains the unit of $A$; so the conclusions of
-Theorem~\ref{thm:la-gcl-value-pairs} for open source maps hold. If moreover
-$\ell^1(G;\mathbb{T})\geq1$, equivalently $\ell^1_{\mathrm b}(G;\mathbb{R})>0$, then
-\[
-\ell^1_{\mathrm b}(G;\mathbb{R})=\ell^1(G;\mathbb{R})=\ell^1(G;\mathbb{T})
-=\ell_{\mathrm{aut}}(A)=\ell_{\mathrm{Aut}}(A),
-\]
-and these also equal the setwise relative automorphism length
-$\ell_{\mathrm{Aut}}(A|D)$ of \cite[Section~2]{LupiniCartanLength2026}. In
-particular the pair $(\ell^1_{\mathrm b}(G;\mathbb{R}),\ell^1(G;\mathbb{T}))
-=(1,\tfrac12+\varepsilon)$ never occurs for a separable unital Cartan pair
-\cite[Corollary~4.6]{LupiniGroupoidLength2026}.
-\end{corollary}
-
-\begin{proof}
-\uses{cor:gcl-open-source-cartan-value-pairs, thm:la-gcl-value-pairs}
-The groupoid assertions are those of Theorem~\ref{thm:la-gcl-value-pairs} for groupoids
-with open source map, and the rest is
-Corollary~\ref{cor:gcl-open-source-cartan-value-pairs}.
-\end{proof}
-
-\emph{Proof summary.} By Renault's reconstruction theorem $(A,D)$ is the reduced
-C*-algebra of a twist over its Weyl groupoid, with $D$ the functions on the unit
-space; the groupoid is étale, so its source map is open, and its unit space is
-compact because $D$ is unital. Being Hausdorff and topologically principal, it is
-effective (Proposition~\ref{prop:effective-topologically-principal}). The
-groupoid assertions are Theorem~\ref{thm:la-gcl-value-pairs}, and the
-operator-algebraic equalities follow from the comparison of cohomological,
-derivation and automorphism lengths in \cite[Theorem~4.1(4)]{LupiniCartanLength2026}
-together with Theorem~\ref{thm:la-gcl-coefficients}. The proof is in
-Section~\ref{sec:proofs-cohomological-length-groupoids}.
-
-\begin{remark}[The two exceptional pairs]\label{rem:la-gcl-open-problems}
-\uses{thm:la-gcl-value-pairs, thm:la-dlc-exceptional-pair, cor:la-dlc-no-lower-pair}
-The preprint asks whether a locally compact Polish groupoid with compact unit
-space realizes either of the pairs
-$(\ell^1_{\mathrm b}(G;\mathbb{R}),\ell^1(G;\mathbb{T}))=(1,\tfrac12+\varepsilon)$
-or $(\tfrac32,\tfrac32-\varepsilon)$; by Theorem~\ref{thm:la-gcl-open-source} such a
-groupoid would have a source map that is not open
-\cite[Question~3.44 and Problem~4.8]{LupiniGroupoidLength2026}. A later preprint
-of LogicArtificialis answers both questions: the first pair is realized by a
-principal groupoid on the circle whose source map is not open
-(Theorem~\ref{thm:la-dlc-exceptional-pair}), and the second pair never occurs
-(Corollary~\ref{cor:la-dlc-no-lower-pair}).
-\end{remark}
-
-\subsection{Proofs: cohomological length of groupoids}\label{sec:proofs-cohomological-length-groupoids}
-
-This subsection and the three that follow reproduce, from the preprint of
-LogicArtificialis \cite{LupiniGroupoidLength2026} in its version of 10 September 2026,
-the proofs of the results stated above. The text is that of the preprint, with British
-spelling: its sections appear as subsections, its macros are expanded and its labels
-renamed, and its introduction, which contains no statements, is left out. The preprint
-has not been refereed. Each result stated above is proved under its statement, from
-those of the preprint. Two results of the preprint are the results stated above as
-Theorems~\ref{thm:la-gcl-coefficients} and~\ref{thm:la-gcl-value-pairs}; they are not
-stated again, and the proofs that the preprint gives of them are their proofs. As the
-encyclopaedia requires every result to be proved or sourced, the sources of
-Lemmas~\ref{lem:gcl-phantom-vs-delta} and~\ref{lem:gcl-airo2}, which the preprint names
-in its text, are named in their headers.
-
 \subsection{Background notions}
-
 \label{sec:gcl-phantom-groups}
 
 \subsubsection{Groups with a Polish cover}\label{sec:gcl-groups-with-a-polish-cover}
-
 
 We use the phantom scale of
 \cite[Sections~2.1--2.3, Definition~2.2]{LupiniDerivationLength2026}
@@ -465,7 +178,7 @@ countable successor ordinal $\alpha $, phantom length $\alpha +\tfrac{1}{2}
 base no collapse occurs.
 \end{lemma}
 
-\begin{definition}
+\begin{definition}[{\cite[Definition~2.2]{LupiniGroupoidLength2026}}]
 \label{def:gcl-airomorphism} Let $E/N$ and $F/M$ be homogeneous spaces
 with Polish covers. A pointed map $f:E/N\rightarrow F/M$ is \emph{
 Borel-definable} if it admits a Borel lift $\varphi :E\rightarrow F$, that
@@ -510,7 +223,6 @@ bijective group homomorphism then $\ell _{\mathrm{Ph}}\left( E/N\right)
 =\ell _{\mathrm{Ph}}\left( F/M\right) $.
 \end{enumerate}
 \end{lemma}
-
 
 Canonical iteration gives the threshold rule
 \[
@@ -587,7 +299,6 @@ compact open bisections. For a locally compact Polish groupoid $G$, we give $
 automorphisms and their inverses.
 
 \subsection{Cohomology}
-
 \label{sec:gcl-cohomology}
 
 Throughout this section, write 
@@ -597,7 +308,6 @@ Throughout this section, write
 \end{equation*}
 
 \subsubsection{Continuous cohomology}
-
 \label{sec:gcl-cohomological} Let $G$ be a topological groupoid and let $M$
 be a topological abelian group, regarded for now as a trivial $G$-module,
 and use additive notation. The continuous $n $-cochains are 
@@ -674,15 +384,8 @@ H^{n}(G;M)=Z^{n}(G;M)/B^{n}(G;M)  \label{eq:gcl-cohomology-polish-cover}
 \end{equation}
 is canonically a group with a Polish cover in the sense of Section~\ref{sec:gcl-phantom-groups}. More generally, the same argument applies to any
 cochain complex of Polish groups with continuous homomorphisms as coboundary
-maps. We can thus consider the following:
-
-\begin{definition}
-\label{def:gcl-cohomological-length}Let $G$ be a locally compact Polish
-groupoid, and let $M$ be a Polish abelian group. The \emph{cohomological
-length} $\ell ^{n}(G;M) \in \omega _{1}^{\mathrm{Ph}}$ of $G$ in degree $n$
-with coefficients in $M$ is the phantom length of the group with a Polish
-cover $H^{n}(G;M) $.
-\end{definition}
+maps. The phantom length of \eqref{eq:gcl-cohomology-polish-cover} is the cohomological
+length $\ell^n(G;M)$ of Definition~\ref{def:la-cohomological-length}.
 
 \paragraph{Related cohomology and homology theories.}
 
@@ -710,7 +413,6 @@ but should not be identified with, the continuous cohomology groups used
 here.
 
 \subsubsection{Real coefficients and closed-range criteria}
-
 \label{sec:gcl-real-closed-range}
 
 Let us consider the cohomology $H^{n}(G;\mathbb{R}) $ for some locally
@@ -744,26 +446,11 @@ complex. Furthermore, by definition, $\operatorname{Ph}^{0}Z_{\mathrm{b}}^{1}(G;
 \end{equation*}
 Notice that, since $C(G^{(0)},\mathbb{R}) $ is separable, the same holds for 
 $\operatorname{Ph}^{0}Z_{\mathrm{b}}^{1}(G;\mathbb{R}) $. Thus, $\operatorname{Ph}^{0}H_{
-\mathrm{b}}^{1}(G;\mathbb{R}) $ is a space with a separable Banach cover. We
-thus define:
+\mathrm{b}}^{1}(G;\mathbb{R}) $ is a space with a separable Banach cover, which
+Definition~\ref{def:la-bounded-cohomological-length} uses to define the bounded-real cohomological length.
 
-\begin{definition}
-\label{def:gcl-bounded-cohomological-length}Let $G$ be a locally compact Polish
-groupoid with compact unit space. The \emph{bounded-real cohomological length
-} $\ell _{\mathrm{b}}^{1}(G;\mathbb{R}) \in \omega _{1}^{\mathrm{Ph}}$ of $G$
-in degree $1$ with coefficients in $\mathbb{R}$ is defined to be
-\begin{equation}\label{eq:gcl-bounded-cohomological-length-normalization}
-\ell _{\mathrm{b}}^{1}(G;\mathbb{R}):=
-\begin{cases}
-0, & H_{\mathrm{b}}^{1}(G;\mathbb{R})=0, \\ 
-1+\ell _{\mathrm{Ph}}\bigl(\operatorname{Ph}^{0}H_{\mathrm{b}}^{1}(G;\mathbb{R}) 
-\bigr), & H_{\mathrm{b}}^{1}(G;\mathbb{R})\neq 0.
-\end{cases}
-\end{equation}
-\end{definition}
-
-The normalisation in \eqref{eq:gcl-bounded-cohomological-length-normalization}
-is shifted by one with respect to the recipe of Definition~\ref{def:gcl-cohomological-length}: the bounded-real length is \emph{not} the
+The normalisation in Definition~\ref{def:la-bounded-cohomological-length}
+is shifted by one with respect to the recipe of Definition~\ref{def:la-cohomological-length}: the bounded-real length is \emph{not} the
 phantom length of $H_{\mathrm{b}}^{1}(G;\mathbb{R})$, and it takes values in 
 $\{0\}\cup \{p\in \omega _{1}^{\mathrm{Ph}}:p\geq 1\}$. By the
 order-isomorphism observation in the proof of Lemma~\ref{lem:gcl-uniform-shift},
@@ -773,7 +460,7 @@ scale as $\ell ^{1}(G;\mathbb{R})$; see Proposition~\ref{prop:gcl-first-uniform-
 and Corollary~\ref{cor:gcl-bounded}. One can relate the bounded-real
 cohomological length to the unbounded-real cohomological length as follows:
 
-\begin{proposition}[First uniform Solecki subgroups]
+\begin{proposition}[First uniform Solecki subgroups {\cite[Proposition~3.3]{LupiniGroupoidLength2026}}]
 \label{prop:gcl-first-uniform-solecki-subgroups}Let $G$ be a
 locally compact Polish groupoid with
 compact unit space $G^{(0)}$. Then 
@@ -964,8 +651,37 @@ not identify the first Solecki subspace with the compact-open closure of the
 coboundaries.
 \end{remark}
 
+\begin{proposition}[LogicArtificialis {\cite[Proposition~3.3]{LupiniGroupoidLength2026}}]\label{prop:la-gcl-first-solecki}
+\uses{def:la-bounded-cohomological-length, def:cc-solecki-subgroups}
+Let $G$ be a locally compact Polish groupoid with compact unit space. The first
+Solecki subgroup of $B^1(G;\mathbb{R})$ in $Z^1(G;\mathbb{R})$ is the norm closure
+$\operatorname{Ph}^0Z^1_{\mathrm b}(G;\mathbb{R})$ of $B^1(G;\mathbb{R})$ in the
+bounded cocycles, and the first Solecki subgroup of $B^1(G;\mathbb{T})$ in
+$Z^1(G;\mathbb{T})$ is the closure of $B^1(G;\mathbb{T})$ for the uniform metric;
+in both cases the canonical Polish topology is the uniform one. Consequently
+$\operatorname{Ph}^1H^1(G;\mathbb{R})=\operatorname{Ph}^0H^1_{\mathrm b}(G;\mathbb{R})$
+\cite[Proposition~3.3]{LupiniGroupoidLength2026}.
+\end{proposition}
+
+\begin{proof}
+\uses{prop:gcl-first-uniform-solecki-subgroups}
+This is Proposition~\ref{prop:gcl-first-uniform-solecki-subgroups}.
+\end{proof}
+
+\emph{Proof summary.} A bounded cocycle $c$ has the potential $h=(p+q)/2$, where
+$p$ and $q$ are the supremum and the infimum of $c$ on the range fibres: $h$ is
+universally measurable, $\|h\|_\infty\leq\|c\|_\infty/2$ and $c=h\circ r-h\circ s$.
+Integrating $h$ against the measures that represent continuous functionals,
+the Hahn--Banach theorem places $c$ in the compact-open closure of the
+coboundaries of continuous functions of norm at most $\|c\|_\infty/2$. Solecki's
+formula for the first Solecki subgroup then identifies it with the norm closure
+of the coboundaries, and the Lusin--Souslin theorem and the uniqueness of Polish
+group topologies identify the canonical topology with the uniform one. The circle
+case reduces to the real one through the principal argument of cocycles close
+to $1$.
 
 \paragraph{Projected comparison as an intermediate step.}
+
 Until the end of this section, a bar on a length means that the
 projection $\pi_{\mathrm c}$ has been applied. In particular,
 $\overline{\ell}^1=\pi_{\mathrm c}\circ\ell^1$ and
@@ -974,7 +690,7 @@ $\overline{\ell}_{\mathrm b}^1=\pi_{\mathrm c}\circ\ell_{\mathrm b}^1$.
 As a consequence of Proposition~\ref{prop:gcl-first-uniform-solecki-subgroups}, one has the
 following comparison with unbounded-real cohomology.
 
-\begin{corollary}
+\begin{corollary}[{\cite[Corollary~3.5]{LupiniGroupoidLength2026}}]
 \label{cor:gcl-bounded}Let $G$ be a locally compact Polish groupoid with
 compact unit space $G^{(0)}$. Then 
 \begin{equation*}
@@ -1021,9 +737,9 @@ equivalent. This is the additional input that determines the unbounded-real
 coordinate in the zero-circle case; the corresponding statement at length $
 \tfrac{1}{2}$ is Proposition~\ref{prop:gcl-value-zero-half-equivalence} below.
 
-\begin{theorem}
+\begin{theorem}[{\cite[Theorem~3.6]{LupiniGroupoidLength2026}}]
 \label{thm:gcl-compact-open-real-closed-range} Let $G$ be a locally compact
-\uses{def:gcl-cohomological-length}
+\uses{def:la-cohomological-length}
 Polish groupoid with compact unit space $X=G^{(0)}$. The following are
 equivalent.
 
@@ -1165,7 +881,40 @@ distance from $tf_{n}$ to $I_{\mathbb{R}}$ is the positive constant $t$.
 Thus (3)$\Rightarrow $(2).
 \end{proof}
 
-\begin{theorem}[Proper-groupoid averaging]
+\begin{theorem}[LogicArtificialis {\cite[Theorem~3.6]{LupiniGroupoidLength2026}}]\label{thm:la-gcl-closed-range}
+\uses{def:la-cohomological-length}
+Let $G$ be a locally compact Polish groupoid with compact unit space $X$, and let
+$I_{\mathbb{R}}$ be the continuous real functions on $X$ that are constant on
+orbits. The following are equivalent
+\cite[Theorem~3.6]{LupiniGroupoidLength2026}:
+\begin{enumerate}
+\item $\ell^1(G;\mathbb{R})=0$, that is, $B^1(G;\mathbb{R})$ is closed in
+  $Z^1(G;\mathbb{R})$;
+\item there are a compact set $K\subseteq G$ and a constant $C>0$ such that
+  $\inf_{a\in I_{\mathbb{R}}}\|f-a\|_\infty\leq
+  C\sup_{\gamma\in K}|f(r(\gamma))-f(s(\gamma))|$ for every $f\in C(X,\mathbb{R})$;
+\item $\ell^1(G;\mathbb{T})=0$, that is, $B^1(G;\mathbb{T})$ is closed in
+  $Z^1(G;\mathbb{T})$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{thm:gcl-compact-open-real-closed-range}
+This is Theorem~\ref{thm:gcl-compact-open-real-closed-range}; the projection
+$\pi_{\mathrm c}$ fixes every value at most $1$, so the projected and the
+unprojected lengths vanish together.
+\end{proof}
+
+\emph{Proof summary.} If the real coboundaries are closed, the open mapping theorem
+applied to $f\mapsto f\circ r-f\circ s$ on $C(X,\mathbb{R})/I_{\mathbb{R}}$ gives
+the inequality in (2), and conversely the inequality turns a compact-open
+convergent sequence of coboundaries into a uniformly convergent sequence of
+potentials. For the circle, the inequality lets one correct the potentials by
+invariant functions so that they converge uniformly; conversely, if (2) failed,
+exponentiating suitable small real functions would contradict the continuity of
+the inverse of the quotient map onto the closed group $B^1(G;\mathbb{T})$.
+
+\begin{theorem}[Proper-groupoid averaging {\cite[Theorem~3.7]{LupiniGroupoidLength2026}}]
 \label{thm:gcl-proper-haar-averaging} Let $G$ be a locally compact Polish proper
 groupoid with a continuous Haar system. Then 
 \begin{equation}
@@ -1239,7 +988,6 @@ H^{1}(G;\mathbb{T})$ is countable.
 \end{proof}
 
 \subsubsection{Vanishing-at-the-boundary cohomology}
-
 \label{sec:gcl-vanishing-at-the-boundary}
 
 Let $G$ be a topological groupoid. For $Y\subseteq G^{(0)}$, write $
@@ -1288,7 +1036,6 @@ Polish cover, with covering group $Z_{0}^{n}$ and Polish normal subgroup $
 B_{0}^{n}$.
 
 \subsubsection{The sequence of an invariant open set}
-
 \label{sec:gcl-exact-sequence} Let $G$ be a locally compact Polish groupoid,
 let $U\subseteq G^{(0)}$ be invariant and open, and let $F=G^{(0)}
 \smallsetminus U$, which is invariant and closed. Since $U$ and $F$ are
@@ -1299,7 +1046,7 @@ G=G|_{U}\sqcup G|_{F}
 as sets, with $G|_{U}$ open and $G|_{F}$ closed in $G$. We use the groups
 from Subsection~\ref{sec:gcl-vanishing-at-the-boundary}.
 
-\begin{proposition}
+\begin{proposition}[{\cite[Proposition~3.8]{LupiniGroupoidLength2026}}]
 \label{prop:gcl-boundary-long-exact-sequence} Let $V$ be a separable Fr\'{e}chet
 space with trivial $G $-action. There is a long exact sequence of groups
 with a Polish cover
@@ -1384,7 +1131,6 @@ Thus every arrow in the long exact sequence is an airomorphism.
 \end{proof}
 
 \subsubsection{\v{C}ech cohomology and circle-valued functions}
-
 \label{sec:gcl-cech-cohomology}We recall the small part of \v{C}ech
 cohomology used below. Let $K$ be a compact metrizable space and let $M$ be
 an abelian group. For a finite open cover $\mathfrak{U}$ of $K$, let $N(
@@ -1566,7 +1312,7 @@ with coefficients in the simplicial sheaf of germs of continuous $M$-valued
 functions. We continue to reserve $H^n(G;M)$ for the continuous-bar
 cohomology of Subsection~\ref{sec:gcl-cohomological}.
 
-\begin{proposition}[Mixed Tu--Bockstein exactness]
+\begin{proposition}[Mixed Tu--Bockstein exactness {\cite[Proposition~3.11]{LupiniGroupoidLength2026}}]
 \label{prop:gcl-six-tu-mixed-bockstein} Let $G$ be a locally compact Polish
 groupoid, and put $X=G^{(0)}$. There are natural maps for which 
 \begin{equation}\label{eq:gcl-six-tu-mixed-bockstein}
@@ -1655,9 +1401,9 @@ trivial, so naturality of the Bockstein gives
 \eqref{eq:gcl-six-tu-bockstein-trivial-bundle-kernel}.
 \end{proof}
 
-\begin{corollary}[Algebraic and covered exponentiation criteria]
+\begin{corollary}[Algebraic and covered exponentiation criteria {\cite[Corollary~3.12]{LupiniGroupoidLength2026}}]
 \label{cor:gcl-six-tu-exponentiation-criteria}
-\uses{prop:gcl-six-tu-mixed-bockstein, lem:gcl-airo2, thm:la-gcl-coefficients, def:gcl-cohomological-length} Under the hypotheses of
+\uses{prop:gcl-six-tu-mixed-bockstein, lem:gcl-airo2, thm:la-gcl-coefficients, def:la-cohomological-length} Under the hypotheses of
 Proposition~\ref{prop:gcl-six-tu-mixed-bockstein}, exponentiation 
 \begin{equation*}
 \exp_*:H^1(G;\mathbb{R})\longrightarrow H^1(G;\mathbb{T})
@@ -1799,7 +1545,7 @@ intrinsically close to the identity in $B^{1}(G;\mathbb{T})$.
 The next lemma supplies the radial rigidity used in the real--circle
 comparison. Its proof is elementary and does not use effectiveness.
 
-\begin{lemma}[Radial rigidity]
+\begin{lemma}[Radial rigidity {\cite[Lemma~3.14]{LupiniGroupoidLength2026}}]
 \label{lem:gcl-groupoid-radial-rigidity}Let $c\in Z_{\mathrm{b}}^{1}(G;\mathbb{R}
 )$. If 
 \begin{equation*}
@@ -1844,7 +1590,7 @@ It is therefore zero for all sufficiently large $n$, and then $
 c=\partial(f_{n}/t_{n})$.
 \end{proof}
 
-\begin{lemma}[Local exponential comparison]
+\begin{lemma}[Local exponential comparison {\cite[Lemma~3.15]{LupiniGroupoidLength2026}}]
 \label{lem:gcl-groupoid-local-exponential-comparison}Fix $0<s<\pi$. Set 
 \begin{equation*}
 C_{s}=\{c\in \operatorname{Ph}^{0}Z_{\mathrm{b}}^{1}(G;\mathbb{R}):\Vert c\Vert
@@ -1882,7 +1628,7 @@ f\Vert _\infty<s/2$, and
 \end{equation*}
 \end{proof}
 
-\begin{lemma}
+\begin{lemma}[{\cite[Lemma~3.16]{LupiniGroupoidLength2026}}]
 \label{lem:gcl-abstract-exponential-comparison} Let $E$ and $F$ be Polish
 abelian groups, and let $N\leq E$ and $M\leq F$ be Polish subgroups endowed
 with their intrinsic Polish group topologies. Thus $E/N$ and $F/M$ are
@@ -2024,7 +1770,7 @@ the first uniform stage, integral degree and logarithm obstructions may
 contribute, as explained in Subsection~\ref{sec:gcl-exponentiation}; the
 endpoint analysis is carried out in Subsection~\ref{sec:gcl-endpoint-refinements}.
 
-\begin{theorem}[Preliminary projected real--circle comparison]
+\begin{theorem}[Preliminary projected real--circle comparison {\cite[Theorem~3.17]{LupiniGroupoidLength2026}}]
 \label{thm:gcl-groupoid-real-circle-comparison}Let $G$ be a locally compact
 Polish groupoid with compact unit space, and put 
 \begin{equation*}
@@ -2209,7 +1955,6 @@ successor index $\alpha $.
 \end{proof}
 
 \subsubsection{Endpoint and low-value refinements}
-
 \label{sec:gcl-endpoint-refinements}
 
 The preceding comparison starts at the first uniform stage. The results of
@@ -2222,7 +1967,7 @@ Throughout this subsection we keep the uniform Solecki subspace $\operatorname{P
 \operatorname{Ph}^{1}Z^{1}(G;\mathbb{T})$ of
 Proposition~\ref{prop:gcl-first-uniform-solecki-subgroups}.
 
-\begin{lemma}[Degree decomposition]
+\begin{lemma}[Degree decomposition {\cite[Lemma~3.18]{LupiniGroupoidLength2026}}]
 \label{lem:gcl-value-degree-decomposition} Let $G$ be a locally compact Polish
 groupoid with compact unit space $X$. There are $w_{k}\in C(X,\mathbb{T})$, $
 k\in \mathbb{N}$, such that 
@@ -2246,7 +1991,7 @@ with $f\in C(X,\mathbb{R})$, and $\partial ^{\times }u=\partial ^{\times
 right-hand side of \eqref{eq:gcl-value-degree-decomposition} is of this form.
 \end{proof}
 
-\begin{theorem}
+\begin{theorem}[{\cite[Theorem~3.19]{LupiniGroupoidLength2026}}]
 \label{thm:gcl-value-stage-one-exponential-formula}
 \uses{lem:gcl-value-degree-decomposition} Let $G$ be a locally compact
 Polish groupoid with compact unit space $X=G^{(0)}$. For $\eta >0$ put 
@@ -2388,7 +2133,7 @@ exponentials are circle coboundaries, without choosing a recurring degree;
 this suffices for the numerical equality proved below.
 \end{remark}
 
-\begin{corollary}
+\begin{corollary}[{\cite[Corollary~3.21]{LupiniGroupoidLength2026}}]
 \label{cor:gcl-value-stage-one-equality-no-obstructions}
 \uses{thm:gcl-value-stage-one-exponential-formula} Let $G$ be a locally
 compact Polish groupoid with compact unit space $X=G^{(0)}$. Retain the
@@ -2441,7 +2186,7 @@ Thus $\sigma\in B^{1}(G;\mathbb{T})\cdot\exp_i(S_{\mathbb{R}})$. The reverse
 inclusion is \eqref{eq:gcl-value-stage-one-exponential-inclusion}.
 \end{proof}
 
-\begin{theorem}
+\begin{theorem}[{\cite[Theorem~3.22]{LupiniGroupoidLength2026}}]
 \label{thm:gcl-value-uniform-closed-range} Let $G$ be a locally compact Polish
 groupoid with compact unit space $X=G^{(0)}$. Then 
 \begin{equation}
@@ -2457,7 +2202,7 @@ Equivalently,
 \end{theorem}
 
 \begin{proof}
-\uses{lem:gcl-groupoid-radial-rigidity, def:gcl-bounded-cohomological-length, prop:gcl-first-uniform-solecki-subgroups}
+\uses{lem:gcl-groupoid-radial-rigidity, def:la-bounded-cohomological-length, prop:gcl-first-uniform-solecki-subgroups}
 Suppose first that $B_{\mathrm{b}}^{1}(G;\mathbb{R})$ is uniformly closed.
 The induced continuous linear bijection 
 \begin{equation*}
@@ -2510,7 +2255,7 @@ uniform limit of circle coboundaries and therefore belongs to $B^{1}(G;
 
 For \eqref{eq:gcl-value-level-one-equivalence}, note that $\overline{\ell} _{\mathrm{b}
 }^{1}(G;\mathbb{R})$ is either $0$ or at least $1$ by 
-\eqref{eq:gcl-bounded-cohomological-length-normalization}, and that it is $0$ or 
+Definition~\ref{def:la-bounded-cohomological-length}, and that it is $0$ or 
 $1$ exactly when $H_{\mathrm{b}}^{1}(G;\mathbb{R})=0$ or $\operatorname{Ph}^{0}H_{
 \mathrm{b}}^{1}(G;\mathbb{R})=0$, that is, exactly when $B_{\mathrm{b}
 }^{1}(G;\mathbb{R})$ is uniformly closed. On the circle side, $\overline{\ell} ^{1}(G;
@@ -2525,7 +2270,7 @@ Proposition~\ref{prop:gcl-first-uniform-solecki-subgroups}, this says that $B^{1
 is uniformly closed.
 \end{proof}
 
-\begin{proposition}[Zero--half equivalence]
+\begin{proposition}[Zero--half equivalence {\cite[Proposition~3.23]{LupiniGroupoidLength2026}}]
 \label{prop:gcl-value-zero-half-equivalence} Let $G$ be a locally compact Polish
 groupoid with compact unit space $X=G^{(0)}$. The following are equivalent:
 
@@ -2652,7 +2397,38 @@ fail, then neither length is at most $\tfrac{1}{2}$, and the values of $
 least $\tfrac{1}{2}+\varepsilon $.
 \end{proof}
 
-\begin{example}[The pair $(0,\tfrac{1}{2})$]
+\begin{proposition}[LogicArtificialis {\cite[Proposition~3.23]{LupiniGroupoidLength2026}}]\label{prop:la-gcl-zero-half}
+\uses{def:la-bounded-cohomological-length, thm:la-gcl-closed-range}
+Let $G$ be a locally compact Polish groupoid with compact unit space. The
+following are equivalent \cite[Proposition~3.23]{LupiniGroupoidLength2026}:
+\begin{enumerate}
+\item $H^1_{\mathrm b}(G;\mathbb{R})=0$, that is, $\ell^1_{\mathrm b}(G;\mathbb{R})=0$;
+\item $B^1(G;\mathbb{R})$ is an $F_\sigma$ subset of $Z^1(G;\mathbb{R})$, that is,
+  $\ell^1(G;\mathbb{R})\leq\tfrac12$;
+\item $B^1(G;\mathbb{T})$ is an $F_\sigma$ subset of $Z^1(G;\mathbb{T})$, that is,
+  $\ell^1(G;\mathbb{T})\leq\tfrac12$.
+\end{enumerate}
+When they hold, $\ell^1(G;\mathbb{R})=\ell^1(G;\mathbb{T})\in\{0,\tfrac12\}$; when
+they fail, both lengths are at least $\tfrac12+\varepsilon$.
+\end{proposition}
+
+\begin{proof}
+\uses{prop:gcl-value-zero-half-equivalence}
+This is Proposition~\ref{prop:gcl-value-zero-half-equivalence}, in which the
+projection $\pi_{\mathrm c}$ fixes every value involved.
+\end{proof}
+
+\emph{Proof summary.} If every bounded cocycle is a coboundary, $B^1(G;\mathbb{R})$
+is the union of the compact-open closed sets of cocycles of norm at most $n$, and
+exponentiation is a homeomorphism from a small closed ball onto a closed set of
+circle cocycles, so both coboundary groups are $F_\sigma$. Conversely, the Baire
+category theorem gives a closed identity neighbourhood of the coboundaries; the
+approximation of Proposition~\ref{prop:la-gcl-first-solecki} then puts $e^{itc}$
+among the circle coboundaries for uncountably many $t$, for every bounded cocycle
+$c$, and a radial rigidity lemma gives that $c$ is a coboundary. Equality at $0$
+is Theorem~\ref{thm:la-gcl-closed-range}.
+
+\begin{example}[The pair $(0,\tfrac{1}{2})$ {\cite[Example~3.24]{LupiniGroupoidLength2026}}]
 \label{ex:gcl-best-irrational-rotation}
 \uses{prop:gcl-value-zero-half-equivalence, thm:gcl-compact-open-real-closed-range} Let $\vartheta $ be irrational, let $T$
 be the rotation of $X=\mathbb{T}$ by $e^{2\pi i\vartheta }$, and let $
@@ -2683,7 +2459,7 @@ Therefore $\overline{\ell} ^{1}(G;\mathbb{R})\neq 0$, and both compact-open leng
 equal $\tfrac{1}{2}$.
 \end{example}
 
-\begin{lemma}[No pure limit for the bounded residual]
+\begin{lemma}[No pure limit for the bounded residual {\cite[Lemma~3.25]{LupiniGroupoidLength2026}}]
 \label{lem:gcl-bounded-residual-no-pure-limit}
 Let $G$ be a locally compact Polish groupoid with compact unit space, and put
 \[
@@ -2709,7 +2485,6 @@ repairs. See also
 \end{proof}
 
 \subsubsection{Stagewise exponential transfer and the value pairs}
-
 \label{sec:gcl-best-value-pairs}
 
 The preliminary comparison transfers a $\mathbf\Sigma_2^0$ terminal class
@@ -2831,7 +2606,7 @@ _{i}(f)=q(\partial f)$ with $\Vert \partial f\Vert _{N}\leq \Vert f\Vert
 _{\infty }$.
 \end{enumerate}
 
-\begin{lemma}[Transfinite chart reflection for cocycles]
+\begin{lemma}[Transfinite chart reflection for cocycles {\cite[Lemma~3.26]{LupiniGroupoidLength2026}}]
 \label{lem:gcl-best-chart-reflection} Let $\xi <\omega _{1}$ and $0<R<R_{\ast }$
 . Suppose that $d_{n}\in N$ satisfy $\Vert d_{n}\Vert _{N}\leq R$ for every $
 n$ and that $q(d_{n})$ converges to some $a$ in $F_{\xi }$. Then there is a
@@ -2902,7 +2677,7 @@ d\in E_{\eta }$ and $d_{n}\rightarrow d$ in $E_{\eta }$ for every $\eta
 projective-limit topology of $E_{\lambda }$.
 \end{proof}
 
-\begin{proposition}[Closed terminal exponential balls]
+\begin{proposition}[Closed terminal exponential balls {\cite[Proposition~3.27]{LupiniGroupoidLength2026}}]
 \label{prop:gcl-best-closed-terminal-ball} Let $\xi <\omega _{1}$ and suppose
 that $E_{\xi }=N$. Then, for every $0<R<R_{\ast }$, the set 
 \begin{equation*}
@@ -2929,7 +2704,7 @@ in $F_{\xi }$. The last assertion is the recursive form of the definition of
 the phantom length \cite[Definition~2.2]{LupiniDerivationLength2026}.
 \end{proof}
 
-\begin{proposition}[Half-stage equivalence]
+\begin{proposition}[Half-stage equivalence {\cite[Proposition~3.28]{LupiniGroupoidLength2026}}]
 \label{prop:gcl-best-half-stage-equivalence} For every $\xi <\omega _{1}$, 
 \begin{equation*}
 N\in \mathbf{\Sigma }_{2}^{0}(E_{\xi })\quad \Longleftrightarrow \quad M\in 
@@ -2972,7 +2747,7 @@ homeomorphisms of $F_{\xi }$. Thus $M$ is $\mathbf{\Sigma }_{2}^{0}$ in $
 F_{\xi }$.
 \end{proof}
 
-\begin{corollary}[Half-level equivalence]
+\begin{corollary}[Half-level equivalence {\cite[Corollary~3.29]{LupiniGroupoidLength2026}}]
 \label{cor:gcl-best-half-level-equivalence} Suppose that $\rho =\overline{\ell} _{\mathrm{b}
 }^{1}(G;\mathbb{R})\geq 1$ and $\tau =\overline{\ell} ^{1}(G;\mathbb{T})\geq 1$. Then,
 for every countable ordinal $\alpha \geq 1$, 
@@ -3034,7 +2809,7 @@ projective limits at limit stages. Thus the canonical Polish vector
 topologies are locally convex and complete. The inclusions
 $N\to E_\gamma\to E$ are continuous.
 
-\begin{lemma}[Successor gauges]
+\begin{lemma}[Successor gauges {\cite[Lemma~3.30]{LupiniGroupoidLength2026}}]
 \label{lem:gcl-groupoid-terminal-gauges}
 The space $(V_\gamma,p_\gamma)$ is Banach, is continuously included in
 $E_\gamma$, and has closed radius-$a$ ball $D_{\gamma,a}$ for $a>0$.
@@ -3100,7 +2875,7 @@ Indeed, for $v=u e^{-if}$ one has
 $v(r(g))=v(s(g))e^{i(c(g)-\partial f(g))}$, and
 $|e^{it}-1|\leq|t|$.
 
-\begin{lemma}[Twisted periodic calculus]
+\begin{lemma}[Twisted periodic calculus {\cite[Lemma~3.31]{LupiniGroupoidLength2026}}]
 \label{lem:gcl-groupoid-terminal-twisted-calculus}
 Fix $\gamma<\omega_1$, $c\in E_\gamma$, and
 $u\in C(X,\mathbb{T})$ with $q(c)=\partial^\times u$.
@@ -3152,7 +2927,7 @@ applies at every stage, including limits, completing the induction.
 Taking $f=0$ proves \eqref{eq:gcl-groupoid-terminal-unit-gauge}.
 \end{proof}
 
-\begin{lemma}[Terminal separation of exponential coboundaries]
+\begin{lemma}[Terminal separation of exponential coboundaries {\cite[Lemma~3.32]{LupiniGroupoidLength2026}}]
 \label{lem:gcl-groupoid-terminal-separation}
 \uses{lem:gcl-groupoid-terminal-gauges}
 Suppose that $E_{\gamma+1}=N$, let $C\geq1$ be as in
@@ -3205,7 +2980,7 @@ The lemma requires no logarithm of $u$ itself: only the circle-valued
 function $u\bar v$, which lies in a fixed arc, is lifted. Thus no
 condition on $\check{\mathrm{H}}^1(X;\mathbb{Z})$ is involved.
 
-\begin{lemma}[Lifting small circle balls]
+\begin{lemma}[Lifting small circle balls {\cite[Lemma~3.33]{LupiniGroupoidLength2026}}]
 \label{lem:gcl-groupoid-terminal-small-balls}
 For every $\gamma<\omega_1$ and $0<t<\min\{1,2R_\ast/\pi\}$,
 \begin{equation}
@@ -3224,7 +2999,7 @@ $b_j\to d$ in $E_\gamma$ with $q(d)=z$. Therefore
 $d\in D_{\gamma,\pi t/2}$.
 \end{proof}
 
-\begin{proposition}[Successor termination]
+\begin{proposition}[Successor termination {\cite[Proposition~3.34]{LupiniGroupoidLength2026}}]
 \label{prop:gcl-groupoid-successor-termination}
 For every countable ordinal $\gamma$,
 \begin{equation*}
@@ -3261,11 +3036,10 @@ are recorded there only after the theorem in $\omega_1^{\mathrm{Ph}}$.
 \subsubsection{The initial ordinary coefficient threshold}
 \label{sec:gcl-ordinary-real-circle-equality}
 
-
 The following elementary local criterion is also recorded in \cite[Proposition~11]{LupiniErratum2026}. We include its proof to make the
 initial-threshold transfer explicit.
 
-\begin{lemma}[A local difference-class criterion]
+\begin{lemma}[A local difference-class criterion {\cite[Lemma~3.35]{LupiniGroupoidLength2026}}]
 \label{lem:gcl-exc-local-difference-criterion}
 Let $H$ be a Polish subgroup of a Polish group $P$, with its
 intrinsic Polish topology. Let $(V_n)$ be any countable identity
@@ -3307,7 +3081,7 @@ $d^{-1}x\in K_n\cap U\subseteq H$. Consequently $H=A\cap Q$,
 which belongs to $D(\mathbf\Pi^0_2)$.
 \end{proof}
 
-\begin{proposition}[The initial real--circle difference threshold]
+\begin{proposition}[The initial real--circle difference threshold {\cite[Proposition~3.36]{LupiniGroupoidLength2026}}]
 \label{prop:gcl-exc-real-circle-difference-threshold}
 Let $G$ be a locally compact Polish groupoid with compact unit space
 $X$. Suppose that $N=B^1(G;\mathbb R)$ is uniformly closed in
@@ -3484,7 +3258,7 @@ c\in \mathcal{Z}_{r}\setminus B_{\mathrm{b}}^{1}(G;\mathbb{R})$, then $
 (1-t)b+tc$ belongs to $\mathcal{Z}_{r}$, is not a coboundary for $0<t\leq 1$
 , and converges uniformly to $b$ as $t\rightarrow 0$.
 
-\begin{proposition}[Initial fractional value and bounded cocycle balls]
+\begin{proposition}[Initial fractional value and bounded cocycle balls {\cite[Proposition~3.38]{LupiniGroupoidLength2026}}]
 \label{prop:gcl-best-refined-half-comeager}
 Let $G$ be a locally compact Polish groupoid with compact unit space.
 Suppose that one, equivalently both, of $\overline{\ell}^1(G;\mathbb R)$ and
@@ -3531,8 +3305,7 @@ compact-open topology. Any exclusion in the remaining groupoid case
 must use additional structure of cocycles and continuous unit functions.
 \end{remark}
 
-
-\begin{example}[A closed subspace generic on every weakly topologized ball]
+\begin{example}[A closed subspace generic on every weakly topologized ball {\cite[Example~3.40]{LupiniGroupoidLength2026}}]
 \label{ex:gcl-exc-generic-closed-subspace}
 There are a separable Banach space $V$ and a proper norm-closed
 subspace $N$ such that every closed norm ball of $V$ centreed at zero
@@ -3648,9 +3421,8 @@ The positive-block argument for bounded cocycles in \cite[proof of Proposition~6
 but not \'etaleness or effectiveness. We give the direct scalar proof
 and its category consequence.
 
-
-\begin{theorem}[Exclusion for open source maps]\label{thm:gcl-open-source-exclusion}
-\uses{def:gcl-cohomological-length}
+\begin{theorem}[Exclusion for open source maps {\cite[Theorem~3.42]{LupiniGroupoidLength2026}}]\label{thm:gcl-open-source-exclusion}
+\uses{def:la-cohomological-length}
  Let $G$ be a locally compact Polish groupoid with compact unit space $X$,
  and suppose that its source map is open. If
 $H_{\mathrm b}^1(G;\mathbb R)\ne0$, neither $B^1(G;\mathbb R)$ nor
@@ -3783,12 +3555,41 @@ The first-level classification of Polish subgroups gives the two
 length bounds.
 \end{proof}
 
+\begin{theorem}[LogicArtificialis {\cite[Theorem~3.42]{LupiniGroupoidLength2026}}]\label{thm:la-gcl-open-source}
+\uses{def:la-bounded-cohomological-length, def:topological-groupoid}
+Let $G$ be a locally compact Polish groupoid with compact unit space and open
+source map. If $H^1_{\mathrm b}(G;\mathbb{R})\neq0$, then neither
+$B^1(G;\mathbb{R})$ nor $B^1(G;\mathbb{T})$ is $\boldsymbol{\Sigma}^0_3$ in the
+corresponding cocycle group. In particular $\ell^1(G;\mathbb{R})\geq1$ and
+$\ell^1(G;\mathbb{T})\geq1$. No assumption of effectiveness, étaleness or a Haar
+system is needed \cite[Theorem~3.42]{LupiniGroupoidLength2026}.
+\end{theorem}
+
+\begin{proof}
+\uses{thm:gcl-open-source-exclusion}
+This is Theorem~\ref{thm:gcl-open-source-exclusion}; since $\pi_{\mathrm c}$ is
+monotone and fixes $1$, a projected length is at least $1$ exactly when the
+length is.
+\end{proof}
+
+\emph{Proof summary.} If $H^1_{\mathrm b}(G;\mathbb{R})\neq0$, the bounded map
+$f\mapsto f\circ r-f\circ s$ into the bounded cocycles is not onto, which gives a
+bounded cocycle $c$ at positive distance from the coboundaries of functions in the
+unit ball. Openness of the source map makes the potential
+$p(x)=\sup_{r(\gamma)=x}c(\gamma)$ lower semicontinuous, hence an increasing limit
+of continuous functions. Disjoint positive blocks of these approximations,
+selected with Rosenthal's disjointness lemma, give a map $T$ from the bounded real
+sequences to the cocycles that sends the null sequences to coboundaries and is
+bounded below. If the coboundaries were $\boldsymbol{\Sigma}^0_3$, the Baire
+category theorem on a product cube would make a norm-separable set comeager,
+which is impossible.
+
 The theorem also applies to non-effective \'etale groupoids, to continuous
 transformation groupoids of locally compact Polish groups on compact
 metrizable spaces, and to groupoids with a full-support Haar system.
 Effectiveness alone does not imply openness, as the next example shows.
 
-\begin{example}[An effective groupoid with non-open source]
+\begin{example}[An effective groupoid with non-open source {\cite[Example~3.43]{LupiniGroupoidLength2026}}]
 \label{ex:gcl-nonopen-source-effective}
 \uses{thm:gcl-open-source-exclusion}
 Let $X=\{0\}\cup\{1/n:n\ge1\}$ and give its pair groupoid the topology
@@ -3820,6 +3621,23 @@ $\mathbb T^{\mathbb N}$. Both ordinary denominators have the usual exact
 $\mathbf\Pi^0_3$ convergence complexity.
 \end{example}
 
+\begin{example}[LogicArtificialis {\cite[Example~3.43]{LupiniGroupoidLength2026}}]\label{ex:la-gcl-nonopen}
+\uses{thm:la-gcl-open-source}
+Let $X=\{0\}\cup\{1/n:n\geq1\}$, and give the pair groupoid $X\times X$ the
+topology in which the units $\{(x,x):x\in X\}$ keep the topology of $X$ and every
+other arrow is isolated. This is a principal, hence effective, locally compact
+Polish groupoid whose source map is not open, and the potential
+$p(x)=\sup_{r(\gamma)=x}c(\gamma)$ of the bounded cocycle $c(x,y)=h(x)-h(y)$, with
+$h(0)=0$ and $h(1/n)=(-1)^n$, is not lower semicontinuous. Here
+$(\ell^1_{\mathrm b}(G;\mathbb{R}),\ell^1(G;\mathbb{T}))=(1,1)$
+\cite[Example~3.43]{LupiniGroupoidLength2026}.
+\end{example}
+
+\begin{proof}
+\uses{ex:gcl-nonopen-source-effective}
+This is Example~\ref{ex:gcl-nonopen-source-effective}.
+\end{proof}
+
 \begin{remark}[Question]
 \label{rem:gcl-nonopen-exceptional-realization}
 Does a locally compact Polish groupoid with compact unit space realise
@@ -3828,6 +3646,7 @@ Does a locally compact Polish groupoid with compact unit space realise
 =(1,\tfrac12+\varepsilon,\tfrac12+\varepsilon)?
 \end{equation*}
 \end{remark}
+
 Any realisation must have a non-open source map (equivalently, a non-open
 range map), by
 Theorem~\ref{thm:gcl-open-source-exclusion}. This remaining question does not
@@ -3843,7 +3662,7 @@ airomorphism. Its logarithm and lattice hypotheses are conditions for that
 identification of groups with Polish covers, rather than for numerical
 length equality.
 
-\begin{proposition}
+\begin{proposition}[{\cite[Proposition~3.45]{LupiniGroupoidLength2026}}]
 \label{prop:gcl-six-closed-integral-lattice-criterion}
 \uses{cor:gcl-value-stage-one-equality-no-obstructions} Let $G$ be a locally
 compact Polish groupoid with compact unit space $X=G^{(0)}$. Assume that
@@ -3999,7 +3818,7 @@ excludes integral infinitesimals and makes $\varpi(\Lambda)$ uniformly
 discrete, and hence closed.
 \end{proof}
 
-\begin{corollary}[Bounded integral torsion and residual exponentiation]
+\begin{corollary}[Bounded integral torsion and residual exponentiation {\cite[Corollary~3.46]{LupiniGroupoidLength2026}}]
 \label{cor:gcl-six-bounded-integral-torsion-criterion}
 \uses{cor:gcl-best-value-pairs-comparison} Let $G$ be a locally
 compact Polish groupoid with compact unit space $X=G^{(0)}$, and suppose
@@ -4050,7 +3869,6 @@ compact metrizable space has vanishing first \v{C}ech cohomology with
 integer coefficients.
 \end{proof}
 
-
 \subsection{Comparison on the phantom scale}
 \label{sec:gcl-scale-comparison}
 
@@ -4061,8 +3879,18 @@ values but do not by themselves select an exact value in a two-element
 half-fibre. The missing information is supplied by the additive complexity
 of the coboundary group in the original cocycle Polish group.
 
-\begin{proof}[Proof of Theorem~\ref{thm:la-gcl-coefficients}]
-\proves{thm:la-gcl-coefficients}
+\begin{theorem}[LogicArtificialis {\cite[Theorem~4.1]{LupiniGroupoidLength2026}}]\label{thm:la-gcl-coefficients}
+\uses{prop:la-gcl-first-solecki, prop:la-gcl-zero-half, def:cc-fractional-classes}
+Let $G$ be a locally compact Polish groupoid with compact unit space, and give the
+cocycle groups $E=Z^1(G;\mathbb{R})$ and $F=Z^1(G;\mathbb{T})$ the compact-open
+topology. For every $2\leq\eta<\omega_1$, $B^1(G;\mathbb{R})$ is
+$\boldsymbol{\Sigma}^0_\eta$ in $E$ if and only if $B^1(G;\mathbb{T})$ is
+$\boldsymbol{\Sigma}^0_\eta$ in $F$. Consequently
+$\ell^1(G;\mathbb{R})=\ell^1(G;\mathbb{T})$ in $\omega_1^{\mathrm{Ph}}$
+\cite[Theorem~4.1]{LupiniGroupoidLength2026}.
+\end{theorem}
+
+\begin{proof}
 \uses{lem:gcl-groupoid-radial-rigidity, cor:gcl-bounded, thm:gcl-value-uniform-closed-range, thm:gcl-groupoid-real-circle-comparison, cor:gcl-best-half-level-equivalence, lem:gcl-bounded-residual-no-pure-limit, prop:gcl-groupoid-successor-termination, prop:gcl-first-uniform-solecki-subgroups, thm:gcl-compact-open-real-closed-range, prop:gcl-value-zero-half-equivalence, prop:gcl-exc-real-circle-difference-threshold}
 \smallskip
 \noindent\emph{Additive equivalence.}
@@ -4161,8 +3989,19 @@ at $\eta=1+\sigma+1$ then distinguishes the two possibilities in the same
 way on both sides. Hence the unprojected lengths are equal as well.
 \end{proof}
 
+\emph{Proof summary.} On the closed set of bounded cocycles of norm at most $a<\pi$,
+exponentiation $c\mapsto e^{ic}$ is a homeomorphism onto a closed set of circle
+cocycles whose image of the real coboundaries contains an identity neighbourhood
+of the circle coboundaries; countably many translates give the forward
+implication. For the converse, a real cocycle $c$ with $e^{itc}$ a circle
+coboundary for uncountably many $t$ is a coboundary, and the category quantifier
+transfers the Borel class back. The equality of the lengths is first proved up to
+the projection that identifies $\sigma+\tfrac12-\varepsilon$ with
+$\sigma+\tfrac12$ for successors $\sigma$, from a stagewise comparison of the
+canonical filtrations under exponentiation; the additive equivalence then
+separates the two values in each identified pair.
 
-\begin{lemma}[The uniform first-stage shift]
+\begin{lemma}[The uniform first-stage shift {\cite[Lemma~4.2]{LupiniGroupoidLength2026}}]
 \label{lem:gcl-uniform-shift}
 Let $M$ be the real or circle coboundary group in its compact-open
 cocycle group $F$, and suppose $\ell_{\mathrm{Ph}}(F/M)>1$.
@@ -4175,6 +4014,7 @@ $b=\ell_{\mathrm{Ph}}(Y/M)$. Then either
                      =(\tfrac32-\varepsilon,\tfrac12).
 \]
 \end{lemma}
+
 \begin{proof}
 Write
 \[
@@ -4262,8 +4102,23 @@ Therefore \eqref{eq:gcl-residual-lower-test} and
 $\varepsilon$-bits agree and $\sigma=1+b$. This exhausts all cases.
 \end{proof}
 
-\begin{proof}[Proof of Theorem~\ref{thm:la-gcl-value-pairs}]
-\proves{thm:la-gcl-value-pairs}
+\begin{theorem}[LogicArtificialis {\cite[Theorem~4.3]{LupiniGroupoidLength2026}}]\label{thm:la-gcl-value-pairs}
+\uses{thm:la-gcl-coefficients, thm:la-gcl-open-source, prop:la-gcl-zero-half}
+Let $G$ be a locally compact Polish groupoid with compact unit space, and put
+$\rho=\ell^1_{\mathrm b}(G;\mathbb{R})$ and $\tau=\ell^1(G;\mathbb{T})$, which
+equals $\ell^1(G;\mathbb{R})$. The only possible pairs $(\rho,\tau)$ with
+$\rho\neq\tau$ are
+\[
+(0,\tfrac12),\qquad(1,\tfrac12+\varepsilon),\qquad(\tfrac32,\tfrac32-\varepsilon).
+\]
+The first is realized (see also Example~\ref{ex:la-gcl-rotation}); the second and the third
+are excluded when the source map is open, so that for groupoids with open source
+map $\rho>0$ implies $\rho=\tau$, and $\rho=0$ implies $\tau\in\{0,\tfrac12\}$.
+Neither $\rho$ nor $\tau$ is a nonzero limit ordinal
+\cite[Theorem~4.3]{LupiniGroupoidLength2026}.
+\end{theorem}
+
+\begin{proof}
 \uses{thm:la-gcl-coefficients, prop:gcl-first-uniform-solecki-subgroups, prop:gcl-value-zero-half-equivalence, lem:gcl-uniform-shift, ex:gcl-best-irrational-rotation, thm:gcl-open-source-exclusion, lem:gcl-bounded-residual-no-pure-limit}
 Put $\sigma=\ell^1(G;\mathbb R)$. Theorem~\ref{thm:la-gcl-coefficients}
 gives $\sigma=\tau$. Let
@@ -4330,7 +4185,39 @@ $E/N$, gives $\lambda=1+b$; its exceptional alternative is fractional and
 therefore cannot occur. Hence again $b=\lambda$, the same contradiction.
 \end{proof}
 
-\begin{corollary}[Projected compact-open coefficient equality]
+\emph{Proof summary.} Write $Y$ for the norm closure of the real coboundaries in
+the bounded cocycles, so that $\rho=1+b$ with $b=\ell_{\mathrm{Ph}}(Y/B^1(G;\mathbb{R}))$
+when $H^1_{\mathrm b}(G;\mathbb{R})\neq0$. If $H^1_{\mathrm b}(G;\mathbb{R})=0$,
+Proposition~\ref{prop:la-gcl-zero-half} gives $\tau\in\{0,\tfrac12\}$. If $b=0$,
+the real coboundaries are closed in $Y$, which forces $\tau\in\{\tfrac12+\varepsilon,1\}$.
+If $b>0$, a first-stage shift lemma for the uniform topology of $Y$ gives
+$\tau=1+b=\rho$, except possibly for the pair $(\tfrac32,\tfrac32-\varepsilon)$.
+In the two exceptional pairs above $0$ the coboundaries are
+$\boldsymbol{\Sigma}^0_3$, which Theorem~\ref{thm:la-gcl-open-source} excludes for
+an open source map. A lemma on the bounded residual excludes nonzero limit
+values.
+
+\begin{example}[LogicArtificialis {\cite[Example~3.24]{LupiniGroupoidLength2026}}]\label{ex:la-gcl-rotation}
+\uses{thm:la-gcl-value-pairs, thm:la-gcl-closed-range, thm:gottschalk-hedlund, thm:renault-bounded-cocycles, ex:cohomological-equation}
+Let $\vartheta$ be irrational, let $T$ be the rotation of the circle $X=\mathbb{T}$ by
+$e^{2\pi i\vartheta}$ and let $G=X\rtimes_T\mathbb{Z}$. Then
+$\ell^1_{\mathrm b}(G;\mathbb{R})=0$ and
+$\ell^1(G;\mathbb{R})=\ell^1(G;\mathbb{T})=\tfrac12$, which realizes the pair
+$(0,\tfrac12)$ \cite[Example~3.24]{LupiniGroupoidLength2026}. Indeed $G$ is
+minimal, so every bounded continuous real cocycle is a coboundary
+(Theorems~\ref{thm:gottschalk-hedlund} and~\ref{thm:renault-bounded-cocycles}),
+while condition~(2) of Theorem~\ref{thm:la-gcl-closed-range} fails for the
+functions $z\mapsto\operatorname{Re}(z^{n_k})$, where the $n_k$ are the
+denominators of the continued fraction convergents of $\vartheta$.
+\end{example}
+
+\begin{proof}
+\uses{ex:gcl-best-irrational-rotation}
+This is Example~\ref{ex:gcl-best-irrational-rotation}; the projected values
+$0$ and $\tfrac12$ found there are the lengths themselves.
+\end{proof}
+
+\begin{corollary}[Projected compact-open coefficient equality {\cite[Corollary~4.4]{LupiniGroupoidLength2026}}]
 \label{cor:gcl-exc-compact-open-coefficient-equality}
 Let $G$ be a locally compact Polish groupoid with compact unit space. Then
 \[
@@ -4350,7 +4237,7 @@ Apply $\pi_{\mathrm c}$ to the equality in
 Theorem~\ref{thm:la-gcl-coefficients}.
 \end{proof}
 
-\begin{corollary}[Projected real--circle equality and value pairs]
+\begin{corollary}[Projected real--circle equality and value pairs {\cite[Corollary~4.5]{LupiniGroupoidLength2026}}]
 \label{cor:gcl-best-value-pairs-comparison}
 Let $G$ be a locally compact Polish groupoid with compact unit space, and put
 \[
@@ -4382,9 +4269,9 @@ the other two exceptional pairs are fixed. The threshold statements follow
 from the resulting alternatives.
 \end{proof}
 
-\begin{corollary}[Groupoids with open source map and Cartan pairs]
+\begin{corollary}[Groupoids with open source map and Cartan pairs {\cite[Corollary~4.6]{LupiniGroupoidLength2026}}]
 \label{cor:gcl-open-source-cartan-value-pairs}
-\uses{def:gcl-cohomological-length}
+\uses{def:la-cohomological-length}
 Let $G$ be a locally compact Polish groupoid with compact unit space and
 open source map. Put $\bar\rho=\overline{\ell}_{\mathrm b}^1(G;\mathbb R)$ and
 $\bar\tau=\overline{\ell}^1(G;\mathbb T)$. Then
@@ -4451,6 +4338,44 @@ $\ell^1(G;\mathbb T)\geq1$; Theorem~\ref{thm:la-gcl-coefficients}
 inserts the auxiliary ordinary-real term.
 \end{proof}
 
+\begin{corollary}[LogicArtificialis {\cite[Corollary~4.6]{LupiniGroupoidLength2026}}]\label{cor:la-gcl-cartan}
+\uses{thm:la-gcl-value-pairs, prop:effective-topologically-principal, def:la-dynamical-length}
+Let $A$ be a separable unital C*-algebra, let $D$ be a Cartan subalgebra of $A$
+\cite[Definition~5.1]{Renault2008}, and let $G$ be the Weyl groupoid of the pair
+$(A,D)$ \cite[Definition~4.11]{Renault2008}. Then $G$ is a second countable,
+locally compact Hausdorff, topologically principal étale groupoid
+\cite[Theorem~5.9]{Renault2008}, whose unit space, the spectrum of $D$, is compact
+because $D$ contains the unit of $A$; so the conclusions of
+Theorem~\ref{thm:la-gcl-value-pairs} for open source maps hold. If moreover
+$\ell^1(G;\mathbb{T})\geq1$, equivalently $\ell^1_{\mathrm b}(G;\mathbb{R})>0$, then
+\[
+\ell^1_{\mathrm b}(G;\mathbb{R})=\ell^1(G;\mathbb{R})=\ell^1(G;\mathbb{T})
+=\ell_{\mathrm{aut}}(A)=\ell_{\mathrm{Aut}}(A),
+\]
+and these also equal the setwise relative automorphism length
+$\ell_{\mathrm{Aut}}(A|D)$ of \cite[Section~2]{LupiniCartanLength2026}. In
+particular the pair $(\ell^1_{\mathrm b}(G;\mathbb{R}),\ell^1(G;\mathbb{T}))
+=(1,\tfrac12+\varepsilon)$ never occurs for a separable unital Cartan pair
+\cite[Corollary~4.6]{LupiniGroupoidLength2026}.
+\end{corollary}
+
+\begin{proof}
+\uses{cor:gcl-open-source-cartan-value-pairs, thm:la-gcl-value-pairs}
+The groupoid assertions are those of Theorem~\ref{thm:la-gcl-value-pairs} for groupoids
+with open source map, and the rest is
+Corollary~\ref{cor:gcl-open-source-cartan-value-pairs}.
+\end{proof}
+
+\emph{Proof summary.} By Renault's reconstruction theorem $(A,D)$ is the reduced
+C*-algebra of a twist over its Weyl groupoid, with $D$ the functions on the unit
+space; the groupoid is étale, so its source map is open, and its unit space is
+compact because $D$ is unital. Being Hausdorff and topologically principal, it is
+effective (Proposition~\ref{prop:effective-topologically-principal}). The
+groupoid assertions are Theorem~\ref{thm:la-gcl-value-pairs}, and the
+operator-algebraic equalities follow from the comparison of cohomological,
+derivation and automorphism lengths in \cite[Theorem~4.1(4)]{LupiniCartanLength2026}
+together with Theorem~\ref{thm:la-gcl-coefficients}.
+
 \begin{remark}[Exactness of the additional initial test]\label{rem:gcl-exactness-of-the-additional-initial-test}
 \uses{thm:gcl-open-source-exclusion, lem:gcl-uniform-shift}
  Write $\rho=\ell_{\mathrm b}^1(G;\mathbb R)$ and
@@ -4498,3 +4423,17 @@ Theorem~\ref{thm:la-gcl-value-pairs}. The pair $(0,1/2)$ is realised.
 These questions concern failure of equality between the two lengths;
 determining which common fractional values $(L,L)$ occur is a separate
 realisation problem.
+
+\begin{remark}[The two exceptional pairs]\label{rem:la-gcl-open-problems}
+\uses{thm:la-gcl-value-pairs, thm:la-dlc-exceptional-pair, cor:la-dlc-no-lower-pair}
+The preprint asks whether a locally compact Polish groupoid with compact unit
+space realizes either of the pairs
+$(\ell^1_{\mathrm b}(G;\mathbb{R}),\ell^1(G;\mathbb{T}))=(1,\tfrac12+\varepsilon)$
+or $(\tfrac32,\tfrac32-\varepsilon)$; by Theorem~\ref{thm:la-gcl-open-source} such a
+groupoid would have a source map that is not open
+\cite[Question~3.44 and Problem~4.8]{LupiniGroupoidLength2026}. A later preprint
+of LogicArtificialis answers both questions: the first pair is realized by a
+principal groupoid on the circle whose source map is not open
+(Theorem~\ref{thm:la-dlc-exceptional-pair}), and the second pair never occurs
+(Corollary~\ref{cor:la-dlc-no-lower-pair}).
+\end{remark}

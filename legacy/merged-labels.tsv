@@ -62,3 +62,7 @@ sec:cc-final-proofs	sec:cc-classification-subspaces
 sec:proofs-qi-isomorphism	sec:qo-main-results
 sec:proofs-qi-ksigma	sec:qk-main-results
 sec:proofs-exactness-amenability-groupoids	sec:exactness-amenability-groupoids
+sec:proofs-cohomological-length-groupoids	sec:cohomological-length-groupoids
+def:gcl-cohomological-length	def:la-cohomological-length
+def:gcl-bounded-cohomological-length	def:la-bounded-cohomological-length
+eq:gcl-bounded-cohomological-length-normalization	def:la-bounded-cohomological-length
