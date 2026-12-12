@@ -45,9 +45,8 @@ measure](#sec-locally-compact-groups),
 [locally compact Polish groups](#sec-locally-compact), [unitary representations,
 group C*-algebras and the dual of a locally compact group](#sec-unitary-duals),
 and [Moore groups](#sec-moore-groups), whose irreducible unitary representations are all
-finite-dimensional. From a manuscript of LogicArtificialis with Alessandro
-Codenotti and Francesco Milizia, whose proofs are reproduced in
-[](#sec-proofs-ranks-moore-groups), it determines [the pairs of Fell and Pedersen
+finite-dimensional. From a preprint of LogicArtificialis with Alessandro
+Codenotti and Francesco Milizia, it determines [the pairs of Fell and Pedersen
 ranks of Moore groups](#sec-ranks-moore-groups).
 
 The area [Group theory and generalizations](#sec-about-group-theory) treats
