@@ -4737,3 +4737,6 @@ J01P prop:tree-operations
 933E def:clopenable
 933F prop:clopenable
 933G cor:clopenable-borel
+933H thm:borel-schroeder-bernstein
+933I cor:standard-borel-real
+933J thm:borel-continuous

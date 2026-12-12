@@ -5,7 +5,8 @@ A Borel set can be made clopen by refining a Polish topology without changing
 the Borel sets ({prf:ref}`thm-clopen-topology`). This entry gives the
 finer versions of this fact that the theory of Polish group actions needs: the
 sets that can be made clopen are exactly the Borel sets
-({prf:ref}`cor-clopenable-borel`), the
+({prf:ref}`cor-clopenable-borel`), Borel maps can be made continuous
+({prf:ref}`thm-borel-continuous`), the
 new topology can be kept inside a given Borel class, analytic sets can be made
 open in a finer strong Choquet topology, and on a Polish $G$-space the finer
 topology can be chosen so that the action stays continuous. The game-theoretic
@@ -104,6 +105,25 @@ A subset of a Polish space is clopenable if and only if it is Borel.
 A Borel set is clopenable by {prf:ref}`thm-clopen-topology`. Conversely, a
 clopenable set is open in a Polish topology finer than that of the space, so it
 is Borel by {prf:ref}`thm-change-of-topology`.
+:::
+
+:::{prf:theorem}
+:label: thm-borel-continuous
+
+Let $(X,\tau)$ be a Polish space, $Y$ a second countable space and
+$f\colon X\to Y$ a Borel map. There is a Polish topology $\tau_f\supseteq\tau$
+with $\mathbf{B}(\tau_f)=\mathbf{B}(\tau)$ for which $f$ is continuous
+(Theorem 13.11 of {cite}`Kechris1995`).
+:::
+
+:::{prf:proof}
+Let $(U_n)$ be a countable basis of $Y$. The sets $f^{-1}(U_n)$ are Borel, so by
+{prf:ref}`thm-change-of-topology` there is a Polish topology
+$\tau_f\supseteq\tau$ in which they are all open, and $f$ is continuous for
+$\tau_f$. As $\tau\subseteq\tau_f$, $\mathbf{B}(\tau)\subseteq\mathbf{B}(\tau_f)$.
+Every $\tau_f$-open set is open in a Polish topology finer than $\tau$, so it is
+Borel for $\tau$ by {prf:ref}`thm-change-of-topology`; hence
+$\mathbf{B}(\tau_f)\subseteq\mathbf{B}(\tau)$.
 :::
 
 :::{prf:theorem}

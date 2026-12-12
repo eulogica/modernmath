@@ -4,7 +4,9 @@
 Much of descriptive set theory depends only on the Borel sets of a Polish
 space, not on its topology. Forgetting the topology leads to standard Borel
 spaces, which are classified by their cardinality alone: up to Borel
-isomorphism there is exactly one uncountable standard Borel space.
+isomorphism there is exactly one uncountable standard Borel space, and every
+standard Borel space is Borel isomorphic to a Borel subset of the real line
+({prf:ref}`cor-standard-borel-real`).
 
 :::{prf:definition} Borel sets and Borel maps
 :label: def-borel-sets
@@ -71,6 +73,41 @@ is a Borel isomorphism of $A$ with $f(A)$
 (Theorem 15.1 and Corollary 15.2 of {cite}`Kechris1995`).
 :::
 
+:::{prf:theorem} Borel Schröder–Bernstein theorem
+:label: thm-borel-schroeder-bernstein
+
+Let $X,Y$ be standard Borel spaces and $f\colon X\to Y$ and $g\colon Y\to X$ Borel
+injections. There are Borel sets $A\subseteq X$ and $B\subseteq Y$ with
+$f(A)=Y\setminus B$ and $g(B)=X\setminus A$. In particular, $X$ and $Y$ are Borel
+isomorphic (Theorem 15.7 of {cite}`Kechris1995`).
+:::
+
+:::{prf:proof}
+We follow the proof of Theorem 15.7 of {cite}`Kechris1995`. By
+{prf:ref}`thm-lusin-souslin`, $f$ and $g$ map Borel sets to Borel sets. Let
+$X_0=X$, $Y_0=Y$, $X_{n+1}=g(f(X_n))$ and $Y_{n+1}=f(g(Y_n))$; these sets are
+Borel. By induction, $f(X_n)\subseteq Y_n$ and $g(Y_n)\subseteq X_n$, so
+$$
+X_n\supseteq g(Y_n)\supseteq X_{n+1}\quad\text{and}\quad Y_n\supseteq
+f(X_n)\supseteq Y_{n+1}
+$$
+for every $n$. Let $X_\infty=\bigcap_nX_n$, $Y_\infty=\bigcap_nY_n$,
+$$
+A=X_\infty\cup\bigcup_n\bigl(X_n\setminus g(Y_n)\bigr),\qquad
+B=\bigcup_n\bigl(Y_n\setminus f(X_n)\bigr),
+$$
+which are Borel. As $f$ and $g$ are injective, $f(X_\infty)=\bigcap_nf(X_n)=
+Y_\infty$, $f(X_n\setminus g(Y_n))=f(X_n)\setminus Y_{n+1}$ and
+$g(Y_n\setminus f(X_n))=g(Y_n)\setminus X_{n+1}$. The space $X$ is the disjoint
+union of $X_\infty$ and the sets $X_n\setminus g(Y_n)$ and $g(Y_n)\setminus
+X_{n+1}$, and $Y$ is the disjoint union of $Y_\infty$ and the sets
+$Y_n\setminus f(X_n)$ and $f(X_n)\setminus Y_{n+1}$. Hence $f(A)=Y\setminus B$
+and $g(B)=X\setminus A$. By {prf:ref}`thm-lusin-souslin`, $f$ is a Borel
+isomorphism of $A$ with $Y\setminus B$ and $g$ one of $B$ with $X\setminus A$,
+so the map equal to $f$ on $A$ and to $g^{-1}$ on $X\setminus A$ is a Borel
+isomorphism of $X$ with $Y$.
+:::
+
 :::{prf:theorem} Isomorphism theorem
 :label: thm-isomorphism-theorem
 
@@ -79,6 +116,27 @@ same cardinality. In particular, any two uncountable standard Borel spaces are
 Borel isomorphic, and every standard Borel space is Borel isomorphic to a
 countable discrete space or to $2^{\mathbb{N}}$
 (Theorem 15.6 of {cite}`Kechris1995`).
+:::
+
+:::{prf:corollary}
+:label: cor-standard-borel-real
+
+Every standard Borel space is Borel isomorphic to a Borel subset of
+$\mathbb{R}$, with its relative Borel structure. Hence every standard Borel space
+$X$ has a Borel injection $X\to\mathbb{R}$ that is a Borel isomorphism of $X$
+with its image, a Borel set.
+:::
+
+:::{prf:proof}
+Let $X$ be a standard Borel space. If $X$ is uncountable, it is Borel isomorphic to
+the uncountable Polish space $\mathbb{R}$ by
+{prf:ref}`thm-isomorphism-theorem`. If $X$ is countable, let $S\subseteq
+\mathbb{N}\subseteq\mathbb{R}$ be a set with the cardinality of $X$. Then $S$ is
+closed in $\mathbb{R}$, hence Polish by {prf:ref}`prop-polish-operations`
+and Borel in $\mathbb{R}$, and the Borel sets of the space $S$ are the Borel subsets
+of $\mathbb{R}$ contained in $S$. By {prf:ref}`thm-isomorphism-theorem`, $X$ is
+Borel isomorphic to $S$. Composing with the inclusion of the image into
+$\mathbb{R}$ gives the injection.
 :::
 
 :::{prf:remark}
