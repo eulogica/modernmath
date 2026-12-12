@@ -37,7 +37,7 @@ stem	primary	secondary	note
 03-mathematical-logic/31-operator-ranges	03E15	47A05 46A04	ranges of operators; Fréchet subspaces
 03-mathematical-logic/32-computability-relations	03E15	03D30 03D28	Turing equivalence and other computability-theoretic relations as countable Borel equivalence relations
 03-mathematical-logic/33-compact-realisations	03E15	46B45	ℓ^p equivalence relations on the Hilbert cube and on a dyadic grid; Gao's reduction to ℓ^∞
-03-mathematical-logic/34-reducibility-map	03E15	20F65 20K15 37B05 37B10 20F67 20E08 20F06	A map of Borel reducibility among benchmarks and classification problems from algebra, dynamics and geometric group theory
+03-mathematical-logic/34-reducibility-map	03E15	20F65 20K15 37B05 37B10	A map of Borel reducibility among benchmarks and classification problems from algebra, dynamics and geometric group theory
 06-order/01-partially-ordered-groups	06F15	20F60	
 06-order/02-bi-orderable-groups	06F15	20F60	
 06-order/03-archimedean-groups	06F15	06F20	Hölder: Archimedean groups are abelian
@@ -102,7 +102,7 @@ stem	primary	secondary	note
 20-group-theory/10-quasi-isometries	20F65	51F30 43A07	word metrics, quasi-isometries, bi-Lipschitz equivalence of nonamenable groups
 20-group-theory/11-hyperbolic-groups	20F67	20F65 57K32 53C24	hyperbolic groups, Agol's theorem, Schwartz's pattern rigidity
 20-group-theory/12-acylindrically-hyperbolic-groups	20F67	20F65 20E07	acylindrical hyperbolicity, hyperbolically embedded subgroups, malnormal embeddings
-20-group-theory/13-finitely-generated-groups	20F05	03E15 20F65	isomorphism, commensurability, virtual isomorphism and quasi-isometry under Borel reducibility
+20-group-theory/13-finitely-generated-groups	20F05	03E15 20F65 20F67 20E08 20F06	isomorphism, commensurability, virtual isomorphism and quasi-isometry under Borel reducibility
 20-group-theory/14-countable-abelian-groups	20K15	20K10 20K20 03E15	Ulm and Baer invariants, finite rank, Borel completeness
 22-topological-groups/01-topological-groups	22A05	54H11	
 22-topological-groups/02-subgroups-quotients-products	22A05	54H11	

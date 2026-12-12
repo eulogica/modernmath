@@ -59,3 +59,5 @@ sec:proofs-existence	sec:cc-existence
 sec:proofs-frechet-banach	sec:cc-frechetable
 sec:proofs-operator-ranges	sec:cc-additive-ranges
 sec:cc-final-proofs	sec:cc-classification-subspaces
+sec:proofs-qi-isomorphism	sec:qo-main-results
+sec:proofs-qi-ksigma	sec:qk-main-results
