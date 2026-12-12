@@ -46,3 +46,16 @@ eq:ind-variance-intro	thm:ind-variance
 sec:proofs-inductive-limits	sec:inductive-limits
 sec:ind-main-results	sec:inductive-limits
 sec:ind-encyclopaedia-proofs	sec:inductive-limits
+thm:cc-classification	thm:cc-polish-subgroup-classification
+eq:cc-upper	thm:cc-polish-subgroup-classification
+thm:cc-classification-nonarchimedean	thm:cc-classifiable-classes
+thm:cc-classification-frechet	thm:cc-frechet-classification
+thm:cc-classification-banach	thm:cc-banach-classification
+sec:cc-main-results	sec:cc-classification-theorem
+sec:proofs-polish-subgroups	sec:polish-subgroups
+sec:proofs-complexity	sec:cc-complexity-solecki
+sec:proofs-coset-maps	sec:cc-coset-maps
+sec:proofs-existence	sec:cc-existence
+sec:proofs-frechet-banach	sec:cc-frechetable
+sec:proofs-operator-ranges	sec:cc-additive-ranges
+sec:cc-final-proofs	sec:cc-classification-subspaces

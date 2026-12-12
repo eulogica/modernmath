@@ -13,7 +13,8 @@ further restrictions in the additive and difference classes
 \cite[Theorems~1.1--1.3]{BDP2000}. This section records these restrictions and
 the classification of the ranges in Lupini's paper
 \cite{LupiniPolishSubgroupsArXiv2026}, in the notation of
-Definition~\ref{def:cc-fractional-classes}.
+Definition~\ref{def:cc-fractional-classes}. The paper, in its second arXiv version, has not
+been refereed; its results are proved here by its arguments.
 
 \begin{definition}[Fr\'echet and Banach subspaces]\label{def:cc-frechet-banach}
 \uses{def:cc-polish-subgroup, prop:cc-polish-subgroup-ranges}
@@ -57,187 +58,6 @@ Malicki showed that every infinite-dimensional separable Banach space has
 Polishable subspaces of arbitrarily high Borel class
 \cite[Corollary~4]{Malicki2008}.
 
-\begin{theorem}[Lupini \cite{LupiniPolishSubgroupsArXiv2026}]\label{thm:cc-frechet-classification}
-\uses{def:cc-frechet-banach, def:cc-fractional-classes, thm:cc-polish-subgroup-classification, thm:cc-solecki-minimality}
-The Borel indices of the ranges of nonsurjective continuous linear maps between
-separable Fr\'echet spaces are exactly the indices in
-$\omega_1^{\boldsymbol\Delta}$, with the complexity classes given by the table
-of fractional indices. For a Fr\'echet subspace $Y$ of a separable Fr\'echet
-space $X$ and $\alpha<\omega_1$, the Solecki subgroup $s^Y_\alpha(X)$ is the
-smallest $\boldsymbol{\Pi}^0_{1+\alpha+1}$ Fr\'echet subspace of $X$
-containing $Y$.
-\end{theorem}
-
-\begin{proof}
-\uses{thm:cc-classification-frechet, thm:cc-characterize-solecki-frechet}
-These are Theorems~\ref{thm:cc-classification-frechet}
-and~\ref{thm:cc-characterize-solecki-frechet}.
-\end{proof}
-
-\begin{theorem}[Lupini \cite{LupiniPolishSubgroupsArXiv2026}]\label{thm:cc-banach-classification}
-\uses{def:cc-frechet-banach, def:cc-fractional-classes, thm:bdp-restrictions, thm:cc-frechet-classification}
-The Borel indices of the ranges of nonsurjective continuous linear maps between
-separable Banach spaces are exactly the indices in $\mathcal I_{\mathrm B}$,
-that is, all the indices in $\omega_1^{\boldsymbol\Delta}$ except the positive
-limit ordinals. Every such index occurs in every separable
-infinite-dimensional Banach space $Y$: for every $\xi\in\mathcal I_{\mathrm B}$
-there are a separable Banach space $X$ and a compact injective linear operator
-$S\colon X\to Y$ with $\ell_{\boldsymbol\Delta}(S(X);Y)=\xi$, and for $\xi>0$
-the range can be chosen dense.
-\end{theorem}
-
-\begin{proof}
-\uses{thm:cc-classification-banach, cor:cc-banach-fixed-target}
-These are Theorem~\ref{thm:cc-classification-banach} and
-Corollary~\ref{cor:cc-banach-fixed-target}.
-\end{proof}
-
-Much of this realisation theory is classical. Banakh, Dobrowolski and Plichko
-stated the fixed-target assertions in
-\cite[Theorems~2.6--2.8 and Proposition~2.10]{BDP2000}, apart from the classes
-$D(\boldsymbol{\Pi}^0_{1+\lambda+1})$ with $\lambda$ zero or a countable
-limit; the closed case is elementary. Ding and Gao, and Malicki, constructed
-arbitrarily complex ranges in fixed targets
-\cite{DingGao2008,Malicki2008}. Two constructions complete the realisations:
-Theorems~\ref{thm:cc-successor-additive} and~\ref{thm:cc-bdp-question}
-\cite[Subsection~1.4]{LupiniPolishSubgroupsArXiv2026}.
-
-\begin{remark}[The questions of Malicki]\label{rem:cc-malicki-questions}
-\uses{thm:cc-banach-classification, thm:farah-solecki}
-Malicki ended his paper, received in January 2007, with two questions
-\cite[p.~322]{Malicki2008}. The first asks whether, for a given Banach space
-$Y$, there is a single Banach space whose images in $Y$ under linear embeddings
-have unbounded Borel complexity. The fixed-domain construction of Banakh,
-Dobrowolski and Plichko, published in 2000, already answers it affirmatively:
-for every separable nonquasireflexive Banach space $X$, every separable Banach
-space $Y$ and every $\alpha<\omega_1$ there is a compact injective dense
-operator $T\colon X\to Y$ with
-$T(X)\in\boldsymbol{\Pi}^0_{1+\alpha+2}(Y)\setminus\boldsymbol{\Pi}^0_{1+\alpha+1}(Y)$
-\cite[Theorem~2.6]{BDP2000}. The second asks whether, for a given
-$\alpha<\omega_1$, some Banach space has all its nontrivial Polishable
-subspaces of Borel class higher than $\alpha$. With nontrivial understood as
-nonclosed, no lower bound beyond the obvious one holds: a nonclosed Polish
-subgroup is never $\boldsymbol{\Pi}^0_2$ (Theorem~\ref{thm:farah-solecki}),
-and every separable infinite-dimensional Banach space $Y$ has a dense Banach
-subspace of complexity class $\boldsymbol{\Sigma}^0_2$, the index $\tfrac12$
-of Theorem~\ref{thm:cc-banach-classification}. This already follows from the
-case $\alpha=0$ of \cite[Theorem~2.7]{BDP2000}
-\cite[Subsection~1.4]{LupiniPolishSubgroupsArXiv2026}; see also
-\cite[Section~5.5]{LupiniOperatorImages2026}.
-\end{remark}
-
-\begin{theorem}[Banakh--Dobrowolski--Plichko \cite{BDP2000}, Lupini \cite{LupiniPolishSubgroupsArXiv2026}]\label{thm:cc-successor-additive}
-\uses{def:cc-frechet-banach, def:cc-solecki-subgroups, thm:cc-solecki-rank-classes}
-Let $\lambda$ be zero or a countable limit, let $1\leq n<\omega$, and put
-$\beta=1+\lambda+n$. There are a Banach space $X$ with separable bidual and a
-compact injective linear operator $T\colon X\to\ell_2$ whose range $H$
-satisfies
-$H\in\boldsymbol{\Sigma}^0_\beta(\ell_2)\setminus\boldsymbol{\Pi}^0_\beta(\ell_2)$.
-The Solecki rank of $H$ in $\ell_2$ is $\lambda+n$, and
-$H\in\boldsymbol{\Sigma}^0_2\bigl(s^H_{\lambda+n-1}(\ell_2)\bigr)$.
-\end{theorem}
-
-\begin{proof}
-\uses{thm:cc-additive-ranges}
-This is Theorem~\ref{thm:cc-additive-ranges}, with $\alpha=\lambda+n$.
-\end{proof}
-
-The existence assertion is \cite[Theorem~2.7]{BDP2000}. The paper
-\cite{LupiniPolishSubgroupsArXiv2026} gives a complete proof, using a
-quotient-norm construction and a saturated-fibre calculation in place of the
-norm-closedness and ball-image steps in Case~2 of the proof of
-\cite[Theorem~1.10]{BDP2000}, which is used for the classes
-$\boldsymbol{\Sigma}^0_{1+\lambda+n+1}$ with $n\geq1$. For $n\geq2$ these
-ranges realise the additive alternative in
-Theorem~\ref{thm:cc-solecki-rank-classes}.
-
-\begin{corollary}[A question of Hjorth, Kechris and Louveau]\label{cor:cc-hkl-question}
-\uses{thm:cc-successor-additive, thm:cc-potential-coset, def:cc-potential-complexity}
-Let $\lambda$ be zero or a countable limit and let $2\leq n<\omega$. There is a
-continuous action of a Polish group on a Polish space whose orbit equivalence
-relation is potentially $\boldsymbol{\Sigma}^0_{1+\lambda+n}$ but not
-potentially $\boldsymbol{\Pi}^0_{1+\lambda+n}$; in the terminology of
-\cite[p.~65]{HKL1998}, its potential class is
-$\boldsymbol{\Sigma}^0_{1+\lambda+n}$. In particular, $\boldsymbol{\Sigma}^0_3$
-is the potential class of the orbit equivalence relation of a continuous action
-of a Polish group \cite[Subsection~1.5]{LupiniPolishSubgroupsArXiv2026}. None of
-these classes is the potential class of the orbit equivalence relation of a
-Borel action of a closed subgroup of $S_\infty$ \cite[Theorem~1]{HKL1998}.
-\end{corollary}
-
-\begin{proof}
-\uses{thm:cc-successor-additive, thm:cc-potential-coset}
-Put $\beta=1+\lambda+n$, and let $H$ be the range of the operator
-$T\colon X\to\ell_2$ of Theorem~\ref{thm:cc-successor-additive}, so that
-$H\in\boldsymbol{\Sigma}^0_\beta(\ell_2)\setminus\boldsymbol{\Pi}^0_\beta(\ell_2)$.
-The Polish group $H$, with the topology transported from $X$, acts continuously
-on $\ell_2$ by $h\cdot x=x-h$, since the inclusion of $H$ into $\ell_2$ is
-continuous, and the orbit equivalence relation of this action is the coset
-relation $E_H^{\ell_2}$. By Theorem~\ref{thm:cc-potential-coset},
-$E_H^{\ell_2}$ is potentially $\boldsymbol{\Sigma}^0_\beta$ and not potentially
-$\boldsymbol{\Pi}^0_\beta$. The case $\lambda=0$, $n=2$ gives
-$\boldsymbol{\Sigma}^0_3$. The classes $\boldsymbol{\Sigma}^0_{1+\lambda+n}$
-with $n\geq2$ do not occur in the list of \cite[Theorem~1]{HKL1998}.
-\end{proof}
-
-Hjorth, Kechris and Louveau, in their paper received in December 1996,
-remarked that very little was known about the potential Wadge classes of the
-orbit equivalence relations of actions of general Polish groups, and that it
-was unknown, for example, whether $\boldsymbol{\Sigma}^0_3$ can be such a class
-\cite[p.~68]{HKL1998}. Corollary~\ref{cor:cc-hkl-question} answers this. For
-Polish subgroups and classes from the third level on, they had already
-identified the potential class of the coset relation with the complexity class
-of the subgroup \cite[Proposition~5.1, p.~88]{HKL1998}, so within this family
-the question asks for a Polish subgroup of complexity class
-$\boldsymbol{\Sigma}^0_3$. Operator ranges of this class are asserted to exist
-in \cite[Theorem~2.7]{BDP2000}, but in this case the proof there passes through
-the step of \cite[Theorem~1.10]{BDP2000} discussed above
-\cite[Subsection~1.5]{LupiniPolishSubgroupsArXiv2026}.
-
-\begin{theorem}[Lupini \cite{LupiniPolishSubgroupsArXiv2026}]\label{thm:cc-bdp-question}
-\uses{def:cc-frechet-banach, def:cc-complexity-class, thm:farah-solecki}
-For every positive countable limit ordinal $\lambda$ there are a separable
-Banach space $X$ and a compact injective linear operator
-$T\colon X\to\ell_2$ whose range has complexity class
-$D(\boldsymbol{\Pi}^0_{\lambda+1})$: it belongs to
-$D(\boldsymbol{\Pi}^0_{\lambda+1})(\ell_2)$ but to neither
-$\boldsymbol{\Sigma}^0_{\lambda+1}(\ell_2)$ nor
-$\boldsymbol{\Pi}^0_{\lambda+1}(\ell_2)$. Its Solecki rank is $\lambda+1$.
-\end{theorem}
-
-\begin{proof}
-\uses{thm:farah-solecki, def:cc-fractional-classes, thm:cc-limit-difference}
-Theorem~\ref{thm:cc-limit-difference} gives a range $N$ of Solecki rank
-$\lambda+1$ with $\ell_{\boldsymbol\Delta}(N;\ell_2)=\lambda+1/2+\varepsilon$.
-Thus $N$ belongs to
-$\Gamma_{\lambda+1/2+\varepsilon}=D(\boldsymbol{\Pi}^0_{\lambda+1})$ and not
-to $\Gamma_{\lambda+1/2}=\boldsymbol{\Sigma}^0_{\lambda+1}$. If $N$ were
-$\boldsymbol{\Pi}^0_{\lambda+1}$, it would be $\boldsymbol{\Pi}^0_\lambda$ by
-Theorem~\ref{thm:farah-solecki}, and its Borel class would be at most
-$\lambda$.
-\end{proof}
-
-This answers affirmatively a question of Banakh, Dobrowolski and Plichko
-\cite[Question~2.11, p.~47]{BDP2000}: in the present indexing, whether at
-every positive countable limit $\lambda$ an operator image can belong to
-$D(\boldsymbol{\Pi}^0_{\lambda+1})$ without belonging to
-$\boldsymbol{\Sigma}^0_{\lambda+1}$ or $\boldsymbol{\Pi}^0_{\lambda+1}$; they
-note that the zero case in their indexing was known. Their definition permits
-a Fr\'echet domain, and the group construction, specialised to linear spaces,
-already gives an affirmative answer in that generality. The domain of the
-Banach construction contains a closed copy of $\ell_1$. The problem is also
-discussed in \cite[Section~7.5]{LupiniCorrigendum2026} and
-\cite[Theorem~B(4), Sections~4.1 and~4.5]{LupiniOperatorImages2026}; the
-latter gives stronger nuclear realisations using the construction of the
-Corrigendum \cite[Subsection~1.5]{LupiniPolishSubgroupsArXiv2026}. In a problem list
-published in 2007, Banakh, Cauty and Zarichnyi wrote, citing \cite{BDP2000},
-that each Borel class of their list of classes of operator images between
-separable Banach spaces, the difference classes included, contains an operator
-image \cite[p.~615]{BanakhCautyZarichnyi2007}; for the classes
-$D(\boldsymbol{\Pi}^0_{\lambda+1})$ with $\lambda$ a positive limit,
-\cite{BDP2000} gives no construction and asks Question~2.11 instead
-\cite[Subsection~1.5]{LupiniPolishSubgroupsArXiv2026}.
-
 \begin{definition}[Coefficient spaces]\label{def:cc-coefficient-space}
 \uses{def:cc-frechet-banach}
 Let $X$ be a Banach space with a Schauder basis $(x_n)$. Its \emph{coefficient
@@ -280,15 +100,6 @@ For coefficient spaces it already follows from
 \cite[p.~2198]{LupiniJEMS2026} and discussed further in
 \cite[Theorem~A(i), Section~5.4, Proposition~5.6]{LupiniOperatorImages2026}.
 
-\subsection{Proofs: Fr\'echet and Banach subspaces}\label{sec:proofs-frechet-banach}
-
-This subsection and the three that follow continue
-Section~\ref{sec:proofs-polish-subgroups}. They reproduce Sections~10 and~11 and
-Appendix~A of the paper \cite{LupiniPolishSubgroupsArXiv2026}, in its second arXiv
-version, with the conventions described there. As the encyclopaedia requires every
-result to be proved, the argument for Theorem~\ref{thm:cc-characterize-solecki-frechet},
-which the paper gives in the sentence before it, is set out as its proof.
-
 \subsection{Fr\'echet subspaces}\label{sec:cc-frechetable}
 
 In this and the following section, we assume all the vector spaces to be
@@ -300,7 +111,7 @@ Polish group. In analogy with the notion of Polish subgroup of a Polish
 group, we consider the notion of Fr\'echet subspace of a separable Fr
 \'{e}chet space.
 
-\begin{definition}\label{def:cc-frechetable}
+\begin{definition}[{\cite[Definition~10.1]{LupiniPolishSubgroupsArXiv2026}}]\label{def:cc-frechetable}
 \uses{def:cc-polish-subgroup}
 Suppose that $X$ is a separable Fr\'{e}chet
 space, and $Y$ is a subspace of $X$.\ Then we call $Y$ a \emph{Fr\'echet subspace} if there exists a separable Fr\'{e}chet space topology on $Y$
@@ -344,7 +155,7 @@ convex. A Polish abelian group is complete in its group uniformity;
 \cite[Proposition~3.33 and Corollary~3.36]{Osborne2014}
 then give the Fr\'echet property.
 
-\begin{lemma}\label{lem:cc-frechetable-solecki}
+\begin{lemma}[{\cite[Lemma~10.2]{LupiniPolishSubgroupsArXiv2026}}]\label{lem:cc-frechetable-solecki}
 \uses{def:cc-frechetable}
 Suppose that $X$ is a separable Fr\'{e}chet
 space, and $Y$ a Fr\'echet subspace of $X$. The first Solecki subgroup 
@@ -370,7 +181,7 @@ remarks above again.
 
 We have the following.
 
-\begin{theorem}\label{thm:cc-characterize-solecki-frechet}
+\begin{theorem}[{\cite[Theorem~10.3]{LupiniPolishSubgroupsArXiv2026}}]\label{thm:cc-characterize-solecki-frechet}
 \uses{def:cc-frechetable}
 Suppose that $X$ is a separable
 Fr\'{e}chet space, $Y$ is a Fr\'echet subspace of $X$, and $\alpha
@@ -398,15 +209,14 @@ by his Corollaire~53 and Theorem~\ref{thm:cc-characterize-solecki-frechet}.
 The group construction of Section~\ref{sec:cc-existence}, carried
 out over the base group $(\mathbb R,+)$, gives Fr\'echet realisations.
 
-\begin{theorem}\label{thm:cc-complexity-frechetable}
+\begin{theorem}[{\cite[Theorem~10.4]{LupiniPolishSubgroupsArXiv2026}}]\label{thm:cc-complexity-frechetable}
 \uses{def:cc-frechetable}
 Let $\xi\in\mathcal I_{\mathbb Z}$ and let $X$ be a nontrivial
 separable Fr\'echet space. There exists a proper Fr\'echet subspace $Y$ of
 $X^{\mathbb N}$ with $\ell_{\boldsymbol\Delta}(Y;X^{\mathbb N})=\xi$.
 \end{theorem}
 
-\begin{proof}[Proof of Theorem~\ref{thm:cc-complexity-frechetable}]
-\proves{thm:cc-complexity-frechetable}
+\begin{proof}
 \uses{thm:cc-complexityp}
 The closed class $\boldsymbol\Pi^0_1$ is realised by $\{0\}$ in
 the nontrivial space $X^{\mathbb N}$. For the other classes,
@@ -428,7 +238,7 @@ Extension from a closed subspace preserves all required upper
 bounds, and restriction preserves the exact lower bounds.
 \end{proof}
 
-The additional successor additive classes in Theorem~\ref{thm:cc-classification-frechet} are supplied by Theorem~\ref{thm:cc-additive-ranges}; its Banach spaces are already separable Fr\'echet spaces.
+The additional successor additive classes in Theorem~\ref{thm:cc-frechet-classification} are supplied by Theorem~\ref{thm:cc-additive-ranges}; its Banach spaces are already separable Fr\'echet spaces.
 
 \subsection{Banach subspaces}\label{sec:cc-banachable}
 
@@ -452,7 +262,7 @@ $D(\boldsymbol\Pi^0_{1+\lambda+1})$ with $\lambda$ zero or a countable
 limit, the case $\lambda=0$ being noted there as known; the closed
 case is elementary. Sections~\ref{sec:cc-additive-ranges}
 and~\ref{sec:cc-banach-realizations} supply the additive and difference
-realisations, and Appendix~\ref{sec:cc-tree-spaces} gives explicit
+realisations, and Subsection~\ref{sec:cc-tree-spaces} gives explicit
 models of the multiplicative classes, with all their Solecki stages
 computed.
 
@@ -465,15 +275,11 @@ space are also Banach subspaces. Recall that a subset $A$ of a topological vecto
 space $Z$ is bounded if for every zero neighbourhood $U$ in $Z$ there exists $t>0$ such that $A\subseteq tU$. A Fr\'{e}chet space is a Banach space if and
 only if it has a bounded zero neighbourhood.
 
-\begin{proposition}\label{prop:cc-banachable-successors}
+\begin{proposition}[{\cite[Proposition~11.1]{LupiniPolishSubgroupsArXiv2026}}]\label{prop:cc-banachable-successors}
 Suppose that $V$ is a separable Fr\'{e}chet space, $X\subseteq V$ is
 a Banach subspace. Then $s_{\alpha +1}^{X}\left( V\right) \subseteq V$ is
 a Banach subspace for every $\alpha <\omega _{1}$.
 \end{proposition}
-
-In canonical-model form this is
-\cite[Th\'eor\`eme~38]{SaintRaymond1976}, via the identification
-following Theorem~\ref{thm:cc-characterize-solecki-frechet}.
 
 \begin{proof}
 It suffices to consider the case $\alpha =0$. Let $B$ be a bounded zero
@@ -485,38 +291,19 @@ Thus, $C$ is a bounded zero neighbourhood in $s_{1}^{X}\left( V\right) $.
 Whence, $s_{1}^{X}\left( V\right) $ is a Banach space.
 \end{proof}
 
-\begin{theorem}\label{thm:cc-complexity-banachable}
-Let $V$ be a separable Fr\'echet space and let $H$ be a proper
-Banach subspace of $V$. Then
-$\ell_{\boldsymbol\Delta}(H;V)\in\mathcal I_{\mathrm B}$.
-Conversely, for every $\xi\in\mathcal I_{\mathrm B}$ and every
-nontrivial separable Banach space $Z$, there is a proper Banach
-subspace $H$ of $c_0(\mathbb N;Z)$ with
-$\ell_{\boldsymbol\Delta}(H;c_0(\mathbb N;Z))=\xi$.
-It can be chosen as the range of a compact injective linear operator
-from a separable Banach space. Here $c_0(\mathbb N;Z)$ is the
-supremum-norm space of norm-null sequences in $Z$.
-\end{theorem}
-
-The upper restriction follows from
-Corollary~\ref{cor:cc-banachable-limit-collapse} and
-Theorem~\ref{thm:cc-complexity}. The realisations are obtained in
-Corollaries~\ref{cor:cc-banach-realizations}
-and~\ref{cor:cc-banach-fixed-target}, and the proof is completed in
-Subsection~\ref{sec:cc-final-proofs}.
+In canonical-model form this is
+\cite[Th\'eor\`eme~38]{SaintRaymond1976}, via the identification
+following Theorem~\ref{thm:cc-characterize-solecki-frechet}.
 
 We begin with showing that a Banach subspace of a separable Fr\'{e}chet
 space cannot have complexity class $\boldsymbol{\Pi }_{\lambda }^{0}$ for
 some countable limit ordinal $\lambda $.
 
-\begin{proposition}\label{prop:cc-banachable-limit}
+\begin{proposition}[{\cite[Proposition~11.3]{LupiniPolishSubgroupsArXiv2026}}]\label{prop:cc-banachable-limit}
 \uses{def:cc-frechetable}
 Suppose that $V$ is a separable Fr\'{e}
 chet space, and $X\subseteq V$ is a Fr\'echet subspace. Suppose that $s_{\alpha }^{X}\left( V\right) $ is a Banach space for some positive limit ordinal $\alpha $. Then $X$ has Solecki rank \emph{less than} $\alpha $.
 \end{proposition}
-
-The corresponding canonical-model stabilisation is contained in
-\cite[Th\'eor\`eme~38]{SaintRaymond1976}.
 
 \begin{proof}
 Put $S=s_\alpha^X(V)$ and choose a bounded zero neighbourhood $B$ in
@@ -537,7 +324,10 @@ this group. Since the tower eventually reaches $X$, it follows
 that $X=s_\beta^X(V)$, and its rank is at most $\beta<\alpha$.
 \end{proof}
 
-\begin{corollary}\label{cor:cc-banachable-limit-collapse}
+The corresponding canonical-model stabilisation is contained in
+\cite[Th\'eor\`eme~38]{SaintRaymond1976}.
+
+\begin{corollary}[{\cite[Corollary~11.4]{LupiniPolishSubgroupsArXiv2026}}]\label{cor:cc-banachable-limit-collapse}
 Suppose that $V$ is a separable Fr\'{e}chet space, and $X\subseteq V$ is a
 Banach subspace.\ If $X$ is $\boldsymbol{\Pi }_{\lambda }^{0}$ for some
 limit ordinal $\lambda <\omega _{1}$, then $X$ is $\boldsymbol{\Pi }_{\beta
@@ -552,7 +342,7 @@ for some $\beta <\lambda $, and hence $X$ is $\boldsymbol{\Pi }_{1+\beta
 +1}^{0}$ by Theorem \ref{thm:cc-characterize-solecki} again.
 \end{proof}
 
-\subsection{Appendix: Banach tree spaces}\label{sec:cc-tree-spaces}
+\subsection{Banach tree spaces}\label{sec:cc-tree-spaces}
 
 This appendix gives explicit Banach-space models of the
 multiplicative classes, with all their Solecki stages computed.
@@ -560,7 +350,7 @@ Saint Raymond constructed Banach operator images of these classes
 \cite[Th\'eor\`eme~21 and Corollaire~24]{SaintRaymond1976},
 and his operators are the ones used in
 Corollary~\ref{cor:cc-banach-realizations}; the main theorems do not
-depend on this appendix. Subsection~\ref{sec:cc-printed-banach-spaces}
+depend on this subsection. Subsection~\ref{sec:cc-printed-banach-spaces}
 defines the spaces, Subsection~\ref{sec:cc-printed-approximation}
 constructs norm-controlled finite truncations,
 Subsection~\ref{sec:cc-relative-multiplicative} computes the relative
@@ -622,7 +412,7 @@ Denote by
 $\|x\|_\gamma$ the maximum of the two displayed $c_0$ norms;
 $\|x\|_0$ is the usual norm on $c_0(T_0;Z)$.
 
-\begin{lemma}\label{lem:cc-printed-banach}
+\begin{lemma}[{\cite[Lemma~A.1]{LupiniPolishSubgroupsArXiv2026}}]\label{lem:cc-printed-banach}
 For every $\gamma\leq\alpha$, $X_\gamma$ is a separable Banach
 space. For $\xi<\gamma$ and $x\in X_\gamma$,
 \[
@@ -631,6 +421,7 @@ space. For $\xi<\gamma$ and $x\in X_\gamma$,
 Every node value of rank at most $\gamma$ is continuous on
 $X_\gamma$, and $X_{<\gamma}$ has its projective Fr\'echet topology.
 \end{lemma}
+
 \begin{proof}
 The row coordinates contributing to $\|x\|_\xi$ also occur at
 level $\gamma$. For a crossing coordinate $(v,k)\in C_\xi$,
@@ -664,7 +455,7 @@ where $u\leq v$ means that $u$ is a descendant of $v$ or equals $v$.
 Given leaf coordinates $x$, let $P_Fx$ agree with $x$ on the
 leaves in $\downarrow F$ and vanish on the other leaves.
 
-\begin{lemma}\label{lem:cc-printed-truncation}
+\begin{lemma}[{\cite[Lemma~A.2]{LupiniPolishSubgroupsArXiv2026}}]\label{lem:cc-printed-truncation}
 Let $0\leq\gamma\leq\alpha$, $x\in X_\gamma$, and
 $F\subseteq T_{\leq\gamma}$ be finite. Then $P_Fx\in X_\alpha$.
 At every node its value is $x(v)$ if $v\in\downarrow F$, and
@@ -677,6 +468,7 @@ If $\gamma>0$ and $F\subseteq T_{<\gamma}$, then also
  \|P_Fx\|_\alpha\leq\|x\|_\gamma.
 \end{equation}
 \end{lemma}
+
 \begin{proof}
 Put $D=\downarrow F$ and $y=P_Fx$. Induction on node rank proves
 the asserted formula for the values. At a node in $D$, the entire
@@ -712,7 +504,7 @@ $C_\alpha$ is empty, this proves
 \eqref{eq:cc-printed-truncation-bound}.
 \end{proof}
 
-\begin{lemma}\label{lem:cc-printed-density-balls}
+\begin{lemma}[{\cite[Lemma~A.3]{LupiniPolishSubgroupsArXiv2026}}]\label{lem:cc-printed-density-balls}
 The space $X_\alpha$ is dense in $X_\gamma$ for every
 $\gamma<\alpha$. For $0<\gamma<\alpha$ and every $r>0$,
 \begin{equation}\label{eq:cc-printed-ball-closure}
@@ -721,6 +513,7 @@ $\gamma<\alpha$. For $0<\gamma<\alpha$ and every $r>0$,
  \qquad B_\xi(r)=\{x\in X_\xi:\|x\|_\xi\leq r\}.
 \end{equation}
 \end{lemma}
+
 \begin{proof}
 \uses{lem:cc-printed-truncation}
 Fix $x\in X_\gamma$ and $\varepsilon>0$. Choose a finite set
@@ -758,10 +551,11 @@ The defining conditions give a relative multiplicative upper bound
 at each stage. An insertion map from a weighted sequence space
 provides the matching lower bound, through the following fact.
 
-\begin{lemma}\label{lem:cc-c0-cube-trace}
+\begin{lemma}[{\cite[Lemma~A.4]{LupiniPolishSubgroupsArXiv2026}}]\label{lem:cc-c0-cube-trace}
 The set $c_0\cap[-1,1]^{\mathbb N}$ is not
 $\boldsymbol\Sigma^0_3$ in the product cube.
 \end{lemma}
+
 \begin{proof}
 \uses{prop:cc-pi3-local}
 Indeed, if this trace were $\boldsymbol{\Sigma}^0_3$ in the cube,
@@ -777,10 +571,11 @@ $n\geq k$. Thus $V_m$ cannot be $G_\delta$ in that cube, a
 contradiction.
 \end{proof}
 
-\begin{lemma}\label{lem:cc-printed-relative-pi3}
+\begin{lemma}[{\cite[Lemma~A.5]{LupiniPolishSubgroupsArXiv2026}}]\label{lem:cc-printed-relative-pi3}
 For every $0<\gamma\leq\alpha$, the complexity class of
 $X_\gamma$ in $X_{<\gamma}$ is $\boldsymbol{\Pi}^0_3$.
 \end{lemma}
+
 \begin{proof}
 \uses{lem:cc-printed-banach, lem:cc-c0-cube-trace}
 First, $X_\gamma\in\boldsymbol{\Pi}^0_3(X_{<\gamma})$ follows
@@ -870,7 +665,7 @@ The norm-controlled approximations and relative complexity estimates
 now identify each Solecki stage. These identities determine the
 ranks of the multiplicative models.
 
-\begin{theorem}\label{thm:cc-printed-solecki-stages}
+\begin{theorem}[{\cite[Theorem~A.6]{LupiniPolishSubgroupsArXiv2026}}]\label{thm:cc-printed-solecki-stages}
 \uses{def:cc-frechetable}
 For the spaces defined by \eqref{eq:cc-printed-full-definition},
 and every countable ordinal $\beta$ with $1+\beta\leq\alpha$,
@@ -883,6 +678,7 @@ These are equalities of Fr\'echet subspaces with their canonical
 topologies. If $\alpha=1+\rho$, then $X_\alpha$ and $X_{<\alpha}$
 have Solecki ranks $\rho+1$ and $\rho$, respectively, in $X_0$.
 \end{theorem}
+
 \begin{proof}
 \uses{lem:cc-characterize-solecki, lem:cc-printed-density-balls, lem:cc-printed-relative-pi3, thm:cc-characterize-solecki}
 We first show, for $0<\gamma<\alpha$, that
@@ -941,7 +737,7 @@ $X_{1+\beta}$ in $X_{<(1+\beta)}$ show that the earlier stage
 is strictly larger. Hence its rank is $\rho$.
 \end{proof}
 
-\begin{corollary}\label{cor:cc-printed-multiplicative}
+\begin{corollary}[{\cite[Corollary~A.7]{LupiniPolishSubgroupsArXiv2026}}]\label{cor:cc-printed-multiplicative}
 Let $\lambda$ be zero or a countable limit ordinal and let
 $n<\omega$. For $\alpha=1+\lambda+n$, the complexity class of
 $X_\alpha$ in $X_0$ is
@@ -951,6 +747,7 @@ construction with $\alpha=\lambda$, the complexity class of
 $X_{<\lambda}$ in $X_0$ is $\boldsymbol{\Pi}^0_\lambda$, and
 its Solecki rank is $\lambda$.
 \end{corollary}
+
 \begin{proof}
 \uses{thm:cc-printed-solecki-stages, lem:cc-printed-relative-pi3, thm:cc-complexity}
 For the first assertion the preceding Solecki subgroup is
@@ -978,7 +775,7 @@ rank at most $\alpha$, not only the top row. The following example
 shows that convergence of the top row does not imply this condition,
 and that neither does a uniform bound on the lower norms.
 
-\begin{example}\label{ex:cc-banach-limit}
+\begin{example}[{\cite[Example~A.8]{LupiniPolishSubgroupsArXiv2026}}]\label{ex:cc-banach-limit}
 Take $Z=\mathbb R$, $\alpha=\omega$, and $\omega_k=k$ in the notation
 of the present tree construction. There is a continuous map
 \[
@@ -1048,14 +845,6 @@ the defining $c_0$ condition, and the tail norm is
 $\sup_{k>K}|a_k|\to0$. Hence $x(a)\in X_\omega$.
 \end{proof}
 
-\subsection{Proofs: operator ranges of successor additive and limit-successor difference classes}\label{sec:proofs-operator-ranges}
-
-This subsection and the two that follow continue
-Section~\ref{sec:proofs-polish-subgroups}. They reproduce Sections~12 and~13 of the paper
-\cite{LupiniPolishSubgroupsArXiv2026}, in its second arXiv version, with the conventions
-described there. Each result of Sections~\ref{sec:polish-subgroups}--\ref{sec:operator-ranges}
-is proved under its statement there, from those of the paper.
-
 \subsection{Operator ranges of every successor additive complexity}
 \label{sec:cc-additive-ranges}
 
@@ -1072,44 +861,6 @@ canonical models with quotient-norm completions, which gives control
 of their biduals (Subsection~\ref{sec:cc-additive-quotient}), compute the
 images of closed bounded sets, extend a multiplicative operator range
 to an additive one, and construct the initial operators.
-
-\begin{theorem}\label{thm:cc-additive-ranges}
-\uses{thm:cc-complexity}
-Let $\lambda$ be zero or a countable limit ordinal, let $1\leq n<\omega$,
-and put
-\[
- \alpha=\lambda+n,\qquad \beta=1+\lambda+n=1+\alpha.
-\]
-There exist a Banach space $X_\beta$ with separable bidual and a compact
-injective linear operator
-\[
- T_\beta:X_\beta\longrightarrow\ell_2
-\]
-such that
-\[
- T_\beta(X_\beta)\in\boldsymbol\Sigma^0_\beta(\ell_2)\setminus\boldsymbol\Pi^0_\beta(\ell_2).
-\]
-Equivalently, writing $H=T_\beta(X_\beta)$, its Borel index is
-\[
- \ell_{\boldsymbol\Delta}(H;\ell_2)=
- \begin{cases}
-  \lambda+\tfrac12,&n=1,\\
-  \lambda+n-1+\tfrac12-\varepsilon,&n\geq2.
- \end{cases}
-\]
-The Solecki rank of $H$ in $\ell_2$ is exactly $\alpha$, and
-\[
- H\in\boldsymbol\Sigma^0_2\bigl(s_{\lambda+n-1}^H(\ell_2)\bigr).
-\]
-Thus, for $n\geq2$, the additive alternative in
-Theorem~\ref{thm:cc-complexity}(2d) is realised.
-\end{theorem}
-
-\begin{remark}\label{rem:cc-operator-images-additive}
-The classification of operator images in the additive Borel classes is
-developed systematically in \cite{LupiniOperatorImages2026}, which takes the construction of
-this section as one of its inputs.
-\end{remark}
 
 \subsubsection{Notation and classical inputs}
 \label{sec:cc-classical-inputs}
@@ -1245,7 +996,7 @@ norm defined by a total dual subspace. The quotient representation
 of this completion gives the separable-bidual control needed for
 the extension.
 
-\begin{lemma}\label{lem:cc-additive-quotient}
+\begin{lemma}[{\cite[Lemma~12.3]{LupiniPolishSubgroupsArXiv2026}}]\label{lem:cc-additive-quotient}
 Let $E$ be separable Banach and let $M\subseteq E^*$ be a total linear
 subspace, not necessarily norm closed. Define
 \[
@@ -1288,7 +1039,7 @@ $E_M\subseteq Q$ induces an isometric embedding $E_M^{**}\to Q^{**}$.
 Thus separability of $E^{****}$ implies separability of $E_M^{**}$.
 \end{proof}
 
-\begin{lemma}\label{lem:cc-additive-uniqueness}
+\begin{lemma}[{\cite[Lemma~12.4]{LupiniPolishSubgroupsArXiv2026}}]\label{lem:cc-additive-uniqueness}
 Suppose that $j_i:E\to F_i$, $i=1,2$, are continuous dense injections
 into Banach spaces and
 \[
@@ -1315,7 +1066,7 @@ Taking suprema over the dual unit balls yields
 The equivalent norms have isomorphic completions.
 \end{proof}
 
-\begin{corollary}\label{cor:cc-additive-successor-bidual}
+\begin{corollary}[{\cite[Corollary~12.5]{LupiniPolishSubgroupsArXiv2026}}]\label{cor:cc-additive-successor-bidual}
 If $E^{****}$ is separable, every positive successor canonical model
 $N_\xi$ of an injective operator with domain $E$ has separable bidual.
 \end{corollary}
@@ -1343,7 +1094,7 @@ The extension argument requires $G_\delta$ images of closed bounded
 sets. Saturating such a set by the bidual kernel gives the required
 image formula.
 
-\begin{lemma}\label{lem:cc-additive-gdelta}
+\begin{lemma}[{\cite[Lemma~12.6]{LupiniPolishSubgroupsArXiv2026}}]\label{lem:cc-additive-gdelta}
 Let $E$ be a Banach space with separable bidual, let $F$ be Fr\'echet,
 and let $R:E\to F$ be a continuous injection. If
 \[
@@ -1385,7 +1136,7 @@ continuous canonical map $F\to(F^{**},w^*)$ writes $R(C)$ as a closed
 set minus a $\boldsymbol\Sigma^0_2$ set in $F$. It therefore belongs to $\boldsymbol\Pi^0_2(F)$.
 \end{proof}
 
-\begin{lemma}\label{lem:cc-additive-bounded-images}
+\begin{lemma}[{\cite[Lemma~12.7]{LupiniPolishSubgroupsArXiv2026}}]\label{lem:cc-additive-bounded-images}
 Let $E$ be Banach with separable bidual, let $F$ be separable Fr\'echet,
 and let $S:E\to F$ be a continuous injection. If
 \[
@@ -1431,7 +1182,7 @@ We now enlarge a multiplicative operator range to obtain the
 preceding additive class. The closed-sum criterion and bounded-set
 estimates control the enlarged range and its intrinsic Banach topology.
 
-\begin{proposition}\label{prop:cc-additive-extension}
+\begin{proposition}[{\cite[Proposition~12.8]{LupiniPolishSubgroupsArXiv2026}}]\label{prop:cc-additive-extension}
 Let $\eta\geq1$ be countable. Suppose that $E$ is Banach with separable
 fourth dual, $Y$ is separable Banach, and $T:E\to Y$ is an injective
 compact operator with
@@ -1545,7 +1296,7 @@ To apply the extension, we need compact injective operators of
 prescribed multiplicative rank whose domains have separable fourth
 dual. We obtain them from weak-star derived subspaces of $\ell_2(J)^*$.
 
-\begin{lemma}\label{lem:cc-additive-seed}
+\begin{lemma}[{\cite[Lemma~12.9]{LupiniPolishSubgroupsArXiv2026}}]\label{lem:cc-additive-seed}
 Let $J$ be separable James space, and put
 \[
  E=\bigl(\bigoplus_{n\geq1}J\bigr)_{\ell_2}.
@@ -1557,9 +1308,6 @@ $T:E\to\ell_2$ with
 \]
 The space $E^{****}$ is separable.
 \end{lemma}
-
-This is a variant of the compact-range construction in
-\cite[Theorem~2.6]{BDP2000}; we include the dual estimates needed here.
 
 \begin{proof}
 James space has separable dual and is quasi-reflexive of order one
@@ -1609,8 +1357,42 @@ The two applications of \eqref{eq:cc-additive-srcriterion}, at $\eta+1$ and
 at $\eta$, give the asserted multiplicative bounds.
 \end{proof}
 
-\begin{proof}[Proof of Theorem~\ref{thm:cc-additive-ranges}]
-\proves{thm:cc-additive-ranges}
+This is a variant of the compact-range construction in
+\cite[Theorem~2.6]{BDP2000}; we include the dual estimates needed here.
+
+\begin{theorem}[{\cite[Theorem~12.1]{LupiniPolishSubgroupsArXiv2026}}]\label{thm:cc-additive-ranges}
+\uses{thm:cc-complexity}
+Let $\lambda$ be zero or a countable limit ordinal, let $1\leq n<\omega$,
+and put
+\[
+ \alpha=\lambda+n,\qquad \beta=1+\lambda+n=1+\alpha.
+\]
+There exist a Banach space $X_\beta$ with separable bidual and a compact
+injective linear operator
+\[
+ T_\beta:X_\beta\longrightarrow\ell_2
+\]
+such that
+\[
+ T_\beta(X_\beta)\in\boldsymbol\Sigma^0_\beta(\ell_2)\setminus\boldsymbol\Pi^0_\beta(\ell_2).
+\]
+Equivalently, writing $H=T_\beta(X_\beta)$, its Borel index is
+\[
+ \ell_{\boldsymbol\Delta}(H;\ell_2)=
+ \begin{cases}
+  \lambda+\tfrac12,&n=1,\\
+  \lambda+n-1+\tfrac12-\varepsilon,&n\geq2.
+ \end{cases}
+\]
+The Solecki rank of $H$ in $\ell_2$ is exactly $\alpha$, and
+\[
+ H\in\boldsymbol\Sigma^0_2\bigl(s_{\lambda+n-1}^H(\ell_2)\bigr).
+\]
+Thus, for $n\geq2$, the additive alternative in
+Theorem~\ref{thm:cc-complexity}(2d) is realised.
+\end{theorem}
+
+\begin{proof}
 \uses{lem:cc-additive-seed, prop:cc-additive-extension, thm:cc-characterize-solecki, cor:cc-relativize}
 Put $\eta=\lambda+(n-1)$, so $\alpha=\eta+1$ and
 $\beta=1+\eta+1$.
@@ -1652,7 +1434,81 @@ For $\eta=0$ this also follows immediately by restricting to the
 closed subgroup $\overline H$.
 \end{proof}
 
-\begin{corollary}[A successor additive example]\label{cor:cc-additive-counterexample}
+\begin{remark}\label{rem:cc-operator-images-additive}
+The classification of operator images in the additive Borel classes is
+developed systematically in \cite{LupiniOperatorImages2026}, which takes the construction of
+this section as one of its inputs.
+\end{remark}
+
+\begin{theorem}[Banakh--Dobrowolski--Plichko \cite{BDP2000}, Lupini {\cite[Theorem~12.1]{LupiniPolishSubgroupsArXiv2026}}]\label{thm:cc-successor-additive}
+\uses{def:cc-frechet-banach, def:cc-solecki-subgroups, thm:cc-solecki-rank-classes}
+Let $\lambda$ be zero or a countable limit, let $1\leq n<\omega$, and put
+$\beta=1+\lambda+n$. There are a Banach space $X$ with separable bidual and a
+compact injective linear operator $T\colon X\to\ell_2$ whose range $H$
+satisfies
+$H\in\boldsymbol{\Sigma}^0_\beta(\ell_2)\setminus\boldsymbol{\Pi}^0_\beta(\ell_2)$.
+The Solecki rank of $H$ in $\ell_2$ is $\lambda+n$, and
+$H\in\boldsymbol{\Sigma}^0_2\bigl(s^H_{\lambda+n-1}(\ell_2)\bigr)$.
+\end{theorem}
+
+\begin{proof}
+\uses{thm:cc-additive-ranges}
+This is Theorem~\ref{thm:cc-additive-ranges}, with $\alpha=\lambda+n$.
+\end{proof}
+
+The existence assertion is \cite[Theorem~2.7]{BDP2000}. The paper
+\cite{LupiniPolishSubgroupsArXiv2026} gives a complete proof, using a
+quotient-norm construction and a saturated-fibre calculation in place of the
+norm-closedness and ball-image steps in Case~2 of the proof of
+\cite[Theorem~1.10]{BDP2000}, which is used for the classes
+$\boldsymbol{\Sigma}^0_{1+\lambda+n+1}$ with $n\geq1$. For $n\geq2$ these
+ranges realise the additive alternative in
+Theorem~\ref{thm:cc-solecki-rank-classes}.
+
+\begin{corollary}[A question of Hjorth, Kechris and Louveau]\label{cor:cc-hkl-question}
+\uses{thm:cc-successor-additive, thm:cc-potential-coset, def:cc-potential-complexity}
+Let $\lambda$ be zero or a countable limit and let $2\leq n<\omega$. There is a
+continuous action of a Polish group on a Polish space whose orbit equivalence
+relation is potentially $\boldsymbol{\Sigma}^0_{1+\lambda+n}$ but not
+potentially $\boldsymbol{\Pi}^0_{1+\lambda+n}$; in the terminology of
+\cite[p.~65]{HKL1998}, its potential class is
+$\boldsymbol{\Sigma}^0_{1+\lambda+n}$. In particular, $\boldsymbol{\Sigma}^0_3$
+is the potential class of the orbit equivalence relation of a continuous action
+of a Polish group \cite[Subsection~1.5]{LupiniPolishSubgroupsArXiv2026}. None of
+these classes is the potential class of the orbit equivalence relation of a
+Borel action of a closed subgroup of $S_\infty$ \cite[Theorem~1]{HKL1998}.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:cc-successor-additive, thm:cc-potential-coset}
+Put $\beta=1+\lambda+n$, and let $H$ be the range of the operator
+$T\colon X\to\ell_2$ of Theorem~\ref{thm:cc-successor-additive}, so that
+$H\in\boldsymbol{\Sigma}^0_\beta(\ell_2)\setminus\boldsymbol{\Pi}^0_\beta(\ell_2)$.
+The Polish group $H$, with the topology transported from $X$, acts continuously
+on $\ell_2$ by $h\cdot x=x-h$, since the inclusion of $H$ into $\ell_2$ is
+continuous, and the orbit equivalence relation of this action is the coset
+relation $E_H^{\ell_2}$. By Theorem~\ref{thm:cc-potential-coset},
+$E_H^{\ell_2}$ is potentially $\boldsymbol{\Sigma}^0_\beta$ and not potentially
+$\boldsymbol{\Pi}^0_\beta$. The case $\lambda=0$, $n=2$ gives
+$\boldsymbol{\Sigma}^0_3$. The classes $\boldsymbol{\Sigma}^0_{1+\lambda+n}$
+with $n\geq2$ do not occur in the list of \cite[Theorem~1]{HKL1998}.
+\end{proof}
+
+Hjorth, Kechris and Louveau, in their paper received in December 1996,
+remarked that very little was known about the potential Wadge classes of the
+orbit equivalence relations of actions of general Polish groups, and that it
+was unknown, for example, whether $\boldsymbol{\Sigma}^0_3$ can be such a class
+\cite[p.~68]{HKL1998}. Corollary~\ref{cor:cc-hkl-question} answers this. For
+Polish subgroups and classes from the third level on, they had already
+identified the potential class of the coset relation with the complexity class
+of the subgroup \cite[Proposition~5.1, p.~88]{HKL1998}, so within this family
+the question asks for a Polish subgroup of complexity class
+$\boldsymbol{\Sigma}^0_3$. Operator ranges of this class are asserted to exist
+in \cite[Theorem~2.7]{BDP2000}, but in this case the proof there passes through
+the step of \cite[Theorem~1.10]{BDP2000} discussed above
+\cite[Subsection~1.5]{LupiniPolishSubgroupsArXiv2026}.
+
+\begin{corollary}[A successor additive example {\cite[Corollary~12.10]{LupiniPolishSubgroupsArXiv2026}}]\label{cor:cc-additive-counterexample}
 There is a Banach subspace $H$ of $\ell_2$ with
 \[
  H\in\boldsymbol{\Sigma}^0_3(\ell_2)
@@ -1662,6 +1518,7 @@ It has Solecki rank $2$, belongs to
 $\boldsymbol{\Sigma}^0_2(s_1^H(\ell_2))$, and is not an intersection
 of a $\boldsymbol{\Sigma}^0_2$ set and a $\boldsymbol{\Pi}^0_2$ set.
 \end{corollary}
+
 \begin{proof}
 \uses{thm:cc-additive-ranges}
 Apply Theorem~\ref{thm:cc-additive-ranges} with $\lambda=0$ and $n=2$.
@@ -1730,7 +1587,7 @@ in \eqref{eq:cc-additive-quotient-model}.
 \subsection{Limit-successor difference classes and the complete Banach list}
 \label{sec:cc-banach-realizations}
 This section completes the Banach list of
-Theorem~\ref{thm:cc-classification-banach}. Its main result,
+Theorem~\ref{thm:cc-banach-classification}. Its main result,
 Theorem~\ref{thm:cc-limit-difference}, constructs for every positive
 countable limit $\lambda$ a compact injective operator whose range has
 complexity class $D(\boldsymbol\Pi^0_{\lambda+1})$; this answers
@@ -1753,23 +1610,8 @@ the separable Hilbert space and $A$ the Banach subspace of $G$ defined
 in \eqref{eq:cc-limit-assembly}, and $H_\gamma=s_\gamma^A(G)$ denotes the
 Solecki subspaces of $A$ with their canonical topologies.
 
-\begin{theorem}\label{thm:cc-limit-difference}
-For every nonzero countable limit ordinal $\lambda$ there exist a separable
-Banach space $X_\lambda$ and a compact injective linear operator
-\[
- T_\lambda:X_\lambda\longrightarrow\ell_2
-\]
-whose range $N$ has Solecki rank exactly $\lambda+1$ and satisfies
-\[
- N\in D(\boldsymbol\Pi^0_2)\bigl(s_\lambda^N(\ell_2)\bigr)
-       \setminus\boldsymbol\Sigma^0_2\bigl(s_\lambda^N(\ell_2)\bigr).
-\]
-Consequently,
-$\ell_{\boldsymbol\Delta}(N;\ell_2)=\lambda+1/2+\varepsilon$;
-its exact nonselfdual complexity class is $D(\boldsymbol\Pi^0_{\lambda+1})$.
-\end{theorem}
-
-The final implication is Theorem~\ref{thm:cc-complexity}(2b), with $n=1$
+The final implication in Theorem~\ref{thm:cc-limit-difference} below is
+Theorem~\ref{thm:cc-complexity}(2b), with $n=1$
 and $1+\lambda=\lambda$. The only realisation input needed is the
 existence of compact injective operators between separable Banach
 spaces whose Solecki ranks are cofinal below $\lambda$.
@@ -1790,11 +1632,12 @@ For linear subspaces the first-stage formula is
 where $B_A$ is the closed unit ball of $A$ for its Banach norm.
 
 \subsubsection{Successor gauges and the closed-ball test}\label{sec:cc-limit-gauges}
+
 We prove the successor-gauge calculation and closed-ball criterion
 for Banach pairs with the stated hypotheses on the containing
 Fr\'echet space $H$.
 
-\begin{lemma}[Successor gauges]\label{lem:cc-limit-gauge}
+\begin{lemma}[Successor gauges {\cite[Lemma~13.2]{LupiniPolishSubgroupsArXiv2026}}]\label{lem:cc-limit-gauge}
 Let $A$ be a separable Banach space continuously and injectively included
 in a separable Fr\'echet space $H$. Put
 \[
@@ -1808,6 +1651,7 @@ Then $V$ is Banach for $p$, the inclusion $V\to H$ is continuous, and
 \]
 with the canonical topology. In particular, this stage is a Banach space.
 \end{lemma}
+
 \begin{proof}
 Every continuous seminorm $q$ on $H$ satisfies
 $q(a)\le c_q\left\lVert a\right\rVert_A$ on $A$, so $q(x)\le c_q r$ on $rC$.
@@ -1827,7 +1671,7 @@ Polish topology by the neighbourhood description of the first
 stage, or by uniqueness of that topology.
 \end{proof}
 
-\begin{lemma}[Closed-ball test]\label{lem:cc-limit-ball}
+\begin{lemma}[Closed-ball test {\cite[Lemma~13.3]{LupiniPolishSubgroupsArXiv2026}}]\label{lem:cc-limit-ball}
 Let $N$ be a separable Banach space continuously included in a separable
 Fr\'echet space $H$. Then
 \[
@@ -1835,6 +1679,7 @@ Fr\'echet space $H$. Then
  \overline{B_N}^{\,H}\subseteq N.
 \]
 \end{lemma}
+
 \begin{proof}
 If the containment holds, then $N=\bigcup_{m\ge1}m\overline{B_N}^{\,H}$.
 Conversely, if $N=\bigcup_j F_j$ with each $F_j$ closed in $H$,
@@ -1844,6 +1689,7 @@ Taking closure in $H$, translating, and scaling gives the containment.
 \end{proof}
 
 \subsubsection{Small vectors in a cofinal assembly}\label{sec:cc-limit-assembly}
+
 We assemble operators of cofinal Solecki ranks into one operator
 whose range has all its stages below $\lambda$ under control.
 Choose a strictly increasing cofinal sequence of successor ordinals
@@ -1872,7 +1718,7 @@ Its range $A=J(E)$ is dense in $G$, since it contains all finite-coordinate
 vectors with coordinates in the dense block ranges.
 Identify $A$ with $E$ through $J$, and write $H_\gamma=s_\gamma^A(G)$.
 
-\begin{lemma}[Small vectors]\label{lem:cc-limit-small}
+\begin{lemma}[Small vectors {\cite[Lemma~13.4]{LupiniPolishSubgroupsArXiv2026}}]\label{lem:cc-limit-small}
 There exist vectors $v_n\in A$, supported in coordinate $n$, such that
 \[
  \left\lVert v_n\right\rVert_A=1,\qquad v_n\longrightarrow0
@@ -1880,6 +1726,7 @@ There exist vectors $v_n\in A$, supported in coordinate $n$, such that
 \]
 The same convergence holds in $H_\lambda$.
 \end{lemma}
+
 \begin{proof}
 \uses{lem:cc-limit-gauge}
 Each $H_{\gamma_j}$ is a Banach space by Lemma~\ref{lem:cc-limit-gauge}, since
@@ -1927,6 +1774,7 @@ The projective topology at $\lambda$ gives the last assertion.
 \end{proof}
 
 \subsubsection{A hyperplane preserving the earlier stages}
+
 Write $v_n=J(\iota_nu_n)$, where $u_n\in E_n$ has norm one and
 $\iota_n$ is the coordinate inclusion. By Hahn--Banach choose
 $f_n\in E_n^*$ with $\left\lVert f_n\right\rVert=1$ and $f_n(u_n)=1$.
@@ -1944,13 +1792,14 @@ and $T_\lambda$ is compact and injective.
 We also regard $f:A\to\mathbb R$ as a continuous linear functional,
 so that $f(v_n)=1$.
 
-\begin{lemma}[Equality of the towers]\label{lem:cc-limit-towers}
+\begin{lemma}[Equality of the towers {\cite[Lemma~13.5]{LupiniPolishSubgroupsArXiv2026}}]\label{lem:cc-limit-towers}
 For every $\gamma\le\lambda$,
 \[
  s_\gamma^N(G)=H_\gamma=s_\gamma^A(G)
 \]
 with their canonical topologies.
 \end{lemma}
+
 \begin{proof}
 \uses{lem:cc-limit-gauge}
 For $a\in A$ put $P_n(a)=a-f(a)v_n$.
@@ -1995,6 +1844,7 @@ is a limit makes this available at every successor step of the induction.
 \end{remark}
 
 \subsubsection{The terminal difference class}\label{sec:cc-limit-terminal}
+
 Identify coordinates of $x\in H_\lambda$ with vectors $x_n\in E_n$,
 so its coordinates in $G$ are $2^{-n}R_nx_n\in Y_n$.
 This is well defined and each map $x\mapsto x_n$ is continuous:
@@ -2003,12 +1853,13 @@ in the block's $\lambda$-stage, which equals the Polish subgroup
 $R_nE_n$ because $r_n<\lambda$. The inverse
 $R_n^{-1}:R_nE_n\to E_n$ is continuous.
 
-\begin{proposition}\label{prop:cc-limit-terminal}
+\begin{proposition}[{\cite[Proposition~13.7]{LupiniPolishSubgroupsArXiv2026}}]\label{prop:cc-limit-terminal}
 In $H_\lambda$,
 \[
  N\in D(\boldsymbol\Pi^0_2)(H_\lambda)\setminus\boldsymbol\Sigma^0_2(H_\lambda).
 \]
 \end{proposition}
+
 \begin{proof}
 \uses{lem:cc-limit-ball}
 The coordinate characterisation of the $\ell_1$ sum gives
@@ -2045,8 +1896,23 @@ $v_1/2\in\overline{B_N}^{\,H_\lambda}\setminus N$. Lemma~\ref{lem:cc-limit-ball}
 gives $N\notin\boldsymbol\Sigma^0_2(H_\lambda)$.
 \end{proof}
 
-\begin{proof}[Proof of Theorem~\ref{thm:cc-limit-difference}]
-\proves{thm:cc-limit-difference}
+\begin{theorem}[{\cite[Theorem~13.1]{LupiniPolishSubgroupsArXiv2026}}]\label{thm:cc-limit-difference}
+For every nonzero countable limit ordinal $\lambda$ there exist a separable
+Banach space $X_\lambda$ and a compact injective linear operator
+\[
+ T_\lambda:X_\lambda\longrightarrow\ell_2
+\]
+whose range $N$ has Solecki rank exactly $\lambda+1$ and satisfies
+\[
+ N\in D(\boldsymbol\Pi^0_2)\bigl(s_\lambda^N(\ell_2)\bigr)
+       \setminus\boldsymbol\Sigma^0_2\bigl(s_\lambda^N(\ell_2)\bigr).
+\]
+Consequently,
+$\ell_{\boldsymbol\Delta}(N;\ell_2)=\lambda+1/2+\varepsilon$;
+its exact nonselfdual complexity class is $D(\boldsymbol\Pi^0_{\lambda+1})$.
+\end{theorem}
+
+\begin{proof}
 \uses{lem:cc-limit-towers, prop:cc-limit-terminal, thm:cc-characterize-solecki, thm:cc-complexity}
 By Lemma~\ref{lem:cc-limit-towers}, $s_\lambda^N(G)=H_\lambda$, and
 $H_\lambda\ne N$ by Proposition~\ref{prop:cc-limit-terminal}, which also
@@ -2059,14 +1925,59 @@ class of $N$ in $G$ is $D(\boldsymbol\Pi^0_{\lambda+1})$.
 Identify the separable infinite-dimensional Hilbert space $G$ with $\ell_2$.
 \end{proof}
 
+\begin{theorem}[Lupini {\cite[Theorem~13.1]{LupiniPolishSubgroupsArXiv2026}}]\label{thm:cc-bdp-question}
+\uses{def:cc-frechet-banach, def:cc-complexity-class, thm:farah-solecki}
+For every positive countable limit ordinal $\lambda$ there are a separable
+Banach space $X$ and a compact injective linear operator
+$T\colon X\to\ell_2$ whose range has complexity class
+$D(\boldsymbol{\Pi}^0_{\lambda+1})$: it belongs to
+$D(\boldsymbol{\Pi}^0_{\lambda+1})(\ell_2)$ but to neither
+$\boldsymbol{\Sigma}^0_{\lambda+1}(\ell_2)$ nor
+$\boldsymbol{\Pi}^0_{\lambda+1}(\ell_2)$. Its Solecki rank is $\lambda+1$.
+\end{theorem}
+
+\begin{proof}
+\uses{thm:farah-solecki, def:cc-fractional-classes, thm:cc-limit-difference}
+Theorem~\ref{thm:cc-limit-difference} gives a range $N$ of Solecki rank
+$\lambda+1$ with $\ell_{\boldsymbol\Delta}(N;\ell_2)=\lambda+1/2+\varepsilon$.
+Thus $N$ belongs to
+$\Gamma_{\lambda+1/2+\varepsilon}=D(\boldsymbol{\Pi}^0_{\lambda+1})$ and not
+to $\Gamma_{\lambda+1/2}=\boldsymbol{\Sigma}^0_{\lambda+1}$. If $N$ were
+$\boldsymbol{\Pi}^0_{\lambda+1}$, it would be $\boldsymbol{\Pi}^0_\lambda$ by
+Theorem~\ref{thm:farah-solecki}, and its Borel class would be at most
+$\lambda$.
+\end{proof}
+
+This answers affirmatively a question of Banakh, Dobrowolski and Plichko
+\cite[Question~2.11, p.~47]{BDP2000}: in the present indexing, whether at
+every positive countable limit $\lambda$ an operator image can belong to
+$D(\boldsymbol{\Pi}^0_{\lambda+1})$ without belonging to
+$\boldsymbol{\Sigma}^0_{\lambda+1}$ or $\boldsymbol{\Pi}^0_{\lambda+1}$; they
+note that the zero case in their indexing was known. Their definition permits
+a Fr\'echet domain, and the group construction, specialised to linear spaces,
+already gives an affirmative answer in that generality. The domain of the
+Banach construction contains a closed copy of $\ell_1$. The problem is also
+discussed in \cite[Section~7.5]{LupiniCorrigendum2026} and
+\cite[Theorem~B(4), Sections~4.1 and~4.5]{LupiniOperatorImages2026}; the
+latter gives stronger nuclear realisations using the construction of the
+Corrigendum \cite[Subsection~1.5]{LupiniPolishSubgroupsArXiv2026}. In a problem list
+published in 2007, Banakh, Cauty and Zarichnyi wrote, citing \cite{BDP2000},
+that each Borel class of their list of classes of operator images between
+separable Banach spaces, the difference classes included, contains an operator
+image \cite[p.~615]{BanakhCautyZarichnyi2007}; for the classes
+$D(\boldsymbol{\Pi}^0_{\lambda+1})$ with $\lambda$ a positive limit,
+\cite{BDP2000} gives no construction and asks Question~2.11 instead
+\cite[Subsection~1.5]{LupiniPolishSubgroupsArXiv2026}.
+
 \subsubsection{Consequences and scope}\label{sec:cc-consequences}
+
 We combine these constructions with the classical realisations to
 obtain every class in the Banach list. A subsequent transfer argument
 places them in any prescribed separable infinite-dimensional Banach target.
 The multiplicative classes are realised by Saint Raymond's operators,
 whose compactness we verify first.
 
-\begin{lemma}\label{lem:cc-limit-sr-compact}
+\begin{lemma}[{\cite[Lemma~13.8]{LupiniPolishSubgroupsArXiv2026}}]\label{lem:cc-limit-sr-compact}
 For every countable ordinal $\alpha$, the injective operator
 $u_{\alpha+1}$ of \cite[Th\'eor\`eme~21]{SaintRaymond1976}
 has norm at most one and is compact.
@@ -2118,14 +2029,15 @@ coordinates have finite rank. Thus each $t_N$ is compact, and so is
 $u_{\alpha+1}$.
 \end{proof}
 
-\begin{corollary}\label{cor:cc-banach-realizations}
+\begin{corollary}[{\cite[Corollary~13.9]{LupiniPolishSubgroupsArXiv2026}}]\label{cor:cc-banach-realizations}
 \uses{def:cc-fractional-classes}
 For every $\xi\in\mathcal I_{\mathrm B}$ there are separable
 Banach spaces $X,Y$ and a compact injective operator $T:X\to Y$
 with proper range and $\ell_{\boldsymbol\Delta}(T(X);Y)=\xi$. Thus every index
 in the Banach classification (compare
-Theorem~\ref{thm:cc-classification-banach}) has a compact realisation.
+Theorem~\ref{thm:cc-banach-classification}) has a compact realisation.
 \end{corollary}
+
 \begin{proof}
 \uses{thm:cc-additive-ranges, lem:cc-limit-sr-compact, lem:cc-difference, ex:cc-bv, thm:cc-limit-difference}
 A one-dimensional subspace of $\ell_2$ gives the closed case.
@@ -2195,7 +2107,7 @@ in $\ell_2$ is $D(\boldsymbol\Pi^0_2)$.
 The remaining difference cases are Theorem~\ref{thm:cc-limit-difference}.
 \end{proof}
 
-\begin{corollary}[Every infinite-dimensional Banach target]\label{cor:cc-banach-fixed-target}
+\begin{corollary}[Every infinite-dimensional Banach target {\cite[Corollary~13.10]{LupiniPolishSubgroupsArXiv2026}}]\label{cor:cc-banach-fixed-target}
 Let $Y$ be a separable infinite-dimensional Banach space.
 For every $\xi\in\mathcal I_{\mathrm B}$ there are a separable
 Banach space $X$ and a compact injective operator $S:X\to Y$ with
@@ -2204,6 +2116,7 @@ For $\xi>0$ the range can be chosen dense.
 In particular, every index in $\mathcal I_{\mathrm B}$ occurs in
 $c_0(\mathbb N;Z)$ for every nontrivial separable Banach space $Z$.
 \end{corollary}
+
 \begin{proof}
 \uses{cor:cc-banach-realizations}
 The complexity class of a one-dimensional subspace of $Y$ in $Y$
@@ -2311,72 +2224,117 @@ space $Z$, are obtained from Corollary~\ref{cor:cc-banach-fixed-target}.
 The remaining questions of \cite{BDP2000} on the Borel and topological
 classification of operator images are treated in \cite{LupiniOperatorImages2026}.
 
-\subsubsection{Completion of the classification theorems}\label{sec:cc-final-proofs}
-We finish by combining the upper restrictions with the realisation
-theorems to prove the four classifications stated in the Introduction.
+\subsection{The classification of Fr\'echet and Banach subspaces}\label{sec:cc-classification-subspaces}
 
-\begin{proof}[Proof of Theorem~\ref{thm:cc-classification}]
-\proves{thm:cc-classification}
-\uses{thm:cc-complexity, thm:cc-complexityp, thm:cc-additive-ranges}
-Translate between indices and their exact pointclasses using
-Table~\ref{tab:fractional-classes}.
-For a nonopen Polish subgroup, Theorem~\ref{thm:cc-complexity},
-together with the discussion following it when $\rho-1$ is a
-successor, gives Items~(1) and~(2) of
-Theorem~\ref{thm:cc-classification}. By these items the complexity
-class of a nonopen Polish subgroup determines its Solecki rank, so for
-the converse it suffices to realise each class. The abelian
-constructions of Theorem~\ref{thm:cc-complexityp}, with a countable
-discrete abelian base replaced first by its countable power, realise
-every index in $\mathcal I_{\mathbb Z}$ in $\mathbb Z^{\mathbb N}$.
-Closed nonopen subgroups give the first closed level.
-Theorem~\ref{thm:cc-additive-ranges} supplies every remaining successor
-additive class in a Hilbert target. This proves Theorem~\ref{thm:cc-classification}.
+We combine the upper restrictions with the realisation theorems.
+
+\begin{theorem}[Lupini {\cite[Theorems~1.3 and~10.3]{LupiniPolishSubgroupsArXiv2026}}]\label{thm:cc-frechet-classification}
+\uses{def:cc-frechet-banach, def:cc-fractional-classes, thm:cc-polish-subgroup-classification, thm:cc-solecki-minimality}
+The Borel indices of the ranges of nonsurjective continuous linear maps between
+separable Fr\'echet spaces are exactly the indices in
+$\omega_1^{\boldsymbol\Delta}$, with the complexity classes given by the table
+of fractional indices. For a Fr\'echet subspace $Y$ of a separable Fr\'echet
+space $X$ and $\alpha<\omega_1$, the Solecki subgroup $s^Y_\alpha(X)$ is the
+smallest $\boldsymbol{\Pi}^0_{1+\alpha+1}$ Fr\'echet subspace of $X$
+containing $Y$.
+\end{theorem}
+
+\begin{proof}
+\uses{thm:cc-polish-subgroup-classification, thm:cc-complexity-frechetable, thm:cc-additive-ranges, thm:cc-characterize-solecki-frechet}
+The range of a nonsurjective continuous linear map between separable Fr\'echet
+spaces is a proper subspace of the target, and hence a nonopen Polish subgroup.
+Thus its Borel index lies in $\omega_1^{\boldsymbol\Delta}$, with the
+complexity class given by the table of fractional indices
+(Theorem~\ref{thm:cc-polish-subgroup-classification}).
+Theorem~\ref{thm:cc-complexity-frechetable} realises every index in
+$\mathcal I_{\mathbb Z}$ by linear maps; Theorem~\ref{thm:cc-additive-ranges}
+realises every other index by maps between separable Banach spaces, hence also
+between separable Fr\'echet spaces. The assertion on the Solecki subgroups is
+Theorem~\ref{thm:cc-characterize-solecki-frechet}.
 \end{proof}
 
-\begin{proof}[Proof of Theorem~\ref{thm:cc-classification-nonarchimedean}]
-\proves{thm:cc-classification-nonarchimedean}
-\uses{thm:cc-complexity, thm:cc-complexitynap}
-The non-Archimedean conclusion of Theorem~\ref{thm:cc-complexity}
-excludes the additional additive classes and the first difference
-class after each limit. The non-Archimedean construction in
-Theorem~\ref{thm:cc-complexitynap}, again with base $\mathbb Z$,
-realises every remaining class. This proves
-Theorem~\ref{thm:cc-classification-nonarchimedean}.
+\begin{theorem}[{\cite[Theorem~11.2]{LupiniPolishSubgroupsArXiv2026}}]\label{thm:cc-complexity-banachable}
+Let $V$ be a separable Fr\'echet space and let $H$ be a proper
+Banach subspace of $V$. Then
+$\ell_{\boldsymbol\Delta}(H;V)\in\mathcal I_{\mathrm B}$.
+Conversely, for every $\xi\in\mathcal I_{\mathrm B}$ and every
+nontrivial separable Banach space $Z$, there is a proper Banach
+subspace $H$ of $c_0(\mathbb N;Z)$ with
+$\ell_{\boldsymbol\Delta}(H;c_0(\mathbb N;Z))=\xi$.
+It can be chosen as the range of a compact injective linear operator
+from a separable Banach space. Here $c_0(\mathbb N;Z)$ is the
+supremum-norm space of norm-null sequences in $Z$.
+\end{theorem}
+
+\begin{proof}
+\uses{thm:cc-polish-subgroup-classification, cor:cc-banachable-limit-collapse, cor:cc-banach-realizations, cor:cc-banach-fixed-target}
+For a Banach subspace, the general upper list of
+Theorem~\ref{thm:cc-polish-subgroup-classification} applies, and
+Corollary~\ref{cor:cc-banachable-limit-collapse} excludes the exact classes
+$\boldsymbol\Pi^0_\lambda$ at positive limits $\lambda$. The classes left are
+precisely those of the indices in $\mathcal I_{\mathrm B}$.
+Corollary~\ref{cor:cc-banach-realizations} realises every one by a compact
+injective operator between separable Banach spaces.
+Corollary~\ref{cor:cc-banach-fixed-target} places them in every prescribed
+separable infinite-dimensional Banach target, in particular in
+$c_0(\mathbb N;Z)$ for any nontrivial separable Banach space $Z$.
 \end{proof}
 
-\begin{proof}[Proof of Theorem~\ref{thm:cc-classification-frechet}]
-\proves{thm:cc-classification-frechet}
-\uses{thm:cc-classification, thm:cc-complexity-frechetable, thm:cc-additive-ranges}
-A proper range of a linear map between separable Fr\'echet spaces
-is a nonopen Polish subgroup. Thus the general upper list
-applies. Theorem~\ref{thm:cc-complexity-frechetable} realises
-every index in $\mathcal I_{\mathbb Z}$ by linear maps; Theorem~\ref{thm:cc-additive-ranges}
-realises every additional class by maps between separable Banach
-spaces, hence also between separable Fr\'echet spaces.
-This proves Theorem~\ref{thm:cc-classification-frechet}.
+\begin{theorem}[Lupini {\cite[Theorem~1.4 and Corollary~13.10]{LupiniPolishSubgroupsArXiv2026}}]\label{thm:cc-banach-classification}
+\uses{def:cc-frechet-banach, def:cc-fractional-classes, thm:bdp-restrictions, thm:cc-frechet-classification}
+The Borel indices of the ranges of nonsurjective continuous linear maps between
+separable Banach spaces are exactly the indices in $\mathcal I_{\mathrm B}$,
+that is, all the indices in $\omega_1^{\boldsymbol\Delta}$ except the positive
+limit ordinals. Every such index occurs in every separable
+infinite-dimensional Banach space $Y$: for every $\xi\in\mathcal I_{\mathrm B}$
+there are a separable Banach space $X$ and a compact injective linear operator
+$S\colon X\to Y$ with $\ell_{\boldsymbol\Delta}(S(X);Y)=\xi$, and for $\xi>0$
+the range can be chosen dense.
+\end{theorem}
+
+\begin{proof}
+\uses{thm:cc-complexity-banachable, cor:cc-banach-realizations, cor:cc-banach-fixed-target}
+The range of a nonsurjective continuous linear map between separable Banach
+spaces is the range of the injective map that it induces on the quotient of its
+domain by its kernel, so it is a proper Banach subspace of the target, and its
+Borel index lies in $\mathcal I_{\mathrm B}$ by
+Theorem~\ref{thm:cc-complexity-banachable}.
+Corollary~\ref{cor:cc-banach-realizations} realises every index in
+$\mathcal I_{\mathrm B}$ by a compact injective operator between separable
+Banach spaces, and Corollary~\ref{cor:cc-banach-fixed-target} gives the
+assertions on a fixed target.
 \end{proof}
 
-\begin{proof}[Proof of Theorems~\ref{thm:cc-classification-banach} and~\ref{thm:cc-complexity-banachable}]
-\proves{thm:cc-classification-banach}
-\uses{thm:cc-classification, cor:cc-banachable-limit-collapse, cor:cc-banach-realizations, cor:cc-banach-fixed-target}
-For a Banach subspace, the general upper list applies, and
-Corollary~\ref{cor:cc-banachable-limit-collapse} excludes the exact
-classes $\boldsymbol\Pi^0_\lambda$ at positive limits $\lambda$.
-The classes left are precisely the Banach list.
-Corollary~\ref{cor:cc-banach-realizations} realises every one by a
-compact injective operator between separable Banach spaces.
-Corollary~\ref{cor:cc-banach-fixed-target} places them in every
-prescribed separable infinite-dimensional Banach target, in
-particular in $c_0(\mathbb N;Z)$ for any nontrivial separable
-Banach space $Z$. These results prove
-Theorems~\ref{thm:cc-classification-banach}
-and~\ref{thm:cc-complexity-banachable}.
-\end{proof}
+Much of this realisation theory is classical. Banakh, Dobrowolski and Plichko
+stated the fixed-target assertions in
+\cite[Theorems~2.6--2.8 and Proposition~2.10]{BDP2000}, apart from the classes
+$D(\boldsymbol{\Pi}^0_{1+\lambda+1})$ with $\lambda$ zero or a countable
+limit; the closed case is elementary. Ding and Gao, and Malicki, constructed
+arbitrarily complex ranges in fixed targets
+\cite{DingGao2008,Malicki2008}. Two constructions complete the realisations:
+Theorems~\ref{thm:cc-successor-additive} and~\ref{thm:cc-bdp-question}
+\cite[Subsection~1.4]{LupiniPolishSubgroupsArXiv2026}.
 
-\begin{proof}[Proof of Theorem~\ref{thm:cc-complexity-banachable}]
-\proves{thm:cc-complexity-banachable}
-\uses{thm:cc-classification-banach}
-This is proved together with Theorem~\ref{thm:cc-classification-banach}
-in the preceding proof.
-\end{proof}
+\begin{remark}[The questions of Malicki]\label{rem:cc-malicki-questions}
+\uses{thm:cc-banach-classification, thm:farah-solecki}
+Malicki ended his paper, received in January 2007, with two questions
+\cite[p.~322]{Malicki2008}. The first asks whether, for a given Banach space
+$Y$, there is a single Banach space whose images in $Y$ under linear embeddings
+have unbounded Borel complexity. The fixed-domain construction of Banakh,
+Dobrowolski and Plichko, published in 2000, already answers it affirmatively:
+for every separable nonquasireflexive Banach space $X$, every separable Banach
+space $Y$ and every $\alpha<\omega_1$ there is a compact injective dense
+operator $T\colon X\to Y$ with
+$T(X)\in\boldsymbol{\Pi}^0_{1+\alpha+2}(Y)\setminus\boldsymbol{\Pi}^0_{1+\alpha+1}(Y)$
+\cite[Theorem~2.6]{BDP2000}. The second asks whether, for a given
+$\alpha<\omega_1$, some Banach space has all its nontrivial Polishable
+subspaces of Borel class higher than $\alpha$. With nontrivial understood as
+nonclosed, no lower bound beyond the obvious one holds: a nonclosed Polish
+subgroup is never $\boldsymbol{\Pi}^0_2$ (Theorem~\ref{thm:farah-solecki}),
+and every separable infinite-dimensional Banach space $Y$ has a dense Banach
+subspace of complexity class $\boldsymbol{\Sigma}^0_2$, the index $\tfrac12$
+of Theorem~\ref{thm:cc-banach-classification}. This already follows from the
+case $\alpha=0$ of \cite[Theorem~2.7]{BDP2000}
+\cite[Subsection~1.4]{LupiniPolishSubgroupsArXiv2026}; see also
+\cite[Section~5.5]{LupiniOperatorImages2026}.
+\end{remark}

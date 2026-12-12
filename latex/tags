@@ -4221,3 +4221,6 @@ G01P sec:full-groups-umf
 G01Q sec:wreath-umf
 G01R sec:metrizable-wreath-umf
 G01S sec:decorated-full-groups-umf
+933B sec:cc-rank-classification
+933C sec:cc-classification-theorem
+933D sec:cc-classification-subspaces
