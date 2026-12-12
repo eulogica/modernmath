@@ -155,7 +155,7 @@ formal/lean/
   ownership of files by areas (AGENTS.md) extends to Lean: work on an area changes
   only its own Lean files. They state ModernMath's results in the terms of Mathlib
   and `ForMathlib`, and prove them; results that only ModernMath needs (for instance
-  those of the reproduced preprints) are proved here, in Mathlib's style too.
+  those taken from preprints) are proved here, in Mathlib's style too.
 * In the statement and proof files, a declaration names the statement it formalises
   with an attribute, so that the link sits next to the code: `@[modernmath "thm:ellis"]`.
   The extraction reads these attributes; a declaration without one is an auxiliary
@@ -347,8 +347,8 @@ definitive specification of an area, written so that an AI contributor and its
 reviewers can act on it without guessing, usually with suggested Lean signatures in a
 `Suggested.lean`. Humans write and approve the roadmaps; AI contributors write the
 code in Tau Ceti. ModernMath's entries already hold what a roadmap needs (statements,
-the dependencies between them, references, conventions), so each entry, or a group of
-entries such as a reproduced preprint and the entry that states its results, is
+the dependencies between them, references, conventions), so each entry, which treats
+one topic, is
 written so that it can be turned into a roadmap with Lean code by a tool, and
 proposed to Tau Ceti by a person.
 
@@ -363,8 +363,7 @@ inherit that topic. So:
   sub-area and whose overview names the area (46-XX) and the sub-area;
 * each **entry** of the sub-area becomes a sub-roadmap inside it, in the order of
   `part.tex`, and its overview records its MSC2020 subjects, primary and secondary, from
-  `msc/entries.tsv`, and the reproduced parts of an entry (the preprints it rests on)
-  belong to its sub-roadmap;
+  `msc/entries.tsv`;
 * the boundaries of the roadmaps are those of the MSC2020 classes. Where an existing
   roadmap of Tau Ceti covers part of the same ground (for instance its roadmaps on
   C*-algebras, their classification, and Banach spaces), the exported roadmap consumes
@@ -381,7 +380,7 @@ writes the directory of a roadmap from the sources:
 | `## Layer k: …`, in build order, each with its `### Dependencies` | the statements, in the order of the dependency graph (`\uses`), grouped by subsection |
 | Checks (sanity tests of key definitions and theorems) and `## Worked examples` | the entry's examples |
 | `## Scope and ownership`, `## Exact supplier contracts` (`### From …`) | the links to Mathlib and Tau Ceti of the statements used but not built, and the roadmaps they come from |
-| `## Provenance`, kept secondary | the entry and the works it reproduces or cites |
+| `## Provenance`, kept secondary | the entry and the works it cites |
 | `## References` | the bibliography of the entry |
 | `Suggested.lean`, opened with Tau Ceti's standard note that the `README.md` is definitive | the entry's statement file, with the ModernMath declarations it uses written in place, so that it imports only Mathlib and Tau Ceti |
 | `metadata.toml`, `topic` (an arXiv class), for the sub-area's roadmap only | the sub-area: for instance 03Exx → math.LO, 37Bxx → math.DS, 46Bxx → math.FA, 46Lxx → math.OA, 22Axx → math.GR, 18Axx → math.CT, 16Dxx → math.RA, 54Hxx → math.GN |
@@ -432,7 +431,10 @@ what the text introduced; a reference that only points says so ("compare"); and 
 statement that bundles a result with a consequence of later results is split, so that
 no statement depends on itself. The paragraph that opens each reproduced part lists the
 amendments.
-Nothing is added to the mathematics of the preprint beyond such deductions.
+Nothing is added to the mathematics of the preprint beyond such deductions. Since 12
+December 2026 no entry reproduces a preprint: the theorems of a preprint are stated and
+proved, with adapted proofs, in the entries of their topics (AGENTS.md, "Results from
+preprints"), and the entries that still have reproduced parts are being rewritten so.
 
 **What this asks of the Lean code.** The statement files follow Tau Ceti's rules for
 `Suggested.lean`: honest `sorry`, conventions pinned, Mathlib's vocabulary, individual
@@ -556,9 +558,10 @@ rendered by a small widget on both sites.
 5. **Statements** of the results, entry by entry, in the order of `part.tex` (an entry's
    statements may use only definitions that are already in Lean), each reviewed.
 6. **Proofs**, starting with the results whose proofs in ModernMath are short and rest
-   on Mathlib, then the main results of the entries, then the reproduced preprints,
-   whose reproduced parts give complete arguments to follow. The draft-formalization
-   workflow (Phat and PaperFormalizerToolkit) suits a whole reproduced preprint.
+   on Mathlib, then the main results of the entries, then the results taken from
+   preprints, whose adapted proofs give complete arguments to follow. The
+   draft-formalization workflow (Phat and PaperFormalizerToolkit) suits the results
+   of a whole preprint.
 7. **Upstreaming**, from the first definitions on, not at the end: when a `ForMathlib`
    file is stable, used and reviewed, a person discusses it on the Lean Zulip and
    proposes it to Mathlib in small pull requests; once merged, the ModernMath

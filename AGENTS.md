@@ -87,39 +87,51 @@ A result belongs to one entry, the one whose subject it is; other entries cite i
 by its label instead of stating it again. Before adding a definition or theorem,
 search the whole encyclopaedia for it (`grep -rn "label{" latex/entries`).
 
-**One kind of entry.** All entries are of one kind and follow the same rules; none
-is set apart for readers or for proofs. An entry states its definitions and results,
-with the works they come from and, where it gives them, their proofs.
+**One kind of entry.** All entries are of one kind and follow the same rules. An
+entry treats one topic: it states the definitions and results of that topic, with
+the works they come from, and proves them. Entries are divided by topic, never by
+source: the structure of ModernMath does not follow the papers and preprints it
+draws on, and no entry reproduces one of them.
 
-**Reproduced preprints.** An entry may reproduce, at its end, the preprints (or
-papers) its results come from, one part for each. A reproduced part opens with a
-subsection labelled `sec:proofs-<slug>` and titled "Proofs: ...", whose paragraph
-says what is reproduced, from which version, and every amendment (rule 7); the
-preprint's sections follow as subsections, and the part runs to the next such
-subsection or to the end of the entry. A long paper may be reproduced across
-consecutive entries, whose openers say so. A result is stated once: where the
-preprint restates a result that the entry states before the reproduced part, the
-restatement is left out, the preprint's proof of it becomes the proof of the entry's
-statement (`\proves{label}`), and references to the preprint's label point to the
-entry's; when the preprint's statement says more than the entry's, both stay and the
-entry's statement is proved from the preprint's. A retired label keeps its tag and
-is recorded in `legacy/merged-labels.tsv` (old label, label that holds it), so that
-its tag page names the statement that holds it. The reproduced parts replaced, on
-11 December 2026, the Proofs entries, which had pages of their own;
-`legacy/moved-pages.tsv` forwards their addresses.
+**Results from preprints.** The theorems of a preprint (or of a paper) go into the
+entries of their topics. Each is stated where its subject is, with its hypotheses,
+credited to the preprint (rule 6) and with the preprint's locator in its statement,
+so a preprint whose theorems span several topics is spread over several entries,
+existing ones where the topic already has an entry. Each is proved under its
+statement by the preprint's argument adapted to ModernMath: written in the entry's
+conventions and notation, resting on statements of ModernMath that its `\uses`
+lists, and filling in what the preprint leaves to the reader. A lemma goes, just
+before the result that uses it, into that result's entry, or into the entry of its
+own topic when results of several entries use it; a lemma that serves one proof
+only may become part of that proof. A preprint's remarks and examples are kept
+where they say something about their topic. A result that ModernMath already
+states is not stated again: the preprint is cited in its proof, not in its
+statement, so that the result keeps the flag of its published sources ("Flags of
+the results"), and the preprint's argument replaces the existing proof only where
+it is more complete. The opening
+paragraph of an entry names the preprints its results come from and says that they
+have not been refereed. A retired label keeps its tag and is recorded in
+`legacy/merged-labels.tsv` (old label, label that holds it), so that its tag page
+names the statement that holds it.
+
+**Entries that still reproduce a preprint.** Before 12 December 2026 an entry could
+reproduce the preprints its results come from, at its end, each in a part that
+opens with a subsection labelled `sec:proofs-<slug>` and titled "Proofs: ...". These
+entries (`site_map.read("latex")["parts"]` lists their parts) are being rewritten by
+topic under the rule above, one source at a time; until then their reproduced
+parts are kept as they are, apart from the amendments of rule 7, and the sites
+handle them as "MyST version" describes. Do not add a reproduced part. The
+reproduced parts replaced, on 11 December 2026, the Proofs entries, which had pages
+of their own; `legacy/moved-pages.tsv` forwards their addresses.
 
 **Where proofs go.** A proof comes straight after its statement, in the same entry,
-in both versions. The one exception is the reproduced part of an entry: there a
-proof stays where the preprint puts it (the proof of a main result comes after the
-lemmas it uses, whether the result is stated in the preprint or earlier in the
-entry), with `\proves{label}`. A result stated outside a reproduced part whose
-argument is in one, and which the preprint does not state as such, is proved
-under its statement by a short proof that cites the results of the reproduced part
-("This is Theorem~\ref{...}"), with those results in its `\uses`. Both sites show
-every proof folded under its statement: they move the proofs placed elsewhere there,
-leaving a note at the old place, and show, inside a proof outside the reproduced
-parts, the statements of the reproduced parts in its `\uses` with their proofs (see
-"MyST version" below). Do not copy a proof by hand.
+in both versions. The one exception is a reproduced part not yet rewritten: there a
+proof stays where the preprint puts it, with `\proves{label}`, and a result stated
+earlier in the entry whose argument is in the part is proved under its statement by
+a short proof that cites the results of the part ("This is Theorem~\ref{...}"),
+with those results in its `\uses`. Both sites show every proof folded under its
+statement: they move a proof placed elsewhere there, leaving a note at the old
+place (see "MyST version" below). Do not copy a proof by hand.
 
 ## Rules for content
 
@@ -162,19 +174,17 @@ parts, the statements of the reproduced parts in its `\uses` with their proofs (
    on text outside them, results with no proof and no source, definitions that no
    result uses, statements that depend on themselves through `\uses`: a roadmap is
    built in layers, so the dependencies have no cycles, and a proof never lists its
-   own statement). In the reproduced part of an entry the reproduced text is amended
-   where this rule requires it, and the paragraph that opens the part lists the
-   amendments: a source the
-   preprint names in its text goes into the statement's header, an argument it gives
-   in its text becomes the proof, a deduction it leaves out is written as a proof that
-   begins "(Added for the encyclopaedia.)", and a statement that leans on the text
-   around it states its hypotheses, uses a definition, or names the place that fixes
-   its notation ("With the notation of Section~\ref{...}"); a reference that only
-   points to another statement says so ("compare", "see also"); and a statement that
-   bundles a result with a consequence of later results, so that it depends on itself
-   through them, is split in two. Apart from these
-   amendments and the editorial changes each introduction names (spelling, macros,
-   labels), the reproduced text is kept as it is. The export keeps the tree of
+   own statement). A result taken from a preprint meets this rule like any other:
+   a source the preprint names in its text goes into the statement's header, an
+   argument it gives in its text becomes the proof, a deduction it leaves out is
+   written out, a statement states its hypotheses or uses a definition instead of
+   leaning on the text around it, a reference that only points to another statement
+   says so ("compare", "see also"), and a statement that bundles a result with a
+   consequence of later results, so that it depends on itself through them, is
+   split in two. In a reproduced part not yet rewritten (see "Entries that still
+   reproduce a preprint"), the reproduced text is amended in the same way, a
+   deduction added there begins "(Added for the encyclopaedia.)", and the paragraph
+   that opens the part lists the amendments. The export keeps the tree of
    ModernMath: the MSC2020 codes, not Tau Ceti's list of roadmaps, decide where an
    entry lies.
 
@@ -344,15 +354,16 @@ way upstream").
 * Every proof is shown folded under its statement, on both sites and on every
   page (click "Proof" to open it; the LaTeX site also has a button that opens all
   the proofs of a page). The PDF shows the proofs where the sources put them.
-  * A proof that the sources give away from its statement (in a reproduced part,
-    the proof of a main result after its lemmas, whether the result is stated in
-    the preprint or earlier in the entry) is moved under its statement, and a
+  * A proof that the sources give away from its statement (in a reproduced part
+    not yet rewritten, the proof of a main result after its lemmas, whether the
+    result is stated in the preprint or earlier in the entry) is moved under its
+    statement, and a
     note "The proof of Theorem N is shown under its statement" stays where it was
     (`relocated()` in `latex/tools/site_map.py`).
   * A proof cites the statements it uses by link, as everywhere in ModernMath,
     whether they are in a reproduced part or not: no statement or proof is copied
     into another proof.
-* Each reproduced part opens with its roadmap, after the paragraph of its opening
+* Each reproduced part not yet rewritten opens with its roadmap, after the paragraph of its opening
   subsection: the subsections of the part in order, with an arrow from one
   subsection to each subsection that uses one of its results
   (`myst/widgets/entry-roadmap.mjs`, from `roadmap()` in
@@ -416,10 +427,10 @@ way upstream").
 * A figure `fig:NAME` gets an interactive version when there is a widget
   `myst/widgets/NAME.mjs` (an anywidget module that needs no data): both builds
   put it under the figure. The figure must make sense without it, as in the PDF.
-* The reproduced parts of the entries reproduce preprints. A figure there is a supplement placed
-  after the proof it illustrates, never a change to the reproduced text (rule 7
-  says which changes are made), and
-  its caption ends with "(Illustration added for the encyclopaedia.)".
+* In a reproduced part not yet rewritten, a figure is a supplement placed after
+  the proof it illustrates, never a change to the reproduced text (rule 7 says
+  which changes are made), and its caption ends with "(Illustration added for the
+  encyclopaedia.)".
 * Figures follow the rules for content: they show what the text says, with its
   notation, and add no claims of their own.
 * The logo of ModernMath is not a figure: it is in `images/modernmath/`, drawn as

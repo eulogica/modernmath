@@ -31,8 +31,9 @@ is `latex/entries/00-modernmath.tex` and `myst/index.md`. The bibliography for
 both is in `references/`: one file for each of the nine parts that the areas
 replaced, and `shared.bib` for works cited in several of them. A new entry also
 needs its MSC2020 codes; [AGENTS.md](AGENTS.md) says where it goes. All entries are
-of one kind and follow the same rules; an entry may reproduce, at its end, the
-preprints its results come from (AGENTS.md, "Reproduced preprints").
+of one kind and follow the same rules: an entry treats one topic, and the theorems
+of a preprint go into the entries of their topics, with adapted proofs (AGENTS.md,
+"Results from preprints").
 
 ## Proposing a change
 
