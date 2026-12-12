@@ -1,5 +1,5 @@
 ---
-description: "Functional analysis, including Banach and Hilbert spaces, Banach algebras, C*-algebras, von Neumann algebras, and linked proofs."
+description: "Functional analysis, including Banach and Hilbert spaces, Banach algebras, von Neumann algebras, and the lengths, ranks and classification of C*-algebras."
 ---
 
 (sec-about-functional-analysis)=
