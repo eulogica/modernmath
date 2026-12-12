@@ -1,3 +1,7 @@
+---
+description: "Category theory and homological algebra, including functors, the Yoneda lemma, limits, adjunctions, abelian categories, and sheaves."
+---
+
 (sec-about-category-theory)=
 # Category theory; homological algebra
 

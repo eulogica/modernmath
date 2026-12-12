@@ -1,3 +1,7 @@
+---
+description: "Order, lattices, and ordered algebraic structures, including partially ordered and lattice-ordered groups, ordered rings, and lattice-ordered rings."
+---
+
 (sec-about-order)=
 # Order, lattices, ordered algebraic structures
 

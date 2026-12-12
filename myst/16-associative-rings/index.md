@@ -1,3 +1,7 @@
+---
+description: "Noncommutative algebra and associative rings, including modules, radicals, simple algebras, rings of fractions, group rings, and semirings."
+---
+
 (sec-about-associative-rings)=
 # Associative rings and algebras
 

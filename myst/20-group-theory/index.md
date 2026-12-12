@@ -1,3 +1,7 @@
+---
+description: "Group theory and geometric group theory, including profinite and hyperbolic groups, groups acting on trees, quasi-isometries, and classification."
+---
+
 (sec-about-group-theory)=
 # Group theory and generalizations
 

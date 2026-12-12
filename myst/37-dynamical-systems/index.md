@@ -1,3 +1,7 @@
+---
+description: "Dynamical systems and ergodic theory, including measure-preserving actions, topological dynamics, universal minimal flows, and entropy."
+---
+
 (sec-about-dynamical-systems)=
 # Dynamical systems and ergodic theory
 

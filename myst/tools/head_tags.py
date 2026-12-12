@@ -234,6 +234,9 @@ def main():
         head, rest = text[:head_end], text[head_end:]
         relative = page.relative_to(site)
         url = page_url(site, page)
+        if relative == Path("index.html"):
+            head = re.sub(r"<title>[^<]*</title>",
+                          "<title>ModernMath · Mathematics Encyclopaedia</title>", head, count=1)
         # Full addresses for the picture mystmd chose; the social card where it chose none.
         head = re.sub(r'(<meta (?:property="og:image"|name="image") content=")(/[^"]*)"',
                       lambda m: f'{m.group(1)}{ORIGIN}{m.group(2)}"', head)
