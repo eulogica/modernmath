@@ -9,8 +9,11 @@ which is adopted throughout the encyclopaedia; in most of the literature these
 subgroups are called Polishable. Solecki's canonical approximation of a Polish
 subgroup by a decreasing transfinite sequence of Polish subgroups connects its
 intrinsic topology with its Borel complexity, which is the subject of
-Section~\ref{sec:complexity-classes}. The results of the paper, with their proofs, are reproduced in
-Sections~\ref{sec:proofs-polish-subgroups}--\ref{sec:proofs-operator-ranges}.
+Section~\ref{sec:complexity-classes}. The results of this section and of the next two come from the second arXiv
+version of the paper, an amended edition of the article \cite{LupiniJEMS2026}
+that incorporates, with proofs, the corrections of its Corrigendum
+\cite{LupiniCorrigendum2026}. This version has not been refereed. Each result
+is proved under its statement, by the argument of the paper.
 
 \begin{definition}[Polish subgroups]\label{def:cc-polish-subgroup}
 \uses{def:polish-group, def:borel-sets, def:g-space, def:orbits}
@@ -86,230 +89,7 @@ subgroup of $G$, and it is non-Archimedean if all of them are
 \end{enumerate}
 \end{example}
 
-\begin{definition}[Complexity classes]\label{def:cc-complexity-class}
-\uses{def:borel-hierarchy}
-Let $X$ be a Polish space and $1\leq\xi<\omega_1$. The class
-$D(\boldsymbol{\Pi}^0_\xi)(X)$ consists of the differences $A\setminus B$ of
-two $\boldsymbol{\Pi}^0_\xi$ subsets of $X$, that is, of the intersections of
-a $\boldsymbol{\Pi}^0_\xi$ set with a $\boldsymbol{\Sigma}^0_\xi$ set. For
-$\Gamma$ one of $\boldsymbol{\Sigma}^0_\xi$, $\boldsymbol{\Pi}^0_\xi$ and
-$D(\boldsymbol{\Pi}^0_\xi)$, a set $A\subseteq X$ has \emph{complexity class}
-$\Gamma$ if $A\in\Gamma(X)$ and $X\setminus A\notin\Gamma(X)$, that is, if it
-belongs to $\Gamma$ and not to the dual class \cite[Subsection~1.1]{LupiniPolishSubgroupsArXiv2026}. A proper open subgroup of a
-Polish group is clopen, so the classification of
-Section~\ref{sec:complexity-classes} concerns nonopen subgroups.
-\end{definition}
-
-\begin{definition}[Potential complexity]\label{def:cc-potential-complexity}
-\uses{def:cc-complexity-class, def:standard-borel}
-Let $\Gamma$ be a class of sets in Polish spaces closed under continuous
-preimages, such as one of the classes $\boldsymbol{\Sigma}^0_\xi$,
-$\boldsymbol{\Pi}^0_\xi$ or $D(\boldsymbol{\Pi}^0_\xi)$ of
-Definition~\ref{def:cc-complexity-class}. An equivalence relation $E$ on a
-Polish space $X$ is \emph{potentially} $\Gamma$ if there is a Polish topology
-on $X$, with the same Borel sets as the given one, in which $E$ belongs to
-$\Gamma(X\times X)$. The notion is due to Louveau
-\cite[Definition~1, p.~152]{Louveau1994}; see also \cite[p.~65]{HKL1998}.
-\end{definition}
-
-\begin{theorem}[Potential complexity of coset relations]\label{thm:cc-potential-coset}
-\uses{def:cc-potential-complexity, def:cc-polish-subgroup, def:cc-complexity-class}
-Let $G$ be a Polish group and $H$ a Polish subgroup of $G$. For every
-$1\leq\xi<\omega_1$ and every
-$\Gamma\in\{\boldsymbol{\Sigma}^0_\xi,\boldsymbol{\Pi}^0_\xi,
-D(\boldsymbol{\Pi}^0_\xi)\}$, the coset relation $E_H^G$ is potentially
-$\Gamma$ if and only if $H\in\Gamma(G)$. In particular, $E_H^G$ is potentially
-closed exactly when $H$ is closed. The equivalence holds for every Borel
-subgroup $H$ of $G$, with no normality assumption
-\cite[Proposition~3.1]{LupiniPolishSubgroupsArXiv2026}; for Polish subgroups and
-$\xi\geq3$ it is due to Hjorth, Kechris and Louveau
-\cite[Propositions~5.1--5.2]{HKL1998}.
-\end{theorem}
-
-\begin{proof}
-\uses{thm:cc-polishable-complexity, prop:cc-criterion}
-The equivalence is Theorem~\ref{thm:cc-polishable-complexity}(3), and its case
-$\Gamma=\boldsymbol{\Pi}^0_1$ is the assertion on closed subgroups. For
-arbitrary Borel subgroups it is Proposition~\ref{prop:cc-criterion}.
-\end{proof}
-
-A $G_\delta$ Polish subgroup is closed (Theorem~\ref{thm:farah-solecki}), so
-$E_H^G$ is even potentially $\boldsymbol{\Pi}^0_2$ only when $H$ is closed
-(Theorem~\ref{thm:cc-polishable-complexity}(1)).
-
-\begin{definition}[Solecki subgroups and Solecki rank]\label{def:cc-solecki-subgroups}
-\uses{def:cc-polish-subgroup, def:borel-hierarchy}
-Let $H$ be a Polish subgroup of a Polish group $G$. Solecki showed that $G$ has
-a smallest $\boldsymbol{\Pi}^0_3$ subgroup containing $H$, denoted
-$s_1^H(G)$ \cite[Lemma~2.3]{Solecki1999}; explicitly,
-\[
-s_1^H(G)=\bigcap_V\bigcup_{z_0,z_1\in H}\bigl(z_0\overline{V}^{\,G}\cap\overline{V}^{\,G}z_1\bigr),
-\]
-where $V$ ranges over the open neighbourhoods of the identity in $H$ and
-$\overline{V}^{\,G}$ is the closure of $V$ in $G$. It is a Polish subgroup of
-$G$ in which $H$ is dense. The \emph{Solecki subgroups} $s_\alpha^H(G)$, for
-$\alpha<\omega_1$, are defined by
-\[
-s_0^H(G)=\overline{H}^{\,G},\qquad
-s_{\alpha+1}^H(G)=s_1^H\bigl(s_\alpha^H(G)\bigr),\qquad
-s_\lambda^H(G)=\bigcap_{\beta<\lambda}s_\beta^H(G)
-\]
-for nonzero limits $\lambda$, where each $s_\alpha^H(G)$ carries its own
-Polish group topology. Each is a Polish subgroup of $G$ containing $H$ as a
-dense subgroup, and the sequence reaches $H$ at a countable stage
-\cite[Theorem~2.1]{Solecki1999}; the least such stage is the \emph{Solecki
-rank} of $H$ in $G$, written $\operatorname{rank}_{\mathrm{Sol}}(H,G)$
-\cite[Section~4]{LupiniPolishSubgroupsArXiv2026}. The Solecki subgroups were also
-studied in \cite{Solecki2009,FarahSolecki2006}.
-Compare Remark~\ref{rem:solecki-subfunctors}.
-\end{definition}
-
-\begin{theorem}[Minimality of the Solecki subgroups]\label{thm:cc-solecki-minimality}
-\uses{def:cc-solecki-subgroups}
-Let $H$ be a Polish subgroup of a Polish group $G$ and let $\alpha<\omega_1$.
-Then $s_\alpha^H(G)$ is the smallest
-$\boldsymbol{\Pi}^0_{1+\alpha+1}$ subgroup of $G$ containing $H$
-\cite[Theorem~5.4]{LupiniPolishSubgroupsArXiv2026}.
-\end{theorem}
-
-\begin{proof}
-\uses{thm:cc-characterize-solecki}
-This is Theorem~\ref{thm:cc-characterize-solecki}.
-\end{proof}
-
-\begin{theorem}[Farah--Solecki]\label{thm:farah-solecki}
-\uses{def:cc-polish-subgroup, def:borel-hierarchy}
-Let $H$ be a Polish subgroup of a Polish group $G$, and let $\lambda<\omega_1$
-be zero or a limit ordinal. If $H\in\boldsymbol{\Pi}^0_{1+\lambda+1}(G)$, then
-$H\in\boldsymbol{\Pi}^0_{1+\lambda}(G)$ \cite[Corollary~3.4]{FarahSolecki2006}.
-In particular, a $G_\delta$ Polish subgroup is closed.
-\end{theorem}
-
-\begin{theorem}[Hjorth--Kechris--Louveau]\label{thm:hkl-nonarchimedean}
-\uses{def:cc-polish-subgroup, thm:non-archimedean}
-Let $H$ be a Polish subgroup of a Polish group $G$ whose Polish group topology
-is non-Archimedean, and let $\lambda<\omega_1$ be zero or a limit ordinal. If
-$H\in\boldsymbol{\Sigma}^0_{1+\lambda+2}(G)$, then
-$H\in\boldsymbol{\Sigma}^0_{1+\lambda+1}(G)$. For positive limits $\lambda$
-this follows from \cite[Theorem~4.1(iii)]{HKL1998}; the case $\lambda=0$ is
-proved in \cite[Proposition~6.6]{LupiniPolishSubgroupsArXiv2026}.
-\end{theorem}
-
-\begin{theorem}[Hjorth \cite{Hjorth2006}]\label{thm:hjorth-unbounded}
-\uses{def:cc-polish-subgroup, def:borel-hierarchy}
-Every uncountable abelian Polish group has Polish subgroups of unbounded
-Borel complexity: for every $\xi<\omega_1$ it has a Polish subgroup that is
-not $\boldsymbol{\Pi}^0_\xi$ \cite{Hjorth2006}.
-\end{theorem}
-
-\subsection{Proofs: Polish subgroups, potential complexity and Solecki subgroups}\label{sec:proofs-polish-subgroups}
-
-This subsection and the four that follow reproduce, from the paper of Lupini
-\cite{LupiniPolishSubgroupsArXiv2026} in its second arXiv version, of 26 November
-2026, the proofs of the results stated in Sections~\ref{sec:polish-subgroups},
-\ref{sec:complexity-classes} and~\ref{sec:operator-ranges}; the paper continues at
-the end of Sections~\ref{sec:complexity-classes} and~\ref{sec:operator-ranges}. The paper is an
-amended edition of the paper \cite{LupiniJEMS2026} that incorporates, with proofs,
-the corrections of the Corrigendum \cite{LupiniCorrigendum2026}; its terminology is
-the one adopted throughout this encyclopaedia, so that Polish subgroups are the
-subgroups usually called Polishable. The text is that of the paper, with British
-spelling and with the names of the fractional indices of
-Definition~\ref{def:cc-fractional-classes}: its sections appear as subsections, its macros are expanded and its
-labels renamed, and of its introduction only the statements of the main results
-are kept. These subsections reproduce Sections~2--4 of the paper. As in the paper,
-$\mathbb{N}=\{1,2,\ldots\}$ and $\omega=\{0,1,\ldots\}$. The paper has not been
-refereed. Each result of Sections~\ref{sec:polish-subgroups}--\ref{sec:operator-ranges}
-is proved under its statement there, from those of the paper. Where the
-encyclopaedia requires every statement to be self-contained and every result
-to be proved or sourced, the reproduced text is amended, and the part of the
-paper concerned says so: here, the source of Proposition~\ref{prop:cc-fs-reduce}
-is named in its header.
-
-\subsection{Main results of the paper}\label{sec:cc-main-results}
-
-The Solecki rank and the complexity classes are those of
-Definitions~\ref{def:cc-solecki-subgroups} and~\ref{def:cc-complexity-class}. The
-fractional indices, the Borel index $\ell_{\boldsymbol\Delta}$ and the sets
-$\mathcal I_{\mathbb Z}$ and $\mathcal I_{\mathrm B}$ are those of
-Definition~\ref{def:cc-fractional-classes}, and Table~\ref{tab:fractional-classes}
-is the table of fractional indices there. Fr\'echet subspaces and Banach subspaces
-are the ranges of continuous injective linear maps from separable Fr\'echet and
-Banach spaces (Definition~\ref{def:cc-frechet-banach}).
-
-\begin{theorem}\label{thm:cc-classification}
-\uses{def:cc-solecki-subgroups, def:cc-complexity-class, def:cc-polish-subgroup}
-Let $H$ be a nonopen Polish subgroup of a Polish group $G$, and let
-$\rho$ be its Solecki rank.
-\begin{enumerate}
-\item If $\rho$ is zero or a limit ordinal, then the complexity class
-of $H$ is $\boldsymbol\Pi^0_{1+\rho}$.
-\item If $\rho$ is a successor, then the complexity class of $H$ is
-one of $\boldsymbol\Sigma^0_{1+\rho}$, $D(\boldsymbol\Pi^0_{1+\rho})$,
-and $\boldsymbol\Pi^0_{1+\rho+1}$. With $S=s_{\rho-1}^H(G)$, it is
-$\boldsymbol\Pi^0_{1+\rho+1}$ unless $H\in D(\boldsymbol\Pi^0_2)(S)$.
-It is $\boldsymbol\Sigma^0_{1+\rho}$ if and only if
-$H\in\boldsymbol\Sigma^0_2(S)$ when $\rho-1$ is zero or a limit, and
-if and only if $H\in\boldsymbol\Sigma^0_3(s_{\rho-2}^H(G))$ when
-$\rho-1$ is a successor.
-\end{enumerate}
-Conversely, for every $\rho<\omega_1$, each class listed for $\rho$ is
-the complexity class of a nonopen Polish subgroup of Solecki rank
-$\rho$ of some Polish group. All of them, except
-$\boldsymbol\Sigma^0_{1+\rho}$ with $\rho-1$ a successor, occur among
-the Polish subgroups of $\mathbb Z^{\mathbb N}$.
-\end{theorem}
-
-In this notation, Theorem~\ref{thm:cc-classification} states that
-every nonopen Polish subgroup $H$ of a Polish group $G$ satisfies
-\begin{equation}\label{eq:cc-upper}
- \ell_{\boldsymbol\Delta}(G/H)\in\omega_1^{\boldsymbol\Delta},
-\end{equation}
-that its complexity class is the class in the last column of
-Table~\ref{tab:fractional-classes} at this index, that every index in
-$\omega_1^{\boldsymbol\Delta}$ occurs, and that every index in
-$\mathcal I_{\mathbb Z}$ is realised by a nonopen Polish subgroup of
-$\mathbb Z^{\mathbb N}$. The indices outside $\mathcal I_{\mathbb Z}$
-are the indices $\sigma+1/2-\varepsilon$ with $\sigma$ a successor;
-each of them is realised by a Banach subspace of a Hilbert space
-(Theorem~\ref{thm:cc-additive-ranges}).
-
-\begin{theorem}\label{thm:cc-classification-nonarchimedean}
-\uses{def:cc-fractional-classes, thm:non-archimedean}
-Let $H$ be a nonopen Polish subgroup of a Polish group $G$.
-If the intrinsic Polish group $H$ is non-Archimedean, then
-\[
- \ell_{\boldsymbol\Delta}(G/H)\in\omega_1[1/2].
-\]
-Conversely, every $\xi\in\omega_1[1/2]$ is realised by a nonopen
-non-Archimedean Polish subgroup of $\mathbb Z^{\mathbb N}$.
-\end{theorem}
-
-\begin{theorem}\label{thm:cc-classification-frechet}
-\uses{def:cc-fractional-classes, def:cc-frechet-banach}
-The possible Borel indices of the ranges of nonsurjective continuous
-linear maps between separable Fr\'echet spaces are exactly
-$\omega_1^{\boldsymbol\Delta}$. More explicitly, for every such
-$T:X\to Y$ one has
-$\ell_{\boldsymbol\Delta}(T(X);Y)\in\omega_1^{\boldsymbol\Delta}$,
-and every index in this set occurs. The corresponding exact
-nonselfdual complexity classes are given by
-Table~\ref{tab:fractional-classes}.
-\end{theorem}
-
-\begin{theorem}\label{thm:cc-classification-banach}
-\uses{def:cc-fractional-classes, def:cc-frechet-banach}
-The possible Borel indices of the ranges of nonsurjective continuous
-linear maps between separable Banach spaces are exactly
-$\mathcal I_{\mathrm B}$. Thus they are all the indices in
-$\omega_1^{\boldsymbol\Delta}$ except the positive limit ordinals.
-For every $\xi\in\mathcal I_{\mathrm B}$ there are separable
-Banach spaces $X,Y$ and a nonsurjective compact injective linear operator
-$T:X\to Y$ with $\ell_{\boldsymbol\Delta}(T(X);Y)=\xi$.
-The corresponding exact nonselfdual complexity classes are given by
-Table~\ref{tab:fractional-classes}.
-\end{theorem}
-
-\subsection{Polish subgroups}\label{sec:cc-polishable}
+\subsection{The intrinsic topology}\label{sec:cc-polishable}
 
 A \emph{Polish space} is a second countable topological space whose topology
 is induced by a complete metric. A \emph{Polish group} is a group in the
@@ -330,7 +110,7 @@ an injection, the equivalence of the two definitions follows from \cite[Theorem 
 is an injective Borel function between standard Borel spaces, then for
 every Borel $A\subseteq X$, $f(A)$ is
 a Borel subset of $Y$ and $f|_{A}$ is a Borel isomorphism between $A$ and $f(A)$ \cite[Corollary 15.2]{Kechris1995}. If $G$ is a Polish group
-and $H\ $is a Polish subgroup of $G$, then $G$ is a \emph{Polish} $H$
+and $H$ is a Polish subgroup of $G$, then $G$ is a \emph{Polish} $H$
 \emph{-space} with respect to the action $h\cdot x=xh^{-1}$ of $H$ on $G$ \cite[Section 2.2]{BeckerKechris1996}. Its orbit relation is $E_H^G$, defined by $x^{-1}y\in H$. Recall that a Polish group $G$ is 
 \emph{non-Archimedean} if it admits a basis of neighbourhoods of the identity
 consisting of open subgroups; see \cite[Theorem 2.4.1]{Gao2009}
@@ -349,7 +129,7 @@ topology, which need not be the topology inherited from the containing
 space. The inclusion map is continuous in each case.
 \end{remark}
 
-\begin{lemma}\label{lem:cc-intersection-polishable}
+\begin{lemma}[{\cite[Lemma~2.1]{LupiniPolishSubgroupsArXiv2026}}]\label{lem:cc-intersection-polishable}
 \uses{def:cc-polish-subgroup}
 Suppose that $G$ is a Polish group.
 Let $\left( G_{n}\right) _{n\in \omega }$ be a sequence of Polish
@@ -393,6 +173,32 @@ Every nonempty basic open set in $G_\omega$ therefore meets $A$.
 \end{proof}
 
 \subsection{Potential complexity}\label{sec:cc-potential}
+
+\begin{definition}[Complexity classes]\label{def:cc-complexity-class}
+\uses{def:borel-hierarchy}
+Let $X$ be a Polish space and $1\leq\xi<\omega_1$. The class
+$D(\boldsymbol{\Pi}^0_\xi)(X)$ consists of the differences $A\setminus B$ of
+two $\boldsymbol{\Pi}^0_\xi$ subsets of $X$, that is, of the intersections of
+a $\boldsymbol{\Pi}^0_\xi$ set with a $\boldsymbol{\Sigma}^0_\xi$ set. For
+$\Gamma$ one of $\boldsymbol{\Sigma}^0_\xi$, $\boldsymbol{\Pi}^0_\xi$ and
+$D(\boldsymbol{\Pi}^0_\xi)$, a set $A\subseteq X$ has \emph{complexity class}
+$\Gamma$ if $A\in\Gamma(X)$ and $X\setminus A\notin\Gamma(X)$, that is, if it
+belongs to $\Gamma$ and not to the dual class \cite[Subsection~1.1]{LupiniPolishSubgroupsArXiv2026}. A proper open subgroup of a
+Polish group is clopen, so the classification of
+Section~\ref{sec:complexity-classes} concerns nonopen subgroups.
+\end{definition}
+
+\begin{definition}[Potential complexity]\label{def:cc-potential-complexity}
+\uses{def:cc-complexity-class, def:standard-borel}
+Let $\Gamma$ be a class of sets in Polish spaces closed under continuous
+preimages, such as one of the classes $\boldsymbol{\Sigma}^0_\xi$,
+$\boldsymbol{\Pi}^0_\xi$ or $D(\boldsymbol{\Pi}^0_\xi)$ of
+Definition~\ref{def:cc-complexity-class}. An equivalence relation $E$ on a
+Polish space $X$ is \emph{potentially} $\Gamma$ if there is a Polish topology
+on $X$, with the same Borel sets as the given one, in which $E$ belongs to
+$\Gamma(X\times X)$. The notion is due to Louveau
+\cite[Definition~1, p.~152]{Louveau1994}; see also \cite[p.~65]{HKL1998}.
+\end{definition}
 
 This section shows that the complexity of a Polish subgroup $H$ of a
 Polish group $G$ coincides with the potential complexity of its coset
@@ -439,7 +245,7 @@ inverse images under $f$ of a countable open basis of $Y$ open
 and $E=(f\times f)^{-1}(F)$ belongs to $\Gamma$.
 Compare \cite[Lemma~12.5.4]{Gao2009} for orbit relations.
 
-\begin{proposition}\label{prop:cc-criterion}
+\begin{proposition}[{\cite[Proposition~3.1]{LupiniPolishSubgroupsArXiv2026}}]\label{prop:cc-criterion}
 Let $K$ be a Borel subgroup of a Polish group $P$, let
 $1\leq\alpha<\omega_1$, and let
 \[
@@ -504,7 +310,7 @@ is due to Hjorth, Kechris, and Louveau
 For Polish subgroups, membership in the dual of a difference class
 reduces to membership in one of the two classes involved.
 
-\begin{lemma}\label{lem:cc-difference}
+\begin{lemma}[{\cite[Lemma~3.2]{LupiniPolishSubgroupsArXiv2026}}]\label{lem:cc-difference}
 \uses{def:cc-polish-subgroup, def:borel-hierarchy}
 Suppose that $G$ is a Polish group, and $H$ is a
 Polish subgroup of $G$. Let $1\leq\alpha<\omega_1$. If $H$ is $\check{D}(\boldsymbol{\Pi }_{\alpha }^{0})$, then $H$ is either $\boldsymbol{
@@ -523,7 +329,7 @@ $A^{\Delta H}$ and $B^{\ast H}$ are contained in $H$, we have that either $H=A^{
 For Polish subgroups, Proposition~\ref{prop:cc-criterion} takes the
 following form.
 
-\begin{theorem}\label{thm:cc-polishable-complexity}
+\begin{theorem}[{\cite[Theorem~3.3]{LupiniPolishSubgroupsArXiv2026}}]\label{thm:cc-polishable-complexity}
 \uses{def:cc-potential-complexity}
 Let $G$ be a Polish group, let $H$ be a Polish subgroup of $G$, and
 let $E_H^G$ be its coset equivalence relation.
@@ -547,9 +353,6 @@ In fractional notation, for every $\xi\in\omega_1^{\mathrm{Ph}}$,
 \]
 \end{theorem}
 
-Item~(2) is the case $\alpha=2$ of Item~(3); it is stated separately
-because it is used repeatedly below.
-
 \begin{proof}
 \uses{prop:cc-criterion}
 Items~(2) and~(3) are instances of Proposition~\ref{prop:cc-criterion}.
@@ -564,11 +367,40 @@ pointclass is a union, so membership, and potential membership,
 means membership in one of its two constituent pointclasses.
 \end{proof}
 
-\begin{example}\label{ex:cc-bv}
+Item~(2) is the case $\alpha=2$ of Item~(3); it is stated separately
+because it is used repeatedly below.
+
+\begin{theorem}[Potential complexity of coset relations]\label{thm:cc-potential-coset}
+\uses{def:cc-potential-complexity, def:cc-polish-subgroup, def:cc-complexity-class}
+Let $G$ be a Polish group and $H$ a Polish subgroup of $G$. For every
+$1\leq\xi<\omega_1$ and every
+$\Gamma\in\{\boldsymbol{\Sigma}^0_\xi,\boldsymbol{\Pi}^0_\xi,
+D(\boldsymbol{\Pi}^0_\xi)\}$, the coset relation $E_H^G$ is potentially
+$\Gamma$ if and only if $H\in\Gamma(G)$. In particular, $E_H^G$ is potentially
+closed exactly when $H$ is closed. The equivalence holds for every Borel
+subgroup $H$ of $G$, with no normality assumption
+\cite[Proposition~3.1]{LupiniPolishSubgroupsArXiv2026}; for Polish subgroups and
+$\xi\geq3$ it is due to Hjorth, Kechris and Louveau
+\cite[Propositions~5.1--5.2]{HKL1998}.
+\end{theorem}
+
+\begin{proof}
+\uses{thm:cc-polishable-complexity, prop:cc-criterion}
+The equivalence is Theorem~\ref{thm:cc-polishable-complexity}(3), and its case
+$\Gamma=\boldsymbol{\Pi}^0_1$ is the assertion on closed subgroups. For
+arbitrary Borel subgroups it is Proposition~\ref{prop:cc-criterion}.
+\end{proof}
+
+A $G_\delta$ Polish subgroup is closed (Theorem~\ref{thm:farah-solecki}), so
+$E_H^G$ is even potentially $\boldsymbol{\Pi}^0_2$ only when $H$ is closed
+(Theorem~\ref{thm:cc-polishable-complexity}(1)).
+
+\begin{example}[{\cite[Example~3.4]{LupiniPolishSubgroupsArXiv2026}}]\label{ex:cc-bv}
 There is a Polish subgroup $H\leq\mathbb R^{\mathbb N}$ with
 $H\in D(\boldsymbol{\Pi}^0_2)(\mathbb R^{\mathbb N})$ for which $E_H^{\mathbb R^{\mathbb N}}$ is not
 potentially $\boldsymbol{\Sigma}^0_2$.
 \end{example}
+
 \begin{proof}
 \uses{thm:cc-polishable-complexity}
 Take
@@ -616,18 +448,34 @@ $\boldsymbol{\Sigma}^0_2$, and
 Theorem~\ref{thm:cc-polishable-complexity}(2) proves the assertion.
 \end{proof}
 
-We now recall some results concerning the possible complexity classes of
-Polish subgroups. The following proposition is a reformulation of \cite[Corollary 3.4]{FarahSolecki2006}.
-
-\begin{proposition}[{Farah--Solecki, \protect\cite[Corollary~3.4]{FarahSolecki2006}}]\label{prop:cc-fs-reduce}
-\uses{def:cc-solecki-subgroups}
-Suppose that $G$ is a Polish group, and $H$ is
-a Polish subgroup of $G$. If $\lambda <\omega _{1}$ is either zero or a
-limit ordinal, and $H$ is $\boldsymbol{\Pi }_{1+\lambda +1}^{0}$ in $G$,
-then $H$ is $\boldsymbol{\Pi }_{1+\lambda }^{0}$ in $G$.
-\end{proposition}
-
 \subsection{Solecki subgroups}\label{sec:cc-solecki}
+
+\begin{definition}[Solecki subgroups and Solecki rank]\label{def:cc-solecki-subgroups}
+\uses{def:cc-polish-subgroup, def:borel-hierarchy}
+Let $H$ be a Polish subgroup of a Polish group $G$. Solecki showed that $G$ has
+a smallest $\boldsymbol{\Pi}^0_3$ subgroup containing $H$, denoted
+$s_1^H(G)$ \cite[Lemma~2.3]{Solecki1999}; explicitly,
+\[
+s_1^H(G)=\bigcap_V\bigcup_{z_0,z_1\in H}\bigl(z_0\overline{V}^{\,G}\cap\overline{V}^{\,G}z_1\bigr),
+\]
+where $V$ ranges over the open neighbourhoods of the identity in $H$ and
+$\overline{V}^{\,G}$ is the closure of $V$ in $G$. It is a Polish subgroup of
+$G$ in which $H$ is dense. The \emph{Solecki subgroups} $s_\alpha^H(G)$, for
+$\alpha<\omega_1$, are defined by
+\[
+s_0^H(G)=\overline{H}^{\,G},\qquad
+s_{\alpha+1}^H(G)=s_1^H\bigl(s_\alpha^H(G)\bigr),\qquad
+s_\lambda^H(G)=\bigcap_{\beta<\lambda}s_\beta^H(G)
+\]
+for nonzero limits $\lambda$, where each $s_\alpha^H(G)$ carries its own
+Polish group topology. Each is a Polish subgroup of $G$ containing $H$ as a
+dense subgroup, and the sequence reaches $H$ at a countable stage
+\cite[Theorem~2.1]{Solecki1999}; the least such stage is the \emph{Solecki
+rank} of $H$ in $G$, written $\operatorname{rank}_{\mathrm{Sol}}(H,G)$
+\cite[Section~4]{LupiniPolishSubgroupsArXiv2026}. The Solecki subgroups were also
+studied in \cite{Solecki2009,FarahSolecki2006}.
+Compare Remark~\ref{rem:solecki-subfunctors}.
+\end{definition}
 
 Suppose that $G$ is a Polish group, and $H$ is a Polish subgroup of $G$.
 Then $H$ admits a canonical approximation by Polish subgroups indexed by
@@ -659,7 +507,18 @@ of the identity in $H$;
 then $A\cap s_{1}^{H}(G)$ is comeager in the Polish group topology of $s_{1}^{H}(G)$.
 \end{itemize}
 
-\begin{lemma}\label{lem:cc-non-archimedean-solecki}
+We now recall some results concerning the possible complexity classes of
+Polish subgroups. The following proposition is a reformulation of \cite[Corollary 3.4]{FarahSolecki2006}.
+
+\begin{proposition}[{Farah--Solecki, \protect\cite[Corollary~3.4]{FarahSolecki2006}}]\label{prop:cc-fs-reduce}
+\uses{def:cc-solecki-subgroups}
+Suppose that $G$ is a Polish group, and $H$ is
+a Polish subgroup of $G$. If $\lambda <\omega _{1}$ is either zero or a
+limit ordinal, and $H$ is $\boldsymbol{\Pi }_{1+\lambda +1}^{0}$ in $G$,
+then $H$ is $\boldsymbol{\Pi }_{1+\lambda }^{0}$ in $G$.
+\end{proposition}
+
+\begin{lemma}[{\cite[Lemma~4.1]{LupiniPolishSubgroupsArXiv2026}}]\label{lem:cc-non-archimedean-solecki}
 Suppose that $G$ is a Polish group, and 
 $H$ is a non-Archimedean Polish subgroup of $G$. Then a neighbourhood
 basis of the identity in $s_{1}^{H}(G)$ consists of the sets of the form $\overline{W}^{G}\cap s_{1}^{H}(G)$ where $W$ is an open subgroup of $H$. In
@@ -677,7 +536,7 @@ first one.
 A similar argument as in the proof of \cite[Lemma 2.3]{Solecki1999}
 gives the following.
 
-\begin{lemma}\label{lem:cc-characterize-solecki}
+\begin{lemma}[{\cite[Lemma~4.2]{LupiniPolishSubgroupsArXiv2026}}]\label{lem:cc-characterize-solecki}
 \uses{def:cc-solecki-subgroups}
 Suppose that $G$ is a Polish group, and
 that $N$ is a Polish subgroup of $G$. Let $H$ be a Polish subgroup
@@ -751,7 +610,7 @@ can be seen as the completion of $H$ with respect to a suitable metric that
 induces the subspace topology inherited from $G$; see \cite[Section 2.1]{Solecki1999}. Using Lemma \ref{lem:cc-characterize-solecki} one can
 describe the Solecki subgroups of products, as follows.
 
-\begin{lemma}\label{lem:cc-characterize-solecki-product}
+\begin{lemma}[{\cite[Lemma~4.3]{LupiniPolishSubgroupsArXiv2026}}]\label{lem:cc-characterize-solecki-product}
 Suppose that, for every $n\in 
 \omega$, $G_{n}$ is a Polish group, and $N_{n}$ is a Polish
 subgroup. Define $G=\prod_{n\in \omega }G_{n}$ and $N=\prod_{n\in \omega
@@ -789,3 +648,31 @@ that $\overline{V}^{G}\cap H$ contains
 which is an open neighbourhood of the identity in $H$. The conclusion thus
 follows from Lemma \ref{lem:cc-characterize-solecki}.
 \end{proof}
+
+\begin{theorem}[Minimality of the Solecki subgroups]\label{thm:cc-solecki-minimality}
+\uses{def:cc-solecki-subgroups}
+Let $H$ be a Polish subgroup of a Polish group $G$ and let $\alpha<\omega_1$.
+Then $s_\alpha^H(G)$ is the smallest
+$\boldsymbol{\Pi}^0_{1+\alpha+1}$ subgroup of $G$ containing $H$
+\cite[Theorem~5.4]{LupiniPolishSubgroupsArXiv2026}.
+\end{theorem}
+
+\begin{proof}
+\uses{thm:cc-characterize-solecki}
+This is Theorem~\ref{thm:cc-characterize-solecki}.
+\end{proof}
+
+\begin{theorem}[Farah--Solecki]\label{thm:farah-solecki}
+\uses{def:cc-polish-subgroup, def:borel-hierarchy}
+Let $H$ be a Polish subgroup of a Polish group $G$, and let $\lambda<\omega_1$
+be zero or a limit ordinal. If $H\in\boldsymbol{\Pi}^0_{1+\lambda+1}(G)$, then
+$H\in\boldsymbol{\Pi}^0_{1+\lambda}(G)$ \cite[Corollary~3.4]{FarahSolecki2006}.
+In particular, a $G_\delta$ Polish subgroup is closed.
+\end{theorem}
+
+\begin{theorem}[Hjorth \cite{Hjorth2006}]\label{thm:hjorth-unbounded}
+\uses{def:cc-polish-subgroup, def:borel-hierarchy}
+Every uncountable abelian Polish group has Polish subgroups of unbounded
+Borel complexity: for every $\xi<\omega_1$ it has a Polish subgroup that is
+not $\boldsymbol{\Pi}^0_\xi$ \cite{Hjorth2006}.
+\end{theorem}

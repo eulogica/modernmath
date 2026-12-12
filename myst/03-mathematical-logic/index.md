@@ -54,10 +54,7 @@ and the other equivalence relations of computability theory have an entry of
 [their own](#sec-computability-relations), and the $\ell^p$
 equivalence relations are realised on [compact spaces](#sec-compact-realisations).
 [A map of Borel reducibility](#sec-reducibility-map) draws the benchmarks together with
-classification problems from algebra, dynamics and geometric group theory. The entries on
-Polish subgroups and operator ranges end with the proofs of their results, reproduced
-from the paper in which they appear ([](#sec-proofs-polish-subgroups)
-to [](#sec-proofs-operator-ranges)), and the map of Borel reducibility ends with the proofs
+classification problems from algebra, dynamics and geometric group theory. The map of Borel reducibility ends with the proofs
 of the results on quasi-isometry of finitely generated groups that it draws from two papers
 of LogicArtificialis ([](#sec-proofs-qi-isomorphism)
 and [](#sec-proofs-qi-ksigma)).
@@ -89,8 +86,8 @@ boldface, $\boldsymbol{\Sigma}^0_\xi$, $\boldsymbol{\Pi}^0_\xi$,
 $\boldsymbol{\Sigma}^1_1$, as in {cite}`Kechris1995`. In [](#sec-actions)
 the identity of a group $G$ is $1_G$, and for a closed subgroup $H$ of $G$,
 $G/H$ is the space of left cosets $gH$, as in {cite}`BeckerKechris1996`. In
-[](#sec-proofs-polish-subgroups) to [](#sec-proofs-operator-ranges), which
-reproduce the paper {cite}`LupiniPolishSubgroupsArXiv2026`, the conventions of
+[](#sec-polish-subgroups) to [](#sec-operator-ranges), whose results
+come from the paper {cite}`LupiniPolishSubgroupsArXiv2026`, the conventions of
 the paper apply: $\mathbb{N}=\{1,2,\dots\}$ and $\omega=\{0,1,\dots\}$.
 In [](#sec-proofs-qi-isomorphism) and [](#sec-proofs-qi-ksigma) the conventions of
 the papers they reproduce apply, as each of them fixes them in its first subsections.
