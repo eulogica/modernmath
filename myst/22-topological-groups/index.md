@@ -29,8 +29,7 @@ Polish groups in turn: [non-Archimedean groups](#sec-non-archimedean),
 [TSI groups](#sec-tsi), [CLI groups](#sec-cli) and
 [abelian groups](#sec-abelian). It ends with
 [topological groupoids and their continuous cohomology](#sec-topological-groupoids)
-and, from a preprint of LogicArtificialis whose proofs are reproduced in
-[](#sec-proofs-cohomological-length-groupoids), the
+and, from a preprint of LogicArtificialis, the
 [cohomological length of groupoids](#sec-cohomological-length-groupoids), and, from a preprint
 of LogicArtificialis, the equivalence of
 [exactness and amenability at infinity](#sec-exactness-amenability-groupoids) for étale
