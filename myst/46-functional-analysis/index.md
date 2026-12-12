@@ -101,8 +101,7 @@ and stacks, and Busby's description of the primitive ideal space of an extension
 ([](#sec-matrix-bundles)) lead to the exact classification of the separable
 preliminary algebras with a prescribed weighted spectrum, by recursion along a canonical
 filtration and by admissible descent ([](#sec-recursive-classification)), from
-a preprint of LogicArtificialis whose proofs are reproduced in
-[](#sec-proofs-recursive-classification). For the group C*-algebras of Moore groups the
+a preprint of LogicArtificialis. For the group C*-algebras of Moore groups the
 Fell and Pedersen ranks are determined in the area Topological groups, Lie groups
 ([](#sec-ranks-moore-groups)). The last entry of the sub-area
 measures the
