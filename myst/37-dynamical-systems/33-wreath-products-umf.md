@@ -33,7 +33,7 @@ $$
 \end{aligned}
 $$
 
-:::{prf:theorem} {(Theorem 4.1 of {cite}`LupiniPointwise2026`)}
+:::{prf:theorem} Theorem 4.1 of {cite}`LupiniPointwise2026`
 :label: thm-pw-measurable-wreath-umf
 
 There are natural isomorphisms of flows
@@ -109,7 +109,7 @@ not change either universal minimal flow.
 The compact fibre in {prf:ref}`thm-pw-measurable-wreath-umf` can be replaced by a much larger
 class without changing the form of the answer.
 
-:::{prf:definition} {(Definition 4.2 of {cite}`LupiniPointwise2026`)}
+:::{prf:definition} Definition 4.2 of {cite}`LupiniPointwise2026`
 :label: def-pw-ea-by-compact
 
 A Polish group $F$ is *extremely-amenable-by-compact* if it has a closed
@@ -122,7 +122,7 @@ $$
 is compact.
 :::
 
-:::{prf:theorem} {(Theorem 4.3 of {cite}`LupiniPointwise2026`)}
+:::{prf:theorem} Theorem 4.3 of {cite}`LupiniPointwise2026`
 :label: thm-pw-ea-compact-measurable-wreath
 
 Let $F$ be extremely-amenable-by-compact and give $L^0(Y,\mu;F)$
@@ -186,7 +186,7 @@ Glasner–Weiss computation {cite}`GlasnerWeiss2002` give
 The same compact-extension argument gives a general supply of examples over
 countable structures.
 
-:::{prf:corollary} {(Corollary 4.4 of {cite}`LupiniPointwise2026`)}
+:::{prf:corollary} Corollary 4.4 of {cite}`LupiniPointwise2026`
 :label: cor-pw-nonarch-wreath-umf
 
 Let $\Omega$ be countable, let
@@ -241,7 +241,7 @@ explicit flow for arbitrary Polish fibres with metrizable flow, using the
 standard co-precompact stabiliser construction; it does not require an ordered
 relational presentation of the fibre group.
 
-:::{prf:theorem} Wreath products {(Theorem 4.5 of {cite}`LupiniPointwise2026`)}
+:::{prf:theorem} Wreath products, Theorem 4.5 of {cite}`LupiniPointwise2026`
 :label: thm-lupini-wreath
 
 Let $F$ be a Polish group whose universal minimal flow $X=M(F)$ is
@@ -354,7 +354,7 @@ the Gurarij Banach space and the noncommutative Gurarij operator space.  Let
 $\mathbb P$ be the Poulsen simplex, and let $\mathbb{NP}_1$ be the compact
 space of scalar states of the noncommutative Poulsen simplex.
 
-:::{prf:corollary} {(Corollary 4.6 of {cite}`LupiniPointwise2026`)}
+:::{prf:corollary} Corollary 4.6 of {cite}`LupiniPointwise2026`
 :label: cor-pw-gurarij-poulsen-wreath-umf
 
 For every countable $\Omega$,
@@ -397,7 +397,7 @@ again by {cite}`BartosovaLopezAbadLupiniMbombo2022,BartosovaLopezAbadLupiniMbomb
 Compact labels along a measured equivalence relation give semidirect products of
 the same kind. With the notation of [](#sec-full-groups-umf):
 
-:::{prf:corollary} {(Corollary 4.8 of {cite}`LupiniPointwise2026`)}
+:::{prf:corollary} Corollary 4.8 of {cite}`LupiniPointwise2026`
 :label: cor-pw-decorated-full-group-umf
 
 Let $K$ be compact metrizable and retain the assumption of
@@ -441,7 +441,7 @@ extensions. On the atomic factor, $K^{A_\mu}$ is compact and normal.
 formula (Proposition 6.1 of {cite}`KechrisSokic2012`) give the result.
 :::
 
-:::{prf:corollary} {(Corollary 4.9 of {cite}`LupiniPointwise2026`)}
+:::{prf:corollary} Corollary 4.9 of {cite}`LupiniPointwise2026`
 :label: cor-pw-ea-compact-full-group-umf
 
 Let $F$ be extremely-amenable-by-compact and retain the hypothesis on

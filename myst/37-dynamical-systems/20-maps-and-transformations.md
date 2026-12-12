@@ -58,7 +58,7 @@ when the target group has nontrivial identity component
 (Section 2.1 of {cite}`LupiniPointwise2026`).
 :::
 
-:::{prf:theorem} {(Theorem 2.7 of {cite}`LupiniPointwise2026`)}
+:::{prf:theorem} Theorem 2.7 of {cite}`LupiniPointwise2026`
 :label: thm-pw-cp-umf
 
 Let $X$ be a Tychonoff space, let $K$ be a compact path-connected topological
@@ -113,7 +113,7 @@ $$
 \end{aligned}
 $$
 
-:::{prf:theorem} {(Theorem 2.8 of {cite}`LupiniPointwise2026`)}
+:::{prf:theorem} Theorem 2.8 of {cite}`LupiniPointwise2026`
 :label: thm-pw-cp-disconnected-umf
 
 Let $X$ be Tychonoff and let $K$ be a compact Lie group, not necessarily
@@ -167,7 +167,7 @@ which are their compact group completions. Apply
 There is also a projective version. If $Z\leq K$ is closed and central,
 write $\Delta Z$ for the compact subgroup of constant $Z$-valued maps.
 
-:::{prf:corollary} {(Corollary 2.9 of {cite}`LupiniPointwise2026`)}
+:::{prf:corollary} Corollary 2.9 of {cite}`LupiniPointwise2026`
 :label: cor-pw-projective-cp-umf
 
 With the quotient of the pointwise topology,
@@ -192,7 +192,7 @@ of topological groups with typical fibre $K$, and let
 $\Gamma_p(X,\mathcal H)$ be its continuous-section group with pointwise
 convergence.
 
-:::{prf:corollary} {(Corollary 2.10 of {cite}`LupiniPointwise2026`)}
+:::{prf:corollary} Corollary 2.10 of {cite}`LupiniPointwise2026`
 :label: cor-pw-topological-section-umf
 
 Let $X$ be paracompact Hausdorff and let $\mathcal H\to X$ be a locally
@@ -225,7 +225,7 @@ $A$, choose the scalar functions to vanish on $A$. Apply
 The finite-interpolation principle also applies to a regularity class which
 does not contain the smooth maps.
 
-:::{prf:corollary} {(Corollary 2.11 of {cite}`LupiniPointwise2026`)}
+:::{prf:corollary} Corollary 2.11 of {cite}`LupiniPointwise2026`
 :label: cor-pw-analytic-mapping-umf
 
 Let $X$ be a compact real-analytic manifold and let $K$ be a connected
@@ -261,7 +261,7 @@ $\operatorname{Lip}_p(X,K)$ for all Lipschitz maps with pointwise
 convergence, and, for $0<\gamma\leq1$, define
 $C_p^{0,\gamma}(X,K)$ analogously.
 
-:::{prf:corollary} {(Corollary 2.12 of {cite}`LupiniPointwise2026`)}
+:::{prf:corollary} Corollary 2.12 of {cite}`LupiniPointwise2026`
 :label: cor-pw-lipschitz-mapping-umf
 
 Let $X$ be any metric space and let $K$ be a compact connected Lie group.
@@ -295,7 +295,7 @@ There is also a topological compact-support version, extending {prf:ref}`thm-lup
 maps $f:X\to K$ that equal the identity outside a compact subset of $X$,
 equipped with the topology of pointwise convergence.
 
-:::{prf:corollary} {(Corollary 2.13 of {cite}`LupiniPointwise2026`)}
+:::{prf:corollary} Corollary 2.13 of {cite}`LupiniPointwise2026`
 :label: cor-pw-lch-compact-support-umf
 
 Let $X$ be locally compact Hausdorff and let $K$ be a compact
@@ -319,7 +319,7 @@ manifold and $T$ is a complex Lie group, write
 $\mathcal O_p(S,T)$ for the holomorphic mapping group with pointwise
 convergence.
 
-:::{prf:theorem} {(Theorem 2.14 of {cite}`LupiniPointwise2026`)}
+:::{prf:theorem} Theorem 2.14 of {cite}`LupiniPointwise2026`
 :label: thm-pw-holomorphic-mapping-umf
 
 Let $S$ be a Stein manifold and let $T$ be a connected compact complex Lie
@@ -398,7 +398,7 @@ $$ (eq-pw-nccw-pointwise-completion)
 Equip $\mathrm U(A)$ with the pointwise topology induced by the
 $\mathrm U(E)$-coordinate and by all evaluations of the path coordinate.
 
-:::{prf:proposition} {(Proposition 2.16 of {cite}`LupiniPointwise2026`)}
+:::{prf:proposition} Proposition 2.16 of {cite}`LupiniPointwise2026`
 :label: prop-pw-nccw-umf
 
 The compact group $\mathcal B_A$ is the group completion and universal

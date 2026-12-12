@@ -274,7 +274,7 @@ $$
 \mathcal C_N=\prod_{i\in I_{\mathrm{fd}}(N)}\mathrm U(n_i).
 $$
 
-:::{prf:theorem} {(Theorem 5.16 of {cite}`LupiniPointwise2026`)}
+:::{prf:theorem} Theorem 5.16 of {cite}`LupiniPointwise2026`
 :label: thm-pw-injective-vn-umf
 
 For the $s(N,N_{\ast})$-topology,
@@ -322,7 +322,7 @@ $\widehat A_{\mathrm{fd}}$ be the set of unitary-equivalence classes of
 finite-dimensional irreducible representations, and choose a representative
 $\pi:A\to\mathcal B(H_\pi)$ in each class.
 
-:::{prf:lemma} {(Lemma 5.17 of {cite}`LupiniPointwise2026`)}
+:::{prf:lemma} Lemma 5.17 of {cite}`LupiniPointwise2026`
 :label: lem-pw-finite-dimensional-envelope-summands
 
 Let $A$ be a unital $C^*$-algebra. The finite-dimensional factor summands
@@ -368,7 +368,7 @@ product of the strong-topological unitary groups of its summands
 compact topology.
 :::
 
-:::{prf:theorem} {(Theorem 5.18 of {cite}`LupiniPointwise2026`)}
+:::{prf:theorem} Theorem 5.18 of {cite}`LupiniPointwise2026`
 :label: thm-pw-nuclear-weak-umf
 
 Let $A$ be a unital separable nuclear $C^*$-algebra. Equip
@@ -404,7 +404,7 @@ passing to the two-sided completion by Fact 2.3 of {cite}`BassoZucker2021`.
 decomposition of Giordano and Pestov {cite}`GiordanoPestov2002,GiordanoPestov2007`.
 :::
 
-:::{prf:corollary} {(Corollary 5.19 of {cite}`LupiniPointwise2026`)}
+:::{prf:corollary} Corollary 5.19 of {cite}`LupiniPointwise2026`
 :label: cor-pw-nuclear-weak-examples
 
 Let $X$ be compact metrizable.
@@ -465,7 +465,7 @@ the quotient uniformity on $G/C$ is the restriction of that on
 $\widehat G/C$, and the image of $G/C$ is dense. This also shows that no
 additional kernel appears when the scalar circle is removed.
 
-:::{prf:theorem} {(Theorem 5.20 of {cite}`LupiniPointwise2026`)}
+:::{prf:theorem} Theorem 5.20 of {cite}`LupiniPointwise2026`
 :label: thm-pw-projective-nuclear-weak-umf
 
 Let $A$ be a unital separable nuclear $C^*$-algebra, and equip
@@ -515,7 +515,7 @@ displayed compact quotient has an extremely amenable closed normal kernel.
 flow under two-sided completion (Fact 2.3 of {cite}`BassoZucker2021`), proves the formula.
 :::
 
-:::{prf:corollary} {(Corollary 5.21 of {cite}`LupiniPointwise2026`)}
+:::{prf:corollary} Corollary 5.21 of {cite}`LupiniPointwise2026`
 :label: cor-pw-projective-nuclear-weak-examples
 
 Let $X$ be compact metrizable.

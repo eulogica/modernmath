@@ -29,7 +29,7 @@ $$
 
 be its at most countable set of atomic points.
 
-:::{prf:proposition} {(Proposition 3.1 of {cite}`LupiniPointwise2026`)}
+:::{prf:proposition} Proposition 3.1 of {cite}`LupiniPointwise2026`
 :label: prop-pw-l0-umf
 
 For every compact metrizable group $K$, with $L^0(Y,\mu;K)$ carrying
@@ -78,7 +78,7 @@ $Y=\bigsqcup_jY_j$ and compact metrizable groups $H_j$ such that
 $\mathcal H|_{Y_j}$ is Borel-isomorphic, as a group bundle, to
 $Y_j\times H_j$.
 
-:::{prf:theorem} {(Theorem 3.2 of {cite}`LupiniPointwise2026`)}
+:::{prf:theorem} Theorem 3.2 of {cite}`LupiniPointwise2026`
 :label: thm-pw-measurable-bundle-umf
 
 Let $(Y,\mu)$ be a standard probability space and let
@@ -108,7 +108,7 @@ total measure is arbitrarily small. {prf:ref}`prop-ea-normal` now
 identifies the universal minimal flow with the compact quotient.
 :::
 
-:::{prf:corollary} {(Corollary 3.3 of {cite}`LupiniPointwise2026`)}
+:::{prf:corollary} Corollary 3.3 of {cite}`LupiniPointwise2026`
 :label: cor-pw-measurable-gauge-umf
 
 Let $Y$ be a compact manifold with a regular Borel probability measure
@@ -137,7 +137,7 @@ shows that $\operatorname{Ad}(P)$ is countably trivializable. Apply
 {prf:ref}`thm-pw-measurable-bundle-umf`.
 :::
 
-:::{prf:corollary} {(Corollary 3.4 of {cite}`LupiniPointwise2026`)}
+:::{prf:corollary} Corollary 3.4 of {cite}`LupiniPointwise2026`
 :label: cor-pw-measure-topology-umf
 
 Suppose that $K$ is connected. Equip any of the path, loop, twisted loop, finite
@@ -218,7 +218,7 @@ $$
 
 Full support makes this homomorphism injective.
 
-:::{prf:theorem} {(Theorem 3.6 of {cite}`LupiniPointwise2026`)}
+:::{prf:theorem} Theorem 3.6 of {cite}`LupiniPointwise2026`
 :label: thm-pw-mixed-sampling-umf
 
 For every $D\subseteq X$,
@@ -269,7 +269,7 @@ and write $G_{\mu,D}(K)$ for its image with the subspace topology.
 Equivalently, this is the Hausdorff quotient of $\mathcal M(Y,K)$ by maps
 which equal the identity almost everywhere and at every point of $D$.
 
-:::{prf:theorem} {(Theorem 3.7 of {cite}`LupiniPointwise2026`)}
+:::{prf:theorem} Theorem 3.7 of {cite}`LupiniPointwise2026`
 :label: thm-pw-sampled-measurable-umf
 
 Let $(Y,\mu)$ be a standard probability space, let $K$ be a compact
@@ -345,7 +345,7 @@ in the strong operator topology of $L^p(Y,\mu)$, for one (and hence every)
 $1\leq p<\infty$; see Section 6.2 of {cite}`GiordanoPestov2007`. The same convention applies to
 vector-valued quasi-regular representations.
 
-:::{prf:theorem} {(Theorem 3.8 of {cite}`LupiniPointwise2026`)}
+:::{prf:theorem} Theorem 3.8 of {cite}`LupiniPointwise2026`
 :label: thm-lupini-aut-measure
 
 Let $(Y,\mu)$ be a standard probability space, let $A_\mu$ be its at most
@@ -422,7 +422,7 @@ $$
 \mathbb S_{\mathbb R}=\{-1,1\}.
 $$
 
-:::{prf:theorem} {(Theorem 4.10 of {cite}`LupiniPointwise2026`)}
+:::{prf:theorem} Theorem 4.10 of {cite}`LupiniPointwise2026`
 :label: thm-lupini-lp
 
 Let $(Y,\mu)$ be a standard probability space with set of atoms $A_\mu$, let
@@ -492,7 +492,7 @@ $$
 be the countable family of $\mathcal R$-classes contained in the atomic
 part. We regard $\operatorname{LO}(C)$ as a singleton when $|C|\leq1$.
 
-:::{prf:theorem} {(Theorem 4.7 of {cite}`LupiniPointwise2026`)}
+:::{prf:theorem} Theorem 4.7 of {cite}`LupiniPointwise2026`
 :label: thm-pw-full-group-atomic-umf
 
 Assume that $[\mathcal R_{\mathrm c}]$, with the uniform topology, is
