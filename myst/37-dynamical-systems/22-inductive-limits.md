@@ -10,8 +10,9 @@ topology, the answer is negative. This entry treats the dynamics of these groups
 with the final topology: they act without fixed points on compact metrizable
 spaces, their universal minimal flows are not metrizable, and they admit no free
 action on a compact space, although their universal minimal flows are free on a
-large set. The results are from a preprint of Codenotti and Lupini posted on
-Zenodo {cite}`LupiniInductive2026`, which has not been refereed.
+large set. The results are due to Codenotti, Geiß and Lupini. They come from a preprint
+posted on Zenodo {cite}`LupiniInductive2026`, which has not been refereed; its posted
+version, of 13 September 2026, lists Codenotti and Lupini as its authors.
 
 :::{prf:definition} Final topology
 :label: def-final-topology
@@ -218,7 +219,7 @@ union. The existence of a fixed-point-free disk for each stage would not by itse
 provide those maps. {prf:ref}`prop-ind-obstructing-observables` gives a
 finite-observable version of the obstruction.
 
-:::{prf:theorem} Codenotti–Lupini, Theorem 1.1 of {cite}`LupiniInductive2026`
+:::{prf:theorem} Codenotti–Geiß–Lupini, Theorem 1.1 of {cite}`LupiniInductive2026`
 :label: thm-lupini-inductive
 
 Let $G=\bigcup_nK_n$ have the final topology, and suppose that, for some $j$,
@@ -262,7 +263,7 @@ problems on large topological groups {cite}`LupiniInductive2026`. The proof of
 {prf:ref}`thm-lupini-inductive` uses Oliver's smooth actions of compact Lie
 groups on disks with prescribed fixed-point sets, joined into an inverse
 system of equivariant maps. For $U(\infty)$ and $O(\infty)$ the determinant
-already gives a nontrivial compact quotient. Codenotti and Lupini leave
+already gives a nontrivial compact quotient. Codenotti, Geiß and Lupini leave
 open the case of solvable stages: if every $K_n$ is solvable and $G$ is minimally
 almost periodic, is $G$ extremely amenable?
 :::
@@ -363,7 +364,7 @@ elementary reason specific to the standard embeddings. The unitary
 case was already noted in {cite}`CacciatoriUrsino2023`; these quotient
 arguments are included for context rather than as novelty claims.
 
-:::{prf:corollary} Codenotti–Lupini, Corollary 1.2 of {cite}`LupiniInductive2026`
+:::{prf:corollary} Codenotti–Geiß–Lupini, Corollary 1.2 of {cite}`LupiniInductive2026`
 :label: cor-lupini-inductive
 
 With the final topology, none of $SU(\infty)$, $SO(\infty)$, $Sp(\infty)$,
@@ -702,7 +703,7 @@ Apply {prf:ref}`lem-ind-final-open-separation` at any point of $Y$, then
 nonmetrizable, so no compact metrizable space can contain it.
 :::
 
-:::{prf:theorem} Codenotti–Lupini, Theorem 1.3 of {cite}`LupiniInductive2026`
+:::{prf:theorem} Codenotti–Geiß–Lupini, Theorem 1.3 of {cite}`LupiniInductive2026`
 :label: thm-lupini-inductive-umf
 
 For each of $SU(\infty)$, $SO(\infty)$, $Sp(\infty)$, $U(\infty)$ and
@@ -1085,7 +1086,7 @@ the orbit of a nonfree point consists of nonfree points and is
 dense by minimality.
 :::
 
-:::{prf:theorem} Codenotti–Lupini, Theorem 1.4 of {cite}`LupiniInductive2026`
+:::{prf:theorem} Codenotti–Geiß–Lupini, Theorem 1.4 of {cite}`LupiniInductive2026`
 :label: thm-lupini-inductive-free
 
 Let $G$ be one of $SU(\infty)$, $SO(\infty)$, $Sp(\infty)$, $U(\infty)$ and
