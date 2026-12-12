@@ -26,8 +26,12 @@ spectrum (Section~\ref{sec:afs-scattered-algebras}) are from a second preprint o
 LogicArtificialis posted on Zenodo \cite{LupiniScattered2026}: for scattered
 algebras the five coordinates are a common countable successor ordinal, except at
 the zero tuple and at the single tuple $\mathbf S$ of a compact Weyl groupoid with
-isotropy. The preprints have not been refereed; their results are proved below by
-their arguments.
+isotropy. The diagonal boundary extensions and the scattered Fell algebras of every
+countable successor derivation and automorphism length
+(Section~\ref{sec:afs-boundary-fell}), on which the realisations of the successor
+values rest, are from a third preprint of LogicArtificialis posted on Zenodo
+\cite{LupiniFell2026}. The preprints have not been refereed; their results are
+proved below by their arguments.
 
 \begin{definition}[Dynamical spectra]\label{def:la-afs-spectra}
 \uses{def:la-dlc-dynamical-length, def:standard-af-diagonal, prop:cstar-diagonal}
@@ -420,8 +424,9 @@ Proposition~\ref{prop:dlc-relative-basic-comparisons}(1) and
 Corollary~\ref{cor:dlc-automorphism-main};
 \cite[Theorem~4.2]{LupiniCartanLength2026}.
 \item Relative cocycle dichotomy: Proposition~\ref{prop:dlc-relative-outer-diagonal-ape} and Corollary~\ref{cor:dlc-relative-elliott-dichotomy}.
-\item Boundary lifts and scalar terminal hardness: \cite[Propositions~6.1
-and~6.2, Lemma~8.1, equations~(50)--(51) and Theorem~7.12]{LupiniFell2026}.
+\item Boundary lifts and scalar terminal hardness: Propositions~\ref{prop:afs-boundary-cartan-model} and~\ref{prop:afs-boundary-derivations},
+Lemmas~\ref{lem:afs-boundary-cocycle-sequences} and~\ref{lem:afs-boundary-cocycle-first-stage}
+and Theorem~\ref{thm:afs-transfinite-summation}.
 \item General lower-fraction exclusion: \cite[Theorem~5.1]{LupiniCartanLength2026}; compact
 incidence separation and tower transport.
 \item Limit incidence gauges and towers: \cite[Lemma~5.7 and
@@ -433,7 +438,7 @@ Lemma~\ref{lem:afs-directsum}.
 Theorem~\ref{thm:gcl-scattered-real-rigidity},
 Proposition~\ref{prop:afs-scattered-compact-endpoint} and
 \cite[Theorems~1.1 and~1.2]{LupiniScattered2026};
-\cite[Theorem~1.1 and Corollary~8.2]{LupiniFell2026}.
+Proposition~\ref{prop:afs-realize} and Corollary~\ref{cor:afs-ordinal-fell-cartan}.
 \item Geometric decomposition and residual comparison: \cite[Theorem~4.28,
 Proposition~4.33 and Corollary~4.37]{LupiniCartanLength2026};
 Section~\ref{sec:afs-residual-vanishing} and the preliminary rows of
@@ -1071,6 +1076,1949 @@ and Cartan pairs therefore obey the ordinary coordinatewise maximum
 formula. In particular, adjoining a summand whose coordinates are at most
 $1$ to a common high-value tuple leaves the latter value unchanged.
 
+\subsection{Boundary extensions and Fell algebras of every successor length}\label{sec:afs-boundary-fell}
+
+\subsubsection{Diagonal boundary extensions}\label{sec:afs-diagonal-boundary}
+
+The diagonal boundary algebras are split essential extensions of a commutative
+algebra by $c_0(\mathbb N,M_2)$. Their Cartan subalgebras, derivations and
+automorphisms are computed from the boundary data. The results of this
+subsubsection and of Section~\ref{sec:afs-ordinal-fell} are from a preprint of
+LogicArtificialis posted on Zenodo \cite{LupiniFell2026}.
+
+\begin{definition}[Diagonal boundary extensions {\cite[Section~6.1]{LupiniFell2026}}]\label{def:afs-diagonal-boundary-extension}
+All function spaces here carry the uniform norm. Let $Y$ and $S$
+be compact Polish spaces, and let 
+\begin{equation*}
+r_{0},r_{1}:S\longrightarrow Y
+\end{equation*}be continuous functions such that $r_{0}(S)\cup r_{1}(S)=Y$. Choose a
+sequence $(s_{m})_{m\in \mathbb{N}}$ in $S$ such that every tail is dense in 
+$S$. Set 
+\begin{equation*}
+J:=c_{0}(\mathbb{N},M_{2})
+\end{equation*}and define 
+\begin{equation*}
+\pi :C(Y)\longrightarrow \ell ^{\infty }(\mathbb{N},M_{2}),\qquad \pi
+(f)_{m}=\begin{pmatrix}
+f(r_{0}(s_{m})) & 0 \\ 
+0 & f(r_{1}(s_{m}))\end{pmatrix}.
+\end{equation*}Set 
+\begin{equation}
+A(Y,S,r_{0},r_{1})=\pi (C(Y))+J\subseteq \ell ^{\infty }\left( \mathbb{N},M_{2}\right) \text{.}  \label{eq:afs-general-algebra}
+\end{equation}
+Let $D_{2}\subseteq
+M_{2} $ be the diagonal algebra and set 
+\begin{equation}
+D(Y,S,r_{0},r_{1}):=A(Y,S,r_{0},r_{1})\cap \ell ^{\infty}(\mathbb{N},D_{2})
+=\pi(C(Y))+c_{0}(\mathbb{N},D_{2}).  \label{eq:afs-canonical-diagonal}
+\end{equation}
+We call $(Y,S,r_0,r_1,(s_m))$ \emph{boundary data}; when they are fixed we abbreviate
+$A(Y,S,r_0,r_1)$ to $A$.
+\end{definition}
+
+Since
+every tail of $(s_{m})$ is dense, 
+\begin{equation*}
+\limsup_{m\rightarrow \infty }\Vert \pi (f)_{m}\Vert =\Vert f\Vert _{\infty
+}.
+\end{equation*}Thus, $\pi $ induces an injective *-homomorphism 
+\begin{equation*}
+C\left( Y\right) \rightarrow \left( \ell ^{\infty }/c_{0}\right) \left( 
+\mathbb{N},M_{2}\right)
+\end{equation*}
+which is the Busby invariant for a \emph{split essential} extension 
+\begin{equation*}
+0\longrightarrow J\longrightarrow A(Y,S,r_{0},r_{1})\longrightarrow
+C(Y)\longrightarrow 0
+\end{equation*}with splitting $\pi $. Since $C\left( Y\right) $ is $1$-homogeneous
+(commutative) and $J$ is $2$-homogeneous, it follows that $A$ is $2$-subhomogeneous. Furthermore, by \cite[Proposition~2.4]{Jensen1977},
+since $J$ is scattered, $A\left(
+Y,S,r_{0},r_{1}\right) $ is scattered if and only if $C\left( Y\right) $ is,
+which happens precisely when $Y$ is a countable compact Polish space.
+
+\begin{proposition}[Canonical Cartan model {\cite[Proposition~6.1]{LupiniFell2026}}]\label{prop:afs-boundary-cartan-model}
+\uses{def:afs-diagonal-boundary-extension, def:cartan-subalgebra}
+For boundary data $(Y,S,r_0,r_1,(s_m))$, the algebra $D(Y,S,r_{0},r_{1})$ is a
+Cartan subalgebra of $A(Y,S,r_{0},r_{1})$. Its Weyl groupoid is a principal
+amenable \'{e}tale equivalence relation with compact unit space, all of
+whose orbits have cardinality at most two, and its Weyl twist is trivial.
+\end{proposition}
+
+\begin{proof}
+Put 
+\begin{equation*}
+X=\bigl(\mathbb{N}\times\{0,1\}\bigr)\sqcup Y.
+\end{equation*}
+Declare the points of $\mathbb{N}\times\{0,1\}$ isolated and take as a
+neighbourhood base at $y\in Y$ the sets 
+\begin{equation*}
+U\cup\{(m,i):m\geq N,\ r_i(s_m)\in U\},
+\end{equation*}
+where $U$ is a neighbourhood of $y$ and $N\in\mathbb{N}$. This makes $X$ a
+compact Polish space. Let $R$ be the equivalence relation on $X$ whose only
+nontrivial classes are $\{(m,0),(m,1)\}$, topologized as the disjoint union
+of its unit space and its discrete set of nonunit arrows. Then $R$ is a
+locally compact Polish principal \'{e}tale groupoid. It is the increasing
+union of the open proper subgroupoids obtained by retaining only finitely
+many nontrivial orbits, and hence it is amenable.
+
+The two-point orbits are dense in the unit space. Indeed, every
+neighbourhood of a point $y\in Y$ meets infinitely many of them, since
+$r_0(S)\cup r_1(S)=Y$ and every tail of $(s_m)$ is dense in $S$.
+The singleton-orbit representations are norm dominated by the family of
+two-point-orbit representations: on $C_c(R)$ each singleton value is a
+limit of the corresponding diagonal matrix entries along such a tail.
+This inequality extends to the reduced completion. Consequently the
+family of two-point-orbit regular representations is faithful.
+The regular representation on the orbit $\{(m,0),(m,1)\}$ identifies an
+element of $C_{\mathrm{r}}^{*}(R)$ with a matrix sequence whose diagonal
+entries differ by a null sequence from 
+\begin{equation*}
+\bigl(f(r_0(s_m)),f(r_1(s_m))\bigr),\qquad f\in C(Y),
+\end{equation*}
+and whose off-diagonal entries tend to zero. Hence $C_{\mathrm{r}}^{*}(R)\cong A(Y,S,r_0,r_1)$, with $C(X)$ corresponding to the algebra in \eqref{eq:afs-canonical-diagonal}. The coordinatewise diagonal expectation is
+faithful. To check maximal abelianness, if an element of $A$ commutes
+with $D$, then it commutes with the two diagonal matrix units at each
+coordinate; hence each of its matrices is diagonal and the element lies
+in $D$. The finitely supported coordinate matrix units normalise $D$;
+together with $D$ they generate $A$. Finally, $D$ contains the unit of
+$A$. These facts verify all the Cartan conditions.
+The preceding untwisted realisation identifies its Weyl groupoid with $R$
+and its Weyl twist with the trivial twist; compare \cite{Renault2008}.
+\end{proof}
+
+\subsubsection{Boundary ranges}\label{sec:afs-boundary-ranges}
+
+\begin{definition}[Boundary ranges {\cite[Section~6.2]{LupiniFell2026}}]\label{def:afs-boundary-ranges}
+\uses{def:afs-diagonal-boundary-extension}
+For boundary data $(Y,S,r_0,r_1,(s_m))$, define the additive and
+multiplicative boundary ranges 
+\begin{align}
+\mathcal{H}_{\mathbb{R}}& =\{f\circ r_{0}-f\circ r_{1}:f\in C(Y,\mathbb{R})\}\subseteq C(S,\mathbb{R}),  \label{eq:afs-additive-range} \\
+\mathcal{H}_{\mathbb{T}}& =\{\left( u\circ r_{0}\right) \,\left( u\circ
+r_{1}\right) ^{\ast }:u\in C(Y,\mathbb{T})\}\subseteq C(S,\mathbb{T}).
+\label{eq:afs-multiplicative-range}
+\end{align}We equip $\mathcal{H}_{\mathbb{R}}$ with the quotient Banach topology
+induced by the additive boundary map\begin{equation*}
+C(Y,\mathbb{R})\longrightarrow \mathcal{H}_{\mathbb{R}},\qquad f\longmapsto
+f\circ r_{0}-f\circ r_{1},
+\end{equation*}and $\mathcal{H}_{\mathbb{T}}$ with the quotient Polish group topology
+induced by the multiplicative boundary map 
+\begin{equation*}
+C(Y,\mathbb{T})\longrightarrow \mathcal{H}_{\mathbb{T}},\qquad u\longmapsto
+(u\circ r_{0})(u\circ r_{1})^{*}.
+\end{equation*}These topologies may be finer than the corresponding subspace topologies.
+For $g\in C(S,\mathbb{R})$, let 
+\begin{equation*}
+R^{\mathrm{sa}}(g)=\left( \mathrm{diag}\left( g\left( s_{m}\right) ,-g\left(
+s_{m}\right) \right) \right) _{m\in \mathbb{N}}\in \ell ^{\infty }\left( 
+\mathbb{N},M_{2}\right) \text{.}
+\end{equation*}Let $\left( M_{2}\right) _{\mathrm{sa}}$ be the space of self-adjoint $2\times 2$ matrices, and $\left( M_{2}\right) _{\mathrm{sa}}^{0}$ be the
+space of $2\times 2$ self-adjoint matrices of trace $0$. If $a=\pi (f)+c\in
+A(Y,S,r_{0},r_{1})_{\mathrm{sa}}$, where $f\in C(Y,\mathbb{R})$ and $c=(c_{m})_{m}\in c_{0}(\mathbb{N},(M_{2})_{\mathrm{sa}})$, put $c_{m}^{\circ
+}=c_{m}-\frac{1}{2}\mathrm{tr}(c_{m})1$. The \emph{traceless reduction} of $\left( a_{m}\right) $ is 
+\begin{equation*}
+(a_{m}^{\circ })_{m}:=(a_{m}-\tfrac{1}{2}\mathrm{tr}(a_{m})1)_{m}=\frac{1}{2}R^{\mathrm{sa}}(f\circ r_{0}-f\circ r_{1})+(c_{m}^{\circ })_{m}.
+\end{equation*}
+Put
+\begin{equation*}
+\mathcal{N}_{\mathbb{R}}=R^{\mathrm{sa}}(\mathcal{H}_{\mathbb{R}})+c_{0}(\mathbb{N},(M_{2})_{\mathrm{sa}}^{0}),\qquad
+\widehat{\mathcal{N}}_{\mathbb{R}}:=R^{\mathrm{sa}}(\overline{\mathcal{H}}_{\mathbb{R}})+c_{0}(\mathbb{N},(M_{2})_{\mathrm{sa}}^{0}),
+\end{equation*}
+subspaces of $\ell ^{\infty }(\mathbb{N},( M_{2}) _{\mathrm{sa}}^{0})$, the first with the
+Banach topology transported by the algebraic bijection
+$\mathcal{H}_{\mathbb{R}}\oplus c_{0}(\mathbb{N},(M_{2})_{\mathrm{sa}}^{0})\to\mathcal{N}_{\mathbb{R}}$,
+$(h,c)\mapsto R^{\mathrm{sa}}(h)+c$. Finally let
+\begin{equation*}
+R^{\mathrm{pu}}(z)_{m}=\left[\begin{pmatrix}
+z(s_{m}) & 0 \\
+0 & 1\end{pmatrix}\right]\in PU(2)\qquad(z\in C(S,\mathbb T)),
+\end{equation*}
+and let $G=\{(u_k)\in PU(2)^{\mathbb N}:\lim_ku_k=1\}$.
+\end{definition}
+
+Since $J$ is essential and each coordinate of $J$ is a full copy of $M_{2}$,
+restriction to $J$ identifies $\mathrm{inn}\left( A\right) $ with 
+\begin{equation}
+\mathcal{N}_{\mathbb{R}}=R^{\mathrm{sa}}(\mathcal{H}_{\mathbb{R}})+c_{0}(\mathbb{N},(M_{2})_{\mathrm{sa}}^{0})\subseteq \ell ^{\infty }(\mathbb{N},\left( M_{2}\right) _{\mathrm{sa}}^{0})
+\label{eq:afs-general-inner-derivation-model}
+\end{equation}with the Banach topology transported from $\mathrm{inn}(A)$ by restriction.
+Equivalently, this is the topology transported by the algebraic bijection\begin{equation*}
+\mathcal{H}_{\mathbb{R}}\oplus c_{0}(\mathbb{N},(M_{2})_{\mathrm{sa}}^{0})
+\longrightarrow \mathcal{N}_{\mathbb{R}},\qquad (h,c)\longmapsto R^{\mathrm{sa}}(h)+c.
+\end{equation*}Restriction also identifies $\mathrm{Ph}^{1}\mathrm{aut}\left( A\right) $
+with\begin{equation*}
+\widehat{\mathcal{N}}_{\mathbb{R}}:=R^{\mathrm{sa}}(\overline{\mathcal{H}}_{\mathbb{R}})+c_{0}(\mathbb{N},(M_{2})_{\mathrm{sa}}^{0})\subseteq \ell
+^{\infty }(\mathbb{N},\left( M_{2}\right) _{\mathrm{sa}}^{0})\text{.}
+\end{equation*}
+
+\begin{proposition}[Derivations of boundary extensions {\cite[Proposition~6.2]{LupiniFell2026}}]\label{prop:afs-boundary-derivations}
+\uses{def:afs-boundary-ranges, def:afs-diagonal-boundary-extension, def:la-dynamical-length}
+Let $Y$ and $S$ be compact Polish
+spaces, and 
+\begin{equation*}
+r_{0},r_{1}:S\longrightarrow Y
+\end{equation*}be continuous functions such that $r_{0}(S)\cup r_{1}(S)=Y$. Choose
+a sequence $(s_{m})_{m\in \mathbb{N}}$ in $S$ such that every tail is dense
+in $S$. Define the corresponding C*-algebra $A:=A\left(
+Y,S,r_{0},r_{1}\right) $. Then there exist iso-airomorphisms\begin{equation*}
+\mathrm{Ph}^{1}\mathrm{out}\left( A\right) \cong \widehat{\mathcal{N}}_{\mathbb{R}}/\mathcal{N}_{\mathbb{R}}\cong \overline{\mathcal{H}}_{\mathbb{R}}/\mathcal{H}_{\mathbb{R}}\text{.}
+\end{equation*}
+\end{proposition}
+
+\begin{proof}
+To simplify the notation, we denote $R^{\mathrm{sa}}$ simply by $R$, $\mathcal{H}_{\mathbb{R}}$ by $\mathcal{H}$, $\mathcal{N}_{\mathbb{R}}$ by $\mathcal{N}$, $\widehat{\mathcal{N}}_{\mathbb{R}}$ by $\widehat{\mathcal{N}}$, and $\left( M_{2}\right) _{\mathrm{sa}}^{0}$ by $V$.
+
+Since the ideal $J$ is essential, the universal property of the multiplier
+algebra determines an injective *-homomorphism $A\rightarrow M\left(
+J\right) $. By this and the derivation property, the restriction map\begin{equation*}
+\mathrm{aut}\left( A\right) \rightarrow \mathrm{aut}\left( J\right) \text{, }\delta \mapsto \delta |_{J}
+\end{equation*}produces a bi-Lipschitz Banach space embedding\begin{equation*}
+\mathrm{aut}\left( A\right) \rightarrow \mathrm{aut}\left( J\right) \cong
+\ell ^{\infty }(\mathbb{N},V)\text{;}
+\end{equation*}see \cite[Lemmas 4.1.9 and 4.1.10]{AraMathieu2003}. By the
+traceless-reduction formula above, this embedding maps $\mathrm{inn}\left(
+A\right) $ onto $\mathcal{N}_{\mathbb{R}}$; the factor $1/2$ does not change
+the range because $\mathcal{H}_{\mathbb{R}}$ is a real vector space. Using
+tail density of $\left( s_{m}\right) $, we have 
+\begin{equation}
+\operatorname{dist}(R(g),c_{0}(\mathbb{N},V))=\Vert g\Vert _{\infty }\qquad (g\in
+C(S,\mathbb{R})).  \label{eq:afs-additive-boundary-distance}
+\end{equation}Notice that, for every 
+\begin{equation*}
+a\in X:=R(C\left( S,\mathbb{R}\right) )+c_{0}(\mathbb{N},V)
+\end{equation*}there exist unique $R^{\dagger }\left( a\right) \in C\left( S,\mathbb{R}\right) $ and $c\in c_{0}(\mathbb{N},V)$ such that\begin{equation*}
+a=R(R^{\dagger }\left( a\right) )+c
+\end{equation*}and\begin{equation*}
+\mathrm{dist}(a,c_{0}(\mathbb{N},V))=\Vert R^{\dagger }(a)\Vert _{\infty }\text{.}
+\end{equation*}This shows that\begin{equation*}
+0\rightarrow c_{0}(\mathbb{N},V)\rightarrow X\overset{R^{\dagger }}{\rightarrow }C\left( S,\mathbb{R}\right) \rightarrow 0
+\end{equation*}is a \emph{split} extension of Banach spaces, with splitting map $R$. Thus,
+it restricts to a split extension of Banach spaces\begin{equation*}
+0\rightarrow c_{0}(\mathbb{N},V)\rightarrow \widehat{\mathcal{N}}\overset{R^{\dagger }}{\rightarrow }\overline{\mathcal{H}}\rightarrow 0\text{.}
+\end{equation*}It follows that $\widehat{\mathcal{N}}$ is the closure of $\mathcal{N}$
+inside $\ell ^{\infty }\left( \mathbb{N},V\right) $, and hence is the image
+of $\mathrm{Ph}^{1}\mathrm{aut}\left( A\right) $ under the restriction
+embedding. Thus restriction induces a linear bijection\begin{equation*}
+\mathrm{Ph}^{1}\mathrm{aut}\left( A\right) \longrightarrow \widehat{\mathcal{N}}
+\end{equation*}which, together with its inverse, is continuous and which maps $\mathrm{inn}\left( A\right) $ onto $\mathcal{N}$. Passing to the quotients therefore
+gives an algebraic isomorphism\begin{equation*}
+\mathrm{Ph}^{1}\mathrm{out}\left( A\right) \longrightarrow \widehat{\mathcal{N}}/\mathcal{N}\text{.}
+\end{equation*}The restriction map and its inverse are continuous linear lifts of this
+isomorphism and its inverse, respectively. Hence this is an iso-airomorphism.
+
+The quotient map $R^{\dagger }$ and its section $R$ satisfy 
+\begin{equation*}
+(R^\dagger)^{-1}(\mathcal{H})=\mathcal{N}, \qquad R^{-1}(\mathcal{N})=\mathcal{H}.
+\end{equation*}
+Consequently they induce mutually inverse algebraic isomorphisms\begin{equation*}
+\widehat{\mathcal{N}}/\mathcal{N}\rightleftarrows \overline{\mathcal{H}}/\mathcal{H}\text{.}
+\end{equation*}Since $R^{\dagger }$ and $R$ are continuous linear lifts, these isomorphisms
+are airomorphisms in both directions. This proves the second claimed
+iso-airomorphism.
+\end{proof}
+
+There is an analogous result for automorphism length. With $G$ as in
+Definition~\ref{def:afs-boundary-ranges}, restriction to $J$ identifies the inner
+automorphisms with 
+\begin{equation}
+R^{\mathrm{pu}}(\mathcal{H}_{\mathbb{T}})G,
+\label{eq:afs-general-inner-automorphism-model}
+\end{equation}which we equip with the Polish group topology transported from $\mathrm{Inn}(A)$
+by restriction.
+
+\begin{proposition}[Automorphisms of boundary extensions {\cite[Proposition~6.3]{LupiniFell2026}}]\label{prop:afs-boundary-automorphisms}
+\uses{def:afs-boundary-ranges, def:afs-diagonal-boundary-extension}
+Let $Y$ and $S$ be compact Polish
+spaces, and 
+\begin{equation*}
+r_{0},r_{1}:S\longrightarrow Y
+\end{equation*}be continuous functions such that $r_{0}(S)\cup r_{1}(S)=Y$. Choose
+a sequence $(s_{m})_{m\in \mathbb{N}}$ in $S$ such that every tail is dense
+in $S$. Define the corresponding C*-algebra $A:=A\left(
+Y,S,r_{0},r_{1}\right) $. Define\begin{equation*}
+G=\{\left( u_{k}\right) \in PU\left( 2\right) ^{\mathbb{N}}:\lim_{k}u_{k}=1\}\text{.}
+\end{equation*}Then there exist iso-airomorphisms\begin{equation*}
+\mathrm{Ph}^{1}\mathrm{Out}\left( A\right) \cong \frac{R^{\mathrm{pu}}(\overline{\mathcal{H}}_{\mathbb{T}})G}{R^{\mathrm{pu}}(\mathcal{H}_{\mathbb{T}})G}\cong \overline{\mathcal{H}}_{\mathbb{T}}/\mathcal{H}_{\mathbb{T}}\text{.}
+\end{equation*}
+\end{proposition}
+
+\begin{proof}
+Write $R=R^{\mathrm{pu}}$, $\mathcal{H}=\mathcal{H}_{\mathbb{T}}$, and 
+\begin{equation*}
+\mathcal{E}:=R(C(S,\mathbb{T}))G\subseteq PU(2)^{\mathbb{N}}.
+\end{equation*}
+Endow $PU(2)$ with the compatible bi-invariant metric 
+\begin{equation*}
+d_{\mathrm{pu}}(u,v):=\|\mathrm{Ad}(u)-\mathrm{Ad}(v)\|_{B(M_2)}
+\end{equation*}
+and use the corresponding uniform metric $d_\infty$ on sequences. The group $G$ is a closed normal subgroup of $\mathcal{E}$. Tail density gives, for
+every $z\in C(S,\mathbb{T})$, 
+\begin{align}
+\inf_{g\in G}d_\infty(R(z),g) &=\limsup_{m\to\infty}d_{\mathrm{pu}}(R(z)_m,1)
+\notag \\
+&=\sup_{s\in S}d_{\mathrm{pu}}\left( \left[\begin{pmatrix}
+z(s) & 0 \\ 
+0 & 1\end{pmatrix}\right],1\right).  \label{eq:afs-multiplicative-boundary-distance}
+\end{align}
+Indeed, the first equality follows by truncating a sequence and replacing
+its tail by the identity, and the second follows because every tail of $(s_m)_m$ is dense in $S$. The same formula shows that $\mathcal{E}$ is
+closed in $PU(2)^{\mathbb{N}}$ for $d_\infty$. Indeed, suppose that 
+\begin{equation*}
+p_n=R(z_n)g_n\longrightarrow p
+\end{equation*}
+in $d_\infty$, where $z_n\in C(S,\mathbb{T})$ and $g_n\in G$. The
+boundary-distance formula, applied to pairs of cosets, shows that $(z_n)_n$
+is Cauchy for the uniform metric induced by 
+\begin{equation*}
+\iota:\mathbb{T}\longrightarrow PU(2),\qquad \iota(z)=\left[\begin{pmatrix}
+z & 0 \\ 
+0 & 1\end{pmatrix}\right].
+\end{equation*}
+The map $\iota$ is a continuous injection from the compact space $\mathbb{T}$
+into the Hausdorff space $PU(2)$, hence is a homeomorphism onto its image;
+the two compatible metrics on $\mathbb{T}$ are therefore uniformly
+equivalent. Thus $(z_n)_n$ is uniformly Cauchy in the usual metric. Write $z_n\to z$. Then 
+\begin{equation*}
+g_n=R(z_n)^{-1}p_n\longrightarrow R(z)^{-1}p.
+\end{equation*}
+Since $G$ is closed, $g:=R(z)^{-1}p$ belongs to $G$, and hence $p=R(z)g\in\mathcal{E}$. In particular, $R(z)\in G$ only when $z=1$. Consequently 
+\begin{equation}
+q:\mathcal{E}\longrightarrow C(S,\mathbb{T}),\qquad q(R(z)g)=z,
+\label{eq:afs-multiplicative-boundary-quotient}
+\end{equation}
+is a well-defined continuous quotient homomorphism with continuous section $R $. Formula \eqref{eq:afs-multiplicative-boundary-distance} also shows directly
+that the quotient topology is the uniform topology of $C(S,\mathbb{T})$.
+Moreover, $G$ and $C(S,\mathbb{T})$ are separable Polish groups, and the map\begin{equation*}
+C(S,\mathbb{T})\times G\longrightarrow \mathcal{E},\qquad (z,g)\longmapsto
+R(z)g,
+\end{equation*}is continuous and onto. Thus $\mathcal{E}$ is separable; since it is closed
+in the complete uniform-metric group $PU(2)^{\mathbb{N}}$, it is Polish.
+
+We next identify the inner automorphisms. Let $v\in U(A)$, and let $u\in C(Y,\mathbb{T})$ be its image in the quotient $A/J\cong C(Y)$. Then 
+\begin{equation*}
+v-\pi(u)\in J,
+\end{equation*}
+so, after passing to projective-unitary classes coordinatewise, 
+\begin{equation*}
+([v_m])_m\in R\left((u\circ r_0)(u\circ r_1)^*\right)G.
+\end{equation*}
+This proves that restriction to $J$ maps $\mathrm{Inn}(A)$ into $R(\mathcal{H})G$. Conversely, suppose $h=(u\circ r_0)(u\circ r_1)^*\in\mathcal{H}$ and $g=(g_m)_m\in G$. Since $U(2)\to PU(2)$ has local continuous sections, one
+can choose lifts $\widetilde g_m\in U(2)$ of $g_m$ such that $\widetilde
+g_m\to1$. The sequence 
+\begin{equation*}
+v_m= 
+\begin{pmatrix}
+u(r_0(s_m)) & 0 \\ 
+0 & u(r_1(s_m))\end{pmatrix}\widetilde g_m
+\end{equation*}
+is a unitary in $A$, and its projective-unitary sequence is $R(h)g$.
+Therefore restriction maps $\mathrm{Inn}(A)$ exactly onto 
+\begin{equation}
+\mathcal{N}_{\mathbb{T}}:=R(\mathcal{H})G.
+\label{eq:afs-multiplicative-inner-model}
+\end{equation}
+
+This restriction is isometric for the norm topology relevant here. More
+precisely, if two coordinatewise inner automorphisms have projective-unitary
+sequences $p=(p_m)_m$ and $p^{\prime }=(p^{\prime }_m)_m$, then 
+\begin{equation}
+\|\mathrm{Ad}(p)-\mathrm{Ad}(p^{\prime })\|_{B(A)} =\sup_m d_{\mathrm{pu}}(p_m,p^{\prime }_m).  \label{eq:afs-automorphism-restriction-isometry}
+\end{equation}
+The inequality from left to right follows by evaluating coordinatewise. For
+the reverse inequality, use the copy of the unit ball of $M_2$ supported in
+the $m$th summand of the essential ideal $J$, and then take the supremum
+over $m$.
+
+By \eqref{eq:afs-multiplicative-boundary-quotient}, 
+\begin{equation}
+\overline{\mathcal{N}_{\mathbb{T}}}^{\,d_\infty} =R(\overline{\mathcal{H}})G.
+\label{eq:afs-multiplicative-inner-closure}
+\end{equation}
+Indeed, continuity of $q$ gives one inclusion, while approximating $z\in\overline{\mathcal{H}}$ uniformly by elements of $\mathcal{H}$ gives the
+other. In particular, $R(\overline{\mathcal{H}})G=q^{-1}(\overline{\mathcal{H}})$ is a closed Polish subgroup of $\mathcal{E}$. Furthermore,\begin{equation*}
+\mathcal{N}_{\mathbb{T}}=q^{-1}(\mathcal{H})\vartriangleleft q^{-1}(\overline{\mathcal{H}})=R(\overline{\mathcal{H}})G,
+\end{equation*}because $C(S,\mathbb{T})$ is abelian. Equation \eqref{eq:afs-automorphism-restriction-isometry} now shows that restriction
+identifies the norm closure of $\mathrm{Inn}(A)$ with the right-hand side of \eqref{eq:afs-multiplicative-inner-closure}. To spell out the only completeness
+point, a $d_\infty$-convergent sequence of coordinatewise inner
+automorphisms has a convergent sequence of inverses as well, by
+bi-invariance of $d_{\mathrm{pu}}$. Equation \eqref{eq:afs-automorphism-restriction-isometry} shows that the automorphisms
+and their inverses converge uniformly on $A$; their limits are mutually
+inverse *-homomorphisms. Thus the limit is again an automorphism of $A$.
+Restriction is injective because an automorphism that fixes the essential
+ideal $J$ pointwise fixes $A\subseteq M(J)$. By the norm-closure description
+of $\mathrm{Ph}^{1}\mathrm{Aut}(A)$ recalled above, restriction therefore
+gives a topological group isomorphism\begin{equation*}
+\rho:\mathrm{Ph}^{1}\mathrm{Aut}(A)\longrightarrow R(\overline{\mathcal{H}})G
+\end{equation*}which maps $\mathrm{Inn}(A)$ onto $\mathcal{N}_{\mathbb{T}}=R(\mathcal{H})G$. It follows that $\rho$ induces an algebraic isomorphism\begin{equation*}
+\mathrm{Ph}^{1}\mathrm{Out}(A)\longrightarrow \frac{R(\overline{\mathcal{H}})G}{R(\mathcal{H})G}\text{.}
+\end{equation*}The maps $\rho$ and $\rho^{-1}$ are continuous homomorphic lifts of the
+induced isomorphism and its inverse. Thus this is an iso-airomorphism.
+
+Finally, restricting $q$ to $R(\overline{\mathcal{H}})G$ gives 
+\begin{equation*}
+q^{-1}(\mathcal{H})=\mathcal{N}_{\mathbb{T}}, \qquad R^{-1}(\mathcal{N}_{\mathbb{T}})=\mathcal{H}.
+\end{equation*}
+Thus $q$ and $R$ induce mutually inverse algebraic isomorphisms\begin{equation*}
+\frac{R(\overline{\mathcal{H}})G}{R(\mathcal{H})G} \rightleftarrows 
+\overline{\mathcal{H}}/\mathcal{H}\text{.}
+\end{equation*}Since $q$ and $R$ are continuous homomorphic lifts, the two induced maps are
+airomorphisms. This proves the second claimed iso-airomorphism.
+\end{proof}
+
+\subsubsection{A Fell algebra of length one}\label{sec:afs-length-one-example}
+
+The algebra of sequences of $2\times2$ matrices that converge to a diagonal matrix
+\cite[Example IV.1.1.9]{Blackadar2006} has as primitive spectrum the two-point $T_{1}$
+compactification of the discrete space $\mathbb{N}$
+\cite[Section 2 and Section 3.2]{LazarTaylor1980}.
+
+\begin{proposition}[A Fell algebra of length one {\cite[Proposition~6.4]{LupiniFell2026}}]\label{prop:afs-length-one-fell}
+\uses{def:afs-diagonal-boundary-extension, def:subhomogeneous, def:scattered-cstar, def:fell-algebra, def:la-dynamical-length}
+Let $A_{0}\subseteq \ell ^{\infty }( \mathbb{N},M_{2})$ be the algebra of
+sequences that converge to a diagonal matrix. Equivalently, $A_0=A(Y,S,r_0,r_1)$
+for the two-point space $Y=\{0,1\}$, a one-point space $S=\{s\}$, and
+$r_i(s)=i$. Then $A_{0}$ is separable, unital, $2$-subhomogeneous, scattered, and
+satisfies Fell's condition. Moreover,
+\begin{equation*}
+\ell _{\operatorname{aut}}(A_{0})=\ell _{\operatorname{Aut}}(A_{0})=1.
+\end{equation*}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:afs-boundary-derivations, thm:dal-aep, thm:la-der-equality}
+The irreducible representations are the coordinate representations $\rho
+_{m}:A_{0}\rightarrow M_{2}$ and the two quotient characters 
+\begin{equation*}
+\chi _{0},\chi _{1}:A_{0}\longrightarrow \mathbb{C}
+\end{equation*}obtained from the two diagonal entries. Thus $A_{0}$ is separable, unital,
+and $2$-subhomogeneous. It is scattered because it is an extension of the
+scattered algebras $c_{0}(\mathbb{N},M_{2})$ and $\mathbb{C}^{2}$. Every $\rho _{m}$ is isolated in the primitive spectrum. Every neighbourhood of
+either $\chi _{0}$ or $\chi _{1}$ contains all but finitely many of the
+coordinate points $\rho _{m}$. Hence the two quotient characters cannot be
+separated by disjoint open sets, so $\mathrm{Prim}(A_{0})$ is not Hausdorff
+and $A_{0}$ does not have continuous trace. A rank-one projection in the $m$-th summand of $c_{0}(\mathbb{N},M_{2})$ is a Fell section there. At the two
+quotient characters, the constant projections 
+\begin{equation*}
+e_{11}=\begin{pmatrix}
+1 & 0 \\ 
+0 & 0\end{pmatrix},\qquad e_{22}=\begin{pmatrix}
+0 & 0 \\ 
+0 & 1\end{pmatrix}\end{equation*}are rank-one in $\rho _{m}$ for every $m\in \mathbb{N}$, and have value one
+at $\chi _0$ and $\chi _1$, respectively. The projection $e_{11}$ has
+rank one throughout the open neighbourhood
+$\operatorname{Prim}(A_0)\setminus\{\chi_1\}$ of $\chi_0$, and $e_{22}$
+does so on $\operatorname{Prim}(A_0)\setminus\{\chi_0\}$.
+Since $\mathrm{Prim}(A_{0})$
+is infinite and non-Hausdorff, $A_{0}$ is not a finite direct sum of simple
+and homogeneous C*-algebras. The Akemann--Elliott--Pedersen theorem (Theorem~\ref{thm:dal-aep}) therefore shows that $A_{0}$ has an outer
+derivation. Here the boundary model has $S$ a singleton and
+$Y=\{0,1\}$, so $\mathcal H_{\mathbb R}=C(S,\mathbb R)=\mathbb R$.
+Proposition~\ref{prop:afs-boundary-derivations} therefore gives
+$\mathrm{Ph}^1\mathrm{out}(A_0)=0$. Since $\mathrm{out}(A_0)\ne0$,
+the definition gives $\ell_{\mathrm{aut}}(A_0)=1$.
+The comparison theorem
+(Theorem~\ref{thm:la-der-equality}) then yields
+$\ell_{\mathrm{Aut}}(A_0)=1$.
+\end{proof}
+
+\subsubsection{Summation spaces}\label{sec:afs-ordinal-fell}
+
+Separable unital $2$-subhomogeneous scattered Fell algebras of every countable
+successor derivation and automorphism length are constructed from the diagonal
+boundary extensions of Section~\ref{sec:afs-diagonal-boundary}. The boundary
+obstruction is a summation quotient on a countable ordinal interval, whose
+phantom length is computed by peeling one Cantor--Bendixson level at a time.
+
+The difference operator below is the basic analytic model. Its range
+consists of increments that can be summed continuously not only at successor
+points but also at every limit point of the ordinal. An arbitrary $c_{0}$-family has the required small individual increments, but its partial sums
+need not have the compatibility demanded at limit points. This gap between
+small increments and continuous summability is what produces higher
+complexity.
+
+\begin{definition}[Summation spaces {\cite[Section~7.2]{LupiniFell2026}}]\label{def:afs-summation-spaces}
+Throughout the summation and peeling arguments, $K$ is a compact ordered
+subset of $\omega_1$ increasingly order-isomorphic to $[0,\omega^\theta]$
+for a nonzero countable ordinal $\theta$. All assertions are transported
+along this increasing order isomorphism. This ordered hypothesis is
+stronger than merely specifying the homeomorphism type of $K$; it ensures
+that the gaps used below have the required ordinal order types.
+We also use the elementary interval $[0,1]$ separately.
+For Cantor--Bendixson derivatives see \cite[Section~6.C]{Kechris1995}.
+For a
+subset $J$ of $K$ with a largest element $J_{\max }$, define $J^{-}=J\setminus \left\{ J_{\max }\right\} $. In particular, $K^{-}=K\setminus \left\{ K_{\max }\right\} $. Define then 
+\begin{equation*}
+c_{0}^{K}=\Delta _{0}^{K}:=c_{0}\left( K^{-},\mathbb{R}\right)
+\end{equation*}where $K^{-}$ is regarded as a countable discrete space. Define also 
+\begin{equation*}
+C^{K}:=C\left( K,\mathbb{R}\right)
+\end{equation*}where $K$ is here regarded as a compact Polish space with respect to the
+order topology. For an element $\xi $ of $K^{-}$ define $\xi +_{0}^{K}1$ to
+be the immediate successor of $\xi $ in $K$, i.e., the least element of $K$
+that is larger than $\xi $. Define the \emph{difference operator} on $K$ by\begin{equation*}
+D^{K}:C^{K}\rightarrow \Delta _{0}^{K}\text{,\qquad }(D^{K}F)\left( \xi
+\right) =F(\xi +_{0}^{K}1)-F\left( \xi \right) \text{\qquad }\left( \xi \in
+K^{-}\right) \text{.}
+\end{equation*}Define $\Delta _{\infty }^{K}\subseteq \Delta _{0}^{K}$ to be its range.
+This is a Banach subspace of $\Delta _{0}^{K}$, called the subspace of $\infty $-summable sequences.
+
+For $f\in \Delta _{0}^{K}$ one defines a \emph{primitive} of $f$ to be a
+preimage of $f$ under $D^{K}$, i.e., a function $F\in C^{K}$ such that $D^{K}F=f$. We also define $\hat{\Delta}_{\infty }^{K}$ to be the subspace of 
+$\Delta _{\infty }^{K}$ obtained as the image under $D^{K}$ of the closed
+subspace\begin{equation*}
+\left\{ f\in C^{K}:f\left( K_{\min }\right) =f\left( K_{\max }\right)
+=0\right\} \text{.}
+\end{equation*}Thus, $\hat{\Delta}_{\infty }^{K}$ comprises the elements that admit a
+primitive vanishing at the endpoints (smallest and largest element) of $K$.
+
+Define the space with a Banach cover\begin{equation*}
+\mathcal{S}^{K}:=\Delta _{0}^{K}/\Delta _{\infty }^{K}\text{.}
+\end{equation*}We let $\Vert \cdot \Vert _{\Delta _{0}^{K}}$ be the $\infty $-norm on $\Delta _{0}^{K}$, so that\begin{equation*}
+\Vert f\Vert _{\Delta _{0}^{K}}=\sup \left\{ \Vert f(\xi )\Vert :\xi \in
+K^{-}\right\} \text{.}
+\end{equation*}We also let $\Vert \cdot \Vert _{\Delta _{\infty }^{K}}$ be the norm on $\Delta _{\infty }^{K}$, which is given by 
+\begin{equation*}
+\Vert D^{K}F\Vert _{\Delta _{\infty }^{K}}=\inf_{\lambda \in \mathbb{R}}\Vert F+\lambda \Vert _{C^{K}}=\tfrac{1}{2}\operatorname{osc}(F).
+\end{equation*}We define $c_{00}^{K}$ to be the space of finitely supported real-valued
+functions on $K^{-}$.
+
+For every countable ordinal $\theta $, put 
+\begin{equation*}
+K^{\theta }:=[0,\omega ^{\theta }].
+\end{equation*}For this special ordinal interval we abbreviate $D^{K^{\theta }}$, $C^{K^{\theta }}$, $c_{0}^{K^{\theta }}$, $\Delta _{\delta }^{K^{\theta }}$,
+and $\mathcal{S}^{K^{\theta }}$ as $D^{\theta }$, $C^{\theta }$, $c_{0}^{\theta }$, $\Delta _{\delta }^{\theta }$, and $\mathcal{S}^{\theta }$, respectively, where $\delta $ ranges over the ordinals at most $\theta $
+together with the symbol $\infty $. In particular, the summation space of
+order $1+\beta $ is $\mathcal{S}^{1+\beta }=c_{0}^{1+\beta }/\Delta _{\infty
+}^{1+\beta }$.
+\end{definition}
+
+
+The following correction is made in the ambient increment norm. It is
+not a density assertion in the intrinsic primitive norm, in which the
+endpoint functional is continuous.
+
+\begin{lemma}[{\cite[Lemma~7.1]{LupiniFell2026}}]\label{lem:afs-zero-correction}
+\uses{def:afs-summation-spaces}
+Let $K$ be as in Definition~\ref{def:afs-summation-spaces}.
+For $d\in\Delta_\infty^K$ and $\epsilon>0$, there exists
+$e\in\hat\Delta_\infty^K$ such that
+\[
+\|e-d\|_{\Delta_0^K}<\epsilon,
+\qquad \|e\|_{\Delta_\infty^K}\leq\|d\|_{\Delta_\infty^K}.
+\]
+Moreover, the normalised primitive of $e$ takes its values in the closed
+interval spanned by the values of the normalised primitive of $d$.
+\end{lemma}
+
+\begin{proof}
+Identify $K$ increasingly with $[0,\omega^\theta]$, and write $d=D^KF$
+with $F(0)=0$. Choose $a<\omega^\theta$ such that
+$\operatorname{osc}(F|_{[a,\omega^\theta]})<\epsilon/2$.
+Choose an integer $M\geq1$ with $|F(a)|/M<\epsilon/2$; the points
+$a,a+1,\ldots,a+M$ all lie below $\omega^\theta$. Define $\widetilde F=F$
+on $[0,a]$, set $\widetilde F(a+j)=(1-j/M)F(a)$ for $0\leq j\leq M$,
+and set $\widetilde F=0$ thereafter. This function is continuous: its
+new jumps occur only at successor points, and it is eventually zero.
+Its values lie in the original range interval, since $F(0)=0$.
+Thus $e=D^K\widetilde F$ has the required endpoint and norm properties.
+On the changed tail, each original increment has absolute value less
+than $\epsilon/2$, while each new increment has absolute value less than
+$\epsilon/2$. Before that tail the increments agree, proving the estimate.
+\end{proof}
+
+
+
+\subsubsection{First phantom subspace recognition}\label{sec:afs-first-phantom}
+
+If $N$ is a separable Banach space continuously and densely included
+as a linear subspace of a separable Fr'{e}chet space $X$, we
+write\begin{equation*}
+\mathrm{Ph}^{\alpha }\left( X/N\right) =s_{\alpha }^{N}\left( X\right) /N\text{,}
+\end{equation*}where $s_{\alpha }^{N}\left( X\right) $ is the \emph{Solecki subspace} of $X$
+relative to $N$ of index $\alpha $. Then one has that
+
+\begin{equation}
+s_{0}^{N}(X)=X,\qquad s_{1}^{N}(X)=\bigcap_{r>0}\left( N+r\overline{\mathrm{Ball}(N)}^{\,X}\right) ,  \label{eq:afs-first-Solecki-step}
+\end{equation}where $\mathrm{Ball}(N)$ is the closed unit ball of the given Banach
+norm of $N$. The use of a norm here is essential; an arbitrary compatible
+bounded metric would not give this formula.
+Recursively, a successor stage is obtained by applying the same operation to 
+$N$ inside the preceding stage. At a limit ordinal $\lambda $, one takes the
+intersection of the preceding stages and equips it with the \emph{projective
+Polish topology}, namely the coarsest topology making the inclusion maps
+into all the earlier stages continuous.
+
+We will repeatedly use the following quantitative form of the first-stage
+recognition criterion. It is an immediate consequence of Lemma~\ref{lem:cc-characterize-solecki}; compare \cite[Lemma~4.2]{LupiniJEMS2026} and \cite[Lemma~2.3]{Solecki1999}.
+
+\begin{lemma}[{\cite[Lemma~7.2]{LupiniFell2026}}]\label{lem:afs-quantitative-solecki-recognition} Let $X$ be a separable Fr\'{e}chet space and let $N\subseteq H\subseteq X$ be Banach linear subspaces.
+Assume that:
+
+\begin{enumerate}
+\item $N$ is dense in $H$;
+
+\item $H\in \boldsymbol{\Pi }_{3}^{0}(X)$;
+
+\item there exists $\varepsilon >0$ such that 
+\begin{equation}
+\varepsilon \mathrm{Ball}(H)\subseteq \overline{\mathrm{Ball}(N)}^{\,X}\text{.}  \label{eq:afs-quantitative-Solecki-recognition}
+\end{equation}
+\end{enumerate}
+
+Then $s_{1}^{N}(X)=H$.
+\end{lemma}
+
+\begin{proof}
+\uses{lem:cc-characterize-solecki}
+Condition (3), together with the density and complexity assumptions, is
+exactly the neighbourhood condition in Lemma~\ref{lem:cc-characterize-solecki}; hence that
+lemma gives $s_{1}^{N}(X)=H$.
+\end{proof}
+
+We also record the elementary ball-closure calculation for a $c_0$-sum.
+No identification of the corresponding quotient with a product quotient
+is implicit in this calculation.
+
+\begin{lemma}[{\cite[Lemma~7.3]{LupiniFell2026}}]\label{lem:afs-c0-ball-closure}
+For $i\in\omega$, let $N_i\subseteq X_i$ be Banach linear subspaces,
+and assume that the norms of the inclusions $N_i\to X_i$ are uniformly
+bounded. Put $N=(\bigoplus_iN_i)_{c_0}$ and
+$X=(\bigoplus_iX_i)_{c_0}$. Then
+\begin{equation}
+\overline{\mathrm{Ball}(N)}^{\,X}
+ =X\cap\prod_i\overline{\mathrm{Ball}(N_i)}^{\,X_i}.
+\label{eq:afs-c0-sum-ball-closure}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+One inclusion follows by applying each coordinate projection.
+For the other, first truncate an element of the right-hand side to
+finitely many coordinates, with arbitrarily small error in $X$.
+Approximate each retained coordinate by a member of $\mathrm{Ball}(N_i)$
+and put zero elsewhere. The resulting element belongs to
+$\mathrm{Ball}(N)$ and approximates the original element in $X$.
+\end{proof}
+
+The next lemma separates the formal ordinal bookkeeping from the analytic
+peeling calculations.
+
+\begin{lemma}[Delayed towers {\cite[Lemma~7.4]{LupiniFell2026}}]\label{lem:afs-delayed-tower-bookkeeping} Fix a countable ordinal $\alpha $, and
+let $G/N$ be a phantom Polish group. Suppose that $(H_{\delta })_{\delta
+\leq \alpha }$ is a decreasing family of Polish subgroups such that $H_{0}=G$
+and $H_{\alpha }=N$. For every nonzero limit $\lambda \leq \alpha $, put 
+\begin{equation*}
+H_{<\lambda }:=\bigcap_{\delta <\lambda }H_{\delta }\text{.}
+\end{equation*}Assume that:
+
+\begin{enumerate}
+\item for $\delta <\alpha $, $s_{1}^{N}\left( H_{\delta }\right) =H_{\delta
++1}$;
+
+\item for $\lambda \leq \alpha $ limit, $s_{1}^{N}\left( H_{<\lambda
+}\right) =H_{\lambda }$.
+\end{enumerate}
+
+For $0<\delta <\omega _{1}$ define\begin{equation*}
+-1+\delta =\begin{cases}
+\delta -1\text{,} & 0<\delta <\omega , \\ 
+\delta \text{,} & \omega \leq \delta <\omega _{1},\end{cases}\end{equation*}and 
+\begin{equation*}
+Q_{\gamma }=\bigcap_{\substack{ 0<\delta \leq \alpha  \\ -1+\delta +1\leq
+\gamma }}H_{\delta }
+\end{equation*}where an empty intersection is by convention equal to $G$. Then 
+\begin{equation*}
+s_{\gamma }^{N}(G)=Q_{\gamma }\qquad (\gamma <\omega _{1})\text{.}
+\end{equation*}
+\end{lemma}
+
+\begin{proof}
+It follows by induction on $\gamma <\omega _{1}$ from the recursive
+description of $s_{\gamma }^{N}$.
+\end{proof}
+
+\subsubsection{First derivative}\label{sec:afs-first-derivative}
+
+\begin{definition}[Rank-one gaps {\cite[Section~7.4]{LupiniFell2026}}]\label{def:afs-rank-one-gaps}
+\uses{def:afs-summation-spaces}
+Let $K$ be as in Definition~\ref{def:afs-summation-spaces}, with exponent $\theta>0$. Recall the definition of $a+_{0}^{K}1$ as the least
+element of $K$ that is larger than $a$ for $a\in K^{-}$. By recursion one
+can define $a+_{0}^{K}\beta $ for every ordinal $\beta $ whenever $a+_{0}^{K}\delta \in K^{-}$ for $\delta <\beta $. For ordinals $a<b$ we set $[a,b]_{K}=[a,b]\cap K$.
+
+Consider the Cantor--Bendixson derivative $K^{\prime }\subseteq K$, which is
+also a compact subspace of $\omega _{1}$. Define the \emph{level-one skeleton} of $K$ to be\begin{equation*}
+K_{1}:=\{K_{\min }\}\cup K^{\prime }\text{.}
+\end{equation*}If $a<b$ are consecutive points of $K_{1}$, we call $[a,b]_{K}$ a \emph{rank-one gap}. Notice that we must have 
+\begin{equation*}
+b=a+_{1}^{K}1=a+_{0}^{K}\omega \text{.}
+\end{equation*}We denote the collection of rank-one gaps by $\mathcal{G}_{1}^{K}$. For $J=[a,a+_{1}^{K}1]_{K}\in \mathcal{G}_{1}^{K}$ according to the notation
+above we have 
+\begin{equation*}
+J^{-}=[a,a+_{0}^{K}\omega )_{K}\text{.}
+\end{equation*}For such a $J$ and $d\in c_{0}^{K}$ define:
+
+\begin{itemize}
+\item 
+\begin{equation*}
+P_{d}^{J}(a+_{0}^{K}m)=\sum_{k<m}d(a+_{0}^{K}k)
+\end{equation*}
+
+\item 
+\begin{equation*}
+\operatorname{osc}\nolimits^{J}\left( d\right) :=\sup_{k,m<\omega
+}|P_{d}^{J}(a+_{0}^{K}m)-P_{d}^{J}(a+_{0}^{K}k)|\text{.}
+\end{equation*}
+\end{itemize}
+
+Let $\Delta _{\infty }^{J}$ be the space of $d\in c_{0}^{J}$ for which $(P_{d}^{J}(a+_{0}^{K}m))_{m<\omega }$ converges. Equivalently, $\Delta
+_{\infty }^{J}=D^{J}(C^{J})$, consistently with the notation introduced in
+Definition~\ref{def:afs-summation-spaces}. For $d\in \Delta _{\infty
+}^{J} $, define the \emph{limit value}\begin{equation}
+P_{d}^{J}(a+_{1}^{K}1)=P_{d}^{J}(a+_{0}^{K}\omega ):=\lim_{m\rightarrow
+\infty }P_{d}^{J}(a+_{0}^{K}m)\text{.}  \label{eq:afs-gap-endpoint-value}
+\end{equation}The corresponding normalised primitive $P_{d}^{J}\in C^{J}$ is the function
+just defined. Put 
+\begin{equation*}
+\Vert d\Vert _{\Delta _{\infty }^{J}}:=\inf_{c\in \mathbb{R}}\Vert
+P_{d}^{J}+c\Vert _{\infty }=\tfrac{1}{2}\operatorname{osc}P_{d}^{J}.
+\end{equation*}
+
+Define $\Delta _{1}^{K}$ to be the $c_{0}$-sum of the Banach spaces $\Delta
+_{\infty }^{J}$ for $J\in \mathcal{G}_{1}^{K}$, which we can regard as a
+Banach subspace of $\Delta _{0}^{K}$. Define the \emph{rank-one collapse}
+map by 
+\begin{equation}
+\Sigma _{1}^{K}:\Delta _{1}^{K}\longrightarrow \Delta _{0}^{K_{1}}\text{,}\qquad (\Sigma _{1}^{K}d)(a)=P_{d}^{[a,a+_{1}^{K}1]_{K}}(a+_{1}^{K}1).
+\label{eq:afs-gap-collapse-map}
+\end{equation}
+\end{definition}
+
+
+\begin{lemma}[{\cite[Lemma~7.5]{LupiniFell2026}}]\label{lem:afs-one-level-peeling}
+\uses{def:afs-rank-one-gaps, def:afs-summation-spaces}
+Let $K$ be as in Definition~\ref{def:afs-summation-spaces}, with the notation of
+Definition~\ref{def:afs-rank-one-gaps}. Then 
+\begin{align}
+s_{1}^{\Delta _{\infty }^{K}}(\Delta _{0}^{K})& =\Delta _{1}^{K}
+\label{eq:afs-one-level-Solecki} \\
+\Delta _{\infty }^{K}& =(\Sigma _{1}^{K})^{-1}(\Delta _{\infty }^{K_{1}}).
+\label{eq:afs-one-level-pullback}
+\end{align}The map 
+\begin{equation*}
+\Sigma _{1}^{K}:\Delta _{1}^{K}\rightarrow \Delta _{0}^{K_{1}}
+\end{equation*}is a split epimorphism in the category of Banach spaces. Hence it induces an
+iso-airomorphism 
+\begin{equation}
+\Delta _{1}^{K}/\Delta _{\infty }^{K}\cong \Delta _{0}^{K_{1}}/\Delta
+_{\infty }^{K_{1}}=\mathcal{S}^{K_{1}}\text{.}  \label{eq:afs-one-level-quotient}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+\uses{lem:afs-quantitative-solecki-recognition, lem:afs-zero-correction}
+Identify $K$ increasingly with $[0,\omega^\theta]$.
+For $J=[a,b]\in\mathcal G_1^K$, write
+$\nu_J(d)=\frac12\operatorname{osc}P_d^J$. The endpoint bound
+$|P_d^J(b)|\leq2\nu_J(d)$ proves that $\Sigma_1^K$ maps
+$\Delta_1^K$ boundedly to $c_0(K_1^-)$ with norm at most $2$.
+For $c\in c_0(K_1^-)$, define $L_1c$ to have value $c(a)$ at the first
+increment coordinate $a$ of each gap $[a,b]$, and zero at all other
+coordinates. Its normalised primitive is zero at $a$ and equal to $c(a)$
+on $(a,b]$. Hence
+\[
+\Sigma_1^KL_1c=c,\qquad
+\|L_1c\|_{\Delta_1^K}=\tfrac12\|c\|_\infty.
+\]
+This proves the splitting assertion.
+
+We next prove the pullback identity, including continuity at skeleton
+accumulation points. If $d=D^KF$, restriction gives a primitive on each
+gap, and their oscillations form a $c_0$-family. Indeed, infinitely many
+distinct ordered gaps with oscillation bounded below would have points
+from those gaps converging to the same accumulation point of $K$, contrary
+to continuity of $F$. The function $F|_{K_1}$ is a primitive of
+$\Sigma_1^Kd$.
+Conversely, let $d\in\Delta_1^K$ and let $G\in C(K_1,\mathbb R)$ satisfy
+$D^{K_1}G=\Sigma_1^Kd$. Define
+\[
+F(\xi)=G(a)+P_d^{[a,b]}(\xi)\quad(\xi\in[a,b]),
+\qquad F|_{K_1}=G.
+\]
+The endpoint identities make these definitions agree. At an accumulation
+of distinct gaps, their normalised primitives have supremum norm at most
+$2\nu_J(d)\to0$, while the corresponding values of $G$ converge.
+At a point approached within one gap, use continuity of that gap's
+primitive. Thus $F$ is continuous everywhere and $D^KF=d$.
+This proves \eqref{eq:afs-one-level-pullback}. The bounded section and the
+pullback identity give the asserted iso-airomorphism of quotients.
+
+It remains to recognise the first Solecki subspace. We verify the three
+conditions of Lemma~\ref{lem:afs-quantitative-solecki-recognition}.
+First, finitely many gaps can be retained with arbitrarily small error
+in the $c_0$-sum norm. The collapsed data of this truncation have finite
+support and hence a continuous primitive on the skeleton. By the
+pullback identity the truncation belongs to $\Delta_\infty^K$.
+Thus $\Delta_\infty^K$ is dense in $\Delta_1^K$.
+Second, convergence of the partial sums on each rank-one gap is a
+$\boldsymbol\Pi_3^0$ condition in $c_0(K^-)$, as is the requirement that
+the gap oscillations form a $c_0$-family. For the latter, each oscillation
+is the supremum of countably many continuous functions, so its closed
+sublevel sets give an $\forall\exists\forall$ test. Therefore
+$\Delta_1^K\in\boldsymbol\Pi_3^0(\Delta_0^K)$.
+
+Finally, we prove
+\begin{equation}
+\tfrac12\mathrm{Ball}(\Delta_1^K)
+ \subseteq\overline{\mathrm{Ball}(\Delta_\infty^K)}^{\,\Delta_0^K}.
+\label{eq:afs-bounded-primitive-closure-estimate}
+\end{equation}
+Fix $d$ in the left-hand side and $\epsilon>0$. Retain finitely many
+gaps so that all omitted increments have absolute value less than
+$\epsilon$. On each retained gap, apply Lemma~\ref{lem:afs-zero-correction}
+to approximate its increments within $\epsilon$ by a primitive vanishing
+at both endpoints. Each original normalised primitive has oscillation at
+most $1$ and takes values in $[-1,1]$; the corrected primitive retains
+this range bound. Paste these finitely many corrected primitives and put
+zero on all other gaps. The result is a continuous function on $K$ with
+values in $[-1,1]$, so its increments belong to
+$\mathrm{Ball}(\Delta_\infty^K)$ and are within $\epsilon$ of $d$ in
+$\Delta_0^K$. The recognition lemma now gives
+\eqref{eq:afs-one-level-Solecki}.
+\end{proof}
+
+\subsubsection{Higher derivatives}\label{sec:afs-higher-derivatives}
+
+\begin{definition}[Outer blocks {\cite[Section~7.5]{LupiniFell2026}}]\label{def:afs-outer-blocks}
+\uses{def:afs-summation-spaces}
+Fix a countable ordinal $\beta $ and specialize the
+preceding notation to the standard interval 
+\begin{equation*}
+K:=K^{1+\beta }=[0,\omega ^{1+\beta }].
+\end{equation*}Thus $\Delta _{0}^{K}=\Delta _{0}^{1+\beta }$ and $\Delta _{\infty
+}^{K}=\Delta _{\infty }^{1+\beta }$. Choose ordinals $\left( 1+\beta \right)
+[n]<1+\beta $ as follows. If $1+\beta $ is a successor ordinal, set $\left(
+1+\beta \right) [n]=1+\beta -1$ for every $n\in \omega $. If $1+\beta $ is a
+limit ordinal, let $(\left( 1+\beta \right) [n])_{n\in \omega }$ be a
+strictly increasing sequence converging to $1+\beta $. When $\beta =0$, the
+notation from Definition~\ref{def:afs-summation-spaces} gives $K^{0}=[0,1] $ and $\Delta _{0}^{0}=\mathbb{R}$. In every case, 
+\begin{equation}
+\omega ^{1+\beta }=\sum_{n<\omega }\omega ^{\left( 1+\beta \right) [n]}.
+\label{eq:afs-ordinal-block-decomposition}
+\end{equation}Define the sequence $\left( \kappa _{n}\right) $ by setting:
+
+\begin{itemize}
+\item $\kappa _{0}=0$, and
+
+\item $\kappa _{n+1}=\kappa _{n}+\omega ^{\left( 1+\beta \right) [n]}$ for $n\in \omega $.
+\end{itemize}
+
+Then $\sup_{n}\kappa _{n}=\omega ^{1+\beta }$. We call 
+\begin{equation*}
+B_{n}=[\kappa _{n},\kappa _{n+1}]
+\end{equation*}the $n$-th \emph{outer block}. Its increment-coordinate set is 
+\begin{equation*}
+B_{n}^{-}=[\kappa _{n},\kappa _{n+1})\text{.}
+\end{equation*}Translation by $\kappa _{n}$ identifies $B_{n}$ with $K^{\left( 1+\beta
+\right) [n]}$ and $B_{n}^{-}$ with $(K^{\left( 1+\beta \right) [n]})^{-}$.
+
+For $d\in \Delta _{0}^{K}$ such that $d|_{B_{n}^{-}}\in \Delta _{\infty
+}^{\left( 1+\beta \right) [n]}$, let $P_{d}^{B_{n}}\in C^{B_{n}}$ be the
+unique primitive of $d|_{B_{n}^{-}}$ satisfying $P_{d}^{B_{n}}(\kappa
+_{n})=0 $, and let 
+\begin{equation*}
+t_{n}(d):=P_{d}^{B_{n}}(\kappa _{n+1})
+\end{equation*}be its endpoint value. We also put 
+\begin{equation*}
+S_{0}(d)=0,\qquad S_{n}(d)=\sum_{j<n}t_{j}(d).
+\end{equation*}
+\end{definition}
+
+
+\begin{lemma}[{\cite[Lemma~7.6]{LupiniFell2026}}]\label{lem:afs-primitive-gluing-criterion}
+\uses{def:afs-outer-blocks}
+Let $\beta$ be a countable ordinal, with the notation of
+Definition~\ref{def:afs-outer-blocks}. For $d\in
+\Delta _{0}^{1+\beta }$, the following assertions are equivalent:
+
+\begin{enumerate}
+\item $d\in \Delta _{\infty }^{K}$;
+
+\item $d|_{B_{n}^{-}}\in \Delta _{\infty }^{B_{n}}$ for every $n\in \mathbb{N}$, $\sum_{n}t_{n}(d)$ converges, and $\lim_{n}\lVert P_{d}^{B_{n}}\rVert
+_{\infty }=0$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+For $\beta =0$, the local conditions are automatic and $t_{n}(d)=d(n)$. Thus
+the criterion reduces to the statement 
+\begin{equation*}
+d\in \Delta _{\infty }^{[0,\omega ]}\quad \Longleftrightarrow \quad
+\sum_{n<\omega }d(n)\text{ converges}.
+\end{equation*}In general, the two implications follow by gluing the normalised block
+primitives.
+
+(1)$\Rightarrow$(2). If $d=D^{K}F$, replace $F$ by $F-F(0)$. On $B_{n}$ one
+then has 
+\begin{equation*}
+P_{d}^{B_{n}}(\xi )=F(\xi )-F(\kappa _{n}),\qquad t_{n}(d)=F(\kappa
+_{n+1})-F(\kappa _{n}).
+\end{equation*}Thus the local condition holds, and telescoping gives 
+\begin{equation*}
+\sum_{j<n}t_{j}(d)=F(\kappa _{n})-F(0).
+\end{equation*}Continuity of $F$ at $\omega ^{1+\beta }$ implies that these partial sums
+converge. It also implies $\Vert P_{d}^{B_{n}}\Vert _{\infty }\rightarrow 0$: for sufficiently large $n$, the whole block $B_{n}$ lies in a neighbourhood
+of the top point on which the oscillation of $F$ is arbitrarily small.
+
+(2)$\Rightarrow$(1). Suppose that the three conditions hold, put 
+\begin{equation*}
+S_{\infty }(d):=\sum_{j=0}^{\infty }t_{j}(d),
+\end{equation*}and define 
+\begin{equation*}
+F(\xi )=S_{n}(d)+P_{d}^{B_{n}}(\xi )\quad (\xi \in B_{n}),\qquad F(\omega
+^{1+\beta })=S_{\infty }(d).
+\end{equation*}The definitions agree at common block endpoints because $P_{d}^{B_{n}}(\kappa _{n+1})=t_{n}(d)$. Hence $F$ is continuous on $[0,\omega ^{1+\beta })$. Moreover, 
+\begin{equation*}
+\sup_{\xi \in B_{n}}\Vert F(\xi )-S_{\infty }(d)\Vert \leq
+|S_{n}(d)-S_{\infty }(d)|+\Vert P_{d}^{B_{n}}\Vert _{\infty }\longrightarrow
+0,
+\end{equation*}so $F$ is continuous at $\omega ^{1+\beta }$ as well. By construction $D^{K}F=d$, proving (1).
+\end{proof}
+
+We also record the elementary density observation used below. If $d$ has
+finite support, put
+\[
+F(\eta)=\sum_{\xi<\eta}d(\xi)
+       =\sum_{\xi\in\operatorname{supp}(d)}
+          d(\xi)\,1_{(\xi,K_{\max}]}(\eta).
+\]
+Each interval $(\xi,K_{\max}]$ is clopen in $K$, so this finite sum is
+continuous and $D^KF=d$. Thus every finitely supported increment function
+belongs to $\Delta_\infty^K$, and these functions are dense in $c_0^K$.
+
+We now interpolate between the ambient $c_{0}^{K}=\Delta _{0}^{K}$ space and
+the global summation space $\Delta _{\infty }^{K}$. At level $\delta $, we
+demand continuous primitives only on the gaps cut out by the $\delta $-th
+Cantor--Bendixson derivative. Small $\delta $ imposes local conditions on
+many short gaps; increasing $\delta $ merges these gaps and therefore
+imposes progressively stronger compatibility on the partial sums. At the top
+level there is one gap, so the condition is exactly the existence of a
+global continuous primitive.
+
+\begin{definition}[Partial-primitive spaces {\cite[Section~7.5]{LupiniFell2026}}]\label{def:afs-partial-primitive-spaces}
+\uses{def:afs-outer-blocks, def:afs-rank-one-gaps}
+Let $\beta$ be a countable ordinal and $K=K^{1+\beta}$. For $0<\delta \leq 1+\beta $, put 
+\begin{equation*}
+K_{\delta }:=\{0\}\cup K^{(\delta )}
+\end{equation*}where $K^{\left( \delta \right) }$ is the Cantor--Bendixson derivative of
+order $\delta $ of $K$. Thus, $K^{\left( \delta \right) }$ contains
+precisely the ordinals up to $\omega ^{1+\beta }$ of Cantor--Bendixson rank
+at least $\delta $. Notice that $K_{1}$ agrees with the level-one skeleton
+defined above.
+
+Let $\mathcal{G}_{\delta }^{K}$ be the family of intervals $J=[a,b]$ whose
+endpoints are consecutive points of $K_{\delta }$. Notice that in this case
+we must have $b=a+\omega ^{\delta }$. The coordinate sets $J^{-}$ partition $K^{-}$. For $J\in \mathcal{G}_{\delta }^{K}$, retain the notation $\Delta
+_{\infty }^{J}$ and $P_{d}^{J}$ introduced at level one. Define $\Delta
+_{\delta }^{K}$ to be the $c_{0}$-sum of $\Delta _{\infty }^{J}$ for $J\in 
+\mathcal{G}_{\delta }^{K}$. Exactly as at level one, this can be seen as a
+separable Banach subspace of $\Delta _{0}^{K}$.
+\end{definition}
+
+
+For $0<\gamma\leq\delta\leq1+\beta$, restriction of a continuous
+primitive on a $\delta$-gap to its $\gamma$-gaps gives
+\begin{equation}
+\|d\|_{\Delta_\gamma^K}\leq\|d\|_{\Delta_\delta^K},
+\qquad \|d\|_\infty\leq2\|d\|_{\Delta_\delta^K}.
+\label{eq:afs-nested-gap-norms}
+\end{equation}
+The smaller-gap oscillations form a $c_0$-family: outside finitely many
+large gaps this follows from their norm decay, and within each retained
+gap it follows from continuity of its primitive, as in the proof of
+Lemma~\ref{lem:afs-one-level-peeling}. Thus these are continuous inclusions,
+and the spaces $\Delta_\delta^K$ form a decreasing chain. By definition,
+ $\Delta _{1+\beta }^{K}=\Delta _{\infty }^{K}$, since $K^{\left(
+1+\beta \right) }=\{\omega ^{1+\beta }\}$, $K_{1+\beta }=\{0,\omega
+^{1+\beta }\}$, and $\mathcal{G}_{1+\beta }^{K}=\left\{ K\right\} $.
+
+\begin{definition}[Collapse maps {\cite[Section~7.5]{LupiniFell2026}}]\label{def:afs-collapse-maps}
+\uses{def:afs-partial-primitive-spaces}
+With the notation of Definition~\ref{def:afs-partial-primitive-spaces}, fix
+$0<\delta \leq 1+\beta $. For $a\in K_{\delta }^{-}$ we let $a+_{\delta }^{K}1$ be the immediate successor of $a$ in $K_{\delta }$. Thus,\begin{equation*}
+a+_{\delta }^{K}1=a+\omega ^{\delta }\text{.}
+\end{equation*}Define the level-$\delta $ \emph{collapse map} 
+\begin{equation}
+\Sigma _{\delta }^{K}:\Delta _{\delta }^{K}\longrightarrow \Delta
+_{0}^{K_{\delta }}\text{,}\qquad (\Sigma _{\delta
+}^{K}d)(a)=P_{d}^{[a,a+_{\delta }^{K}1]_{K}}(a+_{\delta }^{K}1)\quad (a\in
+K_{\delta }^{-}).  \label{eq:afs-level-delta-collapse}
+\end{equation}
+\end{definition}
+The endpoint estimate and the one-coordinate section from the proof of Lemma~\ref{lem:afs-one-level-peeling} give 
+\begin{equation}
+\Vert \Sigma _{\delta }^{K}(d)\Vert _{\Delta _{0}^{K_{\delta }}}\leq 2\Vert
+d\Vert _{\Delta _{\delta }^{K}}.  \label{eq:afs-level-delta-collapse-bound}
+\end{equation}More explicitly, its bounded linear right inverse $L_\delta$ puts
+$c(a)$ at the first increment coordinate of each $\delta$-gap $[a,b]$
+and zero elsewhere; then $\|L_\delta c\|_{\Delta_\delta^K}
+=\frac12\|c\|_\infty$. The same gluing argument as at level one gives
+\begin{equation}
+\Delta_\infty^K=(\Sigma_\delta^K)^{-1}(\Delta_\infty^{K_\delta}).
+\label{eq:afs-level-delta-pullback}
+\end{equation}
+Indeed, a global primitive restricts to the skeleton, and its gap
+oscillations form a $c_0$-family. Conversely, if $G$ is a primitive of the
+collapsed data, put $F(\xi)=G(a)+P_d^{[a,b]}(\xi)$ on each gap.
+Endpoint matching gives consistency, and $c_0$-decay of the gap
+oscillations together with continuity of $G$ gives continuity at every
+accumulation point. These observations also show that retaining only
+finitely many $\delta$-gaps gives an element of $\Delta_\infty^K$ and
+approximates any element of $\Delta_\delta^K$ in its intrinsic norm.
+
+We need a stronger form of zero-endpoint correction for the projective
+topology at a limit stage.
+
+\begin{lemma}[{\cite[Lemma~7.7]{LupiniFell2026}}]\label{lem:afs-lower-norm-zero-correction}
+\uses{def:afs-summation-spaces, def:afs-partial-primitive-spaces}
+Let $J$ be increasingly order-isomorphic to $[0,\omega^\theta]$, where
+$\theta>0$, with the spaces of Definitions~\ref{def:afs-summation-spaces}
+and~\ref{def:afs-partial-primitive-spaces} transported to $J$ along this
+isomorphism, and let $0\leq\gamma<\theta$. For $d\in\Delta_\infty^J$ and
+$\epsilon>0$, there is $e\in\hat\Delta_\infty^J$ such that
+\[
+\|e-d\|_{\Delta_\gamma^J}<\epsilon,
+\qquad \|e\|_{\Delta_\infty^J}\leq\|d\|_{\Delta_\infty^J}.
+\]
+The normalised primitive of $e$ takes its values in the range interval
+of the normalised primitive of $d$.
+\end{lemma}
+
+\begin{proof}
+\uses{lem:afs-zero-correction}
+The case $\gamma=0$ is Lemma~\ref{lem:afs-zero-correction}. Suppose
+$\gamma>0$, identify $J$ with $[0,\omega^\theta]$, and write $d=D^JF$
+with $F(0)=0$. Since $\gamma<\theta$, the $\gamma$-skeleton has arbitrarily
+many consecutive gaps in every tail. Choose $a$ in this skeleton so that
+$\operatorname{osc}(F|_{[a,\omega^\theta]})<\epsilon$, and an integer
+$M\geq1$ with $|F(a)|/M<\epsilon$. Put $a_j=a+\omega^\gamma j$ for
+$0\leq j\leq M$; these points lie below $\omega^\theta$.
+Keep $\widetilde F=F$ on $[0,a]$, and set
+\[
+\widetilde F(\xi)=(1-(j+1)/M)F(a)
+\quad\text{for }\xi\in(a_j,a_{j+1}],\ 0\leq j<M.
+\]
+Set $\widetilde F=0$ on $[a_M,\omega^\theta]$. Its new jumps occur at
+the first successor point of each selected gap, so it is continuous.
+Its values lie in the original range interval, and it vanishes at the
+two endpoints. On each changed $\gamma$-gap,
+\[
+\operatorname{osc}(\widetilde F-F)
+\leq \operatorname{osc}\widetilde F+\operatorname{osc}F<2\epsilon.
+\]
+On every preceding gap the difference vanishes. Taking half the
+supremum of these oscillations proves the required $\Delta_\gamma^J$
+estimate for $e=D^J\widetilde F$. Membership in that space also follows
+from \eqref{eq:afs-nested-gap-norms}. The range bound proves the intrinsic
+norm estimate. Notice that no small error in the top primitive norm is
+claimed.
+\end{proof}
+
+\begin{definition}[Activation of the levels {\cite[Section~7.5]{LupiniFell2026}}]\label{def:afs-activation}
+\uses{def:afs-partial-primitive-spaces}
+With the notation of Definition~\ref{def:afs-partial-primitive-spaces}, the delay at a
+nonzero limit is encoded by the ordinal 
+\begin{equation}
+-1+\delta +1:=\begin{cases}
+\delta , & 0<\delta <\omega , \\ 
+\delta +1, & \omega \leq \delta <\omega _{1}.\end{cases}
+\label{eq:afs-activation-ordinal}
+\end{equation}
+
+For $\gamma <\omega _{1}$, define 
+\begin{equation}
+P_{\gamma }^{K}:=\bigcap_{\substack{ 0<\delta \leq 1+\beta  \\ -1+\delta
++1\leq \gamma }}\Delta _{\delta }^{K}.  \label{eq:afs-formal-P-beta-gamma}
+\end{equation}where by convention we let this be $\Delta _{0}^{K}$ when the index set is
+empty. We endow $P_{\gamma }^{K}$ with the projective topology generated by $\Vert \cdot \Vert _{\infty }$ and the norms $\Vert \cdot \Vert _{\Delta
+_{\delta }^{K}}$ for $0<\delta \leq 1+\beta $ with $-1+\delta +1\leq \gamma $. This makes it a separable Fr\'{e}chet space. If there is a largest ordinal 
+$0<\delta \leq 1+\beta $ satisfying $-1+\delta +1\leq \gamma $, this
+topology is simply the Banach topology of $\Delta _{\delta }^{K}$ by the
+nesting established above. If $\lambda\leq1+\beta$ is a nonzero limit ordinal, the
+definition gives 
+\begin{equation}
+P_{\lambda }^{K}=\bigcap_{\gamma <\lambda }P_{\gamma }^{K}=\bigcap_{\delta
+<\lambda }\Delta _{\delta }^{K}=:\Delta _{<\lambda }^{K}.
+\label{eq:afs-partial-primitive-limit}
+\end{equation}
+\end{definition}
+
+
+\begin{lemma}[{\cite[Lemma~7.8]{LupiniFell2026}}]\label{lem:afs-derived-skeleton-one-level}
+\uses{def:afs-partial-primitive-spaces, def:afs-collapse-maps, def:afs-summation-spaces, def:afs-activation}
+Let $\beta$ be a countable ordinal and $K=K^{1+\beta}$, with the notation of
+Definitions~\ref{def:afs-summation-spaces}--\ref{def:afs-activation}. Let $0<\eta <1+\beta $. Then\begin{equation*}
+\left\{ 0\right\} \cup K_{\eta }^{\prime }=K_{\eta +1}\text{.}
+\end{equation*}For $J\in \mathcal{G}_{\eta +1}^{K}$, define $J^{\eta }:=J\cap K_{\eta }$.
+Then $\{J^{\eta }:J\in \mathcal{G}_{\eta +1}^{K}\}$ can be seen as the set $\mathcal{G}_{1}^{K_{\eta }}$ of rank-one gaps of $K_{\eta }$. Define $\Delta
+_{1}^{K_{\eta }}$ to be the $c_{0}$-sum of $\Delta _{\infty }^{J^{\eta }}$
+for $J\in \mathcal{G}_{\eta +1}^{K}$. Then 
+\begin{equation}
+s_{1}^{\Delta _{\infty }^{K_{\eta }}}(\Delta _{0}^{K_{\eta }})=\Delta
+_{1}^{K_{\eta }}\text{.}  \label{eq:afs-derived-skeleton-one-level}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+\uses{lem:afs-one-level-peeling}
+This is a particular case of Lemma \ref{lem:afs-one-level-peeling}.
+\end{proof}
+
+The canonical tower is determined by two analytic calculations: ordinary
+successor peeling and the extra recognition step at a nonzero limit. The
+successor calculation is formal after collapsing the current skeleton: it is
+the one-level lemma on the collapsed ordinal.
+
+\begin{lemma}[{\cite[Lemma~7.9]{LupiniFell2026}}]\label{lem:afs-successor-peeling}
+\uses{def:afs-partial-primitive-spaces, def:afs-summation-spaces, def:afs-activation}
+Let $\beta$ be a countable ordinal and $K=K^{1+\beta}$, with the notation of
+Definitions~\ref{def:afs-summation-spaces}--\ref{def:afs-activation}. For every $\eta <1+\beta $, 
+\begin{equation}
+s_{1}^{\Delta _{\infty }^{K}}(\Delta _{\eta }^{K})=\Delta _{\eta +1}^{K}.
+\label{eq:afs-ordinary-gap-peeling}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+\uses{lem:afs-one-level-peeling, lem:afs-derived-skeleton-one-level}
+For $\eta=0$ this is Lemma~\ref{lem:afs-one-level-peeling}.
+Suppose $\eta>0$. The collapse map and its section give an
+iso-airomorphism
+\[
+\Delta_\eta^K/\Delta_\infty^K
+ \cong \Delta_0^{K_\eta}/\Delta_\infty^{K_\eta}.
+\]
+Under this identification the first phantom subspace corresponds, by
+Lemma~\ref{lem:afs-derived-skeleton-one-level}, to the preimage of
+$\Delta_1^{K_\eta}$. We verify that this preimage is exactly
+$\Delta_{\eta+1}^K$. Each $(\eta+1)$-gap is partitioned into its
+$\eta$-gaps, whose skeleton is order-isomorphic to $[0,\omega]$.
+The gluing argument proves that the primitive exists on the larger gap
+if and only if its collapsed increments have a continuous primitive on
+that skeleton. In the reverse direction, the oscillation of the glued
+primitive is at most the skeleton oscillation plus four times the
+largest $\eta$-gap norm in that larger gap. The latter quantities form a
+$c_0$-family because $d\in\Delta_\eta^K$. Thus decay of the larger-gap
+norms is equivalent to decay of the skeleton-gap norms. This establishes
+the required preimage identity, and hence the stated Solecki equality.
+The canonical Polish topology is the displayed Banach topology by
+uniqueness of a Polish group topology continuously included in the
+ambient group.
+\end{proof}
+
+\begin{lemma}[{\cite[Lemma~7.10]{LupiniFell2026}}]\label{lem:afs-limit-peeling}
+\uses{def:afs-activation, def:afs-summation-spaces}
+Let $\beta$ be a countable ordinal and $K=K^{1+\beta}$, with the notation of
+Definitions~\ref{def:afs-summation-spaces}--\ref{def:afs-activation}. Fix a limit ordinal $\lambda \leq 1+\beta $. Then 
+\begin{equation*}
+s_{1}^{\Delta _{\infty }^{K}}(\Delta _{<\lambda }^{K}) =\Delta _{\lambda
+}^{K}
+\end{equation*}with the Banach topology defined above on $\Delta _{\lambda }^{K}$.
+\end{lemma}
+
+\begin{proof}
+\uses{lem:afs-quantitative-solecki-recognition, lem:afs-primitive-gluing-criterion, lem:afs-lower-norm-zero-correction, def:afs-summation-spaces}
+We verify the hypotheses of Lemma~\ref{lem:afs-quantitative-solecki-recognition}
+for the inclusions $\Delta _{\infty }^{K}\subseteq \Delta _{\lambda
+}^{K}\subseteq \Delta _{<\lambda }^{K}$. Throughout the proof, for a gap $J$
+and $d\in \Delta _{\infty }^{J}$, we abbreviate 
+\begin{equation*}
+\nu _{J}(d):=\Vert d|_{J^{-}}\Vert _{\Delta _{\infty }^{J}}=\frac{1}{2}\operatorname{osc}\left( P_{d}^{J}\right) \text{.}
+\end{equation*}
+
+We apply the definitions above to the standard interval $K^{\lambda
+}=[0,\omega ^{\lambda }]$, writing $\Delta _{\delta }^{\lambda }=\Delta
+_{\delta }^{K^{\lambda }}$ and $P_{\gamma }^{\lambda }=P_{\gamma
+}^{K^{\lambda }}$ for its level spaces and projective stages, as in
+Definition~\ref{def:afs-summation-spaces}. On a $\lambda $-gap $J$ these
+objects are transported along the increasing order isomorphism $K^{\lambda
+}\rightarrow J$. In particular, 
+\begin{equation*}
+P_{\lambda }^{\lambda }=\bigcap_{0<\delta <\lambda }\Delta _{\delta
+}^{\lambda }=\Delta _{<\lambda }^{\lambda }
+\end{equation*}with its projective topology.
+
+\emph{Step 1: the local complexity test.} We first record the
+local descriptive-set-theoretic input. In $P_{\lambda }^{\lambda }$ every
+outer block already has a normalised primitive $P_{d}^{B_{n}}$ and endpoint $t_{n}(d)$. Put 
+\begin{equation*}
+\widehat{\nu }(d):=\frac{1}{2}\operatorname{diam}\bigcup_{n<\omega
+}(S_{n}(d)+P_{d}^{B_{n}}(B_{n}))\in \lbrack 0,+\infty ].
+\end{equation*}Each map $d\mapsto S_{n}(d)+P_{d}^{B_{n}}(\xi )$ is continuous for the
+projective topology, because it uses finitely many endpoint functionals and
+one primitive evaluation introduced below $\lambda $. Consequently every
+sublevel set $\{d:\widehat{\nu }(d)\leq r\}$ is closed. If $d\in \Delta
+_{\infty }^{\lambda }$, then $\widehat{\nu }(d)=\Vert d\Vert _{\Delta
+_{\infty }^{\lambda }}$.
+
+By the block criterion of Lemma~\ref{lem:afs-primitive-gluing-criterion}, 
+\begin{equation}
+d\in \Delta _{\infty }^{\lambda }\quad \Longleftrightarrow \quad
+(S_{n}(d))_{n}\text{ is Cauchy and }\Vert P_{d}^{B_{n}}\Vert _{\infty
+}\longrightarrow 0\qquad (d\in P_{\lambda }^{K^{\lambda }}).
+\label{eq:afs-local-limit-Cauchy-test}
+\end{equation}Both conditions on the right are easily seen to be $\boldsymbol{\Pi }_{3}^{0} $, and hence $\Delta _{\infty }^{\lambda }$ is $\boldsymbol{\Pi }_{3}^{0}$ in $P_{\lambda }^{\lambda }=\Delta _{<\lambda }^{\lambda }$.
+
+\emph{Step 2: globalization over the $\lambda $-gaps.}
+Every $J\in \mathcal{G}_{\lambda }^{K}$ is order-isomorphic to $K^{\lambda }$, and restriction is continuous: 
+\begin{equation*}
+R_{J}:\Delta _{<\lambda }^{K}\longrightarrow P_{\lambda }^{K^{\lambda }}.
+\end{equation*}Extend the local norm to $\Delta _{<\lambda }^{K}$ by $\widehat{\nu }_{J}(d):=\widehat{\nu }(R_{J}d)$. In view of the preceding paragraph,
+membership in $\Delta _{\lambda }^{K}$ is equivalent to:
+
+\begin{enumerate}
+\item $R_{J}d\in \Delta _{\infty }^{J}$ for every $J$, and
+
+\item $\left( \widehat{\nu }_{J}(d)\right) _{J\in \mathcal{G}_{\lambda
+}^{K}}\in c_{0}(\mathcal{G}_{\lambda }^{K})$,
+\end{enumerate}
+
+which is easily seen to be a $\boldsymbol{\Pi }_{3}^{0}$ condition on $\Delta _{<\lambda }^{K}$ by lower semi-continuity of $\widehat{\nu }_{J}$
+for $J\in \mathcal{G}_{\lambda }^{K}$. Hence 
+\begin{equation}
+\Delta _{\lambda }^{K}\in \boldsymbol{\Pi }_{3}^{0}(\Delta _{<\lambda }^{K}).
+\label{eq:afs-global-limit-Pi-three}
+\end{equation}
+
+The subspace $\Delta _{\infty }^{K}$ is dense in $\Delta _{\lambda }^{K}$
+for the intrinsic norm. Indeed, if $d\in \Delta _{\lambda }^{K}$ and $\mathcal{F}\subseteq \mathcal{G}_{\lambda }^{K}$ is finite, let $d_{\mathcal{F}}$ agree with $d$ on the gaps in $\mathcal{F}$ and vanish on all other $\lambda $-gaps. Its collapsed increment function on $K_{\lambda }$ has
+finite support, so \eqref{eq:afs-level-delta-pullback} gives $d_{\mathcal{F}}\in
+\Delta _{\infty }^{K}$, and 
+\begin{equation*}
+\Vert d-d_{\mathcal{F}}\Vert _{\Delta _{\lambda }^{K}}=\sup_{J\notin 
+\mathcal{F}}\nu _{J}(d)\longrightarrow 0.
+\end{equation*}
+
+\emph{Step 3: the uniform ball-closure estimate.} We
+claim that 
+\begin{equation}
+\frac{1}{2}\mathrm{Ball}(\Delta _{\lambda }^{K})\subseteq \overline{\mathrm{Ball}(\Delta _{\infty }^{K})}^{\,\Delta _{<\lambda }^{K}}.
+\label{eq:afs-global-limit-ball-closure}
+\end{equation}It suffices to prove that for every successor ordinal $\gamma <\lambda $,\begin{equation*}
+\frac{1}{2}\mathrm{Ball}(\Delta _{\lambda }^{K})\subseteq \overline{\mathrm{Ball}(\Delta _{\infty }^{K})}^{\,\Delta _{\gamma }^{K}}\text{.}
+\end{equation*}Fix such a $\gamma$, an element
+$d\in\frac12\mathrm{Ball}(\Delta_\lambda^K)$, and $\epsilon>0$.
+Choose a finite family $\mathcal F$ of $\lambda$-gaps such that
+\[
+\|d-d_{\mathcal F}\|_{\Delta_\lambda^K}<\epsilon/2.
+\]
+By \eqref{eq:afs-nested-gap-norms}, this truncation has error less than
+$\epsilon/2$ also in $\Delta_\gamma^K$. On every retained gap $J$ apply
+Lemma~\ref{lem:afs-lower-norm-zero-correction}, with exponent $\theta=\lambda$,
+to obtain $e_J$ within $\epsilon/2$ of $d|_{J^-}$ in
+$\Delta_\gamma^J$. Its primitive vanishes at both endpoints and has its
+values in $[-1,1]$, since the original normalised primitive has
+oscillation at most $1$. Paste these finitely many corrected primitives
+and put zero on all other $\lambda$-gaps. The resulting global continuous
+primitive has oscillation at most $2$, so its increment function $e$
+belongs to $\mathrm{Ball}(\Delta_\infty^K)$.
+The $\gamma$-gaps refine the $\lambda$-gaps, so the correction error in
+$\Delta_\gamma^K$ is the maximum of the retained local errors, and
+\[
+\|e-d\|_{\Delta_\gamma^K}<\epsilon.
+\]
+Finally, each neighbourhood for the projective topology involves finitely
+many lower norms. A successor $\gamma<\lambda$ dominates all their
+indices, and \eqref{eq:afs-nested-gap-norms} also controls the ambient norm.
+The preceding estimate therefore proves
+\eqref{eq:afs-global-limit-ball-closure} in the full projective topology.
+
+All hypotheses of Lemma~\ref{lem:afs-quantitative-solecki-recognition} now hold
+for $\Delta _{\infty }^{K}\subseteq \Delta _{\lambda }^{K}\subseteq \Delta
+_{<\lambda }^{K}$, by \eqref{eq:afs-global-limit-Pi-three} and \eqref{eq:afs-global-limit-ball-closure}. Therefore 
+\begin{equation}
+s_{1}^{\Delta _{\infty }^{K}}\left( \Delta _{<\lambda }^{K}\right)
+=s_{1}^{\Delta _{\infty }^{K}}(P_{\lambda }^{K})=\Delta _{\lambda }^{K}\text{.}  \label{eq:afs-global-limit-gap-peeling}
+\end{equation}
+\end{proof}
+
+\begin{lemma}[{\cite[Lemma~7.11]{LupiniFell2026}}]\label{lem:afs-terminal-complexity}
+\uses{def:afs-summation-spaces, def:afs-activation}
+Let $\beta$ be a countable ordinal and $K=K^{1+\beta}$, with the notation of
+Definitions~\ref{def:afs-summation-spaces}--\ref{def:afs-activation}. The subspace $\Delta _{\infty }^{K}$ is $\boldsymbol{\Pi }_{3}^{0}$ and not $\boldsymbol{\Sigma }_{3}^{0}$ in $P_{\beta }^{K}$.
+\end{lemma}
+
+\begin{proof}
+\uses{lem:afs-primitive-gluing-criterion}
+We adopt the notation from Lemma~\ref{lem:afs-primitive-gluing-criterion}. By
+that lemma, $\Delta _{\infty }^{K}$ is $\boldsymbol{\Pi }_{3}^{0}$ in $P_{\beta }^{K}$. We now prove that it is not $\boldsymbol{\Sigma }_{3}^{0}$.
+For each outer block $B_{n}$, its first coordinate point is $\kappa _{n}$.
+Notice that 
+\begin{equation*}
+\mathcal{S}^{[0,\omega ]}=\Delta _{0}^{[0,\omega ]}/\Delta _{\infty
+}^{[0,\omega ]}
+\end{equation*}where $\Delta _{0}^{[0,\omega ]}=c_{0}\left( \omega \right) $ and $\Delta
+_{\infty }^{[0,\omega ]}$ is the space of sequences whose associated series
+converges. Define a linear map 
+\begin{equation*}
+J^{K}:\Delta _{0}^{[0,\omega ]}\longrightarrow P_{\beta }^{K},\qquad
+J^{K}(a)(\kappa _{n})=a_{n},
+\end{equation*}with all other coordinates equal to zero. In the $n$-th block, the
+normalised primitive of $J^{K}(a)$ is zero at the initial point and equal to 
+$a_{n}$ at every later point. Consequently 
+\begin{equation}
+t_{n}(J^{K}(a))=a_{n},\qquad \Vert P_{J^{K}(a)}^{B_{n}}\Vert _{\infty
+}=|a_{n}|.  \label{eq:afs-terminal-section-coordinates}
+\end{equation}For every level $\delta$ activated in $P_\beta^K$, all sufficiently
+late outer blocks have rank at least $\delta$. Their first coordinates
+then lie in distinct $\delta$-gaps, each with norm $|a_n|/2$.
+The finitely many earlier outer blocks contribute only finitely many
+jumps, bounded by a constant (depending on $\delta$) times
+$\|a\|_\infty$. It follows that $J^K(a)\in P_\beta^K$ and that $J^K$ is
+continuous for every defining seminorm. For $\beta=0$ this is simply the
+identity on $c_0(\omega)$. From Lemma~\ref{lem:afs-primitive-gluing-criterion} and \eqref{eq:afs-terminal-section-coordinates}
+we obtain the exact reduction 
+\begin{equation}
+J^{K}(a)\in \Delta _{\infty }^{K}\quad \Longleftrightarrow \quad
+\sum_{n=0}^{\infty }a_{n}\text{ converges}.
+\label{eq:afs-Cauchy-reduction-terminal}
+\end{equation}We give the standard completeness argument for the space on the left. Let 
+\begin{equation*}
+\mathcal{B}_{3}:=\{x\in 2^{\omega \times \omega }:(\forall i)(\exists
+j)(\forall k\geq j)\ x(i,k)=1\}.
+\end{equation*}This is a $\boldsymbol{\Pi }_{3}^{0}$-complete set; see the proof of \cite[Theorem~8.5.2]{Gao2009}. For $k\in \omega $ and $i\leq k$,
+associate to $x(i,k)$ a finite block $b_{i,k}(x)$ as follows. If $x(i,k)=1$,
+the block consists of $2^{k-i+1}$ zeros. If $x(i,k)=0$, it consists of $2^{k-i}$ copies of $2^{-k}$ followed by $2^{k-i}$ copies of $-2^{-k}$. Let $T(x)$ be the sequence obtained by concatenating the blocks $b_{i,k}(x)$
+first by $k$ and then by $i$. Every term occurring at stage $k$ has absolute
+value at most $2^{-k}$, so $T(x)\in c_{0}(\omega )$, and the map 
+\begin{equation*}
+T:2^{\omega \times \omega }\longrightarrow c_{0}(\omega )
+\end{equation*}is continuous. Each nonzero block has total sum zero but contains a partial
+sum excursion of height $2^{-i}$. Therefore the series associated to $T(x)$
+is Cauchy if and only if every row of $x$ contains only finitely many zeros,
+that is, 
+\begin{equation*}
+x\in \mathcal{B}_{3}\quad \Longleftrightarrow \quad T(x)\in \Delta _{\infty
+}^{[0,\omega ]}.
+\end{equation*}Thus $\Delta _{\infty }^{[0,\omega ]}$ is $\boldsymbol{\Pi }_{3}^{0}$-complete in $\Delta _{0}^{[0,\omega ]}$ and in particular is not $\boldsymbol{\Sigma }_{3}^{0}$. The continuous reduction \eqref{eq:afs-Cauchy-reduction-terminal} now shows that $\Delta _{\infty }^{K}$
+is not $\boldsymbol{\Sigma }_{3}^{0}$ in $P_{\beta }^{K}$.
+\end{proof}
+
+We can now assemble the calculation. The peeling lemmas identify every
+Solecki stage, and the terminal lemma supplies the local complexity needed
+by the general rank--complexity theorem. Thus the remaining proof is
+principally ordinal bookkeeping: finite ranks require one step per skeleton
+level, whereas an infinite rank carries the single delay introduced at its
+first limit stage.
+
+\begin{theorem}[Transfinite summation {\cite[Theorem~7.12]{LupiniFell2026}}]\label{thm:afs-transfinite-summation}
+\uses{def:afs-summation-spaces}
+Let $\beta$ be a countable ordinal, with the notation of
+Definition~\ref{def:afs-summation-spaces}. Then:
+
+\begin{enumerate}
+\item the linear subspace $\Delta _{\infty }^{1+\beta }$ is dense in $\Delta
+_{0}^{1+\beta }=c_{0}^{1+\beta }$;
+
+\item $\Delta _{\infty }^{1+\beta }$ is $\boldsymbol{\Pi }_{1+\beta +2}^{0}$
+and not $\boldsymbol{\Sigma }_{1+\beta +2}^{0}$ in $c_{0}^{1+\beta }$;
+
+\item $\mathcal{S}^{1+\beta }=c_{0}^{1+\beta }/\Delta _{\infty }^{1+\beta }$
+is a phantom Banach space of phantom length $\beta +1$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{lem:afs-delayed-tower-bookkeeping, lem:afs-successor-peeling, lem:afs-limit-peeling, lem:afs-terminal-complexity, lem:afs-primitive-gluing-criterion, thm:dal-lupini-complexity, def:la-phantom-length}
+Apply Lemma~\ref{lem:afs-delayed-tower-bookkeeping} with
+$H_\delta=\Delta_\delta^K$, using
+Lemmas~\ref{lem:afs-successor-peeling} and~\ref{lem:afs-limit-peeling}.
+It identifies the Solecki stages with $P_\gamma^K$ and, in particular,
+\[
+s_\beta^{\Delta_\infty^K}(\Delta_0^K)=P_\beta^K,
+\qquad
+s_{\beta+1}^{\Delta_\infty^K}(\Delta_0^K)=\Delta_\infty^K.
+\]
+Lemma~\ref{lem:afs-terminal-complexity} shows that the denominator is
+$\boldsymbol\Pi_3^0$ and not $\boldsymbol\Sigma_3^0$ in $P_\beta^K$.
+In particular $P_\beta^K\ne\Delta_\infty^K$, so termination cannot have
+occurred earlier and the Solecki rank is exactly $\beta+1$.
+The same local test excludes $D(\boldsymbol\Pi_2^0)$, which is contained
+in $\boldsymbol\Sigma_3^0$. The rank--complexity theorem
+(case (2a) of Theorem~\ref{thm:dal-lupini-complexity})
+therefore gives the exact ambient class
+$\boldsymbol\Pi_{1+\beta+2}^0$ and not
+$\boldsymbol\Sigma_{1+\beta+2}^0$. By the definition of phantom length (Definition~\ref{def:la-phantom-length}), the
+phantom length is $\beta+1$.
+Density follows from the finite-support observation after
+Lemma~\ref{lem:afs-primitive-gluing-criterion}.
+\end{proof}
+
+\subsubsection{The ordinal incidence boundary}\label{sec:afs-the-ordinal-incidence-boundary}
+
+The summation quotient is still an abstract linear object. We next realise
+it as the boundary obstruction in the $2$-subhomogeneous construction. The
+diagonal point $a_{\xi }=(\xi ,\xi )$ records the value at $\xi $, while the
+nearby off-diagonal point $b_{\xi }=(\xi +1,\xi )$ records the corresponding
+successor increment. Accordingly, the map $\delta ^{1+\beta }$ below
+extracts exactly the same point-indexed difference data as $D^{1+\beta }$.
+The key identity will be that a boundary function splits through the two
+coordinate projections if and only if this difference data has a continuous
+primitive. Consequently the boundary-range quotient is isomorphic to the
+summation quotient already computed.
+
+\begin{definition}[The ordinal incidence boundary {\cite[Section~7.6]{LupiniFell2026}}]\label{def:afs-ordinal-incidence}
+\uses{def:afs-summation-spaces}
+Let $\beta$ be a countable ordinal. Inside $K^{1+\beta }\times
+K^{1+\beta }$, define 
+\begin{align*}
+a_{\xi }& :=(\xi ,\xi ) & & (\xi \in K^{1+\beta }), \\
+b_{\xi }& :=(\xi +1,\xi ) & & (\xi <\omega ^{1+\beta }),
+\end{align*}and define 
+\begin{equation}
+S^{1+\beta }=\{a_{\xi }:\xi \in K^{1+\beta }\}\cup \{b_{\xi }:\xi <\omega
+^{1+\beta }\}\subseteq K^{1+\beta }\times K^{1+\beta }\text{.}
+\label{eq:afs-S-beta-definition}
+\end{equation}The closure points of the second family lie on the diagonal, so $S^{1+\beta
+} $ is a \emph{closed} subspace of $K^{1+\beta }\times K^{1+\beta }$. Let $p_{0},p_{1}:S^{1+\beta }\rightarrow K^{1+\beta }$ be the coordinate
+projections and put 
+\begin{equation}
+\mathcal{H}^{1+\beta }=\left\{ f_{0}\circ p_{0}+f_{1}\circ
+p_{1}:f_{0},f_{1}\in C^{1+\beta }\right\} \subseteq C(S^{1+\beta },\mathbb{R}).  \label{eq:afs-H-beta-definition}
+\end{equation}Define also\begin{equation}
+\mathcal{H}_{\mathbb{T}}^{1+\beta }=\{(u_{0}\circ p_{0})\overline{(u_{1}\circ p_{1})}:u_{0},u_{1}\in C(K^{1+\beta },\mathbb{T})\}\subseteq
+C(S^{1+\beta },\mathbb{T}).
+\end{equation}Here $c_{0}^{1+\beta }=c_{0}(\omega ^{1+\beta },\mathbb{R})$. Set $C_{S}^{1+\beta }:=C\left( S^{1+\beta },\mathbb{R}\right) $. Define the
+linear map\begin{equation*}
+\delta ^{1+\beta }:C_{S}^{1+\beta }\rightarrow c_{0}^{1+\beta }\text{,}\qquad h\mapsto \delta ^{1+\beta }h
+\end{equation*}defined by 
+\begin{equation}
+(\delta ^{1+\beta }h)(\xi )=h(b_{\xi })-h(a_{\xi })\text{.}
+\label{eq:afs-Delta-beta-definition}
+\end{equation}Define also the linear map 
+\begin{equation*}
+\theta ^{1+\beta }:c_{0}^{1+\beta }\longrightarrow C_{S}^{1+\beta }\text{,}\qquad d\mapsto \theta ^{1+\beta }d
+\end{equation*}by setting, for $d\in c_{0}^{1+\beta }$, $\xi \in K^{1+\beta }$, and $\eta
+<\omega ^{1+\beta }$:\begin{equation*}
+(\theta ^{1+\beta }d)(a_{\xi })=0\text{,}\quad (\theta ^{1+\beta }d)(b_{\eta
+})=d(\eta )\text{.}
+\end{equation*}
+\end{definition}
+To see that $\theta ^{1+\beta }d$ is a continuous function, consider a
+convergent net of off-diagonal points. Its indices eventually leave every
+finite subset of $\omega ^{1+\beta }$, and hence the corresponding values of 
+$d$ tend to zero. The limiting point is diagonal, where $\theta ^{1+\beta }d$
+is zero. Moreover, 
+\begin{equation*}
+\Vert \theta ^{1+\beta }d\Vert _{\infty }=\Vert d\Vert _{\infty },\qquad
+\delta ^{1+\beta }\theta ^{1+\beta }=\mathrm{id}.
+\end{equation*}This shows that $\delta ^{1+\beta }:C_{S}^{1+\beta }\rightarrow
+c_{0}^{1+\beta }$ is a split epimorphism.
+
+\begin{proposition}[{\cite[Proposition~7.13]{LupiniFell2026}}]\label{prop:afs-ordinal-incidence-range}
+\uses{def:afs-ordinal-incidence}
+ Let $\beta $ be a countable ordinal, with the notation of
+Definition~\ref{def:afs-ordinal-incidence}. Then:
+
+\begin{enumerate}
+\item $\mathcal{H}^{1+\beta }=(\delta ^{1+\beta })^{-1}\left( \Delta
+_{\infty }^{1+\beta }\right) $;
+
+\item every finitely supported continuous real-valued function on $S^{1+\beta }$ belongs to $\mathcal{H}^{1+\beta }$;
+
+\item $\mathcal{H}^{1+\beta }$ is dense in $C_{S}^{1+\beta }$;
+
+\item $\mathcal{H}^{1+\beta }$ is $\boldsymbol{\Pi }_{1+\beta +2}^{0}$ and
+not $\boldsymbol{\Sigma }_{1+\beta +2}^{0}$ in $C(S^{1+\beta },\mathbb{R})$;
+
+\item the quotient $C_{S}^{1+\beta }/\mathcal{H}^{1+\beta }$ is a phantom
+Banach space of phantom length (and Borel length) $\beta +1$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{thm:afs-transfinite-summation}
+(1) We need to prove 
+\begin{equation}
+h\in \mathcal{H}^{1+\beta }\quad \Longleftrightarrow \quad \delta ^{1+\beta
+}h\in \Delta _{\infty }^{1+\beta }.  \label{eq:afs-H-beta-primitive-equivalence}
+\end{equation}If $h=F\circ p_{0}+G\circ p_{1}$, cancellation of the two values of $G$ at
+the right vertex $\xi $ gives 
+\begin{align*}
+\delta ^{1+\beta }h(\xi )& =F(\xi +1)+G(\xi )-F(\xi )-G(\xi ) \\
+& =D^{1+\beta }F(\xi ),
+\end{align*}which proves the forward implication. Conversely, suppose $\delta ^{1+\beta
+}h=D^{1+\beta }F$, and define 
+\begin{equation*}
+G(\xi )=h(a_{\xi })-F(\xi ).
+\end{equation*}The diagonal map $\xi \mapsto a_{\xi }$ is continuous, so $G$ belongs to $C^{1+\beta }$. At a diagonal point $a_{\xi }$ one has $h(a_{\xi })=F(\xi
+)+G(\xi )$ by definition. At an off-diagonal point, 
+\begin{align*}
+F(p_{0}(b_{\xi }))+G(p_{1}(b_{\xi }))& =F(\xi +1)+h(a_{\xi })-F(\xi ) \\
+& =h(a_{\xi })+\delta ^{1+\beta }h(\xi )=h(b_{\xi }).
+\end{align*}Thus $h=F\circ p_{0}+G\circ p_{1}$ on all of $S^{1+\beta }$, proving the
+reverse implication.
+
+(2) If $h$ is a finitely supported continuous function, then $\delta
+^{1+\beta }h$ is finitely supported and hence belongs to $\Delta _{\infty
+}^{1+\beta }$. The conclusion follows from (1).
+
+(3) Let $h\in C_{S}^{1+\beta }$ and $\varepsilon >0$, and put $d=\delta
+^{1+\beta }h$. By Theorem \ref{thm:afs-transfinite-summation}, choose $e\in
+\Delta _{\infty }^{1+\beta }$ such that $\lVert e-d\rVert _{\infty
+}<\varepsilon $. Then 
+\begin{equation*}
+h_{\varepsilon }:=h-\theta ^{1+\beta }(d)+\theta ^{1+\beta }(e)
+\end{equation*}belongs to $\mathcal{H}^{1+\beta }$ by (1), and $\lVert h_{\varepsilon
+}-h\rVert _{\infty }<\varepsilon $.
+
+(4) The map 
+\begin{equation*}
+h\longmapsto \left( h-\theta ^{1+\beta }\delta ^{1+\beta }h,\delta ^{1+\beta
+}h\right)
+\end{equation*}is a Banach-space isomorphism from $C_{S}^{1+\beta }$ onto $\ker (\delta
+^{1+\beta })\oplus c_{0}^{1+\beta }$, with inverse $(k,d)\mapsto k+\theta
+^{1+\beta }d$. By (1), it maps $\mathcal{H}^{1+\beta }$ onto $\ker (\delta
+^{1+\beta })\oplus \Delta _{\infty }^{1+\beta }$. Hence (4) follows from
+Theorem \ref{thm:afs-transfinite-summation}.
+
+(5) The same isomorphism induces an iso-airomorphism of spaces with a Banach
+cover 
+\begin{equation*}
+C_{S}^{1+\beta }/\mathcal{H}^{1+\beta }\cong c_{0}^{1+\beta }/\Delta
+_{\infty }^{1+\beta }.
+\end{equation*}The conclusion follows from Theorem \ref{thm:afs-transfinite-summation}.
+\end{proof}
+
+\begin{lemma}[{\cite[Lemma~7.14]{LupiniFell2026}}]\label{lem:afs-ordinal-incidence-circle}
+\uses{def:afs-ordinal-incidence}
+ Let $\beta $ be a countable ordinal, with the notation of
+Definition~\ref{def:afs-ordinal-incidence}. Then $\mathcal{H}_{\mathbb{T}}^{1+\beta }$ is $\boldsymbol{\Pi }_{1+\beta +2}^{0}$ and not $\boldsymbol{\Sigma }_{1+\beta +2}^{0}$ in $C(S^{1+\beta },\mathbb{T})$.
+\end{lemma}
+
+\begin{proof}
+\uses{prop:afs-ordinal-incidence-range}
+The ordinal compactum $K^{1+\beta }$ is zero-dimensional. Hence its square,
+and therefore the closed subspace $S^{1+\beta }$, is zero-dimensional as
+well. In particular, its first \v{C}ech cohomology vanishes: 
+\begin{equation*}
+\mathrm{H}^{1}(S^{1+\beta },\mathbb{Z})=0.
+\end{equation*}Consequently, every continuous circle-valued function on $S^{1+\beta }$ has
+a continuous logarithm, and we have a short exact sequence\begin{equation*}
+0\rightarrow C(S^{1+\beta },\mathbb{Z})\rightarrow C(S^{1+\beta },\mathbb{R})\overset{\exp }{\rightarrow }C(S^{1+\beta },\mathbb{T})\rightarrow 0
+\end{equation*}induced by the exponential map. It suffices to prove that\begin{equation*}
+\exp ^{-1}(\mathcal{H}_{\mathbb{T}}^{1+\beta })=\mathcal{H}^{1+\beta }\text{.}
+\end{equation*}The same applies to the ordinal interval $K^{1+\beta }$ itself, so every
+continuous circle-valued function on it has a continuous logarithm. Therefore\begin{equation*}
+\exp (\mathcal{H}^{1+\beta })=\mathcal{H}_{\mathbb{T}}^{1+\beta }\text{.}
+\end{equation*}Thus, it suffices to prove that\begin{equation*}
+C(S^{1+\beta },\mathbb{Z})\subseteq \mathcal{H}^{1+\beta }\text{.}
+\end{equation*}
+
+If $q\in C(S^{1+\beta },\mathbb{Z})$, then 
+\begin{equation*}
+\delta ^{1+\beta }q\in c_{0}(\omega ^{1+\beta },\mathbb{Z}).
+\end{equation*}Such an integer-valued $c_{0}$-function has finite support. Finitely
+supported increments belong to $c_{00}(\omega ^{1+\beta },\mathbb{R})\subseteq \Delta _{\infty }^{1+\beta }$, so \eqref{eq:afs-H-beta-primitive-equivalence} gives 
+\begin{equation*}
+C(S^{1+\beta },\mathbb{Z})\subseteq \mathcal{H}^{1+\beta }.
+\end{equation*}The exponential map is an open quotient homomorphism, and its kernel is the
+subgroup just shown to lie in $\mathcal{H}^{1+\beta }$. Moreover, it has
+local continuous logarithm sections: every $u\in C(S^{1+\beta },\mathbb{T})$
+has an open neighbourhood $U$ and a continuous map 
+\begin{equation*}
+\sigma _{U}:U\longrightarrow C(S^{1+\beta },\mathbb{R})
+\end{equation*}such that $\exp \circ \sigma _{U}=\mathrm{id}_{U}$. Since the function
+spaces are separable, choose a countable open cover $(U_{n})_{n}$ with such
+sections $\sigma _{n}$. The preimage identity above gives 
+\begin{equation*}
+\mathcal{H}_{\mathbb{T}}^{1+\beta }\cap U_{n}=\{u\in U_{n}:\sigma _{n}(u)\in 
+\mathcal{H}^{1+\beta }\}.
+\end{equation*}Proposition \ref{prop:afs-ordinal-incidence-range} therefore shows locally, and hence
+globally, that $\mathcal{H}_{\mathbb{T}}^{1+\beta }$ is $\boldsymbol{\Pi }_{1+\beta +2}^{0}$. Here we use that multiplicative Borel classes of level
+at least two are local with respect to countable open covers. Finally, if $\mathcal{H}_{\mathbb{T}}^{1+\beta }$ were $\boldsymbol{\Sigma }_{1+\beta
++2}^{0}$, its continuous preimage under $\exp $ would give the same bound
+for $\mathcal{H}^{1+\beta }$, contradicting Proposition \ref{prop:afs-ordinal-incidence-range}. This proves the asserted exact Borel class.
+\end{proof}
+
+\subsubsection{The algebras}\label{sec:afs-the-algebras}
+
+The analytic and topological parts of the construction are now complete. We
+take two copies of the ordinal compactum as the spectrum of the
+one-dimensional quotient and use the two coordinate projections of the
+incidence space as the attaching maps. The diagonal boundary-extension
+algebra then has the incidence range $\mathcal{H}^{1+\beta }$ as its
+derivation and automorphism obstruction. Tail density of the chosen sequence
+ensures that the primitive spectrum is exactly the intended boundary space,
+while the general results of Section~\ref{sec:afs-diagonal-boundary} provide the
+structural properties of the algebra.
+
+\begin{definition}[The ordinal incidence algebras {\cite[Section~7.7]{LupiniFell2026}}]\label{def:afs-ordinal-fell-algebras}
+\uses{def:afs-ordinal-incidence, def:afs-diagonal-boundary-extension}
+Let $\beta $ be a countable ordinal and retain the notation $K^{1+\beta
+}=[0,\omega ^{1+\beta }]$. Let $(K^{1+\beta })^{(0)}$ and $(K^{1+\beta
+})^{(1)}$ be two disjoint copies of $K^{1+\beta }$. For $x\in K^{1+\beta }$,
+let $x^{(0)}$ and $x^{(1)}$ denote its corresponding points in these two
+copies. Set 
+\begin{equation*}
+Y^{1+\beta }:=(K^{1+\beta })^{(0)}\sqcup (K^{1+\beta })^{(1)}.
+\end{equation*}Define $r_{0},r_{1}:S^{1+\beta }\rightarrow Y^{1+\beta }$ by 
+\begin{equation*}
+r_{0}(s)=p_{0}(s)^{(0)}\in (K^{1+\beta })^{(0)},\qquad
+r_{1}(s)=p_{1}(s)^{(1)}\in (K^{1+\beta })^{(1)}.
+\end{equation*}Choose a sequence $(s_{m})$ in $S^{1+\beta }$ every tail of which is dense
+in $S^{1+\beta }$, and set 
+\begin{equation}
+A_{1+\beta }=A(Y^{1+\beta },S^{1+\beta },r_{0},r_{1}).
+\label{eq:afs-A-alpha-definition}
+\end{equation}Equivalently, 
+\begin{equation*}
+A_{1+\beta }=\pi ^{1+\beta }(C(K^{1+\beta })\oplus C(K^{1+\beta }))+c_{0}(\mathbb{N},M_{2})\subseteq \ell ^{\infty }\left( \mathbb{N},M_{2}\right)
+\end{equation*}where 
+\begin{equation*}
+\pi ^{1+\beta }(F,G)_{m}=\begin{pmatrix}
+F(p_{0}(s_{m})) & 0 \\ 
+0 & G(p_{1}(s_{m}))\end{pmatrix}.
+\end{equation*}
+\end{definition}
+
+
+\begin{proposition}[The ordinal incidence algebras {\cite[Proposition~7.15]{LupiniFell2026}}]\label{prop:afs-ordinal-fell-algebras}
+\uses{def:afs-ordinal-fell-algebras, def:subhomogeneous, def:scattered-cstar, def:fell-algebra}
+Let $\beta $ be a countable ordinal.
+Consider the separable unital C*-algebra $A_{1+\beta }$ of
+Definition~\ref{def:afs-ordinal-fell-algebras}. Then:
+
+\begin{enumerate}
+\item $A_{1+\beta }$ satisfies Fell's condition;
+
+\item $A_{1+\beta }$ is $2$-subhomogeneous;
+
+\item $A_{1+\beta }$ is scattered.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+By definition, we have a \emph{split} extension\begin{equation*}
+0\longrightarrow c_{0}\left( \mathbb{N},M_{2}\right) \rightarrow A_{1+\beta
+}\rightarrow C(Y^{1+\beta })\rightarrow 0
+\end{equation*}with splitting map $\pi ^{1+\beta }$, where\begin{equation*}
+C(Y^{1+\beta })\cong C((K^{1+\beta })^{(0)})\oplus C((K^{1+\beta })^{(1)}).
+\end{equation*}Since $c_{0}\left( \mathbb{N},M_{2}\right) $ is $2$-homogeneous and $C(Y^{1+\beta })$ is $1$-homogeneous, it follows that $A_{1+\beta }$ is $2$-subhomogeneous.
+
+Moreover, $Y^{1+\beta }$ is countable and compact. Since $c_{0}(\mathbb{N},M_{2})$ is scattered, the general observation following \eqref{eq:afs-general-algebra} shows that $A_{1+\beta }$ is scattered.
+
+The ideal $c_{0}\left( \mathbb{N},M_{2}\right) $ corresponds to an open
+discrete subspace of $\mathrm{Prim}\left( A_{1+\beta }\right) $.\ Thus, it
+suffices to prove that every point in the complement is a Fell point. Define 
+$\chi _{0}\in C\left( Y^{1+\beta }\right) $ to be the characteristic
+function of $(K^{1+\beta })^{(0)}$, and $e_{0}:=\pi ^{1+\beta }\left( \chi
+_{0}\right) \in A_{1+\beta }$. Then $e_{0}\in A_{1+\beta }$ is a projection
+whose image has rank one in every coordinate representation and value
+one at every character in $(K^{1+\beta})^{(0)}$. The other copy
+$(K^{1+\beta})^{(1)}$ is closed in the primitive spectrum, and its
+complement is therefore an open neighbourhood on which $e_0$ has rank
+one everywhere. The analogous projection $e_1$ treats the other copy.
+This proves Fell's condition at all remaining points.
+\end{proof}
+
+\subsubsection{Automorphism length}\label{sec:afs-automorphism-length}
+
+For the ordinal-incidence algebras, the real boundary quotient
+identifies the first outer-derivation phantom space with the summation
+quotient. Its nontriviality justifies the initial shift in the derivation
+length. The unital comparison theorem then determines the automorphism
+length. The circle-valued boundary calculation gives the corresponding
+complexity description independently.
+
+\begin{theorem}[Lengths of the ordinal incidence algebras {\cite[Theorem~7.16]{LupiniFell2026}}]\label{thm:afs-ordinal-fell-lengths}
+\uses{def:afs-ordinal-fell-algebras, def:la-dynamical-length}
+ For every countable ordinal $\beta $, the algebra $A_{1+\beta }$ of Definition~\ref{def:afs-ordinal-fell-algebras} satisfies 
+\begin{equation*}
+\ell _{\operatorname{aut}}(A_{1+\beta })=\ell _{\operatorname{Aut}}(A_{1+\beta })=1+\beta +1.
+\end{equation*}
+\end{theorem}
+
+\begin{proof}
+\uses{prop:afs-ordinal-incidence-range, prop:afs-boundary-derivations, thm:afs-transfinite-summation, lem:afs-ordinal-incidence-circle, prop:afs-boundary-automorphisms, thm:la-der-equality}
+Proposition~\ref{prop:afs-ordinal-incidence-range} identifies the dense boundary
+quotient with the summation quotient by an iso-airomorphism. Together
+with Proposition~\ref{prop:afs-boundary-derivations}, this gives
+\[
+\mathrm{Ph}^1\mathrm{out}(A_{1+\beta})
+ \cong C(S^{1+\beta},\mathbb R)/\mathcal H^{1+\beta}
+ \cong\mathcal S^{1+\beta}.
+\]
+Theorem~\ref{thm:afs-transfinite-summation} gives this quotient phantom
+length $\beta+1$. In particular it is nonzero, so
+$\mathrm{out}(A_{1+\beta})\ne0$. The defining shift formula for
+derivation length therefore applies and yields
+\[
+\ell_{\mathrm{aut}}(A_{1+\beta})=1+(\beta+1)=1+\beta+1.
+\]
+This length is positive; hence
+Theorem~\ref{thm:la-der-equality} gives the same value for
+$\ell_{\mathrm{Aut}}(A_{1+\beta})$.
+Alternatively, Lemma~\ref{lem:afs-ordinal-incidence-circle} and
+Proposition~\ref{prop:afs-boundary-automorphisms} give the circle-valued
+description of the first outer-automorphism phantom quotient. Its exact
+integer complexity agrees with the preceding calculation; the shift
+is legitimate by the already established nonvanishing of
+$\mathrm{out}(A_{1+\beta})$.
+\end{proof}
+
+
+
+\subsubsection{Cartan lengths of the ordinal incidence algebras}\label{sec:afs-direct-cartan}
+
+The cohomological and relative automorphism lengths of the canonical Cartan pairs of
+Proposition~\ref{prop:afs-boundary-cartan-model} are computed directly from their
+two-point-orbit groupoids, with the continuous cocycle cohomology and the lengths
+of Definitions~\ref{def:la-cohomological-length},
+\ref{def:la-bounded-cohomological-length} and~\ref{def:la-dlc-relative-lengths}.
+
+\begin{lemma}[Cocycles as sequences {\cite[Section~8.1]{LupiniFell2026}}]\label{lem:afs-boundary-cocycle-sequences}
+\uses{prop:afs-boundary-cartan-model, def:afs-boundary-ranges, def:la-cohomological-length}
+Let $(Y,S,r_0,r_1,(s_m))$ be boundary data, and let $R$ be the Weyl groupoid of the
+canonical Cartan pair $(A(Y,S,r_0,r_1),D(Y,S,r_0,r_1))$, realised in
+Proposition~\ref{prop:afs-boundary-cartan-model} as an equivalence relation on
+$X=(\mathbb N\times\{0,1\})\sqcup Y$. Orient the nonunit arrow in the $m$th orbit
+from $(m,1)$ to $(m,0)$, and identify a cocycle with its values on these arrows. Then
+\begin{equation}
+Z^1(R;F)=F^{\mathbb N},\qquad
+Z^1_{\mathrm b}(R;\mathbb R)=\ell^\infty(\mathbb N,\mathbb R).
+\label{eq:afs-cartan-cocycle-sequences}
+\end{equation}
+for $F\in\{\mathbb R,\mathbb T\}$, with the product topology on the first space.
+Let $E_F:C(S,F)\to F^{\mathbb N}$ be evaluation along $(s_m)$, and put
+$c_0(\mathbb N,\mathbb T)=\{z:z_m\to1\}$.
+\begin{equation}
+\begin{split}
+B_{\mathbb R}:=B^1(R;\mathbb R)
+ &=E_{\mathbb R}(\mathcal H_{\mathbb R})+c_0(\mathbb N,\mathbb R),\\
+B_{\mathbb T}:=B^1(R;\mathbb T)
+ &=E_{\mathbb T}(\mathcal H_{\mathbb T})c_0(\mathbb N,\mathbb T).
+\end{split}
+\label{eq:afs-cartan-sequence-coboundaries}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Here the first space has the product topology. Indeed, a compact subset
+of $R$ meets only finitely many nonunit arrows, and every cocycle is zero
+(respectively one) on units and is determined on inverse arrows by its
+value on the chosen orientation.
+Restricting a function on $X$
+to $Y$ and subtracting, or dividing by, its diagonal extension gives
+This gives the inclusions from right to left. Conversely every null sequence in these formulas is a coboundary: assign
+its values to $(m,0)$ and zero, or one, to $(m,1)$ and to $Y$.
+\end{proof}
+
+
+\begin{lemma}[{\cite[Lemma~8.1]{LupiniFell2026}}]\label{lem:afs-boundary-cocycle-first-stage}
+\uses{lem:afs-boundary-cocycle-sequences}
+With the notation of Lemma~\ref{lem:afs-boundary-cocycle-sequences}, for either $F=\mathbb R$ or $F=\mathbb T$, let $W_F$ be the uniform closure
+of $B_F$, taken in $\ell^\infty(\mathbb N,\mathbb R)$ in the real case
+and in $\mathbb T^{\mathbb N}$ in the circle case. Then
+\[
+s_1^{B_F}(F^{\mathbb N})=W_F,
+\]
+with the uniform Polish topology on the right, and
+\[
+W_F/B_F\cong\overline{\mathcal H_F}/\mathcal H_F
+\]
+by iso-airomorphisms. For $F=\mathbb R$, the full algebraic bounded
+cohomology $\ell^\infty(\mathbb N,\mathbb R)/B_{\mathbb R}$ is nonzero.
+\end{lemma}
+
+\begin{proof}
+\uses{lem:cc-characterize-solecki}
+Use the usual distance on $\mathbb R$ and the chordal distance on
+$\mathbb T$, and let $d_\infty$ denote the uniform distance on sequences.
+Tail density gives
+\[
+\mathrm{dist}_{d_\infty}(E_F(h),c_0(\mathbb N,F))
+=\sup_{s\in S}d_F(h(s),0_F),
+\]
+where $0_{\mathbb T}=1$. Thus
+$E_F(C(S,F))c_0(\mathbb N,F)$, written additively in the real case, is a
+closed separable group in the uniform metric. Every element has a unique
+boundary value $h$, and the map taking this boundary value is a continuous
+homomorphism with continuous section $E_F$ and kernel $c_0(\mathbb N,F)$.
+Consequently
+\[
+W_F=E_F(\overline{\mathcal H_F})c_0(\mathbb N,F).
+\]
+The same boundary map and section give the asserted iso-airomorphisms.
+Equivalently, they identify this covered pair with the product of
+$(\overline{\mathcal H_F},\mathcal H_F)$ and
+$(c_0(\mathbb N,F),c_0(\mathbb N,F))$.
+
+We verify the first-stage assertion using Lemma~\ref{lem:cc-characterize-solecki}.
+Choose a countable uniformly dense set $(w_j)$ in $W_F$. As a subset of
+the product group, $W_F$ has the description
+\[
+W_F=\bigcap_{k\geq1}\bigcup_j\bigcap_m
+\{z:d_F(z_m,(w_j)_m)\leq1/k\}.
+\]
+Completeness in the uniform metric justifies the reverse inclusion, so
+$W_F$ is $\boldsymbol\Pi^0_3$ in $F^{\mathbb N}$.
+Also $B_F$ is uniformly dense in $W_F$.
+
+Let $V$ be an identity neighbourhood in the quotient Polish topology of
+$B_F$. Its preimage under the coboundary map from $C(X,F)$ contains a
+sufficiently small uniform identity neighbourhood. Every sufficiently
+small finitely supported real sequence is the coboundary of a function
+with values $a_m/2$ and $-a_m/2$ on the two points of the $m$th orbit and
+zero elsewhere. For circle coefficients use small arguments and the
+values $e^{it_m/2}$ and $e^{-it_m/2}$. The norms of these implementing
+functions are bounded independently of the finite support.
+Truncation therefore shows that the product closure of $V$ contains a
+uniform identity neighbourhood of $W_F$. All hypotheses of
+Lemma~\ref{lem:cc-characterize-solecki} hold.
+
+Finally, $B_{\mathbb R}$ is the continuous image of the separable Banach
+space $C(X,\mathbb R)$ in the uniform norm, whereas
+$\ell^\infty(\mathbb N,\mathbb R)$ is not separable. They cannot be equal.
+\end{proof}
+
+\begin{corollary}[Cartan refinement {\cite[Corollary~8.2]{LupiniFell2026}}]\label{cor:afs-ordinal-fell-cartan}
+\uses{def:afs-ordinal-fell-algebras, prop:afs-length-one-fell, def:la-dlc-dynamical-length, def:la-cohomological-length, def:la-afs-spectra}
+Let $\beta$ be a countable ordinal. Let $A_\beta$ be the algebra $A_0$ of
+Proposition~\ref{prop:afs-length-one-fell} if $\beta=0$, and the algebra $A_{1+\gamma}$
+of Definition~\ref{def:afs-ordinal-fell-algebras} if $\beta=1+\gamma$ with $\gamma$
+countable. Let $D_\beta=A_\beta\cap\ell^\infty(\mathbb N,D_2)$ be its canonical Cartan
+subalgebra, with Weyl groupoid $R_\beta$. Then
+\[
+\ell(A_\beta,D_\beta)=\Delta_5(\beta+1)\qquad\text{and}\qquad
+\ell^1(R_\beta;\mathbb R)=\beta+1.
+\]
+\end{corollary}
+
+\begin{proof}
+\uses{prop:afs-boundary-cartan-model, lem:afs-boundary-cocycle-sequences, lem:afs-boundary-cocycle-first-stage, prop:afs-ordinal-incidence-range, thm:afs-transfinite-summation, lem:afs-ordinal-incidence-circle, thm:afs-ordinal-fell-lengths, prop:afs-length-one-fell, lem:dal-compare-phantom, lem:cc-characterize-solecki, thm:dal-lupini-complexity, def:la-phantom-length}
+Proposition~\ref{prop:afs-boundary-cartan-model} supplies the Cartan pair and its
+groupoid. Write $\ell(A_\beta,D_\beta)=(\rho,\tau,d,p,q)$.
+For the base example $A_0$, formula~\eqref{eq:afs-cartan-sequence-coboundaries}
+identifies $B_F=W_F$ with the convergent sequences in $F$. This set is
+$\boldsymbol\Pi^0_3$-complete in $F^{\mathbb N}$. For completeness, take
+the $\boldsymbol\Pi^0_3$-complete set of binary matrices all of whose rows
+are eventually zero (equivalently, use the eventual-one test in the proof
+of \cite[Theorem~8.5.2]{Gao2009}). Enumerate the pairs $(i,j)$,
+and interleave zeros with the sequence $2^{-i}x(i,j)$, where $i\geq1$.
+The resulting real sequence converges exactly when every row is
+eventually zero. Exponentiating it by $t\mapsto e^{it}$ gives the same
+reduction for circle-valued convergence. Thus neither convergence set is
+$\boldsymbol\Sigma^0_3$. Lemma~\ref{lem:afs-boundary-cocycle-first-stage} and the
+definition of phantom length (Definition~\ref{def:la-phantom-length}) give
+\begin{equation}
+\ell^1(R_0;\mathbb R)=\ell^1(R_0;\mathbb T)
+=\ell^1_{\mathrm b}(R_0;\mathbb R)=1.
+\label{eq:afs-cartan-base-cohomology}
+\end{equation}
+
+Now use the ordinal-incidence example $A_{1+\gamma}$, with $\gamma$
+countable. Proposition~\ref{prop:afs-ordinal-incidence-range} and
+Theorem~\ref{thm:afs-transfinite-summation} identify the real boundary quotient
+with $\mathcal S^{1+\gamma}$, of phantom length $\gamma+1$.
+More precisely, in its Solecki subgroup of index $\gamma$ the denominator
+is $\boldsymbol\Pi^0_3$ and not $\boldsymbol\Sigma^0_3$, and the next
+Solecki subgroup is the denominator itself. These assertions transfer
+through the split product descriptions in the proof of
+Proposition~\ref{prop:afs-ordinal-incidence-range} and
+Lemma~\ref{lem:afs-boundary-cocycle-first-stage}: for a covered pair $(V,N)$ and a
+Polish group $L$, the Solecki subgroups of $(V\times L,N\times L)$ are
+$s_\eta^N(V)\times L$. This follows at successors from
+Lemma~\ref{lem:cc-characterize-solecki} and at limits by intersection. Projection and
+the section $v\mapsto(v,1)$ also preserve the stated sharp pointclass.
+
+The circle boundary has the same terminal description. Here is the
+needed justification, including the topology. The proof of
+Lemma~\ref{lem:afs-ordinal-incidence-circle} gives the surjective covering homomorphism
+\[
+\exp:C(S^{1+\gamma},\mathbb R)\longrightarrow
+C(S^{1+\gamma},\mathbb T),\qquad \exp(h)=e^{2\pi i h},
+\]
+with discrete kernel $C(S^{1+\gamma},\mathbb Z)$ contained in
+$\mathcal H^{1+\gamma}$ and with
+$\exp^{-1}(\mathcal H_{\mathbb T}^{1+\gamma})=\mathcal H^{1+\gamma}$.
+For every $\eta$, minimality of the Solecki subgroups gives
+\begin{equation}
+\exp^{-1}\bigl(s_\eta^{\mathcal H_{\mathbb T}^{1+\gamma}}
+ (C(S^{1+\gamma},\mathbb T))\bigr)
+=s_\eta^{\mathcal H^{1+\gamma}}(C(S^{1+\gamma},\mathbb R)).
+\label{eq:afs-cartan-exponential-tower}
+\end{equation}
+Indeed, continuous preimages preserve the defining multiplicative
+pointclass. In the other direction, every real Solecki subgroup contains
+the kernel, and its image has the same pointclass, as can be checked on
+a countable cover by continuous logarithm sections. Its image is Polishable
+with the quotient topology, so it is an admissible subgroup in the same
+minimality characterisation. This proves both inclusions.
+The restricted maps between the intrinsic Polish groups are continuous
+open surjections by automatic continuity and the open mapping theorem;
+their kernels remain discrete. They therefore have local continuous
+sections. In particular, at the terminal stage a
+$\boldsymbol\Sigma^0_3$ bound on either side would give one on the other,
+and the $\boldsymbol\Pi^0_3$ upper bound transfers as well.
+This proves the circle terminal assertion.
+
+For both coefficients, the first-stage computation and the recursive
+definition of the Solecki filtration give
+\[
+s_{1+\eta}^{B_F}(F^{\mathbb N})=s_\eta^{B_F}(W_F).
+\]
+At limit indices this identity follows by taking the cofinal intersections;
+all groups carry their intrinsic Polish topologies. It follows that $B_F$
+is $\boldsymbol\Pi^0_3$ and not $\boldsymbol\Sigma^0_3$ in
+$s_{1+\gamma}^{B_F}(F^{\mathbb N})$, and
+$s_{1+\gamma+1}^{B_F}(F^{\mathbb N})=B_F$.
+The multiplicative case (2a) of the rank--complexity theorem
+(Theorem~\ref{thm:dal-lupini-complexity})
+therefore yields
+\[
+\ell^1(R_{1+\gamma};\mathbb R)
+=\ell^1(R_{1+\gamma};\mathbb T)=1+\gamma+1.
+\]
+The bounded normalisation, Lemma~\ref{lem:afs-boundary-cocycle-first-stage}, and the real
+boundary quotient calculation give
+$\ell^1_{\mathrm b}(R_{1+\gamma};\mathbb R)=1+\gamma+1$ as well.
+Thus all three
+cohomological lengths of $R_\beta$ equal $\beta+1$.
+
+For $z\in\mathbb T^{\mathbb N}$ define $\alpha_z$ on $A$ by conjugating
+the $m$th matrix by $\mathrm{diag}(z_m,1)$. This fixes $D$ pointwise and
+preserves $A$, since its off-diagonal entries belong to $c_0$.
+The homomorphism $z\mapsto\alpha_z$ is continuous from the product topology
+to the point-norm topology: finitely many coordinates control a finite
+part of an off-diagonal null sequence, and the remaining tail is uniformly
+small. If $\alpha_z=\mathrm{Ad}(u)$ for a unitary $u\in A$, then pointwise
+fixation of $D$ gives $u\in D'\cap A=D$. Formula
+\eqref{eq:afs-cartan-sequence-coboundaries} consequently gives
+\[
+\alpha_z\in\mathrm{Inn}(A|D)\quad\Longleftrightarrow\quad z\in B_{\mathbb T}.
+\]
+There are therefore injective Borel-definable homomorphisms
+\[
+\mathbb T^{\mathbb N}/B_{\mathbb T}
+\longrightarrow\mathrm{Aut}(A|D)/\mathrm{Inn}(A|D)
+\longrightarrow\mathrm{Aut}(A)/\mathrm{Inn}(A).
+\]
+The second is induced by inclusion and is injective by the definition of
+$\mathrm{Inn}(A|D)$. Lemma~\ref{lem:dal-compare-phantom}(2), applied to Borel lifts of these
+homomorphisms, gives
+\[
+\ell^1(R;\mathbb T)\leq\ell_{\mathrm{Aut}}(A|D)
+\leq\ell_{\mathrm{Aut}}(A).
+\]
+For our examples both outer terms are $\beta+1$, so the middle term is
+$\beta+1$ as well.
+
+This gives $\rho=\tau=\ell^1(R_\beta;\mathbb R)=\beta+1$ and $p=\beta+1$.
+Finally, Proposition~\ref{prop:afs-length-one-fell} and
+Theorem~\ref{thm:afs-ordinal-fell-lengths} give $d=q=\beta+1$.
+\end{proof}
+
 \subsection{Known realisations and the spectrum formulas}
 \label{sec:afs-realizations}
 
@@ -1099,13 +3047,16 @@ Let $D_2\subseteq M_2$ be the diagonal algebra and set
 \[
  D_{s,t}=A_{s,t}\cap\left(C(K)\oplus\prod_nD_2\right).
 \]
-By \cite[Proposition~6.1]{LupiniFell2026}, $(A_{s,t},D_{s,t})$ is a Cartan pair
-with principal amenable equivalence-relation groupoid. Its first
-bounded-real residual is canonically isomorphic to $\overline{N}/N$, where
-$N=\partial C(K,\mathbb R)$ and the closure is uniform on $E$, by
-\cite[Lemma~8.1 and equations~(50)--(51)]{LupiniFell2026}.
-The first outer-derivation residual is identified with this quotient by
-\cite[Proposition~6.2]{LupiniFell2026}. These identifications have continuous
+The map $(f,(a_n))\mapsto(a_n)$ identifies $A_{s,t}$ with the diagonal boundary
+extension $A(K,E,s,t)$ of Definition~\ref{def:afs-diagonal-boundary-extension}, and
+$D_{s,t}$ with $D(K,E,s,t)$; it is injective because $\|f\|_\infty=\limsup_n\|a_n\|$
+by tail density. By Proposition~\ref{prop:afs-boundary-cartan-model},
+$(A_{s,t},D_{s,t})$ is a Cartan pair with principal amenable equivalence-relation
+groupoid. Its first bounded-real residual is canonically isomorphic to
+$\overline{N}/N$, where $N=\partial C(K,\mathbb R)$ and the closure is uniform on $E$,
+by Lemmas~\ref{lem:afs-boundary-cocycle-sequences}
+and~\ref{lem:afs-boundary-cocycle-first-stage}. The first outer-derivation residual
+is identified with this quotient by Proposition~\ref{prop:afs-boundary-derivations}. These identifications have continuous
 linear lifts respecting the intrinsic quotient topologies and the
 uniform completions.
 
@@ -1229,12 +3180,12 @@ The equalities hold on the scale.
 \end{proposition}
 
 \begin{proof}
-\uses{lem:afs-scalarcompact, lem:afs-boundaryaf}
+\uses{lem:afs-scalarcompact, lem:afs-boundaryaf, prop:afs-boundary-derivations}
 Apply Lemma~\ref{lem:afs-scalarcompact}. Both coordinate projections of
 $F$ onto $K$ are surjective, since $\Delta_K\subseteq F$.
 Choose $(e_n)$ dense in every tail of $F$ and form the boundary
 algebra $B=A_{s,t}$ in \eqref{eq:afs-boundaryalgebra}. The boundary
-derivation calculation of \cite[Proposition~6.2]{LupiniFell2026} gives
+derivation calculation of Proposition~\ref{prop:afs-boundary-derivations} gives
 \[
  \mathrm{Ph}^1\operatorname{out}(B)\cong P_F/N_F.
 \]
@@ -1391,7 +3342,7 @@ In particular it is preliminary and liminary.
 \end{proposition}
 
 \begin{proof}
-\uses{lem:afs-boundaryaf, lem:afs-polarized-incidence}
+\uses{lem:afs-boundaryaf, lem:afs-polarized-incidence, prop:afs-boundary-derivations}
 Choose $(e_n)$ in $F$ dense in every tail and form the boundary algebra
 \eqref{eq:afs-boundaryalgebra} for $\widetilde K$ and the polarized endpoint
 maps. Lemma~\ref{lem:afs-boundaryaf} proves the AF assertion. The construction
@@ -1410,7 +3361,7 @@ cover the primitive ideal space. Thus every irreducible representation
 has a neighbourhood on which one fixed positive element is represented
 as a rank-one projection. This is Fell's condition.
 
-The boundary residual calculation of \cite[Proposition~6.2]{LupiniFell2026},
+The boundary residual calculation of Proposition~\ref{prop:afs-boundary-derivations},
 together with Lemma~\ref{lem:afs-polarized-incidence}, identifies the first
 outer-derivation residual with $P/N$ by continuous linear lifts. To
 apply the shifted definition, observe that for each $t\in\ell^\infty$
@@ -1868,14 +3819,26 @@ scattered $2$-subhomogeneous AF Fell algebra with $d=q=\beta+1$.
 \end{proposition}
 
 \begin{proof}
-The complete scattered-spectrum statement is
-\cite[Theorem~1.1]{LupiniScattered2026}. Its realisation input is
-\cite[Theorem~1.1]{LupiniFell2026}; the canonical Cartan realisation is
-\cite[Corollary~8.2]{LupiniFell2026}, with the auxiliary ordinary-real coordinate
-omitted. The values in that corollary are successor ordinals, so no
-fractional convention is involved. See also
-\cite[Theorem~1.2]{LupiniScattered2026} for the corresponding constant Cartan
-quintuples.
+\uses{prop:afs-length-one-fell, prop:afs-ordinal-fell-algebras, thm:afs-ordinal-fell-lengths, lem:afs-boundaryaf, def:afs-diagonal-boundary-extension, def:afs-ordinal-fell-algebras}
+The following argument is from \cite[Theorem~1.1]{LupiniFell2026}. For $\beta =0$,
+the algebra $A_{0}$ of Proposition~\ref{prop:afs-length-one-fell} is separable,
+unital, $2$-subhomogeneous, scattered and a Fell algebra, with
+$d(A_0)=q(A_0)=1$. Now let $\beta >0$ be countable, and choose a countable ordinal
+$\gamma $ such that $\beta =1+\gamma $: if $\beta $ is finite, take its
+predecessor, while if $\beta $ is infinite, take $\gamma =\beta $. The algebra
+$A_{1+\gamma }$ of Definition~\ref{def:afs-ordinal-fell-algebras} is separable,
+unital, $2$-subhomogeneous, scattered, and satisfies Fell's condition by
+Proposition~\ref{prop:afs-ordinal-fell-algebras}, and
+Theorem~\ref{thm:afs-ordinal-fell-lengths} gives
+\begin{equation*}
+d(A_{1+\gamma })=\ell _{\mathrm{aut}}(A_{1+\gamma })=\ell _{\mathrm{Aut}}(A_{1+\gamma
+})=q(A_{1+\gamma })=1+\gamma +1=\beta +1.
+\end{equation*}
+In both cases the algebra is a diagonal boundary extension
+$A(Y,S,r_0,r_1)$ with $Y$ countable and compact, hence zero-dimensional. By
+Definition~\ref{def:afs-diagonal-boundary-extension} it is the algebra $A_{s,t}$
+of the compact incidence system $(Y,S,r_0,r_1)$, which is AF by
+Lemma~\ref{lem:afs-boundaryaf}.
 \end{proof}
 \begin{corollary}[Successor Cartan realisations {\cite[Proposition~7.1]{LupiniScattered2026}}]\label{cor:afs-scattered-successor-pairs}
 \uses{def:la-afs-spectra, def:standard-af-diagonal}
@@ -1957,7 +3920,7 @@ the two zero-derivation values and the equality of positive values; the exclusio
 on the scale and the exclusion of the lower fractional values over successor bases
 (Theorem~\ref{thm:la-dlc-successor-exclusion}) leave $V_{\mathsf{AF}}$. The successor
 ordinals are realised by the scattered $2$-subhomogeneous Fell AF algebras of
-\cite[Theorem~1.1 and Corollary~8.2]{LupiniFell2026}, the fractional values by
+Proposition~\ref{prop:afs-realize} and Corollary~\ref{cor:afs-ordinal-fell-cartan}, the fractional values by
 Theorem~\ref{thm:la-afs-realizations}, and the low values by matrix algebras, the
 CAR algebra and the unitisation of $c_0(\mathbb{N},M_2)$ with their standard
 diagonals. For C*-diagonals of the nuclear algebra $A$ one has $\rho=d$, which
@@ -2981,7 +4944,7 @@ $\ell_{\mathrm{Ph}}\bigl(Z/N_\beta(B)\bigr)=\sigma+\tfrac12+\varepsilon$.
 \end{proposition}
 
 \begin{proof}
-\uses{lem:afs-suc-lem-dense, prop:afs-suc-prop-stages, lem:afs-suc-lem-endpoint, lem:afs-fsigmatest, lem:afs-suc-lem-completion, prop:afs-successortest, lem:afs-suc-lem-scalar, prop:afs-limittest}
+\uses{lem:afs-suc-lem-dense, prop:afs-suc-prop-stages, lem:afs-suc-lem-endpoint, lem:afs-fsigmatest, lem:afs-suc-lem-completion, prop:afs-successortest, lem:afs-suc-lem-scalar, prop:afs-limittest, thm:afs-transfinite-summation}
 By Lemma~\ref{lem:afs-suc-lem-dense}, $N$ is dense in $Z$, so $Z$ is the
 uniform closure $P$ of $N$ and $\mathsf H_0=Z$; all Solecki stages below are
 computed in this ambient space. By
@@ -3001,7 +4964,7 @@ $\sigma+\tfrac12-\varepsilon$ if $N\in\boldsymbol\Sigma^0_{1+\sigma+1}(Z)$ and
 $\sigma+\tfrac12$ otherwise.
 
 We exclude the first alternative. Pick $u\in B$, $u\ne0$. By
-\cite[Theorem~7.12(2)]{LupiniFell2026} the scalar range $\Delta_\infty(L)$ is
+Theorem~\ref{thm:afs-transfinite-summation}(2) the scalar range $\Delta_\infty(L)$ is
 $\boldsymbol\Pi^0_{1+\gamma+2}$ and not $\boldsymbol\Sigma^0_{1+\gamma+2}$ in
 $c_0(\Omega,\mathbb R)$. This conclusion uses the companion's separate
 terminal hardness argument: a continuous convergent-series reduction
@@ -3403,7 +5366,7 @@ $\mu+\tfrac12+\varepsilon$.
 \end{corollary}
 
 \begin{proof}
-\uses{prop:afs-suc-prop-bases, thm:afs-suc-thm-successor-halves, lem:afs-boundaryaf, prop:afs-inputs, cor:afs-direct-incidence-fell}
+\uses{prop:afs-suc-prop-bases, thm:afs-suc-thm-successor-halves, lem:afs-boundaryaf, prop:afs-inputs, cor:afs-direct-incidence-fell, prop:afs-boundary-cartan-model, lem:afs-boundary-cocycle-sequences, lem:afs-boundary-cocycle-first-stage}
 Choose a compact metrizable zero-dimensional incidence system
 $(K',\mathcal E',s',t')$, with $N'=\partial C(K',\mathbb R)$ and
 $P'=\overline{N'}^{\,\|\cdot\|_\infty}$, as follows. If $\mu=1$, take one
@@ -3436,11 +5399,11 @@ it is a subalgebra of $C(K')\oplus\prod_nM_2$. Since $K'$ is compact
 metrizable and zero-dimensional, $A$ is AF by
 Lemma~\ref{lem:afs-boundaryaf}, and the finite-dimensional subalgebras
 constructed there may be taken with the coordinate diagonals, so
-$(A,D)$ is a standard AF pair; by
-\cite[Proposition~6.1]{LupiniFell2026} it is a Cartan pair with principal
+$(A,D)$ is a standard AF pair; by Proposition~\ref{prop:afs-boundary-cartan-model} it is a Cartan pair with principal
 amenable equivalence-relation groupoid $G$, hence a C*-diagonal.
 Its first bounded-real residual is canonically isomorphic to $P'/N'$
-as a Polish cover by \cite[Lemma~8.1 and equations~(50)--(51)]{LupiniFell2026}.
+as a Polish cover by Lemmas~\ref{lem:afs-boundary-cocycle-sequences}
+and~\ref{lem:afs-boundary-cocycle-first-stage}.
 
 In either case $\ell_{\mathrm{Ph}}(P'/N')=x>0$, so
 $N'\ne P'$ and hence $Z^1_b(G,\mathbb R)\ne B^1(G,\mathbb R)$; by the
@@ -4371,7 +6334,7 @@ Since $K^\sharp$ and $K$ are compact metrizable and zero-dimensional,
 Lemma~\ref{lem:afs-boundaryaf} shows that $A^\sharp$ and $A_\lambda$ are
 AF. The finite-dimensional presentations in
 Lemma~\ref{lem:afs-boundaryaf} also show that $D^\sharp$ and $D_\lambda$
-are standard AF diagonals. By \cite[Proposition~6.1]{LupiniFell2026}, each pair
+are standard AF diagonals. By Proposition~\ref{prop:afs-boundary-cartan-model}, each pair
 has principal amenable equivalence-relation groupoid. The Cartan and
 standard-diagonal properties can also be checked directly.
 Entrywise diagonal expectation is a faithful conditional expectation
@@ -4382,7 +6345,8 @@ coordinatewise; and the finite-dimensional presentation used in
 Lemma~\ref{lem:afs-boundaryaf} restricts to the standard diagonals at each
 stage.
 
-By \cite[Lemma~8.1 and equations~(50)--(51)]{LupiniFell2026}, the first bounded-real residual of
+By Lemmas~\ref{lem:afs-boundary-cocycle-sequences}
+and~\ref{lem:afs-boundary-cocycle-first-stage}, the first bounded-real residual of
 the Weyl groupoid $G^\sharp$ of $(A^\sharp,D^\sharp)$ is canonically
 isomorphic to
 $\overline{\partial_{s^\sharp,t^\sharp}C(K^\sharp,\mathbb R)}/
@@ -4471,8 +6435,8 @@ uniform closure $P$ in $C(E,\mathbb{R})$. Choosing a sequence $(e_n)$ that is
 dense in every tail of $E$, one forms the boundary algebra of the pairs
 $(f,(a_n))\in C(K)\oplus\prod_nM_2$ for which $a_n$ is asymptotically the diagonal
 matrix with entries $f(s(e_n))$ and $f(t(e_n))$; with its diagonal it is a Cartan
-pair whose first derivation residual is $P/N$ \cite[Propositions~6.1
-and~6.2]{LupiniFell2026}. When $K$ is zero-dimensional the algebra is AF and
+pair whose first derivation residual is $P/N$ (Propositions~\ref{prop:afs-boundary-cartan-model}
+and~\ref{prop:afs-boundary-derivations}). When $K$ is zero-dimensional the algebra is AF and
 $2$-subhomogeneous, and its diagonal is a standard AF diagonal. Over a nonzero
 successor base the preprint suspends a zero-dimensional incidence system along an
 ordinal interval $[0,\omega^\beta]$ and computes every canonical Solecki stage of

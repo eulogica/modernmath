@@ -14,8 +14,12 @@ further restrictions in the additive and difference classes
 (Theorems 1.1–1.3 of {cite}`BDP2000`). This section records these restrictions and
 the classification of the ranges in Lupini's paper
 {cite}`LupiniPolishSubgroupsArXiv2026`, in the notation of
-{prf:ref}`def-cc-fractional-classes`. The paper, in its second arXiv version, has not
-been refereed; its results are proved here by its arguments.
+{prf:ref}`def-cc-fractional-classes`. The description of the definable linear
+maps between quotients by Banach subspaces, and of the first half-step of their
+Solecki filtration ([](#sec-cc-banach-cover)), is from a preprint of
+LogicArtificialis posted on Zenodo {cite}`LupiniFell2026`. The paper, in its second
+arXiv version, and the preprint have not been refereed; their results are proved
+here by their arguments.
 
 :::{prf:definition} Fréchet and Banach subspaces
 :label: def-cc-frechet-banach
@@ -355,6 +359,593 @@ By {prf:ref}`thm-cc-characterize-solecki` we have that $X=s_{\lambda }^{X}\left(
 V\right)$ is a Banach space. Thus, by {prf:ref}`prop-cc-banachable-limit` we have that $X$ has Solecki rank $\beta$
 for some $\beta <\lambda$, and hence $X$ is $\boldsymbol{\Pi }_{1+\beta
 +1}^{0}$ by {prf:ref}`thm-cc-characterize-solecki` again.
+:::
+
+(sec-cc-banach-cover)=
+## Spaces with a Banach cover
+
+The quotient of a separable Banach space by a Banach subspace is a group with a
+Polish cover whose two groups are Banach spaces. The linear maps between such
+quotients that are definable in the sense of the left heart of the category of
+Banach spaces {cite}`Lupini2024Heart` are described below by lifts that are linear
+up to a bounded defect, and the first half-step of the Solecki filtration by the
+closed multiples of the unit ball of the subspace. The results of this subsection
+are from a preprint of LogicArtificialis posted on Zenodo {cite}`LupiniFell2026`,
+which has not been refereed; they are proved here by its arguments.
+
+:::{prf:definition} Spaces with a Banach cover, Definition 3.1 of {cite}`LupiniFell2026`
+:label: def-cc-banach-cover
+
+A *space with a Banach cover* is a formal quotient $X/N$ of a separable
+Banach space $X$ by a Banach subspace $N$ of $X$
+({prf:ref}`def-cc-frechet-banach`), endowed with a separable Banach norm for
+which the inclusion $N\rightarrow X$ is continuous. It is the particular case of
+a module with a $\mathcal B$-cover in which $\mathcal B$ is the class of separable
+(real or complex) Banach spaces {cite}`Lupini2024Heart`. For a linear map
+$T:X/N\rightarrow Y/M$ between spaces with a Banach cover, its *lifted graph*
+is
+
+$$
+\widehat{\Gamma }(T):=\{(x,y)\in X\oplus _{1}Y:T(x+N)=y+M\},
+$$ (eq-cc-lifted-graph)
+
+an algebraic linear subspace of the $\ell _{1}$-sum $X\oplus _{1}Y$ containing
+$N\oplus _{1}M$. A function $t:X\rightarrow Y$ is a *lift* of $T$ if
+$t(x)+M=T(x+N)$ for every $x\in X$, and it is *homogeneous* if
+$t(\lambda x)=\lambda t(x)$ for all scalars $\lambda$.
+:::
+
+:::{prf:definition} Banach-definable maps, Definition 3.2 of {cite}`LupiniFell2026`
+:label: def-cc-banach-definable
+
+A linear map $T:X/N\rightarrow Y/M$ between spaces
+with a Banach cover is:
+
+- *Banach-definable* if $\widehat{\Gamma }(T)$ is a Banach subspace
+  of $X\oplus _{1}Y$, i.e., it admits a separable Banach norm that renders the
+  inclusion $\widehat{\Gamma }(T)\rightarrow X\oplus _{1}Y$ continuous;
+- an *airomorphism* if it has a lift $t:X\rightarrow Y$ that is a
+  continuous linear map; an *iso-airomorphism* if it is a bijective
+  airomorphism whose inverse is an airomorphism (compare
+  {prf:ref}`def-gcl-airomorphism`).
+:::
+
+Spaces with a Banach cover and Banach-definable linear maps form a category,
+where composition of morphisms is the usual composition of linear maps. As a
+particular instance of Theorem 6.14 of {cite}`Lupini2024Heart`, one has
+that the left heart of the category of Banach spaces is the category of
+spaces with a Banach cover and Banach-definable linear maps. The left heart
+of the category of Banach spaces has also been considered in {cite}`CabelloSanchezNavarroGarmendia2023,Waelbroeck1982a,Waelbroeck1982b,Wegner2017`.
+
+The notion of Banach-definable linear map has a useful reformulation in
+terms of lifts.
+
+:::{prf:definition} $C$-linear lifts, Definition 3.3 of {cite}`LupiniFell2026`
+:label: def-cc-c-linear-lift
+
+Let $C>0$, and let $T:X/N\rightarrow Y/M$ be a linear map between spaces with a
+Banach cover. A lift $t:X\rightarrow Y$ of $T$ is *$C$-linear* if
+
+$$
+\Vert t(x)\Vert _{Y}\leq C\Vert x\Vert _{X}
+$$ (eq-cc-C-linear-bound)
+
+for every $x\in X$ and, for every $n\in\mathbb{N}$ and $x_{1},\ldots
+,x_{n}\in X$ such that
+
+$$
+x_{1}+\cdots +x_{n}=0
+$$
+
+one has
+
+$$
+\Vert \sum_{k=1}^{n}t(x_{k})\Vert _{M}\leq C\sum_{k=1}^{n}\Vert x_{k}\Vert
+_{X}.
+$$ (eq-cc-C-linear-defect)
+
+Here the sum in {eq}`eq-cc-C-linear-defect` belongs to $M$ because $T$ is
+linear.
+:::
+
+The following is a homogeneous form of the Bartle–Graves theorem {cite}`BartleGraves1952`.
+
+:::{prf:lemma} Homogeneous Bartle–Graves sections, Lemma 3.4 of {cite}`LupiniFell2026`
+:label: lem-cc-homogeneous-section
+
+Let $q:E\to F$ be a surjective bounded
+linear map between Banach spaces. There exist $C>0$ and a continuous
+homogeneous right inverse $s:F\to E$ satisfying
+
+$$
+\|s(y)\|_E\le C\|y\|_F.
+$$
+:::
+
+:::{prf:proof}
+The real positively homogeneous version follows from Theorem 1.3 of {cite}`deJeuMesserschmidt2014`. Thus there are a continuous right inverse $s_{0}$ and
+a constant $C>0$ such that
+
+$$
+q(s_{0}(y))=y,\qquad s_{0}(ty)=ts_{0}(y),\qquad \|s_{0}(y)\|_{E}\leq
+C\|y\|_{F}
+$$
+
+for $y\in F$ and $t\geq0$.
+
+Suppose first that the scalar field is $\mathbb{R}$. Replace $s_0$ by
+
+$$
+s(y)=\frac12\bigl(s_0(y)-s_0(-y)\bigr).
+$$
+
+Then $q(s(y))=y$, the map $s$ is odd, and positive homogeneity of $s_{0}$
+shows that $s(ty)=ts(y)$ for $t\geq0$. Oddness gives the same identity for
+negative $t$, so $s$ is homogeneous over $\mathbb{R}$. Moreover,
+
+$$
+\|s(y)\|_{E}\leq \tfrac12\bigl(\|s_{0}(y)\|_{E} +\|s_{0}(-y)\|_{E}\bigr)\leq
+C\|y\|_{F}.
+$$
+
+Suppose now that the scalar field is $\mathbb{C}$, and apply the real result
+to the underlying real Banach spaces. Average the resulting section over the
+circle:
+
+$$
+s(y)=\int_{\mathbb{T}}\overline\lambda\,s_0(\lambda y)\,d\lambda.
+$$
+
+The integral is a Bochner integral, since its integrand is continuous. By
+linearity of $q$,
+
+$$
+q(s(y))=\int_{\mathbb{T}}\overline\lambda\,q(s_{0}(\lambda y))\,d\lambda
+=\int_{\mathbb{T}}y\,d\lambda=y.
+$$
+
+If $\mu\in\mathbb{T}$, invariance of Haar measure and the substitution $\nu=\lambda\mu$ give $s(\mu y)=\mu s(y)$. Combining this with positive real
+homogeneity gives $s(zy)=zs(y)$ for every $z\in\mathbb{C}$. Finally,
+
+$$
+\|s(y)\|_{E}\leq\int_{\mathbb{T}}\|s_{0}(\lambda y)\|_{E}\,d\lambda \leq
+C\|y\|_{F}.
+$$
+
+For continuity, if $y_n\to y$, the set consisting of $y$ and the $y_n$
+is compact. Joint continuity of $(\lambda,z)\mapsto
+\overline\lambda s_0(\lambda z)$ on its product with $\mathbb T$
+gives uniform convergence of the integrands, and hence $s(y_n)\to s(y)$.
+:::
+
+:::{prf:theorem} Lifted graphs, Theorem 3.5 of {cite}`LupiniFell2026`
+:label: thm-cc-lifted-graph
+
+Suppose that $X/N$ and $Y/M$ are spaces with a
+Banach cover. Let $T:X/N\rightarrow Y/M$ be linear. The following are
+equivalent:
+
+1. There exist $C>0$ and a continuous homogeneous $C$-linear lift $t:X\rightarrow Y$ of $T$;
+2. There exist $C>0$ and a Borel homogeneous $C$-linear lift of $T$;
+3. $T$ is Banach-definable;
+4. There is a space with a Banach cover $W=Z/P$, together with
+   airomorphisms
+
+   $$
+   W\xrightarrow{\sigma}X/N,\qquad W\xrightarrow{f}Y/M,
+   $$
+
+   such that $\sigma$ is algebraically bijective and $T=f\circ \sigma ^{-1}$.
+:::
+
+:::{prf:proof}
+The implication (1)$\Rightarrow$(2) is immediate because every continuous
+map between Polish spaces is Borel.
+
+(2)$\Rightarrow$(3). Assume (2), and put $h(x)=(x,t(x))$. For $x_{1},\ldots
+,x_{n}\in X$, define
+
+$$
+c_{n}(x_{1},\ldots ,x_{n})=h\left( \sum_{k=1}^{n}x_{k}\right)
+-\sum_{k=1}^{n}h(x_{k})\in \{0\}\oplus M,
+$$
+
+where we identify $\{0\}\oplus M$ with $M$. The difference belongs to $M$
+because $T$ is linear. Apply the defect estimate {eq}`eq-cc-C-linear-defect`
+to the zero-sum tuple $(x_{0},x_{1},\ldots ,x_{n})$, where
+
+$$
+x_{0}=-\sum_{k=1}^{n}x_{k}.
+$$
+
+Homogeneity gives
+
+$$
+t(x_{0})=-t(\sum_{k=1}^{n}x_{k})\text{,}
+$$
+
+and
+
+$$
+\Vert x_{0}\Vert _{X}\leq \sum_{k=1}^{n}\Vert x_{k}\Vert _{X}\text{.}
+$$
+
+Consequently,
+
+$$
+\Vert c_{n}(x_{1},\ldots ,x_{n})\Vert _{M}\leq 2C\sum_{k=1}^{n}\Vert
+x_{k}\Vert _{X}.
+$$ (eq-cc-cn-bound)
+
+Let $c=c_{2}$, regarded as an $M$-valued map, and endow $E=M\times X$ with
+
+$$
+(m,x)+(m^{\prime },x^{\prime })=(m+m^{\prime }-c(x,x^{\prime }),x+x^{\prime
+}),\qquad \lambda(m,x)=(\lambda m,\lambda x).
+$$
+
+Expanding both sides in terms of $t$ gives the cocycle identity
+
+$$
+c(x,x^{\prime })+c(x+x^{\prime },x^{\prime \prime })=c(x^{\prime },x^{\prime
+\prime })+c(x,x^{\prime }+x^{\prime \prime }).
+$$
+
+The map $c$ is symmetric and satisfies $c(x,0)=0$,
+$c(\lambda x,\lambda x')=\lambda c(x,x')$, and
+$c(\lambda x,\mu x)=0$; the last identity follows from homogeneity of $t$.
+These identities give, respectively, commutativity, the zero element,
+compatibility with scalar multiplication, and distributivity in the
+scalar variable. Together with the cocycle identity they verify all
+vector-space axioms for $E$; the inverse of $(m,x)$ is $(-m,-x)$.
+
+Consider the homogeneous gauge
+
+$$
+q(m,x)=\|m\|_{M}+\|x\|_{X}.
+$$
+
+If $u_{k}=(m_{k},x_{k})$, expansion of the twisted sum and {eq}`eq-cc-cn-bound` show that
+
+$$
+q\left(\sum_{k=1}^{n}u_{k}\right) \leq(2C+1)\sum_{k=1}^{n}q(u_{k}).
+$$
+
+Define the norm envelope
+
+$$
+\|u\|_E=\inf\left\{\sum_{k=1}^n q(u_k):
+ u=\sum_{k=1}^n u_k\right\}.
+$$
+
+Homogeneity and concatenation of decompositions show that this is a
+seminorm, and the preceding estimate gives
+
+$$
+(2C+1)^{-1}q(u)\leq\|u\|_E\leq q(u),
+$$
+
+so it is a norm. We verify completeness in the twisted operations.
+Let $u_j=(m_j,x_j)$ be Cauchy for this norm. Then $x_j\to x$ in $X$, and
+
+$$
+a_{jk}=m_j-m_k+t(x_j)-t(x_k)-t(x_j-x_k)\longrightarrow0
+\quad\text{in }M.
+$$
+
+The elements
+
+$$
+b_j=m_j+t(x_j)-t(x)-t(x_j-x)\in M
+$$
+
+are Cauchy: their differences equal $a_{jk}$ plus
+$t(x_j-x_k)-t(x_j-x)+t(x_k-x)$, whose $M$-norm is at most
+
+$$
+C\bigl(\|x_j-x_k\|+\|x_j-x\|+\|x_k-x\|\bigr)
+$$
+
+by the zero-sum defect estimate. If $m=\lim_j b_j$, then
+
+$$
+q\bigl(u_j-(m,x)\bigr)=\|b_j-m\|_M+\|x_j-x\|_X\longrightarrow0.
+$$
+
+Thus $E$ is Banach. Its closed kernel $M\times\{0\}$ has the given
+separable Banach topology of $M$. The projection $E\to X$ is continuous
+and open: the lift $(0,x)$ has norm at most $\|x\|_X$. Separability of
+the kernel and quotient implies separability of $E$. Explicitly, choose
+countably many lifts of a dense subset of $X$ and add a countable dense
+subset of the kernel; the resulting set is dense, since a small error in
+the quotient has a lift of equally small norm.
+
+The map
+
+$$
+\Phi:E\longrightarrow\widehat\Gamma(T),\qquad \Phi(m,x)=(x,m+t(x)),
+$$
+
+is linear for the twisted operations: the correction $-c(x,x^{\prime })$
+cancels the additivity defect of $t$. It is injective, and it is surjective
+because $(x,y)\in\widehat\Gamma(T)$ implies $y-t(x)\in M$. Moreover,
+
+$$
+\|x\|_{X}\leq q(m,x),\qquad \|m+t(x)\|_{Y}\leq C^{\prime }q(m,x),
+$$
+
+where the second estimate uses continuity of $M\rightarrow Y$ and the norm
+bound {eq}`eq-cc-C-linear-bound`. Thus the transported Banach norm makes the
+inclusion $\widehat\Gamma(T)\rightarrow X\oplus_{1}Y$ continuous.
+
+The transported norm therefore makes $\widehat\Gamma(T)$ a separable
+Banach space continuously included in $X\oplus_1Y$. This proves (3).
+
+(3)$\Rightarrow$(1). Assume (3), and let
+
+$$
+p_{0}:\widehat{\Gamma }(T)\rightarrow X,\qquad p_{1}:\widehat{\Gamma }(T)\rightarrow Y
+$$
+
+be the coordinate projections. The map $p_{0}$ is a bounded surjection and
+its kernel is $\{0\}\oplus M$. We verify the topology on this kernel rather
+than tacitly identifying it with the given topology of $M$. Let $\iota :\widehat{\Gamma }(T)\rightarrow X\oplus _{1}Y$ be the continuous injective
+inclusion. By the Lusin–Souslin theorem (Theorem 15.1 and Corollary
+15.2 of {cite}`Kechris1995`), $\iota \lbrack \widehat{\Gamma }(T)]$ is
+Borel and $\iota ^{-1}$ is Borel on this range. Since $N\rightarrow X$ and $M\rightarrow Y$ are continuous, so is $N\oplus _{1}M\rightarrow X\oplus
+_{1}Y$. Hence the map
+
+$$
+j:N\oplus _{1}M\longrightarrow \widehat{\Gamma }(T),\qquad j(n,m)=\iota
+^{-1}(n,m),
+$$
+
+is Borel and linear. A Borel linear map between separable Banach spaces is
+continuous. In particular, its restriction
+
+$$
+j_{M}:M\longrightarrow \ker p_{0},\qquad j_{M}(m)=j(0,m),
+$$
+
+is continuous and bijective, so its inverse is bounded by the open mapping
+theorem. By {prf:ref}`lem-cc-homogeneous-section`, choose a continuous
+homogeneous section $h:X\rightarrow \widehat{\Gamma }(T)$ such that $\Vert
+h(x)\Vert \leq K\Vert x\Vert$. Write $h(x)=(x,t(x))$. Then $t=p_{1}h$ is a
+continuous homogeneous lift of $T$, and
+
+$$
+\Vert t(x)\Vert _{Y}\leq \Vert p_{1}\Vert K\Vert x\Vert _{X}.
+$$
+
+If $x_{1}+\cdots +x_{n}=0$, then $\sum_{k}h(x_{k})=(0,\sum_{k}t(x_{k}))$
+belongs to $\ker p_{0}$. If $L=\Vert j_{M}^{-1}\Vert$, then
+
+$$
+\Vert \sum_{k=1}^{n}t(x_{k})\Vert _{M}\leq L\Vert
+\sum_{k=1}^{n}h(x_{k})\Vert _{\widehat{\Gamma }(T)}\leq
+LK\sum_{k=1}^{n}\Vert x_{k}\Vert _{X}.
+$$
+
+After increasing the constant to cover both estimates, $t$ is $C$-linear.
+Thus (1) holds.
+
+(3)$\Rightarrow$(4). Take
+
+$$
+Z=\widehat\Gamma(T),\qquad P=N\oplus_1M,\qquad W=Z/P.
+$$
+
+The continuity of $j:P\rightarrow Z$, established above, shows that $W$ is
+indeed a space with a Banach cover. The coordinate projections lift maps
+
+$$
+\sigma:W\rightarrow X/N,\qquad f:W\rightarrow Y/M.
+$$
+
+The map $\sigma$ is onto because $p_{0}:Z\rightarrow X$ is onto. If $\sigma((x,y)+P)=0$, then $x\in N$; since $(x,y)$ belongs to the lifted
+graph, this forces $y\in M$, and hence $(x,y)\in P$. Thus $\sigma$ is also
+injective. The definition of the lifted graph gives $f=T\circ\sigma$, or
+equivalently $T=f\circ\sigma^{-1}$.
+
+(4)$\Rightarrow$(3). Let
+
+$$
+\widetilde\sigma:Z\rightarrow X,\qquad \widetilde f:Z\rightarrow Y
+$$
+
+be bounded linear lifts of $\sigma$ and $f$. The bounded linear map
+
+$$
+L:Z\oplus_1N\oplus_1M\longrightarrow X\oplus_1Y,\qquad
+L(z,n,m)=(\widetilde\sigma(z)+n,\widetilde f(z)+m),
+$$
+
+has range exactly $\widehat\Gamma(T)$. Indeed, the equality $T=f\circ\sigma^{-1}$ gives one inclusion, while algebraic bijectivity of $\sigma$ gives the other after changing the two coordinates by elements of $N$
+and $M$. The kernel of $L$ is closed. Therefore the quotient Banach space $(Z\oplus_1N\oplus_1M)/\ker L$ supplies a separable Banach norm on $\widehat\Gamma(T)$ for which its inclusion into $X\oplus_{1}Y$ is
+continuous. Hence $T$ is Banach-definable.
+:::
+
+Note that a Banach-definable linear map $X/N\rightarrow Y/M$ need not have a
+bounded linear lift $X\rightarrow Y$. By condition (4) of
+{prf:ref}`thm-cc-lifted-graph`, a bounded linear lift exists after the source
+cover is replaced by an isomorphic object of the left heart
+$\mathrm{LH}( \mathbf{Ban})$ of the category of Banach spaces, whose objects are
+the spaces with a Banach cover and whose morphisms are the Banach-definable maps
+(Theorem 6.14 of {cite}`Lupini2024Heart`).
+
+One can explicitly describe kernels and cokernels in $\mathrm{LH}\left(
+\mathbf{Ban}\right)$. If $T:X/N\rightarrow Y/M$ is a Banach-definable
+linear map, put
+
+$$
+\widehat{K}_{T}:=\{x\in X:T(x+N)=0\},
+$$
+
+and
+
+$$
+\widehat{R}_{T}:=\{y\in Y:y+M\in T(X/N)\}.
+$$
+
+Then $\widehat{K}_{T}$ and $\widehat{R}_{T}$ are Banach subspaces of $X$ and
+$Y$, respectively. In $\mathrm{LH}\left( \mathbf{Ban}\right)$,
+
+$$
+\ker T=\widehat{K}_{T}/N,\qquad \operatorname{coker}T=Y/\widehat{R}_{T}\text{.}
+$$
+
+Notice that the underlying vector spaces of the kernel and cokernel in $\mathrm{LH}\left( \mathbf{Ban}\right)$ are precisely the kernel and
+cokernel in the category of algebraic vector spaces (without topology).
+
+Let $X/N$ be a space with a Banach cover. By Proposition 10.1 of {cite}`LupiniJEMS2026`,
+$s_{\alpha }^{N}( X) /N$ is a phantom Banach space for every countable successor
+ordinal $\alpha$, while for a countable limit $\alpha$ the space
+$s_{\alpha }^{N}( X)$ is a separable Fréchet space.
+
+:::{prf:definition} The half Solecki subspace, Section 3.3 of {cite}`LupiniFell2026`
+:label: def-cc-half-solecki
+
+Let $X/N$ be a space with a Banach cover, and let $\mathrm{Ball}(N)$ be the
+closed unit ball of the Banach norm of $N$. Put
+
+$$
+s_{1/2}^{N}( X) :=\bigcup_{n\in \mathbb{N}}n\overline{\mathrm{Ball}( N) }^{X},
+\qquad \mathrm{Ph}^{1/2}( X/N) =s_{1/2}^{N}( X) /N.
+$$
+:::
+
+The set $s_{1/2}^{N}(X)$ is $\boldsymbol{\Sigma }_{2}^{0}$ in $X$, and by the
+Baire category theorem in $N$, $\ell _{\boldsymbol{\Delta }}( X/N) \leq 1/2$ if
+and only if $N$ is $\boldsymbol{\Sigma }_{2}^{0}$ in $X$, if and only if
+$\overline{\mathrm{Ball}( N) }^{X}\subseteq N$, if and only if
+$N=s_{1/2}^{N}( X)$. The following is the analogous characterisation of Borel
+length at most $1/2+\varepsilon$.
+
+:::{prf:lemma} The half Solecki subspace, Lemma 3.6 of {cite}`LupiniFell2026`
+:label: lem-cc-half-solecki-subspace
+
+Let $X/N$ be a space with a Banach cover. Then:
+
+1. $x\in s_{1/2}^{N}\left( X\right)$ if and only if there exists $R>0$
+   such that
+
+   $$
+   \left\vert \phi \left( x\right) \right\vert \leq R\Vert \phi |_{N}\Vert
+   $$
+
+   for every $\phi \in X^{\ast }$;
+2. $\ell _{\boldsymbol{\Delta }}\left( X/N\right) \leq 1/2+\varepsilon$ if
+   and only if $N$ is a $G_{\delta }$ subspace of $s_{1/2}^{N}\left( X\right)$.
+:::
+
+:::{prf:proof}
+Put
+
+$$
+C:=\overline{\mathrm{Ball}(N)}^{X}.
+$$
+
+The set $C$ is closed, convex, and balanced. Since
+$nC+mC=(n+m)C$ and scalar multiples of $C$ are contained in a sufficiently
+large integer multiple of $C$, the set
+
+$$
+s_{1/2}^{N}\left( X\right) =\bigcup_{n\geq 1}nC.
+$$ (eq-cc-half-stage-union)
+
+is a linear subspace.
+
+(1) The Hahn–Banach separation theorem applied to the closed, convex,
+balanced set $C$ gives, for $y\in X$,
+
+$$
+\begin{aligned}
+y\in C& \iff |\phi (y)|\leq \sup_{x\in \mathrm{Ball}(N)}|\phi (x)|\quad
+\text{for every }\phi \in X^{\ast } \\
+& \iff |\phi (y)|\leq \Vert \phi |_{N}\Vert \quad \text{for every }\phi \in
+X^{\ast }.
+\end{aligned}
+$$
+
+Applying this equivalence to $y=x/n$ and using {eq}`eq-cc-half-stage-union`,
+we obtain
+
+$$
+x\in s_{1/2}^{N}\left( X\right) \Leftrightarrow \text{there is }n\geq 1\text{
+such that }|\phi (x)|\leq n\Vert \phi |_{N}\Vert \text{ for all }\phi \in
+X^{\ast }.
+$$
+
+This is precisely the assertion after replacing the integer $n$ by an
+arbitrary constant $R>0$.
+
+(2) If $N$ is $G_{\delta }$ in the relative topology of $s_{1/2}^{N}\left(
+X\right)$, then there is a $G_{\delta }$ subset $G$ of $X$ such that $N=s_{1/2}^{N}\left( X\right) \cap G$. Since $s_{1/2}^{N}(X)$ is
+$\boldsymbol{\Sigma}_2^0$ in $X$, this expresses $N$ as the
+intersection of a $\boldsymbol{\Sigma }_{2}^{0}$ set and a $\boldsymbol{\Pi }_{2}^{0}$ set, so $N\in D(\boldsymbol{\Pi }_{2}^{0})$ and $\ell _{\boldsymbol{\Delta }}(X/N)\leq 1/2+\varepsilon$.
+
+Conversely, suppose $N=A\cap G$, where $A$ is $\boldsymbol{\Sigma }_{2}^{0}$
+and $G$ is $\boldsymbol{\Pi }_{2}^{0}$ in $X$. Write $A=\bigcup_{n}F_{n}$
+with $(F_{n})$ increasing and closed. The Baire category theorem in $N$
+gives $n_{0}$, $x_{0}\in N$, and $\delta >0$ such that
+
+$$
+x_{0}+\delta \mathrm{Ball}(N)\subseteq F_{n_{0}}.
+$$
+
+Taking the closure in $X$ yields
+
+$$
+x_{0}+\delta C\subseteq F_{n_{0}}\subseteq A,\qquad G\cap (x_{0}+\delta
+C)\subseteq N.
+$$ (eq-cc-half-stage-baire-ball)
+
+For $m\geq 1$ define
+
+$$
+H_{m}:=(X\setminus mC)\cup \frac{m}{\delta }(G-x_{0}),\qquad
+H:=\bigcap_{m\geq 1}H_{m}.
+$$
+
+The first set in the union defining $H_{m}$ is open, and the second is $G_{\delta }$; hence every $H_{m}$, and therefore $H$, is $G_{\delta }$.
+
+We claim that $N=s_{1/2}^{N}\left( X\right) \cap H$. If $y\in N$ and $y\in
+mC$, then $x_{0}+(\delta /m)y$ belongs to $N\subseteq G$, so $y\in
+(m/\delta )(G-x_{0})$. If $y\notin mC$, it belongs to the other part of $H_{m}$. Thus $N\subseteq s_{1/2}^{N}\left( X\right) \cap H$.
+
+For the reverse inclusion, take $y\in s_{1/2}^{N}\left( X\right) \cap H$ and
+choose $m$ with $y\in mC$. Membership in $H_{m}$ then forces
+
+$$
+x_{0}+\frac{\delta }{m}y\in G.
+$$
+
+This point also lies in $x_{0}+\delta C$, and hence belongs to $N$ by {eq}`eq-cc-half-stage-baire-ball`. Since $x_{0}\in N$ and $N$ is a vector
+subspace, it follows that $y\in N$. Thus $N$ is $G_{\delta }$ in $s_{1/2}^{N}\left( X\right)$, as required.
+:::
+
+:::{prf:example} The half Solecki subspace need not have a separable Banach cover, Section 3.3 of {cite}`LupiniFell2026`
+:label: ex-cc-half-solecki-nonseparable
+
+The half-stage construction is an algebraic quotient construction; the
+integer-stage Banach-cover assertion does not apply to it. For example,
+take $X=\ell^2$ and
+
+$$
+N=\{x:(2^nx_n)_n\in c_0\},\qquad
+\|x\|_N=\sup_n2^n|x_n|.
+$$
+
+Finite truncations show that the closure of $\mathrm{Ball}(N)$ in $X$
+is $\{x:2^n|x_n|\leq1\text{ for all }n\}$. Thus
+
+$$
+s_{1/2}^N(X)=\{x:\sup_n2^n|x_n|<\infty\}.
+$$
+
+Its closed-ball gauge is isometric to the norm of $\ell^\infty$, which
+is not separable. In particular, that gauge does not provide a separable
+Banach cover for the half-stage.
 :::
 
 (sec-cc-tree-spaces)=
