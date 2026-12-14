@@ -42,7 +42,8 @@ liminal.
 
 Let $(\pi,H)$ be an irreducible representation of a unital C*-algebra $A$. If
 $\pi(A)$ consists of compact operators, then so does the identity $\pi(1)$, and $H$
-is finite-dimensional. Conversely, if $H$ is finite-dimensional, then $\pi(A)$ is
+is finite-dimensional; so every irreducible representation of a unital liminal
+C*-algebra is finite-dimensional (4.7.14(b) of {cite}`Dixmier1977`). Conversely, if $H$ is finite-dimensional, then $\pi(A)$ is
 an irreducible C*-subalgebra of the matrix algebra $B(H)$, so its commutant is
 $\mathbb{C}$ and, by the double commutant theorem, $\pi(A)=B(H)$, the algebra of
 compact operators on $H$.
