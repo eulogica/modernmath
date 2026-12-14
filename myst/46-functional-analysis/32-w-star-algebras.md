@@ -82,7 +82,9 @@ transpose is an isometric isomorphism of $M$ onto $A^{**}$
 extending that of $A$, that makes it a W*-algebra; Blackadar notes that it is
 the Arens product (III.5.2.8 of {cite}`Blackadar2006`). Sakai attributes the theorem
 that $A^{**}$ is a W*-algebra containing $A$ to Sherman, and its first
-complete proofs to Takeda and to Grothendieck (Theorem 1.17.2 and Concluding remarks on 1.17 of {cite}`Sakai1971`).
+complete proofs to Takeda and to Grothendieck (Theorem 1.17.2 and Concluding remarks on 1.17 of {cite}`Sakai1971`). Sherman stated, without proof, that for
+a unital C*-algebra $A$ the Banach space $A^{**}$ is isomorphic to that of a
+von Neumann algebra (p. 470 of {cite}`Sherman1950`).
 :::
 
 :::{prf:theorem}
