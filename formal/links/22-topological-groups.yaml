@@ -12,3 +12,257 @@ thm:open-mapping-locally-compact:
       Hausdorff group is compact, hence a Baire space. The identification of H
       with G/ker f is not part of the declaration.
     checked: 2026-11-29
+
+# Batch 1 of the import of topological groups from Mathlib (14 December 2026):
+# the foundations, entries 01-06 and 19. Statements that ModernMath already had.
+
+def:topological-group:
+  - decl: [IsTopologicalGroup, GroupTopology, ContinuousMulEquiv]
+    match: definition
+    note: >-
+      IsTopologicalGroup G asks that multiplication G × G → G and inversion be
+      continuous, the second form of the definition. GroupTopology α bundles a
+      topology on the group α with that property, so that the group topologies
+      on α form a type of their own. A topological isomorphism is a
+      ContinuousMulEquiv (notation G ≃ₜ* H): a multiplicative equivalence that
+      is also a homeomorphism.
+    checked: 2026-12-14
+
+prop:translations:
+  - decl: [Homeomorph.mulLeft, Homeomorph.mulRight, IsTopologicalGroup.continuous_conj, Homeomorph.inv, map_mul_left_nhds_one, map_mul_right_nhds_one, IsOpen.mul_left, IsOpen.mul_right, discreteTopology_iff_isOpen_singleton_one]
+    match: general
+    note: >-
+      Homeomorph.mulLeft and Homeomorph.mulRight are the translations as
+      homeomorphisms, and Homeomorph.inv the inversion, under weaker hypotheses
+      than a topological group (separately continuous multiplication, and
+      continuous inversion). IsTopologicalGroup.continuous_conj gives the
+      continuity of x ↦ axa⁻¹; its inverse is the conjugation by a⁻¹, so it
+      is a homeomorphism. map_mul_left_nhds_one and map_mul_right_nhds_one say
+      that the neighbourhood filter of a is the image of that of the identity
+      under x ↦ ax and x ↦ xa. IsOpen.mul_left and IsOpen.mul_right say that
+      st is open when t, respectively s, is open, for arbitrary s, t.
+      discreteTopology_iff_isOpen_singleton_one is the last assertion;
+      homogeneity is given by the translations.
+    checked: 2026-12-14
+
+thm:identity-neighbourhoods:
+  - decl: [exists_open_nhds_one_mul_subset, nhds_one_symm, IsTopologicalGroup.continuous_conj, GroupFilterBasis, GroupFilterBasis.topology, GroupFilterBasis.nhds_eq, GroupFilterBasis.isTopologicalGroup, IsTopologicalGroup.ext, IsTopologicalGroup.of_comm_of_nhds_one]
+    match: partial
+    note: >-
+      Conditions (i), (ii) and (iii) for a group topology are
+      exists_open_nhds_one_mul_subset, nhds_one_symm (the image of the
+      neighbourhood filter of the identity under inversion is itself) and the
+      continuity of conjugation. The converse is stated for filter bases: a
+      GroupFilterBasis is a filter basis whose members contain the identity and
+      which satisfies (i), (ii) and (iii) for its members (a filter satisfying
+      (i) and (ii) has the identity in each member); GroupFilterBasis.topology
+      is the topology it defines, GroupFilterBasis.nhds_eq says that the
+      neighbourhoods of x are the translates xU, and
+      GroupFilterBasis.isTopologicalGroup that it is a group topology.
+      IsTopologicalGroup.ext gives uniqueness: two group topologies with the
+      same neighbourhoods of the identity are equal. IsTopologicalGroup.of_comm_of_nhds_one
+      drops (iii) for commutative groups. That (iii) does not follow from (i)
+      and (ii) in general is not formalised.
+    checked: 2026-12-14
+
+prop:continuous-homomorphisms:
+  - decl: [continuous_of_continuousAt_one, IsTopologicalGroup.isOpenMap_iff_nhds_one]
+    match: general
+    note: >-
+      continuous_of_continuousAt_one: a homomorphism from a topological group to
+      a monoid with continuous multiplication is continuous as soon as it is
+      continuous at the identity; the condition on neighbourhoods is the
+      definition of continuity at the identity. IsTopologicalGroup.isOpenMap_iff_nhds_one:
+      a homomorphism from a topological group to a monoid with continuous
+      translations is open if and only if the image of the neighbourhood filter
+      of the identity contains the neighbourhood filter of the identity, that
+      is, f(U) is a neighbourhood of the identity for every neighbourhood U.
+    checked: 2026-12-14
+
+prop:closures-in-groups:
+  - decl: [Filter.HasBasis.iInter_mul_left_eq_closure, Filter.HasBasis.iInter_mul_right_eq_closure, Subgroup.topologicalClosure, Subgroup.is_normal_topologicalClosure, group_inseparable_iff]
+    match: partial
+    note: >-
+      The closure of A is the intersection of the sets UA, and of the sets AU,
+      for U running over any basis of the neighbourhoods of the identity
+      (Filter.HasBasis.iInter_mul_left_eq_closure and
+      Filter.HasBasis.iInter_mul_right_eq_closure). Subgroup.topologicalClosure
+      is the closure of a subgroup as a subgroup, and
+      Subgroup.is_normal_topologicalClosure says that it is normal when the
+      subgroup is. group_inseparable_iff says that x and y have the same
+      closure exactly when x/y lies in the closure N of the identity. The
+      intersection of the sets UAU and the formula for the closure of a point
+      are not stated as such.
+    checked: 2026-12-14
+
+prop:open-subgroups:
+  - decl: [Subgroup.isOpen_of_mem_nhds, Subgroup.isClosed_of_isOpen, Subgroup.isOpen_of_isClosed_of_finiteIndex, Subgroup.isClosed_of_isLocallyClosedAt, Subgroup.isClosed_of_discreteTopology]
+    match: general
+    note: >-
+      Subgroup.isOpen_of_mem_nhds: a subgroup that is a neighbourhood of one of
+      its points is open, which gives (i) and (v), since the subgroup generated
+      by a neighbourhood of the identity contains it; Subgroup.isClosed_of_isOpen
+      gives the rest of (i). Subgroup.isOpen_of_isClosed_of_finiteIndex gives
+      (ii); Subgroup.isClosed_of_isLocallyClosedAt is (iii), for a subgroup
+      locally closed at one of its points; Subgroup.isClosed_of_discreteTopology
+      is (iv), for a T1 group. The first three need only separately continuous
+      multiplication.
+    checked: 2026-12-14
+
+prop:extension-of-identities:
+  - decl: [Subgroup.isMulCommutative_topologicalClosure, Set.isClosed_centralizer]
+    match: partial
+    note: >-
+      In a Hausdorff topological group the closure of a commutative subgroup is
+      commutative, so a group with a dense commutative subgroup is commutative;
+      and in a Hausdorff space with continuous multiplication the centraliser of
+      every set is closed. The case of nilpotent subgroups is not formalised.
+    checked: 2026-12-14
+
+prop:quotient-groups:
+  - decl: [QuotientGroup.instIsTopologicalGroup, QuotientGroup.continuous_mk, QuotientGroup.isOpenMap_coe, QuotientGroup.nhds_eq, QuotientGroup.isQuotientMap_mk, QuotientGroup.t1Space_iff, QuotientGroup.instT3Space, QuotientGroup.discreteTopology_iff]
+    match: same
+    note: >-
+      The quotient G ⧸ N carries the quotient topology, and for N normal it is a
+      topological group. The projection is continuous and open
+      (QuotientGroup.isOpenMap_coe holds for every subgroup, the space of left
+      cosets), the neighbourhoods of the image of x are the images of the
+      neighbourhoods of x, and the projection is a quotient map, which is the
+      universal property for continuous maps. G ⧸ N is T1 if and only if N is
+      closed, and a T1 quotient of a topological group by a closed normal
+      subgroup is T3, hence Hausdorff; it is discrete if and only if N is open.
+    checked: 2026-12-14
+
+prop:product-groups:
+  - decl: [Pi.isTopologicalGroup]
+    match: partial
+    note: >-
+      A product of topological groups, with the product topology, is a
+      topological group; the description of a basis of neighbourhoods of the
+      identity is that of the product topology. The density of the elements of
+      finite support, the quotients of products and the characterisation as the
+      coarsest group topology making the projections continuous are not stated.
+    checked: 2026-12-14
+
+prop:separation-axioms:
+  - decl: [IsTopologicalGroup.regularSpace, instT3Space, IsTopologicalGroup.t2Space_iff_one_closed, IsTopologicalGroup.t2Space_of_one_sep]
+    match: same
+    note: >-
+      Every topological group is a regular space (an instance), and a regular
+      T0 space is T3 (instT3Space, for all topological spaces), so for a
+      topological group T0, T1, Hausdorff and T3 are equivalent. A topological
+      group is Hausdorff if and only if the singleton of the identity is closed,
+      and it is Hausdorff as soon as every element other than the identity lies
+      outside some neighbourhood of the identity.
+    checked: 2026-12-14
+
+thm:groups-completely-regular:
+  - decl: [IsTopologicalGroup.rightUniformSpace, UniformSpace.toCompletelyRegularSpace]
+    match: general
+    note: >-
+      IsTopologicalGroup.rightUniformSpace is a uniform structure on a
+      topological group whose topology is the given one (the right uniformity of
+      Definition~\ref{def:group-uniformities}), and every uniform space is
+      completely regular (UniformSpace.toCompletelyRegularSpace). Mathlib's
+      CompletelyRegularSpace does not include T1, which is the Hausdorff
+      hypothesis. The proof goes through uniform spaces rather than a
+      continuous pseudonorm.
+    checked: 2026-12-14
+
+prop:identity-component:
+  - decl: [Subgroup.connectedComponentOfOne, smul_connectedComponent]
+    match: partial
+    note: >-
+      Subgroup.connectedComponentOfOne is the connected component of the
+      identity as a subgroup, and smul_connectedComponent says that the
+      component of x is the translate x c(G). That it is closed (true of every
+      connected component), normal and invariant under automorphisms is not
+      stated for groups.
+    checked: 2026-12-14
+
+def:uniform-structure:
+  - decl: [UniformSpace, UniformContinuous]
+    match: definition
+    note: >-
+      Mathlib's UniformSpace takes the uniformity as a filter on X × X whose
+      members contain the diagonal and which is closed under the symmetric
+      relation and the condition W ∘ W ⊆ V; it also carries a topology, required
+      to be the one the uniformity defines (nhds_eq_comap_uniformity), so that
+      two equal topologies are equal by definition. UniformContinuous f says
+      that the image under f × f of the uniformity is finer than the uniformity
+      of the target, which is the definition.
+    checked: 2026-12-14
+
+def:group-uniformities:
+  - decl: [IsTopologicalGroup.rightUniformSpace, IsTopologicalGroup.leftUniformSpace, IsRightUniformGroup, IsLeftUniformGroup]
+    match: partial
+    note: >-
+      Mathlib's right uniformity has the entourages {(x,y): yx⁻¹ ∈ V} and its
+      left uniformity the entourages {(x,y): x⁻¹y ∈ V}, as here; the classes
+      IsRightUniformGroup and IsLeftUniformGroup say that a given uniform
+      structure is the right, respectively left, one. The two-sided and the
+      Roelcke uniformities are not defined.
+    checked: 2026-12-14
+
+prop:uniformities-properties:
+  - decl: [UniformEquiv.inv, isUniformGroup_of_commGroup, IsUniformGroup.of_compactSpace, MonoidHom.uniformContinuous_of_continuousAt_one]
+    match: partial
+    note: >-
+      UniformEquiv.inv is (ii): the inversion as a uniform equivalence from the
+      right uniformity to the left one. For (v), isUniformGroup_of_commGroup says
+      that the right uniformity of a commutative group makes it a uniform
+      group, one in which multiplication and inversion are uniformly continuous,
+      so that the two uniformities coincide; IsUniformGroup.of_compactSpace
+      gives the same for compact groups. MonoidHom.uniformContinuous_of_continuousAt_one
+      is (iii) for uniform groups. Items (i), (iv) and (vi) are not stated.
+    checked: 2026-12-14
+
+prop:locally-compact-complete:
+  - decl: [IsLeftUniformGroup.completeSpace_of_weaklyLocallyCompactSpace, IsRightUniformGroup.completeSpace_of_weaklyLocallyCompactSpace]
+    match: partial
+    note: >-
+      A weakly locally compact group (every point has a compact neighbourhood)
+      is complete for its left uniformity and for its right uniformity, that
+      is, Weil complete. The first assertion, for a group with one complete
+      neighbourhood of the identity, and the closedness of locally compact
+      subgroups are not stated.
+    checked: 2026-12-14
+
+thm:weil-completion:
+  - decl: [UniformSpace.Completion.addGroup, UniformSpace.Completion.isUniformAddGroup, UniformSpace.Completion.isDenseInducing_toCompl, UniformSpace.Completion.instAddCommGroup, AddMonoidHom.extension]
+    match: partial
+    note: >-
+      For an additive group with a uniform structure in which addition and
+      negation are uniformly continuous (IsUniformAddGroup, for a topological
+      group: its left and right uniformities coincide), the completion of the
+      uniform space is a group with the same property, the group embeds as a
+      dense subgroup (isDenseInducing_toCompl), the completion of a commutative
+      group is commutative, and continuous homomorphisms into complete Hausdorff
+      groups extend (AddMonoidHom.extension). Only the additive case, under the
+      hypothesis that the uniformities coincide, is formalised; the
+      characterisation by the inversion of Cauchy filters is not.
+    checked: 2026-12-14
+
+def:locally-compact-group:
+  - decl: [LocallyCompactSpace, TopologicalSpace.PositiveCompacts.locallyCompactSpace_of_group]
+    match: definition
+    note: >-
+      Mathlib has no class of locally compact groups: it uses a topological
+      group with LocallyCompactSpace (every neighbourhood of every point contains
+      a compact neighbourhood) and T2Space. In a topological group this is the
+      same as a compact neighbourhood of the identity, by
+      TopologicalSpace.PositiveCompacts.locallyCompactSpace_of_group (a compact
+      set with non-empty interior makes the group locally compact).
+    checked: 2026-12-14
+
+prop:compact-sets-in-groups:
+  - decl: [IsClosed.mul_left_of_isCompact, IsClosed.mul_right_of_isCompact, IsCompact.mul, compact_open_separated_mul_right, QuotientGroup.isClosedMap_coe]
+    match: partial
+    note: >-
+      Item (i): the product of a closed and a compact set, in either order, is
+      closed; the product of two compact sets is compact; and a compact set K
+      inside an open set U has KV ⊆ U for a neighbourhood V of the identity. In
+      (ii), the projection onto the quotient by a compact subgroup is a closed
+      map (QuotientGroup.isClosedMap_coe, for any compact subgroup). That G is
+      compact, or locally compact, when K and G/K are is not stated.
+    checked: 2026-12-14
