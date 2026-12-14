@@ -3771,19 +3771,6 @@
   "review": "Mathlib"
  },
  {
-  "decl": "IsTopologicalGroup.of_comm_of_nhds_one",
-  "source": "mathlib",
-  "file": "Mathlib/Topology/Algebra/Group/Neighborhood.lean",
-  "kind": "theorem",
-  "line": 254,
-  "labels": [
-   "thm:identity-neighbourhoods"
-  ],
-  "sha256": "c87cfc4146b5fb9310a7e984639966acf85bbe0e3475837888f28fa3bc26b36b",
-  "group": 2,
-  "review": "Mathlib"
- },
- {
   "decl": "IsTopologicalGroup.regularSpace",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Pointwise.lean",
@@ -5569,6 +5556,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "QuotientGroup.instContinuousConstSMul",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/Quotient.lean",
+  "kind": "instance",
+  "line": 73,
+  "labels": [
+   "prop:quotient-groups"
+  ],
+  "sha256": "55bfa7a60db5d6d0237c76a04f5955bca591288fd70ee88ce4a7ae2581c25749",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "QuotientGroup.instIsTopologicalGroup",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Quotient.lean",
@@ -6102,6 +6102,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "UniformSpace.Completion.isUniformEmbedding_coe",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Completion.lean",
+  "kind": "theorem",
+  "line": 356,
+  "labels": [
+   "thm:weil-completion"
+  ],
+  "sha256": "699a4ba460dde2292ca52113d2687814452e7a8e65979f4634af227d8db8c2e8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "UniformSpace.toCompletelyRegularSpace",
   "source": "mathlib",
   "file": "Mathlib/Topology/UniformSpace/Uniformizable.lean",
@@ -6610,6 +6623,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "exists_closed_nhds_one_inv_eq_mul_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/Pointwise.lean",
+  "kind": "theorem",
+  "line": 439,
+  "labels": [
+   "thm:identity-neighbourhoods"
+  ],
+  "sha256": "99bb6394338983438b85133b0432d1486fcb5a41b367f8038344d79f6ecc1ea3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "exists_countable_union_perfect_of_isClosed",
   "source": "mathlib",
   "file": "Mathlib/Topology/Perfect.lean",
@@ -6685,6 +6711,19 @@
    "thm:commutative-gelfand-naimark"
   ],
   "sha256": "65c5eaf90b9a0c52cdd0925a099ca088c58e1fe37ead9a9da2e87dc362278f1a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "groupFilterBasisOfComm",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/FilterBasis.lean",
+  "kind": "def",
+  "line": 74,
+  "labels": [
+   "thm:identity-neighbourhoods"
+  ],
+  "sha256": "8efefe7de965cfecdedfbf8b764b1ef65831166357b5a3a37be04eb0ebef3aa5",
   "group": 2,
   "review": "Mathlib"
  },
@@ -7093,15 +7132,15 @@
   "review": "Mathlib"
  },
  {
-  "decl": "nhds_one_symm",
+  "decl": "nhds_one_symm'",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
   "kind": "theorem",
-  "line": 245,
+  "line": 249,
   "labels": [
    "thm:identity-neighbourhoods"
   ],
-  "sha256": "4d61ea35e0546c56e32966cb0b260a167dd3bc2d4306e03e2fac946e3a6780cd",
+  "sha256": "68792b228b08ce61f04acc5aa82c9ce6b6039fc2c1655cdb741377c614c6cb25",
   "group": 2,
   "review": "Mathlib"
  },
