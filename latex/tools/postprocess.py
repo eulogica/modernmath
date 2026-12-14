@@ -1133,6 +1133,9 @@ def main():
             b.decompose()
         prefix_relative(soup, "../")
         add_chrome(soup, 1)
+        if label.startswith("eq:"):
+            # Equation-only tag pages are citation links to an excerpt of a section.
+            soup.head.append(soup.new_tag("meta", attrs={"name": "robots", "content": "noindex,follow"}))
         (SITE / "tag" / f"{it['tag']}.html").write_text(str(soup))
 
     # Tags whose items were removed. latex/tags is append-only and a tag is never given
@@ -1176,6 +1179,8 @@ def main():
             b.decompose()
         prefix_relative(soup, "../")
         add_chrome(soup, 1)
+        # A retired tag remains a permanent address for references to the old item.
+        soup.head.append(soup.new_tag("meta", attrs={"name": "robots", "content": "noindex,follow"}))
         (SITE / "tag" / f"{tag}.html").write_text(str(soup))
 
     # Tag index.

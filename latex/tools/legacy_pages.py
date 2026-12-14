@@ -24,8 +24,9 @@ import re
 import sys
 from pathlib import Path
 
+from layout import SITE as ORIGIN
+
 ROOT = Path(__file__).resolve().parents[2]
-SITE = Path(sys.argv[1])
 SAME = ["index.html", "graph.html", "tags.html", "dep_graph_document.html"]
 
 
@@ -33,35 +34,48 @@ def page(label):
     return label.replace(":", "-") + ".html"
 
 
+def page_file(site, address):
+    path = site / address.strip("/")
+    return path if address.endswith(".html") else path / "index.html"
+
+
 def forward(path, target):
     """A page at path that forwards to target. The #fragment of the old address is
     kept; if target has one of its own, it is used only when the old address has none."""
     path.parent.mkdir(parents=True, exist_ok=True)
+    address, separator, fragment = target.partition("#")
+    if address.endswith("/index.html"):
+        address = address.removesuffix("index.html")
+    elif not address.endswith((".html", "/")):
+        address += "/"
+    canonical = ORIGIN + address
+    target = canonical + separator + fragment
     t = html.escape(target, quote=True)
-    if "#" in target:
-        script = f"location.replace(location.hash ? {target.split('#')[0]!r} + location.hash : {target!r})"
+    if separator:
+        script = f"location.replace(location.hash ? {canonical!r} + location.hash : {target!r})"
     else:
-        script = f"location.replace({target!r} + location.hash)"
+        script = f"location.replace({canonical!r} + location.hash)"
     path.write_text(
         "<!DOCTYPE html>\n<html lang=\"en\"><head><meta charset=\"utf-8\">"
-        f"<title>Moved to ModernMath</title><link rel=\"canonical\" href=\"{t}\">"
+        f"<title>Moved to ModernMath</title><link rel=\"canonical\" href=\"{html.escape(canonical, quote=True)}\">"
         f"<meta http-equiv=\"refresh\" content=\"0; url={t}\">"
         f"<script>{script}</script></head>"
-        f"<body><p>This page is now part of ModernMath: <a href=\"{t}\">{t}</a>.</p></body></html>\n")
+        f"<body><p>This page is now part of ModernMath: <a href=\"{t}\">{t}</a>.</p></body></html>\n",
+        encoding="utf-8")
 
 
-def section_pages():
+def section_pages(site):
     """The page of the LaTeX version that holds each sectioning label: a section has a
     page of its own, a subsection is an anchor in the page of its section."""
     where = {}
-    for f in sorted((SITE / "latex").glob("*.html")):
+    for f in sorted((site / "latex").glob("*.html")):
         for label in re.findall(r'<h[1-6][^>]*\sid="(sec:[^"]+)"', f.read_text(errors="replace")):
             where.setdefault(label, f.name)
     return where
 
 
-def section_target(label, where):
-    if (SITE / "latex" / page(label)).exists():
+def section_target(site, label, where):
+    if (site / "latex" / page(label)).exists():
         return f"/latex/{page(label)}"
     if label in where:
         return f"/latex/{where[label]}#{label}"
@@ -87,25 +101,23 @@ def merged_labels():
     return merged
 
 
-def ids_of(address):
+def ids_of(site, address):
     """The ids of the page at an address of the site ("/latex/x.html", "/area/page"),
     or None if there is no such page."""
-    path = SITE / address.strip("/")
-    if not address.endswith(".html"):
-        path = path / "index.html"
+    path = page_file(site, address)
     if not path.exists():
         return None
     return set(re.findall(r'\sid="([^"]+)"', path.read_text(errors="replace")))
 
 
-def settled(new, merged):
+def settled(site, new, merged):
     """new, or, when its #fragment names a section that is no longer on its page (as when
     a Proofs section is folded into the statements it proves), the fragment of the label
     that now holds that section (legacy/merged-labels.tsv), or else the page itself."""
     if "#" not in new:
         return new
     address, fragment = new.split("#", 1)
-    ids = ids_of(address)
+    ids = ids_of(site, address)
     if ids is None or fragment in ids:
         return new
     label = fragment if ":" in fragment else fragment.replace("-", ":", 1)
@@ -117,27 +129,38 @@ def settled(new, merged):
     return address
 
 
-def moved_pages():
+def final_target(old, rules):
+    """Follow forwarding rules to the content page, preserving a specified fragment."""
+    seen = {old}
+    address, _, fragment = rules[old].partition("#")
+    while address.rstrip("/") in rules:
+        key = address.rstrip("/")
+        if key in seen:
+            raise ValueError(f"Forwarding cycle at {key}")
+        seen.add(key)
+        address, _, next_fragment = rules[key].partition("#")
+        fragment = fragment or next_fragment
+    return f"{address}#{fragment}" if fragment else address
+
+
+def moved_pages(site):
     """MyST pages that left their part or were removed, and pages of the LaTeX version
     whose section became a subsection of another: legacy/moved-pages.tsv. An old address
     ending in .html is a file; any other is a folder, whose index.html forwards. A target
     whose section has since left its page is settled() through legacy/merged-labels.tsv."""
-    written = 0
     table = ROOT / "legacy" / "moved-pages.tsv"
     merged = merged_labels()
+    rules = {}
     if table.exists():
         for line in table.read_text().splitlines():
             if line.startswith("#") or not line.strip():
                 continue
             old, new = line.split("\t")
-            target = SITE / old.strip("/")
-            if not old.endswith(".html"):
-                target = target / "index.html"
-            if target.exists():  # a page of the encyclopaedia has this address again
-                continue
-            forward(target, settled(new, merged))
-            written += 1
-    return written
+            if not page_file(site, old).exists():  # a current page takes precedence
+                rules[old.rstrip("/")] = new
+    for old in rules:
+        forward(page_file(site, old), settled(site, final_target(old, rules), merged))
+    return len(rules)
 
 
 NOT_FOUND = """<!DOCTYPE html>
@@ -166,11 +189,11 @@ wikis now name the same items in the LaTeX version.</p>
 """
 
 
-def main():
-    if not (SITE / "404.html").exists():
-        (SITE / "404.html").write_text(NOT_FOUND)
-    written = moved_pages()
-    where = section_pages()
+def main(site):
+    if not (site / "404.html").exists():
+        (site / "404.html").write_text(NOT_FOUND)
+    written = moved_pages(site)
+    where = section_pages(site)
     in_sources = {l for f in (ROOT / "latex" / "entries").rglob("*.tex")
                   for l in re.findall(r"\\label\{([^}]+)\}", f.read_text())}
     lost = []
@@ -178,7 +201,7 @@ def main():
         if table.name in ("moved-pages.tsv", "merged-labels.tsv"):
             continue
         part = table.stem
-        base = SITE / part
+        base = site / part
         for line in table.read_text().splitlines():
             if line.startswith("#") or not line.strip():
                 continue
@@ -186,7 +209,7 @@ def main():
             forward(base / "latex" / "tag" / f"{old_tag}.html", f"/latex/tag/{new_tag}.html")
             written += 1
             if old_label.startswith("sec:"):
-                target = section_target(new_label, where)
+                target = section_target(site, new_label, where)
                 if target is None and new_label in in_sources:
                     lost.append(f"{part}: {new_label}")
                     continue
@@ -206,4 +229,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    main(Path(sys.argv[1]))
