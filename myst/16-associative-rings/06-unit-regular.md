@@ -94,7 +94,8 @@ For a ring $R$ let $V(R)$ be the monoid of isomorphism classes of finitely
 generated projective right $R$-modules under direct sum. If $R$ is von
 Neumann regular, $V(R)$ is a refinement monoid: whenever
 $x_1+x_2=y_1+y_2$ there are $z_{ij}$ with $x_i=z_{i1}+z_{i2}$ and
-$y_j=z_{1j}+z_{2j}$ (Section 5 of {cite}`Goodearl1995`; Section 1 of {cite}`Ara2009`); and $R$ is unit-regular if and only if $V(R)$
+$y_j=z_{1j}+z_{2j}$ (Section 5 of {cite}`Goodearl1995`; Section 1 of {cite}`Ara2009`), and the same holds for every exchange ring
+(compare {prf:ref}`lem-exchange-refinement`); and $R$ is unit-regular if and only if $V(R)$
 is cancellative (Remark 6.3 of {cite}`AGOPP2025`). If $R$ is unit-regular, the
 partially ordered group $K_0(R)$ has the Riesz decomposition property
 (compare {prf:ref}`lem-riesz` for lattice-ordered groups): if $0\leq
@@ -338,7 +339,8 @@ assertion.
 (2) Let $g\colon\overline{P}\to\overline{Q}$, and let $q_P\colon
 P\to\overline{P}$ and $q_Q\colon Q\to\overline{Q}$ be the quotient maps.
 Since $P$ is projective and $q_Q$ is onto, $gq_P=q_Qf$ for some
-homomorphism $f\colon P\to Q$, and then $\overline{f}=g$.
+homomorphism $f\colon P\to Q$, and then $\overline{f}=g$. This is the
+argument of Section 4, p. 8 of {cite}`LupiniSeparativity2026`.
 
 (3) Let $P'\in\mathrm{FP}(S)$, say $P'\oplus P''\cong S^n$. The projection
 onto the first summand, transported to $S^n$, is an idempotent $\varepsilon$
@@ -361,11 +363,16 @@ $R$. Let $A,B\in\mathrm{FP}(R)$ and $C\in\mathcal{P}_I$ satisfy $A\oplus
 C\cong B\oplus C$, and suppose that $C\lesssim A^{(m)}$ and $C\lesssim
 B^{(n)}$ for some positive integers $m$ and $n$. Then $A\cong B$. Chen
 proves this for arbitrary right $R$-modules $A$ and $B$, as the implication
-from (1) to (4) of Theorem 2.2 of {cite}`Chen2010`; in terms of the monoids
-$V(R)$ and $V(I)$ of {prf:ref}`rem-separative-ideal`, it is a case of
-Lemma 4.4 of {cite}`AGOP1998`. For $I=R$ the conclusion
-holds for every separative ring, exchange or not
-(Lemma 2.1 of {cite}`AGOP1998`; Lemma 1.3 of {cite}`AGOR2000`).
+from (1) to (4) of Theorem 2.2 of {cite}`Chen2010`. In terms of the monoids
+$V(R)$ and $V(I)$ of {prf:ref}`rem-separative-ideal`, it is
+Lemma 4.4 of {cite}`AGOP1998` applied to the monoid $V(R)$ and its separative
+submonoid $V(I)$, which applies because $V(R)$ is a refinement monoid and
+$V(I)$ is an o-ideal of $V(R)$, that is, a submonoid that contains every
+summand of each of its elements
+(Corollary 1.3, p. 111 and Proposition 1.4 of {cite}`AGOP1998`). For $I=R$ the
+conclusion is the separative cancellation that characterises separative
+rings, exchange or not (Lemma 2.1 and p. 115 of {cite}`AGOP1998`;
+Lemma 1.3 of {cite}`AGOR2000`).
 :::
 
 :::{prf:proof}
@@ -611,10 +618,10 @@ restriction to $M_1$ is an isomorphism $M_0^\perp\to M_1^*$.
 
 Let $g$ be an endomorphism of $N\in\mathrm{FP}(R)$, or of
 $N\in\mathrm{FP}(R^{\mathrm{op}})$, whose image is a direct summand,
-$N=g(N)\oplus L$. Since $g(N)$ is projective, $N=\ker g\oplus H$ for a
+$N=g(N)\oplus N_1$. Since $g(N)$ is projective, $N=\ker g\oplus H$ for a
 submodule $H$ that $g$ maps isomorphically onto $g(N)$. Then $\ker
-g^*=g(N)^\perp\cong L^*$, and $g^*$ maps $L^\perp$ isomorphically onto
-$(\ker g)^\perp$, since a functional vanishing on $L$ is determined by its
+g^*=g(N)^\perp\cong N_1^*$, and $g^*$ maps $N_1^\perp$ isomorphically onto
+$(\ker g)^\perp$, since a functional vanishing on $N_1$ is determined by its
 restriction to $g(N)$, a functional vanishing on $\ker g$ by its
 restriction to $H$, and $g$ maps $H$ isomorphically onto $g(N)$. In
 particular $g^*(N^*)=(\ker g)^\perp$ is a direct summand of $N^*$, with
@@ -637,7 +644,7 @@ left, we obtain an isomorphism whose second column is $(b_2,d_2)$, and
 $b_2=b_1t'^*$. Hence $b_2(P)\subseteq U$.
 
 *The top-right entry.* Apply the preceding paragraph on duals to
-$g=b_2^*$ and $N=P^*$, with $g(N)=W$ and $L=W'$: the endomorphism
+$g=b_2^*$ and $N=P^*$, with $g(N)=W$ and $N_1=W'$: the endomorphism
 $b_2=b_2^{**}$ of $P$ has kernel $K=\ker b_2\cong(W')^*$, and its image $D$
 is a direct summand of $P$. As $P^*\lesssim(W')^{(s)}$, dualising gives
 $P\lesssim K^{(s)}$. The summand $D$ lies in $U\subseteq PI$; if $\pi_D$ is
@@ -707,9 +714,16 @@ The ideal $S$ of $S$ is separative ({prf:ref}`def-separative-ideal`),
 $X\lesssim X$, and the top-right entry $b$ of $F$ satisfies
 $b(X)\subseteq X=XS$. {prf:ref}`prop-block-reduction`, applied with
 $R=I=S$ and $P=Q=X$, gives the assertion with $\alpha=\mathrm{id}_X$.
+
+The published results give more: every invertible $2\times2$ matrix over a
+separative exchange ring can be diagonally reduced by four elementary
+operations (Theorem 6.11 of {cite}`AGNPP2025`). Applied to the separative
+exchange ring $\mathrm{End}_S(X)$, whose elementary matrices are the shears
+of $X\oplus X$ ({prf:ref}`def-shear`), this shows that four shears in
+all, on the source and the target, suffice.
 :::
 
-:::{prf:lemma} Proposition 1.4 of {cite}`AGOP1998`
+:::{prf:lemma} proof of Proposition 1.4, p. 112 of {cite}`AGOP1998`
 :label: lem-lifting-projectives
 
 Let $R$ be a unital exchange ring, $I$ a two-sided ideal of $R$, and
@@ -718,7 +732,7 @@ $P=P_1\oplus P_2$ and $Q=Q_1\oplus Q_2$ with $P_1\cong Q_1$ and
 $P_2,Q_2\in\mathcal{P}_I$; in particular $P\oplus Q_2\cong Q\oplus P_2$.
 Ara, Goodearl, O'Meara and Pardo prove this, by idempotent matrices, as the
 main step in their proof that the monoid $V(R)/V(I)$ is isomorphic to
-$V(R/I)$ (Proposition 1.4 and p. 112 of {cite}`AGOP1998`).
+$V(R/I)$ (Proposition 1.4 and its proof, p. 112 of {cite}`AGOP1998`).
 :::
 
 :::{prf:proof}
@@ -851,7 +865,11 @@ theorem that they print is due to Brookfield and is much shorter than
 their original one (p. 124 of {cite}`AGOP1998`). They wrote that they had been
 unable to prove the theorem with module-theoretic methods, and they credit
 the formulation in terms of refinement monoids with showing them how to
-prove it (p. 123 of {cite}`AGOP1998`); the proof above, due to Lupini
+prove it (p. 123 of {cite}`AGOP1998`). Writing with Nielsen and Perera, Ara,
+Goodearl, O'Meara and Pardo later described the theorem as standing in the
+way of attempts to construct a non-separative exchange ring, and observed
+that it still lacked a module-theoretic proof (Remark 8.5 of {cite}`AGNOPP2026`).
+The proof above, due to Lupini
 {cite}`LupiniSeparativity2026`, works instead with isomorphisms between
 finitely generated projective modules. The theorem shows that separativity
 behaves better under extensions than cancellation: there are exchange rings
