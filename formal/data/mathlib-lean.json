@@ -11796,63 +11796,6 @@
     "UniformSpace"
    ]
   },
-  "IsTopologicalGroup.of_comm_of_nhds_one": {
-   "axioms": [
-    "propext",
-    "Classical.choice",
-    "Quot.sound"
-   ],
-   "lean_kind": "theorem",
-   "signature": "IsTopologicalGroup.of_comm_of_nhds_one.{u_2} {G : Type u_2} [CommGroup G] [TopologicalSpace G]\n  (hmul : Filter.Tendsto (Function.uncurry fun x1 x2 => x1 * x2) (nhds 1 ×ˢ nhds 1) (nhds 1))\n  (hinv : Filter.Tendsto (fun x => x⁻¹) (nhds 1) (nhds 1))\n  (hleft : ∀ (x₀ : G), nhds x₀ = Filter.map (fun x => x₀ * x) (nhds 1)) : IsTopologicalGroup G",
-   "uses": [
-    "CommGroup",
-    "TopologicalSpace",
-    "Filter.Tendsto",
-    "Prod",
-    "Function.uncurry",
-    "HMul.hMul",
-    "instHMul",
-    "MulOne.toMul",
-    "MulOneClass.toMulOne",
-    "Monoid.toMulOneClass",
-    "DivInvMonoid.toMonoid",
-    "Group.toDivInvMonoid",
-    "CommGroup.toGroup",
-    "SProd.sprod",
-    "Filter",
-    "Filter.instSProd",
-    "nhds",
-    "OfNat.ofNat",
-    "One.toOfNat1",
-    "InvOneClass.toOne",
-    "DivInvOneMonoid.toInvOneClass",
-    "DivisionMonoid.toDivInvOneMonoid",
-    "DivisionCommMonoid.toDivisionMonoid",
-    "CommGroup.toDivisionCommMonoid",
-    "Inv.inv",
-    "InvOneClass.toInv",
-    "Eq",
-    "Filter.map",
-    "IsTopologicalGroup",
-    "IsTopologicalGroup.of_nhds_one",
-    "Eq.mpr",
-    "Group.toDivisionMonoid",
-    "id",
-    "Eq.trans",
-    "forall_congr",
-    "congrFun'",
-    "congrArg",
-    "funext",
-    "DivInvMonoid.toInv",
-    "mul_inv_cancel_comm",
-    "Torsor.nonempty",
-    "Group.instTorsor",
-    "Filter.tendsto_id"
-   ],
-   "uses_linked": [
-    "IsTopologicalGroup"
-   ]
-  },
   "IsTopologicalGroup.regularSpace": {
    "axioms": [
     "propext",
@@ -16216,6 +16159,8 @@
     "BaireSpace",
     "mem_residual_iff",
     "dense_iInter_of_isOpen",
+    "exists_closed_nhds_one_inv_eq_mul_subset",
+    "nhds_one_symm'",
     "Homeomorph.inv",
     "IsTopologicalGroup.regularSpace",
     "IsOpen.mul_right",
@@ -20205,6 +20150,56 @@
     "Iff.rfl"
    ],
    "uses_linked": [
+    "QuotientGroup.instContinuousConstSMul",
+    "QuotientGroup.continuous_mk"
+   ]
+  },
+  "QuotientGroup.instContinuousConstSMul": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "QuotientGroup.instContinuousConstSMul.{u_1} {G : Type u_1} [TopologicalSpace G] [Group G] [SeparatelyContinuousMul G]\n  {N : Subgroup G} : ContinuousConstSMul G (G ⧸ N)",
+   "uses": [
+    "TopologicalSpace",
+    "Group",
+    "SeparatelyContinuousMul",
+    "MulOne.toMul",
+    "MulOneClass.toMulOne",
+    "Monoid.toMulOneClass",
+    "DivInvMonoid.toMonoid",
+    "Group.toDivInvMonoid",
+    "Subgroup",
+    "ContinuousConstSMul",
+    "HasQuotient.Quotient",
+    "QuotientGroup.instHasQuotientSubgroup",
+    "QuotientGroup.instTopologicalSpace",
+    "SemigroupAction.toSMul",
+    "Monoid.toSemigroup",
+    "MulAction.toSemigroupAction",
+    "MulAction.quotient",
+    "Monoid.toMulAction",
+    "MulAction.left_quotientAction",
+    "Eq.mpr",
+    "Continuous",
+    "HSMul.hSMul",
+    "instHSMul",
+    "Function.comp",
+    "QuotientGroup.mk",
+    "id",
+    "Eq",
+    "congrArg",
+    "Eq.symm",
+    "IsOpenQuotientMap.continuous_comp_iff",
+    "QuotientGroup.isOpenQuotientMap_mk",
+    "Continuous.comp",
+    "QuotientGroup.continuous_mk",
+    "ContinuousConstSMul.continuous_const_smul",
+    "SeparatelyContinuousMul.to_continuousSMul"
+   ],
+   "uses_linked": [
     "QuotientGroup.continuous_mk"
    ]
   },
@@ -20317,6 +20312,7 @@
     "IsOpen.mul_right",
     "Homeomorph.inv",
     "QuotientGroup.t1Space_iff",
+    "QuotientGroup.instContinuousConstSMul",
     "instT3Space"
    ]
   },
@@ -20525,6 +20521,7 @@
     "Iff.rfl"
    ],
    "uses_linked": [
+    "QuotientGroup.instContinuousConstSMul",
     "QuotientGroup.continuous_mk"
    ]
   },
@@ -20892,6 +20889,7 @@
     "Homeomorph.inv",
     "Subgroup.isClosed_of_isOpen",
     "QuotientGroup.t1Space_iff",
+    "QuotientGroup.instContinuousConstSMul",
     "QuotientGroup.continuous_mk",
     "QuotientGroup.discreteTopology_iff"
    ]
@@ -20968,6 +20966,7 @@
     "Homeomorph.inv",
     "Subgroup.isClosed_of_isOpen",
     "QuotientGroup.t1Space_iff",
+    "QuotientGroup.instContinuousConstSMul",
     "QuotientGroup.continuous_mk",
     "QuotientGroup.discreteTopology_iff"
    ]
@@ -20998,6 +20997,7 @@
    ],
    "uses_linked": [
     "QuotientGroup.t1Space_iff",
+    "QuotientGroup.instContinuousConstSMul",
     "QuotientGroup.continuous_mk",
     "QuotientGroup.discreteTopology_iff"
    ]
@@ -21081,6 +21081,7 @@
    ],
    "uses_linked": [
     "QuotientGroup.t1Space_iff",
+    "QuotientGroup.instContinuousConstSMul",
     "QuotientGroup.continuous_mk",
     "QuotientGroup.discreteTopology_iff"
    ]
@@ -21894,6 +21895,29 @@
     "UniformContinuous",
     "UniformSpace.Completion.addGroup",
     "instT3Space"
+   ]
+  },
+  "UniformSpace.Completion.isUniformEmbedding_coe": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "UniformSpace.Completion.isUniformEmbedding_coe.{u_1} (α : Type u_1) [UniformSpace α] [T0Space α] :\n  IsUniformEmbedding UniformSpace.Completion.coe'",
+   "uses": [
+    "UniformSpace",
+    "T0Space",
+    "UniformSpace.toTopologicalSpace",
+    "IsUniformEmbedding",
+    "UniformSpace.Completion",
+    "UniformSpace.Completion.uniformSpace",
+    "UniformSpace.Completion.coe'",
+    "UniformSpace.Completion.comap_coe_eq_uniformity",
+    "CauchyFilter.separated_pureCauchy_injective"
+   ],
+   "uses_linked": [
+    "UniformSpace"
    ]
   },
   "UniformSpace.toCompletelyRegularSpace": {
@@ -23737,6 +23761,97 @@
     "mem_residual_iff"
    ]
   },
+  "exists_closed_nhds_one_inv_eq_mul_subset": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "exists_closed_nhds_one_inv_eq_mul_subset.{w} {G : Type w} [TopologicalSpace G] [Group G] [IsTopologicalGroup G]\n  {U : Set G} (hU : U ∈ nhds 1) : ∃ V ∈ nhds 1, IsClosed V ∧ V⁻¹ = V ∧ V * V ⊆ U",
+   "uses": [
+    "TopologicalSpace",
+    "Group",
+    "IsTopologicalGroup",
+    "Set",
+    "Membership.mem",
+    "Filter",
+    "Filter.instMembership",
+    "nhds",
+    "OfNat.ofNat",
+    "One.toOfNat1",
+    "InvOneClass.toOne",
+    "DivInvOneMonoid.toInvOneClass",
+    "DivisionMonoid.toDivInvOneMonoid",
+    "Group.toDivisionMonoid",
+    "Exists",
+    "And",
+    "IsClosed",
+    "Eq",
+    "Inv.inv",
+    "Set.inv",
+    "InvOneClass.toInv",
+    "LE.le",
+    "Set.instLE",
+    "HMul.hMul",
+    "instHMul",
+    "Set.mul",
+    "MulOne.toMul",
+    "MulOneClass.toMulOne",
+    "Monoid.toMulOneClass",
+    "DivInvMonoid.toMonoid",
+    "Group.toDivInvMonoid",
+    "Exists.casesOn",
+    "IsOpen",
+    "Set.instMembership",
+    "MulOne.toOne",
+    "exists_open_nhds_one_mul_subset",
+    "IsTopologicalGroup.toContinuousMul",
+    "And.casesOn",
+    "exists_mem_nhds_isClosed_subset",
+    "IsTopologicalGroup.regularSpace",
+    "IsOpen.mem_nhds",
+    "Min.min",
+    "Set.instMin",
+    "Filter.inter_mem",
+    "inv_mem_nhds_one",
+    "IsClosed.inter",
+    "IsClosed.inv",
+    "DivisionMonoid.toInvolutiveInv",
+    "IsTopologicalGroup.toContinuousInv",
+    "of_eq_true",
+    "Eq.trans",
+    "True",
+    "congrFun'",
+    "congrArg",
+    "Set.inter_inv",
+    "inv_inv",
+    "Set.involutiveInv",
+    "Set.inter_comm",
+    "eq_self",
+    "Trans.trans",
+    "Preorder.toLE",
+    "PartialOrder.toPreorder",
+    "ConditionallyCompletePartialOrderSup.toPartialOrder",
+    "ConditionallyCompletePartialOrder.toConditionallyCompletePartialOrderSup",
+    "ConditionallyCompleteLattice.toConditionallyCompletePartialOrder",
+    "CompleteLattice.toConditionallyCompleteLattice",
+    "CompleteBooleanAlgebra.toCompleteLattice",
+    "CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra",
+    "Set.instCompleteAtomicBooleanAlgebra",
+    "instTransLE",
+    "Set.mul_subset_mul",
+    "Set.inter_subset_left"
+   ],
+   "uses_linked": [
+    "IsTopologicalGroup",
+    "nhds_one_symm'",
+    "Homeomorph.inv",
+    "IsTopologicalGroup.regularSpace",
+    "IsOpen.mul_right",
+    "exists_open_nhds_one_mul_subset"
+   ]
+  },
   "exists_countable_union_perfect_of_isClosed": {
    "axioms": [
     "propext",
@@ -24243,6 +24358,51 @@
     "UniformSpace.Completion.instAddCommGroup",
     "IsTopologicalGroup",
     "WeakDual.isCompact_closedBall"
+   ]
+  },
+  "groupFilterBasisOfComm": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "def",
+   "signature": "groupFilterBasisOfComm.{u_1} {G : Type u_1} [CommGroup G] (sets : Set (Set G)) (nonempty : sets.Nonempty)\n  (inter_sets : ∀ (x y : Set G), x ∈ sets → y ∈ sets → ∃ z ∈ sets, z ⊆ x ∩ y) (one : ∀ U ∈ sets, 1 ∈ U)\n  (mul : ∀ U ∈ sets, ∃ V ∈ sets, V * V ⊆ U) (inv : ∀ U ∈ sets, ∃ V ∈ sets, V ⊆ (fun x => x⁻¹) ⁻¹' U) :\n  GroupFilterBasis G",
+   "uses": [
+    "CommGroup",
+    "Set",
+    "Set.Nonempty",
+    "Membership.mem",
+    "Set.instMembership",
+    "Exists",
+    "And",
+    "LE.le",
+    "Set.instLE",
+    "Min.min",
+    "Set.instMin",
+    "OfNat.ofNat",
+    "One.toOfNat1",
+    "InvOneClass.toOne",
+    "DivInvOneMonoid.toInvOneClass",
+    "DivisionMonoid.toDivInvOneMonoid",
+    "DivisionCommMonoid.toDivisionMonoid",
+    "CommGroup.toDivisionCommMonoid",
+    "HMul.hMul",
+    "instHMul",
+    "Set.mul",
+    "MulOne.toMul",
+    "MulOneClass.toMulOne",
+    "Monoid.toMulOneClass",
+    "DivInvMonoid.toMonoid",
+    "Group.toDivInvMonoid",
+    "CommGroup.toGroup",
+    "Set.preimage",
+    "Inv.inv",
+    "InvOneClass.toInv",
+    "GroupFilterBasis"
+   ],
+   "uses_linked": [
+    "GroupFilterBasis"
    ]
   },
   "group_inseparable_iff": {
@@ -25833,21 +25993,21 @@
     "residual"
    ]
   },
-  "nhds_one_symm": {
+  "nhds_one_symm'": {
    "axioms": [
     "propext",
     "Classical.choice",
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "nhds_one_symm.{u_1} (G : Type u_1) [TopologicalSpace G] [Group G] [IsTopologicalGroup G] :\n  Filter.comap Inv.inv (nhds 1) = nhds 1",
+   "signature": "nhds_one_symm'.{u_1} (G : Type u_1) [TopologicalSpace G] [Group G] [IsTopologicalGroup G] :\n  Filter.map Inv.inv (nhds 1) = nhds 1",
    "uses": [
     "TopologicalSpace",
     "Group",
     "IsTopologicalGroup",
     "Eq",
     "Filter",
-    "Filter.comap",
+    "Filter.map",
     "Inv.inv",
     "InvOneClass.toInv",
     "DivInvOneMonoid.toInvOneClass",
@@ -25865,8 +26025,7 @@
     "Homeomorph.inv",
     "DivisionMonoid.toInvolutiveInv",
     "IsTopologicalGroup.toContinuousInv",
-    "Homeomorph.symm",
-    "Homeomorph.comap_nhds_eq",
+    "Homeomorph.map_nhds_eq",
     "id",
     "congrArg",
     "inv_one"

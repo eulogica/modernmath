@@ -3459,19 +3459,6 @@
    "copyright": "2018 Patrick Massot",
    "authors": "Patrick Massot, Johannes Hölzl, Anatole Dedecker"
   },
-  "IsTopologicalGroup.of_comm_of_nhds_one": {
-   "file": "Mathlib/Topology/Algebra/Group/Neighborhood.lean",
-   "module": "Mathlib.Topology.Algebra.Group.Neighborhood",
-   "line": 254,
-   "end": 258,
-   "start": 253,
-   "kind": "theorem",
-   "doc": "",
-   "statement": "theorem IsTopologicalGroup.of_comm_of_nhds_one {G : Type*} [CommGroup G] [TopologicalSpace G]\n    (hmul : Tendsto (uncurry ((· * ·) : G → G → G)) (𝓝 1 ×ˢ 𝓝 1) (𝓝 1))\n    (hinv : Tendsto (fun x : G => x⁻¹) (𝓝 1) (𝓝 1))\n    (hleft : ∀ x₀ : G, 𝓝 x₀ = map (x₀ * ·) (𝓝 1)) : IsTopologicalGroup G",
-   "code": "@[to_additive]\ntheorem IsTopologicalGroup.of_comm_of_nhds_one {G : Type*} [CommGroup G] [TopologicalSpace G]\n    (hmul : Tendsto (uncurry ((· * ·) : G → G → G)) (𝓝 1 ×ˢ 𝓝 1) (𝓝 1))\n    (hinv : Tendsto (fun x : G => x⁻¹) (𝓝 1) (𝓝 1))\n    (hleft : ∀ x₀ : G, 𝓝 x₀ = map (x₀ * ·) (𝓝 1)) : IsTopologicalGroup G :=\n  IsTopologicalGroup.of_nhds_one hmul hinv hleft (by simpa using! tendsto_id)",
-   "copyright": "2017 Johannes Hölzl",
-   "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
-  },
   "IsTopologicalGroup.regularSpace": {
    "file": "Mathlib/Topology/Algebra/Group/Pointwise.lean",
    "module": "Mathlib.Topology.Algebra.Group.Pointwise",
@@ -5256,6 +5243,19 @@
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot, Yury Kudryashov"
   },
+  "QuotientGroup.instContinuousConstSMul": {
+   "file": "Mathlib/Topology/Algebra/Group/Quotient.lean",
+   "module": "Mathlib.Topology.Algebra.Group.Quotient",
+   "line": 73,
+   "end": 76,
+   "start": 72,
+   "kind": "instance",
+   "doc": "",
+   "statement": "instance instContinuousConstSMul : ContinuousConstSMul G (G ⧸ N)",
+   "code": "@[to_additive]\ninstance instContinuousConstSMul : ContinuousConstSMul G (G ⧸ N) where\n  continuous_const_smul γ := by\n    rw [← isOpenQuotientMap_mk.continuous_comp_iff]\n    exact continuous_mk.comp <| continuous_const_smul γ",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot, Yury Kudryashov"
+  },
   "QuotientGroup.instIsTopologicalGroup": {
    "file": "Mathlib/Topology/Algebra/Group/Quotient.lean",
    "module": "Mathlib.Topology.Algebra.Group.Quotient",
@@ -5798,6 +5798,19 @@
    "copyright": "2018 Patrick Massot",
    "authors": "Patrick Massot, Johannes Hölzl"
   },
+  "UniformSpace.Completion.isUniformEmbedding_coe": {
+   "file": "Mathlib/Topology/UniformSpace/Completion.lean",
+   "module": "Mathlib.Topology.UniformSpace.Completion",
+   "line": 356,
+   "end": 358,
+   "start": 356,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem isUniformEmbedding_coe [T0Space α] : IsUniformEmbedding ((↑) : α → Completion α)",
+   "code": "theorem isUniformEmbedding_coe [T0Space α] : IsUniformEmbedding ((↑) : α → Completion α) :=\n  { comap_uniformity := comap_coe_eq_uniformity α\n    injective := separated_pureCauchy_injective }",
+   "copyright": "2018 Patrick Massot",
+   "authors": "Patrick Massot, Johannes Hölzl"
+  },
   "UniformSpace.toCompletelyRegularSpace": {
    "file": "Mathlib/Topology/UniformSpace/Uniformizable.lean",
    "module": "Mathlib.Topology.UniformSpace.Uniformizable",
@@ -6308,6 +6321,19 @@
    "copyright": "2019 Sébastien Gouëzel",
    "authors": "Sébastien Gouëzel"
   },
+  "exists_closed_nhds_one_inv_eq_mul_subset": {
+   "file": "Mathlib/Topology/Algebra/Group/Pointwise.lean",
+   "module": "Mathlib.Topology.Algebra.Group.Pointwise",
+   "line": 439,
+   "end": 449,
+   "start": 435,
+   "kind": "theorem",
+   "doc": "Given a neighborhood `U` of the identity, one may find a neighborhood `V` of the identity which\nis closed, symmetric, and satisfies `V * V ⊆ U`.",
+   "statement": "theorem exists_closed_nhds_one_inv_eq_mul_subset {U : Set G} (hU : U ∈ 𝓝 1) :\n    ∃ V ∈ 𝓝 1, IsClosed V ∧ V⁻¹ = V ∧ V * V ⊆ U",
+   "code": "/-- Given a neighborhood `U` of the identity, one may find a neighborhood `V` of the identity which\nis closed, symmetric, and satisfies `V * V ⊆ U`. -/\n@[to_additive /-- Given a neighborhood `U` of the identity, one may find a neighborhood `V` of the\nidentity which is closed, symmetric, and satisfies `V + V ⊆ U`. -/]\ntheorem exists_closed_nhds_one_inv_eq_mul_subset {U : Set G} (hU : U ∈ 𝓝 1) :\n    ∃ V ∈ 𝓝 1, IsClosed V ∧ V⁻¹ = V ∧ V * V ⊆ U := by\n  rcases exists_open_nhds_one_mul_subset hU with ⟨V, V_open, V_mem, hV⟩\n  rcases exists_mem_nhds_isClosed_subset (V_open.mem_nhds V_mem) with ⟨W, W_mem, W_closed, hW⟩\n  refine ⟨W ∩ W⁻¹, Filter.inter_mem W_mem (inv_mem_nhds_one G W_mem), W_closed.inter W_closed.inv,\n    by simp [inter_comm], ?_⟩\n  calc\n  W ∩ W⁻¹ * (W ∩ W⁻¹)\n    ⊆ W * W := mul_subset_mul inter_subset_left inter_subset_left\n  _ ⊆ V * V := mul_subset_mul hW hW\n  _ ⊆ U := hV",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
+  },
   "exists_countable_union_perfect_of_isClosed": {
    "file": "Mathlib/Topology/Perfect.lean",
    "module": "Mathlib.Topology.Perfect",
@@ -6388,6 +6414,19 @@
    "code": "/-- The Gelfand transform as a `StarAlgEquiv` between a commutative unital C⋆-algebra over `ℂ`\nand the continuous functions on its `characterSpace`. -/\n@[simps!]\nnoncomputable def gelfandStarTransform : A ≃⋆ₐ[ℂ] C(characterSpace ℂ A, ℂ) :=\n  StarAlgEquiv.ofBijective\n    (show A →⋆ₐ[ℂ] C(characterSpace ℂ A, ℂ) from\n      { gelfandTransform ℂ A with map_star' := fun x => gelfandTransform_map_star x })\n    (gelfandTransform_bijective A)",
    "copyright": "2022 Jireh Loreaux",
    "authors": "Jireh Loreaux"
+  },
+  "groupFilterBasisOfComm": {
+   "file": "Mathlib/Topology/Algebra/FilterBasis.lean",
+   "module": "Mathlib.Topology.Algebra.FilterBasis",
+   "line": 74,
+   "end": 84,
+   "start": 71,
+   "kind": "def",
+   "doc": "`GroupFilterBasis` constructor in the commutative group case.",
+   "statement": "def groupFilterBasisOfComm {G : Type*} [CommGroup G] (sets : Set (Set G))\n    (nonempty : sets.Nonempty) (inter_sets : ∀ x y, x ∈ sets → y ∈ sets → ∃ z ∈ sets, z ⊆ x ∩ y)\n    (one : ∀ U ∈ sets, (1 : G) ∈ U) (mul : ∀ U ∈ sets, ∃ V ∈ sets, V * V ⊆ U)\n    (inv : ∀ U ∈ sets, ∃ V ∈ sets, V ⊆ (fun x ↦ x⁻¹) ⁻¹' U) : GroupFilterBasis G",
+   "code": "/-- `GroupFilterBasis` constructor in the commutative group case. -/\n@[to_additive (attr := instance_reducible)\n  /-- `AddGroupFilterBasis` constructor in the additive commutative group case. -/]\ndef groupFilterBasisOfComm {G : Type*} [CommGroup G] (sets : Set (Set G))\n    (nonempty : sets.Nonempty) (inter_sets : ∀ x y, x ∈ sets → y ∈ sets → ∃ z ∈ sets, z ⊆ x ∩ y)\n    (one : ∀ U ∈ sets, (1 : G) ∈ U) (mul : ∀ U ∈ sets, ∃ V ∈ sets, V * V ⊆ U)\n    (inv : ∀ U ∈ sets, ∃ V ∈ sets, V ⊆ (fun x ↦ x⁻¹) ⁻¹' U) : GroupFilterBasis G :=\n  { sets := sets\n    nonempty := nonempty\n    inter_sets := inter_sets _ _\n    one' := one _\n    mul' := mul _\n    inv' := inv _\n    conj' := fun x U U_in ↦ ⟨U, U_in, by simp only [mul_inv_cancel_comm, preimage_id']; rfl⟩ }",
+   "copyright": "2021 Patrick Massot",
+   "authors": "Patrick Massot"
   },
   "group_inseparable_iff": {
    "file": "Mathlib/Topology/Algebra/Group/Pointwise.lean",
@@ -6792,16 +6831,16 @@
    "copyright": "2019 Sébastien Gouëzel",
    "authors": "Sébastien Gouëzel, Yury Kudryashov"
   },
-  "nhds_one_symm": {
+  "nhds_one_symm'": {
    "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
    "module": "Mathlib.Topology.Algebra.Group.Basic",
-   "line": 245,
-   "end": 246,
-   "start": 244,
+   "line": 249,
+   "end": 250,
+   "start": 248,
    "kind": "theorem",
    "doc": "",
-   "statement": "theorem nhds_one_symm : comap Inv.inv (𝓝 (1 : G)) = 𝓝 (1 : G)",
-   "code": "@[to_additive]\ntheorem nhds_one_symm : comap Inv.inv (𝓝 (1 : G)) = 𝓝 (1 : G) :=\n  ((Homeomorph.inv G).comap_nhds_eq _).trans congr(𝓝 $inv_one)",
+   "statement": "theorem nhds_one_symm' : map Inv.inv (𝓝 (1 : G)) = 𝓝 (1 : G)",
+   "code": "@[to_additive]\ntheorem nhds_one_symm' : map Inv.inv (𝓝 (1 : G)) = 𝓝 (1 : G) :=\n  ((Homeomorph.inv G).map_nhds_eq _).trans congr(𝓝 $inv_one)",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
   },
