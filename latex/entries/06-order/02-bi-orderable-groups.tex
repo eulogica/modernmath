@@ -5,6 +5,9 @@ groups admitting one are restricted in their algebra: they have no torsion, no
 generalised torsion and unique roots. Orderability is a local property, decided
 by finite sets of elements, so that the torsion-free abelian groups, the
 torsion-free nilpotent groups and the free groups are all bi-orderable.
+The last subsection, on Chehata's group, takes most of its results from a
+preprint of Lupini posted on Zenodo \cite{LupiniChehata2026}, whose proofs
+adapt those of another \cite{LupiniThompson2026}; neither has been refereed.
 
 \begin{definition}[Bi-order]\label{def:bi-order}
 \uses{def:po-group}
@@ -188,3 +191,736 @@ If $\Sigma$ is a surface other than the projective plane and the Klein
 bottle, then $\pi_1(\Sigma)$ is bi-orderable
 \cite[Theorem~3.11]{ClayRolfsen2016}.
 \end{theorem}
+
+\subsection{Chehata's group}\label{sec:chehata-group}
+
+Chehata constructed his group as an example of an algebraically simple ordered
+group, at a time when no such group was known
+\cite[Introduction, p.~183]{Chehata1952}. Over the real field it consists of
+the increasing piecewise-linear homeomorphisms of the line with finitely many
+pieces and bounded support. Whether it is an O*-group
+(Definition~\ref{def:o-group}) is Problem~3.22 of the list of Bludov, Glass,
+Kopytov and Medvedev \cite[p.~17]{BludovGlassKopytovMedvedev2009}. Apart from
+Theorem~\ref{thm:chehata-simple} and Lemma~\ref{lem:chehata-width}, which
+follow from published work, the results below are from a preprint of Lupini
+posted on Zenodo \cite{LupiniChehata2026}, which has not been refereed; they answer
+the question for the real field and for each of its subfields: a set of
+elements generates a normal semigroup containing the identity exactly when the
+logarithms of its initial slopes and those of its final slopes each have a
+vanishing sum (Theorem~\ref{thm:chehata-normal-identities}), and every partial
+order extends to an order read off at the first or at the last point of the
+support (Theorem~\ref{thm:chehata-orders}). The positive factorisation behind
+them (Theorem~\ref{thm:chehata-absorption}) transfers an argument from another
+preprint of Lupini, on Thompson's group $F'$ \cite{LupiniThompson2026}, which
+has not been refereed either.
+
+\begin{definition}[Chehata's group]\label{def:chehata-group}
+\uses{def:bi-order}
+Let $F$ be an ordered field. \emph{Chehata's group} $G(F)$ is the group, under
+composition, of the increasing bijections $f\colon F\to F$ for which there are
+$\lambda<\mu$ in $F$ such that $f(x)=x$ whenever $x\leq\lambda$ or $x\geq\mu$
+and $[\lambda,\mu]$ is the union of finitely many closed intervals with ends
+in $F$ on each of which
+$f$ is affine. It is bi-ordered by $f<g$ if there is $a\in F$ such that
+$f(x)=g(x)$ for $x<a$ and $f(a+\varepsilon)<g(a+\varepsilon)$ for every
+sufficiently small $\varepsilon>0$ in $F$; thus $f>1$ exactly when the first
+slope of $f$ different from $1$ is greater than $1$
+\cite[Chapter~I, Section~1, pp.~183--185]{Chehata1952}. For $\alpha<\beta$ in
+$F$, $G((\alpha,\beta))$ is the subgroup of the maps that are the identity
+outside a closed interval contained in $(\alpha,\beta)$
+\cite[Chapter~I, Section~3, p.~187]{Chehata1952}. Chehata proves that the
+ordered groups $G(\mathbb{R})$ and $G((0,1))$ of the real field are
+isomorphic, and more generally that $G(F)$ and $G((\alpha,\beta))$ are
+isomorphic as ordered groups whenever $F$ has an increasing sequence that is
+unbounded in $F$ \cite[Chapter~I, Lemmas~9 and~10, pp.~188--189]{Chehata1952}.
+
+For an ordered subfield $F$ of $\mathbb{R}$ we use the interval model:
+$C_F$ is the group of the increasing homeomorphisms $f$ of $\mathbb{R}$ that
+are the identity outside a closed interval contained in $(0,1)$ and are
+piecewise affine with finitely many pieces, each of the form $x\mapsto px+q$
+with $p,q\in F$; we write $C=C_{\mathbb{R}}$. For an open interval $J$ of
+$\mathbb{R}$, $C_F(J)$ is the subgroup of the maps in $C_F$ that are the
+identity outside a closed interval contained in $J$. Restriction to $F$
+identifies $C_F((c,d))$ with the group $G((c,d))$ of the field $F$, for $c<d$
+in $F\cap[0,1]$: a map in $C_F$ and its inverse have pieces with coefficients
+in $F$, so it maps $F$ onto $F$; conversely, a map in $G((c,d))$ is affine with
+coefficients in $F$ on finitely many intervals of $F$ with ends in $F$,
+adjacent pieces agree at their common end, and the same formulas on the real
+intervals with these ends extend it continuously to the only map in
+$C_F((c,d))$ that restricts to it. For $0<a<b<1$,
+$H_F[a,b]$ is the subgroup of the maps $h\in C_F$ with $h(x)=x$ for all
+$x\notin(a,b)$. Finally $\Lambda_F=\{\log t : t\in F,\ t>0\}$, a subgroup of
+$(\mathbb{R},+)$ with $\Lambda_{\mathbb{R}}=\mathbb{R}$.
+\end{definition}
+
+\begin{definition}[Endpoint data]\label{def:chehata-endpoint-data}
+\uses{def:chehata-group, def:bi-order}
+Let $F$ be an ordered subfield of $\mathbb{R}$. For $f\in C_F$ with $f\neq1$,
+let $\operatorname{supp}(f)=\{x : f(x)\neq x\}$, $a(f)=\inf\operatorname{supp}(f)$
+and $b(f)=\sup\operatorname{supp}(f)$, and let
+\[
+\ell(f)=\log f'_+(a(f)),\qquad r(f)=\log f'_-(b(f))
+\]
+be the logarithms of the right derivative of $f$ at $a(f)$ and of its left
+derivative at $b(f)$. A \emph{bump} of $f$ is a connected component of
+$\operatorname{supp}(f)$; since $f(x)-x$ does not vanish on it, either
+$f(x)>x$ on the whole bump, which is then \emph{right-moving}, or $f(x)<x$ on
+the whole bump, which is then \emph{left-moving}. A \emph{one-bump map} is a
+map $f\neq1$ whose support is a single interval; it is right-moving or
+left-moving with its bump. For $X\subseteq C_F$, the normal subsemigroup of
+$C_F$ generated by $X$ is
+\[
+\mathcal{N}_F(X)=\{h_1x_1h_1^{-1}\cdots h_nx_nh_n^{-1} : n\geq1,\
+x_i\in X,\ h_i\in C_F\},
+\]
+and for $A\subseteq\mathbb{R}$, $\Sigma(A)=\{a_1+\dots+a_n : n\geq1,\ a_i\in A\}$,
+repetitions allowed, so that $\Sigma(\varnothing)=\varnothing$. For a bi-order
+$\prec$ of the abelian group $\Lambda_F$, put
+\[
+P_{L,\prec}=\{f\in C_F\setminus\{1\} : 0\prec\ell(f)\},\qquad
+P_{R,\prec}=\{f\in C_F\setminus\{1\} : 0\prec r(f)\}.
+\]
+Here $\ell(f)$ and $r(f)$ lie in $\Lambda_F$, since the one-sided derivatives
+of $f$ are slopes of its affine pieces, which lie in $F$
+\cite[Section~1 and Corollary~6.2]{LupiniChehata2026}.
+\end{definition}
+
+\begin{theorem}[Chehata]\label{thm:chehata-simple}
+\uses{def:chehata-group}
+Let $F$ be an ordered field and $\alpha<\beta$ in $F$. The group
+$G((\alpha,\beta))$ is simple, and it is the commutator subgroup of the group
+of the maps in $G(F)$ that are the identity outside $[\alpha,\beta]$
+\cite[Chapter~II, Theorem, p.~190]{Chehata1952}, and $G(F)$ is simple as
+well, as Chehata concludes \cite[Chapter~II, p.~197]{Chehata1952}. In
+particular, by the identification in Definition~\ref{def:chehata-group}, if $F$ is an
+ordered subfield of $\mathbb{R}$ and $c<d$ lie in $F\cap[0,1]$, then
+$C_F((c,d))$ is simple.
+\end{theorem}
+
+\begin{lemma}[Finite interpolation]\label{lem:chehata-interpolation}
+\uses{def:chehata-group}
+Let $F$ be an ordered subfield of $\mathbb{R}$, let $c<d$ lie in
+$F\cap[0,1]$ and let $J=(c,d)$.
+\begin{enumerate}
+\item If $x_1<\dots<x_n$ and $y_1<\dots<y_n$ lie in $J\cap F$, then some
+$g\in C_F(J)$ satisfies $g(x_i)=y_i$ for every $i$.
+\item If $x\in J\cap F$ and $\varphi$ is an increasing map defined on a
+neighbourhood of $x$, affine with coefficients in $F$ on each side of $x$,
+with $\varphi(x)\in J$, then some $g\in C_F(J)$ agrees with $\varphi$ on a
+neighbourhood of $x$.
+\end{enumerate}
+This is \cite[Lemma~2.1]{LupiniChehata2026} for $F=\mathbb{R}$, and holds
+over $F$ by the proof of \cite[Corollary~6.2]{LupiniChehata2026}.
+\end{lemma}
+
+\begin{proof}
+The field $F$ contains $\mathbb{Q}$, so it is dense in $\mathbb{R}$, and an
+affine map sending two points of $F$ to two points of $F$ has coefficients in
+$F$. For (1), choose $p,q\in F$ with $c<p<\min\{x_1,y_1\}$ and
+$\max\{x_n,y_n\}<q<d$, let $g$ be the identity outside $[p,q]$, and let $g$
+be affine on each interval between successive points of
+$(p,x_1,\dots,x_n,q)$, sending them to $(p,y_1,\dots,y_n,q)$; all its slopes
+are positive. For (2), choose $\delta>0$ with $x\pm\delta\in F$ such that
+$[x-\delta,x+\delta]\subseteq J$, $\varphi$ is given by its two affine
+pieces on $[x-\delta,x+\delta]$, and $\varphi$ maps this interval into $J$; the points $\varphi(x\pm\delta)$ lie in $F$.
+Choose $p,q\in J\cap F$ with $p<\min\{x-\delta,\varphi(x-\delta)\}$ and
+$q>\max\{x+\delta,\varphi(x+\delta)\}$. Let $g$ be the identity outside
+$[p,q]$, equal to $\varphi$ on $[x-\delta,x+\delta]$, and affine from
+$[p,x-\delta]$ onto $[p,\varphi(x-\delta)]$ and from $[x+\delta,q]$ onto
+$[\varphi(x+\delta),q]$. Each construction uses finitely many pieces
+\cite[Lemma~2.1]{LupiniChehata2026}.
+\end{proof}
+
+\begin{lemma}[Endpoint slopes]\label{lem:chehata-endpoint-invariance}
+\uses{def:chehata-endpoint-data}
+Let $F$ be an ordered subfield of $\mathbb{R}$ and let $g\in C_F$ with
+$g\neq1$.
+\begin{enumerate}
+\item The map $g$ has finitely many bumps, $a(g)$ and $b(g)$ lie in $F$, and
+$\ell(g)$ and $r(g)$ are non-zero elements of $\Lambda_F$.
+\item For every $h\in C$, $\ell(hgh^{-1})=\ell(g)$ and $r(hgh^{-1})=r(g)$;
+moreover $\ell(g^{-1})=-\ell(g)$ and $r(g^{-1})=-r(g)$.
+\item $\ell(g)>0$ if and only if the first bump of $g$ is right-moving, and
+$r(g)<0$ if and only if the last bump of $g$ is right-moving.
+\end{enumerate}
+\cite[Sections~1 and~2, equations~(7) and~(8), and the proof of Corollary~6.2]{LupiniChehata2026}.
+\end{lemma}
+
+\begin{proof}
+On each of its finitely many affine pieces, a map different from the identity
+has at most one fixed point, so $\operatorname{supp}(g)$ is a finite union of
+open intervals. The set $\operatorname{supp}(g)$ is open, so $a=a(g)$ is fixed
+by $g$, and on some interval $[a,a+\delta)$ the map $g$ is
+$x\mapsto a+\rho(x-a)$ with $\rho=g'_+(a)\in F$, $\rho>0$. If $\rho=1$, then
+$g$ would be the identity on $[a,a+\delta)$, against $a=\inf
+\operatorname{supp}(g)$; so $\ell(g)=\log\rho$ is a non-zero element of
+$\Lambda_F$, and $a$, the fixed point of the affine piece $x\mapsto px+q$ of
+$g$ to the right of $a$, equals $q/(1-p)\in F$. The same argument at $b(g)$
+gives (1). For (2), $\operatorname{supp}(hgh^{-1})=h(\operatorname{supp}(g))$,
+so $a(hgh^{-1})=h(a(g))$, and the one-sided chain rule gives
+\[
+(hgh^{-1})'_+(h(a))=(h^{-1})'_+(h(a))\,g'_+(a)\,h'_+(a)=g'_+(a),
+\]
+since $(h^{-1})'_+(h(a))\,h'_+(a)=(h^{-1}h)'_+(a)=1$; left derivatives give
+the statement at $b(g)$. The inverse $g^{-1}$ has the same support, and its
+one-sided derivatives at $a(g)$ and $b(g)$ are the inverses of those of $g$.
+For (3), on $(a,a+\delta)$ we have $g(x)>x$ if and only if $\rho>1$, and this
+interval lies in the first bump. Near $b=b(g)$, $g(x)=b+\sigma(x-b)$ with
+$\sigma=g'_-(b)$, and for $x<b$ this exceeds $x$ if and only if $\sigma<1$,
+that is, $r(g)<0$ \cite[Section~2]{LupiniChehata2026}.
+\end{proof}
+
+\begin{lemma}[Local commutator width]\label{lem:chehata-width}
+\uses{def:chehata-group, def:chehata-endpoint-data, thm:chehata-simple}
+Let $F$ be an ordered subfield of $\mathbb{R}$ and let $c<d$ lie in
+$F\cap[0,1]$. The group $C_F((c,d))$ is perfect, and each of its elements is a
+product of at most two commutators $h^{-1}k^{-1}hk$ with $h,k\in C_F((c,d))$.
+This follows from Chehata's simplicity theorem
+\cite[Chapter~II, Theorem, p.~190]{Chehata1952} and a theorem of Gal and
+Gismatullin, which they note applies to Chehata's groups
+\cite[Theorem~3.1 and Remark~3.5]{GalGismatullin2017}.
+\end{lemma}
+
+\begin{proof}
+Put $J=(c,d)$ and $\Gamma=C_F(J)$. The group $\Gamma$ is simple by
+Theorem~\ref{thm:chehata-simple}. It is not abelian: if $p<q<s<t$ lie in
+$J\cap F$, let $g_1$ be the identity outside $[p,s]$ and affine on $[p,x]$
+and on $[x,s]$ with $g_1(x)=x'$, for some $x<x'$ in $(p,s)\cap F$, and define
+$g_2$ in the same way on $[q,t]$; they are one-bump maps in $\Gamma$ with
+supports $(p,s)$ and $(q,t)$. If they commuted, then $g_1$ would
+map $\operatorname{supp}(g_2)=(q,t)$ onto itself, whereas $g_1(q)\neq q$ and
+$g_1(t)=t$. So the commutator subgroup of $\Gamma$ is a non-trivial normal
+subgroup, hence equal to $\Gamma$.
+
+The group $\Gamma$ acts on the linearly ordered set $I=J\cap F$. The action
+is faithful, since an element fixing $I$ fixes $J$ by density and is the
+identity outside $J$; it is order-preserving; it is bounded, since every
+element is the identity outside some $[p,q]$ with $p<q$ in $I$; and it is
+proximal: given $u<v$ and $s<t$ in $I$, choose $s'<s$ and $t'>t$ in $I$, and
+$\lambda<\min\{u,s'\}$ and $\mu>\max\{v,t'\}$ in $I$; the map that is the
+identity outside $[\lambda,\mu]$ and sends $\lambda,u,v,\mu$ to
+$\lambda,s',t',\mu$, affine in between, is the conjugator in the proof of
+Chehata's Lemma~1 \cite[Chapter~I, Lemma~1, p.~185]{Chehata1952}. It lies in
+$\Gamma$ and maps the interval of $I$ between $u$ and $v$ onto the one between
+$s'$ and $t'$, which contains the interval between $s$ and $t$. Gal and
+Gismatullin call this action of Chehata's groups doubly transitive
+\cite[Remark~3.5, p.~118]{GalGismatullin2017}. By a theorem of Gal and
+Gismatullin, the commutator subgroup of such a group has commutator width at
+most two \cite[Theorem~3.1, p.~117]{GalGismatullin2017}: each element of its
+commutator subgroup is a product of at most two commutators of its elements
+\cite[Section~2]{GalGismatullin2017}. As $\Gamma$ is perfect, this applies to
+$\Gamma$ itself; their commutator $ghg^{-1}h^{-1}$ is $h'^{-1}k'^{-1}h'k'$
+for $h'=g^{-1}$ and $k'=h^{-1}$. The argument is
+\cite[Lemma~2.2 and the proof of Corollary~6.2]{LupiniChehata2026}.
+\end{proof}
+
+\begin{lemma}[Endpoint orders]\label{lem:chehata-endpoint-cones}
+\uses{def:chehata-endpoint-data, lem:chehata-endpoint-invariance, prop:bi-order-cone}
+Let $F$ be an ordered subfield of $\mathbb{R}$ and $\prec$ a bi-order of
+$\Lambda_F$. Each of $P_{L,\prec}$ and $P_{R,\prec}$ is the positive cone of a
+bi-order of $C_F$: it is closed under products and under conjugation by
+$C_F$, and every $g\in C_F$ satisfies exactly one of $g=1$, $g\in P$ and
+$g^{-1}\in P$. This is \cite[Lemma~2.3]{LupiniChehata2026} for
+$F=\mathbb{R}$, and \cite[Corollary~6.2]{LupiniChehata2026} for every $F$.
+\end{lemma}
+
+\begin{proof}
+By Lemma~\ref{lem:chehata-endpoint-invariance}, $\ell$ is invariant under
+conjugation, and $\ell(g)$ is a non-zero element of $\Lambda_F$ with
+$\ell(g^{-1})=-\ell(g)$ for $g\neq1$; this gives invariance under conjugation
+and the trichotomy. Let $f,g\in P_{L,\prec}$. If $a(f)<a(g)$, then $fg$
+agrees with $f$ near $a(f)$, and if $a(g)<a(f)$, it agrees with $g$ near
+$a(g)$; in both cases $fg\neq1$ and $\ell(fg)$ is $\ell(f)$ or $\ell(g)$. If
+$a(f)=a(g)=a$, both maps fix $a$ and are affine just to its right, so
+$fg$ is affine just to the right of $a$ with slope $f'_+(a)g'_+(a)$, whose
+logarithm $\ell(f)+\ell(g)$ is $\prec$-positive, hence non-zero; so $a$ is
+still the first point of the support of $fg$, and $fg\in P_{L,\prec}$. For
+$P_{R,\prec}$, use the larger of $b(f)$ and $b(g)$ when they differ, and the
+sum $r(f)+r(g)$ when they agree. Proposition~\ref{prop:bi-order-cone} turns
+these cones into bi-orders \cite[Lemma~2.3]{LupiniChehata2026}.
+\end{proof}
+
+\begin{lemma}[Creation of an endpoint germ]\label{lem:chehata-creation}
+\uses{def:chehata-endpoint-data, lem:chehata-interpolation, lem:chehata-endpoint-invariance}
+Let $F$ be an ordered subfield of $\mathbb{R}$, and let
+$x_1,\dots,x_n\in C_F\setminus\{1\}$ satisfy $\ell(x_1)+\dots+\ell(x_n)=0$.
+For every $s\in\Lambda_F\setminus\{0\}$ there are $h_1,\dots,h_n\in C_F$ such
+that
+\[
+w=h_1x_1h_1^{-1}\cdots h_nx_nh_n^{-1}\neq1\quad\text{and}\quad\ell(w)=s.
+\]
+The same holds with $r$ in place of $\ell$. This is
+\cite[Lemma~3.1]{LupiniChehata2026} for $F=\mathbb{R}$, and holds over $F$
+by the proof of \cite[Corollary~6.2]{LupiniChehata2026}.
+\end{lemma}
+
+\begin{proof}
+Fix $a\in(0,1)\cap F$. Since each $a(x_i)$ lies in $F$, by
+Lemma~\ref{lem:chehata-endpoint-invariance}, Lemma~\ref{lem:chehata-interpolation}
+gives conjugates $y_i=h_ix_ih_i^{-1}$ with $a(y_i)=a$, and
+$\ell(y_i)=\ell(x_i)$. Put $f=y_1$ and $W=y_1\cdots y_n$. Each $y_i$ is the
+identity to the left of $a$, fixes $a$ and is affine just to its right; the
+product of their slopes there is $\exp\bigl(\sum_i\ell(x_i)\bigr)=1$, so $W$
+is the identity on $(-\infty,a+\varepsilon)$ for some $\varepsilon>0$. The
+slope $\rho=f'_+(a)$ differs from $1$. Shrinking $\varepsilon$, we may assume
+that $f(x)=a+\rho(x-a)$ on $[a,a+\varepsilon)$; choose $c<d$ in $F$ with
+$[c,d]$ and $f([c,d])$ disjoint and contained in $(a,a+\varepsilon)$ (take
+$c$ close to $a$ and $d$ close to $c$). For $t\in F$ with $t>0$ and $t\neq1$,
+let $k$ be the identity outside $(c,d)$, of slope $t$ on
+$[c,c+(d-c)/(t+1)]$ and of slope $t^{-1}$ on the rest of $[c,d]$; it is a
+one-bump map in $C_F$ with $k'_+(c)=t$. Replacing only the first conjugator,
+\[
+W'=(kfk^{-1})y_2\cdots y_n=k\,(fk^{-1}f^{-1})\,W ,
+\]
+and the factors $k$ and $fk^{-1}f^{-1}$ have the disjoint non-empty supports
+$(c,d)$ and $f((c,d))$, inside $(a,a+\varepsilon)$, where $W$ is the identity.
+So $W'\neq1$, and $W'$ is a product of $n$ conjugates of $x_1,\dots,x_n$ in
+this order. If $\rho>1$, then $f((c,d))$ lies to the right of $(c,d)$, the
+first germ of $W'$ is that of $k$ at $c$, and $\ell(W')=\log t$; if
+$\rho<1$, it lies to the left, the first germ of $W'$ is that of
+$fk^{-1}f^{-1}$ at $f(c)$, and $\ell(W')=-\log t$. Take $t=e^s$ in the first
+case and $t=e^{-s}$ in the second; both lie in $F$, as $s\in\Lambda_F$.
+
+For $r$, conjugate by the reflection $\iota(x)=1-x$: it maps $C_F$ onto
+itself by conjugation, and the chain rule gives
+$\ell(\iota g\iota)=r(g)$ and $r(\iota g\iota)=\ell(g)$. Apply the first part
+to $\iota x_1\iota,\dots,\iota x_n\iota$ and conjugate the resulting word back
+by $\iota$ \cite[Lemma~3.1]{LupiniChehata2026}.
+\end{proof}
+
+\begin{lemma}[One-copy bridge]\label{lem:chehata-bridge}
+\uses{def:chehata-endpoint-data, lem:chehata-interpolation, lem:chehata-endpoint-invariance}
+Let $F$ be an ordered subfield of $\mathbb{R}$, let $u,v\in C_F$ be such that
+the first bump of $u$ and the last bump of $v$ are right-moving, and let
+$\alpha<\zeta$ lie in $(0,1)\cap F$. There are conjugates $U$ of $u$ and $V$
+of $v$ by elements of $C_F$ such that $VU$ is a right-moving one-bump map with
+support $(\alpha,\zeta)$, $\ell(VU)=\ell(u)$ and $r(VU)=r(v)$. If instead the
+first bump of $u$ and the last bump of $v$ are left-moving, there are such
+conjugates with $UV$ a left-moving one-bump map with support
+$(\alpha,\zeta)$, $\ell(UV)=\ell(u)$ and $r(UV)=r(v)$. This is
+\cite[Lemma~3.2]{LupiniChehata2026} for $F=\mathbb{R}$, and holds over $F$ by
+the proof of \cite[Corollary~6.2]{LupiniChehata2026}.
+\end{lemma}
+
+\begin{proof}
+Choose $\alpha<\beta<\gamma<\delta<\varepsilon<\zeta$ in $F$. In the first
+bump of $u$ choose $x,y\in F$ with $a(u)<x<u(x)<y$, and choose
+$t\in(\gamma,\delta)\cap F$. By Lemma~\ref{lem:chehata-interpolation}, a
+conjugator sends $(a(u),x,u(x),y,b(u))$ to $(\alpha,\beta,t,\delta,\varepsilon)$;
+the conjugate $U$ has support between $\alpha$ and $\varepsilon$, satisfies
+$U(z)>z$ on $(\alpha,\delta]$, which lies in the image of the first bump, and
+$U(\beta)=t>\gamma$. In the last bump of $v$ choose $y'<x'$ in $F$ with
+$v(x')<b(v)$, choose $t'\in(\varepsilon,\zeta)\cap F$, and send
+$(a(v),y',x',v(x'),b(v))$ to $(\beta,\gamma,\delta,t',\zeta)$; the conjugate
+$V$ has support between $\beta$ and $\zeta$, satisfies $V(z)>z$ on
+$[\gamma,\zeta)$, and $V(\delta)=t'>\varepsilon$. In both cases the five
+source points are distinct and lie in $(0,1)\cap F$.
+
+We check $VU(z)>z$ for $\alpha<z<\zeta$. If $z<\beta$, put $y=U(z)>z$; since
+$y<U(\beta)<\delta$, either $y\leq\beta$ and $V(y)=y$, or $\beta<y<\gamma$ and
+$V(y)>V(\beta)=\beta>z$, or $\gamma\leq y<\delta$ and $V(y)>y$. If
+$\beta\leq z<\delta$, then $\gamma<U(\beta)\leq U(z)<U(\varepsilon)=\varepsilon$
+and $U(z)>z$, so $VU(z)>U(z)>z$. If $\delta\leq z\leq\varepsilon$, then
+$U(z)\geq U(\delta)>\delta$, so $VU(z)>V(\delta)>\varepsilon\geq z$. If
+$\varepsilon<z<\zeta$, then $U(z)=z$ and $V(z)>z$. Both maps fix every point
+outside $(\alpha,\zeta)$. So $VU$ is a right-moving one-bump map with support
+$(\alpha,\zeta)$; it agrees with $U$ near $\alpha$ and with $V$ near $\zeta$,
+and Lemma~\ref{lem:chehata-endpoint-invariance} gives its endpoint
+logarithms. In the left-moving case, apply this to $u^{-1}$ and $v^{-1}$,
+whose first and last bumps are right-moving, and invert the product: the
+inverse of $V'U'$ is $U'^{-1}V'^{-1}$, a product of a conjugate of $u$ and a
+conjugate of $v$, with the endpoint logarithms of $u$ and $v$ by
+Lemma~\ref{lem:chehata-endpoint-invariance} \cite[Lemma~3.2]{LupiniChehata2026}.
+\end{proof}
+
+\begin{definition}[Conjugacy corrections]\label{def:chehata-corrections}
+\uses{def:chehata-endpoint-data}
+Let $F$ be an ordered subfield of $\mathbb{R}$ and let $f\in C_F$ be a
+right-moving one-bump map with support $(a,b)$. For $h\in H_F[a,b]$ the
+\emph{correction} of $h$ is $c_h=f^{-1}hfh^{-1}$; let
+$\mathcal{K}_f=\{c_h : h\in H_F[a,b]\}$, let $\mathcal{K}_f^m$ be the set of
+products of exactly $m$ elements of $\mathcal{K}_f$, and let
+\[
+\Gamma_m(f)=\{h_1fh_1^{-1}\cdots h_mfh_m^{-1} : h_1,\dots,h_m\in H_F[a,b]\}.
+\]
+Every power $f^L$ with $L\geq1$ is again a right-moving one-bump map with
+support $(a,b)$, so $\mathcal{K}_{f^L}$ is defined with the same conjugators.
+For $x_0\in(a,b)\cap F$, the \emph{orbit grid} of $f$ is $x_j=f^j(x_0)$ for
+$j\in\mathbb{Z}$, with cells $D_j=(x_j,x_{j+1})$
+\cite[Section~4, equations~(10) and~(13)]{LupiniChehata2026}.
+\end{definition}
+
+\begin{lemma}[Corrections]\label{lem:chehata-corrections}
+\uses{def:chehata-corrections}
+Let $F$ be an ordered subfield of $\mathbb{R}$ and let $f\in C_F$ be a
+right-moving one-bump map with support $(a,b)$.
+\begin{enumerate}
+\item Every correction $c_h$ lies in $C_F((a,b))$. The set $\mathcal{K}_f$
+contains $1$, and $f^{-1}\mathcal{K}_ff$ equals $\mathcal{K}_f$.
+\item $f^{-m}\Gamma_m(f)=\mathcal{K}_f^m$ for every $m\geq1$, and
+$\mathcal{K}_{f^L}\subseteq\mathcal{K}_f^L$ for every $L\geq1$.
+\item If $h,k\in C_F$ are the identity outside a compact subset of a union
+$V$ of open intervals contained in $(a,b)$ with $V\cap f^{-1}(V)=\varnothing$,
+then $h^{-1}k^{-1}hk=c_hc_kc_{(hk)^{-1}}\in\mathcal{K}_f^3$.
+\end{enumerate}
+This is \cite[Lemma~4.2]{LupiniChehata2026} for $F=\mathbb{R}$, and holds
+over $F$ by the proof of \cite[Corollary~6.2]{LupiniChehata2026}.
+\end{lemma}
+
+\begin{proof}
+For (1), $h$ and $f$ fix $a$ and are affine just to its right, and affine
+maps fixing $a$ commute, so $c_h$ is the identity near $a$; similarly near
+$b$, and $c_h$ is the identity outside $(a,b)$. Also $c_1=1$, and
+$f^{-1}c_hf=c_{f^{-1}hf}$ and $fc_hf^{-1}=c_{fhf^{-1}}$, where $f^{\pm1}hf^{\mp1}$
+lie in $H_F[a,b]$. For (2), write $hfh^{-1}=fc_h$ and move the powers of $f$
+to the left:
+\[
+f^{-m}\prod_{i=1}^{m}h_ifh_i^{-1}=f^{-m}\prod_{i=1}^{m}(fc_{h_i})
+=\prod_{i=1}^{m}f^{-(m-i)}c_{h_i}f^{m-i};
+\]
+by (1), the factors on the right range over $\mathcal{K}_f$ independently, and
+the correspondence can be run backwards from any list of $m$ corrections.
+For the inclusion, telescope:
+$f^{-L}hf^Lh^{-1}=\prod_{j=1}^{L}f^{-(L-j)}c_hf^{L-j}\in\mathcal{K}_f^L$. For
+(3), put $h^*=f^{-1}hf$ and $k^*=f^{-1}kf$, which are the identity outside
+$f^{-1}(V)$, so that they commute with $h$ and $k$. Then $c_h=h^*h^{-1}$,
+$c_k=k^*k^{-1}$, $c_{(hk)^{-1}}=(h^*k^*)^{-1}hk$, and
+\[
+c_hc_kc_{(hk)^{-1}}=h^*h^{-1}k^*k^{-1}k^{*-1}h^{*-1}hk=h^{-1}k^{-1}hk.
+\]
+Here $h,k\in H_F[a,b]$. These are the normal-form and displacement
+calculations of \cite[Lemmas~4.2 and~4.5]{LupiniThompson2026}, as
+\cite[Lemma~4.2]{LupiniChehata2026} records.
+\end{proof}
+
+\begin{lemma}[Correction on the cells]\label{lem:chehata-packing}
+\uses{def:chehata-corrections, lem:chehata-corrections, lem:chehata-width}
+Let $F$ be an ordered subfield of $\mathbb{R}$, let $f\in C_F$ be a
+right-moving one-bump map with support $(a,b)$, and let $(x_j)$ be an orbit
+grid of $f$. If $w\in C_F((a,b))$ is the identity on a neighbourhood of every
+$x_j$, then $w\in\mathcal{K}_f^{12}$. This is
+\cite[Lemma~4.3]{LupiniChehata2026} for $F=\mathbb{R}$, and holds over $F$ by
+the proof of \cite[Corollary~6.2]{LupiniChehata2026}.
+\end{lemma}
+
+\begin{proof}
+The sequence $(x_j)$ is increasing, since $f$ moves points of $(a,b)$ to the
+right, and it tends to $a$ as $j\to-\infty$ and to $b$ as $j\to+\infty$, since
+a limit inside $(a,b)$ would be a fixed point of $f$. So a compact subset of
+$(a,b)$ meets finitely many cells, and the points $x_j$ lie in $F$. Let $w_j$
+be the map equal to $w$ on $D_j$ and to the identity elsewhere; as $w$ fixes
+neighbourhoods of $x_j$ and $x_{j+1}$, $w_j\in C_F(D_j)$, only finitely many
+$w_j$ differ from $1$, and $w$ is their product. By
+Lemma~\ref{lem:chehata-width}, $w_j=[p_{j,1},q_{j,1}][p_{j,2},q_{j,2}]$ with
+entries in $C_F(D_j)$, where $[h,k]=h^{-1}k^{-1}hk$. Maps supported in
+distinct cells commute, so for each parity $\epsilon$ of $j$ and each
+$\rho\in\{1,2\}$,
+\[
+\prod_{j\equiv\epsilon}[p_{j,\rho},q_{j,\rho}]
+=\Bigl[\prod_{j\equiv\epsilon}p_{j,\rho},\prod_{j\equiv\epsilon}q_{j,\rho}\Bigr],
+\]
+the products running over the finitely many relevant $j$ of that parity, and
+$w$ is the product of these four packed commutators. The union $V$ of the
+cells of one parity satisfies $V\cap f^{-1}(V)=\varnothing$, since
+$f^{-1}(D_j)=D_{j-1}$, and the entries are the identity outside a compact
+subset of $V$. Part (3) of Lemma~\ref{lem:chehata-corrections} puts each
+packed commutator in $\mathcal{K}_f^3$, so $w\in\mathcal{K}_f^{12}$. This
+is the packing argument of \cite[Lemma~4.8]{LupiniThompson2026}, as
+\cite[Lemma~4.3]{LupiniChehata2026} records.
+\end{proof}
+
+\begin{lemma}[Grid correction]\label{lem:chehata-grid}
+\uses{def:chehata-corrections, lem:chehata-corrections, lem:chehata-packing, lem:chehata-width, lem:chehata-interpolation}
+Let $F$ be an ordered subfield of $\mathbb{R}$, let $f\in C_F$ be a
+right-moving one-bump map with support $(a,b)$, and let $(x_j)$ be an orbit
+grid of $f$. If $u\in C_F((a,b))$ satisfies $x_{j-1}<u(x_j)<x_{j+1}$ for
+every $j\in\mathbb{Z}$, then $u\in\mathcal{K}_f^{60}$. This is
+\cite[Lemma~4.4]{LupiniChehata2026} for $F=\mathbb{R}$, and holds over $F$ by
+the proof of \cite[Corollary~6.2]{LupiniChehata2026}.
+\end{lemma}
+
+\begin{proof}
+Choose $t_j\in F$ with
+$\max\{x_j,u(x_j)\}<t_j<\min\{x_{j+1},u(x_{j+1})\}$: the inequalities
+$u(x_j)<x_{j+1}$ and $x_j<u(x_{j+1})$ are hypotheses, and the others hold as
+$u$ is increasing. The intervals $J_j=(t_{j-1},t_j)$ are disjoint, contain
+$x_j$ and $u(x_j)$, and lie in $(x_{j-1},x_{j+1})$. By part (2) of
+Lemma~\ref{lem:chehata-interpolation}, some $v_j\in C_F(J_j)$ has the germ of
+$u$ at $x_j$; take $v_j=1$ when that germ is trivial, which happens for all
+but finitely many $j$, as only finitely many $x_j$ lie in the closure of the
+support of $u$. The product $v$ of the $v_j$ maps each $J_j$ onto itself and
+agrees with $u$ near every $x_j$, so $w=v^{-1}u\in C_F((a,b))$ is the identity
+near every $x_j$ and $w\in\mathcal{K}_f^{12}$ by
+Lemma~\ref{lem:chehata-packing}.
+
+Split the non-trivial $v_j$ into four classes by the residue of $j$ modulo
+$4$, and let $U$ be the union of the $J_j$ of one class. Since
+$J_j\subseteq(x_{j-1},x_{j+1})$ and $f^{-2}(J_j)\subseteq(x_{j-3},x_{j-1})$,
+we get $U\cap f^{-2}(U)=\varnothing$. Write each $v_j$ of the class as two
+commutators with entries in $C_F(J_j)$, by Lemma~\ref{lem:chehata-width},
+and pack them as in the proof of Lemma~\ref{lem:chehata-packing} into two
+commutators with entries that are the identity outside a compact subset of
+$U$. Part (3) of Lemma~\ref{lem:chehata-corrections}, for the right-moving
+one-bump map $f^2$, puts their product in $\mathcal{K}_{f^2}^6$, which lies in
+$\mathcal{K}_f^{12}$ by part (2). The $v_j$ commute, so $v\in\mathcal{K}_f^{48}$
+and $u=vw\in\mathcal{K}_f^{60}$. This transfers the proof of
+\cite[Theorem~5.1]{LupiniThompson2026}, as
+\cite[Lemma~4.4]{LupiniChehata2026} records.
+\end{proof}
+
+\begin{corollary}[Sparse grid]\label{cor:chehata-sparse-grid}
+\uses{lem:chehata-grid, lem:chehata-corrections}
+Let $F$ be an ordered subfield of $\mathbb{R}$, let $f\in C_F$ be a
+right-moving one-bump map with support $(a,b)$, let $x_0\in(a,b)\cap F$, let
+$L\geq1$ and $X_j=f^{Lj}(x_0)$ for $j\in\mathbb{Z}$. If $u\in C_F((a,b))$
+satisfies $X_{j-1}<u(X_j)<X_{j+1}$ for every $j$, then
+$u\in\mathcal{K}_f^{60L}$
+\cite[Section~4, equation~(15), and the proof of Corollary~6.2]{LupiniChehata2026}.
+\end{corollary}
+
+\begin{proof}
+The points $X_j$ form an orbit grid of the right-moving one-bump map $f^L$,
+so $u\in\mathcal{K}_{f^L}^{60}$ by Lemma~\ref{lem:chehata-grid}, and
+$\mathcal{K}_{f^L}\subseteq\mathcal{K}_f^L$ by part (2) of
+Lemma~\ref{lem:chehata-corrections}.
+\end{proof}
+
+\begin{theorem}[Equal-germ absorption]\label{thm:chehata-absorption}
+\uses{def:chehata-corrections, lem:chehata-corrections, cor:chehata-sparse-grid}
+Let $F$ be an ordered subfield of $\mathbb{R}$ and let $f,g\in C_F$ be
+right-moving one-bump maps with the same support $(a,b)$. The following are
+equivalent:
+\begin{enumerate}
+\item $f'_+(a)=g'_+(a)$ and $f'_-(b)=g'_-(b)$;
+\item for some $m\geq1$, $g^m$ is a product of exactly $m$ conjugates of $f$
+by elements of $H_F[a,b]$, that is, $g^m\in\Gamma_m(f)$;
+\item $g^m\in\Gamma_m(f)$ for every sufficiently large $m$.
+\end{enumerate}
+This is \cite[Theorem~4.1]{LupiniChehata2026} for $F=\mathbb{R}$, and holds
+over $F$ by the proof of \cite[Corollary~6.2]{LupiniChehata2026}; it is the
+analogue for $C$ of \cite[Theorem~1.2]{LupiniThompson2026}.
+\end{theorem}
+
+\begin{proof}
+Assume (1). Choose $x_0\in(a,b)\cap F$ and an increasing homeomorphism
+$\theta\colon(a,b)\to\mathbb{R}$ with $\theta(x_0)=0$ and
+$\theta f\theta^{-1}(t)=t+1$: take any increasing homeomorphism of
+$[x_0,f(x_0)]$ onto $[0,1]$ and extend it by $\theta(f^j(x))=\theta(x)+j$. The
+maps $f$ and $g$ fix $a$ and are affine just to its right with the same slope,
+so they agree near $a$, and similarly near $b$. Hence
+$G=\theta g\theta^{-1}$ equals $t\mapsto t+1$ outside a compact interval
+$[A,B]$, and $G(t)>t$ for all $t$. Put
+\[
+\varepsilon=\min_{[A,B]}(G(t)-t)>0,\quad M=\max_{[A,B]}|G(t)-t-1|,\quad
+N=1+\Bigl\lceil\frac{B-A}{\varepsilon}\Bigr\rceil .
+\]
+A forward orbit of $G$ increases and has at most $N$ terms in $[A,B]$, which
+are at least $\varepsilon$ apart, and every other step is a unit
+translation, so with $K=MN$,
+\[
+|G^m(t)-t-m|\leq K\qquad(t\in\mathbb{R},\ m\geq1).
+\]
+For each $m$, the maps $f^m$ and $g^m$ agree near $a$ and near $b$, so
+$u_m=f^{-m}g^m\in C_F((a,b))$. Choose an integer $L>K$ and put
+$X_j=f^{Lj}(x_0)$, so that $\theta(X_j)=Lj$. Then
+\[
+\theta(u_m(X_j))=G^m(Lj)-m\in[Lj-K,Lj+K]\subseteq(Lj-L,Lj+L),
+\]
+so $X_{j-1}<u_m(X_j)<X_{j+1}$, and $u_m\in\mathcal{K}_f^{60L}$ for every $m$
+by Corollary~\ref{cor:chehata-sparse-grid}. For $m\geq60L$, padding with the
+correction $1$ gives $u_m\in\mathcal{K}_f^m$, and part (2) of
+Lemma~\ref{lem:chehata-corrections} gives $g^m=f^mu_m\in\Gamma_m(f)$. This
+proves that (1) implies (3), and (3) implies (2) trivially. Finally, every
+$h\in H_F[a,b]$ fixes $a$, and by the one-sided chain rule $hfh^{-1}$ has
+right derivative $f'_+(a)$ at $a$; one-sided derivatives at the common fixed
+point $a$ multiply, so every element of $\Gamma_m(f)$ has right derivative
+$f'_+(a)^m$ at $a$, and similarly $f'_-(b)^m$ at $b$. If $g^m\in\Gamma_m(f)$,
+then $g'_+(a)^m=f'_+(a)^m$ and $g'_-(b)^m=f'_-(b)^m$, and taking positive
+$m$-th roots gives (1). The argument is the orbit-drift argument of
+\cite[Lemma~6.1 and Theorem~6.3]{LupiniThompson2026}, as
+\cite[Theorem~4.1]{LupiniChehata2026} records.
+\end{proof}
+
+\begin{theorem}[Normal identities]\label{thm:chehata-normal-identities}
+\uses{def:chehata-endpoint-data, def:chehata-corrections, lem:chehata-endpoint-invariance, lem:chehata-creation, lem:chehata-bridge, thm:chehata-absorption}
+Let $F$ be an ordered subfield of $\mathbb{R}$. For every subset $X$ of
+$C_F\setminus\{1\}$,
+\[
+1\in\mathcal{N}_F(X)\iff 0\in\Sigma(\ell(X))\ \text{and}\
+0\in\Sigma(r(X)).
+\]
+This is \cite[Theorem~1.1]{LupiniChehata2026} for $F=\mathbb{R}$, and
+\cite[Corollary~6.2]{LupiniChehata2026} for every $F$.
+\end{theorem}
+
+\begin{proof}
+Suppose that $1=y_1\cdots y_n$, where each $y_i$ is a conjugate of some
+$x_i\in X$, and let $a=\min_ia(y_i)$. Every $y_i$ fixes $a$; those with
+$a(y_i)>a$ are the identity near $a$, and the others, a non-empty set,
+are affine just to the right of $a$. The product of their right derivatives
+at $a$ is $1$, so their logarithms, which are the numbers $\ell(x_i)$ by
+Lemma~\ref{lem:chehata-endpoint-invariance}, have sum $0$, and
+$0\in\Sigma(\ell(X))$. Left derivatives at $\max_ib(y_i)$ give
+$0\in\Sigma(r(X))$.
+
+Conversely, suppose that both relations hold, and put $S=\mathcal{N}_F(X)$.
+Applying Lemma~\ref{lem:chehata-creation} twice to a list of elements of $X$
+with $\ell$-values of sum $0$, and twice to a list with $r$-values of sum $0$,
+gives $u_+,u_-,v_+,v_-\in S$ with
+\[
+\ell(u_\pm)=\pm\log2,\qquad r(v_\pm)=\pm\log2 ,
+\]
+since $\log2\in\Lambda_F$. Fix $a<b$ in $(0,1)\cap F$. By part (3) of
+Lemma~\ref{lem:chehata-endpoint-invariance}, the first bump of $u_+$ and the
+last bump of $v_-$ are right-moving, and the first bump of $u_-$ and the last
+bump of $v_+$ are left-moving. Lemma~\ref{lem:chehata-bridge} gives a
+right-moving one-bump map $p\in S$ with support $(a,b)$, $\ell(p)=\log2$ and
+$r(p)=-\log2$, and a left-moving one-bump map $q\in S$ with support $(a,b)$,
+$\ell(q)=-\log2$ and $r(q)=\log2$. Then $p$ and $q^{-1}$ are right-moving
+one-bump maps with support $(a,b)$ and the same endpoint slopes $2$ and
+$1/2$, so Theorem~\ref{thm:chehata-absorption} gives
+$q^{-m}\in\Gamma_m(p)\subseteq\mathcal{N}_F(\{p\})\subseteq S$ for some $m$.
+As $q^m\in S$, we get $1=q^mq^{-m}\in S$
+\cite[Section~5, proof of Theorem~1.1]{LupiniChehata2026}.
+\end{proof}
+
+\begin{theorem}[Bi-orders of Chehata's group]\label{thm:chehata-orders}
+\uses{def:chehata-endpoint-data, def:o-group, lem:chehata-creation, thm:chehata-normal-identities, lem:chehata-endpoint-cones, lem:chehata-endpoint-invariance, thm:abelian-o-star, thm:po-positive-cone, prop:bi-order-cone}
+Let $F$ be an ordered subfield of $\mathbb{R}$.
+\begin{enumerate}
+\item If $P\subseteq C_F$ satisfies $PP\subseteq P$, $hPh^{-1}\subseteq P$
+for all $h\in C_F$ and $1\notin P$, then there is a bi-order $\prec$ of
+$\Lambda_F$ with $P\subseteq P_{L,\prec}$ or $P\subseteq P_{R,\prec}$.
+\item The positive cones of the bi-orders of $C_F$ are exactly the sets
+$P_{L,\prec}$ and $P_{R,\prec}$, for $\prec$ a bi-order of $\Lambda_F$;
+distinct bi-orders $\prec$ of $\Lambda_F$ give distinct sets $P_{L,\prec}$,
+and also distinct sets $P_{R,\prec}$; and no $P_{L,\prec}$ equals a
+$P_{R,\prec'}$.
+\item $C_F$ is an O*-group and has exactly $2^{|F|}$ bi-orders; in
+particular $C$ has exactly $2^{2^{\aleph_0}}$.
+\end{enumerate}
+This is \cite[Theorem~1.2]{LupiniChehata2026} for $F=\mathbb{R}$, and
+\cite[Corollary~6.2]{LupiniChehata2026} for every $F$.
+\end{theorem}
+
+\begin{proof}
+(1) The set $P$ equals $\mathcal{N}_F(P)$ and does not contain $1$, so by
+Theorem~\ref{thm:chehata-normal-identities} one of the subsemigroups
+$M=\Sigma(\ell(P))$ and $\Sigma(r(P))$ of $\Lambda_F$ avoids $0$; say $M$
+does. Then $M\cap(-M)=\varnothing$, since $x,-x\in M$ would give $0\in M$, so
+$M\cup\{0\}$ is the positive cone of a partial order of the abelian group
+$\Lambda_F$, by Theorem~\ref{thm:po-positive-cone}. The group $\Lambda_F$ is
+torsion-free, so it is an O*-group by Theorem~\ref{thm:abelian-o-star}, and
+the partial order extends to a bi-order $\prec$ whose positive cone contains
+$M$. Hence $P\subseteq P_{L,\prec}$; the other case gives
+$P\subseteq P_{R,\prec}$.
+
+(2) By Lemma~\ref{lem:chehata-endpoint-cones}, every $P_{L,\prec}$ and
+$P_{R,\prec}$ is the positive cone of a bi-order. Conversely, the positive
+cone $P$ of a bi-order satisfies the hypotheses of (1), so $P\subseteq Q$ for
+one of these cones $Q$; if $g\in Q\setminus P$, then $g\neq1$ and
+$g\notin P$, so $g^{-1}\in P\subseteq Q$ and $1=gg^{-1}\in Q$, which is
+impossible. So $P=Q$. Every pair $(s,t)$ of non-zero elements of $\Lambda_F$
+is $(\ell(g),r(g))$ for some $g\in C_F$: choose $p_1<q_1<p_2<q_2$ in
+$(0,1)\cap F$, let $k_1$ have slope $e^s$ and then $e^{-s}$ on $[p_1,q_1]$,
+and $k_2$ slope $e^{-t}$ and then $e^t$ on $[p_2,q_2]$, each with its
+breakpoint chosen in $F$ so that the map is the identity outside the
+interval, as in the proof of Lemma~\ref{lem:chehata-creation}, and take
+$g=k_1k_2$. If $\prec\neq\prec'$, some $s$ has $0\prec s$ and $s\prec'0$,
+and $g$ with $\ell(g)=r(g)=s$ lies in $P_{L,\prec}\setminus P_{L,\prec'}$ and
+in $P_{R,\prec}\setminus P_{R,\prec'}$. Given $\prec$ and $\prec'$, choose
+$s\succ0$ and $t$ with $t\prec'0$; then $g$ with $(\ell(g),r(g))=(s,t)$ lies
+in $P_{L,\prec}$ but not in $P_{R,\prec'}$.
+
+(3) A partial order making $C_F$ a partially ordered group has positive cone
+$Q$ as in Theorem~\ref{thm:po-positive-cone}, and $P=Q\setminus\{1\}$
+satisfies the hypotheses of (1): if $g,h\in P$ had $gh=1$, then $g\in
+Q\cap Q^{-1}=\{1\}$. By (1) and (2), $P$ lies in the positive cone of a
+bi-order, which therefore extends the partial order; so $C_F$ is an O*-group
+(Definition~\ref{def:o-group}), using Proposition~\ref{prop:bi-order-cone}.
+By (2), the bi-orders of $C_F$ correspond to two disjoint copies of the set of
+bi-orders of $\Lambda_F$. A bi-order of $\Lambda_F$ is determined by its
+positive cone, so there are at most $2^{|\Lambda_F|}=2^{|F|}$. The rational
+span $W$ of $\Lambda_F$ has dimension $|F|$: if $F$ is countable, the
+logarithms of the primes are linearly independent over $\mathbb{Q}$ by unique
+factorisation, so the dimension is $\aleph_0$; if $F$ is uncountable, $W$ has
+cardinality $|F|$ and so does a basis. Choose a basis $B\subseteq\Lambda_F$
+of $W$ and a well-order of $B$; for every $\epsilon\colon B\to\{-1,1\}$,
+declare a non-zero $w\in W$ positive if its coefficient at the largest basis
+element $e$ with non-zero coefficient has the sign of $\epsilon(e)$. This is a
+bi-order of $W$, and distinct $\epsilon$ give distinct restrictions to
+$\Lambda_F\supseteq B$. So $\Lambda_F$ has exactly $2^{|F|}$ bi-orders, and so
+does $C_F$; for $F=\mathbb{R}$, $2^{|\mathbb{R}|}=2^{2^{\aleph_0}}$
+\cite[Section~5, proof of Theorem~1.2, and proof of Corollary~6.2]{LupiniChehata2026}.
+\end{proof}
+
+\begin{proposition}[Prescribed inequalities]\label{prop:chehata-prescribed-inequalities}
+\uses{thm:chehata-normal-identities, thm:chehata-orders, thm:abelian-o-star, thm:po-positive-cone}
+Let $F$ be an ordered subfield of $\mathbb{R}$. A subset $X$ of
+$C_F\setminus\{1\}$ is contained in the positive cone of a bi-order of $C_F$
+if and only if $0\notin\Sigma(\ell(X))$ or $0\notin\Sigma(r(X))$. For a
+finite $X=\{x_1,\dots,x_k\}$, the first condition fails exactly when
+$n_1\ell(x_1)+\dots+n_k\ell(x_k)=0$ for some non-negative integers
+$n_1,\dots,n_k$, not all zero, and similarly for the second. This is
+\cite[Section~6, equivalence~(17)]{LupiniChehata2026} for $F=\mathbb{R}$;
+for every $F$ it follows from Theorems~\ref{thm:chehata-normal-identities}
+and~\ref{thm:chehata-orders}, as the proof shows.
+\end{proposition}
+
+\begin{proof}
+If $0\notin\Sigma(\ell(X))$, then, as in the proof of part (1) of
+Theorem~\ref{thm:chehata-orders}, Theorem~\ref{thm:abelian-o-star} gives a
+bi-order $\prec$ of $\Lambda_F$ for which every $\ell(x)$ with $x\in X$ is
+positive, and $X\subseteq P_{L,\prec}$, the positive cone of a bi-order by
+Theorem~\ref{thm:chehata-orders}; similarly with $r$. If both
+conditions fail, then $1\in\mathcal{N}_F(X)$ by
+Theorem~\ref{thm:chehata-normal-identities}, whereas the positive cone of a
+bi-order containing $X$ would contain $\mathcal{N}_F(X)$ and not $1$. The
+description for finite $X$ is the definition of $\Sigma$, grouping equal
+terms.
+\end{proof}
+
+\begin{example}[Incommensurable slopes]\label{ex:chehata-incommensurable}
+\uses{prop:chehata-prescribed-inequalities, lem:chehata-endpoint-invariance}
+Let $F$ be an ordered subfield of $\mathbb{R}$, and let $p,q\in C_F$ be
+right-moving one-bump maps with the same support, each with two affine
+pieces, of slopes $2$ and $1/2$ for $p$ and $3$ and $1/3$ for $q$. Then
+$\mathcal{N}_F(\{p\})\cap\mathcal{N}_F(\{q\})=\varnothing$, and nevertheless
+$\{p,q^{-1}\}$ is contained in the positive cone of a bi-order of $C_F$.
+This is \cite[Example~6.1]{LupiniChehata2026} for $F=\mathbb{R}$; for every
+$F$ it follows from Proposition~\ref{prop:chehata-prescribed-inequalities},
+as the proof shows. So in $C_F$ the normal semigroups of
+two right-moving one-bump maps need not meet \cite[Section~6]{LupiniChehata2026},
+whereas in Thompson's group $F'$ they always do
+\cite[Corollary~6.7]{LupiniThompson2026}.
+\end{example}
+
+\begin{proof}
+Let $w$ be a product of conjugates $y_1,\dots,y_n$ of $p$, and let $a$ be
+the least of the points $a(y_i)$. The $k\geq1$ factors with $a(y_i)=a$ are
+affine with slope $2$ just to the right of $a$, by
+Lemma~\ref{lem:chehata-endpoint-invariance}, and the others are the identity
+near $a$; so $w$ is the identity to the left of $a$ and has slope $2^k\neq1$
+just to its right, and $\ell(w)=k\log2$. In the same way every element of
+$\mathcal{N}_F(\{q\})$ has initial logarithm $l\log3$ with $l\geq1$, and
+$2^k\neq3^l$. On the other hand,
+$\ell(p)=\log2$ and $\ell(q^{-1})=-\log3$ by
+Lemma~\ref{lem:chehata-endpoint-invariance}, and $k\log2-l\log3=0$ with
+$k,l\geq0$ forces $k=l=0$, so $0\notin\Sigma(\{\log2,-\log3\})$ and
+Proposition~\ref{prop:chehata-prescribed-inequalities} applies.
+\end{proof}
+
+\begin{remark}[Non-Archimedean fields]\label{rem:chehata-non-archimedean}
+\uses{thm:chehata-orders, prop:archimedean-fields, def:chehata-group}
+Every Archimedean ordered field is order-isomorphic to a subfield of
+$\mathbb{R}$ (Proposition~\ref{prop:archimedean-fields}), so
+Theorem~\ref{thm:chehata-orders} covers Chehata's groups $G((0,1))$ of all
+Archimedean ordered fields, and their groups $G(F)$ as well, which Chehata
+identifies with $G((0,1))$ since the positive integers are unbounded in such a
+field (Definition~\ref{def:chehata-group}). The proof uses the finiteness of the pieces,
+which provides the two extreme germs and keeps the local corrections in the
+group, and the compactness of real intervals, which gives the uniform drift
+bound in the proof of Theorem~\ref{thm:chehata-absorption}. Whether Chehata's
+groups over non-Archimedean ordered fields are O*-groups is not settled by
+this argument \cite[Section~6]{LupiniChehata2026}.
+\end{remark}
