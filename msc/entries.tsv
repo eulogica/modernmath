@@ -53,7 +53,7 @@ stem	primary	secondary	note
 16-associative-rings/03-density-theorem	16D60	16N60	MSC puts primitive rings in 16D60
 16-associative-rings/04-regular-rings	16E50		
 16-associative-rings/05-principal-right-ideals	16E50	06C20	coordinatisation of continuous geometries
-16-associative-rings/06-unit-regular	16E50	16U60	
+16-associative-rings/06-unit-regular	16E50	16U60 16D70	
 16-associative-rings/07-division-rings	16K40	16K20 12E15	
 16-associative-rings/08-maximal-subfields	16K20	16K50	
 16-associative-rings/09-central-simple-algebras	16K50	16K20	
@@ -224,3 +224,4 @@ stem	primary	secondary	note
 54-general-topology/04-compact-metrizable-classification	54E45	03E15 54F15	homeomorphism of compact metrizable spaces under Borel reducibility
 54-general-topology/05-perfect-sets	54H05	03E15 54E50	perfect sets, the Cantor-Bendixson theorem and Cantor sets, as in descriptive set theory; schemes in complete metric spaces (54E50)
 54-general-topology/06-automatic-continuity	54H11	22A05 54E52	
+54-general-topology/07-operator-image-topology	54H05	57N20 46A04 47A05 47B10	absolute Borel classes of operator images and their universality (54H05); Z-sets, strong universality and absorbing spaces (57N20); operator images of Fréchet spaces (46A04, 47A05); nuclear operators (47B10)

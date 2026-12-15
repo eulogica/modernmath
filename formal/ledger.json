@@ -2860,6 +2860,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "HasCompactSupport.eq_zero_or_locallyCompactSpace_of_group",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/Pointwise.lean",
+  "kind": "theorem",
+  "line": 510,
+  "labels": [
+   "prop:one-compact-neighbourhood"
+  ],
+  "sha256": "5de5eec8c9ebe610436ec652b17d5a937157079c8ada4118169318e493b8ed27",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "HasCountableSeparatingOn",
   "source": "mathlib",
   "file": "Mathlib/Order/Filter/CountableSeparatingOn.lean",
@@ -2965,6 +2978,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsClosed.locallyCompactSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/LocallyCompact.lean",
+  "kind": "theorem",
+  "line": 235,
+  "labels": [
+   "prop:locally-compact-permanence"
+  ],
+  "sha256": "87069dfb52b48f3e28d8fa597c045e3a87920c954d9e014fc0f6349cdf42a9eb",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsClosed.mul_left_of_isCompact",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Pointwise.lean",
@@ -3013,6 +3039,19 @@
    "prop:minimal-action"
   ],
   "sha256": "7cf799552e8499d94717219eac59df5224edea6b0c8ec1e5253861559c630dd8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.locallyCompactSpace_of_mem_nhds_of_group",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/Pointwise.lean",
+  "kind": "theorem",
+  "line": 480,
+  "labels": [
+   "prop:one-compact-neighbourhood"
+  ],
+  "sha256": "1f030adf62842e4be7b01db03e3291c720f197b8485ebab9f24c40665b354fce",
   "group": 2,
   "review": "Mathlib"
  },
@@ -3850,6 +3889,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsTopologicalGroup.exist_openNormalSubgroup_sub_clopen_nhds_of_one",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/ClopenNhdofOne.lean",
+  "kind": "theorem",
+  "line": 34,
+  "labels": [
+   "thm:van-dantzig"
+  ],
+  "sha256": "cbfa5eacb915c7734019ddfc15767091acb667645cf813d5dd6eee8178823ae2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsTopologicalGroup.exist_openSubgroup_sub_clopen_nhds_of_one",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/OpenSubgroup.lean",
+  "kind": "theorem",
+  "line": 610,
+  "labels": [
+   "thm:van-dantzig"
+  ],
+  "sha256": "6ebd05c401fa8f0c9106d24f353716bf033a883db866efb787dc98ff0360ad8f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsTopologicalGroup.ext",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Neighborhood.lean",
@@ -4530,6 +4595,112 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Measure.div_mem_nhds_one_of_haar_pos",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Haar/Basic.lean",
+  "kind": "theorem",
+  "line": 640,
+  "labels": [
+   "thm:positive-haar-measure"
+  ],
+  "sha256": "86d9cf40a267f467d3535f90f8c449ea9ac79e8e83c8828b7e9906166dc92888",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.div_mem_nhds_one_of_haar_pos_ne_top",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Haar/Basic.lean",
+  "kind": "theorem",
+  "line": 626,
+  "labels": [
+   "thm:positive-haar-measure"
+  ],
+  "sha256": "1c5810341c7999c2bbaf6b1515852c434e1c0c64d27e47c2de8f308eaee53624",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.haarMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Haar/Basic.lean",
+  "kind": "def",
+  "line": 522,
+  "labels": [
+   "thm:haar",
+   "thm:haar-integral"
+  ],
+  "sha256": "9c0b307f0dac546f82a849ab8667246848cf20b2de33c984b116fe3332399b60",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.haarMeasure_unique",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Haar/Basic.lean",
+  "kind": "theorem",
+  "line": 670,
+  "labels": [
+   "thm:haar"
+  ],
+  "sha256": "2529bd8de44e79724faa920ff137671491432e52b59774e4119912b00fe4bfe2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.isHaarMeasure_haarMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Haar/Basic.lean",
+  "kind": "instance",
+  "line": 574,
+  "labels": [
+   "thm:haar",
+   "thm:haar-integral"
+  ],
+  "sha256": "ee3c3325852f0d8c2ee7983408a5bf88ce4b3f7cf7e690747f72aaabd74697bb",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.isMulLeftInvariant_eq_smul_of_regular",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Haar/Unique.lean",
+  "kind": "lemma",
+  "line": 908,
+  "labels": [
+   "thm:haar-integral"
+  ],
+  "sha256": "a6ff6427ffb2f2ce8d7a939b1e642beb2478597796d9237f43981f7739818a1e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.regular_haarMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Haar/Basic.lean",
+  "kind": "instance",
+  "line": 552,
+  "labels": [
+   "thm:haar-integral"
+  ],
+  "sha256": "dfe888e27119e0af11f402987b0105054c3b524cf295f444711959e7f91111c2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.sigmaFinite_haarMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Haar/Basic.lean",
+  "kind": "instance",
+  "line": 565,
+  "labels": [
+   "thm:haar"
+  ],
+  "sha256": "e6997f4af863529d2bb24d4a28e564e25f81e42820f7e1b9b1fe14b239b6c249",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.analyticSet_iff_exists_polishSpace_range",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
@@ -4644,6 +4815,19 @@
    "thm:lusin-separation"
   ],
   "sha256": "bbf8af3f0a4d049ef0c3ca0a0526a6470c57f0e555755f1cebc59479de9ada88",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.measure_univ_of_isMulLeftInvariant",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Measure.lean",
+  "kind": "theorem",
+  "line": 674,
+  "labels": [
+   "thm:haar-integral"
+  ],
+  "sha256": "6806ca701121bb12a35056bca0ef9838a8cbe0437862cefaa507f035f49570bb",
   "group": 2,
   "review": "Mathlib"
  },
@@ -5269,6 +5453,32 @@
    "prop:product-groups"
   ],
   "sha256": "ac5ed1c836ebc54b88c6da084dfefc702b7cc438ecae7180acc3e3ea47f1ed52",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Pi.locallyCompactSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/LocallyCompact.lean",
+  "kind": "instance",
+  "line": 114,
+  "labels": [
+   "prop:locally-compact-permanence"
+  ],
+  "sha256": "bf8201a522f9ebf48cb7ab0479c60844378e4c4761f89610d394649a40823ac7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Pi.locallyCompactSpace_of_finite",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/LocallyCompact.lean",
+  "kind": "instance",
+  "line": 103,
+  "labels": [
+   "prop:locally-compact-permanence"
+  ],
+  "sha256": "c6e3e618e27f739f4d5998082555b99226c5aca3c911856ea1ec389da377ed6a",
   "group": 2,
   "review": "Mathlib"
  },
@@ -5949,6 +6159,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ProfiniteGrp.exist_openNormalSubgroup_sub_open_nhds_of_one",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/ClopenNhdofOne.lean",
+  "kind": "theorem",
+  "line": 51,
+  "labels": [
+   "thm:van-dantzig"
+  ],
+  "sha256": "1d19790daedb228afc366534efc9119bcb31e7af6984984c2962f66b7436350f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "QuotientGroup.completeSpace_left'",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean",
@@ -6027,6 +6250,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "QuotientGroup.instLocallyCompactSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/Quotient.lean",
+  "kind": "instance",
+  "line": 119,
+  "labels": [
+   "prop:locally-compact-permanence"
+  ],
+  "sha256": "a15327c0356f1bdbdb2a7b0dc41278aa8fdf3e443d7f67cf9024912014a5a06a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "QuotientGroup.instT3Space",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Quotient.lean",
@@ -6101,6 +6337,19 @@
    "prop:quotient-groups"
   ],
   "sha256": "0378d17eaa5076b5ad51c9986385e76b8dc95a5ba24ff76219ffaaacb522aa64",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SeparableWeaklyLocallyCompactGroup.sigmaCompactSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
+  "kind": "instance",
+  "line": 378,
+  "labels": [
+   "prop:one-compact-neighbourhood"
+  ],
+  "sha256": "115129da2667cc52cb2c6464f6c4225ea46fbbabae683efb3ff9dbb460ec1bfe",
   "group": 2,
   "review": "Mathlib"
  },
@@ -6967,6 +7216,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "compact_covered_by_mul_left_translates",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
+  "kind": "theorem",
+  "line": 362,
+  "labels": [
+   "prop:translates-of-compact-sets"
+  ],
+  "sha256": "c5a7d707136c640dc9b41b68318b3b3626f85f50b93dd52b2a703c561adf978d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "compact_open_separated_mul_right",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
@@ -7228,6 +7490,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "eq_zero_or_locallyCompactSpace_of_support_subset_isCompact_of_group",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/Pointwise.lean",
+  "kind": "theorem",
+  "line": 493,
+  "labels": [
+   "prop:one-compact-neighbourhood"
+  ],
+  "sha256": "971514c9332719521920c2f9199ede396ff39338f4922fae849adf9605eeceb8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "eventually_residual",
   "source": "mathlib",
   "file": "Mathlib/Topology/Baire/Lemmas.lean",
@@ -7264,6 +7539,19 @@
    "thm:cantor-bendixson-second-countable"
   ],
   "sha256": "38927e2890528f544a3f045cd3a7a97484fd3301313ac121a275025a646dca42",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "exists_disjoint_smul_of_isCompact",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
+  "kind": "theorem",
+  "line": 396,
+  "labels": [
+   "prop:translates-of-compact-sets"
+  ],
+  "sha256": "20ebdf1c3126ef908191cdf4e878069cac181da675210ecb46de6c63078d796c",
   "group": 2,
   "review": "Mathlib"
  },

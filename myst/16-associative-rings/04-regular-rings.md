@@ -116,7 +116,8 @@ isomorphic to a direct sum of right ideals $eR$ with $e^2=e$
 :label: rem-regular-exchange
 
 Following Warfield, a ring $R$ is an *exchange ring* if the module
-$R_R$ has the finite exchange property; equivalently, as Tuganbaev recalls
+$R_R$ has the finite exchange property (see also
+{prf:ref}`def-finite-exchange`); equivalently, as Tuganbaev recalls
 from Nicholson and from Goodearl and Warfield, if for every $a\in R$ there
 is an idempotent $e\in aR$ with $1-e\in(1-a)R$
 (pp. vii–viii of {cite}`Tuganbaev2002`). Every von Neumann regular ring is an
@@ -126,5 +127,6 @@ According to Tuganbaev, every C*-algebra of real rank zero
 Ara, Goodearl, O'Meara and Pardo (p. viii of {cite}`Tuganbaev2002`). Exchange
 rings share many properties with regular rings, such as an abundance of
 idempotents and the refinement property for direct sums of finitely
-generated projective modules (p. 366 of {cite}`AGOPP2025`).
+generated projective modules (p. 366 of {cite}`AGOPP2025`); see also
+{prf:ref}`lem-exchange-refinement`.
 :::

@@ -42,6 +42,721 @@ infinite monothetic extremely amenable Polish group
 (Theorem~\ref{thm:glasner-monothetic}).
 \end{remark}
 
+\subsection{Additive groups of \texorpdfstring{$L^p$}{Lp} for \texorpdfstring{$0<p<1$}{0<p<1}}\label{sec:wlp}
+
+For $0<p<1$ the additive group of $L^p([0,1];\mathbb{R})$ has no nontrivial
+compact subgroup, so it is not a Lévy group, yet it is extremely amenable: the
+measures that witness concentration are spread over cubes of dyadic step
+functions instead of the Haar measures of compact subgroups. This is the
+concentration method of Gromov and Milman \cite{GromovMilman1983} in the form of
+Pestov's Lévy nets converging to invariance \cite[Theorems~5.1 and~5.7]{Pestov2010}.
+The results of this subsection are from a preprint of Lupini posted on Zenodo
+\cite{LupiniLp2026}, which has not been refereed. They answer the question
+whether this group is extremely amenable, which the preprint attributes to
+Ronquillo Rivera's dissertation of 2018 \cite[Question~1.1]{LupiniLp2026}.
+
+\begin{definition}[{\cite[Sections~1 and~2]{LupiniLp2026}}]\label{def:wlp-group}
+Let $0<p<1$. The space $L^p([0,1];\mathbb{R})$ consists of the classes, modulo
+equality almost everywhere, of the Lebesgue measurable functions
+$f\colon[0,1]\to\mathbb{R}$ with $\int_0^1|f(t)|^p\,dt<\infty$, and
+\[
+d_p(f,g)=\int_0^1|f(t)-g(t)|^p\,dt.
+\]
+We write $G_p$ for the additive group of $L^p([0,1];\mathbb{R})$ with the
+topology of $d_p$. The space $L^p([0,1];\mathbb{C})$ and its metric $d_p$ are
+defined in the same way, with complex-valued functions and the modulus in place
+of the absolute value. For $k\geq1$ let $I_{k,1},\ldots,I_{k,2^k}$ be the dyadic
+intervals $[(i-1)2^{-k},i2^{-k})$, let $\mathcal{D}_k$ be the space of functions
+constant on each $I_{k,i}$, and let $\mathcal{D}=\bigcup_k\mathcal{D}_k$. For a
+bounded measurable $h$ write $\|h\|_1=\int_0^1|h(t)|\,dt$ and
+$\|h\|_\infty$ for its essential supremum.
+\end{definition}
+
+\begin{lemma}[Lupini {\cite[Section~2 and Lemma~2.1]{LupiniLp2026}}]\label{lem:wlp-polish}
+\uses{def:wlp-group}
+Let $0<p<1$. Then $d_p$ is a complete translation-invariant metric on
+$L^p([0,1];\mathbb{R})$, the group $G_p$ is a Polish group, and $\mathcal{D}$ is
+dense in $G_p$.
+\end{lemma}
+
+\begin{proof}
+For real $s,t$ one has $|s+t|^p\leq|s|^p+|t|^p$, since
+$(|s|+|t|)^p\leq|s|^p+|t|^p$ for $0<p<1$. Hence $d_p$ satisfies the triangle
+inequality; it is translation invariant and vanishes only on equal classes, so
+it is a metric. Addition is continuous, since
+$d_p(f+g,f'+g')\leq d_p(f,f')+d_p(g,g')$, and inversion is an isometry.
+
+Completeness: let $(f_n)$ be a Cauchy sequence and choose $n_1<n_2<\cdots$ with
+$d_p(f_{n_{j+1}},f_{n_j})<2^{-j}$. The function
+$g=\sum_j|f_{n_{j+1}}-f_{n_j}|$ satisfies
+$\int_0^1g^p\leq\sum_j d_p(f_{n_{j+1}},f_{n_j})<\infty$, by the inequality
+$(\sum_ja_j)^p\leq\sum_ja_j^p$ for $a_j\geq0$ and monotone convergence. So $g$
+is finite almost everywhere, and $f_{n_j}$ converges almost everywhere to a
+measurable $f$. By Fatou's lemma,
+$d_p(f_{n_j},f)\leq\sum_{i\geq j}2^{-i}=2^{1-j}$, so $f\in L^p([0,1];\mathbb{R})$
+and $f_{n_j}\to f$; a Cauchy sequence with a convergent subsequence converges.
+
+Density: for $f$ in $L^p([0,1];\mathbb{R})$, the truncations
+$f\mathbf{1}_{\{|f|\leq M\}}$ converge to $f$ as $M\to\infty$ by dominated
+convergence, and a bounded measurable function is a uniform limit of simple
+functions, so simple functions are dense. Every Lebesgue measurable subset of
+$[0,1]$ is approximated in measure by finite unions of dyadic intervals. If
+$s=\sum_{j=1}^ma_j\mathbf{1}_{A_j}$ and the $B_j$ are such approximations, then
+\[
+d_p\Bigl(s,\sum_{j=1}^ma_j\mathbf{1}_{B_j}\Bigr)
+\leq\sum_{j=1}^m|a_j|^p\lambda(A_j\mathbin{\triangle}B_j),
+\]
+where $\lambda$ is Lebesgue measure, and a common refinement of the dyadic
+intervals involved puts $\sum_ja_j\mathbf{1}_{B_j}$ in some $\mathcal{D}_k$.
+Replacing the coefficients of elements of $\mathcal{D}$ by nearby rationals
+gives a countable dense set, so $G_p$ is separable, hence Polish.
+\end{proof}
+
+\begin{definition}[{\cite[Section~2 and Definition~2.3]{LupiniLp2026}}]\label{def:wlp-levy-wasserstein}
+Let $(S,d)$ be a metric space. A family $\mathcal{F}$ of real functions on $S$
+is \emph{uniformly bounded and uniformly equicontinuous} if it has a common
+bound and for every $\varepsilon>0$ there is $\delta>0$ with
+$|F(x)-F(y)|<\varepsilon$ whenever $d(x,y)<\delta$ and $F\in\mathcal{F}$.
+
+A sequence $(\mu_k)$ of Borel probability measures on $S$ is a \emph{Lévy
+sequence} if, whenever $A_k\subseteq S$ are Borel sets with
+$\liminf_k\mu_k(A_k)>0$, one has $\mu_k(\{x:d(x,A_k)<\varepsilon\})\to1$ for
+every $\varepsilon>0$. A Borel probability measure $\mu$ on $S$ has \emph{finite
+first moment} if $\int_Sd(x,x_0)\,d\mu(x)<\infty$ for some $x_0\in S$,
+equivalently, by the triangle inequality, for every $x_0\in S$. For a bounded
+Borel function $F\colon S\to\mathbb{R}$ and a Borel probability measure $\mu$,
+$\operatorname{Var}_\mu(F)=\int(F-\int F\,d\mu)^2\,d\mu$.
+
+Suppose now that $S$ is separable, so that the Borel $\sigma$-algebra of
+$S\times S$ is generated by the products of Borel subsets of $S$ and $d$ is
+measurable for it. For Borel probability measures $\mu,\eta$ on $S$ with finite
+first moment, the \emph{$1$-Wasserstein distance} is
+\[
+W_{1,d}(\mu,\eta)=\inf_{\pi}\int_{S\times S}d(x,y)\,d\pi(x,y),
+\]
+the infimum over the couplings $\pi$ of $\mu$ and $\eta$, that is, the Borel
+probability measures on $S\times S$ with marginals $\mu$ and $\eta$; it is
+finite, since $d(x,y)\leq d(x,x_0)+d(x_0,y)$.
+\end{definition}
+
+The next lemma collects two standard facts; the preprint records them with the
+proofs given here.
+
+\begin{lemma}[{\cite[Section~2 and Lemma~2.2]{LupiniLp2026}}]\label{lem:wlp-lipschitz}
+\uses{def:wlp-levy-wasserstein}
+Let $(S,d)$ be a metric space.
+\begin{enumerate}
+\item If $S$ is separable, $\mu,\eta$ are Borel probability measures on $S$ with
+  finite first moment and $F\colon S\to\mathbb{R}$ is bounded and
+  $L$-Lipschitz, then $|\int F\,d\mu-\int F\,d\eta|\leq L\,W_{1,d}(\mu,\eta)$.
+\item If $\mathcal{F}$ is a uniformly bounded and uniformly equicontinuous
+  family of real functions on $S$, then for every $\varepsilon>0$ there is
+  $L<\infty$ such that for every $F\in\mathcal{F}$ there is a bounded
+  $L$-Lipschitz function $F_L$ with $\sup_S|F-F_L|\leq\varepsilon$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+For (1), integrate $|F(x)-F(y)|\leq Ld(x,y)$ against any coupling $\pi$ of
+$\mu$ and $\eta$ and take the infimum over $\pi$.
+
+For (2), let $M$ bound every $F\in\mathcal{F}$ in absolute value and choose
+$\delta>0$ with $|F(x)-F(y)|<\varepsilon$ whenever $d(x,y)<\delta$ and
+$F\in\mathcal{F}$. If $M=0$ take $F_L=F=0$. Otherwise let $L=2M/\delta$ and
+$F_L(x)=\inf_{y\in S}(F(y)+Ld(x,y))$. The triangle inequality makes $F_L$
+$L$-Lipschitz, and $-M\leq F_L\leq F\leq M$. If $d(x,y)<\delta$, then
+$F(y)+Ld(x,y)\geq F(y)>F(x)-\varepsilon$; if $d(x,y)\geq\delta$, then
+$F(y)+Ld(x,y)\geq-M+2M\geq F(x)$. Taking the infimum,
+$F_L(x)\geq F(x)-\varepsilon$.
+\end{proof}
+
+In the next lemma the group is taken separable only so that the couplings in
+the definition of $W_{1,d}$ are well defined; the preprint's Lemma~2.4 does not
+assume it.
+
+\begin{lemma}[Lupini {\cite[Lemma~2.4]{LupiniLp2026}}]\label{lem:wlp-uniform-transfer}
+\uses{def:wlp-levy-wasserstein}
+Let $(A,d)$ be a separable abelian topological group with a compatible
+translation-invariant metric, and write $T_a(x)=x+a$. Let $(\mu_k)$ be Borel
+probability measures on $A$ with finite first moment such that
+$\sup\{\operatorname{Var}_{\mu_k}(F)\}\to0$, the supremum over the bounded
+$1$-Lipschitz $F\colon A\to\mathbb{R}$, and
+$W_{1,d}((T_a)_*\mu_k,\mu_k)\to0$ for every $a\in A$. Then for every uniformly
+bounded and uniformly equicontinuous family $\mathcal{F}$ of real functions on
+$A$,
+\[
+\sup_{F\in\mathcal{F}}\operatorname{Var}_{\mu_k}(F)\to0
+\quad\text{and}\quad
+\sup_{F\in\mathcal{F}}\Bigl|\int F(x+a)\,d\mu_k(x)-\int F(x)\,d\mu_k(x)\Bigr|\to0
+\quad(a\in A).
+\]
+\end{lemma}
+
+\begin{proof}
+\uses{lem:wlp-lipschitz}
+Each $(T_a)_*\mu_k$ has finite first moment, since
+$\int d(x+a,0)\,d\mu_k(x)\leq\int d(x,0)\,d\mu_k(x)+d(a,0)$ by the triangle
+inequality and translation invariance, so the distances
+$W_{1,d}((T_a)_*\mu_k,\mu_k)$ are defined. The functions in $\mathcal{F}$ are
+continuous, hence Borel. Let $\varepsilon>0$ and take $L$ and the functions
+$F_L$ of Lemma~\ref{lem:wlp-lipschitz}(2). Since $\|F-F_L\|_\infty\leq\varepsilon$, the
+functions $F-\int F\,d\mu$ and $F_L-\int F_L\,d\mu$ differ by at most
+$2\varepsilon$ everywhere, and Minkowski's inequality in $L^2(\mu)$ gives
+$\operatorname{Var}_\mu(F)^{1/2}\leq\operatorname{Var}_\mu(F_L)^{1/2}+2\varepsilon$.
+As $F_L/L$ is bounded and $1$-Lipschitz,
+$\operatorname{Var}_{\mu_k}(F_L)\leq L^2\sup\operatorname{Var}_{\mu_k}$, which
+tends to $0$ uniformly in $F$; letting $k\to\infty$ and then $\varepsilon\to0$
+proves the first assertion. For the second, replacing $F$ by $F_L$ changes the
+difference by at most $2\varepsilon$, and
+$\int F_L(x+a)\,d\mu_k(x)=\int F_L\,d((T_a)_*\mu_k)$, so by
+Lemma~\ref{lem:wlp-lipschitz}(1) the remaining difference is at most
+$L\,W_{1,d}((T_a)_*\mu_k,\mu_k)$, which tends to $0$.
+\end{proof}
+
+The following variance inequality for functions with bounded differences is
+classical; the preprint records it with the proof given here.
+
+\begin{lemma}[Bounded differences; {\cite[Lemma~3.1]{LupiniLp2026}}]\label{lem:wlp-bounded-differences}
+Let $Z_1,\ldots,Z_n$ be independent random variables and $F$ a bounded real
+measurable function of $(Z_1,\ldots,Z_n)$ such that changing only the $i$th
+argument changes the value of $F$ by at most $c_i$. Then
+$\operatorname{Var}(F(Z))\leq\sum_{i=1}^nc_i^2$.
+\end{lemma}
+
+\begin{proof}
+Let $M_i=\mathbb{E}[F(Z)\mid Z_1,\ldots,Z_i]$ for $0\leq i\leq n$. By
+independence, $M_i$ is obtained by integrating $F$ over the last $n-i$
+arguments, and $M_{i-1}$ by integrating $M_i$ over the $i$th argument. With the
+first $i-1$ arguments fixed, $M_i$ is a function of the $i$th argument with
+oscillation at most $c_i$, so it differs from its average $M_{i-1}$ by at most
+$c_i$. Thus $|M_i-M_{i-1}|\leq c_i$, and the orthogonality of martingale
+differences gives
+$\operatorname{Var}(F(Z))=\mathbb{E}|M_n-M_0|^2=\sum_i\mathbb{E}|M_i-M_{i-1}|^2\leq\sum_ic_i^2$.
+\end{proof}
+
+\begin{definition}[{\cite[Section~3]{LupiniLp2026}}]\label{def:wlp-cubes}
+\uses{def:wlp-group}
+Let $0<p<1$, $k\geq1$, $n_k=2^k$ and $R>0$. The \emph{cube measure}
+$\mu_{k,R}$ is the distribution on $G_p$ of
+$X_{k,R}=\sum_{i=1}^{n_k}\xi_i\mathbf{1}_{I_{k,i}}$, where
+$\xi_1,\ldots,\xi_{n_k}$ are independent and uniform on $[0,R)$. For
+coefficient vectors $x,y\in\mathbb{R}^{n_k}$,
+\[
+d_p\Bigl(\sum_ix_i\mathbf{1}_{I_{k,i}},\sum_iy_i\mathbf{1}_{I_{k,i}}\Bigr)
+=\frac1{n_k}\sum_{i=1}^{n_k}|x_i-y_i|^p,
+\]
+so $d_p(X_{k,R},0)\leq R^p$, and $\mu_{k,R}$ has compact support and finite
+first moment.
+\end{definition}
+
+\begin{proposition}[Lupini {\cite[Proposition~3.2]{LupiniLp2026}}]\label{prop:wlp-cube-variance}
+\uses{def:wlp-cubes, def:wlp-levy-wasserstein}
+Let $0<p<1$, $k\geq1$ and $R>0$. For every bounded $L$-Lipschitz
+$F\colon(G_p,d_p)\to\mathbb{R}$,
+$\operatorname{Var}_{\mu_{k,R}}(F)\leq L^2R^{2p}/2^k$.
+\end{proposition}
+
+\begin{proof}
+\uses{lem:wlp-bounded-differences}
+By the formula for $d_p$ on coefficient vectors in Definition~\ref{def:wlp-cubes}, changing one coefficient within $[0,R)$ changes
+$F(X_{k,R})$ by at most $LR^p/n_k$. Lemma~\ref{lem:wlp-bounded-differences} with
+$c_i=LR^p/n_k$ gives
+$\operatorname{Var}\leq n_k(LR^p/n_k)^2=L^2R^{2p}/n_k$.
+\end{proof}
+
+\begin{proposition}[The modular coupling; Lupini {\cite[Proposition~3.3]{LupiniLp2026}}]\label{prop:wlp-coupling}
+\uses{def:wlp-cubes, def:wlp-levy-wasserstein, lem:wlp-polish}
+Let $0<p<1$, $k\geq1$, $h\in\mathcal{D}_k$ and $R>\|h\|_\infty$, and write
+$T_g(x)=x+g$. Then
+$W_{1,d_p}((T_h)_*\mu_{k,R},\mu_{k,R})\leq R^{p-1}\|h\|_1$, and
+$W_{1,d_p}((T_g)_*\mu_{k,R},\mu_{k,R})\leq d_p(g,h)+R^{p-1}\|h\|_1$ for every
+$g\in G_p$.
+\end{proposition}
+
+\begin{proof}
+Write $h=\sum_ih_i\mathbf{1}_{I_{k,i}}$ and put
+$\eta_i=\xi_i+h_i-R\lfloor(\xi_i+h_i)/R\rfloor$ and
+$Y=\sum_i\eta_i\mathbf{1}_{I_{k,i}}$. Translation modulo $R$ preserves the
+uniform distribution on $[0,R)$, and the $\eta_i$ are independent, so $Y$ has
+distribution $\mu_{k,R}$. Since $|h_i|<R$, the sum $\xi_i+h_i$ leaves $[0,R)$
+with probability $|h_i|/R$ (for $h_i\geq0$ when $\xi_i\geq R-h_i$, for
+$h_i<0$ when $\xi_i<-h_i$), and then $|\xi_i+h_i-\eta_i|=R$; otherwise
+$\eta_i=\xi_i+h_i$. By the formula for $d_p$ on coefficient vectors in
+Definition~\ref{def:wlp-cubes},
+\[
+\mathbb{E}\,d_p(X_{k,R}+h,Y)=\frac1{n_k}\sum_{i=1}^{n_k}R^p\frac{|h_i|}{R}
+=R^{p-1}\|h\|_1 .
+\]
+The pair $(X_{k,R}+h,Y)$ is a coupling of $(T_h)_*\mu_{k,R}$ and $\mu_{k,R}$,
+which proves the first bound. The pair $(X_{k,R}+g,Y)$ couples
+$(T_g)_*\mu_{k,R}$ and $\mu_{k,R}$, and translation invariance gives
+$\mathbb{E}\,d_p(X_{k,R}+g,Y)\leq d_p(g,h)+\mathbb{E}\,d_p(X_{k,R}+h,Y)$. All
+these measures have finite first moment, since
+$d_p(X_{k,R}+g,0)\leq R^p+d_p(g,0)$.
+\end{proof}
+
+\begin{theorem}[Lupini {\cite[Theorem~3.4]{LupiniLp2026}}]\label{thm:wlp-measures}
+\uses{def:wlp-cubes, def:wlp-levy-wasserstein, lem:wlp-polish}
+Let $0<p<1$ and let $R_k>0$ satisfy $R_k\to\infty$ and $R_k^{2p}/2^k\to0$, for
+instance $R_k=k$. Then the cube measures $\mu_k=\mu_{k,R_k}$ form a Lévy
+sequence on $(G_p,d_p)$, and
+$W_{1,d_p}((T_g)_*\mu_k,\mu_k)\to0$ for every $g\in G_p$.
+\end{theorem}
+
+\begin{proof}
+\uses{prop:wlp-cube-variance, prop:wlp-coupling, lem:wlp-polish}
+Put $a_k=R_k^{2p}/2^k$, so that every bounded $1$-Lipschitz function has
+variance at most $a_k$ under $\mu_k$ (Proposition~\ref{prop:wlp-cube-variance}).
+Let $A_k$ be Borel sets with $\liminf_k\mu_k(A_k)>0$; choose $b>0$ with
+$\mu_k(A_k)\geq b$ for all large $k$, and fix $\varepsilon>0$. The function
+$F_k(x)=\min\{\varepsilon,d_p(x,A_k)\}$ is bounded, $1$-Lipschitz and zero on
+$A_k$, so with $m_k=\int F_k\,d\mu_k$,
+\[
+b\,m_k^2\leq\int_{A_k}(F_k-m_k)^2\,d\mu_k\leq\operatorname{Var}_{\mu_k}(F_k)\leq a_k .
+\]
+By Markov's inequality,
+$\mu_k\{x:d_p(x,A_k)\geq\varepsilon\}\leq m_k/\varepsilon\leq\varepsilon^{-1}(a_k/b)^{1/2}\to0$.
+This is the Lévy property.
+
+Let $g\in G_p$ and $h\in\mathcal{D}$. Since $\mathcal{D}_j\subseteq\mathcal{D}_k$
+for $j\leq k$, for all large $k$ one has $h\in\mathcal{D}_k$ and
+$R_k>\|h\|_\infty$, and Proposition~\ref{prop:wlp-coupling} gives
+$W_{1,d_p}((T_g)_*\mu_k,\mu_k)\leq d_p(g,h)+R_k^{p-1}\|h\|_1$. As $p-1<0$, the
+$\limsup$ is at most $d_p(g,h)$, which is arbitrarily small by the density of
+$\mathcal{D}$ (Lemma~\ref{lem:wlp-polish}).
+\end{proof}
+
+\begin{definition}[Whirly amenable groups; {\cite[Definition~2.2]{PestovSchneider2017}}]\label{def:wlp-whirly-amenable}
+\uses{rem:ea-amenable, def:cu-definition-1}
+A Hausdorff topological group $G$ is \emph{whirly amenable} if it is amenable
+(Remark~\ref{rem:ea-amenable}) and whirly (Definition~\ref{def:cu-definition-1}):
+every $G$-flow carries a $G$-invariant regular Borel probability measure, and
+every such measure is supported on the set of $G$-fixed points.
+\end{definition}
+
+Pestov and Schneider take this definition from Pestov
+\cite[Section~3]{Pestov2010}. Schneider's criterion
+\cite[Corollary~5.7]{Schneider2019}, to which
+Section~\ref{sec:st-dynamics} credits the terminology, states it in the same
+words, so the two uses agree.
+
+\begin{lemma}[Lupini {\cite[Lemma~4.1]{LupiniLp2026}}]\label{lem:wlp-orbit-functions}
+\uses{def:flow, def:wlp-levy-wasserstein}
+Let $A$ be an abelian metrizable topological group with a compatible
+translation-invariant metric $d$, let $K$ be an $A$-flow and let
+$\varphi\colon K\to\mathbb{R}$ be continuous. Then the functions
+$F_x(a)=\varphi(a\cdot x)$, for $x\in K$, form a uniformly bounded and
+uniformly equicontinuous family on $(A,d)$.
+\end{lemma}
+
+\begin{proof}
+They are bounded by $\sup|\varphi|$. Let $\varepsilon>0$. For each $y\in K$,
+continuity of the action at $(0,y)$ gives a neighbourhood $U_y$ of $0$ and an
+open neighbourhood $V_y$ of $y$ with $|\varphi(h\cdot z)-\varphi(z)|<\varepsilon$
+for $h\in U_y$ and $z\in V_y$. Finitely many $V_y$ cover $K$; let $U$ be the
+intersection of the corresponding $U_y$. Then
+$|\varphi(h\cdot z)-\varphi(z)|<\varepsilon$ for all $h\in U$ and $z\in K$.
+Choose $\delta>0$ with $\{h:d(h,0)<\delta\}\subseteq U$. If $d(a,b)<\delta$,
+then $d(a-b,0)<\delta$ by translation invariance, and
+$|F_x(a)-F_x(b)|=|\varphi((a-b)\cdot(b\cdot x))-\varphi(b\cdot x)|<\varepsilon$
+for every $x$.
+\end{proof}
+
+\begin{proposition}[Lupini {\cite[Proposition~4.2]{LupiniLp2026}}; compare Theorem~\ref{thm:st-schneider}, {\cite[Corollary~5.7]{Schneider2019}} and {\cite[Theorems~5.1 and~5.7]{Pestov2010}}]\label{prop:wlp-whirly-criterion}
+\uses{def:wlp-whirly-amenable, def:wlp-levy-wasserstein}
+Let $A$ be an abelian Polish group with a compatible translation-invariant
+metric $d$, and let $(\mu_k)$ be Borel probability measures on $A$ with finite
+first moment such that $\sup\operatorname{Var}_{\mu_k}(F)\to0$, the supremum over
+the bounded $1$-Lipschitz $F\colon A\to\mathbb{R}$, and
+$W_{1,d}((T_a)_*\mu_k,\mu_k)\to0$ for every $a\in A$. Then $A$ is whirly
+amenable.
+\end{proposition}
+
+\begin{proof}
+\uses{lem:wlp-uniform-transfer, lem:wlp-orbit-functions}
+Let $K$ be an $A$-flow and $\varphi\colon K\to\mathbb{R}$ continuous, and put
+$F_x(a)=\varphi(a\cdot x)$. By Lemma~\ref{lem:wlp-orbit-functions} and
+Lemma~\ref{lem:wlp-uniform-transfer}, applied to $\{F_x:x\in K\}$,
+\[
+v_k=\sup_{x\in K}\operatorname{Var}_{\mu_k}(F_x)\to0,\qquad
+b_k(g)=\sup_{x\in K}\Bigl|\int F_x(a+g)\,d\mu_k(a)-\int F_x(a)\,d\mu_k(a)\Bigr|\to0
+\quad(g\in A).
+\]
+Since $A$ is abelian, $F_x(a+g)=\varphi(g\cdot(a\cdot x))=F_{g\cdot x}(a)$.
+
+Amenability: fix $x_0\in K$, and let $\nu_k$ be the regular Borel probability
+measure on $K$ that represents, by the Riesz representation theorem, the
+positive normalised functional $\varphi\mapsto\int\varphi(a\cdot x_0)\,d\mu_k(a)$
+on $C(K)$. A subnet of $(\nu_k)$ converges weak$^*$ to a regular Borel
+probability measure $\nu$. For $g\in A$ and continuous $\varphi$,
+$|\int\varphi(g\cdot x)\,d\nu_k(x)-\int\varphi\,d\nu_k|\leq b_k(g)\to0$, so
+$\nu$ is $A$-invariant.
+
+Whirliness: let $\nu$ be any invariant regular Borel probability measure on $K$,
+and put $m_k(x)=\int F_x\,d\mu_k$. For $x\in K$ and $g\in A$, the
+Cauchy--Schwarz inequality gives
+\[
+\int|\varphi((a+g)\cdot x)-\varphi(a\cdot x)|\,d\mu_k(a)
+\leq\operatorname{Var}_{\mu_k}(F_{g\cdot x})^{1/2}+|m_k(g\cdot x)-m_k(x)|
++\operatorname{Var}_{\mu_k}(F_x)^{1/2}\leq2v_k^{1/2}+b_k(g).
+\]
+The integrand is continuous and bounded on $A\times K$, and the Borel sets of
+$A\times K$ are generated by products of Borel sets since $A$ is second
+countable, so Fubini's theorem applies to $\mu_k\times\nu$. For fixed $a$, the
+invariance of $\nu$ under $a$ gives
+$\int|\varphi((a+g)\cdot x)-\varphi(a\cdot x)|\,d\nu(x)=\int|\varphi(g\cdot y)-\varphi(y)|\,d\nu(y)$.
+Integrating the displayed inequality against $\nu$,
+\[
+\int|\varphi(g\cdot y)-\varphi(y)|\,d\nu(y)\leq2v_k^{1/2}+b_k(g)\to0 .
+\]
+The set where the continuous function $|\varphi(g\cdot y)-\varphi(y)|$ is
+positive is open and $\nu$-null, hence disjoint from the support of $\nu$. So
+$\varphi(g\cdot y)=\varphi(y)$ for all $y$ in the support, all $g\in A$ and all
+continuous $\varphi$; as continuous functions separate the points of $K$, the
+support consists of $A$-fixed points.
+\end{proof}
+
+\begin{theorem}[Lupini {\cite[Theorem~A]{LupiniLp2026}}]\label{thm:wlp-whirly}
+\uses{def:wlp-group, def:wlp-whirly-amenable}
+For every $0<p<1$, the additive group $G_p$ of $L^p([0,1];\mathbb{R})$, with the
+topology of $d_p$, is whirly amenable.
+\end{theorem}
+
+\begin{proof}
+\uses{lem:wlp-polish, prop:wlp-cube-variance, thm:wlp-measures, prop:wlp-whirly-criterion}
+By Lemma~\ref{lem:wlp-polish}, $G_p$ is an abelian Polish group and $d_p$ a
+compatible translation-invariant metric. With $R_k=k$, the measures
+$\mu_k=\mu_{k,k}$ have finite first moment, satisfy
+$\operatorname{Var}_{\mu_k}(F)\leq k^{2p}/2^k\to0$ for every bounded
+$1$-Lipschitz $F$ (Proposition~\ref{prop:wlp-cube-variance}), and
+$W_{1,d_p}((T_g)_*\mu_k,\mu_k)\to0$ for every $g$
+(Theorem~\ref{thm:wlp-measures}). Proposition~\ref{prop:wlp-whirly-criterion}
+applies.
+\end{proof}
+
+\begin{corollary}[Lupini {\cite[Corollary~B]{LupiniLp2026}}]\label{cor:wlp-ea}
+\uses{def:wlp-group, def:ea}
+For every $0<p<1$, the additive group $G_p$ of $L^p([0,1];\mathbb{R})$ is
+extremely amenable.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:wlp-whirly, def:wlp-whirly-amenable}
+Let $K$ be a $G_p$-flow. By Theorem~\ref{thm:wlp-whirly}, $K$ carries an
+invariant regular Borel probability measure $\nu$, whose support consists of
+fixed points. The support is nonempty, since $\nu$ gives it full measure: the
+union $U$ of the open $\nu$-null sets is open, each compact subset of $U$ is
+covered by finitely many of them and so is null, and $\nu(U)=0$ by inner
+regularity.
+\end{proof}
+
+\begin{proposition}[Lupini {\cite[Proposition~4.3]{LupiniLp2026}}]\label{prop:wlp-no-compact}
+\uses{def:wlp-group, rem:levy}
+For $0<p<1$, the group $G_p$ has no nontrivial compact subgroup. Consequently no
+family of compact subgroups of $G_p$, in particular no increasing chain and no
+directed family, has dense union, and $G_p$ is not a Lévy group
+(Remark~\ref{rem:levy}).
+\end{proposition}
+
+\begin{proof}
+A subgroup containing $f\neq0$ contains $mf$ for every positive integer $m$, and
+$d_p(mf,0)=m^pd_p(f,0)\to\infty$; a compact metric space is bounded. So every
+compact subgroup is trivial, and the union of any family of compact subgroups
+is $\{0\}$, which is not dense in $G_p$ since $G_p\neq\{0\}$. A Lévy group has
+an increasing chain of compact subgroups with dense union
+(Remark~\ref{rem:levy}), so $G_p$ is not one.
+\end{proof}
+
+\begin{proposition}[Lupini {\cite[Proposition~4.5]{LupiniLp2026}}]\label{prop:wlp-endpoint}
+\uses{def:ea, def:wlp-whirly-amenable}
+For $1\leq p\leq\infty$, the additive group of $L^p([0,1];\mathbb{R})$ with its
+norm topology is neither extremely amenable nor whirly amenable.
+\end{proposition}
+
+\begin{proof}
+\uses{def:flow}
+The map $\chi(f)=\exp(2\pi i\int_0^1f(t)\,dt)$ is a continuous homomorphism to
+the circle group $\mathbb{T}$, since $|\int f-\int g|\leq\|f-g\|_1\leq\|f-g\|_p$,
+and it is nontrivial, since $\chi$ of the constant $1/2$ is $-1$. The action
+$f\cdot z=\chi(f)z$ makes $\mathbb{T}$ a flow with no fixed point. A whirly
+amenable group is extremely amenable: an invariant regular Borel probability
+measure on a flow gives full measure to its support, since by inner regularity
+the union of the open null sets is null, so the support is nonempty, and it
+consists of fixed points.
+\end{proof}
+
+\begin{remark}\label{rem:wlp-threshold}
+\uses{prop:wlp-coupling, prop:wlp-no-compact, prop:wlp-endpoint}
+At $p=1$ the modular coupling costs $\|h\|_1$, independently of $R$; the factor
+$R^{p-1}$, which tends to $0$ only for $p<1$, is what the argument needs, and
+Proposition~\ref{prop:wlp-endpoint} shows that the range $0<p<1$ is sharp. The
+cube measures are supported on compact cubes, which are not subgroups, and the
+maps used in the coupling are measure-preserving maps of these cubes; by
+Proposition~\ref{prop:wlp-no-compact} no approximation by Haar measures of
+compact subgroups is available \cite[Remarks~4.4 and~4.6]{LupiniLp2026}.
+\end{remark}
+
+\begin{corollary}[Lupini {\cite[Lemma~5.3]{LupiniLp2026}}]\label{cor:wlp-products}
+\uses{def:wlp-group, def:ea}
+Let $0<p<1$. The groups $G_p^m$, $m\geq1$, and $G_p^{\mathbb{N}}$, with the
+product topology, are extremely amenable. The additive group of
+$L^p([0,1];\mathbb{C})$, with the topology of $d_p$, is topologically isomorphic
+to $G_p^2$, and so it is extremely amenable.
+\end{corollary}
+
+\begin{proof}
+\uses{lem:st-products, cor:wlp-ea}
+The group $G_p$ is extremely amenable by Corollary~\ref{cor:wlp-ea}, and
+products of extremely amenable groups, finite or arbitrary with the product
+topology, are extremely amenable by Lemma~\ref{lem:st-products}. For real
+$s,t$, the inequalities $|s+it|\leq|s|+|t|$ and $(a+b)^p\leq a^p+b^p$ for
+$a,b\geq0$ give $\max\{|s|^p,|t|^p\}\leq|s+it|^p\leq|s|^p+|t|^p$. Hence
+$f\mapsto(\operatorname{Re}f,\operatorname{Im}f)$ is an additive bijection of
+$L^p([0,1];\mathbb{C})$ onto $G_p\times G_p$ with
+\[
+\tfrac12\bigl(d_p(\operatorname{Re}f,\operatorname{Re}g)+d_p(\operatorname{Im}f,\operatorname{Im}g)\bigr)
+\leq d_p(f,g)
+\leq d_p(\operatorname{Re}f,\operatorname{Re}g)+d_p(\operatorname{Im}f,\operatorname{Im}g),
+\]
+so it is a topological isomorphism \cite[Lemma~5.3]{LupiniLp2026}, and
+extreme amenability passes along it.
+\end{proof}
+
+The kernel argument of Proposition~\ref{prop:ea-normal} turns
+Corollaries~\ref{cor:wlp-ea} and~\ref{cor:wlp-products} into computations of
+universal minimal flows of semidirect products.
+
+\begin{lemma}\label{lem:wlp-semidirect}
+Let $E$ be a Hausdorff abelian topological group, written additively, and let
+$H$ be a Hausdorff topological group acting continuously on $E$ by group
+automorphisms: the map $H\times E\to E$, $(h,v)\mapsto h\cdot v$, is a
+continuous action, and each map $v\mapsto h\cdot v$ is an automorphism of $E$.
+Let $E\rtimes H$ be the set $E\times H$ with the product topology and the
+multiplication
+\[
+(v,h)(w,k)=(v+h\cdot w,hk).
+\]
+Then $E\rtimes H$ is a Hausdorff topological group, with identity $(0,1)$ and
+$(v,h)^{-1}=(-h^{-1}\cdot v,h^{-1})$. The subgroup $E\times\{1\}$ is closed and
+normal, and $v\mapsto(v,1)$ is a topological isomorphism of $E$ onto it. The map
+$(v,h)(E\times\{1\})\mapsto h$ is a topological isomorphism of the quotient
+$(E\rtimes H)/(E\times\{1\})$ onto $H$.
+\end{lemma}
+
+\begin{proof}
+The multiplication is associative: since
+$g\cdot(v+h\cdot w)=g\cdot v+(gh)\cdot w$, both $((u,g)(v,h))(w,k)$ and
+$(u,g)((v,h)(w,k))$ equal $(u+g\cdot v+(gh)\cdot w,ghk)$. Direct computation
+shows that $(0,1)$ is an identity and that $(-h^{-1}\cdot v,h^{-1})$ is a
+two-sided inverse of $(v,h)$. Multiplication and inversion are composites of
+the action, the group operations of $E$ and of $H$, and projections, so they are
+continuous, and $E\times H$ is Hausdorff. The projection $\pi(v,h)=h$ is a
+continuous surjective homomorphism, and it is open, as is every projection of a
+product. Its kernel $E\times\{1\}$ is a normal subgroup, closed because $\{1\}$
+is closed in $H$. The map $v\mapsto(v,1)$ is additive, since
+$(v,1)(w,1)=(v+w,1)$, and it is a homeomorphism of $E$ onto $E\times\{1\}$ with
+the product topology. Finally, $\pi$ induces a bijective homomorphism
+$\bar\pi$ from the quotient onto $H$; it is continuous because the quotient map
+$q$ is a quotient map of topological spaces, and open because
+$\bar\pi(U)=\pi(q^{-1}(U))$ for every open $U$ in the quotient.
+\end{proof}
+
+\begin{corollary}[Lupini {\cite[Corollary~5.2 and Theorem~C]{LupiniLp2026}}]\label{cor:wlp-extensions}
+\uses{def:wlp-group, lem:wlp-semidirect, def:umf, def:ea}
+Let $0<p<1$, let $H$ be a Hausdorff topological group acting continuously on
+$G_p$ by group automorphisms, and form $G_p\rtimes H$ as in
+Lemma~\ref{lem:wlp-semidirect}.
+\begin{enumerate}
+\item $M(G_p\rtimes H)$ is $M(H)$, with $(v,h)$ acting as $h$.
+\item If $H$ is extremely amenable, so is $G_p\rtimes H$.
+\item More generally, if a Hausdorff topological group $E$ has a closed normal
+  subgroup $N$ topologically isomorphic to $G_p$, then $M(E)$ is $M(E/N)$ with
+  $E$ acting through the quotient map.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+\uses{lem:wlp-semidirect, cor:wlp-ea, prop:ea-normal, prop:ea-trivial-umf}
+(3) Let $\theta\colon G_p\to N$ be a topological isomorphism. Every $N$-flow $X$
+becomes a $G_p$-flow with $g\cdot x=\theta(g)x$, and the two actions have the
+same fixed points, so $N$ is extremely amenable by Corollary~\ref{cor:wlp-ea}.
+Proposition~\ref{prop:ea-normal}(1) identifies $M(E)$ with $M(E/N)$, with $E$
+acting through the quotient map.
+
+(1) By Lemma~\ref{lem:wlp-semidirect}, $G_p\rtimes H$ is a Hausdorff topological
+group, $N=G_p\times\{1\}$ is a closed normal subgroup topologically isomorphic to
+$G_p$, and $(v,h)N\mapsto h$ is a topological isomorphism of the quotient with
+$H$. By (3), $M(G_p\rtimes H)$ is $M((G_p\rtimes H)/N)$, with $G_p\rtimes H$
+acting through the quotient map, and the isomorphism of the quotient with $H$
+transports this flow to $M(H)$, with $(v,h)$ acting as $h$.
+
+(2) If $H$ is extremely amenable, then $M(H)$ is a single point by
+Proposition~\ref{prop:ea-trivial-umf}, so $M(G_p\rtimes H)$ is a single point by
+(1), and $G_p\rtimes H$ is extremely amenable by
+Proposition~\ref{prop:ea-trivial-umf}.
+\end{proof}
+
+\begin{remark}[{\cite[Section~5.2 and Proposition~5.4]{LupiniLp2026}}; compare {\cite[Section~1 and the proof of Corollary~3.3]{BYMT2017}}]\label{rem:wlp-coprecompact}
+\uses{prop:coprecompact-ea, cor:wlp-ea, cor:wlp-extensions}
+Let $0<p<1$. The method of Proposition~\ref{prop:coprecompact-ea}, for closed
+subgroups that need not be normal, also applies to closed copies of $G_p$. If a
+closed subgroup $H$ of a topological group $G$ is topologically isomorphic to
+$G_p$, then $H$ is extremely amenable by Corollary~\ref{cor:wlp-ea}: through a
+topological isomorphism $\theta\colon G_p\to H$, every $H$-flow becomes a
+$G_p$-flow with the same fixed points. If moreover $H$ is
+co-precompact, then every minimal subflow of $\widehat{G/H}$ is isomorphic to
+$M(G)$ by Proposition~\ref{prop:coprecompact-ea}, and $M(G)$ is
+$\widehat{G/H}$ when $\widehat{G/H}$ is minimal. Co-precompactness, and
+minimality of $\widehat{G/H}$, must be checked separately for each embedding.
+The kernel argument of Corollary~\ref{cor:wlp-extensions} needs neither
+condition, and it reduces the computation to the quotient group.
+\end{remark}
+
+\begin{corollary}[Lupini {\cite[Corollary~5.5 and Theorem~C(1)]{LupiniLp2026}}]\label{cor:wlp-compact}
+\uses{def:wlp-group, lem:wlp-semidirect, def:umf}
+Let $0<p<1$, let $E$ be $G_p$, $G_p^m$ for some $m\geq1$, or the additive group
+of $L^p([0,1];\mathbb{C})$, and let a compact Hausdorff group $K$ act
+continuously on $E$ by group automorphisms. Then $M(E\rtimes K)$, with
+$E\rtimes K$ as in Lemma~\ref{lem:wlp-semidirect}, is $K$, with $(v,k)$ acting by
+left translation by $k$.
+\end{corollary}
+
+\begin{proof}
+\uses{lem:wlp-semidirect, cor:wlp-ea, cor:wlp-products, prop:ea-normal}
+By Lemma~\ref{lem:wlp-semidirect}, $N=E\times\{1\}$ is a closed normal subgroup
+of the Hausdorff topological group $E\rtimes K$, topologically isomorphic to
+$E$, and $(v,k)N\mapsto k$ is a topological isomorphism of the quotient with
+$K$. The group $E$ is extremely amenable by Corollary~\ref{cor:wlp-ea} or
+Corollary~\ref{cor:wlp-products}, hence so is $N$, and the quotient is compact.
+Proposition~\ref{prop:ea-normal}(1) gives that $M(E\rtimes K)$ is the quotient
+with $E\rtimes K$ acting by left translation, which the isomorphism with $K$
+turns into left translation by $k$.
+\end{proof}
+
+\begin{example}[Lupini {\cite[Examples~5.6, 5.7 and~5.8]{LupiniLp2026}}]\label{ex:wlp-compact}
+\uses{cor:wlp-compact}
+Let $0<p<1$.
+\begin{enumerate}
+\item With the discrete group $\{1,-1\}$ acting on $G_p$ by multiplication, the
+  affine maps $f\mapsto v+\epsilon f$ form $G_p\rtimes\{1,-1\}$, whose universal
+  minimal flow is the two-point set $\{1,-1\}$ with
+  $(v,\epsilon)\cdot\delta=\epsilon\delta$.
+\item With the circle group $\mathbb{T}$ acting on $L^p([0,1];\mathbb{C})$ by
+  multiplication, which is jointly continuous since
+  $\int|zf-z'f'|^p\leq\int|f-f'|^p+|z-z'|^p\int|f'|^p$, the universal minimal
+  flow of $L^p([0,1];\mathbb{C})\rtimes\mathbb{T}$ is $\mathbb{T}$ with
+  $(v,z)\cdot w=zw$.
+\item The additive group of $L^p([0,1];\mathbb{R}^m)$, defined with the Euclidean
+  norm, is topologically isomorphic to $G_p^m$, since
+  $|x|^p\leq\sum_i|x_i|^p\leq m|x|^p$. A compact subgroup $K$ of
+  $\mathrm{GL}_m(\mathbb{R})$, such as $O(m)$, acts on it pointwise, jointly
+  continuously, since
+  $|Af-A'f'|^p\leq\|A\|^p|f-f'|^p+\|A-A'\|^p|f'|^p$ pointwise and $\|A\|$ is
+  bounded on $K$; the universal minimal flow of
+  $L^p([0,1];\mathbb{R}^m)\rtimes K$ is $K$ with $(v,A)\cdot B=AB$.
+\end{enumerate}
+\end{example}
+
+\begin{lemma}[Lupini {\cite[Lemma~5.9]{LupiniLp2026}}]\label{lem:wlp-psum}
+\uses{def:wlp-group}
+Let $0<p<1$, let $V_p$ be the group of sequences $f=(f_j)_{j\geq1}$ of elements
+of $G_p$ with $\sum_jd_p(f_j,0)<\infty$, with the metric
+$\Delta(f,g)=\sum_jd_p(f_j,g_j)$, and let $S_\infty$, the group of permutations
+of $\mathbb{N}$ with the topology of pointwise convergence, act on $V_p$ by
+$(\sigma\cdot f)_j=f_{\sigma^{-1}(j)}$. Then $(V_p,\Delta)$ is linearly isometric
+to $(G_p,d_p)$, and the action is by isometric group automorphisms and jointly
+continuous.
+\end{lemma}
+
+\begin{proof}
+Partition $[0,1)$ into the intervals $J_j=[a_j,a_j+2^{-j})$, $j\geq1$, with
+$a_j=1-2^{1-j}$, and for $t\in J_j$ put $(Uf)(t)=2^{j/p}f_j(2^j(t-a_j))$. The
+substitution $s=2^j(t-a_j)$ gives
+$\int_{J_j}|(Uf)(t)-(Ug)(t)|^p\,dt=d_p(f_j,g_j)$, so $d_p(Uf,Ug)=\Delta(f,g)$;
+the same formula read backwards, $f_j(s)=2^{-j/p}F(a_j+2^{-j}s)$, inverts $U$,
+and $U$ is linear. Permuting the coordinates preserves $\Delta$ and is
+additive. If $\sigma$ fixes $1,\ldots,m$, then $\sigma^{-1}$ permutes
+$\{j>m\}$ and
+\[
+\Delta(\sigma\cdot f,f)\leq\sum_{j>m}\bigl(d_p(f_{\sigma^{-1}(j)},0)+d_p(f_j,0)\bigr)
+=2\sum_{j>m}d_p(f_j,0),
+\]
+which tends to $0$ as $m\to\infty$; so each orbit map is continuous at the
+identity, hence everywhere. For an isometric action this gives joint continuity:
+$\Delta(\sigma\cdot f,\tau\cdot g)\leq\Delta(f,g)+\Delta(\tau^{-1}\sigma\cdot g,g)$.
+\end{proof}
+
+\begin{theorem}[Lupini {\cite[Theorem~5.10 and Theorem~C(3)]{LupiniLp2026}}]\label{thm:wlp-permutation}
+\uses{lem:wlp-psum, lem:wlp-semidirect, def:lo, def:umf}
+Let $0<p<1$ and let $S_\infty$ act on $V_p$ as in Lemma~\ref{lem:wlp-psum}. Then
+$M(V_p\rtimes S_\infty)$, with $V_p\rtimes S_\infty$ as in
+Lemma~\ref{lem:wlp-semidirect}, is $\mathrm{LO}(\mathbb{N})$, with $(v,\sigma)$
+acting as $\sigma$ (Definition~\ref{def:lo}). Transported through the isometry
+of Lemma~\ref{lem:wlp-psum}, this gives a continuous linear isometric action of
+$S_\infty$ on $G_p$ with $M(G_p\rtimes S_\infty)$ equal to $\mathrm{LO}(\mathbb{N})$.
+\end{theorem}
+
+\begin{proof}
+\uses{lem:wlp-psum, lem:wlp-semidirect, cor:wlp-extensions, thm:glasner-weiss}
+By Lemma~\ref{lem:wlp-psum}, $S_\infty$ acts continuously by automorphisms on the
+abelian group $V_p$, which is topologically isomorphic to $G_p$. By
+Lemma~\ref{lem:wlp-semidirect}, $V_p\rtimes S_\infty$ is a Hausdorff topological
+group whose closed normal subgroup $V_p\times\{1\}$ is topologically isomorphic
+to $V_p$, hence to $G_p$, and whose quotient by it is topologically isomorphic to
+$S_\infty$. Corollary~\ref{cor:wlp-extensions}(3) reduces the computation to
+$M(S_\infty)$, which is $\mathrm{LO}(\mathbb{N})$ by
+Theorem~\ref{thm:glasner-weiss}. Conjugating the action by the isometry $U$ of
+Lemma~\ref{lem:wlp-psum} gives the action $\sigma\mapsto U\sigma U^{-1}$ on
+$G_p$, and $(v,\sigma)\mapsto(Uv,\sigma)$ is a topological isomorphism of
+$V_p\rtimes S_\infty$ onto $G_p\rtimes S_\infty$.
+\end{proof}
+
+\begin{proposition}[{\cite[Section~5.4]{LupiniLp2026}}]\label{prop:wlp-lo-cantor}
+\uses{def:lo}
+The space $\mathrm{LO}(\mathbb{N})$ is homeomorphic to the Cantor space
+$2^{\mathbb{N}}$.
+\end{proposition}
+
+\begin{proof}
+By Brouwer's theorem \cite[Theorem~7.4]{Kechris1995}, every nonempty compact
+metrizable zero-dimensional space without isolated points is homeomorphic to
+$2^{\mathbb{N}}$. The space $\{0,1\}^{\mathbb{N}\times\mathbb{N}}$ is compact,
+metrizable and zero-dimensional, and these properties pass to its closed subspace
+$\mathrm{LO}(\mathbb{N})$ (Definition~\ref{def:lo}), which is nonempty since it
+contains the usual order. A basic neighbourhood of an order ${<}$ in
+$\mathrm{LO}(\mathbb{N})$ consists of the linear orders that agree with ${<}$ on
+$F\times F$, for some finite $F\subseteq\mathbb{N}$. Choose distinct
+$a,b\in\mathbb{N}\setminus F$, let $\tau$ be the transposition of $a$ and $b$,
+and let $x<'y$ if and only if $\tau(x)<\tau(y)$. Then $<'$ is a linear order
+that agrees with $<$ on $F\times F$, since $\tau$ fixes $F$ pointwise, and
+$a<'b$ if and only if $b<a$, so ${<'}\neq{<}$. Hence $\mathrm{LO}(\mathbb{N})$ has
+no isolated points.
+\end{proof}
+
+\begin{corollary}[Lupini {\cite[Corollary~5.11]{LupiniLp2026}}]\label{cor:wlp-product-permutation}
+\uses{def:wlp-group, lem:wlp-semidirect, def:lo, def:umf}
+Let $0<p<1$, give $G_p^{\mathbb{N}}$ the product topology and let $S_\infty$
+permute the coordinates. Then $M(G_p^{\mathbb{N}}\rtimes S_\infty)$, with
+$G_p^{\mathbb{N}}\rtimes S_\infty$ as in Lemma~\ref{lem:wlp-semidirect}, is
+$\mathrm{LO}(\mathbb{N})$, with $(v,\sigma)$ acting as $\sigma$.
+\end{corollary}
+
+\begin{proof}
+\uses{lem:wlp-semidirect, cor:wlp-products, prop:ea-normal, thm:glasner-weiss}
+The permutations act by group automorphisms, and the action is jointly
+continuous: finitely many output coordinates $j$ of $\sigma\cdot f$ are the
+input coordinates $\sigma^{-1}(j)$, and the set of $\sigma'$ with
+$\sigma'^{-1}(j)=\sigma^{-1}(j)$ for these $j$ is a neighbourhood of $\sigma$,
+since inversion is continuous in $S_\infty$. By
+Lemma~\ref{lem:wlp-semidirect}, $G_p^{\mathbb{N}}\rtimes S_\infty$ is a Hausdorff
+topological group whose closed normal subgroup $N=G_p^{\mathbb{N}}\times\{1\}$ is
+topologically isomorphic to $G_p^{\mathbb{N}}$, and whose quotient by $N$ is
+topologically isomorphic to $S_\infty$. The kernel $N$ is extremely amenable by
+Corollary~\ref{cor:wlp-products}, so Proposition~\ref{prop:ea-normal}(1) reduces
+the computation to $M(S_\infty)$, which is $\mathrm{LO}(\mathbb{N})$ by
+Theorem~\ref{thm:glasner-weiss}.
+\end{proof}
+
 \subsection{Unitary groups in the trace norm}\label{sec:ind-trace-ea}
 
 The unitary groups of trace-class perturbations of the identity are extremely
@@ -363,7 +1078,7 @@ than the trace-norm topology; Section~\ref{sec:ind-separation} gives an explicit
 function separating the two right uniformities.
 
 \begin{remark}[Summary of the examples in this encyclopaedia]\label{rem:ea-summary}
-\uses{rem:herer-christensen, thm:gromov-milman, rem:levy, thm:pestov-ea, thm:kpt, ex:kpt-computations, ex:standard-chain, rem:lelek-method, cor:lc-not-ea, thm:lupini-trace-class}
+\uses{rem:herer-christensen, thm:gromov-milman, rem:levy, thm:pestov-ea, thm:kpt, ex:kpt-computations, ex:standard-chain, rem:lelek-method, cor:lc-not-ea, thm:lupini-trace-class, cor:wlp-ea, prop:wlp-no-compact}
 \begin{enumerate}
 \item The groups of Herer and Christensen (Remark~\ref{rem:herer-christensen}),
   historically the first examples.
@@ -383,6 +1098,9 @@ function separating the two right uniformities.
   identity with determinant one, and its dense subgroup
   $\bigcup_n\operatorname{SU}(n)$, with the trace norm
   (Theorem~\ref{thm:lupini-trace-class}).
+\item The additive group of $L^p([0,1];\mathbb{R})$ for $0<p<1$, which has no
+  nontrivial compact subgroup (Corollary~\ref{cor:wlp-ea} and
+  Proposition~\ref{prop:wlp-no-compact}).
 \end{enumerate}
 By Corollary~\ref{cor:lc-not-ea}, none of these groups is locally compact;
 according to \cite{GiordanoPestov2007}, this was first shown by Granirer and
