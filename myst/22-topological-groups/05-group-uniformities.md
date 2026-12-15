@@ -161,13 +161,14 @@ Dierolf call the topological groups whose left and right uniformities
 coincide *SIN-groups*, for the small invariant neighbourhoods of
 condition (ii) of {prf:ref}`prop-equal-uniformities`, characterise
 them, and note that abelian and compact groups are SIN-groups
-(Proposition 2.17 and Definition 2.18 of {cite}`RoelckeDierolf1981`). The proof
-of (ii)$\Rightarrow$(iii) below follows that of
-Proposition 2.23(3) of {cite}`RoelckeDierolf1981`, which compares with the left
-and right uniformities any uniformities $\mathcal{V}$, $\mathcal{W}$ and
-$\mathcal{Z}$ on a topological group for which the multiplication is
-uniformly continuous from the product of $\mathcal{V}$ and $\mathcal{W}$ to
-$\mathcal{Z}$.
+(Proposition 2.17 and Definition 2.18 of {cite}`RoelckeDierolf1981`). They also
+compare with the left and right uniformities any uniformities $\mathcal{V}$,
+$\mathcal{W}$ and $\mathcal{Z}$ on a topological group for which the
+multiplication is uniformly continuous from the product of $\mathcal{V}$ and
+$\mathcal{W}$ to $\mathcal{Z}$
+(Proposition 2.23(3) of {cite}`RoelckeDierolf1981`); the proof below that, under
+(ii), every member of $\mathcal{U}$ belongs to the right and to the left
+uniformity uses their argument.
 :::
 
 :::{prf:proof}
