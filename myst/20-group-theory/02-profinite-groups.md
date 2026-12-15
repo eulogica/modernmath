@@ -12,7 +12,7 @@ The last four subsections treat free profinite groups and the abstract finitely
 generated subgroups that they contain. Their main results come from a preprint of
 Lupini posted on Zenodo {cite}`LupiniNonindicable2026`, which has not been refereed: a
 finitely presented subgroup of the free profinite group of rank two whose
-abelianization is finite and nontrivial ({prf:ref}`thm-nonindicable-subgroup`), so
+abelianisation is finite and nontrivial ({prf:ref}`thm-nonindicable-subgroup`), so
 that free profinite groups of rank at least two are not locally indicable
 ({prf:ref}`cor-free-profinite-not-locally-indicable`). The results credited to the
 preprint are proved below by its arguments.
@@ -127,7 +127,7 @@ these subsections a homomorphism between profinite groups is continuous, while a
 homomorphism whose domain is an abstract group carries no continuity requirement; a
 subset of a profinite group *topologically generates* the closed subgroup that
 it generates; $C_m$ is a cyclic group of order $m$, $F_d$ is the abstract free group of
-rank $d$, and $G_{\mathrm{ab}}=G/[G,G]$ is the abelianization of an abstract group $G$.
+rank $d$, and $G_{\mathrm{ab}}=G/[G,G]$ is the abelianisation of an abstract group $G$.
 
 :::{prf:definition} Free profinite groups
 :label: def-free-profinite-group
@@ -146,9 +146,7 @@ isomorphism that is the identity on $X$ (Proposition 3.3.2 and
 Section 3.3 of {cite}`RibesZalesskii2010`); $X$ is a *basis* of $F$, and the cardinality of
 a basis, which does not depend on the basis, is the *rank* of $F$
 (Lemma 3.3.5(a) of {cite}`RibesZalesskii2010`). For a positive integer $d$, $\widehat{F}_d$
-denotes the free profinite group of rank $d$. A free profinite group on a pointed
-profinite space is a free profinite group on some set in this sense
-(Proposition 3.5.12 of {cite}`RibesZalesskii2010`).
+denotes the free profinite group of rank $d$.
 :::
 
 :::{prf:definition} Profinite and pro-$p$ completions
@@ -256,8 +254,8 @@ and any two Sylow $p$-subgroups of $G$ are conjugate.
 :label: lem-sylow-image
 
 Let $\rho\colon K\to E$ be a continuous epimorphism of profinite groups, let $p$ be a
-prime and let $L$ be a Sylow $p$-subgroup of $K$. Then $[E:\rho(L)]$ divides $[K:L]$,
-and $\rho(L)$ is a Sylow $p$-subgroup of $E$.
+prime and let $L$ be a Sylow $p$-subgroup of $K$. Then $\rho(L)$ is a Sylow
+$p$-subgroup of $E$.
 :::
 
 :::{prf:proof}
@@ -326,9 +324,16 @@ Lemma 2.8.15 of {cite}`RibesZalesskii2010`).
 ## Relative pro-$p$ completions
 
 Let $\Gamma$ be an abstract group mapped onto a finite group with a kernel that is
-free of finite rank. The relative pro-$p$ completion of $\Gamma$, introduced by Lupini
-{cite}`LupiniNonindicable2026`, keeps the finite quotient and replaces the kernel by its
-pro-$p$ completion. When $\Gamma$ is a free product of cyclic groups of orders prime
+free of finite rank. The relative pro-$p$ completion of $\Gamma$, in the form constructed
+by Lupini {cite}`LupiniNonindicable2026`, keeps the finite quotient and replaces the
+kernel by its pro-$p$ completion. Hain and Matsumoto define the relative pro-$\ell$
+completion of a discrete or profinite group with respect to a dense homomorphism to a
+profinite group (Section 1 and Section 2.1 of {cite}`HainMatsumoto2009`); for an epimorphism
+$\theta$ onto a finite group, their inverse system consists of the quotients of $\Gamma$
+by the normal subgroups $N\subseteq\ker\theta$ with $\ker\theta/N$ a finite $p$-group,
+and when $\ker\theta$ is finitely generated the characteristic subgroups of finite
+$p$-power index used below are cofinal among these
+({prf:ref}`lem-characteristic-p-power-index`), so that the two completions coincide. When $\Gamma$ is a free product of cyclic groups of orders prime
 to $p$, its Sylow $p$-subgroups are free pro-$p$ groups
 ({prf:ref}`cor-relative-completion-cyclic`), although every homomorphism from
 $\Gamma$ to a pro-$p$ group is trivial ({prf:ref}`rem-relative-completion-not-maximal`).
@@ -436,14 +441,6 @@ conjugate to $\bar\theta^{-1}(T)$ ({prf:ref}`thm-profinite-sylow`), hence free p
 of rank $r$.
 :::
 
-:::{prf:theorem} Kurosh, Proposition 4.2.2 and Theorem 4.3.5 of {cite}`RibesSteinberg2010`
-:label: thm-kurosh
-
-Let $G$ be the free product of a family $(G_\alpha)_{\alpha\in A}$ of groups and let $H$
-be a subgroup of $G$. Then $H$ is the free product of a free group and of subgroups of
-the form $H\cap uG_\alpha u^{-1}$, with $\alpha\in A$ and $u\in G$.
-:::
-
 :::{prf:corollary} Corollary 2.3 of {cite}`LupiniNonindicable2026`
 :label: cor-relative-completion-cyclic
 
@@ -481,8 +478,9 @@ gives the remaining assertions.
 :::{prf:remark}
 :label: rem-relative-completion-not-maximal
 
-In the setting of {prf:ref}`cor-relative-completion-cyclic`, the relative
-completion $E$ is not the pro-$p$ completion of $\Gamma$: every homomorphism from
+In the setting of {prf:ref}`cor-relative-completion-cyclic`, if $\Gamma\ne\{e\}$,
+the relative completion $E$, which contains a copy of $\Gamma$, is not the pro-$p$
+completion of $\Gamma$: every homomorphism from
 $\Gamma$ to a pro-$p$ group $P$ is trivial (Remark 2.4 of {cite}`LupiniNonindicable2026`).
 Indeed the image of a factor $C_{m_i}$ in each finite $p$-group $P/U$, for $U$ an open
 normal subgroup of $P$, has order dividing both $m_i$ and a power of $p$, so it is
@@ -500,7 +498,7 @@ $\theta_i(g_i)$ does not depend on $i$. Lupini takes, for every prime $p$ dividi
 order of a finite perfect group $S$, a free product $\Gamma_p$ of cyclic groups of
 orders prime to $p$ mapped onto $S$, and compares the abstract fibre product $H$ of the
 groups $\Gamma_p$ with the fibre product $K$ of their relative pro-$p$ completions
-{cite}`LupiniNonindicable2026`. The abstract group $H$ has finite abelianization, while
+{cite}`LupiniNonindicable2026`. The abstract group $H$ has finite abelianisation, while
 $K$ is projective and embeds in a free profinite group of finite rank
 ({prf:ref}`prop-fibre-product-construction`). Here $\operatorname{Hom}(G,\mathbb{Q})$
 is the group of homomorphisms from an abstract group $G$ to the additive group of
@@ -539,7 +537,7 @@ epimorphisms of abstract groups such that every homomorphism from $\Gamma_i$ to 
 additive group $\mathbb{Q}$ is zero. Let $H$ be the subgroup of $\prod_{i=1}^k\Gamma_i$
 of the tuples $(g_1,\dots,g_k)$ with $\theta_1(g_1)=\dots=\theta_k(g_k)$. Then every
 homomorphism from $H$ to $\mathbb{Q}$ is zero, and if $H$ is finitely generated, its
-abelianization $H/[H,H]$ is finite.
+abelianisation $H/[H,H]$ is finite.
 :::
 
 :::{prf:proof}
@@ -635,11 +633,12 @@ $$
 
 Then:
 
-- (i) $H$ is infinite, torsion-free and finitely presented, the abelianization
+- (i) $H$ is infinite, torsion-free and finitely presented, the abelianisation
   $H/[H,H]$ of $H$ is finite, and the homomorphism $H\to S$ given by the common image is surjective, with kernel
   $\prod_{p\in\pi}R_p$, a product of free groups of finite rank;
-- (ii) $K$ is a profinite group, and $j\colon(g_p)_p\mapsto(\iota_p(g_p))_p$ is an
-  injective homomorphism from $H$ onto a dense subgroup of $K$;
+- (ii) $K$ is a topologically finitely generated profinite group, and
+  $j\colon(g_p)_p\mapsto(\iota_p(g_p))_p$ is an injective homomorphism from $H$ onto a
+  dense subgroup of $K$;
 - (iii) the homomorphism $K\to S$ given by the common image is a continuous epimorphism
   with kernel $\prod_{p\in\pi}\ker\bar\theta_p$, which is topologically isomorphic to
   $\prod_{p\in\pi}R_p^{\widehat{p}}$;
@@ -681,8 +680,8 @@ are torsion-free, and so is $N$; thus $h=e$.
 Finite presentation. Let $Y_p$ be a finite basis of $R_p$, the sets $Y_p$ being
 disjoint. The group $P$ with generators $\bigcup_pY_p$ and relators the commutators
 $[y,y']$ with $y\in Y_p$, $y'\in Y_q$ and $p\ne q$ maps onto $N$. In $P$ the subgroups
-$P_p$ generated by the sets $Y_p$ commute with each other, so the homomorphisms $R_p\to
-P_p$ that are the identity on $Y_p$ combine to a homomorphism $N\to P$, which is
+$B_p$ generated by the sets $Y_p$ commute with each other, so the homomorphisms $R_p\to
+B_p$ that are the identity on $Y_p$ combine to a homomorphism $N\to P$, which is
 surjective and inverse to $P\to N$; so $N$ is finitely presented. The finite group $S$ is
 presented by generators $x_s$, for $s\in S$, and the relators $x_sx_tx_{st}^{-1}$: in the
 group so presented $x_e$ is the identity, $x_{s^{-1}}$ is the inverse of $x_s$, and every
@@ -716,7 +715,9 @@ from $H$ to $K$. Its image is dense: let $(x_p)_p\in K$ have common image $s$, a
 each $p$ let $U_p$ be an open neighbourhood of $x_p$ in $E_p$. Then
 $U_p\cap\bar\theta_p^{-1}(s)$ is an open neighbourhood of $x_p$, and the density of
 $\iota_p(\Gamma_p)$ gives $g_p\in\Gamma_p$ with $\iota_p(g_p)$ in it; then $(g_p)_p\in
-H$ and $j((g_p)_p)$ lies in $\prod_pU_p$. This proves (ii). The homomorphism $K\to S$
+H$ and $j((g_p)_p)$ lies in $\prod_pU_p$. As $H$ is finitely presented by (i), it is
+finitely generated, and the images of its generators topologically generate $K$. This
+proves (ii). The homomorphism $K\to S$
 given by the common image is continuous, surjective because each $\bar\theta_p$ is, and
 its kernel is $\prod_p\ker\bar\theta_p$, which is topologically isomorphic to
 $\prod_pR_p^{\widehat{p}}$ by {prf:ref}`prop-relative-pro-p-completion`. This
@@ -753,7 +754,7 @@ of rank $1+(d-1)(2-1)=d$. Thus $H\cong j(H)\le K$ is isomorphic to a subgroup of
 
 Let $S$ be a nontrivial finite group with $S=[S,S]$ and let $\pi$ be the set of primes
 dividing $|S|$. There is an infinite, finitely presented, torsion-free abstract group
-$H_S$ with finite abelianization $H_S/[H_S,H_S]$ and an epimorphism $H_S\to S$ whose kernel is a direct product
+$H_S$ with finite abelianisation $H_S/[H_S,H_S]$ and an epimorphism $H_S\to S$ whose kernel is a direct product
 $\prod_{p\in\pi}R_p$ of free groups $R_p$ of finite rank; and $H_S$ is isomorphic to a
 subgroup of $\widehat{F}_d$ for every integer $d\ge2$.
 :::
@@ -773,7 +774,7 @@ $\widehat{F}_d$ for $d\ge2$ ({prf:ref}`prop-free-profinite-retract`).
 Let $S$, $\Gamma_p$, $\theta_p$, $H$, $K$ and $j$ be as in
 {prf:ref}`prop-fibre-product-construction`. Then every continuous homomorphism
 from $K$ to an abelian profinite group is trivial, so that $K$ is the closure of its
-commutator subgroup; but the abelianization $H/[H,H]$ is nontrivial, and the continuous
+commutator subgroup; but the abelianisation $H/[H,H]$ is nontrivial, and the continuous
 homomorphism $\widehat{H}\to K$ extending $j$ is surjective and not injective.
 :::
 
@@ -884,7 +885,7 @@ For the alternating group $A_5$, the smallest nonabelian finite simple group, th
 construction of [](#sec-fibre-products-finite-perfect) can be made
 explicit with two cyclic factors in each coordinate. The ranks of the free kernels and
 of the Sylow subgroups can then be computed, two generators suffice, and the
-abelianization is $(\mathbb{Z}/60\mathbb{Z})^2$
+abelianisation is $(\mathbb{Z}/60\mathbb{Z})^2$
 ({prf:ref}`thm-nonindicable-subgroup`); so free profinite groups of rank at least two
 are not locally indicable ({prf:ref}`cor-free-profinite-not-locally-indicable`).
 Permutations are composed from right to left.
@@ -935,7 +936,7 @@ Lemma 3.1, p. 186 of {cite}`Milnor1975`, $\Gamma'$ is the centrally extended tri
 $\Gamma'(2,3,5)$, which contains a central subgroup $C$ with quotient $\Sigma(2,3,5)$;
 $C$ is generated by $y_1y_2y_3=c$ (Section 3, pp. 186–188 of {cite}`Milnor1975`), and since
 $\tfrac12+\tfrac13+\tfrac15>1$ (the spherical case) it is cyclic of order two
-(Section 3, p. 186 of {cite}`Milnor1975`). So $c$ has order two. The abelianization of
+(Section 3, p. 186 of {cite}`Milnor1975`). So $c$ has order two. The abelianisation of
 $\Gamma'(p,q,r)$ has order $|qr+pr+pq-pqr|$ (Corollary 3.2, p. 190 of {cite}`Milnor1975`),
 which is $|15+10+6-30|=1$ here; so $\Gamma'$ is perfect. Adding the relation $c=e$ to the
 presentation of $\Gamma'$ gives the presentation of $\Sigma(2,3,5)$ of
@@ -944,30 +945,6 @@ group $T$ of {prf:ref}`lem-a5-triangle-presentation`, with $y_1\mapsto a$ and
 $y_2\mapsto b$. Composing with the isomorphism $T\to A_5$ of that lemma gives the
 epimorphism $\Gamma'\to A_5$, whose kernel is the normal subgroup $\{e,c\}$ generated by
 $c$.
-:::
-
-:::{prf:lemma}
-:label: lem-free-product-subgroup-rank
-
-Let $a,b\ge2$ be integers and let $U$ be a subgroup of finite index $n$ of the free
-product $C_a*C_b$ of cyclic groups of orders $a$ and $b$ that meets every conjugate of $C_a$ and of $C_b$ in $\{e\}$. Then $U$
-is a free group of rank $1+n\bigl(1-\frac1a-\frac1b\bigr)$.
-:::
-
-:::{prf:proof}
-By {prf:ref}`thm-amalgam-tree`, applied to $G=C_a*C_b$, the amalgamated free product
-over $\{e\}$, the group $G$ acts on a tree $X$ whose vertices are the cosets $gC_a$ and
-$gC_b$ and whose edges are the elements $g\in G$ and their inverses, the edge $g$ joining
-$gC_a$ to $gC_b$. The group acts by left multiplication, which maps edges $g$ to edges of
-the same kind, so it acts without inversion. The stabiliser in $U$ of the vertex $gC_a$ is
-$U\cap gC_ag^{-1}=\{e\}$, and similarly for $gC_b$; so $U$ acts freely on $X$, and it is a
-free group ({prf:ref}`thm-free-action-tree`). The quotient graph $U\backslash X$ has
-one pair of mutually inverse edges for each coset $Ug$, that is, $n$ pairs. The group
-$C_a$ acts on the right on the $n$ cosets $Ug$, freely, because $Ugh=Ug$ with $h\in C_a$
-means $ghg^{-1}\in U$, so $h=e$; hence there are $n/a$ double cosets $UgC_a$, which are
-the vertices of $U\backslash X$ of the first kind, and likewise $n/b$ vertices of the
-second kind. A basis of $U$ therefore has $1+n-n/a-n/b$ elements
-(Chapter I, §3.3, Theorem 4$'$(b) of {cite}`Serre2003`).
 :::
 
 :::{prf:definition} The group $H_{A_5}$, Section 4 of {cite}`LupiniNonindicable2026`
@@ -1099,7 +1076,7 @@ and $y$ generate it ({prf:ref}`lem-a5-triangle-presentation`). Thus $L=H_{A_5}$,
 :::{prf:proposition} Proposition 4.1 of {cite}`LupiniNonindicable2026`
 :label: prop-a5-fibre-product-abelianization
 
-The abelianization $H_{A_5}/[H_{A_5},H_{A_5}]$ of the group $H_{A_5}$ of
+The abelianisation $H_{A_5}/[H_{A_5},H_{A_5}]$ of the group $H_{A_5}$ of
 {prf:ref}`def-a5-fibre-product` is isomorphic to $(\mathbb{Z}/60\mathbb{Z})^2$.
 :::
 
@@ -1212,7 +1189,7 @@ the group $H_{A_5}$ has the following properties.
 - (i) It is infinite, torsion-free and finitely presented.
 - (ii) It has a normal subgroup of index $60$ isomorphic to $F_{29}\times F_{19}\times
   F_{11}$, where $F_r$ is the free group of rank $r$.
-- (iii) Its abelianization $H_{A_5}/[H_{A_5},H_{A_5}]$ is isomorphic to
+- (iii) Its abelianisation $H_{A_5}/[H_{A_5},H_{A_5}]$ is isomorphic to
   $(\mathbb{Z}/60\mathbb{Z})^2$.
 - (iv) It is isomorphic to a subgroup of $\widehat{F}_d$ for every integer $d\ge2$.
 - (v) It is generated by two elements, and it is not cyclic.
@@ -1249,7 +1226,7 @@ trivial; in particular $F$ is not locally indicable.
 By {prf:ref}`prop-free-profinite-retract`, $F$ has a closed subgroup isomorphic to
 $\widehat{F}_2$, which has a subgroup $H$ isomorphic to $H_{A_5}$
 ({prf:ref}`thm-nonindicable-subgroup`). This group is infinite, finitely presented and
-has finite abelianization, so every homomorphism from it to the torsion-free group
+has finite abelianisation, so every homomorphism from it to the torsion-free group
 $\mathbb{Z}$ has finite, hence trivial, image. So $H$ is a nontrivial finitely generated
 subgroup of $F$ that is not indicable, and $F$ is not locally indicable
 ({prf:ref}`def-locally-indicable`).
@@ -1270,7 +1247,7 @@ shows that the conjecture fails {cite}`LupiniNonindicable2026`.
 
 Right after stating the conjecture, Jaikin-Zapirain observes that a nonabelian free
 profinite group, unlike a free pro-$p$ group, has finitely generated closed subgroups with
-trivial abelianization, namely the universal Frattini covers of finite perfect groups
+trivial abelianisation, namely the universal Frattini covers of finite perfect groups
 (p. 3 of {cite}`JaikinZapirain2023`). Nikolov conjectured that every finitely generated perfect
 profinite group has a dense finitely generated subgroup that is perfect as an abstract
 group (Conjecture B2, p. 1 of {cite}`Nikolov2023`), and noted that this conjecture for perfect
@@ -1283,7 +1260,7 @@ are exactly the finite perfect groups generated by $d$ elements
 Conjecture B1, and they distinguish it from Conjecture B2
 (Remark 7.14 of {cite}`PaganoShusterman2026`).
 
-For local indicability a finite abelianization suffices, and no perfect subgroup is
+For local indicability a finite abelianisation suffices, and no perfect subgroup is
 needed. In {prf:ref}`prop-fibre-product-construction`, the closure $K$ of $H$ is
 projective and has no nontrivial continuous abelian quotient
 ({prf:ref}`prop-fibre-product-closure-perfect`); its open normal subgroup
@@ -1291,7 +1268,7 @@ $\prod_pR_p^{\widehat{p}}$ is a product of pro-$p$ groups for distinct primes $p
 pronilpotent, that is, an inverse limit of finite nilpotent groups; and $K$ has the
 universal Frattini cover of $S$ as a retract
 ({prf:ref}`prop-frattini-cover-retract`). Yet $H$ has a nontrivial finite
-abelianization and no perfect subgroup other than $\{e\}$
+abelianisation and no perfect subgroup other than $\{e\}$
 ({prf:ref}`prop-fibre-product-closure-perfect`
 and {prf:ref}`prop-fibre-product-no-perfect`). So a finitely generated dense subgroup of a
 profinite group without nontrivial continuous abelian quotients can have nontrivial
