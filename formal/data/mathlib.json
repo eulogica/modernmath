@@ -2540,6 +2540,19 @@
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
   },
+  "HasCompactSupport.eq_zero_or_locallyCompactSpace_of_group": {
+   "file": "Mathlib/Topology/Algebra/Group/Pointwise.lean",
+   "module": "Mathlib.Topology.Algebra.Group.Pointwise",
+   "line": 510,
+   "end": 514,
+   "start": 505,
+   "kind": "theorem",
+   "doc": "If a function defined on a topological group has compact support, then either\nthe function is trivial or the group is locally compact.",
+   "statement": "theorem HasCompactSupport.eq_zero_or_locallyCompactSpace_of_group\n    [TopologicalSpace α] [Zero α] [T1Space α]\n    {f : G → α} (hf : HasCompactSupport f) (h'f : Continuous f) :\n    f = 0 ∨ LocallyCompactSpace G",
+   "code": "/-- If a function defined on a topological group has compact support, then either\nthe function is trivial or the group is locally compact. -/\n@[to_additive\n      /-- If a function defined on a topological additive group has compact support,\n      then either the function is trivial or the group is locally compact. -/]\ntheorem HasCompactSupport.eq_zero_or_locallyCompactSpace_of_group\n    [TopologicalSpace α] [Zero α] [T1Space α]\n    {f : G → α} (hf : HasCompactSupport f) (h'f : Continuous f) :\n    f = 0 ∨ LocallyCompactSpace G :=\n  eq_zero_or_locallyCompactSpace_of_support_subset_isCompact_of_group hf (subset_tsupport f) h'f",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
+  },
   "HasCountableSeparatingOn": {
    "file": "Mathlib/Order/Filter/CountableSeparatingOn.lean",
    "module": "Mathlib.Order.Filter.CountableSeparatingOn",
@@ -2644,6 +2657,19 @@
    "copyright": "2019 Sébastien Gouëzel",
    "authors": "Sébastien Gouëzel, Yury Kudryashov"
   },
+  "IsClosed.locallyCompactSpace": {
+   "file": "Mathlib/Topology/Compactness/LocallyCompact.lean",
+   "module": "Mathlib.Topology.Compactness.LocallyCompact",
+   "line": 235,
+   "end": 237,
+   "start": 235,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "protected theorem IsClosed.locallyCompactSpace [LocallyCompactSpace X] {s : Set X}\n    (hs : IsClosed s) : LocallyCompactSpace s",
+   "code": "protected theorem IsClosed.locallyCompactSpace [LocallyCompactSpace X] {s : Set X}\n    (hs : IsClosed s) : LocallyCompactSpace s :=\n  hs.isLocallyClosed.locallyCompactSpace",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
   "IsClosed.mul_left_of_isCompact": {
    "file": "Mathlib/Topology/Algebra/Group/Pointwise.lean",
    "module": "Mathlib.Topology.Algebra.Group.Pointwise",
@@ -2695,6 +2721,19 @@
    "code": "@[to_additive]\ntheorem IsCompact.exists_finite_cover_smul [IsMinimal G α] [ContinuousConstSMul G α]\n    {K U : Set α} (hK : IsCompact K) (hUo : IsOpen U) (hne : U.Nonempty) :\n    ∃ I : Finset G, K ⊆ ⋃ g ∈ I, g • U :=\n  (hK.elim_finite_subcover (fun g ↦ g • U) fun _ ↦ hUo.smul _) <| calc\n    K ⊆ univ := subset_univ K\n    _ = ⋃ g : G, g • U := (hUo.iUnion_smul G hne).symm",
    "copyright": "2021 Yury Kudryashov",
    "authors": "Yury Kudryashov"
+  },
+  "IsCompact.locallyCompactSpace_of_mem_nhds_of_group": {
+   "file": "Mathlib/Topology/Algebra/Group/Pointwise.lean",
+   "module": "Mathlib.Topology.Algebra.Group.Pointwise",
+   "line": 480,
+   "end": 486,
+   "start": 475,
+   "kind": "theorem",
+   "doc": "If a point in a topological group has a compact neighborhood, then the group is\nlocally compact.",
+   "statement": "theorem IsCompact.locallyCompactSpace_of_mem_nhds_of_group {K : Set G} (hK : IsCompact K) {x : G}\n    (h : K ∈ 𝓝 x) : LocallyCompactSpace G",
+   "code": "/-- If a point in a topological group has a compact neighborhood, then the group is\nlocally compact. -/\n@[to_additive\n  /-- If a point in a topological additive group has a compact neighborhood, then the additive group\n  is locally compact. -/]\ntheorem IsCompact.locallyCompactSpace_of_mem_nhds_of_group {K : Set G} (hK : IsCompact K) {x : G}\n    (h : K ∈ 𝓝 x) : LocallyCompactSpace G := by\n  suffices WeaklyLocallyCompactSpace G from inferInstance\n  refine ⟨fun y ↦ ⟨(y * x⁻¹) • K, ?_, ?_⟩⟩\n  · exact hK.smul _\n  · rw [← preimage_smul_inv]\n    exact (continuous_const_smul _).continuousAt.preimage_mem_nhds (by simpa using h)",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
   },
   "IsCompact.mul": {
    "file": "Mathlib/Topology/Algebra/Monoid.lean",
@@ -3537,6 +3576,32 @@
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
   },
+  "IsTopologicalGroup.exist_openNormalSubgroup_sub_clopen_nhds_of_one": {
+   "file": "Mathlib/Topology/Algebra/ClopenNhdofOne.lean",
+   "module": "Mathlib.Topology.Algebra.ClopenNhdofOne",
+   "line": 34,
+   "end": 41,
+   "start": 33,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem exist_openNormalSubgroup_sub_clopen_nhds_of_one {G : Type*} [Group G] [TopologicalSpace G]\n    [IsTopologicalGroup G] [CompactSpace G] {W : Set G} (WClopen : IsClopen W) (einW : 1 ∈ W) :\n    ∃ H : OpenNormalSubgroup G, (H : Set G) ⊆ W",
+   "code": "@[to_additive]\ntheorem exist_openNormalSubgroup_sub_clopen_nhds_of_one {G : Type*} [Group G] [TopologicalSpace G]\n    [IsTopologicalGroup G] [CompactSpace G] {W : Set G} (WClopen : IsClopen W) (einW : 1 ∈ W) :\n    ∃ H : OpenNormalSubgroup G, (H : Set G) ⊆ W := by\n  rcases exist_openSubgroup_sub_clopen_nhds_of_one WClopen einW with ⟨H, hH⟩\n  have : Subgroup.FiniteIndex H.toSubgroup := H.finiteIndex_of_finite_quotient\n  use { toSubgroup := Subgroup.normalCore H\n        isOpen' := Subgroup.isOpen_of_isClosed_of_finiteIndex _ (H.normalCore_isClosed H.isClosed) }\n  exact fun _ b ↦ hH (H.normalCore_le b)",
+   "copyright": "2024 Nailin Guan",
+   "authors": "Nailin Guan, Yi Song, Xuchun Li, Bryan Wang"
+  },
+  "IsTopologicalGroup.exist_openSubgroup_sub_clopen_nhds_of_one": {
+   "file": "Mathlib/Topology/Algebra/OpenSubgroup.lean",
+   "module": "Mathlib.Topology.Algebra.OpenSubgroup",
+   "line": 610,
+   "end": 649,
+   "start": 609,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem exist_openSubgroup_sub_clopen_nhds_of_one {G : Type*} [Group G] [TopologicalSpace G]\n    [IsTopologicalGroup G] [CompactSpace G] {W : Set G} (WClopen : IsClopen W) (einW : 1 ∈ W) :\n    ∃ H : OpenSubgroup G, (H : Set G) ⊆ W",
+   "code": "@[to_additive]\ntheorem exist_openSubgroup_sub_clopen_nhds_of_one {G : Type*} [Group G] [TopologicalSpace G]\n    [IsTopologicalGroup G] [CompactSpace G] {W : Set G} (WClopen : IsClopen W) (einW : 1 ∈ W) :\n    ∃ H : OpenSubgroup G, (H : Set G) ⊆ W := by\n  rcases exists_mulInvClosureNhd WClopen with ⟨V, hV⟩\n  let S : Subgroup G := {\n    carrier := ⋃ n, V ^ (n + 1)\n    mul_mem' := fun ha hb ↦ by\n      rcases mem_iUnion.mp ha with ⟨k, hk⟩\n      rcases mem_iUnion.mp hb with ⟨l, hl⟩\n      apply mem_iUnion.mpr\n      use k + 1 + l\n      rw [add_assoc, pow_add]\n      exact Set.mul_mem_mul hk hl\n    one_mem' := by\n      apply mem_iUnion.mpr\n      use 0\n      simp [mem_of_mem_nhds hV.nhds]\n    inv_mem' := fun ha ↦ by\n      rcases mem_iUnion.mp ha with ⟨k, hk⟩\n      apply mem_iUnion.mpr\n      use k\n      rw [← hV.inv]\n      simpa only [inv_pow, Set.mem_inv, inv_inv] using hk }\n  have : IsOpen (⋃ n, V ^ (n + 1)) := by\n    refine isOpen_iUnion (fun n ↦ ?_)\n    rw [pow_succ]\n    exact hV.isOpen.mul_left\n  use ⟨S, this⟩\n  have mulVpow (n : ℕ) : W * V ^ (n + 1) ⊆ W := by\n    induction n with\n    | zero => simp [hV.mul]\n    | succ n ih =>\n      rw [pow_succ, ← mul_assoc]\n      exact (Set.mul_subset_mul_right ih).trans hV.mul\n  have (n : ℕ) : V ^ (n + 1) ⊆ W * V ^ (n + 1) := by\n    intro x xin\n    rw [Set.mem_mul]\n    use 1, einW, x, xin\n    rw [one_mul]\n  apply iUnion_subset fun i _ a ↦ mulVpow i (this i a)",
+   "copyright": "2019 Johan Commelin",
+   "authors": "Johan Commelin, Nailin Guan, Yi Song, Xuchun Li"
+  },
   "IsTopologicalGroup.ext": {
    "file": "Mathlib/Topology/Algebra/Group/Neighborhood.lean",
    "module": "Mathlib.Topology.Algebra.Group.Neighborhood",
@@ -4216,6 +4281,110 @@
    "copyright": "2022 Sébastien Gouëzel",
    "authors": "Sébastien Gouëzel, Felix Weilacher"
   },
+  "MeasureTheory.Measure.div_mem_nhds_one_of_haar_pos": {
+   "file": "Mathlib/MeasureTheory/Measure/Haar/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Haar.Basic",
+   "line": 640,
+   "end": 642,
+   "start": 631,
+   "kind": "theorem",
+   "doc": "**Steinhaus Theorem**.\n\nIn any locally compact group `G` with an inner regular Haar measure `μ`,\nfor any measurable set `E` of positive measure, the set `E / E` is a neighbourhood of `1`.",
+   "statement": "theorem div_mem_nhds_one_of_haar_pos (μ : Measure G) [IsHaarMeasure μ] [LocallyCompactSpace G]\n    [InnerRegular μ] (E : Set G) (hE : MeasurableSet E) (hEpos : 0 < μ E) :\n    E / E ∈ 𝓝 (1 : G)",
+   "code": "/-- **Steinhaus Theorem**.\n\nIn any locally compact group `G` with an inner regular Haar measure `μ`,\nfor any measurable set `E` of positive measure, the set `E / E` is a neighbourhood of `1`. -/\n@[to_additive\n/-- **Steinhaus Theorem**.\n\nIn any locally compact group `G` with an inner regular Haar measure `μ`,\nfor any measurable set `E` of positive measure, the set `E - E` is a neighbourhood of `0`. -/]\ntheorem div_mem_nhds_one_of_haar_pos (μ : Measure G) [IsHaarMeasure μ] [LocallyCompactSpace G]\n    [InnerRegular μ] (E : Set G) (hE : MeasurableSet E) (hEpos : 0 < μ E) :\n    E / E ∈ 𝓝 (1 : G) := steinhaus_mul_aux μ E hE <| hE.exists_lt_isCompact hEpos",
+   "copyright": "2020 Floris van Doorn",
+   "authors": "Floris van Doorn"
+  },
+  "MeasureTheory.Measure.div_mem_nhds_one_of_haar_pos_ne_top": {
+   "file": "Mathlib/MeasureTheory/Measure/Haar/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Haar.Basic",
+   "line": 626,
+   "end": 629,
+   "start": 615,
+   "kind": "theorem",
+   "doc": "**Steinhaus Theorem** for finite mass sets.\n\nIn any locally compact group `G` with a Haar measure `μ` that's inner regular on finite measure\nsets, for any measurable set `E` of finite positive measure, the set `E / E` is a neighbourhood of\n`1`.",
+   "statement": "theorem div_mem_nhds_one_of_haar_pos_ne_top (μ : Measure G) [IsHaarMeasure μ]\n    [LocallyCompactSpace G] [μ.InnerRegularCompactLTTop] (E : Set G) (hE : MeasurableSet E)\n    (hEpos : 0 < μ E) (hEfin : μ E ≠ ∞) : E / E ∈ 𝓝 (1 : G)",
+   "code": "/-- **Steinhaus Theorem** for finite mass sets.\n\nIn any locally compact group `G` with a Haar measure `μ` that's inner regular on finite measure\nsets, for any measurable set `E` of finite positive measure, the set `E / E` is a neighbourhood of\n`1`. -/\n@[to_additive\n/-- **Steinhaus Theorem** for finite mass sets.\n\nIn any locally compact group `G` with a Haar measure `μ` that's inner regular on finite measure\nsets, for any measurable set `E` of finite positive measure, the set `E - E` is a neighbourhood of\n`0`. -/]\ntheorem div_mem_nhds_one_of_haar_pos_ne_top (μ : Measure G) [IsHaarMeasure μ]\n    [LocallyCompactSpace G] [μ.InnerRegularCompactLTTop] (E : Set G) (hE : MeasurableSet E)\n    (hEpos : 0 < μ E) (hEfin : μ E ≠ ∞) : E / E ∈ 𝓝 (1 : G) :=\n  steinhaus_mul_aux μ E hE <| hE.exists_lt_isCompact_of_ne_top hEfin hEpos",
+   "copyright": "2020 Floris van Doorn",
+   "authors": "Floris van Doorn"
+  },
+  "MeasureTheory.Measure.haarMeasure": {
+   "file": "Mathlib/MeasureTheory/Measure/Haar/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Haar.Basic",
+   "line": 522,
+   "end": 523,
+   "start": 518,
+   "kind": "def",
+   "doc": "The Haar measure on the locally compact group `G`, scaled so that `haarMeasure K₀ K₀ = 1`.",
+   "statement": "noncomputable def haarMeasure (K₀ : PositiveCompacts G) : Measure G",
+   "code": "/-- The Haar measure on the locally compact group `G`, scaled so that `haarMeasure K₀ K₀ = 1`. -/\n@[to_additive\n/-- The Haar measure on the locally compact additive group `G`, scaled so that\n`addHaarMeasure K₀ K₀ = 1`. -/]\nnoncomputable def haarMeasure (K₀ : PositiveCompacts G) : Measure G :=\n  ((haarContent K₀).measure K₀)⁻¹ • (haarContent K₀).measure",
+   "copyright": "2020 Floris van Doorn",
+   "authors": "Floris van Doorn"
+  },
+  "MeasureTheory.Measure.haarMeasure_unique": {
+   "file": "Mathlib/MeasureTheory/Measure/Haar/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Haar.Basic",
+   "line": 670,
+   "end": 676,
+   "start": 657,
+   "kind": "theorem",
+   "doc": "**Uniqueness of left-invariant measures**: In a second-countable locally compact group, any\n  σ-finite left-invariant measure is a scalar multiple of the Haar measure.\n  This is slightly weaker than assuming that `μ` is a Haar measure (in particular we don't require\n  `μ ≠ 0`).\n  See also `isMulLeftInvariant_eq_smul_of_regular`\n  for a statement not assuming second-countability.",
+   "statement": "theorem haarMeasure_unique (μ : Measure G) [SigmaFinite μ] [IsMulLeftInvariant μ]\n    (K₀ : PositiveCompacts G) : μ = μ K₀ • haarMeasure K₀",
+   "code": "/-- **Uniqueness of left-invariant measures**: In a second-countable locally compact group, any\n  σ-finite left-invariant measure is a scalar multiple of the Haar measure.\n  This is slightly weaker than assuming that `μ` is a Haar measure (in particular we don't require\n  `μ ≠ 0`).\n  See also `isMulLeftInvariant_eq_smul_of_regular`\n  for a statement not assuming second-countability. -/\n@[to_additive\n/-- **Uniqueness of left-invariant measures**: In a second-countable locally compact additive group,\n  any σ-finite left-invariant measure is a scalar multiple of the additive Haar measure.\n  This is slightly weaker than assuming that `μ` is an additive Haar measure (in particular we don't\n  require `μ ≠ 0`).\n  See also `isAddLeftInvariant_eq_smul_of_regular`\n  for a statement not assuming second-countability. -/]\ntheorem haarMeasure_unique (μ : Measure G) [SigmaFinite μ] [IsMulLeftInvariant μ]\n    (K₀ : PositiveCompacts G) : μ = μ K₀ • haarMeasure K₀ := by\n  have A : Set.Nonempty (interior (closure (K₀ : Set G))) :=\n    K₀.interior_nonempty.mono (interior_mono subset_closure)\n  have := measure_eq_div_smul μ (haarMeasure K₀)\n    (measure_pos_of_nonempty_interior _ A).ne' K₀.isCompact.closure.measure_ne_top\n  rwa [haarMeasure_closure_self, div_one, K₀.isCompact.measure_closure] at this",
+   "copyright": "2020 Floris van Doorn",
+   "authors": "Floris van Doorn"
+  },
+  "MeasureTheory.Measure.isHaarMeasure_haarMeasure": {
+   "file": "Mathlib/MeasureTheory/Measure/Haar/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Haar.Basic",
+   "line": 574,
+   "end": 579,
+   "start": 569,
+   "kind": "instance",
+   "doc": "The Haar measure is a Haar measure, i.e., it is invariant and gives finite mass to compact\nsets and positive mass to nonempty open sets.",
+   "statement": "instance isHaarMeasure_haarMeasure (K₀ : PositiveCompacts G) : IsHaarMeasure (haarMeasure K₀)",
+   "code": "/-- The Haar measure is a Haar measure, i.e., it is invariant and gives finite mass to compact\nsets and positive mass to nonempty open sets. -/\n@[to_additive\n/-- The additive Haar measure is an additive Haar measure, i.e., it is invariant and gives finite\nmass to compact sets and positive mass to nonempty open sets. -/]\ninstance isHaarMeasure_haarMeasure (K₀ : PositiveCompacts G) : IsHaarMeasure (haarMeasure K₀) := by\n  apply\n    isHaarMeasure_of_isCompact_nonempty_interior (haarMeasure K₀) K₀ K₀.isCompact\n      K₀.interior_nonempty\n  · simp only [haarMeasure_self]; exact one_ne_zero\n  · simp only [haarMeasure_self, ne_eq, ENNReal.one_ne_top, not_false_eq_true]",
+   "copyright": "2020 Floris van Doorn",
+   "authors": "Floris van Doorn"
+  },
+  "MeasureTheory.Measure.isMulLeftInvariant_eq_smul_of_regular": {
+   "file": "Mathlib/MeasureTheory/Measure/Haar/Unique.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Haar.Unique",
+   "line": 908,
+   "end": 917,
+   "start": 901,
+   "kind": "lemma",
+   "doc": "**Uniqueness of left-invariant measures**:\nGiven two left-invariant measures which are finite\non compacts and regular, they coincide up to a multiplicative constant.",
+   "statement": "lemma isMulLeftInvariant_eq_smul_of_regular [LocallyCompactSpace G]\n    (μ' μ : Measure G) [IsHaarMeasure μ] [IsMulLeftInvariant μ'] [Regular μ] [Regular μ'] :\n    μ' = haarScalarFactor μ' μ • μ",
+   "code": "/-- **Uniqueness of left-invariant measures**:\nGiven two left-invariant measures which are finite\non compacts and regular, they coincide up to a multiplicative constant. -/\n@[to_additive isAddLeftInvariant_eq_smul_of_regular\n/-- **Uniqueness of left-invariant measures**:\nGiven two left-invariant measures which are finite\non compacts and regular, they coincide up to a multiplicative constant. -/]\nlemma isMulLeftInvariant_eq_smul_of_regular [LocallyCompactSpace G]\n    (μ' μ : Measure G) [IsHaarMeasure μ] [IsMulLeftInvariant μ'] [Regular μ] [Regular μ'] :\n    μ' = haarScalarFactor μ' μ • μ := by\n  have A : ∀ U, IsOpen U → μ' U = (haarScalarFactor μ' μ • μ) U := by\n    intro U hU\n    rw [hU.measure_eq_iSup_isCompact, hU.measure_eq_iSup_isCompact]\n    congr! 4 with K _KU K_comp\n    exact measure_isMulLeftInvariant_eq_smul_of_ne_top μ' μ K_comp.measure_lt_top.ne\n      K_comp.measure_lt_top.ne\n  exact OuterRegular.ext_isOpen A",
+   "copyright": "2023 Sébastien Gouëzel",
+   "authors": "Sébastien Gouëzel"
+  },
+  "MeasureTheory.Measure.regular_haarMeasure": {
+   "file": "Mathlib/MeasureTheory/Measure/Haar/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Haar.Basic",
+   "line": 552,
+   "end": 557,
+   "start": 550,
+   "kind": "instance",
+   "doc": "The Haar measure is regular.",
+   "statement": "instance regular_haarMeasure {K₀ : PositiveCompacts G} : (haarMeasure K₀).Regular",
+   "code": "/-- The Haar measure is regular. -/\n@[to_additive /-- The additive Haar measure is regular. -/]\ninstance regular_haarMeasure {K₀ : PositiveCompacts G} : (haarMeasure K₀).Regular := by\n  have : LocallyCompactSpace G := K₀.locallyCompactSpace_of_group\n  apply Regular.smul\n  rw [← K₀.isCompact.measure_closure,\n    Content.measure_apply _ isClosed_closure.measurableSet, ENNReal.inv_ne_top]\n  exact (haarContent_outerMeasure_closure_pos K₀).ne'",
+   "copyright": "2020 Floris van Doorn",
+   "authors": "Floris van Doorn"
+  },
+  "MeasureTheory.Measure.sigmaFinite_haarMeasure": {
+   "file": "Mathlib/MeasureTheory/Measure/Haar/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Haar.Basic",
+   "line": 565,
+   "end": 567,
+   "start": 563,
+   "kind": "instance",
+   "doc": "The Haar measure is sigma-finite in a second countable group.",
+   "statement": "instance sigmaFinite_haarMeasure [SecondCountableTopology G] {K₀ : PositiveCompacts G} :\n    SigmaFinite (haarMeasure K₀)",
+   "code": "/-- The Haar measure is sigma-finite in a second countable group. -/\n@[to_additive /-- The additive Haar measure is sigma-finite in a second countable group. -/]\ninstance sigmaFinite_haarMeasure [SecondCountableTopology G] {K₀ : PositiveCompacts G} :\n    SigmaFinite (haarMeasure K₀) := by\n  have : LocallyCompactSpace G := K₀.locallyCompactSpace_of_group; infer_instance",
+   "copyright": "2020 Floris van Doorn",
+   "authors": "Floris van Doorn"
+  },
   "MeasureTheory.analyticSet_iff_exists_polishSpace_range": {
    "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
    "module": "Mathlib.MeasureTheory.Constructions.Polish.Basic",
@@ -4332,6 +4501,19 @@
    "code": "/-- The hard part of the Lusin separation theorem saying that two disjoint analytic sets are\ncontained in disjoint Borel sets (see the full statement in `AnalyticSet.measurablySeparable`).\nHere, we prove this when our analytic sets are the ranges of functions from `ℕ → ℕ`.\n-/\ntheorem measurablySeparable_range_of_disjoint [T2Space α] [MeasurableSpace α]\n    [OpensMeasurableSpace α] {f g : (ℕ → ℕ) → α} (hf : Continuous f) (hg : Continuous g)\n    (h : Disjoint (range f) (range g)) : MeasurablySeparable (range f) (range g) := by\n  /- We follow [Kechris, *Classical Descriptive Set Theory* (Theorem 14.7)][kechris1995].\n    If the ranges are not Borel-separated, then one can find two cylinders of length one whose\n    images are not Borel-separated, and then two smaller cylinders of length two whose images are\n    not Borel-separated, and so on. One thus gets two sequences of cylinders, that decrease to two\n    points `x` and `y`. Their images are different by the disjointness assumption, hence contained\n    in two disjoint open sets by the T2 property. By continuity, long enough cylinders around `x`\n    and `y` have images which are separated by these two disjoint open sets, a contradiction.\n    -/\n  by_contra hfg\n  have I : ∀ n x y, ¬MeasurablySeparable (f '' cylinder x n) (g '' cylinder y n) →\n      ∃ x' y', x' ∈ cylinder x n ∧ y' ∈ cylinder y n ∧\n      ¬MeasurablySeparable (f '' cylinder x' (n + 1)) (g '' cylinder y' (n + 1)) := by\n    intro n x y\n    contrapose!\n    intro H\n    rw [← iUnion_cylinder_update x n, ← iUnion_cylinder_update y n, image_iUnion, image_iUnion]\n    refine MeasurablySeparable.iUnion fun i j => ?_\n    exact H _ _ (update_mem_cylinder _ _ _) (update_mem_cylinder _ _ _)\n  -- consider the set of pairs of cylinders of some length whose images are not Borel-separated\n  let A :=\n    { p : ℕ × (ℕ → ℕ) × (ℕ → ℕ) //\n      ¬MeasurablySeparable (f '' cylinder p.2.1 p.1) (g '' cylinder p.2.2 p.1) }\n  -- for each such pair, one can find longer cylinders whose images are not Borel-separated either\n  have : ∀ p : A, ∃ q : A,\n      q.val.1 = p.val.1 + 1 ∧ q.val.2.1 ∈ cylinder p.val.2.1 p.val.1 ∧\n      q.val.2.2 ∈ cylinder p.val.2.2 p.val.1 := by\n    rintro ⟨⟨n, x, y⟩, hp⟩\n    rcases I n x y hp with ⟨x', y', hx', hy', h'⟩\n    exact ⟨⟨⟨n + 1, x', y'⟩, h'⟩, rfl, hx', hy'⟩\n  choose F hFn hFx hFy using this\n  let p0 : A := ⟨⟨0, fun _ => 0, fun _ => 0⟩, by simp [hfg]⟩\n  -- construct inductively decreasing sequences of cylinders whose images are not separated\n  let p : ℕ → A := fun n => F^[n] p0\n  have prec : ∀ n, p (n + 1) = F (p n) := fun n => by simp only [p, iterate_succ', Function.comp]\n  -- check that at the `n`-th step we deal with cylinders of length `n`\n  have pn_fst : ∀ n, (p n).val.1 = n := fun n ↦ by\n    induction n with\n    | zero => rfl\n    | succ n IH => simp only [prec, hFn, IH]\n  -- check that the cylinders we construct are indeed decreasing, by checking that the coordinates\n  -- are stationary.\n  have Ix : ∀ m n, m + 1 ≤ n → (p n).val.2.1 m = (p (m + 1)).val.2.1 m := by\n    intro m\n    apply Nat.le_induction\n    · rfl\n    intro n hmn IH\n    have I : (F (p n)).val.snd.fst m = (p n).val.snd.fst m := by\n      apply hFx (p n) m\n      rw [pn_fst]\n      exact hmn\n    rw [prec, I, IH]\n  have Iy : ∀ m n, m + 1 ≤ n → (p n).val.2.2 m = (p (m + 1)).val.2.2 m := by\n    intro m\n    apply Nat.le_induction\n    · rfl\n    intro n hmn IH\n    have I : (F (p n)).val.snd.snd m = (p n).val.snd.snd m := by\n      apply hFy (p n) m\n      rw [pn_fst]\n      exact hmn\n    rw [prec, I, IH]\n  -- denote by `x` and `y` the limit points of these two sequences of cylinders.\n  set x : ℕ → ℕ := fun n => (p (n + 1)).val.2.1 n with hx\n  set y : ℕ → ℕ := fun n => (p (n + 1)).val.2.2 n with hy\n  -- by design, the cylinders around these points have images which are not Borel-separable.\n  have M : ∀ n, ¬MeasurablySeparable (f '' cylinder x n) (g '' cylinder y n) := by\n    intro n\n    convert (p n).property using 3\n    · rw [pn_fst, ← mem_cylinder_iff_eq, mem_cylinder_iff]\n      intro i hi\n      rw [hx]\n      exact (Ix i n hi).symm\n    · rw [pn_fst, ← mem_cylinder_iff_eq, mem_cylinder_iff]\n      intro i hi\n      rw [hy]\n      exact (Iy i n hi).symm\n  -- consider two open sets separating `f x` and `g y`.\n  obtain ⟨u, v, u_open, v_open, xu, yv, huv⟩ :\n      ∃ u v : Set α, IsOpen u ∧ IsOpen v ∧ f x ∈ u ∧ g y ∈ v ∧ Disjoint u v := by\n    apply t2_separation\n    exact disjoint_iff_forall_ne.1 h (mem_range_self _) (mem_range_self _)\n  let : MetricSpace (ℕ → ℕ) := metricSpaceNatNat\n  obtain ⟨εx, εxpos, hεx⟩ : ∃ (εx : ℝ), εx > 0 ∧ Metric.ball x εx ⊆ f ⁻¹' u := by\n    apply Metric.mem_nhds_iff.1\n    exact hf.continuousAt.preimage_mem_nhds (u_open.mem_nhds xu)\n  obtain ⟨εy, εypos, hεy⟩ : ∃ (εy : ℝ), εy > 0 ∧ Metric.ball y εy ⊆ g ⁻¹' v := by\n    apply Metric.mem_nhds_iff.1\n    exact hg.continuousAt.preimage_mem_nhds (v_open.mem_nhds yv)\n  obtain ⟨n, hn⟩ : ∃ n : ℕ, (1 / 2 : ℝ) ^ n < min εx εy :=\n    exists_pow_lt_of_lt_one (lt_min εxpos εypos) (by norm_num)\n  -- for large enough `n`, these open sets separate the images of long cylinders around `x` and `y`\n  have B : MeasurablySeparable (f '' cylinder x n) (g '' cylinder y n) := by\n    refine ⟨u, ?_, ?_, u_open.measurableSet⟩\n    · rw [image_subset_iff]\n      apply Subset.trans _ hεx\n      intro z hz\n      rw [mem_cylinder_iff_dist_le] at hz\n      exact hz.trans_lt (hn.trans_le (min_le_left _ _))\n    · refine Disjoint.mono_left ?_ huv.symm\n      change g '' cylinder y n ⊆ v\n      rw [image_subset_iff]\n      apply Subset.trans _ hεy\n      intro z hz\n      rw [mem_cylinder_iff_dist_le] at hz\n      exact hz.trans_lt (hn.trans_le (min_le_right _ _))\n  -- this is a contradiction.\n  exact M n B",
    "copyright": "2022 Sébastien Gouëzel",
    "authors": "Sébastien Gouëzel, Felix Weilacher"
+  },
+  "MeasureTheory.measure_univ_of_isMulLeftInvariant": {
+   "file": "Mathlib/MeasureTheory/Group/Measure.lean",
+   "module": "Mathlib.MeasureTheory.Group.Measure",
+   "line": 674,
+   "end": 715,
+   "start": 669,
+   "kind": "theorem",
+   "doc": "In a noncompact locally compact group, a left-invariant measure which is positive\non open sets has infinite mass.",
+   "statement": "theorem measure_univ_of_isMulLeftInvariant [WeaklyLocallyCompactSpace G] [NoncompactSpace G]\n    (μ : Measure G) [IsOpenPosMeasure μ] [μ.IsMulLeftInvariant] : μ univ = ∞",
+   "code": "/-- In a noncompact locally compact group, a left-invariant measure which is positive\non open sets has infinite mass. -/\n@[to_additive (attr := simp)\n/-- In a noncompact locally compact additive group, a left-invariant measure which is positive on\nopen sets has infinite mass. -/]\ntheorem measure_univ_of_isMulLeftInvariant [WeaklyLocallyCompactSpace G] [NoncompactSpace G]\n    (μ : Measure G) [IsOpenPosMeasure μ] [μ.IsMulLeftInvariant] : μ univ = ∞ := by\n  /- Consider a closed compact set `K` with nonempty interior. For any compact set `L`, one may\n    find `g = g (L)` such that `L` is disjoint from `g • K`. Iterating this, one finds\n    infinitely many translates of `K` which are disjoint from each other. As they all have the\n    same positive mass, it follows that the space has infinite measure. -/\n  obtain ⟨K, K1, hK, Kclosed⟩ : ∃ K ∈ 𝓝 (1 : G), IsCompact K ∧ IsClosed K :=\n    exists_mem_nhds_isCompact_isClosed 1\n  have K_pos : 0 < μ K := measure_pos_of_mem_nhds μ K1\n  have A : ∀ L : Set G, IsCompact L → ∃ g : G, Disjoint L (g • K) := fun L hL =>\n    exists_disjoint_smul_of_isCompact hL hK\n  choose! g hg using A\n  set L : ℕ → Set G := fun n => (fun T => T ∪ g T • K)^[n] K\n  have Lcompact : ∀ n, IsCompact (L n) := fun n ↦ by\n    induction n with\n    | zero => exact hK\n    | succ n IH =>\n      simp_rw [L, iterate_succ']\n      apply IsCompact.union IH (hK.smul (g (L n)))\n  have Lclosed : ∀ n, IsClosed (L n) := fun n ↦ by\n    induction n with\n    | zero => exact Kclosed\n    | succ n IH =>\n      simp_rw [L, iterate_succ']\n      apply IsClosed.union IH (Kclosed.smul (g (L n)))\n  have M : ∀ n, μ (L n) = (n + 1 : ℕ) * μ K := fun n ↦ by\n    induction n with\n    | zero => simp only [L, one_mul, Nat.cast_one, iterate_zero, id, Nat.zero_add]\n    | succ n IH =>\n      calc\n        μ (L (n + 1)) = μ (L n) + μ (g (L n) • K) := by\n          simp_rw [L, iterate_succ']\n          exact measure_union' (hg _ (Lcompact _)) (Lclosed _).measurableSet\n        _ = (n + 1 + 1 : ℕ) * μ K := by\n          simp only [IH, measure_smul, add_mul, Nat.cast_add, Nat.cast_one, one_mul]\n  have N : Tendsto (fun n => μ (L n)) atTop (𝓝 (∞ * μ K)) := by\n    simp_rw [M]\n    apply ENNReal.Tendsto.mul_const _ (Or.inl ENNReal.top_ne_zero)\n    exact ENNReal.tendsto_nat_nhds_top.comp (tendsto_add_atTop_nat _)\n  simp only [ENNReal.top_mul', K_pos.ne', ite_false] at N\n  apply top_le_iff.1\n  exact le_of_tendsto' N fun n => measure_mono (subset_univ _)",
+   "copyright": "2020 Floris van Doorn",
+   "authors": "Floris van Doorn"
   },
   "Metric.PiNatEmbed": {
    "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
@@ -4956,6 +5138,32 @@
    "code": "@[to_additive]\ninstance Pi.isTopologicalGroup {C : β → Type*} [∀ b, TopologicalSpace (C b)] [∀ b, Group (C b)]\n    [∀ b, IsTopologicalGroup (C b)] : IsTopologicalGroup (∀ b, C b) where\n  continuous_inv := continuous_pi fun i => (continuous_apply i).inv",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
+  },
+  "Pi.locallyCompactSpace": {
+   "file": "Mathlib/Topology/Compactness/LocallyCompact.lean",
+   "module": "Mathlib.Topology.Compactness.LocallyCompact",
+   "line": 114,
+   "end": 130,
+   "start": 113,
+   "kind": "instance",
+   "doc": "For spaces that are not Hausdorff.",
+   "statement": "instance Pi.locallyCompactSpace [∀ i, CompactSpace (X i)] : LocallyCompactSpace (∀ i, X i)",
+   "code": "/-- For spaces that are not Hausdorff. -/\ninstance Pi.locallyCompactSpace [∀ i, CompactSpace (X i)] : LocallyCompactSpace (∀ i, X i) :=\n  ⟨fun t n hn => by\n    rw [nhds_pi, Filter.mem_pi] at hn\n    obtain ⟨s, hs, n', hn', hsub⟩ := hn\n    choose n'' hn'' hsub' hc using fun i =>\n      LocallyCompactSpace.local_compact_nhds (t i) (n' i) (hn' i)\n    refine ⟨s.pi n'', ?_, subset_trans (fun _ => ?_) hsub, ?_⟩\n    · exact (set_pi_mem_nhds_iff hs _).mpr fun i _ => hn'' i\n    · exact forall₂_imp fun i _ hi' => hsub' i hi'\n    · classical\n      rw [← Set.univ_pi_ite]\n      refine isCompact_univ_pi fun i => ?_\n      by_cases h : i ∈ s\n      · rw [ite_eq_left h]\n        exact hc i\n      · rw [ite_eq_right h]\n        exact CompactSpace.isCompact_univ⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
+  "Pi.locallyCompactSpace_of_finite": {
+   "file": "Mathlib/Topology/Compactness/LocallyCompact.lean",
+   "module": "Mathlib.Topology.Compactness.LocallyCompact",
+   "line": 103,
+   "end": 111,
+   "start": 101,
+   "kind": "instance",
+   "doc": "In general it suffices that all but finitely many of the spaces are compact,\n  but that's not straightforward to state and use.",
+   "statement": "instance Pi.locallyCompactSpace_of_finite [Finite ι] : LocallyCompactSpace (∀ i, X i)",
+   "code": "/-- In general it suffices that all but finitely many of the spaces are compact,\n  but that's not straightforward to state and use. -/\ninstance Pi.locallyCompactSpace_of_finite [Finite ι] : LocallyCompactSpace (∀ i, X i) :=\n  ⟨fun t n hn => by\n    rw [nhds_pi, Filter.mem_pi] at hn\n    obtain ⟨s, -, n', hn', hsub⟩ := hn\n    choose n'' hn'' hsub' hc using fun i =>\n      LocallyCompactSpace.local_compact_nhds (t i) (n' i) (hn' i)\n    refine ⟨(Set.univ : Set ι).pi n'', ?_, subset_trans (fun _ h => ?_) hsub, isCompact_univ_pi hc⟩\n    · exact (set_pi_mem_nhds_iff (@Set.finite_univ ι _) _).mpr fun i _ => hn'' i\n    · exact fun i _ => hsub' i (h i trivial)⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
   },
   "PiCountable.dist": {
    "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
@@ -5633,6 +5841,19 @@
    "copyright": "2022 Felix Weilacher",
    "authors": "Felix Weilacher"
   },
+  "ProfiniteGrp.exist_openNormalSubgroup_sub_open_nhds_of_one": {
+   "file": "Mathlib/Topology/Algebra/ClopenNhdofOne.lean",
+   "module": "Mathlib.Topology.Algebra.ClopenNhdofOne",
+   "line": 51,
+   "end": 57,
+   "start": 50,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem exist_openNormalSubgroup_sub_open_nhds_of_one\n    {U : Set G} (UOpen : IsOpen U) (einU : 1 ∈ U) :\n    ∃ H : OpenNormalSubgroup G, (H : Set G) ⊆ U",
+   "code": "@[to_additive]\ntheorem exist_openNormalSubgroup_sub_open_nhds_of_one\n    {U : Set G} (UOpen : IsOpen U) (einU : 1 ∈ U) :\n    ∃ H : OpenNormalSubgroup G, (H : Set G) ⊆ U := by\n  rcases (Filter.HasBasis.mem_iff' (nhds_basis_isClopen 1) U).mp <|\n    mem_nhds_iff.mpr (by use U) with ⟨W, hW, h⟩\n  rcases IsTopologicalGroup.exist_openNormalSubgroup_sub_clopen_nhds_of_one hW.1 hW.2 with ⟨H, hH⟩\n  exact ⟨H, fun _ a ↦ h (hH a)⟩",
+   "copyright": "2024 Nailin Guan",
+   "authors": "Nailin Guan, Yi Song, Xuchun Li, Bryan Wang"
+  },
   "QuotientGroup.completeSpace_left'": {
    "file": "Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean",
    "module": "Mathlib.Topology.Algebra.IsUniformGroup.Basic",
@@ -5708,6 +5929,19 @@
    "doc": "",
    "statement": "instance instIsTopologicalGroup [N.Normal] : IsTopologicalGroup (G ⧸ N)",
    "code": "@[to_additive]\ninstance instIsTopologicalGroup [N.Normal] : IsTopologicalGroup (G ⧸ N) where\n  continuous_mul := by\n    rw [← (isOpenQuotientMap_mk.prodMap isOpenQuotientMap_mk).continuous_comp_iff]\n    exact continuous_mk.comp continuous_mul\n  continuous_inv := continuous_inv.quotient_map' _",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot, Yury Kudryashov"
+  },
+  "QuotientGroup.instLocallyCompactSpace": {
+   "file": "Mathlib/Topology/Algebra/Group/Quotient.lean",
+   "module": "Mathlib.Topology.Algebra.Group.Quotient",
+   "line": 119,
+   "end": 121,
+   "start": 117,
+   "kind": "instance",
+   "doc": "A quotient of a locally compact group is locally compact.",
+   "statement": "instance instLocallyCompactSpace [LocallyCompactSpace G] (N : Subgroup G) :\n    LocallyCompactSpace (G ⧸ N)",
+   "code": "/-- A quotient of a locally compact group is locally compact. -/\n@[to_additive /-- A quotient of a locally compact additive group is locally compact. -/]\ninstance instLocallyCompactSpace [LocallyCompactSpace G] (N : Subgroup G) :\n    LocallyCompactSpace (G ⧸ N) :=\n  QuotientGroup.isOpenQuotientMap_mk.locallyCompactSpace",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot, Yury Kudryashov"
   },
@@ -5788,6 +6022,19 @@
    "code": "@[to_additive]\ntheorem t1Space_iff :\n    T1Space (G ⧸ N) ↔ IsClosed (N : Set G) := by\n  rw [← QuotientGroup.preimage_mk_one, MulAction.IsPretransitive.t1Space_iff G (mk 1),\n      isClosed_coinduced]\n  rfl",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot, Yury Kudryashov"
+  },
+  "SeparableWeaklyLocallyCompactGroup.sigmaCompactSpace": {
+   "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
+   "module": "Mathlib.Topology.Algebra.Group.Basic",
+   "line": 378,
+   "end": 389,
+   "start": 373,
+   "kind": "instance",
+   "doc": "Every weakly locally compact separable topological group is σ-compact.\n  Note: this is not true if we drop the topological group hypothesis.",
+   "statement": "instance (priority := 100) SeparableWeaklyLocallyCompactGroup.sigmaCompactSpace [SeparableSpace G]\n    [WeaklyLocallyCompactSpace G] : SigmaCompactSpace G",
+   "code": "/-- Every weakly locally compact separable topological group is σ-compact.\n  Note: this is not true if we drop the topological group hypothesis. -/\n@[to_additive SeparableWeaklyLocallyCompactAddGroup.sigmaCompactSpace\n  /-- Every weakly locally compact separable topological additive group is σ-compact.\n  Note: this is not true if we drop the topological group hypothesis. -/]\ninstance (priority := 100) SeparableWeaklyLocallyCompactGroup.sigmaCompactSpace [SeparableSpace G]\n    [WeaklyLocallyCompactSpace G] : SigmaCompactSpace G := by\n  obtain ⟨L, hLc, hL1⟩ := exists_compact_mem_nhds (1 : G)\n  refine ⟨⟨fun n => (fun x => x * denseSeq G n) ⁻¹' L, ?_, ?_⟩⟩\n  · intro n\n    exact (Homeomorph.mulRight _).isCompact_preimage.mpr hLc\n  · refine iUnion_eq_univ_iff.2 fun x => ?_\n    obtain ⟨_, ⟨n, rfl⟩, hn⟩ : (range (denseSeq G) ∩ (fun y => x * y) ⁻¹' L).Nonempty := by\n      rw [← (Homeomorph.mulLeft x).apply_symm_apply 1] at hL1\n      exact (denseRange_denseSeq G).inter_nhds_nonempty\n          ((Homeomorph.mulLeft x).continuous.continuousAt hL1)\n    exact ⟨n, hn⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
   },
   "Set.Countable.isGδ_compl": {
    "file": "Mathlib/Topology/Separation/GDelta.lean",
@@ -6659,6 +6906,19 @@
    "copyright": "2024 Felix Weilacher",
    "authors": "Felix Weilacher"
   },
+  "compact_covered_by_mul_left_translates": {
+   "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
+   "module": "Mathlib.Topology.Algebra.Group.Basic",
+   "line": 362,
+   "end": 371,
+   "start": 357,
+   "kind": "theorem",
+   "doc": "A compact set is covered by finitely many left multiplicative translates of a set\n  with non-empty interior.",
+   "statement": "theorem compact_covered_by_mul_left_translates {K V : Set G} (hK : IsCompact K)\n    (hV : (interior V).Nonempty) : ∃ t : Finset G, K ⊆ ⋃ g ∈ t, (g * ·) ⁻¹' V",
+   "code": "/-- A compact set is covered by finitely many left multiplicative translates of a set\n  with non-empty interior. -/\n@[to_additive\n  /-- A compact set is covered by finitely many left additive translates of a set\n    with non-empty interior. -/]\ntheorem compact_covered_by_mul_left_translates {K V : Set G} (hK : IsCompact K)\n    (hV : (interior V).Nonempty) : ∃ t : Finset G, K ⊆ ⋃ g ∈ t, (g * ·) ⁻¹' V := by\n  obtain ⟨t, ht⟩ : ∃ t : Finset G, K ⊆ ⋃ x ∈ t, interior ((x * ·) ⁻¹' V) := by\n    refine\n      hK.elim_finite_subcover (fun x => interior <| (x * ·) ⁻¹' V) (fun x => isOpen_interior) ?_\n    obtain ⟨g₀, hg₀⟩ := hV\n    refine fun g _ => mem_iUnion.2 ⟨g₀ * g⁻¹, ?_⟩\n    refine preimage_interior_subset_interior_preimage (by fun_prop) ?_\n    rwa [mem_preimage, inv_mul_cancel_right]\n  exact ⟨t, Subset.trans ht <| iUnion₂_mono fun g _ => interior_subset⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
+  },
   "compact_open_separated_mul_right": {
    "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
    "module": "Mathlib.Topology.Algebra.Group.Basic",
@@ -6919,6 +7179,19 @@
    "copyright": "2021 Yury Kudryashov",
    "authors": "Yury Kudryashov"
   },
+  "eq_zero_or_locallyCompactSpace_of_support_subset_isCompact_of_group": {
+   "file": "Mathlib/Topology/Algebra/Group/Pointwise.lean",
+   "module": "Mathlib.Topology.Algebra.Group.Pointwise",
+   "line": 493,
+   "end": 503,
+   "start": 488,
+   "kind": "theorem",
+   "doc": "If a function defined on a topological group has a support contained in a\ncompact set, then either the function is trivial or the group is locally compact.",
+   "statement": "theorem eq_zero_or_locallyCompactSpace_of_support_subset_isCompact_of_group\n    [TopologicalSpace α] [Zero α] [T1Space α]\n    {f : G → α} {k : Set G} (hk : IsCompact k) (hf : support f ⊆ k) (h'f : Continuous f) :\n    f = 0 ∨ LocallyCompactSpace G",
+   "code": "/-- If a function defined on a topological group has a support contained in a\ncompact set, then either the function is trivial or the group is locally compact. -/\n@[to_additive\n      /-- If a function defined on a topological additive group has a support contained in a compact\n      set, then either the function is trivial or the group is locally compact. -/]\ntheorem eq_zero_or_locallyCompactSpace_of_support_subset_isCompact_of_group\n    [TopologicalSpace α] [Zero α] [T1Space α]\n    {f : G → α} {k : Set G} (hk : IsCompact k) (hf : support f ⊆ k) (h'f : Continuous f) :\n    f = 0 ∨ LocallyCompactSpace G := by\n  refine or_iff_not_imp_left.mpr fun h => ?_\n  simp_rw [funext_iff, Pi.zero_apply] at h\n  push Not at h\n  obtain ⟨x, hx⟩ : ∃ x, f x ≠ 0 := h\n  have : k ∈ 𝓝 x :=\n    mem_of_superset (h'f.isOpen_support.mem_nhds hx) hf\n  exact IsCompact.locallyCompactSpace_of_mem_nhds_of_group hk this",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
+  },
   "eventually_residual": {
    "file": "Mathlib/Topology/Baire/Lemmas.lean",
    "module": "Mathlib.Topology.Baire.Lemmas",
@@ -6957,6 +7230,19 @@
    "code": "/-- The **Cantor-Bendixson Theorem**: Any closed subset of a second countable space\ncan be written as the union of a countable set and a perfect set. -/\ntheorem exists_countable_union_perfect_of_isClosed [SecondCountableTopology α]\n    (hclosed : IsClosed C) : ∃ V D : Set α, V.Countable ∧ Perfect D ∧ C = V ∪ D := by\n  obtain ⟨b, bct, _, bbasis⟩ := TopologicalSpace.exists_countable_basis α\n  let v := { U ∈ b | (U ∩ C).Countable }\n  let V := ⋃ U ∈ v, U\n  let D := C \\ V\n  have Vct : (V ∩ C).Countable := by\n    simp only [V, iUnion_inter]\n    apply Countable.biUnion\n    · exact bct.mono (sep_subset _ _)\n    · exact sep_subset_ofPred _ _\n  refine ⟨V ∩ C, D, Vct, ⟨?_, ?_⟩, ?_⟩\n  · refine hclosed.sdiff (isOpen_biUnion fun _ ↦ ?_)\n    exact fun ⟨Ub, _⟩ ↦ IsTopologicalBasis.isOpen bbasis Ub\n  · rw [preperfect_iff_nhds]\n    intro x xD E xE\n    have : ¬(E ∩ D).Countable := by\n      intro h\n      obtain ⟨U, hUb, xU, hU⟩ : ∃ U ∈ b, x ∈ U ∧ U ⊆ E :=\n        (IsTopologicalBasis.mem_nhds_iff bbasis).mp xE\n      have hU_cnt : (U ∩ C).Countable := by\n        apply @Countable.mono _ _ (E ∩ D ∪ V ∩ C)\n        · rintro y ⟨yU, yC⟩\n          by_cases h : y ∈ V\n          · exact mem_union_right _ (mem_inter h yC)\n          · exact mem_union_left _ (mem_inter (hU yU) ⟨yC, h⟩)\n        exact Countable.union h Vct\n      have : U ∈ v := ⟨hUb, hU_cnt⟩\n      apply xD.2\n      exact mem_biUnion this xU\n    by_contra! h\n    exact this <| (Set.countable_singleton x).mono fun y hy ↦ h y hy\n  · rw [inter_comm, inter_union_sdiff]",
    "copyright": "2022 Felix Weilacher",
    "authors": "Felix Weilacher"
+  },
+  "exists_disjoint_smul_of_isCompact": {
+   "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
+   "module": "Mathlib.Topology.Algebra.Group.Basic",
+   "line": 396,
+   "end": 406,
+   "start": 391,
+   "kind": "theorem",
+   "doc": "Given two compact sets in a noncompact topological group, there is a translate of the second\none that is disjoint from the first one.",
+   "statement": "theorem exists_disjoint_smul_of_isCompact [NoncompactSpace G] {K L : Set G} (hK : IsCompact K)\n    (hL : IsCompact L) : ∃ g : G, Disjoint K (g • L)",
+   "code": "/-- Given two compact sets in a noncompact topological group, there is a translate of the second\none that is disjoint from the first one. -/\n@[to_additive\n  /-- Given two compact sets in a noncompact additive topological group, there is a\n  translate of the second one that is disjoint from the first one. -/]\ntheorem exists_disjoint_smul_of_isCompact [NoncompactSpace G] {K L : Set G} (hK : IsCompact K)\n    (hL : IsCompact L) : ∃ g : G, Disjoint K (g • L) := by\n  have A : ¬K * L⁻¹ = univ := (hK.mul hL.inv).ne_univ\n  obtain ⟨g, hg⟩ : ∃ g, g ∉ K * L⁻¹ := by\n    contrapose! A\n    exact eq_univ_iff_forall.2 A\n  refine ⟨g, ?_⟩\n  refine disjoint_left.2 fun a ha h'a => hg ?_\n  rcases h'a with ⟨b, bL, rfl⟩\n  refine ⟨g * b, ha, b⁻¹, by simpa only [Set.mem_inv, inv_inv] using bL, ?_⟩\n  simp only [mul_inv_cancel_right]",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
   },
   "exists_extension_norm_eq": {
    "file": "Mathlib/Analysis/Normed/Module/HahnBanach.lean",
