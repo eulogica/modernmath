@@ -212,7 +212,8 @@ The Haar measures of Mathlib are in the files
 `Mathlib/MeasureTheory/Measure/Haar/Basic.lean` (Floris van Doorn) and
 `Mathlib/MeasureTheory/Measure/Haar/Unique.lean` (Sébastien Gouëzel);
 the second assertion of the next theorem is formalised there for the Haar
-measures in the sense of Mathlib.
+measures in the sense of Mathlib that are inner regular on the sets of finite
+measure.
 
 :::{prf:theorem} Sets of positive Haar measure
 :label: thm-positive-haar-measure
