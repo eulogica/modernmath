@@ -29,6 +29,19 @@
    "copyright": "2022 Felix Weilacher",
    "authors": "Felix Weilacher"
   },
+  "AddMonoidHom.continuous_extension": {
+   "file": "Mathlib/Topology/Algebra/GroupCompletion.lean",
+   "module": "Mathlib.Topology.Algebra.GroupCompletion",
+   "line": 235,
+   "end": 237,
+   "start": 234,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem AddMonoidHom.continuous_extension [CompleteSpace β] [T0Space β] (f : α →+ β)\n    (hf : Continuous f) : Continuous (f.extension hf)",
+   "code": "@[continuity, fun_prop]\ntheorem AddMonoidHom.continuous_extension [CompleteSpace β] [T0Space β] (f : α →+ β)\n    (hf : Continuous f) : Continuous (f.extension hf) :=\n  UniformSpace.Completion.continuous_extension",
+   "copyright": "2018 Patrick Massot",
+   "authors": "Patrick Massot, Johannes Hölzl"
+  },
   "AddMonoidHom.extension": {
    "file": "Mathlib/Topology/Algebra/GroupCompletion.lean",
    "module": "Mathlib.Topology.Algebra.GroupCompletion",
@@ -39,6 +52,19 @@
    "doc": "Extension to the completion of a continuous group hom.",
    "statement": "def AddMonoidHom.extension [CompleteSpace β] [T0Space β] (f : α →+ β) (hf : Continuous f) :\n    Completion α →+ β",
    "code": "/-- Extension to the completion of a continuous group hom. -/\ndef AddMonoidHom.extension [CompleteSpace β] [T0Space β] (f : α →+ β) (hf : Continuous f) :\n    Completion α →+ β :=\n  have hf : UniformContinuous f := uniformContinuous_addMonoidHom_of_continuous hf\n  { toFun := Completion.extension f\n    map_zero' := by rw [← coe_zero, extension_coe hf, f.map_zero]\n    map_add' a b :=\n      Completion.induction_on₂ a b\n        (isClosed_eq (by fun_prop) (by fun_prop))\n        fun a b ↦\n        show Completion.extension f _ = Completion.extension f _ + Completion.extension f _ by\n        rw_mod_cast [extension_coe hf, extension_coe hf, extension_coe hf, f.map_add] }",
+   "copyright": "2018 Patrick Massot",
+   "authors": "Patrick Massot, Johannes Hölzl"
+  },
+  "AddMonoidHom.extension_coe": {
+   "file": "Mathlib/Topology/Algebra/GroupCompletion.lean",
+   "module": "Mathlib.Topology.Algebra.GroupCompletion",
+   "line": 230,
+   "end": 232,
+   "start": 230,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem AddMonoidHom.extension_coe [CompleteSpace β] [T0Space β] (f : α →+ β)\n    (hf : Continuous f) (a : α) : f.extension hf a = f a",
+   "code": "theorem AddMonoidHom.extension_coe [CompleteSpace β] [T0Space β] (f : α →+ β)\n    (hf : Continuous f) (a : α) : f.extension hf a = f a :=\n  UniformSpace.Completion.extension_coe (uniformContinuous_addMonoidHom_of_continuous hf) a",
    "copyright": "2018 Patrick Massot",
    "authors": "Patrick Massot, Johannes Hölzl"
   },
@@ -2683,6 +2709,19 @@
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Mitchell Lee"
   },
+  "IsDenseInducing.extend_Z_bilin": {
+   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean",
+   "module": "Mathlib.Topology.Algebra.IsUniformGroup.Basic",
+   "line": 551,
+   "end": 578,
+   "start": 548,
+   "kind": "theorem",
+   "doc": "Bourbaki GT III.6.5 Theorem I:\nℤ-bilinear continuous maps from dense images into a complete Hausdorff group extend by continuity.\nNote: Bourbaki assumes that α and β are also complete Hausdorff, but this is not necessary.",
+   "statement": "theorem extend_Z_bilin : Continuous (extend (de.prodMap df) (fun p : β × δ => φ p.1 p.2))",
+   "code": "/-- Bourbaki GT III.6.5 Theorem I:\nℤ-bilinear continuous maps from dense images into a complete Hausdorff group extend by continuity.\nNote: Bourbaki assumes that α and β are also complete Hausdorff, but this is not necessary. -/\ntheorem extend_Z_bilin : Continuous (extend (de.prodMap df) (fun p : β × δ => φ p.1 p.2)) := by\n  refine continuous_extend_of_cauchy _ ?_\n  rintro ⟨x₀, y₀⟩\n  constructor\n  · apply NeBot.map\n    apply comap_neBot\n    intro U h\n    rcases mem_closure_iff_nhds.1 ((de.prodMap df).dense (x₀, y₀)) U h with ⟨x, x_in, ⟨z, z_x⟩⟩\n    exists z\n    simp_all\n  · suffices map (fun p : (β × δ) × β × δ => (fun p : β × δ => φ p.1 p.2) p.2 -\n      (fun p : β × δ => φ p.1 p.2) p.1)\n        (comap (fun p : (β × δ) × β × δ => ((e p.1.1, f p.1.2), (e p.2.1, f p.2.2)))\n        (𝓝 (x₀, y₀) ×ˢ 𝓝 (x₀, y₀))) ≤ 𝓝 0 by\n      rwa [uniformity_eq_comap_nhds_zero G, prod_map_map_eq, ← map_le_iff_le_comap, Filter.map_map,\n        prod_comap_comap_eq]\n    intro W' W'_nhds\n    have key := extend_Z_bilin_key de df hφ W'_nhds x₀ y₀\n    rcases key with ⟨U, U_nhds, V, V_nhds, h⟩\n    rw [mem_comap] at U_nhds\n    rcases U_nhds with ⟨U', U'_nhds, U'_sub⟩\n    rw [mem_comap] at V_nhds\n    rcases V_nhds with ⟨V', V'_nhds, V'_sub⟩\n    rw [mem_map, mem_comap, nhds_prod_eq]\n    exists (U' ×ˢ V') ×ˢ U' ×ˢ V'\n    rw [mem_prod_same_iff]\n    have := prod_mem_prod U'_nhds V'_nhds\n    grind",
+   "copyright": "2018 Patrick Massot",
+   "authors": "Patrick Massot, Johannes Hölzl"
+  },
   "IsGδ": {
    "file": "Mathlib/Topology/GDelta/Basic.lean",
    "module": "Mathlib.Topology.GDelta.Basic",
@@ -3472,6 +3511,19 @@
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
   },
+  "IsTopologicalGroup.completeSpace_rightUniformSpace_iff_leftUniformSpace": {
+   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean",
+   "module": "Mathlib.Topology.Algebra.IsUniformGroup.Basic",
+   "line": 374,
+   "end": 378,
+   "start": 373,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "lemma IsTopologicalGroup.completeSpace_rightUniformSpace_iff_leftUniformSpace :\n    @CompleteSpace G (IsTopologicalGroup.rightUniformSpace G) ↔\n    @CompleteSpace G (IsTopologicalGroup.leftUniformSpace G)",
+   "code": "@[to_additive]\nlemma IsTopologicalGroup.completeSpace_rightUniformSpace_iff_leftUniformSpace :\n    @CompleteSpace G (IsTopologicalGroup.rightUniformSpace G) ↔\n    @CompleteSpace G (IsTopologicalGroup.leftUniformSpace G) :=\n  @UniformEquiv.completeSpace_iff G G (IsTopologicalGroup.rightUniformSpace G)\n    (IsTopologicalGroup.leftUniformSpace G) (UniformEquiv.inv G)",
+   "copyright": "2018 Patrick Massot",
+   "authors": "Patrick Massot, Johannes Hölzl"
+  },
   "IsTopologicalGroup.continuous_conj": {
    "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
    "module": "Mathlib.Topology.Algebra.Group.Basic",
@@ -3576,6 +3628,84 @@
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
   },
+  "IsUniformAddGroup": {
+   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
+   "module": "Mathlib.Topology.Algebra.IsUniformGroup.Defs",
+   "line": 204,
+   "end": 205,
+   "start": 192,
+   "kind": "class",
+   "doc": "A uniform additive group is an additive group in which addition and negation are\nuniformly continuous.\n\n`IsUniformAddGroup G` is equivalent to the fact that `G` is a topological additive group, and the\nuniformity coincides with **both** the associated left and right uniformities\n(see `IsUniformAddGroup.isRightUniformAddGroup`, `IsUniformAddGroup.isLeftUniformAddGroup` and\n`IsUniformAddGroup.of_left_right`).\n\nSince there are topological groups where these two uniformities do **not** coincide,\nnot all topological groups admit a uniform group structure in this sense. This is however the\ncase for commutative groups, which are the main motivation for the existence of this\ntypeclass.",
+   "statement": "class IsUniformAddGroup (α : Type*) [UniformSpace α] [AddGroup α] : Prop",
+   "code": "/-- A uniform additive group is an additive group in which addition and negation are\nuniformly continuous.\n\n`IsUniformAddGroup G` is equivalent to the fact that `G` is a topological additive group, and the\nuniformity coincides with **both** the associated left and right uniformities\n(see `IsUniformAddGroup.isRightUniformAddGroup`, `IsUniformAddGroup.isLeftUniformAddGroup` and\n`IsUniformAddGroup.of_left_right`).\n\nSince there are topological groups where these two uniformities do **not** coincide,\nnot all topological groups admit a uniform group structure in this sense. This is however the\ncase for commutative groups, which are the main motivation for the existence of this\ntypeclass. -/\nclass IsUniformAddGroup (α : Type*) [UniformSpace α] [AddGroup α] : Prop where\n  uniformContinuous_sub : UniformContinuous fun p : α × α => p.1 - p.2",
+   "copyright": "2018 Patrick Massot",
+   "authors": "Patrick Massot, Johannes Hölzl, Anatole Dedecker"
+  },
+  "IsUniformGroup": {
+   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
+   "module": "Mathlib.Topology.Algebra.IsUniformGroup.Defs",
+   "line": 189,
+   "end": 190,
+   "start": 178,
+   "kind": "class",
+   "doc": "A uniform group is a group in which multiplication and inversion are uniformly continuous.\n\n`IsUniformGroup G` is equivalent to the fact that `G` is a topological group, and the uniformity\ncoincides with **both** the associated left and right uniformities\n(see `IsUniformGroup.isRightUniformGroup`, `IsUniformGroup.isLeftUniformGroup` and\n`IsUniformGroup.of_left_right`).\n\nSince there are topological groups where these two uniformities do **not** coincide,\nnot all topological groups admit a uniform group structure in this sense. This is however the\ncase for commutative groups, which are the main motivation for the existence of this\ntypeclass.",
+   "statement": "class IsUniformGroup (α : Type*) [UniformSpace α] [Group α] : Prop",
+   "code": "/-- A uniform group is a group in which multiplication and inversion are uniformly continuous.\n\n`IsUniformGroup G` is equivalent to the fact that `G` is a topological group, and the uniformity\ncoincides with **both** the associated left and right uniformities\n(see `IsUniformGroup.isRightUniformGroup`, `IsUniformGroup.isLeftUniformGroup` and\n`IsUniformGroup.of_left_right`).\n\nSince there are topological groups where these two uniformities do **not** coincide,\nnot all topological groups admit a uniform group structure in this sense. This is however the\ncase for commutative groups, which are the main motivation for the existence of this\ntypeclass. -/\nclass IsUniformGroup (α : Type*) [UniformSpace α] [Group α] : Prop where\n  uniformContinuous_div : UniformContinuous fun p : α × α => p.1 / p.2",
+   "copyright": "2018 Patrick Massot",
+   "authors": "Patrick Massot, Johannes Hölzl, Anatole Dedecker"
+  },
+  "IsUniformGroup.isLeftUniformGroup": {
+   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
+   "module": "Mathlib.Topology.Algebra.IsUniformGroup.Defs",
+   "line": 404,
+   "end": 410,
+   "start": 403,
+   "kind": "instance",
+   "doc": "",
+   "statement": "instance IsUniformGroup.isLeftUniformGroup : IsLeftUniformGroup α",
+   "code": "@[to_additive]\ninstance IsUniformGroup.isLeftUniformGroup : IsLeftUniformGroup α where\n  uniformity_eq := by\n    refine eq_of_forall_le_iff fun 𝓕 ↦ ?_\n    rw [nhds_eq_comap_uniformity, comap_comap, ← tendsto_iff_comap,\n      ← (tendsto_diag_uniformity Prod.fst 𝓕).uniformity_mul_iff_right, ← tendsto_id']\n    congrm Tendsto ?_ _ _\n    ext <;> simp",
+   "copyright": "2018 Patrick Massot",
+   "authors": "Patrick Massot, Johannes Hölzl, Anatole Dedecker"
+  },
+  "IsUniformGroup.isRightUniformGroup": {
+   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
+   "module": "Mathlib.Topology.Algebra.IsUniformGroup.Defs",
+   "line": 395,
+   "end": 401,
+   "start": 394,
+   "kind": "instance",
+   "doc": "",
+   "statement": "instance IsUniformGroup.isRightUniformGroup : IsRightUniformGroup α",
+   "code": "@[to_additive]\ninstance IsUniformGroup.isRightUniformGroup : IsRightUniformGroup α where\n  uniformity_eq := by\n    refine eq_of_forall_le_iff fun 𝓕 ↦ ?_\n    rw [nhds_eq_comap_uniformity, comap_comap, ← tendsto_iff_comap,\n      ← (tendsto_diag_uniformity Prod.fst 𝓕).uniformity_mul_iff_left, ← tendsto_id']\n    congrm Tendsto ?_ _ _\n    ext <;> simp",
+   "copyright": "2018 Patrick Massot",
+   "authors": "Patrick Massot, Johannes Hölzl, Anatole Dedecker"
+  },
+  "IsUniformGroup.isTopologicalGroup": {
+   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
+   "module": "Mathlib.Topology.Algebra.IsUniformGroup.Defs",
+   "line": 363,
+   "end": 365,
+   "start": 362,
+   "kind": "instance",
+   "doc": "",
+   "statement": "instance (priority := 10) IsUniformGroup.isTopologicalGroup : IsTopologicalGroup α",
+   "code": "@[to_additive]\ninstance (priority := 10) IsUniformGroup.isTopologicalGroup : IsTopologicalGroup α where\n  continuous_mul := uniformContinuous_mul.continuous\n  continuous_inv := uniformContinuous_inv.continuous",
+   "copyright": "2018 Patrick Massot",
+   "authors": "Patrick Massot, Johannes Hölzl, Anatole Dedecker"
+  },
+  "IsUniformGroup.mk'": {
+   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
+   "module": "Mathlib.Topology.Algebra.IsUniformGroup.Defs",
+   "line": 210,
+   "end": 214,
+   "start": 209,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem IsUniformGroup.mk' {α} [UniformSpace α] [Group α]\n    (h₁ : UniformContinuous fun p : α × α => p.1 * p.2) (h₂ : UniformContinuous fun p : α => p⁻¹) :\n    IsUniformGroup α",
+   "code": "@[to_additive]\ntheorem IsUniformGroup.mk' {α} [UniformSpace α] [Group α]\n    (h₁ : UniformContinuous fun p : α × α => p.1 * p.2) (h₂ : UniformContinuous fun p : α => p⁻¹) :\n    IsUniformGroup α :=\n  ⟨by simpa only [div_eq_mul_inv] using!\n    h₁.comp (uniformContinuous_fst.prodMk (h₂.comp uniformContinuous_snd))⟩",
+   "copyright": "2018 Patrick Massot",
+   "authors": "Patrick Massot, Johannes Hölzl, Anatole Dedecker"
+  },
   "IsUniformGroup.of_compactSpace": {
    "file": "Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean",
    "module": "Mathlib.Topology.Algebra.IsUniformGroup.Basic",
@@ -3588,6 +3718,45 @@
    "code": "@[to_additive]\ninstance (priority := 100) IsUniformGroup.of_compactSpace [UniformSpace β] [Group β]\n    [ContinuousDiv β] [CompactSpace β] :\n    IsUniformGroup β where\n  uniformContinuous_div := CompactSpace.uniformContinuous_of_continuous continuous_div'",
    "copyright": "2018 Patrick Massot",
    "authors": "Patrick Massot, Johannes Hölzl"
+  },
+  "IsUniformGroup.of_left_right": {
+   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
+   "module": "Mathlib.Topology.Algebra.IsUniformGroup.Defs",
+   "line": 481,
+   "end": 500,
+   "start": 481,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem IsUniformGroup.of_left_right : IsUniformGroup β",
+   "code": "theorem IsUniformGroup.of_left_right : IsUniformGroup β where\n  uniformContinuous_div := by\n    let φ : (β × β) × (β × β) → β := fun ⟨⟨x₁, x₂⟩, ⟨y₁, y₂⟩⟩ ↦ x₂ * y₂⁻¹ * y₁ * x₁⁻¹\n    let ψ : (β × β) × (β × β) → β := fun ⟨⟨x₁, x₂⟩, ⟨y₁, y₂⟩⟩ ↦ (x₁⁻¹ * x₂) * (y₂⁻¹ * y₁)\n    let g : (β × β) × (β × β) → β := fun ⟨⟨x₁, x₂⟩, ⟨y₁, y₂⟩⟩ ↦ x₁\n    suffices Tendsto φ (𝓤 β ×ˢ 𝓤 β) (𝓝 1) by\n      rw [UniformContinuous, uniformity_eq_comap_mul_inv_nhds_one β, tendsto_comap_iff,\n        uniformity_prod_eq_prod, tendsto_map'_iff]\n      simpa [Function.comp_def, div_eq_mul_inv, ← mul_assoc]\n    have φ_ψ_conj : φ = g * ψ * g⁻¹ := by\n      ext\n      simp [φ, ψ, g, mul_assoc]\n    have ψ_tendsto : Tendsto ψ (𝓤 β ×ˢ 𝓤 β) (𝓝 1) := by\n      rw [← one_mul 1]\n      refine .mul ?_ ?_\n      · rw [uniformity_eq_comap_inv_mul_nhds_one]\n        exact tendsto_comap.comp tendsto_fst\n      · rw [uniformity_eq_comap_inv_mul_nhds_one_swapped]\n        exact tendsto_comap.comp tendsto_snd\n    exact φ_ψ_conj ▸ ψ_tendsto.conj_nhds_one g",
+   "copyright": "2018 Patrick Massot",
+   "authors": "Patrick Massot, Johannes Hölzl, Anatole Dedecker"
+  },
+  "IsUniformGroup.rightUniformSpace_eq": {
+   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
+   "module": "Mathlib.Topology.Algebra.IsUniformGroup.Defs",
+   "line": 731,
+   "end": 734,
+   "start": 730,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem IsUniformGroup.rightUniformSpace_eq {G : Type*} [u : UniformSpace G] [Group G]\n    [IsUniformGroup G] : IsTopologicalGroup.rightUniformSpace G = u",
+   "code": "@[to_additive]\ntheorem IsUniformGroup.rightUniformSpace_eq {G : Type*} [u : UniformSpace G] [Group G]\n    [IsUniformGroup G] : IsTopologicalGroup.rightUniformSpace G = u := by\n  ext : 1\n  rw [uniformity_eq_comap_nhds_one' G, uniformity_eq_comap_mul_inv_nhds_one]",
+   "copyright": "2018 Patrick Massot",
+   "authors": "Patrick Massot, Johannes Hölzl, Anatole Dedecker"
+  },
+  "IsUniformGroup.uniformContinuous_iff_isOpen_ker": {
+   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
+   "module": "Mathlib.Topology.Algebra.IsUniformGroup.Defs",
+   "line": 573,
+   "end": 581,
+   "start": 569,
+   "kind": "theorem",
+   "doc": "A homomorphism from a uniform group to a discrete uniform group is continuous if and only if\nits kernel is open.",
+   "statement": "theorem IsUniformGroup.uniformContinuous_iff_isOpen_ker {hom : Type*} [UniformSpace β]\n    [DiscreteTopology β] [Group β] [IsUniformGroup β] [FunLike hom α β] [MonoidHomClass hom α β]\n    {f : hom} :\n    UniformContinuous f ↔ IsOpen ((f : α →* β).ker : Set α)",
+   "code": "/-- A homomorphism from a uniform group to a discrete uniform group is continuous if and only if\nits kernel is open. -/\n@[to_additive /-- A homomorphism from a uniform additive group to a discrete uniform additive group\nis continuous if and only if its kernel is open. -/]\ntheorem IsUniformGroup.uniformContinuous_iff_isOpen_ker {hom : Type*} [UniformSpace β]\n    [DiscreteTopology β] [Group β] [IsUniformGroup β] [FunLike hom α β] [MonoidHomClass hom α β]\n    {f : hom} :\n    UniformContinuous f ↔ IsOpen ((f : α →* β).ker : Set α) := by\n  refine ⟨fun hf => ?_, fun hf => ?_⟩\n  · apply (isOpen_discrete ({1} : Set β)).preimage hf.continuous\n  · apply uniformContinuous_of_continuousAt_one\n    rw [ContinuousAt, nhds_discrete β, map_one, tendsto_pure]\n    exact hf.mem_nhds (map_one f)",
+   "copyright": "2018 Patrick Massot",
+   "authors": "Patrick Massot, Johannes Hölzl, Anatole Dedecker"
   },
   "LinearMap.continuous_of_isClosed_graph": {
    "file": "Mathlib/Analysis/Normed/Operator/Banach.lean",
@@ -5464,6 +5633,19 @@
    "copyright": "2022 Felix Weilacher",
    "authors": "Felix Weilacher"
   },
+  "QuotientGroup.completeSpace_left'": {
+   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean",
+   "module": "Mathlib.Topology.Algebra.IsUniformGroup.Basic",
+   "line": 725,
+   "end": 730,
+   "start": 711,
+   "kind": "instance",
+   "doc": "The quotient `G ⧸ N` of a complete first countable topological group `G` by a normal subgroup\nis itself complete. [N. Bourbaki, *General Topology*, IX.3.1 Proposition 4][bourbaki1966b]\n\nBecause a topological group is not equipped with a `UniformSpace` instance by default, we must\nexplicitly provide it in order to consider completeness. See `QuotientGroup.completeSpace_left` for\na version in which `G` is already equipped with a uniform structure.",
+   "statement": "instance QuotientGroup.completeSpace_left' (G : Type u) [Group G] [TopologicalSpace G]\n    [IsTopologicalGroup G] [FirstCountableTopology G] (N : Subgroup G) [N.Normal]\n    [hG : @CompleteSpace G (IsTopologicalGroup.leftUniformSpace G)] :\n    @CompleteSpace (G ⧸ N) (IsTopologicalGroup.leftUniformSpace (G ⧸ N))",
+   "code": "/-- The quotient `G ⧸ N` of a complete first countable topological group `G` by a normal subgroup\nis itself complete. [N. Bourbaki, *General Topology*, IX.3.1 Proposition 4][bourbaki1966b]\n\nBecause a topological group is not equipped with a `UniformSpace` instance by default, we must\nexplicitly provide it in order to consider completeness. See `QuotientGroup.completeSpace_left` for\na version in which `G` is already equipped with a uniform structure. -/\n@[to_additive /-- The quotient `G ⧸ N` of a complete first countable topological additive group\n`G` by a normal additive subgroup is itself complete. Consequently, quotients of Banach spaces by\nsubspaces are complete. [N. Bourbaki, *General Topology*, IX.3.1 Proposition 4][bourbaki1966b]\n\nBecause an additive topological group is not equipped with a `UniformSpace` instance by default,\nwe must explicitly provide it in order to consider completeness. See\n`QuotientAddGroup.completeSpace_left` for a version in which `G` is already equipped with a uniform\nstructure. -/]\ninstance QuotientGroup.completeSpace_left' (G : Type u) [Group G] [TopologicalSpace G]\n    [IsTopologicalGroup G] [FirstCountableTopology G] (N : Subgroup G) [N.Normal]\n    [hG : @CompleteSpace G (IsTopologicalGroup.leftUniformSpace G)] :\n    @CompleteSpace (G ⧸ N) (IsTopologicalGroup.leftUniformSpace (G ⧸ N)) := by\n  rw [← IsTopologicalGroup.completeSpace_rightUniformSpace_iff_leftUniformSpace] at hG ⊢\n  infer_instance",
+   "copyright": "2018 Patrick Massot",
+   "authors": "Patrick Massot, Johannes Hölzl"
+  },
   "QuotientGroup.continuous_mk": {
    "file": "Mathlib/Topology/Algebra/Group/Quotient.lean",
    "module": "Mathlib.Topology.Algebra.Group.Quotient",
@@ -5500,6 +5682,19 @@
    "doc": "",
    "statement": "instance instContinuousConstSMul : ContinuousConstSMul G (G ⧸ N)",
    "code": "@[to_additive]\ninstance instContinuousConstSMul : ContinuousConstSMul G (G ⧸ N) where\n  continuous_const_smul γ := by\n    rw [← isOpenQuotientMap_mk.continuous_comp_iff]\n    exact continuous_mk.comp <| continuous_const_smul γ",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot, Yury Kudryashov"
+  },
+  "QuotientGroup.instFirstCountableTopology": {
+   "file": "Mathlib/Topology/Algebra/Group/Quotient.lean",
+   "module": "Mathlib.Topology.Algebra.Group.Quotient",
+   "line": 132,
+   "end": 134,
+   "start": 131,
+   "kind": "instance",
+   "doc": "",
+   "statement": "instance instFirstCountableTopology [FirstCountableTopology G] :\n    FirstCountableTopology (G ⧸ N)",
+   "code": "@[to_additive]\ninstance instFirstCountableTopology [FirstCountableTopology G] :\n    FirstCountableTopology (G ⧸ N) where\n  nhds_generated_countable := mk_surjective.forall.2 fun x ↦ nhds_eq N x ▸ inferInstance",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot, Yury Kudryashov"
   },
@@ -6104,6 +6299,32 @@
    "doc": "A function `f : α → β` is *uniformly continuous* if `(f x, f y)` tends to the diagonal\nas `(x, y)` tends to the diagonal. In other words, if `x` is sufficiently close to `y`, then\n`f x` is close to `f y` no matter where `x` and `y` are located in `α`.",
    "statement": "def UniformContinuous (f : α → β)",
    "code": "/-- A function `f : α → β` is *uniformly continuous* if `(f x, f y)` tends to the diagonal\nas `(x, y)` tends to the diagonal. In other words, if `x` is sufficiently close to `y`, then\n`f x` is close to `f y` no matter where `x` and `y` are located in `α`. -/\n@[fun_prop]\ndef UniformContinuous (f : α → β) :=\n  Tendsto (fun x : α × α => (f x.1, f x.2)) (𝓤 α) (𝓤 β)",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
+  },
+  "UniformContinuous.comp": {
+   "file": "Mathlib/Topology/UniformSpace/Defs.lean",
+   "module": "Mathlib.Topology.UniformSpace.Defs",
+   "line": 703,
+   "end": 705,
+   "start": 702,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "nonrec theorem UniformContinuous.comp [UniformSpace γ] {g : β → γ} {f : α → β}\n    (hg : UniformContinuous g) (hf : UniformContinuous f) : UniformContinuous (g ∘ f)",
+   "code": "@[fun_prop]\nnonrec theorem UniformContinuous.comp [UniformSpace γ] {g : β → γ} {f : α → β}\n    (hg : UniformContinuous g) (hf : UniformContinuous f) : UniformContinuous (g ∘ f) :=\n  hg.comp hf",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
+  },
+  "UniformContinuous.continuous": {
+   "file": "Mathlib/Topology/UniformSpace/Basic.lean",
+   "module": "Mathlib.Topology.UniformSpace.Basic",
+   "line": 653,
+   "end": 655,
+   "start": 652,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem UniformContinuous.continuous (hf : UniformContinuous f) : Continuous f",
+   "code": "@[fun_prop]\ntheorem UniformContinuous.continuous (hf : UniformContinuous f) : Continuous f :=\n  continuous_iff_le_induced.mpr <| UniformSpace.toTopologicalSpace_mono <|\n    uniformContinuous_iff_le_comap.1 hf",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
   },
@@ -6857,6 +7078,19 @@
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro"
   },
+  "instUniformSpaceProd": {
+   "file": "Mathlib/Topology/UniformSpace/Basic.lean",
+   "module": "Mathlib.Topology.UniformSpace.Basic",
+   "line": 880,
+   "end": 881,
+   "start": 880,
+   "kind": "instance",
+   "doc": "",
+   "statement": "instance instUniformSpaceProd [u₁ : UniformSpace α] [u₂ : UniformSpace β] : UniformSpace (α × β)",
+   "code": "instance instUniformSpaceProd [u₁ : UniformSpace α] [u₂ : UniformSpace β] : UniformSpace (α × β) :=\n  u₁.comap Prod.fst ⊓ u₂.comap Prod.snd",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
+  },
   "interior_biUnion_of_isClosed": {
    "file": "Mathlib/Topology/Baire/Lemmas.lean",
    "module": "Mathlib.Topology.Baire.Lemmas",
@@ -7129,6 +7363,19 @@
    "code": "@[to_additive]\ntheorem isTopologicalGroup_induced {F : Type*} [Group H] [FunLike F H G] [MonoidHomClass F H G]\n    (f : F) :\n    @IsTopologicalGroup H (induced f ‹_›) _ :=\n  letI := induced f ‹_›\n  Topology.IsInducing.isTopologicalGroup f ⟨rfl⟩",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
+  },
+  "isUniformGroup_iff_left_right": {
+   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
+   "module": "Mathlib.Topology.Algebra.IsUniformGroup.Defs",
+   "line": 502,
+   "end": 504,
+   "start": 502,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem isUniformGroup_iff_left_right {γ : Type*} [Group γ] [UniformSpace γ] :\n    IsUniformGroup γ ↔ IsLeftUniformGroup γ ∧ IsRightUniformGroup γ",
+   "code": "theorem isUniformGroup_iff_left_right {γ : Type*} [Group γ] [UniformSpace γ] :\n    IsUniformGroup γ ↔ IsLeftUniformGroup γ ∧ IsRightUniformGroup γ :=\n  ⟨fun _ ↦ ⟨inferInstance, inferInstance⟩, fun ⟨_, _⟩ ↦ .of_left_right⟩",
+   "copyright": "2018 Patrick Massot",
+   "authors": "Patrick Massot, Johannes Hölzl, Anatole Dedecker"
   },
   "isUniformGroup_of_commGroup": {
    "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
@@ -7496,6 +7743,97 @@
    "code": "/-- Let `n : ℤ` and `s` a subset of a commutative group `G` that is invariant under preimage for\nthe map `x ↦ x^n`. Then `s` is invariant under the pointwise action of the subgroup of elements\n`g : G` such that `g^(n^j) = 1` for some `j : ℕ`. (This subgroup is called the Prüfer subgroup when\n`G` is the `Circle` and `n` is prime.) -/\n@[to_additive\n      /-- Let `n : ℤ` and `s` a subset of an additive commutative group `G` that is invariant\n      under preimage for the map `x ↦ n • x`. Then `s` is invariant under the pointwise action of\n      the additive subgroup of elements `g : G` such that `(n^j) • g = 0` for some `j : ℕ`.\n      (This additive subgroup is called the Prüfer subgroup when `G` is the `AddCircle` and `n` is\n      prime.) -/]\ntheorem smul_eq_self_of_preimage_zpow_eq_self {G : Type*} [CommGroup G] {n : ℤ} {s : Set G}\n    (hs : (fun x => x ^ n) ⁻¹' s = s) {g : G} {j : ℕ} (hg : g ^ n ^ j = 1) : g • s = s := by\n  suffices ∀ {g' : G} (_ : g' ^ n ^ j = 1), g' • s ⊆ s by\n    refine le_antisymm (this hg) ?_\n    conv_lhs => rw [← smul_inv_smul g s]\n    replace hg : g⁻¹ ^ n ^ j = 1 := by rw [inv_zpow, hg, inv_one]\n    simp only [smul_set_subset_smul_set_iff, this hg]\n  rw [(IsFixedPt.preimage_iterate hs j : (zpowGroupHom n)^[j] ⁻¹' s = s).symm]\n  rintro g' hg' - ⟨y, hy, rfl⟩\n  change (zpowGroupHom n)^[j] (g' * y) ∈ s\n  replace hg' : (zpowGroupHom n)^[j] g' = 1 := by simpa [zpowGroupHom]\n  rwa [iterate_map_mul, hg', one_mul]",
    "copyright": "2022 Oliver Nash",
    "authors": "Oliver Nash"
+  },
+  "toTopologicalSpace_prod": {
+   "file": "Mathlib/Topology/UniformSpace/Basic.lean",
+   "module": "Mathlib.Topology.UniformSpace.Basic",
+   "line": 1014,
+   "end": 1017,
+   "start": 1014,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem toTopologicalSpace_prod {α} {β} [u : UniformSpace α] [v : UniformSpace β] :\n    @UniformSpace.toTopologicalSpace (α × β) instUniformSpaceProd =\n      @instTopologicalSpaceProd α β u.toTopologicalSpace v.toTopologicalSpace",
+   "code": "theorem toTopologicalSpace_prod {α} {β} [u : UniformSpace α] [v : UniformSpace β] :\n    @UniformSpace.toTopologicalSpace (α × β) instUniformSpaceProd =\n      @instTopologicalSpaceProd α β u.toTopologicalSpace v.toTopologicalSpace :=\n  rfl",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
+  },
+  "uniformContinuous_inv": {
+   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
+   "module": "Mathlib.Topology.Algebra.IsUniformGroup.Defs",
+   "line": 234,
+   "end": 235,
+   "start": 233,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem uniformContinuous_inv : UniformContinuous fun x : α => x⁻¹",
+   "code": "@[to_additive]\ntheorem uniformContinuous_inv : UniformContinuous fun x : α => x⁻¹ :=\n  uniformContinuous_id.inv",
+   "copyright": "2018 Patrick Massot",
+   "authors": "Patrick Massot, Johannes Hölzl, Anatole Dedecker"
+  },
+  "uniformContinuous_monoidHom_of_continuous": {
+   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
+   "module": "Mathlib.Topology.Algebra.IsUniformGroup.Defs",
+   "line": 584,
+   "end": 589,
+   "start": 583,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem uniformContinuous_monoidHom_of_continuous {hom : Type*} [UniformSpace β] [Group β]\n    [IsUniformGroup β] [FunLike hom α β] [MonoidHomClass hom α β] {f : hom} (h : Continuous f) :\n    UniformContinuous f",
+   "code": "@[to_additive]\ntheorem uniformContinuous_monoidHom_of_continuous {hom : Type*} [UniformSpace β] [Group β]\n    [IsUniformGroup β] [FunLike hom α β] [MonoidHomClass hom α β] {f : hom} (h : Continuous f) :\n    UniformContinuous f :=\n  uniformContinuous_of_tendsto_one <|\n    suffices Tendsto f (𝓝 1) (𝓝 (f 1)) by rwa [map_one] at this\n    h.tendsto 1",
+   "copyright": "2018 Patrick Massot",
+   "authors": "Patrick Massot, Johannes Hölzl, Anatole Dedecker"
+  },
+  "uniformContinuous_mul": {
+   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
+   "module": "Mathlib.Topology.Algebra.IsUniformGroup.Defs",
+   "line": 255,
+   "end": 256,
+   "start": 254,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem uniformContinuous_mul : UniformContinuous fun p : α × α => p.1 * p.2",
+   "code": "@[to_additive]\ntheorem uniformContinuous_mul : UniformContinuous fun p : α × α => p.1 * p.2 :=\n  uniformContinuous_fst.mul uniformContinuous_snd",
+   "copyright": "2018 Patrick Massot",
+   "authors": "Patrick Massot, Johannes Hölzl, Anatole Dedecker"
+  },
+  "uniformContinuous_of_continuousAt_one": {
+   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
+   "module": "Mathlib.Topology.Algebra.IsUniformGroup.Defs",
+   "line": 558,
+   "end": 562,
+   "start": 552,
+   "kind": "theorem",
+   "doc": "A group homomorphism (a bundled morphism of a type that implements `MonoidHomClass`) between\ntwo uniform groups is uniformly continuous provided that it is continuous at one. See also\n`continuous_of_continuousAt_one`.",
+   "statement": "theorem uniformContinuous_of_continuousAt_one {hom : Type*} [UniformSpace β] [Group β]\n    [IsUniformGroup β] [FunLike hom α β] [MonoidHomClass hom α β]\n    (f : hom) (hf : ContinuousAt f 1) :\n    UniformContinuous f",
+   "code": "/-- A group homomorphism (a bundled morphism of a type that implements `MonoidHomClass`) between\ntwo uniform groups is uniformly continuous provided that it is continuous at one. See also\n`continuous_of_continuousAt_one`. -/\n@[to_additive /-- An additive group homomorphism (a bundled morphism of a type that implements\n`AddMonoidHomClass`) between two uniform additive groups is uniformly continuous provided that it\nis continuous at zero. See also `continuous_of_continuousAt_zero`. -/]\ntheorem uniformContinuous_of_continuousAt_one {hom : Type*} [UniformSpace β] [Group β]\n    [IsUniformGroup β] [FunLike hom α β] [MonoidHomClass hom α β]\n    (f : hom) (hf : ContinuousAt f 1) :\n    UniformContinuous f :=\n  uniformContinuous_of_tendsto_one (by simpa using hf.tendsto)",
+   "copyright": "2018 Patrick Massot",
+   "authors": "Patrick Massot, Johannes Hölzl, Anatole Dedecker"
+  },
+  "uniformContinuous_prodMk": {
+   "file": "Mathlib/Topology/UniformSpace/Basic.lean",
+   "module": "Mathlib.Topology.UniformSpace.Basic",
+   "line": 992,
+   "end": 994,
+   "start": 991,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem uniformContinuous_prodMk {f₁ : α → β} {f₂ : α → γ} :\n    (UniformContinuous fun a => (f₁ a, f₂ a)) ↔ UniformContinuous f₁ ∧ UniformContinuous f₂",
+   "code": "@[simp]\ntheorem uniformContinuous_prodMk {f₁ : α → β} {f₂ : α → γ} :\n    (UniformContinuous fun a => (f₁ a, f₂ a)) ↔ UniformContinuous f₁ ∧ UniformContinuous f₂ :=\n  ⟨fun h ↦ ⟨uniformContinuous_fst.comp h, uniformContinuous_snd.comp h⟩, fun h ↦ h.1.prodMk h.2⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
+  },
+  "uniformity_prod": {
+   "file": "Mathlib/Topology/UniformSpace/Basic.lean",
+   "module": "Mathlib.Topology.UniformSpace.Basic",
+   "line": 888,
+   "end": 892,
+   "start": 888,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem uniformity_prod [UniformSpace α] [UniformSpace β] :\n    𝓤 (α × β) =\n      ((𝓤 α).comap fun p : (α × β) × α × β => (p.1.1, p.2.1)) ⊓\n        (𝓤 β).comap fun p : (α × β) × α × β => (p.1.2, p.2.2)",
+   "code": "theorem uniformity_prod [UniformSpace α] [UniformSpace β] :\n    𝓤 (α × β) =\n      ((𝓤 α).comap fun p : (α × β) × α × β => (p.1.1, p.2.1)) ⊓\n        (𝓤 β).comap fun p : (α × β) × α × β => (p.1.2, p.2.2) :=\n  rfl",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
   },
   "upgradeStandardBorel": {
    "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",

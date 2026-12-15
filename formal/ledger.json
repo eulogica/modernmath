@@ -400,15 +400,42 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AddMonoidHom.continuous_extension",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/GroupCompletion.lean",
+  "kind": "theorem",
+  "line": 235,
+  "labels": [
+   "thm:raikov-completion"
+  ],
+  "sha256": "866e3194868e12e258f05daf39890d08bdbcb00aea718d0e97e6b9d900f62641",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AddMonoidHom.extension",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/GroupCompletion.lean",
   "kind": "def",
   "line": 218,
   "labels": [
+   "thm:raikov-completion",
    "thm:weil-completion"
   ],
   "sha256": "fcf83ed0aac9c5cb2a05bf1470c46dc14750e4515bac9f7ab51e11fb4b6ebda7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AddMonoidHom.extension_coe",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/GroupCompletion.lean",
+  "kind": "theorem",
+  "line": 230,
+  "labels": [
+   "thm:raikov-completion"
+  ],
+  "sha256": "70780a4869f71e02cea0d1537c98ea3ea8d9adb3ab1310f94ee7f202212ff395",
   "group": 2,
   "review": "Mathlib"
  },
@@ -3003,6 +3030,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsDenseInducing.extend_Z_bilin",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean",
+  "kind": "theorem",
+  "line": 551,
+  "labels": [
+   "thm:bilinear-extension"
+  ],
+  "sha256": "2badc81a56f0157921de50dabdebbf264ba0d595d69b9d2dfff1542b86fa59f8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsGδ",
   "source": "mathlib",
   "file": "Mathlib/Topology/GDelta/Basic.lean",
@@ -3783,6 +3823,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsTopologicalGroup.completeSpace_rightUniformSpace_iff_leftUniformSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean",
+  "kind": "lemma",
+  "line": 374,
+  "labels": [
+   "def:raikov-weil-complete"
+  ],
+  "sha256": "5ddeb75d1973b26b490cde6fb9396a9b16fae064f71f8c84e70b0989fd47fa4b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsTopologicalGroup.continuous_conj",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
@@ -3890,15 +3943,133 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsUniformAddGroup",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
+  "kind": "class",
+  "line": 204,
+  "labels": [
+   "def:uniform-group"
+  ],
+  "sha256": "edb6421bca3f0e37e09f788b3f40cbe8f8e5612674a6814ea57d7e552bdfb699",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUniformGroup",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
+  "kind": "class",
+  "line": 189,
+  "labels": [
+   "def:uniform-group"
+  ],
+  "sha256": "e6234998e036c8c91927cd839afb13d6bf3fb37acef90a7298c8e26d79932d07",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUniformGroup.isLeftUniformGroup",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
+  "kind": "instance",
+  "line": 404,
+  "labels": [
+   "prop:uniform-groups"
+  ],
+  "sha256": "aee90002f58fe477d1aff78d7b3909bec834a12fb88e547e7555f4d5b0458615",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUniformGroup.isRightUniformGroup",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
+  "kind": "instance",
+  "line": 395,
+  "labels": [
+   "prop:uniform-groups"
+  ],
+  "sha256": "918664243fb06509256d6aeb1b9edbcae363da528e13dfb448f59e5c4ef591e0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUniformGroup.isTopologicalGroup",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
+  "kind": "instance",
+  "line": 363,
+  "labels": [
+   "prop:uniform-groups"
+  ],
+  "sha256": "9bf5625ad03179bba4812b6556badbe487027b674642b351117e7ec12d6d1eb1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUniformGroup.mk'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
+  "kind": "theorem",
+  "line": 210,
+  "labels": [
+   "prop:uniform-groups"
+  ],
+  "sha256": "fd20dfb505da56072baac0c4f519e8c047b0f85442c993225dc6b01f34361d69",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsUniformGroup.of_compactSpace",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean",
   "kind": "instance",
   "line": 274,
   "labels": [
+   "prop:uniform-groups",
    "prop:uniformities-properties"
   ],
   "sha256": "44d8f0232a57bc8a6f8ccc5f43286ad5f536a20ebc280c5633c758462dd99b92",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUniformGroup.of_left_right",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
+  "kind": "theorem",
+  "line": 481,
+  "labels": [
+   "prop:uniform-groups"
+  ],
+  "sha256": "05e6f80a0186c24f30385a020ef51382cbcea821d60cd5856eaf1fcf95b3c074",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUniformGroup.rightUniformSpace_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
+  "kind": "theorem",
+  "line": 731,
+  "labels": [
+   "prop:uniform-groups"
+  ],
+  "sha256": "c6cc84c1fc16eef39ac97516731b622bea92291738edb2f6d4f7eeeae5905e21",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUniformGroup.uniformContinuous_iff_isOpen_ker",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
+  "kind": "theorem",
+  "line": 573,
+  "labels": [
+   "cor:uniform-homomorphisms"
+  ],
+  "sha256": "0d0cfb11c3dbac08d2c8499137dae5b31668e72130fee46f17bd12f08dbd53c2",
   "group": 2,
   "review": "Mathlib"
  },
@@ -5778,6 +5949,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "QuotientGroup.completeSpace_left'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean",
+  "kind": "instance",
+  "line": 725,
+  "labels": [
+   "prop:metrizable-quotients-complete"
+  ],
+  "sha256": "17df073ef44a9e605eeb1366d39279601dbd3d5fa06ca4cd566bfd526bc189d4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "QuotientGroup.continuous_mk",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Quotient.lean",
@@ -5813,6 +5997,19 @@
    "prop:quotient-groups"
   ],
   "sha256": "55bfa7a60db5d6d0237c76a04f5955bca591288fd70ee88ce4a7ae2581c25749",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuotientGroup.instFirstCountableTopology",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/Quotient.lean",
+  "kind": "instance",
+  "line": 132,
+  "labels": [
+   "prop:metrizable-quotients-complete"
+  ],
+  "sha256": "f7f0c0a6b33d143ec9bcfb596db1f837095606bbbd7a45dbf9db1eb18a175f7a",
   "group": 2,
   "review": "Mathlib"
  },
@@ -6415,6 +6612,33 @@
   "review": "Mathlib"
  },
  {
+  "decl": "UniformContinuous.comp",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Defs.lean",
+  "kind": "theorem",
+  "line": 703,
+  "labels": [
+   "def:uniform-structure"
+  ],
+  "sha256": "b5a810f8c38dbd86d3106c74b4c4408d4ccc8d1d3ece17c13837045b78c9ad2a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformContinuous.continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 653,
+  "labels": [
+   "cor:uniform-homomorphisms",
+   "def:uniform-structure"
+  ],
+  "sha256": "7fcbde926418b2b683dc0bb8027054a6dd15ffeb15e168fece66608101c0c455",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "UniformEquiv.inv",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean",
@@ -6447,6 +6671,7 @@
   "kind": "instance",
   "line": 147,
   "labels": [
+   "thm:raikov-completion",
    "thm:weil-completion"
   ],
   "sha256": "673e83db5319f72c0383a1c480e9e97157097bc287e1ce25c59e80fc18d729f7",
@@ -6473,6 +6698,7 @@
   "kind": "theorem",
   "line": 179,
   "labels": [
+   "thm:raikov-completion",
    "thm:weil-completion"
   ],
   "sha256": "cc16a4a3b152b0e55d6cf3e9ab1aa6793ac83a17bd35a6aec9a6d05f76e7d6de",
@@ -6486,6 +6712,7 @@
   "kind": "instance",
   "line": 156,
   "labels": [
+   "thm:raikov-completion",
    "thm:weil-completion"
   ],
   "sha256": "9fec60cab714caecd5f5c10ccbc2b1b866a5a768a5480d755f6492b3d9129b5b",
@@ -7158,6 +7385,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "instUniformSpaceProd",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Basic.lean",
+  "kind": "instance",
+  "line": 880,
+  "labels": [
+   "def:uniform-structure"
+  ],
+  "sha256": "3de616f03a28871c179fa6ad15c241d5b965b5836b97c46cf9ccbe43ca5a710f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "interior_biUnion_of_isClosed",
   "source": "mathlib",
   "file": "Mathlib/Topology/Baire/Lemmas.lean",
@@ -7432,12 +7672,26 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isUniformGroup_iff_left_right",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
+  "kind": "theorem",
+  "line": 502,
+  "labels": [
+   "prop:uniform-groups"
+  ],
+  "sha256": "12533b6e1c58cdc4e8bf4e065800ceb48ccb9d716467bfcff705770c09d9763c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isUniformGroup_of_commGroup",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
   "kind": "theorem",
   "line": 708,
   "labels": [
+   "prop:uniform-groups",
    "prop:uniformities-properties"
   ],
   "sha256": "60c0049f43656f9b7e61db8a3198af0420c2f3311897e68d129914a1b975b9ab",
@@ -7792,6 +8046,97 @@
    "prop:invariant-under-power-preimage"
   ],
   "sha256": "47b66ad44f7eb39ad307a8d99f3b31365bfdea78a5aa830eb555cd8a8554ab34",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "toTopologicalSpace_prod",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 1014,
+  "labels": [
+   "def:uniform-structure"
+  ],
+  "sha256": "79114620e132628f383d28f09c8b102c47c7d480f55ea4790b00215f6ea8159d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "uniformContinuous_inv",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
+  "kind": "theorem",
+  "line": 234,
+  "labels": [
+   "prop:uniform-groups"
+  ],
+  "sha256": "c9ef2f8799781c704b5bf65c2ee1c0796f13bc86a0c80d0c309fb454c61c3c0c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "uniformContinuous_monoidHom_of_continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
+  "kind": "theorem",
+  "line": 584,
+  "labels": [
+   "cor:uniform-homomorphisms"
+  ],
+  "sha256": "452dea47dfc25c140831db07c9bd3c745cb9ec936c11f677cac699387690ee14",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "uniformContinuous_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
+  "kind": "theorem",
+  "line": 255,
+  "labels": [
+   "prop:uniform-groups"
+  ],
+  "sha256": "dfadc47ee2cf132908ac7a6b16406737c9e72c27e56d91b471f6b963637b42c0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "uniformContinuous_of_continuousAt_one",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
+  "kind": "theorem",
+  "line": 558,
+  "labels": [
+   "cor:uniform-homomorphisms"
+  ],
+  "sha256": "d2734f6941e54eaf566344db21e08def06a5708d082d90411ff1914fccb2f4ed",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "uniformContinuous_prodMk",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 992,
+  "labels": [
+   "def:uniform-structure"
+  ],
+  "sha256": "aa9e51a007e04e27040389c9f07aa7cefa50c3e68c78404b47a0f5928c705ae0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "uniformity_prod",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 888,
+  "labels": [
+   "def:uniform-structure"
+  ],
+  "sha256": "7c4575c62b2a0b35ef24c03b965f22b76ae89b24fe64060ba66bd54ef9496791",
   "group": 2,
   "review": "Mathlib"
  },
