@@ -6,7 +6,10 @@ the stabilisers of its vertices and edges. Free groups are the groups that act
 freely on trees, which gives Schreier's theorem that subgroups of free groups are
 free. Amalgamated free products and HNN extensions are the groups that act on a
 tree with a segment or a loop as quotient, and the fundamental group of a graph of
-groups is the group that acts on a tree with a given graph as quotient. The
+groups is the group that acts on a tree with a given graph as quotient. Kurosh's theorem
+describes the subgroups of a free product, and counting edges and vertices of a quotient
+graph gives the rank of a free subgroup of finite index in a free product of two finite
+cyclic groups. The
 entries on coarse geometry ([](#sec-quasi-isometries)) build their trees of
 spaces on these trees. The notation is that of Serre's book {cite}`Serre2003`.
 
@@ -80,6 +83,38 @@ their inverses, and the edge $gA$ joins $gG_1$ to $gG_2$
 on a tree with a segment as fundamental domain is the amalgamated free product of the
 stabilisers of the two vertices of the segment along the stabiliser of its edge
 (Chapter I, §4.1, Theorem 6 of {cite}`Serre2003`).
+:::
+
+:::{prf:theorem} Kurosh, Proposition 4.2.2 and Theorem 4.3.5 of {cite}`RibesSteinberg2010`
+:label: thm-kurosh
+
+Let $G$ be the free product of a family $(G_\alpha)_{\alpha\in A}$ of groups and let $H$
+be a subgroup of $G$. Then $H$ is the free product of a free group and of subgroups of
+the form $H\cap uG_\alpha u^{-1}$, with $\alpha\in A$ and $u\in G$.
+:::
+
+:::{prf:lemma}
+:label: lem-free-product-subgroup-rank
+
+Let $a,b\ge2$ be integers and let $U$ be a subgroup of finite index $n$ of the free
+product $C_a*C_b$ of cyclic groups of orders $a$ and $b$ that meets every conjugate of $C_a$ and of $C_b$ in $\{e\}$. Then $U$
+is a free group of rank $1+n\bigl(1-\frac1a-\frac1b\bigr)$.
+:::
+
+:::{prf:proof}
+By {prf:ref}`thm-amalgam-tree`, applied to $G=C_a*C_b$, the amalgamated free product
+over $\{e\}$, the group $G$ acts on a tree $X$ whose vertices are the cosets $gC_a$ and
+$gC_b$ and whose edges are the elements $g\in G$ and their inverses, the edge $g$ joining
+$gC_a$ to $gC_b$. The group acts by left multiplication, which maps edges $g$ to edges of
+the same kind, so it acts without inversion. The stabiliser in $U$ of the vertex $gC_a$ is
+$U\cap gC_ag^{-1}=\{e\}$, and similarly for $gC_b$; so $U$ acts freely on $X$, and it is a
+free group ({prf:ref}`thm-free-action-tree`). The quotient graph $U\backslash X$ has
+one pair of mutually inverse edges for each coset $Ug$, that is, $n$ pairs. The group
+$C_a$ acts on the right on the $n$ cosets $Ug$, freely, because $Ugh=Ug$ with $h\in C_a$
+means $ghg^{-1}\in U$, so $h=e$; hence there are $n/a$ double cosets $UgC_a$, which are
+the vertices of $U\backslash X$ of the first kind, and likewise $n/b$ vertices of the
+second kind. A basis of $U$ therefore has $1+n-n/a-n/b$ elements
+(Chapter I, §3.3, Theorem 4'(b) of {cite}`Serre2003`).
 :::
 
 :::{prf:definition} Graphs of groups and their fundamental groups
