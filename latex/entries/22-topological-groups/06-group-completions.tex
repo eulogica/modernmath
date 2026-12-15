@@ -9,7 +9,8 @@ which fails for the symmetric group of an infinite set. Locally compact groups
 are Weil complete. For metrizable groups the Raikov completion is the
 completion of Proposition~\ref{prop:completion}, and Weil completeness passes
 to quotients by closed normal subgroups. Continuous $\mathbb{Z}$-bilinear maps
-of dense subgroups extend to complete abelian groups. The completion of a
+on products of dense subgroups of abelian groups, with values in a complete
+Hausdorff abelian group, extend to the whole groups. The completion of a
 group whose left and right uniformities coincide, the extension of
 homomorphisms to it, the extension of bilinear maps and the completeness of
 quotients are formalised in Mathlib, in the files
@@ -262,10 +263,16 @@ $F$ with $f(a,b)\in W_0$ for $a\in U_0\cap A$ and $b\in V_0\cap B$. Choose
 neighbourhoods $U_3$ and $V_3$ of $0$ with $U_3-U_3\subseteq U_0$ and
 $V_3-V_3\subseteq V_0$, put $U_1=x_0+U_3$ and $V_1=y_0+V_3$, and pick
 $x_1\in U_1\cap A$ and $y_1\in V_1\cap B$, which exist because $A$ and $B$
-are dense. Since $a\mapsto f(a,y_1)$ is continuous at $0$, the same argument
-gives a neighbourhood $U_2$ of $x_0$ with $f(x'-x,y_1)\in W_0$ for
-$x,x'\in U_2\cap A$, and likewise a neighbourhood $V_2$ of $y_0$ with
-$f(x_1,y'-y)\in W_0$ for $y,y'\in V_2\cap B$. Let $U=U_1\cap U_2$ and
+are dense. The map $a\mapsto f(a,y_1)$ from $A$ to $G$ is continuous and maps
+$0$ to $0$, so there is a neighbourhood $U'$ of $0$ in $E$ with
+$f(a,y_1)\in W_0$ for $a\in U'\cap A$. Choose a neighbourhood $U''$ of $0$
+with $U''-U''\subseteq U'$ and put $U_2=x_0+U''$: for $x,x'\in U_2\cap A$,
+the difference $x'-x$ lies in $(U''-U'')\cap A\subseteq U'\cap A$, so
+$f(x'-x,y_1)\in W_0$. In the same way, from the continuity of
+$b\mapsto f(x_1,b)$ at $0$, there are a neighbourhood $V'$ of $0$ in $F$ with
+$f(x_1,b)\in W_0$ for $b\in V'\cap B$, a neighbourhood $V''$ of $0$ with
+$V''-V''\subseteq V'$, and $V_2=y_0+V''$, so that $f(x_1,y'-y)\in W_0$ for
+$y,y'\in V_2\cap B$. Let $U=U_1\cap U_2$ and
 $V=V_1\cap V_2$. For $x,x'\in U\cap A$ and $y,y'\in V\cap B$, bilinearity
 gives
 \[

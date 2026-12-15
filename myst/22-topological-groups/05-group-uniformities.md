@@ -17,7 +17,8 @@ and their products are defined in Mathlib, in the files
 `Mathlib/Topology/UniformSpace/Defs.lean` and
 `Mathlib/Topology/UniformSpace/Basic.lean` (Johannes Hölzl, Mario
 Carneiro and Patrick Massot); the left and right uniformities and uniform
-groups are defined, and the statements on them formalised, in the files
+groups are defined, and the statements on them that are formalised are
+proved, in the files
 `Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean` (Patrick Massot,
 Johannes Hölzl and Anatole Dedecker) and
 `Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean` (Patrick Massot
@@ -158,10 +159,13 @@ coincide, and this uniformity is then unique: it is the right uniformity,
 which is the left one. In particular every abelian topological group and every
 compact group is a uniform group with its right uniformity. Roelcke and
 Dierolf call the topological groups whose left and right uniformities
-coincide *SIN-groups*, for the small invariant neighbourhoods of
-condition (ii) of {prf:ref}`prop-equal-uniformities`, characterise
-them, and note that abelian and compact groups are SIN-groups
-(Proposition 2.17 and Definition 2.18 of {cite}`RoelckeDierolf1981`). They also
+coincide *SIN-groups*, for their small invariant neighbourhoods of the
+identity, characterise them, and note that abelian and compact groups are
+SIN-groups (Proposition 2.17 and Definition 2.18 of {cite}`RoelckeDierolf1981`):
+if $W$ is as in condition (ii) of {prf:ref}`prop-equal-uniformities`
+for a neighbourhood $V$ of the identity, the union of the sets $xWx^{-1}$,
+$x\in G$, is a neighbourhood of the identity contained in $V$ and invariant
+under all inner automorphisms. They also
 compare with the left and right uniformities any uniformities $\mathcal{V}$,
 $\mathcal{W}$ and $\mathcal{Z}$ on a topological group for which the
 multiplication is uniformly continuous from the product of $\mathcal{V}$ and
@@ -203,10 +207,27 @@ $(p,q)\mapsto p^{-1}q$, the set $\{(x,y):x^{-1}y\in V\}$ belongs to
 $\mathcal{U}$. So $\mathcal{U}$ is the right and the left uniformity of $G$,
 which is (iii).
 
-Suppose (iii). Then the left and right uniformities of $G$ coincide, and by
-{prf:ref}`prop-equal-uniformities` the inversion and the
-multiplication are uniformly continuous for this uniformity, which is
-$\mathcal{U}$; this is (ii).
+Suppose (iii). The sets $\{(x,y):yx^{-1}\in V\}$, for $V$ a neighbourhood of
+$e_G$, form a fundamental system of entourages of $\mathcal{U}$, and so do
+the sets $\{(x,y):x^{-1}y\in V\}$ ({prf:ref}`def-group-uniformities`).
+Let $V$ be a neighbourhood of $e_G$. If $x^{-1}y\in V^{-1}$, then
+$y^{-1}(x^{-1})^{-1}=y^{-1}x\in V$; so the inversion maps an entourage of
+$\mathcal{U}$ into $\{(x,y):yx^{-1}\in V\}$ and is uniformly continuous. For
+the multiplication, choose a neighbourhood $V_1$ of $e_G$ with
+$V_1V_1\subseteq V$ ({prf:ref}`thm-identity-neighbourhoods`). As
+$\{(x,y):yx^{-1}\in V_1\}$ belongs to $\mathcal{U}$, there is a neighbourhood
+$W$ of $e_G$ with $yx^{-1}\in V_1$ whenever $x^{-1}y\in W$; given $x\in G$
+and $w\in W$, taking $y=xw$ gives $xwx^{-1}\in V_1$, so $xWx^{-1}\subseteq
+V_1$ for every $x\in G$. If $a'a^{-1}\in V_1\cap W$ and $b'b^{-1}\in
+V_1\cap W$, then
+
+$$
+a'b'(ab)^{-1}=\bigl(a'(b'b^{-1})a'^{-1}\bigr)\,(a'a^{-1})\in V_1V_1\subseteq V.
+$$
+
+So the multiplication maps the product of the entourage
+$\{(x,y):yx^{-1}\in V_1\cap W\}$ with itself into
+$\{(x,y):yx^{-1}\in V\}$ and is uniformly continuous; this is (ii).
 
 Finally, let $G$ be a topological group. If a uniformity compatible with its
 topology makes $G$ a uniform group, it is the left and the right uniformity of

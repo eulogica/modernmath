@@ -514,7 +514,7 @@ thm:bilinear-extension:
       inducing maps (for subgroups A and B with the induced topologies: the
       inclusions), and a biadditive, that is ℤ-bilinear, map φ: β → δ → G
       whose uncurried form is continuous, with G a complete T0 (Hausdorff)
-      uniform additive group. The declaration says that the extension of φ
+      commutative uniform additive group. The declaration says that the extension of φ
       along e × f (IsDenseInducing.extend) is continuous. It does not assume
       α and γ complete or Hausdorff; its docstring notes that Bourbaki's
       additional hypotheses of completeness and Hausdorffness are not needed.
