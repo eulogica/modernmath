@@ -4751,3 +4751,4 @@ F09R prop:compact-open-subgroups
 F09S prop:quotient-homomorphisms-open
 F09T prop:strict-morphisms
 F09U cor:strict-morphisms-products
+F09V prop:topological-subgroups

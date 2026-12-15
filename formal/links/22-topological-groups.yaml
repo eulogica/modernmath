@@ -101,6 +101,20 @@ prop:final-group-topology:
       the final topology of a homomorphism is not formalised.
     checked: 2026-12-15
 
+prop:topological-subgroups:
+  - decl: [Topology.IsInducing.isTopologicalGroup, isTopologicalGroup_induced]
+    match: general
+    note: >-
+      Topology.IsInducing.isTopologicalGroup: if f is a homomorphism of a group
+      H with a topology into a topological group G and the topology of H is
+      induced by f, then H is a topological group; isTopologicalGroup_induced
+      says that the topology induced on H by any homomorphism into G is a group
+      topology. The statement is the case of the inclusion of a subgroup, which
+      is how Mathlib makes every Subgroup G a topological group (an unnamed
+      instance in Mathlib/Topology/Algebra/Group/Subgroup.lean). That the
+      inclusion is a continuous homomorphism holds by definition.
+    checked: 2026-12-15
+
 prop:closures-in-groups:
   - decl: [Filter.HasBasis.iInter_mul_left_eq_closure, Filter.HasBasis.iInter_mul_right_eq_closure, Subgroup.topologicalClosure, Subgroup.is_normal_topologicalClosure, group_inseparable_iff]
     match: partial
@@ -142,7 +156,9 @@ prop:operations-open-subgroups:
       they generate (OpenSubgroup.toSubgroup_sup). OpenSubgroup.iInfOfFinite is
       the intersection of a finite family of open subgroups, and the lattice
       instances give the intersection and the join of two open subgroups and of
-      two open normal subgroups, which is (ii). OpenSubgroup.comap is the
+      two open normal subgroups, which is (ii); for open normal subgroups
+      Mathlib gives only the intersection of two, and finite intersections
+      follow by induction. OpenSubgroup.comap is the
       preimage under a continuous homomorphism, (iii), and OpenSubgroup.prod
       the product of two open subgroups, (iv); neither needs the groups to be
       topological groups.
@@ -207,23 +223,25 @@ prop:compact-open-subgroups:
       open subgroup is finite. Subgroup.quotient_finite_of_isOpen' is the second
       assertion, for a compact topological group: an open subgroup K of an
       open subgroup U, open in the topology induced on U, has finite index in U.
-      Neither assumes the group to be Hausdorff.
+      Neither assumes the group to be Hausdorff; CompactSpace says that every
+      open cover has a finite subcover, as in the statement.
     checked: 2026-12-15
 
 prop:quotient-homomorphisms-open:
-  - decl: [MonoidHom.isOpenQuotientMap_of_isQuotientMap, IsOpenQuotientMap.isQuotientMap]
+  - decl: [MonoidHom.isOpenQuotientMap_iff_isQuotientMap, MonoidHom.isOpenQuotientMap_of_isQuotientMap, IsOpenQuotientMap.isQuotientMap]
     match: general
     note: >-
-      MonoidHom.isOpenQuotientMap_of_isQuotientMap: a homomorphism from a group
-      with continuous multiplication to a group with any topology that is a
-      quotient map is an open quotient map, hence open. Conversely, a continuous
-      surjective open map is an open quotient map (IsOpenQuotientMap is the
-      structure of these three properties), and IsOpenQuotientMap.isQuotientMap
-      says that an open quotient map is a quotient map.
+      MonoidHom.isOpenQuotientMap_iff_isQuotientMap: a homomorphism from a group
+      with continuous multiplication to a group with any topology is an open
+      quotient map if and only if it is a quotient map; IsOpenQuotientMap is
+      the structure of the three properties continuous, surjective and open, so
+      this is the statement. MonoidHom.isOpenQuotientMap_of_isQuotientMap is
+      the forward direction, and IsOpenQuotientMap.isQuotientMap the converse,
+      for any map.
     checked: 2026-12-15
 
 prop:strict-morphisms:
-  - decl: [Topology.IsStrictMap, MonoidHom.isStrictMap_iff_isHomeomorph_quotientKerEquivRange, ContinuousMulEquiv.quotientKerEquivRange, MonoidHom.isStrictMap_iff_isEmbedding_kerLift, MonoidHom.isStrictMap_iff_isOpenQuotientMap_rangeRestrict, IsTopologicalGroup.isOpenMap_iff_nhds_one]
+  - decl: [Topology.IsStrictMap, Topology.IsStrictMap.continuous, MonoidHom.isStrictMap_iff_isHomeomorph_quotientKerEquivRange, ContinuousMulEquiv.quotientKerEquivRange, MonoidHom.isStrictMap_iff_isEmbedding_kerLift, MonoidHom.isStrictMap_iff_isOpenQuotientMap_rangeRestrict, IsTopologicalGroup.isOpenMap_iff_nhds_one]
     match: general
     note: >-
       Topology.IsStrictMap f says that the map of the domain onto the range of f induced
@@ -238,8 +256,9 @@ prop:strict-morphisms:
       says that f is strict if and only if the corestriction to its range is an
       open quotient map, which gives (iii) for a continuous f; and
       IsTopologicalGroup.isOpenMap_iff_nhds_one, applied to that corestriction,
-      gives the equivalence of (iii) and (v). Mathlib's strict maps need not be
-      continuous.
+      gives the equivalence of (iii) and (v). Mathlib's strict maps are
+      continuous (Topology.IsStrictMap.continuous), so for homomorphisms of
+      topological groups IsStrictMap is Bourbaki's notion.
     checked: 2026-12-15
 
 cor:strict-morphisms-products:
@@ -250,7 +269,8 @@ cor:strict-morphisms-products:
       MonoidHom.isStrictMap_prodMap_iff says that the product f × f' of two
       homomorphisms (MonoidHom.prodMap) is strict if and only if f and f' are,
       and MonoidHom.isStrictMap_prodMap is one direction. Continuity is not
-      assumed.
+      assumed, since strict maps are continuous
+      (Topology.IsStrictMap.continuous).
     checked: 2026-12-15
 
 prop:product-groups:

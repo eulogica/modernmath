@@ -4646,6 +4646,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MonoidHom.isOpenQuotientMap_iff_isQuotientMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/Neighborhood.lean",
+  "kind": "lemma",
+  "line": 196,
+  "labels": [
+   "prop:quotient-homomorphisms-open"
+  ],
+  "sha256": "1d8f21e8ba17d6c5bce1ac661d25ca9b2ce2a0b2530f5dd1bf5decb564dad773",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MonoidHom.isOpenQuotientMap_of_isQuotientMap",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Neighborhood.lean",
@@ -6337,6 +6350,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Topology.IsInducing.isTopologicalGroup",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
+  "kind": "theorem",
+  "line": 275,
+  "labels": [
+   "prop:topological-subgroups"
+  ],
+  "sha256": "176a0c0a7eee36b6115070b6f75a24f13c891601926806bacba557a74e9bca5e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Topology.IsOpenEmbedding.baireSpace",
   "source": "mathlib",
   "file": "Mathlib/Topology/Baire/Lemmas.lean",
@@ -6359,6 +6385,19 @@
    "prop:strict-morphisms"
   ],
   "sha256": "811d93c2a36a106f1df14a36a93b6c76a8e6cd02787785492f5ea4d91c8f7152",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsStrictMap.continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Strict/Basic.lean",
+  "kind": "lemma",
+  "line": 84,
+  "labels": [
+   "prop:strict-morphisms"
+  ],
+  "sha256": "b58d590ed68b90d0904417badbaf308bd4ee9cb6c2e75fc86665f09638baef01",
   "group": 2,
   "review": "Mathlib"
  },
@@ -7376,6 +7415,19 @@
    "def:accumulation-point"
   ],
   "sha256": "ed7f015dfd2a3b36f356f16d06241605c7acc528f2eeb29fa3518cfdc9d045dd",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isTopologicalGroup_induced",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
+  "kind": "theorem",
+  "line": 284,
+  "labels": [
+   "prop:topological-subgroups"
+  ],
+  "sha256": "e0e5b672937648e87d20bb9aae1e5a08d61fbdd424d47f8de5429d305edbbd31",
   "group": 2,
   "review": "Mathlib"
  },

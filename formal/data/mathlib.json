@@ -4333,6 +4333,19 @@
    "copyright": "2023 Sébastien Gouëzel",
    "authors": "Sébastien Gouëzel"
   },
+  "MonoidHom.isOpenQuotientMap_iff_isQuotientMap": {
+   "file": "Mathlib/Topology/Algebra/Group/Neighborhood.lean",
+   "module": "Mathlib.Topology.Algebra.Group.Neighborhood",
+   "line": 196,
+   "end": 200,
+   "start": 195,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "lemma MonoidHom.isOpenQuotientMap_iff_isQuotientMap {A : Type*} [Group A]\n    [TopologicalSpace A] [ContinuousMul A] {B : Type*} [Group B] [TopologicalSpace B]\n    {F : Type*} [FunLike F A B] [MonoidHomClass F A B] {φ : F} :\n    IsOpenQuotientMap φ ↔ IsQuotientMap φ",
+   "code": "@[to_additive]\nlemma MonoidHom.isOpenQuotientMap_iff_isQuotientMap {A : Type*} [Group A]\n    [TopologicalSpace A] [ContinuousMul A] {B : Type*} [Group B] [TopologicalSpace B]\n    {F : Type*} [FunLike F A B] [MonoidHomClass F A B] {φ : F} :\n    IsOpenQuotientMap φ ↔ IsQuotientMap φ :=\n  ⟨fun hf => hf.isQuotientMap, MonoidHom.isOpenQuotientMap_of_isQuotientMap⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
+  },
   "MonoidHom.isOpenQuotientMap_of_isQuotientMap": {
    "file": "Mathlib/Topology/Algebra/Group/Neighborhood.lean",
    "module": "Mathlib.Topology.Algebra.Group.Neighborhood",
@@ -6029,6 +6042,19 @@
    "copyright": "2019 Sébastien Gouëzel",
    "authors": "Sébastien Gouëzel, Yury Kudryashov"
   },
+  "Topology.IsInducing.isTopologicalGroup": {
+   "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
+   "module": "Mathlib.Topology.Algebra.Group.Basic",
+   "line": 275,
+   "end": 278,
+   "start": 274,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "protected theorem Topology.IsInducing.isTopologicalGroup {F : Type*} [Group H] [TopologicalSpace H]\n    [FunLike F H G] [MonoidHomClass F H G] (f : F) (hf : IsInducing f) : IsTopologicalGroup H",
+   "code": "@[to_additive]\nprotected theorem Topology.IsInducing.isTopologicalGroup {F : Type*} [Group H] [TopologicalSpace H]\n    [FunLike F H G] [MonoidHomClass F H G] (f : F) (hf : IsInducing f) : IsTopologicalGroup H :=\n  { toContinuousMul := hf.continuousMul _\n    toContinuousInv := hf.continuousInv (map_inv f) }",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
+  },
   "Topology.IsOpenEmbedding.baireSpace": {
    "file": "Mathlib/Topology/Baire/Lemmas.lean",
    "module": "Mathlib.Topology.Baire.Lemmas",
@@ -6052,6 +6078,19 @@
    "doc": "A map is a strict map in the sense of Bourbaki if the natural map to its image\nis a quotient map.",
    "statement": "def IsStrictMap : Prop",
    "code": "/-- A map is a strict map in the sense of Bourbaki if the natural map to its image\nis a quotient map. -/\ndef IsStrictMap : Prop :=\n  IsQuotientMap (Set.rangeFactorization f)",
+   "copyright": "2026 Ziyan Wei",
+   "authors": "Ziyan Wei, Anatole Dedecker"
+  },
+  "Topology.IsStrictMap.continuous": {
+   "file": "Mathlib/Topology/Maps/Strict/Basic.lean",
+   "module": "Mathlib.Topology.Maps.Strict.Basic",
+   "line": 84,
+   "end": 86,
+   "start": 83,
+   "kind": "lemma",
+   "doc": "A strict map is continuous, since the range factorization is continuous.",
+   "statement": "lemma IsStrictMap.continuous {f : X → Y} (hf : IsStrictMap f) : Continuous f",
+   "code": "/-- A strict map is continuous, since the range factorization is continuous. -/\nlemma IsStrictMap.continuous {f : X → Y} (hf : IsStrictMap f) : Continuous f := by\n  rw [isStrictMap_iff_isQuotientMap_rangeFactorization] at hf\n  exact continuous_rangeFactorization_iff.mp hf.continuous",
    "copyright": "2026 Ziyan Wei",
    "authors": "Ziyan Wei, Anatole Dedecker"
   },
@@ -7077,6 +7116,19 @@
    "code": "theorem isOpen_singleton_iff_punctured_nhds (x : X) : IsOpen ({x} : Set X) ↔ 𝓝[≠] x = ⊥ := by\n  rw [isOpen_singleton_iff_nhds_eq_pure, nhdsWithin, ← mem_iff_inf_principal_compl,\n      le_antisymm_iff]\n  simp [pure_le_nhds x]",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Jeremy Avigad"
+  },
+  "isTopologicalGroup_induced": {
+   "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
+   "module": "Mathlib.Topology.Algebra.Group.Basic",
+   "line": 284,
+   "end": 288,
+   "start": 283,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem isTopologicalGroup_induced {F : Type*} [Group H] [FunLike F H G] [MonoidHomClass F H G]\n    (f : F) :\n    @IsTopologicalGroup H (induced f ‹_›) _",
+   "code": "@[to_additive]\ntheorem isTopologicalGroup_induced {F : Type*} [Group H] [FunLike F H G] [MonoidHomClass F H G]\n    (f : F) :\n    @IsTopologicalGroup H (induced f ‹_›) _ :=\n  letI := induced f ‹_›\n  Topology.IsInducing.isTopologicalGroup f ⟨rfl⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
   },
   "isUniformGroup_of_commGroup": {
    "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
