@@ -8,7 +8,17 @@ subgroup of a Raikov complete group, unique up to isomorphism, its Raikov
 completion; a Weil completion exists only under a condition on the inversion,
 which fails for the symmetric group of an infinite set. Locally compact groups
 are Weil complete. For metrizable groups the Raikov completion is the
-completion of {prf:ref}`prop-completion`.
+completion of {prf:ref}`prop-completion`, and Weil completeness passes
+to quotients by closed normal subgroups. Continuous $\mathbb{Z}$-bilinear maps
+on products of dense subgroups of abelian groups, with values in a complete
+Hausdorff abelian group, extend to the whole groups. The completion of a
+group whose left and right uniformities coincide, the extension of
+homomorphisms to it, the extension of bilinear maps and the completeness of
+quotients are formalised in Mathlib, in the files
+`Mathlib/Topology/Algebra/GroupCompletion.lean` and
+`Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean` (Patrick Massot
+and Johannes Hölzl) and `Mathlib/Topology/Algebra/Group/Quotient.lean`
+(Johannes Hölzl, Mario Carneiro, Patrick Massot and Yury Kudryashov).
 
 :::{prf:definition} Cauchy nets
 :label: def-cauchy-nets
@@ -61,6 +71,57 @@ subgroup of a Hausdorff group $G$ and $K$ and $G/K$ are Weil complete, so is
 $G$ (Chapter III, §3, Exercise 9 of {cite}`Bourbaki1989`); but a quotient of a
 Weil complete group by a closed normal subgroup need not be Weil complete
 (Chapter III, §3, no. 3 of {cite}`Bourbaki1989`).
+:::
+
+:::{prf:proposition} Quotients of metrizable groups
+:label: prop-metrizable-quotients-complete
+
+Let $G$ be a metrizable topological group and $H$ a closed normal subgroup of
+$G$. Then the quotient group $G/H$ is metrizable, and if $G$ is Weil
+complete, then so is $G/H$
+(Chapter IX, §3, no. 1, Proposition 4 of {cite}`Bourbaki1989b`). Without
+metrizability the second assertion fails: a quotient of a Weil complete group
+by a closed normal subgroup need not be Weil complete
+({prf:ref}`prop-completeness-permanence`).
+:::
+
+:::{prf:proof}
+Let $q\colon G\to G/H$ be the projection. By
+{prf:ref}`thm-birkhoff-kakutani` and {prf:ref}`thm-identity-neighbourhoods`,
+there are symmetric neighbourhoods $V_1\supseteq V_2\supseteq\cdots$ of $e_G$
+that form a basis of neighbourhoods of $e_G$ and satisfy
+$V_{n+1}V_{n+1}\subseteq V_n$ for every $n$. By
+{prf:ref}`prop-quotient-groups`, $G/H$ is a Hausdorff topological
+group, and the sets $W_n=q(V_n)$ form a basis of neighbourhoods of its
+identity, so $G/H$ is metrizable by {prf:ref}`thm-birkhoff-kakutani`. Since
+$q$ is a homomorphism, $W_{n+1}W_{n+1}\subseteq W_n$.
+
+Suppose that $G$ is Weil complete, and let $(\xi_\alpha)_{\alpha\in A}$ be a
+left Cauchy net in $G/H$ ({prf:ref}`def-cauchy-nets`). As $A$ is
+directed, there are $\alpha_1\leq\alpha_2\leq\cdots$ in $A$ with
+$\xi_\alpha^{-1}\xi_\beta\in W_n$ for all $\alpha,\beta\geq\alpha_n$. Put
+$\xi_n=\xi_{\alpha_n}$, so that $\xi_n^{-1}\xi_{n+1}\in W_n$. Choose
+$x_1\in G$ with $q(x_1)=\xi_1$ and, inductively, $v_n\in V_n$ with
+$q(v_n)=\xi_n^{-1}\xi_{n+1}$, and put $x_{n+1}=x_nv_n$; then $q(x_n)=\xi_n$ for
+every $n$. For $2\leq n<m$,
+
+$$
+x_n^{-1}x_m=v_nv_{n+1}\cdots v_{m-1}\in V_nV_{n+1}\cdots V_{m-1}\subseteq V_{n-1},
+$$
+
+because $V_kV_{k+1}\cdots V_{m-1}\subseteq V_kV_k\subseteq V_{k-1}$ by
+descending induction on $k$; and $x_m^{-1}x_n\in V_{n-1}^{-1}=V_{n-1}$. So
+$(x_n)$ is a left Cauchy sequence in $G$, which converges to some $x\in G$
+because $G$ is Weil complete, and $\xi_n=q(x_n)$ converges to $\xi=q(x)$
+because $q$ is continuous. Given $k$, choose $n\geq k+1$ with
+$\xi^{-1}\xi_n\in W_{k+1}$; for $\alpha\geq\alpha_n$ one has
+$\xi_n^{-1}\xi_\alpha\in W_n\subseteq W_{k+1}$, so
+$\xi^{-1}\xi_\alpha\in W_{k+1}W_{k+1}\subseteq W_k$. As the neighbourhoods of
+$\xi$ are the sets $\xi U$ for neighbourhoods $U$ of the identity
+({prf:ref}`thm-identity-neighbourhoods`), the net $(\xi_\alpha)$ converges
+to $\xi$, and $G/H$ is Weil complete. This part of the argument uses only
+that $e_G$ has a countable basis of neighbourhoods, not that $G$ is Hausdorff
+or that $H$ is closed.
 :::
 
 :::{prf:proposition}
@@ -182,6 +243,82 @@ converging pointwise to a map of $X$ onto $X\setminus\{x_1\}$
 (Proposition 7.1.29 of {cite}`AussenhoferDikranjanGiordanoBruno2022`). For
 $X=\mathbb{N}$ this is the Polish group $S_\infty$, which has no compatible
 complete left-invariant metric; see also {prf:ref}`ex-s-infinity`.
+:::
+
+:::{prf:theorem} Extension of bilinear maps
+:label: thm-bilinear-extension
+
+Let $E$, $F$ and $G$ be complete Hausdorff abelian topological groups,
+written additively, let $A$ be a dense subgroup of $E$ and $B$ a dense
+subgroup of $F$, and let $f\colon A\times B\to G$ be a $\mathbb{Z}$-bilinear
+map, that is, $f(x+x',y)=f(x,y)+f(x',y)$ and $f(x,y+y')=f(x,y)+f(x,y')$, which
+is continuous for the topology induced by $E\times F$ on $A\times B$. Then $f$
+extends to a continuous $\mathbb{Z}$-bilinear map $g\colon E\times F\to G$,
+and $g$ is the only continuous map from $E\times F$ to $G$ that extends $f$
+(Chapter III, §6, no. 5, Theorem 1 of {cite}`Bourbaki1989`). The proof below does
+not use that $E$ and $F$ are complete or Hausdorff.
+:::
+
+:::{prf:proof}
+For abelian groups the left, right and two-sided Cauchy nets coincide, and
+$G$ is complete, so every Cauchy net in $G$ converges
+({prf:ref}`def-cauchy-nets` and {prf:ref}`def-raikov-weil-complete`). We
+use {prf:ref}`thm-identity-neighbourhoods` to choose neighbourhoods of $0$.
+
+We first show: *for every neighbourhood $W$ of $0$ in $G$ and every
+$(x_0,y_0)\in E\times F$ there are neighbourhoods $U$ of $x_0$ and $V$ of
+$y_0$ with $f(x',y')-f(x,y)\in W$ for all $x,x'\in U\cap A$ and
+$y,y'\in V\cap B$.* Choose a neighbourhood $W_0$ of $0$ with
+$W_0+W_0+W_0+W_0\subseteq W$. As $f$ is continuous at $(0,0)$ and
+$f(0,0)=0$, there are neighbourhoods $U_0$ of $0$ in $E$ and $V_0$ of $0$ in
+$F$ with $f(a,b)\in W_0$ for $a\in U_0\cap A$ and $b\in V_0\cap B$. Choose
+neighbourhoods $U_3$ and $V_3$ of $0$ with $U_3-U_3\subseteq U_0$ and
+$V_3-V_3\subseteq V_0$, put $U_1=x_0+U_3$ and $V_1=y_0+V_3$, and pick
+$x_1\in U_1\cap A$ and $y_1\in V_1\cap B$, which exist because $A$ and $B$
+are dense. The map $a\mapsto f(a,y_1)$ from $A$ to $G$ is continuous and maps
+$0$ to $0$, so there is a neighbourhood $U'$ of $0$ in $E$ with
+$f(a,y_1)\in W_0$ for $a\in U'\cap A$. Choose a neighbourhood $U''$ of $0$
+with $U''-U''\subseteq U'$ and put $U_2=x_0+U''$: for $x,x'\in U_2\cap A$,
+the difference $x'-x$ lies in $(U''-U'')\cap A\subseteq U'\cap A$, so
+$f(x'-x,y_1)\in W_0$. In the same way, from the continuity of
+$b\mapsto f(x_1,b)$ at $0$, there are a neighbourhood $V'$ of $0$ in $F$ with
+$f(x_1,b)\in W_0$ for $b\in V'\cap B$, a neighbourhood $V''$ of $0$ with
+$V''-V''\subseteq V'$, and $V_2=y_0+V''$, so that $f(x_1,y'-y)\in W_0$ for
+$y,y'\in V_2\cap B$. Let $U=U_1\cap U_2$ and
+$V=V_1\cap V_2$. For $x,x'\in U\cap A$ and $y,y'\in V\cap B$, bilinearity
+gives
+
+$$
+f(x',y')-f(x,y)=f(x'-x,y_1)+f(x'-x,y'-y_1)+f(x_1,y'-y)+f(x-x_1,y'-y).
+$$
+
+The first and third terms lie in $W_0$ by the choice of $U_2$ and $V_2$. The
+differences $x'-x$ and $x-x_1$ lie in $(U_3-U_3)\cap A\subseteq U_0\cap A$, and
+$y'-y_1$ and $y'-y$ lie in $(V_3-V_3)\cap B\subseteq V_0\cap B$, because $A$
+and $B$ are subgroups; so the second and fourth terms lie in $W_0$ too, and
+the sum lies in $W$.
+
+Now let $(x,y)\in E\times F$. Since $A\times B$ is dense in $E\times F$,
+there is a net $(a_i,b_i)$ in $A\times B$ converging to $(x,y)$. By what we
+have shown, $(f(a_i,b_i))$ is a Cauchy net, so it converges. If
+$(a'_j,b'_j)$ is another such net, then for every closed neighbourhood $W$ of
+$0$ the differences $f(a'_j,b'_j)-f(a_i,b_i)$ lie in $W$ for all large $i$ and
+$j$, so the difference of the two limits lies in $W$. The closed
+neighbourhoods of $0$ form a basis of neighbourhoods of $0$, because $G$ is
+regular, and their intersection is $\{0\}$, because $G$ is Hausdorff
+({prf:ref}`prop-separation-axioms`); so the two limits are equal. Let
+$g(x,y)$ be this common limit; taking constant nets shows that $g$ extends
+$f$. To see that $g$ is continuous at $(x_0,y_0)$, let $W$ be a closed
+neighbourhood of $0$ and $U$, $V$ as above, which we may take open. For
+$(x,y)\in U\times V$, nets in $(U\cap A)\times(V\cap B)$ converging to $(x,y)$
+and to $(x_0,y_0)$ show that $g(x,y)-g(x_0,y_0)\in W$.
+
+Two continuous maps into the Hausdorff space $G$ that agree on a dense set
+are equal, since the set where they agree is closed. This gives the
+uniqueness of $g$. It also gives the bilinearity: the continuous maps
+$(x,x',y)\mapsto g(x+x',y)$ and $(x,x',y)\mapsto g(x,y)+g(x',y)$ agree on the
+dense subset $A\times A\times B$ of $E\times E\times F$, and similarly in the
+second variable.
 :::
 
 :::{prf:proposition} Completions of linear topologies
