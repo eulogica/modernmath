@@ -16339,6 +16339,37 @@
     "exists_open_nhds_one_mul_subset"
    ]
   },
+  "MonoidHom.isOpenQuotientMap_iff_isQuotientMap": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "MonoidHom.isOpenQuotientMap_iff_isQuotientMap.{u_2, u_3, u_4} {A : Type u_2} [Group A] [TopologicalSpace A]\n  [ContinuousMul A] {B : Type u_3} [Group B] [TopologicalSpace B] {F : Type u_4} [FunLike F A B] [MonoidHomClass F A B]\n  {φ : F} : IsOpenQuotientMap ⇑φ ↔ Topology.IsQuotientMap ⇑φ",
+   "uses": [
+    "Group",
+    "TopologicalSpace",
+    "ContinuousMul",
+    "MulOne.toMul",
+    "MulOneClass.toMulOne",
+    "Monoid.toMulOneClass",
+    "DivInvMonoid.toMonoid",
+    "Group.toDivInvMonoid",
+    "FunLike",
+    "MonoidHomClass",
+    "Iff",
+    "IsOpenQuotientMap",
+    "DFunLike.coe",
+    "Topology.IsQuotientMap",
+    "IsOpenQuotientMap.isQuotientMap",
+    "MonoidHom.isOpenQuotientMap_of_isQuotientMap"
+   ],
+   "uses_linked": [
+    "MonoidHom.isOpenQuotientMap_of_isQuotientMap",
+    "IsOpenQuotientMap.isQuotientMap"
+   ]
+  },
   "MonoidHom.isOpenQuotientMap_of_isQuotientMap": {
    "axioms": [
     "propext",
@@ -16585,6 +16616,7 @@
    ],
    "uses_linked": [
     "IsTopologicalGroup",
+    "MonoidHom.isOpenQuotientMap_iff_isQuotientMap",
     "MonoidHom.isOpenQuotientMap_of_isQuotientMap",
     "IsOpenQuotientMap.isQuotientMap",
     "Topology.IsStrictMap"
@@ -16622,6 +16654,7 @@
     "MonoidHom.isStrictMap_prodMap_iff",
     "IsTopologicalGroup",
     "MonoidHom.isStrictMap_iff_isOpenQuotientMap_rangeRestrict",
+    "MonoidHom.isOpenQuotientMap_iff_isQuotientMap",
     "MonoidHom.isOpenQuotientMap_of_isQuotientMap",
     "IsOpenQuotientMap.isQuotientMap",
     "Topology.IsStrictMap"
@@ -16706,6 +16739,7 @@
    "uses_linked": [
     "IsTopologicalGroup",
     "MonoidHom.isStrictMap_iff_isOpenQuotientMap_rangeRestrict",
+    "MonoidHom.isOpenQuotientMap_iff_isQuotientMap",
     "MonoidHom.isOpenQuotientMap_of_isQuotientMap",
     "IsOpenQuotientMap.isQuotientMap",
     "Topology.IsStrictMap"
@@ -21673,6 +21707,7 @@
     "IsTopologicalGroup",
     "Subgroup.topologicalClosure",
     "Homeomorph.inv",
+    "Topology.IsInducing.isTopologicalGroup",
     "Subgroup.isClosed_of_isOpen",
     "QuotientGroup.t1Space_iff",
     "QuotientGroup.instContinuousConstSMul",
@@ -21727,6 +21762,7 @@
     "Iff.rfl"
    ],
    "uses_linked": [
+    "Topology.IsInducing.isTopologicalGroup",
     "IsTopologicalGroup",
     "Subgroup.discreteTopology_iff_of_finiteIndex",
     "discreteTopology_iff_isOpen_singleton_one",
@@ -21777,6 +21813,7 @@
     "IsTopologicalGroup",
     "Subgroup.topologicalClosure",
     "Homeomorph.inv",
+    "Topology.IsInducing.isTopologicalGroup",
     "Subgroup.isClosed_of_isOpen",
     "QuotientGroup.t1Space_iff",
     "QuotientGroup.instContinuousConstSMul",
@@ -21855,6 +21892,7 @@
     "IsTopologicalGroup",
     "Subgroup.topologicalClosure",
     "Homeomorph.inv",
+    "Topology.IsInducing.isTopologicalGroup",
     "Subgroup.isClosed_of_isOpen",
     "QuotientGroup.t1Space_iff",
     "QuotientGroup.instContinuousConstSMul",
@@ -22352,6 +22390,7 @@
     "Subgroup.instIsTopologicalGroupSubtypeMem"
    ],
    "uses_linked": [
+    "Topology.IsInducing.isTopologicalGroup",
     "IsTopologicalGroup",
     "Subgroup.quotient_finite_of_isOpen",
     "QuotientGroup.discreteTopology_iff",
@@ -22787,6 +22826,44 @@
     "IsNowhereDense"
    ]
   },
+  "Topology.IsInducing.isTopologicalGroup": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "Topology.IsInducing.isTopologicalGroup.{u_1, u_2, u_5} {G : Type u_1} {H : Type u_2} [TopologicalSpace G] [Group G]\n  [IsTopologicalGroup G] {F : Type u_5} [Group H] [TopologicalSpace H] [FunLike F H G] [MonoidHomClass F H G] (f : F)\n  (hf : Topology.IsInducing ⇑f) : IsTopologicalGroup H",
+   "uses": [
+    "TopologicalSpace",
+    "Group",
+    "IsTopologicalGroup",
+    "FunLike",
+    "MonoidHomClass",
+    "MulOneClass.toMulOne",
+    "Monoid.toMulOneClass",
+    "DivInvMonoid.toMonoid",
+    "Group.toDivInvMonoid",
+    "Topology.IsInducing",
+    "DFunLike.coe",
+    "ContinuousMul",
+    "MulOne.toMul",
+    "Topology.IsInducing.continuousMul",
+    "MonoidHomClass.toMulHomClass",
+    "IsTopologicalGroup.toContinuousMul",
+    "ContinuousInv",
+    "InvOneClass.toInv",
+    "DivInvOneMonoid.toInvOneClass",
+    "DivisionMonoid.toDivInvOneMonoid",
+    "Group.toDivisionMonoid",
+    "Topology.IsInducing.continuousInv",
+    "IsTopologicalGroup.toContinuousInv",
+    "map_inv"
+   ],
+   "uses_linked": [
+    "IsTopologicalGroup"
+   ]
+  },
   "Topology.IsOpenEmbedding.baireSpace": {
    "axioms": [
     "propext",
@@ -22901,6 +22978,37 @@
     "Set.rangeFactorization"
    ],
    "uses_linked": []
+  },
+  "Topology.IsStrictMap.continuous": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "Topology.IsStrictMap.continuous.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [TopologicalSpace X] [TopologicalSpace Y]\n  {f : X → Y} (hf : Topology.IsStrictMap f) : Continuous f",
+   "uses": [
+    "TopologicalSpace",
+    "Topology.IsStrictMap",
+    "Continuous",
+    "Iff.mp",
+    "Set.Elem",
+    "Set.range",
+    "instTopologicalSpaceSubtype",
+    "Membership.mem",
+    "Set",
+    "Set.instMembership",
+    "Set.rangeFactorization",
+    "continuous_rangeFactorization_iff",
+    "Topology.IsQuotientMap.continuous",
+    "Eq.mp",
+    "Topology.IsQuotientMap",
+    "congrArg",
+    "Topology.isStrictMap_iff_isQuotientMap_rangeFactorization"
+   ],
+   "uses_linked": [
+    "Topology.IsStrictMap"
+   ]
   },
   "UniformContinuous": {
    "axioms": [
@@ -26732,6 +26840,34 @@
     "iff_self"
    ],
    "uses_linked": []
+  },
+  "isTopologicalGroup_induced": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "signature": "isTopologicalGroup_induced.{u_1, u_2, u_5} {G : Type u_1} {H : Type u_2} [TopologicalSpace G] [Group G]\n  [IsTopologicalGroup G] {F : Type u_5} [Group H] [FunLike F H G] [MonoidHomClass F H G] (f : F) : IsTopologicalGroup H",
+   "uses": [
+    "TopologicalSpace",
+    "Group",
+    "IsTopologicalGroup",
+    "FunLike",
+    "MonoidHomClass",
+    "MulOneClass.toMulOne",
+    "Monoid.toMulOneClass",
+    "DivInvMonoid.toMonoid",
+    "Group.toDivInvMonoid",
+    "TopologicalSpace.induced",
+    "DFunLike.coe",
+    "Topology.IsInducing.isTopologicalGroup",
+    "rfl"
+   ],
+   "uses_linked": [
+    "Topology.IsInducing.isTopologicalGroup",
+    "IsTopologicalGroup"
+   ]
   },
   "isUniformGroup_of_commGroup": {
    "axioms": [
