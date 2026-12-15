@@ -279,7 +279,14 @@ and $V(I)$ for the monoid of isomorphism classes of its members, a
 submonoid of the monoid $V(R)$ of {prf:ref}`rem-unit-regular-k0`, and
 call $I$ separative when $V(I)$ is a separative monoid, which is the
 condition of {prf:ref}`def-separative-ideal`
-(pp. 111 and 122 of {cite}`AGOP1998`). If $R$ is a unital exchange ring, then
+(pp. 111 and 122 of {cite}`AGOP1998`). If $P=pR^n$ for an idempotent $p\in
+M_n(R)$, acting on columns, then $P\in\mathcal{P}_I$ exactly when $p\in
+M_n(I)$ (Section 1 of {cite}`LupiniSeparativity2026`): as $PI=pI^n$, if the
+entries of $p$ lie in $I$, then every $x\in P$ satisfies $x=px\in I^n$, so
+$x=px\in pI^n$; and if $P=PI$, then the columns of $p$ lie in $P=pI^n\subseteq
+I^n$. If $P=pR^n$ lies in $\mathcal{P}_I$ and $q\in M_m(R)$ is an
+idempotent, every homomorphism $P\to qR^m$ is left multiplication by a
+matrix $a$ with $a=qap$, whose entries therefore lie in $I$. If $R$ is a unital exchange ring, then
 $I$ is separative if and only if every corner ring $eRe$, for an idempotent
 $e\in I$, is separative (Lemma 4.1 of {cite}`AGOP1998`). Chen showed that $I$ is
 separative if and only if, for every idempotent $e\in I$, every von Neumann
@@ -354,7 +361,9 @@ $R$. Let $A,B\in\mathrm{FP}(R)$ and $C\in\mathcal{P}_I$ satisfy $A\oplus
 C\cong B\oplus C$, and suppose that $C\lesssim A^{(m)}$ and $C\lesssim
 B^{(n)}$ for some positive integers $m$ and $n$. Then $A\cong B$. Chen
 proves this for arbitrary right $R$-modules $A$ and $B$, as the implication
-from (1) to (4) of Theorem 2.2 of {cite}`Chen2010`. For $I=R$ the conclusion
+from (1) to (4) of Theorem 2.2 of {cite}`Chen2010`; in terms of the monoids
+$V(R)$ and $V(I)$ of {prf:ref}`rem-separative-ideal`, it is a case of
+Lemma 4.4 of {cite}`AGOP1998`. For $I=R$ the conclusion
 holds for every separative ring, exchange or not
 (Lemma 2.1 of {cite}`AGOP1998`; Lemma 1.3 of {cite}`AGOR2000`).
 :::
@@ -371,15 +380,14 @@ there are modules $P,X,Y,D\in\mathrm{FP}(R)$ with
 $$
 A\cong P\oplus X,\qquad B\cong P\oplus Y,\qquad C\cong X\oplus D\cong
 Y\oplus D,
-\tag{$\ast$}
 $$
 
-and then $X,Y,D\in\mathcal{P}_I$. We change $P,X,Y,D$, keeping ($\ast$)
+and then $X,Y,D\in\mathcal{P}_I$. We change $P,X,Y,D$, keeping these relations
 and keeping $X,Y,D$ in $\mathcal{P}_I$, until $D\lesssim X$ and $D\lesssim
 Y$. Since $D\lesssim C\lesssim A\cong P\oplus X$,
 {prf:ref}`lem-exchange-refinement` gives $D\cong U\oplus D_0$ with
 $U\lesssim P$ and $D_0\lesssim X$; write $P\cong U\oplus P_0$. Replacing
-$P,X,Y,D$ by $P_0$, $X\oplus U$, $Y\oplus U$ and $D_0$ keeps ($\ast$),
+$P,X,Y,D$ by $P_0$, $X\oplus U$, $Y\oplus U$ and $D_0$ keeps the relations,
 keeps $X,Y,D$ in $\mathcal{P}_I$, as $U\lesssim D$, and gives $D\lesssim
 X$. Since $D\lesssim C\lesssim B\cong P\oplus Y$, the same step with the
 roles of $X$ and $Y$ exchanged gives $D\lesssim Y$; it replaces $D$ by a
@@ -469,7 +477,11 @@ $$
 
 where $h\colon Y\to X$ and $k\colon X\to Y$ are homomorphisms, the
 *parameters* of the shear; its inverse is the shear with parameter
-$-h$, respectively $-k$ (Section 3 of {cite}`LupiniSeparativity2026`). When the
+$-h$, respectively $-k$ (Section 3 of {cite}`LupiniSeparativity2026`). If
+$\alpha\colon X\to X'$ and $\beta\colon Y\to Y'$ are isomorphisms, then
+$\mathrm{diag}(\alpha,\beta)\,s\,\mathrm{diag}(\alpha,\beta)^{-1}$ is the
+shear of $X'\oplus Y'$ with parameter $\alpha h\beta^{-1}$, respectively
+$\beta k\alpha^{-1}$, as one checks on elements. When the
 endomorphisms of $P\oplus P$ are written as $2\times2$ matrices over
 $\mathrm{End}_R(P)$, the shears of $P\oplus P$ are the elementary
 matrices, the transvections $1+re_{ij}$ with $i\neq j$
@@ -492,6 +504,9 @@ $(u',v')=(u,v)\sigma$ satisfies the following.
 1. $P=u'(X)\oplus v'(Y)$, and $u'\colon X\to u'(X)$ and $v'\colon
    Y\to v'(Y)$ are split epimorphisms.
 1. $P\lesssim v'(Y)^{(m)}$ for some positive integer $m$.
+
+Compare the reduction of right unimodular rows over an exchange ring by
+elementary column operations (Lemma 2.4 of {cite}`AGOR2000`).
 :::
 
 :::{prf:proof}
@@ -659,7 +674,7 @@ isomorphism.
 
 *Removing $\Delta$.* We have found products of shears $\rho$ of
 $P\oplus Q$ and $\sigma_1,\sigma_2$ of $P\oplus P$ with $\rho
-F\sigma_1\Delta\sigma_2=\mathrm{diag}(\mathrm{id}_P,d')$. Conjugation by
+F\sigma_1\Delta\sigma_2=\mathrm{diag}(\mathrm{id}_P,d')$. By {prf:ref}`def-shear`, conjugation by
 $\Delta$ takes the shear with parameter $h$ in the first form to the shear
 with parameter $hw^{-1}$, and the shear with parameter $k$ in the second
 form to the shear with parameter $wk$; so
@@ -763,9 +778,10 @@ products of shears $\bar\sigma$ and $\bar\rho$ of
 $\overline{A}\oplus\overline{A}$ such that
 $\bar\rho\,\Theta\overline{F}\bar\sigma$ is diagonal. For a shear $T$ of
 $\overline{A}\oplus\overline{A}$, the automorphism $\Theta^{-1}T\Theta$ of
-$\overline{A}\oplus\overline{B}$ is a shear: the parameter $h$ in the first
-form becomes $h\theta$, and the parameter $k$ in the second form becomes
-$\theta^{-1}k$. Hence $\bar\rho'=\Theta^{-1}\bar\rho\Theta$ is a finite
+$\overline{A}\oplus\overline{B}$ is a shear by {prf:ref}`def-shear`,
+since $\Theta^{-1}=\mathrm{diag}(\mathrm{id}_{\overline{A}},\theta^{-1})$:
+the parameter $h$ in the first form becomes $h\theta$, and the parameter $k$
+in the second form becomes $\theta^{-1}k$. Hence $\bar\rho'=\Theta^{-1}\bar\rho\Theta$ is a finite
 product of shears of $\overline{A}\oplus\overline{B}$, and
 $\bar\rho'\overline{F}\bar\sigma=\Theta^{-1}(\bar\rho\,\Theta\overline{F}
 \bar\sigma)$ is diagonal.
