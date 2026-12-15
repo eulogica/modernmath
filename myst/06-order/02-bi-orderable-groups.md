@@ -572,8 +572,8 @@ $j\in\mathbb{Z}$, with cells $D_j=(x_j,x_{j+1})$
 Let $F$ be an ordered subfield of $\mathbb{R}$ and let $f\in C_F$ be a
 right-moving one-bump map with support $(a,b)$.
 
-1. Every correction $c_h$ lies in $C_F((a,b))$; the set $\mathcal{K}_f$
-   contains $1$ and $f^{-1}\mathcal{K}_ff=\mathcal{K}_f$.
+1. Every correction $c_h$ lies in $C_F((a,b))$. The set $\mathcal{K}_f$
+   contains $1$, and $f^{-1}\mathcal{K}_ff$ equals $\mathcal{K}_f$.
 2. $f^{-m}\Gamma_m(f)=\mathcal{K}_f^m$ for every $m\geq1$, and
    $\mathcal{K}_{f^L}\subseteq\mathcal{K}_f^L$ for every $L\geq1$.
 3. If $h,k\in C_F$ are the identity outside a compact subset of a finite
