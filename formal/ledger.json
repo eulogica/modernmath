@@ -948,6 +948,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Continuous.generalLinearGroup_map",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/Matrix.lean",
+  "kind": "lemma",
+  "line": 42,
+  "labels": [
+   "prop:general-linear-groups"
+  ],
+  "sha256": "350695c47dac672992d9c380ce775eb422a4a95fc847a35ce9933edbce31ccad",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Continuous.measurableEmbedding",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
@@ -957,6 +970,32 @@
    "thm:lusin-souslin"
   ],
   "sha256": "ab0a8127b6a8d5588bf51c04417a3681cdba0842c8ab409a0e0ab1e0bc799fdc",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Continuous.specialLinearGroup_map",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/Matrix.lean",
+  "kind": "lemma",
+  "line": 96,
+  "labels": [
+   "prop:special-linear-groups"
+  ],
+  "sha256": "3fa677757ce6abd3c5027f43b6ec122bd047aa69b05dc2128eeb6f41c97f35cc",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousConstSMul.secondCountableTopology",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/ConstMulAction.lean",
+  "kind": "theorem",
+  "line": 658,
+  "labels": [
+   "prop:properly-discontinuous-quotient"
+  ],
+  "sha256": "e657d233404585cf3c27a65a46f3b1436a0d35d91dd80275826b82405fcec546",
   "group": 2,
   "review": "Mathlib"
  },
@@ -996,6 +1035,19 @@
    "def:topological-group"
   ],
   "sha256": "c5b39af1993f00ce1019b3453a833a58acd6b38ca37aeaa44a656d80d61adcbe",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMulEquiv.piUnits",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/Units.lean",
+  "kind": "def",
+  "line": 41,
+  "labels": [
+   "prop:units-products"
+  ],
+  "sha256": "eebf54b232cbd5250a0eecdedcd84ac1902ecc1c3065c10c887b7f56d9fd8df5",
   "group": 2,
   "review": "Mathlib"
  },
@@ -3069,6 +3121,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsCoveringMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Covering/Basic.lean",
+  "kind": "def",
+  "line": 290,
+  "labels": [
+   "def:covering-map"
+  ],
+  "sha256": "1e3aa558a704e8bc13a5e82c4ed2c17c429d6c36fc99f90a2b24325f903a70a6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsDenseInducing.extend_Z_bilin",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean",
@@ -3771,6 +3836,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsOpenQuotientMap.weaklyLocallyCompactSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/LocallyCompact.lean",
+  "kind": "theorem",
+  "line": 53,
+  "labels": [
+   "prop:properly-discontinuous-quotient"
+  ],
+  "sha256": "2b6d74134479d54cc599a4b1c140b1271d8c46e22869586641d5733bc9cbba84",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsOpenUnits",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/IsOpenUnits.lean",
+  "kind": "class",
+  "line": 41,
+  "labels": [
+   "def:gelfand-ring"
+  ],
+  "sha256": "b945f4b6e3fe297d1cf3e452a357c4be6de0fa7447fd4899735da3de1557b6ca",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsOpenUnits.of_isAdic",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/IsOpenUnits.lean",
+  "kind": "lemma",
+  "line": 65,
+  "labels": [
+   "prop:adic-open-units"
+  ],
+  "sha256": "12b67e001a510c5b70afacd549102df8d586081e36179f62caa4029598f5ce25",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsPreconnected.preperfect_of_nontrivial",
   "source": "mathlib",
   "file": "Mathlib/Topology/Perfect.lean",
@@ -3780,6 +3884,33 @@
    "prop:perfect-space"
   ],
   "sha256": "374f345798b042549adc23e05ecfbd184d6c082d88fcb07ba13ece38690acfce",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsProperMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
+  "kind": "structure",
+  "line": 77,
+  "labels": [
+   "def:proper-action"
+  ],
+  "sha256": "6fc7dc2d9fa1451dd7ba69212cc34ac2d8e23bb3de8f2f0912d2636456da77f5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsQuotientCoveringMap.isCoveringMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Covering/Quotient.lean",
+  "kind": "lemma",
+  "line": 226,
+  "labels": [
+   "prop:discrete-subgroup-covering",
+   "thm:properly-discontinuous-covering"
+  ],
+  "sha256": "8b4980d54337f9ed9fc5842c92ce9568960203c46da8fca25fcdb87052842296",
   "group": 2,
   "review": "Mathlib"
  },
@@ -4161,6 +4292,97 @@
    "def:locally-compact-group"
   ],
   "sha256": "688bb199af107acbbb79fd57cc67da68726c9a52005e38fbd50b4a0bacc3307a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.GeneralLinearGroup",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/Defs.lean",
+  "kind": "abbrev",
+  "line": 43,
+  "labels": [
+   "def:matrix-groups"
+  ],
+  "sha256": "46b57908b68d801934bce132c9894970b356b4715735a20dc9acf0222f9b14b2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.GeneralLinearGroup.continuous_det",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/Matrix.lean",
+  "kind": "lemma",
+  "line": 61,
+  "labels": [
+   "prop:general-linear-groups"
+  ],
+  "sha256": "3a25b72769c068ad665fc8196df92f6843878e6b4010973dca1ff91adaf06dbc",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.SpecialLinearGroup",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/SpecialLinearGroup.lean",
+  "kind": "def",
+  "line": 71,
+  "labels": [
+   "def:matrix-groups"
+  ],
+  "sha256": "2c0f13aede9638adb160bc257adc791e63941ee5e244964ae64c027a412cf8a0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.SpecialLinearGroup.isClosedEmbedding_toGL",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/Matrix.lean",
+  "kind": "lemma",
+  "line": 165,
+  "labels": [
+   "prop:special-linear-groups"
+  ],
+  "sha256": "c570fc388857e022b1f29ea53b7b4473abf961b83184a129ad0d826d56f0394f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.SpecialLinearGroup.isClosedEmbedding_val",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/Matrix.lean",
+  "kind": "lemma",
+  "line": 118,
+  "labels": [
+   "prop:special-linear-groups"
+  ],
+  "sha256": "9188f6552cabd8df71ec028100553875387cf14b2677ef752849829e4abb1721",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.SpecialLinearGroup.isEmbedding_toGL",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/Matrix.lean",
+  "kind": "lemma",
+  "line": 155,
+  "labels": [
+   "prop:special-linear-groups"
+  ],
+  "sha256": "6257e99b3c466ef6387b557ee0f82f433363de99eada2fd6957c737729a25276",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.SpecialLinearGroup.isTopologicalGroup",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/Matrix.lean",
+  "kind": "instance",
+  "line": 129,
+  "labels": [
+   "prop:special-linear-groups"
+  ],
+  "sha256": "16733b49435679c22135efcbde197a299b8a0b53f61069791681007cb4b5dcf9",
   "group": 2,
   "review": "Mathlib"
  },
@@ -5141,6 +5363,19 @@
    "prop:minimal-action"
   ],
   "sha256": "cc93baa5d0d6404ca9a299863bd94cad59a7ea172e2101edcce944a58ddf469b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.isOpenQuotientMap_quotientMk",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/ConstMulAction.lean",
+  "kind": "theorem",
+  "line": 615,
+  "labels": [
+   "prop:properly-discontinuous-quotient"
+  ],
+  "sha256": "4995bf2731e35032071484674a883762974533389bd204b2f9879cff50712f1c",
   "group": 2,
   "review": "Mathlib"
  },
@@ -6159,6 +6394,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ProfiniteGrp.closedSubgroup_eq_sInf_open",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/ClopenNhdofOne.lean",
+  "kind": "theorem",
+  "line": 68,
+  "labels": [
+   "prop:profinite-closed-intersection"
+  ],
+  "sha256": "7262964b588223a668d4e644c87642b993c1b56a94f854058077762e36821c93",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ProfiniteGrp.exist_openNormalSubgroup_sub_open_nhds_of_one",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/ClopenNhdofOne.lean",
@@ -6168,6 +6416,58 @@
    "thm:van-dantzig"
   ],
   "sha256": "1d19790daedb228afc366534efc9119bcb31e7af6984984c2962f66b7436350f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProperSMul",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/ProperAction/Basic.lean",
+  "kind": "class",
+  "line": 55,
+  "labels": [
+   "def:proper-action"
+  ],
+  "sha256": "a221c5064dde4c7e62092ebeb065944a8b9e69b050e11ae9ef7891ca3c0a3923",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProperlyDiscontinuousSMul",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/ConstMulAction.lean",
+  "kind": "class",
+  "line": 533,
+  "labels": [
+   "def:properly-discontinuous-action"
+  ],
+  "sha256": "d77541647e055792329d1b5aee11800b140d23d6e530884751507fc7c95a5ae4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProperlyDiscontinuousSMul.exists_nhds_disjoint_image",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/ConstMulAction.lean",
+  "kind": "lemma",
+  "line": 585,
+  "labels": [
+   "prop:properly-discontinuous-stabilisers"
+  ],
+  "sha256": "d394db172793dadd75fb38be5d8130fc8458fefca3ccc71fd2800ce97d902759",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProperlyDiscontinuousSMul.finite_stabilizer",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/ConstMulAction.lean",
+  "kind": "lemma",
+  "line": 600,
+  "labels": [
+   "prop:properly-discontinuous-stabilisers"
+  ],
+  "sha256": "3a8770d6accffc6c5e178e5a034ce210a8ac54a506a893ab405ce1f82e25a271",
   "group": 2,
   "review": "Mathlib"
  },
@@ -6458,6 +6758,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Subgroup.Commensurable.discreteTopology_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/IsUniformGroup/DiscreteSubgroup.lean",
+  "kind": "lemma",
+  "line": 77,
+  "labels": [
+   "cor:commensurable-discrete"
+  ],
+  "sha256": "577d9248e11959fe048410fb8b891b96bdca0e952947f1289e48b0b6c1550587",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.Commensurable.properlyDiscontinuousSMul_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/DiscontinuousSubgroup.lean",
+  "kind": "lemma",
+  "line": 85,
+  "labels": [
+   "prop:properly-discontinuous-subgroups"
+  ],
+  "sha256": "4da50bb39516bb1dcb33c738f163519eae030790e44df7f1ad2ef818fefa3ccf",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.IsArithmetic.properlyDiscontinuous",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/ModularForms/ProperlyDiscontinuous.lean",
+  "kind": "instance",
+  "line": 35,
+  "labels": [
+   "prop:discrete-subgroups-half-plane"
+  ],
+  "sha256": "ebf6eb1ef4ab06622a0a0df9abd27028d349dd156912c10ef1356f47e02b3b09",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Subgroup.connectedComponentOfOne",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Subgroup.lean",
@@ -6588,6 +6927,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Subgroup.isQuotientCoveringMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Covering/Quotient.lean",
+  "kind": "lemma",
+  "line": 328,
+  "labels": [
+   "prop:discrete-subgroup-covering"
+  ],
+  "sha256": "b0a34fdb29160c161cafc217accea44c34ab6cc469845abd1f6dacb490616073",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Subgroup.is_normal_topologicalClosure",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Subgroup.lean",
@@ -6640,6 +6992,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Subgroup.properlyDiscontinuousSMul_iff_of_isFiniteRelIndex",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/DiscontinuousSubgroup.lean",
+  "kind": "lemma",
+  "line": 78,
+  "labels": [
+   "prop:properly-discontinuous-subgroups"
+  ],
+  "sha256": "06ffc5b4e302ba3fe90aadc5d0b2dd61cc13a3ca03b8f5ce6e5f6e76e54de1d2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.properlyDiscontinuousSMul_of_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/DiscontinuousSubgroup.lean",
+  "kind": "lemma",
+  "line": 37,
+  "labels": [
+   "prop:properly-discontinuous-subgroups"
+  ],
+  "sha256": "8a51716dd780e14a8c6291c86ffc36170a1b4eafc958d1786f1ef92fa5c64714",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.properlyDiscontinuousSMul_of_tendsto_cofinite",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/Subgroup.lean",
+  "kind": "theorem",
+  "line": 155,
+  "labels": [
+   "prop:discrete-subgroup-translations"
+  ],
+  "sha256": "c3d00998e5aad8d896d335a539af98b92885fc8bba8167328afd500d832ce2ee",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.properlyDiscontinuousSMul_opposite_of_tendsto_cofinite",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/Subgroup.lean",
+  "kind": "theorem",
+  "line": 178,
+  "labels": [
+   "prop:discrete-subgroup-translations"
+  ],
+  "sha256": "34d9e2b28883587dca45357d4fc43b15d263391f215650e87522e6be0a20a625",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Subgroup.quotient_finite_of_isOpen",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/OpenSubgroup.lean",
@@ -6666,6 +7070,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Subgroup.tendsto_coe_cofinite_of_isDiscrete",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/OpenSubgroup.lean",
+  "kind": "lemma",
+  "line": 388,
+  "labels": [
+   "prop:discrete-subgroup-translations"
+  ],
+  "sha256": "b50e68e93b7fdf23ea67202c4368e43e60cfaacde194116c16a167ff4afcf55e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Subgroup.topologicalClosure",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Subgroup.lean",
@@ -6688,6 +7105,163 @@
    "thm:nakayama"
   ],
   "sha256": "8fd36633c41babce76f0a594de20644a06d277dc929147e6ee9924f4e8437bad",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submonoid.isOpen_units",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/Units.lean",
+  "kind": "lemma",
+  "line": 33,
+  "labels": [
+   "prop:units-products"
+  ],
+  "sha256": "aad6a4792f34ec5cf72b1bfad86546e1b86351bb9064635d674e81ed1bf64b04",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submonoid.units_isCompact",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/Units.lean",
+  "kind": "lemma",
+  "line": 143,
+  "labels": [
+   "prop:units-closed-embedding",
+   "prop:units-products"
+  ],
+  "sha256": "9193cd11ec15f38020cb98f963cec24ae075c43f62ce04a8f2b122b84605a617",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalAbelianization",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/TopologicalAbelianization.lean",
+  "kind": "abbrev",
+  "line": 44,
+  "labels": [
+   "def:topological-abelianisation"
+  ],
+  "sha256": "0c514229d14b7cccbb767a3bde94906d032c79ce2d9aeb6033a5461bb6ac3ea3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalAbelianization.commGroup",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/TopologicalAbelianization.lean",
+  "kind": "instance",
+  "line": 50,
+  "labels": [
+   "def:topological-abelianisation"
+  ],
+  "sha256": "34a3c0df44a4abd77c1b95c30b0024d9f7f57c1c751e6cfc0a8abcc769cbb3e7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalAddGroup.IsSES",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/Extension.lean",
+  "kind": "structure",
+  "line": 38,
+  "labels": [
+   "def:short-exact-sequence-topological-groups"
+  ],
+  "sha256": "bee88e9118df2ce80a2ed83d49355c88440114eb148eeb195f9e3068a950ffd3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalGroup.IsSES",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/Extension.lean",
+  "kind": "structure",
+  "line": 31,
+  "labels": [
+   "def:short-exact-sequence-topological-groups"
+  ],
+  "sha256": "ac2f47dd7f7f01af4209dafaf8eeba9058ebfc2ca43c064bece0d10dc9d3fd2c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalGroup.IsSES.inducedMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Haar/Extension.lean",
+  "kind": "def",
+  "line": 186,
+  "labels": [
+   "prop:haar-integral-extension"
+  ],
+  "sha256": "cf93381618c6b120894f3496cb9bbfc6ea5bd663754c8e1472346ce5e4c4643f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalGroup.IsSES.integral_inducedMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Haar/Extension.lean",
+  "kind": "theorem",
+  "line": 194,
+  "labels": [
+   "prop:haar-integral-extension"
+  ],
+  "sha256": "c0035551372782d6a0071369830555d5e54e85bb939bc8db058263ce366c1588",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalGroup.IsSES.isHaarMeasure_inducedMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Haar/Extension.lean",
+  "kind": "instance",
+  "line": 199,
+  "labels": [
+   "prop:haar-integral-extension"
+  ],
+  "sha256": "be5be8aabddfeb03b4d93e3fe975a11372204d7c0c5f23455c5022759623edb2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalGroup.IsSES.ofClosedSubgroup",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/Extension.lean",
+  "kind": "theorem",
+  "line": 51,
+  "labels": [
+   "prop:closed-normal-subgroup-extension"
+  ],
+  "sha256": "4ffc176ac7f2f0d04563d04a3bb529cf0f94f25c5b74ee525d40cd37d2d1afc4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalGroup.IsSES.pushforward",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Haar/Extension.lean",
+  "kind": "def",
+  "line": 82,
+  "labels": [
+   "prop:haar-integral-extension"
+  ],
+  "sha256": "ec272298a2d8f988ec45bdac2fdeb05e392d27f1c5da75cb378ad385d2e8f792",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalGroup.IsSES.pushforward_apply_apply",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Haar/Extension.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "prop:haar-integral-extension"
+  ],
+  "sha256": "9a496109df07ccb907771704c3a3a47d463944347d28212f66de64ca9e0d1d6b",
   "group": 2,
   "review": "Mathlib"
  },
@@ -6757,6 +7331,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Topology.IsClosedEmbedding.generalLinearGroup_map",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/Matrix.lean",
+  "kind": "lemma",
+  "line": 56,
+  "labels": [
+   "prop:general-linear-groups"
+  ],
+  "sha256": "c4e51943f71fa538a7e97ddddd1f5af37282c00d08b0bf7ed873f867a68c3781",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Topology.IsClosedEmbedding.polishSpace",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Polish.lean",
@@ -6766,6 +7353,85 @@
    "prop:polish-operations"
   ],
   "sha256": "2f80d4e2e8aaa15320e479df8df27fc760605b8924880a0ec31f8e64160fd162",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsClosedEmbedding.specialLinearGroup_map",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/Matrix.lean",
+  "kind": "lemma",
+  "line": 122,
+  "labels": [
+   "prop:special-linear-groups"
+  ],
+  "sha256": "194f28f13f707093084a1aca6f4a51424d63047e8116302a99f0f5532698bf3c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsClosedEmbedding.units_map",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/Units.lean",
+  "kind": "lemma",
+  "line": 124,
+  "labels": [
+   "prop:units-closed-embedding"
+  ],
+  "sha256": "9f4bc7e72aa55b8032e1c255520117d9292ed7e667c91db639ad9ff830ef629c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsClosedEmbedding.weaklyLocallyCompactSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/LocallyCompact.lean",
+  "kind": "theorem",
+  "line": 43,
+  "labels": [
+   "prop:units-closed-embedding"
+  ],
+  "sha256": "0860621c765ba62e2e5d60460696aed1c33d4abf2c23fb510195c06f04c5f0f5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsEmbedding.generalLinearGroup_map",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/Matrix.lean",
+  "kind": "lemma",
+  "line": 50,
+  "labels": [
+   "prop:general-linear-groups"
+  ],
+  "sha256": "e7d9679a482669c27fbceaaa2fb6908418e6bcfb04e65945a34a564700db77bb",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsEmbedding.specialLinearGroup_map",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/Matrix.lean",
+  "kind": "lemma",
+  "line": 106,
+  "labels": [
+   "prop:special-linear-groups"
+  ],
+  "sha256": "b5788d0cce659f338864bf3814a1d8faabd08ee2108b75a987fc5a3e10efb4ad",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsEmbedding.units_map",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Constructions.lean",
+  "kind": "lemma",
+  "line": 192,
+  "labels": [
+   "prop:unit-topology-maps",
+   "prop:units-products"
+  ],
+  "sha256": "c5174a755703d4bd2f6f96eb290e8868f6d611b3d3ec9f7dec0721b074eef314",
   "group": 2,
   "review": "Mathlib"
  },
@@ -6991,6 +7657,215 @@
    "thm:groups-completely-regular"
   ],
   "sha256": "8663d8a5b9bfbbeb37eea28ee2a17c96060bc2625286e7925960383f57c491db",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Units.continuous_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Constructions.lean",
+  "kind": "theorem",
+  "line": 158,
+  "labels": [
+   "prop:unit-topology-maps"
+  ],
+  "sha256": "6da71294e8ce7733750c3ec3d10f92b04bb69887377b4986f08828f18e4d15b7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Units.continuous_map",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Constructions.lean",
+  "kind": "lemma",
+  "line": 169,
+  "labels": [
+   "prop:unit-topology-maps"
+  ],
+  "sha256": "c49ccf7a8cf7142851d2153da4db63f9a7328d04896cce69754f2cd891d30ca5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Units.continuous_val",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Constructions.lean",
+  "kind": "theorem",
+  "line": 154,
+  "labels": [
+   "prop:units-topological-group"
+  ],
+  "sha256": "54a0f2ea415756f36f4a0c08202464e3d42e8568f2c03d34c9b338ee66503d45",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Units.instDiscreteTopology",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Constructions.lean",
+  "kind": "instance",
+  "line": 118,
+  "labels": [
+   "prop:units-topological-group"
+  ],
+  "sha256": "aecd2bfc8076a119c761d6e30b92d23e209beb7137a37129dce6f9870e14c7ee",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Units.instT2Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Constructions.lean",
+  "kind": "instance",
+  "line": 115,
+  "labels": [
+   "prop:units-topological-group"
+  ],
+  "sha256": "655c74dfa7d17cc61b1ad5bb331f771783de3a99d30344a06e325b233ad6c331",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Units.instTopologicalSpaceUnits",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Constructions.lean",
+  "kind": "instance",
+  "line": 104,
+  "labels": [
+   "def:unit-topology"
+  ],
+  "sha256": "62049b4b2705df0b266f800212678122316a00bb1c84a1af221ca24df2bca3ad",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Units.isClosedEmbedding_embedProduct",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/Units.lean",
+  "kind": "theorem",
+  "line": 116,
+  "labels": [
+   "prop:units-closed-embedding"
+  ],
+  "sha256": "f7965232ae71fa290e184d6d67d66dd24e4c3309e95c80ebd11ce38760de9183",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Units.isEmbedding_embedProduct",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Constructions.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "def:unit-topology"
+  ],
+  "sha256": "be780e042afd9865eece2e686e7771cd6450704138e6024f8362bac7f2786634",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Units.isEmbedding_val",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/Units.lean",
+  "kind": "theorem",
+  "line": 90,
+  "labels": [
+   "prop:unit-topology-induced"
+  ],
+  "sha256": "bebb3a670baeae11e66d8f323693e420e30c5f1f6933a81f6a77d918fb5d290e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Units.isEmbedding_val_mk'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Constructions.lean",
+  "kind": "lemma",
+  "line": 131,
+  "labels": [
+   "prop:unit-topology-induced"
+  ],
+  "sha256": "4bcf2b4d74c4db64bd491bf76152c088a204f04e4ac3f88256e0e860c30a8782",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Units.isEmbedding_val₀",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/GroupWithZero.lean",
+  "kind": "theorem",
+  "line": 139,
+  "labels": [
+   "prop:gelfand-ring-examples",
+   "prop:unit-topology-induced"
+  ],
+  "sha256": "9b7b231fce96b24332474da37e82fb3fa925cfc169e82e733de01bb2c26f46b0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Units.isOpenEmbedding_val",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Ring/Units.lean",
+  "kind": "theorem",
+  "line": 200,
+  "labels": [
+   "prop:gelfand-ring-examples"
+  ],
+  "sha256": "8e8ef0d7a0e57fe01fb3de059c6a5429a1517b8402457d61aa9cb66d2f41b197",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Units.range_embedProduct",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/Units.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "prop:units-closed-embedding"
+  ],
+  "sha256": "8bb80c3a56380ae97ff4df72962701378304940b6ef3f5b89aa272d29860cfd7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Units.topology_eq_inf",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Constructions.lean",
+  "kind": "lemma",
+  "line": 121,
+  "labels": [
+   "prop:unit-topology-maps"
+  ],
+  "sha256": "162db2097d840e4e9f6c356d6f57a38007792083a1d8908377b3dc66136f7d73",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UpperHalfPlane.instContinuousSMulSL2R",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/UpperHalfPlane/ProperAction.lean",
+  "kind": "instance",
+  "line": 45,
+  "labels": [
+   "prop:discrete-subgroups-half-plane"
+  ],
+  "sha256": "205d461a1616f5808fa7332dfcff6e9ab17808f390cd464b846dc036baf6cddf",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UpperHalfPlane.instProperlyDiscontinuousSL2RSubgroup",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/UpperHalfPlane/ProperAction.lean",
+  "kind": "instance",
+  "line": 128,
+  "labels": [
+   "prop:discrete-subgroups-half-plane"
+  ],
+  "sha256": "98ad24ce60a79c8abb55589b070731ffbd39d0111582c272179a84ae06b0b8d3",
   "group": 2,
   "review": "Mathlib"
  },
@@ -7660,6 +8535,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "instNormalCommutatorClosure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/TopologicalAbelianization.lean",
+  "kind": "instance",
+  "line": 39,
+  "labels": [
+   "def:topological-abelianisation"
+  ],
+  "sha256": "8449fe8c23b1150e5aaf2fafa92afdc185e39bd1c510cc4598cf70ab4b0235f3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "instT3Space",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/Regular.lean",
@@ -7943,6 +8831,32 @@
    "def:accumulation-point"
   ],
   "sha256": "ed7f015dfd2a3b36f356f16d06241605c7acc528f2eeb29fa3518cfdc9d045dd",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isProperMap_iff_universally_closed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Proper/UniversallyClosed.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "def:proper-action"
+  ],
+  "sha256": "40329fd65373acd582ce72828d8dc4957c441588722aa41097c95dfe4cf0a4e1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isQuotientCoveringMap_quotientMk_of_properlyDiscontinuousSMul",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Covering/Quotient.lean",
+  "kind": "lemma",
+  "line": 287,
+  "labels": [
+   "thm:properly-discontinuous-covering"
+  ],
+  "sha256": "79aaf933278ee60c6e8ff09e3f95af28ddfca395ab2865ad22f7d8fb47c94490",
   "group": 2,
   "review": "Mathlib"
  },
@@ -8260,6 +9174,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "properlyDiscontinuousSL2ZRange",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/ModularForms/ProperlyDiscontinuous.lean",
+  "kind": "instance",
+  "line": 26,
+  "labels": [
+   "prop:discrete-subgroups-half-plane"
+  ],
+  "sha256": "f72e829683a76accfb4f1da790ba56645be88b3911566d8441ebe2153f5a40ec",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "properlyDiscontinuousSMul_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/ConstMulAction.lean",
+  "kind": "lemma",
+  "line": 555,
+  "labels": [
+   "def:properly-discontinuous-action"
+  ],
+  "sha256": "b1e42abcb94bbefc71e2f48b81080bd297687d6423a3ddeacb91a3b1be31908b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "properlyDiscontinuousSMul_iff_properSMul",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/ProperAction/CompactlyGenerated.lean",
+  "kind": "theorem",
+  "line": 95,
+  "labels": [
+   "prop:properly-discontinuous-proper"
+  ],
+  "sha256": "f57b6542d43584387c7472b3e4390461ed195f3df7dbd31b9333fd413b55d956",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "quarter_mem_cantorSet",
   "source": "mathlib",
   "file": "Mathlib/Topology/Instances/CantorSet.lean",
@@ -8334,6 +9287,19 @@
    "prop:invariant-under-power-preimage"
   ],
   "sha256": "47b66ad44f7eb39ad307a8d99f3b31365bfdea78a5aa830eb555cd8a8554ab34",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "t2Space_of_properlyDiscontinuousSMul_of_t2Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/ConstMulAction.lean",
+  "kind": "instance",
+  "line": 622,
+  "labels": [
+   "prop:properly-discontinuous-quotient"
+  ],
+  "sha256": "604eb22d970c9e0720f019fe59fde76cce4fa322a7b984153f8b44a0686328ba",
   "group": 2,
   "review": "Mathlib"
  },

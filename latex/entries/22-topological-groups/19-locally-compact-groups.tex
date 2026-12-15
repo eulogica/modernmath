@@ -9,7 +9,9 @@ with compact support. A single compact set with non-empty interior already
 makes a topological group locally compact, in the sense that every
 neighbourhood of every point contains a compact neighbourhood; and if $A$
 and $B$ are Borel sets such that $A$ and $B^{-1}$ have positive and finite
-left Haar measure, then $AB$ has non-empty interior. The second
+left Haar measure, then $AB$ has non-empty interior. In a short exact sequence
+of locally compact groups, the Haar integral of the middle group is obtained by
+integrating over the subgroup and then over the quotient. The second
 countable ones are the locally compact Polish groups of
 Section~\ref{sec:locally-compact}.
 
@@ -183,6 +185,42 @@ proof in the general case, and prove the abelian case
 locally compact Polish groups, see also Theorem~\ref{thm:haar}.
 \end{theorem}
 
+\begin{proposition}[Haar integral of an extension]\label{prop:haar-integral-extension}
+\uses{thm:haar-integral, def:short-exact-sequence-topological-groups, prop:short-exact-sequence-quotient}
+Let $1\to A\xrightarrow{\varphi}G\xrightarrow{\psi}C\to1$ be a short exact
+sequence of locally compact groups
+(Definition~\ref{def:short-exact-sequence-topological-groups}), and let $\alpha$
+and $\gamma$ be left Haar measures on $A$ and $C$. For $f\in C_0(G)$, the
+integral $\int_Af(g\varphi(a))\,d\alpha(a)$ depends only on $\psi(g)$, and
+\[
+f_C(\psi(g))=\int_Af(g\varphi(a))\,d\alpha(a)
+\]
+defines a function $f_C\in C_0(C)$. The functional
+\[
+I(f)=\int_Cf_C(c)\,d\gamma(c)
+\]
+is a left Haar integral on $G$ \cite[Section~2.6, formula~(2.45) and
+Theorem~2.49]{Folland1995}.
+\end{proposition}
+
+\begin{proof}
+By Proposition~\ref{prop:short-exact-sequence-quotient} we may assume that $A$
+is a closed normal subgroup of $G$, $\varphi$ the inclusion, $C=G/A$ and $\psi$
+the canonical projection. If $\psi(g)=\psi(g')$, then $g'=gb$ with $b\in A$, and
+$\int_Af(gba)\,d\alpha(a)=\int_Af(ga)\,d\alpha(a)$, since $\alpha$ is left
+invariant. The function $f_C$ is continuous, its support is contained in the
+image of the support of $f$, and every non-negative function in $C_0(G/A)$ is
+$f_C$ for some non-negative $f\in C_0(G)$
+\cite[Section~2.6, formula~(2.45) and Proposition~2.48]{Folland1995}. So $I$ is
+a non-zero positive linear functional on $C_0(G)$. For $h\in G$ and
+${}_hf(x)=f(hx)$ one has $({}_hf)_C(c)=f_C(\psi(h)c)$, so $I({}_hf)=I(f)$, since
+$\gamma$ is left invariant.
+\end{proof}
+
+For the integral of Proposition~\ref{prop:haar-integral-extension}, see
+\texttt{Mathlib/MeasureTheory/Measure/Haar/Extension.lean} (Thomas Browning) in
+Mathlib.
+
 \begin{theorem}\label{thm:haar-integral-abelian}
 \uses{prop:locally-compact-permanence}
 Every locally compact abelian group has a Haar integral
@@ -196,7 +234,8 @@ group the mean of almost periodic functions gives one
 If $H$ is a closed subgroup of $G$ and both $H$ and $G/H$ have Haar integrals
 $I_H$ and $I_{G/H}$, then $f\mapsto I_{G/H}(\widetilde F)$, where
 $\widetilde F$ is the function on $G/H$ induced by
-$y\mapsto I_H(f_y|_H)$, is a Haar integral on $G$. A compactly generated
+$y\mapsto I_H(f_y|_H)$, is a Haar integral on $G$ (compare
+Proposition~\ref{prop:haar-integral-extension}). A compactly generated
 locally compact abelian group has a discrete subgroup with compact quotient,
 and in general $G$ has a compactly generated open subgroup with discrete
 quotient \cite[Lemma~12.2.8 and the proof of

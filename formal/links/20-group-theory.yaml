@@ -1,0 +1,15 @@
+# Formalisations of statements of the area Group theory and generalizations (20-XX)
+# (see formal/README.md).
+
+# Batch 5 of the import of topological groups from Mathlib (15 December 2026):
+# profinite groups.
+
+prop:profinite-closed-intersection:
+  - decl: ProfiniteGrp.closedSubgroup_eq_sInf_open
+    match: general
+    note: >-
+      For a compact topological group with a basis of clopen sets
+      (ZeroDimensionalSpace), not assumed to be Hausdorff. Profinite groups have
+      such a basis: the cosets of the open normal subgroups, which are open and
+      closed.
+    checked: 2026-12-15

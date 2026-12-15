@@ -1,5 +1,5 @@
 ---
-description: "Topological and Polish groups, locally compact groups, Pontryagin duality, unitary representations, and topological groupoids."
+description: "Topological and Polish groups, locally compact groups, Pontryagin duality, unitary representations, topological groupoids, and properly discontinuous actions."
 ---
 
 (sec-about-topological-groups)=
@@ -11,8 +11,8 @@ general theory, without assuming them metrizable; Polish groups, the
 topological groups whose topology is separable and completely metrizable, and
 their main classes; locally compact groups, Pontryagin duality and
 categories of topological abelian groups; unitary representations of locally
-compact groups and Moore groups; and topological groupoids and their
-cohomology. Permanent tags assigned in this area
+compact groups and Moore groups; topological groupoids and their
+cohomology; and the properly discontinuous actions of discrete groups. Permanent tags assigned in this area
 begin with F; items that already had a tag keep it.
 
 Its entries are grouped by the sub-areas of MSC2020 that hold their primary
@@ -21,11 +21,13 @@ the [tree of ModernMath](https://modernmath.com/msc/22-XX/) shows the area
 with its sub-areas and subjects. *22Axx Topological and differentiable
 algebraic systems* covers
 [group topologies and the neighbourhoods of the identity](#sec-topological-groups),
-[subgroups, quotients, products, inverse limits and the isomorphism theorems](#sec-subgroups-quotients-products),
+[subgroups, quotients, products, inverse limits, the isomorphism theorems and short exact sequences](#sec-subgroups-quotients-products),
 [separation](#sec-separation), where a $T_0$ group turns out to be completely
 regular, [the connected component and its relatives](#sec-connectedness), the
-[left, right, two-sided and Roelcke uniformities and uniform groups](#sec-group-uniformities) and
-the [Raikov and Weil completions](#sec-group-completions). It then turns to
+[left, right, two-sided and Roelcke uniformities and uniform groups](#sec-group-uniformities),
+the [Raikov and Weil completions](#sec-group-completions) and the
+[groups of units](#sec-groups-of-units) of topological rings, with the general and special
+linear groups. It then turns to
 [Polish groups and their metrics](#sec-polish-groups),
 [subgroups, quotients and homomorphisms](#sec-subgroups-quotients) and
 [universal Polish groups](#sec-universal), and takes up the main classes of
@@ -51,7 +53,10 @@ group C*-algebras and the dual of a locally compact group](#sec-unitary-duals),
 and [Moore groups](#sec-moore-groups), whose irreducible unitary representations are all
 finite-dimensional. From a preprint of LogicArtificialis with Alessandro
 Codenotti and Francesco Milizia, it determines [the pairs of Fell and Pedersen
-ranks of Moore groups](#sec-ranks-moore-groups).
+ranks of Moore groups](#sec-ranks-moore-groups). *22Fxx Noncompact transformation
+groups* treats the [properly discontinuous actions](#sec-properly-discontinuous-actions) of
+discrete groups, such as those of the discrete subgroups of a locally compact group on its
+homogeneous spaces, and the covering maps that they give.
 
 The area [Group theory and generalizations](#sec-about-group-theory) treats
 [automorphism groups of countable structures](#sec-automorphism-groups) and

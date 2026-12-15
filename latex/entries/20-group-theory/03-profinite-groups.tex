@@ -5,7 +5,11 @@ A profinite group is an inverse limit of finite groups
 theorem these are exactly the compact totally disconnected groups. They
 include the $p$-adic integers, the completions of residually finite groups in
 their profinite topology, and the Galois groups of infinite Galois
-extensions, whose closed subgroups correspond to the intermediate fields.
+extensions, whose closed subgroups correspond to the intermediate fields. Every
+closed subgroup of a profinite group is an intersection of open subgroups, a
+statement formalised in Mathlib, in the file
+\texttt{Mathlib/Topology/Algebra/ClopenNhdofOne.lean} (Nailin Guan, Yi Song,
+Xuchun Li and Bryan Wang).
 
 The last four subsections treat free profinite groups and the abstract finitely
 generated subgroups that they contain. Their main results come from a preprint of
@@ -62,6 +66,33 @@ groups $HU/U$ for $U$ the open normal subgroups of $G$
 the quotient $G/L$ is topologically isomorphic to the inverse limit of the
 finite groups $G/LU$ \cite[Chapter~III, \S7, no.~3, Proposition~3(a)]{Bourbaki1989}.
 \end{proposition}
+
+\begin{proposition}[Closed subgroups as intersections of open subgroups]\label{prop:profinite-closed-intersection}
+\uses{thm:profinite-characterisation, prop:closures-in-groups, prop:operations-open-subgroups}
+Let $G$ be a profinite group. Every closed subgroup $H$ of $G$ is the
+intersection of the open subgroups of $G$ that contain $H$
+\cite[Proposition~2.1.4(d)]{RibesZalesskii2010}.
+\end{proposition}
+
+\begin{proof}
+The open normal subgroups $U$ of $G$ form a basis of neighbourhoods of $e_G$
+(Theorem~\ref{thm:profinite-characterisation}), so $H$, being closed, is the
+intersection of the sets $HU$ (Proposition~\ref{prop:closures-in-groups}). Since
+$U$ is normal, $HU$ is a subgroup, and it is open because it contains $U$
+(Proposition~\ref{prop:operations-open-subgroups}(i)).
+\end{proof}
+
+\begin{corollary}[Closed normal subgroups]\label{cor:profinite-closed-normal-intersection}
+\uses{prop:profinite-closed-intersection}
+Every closed normal subgroup $H$ of a profinite group $G$ is the intersection
+of the open normal subgroups of $G$ that contain $H$
+\cite[Proposition~2.1.4(d)]{RibesZalesskii2010}.
+\end{corollary}
+
+\begin{proof}
+In the proof of Proposition~\ref{prop:profinite-closed-intersection} the
+subgroups $HU$ are normal when $H$ is.
+\end{proof}
 
 \begin{example}[$p$-adic integers]\label{ex:p-adic-integers}
 \uses{def:profinite-group, prop:linear-completion}

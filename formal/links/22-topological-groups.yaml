@@ -651,3 +651,292 @@ prop:locally-compact-permanence:
       G/H, paracompactness and items (iii) and (iv) are not among these
       declarations.
     checked: 2026-12-15
+
+# Batch 5 of the import of topological groups from Mathlib (15 December 2026):
+# further constructions, entries 02, 19, 25 and 26.
+
+def:short-exact-sequence-topological-groups:
+  - decl: [TopologicalGroup.IsSES, TopologicalAddGroup.IsSES]
+    match: definition
+    note: >-
+      IsSES φ ψ says that φ is a closed embedding, ψ an open quotient map (that
+      is, continuous, open and surjective) and that the range of φ is the kernel
+      of ψ. TopologicalAddGroup.IsSES is the additive form.
+    checked: 2026-12-15
+
+prop:closed-normal-subgroup-extension:
+  - decl: TopologicalGroup.IsSES.ofClosedSubgroup
+    match: same
+    note: >-
+      For a closed normal subgroup H of a topological group G, the inclusion of H
+      and the projection of G onto G ⧸ H satisfy TopologicalGroup.IsSES.
+    checked: 2026-12-15
+
+def:topological-abelianisation:
+  - decl: [TopologicalAbelianization, instNormalCommutatorClosure, TopologicalAbelianization.commGroup]
+    match: definition
+    note: >-
+      TopologicalAbelianization G is the quotient of G by the topological closure
+      of its commutator subgroup, with the quotient topology; the two instances
+      say that this closure is normal and that the quotient is abelian. That the
+      quotient is Hausdorff is not among these declarations.
+    checked: 2026-12-15
+
+cor:commensurable-discrete:
+  - decl: Subgroup.Commensurable.discreteTopology_iff
+    match: same
+    note: >-
+      For commensurable subgroups H and K of a Hausdorff topological group, H is
+      discrete if and only if K is.
+    checked: 2026-12-15
+
+prop:haar-integral-extension:
+  - decl: [TopologicalGroup.IsSES.pushforward, TopologicalGroup.IsSES.pushforward_apply_apply, TopologicalGroup.IsSES.inducedMeasure, TopologicalGroup.IsSES.integral_inducedMeasure, TopologicalGroup.IsSES.isHaarMeasure_inducedMeasure]
+    match: partial
+    note: >-
+      For a short exact sequence of topological groups whose middle term B is
+      locally compact and Hausdorff, with Haar measures on A and C: pushforward is
+      the function f_C of the statement, for f with values in any real normed
+      space; inducedMeasure is the measure that represents the functional I on the
+      real-valued functions, it is a Haar measure (left invariant), and the
+      integral of a real-valued f against it is I(f). The invariance of I on
+      complex-valued functions, which follows by taking real and imaginary parts,
+      is not stated.
+    checked: 2026-12-15
+
+def:unit-topology:
+  - decl: [Units.instTopologicalSpaceUnits, Units.isEmbedding_embedProduct]
+    match: definition
+    note: >-
+      The topology of the group of units Mˣ is induced by u ↦ (u, u⁻¹) into
+      M × Mᵐᵒᵖ, where Mᵐᵒᵖ is the opposite monoid with the topology of M.
+      Mathlib defines it for every monoid with a topology; a topological monoid is
+      one that satisfies ContinuousMul.
+    checked: 2026-12-15
+
+prop:unit-topology-maps:
+  - decl: [Units.continuous_iff, Units.topology_eq_inf, Units.continuous_map, Topology.IsEmbedding.units_map]
+    match: general
+    note: >-
+      Items (i) and (ii) are Units.continuous_iff and Units.topology_eq_inf, and
+      item (iii) is Units.continuous_map and Topology.IsEmbedding.units_map, where
+      Units.map f is the homomorphism induced by f on the units. The continuity of
+      the multiplication is not assumed.
+    checked: 2026-12-15
+
+prop:units-topological-group:
+  - decl: [Units.continuous_val, Units.instT2Space, Units.instDiscreteTopology]
+    match: partial
+    note: >-
+      The continuity of the inclusion, and the assertions on Hausdorff and on
+      discrete monoids. That Mˣ is a topological group is an instance without a
+      name in the file Mathlib/Topology/Algebra/Group/Units.lean, which cannot be
+      linked here.
+    checked: 2026-12-15
+
+prop:unit-topology-induced:
+  - decl: ["Units.isEmbedding_val_mk'", Units.isEmbedding_val, Units.isEmbedding_val₀]
+    match: general
+    note: >-
+      The first declaration: if f is a function from M to M that is continuous on
+      the set of units, for the topology induced by M, and f(u) = u⁻¹ for every
+      unit u, then the inclusion of Mˣ in M is an embedding, that is, the unit
+      topology is the induced one. The other two are the cases of a group with
+      continuous inversion and of a group with zero, for instance a division ring,
+      in which inversion is continuous at the non-zero elements. The continuity of
+      the multiplication is not assumed.
+    checked: 2026-12-15
+
+prop:units-closed-embedding:
+  - decl: [Units.range_embedProduct, Units.isClosedEmbedding_embedProduct, Topology.IsClosedEmbedding.units_map, Submonoid.units_isCompact, Topology.IsClosedEmbedding.weaklyLocallyCompactSpace]
+    match: same
+    note: >-
+      For a monoid with continuous multiplication whose points are closed
+      (T1Space). The first two declarations are item (i), with M × Mᵐᵒᵖ in place of
+      M × M, and the third is item (ii). For item (iii), the group of units of a
+      compact submonoid is compact, in particular that of a compact monoid; and
+      by the last declaration a space with a closed embedding into a space whose
+      points have compact neighbourhoods has the same property, which applies to
+      Mˣ by item (i). The two assertions of (iii) are also instances without
+      names in the file Mathlib/Topology/Algebra/Group/Units.lean.
+    checked: 2026-12-15
+
+prop:units-products:
+  - decl: [ContinuousMulEquiv.piUnits, Topology.IsEmbedding.units_map, Submonoid.isOpen_units, Submonoid.units_isCompact]
+    match: general
+    note: >-
+      The first declaration is the topological isomorphism of item (i). For item
+      (ii), the second, applied to the inclusion of S in M, says that the unit
+      topology of Sˣ is induced by Mˣ; the other two say that S.units, the subgroup
+      of the units u of M with u and u⁻¹ in S, is open if S is open, and compact if
+      S is compact and the points of M are closed. The continuity of the
+      multiplication is needed only for the last one.
+    checked: 2026-12-15
+
+def:gelfand-ring:
+  - decl: IsOpenUnits
+    match: definition
+    note: >-
+      IsOpenUnits M says that the inclusion of Mˣ, with the unit topology, in M is
+      an open embedding, that is, the set of units is open and the unit topology is
+      the induced one. It is defined for every monoid with a topology; a Gelfand
+      ring is a topological ring that satisfies it.
+    checked: 2026-12-15
+
+prop:gelfand-ring-examples:
+  - decl: [Units.isOpenEmbedding_val, Units.isEmbedding_val₀]
+    match: partial
+    note: >-
+      The first declaration is item (ii) for a normed ring in which the geometric
+      series of every element of norm less than 1 is summable, in particular for a
+      complete one. The second is the embedding in item (i) for division rings.
+      That discrete monoids, Hausdorff division rings and finite products of
+      monoids with open units satisfy IsOpenUnits are instances without names in
+      the file Mathlib/Topology/Algebra/IsOpenUnits.lean, which cannot be linked
+      here. Item (iii) is not among them.
+    checked: 2026-12-15
+
+prop:adic-open-units:
+  - decl: IsOpenUnits.of_isAdic
+    match: same
+    note: >-
+      For a commutative topological ring R whose topology is the I-adic one, with I
+      contained in the Jacobson radical of R.
+    checked: 2026-12-15
+
+def:matrix-groups:
+  - decl: [Matrix.GeneralLinearGroup, Matrix.SpecialLinearGroup]
+    match: definition
+    note: >-
+      GL n R is the group of units of the ring of matrices, with the unit topology,
+      and SL n R is the type of the matrices of determinant 1, with the topology
+      induced by the matrices (an instance without a name in the file
+      Mathlib/Topology/Algebra/Group/Matrix.lean). The indices run over any finite
+      type n.
+    checked: 2026-12-15
+
+prop:general-linear-groups:
+  - decl: [Matrix.GeneralLinearGroup.continuous_det, Continuous.generalLinearGroup_map, Topology.IsEmbedding.generalLinearGroup_map, Topology.IsClosedEmbedding.generalLinearGroup_map]
+    match: general
+    note: >-
+      The first declaration is item (i) and the other three are the assertions of
+      item (ii). For embeddings R and S need only be commutative rings with a
+      topology, and for closed embeddings R is a topological ring that is a T₀
+      space.
+    checked: 2026-12-15
+
+prop:special-linear-groups:
+  - decl: [Matrix.SpecialLinearGroup.isTopologicalGroup, Matrix.SpecialLinearGroup.isEmbedding_toGL, Matrix.SpecialLinearGroup.isClosedEmbedding_val, Matrix.SpecialLinearGroup.isClosedEmbedding_toGL, Continuous.specialLinearGroup_map, Topology.IsEmbedding.specialLinearGroup_map, Topology.IsClosedEmbedding.specialLinearGroup_map]
+    match: same
+    note: >-
+      The first two declarations are item (i), the next two item (ii), and the last
+      three item (iii), in the same order. The separation axiom assumed is T₁, or
+      T₀ for the embedding in GL n R.
+    checked: 2026-12-15
+
+def:proper-action:
+  - decl: [ProperSMul, IsProperMap, isProperMap_iff_universally_closed]
+    match: definition
+    note: >-
+      ProperSMul G X says that the map (g, x) ↦ (g • x, x) of G × X into X × X is
+      proper; the two coordinates of the target are exchanged with respect to the
+      definition here. IsProperMap is defined with filters, and by the last
+      declaration it means that the map is continuous and that its products with
+      the identity maps of all spaces are closed.
+    checked: 2026-12-15
+
+def:properly-discontinuous-action:
+  - decl: [ProperlyDiscontinuousSMul, properlyDiscontinuousSMul_iff]
+    match: definition
+    note: >-
+      The finiteness condition for pairs of compact sets K and L. That the group
+      acts by homeomorphisms is a separate hypothesis in Mathlib,
+      ContinuousConstSMul.
+    checked: 2026-12-15
+
+prop:properly-discontinuous-proper:
+  - decl: properlyDiscontinuousSMul_iff_properSMul
+    match: general
+    note: >-
+      For a discrete group acting by homeomorphisms on a Hausdorff space X such
+      that a subset of X × X is closed as soon as its intersections with the
+      compact sets are (CompactlyCoherentSpace). Locally compact spaces satisfy
+      this, since X × X is then locally compact.
+    checked: 2026-12-15
+
+prop:properly-discontinuous-stabilisers:
+  - decl: [ProperlyDiscontinuousSMul.finite_stabilizer, ProperlyDiscontinuousSMul.exists_nhds_disjoint_image]
+    match: same
+    note: >-
+      The first declaration holds for every space and the second for locally
+      compact Hausdorff spaces.
+    checked: 2026-12-15
+
+prop:properly-discontinuous-quotient:
+  - decl: [MulAction.isOpenQuotientMap_quotientMk, ContinuousConstSMul.secondCountableTopology, t2Space_of_properlyDiscontinuousSMul_of_t2Space, IsOpenQuotientMap.weaklyLocallyCompactSpace]
+    match: same
+    note: >-
+      The first two declarations are item (i) and the third is the Hausdorff
+      property in item (ii). By the last one the image of a space whose points have
+      compact neighbourhoods under an open quotient map has the same property,
+      which gives the local compactness.
+    checked: 2026-12-15
+
+prop:properly-discontinuous-subgroups:
+  - decl: [Subgroup.properlyDiscontinuousSMul_of_le, Subgroup.properlyDiscontinuousSMul_iff_of_isFiniteRelIndex, Subgroup.Commensurable.properlyDiscontinuousSMul_iff]
+    match: same
+    note: >-
+      Items (i), (ii) and (iii), in this order.
+    checked: 2026-12-15
+
+prop:discrete-subgroup-translations:
+  - decl: [Subgroup.tendsto_coe_cofinite_of_isDiscrete, Subgroup.properlyDiscontinuousSMul_of_tendsto_cofinite, Subgroup.properlyDiscontinuousSMul_opposite_of_tendsto_cofinite]
+    match: same
+    note: >-
+      The first declaration says that the inclusion of a discrete subgroup in a
+      Hausdorff group tends to infinity along the complements of finite sets, that
+      is, that Γ ∩ K is contained in a finite set for every compact K; the other two
+      deduce from this that the left and the right translations are properly
+      discontinuous. The right translations are the action of the opposite group
+      of Γ by x ↦ xγ.
+    checked: 2026-12-15
+
+prop:discrete-subgroups-half-plane:
+  - decl: [UpperHalfPlane.instContinuousSMulSL2R, UpperHalfPlane.instProperlyDiscontinuousSL2RSubgroup, properlyDiscontinuousSL2ZRange, Subgroup.IsArithmetic.properlyDiscontinuous]
+    match: general
+    note: >-
+      The continuity of the action of SL(2, ℝ) on the upper half-plane, the
+      assertion on discrete subgroups, and that on SL(2, ℤ), seen as a subgroup of
+      GL(2, ℝ). The last declaration treats all the subgroups of GL(2, ℝ)
+      commensurable with SL(2, ℤ), where a matrix of negative determinant acts by
+      z ↦ (az̄ + b)/(cz̄ + d).
+    checked: 2026-12-15
+
+def:covering-map:
+  - decl: IsCoveringMap
+    match: definition
+    note: >-
+      Every point x has an open neighbourhood U whose inverse image is open and
+      homeomorphic, over U, to the product of U with the fibre of x, which is
+      discrete. This is the same condition: the sheets are the inverse images of
+      the points of the discrete factor.
+    checked: 2026-12-15
+
+thm:properly-discontinuous-covering:
+  - decl: [isQuotientCoveringMap_quotientMk_of_properlyDiscontinuousSMul, IsQuotientCoveringMap.isCoveringMap]
+    match: same
+    note: >-
+      For a free (IsCancelSMul) and properly discontinuous action by homeomorphisms
+      on a locally compact Hausdorff space E, the projection of E onto the orbit
+      space is an IsQuotientCoveringMap: it is a quotient map whose fibres are the
+      orbits, and every point of E has a neighbourhood that meets none of its
+      translates by elements other than 1. Such a map is a covering map.
+    checked: 2026-12-15
+
+prop:discrete-subgroup-covering:
+  - decl: [Subgroup.isQuotientCoveringMap, IsQuotientCoveringMap.isCoveringMap]
+    match: same
+    note: >-
+      For a discrete subgroup S of a topological group G, not assumed to be
+      Hausdorff, the projection of G onto the left cosets G ⧸ S is a covering map.
+    checked: 2026-12-15
