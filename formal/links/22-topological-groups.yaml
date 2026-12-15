@@ -11,7 +11,7 @@ thm:open-mapping-locally-compact:
       assertion, since a compact group is σ-compact and its image in a
       Hausdorff group is compact, hence a Baire space. The identification of H
       with G/ker f is not part of the declaration.
-    checked: 2026-11-29
+    checked: 2026-12-15
 
 # Batch 1 of the import of topological groups from Mathlib (14 December 2026):
 # the foundations, entries 01-06 and 19. Statements that ModernMath already had.
@@ -583,7 +583,8 @@ thm:positive-haar-measure:
       assumed), for a Haar measure μ in the sense of Mathlib (IsHaarMeasure:
       left invariant, finite on compact sets, positive on non-empty open sets)
       that is inner regular for compact sets on sets of finite measure
-      (InnerRegularCompactLTTop), and a measurable E with 0 < μ E < ∞, the set
+      (InnerRegularCompactLTTop), and a measurable E with 0 < μ E < ∞ (BorelSpace
+      G is assumed, so the measurable sets are the Borel sets), the set
       E / E = {ab⁻¹ : a, b ∈ E} is a neighbourhood of 1; for an InnerRegular μ
       the hypothesis μ E < ∞ is dropped. That the measure defined from a left
       Haar integral as in the statement satisfies these hypotheses is not part

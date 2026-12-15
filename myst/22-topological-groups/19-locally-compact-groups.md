@@ -8,8 +8,9 @@ carry Haar measures, unique up to a constant: on every locally compact group
 there is a non-zero translation-invariant integral of the continuous functions
 with compact support. A single compact set with non-empty interior already
 makes a topological group locally compact, in the sense that every
-neighbourhood of every point contains a compact neighbourhood, and sets of
-positive finite Haar measure have products with non-empty interior. The second
+neighbourhood of every point contains a compact neighbourhood; and if the
+Haar measures of $A$ and of $B^{-1}$ are positive and finite, then $AB$ has
+non-empty interior. The second
 countable ones are the locally compact Polish groups of
 [](#sec-locally-compact).
 
@@ -62,12 +63,14 @@ Let $G$ be a locally compact group.
    compact open subgroup is locally compact; and a real or complex normed space
    is locally compact only if it is finite-dimensional
    (Examples 8.1.5 and 8.1.6 of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
+:::
 
 The next two statements are formalised in Mathlib, in the files
 `Mathlib/Topology/Algebra/Group/Basic.lean` and
 `Mathlib/Topology/Algebra/Group/Pointwise.lean` (Johannes Hölzl, Mario
 Carneiro and Patrick Massot). They concern arbitrary topological groups, not
-assumed Hausdorff.
+assumed Hausdorff, and in them a set, or the group itself, is compact if every
+open cover of it has a finite subcover, with no separation axiom.
 
 :::{prf:proposition} Translates of compact sets
 :label: prop-translates-of-compact-sets
@@ -76,8 +79,9 @@ Let $G$ be a topological group and $K$ a compact subset of $G$.
 
 1. If $V\subseteq G$ has non-empty interior, then there are finitely many
    $g_1,\dots,g_n\in G$ with $K\subseteq g_1V\cup\dots\cup g_nV$.
-1. If $G$ is not compact and $L$ is a compact subset of $G$, then there is
-   $g\in G$ with $K\cap gL=\emptyset$.
+1. If $G$ is not compact as a topological space, that is, some open cover
+   of $G$ has no finite subcover, and $L$ is a compact subset of $G$, then there
+   is $g\in G$ with $K\cap gL=\emptyset$.
 :::
 
 :::{prf:proof}
@@ -133,8 +137,6 @@ since right translations are homeomorphisms
 ({prf:ref}`prop-translations`). For $x\in G$, the set $x^{-1}L$ is a
 neighbourhood of $x^{-1}$, so it contains some $d_n$; then $xd_n\in L$, that
 is, $x\in Ld_n^{-1}$. So $G=\bigcup_{n}Ld_n^{-1}$.
-:::
-
 :::
 
 :::{prf:theorem} Open mapping theorem
@@ -228,7 +230,7 @@ $$
 
 where $\mathbf{1}_U$ is the indicator function of $U$, and
 $\lambda(A)=\inf\{\lambda(U):U\supseteq A\text{ open}\}$ for every Borel set
-$A$ ((11.11), (11.20), (11.22) and (15.8) of {cite}`HewittRoss1979`). Let $A$ and
+$A$ ((11.11), (11.17)(i), (11.20), (11.22) and (15.8) of {cite}`HewittRoss1979`). Let $A$ and
 $B$ be Borel subsets of $G$ with $0<\lambda(A)<\infty$ and
 $0<\lambda(B^{-1})<\infty$. Then $AB$ contains a non-empty open set, and
 $AA^{-1}$ is a neighbourhood of $e_G$ ((20.17) of {cite}`HewittRoss1979`). The
@@ -236,5 +238,7 @@ hypothesis $\lambda(A)<\infty$ cannot be dropped: if $\mathbb{R}_d$ denotes
 the additive group of real numbers with the discrete topology and
 $G=\mathbb{R}\times\mathbb{R}_d$, the set $A=\{0\}\times\mathbb{R}_d$ has
 $\lambda(A)=\infty$, and $A-A=A$ is not a neighbourhood of $(0,0)$
-(the footnote to the proof of (20.17) of {cite}`HewittRoss1979`).
+(the footnote to the proof of (20.17) of {cite}`HewittRoss1979`). For the
+analogue in which $A$ is non-meagre with the Baire property, compare
+{prf:ref}`thm-pettis`.
 :::
