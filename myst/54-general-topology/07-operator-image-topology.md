@@ -17,7 +17,13 @@ $\boldsymbol\Sigma^0_{1+\alpha+1}$, while its images of balls are universal for
 $\boldsymbol\Pi^0_{1+\alpha}$ ([](#sec-toi-bv-universality)). The range of a
 compact operator from a Banach space is homeomorphic to the range of a nuclear
 operator with the same domain into any infinite-dimensional separable Banach space
-([](#sec-toi-nuclear)). The Borel
+([](#sec-toi-nuclear)). At the limit levels, universal additive images also have
+domains with separable dual ([](#sec-toi-limit-universality)). Square-stable operator
+images are homeomorphic to pre-Hilbert spaces, and universal additive operator images are
+unique together with their ambient Banach spaces ([](#sec-toi-prehilbert)); ranges of
+Banach spaces in $\mathbb R^{\mathbb N}$ are covered by compact Haar-meagre sets, and
+finite-dimensional subspaces avoiding a nonclosed range extend to infinite-dimensional ones
+([](#sec-toi-avoidance)). The Borel
 classes of operator images in their targets, and the topologies they carry as
 Fréchet subspaces, are treated in [](#sec-operator-ranges).
 
@@ -262,6 +268,12 @@ $\sigma$-compact spaces. Since $\Sigma$ is $\sigma$-compact, applying strong
 universality with $P=\Sigma$, $B=\emptyset$ and a constant map $f$ gives a
 $Z$-embedding of $\Sigma$ into $N$.
 :::
+
+In particular, a nonclosed operator image is a $\sigma Z_n$-space for every
+$n\in\mathbb N$, by one countable cover by sets that are $Z_n$-sets for all $n$; this is
+the case of operator images of a question of Banakh, Cauty and Zarichnyi on analytic
+noncomplete linear metric spaces (Question 1006 of {cite}`BanakhCautyZarichnyi2007`)
+(Theorem 5.4 of {cite}`LupiniOperatorImages2026`).
 
 :::{prf:corollary} Failure of countable dense homogeneity, Corollary 2.6 of {cite}`LupiniOperatorImages2026`
 :label: cor-toi-not-cdh
@@ -1104,7 +1116,8 @@ Banach spaces such that $TX$ belongs to, and is universal for, the absolute clas
 $\boldsymbol\Sigma^0_{1+\alpha+1}$, and noted that the answer is positive for
 $\alpha=0$ (Question 2.12 of {cite}`BDP2000`).
 {prf:ref}`thm-toi-all-additive-universal`(i) answers it positively for every
-$\alpha$, with the same domain $\ell^1$. The proof obtains universality from closed
+$\alpha$, with the same domain $\ell^1$; at limit levels,
+{prf:ref}`thm-toi-limit-additive-universal` also gives domains with separable dual. The proof obtains universality from closed
 embeddings of compact spaces, not from the Borel class of the range alone; by
 {prf:ref}`lem-toi-not-universal`, no operator image of the absolute class
 $\mathrm D(\boldsymbol\Pi^0_{1+\alpha})$ is $\boldsymbol\Sigma^0_{1+\alpha+1}$-universal.
@@ -1131,6 +1144,20 @@ the corresponding absolute class. In particular, it does not decide whether the
 class $\boldsymbol\Sigma^0_3\setminus\boldsymbol\Pi^0_3$ contains two operator images that
 are not homeomorphic, as asked in Question 3.8 of {cite}`BDP2000` and
 Question 1048 of {cite}`BanakhCautyZarichnyi2007`.
+:::
+
+:::{prf:remark} Universality under homomorphisms, Remark 8.5 of {cite}`LupiniOperatorImages2026`
+:label: rem-toi-homomorphic-universality
+
+Beros studied universality for continuous homomorphic preimages
+{cite}`Beros2014,Beros2018`, a stronger requirement on the test maps. If $G$ and $F$ are
+real Banach spaces, $N\subseteq F$ is a linear subspace and $f\colon G\to F$ is a
+continuous additive map, then $f$ is rationally homogeneous, hence real homogeneous by
+continuity, so $f^{-1}(N)$ is a real linear subspace of $G$; it is never the cyclic
+subgroup $\mathbb Zx$ of a vector $x\neq0$. So a linear range is not universal for
+continuous homomorphic preimages for any class of subgroups containing these cyclic
+subgroups. The embeddings of compact spaces used in this entry give topological
+universality, not homomorphic universality.
 :::
 
 :::{prf:corollary} Rapidly decreasing and entire-function targets, Corollary 4.20 of {cite}`LupiniOperatorImages2026`
@@ -1280,6 +1307,204 @@ The last assertion follows from the compact realisations of
 {prf:ref}`rem-toi-nuclear-complexity`; see also {prf:ref}`cor-cc-banach-list`.
 :::
 
+(sec-toi-limit-universality)=
+## Separable-dual domains at limit levels
+
+At the classes $\boldsymbol\Sigma^0_{1+\lambda+1}$ with $\lambda$ a nonzero limit,
+universal operator images can also be obtained with domains that have separable dual,
+by summing the coding blocks of Saint Raymond.
+
+:::{prf:lemma} Saint Raymond's coding blocks {(Théorème 21 of {cite}`SaintRaymond1976`), Section 4.4 of {cite}`LupiniOperatorImages2026`}
+:label: lem-toi-sr-coding
+
+For every countable successor ordinal $\beta\geq1$ there are a countable locally compact
+metrizable space $K_\beta$, the real Banach space $E_\beta=C_0(K_\beta)$, which has
+separable dual, a separable Banach space $Y_\beta$, an injective operator
+$U_\beta\colon E_\beta\to Y_\beta$ with dense range and a nuclear representation
+$U_\beta=\sum_jf_j\otimes y_j$ with $\sum_j\|f_j\|\|y_j\|\leq1$, and an evaluation
+functional $e_\beta\in E_\beta^*$ of norm one, such that $U_\beta^{-1}$ is Borel of class
+at most $\beta$ and the following holds: for every compact metrizable space $K$ and every
+function $h\colon K\to[0,1]$ of Borel class at most $\beta$, there is a continuous map
+$f\colon K\to Y_\beta$ with
+
+$$
+ f(K)\subseteq U_\beta(B_{E_\beta}),\qquad e_\beta\bigl(U_\beta^{-1}f(t)\bigr)=h(t)
+ \quad(t\in K).
+$$ (eq-toi-sr-bounded-functional-coding)
+
+Here a function is of Borel class $\beta$ if the preimages of open sets belong to
+$\boldsymbol\Sigma^0_{1+\beta}$.
+:::
+
+:::{prf:proof}
+Theorem 21 of {cite}`SaintRaymond1976`, applied with its parameter $\beta$, gives
+$K_\beta$, $E_\beta$, an injective compact operator $U'_\beta$ of norm at most one into
+the closure $Y'_\beta$ of its range in $c_0(K_\beta)$, with inverse of Borel class $\beta$,
+and the evaluation $e_\beta$, with the coding property; the compactness follows from the
+formulas of its proof and is recorded in the proof of Theorem 2.8 of {cite}`BDP2000`. As
+$K_\beta$ is countable, $E_\beta^*=\ell^1(K_\beta)$ is separable. Let
+$P\colon Y'_\beta\to Y_\beta$ be the injective nuclear operator with dense range of the
+proof of {prf:ref}`lem-toi-nuclear-transfer`, scaled so that its nuclear series has sum
+at most one, and put $U_\beta=PU'_\beta$. Composing the coding maps with $P$ does not change
+the preimages, so {eq}`eq-toi-sr-bounded-functional-coding` still holds. By
+{prf:ref}`lem-toi-nuclear-transfer` the range of $U_\beta$ is homeomorphic to that of
+$U'_\beta$, which belongs to $\boldsymbol\Pi^0_{1+\beta+1}$ by
+{prf:ref}`thm-cc-oi-saint-raymond`; as $1+\beta+1\geq3$, {prf:ref}`lem-toi-absolute`
+gives $U_\beta(E_\beta)\in\boldsymbol\Pi^0_{1+\beta+1}(Y_\beta)$, and
+{prf:ref}`thm-cc-oi-saint-raymond` gives the class of $U_\beta^{-1}$.
+:::
+
+:::{prf:lemma} Finite-support coding below a limit, Lemma 4.9 of {cite}`LupiniOperatorImages2026`
+:label: lem-toi-limit-finite-support
+
+Let $\lambda$ be a nonzero countable limit ordinal, $K$ a compact metrizable space and
+$P\in\boldsymbol\Sigma^0_{1+\lambda+1}(K)$. There are functions $h_j\colon K\to\{0,1\}$,
+$j\geq1$, each of Borel class below $\lambda$, such that $P$ is the set of $t\in K$ with
+$h_j(t)=1$ for only finitely many $j$.
+:::
+
+:::{prf:proof}
+As $1+\lambda=\lambda$, write $P=\bigcup_{m\geq1}\bigcap_{i\geq1}A_{m,i}$ with each
+$A_{m,i}$ in $\boldsymbol\Sigma^0_\xi(K)$ for some $\xi<\lambda$. For $n\geq1$ let $r_n(t)$ be
+the least $m\leq n$ with $t\in\bigcap_{i\leq n}A_{m,i}$, or $n+1$ if there is none. The
+sequence $(r_n(t))_n$ is nondecreasing, as an index $m<r_n(t)$ fails one of the first $n$
+tests and still fails it at stage $n+1$. It is bounded if $t\in P$, since an index passing
+all tests eventually bounds it; and if it is bounded, it is eventually constant, equal to
+an index passing all tests, so $t\in P$. Put $h_j(t)=1$ if $r_{j+1}(t)>r_j(t)$ and
+$h_j(t)=0$ otherwise. Each $h_j$ is determined by finitely many of the $A_{m,i}$, so its
+level sets are finite Boolean combinations of sets of classes below $\lambda$, which lie in
+an ambiguous class below $\lambda$, as $\lambda$ is a limit. The nondecreasing integer
+sequence $(r_n(t))_n$ is bounded if and only if it increases at only finitely many stages.
+:::
+
+:::{prf:theorem} Universal additive images at limit levels, Theorem 4.10 of {cite}`LupiniOperatorImages2026`
+:label: thm-toi-limit-additive-universal
+
+For every nonzero countable limit ordinal $\lambda$ and every infinite-dimensional separable
+real Banach space $Y$, there are a separable Banach space $X$ with separable dual and an
+injective nuclear operator $T\colon X\to Y$ with dense range such that $TX$ belongs to, and
+is universal for, the absolute class $\boldsymbol\Sigma^0_{1+\lambda+1}$.
+:::
+
+:::{prf:proof}
+Choose an increasing sequence $(\beta_n)_{n\geq1}$ of successor ordinals cofinal in
+$\lambda$, let $(E_n,Y_n,U_n,e_n)$ be the objects of {prf:ref}`lem-toi-sr-coding` for
+$\beta_n$, and renorm $E_n$ by the equivalent norm $q_n(x)=|e_n(x)|+2^{-n}\|x\|$. Put
+
+$$
+ X=\Bigl(\bigoplus_n(E_n,q_n)\Bigr)_{\ell^2},\qquad
+ Z=\Bigl(\bigoplus_nY_n\Bigr)_{c_0},\qquad
+ T((x_n)_n)=(2^{-2n}U_nx_n)_n.
+$$
+
+As $\|U_nx\|\leq\|x\|\leq2^nq_n(x)$, the $n$th coordinate operator has norm at most
+$2^{-n}$, and with respect to $q_n$ the nuclear series of $2^{-2n}U_n$ has sum at most
+$2^{-n}$; so $T$ is a continuous injective nuclear operator. Its range is dense, as each
+$U_n$ has dense range and the finitely supported vectors are dense in $Z$, and $X^*$, the
+$\ell^2$-sum of the separable duals $E_n^*$, is separable. Put $N=TX$.
+
+For $k,M\geq1$ let $F_{k,M}$ be the image of the closed bounded set
+$\{(x_n)_{n\leq k}:\sum_{n\leq k}q_n(x_n)^2\leq M^2\}$ under the injective operator
+$(x_n)_{n\leq k}\mapsto(2^{-2n}U_nx_n)_{n\leq k}$, whose inverse is Borel of class at most
+$\beta_k$; by {prf:ref}`thm-cc-oi-saint-raymond`, its range is in
+$\boldsymbol\Pi^0_{1+\beta_k+1}$ and the image of a closed set is relatively
+$\boldsymbol\Pi^0_{1+\beta_k}$ in it, so $F_{k,M}\in\boldsymbol\Pi^0_{1+\beta_k+1}$. With
+$\pi_k\colon Z\to\prod_{n\leq k}Y_n$ the projection,
+
+$$
+ N=\bigcup_{M\geq1}\bigcap_{k\geq1}\pi_k^{-1}(F_{k,M}):
+$$ (eq-toi-limit-diagonal-range)
+
+membership in all the finite images determines the preimages $x_n$, by injectivity, and the
+common bound on the partial sums says that $(x_n)\in X$. As $1+\beta_k+2<\lambda$, each
+intersection is in $\boldsymbol\Pi^0_\lambda(Z)$, and
+$N\in\boldsymbol\Sigma^0_{\lambda+1}(Z)=\boldsymbol\Sigma^0_{1+\lambda+1}(Z)$.
+
+For universality, let $Q=[0,1]^{\mathbb N}$, $P\in\boldsymbol\Sigma^0_{1+\lambda+1}(Q)$, and
+$(h_j)$ as in {prf:ref}`lem-toi-limit-finite-support`. Choose odd integers
+$n_1<n_2<\cdots$ such that $h_j$ has Borel class at most $\beta_{n_j}$, and by
+{eq}`eq-toi-sr-bounded-functional-coding` continuous maps $f_{n_j}\colon Q\to Y_{n_j}$
+whose preimages $x_{n_j}(t)=U_{n_j}^{-1}f_{n_j}(t)$ satisfy $\|x_{n_j}(t)\|\leq1$ and
+$e_{n_j}(x_{n_j}(t))=h_j(t)$. Put $x_n(t)=0$ at the other odd $n$, choose
+$v_{2j}\in E_{2j}$ with $q_{2j}(v_{2j})=1$, put $x_{2j}(t)=2^{-j}t_jv_{2j}$, and let
+$\Phi(t)=(2^{-2n}U_nx_n(t))_n$. Each coordinate of $\Phi$ is continuous, and the $n$th has
+norm at most $2^{-n}$, so $\Phi\colon Q\to Z$ is continuous; the even coordinates separate
+the points, so $\Phi$ is an embedding of the compact space $Q$. Now
+$h_j(t)\leq q_{n_j}(x_{n_j}(t))\leq h_j(t)+2^{-n_j}$ and
+$\sum_jq_{2j}(x_{2j}(t))^2\leq\sum_j4^{-j}$, so $\Phi(t)\in N$ if and only if
+$\sum_nq_n(x_n(t))^2<\infty$, if and only if $h_j(t)=1$ for finitely many $j$, if and only if
+$t\in P$. Thus $\Phi(P)=\Phi(Q)\cap N$ is closed in $N$ and homeomorphic to $P$. As every
+space of the absolute class $\boldsymbol\Sigma^0_{1+\lambda+1}$ is homeomorphic to a subset of
+$Q$ of this class ({prf:ref}`thm-hilbert-cube`), $N$ is universal for it.
+{prf:ref}`lem-toi-nuclear-transfer` gives an injective nuclear operator from $X$ into $Y$
+with dense range homeomorphic to $N$, which has the same properties.
+:::
+
+Over $\mathbb C$ the same holds with the complexified blocks of
+{prf:ref}`lem-toi-sr-coding`, $e_n$ the complex evaluation and
+$q_n=|e_n|+2^{-n}\|\cdot\|$: the coding vectors lie in the real parts, and the Borel bounds
+on the finite products are preserved, as the complexification is, as a real operator, the
+product of two copies of the original (Remark 4.11 of {cite}`LupiniOperatorImages2026`).
+
+:::{prf:corollary} Absorbing additive images at limit levels, Corollary 4.13 of {cite}`LupiniOperatorImages2026`
+:label: cor-toi-limit-additive-absorber
+
+For every nonzero countable limit ordinal $\lambda$, the range $N_0$ constructed in the
+proof of {prf:ref}`thm-toi-limit-additive-universal`, and every range homeomorphic to it,
+is a $\boldsymbol\Sigma^0_{1+\lambda+1}$-absorbing space. Moreover, there is an injective
+nuclear operator from a Banach space with separable dual into a separable Banach space whose
+range $N$ is universal for, and belongs to, the absolute class
+$\boldsymbol\Sigma^0_{1+\lambda+1}$, and is linearly homeomorphic to $N\times N$.
+:::
+
+:::{prf:proof}
+The range $N_0=T_0X_0$ is not closed, as a compact operator cannot map onto an
+infinite-dimensional Banach space, so {prf:ref}`prop-toi-universal-recognition`
+applies. With $X_0=(\bigoplus_k(E_k,q_k))_{\ell^2}$ and $Z_0=(\bigoplus_kY_k)_{c_0}$, let
+$S\colon\ell^2(\mathbb N;X_0)\to c_0(\mathbb N;Z_0)$, $S((x_m)_m)=(m^{-2}T_0x_m)_m$. It is
+injective and nuclear with dense range, its domain has separable dual, and repeating the
+nuclear series of $T_0$ with the coefficients $m^{-2}$ gives a nuclear series for $S$. In
+the coordinates $(m,k)$ its finite products have inverses of Borel classes below $\lambda$,
+so the argument of {eq}`eq-toi-limit-diagonal-range` gives
+$N=S(\ell^2(\mathbb N;X_0))\in\boldsymbol\Sigma^0_{1+\lambda+1}$; its first coordinate copy of
+$N_0$ is closed in $N$, so $N$ is universal. The isomorphism $A$ of
+$c_0(\mathbb N;Z_0)^2$ onto $c_0(\mathbb N;Z_0)$ with $A(y,z)_{2m}=\tfrac14y_m$ and
+$A(y,z)_{2m-1}=(m/(2m-1))^2z_m$ maps $N\times N$ onto $N$, interleaving the two
+square-summable sequences of preimages.
+:::
+
+This argument needs universality for closed embeddings: an exact Borel class, or
+completeness for continuous reductions, does not by itself give it.
+
+:::{prf:corollary} No additive absorbers at limit classes, Corollary 5.2 of {cite}`LupiniOperatorImages2026`
+:label: cor-toi-no-additive-absorber
+
+Let $\gamma$ be a nonzero countable limit ordinal. No operator image in
+$\boldsymbol\Sigma^0_{1+\gamma}$ is universal for the absolute class
+$\boldsymbol\Sigma^0_{1+\gamma}$, or absorbing for it.
+:::
+
+:::{prf:proof}
+By {prf:ref}`cor-cc-additive-limit`, such an operator image belongs to the absolute
+class $\boldsymbol\Pi^0_{1+\xi}$ for some $\xi<\gamma$, hence to $\boldsymbol\Pi^0_\gamma$, which is
+closed under passing to closed subspaces ({prf:ref}`lem-toi-closed-hereditary`). By
+{prf:ref}`thm-hierarchy-proper` and {prf:ref}`lem-toi-absolute`, some space of the
+absolute class $\boldsymbol\Sigma^0_\gamma$ is not in the absolute class $\boldsymbol\Pi^0_\gamma$,
+so it is not homeomorphic to a closed subspace of the operator image. An absorbing space is
+strongly universal, hence universal.
+:::
+
+:::{prf:remark} Compactness and absorption, Remark 5.3 of {cite}`LupiniOperatorImages2026`
+:label: rem-toi-compact-absorption
+
+Compactness of the operator does not give universality, or absorption, for the Borel class
+of its range: the strong universality of {prf:ref}`prop-toi-operator-small-universal`
+concerns classes $\sigma\mathcal F_{\mathrm{tb}}(N)$ that depend on $N$. Theorems 2.8
+and 3.7 of {cite}`BDP2000` give ranges of compact injective operators with dense range of
+complexity class $\boldsymbol\Pi^0_3$, one universal for this absolute class and one not;
+so even ranges of compact operators of the same complexity class need not be homeomorphic.
+:::
+
 (sec-toi-census)=
 ## Counting homeomorphism types
 
@@ -1358,3 +1583,270 @@ $\boldsymbol\Pi^0_{1+\lambda}$ between Fréchet spaces is given by
 This does not decide the remaining counts. In particular, constructing another range
 of class $\boldsymbol\Pi^0_4\setminus\boldsymbol\Sigma^0_4$ does not show $m_3\geq2$ without a
 topological invariant that separates it from the universal one.
+
+(sec-toi-prehilbert)=
+## Pairs, factors and pre-Hilbert models
+
+A *pre-Hilbert space* is a real or complex inner product space, not necessarily
+complete, with its norm topology. Banakh, Dobrowolski and Plichko asked whether every
+operator image between separable Banach spaces is homeomorphic to a pre-Hilbert space
+(Question 2.3 of {cite}`BDP2000`). The results below answer this under additional hypotheses,
+and describe the pairs formed by a Banach space and a universal additive operator image in
+it.
+
+:::{prf:proposition} Relative compact tests and uniqueness of pairs, Proposition 4.23 of {cite}`LupiniOperatorImages2026`
+:label: prop-toi-additive-universal-pairs
+
+Let $\alpha$ be a countable ordinal and $\Gamma$ the absolute class
+$\boldsymbol\Sigma^0_{1+\alpha+1}$. For $i=1,2$ let $F_i$ be an infinite-dimensional separable
+Banach space and $N_i\subseteq F_i$ a dense noncomplete range of a compact operator from a
+separable Banach space, with $N_i\in\Gamma$ and $N_i$ universal for $\Gamma$. Then:
+
+- (i) for every compact metrizable space $K$, every $P\in\Gamma(K)$, every closed
+  $B\subseteq K$, every open cover $\mathcal U$ of $F_i$ and every continuous map
+  $f\colon K\to F_i$ such that $f|_B$ is a $Z$-embedding with
+  $(f|_B)^{-1}(N_i)=B\cap P$, there is a $Z$-embedding $g\colon K\to F_i$ extending
+  $f|_B$, with $g^{-1}(N_i)=P$, such that $f(t)$ and $g(t)$ lie in a common member of
+  $\mathcal U$ for every $t\in K$;
+- (ii) there is a homeomorphism $h\colon F_1\to F_2$ with $h(N_1)=N_2$; in particular
+  $F_1\setminus N_1$ and $F_2\setminus N_2$ are homeomorphic.
+
+This applies to the pairs given by {prf:ref}`thm-toi-all-additive-universal`.
+:::
+
+:::{prf:proof}
+By {prf:ref}`prop-toi-universal-recognition`, $N_i$ is strongly $\Gamma$-universal and
+$\Gamma$-absorbing, and as a convex subset of a normed space it is an absolute retract. The
+inclusion $N_i\subseteq F_i$ is homotopy dense: by density and partitions of unity there are
+continuous maps $p_n\colon F_i\to N_i$ with $\|p_n(x)-x\|<2^{-n}$, and interpolating linearly
+between $p_n$ and $p_{n+1}$ on $[2^{-n-1},2^{-n}]$, using $p_1$ on $[1/2,1]$ and the
+identity at time $0$, gives a homotopy that is continuous at time $0$ by the uniform
+estimates and maps into $N_i$ at positive times, by linearity of $N_i$. The class $\Gamma$ is
+closed under homeomorphisms, closed subspaces and products with $[0,1]$ and $2^{\mathbb N}$,
+each of its members lies in a compact metrizable space of $\Gamma$, and adding a
+$\sigma$-compact subset to a subset of $\Gamma$ of a compact metrizable space stays in
+$\Gamma$, also for $\alpha=0$; so $\Gamma$ satisfies the hypotheses of
+Theorem 4.1 of {cite}`BanakhCauty2000`, which, as $F_i$ is a Polish absolute retract containing
+all compact metrizable spaces, gives (i). If $N_i=T_iE_i$ with $T_i$ compact, then $N_i$ is
+contained in the union of the compact sets $\overline{T_i(mB_{E_i})}$, which belong to
+$\Gamma$. Each $F_i$ is homeomorphic to $\ell^2$, and so to the pseudo-interior
+$(-1,1)^{\mathbb N}$ of the Hilbert cube {cite}`BessagaPelczynski1975`; transported to a common
+copy of it, the pairs satisfy the hypotheses of Theorem 7.3 of {cite}`BanakhCauty2000`, which
+gives (ii).
+:::
+
+In (i), $K$ may be a product $L\times K_0$ of compact metrizable spaces and $P$ any set of
+$\Gamma(L\times K_0)$, so the embeddings may depend continuously on a compact parameter.
+
+:::{prf:corollary} Squares and retracts of additive universal images, Corollary 4.24 of {cite}`LupiniOperatorImages2026`
+:label: cor-toi-additive-pair-factors
+
+For every pair $(F,N)$ as in {prf:ref}`prop-toi-additive-universal-pairs`, there is a
+homeomorphism of $F\times F$ onto $F$ mapping $N\times N$ onto $N$, and $R\times N$ is
+homeomorphic to $N$ for every retract $R$ of $N$.
+:::
+
+:::{prf:proof}
+The class $\Gamma$ is closed under finite products, so $N\times N\in\Gamma$, and the closed
+copy $N\times\{0\}$ makes it $\Gamma$-universal; it is a dense noncomplete range of a compact
+operator in $F\times F$. {prf:ref}`prop-toi-additive-universal-pairs` applies to
+$(F,N)$ and $(F\times F,N\times N)$. The space $N$ is a separable metrizable linear absolute
+retract and a $\sigma Z_\omega$-space ({prf:ref}`prop-toi-operator-small-universal`)
+homeomorphic to its square, so the factor theorem
+(Proposition 6.2 of {cite}`DobrowolskiMarciszewski2002`) gives $R\times N\cong N$.
+:::
+
+:::{prf:proposition} Retracts of countable powers, Proposition 4.25 of {cite}`LupiniOperatorImages2026`
+:label: prop-toi-operator-power-factors
+
+Let $N$ be a noncomplete operator image of a separable Fréchet space. Every retract $R$ of
+$N^{\mathbb N}$ satisfies $R\times N^{\mathbb N}\cong N^{\mathbb N}$.
+:::
+
+:::{prf:proof}
+The space $N^{\mathbb N}$ is separable, metrizable and locally convex, hence an absolute
+retract. Write $N=\bigcup_mZ_m$ with $Z_m$ a $Z_\omega$-set
+({prf:ref}`prop-toi-operator-small-universal`). The closed sets
+$Z_m\times N^{\mathbb N\setminus\{0\}}$ cover $N^{\mathbb N}$ and are $Z_\omega$-sets: change
+the first coordinate of a map from a cube so that it misses $Z_m$. So $N^{\mathbb N}$ is a
+$\sigma Z_\omega$-space, and reindexing gives $(N^{\mathbb N})^2\cong N^{\mathbb N}$; apply
+Proposition 6.2 of {cite}`DobrowolskiMarciszewski2002`.
+:::
+
+:::{prf:proposition} Square-stable operator images are pre-Hilbert, Proposition 4.27 of {cite}`LupiniOperatorImages2026`
+:label: prop-toi-square-stable-prehilbert
+
+Let $N$ be an operator image of a separable Fréchet space. If $N$ is homeomorphic to
+$N\times N$, then $N$ is homeomorphic to a pre-Hilbert space. For every operator image $N$,
+the space $N^{\mathbb N}$ is homeomorphic to a pre-Hilbert space.
+:::
+
+:::{prf:proof}
+If $N$ is complete, it is a separable Fréchet space, homeomorphic to a Euclidean space or
+to $\ell^2$. Otherwise $N$ is a metrizable locally convex space, hence an absolute retract,
+and its completion is an infinite-dimensional separable Fréchet space, which is not locally
+compact; so $N$ has the strong discrete approximation property
+(Proposition 5.2.1 of {cite}`BanakhRadulZarichnyi1996`), and it is a $\sigma Z_\omega$-space
+({prf:ref}`prop-toi-operator-small-universal`). Regarding $N$ as a closed convex subset
+of the linear metric space $N$, the criterion for square-stable spaces
+(Corollary 5.3.20 of {cite}`BanakhRadulZarichnyi1996`) gives a pre-Hilbert model. If $N=TX$, then
+$N^{\mathbb N}$ is the range of $T^{\mathbb N}\colon X^{\mathbb N}\to Y^{\mathbb N}$, an
+operator image homeomorphic to its square by interlacing coordinates, and the first assertion
+applies. For a complex model, apply this to the underlying real spaces: if $E$ is a real
+pre-Hilbert model, $E\oplus iE$ is a complex one, homeomorphic to $N\times N\cong N$. The
+locators in {cite}`BanakhRadulZarichnyi1996` are those of its electronic edition.
+:::
+
+This leaves the question of Banakh, Dobrowolski and Plichko open: a counterexample would have
+to fail square stability, and a pre-Hilbert model of $N^{\mathbb N}$ gives none for $N$
+(Remark 4.28 of {cite}`LupiniOperatorImages2026`).
+
+:::{prf:proposition} Pre-Hilbert models at the level $\boldsymbol\Pi^0_3$, Proposition 4.29 of {cite}`LupiniOperatorImages2026`
+:label: prop-toi-pi3-prehilbert-domain-cases
+
+Let $T\colon X\to Y$ be an injective operator between separable Banach spaces with
+$TX\in\boldsymbol\Pi^0_3(Y)$. Then $TX$ is homeomorphic to a pre-Hilbert space if
+(i) $X$ has the Radon–Nikodym property, or (ii) $X$ is complemented in
+$X^{**}$, or (iii) $X$ is $c_0$ or $C(K)$ for a countable compact metrizable space
+$K$, or (iv) $X$ is a Banach lattice and $T$ is weakly compact.
+:::
+
+:::{prf:proof}
+A closed range is homeomorphic to a Euclidean space or to $\ell^2$. Otherwise replace $Y$ by
+$\overline{TX}$. If $T$ is a $G_\delta$-embedding in the sense of p. 42 of {cite}`BDP2000`, its
+range is in $\mathrm D(\boldsymbol\Pi^0_2)$ and has one of the pre-Hilbert models of
+Theorems 1.8 and 3.1 of {cite}`BDP2000`. If not, Banakh's results identify the range with
+$\Sigma^{\mathbb N}$: in cases (i) and (ii) by Theorem 7.1(7),(8) of {cite}`Banakh2000`, in case
+(iii) by Theorem 7.3 of {cite}`Banakh2000`, and in case (iv) by
+Theorem 7.2(1) of {cite}`Banakh2000`. The space $\Sigma^{\mathbb N}$ is homeomorphic to a
+pre-Hilbert space, by {prf:ref}`prop-toi-square-stable-prehilbert` applied to an
+operator image homeomorphic to $\Sigma$, such as the range $S_0(\ell^1)$ of
+{prf:ref}`thm-toi-all-additive-universal`.
+:::
+
+:::{prf:proposition} A quotient estimate giving a topological splitting, Proposition 4.30 of {cite}`LupiniOperatorImages2026`
+:label: prop-toi-range-topological-splitting
+
+Let $T\colon X\to Y$ be an injective operator between separable Banach spaces, $X_1$ a closed
+subspace of $X$ and $q\colon X\to X/X_1$ the quotient map, and suppose that
+$\|qx\|\leq C\|Tx\|$ for all $x\in X$ and some $C<\infty$. Then, with the topologies induced
+by $Y$, $T(X)$ is homeomorphic to $T(X_1)\times(X/X_1)$. Consequently, if $T(X_1)$ is
+homeomorphic to a pre-Hilbert space, so is $T(X)$; this holds in particular if $T|_{X_1}$ is
+compact. If $T$ itself is compact, the estimate forces $X/X_1$ to be finite-dimensional.
+:::
+
+:::{prf:proof}
+The estimate makes $Q\colon T(X)\to X/X_1$, $Q(Tx)=qx$, continuous and linear. By the
+Bartle–Graves theorem {cite}`BartleGraves1952`, $q$ has a continuous right inverse
+$s\colon X/X_1\to X$, not necessarily linear. The maps $y\mapsto(y-Ts(Qy),Qy)$ and
+$(z,u)\mapsto z+Ts(u)$ are continuous and mutually inverse between $T(X)$ and
+$T(X_1)\times(X/X_1)$. A separable Banach space is homeomorphic to a Euclidean space or to
+$\ell^2$ {cite}`BessagaPelczynski1975`, and a product of pre-Hilbert spaces is pre-Hilbert. If
+$X_1$ is finite-dimensional the assertion is immediate; if $T|_{X_1}$ is compact and $X_1$
+infinite-dimensional, its range is homeomorphic to the range of a nuclear operator into
+$\ell^2$ ({prf:ref}`lem-toi-nuclear-transfer`), a pre-Hilbert space. Finally, $Q$ extends to
+a bounded operator on $\overline{T(X)}$, so if $T$ is compact, the quotient map $q=QT$ is
+compact and surjective, and its range is finite-dimensional.
+:::
+
+The estimate is an additional hypothesis, which holds for instance for $T=A\oplus B$ on
+$X_1\oplus X_2$, with $A$ compact and $B$ bounded below, into separate summands of the target.
+Two direct criteria are also available. An infinite-dimensional normed space that is a
+$\sigma Z_\omega$-space and is homeomorphic to its square is homeomorphic to the span of a
+subset of a linearly independent compact subset of $\ell^2$
+(Théorème 6 of {cite}`Cauty1993`); and every separable metrizable locally convex space that is
+a countable union of totally bounded sets is homeomorphic to a pre-Hilbert space
+(Corollary 2.8 of {cite}`BanakhCauty1997`), which applies to the ranges of compact operators
+(Remark 4.31 of {cite}`LupiniOperatorImages2026`).
+
+:::{prf:proposition} A test from the adjoint, Proposition 4.32 of {cite}`LupiniOperatorImages2026`
+:label: prop-toi-adjoint-saturation-test
+
+Let $T\colon X\to Y$ be an operator between separable Banach spaces, $E=X/\ker T$, and
+$S\colon E\to Y$ the induced injection. Put $C_T=\overline{S(B_E)}$ and
+$Z_T=\bigcup_mmC_T$. Then
+
+$$
+ Z_T=\{y\in Y:\text{there is }c<\infty\text{ with }|y^*(y)|\leq c\|S^*y^*\|\text{ for all }
+ y^*\in Y^*\},
+$$
+
+and $T(X)\in\mathrm D(\boldsymbol\Pi^0_2)(Y)$ if and only if $T(X)$ is a relative $G_\delta$
+subset of $Z_T$.
+:::
+
+:::{prf:proof}
+By the Hahn–Banach theorem, applied to the closed absolutely convex set $C_T$, $y\in C_T$ if
+and only if $|y^*(y)|\leq\|S^*y^*\|$ for every $y^*$; scaling gives the formula for $Z_T$, a
+countable union of closed sets. So a relative $G_\delta$ subset of $Z_T$ is in
+$\mathrm D(\boldsymbol\Pi^0_2)(Y)$. Conversely, let $H=S(E)=A\cap G$ with $G$ a $G_\delta$ set
+and $A=\bigcup_nF_n$, the $F_n$ closed. The closed sets $S^{-1}(F_n)$ cover $E$, so by the
+Baire category theorem $x_0+\rho B_E\subseteq S^{-1}(F_n)$ for some $x_0$, $\rho>0$ and $n$,
+and $Sx_0+\rho C_T\subseteq F_n$. Let
+$G_m=(Y\setminus mC_T)\cup\{y:Sx_0+(\rho/m)y\in G\}$ and $\widetilde G=\bigcap_mG_m$, a
+$G_\delta$ set. By linearity $H\subseteq Z_T\cap\widetilde G$; and if $y$ lies in the right
+side and $y\in mC_T$, then $Sx_0+(\rho/m)y$ lies in $G$ and in $F_n\subseteq A$, hence in $H$,
+and $y\in H$. So $H=Z_T\cap\widetilde G$.
+:::
+
+(sec-toi-avoidance)=
+## Haar-meagre sets and spaceability
+
+A Borel subset $A$ of an abelian Polish group $G$ is *Haar-meagre* if there are a
+compact metrizable space $K$ and a continuous map $f\colon K\to G$ such that $f^{-1}(A+g)$ is
+meagre in $K$ for every $g\in G$; a subset $A$ of a topological vector space is *spaceable*
+if $A\cup\{0\}$ contains a closed infinite-dimensional linear subspace
+(Section 8 of {cite}`LupiniOperatorImages2026`).
+
+:::{prf:proposition} Ranges of Banach spaces in $\mathbb R^{\mathbb N}$, Proposition 8.1 of {cite}`LupiniOperatorImages2026`
+:label: prop-toi-haar-meager-obstruction
+
+The range of every operator from a Banach space into $\mathbb R^{\mathbb N}$ is contained in a
+countable union of compact Haar-meagre sets. Consequently the Borel linear subspace of
+$\mathbb R^{\mathbb N}$ of Banakh and Jabłońska {cite}`BanakhJablonska2024`, which cannot be
+covered by countably many closed Haar-meagre sets, is not such a range.
+:::
+
+:::{prf:proof}
+If $T\colon X\to\mathbb R^{\mathbb N}$ is an operator from a Banach space, its coordinates are
+bounded on $B_X$, so $K=\overline{T(B_X)}$ is compact and $T(X)\subseteq\bigcup_mmK$. Every
+compact $L\subseteq\mathbb R^{\mathbb N}$ is Haar-meagre: with bounds $|z_n|\leq M_n$ on $L$,
+let $f\colon2^{\mathbb N}\to\mathbb R^{\mathbb N}$, $f(x)_n=(2M_n+1)x_n$; the preimage of a
+translate of $L$ has at most one point, as the two values of each coordinate are farther apart
+than the diameter of the coordinate of $L$, and so is meagre.
+:::
+
+:::{prf:proposition} Extending finite-dimensional avoidance, Proposition 8.2 of {cite}`LupiniOperatorImages2026`
+:label: prop-toi-finite-avoidance
+
+Let $Y$ be a separable Fréchet space, $N\subseteq Y$ a nonclosed operator image, and
+$L\subseteq Y$ a finite-dimensional subspace with $L\cap N=\{0\}$. There is a closed
+infinite-dimensional subspace $W\subseteq Y$ with $L\subseteq W$ and $W\cap N=\{0\}$. The
+same holds if $N$ is the nonclosed span of countably many ranges of operators from Banach
+spaces.
+:::
+
+:::{prf:proof}
+Let $N=T(X)$ and $q\colon Y\to Y/L$ be the quotient map. If $qN$ were closed, $N+L$ would be
+closed, and $(x+\ker T,l)\mapsto Tx+l$ would be a continuous bijection of
+$(X/\ker T)\oplus L$ onto $N+L$, an isomorphism by the open mapping theorem
+({prf:ref}`cor-open-mapping`), and $N$ would be closed. So $qN$ is a nonclosed range,
+and Proposition 2.4 of {cite}`KitsonTimoney2011` gives a closed infinite-dimensional
+$V\subseteq Y/L$ with $V\cap qN=\{0\}$; take $W=q^{-1}(V)$. For a span $N$ of countably many
+ranges, let $N_k$ be the partial sums. If $N+L$ were closed,
+Proposition 3.1 of {cite}`KitsonTimoney2011` would give $N+L=N_k+L$ for some $k$, hence $N=N_k$,
+as $L\cap N=\{0\}$, and the argument above would make $N$ closed. So $qN$ is not closed, and
+Theorem 3.3 of {cite}`KitsonTimoney2011` gives $V$ as before.
+:::
+
+:::{prf:example} Arbitrary families of ranges, Example 8.3 of {cite}`LupiniOperatorImages2026`
+:label: ex-toi-arbitrary-family-spaceability
+
+Let $f$ be a discontinuous linear functional on an infinite-dimensional real Banach space $H$
+and $Y=\ker f$, a dense proper hyperplane. For $y\in Y$, the map $t\mapsto ty$ from
+$\mathbb R$ to $H$ is continuous, and the span of all these ranges is $Y$. A linear subspace
+$L$ with $L\cap Y=\{0\}$ is mapped injectively into $\mathbb R$ by $f$, so $\dim L\leq1$, and
+$H\setminus Y$ is not spaceable. So countability is needed in
+{prf:ref}`prop-toi-finite-avoidance`; compare
+Remark 3.2 of {cite}`KitsonTimoney2011`.
+:::
