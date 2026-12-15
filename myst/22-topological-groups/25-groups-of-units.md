@@ -362,13 +362,14 @@ $a\mapsto a^{-1}$ is continuous on it and $\mathrm{GL}_{n-1}(A)$ is open in
 $\mathrm{M}_{n-1}(A)$, the set $V$ is open, and it contains $1$. Every $g\in V$ is
 invertible, since
 $$
-g=\begin{pmatrix}1&0\\ca^{-1}&1\end{pmatrix}
+\begin{aligned}
+g&=\begin{pmatrix}1&0\\ca^{-1}&1\end{pmatrix}
 \begin{pmatrix}a&0\\0&s\end{pmatrix}
-\begin{pmatrix}1&a^{-1}b\\0&1\end{pmatrix},
-\qquad
-g^{-1}=\begin{pmatrix}1&-a^{-1}b\\0&1\end{pmatrix}
+\begin{pmatrix}1&a^{-1}b\\0&1\end{pmatrix},\\
+g^{-1}&=\begin{pmatrix}1&-a^{-1}b\\0&1\end{pmatrix}
 \begin{pmatrix}a^{-1}&0\\0&s^{-1}\end{pmatrix}
 \begin{pmatrix}1&0\\-ca^{-1}&1\end{pmatrix}.
+\end{aligned}
 $$
 So $\mathrm{GL}_n(A)$ is open in $\mathrm{M}_n(A)$, by
 {prf:ref}`prop-open-units-criterion`, and $g\mapsto g^{-1}$ is continuous
