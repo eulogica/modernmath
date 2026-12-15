@@ -236,7 +236,7 @@ discrete ({prf:ref}`prop-translations`).
 The group $\mathrm{SL}_2(\mathbb{R})$ acts continuously on the upper half-plane
 $\mathbb{H}=\{z\in\mathbb{C}:\operatorname{Im}z>0\}$ by
 $$
-\begin{pmatrix}a&b\\c&d\end{pmatrix}z=\frac{az+b}{cz+d}.
+gz=\frac{az+b}{cz+d},\qquad g=\begin{pmatrix}a&b\\c&d\end{pmatrix}.
 $$
 Every discrete subgroup of $\mathrm{SL}_2(\mathbb{R})$ acts properly
 discontinuously on $\mathbb{H}$; compare
