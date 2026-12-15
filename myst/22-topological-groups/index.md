@@ -24,7 +24,7 @@ algebraic systems* covers
 [subgroups, quotients, products, inverse limits and the isomorphism theorems](#sec-subgroups-quotients-products),
 [separation](#sec-separation), where a $T_0$ group turns out to be completely
 regular, [the connected component and its relatives](#sec-connectedness), the
-[left, right, two-sided and Roelcke uniformities](#sec-group-uniformities) and
+[left, right, two-sided and Roelcke uniformities and uniform groups](#sec-group-uniformities) and
 the [Raikov and Weil completions](#sec-group-completions). It then turns to
 [Polish groups and their metrics](#sec-polish-groups),
 [subgroups, quotients and homomorphisms](#sec-subgroups-quotients) and
