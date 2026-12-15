@@ -297,17 +297,6 @@ Chapter III, §2, no. 8, Proposition 24 of {cite}`Bourbaki1989`):
 1. the map $G\to f(G)$ induced by $f$ is a quotient map;
 1. for every neighbourhood $U$ of $e_G$, $f(U)$ is a neighbourhood of
    $e_H$ in $f(G)$.
-
-Bourbaki states (v) with neighbourhoods of $e_H$ in $H$; the proof, through
-Proposition 15 of no. 5 applied to the action of $G$ on $f(G)$, gives it with
-neighbourhoods in $f(G)$, as here
-(Chapter III, §2, no. 8, Proposition 24 of {cite}`Bourbaki1989`). This notion
-differs from that of a strict morphism in a quasi-abelian category
-(compare {prf:ref}`def-strict-morphism`): in the quasi-abelian category of
-Hausdorff abelian topological groups the image of a morphism is the closure of
-its set-theoretic image, and a morphism is strict in that sense if and only if
-it is a strict morphism with closed image (see also
-{prf:ref}`prop-hausdorff-abelian-quasi-abelian`).
 :::
 
 :::{prf:proof}
@@ -321,6 +310,21 @@ only if $f'$ is open, which is (iii); and $f'$ is open if and only if it is a
 quotient map ({prf:ref}`prop-quotient-homomorphisms-open`), which is
 (iv). Finally, (iii) and (v) are equivalent by
 {prf:ref}`prop-continuous-homomorphisms`, applied to $f'$.
+:::
+
+:::{prf:remark}
+:label: rem-strict-morphisms
+
+Bourbaki states (v) with neighbourhoods of $e_H$ in $H$; the proof, through
+Proposition 15 of no. 5 applied to the action of $G$ on $f(G)$, gives it with
+neighbourhoods in $f(G)$, as here
+(Chapter III, §2, no. 8, Proposition 24 of {cite}`Bourbaki1989`). The notion of
+strict morphism of {prf:ref}`prop-strict-morphisms` differs from that of a strict morphism in a quasi-abelian category
+(compare {prf:ref}`def-strict-morphism`): in the quasi-abelian category of
+Hausdorff abelian topological groups the image of a morphism is the closure of
+its set-theoretic image, and a morphism is strict in that sense if and only if
+it is a strict morphism with closed image (see also
+{prf:ref}`prop-hausdorff-abelian-quasi-abelian`).
 :::
 
 :::{prf:corollary} Products of strict morphisms

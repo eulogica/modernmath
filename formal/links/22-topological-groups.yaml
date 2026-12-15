@@ -223,8 +223,9 @@ prop:compact-open-subgroups:
       open subgroup is finite. Subgroup.quotient_finite_of_isOpen' is the second
       assertion, for a compact topological group: an open subgroup K of an
       open subgroup U, open in the topology induced on U, has finite index in U.
-      Neither assumes the group to be Hausdorff; CompactSpace says that every
-      open cover has a finite subcover, as in the statement.
+      Neither assumes the group to be Hausdorff; CompactSpace, defined through
+      filters, is equivalent to every open cover having a finite subcover
+      (isCompact_iff_finite_subcover), as in the statement.
     checked: 2026-12-15
 
 prop:quotient-homomorphisms-open:
