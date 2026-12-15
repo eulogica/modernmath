@@ -114,7 +114,7 @@ $C_a$ acts on the right on the $n$ cosets $Ug$, freely, because $Ugh=Ug$ with $h
 means $ghg^{-1}\in U$, so $h=e$; hence there are $n/a$ double cosets $UgC_a$, which are
 the vertices of $U\backslash X$ of the first kind, and likewise $n/b$ vertices of the
 second kind. A basis of $U$ therefore has $1+n-n/a-n/b$ elements
-(Chapter I, §3.3, Theorem 4$'$(b) of {cite}`Serre2003`).
+(Chapter I, §3.3, Theorem 4'(b) of {cite}`Serre2003`).
 :::
 
 :::{prf:definition} Graphs of groups and their fundamental groups
