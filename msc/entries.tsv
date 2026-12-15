@@ -53,7 +53,7 @@ stem	primary	secondary	note
 16-associative-rings/03-density-theorem	16D60	16N60	MSC puts primitive rings in 16D60
 16-associative-rings/04-regular-rings	16E50		
 16-associative-rings/05-principal-right-ideals	16E50	06C20	coordinatisation of continuous geometries
-16-associative-rings/06-unit-regular	16E50	16U60	
+16-associative-rings/06-unit-regular	16E50	16U60 16D70	
 16-associative-rings/07-division-rings	16K40	16K20 12E15	
 16-associative-rings/08-maximal-subfields	16K20	16K50	
 16-associative-rings/09-central-simple-algebras	16K50	16K20	
