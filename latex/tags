@@ -4758,3 +4758,6 @@ F09Y prop:uniform-groups
 F09Z cor:uniform-homomorphisms
 F0A0 prop:metrizable-quotients-complete
 F0A1 thm:bilinear-extension
+F0A2 prop:translates-of-compact-sets
+F0A3 prop:one-compact-neighbourhood
+F0A4 thm:positive-haar-measure

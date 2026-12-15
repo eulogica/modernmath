@@ -6,8 +6,12 @@ of the identity. They are stable under closed subgroups, quotients and finite
 products, they are complete, an open mapping theorem holds for them, and they
 carry Haar measures, unique up to a constant: on every locally compact group
 there is a non-zero translation-invariant integral of the continuous functions
-with compact support. The second countable ones are the locally compact
-Polish groups of [](#sec-locally-compact).
+with compact support. A single compact set with non-empty interior already
+makes a topological group locally compact, in the sense that every
+neighbourhood of every point contains a compact neighbourhood, and sets of
+positive finite Haar measure have products with non-empty interior. The second
+countable ones are the locally compact Polish groups of
+[](#sec-locally-compact).
 
 :::{prf:definition} Locally compact group
 :label: def-locally-compact-group
@@ -58,6 +62,78 @@ Let $G$ be a locally compact group.
    compact open subgroup is locally compact; and a real or complex normed space
    is locally compact only if it is finite-dimensional
    (Examples 8.1.5 and 8.1.6 of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
+
+The next two statements are formalised in Mathlib, in the files
+`Mathlib/Topology/Algebra/Group/Basic.lean` and
+`Mathlib/Topology/Algebra/Group/Pointwise.lean` (Johannes Hölzl, Mario
+Carneiro and Patrick Massot). They concern arbitrary topological groups, not
+assumed Hausdorff.
+
+:::{prf:proposition} Translates of compact sets
+:label: prop-translates-of-compact-sets
+
+Let $G$ be a topological group and $K$ a compact subset of $G$.
+
+1. If $V\subseteq G$ has non-empty interior, then there are finitely many
+   $g_1,\dots,g_n\in G$ with $K\subseteq g_1V\cup\dots\cup g_nV$.
+1. If $G$ is not compact and $L$ is a compact subset of $G$, then there is
+   $g\in G$ with $K\cap gL=\emptyset$.
+:::
+
+:::{prf:proof}
+(i) Let $W$ be the interior of $V$ and $x\in W$. For $k\in K$ the set
+$kx^{-1}W$ is open, because left translations are homeomorphisms
+({prf:ref}`prop-translations`), and it contains $k=kx^{-1}x$. As $K$ is
+compact, finitely many of these sets, say those for $k_1,\dots,k_n$, cover
+$K$; then $K\subseteq\bigcup_{i}k_ix^{-1}V$, and we put $g_i=k_ix^{-1}$.
+
+(ii) The map $G\times G\to G$, $(x,y)\mapsto xy^{-1}$, is continuous
+({prf:ref}`def-topological-group`), so $KL^{-1}$, the image of the
+compact space $K\times L$, is compact. Since $G$ is not compact,
+$KL^{-1}\neq G$; let $g\in G\setminus KL^{-1}$. If there were
+$k\in K\cap gL$, then $k=gl$ for some $l\in L$, and $g=kl^{-1}$ would lie in
+$KL^{-1}$. So $K\cap gL=\emptyset$.
+:::
+
+:::{prf:proposition} One compact neighbourhood
+:label: prop-one-compact-neighbourhood
+
+Let $G$ be a topological group.
+
+1. If some point of $G$ has a compact neighbourhood, then every
+   neighbourhood of every point of $G$ contains a compact neighbourhood of that
+   point.
+1. Let $X$ be a $T_1$ space, $0$ a point of $X$ and $f\colon G\to X$ a
+   continuous map such that $\{x\in G:f(x)\neq0\}$ is contained in a compact
+   subset of $G$; for instance, $f$ may be a continuous function with compact
+   support. Then either $f(x)=0$ for every $x\in G$, or every neighbourhood of
+   every point of $G$ contains a compact neighbourhood of that point.
+1. If $G$ is separable and every point of $G$ has a compact neighbourhood
+   (by (i), it suffices that one point has one), then $G$ is
+   $\sigma$-compact, that is, a countable union of compact sets.
+:::
+
+:::{prf:proof}
+(i) Let $K$ be a compact neighbourhood of $x\in G$, let $y\in G$ and let $U$
+be a neighbourhood of $y$. The set $yx^{-1}K$ is compact and a neighbourhood of
+$y$, since left translations are homeomorphisms
+({prf:ref}`prop-translations`). As $G$ is regular
+({prf:ref}`prop-separation-axioms`), $y$ has a closed neighbourhood
+$F\subseteq U$. Then $F\cap yx^{-1}K$ is a closed subset of a compact set,
+hence compact, and it is a neighbourhood of $y$ contained in $U$.
+
+(ii) Suppose that $f(x)\neq0$ for some $x\in G$, and let $C$ be a compact set
+containing $\{f\neq0\}$. Since $X$ is $T_1$, the point $0$ is closed, so
+$\{f\neq0\}=f^{-1}(X\setminus\{0\})$ is open; it contains $x$, so $C$ is a
+compact neighbourhood of $x$, and (i) applies.
+
+(iii) Let $L$ be a compact neighbourhood of $e_G$ and $(d_n)_{n\in\mathbb{N}}$ a
+sequence whose set of terms is dense in $G$. Each $Ld_n^{-1}$ is compact,
+since right translations are homeomorphisms
+({prf:ref}`prop-translations`). For $x\in G$, the set $x^{-1}L$ is a
+neighbourhood of $x^{-1}$, so it contains some $d_n$; then $xd_n\in L$, that
+is, $x\in Ld_n^{-1}$. So $G=\bigcup_{n}Ld_n^{-1}$.
+:::
 
 :::
 
@@ -129,4 +205,35 @@ locally compact abelian group has a discrete subgroup with compact quotient,
 and in general $G$ has a compactly generated open subgroup with discrete
 quotient (Lemma 12.2.8 and the proof of
 Theorem 12.2.9 of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
+:::
+
+The Haar measures of Mathlib are in the files
+`Mathlib/MeasureTheory/Group/Measure.lean` and
+`Mathlib/MeasureTheory/Measure/Haar/Basic.lean` (Floris van Doorn) and
+`Mathlib/MeasureTheory/Measure/Haar/Unique.lean` (Sébastien Gouëzel);
+the second assertion of the next theorem is formalised there for the Haar
+measures in the sense of Mathlib.
+
+:::{prf:theorem} Sets of positive Haar measure
+:label: thm-positive-haar-measure
+
+Let $G$ be a locally compact group, $I$ a left Haar integral on $G$
+({prf:ref}`thm-haar-integral`) and $\lambda$ the left Haar measure that $I$
+defines on the Borel sets of $G$: for every open set $U\subseteq G$,
+
+$$
+\lambda(U)=\sup\{I(f):f\in C_0(G),\ 0\leq f\leq\mathbf{1}_U\},
+$$
+
+where $\mathbf{1}_U$ is the indicator function of $U$, and
+$\lambda(A)=\inf\{\lambda(U):U\supseteq A\text{ open}\}$ for every Borel set
+$A$ ((11.11), (11.20), (11.22) and (15.8) of {cite}`HewittRoss1979`). Let $A$ and
+$B$ be Borel subsets of $G$ with $0<\lambda(A)<\infty$ and
+$0<\lambda(B^{-1})<\infty$. Then $AB$ contains a non-empty open set, and
+$AA^{-1}$ is a neighbourhood of $e_G$ ((20.17) of {cite}`HewittRoss1979`). The
+hypothesis $\lambda(A)<\infty$ cannot be dropped: if $\mathbb{R}_d$ denotes
+the additive group of real numbers with the discrete topology and
+$G=\mathbb{R}\times\mathbb{R}_d$, the set $A=\{0\}\times\mathbb{R}_d$ has
+$\lambda(A)=\infty$, and $A-A=A$ is not a neighbourhood of $(0,0)$
+(the footnote to the proof of (20.17) of {cite}`HewittRoss1979`).
 :::
