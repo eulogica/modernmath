@@ -87,12 +87,7 @@ ring that is a division ring is either connected or totally disconnected
 :::{prf:theorem} Completion of a topological ring
 :label: thm-ring-completion
 
-Let $E$, $F$ and $G$ be complete Hausdorff abelian topological groups, $A$ a
-dense subgroup of $E$ and $B$ a dense subgroup of $F$. Every continuous
-$\mathbb{Z}$-bilinear map $A\times B\to G$ extends by continuity to a
-continuous $\mathbb{Z}$-bilinear map $E\times F\to G$
-(Chapter III, §6, no. 5, Theorem 1 of {cite}`Bourbaki1989`). Consequently every
-Hausdorff topological ring $A$ is topologically isomorphic to a dense subring
+Every Hausdorff topological ring $A$ is topologically isomorphic to a dense subring
 of a complete Hausdorff ring $\widehat A$, unique up to isomorphism, its
 *completion*; $\widehat A$ is commutative, or has an identity, if $A$
 has, and every continuous homomorphism from $A$ to a complete Hausdorff ring
@@ -102,10 +97,41 @@ it of {cite}`Bourbaki1989`; Section 16.1 of {cite}`AussenhoferDikranjanGiordanoB
 :::
 
 :::{prf:proof}
-The additive group of $A$ has a completion by {prf:ref}`thm-weil-completion`;
-the multiplication, a continuous $\mathbb{Z}$-bilinear map, extends to it by
-the first statement, and it remains associative and distributive by the
-principle of extension of identities (Chapter III, §6, no. 5 of {cite}`Bourbaki1989`).
+We use repeatedly that two continuous maps into a Hausdorff space that agree
+on a dense subset are equal, since the set where they agree is closed. The
+additive group of $A$ is abelian, so its left and right uniformities coincide,
+and it has a completion $\widehat A$ ({prf:ref}`thm-weil-completion`
+and {prf:ref}`thm-raikov-completion`): a complete Hausdorff abelian group
+containing $A$, with its topology, as a dense subgroup. The multiplication of
+$A$, as a map from $A\times A$ to $\widehat A$, is continuous, and it is
+$\mathbb{Z}$-bilinear because it is distributive; by
+{prf:ref}`thm-bilinear-extension` it extends to a continuous
+$\mathbb{Z}$-bilinear map $\widehat A\times\widehat A\to\widehat A$, and
+bilinearity is the distributivity of this multiplication. It is associative,
+because $(x,y,z)\mapsto(xy)z$ and $(x,y,z)\mapsto x(yz)$ are continuous on
+$\widehat A^3$ and agree on the dense subset $A^3$. So $\widehat A$ is a
+complete Hausdorff topological ring ({prf:ref}`def-topological-ring`)
+containing $A$ as a dense subring. In the same way, if $A$ is commutative,
+$(x,y)\mapsto xy$ and $(x,y)\mapsto yx$ agree on $A^2$, so $\widehat A$ is
+commutative; and if $A$ has an identity $1$, the maps $x\mapsto 1x$ and
+$x\mapsto x1$ agree with the identity map on $A$, so $1$ is an identity of
+$\widehat A$.
+
+Let $\varphi$ be a continuous homomorphism from $A$ to a complete Hausdorff
+ring $B$. As a continuous homomorphism of the additive groups, it extends
+uniquely to a continuous homomorphism $\widehat\varphi\colon\widehat A\to B$
+of additive groups ({prf:ref}`thm-raikov-completion`). The continuous maps
+$(x,y)\mapsto\widehat\varphi(xy)$ and
+$(x,y)\mapsto\widehat\varphi(x)\widehat\varphi(y)$ agree on $A\times A$, so
+$\widehat\varphi$ is multiplicative, and it maps the identity to
+$\varphi(1)$ when $A$ has one; it is the only continuous extension, since any
+two agree on $A$. Finally, if $C$ is another complete Hausdorff ring containing
+$A$ as a dense subring with its topology, the additive group of $C$ is a
+completion of that of $A$ ({prf:ref}`def-raikov-completion`), so what
+was just shown applies to $C$ as well: the inclusions of $A$ in $C$ and in
+$\widehat A$ extend to continuous homomorphisms $\widehat A\to C$ and
+$C\to\widehat A$ whose composites extend the identity of $A$, and so are the
+identities. Hence $\widehat A$ and $C$ are topologically isomorphic rings.
 :::
 
 :::{prf:definition} Topological modules
