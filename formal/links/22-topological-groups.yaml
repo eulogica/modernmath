@@ -11,7 +11,7 @@ thm:open-mapping-locally-compact:
       assertion, since a compact group is σ-compact and its image in a
       Hausdorff group is compact, hence a Baire space. The identification of H
       with G/ker f is not part of the declaration.
-    checked: 2026-11-29
+    checked: 2026-12-15
 
 # Batch 1 of the import of topological groups from Mathlib (14 December 2026):
 # the foundations, entries 01-06 and 19. Statements that ModernMath already had.
@@ -546,3 +546,108 @@ prop:compact-sets-in-groups:
       map (QuotientGroup.isClosedMap_coe, for any compact subgroup). That G is
       compact, or locally compact, when K and G/K are is not stated.
     checked: 2026-12-14
+
+# Batch 4 of the import of topological groups from Mathlib (15 December 2026):
+# compact and locally compact groups, entries 19-21.
+
+prop:translates-of-compact-sets:
+  - decl: [compact_covered_by_mul_left_translates, exists_disjoint_smul_of_isCompact]
+    match: same
+    note: >-
+      For any topological group, Hausdorff or not. Item (i): for a compact set K
+      and a set V with non-empty interior there is a finite set t with K
+      contained in the union over g in t of (g * ·)⁻¹' V, that is, of the left
+      translates g⁻¹V. Item (ii): with NoncompactSpace G and K, L compact, there
+      is g with Disjoint K (g • L).
+    checked: 2026-12-15
+
+prop:one-compact-neighbourhood:
+  - decl: [IsCompact.locallyCompactSpace_of_mem_nhds_of_group, eq_zero_or_locallyCompactSpace_of_support_subset_isCompact_of_group, HasCompactSupport.eq_zero_or_locallyCompactSpace_of_group, SeparableWeaklyLocallyCompactGroup.sigmaCompactSpace]
+    match: same
+    note: >-
+      For any topological group, Hausdorff or not. LocallyCompactSpace G says
+      that every neighbourhood of every point contains a compact neighbourhood.
+      Item (i): a compact set K with K ∈ 𝓝 x gives LocallyCompactSpace G. Item
+      (ii): for a continuous f from G to a T1 space with a zero, whose support
+      {x | f x ≠ 0} lies in a compact set, f = 0 or LocallyCompactSpace G; the
+      HasCompactSupport version is the case of a compact closure of the support.
+      Item (iii): SeparableSpace G and WeaklyLocallyCompactSpace G (every point
+      has a compact neighbourhood) give SigmaCompactSpace G, as an instance.
+    checked: 2026-12-15
+
+thm:positive-haar-measure:
+  - decl: [MeasureTheory.Measure.div_mem_nhds_one_of_haar_pos_ne_top, MeasureTheory.Measure.div_mem_nhds_one_of_haar_pos]
+    match: partial
+    note: >-
+      Mathlib's Steinhaus theorem: on a locally compact group (Hausdorff not
+      assumed), for a Haar measure μ in the sense of Mathlib (IsHaarMeasure:
+      left invariant, finite on compact sets, positive on non-empty open sets)
+      that is inner regular for compact sets on sets of finite measure
+      (InnerRegularCompactLTTop), and a measurable E with 0 < μ E < ∞ (BorelSpace
+      G is assumed, so the measurable sets are the Borel sets), the set
+      E / E = {ab⁻¹ : a, b ∈ E} is a neighbourhood of 1; for an InnerRegular μ
+      the hypothesis μ E < ∞ is dropped. That the measure defined from a left
+      Haar integral as in the statement satisfies these hypotheses is not part
+      of the declarations, and the assertion on AB has no counterpart.
+    checked: 2026-12-15
+
+thm:haar-integral:
+  - decl: [MeasureTheory.Measure.haarMeasure, MeasureTheory.Measure.isHaarMeasure_haarMeasure, MeasureTheory.Measure.regular_haarMeasure, MeasureTheory.Measure.isMulLeftInvariant_eq_smul_of_regular, MeasureTheory.measure_univ_of_isMulLeftInvariant]
+    match: partial
+    note: >-
+      Mathlib works with left Haar measures, not with integrals on C_0(G). For a
+      compact set K₀ with non-empty interior, haarMeasure K₀ is a regular Haar
+      measure (left invariant Borel measure, finite on compact sets, positive on
+      non-empty open sets); on a locally compact group, a
+      regular left invariant measure is a constant multiple of a regular Haar
+      measure (isMulLeftInvariant_eq_smul_of_regular); and on a weakly locally
+      compact group that is not compact, a left invariant measure that is
+      positive on non-empty open sets has infinite total mass. Haar integrals,
+      right Haar measures, the finiteness of the measure of a compact group and
+      its normalised two-sided invariant measure are not among these
+      declarations.
+    checked: 2026-12-15
+
+thm:haar:
+  - decl: [MeasureTheory.Measure.haarMeasure, MeasureTheory.Measure.isHaarMeasure_haarMeasure, MeasureTheory.Measure.sigmaFinite_haarMeasure, MeasureTheory.Measure.haarMeasure_unique]
+    match: partial
+    note: >-
+      Existence and uniqueness of the left Haar measure: for a compact set K₀
+      with non-empty interior, haarMeasure K₀ is a Haar measure (left invariant,
+      finite on compact sets, positive on non-empty open sets), σ-finite in a
+      second countable group, and in a second countable group every σ-finite
+      left invariant measure μ equals μ K₀ times haarMeasure K₀. The right Haar
+      measure, its equivalence with the left one, the coincidence of the two
+      for abelian and compact groups and the normalisation of the compact case
+      are not among these declarations.
+    checked: 2026-12-15
+
+thm:van-dantzig:
+  - decl: [IsTopologicalGroup.exist_openSubgroup_sub_clopen_nhds_of_one, IsTopologicalGroup.exist_openNormalSubgroup_sub_clopen_nhds_of_one, ProfiniteGrp.exist_openNormalSubgroup_sub_open_nhds_of_one]
+    match: partial
+    note: >-
+      Only the compact case. In a compact topological group every clopen set
+      containing 1 contains an open subgroup, and indeed an open normal
+      subgroup; if the compact group moreover has a basis of clopen sets
+      (ZeroDimensionalSpace, assumed in place of total disconnectedness), every
+      open set containing 1 contains an open normal subgroup. An open subgroup
+      of a compact group is compact, but that is not part of these
+      declarations. The theorem for locally compact groups that are not
+      compact, and the abelian case, are not formalised.
+    checked: 2026-12-15
+
+prop:locally-compact-permanence:
+  - decl: [IsClosed.locallyCompactSpace, Pi.locallyCompactSpace_of_finite, Pi.locallyCompactSpace, QuotientGroup.instLocallyCompactSpace]
+    match: partial
+    note: >-
+      For locally compact spaces in the sense of LocallyCompactSpace (Hausdorff
+      not assumed): a closed subspace of a locally compact space is locally
+      compact; a finite product of locally compact spaces is locally compact, and
+      so is any product of spaces that are both locally compact and compact; and
+      the quotient G ⧸ N of a locally compact topological group by any subgroup
+      N is locally compact (Mathlib needs only separately continuous
+      multiplication).
+      The converse for infinite products, the lifting of compact subsets of
+      G/H, paracompactness and items (iii) and (iv) are not among these
+      declarations.
+    checked: 2026-12-15

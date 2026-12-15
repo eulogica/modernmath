@@ -5,7 +5,10 @@ Hjorth's theory of turbulence gives a dynamical obstruction to classification
 by countable structures. Actions of $S_\infty$ cannot be turbulent, and a
 turbulent orbit equivalence relation is not Borel reducible to any orbit
 equivalence relation of $S_\infty$. The translation actions of the classical
-sequence spaces are turbulent.
+sequence spaces are turbulent, and so are the translation actions of all the
+nonclosed ranges of operators between separable Fréchet spaces; this last result
+is from a preprint of Lupini posted on Zenodo {cite}`LupiniOperatorImages2026`, which
+has not been refereed, and is proved here by its arguments.
 
 :::{prf:definition} Local orbits
 :label: def-local-orbit
@@ -80,6 +83,37 @@ $\mathbb{R}^{\mathbb{N}}$, so their translation actions are turbulent by
 isomorphic to a Polish $S_\infty$-space
 ({prf:ref}`thm-topological-realisation`), so
 {prf:ref}`thm-hjorth-turbulence` applies.
+:::
+
+:::{prf:corollary} The closed-range dichotomy, Corollary 8.4 of {cite}`LupiniOperatorImages2026`
+:label: cor-cc-translation-dichotomy
+
+Let $T\colon X\to Y$ be an injective operator between separable real or complex
+Fréchet spaces, $N=T(X)$, $Z=\overline N$, and $E^Y_N$ the coset equivalence relation
+of $N$ on $Y$. The following are equivalent: (i) $N$ is closed in $Y$; (ii) $E^Y_N$ is
+smooth; (iii) $E^Y_N$ is classifiable by countable structures. If $N\neq Z$, the action
+of $X$ on $Z$ by $x\cdot z=z+Tx$ is turbulent. Moreover, for every nonempty open
+$U\subseteq Y$, the restriction of $E^Y_N$ to $U$ is classifiable by countable structures
+if and only if $N$ is closed.
+:::
+
+:::{prf:proof}
+The range $N$ is Borel by the Lusin–Souslin theorem ({prf:ref}`thm-lusin-souslin`).
+If $N$ is closed, the continuous quotient map $Y\to Y/N$ witnesses smoothness, also on
+$U$, and smooth relations are classifiable by countable structures. Suppose $N\neq Z$.
+The orbits $z+N$ are dense in $Z$, and meagre: otherwise the Borel subgroup $N$ would be
+nonmeagre in $Z$, hence open by Pettis's theorem ({prf:ref}`thm-pettis`), and an open
+dense subgroup is all of $Z$. Let $z\in Z$, let $O$ be an open neighbourhood of $z$ in $Z$,
+$V$ a neighbourhood of $0$ in $X$, and $W\subseteq O$ a convex open neighbourhood of $z$.
+For $z+Tx\in W$, choose $m\geq1$ with $x/m\in V$; the points $z+jTx/m$, $0\leq j\leq m$,
+lie in $W$, so the local orbit $O(z,O,V)$ contains $(z+N)\cap W$, which is dense in $W$.
+So the action is turbulent, and by Hjorth's turbulence theorem
+({prf:ref}`thm-hjorth-turbulence`) $E^Z_N$ is not classifiable by countable
+structures, nor is $E^Y_N$, which contains it. Finally, let $y_0\in U$,
+$O_0=(U-y_0)\cap Z$, and $\{d_j\}$ a countable dense subset of $N$. For $z\in Z$ let $j(z)$
+be the least $j$ with $z+d_j\in O_0$, which exists by density and depends Borel on $z$ as
+$O_0$ is open; then $z\mapsto y_0+z+d_{j(z)}$ reduces $E^Z_N$ to the restriction of
+$E^Y_N$ to $U$, as the added vectors lie in $N$.
 :::
 
 :::{prf:theorem} {cite:t}`DoughertyHjorth1999`

@@ -20,8 +20,8 @@ the [tree of ModernMath](https://modernmath.com/msc/20-XX/) shows the area
 with its sub-areas and subjects. *20Bxx Permutation groups* treats
 [automorphism groups of countable structures](#sec-automorphism-groups).
 *20Exx Structure and classification of infinite or finite groups* treats
-[profinite groups](#sec-profinite) and [groups acting on trees](#sec-groups-acting-on-trees), with
-amalgamated free products, HNN extensions and graphs of groups. *20Fxx Special aspects of infinite or
+[groups acting on trees](#sec-groups-acting-on-trees), with amalgamated free products,
+HNN extensions and graphs of groups, and [profinite groups](#sec-profinite). *20Fxx Special aspects of infinite or
 finite groups* turns to [left-orderable groups](#sec-left-orderable) and
 [the criteria for left-orderability](#sec-orderability-criteria), the
 [realisation of orders by actions on the line](#sec-dynamical-realisation),
@@ -69,7 +69,8 @@ group $G$ is $1_G$, and *isomorphic* means isomorphic as topological groups
 of a group $G$ is $e_G$, or $e$, compact groups are Hausdorff, and a space is
 *totally disconnected* if its connected components are points, as in
 Chapter I, §11, no. 5 of {cite}`Bourbaki1989`.
-In [](#sec-groups-acting-on-trees)–[](#sec-acylindrically-hyperbolic),
+In [](#sec-groups-acting-on-trees) and
+[](#sec-left-orderable)–[](#sec-acylindrically-hyperbolic),
 graphs are graphs in the sense of Serre ({prf:ref}`def-serre-graph`), with an
 inverse for every edge; metric graphs, such as Cayley graphs, have edges of length one;
 and actions of groups on metric spaces are by isometries.
