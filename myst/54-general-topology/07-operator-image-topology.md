@@ -14,7 +14,10 @@ absolute Borel classes, it is determined up to homeomorphism by that class
 ([](#sec-toi-smallness)). For every countable ordinal $\alpha$, some
 operator image of $\ell^1$ is an absorbing space for the absolute class
 $\boldsymbol\Sigma^0_{1+\alpha+1}$, while its images of balls are universal for
-$\boldsymbol\Pi^0_{1+\alpha}$ ([](#sec-toi-bv-universality)). The Borel
+$\boldsymbol\Pi^0_{1+\alpha}$ ([](#sec-toi-bv-universality)). The range of a
+compact operator from a Banach space is homeomorphic to the range of a nuclear
+operator with the same domain into any infinite-dimensional separable Banach space
+([](#sec-toi-nuclear)). The Borel
 classes of operator images in their targets, and the topologies they carry as
 Fréchet subspaces, are treated in [](#sec-operator-ranges).
 
@@ -343,16 +346,12 @@ Banakh and Cauty (Théorème 1.1 of {cite}`BanakhCauty1997`) shows that two
 $\Gamma$-absorbing noncomplete operator images are homeomorphic.
 :::
 
-(sec-toi-bv-universality)=
-## Universal additive operator images on $\ell^1$
+(sec-toi-nuclear)=
+## Nuclear presentations
 
-The operator images of this subsection have the single Banach space $\ell^1$ as
-domain, and are universal for every additive absolute class
-$\boldsymbol\Sigma^0_{1+\alpha+1}$; the images of the balls of a suitable
-equivalent norm are universal for $\boldsymbol\Pi^0_{1+\alpha}$. They are built from
-sequences of bounded variation by a transfinite induction, which controls the
-isomorphisms of the kernels uniformly, as a limit step takes a countable direct
-sum.
+The topology of an operator image of a compact operator does not depend on the
+target: it is also the range of a nuclear operator with the same domain into any
+infinite-dimensional separable Banach space.
 
 :::{prf:definition} Nuclear operators and approximation numbers, Section 2.3, Theorem 4.15 of {cite}`LupiniOperatorImages2026`
 :label: def-toi-nuclear
@@ -368,6 +367,89 @@ $$
  a_n(S)=\inf\{\|S-R\|:R\colon X\to F\text{ is an operator of rank less than }n\}.
 $$
 :::
+
+:::{prf:lemma} Nuclear transfer with the same domain, Lemma 2.7 of {cite}`LupiniOperatorImages2026`
+:label: lem-toi-nuclear-transfer
+
+Let $T\colon X\to Y$ be a compact injective operator from an infinite-dimensional
+separable Banach space $X$ into a separable Fréchet space $Y$. For every
+infinite-dimensional separable Banach space $F$ and every sequence of positive
+numbers $\varepsilon_n\downarrow0$, there is an injective nuclear operator
+$S\colon X\to F$ with dense range such that $a_n(S)\leq\varepsilon_n$ for every
+$n\geq1$ and $S(X)$ is homeomorphic to $T(X)$.
+:::
+
+:::{prf:proof}
+Suppose first that $Y$ is a Banach space, and put $Y_0=\overline{T(X)}$. Choose
+biorthogonal systems $(u_n,u_n^*)_{n\geq1}$ in $Y_0\times Y_0^*$ and
+$(v_n,v_n^*)_{n\geq1}$ in $F\times F^*$ such that the spans of the $u_n$ and of the
+$v_n$ are dense and the functionals $u_n^*$ separate the points of $Y_0$; such
+systems exist in every separable Banach space, and are the ones used in the
+proof of Proposition 2.1 of {cite}`BDP2000`. For positive numbers $b_n$ with
+$\sum_nb_n\|u_n^*\|\|v_n\|<\infty$, the formula
+
+$$
+ Py=\sum_{n\geq1}b_nu_n^*(y)v_n
+$$
+
+defines a nuclear operator $P\colon Y_0\to F$. Since $Pu_n=b_nv_n$ and
+$v_n^*(Py)=b_nu_n^*(y)$, the operator $P$ has dense range and is injective.
+Therefore $S=PT$ is injective and nuclear, with dense range. Choosing the $b_n$
+with $\|T\|\sum_{k\geq n}b_k\|u_k^*\|\|v_k\|\leq\varepsilon_n$ for every $n$, the
+first $n-1$ terms of the series of $PT$ form an operator of rank less than $n$
+within $\varepsilon_n$ of $S$, so $a_n(S)\leq\varepsilon_n$.
+
+For $m\geq1$ put $K_m=\overline{T(mB_X)}$ and $C_m=K_m\cap T(X)$. The sets $K_m$
+are compact, as $T$ is compact, and the sets $C_m$ are closed and totally bounded
+in $T(X)$ and cover it. The restriction of $P$ to $K_m$ is a continuous injection
+of a compact space, hence a homeomorphism onto $P(K_m)$, and injectivity of $P$
+gives $P(C_m)=P(K_m)\cap S(X)$: if $P(k)=PTx$ with $k\in K_m$, then $k=Tx$. So the
+$C_m$ and the $P(C_m)$ are homeomorphic closed totally bounded subsets of $T(X)$
+and of $S(X)$ covering them, and each of $T(X)$ and $S(X)$ belongs to the class
+$\sigma\mathcal F_{\mathrm{tb}}$ of the other (with the notation of the proof of
+{prf:ref}`prop-toi-operator-small-universal`). Neither range is closed: if,
+say, $T(X)$ were closed, $T$ would be an isomorphism of $X$ onto $T(X)$ by the
+open mapping theorem ({prf:ref}`cor-open-mapping`), and $T(B_X)$ would be a
+relatively compact neighbourhood of $0$ in the infinite-dimensional space
+$T(X)$, which is impossible. By
+{prf:ref}`prop-toi-operator-small-universal` both ranges are countable
+unions of $Z$-sets, and by Corollary 2.5 of {cite}`BanakhCauty1997` two separable
+metrizable locally convex spaces that are countable unions of $Z$-sets and each
+belong to $\sigma\mathcal F_{\mathrm{tb}}$ of the other are homeomorphic. This
+makes explicit the transfer of Proposition 2.2 of {cite}`BDP2000`, with the
+nuclearity of its construction.
+
+For a Fréchet target $Y$, Proposition 2.2 of {cite}`BDP2000` gives a compact
+injective operator from $X$ into a separable Banach space with range homeomorphic
+to $T(X)$, and the case just proved applies to it.
+:::
+
+:::{prf:remark} Preserving the class of the range, Remark 2.8 of {cite}`LupiniOperatorImages2026`
+:label: rem-toi-nuclear-complexity
+
+In {prf:ref}`lem-toi-nuclear-transfer`, the range $S(X)$ belongs to one of the
+classes $\boldsymbol\Pi^0_\theta(F)$ and $\mathrm D(\boldsymbol\Pi^0_\theta)(F)$ with
+$\theta\geq2$, or $\boldsymbol\Sigma^0_\theta(F)$ with $\theta\geq3$, if and only if
+$T(X)$ belongs to the same class of $Y$, by {prf:ref}`lem-toi-absolute`. The same
+holds for $\boldsymbol\Sigma^0_2$: the range of a compact operator from a Banach space
+is contained in the $\sigma$-compact union of the sets $\overline{T(mB_X)}$, and a
+subset of a $\sigma$-compact subset of a metrizable space is $\boldsymbol\Sigma^0_2$ in
+it if and only if it is $\sigma$-compact, as one sees by intersecting a countable
+closed cover with the compact sets. As neither range is closed, the transfer
+preserves the complexity class of the range ({prf:ref}`def-cc-complexity-class`)
+and its Borel index ({prf:ref}`def-cc-fractional-classes`).
+:::
+
+(sec-toi-bv-universality)=
+## Universal additive operator images on $\ell^1$
+
+The operator images of this subsection have the single Banach space $\ell^1$ as
+domain, and are universal for every additive absolute class
+$\boldsymbol\Sigma^0_{1+\alpha+1}$; the images of the balls of a suitable
+equivalent norm are universal for $\boldsymbol\Pi^0_{1+\alpha}$. They are built from
+sequences of bounded variation by a transfinite induction, which controls the
+isomorphisms of the kernels uniformly, as a limit step takes a countable direct
+sum.
 
 :::{prf:definition} Sequences of bounded variation, Section 4.4.1 of {cite}`LupiniOperatorImages2026`
 :label: def-toi-bv
