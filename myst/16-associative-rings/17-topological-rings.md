@@ -87,12 +87,7 @@ ring that is a division ring is either connected or totally disconnected
 :::{prf:theorem} Completion of a topological ring
 :label: thm-ring-completion
 
-Let $E$, $F$ and $G$ be complete Hausdorff abelian topological groups, $A$ a
-dense subgroup of $E$ and $B$ a dense subgroup of $F$. Every continuous
-$\mathbb{Z}$-bilinear map $A\times B\to G$ extends by continuity to a
-continuous $\mathbb{Z}$-bilinear map $E\times F\to G$
-(Chapter III, §6, no. 5, Theorem 1 of {cite}`Bourbaki1989`). Consequently every
-Hausdorff topological ring $A$ is topologically isomorphic to a dense subring
+Every Hausdorff topological ring $A$ is topologically isomorphic to a dense subring
 of a complete Hausdorff ring $\widehat A$, unique up to isomorphism, its
 *completion*; $\widehat A$ is commutative, or has an identity, if $A$
 has, and every continuous homomorphism from $A$ to a complete Hausdorff ring
@@ -102,10 +97,12 @@ it of {cite}`Bourbaki1989`; Section 16.1 of {cite}`AussenhoferDikranjanGiordanoB
 :::
 
 :::{prf:proof}
-The additive group of $A$ has a completion by {prf:ref}`thm-weil-completion`;
-the multiplication, a continuous $\mathbb{Z}$-bilinear map, extends to it by
-the first statement, and it remains associative and distributive by the
-principle of extension of identities (Chapter III, §6, no. 5 of {cite}`Bourbaki1989`).
+The additive group of $A$ has a completion by {prf:ref}`thm-weil-completion`,
+a complete Hausdorff abelian group containing $A$ as a dense subgroup; the
+multiplication, a continuous $\mathbb{Z}$-bilinear map from $A\times A$ to
+it, extends to a continuous $\mathbb{Z}$-bilinear map on the completion by
+{prf:ref}`thm-bilinear-extension`, and it remains associative, since
+continuous maps into a Hausdorff space that agree on a dense set are equal.
 :::
 
 :::{prf:definition} Topological modules
