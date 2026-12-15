@@ -29,6 +29,19 @@
    "copyright": "2022 Felix Weilacher",
    "authors": "Felix Weilacher"
   },
+  "AddMonoidHom.continuous_extension": {
+   "file": "Mathlib/Topology/Algebra/GroupCompletion.lean",
+   "module": "Mathlib.Topology.Algebra.GroupCompletion",
+   "line": 235,
+   "end": 237,
+   "start": 234,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem AddMonoidHom.continuous_extension [CompleteSpace β] [T0Space β] (f : α →+ β)\n    (hf : Continuous f) : Continuous (f.extension hf)",
+   "code": "@[continuity, fun_prop]\ntheorem AddMonoidHom.continuous_extension [CompleteSpace β] [T0Space β] (f : α →+ β)\n    (hf : Continuous f) : Continuous (f.extension hf) :=\n  UniformSpace.Completion.continuous_extension",
+   "copyright": "2018 Patrick Massot",
+   "authors": "Patrick Massot, Johannes Hölzl"
+  },
   "AddMonoidHom.extension": {
    "file": "Mathlib/Topology/Algebra/GroupCompletion.lean",
    "module": "Mathlib.Topology.Algebra.GroupCompletion",
@@ -39,6 +52,19 @@
    "doc": "Extension to the completion of a continuous group hom.",
    "statement": "def AddMonoidHom.extension [CompleteSpace β] [T0Space β] (f : α →+ β) (hf : Continuous f) :\n    Completion α →+ β",
    "code": "/-- Extension to the completion of a continuous group hom. -/\ndef AddMonoidHom.extension [CompleteSpace β] [T0Space β] (f : α →+ β) (hf : Continuous f) :\n    Completion α →+ β :=\n  have hf : UniformContinuous f := uniformContinuous_addMonoidHom_of_continuous hf\n  { toFun := Completion.extension f\n    map_zero' := by rw [← coe_zero, extension_coe hf, f.map_zero]\n    map_add' a b :=\n      Completion.induction_on₂ a b\n        (isClosed_eq (by fun_prop) (by fun_prop))\n        fun a b ↦\n        show Completion.extension f _ = Completion.extension f _ + Completion.extension f _ by\n        rw_mod_cast [extension_coe hf, extension_coe hf, extension_coe hf, f.map_add] }",
+   "copyright": "2018 Patrick Massot",
+   "authors": "Patrick Massot, Johannes Hölzl"
+  },
+  "AddMonoidHom.extension_coe": {
+   "file": "Mathlib/Topology/Algebra/GroupCompletion.lean",
+   "module": "Mathlib.Topology.Algebra.GroupCompletion",
+   "line": 230,
+   "end": 232,
+   "start": 230,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem AddMonoidHom.extension_coe [CompleteSpace β] [T0Space β] (f : α →+ β)\n    (hf : Continuous f) (a : α) : f.extension hf a = f a",
+   "code": "theorem AddMonoidHom.extension_coe [CompleteSpace β] [T0Space β] (f : α →+ β)\n    (hf : Continuous f) (a : α) : f.extension hf a = f a :=\n  UniformSpace.Completion.extension_coe (uniformContinuous_addMonoidHom_of_continuous hf) a",
    "copyright": "2018 Patrick Massot",
    "authors": "Patrick Massot, Johannes Hölzl"
   },
@@ -654,6 +680,19 @@
    "code": "/-- The structure of two-sided continuous isomorphisms between groups.\nNote that both the map and its inverse have to be continuous. -/\n@[to_additive]\nstructure ContinuousMulEquiv [Mul G] [Mul H] extends G ≃* H, G ≃ₜ H\n\n/-- The homeomorphism induced from a two-sided continuous isomorphism of groups. -/\nadd_decl_doc ContinuousMulEquiv.toHomeomorph\n\n/-- The homeomorphism induced from a two-sided continuous isomorphism additive groups. -/\nadd_decl_doc ContinuousAddEquiv.toHomeomorph\n\n@[inherit_doc]\ninfixl:25 \" ≃ₜ* \" => ContinuousMulEquiv\n\n@[inherit_doc]\ninfixl:25 \" ≃ₜ+ \" => ContinuousAddEquiv\n\nsection\n\nnamespace ContinuousMulEquiv\n\nvariable {M N : Type*} [TopologicalSpace M] [TopologicalSpace N] [Mul M] [Mul N]\n\nsection coe\n\n@[to_additive (attr := macro_inline)]\ninstance : EquivLike (M ≃ₜ* N) M N where\n  coe f := f.toFun\n  inv f := f.invFun\n  left_inv f := f.left_inv\n  right_inv f := f.right_inv\n  coe_injective' f g h₁ h₂ := by\n    cases f\n    cases g\n    congr\n    exact MulEquiv.ext_iff.mpr (congrFun h₁)",
    "copyright": "2022 Thomas Browning",
    "authors": "Thomas Browning, Nailin Guan"
+  },
+  "ContinuousMulEquiv.quotientKerEquivRange": {
+   "file": "Mathlib/Topology/Maps/Strict/Group.lean",
+   "module": "Mathlib.Topology.Maps.Strict.Group",
+   "line": 66,
+   "end": 69,
+   "start": 62,
+   "kind": "def",
+   "doc": "The isomorphism of topological groups `G ⧸ f.ker ≃ f.range` given by a strict group\nhomomorphism `f`. This is an avatar of the first isomorphism theorem.",
+   "statement": "noncomputable def _root_.ContinuousMulEquiv.quotientKerEquivRange\n    (hf : IsStrictMap f) : G ⧸ f.ker ≃ₜ* f.range",
+   "code": "/-- The isomorphism of topological groups `G ⧸ f.ker ≃ f.range` given by a strict group\nhomomorphism `f`. This is an avatar of the first isomorphism theorem. -/\n@[to_additive /-- The isomorphism of topological additive groups `G ⧸ f.ker ≃ f.range` given by a\nstrict additive group homomorphism `f`. This is an avatar of the first isomorphism theorem. -/]\nnoncomputable def _root_.ContinuousMulEquiv.quotientKerEquivRange\n    (hf : IsStrictMap f) : G ⧸ f.ker ≃ₜ* f.range where\n  toMulEquiv := QuotientGroup.quotientKerEquivRange f\n  __ := (f.isStrictMap_iff_isHomeomorph_quotientKerEquivRange.mp hf).homeomorph",
+   "copyright": "2026 Ziyan Wei",
+   "authors": "Ziyan Wei, Anatole Dedecker"
   },
   "ContinuousOn.measurableEmbedding": {
    "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
@@ -2462,6 +2501,58 @@
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
   },
+  "GroupTopology.coinduced": {
+   "file": "Mathlib/Topology/Algebra/Group/GroupTopology.lean",
+   "module": "Mathlib.Topology.Algebra.Group.GroupTopology",
+   "line": 188,
+   "end": 189,
+   "start": 183,
+   "kind": "def",
+   "doc": "Given `f : α → β` and a topology on `α`, the coinduced group topology on `β` is the finest\ntopology such that `f` is continuous and `β` is a topological group.",
+   "statement": "def coinduced {α β : Type*} [t : TopologicalSpace α] [Group β] (f : α → β) : GroupTopology β",
+   "code": "/-- Given `f : α → β` and a topology on `α`, the coinduced group topology on `β` is the finest\ntopology such that `f` is continuous and `β` is a topological group. -/\n@[to_additive\n  /-- Given `f : α → β` and a topology on `α`, the coinduced additive group topology on `β`\n  is the finest topology such that `f` is continuous and `β` is a topological additive group. -/]\ndef coinduced {α β : Type*} [t : TopologicalSpace α] [Group β] (f : α → β) : GroupTopology β :=\n  sInf { b : GroupTopology β | TopologicalSpace.coinduced f t ≤ b.toTopologicalSpace }",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
+  },
+  "GroupTopology.coinduced_continuous": {
+   "file": "Mathlib/Topology/Algebra/Group/GroupTopology.lean",
+   "module": "Mathlib.Topology.Algebra.Group.GroupTopology",
+   "line": 193,
+   "end": 197,
+   "start": 192,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem coinduced_continuous {α β : Type*} [t : TopologicalSpace α] [Group β] (f : α → β) :\n    Continuous[t, (coinduced f).toTopologicalSpace] f",
+   "code": "@[to_additive]\ntheorem coinduced_continuous {α β : Type*} [t : TopologicalSpace α] [Group β] (f : α → β) :\n    Continuous[t, (coinduced f).toTopologicalSpace] f := by\n  rw [continuous_sInf_rng]\n  rintro _ ⟨t', ht', rfl⟩\n  exact continuous_iff_coinduced_le.2 ht'",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
+  },
+  "GroupTopology.toTopologicalSpace_sInf": {
+   "file": "Mathlib/Topology/Algebra/Group/GroupTopology.lean",
+   "module": "Mathlib.Topology.Algebra.Group.GroupTopology",
+   "line": 146,
+   "end": 147,
+   "start": 145,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem toTopologicalSpace_sInf (s : Set (GroupTopology α)) :\n    (sInf s).toTopologicalSpace = sInf (toTopologicalSpace '' s)",
+   "code": "@[to_additive (attr := simp)]\ntheorem toTopologicalSpace_sInf (s : Set (GroupTopology α)) :\n    (sInf s).toTopologicalSpace = sInf (toTopologicalSpace '' s) := rfl",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
+  },
+  "HasCompactSupport.eq_zero_or_locallyCompactSpace_of_group": {
+   "file": "Mathlib/Topology/Algebra/Group/Pointwise.lean",
+   "module": "Mathlib.Topology.Algebra.Group.Pointwise",
+   "line": 510,
+   "end": 514,
+   "start": 505,
+   "kind": "theorem",
+   "doc": "If a function defined on a topological group has compact support, then either\nthe function is trivial or the group is locally compact.",
+   "statement": "theorem HasCompactSupport.eq_zero_or_locallyCompactSpace_of_group\n    [TopologicalSpace α] [Zero α] [T1Space α]\n    {f : G → α} (hf : HasCompactSupport f) (h'f : Continuous f) :\n    f = 0 ∨ LocallyCompactSpace G",
+   "code": "/-- If a function defined on a topological group has compact support, then either\nthe function is trivial or the group is locally compact. -/\n@[to_additive\n      /-- If a function defined on a topological additive group has compact support,\n      then either the function is trivial or the group is locally compact. -/]\ntheorem HasCompactSupport.eq_zero_or_locallyCompactSpace_of_group\n    [TopologicalSpace α] [Zero α] [T1Space α]\n    {f : G → α} (hf : HasCompactSupport f) (h'f : Continuous f) :\n    f = 0 ∨ LocallyCompactSpace G :=\n  eq_zero_or_locallyCompactSpace_of_support_subset_isCompact_of_group hf (subset_tsupport f) h'f",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
+  },
   "HasCountableSeparatingOn": {
    "file": "Mathlib/Order/Filter/CountableSeparatingOn.lean",
    "module": "Mathlib.Order.Filter.CountableSeparatingOn",
@@ -2566,6 +2657,19 @@
    "copyright": "2019 Sébastien Gouëzel",
    "authors": "Sébastien Gouëzel, Yury Kudryashov"
   },
+  "IsClosed.locallyCompactSpace": {
+   "file": "Mathlib/Topology/Compactness/LocallyCompact.lean",
+   "module": "Mathlib.Topology.Compactness.LocallyCompact",
+   "line": 235,
+   "end": 237,
+   "start": 235,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "protected theorem IsClosed.locallyCompactSpace [LocallyCompactSpace X] {s : Set X}\n    (hs : IsClosed s) : LocallyCompactSpace s",
+   "code": "protected theorem IsClosed.locallyCompactSpace [LocallyCompactSpace X] {s : Set X}\n    (hs : IsClosed s) : LocallyCompactSpace s :=\n  hs.isLocallyClosed.locallyCompactSpace",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
   "IsClosed.mul_left_of_isCompact": {
    "file": "Mathlib/Topology/Algebra/Group/Pointwise.lean",
    "module": "Mathlib.Topology.Algebra.Group.Pointwise",
@@ -2618,6 +2722,19 @@
    "copyright": "2021 Yury Kudryashov",
    "authors": "Yury Kudryashov"
   },
+  "IsCompact.locallyCompactSpace_of_mem_nhds_of_group": {
+   "file": "Mathlib/Topology/Algebra/Group/Pointwise.lean",
+   "module": "Mathlib.Topology.Algebra.Group.Pointwise",
+   "line": 480,
+   "end": 486,
+   "start": 475,
+   "kind": "theorem",
+   "doc": "If a point in a topological group has a compact neighborhood, then the group is\nlocally compact.",
+   "statement": "theorem IsCompact.locallyCompactSpace_of_mem_nhds_of_group {K : Set G} (hK : IsCompact K) {x : G}\n    (h : K ∈ 𝓝 x) : LocallyCompactSpace G",
+   "code": "/-- If a point in a topological group has a compact neighborhood, then the group is\nlocally compact. -/\n@[to_additive\n  /-- If a point in a topological additive group has a compact neighborhood, then the additive group\n  is locally compact. -/]\ntheorem IsCompact.locallyCompactSpace_of_mem_nhds_of_group {K : Set G} (hK : IsCompact K) {x : G}\n    (h : K ∈ 𝓝 x) : LocallyCompactSpace G := by\n  suffices WeaklyLocallyCompactSpace G from inferInstance\n  refine ⟨fun y ↦ ⟨(y * x⁻¹) • K, ?_, ?_⟩⟩\n  · exact hK.smul _\n  · rw [← preimage_smul_inv]\n    exact (continuous_const_smul _).continuousAt.preimage_mem_nhds (by simpa using h)",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
+  },
   "IsCompact.mul": {
    "file": "Mathlib/Topology/Algebra/Monoid.lean",
    "module": "Mathlib.Topology.Algebra.Monoid",
@@ -2630,6 +2747,19 @@
    "code": "@[to_additive]\ntheorem IsCompact.mul [TopologicalSpace N] [Mul N] [ContinuousMul N] {s t : Set N}\n    (hs : IsCompact s) (ht : IsCompact t) : IsCompact (s * t) := by\n  rw [← image_mul_prod]\n  exact (hs.prod ht).image continuous_mul",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Mitchell Lee"
+  },
+  "IsDenseInducing.extend_Z_bilin": {
+   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean",
+   "module": "Mathlib.Topology.Algebra.IsUniformGroup.Basic",
+   "line": 551,
+   "end": 578,
+   "start": 548,
+   "kind": "theorem",
+   "doc": "Bourbaki GT III.6.5 Theorem I:\nℤ-bilinear continuous maps from dense images into a complete Hausdorff group extend by continuity.\nNote: Bourbaki assumes that α and β are also complete Hausdorff, but this is not necessary.",
+   "statement": "theorem extend_Z_bilin : Continuous (extend (de.prodMap df) (fun p : β × δ => φ p.1 p.2))",
+   "code": "/-- Bourbaki GT III.6.5 Theorem I:\nℤ-bilinear continuous maps from dense images into a complete Hausdorff group extend by continuity.\nNote: Bourbaki assumes that α and β are also complete Hausdorff, but this is not necessary. -/\ntheorem extend_Z_bilin : Continuous (extend (de.prodMap df) (fun p : β × δ => φ p.1 p.2)) := by\n  refine continuous_extend_of_cauchy _ ?_\n  rintro ⟨x₀, y₀⟩\n  constructor\n  · apply NeBot.map\n    apply comap_neBot\n    intro U h\n    rcases mem_closure_iff_nhds.1 ((de.prodMap df).dense (x₀, y₀)) U h with ⟨x, x_in, ⟨z, z_x⟩⟩\n    exists z\n    simp_all\n  · suffices map (fun p : (β × δ) × β × δ => (fun p : β × δ => φ p.1 p.2) p.2 -\n      (fun p : β × δ => φ p.1 p.2) p.1)\n        (comap (fun p : (β × δ) × β × δ => ((e p.1.1, f p.1.2), (e p.2.1, f p.2.2)))\n        (𝓝 (x₀, y₀) ×ˢ 𝓝 (x₀, y₀))) ≤ 𝓝 0 by\n      rwa [uniformity_eq_comap_nhds_zero G, prod_map_map_eq, ← map_le_iff_le_comap, Filter.map_map,\n        prod_comap_comap_eq]\n    intro W' W'_nhds\n    have key := extend_Z_bilin_key de df hφ W'_nhds x₀ y₀\n    rcases key with ⟨U, U_nhds, V, V_nhds, h⟩\n    rw [mem_comap] at U_nhds\n    rcases U_nhds with ⟨U', U'_nhds, U'_sub⟩\n    rw [mem_comap] at V_nhds\n    rcases V_nhds with ⟨V', V'_nhds, V'_sub⟩\n    rw [mem_map, mem_comap, nhds_prod_eq]\n    exists (U' ×ˢ V') ×ˢ U' ×ˢ V'\n    rw [mem_prod_same_iff]\n    have := prod_mem_prod U'_nhds V'_nhds\n    grind",
+   "copyright": "2018 Patrick Massot",
+   "authors": "Patrick Massot, Johannes Hölzl"
   },
   "IsGδ": {
    "file": "Mathlib/Topology/GDelta/Basic.lean",
@@ -3316,6 +3446,19 @@
    "copyright": "2019 Sébastien Gouëzel",
    "authors": "Sébastien Gouëzel"
   },
+  "IsOpenQuotientMap.isQuotientMap": {
+   "file": "Mathlib/Topology/Maps/OpenQuotient.lean",
+   "module": "Mathlib.Topology.Maps.OpenQuotient",
+   "line": 38,
+   "end": 39,
+   "start": 37,
+   "kind": "theorem",
+   "doc": "An open quotient map is a quotient map.",
+   "statement": "theorem isQuotientMap (h : IsOpenQuotientMap f) : IsQuotientMap f",
+   "code": "/-- An open quotient map is a quotient map. -/\ntheorem isQuotientMap (h : IsOpenQuotientMap f) : IsQuotientMap f :=\n  h.isOpenMap.isQuotientMap h.continuous h.surjective",
+   "copyright": "2024 Yury Kudryashov",
+   "authors": "Yury Kudryashov"
+  },
   "IsPreconnected.preperfect_of_nontrivial": {
    "file": "Mathlib/Topology/Perfect.lean",
    "module": "Mathlib.Topology.Perfect",
@@ -3407,6 +3550,19 @@
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
   },
+  "IsTopologicalGroup.completeSpace_rightUniformSpace_iff_leftUniformSpace": {
+   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean",
+   "module": "Mathlib.Topology.Algebra.IsUniformGroup.Basic",
+   "line": 374,
+   "end": 378,
+   "start": 373,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "lemma IsTopologicalGroup.completeSpace_rightUniformSpace_iff_leftUniformSpace :\n    @CompleteSpace G (IsTopologicalGroup.rightUniformSpace G) ↔\n    @CompleteSpace G (IsTopologicalGroup.leftUniformSpace G)",
+   "code": "@[to_additive]\nlemma IsTopologicalGroup.completeSpace_rightUniformSpace_iff_leftUniformSpace :\n    @CompleteSpace G (IsTopologicalGroup.rightUniformSpace G) ↔\n    @CompleteSpace G (IsTopologicalGroup.leftUniformSpace G) :=\n  @UniformEquiv.completeSpace_iff G G (IsTopologicalGroup.rightUniformSpace G)\n    (IsTopologicalGroup.leftUniformSpace G) (UniformEquiv.inv G)",
+   "copyright": "2018 Patrick Massot",
+   "authors": "Patrick Massot, Johannes Hölzl"
+  },
   "IsTopologicalGroup.continuous_conj": {
    "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
    "module": "Mathlib.Topology.Algebra.Group.Basic",
@@ -3419,6 +3575,32 @@
    "code": "/-- Conjugation by a fixed element is continuous when `mul` is continuous. -/\n@[to_additive (attr := continuity, fun_prop)\n  /-- Conjugation by a fixed element is continuous when `add` is continuous. -/]\ntheorem IsTopologicalGroup.continuous_conj [SeparatelyContinuousMul G] (g : G) :\n    Continuous fun h : G => g * h * g⁻¹ :=\n  (continuous_mul_const g⁻¹).comp (continuous_const_mul g)",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
+  },
+  "IsTopologicalGroup.exist_openNormalSubgroup_sub_clopen_nhds_of_one": {
+   "file": "Mathlib/Topology/Algebra/ClopenNhdofOne.lean",
+   "module": "Mathlib.Topology.Algebra.ClopenNhdofOne",
+   "line": 34,
+   "end": 41,
+   "start": 33,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem exist_openNormalSubgroup_sub_clopen_nhds_of_one {G : Type*} [Group G] [TopologicalSpace G]\n    [IsTopologicalGroup G] [CompactSpace G] {W : Set G} (WClopen : IsClopen W) (einW : 1 ∈ W) :\n    ∃ H : OpenNormalSubgroup G, (H : Set G) ⊆ W",
+   "code": "@[to_additive]\ntheorem exist_openNormalSubgroup_sub_clopen_nhds_of_one {G : Type*} [Group G] [TopologicalSpace G]\n    [IsTopologicalGroup G] [CompactSpace G] {W : Set G} (WClopen : IsClopen W) (einW : 1 ∈ W) :\n    ∃ H : OpenNormalSubgroup G, (H : Set G) ⊆ W := by\n  rcases exist_openSubgroup_sub_clopen_nhds_of_one WClopen einW with ⟨H, hH⟩\n  have : Subgroup.FiniteIndex H.toSubgroup := H.finiteIndex_of_finite_quotient\n  use { toSubgroup := Subgroup.normalCore H\n        isOpen' := Subgroup.isOpen_of_isClosed_of_finiteIndex _ (H.normalCore_isClosed H.isClosed) }\n  exact fun _ b ↦ hH (H.normalCore_le b)",
+   "copyright": "2024 Nailin Guan",
+   "authors": "Nailin Guan, Yi Song, Xuchun Li, Bryan Wang"
+  },
+  "IsTopologicalGroup.exist_openSubgroup_sub_clopen_nhds_of_one": {
+   "file": "Mathlib/Topology/Algebra/OpenSubgroup.lean",
+   "module": "Mathlib.Topology.Algebra.OpenSubgroup",
+   "line": 610,
+   "end": 649,
+   "start": 609,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem exist_openSubgroup_sub_clopen_nhds_of_one {G : Type*} [Group G] [TopologicalSpace G]\n    [IsTopologicalGroup G] [CompactSpace G] {W : Set G} (WClopen : IsClopen W) (einW : 1 ∈ W) :\n    ∃ H : OpenSubgroup G, (H : Set G) ⊆ W",
+   "code": "@[to_additive]\ntheorem exist_openSubgroup_sub_clopen_nhds_of_one {G : Type*} [Group G] [TopologicalSpace G]\n    [IsTopologicalGroup G] [CompactSpace G] {W : Set G} (WClopen : IsClopen W) (einW : 1 ∈ W) :\n    ∃ H : OpenSubgroup G, (H : Set G) ⊆ W := by\n  rcases exists_mulInvClosureNhd WClopen with ⟨V, hV⟩\n  let S : Subgroup G := {\n    carrier := ⋃ n, V ^ (n + 1)\n    mul_mem' := fun ha hb ↦ by\n      rcases mem_iUnion.mp ha with ⟨k, hk⟩\n      rcases mem_iUnion.mp hb with ⟨l, hl⟩\n      apply mem_iUnion.mpr\n      use k + 1 + l\n      rw [add_assoc, pow_add]\n      exact Set.mul_mem_mul hk hl\n    one_mem' := by\n      apply mem_iUnion.mpr\n      use 0\n      simp [mem_of_mem_nhds hV.nhds]\n    inv_mem' := fun ha ↦ by\n      rcases mem_iUnion.mp ha with ⟨k, hk⟩\n      apply mem_iUnion.mpr\n      use k\n      rw [← hV.inv]\n      simpa only [inv_pow, Set.mem_inv, inv_inv] using hk }\n  have : IsOpen (⋃ n, V ^ (n + 1)) := by\n    refine isOpen_iUnion (fun n ↦ ?_)\n    rw [pow_succ]\n    exact hV.isOpen.mul_left\n  use ⟨S, this⟩\n  have mulVpow (n : ℕ) : W * V ^ (n + 1) ⊆ W := by\n    induction n with\n    | zero => simp [hV.mul]\n    | succ n ih =>\n      rw [pow_succ, ← mul_assoc]\n      exact (Set.mul_subset_mul_right ih).trans hV.mul\n  have (n : ℕ) : V ^ (n + 1) ⊆ W * V ^ (n + 1) := by\n    intro x xin\n    rw [Set.mem_mul]\n    use 1, einW, x, xin\n    rw [one_mul]\n  apply iUnion_subset fun i _ a ↦ mulVpow i (this i a)",
+   "copyright": "2019 Johan Commelin",
+   "authors": "Johan Commelin, Nailin Guan, Yi Song, Xuchun Li"
   },
   "IsTopologicalGroup.ext": {
    "file": "Mathlib/Topology/Algebra/Group/Neighborhood.lean",
@@ -3511,6 +3693,84 @@
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
   },
+  "IsUniformAddGroup": {
+   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
+   "module": "Mathlib.Topology.Algebra.IsUniformGroup.Defs",
+   "line": 204,
+   "end": 205,
+   "start": 192,
+   "kind": "class",
+   "doc": "A uniform additive group is an additive group in which addition and negation are\nuniformly continuous.\n\n`IsUniformAddGroup G` is equivalent to the fact that `G` is a topological additive group, and the\nuniformity coincides with **both** the associated left and right uniformities\n(see `IsUniformAddGroup.isRightUniformAddGroup`, `IsUniformAddGroup.isLeftUniformAddGroup` and\n`IsUniformAddGroup.of_left_right`).\n\nSince there are topological groups where these two uniformities do **not** coincide,\nnot all topological groups admit a uniform group structure in this sense. This is however the\ncase for commutative groups, which are the main motivation for the existence of this\ntypeclass.",
+   "statement": "class IsUniformAddGroup (α : Type*) [UniformSpace α] [AddGroup α] : Prop",
+   "code": "/-- A uniform additive group is an additive group in which addition and negation are\nuniformly continuous.\n\n`IsUniformAddGroup G` is equivalent to the fact that `G` is a topological additive group, and the\nuniformity coincides with **both** the associated left and right uniformities\n(see `IsUniformAddGroup.isRightUniformAddGroup`, `IsUniformAddGroup.isLeftUniformAddGroup` and\n`IsUniformAddGroup.of_left_right`).\n\nSince there are topological groups where these two uniformities do **not** coincide,\nnot all topological groups admit a uniform group structure in this sense. This is however the\ncase for commutative groups, which are the main motivation for the existence of this\ntypeclass. -/\nclass IsUniformAddGroup (α : Type*) [UniformSpace α] [AddGroup α] : Prop where\n  uniformContinuous_sub : UniformContinuous fun p : α × α => p.1 - p.2",
+   "copyright": "2018 Patrick Massot",
+   "authors": "Patrick Massot, Johannes Hölzl, Anatole Dedecker"
+  },
+  "IsUniformGroup": {
+   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
+   "module": "Mathlib.Topology.Algebra.IsUniformGroup.Defs",
+   "line": 189,
+   "end": 190,
+   "start": 178,
+   "kind": "class",
+   "doc": "A uniform group is a group in which multiplication and inversion are uniformly continuous.\n\n`IsUniformGroup G` is equivalent to the fact that `G` is a topological group, and the uniformity\ncoincides with **both** the associated left and right uniformities\n(see `IsUniformGroup.isRightUniformGroup`, `IsUniformGroup.isLeftUniformGroup` and\n`IsUniformGroup.of_left_right`).\n\nSince there are topological groups where these two uniformities do **not** coincide,\nnot all topological groups admit a uniform group structure in this sense. This is however the\ncase for commutative groups, which are the main motivation for the existence of this\ntypeclass.",
+   "statement": "class IsUniformGroup (α : Type*) [UniformSpace α] [Group α] : Prop",
+   "code": "/-- A uniform group is a group in which multiplication and inversion are uniformly continuous.\n\n`IsUniformGroup G` is equivalent to the fact that `G` is a topological group, and the uniformity\ncoincides with **both** the associated left and right uniformities\n(see `IsUniformGroup.isRightUniformGroup`, `IsUniformGroup.isLeftUniformGroup` and\n`IsUniformGroup.of_left_right`).\n\nSince there are topological groups where these two uniformities do **not** coincide,\nnot all topological groups admit a uniform group structure in this sense. This is however the\ncase for commutative groups, which are the main motivation for the existence of this\ntypeclass. -/\nclass IsUniformGroup (α : Type*) [UniformSpace α] [Group α] : Prop where\n  uniformContinuous_div : UniformContinuous fun p : α × α => p.1 / p.2",
+   "copyright": "2018 Patrick Massot",
+   "authors": "Patrick Massot, Johannes Hölzl, Anatole Dedecker"
+  },
+  "IsUniformGroup.isLeftUniformGroup": {
+   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
+   "module": "Mathlib.Topology.Algebra.IsUniformGroup.Defs",
+   "line": 404,
+   "end": 410,
+   "start": 403,
+   "kind": "instance",
+   "doc": "",
+   "statement": "instance IsUniformGroup.isLeftUniformGroup : IsLeftUniformGroup α",
+   "code": "@[to_additive]\ninstance IsUniformGroup.isLeftUniformGroup : IsLeftUniformGroup α where\n  uniformity_eq := by\n    refine eq_of_forall_le_iff fun 𝓕 ↦ ?_\n    rw [nhds_eq_comap_uniformity, comap_comap, ← tendsto_iff_comap,\n      ← (tendsto_diag_uniformity Prod.fst 𝓕).uniformity_mul_iff_right, ← tendsto_id']\n    congrm Tendsto ?_ _ _\n    ext <;> simp",
+   "copyright": "2018 Patrick Massot",
+   "authors": "Patrick Massot, Johannes Hölzl, Anatole Dedecker"
+  },
+  "IsUniformGroup.isRightUniformGroup": {
+   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
+   "module": "Mathlib.Topology.Algebra.IsUniformGroup.Defs",
+   "line": 395,
+   "end": 401,
+   "start": 394,
+   "kind": "instance",
+   "doc": "",
+   "statement": "instance IsUniformGroup.isRightUniformGroup : IsRightUniformGroup α",
+   "code": "@[to_additive]\ninstance IsUniformGroup.isRightUniformGroup : IsRightUniformGroup α where\n  uniformity_eq := by\n    refine eq_of_forall_le_iff fun 𝓕 ↦ ?_\n    rw [nhds_eq_comap_uniformity, comap_comap, ← tendsto_iff_comap,\n      ← (tendsto_diag_uniformity Prod.fst 𝓕).uniformity_mul_iff_left, ← tendsto_id']\n    congrm Tendsto ?_ _ _\n    ext <;> simp",
+   "copyright": "2018 Patrick Massot",
+   "authors": "Patrick Massot, Johannes Hölzl, Anatole Dedecker"
+  },
+  "IsUniformGroup.isTopologicalGroup": {
+   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
+   "module": "Mathlib.Topology.Algebra.IsUniformGroup.Defs",
+   "line": 363,
+   "end": 365,
+   "start": 362,
+   "kind": "instance",
+   "doc": "",
+   "statement": "instance (priority := 10) IsUniformGroup.isTopologicalGroup : IsTopologicalGroup α",
+   "code": "@[to_additive]\ninstance (priority := 10) IsUniformGroup.isTopologicalGroup : IsTopologicalGroup α where\n  continuous_mul := uniformContinuous_mul.continuous\n  continuous_inv := uniformContinuous_inv.continuous",
+   "copyright": "2018 Patrick Massot",
+   "authors": "Patrick Massot, Johannes Hölzl, Anatole Dedecker"
+  },
+  "IsUniformGroup.mk'": {
+   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
+   "module": "Mathlib.Topology.Algebra.IsUniformGroup.Defs",
+   "line": 210,
+   "end": 214,
+   "start": 209,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem IsUniformGroup.mk' {α} [UniformSpace α] [Group α]\n    (h₁ : UniformContinuous fun p : α × α => p.1 * p.2) (h₂ : UniformContinuous fun p : α => p⁻¹) :\n    IsUniformGroup α",
+   "code": "@[to_additive]\ntheorem IsUniformGroup.mk' {α} [UniformSpace α] [Group α]\n    (h₁ : UniformContinuous fun p : α × α => p.1 * p.2) (h₂ : UniformContinuous fun p : α => p⁻¹) :\n    IsUniformGroup α :=\n  ⟨by simpa only [div_eq_mul_inv] using!\n    h₁.comp (uniformContinuous_fst.prodMk (h₂.comp uniformContinuous_snd))⟩",
+   "copyright": "2018 Patrick Massot",
+   "authors": "Patrick Massot, Johannes Hölzl, Anatole Dedecker"
+  },
   "IsUniformGroup.of_compactSpace": {
    "file": "Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean",
    "module": "Mathlib.Topology.Algebra.IsUniformGroup.Basic",
@@ -3523,6 +3783,45 @@
    "code": "@[to_additive]\ninstance (priority := 100) IsUniformGroup.of_compactSpace [UniformSpace β] [Group β]\n    [ContinuousDiv β] [CompactSpace β] :\n    IsUniformGroup β where\n  uniformContinuous_div := CompactSpace.uniformContinuous_of_continuous continuous_div'",
    "copyright": "2018 Patrick Massot",
    "authors": "Patrick Massot, Johannes Hölzl"
+  },
+  "IsUniformGroup.of_left_right": {
+   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
+   "module": "Mathlib.Topology.Algebra.IsUniformGroup.Defs",
+   "line": 481,
+   "end": 500,
+   "start": 481,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem IsUniformGroup.of_left_right : IsUniformGroup β",
+   "code": "theorem IsUniformGroup.of_left_right : IsUniformGroup β where\n  uniformContinuous_div := by\n    let φ : (β × β) × (β × β) → β := fun ⟨⟨x₁, x₂⟩, ⟨y₁, y₂⟩⟩ ↦ x₂ * y₂⁻¹ * y₁ * x₁⁻¹\n    let ψ : (β × β) × (β × β) → β := fun ⟨⟨x₁, x₂⟩, ⟨y₁, y₂⟩⟩ ↦ (x₁⁻¹ * x₂) * (y₂⁻¹ * y₁)\n    let g : (β × β) × (β × β) → β := fun ⟨⟨x₁, x₂⟩, ⟨y₁, y₂⟩⟩ ↦ x₁\n    suffices Tendsto φ (𝓤 β ×ˢ 𝓤 β) (𝓝 1) by\n      rw [UniformContinuous, uniformity_eq_comap_mul_inv_nhds_one β, tendsto_comap_iff,\n        uniformity_prod_eq_prod, tendsto_map'_iff]\n      simpa [Function.comp_def, div_eq_mul_inv, ← mul_assoc]\n    have φ_ψ_conj : φ = g * ψ * g⁻¹ := by\n      ext\n      simp [φ, ψ, g, mul_assoc]\n    have ψ_tendsto : Tendsto ψ (𝓤 β ×ˢ 𝓤 β) (𝓝 1) := by\n      rw [← one_mul 1]\n      refine .mul ?_ ?_\n      · rw [uniformity_eq_comap_inv_mul_nhds_one]\n        exact tendsto_comap.comp tendsto_fst\n      · rw [uniformity_eq_comap_inv_mul_nhds_one_swapped]\n        exact tendsto_comap.comp tendsto_snd\n    exact φ_ψ_conj ▸ ψ_tendsto.conj_nhds_one g",
+   "copyright": "2018 Patrick Massot",
+   "authors": "Patrick Massot, Johannes Hölzl, Anatole Dedecker"
+  },
+  "IsUniformGroup.rightUniformSpace_eq": {
+   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
+   "module": "Mathlib.Topology.Algebra.IsUniformGroup.Defs",
+   "line": 731,
+   "end": 734,
+   "start": 730,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem IsUniformGroup.rightUniformSpace_eq {G : Type*} [u : UniformSpace G] [Group G]\n    [IsUniformGroup G] : IsTopologicalGroup.rightUniformSpace G = u",
+   "code": "@[to_additive]\ntheorem IsUniformGroup.rightUniformSpace_eq {G : Type*} [u : UniformSpace G] [Group G]\n    [IsUniformGroup G] : IsTopologicalGroup.rightUniformSpace G = u := by\n  ext : 1\n  rw [uniformity_eq_comap_nhds_one' G, uniformity_eq_comap_mul_inv_nhds_one]",
+   "copyright": "2018 Patrick Massot",
+   "authors": "Patrick Massot, Johannes Hölzl, Anatole Dedecker"
+  },
+  "IsUniformGroup.uniformContinuous_iff_isOpen_ker": {
+   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
+   "module": "Mathlib.Topology.Algebra.IsUniformGroup.Defs",
+   "line": 573,
+   "end": 581,
+   "start": 569,
+   "kind": "theorem",
+   "doc": "A homomorphism from a uniform group to a discrete uniform group is continuous if and only if\nits kernel is open.",
+   "statement": "theorem IsUniformGroup.uniformContinuous_iff_isOpen_ker {hom : Type*} [UniformSpace β]\n    [DiscreteTopology β] [Group β] [IsUniformGroup β] [FunLike hom α β] [MonoidHomClass hom α β]\n    {f : hom} :\n    UniformContinuous f ↔ IsOpen ((f : α →* β).ker : Set α)",
+   "code": "/-- A homomorphism from a uniform group to a discrete uniform group is continuous if and only if\nits kernel is open. -/\n@[to_additive /-- A homomorphism from a uniform additive group to a discrete uniform additive group\nis continuous if and only if its kernel is open. -/]\ntheorem IsUniformGroup.uniformContinuous_iff_isOpen_ker {hom : Type*} [UniformSpace β]\n    [DiscreteTopology β] [Group β] [IsUniformGroup β] [FunLike hom α β] [MonoidHomClass hom α β]\n    {f : hom} :\n    UniformContinuous f ↔ IsOpen ((f : α →* β).ker : Set α) := by\n  refine ⟨fun hf => ?_, fun hf => ?_⟩\n  · apply (isOpen_discrete ({1} : Set β)).preimage hf.continuous\n  · apply uniformContinuous_of_continuousAt_one\n    rw [ContinuousAt, nhds_discrete β, map_one, tendsto_pure]\n    exact hf.mem_nhds (map_one f)",
+   "copyright": "2018 Patrick Massot",
+   "authors": "Patrick Massot, Johannes Hölzl, Anatole Dedecker"
   },
   "LinearMap.continuous_of_isClosed_graph": {
    "file": "Mathlib/Analysis/Normed/Operator/Banach.lean",
@@ -3982,6 +4281,110 @@
    "copyright": "2022 Sébastien Gouëzel",
    "authors": "Sébastien Gouëzel, Felix Weilacher"
   },
+  "MeasureTheory.Measure.div_mem_nhds_one_of_haar_pos": {
+   "file": "Mathlib/MeasureTheory/Measure/Haar/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Haar.Basic",
+   "line": 640,
+   "end": 642,
+   "start": 631,
+   "kind": "theorem",
+   "doc": "**Steinhaus Theorem**.\n\nIn any locally compact group `G` with an inner regular Haar measure `μ`,\nfor any measurable set `E` of positive measure, the set `E / E` is a neighbourhood of `1`.",
+   "statement": "theorem div_mem_nhds_one_of_haar_pos (μ : Measure G) [IsHaarMeasure μ] [LocallyCompactSpace G]\n    [InnerRegular μ] (E : Set G) (hE : MeasurableSet E) (hEpos : 0 < μ E) :\n    E / E ∈ 𝓝 (1 : G)",
+   "code": "/-- **Steinhaus Theorem**.\n\nIn any locally compact group `G` with an inner regular Haar measure `μ`,\nfor any measurable set `E` of positive measure, the set `E / E` is a neighbourhood of `1`. -/\n@[to_additive\n/-- **Steinhaus Theorem**.\n\nIn any locally compact group `G` with an inner regular Haar measure `μ`,\nfor any measurable set `E` of positive measure, the set `E - E` is a neighbourhood of `0`. -/]\ntheorem div_mem_nhds_one_of_haar_pos (μ : Measure G) [IsHaarMeasure μ] [LocallyCompactSpace G]\n    [InnerRegular μ] (E : Set G) (hE : MeasurableSet E) (hEpos : 0 < μ E) :\n    E / E ∈ 𝓝 (1 : G) := steinhaus_mul_aux μ E hE <| hE.exists_lt_isCompact hEpos",
+   "copyright": "2020 Floris van Doorn",
+   "authors": "Floris van Doorn"
+  },
+  "MeasureTheory.Measure.div_mem_nhds_one_of_haar_pos_ne_top": {
+   "file": "Mathlib/MeasureTheory/Measure/Haar/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Haar.Basic",
+   "line": 626,
+   "end": 629,
+   "start": 615,
+   "kind": "theorem",
+   "doc": "**Steinhaus Theorem** for finite mass sets.\n\nIn any locally compact group `G` with a Haar measure `μ` that's inner regular on finite measure\nsets, for any measurable set `E` of finite positive measure, the set `E / E` is a neighbourhood of\n`1`.",
+   "statement": "theorem div_mem_nhds_one_of_haar_pos_ne_top (μ : Measure G) [IsHaarMeasure μ]\n    [LocallyCompactSpace G] [μ.InnerRegularCompactLTTop] (E : Set G) (hE : MeasurableSet E)\n    (hEpos : 0 < μ E) (hEfin : μ E ≠ ∞) : E / E ∈ 𝓝 (1 : G)",
+   "code": "/-- **Steinhaus Theorem** for finite mass sets.\n\nIn any locally compact group `G` with a Haar measure `μ` that's inner regular on finite measure\nsets, for any measurable set `E` of finite positive measure, the set `E / E` is a neighbourhood of\n`1`. -/\n@[to_additive\n/-- **Steinhaus Theorem** for finite mass sets.\n\nIn any locally compact group `G` with a Haar measure `μ` that's inner regular on finite measure\nsets, for any measurable set `E` of finite positive measure, the set `E - E` is a neighbourhood of\n`0`. -/]\ntheorem div_mem_nhds_one_of_haar_pos_ne_top (μ : Measure G) [IsHaarMeasure μ]\n    [LocallyCompactSpace G] [μ.InnerRegularCompactLTTop] (E : Set G) (hE : MeasurableSet E)\n    (hEpos : 0 < μ E) (hEfin : μ E ≠ ∞) : E / E ∈ 𝓝 (1 : G) :=\n  steinhaus_mul_aux μ E hE <| hE.exists_lt_isCompact_of_ne_top hEfin hEpos",
+   "copyright": "2020 Floris van Doorn",
+   "authors": "Floris van Doorn"
+  },
+  "MeasureTheory.Measure.haarMeasure": {
+   "file": "Mathlib/MeasureTheory/Measure/Haar/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Haar.Basic",
+   "line": 522,
+   "end": 523,
+   "start": 518,
+   "kind": "def",
+   "doc": "The Haar measure on the locally compact group `G`, scaled so that `haarMeasure K₀ K₀ = 1`.",
+   "statement": "noncomputable def haarMeasure (K₀ : PositiveCompacts G) : Measure G",
+   "code": "/-- The Haar measure on the locally compact group `G`, scaled so that `haarMeasure K₀ K₀ = 1`. -/\n@[to_additive\n/-- The Haar measure on the locally compact additive group `G`, scaled so that\n`addHaarMeasure K₀ K₀ = 1`. -/]\nnoncomputable def haarMeasure (K₀ : PositiveCompacts G) : Measure G :=\n  ((haarContent K₀).measure K₀)⁻¹ • (haarContent K₀).measure",
+   "copyright": "2020 Floris van Doorn",
+   "authors": "Floris van Doorn"
+  },
+  "MeasureTheory.Measure.haarMeasure_unique": {
+   "file": "Mathlib/MeasureTheory/Measure/Haar/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Haar.Basic",
+   "line": 670,
+   "end": 676,
+   "start": 657,
+   "kind": "theorem",
+   "doc": "**Uniqueness of left-invariant measures**: In a second-countable locally compact group, any\n  σ-finite left-invariant measure is a scalar multiple of the Haar measure.\n  This is slightly weaker than assuming that `μ` is a Haar measure (in particular we don't require\n  `μ ≠ 0`).\n  See also `isMulLeftInvariant_eq_smul_of_regular`\n  for a statement not assuming second-countability.",
+   "statement": "theorem haarMeasure_unique (μ : Measure G) [SigmaFinite μ] [IsMulLeftInvariant μ]\n    (K₀ : PositiveCompacts G) : μ = μ K₀ • haarMeasure K₀",
+   "code": "/-- **Uniqueness of left-invariant measures**: In a second-countable locally compact group, any\n  σ-finite left-invariant measure is a scalar multiple of the Haar measure.\n  This is slightly weaker than assuming that `μ` is a Haar measure (in particular we don't require\n  `μ ≠ 0`).\n  See also `isMulLeftInvariant_eq_smul_of_regular`\n  for a statement not assuming second-countability. -/\n@[to_additive\n/-- **Uniqueness of left-invariant measures**: In a second-countable locally compact additive group,\n  any σ-finite left-invariant measure is a scalar multiple of the additive Haar measure.\n  This is slightly weaker than assuming that `μ` is an additive Haar measure (in particular we don't\n  require `μ ≠ 0`).\n  See also `isAddLeftInvariant_eq_smul_of_regular`\n  for a statement not assuming second-countability. -/]\ntheorem haarMeasure_unique (μ : Measure G) [SigmaFinite μ] [IsMulLeftInvariant μ]\n    (K₀ : PositiveCompacts G) : μ = μ K₀ • haarMeasure K₀ := by\n  have A : Set.Nonempty (interior (closure (K₀ : Set G))) :=\n    K₀.interior_nonempty.mono (interior_mono subset_closure)\n  have := measure_eq_div_smul μ (haarMeasure K₀)\n    (measure_pos_of_nonempty_interior _ A).ne' K₀.isCompact.closure.measure_ne_top\n  rwa [haarMeasure_closure_self, div_one, K₀.isCompact.measure_closure] at this",
+   "copyright": "2020 Floris van Doorn",
+   "authors": "Floris van Doorn"
+  },
+  "MeasureTheory.Measure.isHaarMeasure_haarMeasure": {
+   "file": "Mathlib/MeasureTheory/Measure/Haar/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Haar.Basic",
+   "line": 574,
+   "end": 579,
+   "start": 569,
+   "kind": "instance",
+   "doc": "The Haar measure is a Haar measure, i.e., it is invariant and gives finite mass to compact\nsets and positive mass to nonempty open sets.",
+   "statement": "instance isHaarMeasure_haarMeasure (K₀ : PositiveCompacts G) : IsHaarMeasure (haarMeasure K₀)",
+   "code": "/-- The Haar measure is a Haar measure, i.e., it is invariant and gives finite mass to compact\nsets and positive mass to nonempty open sets. -/\n@[to_additive\n/-- The additive Haar measure is an additive Haar measure, i.e., it is invariant and gives finite\nmass to compact sets and positive mass to nonempty open sets. -/]\ninstance isHaarMeasure_haarMeasure (K₀ : PositiveCompacts G) : IsHaarMeasure (haarMeasure K₀) := by\n  apply\n    isHaarMeasure_of_isCompact_nonempty_interior (haarMeasure K₀) K₀ K₀.isCompact\n      K₀.interior_nonempty\n  · simp only [haarMeasure_self]; exact one_ne_zero\n  · simp only [haarMeasure_self, ne_eq, ENNReal.one_ne_top, not_false_eq_true]",
+   "copyright": "2020 Floris van Doorn",
+   "authors": "Floris van Doorn"
+  },
+  "MeasureTheory.Measure.isMulLeftInvariant_eq_smul_of_regular": {
+   "file": "Mathlib/MeasureTheory/Measure/Haar/Unique.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Haar.Unique",
+   "line": 908,
+   "end": 917,
+   "start": 901,
+   "kind": "lemma",
+   "doc": "**Uniqueness of left-invariant measures**:\nGiven two left-invariant measures which are finite\non compacts and regular, they coincide up to a multiplicative constant.",
+   "statement": "lemma isMulLeftInvariant_eq_smul_of_regular [LocallyCompactSpace G]\n    (μ' μ : Measure G) [IsHaarMeasure μ] [IsMulLeftInvariant μ'] [Regular μ] [Regular μ'] :\n    μ' = haarScalarFactor μ' μ • μ",
+   "code": "/-- **Uniqueness of left-invariant measures**:\nGiven two left-invariant measures which are finite\non compacts and regular, they coincide up to a multiplicative constant. -/\n@[to_additive isAddLeftInvariant_eq_smul_of_regular\n/-- **Uniqueness of left-invariant measures**:\nGiven two left-invariant measures which are finite\non compacts and regular, they coincide up to a multiplicative constant. -/]\nlemma isMulLeftInvariant_eq_smul_of_regular [LocallyCompactSpace G]\n    (μ' μ : Measure G) [IsHaarMeasure μ] [IsMulLeftInvariant μ'] [Regular μ] [Regular μ'] :\n    μ' = haarScalarFactor μ' μ • μ := by\n  have A : ∀ U, IsOpen U → μ' U = (haarScalarFactor μ' μ • μ) U := by\n    intro U hU\n    rw [hU.measure_eq_iSup_isCompact, hU.measure_eq_iSup_isCompact]\n    congr! 4 with K _KU K_comp\n    exact measure_isMulLeftInvariant_eq_smul_of_ne_top μ' μ K_comp.measure_lt_top.ne\n      K_comp.measure_lt_top.ne\n  exact OuterRegular.ext_isOpen A",
+   "copyright": "2023 Sébastien Gouëzel",
+   "authors": "Sébastien Gouëzel"
+  },
+  "MeasureTheory.Measure.regular_haarMeasure": {
+   "file": "Mathlib/MeasureTheory/Measure/Haar/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Haar.Basic",
+   "line": 552,
+   "end": 557,
+   "start": 550,
+   "kind": "instance",
+   "doc": "The Haar measure is regular.",
+   "statement": "instance regular_haarMeasure {K₀ : PositiveCompacts G} : (haarMeasure K₀).Regular",
+   "code": "/-- The Haar measure is regular. -/\n@[to_additive /-- The additive Haar measure is regular. -/]\ninstance regular_haarMeasure {K₀ : PositiveCompacts G} : (haarMeasure K₀).Regular := by\n  have : LocallyCompactSpace G := K₀.locallyCompactSpace_of_group\n  apply Regular.smul\n  rw [← K₀.isCompact.measure_closure,\n    Content.measure_apply _ isClosed_closure.measurableSet, ENNReal.inv_ne_top]\n  exact (haarContent_outerMeasure_closure_pos K₀).ne'",
+   "copyright": "2020 Floris van Doorn",
+   "authors": "Floris van Doorn"
+  },
+  "MeasureTheory.Measure.sigmaFinite_haarMeasure": {
+   "file": "Mathlib/MeasureTheory/Measure/Haar/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Haar.Basic",
+   "line": 565,
+   "end": 567,
+   "start": 563,
+   "kind": "instance",
+   "doc": "The Haar measure is sigma-finite in a second countable group.",
+   "statement": "instance sigmaFinite_haarMeasure [SecondCountableTopology G] {K₀ : PositiveCompacts G} :\n    SigmaFinite (haarMeasure K₀)",
+   "code": "/-- The Haar measure is sigma-finite in a second countable group. -/\n@[to_additive /-- The additive Haar measure is sigma-finite in a second countable group. -/]\ninstance sigmaFinite_haarMeasure [SecondCountableTopology G] {K₀ : PositiveCompacts G} :\n    SigmaFinite (haarMeasure K₀) := by\n  have : LocallyCompactSpace G := K₀.locallyCompactSpace_of_group; infer_instance",
+   "copyright": "2020 Floris van Doorn",
+   "authors": "Floris van Doorn"
+  },
   "MeasureTheory.analyticSet_iff_exists_polishSpace_range": {
    "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
    "module": "Mathlib.MeasureTheory.Constructions.Polish.Basic",
@@ -4098,6 +4501,19 @@
    "code": "/-- The hard part of the Lusin separation theorem saying that two disjoint analytic sets are\ncontained in disjoint Borel sets (see the full statement in `AnalyticSet.measurablySeparable`).\nHere, we prove this when our analytic sets are the ranges of functions from `ℕ → ℕ`.\n-/\ntheorem measurablySeparable_range_of_disjoint [T2Space α] [MeasurableSpace α]\n    [OpensMeasurableSpace α] {f g : (ℕ → ℕ) → α} (hf : Continuous f) (hg : Continuous g)\n    (h : Disjoint (range f) (range g)) : MeasurablySeparable (range f) (range g) := by\n  /- We follow [Kechris, *Classical Descriptive Set Theory* (Theorem 14.7)][kechris1995].\n    If the ranges are not Borel-separated, then one can find two cylinders of length one whose\n    images are not Borel-separated, and then two smaller cylinders of length two whose images are\n    not Borel-separated, and so on. One thus gets two sequences of cylinders, that decrease to two\n    points `x` and `y`. Their images are different by the disjointness assumption, hence contained\n    in two disjoint open sets by the T2 property. By continuity, long enough cylinders around `x`\n    and `y` have images which are separated by these two disjoint open sets, a contradiction.\n    -/\n  by_contra hfg\n  have I : ∀ n x y, ¬MeasurablySeparable (f '' cylinder x n) (g '' cylinder y n) →\n      ∃ x' y', x' ∈ cylinder x n ∧ y' ∈ cylinder y n ∧\n      ¬MeasurablySeparable (f '' cylinder x' (n + 1)) (g '' cylinder y' (n + 1)) := by\n    intro n x y\n    contrapose!\n    intro H\n    rw [← iUnion_cylinder_update x n, ← iUnion_cylinder_update y n, image_iUnion, image_iUnion]\n    refine MeasurablySeparable.iUnion fun i j => ?_\n    exact H _ _ (update_mem_cylinder _ _ _) (update_mem_cylinder _ _ _)\n  -- consider the set of pairs of cylinders of some length whose images are not Borel-separated\n  let A :=\n    { p : ℕ × (ℕ → ℕ) × (ℕ → ℕ) //\n      ¬MeasurablySeparable (f '' cylinder p.2.1 p.1) (g '' cylinder p.2.2 p.1) }\n  -- for each such pair, one can find longer cylinders whose images are not Borel-separated either\n  have : ∀ p : A, ∃ q : A,\n      q.val.1 = p.val.1 + 1 ∧ q.val.2.1 ∈ cylinder p.val.2.1 p.val.1 ∧\n      q.val.2.2 ∈ cylinder p.val.2.2 p.val.1 := by\n    rintro ⟨⟨n, x, y⟩, hp⟩\n    rcases I n x y hp with ⟨x', y', hx', hy', h'⟩\n    exact ⟨⟨⟨n + 1, x', y'⟩, h'⟩, rfl, hx', hy'⟩\n  choose F hFn hFx hFy using this\n  let p0 : A := ⟨⟨0, fun _ => 0, fun _ => 0⟩, by simp [hfg]⟩\n  -- construct inductively decreasing sequences of cylinders whose images are not separated\n  let p : ℕ → A := fun n => F^[n] p0\n  have prec : ∀ n, p (n + 1) = F (p n) := fun n => by simp only [p, iterate_succ', Function.comp]\n  -- check that at the `n`-th step we deal with cylinders of length `n`\n  have pn_fst : ∀ n, (p n).val.1 = n := fun n ↦ by\n    induction n with\n    | zero => rfl\n    | succ n IH => simp only [prec, hFn, IH]\n  -- check that the cylinders we construct are indeed decreasing, by checking that the coordinates\n  -- are stationary.\n  have Ix : ∀ m n, m + 1 ≤ n → (p n).val.2.1 m = (p (m + 1)).val.2.1 m := by\n    intro m\n    apply Nat.le_induction\n    · rfl\n    intro n hmn IH\n    have I : (F (p n)).val.snd.fst m = (p n).val.snd.fst m := by\n      apply hFx (p n) m\n      rw [pn_fst]\n      exact hmn\n    rw [prec, I, IH]\n  have Iy : ∀ m n, m + 1 ≤ n → (p n).val.2.2 m = (p (m + 1)).val.2.2 m := by\n    intro m\n    apply Nat.le_induction\n    · rfl\n    intro n hmn IH\n    have I : (F (p n)).val.snd.snd m = (p n).val.snd.snd m := by\n      apply hFy (p n) m\n      rw [pn_fst]\n      exact hmn\n    rw [prec, I, IH]\n  -- denote by `x` and `y` the limit points of these two sequences of cylinders.\n  set x : ℕ → ℕ := fun n => (p (n + 1)).val.2.1 n with hx\n  set y : ℕ → ℕ := fun n => (p (n + 1)).val.2.2 n with hy\n  -- by design, the cylinders around these points have images which are not Borel-separable.\n  have M : ∀ n, ¬MeasurablySeparable (f '' cylinder x n) (g '' cylinder y n) := by\n    intro n\n    convert (p n).property using 3\n    · rw [pn_fst, ← mem_cylinder_iff_eq, mem_cylinder_iff]\n      intro i hi\n      rw [hx]\n      exact (Ix i n hi).symm\n    · rw [pn_fst, ← mem_cylinder_iff_eq, mem_cylinder_iff]\n      intro i hi\n      rw [hy]\n      exact (Iy i n hi).symm\n  -- consider two open sets separating `f x` and `g y`.\n  obtain ⟨u, v, u_open, v_open, xu, yv, huv⟩ :\n      ∃ u v : Set α, IsOpen u ∧ IsOpen v ∧ f x ∈ u ∧ g y ∈ v ∧ Disjoint u v := by\n    apply t2_separation\n    exact disjoint_iff_forall_ne.1 h (mem_range_self _) (mem_range_self _)\n  let : MetricSpace (ℕ → ℕ) := metricSpaceNatNat\n  obtain ⟨εx, εxpos, hεx⟩ : ∃ (εx : ℝ), εx > 0 ∧ Metric.ball x εx ⊆ f ⁻¹' u := by\n    apply Metric.mem_nhds_iff.1\n    exact hf.continuousAt.preimage_mem_nhds (u_open.mem_nhds xu)\n  obtain ⟨εy, εypos, hεy⟩ : ∃ (εy : ℝ), εy > 0 ∧ Metric.ball y εy ⊆ g ⁻¹' v := by\n    apply Metric.mem_nhds_iff.1\n    exact hg.continuousAt.preimage_mem_nhds (v_open.mem_nhds yv)\n  obtain ⟨n, hn⟩ : ∃ n : ℕ, (1 / 2 : ℝ) ^ n < min εx εy :=\n    exists_pow_lt_of_lt_one (lt_min εxpos εypos) (by norm_num)\n  -- for large enough `n`, these open sets separate the images of long cylinders around `x` and `y`\n  have B : MeasurablySeparable (f '' cylinder x n) (g '' cylinder y n) := by\n    refine ⟨u, ?_, ?_, u_open.measurableSet⟩\n    · rw [image_subset_iff]\n      apply Subset.trans _ hεx\n      intro z hz\n      rw [mem_cylinder_iff_dist_le] at hz\n      exact hz.trans_lt (hn.trans_le (min_le_left _ _))\n    · refine Disjoint.mono_left ?_ huv.symm\n      change g '' cylinder y n ⊆ v\n      rw [image_subset_iff]\n      apply Subset.trans _ hεy\n      intro z hz\n      rw [mem_cylinder_iff_dist_le] at hz\n      exact hz.trans_lt (hn.trans_le (min_le_right _ _))\n  -- this is a contradiction.\n  exact M n B",
    "copyright": "2022 Sébastien Gouëzel",
    "authors": "Sébastien Gouëzel, Felix Weilacher"
+  },
+  "MeasureTheory.measure_univ_of_isMulLeftInvariant": {
+   "file": "Mathlib/MeasureTheory/Group/Measure.lean",
+   "module": "Mathlib.MeasureTheory.Group.Measure",
+   "line": 674,
+   "end": 715,
+   "start": 669,
+   "kind": "theorem",
+   "doc": "In a noncompact locally compact group, a left-invariant measure which is positive\non open sets has infinite mass.",
+   "statement": "theorem measure_univ_of_isMulLeftInvariant [WeaklyLocallyCompactSpace G] [NoncompactSpace G]\n    (μ : Measure G) [IsOpenPosMeasure μ] [μ.IsMulLeftInvariant] : μ univ = ∞",
+   "code": "/-- In a noncompact locally compact group, a left-invariant measure which is positive\non open sets has infinite mass. -/\n@[to_additive (attr := simp)\n/-- In a noncompact locally compact additive group, a left-invariant measure which is positive on\nopen sets has infinite mass. -/]\ntheorem measure_univ_of_isMulLeftInvariant [WeaklyLocallyCompactSpace G] [NoncompactSpace G]\n    (μ : Measure G) [IsOpenPosMeasure μ] [μ.IsMulLeftInvariant] : μ univ = ∞ := by\n  /- Consider a closed compact set `K` with nonempty interior. For any compact set `L`, one may\n    find `g = g (L)` such that `L` is disjoint from `g • K`. Iterating this, one finds\n    infinitely many translates of `K` which are disjoint from each other. As they all have the\n    same positive mass, it follows that the space has infinite measure. -/\n  obtain ⟨K, K1, hK, Kclosed⟩ : ∃ K ∈ 𝓝 (1 : G), IsCompact K ∧ IsClosed K :=\n    exists_mem_nhds_isCompact_isClosed 1\n  have K_pos : 0 < μ K := measure_pos_of_mem_nhds μ K1\n  have A : ∀ L : Set G, IsCompact L → ∃ g : G, Disjoint L (g • K) := fun L hL =>\n    exists_disjoint_smul_of_isCompact hL hK\n  choose! g hg using A\n  set L : ℕ → Set G := fun n => (fun T => T ∪ g T • K)^[n] K\n  have Lcompact : ∀ n, IsCompact (L n) := fun n ↦ by\n    induction n with\n    | zero => exact hK\n    | succ n IH =>\n      simp_rw [L, iterate_succ']\n      apply IsCompact.union IH (hK.smul (g (L n)))\n  have Lclosed : ∀ n, IsClosed (L n) := fun n ↦ by\n    induction n with\n    | zero => exact Kclosed\n    | succ n IH =>\n      simp_rw [L, iterate_succ']\n      apply IsClosed.union IH (Kclosed.smul (g (L n)))\n  have M : ∀ n, μ (L n) = (n + 1 : ℕ) * μ K := fun n ↦ by\n    induction n with\n    | zero => simp only [L, one_mul, Nat.cast_one, iterate_zero, id, Nat.zero_add]\n    | succ n IH =>\n      calc\n        μ (L (n + 1)) = μ (L n) + μ (g (L n) • K) := by\n          simp_rw [L, iterate_succ']\n          exact measure_union' (hg _ (Lcompact _)) (Lclosed _).measurableSet\n        _ = (n + 1 + 1 : ℕ) * μ K := by\n          simp only [IH, measure_smul, add_mul, Nat.cast_add, Nat.cast_one, one_mul]\n  have N : Tendsto (fun n => μ (L n)) atTop (𝓝 (∞ * μ K)) := by\n    simp_rw [M]\n    apply ENNReal.Tendsto.mul_const _ (Or.inl ENNReal.top_ne_zero)\n    exact ENNReal.tendsto_nat_nhds_top.comp (tendsto_add_atTop_nat _)\n  simp only [ENNReal.top_mul', K_pos.ne', ite_false] at N\n  apply top_le_iff.1\n  exact le_of_tendsto' N fun n => measure_mono (subset_univ _)",
+   "copyright": "2020 Floris van Doorn",
+   "authors": "Floris van Doorn"
   },
   "Metric.PiNatEmbed": {
    "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
@@ -4268,6 +4684,97 @@
    "copyright": "2023 Sébastien Gouëzel",
    "authors": "Sébastien Gouëzel"
   },
+  "MonoidHom.isOpenQuotientMap_iff_isQuotientMap": {
+   "file": "Mathlib/Topology/Algebra/Group/Neighborhood.lean",
+   "module": "Mathlib.Topology.Algebra.Group.Neighborhood",
+   "line": 196,
+   "end": 200,
+   "start": 195,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "lemma MonoidHom.isOpenQuotientMap_iff_isQuotientMap {A : Type*} [Group A]\n    [TopologicalSpace A] [ContinuousMul A] {B : Type*} [Group B] [TopologicalSpace B]\n    {F : Type*} [FunLike F A B] [MonoidHomClass F A B] {φ : F} :\n    IsOpenQuotientMap φ ↔ IsQuotientMap φ",
+   "code": "@[to_additive]\nlemma MonoidHom.isOpenQuotientMap_iff_isQuotientMap {A : Type*} [Group A]\n    [TopologicalSpace A] [ContinuousMul A] {B : Type*} [Group B] [TopologicalSpace B]\n    {F : Type*} [FunLike F A B] [MonoidHomClass F A B] {φ : F} :\n    IsOpenQuotientMap φ ↔ IsQuotientMap φ :=\n  ⟨fun hf => hf.isQuotientMap, MonoidHom.isOpenQuotientMap_of_isQuotientMap⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
+  },
+  "MonoidHom.isOpenQuotientMap_of_isQuotientMap": {
+   "file": "Mathlib/Topology/Algebra/Group/Neighborhood.lean",
+   "module": "Mathlib.Topology.Algebra.Group.Neighborhood",
+   "line": 169,
+   "end": 193,
+   "start": 162,
+   "kind": "lemma",
+   "doc": "Let `A` and `B` be topological groups, and let `φ : A → B` be a continuous surjective group\nhomomorphism. Assume furthermore that `φ` is a quotient map (i.e., `V ⊆ B`\nis open iff `φ⁻¹ V` is open). Then `φ` is an open quotient map, and in particular an open map.",
+   "statement": "lemma MonoidHom.isOpenQuotientMap_of_isQuotientMap {A : Type*} [Group A]\n    [TopologicalSpace A] [ContinuousMul A] {B : Type*} [Group B] [TopologicalSpace B]\n    {F : Type*} [FunLike F A B] [MonoidHomClass F A B] {φ : F}\n    (hφ : IsQuotientMap φ) : IsOpenQuotientMap φ",
+   "code": "/-- Let `A` and `B` be topological groups, and let `φ : A → B` be a continuous surjective group\nhomomorphism. Assume furthermore that `φ` is a quotient map (i.e., `V ⊆ B`\nis open iff `φ⁻¹ V` is open). Then `φ` is an open quotient map, and in particular an open map. -/\n@[to_additive /-- Let `A` and `B` be topological additive groups, and let `φ : A → B` be a\ncontinuous surjective additive group homomorphism. Assume furthermore that `φ` is a quotient map\n(i.e., `V ⊆ B` is open iff `φ⁻¹ V` is open). Then `φ` is an open quotient map, and in particular an\nopen map. -/]\nlemma MonoidHom.isOpenQuotientMap_of_isQuotientMap {A : Type*} [Group A]\n    [TopologicalSpace A] [ContinuousMul A] {B : Type*} [Group B] [TopologicalSpace B]\n    {F : Type*} [FunLike F A B] [MonoidHomClass F A B] {φ : F}\n    (hφ : IsQuotientMap φ) : IsOpenQuotientMap φ where\n    surjective := hφ.surjective\n    continuous := hφ.continuous\n    isOpenMap := by\n      -- We need to check that if `U ⊆ A` is open then `φ⁻¹ (φ U)` is open.\n      intro U hU\n      rw [← hφ.isOpen_preimage]\n      -- It suffices to show that `φ⁻¹ (φ U) = ⋃ (U * k⁻¹)` as `k` runs through the kernel of `φ`,\n      -- as `U * k⁻¹` is open because `x ↦ x * k` is continuous.\n      -- Remark: here is where we use that we have groups not monoids (you cannot avoid\n      -- using both `k` and `k⁻¹` at this point).\n      suffices ⇑φ ⁻¹' ⇑φ '' U = ⋃ k ∈ ker (φ : A →* B), (fun x ↦ x * k) ⁻¹' U by\n        exact this ▸ isOpen_biUnion (fun k _ ↦ Continuous.isOpen_preimage (by fun_prop) _ hU)\n      ext x\n      -- But this is an elementary calculation.\n      constructor\n      · rintro ⟨y, hyU, hyx⟩\n        apply Set.mem_iUnion_of_mem (x⁻¹ * y)\n        simp_all\n      · rintro ⟨_, ⟨k, rfl⟩, _, ⟨(hk : φ k = 1), rfl⟩, hx⟩\n        use x * k, hx\n        rw [map_mul, hk, mul_one]",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
+  },
+  "MonoidHom.isStrictMap_iff_isEmbedding_kerLift": {
+   "file": "Mathlib/Topology/Maps/Strict/Group.lean",
+   "module": "Mathlib.Topology.Maps.Strict.Group",
+   "line": 42,
+   "end": 48,
+   "start": 39,
+   "kind": "lemma",
+   "doc": "A group homomorphism is strict if and only if its `QuotientGroup.kerLift` is an embedding.",
+   "statement": "protected lemma isStrictMap_iff_isEmbedding_kerLift :\n    IsStrictMap f ↔ IsEmbedding (kerLift f)",
+   "code": "/-- A group homomorphism is strict if and only if its `QuotientGroup.kerLift` is an embedding. -/\n@[to_additive /-- An additive group homomorphism is strict if and only if its\n`QuotientAddGroup.kerLift` is an embedding. -/]\nprotected lemma isStrictMap_iff_isEmbedding_kerLift :\n    IsStrictMap f ↔ IsEmbedding (kerLift f) := by\n  -- Note: `G ⧸ MonoidHom.ker f` and `G ⧸ Setoid.ker f` are not definitionally equal, so\n  -- using `Topology.isStrictMap_iff_isEmbedding_kerLift` is too painful here.\n  simp_rw [isEmbedding_iff_isStrictMap_injective, kerLift_injective, and_true,\n    (isQuotientMap_mk _).isStrictMap_iff]\n  rfl",
+   "copyright": "2026 Ziyan Wei",
+   "authors": "Ziyan Wei, Anatole Dedecker"
+  },
+  "MonoidHom.isStrictMap_iff_isHomeomorph_quotientKerEquivRange": {
+   "file": "Mathlib/Topology/Maps/Strict/Group.lean",
+   "module": "Mathlib.Topology.Maps.Strict.Group",
+   "line": 54,
+   "end": 60,
+   "start": 50,
+   "kind": "lemma",
+   "doc": "A group homomorphism is strict if and only if the canonical isomorphism\n`G ⧸ f.ker ≃ f.range` is a homeomorphism.",
+   "statement": "protected lemma isStrictMap_iff_isHomeomorph_quotientKerEquivRange :\n    IsStrictMap f ↔ IsHomeomorph (quotientKerEquivRange f)",
+   "code": "/-- A group homomorphism is strict if and only if the canonical isomorphism\n`G ⧸ f.ker ≃ f.range` is a homeomorphism. -/\n@[to_additive /-- An additive group homomorphism is strict if and only if the canonical isomorphism\n`G ⧸ f.ker ≃ f.range` is a homeomorphism. -/]\nprotected lemma isStrictMap_iff_isHomeomorph_quotientKerEquivRange :\n    IsStrictMap f ↔ IsHomeomorph (quotientKerEquivRange f) := by\n  -- Note: `G ⧸ MonoidHom.ker f` and `G ⧸ Setoid.ker f` are not definitionally equal, so\n  -- using `Topology.isStrictMap_iff_isHomeomorph_quotientKerEquivRange` is too painful here.\n  simp_rw [isHomeomorph_iff_isStrictMap_bijective, EquivLike.bijective, and_true,\n    (isQuotientMap_mk _).isStrictMap_iff, IsEmbedding.subtypeVal.isStrictMap_iff]\n  rfl",
+   "copyright": "2026 Ziyan Wei",
+   "authors": "Ziyan Wei, Anatole Dedecker"
+  },
+  "MonoidHom.isStrictMap_iff_isOpenQuotientMap_rangeRestrict": {
+   "file": "Mathlib/Topology/Maps/Strict/Group.lean",
+   "module": "Mathlib.Topology.Maps.Strict.Group",
+   "line": 76,
+   "end": 79,
+   "start": 73,
+   "kind": "lemma",
+   "doc": "A group homomorphism is strict if and only if its `rangeRestrict` is an open quotient map.",
+   "statement": "protected lemma isStrictMap_iff_isOpenQuotientMap_rangeRestrict :\n    IsStrictMap f ↔ IsOpenQuotientMap f.rangeRestrict",
+   "code": "/-- A group homomorphism is strict if and only if its `rangeRestrict` is an open quotient map. -/\n@[to_additive /-- An additive group homomorphism is strict if and only if its `rangeRestrict` is an\nopen quotient map. -/]\nprotected lemma isStrictMap_iff_isOpenQuotientMap_rangeRestrict :\n    IsStrictMap f ↔ IsOpenQuotientMap f.rangeRestrict := by\n  rw [isOpenQuotientMap_iff_isQuotientMap]\n  rfl",
+   "copyright": "2026 Ziyan Wei",
+   "authors": "Ziyan Wei, Anatole Dedecker"
+  },
+  "MonoidHom.isStrictMap_prodMap": {
+   "file": "Mathlib/Topology/Maps/Strict/Group.lean",
+   "module": "Mathlib.Topology.Maps.Strict.Group",
+   "line": 98,
+   "end": 100,
+   "start": 95,
+   "kind": "lemma",
+   "doc": "The product (in the sense of `MonoidHom.prodMap`) of strict group homomorphisms is strict.",
+   "statement": "protected lemma isStrictMap_prodMap (hf : IsStrictMap f)\n    (hg : IsStrictMap g) : IsStrictMap (f.prodMap g)",
+   "code": "/-- The product (in the sense of `MonoidHom.prodMap`) of strict group homomorphisms is strict. -/\n@[to_additive isStrictMap_prodMap /-- The product (in the sense of `AddMonoidHom.prodMap`) of strict\nadditive group homomorphisms is strict. -/]\nprotected lemma isStrictMap_prodMap (hf : IsStrictMap f)\n    (hg : IsStrictMap g) : IsStrictMap (f.prodMap g) :=\n  MonoidHom.isStrictMap_prodMap_iff.mpr ⟨hf, hg⟩",
+   "copyright": "2026 Ziyan Wei",
+   "authors": "Ziyan Wei, Anatole Dedecker"
+  },
+  "MonoidHom.isStrictMap_prodMap_iff": {
+   "file": "Mathlib/Topology/Maps/Strict/Group.lean",
+   "module": "Mathlib.Topology.Maps.Strict.Group",
+   "line": 87,
+   "end": 93,
+   "start": 83,
+   "kind": "lemma",
+   "doc": "The product (in the sense of `MonoidHom.prodMap`) of group homomorphisms is strict if and only\nif both homomorphisms are strict.",
+   "statement": "protected lemma isStrictMap_prodMap_iff :\n    IsStrictMap (f.prodMap g) ↔ IsStrictMap f ∧ IsStrictMap g",
+   "code": "/-- The product (in the sense of `MonoidHom.prodMap`) of group homomorphisms is strict if and only\nif both homomorphisms are strict. -/\n@[to_additive isStrictMap_prodMap_iff /-- The product (in the sense of `AddMonoidHom.prodMap`) of\nadditive group homomorphisms is strict if and only if both homomorphisms are strict. -/]\nprotected lemma isStrictMap_prodMap_iff :\n    IsStrictMap (f.prodMap g) ↔ IsStrictMap f ∧ IsStrictMap g := by\n  simp_rw [MonoidHom.isStrictMap_iff_isOpenQuotientMap_rangeRestrict]\n  let Φ : (f.prodMap g).range ≃ₜ f.range × g.range :=\n    (Homeomorph.setCongr (by simp [Subgroup.coe_prod])).trans (Homeomorph.Set.prod _ _)\n  have eq : Φ ∘ (f.prodMap g).rangeRestrict = f.rangeRestrict.prodMap g.rangeRestrict := rfl\n  rw [← Φ.comp_isOpenQuotientMap_iff, eq, MonoidHom.coe_prodMap, isOpenQuotientMap_prodMap_iff]",
+   "copyright": "2026 Ziyan Wei",
+   "authors": "Ziyan Wei, Anatole Dedecker"
+  },
   "MonoidHom.uniformContinuous_of_continuousAt_one": {
    "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
    "module": "Mathlib.Topology.Algebra.IsUniformGroup.Defs",
@@ -4424,6 +4931,97 @@
    "copyright": "2020 Yury Kudryashov",
    "authors": "Yury Kudryashov"
   },
+  "OpenNormalSubgroup.instSemilatticeInfOpenNormalSubgroup": {
+   "file": "Mathlib/Topology/Algebra/OpenSubgroup.lean",
+   "module": "Mathlib.Topology.Algebra.OpenSubgroup",
+   "line": 525,
+   "end": 526,
+   "start": 524,
+   "kind": "instance",
+   "doc": "",
+   "statement": "instance instSemilatticeInfOpenNormalSubgroup : SemilatticeInf (OpenNormalSubgroup G)",
+   "code": "@[to_additive]\ninstance instSemilatticeInfOpenNormalSubgroup : SemilatticeInf (OpenNormalSubgroup G) :=\n  SetLike.coe_injective.semilatticeInf _ .rfl .rfl fun _ _ ↦ rfl",
+   "copyright": "2019 Johan Commelin",
+   "authors": "Johan Commelin, Nailin Guan, Yi Song, Xuchun Li"
+  },
+  "OpenNormalSubgroup.instSemilatticeSupOpenNormalSubgroup": {
+   "file": "Mathlib/Topology/Algebra/OpenSubgroup.lean",
+   "module": "Mathlib.Topology.Algebra.OpenSubgroup",
+   "line": 534,
+   "end": 536,
+   "start": 533,
+   "kind": "instance",
+   "doc": "",
+   "statement": "instance instSemilatticeSupOpenNormalSubgroup [SeparatelyContinuousMul G] :\n    SemilatticeSup (OpenNormalSubgroup G)",
+   "code": "@[to_additive]\ninstance instSemilatticeSupOpenNormalSubgroup [SeparatelyContinuousMul G] :\n    SemilatticeSup (OpenNormalSubgroup G) :=\n  toSubgroup_injective.semilatticeSup _ .rfl .rfl fun _ _ ↦ rfl",
+   "copyright": "2019 Johan Commelin",
+   "authors": "Johan Commelin, Nailin Guan, Yi Song, Xuchun Li"
+  },
+  "OpenSubgroup.comap": {
+   "file": "Mathlib/Topology/Algebra/OpenSubgroup.lean",
+   "module": "Mathlib.Topology.Algebra.OpenSubgroup",
+   "line": 218,
+   "end": 219,
+   "start": 214,
+   "kind": "def",
+   "doc": "The preimage of an `OpenSubgroup` along a continuous `Monoid` homomorphism\n  is an `OpenSubgroup`.",
+   "statement": "def comap (f : G →* N) (hf : Continuous f) (H : OpenSubgroup N) : OpenSubgroup G",
+   "code": "/-- The preimage of an `OpenSubgroup` along a continuous `Monoid` homomorphism\n  is an `OpenSubgroup`. -/\n@[to_additive /-- The preimage of an `OpenAddSubgroup` along a continuous `AddMonoid` homomorphism\nis an `OpenAddSubgroup`. -/]\ndef comap (f : G →* N) (hf : Continuous f) (H : OpenSubgroup N) : OpenSubgroup G :=\n  ⟨.comap f H, H.isOpen.preimage hf⟩",
+   "copyright": "2019 Johan Commelin",
+   "authors": "Johan Commelin, Nailin Guan, Yi Song, Xuchun Li"
+  },
+  "OpenSubgroup.iInfOfFinite": {
+   "file": "Mathlib/Topology/Algebra/OpenSubgroup.lean",
+   "module": "Mathlib.Topology.Algebra.OpenSubgroup",
+   "line": 248,
+   "end": 251,
+   "start": 246,
+   "kind": "abbrev",
+   "doc": "The intersection of a finite family of open subgroups.",
+   "statement": "abbrev iInfOfFinite : OpenSubgroup G",
+   "code": "/-- The intersection of a finite family of open subgroups. -/\n@[to_additive]\nabbrev iInfOfFinite : OpenSubgroup G :=\n  ⟨⨅ i, U i, by\n    convert isOpen_iInter_of_finite (fun i ↦ (U i).isOpen)\n    aesop⟩",
+   "copyright": "2019 Johan Commelin",
+   "authors": "Johan Commelin, Nailin Guan, Yi Song, Xuchun Li"
+  },
+  "OpenSubgroup.instSemilatticeInfOpenSubgroup": {
+   "file": "Mathlib/Topology/Algebra/OpenSubgroup.lean",
+   "module": "Mathlib.Topology.Algebra.OpenSubgroup",
+   "line": 201,
+   "end": 202,
+   "start": 199,
+   "kind": "instance",
+   "doc": "",
+   "statement": "instance instSemilatticeInfOpenSubgroup : SemilatticeInf (OpenSubgroup G)",
+   "code": "-- We override `toPartialorder` to get better `le`\n@[to_additive]\ninstance instSemilatticeInfOpenSubgroup : SemilatticeInf (OpenSubgroup G) :=\n  SetLike.coe_injective.semilatticeInf _ .rfl .rfl fun _ _ ↦ rfl",
+   "copyright": "2019 Johan Commelin",
+   "authors": "Johan Commelin, Nailin Guan, Yi Song, Xuchun Li"
+  },
+  "OpenSubgroup.prod": {
+   "file": "Mathlib/Topology/Algebra/OpenSubgroup.lean",
+   "module": "Mathlib.Topology.Algebra.OpenSubgroup",
+   "line": 161,
+   "end": 162,
+   "start": 158,
+   "kind": "def",
+   "doc": "The product of two open subgroups as an open subgroup of the product group.",
+   "statement": "def prod (U : OpenSubgroup G) (V : OpenSubgroup H) : OpenSubgroup (G × H)",
+   "code": "/-- The product of two open subgroups as an open subgroup of the product group. -/\n@[to_additive prod\n/-- The product of two open subgroups as an open subgroup of the product group. -/]\ndef prod (U : OpenSubgroup G) (V : OpenSubgroup H) : OpenSubgroup (G × H) :=\n  ⟨.prod U V, U.isOpen.prod V.isOpen⟩",
+   "copyright": "2019 Johan Commelin",
+   "authors": "Johan Commelin, Nailin Guan, Yi Song, Xuchun Li"
+  },
+  "OpenSubgroup.toSubgroup_sup": {
+   "file": "Mathlib/Topology/Algebra/OpenSubgroup.lean",
+   "module": "Mathlib.Topology.Algebra.OpenSubgroup",
+   "line": 428,
+   "end": 428,
+   "start": 427,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem toSubgroup_sup (U V : OpenSubgroup G) : (↑(U ⊔ V) : Subgroup G) = ↑U ⊔ ↑V",
+   "code": "@[to_additive (attr := simp, norm_cast)]\ntheorem toSubgroup_sup (U V : OpenSubgroup G) : (↑(U ⊔ V) : Subgroup G) = ↑U ⊔ ↑V := rfl",
+   "copyright": "2019 Johan Commelin",
+   "authors": "Johan Commelin, Nailin Guan, Yi Song, Xuchun Li"
+  },
   "Perfect": {
    "file": "Mathlib/Topology/Perfect.lean",
    "module": "Mathlib.Topology.Perfect",
@@ -4540,6 +5138,32 @@
    "code": "@[to_additive]\ninstance Pi.isTopologicalGroup {C : β → Type*} [∀ b, TopologicalSpace (C b)] [∀ b, Group (C b)]\n    [∀ b, IsTopologicalGroup (C b)] : IsTopologicalGroup (∀ b, C b) where\n  continuous_inv := continuous_pi fun i => (continuous_apply i).inv",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
+  },
+  "Pi.locallyCompactSpace": {
+   "file": "Mathlib/Topology/Compactness/LocallyCompact.lean",
+   "module": "Mathlib.Topology.Compactness.LocallyCompact",
+   "line": 114,
+   "end": 130,
+   "start": 113,
+   "kind": "instance",
+   "doc": "For spaces that are not Hausdorff.",
+   "statement": "instance Pi.locallyCompactSpace [∀ i, CompactSpace (X i)] : LocallyCompactSpace (∀ i, X i)",
+   "code": "/-- For spaces that are not Hausdorff. -/\ninstance Pi.locallyCompactSpace [∀ i, CompactSpace (X i)] : LocallyCompactSpace (∀ i, X i) :=\n  ⟨fun t n hn => by\n    rw [nhds_pi, Filter.mem_pi] at hn\n    obtain ⟨s, hs, n', hn', hsub⟩ := hn\n    choose n'' hn'' hsub' hc using fun i =>\n      LocallyCompactSpace.local_compact_nhds (t i) (n' i) (hn' i)\n    refine ⟨s.pi n'', ?_, subset_trans (fun _ => ?_) hsub, ?_⟩\n    · exact (set_pi_mem_nhds_iff hs _).mpr fun i _ => hn'' i\n    · exact forall₂_imp fun i _ hi' => hsub' i hi'\n    · classical\n      rw [← Set.univ_pi_ite]\n      refine isCompact_univ_pi fun i => ?_\n      by_cases h : i ∈ s\n      · rw [ite_eq_left h]\n        exact hc i\n      · rw [ite_eq_right h]\n        exact CompactSpace.isCompact_univ⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
+  "Pi.locallyCompactSpace_of_finite": {
+   "file": "Mathlib/Topology/Compactness/LocallyCompact.lean",
+   "module": "Mathlib.Topology.Compactness.LocallyCompact",
+   "line": 103,
+   "end": 111,
+   "start": 101,
+   "kind": "instance",
+   "doc": "In general it suffices that all but finitely many of the spaces are compact,\n  but that's not straightforward to state and use.",
+   "statement": "instance Pi.locallyCompactSpace_of_finite [Finite ι] : LocallyCompactSpace (∀ i, X i)",
+   "code": "/-- In general it suffices that all but finitely many of the spaces are compact,\n  but that's not straightforward to state and use. -/\ninstance Pi.locallyCompactSpace_of_finite [Finite ι] : LocallyCompactSpace (∀ i, X i) :=\n  ⟨fun t n hn => by\n    rw [nhds_pi, Filter.mem_pi] at hn\n    obtain ⟨s, -, n', hn', hsub⟩ := hn\n    choose n'' hn'' hsub' hc using fun i =>\n      LocallyCompactSpace.local_compact_nhds (t i) (n' i) (hn' i)\n    refine ⟨(Set.univ : Set ι).pi n'', ?_, subset_trans (fun _ h => ?_) hsub, isCompact_univ_pi hc⟩\n    · exact (set_pi_mem_nhds_iff (@Set.finite_univ ι _) _).mpr fun i _ => hn'' i\n    · exact fun i _ => hsub' i (h i trivial)⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
   },
   "PiCountable.dist": {
    "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
@@ -5217,6 +5841,32 @@
    "copyright": "2022 Felix Weilacher",
    "authors": "Felix Weilacher"
   },
+  "ProfiniteGrp.exist_openNormalSubgroup_sub_open_nhds_of_one": {
+   "file": "Mathlib/Topology/Algebra/ClopenNhdofOne.lean",
+   "module": "Mathlib.Topology.Algebra.ClopenNhdofOne",
+   "line": 51,
+   "end": 57,
+   "start": 50,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem exist_openNormalSubgroup_sub_open_nhds_of_one\n    {U : Set G} (UOpen : IsOpen U) (einU : 1 ∈ U) :\n    ∃ H : OpenNormalSubgroup G, (H : Set G) ⊆ U",
+   "code": "@[to_additive]\ntheorem exist_openNormalSubgroup_sub_open_nhds_of_one\n    {U : Set G} (UOpen : IsOpen U) (einU : 1 ∈ U) :\n    ∃ H : OpenNormalSubgroup G, (H : Set G) ⊆ U := by\n  rcases (Filter.HasBasis.mem_iff' (nhds_basis_isClopen 1) U).mp <|\n    mem_nhds_iff.mpr (by use U) with ⟨W, hW, h⟩\n  rcases IsTopologicalGroup.exist_openNormalSubgroup_sub_clopen_nhds_of_one hW.1 hW.2 with ⟨H, hH⟩\n  exact ⟨H, fun _ a ↦ h (hH a)⟩",
+   "copyright": "2024 Nailin Guan",
+   "authors": "Nailin Guan, Yi Song, Xuchun Li, Bryan Wang"
+  },
+  "QuotientGroup.completeSpace_left'": {
+   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean",
+   "module": "Mathlib.Topology.Algebra.IsUniformGroup.Basic",
+   "line": 725,
+   "end": 730,
+   "start": 711,
+   "kind": "instance",
+   "doc": "The quotient `G ⧸ N` of a complete first countable topological group `G` by a normal subgroup\nis itself complete. [N. Bourbaki, *General Topology*, IX.3.1 Proposition 4][bourbaki1966b]\n\nBecause a topological group is not equipped with a `UniformSpace` instance by default, we must\nexplicitly provide it in order to consider completeness. See `QuotientGroup.completeSpace_left` for\na version in which `G` is already equipped with a uniform structure.",
+   "statement": "instance QuotientGroup.completeSpace_left' (G : Type u) [Group G] [TopologicalSpace G]\n    [IsTopologicalGroup G] [FirstCountableTopology G] (N : Subgroup G) [N.Normal]\n    [hG : @CompleteSpace G (IsTopologicalGroup.leftUniformSpace G)] :\n    @CompleteSpace (G ⧸ N) (IsTopologicalGroup.leftUniformSpace (G ⧸ N))",
+   "code": "/-- The quotient `G ⧸ N` of a complete first countable topological group `G` by a normal subgroup\nis itself complete. [N. Bourbaki, *General Topology*, IX.3.1 Proposition 4][bourbaki1966b]\n\nBecause a topological group is not equipped with a `UniformSpace` instance by default, we must\nexplicitly provide it in order to consider completeness. See `QuotientGroup.completeSpace_left` for\na version in which `G` is already equipped with a uniform structure. -/\n@[to_additive /-- The quotient `G ⧸ N` of a complete first countable topological additive group\n`G` by a normal additive subgroup is itself complete. Consequently, quotients of Banach spaces by\nsubspaces are complete. [N. Bourbaki, *General Topology*, IX.3.1 Proposition 4][bourbaki1966b]\n\nBecause an additive topological group is not equipped with a `UniformSpace` instance by default,\nwe must explicitly provide it in order to consider completeness. See\n`QuotientAddGroup.completeSpace_left` for a version in which `G` is already equipped with a uniform\nstructure. -/]\ninstance QuotientGroup.completeSpace_left' (G : Type u) [Group G] [TopologicalSpace G]\n    [IsTopologicalGroup G] [FirstCountableTopology G] (N : Subgroup G) [N.Normal]\n    [hG : @CompleteSpace G (IsTopologicalGroup.leftUniformSpace G)] :\n    @CompleteSpace (G ⧸ N) (IsTopologicalGroup.leftUniformSpace (G ⧸ N)) := by\n  rw [← IsTopologicalGroup.completeSpace_rightUniformSpace_iff_leftUniformSpace] at hG ⊢\n  infer_instance",
+   "copyright": "2018 Patrick Massot",
+   "authors": "Patrick Massot, Johannes Hölzl"
+  },
   "QuotientGroup.continuous_mk": {
    "file": "Mathlib/Topology/Algebra/Group/Quotient.lean",
    "module": "Mathlib.Topology.Algebra.Group.Quotient",
@@ -5256,6 +5906,19 @@
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot, Yury Kudryashov"
   },
+  "QuotientGroup.instFirstCountableTopology": {
+   "file": "Mathlib/Topology/Algebra/Group/Quotient.lean",
+   "module": "Mathlib.Topology.Algebra.Group.Quotient",
+   "line": 132,
+   "end": 134,
+   "start": 131,
+   "kind": "instance",
+   "doc": "",
+   "statement": "instance instFirstCountableTopology [FirstCountableTopology G] :\n    FirstCountableTopology (G ⧸ N)",
+   "code": "@[to_additive]\ninstance instFirstCountableTopology [FirstCountableTopology G] :\n    FirstCountableTopology (G ⧸ N) where\n  nhds_generated_countable := mk_surjective.forall.2 fun x ↦ nhds_eq N x ▸ inferInstance",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot, Yury Kudryashov"
+  },
   "QuotientGroup.instIsTopologicalGroup": {
    "file": "Mathlib/Topology/Algebra/Group/Quotient.lean",
    "module": "Mathlib.Topology.Algebra.Group.Quotient",
@@ -5266,6 +5929,19 @@
    "doc": "",
    "statement": "instance instIsTopologicalGroup [N.Normal] : IsTopologicalGroup (G ⧸ N)",
    "code": "@[to_additive]\ninstance instIsTopologicalGroup [N.Normal] : IsTopologicalGroup (G ⧸ N) where\n  continuous_mul := by\n    rw [← (isOpenQuotientMap_mk.prodMap isOpenQuotientMap_mk).continuous_comp_iff]\n    exact continuous_mk.comp continuous_mul\n  continuous_inv := continuous_inv.quotient_map' _",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot, Yury Kudryashov"
+  },
+  "QuotientGroup.instLocallyCompactSpace": {
+   "file": "Mathlib/Topology/Algebra/Group/Quotient.lean",
+   "module": "Mathlib.Topology.Algebra.Group.Quotient",
+   "line": 119,
+   "end": 121,
+   "start": 117,
+   "kind": "instance",
+   "doc": "A quotient of a locally compact group is locally compact.",
+   "statement": "instance instLocallyCompactSpace [LocallyCompactSpace G] (N : Subgroup G) :\n    LocallyCompactSpace (G ⧸ N)",
+   "code": "/-- A quotient of a locally compact group is locally compact. -/\n@[to_additive /-- A quotient of a locally compact additive group is locally compact. -/]\ninstance instLocallyCompactSpace [LocallyCompactSpace G] (N : Subgroup G) :\n    LocallyCompactSpace (G ⧸ N) :=\n  QuotientGroup.isOpenQuotientMap_mk.locallyCompactSpace",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot, Yury Kudryashov"
   },
@@ -5346,6 +6022,19 @@
    "code": "@[to_additive]\ntheorem t1Space_iff :\n    T1Space (G ⧸ N) ↔ IsClosed (N : Set G) := by\n  rw [← QuotientGroup.preimage_mk_one, MulAction.IsPretransitive.t1Space_iff G (mk 1),\n      isClosed_coinduced]\n  rfl",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot, Yury Kudryashov"
+  },
+  "SeparableWeaklyLocallyCompactGroup.sigmaCompactSpace": {
+   "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
+   "module": "Mathlib.Topology.Algebra.Group.Basic",
+   "line": 378,
+   "end": 389,
+   "start": 373,
+   "kind": "instance",
+   "doc": "Every weakly locally compact separable topological group is σ-compact.\n  Note: this is not true if we drop the topological group hypothesis.",
+   "statement": "instance (priority := 100) SeparableWeaklyLocallyCompactGroup.sigmaCompactSpace [SeparableSpace G]\n    [WeaklyLocallyCompactSpace G] : SigmaCompactSpace G",
+   "code": "/-- Every weakly locally compact separable topological group is σ-compact.\n  Note: this is not true if we drop the topological group hypothesis. -/\n@[to_additive SeparableWeaklyLocallyCompactAddGroup.sigmaCompactSpace\n  /-- Every weakly locally compact separable topological additive group is σ-compact.\n  Note: this is not true if we drop the topological group hypothesis. -/]\ninstance (priority := 100) SeparableWeaklyLocallyCompactGroup.sigmaCompactSpace [SeparableSpace G]\n    [WeaklyLocallyCompactSpace G] : SigmaCompactSpace G := by\n  obtain ⟨L, hLc, hL1⟩ := exists_compact_mem_nhds (1 : G)\n  refine ⟨⟨fun n => (fun x => x * denseSeq G n) ⁻¹' L, ?_, ?_⟩⟩\n  · intro n\n    exact (Homeomorph.mulRight _).isCompact_preimage.mpr hLc\n  · refine iUnion_eq_univ_iff.2 fun x => ?_\n    obtain ⟨_, ⟨n, rfl⟩, hn⟩ : (range (denseSeq G) ∩ (fun y => x * y) ⁻¹' L).Nonempty := by\n      rw [← (Homeomorph.mulLeft x).apply_symm_apply 1] at hL1\n      exact (denseRange_denseSeq G).inter_nhds_nonempty\n          ((Homeomorph.mulLeft x).continuous.continuousAt hL1)\n    exact ⟨n, hn⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
   },
   "Set.Countable.isGδ_compl": {
    "file": "Mathlib/Topology/Separation/GDelta.lean",
@@ -5467,6 +6156,32 @@
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
   },
+  "Subgroup.discreteTopology_iff_of_finiteIndex": {
+   "file": "Mathlib/Topology/Algebra/IsUniformGroup/DiscreteSubgroup.lean",
+   "module": "Mathlib.Topology.Algebra.IsUniformGroup.DiscreteSubgroup",
+   "line": 61,
+   "end": 67,
+   "start": 57,
+   "kind": "lemma",
+   "doc": "If `G` is a topological group and `H` a finite-index subgroup, then `G` is topologically\ndiscrete iff `H` is.",
+   "statement": "lemma Subgroup.discreteTopology_iff_of_finiteIndex {H : Subgroup G} [H.FiniteIndex] :\n    DiscreteTopology H ↔ DiscreteTopology G",
+   "code": "/-- If `G` is a topological group and `H` a finite-index subgroup, then `G` is topologically\ndiscrete iff `H` is. -/\n@[to_additive /-- If `G` is an additive topological group and `H` a finite-index additive subgroup,\nthen `G` is topologically discrete iff `H` is. -/]\nlemma Subgroup.discreteTopology_iff_of_finiteIndex {H : Subgroup G} [H.FiniteIndex] :\n    DiscreteTopology H ↔ DiscreteTopology G := by\n  refine ⟨fun hH ↦ ?_, fun hG ↦ inferInstance⟩\n  suffices IsOpen (H : Set G) by\n    rw [discreteTopology_iff_isOpen_singleton_one, isOpen_singleton_iff_nhds_eq_pure,\n        ← H.coe_one, ← this.isOpenEmbedding_subtypeVal.map_nhds_eq, nhds_discrete, map_pure]\n  exact H.isOpen_of_isClosed_of_finiteIndex Subgroup.isClosed_of_discreteTopology",
+   "copyright": "2025 David Loeffler",
+   "authors": "David Loeffler"
+  },
+  "Subgroup.discreteTopology_iff_of_isFiniteRelIndex": {
+   "file": "Mathlib/Topology/Algebra/IsUniformGroup/DiscreteSubgroup.lean",
+   "module": "Mathlib.Topology.Algebra.IsUniformGroup.DiscreteSubgroup",
+   "line": 70,
+   "end": 74,
+   "start": 69,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "lemma Subgroup.discreteTopology_iff_of_isFiniteRelIndex {H K : Subgroup G} (hHK : H ≤ K)\n    [IsFiniteRelIndex H K] : DiscreteTopology H ↔ DiscreteTopology K",
+   "code": "@[to_additive]\nlemma Subgroup.discreteTopology_iff_of_isFiniteRelIndex {H K : Subgroup G} (hHK : H ≤ K)\n    [IsFiniteRelIndex H K] : DiscreteTopology H ↔ DiscreteTopology K := by\n  have : (H.subgroupOf K).FiniteIndex := IsFiniteRelIndex.to_finiteIndex_subgroupOf\n  rw [← (subgroupOfContinuousMulEquivOfLe hHK).discreteTopology_iff,\n    discreteTopology_iff_of_finiteIndex]",
+   "copyright": "2025 David Loeffler",
+   "authors": "David Loeffler"
+  },
   "Subgroup.isClosed_of_discreteTopology": {
    "file": "Mathlib/Topology/Algebra/OpenSubgroup.lean",
    "module": "Mathlib.Topology.Algebra.OpenSubgroup",
@@ -5519,6 +6234,19 @@
    "copyright": "2021 Kim Morrison",
    "authors": "Kim Morrison, Eric Wieser"
   },
+  "Subgroup.isOpen_mono": {
+   "file": "Mathlib/Topology/Algebra/OpenSubgroup.lean",
+   "module": "Mathlib.Topology.Algebra.OpenSubgroup",
+   "line": 281,
+   "end": 283,
+   "start": 280,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem isOpen_mono [SeparatelyContinuousMul G] {H₁ H₂ : Subgroup G} (h : H₁ ≤ H₂)\n    (h₁ : IsOpen (H₁ : Set G)) : IsOpen (H₂ : Set G)",
+   "code": "@[to_additive]\ntheorem isOpen_mono [SeparatelyContinuousMul G] {H₁ H₂ : Subgroup G} (h : H₁ ≤ H₂)\n    (h₁ : IsOpen (H₁ : Set G)) : IsOpen (H₂ : Set G) :=\n  isOpen_of_mem_nhds _ <| Filter.mem_of_superset (h₁.mem_nhds <| one_mem H₁) h",
+   "copyright": "2019 Johan Commelin",
+   "authors": "Johan Commelin, Nailin Guan, Yi Song, Xuchun Li"
+  },
   "Subgroup.isOpen_of_isClosed_of_finiteIndex": {
    "file": "Mathlib/Topology/Algebra/Group/ClosedSubgroup.lean",
    "module": "Mathlib.Topology.Algebra.Group.ClosedSubgroup",
@@ -5557,6 +6285,71 @@
    "code": "/-- The topological closure of a normal subgroup is normal. -/\n@[to_additive /-- The topological closure of a normal additive subgroup is normal. -/]\ntheorem Subgroup.is_normal_topologicalClosure {G : Type*} [TopologicalSpace G] [Group G]\n    [IsTopologicalGroup G] (N : Subgroup G) [N.Normal] :\n    (Subgroup.topologicalClosure N).Normal where\n  conj_mem n hn g := by\n    apply map_mem_closure (IsTopologicalGroup.continuous_conj g) hn\n    exact fun m hm => Subgroup.Normal.conj_mem m hm g",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
+  },
+  "Subgroup.normalCore_isClosed": {
+   "file": "Mathlib/Topology/Algebra/Group/ClosedSubgroup.lean",
+   "module": "Mathlib.Topology.Algebra.Group.ClosedSubgroup",
+   "line": 99,
+   "end": 105,
+   "start": 98,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "lemma normalCore_isClosed (H : Subgroup G) (h : IsClosed (H : Set G)) :\n    IsClosed (H.normalCore : Set G)",
+   "code": "@[to_additive]\nlemma normalCore_isClosed (H : Subgroup G) (h : IsClosed (H : Set G)) :\n    IsClosed (H.normalCore : Set G) := by\n  rw [normalCore_eq_iInf_comap_conj]\n  push_cast\n  apply isClosed_iInter\n  intro g\n  exact h.preimage (IsTopologicalGroup.continuous_conj g)",
+   "copyright": "2024 Nailin Guan",
+   "authors": "Nailin Guan"
+  },
+  "Subgroup.normalCore_le": {
+   "file": "Mathlib/Algebra/Group/Subgroup/Basic.lean",
+   "module": "Mathlib.Algebra.Group.Subgroup.Basic",
+   "line": 740,
+   "end": 742,
+   "start": 739,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem normalCore_le (H : Subgroup G) : H.normalCore ≤ H",
+   "code": "@[to_additive]\ntheorem normalCore_le (H : Subgroup G) : H.normalCore ≤ H := fun a h => by\n  rw [← mul_one a, ← inv_one, ← one_mul a]\n  exact h 1",
+   "copyright": "2020 Kexing Ying",
+   "authors": "Kexing Ying"
+  },
+  "Subgroup.normal_le_normalCore": {
+   "file": "Mathlib/Algebra/Group/Subgroup/Basic.lean",
+   "module": "Mathlib.Algebra.Group.Subgroup.Basic",
+   "line": 750,
+   "end": 752,
+   "start": 749,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem normal_le_normalCore {H : Subgroup G} {N : Subgroup G} [hN : N.Normal] :\n    N ≤ H.normalCore ↔ N ≤ H",
+   "code": "@[to_additive]\ntheorem normal_le_normalCore {H : Subgroup G} {N : Subgroup G} [hN : N.Normal] :\n    N ≤ H.normalCore ↔ N ≤ H :=\n  ⟨ge_trans H.normalCore_le, fun h_le n hn g => h_le (hN.conj_mem n hn g)⟩",
+   "copyright": "2020 Kexing Ying",
+   "authors": "Kexing Ying"
+  },
+  "Subgroup.quotient_finite_of_isOpen": {
+   "file": "Mathlib/Topology/Algebra/OpenSubgroup.lean",
+   "module": "Mathlib.Topology.Algebra.OpenSubgroup",
+   "line": 313,
+   "end": 316,
+   "start": 312,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "lemma quotient_finite_of_isOpen [SeparatelyContinuousMul G] [CompactSpace G] (U : Subgroup G)\n    (h : IsOpen (U : Set G)) : Finite (G ⧸ U)",
+   "code": "@[to_additive]\nlemma quotient_finite_of_isOpen [SeparatelyContinuousMul G] [CompactSpace G] (U : Subgroup G)\n    (h : IsOpen (U : Set G)) : Finite (G ⧸ U) :=\n  have : DiscreteTopology (G ⧸ U) := QuotientGroup.discreteTopology h\n  finite_of_compact_of_discrete",
+   "copyright": "2019 Johan Commelin",
+   "authors": "Johan Commelin, Nailin Guan, Yi Song, Xuchun Li"
+  },
+  "Subgroup.quotient_finite_of_isOpen'": {
+   "file": "Mathlib/Topology/Algebra/OpenSubgroup.lean",
+   "module": "Mathlib.Topology.Algebra.OpenSubgroup",
+   "line": 324,
+   "end": 329,
+   "start": 323,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "lemma quotient_finite_of_isOpen' [IsTopologicalGroup G] [CompactSpace G] (U : Subgroup G)\n    (K : Subgroup U) (hUopen : IsOpen (U : Set G)) (hKopen : IsOpen (K : Set U)) :\n    Finite (U ⧸ K)",
+   "code": "@[to_additive]\nlemma quotient_finite_of_isOpen' [IsTopologicalGroup G] [CompactSpace G] (U : Subgroup G)\n    (K : Subgroup U) (hUopen : IsOpen (U : Set G)) (hKopen : IsOpen (K : Set U)) :\n    Finite (U ⧸ K) :=\n  have : CompactSpace U := isCompact_iff_compactSpace.mp <| IsClosed.isCompact <|\n    U.isClosed_of_isOpen hUopen\n  K.quotient_finite_of_isOpen hKopen",
+   "copyright": "2019 Johan Commelin",
+   "authors": "Johan Commelin, Nailin Guan, Yi Song, Xuchun Li"
   },
   "Subgroup.topologicalClosure": {
    "file": "Mathlib/Topology/Algebra/Group/Subgroup.lean",
@@ -5691,6 +6484,19 @@
    "copyright": "2019 Sébastien Gouëzel",
    "authors": "Sébastien Gouëzel, Yury Kudryashov"
   },
+  "Topology.IsInducing.isTopologicalGroup": {
+   "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
+   "module": "Mathlib.Topology.Algebra.Group.Basic",
+   "line": 275,
+   "end": 278,
+   "start": 274,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "protected theorem Topology.IsInducing.isTopologicalGroup {F : Type*} [Group H] [TopologicalSpace H]\n    [FunLike F H G] [MonoidHomClass F H G] (f : F) (hf : IsInducing f) : IsTopologicalGroup H",
+   "code": "@[to_additive]\nprotected theorem Topology.IsInducing.isTopologicalGroup {F : Type*} [Group H] [TopologicalSpace H]\n    [FunLike F H G] [MonoidHomClass F H G] (f : F) (hf : IsInducing f) : IsTopologicalGroup H :=\n  { toContinuousMul := hf.continuousMul _\n    toContinuousInv := hf.continuousInv (map_inv f) }",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
+  },
   "Topology.IsOpenEmbedding.baireSpace": {
    "file": "Mathlib/Topology/Baire/Lemmas.lean",
    "module": "Mathlib.Topology.Baire.Lemmas",
@@ -5704,6 +6510,32 @@
    "copyright": "2019 Sébastien Gouëzel",
    "authors": "Sébastien Gouëzel"
   },
+  "Topology.IsStrictMap": {
+   "file": "Mathlib/Topology/Maps/Strict/Basic.lean",
+   "module": "Mathlib.Topology.Maps.Strict.Basic",
+   "line": 50,
+   "end": 51,
+   "start": 48,
+   "kind": "def",
+   "doc": "A map is a strict map in the sense of Bourbaki if the natural map to its image\nis a quotient map.",
+   "statement": "def IsStrictMap : Prop",
+   "code": "/-- A map is a strict map in the sense of Bourbaki if the natural map to its image\nis a quotient map. -/\ndef IsStrictMap : Prop :=\n  IsQuotientMap (Set.rangeFactorization f)",
+   "copyright": "2026 Ziyan Wei",
+   "authors": "Ziyan Wei, Anatole Dedecker"
+  },
+  "Topology.IsStrictMap.continuous": {
+   "file": "Mathlib/Topology/Maps/Strict/Basic.lean",
+   "module": "Mathlib.Topology.Maps.Strict.Basic",
+   "line": 84,
+   "end": 86,
+   "start": 83,
+   "kind": "lemma",
+   "doc": "A strict map is continuous, since the range factorization is continuous.",
+   "statement": "lemma IsStrictMap.continuous {f : X → Y} (hf : IsStrictMap f) : Continuous f",
+   "code": "/-- A strict map is continuous, since the range factorization is continuous. -/\nlemma IsStrictMap.continuous {f : X → Y} (hf : IsStrictMap f) : Continuous f := by\n  rw [isStrictMap_iff_isQuotientMap_rangeFactorization] at hf\n  exact continuous_rangeFactorization_iff.mp hf.continuous",
+   "copyright": "2026 Ziyan Wei",
+   "authors": "Ziyan Wei, Anatole Dedecker"
+  },
   "UniformContinuous": {
    "file": "Mathlib/Topology/UniformSpace/Defs.lean",
    "module": "Mathlib.Topology.UniformSpace.Defs",
@@ -5714,6 +6546,32 @@
    "doc": "A function `f : α → β` is *uniformly continuous* if `(f x, f y)` tends to the diagonal\nas `(x, y)` tends to the diagonal. In other words, if `x` is sufficiently close to `y`, then\n`f x` is close to `f y` no matter where `x` and `y` are located in `α`.",
    "statement": "def UniformContinuous (f : α → β)",
    "code": "/-- A function `f : α → β` is *uniformly continuous* if `(f x, f y)` tends to the diagonal\nas `(x, y)` tends to the diagonal. In other words, if `x` is sufficiently close to `y`, then\n`f x` is close to `f y` no matter where `x` and `y` are located in `α`. -/\n@[fun_prop]\ndef UniformContinuous (f : α → β) :=\n  Tendsto (fun x : α × α => (f x.1, f x.2)) (𝓤 α) (𝓤 β)",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
+  },
+  "UniformContinuous.comp": {
+   "file": "Mathlib/Topology/UniformSpace/Defs.lean",
+   "module": "Mathlib.Topology.UniformSpace.Defs",
+   "line": 703,
+   "end": 705,
+   "start": 702,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "nonrec theorem UniformContinuous.comp [UniformSpace γ] {g : β → γ} {f : α → β}\n    (hg : UniformContinuous g) (hf : UniformContinuous f) : UniformContinuous (g ∘ f)",
+   "code": "@[fun_prop]\nnonrec theorem UniformContinuous.comp [UniformSpace γ] {g : β → γ} {f : α → β}\n    (hg : UniformContinuous g) (hf : UniformContinuous f) : UniformContinuous (g ∘ f) :=\n  hg.comp hf",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
+  },
+  "UniformContinuous.continuous": {
+   "file": "Mathlib/Topology/UniformSpace/Basic.lean",
+   "module": "Mathlib.Topology.UniformSpace.Basic",
+   "line": 653,
+   "end": 655,
+   "start": 652,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem UniformContinuous.continuous (hf : UniformContinuous f) : Continuous f",
+   "code": "@[fun_prop]\ntheorem UniformContinuous.continuous (hf : UniformContinuous f) : Continuous f :=\n  continuous_iff_le_induced.mpr <| UniformSpace.toTopologicalSpace_mono <|\n    uniformContinuous_iff_le_comap.1 hf",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
   },
@@ -6048,6 +6906,19 @@
    "copyright": "2024 Felix Weilacher",
    "authors": "Felix Weilacher"
   },
+  "compact_covered_by_mul_left_translates": {
+   "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
+   "module": "Mathlib.Topology.Algebra.Group.Basic",
+   "line": 362,
+   "end": 371,
+   "start": 357,
+   "kind": "theorem",
+   "doc": "A compact set is covered by finitely many left multiplicative translates of a set\n  with non-empty interior.",
+   "statement": "theorem compact_covered_by_mul_left_translates {K V : Set G} (hK : IsCompact K)\n    (hV : (interior V).Nonempty) : ∃ t : Finset G, K ⊆ ⋃ g ∈ t, (g * ·) ⁻¹' V",
+   "code": "/-- A compact set is covered by finitely many left multiplicative translates of a set\n  with non-empty interior. -/\n@[to_additive\n  /-- A compact set is covered by finitely many left additive translates of a set\n    with non-empty interior. -/]\ntheorem compact_covered_by_mul_left_translates {K V : Set G} (hK : IsCompact K)\n    (hV : (interior V).Nonempty) : ∃ t : Finset G, K ⊆ ⋃ g ∈ t, (g * ·) ⁻¹' V := by\n  obtain ⟨t, ht⟩ : ∃ t : Finset G, K ⊆ ⋃ x ∈ t, interior ((x * ·) ⁻¹' V) := by\n    refine\n      hK.elim_finite_subcover (fun x => interior <| (x * ·) ⁻¹' V) (fun x => isOpen_interior) ?_\n    obtain ⟨g₀, hg₀⟩ := hV\n    refine fun g _ => mem_iUnion.2 ⟨g₀ * g⁻¹, ?_⟩\n    refine preimage_interior_subset_interior_preimage (by fun_prop) ?_\n    rwa [mem_preimage, inv_mul_cancel_right]\n  exact ⟨t, Subset.trans ht <| iUnion₂_mono fun g _ => interior_subset⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
+  },
   "compact_open_separated_mul_right": {
    "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
    "module": "Mathlib.Topology.Algebra.Group.Basic",
@@ -6308,6 +7179,19 @@
    "copyright": "2021 Yury Kudryashov",
    "authors": "Yury Kudryashov"
   },
+  "eq_zero_or_locallyCompactSpace_of_support_subset_isCompact_of_group": {
+   "file": "Mathlib/Topology/Algebra/Group/Pointwise.lean",
+   "module": "Mathlib.Topology.Algebra.Group.Pointwise",
+   "line": 493,
+   "end": 503,
+   "start": 488,
+   "kind": "theorem",
+   "doc": "If a function defined on a topological group has a support contained in a\ncompact set, then either the function is trivial or the group is locally compact.",
+   "statement": "theorem eq_zero_or_locallyCompactSpace_of_support_subset_isCompact_of_group\n    [TopologicalSpace α] [Zero α] [T1Space α]\n    {f : G → α} {k : Set G} (hk : IsCompact k) (hf : support f ⊆ k) (h'f : Continuous f) :\n    f = 0 ∨ LocallyCompactSpace G",
+   "code": "/-- If a function defined on a topological group has a support contained in a\ncompact set, then either the function is trivial or the group is locally compact. -/\n@[to_additive\n      /-- If a function defined on a topological additive group has a support contained in a compact\n      set, then either the function is trivial or the group is locally compact. -/]\ntheorem eq_zero_or_locallyCompactSpace_of_support_subset_isCompact_of_group\n    [TopologicalSpace α] [Zero α] [T1Space α]\n    {f : G → α} {k : Set G} (hk : IsCompact k) (hf : support f ⊆ k) (h'f : Continuous f) :\n    f = 0 ∨ LocallyCompactSpace G := by\n  refine or_iff_not_imp_left.mpr fun h => ?_\n  simp_rw [funext_iff, Pi.zero_apply] at h\n  push Not at h\n  obtain ⟨x, hx⟩ : ∃ x, f x ≠ 0 := h\n  have : k ∈ 𝓝 x :=\n    mem_of_superset (h'f.isOpen_support.mem_nhds hx) hf\n  exact IsCompact.locallyCompactSpace_of_mem_nhds_of_group hk this",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
+  },
   "eventually_residual": {
    "file": "Mathlib/Topology/Baire/Lemmas.lean",
    "module": "Mathlib.Topology.Baire.Lemmas",
@@ -6346,6 +7230,19 @@
    "code": "/-- The **Cantor-Bendixson Theorem**: Any closed subset of a second countable space\ncan be written as the union of a countable set and a perfect set. -/\ntheorem exists_countable_union_perfect_of_isClosed [SecondCountableTopology α]\n    (hclosed : IsClosed C) : ∃ V D : Set α, V.Countable ∧ Perfect D ∧ C = V ∪ D := by\n  obtain ⟨b, bct, _, bbasis⟩ := TopologicalSpace.exists_countable_basis α\n  let v := { U ∈ b | (U ∩ C).Countable }\n  let V := ⋃ U ∈ v, U\n  let D := C \\ V\n  have Vct : (V ∩ C).Countable := by\n    simp only [V, iUnion_inter]\n    apply Countable.biUnion\n    · exact bct.mono (sep_subset _ _)\n    · exact sep_subset_ofPred _ _\n  refine ⟨V ∩ C, D, Vct, ⟨?_, ?_⟩, ?_⟩\n  · refine hclosed.sdiff (isOpen_biUnion fun _ ↦ ?_)\n    exact fun ⟨Ub, _⟩ ↦ IsTopologicalBasis.isOpen bbasis Ub\n  · rw [preperfect_iff_nhds]\n    intro x xD E xE\n    have : ¬(E ∩ D).Countable := by\n      intro h\n      obtain ⟨U, hUb, xU, hU⟩ : ∃ U ∈ b, x ∈ U ∧ U ⊆ E :=\n        (IsTopologicalBasis.mem_nhds_iff bbasis).mp xE\n      have hU_cnt : (U ∩ C).Countable := by\n        apply @Countable.mono _ _ (E ∩ D ∪ V ∩ C)\n        · rintro y ⟨yU, yC⟩\n          by_cases h : y ∈ V\n          · exact mem_union_right _ (mem_inter h yC)\n          · exact mem_union_left _ (mem_inter (hU yU) ⟨yC, h⟩)\n        exact Countable.union h Vct\n      have : U ∈ v := ⟨hUb, hU_cnt⟩\n      apply xD.2\n      exact mem_biUnion this xU\n    by_contra! h\n    exact this <| (Set.countable_singleton x).mono fun y hy ↦ h y hy\n  · rw [inter_comm, inter_union_sdiff]",
    "copyright": "2022 Felix Weilacher",
    "authors": "Felix Weilacher"
+  },
+  "exists_disjoint_smul_of_isCompact": {
+   "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
+   "module": "Mathlib.Topology.Algebra.Group.Basic",
+   "line": 396,
+   "end": 406,
+   "start": 391,
+   "kind": "theorem",
+   "doc": "Given two compact sets in a noncompact topological group, there is a translate of the second\none that is disjoint from the first one.",
+   "statement": "theorem exists_disjoint_smul_of_isCompact [NoncompactSpace G] {K L : Set G} (hK : IsCompact K)\n    (hL : IsCompact L) : ∃ g : G, Disjoint K (g • L)",
+   "code": "/-- Given two compact sets in a noncompact topological group, there is a translate of the second\none that is disjoint from the first one. -/\n@[to_additive\n  /-- Given two compact sets in a noncompact additive topological group, there is a\n  translate of the second one that is disjoint from the first one. -/]\ntheorem exists_disjoint_smul_of_isCompact [NoncompactSpace G] {K L : Set G} (hK : IsCompact K)\n    (hL : IsCompact L) : ∃ g : G, Disjoint K (g • L) := by\n  have A : ¬K * L⁻¹ = univ := (hK.mul hL.inv).ne_univ\n  obtain ⟨g, hg⟩ : ∃ g, g ∉ K * L⁻¹ := by\n    contrapose! A\n    exact eq_univ_iff_forall.2 A\n  refine ⟨g, ?_⟩\n  refine disjoint_left.2 fun a ha h'a => hg ?_\n  rcases h'a with ⟨b, bL, rfl⟩\n  refine ⟨g * b, ha, b⁻¹, by simpa only [Set.mem_inv, inv_inv] using bL, ?_⟩\n  simp only [mul_inv_cancel_right]",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
   },
   "exists_extension_norm_eq": {
    "file": "Mathlib/Analysis/Normed/Module/HahnBanach.lean",
@@ -6466,6 +7363,19 @@
    "code": "instance (priority := 90) instT3Space [T0Space X] [RegularSpace X] : T3Space X := ⟨⟩",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "instUniformSpaceProd": {
+   "file": "Mathlib/Topology/UniformSpace/Basic.lean",
+   "module": "Mathlib.Topology.UniformSpace.Basic",
+   "line": 880,
+   "end": 881,
+   "start": 880,
+   "kind": "instance",
+   "doc": "",
+   "statement": "instance instUniformSpaceProd [u₁ : UniformSpace α] [u₂ : UniformSpace β] : UniformSpace (α × β)",
+   "code": "instance instUniformSpaceProd [u₁ : UniformSpace α] [u₂ : UniformSpace β] : UniformSpace (α × β) :=\n  u₁.comap Prod.fst ⊓ u₂.comap Prod.snd",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
   },
   "interior_biUnion_of_isClosed": {
    "file": "Mathlib/Topology/Baire/Lemmas.lean",
@@ -6726,6 +7636,32 @@
    "code": "theorem isOpen_singleton_iff_punctured_nhds (x : X) : IsOpen ({x} : Set X) ↔ 𝓝[≠] x = ⊥ := by\n  rw [isOpen_singleton_iff_nhds_eq_pure, nhdsWithin, ← mem_iff_inf_principal_compl,\n      le_antisymm_iff]\n  simp [pure_le_nhds x]",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Jeremy Avigad"
+  },
+  "isTopologicalGroup_induced": {
+   "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
+   "module": "Mathlib.Topology.Algebra.Group.Basic",
+   "line": 284,
+   "end": 288,
+   "start": 283,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem isTopologicalGroup_induced {F : Type*} [Group H] [FunLike F H G] [MonoidHomClass F H G]\n    (f : F) :\n    @IsTopologicalGroup H (induced f ‹_›) _",
+   "code": "@[to_additive]\ntheorem isTopologicalGroup_induced {F : Type*} [Group H] [FunLike F H G] [MonoidHomClass F H G]\n    (f : F) :\n    @IsTopologicalGroup H (induced f ‹_›) _ :=\n  letI := induced f ‹_›\n  Topology.IsInducing.isTopologicalGroup f ⟨rfl⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
+  },
+  "isUniformGroup_iff_left_right": {
+   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
+   "module": "Mathlib.Topology.Algebra.IsUniformGroup.Defs",
+   "line": 502,
+   "end": 504,
+   "start": 502,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem isUniformGroup_iff_left_right {γ : Type*} [Group γ] [UniformSpace γ] :\n    IsUniformGroup γ ↔ IsLeftUniformGroup γ ∧ IsRightUniformGroup γ",
+   "code": "theorem isUniformGroup_iff_left_right {γ : Type*} [Group γ] [UniformSpace γ] :\n    IsUniformGroup γ ↔ IsLeftUniformGroup γ ∧ IsRightUniformGroup γ :=\n  ⟨fun _ ↦ ⟨inferInstance, inferInstance⟩, fun ⟨_, _⟩ ↦ .of_left_right⟩",
+   "copyright": "2018 Patrick Massot",
+   "authors": "Patrick Massot, Johannes Hölzl, Anatole Dedecker"
   },
   "isUniformGroup_of_commGroup": {
    "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
@@ -7093,6 +8029,97 @@
    "code": "/-- Let `n : ℤ` and `s` a subset of a commutative group `G` that is invariant under preimage for\nthe map `x ↦ x^n`. Then `s` is invariant under the pointwise action of the subgroup of elements\n`g : G` such that `g^(n^j) = 1` for some `j : ℕ`. (This subgroup is called the Prüfer subgroup when\n`G` is the `Circle` and `n` is prime.) -/\n@[to_additive\n      /-- Let `n : ℤ` and `s` a subset of an additive commutative group `G` that is invariant\n      under preimage for the map `x ↦ n • x`. Then `s` is invariant under the pointwise action of\n      the additive subgroup of elements `g : G` such that `(n^j) • g = 0` for some `j : ℕ`.\n      (This additive subgroup is called the Prüfer subgroup when `G` is the `AddCircle` and `n` is\n      prime.) -/]\ntheorem smul_eq_self_of_preimage_zpow_eq_self {G : Type*} [CommGroup G] {n : ℤ} {s : Set G}\n    (hs : (fun x => x ^ n) ⁻¹' s = s) {g : G} {j : ℕ} (hg : g ^ n ^ j = 1) : g • s = s := by\n  suffices ∀ {g' : G} (_ : g' ^ n ^ j = 1), g' • s ⊆ s by\n    refine le_antisymm (this hg) ?_\n    conv_lhs => rw [← smul_inv_smul g s]\n    replace hg : g⁻¹ ^ n ^ j = 1 := by rw [inv_zpow, hg, inv_one]\n    simp only [smul_set_subset_smul_set_iff, this hg]\n  rw [(IsFixedPt.preimage_iterate hs j : (zpowGroupHom n)^[j] ⁻¹' s = s).symm]\n  rintro g' hg' - ⟨y, hy, rfl⟩\n  change (zpowGroupHom n)^[j] (g' * y) ∈ s\n  replace hg' : (zpowGroupHom n)^[j] g' = 1 := by simpa [zpowGroupHom]\n  rwa [iterate_map_mul, hg', one_mul]",
    "copyright": "2022 Oliver Nash",
    "authors": "Oliver Nash"
+  },
+  "toTopologicalSpace_prod": {
+   "file": "Mathlib/Topology/UniformSpace/Basic.lean",
+   "module": "Mathlib.Topology.UniformSpace.Basic",
+   "line": 1014,
+   "end": 1017,
+   "start": 1014,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem toTopologicalSpace_prod {α} {β} [u : UniformSpace α] [v : UniformSpace β] :\n    @UniformSpace.toTopologicalSpace (α × β) instUniformSpaceProd =\n      @instTopologicalSpaceProd α β u.toTopologicalSpace v.toTopologicalSpace",
+   "code": "theorem toTopologicalSpace_prod {α} {β} [u : UniformSpace α] [v : UniformSpace β] :\n    @UniformSpace.toTopologicalSpace (α × β) instUniformSpaceProd =\n      @instTopologicalSpaceProd α β u.toTopologicalSpace v.toTopologicalSpace :=\n  rfl",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
+  },
+  "uniformContinuous_inv": {
+   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
+   "module": "Mathlib.Topology.Algebra.IsUniformGroup.Defs",
+   "line": 234,
+   "end": 235,
+   "start": 233,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem uniformContinuous_inv : UniformContinuous fun x : α => x⁻¹",
+   "code": "@[to_additive]\ntheorem uniformContinuous_inv : UniformContinuous fun x : α => x⁻¹ :=\n  uniformContinuous_id.inv",
+   "copyright": "2018 Patrick Massot",
+   "authors": "Patrick Massot, Johannes Hölzl, Anatole Dedecker"
+  },
+  "uniformContinuous_monoidHom_of_continuous": {
+   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
+   "module": "Mathlib.Topology.Algebra.IsUniformGroup.Defs",
+   "line": 584,
+   "end": 589,
+   "start": 583,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem uniformContinuous_monoidHom_of_continuous {hom : Type*} [UniformSpace β] [Group β]\n    [IsUniformGroup β] [FunLike hom α β] [MonoidHomClass hom α β] {f : hom} (h : Continuous f) :\n    UniformContinuous f",
+   "code": "@[to_additive]\ntheorem uniformContinuous_monoidHom_of_continuous {hom : Type*} [UniformSpace β] [Group β]\n    [IsUniformGroup β] [FunLike hom α β] [MonoidHomClass hom α β] {f : hom} (h : Continuous f) :\n    UniformContinuous f :=\n  uniformContinuous_of_tendsto_one <|\n    suffices Tendsto f (𝓝 1) (𝓝 (f 1)) by rwa [map_one] at this\n    h.tendsto 1",
+   "copyright": "2018 Patrick Massot",
+   "authors": "Patrick Massot, Johannes Hölzl, Anatole Dedecker"
+  },
+  "uniformContinuous_mul": {
+   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
+   "module": "Mathlib.Topology.Algebra.IsUniformGroup.Defs",
+   "line": 255,
+   "end": 256,
+   "start": 254,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem uniformContinuous_mul : UniformContinuous fun p : α × α => p.1 * p.2",
+   "code": "@[to_additive]\ntheorem uniformContinuous_mul : UniformContinuous fun p : α × α => p.1 * p.2 :=\n  uniformContinuous_fst.mul uniformContinuous_snd",
+   "copyright": "2018 Patrick Massot",
+   "authors": "Patrick Massot, Johannes Hölzl, Anatole Dedecker"
+  },
+  "uniformContinuous_of_continuousAt_one": {
+   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
+   "module": "Mathlib.Topology.Algebra.IsUniformGroup.Defs",
+   "line": 558,
+   "end": 562,
+   "start": 552,
+   "kind": "theorem",
+   "doc": "A group homomorphism (a bundled morphism of a type that implements `MonoidHomClass`) between\ntwo uniform groups is uniformly continuous provided that it is continuous at one. See also\n`continuous_of_continuousAt_one`.",
+   "statement": "theorem uniformContinuous_of_continuousAt_one {hom : Type*} [UniformSpace β] [Group β]\n    [IsUniformGroup β] [FunLike hom α β] [MonoidHomClass hom α β]\n    (f : hom) (hf : ContinuousAt f 1) :\n    UniformContinuous f",
+   "code": "/-- A group homomorphism (a bundled morphism of a type that implements `MonoidHomClass`) between\ntwo uniform groups is uniformly continuous provided that it is continuous at one. See also\n`continuous_of_continuousAt_one`. -/\n@[to_additive /-- An additive group homomorphism (a bundled morphism of a type that implements\n`AddMonoidHomClass`) between two uniform additive groups is uniformly continuous provided that it\nis continuous at zero. See also `continuous_of_continuousAt_zero`. -/]\ntheorem uniformContinuous_of_continuousAt_one {hom : Type*} [UniformSpace β] [Group β]\n    [IsUniformGroup β] [FunLike hom α β] [MonoidHomClass hom α β]\n    (f : hom) (hf : ContinuousAt f 1) :\n    UniformContinuous f :=\n  uniformContinuous_of_tendsto_one (by simpa using hf.tendsto)",
+   "copyright": "2018 Patrick Massot",
+   "authors": "Patrick Massot, Johannes Hölzl, Anatole Dedecker"
+  },
+  "uniformContinuous_prodMk": {
+   "file": "Mathlib/Topology/UniformSpace/Basic.lean",
+   "module": "Mathlib.Topology.UniformSpace.Basic",
+   "line": 992,
+   "end": 994,
+   "start": 991,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem uniformContinuous_prodMk {f₁ : α → β} {f₂ : α → γ} :\n    (UniformContinuous fun a => (f₁ a, f₂ a)) ↔ UniformContinuous f₁ ∧ UniformContinuous f₂",
+   "code": "@[simp]\ntheorem uniformContinuous_prodMk {f₁ : α → β} {f₂ : α → γ} :\n    (UniformContinuous fun a => (f₁ a, f₂ a)) ↔ UniformContinuous f₁ ∧ UniformContinuous f₂ :=\n  ⟨fun h ↦ ⟨uniformContinuous_fst.comp h, uniformContinuous_snd.comp h⟩, fun h ↦ h.1.prodMk h.2⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
+  },
+  "uniformity_prod": {
+   "file": "Mathlib/Topology/UniformSpace/Basic.lean",
+   "module": "Mathlib.Topology.UniformSpace.Basic",
+   "line": 888,
+   "end": 892,
+   "start": 888,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem uniformity_prod [UniformSpace α] [UniformSpace β] :\n    𝓤 (α × β) =\n      ((𝓤 α).comap fun p : (α × β) × α × β => (p.1.1, p.2.1)) ⊓\n        (𝓤 β).comap fun p : (α × β) × α × β => (p.1.2, p.2.2)",
+   "code": "theorem uniformity_prod [UniformSpace α] [UniformSpace β] :\n    𝓤 (α × β) =\n      ((𝓤 α).comap fun p : (α × β) × α × β => (p.1.1, p.2.1)) ⊓\n        (𝓤 β).comap fun p : (α × β) × α × β => (p.1.2, p.2.2) :=\n  rfl",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
   },
   "upgradeStandardBorel": {
    "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",

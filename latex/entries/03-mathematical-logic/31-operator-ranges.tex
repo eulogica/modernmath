@@ -13,8 +13,21 @@ further restrictions in the additive and difference classes
 \cite[Theorems~1.1--1.3]{BDP2000}. This section records these restrictions and
 the classification of the ranges in Lupini's paper
 \cite{LupiniPolishSubgroupsArXiv2026}, in the notation of
-Definition~\ref{def:cc-fractional-classes}. The paper, in its second arXiv version, has not
-been refereed; its results are proved here by its arguments.
+Definition~\ref{def:cc-fractional-classes}. The description of the definable linear
+maps between quotients by Banach subspaces, and of the first half-step of their
+Solecki filtration (Section~\ref{sec:cc-banach-cover}), is from a preprint of
+LogicArtificialis posted on Zenodo \cite{LupiniFell2026}. Saint Raymond's dual
+criterion with its canonical models, the ranges that are closed or have
+piecewise-continuous inverses, the phantom lengths of Fr\'echet subspaces, the
+nuclear realisations of the Banach list, the additive classes on a fixed James-space
+sum, the failure of norm closedness in the argument of Banakh, Dobrowolski and
+Plichko, the images of bounded sets, Malicki's questions, the projections of ranges
+in $\ell^2$, the coefficient spaces of Schauder bases with their equivalence
+relations (Section~\ref{sec:cc-schauder}), and the adjoint ranges with prescribed
+derived sets (Section~\ref{sec:cc-adjoint-profiles}) are from a preprint of Lupini posted on
+Zenodo \cite{LupiniOperatorImages2026}. The paper, in its second arXiv version, and
+the preprints have not been refereed; their results are proved here by their
+arguments.
 
 \begin{definition}[Fr\'echet and Banach subspaces]\label{def:cc-frechet-banach}
 \uses{def:cc-polish-subgroup, prop:cc-polish-subgroup-ranges}
@@ -46,6 +59,158 @@ then $T(X)\in D(\boldsymbol{\Pi}^0_{1+\alpha})(Y)$.
 These are \cite[Theorems~1.2 and~1.3]{BDP2000}, in the notation used here;
 the first two go back to Saint Raymond \cite[Theorem~38]{SaintRaymond1976}.
 \end{theorem}
+
+Following \cite[p.~42]{BDP2000}, an injective operator $T\colon X\to Y$ between
+Fr\'echet spaces is a \emph{strong $G_\delta$-embedding} if there is a closed
+neighbourhood $U$ of $0$ in $X$ such that $T(B)$ is a $G_\delta$ subset of $Y$ for
+every closed set $B\subseteq U$ \cite[Section~2.2]{LupiniOperatorImages2026}.
+
+\begin{corollary}[The multiplicative hypothesis of Banakh--Dobrowolski--Plichko {\cite[Theorems~1.3 and~1.8]{BDP2000}}]\label{cor:cc-bdp13}
+\uses{def:cc-frechet-banach, def:cc-complexity-class}
+Let $1\leq\xi<\omega_1$ and let $T\colon X\to Y$ be an injective operator between
+separable Fr\'echet spaces with $TX\in\boldsymbol\Pi^0_{1+\xi+1}(Y)$. The following
+are equivalent:
+\begin{enumerate}
+\item[(1)] $TX\in\boldsymbol\Sigma^0_{1+\xi+1}(Y)$;
+\item[(2)] $TX\in\mathrm D(\boldsymbol\Pi^0_{1+\xi})(Y)$;
+\item[(3)] some neighbourhood $B$ of $0$ in $X$ satisfies
+      $TF\in\boldsymbol\Pi^0_{1+\xi}(Y)$ for every closed set $F\subseteq B$.
+\end{enumerate}
+For $\xi=1$ they are also equivalent to $T$ being a strong $G_\delta$-embedding.
+\end{corollary}
+
+\begin{proof}
+These are \cite[Theorems~1.3 and~1.8]{BDP2000}, as recorded in
+\cite[Corollary~3.5]{LupiniOperatorImages2026}.
+\end{proof}
+
+The hypothesis $TX\in\boldsymbol\Pi^0_{1+\xi+1}(Y)$ cannot be dropped: there are
+compact operators between separable Banach spaces whose ranges belong to
+$\boldsymbol\Sigma^0_{1+\xi+1}\setminus\boldsymbol\Pi^0_{1+\xi+1}$ for every $\xi\geq1$
+(Theorem~\ref{thm:cc-additive-ranges}).
+
+For a subset $F$ of the dual $X^*$ of a separable Fr\'echet space $X$, put
+$F_{(0)}=F$, let $F_{(\alpha+1)}$ be the set of limits of weak-star convergent
+sequences in $F_{(\alpha)}$, and let $F_{(\lambda)}=\bigcup_{\alpha<\lambda}F_{(\alpha)}$
+for nonzero limit ordinals $\lambda$. If $F$ is a linear subspace, so are all
+$F_{(\alpha)}$. For a Banach space $X$ these are the weak-star derived sets of
+Definition~\ref{def:wsd-derived-sets}.
+
+\begin{theorem}[Saint Raymond's dual criterion {\cite[Theorem~1.1]{BDP2000}}]\label{thm:cc-oi-saint-raymond}
+\uses{def:cc-frechet-banach, def:borel-hierarchy}
+Let $T\colon X\to Y$ be an injective operator between separable Fr\'echet spaces
+and $\alpha$ a countable ordinal, and let $T^*\colon Y^*\to X^*$ be its adjoint.
+The following are equivalent:
+\begin{enumerate}
+\item[(1)] $TX\in\boldsymbol\Pi^0_{1+\alpha+1}(Y)$;
+\item[(2)] $T^{-1}\colon TX\to X$ is Borel of class $\alpha$, that is,
+      $TF\in\boldsymbol\Pi^0_{1+\alpha}(TX)$ for every closed set $F\subseteq X$;
+\item[(3)] $(T^*Y^*)_{(\alpha)}=X^*$.
+\end{enumerate}
+If $\alpha$ is zero or a limit ordinal, these conditions are also equivalent to
+$TX\in\boldsymbol\Pi^0_{1+\alpha}(Y)$. Moreover, for every countable ordinal $\beta$
+there are a separable Fr\'echet space $N_\beta$, an injective operator
+$r_\beta\colon X\to N_\beta$ with dense range, and an injective operator
+$v_{0,\beta}\colon N_\beta\to Y$ such that
+\[
+ v_{0,\beta}\circ r_\beta=T,\qquad
+ r_\beta^*(N_\beta^*)=(T^*Y^*)_{(\beta)},\qquad
+ v_{0,\beta}^{-1}\text{ is Borel of class }\beta;
+\]
+if $X$ is a Banach space and $\beta$ is a successor ordinal, $N_\beta$ is a Banach
+space.
+\end{theorem}
+
+\begin{proof}
+The equivalence of (1), (2) and (3), and of $TX\in\boldsymbol\Pi^0_{1+\alpha}(Y)$
+when $\alpha$ is zero or a limit, is \cite[Theorem~1.1]{BDP2000}, where it is
+derived from \cite[Proposition~19, Th\'eor\`emes~31, 44, 47 and~54, and
+Corollaire~45]{SaintRaymond1976}; condition (3) is condition (5) there. The models
+are constructed in \cite[Th\'eor\`eme~31]{SaintRaymond1976}; for $\beta=0$ one may
+take $N_0=\overline{TX}$, $r_0=T$ and $v_{0,0}$ the inclusion. There $r_\beta$ is
+the canonical injection of $X$ into the model of order $\beta$, and the identity
+$r_\beta^*(N_\beta^*)=(T^*Y^*)_{(\beta)}$ is the description of the space of linear
+forms of linear class $\beta$: by \cite[Th\'eor\`eme~25 and
+Corollaire~26]{SaintRaymond1976}, these are $T^*Y^*$ for $\beta=0$, the pointwise
+limits of sequences of forms of class $\beta$ at $\beta+1$, and the union of the
+earlier classes at limits. That $v_{0,\beta}^{-1}$ is Borel of class $\beta$ is
+\cite[Th\'eor\`eme~36]{SaintRaymond1976}, and the assertion on Banach spaces is
+\cite[Th\'eor\`eme~38]{SaintRaymond1976}; the first paragraph of the proof of
+\cite[Theorem~1.10]{BDP2000} refers to Th\'eor\`eme~35 for the class of
+$v_{0,\beta}^{-1}$, which is Th\'eor\`eme~36 \cite[Theorem~2.9]{LupiniOperatorImages2026}.
+\end{proof}
+
+\begin{corollary}[Saint Raymond's models are the Solecki subspaces {\cite[Section~2.4]{LupiniOperatorImages2026}}]\label{cor:cc-oi-solecki-models}
+\uses{thm:cc-oi-saint-raymond, def:cc-solecki-subgroups}
+In Theorem~\ref{thm:cc-oi-saint-raymond}, $v_{0,\beta}(N_\beta)$ is the Solecki
+subgroup $s^{TX}_\beta(Y)$ for every countable ordinal $\beta$, and its Polish
+topology is the one transported from $N_\beta$ by $v_{0,\beta}$.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:cc-characterize-solecki-frechet}
+The range $v_{0,\beta}(N_\beta)$ is a Fr\'echet subspace of $Y$ containing $TX$,
+and it belongs to $\boldsymbol\Pi^0_{1+\beta+1}(Y)$ by the equivalence of (1) and
+(2) applied to $v_{0,\beta}$. By Theorem~\ref{thm:cc-characterize-solecki-frechet},
+$s^{TX}_\beta(Y)$ is the smallest such Fr\'echet subspace, so
+$s^{TX}_\beta(Y)\subseteq v_{0,\beta}(N_\beta)$. Conversely,
+$v_{0,\beta}(N_\beta)$ is the smallest Borel linear subspace of $\overline{TX}$ of
+relative class $\boldsymbol\Pi^0_{1+\beta+1}$ containing $TX$
+\cite[Corollaire~53]{SaintRaymond1976}, and
+$s^{TX}_\beta(Y)\cap\overline{TX}=s^{TX}_\beta(Y)$ is such a subspace. Hence the two
+are equal, and the Polish topology of $s^{TX}_\beta(Y)$, being unique, is the one
+transported from $N_\beta$ \cite[Section~2.4]{LupiniOperatorImages2026}.
+\end{proof}
+
+\begin{lemma}[Closed ranges {\cite[Lemma~2.3]{LupiniOperatorImages2026}}]\label{lem:cc-closed-image}
+\uses{def:cc-frechet-banach}
+Let $T\colon X\to Y$ be an injective operator between Fr\'echet spaces. Then $TX$
+is closed in $Y$ if and only if $T$ is an isomorphism of $X$ onto $TX$. If $TX$ is
+dense in $Y$ and $TX\in\boldsymbol\Pi^0_2(Y)$, then $TX=Y$.
+\end{lemma}
+
+\begin{proof}
+\uses{cor:open-mapping, thm:baire-category}
+If $TX$ is closed in $Y$, it is a Fr\'echet space, and $T\colon X\to TX$ is a
+continuous bijective homomorphism of Polish groups, hence an isomorphism
+(Corollary~\ref{cor:open-mapping}). Conversely, the range of an isomorphism onto
+its image is complete for the uniformity of $Y$, hence closed. If $TX$ is a dense
+$G_\delta$ subset of $Y$ and $y\in Y\setminus TX$, then $y+TX$ is a dense $G_\delta$
+subset of $Y$ disjoint from $TX$, contrary to the Baire category theorem
+(Theorem~\ref{thm:baire-category}).
+\end{proof}
+
+\begin{proposition}[Piecewise-continuous inverses {\cite[Proposition~2.10]{LupiniOperatorImages2026}}]\label{prop:cc-piecewise-inverse}
+\uses{def:cc-frechet-banach}
+Let $T\colon X\to Y$ be an injective operator between separable Fr\'echet spaces,
+and give $N=TX$ the topology inherited from $Y$. The following are equivalent:
+\begin{enumerate}
+\item[(i)] $N$ is closed in $Y$;
+\item[(ii)] $T^{-1}\colon N\to X$ is continuous;
+\item[(iii)] $N$ has a countable cover by relatively closed sets $C_j$ such that
+      each restriction $T^{-1}|_{C_j}$ is continuous.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{lem:cc-closed-image, thm:baire-category}
+Lemma~\ref{lem:cc-closed-image} gives (i)$\Rightarrow$(ii), and (ii)$\Rightarrow$(iii)
+is immediate. Suppose (iii). The closed sets $T^{-1}(C_j)$ cover $X$, so by the
+Baire category theorem (Theorem~\ref{thm:baire-category}) one of them contains
+$x_0+\{x:p(x)<1\}$ for some $x_0\in X$ and some continuous seminorm $p$ on $X$. Let
+$Tx_n\to0$ in $Y$, and put $a_n=\max\{1,2p(x_n)\}$ and $u_n=x_n/a_n$. Then
+$p(u_n)\leq1/2$ and $Tu_n\to0$. The points $T(x_0+u_n)$ lie in the selected
+$C_j$ and converge to $Tx_0\in C_j$, so $u_n\to0$ by the continuity of
+$T^{-1}|_{C_j}$. If $a_n>1$ for infinitely many $n$, then $p(u_n)=1/2$ along these
+$n$, which is impossible; so $a_n=1$ eventually, and $x_n\to0$. As $T^{-1}$ is linear
+and $N$ is metrizable, $T^{-1}$ is continuous, hence uniformly continuous. A Cauchy
+sequence in $N$ is mapped to a Cauchy sequence in the complete space $X$, so $N$ is
+complete, and closed in $Y$.
+\end{proof}
+
+Thus a nonclosed range never has a piecewise-continuous inverse in the sense
+of~(iii), even when its inverse is of Borel class one; the pieces must be
+relatively closed for the Baire argument.
 
 \begin{theorem}[Ding--Gao]\label{thm:ding-gao}
 \uses{def:cc-frechet-banach, def:borel-hierarchy}
@@ -341,6 +506,469 @@ V\right) $ is a Banach space. Thus, by Proposition \ref{prop:cc-banachable-limit
 for some $\beta <\lambda $, and hence $X$ is $\boldsymbol{\Pi }_{1+\beta
 +1}^{0}$ by Theorem \ref{thm:cc-characterize-solecki} again.
 \end{proof}
+
+\subsection{Spaces with a Banach cover}\label{sec:cc-banach-cover}
+
+The quotient of a separable Banach space by a Banach subspace is a group with a
+Polish cover whose two groups are Banach spaces. The linear maps between such
+quotients that are definable in the sense of the left heart of the category of
+Banach spaces \cite{Lupini2024Heart} are described below by lifts that are linear
+up to a bounded defect, and the first half-step of the Solecki filtration by the
+closed multiples of the unit ball of the subspace. The results of this subsection
+are from a preprint of LogicArtificialis posted on Zenodo \cite{LupiniFell2026},
+which has not been refereed; they are proved here by its arguments.
+
+\begin{definition}[Spaces with a Banach cover {\cite[Definition~3.1]{LupiniFell2026}}]\label{def:cc-banach-cover}
+\uses{def:cc-frechet-banach}
+A \emph{space with a Banach cover} is a formal quotient $X/N$ of a separable
+Banach space $X$ by a Banach subspace $N$ of $X$
+(Definition~\ref{def:cc-frechet-banach}), endowed with a separable Banach norm for
+which the inclusion $N\rightarrow X$ is continuous. It is the particular case of
+a module with a $\mathcal B$-cover in which $\mathcal B$ is the class of separable
+(real or complex) Banach spaces \cite{Lupini2024Heart}. For a linear map
+$T:X/N\rightarrow Y/M$ between spaces with a Banach cover, its \emph{lifted graph}
+is
+\begin{equation}
+\widehat{\Gamma }(T):=\{(x,y)\in X\oplus _{1}Y:T(x+N)=y+M\},
+\label{eq:cc-lifted-graph}
+\end{equation}
+an algebraic linear subspace of the $\ell _{1}$-sum $X\oplus _{1}Y$ containing
+$N\oplus _{1}M$. A function $t:X\rightarrow Y$ is a \emph{lift} of $T$ if
+$t(x)+M=T(x+N)$ for every $x\in X$, and it is \emph{homogeneous} if
+$t(\lambda x)=\lambda t(x)$ for all scalars $\lambda$.
+\end{definition}
+
+\begin{definition}[Banach-definable maps {\cite[Definition~3.2]{LupiniFell2026}}]\label{def:cc-banach-definable}
+\uses{def:cc-banach-cover, def:gcl-airomorphism}
+A linear map $T:X/N\rightarrow Y/M$ between spaces
+with a Banach cover is:
+
+\begin{itemize}
+\item \emph{Banach-definable} if $\widehat{\Gamma }(T)$ is a Banach subspace
+of $X\oplus _{1}Y$, i.e., it admits a separable Banach norm that renders the
+inclusion $\widehat{\Gamma }(T)\rightarrow X\oplus _{1}Y$ continuous;
+
+\item an \emph{airomorphism} if it has a lift $t:X\rightarrow Y$ that is a
+continuous linear map; an \emph{iso-airomorphism} if it is a bijective
+airomorphism whose inverse is an airomorphism (compare
+Definition~\ref{def:gcl-airomorphism}).
+\end{itemize}
+\end{definition}
+
+Spaces with a Banach cover and Banach-definable linear maps form a category,
+where composition of morphisms is the usual composition of linear maps. As a
+particular instance of \cite[Theorem 6.14]{Lupini2024Heart}, one has
+that the left heart of the category of Banach spaces is the category of
+spaces with a Banach cover and Banach-definable linear maps. The left heart
+of the category of Banach spaces has also been considered in \cite{CabelloSanchezNavarroGarmendia2023,Waelbroeck1982a,Waelbroeck1982b,Wegner2017}.
+
+The notion of Banach-definable linear map has a useful reformulation in
+terms of lifts.
+
+\begin{definition}[$C$-linear lifts {\cite[Definition~3.3]{LupiniFell2026}}]\label{def:cc-c-linear-lift}
+\uses{def:cc-banach-cover}
+Let $C>0$, and let $T:X/N\rightarrow Y/M$ be a linear map between spaces with a
+Banach cover. A lift $t:X\rightarrow Y$ of $T$ is \emph{$C$-linear} if 
+\begin{equation}
+\Vert t(x)\Vert _{Y}\leq C\Vert x\Vert _{X}  \label{eq:cc-C-linear-bound}
+\end{equation}for every $x\in X$ and, for every $n\in\mathbb{N}$ and $x_{1},\ldots
+,x_{n}\in X$ such that 
+\begin{equation*}
+x_{1}+\cdots +x_{n}=0
+\end{equation*}one has 
+\begin{equation}
+\Vert \sum_{k=1}^{n}t(x_{k})\Vert _{M}\leq C\sum_{k=1}^{n}\Vert x_{k}\Vert
+_{X}.  \label{eq:cc-C-linear-defect}
+\end{equation}Here the sum in \eqref{eq:cc-C-linear-defect} belongs to $M$ because $T$ is
+linear.
+\end{definition}
+
+The following is a homogeneous form of the Bartle--Graves theorem \cite{BartleGraves1952}.
+
+\begin{lemma}[Homogeneous Bartle--Graves sections {\cite[Lemma~3.4]{LupiniFell2026}}]\label{lem:cc-homogeneous-section}
+Let $q:E\to F$ be a surjective bounded
+linear map between Banach spaces. There exist $C>0$ and a continuous
+homogeneous right inverse $s:F\to E$ satisfying 
+\begin{equation*}
+\|s(y)\|_E\le C\|y\|_F.
+\end{equation*}
+\end{lemma}
+
+\begin{proof}
+The real positively homogeneous version follows from \cite[Theorem~1.3]{deJeuMesserschmidt2014}. Thus there are a continuous right inverse $s_{0}$ and
+a constant $C>0$ such that 
+\begin{equation*}
+q(s_{0}(y))=y,\qquad s_{0}(ty)=ts_{0}(y),\qquad \|s_{0}(y)\|_{E}\leq
+C\|y\|_{F}
+\end{equation*}
+for $y\in F$ and $t\geq0$.
+
+Suppose first that the scalar field is $\mathbb{R}$. Replace $s_0$ by 
+\begin{equation*}
+s(y)=\frac12\bigl(s_0(y)-s_0(-y)\bigr).
+\end{equation*}
+Then $q(s(y))=y$, the map $s$ is odd, and positive homogeneity of $s_{0}$
+shows that $s(ty)=ts(y)$ for $t\geq0$. Oddness gives the same identity for
+negative $t$, so $s$ is homogeneous over $\mathbb{R}$. Moreover, 
+\begin{equation*}
+\|s(y)\|_{E}\leq \tfrac12\bigl(\|s_{0}(y)\|_{E} +\|s_{0}(-y)\|_{E}\bigr)\leq
+C\|y\|_{F}.
+\end{equation*}
+
+Suppose now that the scalar field is $\mathbb{C}$, and apply the real result
+to the underlying real Banach spaces. Average the resulting section over the
+circle: 
+\begin{equation*}
+s(y)=\int_{\mathbb{T}}\overline\lambda\,s_0(\lambda y)\,d\lambda.
+\end{equation*}
+The integral is a Bochner integral, since its integrand is continuous. By
+linearity of $q$, 
+\begin{equation*}
+q(s(y))=\int_{\mathbb{T}}\overline\lambda\,q(s_{0}(\lambda y))\,d\lambda
+=\int_{\mathbb{T}}y\,d\lambda=y.
+\end{equation*}
+If $\mu\in\mathbb{T}$, invariance of Haar measure and the substitution $\nu=\lambda\mu$ give $s(\mu y)=\mu s(y)$. Combining this with positive real
+homogeneity gives $s(zy)=zs(y)$ for every $z\in\mathbb{C}$. Finally, 
+\begin{equation*}
+\|s(y)\|_{E}\leq\int_{\mathbb{T}}\|s_{0}(\lambda y)\|_{E}\,d\lambda \leq
+C\|y\|_{F}.
+\end{equation*}
+For continuity, if $y_n\to y$, the set consisting of $y$ and the $y_n$
+is compact. Joint continuity of $(\lambda,z)\mapsto
+\overline\lambda s_0(\lambda z)$ on its product with $\mathbb T$
+gives uniform convergence of the integrands, and hence $s(y_n)\to s(y)$.
+\end{proof}
+
+\begin{theorem}[Lifted graphs {\cite[Theorem~3.5]{LupiniFell2026}}]\label{thm:cc-lifted-graph}
+\uses{def:cc-banach-cover, def:cc-banach-definable, def:cc-c-linear-lift}
+Suppose that $X/N$ and $Y/M$ are spaces with a
+Banach cover. Let $T:X/N\rightarrow Y/M$ be linear. The following are
+equivalent:
+
+\begin{enumerate}
+\item There exist $C>0$ and a continuous homogeneous $C$-linear lift $t:X\rightarrow Y$ of $T$;
+
+\item There exist $C>0$ and a Borel homogeneous $C$-linear lift of $T$;
+
+\item $T$ is Banach-definable;
+
+\item There is a space with a Banach cover $W=Z/P$, together with
+airomorphisms\begin{equation*}
+W\xrightarrow{\sigma}X/N,\qquad W\xrightarrow{f}Y/M,
+\end{equation*}such that $\sigma $ is algebraically bijective and $T=f\circ \sigma ^{-1}$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{lem:cc-homogeneous-section}
+The implication (1)$\Rightarrow$(2) is immediate because every continuous
+map between Polish spaces is Borel.
+
+(2)$\Rightarrow $(3). Assume (2), and put $h(x)=(x,t(x))$. For $x_{1},\ldots
+,x_{n}\in X$, define 
+\begin{equation*}
+c_{n}(x_{1},\ldots ,x_{n})=h\left( \sum_{k=1}^{n}x_{k}\right)
+-\sum_{k=1}^{n}h(x_{k})\in \{0\}\oplus M,
+\end{equation*}where we identify $\{0\}\oplus M$ with $M$. The difference belongs to $M$
+because $T$ is linear. Apply the defect estimate \eqref{eq:cc-C-linear-defect}
+to the zero-sum tuple $(x_{0},x_{1},\ldots ,x_{n})$, where 
+\begin{equation*}
+x_{0}=-\sum_{k=1}^{n}x_{k}.
+\end{equation*}Homogeneity gives 
+\begin{equation*}
+t(x_{0})=-t(\sum_{k=1}^{n}x_{k})\text{,}
+\end{equation*}
+and 
+\begin{equation*}
+\Vert x_{0}\Vert _{X}\leq \sum_{k=1}^{n}\Vert x_{k}\Vert _{X}\text{.}
+\end{equation*}
+Consequently, 
+\begin{equation}
+\Vert c_{n}(x_{1},\ldots ,x_{n})\Vert _{M}\leq 2C\sum_{k=1}^{n}\Vert
+x_{k}\Vert _{X}.  \label{eq:cc-cn-bound}
+\end{equation}
+
+Let $c=c_{2}$, regarded as an $M$-valued map, and endow $E=M\times X$ with 
+\begin{equation*}
+(m,x)+(m^{\prime },x^{\prime })=(m+m^{\prime }-c(x,x^{\prime }),x+x^{\prime
+}),\qquad \lambda(m,x)=(\lambda m,\lambda x).
+\end{equation*}
+Expanding both sides in terms of $t$ gives the cocycle identity 
+\begin{equation*}
+c(x,x^{\prime })+c(x+x^{\prime },x^{\prime \prime })=c(x^{\prime },x^{\prime
+\prime })+c(x,x^{\prime }+x^{\prime \prime }).
+\end{equation*}
+The map $c$ is symmetric and satisfies $c(x,0)=0$,
+$c(\lambda x,\lambda x')=\lambda c(x,x')$, and
+$c(\lambda x,\mu x)=0$; the last identity follows from homogeneity of $t$.
+These identities give, respectively, commutativity, the zero element,
+compatibility with scalar multiplication, and distributivity in the
+scalar variable. Together with the cocycle identity they verify all
+vector-space axioms for $E$; the inverse of $(m,x)$ is $(-m,-x)$.
+
+Consider the homogeneous gauge 
+\begin{equation*}
+q(m,x)=\|m\|_{M}+\|x\|_{X}.
+\end{equation*}
+If $u_{k}=(m_{k},x_{k})$, expansion of the twisted sum and \eqref{eq:cc-cn-bound} show that 
+\begin{equation*}
+q\left(\sum_{k=1}^{n}u_{k}\right) \leq(2C+1)\sum_{k=1}^{n}q(u_{k}).
+\end{equation*}
+Define the norm envelope
+\[
+\|u\|_E=\inf\left\{\sum_{k=1}^n q(u_k):
+ u=\sum_{k=1}^n u_k\right\}.
+\]
+Homogeneity and concatenation of decompositions show that this is a
+seminorm, and the preceding estimate gives
+\[
+(2C+1)^{-1}q(u)\leq\|u\|_E\leq q(u),
+\]
+so it is a norm. We verify completeness in the twisted operations.
+Let $u_j=(m_j,x_j)$ be Cauchy for this norm. Then $x_j\to x$ in $X$, and
+\[
+a_{jk}=m_j-m_k+t(x_j)-t(x_k)-t(x_j-x_k)\longrightarrow0
+\quad\text{in }M.
+\]
+The elements
+\[
+b_j=m_j+t(x_j)-t(x)-t(x_j-x)\in M
+\]
+are Cauchy: their differences equal $a_{jk}$ plus
+$t(x_j-x_k)-t(x_j-x)+t(x_k-x)$, whose $M$-norm is at most
+\[
+C\bigl(\|x_j-x_k\|+\|x_j-x\|+\|x_k-x\|\bigr)
+\]
+by the zero-sum defect estimate. If $m=\lim_j b_j$, then
+\[
+q\bigl(u_j-(m,x)\bigr)=\|b_j-m\|_M+\|x_j-x\|_X\longrightarrow0.
+\]
+Thus $E$ is Banach. Its closed kernel $M\times\{0\}$ has the given
+separable Banach topology of $M$. The projection $E\to X$ is continuous
+and open: the lift $(0,x)$ has norm at most $\|x\|_X$. Separability of
+the kernel and quotient implies separability of $E$. Explicitly, choose
+countably many lifts of a dense subset of $X$ and add a countable dense
+subset of the kernel; the resulting set is dense, since a small error in
+the quotient has a lift of equally small norm.
+
+The map 
+\begin{equation*}
+\Phi:E\longrightarrow\widehat\Gamma(T),\qquad \Phi(m,x)=(x,m+t(x)),
+\end{equation*}
+is linear for the twisted operations: the correction $-c(x,x^{\prime })$
+cancels the additivity defect of $t$. It is injective, and it is surjective
+because $(x,y)\in\widehat\Gamma(T)$ implies $y-t(x)\in M$. Moreover, 
+\begin{equation*}
+\|x\|_{X}\leq q(m,x),\qquad \|m+t(x)\|_{Y}\leq C^{\prime }q(m,x),
+\end{equation*}
+where the second estimate uses continuity of $M\rightarrow Y$ and the norm
+bound \eqref{eq:cc-C-linear-bound}. Thus the transported Banach norm makes the
+inclusion $\widehat\Gamma(T)\rightarrow X\oplus_{1}Y$ continuous.
+
+The transported norm therefore makes $\widehat\Gamma(T)$ a separable
+Banach space continuously included in $X\oplus_1Y$. This proves (3).
+
+(3)$\Rightarrow $(1). Assume (3), and let 
+\begin{equation*}
+p_{0}:\widehat{\Gamma }(T)\rightarrow X,\qquad p_{1}:\widehat{\Gamma }(T)\rightarrow Y
+\end{equation*}be the coordinate projections. The map $p_{0}$ is a bounded surjection and
+its kernel is $\{0\}\oplus M$. We verify the topology on this kernel rather
+than tacitly identifying it with the given topology of $M$. Let $\iota :\widehat{\Gamma }(T)\rightarrow X\oplus _{1}Y$ be the continuous injective
+inclusion. By the Lusin--Souslin theorem \cite[Theorem 15.1 and Corollary
+15.2]{Kechris1995}, $\iota \lbrack \widehat{\Gamma }(T)]$ is
+Borel and $\iota ^{-1}$ is Borel on this range. Since $N\rightarrow X$ and $M\rightarrow Y$ are continuous, so is $N\oplus _{1}M\rightarrow X\oplus
+_{1}Y $. Hence the map 
+\begin{equation*}
+j:N\oplus _{1}M\longrightarrow \widehat{\Gamma }(T),\qquad j(n,m)=\iota
+^{-1}(n,m),
+\end{equation*}is Borel and linear. A Borel linear map between separable Banach spaces is
+continuous. In particular, its restriction 
+\begin{equation*}
+j_{M}:M\longrightarrow \ker p_{0},\qquad j_{M}(m)=j(0,m),
+\end{equation*}is continuous and bijective, so its inverse is bounded by the open mapping
+theorem. By Lemma~\ref{lem:cc-homogeneous-section}, choose a continuous
+homogeneous section $h:X\rightarrow \widehat{\Gamma }(T)$ such that $\Vert
+h(x)\Vert \leq K\Vert x\Vert $. Write $h(x)=(x,t(x))$. Then $t=p_{1}h$ is a
+continuous homogeneous lift of $T$, and 
+\begin{equation*}
+\Vert t(x)\Vert _{Y}\leq \Vert p_{1}\Vert K\Vert x\Vert _{X}.
+\end{equation*}If $x_{1}+\cdots +x_{n}=0$, then $\sum_{k}h(x_{k})=(0,\sum_{k}t(x_{k}))$
+belongs to $\ker p_{0}$. If $L=\Vert j_{M}^{-1}\Vert $, then 
+\begin{equation*}
+\Vert \sum_{k=1}^{n}t(x_{k})\Vert _{M}\leq L\Vert
+\sum_{k=1}^{n}h(x_{k})\Vert _{\widehat{\Gamma }(T)}\leq
+LK\sum_{k=1}^{n}\Vert x_{k}\Vert _{X}.
+\end{equation*}After increasing the constant to cover both estimates, $t$ is $C$-linear.
+Thus (1) holds.
+
+(3)$\Rightarrow$(4). Take 
+\begin{equation*}
+Z=\widehat\Gamma(T),\qquad P=N\oplus_1M,\qquad W=Z/P.
+\end{equation*}
+The continuity of $j:P\rightarrow Z$, established above, shows that $W$ is
+indeed a space with a Banach cover. The coordinate projections lift maps 
+\begin{equation*}
+\sigma:W\rightarrow X/N,\qquad f:W\rightarrow Y/M.
+\end{equation*}
+The map $\sigma$ is onto because $p_{0}:Z\rightarrow X$ is onto. If $\sigma((x,y)+P)=0$, then $x\in N$; since $(x,y)$ belongs to the lifted
+graph, this forces $y\in M$, and hence $(x,y)\in P$. Thus $\sigma$ is also
+injective. The definition of the lifted graph gives $f=T\circ\sigma$, or
+equivalently $T=f\circ\sigma^{-1}$.
+
+(4)$\Rightarrow$(3). Let 
+\begin{equation*}
+\widetilde\sigma:Z\rightarrow X,\qquad \widetilde f:Z\rightarrow Y
+\end{equation*}
+be bounded linear lifts of $\sigma$ and $f$. The bounded linear map 
+\begin{equation*}
+L:Z\oplus_1N\oplus_1M\longrightarrow X\oplus_1Y,\qquad
+L(z,n,m)=(\widetilde\sigma(z)+n,\widetilde f(z)+m),
+\end{equation*}
+has range exactly $\widehat\Gamma(T)$. Indeed, the equality $T=f\circ\sigma^{-1}$ gives one inclusion, while algebraic bijectivity of $\sigma$ gives the other after changing the two coordinates by elements of $N$
+and $M$. The kernel of $L$ is closed. Therefore the quotient Banach space $(Z\oplus_1N\oplus_1M)/\ker L$ supplies a separable Banach norm on $\widehat\Gamma(T)$ for which its inclusion into $X\oplus_{1}Y$ is
+continuous. Hence $T$ is Banach-definable.
+\end{proof}
+
+Note that a Banach-definable linear map $X/N\rightarrow Y/M$ need not have a
+bounded linear lift $X\rightarrow Y$. By condition (4) of
+Theorem~\ref{thm:cc-lifted-graph}, a bounded linear lift exists after the source
+cover is replaced by an isomorphic object of the left heart
+$\mathrm{LH}( \mathbf{Ban})$ of the category of Banach spaces, whose objects are
+the spaces with a Banach cover and whose morphisms are the Banach-definable maps
+\cite[Theorem~6.14]{Lupini2024Heart}.
+
+One can explicitly describe kernels and cokernels in $\mathrm{LH}\left( 
+\mathbf{Ban}\right) $. If $T:X/N\rightarrow Y/M$ is a Banach-definable
+linear map, put 
+\begin{equation*}
+\widehat{K}_{T}:=\{x\in X:T(x+N)=0\},
+\end{equation*}and 
+\begin{equation*}
+\widehat{R}_{T}:=\{y\in Y:y+M\in T(X/N)\}.
+\end{equation*}Then $\widehat{K}_{T}$ and $\widehat{R}_{T}$ are Banach subspaces of $X$ and 
+$Y$, respectively. In $\mathrm{LH}\left( \mathbf{Ban}\right) $, 
+\begin{equation*}
+\ker T=\widehat{K}_{T}/N,\qquad \operatorname{coker}T=Y/\widehat{R}_{T}\text{.}
+\end{equation*}Notice that the underlying vector spaces of the kernel and cokernel in $\mathrm{LH}\left( \mathbf{Ban}\right) $ are precisely the kernel and
+cokernel in the category of algebraic vector spaces (without topology).
+
+Let $X/N$ be a space with a Banach cover. By \cite[Proposition~10.1]{LupiniJEMS2026},
+$s_{\alpha }^{N}( X) /N$ is a phantom Banach space for every countable successor
+ordinal $\alpha$, while for a countable limit $\alpha$ the space
+$s_{\alpha }^{N}( X)$ is a separable Fr\'echet space.
+
+\begin{definition}[The half Solecki subspace {\cite[Section~3.3]{LupiniFell2026}}]\label{def:cc-half-solecki}
+\uses{def:cc-banach-cover}
+Let $X/N$ be a space with a Banach cover, and let $\mathrm{Ball}(N)$ be the
+closed unit ball of the Banach norm of $N$. Put
+\begin{equation*}
+s_{1/2}^{N}( X) :=\bigcup_{n\in \mathbb{N}}n\overline{\mathrm{Ball}( N) }^{X},
+\qquad \mathrm{Ph}^{1/2}( X/N) =s_{1/2}^{N}( X) /N.
+\end{equation*}
+\end{definition}
+
+The set $s_{1/2}^{N}(X)$ is $\boldsymbol{\Sigma }_{2}^{0}$ in $X$, and by the
+Baire category theorem in $N$, $\ell _{\boldsymbol{\Delta }}( X/N) \leq 1/2$ if
+and only if $N$ is $\boldsymbol{\Sigma }_{2}^{0}$ in $X$, if and only if
+$\overline{\mathrm{Ball}( N) }^{X}\subseteq N$, if and only if
+$N=s_{1/2}^{N}( X)$. The following is the analogous characterisation of Borel
+length at most $1/2+\varepsilon$.
+
+\begin{lemma}[The half Solecki subspace {\cite[Lemma~3.6]{LupiniFell2026}}]\label{lem:cc-half-solecki-subspace}
+\uses{def:cc-half-solecki, def:la-phantom-length}
+Let $X/N$ be a space with a Banach cover. Then:
+
+\begin{enumerate}
+\item $x\in s_{1/2}^{N}\left( X\right) $ if and only if there exists $R>0$
+such that\begin{equation*}
+\left\vert \phi \left( x\right) \right\vert \leq R\Vert \phi |_{N}\Vert
+\end{equation*}for every $\phi \in X^{\ast }$;
+
+\item $\ell _{\boldsymbol{\Delta }}\left( X/N\right) \leq 1/2+\varepsilon $ if
+and only if $N$ is a $G_{\delta }$ subspace of $s_{1/2}^{N}\left( X\right) $.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Put 
+\begin{equation*}
+C:=\overline{\mathrm{Ball}(N)}^{X}.
+\end{equation*}The set $C$ is closed, convex, and balanced. Since
+$nC+mC=(n+m)C$ and scalar multiples of $C$ are contained in a sufficiently
+large integer multiple of $C$, the set
+
+\begin{equation}
+s_{1/2}^{N}\left( X\right) =\bigcup_{n\geq 1}nC.  \label{eq:cc-half-stage-union}
+\end{equation}
+is a linear subspace.
+
+(1) The Hahn--Banach separation theorem applied to the closed, convex,
+balanced set $C$ gives, for $y\in X$, 
+\begin{align*}
+y\in C& \iff |\phi (y)|\leq \sup_{x\in \mathrm{Ball}(N)}|\phi (x)|\quad 
+\text{for every }\phi \in X^{\ast } \\
+& \iff |\phi (y)|\leq \Vert \phi |_{N}\Vert \quad \text{for every }\phi \in
+X^{\ast }.
+\end{align*}Applying this equivalence to $y=x/n$ and using \eqref{eq:cc-half-stage-union},
+we obtain 
+\begin{equation*}
+x\in s_{1/2}^{N}\left( X\right) \Leftrightarrow \text{there is }n\geq 1\text{
+such that }|\phi (x)|\leq n\Vert \phi |_{N}\Vert \text{ for all }\phi \in
+X^{\ast }.
+\end{equation*}This is precisely the assertion after replacing the integer $n$ by an
+arbitrary constant $R>0$.
+
+(2) If $N$ is $G_{\delta }$ in the relative topology of $s_{1/2}^{N}\left(
+X\right) $, then there is a $G_{\delta }$ subset $G$ of $X$ such that $N=s_{1/2}^{N}\left( X\right) \cap G$. Since $s_{1/2}^{N}(X)$ is
+$\boldsymbol{\Sigma}_2^0$ in $X$, this expresses $N$ as the
+intersection of a $\boldsymbol{\Sigma }_{2}^{0}$ set and a $\boldsymbol{\Pi }_{2}^{0}$ set, so $N\in D(\boldsymbol{\Pi }_{2}^{0})$ and $\ell _{\boldsymbol{\Delta }}(X/N)\leq 1/2+\varepsilon $.
+
+Conversely, suppose $N=A\cap G$, where $A$ is $\boldsymbol{\Sigma }_{2}^{0}$
+and $G$ is $\boldsymbol{\Pi }_{2}^{0}$ in $X$. Write $A=\bigcup_{n}F_{n}$
+with $(F_{n})$ increasing and closed. The Baire category theorem in $N$
+gives $n_{0}$, $x_{0}\in N$, and $\delta >0$ such that 
+\begin{equation*}
+x_{0}+\delta \mathrm{Ball}(N)\subseteq F_{n_{0}}.
+\end{equation*}Taking the closure in $X$ yields 
+\begin{equation}
+x_{0}+\delta C\subseteq F_{n_{0}}\subseteq A,\qquad G\cap (x_{0}+\delta
+C)\subseteq N.  \label{eq:cc-half-stage-baire-ball}
+\end{equation}For $m\geq 1$ define 
+\begin{equation*}
+H_{m}:=(X\setminus mC)\cup \frac{m}{\delta }(G-x_{0}),\qquad
+H:=\bigcap_{m\geq 1}H_{m}.
+\end{equation*}The first set in the union defining $H_{m}$ is open, and the second is $G_{\delta }$; hence every $H_{m}$, and therefore $H$, is $G_{\delta }$.
+
+We claim that $N=s_{1/2}^{N}\left( X\right) \cap H$. If $y\in N$ and $y\in
+mC $, then $x_{0}+(\delta /m)y$ belongs to $N\subseteq G$, so $y\in
+(m/\delta )(G-x_{0})$. If $y\notin mC$, it belongs to the other part of $H_{m}$. Thus $N\subseteq s_{1/2}^{N}\left( X\right) \cap H$.
+
+For the reverse inclusion, take $y\in s_{1/2}^{N}\left( X\right) \cap H$ and
+choose $m$ with $y\in mC$. Membership in $H_{m}$ then forces 
+\begin{equation*}
+x_{0}+\frac{\delta }{m}y\in G.
+\end{equation*}This point also lies in $x_{0}+\delta C$, and hence belongs to $N$ by \eqref{eq:cc-half-stage-baire-ball}. Since $x_{0}\in N$ and $N$ is a vector
+subspace, it follows that $y\in N$. Thus $N$ is $G_{\delta }$ in $s_{1/2}^{N}\left( X\right) $, as required.
+\end{proof}
+
+\begin{example}[The half Solecki subspace need not have a separable Banach cover {\cite[Section~3.3]{LupiniFell2026}}]\label{ex:cc-half-solecki-nonseparable}
+\uses{def:cc-half-solecki}
+The half-stage construction is an algebraic quotient construction; the
+integer-stage Banach-cover assertion does not apply to it. For example,
+take $X=\ell^2$ and
+\[
+N=\{x:(2^nx_n)_n\in c_0\},\qquad
+\|x\|_N=\sup_n2^n|x_n|.
+\]
+Finite truncations show that the closure of $\mathrm{Ball}(N)$ in $X$
+is $\{x:2^n|x_n|\leq1\text{ for all }n\}$. Thus
+\[
+s_{1/2}^N(X)=\{x:\sup_n2^n|x_n|<\infty\}.
+\]
+Its closed-ball gauge is isometric to the norm of $\ell^\infty$, which
+is not separable. In particular, that gauge does not provide a separable
+Banach cover for the half-stage.
+\end{example}
 
 \subsection{Banach tree spaces}\label{sec:cc-tree-spaces}
 
@@ -1287,7 +1915,9 @@ its image $T(E)=\widetilde T(i(E))$ would then be relatively
 $\boldsymbol\Pi^0_{1+\eta}$ in $\widetilde T(\widetilde E)$.
 Intersecting a $\boldsymbol\Pi^0_{1+\eta}$ representative in $Y$ with a
 $\boldsymbol\Pi^0_{1+\eta+1}$ range gives $T(E)\in\boldsymbol\Pi^0_{1+\eta+1}(Y)$, contradicting
-the starting hypothesis.
+the starting hypothesis. The same extension is
+\cite[Lemma~6.4]{LupiniOperatorImages2026}; as $\widetilde T$ extends $T$, its range
+is dense when that of $T$ is.
 \end{proof}
 
 \subsubsection{Constructing the input operators}
@@ -1582,7 +2212,259 @@ which may be smaller. The conclusion used there survives, because it
 only requires the union of the dilates: this is the second identity
 in \eqref{eq:cc-additive-quotient-model}.
 \end{enumerate}
+The same three corrections are made in \cite[Section~6]{LupiniOperatorImages2026}.
+Proposition~\ref{prop:cc-case2-never} below shows that the norm-closedness
+assertion of the first item fails in every instance of that case.
 \end{remark}
+
+\subsubsection{Fixed domains and the norm closedness of derived subspaces}\label{sec:cc-fixed-james}
+
+The extension of Proposition~\ref{prop:cc-additive-extension} can be carried out on
+a single domain, the $\ell^2$-sum of copies of James space, because that space
+absorbs the Hilbert space that the extension adds. The derived subspaces met in the
+extension are never norm closed.
+
+\begin{remark}[Real and complex scalars {\cite[Remark~2.4]{LupiniOperatorImages2026}}]\label{rem:cc-complex}
+\uses{def:cc-frechet-banach, thm:cc-oi-saint-raymond, lem:cc-additive-seed}
+A complex Fr\'echet space is a real Fr\'echet space, and a complex-linear operator
+$T$ is real-linear. The Borel classes of $TX$, its closedness, its Solecki
+subgroups and Solecki rank, and the property of being an isomorphism onto the
+range do not depend on the field of scalars, so results proved for real spaces, as
+in \cite{SaintRaymond1976} and \cite{BDP2000}, apply to complex spaces through
+their underlying real spaces. In the dual, a real-linear continuous functional $v$
+on a complex space is the real part of the unique complex-linear continuous
+functional $\tilde v(x)=v(x)-iv(ix)$, and $v\mapsto\tilde v$ is a homeomorphism for
+the weak-star topologies, so the weak-star sequential closures of
+Theorem~\ref{thm:cc-oi-saint-raymond} may be computed in either dual.
+
+Let $J_{\mathbb C}$ be the complexification of James space $J$, and
+$E_{\mathrm J,\mathbb C}=(\bigoplus_nJ_{\mathbb C})_{\ell^2}$ that of
+$E_{\mathrm J}=(\bigoplus_nJ)_{\ell^2}$. For a total norm-closed subspace
+$M\subseteq E_{\mathrm J}^*$, its complexification $M_{\mathbb C}$ is a total
+norm-closed subspace of $E_{\mathrm J,\mathbb C}^*\cong(E_{\mathrm J}^*)_{\mathbb C}$, an
+identification that is a weak-star homeomorphism for the product weak-star topology
+on the right. By transfinite induction,
+$(M_{\mathbb C})_{(\eta)}=(M_{(\eta)})_{\mathbb C}$ for every countable $\eta$: at
+successors, weak-star convergence is convergence of the two components, and at
+limits the derived sets form increasing unions. Hence the proofs of
+\cite[Proposition~2.1 and Theorem~2.6]{BDP2000}, on which
+Lemma~\ref{lem:cc-additive-seed} rests, work over $\mathbb C$: for every countable $\eta\geq1$ and every
+infinite-dimensional separable complex Banach space $Y$ there is a compact
+injective complex-linear operator $T\colon E_{\mathrm J,\mathbb C}\to Y$ with dense range
+and $TE_{\mathrm J,\mathbb C}\in\boldsymbol\Pi^0_{1+\eta+2}(Y)\setminus\boldsymbol\Pi^0_{1+\eta+1}(Y)$.
+The space $E_{\mathrm J,\mathbb C}$, like $E_{\mathrm J}$, has a separable fourth dual.
+\end{remark}
+
+\begin{lemma}[Straightening the quotient kernel {\cite[Lemma~6.5]{LupiniOperatorImages2026}}]\label{lem:cc-hilbert-defect-quotient}
+\uses{def:bidual}
+Let $X$ be a Banach space that is complemented in $X^{**}$, with $X^{**}/X$
+isomorphic to a Hilbert space $H$. Let $K$ and $Z$ be norm-closed subspaces of
+$X^{**}$ with
+\[
+ K\cap X=\{0\},\qquad X+K\text{ norm closed},\qquad X+K\subseteq Z.
+\]
+Then there are a Hilbert space $H'$ isomorphic to a closed subspace of $H$ and an
+isomorphism $Z/K\cong X\oplus H'$ that maps $(X+K)/K$ onto $X\oplus\{0\}$, by
+$x+K\mapsto(x,0)$.
+\end{lemma}
+
+\begin{proof}
+\uses{thm:open-mapping}
+Choose a decomposition $X^{**}=X\oplus H$ into closed subspaces, with $H$ carrying a
+Hilbert norm equivalent to the norm of $X^{**}$, and let $P_X$ and $P_H$ be the
+corresponding bounded projections. Put $L=P_H(K)$. Since $X+K=P_H^{-1}(L)$, the
+subspace $L=(X+K)\cap H$ is closed. The restriction $P_H|_K\colon K\to L$ is a
+bounded bijection, as $K\cap X=\{0\}$, so its inverse is bounded by the open mapping
+theorem (Theorem~\ref{thm:open-mapping}), and
+$\phi=P_X(P_H|_K)^{-1}\colon L\to X$ is bounded, with $K=\{\phi(h)+h:h\in L\}$. Let
+$Q\colon H\to L$ be the orthogonal projection. The automorphism
+$x+h\mapsto(x-\phi(Qh))+h$ of $X^{**}$ fixes $X$ and maps $K$ onto $L$, so it
+identifies $X^{**}/K$ with $X\oplus L^\perp$, preserving the copy of $X$. The image
+$W$ of $Z/K$ is a closed subspace of $X\oplus L^\perp$ containing $X\oplus\{0\}$;
+subtracting $(x,0)$ from $(x,h)\in W$ shows that $W=X\oplus H'$, where
+$H'=\{h\in L^\perp:(0,h)\in W\}$ is closed.
+\end{proof}
+
+\begin{corollary}[Additive classes on a fixed James-space sum {\cite[Corollary~6.6 and Corollary~3.4]{LupiniOperatorImages2026}}]\label{cor:cc-fixed-james-additive}
+\uses{def:cc-frechet-banach, def:toi-nuclear}
+Let $J$ be James space over $\mathbb K=\mathbb R$ or $\mathbb C$, and
+$E_{\mathrm J}=(\bigoplus_nJ)_{\ell^2}$, a Banach space with separable fourth dual.
+For every countable ordinal $\eta\geq1$, every infinite-dimensional separable
+Banach space $F$ over $\mathbb K$ and every sequence of positive numbers
+$\varepsilon_n\downarrow0$, there is an injective nuclear operator
+$S\colon E_{\mathrm J}\to F$ with dense range such that
+\[
+ S(E_{\mathrm J})\in\boldsymbol\Sigma^0_{1+\eta+1}(F)\setminus\boldsymbol\Pi^0_{1+\eta+1}(F)
+\]
+and $a_n(S)\leq\varepsilon_n$ for every $n\geq1$.
+\end{corollary}
+
+\begin{proof}
+\uses{lem:cc-additive-seed, rem:cc-complex, prop:cc-additive-extension, lem:cc-hilbert-defect-quotient, lem:toi-nuclear-transfer, rem:toi-nuclear-complexity}
+James space is quasireflexive: $J^{**}=J\oplus H_0$ with $H_0$ finite-dimensional
+\cite[Example, item~(iii), p.~523]{James1950}. Taking $\ell^2$-sums with the same
+coordinate projections gives $E_{\mathrm J}^{**}\cong E_{\mathrm J}\oplus\ell^2$, so
+$E_{\mathrm J}$ is complemented in its bidual with Hilbertian quotient, and its
+fourth dual is separable.
+
+By Lemma~\ref{lem:cc-additive-seed} over $\mathbb R$, and by
+Remark~\ref{rem:cc-complex} over $\mathbb C$, there are a separable Banach space $Y$
+and a compact injective operator $T\colon E_{\mathrm J}\to Y$ with
+$T(E_{\mathrm J})\in\boldsymbol\Pi^0_{1+\eta+2}(Y)\setminus\boldsymbol\Pi^0_{1+\eta+1}(Y)$.
+In the proof of Proposition~\ref{prop:cc-additive-extension}, the extension is
+$\widetilde E=Z/K$, where $K=\ker r^{**}$ and $Z=(r^{**})^{-1}(N_\eta)$ are
+norm-closed subspaces of $E_{\mathrm J}^{**}$ with $K\cap E_{\mathrm J}=\{0\}$,
+$E_{\mathrm J}+K$ norm closed and $E_{\mathrm J}+K\subseteq Z$. By
+Lemma~\ref{lem:cc-hilbert-defect-quotient}, $\widetilde E\cong E_{\mathrm J}\oplus H'$
+for a separable Hilbert space $H'$. This Hilbert summand is absorbed: a bounded
+projection onto a one-dimensional subspace gives $J\cong\mathbb K\oplus J_0$, whence
+$E_{\mathrm J}\cong\ell^2\oplus(\bigoplus_nJ_0)_{\ell^2}$, and
+$\ell^2\oplus H'\cong\ell^2$, so $E_{\mathrm J}\oplus H'\cong E_{\mathrm J}$.
+Composing the compact injection $\widetilde T\colon\widetilde E\to Y$ of
+Proposition~\ref{prop:cc-additive-extension} with an isomorphism
+$E_{\mathrm J}\to\widetilde E$ gives a compact injection on $E_{\mathrm J}$ with range
+$\widetilde T(\widetilde E)\in\boldsymbol\Sigma^0_{1+\eta+1}(Y)\setminus\boldsymbol\Pi^0_{1+\eta+1}(Y)$.
+Lemma~\ref{lem:toi-nuclear-transfer} gives an injective nuclear operator
+$S\colon E_{\mathrm J}\to F$ with dense range, the prescribed approximation numbers
+and a homeomorphic range, which lies in the same classes of $F$ by
+Remark~\ref{rem:toi-nuclear-complexity}, as $1+\eta+1\geq3$.
+\end{proof}
+
+For $\eta=0$, the operator $S_0\colon\ell^1\to F$ of
+Theorem~\ref{thm:toi-all-additive-universal} is nuclear and injective, with dense
+range in $\boldsymbol\Sigma^0_2(F)\setminus\boldsymbol\Pi^0_2(F)$; with the domain
+$\ell^2$, which has separable bidual, see Proposition~\ref{prop:cc-malicki-low}. For
+$\eta=1$, Corollary~\ref{cor:cc-fixed-james-additive} shows that the class
+$\boldsymbol\Sigma^0_3\setminus\boldsymbol\Pi^0_3$, about which Banakh, Dobrowolski and
+Plichko asked whether it contains two operator images that are not homeomorphic
+\cite[Question~3.8]{BDP2000}, contains the range of a nuclear operator from
+$E_{\mathrm J}$ in every infinite-dimensional separable Banach space
+\cite[Corollary~4.2]{LupiniOperatorImages2026}; that question remains open
+(Remark~\ref{rem:toi-bv-existence-versus-classification}).
+
+\begin{lemma}[Balls in the extension {\cite[Lemma~6.7]{LupiniOperatorImages2026}}]\label{lem:cc-extension-balls}
+\uses{prop:cc-additive-extension}
+Let $\widetilde E=Z/K$ and $\widetilde T\colon\widetilde E\to Y$ be the extension
+constructed in the proof of Proposition~\ref{prop:cc-additive-extension}, with the
+quotient norm on $\widetilde E$. Then
+\[
+ \widetilde T(B_{\widetilde E})=v_\eta\bigl(N_\eta\cap r^{**}(B_{E^{**}})\bigr)
+ \in\boldsymbol\Pi^0_{1+\eta}(Y)\setminus\boldsymbol\Sigma^0_{1+\eta}(Y),
+\]
+and the image of every translate of every positive multiple of $B_{\widetilde E}$
+has the same complexity class.
+\end{lemma}
+
+\begin{proof}
+The subspace $K=\ker r^{**}$ is weak-star closed in $E^{**}$. For
+$z+K\in B_{\widetilde E}$, the sets $(z+K)\cap(1+1/n)B_{E^{**}}$, $n\geq1$, are
+nonempty, weak-star compact and decreasing, so their intersection is nonempty; its
+points lie in $z+K\subseteq Z$ and have norm at most one. So the quotient map
+$Z\to Z/K$ maps $Z\cap B_{E^{**}}$ onto $B_{\widetilde E}$, which proves the identity.
+The upper bound is the bound on $v_\eta(F_1)$ in the proof of
+Proposition~\ref{prop:cc-additive-extension}. If the image of the ball were also in
+$\boldsymbol\Sigma^0_{1+\eta}(Y)$, then so would be
+$\widetilde T(\widetilde E)=\bigcup_mm\widetilde T(B_{\widetilde E})$, hence in
+$\boldsymbol\Pi^0_{1+\eta+1}(Y)$, contrary to that proposition. Translations and
+dilations of $Y$ preserve the classes.
+\end{proof}
+
+\begin{proposition}[Derived subspaces in the successor case are not norm closed {\cite[Proposition~6.8]{LupiniOperatorImages2026}}]\label{prop:cc-case2-never}
+\uses{thm:cc-oi-saint-raymond}
+Let $X$ be a Banach space with separable bidual, $Y$ a separable Fr\'echet space,
+$\gamma$ a countable ordinal, and $T\colon X\to Y$ an injective operator with
+$TX\in\boldsymbol\Pi^0_{1+\gamma+3}(Y)\setminus\boldsymbol\Pi^0_{1+\gamma+2}(Y)$. Then the
+subspace $(T^*Y^*)_{(\gamma+1)}$ of $X^*$ is not norm closed. Consequently the
+norm-closedness assertion in Case~2 of the proof of \cite[Theorem~1.10]{BDP2000}
+fails in every instance of that case.
+\end{proposition}
+
+\begin{proof}
+\uses{thm:closed-range}
+Put $\beta=\gamma+1$, and let $r_\beta\colon X\to N_\beta$ and $v_{0,\beta}$ be as in
+Theorem~\ref{thm:cc-oi-saint-raymond}; as $\beta$ is a successor, $N_\beta$ is a Banach
+space, and $r_\beta$ is injective with dense range. If
+$r_\beta^*(N_\beta^*)=(T^*Y^*)_{(\beta)}$ were norm closed, the closed range theorem
+(Theorem~\ref{thm:closed-range}) would make $r_\beta(X)$ closed in $N_\beta$, hence
+equal to $N_\beta$, and $r_\beta$ would be an isomorphism. Then $T^{-1}$, which is
+$r_\beta^{-1}\circ v_{0,\beta}^{-1}$, would be Borel of class at most $\beta$, and
+Theorem~\ref{thm:cc-oi-saint-raymond} would give
+$TX\in\boldsymbol\Pi^0_{1+\beta+1}(Y)$, contrary to the hypothesis. The separability
+of $X^{**}$ is not used.
+\end{proof}
+
+\begin{corollary}[Derived subspaces that are not norm closed {\cite[Corollary~6.9]{LupiniOperatorImages2026}}]\label{cor:cc-examples-not-closed}
+\uses{thm:cc-oi-saint-raymond}
+Let $J$ be James space, $X=(\bigoplus_nJ)_{\ell^2}$, and $Y$ an infinite-dimensional
+separable Banach space. For every countable ordinal $\gamma$ there is an injective
+compact operator $T\colon X\to Y$ with dense range such that
+$(T^*Y^*)_{(\gamma+1)}$ is not norm closed in $X^*$. In particular, for some
+operators from a Banach space with separable bidual, the weak-star sequential
+closure $(T^*Y^*)_{(1)}$ of the range of the adjoint is not norm closed.
+\end{corollary}
+
+\begin{proof}
+\uses{prop:cc-case2-never, lem:cc-additive-seed, cor:cc-fixed-james-additive}
+The space $X$ is separable, with separable fourth dual, hence separable bidual, by
+Lemma~\ref{lem:cc-additive-seed}, and it is not quasireflexive, as $X^{**}/X$ is
+isomorphic to $\ell^2$ (proof of Corollary~\ref{cor:cc-fixed-james-additive}). By \cite[Theorem~2.6]{BDP2000}, applied
+with $\alpha=\gamma+1$, there is an injective compact operator $T\colon X\to Y$
+with dense range and
+$TX\in\boldsymbol\Pi^0_{1+\gamma+3}(Y)\setminus\boldsymbol\Pi^0_{1+\gamma+2}(Y)$, and
+Proposition~\ref{prop:cc-case2-never} applies.
+\end{proof}
+
+\begin{remark}[A Fr\'echet example {\cite[Remark~6.2]{LupiniOperatorImages2026}}]\label{rem:cc-example-operator}
+\uses{prop:wsd-not-closed, thm:cc-oi-saint-raymond, prop:cc-case2-never}
+The subspace $M$ of Proposition~\ref{prop:wsd-not-closed} is spanned by countably
+many functionals $v_{n,k}\in\ell^\infty=(\ell^1)^*$, $n,k\geq1$, in its proof. Let
+$Y=\mathbb K^{\mathbb N\times\mathbb N}$, a separable Fr\'echet space, and
+$T\colon\ell^1\to Y$, $x\mapsto(v_{n,k}(x))_{n,k}$. It is injective because $M$ is
+total, and $T^*Y^*=M$: the dual of $Y$ consists of the finitely supported families
+$(c_{n,k})$, and $T^*$ maps such a family to $\sum c_{n,k}v_{n,k}$. As
+$M_{(1)}\neq\ell^\infty=M_{(2)}$, Theorem~\ref{thm:cc-oi-saint-raymond} gives
+$T\ell^1\in\boldsymbol\Pi^0_4(Y)\setminus\boldsymbol\Pi^0_3(Y)$. The model $N_1$ of that
+theorem is a Banach space whose dual is identified by $r_1^*$ with $M_{(1)}$, which is
+not norm closed; so $r_1^*$ is not an isomorphism onto its range. Since $\ell^1$ does
+not have a separable bidual, this is not an instance of \cite[Theorem~1.10]{BDP2000},
+but it shows that the norm closedness of a derived subspace cannot be assumed;
+Proposition~\ref{prop:cc-case2-never} shows that it fails in the situation of that
+theorem.
+\end{remark}
+
+\begin{proposition}[Difference classes with separable-dual domains {\cite[Proposition~6.10]{LupiniOperatorImages2026}}]\label{prop:cc-bdp210}
+\uses{def:cc-complexity-class, def:toi-nuclear}
+For every countable ordinal $\alpha$ and every infinite-dimensional separable
+Banach space $Y$ there are a Banach space $X$ with separable dual and an injective
+nuclear operator $T\colon X\to Y$ with dense range whose range has complexity class
+$\mathrm D(\boldsymbol\Pi^0_{1+\alpha+2})$ in $Y$.
+\end{proposition}
+
+\begin{proof}
+\uses{cor:cc-fixed-james-additive, lem:toi-nuclear-transfer, rem:toi-nuclear-complexity, lem:cc-difference, prop:hierarchy-closure}
+Put $\theta=1+\alpha+2$. Corollary~\ref{cor:cc-fixed-james-additive}, with
+$\eta=\alpha+1$, gives a compact injective operator $T_1$ from $E_{\mathrm J}$, which has
+separable dual, into a separable Banach space $Y_1$, with range
+$A\in\boldsymbol\Sigma^0_\theta(Y_1)\setminus\boldsymbol\Pi^0_\theta(Y_1)$.
+By \cite[Theorem~2.8]{BDP2000} there is a compact injective operator $T_2$ from a
+Banach space with separable dual into a separable Banach space $Y_2$, with range
+$B\in\boldsymbol\Pi^0_\theta(Y_2)\setminus\boldsymbol\Sigma^0_\theta(Y_2)$. The product
+operator $T_1\times T_2$ is compact and injective, its domain has separable dual, and
+its range is
+\[
+ A\times B=(Y_1\times B)\setminus\bigl((Y_1\setminus A)\times Y_2\bigr)
+ \in\mathrm D(\boldsymbol\Pi^0_\theta)(Y_1\times Y_2).
+\]
+If $A\times B$ were in $\boldsymbol\Pi^0_\theta(Y_1\times Y_2)$, its section at a point
+of $B$, which is $A$, would be in $\boldsymbol\Pi^0_\theta(Y_1)$, by
+Proposition~\ref{prop:hierarchy-closure}; similarly, a section at a point of $A$
+shows that $A\times B\notin\boldsymbol\Sigma^0_\theta(Y_1\times Y_2)$. By
+Lemma~\ref{lem:cc-difference}, the complexity class of the Polish subgroup
+$A\times B$ is $\mathrm D(\boldsymbol\Pi^0_\theta)$. Lemma~\ref{lem:toi-nuclear-transfer}
+gives an injective nuclear operator from the same domain into $Y$, with dense range
+homeomorphic to $A\times B$, and by Remark~\ref{rem:toi-nuclear-complexity} its
+complexity class is the same, as $\theta\geq3$.
+\end{proof}
 
 \subsection{Limit-successor difference classes and the complete Banach list}
 \label{sec:cc-banach-realizations}
@@ -2250,7 +3132,9 @@ Theorem~\ref{thm:cc-complexity-frechetable} realises every index in
 $\mathcal I_{\mathbb Z}$ by linear maps; Theorem~\ref{thm:cc-additive-ranges}
 realises every other index by maps between separable Banach spaces, hence also
 between separable Fr\'echet spaces. The assertion on the Solecki subgroups is
-Theorem~\ref{thm:cc-characterize-solecki-frechet}.
+Theorem~\ref{thm:cc-characterize-solecki-frechet}. The classification of the
+ranges is also stated for operator images in
+\cite[Theorem~2.11]{LupiniOperatorImages2026}.
 \end{proof}
 
 \begin{theorem}[{\cite[Theorem~11.2]{LupiniPolishSubgroupsArXiv2026}}]\label{thm:cc-complexity-banachable}
@@ -2305,6 +3189,163 @@ Banach spaces, and Corollary~\ref{cor:cc-banach-fixed-target} gives the
 assertions on a fixed target.
 \end{proof}
 
+\begin{corollary}[Nuclear realisations of the Banach list {\cite[Corollary~3.6]{LupiniOperatorImages2026}}]\label{cor:cc-banach-list}
+\uses{thm:cc-banach-classification, def:toi-nuclear, def:cc-fractional-classes}
+Let $F$ be an infinite-dimensional separable Banach space, let
+$\xi\in\mathcal I_{\mathrm B}$ with $\xi>0$, and let $\varepsilon_n\downarrow0$ be
+positive numbers. There are a separable Banach space $X$ and an injective nuclear
+operator $S\colon X\to F$ with dense range such that
+$\ell_{\boldsymbol\Delta}(S(X);F)=\xi$ and $a_n(S)\leq\varepsilon_n$ for every
+$n\geq1$.
+\end{corollary}
+
+\begin{proof}
+\uses{lem:toi-nuclear-transfer, rem:toi-nuclear-complexity}
+By Theorem~\ref{thm:cc-banach-classification} there are a separable Banach space
+$X$ and a compact injective operator $T\colon X\to F$ with
+$\ell_{\boldsymbol\Delta}(T(X);F)=\xi$. As $\xi>0$, the range is not closed, so $X$
+is infinite-dimensional. Lemma~\ref{lem:toi-nuclear-transfer} gives an injective
+nuclear operator $S\colon X\to F$ with dense range, approximation numbers bounded
+by the $\varepsilon_n$, and range homeomorphic to $T(X)$; by
+Remark~\ref{rem:toi-nuclear-complexity}, $\ell_{\boldsymbol\Delta}(S(X);F)=\xi$.
+\end{proof}
+
+\begin{corollary}[Additive ranges at limit levels {\cite[Theorem~3.1(ii)]{LupiniOperatorImages2026}}]\label{cor:cc-additive-limit}
+\uses{def:cc-frechet-banach, def:borel-hierarchy}
+Let $T\colon X\to Y$ be an injective operator between separable Fr\'echet spaces
+and let $\lambda$ be a nonzero countable limit ordinal. If
+$TX\in\boldsymbol\Sigma^0_{1+\lambda}(Y)$, then $TX\in\boldsymbol\Pi^0_{1+\xi}(Y)$ for
+some $\xi<\lambda$.
+\end{corollary}
+
+\begin{proof}
+\uses{def:cc-solecki-subgroups, thm:cc-solecki-minimality, thm:cc-solecki-rank-classes, prop:hierarchy-inclusions}
+Let $\rho$ be the Solecki rank of $N=TX$ in $Y$, so that $N=s^N_\rho(Y)$ belongs to
+$\boldsymbol\Pi^0_{1+\rho+1}(Y)$ by Theorem~\ref{thm:cc-solecki-minimality}. If
+$\rho<\lambda$, take $\xi=\rho+1<\lambda$. Otherwise, as
+$N\in\boldsymbol\Sigma^0_{1+\lambda}(Y)\subseteq\boldsymbol\Pi^0_{1+\lambda+1}(Y)$
+(Proposition~\ref{prop:hierarchy-inclusions}), the minimality of
+$s^N_\lambda(Y)$ gives $s^N_\lambda(Y)=N$, so $\rho=\lambda$. Then $N$ is not closed,
+and by Theorem~\ref{thm:cc-solecki-rank-classes} its complexity class is
+$\boldsymbol\Pi^0_{1+\lambda}$, so $N\notin\boldsymbol\Sigma^0_{1+\lambda}(Y)$, a
+contradiction.
+\end{proof}
+
+The phantom length of Definition~\ref{def:la-phantom-length} refines the Borel
+index of a Fr\'echet subspace. For a Fr\'echet subspace $N$ of a separable
+Fr\'echet space $Y$, the least Polish subgroup of $Y$ containing $N$ of Borel class
+at most $\alpha$ is the Solecki subgroup $s^N_\alpha(Y)$: by
+Theorem~\ref{thm:cc-solecki-minimality} it is the least
+$\boldsymbol\Pi^0_{1+\alpha+1}$ subgroup containing $N$, and when $\alpha$ is zero or a
+limit it belongs to $\boldsymbol\Pi^0_{1+\alpha}(Y)$ by
+Theorem~\ref{thm:farah-solecki}.
+
+\begin{proposition}[Phantom length and complexity class {\cite[Proposition~2.13]{LupiniOperatorImages2026}}]\label{prop:cc-phantom-dictionary}
+\uses{def:la-phantom-length, def:cc-fractional-classes, def:cc-solecki-subgroups, def:cc-frechet-banach, def:cc-complexity-class}
+Let $N$ be a nonclosed Fr\'echet subspace of a separable Fr\'echet space $Y$, with
+Solecki rank $\lambda+n$, where $\lambda$ is zero or a countable limit and
+$n<\omega$, and put $H=s^N_{\lambda+n-1}(Y)$ when $n\geq1$. Then
+\[
+ \ell_{\mathrm{Ph}}(Y/N)=
+ \begin{cases}
+  \lambda,&n=0,\\
+  \lambda+n,&n\geq1,\ N\notin\mathrm D(\boldsymbol\Pi^0_2)(H),\\
+  (\lambda+n-1)+\tfrac12+\varepsilon,
+    &n\geq1,\ N\in\mathrm D(\boldsymbol\Pi^0_2)(H)\setminus\boldsymbol\Sigma^0_2(H),\\
+  \lambda+\tfrac12,&n=1,\ N\in\boldsymbol\Sigma^0_2(H),\\
+  (\lambda+n-1)+\tfrac12-\varepsilon,
+    &n\geq2,\ N\in\boldsymbol\Sigma^0_2(H),\ N\in\boldsymbol\Sigma^0_{1+\lambda+n}(Y),\\
+  (\lambda+n-1)+\tfrac12,
+    &n\geq2,\ N\in\boldsymbol\Sigma^0_2(H),\ N\notin\boldsymbol\Sigma^0_{1+\lambda+n}(Y),
+ \end{cases}
+\]
+with the relative classes taken for the Polish topology of $H$. Moreover
+$N\in\Gamma_{\ell_{\mathrm{Ph}}(Y/N)}(Y)$, and the complexity class of $N$ in $Y$ is
+$\Gamma_{\ell_{\mathrm{Ph}}(Y/N)}$, except when $\ell_{\mathrm{Ph}}(Y/N)$ is a lower
+fractional index $\sigma+\tfrac12-\varepsilon$, in which case it is
+$\boldsymbol\Sigma^0_{1+\sigma+1}$.
+\end{proposition}
+
+\begin{proof}
+\uses{thm:cc-solecki-minimality, thm:farah-solecki, thm:cc-solecki-rank-classes, prop:hierarchy-inclusions}
+Write $\rho=\lambda+n$. By the paragraph before the proposition, the bounds of
+Definition~\ref{def:la-phantom-length} read: $\ell_{\mathrm{Ph}}(Y/N)\leq\alpha$ if
+and only if $s^N_\alpha(Y)=N$, that is, $\rho\leq\alpha$;
+$\ell_{\mathrm{Ph}}(Y/N)\leq\alpha+\tfrac12$ if and only if
+$N\in\boldsymbol\Sigma^0_2(s^N_\alpha(Y))$;
+$\ell_{\mathrm{Ph}}(Y/N)\leq\alpha+\tfrac12+\varepsilon$ if and only if
+$N\in\mathrm D(\boldsymbol\Pi^0_2)(s^N_\alpha(Y))$; and, for a successor $\sigma$,
+$\ell_{\mathrm{Ph}}(Y/N)\leq\sigma+\tfrac12-\varepsilon$ if and only if
+$N\in\Gamma_{\sigma+1/2-\varepsilon}(Y)$. In particular
+$\ell_{\mathrm{Ph}}(Y/N)\leq\rho$, and $\ell_{\mathrm{Ph}}(Y/N)>\alpha$ for every
+ordinal $\alpha<\rho$. If $\sigma<\rho$ is a successor, then
+$N\notin\boldsymbol\Pi^0_{1+\sigma+1}(Y)$, by the minimality of $s^N_\sigma(Y)\neq N$, so
+the last bound at $\sigma$ holds if and only if
+$N\in\boldsymbol\Sigma^0_{1+\sigma+1}(Y)$.
+
+If $n=0$, then $\lambda=\rho$ is a nonzero limit, as $N$ is not closed, and no bound
+at an index below $\lambda$ holds. A bound $\alpha+\tfrac12$ or
+$\alpha+\tfrac12+\varepsilon$ with $\alpha<\lambda$ would give
+$N\in\mathrm D(\boldsymbol\Pi^0_2)(s^N_\alpha(Y))\subseteq\boldsymbol\Pi^0_3(s^N_\alpha(Y))$,
+hence $s^N_{\alpha+1}(Y)=s^N_1(s^N_\alpha(Y))=N$ by minimality, and $\rho\leq\alpha+1$;
+a bound $\sigma+\tfrac12-\varepsilon$ with $\sigma<\lambda$ would give
+$N\in\boldsymbol\Sigma^0_{1+\sigma+1}(Y)\subseteq\boldsymbol\Pi^0_{1+\sigma+2}(Y)$, and
+$\rho\leq\sigma+1$. Both contradict $\rho=\lambda$. So
+$\ell_{\mathrm{Ph}}(Y/N)=\lambda$.
+
+Let $n\geq1$ and $\alpha=\rho-1=\lambda+n-1$. The indices strictly between $\alpha$
+and $\rho$ are $\alpha+\tfrac12$ and $\alpha+\tfrac12+\varepsilon$, preceded by
+$\alpha+\tfrac12-\varepsilon$ when $\alpha$ is a successor, that is, when $n\geq2$.
+By Theorem~\ref{thm:cc-solecki-rank-classes}, if $N\notin\mathrm D(\boldsymbol\Pi^0_2)(H)$
+its complexity class is $\boldsymbol\Pi^0_{1+\rho+1}$, so
+$N\notin\boldsymbol\Sigma^0_{1+\rho}(Y)$; the bounds at $\alpha+\tfrac12$ and
+$\alpha+\tfrac12+\varepsilon$ fail too, as
+$\boldsymbol\Sigma^0_2(H)\subseteq\mathrm D(\boldsymbol\Pi^0_2)(H)$, so
+$\ell_{\mathrm{Ph}}(Y/N)=\rho$. If
+$N\in\mathrm D(\boldsymbol\Pi^0_2)(H)\setminus\boldsymbol\Sigma^0_2(H)$, its complexity
+class is $\mathrm D(\boldsymbol\Pi^0_{1+\rho})$, so again
+$N\notin\boldsymbol\Sigma^0_{1+\rho}(Y)$; the bound at $\alpha+\tfrac12+\varepsilon$
+holds and those below it fail. If $N\in\boldsymbol\Sigma^0_2(H)$, the bound at
+$\alpha+\tfrac12$ holds; when $n=1$ there is no lower fractional index, and when
+$n\geq2$ the bound at $\alpha+\tfrac12-\varepsilon$ holds if and only if
+$N\in\boldsymbol\Sigma^0_{1+\alpha+1}(Y)=\boldsymbol\Sigma^0_{1+\lambda+n}(Y)$. This
+proves the formula.
+
+The last assertion follows by comparing the formula with the table of fractional
+indices (Definition~\ref{def:cc-fractional-classes}) and with the complexity classes
+of Theorem~\ref{thm:cc-solecki-rank-classes}: the class is
+$\boldsymbol\Pi^0_{1+\lambda}=\Gamma_\lambda$ when $n=0$,
+$\boldsymbol\Pi^0_{1+\rho+1}=\Gamma_\rho$ in the second case,
+$\mathrm D(\boldsymbol\Pi^0_{1+\rho})=\Gamma_{\alpha+1/2+\varepsilon}$ in the third and
+sixth cases, where also
+$\Gamma_{\alpha+1/2}=\Gamma_{\alpha+1/2+\varepsilon}$, and
+$\boldsymbol\Sigma^0_{1+\lambda+1}=\Gamma_{\lambda+1/2}$ in the fourth case; in the
+fifth case it is $\boldsymbol\Sigma^0_{1+\rho}=\boldsymbol\Sigma^0_{1+\alpha+1}$, since $N$
+belongs to $\boldsymbol\Sigma^0_{1+\rho}(Y)$ and its class is
+$\boldsymbol\Sigma^0_{1+\rho}$ or $\mathrm D(\boldsymbol\Pi^0_{1+\rho})$.
+\end{proof}
+
+\begin{remark}[What the phantom length records {\cite[Remarks~2.14 and~2.15]{LupiniOperatorImages2026}}]\label{rem:cc-phantom-not-injective}
+\uses{prop:cc-phantom-dictionary, thm:cc-frechet-classification}
+The assignment $\xi\mapsto\Gamma_\xi$ is not injective: at a successor $\sigma$,
+the indices $\sigma+\tfrac12$ and $\sigma+\tfrac12+\varepsilon$ carry the same class
+$\mathrm D(\boldsymbol\Pi^0_{1+\sigma+1})$, and by
+Proposition~\ref{prop:cc-phantom-dictionary} they are told apart by the class of $N$
+in $s^N_\sigma(Y)$, not by its class in $Y$. Thus the complexity class of $N$ in $Y$
+determines only its Borel index, which is the image of $\ell_{\mathrm{Ph}}(Y/N)$
+under the map $\omega_1^{\mathrm{Ph}}\to\omega_1^{\boldsymbol\Delta}$ sending
+$\sigma+\tfrac12+\varepsilon$ to $\sigma+\tfrac12$ at every successor $\sigma$ and
+fixing the other indices. Realisation theorems that prescribe complexity classes,
+such as Theorem~\ref{thm:cc-frechet-classification}, do not decide which of the two
+indices above a successor is attained. Grouped by unit intervals, the complexity
+classes of nonclosed Fr\'echet subspaces give the trichotomy of Banakh, Dobrowolski
+and Plichko: the indices $\xi$ with $\alpha<\xi\leq\alpha+1$ carry exactly the classes
+$\boldsymbol\Sigma^0_{1+\alpha+1}$, $\mathrm D(\boldsymbol\Pi^0_{1+\alpha+1})$ and
+$\boldsymbol\Pi^0_{1+\alpha+2}$, the lower fractional index
+$\alpha+\tfrac12-\varepsilon$, present when $\alpha$ is a successor, carrying the
+additive class.
+\end{remark}
+
 Much of this realisation theory is classical. Banakh, Dobrowolski and Plichko
 stated the fixed-target assertions in
 \cite[Theorems~2.6--2.8 and Proposition~2.10]{BDP2000}, apart from the classes
@@ -2338,3 +3379,896 @@ case $\alpha=0$ of \cite[Theorem~2.7]{BDP2000}
 \cite[Subsection~1.4]{LupiniPolishSubgroupsArXiv2026}; see also
 \cite[Section~5.5]{LupiniOperatorImages2026}.
 \end{remark}
+
+\begin{proposition}[A fixed domain for Malicki's first question {\cite[Proposition~5.17]{LupiniOperatorImages2026}}]\label{prop:cc-malicki-fixed}
+\uses{def:toi-nuclear, def:borel-hierarchy}
+For every infinite-dimensional separable Banach space $Y$ and every countable ordinal
+$\alpha$, there is an injective nuclear operator $T_\alpha\colon\ell^1\to Y$ with dense
+range such that
+\[
+ T_\alpha(\ell^1)\in\boldsymbol\Pi^0_{1+\alpha+2}(Y)\setminus\boldsymbol\Pi^0_{1+\alpha+1}(Y).
+\]
+Thus the images of the single domain $\ell^1$ in each such $Y$ have unbounded Borel
+complexity.
+\end{proposition}
+
+\begin{proof}
+\uses{thm:toi-all-additive-universal, prop:hierarchy-inclusions}
+Theorem~\ref{thm:toi-all-additive-universal} gives an injective nuclear operator
+$T_\alpha\colon\ell^1\to Y$ with dense range in
+$\boldsymbol\Sigma^0_{1+\alpha+1}(Y)\setminus\boldsymbol\Pi^0_{1+\alpha+1}(Y)$, and
+$\boldsymbol\Sigma^0_{1+\alpha+1}(Y)\subseteq\boldsymbol\Pi^0_{1+\alpha+2}(Y)$
+(Proposition~\ref{prop:hierarchy-inclusions}).
+\end{proof}
+
+\begin{proposition}[Dense $F_\sigma$ Banach subspaces {\cite[Proposition~5.18]{LupiniOperatorImages2026}}]\label{prop:cc-malicki-low}
+\uses{def:toi-nuclear, def:cc-complexity-class}
+Every infinite-dimensional separable Banach space $Y$ is the target of an injective
+nuclear operator $S\colon\ell^2\to Y$ with dense range of complexity class
+$\boldsymbol\Sigma^0_2$ in $Y$.
+\end{proposition}
+
+\begin{proof}
+\uses{lem:cc-closed-image, thm:open-mapping}
+By the theorem of Ovsepian and Pełczyński \cite{OvsepianPelczynski1975}, $Y$ has a
+bounded biorthogonal system $(y_n,y_n^*)_{n\geq1}$ such that the span of the $y_n$ is
+dense; normalise so that $\|y_n\|=1$. Put $S(a)=\sum_{n\geq1}2^{-n}a_ny_n$ for
+$a\in\ell^2$. This series of rank-one operators converges absolutely in norm, so $S$
+is nuclear. Its range contains every $y_n$, so it is dense, and $S$ is injective, as
+$y_n^*(S(a))=2^{-n}a_n$. It is not surjective, since a compact operator onto an
+infinite-dimensional Banach space would be open (Theorem~\ref{thm:open-mapping}) and
+map the unit ball onto a relatively compact neighbourhood of $0$. As $\ell^2$ is
+reflexive, its balls are weakly compact, and $S$ maps them to norm compact sets, so
+$S(\ell^2)=\bigcup_mS(mB_{\ell^2})$ is $\sigma$-compact and belongs to
+$\boldsymbol\Sigma^0_2(Y)$. By Lemma~\ref{lem:cc-closed-image}, the dense proper range is
+not in $\boldsymbol\Pi^0_2(Y)$.
+\end{proof}
+
+\begin{remark}[A question of Banakh, Dobrowolski and Plichko on difference classes {\cite[Theorem~4.26]{LupiniOperatorImages2026}}]\label{rem:cc-q211}
+\uses{cor:cc-banach-list, thm:cc-complexity-frechetable}
+Banakh, Dobrowolski and Plichko asked whether, for a limit ordinal $\alpha$, some
+operator image has complexity class $\mathrm D(\boldsymbol\Pi^0_{1+\alpha+1})$, the answer
+being positive for $\alpha=0$ \cite[Question~2.11]{BDP2000}. As
+$\alpha+\tfrac12+\varepsilon\in\mathcal I_{\mathrm B}$, Corollary~\ref{cor:cc-banach-list}
+answers it positively for every countable limit $\alpha$, with the range of an
+injective nuclear operator with dense range in every infinite-dimensional separable
+Banach space, in particular in $c_0(\mathbb N;Z)$ for every nontrivial separable
+Banach space $Z$; and Theorem~\ref{thm:cc-complexity-frechetable} gives such ranges in
+$W^{\mathbb N}$ for every nontrivial separable Fr\'echet space $W$.
+\end{remark}
+
+\subsubsection{Images of bounded sets}\label{sec:cc-bounded-images}
+
+Banakh, Dobrowolski and Plichko asked whether an injective operator
+$T\colon X\to Y$ between separable Banach spaces such that
+$TB\in\boldsymbol\Pi^0_{1+\alpha+1}(Y)$ for every closed bounded set $B\subseteq X$ must
+satisfy $TX\in\boldsymbol\Pi^0_{1+\alpha+2}(Y)$ \cite[Question~1.9]{BDP2000}. The
+results below answer it for $\alpha=0$, give a criterion under a multiplicative
+bound, and show that the images of the balls of one norm do not suffice. They also
+show that a compact operator that preserves the weak topology of the unit ball has a
+$\boldsymbol\Pi^0_3$ range.
+
+\begin{proposition}[Preserving the weak topology of the unit ball {\cite[Proposition~4.3]{LupiniOperatorImages2026}}]\label{prop:cc-weak-ball-adjoint}
+\uses{def:wsd-norming, def:weak-topology}
+Let $T\colon X\to Y$ be a compact injective operator between Banach spaces, and put
+$M=\overline{T^*(Y^*)}$, the norm closure. The following are equivalent:
+\begin{enumerate}
+\item[(i)] $T$ restricts to a homeomorphism of the unit ball $B_X$, with the weak
+      topology, onto $T(B_X)$, with the norm topology;
+\item[(ii)] $M=X^*$;
+\item[(iii)] $T^{**}$ is injective.
+\end{enumerate}
+If $X$ and $Y$ are separable, these conditions imply $TX\in\boldsymbol\Pi^0_3(Y)$, and
+$TX\in\boldsymbol\Sigma^0_3(Y)\setminus\boldsymbol\Pi^0_3(Y)$ requires $M$ not to be
+norming.
+\end{proposition}
+
+\begin{proof}
+\uses{lem:wsd-norming, thm:cc-oi-saint-raymond, thm:hahn-banach}
+Since $\ker T^{**}$ is the annihilator of $T^*(Y^*)$, (ii) and (iii) are equivalent.
+As $T$ is compact, it is continuous from the weak topology of $B_X$ to the norm
+topology: a bounded weakly convergent net has a norm convergent image. Assume (ii),
+and let $x_i,x\in B_X$ with $Tx_i\to Tx$ in norm. For $f\in X^*$ and $\varepsilon>0$
+choose $g\in Y^*$ with $\|f-T^*g\|<\varepsilon$; then
+$|f(x_i-x)|\leq2\varepsilon+|g(Tx_i-Tx)|$, so $x_i\to x$ weakly, which proves (i).
+If $M\neq X^*$, the Hahn--Banach theorem gives a nonzero $z\in B_{X^{**}}$ vanishing
+on $M$. By Goldstine's theorem choose a net $x_i\in B_X$ converging weak-star to $z$.
+As $T$ is compact, $T^{**}$ takes values in $Y$, and $Tx_i\to T^{**}z=0$ in norm: the
+net $(Tx_i)$ is relatively norm compact, and every cluster point has the values on
+$Y^*$ prescribed by $T^{**}z$. If (i) held, $x_i$ would converge weakly to $0$,
+contradicting $f(x_i)\to z(f)\neq0$ for a suitable $f\in X^*$.
+
+Let $X$ and $Y$ be separable and $N=T^*(Y^*)$. Approximating in norm the terms of
+a bounded weak-star convergent sequence gives $N_{(1)}=M_{(1)}$. By
+Lemma~\ref{lem:wsd-norming}(b) and Theorem~\ref{thm:cc-oi-saint-raymond}, $M$ is
+norming if and only if $N_{(1)}=X^*$, if and only if $TX\in\boldsymbol\Pi^0_3(Y)$. In
+particular (ii) gives $TX\in\boldsymbol\Pi^0_3(Y)$.
+\end{proof}
+
+\begin{corollary}[The unconditional bounded-set bound {\cite[Corollary~4.4]{LupiniOperatorImages2026}}]\label{cor:cc-q19}
+\uses{def:borel-hierarchy, def:cc-complexity-class}
+Let $T\colon X\to Y$ be an injective operator from a separable Banach space into a
+separable Fr\'echet space, and let $\theta=1+\alpha+1$ with $\alpha<\omega_1$. If
+$TB\in\boldsymbol\Pi^0_\theta(Y)$ for some closed bounded neighbourhood $B$ of $0$ in
+$X$, then $TX\in\boldsymbol\Sigma^0_{\theta+1}(Y)\subseteq\boldsymbol\Pi^0_{\theta+2}(Y)$.
+If the image of every closed bounded subset of $X$ is a $G_\delta$ subset of $Y$, then
+$TX\in\mathrm D(\boldsymbol\Pi^0_2)(Y)$; thus Question~1.9 of Banakh, Dobrowolski and
+Plichko has a positive answer for $\alpha=0$.
+\end{corollary}
+
+\begin{proof}
+\uses{prop:hierarchy-inclusions}
+The first assertion follows from $TX=\bigcup_{m\geq1}mTB$. If the images of all
+closed bounded sets are $G_\delta$, then $T$ is a strong $G_\delta$-embedding, taking
+for $U$ the closed unit ball, and the range of a strong $G_\delta$-embedding belongs to
+$\mathrm D(\boldsymbol\Pi^0_2)(Y)\subseteq\boldsymbol\Pi^0_3(Y)$ \cite[Theorem~1.8]{BDP2000}
+\cite[Corollary~4.4]{LupiniOperatorImages2026}.
+\end{proof}
+
+\begin{theorem}[A conditional bounded-set criterion {\cite[Theorem~4.5]{LupiniOperatorImages2026}}]\label{thm:cc-q19-sharp}
+\uses{def:borel-hierarchy, def:cc-complexity-class, def:toi-nuclear}
+Let $T\colon X\to Y$ be an injective operator from a separable Banach space into a
+separable Fr\'echet space, let $B_X$ be the closed unit ball of an equivalent norm on
+$X$, let $\theta=1+\alpha+1$ with $\alpha<\omega_1$, and assume
+$TX\in\boldsymbol\Pi^0_{\theta+1}(Y)$. The following are equivalent:
+\begin{enumerate}
+\item[(i)] $T(B_X)\in\boldsymbol\Pi^0_\theta(Y)$;
+\item[(ii)] $TF\in\boldsymbol\Pi^0_\theta(Y)$ for every closed bounded set $F\subseteq X$;
+\item[(iii)] $TX\in\mathrm D(\boldsymbol\Pi^0_\theta)(Y)$;
+\item[(iv)] $TX\in\boldsymbol\Sigma^0_{\theta+1}(Y)$.
+\end{enumerate}
+For every $\alpha$ there is an injective nuclear operator between separable Banach
+spaces whose range has complexity class $\mathrm D(\boldsymbol\Pi^0_\theta)$, and for every
+such operator the image of the closed unit ball of every equivalent norm belongs to
+$\boldsymbol\Pi^0_\theta\setminus\boldsymbol\Sigma^0_\theta$.
+\end{theorem}
+
+\begin{proof}
+\uses{thm:bdp-restrictions, cor:cc-bdp13, cor:cc-banach-list}
+Clearly (ii) implies (i), and (i) implies (iv) by taking the multiples of the ball.
+Under the assumed bound, (iv) implies (iii) by Theorem~\ref{thm:bdp-restrictions}(3).
+Corollary~\ref{cor:cc-bdp13}, with $\xi=\alpha+1$, gives (iii)$\Rightarrow$(ii): it
+bounds the images of the closed subsets of a neighbourhood of $0$, and every closed
+bounded set is mapped into that neighbourhood by a dilation. The realisations are
+given by Corollary~\ref{cor:cc-banach-list}, with the index
+$\alpha+\tfrac12+\varepsilon$ or $(\alpha+1)+\tfrac12$ according as $\alpha$ is zero or
+a limit, or a successor. If the image of a ball of such an operator were also in
+$\boldsymbol\Sigma^0_\theta$, so would be the union of its multiples, the range, which
+has complexity class $\mathrm D(\boldsymbol\Pi^0_\theta)$.
+\end{proof}
+
+The criterion does not settle Question~1.9 for positive $\alpha$; the next corollary
+shows that the balls of a single norm are not enough.
+
+\begin{corollary}[The balls of one norm do not suffice {\cite[Corollary~4.6]{LupiniOperatorImages2026}}]\label{cor:cc-all-ball-obstruction}
+\uses{def:toi-nuclear, def:borel-hierarchy}
+For every countable ordinal $\alpha$ and every infinite-dimensional separable Banach
+space $Y$ there are an equivalent norm on $X=\ell^1$, with closed unit ball $B_X$, and
+an injective nuclear operator $T\colon X\to Y$ with dense range such that
+\[
+ T(x+rB_X)\in\boldsymbol\Pi^0_{1+\alpha+1}(Y)\setminus\boldsymbol\Sigma^0_{1+\alpha+1}(Y)
+ \quad(x\in X,\ r>0),\qquad
+ TX\in\boldsymbol\Sigma^0_{1+\alpha+2}(Y)\setminus\boldsymbol\Pi^0_{1+\alpha+2}(Y).
+\]
+\end{corollary}
+
+\begin{proof}
+\uses{thm:toi-all-additive-universal}
+Apply Theorem~\ref{thm:toi-all-additive-universal} with the parameter $\alpha+1$. Its
+assertion on balls gives the class of $T(rB_X)$, and
+$T(x+rB_X)=Tx+rT(B_X)$, with translations homeomorphisms of $Y$. Its assertion on the
+range gives the second formula.
+\end{proof}
+
+These examples do not answer Question~1.9 itself, since closed bounded sets need not
+be balls; for $\alpha=0$, by Corollary~\ref{cor:cc-q19}, some closed bounded set has an
+image that is not $G_\delta$.
+
+\subsubsection{Projections of ranges}\label{sec:cc-projections}
+
+Banakh, Cauty and Zarichnyi asked questions about the decompositions and projections
+of proper analytic linear subspaces \cite[Problems~1007 and~1008]{BanakhCautyZarichnyi2007}.
+For ranges of operators from Banach spaces into $\ell^2$, the required projections
+also follow from the theorem of Fonf, Lajara, Troyanski and Zanco on operator ranges
+\cite{FonfLajaraTroyanskiZanco2019}.
+
+\begin{proposition}[Proper projections of ranges {\cite[Proposition~5.5]{LupiniOperatorImages2026}}]\label{prop:cc-projections}
+\uses{def:cc-frechet-banach}
+Let $T\colon X\to\ell^2$ be an injective operator from a separable Banach space $X$
+with nonclosed range $N$. There are infinite-dimensional closed subspaces $H_1$ and
+$H_2$ with $\ell^2=H_1\oplus H_2$ orthogonally such that the orthogonal projections
+$P_i$ onto $H_i$ satisfy $P_iN\neq H_i$; if $N$ is dense, each $P_iN$ is dense and
+proper. If $T\colon X\to\mathbb R^{\mathbb N}$ is an operator from a Banach space,
+splitting the coordinates into two infinite sets gives two proper projected ranges in
+the corresponding copies of $\mathbb R^{\mathbb N}$.
+\end{proposition}
+
+\begin{proof}
+\uses{thm:closed-range, cor:open-mapping}
+Suppose first that $N$ is dense. Then $T^*\colon\ell^2\to X^*$ is injective, and it is
+not bounded below, by the closed range theorem (Theorem~\ref{thm:closed-range}). Its
+restriction to every finite-codimensional subspace fails to be bounded below as well:
+otherwise a sequence of unit vectors $u_n$ with $T^*u_n\to0$, decomposed along a
+finite-dimensional complement, would have a subsequence whose finite-dimensional
+components converge, and the lower bound on the other components would make it
+Cauchy; its limit would be a unit vector in $\ker T^*$. So we can choose recursively an
+orthonormal sequence $(e_n)$ with $\|T^*e_n\|<2^{-n}$. Let $H_2$ be the closed span of
+the $e_{2n}$ and $H_1=H_2^\perp$; both are infinite-dimensional, as $H_1$ contains the
+$e_{2n+1}$. If $P_iT$ were surjective onto $H_i$, its adjoint, the restriction of
+$T^*$ to $H_i$, would be bounded below (Theorem~\ref{thm:closed-range}), contrary to the
+choice of the $e_n$. The projected ranges are dense, as images of a dense set. For a
+general nonclosed $N$, apply this argument in the infinite-dimensional space
+$\overline N$, and add $\overline N^\perp$ to one of the two summands; both projected
+ranges remain proper by the same argument. For $\mathbb R^{\mathbb N}$, a continuous
+linear surjection from a Banach space would induce, by the open mapping theorem
+(Corollary~\ref{cor:open-mapping}), an isomorphism of a Banach quotient onto $\mathbb R^{\mathbb N}$, which
+is not normable; apply this to the two coordinate projections of $T$.
+\end{proof}
+
+\subsection{Coefficient spaces of Schauder bases}\label{sec:cc-schauder}
+
+In this subsection Banach spaces are real. For a sequence $(x_n)$ of nonzero vectors
+of a Banach space $X$, put
+\[
+ A_X=\operatorname{coef}(X,(x_n))=\Bigl\{a\in\mathbb R^{\mathbb N}:
+ \sum_na_nx_n\text{ converges in }X\Bigr\},
+\]
+as in Definition~\ref{def:cc-coefficient-space}. By the Cauchy criterion,
+\begin{equation}\label{eq:cc-schauder-cauchy}
+ A_X=\bigcap_{r\geq1}\bigcup_{N\in\mathbb N}\bigcap_{m>n\geq N}
+ \Bigl\{a:\Bigl\|\sum_{i=n+1}^ma_ix_i\Bigr\|\leq2^{-r}\Bigr\}
+ \in\boldsymbol\Pi^0_3(\mathbb R^{\mathbb N}).
+\end{equation}
+Ding asked two questions about these sets \cite[Question~6.3]{Ding2017}. The first is
+answered by Corollary~\ref{cor:cc-coefficient-spaces}, also for coefficient spaces of
+arbitrary sequences of nonzero vectors \cite[Proposition~5.6]{LupiniOperatorImages2026}.
+The second asks whether, for a Schauder basis, $\boldsymbol\Pi^0_3$-completeness of $A_X$
+implies that the equivalence relation $E_{c_0}$ of Definition~\ref{def:ellp} is Borel
+reducible to the coset relation of $A_X$; Theorem~\ref{thm:cc-ding-ii} answers it
+negatively.
+
+\begin{remark}[Coefficient images of filter bases {\cite[Remark~5.7]{LupiniOperatorImages2026}}]\label{rem:cc-filter-coefficient-images}
+\uses{def:cc-frechet-banach, thm:bdp-restrictions}
+Let $X$ be a separable Banach space, $\mathcal F$ a proper filter on $\mathbb N$
+containing the cofinite sets, and $(e_n,e_n^\sharp)$ a filter basis system with
+$e_n^\sharp\in X^*$: every $x\in X$ is the limit along $\mathcal F$ of
+$\sum_{n\leq m}e_n^\sharp(x)e_n$, and the coefficients are unique. The coefficient map
+$x\mapsto(e_n^\sharp(x))_n$ from $X$ to $\mathbb R^{\mathbb N}$ is continuous and
+injective, so its range $A$ is a Banach subspace of $\mathbb R^{\mathbb N}$, and the
+results of this section apply to it; for instance, if $A$ is $\boldsymbol\Delta^0_3$ in
+$\mathbb R^{\mathbb N}$, then $A\in\mathrm D(\boldsymbol\Pi^0_2)(\mathbb R^{\mathbb N})$, by
+Theorem~\ref{thm:bdp-restrictions}(3). Avil\'es, Rosendal, Taylor and Tradacete show
+that the coordinate functionals of a filter basis system are continuous if and only if
+it has a compatible Borel filter \cite[Theorem~1.18]{AvilesRosendalTaylorTradacete2026},
+and relate the complexity of the coefficient image to that of a compatible filter
+\cite[Remark~3.2]{AvilesRosendalTaylorTradacete2026}. The implication above concerns
+$A$ as a subset of $\mathbb R^{\mathbb N}$, not the complexity of $\mathcal F$.
+\end{remark}
+
+\begin{definition}[Schauder equivalence relations {\cite[Section~5.4]{LupiniOperatorImages2026}}]\label{def:cc-schauder-relations}
+\uses{def:schauder-basis, def:ellp, def:borel-reduction}
+For a Schauder basis $(x_n)$ of a Banach space $X$, the equivalence relation
+$E(X,(x_n))$ on $\mathbb R^{\mathbb N}$ is $a\mathrel{E(X,(x_n))}b$ if and only if
+$a-b\in A_X$ \cite{Ding2017}. For a Schauder decomposition $(X_n)_{n\in\mathbb N}$ of a
+separable Banach space $X$, with partial-sum projections $P_m$, the equivalence
+relation $E_{(X_n)}$ on the Polish space $\prod_nX_n$ is $a\mathrel{E_{(X_n)}}b$ if and
+only if $\sum_n(a_n-b_n)$ converges in $X$ \cite[Definition~2.2]{Ding2017}; a
+\emph{successive block sequence} of the decomposition consists of nonzero vectors
+$w_j\in\sum_{n\in I_j}X_n$ for successive finite intervals $I_j$ of $\mathbb N$. These
+are the \emph{Schauder equivalence relations}; two of them are \emph{compatible} if
+some Schauder equivalence relation is Borel reducible to both. For a Banach space $X$,
+let $c(X)$ be the space of norm convergent sequences in $X^{\mathbb N}$, and let
+$E_{\mathrm{conv}}(X)$ be the coset relation of $c(X)$ on $X^{\mathbb N}$
+\cite{DingZheng2025}.
+\end{definition}
+
+\begin{theorem}[Coefficient relations above $E_{c_0}$ {\cite[Theorem~5.8]{LupiniOperatorImages2026}}]\label{thm:cc-schauder-c0-criterion}
+\uses{def:cc-schauder-relations}
+Let $(x_n)$ be a Schauder basis of a Banach space $X$. Then
+$E_{c_0}\leq_BE(X,(x_n))$ if and only if $X$ contains a subspace isomorphic to $c_0$.
+In that case $(x_n)$ has a block basis equivalent to the unit vector basis of $c_0$.
+\end{theorem}
+
+\begin{proof}
+\uses{def:borel-reduction}
+Let $P_m$ be the basis projections and $B=\sup_m\|P_m\|$, so that every interval
+projection has norm at most $2B$. If $(z_k)$ is a sequence of successive finite blocks
+of $(x_n)$, then $\sum_kz_k$ converges if and only if the full series of its
+coefficients converges: one direction follows by taking partial sums at the ends of
+the blocks; for the other, the convergence of $\sum_kz_k$ gives $\|z_k\|\to0$, and every
+partial sum within the $k$th block has norm at most $2B\|z_k\|$.
+
+Suppose that $E_{c_0}\leq_BE(X,(x_n))$, and restrict a reduction to the product of the
+finite dyadic grids $F_n=\{j2^{-n}:0\leq j\leq2^n\}$. The restricted relation contains
+eventual equality, so \cite[Lemma~4.2]{Ding2017} gives an infinite subsequence
+$(n_k)$ and an additive reduction on $\prod_kF_{n_k}$; the coordinates fixed off the
+subsequence cancel in differences. With the observation above, this gives successive
+finite intervals $I_k$ of coordinates and maps
+$h_k\colon F_{n_k}\to\operatorname{span}\{x_i:i\in I_k\}$ such that
+\begin{equation}\label{eq:cc-schauder-additive-blocks}
+ |a_k-b_k|\to0
+ \quad\Longleftrightarrow\quad
+ \sum_k\bigl(h_k(a_k)-h_k(b_k)\bigr)\text{ converges in }X.
+\end{equation}
+For $s,t\in F_{n_k}$ put $v_k(s,t)=h_k(s)-h_k(t)$. We claim that there are $\delta>0$
+and $k_0$ such that
+\begin{equation}\label{eq:cc-schauder-small-increments}
+ \Bigl\|\sum_{k\in F}v_k(s_k,t_k)\Bigr\|\leq1
+\end{equation}
+for every finite set $F$ of integers $k\geq k_0$ and all $s_k,t_k\in F_{n_k}$ with
+$|s_k-t_k|\leq\delta$. Otherwise there are nonempty finite sets $F_j$, $j\geq1$, with
+$\max F_j<\min F_{j+1}$, and pairs with $|s_k-t_k|\leq2^{-j}$ for $k\in F_j$ and
+$\|\sum_{k\in F_j}v_k(s_k,t_k)\|>1$. Setting both source sequences equal to $0$ off
+$\bigcup_jF_j$, their difference tends to $0$, so the series in
+\eqref{eq:cc-schauder-additive-blocks} converges; but its sums over the intervals
+$[\min F_j,\max F_j]$ have norm greater than one, as the other blocks in these
+intervals vanish, contrary to the Cauchy criterion.
+
+Choose a dyadic partition $0=t_0<t_1<\dots<t_M=1$ of mesh at most $\delta$; after
+discarding finitely many indices, its points belong to every $F_{n_k}$. For each $j$,
+\eqref{eq:cc-schauder-small-increments} bounds the finite signed sums of the vectors
+$v_k(t_j,t_{j-1})$, as exchanging the two entries changes the sign, and convexity gives
+the same bound for coefficients in $[-1,1]$. Since
+$z_k=v_k(1,0)=\sum_{j=1}^Mv_k(t_j,t_{j-1})$,
+\begin{equation}\label{eq:cc-schauder-upper-c0}
+ \Bigl\|\sum_ka_kz_k\Bigr\|\leq M\sup_k|a_k|
+ \qquad(a\text{ finitely supported}),
+\end{equation}
+while $\sum_kz_k$ diverges, by \eqref{eq:cc-schauder-additive-blocks} applied to the
+constant sequences $1$ and $0$. So there are $\varepsilon>0$ and successive finite
+intervals $J_j$ of indices with $w_j=\sum_{k\in J_j}z_k$ of norm at least
+$\varepsilon$. These are nonzero successive blocks of $(x_n)$, and
+\eqref{eq:cc-schauder-upper-c0} and the interval projections give
+\begin{equation}\label{eq:cc-schauder-c0-estimates}
+ \frac{\varepsilon}{2B}\sup_j|a_j|
+ \leq\Bigl\|\sum_ja_jw_j\Bigr\|
+ \leq M\sup_j|a_j|
+ \qquad(a\text{ finitely supported}).
+\end{equation}
+Thus $(w_j)$ is equivalent to the unit vector basis of $c_0$.
+
+Conversely, let $U\colon c_0\to X$ be an isomorphism onto its range. The vectors $Ue_n$
+are weakly null. Choose positive numbers $\varepsilon_j$ with
+$\sum_j\varepsilon_j<1/(2\|U^{-1}\|)$, the inverse being taken on $U(c_0)$, and
+choose successively a subsequence $(Ue_{n_j})$ and finite blocks $w_j$ of $(x_n)$ with
+$\|Ue_{n_j}-w_j\|<\varepsilon_j$: each fixed initial projection of $Ue_n$ tends to $0$,
+and the tails of the expansion of each selected vector tend to $0$. By the summable
+error bound, $(w_j)$ is equivalent to the unit vector basis of $c_0$. Write
+$w_j=\sum_{i\in I_j}b_ix_i$, and define the continuous linear map
+$\theta\colon\mathbb R^{\mathbb N}\to\mathbb R^{\mathbb N}$ by $\theta(a)_i=a_jb_i$ for
+$i\in I_j$ and $\theta(a)_i=0$ off $\bigcup_jI_j$. The equivalence of $(w_j)$ with the
+$c_0$ basis and the observation at the start give $a-b\in c_0$ if and only if
+$\theta(a)-\theta(b)\in A_X$, so $\theta$ is a reduction. This implication is also a
+case of \cite[Theorem~1.1]{Ma2017}.
+\end{proof}
+
+\begin{corollary}[Schauder decompositions {\cite[Corollary~5.9]{LupiniOperatorImages2026}}]\label{cor:cc-decomposition-c0}
+\uses{def:cc-schauder-relations}
+For a Schauder decomposition $(X_n)$ of a separable Banach space $X$, the following are
+equivalent:
+\begin{enumerate}
+\item[(i)] $E_{c_0}\leq_BE_{(X_n)}$;
+\item[(ii)] $(X_n)$ has a successive block sequence equivalent to the unit vector basis
+      of $c_0$.
+\end{enumerate}
+If every $X_n$ is finite-dimensional, they are also equivalent to $X$ containing a
+subspace isomorphic to $c_0$. A reduction, when it exists, can be chosen continuous and
+linear.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:cc-schauder-c0-criterion}
+With $B=\sup_m\|P_m\|$, the interval projections have norm at most $2B$, so convergence
+at the ends of successive blocks is equivalent to convergence of the series of the
+decomposition, as in the proof of Theorem~\ref{thm:cc-schauder-c0-criterion}.
+\cite[Lemma~4.2]{Ding2017} applies to Schauder decompositions, so a reduction of
+$E_{c_0}$ gives maps $h_k\colon F_{n_k}\to\sum_{i\in I_k}X_i$ with
+\eqref{eq:cc-schauder-additive-blocks}. The proofs of
+\eqref{eq:cc-schauder-small-increments} and \eqref{eq:cc-schauder-upper-c0} use only
+this equivalence and the linearity of $X$, and grouping the divergent increments gives
+vectors $w_j$ with the estimates \eqref{eq:cc-schauder-c0-estimates}, the lower one
+by the interval projections of the decomposition. Conversely, write a
+$c_0$-equivalent successive block sequence as $w_j=\sum_{i\in I_j}w_{j,i}$ with
+$w_{j,i}\in X_i$; the continuous linear map
+$\theta\colon\mathbb R^{\mathbb N}\to\prod_iX_i$, with $\theta(a)_i=a_jw_{j,i}$ for
+$i\in I_j$ and $0$ off $\bigcup_jI_j$, is a reduction, since $\sum_i\theta(a)_i$
+converges if and only if $a\in c_0$. If the $X_n$ are finite-dimensional and
+$U\colon c_0\to X$ is an isomorphism onto its range, then $\|P_mUe_j\|\to0$ for each
+$m$, as $P_m$ has finite rank and $(Ue_j)$ is weakly null; choosing a subsequence and
+ends of blocks successively gives blocks $w_j$ with
+$\sum_j\|Ue_{n_j}-w_j\|<1/(2\|U^{-1}\|)$, which are equivalent to the $c_0$ basis.
+The converse holds since $c_0$ is spanned by such a block sequence.
+\end{proof}
+
+The hypothesis of finite dimension cannot be dropped. For $X=c_0\oplus\ell^2$, with
+$X_0=c_0$ followed by the one-dimensional coordinate spaces of $\ell^2$, the relation
+$E_{(X_n)}$ ignores the coordinate in $X_0$ and is bireducible with the coset relation
+of $\ell^2$ on $\mathbb R^{\mathbb N}$; all blocks but the first lie in $\ell^2$, so none
+is equivalent to the $c_0$ basis, and $E_{c_0}\not\leq_BE_{(X_n)}$, although $X$
+contains $c_0$.
+
+\begin{corollary}[Compatibility with $E_{c_0}$ {\cite[Corollary~5.10]{LupiniOperatorImages2026}}]\label{cor:cc-schauder-c0-compatible}
+\uses{def:cc-schauder-relations}
+Let $(x_n)$ be a Schauder basis of a Banach space $X$. Then $E(X,(x_n))$ is compatible
+with $E_{c_0}$ if and only if $X$ contains a subspace isomorphic to $c_0$. In particular,
+if $X$ is hereditarily indecomposable, that is, no infinite-dimensional closed subspace
+of $X$ is the direct sum of two infinite-dimensional closed subspaces, then
+$E(X,(x_n))$ is not compatible with $E_{c_0}$.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:cc-schauder-c0-criterion}
+By \cite[Theorem~1.3]{Ma2017}, $E_{c_0}$ is minimal among the Schauder equivalence
+relations: a Schauder relation Borel reducible to $E_{c_0}$ is bireducible with it. So
+$E(X,(x_n))$ and $E_{c_0}$ have a common Schauder lower bound exactly when
+$E_{c_0}\leq_BE(X,(x_n))$, and Theorem~\ref{thm:cc-schauder-c0-criterion} applies. A
+hereditarily indecomposable space contains no copy of $c_0$, which is the direct sum
+of its subspaces of even and of odd coordinates.
+\end{proof}
+
+This answers negatively the case of \cite[Question~6.5]{Ding2017} in which the
+unconditional basis is the unit vector basis of $c_0$; it does not decide the
+compatibility of an arbitrary unconditional basis with a basis of a hereditarily
+indecomposable space.
+
+\begin{corollary}[Strictly below the convergence relation {\cite[Corollary~5.11]{LupiniOperatorImages2026}}]\label{cor:cc-schauder-convergence-strict}
+\uses{def:cc-schauder-relations}
+Let $X\neq\{0\}$ be a Banach space with no subspace isomorphic to $c_0$. For every
+Schauder basis $(x_n)$ of $X$, $E(X,(x_n))<_BE_{\mathrm{conv}}(X)$, and the same holds for
+$E_{(X_n)}$, for every Schauder decomposition $(X_n)$ of $X$.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:cc-schauder-c0-criterion, cor:cc-decomposition-c0}
+The map sending a coefficient sequence to its sequence of partial sums
+$(\sum_{n\leq m}a_nx_n)_m$ is a continuous reduction of $E(X,(x_n))$ to
+$E_{\mathrm{conv}}(X)$. For $x\neq0$, the continuous map
+$(a_n)\mapsto(a_0x,0,a_1x,0,\dots)$ reduces $E_{c_0}$ to $E_{\mathrm{conv}}(X)$: the
+difference of two such interleaved sequences converges exactly when its nonzero terms
+tend to $0$. A reduction in the other direction would give
+$E_{c_0}\leq_BE(X,(x_n))$, contrary to Theorem~\ref{thm:cc-schauder-c0-criterion}. For
+a decomposition, use its partial sums and Corollary~\ref{cor:cc-decomposition-c0}.
+\end{proof}
+
+\begin{proposition}[The parameters with block witnesses are analytic {\cite[Proposition~5.12]{LupiniOperatorImages2026}}]\label{prop:cc-analytic-c0-basis-parameters}
+\uses{def:cc-schauder-relations, def:analytic}
+Consider the normalised basic sequences $(x_n)$ in $C[0,1]$ as a standard Borel subset
+of $C[0,1]^{\mathbb N}$. The set of those $(x_n)$ with
+$E_{c_0}\leq_BE(\overline{\operatorname{span}}\{x_n\},(x_n))$ is analytic.
+\end{proposition}
+
+\begin{proof}
+\uses{thm:cc-schauder-c0-criterion}
+By Theorem~\ref{thm:cc-schauder-c0-criterion}, the condition holds if and only if there
+are successive blocks of $(x_n)$ equivalent to the unit vector basis of $c_0$; by a
+summable perturbation, their coefficients may be taken rational. Such sequences of
+blocks form a standard Borel space of codes. For a fixed code, being successive and
+satisfying, for some integer $C\geq1$,
+\[
+ C^{-1}\max_{j\leq m}|a_j|\leq\Bigl\|\sum_{j\leq m}a_jw_j\Bigr\|\leq C\max_{j\leq m}|a_j|
+ \qquad(m\in\mathbb N,\ a_0,\dots,a_m\in\mathbb Q)
+\]
+is a Borel condition on the basic sequence and the code, and by continuity it extends to
+real coefficients. Projecting along the codes and $C$ gives an analytic set.
+\end{proof}
+
+\begin{definition}[Point of continuity property {\cite[Section~5.4]{LupiniOperatorImages2026}}]\label{def:cc-pcp}
+\uses{def:weak-topology}
+A Banach space has the \emph{point of continuity property} if every nonempty bounded
+weakly closed subset $C$ has a point at which the identity map of $C$ from the weak
+topology to the norm topology is continuous.
+\end{definition}
+
+\begin{lemma}[Completeness from the failure of the point of continuity property {\cite[Lemma~5.13]{LupiniOperatorImages2026}}]\label{lem:cc-schauder-pcp}
+\uses{def:cc-pcp, def:shrinking-basis, def:complete-set}
+Let $(x_n)$ be a shrinking Schauder basis of a Banach space $X$ that fails the point of
+continuity property. Then $\operatorname{coef}(X,(x_n))$ is $\boldsymbol\Pi^0_3$-complete.
+\end{lemma}
+
+\begin{proof}
+\uses{def:complete-set}
+As the basis is shrinking, $X^*$ is the closed span of the coordinate functionals $x_n^*$.
+Give $B_{X^{**}}$ the weak-star topology and identify $X$ with its image in $X^{**}$. The
+map $\widetilde C\colon B_{X^{**}}\to\mathbb R^{\mathbb N}$,
+$\widetilde C(z)=(z(x_n^*))_n$, is continuous, and
+\begin{equation}\label{eq:cc-schauder-bidual-test}
+ \widetilde C^{-1}\bigl(\operatorname{coef}(X,(x_n))\bigr)=B_X:
+\end{equation}
+if the coefficient sequence of $z$ belongs to the coefficient space, there is $x\in X$
+with the same values on all $x_n^*$, whose span is dense in $X^*$, so $z=x$. Let $P$ be
+a $\boldsymbol\Pi^0_3$-complete subset of the Cantor space $K$. By
+\cite[Theorem~1.27(3)]{Banakh2000WeakBalls}, as $X$ fails the point of continuity
+property, there is a continuous embedding $f\colon K\to B_{X^{**}}$ with
+$f^{-1}(B_X)=P$, and by \eqref{eq:cc-schauder-bidual-test}, $\widetilde C\circ f$ reduces $P$
+to the coefficient space, which is $\boldsymbol\Pi^0_3$ by \eqref{eq:cc-schauder-cauchy}.
+\end{proof}
+
+\begin{definition}[The James tree space $JT_\infty$ and its predual {\cite[Section~5.4]{LupiniOperatorImages2026}}]\label{def:cc-jt-infty}
+Let $T=\mathbb N^{<\mathbb N}$, ordered by extension $\preceq$, with the empty sequence
+as root; a \emph{segment} is an interval of a branch of $T$. For finitely supported
+$x\colon T\to\mathbb R$ put
+\begin{equation}\label{eq:cc-jt-infty-norm}
+ \|x\|_{JT_\infty}=\sup\Bigl\{\Bigl(\sum_{j=1}^m\Bigl|\sum_{t\in S_j}x(t)\Bigr|^2\Bigr)^{1/2}:
+ S_1,\dots,S_m\text{ pairwise disjoint finite segments}\Bigr\}.
+\end{equation}
+Let $Z=JT_\infty$ be the completion, $(e_t)_{t\in T}$ its unit vectors, and
+$B_\infty$ the closed span of the coordinate functionals $e_t^*$ in $Z^*$. This is the
+space of \cite{GhoussoubMaurey1985,GhoussoubMaureySchachermayer1987}; see also
+\cite[Section~2.II]{Banakh2000WeakBalls}.
+\end{definition}
+
+\begin{lemma}[The predual of the James tree space {\cite[Lemma~5.14]{LupiniOperatorImages2026}}]\label{lem:cc-jt-infty-predual}
+\uses{def:cc-jt-infty, def:cc-pcp, def:shrinking-basis}
+The coordinate functionals $(e_t^*)$, suitably enumerated, form a normalised shrinking
+Schauder basis of $B_\infty$. The dual of $B_\infty$ is $JT_\infty$, and $B_\infty$
+contains no subspace isomorphic to $c_0$ and fails the point of continuity property.
+\end{lemma}
+
+\begin{proof}
+\uses{thm:open-mapping}
+Code $n\in\mathbb N$ by the binary word $1^n0$ and a finite sequence by the concatenation
+of the codes of its terms; this preserves and reflects the order of extension. Extend
+functions by zero off the coded nodes of the binary tree. The intersection of a binary
+segment with the coded nodes is empty or the image of a segment of $T$, and the binary
+hulls of disjoint segments of $T$ are disjoint: if two hulls meet, their first nodes are
+comparable, and the later one lies in the earlier segment. So the norms
+\eqref{eq:cc-jt-infty-norm} give an isometric embedding of $JT_\infty$ into the binary
+James tree space $JT$. The unit vector basis of $JT$ is normalised, monotone and
+boundedly complete, and $JT$ contains no copy of $\ell^1$
+\cite[Section~3.1 and Theorem~3.7]{ArgyrosGonzalezMotakis2026}. Enumerating $T$ in the
+order induced by the code, the basis $(e_t)$ of $Z$ is a subsequence of that basis, so it
+is normalised, monotone and boundedly complete, and $\ell^1$ does not embed into $Z$.
+
+Let $Y=B_\infty$ and let $P_n$ be the basis projections of $Z$. The restrictions of the
+$P_n^*$ to $Y$ converge pointwise to the identity, so $(e_t^*)$ is a basis of $Y$. The
+subspace $Y$ norms $Z$: a norm-one functional norming $P_nz$, composed with $P_n$, lies
+in $B_Y$ and takes the value $\|P_nz\|$ at $z$. So evaluation embeds $Z$ isometrically
+into $Y^*$. If $F\in Y^*$ and $a_n=F(e_n^*)$, then
+$f(\sum_{i\leq n}a_ie_i)=F(P_n^*f)$ for $f\in B_{Z^*}$, so these partial sums are bounded
+by $\|F\|$; by bounded completeness $z=\sum_ia_ie_i\in Z$, and evaluation at $z$ agrees
+with $F$ on the dense span of the $e_i^*$. Thus $Y^*=Z$, the coordinate functionals of
+$(e_n^*)$ are the $e_n$, and $(e_n^*)$ is shrinking. If $c_0$ embedded into $Y$,
+restriction would give a bounded surjection $Q\colon Z\to\ell^1$; by the open mapping
+theorem (Theorem~\ref{thm:open-mapping}) there is a bounded sequence $(z_n)$ with
+$Qz_n=e_n$, and $a\mapsto\sum_na_nz_n$ would embed $\ell^1$ into $Z$.
+
+Finally, for $t\in T$ put $s_t=\sum_{u\preceq t}e_u^*$ and $S=\{s_t:t\in T\}$. These are
+norm-one segment functionals, at mutual distance at least one, as one sees on a unit
+vector where their chains differ. For the children $t^\frown n$ of a node $t$,
+$s_{t^\frown n}=s_t+e_{t^\frown n}^*\to s_t$ weakly, since for $x\in Y^*=Z$ the
+coefficients $x(t^\frown n)$ tend to $0$, the norm \eqref{eq:cc-jt-infty-norm} dominating
+the norm of $\ell^2(T)$. So $S$ has no weakly isolated points. It is weakly closed: its
+closure in the coordinatewise topology consists of the indicators of finite initial
+chains and of infinite branches, and an element of $Y$, a norm limit of finitely
+supported functionals, has coordinates in $c_0(T)$, so no branch indicator lies in $Y$.
+The bounded weakly closed set $S$ is norm discrete without weakly isolated points, so it
+has no point of continuity from the weak to the norm topology.
+\end{proof}
+
+\begin{theorem}[Ding's second question {\cite[Theorem~5.15]{LupiniOperatorImages2026}}]\label{thm:cc-ding-ii}
+\uses{def:cc-jt-infty, def:cc-schauder-relations, lem:cc-jt-infty-predual, def:complete-set}
+Let $(y_n)$ be the shrinking basis of $B_\infty$ of Lemma~\ref{lem:cc-jt-infty-predual}.
+Then $\operatorname{coef}(B_\infty,(y_n))$ is $\boldsymbol\Pi^0_3$-complete, and
+$E_{c_0}\not\leq_BE(B_\infty,(y_n))$. Consequently, Ding's Question~6.3(II)
+\cite{Ding2017} has a negative answer.
+\end{theorem}
+
+\begin{proof}
+\uses{lem:cc-jt-infty-predual, lem:cc-schauder-pcp, thm:cc-schauder-c0-criterion}
+Lemmas~\ref{lem:cc-jt-infty-predual} and~\ref{lem:cc-schauder-pcp} give the
+completeness. As $B_\infty$ contains no copy of $c_0$,
+Theorem~\ref{thm:cc-schauder-c0-criterion} gives the nonreducibility.
+\end{proof}
+
+Thus the $\boldsymbol\Pi^0_3$-completeness of a coefficient space does not decide whether
+$E_{c_0}$ is Borel reducible to its coset relation. The next proposition restricts the
+possible examples.
+
+\begin{proposition}[Separable bounded partial sums {\cite[Proposition~5.16]{LupiniOperatorImages2026}}]\label{prop:cc-schauder-separable-envelope}
+\uses{def:schauder-basis, def:cc-complexity-class}
+For a Schauder basis $(x_n)$ of a Banach space $X$, let
+\[
+ \widehat A_X=\Bigl\{a\in\mathbb R^{\mathbb N}:\|a\|_{\mathrm{ps}}=
+ \sup_m\Bigl\|\sum_{n\leq m}a_nx_n\Bigr\|<\infty\Bigr\}.
+\]
+If $\widehat A_X$ is separable for the norm $\|\cdot\|_{\mathrm{ps}}$, then
+$A_X\in\mathrm D(\boldsymbol\Pi^0_2)(\mathbb R^{\mathbb N})$. This holds for every Schauder
+basis of a Banach space with separable bidual.
+\end{proposition}
+
+\begin{proof}
+\uses{thm:hahn-banach}
+The space $\widehat A_X$ is a Banach space, and $A_X$ is a closed subspace of it by the
+Cauchy criterion. The closed balls of $\widehat A_X$ are closed in
+$\mathbb R^{\mathbb N}$, being defined by conditions on finite partial sums, so
+$\widehat A_X\in\boldsymbol\Sigma^0_2(\mathbb R^{\mathbb N})$. If $\widehat A_X$ is
+separable, the open set $\widehat A_X\setminus A_X$ is a countable union of closed balls
+contained in it, hence is in $\boldsymbol\Sigma^0_2(\mathbb R^{\mathbb N})$ too, and
+$A_X=\widehat A_X\setminus(\widehat A_X\setminus A_X)$ is in
+$\mathrm D(\boldsymbol\Pi^0_2)(\mathbb R^{\mathbb N})$. For the last assertion, let $W$ be the
+closed span of the $x_n^*$ in $X^*$. A bounded sequence of partial sums defines a
+functional on $W$ by taking limits, which exist by approximation with finite
+combinations of the $x_n^*$; conversely, for $F\in W^*$ and $a_n=F(x_n^*)$, the identity
+$f(\sum_{i\leq n}a_ix_i)=F(P_n^*f)$ for $f\in X^*$ gives
+$\|a\|_{\mathrm{ps}}\leq(\sup_n\|P_n\|)\|F\|$. So $\widehat A_X\cong W^*$. Restriction maps
+$X^{**}$ onto $W^*$ by the Hahn--Banach theorem, so if $X^{**}$ is separable, so is
+$\widehat A_X$.
+\end{proof}
+
+In particular, no Schauder basis of James space has a $\boldsymbol\Pi^0_3$-complete
+coefficient space, while for the basis of Theorem~\ref{thm:cc-ding-ii} the space
+$\widehat A_{B_\infty}$ is not separable.
+
+\subsection{Adjoint ranges with prescribed derived sets}\label{sec:cc-adjoint-profiles}
+
+By Theorem~\ref{thm:cc-oi-saint-raymond}, the Borel class of the range of an injective
+operator $T\colon E\to F$ is read off the weak-star derived sets of the range
+$T^*(F^*)$ of its adjoint (Definition~\ref{def:wsd-derived-sets}). The results below
+realise prescribed derived sets by adjoint ranges of nuclear operators on a fixed
+domain into a prescribed target. Jim\'enez-Sevilla and Lajara proved a nuclear
+realisation theorem for real separable Banach spaces, with the simultaneous avoidance
+of given operator ranges \cite[Theorem~3.1]{JimenezSevillaLajara2023}; the elementary
+construction below gives its realisation part over $\mathbb R$ and $\mathbb C$. A linear
+subspace of $E^*$ is \emph{total} if it separates the points of $E$.
+
+\begin{lemma}[A separable subspace with the same derived sets {\cite[Lemma~7.18]{LupiniOperatorImages2026}}]\label{lem:cc-separable-dual-model}
+\uses{def:wsd-derived-sets}
+Let $E$ be a separable Banach space and $Z\subseteq E^*$ a norm-closed total linear
+subspace. There is a norm-closed separable total linear subspace $Z_0\subseteq Z$ with
+$(Z_0)_{(\gamma)}=Z_{(\gamma)}$ for every ordinal $\gamma\geq1$.
+\end{lemma}
+
+\begin{proof}
+For $m\geq1$ choose a countable weak-star dense subset $D_m$ of $Z\cap mB_{E^*}$, which
+exists as the weak-star topology of $mB_{E^*}$ is compact metrizable, and let $Z_0$ be
+the norm closure of the span of $\bigcup_mD_m$. Then $Z_0\subseteq Z$ is norm separable,
+and $\overline{Z\cap mB_{E^*}}^{\,w^*}=\overline{D_m}^{\,w^*}\subseteq
+\overline{Z_0\cap mB_{E^*}}^{\,w^*}$, so $Z_{(1)}\subseteq(Z_0)_{(1)}$; the reverse
+inclusion holds as $Z_0\subseteq Z$. Induction gives equality at later successors, and
+at limits the derived sets are unions of the equal earlier ones. As $Z$ is total and
+$Z\subseteq(Z_0)_{(1)}\subseteq\overline{Z_0}^{\,w^*}$, so is $Z_0$.
+\end{proof}
+
+\begin{proposition}[Nuclear realisation of derived sets {\cite[Proposition~7.19]{LupiniOperatorImages2026}}]\label{prop:cc-profile}
+\uses{def:wsd-derived-sets, def:toi-nuclear}
+Let $E$ and $F$ be infinite-dimensional separable Banach spaces over $\mathbb R$ or
+$\mathbb C$, $Z\subseteq E^*$ a norm-closed separable total linear subspace, and
+$\varepsilon_n\downarrow0$ positive numbers. There is an injective operator
+$T\colon E\to F$ with dense range, $r$-nuclear for every $0<r\leq1$, with
+$a_n(T)\leq\varepsilon_n$ for every $n$, such that
+\[
+ T^*(F^*)\subseteq Z,\qquad\overline{T^*(F^*)}=Z,\qquad
+ (T^*(F^*))_{(\gamma)}=Z_{(\gamma)}\quad(0<\gamma<\omega_1).
+\]
+If $F=E$, one can also require $T^*(Z)\subseteq Z$ and $\overline{T^*(Z)}=Z$.
+\end{proposition}
+
+\begin{proof}
+Choose a biorthogonal system $(x_n,z_n)_{n\geq1}$ in $E\times Z$ with dense spans in $E$
+and in $Z$, by running alternately through dense sequences of $E$ and $Z$: given finitely
+many pairs, a vector outside the span of their vectors has a nonzero residual after
+subtracting its biorthogonal projection, totality gives a functional of $Z$ that detects
+it, and subtracting the projection of that functional onto the existing ones and
+normalising adds a pair; dually, a functional outside the span of the existing ones has
+a nonzero residual vanishing on their vectors, which is nonzero on the common kernel of
+the existing functionals, and a vector of that kernel adds a pair. Choose a biorthogonal
+system $(y_n,y_n^*)$ in $F\times F^*$ with dense span of the $y_n$, and positive numbers
+$a_n$ with $a_n\|y_n\|\|z_n\|\leq2^{-n}\min\{2^{-n^2},\varepsilon_n\}$, and put
+$Tx=\sum_na_nz_n(x)y_n$. The $r$th powers of these bounds are summable for every
+$r>0$, and the truncation of the series before its $n$th term has rank less than $n$ and
+error at most $\sum_{k\geq n}2^{-k}\varepsilon_k\leq\varepsilon_n$. As $Tx_n=a_ny_n$ and
+$T^*y_n^*=a_nz_n$, $T$ has dense range, $M=T^*(F^*)$ is contained in $Z$, since
+$T^*f=\sum_na_nf(y_n)z_n$, and is dense in $Z$. If $Tx=0$, every functional of $M$, hence
+of $Z$, vanishes at $x$, so $x=0$. For $F=E$ take $y_n=x_n$ and $y_n^*=z_n$; then
+$T^*z_n=a_nz_n$. Finally, a bounded weak-star convergent sequence in $Z$ is approximated
+termwise in norm by a bounded sequence of $M$ with errors tending to $0$, so
+$M_{(1)}=Z_{(1)}$, and induction gives equality at every positive stage.
+\end{proof}
+
+A linear subspace $M\subseteq E^*$ is \emph{nowhere norming} if there are no
+infinite-dimensional subspace $L\subseteq E$ and $c>0$ with
+$\sup\{|f(x)|:f\in M,\ \|f\|\leq1\}\geq c\|x\|$ for all $x\in L$
+\cite[Section~7.2]{LupiniOperatorImages2026}.
+
+\begin{corollary}[Nuclear realisations with nowhere norming derived sets {\cite[Corollary~7.20]{LupiniOperatorImages2026}}]\label{cor:cc-nowhere-norming-realization}
+\uses{def:wsd-derived-sets, def:toi-nuclear}
+Let $E$ be a separable real Banach space admitting a surjective strictly singular
+operator onto a nonquasireflexive Banach space. For every countable ordinal $\alpha$,
+every infinite-dimensional separable real Banach space $F$ and every positive
+$\varepsilon_n\downarrow0$, there is an injective operator $T\colon E\to F$ with dense
+range, $r$-nuclear for every $0<r\leq1$, with $a_n(T)\leq\varepsilon_n$, such that
+$(T^*F^*)_{(\alpha+1)}=E^*$ and $(T^*F^*)_{(\beta)}$ is nowhere norming for
+$0<\beta<\alpha$.
+\end{corollary}
+
+\begin{proof}
+\uses{lem:cc-separable-dual-model, prop:cc-profile}
+By the main theorem of \cite{Ostrovskii1993}, there is a linear subspace
+$M\subseteq E^*$ with $M_{(\alpha+1)}=E^*$ and $M_{(\beta)}$ nowhere norming for
+$\beta<\alpha$; it is total, since a vector annihilated by $M$ is annihilated by its
+derived sets. Its norm closure $Z$ has the same positive derived sets, by termwise
+approximation of bounded weak-star convergent sequences. Lemma~\ref{lem:cc-separable-dual-model}
+gives a separable norm-closed total $Z_0\subseteq Z$ with the same positive derived
+sets, and Proposition~\ref{prop:cc-profile} applied to $Z_0$ and $F$ gives $T$.
+\end{proof}
+
+\begin{corollary}[Powers and holomorphic functions of a realisation {\cite[Corollary~7.21]{LupiniOperatorImages2026}}]\label{cor:cc-powers-profile}
+\uses{prop:cc-profile}
+In Proposition~\ref{prop:cc-profile} with $F=E$, choose the coefficients $a_n$ strictly
+decreasing to $0$. Then each power $T^k$, $k\geq1$, is injective with dense range, and
+$\overline{(T^k)^*(E^*)}=Z$ and $((T^k)^*(E^*))_{(\gamma)}=Z_{(\gamma)}$ for
+$0<\gamma<\omega_1$; so all these powers have ranges of the same Solecki rank, and
+inverses of the same least Borel class. Over $\mathbb C$ the same holds for $f(T)$
+whenever $f$ is holomorphic on a neighbourhood of the spectrum of $T$, $f(0)=0$ and
+$f(a_n)\neq0$ for every $n$. These operators are $r$-nuclear for every $0<r\leq1$.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:cc-oi-saint-raymond, cor:cc-oi-solecki-models}
+In the proof of Proposition~\ref{prop:cc-profile}, $Tx_n=a_nx_n$ and $T^*z_n=a_nz_n$, so
+the range of $(T^k)^*$ lies in $Z$ and contains every $z_n$, and $T^k$ is injective with
+dense range; density in $Z$ gives the derived sets as in that proposition. Over
+$\mathbb C$, the spectrum of $T$ is $\{0\}\cup\{a_n:n\geq1\}$: a nonzero spectral value of
+the compact operator $T$ is an eigenvalue, and if $Tx=bx$ with $x\neq0$, totality gives
+$z_n(x)\neq0$ for some $n$, whence $b=a_n$; the eigenvectors give the converse, and $0$ is
+in the spectrum as $E$ is infinite-dimensional. Writing $f(t)=tg(t)$, the holomorphic
+functional calculus gives $f(T)=Tg(T)$, $f(T)x_n=f(a_n)x_n$ and
+$f(T)^*z_n=f(a_n)z_n$, and the same argument applies. The equality of the Solecki ranks
+and of the inverse classes follows from Theorem~\ref{thm:cc-oi-saint-raymond} and
+Corollary~\ref{cor:cc-oi-solecki-models}; composing an $r$-nuclear operator with a
+bounded one preserves $r$-nuclearity.
+\end{proof}
+
+For real spaces the functional calculus applies to the functions holomorphic on a
+conjugation-invariant neighbourhood of the spectrum of the complexification with
+$f(\bar z)=\overline{f(z)}$. These corollaries preserve the ranks and the inverse classes;
+they do not assert that the ranges have the same complexity class.
+
+\begin{corollary}[Simultaneous avoidance of the range and of the adjoint range {\cite[Corollary~7.22]{LupiniOperatorImages2026}}]\label{cor:cc-simultaneous-avoidance}
+Let $E$ be an infinite-dimensional separable real Banach space and $T\colon E\to E$ an
+operator with proper dense range. There is a closed infinite-dimensional subspace
+$W\subseteq E$ with $W\cap T(E)=\{0\}$, $W^\perp\cap T^*(E^*)=\{0\}$ and
+$\overline{T(W)}=E$.
+\end{corollary}
+
+\begin{proof}
+\cite[Corollary~4.11 and its proof]{JimenezSevillaLajaraRuizRisueno2026b}, applied to
+the range $T(E)$, gives a closed subspace $W$ with $W\cap T(E)=\{0\}$ and $T(W)$ dense in
+$E$. Then $W$ is infinite-dimensional, and if $T^*f$ vanishes on $W$, then $f$ vanishes on
+the dense subspace $T(W)$, so $f=0$.
+\end{proof}
+
+\begin{corollary}[Inverse classes on fixed domains {\cite[Corollary~7.23]{LupiniOperatorImages2026}}]\label{cor:cc-nuclear-successor-ranks}
+\uses{def:toi-nuclear, def:cc-solecki-subgroups}
+Let $E$ and $F$ be infinite-dimensional separable Banach spaces over $\mathbb R$ or
+$\mathbb C$. The Solecki ranks of the ranges $T(E)$ in $F$ of the injective nuclear
+operators $T\colon E\to F$ with dense range, equivalently the least Borel classes of
+the inverses $T^{-1}\colon T(E)\to E$, are exactly $1$ if $E$ is quasireflexive, and
+exactly the countable ordinals $\alpha+1$ if $E$ is not. For the rank $\alpha+1$, the range
+$N=T(E)$ satisfies
+$N\in\boldsymbol\Pi^0_{1+\alpha+2}(F)\setminus\boldsymbol\Pi^0_{1+\alpha+1}(F)$. In
+particular, every countable successor rank is realised on the single domain $c_0$, in
+every such $F$.
+\end{corollary}
+
+\begin{proof}
+\uses{lem:cc-separable-dual-model, prop:cc-profile, thm:cc-oi-saint-raymond, cor:cc-oi-solecki-models, def:wsd-derived-sets}
+Let $E$ be nonquasireflexive and $\alpha\geq1$. The theorem on total subspaces
+\cite[Theorem~2.3]{Ostrovskii2001}, which goes back to \cite{Ostrovskii1987}, gives a
+total linear subspace $A\subseteq E^*$ with $A_{(\alpha)}\neq E^*=A_{(\alpha+1)}$, over
+either field (see also \cite[Proposition~4.1]{GarciaKalendaMaestre2010}). Its norm
+closure has the same positive derived sets, by termwise approximation;
+Lemma~\ref{lem:cc-separable-dual-model} and Proposition~\ref{prop:cc-profile} give an
+injective nuclear operator $T\colon E\to F$ with dense range and
+$(T^*F^*)_{(\alpha)}\neq E^*=(T^*F^*)_{(\alpha+1)}$, and
+Theorem~\ref{thm:cc-oi-saint-raymond} with Corollary~\ref{cor:cc-oi-solecki-models}
+give the rank, the inverse class and the classes of the range. For rank $1$, on any
+$E$, apply Lemma~\ref{lem:cc-separable-dual-model} to $Z=E^*$ and
+Proposition~\ref{prop:cc-profile} to the resulting $Z_0$, with $(Z_0)_{(1)}=E^*$: the
+adjoint range $M$ satisfies $M_{(1)}=E^*$ and $M\neq E^*$, as the compact operator $T^*$
+cannot map onto the infinite-dimensional space $E^*$. Conversely, $M=T^*F^*$ is total for
+every injective $T$; a total subspace of the dual of a quasireflexive space has first
+derived set equal to the dual \cite[Theorem~2.3(2)]{Ostrovskii2001}, the order of a total
+subspace of the dual of a separable Banach space is never a nonzero limit ordinal
+\cite[Remark~2.4(b)]{Ostrovskii2001}, and order $0$ is excluded by the compactness of
+$T^*$. With Theorem~\ref{thm:cc-oi-saint-raymond}, these facts give the list.
+\end{proof}
+
+\begin{corollary}[Proper norm-dense limit stages on fixed domains {\cite[Corollary~7.24]{LupiniOperatorImages2026}}]\label{cor:cc-nuclear-c0-limit}
+\uses{def:toi-nuclear, def:wsd-derived-sets, def:cc-solecki-subgroups}
+Let $E$ be a separable Banach space containing a closed nonquasireflexive subspace with
+separable dual, or a closed subspace isomorphic to $(\bigoplus_n\ell^1)_{\ell^2}$. For
+every nonzero countable limit ordinal $\lambda$ and every infinite-dimensional separable
+Banach space $F$ there is an injective nuclear operator $T\colon E\to F$ with dense range
+such that $M=T^*(F^*)$ satisfies
+\[
+ M_{(\lambda)}\subsetneq E^*,\qquad\overline{M_{(\lambda)}}=E^*,\qquad M_{(\lambda+1)}=E^*.
+\]
+Its range $N$ has Solecki rank $\lambda+1$ in $F$, the least Borel class of $T^{-1}$ is
+$\lambda+1$, and $N\in\boldsymbol\Pi^0_{\lambda+2}(F)\setminus\boldsymbol\Pi^0_{\lambda+1}(F)$.
+One may take $F=E$.
+\end{corollary}
+
+\begin{proof}
+\uses{cor:wsd-silber-limit, cor:wsd-silber-hilbert-sum, lem:cc-separable-dual-model, prop:cc-profile, thm:cc-oi-saint-raymond, cor:cc-oi-solecki-models}
+Corollary~\ref{cor:wsd-silber-limit} or Corollary~\ref{cor:wsd-silber-hilbert-sum} gives
+a norm-closed total subspace of $E^*$ with these derived sets;
+Lemma~\ref{lem:cc-separable-dual-model} replaces it by a separable one with the same
+positive derived sets, and Proposition~\ref{prop:cc-profile} realises it. As the
+$\lambda$th derived set is proper, the first full one is the $(\lambda+1)$th, and
+Theorem~\ref{thm:cc-oi-saint-raymond} with Corollary~\ref{cor:cc-oi-solecki-models}
+gives the assertions on the range and the inverse, with $1+\lambda=\lambda$.
+\end{proof}
+
+These corollaries determine ranks and multiplicative bounds, not the complexity class
+within Theorem~\ref{thm:cc-solecki-rank-classes}(2).
+
+The derived sets can also be realised by integral operators with entire kernels on a
+fixed function space. Let $I_n=(2^{-n},2^{-n+1}]$ for $n\geq1$, and let $F_0$ be the space
+of the functions $\sum_nx_n\mathbf1_{I_n}$ with $(x_n)\in c_0$, with the supremum norm, a
+subspace of $L^\infty[0,1]$ isometric to $c_0$. The construction rests on Ostrovskii's
+method of polynomial moments and small perturbations \cite[Theorem~1]{Ostrovskii1994},
+\cite[Proposition~3.6]{Ostrovskii2001}.
+
+\begin{proposition}[Derived sets realised by an entire kernel {\cite[Proposition~7.25]{LupiniOperatorImages2026}}]\label{prop:cc-entire-kernel-profile}
+\uses{def:wsd-derived-sets, def:toi-nuclear}
+For every norm-closed total linear subspace $Z\subseteq F_0^*$ there are an automorphism
+$A$ of $F_0$ and an entire function $K\colon\mathbb C^2\to\mathbb C$ such that
+$Tf(t)=\int_0^1K(s,t)f(s)\,ds$ defines an injective nuclear operator
+$T\colon F_0\to L^2[0,1]$ with dense range, with
+\[
+ \overline{T^*(L^2[0,1]^*)}=A^*Z,\qquad
+ (T^*(L^2[0,1]^*))_{(\gamma)}=A^*(Z_{(\gamma)})\quad(\gamma>0).
+\]
+Over $\mathbb R$ the kernel can be chosen real on $[0,1]^2$. The operator can be chosen
+$r$-nuclear for every $0<r\leq1$, with approximation numbers below any prescribed
+positive sequence decreasing to $0$.
+\end{proposition}
+
+\begin{proof}
+\uses{prop:cc-profile}
+A polynomial moment $u_p(f)=\int_0^1p(s)f(s)\,ds$ corresponds, under $F_0^*=\ell^1$, to
+$(\int_{I_n}p)_n$, and these functionals have dense span in $F_0^*$: approximating
+$|I_j|^{-1}\mathbf1_{I_j}$ in $L^1[0,1]$ by polynomials and using
+$\sum_n|\int_{I_n}(p-h)|\leq\|p-h\|_{L^1}$ approximates the $j$th unit vector of
+$\ell^1$. Choose a biorthogonal system $(x_n,z_n)$ in $F_0\times Z$ with dense spans, as
+in the proof of Proposition~\ref{prop:cc-profile}, and polynomial moments $u_n=u_{p_n}$
+with $\sum_n\|x_n\|\|u_n-z_n\|<1$. Then $A=I+\sum_nx_n\otimes(u_n-z_n)$ is invertible,
+$A^*z_n=u_n$, $(A^{-1}x_n,u_n)$ is biorthogonal, and the closed span of the $u_n$ is
+$A^*Z$. Let $(q_n)$ be an orthonormal sequence of real polynomials with dense span in
+$L^2[0,1]$, and choose $a_n>0$ so small that $K(s,t)=\sum_na_np_n(s)q_n(t)$ converges
+uniformly on compact subsets of $\mathbb C^2$ and $a_n\|u_n\|\leq2^{-n^2}$, and so that the
+tails of $\sum_na_n\|u_n\|$ obey the prescribed bounds. Integrating termwise,
+$Tf=\sum_na_nu_n(f)q_n$, which is an $r$-nuclear representation. As
+$T(A^{-1}x_n)=a_nq_n$, the range is dense; the coordinate functionals of the $q_n$
+recover the $a_nu_n$, so totality gives injectivity and the closure of the adjoint range
+is $A^*Z$. Density in $A^*Z$ gives the derived sets as in
+Proposition~\ref{prop:cc-profile}, and as $A^*$ is a weak-star homeomorphism they are the
+$A^*(Z_{(\gamma)})$. Over $\mathbb R$ all choices can be real.
+\end{proof}
+
+\begin{corollary}[Entire kernels on one function space {\cite[Corollary~7.26]{LupiniOperatorImages2026}}]\label{cor:cc-entire-kernel-orders}
+\uses{prop:cc-entire-kernel-profile}
+On the space $F_0$, integral operators with entire kernels and dense range in $L^2[0,1]$
+realise every countable successor ordinal as the least Borel class of the inverse, and,
+at every nonzero countable limit ordinal $\lambda$, a proper norm-dense $\lambda$th
+derived set of the adjoint range.
+\end{corollary}
+
+\begin{proof}
+\uses{cor:cc-nuclear-successor-ranks, cor:wsd-silber-limit, thm:cc-oi-saint-raymond}
+For successor classes, transport to $F_0\cong c_0$ the total subspaces in the proof of
+Corollary~\ref{cor:cc-nuclear-successor-ranks}, and apply
+Proposition~\ref{prop:cc-entire-kernel-profile}; Theorem~\ref{thm:cc-oi-saint-raymond}
+gives the inverse classes. For limits, use the total subspace of
+Corollary~\ref{cor:wsd-silber-limit} for $c_0$.
+\end{proof}
+
+The norm of the function space matters. On
+$F_1=\{\sum_nx_n\mathbf1_{I_n}:x\in\ell^1\}$ with the norm of $\ell^1$, the columns
+$y_n=T\mathbf1_{I_n}$ of an integral operator with a continuous kernel into $C[0,1]$ or
+$L^2[0,1]$ satisfy $\|y_n\|\leq|I_n|\sup|K|\to0$, so $x\mapsto\sum_nx_ny_n$ is norm
+continuous on the unit ball of $\ell^1$ with its weak-star topology as the dual of
+$c_0$; the images of balls are compact and the range is $\boldsymbol\Sigma^0_2$. Thus
+Theorem~\ref{thm:toi-all-additive-universal} has no analogue with continuous kernels on
+this copy of $\ell^1$.
