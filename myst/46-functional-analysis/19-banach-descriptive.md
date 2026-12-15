@@ -8,7 +8,10 @@ representation carries a natural standard Borel structure, which makes it
 possible to measure the complexity of classes of Banach spaces and of the
 isomorphism relation with the tools of the entries on Borel complexity, in the
 area Mathematical logic and foundations
-([](#sec-about-mathematical-logic)).
+([](#sec-about-mathematical-logic)). The results on analytic families of
+injective operators ([](#sec-bd-operator-parameters)) are from a preprint of
+Lupini posted on Zenodo {cite}`LupiniOperatorImages2026`, which has not been refereed;
+they are proved here by its arguments.
 
 :::{prf:definition} Effros Borel space
 :label: def-effros-borel
@@ -108,4 +111,107 @@ applies {prf:ref}`thm-clemens-gao-kechris`; conversely, two Banach spaces are
 linearly isometric if and only if they are isometric as metric spaces
 (Section 3 of {cite}`Melleray2007`). Gao credits the result to Melleray and to Weaver
 (Section 15.3 of {cite}`Gao2009`).
+:::
+
+(sec-bd-operator-parameters)=
+## Analytic families of injective operators
+
+The ranges of injective operators on the single domain $c_0$ have unbounded Borel
+complexity ({prf:ref}`cor-cc-nuclear-successor-ranks`). This makes the injective
+operators on $c_0$ a non-Borel family, by a uniform form of the Lusin–Souslin theorem.
+
+:::{prf:proposition} Boundedness in analytic families, Proposition 7.27 of {cite}`LupiniOperatorImages2026`
+:label: prop-bd-analytic-operator-boundedness
+
+Let $X$ and $Y$ be separable Banach spaces, $P$ a Polish space, and $(T_p)_{p\in P}$ a
+family of injective operators $X\to Y$ such that $(p,x)\mapsto T_px$ is Borel. For every
+Borel set $C\subseteq X$ the set $A_C=\{(p,y)\in P\times Y:y\in T_p(C)\}$ is Borel.
+Consequently there is a countable ordinal bounding the Borel classes of all the ranges
+$T_p(X)$, and of all the images $T_p(B_X)$, and there is a countable ordinal bounding the
+Borel classes of all the inverses $T_p^{-1}\colon T_p(X)\to X$. The same holds for every
+family indexed by an analytic subset of a Polish space, with Borel evaluation.
+:::
+
+:::{prf:proof}
+The map $(p,x)\mapsto(p,T_px)$ from $P\times X$ to $P\times Y$ is Borel and injective,
+so its image of the standard Borel space $P\times C$ is Borel by the Lusin–Souslin
+theorem ({prf:ref}`thm-lusin-souslin`). Choose a countable ordinal $\xi_C\geq1$ with
+$A_C\in\boldsymbol\Pi^0_{\xi_C}(P\times Y)$; taking sections gives
+$T_p(C)\in\boldsymbol\Pi^0_{\xi_C}(Y)$ for every $p$. For the inverses, let $(U_j)$ be a
+countable basis of $X$, and choose a countable ordinal $\eta\geq1$ with
+$A_{U_j}\in\boldsymbol\Sigma^0_\eta(P\times Y)$ for every $j$. For open $U\subseteq X$,
+$(T_p^{-1})^{-1}(U)=T_p(U)$ is a countable union of sections of the $A_{U_j}$, hence in
+$\boldsymbol\Sigma^0_\eta(Y)$, and so in $\boldsymbol\Sigma^0_\eta$ relative to $T_p(X)$. A
+nonempty analytic subset of a Polish space is a continuous image of a Polish space;
+pulling the family back along such a map and keeping the parameter in the first
+coordinate, the argument applies.
+:::
+
+For a separable Banach space $Y$ over $\mathbb K$, let $\mathcal N(c_0,Y)$ be the space of
+nuclear operators $c_0\to Y$ with the nuclear norm
+$\|T\|_{\mathcal N}=\inf\sum_j\|f_j\|\|v_j\|$ over the representations
+$T=\sum_jf_j\otimes v_j$ ({prf:ref}`def-toi-nuclear`).
+
+:::{prf:lemma} Nuclear operators on $c_0$, Section 7.4 of {cite}`LupiniOperatorImages2026`
+:label: lem-bd-nuclear-c0-columns
+
+The map $y=(y_n)\mapsto T_y$, $T_y(a)=\sum_na_ny_n$, is an isometry of $\ell^1(Y)$ onto
+$\mathcal N(c_0,Y)$: $\|T_y\|_{\mathcal N}=\sum_n\|y_n\|$. The evaluation
+$(T,a)\mapsto Ta$ is jointly continuous, as $\|T_y(a)\|\leq\|y\|_{\ell^1(Y)}\|a\|_{c_0}$.
+:::
+
+:::{prf:proof}
+If $T=\sum_jf_j\otimes v_j$ is a nuclear representation, then $f_j\in c_0^*=\ell^1$ and
+$\sum_n\|Te_n\|\leq\sum_{n,j}|f_j(e_n)|\|v_j\|=\sum_j\|f_j\|\|v_j\|$; taking the infimum
+gives $\sum_n\|Te_n\|\leq\|T\|_{\mathcal N}$. The column representation
+$T=\sum_ne_n^*\otimes Te_n$ gives the reverse inequality and shows that every
+$y\in\ell^1(Y)$ defines a nuclear operator $T_y$ with columns $y_n$.
+:::
+
+:::{prf:theorem} Injective operators on $c_0$ are not a Borel family, Theorem 7.28 of {cite}`LupiniOperatorImages2026`
+:label: thm-bd-nuclear-injectivity-nonborel
+
+Let $Y$ be an infinite-dimensional separable real or complex Banach space. The sets
+
+$$
+ \mathcal I_Y=\{T\in\mathcal N(c_0,Y):T\text{ is injective}\},\qquad
+ \mathcal J_Y=\{T\in\mathcal I_Y:\overline{T(c_0)}=Y\}
+$$
+
+are coanalytic and not Borel in $\mathcal N(c_0,Y)$, and so are their intersections with
+every open ball of positive radius about $0$ in the nuclear norm. Every analytic family of
+operators in $\mathcal I_Y$ or $\mathcal J_Y$ has ranges and inverses of uniformly
+bounded Borel class.
+:::
+
+:::{prf:proof}
+The complement of $\mathcal I_Y$ is the projection of the Borel set
+$\{(T,a)\in\mathcal N(c_0,Y)\times c_0:a\neq0,\ Ta=0\}$, by
+{prf:ref}`lem-bd-nuclear-c0-columns`, so $\mathcal I_Y$ is coanalytic. With countable
+dense sets $(b_i)$ in $Y$ and $(a_j)$ in $c_0$, $T$ has dense range if and only if for all
+$i,k\geq1$ there is $j$ with $\|Ta_j-b_i\|<1/k$; so the set $\mathcal D_Y$ of operators
+with dense range is $G_\delta$, and $\mathcal J_Y=\mathcal I_Y\cap\mathcal D_Y$ is
+coanalytic. If $\mathcal J_Y$ were analytic, {prf:ref}`prop-bd-analytic-operator-boundedness`
+would give a countable ordinal $\xi$ with $T(c_0)\in\boldsymbol\Pi^0_\xi(Y)$ for every
+$T\in\mathcal J_Y$; but {prf:ref}`cor-cc-nuclear-successor-ranks` gives
+$T\in\mathcal J_Y$ with $T(c_0)\notin\boldsymbol\Pi^0_{1+\alpha+1}(Y)$ for any countable
+$\alpha$ with $1+\alpha+1\geq\xi$. So $\mathcal J_Y$ is not analytic, hence not Borel, and
+neither is $\mathcal I_Y$, as its intersection with the Borel set $\mathcal D_Y$ is
+$\mathcal J_Y$. Multiplying the operators of
+{prf:ref}`cor-cc-nuclear-successor-ranks` by small nonzero scalars preserves
+injectivity and the range, so the argument applies inside every ball about $0$. The last
+assertion is {prf:ref}`prop-bd-analytic-operator-boundedness`.
+:::
+
+:::{prf:remark} Spaceability of the non-injective operators, Remark 7.29 of {cite}`LupiniOperatorImages2026`
+:label: rem-bd-noninjective-complemented-kernels
+
+The analytic non-Borel set $\mathcal N(c_0,Y)\setminus\mathcal I_Y$ contains a closed
+complemented infinite-dimensional linear subspace through each of its points. If $Ta=0$
+with $a\neq0$, choose $g\in c_0^*$ with $g(a)=1$; the evaluation $S\mapsto Sa$ has the
+bounded right inverse $y\mapsto g\otimes y$, so $L_a=\{S:Sa=0\}$ is a closed complemented
+subspace containing $T$ and consisting of non-injective operators, and for a nonzero
+$f\in c_0^*$ with $f(a)=0$, $y\mapsto f\otimes y$ embeds $Y$ into $L_a$. Aires and Botelho
+prove spaceability results for non-injective maps, including nuclear operators into
+spaces with spreading sequences (Corollary 4.3 and Example 4.4 of {cite}`AiresBotelho2025`).
 :::
