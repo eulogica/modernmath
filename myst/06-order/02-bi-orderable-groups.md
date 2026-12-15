@@ -6,9 +6,9 @@ groups admitting one are restricted in their algebra: they have no torsion, no
 generalised torsion and unique roots. Orderability is a local property, decided
 by finite sets of elements, so that the torsion-free abelian groups, the
 torsion-free nilpotent groups and the free groups are all bi-orderable.
-The last subsection, on Chehata's group, takes most of its results from two
-preprints of Lupini posted on Zenodo {cite}`LupiniChehata2026,LupiniThompson2026`,
-which have not been refereed.
+The last subsection, on Chehata's group, takes most of its results from a
+preprint of Lupini posted on Zenodo {cite}`LupiniChehata2026`, whose proofs
+adapt those of another {cite}`LupiniThompson2026`; neither has been refereed.
 
 :::{prf:definition} Bi-order
 :label: def-bi-order
@@ -230,7 +230,8 @@ has not been refereed either.
 Let $F$ be an ordered field. *Chehata's group* $G(F)$ is the group, under
 composition, of the increasing bijections $f\colon F\to F$ for which there are
 $\lambda<\mu$ in $F$ such that $f(x)=x$ whenever $x\leq\lambda$ or $x\geq\mu$
-and $[\lambda,\mu]$ is the union of finitely many intervals on each of which
+and $[\lambda,\mu]$ is the union of finitely many closed intervals with ends
+in $F$ on each of which
 $f$ is affine. It is bi-ordered by $f<g$ if there is $a\in F$ such that
 $f(x)=g(x)$ for $x<a$ and $f(a+\varepsilon)<g(a+\varepsilon)$ for every
 sufficiently small $\varepsilon>0$ in $F$; thus $f>1$ exactly when the first
@@ -242,7 +243,7 @@ outside a closed interval contained in $(\alpha,\beta)$
 ordered groups $G(\mathbb{R})$ and $G((0,1))$ of the real field are
 isomorphic, and more generally that $G(F)$ and $G((\alpha,\beta))$ are
 isomorphic as ordered groups whenever $F$ has an increasing sequence that is
-unbounded in $F$ (Chapter I, Lemmas 9 and 10, pp. 188–190 of {cite}`Chehata1952`).
+unbounded in $F$ (Chapter I, Lemmas 9 and 10, pp. 188–189 of {cite}`Chehata1952`).
 
 For an ordered subfield $F$ of $\mathbb{R}$ we use the interval model:
 $C_F$ is the group of the increasing homeomorphisms $f$ of $\mathbb{R}$ that
@@ -420,17 +421,21 @@ is faithful, since an element fixing $I$ fixes $J$ by density and is the
 identity outside $J$; it is order-preserving; it is bounded, since every
 element is the identity outside some $[p,q]$ with $p<q$ in $I$; and it is
 proximal: given $u<v$ and $s<t$ in $I$, choose $s'<s$ and $t'>t$ in $I$, and
-by {prf:ref}`lem-chehata-interpolation` some $g\in\Gamma$ sends $u,v$ to
-$s',t'$, so that $g$ maps the interval of $I$ between $u$ and $v$ onto one
-containing the interval between $s$ and $t$. By a theorem of Gal and
+$\lambda<\min\{u,s'\}$ and $\mu>\max\{v,t'\}$ in $I$; the map that is the
+identity outside $[\lambda,\mu]$ and sends $\lambda,u,v,\mu$ to
+$\lambda,s',t',\mu$, affine in between, is the conjugator in the proof of
+Chehata's Lemma 1 (Chapter I, Lemma 1, p. 185 of {cite}`Chehata1952`). It lies in
+$\Gamma$ and maps the interval of $I$ between $u$ and $v$ onto the one between
+$s'$ and $t'$, which contains the interval between $s$ and $t$. Gal and
+Gismatullin call this action of Chehata's groups doubly transitive
+(Remark 3.5, p. 118 of {cite}`GalGismatullin2017`). By a theorem of Gal and
 Gismatullin, the commutator subgroup of such a group has commutator width at
 most two (Theorem 3.1, p. 117 of {cite}`GalGismatullin2017`): each element of its
 commutator subgroup is a product of at most two commutators of its elements
 (Section 2 of {cite}`GalGismatullin2017`). As $\Gamma$ is perfect, this applies to
 $\Gamma$ itself; their commutator $ghg^{-1}h^{-1}$ is $h'^{-1}k'^{-1}h'k'$
-for $h'=g^{-1}$ and $k'=h^{-1}$. Gal and Gismatullin list Chehata's groups
-among the examples of their theorem (Remark 3.5, p. 118 of {cite}`GalGismatullin2017`),
-and the argument is Lemma 2.2 and the proof of Corollary 6.2 of {cite}`LupiniChehata2026`.
+for $h'=g^{-1}$ and $k'=h^{-1}$. The argument is
+Lemma 2.2 and the proof of Corollary 6.2 of {cite}`LupiniChehata2026`.
 :::
 
 :::{prf:lemma} Endpoint orders
