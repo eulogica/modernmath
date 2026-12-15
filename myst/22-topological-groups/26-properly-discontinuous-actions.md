@@ -239,8 +239,8 @@ $$
 \begin{pmatrix}a&b\\c&d\end{pmatrix}z=\frac{az+b}{cz+d}.
 $$
 Every discrete subgroup of $\mathrm{SL}_2(\mathbb{R})$ acts properly
-discontinuously on $\mathbb{H}$
-(Chapter III, §4, no. 5, Example of {cite}`Bourbaki1989`); in particular, so do
+discontinuously on $\mathbb{H}$; compare
+Chapter III, §4, no. 5, Example of {cite}`Bourbaki1989`. In particular, so do
 $\mathrm{SL}_2(\mathbb{Z})$, for which compare
 Proposition 2.1.1 of {cite}`DiamondShurman2005`, and every subgroup of
 $\mathrm{SL}_2(\mathbb{R})$ commensurable with it.

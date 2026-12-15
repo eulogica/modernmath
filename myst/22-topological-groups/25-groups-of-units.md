@@ -5,12 +5,11 @@ The invertible elements of a monoid with a continuous multiplication, for
 instance of a topological ring, form a topological group for the topology in
 which two units are close when both the units and their inverses are close. This
 topology can be finer than the induced one, and the group of ideles, the units
-of the ring of adeles, is the classical example; the two agree when inversion is continuous for the induced topology,
-as in topological division rings and in the rings that Bourbaki calls Gelfand
+of the ring of adeles, is the classical example; the two agree when inversion is
+continuous for the induced topology, as in topological division rings and in the rings that Bourbaki calls Gelfand
 rings, whose group of units is moreover open. Applied to matrix rings, the
 construction gives the topological groups $\mathrm{GL}_n(R)$, and with them
-$\mathrm{SL}_n(R)$, for every commutative topological ring $R$. Rings have an
-identity, which homomorphisms of rings preserve. Most of these
+$\mathrm{SL}_n(R)$, for every commutative topological ring $R$. Most of these
 statements are formalised in Mathlib, in the files
 `Mathlib/Topology/Algebra/Constructions.lean` (Nicolò Cavalleri),
 `Mathlib/Topology/Algebra/Group/Units.lean` (Ruben Van de Velde and David
@@ -18,6 +17,7 @@ Ledvinka), `Mathlib/Topology/Algebra/GroupWithZero.lean` (Yury
 Kudryashov), `Mathlib/Topology/Algebra/IsOpenUnits.lean` (Andrew Yang),
 `Mathlib/Analysis/Normed/Ring/Units.lean` (Heather Macbeth)
 and `Mathlib/Topology/Algebra/Group/Matrix.lean` (David Loeffler).
+Throughout, rings have an identity, which homomorphisms of rings preserve.
 
 :::{prf:definition} Topological monoids and the unit topology
 :label: def-unit-topology
@@ -238,7 +238,8 @@ The following topological rings $A$ are Gelfand rings.
 1. Hausdorff topological division rings
    (Chapter III, §6, Exercise 11 of {cite}`Bourbaki1989`), and discrete rings.
 1. Rings whose topology is given by a complete norm, that is, by a complete
-   metric $(x,y)\mapsto N(x-y)$, where $N$ is a norm on the additive group with
+   metric $(x,y)\mapsto N(x-y)$, where the function $N$ with values in $[0,\infty)$
+   vanishes only at $0$ and satisfies $N(-x)=N(x)$, $N(x+y)\leq N(x)+N(y)$ and
    $N(xy)\leq N(x)N(y)$ (Definition 1.2 and Theorem 11.12 of {cite}`Warner1993`).
 1. Locally compact Hausdorff rings in which $A^\times$ is open
    (Theorem 11.11 of {cite}`Warner1993`).
