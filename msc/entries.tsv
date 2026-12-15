@@ -91,8 +91,8 @@ stem	primary	secondary	note
 18-category-theory/19-sites	18F10	18F20	
 18-category-theory/20-grothendieck-toposes	18F10	18B25	
 20-group-theory/01-automorphism-groups	20B27	03C15 22F50	
-20-group-theory/02-profinite-groups	20E18	22C05 12F10	
-20-group-theory/03-groups-acting-on-trees	20E08	20E05 20E06	amalgams, HNN extensions, graphs of groups and their Bass-Serre trees
+20-group-theory/02-groups-acting-on-trees	20E08	20E05 20E06	amalgams, HNN extensions, graphs of groups and their Bass-Serre trees
+20-group-theory/03-profinite-groups	20E18	22C05 12F10	
 20-group-theory/04-left-orderable-groups	20F60	06F15	one-sided orders are group-theoretic in MSC
 20-group-theory/05-orderability-criteria	20F60	20F05	one-relator groups
 20-group-theory/06-dynamical-realisation	20F60	57S25	actions on the line
