@@ -4951,3 +4951,13 @@ J02V cor:toi-bv-smooth-lp
 J02W sec:toi-nuclear
 J02X lem:toi-nuclear-transfer
 J02Y rem:toi-nuclear-complexity
+934A cor:cc-bdp13
+934B sec:cc-fixed-james
+934C rem:cc-complex
+934D lem:cc-hilbert-defect-quotient
+934E cor:cc-fixed-james-additive
+934F lem:cc-extension-balls
+934G prop:cc-case2-never
+934H cor:cc-examples-not-closed
+934I rem:cc-example-operator
+934J prop:cc-bdp210
