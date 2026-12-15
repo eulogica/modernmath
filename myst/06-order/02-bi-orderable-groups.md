@@ -6,6 +6,9 @@ groups admitting one are restricted in their algebra: they have no torsion, no
 generalised torsion and unique roots. Orderability is a local property, decided
 by finite sets of elements, so that the torsion-free abelian groups, the
 torsion-free nilpotent groups and the free groups are all bi-orderable.
+The last subsection, on Chehata's group, takes most of its results from two
+preprints of Lupini posted on Zenodo {cite}`LupiniChehata2026,LupiniThompson2026`,
+which have not been refereed.
 
 :::{prf:definition} Bi-order
 :label: def-bi-order
@@ -207,15 +210,16 @@ group, at a time when no such group was known
 the increasing piecewise-linear homeomorphisms of the line with finitely many
 pieces and bounded support. Whether it is an O*-group
 ({prf:ref}`def-o-group`) is Problem 3.22 of the list of Bludov, Glass,
-Kopytov and Medvedev (p. 17 of {cite}`BludovGlassKopytovMedvedev2009`). The results
-after {prf:ref}`thm-chehata-simple` are from a preprint of Lupini posted on
-Zenodo {cite}`LupiniChehata2026`, which has not been refereed, and they answer
+Kopytov and Medvedev (p. 17 of {cite}`BludovGlassKopytovMedvedev2009`). Apart from
+{prf:ref}`thm-chehata-simple` and {prf:ref}`lem-chehata-width`, which
+follow from published work, the results below are from a preprint of Lupini
+posted on Zenodo {cite}`LupiniChehata2026`, which has not been refereed; they answer
 the question for the real field and for each of its subfields: a set of
 elements generates a normal semigroup containing the identity exactly when the
 logarithms of its initial slopes and those of its final slopes each have a
 vanishing sum ({prf:ref}`thm-chehata-normal-identities`), and every partial
 order extends to an order read off at the first or at the last point of the
-support ({prf:ref}`thm-chehata-orders`). The positive factorization behind
+support ({prf:ref}`thm-chehata-orders`). The positive factorisation behind
 them ({prf:ref}`thm-chehata-absorption`) transfers an argument from another
 preprint of Lupini, on Thompson's group $F'$ {cite}`LupiniThompson2026`, which
 has not been refereed either.
@@ -244,10 +248,16 @@ For an ordered subfield $F$ of $\mathbb{R}$ we use the interval model:
 $C_F$ is the group of the increasing homeomorphisms $f$ of $\mathbb{R}$ that
 are the identity outside a closed interval contained in $(0,1)$ and are
 piecewise affine with finitely many pieces, each of the form $x\mapsto px+q$
-with $p,q\in F$; we write $C=C_{\mathbb{R}}$. Restriction to $F$ identifies
-$C_F$ with the group $G((0,1))$ of the field $F$. For an open interval $J$ of
+with $p,q\in F$; we write $C=C_{\mathbb{R}}$. For an open interval $J$ of
 $\mathbb{R}$, $C_F(J)$ is the subgroup of the maps in $C_F$ that are the
-identity outside a closed interval contained in $J$, and for $0<a<b<1$,
+identity outside a closed interval contained in $J$. Restriction to $F$
+identifies $C_F((c,d))$ with the group $G((c,d))$ of the field $F$, for $c<d$
+in $F\cap[0,1]$: a map in $C_F$ and its inverse have pieces with coefficients
+in $F$, so it maps $F$ onto $F$; conversely, a map in $G((c,d))$ is affine with
+coefficients in $F$ on finitely many intervals of $F$ with ends in $F$,
+adjacent pieces agree at their common end, and the same formulas on the real
+intervals with these ends extend it continuously to the only map in
+$C_F((c,d))$ that restricts to it. For $0<a<b<1$,
 $H_F[a,b]$ is the subgroup of the maps $h\in C_F$ with $h(x)=x$ for all
 $x\notin(a,b)$. Finally $\Lambda_F=\{\log t : t\in F,\ t>0\}$, a subgroup of
 $(\mathbb{R},+)$ with $\Lambda_{\mathbb{R}}=\mathbb{R}$.
@@ -298,8 +308,9 @@ of $f$ are slopes of its affine pieces, which lie in $F$
 Let $F$ be an ordered field and $\alpha<\beta$ in $F$. The group
 $G((\alpha,\beta))$ is simple, and it is the commutator subgroup of the group
 of the maps in $G(F)$ that are the identity outside $[\alpha,\beta]$
-(Chapter II, Theorem, p. 190 of {cite}`Chehata1952`); so is $G(F)$, as Chehata
-concludes (Chapter II, p. 197 of {cite}`Chehata1952`). In particular, if $F$ is an
+(Chapter II, Theorem, p. 190 of {cite}`Chehata1952`), and $G(F)$ is simple as
+well, as Chehata concludes (Chapter II, p. 197 of {cite}`Chehata1952`). In
+particular, by the identification in {prf:ref}`def-chehata-group`, if $F$ is an
 ordered subfield of $\mathbb{R}$ and $c<d$ lie in $F\cap[0,1]$, then
 $C_F((c,d))$ is simple.
 :::
@@ -329,8 +340,8 @@ $\max\{x_n,y_n\}<q<d$, let $g$ be the identity outside $[p,q]$, and let $g$
 be affine on each interval between successive points of
 $(p,x_1,\dots,x_n,q)$, sending them to $(p,y_1,\dots,y_n,q)$; all its slopes
 are positive. For (2), choose $\delta>0$ with $x\pm\delta\in F$ such that
-$\varphi$ is given by its two affine pieces on $[x-\delta,x+\delta]$ and
-maps this interval into $J$; the points $\varphi(x\pm\delta)$ lie in $F$.
+$[x-\delta,x+\delta]\subseteq J$, $\varphi$ is given by its two affine
+pieces on $[x-\delta,x+\delta]$, and $\varphi$ maps this interval into $J$; the points $\varphi(x\pm\delta)$ lie in $F$.
 Choose $p,q\in J\cap F$ with $p<\min\{x-\delta,\varphi(x-\delta)\}$ and
 $q>\max\{x+\delta,\varphi(x+\delta)\}$. Let $g$ be the identity outside
 $[p,q]$, equal to $\varphi$ on $[x-\delta,x+\delta]$, and affine from
@@ -352,7 +363,7 @@ $g\neq1$.
 3. $\ell(g)>0$ if and only if the first bump of $g$ is right-moving, and
    $r(g)<0$ if and only if the last bump of $g$ is right-moving.
 
-Sections 1 and 2, equations (7) and (8) of {cite}`LupiniChehata2026`.
+Sections 1 and 2, equations (7) and (8), and the proof of Corollary 6.2 of {cite}`LupiniChehata2026`.
 :::
 
 :::{prf:proof}
@@ -387,8 +398,10 @@ that is, $r(g)<0$ (Section 2 of {cite}`LupiniChehata2026`).
 Let $F$ be an ordered subfield of $\mathbb{R}$ and let $c<d$ lie in
 $F\cap[0,1]$. The group $C_F((c,d))$ is perfect, and each of its elements is a
 product of at most two commutators $h^{-1}k^{-1}hk$ with $h,k\in C_F((c,d))$.
-This is Lemma 2.2 of {cite}`LupiniChehata2026` for $F=\mathbb{R}$, and holds
-over $F$ by the proof of Corollary 6.2 of {cite}`LupiniChehata2026`.
+This follows from Chehata's simplicity theorem
+(Chapter II, Theorem, p. 190 of {cite}`Chehata1952`) and a theorem of Gal and
+Gismatullin, which they note applies to Chehata's groups
+(Theorem 3.1 and Remark 3.5 of {cite}`GalGismatullin2017`).
 :::
 
 :::{prf:proof}
@@ -417,7 +430,7 @@ commutator subgroup is a product of at most two commutators of its elements
 $\Gamma$ itself; their commutator $ghg^{-1}h^{-1}$ is $h'^{-1}k'^{-1}h'k'$
 for $h'=g^{-1}$ and $k'=h^{-1}$. Gal and Gismatullin list Chehata's groups
 among the examples of their theorem (Remark 3.5, p. 118 of {cite}`GalGismatullin2017`),
-and the argument is Lemma 2.2 of {cite}`LupiniChehata2026`.
+and the argument is Lemma 2.2 and the proof of Corollary 6.2 of {cite}`LupiniChehata2026`.
 :::
 
 :::{prf:lemma} Endpoint orders
@@ -467,8 +480,8 @@ by the proof of Corollary 6.2 of {cite}`LupiniChehata2026`.
 :::{prf:proof}
 Fix $a\in(0,1)\cap F$. Since each $a(x_i)$ lies in $F$, by
 {prf:ref}`lem-chehata-endpoint-invariance`, {prf:ref}`lem-chehata-interpolation`
-gives conjugates $F_i=h_ix_ih_i^{-1}$ with $a(F_i)=a$, and
-$\ell(F_i)=\ell(x_i)$. Put $f=F_1$ and $W=F_1\cdots F_n$. Each $F_i$ is the
+gives conjugates $y_i=h_ix_ih_i^{-1}$ with $a(y_i)=a$, and
+$\ell(y_i)=\ell(x_i)$. Put $f=y_1$ and $W=y_1\cdots y_n$. Each $y_i$ is the
 identity to the left of $a$, fixes $a$ and is affine just to its right; the
 product of their slopes there is $\exp\bigl(\sum_i\ell(x_i)\bigr)=1$, so $W$
 is the identity on $(-\infty,a+\varepsilon)$ for some $\varepsilon>0$. The
@@ -481,7 +494,7 @@ $[c,c+(d-c)/(t+1)]$ and of slope $t^{-1}$ on the rest of $[c,d]$; it is a
 one-bump map in $C_F$ with $k'_+(c)=t$. Replacing only the first conjugator,
 
 $$
-W'=(kfk^{-1})F_2\cdots F_n=k\,(fk^{-1}f^{-1})\,W ,
+W'=(kfk^{-1})y_2\cdots y_n=k\,(fk^{-1}f^{-1})\,W ,
 $$
 
 and the factors $k$ and $fk^{-1}f^{-1}$ have the disjoint non-empty supports
@@ -576,8 +589,8 @@ right-moving one-bump map with support $(a,b)$.
    contains $1$, and $f^{-1}\mathcal{K}_ff$ equals $\mathcal{K}_f$.
 2. $f^{-m}\Gamma_m(f)=\mathcal{K}_f^m$ for every $m\geq1$, and
    $\mathcal{K}_{f^L}\subseteq\mathcal{K}_f^L$ for every $L\geq1$.
-3. If $h,k\in C_F$ are the identity outside a compact subset of a finite
-   union $V$ of open intervals contained in $(a,b)$ with $V\cap f^{-1}(V)=\varnothing$,
+3. If $h,k\in C_F$ are the identity outside a compact subset of a union
+   $V$ of open intervals contained in $(a,b)$ with $V\cap f^{-1}(V)=\varnothing$,
    then $h^{-1}k^{-1}hk=c_hc_kc_{(hk)^{-1}}\in\mathcal{K}_f^3$.
 
 This is Lemma 4.2 of {cite}`LupiniChehata2026` for $F=\mathbb{R}$, and holds
@@ -701,7 +714,7 @@ right-moving one-bump map with support $(a,b)$, let $x_0\in(a,b)\cap F$, let
 $L\geq1$ and $X_j=f^{Lj}(x_0)$ for $j\in\mathbb{Z}$. If $u\in C_F((a,b))$
 satisfies $X_{j-1}<u(X_j)<X_{j+1}$ for every $j$, then
 $u\in\mathcal{K}_f^{60L}$
-(Section 4, equation (15) of {cite}`LupiniChehata2026`).
+(Section 4, equation (15), and the proof of Corollary 6.2 of {cite}`LupiniChehata2026`).
 :::
 
 :::{prf:proof}
@@ -790,13 +803,13 @@ Corollary 6.2 of {cite}`LupiniChehata2026` for every $F$.
 :::
 
 :::{prf:proof}
-Suppose that $1=F_1\cdots F_n$, where each $F_i$ is a conjugate of some
-$x_i\in X$, and let $a=\min_ia(F_i)$. Every $F_i$ fixes $a$; those with
-$a(F_i)>a$ are the identity near $a$, and the others, a non-empty set,
+Suppose that $1=y_1\cdots y_n$, where each $y_i$ is a conjugate of some
+$x_i\in X$, and let $a=\min_ia(y_i)$. Every $y_i$ fixes $a$; those with
+$a(y_i)>a$ are the identity near $a$, and the others, a non-empty set,
 are affine just to the right of $a$. The product of their right derivatives
 at $a$ is $1$, so their logarithms, which are the numbers $\ell(x_i)$ by
 {prf:ref}`lem-chehata-endpoint-invariance`, have sum $0$, and
-$0\in\Sigma(\ell(X))$. Left derivatives at $\max_ib(F_i)$ give
+$0\in\Sigma(\ell(X))$. Left derivatives at $\max_ib(y_i)$ give
 $0\in\Sigma(r(X))$.
 
 Conversely, suppose that both relations hold, and put $S=\mathcal{N}_F(X)$.
@@ -832,8 +845,9 @@ Let $F$ be an ordered subfield of $\mathbb{R}$.
    $\Lambda_F$ with $P\subseteq P_{L,\prec}$ or $P\subseteq P_{R,\prec}$.
 2. The positive cones of the bi-orders of $C_F$ are exactly the sets
    $P_{L,\prec}$ and $P_{R,\prec}$, for $\prec$ a bi-order of $\Lambda_F$;
-   $P_{L,\prec}=P_{L,\prec'}$ and $P_{R,\prec}=P_{R,\prec'}$ only if
-   $\prec=\prec'$, and no $P_{L,\prec}$ equals a $P_{R,\prec'}$.
+   distinct bi-orders $\prec$ of $\Lambda_F$ give distinct sets $P_{L,\prec}$,
+   and also distinct sets $P_{R,\prec}$; and no $P_{L,\prec}$ equals a
+   $P_{R,\prec'}$.
 3. $C_F$ is an O*-group and has exactly $2^{|F|}$ bi-orders; in
    particular $C$ has exactly $2^{2^{\aleph_0}}$.
 
@@ -881,7 +895,7 @@ bi-orders of $\Lambda_F$. A bi-order of $\Lambda_F$ is determined by its
 positive cone, so there are at most $2^{|\Lambda_F|}=2^{|F|}$. The rational
 span $W$ of $\Lambda_F$ has dimension $|F|$: if $F$ is countable, the
 logarithms of the primes are linearly independent over $\mathbb{Q}$ by unique
-factorization, so the dimension is $\aleph_0$; if $F$ is uncountable, $W$ has
+factorisation, so the dimension is $\aleph_0$; if $F$ is uncountable, $W$ has
 cardinality $|F|$ and so does a basis. Choose a basis $B\subseteq\Lambda_F$
 of $W$ and a well-order of $B$; for every $\epsilon\colon B\to\{-1,1\}$,
 declare a non-zero $w\in W$ positive if its coefficient at the largest basis
@@ -900,8 +914,10 @@ $C_F\setminus\{1\}$ is contained in the positive cone of a bi-order of $C_F$
 if and only if $0\notin\Sigma(\ell(X))$ or $0\notin\Sigma(r(X))$. For a
 finite $X=\{x_1,\dots,x_k\}$, the first condition fails exactly when
 $n_1\ell(x_1)+\dots+n_k\ell(x_k)=0$ for some non-negative integers
-$n_1,\dots,n_k$, not all zero, and similarly for the second
-(Section 6, equivalence (17) of {cite}`LupiniChehata2026`).
+$n_1,\dots,n_k$, not all zero, and similarly for the second. This is
+Section 6, equivalence (17) of {cite}`LupiniChehata2026` for $F=\mathbb{R}$;
+for every $F$ it follows from {prf:ref}`thm-chehata-normal-identities`
+and {prf:ref}`thm-chehata-orders`, as the proof shows.
 :::
 
 :::{prf:proof}
@@ -924,16 +940,18 @@ Let $F$ be an ordered subfield of $\mathbb{R}$, and let $p,q\in C_F$ be
 right-moving one-bump maps with the same support, each with two affine
 pieces, of slopes $2$ and $1/2$ for $p$ and $3$ and $1/3$ for $q$. Then
 $\mathcal{N}_F(\{p\})\cap\mathcal{N}_F(\{q\})=\varnothing$, and nevertheless
-$\{p,q^{-1}\}$ is contained in the positive cone of a bi-order of $C_F$
-(Example 6.1 of {cite}`LupiniChehata2026`). So in $C_F$ the normal semigroups of
+$\{p,q^{-1}\}$ is contained in the positive cone of a bi-order of $C_F$.
+This is Example 6.1 of {cite}`LupiniChehata2026` for $F=\mathbb{R}$; for every
+$F$ it follows from {prf:ref}`prop-chehata-prescribed-inequalities`,
+as the proof shows. So in $C_F$ the normal semigroups of
 two right-moving one-bump maps need not meet (Section 6 of {cite}`LupiniChehata2026`),
 whereas in Thompson's group $F'$ they always do
 (Corollary 6.7 of {cite}`LupiniThompson2026`).
 :::
 
 :::{prf:proof}
-Let $w$ be a product of conjugates $F_1,\dots,F_n$ of $p$, and let $a$ be
-the least of the points $a(F_i)$. The $k\geq1$ factors with $a(F_i)=a$ are
+Let $w$ be a product of conjugates $y_1,\dots,y_n$ of $p$, and let $a$ be
+the least of the points $a(y_i)$. The $k\geq1$ factors with $a(y_i)=a$ are
 affine with slope $2$ just to the right of $a$, by
 {prf:ref}`lem-chehata-endpoint-invariance`, and the others are the identity
 near $a$; so $w$ is the identity to the left of $a$ and has slope $2^k\neq1$
