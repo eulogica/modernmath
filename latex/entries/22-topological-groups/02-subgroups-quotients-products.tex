@@ -11,8 +11,9 @@ topological isomorphism, those given by a closed normal subgroup and the
 quotient by it; the quotient by the closure of the commutator subgroup is the
 largest Hausdorff abelian quotient. The metrizable case, for Polish groups, is in
 Section~\ref{sec:subgroups-quotients}. The statements on the induced topology
-of a subgroup, on open, closed and discrete subgroups, on strict morphisms, on
-short exact sequences and on the topological abelianisation
+of a subgroup, on open, closed and discrete subgroups and on strict morphisms,
+the definitions of short exact sequences and of the topological abelianisation,
+and the sequence given by a closed normal subgroup
 are formalised in Mathlib, in the files
 \texttt{Mathlib/Topology/Algebra/Group/Basic.lean} and
 \texttt{Mathlib/Topology/Algebra/Group/Neighborhood.lean} (Johannes Hölzl, Mario
@@ -392,7 +393,7 @@ when $N$ is compact and $H$ is closed
 \end{theorem}
 
 \begin{definition}[Short exact sequences]\label{def:short-exact-sequence-topological-groups}
-\uses{prop:topological-subgroups, prop:quotient-groups}
+\uses{prop:topological-subgroups}
 A \emph{short exact sequence} of topological groups
 \[
 1\longrightarrow A\xrightarrow{\ \varphi\ }B\xrightarrow{\ \psi\ }C\longrightarrow1
@@ -458,11 +459,12 @@ abelianisation} of $G$ is the quotient
 \[
 G^{\mathrm{ab}}=G/\overline{[G,G]}
 \]
-with the quotient topology \cite[the paragraph after the proof of
-Corollary~4.2]{GaoXuan2014}; for profinite groups, see
+with the quotient topology; for profinite groups, see
 \cite[Chapter~IV, \S1, Exercise~5]{Neukirch1999}. It is a Hausdorff abelian
 topological group (Proposition~\ref{prop:quotient-groups}). If $[G,G]$ is
-closed, for instance if $G$ is discrete, it is the quotient $G/[G,G]$.
+closed, for instance if $G$ is discrete, it is the quotient $G/[G,G]$. Gao and
+Xuan use the name for one such quotient, of a completion of a free group
+\cite[the paragraph after the proof of Corollary~4.2]{GaoXuan2014}.
 \end{definition}
 
 \begin{proposition}[Universal property of the topological abelianisation]\label{prop:topological-abelianisation}
@@ -487,7 +489,7 @@ the composite of $g$ with the projection of $H$ onto $H^{\mathrm{ab}}$.
 \end{proof}
 
 \begin{example}[Commutator subgroups that are not closed]\label{ex:commutator-subgroup-not-closed}
-\uses{def:topological-abelianisation, ex:subgroups-of-reals, thm:first-isomorphism-theorem, prop:quotient-groups}
+\uses{def:topological-abelianisation, prop:closures-in-groups, ex:subgroups-of-reals, thm:first-isomorphism-theorem, prop:quotient-groups}
 Let $\pi\colon\mathbb{R}\to\mathbb{T}=\mathbb{R}/\mathbb{Z}$ be the canonical
 projection and $\theta$ an irrational number. With the multiplication
 \[
@@ -516,7 +518,8 @@ of $\mathbb{T}^2$, so $[G,G]=\{0\}\times L$. The closure $\overline{L}$ contains
 the elements $(\pi(n),\pi(\theta n))=(0,\pi(\theta n))$ for $n\in\mathbb{Z}$;
 the subgroup $\pi(\theta\mathbb{Z})$ of the circle group $\mathbb{T}$ is
 infinite, hence dense (Example~\ref{ex:subgroups-of-reals}), so
-$\{0\}\times\mathbb{T}\subseteq\overline{L}$. Since $\pi$ is surjective,
+$\{0\}\times\mathbb{T}\subseteq\overline{L}$. Since $\overline{L}$ is a subgroup
+(Proposition~\ref{prop:closures-in-groups}) and $\pi$ is surjective,
 $\overline{L}=\mathbb{T}^2$. But $L\neq\mathbb{T}^2$: if
 $(\pi(r),\pi(\theta r))=(0,\pi(\tfrac12))$, then $r$ is an integer and
 $\theta r-\tfrac12$ is an integer, so $r\neq0$ and $\theta$ is rational. Finally
@@ -524,6 +527,22 @@ $(x_1,x_2,t_1,t_2)\mapsto(x_1,x_2)$ is a continuous, open and surjective
 homomorphism of $G$ onto $\mathbb{R}^2$ with kernel $\{0\}\times\mathbb{T}^2$
 (Theorem~\ref{thm:first-isomorphism-theorem}), and $G/[G,G]$ is not Hausdorff,
 since $[G,G]$ is not closed (Proposition~\ref{prop:quotient-groups}).
+
+Now let $G=\mathrm{O}_2(\mathbb{Q})$. The elements of $\mathrm{SO}_2(\mathbb{Q})$ are
+rotations and commute with each other, and the other elements of $G$ are
+reflections. If $\sigma$ is a reflection and $\rho$ a rotation, then
+$\sigma\rho\sigma^{-1}=\rho^{-1}$, so $\sigma\rho\sigma^{-1}\rho^{-1}=\rho^{-2}$; and
+if $\sigma$ and $\tau$ are reflections, then $\sigma\tau$ is a rotation and
+$\sigma\tau\sigma^{-1}\tau^{-1}=(\sigma\tau)^2$. So
+$[G,G]=\{\rho^2:\rho\in\mathrm{SO}_2(\mathbb{Q})\}$. The rotation by $\pi/2$ lies in
+$\mathrm{SO}_2(\mathbb{Q})$ but not in $[G,G]$, since the rotations of which it is the
+square, those by $\pi/4$ and $5\pi/4$, have irrational entries. There are
+infinitely many pairs $(a,b)$ of rational numbers with $a^2+b^2=1$, and at most
+two rotations have the same square, so $[G,G]$ is an infinite subgroup of the
+circle group $\mathrm{SO}_2(\mathbb{R})$, hence dense in it
+(Example~\ref{ex:subgroups-of-reals}). So $[G,G]$ is dense in
+$\mathrm{SO}_2(\mathbb{Q})$, which is closed in $G$, as the kernel of the
+determinant.
 \end{proof}
 
 \begin{proposition}[Products]\label{prop:product-groups}

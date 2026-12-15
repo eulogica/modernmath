@@ -41,7 +41,8 @@ are abelian Polish groups ({prf:ref}`ex-polish-groups`,
 
 There are universal abelian Polish groups; Gao cites Shkarin for this
 (Section 2.5 of {cite}`Gao2009`). If $N$ is the closure of the commutator subgroup
-of the Graev metric group of {prf:ref}`thm-graev`, then the quotient by $N$
+of the Graev metric group of {prf:ref}`thm-graev`, then the quotient by $N$,
+its topological abelianisation ({prf:ref}`def-topological-abelianisation`),
 is a surjectively universal abelian Polish group
 (Exercise 2.6.5 of {cite}`Gao2009`), a result Gao attributes to Shakhmatov, Pelant
 and Watson. Gao also records that the additive groups of $\ell^1$ and of

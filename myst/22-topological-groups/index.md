@@ -56,7 +56,7 @@ Codenotti and Francesco Milizia, it determines [the pairs of Fell and Pedersen
 ranks of Moore groups](#sec-ranks-moore-groups). *22Fxx Noncompact transformation
 groups* treats the [properly discontinuous actions](#sec-properly-discontinuous-actions) of
 discrete groups, such as those of the discrete subgroups of a locally compact group on its
-homogeneous spaces, and the covering maps that they give.
+quotients by compact subgroups, and the covering maps that they give.
 
 The area [Group theory and generalizations](#sec-about-group-theory) treats
 [automorphism groups of countable structures](#sec-automorphism-groups) and
@@ -88,8 +88,9 @@ of their group C*-algebras, defined in the same area
 ([](#sec-spectral-ranks)).
 
 **Conventions.** The entries on topological groups in general, from
-[](#sec-topological-groups) to [](#sec-group-completions) and from
-[](#sec-pontryagin-duality) to [](#sec-van-dantzig), follow
+[](#sec-topological-groups) to [](#sec-groups-of-units) and from
+[](#sec-pontryagin-duality) to [](#sec-van-dantzig), and
+[](#sec-properly-discontinuous-actions), follow
 {cite}`AussenhoferDikranjanGiordanoBruno2022` and {cite}`Bourbaki1989`.
 Topological groups are not assumed to be Hausdorff there; locally compact and
 compact groups are. The identity of a group $G$ is $e_G$, or $e$, and

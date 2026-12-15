@@ -835,14 +835,16 @@ prop:special-linear-groups:
     checked: 2026-12-15
 
 def:proper-action:
-  - decl: [ProperSMul, IsProperMap, isProperMap_iff_universally_closed]
+  - decl: [ProperSMul, IsProperMap, isProperMap_iff_universally_closed, IsProperMap.universally_closed]
     match: definition
     note: >-
       ProperSMul G X says that the map (g, x) ↦ (g • x, x) of G × X into X × X is
       proper; the two coordinates of the target are exchanged with respect to the
-      definition here. IsProperMap is defined with filters, and by the last
+      definition here. IsProperMap is defined with filters. By the third
       declaration it means that the map is continuous and that its products with
-      the identity maps of all spaces are closed.
+      the identity maps of the spaces in the universe of its domain are closed;
+      by the last one, the products with the identity maps of the spaces in every
+      universe are then closed.
     checked: 2026-12-15
 
 def:properly-discontinuous-action:

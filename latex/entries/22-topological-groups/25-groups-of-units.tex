@@ -3,17 +3,19 @@
 The invertible elements of a monoid with a continuous multiplication, for
 instance of a topological ring, form a topological group for the topology in
 which two units are close when both the units and their inverses are close. This
-topology can be finer than the induced one, and the ideles are the classical
-example; the two agree when inversion is continuous for the induced topology,
+topology can be finer than the induced one, and the group of ideles, the units
+of the ring of adeles, is the classical example; the two agree when inversion is continuous for the induced topology,
 as in topological division rings and in the rings that Bourbaki calls Gelfand
 rings, whose group of units is moreover open. Applied to matrix rings, the
 construction gives the topological groups $\mathrm{GL}_n(R)$, and with them
-$\mathrm{SL}_n(R)$, for every commutative topological ring $R$. Most of these
+$\mathrm{SL}_n(R)$, for every commutative topological ring $R$. Rings have an
+identity, which homomorphisms of rings preserve. Most of these
 statements are formalised in Mathlib, in the files
 \texttt{Mathlib/Topology/Algebra/Constructions.lean} (Nicolò Cavalleri),
 \texttt{Mathlib/Topology/Algebra/Group/Units.lean} (Ruben Van de Velde and David
 Ledvinka), \texttt{Mathlib/Topology/Algebra/GroupWithZero.lean} (Yury
-Kudryashov), \texttt{Mathlib/Topology/Algebra/IsOpenUnits.lean} (Andrew Yang)
+Kudryashov), \texttt{Mathlib/Topology/Algebra/IsOpenUnits.lean} (Andrew Yang),
+\texttt{Mathlib/Analysis/Normed/Ring/Units.lean} (Heather Macbeth)
 and \texttt{Mathlib/Topology/Algebra/Group/Matrix.lean} (David Loeffler).
 
 \begin{definition}[Topological monoids and the unit topology]\label{def:unit-topology}
@@ -64,8 +66,8 @@ it is a homeomorphism onto its image.
 \begin{proposition}[Groups of units are topological groups]\label{prop:units-topological-group}
 \uses{def:unit-topology, prop:unit-topology-maps}
 Let $M$ be a topological monoid. With the unit topology, $M^\times$ is a
-topological group, and the inclusion of $M^\times$ in $M$ is continuous
-\cite[Section~16]{Cassels1967}. If $M$ is Hausdorff (respectively, discrete),
+topological group, and the inclusion of $M^\times$ in $M$ is continuous; for
+commutative topological rings, see \cite[Section~16]{Cassels1967}. If $M$ is Hausdorff (respectively, discrete),
 then so is $M^\times$.
 \end{proposition}
 
@@ -105,7 +107,7 @@ continuous for the induced topology, by
 Proposition~\ref{prop:units-topological-group}. This can fail.
 
 \begin{example}[Finite adeles]\label{ex:finite-adeles-units}
-\uses{def:unit-topology, prop:unit-topology-induced}
+\uses{def:unit-topology, prop:unit-topology-maps, prop:unit-topology-induced}
 Let $\mathbb{A}$ be the ring of the families $(x_p)_p$, indexed by the primes,
 with $x_p\in\mathbb{Q}_p$ for every $p$ and $x_p\in\mathbb{J}_p$ for all but
 finitely many $p$, where $\mathbb{J}_p$ is the ring of $p$-adic integers. It is a
@@ -116,7 +118,9 @@ have the component $q$ at the prime $q$ and $1$ at all the others. Then
 $a(q)\in\mathbb{A}^\times$, and $a(q)$ converges to $1$ in $\mathbb{A}$ as
 $q\to\infty$, but not in $\mathbb{A}^\times$ with the unit topology
 \cite[Section~16, footnote]{Cassels1967}. So inversion is not continuous on
-$\mathbb{A}^\times$ for the topology induced by $\mathbb{A}$. Cassels works with
+$\mathbb{A}^\times$ for the topology induced by $\mathbb{A}$. The elements of
+$\mathbb{A}$ are the \emph{finite adeles} of $\mathbb{Q}$, and $\mathbb{A}^\times$,
+with the unit topology, is the group of its \emph{finite ideles}; Cassels works with
 all the adeles of $\mathbb{Q}$, which have one more factor, $\mathbb{R}$.
 \end{example}
 
@@ -124,7 +128,11 @@ all the adeles of $\mathbb{Q}$, which have one more factor, $\mathbb{R}$.
 The element $a(q)-1$ lies in $O$, and its component at a given prime $p$ is $0$
 for every $q\neq p$, so $a(q)-1\to0$ in $O$. The component of $a(q)^{-1}-1$ at
 $q$ is $q^{-1}-1$, which is not in $\mathbb{J}_q$, so $a(q)^{-1}$ does not lie in
-the neighbourhood $1+O$ of $1$.
+the neighbourhood $1+O$ of $1$, and $a(q)^{-1}$ does not converge to $1$ in
+$\mathbb{A}$. Since $u\mapsto u^{-1}$ is a continuous map of $\mathbb{A}^\times$, with
+the unit topology, into $\mathbb{A}$
+(Proposition~\ref{prop:unit-topology-maps}(ii)), $a(q)$ does not converge to $1$ in
+$\mathbb{A}^\times$.
 \end{proof}
 
 In the next two propositions a space is \emph{compact} if each of its open covers
@@ -221,7 +229,9 @@ The following topological rings $A$ are Gelfand rings.
 \begin{enumerate}
 \item Hausdorff topological division rings
   \cite[Chapter~III, \S6, Exercise~11]{Bourbaki1989}, and discrete rings.
-\item Rings with the topology of a complete norm \cite[Theorem~11.12]{Warner1993}.
+\item Rings whose topology is given by a complete norm, that is, by a complete
+  metric $(x,y)\mapsto N(x-y)$, where $N$ is a norm on the additive group with
+  $N(xy)\leq N(x)N(y)$ \cite[Definition~1.2 and Theorem~11.12]{Warner1993}.
 \item Locally compact Hausdorff rings in which $A^\times$ is open
   \cite[Theorem~11.11]{Warner1993}.
 \item Products of finitely many Gelfand rings.
@@ -265,7 +275,8 @@ for which it is a topological group
 \emph{special linear group}
 $\mathrm{SL}_n(R)=\{g\in\mathrm{M}_n(R):\det g=1\}$ carries the topology induced by
 $\mathrm{M}_n(R)$. In this case the entries of $g^{-1}$ are products of
-$\det(g)^{-1}$ and polynomials in the entries of $g$, so the topology of
+$\det(g)^{-1}$ and polynomials in the entries of $g$, and
+$\det(g)^{-1}=\det(g^{-1})$ is a polynomial in those of $g^{-1}$, so the topology of
 $\mathrm{GL}_n(R)$ is also the one induced by the injective map
 $g\mapsto(g,\det(g)^{-1})$ of $\mathrm{GL}_n(R)$ into $\mathrm{M}_n(R)\times R$.
 \end{definition}

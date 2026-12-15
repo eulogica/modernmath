@@ -3901,6 +3901,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsProperMap.universally_closed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
+  "kind": "theorem",
+  "line": 345,
+  "labels": [
+   "def:proper-action"
+  ],
+  "sha256": "4a5d65151b5a294da33a8d1a1c19a651bf7faacfd835b97f19d3bad5770546cc",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsQuotientCoveringMap.isCoveringMap",
   "source": "mathlib",
   "file": "Mathlib/Topology/Covering/Quotient.lean",

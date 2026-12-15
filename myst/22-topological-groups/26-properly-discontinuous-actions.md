@@ -15,12 +15,16 @@ formalised in Mathlib, in the files
 `Mathlib/Topology/Algebra/ConstMulAction.lean` (Alex Kontorovich and
 Heather Macbeth), `Mathlib/Topology/Algebra/Group/Subgroup.lean`
 (Johannes Hölzl, Mario Carneiro and Patrick Massot),
+`Mathlib/Topology/Algebra/OpenSubgroup.lean` (Johan Commelin, Nailin Guan,
+Yi Song and Xuchun Li),
 `Mathlib/Topology/Algebra/ProperAction/Basic.lean` (Anatole Dedecker,
 Etienne Marion, Florestan Martin-Baillon and Vincent Guirardel),
 `Mathlib/Topology/Algebra/ProperAction/CompactlyGenerated.lean` (Etienne
-Marion), `Mathlib/Topology/Covering/Quotient.lean` (Junyan Xu), and
-`Mathlib/Topology/Algebra/Group/DiscontinuousSubgroup.lean` and
-`Mathlib/Analysis/Complex/UpperHalfPlane/ProperAction.lean` (David
+Marion), `Mathlib/Topology/Covering/Basic.lean` (Thomas Browning),
+`Mathlib/Topology/Covering/Quotient.lean` (Junyan Xu), and
+`Mathlib/Topology/Algebra/Group/DiscontinuousSubgroup.lean`,
+`Mathlib/Analysis/Complex/UpperHalfPlane/ProperAction.lean` and
+`Mathlib/NumberTheory/ModularForms/ProperlyDiscontinuous.lean` (David
 Loeffler).
 
 In this entry a subset of a topological space is *compact* if each of its
@@ -69,7 +73,8 @@ after it of {cite}`Bourbaki1989`).
 
 :::{prf:proof}
 Let $\theta\colon\Gamma\times X\to X\times X$ be the map
-$(\gamma,x)\mapsto(x,\gamma x)$. A continuous map into a locally compact space is
+$(\gamma,x)\mapsto(x,\gamma x)$. A continuous map of a Hausdorff space, such as
+$\Gamma\times X$, into a locally compact space is
 proper if and only if the inverse image of every compact set is compact
 (Chapter I, §10, no. 3, Proposition 7 of {cite}`Bourbaki1989`). For compact subsets
 $K$ and $L$ of $X$,
@@ -198,9 +203,9 @@ images of $L\times K$.
 
 Let $G$ be a locally compact group, $K$ a compact subgroup and $\Gamma$ a
 subgroup of $G$. Then $\Gamma$ is discrete if and only if $\Gamma$ acts properly
-discontinuously on the space $G/K$ by left translations. For the proper actions
-of closed subgroups of $G$ on $G/K$, see
-Chapter III, §4, no. 1, Example 1 and §4, Exercise 3 of {cite}`Bourbaki1989`.
+discontinuously on the space $G/K$ by left translations. One implication is a
+case of a result of Bourbaki: the closed subgroups of $G$ act properly on $G/K$
+(Chapter III, §4, no. 1, Example 1 and §4, Exercise 3 of {cite}`Bourbaki1989`).
 :::
 
 :::{prf:proof}
@@ -222,7 +227,7 @@ $\gamma\in\Gamma\cap C$, then $\gamma\pi(e_G)=\pi(\gamma)$ lies in
 $\gamma\pi(C)\cap\pi(C)$, and $\pi(C)$ is compact; so $\Gamma\cap C$ is finite.
 Since $G$ is Hausdorff, $e_G$ has a neighbourhood in $C$ that contains no other
 point of this finite set, so $\{e_G\}$ is open in $\Gamma$, and $\Gamma$ is
-discrete.
+discrete ({prf:ref}`prop-translations`).
 :::
 
 :::{prf:proposition} The upper half-plane
@@ -245,14 +250,14 @@ $\mathrm{SL}_2(\mathbb{R})$ commensurable with it.
 For $z\in\mathbb{H}$ one has $\operatorname{Im}(gz)=\operatorname{Im}(z)/|cz+d|^2$,
 and the formula defines an action of $\mathrm{SL}_2(\mathbb{R})$ on $\mathbb{H}$,
 which is continuous, since $cz+d\neq0$. The stabiliser of $i$ is
-$\mathrm{SO}(2)=\{g\in\mathrm{SL}_2(\mathbb{R}):g^{\mathsf{T}}g=1\}$, which is
+$\mathrm{SO}_2(\mathbb{R})=\{g\in\mathrm{SL}_2(\mathbb{R}):g^{\mathsf{T}}g=1\}$, which is
 closed and bounded in $\mathrm{M}_2(\mathbb{R})$, hence compact. For $x+iy\in\mathbb{H}$
 let
 $$
 s(x+iy)=\begin{pmatrix}\sqrt{y}&x/\sqrt{y}\\0&1/\sqrt{y}\end{pmatrix}\in\mathrm{SL}_2(\mathbb{R});
 $$
-then $s(x+iy)\,i=x+iy$, and $s$ is continuous. So the map $g\,\mathrm{SO}(2)\mapsto gi$
-of $\mathrm{SL}_2(\mathbb{R})/\mathrm{SO}(2)$ into $\mathbb{H}$ is a continuous
+then $s(x+iy)\,i=x+iy$, and $s$ is continuous. So the map $g\,\mathrm{SO}_2(\mathbb{R})\mapsto gi$
+of $\mathrm{SL}_2(\mathbb{R})/\mathrm{SO}_2(\mathbb{R})$ into $\mathbb{H}$ is a continuous
 bijection, whose inverse, the composite of $s$ and the canonical projection, is
 continuous; and it commutes with the actions of $\mathrm{SL}_2(\mathbb{R})$. The
 group $\mathrm{SL}_2(\mathbb{R})$ is locally compact, so
@@ -296,7 +301,7 @@ $X\to\Gamma\backslash X$ is a covering map
 All the stabilisers are trivial, so by
 {prf:ref}`prop-properly-discontinuous-stabilisers` every point of $X$ has
 an open neighbourhood $U$ with $\gamma U\cap U=\varnothing$ for every
-$\gamma\neq1$. Then the translates of $U$ are pairwise disjoint. Let
+$\gamma\neq e_\Gamma$. Then the translates of $U$ are pairwise disjoint. Let
 $p\colon X\to\Gamma\backslash X$ be the projection and $W=p(U)$, which is open, since $p$
 is open ({prf:ref}`prop-properly-discontinuous-quotient`(i)). The inverse
 image of $W$ is the union of the sets $\gamma U$, and the restriction of $p$ to

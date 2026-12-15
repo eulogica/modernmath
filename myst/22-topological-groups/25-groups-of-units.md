@@ -4,17 +4,19 @@
 The invertible elements of a monoid with a continuous multiplication, for
 instance of a topological ring, form a topological group for the topology in
 which two units are close when both the units and their inverses are close. This
-topology can be finer than the induced one, and the ideles are the classical
-example; the two agree when inversion is continuous for the induced topology,
+topology can be finer than the induced one, and the group of ideles, the units
+of the ring of adeles, is the classical example; the two agree when inversion is continuous for the induced topology,
 as in topological division rings and in the rings that Bourbaki calls Gelfand
 rings, whose group of units is moreover open. Applied to matrix rings, the
 construction gives the topological groups $\mathrm{GL}_n(R)$, and with them
-$\mathrm{SL}_n(R)$, for every commutative topological ring $R$. Most of these
+$\mathrm{SL}_n(R)$, for every commutative topological ring $R$. Rings have an
+identity, which homomorphisms of rings preserve. Most of these
 statements are formalised in Mathlib, in the files
 `Mathlib/Topology/Algebra/Constructions.lean` (Nicolò Cavalleri),
 `Mathlib/Topology/Algebra/Group/Units.lean` (Ruben Van de Velde and David
 Ledvinka), `Mathlib/Topology/Algebra/GroupWithZero.lean` (Yury
-Kudryashov), `Mathlib/Topology/Algebra/IsOpenUnits.lean` (Andrew Yang)
+Kudryashov), `Mathlib/Topology/Algebra/IsOpenUnits.lean` (Andrew Yang),
+`Mathlib/Analysis/Normed/Ring/Units.lean` (Heather Macbeth)
 and `Mathlib/Topology/Algebra/Group/Matrix.lean` (David Loeffler).
 
 :::{prf:definition} Topological monoids and the unit topology
@@ -67,8 +69,8 @@ it is a homeomorphism onto its image.
 :label: prop-units-topological-group
 
 Let $M$ be a topological monoid. With the unit topology, $M^\times$ is a
-topological group, and the inclusion of $M^\times$ in $M$ is continuous
-(Section 16 of {cite}`Cassels1967`). If $M$ is Hausdorff (respectively, discrete),
+topological group, and the inclusion of $M^\times$ in $M$ is continuous; for
+commutative topological rings, see Section 16 of {cite}`Cassels1967`. If $M$ is Hausdorff (respectively, discrete),
 then so is $M^\times$.
 :::
 
@@ -121,7 +123,9 @@ have the component $q$ at the prime $q$ and $1$ at all the others. Then
 $a(q)\in\mathbb{A}^\times$, and $a(q)$ converges to $1$ in $\mathbb{A}$ as
 $q\to\infty$, but not in $\mathbb{A}^\times$ with the unit topology
 (Section 16, footnote of {cite}`Cassels1967`). So inversion is not continuous on
-$\mathbb{A}^\times$ for the topology induced by $\mathbb{A}$. Cassels works with
+$\mathbb{A}^\times$ for the topology induced by $\mathbb{A}$. The elements of
+$\mathbb{A}$ are the *finite adeles* of $\mathbb{Q}$, and $\mathbb{A}^\times$,
+with the unit topology, is the group of its *finite ideles*; Cassels works with
 all the adeles of $\mathbb{Q}$, which have one more factor, $\mathbb{R}$.
 :::
 
@@ -129,7 +133,11 @@ all the adeles of $\mathbb{Q}$, which have one more factor, $\mathbb{R}$.
 The element $a(q)-1$ lies in $O$, and its component at a given prime $p$ is $0$
 for every $q\neq p$, so $a(q)-1\to0$ in $O$. The component of $a(q)^{-1}-1$ at
 $q$ is $q^{-1}-1$, which is not in $\mathbb{J}_q$, so $a(q)^{-1}$ does not lie in
-the neighbourhood $1+O$ of $1$.
+the neighbourhood $1+O$ of $1$, and $a(q)^{-1}$ does not converge to $1$ in
+$\mathbb{A}$. Since $u\mapsto u^{-1}$ is a continuous map of $\mathbb{A}^\times$, with
+the unit topology, into $\mathbb{A}$
+({prf:ref}`prop-unit-topology-maps`(ii)), $a(q)$ does not converge to $1$ in
+$\mathbb{A}^\times$.
 :::
 
 In the next two propositions a space is *compact* if each of its open covers
@@ -229,7 +237,9 @@ The following topological rings $A$ are Gelfand rings.
 
 1. Hausdorff topological division rings
    (Chapter III, §6, Exercise 11 of {cite}`Bourbaki1989`), and discrete rings.
-1. Rings with the topology of a complete norm (Theorem 11.12 of {cite}`Warner1993`).
+1. Rings whose topology is given by a complete norm, that is, by a complete
+   metric $(x,y)\mapsto N(x-y)$, where $N$ is a norm on the additive group with
+   $N(xy)\leq N(x)N(y)$ (Definition 1.2 and Theorem 11.12 of {cite}`Warner1993`).
 1. Locally compact Hausdorff rings in which $A^\times$ is open
    (Theorem 11.11 of {cite}`Warner1993`).
 1. Products of finitely many Gelfand rings.
@@ -275,7 +285,8 @@ for which it is a topological group
 *special linear group*
 $\mathrm{SL}_n(R)=\{g\in\mathrm{M}_n(R):\det g=1\}$ carries the topology induced by
 $\mathrm{M}_n(R)$. In this case the entries of $g^{-1}$ are products of
-$\det(g)^{-1}$ and polynomials in the entries of $g$, so the topology of
+$\det(g)^{-1}$ and polynomials in the entries of $g$, and
+$\det(g)^{-1}=\det(g^{-1})$ is a polynomial in those of $g^{-1}$, so the topology of
 $\mathrm{GL}_n(R)$ is also the one induced by the injective map
 $g\mapsto(g,\det(g)^{-1})$ of $\mathrm{GL}_n(R)$ into $\mathrm{M}_n(R)\times R$.
 :::
