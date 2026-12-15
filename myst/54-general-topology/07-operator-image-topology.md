@@ -23,7 +23,11 @@ images are homeomorphic to pre-Hilbert spaces, and universal additive operator i
 unique together with their ambient Banach spaces ([](#sec-toi-prehilbert)); ranges of
 Banach spaces in $\mathbb R^{\mathbb N}$ are covered by compact Haar-meagre sets, and
 finite-dimensional subspaces avoiding a nonclosed range extend to infinite-dimensional ones
-([](#sec-toi-avoidance)). The Borel
+([](#sec-toi-avoidance)). Two operator images of complexity class
+$\mathrm D(\boldsymbol\Pi^0_3)$ have terminal pairs that are not homeomorphic, and an operator
+image of the space of entire functions of complexity class $\boldsymbol\Pi^0_4$ is strongly
+universal for the zero-dimensional spaces of that class
+([](#sec-toi-terminal)). The Borel
 classes of operator images in their targets, and the topologies they carry as
 Fréchet subspaces, are treated in [](#sec-operator-ranges).
 
@@ -1850,3 +1854,442 @@ $H\setminus Y$ is not spaceable. So countability is needed in
 {prf:ref}`prop-toi-finite-avoidance`; compare
 Remark 3.2 of {cite}`KitsonTimoney2011`.
 :::
+
+(sec-toi-terminal)=
+## Terminal models and partial universality
+
+The constructions below give two operator images of complexity class
+$\mathrm D(\boldsymbol\Pi^0_3)$ whose first Solecki subspaces, the terminal stages, carry them
+with different relative classes, and an operator image of complexity class
+$\boldsymbol\Pi^0_4$ with a partial universality property. The Solecki subgroups are those of
+{prf:ref}`def-cc-solecki-subgroups`.
+
+(sec-toi-terminal-ranges)=
+### Two terminal range spaces
+
+:::{prf:definition} The rotation range, Section 9.1 of {cite}`LupiniOperatorImages2026`
+:label: def-toi-rotation-range
+
+Fix an irrational $\theta$, let $R(z)=e^{2\pi i\theta}z$ on the circle $\mathbb T$, and put
+
+$$
+ D_{\mathbb R}f=f-f\circ R,\qquad M_{\mathbb R}=D_{\mathbb R}\bigl(C(\mathbb T,\mathbb R)\bigr),
+ \qquad E_{\mathbb R}=\overline{M_{\mathbb R}}\subseteq C(\mathbb T,\mathbb R).
+$$
+:::
+
+:::{prf:lemma} The rotation terminal range, Lemma 9.1 of {cite}`LupiniOperatorImages2026`
+:label: lem-toi-rotation-terminal
+
+The space $M_{\mathbb R}$ is a proper dense Banach subspace of $E_{\mathbb R}$ of complexity
+class $\boldsymbol\Sigma^0_2$ in $E_{\mathbb R}$.
+:::
+
+:::{prf:proof}
+The kernel of $D_{\mathbb R}$ consists of the constants, so $M_{\mathbb R}$ is the range of the
+induced injective operator on $C(\mathbb T,\mathbb R)/\mathbb R1$. By the theorem of Gottschalk
+and Hedlund ({prf:ref}`thm-gottschalk-hedlund`), as every orbit of $R$ is dense,
+
+$$
+ M_{\mathbb R}=\bigcup_{m\geq1}\Bigl\{g\in E_{\mathbb R}:
+ \Bigl|\sum_{k=0}^{N-1}g(R^kw)\Bigr|\leq m\text{ for all }w\in\mathbb T,\ N\geq1\Bigr\},
+$$
+
+a countable union of closed sets. It is not closed: for integers $q_j$ with
+$e^{2\pi iq_j\theta}\to1$ and $f_j(z)=\operatorname{Re}(z^{q_j})$, the distance of $f_j$ to the
+constants is $1$, while $\|D_{\mathbb R}f_j\|\leq|1-e^{2\pi iq_j\theta}|\to0$, so the induced
+operator is not bounded below. So $M_{\mathbb R}$ is proper and dense in $E_{\mathbb R}$, and by
+{prf:ref}`lem-cc-closed-image` it is not $G_\delta$; its complexity class is therefore
+$\boldsymbol\Sigma^0_2$.
+:::
+
+:::{prf:definition} The split-point test space, Section 9.1 of {cite}`LupiniOperatorImages2026`
+:label: def-toi-split-test-space
+
+For $x=(x_n)_{n\geq1}\in c_0$, put $y_0(x)=0$, $y_n(x)=nx_n$ and
+$\delta_n(x)=y_n(x)-y_{n-1}(x)$ for $n\geq1$, and let
+
+$$
+ \mathcal H=\Bigl\{x\in c_0:y_n(x)\to0,\ \sum_{n\geq1}|\delta_n(x)|<\infty\Bigr\}.
+$$
+:::
+
+:::{prf:lemma} The split-point test space, Lemma 9.2 of {cite}`LupiniOperatorImages2026`
+:label: lem-toi-split-test-space
+
+The space $\mathcal H$ is a dense Banach subspace of $c_0$ of complexity class
+$\mathrm D(\boldsymbol\Pi^0_2)$ in $c_0$.
+:::
+
+:::{prf:proof}
+The set $\mathcal B$ where $\sum_n|\delta_n(x)|<\infty$ is a countable union of closed sets,
+by boundedness of the partial sums, and the condition that $0$ is a cluster point of
+$(y_n(x))_n$ is $G_\delta$; on $\mathcal B$ the sequence $(y_n(x))$ converges, so $\mathcal H$
+is the intersection of the two, in $\mathrm D(\boldsymbol\Pi^0_2)(c_0)$. The norm
+$\|x\|_{\mathcal H}=\|x\|_\infty+\sup_n|nx_n|+\sum_n|\delta_n(x)|$ is complete, and
+$x\mapsto(\delta_n(x))_n$ is an isomorphism onto the closed hyperplane
+$\{a\in\ell^1:\sum_na_n=0\}$, with inverse $x_n=n^{-1}\sum_{k\leq n}a_k$; so $\mathcal H$ is a
+separable Banach space continuously included in $c_0$. If $\mathcal H$ were a countable union
+of closed subsets of $c_0$, the Baire category theorem in $\mathcal H$ would give a closed
+$F\subseteq\mathcal H$ of $c_0$, $h\in\mathcal H$ and $r>0$ with $h+B_{\mathcal H}(r)\subseteq F$.
+The sequences $x^{(N)}$ with $x^{(N)}_n=1/n$ for $n\leq N$ and $0$ otherwise have
+$\|x^{(N)}\|_{\mathcal H}\leq4$, so $(r/8)x^{(N)}\in F-h$; they converge in $c_0$ to
+$(r/(8n))_n\notin\mathcal H$, contrary to the closedness of $F-h$. The finitely supported
+sequences lie in $\mathcal H$, which is therefore a proper dense, hence nonopen, subgroup of
+$c_0$. As $\mathcal H\in\mathrm D(\boldsymbol\Pi^0_2)(c_0)\subseteq\boldsymbol\Pi^0_3(c_0)$,
+{prf:ref}`thm-cc-solecki-minimality` gives $s^{\mathcal H}_1(c_0)=\mathcal H$, while
+$s^{\mathcal H}_0(c_0)=c_0$; so $\mathcal H$ has Solecki rank $1$, and
+{prf:ref}`thm-cc-solecki-rank-classes` gives the complexity class
+$\mathrm D(\boldsymbol\Pi^0_2)$, as $\mathcal H\notin\boldsymbol\Sigma^0_2(c_0)$.
+:::
+
+:::{prf:definition} The split-point range, Section 9.1 of {cite}`LupiniOperatorImages2026`
+:label: def-toi-split-point
+
+Choose distinct odd primes $q_n\geq7$, $n\geq1$, increasing so fast that
+
+$$
+ \frac{(2n-1)|1-e^{2\pi i/q_n}|}{1+\cos(\pi/q_n)}\leq2^{-n}.
+$$ (eq-toi-split-prime-growth)
+
+Let $G=\prod_n\mathbb Z/q_n\mathbb Z$, $\widetilde K=G\times\mathbb Z/2\mathbb Z$, and $\kappa$ the
+translation of $\widetilde K$ by $((1,1,\dots),1)$, a minimal homeomorphism by the Chinese
+remainder theorem. Put $\xi^+=((0,0,\dots),0)$, $\xi^-=(((q_n-1)/2)_n,0)$,
+
+$$
+ C_\varepsilon=\{F\in C(\widetilde K,\mathbb R):F(\xi^+)=F(\xi^-)\},\qquad
+ D_\varepsilon F=F-F\circ\kappa,\qquad M_\varepsilon=D_\varepsilon(C_\varepsilon),
+$$
+
+and $E_\varepsilon=\overline{M_\varepsilon}\subseteq C(\widetilde K,\mathbb R)$. For
+$g\in E_\varepsilon$ let $Q(g)=\sup_{w,m}|\sum_{j<m}g(\kappa^jw)|$. Let $P_N$ be the conditional
+expectation onto the functions of the first $N$ prime coordinates and the colour coordinate,
+and $L_N$ the inverse of $D_\varepsilon$ on the mean-zero functions of that finite quotient,
+modulo constants, and put $b_N(g)=(L_NP_Ng)(\xi^+)-(L_NP_Ng)(\xi^-)$; this is defined, as every
+$g\in E_\varepsilon$ has Haar mean zero, being a limit of coboundaries.
+:::
+
+:::{prf:lemma} The split-point terminal range, Lemma 9.3 of {cite}`LupiniOperatorImages2026`
+:label: lem-toi-split-terminal
+
+The space $M_\varepsilon$ is a proper dense Banach subspace of $E_\varepsilon$ of complexity
+class $\mathrm D(\boldsymbol\Pi^0_2)$ in $E_\varepsilon$.
+:::
+
+:::{prf:proof}
+By the theorem of Gottschalk and Hedlund ({prf:ref}`thm-gottschalk-hedlund`) and the
+uniqueness of transfer functions modulo constants,
+
+$$
+ M_\varepsilon=\{g\in E_\varepsilon:Q(g)<\infty\text{ and }b_N(g)\to0\}:
+$$ (eq-toi-split-terminal-range)
+
+if $g=D_\varepsilon F$, the cocycle sums telescope and
+$b_N(g)=(P_NF)(\xi^+)-(P_NF)(\xi^-)\to F(\xi^+)-F(\xi^-)$; conversely, bounded sums give
+$g=D_\varepsilon F$ with $F$ continuous, and the vanishing limit says $F\in C_\varepsilon$. The
+sets $\{Q\leq m\}$ are closed, so $\{Q<\infty\}$ is a countable union of closed sets, on which
+$(b_N(g))$ converges, so that the condition that $0$ is a cluster point is $G_\delta$; thus
+$M_\varepsilon\in\mathrm D(\boldsymbol\Pi^0_2)(E_\varepsilon)$. For exactness, let
+$\varphi_n(z,i)=\cos(2\pi z_n/q_n)$, $\rho_n=1+\cos(\pi/q_n)$, and
+$r(x)=\sum_n\rho_n^{-1}\delta_n(x)D_\varepsilon\varphi_n$ for $x\in c_0$. By
+{eq}`eq-toi-split-prime-growth`, $r\colon c_0\to E_\varepsilon$ is continuous, and finitely
+supported sequences are mapped into $M_\varepsilon$. Conditional expectation and the
+independence of the prime coordinates give
+
+$$
+ b_N(r(x))=Nx_N,\qquad Q(r(x))=\sum_n|\delta_n(x)|,
+$$ (eq-toi-split-coding)
+
+the second with the value $+\infty$ allowed: finite partial sums have oscillation
+$\sum_{n\leq N}|\delta_n(x)|$; if $Q(r(x))<\infty$, the theorem of Gottschalk and Hedlund gives a
+transfer function, and conditional expectation bounds these oscillations uniformly; if the
+sum is finite, the transfer series converges uniformly, its oscillation is the sum by
+independence, and minimality identifies it with $Q(r(x))$. So $r^{-1}(M_\varepsilon)=\mathcal H$,
+and $M_\varepsilon$ is not a countable union of closed sets, by
+{prf:ref}`lem-toi-split-test-space`. It is a Banach subspace for the quotient norm of
+$C_\varepsilon/\mathbb R1$, the kernel of $D_\varepsilon$ on $C_\varepsilon$ being the constants by
+minimality; it is dense by definition and proper by the reduction. As in the proof of
+{prf:ref}`lem-toi-split-test-space`, {prf:ref}`thm-cc-solecki-minimality`
+and {prf:ref}`thm-cc-solecki-rank-classes` give it Solecki rank $1$ and the complexity class
+$\mathrm D(\boldsymbol\Pi^0_2)$.
+:::
+
+:::{prf:definition} One-chain suspensions, Section 9.1 of {cite}`LupiniOperatorImages2026`
+:label: def-toi-one-chain
+
+Let $Y$ be a nonzero separable Banach space, $E\subseteq Y$ a closed subspace and $B\subseteq E$
+a proper dense Banach subspace. For $d=(d_k)\in c_0(\mathbb N;Y)$ put $S_0(d)=0$ and
+$S_n(d)=\sum_{k<n}d_k$, and let
+
+$$
+ X(Y)=c_0(\mathbb N;Y),\quad
+ P(E)=\{d\in X(Y):S_n(d)\text{ converges to some }g_d\in E\},\quad
+ N(B)=\{d\in P(E):g_d\in B\},
+$$
+
+with the norms $\|d\|_{P(E)}=\sup_n\|S_n(d)\|$ on $P(E)$ and $\|d\|_{P(E)}+\|g_d\|_B$ on
+$N(B)$. Let $\Lambda\colon P(E)\to E$, $\Lambda(d)=g_d$, and $\iota\colon E\to P(E)$,
+$\iota(g)=(g,0,0,\dots)$.
+:::
+
+:::{prf:proposition} One-chain suspension, Proposition 9.4 of {cite}`LupiniOperatorImages2026`
+:label: prop-toi-one-chain-suspension
+
+In {prf:ref}`def-toi-one-chain`, $s^{N(B)}_1(X(Y))=P(E)$, with the norm topology of
+$P(E)$, and $N(B)=\Lambda^{-1}(B)$, $B=\iota^{-1}(N(B))$; so for every class $\Gamma$ of the
+Borel hierarchy or of {prf:ref}`def-cc-complexity-class`, $N(B)\in\Gamma(P(E))$ if and
+only if $B\in\Gamma(E)$, and $N(B)$ has in $P(E)$ the complexity class that $B$ has in $E$. If
+the complexity class of $B$ in $E$ is
+$\boldsymbol\Sigma^0_2$ or $\mathrm D(\boldsymbol\Pi^0_2)$, then $N(B)$ has Solecki rank $2$ in
+$X(Y)$, and complexity class $\mathrm D(\boldsymbol\Pi^0_3)$ there.
+:::
+
+:::{prf:proof}
+The partial-sum map identifies $P(E)$ with a closed subspace of the Banach space of convergent
+sequences in $Y$ with limit in $E$, so its norm is complete and the inclusion into $X(Y)$ is
+continuous; $d\mapsto(d,g_d)$ identifies $N(B)$ with the closed subspace
+$\{(d,b):\Lambda(d)=b\}$ of $P(E)\times B$. The uniform Cauchy condition on $(S_n(d))$ and
+$\operatorname{dist}(S_n(d),E)\to0$ show that $P(E)\in\boldsymbol\Pi^0_3(X(Y))$. The range
+$N(B)$ is dense in $X(Y)$: keep the coordinates of $d$ below $m$, add $L$ copies of
+$-S_m(d)/L$ and then zeros; the result has sum $0$, lies in $N(B)$, and tends to $d$ as $m$
+and then $L$ grow. The same return ramps give
+$B_{P(E)}(r)\subseteq\overline{B_{N(B)}(r)}$, the closure in $X(Y)$, for every $r>0$. Also
+$N(B)$ is dense in $P(E)$: if $b_j\to g_d$ with $b_j\in B$, then
+$d-\iota(g_d-b_j)\in N(B)$ tends to $d$. So for $p\in P(E)$ and $r>0$ there is $b\in N(B)$ with
+$p-b\in B_{P(E)}(r)\subseteq\overline{B_{N(B)}(r)}$, and $p$ lies in
+$b+\overline{B_{N(B)}(r)}$, one of the sets in the formula for $s_1$ in
+{prf:ref}`def-cc-solecki-subgroups`; so $P(E)\subseteq s^{N(B)}_1(X(Y))$, and the reverse
+inclusion holds by minimality ({prf:ref}`thm-cc-solecki-minimality`), the Polish topology
+being the norm topology by uniqueness. The identities for $\Lambda$ and $\iota$ are immediate,
+and they transfer membership and nonmembership in each Borel class.
+
+The stage is strict: for $y\neq0$ the sequence $(y/(k+1))_k$ lies in $X(Y)\setminus P(E)$. If
+the complexity class of $B$ is $\boldsymbol\Sigma^0_2$ or $\mathrm D(\boldsymbol\Pi^0_2)$, then $N(B)$
+is a proper dense member of $\mathrm D(\boldsymbol\Pi^0_2)(P(E))\subseteq\boldsymbol\Pi^0_3(P(E))$,
+so $s^{N(B)}_2(X(Y))=s^{N(B)}_1(P(E))=N(B)$ by {prf:ref}`thm-cc-solecki-minimality`, and
+the Solecki rank is $2$. As $N(B)\in\mathrm D(\boldsymbol\Pi^0_2)(P(E))$,
+{prf:ref}`thm-cc-solecki-rank-classes` makes the complexity class $\boldsymbol\Sigma^0_3$ or
+$\mathrm D(\boldsymbol\Pi^0_3)$, and the latter unless $N(B)\in\boldsymbol\Sigma^0_3(X(Y))$. To exclude $\boldsymbol\Sigma^0_3$, fix $y\neq0$ and for
+$a\in[0,1]^{\mathbb N}$ let $d(a)$ consist, for $n=1,2,\dots$, of $n$ increments $a_ny/n$
+followed by $n$ increments $-a_ny/n$. This is continuous into $c_0(\mathbb N;Y)$, the
+increments of block $n$ having norm at most $\|y\|/n$; the partial sums return to $0$ after
+each block and reach $a_ny$ in it, so they converge, then to $0\in B$, if and only if
+$a_n\to0$. The set of null sequences in $[0,1]^{\mathbb N}$ is $\boldsymbol\Pi^0_3$-complete: the
+coding $a_{\langle n,m\rangle}=x_{n,m}/n$ reduces to it the set of arrays
+$x\in2^{\mathbb N\times\mathbb N}$ with rows of finite support, which is in
+$\boldsymbol\Pi^0_3\setminus\boldsymbol\Sigma^0_3$ (Lemma 5.7 of {cite}`LupiniJEMS2026`), hence
+$\boldsymbol\Pi^0_3$-complete ({prf:ref}`thm-wadge-complete`). So
+$N(B)\notin\boldsymbol\Sigma^0_3(X(Y))$, and its complexity class is $\mathrm D(\boldsymbol\Pi^0_3)$.
+:::
+
+Applied to the triples $(C(\mathbb T,\mathbb R),E_{\mathbb R},M_{\mathbb R})$ and
+$(C(\widetilde K,\mathbb R),E_\varepsilon,M_\varepsilon)$, {prf:ref}`prop-toi-one-chain-suspension`
+gives Banach subspaces $N_{\mathbb R}\subseteq P_{\mathbb R}\subseteq X_{\mathbb R}$ and
+$N_\varepsilon\subseteq P_\varepsilon\subseteq X_\varepsilon$ of complexity class
+$\mathrm D(\boldsymbol\Pi^0_3)$ in $X_{\mathbb R}$ and $X_\varepsilon$, of complexity classes
+$\boldsymbol\Sigma^0_2$ in $P_{\mathbb R}$ and $\mathrm D(\boldsymbol\Pi^0_2)$ in $P_\varepsilon$, by
+{prf:ref}`lem-toi-rotation-terminal` and {prf:ref}`lem-toi-split-terminal`.
+
+:::{prf:proposition} Terminal models, Proposition 9.5 of {cite}`LupiniOperatorImages2026`
+:label: prop-toi-terminal-models
+
+The pairs $(P_{\mathbb R},N_{\mathbb R})$ and $(P_\varepsilon,N_\varepsilon)$ are not
+homeomorphic, while, with the topologies of $P_{\mathbb R}$ and $P_\varepsilon$, the spaces
+$N_{\mathbb R}$ and $N_\varepsilon$ are both homeomorphic to $\Sigma\times(-1,1)^{\mathbb N}$.
+Moreover, for every separable Banach space $Y\neq\{0\}$ and linear subspace $B\subseteq Y$, the
+set $\mathcal N_1(B)$ of the $d\in c_0(\mathbb N;Y)$ whose partial sums converge to a point
+of $B$ is homeomorphic to $\mathcal N_1(B)\times(-1,1)^{\mathbb N}$.
+:::
+
+:::{prf:proof}
+The relative classes $\boldsymbol\Sigma^0_2$ and $\mathrm D(\boldsymbol\Pi^0_2)$ of $N_{\mathbb R}$ and
+$N_\varepsilon$ are exact, so the pairs are not homeomorphic. The induced injective operator
+$\overline D_{\mathbb R}\colon C(\mathbb T,\mathbb R)/\mathbb R1\to E_{\mathbb R}$ is not compact: for
+integers $n_k$ with $|1-e^{2\pi in_k\theta}|\geq1$ and $f_k(z)=\operatorname{Re}(z^{n_k})$, the
+classes of the $f_k$ have norm one, and the $n_k$th Fourier coefficient of $D_{\mathbb R}f_k$ has
+modulus at least $1/2$, so no subsequence of $(D_{\mathbb R}f_k)$ converges uniformly, by the
+Riemann–Lebesgue lemma. If $M_{\mathbb R}$ were a countable union of compact sets $K_j$, the
+Baire category theorem would give $x$, $r>0$ and $j$ with
+$\overline D_{\mathbb R}(x+rB_0)\subseteq K_j$, $B_0$ the unit ball, and $\overline D_{\mathbb R}$
+would be compact. So $M_{\mathbb R}$ is not $\sigma$-compact, and neither is $N_{\mathbb R}$,
+which contains the closed copy $\iota(M_{\mathbb R})=\iota(E_{\mathbb R})\cap N_{\mathbb R}$. As
+$N_{\mathbb R}$ is a countable union of closed subsets of $P_{\mathbb R}$, the classification
+(Theorem 3.1 of {cite}`BDP2000`) gives $N_{\mathbb R}\cong\Sigma\times(-1,1)^{\mathbb N}$. The range
+$N_\varepsilon$ is not a countable union of closed subsets of $P_\varepsilon$, hence not
+$\sigma$-compact, and the two remaining cases of the same theorem give
+$N_\varepsilon\cong\Sigma\times(-1,1)^{\mathbb N}$ or
+$(-1,1)^{\mathbb N}\times\Sigma\times(-1,1)^{\mathbb N}$, the same space. For the last
+assertion, the map $\Phi(d)=((d_{2n}+d_{2n+1})_n,(d_{2n})_n)$ is a linear homeomorphism of
+$c_0(\mathbb N;Y)$ onto its square, with inverse $d_{2n}=b_n$, $d_{2n+1}=a_n-b_n$, and the
+partial sums of $d$ converge if and only if those of the block sums $a$ do, with the same
+limit; so $\Phi(\mathcal N_1(B))=\mathcal N_1(B)\times c_0(\mathbb N;Y)$, and
+$c_0(\mathbb N;Y)$, an infinite-dimensional separable Banach space, is homeomorphic to
+$(-1,1)^{\mathbb N}$ (Chapter VI, Theorem 5.2 of {cite}`BessagaPelczynski1975`).
+:::
+
+These are statements about the topologies of the terminal stages: whether $N_{\mathbb R}$ and
+$N_\varepsilon$ are homeomorphic with the topologies of $X_{\mathbb R}$ and $X_\varepsilon$ is
+not decided.
+
+(sec-toi-protected-universality)=
+### A protected Taylor image
+
+Let $\mathcal O(\mathbb C)$ be the Fréchet space of entire functions, with uniform
+convergence on compact sets, and for $f(z)=\sum_jx_jz^j$ let $\varepsilon_j(f)=x_j$.
+
+:::{prf:lemma} Rigidity of images of entire functions, Lemma 9.6 of {cite}`LupiniOperatorImages2026`
+:label: lem-toi-entire-rigidity
+
+Let $F$ be a separable Fréchet space and $T\colon\mathcal O(\mathbb C)\to F$ an injective
+operator with $T(\mathcal O(\mathbb C))\in\mathrm D(\boldsymbol\Pi^0_2)(F)$. Then $T$ is an
+isomorphism onto its range, which is closed in $F$.
+:::
+
+:::{prf:proof}
+By Theorem 1.8 of {cite}`BDP2000`, $T$ is a strong $G_\delta$-embedding. If it were not an
+isomorphism onto its range, Lemma 1.10 of {cite}`Banakh2000` would give an infinite-dimensional
+closed subspace $E_0$ of $\mathcal O(\mathbb C)$ on which $T_0=T|_{E_0}$ is compact. The space
+$E_0$ is nuclear, hence not normable, as an infinite-dimensional nuclear Banach space would have
+a compact identity. Strong $G_\delta$-embeddedness passes to $T_0$, so
+$T_0(E_0)\in\mathrm D(\boldsymbol\Pi^0_2)$ by Theorem 1.8 of {cite}`BDP2000` again; but
+(Theorems 2.1 and 5.1 of {cite}`Banakh2000`) show that $T_0(E_0)$ is homeomorphic to
+$\Sigma^{\mathbb N}$ and universal for the absolute class $\boldsymbol\Pi^0_3$, so it contains a
+closed copy of a space of the absolute class $\boldsymbol\Pi^0_3$ that is not in the absolute
+class $\boldsymbol\Sigma^0_3$, which is impossible, as
+$\mathrm D(\boldsymbol\Pi^0_2)\subseteq\boldsymbol\Sigma^0_3$ and the absolute class
+$\boldsymbol\Sigma^0_3$ is closed under closed subspaces ({prf:ref}`lem-toi-closed-hereditary`).
+So $T$ is an isomorphism onto its range, which is complete and hence closed
+({prf:ref}`lem-cc-closed-image`). The cited results apply to the underlying real spaces, and the
+inverse of a complex-linear bijection is complex-linear.
+:::
+
+:::{prf:definition} The protected depth-two image, Section 9.2 of {cite}`LupiniOperatorImages2026`
+:label: def-toi-protected-image
+
+Choose pairwise distinct positive integers $N_n$ and $N_{n,k}$, $n,k\geq1$, and put
+$g_n=\varepsilon_0+\tfrac1n\varepsilon_{N_n}$ and $g_{n,k}=g_n+e^{nN_{n,k}}\varepsilon_{N_{n,k}}$. Let
+$U$ be the set of $j\in\mathbb N$ other than $0$, the $N_n$ and the $N_{n,k}$, let $M_2$ be the
+span of the $g_{n,k}$ and of the $\varepsilon_j$ with $j\in U$, enumerate these generators as
+$(f_j)_{j\in\mathbb N}$, and let
+
+$$
+ J_2\colon\mathcal O(\mathbb C)\to\mathbb C^{\mathbb N},\qquad J_2(f)=(f_j(f))_j.
+$$ (eq-toi-protected-J2)
+:::
+
+:::{prf:proposition} The protected depth-two image, Proposition 9.7 of {cite}`LupiniOperatorImages2026`
+:label: prop-toi-protected-pi4
+
+The operator $J_2$ is compact and injective, has dense range, and its range has complexity
+class $\boldsymbol\Pi^0_4$ in $\mathbb C^{\mathbb N}$.
+:::
+
+:::{prf:proof}
+The seminorms $p_m(f)=\sum_j|x_j|e^{mj}$ define the topology of $\mathcal O(\mathbb C)$, whose
+dual is $\bigcup_mD_m$, with $D_m$ the space of sequences $u$ with
+$\|u\|_m^*=\sup_j|u_j|e^{-mj}<\infty$. If $u_i\to u$ weak-star, the uniform boundedness
+principle gives $m$ and $C$ with $\|u_i\|_m^*,\|u\|_m^*\leq C$, and then
+$|(u_i)_j-u_j|e^{-(m+1)j}\leq2Ce^{-j}$ gives $\|u_i-u\|_{m+1}^*\to0$; conversely, convergence in
+some $D_m$ implies weak-star convergence. Put $\beta_\varnothing(u)=u_0$, $\beta_n(u)=nu_{N_n}$
+and $\beta_{n,k}(u)=e^{-nN_{n,k}}u_{N_{n,k}}$. Every $u\in M_2$ satisfies
+
+$$
+ \beta_\varnothing(u)=\sum_n\beta_n(u),\qquad\beta_n(u)=\sum_k\beta_{n,k}(u).
+$$ (eq-toi-depth-two-flow)
+
+If $(u_i)$ satisfies both and converges weak-star to $u$, with $\|u_i\|_m^*\leq C$, then
+$\sum_{n>K}|\beta_n(u_i)|\leq C\sum_{n>K,k}e^{-N_{n,k}}$ for $K>m$, uniformly in $i$, as the
+$N_{n,k}$ are distinct; so the first identity passes to the limit, every element of
+$(M_2)_{(1)}$ satisfies it, $\varepsilon_0$ does not, and $(M_2)_{(1)}\neq\mathcal O(\mathbb C)^*$.
+On the other hand $g_{n,k}\to g_n$ in $D_{n+1}$ as $k\to\infty$, and $g_n\to\varepsilon_0$ in $D_0$;
+so $g_n\in(M_2)_{(1)}$, $\varepsilon_0\in(M_2)_{(2)}$, and
+$\varepsilon_{N_{n,k}}=e^{-nN_{n,k}}(g_{n,k}-g_n)$ and the $\varepsilon_j$ with $j\in U$ lie in
+$(M_2)_{(1)}$. For $h\in D_m$, let $A_L=\{n:N_n\leq L\}\cup\{1,\dots,L\}$,
+$S_L=h_0-\sum_{n\in A_L}nh_{N_n}$, choose $r_L\notin A_L$ with $N_{r_L}>L$ and
+$r_L^{-1}|S_L|e^{-(m+1)N_{r_L}}<1/L$, and put
+
+$$
+ u_L=\sum_{n\in A_L}nh_{N_n}g_n+S_Lg_{r_L}+
+ \sum_{\substack{0<j\leq L\\ j\notin\{N_n:n\geq1\}}}h_j\varepsilon_j\in(M_2)_{(1)};
+$$
+
+then $\|u_L-h\|_{m+1}^*\to0$, so $(M_2)_{(2)}=\mathcal O(\mathbb C)^*$.
+
+The coordinates $N_{n,k}$ make the generators linearly independent. If all the generators vanish
+at $f=\sum_jx_jz^j$, then letting $k\to\infty$ in $g_{n,k}(f)=0$, by the decay of the
+coefficients, gives $g_n(f)=0$, so $x_0+x_{N_n}/n=0$ for all $n$, whence $x_0=0=x_{N_n}$, and
+then all coefficients vanish; so $J_2$ is injective. By independence the projections of the
+range on finitely many coordinates are onto, so the range is dense. As
+$J_2^*((\mathbb C^{\mathbb N})^*)=M_2$, {prf:ref}`thm-cc-oi-saint-raymond` puts the range in
+$\boldsymbol\Pi^0_4\setminus\boldsymbol\Pi^0_3$, so by {prf:ref}`thm-cc-solecki-minimality` its
+Solecki rank is $2$. If its complexity class were not $\boldsymbol\Pi^0_4$, then by
+{prf:ref}`thm-cc-solecki-rank-classes` it would belong to $\mathrm D(\boldsymbol\Pi^0_2)(H)$ for
+$H=s^{J_2(\mathcal O(\mathbb C))}_1(\mathbb C^{\mathbb N})$. By
+{prf:ref}`cor-cc-oi-solecki-models`, $H$ with its Polish topology is a separable Fréchet
+space through which $J_2$ factors as an injective operator, so
+{prf:ref}`lem-toi-entire-rigidity` would make the range closed in $H$, in which it is dense,
+and then equal to $H$, contrary to its rank. Finally, each $f_j$ is a finite combination of Taylor
+coefficients, so the image of the unit ball of $p_0$ is bounded in each coordinate, hence
+relatively compact in $\mathbb C^{\mathbb N}$, and $J_2$ is compact.
+:::
+
+:::{prf:proposition} Zero-dimensional universality of countable powers, Proposition 9.8 of {cite}`LupiniOperatorImages2026`
+:label: prop-toi-zero-dimensional-power
+
+Let $T\colon X\to Y$ be an injective operator between separable Fréchet spaces, $N=TX$, and
+$2\leq\alpha<\omega_1$, and suppose that $N\notin\boldsymbol\Pi^0_{1+\xi}(Y)$ for every $\xi<\alpha$.
+Then $N^{\mathbb N}\subseteq Y^{\mathbb N}$ contains a closed copy of every zero-dimensional space
+of the absolute class $\boldsymbol\Pi^0_{1+\alpha}$.
+:::
+
+:::{prf:proof}
+Embed such a space $P$ in $2^{\mathbb N}$ and write $P=\bigcap_nA_n$ with
+$A_n\in\boldsymbol\Sigma^0_{1+\eta_n}(2^{\mathbb N})$ and $\eta_n<\alpha$. As
+$N\notin\boldsymbol\Pi^0_{1+\eta_n}(Y)$, the separation theorem of Louveau and Saint Raymond, as
+used in Claim B of the proof of Theorem 1.3 of {cite}`BDP2000`, gives continuous maps
+$f_n\colon2^{\mathbb N}\to Y$ with $f_n(A_n)\subseteq N$ and
+$f_n(2^{\mathbb N}\setminus A_n)\subseteq Y\setminus N$. For $f=(f_n)_n$,
+$f^{-1}(N^{\mathbb N})=P$, and $z\mapsto(z,f(z))$ is a closed embedding of $P$ into
+$2^{\mathbb N}\times N^{\mathbb N}$. The nonzero linear space $N$ contains a closed copy $C$ of
+$2^{\mathbb N}$ in a line, so $C\times N^{\mathbb N}$ is closed in
+$N\times N^{\mathbb N}\cong N^{\mathbb N}$.
+:::
+
+:::{prf:lemma} Strong zero-dimensional universality, Lemma 9.9 of {cite}`LupiniOperatorImages2026`
+:label: lem-toi-zero-dimensional-strong-universality
+
+Let $N$ be an infinite-dimensional separable metrizable locally convex linear subspace of a
+Polish linear space $Y$, let $\xi\geq3$, and let $\Gamma$ be $\boldsymbol\Sigma^0_\xi$ or
+$\boldsymbol\Pi^0_\xi$. If $N$ is a Borel subset of $Y$ and is $\Gamma$-hard, then $N$ is strongly
+universal for the class of zero-dimensional spaces of the absolute class $\Gamma$.
+:::
+
+:::{prf:proof}
+Embed such a space as $P\in\Gamma(2^{\mathbb N})$. The theorem on injective Borel tests gives a
+topological embedding $j\colon2^{\mathbb N}\to Y$ with $j^{-1}(N)=P$
+(Exercise 26.11 and Theorem 28.19 of {cite}`Kechris1995`), Remark 2.13 of {cite}`BanakhCauty2000`.
+As $j(2^{\mathbb N})$ is compact, $j(P)=j(2^{\mathbb N})\cap N$ is closed in $N$ and totally
+bounded, and $j|_P$ is a homeomorphism onto it; so $P\in\mathcal F_{\mathrm{tb}}(N)$, and
+Theorem 2.1(1) of {cite}`BanakhCauty1997` gives strong universality for $P$.
+:::
+
+:::{prf:corollary} Strong universality of the protected image, Corollary 9.10 of {cite}`LupiniOperatorImages2026`
+:label: cor-toi-protected-universality
+
+The range $N=J_2(\mathcal O(\mathbb C))$ is strongly universal for the separable
+$\sigma$-compact metrizable spaces and for the zero-dimensional spaces of the absolute class
+$\boldsymbol\Pi^0_4$.
+:::
+
+:::{prf:proof}
+By {prf:ref}`prop-toi-protected-pi4`, $N$ is a proper dense operator image, hence
+noncomplete, and {prf:ref}`prop-toi-operator-small-universal` gives strong
+$\sigma$-compact universality. As $N\in\boldsymbol\Pi^0_4\setminus\boldsymbol\Sigma^0_4$, Wadge's theorem,
+in the form for arbitrary Polish spaces (Theorem 22.10 and Exercises 22.11 and 24.20 of {cite}`Kechris1995`)
+(see {prf:ref}`def-complete-set` and {prf:ref}`thm-wadge-complete`),
+makes $N$ $\boldsymbol\Pi^0_4$-hard, and
+{prf:ref}`lem-toi-zero-dimensional-strong-universality` applies.
+:::
+
+This gives neither universality for all the spaces of the absolute class $\boldsymbol\Pi^0_4$ nor
+absorption for that class.
