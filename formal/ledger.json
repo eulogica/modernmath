@@ -973,6 +973,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContinuousMulEquiv.quotientKerEquivRange",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Strict/Group.lean",
+  "kind": "def",
+  "line": 66,
+  "labels": [
+   "prop:strict-morphisms"
+  ],
+  "sha256": "1c9c949f9cc43b329b8b1be18d919c701fe38520941ee18d4d26ae9cdb960b5e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousOn.measurableEmbedding",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
@@ -2781,6 +2794,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "GroupTopology.coinduced",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/GroupTopology.lean",
+  "kind": "def",
+  "line": 188,
+  "labels": [
+   "prop:final-group-topology"
+  ],
+  "sha256": "2ddba3a32b48703901df2f264d79db188b28177337f6ab5dc221830912492b85",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GroupTopology.coinduced_continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/GroupTopology.lean",
+  "kind": "theorem",
+  "line": 193,
+  "labels": [
+   "prop:final-group-topology"
+  ],
+  "sha256": "d4db6f64fe675b5aa8e0ebaaa1ee879d9d8edfed5fb388a836c73081b10637a1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GroupTopology.toTopologicalSpace_sInf",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/GroupTopology.lean",
+  "kind": "theorem",
+  "line": 146,
+  "labels": [
+   "prop:final-group-topology"
+  ],
+  "sha256": "b7b221a1f27030ca8d58a254e07498a3728e78cb0a1bd4b682f566ca0b321224",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "HasCountableSeparatingOn",
   "source": "mathlib",
   "file": "Mathlib/Order/Filter/CountableSeparatingOn.lean",
@@ -3627,6 +3679,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsOpenQuotientMap.isQuotientMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/OpenQuotient.lean",
+  "kind": "theorem",
+  "line": 38,
+  "labels": [
+   "prop:quotient-homomorphisms-open"
+  ],
+  "sha256": "aeb469267c9b58781628ca31619907be4aca64079296a72025669105d2117709",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsPreconnected.preperfect_of_nontrivial",
   "source": "mathlib",
   "file": "Mathlib/Topology/Perfect.lean",
@@ -3751,7 +3816,8 @@
   "kind": "lemma",
   "line": 149,
   "labels": [
-   "prop:continuous-homomorphisms"
+   "prop:continuous-homomorphisms",
+   "prop:strict-morphisms"
   ],
   "sha256": "d3225734f7385f9c9e34840620b9074052e06b9998e354e37cc85eebfac7e18a",
   "group": 2,
@@ -4580,6 +4646,84 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MonoidHom.isOpenQuotientMap_of_isQuotientMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/Neighborhood.lean",
+  "kind": "lemma",
+  "line": 169,
+  "labels": [
+   "prop:quotient-homomorphisms-open"
+  ],
+  "sha256": "7dacb1a763cbfff30c9bca248ef47dac751bcecf67285de0fd3303e052d5362b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MonoidHom.isStrictMap_iff_isEmbedding_kerLift",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Strict/Group.lean",
+  "kind": "lemma",
+  "line": 42,
+  "labels": [
+   "prop:strict-morphisms"
+  ],
+  "sha256": "9f9302111daf3338e0750d78070d81566419c265ddc2b3e7bd637e8cdccd96c2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MonoidHom.isStrictMap_iff_isHomeomorph_quotientKerEquivRange",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Strict/Group.lean",
+  "kind": "lemma",
+  "line": 54,
+  "labels": [
+   "prop:strict-morphisms"
+  ],
+  "sha256": "c5a86fa1ccd024ca9afaa416acc68edb7cf3d499f7457628ddb9d4be79e3f41e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MonoidHom.isStrictMap_iff_isOpenQuotientMap_rangeRestrict",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Strict/Group.lean",
+  "kind": "lemma",
+  "line": 76,
+  "labels": [
+   "prop:strict-morphisms"
+  ],
+  "sha256": "c1f6cf1bb2e0cf99866e055d2f0e5497f8a1c5ada0b4fb8901debc03831e11a3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MonoidHom.isStrictMap_prodMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Strict/Group.lean",
+  "kind": "lemma",
+  "line": 98,
+  "labels": [
+   "cor:strict-morphisms-products"
+  ],
+  "sha256": "69a0b876d64e9e0d90f3795da259e7f7d27ed2d6986996489fb2db2d9fa4fd0a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MonoidHom.isStrictMap_prodMap_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Strict/Group.lean",
+  "kind": "lemma",
+  "line": 87,
+  "labels": [
+   "cor:strict-morphisms-products"
+  ],
+  "sha256": "9c126e1b34f343df9da8ebd7712a2fe45f0c8f78a3ec0b0c382d9e5813c39ef7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MonoidHom.uniformContinuous_of_continuousAt_one",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
@@ -4733,6 +4877,97 @@
    "prop:action-period"
   ],
   "sha256": "faf2d8aed6a5995de976b5bfaff84e50f77dce26fea881cf740831714b470f78",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OpenNormalSubgroup.instSemilatticeInfOpenNormalSubgroup",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/OpenSubgroup.lean",
+  "kind": "instance",
+  "line": 525,
+  "labels": [
+   "prop:operations-open-subgroups"
+  ],
+  "sha256": "cb8e2590adc5c8e9da0ff5768d112daf302f8ee90a381370783983427c3c693d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OpenNormalSubgroup.instSemilatticeSupOpenNormalSubgroup",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/OpenSubgroup.lean",
+  "kind": "instance",
+  "line": 534,
+  "labels": [
+   "prop:operations-open-subgroups"
+  ],
+  "sha256": "2b5c8640440761ed229a40badf49937a2bd1b5119cc9829e0e660f4ea0d009b1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OpenSubgroup.comap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/OpenSubgroup.lean",
+  "kind": "def",
+  "line": 218,
+  "labels": [
+   "prop:operations-open-subgroups"
+  ],
+  "sha256": "2a9e6f5cb0e8b2f88c8e1ec5ea11aa1234aa128b397a2d37e765524ba9d601cc",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OpenSubgroup.iInfOfFinite",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/OpenSubgroup.lean",
+  "kind": "abbrev",
+  "line": 248,
+  "labels": [
+   "prop:operations-open-subgroups"
+  ],
+  "sha256": "2a866c587304d7876dcaf3e4e1eea87507033f696a18b4e7b8ebe3f209ae38c8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OpenSubgroup.instSemilatticeInfOpenSubgroup",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/OpenSubgroup.lean",
+  "kind": "instance",
+  "line": 201,
+  "labels": [
+   "prop:operations-open-subgroups"
+  ],
+  "sha256": "e1b92c34038980b3b2a01c780624db950b9c87b92d7bbf63dd1fc49f6473ad5b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OpenSubgroup.prod",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/OpenSubgroup.lean",
+  "kind": "def",
+  "line": 161,
+  "labels": [
+   "prop:operations-open-subgroups"
+  ],
+  "sha256": "840099db0caf077d75ce89f9cd5f75b5c5f788a2c92cf8b5f49d010c720dc451",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OpenSubgroup.toSubgroup_sup",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/OpenSubgroup.lean",
+  "kind": "theorem",
+  "line": 428,
+  "labels": [
+   "prop:operations-open-subgroups"
+  ],
+  "sha256": "669fc98be835f3375ed2d01370d6201aedbb6a03d9df607fa2cbb6462fba10c7",
   "group": 2,
   "review": "Mathlib"
  },
@@ -5777,6 +6012,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Subgroup.discreteTopology_iff_of_finiteIndex",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/IsUniformGroup/DiscreteSubgroup.lean",
+  "kind": "lemma",
+  "line": 61,
+  "labels": [
+   "prop:finite-index-discrete"
+  ],
+  "sha256": "d2769e49be1f393da02f35644061a52a95d01ed48c025818610a0c78e557d495",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.discreteTopology_iff_of_isFiniteRelIndex",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/IsUniformGroup/DiscreteSubgroup.lean",
+  "kind": "lemma",
+  "line": 70,
+  "labels": [
+   "prop:finite-index-discrete"
+  ],
+  "sha256": "f6a1a0a95af169b7d7681568e2556bcf917ef3f154cd56a21f55cacb122921e6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Subgroup.isClosed_of_discreteTopology",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/OpenSubgroup.lean",
@@ -5829,6 +6090,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Subgroup.isOpen_mono",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/OpenSubgroup.lean",
+  "kind": "theorem",
+  "line": 281,
+  "labels": [
+   "prop:operations-open-subgroups"
+  ],
+  "sha256": "4964fc16005523b1b520dc7ac7928aca3fb154303de75109823b17dccbd3be40",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Subgroup.isOpen_of_isClosed_of_finiteIndex",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/ClosedSubgroup.lean",
@@ -5864,6 +6138,71 @@
    "prop:closures-in-groups"
   ],
   "sha256": "1c896541c94ddeffbb0e98648b44a35c786605d01f7efe570cb4b4158524b931",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.normalCore_isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/ClosedSubgroup.lean",
+  "kind": "lemma",
+  "line": 99,
+  "labels": [
+   "prop:normal-core-closed"
+  ],
+  "sha256": "06f381239c0b2ec118e8b91525259f5de7cff7bdfe144c04eac0a432c688f7bf",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.normalCore_le",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Group/Subgroup/Basic.lean",
+  "kind": "theorem",
+  "line": 740,
+  "labels": [
+   "prop:normal-core-closed"
+  ],
+  "sha256": "e18279bc2add11e9f43a629d5210d0cc59054a0bc1b0fdfb18dfb284b899ac6a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.normal_le_normalCore",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Group/Subgroup/Basic.lean",
+  "kind": "theorem",
+  "line": 750,
+  "labels": [
+   "prop:normal-core-closed"
+  ],
+  "sha256": "9c3368fce4c6f9e7cbce70d525facd2e71d75d4e4dc4cdafd742dae99e837fdd",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.quotient_finite_of_isOpen",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/OpenSubgroup.lean",
+  "kind": "lemma",
+  "line": 313,
+  "labels": [
+   "prop:compact-open-subgroups"
+  ],
+  "sha256": "9721b282a67aea14934d81726c5f54a65290a31c4d1519eda6129737ed298db6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.quotient_finite_of_isOpen'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/OpenSubgroup.lean",
+  "kind": "lemma",
+  "line": 324,
+  "labels": [
+   "prop:compact-open-subgroups"
+  ],
+  "sha256": "fffa665f9a5b3e8eafbae7393eed3930a7acc71a0359b6a20ed7dcfb846dabcc",
   "group": 2,
   "review": "Mathlib"
  },
@@ -6007,6 +6346,19 @@
    "prop:baire-subspaces"
   ],
   "sha256": "f67587208431158695413dd6d5401d8dc30967ebcb27eabf4879da6d26cc4ea0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsStrictMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Strict/Basic.lean",
+  "kind": "def",
+  "line": 50,
+  "labels": [
+   "prop:strict-morphisms"
+  ],
+  "sha256": "811d93c2a36a106f1df14a36a93b6c76a8e6cd02787785492f5ea4d91c8f7152",
   "group": 2,
   "review": "Mathlib"
  },

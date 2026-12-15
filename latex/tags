@@ -4743,3 +4743,11 @@ J01P prop:tree-operations
 933K def:countably-generated
 933L prop:countably-generated
 933M prop:countably-generated-cantor
+F09N prop:final-group-topology
+F09O prop:operations-open-subgroups
+F09P prop:normal-core-closed
+F09Q prop:finite-index-discrete
+F09R prop:compact-open-subgroups
+F09S prop:quotient-homomorphisms-open
+F09T prop:strict-morphisms
+F09U cor:strict-morphisms-products
