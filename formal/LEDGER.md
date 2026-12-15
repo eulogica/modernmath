@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 22 | 22 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 541 | 62 | 0 | 603 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 572 | 62 | 0 | 634 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -105,6 +105,7 @@ group.
 | `ContinuousLinearMap.exists_preimage_norm_le` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/Banach.lean`, line 165 | `thm:open-mapping` | Mathlib |  |
 | `ContinuousLinearMap.isOpenMap` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/Banach.lean`, line 232 | `thm:open-mapping` | Mathlib |  |
 | `ContinuousMulEquiv` | Mathlib | structure | `Mathlib/Topology/Algebra/ContinuousMonoidHom.lean`, line 306 | `def:topological-group` | Mathlib |  |
+| `ContinuousMulEquiv.quotientKerEquivRange` | Mathlib | def | `Mathlib/Topology/Maps/Strict/Group.lean`, line 66 | `prop:strict-morphisms` | Mathlib |  |
 | `ContinuousOn.measurableEmbedding` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 865 | `thm:lusin-souslin` | Mathlib |  |
 | `Dense.inter_of_Gδ` | Mathlib | theorem | `Mathlib/Topology/Baire/Lemmas.lean`, line 227 | `prop:baire-countable` | Mathlib |  |
 | `Descriptive.Tree.mem_of_append` | Mathlib | lemma | `Mathlib/SetTheory/Descriptive/Tree.lean`, line 44 | `def:tree` | Mathlib |  |
@@ -244,6 +245,9 @@ group.
 | `GroupFilterBasis.nhds_eq` | Mathlib | theorem | `Mathlib/Topology/Algebra/FilterBasis.lean`, line 149 | `thm:identity-neighbourhoods` | Mathlib |  |
 | `GroupFilterBasis.topology` | Mathlib | def | `Mathlib/Topology/Algebra/FilterBasis.lean`, line 145 | `thm:identity-neighbourhoods` | Mathlib |  |
 | `GroupTopology` | Mathlib | structure | `Mathlib/Topology/Algebra/Group/GroupTopology.lean`, line 36 | `def:topological-group` | Mathlib |  |
+| `GroupTopology.coinduced` | Mathlib | def | `Mathlib/Topology/Algebra/Group/GroupTopology.lean`, line 188 | `prop:final-group-topology` | Mathlib |  |
+| `GroupTopology.coinduced_continuous` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/GroupTopology.lean`, line 193 | `prop:final-group-topology` | Mathlib |  |
+| `GroupTopology.toTopologicalSpace_sInf` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/GroupTopology.lean`, line 146 | `prop:final-group-topology` | Mathlib |  |
 | `HasCountableSeparatingOn` | Mathlib | class | `Mathlib/Order/Filter/CountableSeparatingOn.lean`, line 87 | `def:countably-generated` | Mathlib |  |
 | `Homeomorph.inv` | Mathlib | def | `Mathlib/Topology/Algebra/Group/ContinuousInv.lean`, line 182 | `prop:translations` | Mathlib |  |
 | `Homeomorph.mulLeft` | Mathlib | def | `Mathlib/Topology/Algebra/Group/Basic.lean`, line 54 | `prop:translations` | Mathlib |  |
@@ -309,6 +313,7 @@ group.
 | `IsOpen.polishSpace` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Polish.lean`, line 321 | `thm:gdelta-polish` | Mathlib |  |
 | `IsOpen.preperfect` | Mathlib | theorem | `Mathlib/Topology/Perfect.lean`, line 135 | `prop:perfect-space` | Mathlib |  |
 | `IsOpenQuotientMap.baireSpace` | Mathlib | theorem | `Mathlib/Topology/Baire/Lemmas.lean`, line 131 | `prop:baire-subspaces` | Mathlib |  |
+| `IsOpenQuotientMap.isQuotientMap` | Mathlib | theorem | `Mathlib/Topology/Maps/OpenQuotient.lean`, line 38 | `prop:quotient-homomorphisms-open` | Mathlib |  |
 | `IsPreconnected.preperfect_of_nontrivial` | Mathlib | lemma | `Mathlib/Topology/Perfect.lean`, line 192 | `prop:perfect-space` | Mathlib |  |
 | `IsRightUniformGroup` | Mathlib | class | `Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean`, line 81 | `def:group-uniformities` | Mathlib |  |
 | `IsRightUniformGroup.completeSpace_of_weaklyLocallyCompactSpace` | Mathlib | theorem | `Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean`, line 114 | `prop:locally-compact-complete` | Mathlib |  |
@@ -318,7 +323,7 @@ group.
 | `IsTopologicalGroup` | Mathlib | class | `Mathlib/Topology/Algebra/Group/Defs.lean`, line 110 | `def:topological-group` | Mathlib |  |
 | `IsTopologicalGroup.continuous_conj` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Basic.lean`, line 195 | `prop:translations`, `thm:identity-neighbourhoods` | Mathlib |  |
 | `IsTopologicalGroup.ext` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Neighborhood.lean`, line 203 | `thm:identity-neighbourhoods` | Mathlib |  |
-| `IsTopologicalGroup.isOpenMap_iff_nhds_one` | Mathlib | lemma | `Mathlib/Topology/Algebra/Group/Neighborhood.lean`, line 149 | `prop:continuous-homomorphisms` | Mathlib |  |
+| `IsTopologicalGroup.isOpenMap_iff_nhds_one` | Mathlib | lemma | `Mathlib/Topology/Algebra/Group/Neighborhood.lean`, line 149 | `prop:continuous-homomorphisms`, `prop:strict-morphisms` | Mathlib |  |
 | `IsTopologicalGroup.leftUniformSpace` | Mathlib | def | `Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean`, line 670 | `def:group-uniformities` | Mathlib |  |
 | `IsTopologicalGroup.regularSpace` | Mathlib | instance | `Mathlib/Topology/Algebra/Group/Pointwise.lean`, line 401 | `prop:separation-axioms` | Mathlib |  |
 | `IsTopologicalGroup.rightUniformSpace` | Mathlib | def | `Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean`, line 627 | `def:group-uniformities`, `thm:groups-completely-regular` | Mathlib |  |
@@ -382,6 +387,13 @@ group.
 | `Metric.PiNatEmbed.toPiNatHomeo` | Mathlib | def | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 1094 | `prop:separating-embedding` | Mathlib |  |
 | `MonoidAlgebra.Submodule.exists_isCompl` | Mathlib | theorem | `Mathlib/RepresentationTheory/Maschke.lean`, line 163 | `thm:maschke` | Mathlib |  |
 | `MonoidHom.isOpenMap_of_sigmaCompact` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/OpenMapping.lean`, line 114 | `thm:open-mapping-locally-compact` | Mathlib |  |
+| `MonoidHom.isOpenQuotientMap_iff_isQuotientMap` | Mathlib | lemma | `Mathlib/Topology/Algebra/Group/Neighborhood.lean`, line 196 | `prop:quotient-homomorphisms-open` | Mathlib |  |
+| `MonoidHom.isOpenQuotientMap_of_isQuotientMap` | Mathlib | lemma | `Mathlib/Topology/Algebra/Group/Neighborhood.lean`, line 169 | `prop:quotient-homomorphisms-open` | Mathlib |  |
+| `MonoidHom.isStrictMap_iff_isEmbedding_kerLift` | Mathlib | lemma | `Mathlib/Topology/Maps/Strict/Group.lean`, line 42 | `prop:strict-morphisms` | Mathlib |  |
+| `MonoidHom.isStrictMap_iff_isHomeomorph_quotientKerEquivRange` | Mathlib | lemma | `Mathlib/Topology/Maps/Strict/Group.lean`, line 54 | `prop:strict-morphisms` | Mathlib |  |
+| `MonoidHom.isStrictMap_iff_isOpenQuotientMap_rangeRestrict` | Mathlib | lemma | `Mathlib/Topology/Maps/Strict/Group.lean`, line 76 | `prop:strict-morphisms` | Mathlib |  |
+| `MonoidHom.isStrictMap_prodMap` | Mathlib | lemma | `Mathlib/Topology/Maps/Strict/Group.lean`, line 98 | `cor:strict-morphisms-products` | Mathlib |  |
+| `MonoidHom.isStrictMap_prodMap_iff` | Mathlib | lemma | `Mathlib/Topology/Maps/Strict/Group.lean`, line 87 | `cor:strict-morphisms-products` | Mathlib |  |
 | `MonoidHom.uniformContinuous_of_continuousAt_one` | Mathlib | theorem | `Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean`, line 565 | `prop:uniformities-properties` | Mathlib |  |
 | `MulAction.IsMinimal` | Mathlib | class | `Mathlib/Dynamics/Minimal.lean`, line 40 | `def:minimal`, `def:minimal-action` | Mathlib |  |
 | `MulAction.IsTopologicallyTransitive` | Mathlib | class | `Mathlib/Dynamics/Transitive.lean`, line 40 | `def:minimal-action` | Mathlib |  |
@@ -394,6 +406,13 @@ group.
 | `MulAction.period_eq_minimalPeriod` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 562 | `prop:action-period` | Mathlib |  |
 | `MulAction.pow_smul_eq_iff_period_dvd` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 584 | `prop:action-period` | Mathlib |  |
 | `MulAction.zpow_smul_eq_iff_period_dvd` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 589 | `prop:action-period` | Mathlib |  |
+| `OpenNormalSubgroup.instSemilatticeInfOpenNormalSubgroup` | Mathlib | instance | `Mathlib/Topology/Algebra/OpenSubgroup.lean`, line 525 | `prop:operations-open-subgroups` | Mathlib |  |
+| `OpenNormalSubgroup.instSemilatticeSupOpenNormalSubgroup` | Mathlib | instance | `Mathlib/Topology/Algebra/OpenSubgroup.lean`, line 534 | `prop:operations-open-subgroups` | Mathlib |  |
+| `OpenSubgroup.comap` | Mathlib | def | `Mathlib/Topology/Algebra/OpenSubgroup.lean`, line 218 | `prop:operations-open-subgroups` | Mathlib |  |
+| `OpenSubgroup.iInfOfFinite` | Mathlib | abbrev | `Mathlib/Topology/Algebra/OpenSubgroup.lean`, line 248 | `prop:operations-open-subgroups` | Mathlib |  |
+| `OpenSubgroup.instSemilatticeInfOpenSubgroup` | Mathlib | instance | `Mathlib/Topology/Algebra/OpenSubgroup.lean`, line 201 | `prop:operations-open-subgroups` | Mathlib |  |
+| `OpenSubgroup.prod` | Mathlib | def | `Mathlib/Topology/Algebra/OpenSubgroup.lean`, line 161 | `prop:operations-open-subgroups` | Mathlib |  |
+| `OpenSubgroup.toSubgroup_sup` | Mathlib | theorem | `Mathlib/Topology/Algebra/OpenSubgroup.lean`, line 428 | `prop:operations-open-subgroups` | Mathlib |  |
 | `Perfect` | Mathlib | structure | `Mathlib/Topology/Perfect.lean`, line 84 | `def:perfect-set` | Mathlib |  |
 | `Perfect.closure_nhds_inter` | Mathlib | theorem | `Mathlib/Topology/Perfect.lean`, line 161 | `prop:preperfect-basic` | Mathlib |  |
 | `Perfect.exists_nat_bool_injection` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Perfect.lean`, line 78 | `thm:perfect-cantor` | Mathlib |  |
@@ -474,13 +493,21 @@ group.
 | `StandardBorelSpace.pi_countable` | Mathlib | instance | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 155 | `def:standard-borel` | Mathlib |  |
 | `StandardBorelSpace.prod` | Mathlib | instance | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 149 | `def:standard-borel` | Mathlib |  |
 | `Subgroup.connectedComponentOfOne` | Mathlib | def | `Mathlib/Topology/Algebra/Group/Subgroup.lean`, line 107 | `prop:identity-component` | Mathlib |  |
+| `Subgroup.discreteTopology_iff_of_finiteIndex` | Mathlib | lemma | `Mathlib/Topology/Algebra/IsUniformGroup/DiscreteSubgroup.lean`, line 61 | `prop:finite-index-discrete` | Mathlib |  |
+| `Subgroup.discreteTopology_iff_of_isFiniteRelIndex` | Mathlib | lemma | `Mathlib/Topology/Algebra/IsUniformGroup/DiscreteSubgroup.lean`, line 70 | `prop:finite-index-discrete` | Mathlib |  |
 | `Subgroup.isClosed_of_discreteTopology` | Mathlib | instance | `Mathlib/Topology/Algebra/OpenSubgroup.lean`, line 378 | `prop:open-subgroups` | Mathlib |  |
 | `Subgroup.isClosed_of_isLocallyClosedAt` | Mathlib | lemma | `Mathlib/Topology/Algebra/OpenSubgroup.lean`, line 357 | `prop:open-subgroups` | Mathlib |  |
 | `Subgroup.isClosed_of_isOpen` | Mathlib | lemma | `Mathlib/Topology/Algebra/OpenSubgroup.lean`, line 299 | `prop:open-subgroups` | Mathlib |  |
 | `Subgroup.isMulCommutative_topologicalClosure` | Mathlib | instance | `Mathlib/Algebra/HierarchyDesign.lean`, line 310 | `prop:extension-of-identities` | Mathlib |  |
+| `Subgroup.isOpen_mono` | Mathlib | theorem | `Mathlib/Topology/Algebra/OpenSubgroup.lean`, line 281 | `prop:operations-open-subgroups` | Mathlib |  |
 | `Subgroup.isOpen_of_isClosed_of_finiteIndex` | Mathlib | lemma | `Mathlib/Topology/Algebra/Group/ClosedSubgroup.lean`, line 108 | `prop:open-subgroups` | Mathlib |  |
 | `Subgroup.isOpen_of_mem_nhds` | Mathlib | theorem | `Mathlib/Topology/Algebra/OpenSubgroup.lean`, line 271 | `prop:open-subgroups` | Mathlib |  |
 | `Subgroup.is_normal_topologicalClosure` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Subgroup.lean`, line 78 | `prop:closures-in-groups` | Mathlib |  |
+| `Subgroup.normalCore_isClosed` | Mathlib | lemma | `Mathlib/Topology/Algebra/Group/ClosedSubgroup.lean`, line 99 | `prop:normal-core-closed` | Mathlib |  |
+| `Subgroup.normalCore_le` | Mathlib | theorem | `Mathlib/Algebra/Group/Subgroup/Basic.lean`, line 740 | `prop:normal-core-closed` | Mathlib |  |
+| `Subgroup.normal_le_normalCore` | Mathlib | theorem | `Mathlib/Algebra/Group/Subgroup/Basic.lean`, line 750 | `prop:normal-core-closed` | Mathlib |  |
+| `Subgroup.quotient_finite_of_isOpen` | Mathlib | lemma | `Mathlib/Topology/Algebra/OpenSubgroup.lean`, line 313 | `prop:compact-open-subgroups` | Mathlib |  |
+| `Subgroup.quotient_finite_of_isOpen'` | Mathlib | lemma | `Mathlib/Topology/Algebra/OpenSubgroup.lean`, line 324 | `prop:compact-open-subgroups` | Mathlib |  |
 | `Subgroup.topologicalClosure` | Mathlib | def | `Mathlib/Topology/Algebra/Group/Subgroup.lean`, line 40 | `prop:closures-in-groups` | Mathlib |  |
 | `Submodule.eq_bot_of_le_smul_of_le_jacobson` | Mathlib | theorem | `Mathlib/RingTheory/Nakayama.lean`, line 120 | `thm:nakayama` | Mathlib |  |
 | `TopologicalSpace.IsCompletelyMetrizableSpace` | Mathlib | class | `Mathlib/Topology/Metrizable/CompletelyMetrizable.lean`, line 159 | `def:polish-space` | Mathlib |  |
@@ -491,7 +518,10 @@ group.
 | `Topology.IsClosedEmbedding.polishSpace` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Polish.lean`, line 83 | `prop:polish-operations` | Mathlib |  |
 | `Topology.IsInducing.isMeagre_image` | Mathlib | lemma | `Mathlib/Topology/GDelta/Basic.lean`, line 367 | `prop:meagre` | Mathlib |  |
 | `Topology.IsInducing.isNowhereDense_image` | Mathlib | lemma | `Mathlib/Topology/GDelta/Basic.lean`, line 280 | `prop:nowhere-dense` | Mathlib |  |
+| `Topology.IsInducing.isTopologicalGroup` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Basic.lean`, line 275 | `prop:topological-subgroups` | Mathlib |  |
 | `Topology.IsOpenEmbedding.baireSpace` | Mathlib | theorem | `Mathlib/Topology/Baire/Lemmas.lean`, line 98 | `prop:baire-subspaces` | Mathlib |  |
+| `Topology.IsStrictMap` | Mathlib | def | `Mathlib/Topology/Maps/Strict/Basic.lean`, line 50 | `prop:strict-morphisms` | Mathlib |  |
+| `Topology.IsStrictMap.continuous` | Mathlib | lemma | `Mathlib/Topology/Maps/Strict/Basic.lean`, line 84 | `prop:strict-morphisms` | Mathlib |  |
 | `UniformContinuous` | Mathlib | def | `Mathlib/Topology/UniformSpace/Defs.lean`, line 663 | `def:uniform-structure` | Mathlib |  |
 | `UniformEquiv.inv` | Mathlib | def | `Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean`, line 359 | `prop:uniformities-properties` | Mathlib |  |
 | `UniformSpace` | Mathlib | class | `Mathlib/Topology/UniformSpace/Defs.lean`, line 195 | `def:uniform-structure` | Mathlib |  |
@@ -570,6 +600,7 @@ group.
 | `isNowhereDense_empty` | Mathlib | lemma | `Mathlib/Topology/GDelta/Basic.lean`, line 208 | `prop:nowhere-dense` | Mathlib |  |
 | `isNowhereDense_iff_disjoint` | Mathlib | lemma | `Mathlib/Topology/GDelta/Basic.lean`, line 267 | `prop:nowhere-dense` | Mathlib |  |
 | `isOpen_singleton_iff_punctured_nhds` | Mathlib | theorem | `Mathlib/Topology/Neighborhoods.lean`, line 273 | `def:accumulation-point` | Mathlib |  |
+| `isTopologicalGroup_induced` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Basic.lean`, line 284 | `prop:topological-subgroups` | Mathlib |  |
 | `isUniformGroup_of_commGroup` | Mathlib | theorem | `Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean`, line 708 | `prop:uniformities-properties` | Mathlib |  |
 | `jacobson_density` | Mathlib | theorem | `Mathlib/RingTheory/SimpleModule/Basic.lean`, line 567 | `thm:jacobson-density` | Mathlib |  |
 | `littleWedderburn` | Mathlib | instance | `Mathlib/RingTheory/LittleWedderburn.lean`, line 168 | `thm:wedderburn-little` | Mathlib |  |
