@@ -23,8 +23,9 @@ piecewise-continuous inverses, the phantom lengths of Fréchet subspaces, the
 nuclear realisations of the Banach list, the additive classes on a fixed James-space
 sum, the failure of norm closedness in the argument of Banakh, Dobrowolski and
 Plichko, the images of bounded sets, Malicki's questions, the projections of ranges
-in $\ell^2$, and the coefficient spaces of Schauder bases with their equivalence
-relations ([](#sec-cc-schauder)) are from a preprint of Lupini posted on
+in $\ell^2$, the coefficient spaces of Schauder bases with their equivalence
+relations ([](#sec-cc-schauder)), and the adjoint ranges with prescribed
+derived sets ([](#sec-cc-adjoint-profiles)) are from a preprint of Lupini posted on
 Zenodo {cite}`LupiniOperatorImages2026`. The paper, in its second arXiv version, and
 the preprints have not been refereed; their results are proved here by their
 arguments.
@@ -4459,3 +4460,288 @@ $\widehat A_X$.
 In particular, no Schauder basis of James space has a $\boldsymbol\Pi^0_3$-complete
 coefficient space, while for the basis of {prf:ref}`thm-cc-ding-ii` the space
 $\widehat A_{B_\infty}$ is not separable.
+
+(sec-cc-adjoint-profiles)=
+## Adjoint ranges with prescribed derived sets
+
+By {prf:ref}`thm-cc-oi-saint-raymond`, the Borel class of the range of an injective
+operator $T\colon E\to F$ is read off the weak-star derived sets of the range
+$T^*(F^*)$ of its adjoint ({prf:ref}`def-wsd-derived-sets`). The results below
+realise prescribed derived sets by adjoint ranges of nuclear operators on a fixed
+domain into a prescribed target. Jiménez-Sevilla and Lajara proved a nuclear
+realisation theorem for real separable Banach spaces, with the simultaneous avoidance
+of given operator ranges (Theorem 3.1 of {cite}`JimenezSevillaLajara2023`); the elementary
+construction below gives its realisation part over $\mathbb R$ and $\mathbb C$. A linear
+subspace of $E^*$ is *total* if it separates the points of $E$.
+
+:::{prf:lemma} A separable subspace with the same derived sets, Lemma 7.18 of {cite}`LupiniOperatorImages2026`
+:label: lem-cc-separable-dual-model
+
+Let $E$ be a separable Banach space and $Z\subseteq E^*$ a norm-closed total linear
+subspace. There is a norm-closed separable total linear subspace $Z_0\subseteq Z$ with
+$(Z_0)_{(\gamma)}=Z_{(\gamma)}$ for every ordinal $\gamma\geq1$.
+:::
+
+:::{prf:proof}
+For $m\geq1$ choose a countable weak-star dense subset $D_m$ of $Z\cap mB_{E^*}$, which
+exists as the weak-star topology of $mB_{E^*}$ is compact metrizable, and let $Z_0$ be
+the norm closure of the span of $\bigcup_mD_m$. Then $Z_0\subseteq Z$ is norm separable,
+and $\overline{Z\cap mB_{E^*}}^{\,w^*}=\overline{D_m}^{\,w^*}\subseteq
+\overline{Z_0\cap mB_{E^*}}^{\,w^*}$, so $Z_{(1)}\subseteq(Z_0)_{(1)}$; the reverse
+inclusion holds as $Z_0\subseteq Z$. Induction gives equality at later successors, and
+at limits the derived sets are unions of the equal earlier ones. As $Z$ is total and
+$Z\subseteq(Z_0)_{(1)}\subseteq\overline{Z_0}^{\,w^*}$, so is $Z_0$.
+:::
+
+:::{prf:proposition} Nuclear realisation of derived sets, Proposition 7.19 of {cite}`LupiniOperatorImages2026`
+:label: prop-cc-profile
+
+Let $E$ and $F$ be infinite-dimensional separable Banach spaces over $\mathbb R$ or
+$\mathbb C$, $Z\subseteq E^*$ a norm-closed separable total linear subspace, and
+$\varepsilon_n\downarrow0$ positive numbers. There is an injective operator
+$T\colon E\to F$ with dense range, $r$-nuclear for every $0<r\leq1$, with
+$a_n(T)\leq\varepsilon_n$ for every $n$, such that
+
+$$
+ T^*(F^*)\subseteq Z,\qquad\overline{T^*(F^*)}=Z,\qquad
+ (T^*(F^*))_{(\gamma)}=Z_{(\gamma)}\quad(0<\gamma<\omega_1).
+$$
+
+If $F=E$, one can also require $T^*(Z)\subseteq Z$ and $\overline{T^*(Z)}=Z$.
+:::
+
+:::{prf:proof}
+Choose a biorthogonal system $(x_n,z_n)_{n\geq1}$ in $E\times Z$ with dense spans in $E$
+and in $Z$, by running alternately through dense sequences of $E$ and $Z$: given finitely
+many pairs, a vector outside the span of their vectors has a nonzero residual after
+subtracting its biorthogonal projection, totality gives a functional of $Z$ that detects
+it, and subtracting the projection of that functional onto the existing ones and
+normalising adds a pair; dually, a functional outside the span of the existing ones has
+a nonzero residual vanishing on their vectors, which is nonzero on the common kernel of
+the existing functionals, and a vector of that kernel adds a pair. Choose a biorthogonal
+system $(y_n,y_n^*)$ in $F\times F^*$ with dense span of the $y_n$, and positive numbers
+$a_n$ with $a_n\|y_n\|\|z_n\|\leq2^{-n}\min\{2^{-n^2},\varepsilon_n\}$, and put
+$Tx=\sum_na_nz_n(x)y_n$. The $r$th powers of these bounds are summable for every
+$r>0$, and the truncation of the series before its $n$th term has rank less than $n$ and
+error at most $\sum_{k\geq n}2^{-k}\varepsilon_k\leq\varepsilon_n$. As $Tx_n=a_ny_n$ and
+$T^*y_n^*=a_nz_n$, $T$ has dense range, $M=T^*(F^*)$ is contained in $Z$, since
+$T^*f=\sum_na_nf(y_n)z_n$, and is dense in $Z$. If $Tx=0$, every functional of $M$, hence
+of $Z$, vanishes at $x$, so $x=0$. For $F=E$ take $y_n=x_n$ and $y_n^*=z_n$; then
+$T^*z_n=a_nz_n$. Finally, a bounded weak-star convergent sequence in $Z$ is approximated
+termwise in norm by a bounded sequence of $M$ with errors tending to $0$, so
+$M_{(1)}=Z_{(1)}$, and induction gives equality at every positive stage.
+:::
+
+A linear subspace $M\subseteq E^*$ is *nowhere norming* if there are no
+infinite-dimensional subspace $L\subseteq E$ and $c>0$ with
+$\sup\{|f(x)|:f\in M,\ \|f\|\leq1\}\geq c\|x\|$ for all $x\in L$
+(Section 7.2 of {cite}`LupiniOperatorImages2026`).
+
+:::{prf:corollary} Nuclear realisations with nowhere norming derived sets, Corollary 7.20 of {cite}`LupiniOperatorImages2026`
+:label: cor-cc-nowhere-norming-realization
+
+Let $E$ be a separable real Banach space admitting a surjective strictly singular
+operator onto a nonquasireflexive Banach space. For every countable ordinal $\alpha$,
+every infinite-dimensional separable real Banach space $F$ and every positive
+$\varepsilon_n\downarrow0$, there is an injective operator $T\colon E\to F$ with dense
+range, $r$-nuclear for every $0<r\leq1$, with $a_n(T)\leq\varepsilon_n$, such that
+$(T^*F^*)_{(\alpha+1)}=E^*$ and $(T^*F^*)_{(\beta)}$ is nowhere norming for
+$0<\beta<\alpha$.
+:::
+
+:::{prf:proof}
+By the main theorem of {cite}`Ostrovskii1993`, there is a linear subspace
+$M\subseteq E^*$ with $M_{(\alpha+1)}=E^*$ and $M_{(\beta)}$ nowhere norming for
+$\beta<\alpha$; it is total, since a vector annihilated by $M$ is annihilated by its
+derived sets. Its norm closure $Z$ has the same positive derived sets, by termwise
+approximation of bounded weak-star convergent sequences. {prf:ref}`lem-cc-separable-dual-model`
+gives a separable norm-closed total $Z_0\subseteq Z$ with the same positive derived
+sets, and {prf:ref}`prop-cc-profile` applied to $Z_0$ and $F$ gives $T$.
+:::
+
+:::{prf:corollary} Powers and holomorphic functions of a realisation, Corollary 7.21 of {cite}`LupiniOperatorImages2026`
+:label: cor-cc-powers-profile
+
+In {prf:ref}`prop-cc-profile` with $F=E$, choose the coefficients $a_n$ strictly
+decreasing to $0$. Then each power $T^k$, $k\geq1$, is injective with dense range, and
+$\overline{(T^k)^*(E^*)}=Z$ and $((T^k)^*(E^*))_{(\gamma)}=Z_{(\gamma)}$ for
+$0<\gamma<\omega_1$; so all these powers have ranges of the same Solecki rank, and
+inverses of the same least Borel class. Over $\mathbb C$ the same holds for $f(T)$
+whenever $f$ is holomorphic on a neighbourhood of the spectrum of $T$, $f(0)=0$ and
+$f(a_n)\neq0$ for every $n$. These operators are $r$-nuclear for every $0<r\leq1$.
+:::
+
+:::{prf:proof}
+In the proof of {prf:ref}`prop-cc-profile`, $Tx_n=a_nx_n$ and $T^*z_n=a_nz_n$, so
+the range of $(T^k)^*$ lies in $Z$ and contains every $z_n$, and $T^k$ is injective with
+dense range; density in $Z$ gives the derived sets as in that proposition. Over
+$\mathbb C$, the spectrum of $T$ is $\{0\}\cup\{a_n:n\geq1\}$: a nonzero spectral value of
+the compact operator $T$ is an eigenvalue, and if $Tx=bx$ with $x\neq0$, totality gives
+$z_n(x)\neq0$ for some $n$, whence $b=a_n$; the eigenvectors give the converse, and $0$ is
+in the spectrum as $E$ is infinite-dimensional. Writing $f(t)=tg(t)$, the holomorphic
+functional calculus gives $f(T)=Tg(T)$, $f(T)x_n=f(a_n)x_n$ and
+$f(T)^*z_n=f(a_n)z_n$, and the same argument applies. The equality of the Solecki ranks
+and of the inverse classes follows from {prf:ref}`thm-cc-oi-saint-raymond` and
+{prf:ref}`cor-cc-oi-solecki-models`; composing an $r$-nuclear operator with a
+bounded one preserves $r$-nuclearity.
+:::
+
+For real spaces the functional calculus applies to the functions holomorphic on a
+conjugation-invariant neighbourhood of the spectrum of the complexification with
+$f(\bar z)=\overline{f(z)}$. These corollaries preserve the ranks and the inverse classes;
+they do not assert that the ranges have the same complexity class.
+
+:::{prf:corollary} Simultaneous avoidance of the range and of the adjoint range, Corollary 7.22 of {cite}`LupiniOperatorImages2026`
+:label: cor-cc-simultaneous-avoidance
+
+Let $E$ be an infinite-dimensional separable real Banach space and $T\colon E\to E$ an
+operator with proper dense range. There is a closed infinite-dimensional subspace
+$W\subseteq E$ with $W\cap T(E)=\{0\}$, $W^\perp\cap T^*(E^*)=\{0\}$ and
+$\overline{T(W)}=E$.
+:::
+
+:::{prf:proof}
+Corollary 4.11 and its proof of {cite}`JimenezSevillaLajaraRuizRisueno2026b`, applied to
+the range $T(E)$, gives a closed subspace $W$ with $W\cap T(E)=\{0\}$ and $T(W)$ dense in
+$E$. Then $W$ is infinite-dimensional, and if $T^*f$ vanishes on $W$, then $f$ vanishes on
+the dense subspace $T(W)$, so $f=0$.
+:::
+
+:::{prf:corollary} Inverse classes on fixed domains, Corollary 7.23 of {cite}`LupiniOperatorImages2026`
+:label: cor-cc-nuclear-successor-ranks
+
+Let $E$ and $F$ be infinite-dimensional separable Banach spaces over $\mathbb R$ or
+$\mathbb C$. The Solecki ranks of the ranges $T(E)$ in $F$ of the injective nuclear
+operators $T\colon E\to F$ with dense range, equivalently the least Borel classes of
+the inverses $T^{-1}\colon T(E)\to E$, are exactly $1$ if $E$ is quasireflexive, and
+exactly the countable ordinals $\alpha+1$ if $E$ is not. For the rank $\alpha+1$, the range
+$N=T(E)$ satisfies
+$N\in\boldsymbol\Pi^0_{1+\alpha+2}(F)\setminus\boldsymbol\Pi^0_{1+\alpha+1}(F)$. In
+particular, every countable successor rank is realised on the single domain $c_0$, in
+every such $F$.
+:::
+
+:::{prf:proof}
+Let $E$ be nonquasireflexive and $\alpha\geq1$. The theorem on total subspaces
+(Theorem 2.3 of {cite}`Ostrovskii2001`), which goes back to {cite}`Ostrovskii1987`, gives a
+total linear subspace $A\subseteq E^*$ with $A_{(\alpha)}\neq E^*=A_{(\alpha+1)}$, over
+either field (see also Proposition 4.1 of {cite}`GarciaKalendaMaestre2010`). Its norm
+closure has the same positive derived sets, by termwise approximation;
+{prf:ref}`lem-cc-separable-dual-model` and {prf:ref}`prop-cc-profile` give an
+injective nuclear operator $T\colon E\to F$ with dense range and
+$(T^*F^*)_{(\alpha)}\neq E^*=(T^*F^*)_{(\alpha+1)}$, and
+{prf:ref}`thm-cc-oi-saint-raymond` with {prf:ref}`cor-cc-oi-solecki-models`
+give the rank, the inverse class and the classes of the range. For rank $1$, on any
+$E$, apply {prf:ref}`lem-cc-separable-dual-model` to $Z=E^*$ and
+{prf:ref}`prop-cc-profile` to the resulting $Z_0$, with $(Z_0)_{(1)}=E^*$: the
+adjoint range $M$ satisfies $M_{(1)}=E^*$ and $M\neq E^*$, as the compact operator $T^*$
+cannot map onto the infinite-dimensional space $E^*$. Conversely, $M=T^*F^*$ is total for
+every injective $T$; a total subspace of the dual of a quasireflexive space has first
+derived set equal to the dual (Theorem 2.3(2) of {cite}`Ostrovskii2001`), the order of a total
+subspace of the dual of a separable Banach space is never a nonzero limit ordinal
+(Remark 2.4(b) of {cite}`Ostrovskii2001`), and order $0$ is excluded by the compactness of
+$T^*$. With {prf:ref}`thm-cc-oi-saint-raymond`, these facts give the list.
+:::
+
+:::{prf:corollary} Proper norm-dense limit stages on fixed domains, Corollary 7.24 of {cite}`LupiniOperatorImages2026`
+:label: cor-cc-nuclear-c0-limit
+
+Let $E$ be a separable Banach space containing a closed nonquasireflexive subspace with
+separable dual, or a closed subspace isomorphic to $(\bigoplus_n\ell^1)_{\ell^2}$. For
+every nonzero countable limit ordinal $\lambda$ and every infinite-dimensional separable
+Banach space $F$ there is an injective nuclear operator $T\colon E\to F$ with dense range
+such that $M=T^*(F^*)$ satisfies
+
+$$
+ M_{(\lambda)}\subsetneq E^*,\qquad\overline{M_{(\lambda)}}=E^*,\qquad M_{(\lambda+1)}=E^*.
+$$
+
+Its range $N$ has Solecki rank $\lambda+1$ in $F$, the least Borel class of $T^{-1}$ is
+$\lambda+1$, and $N\in\boldsymbol\Pi^0_{\lambda+2}(F)\setminus\boldsymbol\Pi^0_{\lambda+1}(F)$.
+One may take $F=E$.
+:::
+
+:::{prf:proof}
+{prf:ref}`cor-wsd-silber-limit` or {prf:ref}`cor-wsd-silber-hilbert-sum` gives
+a norm-closed total subspace of $E^*$ with these derived sets;
+{prf:ref}`lem-cc-separable-dual-model` replaces it by a separable one with the same
+positive derived sets, and {prf:ref}`prop-cc-profile` realises it. As the
+$\lambda$th derived set is proper, the first full one is the $(\lambda+1)$th, and
+{prf:ref}`thm-cc-oi-saint-raymond` with {prf:ref}`cor-cc-oi-solecki-models`
+gives the assertions on the range and the inverse, with $1+\lambda=\lambda$.
+:::
+
+These corollaries determine ranks and multiplicative bounds, not the complexity class
+within {prf:ref}`thm-cc-solecki-rank-classes`(2).
+
+The derived sets can also be realised by integral operators with entire kernels on a
+fixed function space. Let $I_n=(2^{-n},2^{-n+1}]$ for $n\geq1$, and let $F_0$ be the space
+of the functions $\sum_nx_n\mathbf1_{I_n}$ with $(x_n)\in c_0$, with the supremum norm, a
+subspace of $L^\infty[0,1]$ isometric to $c_0$. The construction rests on Ostrovskii's
+method of polynomial moments and small perturbations (Theorem 1 of {cite}`Ostrovskii1994`),
+Proposition 3.6 of {cite}`Ostrovskii2001`.
+
+:::{prf:proposition} Derived sets realised by an entire kernel, Proposition 7.25 of {cite}`LupiniOperatorImages2026`
+:label: prop-cc-entire-kernel-profile
+
+For every norm-closed total linear subspace $Z\subseteq F_0^*$ there are an automorphism
+$A$ of $F_0$ and an entire function $K\colon\mathbb C^2\to\mathbb C$ such that
+$Tf(t)=\int_0^1K(s,t)f(s)\,ds$ defines an injective nuclear operator
+$T\colon F_0\to L^2[0,1]$ with dense range, with
+
+$$
+ \overline{T^*(L^2[0,1]^*)}=A^*Z,\qquad
+ (T^*(L^2[0,1]^*))_{(\gamma)}=A^*(Z_{(\gamma)})\quad(\gamma>0).
+$$
+
+Over $\mathbb R$ the kernel can be chosen real on $[0,1]^2$. The operator can be chosen
+$r$-nuclear for every $0<r\leq1$, with approximation numbers below any prescribed
+positive sequence decreasing to $0$.
+:::
+
+:::{prf:proof}
+A polynomial moment $u_p(f)=\int_0^1p(s)f(s)\,ds$ corresponds, under $F_0^*=\ell^1$, to
+$(\int_{I_n}p)_n$, and these functionals have dense span in $F_0^*$: approximating
+$|I_j|^{-1}\mathbf1_{I_j}$ in $L^1[0,1]$ by polynomials and using
+$\sum_n|\int_{I_n}(p-h)|\leq\|p-h\|_{L^1}$ approximates the $j$th unit vector of
+$\ell^1$. Choose a biorthogonal system $(x_n,z_n)$ in $F_0\times Z$ with dense spans, as
+in the proof of {prf:ref}`prop-cc-profile`, and polynomial moments $u_n=u_{p_n}$
+with $\sum_n\|x_n\|\|u_n-z_n\|<1$. Then $A=I+\sum_nx_n\otimes(u_n-z_n)$ is invertible,
+$A^*z_n=u_n$, $(A^{-1}x_n,u_n)$ is biorthogonal, and the closed span of the $u_n$ is
+$A^*Z$. Let $(q_n)$ be an orthonormal sequence of real polynomials with dense span in
+$L^2[0,1]$, and choose $a_n>0$ so small that $K(s,t)=\sum_na_np_n(s)q_n(t)$ converges
+uniformly on compact subsets of $\mathbb C^2$ and $a_n\|u_n\|\leq2^{-n^2}$, and so that the
+tails of $\sum_na_n\|u_n\|$ obey the prescribed bounds. Integrating termwise,
+$Tf=\sum_na_nu_n(f)q_n$, which is an $r$-nuclear representation. As
+$T(A^{-1}x_n)=a_nq_n$, the range is dense; the coordinate functionals of the $q_n$
+recover the $a_nu_n$, so totality gives injectivity and the closure of the adjoint range
+is $A^*Z$. Density in $A^*Z$ gives the derived sets as in
+{prf:ref}`prop-cc-profile`, and as $A^*$ is a weak-star homeomorphism they are the
+$A^*(Z_{(\gamma)})$. Over $\mathbb R$ all choices can be real.
+:::
+
+:::{prf:corollary} Entire kernels on one function space, Corollary 7.26 of {cite}`LupiniOperatorImages2026`
+:label: cor-cc-entire-kernel-orders
+
+On the space $F_0$, integral operators with entire kernels and dense range in $L^2[0,1]$
+realise every countable successor ordinal as the least Borel class of the inverse, and,
+at every nonzero countable limit ordinal $\lambda$, a proper norm-dense $\lambda$th
+derived set of the adjoint range.
+:::
+
+:::{prf:proof}
+For successor classes, transport to $F_0\cong c_0$ the total subspaces in the proof of
+{prf:ref}`cor-cc-nuclear-successor-ranks`, and apply
+{prf:ref}`prop-cc-entire-kernel-profile`; {prf:ref}`thm-cc-oi-saint-raymond`
+gives the inverse classes. For limits, use the total subspace of
+{prf:ref}`cor-wsd-silber-limit` for $c_0$.
+:::
+
+The norm of the function space matters. On
+$F_1=\{\sum_nx_n\mathbf1_{I_n}:x\in\ell^1\}$ with the norm of $\ell^1$, the columns
+$y_n=T\mathbf1_{I_n}$ of an integral operator with a continuous kernel into $C[0,1]$ or
+$L^2[0,1]$ satisfy $\|y_n\|\leq|I_n|\sup|K|\to0$, so $x\mapsto\sum_nx_ny_n$ is norm
+continuous on the unit ball of $\ell^1$ with its weak-star topology as the dual of
+$c_0$; the images of balls are compact and the range is $\boldsymbol\Sigma^0_2$. Thus
+{prf:ref}`thm-toi-all-additive-universal` has no analogue with continuous kernels on
+this copy of $\ell^1$.
