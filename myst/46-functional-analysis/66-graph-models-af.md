@@ -421,8 +421,8 @@ So these maps agree for different $\Lambda$. They are contractive, and extend to
 characteristic functions of the sets $Z(\alpha,\beta)$ form a $\Gamma$-system in the full C*-algebra
 $C^*(\mathcal{G}_\Gamma)$ as well, and by the argument in (1) they have a dense linear span there. The resulting homomorphism
 $A_\Gamma\to C^*(\mathcal{G}_\Gamma)$ is the inverse of the canonical map. If $\sigma$ is a tight representation of
-$B_\Gamma$, then the operators $\sigma(\alpha,\beta)$ form a $\Gamma$-system: tightness for $X=\{(\alpha,\alpha)\}$,
-$Y=\emptyset$ and the cover by the idempotents $(\alpha e,\alpha e)$ with $s(e)=r(\alpha)$ is condition (2) of
+$B_\Gamma$, then the operators $\sigma(\alpha,\beta)$ form a $\Gamma$-system: if $r(\alpha)$ is not a sink, tightness for
+$X=\{(\alpha,\alpha)\}$, $Y=\emptyset$ and the cover by the idempotents $(\alpha e,\alpha e)$ with $s(e)=r(\alpha)$ is condition (2) of
 {prf:ref}`def-bratteli-graph-algebra` for $\alpha=\beta$, and the general case follows by multiplication with
 $\sigma(\alpha,\beta)$. The converse for non-degenerate representations is in {prf:ref}`thm-exel-tight`, by
 {prf:ref}`prop-bratteli-tight-groupoid`.
@@ -820,9 +820,9 @@ $\pi(A_\Gamma)$ contains nonzero compact operators.
 By (3) of {prf:ref}`thm-bratteli-graph-spectrum`, the first condition for liminal algebras in Proposition 8.13 of {cite}`LupiniBratteliGraphs2026`, that $x\asymp y$ whenever every initial segment of
 $x$ is an initial segment of some $z\asymp y$, says that the points of $\operatorname{Prim}(A_\Gamma)$ are closed. Lazar and Taylor characterised the
 elementary, liminal and postliminal AF algebras by conditions on a Bratteli diagram of the algebra in which multiplicities occur, that is, numbers of paths
-between two vertices; for elementary algebras, any two vertices must also have a common descendant
+between two vertices; for elementary algebras, any two vertices must also have a common upper bound
 (Corollary 3.7 and Theorems 3.8 and 3.13 of {cite}`LazarTaylor1980Diagrams`). Their condition for liminal algebras with Hausdorff spectrum
-(Theorem 3.11 of {cite}`LazarTaylor1980Diagrams`) is about common descendants, like (3) of {prf:ref}`prop-bratteli-graph-hausdorff`. The conditions with
+(Theorem 3.11 of {cite}`LazarTaylor1980Diagrams`) is about common upper bounds, like (3) of {prf:ref}`prop-bratteli-graph-hausdorff`. The conditions with
 multiplicities describe the same properties of the algebras as those given here, but they should not be compared clause by clause: in a rooted binary tree, with the
 edges directed away from the root, there is at most one path between two vertices, while $\Gamma_\infty$ is homeomorphic to the Cantor set
 (Remark 8.15 of {cite}`LupiniBratteliGraphs2026`). In this case every $\mathcal{P}_v$ has one

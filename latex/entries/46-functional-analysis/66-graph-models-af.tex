@@ -302,7 +302,7 @@ $Z(\alpha e,\beta e)$ with $s(e)=r(\alpha)$, when $r(\alpha)$ is not a sink. Als
 because a path $\alpha z=\beta z$ with $r(\alpha)=r(\beta)$ has $\alpha=\beta$.
 
 \begin{lemma}[Finite stages]\label{lem:bratteli-stages}
-\uses{def:bratteli-graph-algebra, lem:bratteli-graph-paths}
+\uses{def:bratteli-graph-algebra, lem:bratteli-graph-paths, def:bratteli-graph}
 Let $\Gamma$ be a Bratteli graph, $(T_{\alpha\beta})$ a $\Gamma$-system in a C*-algebra $B$, and $\Lambda$ a finite downward closed
 set of vertices. For $\alpha,\beta\in\mathcal{P}_v$ with $v\in\Lambda$ put
 \[
@@ -347,7 +347,7 @@ Since $\Lambda$ is downward closed, no later vertex is in $\Lambda$ either.
 \end{proof}
 
 \begin{theorem}[Lupini]\label{thm:bratteli-graph-algebra}
-\uses{lem:bratteli-stages, def:bratteli-graph-algebra, def:bratteli-diagram, def:standard-af-diagonal, prop:cstar-diagonal, def:tight-representation, def:af-algebra, def:representation}
+\uses{lem:bratteli-stages, def:bratteli-graph, def:bratteli-graph-algebra, def:bratteli-diagram, def:standard-af-diagonal, prop:cstar-diagonal, def:tight-representation, def:af-algebra, def:representation}
 Let $\Gamma$ be a Bratteli graph.
 \begin{enumerate}
 \item For a finite downward closed set $\Lambda$ of vertices, the span $A_\Gamma^\Lambda$ of the $e_{\alpha\beta}$ with
@@ -391,8 +391,8 @@ So these maps agree for different $\Lambda$. They are contractive, and extend to
 characteristic functions of the sets $Z(\alpha,\beta)$ form a $\Gamma$-system in the full C*-algebra
 $C^*(\mathcal{G}_\Gamma)$ as well, and by the argument in (1) they have a dense linear span there. The resulting homomorphism
 $A_\Gamma\to C^*(\mathcal{G}_\Gamma)$ is the inverse of the canonical map. If $\sigma$ is a tight representation of
-$B_\Gamma$, then the operators $\sigma(\alpha,\beta)$ form a $\Gamma$-system: tightness for $X=\{(\alpha,\alpha)\}$,
-$Y=\emptyset$ and the cover by the idempotents $(\alpha e,\alpha e)$ with $s(e)=r(\alpha)$ is condition~(2) of
+$B_\Gamma$, then the operators $\sigma(\alpha,\beta)$ form a $\Gamma$-system: if $r(\alpha)$ is not a sink, tightness for
+$X=\{(\alpha,\alpha)\}$, $Y=\emptyset$ and the cover by the idempotents $(\alpha e,\alpha e)$ with $s(e)=r(\alpha)$ is condition~(2) of
 Definition~\ref{def:bratteli-graph-algebra} for $\alpha=\beta$, and the general case follows by multiplication with
 $\sigma(\alpha,\beta)$. The converse for non-degenerate representations is in Theorem~\ref{thm:exel-tight}, by
 Proposition~\ref{prop:bratteli-tight-groupoid}.
@@ -783,9 +783,9 @@ $\pi(A_\Gamma)$ contains nonzero compact operators.
 By (3) of Theorem~\ref{thm:bratteli-graph-spectrum}, the first condition for liminal algebras in \cite[Proposition~8.13]{LupiniBratteliGraphs2026}, that $x\asymp y$ whenever every initial segment of
 $x$ is an initial segment of some $z\asymp y$, says that the points of $\operatorname{Prim}(A_\Gamma)$ are closed. Lazar and Taylor characterised the
 elementary, liminal and postliminal AF algebras by conditions on a Bratteli diagram of the algebra in which multiplicities occur, that is, numbers of paths
-between two vertices; for elementary algebras, any two vertices must also have a common descendant
+between two vertices; for elementary algebras, any two vertices must also have a common upper bound
 \cite[Corollary~3.7 and Theorems~3.8 and~3.13]{LazarTaylor1980Diagrams}. Their condition for liminal algebras with Hausdorff spectrum
-\cite[Theorem~3.11]{LazarTaylor1980Diagrams} is about common descendants, like (3) of Proposition~\ref{prop:bratteli-graph-hausdorff}. The conditions with
+\cite[Theorem~3.11]{LazarTaylor1980Diagrams} is about common upper bounds, like (3) of Proposition~\ref{prop:bratteli-graph-hausdorff}. The conditions with
 multiplicities describe the same properties of the algebras as those given here, but they should not be compared clause by clause: in a rooted binary tree, with the
 edges directed away from the root, there is at most one path between two vertices, while $\Gamma_\infty$ is homeomorphic to the Cantor set
 \cite[Remark~8.15]{LupiniBratteliGraphs2026}. In this case every $\mathcal{P}_v$ has one
