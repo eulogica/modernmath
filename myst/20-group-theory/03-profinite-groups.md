@@ -2,7 +2,10 @@
 # Profinite groups
 
 A profinite group is an inverse limit of finite groups
-({prf:ref}`def-inverse-limit`). By van Dantzig's
+({prf:ref}`def-inverse-limit`). Its elements are compatible families of
+elements in the finite groups. For example, a $p$-adic integer specifies a
+residue modulo each power of $p$, with each residue reducing to the previous
+one ({prf:ref}`ex-p-adic-integers`). By van Dantzig's
 theorem these are exactly the compact totally disconnected groups. They
 include the $p$-adic integers, the completions of residually finite groups in
 their profinite topology, and the Galois groups of infinite Galois

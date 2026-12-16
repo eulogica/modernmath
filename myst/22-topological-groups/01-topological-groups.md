@@ -2,7 +2,8 @@
 # Topological groups
 
 A topological group is a group with a topology in which multiplication and
-inversion are continuous. Translations are then homeomorphisms, so the
+inversion are continuous. The additive group of real numbers and the circle
+group under multiplication are examples ({prf:ref}`ex-topological-groups`). Translations are then homeomorphisms, so the
 topology is determined by the neighbourhoods of the identity, and three
 conditions on a filter characterise the filters that arise in this way. Groups
 in which the identity has a basis of normal subgroups, such as the profinite
@@ -13,6 +14,9 @@ and in the other entries on topological groups in general
 [](#sec-separation). The final group topology of a map is defined in
 Mathlib, in the file `Mathlib/Topology/Algebra/Group/GroupTopology.lean`
 (by Johannes Hölzl, Mario Carneiro and Patrick Massot).
+
+For groups built from finite quotients, see [](#sec-profinite); for groups with
+separable, completely metrisable topologies, see [](#sec-polish-groups).
 
 :::{prf:definition} Topological group
 :label: def-topological-group
