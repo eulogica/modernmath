@@ -128,8 +128,8 @@ not Borel, and that their conjugacy is a complete analytic set
 :label: rem-kakutani
 
 Kakutani equivalence of ergodic measure-preserving transformations is a complete
-analytic set, and hence not Borel, by work of Gerber and Kunde
-(Section 1.4 of {cite}`BuzziEtAl2023`). Where it lies among the analytic equivalence
+analytic set, and hence not Borel, by a theorem of Gerber and Kunde
+(Theorem 20 of {cite}`GerberKunde2021`). Where it lies among the analytic equivalence
 relations, and whether it is Borel reducible to an orbit equivalence relation of
 $S_\infty$, are open (Question 1.18 of {cite}`BuzziEtAl2023`).
 :::
