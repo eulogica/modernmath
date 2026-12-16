@@ -1,11 +1,31 @@
 \section{Unitary groups, representations and the unitary dual}\label{sec:unitary-duals}
 
-The unitary group $U(H)$ consists of the surjective linear maps of a complex
-Hilbert space $H$ that preserve its inner product, with composition as the
-group operation. In finite dimension this is the group $U(n)$ of unitary
-matrices. A unitary representation describes a group by its action through
-these operators (Definition~\ref{def:unitary-representation}). The strong operator topology
-on $U(H)$ is discussed among the examples in the entry on Polish groups (Section~\ref{sec:polish-groups}).
+For $n\geq1$, the \emph{unitary group} $U(n)$ is the group of unitary $n\times n$
+matrices: the complex matrices $u$ with $u^*u=uu^*=1$, where $u^*$ is the conjugate
+transpose of $u$, under matrix multiplication. These are the matrices of the linear
+maps of $\mathbb{C}^n$ that preserve its inner product, and $U(1)$ is the circle
+group.
+
+More generally, the unitary group $U(H)$ of a complex Hilbert space $H$ consists of
+the surjective linear maps of $H$ to itself that preserve its inner product, with
+composition as the group operation. A \emph{unitary representation} of a topological group
+on $H$ is a homomorphism from the group to $U(H)$ that is continuous for the strong
+operator topology (Definition~\ref{def:unitary-representation}). For example, integers
+$k_1,\dots,k_n$ give the unitary representation
+$z\mapsto\operatorname{diag}(z^{k_1},\dots,z^{k_n})$ of the circle group on
+$\mathbb{C}^n$. The strong operator topology on $U(H)$ is discussed among the
+examples in the entry on Polish groups (Section~\ref{sec:polish-groups}).
+
+This entry contains:
+\begin{itemize}
+\item Definition~\ref{def:unitary-representation}: unitary representations, irreducibility and
+  equivalence;
+\item Definition~\ref{def:group-cstar-algebra}: the group C*-algebra;
+\item Theorem~\ref{thm:unitary-dual}: the unitary dual and the Fell topology;
+\item Theorem~\ref{thm:frobenius-reciprocity}: Frobenius reciprocity for induced
+  representations;
+\item Theorem~\ref{thm:dual-products}: the dual of a product of groups.
+\end{itemize}
 
 A unitary representation of a locally compact group is the same thing as a
 nondegenerate representation of its group C*-algebra. The dual of the group, the

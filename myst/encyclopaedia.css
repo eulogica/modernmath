@@ -23,6 +23,13 @@ a.link[href^="https://modernmath.com/"] > .link-icon { display: none; }
 .dark .dep-links { color: #b8c0c8; background: #1e2329; border-left-color: #4b5a6a; }
 .dark .dep-links strong { color: #dde3e8; }
 
+/* The entries that begin with their opening (latex/tools/layout.py, OPENING_FIRST): a
+   compact breadcrumb under the title and, after the opening, the classification. */
+.mm-crumbs, .mm-classified { font-size: 0.86rem; line-height: 1.5; color: #4a5560; }
+.mm-crumbs p { margin: 0 0 1.1rem; }
+.mm-classified p { margin: 0.6rem 0 1.4rem; }
+.dark .mm-crumbs, .dark .mm-classified { color: #b8c0c8; }
+
 /* The flag of a result (latex/tools/status.py): certified by a proof assistant (full
    green), published (light green), only in preprints (orange). The first row of the
    links is the flag, shown as a chip, and the box's edge takes its colour. */

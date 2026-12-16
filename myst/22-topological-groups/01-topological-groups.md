@@ -1,13 +1,35 @@
 ---
-description: "Definition and examples of topological groups, continuous multiplication and inversion, identity neighbourhoods, translations, and group topologies."
+description: "Topological groups are groups with continuous multiplication and inversion: definition, the circle group and other examples, neighbourhoods of the identity."
 ---
 
 (sec-topological-groups)=
 # Topological groups
 
-A topological group is a group with a topology in which multiplication and
-inversion are continuous. The additive group of real numbers and the circle
-group under multiplication are examples ({prf:ref}`ex-topological-groups`). Translations are then homeomorphisms, so the
+A *topological group* is a group with a topology for which the multiplication
+$(x,y)\mapsto xy$ and the inversion $x\mapsto x^{-1}$ are continuous
+({prf:ref}`def-topological-group`).
+
+An example is the circle group $\mathbb{S}=\{z\in\mathbb{C}:|z|=1\}$, with the
+multiplication of complex numbers and the topology of the plane. For
+$z,w,z',w'\in\mathbb{S}$ we have $|zw-z'w'|\leq|z-z'|+|w-w'|$, so multiplication
+is continuous; and $z^{-1}=\overline{z}$, so inversion is an isometry. The
+additive groups $\mathbb{R}^n$ and the general linear groups are further examples
+({prf:ref}`ex-topological-groups`).
+
+This entry contains:
+
+- {prf:ref}`def-topological-group`: group topologies, topological groups and their
+  isomorphisms;
+- {prf:ref}`ex-topological-groups`: first examples;
+- {prf:ref}`prop-translations`: translations and homogeneity;
+- {prf:ref}`thm-identity-neighbourhoods`: the group topologies described by the
+  neighbourhoods of the identity;
+- {prf:ref}`ex-linear-topologies`: linear, profinite and $p$-adic topologies;
+- {prf:ref}`prop-continuous-homomorphisms`: continuous and open homomorphisms;
+- {prf:ref}`rem-lattice-group-topologies` and {prf:ref}`prop-final-group-topology`:
+  the lattice of group topologies and the final group topology.
+
+The translations of a topological group are homeomorphisms, so the
 topology is determined by the neighbourhoods of the identity, and three
 conditions on a filter characterise the filters that arise in this way. Groups
 in which the identity has a basis of normal subgroups, such as the profinite
