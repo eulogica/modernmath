@@ -1,6 +1,8 @@
 """Add public topic hubs to the MyST sitemap after both versions are built."""
 
 import argparse
+import re
+from html import unescape
 from pathlib import Path
 from urllib.parse import urlsplit
 from xml.etree import ElementTree as ET
@@ -8,6 +10,7 @@ from xml.etree import ElementTree as ET
 from pages import SITE_URL, Tree, msc, url
 
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
+CANONICAL = re.compile(r'<link rel="canonical" href="([^"]+)"')
 
 # MSC destinations advertised by ModernMath's subject-domain redirects.
 SUBJECT_HUBS = {
@@ -50,6 +53,14 @@ def update(site, paths):
     if any(not location or not location.startswith(SITE_URL + "/")
            or urlsplit(location).query or urlsplit(location).fragment for location in urls):
         raise ValueError("The sitemap must contain only canonical ModernMath URLs")
+    for location in sorted(urls):
+        relative = urlsplit(location).path.lstrip("/")
+        page = site / relative
+        if location.endswith("/"):
+            page /= "index.html"
+        head = page.read_text(encoding="utf-8").partition("</head>")[0]
+        if list(map(unescape, CANONICAL.findall(head))) != [location]:
+            raise ValueError(f"Sitemap destination has a different canonical URL: {location}")
     ET.register_namespace("", NS)
     ET.indent(xml, space="  ")
     xml.write(sitemap, encoding="utf-8", xml_declaration=True)

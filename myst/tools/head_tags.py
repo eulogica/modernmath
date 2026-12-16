@@ -259,7 +259,11 @@ def main():
                      meta("property", "og:image:alt", alt)]
         description = described.get(relative)
         if description:
-            tags.append(meta("name", "description", description))
+            description_tag = meta("name", "description", description)
+            head, replaced = re.subn(r'<meta name="description"[^>]*>',
+                                     lambda _: description_tag, head, count=1)
+            if not replaced:
+                tags.append(description_tag)
         tags += [meta("property", "og:description", description or SUBTITLE),
                  meta("property", "og:type", "website"),
                  meta("property", "og:site_name", "ModernMath"),

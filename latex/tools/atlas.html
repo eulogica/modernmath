@@ -415,6 +415,12 @@ function leanList(s) {
     return `<li>${url ? `<a href="${esc(url)}"><code>${esc(d)}</code></a>` : `<code>${esc(d)}</code>`} <span class="note">${esc(info.name)}, ${esc(MATCH[m] || m)}; ${who} (group ${g} of the ledger)</span></li>`;
   }).join("") + `</ul>` + (s.cert ? `<p class="note">Certificate: ${s.cert[0] === "full" ? "in full" : "in part"}${s.cert[1] ? ", reviewed" : ", not yet reviewed"}.</p>` : "");
 }
+function pageLink(href, text) {
+  const link = document.createElement("a");
+  link.href = href;
+  link.textContent = text;
+  return link.outerHTML;
+}
 function panel() {
   const v = state.view;
   let h = "";
@@ -427,7 +433,7 @@ function panel() {
       <p>${s.f ? `<span class="pill">${FLAG[s.f]}</span>` : ""}${s.z === 1 ? `<span class="pill">formalised</span>` : s.z === 0.5 ? `<span class="pill">formalised in part</span>` : ""}
       in ${elink(s.e)}, ${esc(a.title)}</p>
       <p class="note">${s.z === 1 ? "In the sun: formalised, so nothing it rests on needs to be formalised for it." : workText(s.w, s.d) + `. It rests on ${open} definitions and results not yet formalised.`}</p>
-      <p class="links"><a href="${e.h}#${esc(anchor)}">Read it</a>${s.g ? `<a href="../latex/tag/${s.g}.html">Tag ${s.g}</a>` : ""}<a href="../proof-tree/#tree=${esc(s.id)}">Proof tree</a><a href="${a.graph}#s=${esc(s.id)}">Dependency graph</a></p>
+      <p class="links"><a href="${e.h}#${esc(anchor)}">Read it</a>${s.g ? pageLink(`../latex/tag/${s.g}.html`, `Tag ${s.g}`) : ""}<a href="../proof-tree/#tree=${esc(s.id)}">Proof tree</a><a href="${a.graph}#s=${esc(s.id)}">Dependency graph</a></p>
       ${leanList(s)}
       <h3>It uses (${uses.length}, in blue)</h3><ul class="rows">${uses.map(x => `<li>${sl(x)}</li>`).join("") || `<li class="note">nothing</li>`}</ul>
       <h3>Used by (${used.length}, in orange)</h3><ul class="rows">${used.map(x => `<li>${sl(x)}</li>`).join("") || `<li class="note">nothing</li>`}</ul>
@@ -444,14 +450,14 @@ function panel() {
   } else if (v === "area") {
     const a = AR[state.i], es = EN.map((e, i) => i).filter(i => EN[i].a === state.i).sort((x, y) => EN[x].d - EN[y].d);
     h = `<h2>${esc(a.title)}</h2><p class="note">${a.code} · ${es.length} entries · median distance of its entries ${a.d}</p>
-      <p class="links"><a href="${a.href}">Introduction</a><a href="${a.graph}">Dependency graph</a><a href="../msc/${a.code}/">In the tree of MSC2020</a></p>
+      <p class="links"><a href="${a.href}">Introduction</a><a href="${a.graph}">Dependency graph</a>${pageLink(`../msc/${a.code}/`, "In the tree of MSC2020")}</p>
       <h3>Sub-areas</h3><ul>${SB.filter(s => s.area === state.i).map(s => `<li>${mscl(s.code)}</li>`).join("")}</ul>
       <h3>Entries, nearest first</h3><ul class="rows">${es.map(i => `<li>${el(i)}</li>`).join("")}</ul>`;
   } else if (v === "msc") {
     const code = state.code, list = mscEntries(code).sort((x, y) => EN[x.i].d - EN[y.i].d);
     const prim = list.filter(x => x.primary), sec = list.filter(x => !x.primary);
     h = `<h2>${esc(code)} ${esc(DATA.msc[code] || "")}</h2>
-      <p class="links"><a href="../msc/${esc(code)}/">In the tree of MSC2020</a></p>
+      <p class="links">${pageLink(`../msc/${encodeURIComponent(code)}/`, "In the tree of MSC2020")}</p>
       <h3>Entries with a primary code in it (${prim.length})</h3><ul class="rows">${prim.map(x => `<li>${el(x.i)}</li>`).join("") || `<li class="note">none</li>`}</ul>
       ${sec.length ? `<h3>With a secondary code in it (${sec.length}, dashed)</h3><ul class="rows">${sec.map(x => `<li>${el(x.i)}</li>`).join("")}</ul>` : ""}`;
   } else if (v === "sun") {
