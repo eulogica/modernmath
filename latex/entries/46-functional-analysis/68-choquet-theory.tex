@@ -455,8 +455,9 @@ $\operatorname{ext}X$. The set $\{g=1\}$ is a closed $G_\delta$ set without extr
 regular, and the last statement follows from Theorem~\ref{thm:maximal-existence}.
 \end{proof}
 
-Bishop and de Leeuw prove the last statement with other maximal measures \cite[Theorems~5.3 and~5.6]{BishopDeLeeuw1959}. In their order $\nu$ is above $\mu$ if
-$\mu(a)=\nu(a)$ and $\mu(a^2)\leq\nu(a^2)$ for all $a\in A(X)$. The measures that are maximal for it are also maximal in the sense of
+Bishop and de Leeuw prove the last statement of the theorem with other maximal measures \cite[Theorems~5.3 and~5.6]{BishopDeLeeuw1959}. In their preorder $\nu$ is above $\mu$ if
+$\mu(a)=\nu(a)$ and $\mu(a^2)\leq\nu(a^2)$ for all $a\in A(X)$, and $\mu$ is maximal if $\mu(a^2)=\nu(a^2)$ for every $\nu$ above $\mu$ and all $a\in A(X)$.
+Every measure that is maximal for this preorder is maximal in the sense of
 Definition~\ref{def:choquet-order} \cite[Exercise~3.117]{LukesMalyNetukaSpurny2010}.
 
 Baire sets cannot be replaced by Borel sets in part (2) of the theorem. For some compact convex sets $X$ the set $\operatorname{ext}X$ is a Borel set and there is a
@@ -713,7 +714,7 @@ convex subsets of $X$ that are disjoint from $F$, and one of these, $W$ say, has
 Theorem~\ref{thm:barycentre}(3), a contradiction. Otherwise $\mu=s\mu_1+(1-s)\mu_2$ with $\mu_1,\mu_2\in P(X)$ and $\mu_1$ carried by $W$. Since
 $r(\mu)=s\,r(\mu_1)+(1-s)r(\mu_2)$ is in the face $F$, $r(\mu_1)\in F\cap W$, a contradiction.
 
-(2) The statement on extreme points holds for every face. Let $\nu$ be a maximal probability measure on $F$ with barycentre $x$, and let $\nu'$ be a maximal measure on
+(2) The statement on extreme points holds for every convex face. Let $\nu$ be a maximal probability measure on $F$ with barycentre $x$, and let $\nu'$ be a maximal measure on
 $X$ with $\nu\prec\nu'$. Then $r(\nu')=x$, so $\nu'=\mu_x$, and it is carried by $F$ by (1). By Lemma~\ref{lem:affine-dual}(3) the
 restrictions of the functions in $A(X)$ are dense in $A(F)$. By Lemma~\ref{lem:affine-separation}(3) and compactness, every continuous convex function on $F$ is a uniform limit of
 maxima of finitely many functions in $A(F)$, and so also of restrictions of continuous convex functions on $X$. So $\nu\prec\nu'$ also holds on $F$, and $\nu=\nu'=\mu_x$.
