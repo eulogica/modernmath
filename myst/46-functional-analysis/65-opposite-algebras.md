@@ -15,7 +15,9 @@ $\alpha<\beta$, where $\zeta=e^{2\pi i/p}$ and $p$ is a prime with $p\equiv3\pmo
 algebra the same unitaries satisfy the reversed relations, and it turns out that the algebra itself
 contains no family of unitaries indexed by $\omega_1$ with the reversed relations. These results are from a
 preprint of Lupini posted on Zenodo {cite}`LupiniOpposite2026`, which has not been refereed. They are proved
-here by its arguments, for all these primes at once; the preprint treats $p=3$ first.
+here by its arguments, for all these primes at once, whereas the preprint treats $p=3$ first; only the
+conditional expectations are constructed in another way, due to Farah and Manhal
+{cite}`FarahManhal2021`.
 
 (sec-antiautomorphisms)=
 ## Algebras with and without antiautomorphisms
@@ -54,8 +56,9 @@ In the following cases $A$ is isomorphic to $A^{\mathrm{op}}$.
 4. $A$ is a tensor product $\bigotimes_{i\in I}M_{n_i}$ of matrix algebras, with any index set $I$.
    The transpositions of the finite partial products are compatible, isometric $*$-antiautomorphisms, so
    they extend to $A$; compare Remark 3.2 of {cite}`FarahHirshberg2017`.
-5. $A$ is the full or the reduced C*-algebra of a locally compact, locally Hausdorff groupoid with a
-   Haar system (Theorem 2.1 of {cite}`BussSims2021`).
+5. $A$ is the full or the reduced C*-algebra of a locally compact, locally Hausdorff groupoid with
+   Hausdorff unit space and a continuous Haar system (Section 2, Theorem 2.1 of {cite}`BussSims2021`); for
+   Hausdorff groupoids these algebras are in {prf:ref}`def-gex-haar-system`.
 6. $A$ is the hyperfinite factor $R$ of type II$_1$ with separable predual. Its opposite has the
    same properties, so it is isomorphic to $R$ by {prf:ref}`thm-hyperfinite-unique`.
 :::
@@ -63,16 +66,17 @@ In the following cases $A$ is isomorphic to $A^{\mathrm{op}}$.
 :::{prf:theorem} Separable examples
 :label: thm-separable-not-self-opposite
 
-1. There is a simple separable unital C*-algebra that has a unique tracial state and is not
-   isomorphic to its opposite. It is not nuclear, and it is weakly dense in a factor of type II$_1$ that
-   is not isomorphic to its opposite (Theorem 3.2 and Remark 4.2 of {cite}`Phillips2004`).
-2. There is a simple separable unital C*-algebra that has a unique tracial state, is not isomorphic to
-   its opposite, and is *exact*, that is, the minimal tensor product with it preserves short exact
-   sequences (Definition 2.1, Proposition 5.5 and Theorem 5.6 of {cite}`PhillipsViola2013`).
-3. There are a simple separable unital nuclear C*-algebra $A$ with a unique tracial state and a
-   continuous action of the circle group on $A$ such that $A$ is not equivariantly isomorphic to
-   $A^{\mathrm{op}}$ with the same action, and such that neither the fixed point algebra nor the crossed
-   product is isomorphic to its opposite (Theorem 3.1 of {cite}`DadarlatHirshbergPhillips2018`).
+There are simple separable unital C*-algebras with a unique tracial state as follows.
+
+1. An algebra that is not isomorphic to its opposite and is not nuclear. It is weakly dense in a
+   factor of type II$_1$ that is not isomorphic to its opposite
+   (Theorem 3.2 and Remark 4.2 of {cite}`Phillips2004`).
+2. An algebra that is not isomorphic to its opposite and is exact ({prf:ref}`def-gex-exact`)
+   (Proposition 5.5 and Theorem 5.6 of {cite}`PhillipsViola2013`).
+3. A nuclear algebra $A$ with a continuous action of the circle group such that $A$ is not equivariantly
+   isomorphic to $A^{\mathrm{op}}$ with the same action, and such that neither the fixed point algebra nor
+   the crossed product is isomorphic to its opposite
+   (Theorem 3.1 of {cite}`DadarlatHirshbergPhillips2018`).
 :::
 
 Phillips attributes the factors of type II$_1$, and others of type III, that are not isomorphic to their
@@ -105,8 +109,9 @@ Assume Jensen's diamond principle for $\omega_1$.
    unitary equivalence, and has only inner automorphisms. It can be taken to be an inductive limit of
    subalgebras isomorphic to the Cuntz algebra $\mathcal{O}_2$, or of subalgebras isomorphic to full matrix
    algebras $M_{2^k}$ (Theorem 1.2 of {cite}`FarahHirshberg2017`).
-2. There is a hyperfinite factor of type II$_1$ of density character $\aleph_1$ that is not isomorphic to
-   its opposite and has only inner automorphisms (Theorem 1 of {cite}`FarahHirshberg2022`).
+2. There is a hyperfinite factor of type II$_1$ whose predual has density character $\aleph_1$ that is not
+   isomorphic to its opposite and has only inner automorphisms
+   (Theorem 1, the text after it and its proof of {cite}`FarahHirshberg2022`).
 :::
 
 Farah and Hirshberg leave open whether a simple nuclear example exists without additional axioms
@@ -122,8 +127,8 @@ with one algebra of commutation relations.
 :::{prf:definition} The algebras $\mathcal{A}_p$ and $\mathcal{M}_p$
 :label: def-ordered-commutation-algebra
 
-Let $p$ be an odd prime, $\zeta=e^{2\pi i/p}$, and let $\mathbb{F}_p$ be the field with $p$ elements. Let
-$V=\mathbb{F}_p^{(\omega_1)}$ be the vector space of the functions $v\colon\omega_1\to\mathbb{F}_p$ with finite
+Let $p$ be an odd prime, $\zeta=e^{2\pi i/p}$, let $\mathbb{F}_p$ be the field with $p$ elements, and let
+$\omega_1$ be the first uncountable ordinal. Let $V=\mathbb{F}_p^{(\omega_1)}$ be the vector space of the functions $v\colon\omega_1\to\mathbb{F}_p$ with finite
 support, with the basis $(e_\alpha)_{\alpha<\omega_1}$ of the unit vectors, and let $B$ be the bilinear form on
 $V$ with
 
@@ -181,14 +186,15 @@ Theorem 5(1) of {cite}`BezushchakOliynyk2020a`; see also Section 2 of {cite}`BuJ
 :::
 
 :::{prf:proof}
-(1) The vector state $\tau$ is normal. By {eq}`eq-ordered-weyl`, $\tau(W(v)W(w))$ is $0$ if
+(1) By Kaplansky's density theorem ({prf:ref}`thm-kaplansky-density`) the unit ball of $\mathcal{A}_p$ is
+dense in that of $\mathcal{M}_p$ in the strong operator topology, and so in the $\sigma$-weak topology, which
+agrees with the weak operator topology on bounded sets. The vector state $\tau$ is normal. By {eq}`eq-ordered-weyl`, $\tau(W(v)W(w))$ is $0$ if
 $w\neq-v$, and $1$ if $w=-v$, because $B(v,v)=0$. So $\tau(xy)=\tau(yx)$ for $x,y\in\mathcal{A}_p$, and
-for $x,y\in\mathcal{M}_p$ because $\mathcal{A}_p$ is $\sigma$-weakly dense in $\mathcal{M}_p$ and the product is
-$\sigma$-weakly continuous in each variable. The unitaries $R_z\delta_w=\zeta^{B(w,z)/2}\delta_{w+z}$, $z\in V$,
+for $x,y\in\mathcal{M}_p$ by density, because the product is $\sigma$-weakly continuous in each variable. The unitaries $R_z\delta_w=\zeta^{B(w,z)/2}\delta_{w+z}$, $z\in V$,
 commute with all the $W(v)$, and so with $\mathcal{M}_p$, and $R_z\delta_0=\delta_z$. If $x\in\mathcal{M}_p$ and
 $x\delta_0=0$, then $x\delta_z=R_zx\delta_0=0$ for every $z$, so $x=0$. Hence $\tau$ is faithful.
 
-(2) The linear span of the $W(v)$, $v\in V_F$, is closed under products and adjoints, and finite-dimensional,
+(2) We construct $E_F$ as in Proposition 3.6 of {cite}`FarahManhal2021`. The linear span of the $W(v)$, $v\in V_F$, is closed under products and adjoints, and finite-dimensional,
 so it is $\mathcal{A}(F)$. Since $W(v)\delta_0=\delta_v$, they are orthonormal. Let $H_F$ be the span of the
 $\delta_w$ with $w\in V_F$, and $P_F$ the projection of $\ell^2(V)$ onto it. The space $H_F$ is invariant under
 $\mathcal{A}(F)$, and the restriction $\rho(a)=a|_{H_F}$ is an injective $*$-homomorphism of $\mathcal{A}(F)$
@@ -219,8 +225,8 @@ is isomorphic to $M_{p^n}$ by {prf:ref}`thm-finite-dimensional`.
 
 A C*-algebra with a unit is *approximately matricial* if it is the closure of the union of a family of
 subalgebras that contain the unit, are isomorphic to full matrix algebras, and are directed by inclusion
-(Section 2.2 of {cite}`Farah2026`). The separable ones are the full matrix algebras and the UHF algebras
-({prf:ref}`def-af-algebra`).
+(Section 2.2 of {cite}`Farah2026`). By a theorem of Glimm the separable ones are the UHF algebras of
+{prf:ref}`def-af-algebra`; see p. 2150094-1 of {cite}`FarahManhal2021`.
 :::
 
 :::{prf:proposition}
@@ -230,7 +236,7 @@ Let $p$ be an odd prime. The C*-algebra $\mathcal{A}_p$ is approximately matrici
 unique tracial state, and has density character $\aleph_1$. If $(u'_\alpha)_{\alpha<\omega_1}$ is a family of
 unitaries of a unital C*-algebra $C\neq0$ that satisfies the relations {eq}`eq-ordered-relations`, then there
 is a unique unital $*$-homomorphism $\mathcal{A}_p\to C$ with $u_\alpha\mapsto u'_\alpha$, and it is injective.
-For $p=3$ this is Proposition 2.2 and the text after it of {cite}`LupiniOpposite2026`.
+For $p=3$ this is Proposition 2.2 of {cite}`LupiniOpposite2026`, with the text after it.
 :::
 
 :::{prf:proof}
@@ -266,12 +272,13 @@ Proposition 2.3 of {cite}`LupiniOpposite2026`.
 :::
 
 :::{prf:proof}
-The finite-dimensional algebras $\mathcal{A}(F)$ are directed, and their union is $\sigma$-weakly dense in
-$\mathcal{M}_p$, so $\mathcal{M}_p$ is hyperfinite. If $z$ is in the centre of $\mathcal{M}_p$ and $F$ has an even
+The finite-dimensional algebras $\mathcal{A}(F)$ are directed, and their union is dense in $\mathcal{A}_p$,
+which is $\sigma$-weakly dense in $\mathcal{M}_p$ by {prf:ref}`thm-kaplansky-density`; so $\mathcal{M}_p$ is hyperfinite. If $z$ is in the centre of $\mathcal{M}_p$ and $F$ has an even
 number of elements, then $E_F(z)$ is in the centre of $\mathcal{A}(F)$ by (2) of
 {prf:ref}`prop-ordered-commutation-trace`, so $E_F(z)=\tau(z)1$ by (4). By (3), $\|z-\tau(z)1\|_2=0$, so
 $z=\tau(z)1$. Hence $\mathcal{M}_p$ is a factor. It is finite, because it has a faithful tracial state, and
-infinite-dimensional, so it is of type II$_1$.
+infinite-dimensional, so it is not of type I by {prf:ref}`thm-type-i-factors`, and it is of
+type II$_1$.
 
 By {prf:ref}`thm-normal-functionals`, the predual is the image of the space of the trace-class operators on
 $\ell^2(V)$ under a contraction. This space has density character at most $\aleph_1$, because the operators of
@@ -287,11 +294,12 @@ $\varphi_\alpha$, $\alpha<\omega_1$, have pairwise distances at least $1$.
 The algebra $\mathcal{A}_p$ is one of the algebras of canonical commutation relations of Farah and
 Manhal (Definition 2.1 and Proposition 2.4 of {cite}`FarahManhal2021`). The $*$-algebra generated by the $u_\alpha$,
 without a completion, is the generalised Clifford algebra of the ordered set $\omega_1$ with the root of unity
-$\zeta^{-1}$ in p. 2050180-5 of {cite}`BezushchakOliynyk2020a`. The relations {eq}`eq-ordered-relations` are also
+$\zeta^{-1}$; see p. 2050180-5 of {cite}`BezushchakOliynyk2020a`. The relations {eq}`eq-ordered-relations` are also
 those of parafermions of order $p$ (Section 2 of {cite}`BuJaffeLiuWu2020`), for which the completion in the GNS
 representation of the trace is in Definition 3.10 of {cite}`JaffeJanssens2017`. There the index set has a
-bijection $\vartheta$ onto itself that reverses the order. For such an index set
-$u_\alpha\mapsto u_{\vartheta(\alpha)}$ defines a $*$-antiautomorphism. The ordinal $\omega_1$ has no such
+bijection $\vartheta$ onto itself that reverses the order. For the algebra
+defined in the same way over such an index set, $u_\alpha\mapsto u_{\vartheta(\alpha)}$ defines a
+$*$-antiautomorphism. The ordinal $\omega_1$ has no such
 bijection.
 :::
 
@@ -582,7 +590,8 @@ algebra in place of the UHF algebra above, and notes that it was not known witho
 
 Let $p$ be a prime with $p\equiv3\pmod4$. The algebra $\mathcal{A}_p$ is not isomorphic to the complexification of
 a real C*-algebra, to a tensor product of full matrix algebras with any index set, or to the full or the reduced
-C*-algebra of a locally compact, locally Hausdorff groupoid with a Haar system. For $p=3$ the first two assertions
+C*-algebra of a locally compact, locally Hausdorff groupoid with Hausdorff unit space and a continuous Haar
+system. For $p=3$ the first two assertions
 are Corollary 6.2 of {cite}`LupiniOpposite2026`; for the third compare Corollary 2.8 of {cite}`BussSims2021`, where
 Jensen's diamond principle is assumed.
 :::
@@ -592,7 +601,7 @@ By (3), (4) and (5) of {prf:ref}`ex-self-opposite` these algebras are isomorphic
 :::
 
 Bezushchak and Oliynyk prove that for odd $l$ the generalised Clifford algebra of the ordered set $\mathbb{R}$
-with an $l$-th root of unity, an algebra without a norm, is not a tensor product of finite-dimensional matrix
+with a primitive $l$-th root of unity, an algebra without a norm, is not a tensor product of finite-dimensional matrix
 algebras (Theorem 3 of {cite}`BezushchakOliynyk2020b`).
 
 :::{prf:proposition}
@@ -628,8 +637,9 @@ p. 2150094-21 of {cite}`FarahManhal2021`.
 :::{prf:remark} Twisted group algebras
 :label: rem-opposite-twisted
 
-The algebra $\mathcal{A}_p$ is the twisted group algebra of $V$ with the cocycle $\zeta^{B/2}$, and
-$\mathcal{A}_p^{\mathrm{op}}$ is the one with the conjugate cocycle $\zeta^{-B/2}$. This is a special case of the
+The algebra $\mathcal{A}_p$ is the twisted group algebra of $V$ with the cocycle $\sigma=\zeta^{B/2}$, that is,
+$W(v)W(w)=\sigma(v,w)W(v+w)$, and $\mathcal{A}_p^{\mathrm{op}}$ is the one with the conjugate cocycle
+$\overline{\sigma}=\zeta^{-B/2}$. This is a special case of the
 description of the opposite of the C*-algebra of a Fell bundle over a groupoid
 (Theorem 3.1 and Remark 3.2 of {cite}`BussSims2021`). So, by {prf:ref}`thm-not-self-opposite`, the algebras of the
 two cocycles are not isomorphic when $p\equiv3\pmod4$.
