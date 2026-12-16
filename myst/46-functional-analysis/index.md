@@ -19,8 +19,9 @@ with its sub-areas and subjects. *46Axx Topological linear spaces and related
 structures* treats [the Hahn–Banach theorem in its analytic and geometric
 forms](#sec-hahn-banach),
 [the uniform boundedness principle, the open mapping and closed graph theorems,
-and complemented subspaces](#sec-baire-principles), and
-[the Krein–Milman theorem](#sec-extreme-points). *46Bxx Normed linear spaces
+and complemented subspaces](#sec-baire-principles),
+[the Krein–Milman theorem](#sec-extreme-points), and
+[Choquet's theory of integral representations and simplices](#sec-choquet-theory). *46Bxx Normed linear spaces
 and Banach spaces; Banach lattices* introduces
 [normed spaces, bounded operators, quotients and direct sums](#sec-normed-spaces),
 [the classical sequence and function spaces](#sec-classical-spaces) and
