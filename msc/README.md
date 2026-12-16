@@ -40,6 +40,9 @@ other sections]", gives no edge.
   `f7c889354c202551fe01f89bad2ae95ccadec4c57ac1f6f9de38bbd658d3c78c`. It has 63
   areas, 534 sub-areas, 5,503 subjects and 503 hyphen classes.
 * `entries.tsv`: the MSC2020 codes of the entries (above).
+* `guides.yaml`: the reading guides of some classes (`46Lxx` Operator algebras, `03E15`
+  Descriptive set theory), which `tools/pages.py` writes on their pages above the
+  classification. The file says what each field is.
 * `encoding-fixes.tsv`: the letters that the file's Latin-1 encoding lost, written
   as `?` (Łukasiewicz, Kreĭn, Erdős, Čech, ...): 12 classes, each in its text and
   its description. The restored letters come from MSC2020-SKOS

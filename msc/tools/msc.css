@@ -54,3 +54,15 @@ footer{padding:12px max(4vw,16px) 28px;font-size:13px;color:var(--mute);max-widt
 .list .code.ent{color:var(--mute);font-weight:600}
 .list .ttl .why{display:block}
 p.sub{color:var(--mute);font-size:14px;margin:-4px 0 8px}
+.class-title{color:var(--mute);margin:0 0 14px}
+.guide{max-width:60rem;margin:0 0 28px}
+.guide>p{max-width:44rem;margin:0 0 12px}
+.guide p a{text-underline-offset:2px}
+.guide .start{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));gap:4px 32px}
+.guide h2{margin:20px 0 0}
+.guide h3{margin:12px 0 4px}
+.guide ol{margin:0;padding:0 0 0 1.4em}
+.guide li{margin:0 0 8px}
+.guide li a{font-weight:600;text-underline-offset:2px}
+.guide li span{display:block;font-size:14px;color:var(--mute)}
+h2.place{border-top:1px solid var(--line);padding-top:16px}
