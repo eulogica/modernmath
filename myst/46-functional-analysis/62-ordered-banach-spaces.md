@@ -8,10 +8,11 @@ converge weakly converge in norm. This entry treats normal cones and their
 duality, the ordered spaces in which Dini's theorem holds for sequences, and the spaces
 in which every element is the difference of two positive ones that depend on it in a
 Lipschitz way.
-Most of the results on that property in [](#sec-sequential-dini),
+Most of the results on Dini's theorem in [](#sec-sequential-dini),
 [](#sec-dini-ell1) and [](#sec-dini-function-spaces) are from a preprint of
-Lupini posted on Zenodo {cite}`LupiniDini2026`, which has not been refereed; they
-are proved here by its arguments.
+Lupini posted on Zenodo {cite}`LupiniDini2026`, and some of those in
+[](#sec-lipschitz-decompositions) are from another {cite}`LupiniPreduals2026`. Neither
+has been refereed; the results are proved here by their arguments.
 
 :::{prf:definition} Ordered Banach space
 :label: def-ordered-banach-space
@@ -644,9 +645,8 @@ If every element of an ordered Banach space is a difference of two positive ones
 regularly the two depend on the element. They can be chosen continuously, by the theorem of
 Andô and of de Jeu and Messerschmidt below, but in general not as Lipschitz functions: a
 counterexample, the space of the self-adjoint trace-class operators, is in
-[](#sec-positive-decompositions-preduals). The general results on Lipschitz choices
-given here are from a second preprint of Lupini {cite}`LupiniPreduals2026`, which has not been
-refereed either.
+[](#sec-positive-decompositions-preduals). The results below on retracts,
+on normalisation and on open sets are from the preprint {cite}`LupiniPreduals2026`.
 
 :::{prf:definition} Decompositions and majorants
 :label: def-lipschitz-decomposition
@@ -676,8 +676,9 @@ $$
  x=p(x)-n(x),\qquad\|p(x)\|+\|n(x)\|\leq K\|x\|,
 $$
 
-and $p(tx)=tp(x)$ and $n(tx)=tn(x)$. Without the continuity and the homogeneity of $p$ and
-$n$ this is due to Andô (Lemma 1 of {cite}`Ando1962`).
+and $p(tx)=tp(x)$ and $n(tx)=tn(x)$. Without the continuity and
+the homogeneity of $p$ and $n$ this is due to Andô (Lemma 1 of {cite}`Ando1962`), and is known as the
+Klee–Andô theorem (Theorem 1.3 of {cite}`Messerschmidt2018`).
 :::
 
 :::{prf:proposition}
@@ -703,8 +704,8 @@ its elements (Proposition 3.1 of {cite}`Messerschmidt2019`).
 Let $X$ and $Y$ be ordered Banach spaces, and let $\iota\colon Y\to X$ and $P\colon X\to Y$ be bounded
 linear maps that map positive elements to positive elements, with $P\iota(y)=y$ for every $y\in Y$. If
 $q$ is a majorant on $X$, then $y\mapsto Pq(\iota(y))$ is a majorant on $Y$, and
-$\lambda(Y)\leq\|P\|\,\|\iota\|\,\lambda(X)$. In particular, $Y$ has the Lipschitz decomposition property
-if $X$ has it (Proposition 4.1 of {cite}`LupiniPreduals2026`).
+$\lambda(Y)\leq\|P\|\,\|\iota\|\,\lambda(X)$ if $Y\neq0$. In particular, $Y$ has the Lipschitz decomposition
+property if $X$ has it (Propositions 4.1 and 4.5 of {cite}`LupiniPreduals2026`).
 :::
 
 :::{prf:proof}

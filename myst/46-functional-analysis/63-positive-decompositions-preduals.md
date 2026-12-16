@@ -102,7 +102,7 @@ $$
  \|HQ(A)-Q(A)H\|_1\leq T\|HA-AH\|_1
 $$
 
-for all $A,H\in\mathcal{T}_N$ (Lemmas 2.1 and 3.1 of {cite}`LupiniPreduals2026`).
+for all $A,H\in\mathcal{T}_N$ (Lemmas 2.1 and 3.1 and Theorem 5.5 of {cite}`LupiniPreduals2026`).
 :::
 
 :::{prf:proof}
@@ -126,7 +126,8 @@ $$
 $$
 
 If $A$ is diagonal, it commutes with the diagonal unitary matrices, so $Q(A)$ commutes with them
-and is diagonal. Let $A,H\in\mathcal{T}_N$ and $U_t=e^{itH}$ for $t\in\mathbb{R}$. Then
+and is diagonal. For the last inequality we pass to commutators, as Davies does for the map
+$A\mapsto|A|$ in Theorem 13 of {cite}`Davies1988`. Let $A,H\in\mathcal{T}_N$ and $U_t=e^{itH}$ for $t\in\mathbb{R}$. Then
 
 $$
  \|U_tQ(A)U_t^*-Q(A)\|_1=\|Q(U_tAU_t^*)-Q(A)\|_1\leq T\|U_tAU_t^*-A\|_1.
@@ -152,7 +153,9 @@ $c_n\to\infty$ as $n\to\infty$ (Theorem 5.5 of {cite}`LupiniPreduals2026`).
 
 :::{prf:proof}
 Suppose that $N\geq F(T)$ and that there is such a majorant, and let $Q$ be as in
-{prf:ref}`lem-equivariant-majorant`. Let $a_i=r^{-i}$ for $1\leq i\leq k$, and let
+{prf:ref}`lem-equivariant-majorant`. The matrices $A$ and $H$ below are of the form that Davies
+used for the majorant $A\mapsto|A|$ in Lemma 10 and Theorem 12 of {cite}`Davies1988`. Let $a_i=r^{-i}$ for
+$1\leq i\leq k$, and let
 $A\in\mathcal{T}_N$ be the diagonal matrix with diagonal entries
 $a_1,\dots,a_k,-a_1,\dots,-a_k,0,\dots,0$. Then $Q(A)$ is diagonal; let
 $d_1^+,\dots,d_k^+,d_1^-,\dots,d_k^-$ be its first $2k$ diagonal entries.
@@ -261,7 +264,11 @@ $\varphi(x^*)=\overline{\varphi(x)}$ for every $x\in M$, and *positive* if $\var
 every $x\in M_+$. The self-adjoint normal functionals form a closed real subspace
 $M_{*,\mathrm{sa}}$ of $M_*$. It is an ordered Banach space, whose cone consists of the positive
 normal functionals; this cone is normal with constant $1$, because $\|\varphi\|=\varphi(1)$ if
-$\varphi$ is positive. For instance, $B(H)_{*,\mathrm{sa}}$ is the space of the self-adjoint
+$\varphi$ is positive ({prf:ref}`lem-positive-continuous`). The cone is generating: if $M$ acts on $H$,
+then $\varphi\in M_{*,\mathrm{sa}}$ is of the form $\varphi(x)=\operatorname{Tr}(Sx)$ for a trace-class
+operator $S$ on $H$ ({prf:ref}`thm-normal-functionals`), which can be replaced by its self-adjoint
+part $\tfrac12(S+S^*)$, and then $\varphi$ is the difference of the positive functionals given by the
+positive and negative parts of $S$. For instance, $B(H)_{*,\mathrm{sa}}$ is the space of the self-adjoint
 trace-class operators on $H$, with the trace norm and the cone of the positive operators, and
 $(M_n)_{*,\mathrm{sa}}=\mathcal{T}_n$.
 :::
@@ -303,8 +310,8 @@ every $a\in M_n$, so $P\iota(A)=A$. The last statement follows from
 
 Let $k\geq1$, and let $Z$ be an abelian von Neumann algebra. There are a localizable measure space
 $(\Omega,\nu)$ and an isomorphism of $M_k(Z)$ onto the algebra $L^\infty(\Omega,\nu;M_k)$ of the
-essentially bounded measurable matrix fields, modulo equality almost everywhere, with the following
-property (Lemma 4.8 of {cite}`LupiniPreduals2026`). The space $M_k(Z)_{*,\mathrm{sa}}$ is identified, isometrically and as an ordered space, with the space of
+essentially bounded measurable matrix fields, modulo equality almost everywhere, such that
+$M_k(Z)_{*,\mathrm{sa}}$ is identified, isometrically and as an ordered space, with the space of
 the integrable fields $A\colon\Omega\to\mathcal{T}_k$, with the norm
 $\int_\Omega\|A(\omega)\|_1\,d\nu(\omega)$ and the cone of the fields that are positive almost
 everywhere, by
@@ -313,6 +320,8 @@ $$
  \varphi_A(B)=\int_\Omega\operatorname{Tr}(A(\omega)B(\omega))\,d\nu(\omega),
  \qquad B\in L^\infty(\Omega,\nu;M_k).
 $$
+
+This is Lemma 4.8 of {cite}`LupiniPreduals2026`.
 :::
 
 :::{prf:proof}
@@ -365,9 +374,10 @@ See Proposition 2.1 and Lemma 2.2 of {cite}`ShulmanUuye2019` and III.1.5.14 of {
 :::{prf:proof}
 (1) implies (2) by Lemma 2.2 of {cite}`ShulmanUuye2019`, and (2) implies (1) because $M_k(Z_k)$ is
 $k$-subhomogeneous and a direct sum of $n$-subhomogeneous algebras is $n$-subhomogeneous
-(Proposition 2.1 of {cite}`ShulmanUuye2019`). The von Neumann algebras of type I$_k$ are the algebras
-$M_k(Z)$ with $Z$ abelian and nonzero ({prf:ref}`thm-type-i-structure`), so (2) and (3) are
-equivalent by {prf:ref}`prop-type-i-bounded`.
+(Proposition 2.1 of {cite}`ShulmanUuye2019`). If $Z$ is abelian and nonzero, then $M_k(Z)$ is of
+type I$_k$ ({prf:ref}`def-vn-types`), and every von Neumann algebra of type I$_k$ is of this form
+({prf:ref}`thm-type-i-structure`). So (2) and (3) are equivalent by
+{prf:ref}`prop-type-i-bounded`.
 :::
 
 :::{prf:theorem}
@@ -438,7 +448,7 @@ Let $H$ be an infinite-dimensional Hilbert space, and let $X$ be the real Banach
 self-adjoint trace-class operators on $H$, with the trace norm and the cone $C$ of the positive
 operators. The cone $C$ is closed, pointed, generating and normal, but there are no Lipschitz maps
 $p,n\colon X\to C$, and not even uniformly continuous ones, with $A=p(A)-n(A)$ for every $A\in X$
-(Theorem 1.1 and Corollary 4.2 of {cite}`LupiniPreduals2026`).
+(Theorems 1.1 and 1.2 and Corollary 4.2 of {cite}`LupiniPreduals2026`).
 :::
 
 :::{prf:proof}
@@ -454,8 +464,8 @@ Question 1.8 of {cite}`LaustsenMesserschmidtWortel2024`.
 {prf:ref}`cor-trace-class-decompositions` answers it in the negative, as Messerschmidt had conjectured
 in Conjecture 1.6 of {cite}`Messerschmidt2018`. By
 {prf:ref}`thm-klee-ando` continuous and positively homogeneous choices of $p$ and $n$ always exist.
-For $1<p<\infty$ the map $A\mapsto|A|$ is Lipschitz on the self-adjoint part of the Schatten class of
-exponent $p$ (Theorem 8 of {cite}`Davies1988`), which therefore has the Lipschitz decomposition property.
+For $1<s<\infty$ the map $A\mapsto|A|$ is Lipschitz on the self-adjoint part of the Schatten class of
+exponent $s$ (Theorem 8 of {cite}`Davies1988`), which therefore has the Lipschitz decomposition property.
 
 :::{prf:corollary}
 :label: cor-abelian-majorant-constant
@@ -508,7 +518,8 @@ commutative ones. The statement follows from {prf:ref}`thm-predual-decomposition
 :::
 
 For instance, the self-adjoint part of the predual of $\prod_{n\geq1}M_n$ or of a factor of
-type II$_1$ does not have the Lipschitz decomposition property, while a von Neumann algebra
-$L^\infty(\Omega,\nu;M_n)$ has the majorant constant $c_n$, whatever the measure space. The norm is
+type II$_1$ does not have the Lipschitz decomposition property, while the self-adjoint part of the
+predual of $L^\infty(\Omega,\nu;M_n)$ has the majorant constant $c_n$ for every localizable measure space
+$(\Omega,\nu)$ with $L^\infty(\Omega,\nu)\neq0$. The norm is
 essential: in the self-adjoint part of a unital C*-algebra, with its own norm and the cone of the
 positive elements, $x\mapsto\|x\|1$ is a majorant with Lipschitz constant $1$.
