@@ -97,8 +97,10 @@ $E_0\leq_BE\leq_BE_\infty$.
 :::
 
 :::{prf:proof}
-$E\leq_BE_\infty$ by {prf:ref}`thm-e-infinity-universal`, and $E_0\leq_BE$
-by {prf:ref}`cor-e0-successor`, since $E$ is Borel and not smooth.
+$E\leq_BE_\infty$ by {prf:ref}`thm-e-infinity-universal`
+(Theorem 7.3.8 of {cite}`Gao2009`), and $E_0\leq_BE$ by
+{prf:ref}`cor-e0-successor`, since $E$ is Borel and not smooth
+(Theorem 6.3.1 of {cite}`Gao2009`).
 :::
 
 :::{prf:theorem} {cite:t}`AdamsKechris2000`

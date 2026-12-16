@@ -186,9 +186,10 @@ Since $\alpha^{(n)}$ maps projections to projections, $\alpha_*$ preserves
 $K_0(A)_+$ and $\Gamma(A)$, and so does $(\alpha^{-1})_*=(\alpha_*)^{-1}$;
 since $(\alpha\beta)_*=\alpha_*\beta_*$, the map $\alpha\mapsto\alpha_*$ is a
 homomorphism into the automorphism group of the scaled dimension group. It is
-onto by {prf:ref}`thm-elliott-af` applied with $B=A$, and its kernel is the
-group of approximately inner automorphisms by
-{prf:ref}`thm-af-approximately-inner`. When $A$ is unital,
+onto by {prf:ref}`thm-elliott-af` applied with $B=A$
+(Theorem IV.4.3 of {cite}`Davidson1996`), and its kernel is the group of
+approximately inner automorphisms by {prf:ref}`thm-af-approximately-inner`
+(Theorem IV.5.7 of {cite}`Davidson1996`). When $A$ is unital,
 $\Gamma(A)=\{g\in K_0(A)_+ : g\leq[1]\}$ ({prf:ref}`def-dimension-group`),
 and an automorphism $\theta$ of the ordered group $K_0(A)$ satisfies
 $\theta(\Gamma(A))=\Gamma(A)$ if and only if $\theta[1]=[1]$, since $[1]$ is
