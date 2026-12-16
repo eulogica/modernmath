@@ -1,3 +1,7 @@
+---
+description: "Artinian rings, nilpotence of the Jacobson radical, semiprimary rings, and the Hopkins–Levitzki theorem relating artinian and noetherian modules."
+---
+
 (sec-hopkins-levitzki)=
 # Artinian rings and the Hopkins–Levitzki theorem
 

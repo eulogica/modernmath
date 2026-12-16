@@ -1,3 +1,7 @@
+---
+description: "Sequence spaces in descriptive set theory: Cantor and Baire space, the product topology, ultrametrics, cylinders, and trees that represent closed sets."
+---
+
 (sec-sequence-spaces)=
 # Spaces of sequences and trees
 
