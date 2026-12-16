@@ -580,7 +580,8 @@ def main():
     sys.path.insert(0, str(ROOT / "msc" / "tools"))
     import pages as msc_pages  # noqa: E402  (msc/tools/pages.py)
     if AREAS in text:
-        index.write_text(text.replace(AREAS, msc_pages.areas_markdown(), 1))
+        listed = f":::{{div}}\n:class: mm-areas\n\n{msc_pages.areas_markdown()}\n:::"
+        index.write_text(text.replace(AREAS, listed, 1))
         print("Listed the areas of MSC2020, the children of the root, in index.md")
 
     # Each entry is a node of the tree (rank 4): under its title, its place in the
