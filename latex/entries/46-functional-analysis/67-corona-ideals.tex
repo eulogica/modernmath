@@ -5,13 +5,15 @@ ideals of the multiplier algebra $M(A)$ that contain $A$, and an ideal of this k
 blocks of an approximate unit $(e_n)$ of $A$: for which infinite sets of disjoint intervals does the strict
 sum of the differences $e_m-e_n$ belong to the ideal? For $A=c_0$ this is the study of the ideals of subsets of
 $\mathbb{N}$. Vignati and Yilmaz call an ideal nonmeagre if, for every sequence of disjoint intervals, the sum
-over some infinite subsequence belongs to it. In their weak extension principle, a homomorphism between
-corona algebras is the sum of a part that is Borel and of a part with nonmeagre kernel
-\cite[Definition~2.10]{VignatiYilmaz2026}.
+over some infinite subsequence belongs to it. The Open Colouring Axiom and Martin's axiom for $\aleph_1$ imply
+their noncommutative weak extension principle: every homomorphism between the corona algebras of separable
+C*-algebras without unit is the sum of a part that is Borel and of a part with nonmeagre kernel
+\cite[Definition~2.10 and Theorem~3.1]{VignatiYilmaz2026}. The results of this entry need no additional axiom.
 
 The first two subsections treat the blocks and a sufficient condition for an ideal to be nonmeagre, that its
-quotient has no uncountable family of orthogonal positive elements. It applies to the elements on which a
-tracial state of the corona algebra vanishes. The next two determine the simple AF algebras whose multiplier
+quotient has no uncountable family of orthogonal positive elements. It applies to the ideal of the elements
+$x$ with $\sigma(\pi(x^*x))=0$, where $\pi\colon M(A)\to M(A)/A$ is the quotient map and $\sigma$ is a tracial
+state of the corona algebra. The next three subsections determine the simple AF algebras whose multiplier
 algebras have proper nonmeagre ideals, in terms of the traces of $A$ and of its scaled dimension group, and
 the last one contains examples. The results on nonmeagre ideals that are not attributed to other authors are
 from a preprint of Lupini posted on Zenodo \cite{LupiniNonmeagre2026}, which has not been refereed; they
@@ -21,7 +23,7 @@ the ideals of C*-algebras are closed and two-sided. The set $\mathbb{N}$ is $\{1
 \subsection{Blocks of approximate units}\label{sec:strict-blocks}
 
 \begin{lemma}\label{lem:strict-blocks}
-\uses{def:strict-topology, def:approximate-unit, thm:ideals-hereditary}
+\uses{def:strict-topology, def:approximate-unit}
 Let $A$ be a separable C*-algebra without unit and $(e_n)_{n\geq1}$ an approximate unit of $A$ with
 $e_{n+1}e_n=e_n$ for all $n$; put $e_n=0$ for $n\leq0$. Let $I_1,I_2,\dots$ be disjoint nonempty finite
 intervals of $\mathbb{N}$ with $\min I_1<\min I_2<\cdots$, and let $b_j=e_{\max I_j}-e_{\min I_j-1}$.
@@ -36,6 +38,7 @@ intervals of $\mathbb{N}$ with $\min I_1<\min I_2<\cdots$, and let $b_j=e_{\max 
 \end{lemma}
 
 \begin{proof}
+\uses{def:strict-topology, def:approximate-unit}
 By induction, $e_me_n=e_n=e_ne_m$ for $m>n$. Since $(e_n)$ is increasing, the $b_j$ are positive, and a finite
 sum of them is at most $e_m$ for some $m$, so it has norm at most $1$.
 
@@ -76,19 +79,22 @@ where the sum converges strictly; otherwise it is \emph{meagre}
 approximate unit \cite[Lemma~4.2]{VignatiYilmaz2026}.
 \end{definition}
 
-For $A=c_0$ the ideal $\mathcal{I}$ of $M(A)=\ell^\infty$ is nonmeagre if and only if the family of the sets
-$S\subseteq\mathbb{N}$ whose characteristic function is in $\mathcal{I}$ is not meagre in $2^{\mathbb{N}}$, by
-Theorem~\ref{thm:hereditary-nonmeagre} below.
+For $A=c_0$, an ideal $\mathcal{I}$ of $M(A)=\ell^\infty$ that contains $c_0$ is nonmeagre if and only if the
+family of the sets $S\subseteq\mathbb{N}$ whose characteristic function is in $\mathcal{I}$ is not meagre in
+$2^{\mathbb{N}}$. This follows from Theorem~\ref{thm:hereditary-nonmeagre} below, with the characteristic
+functions of the sets $\{1,\dots,n\}$ as approximate unit.
 
 \begin{theorem}[Vignati--Yilmaz]\label{thm:no-nonmeagre-ideals}
-\uses{def:nonmeagre-ideal, def:simple-prime, def:af-algebra, def:extension}
+\uses{def:nonmeagre-ideal, def:simple-prime, def:af-algebra, def:extension, def:stable-isomorphism, def:dimension-group, def:extreme-point}
 Let $A$ be a separable C*-algebra without unit. In each of the following cases $M(A)$ has no proper nonmeagre
 ideal:
 \begin{enumerate}
 \item $A$ is stable, that is, $A\cong A\otimes\mathcal{K}$;
 \item $A$ is simple and has continuous scale in the sense of Lin \cite[Definition~2.5]{Lin1991}, so that the
   corona algebra $M(A)/A$ is simple \cite[Theorem~2.8]{Lin1991};
-\item $A$ is a simple AF algebra with only finitely many extremal traces
+\item $A$ is a simple AF algebra with only finitely many extremal traces, that is, if $q$ is a nonzero projection of
+  $A$, then the convex set of the homomorphisms $s\colon K_0(A)\to\mathbb{R}$ with $s(g)\geq0$ for $g\in K_0(A)_+$
+  and $s([q])=1$ has only finitely many extreme points
 \end{enumerate}
 \cite[Propositions~4.8 and~4.14]{VignatiYilmaz2026}.
 \end{theorem}
@@ -108,14 +114,14 @@ Jalali-Naini and Talagrand, whose proofs he follows for the first.
 \end{theorem}
 
 \begin{theorem}[Lupini]\label{thm:nonmeagre-not-analytic}
-\uses{def:nonmeagre-ideal, def:baire-property, def:polish-space, def:strict-topology}
+\uses{def:nonmeagre-ideal, def:analytic, def:polish-space, def:strict-topology}
 Let $A$ be a separable C*-algebra without unit and $\mathcal{I}$ a proper nonmeagre ideal of $M(A)$. The closed
 unit ball of $M(A)$ is a Polish space in the strict topology, and the closed unit ball of $\mathcal{I}$ is
 neither an analytic nor a coanalytic subset of it \cite[Corollary~5.2]{LupiniNonmeagre2026}.
 \end{theorem}
 
 \begin{proof}
-\uses{def:nonmeagre-ideal, lem:strict-blocks, thm:hereditary-nonmeagre, thm:ideals-hereditary, def:baire-property, def:strict-topology}
+\uses{def:nonmeagre-ideal, lem:strict-blocks, thm:hereditary-nonmeagre, thm:ideals-hereditary, def:baire-property, def:strict-topology, def:analytic, prop:analytic-closure, def:polish-space}
 Let $(a_n)$ be a dense sequence in $A$. On the unit ball of $M(A)$ the strict topology is given by the
 seminorms $x\mapsto\|xa_n\|+\|a_nx\|$, so it is metrizable, and complete for the corresponding metric, because
 $M(A)$ is strictly complete and the unit ball is strictly closed. If $(e_n)$ is an approximate unit of $A$,
@@ -162,13 +168,14 @@ $x\geq0$, then $B$ has few orthogonal positive elements \cite[proof of Corollary
 \end{lemma}
 
 \begin{proof}
+\uses{def:few-orthogonal, def:state}
 Let $(x_i)$ be a family of nonzero positive elements with $x_ix_j=0$ for $i\neq j$; we may assume that
 $\|x_i\|=1$. The sum of finitely many of them has norm $1$, as they are orthogonal. So for $m\geq1$ there are at
 most $m$ indices with $\rho(x_i)\geq1/m$. Since $\rho(x_i)>0$ for all $i$, the family is countable.
 \end{proof}
 
 \begin{theorem}[Lupini]\label{thm:few-orthogonal-nonmeagre}
-\uses{def:few-orthogonal, def:nonmeagre-ideal, thm:quotients-cs}
+\uses{def:few-orthogonal, def:nonmeagre-ideal, thm:quotients-cs, lem:faithful-state-few-orthogonal}
 Let $A$ be a separable C*-algebra without unit and $\mathcal{I}$ an ideal of $M(A)$ that contains $A$. If
 $M(A)/\mathcal{I}$ has few orthogonal positive elements, for instance if it has a faithful state, then
 $\mathcal{I}$ is nonmeagre \cite[Theorem~2.4 and Corollary~2.5]{LupiniNonmeagre2026}.
@@ -216,17 +223,22 @@ $\mathcal{I}_\sigma$, so it induces a state of $M(A)/\mathcal{I}_\sigma$, which 
 of $\mathcal{I}_\sigma$. Now Theorem~\ref{thm:few-orthogonal-nonmeagre} applies.
 \end{proof}
 
-That the elements on which a tracial state vanishes form an ideal is standard
-\cite[16.2]{Goodearl1996}. These ideals are different from those defined by the finiteness of a trace. For a
-trace $\tau$ on $A$, extended to $M(A)$, the closure of $\{x\in M(A) : \tau(x^*x)<\infty\}$ is an ideal
-that is either meagre or equal to $M(A)$ \cite[Lemma~4.10]{VignatiYilmaz2026}. If $\sigma$ is a tracial state
-of the corona algebra, then $\sigma\circ\pi$ is finite everywhere, and the ideal $\mathcal{I}_\sigma$ depends
-on its zeros.
+That the elements $x$ with $\varphi(x^*x)=0$ form an ideal, for a tracial state $\varphi$, is standard
+\cite[16.2]{Goodearl1996}. The ideals $\mathcal{I}_\sigma$ are different from those defined by the finiteness of a
+trace. Let $A$ be a separable C*-algebra without unit and $\tau$ a lower semicontinuous trace on $A$ that is finite
+on a dense subset of $A_+$. It extends to a trace on $M(A)$ by $\tau(x)=\sup\{\tau(y) : y\in A,\ 0\leq y\leq x\}$
+for $x\geq0$, and the closure of $\{x\in M(A) : \tau(x^*x)<\infty\}$ is an ideal that is either meagre or equal to
+$M(A)$ \cite[Lemma~4.10]{VignatiYilmaz2026}. The trace $\sigma\circ\pi$, however, is finite everywhere, and
+$\mathcal{I}_\sigma$ consists of the $x$ for which it is zero at $x^*x$.
 
 \subsection{Traces on the corona algebra}\label{sec:corona-traces}
 
-For a C*-algebra $A$ let $T(A)$ be the set of its tracial states (Definition~\ref{def:vn-trace}) with the weak*
-topology. If $A$ has a unit, then $T(A)$ is compact; in general the weak* closure of $T(A)$ can contain
+\begin{definition}[The space of tracial states]\label{def:trace-space}
+\uses{def:vn-trace, def:state, def:weak-star-topology}
+For a C*-algebra $A$ let $T(A)$ be the set of its tracial states, with the weak* topology.
+\end{definition}
+
+If $A$ has a unit, then $T(A)$ is compact; in general the weak* closure of $T(A)$ can contain
 functionals of norm less than $1$. The empty set is compact.
 
 \begin{lemma}\label{lem:trace-extension-multipliers}
@@ -259,14 +271,14 @@ $\tau'(1)\leq\|\tau\|$. Finally $\rho(x)\geq\rho(y)=\tau(y)$ whenever $0\leq y\l
 \end{proof}
 
 \begin{theorem}[Lupini]\label{thm:noncompact-traces}
-\uses{def:vn-trace, def:nonmeagre-ideal, def:extension, def:weak-star-topology}
+\uses{def:trace-space, def:vn-trace, def:nonmeagre-ideal, def:extension}
 Let $A$ be a C*-algebra without unit. If $T(A)$ is not weak* compact, then the corona algebra $M(A)/A$ has a
 tracial state. If moreover $A$ is separable, then $M(A)$ has a proper nonmeagre ideal
 \cite[Lemma~3.1]{LupiniNonmeagre2026}.
 \end{theorem}
 
 \begin{proof}
-\uses{lem:trace-extension-multipliers, thm:trace-null-ideals, thm:banach-alaoglu}
+\uses{lem:trace-extension-multipliers, thm:trace-null-ideals, thm:banach-alaoglu, def:trace-space}
 Suppose that $M(A)/A$ has no tracial state. Let $\rho$ be a tracial state of $M(A)$ and $\tau$ its restriction to
 $A$. By Lemma~\ref{lem:trace-extension-multipliers}, $\rho-\tau'$ is a positive functional, it vanishes on $A$,
 and $(\rho-\tau')(xy)=(\rho-\tau')(yx)$ for all $x$ and $y$. If it were not zero, a multiple of it would induce
@@ -280,7 +292,7 @@ The argument is that of Elliott and Handelman \cite[proof of Theorem~3.1]{Elliot
 \cite[13.7]{Goodearl1996}; compare \cite[Lemma~2.9 and Theorem~2.15]{NgRobin2022}.
 
 \begin{example}\label{ex:corona-without-trace}
-\uses{thm:noncompact-traces, ex:multipliers-commutative}
+\uses{thm:noncompact-traces, ex:multipliers-commutative, def:trace-space, def:extension}
 In Theorem~\ref{thm:noncompact-traces} it is not enough that $A$ has a tracial state. Let
 $A=\mathcal{K}(\ell^2)\oplus\mathbb{C}$. A tracial state takes the same value on all projections of rank one,
 and this value is $0$, since the sum of $n$ orthogonal ones has norm $1$. So $T(A)$ consists of the functional
@@ -292,7 +304,7 @@ each of $vv^*$ and $ww^*$ \cite[Section~3]{LupiniNonmeagre2026}.
 \subsection{The scale of a simple AF algebra}\label{sec:af-scale}
 
 \begin{definition}[The scale function]\label{def:af-scale-function}
-\uses{def:dimension-group, def:simple-prime, def:extreme-point}
+\uses{def:dimension-group, def:simple-prime, def:af-algebra}
 Let $A$ be a simple AF algebra without unit and $q$ a nonzero projection of $A$. Let $S$ be the set of the
 group homomorphisms $s\colon K_0(A)\to\mathbb{R}$ with $s(g)\geq0$ for $g\in K_0(A)_+$ and $s([q])=1$, with the
 topology of pointwise convergence. The \emph{scale function} of $A$ with respect to $q$ is
@@ -304,7 +316,7 @@ where $\Gamma(A)$ is the set of the classes of the projections of $A$, and $F=\{
 \end{definition}
 
 \begin{lemma}\label{lem:af-scale-function}
-\uses{def:af-scale-function, def:vn-trace, def:extreme-point}
+\uses{def:af-scale-function, def:state, def:approximate-unit, def:mvn-equivalence}
 In the situation of Definition~\ref{def:af-scale-function}:
 \begin{enumerate}
 \item $S$ is a compact convex metrizable space. If $g\in K_0(A)_+$ is not zero, then $s(g)>0$ for all $s\in S$.
@@ -321,8 +333,10 @@ In the situation of Definition~\ref{def:af-scale-function}:
 
 \begin{proof}
 \uses{def:af-scale-function, lem:close-projections, lem:positive-continuous, thm:finite-dimensional}
-(1) Since $A$ is simple, the class of every nonzero projection is an order unit of $K_0(A)$
-\cite[Lemma~14.4]{Goodearl1996}. So for every $g\in K_0(A)$ there is $m$ with $-m[q]\leq g\leq m[q]$, and
+(1) Since $A$ is simple, the class of every nonzero projection of $A$ is an order unit of $K_0(A)$
+\cite[Lemma~14.4]{Goodearl1996}. Every $g\in K_0(A)_+$ is a sum of classes of projections of $A$, because a projection
+in a matrix algebra over $A$ is equivalent to one over a finite-dimensional C*-subalgebra of $A$, and this one is
+equivalent to a direct sum of minimal projections of the subalgebra. So for every $g\in K_0(A)$ there is $m$ with $-m[q]\leq g\leq m[q]$, and
 $s(g)\in[-m,m]$ for all $s\in S$. Hence $S$ is a closed subset of a product of compact intervals indexed by the
 countable set $K_0(A)$. If $g\in K_0(A)_+$ is not zero, then $[q]\leq mg$ for some $m$, so $s(g)\geq1/m$.
 
@@ -347,20 +361,20 @@ Let $\rho$ be as in the last statement. The set $\{x\in A : \rho(x^*x)=0\}$ is a
 it is $0$ and $\rho(q)>0$. Applied to the diagonal entries of projections of matrix algebras over $A$, $\rho$
 defines a homomorphism $K_0(A)\to\mathbb{R}$ that is not negative on $K_0(A)_+$. Its multiple $s$ with $s([q])=1$ is in
 $S$, $d(s)\leq\|\rho\|/\rho(q)$, and $\rho=\rho(q)\tau_s$ by uniqueness. Conversely, $\rho=c\,\tau_{s'}$ implies
-that $c=\rho(q)$ and that $s'$ agrees with $s$ on the classes of the projections of $A$, which generate $K_0(A)$,
-because the projections of matrix algebras over $A_n$ are equivalent to sums of minimal projections of $A_n$.
+that $c=\rho(q)$ and that $s'$ agrees with $s$ on the classes of the projections of $A$, which generate $K_0(A)$ by the
+proof of (1).
 \end{proof}
 
 \begin{theorem}[Goodearl--Handelman, Goodearl]\label{thm:af-trace-compactness}
-\uses{def:af-scale-function, def:vn-trace, def:weak-star-topology}
+\uses{def:af-scale-function, def:trace-space}
 Let $A$ be a simple AF algebra without unit and $S$, $d$ and $F$ as in Definition~\ref{def:af-scale-function}.
 Then $T(A)$ is weak* compact if and only if the restriction of $d$ to $F$ is continuous
-\cite[Theorem~14.6(a)]{Goodearl1996}. In this case $F$ is closed in $S$ and $d$ is bounded on $F$;
-see \cite[Lemma~3.6 and Theorem~3.8]{GoodearlHandelman1982} and \cite[Lemma~4.1]{LupiniNonmeagre2026}.
+\cite[Theorem~14.6(a)]{Goodearl1996}. In this case $F$ is closed in $S$ and $d$ is bounded on $F$
+\cite[Lemma~3.6]{GoodearlHandelman1982}.
 \end{theorem}
 
 \begin{proof}
-\uses{def:af-scale-function, lem:af-scale-function}
+\uses{def:af-scale-function, lem:af-scale-function, def:trace-space}
 Let $T(A)$ be compact. By Lemma~\ref{lem:af-scale-function}(3), every $\rho\in T(A)$ is $\tau_s/d(s)$ for
 exactly one $s\in F$, where $d(s)=1/\rho(q)$, and every $s\in F$ occurs. The map $\rho\mapsto s$ is continuous,
 because $s([p])=\rho(p)/\rho(q)$ for the projections $p$ of $A$ and their classes generate $K_0(A)$. So it is a
@@ -386,6 +400,11 @@ dense in $A$, and $\|\tau_{s_i}\|\leq c$, so $\tau_{s_i}\to\tau_s$ in the weak* 
 $s\mapsto\tau_s/d(s)$ is a continuous map of the compact space $F$ onto $T(A)$.
 \end{proof}
 
+Goodearl's theorem is about quasitraces, which on AF algebras are traces \cite[proof of Corollary~13.5]{Goodearl1996}.
+Goodearl and Handelman had proved an analogous equivalence for dimension groups
+\cite[Theorem~3.8]{GoodearlHandelman1982}. Apart from the boundedness of $d$, the proof above follows
+\cite[Lemma~4.1]{LupiniNonmeagre2026}.
+
 \begin{theorem}[Elliott, Perera]\label{thm:multiplier-projections-af}
 \uses{def:af-scale-function, def:multipliers, def:mvn-equivalence}
 For a C*-algebra $B$ let $V(B)$ be the set of the equivalence classes of projections in matrix algebras over $B$,
@@ -406,8 +425,8 @@ $M_n(A)$, to the function
 In particular it maps $[1]$ to $d$. See \cite[Theorem~3.9]{Perera2001} and \cite[p.~136]{KucerovskyPerera2011}.
 \end{theorem}
 
-Perera's theorem is about simple $\sigma$-unital C*-algebras of real rank zero and stable rank one for which
-$V(A)$ is strictly unperforated. It requires that $f$ and $g$ are suprema of increasing sequences of continuous affine
+Perera's theorem holds for a larger class of simple C*-algebras, defined by properties that the simple AF algebras
+without unit have, except for $\mathcal{K}(\ell^2)$. It requires that $f$ and $g$ are suprema of increasing sequences of continuous affine
 functions; here this holds for every affine lower semicontinuous function $S\to(0,\infty]$, because $V(A)$ is
 countable \cite[Lemma~3.7(3)]{Perera2001}. For simple AF algebras, Elliott had described the classes of the
 projections in $M(A)\setminus A$ by such functions \cite[p.~229]{Elliott1987}.
@@ -415,7 +434,7 @@ projections in $M(A)\setminus A$ by such functions \cite[p.~229]{Elliott1987}.
 \subsection{Nonmeagre ideals for simple AF algebras}\label{sec:nonmeagre-af}
 
 \begin{theorem}[Lupini]\label{thm:full-subseries}
-\uses{lem:strict-blocks, def:nonmeagre-ideal, def:vn-trace, def:simple-prime, def:af-algebra}
+\uses{lem:strict-blocks, def:nonmeagre-ideal, def:trace-space, def:simple-prime, def:af-algebra}
 Let $A$ be a simple AF algebra without unit such that $T(A)$ is weak* compact. There is a good approximate unit
 $(e_j)_{j\geq1}$ of $A$ that consists of projections and has the following property: for every infinite set
 $B\subseteq\mathbb{N}$ the projection
@@ -435,7 +454,7 @@ If $A\cong\mathcal{K}(\ell^2)$, let $e_j$ be the projection onto the span of the
 standard basis. Then $P_B$ has infinite rank, so there is an isometry $v\in B(\ell^2)=M(A)$ with $vv^*=P_B$, and
 $1=v^*P_Bv$ is in every ideal that contains $P_B$.
 
-Let $A$ be not isomorphic to $\mathcal{K}(\ell^2)$, and let $S$, $d$ and $F$ be as in
+Suppose that $A$ is not isomorphic to $\mathcal{K}(\ell^2)$, and let $S$, $d$ and $F$ be as in
 Definition~\ref{def:af-scale-function}. By Theorem~\ref{thm:af-trace-compactness}, $F$ is closed and $d$ is
 continuous on $F$. As $S$ is compact and metrizable, there are compact sets $C_1\subseteq C_2\subseteq\cdots$ with
 union $S\setminus F$. Let $(u_n)$ be an increasing approximate unit of $A$ that consists of projections, with
@@ -477,7 +496,7 @@ that contains $P$.
 \end{proof}
 
 \begin{theorem}[Lupini]\label{thm:af-nonmeagre-ideals}
-\uses{def:nonmeagre-ideal, def:vn-trace, def:af-scale-function, def:extension}
+\uses{def:nonmeagre-ideal, def:trace-space, def:vn-trace, def:af-scale-function, def:extension}
 For a simple AF algebra $A$ without unit the following conditions are equivalent, where $d$ is the scale function
 of $A$ with respect to a nonzero projection of $A$ and $F$ its finite part:
 \begin{enumerate}
@@ -502,20 +521,20 @@ is in a proper ideal of $M(A)$, so no proper ideal is nonmeagre. Therefore (1) i
 The equivalence of (2) and (3) was known. Elliott and Handelman stated it for all separable AF algebras without
 nonzero unital quotient, together with other conditions \cite[Theorem~3.1]{ElliottHandelman1989}. Goodearl
 showed that a theorem used in their proof is not correct \cite[13.7]{Goodearl1996}; according to Kucerovsky and
-Ng, who outline the changes, the equivalence remains valid if two of the nine conditions are omitted
-\cite[Section~2]{KucerovskyNg2007}. Ng and Robin give a counterexample to a lemma of the
-same paper \cite[Proposition~3.11]{NgRobin2022}, and prove that for a separable simple
-$\mathcal{Z}$-stable C*-algebra $A$ without unit and of stable rank one, $T(A)$ is compact if and only if
-$M(A)/A$ has no tracial state, and if and only if $M(A)/A$ is properly infinite;
-see \cite[Theorem~3.5]{NgRobin2023} and \cite[Theorem~2.15]{NgRobin2022}.
+Ng, who outline the changes, the equivalence of the nine conditions remains valid if the conditions (v) and (vi) are
+omitted \cite[Section~2]{KucerovskyNg2007}. Ng and Robin give a counterexample to \cite[Lemma~2.9]{ElliottHandelman1989};
+they note that most of the arguments and the main result of Elliott and Handelman are correct, and that the main argument
+can be repaired \cite[Section~3.4]{NgRobin2022}. They also prove, for certain simple C*-algebras that absorb the
+Jiang--Su algebra tensorially, that $T(A)$ is compact if and only if $M(A)/A$ has no tracial state, and if and only if
+$M(A)/A$ is properly infinite; see \cite[Theorem~3.5]{NgRobin2023}, and compare \cite[Theorem~2.15]{NgRobin2022}.
 
 If $d$ is finite and continuous on $S$, then $A$ has continuous scale and $M(A)/A$ is simple
 \cite[2.6 and Theorem~2.8]{Lin1991}. In this case the conclusion of Theorem~\ref{thm:full-subseries} holds for
 every good approximate unit that consists of projections. The identity $d+h=kf$ in the proof of that theorem is an
 instance of a criterion of Kaftal, Ng and Zhang for a projection to be in the ideal generated by another one
-\cite[Proposition~5.3]{KaftalNgZhang2019}. Kucerovsky and Perera characterise the pure infiniteness of the
-corona algebra by a continuity property of the scale, if only finitely many extremal quasitraces are infinite
-\cite[Theorem~3.4]{KucerovskyPerera2011}.
+\cite[Proposition~5.3]{KaftalNgZhang2019}. For a class of simple C*-algebras that contains the simple AF algebras without
+unit, Kucerovsky and Perera characterise the pure infiniteness of the corona algebra by a continuity property of the
+scale, if $d$ is infinite at only finitely many extreme points of $S$ \cite[Theorem~3.4]{KucerovskyPerera2011}.
 \end{remark}
 
 \begin{corollary}[Lupini]\label{cor:bauer-scale}
