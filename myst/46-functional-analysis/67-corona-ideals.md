@@ -24,7 +24,9 @@ answer a question of Vignati and Yilmaz (Question 4.13 of {cite}`VignatiYilmaz20
 The last two subsections are about the ideals $J$ of the corona algebra $Q$ of $A\otimes\mathcal{K}$ that are defined by the
 tracial states of a simple unital AF algebra $A$ of infinite dimension. Every countable subset of $J$ has a
 projection in $J$ as a unit, so on a countable set every multiplier of $J$ agrees with an element of $J$. The
-algebra $Q$ is contained in $M(J)$, and under the Continuum Hypothesis it is different from $M(J)$. As in
+algebra $Q$ is contained in $M(J)$, and under the Continuum Hypothesis it is different from $M(J)$. The results of
+these subsections that are not attributed to other authors are from a second preprint of Lupini
+{cite}`LupiniLocalUnits2026`, which has not been refereed either. As in
 [](#sec-ideals), the ideals of C*-algebras are closed and two-sided. The set $\mathbb{N}$ is $\{1,2,\dots\}$.
 
 (sec-strict-blocks)=
@@ -663,10 +665,8 @@ in his description of such ideals by extremal traces (Theorem 16.4(d) of {cite}`
 (sec-trace-ideals)=
 ## Countable sets in trace ideals
 
-The results of this subsection and of the next one that are not attributed to other authors are from a second
-preprint of Lupini posted on Zenodo {cite}`LupiniLocalUnits2026`, which has not been refereed. They concern the
-ideals of the corona algebra of $A\otimes\mathcal{K}$ that are defined by the tracial states of a simple AF
-algebra $A$. Every countable subset of such an ideal has a projection of the ideal as a unit. The proof
+This subsection concerns the ideals of the corona algebra of $A\otimes\mathcal{K}$ that are defined by the tracial
+states of a simple unital AF algebra $A$ of infinite dimension. Every countable subset of such an ideal has a projection of the ideal as a unit. The proof
 approximates self-adjoint multipliers by diagonal ones.
 
 :::{prf:theorem} Higson–Rørdam, Lin
@@ -716,7 +716,7 @@ In the situation of {prf:ref}`def-trace-ideal`:
 2. $I_\tau$ is an ideal of $M(D)$ that contains $D$ and is different from $D$ and from $M(D)$.
 3. $J_\tau$ is an essential ideal of $Q$.
 
-See Lemmas 1 and 2 of {cite}`Lin1988`.
+For (2) see Lemmas 1 and 2 of {cite}`Lin1988`; (3) is a special case of Proposition 6.6 of {cite}`Zhang1990`.
 :::
 
 :::{prf:proof}
@@ -749,7 +749,7 @@ $L$ is a nonzero ideal of $Q$, then $L$ and $J_\tau$ both contain $I_0/D\neq0$.
 :::{prf:lemma}
 :label: lem-trace-ideal-projections
 
-Every projection $r\in I_\tau$ has $\bar\tau(r)<\infty$ (Lemma 2.1 of {cite}`LupiniLocalUnits2026`).
+In the situation of {prf:ref}`def-trace-ideal`, every projection $r\in I_\tau$ has $\bar\tau(r)<\infty$ (Lemma 2.1 of {cite}`LupiniLocalUnits2026`).
 :::
 
 :::{prf:proof}
@@ -791,7 +791,7 @@ $h=\sum_j\lambda_jp_j+d$ as in {prf:ref}`thm-diagonal-multipliers`. The image of
 is $\pi(h)\geq0$, so its negative part is in $D$, and we may replace $\lambda_j$ by $\max(\lambda_j,0)$ and
 change $d$. Then $a=\sum_j\lambda_jp_j\geq0$ is in $I_\tau$.
 
-For $k\geq1$ the projection $E_k=\sum_{\lambda_j\geq1/k}p_j$ satisfies $E_k\leq ka$, so it is in $I_\tau$, and
+For $k\geq1$ the projection $E_k=\sum_{\lambda_j\geq1/k}p_j$ satisfies $E_k\leq ka$, so it is in $I_\tau$ ({prf:ref}`thm-ideals-hereditary`), and
 $\sum_{\lambda_j\geq1/k}\bar\tau(p_j)=\bar\tau(E_k)$ is finite by {prf:ref}`lem-trace-ideal`
 and {prf:ref}`lem-trace-ideal-projections`. Choose integers $1\leq N_1<N_2<\cdots$ such that the sum of $\bar\tau(p_j)$ over the $j\geq N_k$
 with $\lambda_j\geq1/k$ is less than $2^{-k}\delta$, and let $p=\sum_{j\in S}p_j$, where $S$ is the set of the
@@ -845,9 +845,11 @@ topology. Since $M(J)$ is complete in norm, the second statement follows.
 follows from (1), as $J$ is norm closed in $M(J)$.
 :::
 
-In particular the ideals $J_\tau$ are not $\sigma$-unital. This is a special case of a theorem of Zhang: if $A$ is a
+The ideals $J_\tau$ have no unit: a unit $f$ of $J_\tau$ would be a central projection of $Q$ different from $1$, and
+$(1-f)Q$ would be a nonzero ideal that meets $J_\tau$ only in $0$, against {prf:ref}`lem-trace-ideal`(3). So they are
+not $\sigma$-unital. This is a special case of a theorem of Zhang: if $A$ is a
 simple $\sigma$-unital C*-algebra of real rank zero, then no proper nonzero ideal of $M(A)/A$ is
-$\sigma$-unital (Theorem 6.5 of {cite}`Zhang1990`). An infinite sum of nonzero orthogonal projections of $J_\tau$
+$\sigma$-unital (Theorem 6.5 and Proposition 6.6 of {cite}`Zhang1990`). An infinite sum of nonzero orthogonal projections of $J_\tau$
 does not converge in the strict topology of $M(J_\tau)$, since its partial sums are at distance $1$ from each
 other.
 
@@ -906,9 +908,10 @@ it converges in the strict topology to some $a\in M(A)$, and $a_n\leq a\leq b_n$
 $x_n\leq\pi(a)\leq y_n$.
 :::
 
-Eagle and Vignati call the version of this property in which $t$ can be chosen to commute with given elements
-AA-CRISP, and derive it from the countable degree-$1$ saturation of corona algebras
-(Definition 2.7 and Theorem 2.8 of {cite}`EagleVignati2015`). Commutation plays no role below.
+If moreover $E$ is a separable subset of the corona algebra and $[d,a_n]\to0$ for every $d\in E$, then $t$ can be
+chosen to commute with $E$; Olsen and Pedersen call this property AA-CRISP (Corollary 3.4 of {cite}`OlsenPedersen1989`),
+Corollary 6.7 of {cite}`Pedersen1990`. The countably degree-$1$ saturated C*-algebras have it as well, by a theorem that
+Eagle and Vignati attribute to Farah and Hart (Theorem 2.8 of {cite}`EagleVignati2015`). Commutation plays no role below.
 
 :::{prf:lemma}
 :label: lem-projection-chain
@@ -994,7 +997,8 @@ t_\beta e_\alpha=e_\alpha t_\beta=t_\alpha\qquad(\alpha<\beta<\omega_1)
 $$
 
 by recursion, so that $t_\alpha$ depends only on the restriction of $f$ to $\alpha$. Let $t_0=0$ and
-$t_{\alpha+1}=t_\alpha+f(\alpha)d_\alpha$; for a limit ordinal $\lambda$ let $t_\lambda$ be an element as in
+$t_{\alpha+1}=t_\alpha+f(\alpha)d_\alpha$. The relations pass from $\alpha$ to $\alpha+1$, because $0\leq t_\alpha\leq e_\alpha$ and
+$d_\alpha e_\gamma=e_\gamma d_\alpha=0$ for $\gamma\leq\alpha$. For a limit ordinal $\lambda$ let $t_\lambda$ be an element as in
 {prf:ref}`lem-countable-filling`, the same for all $f$ with the same restriction to $\lambda$. For
 $x\in e_\alpha Je_\alpha$ let $L(x)=t_\alpha x$ and $R(x)=xt_\alpha$. This does not depend on $\alpha$, since
 $t_\beta x=t_\beta e_\alpha x=t_\alpha x$ for $\beta>\alpha$, and similarly for $R$. So $L$ and $R$ are defined
@@ -1054,7 +1058,7 @@ cardinality $2^{2^{\aleph_0}}$ (Theorem 1.1(1) of {cite}`LupiniLocalUnits2026`).
 
 :::{prf:proof}
 By {prf:ref}`lem-trace-ideal`, $J_\tau$ is a proper essential ideal of $Q$. The separable algebra $D$ is
-$\sigma$-unital, so $Q$ has the countable Riesz separation property by {prf:ref}`thm-corona-riesz`, and $J_\tau$
+$\sigma$-unital ({prf:ref}`prop-sigma-unital`), so $Q$ has the countable Riesz separation property by {prf:ref}`thm-corona-riesz`, and $J_\tau$
 has projection units for countable sets by {prf:ref}`thm-trace-ideal-units`. Every element of $M(D)$ is the
 limit of a sequence in $D$ in the strict topology, so $|Q|\leq|M(D)|\leq2^{\aleph_0}=\aleph_1$. Thus
 {prf:ref}`thm-multipliers-outside` applies.
@@ -1064,8 +1068,9 @@ The distance $1/2$ is the largest possible one for $0\leq m\leq1$, since $\frac1
 {prf:ref}`prop-local-multipliers` and {prf:ref}`thm-trace-ideal-units`, every multiplier of $J_\tau$ agrees on a given countable
 subset of $J_\tau$ with an element of $J_\tau$, so no countable subset distinguishes $M(J_\tau)$ from $Q$. Lupini asks
 whether $Q\neq M(J_\tau)$ can be proved without the Continuum Hypothesis
-(Section 6 of {cite}`LupiniLocalUnits2026`). The hypothesis is used twice in the recursion: a chain of length
-$\omega_1$ exhausts the ideal, and all its limit steps are countable.
+(Section 6 of {cite}`LupiniLocalUnits2026`). The hypothesis gives $Q$ a dense subset of $\aleph_1$ elements. So a chain of
+length $\omega_1$ exhausts $J_\tau$ and has a step for every element of that subset, while its limit steps stay
+countable, as the countable Riesz separation property requires.
 
 :::{prf:lemma}
 :label: lem-multipliers-of-ideals
@@ -1085,25 +1090,28 @@ defines a multiplier of $I$, because $I$ is an ideal of $M(D)$.
 :label: rem-quotients-multipliers
 
 By {prf:ref}`lem-multipliers-of-ideals` the quotient map $I_\tau\to J_\tau$ induces a homomorphism
-$M(I_\tau)=M(D)\to M(J_\tau)$ with image $Q$. So {prf:ref}`thm-corona-ideal-multipliers` says that this
-homomorphism is not onto, although the kernel $D$ of the quotient map is separable.
+$M(I_\tau)=M(D)\to M(J_\tau)$ with image $Q$. So {prf:ref}`thm-corona-ideal-multipliers` says that, under the
+Continuum Hypothesis, this homomorphism is not onto, although the kernel $D$ of the quotient map is separable.
 
 1. A surjective homomorphism $A\to B$ of separable C*-algebras induces a surjective homomorphism $M(A)\to M(B)$
    (Theorem 4.2 of {cite}`AkemannPedersenTomiyama1973`). Pedersen proved this for $\sigma$-unital C*-algebras
-   (Theorem 4.3 of {cite}`Pedersen1990`).
+   (Theorem 4.3 of {cite}`Pedersen1990`). This does not apply to the quotient map $I_\tau\to J_\tau$: the algebra $I_\tau$ is
+   not $\sigma$-unital, since its quotient $J_\tau$ is not.
 2. A C*-algebra $B$ is an SAW*-algebra if for all orthogonal positive elements $x$ and $y$ of $B$ there is
    $r\in B$ with $0\leq r\leq1$, $xr=x$ and $ry=0$. The countable Riesz separation property implies this
    condition, so corona algebras of $\sigma$-unital C*-algebras satisfy it (3.2 of {cite}`OlsenPedersen1989`). If $L$
    is a $\sigma$-unital ideal of a unital SAW*-algebra $B$, then $M(L)\cong B/L^{\perp}$, where
    $L^\perp=\{b\in B : bL=Lb=0\}$ (Theorem 7.2 of {cite}`Pedersen1990`). The ideals $J_\tau$ are not $\sigma$-unital.
 3. Let $D=C(X)\otimes\mathcal{K}(\ell^2)$, where $X=\beta\mathbb{N}\setminus\mathbb{N}$, and let $D_s\subseteq M(D)$ be the
-   algebra of the bounded functions $X\to\mathcal{K}(\ell^2)$ that are continuous for the strong* topology. Under the Continuum
-   Hypothesis $M(D)/D$ is different from $M(D_s/D)$ (Example 5.4 and Theorem 5.5 of {cite}`ArchboldSomerset2017`). The
+   algebra of the bounded functions $f\colon X\to\mathcal{K}(\ell^2)$ that are continuous for the strong* topology, that is,
+   for which $x\mapsto f(x)\xi$ and $x\mapsto f(x)^*\xi$ are continuous for all $\xi\in\ell^2$. Under the Continuum
+   Hypothesis $M(D)/D$ is a proper subalgebra of $M(D_s/D)$ (Example 5.4 and Theorem 5.5 of {cite}`ArchboldSomerset2017`). The
    multiplier of Archbold and Somerset is in the centre of $M(D_s/D)$. If $\tau$ is the only tracial state of
    $A$, then $J_\tau$ is simple (Theorem 2 of {cite}`Lin1988`), so the centre of $M(J_\tau)$ is $\mathbb{C}$ by the
-   Dauns–Hofmann theorem, and no multiplier outside $Q$ is central.
+   Dauns–Hofmann theorem ({prf:ref}`thm-dauns-hofmann`), and no multiplier outside $Q$ is central.
 4. The multipliers of all hereditary C*-subalgebras of a C*-algebra $C$ extend to multipliers of $C$ with the
-   same norm if and only if $M(C)$ is an AW*-algebra (Theorem 1.1 of {cite}`Lin1993`).
+   same norm if and only if $M(C)$ is an AW*-algebra (Theorem 1.1 of {cite}`Lin1993`), that is, a C*-algebra in which the
+   right annihilator of every subset is $pM(C)$ for some projection $p$.
 :::
 
 :::{prf:proposition}
@@ -1118,7 +1126,8 @@ $$
 
 Then the distance of $u_tpu_t^*$ from $Q$ is at least $|t|/2-2|t|^3/3$. In particular, under the Continuum
 Hypothesis and for $J_\tau$ and $Q$ as in {prf:ref}`def-trace-ideal`, there is a unitary $u\in M(J_\tau)$
-with $uQu^*\neq Q$ (Proposition 6.1 of {cite}`LupiniLocalUnits2026`).
+with $uQu^*\neq Q$. The automorphism $x\mapsto uxu^*$ of $J_\tau$ then extends to an automorphism of $M(J_\tau)$
+that does not map the corona algebra $Q$ onto itself (Proposition 6.1 of {cite}`LupiniLocalUnits2026`).
 :::
 
 :::{prf:proof}
@@ -1138,5 +1147,8 @@ isometries $v$ and $w$ in $B(\ell^2)$ with $vv^*+ww^*=1$, so the last statement 
 {prf:ref}`thm-corona-ideal-multipliers`.
 :::
 
-So $x\mapsto uxu^*$ is an automorphism of $J_\tau$ whose extension to $M(J_\tau)$ does not map the corona algebra $Q$
-onto itself. The position of $Q$ in $M(J_\tau)$ is therefore not determined by the C*-algebra $J_\tau$.
+So, under the Continuum Hypothesis, the position of $Q$ in $M(J_\tau)$ is not determined by the C*-algebra $J_\tau$.
+An isomorphism between two ideals extends to their multiplier algebras, but it need not map one corona algebra onto
+the other. Lupini mentions the separate question whether $A\otimes\mathcal{K}$ and $B\otimes\mathcal{K}$ are isomorphic if $A$ and $B$ are nonzero separable unital
+C*-algebras and the corona algebras of $A\otimes\mathcal{K}$ and $B\otimes\mathcal{K}$ are isomorphic
+(Section 6 of {cite}`LupiniLocalUnits2026`).
