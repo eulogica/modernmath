@@ -56,6 +56,20 @@ sub-area a map of its results.
 One file per entry in `latex/entries/<area>/` and `myst/<area>/`, with the same file
 name in both; the list of entries is the table of contents of the website.
 
+| Topic | Where to start |
+| --- | --- |
+| Groups and symmetry | [Automorphism groups of countable structures](https://modernmath.com/group-theory/automorphism-groups/), [topological groups](https://modernmath.com/topological-groups/topological-groups/), and [profinite groups](https://modernmath.com/group-theory/profinite-groups/) |
+| Representations and algebras | [Unitary representations](https://modernmath.com/topological-groups/unitary-representations/), [group rings and Maschke's theorem](https://modernmath.com/associative-rings/maschke/), and [C*-algebras](https://modernmath.com/functional-analysis/cstar-algebras/) |
+| Functional analysis | [Normed and Banach spaces](https://modernmath.com/functional-analysis/normed-spaces/) and [classical sequence spaces](https://modernmath.com/functional-analysis/classical-sequence-spaces/) |
+| Categories and logic | [Categories](https://modernmath.com/category-theory/categories/), [standard Borel spaces](https://modernmath.com/mathematical-logic/standard-borel-spaces/), and [infinitary logic](https://modernmath.com/mathematical-logic/infinitary-logic/) |
+
+For a citation or a reading list, link directly to the entry or to the
+statement's permanent tag. For example, the
+[characterisation of profinite groups (701W)](https://modernmath.com/latex/tag/701W.html)
+gives its hypotheses, source references and links to the proof and its
+dependencies. The [Lean formalisation index](https://modernmath.com/latex/formalisation.html)
+links ModernMath statements to the corresponding Mathlib declarations.
+
 ## Building locally
 
 Requirements: TeX Live, Graphviz (with development headers), Python 3.
