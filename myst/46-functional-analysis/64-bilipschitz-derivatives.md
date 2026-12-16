@@ -2,20 +2,21 @@
 # Derivatives of bi-Lipschitz maps
 
 In finite dimensions, the derivative of a bi-Lipschitz bijection is invertible wherever it
-exists. In an infinite-dimensional Banach space it is still injective with closed range, but
-it need not be onto, and a vector belongs to its range exactly when the inverse map has a
+exists. In infinite dimensions it is still injective with closed range, but it need not be onto,
+for example in $\ell^2$; and a vector belongs to its range exactly when the inverse map has a
 derivative in that direction. This entry proves these facts, and it determines how
-complicated the set of the points can be at which the range contains a given vector. For a
+complicated the set of points at which the range contains a given vector can be. For a
 bi-Lipschitz bijection of a Banach space that is Gâteaux differentiable everywhere, the set
 is $\boldsymbol{\Pi}^0_3$; and in a separable Hilbert space every
 $\boldsymbol{\Pi}^0_3$ set of real numbers is the trace of such a set on a line.
 
-The inverse of the derivative, the examples of derivatives that are not onto, and the way of
-composing maps that produces them are due to Ives, in his thesis {cite}`Ives1998`, and to Ives
-and Preiss {cite}`IvesPreiss2000`. The other results, among them those on Borel complexity and
-the construction of maps that depend on a real parameter, are from a preprint of Lupini posted
-on Zenodo {cite}`LupiniLineTraces2026`, which has not been refereed; they are proved here by its
-arguments.
+Ives proved that the derivative is injective with closed range, and that the inverse map has a
+derivative in the directions of the range {cite}`Ives1998`. The first example of a derivative that
+is not onto, and the way of composing maps that produces it, are also due to Ives, and were
+developed further by Ives and Preiss {cite}`IvesPreiss2000`. The theorem on functions of one real
+variable quoted below is Zahorski's. The other results, among them those on Borel complexity and
+on maps that depend on a real parameter, are from a preprint of Lupini posted on Zenodo
+{cite}`LupiniLineTraces2026`, which has not been refereed; they are proved here by its arguments.
 
 (sec-range-of-derivative)=
 ## The range of the derivative
@@ -139,8 +140,8 @@ Indeed, if the limit exists, then $x$ belongs to this set. Conversely, let $x$ b
 $r\mapsto Q_r(x)$ is continuous, the inequalities hold for all real $r,s\in(0,1/N)$, so
 $Q_r(x)$ converges as $r\downarrow0$ because $Y$ is complete. The sets in braces are closed, so
 the displayed set is $\boldsymbol{\Pi}^0_3$. For the other assertions let $f=g^{-1}$ and let
-$D$ be the set of the points at which $f'_+(\,\cdot\,;u)$ exists. By
-{prf:ref}`prop-inverse-directional-derivative` the two sets are the preimages of $D$
+$K$ be the set of the points at which $f'_+(\,\cdot\,;u)$ exists. By
+{prf:ref}`prop-inverse-directional-derivative` the two sets are the preimages of $K$
 under the continuous maps $g\circ\ell$ and $g$, so they are $\boldsymbol{\Pi}^0_3$ by
 {prf:ref}`prop-hierarchy-closure`.
 :::
@@ -149,31 +150,41 @@ under the continuous maps $g\circ\ell$ and $g$, so they are $\boldsymbol{\Pi}^0_
 :label: rem-nondifferentiability-sets
 
 For Lipschitz functions $\mathbb{R}\to\mathbb{R}$ the sets of the points of
-non-differentiability are the $\boldsymbol{\Sigma}^0_3$ sets of Lebesgue measure zero: they
-are $\boldsymbol{\Sigma}^0_3$, and null by Lebesgue's theorem, and every such set occurs by a
-theorem of Zahorski (Theorem 3 of {cite}`Zahorski1946`), for which Fowler and Preiss gave a simpler
-proof (Theorem 2 of {cite}`FowlerPreiss2009`). Adding a linear function $x\mapsto cx$, with $c$ large,
-makes the function an increasing bi-Lipschitz bijection of $\mathbb{R}$ with the same points of non-differentiability; see the remark after
-Theorem 3 of {cite}`Zahorski1946`. At such a point $x$ the inverse map is not differentiable
-either, at the image of $x$. In
-{prf:ref}`thm-pi03-line-traces`, by contrast, the map itself is differentiable everywhere,
-and the set of the parameters at which its inverse has no derivative in the given direction
-need not be null.
+non-differentiability are the $\boldsymbol{\Sigma}^0_3$ sets of Lebesgue measure zero. That they
+are $\boldsymbol{\Sigma}^0_3$ is easy to see, and they are null by Lebesgue's theorem
+(p. 128 of {cite}`FowlerPreiss2009`). That every such set occurs is a theorem of Zahorski
+(Theorem 3 of {cite}`Zahorski1946`), for which Fowler and Preiss gave a simpler proof
+(Theorem 2 of {cite}`FowlerPreiss2009`). Adding a linear function $x\mapsto cx$, with $c$ large,
+makes the function an increasing bi-Lipschitz bijection of $\mathbb{R}$ with the same points of
+non-differentiability; see the remark after Theorem 3 of {cite}`Zahorski1946`. At the image of such a
+point the inverse map is not differentiable either, by
+{prf:ref}`prop-inverse-directional-derivative` applied to the inverse map. Compare
+{prf:ref}`thm-pi03-line-traces`, where the map itself is differentiable everywhere, and the set
+of the parameters on a line at which its inverse has no derivative in the direction $u$ need not be
+null: the vector $u$ need not be tangent to the line (Section 1 of {cite}`LupiniLineTraces2026`).
 :::
 
 (sec-stopped-cycles)=
 ## Rotations that stop at a given scale
 
-In this section $H=\ell^2$ is the real Hilbert space of the square summable sequences
-$v=(v_j)_{j\geq1}$, with the standard orthonormal basis $(e_j)_{j\geq1}$, and $S\in B(H)$ is the
-*unilateral shift*, $Se_j=e_{j+1}$, an isometry with range $e_1^\perp$. A permutation $p$
-of the indices acts on $H$ by $v\mapsto\sum_jv_je_{p(j)}$. The aim is a family of bi-Lipschitz
-bijections $q_z$ of $H$, $z\in\mathbb{R}$, whose derivative at $0$ is onto when $z$ belongs to
-a given $\boldsymbol{\Sigma}^0_2$ set and is $S$ for the other $z$.
+The aim of this section is a family of bi-Lipschitz bijections $q_z$ of $\ell^2$, $z\in\mathbb{R}$,
+whose derivative at $0$ is onto when $z$ belongs to a given $\boldsymbol{\Sigma}^0_2$ set and is the
+unilateral shift for the other $z$.
+
+:::{prf:definition} The shift and permutations of the coordinates
+:label: def-coordinate-permutations
+
+Let $H=\ell^2$ be the real Hilbert space of the square summable sequences $v=(v_j)_{j\geq1}$, with
+the standard orthonormal basis $(e_j)_{j\geq1}$. The *unilateral shift* $S\in B(H)$ is the
+isometry with $Se_j=e_{j+1}$; its range is $e_1^\perp$. A permutation $p$ of the indices acts on $H$ by
+the orthogonal operator $v\mapsto\sum_jv_je_{p(j)}$, which is called the permutation of the coordinates
+by $p$.
+:::
 
 :::{prf:definition} Radial three-cycles
 :label: def-radial-three-cycles
 
+Let $H$ be as in {prf:ref}`def-coordinate-permutations`.
 For distinct indices $i,j$ and an angle $\alpha$ let $R_{i,j}(\alpha)\in B(H)$ be the rotation
 that maps $(v_i,v_j)$ to
 $(v_i\cos\alpha-v_j\sin\alpha,\,v_i\sin\alpha+v_j\cos\alpha)$ and fixes the other coordinates.
@@ -187,15 +198,17 @@ $$
  \end{cases}
 $$
 
-For a cycle $p=(i,j,k)$, that is, $i\mapsto j\mapsto k\mapsto i$, and $r>0$ let
+Let $p=(i,j,k)$ be a triple of distinct indices. It also denotes the cycle
+$i\mapsto j\mapsto k\mapsto i$. For $r>0$ let, as in Lemma 3.3.4 of {cite}`Ives1998`,
 
 $$
  T_{p,r}(v)=R_{k,i}\bigl(a(\|v\|/r)\bigr)\,R_{i,j}\bigl(a(\|v\|/r)\bigr)v
  \qquad(v\in H),
 $$
 
-and let $T_{p,0}$ be the identity (Lemma 3.3.4 of {cite}`Ives1998`). Let $p_n=(1,2n,2n+1)$ for
-$n\geq1$. For a sequence $\mathbf{r}=(r_n)_{n\geq1}$ in $[0,\infty)$ let
+and let $T_{p,0}$ be the identity. Let $p_n=(1,2n,2n+1)$ for
+$n\geq1$. For a sequence $\mathbf{r}=(r_n)_{n\geq1}$ in $[0,\infty)$ let, as in
+Section 3.1 of {cite}`LupiniLineTraces2026`,
 
 $$
  P^{\mathbf{r}}_N=T_{p_N,r_N}\circ\cdots\circ T_{p_1,r_1}\qquad(N\geq1).
@@ -205,20 +218,22 @@ $$
 :::{prf:lemma} Ives
 :label: lem-radial-three-cycles
 
-Let $p=(i,j,k)$ and $r>0$. The map $T=T_{p,r}$ is a bijection of $H$ such that
+Let $p=(i,j,k)$ be a triple of distinct indices and $r>0$. The map $T=T_{p,r}$ is a bijection of $H$
+such that
 
 1. $\|T(v)\|=\|v\|$ for every $v$;
 2. $T(v)=v$ if $\|v\|\geq r$, and also if $v_i=v_j=v_k=0$;
 3. $T$ is the permutation of the coordinates by $p$ on the ball $\|v\|\leq r/2$;
 4. $T$ and $T^{-1}$ are of class $C^1$, with Lipschitz constants at most $144$.
 
-See Lemma 3.3.4 of {cite}`Ives1998`.
+This is Lemma 3.3.4 of {cite}`Ives1998`, where (4) is proved with the Fréchet derivative away from $0$
+in place of the class $C^1$; for the class $C^1$ see Section 3.1 of {cite}`LupiniLineTraces2026`.
 :::
 
 :::{prf:proof}
 Rotations preserve the norm, so the angles for $v$ and for $T(v)$ are the same, and $T$ is
-inverted by the rotations with the opposite angles in the reverse order. This gives (1), and (2)
-holds because $a=0$ on $[1,\infty)$. If $\|v\|\leq r/2$, the angle is $\pi/2$. Now
+inverted by the rotations with the opposite angles in the reverse order. This gives (1). Since
+$a=0$ on $[1,\infty)$ and the rotations fix the vectors with $v_i=v_j=v_k=0$, we have (2). If $\|v\|\leq r/2$, the angle is $\pi/2$. Now
 $R_{i,j}(\pi/2)$ maps $e_i$ to $e_j$ and $e_j$ to $-e_i$, and $R_{k,i}(\pi/2)$ maps $e_k$ to $e_i$
 and $e_i$ to $-e_k$; so the product maps $e_i$, $e_j$, $e_k$ to $e_j$, $e_k$, $e_i$. This is (3).
 
@@ -234,35 +249,33 @@ $$
 
 which has norm at most $6\|h\|$. So $V$ has Lipschitz constant at most $6$. The same holds for the
 factor with $R_{k,i}$ and for the inverses, so the Lipschitz constants of $T$ and $T^{-1}$ are at
-most $36$. (Ives obtains $144$, and shows that $T$ is Fréchet differentiable away from $0$.)
+most $36$. The constant $144$ is the one of Ives; its value plays no role.
 :::
 
-We fix the constant $M=144$ of this lemma; its value plays no role.
-
-:::{prf:lemma} Ives–Preiss
+:::{prf:lemma}
 :label: lem-three-cycle-products
 
-If $r_{n+1}\leq r_n/3$ for every $n$, then the maps $P^{\mathbf{r}}_N$ and their inverses have
-Lipschitz constant at most $M$, for every $N$. This is an application of
-Lemma 3 of {cite}`IvesPreiss2000`.
+Let $\mathbf{r}=(r_n)_{n\geq1}$ be a sequence in $[0,\infty)$ with $r_{n+1}\leq r_n/3$ for every $n$.
+Then the maps $P^{\mathbf{r}}_N$ and their inverses have Lipschitz constant at most $144$, for every $N$.
+This is in Section 3.1 of {cite}`LupiniLineTraces2026`; for $r_n=3^{-n}$ it is due to Ives
+(Example 1, pp. 74–76 of {cite}`Ives1998`), and it is an application of Lemma 3 of {cite}`IvesPreiss2000`.
 :::
 
 :::{prf:proof}
-This is the argument of Section 3.1 of {cite}`LupiniLineTraces2026`; for $r_n=3^{-n}$ the lemma is
-proved by Ives (Example 1, pp. 74–76 of {cite}`Ives1998`). All the factors preserve the norm, so by the
+All the factors preserve the norm, so by the
 chain rule the derivative of $P^{\mathbf{r}}_N$ at $v$ is a product of derivatives of the factors
 $T_{p_n,r_n}$ at points of norm $\|v\|$. By (2) and (3) of
 {prf:ref}`lem-radial-three-cycles` and the continuity of the derivative, the derivative of
 $T_{p_n,r_n}$ at a point $w$ is orthogonal unless $r_n/2<\|w\|<r_n$. These intervals are
 disjoint, so at most one factor of the product is not orthogonal, and the product has norm at
-most $M$. The mean value inequality gives the assertion for $P^{\mathbf{r}}_N$, and the argument
+most $144$. The mean value inequality gives the assertion for $P^{\mathbf{r}}_N$, and the argument
 for the inverses is the same.
 :::
 
 :::{prf:lemma}
 :label: lem-radius-dependence
 
-Let $p$ be a three-cycle, $r,s\geq0$ and $v\in H$. Then
+Let $p$ be a triple of distinct indices, $r,s\geq0$ and $v\in H$. Then
 $\|T_{p,r}(v)-T_{p,s}(v)\|\leq10|r-s|$, and the same holds for the inverses. If $\mathbf{r}$ and
 $\mathbf{s}$ are sequences in $[0,\infty)$, then
 
@@ -275,7 +288,7 @@ and the same holds for the inverses (Lemma 3.1 of {cite}`LupiniLineTraces2026`).
 :::
 
 :::{prf:proof}
-Let $t=\|v\|>0$. The function $r\mapsto t\,a(t/r)$, with the value $0$ at $r=0$, is continuous on
+For $v=0$ both sides are $0$. Let $t=\|v\|>0$. The function $r\mapsto t\,a(t/r)$, with the value $0$ at $r=0$, is continuous on
 $[0,\infty)$, and for $r>0$ its derivative is $-a'(t/r)(t/r)^2$. This vanishes unless
 $1/2<t/r<1$, and its absolute value is at most $5$. So the angles that define $T_{p,r}(v)$ and
 $T_{p,s}(v)$ differ by at most $5|r-s|/t$, where the angle for the radius $0$ is $0$. The norm of
@@ -294,16 +307,17 @@ and those applied after it preserve distances, so the value changes by at most $
 
 Let $C\subseteq\mathbb{R}$ be closed. There is a function $\theta\colon\mathbb{R}\to[0,1]$ of class
 $C^1$ with $\operatorname{Lip}(\theta)\leq1$ whose set of zeros is $C$. For every $z\in C$ we have
-$\theta(z+h)=o(|h|)$ as $h\to0$ (Section 3.2 of {cite}`LupiniLineTraces2026`).
+$\theta(z+h)=o(|h|)$ as $h\to0$. This is an elementary construction, recalled in
+Section 3.2 of {cite}`LupiniLineTraces2026`.
 :::
 
 :::{prf:proof}
 If $C=\mathbb{R}$, let $\theta=0$. Otherwise let $(I_j)_{j\geq1}$ be a sequence of bounded open
-intervals with union $\mathbb{R}\setminus C$. For $I_j=(b,c)$ let $\beta_j(z)=(z-b)^2(c-z)^2$ for
-$z\in I_j$ and $\beta_j(z)=0$ for the other $z$; this function is of class $C^1$. Let
+intervals with union $\mathbb{R}\setminus C$. For $I_j=(b,c)$ let $\eta_j(z)=(z-b)^2(c-z)^2$ for
+$z\in I_j$ and $\eta_j(z)=0$ for the other $z$; this function is of class $C^1$. Let
 
 $$
- \theta=\sum_{j\geq1}\frac{2^{-j}\beta_j}{1+\|\beta_j\|_\infty+\|\beta_j'\|_\infty}.
+ \theta=\sum_{j\geq1}\frac{2^{-j}\eta_j}{1+\|\eta_j\|_\infty+\|\eta_j'\|_\infty}.
 $$
 
 The series and the series of the derivatives converge uniformly, so $\theta$ is of class $C^1$,
@@ -315,7 +329,7 @@ $\theta\geq0$, its derivative vanishes at its zeros, which is the last assertion
 :label: def-stopped-cycles
 
 Let $(C_n)_{n\geq1}$ be an increasing sequence of closed subsets of $\mathbb{R}$, let
-$B=\bigcup_nC_n$ and $\delta>0$. Choose functions $\theta_n$ as in {prf:ref}`lem-c1-zero-set`
+$B=\bigcup_nC_n$, a $\boldsymbol{\Sigma}^0_2$ set, and let $\delta>0$. Choose functions $\theta_n$ as in {prf:ref}`lem-c1-zero-set`
 with the sets of zeros $C_n$, where $\theta_n=1$ if $C_n=\varnothing$, and for
 $z\in\mathbb{R}$ and $v\in H$ let
 
@@ -325,8 +339,8 @@ $$
  q_z(v)=\lim_{N\to\infty}T_{p_N,r_N(z)}\circ\cdots\circ T_{p_1,r_1(z)}(v).
 $$
 
-The limit exists: the factors fix $0$ and preserve the norm, and the factor with the radius
-$r_n(z)\leq\delta3^{-n}$ fixes the vectors of norm at least $r_n(z)$; so for every $v$ the
+The limit exists by (1) and (2) of {prf:ref}`lem-radial-three-cycles`: the factors preserve the norm,
+and the $n$-th one fixes the vectors of norm at least $\delta3^{-n}$; so for every $v$ the
 sequence is eventually constant. We also write $q(v,z)=q_z(v)$. For $j\geq0$ let $U_j\in B(H)$ be
 the permutation of the coordinates by the cycle
 $p_j\circ\cdots\circ p_1=(1,2,\dots,2j+1)$; so $U_0$ is the identity
@@ -339,12 +353,12 @@ $p_j\circ\cdots\circ p_1=(1,2,\dots,2j+1)$; so $U_0$ is the identity
 In the situation of {prf:ref}`def-stopped-cycles`, the following hold.
 
 1. For every $z$ the map $q_z$ is a bijection of $H$ that preserves the norm, and
-   $\operatorname{Lip}(q_z)\leq M$ and $\operatorname{Lip}(q_z^{-1})\leq M$.
+   $\operatorname{Lip}(q_z)\leq144$ and $\operatorname{Lip}(q_z^{-1})\leq144$.
 2. For $z,w\in\mathbb{R}$ and $v\in H$ we have $\|q_z(v)-q_w(v)\|\leq8\delta|z-w|$ and
    $\|q_z^{-1}(v)-q_w^{-1}(v)\|\leq8\delta|z-w|$.
 3. The maps $(v,z)\mapsto q_z(v)$ and $(v,z)\mapsto q_z^{-1}(v)$ are of class $C^1$ on
    $(H\setminus\{0\})\times\mathbb{R}$. For $v\neq0$ the operator $Dq_z(v)$ is invertible,
-   $\|Dq_z(v)\|\leq M$, $\|Dq_z(v)^{-1}\|\leq M$, and the derivative of $z\mapsto q_z(v)$ has norm at
+   $\|Dq_z(v)\|\leq144$, $\|Dq_z(v)^{-1}\|\leq144$, and the derivative of $z\mapsto q_z(v)$ has norm at
    most $8\delta$.
 4. For every $z$ the map $q$ is Gâteaux differentiable at $(0,z)$ as a map on
    $H\oplus_2\mathbb{R}$, and $Dq(0,z)(v,d)=L_zv$, where $L_z=U_{n-1}$ if $z\in B$ and $n$ is the least
@@ -362,7 +376,8 @@ $\sum_n\operatorname{Lip}(r_n)\leq\delta\sum_nn3^{-n}=3\delta/4$.
 
 For (1) and (2), fix $z$. If $\|v\|\geq\delta3^{-N}$, then $q_z(v)=P_N(v)$, where $P_N$ is the
 product of the first $N$ factors, and $P_N^{-1}(v)$ does not depend on $N$ as long as this
-inequality holds. So the limits of $P_N$ and of $P_N^{-1}$ exist and are inverse to each other.
+inequality holds. So the limits of $P_N$ and of $P_N^{-1}$ exist and are inverse to each other; compare
+Lemma 4 of {cite}`IvesPreiss2000`.
 The Lipschitz bounds pass to the limit from {prf:ref}`lem-three-cycle-products`, and
 {prf:ref}`lem-radius-dependence` gives (2) with the constant $10\cdot3\delta/4\leq8\delta$.
 
@@ -383,7 +398,7 @@ $$
  r_n(z+td)\leq\delta3^{-n}\theta_n(z+td)=o(|t|),
 $$
 
-and the later radii are smaller. So for small $|t|$ all the factors from the $n$-th on fix the
+and the later radii are not larger. So for small $|t|$ all the factors from the $n$-th on fix the
 vectors of norm $|t|\,\|v\|$, and $q_{z+td}(tv)=tU_{n-1}v$.
 
 Suppose now that $z\notin B$, so that $r_n(z)>0$ for every $n$. If $v$ is in the span of
@@ -395,7 +410,7 @@ $v$ and a finitely supported $v'$ we have, by (1),
 
 $$
  \Bigl\|\frac{q_{z+td}(tv)}t-Sv\Bigr\|
- \leq(M+1)\|v-v'\|+\Bigl\|\frac{q_{z+td}(tv')}t-Sv'\Bigr\|,
+ \leq145\,\|v-v'\|+\Bigl\|\frac{q_{z+td}(tv')}t-Sv'\Bigr\|,
 $$
 
 and the last term is $0$ for small $|t|$. Since $\|v-v'\|$ can be made arbitrarily small, the left
@@ -418,10 +433,10 @@ differentiable at $0$: it has a derivative at $0$ in the direction $u$ if and on
 :::{prf:remark} Cubes
 :label: rem-derivative-cube
 
-The points at which the derivative is not onto can also fill a large set. If $(a_j)$ is a sequence
-of positive numbers with $a_j\to0$, there is a bi-Lipschitz bijection $f$ of $\ell^2$ whose
-restriction to the cube $\{x\in\ell^2:|x_j|\leq a_j\text{ for all }j\}$ is affine, with values in a
-hyperplane, and such that at every point of the cube the Gâteaux derivative of $f$ exists and is
+The set of the points at which the derivative is not onto can also contain a cube. If $(c_j)$ is a
+sequence of positive numbers with $c_j\to0$, there is a bi-Lipschitz bijection $g$ of $\ell^2$ whose
+restriction to the cube $\{x\in\ell^2:|x_j|\leq c_j\text{ for all }j\}$ is affine, with values in a
+hyperplane, and such that at every point of the cube the Gâteaux derivative of $g$ exists and is
 not onto (Example 4 of {cite}`IvesPreiss2000`).
 :::
 
@@ -442,7 +457,8 @@ $$
 
 where the sets $C_{m,n}$ are closed and increase with $n$. Let $\delta_m=2^{-m}$, and let $q_{m,z}$
 be the maps $q_z$ of {prf:ref}`def-stopped-cycles` for the sequence $(C_{m,n})_{n\geq1}$ and
-$\delta=\delta_m$. Let $E$ be the Hilbert space of the families
+$\delta=\delta_m$. With $H$ and $e_1$ as in {prf:ref}`def-coordinate-permutations`, let $E$ be
+the Hilbert space of the families
 
 $$
  y=(x_0,(x_m)_{m\geq1},\rho,\sigma,z),
@@ -476,7 +492,8 @@ $$
 $$
 
 where $L_0=Dq_*(x_0)$ and, for $m\geq1$, $L_m$ is the derivative of $q_{m,z}$ at $x_m$ and $k_m$ is
-the derivative of $w\mapsto q_{m,w}(x_m)$ at $w=z$. Moreover
+the derivative of $w\mapsto q_{m,w}(x_m)$ at $w=z$; these exist by
+{prf:ref}`prop-stopped-cycles`. Moreover
 
 $$
  C_g=\{y\in E:x_0=0\}\cup\bigcup_{m\geq1}\{y\in E:x_m=0,\ z\notin B_m\}.
@@ -491,11 +508,11 @@ $E$, because $q_*$ and the maps $q_{m,z}$ preserve the norm. By (1) and (2) of
 {prf:ref}`prop-stopped-cycles`,
 
 $$
- \|q_{m,z}(x_m)-q_{m,w}(x_m')\|\leq M\|x_m-x_m'\|+8\delta_m|z-w|
+ \|q_{m,z}(x_m)-q_{m,w}(x_m')\|\leq144\,\|x_m-x_m'\|+8\delta_m|z-w|
  \qquad(m\geq1),
 $$
 
-and $\sum_m\delta_m^2<\infty$, so $g_0$ is Lipschitz. The same estimate holds for the inverse maps, so
+and $\operatorname{Lip}(q_*)\leq144$. Since $\sum_m\delta_m^2<\infty$, the map $g_0$ is Lipschitz. The same estimate holds for the inverse maps, so
 $g_0$ is bijective with a Lipschitz inverse, which is given by the maps $q_*^{-1}$ and $q_{m,z}^{-1}$.
 The map $g$ is the composition of $g_0$ with the map that adds $h(\rho)e_1$ to $x_0$ and
 $\delta_mh(\sigma)e_1$ to $x_m$. This one is Lipschitz, because $\operatorname{Lip}(h)\leq1$ and
@@ -505,22 +522,23 @@ bi-Lipschitz bijection.
 Fix $y$ and the direction $(v_0,(v_m)_{m\geq1},\alpha,\beta,\gamma)$. By (3) and (4) of
 {prf:ref}`prop-stopped-cycles`, for $m\geq1$ the $m$-th component of the difference quotient of
 $g_0$ converges to $L_mv_m+\gamma k_m$ as $t\to0$, where $k_m=0$ if $x_m=0$; and its norm is at most
-$M\|v_m\|+8\delta_m|\gamma|$ for every $t\neq0$. These bounds are square summable in $m$ and do not
+$144\,\|v_m\|+8\delta_m|\gamma|$ for every $t\neq0$. The component with the index $0$ converges to
+$L_0v_0$ by {prf:ref}`ex-shift-derivative`. These bounds are square summable in $m$ and do not
 depend on $t$, so the difference quotients converge in the norm of $E$; a similar argument for sums of
 functions of a real variable is in Proposition 9 of {cite}`FowlerPreiss2009`. Adding the derivatives of the
-terms with $h$ gives the formula. Since $\|L_m\|\leq M$ and $\|k_m\|\leq8\delta_m$, it defines a bounded
+terms with $h$ gives the formula. Since $\|L_m\|\leq144$ and $\|k_m\|\leq8\delta_m$, it defines a bounded
 operator. So $g$ is Gâteaux differentiable at $y$, with this derivative.
 
 If $L_m$ is not onto for some $m\geq0$, take $w\in H$ outside the range of $L_m$. The vector of $E$ whose
 $m$-th component is $w$ and whose other components are $0$ is not in the range of $Dg(y)$, because
 $\alpha=\beta=\gamma=0$ for a preimage, and then $L_mv_m=w$. If every $L_m$ is onto, then
-$\|L_m^{-1}\|\leq M$ for every $m$ by {prf:ref}`prop-stopped-cycles`, so every vector of $E$ has a
+$\|L_m^{-1}\|\leq144$ for every $m$ by {prf:ref}`prop-stopped-cycles`, so every vector of $E$ has a
 preimage in $E$. So $Dg(y)$ is onto if and only if every $L_m$ is onto. The operator $L_0$ is onto if and
 only if $x_0\neq0$ ({prf:ref}`ex-shift-derivative`), and for $m\geq1$ the operator $L_m$ is onto unless
 $x_m=0$ and $z\notin B_m$. This gives the formula for $C_g$.
 :::
 
-:::{prf:theorem} Lupini {(Theorem 1.1 of {cite}`LupiniLineTraces2026`)}
+:::{prf:theorem} Lupini
 :label: thm-pi03-line-traces
 
 There are a real Hilbert space $E$, separable and infinite-dimensional, and a nonempty open set
@@ -534,7 +552,7 @@ $\ell_u\colon\mathbb{R}\to E$ for $u\in\Omega$, such that for every $u\in\Omega$
 3. for $z\in\mathbb{R}$, the vector $u$ belongs to the range of $Dg(\ell_u(z))$ if and only if $z\in A$.
 
 Consequently, the inverse $f=g^{-1}$ has a derivative at $g(\ell_u(z))$ in the direction $u$ if and only
-if $z\in A$.
+if $z\in A$. This is Theorem 1.1 of {cite}`LupiniLineTraces2026`.
 :::
 
 :::{prf:proof}
@@ -580,14 +598,14 @@ only if $z\in B_m$ for every $m$, that is, $z\in A$. The last assertion follows 
 By {prf:ref}`prop-directional-derivative-pi03`, the $\boldsymbol{\Pi}^0_3$ sets are the only ones that
 can occur in this theorem.
 
-:::{prf:corollary} Lupini {(Corollary 5.2 of {cite}`LupiniLineTraces2026`)}
+:::{prf:corollary} Lupini
 :label: cor-derivative-range-complete
 
 Let $E$ and $\Omega$ be as in {prf:ref}`thm-pi03-line-traces`. There is a bi-Lipschitz bijection $g$ of $E$
 onto itself, Gâteaux differentiable at every point, such that $R_u(g)$ is
 $\boldsymbol{\Pi}^0_3$-complete for every $u\in\Omega$. Moreover, for every $u\in\Omega$ there is an injective
 affine map $\ell_u\colon\mathbb{R}\to E$ with values in $C_g$ such that $\ell_u^{-1}(R_u(g))$ is
-$\boldsymbol{\Pi}^0_3$-complete.
+$\boldsymbol{\Pi}^0_3$-complete. This is Corollary 5.2 of {cite}`LupiniLineTraces2026`.
 :::
 
 :::{prf:proof}
@@ -596,8 +614,8 @@ of which is eventually $0$ ({prf:ref}`ex-complete-sets`). Enumerate $\mathbb{N}\
 $(c_j)_{j\geq1}$ and let $J(x)=\sum_{j\geq1}2x(c_j)3^{-j}$. This is a homeomorphism of
 $2^{\mathbb{N}\times\mathbb{N}}$ onto the Cantor set in $\mathbb{R}$. The set $P$ is a countable intersection of
 countable unions of compact sets, and $J$ is injective, so $J(P)$ is $\boldsymbol{\Pi}^0_3$ in $\mathbb{R}$. If
-$D$ is a $\boldsymbol{\Pi}^0_3$ subset of a zero-dimensional Polish space and $F$ is a continuous reduction
-of $D$ to $P$, then $J\circ F$ is a continuous reduction of $D$ to $J(P)$. So $J(P)$ is
+$K$ is a $\boldsymbol{\Pi}^0_3$ subset of a zero-dimensional Polish space and $F$ is a continuous reduction
+of $K$ to $P$, then $J\circ F$ is a continuous reduction of $K$ to $J(P)$. So $J(P)$ is
 $\boldsymbol{\Pi}^0_3$-complete (Lemma 5.1 of {cite}`LupiniLineTraces2026`).
 
 Apply {prf:ref}`thm-pi03-line-traces` to $A=J(P)$. For $u\in\Omega$ we have
@@ -609,7 +627,8 @@ therefore $\boldsymbol{\Pi}^0_3$-hard. It is $\boldsymbol{\Pi}^0_3$ by
 :::{prf:remark}
 :label: rem-derivative-range-carrier
 
-For $A=\mathbb{Q}$ the set $R_u(g)\cap C_g$ is not $\boldsymbol{\Pi}^0_2$, for every $u\in\Omega$, because its
+Let $g$, $\Omega$ and $\ell_u$ be as in {prf:ref}`thm-pi03-line-traces`, for $A=\mathbb{Q}$. Then the set
+$R_u(g)\cap C_g$ is not $\boldsymbol{\Pi}^0_2$, for every $u\in\Omega$, because its
 preimage under $\ell_u$ is $\mathbb{Q}$, which is not a $G_\delta$ set in $\mathbb{R}$ by the Baire
 category theorem ({prf:ref}`thm-baire-category`). On the other hand, for
 every $A$ the set $C_g$ of the map of {prf:ref}`def-line-trace-map` is contained in

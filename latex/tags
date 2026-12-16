@@ -5282,3 +5282,4 @@ H5JC prop:line-trace-map
 H5JD thm:pi03-line-traces
 H5JE cor:derivative-range-complete
 H5JF rem:derivative-range-carrier
+H5JG def:coordinate-permutations
