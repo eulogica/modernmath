@@ -5440,3 +5440,5 @@ H5NQ thm:face-retraction
 H5NR sec:choquet-function-spaces
 H5NS def:function-space
 H5NT thm:choquet-boundary
+H5NU def:baire-sets
+H5NV lem:regular-measures

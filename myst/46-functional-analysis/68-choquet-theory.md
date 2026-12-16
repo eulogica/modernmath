@@ -39,10 +39,39 @@ $\mu(f)\geq0$ for $f\geq0$. If $L$ is a closed subset of $K$, then $P(L)$ is ide
 $\mu\in P(K)$ that are carried by $L$. See Sections I.1 and I.2 of {cite}`Alfsen1971`.
 :::
 
-If $\mathcal{D}$ is a set of continuous functions on $K$ that is directed downwards and its pointwise infimum $u$ is
-bounded, then $\mu(u)=\inf\{\mu(g):g\in\mathcal{D}\}$ for every $\mu\in M^+(K)$
-(Theorem A.84 of {cite}`LukesMalyNetukaSpurny2010`). This applies in particular to a bounded upper semicontinuous function $u$ and
-the set of all $g\in C(K)$ with $g\geq u$.
+:::{prf:definition} Baire sets
+:label: def-baire-sets
+
+The *Baire sets* of a compact Hausdorff space $K$ are the elements of the smallest $\sigma$-algebra on $K$ for which all functions in $C(K)$ are
+measurable. The closed $G_\delta$ sets generate this $\sigma$-algebra (Section I.2 of {cite}`Alfsen1971`). So if $K$ is metrizable, the Baire sets are the Borel sets.
+:::
+
+:::{prf:lemma}
+:label: lem-regular-measures
+
+Let $K$ be a compact Hausdorff space and $\mu\in M^+(K)$.
+
+1. Let $\mathcal{D}$ be a nonempty set of continuous real functions on $K$ that is directed downwards and has a bounded pointwise infimum $u$. Then
+   $\mu(u)=\inf\{\mu(g):g\in\mathcal{D}\}$. In particular $\mu(u)=\inf\{\mu(g):g\in C(K),\ g\geq u\}$ for every bounded upper semicontinuous function $u$
+   on $K$.
+2. For every Baire set $B$ the number $\mu(B)$ is the supremum of the numbers $\mu(F)$, where $F$ is a closed $G_\delta$ set contained in $B$.
+
+See Theorem A.84 and Lemma A.89 of {cite}`LukesMalyNetukaSpurny2010`.
+:::
+
+:::{prf:proof}
+(1) Let $\varepsilon>0$, $g_1\in\mathcal{D}$ and $c=\sup|g_1|+\sup|u|$. By Lusin's theorem there is a compact set $C\subseteq K$ with
+$\mu(K\setminus C)\leq\varepsilon$ on which $u$ is continuous. As $C$ is compact and $\mathcal{D}$ is directed, there is $g\in\mathcal{D}$ with
+$g\leq g_1$ and $g<u+\varepsilon$ on $C$. So $\mu(u)\leq\mu(g)\leq\mu(u)+\varepsilon\mu(K)+\varepsilon c$. The second statement follows, since a bounded upper semicontinuous
+function is the pointwise infimum of the continuous functions above it.
+
+(2) Let $\mathcal{A}$ be the set of the Baire sets $B$ such that for every $\varepsilon>0$ there are closed $G_\delta$ sets $F\subseteq B$ and
+$F'\subseteq K\setminus B$ with $\mu(K\setminus(F\cup F'))\leq\varepsilon$. It contains the complements of its elements. Let $B$ be the union of the sets $B_n\in\mathcal{A}$,
+and let $F_n$ and $F_n'$ be as above for $B_n$ and $2^{-n}\varepsilon$, $n\geq1$. Then $F'=\bigcap_nF_n'$ is a closed $G_\delta$ set disjoint from $B$, and
+$\mu(K\setminus(F'\cup\bigcup_nF_n))\leq\varepsilon$. The union of finitely many $F_n$ is a closed $G_\delta$ set, and its measure is as close as we wish to that of
+$\bigcup_nF_n$. So $B\in\mathcal{A}$, and $\mathcal{A}$ is a $\sigma$-algebra. For $f\in C(K)$ the set $\{f\geq0\}$ is a closed $G_\delta$ set, and its
+complement is the union of the closed $G_\delta$ sets $\{f\leq-1/n\}$. So $\{f\geq0\}\in\mathcal{A}$, and $\mathcal{A}$ contains all Baire sets.
+:::
 
 :::{prf:lemma}
 :label: lem-affine-separation
@@ -221,7 +250,7 @@ $$
 f(r(\mu))\leq\sum_jt_jf(x_j)\leq\sum_jt_jg(x_j)\leq\mu(g)+\varepsilon .
 $$
 
-The infimum of the numbers $\mu(g)$ is $\mu(f)$. If $f$ is affine, the inequality also holds for $-f$.
+The infimum of the numbers $\mu(g)$ is $\mu(f)$ by {prf:ref}`lem-regular-measures`(1). If $f$ is affine, the inequality also holds for $-f$.
 :::
 
 Semicontinuity cannot be omitted. The function that assigns to a probability measure on $[0,1]$ the total mass of its atoms is affine
@@ -307,7 +336,11 @@ See Propositions I.3.1 and I.3.5 of {cite}`Alfsen1971`.
 {prf:ref}`prop-semicontinuous-barycentre`; the converse follows from the second statement.
 
 (2) The function $\hat f$ is the infimum of the set $\mathcal{D}$ of the minima of finitely many functions $a\in A(X)$ with $a\geq f$. This set
-is directed downwards, and $-g$ is convex for $g\in\mathcal{D}$. So $\mu(\hat f)=\inf_{g\in\mathcal{D}}\mu(g)\geq\inf_{g\in\mathcal{D}}\nu(g)\geq\nu(f)$.
+is directed downwards, and $-g$ is convex for $g\in\mathcal{D}$. By {prf:ref}`lem-regular-measures`(1),
+
+$$
+\mu(\hat f)=\inf_{g\in\mathcal{D}}\mu(g)\geq\inf_{g\in\mathcal{D}}\nu(g)\geq\nu(f).
+$$
 
 (3) By {prf:ref}`lem-envelopes`(2), $p(h)=\mu(\hat h)$ is a sublinear function on $C(X)$. As in the proof of
 {prf:ref}`lem-envelopes`(3) there is a positive linear functional $\nu$ on $C(X)$ with $\nu\leq p$ and $\nu(f)=\mu(\hat f)$. If $g$ is
@@ -344,7 +377,7 @@ Let $X$ be a compact convex set.
 5. If $\theta\colon X\to Y$ is an affine homeomorphism, then $\mu\in M^+(X)$ is maximal if and only if its image
    $B\mapsto\mu(\theta^{-1}(B))$ is a maximal measure on $Y$.
 
-See Corollaries 3.59 and 3.60 and Proposition 3.69 of {cite}`LukesMalyNetukaSpurny2010`.
+See Corollaries 3.59 and 3.60, Proposition 3.69 and Theorem 3.70 of {cite}`LukesMalyNetukaSpurny2010`.
 :::
 
 :::{prf:proof}
@@ -384,7 +417,8 @@ $\mu$ is carried by $\{\hat f=f\}=\operatorname{ext}X$. The converse is {prf:ref
 statement follows from {prf:ref}`thm-maximal-existence`.
 :::
 
-In a compact convex set that is not metrizable the set $\operatorname{ext}X$ need not be a Borel set. The following lemma reduces statements about sequences
+In a compact convex set that is not metrizable the set $\operatorname{ext}X$ need not be a Borel set
+(Section VII of {cite}`BishopDeLeeuw1959`), Section 2 of {cite}`FonfLindenstraussPhelps2001`. The following lemma reduces statements about sequences
 of functions to the metrizable case.
 
 :::{prf:lemma}
@@ -399,7 +433,7 @@ above, and let $c\in\mathbb{R}$. If $\limsup_nf_n(x)\leq c$ for all $x\in\operat
 Let $x\in X$. By {prf:ref}`lem-affine-separation`(3) there are $a_n\in A(X)$ with $a_n\leq f_n$ and $a_n(x)\geq f_n(x)-1/n$. The map
 $\Phi(y)=(a_n(y))_n$ from $X$ to $\mathbb{R}^{\mathbb{N}}$ is continuous and preserves convex combinations, so $Y=\Phi(X)$ is a metrizable compact convex
 set. The coordinates $p_n\in A(Y)$ satisfy $p_n\circ\Phi=a_n$ and have a common upper bound. Let $z\in\operatorname{ext}Y$. Then
-$\Phi^{-1}(z)$ is a closed face of $X$. It has an extreme point $y$ by {prf:ref}`thm-krein-milman`, and $y$ is an extreme point of
+$\Phi^{-1}(z)$ is a closed convex face of $X$. It has an extreme point $y$ by {prf:ref}`thm-krein-milman`, and $y$ is an extreme point of
 $X$. So
 
 $$
@@ -414,10 +448,6 @@ $$
 $$
 :::
 
-The *Baire sets* of a compact Hausdorff space are the elements of the smallest $\sigma$-algebra for which all continuous real
-functions are measurable. For $\mu\in M^+(K)$ and a Baire set $B$ the number $\mu(B)$ is the supremum of the numbers $\mu(F)$, where $F$ is a closed $G_\delta$ set contained in
-$B$ (Lemma A.89 of {cite}`LukesMalyNetukaSpurny2010`).
-
 :::{prf:theorem} Choquet–Bishop–de Leeuw
 :label: thm-choquet-bishop-de-leeuw
 
@@ -429,14 +459,14 @@ Let $\mu$ be a maximal measure on a compact convex set $X$.
 3. $\mu$ is carried by the closure of $\operatorname{ext}X$.
 
 So every point of $X$ is the barycentre of a probability measure with these properties
-(Proposition I.4.6, Theorem I.4.8 and Corollary I.4.12 with its Remark of {cite}`Alfsen1971`), Theorems 5.3 and 5.6 of {cite}`BishopDeLeeuw1959`,
+(Proposition I.4.6, Theorem I.4.8 and Corollary I.4.12 with its Remark of {cite}`Alfsen1971`),
 Theorem 3.79 of {cite}`LukesMalyNetukaSpurny2010`.
 :::
 
 :::{prf:proof}
 (1) Let $G=\bigcap_nU_n$ with $U_1\supseteq U_2\supseteq\cdots$ open, and let $C\subseteq G$ be compact. Choose $g_n\in C(X)$ with $0\leq g_n\leq1$ that are
 $1$ on $C$ and $0$ outside $U_n$. If $x\notin G$, then $g_n(x)=0$ for all large $n$; this is so for $x\in\operatorname{ext}X$. The lower
-envelopes $f_n=\check g_n$ are convex and lower semicontinuous and satisfy $0\leq f_n\leq g_n$. By {prf:ref}`lem-sequence-maximum` with $c=0$, $f_n\to0$ pointwise on $X$.
+envelopes $f_n=\check g_n$ are convex and lower semicontinuous by {prf:ref}`lem-envelopes`(1) and satisfy $0\leq f_n\leq g_n$. By {prf:ref}`lem-sequence-maximum` with $c=0$, $f_n\to0$ pointwise on $X$.
 {prf:ref}`thm-mokobodzki`, applied to $-g_n$, and the dominated convergence theorem give
 
 $$
@@ -445,14 +475,18 @@ $$
 
 As $\mu$ is regular, $\mu(G)=0$.
 
-(2) By (1), $\mu(F)=0$ for every closed $G_\delta$ set $F\subseteq B$, so $\mu(B)=0$.
+(2) By (1), $\mu(F)=0$ for every closed $G_\delta$ set $F\subseteq B$, so $\mu(B)=0$ by {prf:ref}`lem-regular-measures`(2).
 
 (3) If $C$ is a compact set disjoint from the closure of $\operatorname{ext}X$, there is $g\in C(X)$ that is $1$ on $C$ and $0$ on
 $\operatorname{ext}X$. The set $\{g=1\}$ is a closed $G_\delta$ set without extreme points, so $\mu(C)=0$ by (1). The assertion follows since $\mu$ is
 regular, and the last statement follows from {prf:ref}`thm-maximal-existence`.
 :::
 
-Baire sets cannot be replaced by Borel sets in (2). For some compact convex sets $X$ the set $\operatorname{ext}X$ is a Borel set and there is a
+Bishop and de Leeuw prove the last statement with other maximal measures (Theorems 5.3 and 5.6 of {cite}`BishopDeLeeuw1959`). In their order $\nu$ is above $\mu$ if
+$\mu(a)=\nu(a)$ and $\mu(a^2)\leq\nu(a^2)$ for all $a\in A(X)$. The measures that are maximal for it are also maximal in the sense of
+{prf:ref}`def-choquet-order` (Exercise 3.117 of {cite}`LukesMalyNetukaSpurny2010`).
+
+Baire sets cannot be replaced by Borel sets in part (2) of the theorem. For some compact convex sets $X$ the set $\operatorname{ext}X$ is a Borel set and there is a
 maximal probability measure on $X$ that is not carried by it (Propositions I.4.15 and I.4.16 of {cite}`Alfsen1971`). It can even happen that a maximal
 measure is carried by a compact set without extreme points (Example 3.82 and Proposition 4.28 of {cite}`LukesMalyNetukaSpurny2010`).
 
@@ -467,7 +501,7 @@ $$
 \int_{\operatorname{ext}X}f\,d\tilde\mu=\int_Xf\,d\mu\qquad(f\in C(X)).
 $$
 
-See Corollary I.4.13 and Theorem I.4.14 of {cite}`Alfsen1971`, Corollary 5.4 of {cite}`BishopDeLeeuw1959`.
+See Corollary I.4.13 and Theorem I.4.14 of {cite}`Alfsen1971`, and compare Corollary 5.4 of {cite}`BishopDeLeeuw1959`.
 :::
 
 :::{prf:proof}
@@ -507,7 +541,7 @@ $\operatorname{ext}X$ full mass.
    finite dimension; $X$ is affinely homeomorphic to $\Delta_n$ for some $n$.
 3. The standard simplices are Choquet simplices.
 
-See Section II.3 of {cite}`Alfsen1971`.
+See Exercises 6.74 and 6.75 of {cite}`LukesMalyNetukaSpurny2010`.
 :::
 
 :::{prf:proof}
@@ -567,7 +601,7 @@ on $X$.
 1. If $u(x)<v(x)$ for all $x\in X$, then there is $a\in A(X)$ with $u(x)<a(x)<v(x)$ for all $x\in X$.
 2. If $u\leq v$, then there is $a\in A(X)$ with $u\leq a\leq v$.
 
-See Theorem II.3.10 of {cite}`Alfsen1971`, Theorem 6.6 of {cite}`LukesMalyNetukaSpurny2010`.
+See Corollary II.3.9 and Theorem II.3.10 of {cite}`Alfsen1971`, Theorem 6.6 of {cite}`LukesMalyNetukaSpurny2010`.
 :::
 
 :::{prf:proof}
@@ -673,7 +707,7 @@ $\operatorname{ext}P(K)$ (Proposition 6.38 of {cite}`LukesMalyNetukaSpurny2010`)
 
 :::{prf:proof}
 The map $t\mapsto\delta_t$ is continuous and injective, so it is a homeomorphism of $K$ onto a compact set $D\subseteq P(K)$. If $\mu\in P(K)$ were not in the
-closed convex hull of $D$, then by {prf:ref}`thm-separation` there would be $f\in C(K)$ with $\mu(f)>\sup_tf(t)$. So $P(K)$ is this hull, and
+closed convex hull of $D$, then by {prf:ref}`thm-separation` and {prf:ref}`prop-weak-continuous-functionals` there would be $f\in C(K)$ with $\mu(f)>\sup_tf(t)$. So $P(K)$ is this hull, and
 $\operatorname{ext}P(K)\subseteq D$ by {prf:ref}`thm-milman`. If $\delta_t=s\mu+(1-s)\nu$ with $0<s<1$ and $\mu,\nu\in P(K)$, then
 $\mu(\{t\})=\nu(\{t\})=1$, so $\delta_t$ is extreme. Hence $\operatorname{ext}P(K)=D$ is closed.
 
@@ -687,7 +721,7 @@ $\mu(f)=\int\nu(f)\,d\lambda(\nu)=m(f)$. So $m=\mu$, and $\mu$ determines $\lamb
 
 Let $X$ be a Choquet simplex and $L$ a nonempty compact subset of $\operatorname{ext}X$. The barycentre map is an affine homeomorphism of
 $P(L)$ onto the closed convex hull of $L$, and this hull is a face of $X$. In particular a Bauer simplex $X$ is affinely homeomorphic to
-$P(\operatorname{ext}X)$ (Proposition 6.39 of {cite}`LukesMalyNetukaSpurny2010`).
+$P(\operatorname{ext}X)$ (Proposition 6.39 and Exercise 6.84 of {cite}`LukesMalyNetukaSpurny2010`).
 :::
 
 :::{prf:proof}
@@ -701,7 +735,7 @@ statement follows from {prf:ref}`thm-krein-milman`.
 :::{prf:theorem} Closed faces of simplices
 :label: thm-simplex-faces
 
-Let $F$ be a nonempty closed face of a compact convex set $X$.
+Let $F$ be a nonempty closed convex face of a compact convex set $X$.
 
 1. If $\mu\in P(X)$ and $r(\mu)\in F$, then $\mu$ is carried by $F$.
 2. If $X$ is a Choquet simplex, then so is $F$, and $\operatorname{ext}F=F\cap\operatorname{ext}X$. For $x\in F$ the maximal probability
@@ -742,8 +776,8 @@ $$
 \varprojlim X_n=\Bigl\{(x_n)\in\prod_{n\geq0}X_n:\pi_n(x_{n+1})=x_n\text{ for all }n\Bigr\}
 $$
 
-is a Choquet simplex, and its coordinate maps to the $X_n$ are surjective. It is metrizable if all $X_n$ are
-Corollary 12.35 of {cite}`LukesMalyNetukaSpurny2010`.
+is a Choquet simplex, and its coordinate maps to the $X_n$ are surjective. If every $X_n$ is metrizable, then so is the inverse limit
+(Corollary 12.35 of {cite}`LukesMalyNetukaSpurny2010`).
 :::
 
 :::{prf:proof}
@@ -767,15 +801,15 @@ Theorem 3.22 of {cite}`FonfLindenstraussPhelps2001`.
 :::{prf:theorem} Lazar
 :label: thm-face-retraction
 
-Let $X$ be a Choquet simplex and $F$ a nonempty closed face of $X$ that is metrizable. There is a continuous map $q\colon X\to F$ that preserves
-convex combinations and satisfies $q(x)=x$ for all $x\in F$ (Corollary 3.7 of {cite}`Lazar1968`),
+Let $X$ be a Choquet simplex and $F$ a nonempty closed convex face of $X$ that is metrizable. There is a continuous map $q\colon X\to F$ that preserves
+convex combinations and satisfies $q(x)=x$ for all $x\in F$ (Theorem 3.6 of {cite}`Lazar1968`),
 Corollary 3.20 and the Remark after it of {cite}`FonfLindenstraussPhelps2001`.
 :::
 
 :::{prf:proof}
 By {prf:ref}`thm-simplex-faces`(2), $F$ is a Choquet simplex. Suppose first that it is not contained in an affine subspace of finite dimension. By
 {prf:ref}`thm-lazar-lindenstrauss` we may assume that $F=\varprojlim\Delta_n$ for maps $\pi_n$ as there. The preimage under $\pi_n$ of a vertex of
-$\Delta_n$ is a nonempty closed face of $\Delta_{n+1}$, so it contains a vertex of $\Delta_{n+1}$ by {prf:ref}`thm-krein-milman`. After successive permutations of the coordinates we
+$\Delta_n$ is a nonempty closed convex face of $\Delta_{n+1}$, so it contains a vertex of $\Delta_{n+1}$ by {prf:ref}`thm-krein-milman`. After successive permutations of the coordinates we
 have $\pi_n(v_i)=v_i$ for $i\leq n$ and $\pi_n(v_{n+1})=(c_0,\dots,c_n)\in\Delta_n$, where the $c_i$ depend on $n$. Let $h_0^n,\dots,h_n^n\in A(F)$ be the
 coordinates of the map $\rho_n\colon F\to\Delta_n$. Then $h_i^n\geq0$, $\sum_ih_i^n=1$ and
 
@@ -811,8 +845,10 @@ $$
 S(H)=\{\varphi\in H^*:\|\varphi\|=\varphi(1)=1\}
 $$
 
-with the weak* topology, a compact convex set. For $t\in K$ let $\varepsilon_t\in S(H)$ be the evaluation $h\mapsto h(t)$. A measure $\mu\in P(K)$
-*represents* $\varphi\in S(H)$ if $\mu(h)=\varphi(h)$ for all $h\in H$. The *Choquet boundary* $\operatorname{Ch}_H(K)$ is the set of the
+with the weak* topology. A measure $\mu\in P(K)$ *represents* $\varphi\in S(H)$ if $\mu(h)=\varphi(h)$ for all $h\in H$. By the
+Hahn–Banach theorem and {prf:ref}`thm-riesz-representation` every $\varphi\in S(H)$ is the restriction to $H$ of some $\mu\in M(K)$ with
+$|\mu|(K)=1=\mu(K)$, so it is represented by an element of $P(K)$. Hence $S(H)$ is the image of $P(K)$ under the restriction map, and it is a compact convex set. For $t\in K$ let
+$\varepsilon_t\in S(H)$ be the evaluation $h\mapsto h(t)$. The *Choquet boundary* $\operatorname{Ch}_H(K)$ is the set of the
 points $t\in K$ such that $\delta_t$ is the only element of $P(K)$ that represents $\varepsilon_t$
 (Definitions 3.1, 3.4 and 4.25 of {cite}`LukesMalyNetukaSpurny2010`).
 :::
@@ -836,10 +872,9 @@ See Theorems 5.3 and 5.5 of {cite}`BishopDeLeeuw1959` and, also for the other pa
 :::
 
 :::{prf:proof}
-(1) The map $\varepsilon\colon t\mapsto\varepsilon_t$ is continuous and injective, so it is a homeomorphism onto a compact set. As in the proof of
-{prf:ref}`lem-affine-dual`, every $\varphi\in S(H)$ is represented by some $\mu\in P(K)$. For $\mu\in P(K)$ let
+(1) The map $\varepsilon\colon t\mapsto\varepsilon_t$ is continuous and injective, so it is a homeomorphism onto a compact set. For $\mu\in P(K)$ let
 $\varepsilon_*\mu$ be its image, a probability measure on $S(H)$ that is carried by $\varepsilon(K)$. The functions $\varphi\mapsto\varphi(h)$, $h\in H$, are in $A(S(H))$ and
-separate the points of $S(H)$. So $\mu$ represents $\varphi$ if and only if $r(\varepsilon_*\mu)=\varphi$. By {prf:ref}`thm-barycentre`(3), $S(H)$ is the closed
+separate the points of $S(H)$. So $\mu$ represents $\varphi$ if and only if $r(\varepsilon_*\mu)=\varphi$. Every $\varphi\in S(H)$ is represented by some $\mu\in P(K)$. By {prf:ref}`thm-barycentre`(3), $S(H)$ is the closed
 convex hull of $\varepsilon(K)$, and $\operatorname{ext}S(H)\subseteq\varepsilon(K)$ by {prf:ref}`thm-milman`.
 
 If $\varepsilon_t$ is extreme and $\mu$ represents it, then $\varepsilon_*\mu$ is the point mass at $\varepsilon_t$ by {prf:ref}`thm-bauer-extreme-points`, so $\mu=\delta_t$.
@@ -850,9 +885,9 @@ $s\mu+(1-s)\nu$ represents $\varepsilon_t$ and is equal to $\delta_t$. So $\mu=\
 $\varepsilon(K)$, so $\lambda=\varepsilon_*\mu$ for some $\mu\in P(K)$, and $\mu$ represents $\varphi$. Let $G\subseteq K$ be a $G_\delta$ set
 disjoint from $\operatorname{Ch}_H(K)$. Then $\varepsilon(K\setminus G)$ is a countable union of closed sets that contains
 $\operatorname{ext}S(H)$, so it carries $\lambda$ by {prf:ref}`thm-choquet-bishop-de-leeuw`(1), and $\mu(G)=0$. For a Baire set $B$ disjoint from
-$\operatorname{Ch}_H(K)$ this gives $\mu(F)=0$ for all closed $G_\delta$ sets $F\subseteq B$, so $\mu(B)=0$. If $K$ is metrizable, then $H$ is separable and $S(H)$ is metrizable, so
+$\operatorname{Ch}_H(K)$ this gives $\mu(F)=0$ for all closed $G_\delta$ sets $F\subseteq B$, so $\mu(B)=0$ by {prf:ref}`lem-regular-measures`(2). If $K$ is metrizable, then $H$ is separable and $S(H)$ is metrizable, so
 $\operatorname{ext}S(H)$ is a $G_\delta$ set by {prf:ref}`prop-extreme-points-gdelta` and carries $\lambda$ by {prf:ref}`thm-choquet-representation`.
 
-(3) The set of the $\varphi\in S(H)$ at which $\varphi\mapsto\varphi(h)$ attains its maximum is a closed face of $S(H)$. By {prf:ref}`thm-krein-milman` it contains
+(3) The set of the $\varphi\in S(H)$ at which $\varphi\mapsto\varphi(h)$ attains its maximum is a closed convex face of $S(H)$. By {prf:ref}`thm-krein-milman` it contains
 an extreme point of $S(H)$, which is $\varepsilon_t$ for some $t\in\operatorname{Ch}_H(K)$ by (1). Then $h(t)\geq\varepsilon_s(h)=h(s)$ for all $s\in K$.
 :::
