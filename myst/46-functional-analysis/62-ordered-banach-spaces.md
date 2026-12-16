@@ -10,9 +10,9 @@ in which every element is the difference of two positive ones that depend on it 
 Lipschitz way.
 Most of the results on Dini's theorem in [](#sec-sequential-dini),
 [](#sec-dini-ell1) and [](#sec-dini-function-spaces) are from a preprint of
-Lupini posted on Zenodo {cite}`LupiniDini2026`, and some of those in
-[](#sec-lipschitz-decompositions) are from another {cite}`LupiniPreduals2026`. Neither
-has been refereed; the results are proved here by their arguments.
+Lupini posted on Zenodo {cite}`LupiniDini2026`, and some of the results on Lipschitz
+decompositions in [](#sec-lipschitz-decompositions) are from another
+{cite}`LupiniPreduals2026`. Neither has been refereed; the results are proved here by their arguments.
 
 :::{prf:definition} Ordered Banach space
 :label: def-ordered-banach-space
