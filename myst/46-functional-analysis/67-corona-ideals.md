@@ -9,17 +9,23 @@ $\mathbb{N}$. Vignati and Yilmaz call an ideal nonmeagre if, for every sequence 
 over some infinite subsequence belongs to it. The Open Colouring Axiom and Martin's axiom for $\aleph_1$ imply
 their noncommutative weak extension principle: every homomorphism between the corona algebras of separable
 C*-algebras without unit is the sum of a part that is Borel and of a part with nonmeagre kernel
-(Definition 2.10 and Theorem 3.1 of {cite}`VignatiYilmaz2026`). The results of this entry need no additional axiom.
+(Definition 2.10 and Theorem 3.1 of {cite}`VignatiYilmaz2026`). The results on nonmeagre ideals below need no
+additional axiom.
 
 The first two subsections treat the blocks and a sufficient condition for an ideal to be nonmeagre, that its
 quotient has no uncountable family of orthogonal positive elements. It applies to the ideal of the elements
 $x$ with $\sigma(\pi(x^*x))=0$, where $\pi\colon M(A)\to M(A)/A$ is the quotient map and $\sigma$ is a tracial
 state of the corona algebra. The next three subsections determine the simple AF algebras whose multiplier
 algebras have proper nonmeagre ideals, in terms of the traces of $A$ and of its scaled dimension group, and
-the last one contains examples. The results on nonmeagre ideals that are not attributed to other authors are
+[](#sec-nonmeagre-examples) contains examples. The results on nonmeagre ideals that are not attributed to other authors are
 from a preprint of Lupini posted on Zenodo {cite}`LupiniNonmeagre2026`, which has not been refereed; they
-answer a question of Vignati and Yilmaz (Question 4.13 of {cite}`VignatiYilmaz2026`). As in [](#sec-ideals),
-the ideals of C*-algebras are closed and two-sided. The set $\mathbb{N}$ is $\{1,2,\dots\}$.
+answer a question of Vignati and Yilmaz (Question 4.13 of {cite}`VignatiYilmaz2026`).
+
+The last two subsections are about the ideals $J$ of the corona algebra $Q$ of $A\otimes\mathcal{K}$ that are defined by the
+tracial states of a simple unital AF algebra $A$ of infinite dimension. Every countable subset of $J$ has a
+projection in $J$ as a unit, so on a countable set every multiplier of $J$ agrees with an element of $J$. The
+algebra $Q$ is contained in $M(J)$, and under the Continuum Hypothesis it is different from $M(J)$. As in
+[](#sec-ideals), the ideals of C*-algebras are closed and two-sided. The set $\mathbb{N}$ is $\{1,2,\dots\}$.
 
 (sec-strict-blocks)=
 ## Blocks of approximate units
@@ -653,3 +659,484 @@ By {prf:ref}`thm-nonmeagre-not-analytic`, the closed unit balls of the ideals in
 {prf:ref}`thm-trace-null-ideals` and {prf:ref}`thm-nonmeagre-maximal` are neither analytic nor coanalytic in the
 strict topology. That the maximal ideals of Goodearl's algebra have the form $\mathcal{I}_\sigma$ is contained
 in his description of such ideals by extremal traces (Theorem 16.4(d) of {cite}`Goodearl1996`).
+
+(sec-trace-ideals)=
+## Countable sets in trace ideals
+
+The results of this subsection and of the next one that are not attributed to other authors are from a second
+preprint of Lupini posted on Zenodo {cite}`LupiniLocalUnits2026`, which has not been refereed. They concern the
+ideals of the corona algebra of $A\otimes\mathcal{K}$ that are defined by the tracial states of a simple AF
+algebra $A$. Every countable subset of such an ideal has a projection of the ideal as a unit. The proof
+approximates self-adjoint multipliers by diagonal ones.
+
+:::{prf:theorem} Higson–Rørdam, Lin
+:label: thm-diagonal-multipliers
+
+Let $D$ be a separable AF algebra, $h\in M(D)$ self-adjoint and $\varepsilon>0$. There are mutually orthogonal
+projections $p_1,p_2,\dots$ in $D$ with $\sum_jp_j=1$ in the strict topology, a bounded sequence
+$(\lambda_j)$ of real numbers and $d\in D$ with $\|d\|<\varepsilon$ such that
+
+$$
+h=\sum_{j=1}^{\infty}\lambda_jp_j+d,
+$$
+
+where the sum converges in the strict topology. Lin proved that $M(D)$ has real rank zero
+(Corollary 3.7 of {cite}`Lin1991Weyl`), and for separable C*-algebras $D$ of real rank zero this property is equivalent to the
+existence of the decompositions (Lemma 1.3 of {cite}`HigsonRordam1991`).
+:::
+
+For $D=\mathcal{K}(\ell^2)$ this is the theorem of Weyl and von Neumann on self-adjoint operators. Higson and
+Rørdam attribute their lemma to Zhang, who proved the equivalence for $\sigma$-unital C*-algebras of real
+rank zero (Theorem 3.1 and Corollary 3.2 of {cite}`Zhang1991`). For a bounded sequence $(\mu_j)$ of real numbers the
+sum $\sum_j\mu_jp_j$ converges in the strict topology, and it belongs to $D$ if $\mu_j\to0$.
+
+:::{prf:definition} Trace ideals
+:label: def-trace-ideal
+
+Let $A$ be a simple unital AF algebra of infinite dimension, $\tau$ a tracial state of $A$,
+$D=A\otimes\mathcal{K}$ and $Q=M(D)/D$. Let $(e_{ij})_{i,j\geq1}$ be the matrix units of
+$\mathcal{K}=\mathcal{K}(\ell^2)$. For $x\in M(D)$ let $x_{ij}$ be the element of $A$ with
+$(1\otimes e_{ii})x(1\otimes e_{jj})=x_{ij}\otimes e_{ij}$, and for $x\geq0$ let
+
+$$
+\bar\tau(x)=\sum_{i=1}^{\infty}\tau(x_{ii})\in[0,\infty].
+$$
+
+The *trace ideal* of $\tau$ is the norm closure $I_\tau$ of the set
+$\{x\in M(D) : \bar\tau(x^*x)<\infty\}$, and $J_\tau=I_\tau/D$ is its image in the corona algebra $Q$.
+:::
+
+:::{prf:lemma} Lin
+:label: lem-trace-ideal
+
+In the situation of {prf:ref}`def-trace-ideal`:
+
+1. $\bar\tau(x^*x)=\bar\tau(xx^*)$ for all $x\in M(D)$, and if a sum $p=\sum_jp_j$ of mutually orthogonal
+   projections of $M(D)$ converges in the strict topology, then $\bar\tau(p)=\sum_j\bar\tau(p_j)$.
+2. $I_\tau$ is an ideal of $M(D)$ that contains $D$ and is different from $D$ and from $M(D)$.
+3. $J_\tau$ is an essential ideal of $Q$.
+
+See Lemmas 1 and 2 of {cite}`Lin1988`.
+:::
+
+:::{prf:proof}
+(1) Since $\sum_i1\otimes e_{ii}=1$ in the strict topology and $1\otimes e_{jj}\in D$, the sums
+$(x^*x)_{jj}=\sum_ix_{ij}^*x_{ij}$ and $(xx^*)_{ii}=\sum_jx_{ij}x_{ij}^*$ converge in norm. So both
+$\bar\tau(x^*x)$ and $\bar\tau(xx^*)$ are equal to $\sum_{i,j}\tau(x_{ij}^*x_{ij})$. In the same way,
+$p_{ii}=\sum_j(p_j)_{ii}$ converges in norm, and the second statement follows.
+
+(2) Let $N=\{x : \bar\tau(x^*x)<\infty\}$. For $x,y\in N$ and $b\in M(D)$ we have
+$(x+y)^*(x+y)\leq2x^*x+2y^*y$ and $(bx)^*bx\leq\|b\|^2x^*x$, so $x+y$ and $bx$ are in $N$. By (1), $x^*\in N$,
+and $xb=(b^*x^*)^*\in N$. So the closure $I_\tau$ of $N$ is an ideal. It contains $D$, since the finite sums
+$\sum a_{ij}\otimes e_{ij}$ are in $N$. If $\|1-z\|<1/2$ for some $z\in M(D)$, then $z^*z\geq\frac14$ and
+$\bar\tau(z^*z)\geq\frac14\bar\tau(1)=\infty$, so $1\notin I_\tau$.
+
+If $e$ is a nonzero projection of $A$, then $eAe\neq\mathbb{C}e$. For otherwise
+$1=\sum_{k=1}^mx_k^*ex_k$ with $x_k\in A$ ({prf:ref}`prop-simple-algebras`), so $A$ is the span of the
+$m^2$ elements $x_j^*ex_k$, and its dimension is finite. As $eAe$ has real rank zero
+({prf:ref}`thm-real-rank-zero`), it contains a projection $f$ different from $0$ and $e$, and one of $f$ and
+$e-f$ has trace at most $\tau(e)/2$. Hence there are nonzero projections $q_1,q_2,\dots$ in $A$ with
+$\tau(q_n)\leq2^{-n}$. The sum $q=\sum_nq_n\otimes e_{nn}$ converges in the strict topology to a projection of
+$M(D)$ with $\bar\tau(q)\leq1$. It is not in $D$, because $\|(1\otimes e_{nn})q\|=1$ for all $n$, while
+$\|(1\otimes e_{nn})y\|\to0$ for $y\in D$.
+
+(3) The algebra $D$ is simple, AF and without unit, and it is not isomorphic to the algebra of compact operators on a
+Hilbert space, since it contains $A\otimes e_{11}$, a corner of infinite dimension. By Lemma 2 of {cite}`Lin1988`,
+among the ideals of $M(D)$ that contain $D$ and are different from $D$ there is a smallest one, say $I_0$. If
+$L$ is a nonzero ideal of $Q$, then $L$ and $J_\tau$ both contain $I_0/D\neq0$.
+:::
+
+:::{prf:lemma}
+:label: lem-trace-ideal-projections
+
+Every projection $r\in I_\tau$ has $\bar\tau(r)<\infty$ (Lemma 2.1 of {cite}`LupiniLocalUnits2026`).
+:::
+
+:::{prf:proof}
+Let $z\in M(D)$ with $\bar\tau(z^*z)<\infty$ and $\|r-z\|<1/2$. Then $\|r-zr\|<1/2$, so $rz^*zr\geq\frac14r$.
+By {prf:ref}`lem-trace-ideal`(1),
+
+$$
+\tfrac14\bar\tau(r)\leq\bar\tau(rz^*zr)=\bar\tau(zrz^*)\leq\bar\tau(zz^*)=\bar\tau(z^*z)<\infty.
+$$
+:::
+
+:::{prf:definition} Projection units
+:label: def-projection-units
+
+A projection $e$ of a C*-algebra $J$ is a *projection unit* for a subset $X$ of $J$ if $ex=xe=x$ for all
+$x\in X$. The algebra $J$ *has projection units for countable sets* if every countable subset of $J$ has a
+projection unit in $J$.
+:::
+
+:::{prf:theorem} Lupini
+:label: thm-trace-ideal-units
+
+In the situation of {prf:ref}`def-trace-ideal` let $X$ be a countable subset of $J_\tau$ and $\delta>0$.
+Then $I_\tau$ contains a projection $p$ with $\bar\tau(p)\leq\delta$ whose image in $J_\tau$ is a projection
+unit for $X$. In particular $J_\tau$ has projection units for countable sets
+(Theorem 1.1(2) and Proposition 2.2 of {cite}`LupiniLocalUnits2026`).
+:::
+
+:::{prf:proof}
+Let $\pi\colon M(D)\to Q$ be the quotient map, and let $a_1,a_2,\dots$ be elements of $I_\tau$ whose images are
+the elements of $X$, possibly with repetitions; if $X$ is empty, take $p=0$. Put
+
+$$
+h=\sum_{n=1}^{\infty}2^{-n}\,\frac{a_n^*a_n+a_na_n^*}{1+\|a_n\|^2}.
+$$
+
+The series converges in norm, so $h\in I_\tau$, and $a_n^*a_n$ and $a_na_n^*$ are at most a multiple of $h$. Let
+$h=\sum_j\lambda_jp_j+d$ as in {prf:ref}`thm-diagonal-multipliers`. The image of $\sum_j\lambda_jp_j$ in $Q$
+is $\pi(h)\geq0$, so its negative part is in $D$, and we may replace $\lambda_j$ by $\max(\lambda_j,0)$ and
+change $d$. Then $a=\sum_j\lambda_jp_j\geq0$ is in $I_\tau$.
+
+For $k\geq1$ the projection $E_k=\sum_{\lambda_j\geq1/k}p_j$ satisfies $E_k\leq ka$, so it is in $I_\tau$, and
+$\sum_{\lambda_j\geq1/k}\bar\tau(p_j)=\bar\tau(E_k)$ is finite by {prf:ref}`lem-trace-ideal`
+and {prf:ref}`lem-trace-ideal-projections`. Choose integers $1\leq N_1<N_2<\cdots$ such that the sum of $\bar\tau(p_j)$ over the $j\geq N_k$
+with $\lambda_j\geq1/k$ is less than $2^{-k}\delta$, and let $p=\sum_{j\in S}p_j$, where $S$ is the set of the
+$j$ for which there is $k$ with $N_k\leq j<N_{k+1}$ and $\lambda_j\geq1/k$. Then
+$\bar\tau(p)\leq\sum_k2^{-k}\delta=\delta$, and $p\in I_\tau$.
+
+If $j\notin S$ and $N_k\leq j<N_{k+1}$, then $\lambda_j<1/k$. So the $\lambda_j$ with $j\notin S$ form a finite set or a
+sequence with limit $0$, and $(1-p)a=a(1-p)=\sum_{j\notin S}\lambda_jp_j$ is in $D$. Hence $(1-p)h$ and
+$h(1-p)$ are in $D$, and the image $e=\pi(p)$ satisfies $(1-e)\pi(h)(1-e)=0$. Therefore
+$(1-e)\pi(a_n)\pi(a_n)^*(1-e)=0$ and $(1-e)\pi(a_n)^*\pi(a_n)(1-e)=0$, that is, $(1-e)\pi(a_n)=0=\pi(a_n)(1-e)$
+for all $n$.
+:::
+
+If $X$ contains a nonzero element, the projection $p$ is not in $D$. The threshold $1/k$ has to vary: a
+projection $E_k$ with a fixed $k$ has finite trace, but its image is in general not a unit for $X$.
+
+:::{prf:proposition}
+:label: prop-local-multipliers
+
+Let $J$ be a C*-algebra that has projection units for countable sets, $m\in M(J)$ and $X\subseteq J$ a countable
+set. There is $y\in J$ with $\|y\|\leq\|m\|$ such that $yx=mx$ and $xy=xm$ for all $x\in X$. If $m\geq0$, one can
+take $y\geq0$ (Theorem 1.1(3) and Proposition 3.1 of {cite}`LupiniLocalUnits2026`).
+:::
+
+:::{prf:proof}
+Let $e\in J$ be a projection unit for the countable set $X\cup mX\cup Xm$, and let $y=eme$. For $x\in X$ we have
+$yx=emx=mx$ and $xy=xme=xm$.
+:::
+
+:::{prf:proposition}
+:label: prop-strict-sequences-units
+
+Let $J$ be a C*-algebra that has projection units for countable sets.
+
+1. Every sequence in $M(J)$ that is Cauchy in the strict topology is a Cauchy sequence in norm. So a
+   sequence in $M(J)$ converges in the strict topology if and only if it converges in norm.
+2. If $J$ has no unit, then $J$ is not $\sigma$-unital. The limits in the strict topology of the sequences in
+   $J$ are in $J$, although $J$ is dense in $M(J)$ in this topology
+
+Proposition 3.2 and Corollary 3.3 of {cite}`LupiniLocalUnits2026`.
+:::
+
+:::{prf:proof}
+(1) Suppose that $(m_n)$ is not a Cauchy sequence in norm. Then there are $\varepsilon>0$, sequences
+$r_k,s_k\to\infty$ and elements $x_k$ of $J$ of norm at most $1$ with $\|(m_{r_k}-m_{s_k})x_k\|>\varepsilon$ for
+all $k$. Let $e\in J$ be a projection unit for the set of all $x_k$. Then
+$\|(m_{r_k}-m_{s_k})e\|\geq\|(m_{r_k}-m_{s_k})ex_k\|>\varepsilon$ for all $k$, so $(m_n)$ is not Cauchy in the strict
+topology. Since $M(J)$ is complete in norm, the second statement follows.
+
+(2) A projection unit for the elements of a countable approximate unit is a unit of $J$. The second statement
+follows from (1), as $J$ is norm closed in $M(J)$.
+:::
+
+In particular the ideals $J_\tau$ are not $\sigma$-unital. This is a special case of a theorem of Zhang: if $A$ is a
+simple $\sigma$-unital C*-algebra of real rank zero, then no proper nonzero ideal of $M(A)/A$ is
+$\sigma$-unital (Theorem 6.5 of {cite}`Zhang1990`). An infinite sum of nonzero orthogonal projections of $J_\tau$
+does not converge in the strict topology of $M(J_\tau)$, since its partial sums are at distance $1$ from each
+other.
+
+(sec-corona-ideal-multipliers)=
+## Multipliers of ideals of corona algebras
+
+If $J$ is an essential ideal of a unital C*-algebra $B$, then $B$ is a subalgebra of $M(J)$
+({prf:ref}`prop-essential-embedding`). This subsection proves that, under the Continuum Hypothesis, the corona
+algebra $Q$ is different from $M(J_\tau)$ for the trace ideals of the preceding subsection. A multiplier
+outside $Q$ is built by recursion along a chain of projections of length $\omega_1$, the first uncountable
+ordinal. The following property of $Q$ is used at the limit steps.
+
+:::{prf:definition} Countable Riesz separation property
+:label: def-countable-riesz
+
+A C*-algebra $B$ has the *countable Riesz separation property* if for all sequences $(a_n)$ and $(b_n)$ of
+self-adjoint elements of $B$ with $a_n\leq a_{n+1}\leq b_{n+1}\leq b_n$ for all $n$ there is a self-adjoint
+$t\in B$ with $a_n\leq t\leq b_n$ for all $n$ (Section 3 of {cite}`OlsenPedersen1989`).
+:::
+
+:::{prf:theorem} Olsen–Pedersen
+:label: thm-corona-riesz
+
+The corona algebra $M(A)/A$ of a $\sigma$-unital C*-algebra $A$ has the countable Riesz separation property
+(Theorem 3.1 of {cite}`OlsenPedersen1989`), Theorem 6.1 of {cite}`Pedersen1990`.
+:::
+
+:::{prf:proof}
+Let $\pi\colon M(A)\to M(A)/A$ be the quotient map. If $c\leq c'$ are self-adjoint in $M(A)$ and
+$\pi(c)\leq z\leq\pi(c')$, then there is $b\in M(A)$ with $c\leq b\leq c'$ and $\pi(b)=z$: by
+Proposition 1.5.10 of {cite}`Pedersen2018` there is $y\in M(A)$ with $y^*y\leq c'-c$ and $\pi(y)=(z-\pi(c))^{1/2}$, and one takes
+$b=c+y^*y$.
+
+Let $(x_n)$ and $(y_n)$ be sequences in $M(A)/A$ as in {prf:ref}`def-countable-riesz`, and let $h$ be a
+strictly positive element of $A$ ({prf:ref}`prop-sigma-unital`). We construct self-adjoint lifts $a_n$ of $x_n$
+and $b_n$ of $y_n$ in $M(A)$ with
+
+$$
+a_n\leq a_{n+1}\leq b_{n+1}\leq b_n\qquad\text{and}\qquad\|h(b_n-a_n)h\|\leq1/n.
+$$
+
+Given $a_n$ and $b_n$, there is a lift $b_{n+1}$ of $y_{n+1}$ with $a_n\leq b_{n+1}\leq b_n$ and a lift $c$ of
+$x_{n+1}$ with $a_n\leq c\leq b_{n+1}$; for the first step let $b_1$ be any self-adjoint lift of $y_1$ and $c\leq b_1$ a
+lift of $x_1$. Let $(u_\lambda)$ be an approximate unit of $A$. The elements
+$c_\lambda=c+(b_{n+1}-c)^{1/2}u_\lambda(b_{n+1}-c)^{1/2}$ are lifts of $x_{n+1}$ with $c\leq c_\lambda\leq b_{n+1}$, and
+
+$$
+h(b_{n+1}-c_\lambda)h=h(b_{n+1}-c)^{1/2}(1-u_\lambda)(b_{n+1}-c)^{1/2}h\to0,
+$$
+
+because $(b_{n+1}-c)^{1/2}h\in A$. So $a_{n+1}=c_\lambda$ has the required properties for a suitable $\lambda$.
+
+For $m\geq n$ we have $0\leq a_m-a_n\leq b_n-a_n$, so
+$\|(a_m-a_n)h\|^2\leq\|a_m-a_n\|\,\|h(a_m-a_n)h\|\leq\|b_1-a_1\|/n$. Since $(a_n)$ is bounded and $hA$ is dense in $A$,
+it converges in the strict topology to some $a\in M(A)$, and $a_n\leq a\leq b_n$ for all $n$. Hence
+$x_n\leq\pi(a)\leq y_n$.
+:::
+
+Eagle and Vignati call the version of this property in which $t$ can be chosen to commute with given elements
+AA-CRISP, and derive it from the countable degree-$1$ saturation of corona algebras
+(Definition 2.7 and Theorem 2.8 of {cite}`EagleVignati2015`). Commutation plays no role below.
+
+:::{prf:lemma}
+:label: lem-projection-chain
+
+Let $J$ be a C*-algebra without unit that has projection units for countable sets and contains a dense set of
+at most $\aleph_1$ elements. There are projections $e_\alpha$ in $J$, for $\alpha<\omega_1$, such that
+$e_\alpha\leq e_\beta$ and $e_\alpha\neq e_\beta$ for $\alpha<\beta$, and
+
+$$
+J=\bigcup_{\alpha<\omega_1}e_\alpha Je_\alpha
+$$
+
+Lemma 4.1 of {cite}`LupiniLocalUnits2026`.
+:::
+
+:::{prf:proof}
+Let $\{x_\alpha : \alpha<\omega_1\}$ be dense in $J$. Let $e_0$ be a projection unit for $x_0$. Given $e_\alpha$,
+there is $y\in J$ with $e_\alpha y\neq y$ or $ye_\alpha\neq y$, since $J$ has no unit; let $e_{\alpha+1}$ be a
+projection unit for $\{e_\alpha,y,x_{\alpha+1}\}$. For a limit ordinal $\lambda<\omega_1$ let $e_\lambda$ be a
+projection unit for the countable set that consists of $x_\lambda$ and of the $e_\alpha$ with $\alpha<\lambda$. Every $x\in J$ is the limit
+of a sequence $(x_{\alpha_n})$, and there is $\alpha<\omega_1$ with $\alpha_n\leq\alpha$ for all $n$. Then $e_\alpha$ is a
+projection unit for all $x_{\alpha_n}$, and so for $x$.
+:::
+
+:::{prf:lemma}
+:label: lem-countable-filling
+
+Let $B$ be a unital C*-algebra with the countable Riesz separation property, $J$ an ideal of $B$,
+$\lambda<\omega_1$ a limit ordinal, and $e_\alpha$, for $\alpha\leq\lambda$, projections in $J$ with
+$e_\alpha\leq e_\beta$ for $\alpha<\beta$. For $\alpha<\lambda$ let $t_\alpha\in e_\alpha Je_\alpha$ with
+$0\leq t_\alpha\leq1$, and suppose that $t_\beta e_\alpha=e_\alpha t_\beta=t_\alpha$ for
+$\alpha<\beta<\lambda$. Then there is $t_\lambda\in e_\lambda Je_\lambda$ with $0\leq t_\lambda\leq1$ and
+$t_\lambda e_\alpha=e_\alpha t_\lambda=t_\alpha$ for all $\alpha<\lambda$
+(Lemma 4.2 of {cite}`LupiniLocalUnits2026`).
+:::
+
+:::{prf:proof}
+For $\alpha<\beta<\lambda$ the hypotheses give $t_\beta-t_\alpha=(e_\beta-e_\alpha)t_\beta(e_\beta-e_\alpha)$, so
+$0\leq t_\beta-t_\alpha\leq e_\beta-e_\alpha$. Let $\alpha_1<\alpha_2<\cdots$ be ordinals with supremum $\lambda$, and let
+
+$$
+a_n=t_{\alpha_n},\qquad b_n=e_\lambda-e_{\alpha_n}+t_{\alpha_n}.
+$$
+
+Then $0\leq a_n\leq a_{n+1}\leq b_{n+1}\leq b_n\leq e_\lambda$. Let $t$ be self-adjoint in $B$ with
+$a_n\leq t\leq b_n$ for all $n$. Since $0\leq t\leq e_\lambda$, $t\in e_\lambda Be_\lambda=e_\lambda Je_\lambda$. The element
+$t-t_{\alpha_n}$ is positive, and
+
+$$
+e_{\alpha_n}(t-t_{\alpha_n})e_{\alpha_n}\leq e_{\alpha_n}(b_n-a_n)e_{\alpha_n}
+=e_{\alpha_n}(e_\lambda-e_{\alpha_n})e_{\alpha_n}=0,
+$$
+
+so $(t-t_{\alpha_n})e_{\alpha_n}=0$ and $te_{\alpha_n}=e_{\alpha_n}t=t_{\alpha_n}$. For $\alpha<\lambda$ choose
+$n$ with $\alpha<\alpha_n$; multiplication with $e_\alpha$ gives $te_\alpha=e_\alpha t=t_\alpha$. So $t_\lambda=t$ has the
+required properties.
+:::
+
+:::{prf:theorem} Lupini
+:label: thm-multipliers-outside
+
+Let $B$ be a unital C*-algebra that has the countable Riesz separation property and contains a dense set of at
+most $\aleph_1$ elements. Let $J$ be a proper essential ideal of $B$ that has projection units for countable
+sets, and regard $B$ as a subalgebra of $M(J)$.
+
+1. There is $m\in M(J)$ with $0\leq m\leq1$ whose distance from $B$ is $1/2$.
+2. There are $2^{\aleph_1}$ elements $m$ of $M(J)$ with $0\leq m\leq1$ at distance $1$ from each other.
+3. $M(J)$ and all its dense subsets have cardinality $2^{\aleph_1}$
+
+Theorem 4.3 of {cite}`LupiniLocalUnits2026`.
+:::
+
+:::{prf:proof}
+A unit $f$ of the ideal $J$ would be a projection in the centre of $B$ with $(1-f)J=0$, so $f=1$ because $J$ is
+essential, and $J$ would not be proper. So $J$ has no unit. Like every subset of $B$, it contains a dense set of at most $\aleph_1$ elements. Let
+$(e_\alpha)_{\alpha<\omega_1}$ be as in {prf:ref}`lem-projection-chain`, and let $d_\alpha=e_{\alpha+1}-e_\alpha$.
+
+Let $f\colon\omega_1\to\{0,1\}$ be a function. We define $t_\alpha\in e_\alpha Je_\alpha$ with
+$0\leq t_\alpha\leq1$ and
+
+$$
+t_\beta e_\alpha=e_\alpha t_\beta=t_\alpha\qquad(\alpha<\beta<\omega_1)
+$$
+
+by recursion, so that $t_\alpha$ depends only on the restriction of $f$ to $\alpha$. Let $t_0=0$ and
+$t_{\alpha+1}=t_\alpha+f(\alpha)d_\alpha$; for a limit ordinal $\lambda$ let $t_\lambda$ be an element as in
+{prf:ref}`lem-countable-filling`, the same for all $f$ with the same restriction to $\lambda$. For
+$x\in e_\alpha Je_\alpha$ let $L(x)=t_\alpha x$ and $R(x)=xt_\alpha$. This does not depend on $\alpha$, since
+$t_\beta x=t_\beta e_\alpha x=t_\alpha x$ for $\beta>\alpha$, and similarly for $R$. So $L$ and $R$ are defined
+on $J$. Any two elements of $J$ are in a common algebra $e_\alpha Je_\alpha$. Therefore $L$ and $R$ are linear, and
+$L(xy)=L(x)y$, $R(xy)=xR(y)$ and $R(x)y=xL(y)$ for all $x,y\in J$. By
+{prf:ref}`prop-double-centralizers` there is $m_f\in M(J)$ with $m_fx=L(x)$ and $xm_f=R(x)$ for $x\in J$. As
+$\|L(x)\|\leq\|x\|$ and $x^*L(x)\geq0$, we have $0\leq m_f\leq1$. Moreover $e_\alpha m_f=m_fe_\alpha=t_\alpha$ for
+all $\alpha$, and so
+
+$$
+d_\alpha m_fd_\alpha=d_\alpha t_{\alpha+1}d_\alpha=f(\alpha)d_\alpha\qquad(\alpha<\omega_1).
+$$
+
+(1) Let $\{b_\alpha : \alpha<\omega_1\}$ be dense in $B$. Since $\|d_\alpha\|=1$, there is
+$f(\alpha)\in\{0,1\}$ with $\|f(\alpha)d_\alpha-d_\alpha b_\alpha d_\alpha\|\geq1/2$. For this function $f$,
+$\|m_f-b_\alpha\|\geq\|d_\alpha(m_f-b_\alpha)d_\alpha\|\geq1/2$ for all $\alpha$, so the distance of $m_f$ from
+$B$ is at least $1/2$. It is at most $\|m_f-\frac12\|\leq1/2$.
+
+(2) If $f\neq g$ and $f(\alpha)\neq g(\alpha)$, then
+$\|m_f-m_g\|\geq\|d_\alpha(m_f-m_g)d_\alpha\|=\|d_\alpha\|=1$, and $\|m_f-m_g\|\leq1$ because $m_f$ and $m_g$ are
+positive and of norm at most $1$.
+
+(3) By (2), a dense subset of $M(J)$ has at least $2^{\aleph_1}$ elements. Let $E$ be a dense subset of $J$ with
+at most $\aleph_1$ elements. Every element of $J$ is the limit of a sequence in $E$, so
+$|J|\leq\aleph_1^{\aleph_0}\leq2^{\aleph_0}$. A multiplier $m$ is determined by the map $x\mapsto mx$ from $E$ to
+$J$. Hence $|M(J)|\leq(2^{\aleph_0})^{\aleph_1}=2^{\aleph_1}$.
+:::
+
+In this proof the net $(t_\alpha)_{\alpha<\omega_1}$ converges to $m_f$ in the strict topology, and $t_\alpha x$ and
+$xt_\alpha$ are eventually constant for every $x\in J$. By {prf:ref}`prop-strict-sequences-units`, no
+sequence in $J$ converges to an element of $M(J)\setminus J$.
+
+:::{prf:remark}
+:label: rem-riesz-density
+
+The hypotheses of {prf:ref}`thm-multipliers-outside` imply the Continuum Hypothesis
+$2^{\aleph_0}=\aleph_1$ (Remark 4.4 of {cite}`LupiniLocalUnits2026`). Indeed, $J$ contains projections $e_1<e_2<\cdots$, constructed as in
+{prf:ref}`lem-projection-chain`, and the projections $d_n=e_{n+1}-e_n$ are nonzero and mutually orthogonal. For
+$S\subseteq\mathbb{N}$ there is $r_S\in B$ with
+
+$$
+\sum_{k\leq n,\,k\in S}d_k\leq r_S\leq1-\sum_{k\leq n,\,k\notin S}d_k\qquad(n\geq1).
+$$
+
+Then $d_kr_Sd_k$ is $d_k$ for $k\in S$ and $0$ for $k\notin S$, so $\|r_S-r_T\|\geq1$ for $S\neq T$. Hence every dense
+subset of $B$ has at least $2^{\aleph_0}$ elements.
+:::
+
+:::{prf:theorem} Lupini
+:label: thm-corona-ideal-multipliers
+
+Let $A$, $\tau$, $D=A\otimes\mathcal{K}$, $Q=M(D)/D$ and $J_\tau$ be as in {prf:ref}`def-trace-ideal`, and
+assume the Continuum Hypothesis. There is $m\in M(J_\tau)$ with $0\leq m\leq1$ whose distance from the
+subalgebra $Q$ is $1/2$. In particular $Q\neq M(J_\tau)$. Moreover $M(J_\tau)$ and all its dense subsets have
+cardinality $2^{2^{\aleph_0}}$ (Theorem 1.1(1) of {cite}`LupiniLocalUnits2026`).
+:::
+
+:::{prf:proof}
+By {prf:ref}`lem-trace-ideal`, $J_\tau$ is a proper essential ideal of $Q$. The separable algebra $D$ is
+$\sigma$-unital, so $Q$ has the countable Riesz separation property by {prf:ref}`thm-corona-riesz`, and $J_\tau$
+has projection units for countable sets by {prf:ref}`thm-trace-ideal-units`. Every element of $M(D)$ is the
+limit of a sequence in $D$ in the strict topology, so $|Q|\leq|M(D)|\leq2^{\aleph_0}=\aleph_1$. Thus
+{prf:ref}`thm-multipliers-outside` applies.
+:::
+
+The distance $1/2$ is the largest possible one for $0\leq m\leq1$, since $\frac12\in Q$. By
+{prf:ref}`prop-local-multipliers` and {prf:ref}`thm-trace-ideal-units`, every multiplier of $J_\tau$ agrees on a given countable
+subset of $J_\tau$ with an element of $J_\tau$, so no countable subset distinguishes $M(J_\tau)$ from $Q$. Lupini asks
+whether $Q\neq M(J_\tau)$ can be proved without the Continuum Hypothesis
+(Section 6 of {cite}`LupiniLocalUnits2026`). The hypothesis is used twice in the recursion: a chain of length
+$\omega_1$ exhausts the ideal, and all its limit steps are countable.
+
+:::{prf:lemma}
+:label: lem-multipliers-of-ideals
+
+Let $D$ be a C*-algebra and $I$ an ideal of $M(D)$ that contains $D$. The restriction of multipliers from $I$ to $D$ is an
+isomorphism of $M(I)$ onto $M(D)$ (Lemma 5.1 of {cite}`LupiniLocalUnits2026`).
+:::
+
+:::{prf:proof}
+Let $m\in M(I)$. If $d\in D$ and $(u_\lambda)$ is an approximate unit of $D$, then $md=\lim_\lambda(mu_\lambda)d$ is in
+$D$, since $mu_\lambda\in I\subseteq M(D)$; similarly $dm\in D$. So $m$ defines a multiplier of $D$. If this is zero,
+then $(mx)d=m(xd)=0$ for all $x\in I$ and $d\in D$, so $mx=0$ for all $x\in I$, and $m=0$. Finally, every element of $M(D)$
+defines a multiplier of $I$, because $I$ is an ideal of $M(D)$.
+:::
+
+:::{prf:remark} Quotients and multipliers
+:label: rem-quotients-multipliers
+
+By {prf:ref}`lem-multipliers-of-ideals` the quotient map $I_\tau\to J_\tau$ induces a homomorphism
+$M(I_\tau)=M(D)\to M(J_\tau)$ with image $Q$. So {prf:ref}`thm-corona-ideal-multipliers` says that this
+homomorphism is not onto, although the kernel $D$ of the quotient map is separable.
+
+1. A surjective homomorphism $A\to B$ of separable C*-algebras induces a surjective homomorphism $M(A)\to M(B)$
+   (Theorem 4.2 of {cite}`AkemannPedersenTomiyama1973`). Pedersen proved this for $\sigma$-unital C*-algebras
+   (Theorem 4.3 of {cite}`Pedersen1990`).
+2. A C*-algebra $B$ is an SAW*-algebra if for all orthogonal positive elements $x$ and $y$ of $B$ there is
+   $r\in B$ with $0\leq r\leq1$, $xr=x$ and $ry=0$. The countable Riesz separation property implies this
+   condition, so corona algebras of $\sigma$-unital C*-algebras satisfy it (3.2 of {cite}`OlsenPedersen1989`). If $L$
+   is a $\sigma$-unital ideal of a unital SAW*-algebra $B$, then $M(L)\cong B/L^{\perp}$, where
+   $L^\perp=\{b\in B : bL=Lb=0\}$ (Theorem 7.2 of {cite}`Pedersen1990`). The ideals $J_\tau$ are not $\sigma$-unital.
+3. Let $D=C(X)\otimes\mathcal{K}(\ell^2)$, where $X=\beta\mathbb{N}\setminus\mathbb{N}$, and let $D_s\subseteq M(D)$ be the
+   algebra of the bounded functions $X\to\mathcal{K}(\ell^2)$ that are continuous for the strong* topology. Under the Continuum
+   Hypothesis $M(D)/D$ is different from $M(D_s/D)$ (Example 5.4 and Theorem 5.5 of {cite}`ArchboldSomerset2017`). The
+   multiplier of Archbold and Somerset is in the centre of $M(D_s/D)$. If $\tau$ is the only tracial state of
+   $A$, then $J_\tau$ is simple (Theorem 2 of {cite}`Lin1988`), so the centre of $M(J_\tau)$ is $\mathbb{C}$ by the
+   Dauns–Hofmann theorem, and no multiplier outside $Q$ is central.
+4. The multipliers of all hereditary C*-subalgebras of a C*-algebra $C$ extend to multipliers of $C$ with the
+   same norm if and only if $M(C)$ is an AW*-algebra (Theorem 1.1 of {cite}`Lin1993`).
+:::
+
+:::{prf:proposition}
+:label: prop-moved-corona
+
+Let $J$ be a C*-algebra and $Q$ a C*-subalgebra of $M(J)$ that contains the unit of $M(J)$ and isometries $s_1$ and $s_2$ with
+$s_1s_1^*+s_2s_2^*=1$. Suppose that $m\in M(J)$ satisfies $0\leq m\leq1$ and has distance $1/2$ from $Q$. Let
+
+$$
+h=s_1ms_2^*+s_2ms_1^*,\qquad u_t=e^{ith}\quad(t\in\mathbb{R}),\qquad p=s_1s_1^*.
+$$
+
+Then the distance of $u_tpu_t^*$ from $Q$ is at least $|t|/2-2|t|^3/3$. In particular, under the Continuum
+Hypothesis and for $J_\tau$ and $Q$ as in {prf:ref}`def-trace-ideal`, there is a unitary $u\in M(J_\tau)$
+with $uQu^*\neq Q$ (Proposition 6.1 of {cite}`LupiniLocalUnits2026`).
+:::
+
+:::{prf:proof}
+The map $x\mapsto(s_i^*xs_j)_{i,j}$ is an isomorphism of $M(J)$ onto $M_2(M(J))$, for which
+
+$$
+h\mapsto\begin{pmatrix}0&m\\m&0\end{pmatrix},\qquad
+u_t\mapsto\begin{pmatrix}\cos(tm)&i\sin(tm)\\i\sin(tm)&\cos(tm)\end{pmatrix},\qquad
+p\mapsto\begin{pmatrix}1&0\\0&0\end{pmatrix}.
+$$
+
+Hence $s_2^*u_tpu_t^*s_1=i\sin(tm)\cos(tm)=\frac i2\sin(2tm)$. By the inequality $|\sin r-r|\leq|r|^3/6$, this
+element is at distance at most $2|t|^3/3$ from $itm$, whose distance from $Q$ is $|t|/2$. Since
+$x\mapsto s_2^*xs_1$ does not increase norms and maps $Q$ into $Q$, the estimate follows. For $t=1/2$ the bound is
+$1/6$. The corona algebra $Q$ of $A\otimes\mathcal{K}$ contains the images of $1\otimes v$ and $1\otimes w$ for
+isometries $v$ and $w$ in $B(\ell^2)$ with $vv^*+ww^*=1$, so the last statement follows from
+{prf:ref}`thm-corona-ideal-multipliers`.
+:::
+
+So $x\mapsto uxu^*$ is an automorphism of $J_\tau$ whose extension to $M(J_\tau)$ does not map the corona algebra $Q$
+onto itself. The position of $Q$ in $M(J_\tau)$ is therefore not determined by the C*-algebra $J_\tau$.

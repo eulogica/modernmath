@@ -208,7 +208,7 @@ stem	primary	secondary	note
 46-functional-analysis/45-cuntz-algebras	46L05	46L35	
 46-functional-analysis/46-primitive-ideal-space	46L05	46L45 54D10	
 46-functional-analysis/47-dense-ideals-prime-simple	46L05	46L45	
-46-functional-analysis/67-corona-ideals	46L05	03E15 46L30 46L80	after prime and simple C*-algebras, which it uses
+46-functional-analysis/67-corona-ideals	46L05	03E15 03E50 46L30 46L80	after prime and simple C*-algebras, which it uses
 46-functional-analysis/48-type-i-cstar-algebras	46L05	46L45 22D25	Glimm's theorem
 46-functional-analysis/49-crossed-products	46L55	46L05 22D25	
 46-functional-analysis/50-derivations-automorphisms	46L57	46L40	
