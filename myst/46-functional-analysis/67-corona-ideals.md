@@ -716,7 +716,8 @@ In the situation of {prf:ref}`def-trace-ideal`:
 2. $I_\tau$ is an ideal of $M(D)$ that contains $D$ and is different from $D$ and from $M(D)$.
 3. $J_\tau$ is an essential ideal of $Q$.
 
-For (2) see Lemmas 1 and 2 of {cite}`Lin1988`; (3) is a special case of Proposition 6.6 of {cite}`Zhang1990`.
+For (2) see Lemma 1 of {cite}`Lin1988`; (3) follows from Lemma 2 of {cite}`Lin1988` and is a special case of
+Proposition 6.6 of {cite}`Zhang1990`.
 :::
 
 :::{prf:proof}
@@ -846,8 +847,8 @@ follows from (1), as $J$ is norm closed in $M(J)$.
 :::
 
 The ideals $J_\tau$ have no unit: a unit $f$ of $J_\tau$ would be a central projection of $Q$ different from $1$, and
-$(1-f)Q$ would be a nonzero ideal that meets $J_\tau$ only in $0$, against {prf:ref}`lem-trace-ideal`(3). So they are
-not $\sigma$-unital. This is a special case of a theorem of Zhang: if $A$ is a
+$(1-f)Q$ would be a nonzero ideal that meets $J_\tau$ only in $0$, against {prf:ref}`lem-trace-ideal`(3). So, by
+{prf:ref}`thm-trace-ideal-units` and {prf:ref}`prop-strict-sequences-units`(2), they are not $\sigma$-unital. This is a special case of a theorem of Zhang: if $A$ is a
 simple $\sigma$-unital C*-algebra of real rank zero, then no proper nonzero ideal of $M(A)/A$ is
 $\sigma$-unital (Theorem 6.5 and Proposition 6.6 of {cite}`Zhang1990`). An infinite sum of nonzero orthogonal projections of $J_\tau$
 does not converge in the strict topology of $M(J_\tau)$, since its partial sums are at distance $1$ from each
@@ -908,8 +909,9 @@ it converges in the strict topology to some $a\in M(A)$, and $a_n\leq a\leq b_n$
 $x_n\leq\pi(a)\leq y_n$.
 :::
 
-If moreover $E$ is a separable subset of the corona algebra and $[d,a_n]\to0$ for every $d\in E$, then $t$ can be
-chosen to commute with $E$; Olsen and Pedersen call this property AA-CRISP (Corollary 3.4 of {cite}`OlsenPedersen1989`),
+Let $(a_n)$ and $(b_n)$ be sequences as in {prf:ref}`def-countable-riesz` in the corona algebra of a
+$\sigma$-unital C*-algebra, and $E$ a separable subset of this algebra. If $[d,a_n]\to0$ for every $d\in E$, then the
+element $t$ between them can be chosen to commute with $E$; Olsen and Pedersen call this property AA-CRISP (Corollary 3.4 of {cite}`OlsenPedersen1989`),
 Corollary 6.7 of {cite}`Pedersen1990`. The countably degree-$1$ saturated C*-algebras have it as well, by a theorem that
 Eagle and Vignati attribute to Farah and Hart (Theorem 2.8 of {cite}`EagleVignati2015`). Commutation plays no role below.
 
@@ -1127,7 +1129,8 @@ $$
 Then the distance of $u_tpu_t^*$ from $Q$ is at least $|t|/2-2|t|^3/3$. In particular, under the Continuum
 Hypothesis and for $J_\tau$ and $Q$ as in {prf:ref}`def-trace-ideal`, there is a unitary $u\in M(J_\tau)$
 with $uQu^*\neq Q$. The automorphism $x\mapsto uxu^*$ of $J_\tau$ then extends to an automorphism of $M(J_\tau)$
-that does not map the corona algebra $Q$ onto itself (Proposition 6.1 of {cite}`LupiniLocalUnits2026`).
+that does not map the corona algebra $Q$ onto itself (Proposition 6.1 and the paragraph after
+it of {cite}`LupiniLocalUnits2026`).
 :::
 
 :::{prf:proof}
@@ -1143,12 +1146,15 @@ Hence $s_2^*u_tpu_t^*s_1=i\sin(tm)\cos(tm)=\frac i2\sin(2tm)$. By the inequality
 element is at distance at most $2|t|^3/3$ from $itm$, whose distance from $Q$ is $|t|/2$. Since
 $x\mapsto s_2^*xs_1$ does not increase norms and maps $Q$ into $Q$, the estimate follows. For $t=1/2$ the bound is
 $1/6$. The corona algebra $Q$ of $A\otimes\mathcal{K}$ contains the images of $1\otimes v$ and $1\otimes w$ for
-isometries $v$ and $w$ in $B(\ell^2)$ with $vv^*+ww^*=1$, so the last statement follows from
-{prf:ref}`thm-corona-ideal-multipliers`.
+isometries $v$ and $w$ in $B(\ell^2)$ with $vv^*+ww^*=1$, so by {prf:ref}`thm-corona-ideal-multipliers` the
+estimate applies to $J_\tau$ and $Q$. For $u=u_{1/2}$ it gives $upu^*\notin Q$, while $p\in Q$, so $uQu^*\neq Q$. By
+{prf:ref}`prop-multiplier-extension` the only extension of the automorphism $x\mapsto uxu^*$ of $J_\tau$ to
+$M(J_\tau)$ is $y\mapsto uyu^*$, which maps $Q$ onto $uQu^*$.
 :::
 
 So, under the Continuum Hypothesis, the position of $Q$ in $M(J_\tau)$ is not determined by the C*-algebra $J_\tau$.
-An isomorphism between two ideals extends to their multiplier algebras, but it need not map one corona algebra onto
-the other. Lupini mentions the separate question whether $A\otimes\mathcal{K}$ and $B\otimes\mathcal{K}$ are isomorphic if $A$ and $B$ are nonzero separable unital
+An isomorphism between two such ideals extends to their multiplier algebras
+({prf:ref}`prop-multiplier-extension`), but under the Continuum Hypothesis it need not map one corona algebra
+onto the other. Lupini mentions the separate question whether $A\otimes\mathcal{K}$ and $B\otimes\mathcal{K}$ are isomorphic if $A$ and $B$ are nonzero separable unital
 C*-algebras and the corona algebras of $A\otimes\mathcal{K}$ and $B\otimes\mathcal{K}$ are isomorphic
 (Section 6 of {cite}`LupiniLocalUnits2026`).
