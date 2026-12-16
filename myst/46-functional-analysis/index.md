@@ -45,8 +45,8 @@ Amir–Lindenstrauss theorem](#sec-wcg-wld),
 [Asplund spaces and the Radon–Nikodým property](#sec-asplund-rnp),
 [the standard Borel space of separable Banach spaces](#sec-banach-descriptive),
 with the complexity of isomorphism and of linear isometry, and
-[ordered Banach spaces, normal cones and the sequential Dini
-property](#sec-ordered-banach-spaces).
+[ordered Banach spaces, normal cones, the sequential Dini property and Lipschitz
+decompositions](#sec-ordered-banach-spaces).
 *46Cxx Inner product spaces and their generalizations, Hilbert spaces* treats
 [Hilbert spaces](#sec-hilbert-spaces). *46Hxx Topological algebras, normed
 rings and algebras, Banach algebras* treats
@@ -95,7 +95,9 @@ subhomogeneous and scattered C*-algebras and the standard diagonals of AF algebr
 ([](#sec-fell-algebras)) lead to the dynamical spectra of AF algebras,
 which already contain every dynamical length of a separable unital C*-algebra,
 and of scattered algebras ([](#sec-dynamical-spectra-af)), from two
-preprints of LogicArtificialis.
+preprints of LogicArtificialis. The subhomogeneous von Neumann algebras are also those whose
+self-adjoint normal functionals are differences of positive ones in a Lipschitz way
+([](#sec-positive-decompositions-preduals)), from a preprint of Lupini.
 Fell's structure theorem for homogeneous algebras, the topology of the primitive ideal
 space of a separable C*-algebra and Hilbert modules ([](#sec-homogeneous-algebras))
 lead to the Fell and Pedersen ranks of preliminary algebras and their joint classification with

@@ -5,11 +5,14 @@ A closed cone in a Banach space orders it, and the order and the norm may agree
 to a greater or lesser extent. The cone is normal when a positive element below a
 small one is small; Dini's theorem then holds, that is, increasing sequences that
 converge weakly converge in norm. This entry treats normal cones and their
-duality, and the ordered spaces in which Dini's theorem holds for sequences.
-Most of the results on that property in [](#sec-sequential-dini),
+duality, the ordered spaces in which Dini's theorem holds for sequences, and the spaces
+in which every element is the difference of two positive ones that depend on it in a
+Lipschitz way.
+Most of the results on Dini's theorem in [](#sec-sequential-dini),
 [](#sec-dini-ell1) and [](#sec-dini-function-spaces) are from a preprint of
-Lupini posted on Zenodo {cite}`LupiniDini2026`, which has not been refereed; they
-are proved here by its arguments.
+Lupini posted on Zenodo {cite}`LupiniDini2026`, and some of the results on Lipschitz
+decompositions in [](#sec-lipschitz-decompositions) are from another
+{cite}`LupiniPreduals2026`. Neither has been refereed; the results are proved here by their arguments.
 
 :::{prf:definition} Ordered Banach space
 :label: def-ordered-banach-space
@@ -633,4 +636,147 @@ $$
 and letting $N\to\infty$ we get $\sum_nh_n=0$. So the element $((1,1,\dots),0)$ of
 $X^{**}=\ell^\infty\oplus_\infty\mathbb{R}$ and its negative are both in $C^{**}$
 (Example 4.3 of {cite}`LupiniDini2026`).
+:::
+
+(sec-lipschitz-decompositions)=
+## Lipschitz decompositions
+
+If every element of an ordered Banach space is a difference of two positive ones, one can ask how
+regularly the two depend on the element. They can be chosen continuously, by the theorem of
+Andô and of de Jeu and Messerschmidt below, but in general not as Lipschitz functions: a
+counterexample, the space of the self-adjoint trace-class operators, is in
+[](#sec-positive-decompositions-preduals). The results below on retracts,
+on normalisation and on open sets are from the preprint {cite}`LupiniPreduals2026`.
+
+:::{prf:definition} Decompositions and majorants
+:label: def-lipschitz-decomposition
+
+Let $X$ be an ordered Banach space with cone $C$. The cone is *generating* if $X=C-C$. The space
+$X$ has the *Lipschitz decomposition property* if there are Lipschitz maps $p,n\colon X\to C$ with
+$x=p(x)-n(x)$ for every $x\in X$ (Definition 1.2 of {cite}`Messerschmidt2019`). A *majorant* on $X$ is a
+map $q\colon X\to X$ with $q(x)\geq x$ and $q(x)\geq-x$ for every $x\in X$. The *majorant
+constant* $\lambda(X)$ is the infimum of the Lipschitz constants of the Lipschitz majorants on $X$, and
+$\lambda(X)=\infty$ if there are none (Section 1 of {cite}`LupiniPreduals2026`).
+
+Majorants and decompositions correspond to each other: if $p,n\colon X\to C$ are maps with
+$x=p(x)-n(x)$ for every $x\in X$, then $q=p+n$ is a majorant, since $q(x)-x=2n(x)$ and $q(x)+x=2p(x)$; and if $q$ is a majorant, then
+$p(x)=\tfrac12(q(x)+x)$ and $n(x)=\tfrac12(q(x)-x)$ are in $C$, and $x=p(x)-n(x)$. So $X$ has the
+Lipschitz decomposition property if and only if $\lambda(X)<\infty$. The values of a majorant are
+positive, because $2q(x)=(q(x)-x)+(q(x)+x)$.
+:::
+
+:::{prf:theorem} Andô; de Jeu–Messerschmidt
+:label: thm-klee-ando
+
+Let $X$ be an ordered Banach space with a generating cone $C$. By
+Corollary 4.2 of {cite}`deJeuMesserschmidt2014` there are a constant $K>0$ and continuous maps
+$p,n\colon X\to C$ such that, for every $x\in X$ and $t\geq0$,
+
+$$
+ x=p(x)-n(x),\qquad\|p(x)\|+\|n(x)\|\leq K\|x\|,
+$$
+
+and $p(tx)=tp(x)$ and $n(tx)=tn(x)$. Without the continuity and
+the homogeneity of $p$ and $n$ this is due to Andô (Lemma 1 of {cite}`Ando1962`), and is known as the
+Klee–Andô theorem (Theorem 1.3 of {cite}`Messerschmidt2018`).
+:::
+
+:::{prf:proposition}
+:label: prop-interior-point-majorant
+
+Let $X$ be an ordered Banach space whose cone contains the closed ball of centre $u$ and radius $r>0$.
+Then $x\mapsto r^{-1}\|x\|u$ is a majorant on $X$ with Lipschitz constant $r^{-1}\|u\|$, so $X$ has the
+Lipschitz decomposition property. In particular, every finite-dimensional ordered Banach space with a
+generating cone has it (Proposition 3.2 of {cite}`Messerschmidt2019`).
+:::
+
+:::{prf:proof}
+If $x\neq0$, then $u\pm r\|x\|^{-1}x$ is in the cone, so $\pm x\leq r^{-1}\|x\|u$. A generating cone in a
+finite-dimensional space contains a basis of the space, hence a ball around the sum of the basis.
+:::
+
+A Banach lattice also has the Lipschitz decomposition property, with the positive and negative parts of
+its elements (Proposition 3.1 of {cite}`Messerschmidt2019`).
+
+:::{prf:proposition}
+:label: prop-decomposition-retract
+
+Let $X$ and $Y$ be ordered Banach spaces, and let $\iota\colon Y\to X$ and $P\colon X\to Y$ be bounded
+linear maps that map positive elements to positive elements, with $P\iota(y)=y$ for every $y\in Y$. If
+$q$ is a majorant on $X$, then $y\mapsto Pq(\iota(y))$ is a majorant on $Y$, and
+$\lambda(Y)\leq\|P\|\,\|\iota\|\,\lambda(X)$ if $Y\neq0$. In particular, $Y$ has the Lipschitz decomposition
+property if $X$ has it (Propositions 4.1 and 4.5 of {cite}`LupiniPreduals2026`).
+:::
+
+:::{prf:proof}
+Since $q(\iota(y))\mp\iota(y)$ is positive, so is $Pq(\iota(y))\mp y$. If $q$ has Lipschitz constant $L$,
+then $y\mapsto Pq(\iota(y))$ has Lipschitz constant at most $\|P\|\,L\,\|\iota\|$.
+:::
+
+:::{prf:lemma} Normalisation
+:label: lem-majorant-normalisation
+
+Let $E$ be a finite-dimensional ordered Banach space, and let $q$ be a majorant on $E$ for which there are
+constants $a,b\geq0$ with
+
+$$
+ \|q(x)-q(y)\|\leq a\|x-y\|+b\qquad\text{for all }x,y\in E.
+$$
+
+Then there is a majorant $\tilde q$ on $E$ with $\tilde q(0)=0$ and Lipschitz constant at most $a$
+(Lemma 4.3 of {cite}`LupiniPreduals2026`).
+:::
+
+:::{prf:proof}
+For $t\geq1$ an integer, let $q_t(x)=t^{-1}q(tx)$. This is a majorant, with
+
+$$
+ \|q_t(x)-q_t(y)\|\leq a\|x-y\|+\frac bt,\qquad
+ \|q_t(x)\|\leq a\|x\|+\frac{b+\|q(0)\|}t.
+$$
+
+So for every $x$ the sequence $(q_t(x))_t$ is bounded. Let $\tilde q(x)$ be its limit along a free
+ultrafilter on the positive integers, the same for all $x$. Since the cone is closed, $\tilde q$ is a
+majorant, and in the limit the two estimates become $\|\tilde q(x)-\tilde q(y)\|\leq a\|x-y\|$ and
+$\|\tilde q(x)\|\leq a\|x\|$.
+:::
+
+:::{prf:proposition} Local decompositions
+:label: prop-decomposition-local
+
+Let $X$ be an ordered Banach space with cone $C$. If there are a non-empty open set $U\subseteq X$ and
+Lipschitz maps $p,n\colon U\to C$ with $x=p(x)-n(x)$ for every $x\in U$, then $X$ has the Lipschitz
+decomposition property (Proposition 6.1 of {cite}`LupiniPreduals2026`).
+:::
+
+:::{prf:proof}
+Let $x_0\in U$ and $r>0$ be such that $U$ contains the closed ball of radius $r$ about $x_0$. For
+$\|h\|\leq r$ let
+
+$$
+ q(h)=\bigl(p(x_0+h)+n(x_0)\bigr)+\bigl(n(x_0+h)+p(x_0)\bigr).
+$$
+
+The two terms are positive and their difference is $h$, so $q(h)\geq h$ and $q(h)\geq-h$. Moreover $q$
+is Lipschitz; let $L$ be its Lipschitz constant, and let $B$ be the supremum of $\|q(h)\|$ over
+$\|h\|\leq r$. For $x\in X$ let
+
+$$
+ \alpha(x)=\max\{1,r^{-1}\|x\|\},\qquad\hat q(x)=\alpha(x)\,q\bigl(\alpha(x)^{-1}x\bigr).
+$$
+
+Then $\hat q$ is a majorant on $X$. Let $x,y\in X$ with $\alpha=\alpha(x)\geq\beta=\alpha(y)$. Then
+$\alpha-\beta\leq r^{-1}\|x-y\|$ and $\|y\|\leq r\beta$, so
+
+$$
+ \alpha\|\alpha^{-1}x-\beta^{-1}y\|\leq\|x-y\|+\frac{\alpha-\beta}\beta\|y\|\leq2\|x-y\|
+$$
+
+and
+
+$$
+ \|\hat q(x)-\hat q(y)\|\leq\alpha\|q(\alpha^{-1}x)-q(\beta^{-1}y)\|+(\alpha-\beta)\|q(\beta^{-1}y)\|.
+$$
+
+The right side is at most $(2L+r^{-1}B)\|x-y\|$. So $\lambda(X)<\infty$.
 :::

@@ -215,6 +215,7 @@ stem	primary	secondary	note
 46-functional-analysis/53-cartan-pairs	46L05	22A22 46L55	
 46-functional-analysis/54-dynamical-length-cartan-pairs	46L40	46L57 22A22 03E15 54H05	
 46-functional-analysis/55-fell-algebras	46L05	46L35 46L45	
+46-functional-analysis/63-positive-decompositions-preduals	46L10	46B40 46L05 47B10	after subhomogeneous algebras, which it uses
 46-functional-analysis/56-dynamical-spectra-af	46L40	46L57 46L35 22A22 03E15	
 46-functional-analysis/57-homogeneous-algebras	46L05	46L08 46L35 54E52	
 46-functional-analysis/58-spectral-ranks	46L40	46L05 46L35 46L57 03E15 54H05 54G12	
