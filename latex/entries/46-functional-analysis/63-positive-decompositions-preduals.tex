@@ -103,8 +103,10 @@ Since $W^*q(WAW^*)W\geq W^*(\pm WAW^*)W=\pm A$, the map $Q$ is a majorant, and $
 norm is unitarily invariant, so $Q$ has Lipschitz constant at most $T$. For $U\in U(N)$, the
 substitution of $WU^*$ for $W$ gives
 \[
- Q(UAU^*)=\int_{U(N)}W^*q(WUAU^*W^*)W\,d\mu(W)
- =\int_{U(N)}UW^*q(WAW^*)WU^*\,d\mu(W)=UQ(A)U^*.
+ \begin{aligned}
+ Q(UAU^*)&=\int_{U(N)}W^*q(WUAU^*W^*)W\,d\mu(W)\\
+ &=\int_{U(N)}UW^*q(WAW^*)WU^*\,d\mu(W)=UQ(A)U^*.
+ \end{aligned}
 \]
 
 If $A$ is diagonal, it commutes with the diagonal unitary matrices, so $Q(A)$ commutes with them
@@ -363,9 +365,9 @@ Theorem~\ref{thm:majorant-constants-growth}.
 
 (4) implies (1): let $d$ be the least integer such that $M$ is $d$-subhomogeneous. By
 Proposition~\ref{prop:vn-subhomogeneous}, $M\cong\bigoplus_{k=1}^dM_k(Z_k)$ with $Z_k$ abelian. The
-predual of a finite direct sum is the $\ell^1$-direct sum of the preduals, with the product order, so
-by Lemma~\ref{lem:matrix-field-predual} we may regard the elements of $M_{*,\mathrm{sa}}$ as families
-$A=(A_k)_{k\leq d}$ of integrable fields $A_k\colon\Omega_k\to\mathcal{T}_k$, with
+predual of a finite direct sum is the $\ell^1$-direct sum of the preduals, with the product order. So
+by Lemma~\ref{lem:matrix-field-predual} the elements of $M_{*,\mathrm{sa}}$ can be regarded as the
+families $A=(A_k)_{k\leq d}$ of integrable fields $A_k\colon\Omega_k\to\mathcal{T}_k$, with
 \[
  \|A\|=\sum_{k=1}^d\int_{\Omega_k}\|A_k(\omega)\|_1\,d\nu_k(\omega).
 \]

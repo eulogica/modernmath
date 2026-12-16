@@ -673,10 +673,10 @@ Corollary 4.2 of {cite}`deJeuMesserschmidt2014` there are a constant $K>0$ and c
 $p,n\colon X\to C$ such that, for every $x\in X$ and $t\geq0$,
 
 $$
- x=p(x)-n(x),\qquad\|p(x)\|+\|n(x)\|\leq K\|x\|,\qquad p(tx)=tp(x),\qquad n(tx)=tn(x).
+ x=p(x)-n(x),\qquad\|p(x)\|+\|n(x)\|\leq K\|x\|,
 $$
 
-Without the continuity and the homogeneity of $p$ and
+and $p(tx)=tp(x)$ and $n(tx)=tn(x)$. Without the continuity and the homogeneity of $p$ and
 $n$ this is due to Andô (Lemma 1 of {cite}`Ando1962`).
 :::
 
@@ -774,9 +774,8 @@ $$
 and
 
 $$
- \|\hat q(x)-\hat q(y)\|\leq\alpha\|q(\alpha^{-1}x)-q(\beta^{-1}y)\|+(\alpha-\beta)\|q(\beta^{-1}y)\|
- \leq\bigl(2L+r^{-1}B\bigr)\|x-y\|.
+ \|\hat q(x)-\hat q(y)\|\leq\alpha\|q(\alpha^{-1}x)-q(\beta^{-1}y)\|+(\alpha-\beta)\|q(\beta^{-1}y)\|.
 $$
 
-So $\lambda(X)<\infty$.
+The right side is at most $(2L+r^{-1}B)\|x-y\|$. So $\lambda(X)<\infty$.
 :::
