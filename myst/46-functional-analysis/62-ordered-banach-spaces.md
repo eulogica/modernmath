@@ -289,7 +289,7 @@ Let $X$ be an ordered Banach space with cone $C$, and let $q_C$ be the norm of
 
 1. $C$ has the sequential Dini property.
 2. If $x_n\rightharpoonup0$ in $X$ and $q_C(x_n)\to0$, then $\|x_n\|\to0$.
-3. Every sequence $(x_n)$ of unit vectors of $X$ with $x_n\rightharpoonup0$ satisfies
+3. If $x_n\rightharpoonup0$ in $X$ and $\|x_n\|=1$ for every $n$, then
    $\liminf_nq_C(x_n)>0$.
 4. If $0\leq x_n\leq y_n$ for every $n$, the set $\{x_n:n\geq1\}$ is relatively weakly
    compact and $\|y_n\|\to0$, then $\|x_n\|\to0$.
@@ -574,8 +574,8 @@ $$
 $$
 
 Then $0\leq z_n\leq1/n$ and $\|z_n\|_1\to0$, while $z_n'(t)=\tfrac12\cos(nt)$ and
-$\|z_n'\|_1\to2/\pi$. For every $g\in L^\infty(-1,1)$ the Riemann–Lebesgue lemma gives
-$\int_{-1}^1g(t)\cos(nt)\,dt\to0$, so $z_n'\rightharpoonup0$ in $L^1(-1,1)$
+$\|z_n'\|_1\to2/\pi$. By the Riemann–Lebesgue lemma
+$\int_{-1}^1g(t)\cos(nt)\,dt\to0$ for every $g\in L^\infty(-1,1)$, so $z_n'\rightharpoonup0$ in $L^1(-1,1)$
 ({prf:ref}`thm-lp-duals`). The map $f\mapsto(f,f')$ is an isometry of $W^{1,1}(-1,1)$ onto a
 subspace of $L^1(-1,1)\oplus_1L^1(-1,1)$, and bounded functionals on this subspace extend to the
 whole space ({prf:ref}`thm-hahn-banach`); so $z_n\rightharpoonup0$ in $W^{1,1}(-1,1)$, and the
