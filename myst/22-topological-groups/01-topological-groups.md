@@ -41,6 +41,8 @@ topologies induced by $\mathbb{R}^{n^2}$ and $\mathbb{C}^{n^2}$, and the
 circle group $\mathbb{S}=\{z\in\mathbb{C}:|z|=1\}$, a closed subgroup of the
 multiplicative group $\mathbb{C}\setminus\{0\}$, are topological groups
 (Examples 2.1.3, 2.1.4 and 3.1.5 of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
+For the general and special linear groups over a commutative topological ring,
+see [](#sec-groups-of-units).
 If $G$ is a topological group, its topology is a group topology on the
 opposite group of $G$ (Chapter III, §1, no. 1, Example 3 of {cite}`Bourbaki1989`).
 :::

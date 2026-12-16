@@ -1,0 +1,404 @@
+\section{Groups of units and matrix groups}\label{sec:groups-of-units}
+
+The invertible elements of a monoid with a continuous multiplication, for
+instance of a topological ring, form a topological group for the topology in
+which two units are close when both the units and their inverses are close. This
+topology can be finer than the induced one, and the group of ideles, the units
+of the ring of adeles, is the classical example; the two agree when inversion is
+continuous for the induced topology, as in topological division rings and in the rings that Bourbaki calls Gelfand
+rings, whose group of units is moreover open. Applied to matrix rings, the
+construction gives the topological groups $\mathrm{GL}_n(R)$, and with them
+$\mathrm{SL}_n(R)$, for every commutative topological ring $R$. Most of these
+statements are formalised in Mathlib, in the files
+\texttt{Mathlib/Topology/Algebra/Constructions.lean} (Nicolò Cavalleri),
+\texttt{Mathlib/Topology/Algebra/Group/Units.lean} (Ruben Van de Velde and David
+Ledvinka), \texttt{Mathlib/Topology/Algebra/GroupWithZero.lean} (Yury
+Kudryashov), \texttt{Mathlib/Topology/Algebra/IsOpenUnits.lean} (Andrew Yang),
+\texttt{Mathlib/Analysis/Normed/Ring/Units.lean} (Heather Macbeth)
+and \texttt{Mathlib/Topology/Algebra/Group/Matrix.lean} (David Loeffler).
+Throughout, rings have an identity, which homomorphisms of rings preserve.
+
+\begin{definition}[Topological monoids and the unit topology]\label{def:unit-topology}
+\uses{def:topological-group, def:topological-ring}
+A \emph{topological monoid} is a monoid $M$ with a topology for which the
+multiplication $M\times M\to M$ is continuous. Topological groups are
+topological monoids, and so is the multiplicative monoid of every topological
+ring. Let $M^\times$ be the group of invertible elements, or \emph{units}, of
+$M$. The \emph{unit topology} on $M^\times$ is the topology induced by the
+injective map
+\[
+j\colon M^\times\to M\times M,\qquad j(u)=(u,u^{-1}),
+\]
+where $M\times M$ has the product topology. Groups of units carry this topology,
+unless another one is mentioned. Cassels defines it for commutative topological
+rings \cite[Section~16]{Cassels1967}.
+\end{definition}
+
+\begin{proposition}[Continuous maps into groups of units]\label{prop:unit-topology-maps}
+\uses{def:unit-topology}
+Let $M$ and $N$ be topological monoids.
+\begin{enumerate}
+\item A map $f$ of a topological space $X$ into $M^\times$ is continuous if and
+  only if the maps $x\mapsto f(x)$ and $x\mapsto f(x)^{-1}$ of $X$ into $M$ are
+  continuous.
+\item The unit topology is the coarsest topology on $M^\times$ for which the
+  maps $u\mapsto u$ and $u\mapsto u^{-1}$ of $M^\times$ into $M$ are continuous.
+\item If $h\colon M\to N$ is a continuous homomorphism of monoids, the
+  homomorphism $h^\times\colon M^\times\to N^\times$ that it induces is
+  continuous; and if $h$ is a homeomorphism of $M$ onto a subspace of $N$, then
+  $h^\times$ is a homeomorphism of $M^\times$ onto a subspace of $N^\times$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+By the definition of the induced topology, $f$ is continuous if and only if
+$j\circ f$ is, that is, if and only if its two components are; this is (i). The
+topology induced by $j$ is the coarsest one for which $j$, that is, both
+components of $j$, are continuous; this is (ii). The maps $u\mapsto h(u)$ and
+$u\mapsto h(u)^{-1}=h(u^{-1})$ of $M^\times$ into $N$ are continuous, so
+$h^\times$ is continuous by (i). Let $h$ be a homeomorphism onto a subspace.
+Then so is $h\times h\colon M\times M\to N\times N$, so the unit topology of
+$M^\times$ is induced by $(h\times h)\circ j_M=j_N\circ h^\times$, hence by
+$h^\times$ from the unit topology of $N^\times$. Since $h^\times$ is injective,
+it is a homeomorphism onto its image.
+\end{proof}
+
+\begin{proposition}[Groups of units are topological groups]\label{prop:units-topological-group}
+\uses{def:unit-topology, prop:unit-topology-maps}
+Let $M$ be a topological monoid. With the unit topology, $M^\times$ is a
+topological group, and the inclusion of $M^\times$ in $M$ is continuous; for
+commutative topological rings, see \cite[Section~16]{Cassels1967}. If $M$ is Hausdorff (respectively, discrete),
+then so is $M^\times$.
+\end{proposition}
+
+\begin{proof}
+The maps $u\mapsto u$ and $u\mapsto u^{-1}$ of $M^\times$ into $M$ are
+continuous, by Proposition~\ref{prop:unit-topology-maps}(ii). So the maps
+$(u,v)\mapsto uv$ and $(u,v)\mapsto(uv)^{-1}=v^{-1}u^{-1}$ of
+$M^\times\times M^\times$ into $M$ are continuous, and
+Proposition~\ref{prop:unit-topology-maps}(i) shows that the multiplication and
+the inversion of $M^\times$ are continuous. Products and subspaces of Hausdorff
+spaces are Hausdorff, and finite products and subspaces of discrete spaces are
+discrete.
+\end{proof}
+
+\begin{proposition}[The induced topology]\label{prop:unit-topology-induced}
+\uses{def:unit-topology, prop:unit-topology-maps, def:topological-division-ring}
+Let $M$ be a topological monoid. If the map $u\mapsto u^{-1}$ of $M^\times$ into
+$M$ is continuous for the topology that $M$ induces on $M^\times$, then the unit
+topology is the induced topology. In particular, if $M$ is a topological group,
+the unit topology of $M^\times=M$ is the topology of $M$, and if $K$ is a
+topological division ring, the unit topology of $K^\times=K^*$ is the topology
+induced by $K$.
+\end{proposition}
+
+\begin{proof}
+The unit topology is finer than the induced topology, since the inclusion of
+$M^\times$ in $M$ is continuous for it. By
+Proposition~\ref{prop:unit-topology-maps}(ii) it is coarser than every topology
+for which $u\mapsto u$ and $u\mapsto u^{-1}$ are continuous maps into $M$, and
+by hypothesis the induced topology is one. Inversion is continuous in a
+topological group, and on $K^*$ for the topology induced by $K$
+(Definition~\ref{def:topological-division-ring}).
+\end{proof}
+
+Conversely, when the unit topology is the induced topology, inversion is
+continuous for the induced topology, by
+Proposition~\ref{prop:units-topological-group}. This can fail.
+
+\begin{example}[Finite adeles]\label{ex:finite-adeles-units}
+\uses{def:unit-topology, prop:unit-topology-maps, prop:unit-topology-induced}
+Let $\mathbb{A}$ be the ring of the families $(x_p)_p$, indexed by the primes,
+with $x_p\in\mathbb{Q}_p$ for every $p$ and $x_p\in\mathbb{J}_p$ for all but
+finitely many $p$, where $\mathbb{J}_p$ is the ring of $p$-adic integers. It is a
+topological ring for the topology in which the subring
+$O=\prod_p\mathbb{J}_p$ is open and carries the product topology
+\cite[Sections~13 and~14]{Cassels1967}. For a prime $q$ let $a(q)\in\mathbb{A}$
+have the component $q$ at the prime $q$ and $1$ at all the others. Then
+$a(q)\in\mathbb{A}^\times$, and $a(q)$ converges to $1$ in $\mathbb{A}$ as
+$q\to\infty$, but not in $\mathbb{A}^\times$ with the unit topology
+\cite[Section~16, footnote]{Cassels1967}. So inversion is not continuous on
+$\mathbb{A}^\times$ for the topology induced by $\mathbb{A}$. The elements of
+$\mathbb{A}$ are the \emph{finite adeles} of $\mathbb{Q}$, and $\mathbb{A}^\times$,
+with the unit topology, is the group of its \emph{finite ideles}; Cassels works with
+all the adeles of $\mathbb{Q}$, which have one more factor, $\mathbb{R}$.
+\end{example}
+
+\begin{proof}
+The element $a(q)-1$ lies in $O$, and its component at a given prime $p$ is $0$
+for every $q\neq p$, so $a(q)-1\to0$ in $O$. The component of $a(q)^{-1}-1$ at
+$q$ is $q^{-1}-1$, which is not in $\mathbb{J}_q$, so $a(q)^{-1}$ does not lie in
+the neighbourhood $1+O$ of $1$, and $a(q)^{-1}$ does not converge to $1$ in
+$\mathbb{A}$. Since $u\mapsto u^{-1}$ is a continuous map of $\mathbb{A}^\times$, with
+the unit topology, into $\mathbb{A}$
+(Proposition~\ref{prop:unit-topology-maps}(ii)), $a(q)$ does not converge to $1$ in
+$\mathbb{A}^\times$.
+\end{proof}
+
+In the next two propositions a space is \emph{compact} if each of its open covers
+has a finite subcover, whether it is Hausdorff or not.
+
+\begin{proposition}[Closed embedding and compactness]\label{prop:units-closed-embedding}
+\uses{def:unit-topology, prop:unit-topology-maps, prop:units-topological-group}
+Let $M$ be a topological monoid whose points are closed.
+\begin{enumerate}
+\item The map $j$ is a homeomorphism of $M^\times$ onto the closed subset
+  $\{(x,y):xy=1=yx\}$ of $M\times M$.
+\item If $h$ is a homomorphism of $M$ into a topological monoid $N$ that is a
+  homeomorphism of $M$ onto a closed subset of $N$, then $h^\times$ is a
+  homeomorphism of $M^\times$ onto a closed subgroup of $N^\times$.
+\item If $M$ is compact, then so is $M^\times$; if every point of $M$ has a
+  compact neighbourhood, then so does every point of $M^\times$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(i) By definition $j$ is a homeomorphism onto its image, which is the set of the
+pairs $(x,y)$ with $xy=1=yx$. This set is closed, as the inverse image of the
+closed set $\{(1,1)\}$ under the continuous map $(x,y)\mapsto(xy,yx)$.
+(ii) By Proposition~\ref{prop:unit-topology-maps}(iii), $h^\times$ is a
+homeomorphism onto its image. The map $h\times h$ is a homeomorphism of
+$M\times M$ onto a closed subset of $N\times N$, so by (i) the image of
+$(h\times h)\circ j_M=j_N\circ h^\times$ is closed in $N\times N$; the image of
+$h^\times$ is its inverse image under the injective continuous map $j_N$.
+(iii) By (i), $M^\times$ is homeomorphic to a closed subset of $M\times M$. If
+$M$ is compact, so are $M\times M$ and its closed subsets. If $x$ and $y$ have
+compact neighbourhoods $K$ and $L$, then $K\times L$ is a compact neighbourhood
+of $(x,y)$, and its intersection with a closed subset is compact.
+\end{proof}
+
+\begin{proposition}[Products and submonoids]\label{prop:units-products}
+\uses{def:unit-topology, prop:unit-topology-maps, prop:units-topological-group, prop:units-closed-embedding, prop:product-groups}
+The unit topology is compatible with products and with submonoids, as follows.
+\begin{enumerate}
+\item Let $(M_i)_{i\in I}$ be a family of topological monoids. The canonical
+  isomorphism of $\bigl(\prod_iM_i\bigr)^\times$ onto $\prod_iM_i^\times$ is a
+  topological isomorphism.
+\item Let $S$ be a submonoid of a topological monoid $M$. The unit topology of
+  $S^\times=\{u\in M^\times:u\in S\text{ and }u^{-1}\in S\}$ is the topology
+  induced by $M^\times$. If $S$ is open in $M$, then $S^\times$ is an open
+  subgroup of $M^\times$; if the points of $M$ are closed and $S$ is compact, then
+  $S^\times$ is compact.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(i) By Proposition~\ref{prop:unit-topology-maps}(i), a map $x\mapsto(u_i(x))_i$
+into either of the two groups is continuous if and only if, for every $i$, the
+maps $x\mapsto u_i(x)$ and $x\mapsto u_i(x)^{-1}$ into $M_i$ are. Applying this
+to the isomorphism and to its inverse gives the claim.
+(ii) The first assertion is Proposition~\ref{prop:unit-topology-maps}(iii) for
+the inclusion of $S$ in $M$. If $S$ is open, $S^\times$ is the intersection of
+the inverse images of $S$ under the continuous maps $u\mapsto u$ and
+$u\mapsto u^{-1}$ of $M^\times$ into $M$. If the points of $M$ are closed, so are
+those of $S$, and Proposition~\ref{prop:units-closed-embedding}(iii) applies to
+$S$.
+\end{proof}
+
+\subsection{Open groups of units}\label{sec:open-units}
+
+\begin{definition}[Gelfand rings]\label{def:gelfand-ring}
+\uses{def:unit-topology, prop:unit-topology-induced}
+A topological ring $A$ is a \emph{Gelfand ring} if $A^\times$ is open in $A$ and
+the topology that $A$ induces on $A^\times$ is compatible with its group
+structure \cite[Chapter~III, \S6, Exercise~11]{Bourbaki1989}. Since the
+multiplication of $A^\times$ is always continuous for the induced topology, the
+second condition says that $u\mapsto u^{-1}$ is continuous for it, or that the
+induced topology is the unit topology
+(Proposition~\ref{prop:unit-topology-induced}).
+\end{definition}
+
+\begin{proposition}[Interior points of the group of units]\label{prop:open-units-criterion}
+\uses{def:topological-ring}
+Let $A$ be a topological ring. If $A^\times$ contains a non-empty open subset of
+$A$, for instance a neighbourhood of $1$, then $A^\times$ is open in $A$
+\cite[Theorem~11.8]{Warner1993},
+\cite[Chapter~III, \S6, Exercise~8~a)]{Bourbaki1989}.
+\end{proposition}
+
+\begin{proof}
+Let $U\subseteq A^\times$ be open in $A$ and $u\in U$. For $v\in A^\times$ the
+left multiplication by $vu^{-1}$ is a homeomorphism of $A$, with inverse the
+left multiplication by $uv^{-1}$; so $vu^{-1}U$ is an open subset of $A$, and
+$v\in vu^{-1}U\subseteq A^\times$.
+\end{proof}
+
+\begin{proposition}[Examples of Gelfand rings]\label{prop:gelfand-ring-examples}
+\uses{def:gelfand-ring, def:topological-division-ring}
+The following topological rings $A$ are Gelfand rings.
+\begin{enumerate}
+\item Hausdorff topological division rings
+  \cite[Chapter~III, \S6, Exercise~11]{Bourbaki1989}, and discrete rings.
+\item Rings whose topology is given by a complete norm, that is, by a complete
+  metric $(x,y)\mapsto N(x-y)$, where the function $N$ with values in $[0,\infty)$
+  vanishes only at $0$ and satisfies $N(-x)=N(x)$, $N(x+y)\leq N(x)+N(y)$ and
+  $N(xy)\leq N(x)N(y)$ \cite[Definition~1.2 and Theorem~11.12]{Warner1993}.
+\item Locally compact Hausdorff rings in which $A^\times$ is open
+  \cite[Theorem~11.11]{Warner1993}.
+\item Products of finitely many Gelfand rings.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+In a Hausdorff topological division ring $K$ the set $\{0\}$ is closed, so
+$K^\times=K\setminus\{0\}$ is open, and inversion is continuous by definition.
+For discrete rings there is nothing to prove. Let $A=\prod_iA_i$ be a finite
+product of Gelfand rings. Then $A^\times=\prod_iA_i^\times$ is open in $A$, and
+the topology that $A$ induces on it is the product of those of the groups
+$A_i^\times$, so inversion is continuous. For (ii) and (iii) see the works cited.
+\end{proof}
+
+\begin{proposition}[Adic topologies]\label{prop:adic-open-units}
+\uses{def:gelfand-ring, ex:adic-topologies, def:jacobson-radical, prop:open-units-criterion}
+Let $A$ be a commutative ring and $I$ an ideal of $A$ contained in the Jacobson
+radical of $A$. With the $I$-adic topology, $A$ is a Gelfand ring.
+\end{proposition}
+
+\begin{proof}
+If $x\in I$, then $1+x$ lies in no maximal ideal, since $x$ lies in all of them,
+so $1+x$ is a unit. Hence $1+I\subseteq A^\times$, and $A^\times$ is open by
+Proposition~\ref{prop:open-units-criterion}. Let $u\in A^\times$, $n\geq1$ and
+$x\in I^n$. Then $u+x=u(1+u^{-1}x)$ is a unit and
+$(u+x)^{-1}-u^{-1}=-(u+x)^{-1}xu^{-1}\in I^n$, so inversion is continuous at $u$.
+\end{proof}
+
+\subsection{Matrix groups}\label{sec:matrix-groups}
+
+\begin{definition}[Topologies of the matrix groups]\label{def:matrix-groups}
+\uses{def:unit-topology, prop:units-topological-group, def:topological-ring}
+Let $R$ be a topological ring and $n\geq1$. The ring $\mathrm{M}_n(R)$ of
+$n\times n$ matrices over $R$, with the product topology of $R^{n\times n}$, is
+a topological ring, since the entries of the difference and of the product of two
+matrices are sums of products of their entries, up to sign. The \emph{general
+linear group} $\mathrm{GL}_n(R)=\mathrm{M}_n(R)^\times$ carries the unit topology,
+for which it is a topological group
+(Proposition~\ref{prop:units-topological-group}). If $R$ is commutative, the
+\emph{special linear group}
+$\mathrm{SL}_n(R)=\{g\in\mathrm{M}_n(R):\det g=1\}$ carries the topology induced by
+$\mathrm{M}_n(R)$. In this case the entries of $g^{-1}$ are products of
+$\det(g)^{-1}$ and polynomials in the entries of $g$, and
+$\det(g)^{-1}=\det(g^{-1})$ is a polynomial in those of $g^{-1}$, so the topology of
+$\mathrm{GL}_n(R)$ is also the one induced by the injective map
+$g\mapsto(g,\det(g)^{-1})$ of $\mathrm{GL}_n(R)$ into $\mathrm{M}_n(R)\times R$.
+\end{definition}
+
+\begin{proposition}[General linear groups]\label{prop:general-linear-groups}
+\uses{def:matrix-groups, prop:unit-topology-maps, prop:units-closed-embedding}
+Let $R$ and $R'$ be commutative topological rings and $n\geq1$.
+\begin{enumerate}
+\item The determinant is a continuous homomorphism of $\mathrm{GL}_n(R)$ into
+  $R^\times$, with the unit topologies.
+\item A continuous homomorphism of rings $f\colon R\to R'$ induces a continuous
+  homomorphism of $\mathrm{GL}_n(R)$ into $\mathrm{GL}_n(R')$. If $f$ is a
+  homeomorphism onto a subspace, so is the induced homomorphism; and if $R$ is
+  Hausdorff and $f$ is a homeomorphism onto a closed subspace, so is the induced
+  homomorphism.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(i) The maps $g\mapsto\det g$ and $g\mapsto(\det g)^{-1}=\det(g^{-1})$ of
+$\mathrm{GL}_n(R)$ into $R$ are continuous, since $\det$ is a polynomial in the
+entries, so Proposition~\ref{prop:unit-topology-maps}(i) applies.
+(ii) The homomorphism $\mathrm{M}_n(R)\to\mathrm{M}_n(R')$ that applies $f$ to the
+entries is continuous, and it is a homeomorphism onto a subspace, or onto a
+closed subspace, when $f$ is. So the assertions follow from
+Propositions~\ref{prop:unit-topology-maps}(iii)
+and~\ref{prop:units-closed-embedding}(ii).
+\end{proof}
+
+\begin{proposition}[Special linear groups]\label{prop:special-linear-groups}
+\uses{def:matrix-groups, prop:unit-topology-maps, prop:general-linear-groups}
+Let $R$ and $R'$ be commutative topological rings and $n\geq1$.
+\begin{enumerate}
+\item $\mathrm{SL}_n(R)$ is a topological group, and its topology is the one
+  induced by $\mathrm{GL}_n(R)$.
+\item If $R$ is Hausdorff, $\mathrm{SL}_n(R)$ is closed in $\mathrm{M}_n(R)$ and
+  in $\mathrm{GL}_n(R)$.
+\item A continuous homomorphism of rings $f\colon R\to R'$ induces a continuous
+  homomorphism of $\mathrm{SL}_n(R)$ into $\mathrm{SL}_n(R')$. If $f$ is a
+  homeomorphism onto a subspace, so is the induced homomorphism; and if $R$ is
+  Hausdorff and $f$ is a homeomorphism onto a closed subspace, so is the induced
+  homomorphism.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(i) On $\mathrm{SL}_n(R)$, the entries of $g^{-1}$ are polynomials in those of
+$g$, so $g\mapsto g^{-1}$ is continuous for the topology induced by
+$\mathrm{M}_n(R)$. By Proposition~\ref{prop:unit-topology-maps}(i) the inclusion
+of $\mathrm{SL}_n(R)$ in $\mathrm{GL}_n(R)$ is continuous for this topology, so
+the topology induced by $\mathrm{GL}_n(R)$ is coarser than that induced by
+$\mathrm{M}_n(R)$; it is also finer, since the inclusion of $\mathrm{GL}_n(R)$ in
+$\mathrm{M}_n(R)$ is continuous. So $\mathrm{SL}_n(R)$ is a subgroup of a
+topological group with the induced topology.
+(ii) $\mathrm{SL}_n(R)$ is the inverse image of the closed set $\{1\}$ under the
+continuous maps $\det\colon\mathrm{M}_n(R)\to R$ and
+$\det\colon\mathrm{GL}_n(R)\to R$.
+(iii) The homomorphism induced by $f$ is the restriction of the homomorphism
+$\mathrm{M}_n(R)\to\mathrm{M}_n(R')$ that applies $f$ to the entries, which is
+continuous, and is a homeomorphism onto a subspace, or onto a closed subspace,
+when $f$ is. In the last case the image of $\mathrm{SL}_n(R)$, which is closed in
+$\mathrm{M}_n(R)$ by (ii), is closed in $\mathrm{M}_n(R')$, hence in
+$\mathrm{SL}_n(R')$.
+\end{proof}
+
+\begin{proposition}[Matrix rings over Gelfand rings]\label{prop:matrix-gelfand}
+\uses{def:matrix-groups, def:gelfand-ring, prop:open-units-criterion}
+Let $A$ be a Gelfand ring and $n\geq1$. Then $\mathrm{M}_n(A)$ is a Gelfand ring
+\cite[Chapter~III, \S6, Exercise~11~b)]{Bourbaki1989}; that is,
+$\mathrm{GL}_n(A)$ is open in $\mathrm{M}_n(A)$, and its topology is the one
+induced by $\mathrm{M}_n(A)$.
+\end{proposition}
+
+\begin{proof}
+We argue by induction on $n$; the case $n=1$ is the hypothesis. Let $n\geq2$ and
+write the elements of $\mathrm{M}_n(A)$ as block matrices
+\[
+g=\begin{pmatrix}a&b\\c&d\end{pmatrix},\qquad a\in A,\quad d\in\mathrm{M}_{n-1}(A).
+\]
+Let $V$ be the set of those $g$ for which $a\in A^\times$ and
+$s=d-ca^{-1}b\in\mathrm{GL}_{n-1}(A)$. Since $A^\times$ is open in $A$, the map
+$a\mapsto a^{-1}$ is continuous on it and $\mathrm{GL}_{n-1}(A)$ is open in
+$\mathrm{M}_{n-1}(A)$, the set $V$ is open, and it contains $1$. Every $g\in V$ is
+invertible, since
+\[
+\begin{aligned}
+g&=\begin{pmatrix}1&0\\ca^{-1}&1\end{pmatrix}\begin{pmatrix}a&0\\0&s\end{pmatrix}\begin{pmatrix}1&a^{-1}b\\0&1\end{pmatrix},\\
+g^{-1}&=\begin{pmatrix}1&-a^{-1}b\\0&1\end{pmatrix}\begin{pmatrix}a^{-1}&0\\0&s^{-1}\end{pmatrix}\begin{pmatrix}1&0\\-ca^{-1}&1\end{pmatrix}.
+\end{aligned}
+\]
+So $\mathrm{GL}_n(A)$ is open in $\mathrm{M}_n(A)$, by
+Proposition~\ref{prop:open-units-criterion}, and $g\mapsto g^{-1}$ is continuous
+on $V$, by this formula and the induction hypothesis. For
+$h\in\mathrm{GL}_n(A)$ the set $hV$ is an open neighbourhood of $h$, and
+$g^{-1}=(h^{-1}g)^{-1}h^{-1}$ for $g\in hV$, so inversion is continuous on
+$\mathrm{GL}_n(A)$.
+\end{proof}
+
+\begin{example}[Matrix groups over fields, compact rings and the integers]\label{ex:matrix-groups}
+\uses{prop:matrix-gelfand, prop:gelfand-ring-examples, prop:units-closed-embedding, prop:units-products, prop:special-linear-groups, prop:general-linear-groups, ex:topological-groups}
+(i) The fields $\mathbb{R}$ and $\mathbb{C}$ are Gelfand rings, so the topologies
+of $\mathrm{GL}_n(\mathbb{R})$ and $\mathrm{GL}_n(\mathbb{C})$ in
+Example~\ref{ex:topological-groups} are the unit topologies, and these groups are
+open in $\mathrm{M}_n(\mathbb{R})$ and $\mathrm{M}_n(\mathbb{C})$. The same holds
+for every Hausdorff topological field.
+
+(ii) Let $R$ be a commutative Hausdorff topological ring. If $R$ is compact, then
+so are $\mathrm{GL}_n(R)$ and $\mathrm{SL}_n(R)$, by
+Propositions~\ref{prop:units-closed-embedding}(iii)
+and~\ref{prop:special-linear-groups}(ii), since $\mathrm{M}_n(R)$ is compact; and
+if every point of $R$ has a compact neighbourhood, the same is true of
+$\mathrm{GL}_n(R)$ and $\mathrm{SL}_n(R)$. For instance, for a prime $p$ the group
+$\mathrm{GL}_n(\mathbb{J}_p)$ is compact, and it is open in
+$\mathrm{GL}_n(\mathbb{Q}_p)$, by
+Proposition~\ref{prop:units-products}(ii), since $\mathrm{M}_n(\mathbb{J}_p)$ is
+open in $\mathrm{M}_n(\mathbb{Q}_p)$ \cite[Section~3.1]{PlatonovRapinchuk1994}.
+
+(iii) The ring $\mathbb{Z}$, with the discrete topology, is a subspace of
+$\mathbb{R}$, so
+$\mathrm{GL}_n(\mathbb{Z})$ and $\mathrm{SL}_n(\mathbb{Z})$ are discrete subgroups
+of $\mathrm{GL}_n(\mathbb{R})$ and $\mathrm{SL}_n(\mathbb{R})$, by
+Propositions~\ref{prop:general-linear-groups}(ii)
+and~\ref{prop:special-linear-groups}(iii).
+\end{example}

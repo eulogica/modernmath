@@ -6,7 +6,11 @@ A profinite group is an inverse limit of finite groups
 theorem these are exactly the compact totally disconnected groups. They
 include the $p$-adic integers, the completions of residually finite groups in
 their profinite topology, and the Galois groups of infinite Galois
-extensions, whose closed subgroups correspond to the intermediate fields.
+extensions, whose closed subgroups correspond to the intermediate fields. Every
+closed subgroup of a profinite group is an intersection of open subgroups, a
+statement formalised in Mathlib, in the file
+`Mathlib/Topology/Algebra/ClopenNhdofOne.lean` (Nailin Guan, Yi Song,
+Xuchun Li and Bryan Wang).
 
 The last four subsections treat free profinite groups and the abstract finitely
 generated subgroups that they contain. Their main results come from a preprint of
@@ -63,6 +67,35 @@ groups $HU/U$ for $U$ the open normal subgroups of $G$
 (Section 5.1 of {cite}`EnglerPrestel2005`). For every closed normal subgroup $L$,
 the quotient $G/L$ is topologically isomorphic to the inverse limit of the
 finite groups $G/LU$ (Chapter III, §7, no. 3, Proposition 3(a) of {cite}`Bourbaki1989`).
+:::
+
+:::{prf:proposition} Closed subgroups as intersections of open subgroups
+:label: prop-profinite-closed-intersection
+
+Let $G$ be a profinite group. Every closed subgroup $H$ of $G$ is the
+intersection of the open subgroups of $G$ that contain $H$
+(Proposition 2.1.4(d) of {cite}`RibesZalesskii2010`).
+:::
+
+:::{prf:proof}
+The open normal subgroups $U$ of $G$ form a basis of neighbourhoods of $e_G$
+({prf:ref}`thm-profinite-characterisation`), so $H$, being closed, is the
+intersection of the sets $HU$ ({prf:ref}`prop-closures-in-groups`). Since
+$U$ is normal, $HU$ is a subgroup, and it is open because it contains $U$
+({prf:ref}`prop-operations-open-subgroups`(i)).
+:::
+
+:::{prf:corollary} Closed normal subgroups
+:label: cor-profinite-closed-normal-intersection
+
+Every closed normal subgroup $H$ of a profinite group $G$ is the intersection
+of the open normal subgroups of $G$ that contain $H$
+(Proposition 2.1.4(d) of {cite}`RibesZalesskii2010`).
+:::
+
+:::{prf:proof}
+In the proof of {prf:ref}`prop-profinite-closed-intersection` the
+subgroups $HU$ are normal when $H$ is.
 :::
 
 :::{prf:example} $p$-adic integers

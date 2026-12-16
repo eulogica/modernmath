@@ -7,9 +7,14 @@ quotient by a normal subgroup is Hausdorff exactly when the subgroup is
 closed. The first isomorphism theorem holds in the form that a continuous
 surjective homomorphism induces a continuous isomorphism from the quotient by
 its kernel, which is a topological isomorphism exactly when the homomorphism
-is open. The metrizable case, for Polish groups, is in
+is open. So the short exact sequences of topological groups are, up to
+topological isomorphism, those given by a closed normal subgroup and the
+quotient by it; the quotient by the closure of the commutator subgroup is the
+largest Hausdorff abelian quotient. The metrizable case, for Polish groups, is in
 [](#sec-subgroups-quotients). The statements on the induced topology
-of a subgroup, on open, closed and discrete subgroups and on strict morphisms
+of a subgroup, on open, closed and discrete subgroups and on strict morphisms,
+the definitions of short exact sequences and of the topological abelianisation,
+and the sequence given by a closed normal subgroup
 are formalised in Mathlib, in the files
 `Mathlib/Topology/Algebra/Group/Basic.lean` and
 `Mathlib/Topology/Algebra/Group/Neighborhood.lean` (Johannes Hölzl, Mario
@@ -17,9 +22,12 @@ Carneiro and Patrick Massot), `Mathlib/Topology/Algebra/OpenSubgroup.lean`
 (Johan Commelin, Nailin Guan, Yi Song and Xuchun Li),
 `Mathlib/Topology/Algebra/Group/ClosedSubgroup.lean` (Nailin Guan),
 `Mathlib/Topology/Algebra/IsUniformGroup/DiscreteSubgroup.lean` (David
-Loeffler), and `Mathlib/Topology/Maps/Strict/Basic.lean` and
+Loeffler), `Mathlib/Topology/Maps/Strict/Basic.lean` and
 `Mathlib/Topology/Maps/Strict/Group.lean` (Ziyan Wei and Anatole
-Dedecker).
+Dedecker), `Mathlib/Topology/Algebra/Group/Extension.lean` (Thomas
+Browning), and
+`Mathlib/Topology/Algebra/Group/TopologicalAbelianization.lean` (María
+Inés de Frutos-Fernández).
 
 :::{prf:proposition} Subgroups
 :label: prop-topological-subgroups
@@ -192,6 +200,20 @@ in $K$ ({prf:ref}`prop-open-subgroups`(ii)). Since
 $\{e_G\}$ is open in $H$ and $H$ is open in $K$, $\{e_G\}$ is open in $K$, so
 $K$ is discrete ({prf:ref}`prop-translations`). The last assertion is
 the case $K=G$.
+:::
+
+:::{prf:corollary} Discreteness and commensurable subgroups
+:label: cor-commensurable-discrete
+
+Let $G$ be a Hausdorff topological group, and let $H$ and $K$ be subgroups of
+$G$ that are *commensurable*, that is, $H\cap K$ has finite index in $H$
+and in $K$. Then $H$ is discrete if and only if $K$ is discrete.
+:::
+
+:::{prf:proof}
+By {prf:ref}`prop-finite-index-discrete`, applied to the inclusions of
+$H\cap K$ in $H$ and in $K$, each of $H$ and $K$ is discrete if and only if
+$H\cap K$ is.
 :::
 
 :::{prf:proposition} Extension of identities
@@ -373,6 +395,165 @@ irrational, $H/(H\cap N)$ is discrete while $(H+N)/N$ is not
 (Chapter III, §2, no. 7 of {cite}`Bourbaki1989`). It is a topological isomorphism
 when $N$ is compact and $H$ is closed
 (Chapter III, §4, no. 1, Corollary 3 to Proposition 1 of {cite}`Bourbaki1989`).
+:::
+
+:::{prf:definition} Short exact sequences
+:label: def-short-exact-sequence-topological-groups
+
+A *short exact sequence* of topological groups
+$$
+1\longrightarrow A\xrightarrow{\ \varphi\ }B\xrightarrow{\ \psi\ }C\longrightarrow1
+$$
+consists of topological groups $A$, $B$ and $C$, a homomorphism
+$\varphi\colon A\to B$ that is a homeomorphism of $A$ onto a closed subgroup of
+$B$, and a continuous, open and surjective homomorphism $\psi\colon B\to C$ with
+$\ker\psi=\varphi(A)$; the group $B$ is then an *extension* of $C$ by $A$.
+Bello, Chasco, Domínguez and Tkachenko define the extensions of topological
+abelian groups as the algebraic short exact sequences in which $\varphi$ and
+$\psi$ are continuous, and open as maps onto their images
+(Section 1 of {cite}`BelloChascoDominguezTkachenko2016`). When $C$ is Hausdorff the
+two definitions agree for abelian groups, since $\varphi(A)=\psi^{-1}(e_C)$ is
+then closed in $B$.
+:::
+
+:::{prf:proposition} Extensions by closed normal subgroups
+:label: prop-closed-normal-subgroup-extension
+
+Let $G$ be a topological group and $N$ a closed normal subgroup of $G$, with
+the induced topology. The inclusion of $N$ in $G$ and the canonical projection
+of $G$ onto $G/N$ form a short exact sequence of topological groups
+$$
+1\longrightarrow N\longrightarrow G\longrightarrow G/N\longrightarrow1 .
+$$
+:::
+
+:::{prf:proof}
+The inclusion is a homeomorphism of $N$ onto the closed subgroup $N$ of $G$, by
+the definition of the induced topology. The canonical projection is continuous,
+open and surjective ({prf:ref}`prop-quotient-groups`), and its kernel is
+$N$.
+:::
+
+:::{prf:proposition} Short exact sequences up to isomorphism
+:label: prop-short-exact-sequence-quotient
+
+Let $1\to A\xrightarrow{\varphi}B\xrightarrow{\psi}C\to1$ be a short exact
+sequence of topological groups. Then $N=\varphi(A)$ is a closed normal subgroup
+of $B$, $\varphi$ is a topological isomorphism of $A$ onto $N$, and $\psi$
+induces a topological isomorphism of $B/N$ onto $C$
+(Theorem 3.2.3 of {cite}`AussenhoferDikranjanGiordanoBruno2022`). In particular $C$
+is Hausdorff, and $B$ is Hausdorff if and only if $A$ is.
+:::
+
+:::{prf:proof}
+The subgroup $N$ is closed, by definition, and normal, being the kernel of
+$\psi$; and $\varphi$ is a homeomorphism of $A$ onto $N$, by definition. Since
+$\psi$ is open, it induces a topological isomorphism of $B/N$ onto $C$
+({prf:ref}`thm-first-isomorphism-theorem`), so $C$ is Hausdorff
+({prf:ref}`prop-quotient-groups`). If $B$ is Hausdorff, so is its
+subspace $N$, which is homeomorphic to $A$. If $A$ is Hausdorff, then
+$\{e_B\}$ is closed in $N$, and $N$ is closed in $B$, so $\{e_B\}$ is closed in
+$B$, and $B$ is Hausdorff ({prf:ref}`prop-quotient-groups`, for the
+trivial subgroup).
+:::
+
+:::{prf:definition} Topological abelianisation
+:label: def-topological-abelianisation
+
+Let $G$ be a topological group and $[G,G]$ its commutator subgroup, the
+subgroup generated by the commutators $xyx^{-1}y^{-1}$ with $x,y\in G$. Its
+closure $\overline{[G,G]}$ is a closed normal subgroup of $G$
+({prf:ref}`prop-closures-in-groups`), and the *topological
+abelianisation* of $G$ is the quotient
+$$
+G^{\mathrm{ab}}=G/\overline{[G,G]}
+$$
+with the quotient topology; for profinite groups, see
+Chapter IV, §1, Exercise 5 of {cite}`Neukirch1999`. It is a Hausdorff abelian
+topological group ({prf:ref}`prop-quotient-groups`). If $[G,G]$ is
+closed, for instance if $G$ is discrete, it is the quotient $G/[G,G]$. Gao and
+Xuan use the name for one such quotient, of a completion of a free group
+(the paragraph after the proof of Corollary 4.2 of {cite}`GaoXuan2014`).
+:::
+
+:::{prf:proposition} Universal property of the topological abelianisation
+:label: prop-topological-abelianisation
+
+Let $G$ be a topological group and $q\colon G\to G^{\mathrm{ab}}$ the canonical
+projection. For every continuous homomorphism $f$ of $G$ into a Hausdorff
+abelian topological group $A$ there is a unique homomorphism
+$\bar f\colon G^{\mathrm{ab}}\to A$ with $f=\bar f\circ q$, and $\bar f$ is
+continuous. For profinite groups $G$ and $A$ this is
+Chapter IV, §1, Exercise 5 of {cite}`Neukirch1999`. Consequently every continuous
+homomorphism $g\colon G\to H$ of topological groups induces a continuous
+homomorphism $G^{\mathrm{ab}}\to H^{\mathrm{ab}}$.
+:::
+
+:::{prf:proof}
+Since $A$ is abelian, $\ker f$ contains every commutator, and since $A$ is
+Hausdorff, $\ker f=f^{-1}(e_A)$ is closed; so $\ker f$ contains
+$\overline{[G,G]}$. Hence $f$ factors through $q$, in a unique way because $q$
+is surjective, and the factor is continuous
+({prf:ref}`prop-quotient-groups`). For the last assertion take for $f$
+the composite of $g$ with the projection of $H$ onto $H^{\mathrm{ab}}$.
+:::
+
+:::{prf:example} Commutator subgroups that are not closed
+:label: ex-commutator-subgroup-not-closed
+
+Let $\pi\colon\mathbb{R}\to\mathbb{T}=\mathbb{R}/\mathbb{Z}$ be the canonical
+projection and $\theta$ an irrational number. With the multiplication
+$$
+(x_1,x_2,t_1,t_2)(x_1',x_2',t_1',t_2')
+=\bigl(x_1+x_1',\,x_2+x_2',\,t_1+t_1'+\pi(x_2x_1'),\,t_2+t_2'+\pi(\theta x_2x_1')\bigr)
+$$
+the space $G=\mathbb{R}^2\times\mathbb{T}^2$ is a topological group whose
+commutator subgroup is not closed
+(Chapter III, §4, Exercise 20 of {cite}`Bourbaki1989`). Precisely,
+$[G,G]=\{0\}\times L$ with $L=\{(\pi(r),\pi(\theta r)):r\in\mathbb{R}\}$, the
+closure of $[G,G]$ is $\{0\}\times\mathbb{T}^2$, and $G^{\mathrm{ab}}$ is
+topologically isomorphic to $\mathbb{R}^2$, while the quotient $G/[G,G]$ is
+not Hausdorff. Another example is the orthogonal group $\mathrm{O}_2(\mathbb{Q})$
+with the topology induced by $\mathbb{Q}^4$: its commutator subgroup is not
+closed, and the closure is $\mathrm{SO}_2(\mathbb{Q})$
+(Chapter III, §2, Exercise 6 of {cite}`Bourbaki1989`).
+:::
+
+:::{prf:proof}
+For the first group, let $g=(x_1,x_2,t_1,t_2)$ and
+$g'=(x_1',x_2',t_1',t_2')$. The elements $(0,0,s_1,s_2)$ are central, and $gg'$
+is the product of $g'g$ and $(0,0,\pi(r),\pi(\theta r))$ with
+$r=x_2x_1'-x_2'x_1$, so this central element is the commutator
+$gg'g^{-1}g'^{-1}$. Every real number is a value of $r$, and $L$ is a subgroup
+of $\mathbb{T}^2$, so $[G,G]=\{0\}\times L$. The closure $\overline{L}$ contains
+the elements $(\pi(n),\pi(\theta n))=(0,\pi(\theta n))$ for $n\in\mathbb{Z}$;
+the subgroup $\pi(\theta\mathbb{Z})$ of the circle group $\mathbb{T}$ is
+infinite, hence dense ({prf:ref}`ex-subgroups-of-reals`), so
+$\{0\}\times\mathbb{T}\subseteq\overline{L}$. Since $\overline{L}$ is a subgroup
+({prf:ref}`prop-closures-in-groups`) and $\pi$ is surjective,
+$\overline{L}=\mathbb{T}^2$. But $L\neq\mathbb{T}^2$: if
+$(\pi(r),\pi(\theta r))=(0,\pi(\tfrac12))$, then $r$ is an integer and
+$\theta r-\tfrac12$ is an integer, so $r\neq0$ and $\theta$ is rational. Finally
+$(x_1,x_2,t_1,t_2)\mapsto(x_1,x_2)$ is a continuous, open and surjective
+homomorphism of $G$ onto $\mathbb{R}^2$ with kernel $\{0\}\times\mathbb{T}^2$
+({prf:ref}`thm-first-isomorphism-theorem`), and $G/[G,G]$ is not Hausdorff,
+since $[G,G]$ is not closed ({prf:ref}`prop-quotient-groups`).
+
+Now let $G=\mathrm{O}_2(\mathbb{Q})$. The elements of $\mathrm{SO}_2(\mathbb{Q})$ are
+rotations and commute with each other, and the other elements of $G$ are
+reflections. If $\sigma$ is a reflection and $\rho$ a rotation, then
+$\sigma\rho\sigma^{-1}=\rho^{-1}$, so $\sigma\rho\sigma^{-1}\rho^{-1}=\rho^{-2}$; and
+if $\sigma$ and $\tau$ are reflections, then $\sigma\tau$ is a rotation and
+$\sigma\tau\sigma^{-1}\tau^{-1}=(\sigma\tau)^2$. So
+$[G,G]=\{\rho^2:\rho\in\mathrm{SO}_2(\mathbb{Q})\}$. The rotation by $\pi/2$ lies in
+$\mathrm{SO}_2(\mathbb{Q})$ but not in $[G,G]$, since the rotations of which it is the
+square, those by $\pi/4$ and $5\pi/4$, have irrational entries. There are
+infinitely many pairs $(a,b)$ of rational numbers with $a^2+b^2=1$, and at most
+two rotations have the same square, so $[G,G]$ is an infinite subgroup of the
+circle group $\mathrm{SO}_2(\mathbb{R})$, hence dense in it
+({prf:ref}`ex-subgroups-of-reals`). So $[G,G]$ is dense in
+$\mathrm{SO}_2(\mathbb{Q})$, which is closed in $G$, as the kernel of the
+determinant.
 :::
 
 :::{prf:proposition} Products

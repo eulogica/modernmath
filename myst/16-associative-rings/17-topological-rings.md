@@ -7,7 +7,9 @@ topological group, and a filter of neighbourhoods of $0$ determines the
 topology. Ideals, quotients, products and completions behave as for groups:
 every Hausdorff topological ring is a dense subring of a complete one, unique
 up to isomorphism. Topological modules over a topological ring are defined in
-the same way.
+the same way. The invertible elements of a topological ring form a topological
+group, for a topology that can be finer than the induced one
+([](#sec-groups-of-units)).
 
 :::{prf:definition} Topological ring
 :label: def-topological-ring
