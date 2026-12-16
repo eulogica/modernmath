@@ -10,9 +10,10 @@ is $\boldsymbol{\Pi}^0_3$; and in a separable Hilbert space every
 $\boldsymbol{\Pi}^0_3$ set of real numbers is the trace of such a set on a line.
 
 Ives proved that the derivative is injective with closed range, and that the inverse map has a
-derivative in the directions of the range \cite{Ives1998}. The first example of a derivative that
-is not onto, and the way of composing maps that produces it, are also due to Ives, and were
-developed further by Ives and Preiss \cite{IvesPreiss2000}. The theorem on functions of one real
+derivative in the directions of the range \cite{Ives1998}. The example given here of a bi-Lipschitz
+bijection that is G\^ateaux differentiable everywhere and whose derivative at one point is not onto,
+and the way of composing maps that produces it, are also due to Ives \cite{Ives1998}; Ives and Preiss
+developed them further \cite{IvesPreiss2000}. The theorem on functions of one real
 variable quoted below is Zahorski's. The other results, among them those on Borel complexity and
 on maps that depend on a real parameter, are from a preprint of Lupini posted on Zenodo
 \cite{LupiniLineTraces2026}, which has not been refereed; they are proved here by its arguments.
@@ -147,8 +148,8 @@ non-differentiability; see the remark after \cite[Theorem~3]{Zahorski1946}. At t
 point the inverse map is not differentiable either, by
 Proposition~\ref{prop:inverse-directional-derivative} applied to the inverse map. Compare
 Theorem~\ref{thm:pi03-line-traces}, where the map itself is differentiable everywhere, and the set
-of the parameters on a line at which its inverse has no derivative in the direction $u$ need not be
-null: the vector $u$ need not be tangent to the line \cite[Section~1]{LupiniLineTraces2026}.
+of the parameters on a line at which its inverse has no derivative in a fixed direction $u$ need not
+be null: there $u$ need not be tangent to the line. See \cite[Section~1]{LupiniLineTraces2026}.
 \end{remark}
 
 \subsection{Rotations that stop at a given scale}\label{sec:stopped-cycles}
@@ -158,7 +159,7 @@ whose derivative at $0$ is onto when $z$ belongs to a given $\boldsymbol{\Sigma}
 unilateral shift for the other $z$.
 
 \begin{definition}[The shift and permutations of the coordinates]\label{def:coordinate-permutations}
-\uses{def:hilbert-space, def:orthonormal-basis}
+\uses{def:hilbert-space, def:orthonormal-basis, def:operator-norm}
 Let $H=\ell^2$ be the real Hilbert space of the square summable sequences $v=(v_j)_{j\geq1}$, with
 the standard orthonormal basis $(e_j)_{j\geq1}$. The \emph{unilateral shift} $S\in B(H)$ is the
 isometry with $Se_j=e_{j+1}$; its range is $e_1^\perp$. A permutation $p$ of the indices acts on $H$ by
@@ -204,8 +205,9 @@ such that
 \item $T$ is the permutation of the coordinates by $p$ on the ball $\|v\|\leq r/2$;
 \item $T$ and $T^{-1}$ are of class $C^1$, with Lipschitz constants at most $144$.
 \end{enumerate}
-This is \cite[Lemma~3.3.4]{Ives1998}, where (4) is proved with the Fr\'echet derivative away from $0$
-in place of the class $C^1$; for the class $C^1$ see \cite[Section~3.1]{LupiniLineTraces2026}.
+This is \cite[Lemma~3.3.4]{Ives1998}, where $T$ is shown to be Fr\'echet differentiable away from $0$,
+in place of the class $C^1$ in (4); for the class $C^1$ of $T$ and $T^{-1}$ see
+\cite[Section~3.1]{LupiniLineTraces2026}.
 \end{lemma}
 
 \begin{proof}
@@ -250,7 +252,7 @@ for the inverses is the same.
 \end{proof}
 
 \begin{lemma}\label{lem:radius-dependence}
-\uses{def:radial-three-cycles}
+\uses{def:radial-three-cycles, def:coordinate-permutations}
 Let $p$ be a triple of distinct indices, $r,s\geq0$ and $v\in H$. Then
 $\|T_{p,r}(v)-T_{p,s}(v)\|\leq10|r-s|$, and the same holds for the inverses. If $\mathbf{r}$ and
 $\mathbf{s}$ are sequences in $[0,\infty)$, then
@@ -263,7 +265,7 @@ and the same holds for the inverses \cite[Lemma~3.1]{LupiniLineTraces2026}.
 
 \begin{proof}
 \uses{def:radial-three-cycles, lem:radial-three-cycles}
-For $v=0$ both sides are $0$. Let $t=\|v\|>0$. The function $r\mapsto t\,a(t/r)$, with the value $0$ at $r=0$, is continuous on
+For $v=0$ the left-hand sides are $0$. Let $t=\|v\|>0$. The function $r\mapsto t\,a(t/r)$, with the value $0$ at $r=0$, is continuous on
 $[0,\infty)$, and for $r>0$ its derivative is $-a'(t/r)(t/r)^2$. This vanishes unless
 $1/2<t/r<1$, and its absolute value is at most $5$. So the angles that define $T_{p,r}(v)$ and
 $T_{p,s}(v)$ differ by at most $5|r-s|/t$, where the angle for the radius $0$ is $0$. The norm of
@@ -436,7 +438,7 @@ The space $E$ does not depend on $A$.
 \end{definition}
 
 \begin{proposition}\label{prop:line-trace-map}
-\uses{def:line-trace-map, def:derivative-range-sets, def:gateaux-derivative, prop:stopped-cycles}
+\uses{def:line-trace-map, def:coordinate-permutations, def:derivative-range-sets, def:gateaux-derivative, prop:stopped-cycles}
 The map $g$ of Definition~\ref{def:line-trace-map} is a bi-Lipschitz bijection of $E$ onto itself
 and is G\^ateaux differentiable at every point. At $y=(x_0,(x_m)_{m\geq1},\rho,\sigma,z)$ its
 derivative maps $(v_0,(v_m)_{m\geq1},\alpha,\beta,\gamma)$ to
@@ -454,7 +456,7 @@ This is \cite[Proposition~4.1]{LupiniLineTraces2026}.
 \end{proposition}
 
 \begin{proof}
-\uses{def:line-trace-map, def:derivative-range-sets, prop:stopped-cycles, ex:shift-derivative}
+\uses{def:line-trace-map, def:coordinate-permutations, def:derivative-range-sets, prop:stopped-cycles, ex:shift-derivative}
 Let $g_0$ be the map defined by the same formula without the terms that contain $h$. It maps $E$ into
 $E$, because $q_*$ and the maps $q_{m,z}$ preserve the norm. By (1) and (2) of
 Proposition~\ref{prop:stopped-cycles},
@@ -462,18 +464,17 @@ Proposition~\ref{prop:stopped-cycles},
  \|q_{m,z}(x_m)-q_{m,w}(x_m')\|\leq144\,\|x_m-x_m'\|+8\delta_m|z-w|
  \qquad(m\geq1),
 \]
-and $\operatorname{Lip}(q_*)\leq144$. Since $\sum_m\delta_m^2<\infty$, the map $g_0$ is Lipschitz. The same estimate holds for the inverse maps, so
-$g_0$ is bijective with a Lipschitz inverse, which is given by the maps $q_*^{-1}$ and $q_{m,z}^{-1}$.
+and $\operatorname{Lip}(q_*)\leq144$. Since $\sum_m\delta_m^2<\infty$, the map $g_0$ is Lipschitz. The
+same estimate holds for the inverse maps, so $g_0$ is bijective with a Lipschitz inverse, which is given by the maps $q_*^{-1}$ and $q_{m,z}^{-1}$.
 The map $g$ is the composition of $g_0$ with the map that adds $h(\rho)e_1$ to $x_0$ and
 $\delta_mh(\sigma)e_1$ to $x_m$. This one is Lipschitz, because $\operatorname{Lip}(h)\leq1$ and
 $\sum_m\delta_m^2<\infty$, and so is its inverse, which subtracts the same terms. So $g$ is a
 bi-Lipschitz bijection.
 
-Fix $y$ and the direction $(v_0,(v_m)_{m\geq1},\alpha,\beta,\gamma)$. By (3) and (4) of
-Proposition~\ref{prop:stopped-cycles}, for $m\geq1$ the $m$-th component of the difference quotient of
-$g_0$ converges to $L_mv_m+\gamma k_m$ as $t\to0$, where $k_m=0$ if $x_m=0$; and its norm is at most
-$144\,\|v_m\|+8\delta_m|\gamma|$ for every $t\neq0$. The component with the index $0$ converges to
-$L_0v_0$ by Example~\ref{ex:shift-derivative}. These bounds are square summable in $m$ and do not
+Fix $y$ and the direction $(v_0,(v_m)_{m\geq1},\alpha,\beta,\gamma)$. The component with the index $0$
+of the difference quotient of $g_0$ converges to $L_0v_0$ by Example~\ref{ex:shift-derivative}. By (3)
+and (4) of Proposition~\ref{prop:stopped-cycles}, for $m\geq1$ the $m$-th component converges to $L_mv_m+\gamma k_m$ as $t\to0$, where $k_m=0$ if $x_m=0$; and its norm is at most
+$144\,\|v_m\|+8\delta_m|\gamma|$ for every $t\neq0$. These bounds are square summable in $m$ and do not
 depend on $t$, so the difference quotients converge in the norm of $E$; a similar argument for sums of
 functions of a real variable is in \cite[Proposition~9]{FowlerPreiss2009}. Adding the derivatives of the
 terms with $h$ gives the formula. Since $\|L_m\|\leq144$ and $\|k_m\|\leq8\delta_m$, it defines a bounded

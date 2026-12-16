@@ -11,9 +11,10 @@ is $\boldsymbol{\Pi}^0_3$; and in a separable Hilbert space every
 $\boldsymbol{\Pi}^0_3$ set of real numbers is the trace of such a set on a line.
 
 Ives proved that the derivative is injective with closed range, and that the inverse map has a
-derivative in the directions of the range {cite}`Ives1998`. The first example of a derivative that
-is not onto, and the way of composing maps that produces it, are also due to Ives, and were
-developed further by Ives and Preiss {cite}`IvesPreiss2000`. The theorem on functions of one real
+derivative in the directions of the range {cite}`Ives1998`. The example given here of a bi-Lipschitz
+bijection that is Gâteaux differentiable everywhere and whose derivative at one point is not onto,
+and the way of composing maps that produces it, are also due to Ives {cite}`Ives1998`; Ives and Preiss
+developed them further {cite}`IvesPreiss2000`. The theorem on functions of one real
 variable quoted below is Zahorski's. The other results, among them those on Borel complexity and
 on maps that depend on a real parameter, are from a preprint of Lupini posted on Zenodo
 {cite}`LupiniLineTraces2026`, which has not been refereed; they are proved here by its arguments.
@@ -160,8 +161,8 @@ non-differentiability; see the remark after Theorem 3 of {cite}`Zahorski1946`. A
 point the inverse map is not differentiable either, by
 {prf:ref}`prop-inverse-directional-derivative` applied to the inverse map. Compare
 {prf:ref}`thm-pi03-line-traces`, where the map itself is differentiable everywhere, and the set
-of the parameters on a line at which its inverse has no derivative in the direction $u$ need not be
-null: the vector $u$ need not be tangent to the line (Section 1 of {cite}`LupiniLineTraces2026`).
+of the parameters on a line at which its inverse has no derivative in a fixed direction $u$ need not
+be null: there $u$ need not be tangent to the line. See Section 1 of {cite}`LupiniLineTraces2026`.
 :::
 
 (sec-stopped-cycles)=
@@ -226,8 +227,9 @@ such that
 3. $T$ is the permutation of the coordinates by $p$ on the ball $\|v\|\leq r/2$;
 4. $T$ and $T^{-1}$ are of class $C^1$, with Lipschitz constants at most $144$.
 
-This is Lemma 3.3.4 of {cite}`Ives1998`, where (4) is proved with the Fréchet derivative away from $0$
-in place of the class $C^1$; for the class $C^1$ see Section 3.1 of {cite}`LupiniLineTraces2026`.
+This is Lemma 3.3.4 of {cite}`Ives1998`, where $T$ is shown to be Fréchet differentiable away from $0$,
+in place of the class $C^1$ in (4); for the class $C^1$ of $T$ and $T^{-1}$ see
+Section 3.1 of {cite}`LupiniLineTraces2026`.
 :::
 
 :::{prf:proof}
@@ -288,7 +290,7 @@ and the same holds for the inverses (Lemma 3.1 of {cite}`LupiniLineTraces2026`).
 :::
 
 :::{prf:proof}
-For $v=0$ both sides are $0$. Let $t=\|v\|>0$. The function $r\mapsto t\,a(t/r)$, with the value $0$ at $r=0$, is continuous on
+For $v=0$ the left-hand sides are $0$. Let $t=\|v\|>0$. The function $r\mapsto t\,a(t/r)$, with the value $0$ at $r=0$, is continuous on
 $[0,\infty)$, and for $r>0$ its derivative is $-a'(t/r)(t/r)^2$. This vanishes unless
 $1/2<t/r<1$, and its absolute value is at most $5$. So the angles that define $T_{p,r}(v)$ and
 $T_{p,s}(v)$ differ by at most $5|r-s|/t$, where the angle for the radius $0$ is $0$. The norm of
@@ -512,18 +514,17 @@ $$
  \qquad(m\geq1),
 $$
 
-and $\operatorname{Lip}(q_*)\leq144$. Since $\sum_m\delta_m^2<\infty$, the map $g_0$ is Lipschitz. The same estimate holds for the inverse maps, so
-$g_0$ is bijective with a Lipschitz inverse, which is given by the maps $q_*^{-1}$ and $q_{m,z}^{-1}$.
+and $\operatorname{Lip}(q_*)\leq144$. Since $\sum_m\delta_m^2<\infty$, the map $g_0$ is Lipschitz. The
+same estimate holds for the inverse maps, so $g_0$ is bijective with a Lipschitz inverse, which is given by the maps $q_*^{-1}$ and $q_{m,z}^{-1}$.
 The map $g$ is the composition of $g_0$ with the map that adds $h(\rho)e_1$ to $x_0$ and
 $\delta_mh(\sigma)e_1$ to $x_m$. This one is Lipschitz, because $\operatorname{Lip}(h)\leq1$ and
 $\sum_m\delta_m^2<\infty$, and so is its inverse, which subtracts the same terms. So $g$ is a
 bi-Lipschitz bijection.
 
-Fix $y$ and the direction $(v_0,(v_m)_{m\geq1},\alpha,\beta,\gamma)$. By (3) and (4) of
-{prf:ref}`prop-stopped-cycles`, for $m\geq1$ the $m$-th component of the difference quotient of
-$g_0$ converges to $L_mv_m+\gamma k_m$ as $t\to0$, where $k_m=0$ if $x_m=0$; and its norm is at most
-$144\,\|v_m\|+8\delta_m|\gamma|$ for every $t\neq0$. The component with the index $0$ converges to
-$L_0v_0$ by {prf:ref}`ex-shift-derivative`. These bounds are square summable in $m$ and do not
+Fix $y$ and the direction $(v_0,(v_m)_{m\geq1},\alpha,\beta,\gamma)$. The component with the index $0$
+of the difference quotient of $g_0$ converges to $L_0v_0$ by {prf:ref}`ex-shift-derivative`. By (3)
+and (4) of {prf:ref}`prop-stopped-cycles`, for $m\geq1$ the $m$-th component converges to $L_mv_m+\gamma k_m$ as $t\to0$, where $k_m=0$ if $x_m=0$; and its norm is at most
+$144\,\|v_m\|+8\delta_m|\gamma|$ for every $t\neq0$. These bounds are square summable in $m$ and do not
 depend on $t$, so the difference quotients converge in the norm of $E$; a similar argument for sums of
 functions of a real variable is in Proposition 9 of {cite}`FowlerPreiss2009`. Adding the derivatives of the
 terms with $h$ gives the formula. Since $\|L_m\|\leq144$ and $\|k_m\|\leq8\delta_m$, it defines a bounded
