@@ -1,3 +1,7 @@
+---
+description: "Borel reducibility compares classification problems by maps between equivalence relations. Learn the definitions of reductions and embeddings."
+---
+
 (sec-borel-reducibility)=
 # Borel reducibility
 

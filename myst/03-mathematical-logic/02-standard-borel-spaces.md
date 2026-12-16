@@ -1,3 +1,7 @@
+---
+description: "Standard Borel spaces, Borel sets and maps, and why every uncountable standard Borel space is Borel isomorphic to a Borel subset of the real line."
+---
+
 (sec-standard-borel)=
 # Standard Borel spaces
 
