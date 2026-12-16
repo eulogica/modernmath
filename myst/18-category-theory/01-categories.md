@@ -1,5 +1,9 @@
+---
+description: "Categories, objects and morphisms, with identity arrows, composition, opposite categories, and examples from groups, spaces and modules."
+---
+
 (sec-categories)=
-# Categories
+# Categories, objects and morphisms
 
 A category consists of objects and of morphisms between them, with an
 associative composition that has identities. Groups and homomorphisms,

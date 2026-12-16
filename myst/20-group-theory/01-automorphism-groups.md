@@ -1,5 +1,15 @@
+---
+description: "Automorphism groups of countable structures, their pointwise convergence topology, non-Archimedean Polish groups, the infinite symmetric group and the small index property."
+---
+
 (sec-automorphism-groups)=
 # Automorphism groups of countable structures
+
+An automorphism group collects the symmetries of a structure under composition.
+For a graph, its elements are permutations of the vertices that preserve
+adjacency in both directions. When the underlying set is countable, the
+pointwise convergence topology describes agreement on finite sets of points
+({prf:ref}`def-automorphism-group`).
 
 The closed subgroups of $S_\infty$ are exactly the automorphism groups of
 countable structures in countable relational languages. This is the bridge

@@ -1,3 +1,7 @@
+---
+description: "The classical sequence and function spaces in Banach space theory, including ℓᵖ, c₀, Lᵖ and C(K), with their norms and separability."
+---
+
 (sec-classical-spaces)=
 # The classical spaces
 

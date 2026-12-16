@@ -1,5 +1,16 @@
+---
+description: "Continuous unitary representations into the unitary group of a Hilbert space: irreducibility, group C*-algebras, the unitary dual and Fell topology."
+---
+
 (sec-unitary-duals)=
-# Unitary representations and the dual of a locally compact group
+# Unitary groups, representations and the unitary dual
+
+The unitary group $U(H)$ consists of the surjective linear maps of a complex
+Hilbert space $H$ that preserve its inner product, with composition as the
+group operation. In finite dimension this is the group $U(n)$ of unitary
+matrices. A unitary representation describes a group by its action through
+these operators ({prf:ref}`def-unitary-representation`). The strong operator topology
+on $U(H)$ is discussed among the examples in the entry on Polish groups ([](#sec-polish-groups)).
 
 A unitary representation of a locally compact group is the same thing as a
 nondegenerate representation of its group C*-algebra. The dual of the group, the

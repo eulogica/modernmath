@@ -1,3 +1,7 @@
+---
+description: "Polish groups: definition, compatible metrics, the Birkhoff–Kakutani theorem, and examples from permutations, isometries, homeomorphisms and unitary operators."
+---
+
 (sec-polish-groups)=
 # Polish groups
 

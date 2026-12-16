@@ -1,3 +1,7 @@
+---
+description: "Group rings of ordered groups: the definition of a group ring, zero divisors, units, the zero divisor conjecture and the Mal'cev–Neumann construction."
+---
+
 (sec-group-rings)=
 # Orders and group rings
 

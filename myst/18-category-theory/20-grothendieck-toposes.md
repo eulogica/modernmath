@@ -1,3 +1,7 @@
+---
+description: "Grothendieck toposes as categories of sheaves on sites, the associated sheaf functor, Giraud's theorem and Grothendieck abelian categories."
+---
+
 (sec-grothendieck-toposes)=
 # Sheaves on a site and Grothendieck toposes
 
