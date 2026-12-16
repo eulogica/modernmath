@@ -19,7 +19,8 @@ $C\cap(-C)=\{0\}$. One writes $x\leq y$ if $y-x\in C$; this is a partial order o
 $X$, preserved by translations and by multiplication by positive scalars, and the
 elements of $C$ are called \emph{positive}. A sequence $(x_n)$ is
 \emph{increasing} if $x_n\leq x_{n+1}$ for all $n$, and \emph{decreasing} if
-$x_{n+1}\leq x_n$ for all $n$. The \emph{dual wedge} is
+$x_{n+1}\leq x_n$ for all $n$; similarly a net $(x_i)$ is \emph{increasing} if
+$x_i\leq x_j$ for $i\leq j$. The \emph{dual wedge} is
 \[
  C^*=\{f\in X^*:f(x)\geq0\text{ for every }x\in C\},
 \]
@@ -28,7 +29,7 @@ whose elements are the \emph{positive functionals}, and the \emph{bidual wedge} 
  C^{**}=\{\Phi\in X^{**}:\Phi(f)\geq0\text{ for every }f\in C^*\}.
 \]
 Both are closed under sums and under multiplication by non-negative scalars, but
-they need not be pointed \cite[Section~1]{Gluck2025}.
+they need not be pointed; see \cite[Section~1 and Examples~5.3]{Gluck2025}.
 \end{definition}
 
 \begin{lemma}[The distance to the cone]\label{lem:order-distance-norm}
@@ -36,9 +37,9 @@ they need not be pointed \cite[Section~1]{Gluck2025}.
 Let $X$ be an ordered Banach space with cone $C$, and let
 $H=\{f\in C^*:\|f\|\leq1\}$. For every $x\in X$,
 \[
- \operatorname{dist}(x,-C)=\max_{f\in H}f(x)
+ \operatorname{dist}(x,-C)=\max_{f\in H}f(x);
 \]
-\cite[Theorem~2.1 and Lemma~2.2]{RobinsonYamamuro1983}. Hence $x\in C$ if and only if
+see \cite[Theorem~2.1 and Lemma~2.2]{RobinsonYamamuro1983}. Hence $x\in C$ if and only if
 $f(x)\geq0$ for every $f\in C^*$, and
 \[
  q_C(x)=\max\{\operatorname{dist}(x,C),\operatorname{dist}(x,-C)\}
@@ -49,7 +50,7 @@ $q_C(x)\leq q_C(y)\leq\|y\|$.
 \end{lemma}
 
 \begin{proof}
-\uses{def:ordered-banach-space, thm:separation, thm:banach-alaoglu}
+\uses{def:ordered-banach-space, def:weak-star-topology, thm:separation, thm:banach-alaoglu}
 The set $H$ contains $0$ and is a weak* closed subset of the unit ball of $X^*$, so it
 is weak* compact (Theorem~\ref{thm:banach-alaoglu}) and the maxima exist. For $f\in H$
 and $c\in C$ we have $f(x)\leq f(x+c)\leq\|x+c\|$, so
@@ -78,7 +79,7 @@ and $q_C$ is its symmetrisation. In general $X$ is not complete for $q_C$.
 \begin{definition}[Normal cone]\label{def:normal-cone}
 \uses{def:ordered-banach-space}
 The cone $C$ of an ordered Banach space is \emph{normal} if there is a constant
-$N$ such that $0\leq x\leq y$ implies $\|x\|\leq N\|y\|$
+$N\geq0$ such that $0\leq x\leq y$ implies $\|x\|\leq N\|y\|$
 \cite[Section~1]{Gluck2025}; we then say that $C$ is normal with constant $N$.
 \end{definition}
 
@@ -90,14 +91,14 @@ $1\leq p\leq\infty$, is normal with constant $1$.
 The cone $C$ of an ordered Banach space $X$ is normal if and only if the norm $q_C$ of
 Lemma~\ref{lem:order-distance-norm} is equivalent to the norm of $X$. More precisely,
 if $C$ is normal with constant $N$, then $\|x\|\leq(2N+1)q_C(x)$ for every $x\in X$;
-and if $\|x\|\leq Mq_C(x)$ for every $x\in X$, then $C$ is normal with constant $M$
-\cite[Proposition~3.1]{LupiniDini2026}.
+and if $M\geq0$ and $\|x\|\leq Mq_C(x)$ for every $x\in X$, then $C$ is normal with
+constant $M$ \cite[proof of Proposition~3.1]{LupiniDini2026}. For $N=1$ the first
+inequality is contained in \cite[Theorem~3.8]{RobinsonYamamuro1983}.
 \end{proposition}
 
 \begin{proof}
 \uses{def:normal-cone, lem:order-distance-norm}
-The argument is that of \cite[proof of Theorem~3.8, the implication from (1) to
-(2)]{RobinsonYamamuro1983}. Let $C$ be normal with constant $N$, let $x\in X$ and
+The argument is the one given for $N=1$ in \cite[Theorem~3.8]{RobinsonYamamuro1983}. Let $C$ be normal with constant $N$, let $x\in X$ and
 $\varepsilon>0$, and choose $a,b\in C$ with $\|a-x\|\leq q_C(x)+\varepsilon$ and
 $\|b+x\|\leq q_C(x)+\varepsilon$. Since $0\leq a\leq a+b$ and
 $a+b=(a-x)+(b+x)$,
@@ -124,7 +125,7 @@ equivalence of (1) and (3) is in \cite[Proposition~5.1]{Gluck2025}.
 \end{theorem}
 
 \begin{proof}
-\uses{def:normal-cone, lem:order-distance-norm, prop:normal-cone-norm, thm:separation, thm:banach-alaoglu, prop:weak-continuous-functionals, cor:weakly-bounded}
+\uses{def:normal-cone, lem:order-distance-norm, prop:normal-cone-norm, def:weak-star-topology, thm:separation, thm:banach-alaoglu, prop:weak-continuous-functionals, cor:weakly-bounded}
 Let $H=\{f\in C^*:\|f\|\leq1\}$, and let $q_C$ be the norm of
 Lemma~\ref{lem:order-distance-norm}.
 
@@ -161,8 +162,8 @@ that is not normal \cite[Lemma~1]{Nemeth1988}.
 
 \begin{proof}
 \uses{def:normal-cone, def:schauder-basis, def:basic-sequence, thm:basic-sequences-exist}
-Let $(e_i)$ be a basic sequence of unit vectors in the space $X$
-(Theorem~\ref{thm:basic-sequences-exist}), $E$ its closed linear span and
+Let $(e_i)$ be a basic sequence in the space $X$ (Theorem~\ref{thm:basic-sequences-exist}),
+normalised so that $\|e_i\|=1$ for every $i$, $E$ its closed linear span and
 $e_i^*\in E^*$ its biorthogonal functionals. Put
 \[
  C=\{x\in E:e_{2n}^*(x)\geq0\text{ and }
@@ -172,15 +173,22 @@ This is a closed convex cone. If $x$ and $-x$ are in $C$, then $e_{2n}^*(x)=0$ a
 $e_{2n-1}^*(x)=0$ for every $n$, so $x=0$. The vectors $e_{2n-1}$ and
 $(n+1)^{-1}e_{2n}-e_{2n-1}$ belong to $C$, so
 $0\leq e_{2n-1}\leq(n+1)^{-1}e_{2n}$, and these two elements have norms $1$ and
-$(n+1)^{-1}$. So $C$ is not normal. It is generated, as a closed cone, by these vectors,
-as in \cite[proof of Lemma~1]{Nemeth1988}.
+$(n+1)^{-1}$. So $C$ is not normal.
+
+The cone $C$ is the closed cone generated by these vectors, since for $x\in C$ the sum of the
+first $2m$ terms of the expansion of $x$ is
+\[
+ \sum_{n=1}^m\Bigl(\bigl(e_{2n-1}^*(x)+(n+1)e_{2n}^*(x)\bigr)e_{2n-1}
+ +(n+1)e_{2n}^*(x)\bigl((n+1)^{-1}e_{2n}-e_{2n-1}\bigr)\Bigr),
+\]
+and these sums converge to $x$; this is how N\'emeth defines it in \cite[Lemma~1]{Nemeth1988}.
 \end{proof}
 
 \begin{theorem}[Dini's theorem for normal cones]\label{thm:dini-normal-cone}
 \uses{def:normal-cone, def:weak-topology}
 Let $X$ be an ordered Banach space with normal cone. Every increasing sequence of $X$
-that converges weakly converges in norm \cite{Weston1957},
-\cite[Theorem~1]{WongNg1975}; the same holds for increasing nets
+that converges weakly converges in norm; see \cite[p.~477]{Weston1957} and
+\cite[Theorem~1]{WongNg1975}. The same holds for increasing nets; see
 \cite[Corollary~4.2]{Gluck2025}.
 \end{theorem}
 
@@ -217,9 +225,9 @@ then $(-y_n)$ is increasing. Wong and Ng call this the \emph{Dini property}
 
 A normal cone has this property, by Theorem~\ref{thm:dini-normal-cone}. The converse fails:
 in a space with the Schur property (Proposition~\ref{prop:ell1}), such as $\ell^1$, every
-closed pointed convex cone has it, whether normal or not, as Wong and Ng observed
-\cite[discussion after Theorem~1]{WongNg1975}, see also \cite[Section~3]{Nemeth1988} and
-\cite[Section~6]{Gluck2025}. Gl\"uck asks for a characterisation of the ordered Banach
+closed pointed convex cone has it, whether normal or not. Wong and Ng observed this for
+$\ell^1$ in \cite[the discussion after Theorem~1]{WongNg1975}, and N\'emeth for all such spaces in
+\cite[Section~3]{Nemeth1988}; see also \cite[Section~6]{Gluck2025}. Gl\"uck asks for a characterisation of the ordered Banach
 spaces with this property \cite[Open problem~6.5]{Gluck2025}. Wong and Ng had shown that it
 is enough to consider the decreasing weakly null sequences of $C$ that have a subsequence
 converging to $0$ in norm \cite[Theorem~2]{WongNg1975}. The criteria of
@@ -295,7 +303,8 @@ $x\in X$. The cone is weakly closed (Theorem~\ref{thm:mazur}) and contains $x_n$
 $y_n-x_n$, so it contains $x$ and $-x$, and $x=0$. By Lemma~\ref{lem:order-distance-norm},
 $q_C(x_n)\leq\|y_n\|\to0$, and (2) gives $\|x_n\|\to0$, a contradiction.
 
-(4) implies (1): suppose that $(y_n)$ is a decreasing sequence in $C$ with
+(4) implies (1): the argument is adapted from \cite[p.~477]{Weston1957} and
+\cite[Theorem~2]{WongNg1975}. Suppose that $(y_n)$ is a decreasing sequence in $C$ with
 $y_n\rightharpoonup0$ that does not converge to $0$ in norm. Passing to a subsequence, we
 may assume that $\|y_n\|\geq\delta>0$ for every $n$. By Theorem~\ref{thm:mazur} there is,
 for every $j\geq1$, a convex combination $v_j$ of finitely many of the $y_n$ with
@@ -336,8 +345,8 @@ Let $X$ be an ordered Banach space with cone $C$. Then $C$ has the sequential Di
 if and only if the following holds for every $u\in C$: if $z_n\rightharpoonup0$ and
 $0\leq z_n\leq\varepsilon_nu$ for every $n$, where $\varepsilon_n\geq0$ and
 $\varepsilon_n\to0$, then $\|z_n\|\to0$. If $C$ has an interior point $u_0$, it is enough
-that this holds for $u=u_0$
-\cite[Corollary~2.2 and the discussion after it]{LupiniDini2026}.
+that this holds for $u=u_0$.
+This is \cite[Corollary~2.2]{LupiniDini2026}, with the discussion after it.
 \end{corollary}
 
 \begin{proof}
@@ -365,7 +374,7 @@ reflexive. Then $X$ has the sequential Dini property if and only if its cone is 
 \end{corollary}
 
 \begin{proof}
-\uses{def:ordered-banach-space, def:reflexive, lem:order-distance-norm, prop:normal-cone-norm, thm:dini-normal-cone, thm:dini-criteria, thm:banach-alaoglu}
+\uses{def:ordered-banach-space, def:reflexive, def:weak-star-topology, lem:order-distance-norm, prop:normal-cone-norm, thm:dini-normal-cone, thm:dini-criteria, thm:banach-alaoglu}
 The following argument is from \cite[Corollary~3.2]{LupiniDini2026}. Let $C$ be the cone. If
 $X$ is reflexive and $\Phi$ and $-\Phi$ are in $C^{**}$, then $\Phi$ is the evaluation at
 some $x\in X$ with $f(x)=0$ for every $f\in C^*$, so $x\in C\cap(-C)$ by
@@ -391,7 +400,7 @@ Lemma~\ref{lem:order-distance-norm}. The following are equivalent.
 \begin{enumerate}
 \item $C$ has the sequential Dini property.
 \item No sequence $(x_n)$ of unit vectors of $X$ with $q_C(x_n)\to0$ has a weakly Cauchy
-  subsequence.
+  subsequence, that is, a subsequence along which $f(x_n)$ converges for every $f\in X^*$.
 \item Every sequence $(x_n)$ of unit vectors of $X$ with $q_C(x_n)\to0$ has a subsequence
   equivalent to the unit vector basis of $\ell^1$.
 \end{enumerate}
@@ -399,7 +408,7 @@ This is \cite[Theorem~3.3]{LupiniDini2026}.
 \end{theorem}
 
 \begin{proof}
-\uses{def:sequential-dini, lem:order-distance-norm, thm:dini-criteria, thm:rosenthal-ell1, thm:hahn-banach, def:basic-sequence}
+\uses{def:sequential-dini, lem:order-distance-norm, thm:dini-criteria, thm:rosenthal-ell1, thm:hahn-banach, thm:sequence-space-duals, def:basic-sequence}
 (1) implies (2): suppose that $(y_n)$ is a weakly Cauchy sequence of unit vectors with
 $q_C(y_n)\to0$. No subsequence of $(y_n)$ converges in norm, since the limit would be a unit
 vector $y$ with $q_C(y)=0$. So $\{y_n:n\geq1\}$ is not relatively compact, hence not totally
@@ -426,9 +435,10 @@ has the sequential Dini property if and only if its cone is normal
 \end{corollary}
 
 \begin{proof}
-\uses{thm:dini-ell1, prop:normal-cone-norm, thm:dini-normal-cone, def:basic-sequence}
+\uses{thm:dini-ell1, lem:order-distance-norm, prop:normal-cone-norm, thm:dini-normal-cone, def:basic-sequence}
 A normal cone has the property, by Theorem~\ref{thm:dini-normal-cone}. If the cone $C$ is not
-normal, Proposition~\ref{prop:normal-cone-norm} gives unit vectors with $q_C(x_n)\to0$. If $C$
+normal, Proposition~\ref{prop:normal-cone-norm} gives unit vectors with $q_C(x_n)\to0$, where $q_C$ is
+the norm of Lemma~\ref{lem:order-distance-norm}. If $C$
 had the property, then a subsequence would be equivalent to the basis of $\ell^1$
 (Theorem~\ref{thm:dini-ell1}), and its closed linear span would be isomorphic to $\ell^1$.
 \end{proof}
@@ -543,13 +553,13 @@ whole space (Theorem~\ref{thm:hahn-banach}); so $z_n\rightharpoonup0$ in $W^{1,1
 condition of Corollary~\ref{cor:dini-principal-ideal} fails when $u$ is the constant function $1$.
 \end{example}
 
-For the corresponding spaces on the interval $(0,1)$ Gl\"uck shows that the bidual wedge is not
+For the corresponding spaces on the intervals $[0,1]$ and $(0,1)$ Gl\"uck shows that the bidual wedge is not
 pointed \cite[Examples~5.3(c) and~5.3(d)]{Gluck2025}, so that
 Corollary~\ref{cor:dini-bidual-pointed} does not apply to them. In the next example the bidual wedge
 is not pointed either, but Corollary~\ref{cor:dini-no-ell1} applies.
 
 \begin{example}\label{ex:ramp-cone}
-\uses{def:sequential-dini, def:ordered-banach-space, cor:dini-no-ell1, thm:sequence-space-duals, prop:separability-classical, prop:subspace-quotient-duals}
+\uses{def:sequential-dini, def:ordered-banach-space, def:normal-cone, cor:dini-no-ell1, thm:sequence-space-duals, prop:separability-classical, prop:subspace-quotient-duals}
 Let $X=c_0\oplus_\infty\mathbb{R}$, over the real numbers, with
 \[
  C=\{(y,t)\in X:t\geq|y_n-y_{n+1}|\text{ for every }n\geq1\}.
