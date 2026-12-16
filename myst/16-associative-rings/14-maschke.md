@@ -5,6 +5,12 @@ description: "Group algebras and representations as modules, Maschke's theorem o
 (sec-maschke)=
 # Group rings and Maschke's theorem
 
+A group ring $RG$ combines a coefficient ring $R$ and a group $G$. Its
+elements are finite formal sums of group elements with coefficients in $R$,
+and multiplication extends the group operation distributively
+({prf:ref}`def-group-ring`). When $R$ is a field, the ring is also called a group
+algebra. For ordered groups, see [](#sec-group-rings).
+
 A representation of a group $G$ on a vector space over a field $k$ is the
 same thing as a module over the group algebra $kG$ ({prf:ref}`def-group-ring`);
 this point of view, Lam recalls, was introduced by Emmy Noether in the 1920s

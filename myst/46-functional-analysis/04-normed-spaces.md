@@ -1,3 +1,7 @@
+---
+description: "Normed spaces and Banach spaces, with the definition of completeness, bounded linear operators, operator norms, closed subspaces, quotients and direct sums."
+---
+
 (sec-normed-spaces)=
 # Normed spaces, Banach spaces and operators
 

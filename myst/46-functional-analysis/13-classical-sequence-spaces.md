@@ -5,6 +5,11 @@ description: "Classical Banach sequence spaces c₀ and ℓᵖ: their subspaces,
 (sec-sequence-spaces-structure)=
 # The classical sequence spaces
 
+A classical sequence space is a normed space whose elements are scalar
+sequences. In $c_0$ the terms tend to zero, in $\ell^p$ their absolute
+$p$th powers have a finite sum, and in $\ell^\infty$ the terms are bounded
+({prf:ref}`ex-sequence-spaces`). These are examples of Banach spaces ([](#sec-normed-spaces)).
+
 The spaces $c_0$ and $\ell^p$, $1\leq p<\infty$, are the simplest
 infinite-dimensional Banach spaces, and the techniques of
 [](#sec-schauder-bases) determine their subspaces and complemented

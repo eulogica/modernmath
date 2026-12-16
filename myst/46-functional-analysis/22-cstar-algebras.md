@@ -1,3 +1,7 @@
+---
+description: "An introduction to C*-algebras, the C*-identity, involution, self-adjoint and unitary elements, and the role of the spectrum and positivity."
+---
+
 (sec-cstar-algebras)=
 # C*-algebras
 
