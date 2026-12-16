@@ -48,8 +48,12 @@ with the complexity of isomorphism and of linear isometry, and
 [ordered Banach spaces, normal cones, the sequential Dini property and Lipschitz
 decompositions](#sec-ordered-banach-spaces).
 *46Cxx Inner product spaces and their generalizations, Hilbert spaces* treats
-[Hilbert spaces](#sec-hilbert-spaces). *46Hxx Topological algebras, normed
-rings and algebras, Banach algebras* treats
+[Hilbert spaces](#sec-hilbert-spaces). *46Gxx Measures, integration,
+derivative, holomorphy (all involving infinite-dimensional spaces)* treats [the derivatives of
+bi-Lipschitz maps and the complexity
+of the set of points at which the range of the derivative contains a given vector](#sec-bilipschitz-derivatives),
+from a preprint of Lupini and the work of Ives and Preiss that precedes it. *46Hxx
+Topological algebras, normed rings and algebras, Banach algebras* treats
 [Banach algebras and the spectrum](#sec-banach-algebras). *46Lxx Selfadjoint
 operator algebras (C\*-algebras, von Neumann (W\*-) algebras, etc.)* runs from
 [the C\*-identity](#sec-cstar-algebras) through

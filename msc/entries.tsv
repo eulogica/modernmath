@@ -180,6 +180,7 @@ stem	primary	secondary	note
 46-functional-analysis/19-banach-descriptive	46B20	03E15 54H05	judgement call: Banach or descriptive primary
 46-functional-analysis/62-ordered-banach-spaces	46B40	46B50 46B25	cones in Banach spaces, not Banach lattices (46B42)
 46-functional-analysis/20-hilbert-spaces	46C05		
+46-functional-analysis/64-bilipschitz-derivatives	46G05	03E15 46T20	
 46-functional-analysis/21-banach-algebras	46H05	46J05 47A10	
 46-functional-analysis/22-cstar-algebras	46L05		
 46-functional-analysis/23-commutative	46L05	46J10 47A60	
