@@ -1,8 +1,8 @@
 \section{Graph models of AF algebras}\label{sec:graph-models-af}
 
 A Bratteli diagram determines an AF algebra up to isomorphism. If the sizes of the matrix blocks are the
-numbers of paths that end at the vertices, then the diagram does more: pairs of paths with the same end are
-matrix units, and the AF algebra is the C*-algebra of the groupoid of tail equivalence on the space of
+numbers of paths that lead to the vertices from the vertices without incoming edges, then the diagram does
+more: pairs of such paths with the same end are matrix units, and the AF algebra is the C*-algebra of the groupoid of tail equivalence on the space of
 infinite paths. Renault showed that the AF algebras are exactly the C*-algebras of the groupoids called
 approximately finite \cite[Proposition~III.1.15]{Renault1980}, and Drinen obtained every AF algebra from the
 paths in one of its Bratteli diagrams that start at certain chosen vertices \cite[Theorem~1]{Drinen2000}.
@@ -20,7 +20,6 @@ on graph C*-algebras.
 \subsection{Inverse semigroups and their groupoids}\label{sec:inverse-semigroups}
 
 \begin{definition}[Inverse semigroups]\label{def:inverse-semigroup}
-\uses{def:topological-groupoid}
 A semigroup $S$ is an \emph{inverse semigroup} if for every $s\in S$ there is a unique $s^*\in S$ with
 $ss^*s=s$ and $s^*ss^*=s^*$. Then $s\mapsto s^*$ is an antihomomorphism with $s^{**}=s$. The set $E(S)$ of
 idempotents of $S$, which contains $s^*s$ for every $s\in S$, is a commutative subsemigroup, ordered by
@@ -69,7 +68,8 @@ $e\in E$, are then commuting projections. It is \emph{tight} if
 \[
 \bigvee_{z\in Z}\sigma(z)=\prod_{x\in X}\sigma(x)\prod_{y\in Y}(1-\sigma(y))
 \]
-for all finite sets $X,Y\subseteq E$ and every finite cover $Z$ of $E^{X,Y}$; in particular $\sigma(0)=0$
+for all finite sets $X,Y\subseteq E$ and every finite cover $Z$ of $E^{X,Y}$, where an empty supremum is $0$
+and an empty product is $1$; in particular $\sigma(0)=0$
 \cite[Definitions~10.4, 11.4--11.6 and~13.1]{Exel2008}.
 \end{definition}
 
@@ -88,10 +88,11 @@ proves that it is the closure of the set of ultrafilters \cite[Theorem~12.9]{Exe
 \end{definition}
 
 \begin{theorem}[Exel]\label{thm:exel-tight}
-\uses{def:inverse-semigroup, def:tight-spectrum, def:tight-representation, def:gex-haar-system}
+\uses{def:inverse-semigroup, def:tight-spectrum, def:tight-representation, def:gex-haar-system, def:representation}
 Let $S$ be a countable inverse semigroup with zero whose tight groupoid $\mathcal{G}_{\mathrm{tight}}(S)$ is
-Hausdorff. There is a one-to-one correspondence between the tight representations $\sigma$ of $S$ and the
-representations $\rho$ of the full C*-algebra $C^*(\mathcal{G}_{\mathrm{tight}}(S))$ on Hilbert spaces, given by
+Hausdorff. There is a one-to-one correspondence between the tight representations $\sigma$ of $S$ on Hilbert
+spaces $H$ for which the vectors $\sigma(s)\xi$, with $s\in S$ and $\xi\in H$, have a dense linear span, and the
+non-degenerate representations $\rho$ of the full C*-algebra $C^*(\mathcal{G}_{\mathrm{tight}}(S))$. It is given by
 $\rho(1_{\Theta(s)})=\sigma(s)$ for $s\in S$, where $1_{\Theta(s)}$ is the characteristic function of the set
 $\Theta(s)$ of all germs $[s,\xi]$ \cite[Theorem~13.3 and Corollary~10.15]{Exel2008}. Exel proves this also for
 groupoids that are not Hausdorff.
@@ -100,7 +101,6 @@ groupoids that are not Hausdorff.
 \subsection{Bratteli graphs}\label{sec:bratteli-graphs}
 
 \begin{definition}[Bratteli graphs]\label{def:bratteli-graph}
-\uses{def:bratteli-diagram}
 A \emph{directed graph} $\Gamma$ consists of countable sets $\Gamma^0$ of \emph{vertices} and $\Gamma^1$ of
 \emph{edges} and of maps $s,r\colon\Gamma^1\to\Gamma^0$; an edge $e$ goes from $s(e)$ to $r(e)$, and $r(e)$ is a
 \emph{successor} of $s(e)$. A \emph{sink} is a vertex without successors. A \emph{finite path} is a vertex $v$,
@@ -108,7 +108,8 @@ with $s(v)=r(v)=v$, or a sequence $\alpha=e_1e_2\cdots e_n$ of edges with $r(e_i
 $s(\alpha)=s(e_1)$ and $r(\alpha)=r(e_n)$; an \emph{infinite path} is an infinite sequence of edges with the same
 property. If $r(\alpha)=s(\beta)$, then $\alpha\beta$ is the path that follows $\alpha$ and then $\beta$, and
 $\alpha$ is an \emph{initial segment} of $\alpha\beta$. A path is \emph{maximal} if it is infinite or ends at a
-sink. For vertices $v$ and $w$ write $v\leq w$ if there is a finite path from $v$ to $w$.
+sink. For vertices $v$ and $w$ write $v\leq w$ if there is a finite path from $v$ to $w$. A set $\Lambda$ of
+vertices is \emph{downward closed} if $v\leq w\in\Lambda$ implies $v\in\Lambda$.
 
 A \emph{Bratteli graph} is a directed graph $\Gamma$ such that
 \begin{enumerate}
@@ -193,7 +194,7 @@ $\alpha'=\alpha\mu$. So two sets $Z(\alpha,\beta)$ and $Z(\alpha',\beta')$ are d
 they are indeed a basis.
 
 \begin{proposition}\label{prop:bratteli-tight-groupoid}
-\uses{def:bratteli-inverse-semigroup, def:tight-spectrum, lem:bratteli-graph-paths}
+\uses{def:bratteli-inverse-semigroup, def:tight-spectrum, lem:bratteli-graph-paths, def:topological-groupoid}
 Let $\Gamma$ be a Bratteli graph. For $x\in\Gamma_\infty$ let $\xi_x$ be the set of the idempotents $(\alpha,\alpha)$ with
 $\alpha$ an initial segment of $x$. Then $x\mapsto\xi_x$ is a homeomorphism of $\Gamma_\infty$ onto the tight spectrum of
 $B_\Gamma$, whose points are all ultrafilters, and $[(\alpha,\beta),\beta z]\mapsto(\alpha z,\beta z)$ is an isomorphism
@@ -229,7 +230,7 @@ $\Gamma_\infty\times\Gamma_\infty$.
 \begin{definition}[AF groupoids]\label{def:af-groupoid}
 \uses{def:topological-groupoid}
 For $n\in\{1,2,\ldots,\infty\}$, a groupoid is \emph{elementary of type $n$} if it is isomorphic to the product of a second
-countable, locally compact Hausdorff space and the transitive principal groupoid on a set of $n$ elements, and it is
+countable, locally compact Hausdorff space and the transitive principal groupoid on a set of $n$ elements, countably infinite if $n=\infty$, and it is
 \emph{elementary} if it is the disjoint union of a sequence of groupoids that are elementary of some types. A groupoid $G$ is
 an \emph{AF groupoid}, or approximately finite, if its unit space is totally disconnected and $G$ is the union of an
 increasing sequence of open elementary subgroupoids with the same unit space as $G$ \cite[Definition~III.1.1]{Renault1980},
@@ -240,7 +241,7 @@ increasing sequence of open elementary subgroupoids with the same unit space as 
 \uses{def:af-groupoid, def:af-algebra, def:gex-haar-system, def:gex-amenable}
 AF groupoids are principal and amenable \cite[Remarks~III.1.2]{Renault1980}. A C*-algebra is AF if and only if it is the
 C*-algebra of an AF groupoid, and the groupoid is then unique up to isomorphism
-\cite[Proposition~III.1.15]{Renault1980}. There are other notions of elementary groupoid, but they lead to the same AF
+\cite[Proposition~III.1.15]{Renault1980}. Another notion of elementary groupoid leads to the same AF
 groupoids: an étale groupoid with a locally compact Hausdorff, second countable and totally disconnected unit space is an AF
 groupoid if it is an increasing union of open subgroupoids with the same unit space, each isomorphic to the groupoid of the
 pairs $(x,y)$ with $\psi(x)=\psi(y)$ for some surjective local homeomorphism $\psi$ onto a space of the same kind, and
@@ -255,7 +256,7 @@ For every Bratteli graph $\Gamma$ the groupoid $\mathcal{G}_\Gamma$ is an AF gro
 
 \begin{proof}
 \uses{lem:bratteli-graph-paths, prop:bratteli-tight-groupoid}
-Call a set $\Lambda$ of vertices downward closed if $v\leq w\in\Lambda$ implies $v\in\Lambda$. By
+By
 Lemma~\ref{lem:bratteli-graph-paths}, $\Gamma^0$ is the union of an increasing sequence of finite downward closed sets. Let
 $\Lambda$ be such a set. If a path leaves $\Lambda$, it does not return. So every $x\in\Gamma_\infty$ that starts in $\Lambda$ has
 a longest initial segment $x_\Lambda$ that ends in $\Lambda$, and $x=x_\Lambda z$, where no vertex of $z$ other than the first is
@@ -346,7 +347,7 @@ Since $\Lambda$ is downward closed, no later vertex is in $\Lambda$ either.
 \end{proof}
 
 \begin{theorem}[Lupini]\label{thm:bratteli-graph-algebra}
-\uses{lem:bratteli-stages, def:bratteli-graph-algebra, def:bratteli-diagram, def:standard-af-diagonal, prop:cstar-diagonal, def:tight-representation}
+\uses{lem:bratteli-stages, def:bratteli-graph-algebra, def:bratteli-diagram, def:standard-af-diagonal, prop:cstar-diagonal, def:tight-representation, def:af-algebra, def:representation}
 Let $\Gamma$ be a Bratteli graph.
 \begin{enumerate}
 \item For a finite downward closed set $\Lambda$ of vertices, the span $A_\Gamma^\Lambda$ of the $e_{\alpha\beta}$ with
@@ -357,7 +358,9 @@ Let $\Gamma$ be a Bratteli graph.
   $A_\Gamma$, which is an AF algebra.
 \item For every $\Gamma$-system $(T_{\alpha\beta})$ in a C*-algebra $B$ there is exactly one $*$-homomorphism $A_\Gamma\to B$ that maps
   $e_{\alpha\beta}$ to $T_{\alpha\beta}$ for all pairs $(\alpha,\beta)$. The canonical homomorphism of the full C*-algebra
-  $C^*(\mathcal{G}_\Gamma)$ onto $A_\Gamma$ is an isomorphism, and $A_\Gamma$ is the universal C*-algebra of the tight representations of $B_\Gamma$.
+  $C^*(\mathcal{G}_\Gamma)$ onto $A_\Gamma$ is an isomorphism. For every tight representation $\sigma$ of $B_\Gamma$ on a Hilbert
+  space there is exactly one representation $\rho$ of $A_\Gamma$ with $\rho(e_{\alpha\beta})=\sigma(\alpha,\beta)$ for all pairs
+  $(\alpha,\beta)$, and all non-degenerate representations of $A_\Gamma$ arise in this way.
 \item The subalgebra $D_\Gamma$ is a C*-diagonal of $A_\Gamma$, with the faithful conditional expectation $\Phi$. If
   $\Lambda\subseteq\Lambda'$, then $D_\Gamma\cap A_\Gamma^{\Lambda'}$ is generated by $D_\Gamma\cap A_\Gamma^\Lambda$ and by its
   intersection with the commutant of $A_\Gamma^\Lambda$, which is a maximal abelian subalgebra of
@@ -387,8 +390,12 @@ $T^\Lambda_{\alpha\beta}$ for all pairs with end in $\Lambda$, and by (2) of the
 So these maps agree for different $\Lambda$. They are contractive, and extend to $A_\Gamma$. Uniqueness is clear. The
 characteristic functions of the sets $Z(\alpha,\beta)$ form a $\Gamma$-system in the full C*-algebra
 $C^*(\mathcal{G}_\Gamma)$ as well, and by the argument in (1) they have a dense linear span there. The resulting homomorphism
-$A_\Gamma\to C^*(\mathcal{G}_\Gamma)$ is the inverse of the canonical map. The last statement follows from
-Theorem~\ref{thm:exel-tight} and Proposition~\ref{prop:bratteli-tight-groupoid}.
+$A_\Gamma\to C^*(\mathcal{G}_\Gamma)$ is the inverse of the canonical map. If $\sigma$ is a tight representation of
+$B_\Gamma$, then the operators $\sigma(\alpha,\beta)$ form a $\Gamma$-system: tightness for $X=\{(\alpha,\alpha)\}$,
+$Y=\emptyset$ and the cover by the idempotents $(\alpha e,\alpha e)$ with $s(e)=r(\alpha)$ is condition~(2) of
+Definition~\ref{def:bratteli-graph-algebra} for $\alpha=\beta$, and the general case follows by multiplication with
+$\sigma(\alpha,\beta)$. The converse for non-degenerate representations is in Theorem~\ref{thm:exel-tight}, by
+Proposition~\ref{prop:bratteli-tight-groupoid}.
 
 (3) By Proposition~\ref{prop:bratteli-tight-groupoid} the groupoid $\mathcal{G}_\Gamma$ is principal, so $D_\Gamma$ is a Cartan
 subalgebra with Weyl groupoid $\mathcal{G}_\Gamma$ by Theorem~\ref{thm:renault-cartan}, and a C*-diagonal by
@@ -434,7 +441,7 @@ C*-subalgebra of $C^*(\Gamma)$. In particular $A_\Gamma$ and $C^*(\Gamma)$ are s
 \end{theorem}
 
 \begin{proof}
-\uses{thm:bratteli-graph-algebra, lem:bratteli-stages, thm:brown-stable-isomorphism, lem:bratteli-graph-paths}
+\uses{thm:bratteli-graph-algebra, lem:bratteli-stages, thm:brown-stable-isomorphism, lem:bratteli-graph-paths, thm:approximate-unit}
 The relations give $s_e^*s_f=0$ for edges $e\neq f$: for $s(e)=s(f)$ the projections $s_es_e^*$ and $s_fs_f^*$ are summands of the same
 projection, and for $s(e)\neq s(f)$ one uses $s_e=p_{s(e)}s_e$. Hence $s_\beta^*s_\gamma$ is $s_\mu$ if $\gamma=\beta\mu$, it is
 $s_\mu^*$ if $\beta=\gamma\mu$, and it is $0$ if neither path is an initial segment of the other. So the elements
@@ -465,7 +472,7 @@ to Kumjian \cite[end of Section~3]{Drinen2000}.
 
 \begin{proof}
 \uses{thm:bratteli-graph-algebra, prop:same-diagram, def:bratteli-diagram}
-Let $A$ be the closure of the union of finite-dimensional algebras $A_1\subseteq A_2\subseteq\cdots$, which may be assumed nonzero, and
+Let $A$ be the closure of the union of finite-dimensional algebras $A_1\subseteq A_2\subseteq\cdots$, and
 consider the Bratteli diagram of this sequence. For a vertex $t$ of it let $m_t$ be the size of the corresponding matrix algebra, and let
 $\sigma_t=m_t-\sum_{r(e)=t}m_{s(e)}\geq0$. Let $\Gamma$ be the graph obtained from the diagram by adding, for every vertex $t$ with
 $\sigma_t>0$, a new vertex $t^*$ and $\sigma_t$ edges from $t^*$ to $t$. Give $t^*$ the level $n-1$ if $t$ has level $n$. All edges go from
@@ -501,7 +508,7 @@ Tail equivalent paths have the same end. An open subset of $\Gamma_\infty$ is ca
 paths that are tail equivalent to it.
 
 \begin{theorem}[Lupini]\label{thm:bratteli-graph-ideals}
-\uses{def:bratteli-graph-ideals, def:bratteli-graph-algebra, def:stable-isomorphism}
+\uses{def:bratteli-graph-ideals, def:bratteli-graph-algebra, def:stable-isomorphism, def:hereditary}
 Let $\Gamma$ be a Bratteli graph.
 \begin{enumerate}
 \item The map $L\mapsto J_L$ is an inclusion-preserving bijection from the ideals of $\Gamma$ onto the closed ideals of $A_\Gamma$. Its
@@ -516,7 +523,7 @@ Let $\Gamma$ be a Bratteli graph.
 See \cite[Lemma~8.11 and Section~8.4]{LupiniBratteliGraphs2026}. The closed ideals of an AF algebra and the quotients by them are described in the same
 way by subsets of a Bratteli diagram in \cite[Proposition~2.14]{LazarTaylor1980Diagrams}; see also \cite[Theorem~III.4.2]{Davidson1996}. For unital AF
 algebras, the correspondence between closed ideals and invariant open subsets of the spectrum of a standard AF diagonal is
-\cite[Theorem~I.2.4]{StratilaVoiculescu1975}.
+\cite[Theorem~I.2.4 and Section~I.2.9]{StratilaVoiculescu1975}.
 \end{theorem}
 
 \begin{proof}
@@ -576,11 +583,11 @@ Theorem~\ref{thm:bratteli-graph-corner}. A closed ideal of $J_L$ that contains $
 contains all the minimal vertices of $L$, so $L'=L$. Thus $B$ is full, and Theorem~\ref{thm:brown-stable-isomorphism} applies.
 \end{proof}
 
-The algebras $A_L$ and $J_L$ need not be isomorphic. If $\Gamma$ consists of two vertices $v$ and $w$ and of two edges from $v$ to $w$, and
-$L=\{w\}$, then $J_L=A_\Gamma\cong M_2$ and $A_L=\mathbb{C}$.
+The algebras $A_L$ and $J_L$ need not be isomorphic. If $\Gamma$ consists of three vertices $u$, $v$ and $w$, of one edge from $v$ to $u$ and
+of two edges from $v$ to $w$, then $L=\{w\}$ is an ideal of $\Gamma$, $J_L\cong M_2$ and $A_L=\mathbb{C}$.
 
 \begin{lemma}\label{lem:bratteli-path-representations}
-\uses{def:bratteli-graph-ideals, def:bratteli-graph-algebra, def:representation}
+\uses{def:bratteli-graph-ideals, def:bratteli-graph-algebra, def:representation, def:primitive-ideal-space}
 Let $\Gamma$ be a Bratteli graph, $x\in\Gamma_\infty$, and let $[x]$ be the countable set of the paths that are tail equivalent to $x$. There is a
 representation $\pi_x$ of $A_\Gamma$ on $\ell^2([x])$ such that, for the canonical basis $(\delta_y)_{y\in[x]}$,
 \[
@@ -772,13 +779,16 @@ $\pi(A_\Gamma)$ contains nonzero compact operators.
 \end{proof}
 
 \begin{remark}\label{rem:lazar-taylor-diagrams}
-\uses{thm:bratteli-graph-type, thm:bratteli-graph-scattered}
-By (3) of Theorem~\ref{thm:bratteli-graph-spectrum}, the first condition in the preprint for liminal algebras, that $x\asymp y$ whenever every initial segment of
+\uses{thm:bratteli-graph-type, thm:bratteli-graph-scattered, thm:bratteli-graph-spectrum, prop:bratteli-graph-hausdorff}
+By (3) of Theorem~\ref{thm:bratteli-graph-spectrum}, the first condition for liminal algebras in \cite[Proposition~8.13]{LupiniBratteliGraphs2026}, that $x\asymp y$ whenever every initial segment of
 $x$ is an initial segment of some $z\asymp y$, says that the points of $\operatorname{Prim}(A_\Gamma)$ are closed. Lazar and Taylor characterised the
-elementary, liminal and postliminal AF algebras, and the liminal ones with Hausdorff spectrum, by conditions on the multiplicities, that is, the numbers of paths between
-vertices, in a Bratteli diagram \cite[Corollary~3.7 and Theorems~3.8, 3.11 and~3.13]{LazarTaylor1980Diagrams}. Both kinds of conditions describe the same properties
-of the algebras, but they should not be compared clause by clause: in a rooted binary tree, with the edges directed away from the root, there is at most one path
-between two vertices, while $\Gamma_\infty$ is homeomorphic to the Cantor set \cite[Remark~8.15]{LupiniBratteliGraphs2026}. In this case every $\mathcal{P}_v$ has one
+elementary, liminal and postliminal AF algebras by conditions on a Bratteli diagram of the algebra in which multiplicities occur, that is, numbers of paths
+between two vertices; for elementary algebras, any two vertices must also have a common descendant
+\cite[Corollary~3.7 and Theorems~3.8 and~3.13]{LazarTaylor1980Diagrams}. Their condition for liminal algebras with Hausdorff spectrum
+\cite[Theorem~3.11]{LazarTaylor1980Diagrams} is about common descendants, like (3) of Proposition~\ref{prop:bratteli-graph-hausdorff}. The conditions with
+multiplicities describe the same properties of the algebras as those given here, but they should not be compared clause by clause: in a rooted binary tree, with the
+edges directed away from the root, there is at most one path between two vertices, while $\Gamma_\infty$ is homeomorphic to the Cantor set
+\cite[Remark~8.15]{LupiniBratteliGraphs2026}. In this case every $\mathcal{P}_v$ has one
 element, and $A_\Gamma=C(\Gamma_\infty)$.
 \end{remark}
 

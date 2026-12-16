@@ -2,8 +2,8 @@
 # Graph models of AF algebras
 
 A Bratteli diagram determines an AF algebra up to isomorphism. If the sizes of the matrix blocks are the
-numbers of paths that end at the vertices, then the diagram does more: pairs of paths with the same end are
-matrix units, and the AF algebra is the C*-algebra of the groupoid of tail equivalence on the space of
+numbers of paths that lead to the vertices from the vertices without incoming edges, then the diagram does
+more: pairs of such paths with the same end are matrix units, and the AF algebra is the C*-algebra of the groupoid of tail equivalence on the space of
 infinite paths. Renault showed that the AF algebras are exactly the C*-algebras of the groupoids called
 approximately finite (Proposition III.1.15 of {cite}`Renault1980`), and Drinen obtained every AF algebra from the
 paths in one of its Bratteli diagrams that start at certain chosen vertices (Theorem 1 of {cite}`Drinen2000`).
@@ -79,7 +79,8 @@ $$
 \bigvee_{z\in Z}\sigma(z)=\prod_{x\in X}\sigma(x)\prod_{y\in Y}(1-\sigma(y))
 $$
 
-for all finite sets $X,Y\subseteq E$ and every finite cover $Z$ of $E^{X,Y}$; in particular $\sigma(0)=0$
+for all finite sets $X,Y\subseteq E$ and every finite cover $Z$ of $E^{X,Y}$, where an empty supremum is $0$
+and an empty product is $1$; in particular $\sigma(0)=0$
 (Definitions 10.4, 11.4–11.6 and 13.1 of {cite}`Exel2008`).
 :::
 
@@ -102,8 +103,9 @@ proves that it is the closure of the set of ultrafilters (Theorem 12.9 of {cite}
 :label: thm-exel-tight
 
 Let $S$ be a countable inverse semigroup with zero whose tight groupoid $\mathcal{G}_{\mathrm{tight}}(S)$ is
-Hausdorff. There is a one-to-one correspondence between the tight representations $\sigma$ of $S$ and the
-representations $\rho$ of the full C*-algebra $C^*(\mathcal{G}_{\mathrm{tight}}(S))$ on Hilbert spaces, given by
+Hausdorff. There is a one-to-one correspondence between the tight representations $\sigma$ of $S$ on Hilbert
+spaces $H$ for which the vectors $\sigma(s)\xi$, with $s\in S$ and $\xi\in H$, have a dense linear span, and the
+non-degenerate representations $\rho$ of the full C*-algebra $C^*(\mathcal{G}_{\mathrm{tight}}(S))$. It is given by
 $\rho(1_{\Theta(s)})=\sigma(s)$ for $s\in S$, where $1_{\Theta(s)}$ is the characteristic function of the set
 $\Theta(s)$ of all germs $[s,\xi]$ (Theorem 13.3 and Corollary 10.15 of {cite}`Exel2008`). Exel proves this also for
 groupoids that are not Hausdorff.
@@ -122,7 +124,8 @@ with $s(v)=r(v)=v$, or a sequence $\alpha=e_1e_2\cdots e_n$ of edges with $r(e_i
 $s(\alpha)=s(e_1)$ and $r(\alpha)=r(e_n)$; an *infinite path* is an infinite sequence of edges with the same
 property. If $r(\alpha)=s(\beta)$, then $\alpha\beta$ is the path that follows $\alpha$ and then $\beta$, and
 $\alpha$ is an *initial segment* of $\alpha\beta$. A path is *maximal* if it is infinite or ends at a
-sink. For vertices $v$ and $w$ write $v\leq w$ if there is a finite path from $v$ to $w$.
+sink. For vertices $v$ and $w$ write $v\leq w$ if there is a finite path from $v$ to $w$. A set $\Lambda$ of
+vertices is *downward closed* if $v\leq w\in\Lambda$ implies $v\in\Lambda$.
 
 A *Bratteli graph* is a directed graph $\Gamma$ such that
 
@@ -250,7 +253,7 @@ $\Gamma_\infty\times\Gamma_\infty$.
 :label: def-af-groupoid
 
 For $n\in\{1,2,\ldots,\infty\}$, a groupoid is *elementary of type $n$* if it is isomorphic to the product of a second
-countable, locally compact Hausdorff space and the transitive principal groupoid on a set of $n$ elements, and it is
+countable, locally compact Hausdorff space and the transitive principal groupoid on a set of $n$ elements, countably infinite if $n=\infty$, and it is
 *elementary* if it is the disjoint union of a sequence of groupoids that are elementary of some types. A groupoid $G$ is
 an *AF groupoid*, or approximately finite, if its unit space is totally disconnected and $G$ is the union of an
 increasing sequence of open elementary subgroupoids with the same unit space as $G$ (Definition III.1.1 of {cite}`Renault1980`),
@@ -262,7 +265,7 @@ Definition 3.1 of {cite}`ClarkanHuefLimaSehnem2025`.
 
 AF groupoids are principal and amenable (Remarks III.1.2 of {cite}`Renault1980`). A C*-algebra is AF if and only if it is the
 C*-algebra of an AF groupoid, and the groupoid is then unique up to isomorphism
-(Proposition III.1.15 of {cite}`Renault1980`). There are other notions of elementary groupoid, but they lead to the same AF
+(Proposition III.1.15 of {cite}`Renault1980`). Another notion of elementary groupoid leads to the same AF
 groupoids: an étale groupoid with a locally compact Hausdorff, second countable and totally disconnected unit space is an AF
 groupoid if it is an increasing union of open subgroupoids with the same unit space, each isomorphic to the groupoid of the
 pairs $(x,y)$ with $\psi(x)=\psi(y)$ for some surjective local homeomorphism $\psi$ onto a space of the same kind, and
@@ -277,7 +280,7 @@ For every Bratteli graph $\Gamma$ the groupoid $\mathcal{G}_\Gamma$ is an AF gro
 :::
 
 :::{prf:proof}
-Call a set $\Lambda$ of vertices downward closed if $v\leq w\in\Lambda$ implies $v\in\Lambda$. By
+By
 {prf:ref}`lem-bratteli-graph-paths`, $\Gamma^0$ is the union of an increasing sequence of finite downward closed sets. Let
 $\Lambda$ be such a set. If a path leaves $\Lambda$, it does not return. So every $x\in\Gamma_\infty$ that starts in $\Lambda$ has
 a longest initial segment $x_\Lambda$ that ends in $\Lambda$, and $x=x_\Lambda z$, where no vertex of $z$ other than the first is
@@ -386,7 +389,9 @@ Let $\Gamma$ be a Bratteli graph.
    $A_\Gamma$, which is an AF algebra.
 2. For every $\Gamma$-system $(T_{\alpha\beta})$ in a C*-algebra $B$ there is exactly one $*$-homomorphism $A_\Gamma\to B$ that maps
    $e_{\alpha\beta}$ to $T_{\alpha\beta}$ for all pairs $(\alpha,\beta)$. The canonical homomorphism of the full C*-algebra
-   $C^*(\mathcal{G}_\Gamma)$ onto $A_\Gamma$ is an isomorphism, and $A_\Gamma$ is the universal C*-algebra of the tight representations of $B_\Gamma$.
+   $C^*(\mathcal{G}_\Gamma)$ onto $A_\Gamma$ is an isomorphism. For every tight representation $\sigma$ of $B_\Gamma$ on a Hilbert
+   space there is exactly one representation $\rho$ of $A_\Gamma$ with $\rho(e_{\alpha\beta})=\sigma(\alpha,\beta)$ for all pairs
+   $(\alpha,\beta)$, and all non-degenerate representations of $A_\Gamma$ arise in this way.
 3. The subalgebra $D_\Gamma$ is a C*-diagonal of $A_\Gamma$, with the faithful conditional expectation $\Phi$. If
    $\Lambda\subseteq\Lambda'$, then $D_\Gamma\cap A_\Gamma^{\Lambda'}$ is generated by $D_\Gamma\cap A_\Gamma^\Lambda$ and by its
    intersection with the commutant of $A_\Gamma^\Lambda$, which is a maximal abelian subalgebra of
@@ -415,8 +420,12 @@ $T^\Lambda_{\alpha\beta}$ for all pairs with end in $\Lambda$, and by (2) of the
 So these maps agree for different $\Lambda$. They are contractive, and extend to $A_\Gamma$. Uniqueness is clear. The
 characteristic functions of the sets $Z(\alpha,\beta)$ form a $\Gamma$-system in the full C*-algebra
 $C^*(\mathcal{G}_\Gamma)$ as well, and by the argument in (1) they have a dense linear span there. The resulting homomorphism
-$A_\Gamma\to C^*(\mathcal{G}_\Gamma)$ is the inverse of the canonical map. The last statement follows from
-{prf:ref}`thm-exel-tight` and {prf:ref}`prop-bratteli-tight-groupoid`.
+$A_\Gamma\to C^*(\mathcal{G}_\Gamma)$ is the inverse of the canonical map. If $\sigma$ is a tight representation of
+$B_\Gamma$, then the operators $\sigma(\alpha,\beta)$ form a $\Gamma$-system: tightness for $X=\{(\alpha,\alpha)\}$,
+$Y=\emptyset$ and the cover by the idempotents $(\alpha e,\alpha e)$ with $s(e)=r(\alpha)$ is condition (2) of
+{prf:ref}`def-bratteli-graph-algebra` for $\alpha=\beta$, and the general case follows by multiplication with
+$\sigma(\alpha,\beta)$. The converse for non-degenerate representations is in {prf:ref}`thm-exel-tight`, by
+{prf:ref}`prop-bratteli-tight-groupoid`.
 
 (3) By {prf:ref}`prop-bratteli-tight-groupoid` the groupoid $\mathcal{G}_\Gamma$ is principal, so $D_\Gamma$ is a Cartan
 subalgebra with Weyl groupoid $\mathcal{G}_\Gamma$ by {prf:ref}`thm-renault-cartan`, and a C*-diagonal by
@@ -494,7 +503,7 @@ to Kumjian (end of Section 3 of {cite}`Drinen2000`).
 :::
 
 :::{prf:proof}
-Let $A$ be the closure of the union of finite-dimensional algebras $A_1\subseteq A_2\subseteq\cdots$, which may be assumed nonzero, and
+Let $A$ be the closure of the union of finite-dimensional algebras $A_1\subseteq A_2\subseteq\cdots$, and
 consider the Bratteli diagram of this sequence. For a vertex $t$ of it let $m_t$ be the size of the corresponding matrix algebra, and let
 $\sigma_t=m_t-\sum_{r(e)=t}m_{s(e)}\geq0$. Let $\Gamma$ be the graph obtained from the diagram by adding, for every vertex $t$ with
 $\sigma_t>0$, a new vertex $t^*$ and $\sigma_t$ edges from $t^*$ to $t$. Give $t^*$ the level $n-1$ if $t$ has level $n$. All edges go from
@@ -548,7 +557,7 @@ Let $\Gamma$ be a Bratteli graph.
 See Lemma 8.11 and Section 8.4 of {cite}`LupiniBratteliGraphs2026`. The closed ideals of an AF algebra and the quotients by them are described in the same
 way by subsets of a Bratteli diagram in Proposition 2.14 of {cite}`LazarTaylor1980Diagrams`; see also Theorem III.4.2 of {cite}`Davidson1996`. For unital AF
 algebras, the correspondence between closed ideals and invariant open subsets of the spectrum of a standard AF diagonal is
-Theorem I.2.4 of {cite}`StratilaVoiculescu1975`.
+Theorem I.2.4 and Section I.2.9 of {cite}`StratilaVoiculescu1975`.
 :::
 
 :::{prf:proof}
@@ -607,8 +616,8 @@ $e_{\alpha_v\gamma''',\alpha_{w'}\delta'''}$ for similar reasons. Hence $BJ_LB\s
 contains all the minimal vertices of $L$, so $L'=L$. Thus $B$ is full, and {prf:ref}`thm-brown-stable-isomorphism` applies.
 :::
 
-The algebras $A_L$ and $J_L$ need not be isomorphic. If $\Gamma$ consists of two vertices $v$ and $w$ and of two edges from $v$ to $w$, and
-$L=\{w\}$, then $J_L=A_\Gamma\cong M_2$ and $A_L=\mathbb{C}$.
+The algebras $A_L$ and $J_L$ need not be isomorphic. If $\Gamma$ consists of three vertices $u$, $v$ and $w$, of one edge from $v$ to $u$ and
+of two edges from $v$ to $w$, then $L=\{w\}$ is an ideal of $\Gamma$, $J_L\cong M_2$ and $A_L=\mathbb{C}$.
 
 :::{prf:lemma}
 :label: lem-bratteli-path-representations
@@ -808,12 +817,15 @@ $\pi(A_\Gamma)$ contains nonzero compact operators.
 :::{prf:remark}
 :label: rem-lazar-taylor-diagrams
 
-By (3) of {prf:ref}`thm-bratteli-graph-spectrum`, the first condition in the preprint for liminal algebras, that $x\asymp y$ whenever every initial segment of
+By (3) of {prf:ref}`thm-bratteli-graph-spectrum`, the first condition for liminal algebras in Proposition 8.13 of {cite}`LupiniBratteliGraphs2026`, that $x\asymp y$ whenever every initial segment of
 $x$ is an initial segment of some $z\asymp y$, says that the points of $\operatorname{Prim}(A_\Gamma)$ are closed. Lazar and Taylor characterised the
-elementary, liminal and postliminal AF algebras, and the liminal ones with Hausdorff spectrum, by conditions on the multiplicities, that is, the numbers of paths between
-vertices, in a Bratteli diagram (Corollary 3.7 and Theorems 3.8, 3.11 and 3.13 of {cite}`LazarTaylor1980Diagrams`). Both kinds of conditions describe the same properties
-of the algebras, but they should not be compared clause by clause: in a rooted binary tree, with the edges directed away from the root, there is at most one path
-between two vertices, while $\Gamma_\infty$ is homeomorphic to the Cantor set (Remark 8.15 of {cite}`LupiniBratteliGraphs2026`). In this case every $\mathcal{P}_v$ has one
+elementary, liminal and postliminal AF algebras by conditions on a Bratteli diagram of the algebra in which multiplicities occur, that is, numbers of paths
+between two vertices; for elementary algebras, any two vertices must also have a common descendant
+(Corollary 3.7 and Theorems 3.8 and 3.13 of {cite}`LazarTaylor1980Diagrams`). Their condition for liminal algebras with Hausdorff spectrum
+(Theorem 3.11 of {cite}`LazarTaylor1980Diagrams`) is about common descendants, like (3) of {prf:ref}`prop-bratteli-graph-hausdorff`. The conditions with
+multiplicities describe the same properties of the algebras as those given here, but they should not be compared clause by clause: in a rooted binary tree, with the
+edges directed away from the root, there is at most one path between two vertices, while $\Gamma_\infty$ is homeomorphic to the Cantor set
+(Remark 8.15 of {cite}`LupiniBratteliGraphs2026`). In this case every $\mathcal{P}_v$ has one
 element, and $A_\Gamma=C(\Gamma_\infty)$.
 :::
 
