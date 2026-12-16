@@ -68,6 +68,10 @@ img.mm-hero-dark { display: none; }
 .dark img.mm-hero-light { display: none; }
 .dark img.mm-hero-dark { display: block; box-shadow: 0 10px 28px -14px rgba(0, 0, 0, .8); }
 
+/* The areas of MSC2020 under "Browse by subject", in two columns where there is room. */
+.mm-areas ul { columns: 2 19rem; column-gap: 2rem; }
+.mm-areas li { break-inside: avoid; }
+
 /* The cards that lead to the views of ModernMath, written by tools/site_map.py: a
    compact grid, three to a row, with low banners. */
 .mm-explore { gap: .8rem; margin: 1rem 0 2rem; }
