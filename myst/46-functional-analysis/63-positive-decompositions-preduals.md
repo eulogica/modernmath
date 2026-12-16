@@ -404,8 +404,8 @@ $\|q_n(A)-q_n(B)\|_1\leq a\|A-B\|_1+b$ for all $A,B\in\mathcal{T}_n$. So $c_n\le
 {prf:ref}`thm-majorant-constants-growth`.
 
 (4) implies (1): let $d$ be the least integer such that $M$ is $d$-subhomogeneous. By
-{prf:ref}`prop-vn-subhomogeneous`, $M\cong\bigoplus_{k=1}^dM_k(Z_k)$ with $Z_k$ abelian. The
-predual of a finite direct sum is the $\ell^1$-direct sum of the preduals, with the product order. So
+{prf:ref}`prop-vn-subhomogeneous`, we may assume that $M=\bigoplus_{k=1}^dM_k(Z_k)$ for abelian
+algebras $Z_k$. The predual of a finite direct sum is the $\ell^1$-direct sum of the preduals, with the product order. So
 by {prf:ref}`lem-matrix-field-predual` the elements of $M_{*,\mathrm{sa}}$ can be regarded as the
 families $A=(A_k)_{k\leq d}$ of integrable fields $A_k\colon\Omega_k\to\mathcal{T}_k$, with
 
