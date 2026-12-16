@@ -17,6 +17,7 @@ gives every MyST page:
   <meta name="description"> where the page has a description;
 * <link rel="canonical">, and <link rel="apple-touch-icon"> to /apple-touch-icon.png,
   copied here from images/modernmath/apple-touch-icon.png;
+* BreadcrumbList structured data for entries, using their displayed MSC2020 path;
 * a small script that opens links to other pages of modernmath.com in the same tab.
   mystmd opens every full address in a new tab, and so the top menu, the cards of the
   front page and the links to the search, the graphs, the atlas and the LaTeX version
@@ -51,7 +52,9 @@ import yaml
 MYST = Path(__file__).resolve().parents[1]
 REPO = MYST.parent
 sys.path.insert(0, str(REPO / "latex" / "tools"))
+sys.path.insert(0, str(REPO / "msc" / "tools"))
 import layout  # noqa: E402  (latex/tools/layout.py)
+from pages import Tree, breadcrumb_json  # noqa: E402  (msc/tools/pages.py)
 from site_map import untex  # noqa: E402  (latex/tools/site_map.py)
 
 AREAS = {folder[3:]: (folder[:2], title) for folder, title, _ in layout.PARTS}
@@ -225,6 +228,8 @@ def main():
                 site / "apple-touch-icon.png")
     described = descriptions()
     cards = area_cards(site)
+    tree = Tree()
+    entry_stems = {entry["url"].rstrip("/") + "/": stem for stem, entry in tree.entries.items()}
     done = 0
     for page in sorted(site.rglob("*.html")):
         text = page.read_text(encoding="utf-8")
@@ -234,6 +239,7 @@ def main():
         head, rest = text[:head_end], text[head_end:]
         relative = page.relative_to(site)
         url = page_url(site, page)
+        path = url.removeprefix(ORIGIN)
         if relative == Path("index.html"):
             head = re.sub(r"<title>[^<]*</title>",
                           "<title>ModernMath · Mathematics Encyclopaedia</title>", head, count=1)
@@ -272,6 +278,8 @@ def main():
                  f'<link rel="canonical" href="{url}"/>',
                  '<link rel="apple-touch-icon" href="/apple-touch-icon.png"/>',
                  SAME_TAB]
+        if path in entry_stems:
+            tags.append(breadcrumb_json(tree, entry_stems[path], path))
         page.write_text(head + "".join(tags) + rest, encoding="utf-8")
         done += 1
     print(f"Completed the head of {done} MyST pages "
