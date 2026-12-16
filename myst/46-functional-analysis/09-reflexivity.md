@@ -1,3 +1,7 @@
+---
+description: "Reflexive Banach spaces, examples and counterexamples, weak compactness of the unit ball, and the Eberlein–Šmulian and James theorems."
+---
+
 (sec-reflexivity)=
 # Reflexivity and weak compactness
 

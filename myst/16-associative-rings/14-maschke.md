@@ -1,3 +1,7 @@
+---
+description: "Group algebras and representations as modules, Maschke's theorem on semisimplicity of finite group algebras, and group rings of infinite groups."
+---
+
 (sec-maschke)=
 # Group rings and Maschke's theorem
 

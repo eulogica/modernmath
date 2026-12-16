@@ -1,3 +1,7 @@
+---
+description: "Definition and examples of topological groups, continuous multiplication and inversion, identity neighbourhoods, translations, and group topologies."
+---
+
 (sec-topological-groups)=
 # Topological groups
 

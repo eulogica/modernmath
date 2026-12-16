@@ -1,3 +1,7 @@
+---
+description: "Profinite groups as inverse limits of finite groups: compact totally disconnected groups, open normal subgroups, profinite completions and free profinite groups."
+---
+
 (sec-profinite)=
 # Profinite groups
 
