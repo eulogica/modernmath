@@ -15,9 +15,8 @@ $\alpha<\beta$, where $\zeta=e^{2\pi i/p}$ and $p$ is a prime with $p\equiv3\pmo
 algebra the same unitaries satisfy the reversed relations, and it turns out that the algebra itself
 contains no family of unitaries indexed by $\omega_1$ with the reversed relations. These results are from a
 preprint of Lupini posted on Zenodo {cite}`LupiniOpposite2026`, which has not been refereed. They are proved
-here by its arguments, for all these primes at once, whereas the preprint treats $p=3$ first; only the
-conditional expectations are constructed in another way, due to Farah and Manhal
-{cite}`FarahManhal2021`.
+here mostly by its arguments, for all these primes at once, whereas the preprint treats $p=3$ first; the
+conditional expectations are constructed as by Farah and Manhal (Proposition 3.6 of {cite}`FarahManhal2021`).
 
 (sec-antiautomorphisms)=
 ## Algebras with and without antiautomorphisms
@@ -109,9 +108,9 @@ Assume Jensen's diamond principle for $\omega_1$.
    unitary equivalence, and has only inner automorphisms. It can be taken to be an inductive limit of
    subalgebras isomorphic to the Cuntz algebra $\mathcal{O}_2$, or of subalgebras isomorphic to full matrix
    algebras $M_{2^k}$ (Theorem 1.2 of {cite}`FarahHirshberg2017`).
-2. There is a hyperfinite factor of type II$_1$ whose predual has density character $\aleph_1$ that is not
-   isomorphic to its opposite and has only inner automorphisms
-   (Theorem 1, the text after it and its proof of {cite}`FarahHirshberg2022`).
+2. There is a hyperfinite factor of type II$_1$ that is not isomorphic to its opposite, has only inner
+   automorphisms, and has a predual of density character $\aleph_1$. This is
+   Theorem 1 of {cite}`FarahHirshberg2022`, with the text after it and its proof.
 :::
 
 Farah and Hirshberg leave open whether a simple nuclear example exists without additional axioms
@@ -277,8 +276,8 @@ which is $\sigma$-weakly dense in $\mathcal{M}_p$ by {prf:ref}`thm-kaplansky-den
 number of elements, then $E_F(z)$ is in the centre of $\mathcal{A}(F)$ by (2) of
 {prf:ref}`prop-ordered-commutation-trace`, so $E_F(z)=\tau(z)1$ by (4). By (3), $\|z-\tau(z)1\|_2=0$, so
 $z=\tau(z)1$. Hence $\mathcal{M}_p$ is a factor. It is finite, because it has a faithful tracial state, and
-infinite-dimensional, so it is not of type I by {prf:ref}`thm-type-i-factors`, and it is of
-type II$_1$.
+infinite-dimensional, so it is not of type I by {prf:ref}`thm-type-i-factors`. Since factors of
+types II$_\infty$ and III are not finite, it is of type II$_1$ by {prf:ref}`thm-type-decomposition`.
 
 By {prf:ref}`thm-normal-functionals`, the predual is the image of the space of the trace-class operators on
 $\ell^2(V)$ under a contraction. This space has density character at most $\aleph_1$, because the operators of
