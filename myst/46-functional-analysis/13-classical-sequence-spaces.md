@@ -1,3 +1,7 @@
+---
+description: "Classical Banach sequence spaces c₀ and ℓᵖ: their subspaces, complemented subspaces, Pitt's theorem, and the theorems of Phillips and Sobczyk."
+---
+
 (sec-sequence-spaces-structure)=
 # The classical sequence spaces
 

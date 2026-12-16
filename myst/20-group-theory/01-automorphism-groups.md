@@ -1,3 +1,7 @@
+---
+description: "Automorphism groups of countable structures, their pointwise convergence topology, non-Archimedean Polish groups, the infinite symmetric group and the small index property."
+---
+
 (sec-automorphism-groups)=
 # Automorphism groups of countable structures
 

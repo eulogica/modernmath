@@ -1,3 +1,7 @@
+---
+description: "Continuous unitary representations into the unitary group of a Hilbert space: irreducibility, group C*-algebras, the unitary dual and Fell topology."
+---
+
 (sec-unitary-duals)=
 # Unitary representations and the dual of a locally compact group
 
