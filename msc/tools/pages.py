@@ -64,6 +64,27 @@ def url(code):
     return f"{BASE}{code}/"
 
 
+def breadcrumb_json(t, code, current_path):
+    """Describe the same classification path that readers can follow on the page."""
+    path = t.path(code)
+    items = []
+    for position, item in enumerate(path, 1):
+        if item == code:
+            destination = current_path
+        elif item == msc.ROOT:
+            destination = "/"
+        else:
+            destination = url(item)
+        name = plain(t.title(item))
+        if item != msc.ROOT and item not in t.entries:
+            name = f"{item} {name}"
+        items.append({"@type": "ListItem", "position": position,
+                      "name": name, "item": SITE_URL + destination})
+    data = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": items}
+    markup = json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")
+    return f'<script type="application/ld+json">{markup}</script>'
+
+
 class Tree:
     def __init__(self):
         classes = msc.read()
@@ -316,6 +337,7 @@ def page(t, code):
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(code)} {esc(title_plain)} · ModernMath</title>
 <meta name="description" content="{esc(f'{code} {title_plain}: its place in the tree of ModernMath (MSC2020), its children and its cross-references.')}">
+{breadcrumb_json(t, code, url(code))}
 <link rel="icon" href="/favicon.ico">
 <link rel="stylesheet" href="{BASE}msc.css">
 <script src="/search/search.js" defer></script>
