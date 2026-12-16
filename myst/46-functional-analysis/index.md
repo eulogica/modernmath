@@ -85,7 +85,9 @@ and the classes of C*-algebras defined by their irreducible representations
 C\*-algebras](#sec-dense-ideals-prime-simple), to [C\*-algebras of type I and
 Glimm's theorem](#sec-type-i-cstar-algebras), to [crossed products by actions of
 locally compact groups](#sec-crossed-products) and to the classical results on
-derivations and automorphisms ([](#sec-derivations-automorphisms)).
+derivations and automorphisms ([](#sec-derivations-automorphisms)). The ideals of the corona and
+multiplier algebras of simple AF algebras are studied with traces ([](#sec-corona-ideals)), from
+a preprint of Lupini.
 Two further entries treat the
 derivation length and automorphism length of separable unital C*-algebras
 ([](#sec-derivation-automorphism-length)) and their dependence on the
