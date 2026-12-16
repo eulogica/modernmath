@@ -39,7 +39,6 @@ liminal.
 :::
 
 :::{prf:proof}
-
 Let $(\pi,H)$ be an irreducible representation of a unital C*-algebra $A$. If
 $\pi(A)$ consists of compact operators, then so does the identity $\pi(1)$, and $H$
 is finite-dimensional; so every irreducible representation of a unital liminal
@@ -116,8 +115,8 @@ Theorem 2.2 of {cite}`Jensen1977`).
 1. Every scattered C*-algebra is of type I (Theorem 2.3 of {cite}`Jensen1977`).
 2. If $I$ is a closed ideal of a C*-algebra $A$, then $A$ is scattered if and
    only if $I$ and $A/I$ are Proposition 2.4 of {cite}`Jensen1977`.
-3. A separable C*-algebra with countable spectrum is scattered
-   (Theorem 3.1 of {cite}`Jensen1977`).
+3. A separable C*-algebra is scattered if and only if its spectrum is countable
+   (Theorem 3.1 of {cite}`Jensen1977`), Theorem 2 and the last paragraph of {cite}`Jensen1978`.
 
 A compact Hausdorff space is scattered, that is, each of its nonempty subsets has an
 isolated point, if and only if every Radon measure on it is atomic
