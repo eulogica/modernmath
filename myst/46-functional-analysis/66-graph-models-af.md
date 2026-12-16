@@ -818,7 +818,7 @@ element, and $A_\Gamma=C(\Gamma_\infty)$.
 :::
 
 (sec-bratteli-graph-k-theory)=
-## The ordered group \texorpdfstring{$K_0$}{K0}
+## Ordered K-theory
 
 For a set $S$ let $\mathbb{Z}^{(S)}$ be the free abelian group with basis $(\delta_v)_{v\in S}$, and $\mathbb{N}^{(S)}$ the set of the linear combinations of the
 $\delta_v$ with nonnegative integer coefficients.
