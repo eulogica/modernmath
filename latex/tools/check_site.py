@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Fail if raw TeX shows anywhere on the built site.
 
-Readers should never see TeX source. Maths is typeset by KaTeX on the MyST site and
-by MathJax on the LaTeX site, and the places that show text as it is (browser-tab
+Readers should never see TeX source. Maths is typeset by KaTeX on the MyST site (its
+longest pages hold MathML, see myst/tools/light_pages.py) and by MathJax on the LaTeX site, and the places that show text as it is (browser-tab
 titles, tooltips, labels for screen readers) carry Unicode instead (see untex in
 site_map.py). This check reads every page of the built site, both versions and the
 proof trees, and lists any TeX left where readers see it:
@@ -30,7 +30,7 @@ TEX = re.compile(r"\\[A-Za-z]{2,}|\\[()\[\]]|\$(?!\s)[^$]+?(?<!\s)\$|[_^]\{")
 # Maths that MathJax typesets on the LaTeX site.
 MATHJAX = re.compile(r"\\\(.*?\\\)|\\\[.*?\\\]|\$\$.*?\$\$|"
                      r"\\begin\{([a-z]+\*?)\}.*?\\end\{\1\}", re.S)
-NOT_TEXT = "head, script, style, code, pre, textarea, .katex, mjx-container, .displaymath"
+NOT_TEXT = "head, script, style, code, pre, textarea, .katex, math, mjx-container, .displaymath"
 ATTRIBUTES = ("title", "aria-label", "alt")
 LONGEST = 40  # problems listed in full; the rest are counted
 

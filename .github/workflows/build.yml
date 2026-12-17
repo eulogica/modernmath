@@ -126,6 +126,9 @@ jobs:
           # Link previews, canonical addresses, the home-screen icon and same-tab links
           # within modernmath.com on every MyST page (see tools/head_tags.py).
           python3 tools/head_tags.py "$GITHUB_WORKSPACE/_site"
+          # The entries of more than 2 MB, with each formula once and not four times, so that
+          # search engines read them whole (see tools/light_pages.py).
+          python3 tools/light_pages.py "$GITHUB_WORKSPACE/_site"
           rm -rf _build
 
       - name: Build LaTeX version (website and PDF) at /latex/
