@@ -31,11 +31,11 @@ nothing the second time.
   * The table of contents in myst.yml lists each area's entries by pattern; the
     sidebar groups them by sub-area of MSC2020, as the strands of the area's
     part.tex do.
-  * Under the title of every entry comes its place in the tree of ModernMath: the
-    path from the root to the subject of its primary MSC2020 code, its secondary
-    codes, and a link to it in the interactive tree (msc/tools/pages.py). In the
-    entries of layout.OPENING_FIRST the path is a compact breadcrumb, and the rest comes
-    after the opening of the entry, with its dependency graph.
+  * After the opening of every entry, everything before its first statement, figure or
+    subsection, comes its place in the tree of ModernMath: its primary and secondary
+    MSC2020 codes and a link to it in the interactive tree (msc/tools/pages.py), with its
+    dependency graph. The path from the root is the breadcrumb that the theme shows above
+    the title.
   * The line "% map-of-the-encyclopaedia" in index.md becomes the map, drawn by
     widgets/encyclopaedia-map.mjs from data that latex/tools/site_map.py reads
     from the LaTeX sources, and the line "% search-of-modernmath" the search box of
@@ -108,8 +108,7 @@ def explore_cards():
         out += [f":::{{card}} {title}", f":link: {url}",
                 f"![](../images/modernmath/art/{image})", "^^^", line, ":::", ""]
     return "\n".join(out + ["::::"])
-PLACE = "% place-in-the-tree"
-OPENED = depgraph.OPENED  # where the opening of an entry of layout.OPENING_FIRST ends
+OPENED = depgraph.OPENED  # where the opening of an entry ends
 DONE = "% statement-links"
 DIRECTIVE = re.compile(r"^:::\{prf:(\w+)\}(.*)$")
 FIGURE = re.compile(r"^:::\{figure\}")
@@ -598,23 +597,18 @@ def main():
         index.write_text(text.replace(AREAS, listed, 1))
         print("Listed the areas of MSC2020, the children of the root, in index.md")
 
-    # Each entry is a node of the tree (rank 4): under its title, its place in the
-    # tree, from the root down to the subject of its primary MSC2020 code.
+    # Each entry is a node of the tree (rank 4): after its opening, its place in the tree.
+    # The path from the root is in the breadcrumb that the theme shows above the title.
     tree = msc_pages.Tree()
     placed = 0
     for path in entries:
         lines = path.read_text().split("\n")
-        if PLACE in lines:
+        if OPENED in lines:
             continue
         title = next(i for i, line in enumerate(lines) if line.startswith("# "))
         stem = layout.stem_of_myst(path)
-        if stem in layout.OPENING_FIRST:
-            end = after_opening(lines, title)
-            lines[end:end] = ["", OPENED, "", *msc_pages.classified_markdown(tree, stem).split("\n")]
-            head = []  # the theme already shows a breadcrumb above the title
-        else:
-            head = ["", *msc_pages.place_markdown(tree, stem).split("\n")]
-        lines[title + 1:title + 1] = ["", PLACE, *head]
+        end = after_opening(lines, title)
+        lines[end:end] = ["", OPENED, "", *msc_pages.classified_markdown(tree, stem).split("\n")]
         path.write_text("\n".join(lines))
         placed += 1
     print(f"Showed the place in the tree of ModernMath of {placed} entries")

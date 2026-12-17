@@ -7,18 +7,12 @@ from pathlib import Path
 from urllib.parse import urlsplit
 from xml.etree import ElementTree as ET
 
-from pages import SITE_URL, Tree, msc, url
+from pages import SITE_URL, SUBJECT_HUBS, Tree, msc, url
 
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 CANONICAL = re.compile(r'<link rel="canonical" href="([^"]+)"')
 
-# MSC destinations advertised by ModernMath's subject-domain redirects.
-SUBJECT_HUBS = {
-    "03B38", "03B70", "03Cxx", "03Dxx", "03E15", "03Exx", "03Fxx", "03G30", "03Gxx",
-    "05-XX", "05D10", "05Exx", "06Axx", "08-XX", "08Axx", "13-XX", "14-XX", "18Gxx",
-    "20Cxx", "20F65", "22Axx", "26-XX", "28-XX", "37Axx", "46Lxx", "47-XX", "51F30",
-    "51M10", "53C20", "55-XX", "58B34", "68Q15", "68Q19", "68T05", "90C25", "92C20",
-}
+ROBOTS = re.compile(r'<meta\b(?=[^>]*\bname="robots")[^>]*\bnoindex\b', re.I)
 
 
 def hub_paths(tree):
@@ -26,11 +20,10 @@ def hub_paths(tree):
     missing = SUBJECT_HUBS - tree.node.keys()
     if missing:
         raise ValueError(f"Unknown MSC2020 subject hubs: {', '.join(sorted(missing))}")
-    for code, node in tree.node.items():
+    for code in tree.node:
         if code == msc.ROOT or code in tree.entries:
             continue
-        if (node["rank"] == 1 or code in SUBJECT_HUBS
-                or tree.entries_under(code) or tree.secondary_of(code)):
+        if tree.is_hub(code):
             yield url(code)
 
 
@@ -61,6 +54,8 @@ def update(site, paths):
         head = page.read_text(encoding="utf-8").partition("</head>")[0]
         if list(map(unescape, CANONICAL.findall(head))) != [location]:
             raise ValueError(f"Sitemap destination has a different canonical URL: {location}")
+        if ROBOTS.search(head):
+            raise ValueError(f"Sitemap destination is marked noindex: {location}")
     ET.register_namespace("", NS)
     ET.indent(xml, space="  ")
     xml.write(sitemap, encoding="utf-8", xml_declaration=True)

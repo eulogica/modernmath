@@ -1,3 +1,7 @@
+---
+description: "A classification of the separable preliminary C*-algebras with a prescribed weighted spectrum, rebuilt layer by layer from matrix bundles and Busby invariants."
+---
+
 (sec-recursive-classification)=
 # Recursive classification of preliminary algebras
 

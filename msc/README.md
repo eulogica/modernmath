@@ -90,11 +90,17 @@ The root's page is the home page of ModernMath: the line `% areas-of-modernmath`
 and `latex/tools/postprocess.py` puts the same list under "The tree of ModernMath" on
 the front page of the LaTeX site.
 
-An entry's page is the entry itself, on both sites. Under its title, the build writes
-its place in the tree: the path from the root to the subject of its primary code,
-each class linked to its page at `/msc/<code>/`, then its secondary codes, and a link
-to the entry in the interactive page (`place_markdown` and `place_html` in
-`tools/pages.py`, called by `myst/tools/site_map.py` and `latex/tools/postprocess.py`).
+An entry's page is the entry itself, on both sites. After its opening, the build writes
+its place in the tree: its primary and secondary codes, each linked to the page of its
+class at `/msc/<code>/`, and a link to the entry in the interactive page
+(`classified_markdown` and `classified_html` in `tools/pages.py`, called by
+`myst/tools/site_map.py` and `latex/tools/postprocess.py`). The path from the root to the
+subject of the primary code is a breadcrumb at the top of the page: the theme's own on
+the MyST site, `crumbs_html` on the LaTeX site.
+
+The page of a class that holds no entry, is no area and is not in `SUBJECT_HUBS`
+(`tools/pages.py`) carries `noindex,follow`: it only repeats MSC2020. The others are in
+the sitemap (`tools/sitemap.py`).
 
 ## Updating
 

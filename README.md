@@ -11,7 +11,7 @@ modernmath.com/*area*/; the LaTeX version of the whole encyclopaedia is at
 <https://modernmath.com/proof-tree/>, the proof trees of the main results at
 <https://modernmath.com/proof-tree/main/>, and the dependency graph of each area, with
 the Obsidian vaults to download, at <https://modernmath.com/depgraph/>; each entry shows
-its own graph under its title; the atlas, every statement on one map by how much of what
+its own graph after its opening; the atlas, every statement on one map by how much of what
 it rests on remains to be formalised, is at <https://modernmath.com/atlas/>; the search of
 all of them, statements by title or text, entries, areas and classes of MSC2020, is at
 <https://modernmath.com/search/>, and in a box or the menu of every page). Every page
