@@ -199,16 +199,26 @@ workflow runs `msc/tools/pages.py`, which writes a page for every class at
 /msc/<code>/ (its children, its cross-references) and the interactive tree and
 cross-reference graph at /msc/. The root's page is the home page, which lists the
 areas (`% areas-of-modernmath` in `myst/index.md`), and an entry's page is the entry
-itself: the build writes its place in the tree under its title, on both sites, so
-do not write it in the sources. An entry listed in `OPENING_FIRST` in
-`latex/tools/layout.py` opens for a reader who comes from a search: the path in
+itself: the build writes its place in the tree on both sites, so do not write it in
+the sources. Every entry opens for a reader who comes from a search: the path in
 the tree is a compact breadcrumb (the build writes it on the LaTeX site; the theme of
-the MyST site has its own), and the build puts the dependency graph and the other codes
+the MyST site has its own), and the build puts the dependency graph and the codes
 after the opening of the entry. The opening, everything before the first
-statement, is written in both sources: a brief definition, one concrete example, the
-list "This entry contains" with a reference to each statement and what it says, and
-the context of the entry. Keep that list in step with the statements. See `msc/README.md`, which also
+statement, is written in both sources. The best ones have a brief definition, one
+concrete example, the list "This entry contains" with a reference to each statement and
+what it says (in a long entry, a reference to each subsection instead of its
+statements), and the context of the entry. Keep that list in step with the statements.
+See `msc/README.md`, which also
 gives the licence of MSC2020 (CC BY-NC-SA 4.0).
+
+Search engines are told which pages to show. The sitemap lists the classes that hold an
+entry, the areas and the subject hubs (`Tree.is_hub` and `SUBJECT_HUBS` in
+`msc/tools/pages.py`); the pages of the other classes are left out of it, but not marked
+`noindex`, since readers arrive from search results at some of them. On the LaTeX site,
+the page of an entry, of an area or of its introduction names its page in the MyST version
+as the canonical one and links to it. The tag page of a statement with a name has that name in
+its title; the other tag pages (unnamed statements, sections, equations, items, figures
+and tables) are marked `noindex`, and stay permanent addresses to cite.
 
 A class whose subject readers look for can have a
 reading guide in `msc/guides.yaml`: what the subject is and the entries to start with,
@@ -337,7 +347,9 @@ way upstream").
   `legacy/moved-pages.tsv`, so that it forwards to the new one.
 * Statements are `:::{prf:theorem} Title` blocks (also `prf:definition`,
   `prf:proposition`, `prf:corollary`, `prf:lemma`, `prf:remark`,
-  `prf:example`, `prf:proof`) with a `:label:` line. Labels use the LaTeX label
+  `prf:example`, `prf:proof`) with a `:label:` line. Keep the title on one line,
+  else the label is read as text, and give a block inside a `:::` block a backtick fence,
+  else it ends the outer block. Labels use the LaTeX label
   with `-` instead of `:` (`thm-ellis`).
 * Cross-references: ``{prf:ref}`thm-ellis` `` for statements, `[](#sec-umf)`
   for sections. Citations: ``{cite}`Ellis1960` ``.
@@ -472,13 +484,24 @@ way upstream").
   script that opens links to modernmath.com in the same tab (links to other sites,
   downloads and clicks with a modifier key keep their behaviour); `myst/encyclopaedia.css`
   hides mystmd's "external link" icon on these links. A page's own
-  `description` in its front matter is used wherever it is given. Once the whole
+  `description` in its front matter is used wherever it is given; an entry without one
+  gets the first sentence of its opening, as plain text. When that sentence cannot be
+  written without TeX or refers to a statement by its number, the build says so in its
+  log, and the entry needs a `description` of its own. Once the whole
   site is built, `head_tags.py --rest` gives the other pages (the LaTeX version and
   its tag pages, the search, the graphs, the atlas, the proof trees and `/msc/`) the
   same link previews: the card of the page's area where it has one (from the source
   file of a LaTeX page or tag page, the code of a class, or the graph's area),
   otherwise the social card, and as description a tag page's "How to cite" line, the
   page's own description or the subtitle, always in Unicode, never TeX.
+* Search engines read only the first 2 MB of a page, and mystmd writes each formula four
+  times (MathML and the HTML of KaTeX, in the page and again in the data of the theme).
+  `myst/tools/light_pages.py`, which runs after `head_tags.py`, rewrites the pages of more
+  than 2 MB so that each formula is there as MathML only, and adds a script that draws it
+  with KaTeX when it comes near the screen: readers see the page as before. `KATEX` in that
+  script must be the version that mystmd uses. An entry whose content is still over 2 MB is
+  named in the build log; the part beyond is not found by search engines until the entry is
+  split, so keep new entries well below that (about 3,000 formulas).
 * The editor's mark, monogram, seal and emblem are not figures either: they are
   images in `images/logicartificialis/`, taken from <https://logicartificialis.org>
   and resized, with no number, label or tag. The monogram is under the editor's
@@ -524,7 +547,7 @@ way upstream").
   links implied by others removed; the same step zips the Obsidian vaults of
   `tools/obsidian/make_vaults.py` for download. At build time, too, the link to the
   graph goes under the title of each area's introduction, and the graph of each entry
-  is folded under the head of its page, in both versions; the links block of each
+  is folded after its opening, in both versions; the links block of each
   statement links to its place in the graph (`#s=<label>`), and the menus of both
   sites link to `/depgraph/`. Nothing in them is edited by hand.
 * The atlas (`/atlas/`) is written by `latex/tools/atlas.py` from the same data: the
@@ -551,4 +574,12 @@ way upstream").
   `myst/index.md`). Each result links to every view that shows it. Nothing in it is
   edited by hand: a new view loads `/search/search.js` and calls `MMSearch.attach` on
   its search box (the head of `search.js` gives the options).
+* `latex/tools/copies.py` publishes each entry as Markdown at the address of its page with
+  `.md` for the last `/`, and the data of all statements at `/data/statements.json`. The
+  guide describes both for their readers ("Copies for programs"): a change of the form of
+  the data needs a new `FORMAT` there and a change of the guide. The build fails on a
+  reference to nothing or a statement without a text in the MyST files.
+* `latex/tools/dates.py` reads from the history when the text of each entry last changed
+  (moves, front matter and spacing do not count), for the foot and the head of the page,
+  the sitemap and the copies. The workflow checks out the whole history for it.
 * Do not commit build output (`_site/`, `*.aux`, `modernmath.pdf`, ...).

@@ -5,7 +5,8 @@ The root of the tree is the home page of ModernMath; its children are the 63 are
 of MSC2020, listed there (myst/tools/site_map.py and latex/tools/postprocess.py call
 areas_markdown() and areas_html()). The nodes of rank 4 are the entries, whose pages
 are the entries themselves: the same two scripts write each entry's place in the tree
-under its title (place_markdown() and place_html()). This script writes, into SITE/msc/:
+after its opening (classified_markdown() and classified_html()), and the LaTeX site its
+breadcrumb under the title (crumbs_html()). This script writes, into SITE/msc/:
 
   * one page for every class of MSC2020, at /msc/<code>/ (46-XX, 46Bxx, 46B20, and
     the hyphen classes such as 46-01, which cross-references can point to): its
@@ -44,6 +45,14 @@ TYPE_CLASS = {"see also": "t-also", "see mainly": "t-mainly", "for ... see": "t-
 TYPE_LABEL = {"see also": "see also", "see mainly": "see mainly", "for ... see": "for … see"}
 KIND = {0: "Root", 1: "Area", 2: "Sub-area", 3: "Subject", 4: "Entry"}
 CHILDREN = {0: "Areas", 1: "Sub-areas", 2: "Subjects", 3: "Entries of ModernMath"}
+# Classes that ModernMath's other domains forward to: pages that readers arrive at from
+# outside, so they are in the sitemap even while they hold no entry.
+SUBJECT_HUBS = {
+    "03B38", "03B70", "03Cxx", "03Dxx", "03E15", "03Exx", "03Fxx", "03G30", "03Gxx",
+    "05-XX", "05D10", "05Exx", "06Axx", "08-XX", "08Axx", "13-XX", "14-XX", "18Gxx",
+    "20Cxx", "20F65", "22Axx", "26-XX", "28-XX", "37Axx", "46Lxx", "47-XX", "51F30",
+    "51M10", "53C20", "55-XX", "58B34", "68Q15", "68Q19", "68T05", "90C25", "92C20",
+}
 MATHJAX = ('<script>MathJax={tex:{inlineMath:[["\\\\(","\\\\)"]]},svg:{fontCache:"global"}};</script>\n'
            '<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js" async></script>')
 
@@ -131,6 +140,14 @@ class Tree:
     def secondary_of(self, code):
         """The entries that have this subject as a secondary code."""
         return [e["source"] for e in self.inc.get(code, []) if e["type"] == msc.SECONDARY]
+
+    def is_hub(self, code):
+        """Whether the page of a class is in the sitemap (sitemap.py): an area, a class of
+        SUBJECT_HUBS, or a class that holds entries or is a secondary code of one. The
+        others, most of MSC2020, only repeat its title and its place in the tree; search
+        engines may still show them, since readers arrive at ModernMath from them."""
+        return bool(self.node[code]["rank"] == 1 or code in SUBJECT_HUBS
+                    or self.entries_under(code) or self.secondary_of(code))
 
     def msc_out(self, code):
         return [e for e in self.out.get(code, []) if e["type"] != msc.SECONDARY]
@@ -462,7 +479,6 @@ def areas_html():
 # ------------------------------------------------------------------- the entry pages
 
 
-PLACE = "In the tree of ModernMath:"
 VIEW = "Show it in the tree and the cross-reference graph"
 ATLAS = "in the atlas"
 # CommonMark lets any ASCII punctuation be escaped; these are the ones that would
@@ -472,38 +488,24 @@ MARKUP = re.compile(r"([\\`*_{}\[\]<>#+!|~^$&])")
 
 def crumbs(t, stem, link):
     """The path from the root to the subject of an entry's primary code, as a compact
-    breadcrumb for the entries of layout.OPENING_FIRST: the titles of the classes, with the
-    code of the last one. link(code, text) writes a class (None for the root)."""
+    breadcrumb: the titles of the classes, with the code of the last one. link(code, text)
+    writes a class (None for the root)."""
     path = t.path(stem)[1:-1]
     return " › ".join([link(None, "ModernMath")] + [link(c, None) for c in path]
                       ) + f" ({path[-1]})"
 
 
 def classified(t, stem, link, viewer, atlas):
-    """What place() says besides the path, for the entries whose path is a breadcrumb."""
+    """The rest of an entry's place in the tree, in the words of both versions: its primary
+    and secondary codes. link(code) writes a class; viewer(text) writes the link to the entry
+    in the interactive page, atlas(text) the link to its place in the atlas
+    (latex/tools/atlas.py)."""
     e = t.entries[stem]
     sec = [link(c) for c in e["secondary"]]
     text = f"Primary MSC2020 code {link(e['primary'])}"
     if sec:
         names = sec[0] if len(sec) == 1 else ", ".join(sec[:-1]) + " and " + sec[-1]
         text += f"; secondary {'code' if len(sec) == 1 else 'codes'} {names}"
-    return f"{text}. {viewer(VIEW)}, or {atlas(ATLAS)}."
-
-
-def place(t, stem, link, viewer, atlas):
-    """The sentence that shows an entry's place in the tree, in the words of both
-    versions: the path from the root to the subject of its primary code, then its
-    secondary codes. link(code) writes a class (None for the root); viewer(text)
-    writes the link to the entry in the interactive page, atlas(text) the link to its
-    place in the atlas (latex/tools/atlas.py)."""
-    e = t.entries[stem]
-    path = [link(None)] + [link(c) for c in t.path(stem)[1:-1]]
-    text = " › ".join(path) + ", the subject of its primary MSC2020 code"
-    sec = [link(c) for c in e["secondary"]]
-    if sec:
-        names = sec[0] if len(sec) == 1 else ", ".join(sec[:-1]) + " and " + sec[-1]
-        text += (f"; its secondary code {names} is a cross-reference" if len(sec) == 1 else
-                 f"; its secondary codes {names} are cross-references")
     return f"{text}. {viewer(VIEW)}, or {atlas(ATLAS)}."
 
 
@@ -519,16 +521,6 @@ def markdown(s):
     return "".join(out)
 
 
-def place_markdown(t, stem):
-    """An entry's place in the tree, for its MyST page (myst/tools/site_map.py)."""
-    def link(c):
-        if c is None:
-            return f"[ModernMath]({SITE_URL}/)"
-        return f"[{c} {markdown(t.title(c))}]({SITE_URL}{url(c)})"
-    return f"**{PLACE}** " + place(t, stem, link, lambda text: f"[{text}]({SITE_URL}{BASE}#entry={stem})",
-                                   lambda text: f"[{text}]({SITE_URL}/atlas/#entry={stem})")
-
-
 def classified_markdown(t, stem):
     """The rest of its place in the tree, for after the opening of its MyST page."""
     body = classified(t, stem, lambda c: f"[{c} {markdown(t.title(c))}]({SITE_URL}{url(c)})",
@@ -538,10 +530,12 @@ def classified_markdown(t, stem):
 
 
 def crumbs_html(t, stem):
-    """The breadcrumb of an entry of layout.OPENING_FIRST, for the LaTeX site."""
+    """The breadcrumb of an entry for the LaTeX site, with the link to its page in the MyST
+    version, which has the same text and is the one that search engines show."""
     def link(c, text):
         return f'<a href="/">{text}</a>' if c is None else f'<a href="{url(c)}">{tex(t.title(c))}</a>'
-    return f'<p class="msc-path mm-crumbs">{crumbs(t, stem, link)}</p>'
+    return (f'<p class="msc-path mm-crumbs">{crumbs(t, stem, link)} · '
+            f'<a href="{esc(t.entries[stem]["url"])}">MyST version of this entry</a></p>')
 
 
 def classified_html(t, stem):
@@ -550,18 +544,6 @@ def classified_html(t, stem):
                       lambda text: f'<a href="{BASE}#entry={esc(stem)}">{text}</a>',
                       lambda text: f'<a href="/atlas/#entry={esc(stem)}">{text}</a>')
     return f'<p class="mm-classified">{body}</p>'
-
-
-def place_html(t, stem):
-    """An entry's place in the tree, for its page on the LaTeX site
-    (latex/tools/postprocess.py). Maths stays between \\( \\), for MathJax."""
-    def link(c):
-        if c is None:
-            return '<a href="/">ModernMath</a>'
-        return f'<a href="{url(c)}">{esc(c)} {tex(t.title(c))}</a>'
-    body = place(t, stem, link, lambda text: f'<a href="{BASE}#entry={esc(stem)}">{text}</a>',
-                 lambda text: f'<a href="/atlas/#entry={esc(stem)}">{text}</a>')
-    return f'<p class="msc-path"><b>{PLACE}</b> {body}</p>'
 
 
 # ---------------------------------------------------------------------------- writing

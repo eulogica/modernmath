@@ -1,0 +1,201 @@
+"""Tests of what the pages tell search engines: which pages to show (noindex, canonical
+addresses, the sitemap), and under what title and description.
+
+Run with ``python3 -m unittest discover -s latex/tools/tests -p 'test_*.py'``.
+"""
+import io
+import re
+import sys
+import tempfile
+import unittest
+from contextlib import redirect_stdout
+from pathlib import Path
+from unittest import mock
+
+from bs4 import BeautifulSoup
+
+ROOT = Path(__file__).resolve().parents[3]
+for folder in ("latex", "myst", "msc"):
+    sys.path.insert(0, str(ROOT / folder / "tools"))
+
+import check_site  # noqa: E402
+import head_tags  # noqa: E402
+import layout  # noqa: E402
+import pages  # noqa: E402
+import site_map  # noqa: E402
+import sitemap  # noqa: E402
+
+with mock.patch.object(sys, "argv", ["postprocess.py", "unused"]):
+    import postprocess  # noqa: E402
+
+STEM = "22-topological-groups/01-topological-groups"
+LATEX_PAGE = """<html><head><title>T</title></head><body><div class="main-text">
+<h1 id="sec:x">1 Topological groups</h1><p class="source-links">Source</p>
+<p class="fold-note">Proofs</p><p id="opening">A topological group is a group.</p>
+<p id="second">More of the opening.</p>
+<div class="definition_thmwrapper theorem-style-definition">Definition 1.1</div>
+</div></body></html>"""
+
+
+def soup_of(html):
+    return BeautifulSoup(html, "html.parser")
+
+
+class ClassPagesTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.tree = pages.Tree()
+        cls.codes = [c for c in cls.tree.node if c != pages.msc.ROOT and c not in cls.tree.entries]
+
+    def test_no_class_is_marked_noindex(self):
+        # Readers arrive from search results at classes without entries too, such as 62Nxx.
+        for code in self.codes[::40] + ["62Nxx", "76Xxx"] + sorted(pages.SUBJECT_HUBS):
+            self.assertIsNone(sitemap.ROBOTS.search(pages.page(self.tree, code)), code)
+
+    def test_the_sitemap_leaves_out_the_classes_without_entries(self):
+        listed = set(sitemap.hub_paths(self.tree))
+        self.assertNotIn(pages.url("62Nxx"), listed)
+        self.assertEqual(listed & set(map(pages.url, self.codes)),
+                         {pages.url(c) for c in self.codes if self.tree.is_hub(c)})
+
+    def test_the_classes_of_entries_are_in_the_sitemap(self):
+        for stem, entry in self.tree.entries.items():
+            for code in (entry["primary"], *entry["secondary"]):
+                self.assertTrue(self.tree.is_hub(code), (stem, code))
+        for code in pages.guides(self.tree):
+            self.assertTrue(self.tree.is_hub(code), code)
+        self.assertLess(sum(map(self.tree.is_hub, self.codes)), len(self.codes) / 4)
+
+    def test_the_sitemap_refuses_a_page_marked_noindex(self):
+        for robots in ('<meta name="robots" content="noindex,follow">',
+                       '<meta content="noindex,follow" name="robots"/>'):
+            self.assertTrue(sitemap.ROBOTS.search(robots))
+        self.assertFalse(sitemap.ROBOTS.search('<meta name="robots" content="index"/>'
+                                               '<meta name="x" content="noindex"/>'))
+
+
+class LatexPagesTest(unittest.TestCase):
+    def test_an_entry_begins_with_its_opening(self):
+        soup = soup_of(LATEX_PAGE)
+        postprocess.place_entry(soup.h1, pages.Tree(), STEM)
+        order = [" ".join(el.get("class") or [el.get("id", "")])
+                 for el in soup.h1.find_next_siblings()]
+        self.assertEqual(order, ["msc-path mm-crumbs", "opening", "second", "mm-classified",
+                                 "source-links", "fold-note",
+                                 "definition_thmwrapper theorem-style-definition"])
+
+    def test_an_entry_names_its_myst_page_as_canonical_and_links_to_it_once(self):
+        soup = soup_of(LATEX_PAGE)
+        postprocess.place_entry(soup.h1, pages.Tree(), STEM)
+        for _ in range(2):
+            postprocess.name_twin(soup, STEM)
+        twin = "/topological-groups/topological-groups/"
+        self.assertEqual([link["href"] for link in soup.find_all("link", rel="canonical")],
+                         [layout.SITE + twin])
+        self.assertEqual(len(soup.find_all("a", href=twin)), 1)
+        # head_tags.py --rest adds a canonical address only to a page without this.
+        self.assertIn('rel="canonical"', str(soup.head))
+
+    def test_the_introduction_of_an_area_does_so_too(self):
+        soup = soup_of(LATEX_PAGE)
+        postprocess.name_twin(soup, "22-topological-groups/00-about")
+        self.assertEqual(soup.find("link", rel="canonical")["href"], layout.SITE + "/topological-groups/")
+        self.assertEqual(len(soup.find_all("a", href="/topological-groups/")), 1)
+
+    def test_so_does_the_page_of_every_area_which_has_only_its_title(self):
+        part = '<html><head></head><body><div class="main-text"><h1>7 Area</h1></div></body></html>'
+        areas = {f"part-{layout.unnumbered(slug)}.html": f"/{layout.unnumbered(slug)}/"
+                 for slug, _, _ in layout.PARTS}
+        made = {name: soup_of(part) for name in [*areas, "index.html"]}
+        self.assertEqual(postprocess.name_twins(made, {layout.FRONT: "index.html"}), len(areas))
+        for name, twin in areas.items():
+            self.assertEqual(made[name].find("link", rel="canonical")["href"], layout.SITE + twin)
+            self.assertEqual(len(made[name].find_all("a", href=twin)), 1)
+        self.assertIsNone(made["index.html"].find("link", rel="canonical"))
+
+    def test_the_title_of_a_tag_page_says_what_it_holds(self):
+        def title(kind, name, entry="Topological groups", **more):
+            return postprocess.tag_page_title(dict(kind=kind, tag="7002", **more), name, entry)
+        self.assertEqual(title("Definition", "Topological group"),
+                         "Topological group (Definition in Topological groups, tag 7002)")
+        self.assertEqual(title("Lemma", ""), "Lemma in Topological groups (tag 7002)")
+        self.assertEqual(title("Section", "", title="Topological groups"),
+                         "Topological groups (tag 7002)")
+        self.assertIsNone(title("Equation", ""))
+
+    def test_a_displayed_equation_is_not_taken_for_a_section(self):
+        # Its TeX would be the title of its tag page.
+        for kind in ("equation", "displaymath", "eq-anchor"):
+            el = soup_of(f'<div class="{kind}" id="eq:x">\\begin{{equation}} bG\\cong bQ \\end{{equation}} 249</div>').div
+            kind, _, title = postprocess.describe(el)
+            self.assertEqual((kind, title), ("Equation", ""))
+            self.assertIsNone(postprocess.tag_page_title(dict(kind=kind, title=title, tag="007O"), "", ""))
+
+    def test_names_of_statements_leave_out_the_works_they_cite(self):
+        names = postprocess.statement_names(site_map.read(layout.LATEX))
+        self.assertGreater(len(names), 1000)
+        for label, name in names.items():
+            self.assertRegex(name, r"\w", label)
+            self.assertNotRegex(name, r"^(?:and\b|[,;])|\bcompare\b|refthm|[\\{}$]", label)
+
+
+class DescriptionsTest(unittest.TestCase):
+    def test_the_descriptions_are_plain_text(self):
+        # The build reports an entry without one in its log (head_tags.py) and goes on.
+        with redirect_stdout(io.StringIO()):
+            found = head_tags.descriptions()
+        self.assertGreater(len(found), 0.9 * len(layout.stems()))
+        for page, text in found.items():
+            self.assertNotRegex(text, r"^By LogicArtificialis|`|\]\(|\{|\*\*", page)
+            self.assertIsNone(check_site.TEX.search(text), (page, text))
+
+    def opening(self, text):
+        return head_tags.opening_of("(sec-x)=\n# Title\n\n" + text)
+
+    def test_the_first_sentence_without_its_references(self):
+        self.assertEqual(
+            self.opening("*By An Author.*\n\nEvery *Polish* group $G$ acts on\n$\\ell^1$ "
+                         "({prf:ref}`thm-x`; see [](#sec-y)), and " + "so on " * 20 + "here. Then more.\n"),
+            "Every Polish group G acts on ℓ¹, and " + "so on " * 20 + "here.")
+
+    def test_a_short_first_sentence_is_followed_by_the_next(self):
+        self.assertEqual(self.opening("C*-algebras are closed. They are S. Sakai's. Not {prf:ref}`thm-x`."),
+                         "C*-algebras are closed. They are S. Sakai's.")
+
+    def test_no_description_from_a_sentence_that_needs_its_page(self):
+        self.assertIsNone(self.opening("By {prf:ref}`thm-x` it is closed."))
+        self.assertIsNone(self.opening("The questions of [](#sec-y)."))
+        self.assertIsNone(self.opening("The product $M\\mathbin{\\bar\\otimes}N$ is one."))
+
+    def test_a_long_sentence_is_cut_between_words(self):
+        text = self.opening("Word, " * 80 + "end.")
+        self.assertLessEqual(len(text), head_tags.LONGEST)
+        self.assertTrue(text.endswith("Word…"), text[-20:])
+
+    def test_maths_in_unicode(self):
+        for tex, text in ((r"$\ell^1$", "ℓ¹"), (r"$L_{\omega_1\omega}$", "L_ω₁ω"),
+                          (r"$F^\Omega\rtimes\mathrm{Sym}(\Omega)$", "F^Ω⋊Sym(Ω)")):
+            self.assertEqual(site_map.untex(tex), text)
+
+
+class FrontPageTest(unittest.TestCase):
+    def test_the_front_page_keeps_its_title_and_the_others_have_no_script_for_it(self):
+        page = ('<html><head><title>{}</title><meta name="generator" content="mystmd"/>'
+                '<meta property="og:image" content="/build/social-card.jpg"/></head><body></body></html>')
+        with tempfile.TemporaryDirectory() as folder:
+            site = Path(folder)
+            entry = site / "topological-groups" / "topological-groups" / "index.html"
+            entry.parent.mkdir(parents=True)
+            (site / "index.html").write_text(page.format("ModernMath"), encoding="utf-8")
+            entry.write_text(page.format("Topological groups - ModernMath"), encoding="utf-8")
+            with mock.patch.object(sys, "argv", ["head_tags.py", folder]), redirect_stdout(io.StringIO()):
+                head_tags.main()
+            front, other = (p.read_text(encoding="utf-8") for p in (site / "index.html", entry))
+        self.assertEqual(re.findall(r"<title>(.*?)</title>", front), [head_tags.HOME_TITLE])
+        self.assertEqual(front.count("MutationObserver"), 1)
+        self.assertNotIn("MutationObserver", other)
+        self.assertEqual(other.count('<meta name="description"'), 1)
+
+
+if __name__ == "__main__":
+    unittest.main()

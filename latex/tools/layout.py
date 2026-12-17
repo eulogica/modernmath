@@ -60,17 +60,6 @@ PARTS = [
     ("46-functional-analysis", "Functional analysis", 17),  # 46-XX, tags H...
     ("54-general-topology", "General topology", 19),  # 54-XX, tags J...
 ]
-# The entries that open for a reader who comes from a search: a compact breadcrumb under
-# the title, then the opening of the entry (a definition, an example and a list of what it
-# contains, written in the sources), and only then the dependency graph, the place in the
-# tree of MSC2020 and, on the LaTeX site, the links to the sources. The opening is
-# everything before the first statement, figure or subsection. The other entries keep all
-# of these under the title.
-OPENING_FIRST = {
-    "20-group-theory/01-automorphism-groups",
-    "22-topological-groups/01-topological-groups",
-    "22-topological-groups/22-unitary-representations",
-}
 BLOCK = {slug: block for slug, _, block in PARTS}
 PART_TITLE = {slug: title for slug, title, _ in PARTS}
 
@@ -154,6 +143,16 @@ def myst_slug(stem):
     if name == "00-about":
         return f"{unnumbered(part)}/"
     return f"{unnumbered(part)}/{unnumbered(name)}/"
+
+
+def myst_id(label):
+    """The anchor of a label on the MyST site: mystmd writes ids in lower case."""
+    return label.replace(":", "-", 1).lower()
+
+
+def markdown_rel(stem):
+    """The Markdown copy of an entry, relative to the front page of the site (copies.py)."""
+    return f"{myst_slug(stem).rstrip('/')}.md"
 
 
 def myst_pages(latex_dir=LATEX):

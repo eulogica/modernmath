@@ -4,7 +4,8 @@
 Run by the build workflow, before `myst build`, on the checked-out working
 copy. It appends to each page a short footer that links to the page's MyST
 file and to its LaTeX twin on GitHub, with their history and the GitHub
-editor. The files in the repository never contain the footer, so authors do
+editor, and gives the date when its text last changed (latex/tools/dates.py) and its
+copy for programs (latex/tools/copies.py). The files in the repository never contain the footer, so authors do
 not need to maintain it. Running the script twice does nothing the second time.
 
 Usage: python3 tools/source_links.py        (from the myst/ folder or anywhere)
@@ -16,6 +17,7 @@ from pathlib import Path
 MYST = Path(__file__).resolve().parent.parent
 ROOT = MYST.parent
 sys.path.insert(0, str(ROOT / "latex" / "tools"))
+import dates  # noqa: E402  (latex/tools/dates.py)
 import layout  # noqa: E402  (latex/tools/layout.py)
 
 if os.environ.get("GITHUB_REPOSITORY"):
@@ -35,6 +37,7 @@ def links(path):
 
 def main():
     pages = layout.myst_pages()
+    changed = dates.modified()
     added = 0
     for page in pages:
         text = page.read_text()
@@ -42,13 +45,21 @@ def main():
             continue
         added += 1
         rel = page.relative_to(ROOT).as_posix()
-        tex = layout.tex_rel(layout.stem_of_myst(page))
+        stem = layout.stem_of_myst(page)
+        tex = layout.tex_rel(stem)
         sources = links(rel)
         if (ROOT / tex).exists():
             sources += f" and {links(tex)}"
         footer = (f"\n\n{MARK}\n\n---\n\n"
                   f"*Source of this page:* {sources}. To propose a change, see "
                   f"[how to contribute]({REPO}/blob/{BRANCH}/CONTRIBUTING.md).\n")
+        # The front page shows every entry, so the date of its own text would mislead.
+        if stem != layout.FRONT:
+            if rel in changed:
+                footer += f"\n*Last changed:* {dates.written(changed[rel])}.\n"
+            footer += (f"\n*For programs:* [this page as Markdown]({layout.SITE}/"
+                       f"{layout.markdown_rel(stem)}), and "
+                       f"[the data of all statements](#sec-copies-for-programs).\n")
         page.write_text(text.rstrip("\n") + footer)
     print(f"Added source links to {added} of {len(pages)} pages")
 

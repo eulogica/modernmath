@@ -26,7 +26,7 @@ Usage:
       gets a link to its graph.
   python3 latex/tools/depgraph.py --myst-links
       adds the same link to the introduction of each area in the MyST files, and folds
-      the graph of each entry under the head of its page; the workflow runs it before
+      the graph of each entry into its page after the opening; the workflow runs it before
       `myst build` and restores the files afterwards. The LaTeX run folds the graph of
       each entry into its page there as well.
 
@@ -96,7 +96,7 @@ def area_data(src, flags, tags, part, commit):
                         num=allst[u]["num"], title=site_map.untex(allst[u]["title"]),
                         what=site_map.KIND_NAME.get(allst[u]["kind"], allst[u]["kind"]),
                         href="../../" + layout.myst_slug(allst[u]["file"])
-                             + "#" + u.replace(":", "-", 1)))
+                             + "#" + layout.myst_id(u)))
     kept = site_map.reduce_edges({(u, v) for u, v, _ in raw})
     kind_of = {}
     for u, v, k in raw:   # a link declared in a statement wins over the same in its proof
@@ -127,7 +127,7 @@ def area_data(src, flags, tags, part, commit):
                     title=site_map.untex(s["title"]), entry=s["section"],
                     flag=flags.get(s["label"]), main=s["label"] in mains,
                     tag=tags.get(s["label"], ""),
-                    href="../../" + layout.myst_slug(s["file"]) + "#" + s["label"].replace(":", "-", 1),
+                    href="../../" + layout.myst_slug(s["file"]) + "#" + layout.myst_id(s["label"]),
                     src=blob + layout.tex_rel(s["file"]) + f"#L{lines.get(s['label'], 1)}",
                     ext=external.get(s["label"], []))
                for s in st],
@@ -157,8 +157,8 @@ def embed_url(file, base=SITE_URL):
     return f"{base}/depgraph/{slug(layout.part_of(file))}/?embed#entry={file}"
 
 
-# In the MyST file of an entry of layout.OPENING_FIRST, the line that site_map.py writes
-# where the opening ends: the graph goes there instead of under the title.
+# In the MyST file of an entry, the line that site_map.py writes where the opening ends:
+# the graph goes there.
 OPENED = "% after-the-opening"
 
 ENTRY_TEXT = "its statements, what each rests on and what rests on it"
@@ -194,7 +194,7 @@ def latex_links(site, src):
 
 
 def latex_entry_graphs(site, src):
-    """Fold the graph of each entry under the head of its page on the LaTeX site."""
+    """Fold the graph of each entry after its opening on the LaTeX site."""
     from bs4 import BeautifulSoup
     done = 0
     for e in src["entries"]:
@@ -211,8 +211,7 @@ def latex_entry_graphs(site, src):
         if heading is None:
             continue
         after = heading
-        # After the opening of an entry of layout.OPENING_FIRST, where postprocess.py puts
-        # the rest of its place in the tree.
+        # After the opening of the entry, where postprocess.py puts its place in the tree.
         opened = main.select_one("p.mm-classified")
         for sib in heading.find_next_siblings():
             if sib.name == "p" and set(sib.get("class") or []) & {"msc-path", "source-links", "fold-note"}:
@@ -235,15 +234,13 @@ def latex_entry_graphs(site, src):
 
 
 def myst_entry_graph(path, file, title):
-    """Fold the graph of the entry under the head of its MyST file (after the place in
-    the tree of ModernMath that tools/site_map.py writes there), or after its opening
-    (layout.OPENING_FIRST)."""
+    """Fold the graph of the entry into its MyST file after its opening, where
+    tools/site_map.py writes its place in the tree of ModernMath; under the title if that
+    has not run."""
     lines = path.read_text(encoding="utf-8").split("\n")
     if any("?embed#entry=" in l for l in lines):
         return False
     at = next((i for i, l in enumerate(lines) if l == OPENED), None)
-    if at is None:
-        at = next((i for i, l in enumerate(lines) if l.startswith("**In the tree of ModernMath:**")), None)
     if at is None:
         at = next((i for i, l in enumerate(lines) if l.startswith("# ")), None)
     if at is None:

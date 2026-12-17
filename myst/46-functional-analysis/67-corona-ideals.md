@@ -1,3 +1,7 @@
+---
+description: "The ideals of the corona and multiplier algebras of a separable C*-algebra without unit, tested on the blocks of an approximate unit, and the simple AF algebras with proper nonmeagre ideals."
+---
+
 (sec-corona-ideals)=
 # Ideals of corona and multiplier algebras
 

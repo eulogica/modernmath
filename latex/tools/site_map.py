@@ -94,12 +94,13 @@ def optional_arg(text, i):
     return ""
 
 
-SYMBOLS = {"infty": "∞", "omega": "ω", "alpha": "α", "beta": "β", "gamma": "γ", "delta": "δ",
+SYMBOLS = {"infty": "∞", "ell": "ℓ", "omega": "ω", "alpha": "α", "beta": "β", "gamma": "γ", "delta": "δ",
            "varepsilon": "ε", "epsilon": "ε", "lambda": "λ", "Lambda": "Λ", "mu": "μ", "pi": "π",
            "sigma": "σ", "tau": "τ", "varphi": "φ", "phi": "φ", "Phi": "Φ", "ast": "*",
            "times": "×", "otimes": "⊗", "rtimes": "⋊", "le": "≤", "leq": "≤", "ge": "≥",
            "geq": "≥", "to": "→", "colon": ":", "ldots": "…", "cdots": "⋯", "lt": "<", "gt": ">",
-           "cong": "≅", "subseteq": "⊆", "in": "∈"}
+           "cong": "≅", "subseteq": "⊆", "in": "∈", "nu": "ν", "rho": "ρ", "Omega": "Ω",
+           "sim": "∼", "dashv": "⊣"}
 BLACKBOARD = {"Z": "ℤ", "N": "ℕ", "Q": "ℚ", "R": "ℝ", "C": "ℂ", "T": "𝕋", "S": "𝕊"}
 SCRIPT = dict(zip("ABCDEFGHIJKLMNOPQRSTUVWXYZ", "𝒜ℬ𝒞𝒟ℰℱ𝒢ℋℐ𝒥𝒦ℒℳ𝒩𝒪𝒫𝒬ℛ𝒮𝒯𝒰𝒱𝒲𝒳𝒴𝒵"))
 WRAPPERS = r"mathrm|operatorname|mathcal|mathfrak|mathbf|mathsf|mathit|text|textup|textrm|" \
@@ -126,10 +127,12 @@ def _superscript(t, unicode=True):
 
 
 def _math(t, superscripts=True):
+    t = re.sub(r"(\\[A-Za-z]+)(?=\\)", r"\1 ", t)   # \rtimes\mathrm{Sym}: \rtimes ends there
     t = re.sub(r"\\mathbb\{(\w)\}", lambda k: BLACKBOARD.get(k.group(1), k.group(1)), t)
     t = re.sub(r"\\mathcal\{(\w)\}", lambda k: SCRIPT.get(k.group(1), k.group(1)), t)
     t = re.sub(r"\\(?:%s)\s*\{([^{}]*)\}" % WRAPPERS, r"\1", t)
     t = re.sub(r"\\([A-Za-z]+)", lambda k: SYMBOLS.get(k.group(1), k.group(1)), t)
+    t = re.sub(r"_(\d)", lambda k: _subscript(k.group(1)), t)   # first, for L_{\omega_1\omega}
     t = re.sub(r"_\{([^{}]*)\}|_(\S)", lambda k: _subscript(k.group(1) or k.group(2)), t)
     t = re.sub(r"\^\{([^{}]*)\}|\^(\S)",
                lambda k: _superscript(k.group(1) or k.group(2), superscripts), t)
@@ -370,7 +373,7 @@ def map_data(src, version):
 
     def href(e, label=None):
         if version == "myst":
-            return myst_slug(e["file"]) + (f"#{label.replace(':', '-', 1)}" if label else "")
+            return myst_slug(e["file"]) + (f"#{layout.myst_id(label)}" if label else "")
         page = e["label"].replace(":", "-") + ".html"
         return page + (f"#{label}" if label else "")
 

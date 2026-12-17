@@ -1,3 +1,7 @@
+---
+description: "Separable Banach spaces: how separability interacts with duality and weak topologies, and the universal spaces that contain every separable Banach space isometrically."
+---
+
 (sec-separability)=
 # Separable Banach spaces
 
