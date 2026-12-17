@@ -30,7 +30,7 @@ KEYWORDS = ("theorem", "lemma", "def", "abbrev", "instance", "structure", "class
 DECL = re.compile(
     r"^(?:@\[.*?\]\s*)*(?P<mods>(?:(?:private|public|protected|noncomputable|partial|unsafe|nonrec|scoped)\s+)*)"
     r"(?P<kw>" + "|".join(KEYWORDS) + r")\s+(?:\(priority\s*:=\s*[^)]*\)\s+)?(?P<name>[^\s:({\[⦃]+)")
-SCOPE = re.compile(r"^(?:@\[.*?\]\s*)*(namespace|end|(?:public |noncomputable |public noncomputable )*section)\b\s*(\S*)")
+SCOPE = re.compile(r"^(?:@\[.*?\]\s*)*(namespace|mutual|end|(?:public |noncomputable |public noncomputable )*section)\b\s*(\S*)")
 
 
 def declarations(path):
@@ -55,6 +55,8 @@ def declarations(path):
             what, name = m.groups()
             if what == "namespace":
                 stack.append(("ns", name))
+            elif what == "mutual":  # closed by an `end` of its own
+                stack.append(("mutual", ""))
             elif what.endswith("section"):
                 stack.append(("pub" if "public" in what else "sec", name))
             elif stack:
