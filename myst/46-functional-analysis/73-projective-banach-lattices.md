@@ -53,8 +53,8 @@ following definitions could also be formulated with quotients $E/J$.
 
 Let $\lambda>1$. A Banach lattice $A$ is *$\lambda$-projective* if for every lattice
 quotient map $q\colon E\to F$ and every lattice homomorphism $T\colon A\to F$ there is a lattice
-homomorphism $S\colon A\to E$ with $qS=T$ and $\|S\|\leq\lambda\|T\|$. A linear map $S$ with
-$qS=T$ is called a *lift* of $T$ along $q$. The Banach lattice $A$ is
+homomorphism $S\colon A\to E$ with $qS=T$ and $\|S\|\leq\lambda\|T\|$. A lattice homomorphism
+$S\colon A\to E$ with $qS=T$ is called a *lift* of $T$ along $q$. The Banach lattice $A$ is
 *$\lambda$-projective for separable Banach lattices* if this holds whenever $E$ is
 separable. It is *$1^+$-projective* if it is $\lambda$-projective for every $\lambda>1$,
 and *$\infty$-projective* if it is $\lambda$-projective for some $\lambda>1$. The terms
@@ -762,10 +762,10 @@ $$
 
 For $k\to\infty$ we obtain $\|S\|\geq\varphi x+1\geq2-\delta$.
 
-So $A\oplus_\infty A'$ is not semiprojective. A lift of $T$ to $B$, composed with the quotient
-map $B\to B/I_1$, is a lift to $B/I_1$. Hence every positive linear lift of $T$ along $q$ has
-norm at least $2$, and $A\oplus_\infty A'$ is not $\lambda$-projective for separable Banach
-lattices if $1<\lambda<2$.
+So $A\oplus_\infty A'$ is not semiprojective. Let $S\colon A\oplus_\infty A'\to B$ be a positive
+linear map with $qS=T$. Its composition with the quotient map $B\to B/I_1$ is a positive linear
+map whose composition with $\pi_1$ is $T$. Hence $\|S\|\geq2$, and $A\oplus_\infty A'$ is not
+$\lambda$-projective for separable Banach lattices if $1<\lambda<2$.
 
 For $N\in\mathbb{N}$ let $P_N\colon c_0\to c_0$ be the map that replaces all coordinates with an
 index greater than $N$ by $0$, and let $w^N\in c$ be the sequence with $w^N_k=0$ for $k\leq N$
@@ -782,9 +782,9 @@ $1^+$-liftable. So $A\oplus_\infty A'$ is not $\ell$-closed.
 
 The number $2$ in this proof cannot be replaced by a larger one. If $w$ is the constant sequence
 $1$, then $(x,y)\mapsto(\varphi(x)w,\varrho y)$ is a lift of $T$ to $B$ of norm at most $2$. For
-$X=\ell^1\oplus_\infty\mathbb{R}$ the preprint uses the Banach lattice $\ell^1\times c$ with the
-norm $\max\{\|x\|,\sup_k(|x_k|+|u_k|)\}$ instead of $B$. With this choice $T$ is the identity
-map of $X$ (Theorem 5.2 of {cite}`LupiniSemiprojectivity2026`).
+$X=\ell^1\oplus_\infty\mathbb{R}$ Lupini uses the Banach lattice $\ell^1\times c$ with the norm
+$\max\{\|x\|,\sup_k(|x_k|+|u_k|)\}$ instead of $B$. With this choice $T$ is the identity map of
+$X$ (Theorem 5.2 of {cite}`LupiniSemiprojectivity2026`).
 
 :::{prf:corollary} Lupini; Kania–Niwiński
 :label: cor-ell-one-maximum-sum
@@ -807,7 +807,8 @@ $\ell^1\oplus_1\mathbb{R}\to\ell^1\oplus_\infty\mathbb{R}$ have the norms $2$ an
 $\ell^1\oplus_\infty\mathbb{R}$ is $\lambda$-projective for $\lambda>2$ by
 {prf:ref}`lem-projective-retract`.
 
-It remains to show that $\ell^1\oplus_\infty\mathbb{R}$ is not $2$-projective. Let $B'$ be the
+If $1<\lambda\leq2$, then every $\lambda$-projective Banach lattice is $2$-projective. So it
+remains to show that $\ell^1\oplus_\infty\mathbb{R}$ is not $2$-projective. Let $B'$ be the
 vector lattice $c\times c_0$ with the norm
 
 $$
