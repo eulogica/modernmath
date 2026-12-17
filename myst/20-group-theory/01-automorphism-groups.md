@@ -8,7 +8,8 @@ description: "Automorphism groups of countable structures, their pointwise conve
 An automorphism group collects the symmetries of a structure under composition.
 For a graph, its elements are permutations of the vertices that preserve
 adjacency in both directions. When the underlying set is countable, the
-pointwise convergence topology describes agreement on finite sets of points
+pointwise convergence topology has basic neighbourhoods of an automorphism
+consisting of the automorphisms that agree with it on a finite set of points
 ({prf:ref}`def-automorphism-group`).
 
 The closed subgroups of $S_\infty$ are exactly the automorphism groups of
