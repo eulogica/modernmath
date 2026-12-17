@@ -20,7 +20,8 @@ that never changes and is never reused: cite results by tag, not by number. On b
 sites, each statement is followed by links to what it uses, to what uses it, to its
 tag and to its proof tree. The [search](https://modernmath.com/search/), also in a
 box or the menu of every page, finds statements, entries, areas and classes of
-MSC2020; on this site, Ctrl K or Command K also searches the words of the pages.
+MSC2020. Ctrl K or Command K opens it on every page; on this site, it also leads to a
+search of the words of the pages.
 
 Every theorem, proposition, lemma and corollary carries a flag for the evidence
 there is for it: *certified* (full green) when a declaration of a formal library
