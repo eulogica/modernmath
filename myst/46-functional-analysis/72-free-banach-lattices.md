@@ -34,8 +34,8 @@ results are from a second preprint of Lupini {cite}`LupiniIsometricMaps2026`.
 
 Isomorphic Banach spaces have lattice isomorphic free Banach lattices.
 [](#sec-nonisomorphic-generators) shows that the converse is false: there are two
-nonisomorphic separable Banach spaces whose free Banach lattices are lattice isomorphic by maps
-$U$ for which $\|U\|\,\|U^{-1}\|$ is arbitrarily close to $1$
+nonisomorphic separable Banach spaces whose free Banach lattices are isomorphic through lattice
+isomorphisms $U$ for which $\|U\|\,\|U^{-1}\|$ is arbitrarily close to $1$
 ({prf:ref}`thm-nonisomorphic-generators`). This is from a third preprint of Lupini
 {cite}`LupiniNonisomorphicSpaces2026`. None of the three preprints has been refereed.
 
@@ -1543,19 +1543,26 @@ is an AM-space by the remark after {prf:ref}`def-am-space`.
 An isomorphism $U\colon E\to F$ of Banach spaces extends to a lattice isomorphism of
 $\mathrm{FBL}[E]$ onto $\mathrm{FBL}[F]$, whose inverse is the extension of $U^{-1}$. Does
 $\mathrm{FBL}[E]$ determine $E$ up to isomorphism? For complex scalars the answer is negative:
-de Hevia and Tradacete proved that a complex Banach space and its complex conjugate have
-isometrically isomorphic free complex Banach lattices, and some complex Banach spaces are not
-isomorphic to their conjugates (Proposition 4.1 and Corollary 4.2 of {cite}`HeviaTradacete2023`).
-They stated the question for real spaces (Section 1 and Remark 4.3 of {cite}`HeviaTradacete2023`);
-see also the question after Theorem 4.4 in {cite}`GarciaSanchezHeviaTradacete2024`. For the
-lattices $\mathrm{FBL}^{(p)}[E]$ with $1\leq p<\infty$ it is raised in
-Remark 10.25 of {cite}`OikhbergEtAl2026` and Remark 6.12 of {cite}`LaustsenTradacete2026`. In the
-positive direction, if the dual spaces $E^*$ and $F^*$ are smooth, that is, if their norms are
-Gâteaux differentiable at every nonzero point, and $\mathrm{FBL}^{(p)}[E]$ and
-$\mathrm{FBL}^{(p)}[F]$ are isometrically lattice isomorphic for some $p$ with $1\leq p<\infty$,
-then $E$ and $F$ are isometrically isomorphic (Theorem 10.18 of {cite}`OikhbergEtAl2026`).
+de Hevia and Tradacete proved that a complex Banach space and its complex conjugate, the same
+space with the scalar multiplication $(\lambda,x)\mapsto\overline{\lambda}x$, have isometrically
+isomorphic free complex Banach lattices, and some complex Banach spaces are not isomorphic to
+their conjugates (Proposition 4.1 and Corollary 4.2 of {cite}`HeviaTradacete2023`). They stated the
+question for real spaces (Section 1 and Remark 4.3 of {cite}`HeviaTradacete2023`); see also the
+question after Theorem 4.4 in {cite}`GarciaSanchezHeviaTradacete2024`. For $p=\infty$ the answer
+is also negative: the lattices $\mathrm{FBL}^{(\infty)}[c_0]$ and
+$\mathrm{FBL}^{(\infty)}[\ell^1]$ are isometrically lattice isomorphic (Theorem 10.24 and
+Remark 10.25 of {cite}`OikhbergEtAl2026`). For the lattices $\mathrm{FBL}^{(p)}[E]$ with $1\leq p<\infty$
+the question is raised in Remark 10.25 of {cite}`OikhbergEtAl2026` and
+Remark 6.12 of {cite}`LaustsenTradacete2026`. If $\mathrm{FBL}^{(p)}[E]$ and
+$\mathrm{FBL}^{(p)}[F]$ are lattice isomorphic and $p\leq r<\infty$, then
+$\mathrm{FBL}^{(r)}[E]$ and $\mathrm{FBL}^{(r)}[F]$ are also lattice isomorphic
+(Corollary 6.8 of {cite}`LaustsenTradacete2026`). In the positive direction, if the dual spaces $E^*$
+and $F^*$ are smooth, that is, if for every nonzero point $x$ there is exactly one functional
+$f$ with $\|f\|=1$ and $f(x)=\|x\|$, and $\mathrm{FBL}^{(p)}[E]$ and $\mathrm{FBL}^{(p)}[F]$ are
+isometrically lattice isomorphic for some $p$ with $1\leq p<\infty$, then $E$ and $F$ are
+isometrically isomorphic (Theorem 10.18 of {cite}`OikhbergEtAl2026`).
 
-This section contains a negative answer for real spaces, from
+This section contains a negative answer for real spaces and all $p$ together, from
 {cite}`LupiniNonisomorphicSpaces2026`. There are two nonisomorphic separable Banach spaces whose
 free lattices have distance $1$ in the sense of the next definition
 ({prf:ref}`thm-nonisomorphic-generators`). The construction starts from a Banach space $X$
@@ -1573,13 +1580,25 @@ runs over the lattice isomorphisms of $L$ onto $M$. It is $\infty$ if $L$ and $M
 lattice isomorphic (Section 1 of {cite}`LupiniNonisomorphicSpaces2026`).
 :::
 
-Let $\mathbb{R}$ be $\mathcal{D}$-convex, and let $j$ be the canonical map of $E$ into
-$\mathrm{FBL}_{\mathcal{D}}[E]$. Then $j$ is isometric
-({prf:ref}`prop-free-canonical-map`(2)). Every bounded linear map $v$ of $E$ into a
-$\mathcal{D}$-convex Banach lattice extends to a unique bounded lattice homomorphism
-$\widehat{v}$ on $\mathrm{FBL}_{\mathcal{D}}[E]$ with $\widehat{v}j=v$, and
-$\|\widehat{v}\|=\|v\|$. For $\|v\|\leq1$ this is the definition of the free lattice, and the
-general case follows by scaling.
+:::{prf:lemma}
+:label: lem-free-lattice-extension
+
+Let $\mathcal{D}$ be a convexity type such that $\mathbb{R}$ is $\mathcal{D}$-convex, let $E$ be
+a Banach space and $j$ the canonical map of $E$ into $\mathrm{FBL}_{\mathcal{D}}[E]$. For every
+bounded linear map $v$ of $E$ into a $\mathcal{D}$-convex Banach lattice there is a unique
+bounded lattice homomorphism $\widehat{v}$ on $\mathrm{FBL}_{\mathcal{D}}[E]$ with
+$\widehat{v}j=v$, the *extension* of $v$, and $\|\widehat{v}\|=\|v\|$. Compare
+Section 2 of {cite}`LupiniNonisomorphicSpaces2026`.
+:::
+
+:::{prf:proof}
+For $\|v\|\leq1$ a contractive $\widehat{v}$ exists by the definition of the free lattice. In
+general apply this to a multiple $\lambda v$ with $\lambda>0$; this gives
+$\|\widehat{v}\|\leq\|v\|$. Uniqueness follows in the same way. Since $j$ is isometric
+({prf:ref}`prop-free-canonical-map`(2)),
+$\|vx\|=\|\widehat{v}jx\|\leq\|\widehat{v}\|\,\|x\|$ for $x\in E$, so
+$\|v\|\leq\|\widehat{v}\|$.
+:::
 
 :::{prf:theorem} Lupini
 :label: thm-free-lattice-splitting
@@ -1602,8 +1621,10 @@ $\mathcal{D}_p$ with $1\leq p<\infty$.
 
 :::{prf:proof}
 Let $e$ and $f$ be the canonical maps of $Z_m$ and of $X\oplus_1Y$ into their free lattices.
-Since $qi=0$, the map $i$ is also an isometry of $X$ into $Z_m$. Every Banach lattice is
-$\mathcal{D}_1$-convex. So there are contractive lattice homomorphisms
+They are isometric. Since $qi=0$, the map $i$ is also an isometry of $X$ into $Z_m$. The lattice
+$Z$ is the free lattice over $X$ for the type $\mathcal{D}_1$, and every Banach lattice is
+$\mathcal{D}_1$-convex. So every contraction of $X$ into a Banach lattice extends to $Z$, and
+there are contractive lattice homomorphisms
 
 $$
  a\colon Z\to\mathrm{FBL}_{\mathcal{D}}[X\oplus_1Y],\qquad
@@ -1653,9 +1674,10 @@ $\omega(az)=|u(x)|=1$ and $\omega(Tez)=1+(m+2)w(qz)=m+3$. On the other hand
 $\|ez\|=\|z\|+m\|qz\|=m+1$.
 :::
 
-A related extension of $i$, from $\mathrm{FBL}[X]$ into $\mathrm{FBL}[\mathrm{FBL}[X]]$, occurs
-in the proof of Proposition 2.3 of {cite}`AvilesEtAl2022`. If $X$ is isomorphic to a complemented
-subspace of a Banach lattice, then $i(X)$ is complemented in $\mathrm{FBL}[X]$
+For $m=0$ and $\mathcal{D}=\mathcal{D}_1$ the homomorphism $b$ of this proof, from
+$\mathrm{FBL}[X]$ into $\mathrm{FBL}[\mathrm{FBL}[X]]$, occurs in the proof of
+Proposition 2.3 of {cite}`AvilesEtAl2022`. If $X$ is isomorphic to a complemented subspace of a
+Banach lattice, then $i(X)$ is complemented in $\mathrm{FBL}[X]$
 (Proposition 3.1 of {cite}`HeviaTradacete2025`). In this case $\mathrm{FBL}[X]$ and $X\oplus_1Y$ are
 isomorphic Banach spaces ({prf:ref}`prop-complemented-projections`). So we need a Banach
 space that is not isomorphic to a complemented subspace of a Banach lattice.
@@ -1668,22 +1690,27 @@ linear maps $A\colon M\to U$ and $B\colon U\to E$ with $BAx=x$ for $x\in M$, whe
 Banach space with a finite or infinite unconditional basis, and let $K$ be the unconditional
 basis constant of this basis. Let $c(M)$ be the infimum of the numbers $K\,\|A\|\,\|B\|$. The
 *local unconditional constant* of $E$ is $\chi_u(E)=\sup_Mc(M)\in[0,\infty]$
-(Section 1 of {cite}`GordonEtAl2011`).
+(Section 1 of {cite}`GordonEtAl2011`). The spaces with $\chi_u(E)<\infty$ are those with *local
+unconditional structure* in the sense of Gordon and Lewis.
 :::
 
 :::{prf:proposition} Figiel–Johnson–Tzafriri
 :label: prop-complemented-local-unconditional
 
 Let $L$ be a Banach lattice, $E$ a Banach space, and $J\colon E\to L$ and $R\colon L\to E$
-bounded linear maps with $RJ=\mathrm{id}_E$. Then $\chi_u(E)\leq\|R\|\,\|J\|$. So
-$\chi_u(E)<\infty$ if $E$ is isomorphic to a complemented subspace of a Banach lattice. More
-precisely, $\chi_u(E)<\infty$ if and only if $E^{**}$ is isomorphic to a complemented subspace
-of a Banach lattice (Remark 2.3 of {cite}`FigielJohnsonTzafriri1975`).
+bounded linear maps with $RJ=\mathrm{id}_E$. Then $\chi_u(E)\leq\|R\|\,\|J\|$ (compare the proof
+of Theorem 1 of {cite}`GordonEtAl2011`). So $\chi_u(E)<\infty$ if $E$ is isomorphic to a
+complemented subspace of a Banach lattice. In fact, $\chi_u(E)<\infty$ if and only if $E^{**}$
+is isomorphic to a complemented subspace of a Banach lattice
+(Remark 2.3 of {cite}`FigielJohnsonTzafriri1975`).
 :::
 
 :::{prf:proof}
-We prove the inequality. Let $M\neq\{0\}$ be a finite-dimensional subspace of $E$, let $G=J(M)$
-and $0<\varepsilon<1$.
+We prove the inequality. The second assertion follows from it: if $W$ is an isomorphism of $E$
+onto a subspace of a Banach lattice $L$, and $P$ is a bounded projection of $L$ onto $W(E)$,
+take $J=W$ and $R=W^{-1}P$.
+
+Let $M\neq\{0\}$ be a finite-dimensional subspace of $E$, let $G=J(M)$ and $0<\varepsilon<1$.
 
 *There are a Banach space $U$ with a finite unconditional basis of constant $1$ and linear
 maps $A\colon G\to U$ and $B\colon U\to L$ with $\|A\|\leq1+\varepsilon$, $\|B\|\leq1$ and
@@ -1691,22 +1718,22 @@ $\|BAg-g\|\leq\varepsilon\|g\|$ for $g\in G$.* Let $u$ be the sum of the moduli 
 of a basis of $G$. Then $G\subseteq L_u$. By {prf:ref}`prop-principal-ideals` and
 {prf:ref}`thm-kakutani-am` we can identify $L_u$ with a space $C(K)$ such that $u$ is the
 constant function $1$, and $\|x\|\leq\|u\|\,\|x\|_u$ for $x\in L_u$. The two norms are
-equivalent on $G$ ({prf:ref}`thm-finite-dimensional-norms`). So there is a $c>0$ with
-$\|u\|\,\|g\|_u\leq c\|g\|$ for $g\in G$. Since the unit ball of $G$ is compact in $C(K)$, there
-is a finite open cover of $K$ on the sets of which the functions $g\in G$ oscillate by at most
-$\frac\varepsilon c\|g\|_u$. Let $\varphi_1,\dots,\varphi_n$ be nonzero nonnegative functions
-with sum $1$ in $C(K)$, such that each $\varphi_k$ vanishes outside a set of the cover, and let
-$t_k\in K$ with $\varphi_k(t_k)>0$. For $g\in G$
+equivalent on $G$ ({prf:ref}`thm-finite-dimensional-norms`). So there is a $\gamma>0$ with
+$\|u\|\,\|g\|_u\leq\gamma\|g\|$ for $g\in G$. Since the unit ball of $G$ is compact in $C(K)$,
+there is a finite open cover of $K$ on the sets of which the functions $g\in G$ oscillate by at
+most $\frac\varepsilon\gamma\|g\|_u$. Let $\varphi_1,\dots,\varphi_n$ be nonzero nonnegative
+functions with sum $1$ in $C(K)$, such that each $\varphi_k$ vanishes outside a set of the
+cover, and let $t_k\in K$ with $\varphi_k(t_k)>0$. For $g\in G$
 
 $$
- \Bigl|g-\sum_kg(t_k)\varphi_k\Bigr|\leq\tfrac\varepsilon c\|g\|_uu,\qquad
- \Bigl|\,|g|-\sum_k|g(t_k)|\varphi_k\Bigr|\leq\tfrac\varepsilon c\|g\|_uu .
+ \Bigl|g-\sum_kg(t_k)\varphi_k\Bigr|\leq\tfrac\varepsilon\gamma\|g\|_u\,u,\qquad
+ \Bigl|\,|g|-\sum_k|g(t_k)|\varphi_k\Bigr|\leq\tfrac\varepsilon\gamma\|g\|_u\,u .
 $$
 
-The norms of the right-hand sides are at most $\varepsilon\|g\|$. Let $U=\mathbb{R}^n$ with the
-norm $\|\xi\|_U=\|\sum_k|\xi_k|\varphi_k\|$. The unit vectors are an unconditional basis of $U$
-with constant $1$. Let $Ag=(g(t_1),\dots,g(t_n))$ and $B\xi=\sum_k\xi_k\varphi_k$. These maps
-have the required properties.
+The norms of the right-hand sides in $L$ are at most $\varepsilon\|g\|$. Let $U=\mathbb{R}^n$
+with the norm $\|\xi\|_U=\|\sum_k|\xi_k|\varphi_k\|$. The unit vectors are an unconditional
+basis of $U$ with constant $1$. Let $Ag=(g(t_1),\dots,g(t_n))$ and $B\xi=\sum_k\xi_k\varphi_k$.
+These maps have the required properties.
 
 Let $P$ be a bounded projection of $E$ onto $M$, and let
 $V=\mathrm{id}_E+(RBAJ-\mathrm{id}_E)P$. Since $RJ=\mathrm{id}_E$,
@@ -1734,8 +1761,10 @@ where $b_k\log(|b_k|/\|b\|_2)=0$ if $b_k=0$. There are a constant $C$ and norms 
 $\mathbb{R}^{2n}$ with $C^{-1}\kappa_n\leq\nu_n\leq C\kappa_n$ for all $n$. The spaces
 $K_n=(\mathbb{R}^{2n},\nu_n)$ are the finite-dimensional *Kalton–Peck spaces*. There is a
 constant $c>0$ with $\chi_u(K_n)\geq c\log n$ for all $n$ (Section 2 and
-Theorem 1 of {cite}`GordonEtAl2011`). The existence of the norms is a result of Kalton and Peck, and the
-theorem refines a proof of Johnson, Lindenstrauss and Schechtman, as explained there.
+Theorem 1 of {cite}`GordonEtAl2011`). The existence of the norms is a result of Kalton and Peck. The proof
+of the theorem refines the proof of Johnson, Lindenstrauss and Schechtman that the
+infinite-dimensional Kalton–Peck space has infinite local unconditional constant, as explained
+there.
 :::
 
 :::{prf:proposition}
@@ -1762,17 +1791,20 @@ So $\chi_u(K_n)\leq\chi_u(X)$ for all $n$, and $\chi_u(X)=\infty$ by
 :label: cor-nonisomorphic-distance-three
 
 Let $X$ be a separable Banach space that is not isomorphic to a complemented subspace of a
-Banach lattice. The Banach spaces $Z=\mathrm{FBL}[X]$ and $F=X\oplus_1(Z/X)$ are separable and
-not isomorphic, where $X$ is identified with its image in $Z$. For every convexity type
-$\mathcal{D}$ such that $\mathbb{R}$ is $\mathcal{D}$-convex, the Banach lattices
-$\mathrm{FBL}_{\mathcal{D}}[Z]$ and $\mathrm{FBL}_{\mathcal{D}}[F]$ are lattice isomorphic, with
-lattice distance at most $3$. See Corollary 3.2 of {cite}`LupiniNonisomorphicSpaces2026`.
+Banach lattice. In particular $X\neq\{0\}$. The Banach spaces $Z=\mathrm{FBL}[X]$ and
+$F=X\oplus_1(Z/X)$ are separable and not isomorphic, where $X$ is identified with its image in
+$Z$. For every convexity type $\mathcal{D}$ such that $\mathbb{R}$ is $\mathcal{D}$-convex, the
+Banach lattices $\mathrm{FBL}_{\mathcal{D}}[Z]$ and $\mathrm{FBL}_{\mathcal{D}}[F]$ are lattice
+isomorphic, with lattice distance at most $3$. See
+Corollary 3.2 of {cite}`LupiniNonisomorphicSpaces2026`, where this is stated for the space of
+{prf:ref}`prop-reflexive-not-complemented` and the types $\mathcal{D}_p$ with
+$1\leq p<\infty$.
 :::
 
 :::{prf:proof}
-Let $D$ be a countable dense subset of $X$. The elements of $Z$ that are obtained from $D$ by
-finitely many linear combinations with rational coefficients and finite suprema form a countable
-set, and its closure is a closed vector sublattice of $Z$ that contains $X$. So $Z$ is
+Let $X_0$ be a countable dense subset of $X$. The elements of $Z$ that are obtained from $X_0$
+by finitely many linear combinations with rational coefficients and finite suprema form a
+countable set, and its closure is a closed vector sublattice of $Z$ that contains $X$. So $Z$ is
 separable, and $F$ is separable. The subspace $X\oplus\{0\}$ of $F$ is complemented. If $F$ were
 isomorphic to $Z$, then $X$ would be isomorphic to a complemented subspace of the Banach lattice
 $Z$. The last assertion is {prf:ref}`thm-free-lattice-splitting` for $m=0$.
@@ -1780,18 +1812,17 @@ $Z$. The last assertion is {prf:ref}`thm-free-lattice-splitting` for $m=0$.
 
 The spaces $Z_m$ in {prf:ref}`thm-free-lattice-splitting` depend on $m$. To obtain the
 lattice distance $1$ for two fixed spaces, we use sums of infinitely many copies of all $Z_m$.
-If $(W_k)_{k\in I}$ is a countable family of Banach spaces, let
-$(\bigoplus_{k\in I}W_k)_{\ell^1}$ be the Banach space of the families $w=(w_k)$ with
-$w_k\in W_k$ and $\|w\|=\sum_k\|w_k\|<\infty$.
 
 :::{prf:lemma}
 :label: lem-reflexive-in-ell-one-sum
 
-Let $W=(\bigoplus_{k\in\mathbb{N}}W_k)_{\ell^1}$, let $Q_N$ be the projection of $W$ onto the
-sum of $W_1,\dots,W_N$ that forgets the other coordinates, let $X$ be a reflexive Banach space
-and $J\colon X\to W$ a bounded linear map. Then $\|J-Q_NJ\|\to0$ for $N\to\infty$. If $X$ is
-isomorphic to a complemented subspace of $W$, then it is isomorphic to a complemented subspace
-of $Q_NW$ for some $N$. See Lemma 4.1 of {cite}`LupiniNonisomorphicSpaces2026`.
+Let $(W_k)$ be a sequence of Banach spaces. Let $W$ be the Banach space of the sequences
+$w=(w_k)$ with $w_k\in W_k$ and $\|w\|=\sum_k\|w_k\|<\infty$, which we denote by
+$(\bigoplus_{k\in\mathbb{N}}W_k)_{\ell^1}$. Let $Q_N$ be the projection of $W$ that replaces the
+coordinates $w_k$ with $k>N$ by $0$. Let $X$ be a reflexive Banach space and $J\colon X\to W$ a
+bounded linear map. Then $\|J-Q_NJ\|\to0$ as $N\to\infty$. If $X$ is isomorphic to a
+complemented subspace of $W$, then it is isomorphic to a complemented subspace of $Q_NW$ for
+some $N$. See Lemma 4.1 of {cite}`LupiniNonisomorphicSpaces2026`.
 :::
 
 :::{prf:proof}
@@ -1826,7 +1857,8 @@ $$
 $$
 
 with $\|U\|\leq\|V\|\leq\max\{1,\|U\|\}$ and $\|U^{-1}\|\leq\|V^{-1}\|\leq\max\{1,\|U^{-1}\|\}$.
-See Lemma 4.2 of {cite}`LupiniNonisomorphicSpaces2026`.
+For the types $\mathcal{D}_p$ with $1\leq p<\infty$ see Lemma 4.2 and the proof of
+Theorem 1.1 of {cite}`LupiniNonisomorphicSpaces2026`.
 :::
 
 :::{prf:proof}
@@ -1856,7 +1888,7 @@ There are separable real Banach spaces $A$ and $B$ that are not isomorphic, such
 convexity type $\mathcal{D}$ for which $\mathbb{R}$ is $\mathcal{D}$-convex the Banach lattices
 $\mathrm{FBL}_{\mathcal{D}}[A]$ and $\mathrm{FBL}_{\mathcal{D}}[B]$ are lattice isomorphic and
 have lattice distance $1$. In particular, this holds for $\mathrm{FBL}^{(p)}[A]$ and
-$\mathrm{FBL}^{(p)}[B]$ if $1\leq p\leq\infty$. See
+$\mathrm{FBL}^{(p)}[B]$ for all $p$ with $1\leq p\leq\infty$. See
 Theorem 1.1 of {cite}`LupiniNonisomorphicSpaces2026`, where the theorem is stated for these
 lattices with $p<\infty$.
 :::
@@ -1867,10 +1899,11 @@ $Z=\mathrm{FBL}[X]$, $Y$ and $Z_m$ be as in {prf:ref}`thm-free-lattice-splitting
 $F=X\oplus_1Y$. Let
 
 $$
- A=\Bigl(\bigoplus_{(m,k)\in\mathbb{N}^2}Z_m\Bigr)_{\ell^1},\qquad B=A\oplus_1F .
+  A=\Bigl(\bigoplus_{(m,k)\in\mathbb{N}^2}Z_m\Bigr)_{\ell^1},\qquad B=A\oplus_1F .
 $$
 
-These spaces are separable, since $Z$ is separable by
+Here the $\ell^1$-sum of {prf:ref}`lem-reflexive-in-ell-one-sum` is taken for an enumeration of
+the pairs $(m,k)$. These spaces are separable, since $Z$ is separable by
 {prf:ref}`cor-nonisomorphic-distance-three`.
 
 *The spaces $A$ and $B$ are not isomorphic.* The space $X$ is isomorphic to a complemented
@@ -1892,6 +1925,7 @@ $1+\frac2{m+1}$ for every $m$. It is at least $1$, because $\|V\|\,\|V^{-1}\|\ge
 lattice isomorphism $V$ between nonzero Banach lattices.
 :::
 
-All lattice isomorphisms in this proof satisfy $\|V\|\,\|V^{-1}\|>1$. The preprint leaves open
-whether $\mathrm{FBL}^{(p)}[A]$ and $\mathrm{FBL}^{(p)}[B]$ are isometrically lattice isomorphic
-for some $p$ with $1\leq p<\infty$.
+The lattice isomorphisms of $\mathrm{FBL}_{\mathcal{D}}[A]$ onto $\mathrm{FBL}_{\mathcal{D}}[B]$
+that this proof gives satisfy $\|V\|\,\|V^{-1}\|=1+\frac2{m+1}>1$. For $1\leq p<\infty$ the
+preprint leaves open whether $\mathrm{FBL}^{(p)}[A]$ and $\mathrm{FBL}^{(p)}[B]$ are
+isometrically lattice isomorphic.
