@@ -205,9 +205,10 @@ the tree is a compact breadcrumb (the build writes it on the LaTeX site; the the
 the MyST site has its own), and the build puts the dependency graph and the codes
 after the opening of the entry. The opening, everything before the first
 statement, is written in both sources. The best ones have a brief definition, one
-concrete example, the
-list "This entry contains" with a reference to each statement and what it says, and
-the context of the entry. Keep that list in step with the statements. See `msc/README.md`, which also
+concrete example, the list "This entry contains" with a reference to each statement and
+what it says (in a long entry, a reference to each subsection instead of its
+statements), and the context of the entry. Keep that list in step with the statements.
+See `msc/README.md`, which also
 gives the licence of MSC2020 (CC BY-NC-SA 4.0).
 
 Search engines are told which pages to show. The page of a class that holds no entry
