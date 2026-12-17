@@ -1,32 +1,47 @@
 ---
-description: "Sequence spaces in descriptive set theory: Cantor and Baire space, the product topology, ultrametrics, cylinders, and trees that represent closed sets."
+description: "Sequence spaces in topology: the Cantor and Baire spaces, cylinders, the metric of first differences, and the trees of finite sequences that give closed sets."
 ---
 
 (sec-sequence-spaces)=
-# Spaces of sequences and trees
+# Sequence spaces and trees
 
-The spaces of descriptive set theory are built from spaces of sequences, such as
-the Baire space $\mathbb{N}^{\mathbb{N}}$ and the Cantor space $2^{\mathbb{N}}$,
-and from the trees of finite sequences that describe their closed sets. On a
-product of discrete spaces the sequences that agree on their first $n$ terms
-form the cylinders, a basis of the product topology
-({prf:ref}`def-cylinder` and {prf:ref}`prop-cylinders`), and the
-first index at which two sequences differ gives a complete ultrametric
-({prf:ref}`def-first-difference-metric` and
-{prf:ref}`prop-first-difference-metric`). Every nonempty closed set of such
-a product is a retract of it, by a retraction that does not increase distances
-({prf:ref}`thm-retraction`); this gives the continuous surjections of the
-Baire space onto the nonempty Polish spaces
-({prf:ref}`thm-baire-space-surjection`). A countable product of metric spaces
-carries a compatible metric ({prf:ref}`def-countable-product-metric` and
-{prf:ref}`prop-countable-product-metric`), and a compact space separated by
-countably many continuous maps into metric spaces is metrizable
-({prf:ref}`prop-separating-embedding`). Trees
-({prf:ref}`def-tree` and {prf:ref}`def-tree-operations`) are the sets of finite
-sequences closed under initial segments; the pruned trees correspond to the
-closed sets of $A^{\mathbb{N}}$ ({prf:ref}`prop-tree-closed-sets`), and
-trees can be moved below and above a node
-({prf:ref}`prop-tree-operations`).
+The *sequence spaces* of this entry are the products $X=\prod_nE_n$ of a sequence of
+discrete sets: a point of $X$ is a sequence $x=(x(0),x(1),\dots)$ with $x(n)\in E_n$, and
+two points are close when they agree on a long initial segment. The main examples are
+the *Cantor space* $2^{\mathbb{N}}$, of the sequences of zeros and ones, and the
+*Baire space* $\mathbb{N}^{\mathbb{N}}$, of the sequences of natural numbers. In
+functional analysis a sequence space is a vector space of sequences, such as $c_0$ or
+$\ell^p$; for these see [](#sec-sequence-spaces-structure).
+
+For example, in the Cantor space the sequences $(0,0,0,0,\dots)$ and $(0,0,1,0,\dots)$,
+with all later terms zero, first differ at the index $2$, so their distance is
+$2^{-2}=1/4$ ({prf:ref}`def-first-difference-metric`). The sequences without two consecutive
+ones form a closed set: a sequence outside it has two consecutive ones among its first
+$n$ terms, for some $n$, and so has every sequence with the same first $n$ terms. The
+tree of this closed set consists of the finite sequences of zeros and ones without two
+consecutive ones ({prf:ref}`prop-tree-closed-sets`).
+
+This entry contains:
+
+- {prf:ref}`def-cylinder` and {prf:ref}`prop-cylinders`: the cylinders, a basis of the
+  topology;
+- {prf:ref}`def-first-difference-metric` and {prf:ref}`prop-first-difference-metric`: the
+  metric of first differences, a complete ultrametric;
+- {prf:ref}`prop-lipschitz-cylinders`: the maps that do not increase distances;
+- {prf:ref}`thm-retraction`: retractions onto closed sets;
+- {prf:ref}`def-countable-product-metric` and {prf:ref}`prop-countable-product-metric`: a
+  metric on a countable product of metric spaces;
+- {prf:ref}`prop-separating-embedding`: metrizability of a compact space separated by
+  countably many continuous maps into metric spaces;
+- {prf:ref}`def-tree` and {prf:ref}`prop-tree-closed-sets`: trees, and the
+  correspondence between pruned trees and closed sets;
+- {prf:ref}`def-tree-operations` and {prf:ref}`prop-tree-operations`: subtrees and
+  grafting, which move a tree below and above a node.
+
+The spaces of descriptive set theory are built from the Baire space and the Cantor
+space, and from the trees of finite sequences that describe their closed sets. The
+retractions of {prf:ref}`thm-retraction` give the continuous surjections of the
+Baire space onto the nonempty Polish spaces ({prf:ref}`thm-baire-space-surjection`).
 
 In this entry $(E_n)_{n\in\mathbb{N}}$ is a sequence of sets and
 $X=\prod_nE_n$ is the set of sequences $x=(x(0),x(1),\dots)$ with $x(n)\in E_n$ for
