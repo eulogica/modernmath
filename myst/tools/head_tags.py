@@ -107,8 +107,8 @@ def meta(attribute, name, content):
 
 def strip_meta(head, attribute, name):
     """Remove existing instances of a generated meta tag, including mystmd's."""
-    pattern = (rf'<meta\\b(?=[^>]*\\s{attribute}\\s*=\\s*["\\']'
-               rf'{re.escape(name)}["\\'])[^>]*>')
+    pattern = (rf'<meta\b(?=[^>]*\s{attribute}\s*=\s*["\']'
+               rf'{re.escape(name)}["\'])[^>]*>')
     return re.sub(pattern, "", head, flags=re.I)
 
 
