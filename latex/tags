@@ -5402,6 +5402,7 @@ H5MO thm:corona-ideal-multipliers
 H5MP lem:multipliers-of-ideals
 H5MQ rem:quotients-multipliers
 H5MR prop:moved-corona
+H5Q3 cor:af-corona-inner-invariance
 H5MS sec:choquet-theory
 H5MT sec:barycentres
 H5MU def:affine-functions
