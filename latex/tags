@@ -5595,3 +5595,15 @@ H5S1 ex:upper-estimate-not-isometric
 H5S2 lem:separately-concave-function
 H5S3 thm:isometric-not-convex
 H5S4 prop:isometric-small-dimension
+H5S5 sec:nonisomorphic-generators
+H5S6 def:lattice-distance
+H5S7 lem:free-lattice-extension
+H5S8 thm:free-lattice-splitting
+H5S9 def:local-unconditional-constant
+H5SA prop:complemented-local-unconditional
+H5SB thm:kalton-peck-local-unconditional
+H5SC prop:reflexive-not-complemented
+H5SD cor:nonisomorphic-distance-three
+H5SE lem:reflexive-in-ell-one-sum
+H5SF lem:free-lattice-direct-sum
+H5SG thm:nonisomorphic-generators
