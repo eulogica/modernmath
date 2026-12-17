@@ -1,3 +1,6 @@
+---
+description: "Normal functions of ordinals and their fixed points, the ordinals closed under addition, multiplication and exponentiation, the Cantor normal form, and the Veblen functions up to Γ₀."
+---
 (sec-normal-functions)=
 # Normal functions and normal forms of ordinals
 

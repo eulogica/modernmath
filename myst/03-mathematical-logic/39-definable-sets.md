@@ -1,3 +1,6 @@
+---
+description: "Definable sets in first-order logic: the operations that preserve definability, the role of parameters and automorphisms, the number of definable sets, and functions with a definable graph."
+---
 (sec-definable-sets)=
 # Definable sets
 

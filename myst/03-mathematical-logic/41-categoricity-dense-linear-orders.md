@@ -1,3 +1,6 @@
+---
+description: "Categorical theories and the test of Łoś and Vaught for completeness, with the theory of dense linear orders without endpoints and Cantor's theorem that its countable models are isomorphic to ℚ."
+---
 (sec-categoricity)=
 # Categorical theories and dense linear orders
 
