@@ -17,8 +17,8 @@ Adds, on top of plasTeX + plastexdepgraph:
   * under the title of every entry, the path from the root of the tree of ModernMath to
     the subject of its primary MSC2020 code, and after its opening, its codes
     (msc/tools/pages.py);
-  * on the page of every entry and of every area's introduction, its page in the MyST
-    version as the canonical address, with a link to it;
+  * on the page of every entry, of every area and of its introduction, the page in the
+    MyST version as the canonical address, with a link to it;
   * extra navigation links and a small stylesheet;
   * the interactive proof tree of the whole encyclopaedia, written by
     proof_tree_page.py to proof-tree/index.html beside SITE_DIR (so at
@@ -697,6 +697,18 @@ def name_twin(soup, stem):
     if heading and not main_text.find("p", class_="msc-path"):
         heading.insert_after(frag(f'<p class="msc-path"><a href="{twin}">MyST version of this '
                                   'page</a></p>')[0])
+
+
+def name_twins(pages, page_of_file):
+    """name_twin for the page of each entry and of each area's introduction, and for the page
+    of each area (part-*.html), which has only its title: its twin is the same as the
+    introduction's. Returns how many pages were found."""
+    twins = [(name, stem) for stem, name in page_of_file.items() if stem != layout.FRONT]
+    twins += [(f"part-{layout.unnumbered(slug)}.html", f"{slug}/00-about") for slug, _, _ in layout.PARTS]
+    found = [(pages[name], stem) for name, stem in twins if name in pages]
+    for soup, stem in found:
+        name_twin(soup, stem)
+    return len(found)
 
 
 def statement_names(src):
@@ -1849,13 +1861,8 @@ def main():
         placed += 1
     print(f"place in the tree of ModernMath on the pages of {placed} of {len(tree.entries)} entries")
 
-    # Each entry, and the introduction of each area, is also a page of the MyST version.
-    twins = 0
-    for stem, name in page_of_file.items():
-        if name in pages and stem != layout.FRONT:
-            name_twin(pages[name], stem)
-            twins += 1
-    print(f"{twins} pages name their page in the MyST version as the canonical one")
+    # Each entry, and each area, is also a page of the MyST version.
+    print(f"{name_twins(pages, page_of_file)} pages name their page in the MyST version as the canonical one")
 
     (SITE / "styles" / "encyclopaedia.css").write_text(CSS + formal.highlight_css(".lean-code pre") + "\n")
     for name, soup in pages.items():

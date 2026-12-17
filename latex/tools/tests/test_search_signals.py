@@ -47,13 +47,18 @@ class ClassPagesTest(unittest.TestCase):
         cls.tree = pages.Tree()
         cls.codes = [c for c in cls.tree.node if c != pages.msc.ROOT and c not in cls.tree.entries]
 
-    def test_the_sitemap_lists_the_classes_that_are_not_marked_noindex(self):
-        listed = set(sitemap.hub_paths(self.tree))
-        for code in self.codes[::40] + sorted(pages.SUBJECT_HUBS):
-            marked = bool(sitemap.ROBOTS.search(pages.page(self.tree, code)))
-            self.assertEqual(marked, pages.url(code) not in listed, code)
+    def test_no_class_is_marked_noindex(self):
+        # Readers arrive from search results at classes without entries too, such as 62Nxx.
+        for code in self.codes[::40] + ["62Nxx", "76Xxx"] + sorted(pages.SUBJECT_HUBS):
+            self.assertIsNone(sitemap.ROBOTS.search(pages.page(self.tree, code)), code)
 
-    def test_the_classes_of_entries_stay_in_search_engines(self):
+    def test_the_sitemap_leaves_out_the_classes_without_entries(self):
+        listed = set(sitemap.hub_paths(self.tree))
+        self.assertNotIn(pages.url("62Nxx"), listed)
+        self.assertEqual(listed & set(map(pages.url, self.codes)),
+                         {pages.url(c) for c in self.codes if self.tree.is_hub(c)})
+
+    def test_the_classes_of_entries_are_in_the_sitemap(self):
         for stem, entry in self.tree.entries.items():
             for code in (entry["primary"], *entry["secondary"]):
                 self.assertTrue(self.tree.is_hub(code), (stem, code))
@@ -96,6 +101,17 @@ class LatexPagesTest(unittest.TestCase):
         postprocess.name_twin(soup, "22-topological-groups/00-about")
         self.assertEqual(soup.find("link", rel="canonical")["href"], layout.SITE + "/topological-groups/")
         self.assertEqual(len(soup.find_all("a", href="/topological-groups/")), 1)
+
+    def test_so_does_the_page_of_every_area_which_has_only_its_title(self):
+        part = '<html><head></head><body><div class="main-text"><h1>7 Area</h1></div></body></html>'
+        areas = {f"part-{layout.unnumbered(slug)}.html": f"/{layout.unnumbered(slug)}/"
+                 for slug, _, _ in layout.PARTS}
+        made = {name: soup_of(part) for name in [*areas, "index.html"]}
+        self.assertEqual(postprocess.name_twins(made, {layout.FRONT: "index.html"}), len(areas))
+        for name, twin in areas.items():
+            self.assertEqual(made[name].find("link", rel="canonical")["href"], layout.SITE + twin)
+            self.assertEqual(len(made[name].find_all("a", href=twin)), 1)
+        self.assertIsNone(made["index.html"].find("link", rel="canonical"))
 
     def test_the_title_of_a_tag_page_says_what_it_holds(self):
         def title(kind, name, entry="Topological groups", **more):
