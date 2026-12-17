@@ -22,19 +22,32 @@ site:
 *A living, hypertextual encyclopaedia of modern mathematics. Editor:
 [LogicArtificialis](https://logicartificialis.org).*
 
-```{image} ../images/logicartificialis/monogram.jpg
-:alt: The LogicArtificialis monogram: navy LA initials with a gold turnstile, above the wordmark LogicArtificialis.
-:width: 150px
-:class: la-monogram la-monogram-light
-```
-
-```{image} ../images/logicartificialis/monogram-dark.png
-:alt: The LogicArtificialis monogram: light LA initials with a gold turnstile, above the wordmark LogicArtificialis.
-:width: 150px
-:class: la-monogram la-monogram-dark
-```
-
 % search-of-modernmath
+
+## Browse by subject
+
+% areas-of-modernmath
+
+## Where to start
+
+Some entries and subjects to begin with:
+
+- groups and symmetry: [automorphism groups of countable structures](#sec-automorphism-groups),
+  [topological groups](#sec-topological-groups) and [profinite groups](#sec-profinite);
+- representations: [unitary groups and their representations](#sec-unitary-duals) and
+  [group rings and Maschke's theorem](#sec-maschke);
+- operator algebras: [C\*-algebras](#sec-cstar-algebras),
+  [von Neumann algebras](#sec-von-neumann) and
+  [a guide to operator algebras](https://modernmath.com/msc/46Lxx/);
+- descriptive set theory: [standard Borel spaces](#sec-standard-borel),
+  [Borel reducibility](#sec-borel-reducibility) and
+  [a guide to descriptive set theory](https://modernmath.com/msc/03E15/).
+
+## Views of ModernMath
+
+% explore-modernmath
+
+## About ModernMath
 
 ModernMath is a reference work on modern mathematics, made of linked entries.
 They are arranged in the tree of the Mathematics Subject Classification: each
@@ -50,16 +63,13 @@ flags and the graphs, and describes each area.
 
 % map-of-the-encyclopaedia
 
-## Views of ModernMath
-
-% explore-modernmath
-
 ## The tree of ModernMath
 
 ModernMath is organised as a tree. Its root is this page. The children of the
 root are the areas of the Mathematics Subject Classification, MSC2020; the
 children of an area are its sub-areas, and theirs are its subjects. Eleven areas
-hold entries so far; they are listed below, and the [guide](guide.md) describes them.
+hold entries so far; they are listed above, under "Browse by subject", and
+the [guide](guide.md) describes them.
 Each entry of ModernMath is placed under the subject of its primary MSC2020
 code; its other codes are cross-references. Every node of the tree has its own page:
 the page of an area, a sub-area or a subject lists all its children, and the page
@@ -68,8 +78,6 @@ MSC2020 also points from one class to others ("see also", "see mainly", "for
 …, see"): added to the tree as edges, these cross-references make the
 cross-reference graph. The [tree and the cross-reference graph](https://modernmath.com/msc/)
 are drawn together, and each class can be opened there.
-
-% areas-of-modernmath
 
 ## Sources and contributing
 
@@ -82,6 +90,19 @@ proposed by pull request and reviewed by the editor, as explained in
 ## The editor
 
 ModernMath is edited by LogicArtificialis (<https://logicartificialis.org>).
+
+```{image} ../images/logicartificialis/monogram.jpg
+:alt: The LogicArtificialis monogram: navy LA initials with a gold turnstile, above the wordmark LogicArtificialis.
+:width: 150px
+:class: la-monogram la-monogram-light
+```
+
+```{image} ../images/logicartificialis/monogram-dark.png
+:alt: The LogicArtificialis monogram: light LA initials with a gold turnstile, above the wordmark LogicArtificialis.
+:width: 150px
+:class: la-monogram la-monogram-dark
+```
+
 Its seal and one of its emblems, reproduced from its website, are shown below.
 
 ```{list-table}

@@ -319,8 +319,9 @@ way upstream").
 
 * One Markdown file per entry in `myst/<area>/`, with the same file name as its
   LaTeX twin; the area's introduction is `myst/<area>/index.md`. The front page,
-  `myst/index.md`, is kept short: the search, the map of the areas, the cards of the
-  views and the areas of MSC2020 that hold entries. "How to read ModernMath" and the
+  `myst/index.md`, is kept short: the search, the areas of MSC2020 that hold entries
+  ("Browse by subject"), a few entries and subjects to start with ("Where to start", also
+  in the LaTeX front matter), the cards of the views and the map of the areas. "How to read ModernMath" and the
   descriptions of the areas are on the guide, `myst/guide.md` (modernmath.com/guide/),
   which has no LaTeX twin of its own: in the LaTeX version the same text is in the
   front matter (`latex/entries/00-modernmath.tex`), so a change to one goes into the
