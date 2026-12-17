@@ -6,7 +6,7 @@ description: How to read ModernMath (its two versions, permanent tags, the flags
 # Guide to ModernMath
 
 This guide explains how to read ModernMath, how its entries are written and reviewed,
-where programs find copies of them, and what each of its areas treats. The
+how they may be reused, where programs find copies of them, and what each of its areas treats. The
 [front page](index.md) shows the same areas on a map, with their entries by
 sub-area.
 
@@ -59,6 +59,21 @@ source file and its history. Corrections are welcome:
 [how to contribute](https://github.com/eulogica/modernmath/blob/main/CONTRIBUTING.md)
 explains how to propose one.
 
+(sec-licence)=
+## Reuse and licence
+
+The text, the figures and the data of ModernMath are under the Creative Commons
+Attribution licence, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): anyone may
+copy, share and adapt them, for any purpose, with credit. Name ModernMath and its editor,
+LogicArtificialis, link to the entry, or to the tag of the statement, and to the licence,
+and say whether you changed anything. For example: "Dual spaces and adjoint operators",
+ModernMath, edited by LogicArtificialis,
+<https://modernmath.com/functional-analysis/duality/>, CC BY 4.0.
+
+The licence does not cover Lean code, the classes of MSC2020, passages quoted from other
+works, or the logos and artwork. Lean code and MSC2020 have licences of their own:
+[the list](https://github.com/eulogica/modernmath/blob/main/README.md#licence) names them.
+
 (sec-copies-for-programs)=
 ## Copies for programs
 
@@ -75,8 +90,8 @@ without going through the web pages.
   those of the pages.
 * **All statements as data.** <https://modernmath.com/data/statements.json> is one JSON
   object. `format` is the number of its form, now 1, which changes when a field is
-  renamed or removed, `commit` is the version of the sources, and `entries` and
-  `statements` are lists.
+  renamed or removed, `licence` and `credit` say how it may be reused, `commit` is the
+  version of the sources, and `entries` and `statements` are lists.
 
   An entry has its `id`, which is the path of its source file without the extension,
   `number`, `title`, `area` (such as `46-XX`), `url`, `markdown`, the address of its

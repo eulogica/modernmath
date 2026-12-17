@@ -4,7 +4,7 @@
 Run by the build workflow, before `myst build`, on the checked-out working
 copy. It appends to each page a short footer that links to the page's MyST
 file and to its LaTeX twin on GitHub, with their history and the GitHub
-editor, and gives the date when its text last changed (latex/tools/dates.py) and its
+editor, and gives its licence, the date when its text last changed (latex/tools/dates.py) and its
 copy for programs (latex/tools/copies.py). The files in the repository never contain the footer, so authors do
 not need to maintain it. Running the script twice does nothing the second time.
 
@@ -60,6 +60,8 @@ def main():
             footer += (f"\n*For programs:* [this page as Markdown]({layout.SITE}/"
                        f"{layout.markdown_rel(stem)}), and "
                        f"[the data of all statements](#sec-copies-for-programs).\n")
+        footer += (f"\n*Licence of the text and the figures:* [{layout.LICENCE}]({layout.LICENCE_URL}). "
+                   f"[How to reuse them](#sec-licence).\n")
         page.write_text(text.rstrip("\n") + footer)
     print(f"Added source links to {added} of {len(pages)} pages")
 

@@ -93,6 +93,19 @@ class MarkdownCopy(unittest.TestCase):
         self.assertIn("- Last changed: 2026-12-07\n", self.text)
         self.assertNotIn("For search engines", self.text)
 
+    def test_names_its_licence(self):
+        self.assertIn("- Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), credit to "
+                      "ModernMath, edited by LogicArtificialis\n", self.text)
+        with mock.patch.object(copies.search, "main_results", return_value=set()):
+            self.assertEqual(self.made.data()["licence"], "https://creativecommons.org/licenses/by/4.0/")
+
+    def test_the_licence_is_the_same_everywhere(self):
+        root = copies.layout.ROOT
+        self.assertTrue((root / "LICENSE").read_text(encoding="utf-8").startswith("Attribution 4.0 International"))
+        self.assertIn("content: CC-BY-4.0", (root / "myst/myst.yml").read_text(encoding="utf-8"))
+        for path in ("myst/guide.md", "latex/entries/00-modernmath.tex"):
+            self.assertIn(copies.layout.LICENCE_URL, (root / path).read_text(encoding="utf-8"), path)
+
     def test_statement_opens_with_number_name_tag_and_flag(self):
         self.assertIn("**Theorem 9.1** (Duals of [Brezis2011]). *[tag H00A]"
                       "(https://modernmath.com/latex/tag/H00A.html), published*\n", self.text)
