@@ -381,7 +381,12 @@ way upstream").
   first entry of each of its strands, one per sub-area, in a `% strand:` line, and
   an entry belongs to the strand of the entry before it. In
   `myst/index.md` the line `% map-of-the-encyclopaedia` marks where the map
-  goes; on the LaTeX site `postprocess.py` puts it under the title.
+  goes, and `myst/tools/site_map.py` writes the data into the line
+  `const DATA = null;` of the widget at build time; on the LaTeX site
+  `postprocess.py` puts the map under the title, with its data in the page. Never
+  write large data into the body of a directive, on one line or on many: mystmd parses the
+  body as Markdown first, in a time that grows much faster than its length (with 1 MB
+  of data in `index.md` the build took 51 minutes).
 * The same files build with two engines:
   * Sphinx (older engine, configured in `myst/conf.py`):
     `cd myst && ./build.sh` → `_site/myst/index.html`.
