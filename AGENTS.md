@@ -206,8 +206,9 @@ the tree is a compact breadcrumb (the build writes it on the LaTeX site; the the
 the MyST site has its own), and the build puts the dependency graph and the other codes
 after the opening of the entry. The opening, everything before the first
 statement, is written in both sources: a brief definition, one concrete example, the
-list "This entry contains" with a reference to each statement and what it says, and
-the context of the entry. Keep that list in step with the statements. See `msc/README.md`, which also
+list "This entry contains" with a reference to each statement and what it says (in a
+long entry, a reference to each subsection instead of its statements), and the context
+of the entry. Keep that list in step with the statements. See `msc/README.md`, which also
 gives the licence of MSC2020 (CC BY-NC-SA 4.0).
 
 A class whose subject readers look for can have a

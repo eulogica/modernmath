@@ -67,9 +67,12 @@ PARTS = [
 # everything before the first statement, figure or subsection. The other entries keep all
 # of these under the title.
 OPENING_FIRST = {
+    "16-associative-rings/15-group-rings",
     "20-group-theory/01-automorphism-groups",
+    "20-group-theory/03-profinite-groups",
     "22-topological-groups/01-topological-groups",
     "22-topological-groups/22-unitary-representations",
+    "54-general-topology/02-sequence-spaces",
 }
 BLOCK = {slug: block for slug, _, block in PARTS}
 PART_TITLE = {slug: title for slug, title, _ in PARTS}
