@@ -586,6 +586,10 @@ way upstream").
   guide describes both for their readers ("Copies for programs"): a change of the form of
   the data needs a new `FORMAT` there and a change of the guide. The build fails on a
   reference to nothing or a statement without a text in the MyST files.
+* The text, the figures and the data are under CC BY 4.0 (`LICENSE`; the README says what it
+  does not cover). `layout.LICENCE` and `layout.LICENCE_URL` name it for the pages, the copies
+  and the data, `project.license` in `myst/myst.yml` for the theme. Do not bring in text or
+  figures from works whose licence does not allow it.
 * `latex/tools/dates.py` reads from the history when the text of each entry last changed
   (moves, front matter and spacing do not count), for the foot and the head of the page,
   the sitemap and the copies. The workflow checks out the whole history for it.

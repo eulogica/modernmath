@@ -355,6 +355,7 @@ def main():
                  meta("name", "twitter:card", "summary_large_image"),
                  f'<link rel="canonical" href="{url}"/>',
                  '<link rel="apple-touch-icon" href="/apple-touch-icon.png"/>',
+                 f'<link rel="license" href="{layout.LICENCE_URL}"/>',
                  SAME_TAB, SEARCH]
         if relative in copies:
             copy, changed = copies[relative]

@@ -486,7 +486,8 @@ def section_source_note(tex_path):
     twin_part = (f" and {file_links(twin)}" if (ROOT.parent / twin).exists() else "")
     return frag(f'<p class="source-links">Source of this section: {file_links(tex_path)}'
                 f'{twin_part}. To propose a change, see '
-                f'<a href="{REPO}/blob/{BRANCH}/CONTRIBUTING.md">how to contribute</a>.</p>')
+                f'<a href="{REPO}/blob/{BRANCH}/CONTRIBUTING.md">how to contribute</a>. Licence of the text and the figures: '
+                f'<a rel="license" href="{layout.LICENCE_URL}">{layout.LICENCE}</a>.</p>')
 
 
 def extract_dot():

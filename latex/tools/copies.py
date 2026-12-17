@@ -243,6 +243,8 @@ class Copies:
         day = self.changed.get(path.relative_to(layout.ROOT).as_posix())
         if day:
             about.append(f"Last changed: {day}")
+        about.append(f"Licence: [{layout.LICENCE}]({layout.LICENCE_URL}), credit to ModernMath, "
+                     "edited by LogicArtificialis")
         about.append(f"From [ModernMath]({layout.SITE}/); [how to read it]({layout.SITE}/{GUIDE}/)")
         out = [title, "", *(f"- {x}" for x in about), "", text.strip()]
         known = [k for k in cited if k in self.works]
@@ -272,6 +274,7 @@ class Copies:
                 uses=deps["statement"], proof_uses=deps["proof"], cites=s["cites"],
                 text=self.texts.get(s["label"])))
         return dict(format=FORMAT, about=f"{layout.SITE}/{GUIDE}/#sec-copies-for-programs",
+                    licence=layout.LICENCE_URL, credit="ModernMath, edited by LogicArtificialis",
                     commit=search.git_commit(), entries=entries, statements=statements)
 
 

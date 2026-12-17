@@ -328,8 +328,10 @@ dependency graph of the whole encyclopaedia, with these cited results.</p>
 <table><tr><th>Area</th><th>Entries</th><th>Statements</th><th>Links</th><th>After reduction</th><th>Obsidian vault</th></tr>
 {rows}
 </table>
-<p>Built from commit <a href="{repo}/commit/{commit}">{short}</a>. The vaults contain the
-classes of MSC2020, © 2020 Mathematical Reviews and zbMATH, under CC BY-NC-SA 4.0.</p>
+<p>Built from commit <a href="{repo}/commit/{commit}">{short}</a>. The text of the entries is
+under <a rel="license" href="{licence_url}">{licence}</a>, in the vaults too. The
+vaults also contain the classes of MSC2020, © 2020 Mathematical Reviews and zbMATH, under
+CC BY-NC-SA 4.0.</p>
 </body></html>
 """
 
@@ -385,7 +387,8 @@ def main(argv):
                   'the vault of each area, written by <code>tools/obsidian/make_vaults.py</code>, '
                   'are rebuilt with them.') if whole else ""
     (out / "index.html").write_text(INDEX.format(rows="\n".join(rows), vault=vault_note, repo=REPO_URL,
-                                                 commit=commit, short=commit[:7]), encoding="utf-8")
+                                                 commit=commit, short=commit[:7], licence=layout.LICENCE,
+                                                 licence_url=layout.LICENCE_URL), encoding="utf-8")
     if (site / "latex").is_dir():
         print(f"Linked the dependency graph from the introductions of {latex_links(site, src)} "
               "areas (LaTeX)")
