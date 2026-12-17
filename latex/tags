@@ -5586,3 +5586,12 @@ H5RS thm:local-free-norm
 H5RT cor:finite-witnesses
 H5RU cor:countable-convexity-type
 H5RV ex:one-dimensional-inputs
+H5RW sec:isometric-canonical-maps
+H5RX prop:ell-one-type
+H5RY ex:isometric-with-constant
+H5RZ thm:exact-dual-criterion
+H5S0 thm:two-generator-criterion
+H5S1 ex:upper-estimate-not-isometric
+H5S2 lem:separately-concave-function
+H5S3 thm:isometric-not-convex
+H5S4 prop:isometric-small-dimension
