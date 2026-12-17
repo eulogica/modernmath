@@ -20,9 +20,11 @@ structures* treats [the Hahn–Banach theorem in its analytic and geometric
 forms](#sec-hahn-banach),
 [the uniform boundedness principle, the open mapping and closed graph theorems,
 and complemented subspaces](#sec-baire-principles),
-[the Krein–Milman theorem](#sec-extreme-points), and
-[Choquet's theory of integral representations and simplices](#sec-choquet-theory). *46Bxx Normed linear spaces
-and Banach spaces; Banach lattices* introduces
+[the Krein–Milman theorem](#sec-extreme-points),
+[Choquet's theory of integral representations and simplices](#sec-choquet-theory),
+[the boundary measures of function spaces without constants](#sec-boundary-measures), and
+[simplicial function spaces and their dilations](#sec-simplicial-function-spaces).
+*46Bxx Normed linear spaces and Banach spaces; Banach lattices* introduces
 [normed spaces, bounded operators, quotients and direct sums](#sec-normed-spaces),
 [the classical sequence and function spaces](#sec-classical-spaces) and
 [finite-dimensional spaces and Riesz's lemma](#sec-finite-dimension). It
