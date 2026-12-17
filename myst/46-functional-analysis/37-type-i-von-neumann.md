@@ -1,3 +1,7 @@
+---
+description: "Von Neumann algebras of type I: the factors are the full algebras B(H), and a general one is a direct sum of tensor products of full algebras with abelian von Neumann algebras."
+---
+
 (sec-type-i-von-neumann)=
 # Von Neumann algebras of type I
 

@@ -14,9 +14,11 @@ Adds, on top of plasTeX + plastexdepgraph:
     time, so it needs no WebAssembly in the browser);
   * links from every section page and tag page to its source files on GitHub
     (LaTeX and MyST twins), their history and the GitHub editor;
-  * under the title of every entry, its place in the tree of ModernMath: the path
-    from the root to the subject of its primary MSC2020 code, and its secondary
-    codes (msc/tools/pages.py);
+  * under the title of every entry, the path from the root of the tree of ModernMath to
+    the subject of its primary MSC2020 code, and after its opening, its codes
+    (msc/tools/pages.py);
+  * on the page of every entry, of every area and of its introduction, the page in the
+    MyST version as the canonical address, with a link to it;
   * extra navigation links and a small stylesheet;
   * the interactive proof tree of the whole encyclopaedia, written by
     proof_tree_page.py to proof-tree/index.html beside SITE_DIR (so at
@@ -45,6 +47,9 @@ import atlas
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent.parent / "formal" / "tools"))
 import formal  # noqa: E402  (formal/tools/formal.py: the links to formal proofs)
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent.parent / "msc" / "tools"))
+import pages as msc_pages  # noqa: E402  (msc/tools/pages.py: the tree of ModernMath)
 
 ROOT = Path(__file__).resolve().parent.parent
 REPO = layout.REPO
@@ -298,7 +303,7 @@ def describe(el):
     classes = el.get("class") or []
     if el.name == "li":
         return "Item", NUMBERS.get(el["id"], ""), ""
-    if "displaymath" in classes or "eq-anchor" in classes:
+    if {"displaymath", "equation", "eq-anchor"} & set(classes):  # plasTeX: \[...\], equation
         return "Equation", NUMBERS.get(el["id"], ""), ""
     if el.name == "figure" or "table" in classes:
         ref = el.find("span", class_="caption_ref")
@@ -332,13 +337,28 @@ def prefix_relative(soup, prefix):
                 node[attr] = prefix + v
 
 
-def set_main(soup, nodes, doc_title):
+def tag_page_title(it, name, entry):
+    """The browser-tab title of a tag page, which search results show: the statement by its
+    name, as in "Topological group (Definition in Topological groups, tag 7002)", or by its
+    kind when it has none. None for an equation, an item, a figure or a table."""
+    if it["kind"] == "Section":
+        return f'{it["title"]} (tag {it["tag"]})'
+    if it["kind"] in NOT_STATEMENTS:
+        return None
+    where = f' in {entry}' if entry else ""
+    return (f'{name} ({it["kind"]}{where}, tag {it["tag"]})' if name
+            else f'{it["kind"]}{where} (tag {it["tag"]})')
+
+
+def set_main(soup, nodes, doc_title, tab=None):
+    """Put nodes in the main text of a page made from another, and give it its title in the
+    browser tab: tab followed by the site's name, or the site's name and doc_title."""
     main = soup.find("div", class_="main-text")
     main.clear()
     for n in nodes:
         main.append(n)
     if soup.title:
-        soup.title.string = site_map.untex(f"{TITLE}: {doc_title}")
+        soup.title.string = site_map.untex(f"{tab} · {TITLE}" if tab else f"{TITLE}: {doc_title}")
     for li in soup.select("nav.toc li"):
         li["class"] = [c for c in li.get("class", []) if c not in ("active", "current")]
     pun = soup.find("nav", class_="prev_up_next")
@@ -650,6 +670,54 @@ def after_opening(heading):
                 or node.find(class_=re.compile("_thmwrapper$")):
             return node
     return None
+
+
+def place_entry(heading, tree, stem):
+    """Put an entry's place in the tree on its page: the breadcrumb under its title, then
+    the opening, then its codes and the notes on its sources and proofs (depgraph.py puts
+    the dependency graph before them)."""
+    end = after_opening(heading)
+    put = end.insert_before if end else heading.parent.append
+    for node in frag(msc_pages.classified_html(tree, stem)) \
+            + heading.find_next_siblings("p", class_=["source-links", "fold-note"]):
+        put(node)
+    for node in reversed(frag(msc_pages.crumbs_html(tree, stem))):
+        heading.insert_after(node)
+
+
+def name_twin(soup, stem):
+    """Name the page of stem in the MyST version, which has the same text, as the canonical
+    one, so that search engines show one of the two and not both, and link to it where the
+    breadcrumb of an entry (crumbs_html) does not."""
+    twin = f"/{layout.myst_slug(stem)}"
+    if not soup.head.find("link", rel="canonical"):
+        soup.head.append(soup.new_tag("link", rel="canonical", href=layout.SITE + twin))
+    main_text = soup.find("div", class_="main-text")
+    heading = main_text.find(["h1", "h2"]) if main_text else None
+    if heading and not main_text.find("p", class_="msc-path"):
+        heading.insert_after(frag(f'<p class="msc-path"><a href="{twin}">MyST version of this '
+                                  'page</a></p>')[0])
+
+
+def name_twins(pages, page_of_file):
+    """name_twin for the page of each entry and of each area's introduction, and for the page
+    of each area (part-*.html), which has only its title: its twin is the same as the
+    introduction's. Returns how many pages were found."""
+    twins = [(name, stem) for stem, name in page_of_file.items() if stem != layout.FRONT]
+    twins += [(f"part-{layout.unnumbered(slug)}.html", f"{slug}/00-about") for slug, _, _ in layout.PARTS]
+    found = [(pages[name], stem) for name, stem in twins if name in pages]
+    for soup, stem in found:
+        name_twin(soup, stem)
+    return len(found)
+
+
+def statement_names(src):
+    """label -> the name of each statement that has one, without the works that its header
+    cites or compares, for the title of its tag page."""
+    names = {s["label"]: re.sub(r"^(?:[\s,;]|and\b)+", "",
+                                re.split(r"[;,]?\s*\bcompare\b", s["title"])[0]).strip()
+             for s in src["statements"]}
+    return {label: name for label, name in names.items() if name}
 
 
 def main():
@@ -1042,6 +1110,12 @@ def main():
             heading.append(badge)
         add_chrome(soup, 0)
 
+    # The names of the statements, and the titles of the entries that hold them, for the
+    # titles of the tag pages.
+    statement_name = statement_names(sources)
+    entry_title = {e["file"]: e["title"] for e in sources["entries"]}
+    statement_entry = {s["label"]: entry_title.get(s["file"], "") for s in sources["statements"]}
+
     # Tag pages.
     (SITE / "tag").mkdir(exist_ok=True)
     for label, it in items.items():
@@ -1065,7 +1139,9 @@ def main():
         ctx = (f'Appears as <a href="{it["page"]}#{label}">{html.escape(name_of(label))}</a>'
                + (f' in Section {sec[0]}, <a href="{it["page"]}">{html.escape(sec[1])}</a>.'
                   if it["kind"] != "Section" else "."))
-        nodes = frag(f'<h1>Tag {it["tag"]}</h1><p class="context">{ctx}</p>')
+        name = statement_name.get(label, "") if it["kind"] not in NOT_STATEMENTS else ""
+        heading = f'Tag {it["tag"]}' + (f": {html.escape(name)}" if name else "")
+        nodes = frag(f'<h1>{heading}</h1><p class="context">{ctx}</p>')
         st = STATUS.get(label)
         if st:
             line = (f'<span class="status-badge st-{st}">{result_status.NAME[st]}</span>'
@@ -1141,14 +1217,18 @@ def main():
                     'w.scrollLeft+=r.left+r.width/2-b.left-b.width/2;w.scrollTop=w.scrollHeight;}}</script>')
         nodes += frag(f'<h2>How to cite</h2><p class="cite-as">{html.escape(TITLE)}, '
                       f'Tag {it["tag"]} ({html.escape(name_of(label))}).</p>')
-        set_main(soup, nodes, f"Tag {it['tag']}")
+        set_main(soup, nodes, f"Tag {it['tag']}",
+                 tag_page_title(it, name, statement_entry.get(label, "")))
         soup.find("div", class_="main-text")["class"] = ["main-text", "tag-page"]
         for b in soup.select("nav.toc ul.extra-nav"):
             b.decompose()
         prefix_relative(soup, "../")
         add_chrome(soup, 1)
-        if label.startswith("eq:"):
-            # Equation-only tag pages are citation links to an excerpt of a section.
+        if not name:
+            # Search engines keep the pages of the statements that have a name, which
+            # readers look for. The others are addresses to cite, and their text is on the
+            # page of the entry: a statement without a name, a section, an equation, an
+            # item, a figure or a table.
             soup.head.append(soup.new_tag("meta", attrs={"name": "robots", "content": "noindex,follow"}))
         (SITE / "tag" / f"{it['tag']}.html").write_text(str(soup))
 
@@ -1747,8 +1827,6 @@ def main():
 
     # The root of the tree of ModernMath is the home page: under its section on the
     # tree, list the children of the root, the areas of MSC2020 (msc/tools/pages.py).
-    sys.path.insert(0, str(ROOT.parent / "msc" / "tools"))
-    import pages as msc_pages
     heading = None
     for name, soup in pages.items():
         heading = next((h for h in soup.find_all(re.compile(r"^h[1-6]$"))
@@ -1763,8 +1841,8 @@ def main():
     else:
         print("no section 'The tree of ModernMath' in the front matter: areas of MSC2020 not listed")
 
-    # Each entry is a node of the tree (rank 4): under its title, its place in the
-    # tree, from the root down to the subject of its primary MSC2020 code.
+    # Each entry is a node of the tree (rank 4): under its title, the path from the root
+    # down to the subject of its primary MSC2020 code.
     tree = msc_pages.Tree()
     first_section = {}
     for label, it in items.items():
@@ -1779,21 +1857,12 @@ def main():
         heading = main_text.find(["h1", "h2"]) if main_text else None
         if not heading or main_text.find("p", class_="msc-path"):
             continue
-        end = after_opening(heading) if stem in layout.OPENING_FIRST else None
-        if end is None:
-            head = msc_pages.place_html(tree, stem)
-        else:
-            # The opening of the entry comes first: the rest of its place in the tree, and
-            # the notes on its sources and proofs, go after it (depgraph.py puts the
-            # dependency graph before them).
-            head = msc_pages.crumbs_html(tree, stem)
-            for node in frag(msc_pages.classified_html(tree, stem)) \
-                    + heading.find_next_siblings("p", class_=["source-links", "fold-note"]):
-                end.insert_before(node)
-        for node in reversed(frag(head)):
-            heading.insert_after(node)
+        place_entry(heading, tree, stem)
         placed += 1
-    print(f"place in the tree of ModernMath under the title of {placed} of {len(tree.entries)} entries")
+    print(f"place in the tree of ModernMath on the pages of {placed} of {len(tree.entries)} entries")
+
+    # Each entry, and each area, is also a page of the MyST version.
+    print(f"{name_twins(pages, page_of_file)} pages name their page in the MyST version as the canonical one")
 
     (SITE / "styles" / "encyclopaedia.css").write_text(CSS + formal.highlight_css(".lean-code pre") + "\n")
     for name, soup in pages.items():

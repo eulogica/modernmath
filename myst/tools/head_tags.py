@@ -14,7 +14,10 @@ gives every MyST page:
   description;
 * twitter:card (summary_large_image), og:type, og:site_name, og:url, og:description
   (the page's `description` if it has one, otherwise the subtitle of ModernMath), and
-  <meta name="description"> where the page has a description;
+  <meta name="description"> where the page has a description. An entry without a
+  `description` in its front matter gets the first sentence of its opening (opening_of);
+* on the front page, its title in the browser tab, with a script that keeps it: the theme
+  has no title for that page alone and puts back the name of the site;
 * <link rel="canonical">, and <link rel="apple-touch-icon"> to /apple-touch-icon.png,
   copied here from images/modernmath/apple-touch-icon.png;
 * BreadcrumbList structured data for entries, using their displayed MSC2020 path;
@@ -42,6 +45,7 @@ Usage (from myst/, as in .github/workflows/build.yml):
 """
 
 import html
+import json
 import re
 import shutil
 import sys
@@ -55,10 +59,11 @@ sys.path.insert(0, str(REPO / "latex" / "tools"))
 sys.path.insert(0, str(REPO / "msc" / "tools"))
 import layout  # noqa: E402  (latex/tools/layout.py)
 from pages import Tree, breadcrumb_json  # noqa: E402  (msc/tools/pages.py)
-from site_map import untex  # noqa: E402  (latex/tools/site_map.py)
+from site_map import SYMBOLS, WRAPPERS, untex  # noqa: E402  (latex/tools/site_map.py)
 
 AREAS = {folder[3:]: (folder[:2], title) for folder, title, _ in layout.PARTS}
 ORIGIN = "https://modernmath.com"
+HOME_TITLE = "ModernMath · Mathematics Encyclopaedia"
 SUBTITLE = "A living, hypertextual encyclopaedia of modern mathematics."
 CARD_ALT = ("The emblem of ModernMath, a navy serif M entwined with a green leafy stem, "
             "beside its name and subtitle.")
@@ -73,6 +78,52 @@ SAME_TAB = (
     'e.preventDefault();location.assign(a.href)},true)</script>'
 )
 
+# Keeps HOME_TITLE on the front page when the theme, once loaded, sets the title again.
+KEEP_TITLE = (
+    '<script>(function(){var t=' + json.dumps(HOME_TITLE, ensure_ascii=False) + ';'
+    'function keep(){if(location.pathname==="/"&&document.title!==t)document.title=t}'
+    'new MutationObserver(keep).observe(document.head,'
+    '{childList:true,subtree:true,characterData:true})})()</script>'
+)
+
+LONGEST = 300   # characters of a description taken from an opening
+ENOUGH = 120    # a first sentence shorter than this is followed by the next, if it fits
+REFERENCE = r"(?:\{[\w:]+\}`[^`]*`|\[[^\]]*\]\(#[^)]*\))"
+# A parenthesis with a reference, such as ({prf:ref}`thm-x`) or (see [](#sec-y)): dropped.
+ASIDE = re.compile(r"\s*\((?:[^()]|\([^()]*\))*?" + REFERENCE + r"(?:[^()]|\([^()]*\))*\)")
+COMMANDS = set(SYMBOLS) | set(WRAPPERS.split("|")) | {"mathbb", "mathcal"}
+
+
+def sentence_of(text):
+    """A sentence of a MyST page as plain text, with its maths in Unicode; None if it
+    refers to a statement or has maths that Unicode does not write."""
+    text = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", ASIDE.sub("", text))
+    if re.search(REFERENCE, text) or set(re.findall(r"\\([A-Za-z]+)", text)) - COMMANDS:
+        return None
+    text = untex(text)
+    text = re.sub(r"(?<![\w*])(\*\*?)(?=\S)([^*]+?)(?<=\S)\1(?![\w*])", r"\2", text)
+    text = re.sub(r"\\([^\w\s])", r"\1", text)
+    return None if TEX.search(text) or "`" in text else text
+
+
+def opening_of(text):
+    """A description of an entry from the first sentences of its opening, as plain text:
+    the first one, and those after it while they are few words. None if the first sentence
+    cannot be written as plain text: such an entry needs a `description` of its own."""
+    lines = re.split(r"^# .*$", text, maxsplit=1, flags=re.M)[-1].strip()
+    first = next((p for p in re.split(r"\n\s*\n", lines)
+                  if p.strip() and not re.match(r"[(%:`|#!+-]|\*By ", p.strip())), "")
+    found = ""
+    for part in re.split(r"(?<=[.?!])(?<!\b[A-Z]\.)\s+(?=[A-Z$])", " ".join(first.split())):
+        sentence = sentence_of(part)
+        if sentence is None or found and (len(found) >= ENOUGH
+                                          or len(found) + len(sentence) >= LONGEST):
+            break
+        found = f"{found} {sentence}".strip()
+    if len(found) > LONGEST:
+        found = re.sub(r"[\s,;:(–—-]+\S*$", "", found[:LONGEST - 1]) + "…"
+    return found or None
+
 
 def page_of(source):
     """The built page of a MyST file: numbers dropped, as with `folders: true`."""
@@ -83,21 +134,26 @@ def page_of(source):
 
 
 def descriptions():
-    """The `description` of each MyST file that has one, by its built page."""
+    """The `description` of each MyST file that has one, by its built page; for an entry
+    that has none, one made from its opening."""
     found = {}
+    entries = {Path(layout.myst_rel(stem)).relative_to("myst") for stem in layout.stems()
+               if not layout.is_intro(stem) and stem != layout.FRONT}
     for source in MYST.rglob("*.md"):
         relative = source.relative_to(MYST)
         if relative.parts[0] in ("_build", "tools", "widgets"):
             continue
         text = source.read_text(encoding="utf-8")
-        if not text.startswith("---\n"):
-            continue
-        end = text.find("\n---", 4)
-        if end < 0:
-            continue
-        front = yaml.safe_load(text[4:end]) or {}
+        end = text.find("\n---", 4) if text.startswith("---\n") else -1
+        front = yaml.safe_load(text[4:end]) or {} if end >= 0 else {}
         if isinstance(front, dict) and isinstance(front.get("description"), str):
             found[page_of(relative)] = " ".join(front["description"].split())
+        elif relative in entries:
+            opening = opening_of(text)
+            if opening:
+                found[page_of(relative)] = opening
+            else:
+                print(f"{source}: no description, and none can be made from its opening")
     return found
 
 
@@ -242,7 +298,7 @@ def main():
         path = url.removeprefix(ORIGIN)
         if relative == Path("index.html"):
             head = re.sub(r"<title>[^<]*</title>",
-                          "<title>ModernMath · Mathematics Encyclopaedia</title>", head, count=1)
+                          f"<title>{HOME_TITLE}</title>", head, count=1)
         # Full addresses for the picture mystmd chose; the social card where it chose none.
         head = re.sub(r'(<meta (?:property="og:image"|name="image") content=")(/[^"]*)"',
                       lambda m: f'{m.group(1)}{ORIGIN}{m.group(2)}"', head)
@@ -278,6 +334,8 @@ def main():
                  f'<link rel="canonical" href="{url}"/>',
                  '<link rel="apple-touch-icon" href="/apple-touch-icon.png"/>',
                  SAME_TAB]
+        if relative == Path("index.html"):
+            tags.append(KEEP_TITLE)
         if path in entry_stems:
             tags.append(breadcrumb_json(tree, entry_stems[path], path))
         page.write_text(head + "".join(tags) + rest, encoding="utf-8")

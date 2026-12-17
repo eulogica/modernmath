@@ -1,3 +1,7 @@
+---
+description: "The Jacobson density theorem: a ring acting on a semisimple module agrees, on every finite set of vectors, with each endomorphism of the module over its endomorphism ring."
+---
+
 (sec-density)=
 # The Jacobson density theorem
 

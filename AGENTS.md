@@ -199,17 +199,26 @@ workflow runs `msc/tools/pages.py`, which writes a page for every class at
 /msc/<code>/ (its children, its cross-references) and the interactive tree and
 cross-reference graph at /msc/. The root's page is the home page, which lists the
 areas (`% areas-of-modernmath` in `myst/index.md`), and an entry's page is the entry
-itself: the build writes its place in the tree under its title, on both sites, so
-do not write it in the sources. An entry listed in `OPENING_FIRST` in
-`latex/tools/layout.py` opens for a reader who comes from a search: the path in
+itself: the build writes its place in the tree on both sites, so do not write it in
+the sources. Every entry opens for a reader who comes from a search: the path in
 the tree is a compact breadcrumb (the build writes it on the LaTeX site; the theme of
-the MyST site has its own), and the build puts the dependency graph and the other codes
+the MyST site has its own), and the build puts the dependency graph and the codes
 after the opening of the entry. The opening, everything before the first
-statement, is written in both sources: a brief definition, one concrete example, the
-list "This entry contains" with a reference to each statement and what it says (in a
-long entry, a reference to each subsection instead of its statements), and the context
-of the entry. Keep that list in step with the statements. See `msc/README.md`, which also
+statement, is written in both sources. The best ones have a brief definition, one
+concrete example, the list "This entry contains" with a reference to each statement and
+what it says (in a long entry, a reference to each subsection instead of its
+statements), and the context of the entry. Keep that list in step with the statements.
+See `msc/README.md`, which also
 gives the licence of MSC2020 (CC BY-NC-SA 4.0).
+
+Search engines are told which pages to show. The sitemap lists the classes that hold an
+entry, the areas and the subject hubs (`Tree.is_hub` and `SUBJECT_HUBS` in
+`msc/tools/pages.py`); the pages of the other classes are left out of it, but not marked
+`noindex`, since readers arrive from search results at some of them. On the LaTeX site,
+the page of an entry, of an area or of its introduction names its page in the MyST version
+as the canonical one and links to it. The tag page of a statement with a name has that name in
+its title; the other tag pages (unnamed statements, sections, equations, items, figures
+and tables) are marked `noindex`, and stay permanent addresses to cite.
 
 A class whose subject readers look for can have a
 reading guide in `msc/guides.yaml`: what the subject is and the entries to start with,
@@ -473,7 +482,10 @@ way upstream").
   script that opens links to modernmath.com in the same tab (links to other sites,
   downloads and clicks with a modifier key keep their behaviour); `myst/encyclopaedia.css`
   hides mystmd's "external link" icon on these links. A page's own
-  `description` in its front matter is used wherever it is given. Once the whole
+  `description` in its front matter is used wherever it is given; an entry without one
+  gets the first sentence of its opening, as plain text. When that sentence cannot be
+  written without TeX or refers to a statement by its number, the build says so in its
+  log, and the entry needs a `description` of its own. Once the whole
   site is built, `head_tags.py --rest` gives the other pages (the LaTeX version and
   its tag pages, the search, the graphs, the atlas, the proof trees and `/msc/`) the
   same link previews: the card of the page's area where it has one (from the source
@@ -525,7 +537,7 @@ way upstream").
   links implied by others removed; the same step zips the Obsidian vaults of
   `tools/obsidian/make_vaults.py` for download. At build time, too, the link to the
   graph goes under the title of each area's introduction, and the graph of each entry
-  is folded under the head of its page, in both versions; the links block of each
+  is folded after its opening, in both versions; the links block of each
   statement links to its place in the graph (`#s=<label>`), and the menus of both
   sites link to `/depgraph/`. Nothing in them is edited by hand.
 * The atlas (`/atlas/`) is written by `latex/tools/atlas.py` from the same data: the
