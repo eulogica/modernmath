@@ -610,10 +610,10 @@ def main():
         if stem in layout.OPENING_FIRST:
             end = after_opening(lines, title)
             lines[end:end] = ["", OPENED, "", *msc_pages.classified_markdown(tree, stem).split("\n")]
-            head = msc_pages.crumbs_markdown(tree, stem)
+            head = []  # the theme already shows a breadcrumb above the title
         else:
-            head = msc_pages.place_markdown(tree, stem)
-        lines[title + 1:title + 1] = ["", PLACE, "", *head.split("\n")]
+            head = ["", *msc_pages.place_markdown(tree, stem).split("\n")]
+        lines[title + 1:title + 1] = ["", PLACE, *head]
         path.write_text("\n".join(lines))
         placed += 1
     print(f"Showed the place in the tree of ModernMath of {placed} entries")

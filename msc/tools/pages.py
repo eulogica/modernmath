@@ -483,14 +483,6 @@ def place_markdown(t, stem):
                                    lambda text: f"[{text}]({SITE_URL}/atlas/#entry={stem})")
 
 
-def crumbs_markdown(t, stem):
-    """The breadcrumb of an entry of layout.OPENING_FIRST, for its MyST page."""
-    def link(c, text):
-        return (f"[{text}]({SITE_URL}/)" if c is None else
-                f"[{markdown(t.title(c))}]({SITE_URL}{url(c)})")
-    return f":::{{div}}\n:class: mm-crumbs\n\n{crumbs(t, stem, link)}\n:::"
-
-
 def classified_markdown(t, stem):
     """The rest of its place in the tree, for after the opening of its MyST page."""
     body = classified(t, stem, lambda c: f"[{c} {markdown(t.title(c))}]({SITE_URL}{url(c)})",
