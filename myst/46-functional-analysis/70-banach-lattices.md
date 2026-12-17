@@ -1400,13 +1400,13 @@ the proof of Theorem 3.2 of {cite}`Arveson2007`) and of Arveson and Størmer on 
 (Theorem 2.5 and the construction after it of {cite}`ArvesonStormer2007`). Martínez uses a similar
 idea for a positive contraction $T$ on an abstract $L^p$-space with $p<\infty$. He considers the
 elements of an ultrapower on which the extension of $T$ agrees with the shift of sequences
-(Definition 1.2 and Theorem 1.3 of {cite}`Martinez1993`). However, for a free ultrafilter the shift
-is not well defined on the ultrapower. The set $N$ of the even numbers or the set $N$ of the odd
-numbers belongs to the ultrafilter. A sequence that is $0$ on $N$ and constant and nonzero
-outside $N$ represents $0$, and its shift does not. A power bounded positive linear map on a
-dual Banach lattice that has a positive preadjoint acts as a lattice isomorphism on a subspace
-that contains its eigenvectors for the eigenvalues in $\mathbb{T}$ and is a Banach lattice for
-an equivalent norm (Theorems 2.2 and 3.1 of {cite}`Bihlmaier2023`).
+(Definition 1.2 and Theorem 1.3 of {cite}`Martinez1993`). However, he uses a free ultrafilter, and
+then the shift is not well defined on the ultrapower. The set $N$ of the even numbers or the set
+$N$ of the odd numbers belongs to the ultrafilter. A sequence that is $0$ on $N$ and constant
+and nonzero outside $N$ represents $0$, and its shift does not. A power bounded positive linear
+map on a dual Banach lattice that has a positive preadjoint acts as a lattice isomorphism on a
+subspace that contains its eigenvectors for the eigenvalues in $\mathbb{T}$ and is a Banach
+lattice for an equivalent norm (Theorems 2.2 and 3.1 of {cite}`Bihlmaier2023`).
 
 :::{prf:lemma} Glück
 :label: lem-phase-powers
@@ -1473,10 +1473,12 @@ the family $(V_s)_{s\in S}$ in $F$.
 :::
 
 For $k=0$ the space $E_{\chi^k}$ is the common fixed space of the maps $T_s$. The preprint
-states {prf:ref}`prop-bounded-trajectories` for $S=\mathbb{N}$ and $G=\mathbb{Z}$ only,
-and the argument for other $S$ and $G$ is the same. For strongly continuous representations of
-$[0,\infty)$ the preprint argues differently, with the fixed space of a single map $T_s$.
-{prf:ref}`thm-peripheral-dimension` does not require that $s\mapsto T_s$ is continuous.
+{cite}`LupiniPeripheral2026` states {prf:ref}`prop-bounded-trajectories` for
+$S=\mathbb{N}$ and $G=\mathbb{Z}$ only, and {prf:ref}`thm-peripheral-dimension` only in the
+two cases named there. The argument for other $S$ and $G$ is the same as for $S=\mathbb{N}$. For
+strongly continuous representations of $[0,\infty)$ the preprint argues differently, with the
+fixed space of a single map $T_s$. {prf:ref}`thm-peripheral-dimension` does not require that
+$s\mapsto T_s$ is continuous.
 
 :::{prf:definition} One-parameter semigroups
 :label: def-c0-semigroup
