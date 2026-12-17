@@ -1337,15 +1337,16 @@ constant $1$, and that there is no isometric lattice homomorphism of $X$ into an
 $\ell^\infty$-sum of weak $L^p$-spaces (Example 3.4 of {cite}`GarciaSanchezEtAl2026`); this is stated
 without proof in Remark 3.4 of {cite}`GarciaSanchezEtAl2025`. Here the weak $L^p$-space of a
 measure $\mu$ consists of the classes of the measurable functions $f$ for which
+$\sup_{t>0}t\,\mu(\{|f|>t\})^{1/p}$ is finite, with the norm
 
 $$
- \|f\|=\sup\Bigl\{\mu(A)^{1/p-1}\int_A|f|\,d\mu:0<\mu(A)<\infty\Bigr\}
+ \|f\|=\sup\Bigl\{\mu(A)^{1/p-1}\int_A|f|\,d\mu:0<\mu(A)<\infty\Bigr\}.
 $$
 
-is finite, and an $\ell^\infty$-sum consists of the bounded families $(f_i)$ with $f_i$ in the
-space with the index $i$, with the coordinatewise order and the norm $\sup_i\|f_i\|$. The
-canonical map $j\colon X\to\mathrm{FBL}^{(p)}(X,X_+)$ is not isometric. For the unit vectors
-$e_i$ let $u=e_1$ and $v=e_2+e_3$. Then $H_{u,v}=\max\{G_1,G_2\}$ with
+An $\ell^\infty$-sum consists of the bounded families $(f_i)$ with $f_i$ in the space with the
+index $i$, with the coordinatewise order and the norm $\sup_i\|f_i\|$. The canonical map
+$j\colon X\to\mathrm{FBL}^{(p)}(X,X_+)$ is not isometric. For the unit vectors $e_i$ let $u=e_1$
+and $v=e_2+e_3$. Then $H_{u,v}=\max\{G_1,G_2\}$ with
 
 $$
  G_1(s,t)=s+2^qt,\qquad G_2(s,t)=t+(s^{1/q}+t^{1/q})^q .
@@ -1364,7 +1365,7 @@ $p$-convex with constant $1$ if and only if $F(t)+F(t')\leq F(t+t')$ for all $t$
 is, if and only if $F$ is concave. If $u,v\in X^*_+$ are nonzero and disjoint, then one of them
 is a multiple of a unit vector. So by {prf:ref}`thm-two-generator-criterion` and homogeneity
 the canonical map of $X$ into $\mathrm{FBL}^{(p)}(X,X_+)$ is isometric if and only if $F$ is
-concave in each variable separately. So we need a norm for which $F$ is concave in each
+concave in each variable separately. Hence we need a norm for which $F$ is concave in each
 variable, but not concave. The next lemma gives a function $F$ with these properties.
 
 :::{prf:lemma}
@@ -1379,8 +1380,8 @@ $$
 
 and let $F_\varepsilon(t)=t_1+t_2+t_3+\varepsilon g(t)$ for $\varepsilon>0$. The function
 $F_\varepsilon$ is continuous and homogeneous of degree $1$ on $[0,\infty)^3$. It is concave in
-each variable if the other two are fixed, but it is not concave (compare
-(Lemma 4.1 of {cite}`LupiniIsometricMaps2026`)).
+each variable if the other two are fixed, but it is not concave. A function with the same
+properties is in Lemma 4.1 of {cite}`LupiniIsometricMaps2026`.
 :::
 
 :::{prf:proof}
@@ -1484,14 +1485,14 @@ function $F_\varepsilon$ is concave, in contradiction to
 {prf:ref}`lem-separately-concave-function`.
 :::
 
-The function $g$ replaces the one in Lemma 4.1 of {cite}`LupiniIsometricMaps2026`. There a small
-oscillating term is added to the function $(t_1^a+t_2^a+t_3^a)^{1/a}$, where $a<1$ is close to
-$1$. This term is homogeneous of degree $1$, and its restriction to the simplex of the
-$t\in[0,\infty)^3$ with $t_1+t_2+t_3=1$ is supported near the centre. For the duality of
-convexity and concavity, which is used in the last step, see also
-Theorem 4.1 of {cite}`GarciaSanchez2026`. The next proposition shows that the conditions $n\geq3$
-and $p<\infty$ are necessary in {prf:ref}`thm-isometric-not-convex`. For $p=1$ every Banach
-lattice is $p$-convex with constant $1$.
+The function $F_\varepsilon$ takes the place of the function in
+Lemma 4.1 of {cite}`LupiniIsometricMaps2026`. There a small oscillating term is added to the
+function $(t_1^a+t_2^a+t_3^a)^{1/a}$, where $a<1$ is close to $1$. This term is homogeneous of
+degree $1$, and its restriction to the simplex of the $t\in[0,\infty)^3$ with $t_1+t_2+t_3=1$ is
+supported near the centre. For the duality of convexity and concavity, which is used in the last
+step, see also Theorem 4.1 of {cite}`GarciaSanchez2026`. The next proposition shows that the
+conditions $n\geq3$ and $p<\infty$ are necessary in {prf:ref}`thm-isometric-not-convex`. For
+$p=1$ every Banach lattice is $p$-convex with constant $1$.
 
 :::{prf:proposition} Lupini
 :label: prop-isometric-small-dimension
