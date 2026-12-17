@@ -494,6 +494,14 @@ way upstream").
   file of a LaTeX page or tag page, the code of a class, or the graph's area),
   otherwise the social card, and as description a tag page's "How to cite" line, the
   page's own description or the subtitle, always in Unicode, never TeX.
+* Search engines read only the first 2 MB of a page, and mystmd writes each formula four
+  times (MathML and the HTML of KaTeX, in the page and again in the data of the theme).
+  `myst/tools/light_pages.py`, which runs after `head_tags.py`, rewrites the pages of more
+  than 2 MB so that each formula is there as MathML only, and adds a script that draws it
+  with KaTeX when it comes near the screen: readers see the page as before. `KATEX` in that
+  script must be the version that mystmd uses. An entry whose content is still over 2 MB is
+  named in the build log; the part beyond is not found by search engines until the entry is
+  split, so keep new entries well below that (about 3,000 formulas).
 * The editor's mark, monogram, seal and emblem are not figures either: they are
   images in `images/logicartificialis/`, taken from <https://logicartificialis.org>
   and resized, with no number, label or tag. The monogram is under the editor's
