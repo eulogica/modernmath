@@ -52,8 +52,9 @@ with the complexity of isomorphism and of linear isometry,
 decompositions](#sec-ordered-banach-spaces),
 [Banach lattices, Kakutani's representation theorem, order continuous norms and
 $p$-convexity](#sec-banach-lattices), and
-[free Banach lattices and their norms for classes defined by homogeneous
-inequalities](#sec-free-banach-lattices).
+[free Banach lattices, their norms for classes defined by homogeneous
+inequalities, and nonisomorphic spaces with isomorphic free
+lattices](#sec-free-banach-lattices).
 *46Cxx Inner product spaces and their generalizations, Hilbert spaces* treats
 [Hilbert spaces](#sec-hilbert-spaces). *46Gxx Measures, integration,
 derivative, holomorphy (all involving infinite-dimensional spaces)* treats [the derivatives of
