@@ -5,12 +5,16 @@ In the spaces $C(K)$ and $L^p(\mu)$ any two functions have a pointwise maximum, 
 a function depends only on its absolute value. Banach lattices are the abstract form of this
 situation. This entry treats their order structure, positive operators and the lattice structure
 of the dual, Kakutani's representation of the AM-spaces by continuous functions and the calculus
-of homogeneous functions that it gives, complex Banach lattices, order continuous norms, and
-$p$-convexity and $p$-concavity. Ordered Banach spaces that need not be lattices are the subject
-of [](#sec-ordered-banach-spaces).
+of homogeneous functions that it gives, complex Banach lattices, order continuous norms,
+$p$-convexity and $p$-concavity, and the eigenvectors of positive contractions. Ordered Banach
+spaces that need not be lattices are the subject of [](#sec-ordered-banach-spaces).
 
-Vector spaces are real, except in [](#sec-complex-banach-lattices), and
-$\mathbb{N}=\{1,2,\dots\}$.
+The comparison of the dimensions of eigenspaces in [](#sec-positive-contractions)
+answers a question of Glück. It is from the preprint {cite}`LupiniPeripheral2026` of Lupini,
+which has not been refereed.
+
+Vector spaces are real, except in [](#sec-complex-banach-lattices)
+and [](#sec-positive-contractions), and $\mathbb{N}=\{1,2,\dots\}$.
 
 (sec-vector-lattices)=
 ## Vector lattices
@@ -1208,4 +1212,383 @@ constant $M$, then $E^{**}$ is $p$-convex with constant $M$, and if $E^*$ is $q$
 constant $M$, then $E^{**}$ is $p$-concave with constant $M$. By
 {prf:ref}`thm-dual-banach-lattice`(5) and {prf:ref}`thm-homogeneous-calculus`(2) these properties
 pass to $E$.
+:::
+
+(sec-positive-contractions)=
+## Eigenvectors of positive contractions
+
+Let $\mathbb{T}=\{\lambda\in\mathbb{C}:|\lambda|=1\}$. In this section the dimension of every
+infinite-dimensional vector space is denoted by $\infty$; infinite cardinals are not
+distinguished. Let $E$ be a complex Banach lattice, $T\colon E\to E$ a positive linear map,
+$\lambda\in\mathbb{T}$ and $k\in\mathbb{Z}$. If $T$ is a lattice homomorphism, then
+
+$$
+ \dim\ker(\lambda-T)\leq\dim\ker(\lambda^k-T)
+$$
+
+({prf:ref}`lem-phase-powers`). So if $\lambda$ is an eigenvalue of $T$, then all powers of
+$\lambda$ are eigenvalues as well. We show here that the inequality holds for every positive
+contraction $T$ if $E$ is monotonically complete and has the Fatou property, for example if $E$
+is the dual of a Banach lattice or a KB-space ({prf:ref}`prop-monotonically-complete`).
+For roots of unity $\lambda$ this is a theorem of Glück (Corollary 3.3 of {cite}`Gluck2021`), who
+asked whether it holds for all $\lambda\in\mathbb{T}$ (Open Problem 3.4 of {cite}`Gluck2021`). The
+positive answer is from {cite}`LupiniPeripheral2026`.
+
+Several cases were known before. Let $T$ be a positive linear map with spectral radius $1$.
+Glück proved the inequality for all $\lambda\in\mathbb{T}$ if $T$ is power bounded, that is,
+$\sup_n\|T^n\|<\infty$, and either $E$ is a KB-space, or $E=L^*$ for a Banach lattice $L$ and
+$T$ is the adjoint of a bounded linear map on $L$; if the norm of $E$ is order continuous and
+the averages $\frac1n\sum_{j=0}^{n-1}T^j$ converge pointwise; and if every orbit
+$\{T^nx:n\geq0\}$ is relatively weakly compact (Theorems 5.1, 5.2, 5.3 and 5.5 of {cite}`Gluck2016`).
+All these statements are about eigenvectors. An element of the spectrum need not be an
+eigenvalue; that the spectrum of a positive operator with spectral radius $1$ contains with
+$\lambda\in\mathbb{T}$ all powers of $\lambda$ is the main result of a preprint of Dobrick
+(Theorem 1.2 of {cite}`Dobrick2026`).
+
+:::{prf:theorem} Glück
+:label: thm-fixed-space-lattice
+
+Let $E$ be a monotonically complete Banach lattice with the Fatou property, let $(T_i)_{i\in I}$
+be a family of positive contractions on $E$ that commute with each other, and let
+$F=\{x\in E:T_ix=x\text{ for all }i\in I\}$.
+
+1. Let $G$ be a non-empty subset of $F$ that has a supremum $g$ in $E$. Then $G$ has a
+   supremum $g'$ in the ordered vector space $F$, and $g\leq g'$ and $\|g'\|\leq\|g\|$. If
+   $g\geq0$, then $\|g'\|=\|g\|$.
+2. With the order and the norm of $E$ the space $F$ is a Banach lattice. It is monotonically
+   complete and has the Fatou property.
+3. The elements of $E_{\mathbb{C}}$ that are fixed by the complex-linear extensions of all
+   $T_i$ are the elements of $F_{\mathbb{C}}=F+iF$, and the norm of the complex Banach lattice
+   $F_{\mathbb{C}}$ is the norm of $E_{\mathbb{C}}$.
+
+See Theorem 3.1 of {cite}`Gluck2021`.
+:::
+
+:::{prf:proof}
+(1) Let $H$ be the set of the upper bounds $h$ of $G$ in $E$ such that $h\leq u$ for every upper
+bound $u\in F$ of $G$, $T_ih\geq h$ for all $i$, and $\|h\|\leq\|g\|$. For $x\in G$ we have
+$T_ig\geq T_ix=x$, so $T_ig\geq g$ and $g\in H$. If $h\in H$, then $T_ih\in H$: we have
+$T_ih\geq h$ and $\|T_ih\|\leq\|h\|$, if $u\in F$ is an upper bound of $G$ then
+$T_ih\leq T_iu=u$, and $T_jT_ih=T_iT_jh\geq T_ih$.
+
+Every non-empty chain $C\subseteq H$ has an upper bound in $H$. Indeed, let $h_0\in C$. The
+elements $h-h_0$ with $h\in C$ and $h\geq h_0$ form an increasing norm bounded net in $E_+$, so
+$C$ has a supremum $c$ in $E$. Clearly $c$ is an upper bound of $G$, $c\leq u$ for every upper
+bound $u\in F$ of $G$, and $T_ic\geq T_ih\geq h$ for $h\in C$, so $T_ic\geq c$. The net
+$(h^+\vee c^-)_{h\in C}$ is increasing with supremum $c^+\vee c^-=|c|$. Since $c^-\leq h^-$, we
+have $h^+\vee c^-\leq|h|$. By the Fatou property $\|c\|=\sup_h\|h^+\vee c^-\|\leq\|g\|$. So
+$c\in H$.
+
+By Zorn's lemma $H$ has a maximal element $g'$. Since $T_ig'\in H$ and $T_ig'\geq g'$, we have
+$T_ig'=g'$ for all $i$. So $g'\in F$, and $g'$ is the supremum of $G$ in $F$. Since $g'$ is an
+upper bound of $G$, it satisfies $g\leq g'$, and if $g\geq0$, then $\|g\|\leq\|g'\|$.
+
+(2) Let $x\in F$. By (1) the set $\{x,-x\}$ has a supremum $|x|_F$ in $F$, with $|x|_F\geq|x|$
+and $\|\,|x|_F\,\|=\|x\|$. So any two elements $x,y\in F$ have the supremum
+$\frac12(x+y+|x-y|_F)$ in $F$, and $F$ is a vector lattice. If $|x|_F\leq|y|_F$, then
+$\|x\|=\|\,|x|_F\,\|\leq\|\,|y|_F\,\|=\|y\|$. Since $F$ is closed in $E$, it is a Banach
+lattice. An increasing norm bounded net $(x_i)$ in $F_+$ has a supremum $g\geq0$ in $E$, and
+hence a supremum $g'$ in $F$ with $\|g'\|=\|g\|=\sup_i\|x_i\|$, by (1) and the Fatou property of
+$E$.
+
+(3) The first statement is clear. Let $x,y\in F$. In $E$ and in $F$ the modulus of $x+iy$ is the
+supremum of the elements $(\cos\theta)x+(\sin\theta)y$ with $0\leq\theta\leq2\pi$, which belong
+to $F$. By (1) the two suprema have the same norm.
+:::
+
+:::{prf:example}
+:label: ex-fixed-space-not-sublattice
+
+Let $E=\mathbb{R}^3$ with the maximum norm and $T(a,b,c)=(\frac12(b+c),c,b)$. This is a positive
+contraction, and $T^2(a,b,c)=(\frac12(b+c),b,c)$ has the fixed space $F=\{(a,b,c):2a=b+c\}$. The
+element $x=(0,1,-1)$ of $F$ satisfies $Tx=-x$. Its modulus in $E$ is $(0,1,1)$, which does not
+belong to $F$, and its modulus in $F$ is $(1,1,1)$. So $F$ is a Banach lattice, but not a vector
+sublattice of $E$. Compare Example 2.4 of {cite}`LupiniPeripheral2026`,
+Example 2.3(a) of {cite}`Gluck2016` and Example 5.4 of {cite}`ArvesonStormer2007`.
+:::
+
+:::{prf:lemma}
+:label: lem-bounded-functions-lattice
+
+Let $E$ be a monotonically complete Banach lattice with the Fatou property and $\Gamma$ a
+non-empty set. The space $\ell^\infty(\Gamma,E)$ of the bounded functions $b\colon\Gamma\to E$,
+with the pointwise order and the norm $\|b\|=\sup_{g\in\Gamma}\|b(g)\|$, is a Banach lattice. It
+is monotonically complete and has the Fatou property. See
+Lemma 2.2 of {cite}`LupiniPeripheral2026`.
+:::
+
+:::{prf:proof}
+The first statement is clear. Let $(b_i)$ be an increasing net of positive elements with
+$\|b_i\|\leq M$. For every $g$ the net $(b_i(g))$ has a supremum $b(g)$ in $E$, and
+$\|b(g)\|=\sup_i\|b_i(g)\|\leq M$. So $b$ is the supremum of the net in $\ell^\infty(\Gamma,E)$,
+and $\|b\|=\sup_g\sup_i\|b_i(g)\|=\sup_i\|b_i\|$.
+:::
+
+A positive linear map $T$ need not be a lattice homomorphism, and need not be invertible. Both
+defects disappear on the space of its bounded two-sided trajectories, that is, of the bounded
+sequences $(y_n)_{n\in\mathbb{Z}}$ with $y_{n+1}=Ty_n$ for all $n\in\mathbb{Z}$. We define this
+space for commuting families of maps as well, so that the same argument applies to one-parameter
+semigroups.
+
+:::{prf:definition}
+:label: def-character-eigenspace
+
+Let $G$ be an abelian group, written additively, and $S$ a subset of $G$ with $S+S\subseteq S$
+and $G=\{s-t:s,t\in S\}$. A *representation* of $S$ by positive contractions on a complex
+Banach lattice $E$ is a family $(T_s)_{s\in S}$ of positive contractions on $E$ with
+$T_{s+t}=T_sT_t$ for $s,t\in S$. For a homomorphism $\chi\colon G\to\mathbb{T}$ let
+
+$$
+ E_\chi=\{x\in E:T_sx=\chi(s)x\text{ for all }s\in S\},
+$$
+
+and for $k\in\mathbb{Z}$ let $\chi^k$ be the homomorphism $g\mapsto\chi(g)^k$. A *bounded
+trajectory* of $(T_s)$ is a bounded function $y\colon G\to E$ with $y(g+s)=T_sy(g)$ for all
+$g\in G$ and $s\in S$.
+:::
+
+For example, a positive contraction $T$ gives the representation $T_n=T^n$ of $S=\mathbb{N}$,
+with $G=\mathbb{Z}$. If $\chi(n)=\lambda^n$ with $\lambda\in\mathbb{T}$, then
+$E_\chi=\ker(\lambda-T)$.
+
+:::{prf:proposition} Lupini
+:label: prop-bounded-trajectories
+
+Let $E$ be a monotonically complete complex Banach lattice with the Fatou property, and let
+$(T_s)_{s\in S}$ be a representation as in {prf:ref}`def-character-eigenspace`. With the
+pointwise order and the supremum norm, the space $F$ of the bounded trajectories of $(T_s)$ is a
+monotonically complete complex Banach lattice with the Fatou property. For $s\in S$ the formula
+$(V_sy)(g)=y(g+s)$ defines an isometric lattice isomorphism $V_s$ of $F$ onto $F$. If
+$\chi\colon G\to\mathbb{T}$ is a homomorphism, then $y\mapsto y(0)$ is an isometric linear map
+of $\{y\in F:V_sy=\chi(s)y\text{ for all }s\in S\}$ onto $E_\chi$. See Proposition 2.3 and
+Lemma 3.1 of {cite}`LupiniPeripheral2026` for the case $S=\mathbb{N}$, $G=\mathbb{Z}$.
+:::
+
+:::{prf:proof}
+For $s\in S$ and a bounded function $b\colon G\to E$ let $(R_sb)(g)=T_sb(g-s)$. The maps $R_s$
+are positive contractions on $\ell^\infty(G,E)$, they commute because $T_sT_t=T_{s+t}=T_tT_s$,
+and their common fixed space is $F$. So the first statement follows from
+{prf:ref}`lem-bounded-functions-lattice` and {prf:ref}`thm-fixed-space-lattice`. If $y\in F$
+and $t\in G$, then $g\mapsto y(g+t)$ is a bounded trajectory, because $G$ is abelian. So $V_s$
+is a bijection of $F$ onto $F$. It preserves the norm, and $V_s$ and $V_s^{-1}$ are positive, so
+$V_s$ is a lattice isomorphism ({prf:ref}`prop-lattice-homomorphisms`).
+
+Let $y\in F$ with $V_sy=\chi(s)y$ for all $s\in S$. Then $y(g+s)=\chi(s)y(g)$ for $g\in G$ and
+$s\in S$. Every $g\in G$ is of the form $s-t$ with $s,t\in S$, and
+$\chi(t)y(g)=y(s)=\chi(s)y(0)$, so $y(g)=\chi(g)y(0)$. Hence $\|y\|=\|y(0)\|$, and
+$T_sy(0)=y(s)=\chi(s)y(0)$, so $y(0)\in E_\chi$. Conversely, let $x\in E_\chi$ and
+$y(g)=\chi(g)x$. Then $y(g+s)=\chi(g)\chi(s)x=T_sy(g)$ and $y(g+s)=\chi(s)y(g)$, so $y$ belongs
+to $F$ and to the space in question, and $y(0)=x$.
+:::
+
+The moduli in $F$ are not the pointwise moduli in general: if $T$ and $x$ are as in
+{prf:ref}`ex-fixed-space-not-sublattice`, then $((-1)^nx)_{n\in\mathbb{Z}}$ is a bounded
+trajectory of $T$, and the constant sequence with the value $|x|=(0,1,1)$ is not. Bounded
+trajectories occur in the work of Arveson on completely positive maps (Definition 3.3 and
+the proof of Theorem 3.2 of {cite}`Arveson2007`) and of Arveson and Størmer on positive unital maps
+(Theorem 2.5 and the construction after it of {cite}`ArvesonStormer2007`). For a positive contraction
+on an abstract $L^p$-space with $1\leq p<\infty$, Martínez constructs a space of sequences in
+an ultrapower on which the shift is an isometric lattice isomorphism (Definition 1.2 and
+Theorem 1.3 of {cite}`Martinez1993`). A power bounded positive linear map on a dual Banach lattice that
+has a positive preadjoint acts as a lattice isomorphism on a subspace that contains its
+eigenvectors for the eigenvalues in $\mathbb{T}$ and is a Banach lattice for an equivalent norm
+(Theorems 2.2 and 3.1 of {cite}`Bihlmaier2023`).
+
+:::{prf:lemma} Glück
+:label: lem-phase-powers
+
+Let $B$ be a complex Banach lattice, $(V_i)_{i\in I}$ a family of lattice homomorphisms
+$B\to B$, and $\lambda_i\in\mathbb{T}$ for $i\in I$. Then
+
+$$
+ \dim\bigcap_{i\in I}\ker(\lambda_i-V_i)\leq\dim\bigcap_{i\in I}\ker(\lambda_i^k-V_i)\qquad(k\in\mathbb{Z}) .
+$$
+
+See Proposition 3.1 and Lemma A.4 of {cite}`Gluck2016` for one lattice homomorphism, and
+Lemma 3.2 of {cite}`LupiniPeripheral2026`.
+:::
+
+:::{prf:proof}
+Let $\varphi\colon\mathbb{C}\to\mathbb{C}$ be the function with $\varphi(0)=0$ and
+$\varphi(\zeta)=|\zeta|(\zeta/|\zeta|)^k$ for $\zeta\neq0$. With $\mathbb{C}=\mathbb{R}^2$ its
+real part $\varphi_1$ and its imaginary part $\varphi_2$ are continuous and positively
+homogeneous. For $z=x+iy\in B$ with $x$ and $y$ in the real part of $B$ let
+$\varphi(z)=\varphi_1(x,y)+i\varphi_2(x,y)$, in the sense of
+{prf:ref}`thm-homogeneous-calculus`. By that theorem $V\varphi(z)=\varphi(Vz)$ for every
+lattice homomorphism $V$, and $\varphi(\lambda z)=\lambda^k\varphi(z)$ for
+$\lambda\in\mathbb{T}$, because $\varphi(\lambda\zeta)=\lambda^k\varphi(\zeta)$ for
+$\zeta\in\mathbb{C}$. So if $V_iz=\lambda_iz$ for all $i$, then
+$V_i\varphi(z)=\varphi(\lambda_iz)=\lambda_i^k\varphi(z)$ for all $i$.
+
+Let $z_1,\dots,z_m$ be linearly independent elements of the first space, where $m\geq1$, and let
+$Z$ be their linear span and $u=|z_1|+\dots+|z_m|$. By
+{prf:ref}`prop-complex-banach-lattice`(3) the elements $z\in B$ with $|z|\leq nu$ for
+some $n\in\mathbb{N}$ are the continuous complex functions on a compact space $K$, and
+$\varphi(z)$ is the function $t\mapsto\varphi(z(t))$, by
+{prf:ref}`thm-homogeneous-calculus`(2) for the inclusion of these elements in $B$ and for the
+evaluations at the points of $K$. An element of $Z$ that vanishes at all points of $K$ is $0$,
+so the evaluations at points of $K$ span the dual space of $Z$. Hence there are
+$t_1,\dots,t_m\in K$ such that the evaluations at these points are a basis of the dual space of
+$Z$, and there is a basis $w_1,\dots,w_m$ of $Z$ with $w_j(t_j)=1$ and $w_j(t_i)=0$ for
+$i\neq j$. Since $\varphi(1)=1$ and $\varphi(0)=0$, the elements
+$\varphi(w_1),\dots,\varphi(w_m)$ have the same values at these points. So they are linearly
+independent, and they belong to the second space.
+:::
+
+Lemma C-III.3.11 in {cite}`ArendtEtAl1986` is a similar statement, with the moduli in place of
+the elements $\varphi(z)$.
+
+:::{prf:theorem} Lupini
+:label: thm-peripheral-dimension
+
+Let $E$ be a monotonically complete complex Banach lattice with the Fatou property, let
+$(T_s)_{s\in S}$ be a representation of $S$ by positive contractions on $E$ as in
+{prf:ref}`def-character-eigenspace`, and let $\chi\colon G\to\mathbb{T}$ be a
+homomorphism. Then $\dim E_\chi\leq\dim E_{\chi^k}$ for every $k\in\mathbb{Z}$. See
+Theorem 1.1 of {cite}`LupiniPeripheral2026` for the case $S=\mathbb{N}$, $G=\mathbb{Z}$, and
+Theorem 4.1 of {cite}`LupiniPeripheral2026` for strongly continuous representations of
+$S=[0,\infty)$.
+:::
+
+:::{prf:proof}
+Let $F$ and $V_s$ be as in {prf:ref}`prop-bounded-trajectories`. By this proposition the
+space $E_\chi$ is isomorphic to $\bigcap_{s\in S}\ker(\chi(s)-V_s)$, and the space $E_{\chi^k}$
+is isomorphic to $\bigcap_{s\in S}\ker(\chi(s)^k-V_s)$. Apply {prf:ref}`lem-phase-powers` to
+the family $(V_s)_{s\in S}$ in $F$.
+:::
+
+For $k=0$ the space $E_{\chi^k}$ is the common fixed space of the maps $T_s$.
+
+:::{prf:definition} One-parameter semigroups
+:label: def-c0-semigroup
+
+Let $X$ be a Banach space. A *$C_0$-semigroup* on $X$, also called a strongly continuous
+one-parameter semigroup, is a family $(T_s)_{s\geq0}$ of bounded linear maps $X\to X$ such that
+$T_0=\mathrm{id}$, $T_{s+t}=T_sT_t$ for $s,t\geq0$, and $s\mapsto T_sx$ is continuous for every
+$x\in X$. Let $D(A)$ be the space of the $x\in X$ for which the limit
+$Ax=\lim_{s\to0}\frac1s(T_sx-x)$ exists. The linear map $A\colon D(A)\to X$ is the
+*generator* of the semigroup (Definitions A-I.1.1 and A-I.1.5 of {cite}`ArendtEtAl1986`).
+:::
+
+:::{prf:corollary} Lupini
+:label: cor-peripheral-eigenvalues
+
+Let $E$ be a monotonically complete complex Banach lattice with the Fatou property, and
+$k\in\mathbb{Z}$.
+
+1. Let $T$ be a positive contraction on $E$. If $\lambda\in\mathbb{T}$, then
+   $\dim\ker(\lambda-T)\leq\dim\ker(\lambda^k-T)$. In particular, if $T$ has an eigenvalue in
+   $\mathbb{T}$, then $1$ is an eigenvalue of $T$.
+2. Let $A$ be the generator of a $C_0$-semigroup of positive contractions on $E$. If
+   $\beta\in\mathbb{R}$, then $\dim\ker(i\beta-A)\leq\dim\ker(ik\beta-A)$.
+
+See Theorem 1.1, Corollary 3.5 and Theorem 4.1 of {cite}`LupiniPeripheral2026`.
+:::
+
+:::{prf:proof}
+(1) Apply {prf:ref}`thm-peripheral-dimension` to $S=\mathbb{N}$, $G=\mathbb{Z}$, $T_n=T^n$
+and $\chi(n)=\lambda^n$. The second statement is the case $k=0$.
+
+(2) Let $(T_s)_{s\geq0}$ be the semigroup. Apply {prf:ref}`thm-peripheral-dimension` to
+$S=[0,\infty)$, $G=\mathbb{R}$ and $\chi(s)=e^{i\beta s}$. We have to show that
+$E_\chi=\ker(i\beta-A)$; the same is then true for $k\beta$ in place of $\beta$. If
+$T_sx=e^{i\beta s}x$ for all $s\geq0$, then $x\in D(A)$ and $Ax=i\beta x$. Conversely, let
+$Ax=i\beta x$. The contractions $U_s=e^{-i\beta s}T_s$ satisfy $U_{s+t}=U_sU_t$ and
+
+$$
+ \lim_{s\to0}\frac1s(U_sx-x)=Ax-i\beta x=0 .
+$$
+
+For $s>0$ and $n\in\mathbb{N}$ we have $U_sx-x=\sum_{j=0}^{n-1}U_{js/n}(U_{s/n}x-x)$, so
+$\|U_sx-x\|\leq n\|U_{s/n}x-x\|$. For $n\to\infty$ this tends to $0$, so $U_sx=x$, that is,
+$T_sx=e^{i\beta s}x$.
+:::
+
+For semigroups it was known that with $i\beta$ all numbers $ik\beta$ are eigenvalues of $A$
+(Corollary 3.5 of {cite}`Gluck2021`), and Glück suggested after this result that the dimensions can
+be compared as well. For bounded semigroups of positive maps on KB-spaces see
+Corollary C-III.4.3 of {cite}`ArendtEtAl1986`.
+
+:::{prf:corollary} Lupini
+:label: cor-order-continuous-power-bounded
+
+Let $E$ be a monotonically complete complex Banach lattice with the Fatou property, and let $T$
+be a positive linear map on $E$ that is order continuous and satisfies $\sup_n\|T^n\|<\infty$.
+Then $\dim\ker(\lambda-T)\leq\dim\ker(\lambda^k-T)$ for $\lambda\in\mathbb{T}$ and
+$k\in\mathbb{Z}$. See Corollary 3.4 of {cite}`LupiniPeripheral2026`.
+:::
+
+:::{prf:proof}
+For $x$ in the real part of $E$ let $\|x\|'=\sup_{n\geq0}\|T^n|x|\,\|$. This is a lattice norm,
+and it is equivalent to the norm of $E$, since $\|x\|\leq\|x\|'\leq\sup_n\|T^n\|\,\|x\|$. Since
+$T^n|Tx|\leq T^{n+1}|x|$, we have $\|Tx\|'\leq\|x\|'$. So $T$ is a contraction for the new norm.
+The same nets are bounded for both norms, so $E$ is monotonically complete for the new norm. If
+$0\leq x_i\uparrow x$, then $T^nx_i\uparrow T^nx$ for every $n$, because $T$ is order
+continuous, so
+
+$$
+ \|x\|'=\sup_n\sup_i\|T^nx_i\|=\sup_i\sup_n\|T^nx_i\|=\sup_i\|x_i\|'
+$$
+
+by the Fatou property of $E$. Apply {prf:ref}`cor-peripheral-eigenvalues`(1) to the new
+norm.
+:::
+
+On a KB-space every positive linear map $T$ is order continuous: if $x_i\downarrow0$, then
+$\|x_i\|\to0$ by {prf:ref}`prop-monotonically-complete`(3), so $\|Tx_i\|\to0$ and
+$Tx_i\downarrow0$. The adjoint $T$ of a positive linear map $R$ on a Banach lattice $L$ is order
+continuous as well: if $f_i\downarrow0$ in $L^*$, then $(Tf_i)(x)=f_i(Rx)\to0$ for $x\in L_+$.
+So {prf:ref}`cor-order-continuous-power-bounded` contains the two results on power bounded
+maps mentioned at the beginning of this section.
+
+:::{prf:example}
+:label: ex-peripheral-eigenvalues-fail
+
+In both examples $-1$ is an eigenvalue of $T$ and $1=(-1)^2$ is not. All functions are
+complex-valued.
+
+(1) *In {prf:ref}`cor-peripheral-eigenvalues` monotone completeness cannot be
+omitted.* Let $E$ be the space $c_0$ on the index set $\{-2,-1,0,1,2,\dots\}$, which has an
+order continuous norm, hence the Fatou property. The positive contraction $T$ with
+
+$$
+\begin{aligned}
+ (Tf)(-2)&=f(-1), & (Tf)(-1)&=f(-2),\\
+ (Tf)(0)&=\tfrac12(f(-2)+f(-1)), & (Tf)(n)&=f(n-1)\quad(n\geq1)
+\end{aligned}
+$$
+
+maps $E$ into $E$. If $f(-2)=1$, $f(-1)=-1$ and $f(n)=0$ for $n\geq0$, then $Tf=-f$. If $Tf=f$,
+then all values of $f$ are equal, so $f=0$. Compare Example 4.1 of {cite}`Gluck2021`. There is also
+an example of a positive contraction on a space $C(K)$ that has the eigenvalue $i$ and not the
+eigenvalue $-1$ (Example 6.2 of {cite}`Gluck2016`).
+
+(2) *Contractions cannot be replaced by power bounded maps* (Example 4.3 of {cite}`Gluck2021`).
+Let $\mathbb{N}_0=\{0,1,2,\dots\}$, and let $E$ be the space of the bounded functions on the
+disjoint union of $\{-2,-1\}$ and $\mathbb{N}_0\times\mathbb{N}_0$, which is monotonically
+complete and has the Fatou property ({prf:ref}`lem-bounded-functions-lattice`). Let
+$\mathcal{U}$ be a free ultrafilter on $\mathbb{N}_0$, and
+
+$$
+\begin{aligned}
+ (Tf)(-2)&=f(-1), & (Tf)(k,0)&=2\lim_{m\to\mathcal{U}}f(k-1,m)\quad(k\geq1),\\
+ (Tf)(-1)&=f(-2), & (Tf)(k,j)&=f(k,j-1)\quad(j\geq1),\\
+ (Tf)(0,0)&=\tfrac12(f(-2)+f(-1)).
+\end{aligned}
+$$
+
+Let $n\geq1$. If $m\geq n$, then $(T^nf)(k,m)=f(k,m-n)$. If $j<n$ and $k\geq1$, then
+
+$$
+\begin{aligned}
+ (T^nf)(k,j)&=(T^{n-j}f)(k,0)=2\lim_{m\to\mathcal{U}}(T^{n-j-1}f)(k-1,m)\\
+ &=2\lim_{m\to\mathcal{U}}f(k-1,m-n+j+1) .
+\end{aligned}
+$$
+
+The values of $T^nf$ at the remaining points are at most $\|f\|$ in modulus. So $\|T^n\|\leq2$
+for all $n$. As in (1), $-1$ is an eigenvalue of $T$. If $Tf=f$ and $a=f(-2)$, then $f(-1)=a$,
+and $f(k,j)=2^ka$ for all $k$ and $j$ by induction on $k$. Since $f$ is bounded, $a=0$ and
+$f=0$. By {prf:ref}`cor-order-continuous-power-bounded` the map $T$ is not order
+continuous.
 :::

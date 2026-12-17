@@ -50,8 +50,8 @@ Amir–Lindenstrauss theorem](#sec-wcg-wld),
 with the complexity of isomorphism and of linear isometry,
 [ordered Banach spaces, normal cones, the sequential Dini property and Lipschitz
 decompositions](#sec-ordered-banach-spaces),
-[Banach lattices, Kakutani's representation theorem, order continuous norms and
-$p$-convexity](#sec-banach-lattices), and
+[Banach lattices, Kakutani's representation theorem, order continuous norms,
+$p$-convexity and eigenvectors of positive contractions](#sec-banach-lattices), and
 [free Banach lattices, their norms for classes defined by homogeneous
 inequalities, and nonisomorphic spaces with isomorphic free
 lattices](#sec-free-banach-lattices).
