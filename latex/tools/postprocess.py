@@ -303,7 +303,7 @@ def describe(el):
     classes = el.get("class") or []
     if el.name == "li":
         return "Item", NUMBERS.get(el["id"], ""), ""
-    if "displaymath" in classes or "eq-anchor" in classes:
+    if {"displaymath", "equation", "eq-anchor"} & set(classes):  # plasTeX: \[...\], equation
         return "Equation", NUMBERS.get(el["id"], ""), ""
     if el.name == "figure" or "table" in classes:
         ref = el.find("span", class_="caption_ref")
