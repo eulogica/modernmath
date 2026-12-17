@@ -5607,3 +5607,16 @@ H5SD cor:nonisomorphic-distance-three
 H5SE lem:reflexive-in-ell-one-sum
 H5SF lem:free-lattice-direct-sum
 H5SG thm:nonisomorphic-generators
+H5SH sec:positive-contractions
+H5SI def:positive-contraction
+H5SJ thm:fixed-space-lattice
+H5SK ex:fixed-space-not-sublattice
+H5SL lem:bounded-functions-lattice
+H5SM def:character-eigenspace
+H5SN prop:bounded-trajectories
+H5SO lem:phase-powers
+H5SP thm:peripheral-dimension
+H5SQ def:c0-semigroup
+H5SR cor:peripheral-eigenvalues
+H5SS cor:order-continuous-power-bounded
+H5ST ex:peripheral-eigenvalues-fail
