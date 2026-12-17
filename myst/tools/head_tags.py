@@ -20,6 +20,9 @@ gives every MyST page:
   has no title for that page alone and puts back the name of the site;
 * <link rel="canonical">, and <link rel="apple-touch-icon"> to /apple-touch-icon.png,
   copied here from images/modernmath/apple-touch-icon.png;
+* for an entry, the introduction of an area and the guide, the date when its text last
+  changed (article:modified_time, from latex/tools/dates.py) and a link to its Markdown
+  copy (rel="alternate"), which latex/tools/copies.py writes later;
 * BreadcrumbList structured data for entries, using their displayed MSC2020 path;
 * a small script that opens links to other pages of modernmath.com in the same tab.
   mystmd opens every full address in a new tab, and so the top menu, the cards of the
@@ -57,6 +60,7 @@ MYST = Path(__file__).resolve().parents[1]
 REPO = MYST.parent
 sys.path.insert(0, str(REPO / "latex" / "tools"))
 sys.path.insert(0, str(REPO / "msc" / "tools"))
+import dates  # noqa: E402  (latex/tools/dates.py)
 import layout  # noqa: E402  (latex/tools/layout.py)
 from pages import Tree, breadcrumb_json  # noqa: E402  (msc/tools/pages.py)
 from site_map import SYMBOLS, WRAPPERS, untex  # noqa: E402  (latex/tools/site_map.py)
@@ -131,6 +135,17 @@ def page_of(source):
     if parts and parts[-1] == "index":
         parts = parts[:-1]
     return Path(*parts, "index.html")
+
+
+def copied():
+    """The MyST pages with a Markdown copy, by their built page: the address of the copy
+    and the date when the text last changed, if it is known."""
+    changed = dates.modified()
+    sources = {layout.myst_rel(stem): layout.markdown_rel(stem) for stem in layout.stems()
+               if stem != layout.FRONT}
+    sources["myst/guide.md"] = "guide.md"
+    return {page_of(Path(source).relative_to("myst")): (f"{ORIGIN}/{copy}", changed.get(source))
+            for source, copy in sources.items()}
 
 
 def descriptions():
@@ -283,6 +298,7 @@ def main():
     shutil.copy(REPO / "images" / "modernmath" / "apple-touch-icon.png",
                 site / "apple-touch-icon.png")
     described = descriptions()
+    copies = copied()
     cards = area_cards(site)
     tree = Tree()
     entry_stems = {entry["url"].rstrip("/") + "/": stem for stem, entry in tree.entries.items()}
@@ -334,6 +350,11 @@ def main():
                  f'<link rel="canonical" href="{url}"/>',
                  '<link rel="apple-touch-icon" href="/apple-touch-icon.png"/>',
                  SAME_TAB]
+        if relative in copies:
+            copy, changed = copies[relative]
+            tags.append(f'<link rel="alternate" type="text/markdown" href="{copy}"/>')
+            if changed:
+                tags.append(meta("property", "article:modified_time", changed))
         if relative == Path("index.html"):
             tags.append(KEEP_TITLE)
         if path in entry_stems:

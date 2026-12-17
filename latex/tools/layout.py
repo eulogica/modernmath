@@ -145,6 +145,16 @@ def myst_slug(stem):
     return f"{unnumbered(part)}/{unnumbered(name)}/"
 
 
+def myst_id(label):
+    """The anchor of a label on the MyST site: mystmd writes ids in lower case."""
+    return label.replace(":", "-", 1).lower()
+
+
+def markdown_rel(stem):
+    """The Markdown copy of an entry, relative to the front page of the site (copies.py)."""
+    return f"{myst_slug(stem).rstrip('/')}.md"
+
+
 def myst_pages(latex_dir=LATEX):
     """Every MyST page, in document order."""
     return [ROOT / myst_rel(stem) for stem in stems(latex_dir)]

@@ -3173,8 +3173,7 @@ splitting or discreteness is assumed. The square-zero argument belongs
 to the cited proof. We use this sequence to obtain the following
 amenability consequence.
 
-:::{prf:corollary} Ordinary $K$-theory amenability
-criterion {(Corollary 5.4 of {cite}`LupiniStable2026`)}
+:::{prf:corollary} Ordinary $K$-theory amenability criterion (Corollary 5.4 of {cite}`LupiniStable2026`)
 :label: cor-st-amenability-k-groups
 
 For every stable UCT Kirchberg algebra $A$,

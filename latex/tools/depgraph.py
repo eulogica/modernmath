@@ -96,7 +96,7 @@ def area_data(src, flags, tags, part, commit):
                         num=allst[u]["num"], title=site_map.untex(allst[u]["title"]),
                         what=site_map.KIND_NAME.get(allst[u]["kind"], allst[u]["kind"]),
                         href="../../" + layout.myst_slug(allst[u]["file"])
-                             + "#" + u.replace(":", "-", 1)))
+                             + "#" + layout.myst_id(u)))
     kept = site_map.reduce_edges({(u, v) for u, v, _ in raw})
     kind_of = {}
     for u, v, k in raw:   # a link declared in a statement wins over the same in its proof
@@ -127,7 +127,7 @@ def area_data(src, flags, tags, part, commit):
                     title=site_map.untex(s["title"]), entry=s["section"],
                     flag=flags.get(s["label"]), main=s["label"] in mains,
                     tag=tags.get(s["label"], ""),
-                    href="../../" + layout.myst_slug(s["file"]) + "#" + s["label"].replace(":", "-", 1),
+                    href="../../" + layout.myst_slug(s["file"]) + "#" + layout.myst_id(s["label"]),
                     src=blob + layout.tex_rel(s["file"]) + f"#L{lines.get(s['label'], 1)}",
                     ext=external.get(s["label"], []))
                for s in st],
