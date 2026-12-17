@@ -1548,27 +1548,28 @@ space with the scalar multiplication $(\lambda,x)\mapsto\overline{\lambda}x$, ha
 isomorphic free complex Banach lattices, and some complex Banach spaces are not isomorphic to
 their conjugates (Proposition 4.1 and Corollary 4.2 of {cite}`HeviaTradacete2023`). They stated the
 question for real spaces (Section 1 and Remark 4.3 of {cite}`HeviaTradacete2023`); see also the
-question after Theorem 4.4 in {cite}`GarciaSanchezHeviaTradacete2024`. For $p=\infty$ the answer
-is also negative: the lattices $\mathrm{FBL}^{(\infty)}[c_0]$ and
+question after Theorem 4.4 in {cite}`GarciaSanchezHeviaTradacete2024`. The same question can be
+asked for the lattices $\mathrm{FBL}^{(p)}[E]$ with $1\leq p\leq\infty$. For $p=\infty$ the
+answer is also negative: the lattices $\mathrm{FBL}^{(\infty)}[c_0]$ and
 $\mathrm{FBL}^{(\infty)}[\ell^1]$ are isometrically lattice isomorphic (Theorem 10.24 and
-Remark 10.25 of {cite}`OikhbergEtAl2026`). For the lattices $\mathrm{FBL}^{(p)}[E]$ with $1\leq p<\infty$
-the question is raised in Remark 10.25 of {cite}`OikhbergEtAl2026` and
-Remark 6.12 of {cite}`LaustsenTradacete2026`. If $\mathrm{FBL}^{(p)}[E]$ and
-$\mathrm{FBL}^{(p)}[F]$ are lattice isomorphic and $p\leq r<\infty$, then
-$\mathrm{FBL}^{(r)}[E]$ and $\mathrm{FBL}^{(r)}[F]$ are also lattice isomorphic
+Remark 10.25 of {cite}`OikhbergEtAl2026`). For $1\leq p<\infty$ the question is raised in
+Remark 10.25 of {cite}`OikhbergEtAl2026` and Remark 6.12 of {cite}`LaustsenTradacete2026`. If
+$\mathrm{FBL}^{(p)}[E]$ and $\mathrm{FBL}^{(p)}[F]$ are lattice isomorphic and $p\leq r<\infty$,
+then $\mathrm{FBL}^{(r)}[E]$ and $\mathrm{FBL}^{(r)}[F]$ are also lattice isomorphic
 (Corollary 6.8 of {cite}`LaustsenTradacete2026`). In the positive direction, if the dual spaces $E^*$
 and $F^*$ are smooth, that is, if for every nonzero point $x$ there is exactly one functional
 $f$ with $\|f\|=1$ and $f(x)=\|x\|$, and $\mathrm{FBL}^{(p)}[E]$ and $\mathrm{FBL}^{(p)}[F]$ are
 isometrically lattice isomorphic for some $p$ with $1\leq p<\infty$, then $E$ and $F$ are
 isometrically isomorphic (Theorem 10.18 of {cite}`OikhbergEtAl2026`).
 
-This section contains a negative answer for real spaces and all $p$ together, from
-{cite}`LupiniNonisomorphicSpaces2026`. There are two nonisomorphic separable Banach spaces whose
-free lattices have distance $1$ in the sense of the next definition
-({prf:ref}`thm-nonisomorphic-generators`). The construction starts from a Banach space $X$
-and its free lattice $Z=\mathrm{FBL}[X]$. The free lattices over $Z$ and over the direct sum of
-$X$ and $Z/X$ are always lattice isomorphic ({prf:ref}`thm-free-lattice-splitting`). For
-suitable $X$ the two Banach spaces are not isomorphic.
+This section contains a negative answer for real spaces, from
+{cite}`LupiniNonisomorphicSpaces2026`, in which the two spaces do not depend on $p$. There are
+two nonisomorphic separable Banach spaces whose free lattices have distance $1$ in the sense of
+the next definition ({prf:ref}`thm-nonisomorphic-generators`). The construction starts from a
+Banach space $X$ and its free lattice $Z=\mathrm{FBL}[X]$. The free lattices over $Z$ and over
+the direct sum of $X$ and $Z/X$ are always lattice isomorphic
+({prf:ref}`thm-free-lattice-splitting`). For suitable $X$ the two Banach spaces are not
+isomorphic.
 
 :::{prf:definition}
 :label: def-lattice-distance
@@ -1592,9 +1593,12 @@ Section 2 of {cite}`LupiniNonisomorphicSpaces2026`.
 :::
 
 :::{prf:proof}
-For $\|v\|\leq1$ a contractive $\widehat{v}$ exists by the definition of the free lattice. In
-general apply this to a multiple $\lambda v$ with $\lambda>0$; this gives
-$\|\widehat{v}\|\leq\|v\|$. Uniqueness follows in the same way. Since $j$ is isometric
+If $v=0$, take $\widehat{v}=0$. Let $v\neq0$ and $\lambda=1/\|v\|$. By the definition of the
+free lattice there is a contractive lattice homomorphism $w$ with $wj=\lambda v$. Then
+$\widehat{v}=\lambda^{-1}w$ is a lattice homomorphism with $\widehat{v}j=v$ and
+$\|\widehat{v}\|\leq\|v\|$. If $w_1$ and $w_2$ are bounded lattice homomorphisms with
+$w_1j=w_2j=v$, choose $\lambda>0$ such that $\lambda w_1$ and $\lambda w_2$ are contractive.
+They extend the same contraction $\lambda v$, so they are equal. Since $j$ is isometric
 ({prf:ref}`prop-free-canonical-map`(2)),
 $\|vx\|=\|\widehat{v}jx\|\leq\|\widehat{v}\|\,\|x\|$ for $x\in E$, so
 $\|v\|\leq\|\widehat{v}\|$.
@@ -1674,13 +1678,13 @@ $\omega(az)=|u(x)|=1$ and $\omega(Tez)=1+(m+2)w(qz)=m+3$. On the other hand
 $\|ez\|=\|z\|+m\|qz\|=m+1$.
 :::
 
-For $m=0$ and $\mathcal{D}=\mathcal{D}_1$ the homomorphism $b$ of this proof, from
-$\mathrm{FBL}[X]$ into $\mathrm{FBL}[\mathrm{FBL}[X]]$, occurs in the proof of
-Proposition 2.3 of {cite}`AvilesEtAl2022`. If $X$ is isomorphic to a complemented subspace of a
-Banach lattice, then $i(X)$ is complemented in $\mathrm{FBL}[X]$
-(Proposition 3.1 of {cite}`HeviaTradacete2025`). In this case $\mathrm{FBL}[X]$ and $X\oplus_1Y$ are
-isomorphic Banach spaces ({prf:ref}`prop-complemented-projections`). So we need a Banach
-space that is not isomorphic to a complemented subspace of a Banach lattice.
+For $m=0$ and $\mathcal{D}=\mathcal{D}_1$ the homomorphism $b$ in the proof of
+{prf:ref}`thm-free-lattice-splitting`, from $\mathrm{FBL}[X]$ into
+$\mathrm{FBL}[\mathrm{FBL}[X]]$, occurs in the proof of Proposition 2.3 of {cite}`AvilesEtAl2022`.
+If $X$ is isomorphic to a complemented subspace of a Banach lattice, then $i(X)$ is complemented
+in $\mathrm{FBL}[X]$ (Proposition 3.1 of {cite}`HeviaTradacete2025`). In this case $\mathrm{FBL}[X]$
+and $X\oplus_1Y$ are isomorphic Banach spaces ({prf:ref}`prop-complemented-projections`).
+So we need a Banach space that is not isomorphic to a complemented subspace of a Banach lattice.
 
 :::{prf:definition}
 :label: def-local-unconditional-constant
@@ -1926,6 +1930,6 @@ lattice isomorphism $V$ between nonzero Banach lattices.
 :::
 
 The lattice isomorphisms of $\mathrm{FBL}_{\mathcal{D}}[A]$ onto $\mathrm{FBL}_{\mathcal{D}}[B]$
-that this proof gives satisfy $\|V\|\,\|V^{-1}\|=1+\frac2{m+1}>1$. For $1\leq p<\infty$ the
-preprint leaves open whether $\mathrm{FBL}^{(p)}[A]$ and $\mathrm{FBL}^{(p)}[B]$ are
-isometrically lattice isomorphic.
+that the proof of {prf:ref}`thm-nonisomorphic-generators` gives satisfy
+$\|V\|\,\|V^{-1}\|=1+\frac2{m+1}>1$. For $1\leq p<\infty$ the preprint leaves open whether
+$\mathrm{FBL}^{(p)}[A]$ and $\mathrm{FBL}^{(p)}[B]$ are isometrically lattice isomorphic.
