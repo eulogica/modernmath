@@ -5365,7 +5365,7 @@ where the coordinates are $(\ell_{\mathrm{Aut}}(A|D),\ell_{\mathrm{Aut}}(A))$.
 :::{prf:proof}
 The following table gives the examples. Here $D_2$ is the diagonal masa of $M_2$, and a tilde denotes minimal unitisation.
 
-:::{list-table}
+```{list-table}
 :header-rows: 1
 
 * - Lengths
@@ -5380,7 +5380,7 @@ The following table gives the examples. Here $D_2$ is the diagonal masa of $M_2$
   - $(A_0,D_0)$
 * - $(1,1)$
   - $(\widetilde{c_0(\mathbb{N},M_2)}, \widetilde{c_0(\mathbb{N},D_2)})$
-:::
+```
 
 The finite-dimensional row is immediate. The two reflection rows are
 {prf:ref}`prop-dlc-reflection-lengths` and {prf:ref}`prop-dlc-countable-reflection-lengths`. The CAR algebra is simple, unital

@@ -373,7 +373,7 @@ def map_data(src, version):
 
     def href(e, label=None):
         if version == "myst":
-            return myst_slug(e["file"]) + (f"#{label.replace(':', '-', 1)}" if label else "")
+            return myst_slug(e["file"]) + (f"#{layout.myst_id(label)}" if label else "")
         page = e["label"].replace(":", "-") + ".html"
         return page + (f"#{label}" if label else "")
 

@@ -138,7 +138,7 @@ def write(out_file, items, uses_stmt, uses_proof, cites, bib_links, pages, locs,
         mlabel = label.replace(":", "-", 1)
         links = []
         if mlabel in slugs:
-            links.append(["In the encyclopaedia", f"../{slugs[mlabel]}#{mlabel}"])
+            links.append(["In the encyclopaedia", f"../{slugs[mlabel]}#{mlabel.lower()}"])
         links.append(["LaTeX version", f"../latex/{it['page']}#{label}"])
         links.append([f"Tag {it['tag']}", f"../latex/tag/{it['tag']}.html"])
         lean = formal_of(label) if formal_of else None

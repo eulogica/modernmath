@@ -10,6 +10,8 @@ name: Build and deploy ModernMath
 #                      Obsidian vaults of tools/obsidian/make_vaults.py to download
 #   /atlas/            every statement on one map, by how much of what it rests on
 #                      remains to be formalised (latex/tools/atlas.py), and its data
+#   /<area>/<entry>.md each entry as Markdown, and /data/statements.json, the data of all
+#                      statements (latex/tools/copies.py)
 #   /<part>/latex/...  pages forwarding the addresses of the former wikis
 # The Sphinx build of the MyST files is still run as a check but not published.
 
@@ -39,6 +41,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # The whole history: the dates of the entries come from it (latex/tools/dates.py).
+          fetch-depth: 0
 
       - name: Install TeX Live and Graphviz
         run: |
@@ -147,6 +152,9 @@ jobs:
 
       - name: Write the search of ModernMath at /search/
         run: python3 latex/tools/search.py _site
+
+      - name: Write the Markdown copies of the entries and the data of the statements
+        run: python3 latex/tools/copies.py _site
 
       - name: Test the search (its index and text come from one build; ranking as before)
         run: |
