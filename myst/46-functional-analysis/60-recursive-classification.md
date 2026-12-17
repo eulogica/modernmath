@@ -491,8 +491,7 @@ each isolated point has its own weight. Hence its marked and unmarked
 classification sets coincide.
 :::
 
-:::{prf:remark} Automatic hypotheses and comparison with the Moore
-stratification
+:::{prf:remark} Automatic hypotheses and comparison with the Moore stratification
 :label: rem-rcl-automatic-hypotheses
 
 Let $A$ be a separable preliminary C*-algebra and give
@@ -1910,8 +1909,7 @@ They preserve the canonical filtration. If $w\equiv n$, the
 filtration has one layer, no nontrivial attaching map remains,
 and the theorem is exactly Fell's matrix bundle classification.
 
-:::{prf:remark} The geometric boundary model is an additional
-specialisation
+:::{prf:remark} The geometric boundary model is an additional specialisation
 :label: rem-rcl-boundary-specialization
 
 Although {prf:ref}`rem-rcl-automatic-hypotheses` makes the recursive Busby

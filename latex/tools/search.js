@@ -384,7 +384,7 @@
       const [label, , , , tag, entry] = d.statements[r.i];
       const e = d.entries[entry] || [];
       const ar = d.areas[e[3]];
-      out.push(["read", "Read", u(`${e[6] || ""}#${label.replace(":", "-")}`)]);
+      out.push(["read", "Read", u(`${e[6] || ""}#${label.replace(":", "-").toLowerCase()}`)]);
       if (tag) out.push(["latex", `Tag ${tag}`, u(`latex/tag/${tag}.html`)]);
       out.push(["tree", "Proof tree", u(`proof-tree/#tree=${encodeURIComponent(label)}`)]);
       if (ar && !e[8]) {

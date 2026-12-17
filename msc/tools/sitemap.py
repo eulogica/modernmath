@@ -1,4 +1,5 @@
-"""Add public topic hubs to the MyST sitemap after both versions are built."""
+"""Add public topic hubs to the MyST sitemap after both versions are built, and the date when
+the text of each entry last changed (latex/tools/dates.py)."""
 
 import argparse
 import re
@@ -8,6 +9,9 @@ from urllib.parse import urlsplit
 from xml.etree import ElementTree as ET
 
 from pages import SITE_URL, SUBJECT_HUBS, Tree, msc, url
+
+import dates  # latex/tools/dates.py: pages.py has put its folder on the path
+import layout
 
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 CANONICAL = re.compile(r'<link rel="canonical" href="([^"]+)"')
@@ -27,7 +31,16 @@ def hub_paths(tree):
             yield url(code)
 
 
-def update(site, paths):
+def changes():
+    """The date when the text of each entry, introduction and the guide last changed, by path."""
+    changed = dates.modified()
+    pages = {f"/{layout.myst_slug(stem)}": layout.myst_rel(stem) for stem in layout.stems()
+             if stem != layout.FRONT}
+    pages["/guide/"] = "myst/guide.md"
+    return {path: changed[source] for path, source in pages.items() if source in changed}
+
+
+def update(site, paths, changed=None):
     sitemap = site / "sitemap.xml"
     xml = ET.parse(sitemap)
     root = xml.getroot()
@@ -56,13 +69,19 @@ def update(site, paths):
             raise ValueError(f"Sitemap destination has a different canonical URL: {location}")
         if ROBOTS.search(head):
             raise ValueError(f"Sitemap destination is marked noindex: {location}")
+    for item in root.iter(f"{{{NS}}}url"):
+        day = (changed or {}).get(item.find(f"{{{NS}}}loc").text.removeprefix(SITE_URL))
+        if day:
+            found = item.find(f"{{{NS}}}lastmod")
+            (ET.SubElement(item, f"{{{NS}}}lastmod") if found is None else found).text = day
     ET.register_namespace("", NS)
     ET.indent(xml, space="  ")
     xml.write(sitemap, encoding="utf-8", xml_declaration=True)
-    print(f"Wrote {len(urls)} canonical URLs to {sitemap}")
+    dated = sum(1 for _ in root.iter(f"{{{NS}}}lastmod"))
+    print(f"Wrote {len(urls)} canonical URLs to {sitemap}, {dated} with the date of their last change")
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("site", type=Path)
-    update(parser.parse_args().site, hub_paths(Tree()))
+    update(parser.parse_args().site, hub_paths(Tree()), changes())

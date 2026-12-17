@@ -1,11 +1,12 @@
 ---
-description: How to read ModernMath (its two versions, permanent tags, the flags of the results, dependency graphs, proof trees and the atlas) and what each of its areas treats.
+description: How to read ModernMath (its two versions, permanent tags, the flags of the results, dependency graphs, proof trees and the atlas), how its entries are written and reviewed, its copies for programs, and what each of its areas treats.
 ---
 
 (sec-guide)=
 # Guide to ModernMath
 
-This guide explains how to read ModernMath and what each of its areas treats. The
+This guide explains how to read ModernMath, how its entries are written and reviewed,
+where programs find copies of them, and what each of its areas treats. The
 [front page](index.md) shows the same areas on a map, with their entries by
 sub-area.
 
@@ -43,12 +44,58 @@ encyclopaedia, with the
 [atlas](https://modernmath.com/atlas/), which draws every statement on one map, with
 what is formalised at the centre.
 
+(sec-how-written)=
+## How the entries are written and reviewed
+
+The editor of ModernMath is LogicArtificialis. The seed entries were drafted with
+AI assistance from the cited literature and still await expert review. Each entry
+names the works that its statements and proofs come from, as a rule with the number of
+the theorem or the section, so that they can be compared with their sources; where the
+two differ, trust the source. The flag of a result says what evidence there is for the
+result itself, not that its wording here has been reviewed.
+
+The foot of each page gives the date when its text last changed, with links to its
+source file and its history. Corrections are welcome:
+[how to contribute](https://github.com/eulogica/modernmath/blob/main/CONTRIBUTING.md)
+explains how to propose one.
+
+(sec-copies-for-programs)=
+## Copies for programs
+
+Everything here can also be read by programs, such as search engines and AI assistants,
+without going through the web pages.
+
+* **Each entry as Markdown.** Replace the last `/` of the address of an entry by `.md`:
+  <https://modernmath.com/functional-analysis/duality.md> is the entry at
+  <https://modernmath.com/functional-analysis/duality/>. The maths is in TeX between
+  dollar signs, each statement opens with its number, name, tag and flag, and the works
+  cited are at the end. The introduction of an area
+  (<https://modernmath.com/functional-analysis.md>) lists the copies of its entries, and
+  this guide is at <https://modernmath.com/guide.md>. These addresses are as permanent as
+  those of the pages.
+* **All statements as data.** <https://modernmath.com/data/statements.json> is one JSON
+  object. `format` is the number of its form, now 1, which changes when a field is
+  renamed or removed, `commit` is the version of the sources, and `entries` and
+  `statements` are lists.
+
+  An entry has its `id`, which is the path of its source file without the extension,
+  `number`, `title`, `area` (such as `46-XX`), `url`, `markdown`, the address of its
+  copy, and `modified`, the date when its text last changed.
+
+  A statement has its `label`, `tag`, `kind` (such as `theorem`), `number`, `name`,
+  `entry` (the `id` of its entry), `url`, `tag_url`, `flag` (`certified`, `published`
+  or `preprint`), `main` (whether it is a theorem that no other result uses), `uses` and
+  `proof_uses` (the labels of what its statement and its proof rest on), `cites` (the
+  keys of the works it cites) and `text`, the statement in Markdown. What a statement
+  does not have is `null`: definitions, examples and remarks have no flag.
+
+To cite a statement, give its tag: numbers change when entries are added, tags never do.
+
 ## The areas
 
 The entries of ModernMath lie in eleven areas of MSC2020, which come in the
 order of MSC2020. Each area opens with an introduction that describes its
-entries, fixes its conventions and states how its entries were written and
-checked.
+entries and fixes its conventions.
 
 [Mathematical logic and foundations](#sec-about-mathematical-logic) holds the
 entries on descriptive set theory, which measures how hard it is to describe a

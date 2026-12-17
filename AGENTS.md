@@ -346,7 +346,9 @@ way upstream").
   `legacy/moved-pages.tsv`, so that it forwards to the new one.
 * Statements are `:::{prf:theorem} Title` blocks (also `prf:definition`,
   `prf:proposition`, `prf:corollary`, `prf:lemma`, `prf:remark`,
-  `prf:example`, `prf:proof`) with a `:label:` line. Labels use the LaTeX label
+  `prf:example`, `prf:proof`) with a `:label:` line. Keep the title on one line,
+  else the label is read as text, and give a block inside a `:::` block a backtick fence,
+  else it ends the outer block. Labels use the LaTeX label
   with `-` instead of `:` (`thm-ellis`).
 * Cross-references: ``{prf:ref}`thm-ellis` `` for statements, `[](#sec-umf)`
   for sections. Citations: ``{cite}`Ellis1960` ``.
@@ -565,4 +567,12 @@ way upstream").
   its search box (the head of `search.js` gives the options). Ctrl K and the search
   button of the MyST site open the same search (`head_tags.py` adds the script to every
   MyST page); a query that finds nothing is tried again with its typing errors corrected.
+* `latex/tools/copies.py` publishes each entry as Markdown at the address of its page with
+  `.md` for the last `/`, and the data of all statements at `/data/statements.json`. The
+  guide describes both for their readers ("Copies for programs"): a change of the form of
+  the data needs a new `FORMAT` there and a change of the guide. The build fails on a
+  reference to nothing or a statement without a text in the MyST files.
+* `latex/tools/dates.py` reads from the history when the text of each entry last changed
+  (moves, front matter and spacing do not count), for the foot and the head of the page,
+  the sitemap and the copies. The workflow checks out the whole history for it.
 * Do not commit build output (`_site/`, `*.aux`, `modernmath.pdf`, ...).
