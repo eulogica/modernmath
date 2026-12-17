@@ -11,7 +11,8 @@ spaces that need not be lattices are the subject of [](#sec-ordered-banach-space
 
 The comparison of the dimensions of eigenspaces in [](#sec-positive-contractions)
 answers a question of Glück. It is from the preprint {cite}`LupiniPeripheral2026` of Lupini,
-which has not been refereed.
+and it uses a theorem on fixed spaces from the preprint {cite}`Gluck2021` of Glück. Neither has
+been refereed.
 
 Vector spaces are real, except in [](#sec-complex-banach-lattices)
 and [](#sec-positive-contractions), and $\mathbb{N}=\{1,2,\dots\}$.
@@ -1217,9 +1218,16 @@ pass to $E$.
 (sec-positive-contractions)=
 ## Eigenvectors of positive contractions
 
-Let $\mathbb{T}=\{\lambda\in\mathbb{C}:|\lambda|=1\}$. In this section the dimension of every
-infinite-dimensional vector space is denoted by $\infty$; infinite cardinals are not
-distinguished. Let $E$ be a complex Banach lattice, $T\colon E\to E$ a positive linear map,
+:::{prf:definition} Positive contractions
+:label: def-positive-contraction
+
+Let $\mathbb{T}=\{\lambda\in\mathbb{C}:|\lambda|=1\}$. A *positive contraction* on a real
+or complex Banach lattice $E$ is a positive linear map $T\colon E\to E$ with $\|T\|\leq1$. In
+[](#sec-positive-contractions) the dimension of a vector space is an element of
+$\{0,1,2,\dots,\infty\}$, where $\infty$ is the dimension of every infinite-dimensional space.
+:::
+
+Let $E$ be a complex Banach lattice, $T\colon E\to E$ a positive linear map,
 $\lambda\in\mathbb{T}$ and $k\in\mathbb{Z}$. If $T$ is a lattice homomorphism, then
 
 $$
@@ -1234,14 +1242,15 @@ For roots of unity $\lambda$ this is a theorem of Glück (Corollary 3.3 of {cite
 asked whether it holds for all $\lambda\in\mathbb{T}$ (Open Problem 3.4 of {cite}`Gluck2021`). The
 positive answer is from {cite}`LupiniPeripheral2026`.
 
-Several cases were known before. Let $T$ be a positive linear map with spectral radius $1$.
-Glück proved the inequality for all $\lambda\in\mathbb{T}$ if $T$ is power bounded, that is,
-$\sup_n\|T^n\|<\infty$, and either $E$ is a KB-space, or $E=L^*$ for a Banach lattice $L$ and
-$T$ is the adjoint of a bounded linear map on $L$; if the norm of $E$ is order continuous and
-the averages $\frac1n\sum_{j=0}^{n-1}T^j$ converge pointwise; and if every orbit
-$\{T^nx:n\geq0\}$ is relatively weakly compact (Theorems 5.1, 5.2, 5.3 and 5.5 of {cite}`Gluck2016`).
-All these statements are about eigenvectors. An element of the spectrum need not be an
-eigenvalue; that the spectrum of a positive operator with spectral radius $1$ contains with
+Several cases were known before. Let $T$ be a positive linear map with spectral radius $1$
+({prf:ref}`def-spectrum`). Glück proved the inequality for all $\lambda\in\mathbb{T}$ if
+$T$ is power bounded, that is, $\sup_n\|T^n\|<\infty$, and either $E$ is a KB-space, or $E=L^*$
+for a Banach lattice $L$ and $T$ is the adjoint of a bounded linear map on $L$; if the norm of
+$E$ is order continuous and the averages $\frac1n\sum_{j=0}^{n-1}T^j$ converge pointwise; and if
+every orbit $\{T^nx:n\geq0\}$ is relatively weakly compact (Theorems 5.1, 5.2, 5.3
+and 5.5 of {cite}`Gluck2016`). For KB-spaces and for adjoints he needs only a weaker condition than power
+boundedness. All these statements are about eigenvectors. An element of the spectrum need not be
+an eigenvalue; that the spectrum of a positive operator with spectral radius $1$ contains with
 $\lambda\in\mathbb{T}$ all powers of $\lambda$ is the main result of a preprint of Dobrick
 (Theorem 1.2 of {cite}`Dobrick2026`).
 
@@ -1318,10 +1327,10 @@ Lemma 2.2 of {cite}`LupiniPeripheral2026`.
 :::
 
 :::{prf:proof}
-The first statement is clear. Let $(b_i)$ be an increasing net of positive elements with
-$\|b_i\|\leq M$. For every $g$ the net $(b_i(g))$ has a supremum $b(g)$ in $E$, and
-$\|b(g)\|=\sup_i\|b_i(g)\|\leq M$. So $b$ is the supremum of the net in $\ell^\infty(\Gamma,E)$,
-and $\|b\|=\sup_g\sup_i\|b_i(g)\|=\sup_i\|b_i\|$.
+The first statement is in {prf:ref}`ex-banach-lattices`. Let $(b_i)$ be an increasing net of
+positive elements with $\|b_i\|\leq M$. For every $g$ the net $(b_i(g))$ has a supremum $b(g)$
+in $E$, and $\|b(g)\|=\sup_i\|b_i(g)\|\leq M$. So $b$ is the supremum of the net in
+$\ell^\infty(\Gamma,E)$, and $\|b\|=\sup_g\sup_i\|b_i(g)\|=\sup_i\|b_i\|$.
 :::
 
 A positive linear map $T$ need not be a lattice homomorphism, and need not be invertible. Both
@@ -1365,13 +1374,15 @@ Lemma 3.1 of {cite}`LupiniPeripheral2026` for the case $S=\mathbb{N}$, $G=\mathb
 :::
 
 :::{prf:proof}
-For $s\in S$ and a bounded function $b\colon G\to E$ let $(R_sb)(g)=T_sb(g-s)$. The maps $R_s$
-are positive contractions on $\ell^\infty(G,E)$, they commute because $T_sT_t=T_{s+t}=T_tT_s$,
-and their common fixed space is $F$. So the first statement follows from
-{prf:ref}`lem-bounded-functions-lattice` and {prf:ref}`thm-fixed-space-lattice`. If $y\in F$
-and $t\in G$, then $g\mapsto y(g+t)$ is a bounded trajectory, because $G$ is abelian. So $V_s$
-is a bijection of $F$ onto $F$. It preserves the norm, and $V_s$ and $V_s^{-1}$ are positive, so
-$V_s$ is a lattice isomorphism ({prf:ref}`prop-lattice-homomorphisms`).
+Let $E_0$ be the real part of $E$. The lattice operations of $\ell^\infty(G,E_0)$ are pointwise,
+so $\ell^\infty(G,E)$ is a complex Banach lattice with the real part $\ell^\infty(G,E_0)$. For
+$s\in S$ and $b\in\ell^\infty(G,E)$ let $(R_sb)(g)=T_sb(g-s)$. The maps $R_s$ are positive
+contractions, they commute because $T_sT_t=T_{s+t}=T_tT_s$, and their common fixed space is $F$.
+So the first statement follows from {prf:ref}`lem-bounded-functions-lattice` for $E_0$ and
+{prf:ref}`thm-fixed-space-lattice`, applied to the maps $R_s$ on $\ell^\infty(G,E_0)$. If
+$y\in F$ and $t\in G$, then $g\mapsto y(g+t)$ is a bounded trajectory, because $G$ is abelian.
+So $V_s$ is a bijection of $F$ onto $F$. It preserves the norm, and $V_s$ and $V_s^{-1}$ are
+positive, so $V_s$ is a lattice isomorphism ({prf:ref}`prop-lattice-homomorphisms`).
 
 Let $y\in F$ with $V_sy=\chi(s)y$ for all $s\in S$. Then $y(g+s)=\chi(s)y(g)$ for $g\in G$ and
 $s\in S$. Every $g\in G$ is of the form $s-t$ with $s,t\in S$, and
@@ -1386,13 +1397,16 @@ The moduli in $F$ are not the pointwise moduli in general: if $T$ and $x$ are as
 trajectory of $T$, and the constant sequence with the value $|x|=(0,1,1)$ is not. Bounded
 trajectories occur in the work of Arveson on completely positive maps (Definition 3.3 and
 the proof of Theorem 3.2 of {cite}`Arveson2007`) and of Arveson and Størmer on positive unital maps
-(Theorem 2.5 and the construction after it of {cite}`ArvesonStormer2007`). For a positive contraction
-on an abstract $L^p$-space with $1\leq p<\infty$, Martínez constructs a space of sequences in
-an ultrapower on which the shift is an isometric lattice isomorphism (Definition 1.2 and
-Theorem 1.3 of {cite}`Martinez1993`). A power bounded positive linear map on a dual Banach lattice that
-has a positive preadjoint acts as a lattice isomorphism on a subspace that contains its
-eigenvectors for the eigenvalues in $\mathbb{T}$ and is a Banach lattice for an equivalent norm
-(Theorems 2.2 and 3.1 of {cite}`Bihlmaier2023`).
+(Theorem 2.5 and the construction after it of {cite}`ArvesonStormer2007`). Martínez uses a similar
+idea for a positive contraction $T$ on an abstract $L^p$-space with $p<\infty$. He considers the
+elements of an ultrapower on which the extension of $T$ agrees with the shift of sequences
+(Definition 1.2 and Theorem 1.3 of {cite}`Martinez1993`). However, for a free ultrafilter the shift
+is not well defined on the ultrapower. The set $N$ of the even numbers or the set $N$ of the odd
+numbers belongs to the ultrafilter. A sequence that is $0$ on $N$ and constant and nonzero
+outside $N$ represents $0$, and its shift does not. A power bounded positive linear map on a
+dual Banach lattice that has a positive preadjoint acts as a lattice isomorphism on a subspace
+that contains its eigenvectors for the eigenvalues in $\mathbb{T}$ and is a Banach lattice for
+an equivalent norm (Theorems 2.2 and 3.1 of {cite}`Bihlmaier2023`).
 
 :::{prf:lemma} Glück
 :label: lem-phase-powers
@@ -1404,8 +1418,9 @@ $$
  \dim\bigcap_{i\in I}\ker(\lambda_i-V_i)\leq\dim\bigcap_{i\in I}\ker(\lambda_i^k-V_i)\qquad(k\in\mathbb{Z}) .
 $$
 
-See Proposition 3.1 and Lemma A.4 of {cite}`Gluck2016` for one lattice homomorphism, and
-Lemma 3.2 of {cite}`LupiniPeripheral2026`.
+See Proposition 3.1 and Lemma A.4 of {cite}`Gluck2016` for one lattice homomorphism of a Dedekind
+complete space, and Lemma 3.2 of {cite}`LupiniPeripheral2026` for families of lattice isomorphisms
+of $B$ onto $B$.
 :::
 
 :::{prf:proof}
@@ -1457,7 +1472,11 @@ is isomorphic to $\bigcap_{s\in S}\ker(\chi(s)^k-V_s)$. Apply {prf:ref}`lem-phas
 the family $(V_s)_{s\in S}$ in $F$.
 :::
 
-For $k=0$ the space $E_{\chi^k}$ is the common fixed space of the maps $T_s$.
+For $k=0$ the space $E_{\chi^k}$ is the common fixed space of the maps $T_s$. The preprint
+states {prf:ref}`prop-bounded-trajectories` for $S=\mathbb{N}$ and $G=\mathbb{Z}$ only,
+and the argument for other $S$ and $G$ is the same. For strongly continuous representations of
+$[0,\infty)$ the preprint argues differently, with the fixed space of a single map $T_s$.
+{prf:ref}`thm-peripheral-dimension` does not require that $s\mapsto T_s$ is continuous.
 
 :::{prf:definition} One-parameter semigroups
 :label: def-c0-semigroup
@@ -1504,27 +1523,30 @@ $\|U_sx-x\|\leq n\|U_{s/n}x-x\|$. For $n\to\infty$ this tends to $0$, so $U_sx=x
 $T_sx=e^{i\beta s}x$.
 :::
 
-For semigroups it was known that with $i\beta$ all numbers $ik\beta$ are eigenvalues of $A$
-(Corollary 3.5 of {cite}`Gluck2021`), and Glück suggested after this result that the dimensions can
-be compared as well. For bounded semigroups of positive maps on KB-spaces see
+The second statement in (1) also follows from Remark 3.2(e) of {cite}`Gluck2021`: if
+$Tx=\lambda x$, then $|x|\leq T|x|$, and $T$ has a fixed vector $f\geq|x|$ with $\|f\|=\|x\|$.
+Under the assumptions of (2) it was known that with $i\beta$ all numbers $ik\beta$ are
+eigenvalues of $A$ (Corollary 3.5 of {cite}`Gluck2021`), and Glück suggested after this result that
+the dimensions can be compared as well. For bounded semigroups of positive maps on KB-spaces see
 Corollary C-III.4.3 of {cite}`ArendtEtAl1986`.
 
 :::{prf:corollary} Lupini
 :label: cor-order-continuous-power-bounded
 
 Let $E$ be a monotonically complete complex Banach lattice with the Fatou property, and let $T$
-be a positive linear map on $E$ that is order continuous and satisfies $\sup_n\|T^n\|<\infty$.
-Then $\dim\ker(\lambda-T)\leq\dim\ker(\lambda^k-T)$ for $\lambda\in\mathbb{T}$ and
-$k\in\mathbb{Z}$. See Corollary 3.4 of {cite}`LupiniPeripheral2026`.
+be a positive linear map on $E$ such that $\sup_n\|T^n\|<\infty$ and the restriction of $T$ to
+the real part of $E$ is order continuous. Then $\dim\ker(\lambda-T)\leq\dim\ker(\lambda^k-T)$
+for $\lambda\in\mathbb{T}$ and $k\in\mathbb{Z}$. See Corollary 3.4 of {cite}`LupiniPeripheral2026`.
 :::
 
 :::{prf:proof}
 For $x$ in the real part of $E$ let $\|x\|'=\sup_{n\geq0}\|T^n|x|\,\|$. This is a lattice norm,
-and it is equivalent to the norm of $E$, since $\|x\|\leq\|x\|'\leq\sup_n\|T^n\|\,\|x\|$. Since
-$T^n|Tx|\leq T^{n+1}|x|$, we have $\|Tx\|'\leq\|x\|'$. So $T$ is a contraction for the new norm.
-The same nets are bounded for both norms, so $E$ is monotonically complete for the new norm. If
-$0\leq x_i\uparrow x$, then $T^nx_i\uparrow T^nx$ for every $n$, because $T$ is order
-continuous, so
+and it is equivalent to the norm of $E$, since $\|x\|\leq\|x\|'\leq\sup_{n\geq0}\|T^n\|\,\|x\|$.
+Since $T^n|Tx|\leq T^{n+1}|x|$, we have $\|Tx\|'\leq\|x\|'$. So $T$ is a contraction for the new
+norm, also on $E$ with the norm $\|\,|z|\,\|'$
+({prf:ref}`prop-complex-banach-lattice`(2)). The same nets are bounded for both norms, so
+$E$ is monotonically complete for the new norm. If $0\leq x_i\uparrow x$, then
+$T^nx_i\uparrow T^nx$ for every $n$, because $T$ is order continuous, so
 
 $$
  \|x\|'=\sup_n\sup_i\|T^nx_i\|=\sup_i\sup_n\|T^nx_i\|=\sup_i\|x_i\|'
@@ -1536,10 +1558,12 @@ norm.
 
 On a KB-space every positive linear map $T$ is order continuous: if $x_i\downarrow0$, then
 $\|x_i\|\to0$ by {prf:ref}`prop-monotonically-complete`(3), so $\|Tx_i\|\to0$ and
-$Tx_i\downarrow0$. The adjoint $T$ of a positive linear map $R$ on a Banach lattice $L$ is order
-continuous as well: if $f_i\downarrow0$ in $L^*$, then $(Tf_i)(x)=f_i(Rx)\to0$ for $x\in L_+$.
-So {prf:ref}`cor-order-continuous-power-bounded` contains the two results on power bounded
-maps mentioned at the beginning of this section.
+$Tx_i\downarrow0$. Let $R$ be a bounded linear map on a Banach lattice $L$ whose adjoint $T$ is
+positive. Then $R$ is positive ({prf:ref}`thm-dual-banach-lattice`(4)), and $T$ is order
+continuous: if $f_i\downarrow0$ in $L^*$, then $f_i(y)\to0$ for all $y\in L_+$
+({prf:ref}`thm-riesz-kantorovich`), so $(Tf_i)(x)=f_i(Rx)\to0$ for $x\in L_+$. So
+{prf:ref}`cor-order-continuous-power-bounded` contains Theorems 5.1 and 5.2 of
+{cite}`Gluck2016` for power bounded maps.
 
 :::{prf:example}
 :label: ex-peripheral-eigenvalues-fail
@@ -1547,7 +1571,7 @@ maps mentioned at the beginning of this section.
 In both examples $-1$ is an eigenvalue of $T$ and $1=(-1)^2$ is not. All functions are
 complex-valued.
 
-(1) *In {prf:ref}`cor-peripheral-eigenvalues` monotone completeness cannot be
+(1) *In {prf:ref}`cor-peripheral-eigenvalues`(1) monotone completeness cannot be
 omitted.* Let $E$ be the space $c_0$ on the index set $\{-2,-1,0,1,2,\dots\}$, which has an
 order continuous norm, hence the Fatou property. The positive contraction $T$ with
 
