@@ -5,14 +5,14 @@ description: "Profinite groups as inverse limits of finite groups: compact total
 (sec-profinite)=
 # Profinite groups
 
-A profinite group is an inverse limit of finite groups
+A profinite group is an inverse limit of finite discrete groups
 ({prf:ref}`def-inverse-limit`). Its elements are compatible families of
-elements in the finite groups. For example, a $p$-adic integer specifies a
+elements in the finite groups. For a prime $p$, a $p$-adic integer specifies a
 residue modulo each power of $p$, with each residue reducing to the previous
-one ({prf:ref}`ex-p-adic-integers`). By van Dantzig's
-theorem these are exactly the compact totally disconnected groups. They
-include the $p$-adic integers, the completions of residually finite groups in
-their profinite topology, and the Galois groups of infinite Galois
+one ({prf:ref}`ex-p-adic-integers`). Profinite groups are precisely the
+compact Hausdorff totally disconnected groups. They include the $p$-adic
+integers, the completions of residually finite groups in their profinite
+topology, and the Galois groups of infinite Galois
 extensions, whose closed subgroups correspond to the intermediate fields. Every
 closed subgroup of a profinite group is an intersection of open subgroups, a
 statement formalised in Mathlib, in the file
