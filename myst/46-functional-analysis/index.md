@@ -49,9 +49,11 @@ Amir–Lindenstrauss theorem](#sec-wcg-wld),
 [the standard Borel space of separable Banach spaces](#sec-banach-descriptive),
 with the complexity of isomorphism and of linear isometry,
 [ordered Banach spaces, normal cones, the sequential Dini property and Lipschitz
-decompositions](#sec-ordered-banach-spaces), and
+decompositions](#sec-ordered-banach-spaces),
 [Banach lattices, Kakutani's representation theorem, order continuous norms and
-$p$-convexity](#sec-banach-lattices).
+$p$-convexity](#sec-banach-lattices), and
+[free Banach lattices and their norms for classes defined by homogeneous
+inequalities](#sec-free-banach-lattices).
 *46Cxx Inner product spaces and their generalizations, Hilbert spaces* treats
 [Hilbert spaces](#sec-hilbert-spaces). *46Gxx Measures, integration,
 derivative, holomorphy (all involving infinite-dimensional spaces)* treats [the derivatives of
