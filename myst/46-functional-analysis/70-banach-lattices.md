@@ -1,0 +1,1211 @@
+(sec-banach-lattices)=
+# Banach lattices
+
+In the spaces $C(K)$ and $L^p(\mu)$ any two functions have a pointwise maximum, and the norm of
+a function depends only on its absolute value. Banach lattices are the abstract form of this
+situation. This entry treats their order structure, positive operators and the lattice structure
+of the dual, Kakutani's representation of the AM-spaces by continuous functions and the calculus
+of homogeneous functions that it gives, complex Banach lattices, order continuous norms, and
+$p$-convexity and $p$-concavity. Ordered Banach spaces that need not be lattices are the subject
+of [](#sec-ordered-banach-spaces).
+
+Vector spaces are real, except in [](#sec-complex-banach-lattices), and
+$\mathbb{N}=\{1,2,\dots\}$.
+
+(sec-vector-lattices)=
+## Vector lattices
+
+:::{prf:definition} Vector lattice
+:label: def-vector-lattice
+
+An *ordered vector space* is a real vector space $E$ with a partial order such that
+$x\leq y$ implies $x+z\leq y+z$ and $ax\leq ay$ for all $z\in E$ and all real $a\geq0$. It is a
+*vector lattice*, or *Riesz space*, if any two elements $x,y$ have a least upper bound
+$x\vee y$ and a greatest lower bound $x\wedge y$. The elements of $E_+=\{x\in E:x\geq0\}$ are
+called *positive*, and for $x\in E$ the elements
+
+$$
+ x^+=x\vee0,\qquad x^-=(-x)\vee0,\qquad |x|=x\vee(-x)
+$$
+
+are the *positive part*, the *negative part* and the *modulus* of $x$. Two
+elements $x,y$ are *disjoint*, written $x\perp y$, if $|x|\wedge|y|=0$. For $x\leq y$ the
+set $[x,y]=\{z\in E:x\leq z\leq y\}$ is an *order interval*, and a subset of $E$ is
+*order bounded* if it is contained in an order interval. For a net $(x_i)$ we write
+$x_i\uparrow x$ if it is increasing, that is, $x_i\leq x_j$ for $i\leq j$, with supremum $x$,
+and $x_i\downarrow x$ if it is decreasing, that is, $x_j\leq x_i$ for $i\leq j$, with infimum
+$x$.
+
+The vector lattice $E$ is *Archimedean* if $x\leq0$ whenever $x,y\in E$ and $nx\leq y$ for
+all $n\in\mathbb{N}$. It is *Dedekind complete* if every non-empty order bounded subset has
+a supremum and an infimum, and *$\sigma$-Dedekind complete* if this holds for every order
+bounded sequence (Section 1.1 of {cite}`MeyerNieberg1991`).
+:::
+
+The additive group of a vector lattice is a commutative lattice-ordered group
+({prf:ref}`def-po-group`), so the results of [](#sec-l-groups) apply to it in
+additive notation. In particular the maps $y\mapsto x+y$ and $y\mapsto x\wedge y$ preserve all
+existing suprema, and the maps $y\mapsto x+y$ and $y\mapsto x\vee y$ all existing infima
+({prf:ref}`lem-l-group-distributive`).
+
+:::{prf:proposition} Rules of calculation
+:label: prop-vector-lattice-rules
+
+Let $E$ be a vector lattice and $x,y,z\in E$.
+
+1. $x+y=x\vee y+x\wedge y$, $x=x^+-x^-$, $|x|=x^++x^-$ and $x^+\wedge x^-=0$. If $x=u-v$ with
+   $u\wedge v=0$, then $u=x^+$ and $v=x^-$.
+2. $|ax|=|a|\,|x|$ for $a\in\mathbb{R}$, $|x+y|\leq|x|+|y|$ and $|\,|x|-|y|\,|\leq|x-y|$.
+3. $|x-y|=x\vee y-x\wedge y=|x\vee z-y\vee z|+|x\wedge z-y\wedge z|$.
+4. If $x,y,z\geq0$, then $(x+y)\wedge z\leq x\wedge z+y\wedge z$.
+5. $x\perp y$ if and only if $|x|\vee|y|=|x|+|y|$, and then $|x+y|=|x|+|y|$.
+6. If $y_1,\dots,y_n\geq0$ and $|x|\leq y_1+\dots+y_n$, then $x=x_1+\dots+x_n$ for some
+   $x_j\in E$ with $|x_j|\leq y_j$. If $x\geq0$, one can choose $x_j\geq0$.
+7. If $E$ is $\sigma$-Dedekind complete, then it is Archimedean.
+
+See Theorem 1.1.1 and Proposition 1.1.8 of {cite}`MeyerNieberg1991`; for (6) see also
+Theorem 1.13 of {cite}`AliprantisBurkinshaw2006`.
+:::
+
+:::{prf:proof}
+(1) By {prf:ref}`lem-po-inverse`, $x+y-x\wedge y=x+y+(-x)\vee(-y)=y\vee x$. The next three
+identities are parts (1) and (2) of {prf:ref}`prop-positive-negative-parts` in additive
+notation. If $x=u-v$ with $u\wedge v=0$, then $u\vee v=u+v$, so $x^+=(u-v)\vee0=u\vee v-v=u$ and
+$v=x^-$.
+
+(2) For $a>0$ multiplication by $a$ preserves the order in both directions, so it preserves
+suprema, and $|-x|=|x|$. Since $\pm(x+y)\leq|x|+|y|$, the second statement holds, and
+$|x|\leq|x-y|+|y|$ gives the third by symmetry.
+
+(3) We have $x\vee y-x\wedge y=x\vee y+(-x)\vee(-y)=(x-y)^++y+(y-x)^+-y=|x-y|$ by (1). Applying
+this to the two pairs on the right and using distributivity, the sum on the right is
+
+$$
+ (x\vee y)\vee z-(x\wedge y)\vee z+(x\vee y)\wedge z-(x\wedge y)\wedge z ,
+$$
+
+which by (1) is $(x\vee y+z)-(x\wedge y+z)=|x-y|$.
+
+(4) Let $w=(x+y)\wedge z$. Then $w\leq y+x$ and $w\leq z\leq y+z$, so $w\leq y+x\wedge z$. Also
+$w\leq z\leq z+x\wedge z$. Hence $w\leq y\wedge z+x\wedge z$.
+
+(5) The equivalence follows from (1). Let $x\perp y$. By (4), $(x^++y^+)\wedge(x^-+y^-)$ is at
+most the sum of $x^+\wedge x^-$, $x^+\wedge y^-$, $y^+\wedge x^-$ and $y^+\wedge y^-$, all of
+which are $0$. By (1), $(x+y)^+=x^++y^+$ and $(x+y)^-=x^-+y^-$, and the sum of these is
+$|x|+|y|$.
+
+(6) If $x\geq0$, this is the Riesz decomposition lemma ({prf:ref}`lem-riesz`). In general
+$0\leq x+\sum_jy_j\leq\sum_j2y_j$, so $x+\sum_jy_j=\sum_jz_j$ with $0\leq z_j\leq2y_j$. Put
+$x_j=z_j-y_j$.
+
+(7) If $nx\leq y$ for all $n$, then $0\leq nx^+=(nx)^+\leq y^+$, so $s=\sup_nnx^+$ exists. Then
+$s+x^+=\sup_n(n+1)x^+\leq s$, so $x^+\leq0$ and $x\leq0$.
+:::
+
+:::{prf:definition} Sublattices, ideals and bands
+:label: def-vector-lattice-ideal
+
+Let $E$ be a vector lattice. A linear subspace $U$ of $E$ is a *vector sublattice* if it
+contains $x\vee y$ and $x\wedge y$, formed in $E$, for all $x,y\in U$. A set $A\subseteq E$ is
+*solid* if $|x|\leq|y|$ and $y\in A$ imply $x\in A$, and a solid linear subspace is an
+*ideal*. An ideal is a vector sublattice, because $|x\vee y|\leq|x|+|y|$ and
+$|x\wedge y|\leq|x|+|y|$. An ideal $B$ is a *band* if it contains the supremum of each of
+its non-empty subsets that has a supremum in $E$.
+
+The *disjoint complement* of $A\subseteq E$ is
+$A^\perp=\{x\in E:x\perp y\text{ for all }y\in A\}$. A band $B$ is a *projection band* if
+$E=B+B^\perp$. This sum is direct, since $x\perp x$ only for $x=0$, and the projection of $E$
+onto $B$ with kernel $B^\perp$ is the *band projection* onto $B$. For $u\in E_+$ the set
+
+$$
+ E_u=\{x\in E:|x|\leq nu\text{ for some }n\in\mathbb{N}\}
+$$
+
+is the smallest ideal that contains $u$, the *principal ideal* generated by $u$. See
+Definitions 1.2.1 and 1.2.4, Proposition 1.2.5 of {cite}`MeyerNieberg1991` and
+Theorem 1.41 of {cite}`AliprantisBurkinshaw2006`.
+:::
+
+:::{prf:proposition} Bands
+:label: prop-bands
+
+Let $E$ be a vector lattice.
+
+1. $A^\perp$ is a band for every subset $A$ of $E$.
+2. If $P$ is the band projection onto a projection band, then $|Px|=P|x|$ for every $x\in E$,
+   and $0\leq Px\leq x$ for $x\in E_+$.
+3. (F. Riesz) If $E$ is Dedekind complete, then every band $B$ of $E$ is a projection band,
+   and its band projection $P$ satisfies $Px=\sup([0,x]\cap B)$ for $x\in E_+$.
+
+See Proposition 1.2.7, Lemma 1.2.8 and Theorem 1.2.9 of {cite}`MeyerNieberg1991` and
+Theorem 1.42 of {cite}`AliprantisBurkinshaw2006`.
+:::
+
+:::{prf:proof}
+(1) Clearly $A^\perp$ is solid. It is a linear subspace by rules (2) and (4) of
+{prf:ref}`prop-vector-lattice-rules`. Let $D\subseteq A^\perp$ be non-empty with supremum
+$s$ in $E$, and let $y\in A$. Then $s^+=\sup\{d^+:d\in D\}$, so
+$s^+\wedge|y|=\sup\{d^+\wedge|y|:d\in D\}=0$ by {prf:ref}`lem-l-group-distributive`, and
+$0\leq s^-\leq d^-$ for any $d\in D$. So $s^+$ and $s^-$ belong to $A^\perp$, and so does $s$.
+
+(2) Let $x=b+c$ with $b\in B$ and $c\in B^\perp$. Then $|x|=|b|+|c|$ by rule (5), and
+$|b|\in B$, $|c|\in B^\perp$. So $P|x|=|b|=|Px|$. If $x\geq0$, this gives $Px=|b|\geq0$ and
+$x-Px=|c|\geq0$.
+
+(3) Let $x\in E_+$. Then $s=\sup([0,x]\cap B)$ exists, belongs to $B$ and satisfies
+$0\leq s\leq x$. Let $z=x-s$ and $y\in B$, and put $v=z\wedge|y|$. Then $v\in B$, so $s+v\in B$,
+and $0\leq s+v\leq x$. Hence $s+v\leq s$ and $v=0$. So $z\in B^\perp$ and $x=s+z\in B+B^\perp$.
+Since $E=E_+-E_+$, the assertion follows.
+:::
+
+(sec-lattice-norms)=
+## Lattice norms
+
+:::{prf:definition} Banach lattice
+:label: def-banach-lattice
+
+A norm on a vector lattice $E$ is a *lattice norm* if $|x|\leq|y|$ implies $\|x\|\leq\|y\|$
+for all $x,y\in E$. A *normed vector lattice* is a vector lattice with a lattice norm, and
+a *Banach lattice* is a normed vector lattice that is complete
+(Definition 1.1.5 of {cite}`MeyerNieberg1991`).
+:::
+
+:::{prf:proposition} The norm and the order
+:label: prop-lattice-norm
+
+Let $E$ be a normed vector lattice.
+
+1. $\|\,|x|\,\|=\|x\|$, and $\|x\vee y-x'\vee y'\|\leq\|x-x'\|+\|y-y'\|$ for all
+   $x,x',y,y'\in E$; the same holds for $\wedge$. So the lattice operations are uniformly
+   continuous.
+2. $E_+$ is closed and $E$ is Archimedean. A Banach lattice with the cone $E_+$ is an ordered
+   Banach space whose cone is normal with constant $1$.
+3. If an increasing net $(x_i)$ converges in norm to $x$, then $x_i\uparrow x$.
+4. The closure of a solid set, of an ideal or of a vector sublattice is again solid, an ideal
+   or a vector sublattice. Every band is closed.
+
+See Propositions 1.1.6, 1.1.8 and 1.2.3 of {cite}`MeyerNieberg1991`.
+:::
+
+:::{prf:proof}
+We refer to the rules of {prf:ref}`prop-vector-lattice-rules`. (1) The first equality is
+clear, and by rule (3) $|x\vee y-x'\vee y|\leq|x-x'|$ and $|x'\vee y-x'\vee y'|\leq|y-y'|$;
+similarly for $\wedge$.
+
+(2) By (1) the map $x\mapsto x^-$ is continuous, and $E_+$ is the set of its zeros. If
+$nx\leq y$ for all $n\in\mathbb{N}$, then $0\leq nx^+\leq y^+$, so $n\|x^+\|\leq\|y^+\|$ for all
+$n$ and $x^+=0$. The rest is clear.
+
+(3) For $i\leq j$ we have $x_j-x_i\in E_+$, and the limit over $j$ gives $x\geq x_i$, since
+$E_+$ is closed. If $z\geq x_i$ for all $i$, then $z-x=\lim_i(z-x_i)\geq0$.
+
+(4) Let $A$ be solid, $|x|\leq|y|$ and $y=\lim y_n$ with $y_n\in A$. Then
+$x_n=(x\wedge|y_n|)\vee(-|y_n|)$ satisfies $|x_n|\leq|y_n|$, so $x_n\in A$, and
+$x_n\to(x\wedge|y|)\vee(-|y|)=x$. The statement on sublattices follows from (1), and that on
+ideals from the one on solid sets. Let $B$ be a band, $x_n\in B$ and $x_n\to x$. Then
+$y_n=|x|\wedge(|x_1|\vee\dots\vee|x_n|)$ belongs to $B$, the sequence $(y_n)$ is increasing, and
+$|x|\wedge|x_n|\leq y_n\leq|x|$. So $y_n\to|x|$ and $|x|=\sup_ny_n\in B$ by (3). Hence $x\in B$.
+:::
+
+:::{prf:example}
+:label: ex-banach-lattices
+
+The real spaces $C(K)$, for $K$ compact Hausdorff, with the pointwise order, and $L^p(\mu)$,
+$1\leq p\leq\infty$, with the order almost everywhere, are Banach lattices; so are the sequence
+spaces $\ell^p$, $c$ and $c_0$ with the coordinatewise order.
+
+The space $c_0$ is a closed ideal of $\ell^\infty$, but not a band, since
+$e_1+\dots+e_n\uparrow(1,1,\dots)$ in $\ell^\infty$. The space $c$ is a closed vector sublattice
+of $\ell^\infty$, but not an ideal.
+
+The Banach lattice $C([0,1])$ is not $\sigma$-Dedekind complete. Let
+$f_n(t)=\min\{1,n\max\{0,t-\frac12\}\}$. A continuous upper bound $f$ of $(f_n)$ satisfies
+$f\geq1$ on $[\frac12,1]$. For $0<\delta<\frac12$ there is an upper bound in $C([0,1])$ that
+vanishes on $[0,\frac12-\delta]$, so a supremum would vanish on $[0,\frac12)$, which is
+impossible for a continuous function that is at least $1$ at $\frac12$.
+
+Let $E$ be a Banach lattice and $I$ a set. The space $\ell^\infty(I,E)$ of the bounded families
+$(x_i)_{i\in I}$ in $E$, with the coordinatewise order and the norm $\sup_i\|x_i\|$, is a Banach
+lattice, and for $1\leq p<\infty$ so is the space $\ell^p(I,E)$ of the families with
+$\sum_i\|x_i\|^p<\infty$, with the norm $(\sum_i\|x_i\|^p)^{1/p}$. For sequences see
+Section 4.1 of {cite}`AliprantisBurkinshaw2006`.
+:::
+
+(sec-lattice-operators)=
+## Positive operators and duality
+
+:::{prf:definition} Positive operators and lattice homomorphisms
+:label: def-regular-operator
+
+Let $E$ and $F$ be vector lattices and $T\colon E\to F$ a linear map. It is *positive*,
+written $T\geq0$, if $T(E_+)\subseteq F_+$; and $S\leq T$ means that $T-S\geq0$. It is
+*regular* if it is the difference of two positive linear maps, and *order bounded* if
+it maps order bounded sets to order bounded sets. It is a *lattice homomorphism* if
+$T(x\vee y)=Tx\vee Ty$ and $T(x\wedge y)=Tx\wedge Ty$ for all $x,y\in E$, and a *lattice
+isomorphism* if moreover it is bijective (Definitions 1.3.1 and 1.3.10 of {cite}`MeyerNieberg1991`).
+A positive linear map $T$ is *order continuous* if $x_i\downarrow0$ in $E$ implies
+$Tx_i\downarrow0$ in $F$ (Definition 1.53 and p. 46 of {cite}`AliprantisBurkinshaw2006`).
+:::
+
+:::{prf:proposition} Continuity of positive operators
+:label: prop-positive-operators
+
+Let $E$ be a Banach lattice, $F$ a normed vector lattice and $T\colon E\to F$ a positive linear
+map. Then $|Tx|\leq T|x|$ for every $x\in E$, the map $T$ is bounded, and
+$\|T\|=\sup\{\|Tx\|:x\in E_+,\ \|x\|\leq1\}$. Hence any two complete lattice norms on a vector
+lattice are equivalent. See Proposition 1.3.5 of {cite}`MeyerNieberg1991` and Theorem 4.3 and
+Corollary 4.4 of {cite}`AliprantisBurkinshaw2006`.
+:::
+
+:::{prf:proof}
+Since $\pm x\leq|x|$, we have $\pm Tx\leq T|x|$. So $\|Tx\|\leq\|T|x|\,\|$, and it is enough to
+consider positive $x$. If $T$ were unbounded, there would be $x_n\in E_+$ with
+$\|x_n\|\leq2^{-n}$ and $\|Tx_n\|\geq n$. The series $\sum_nx_n$ converges to some $x$ with
+$x\geq x_n\geq0$ for every $n$ ({prf:ref}`prop-lattice-norm`(3)), so
+$\|Tx\|\geq\|Tx_n\|\geq n$ for every $n$, which is impossible. For the last statement apply this
+to the identity map in both directions.
+:::
+
+:::{prf:proposition} Lattice homomorphisms
+:label: prop-lattice-homomorphisms
+
+For a linear map $T\colon E\to F$ between vector lattices the following are equivalent.
+
+1. $T$ is a lattice homomorphism.
+2. $|Tx|=T|x|$ for every $x\in E$.
+3. $Tx\wedge Ty=0$ whenever $x,y\in E$ and $x\wedge y=0$.
+
+A lattice homomorphism is positive, its kernel is an ideal and its range is a vector sublattice.
+A linear bijection $T$ is a lattice isomorphism if and only if $T$ and $T^{-1}$ are positive.
+See Proposition 1.3.11 of {cite}`MeyerNieberg1991` and Theorems 2.14
+and 2.15 of {cite}`AliprantisBurkinshaw2006`.
+:::
+
+:::{prf:proof}
+Clearly (1) implies (3). Suppose (3). If $x\geq0$, then $x\wedge0=0$, so $Tx\wedge0=0$, that is,
+$Tx\geq0$. For any $x$ the elements $Tx^+$ and $Tx^-$ are disjoint and positive with difference
+$Tx$, so $|Tx|=Tx^++Tx^-=T|x|$ by {prf:ref}`prop-vector-lattice-rules`(1). Suppose (2).
+Rules (1) and (3) give $x\vee y=\frac12(x+y+|x-y|)$ and $x\wedge y=\frac12(x+y-|x-y|)$, so (1)
+holds.
+
+If $T$ is a lattice homomorphism, $Ty=0$ and $|x|\leq|y|$, then $|Tx|=T|x|\leq T|y|=|Ty|=0$. If
+$T$ is bijective and $T$ and $T^{-1}$ are positive, then $T$ is an isomorphism of ordered sets,
+so it preserves suprema and infima. Conversely, the inverse of a lattice isomorphism is a
+lattice homomorphism, hence positive.
+:::
+
+:::{prf:proposition} Quotients
+:label: prop-lattice-quotients
+
+Let $J$ be an ideal of a vector lattice $E$ and $Q\colon E\to E/J$ the quotient map. With the
+positive cone $Q(E_+)$ the space $E/J$ is a vector lattice and $Q$ is a lattice homomorphism. If
+$y\in E_+$ and $0\leq Qx\leq Qy$, then $Qx=Qx'$ for some $x'\in[0,y]$. If $E$ is a Banach
+lattice and $J$ is closed, then $E/J$ with the quotient norm is a Banach lattice. If
+$T\colon E\to F$ is a lattice homomorphism of Banach lattices with $T(E)=F$, then $T$ induces a
+lattice isomorphism of $E/\ker T$ onto $F$ that is bounded with bounded inverse. See
+Proposition 1.3.13 and Corollary 1.3.14 of {cite}`MeyerNieberg1991` and
+Theorem 2.22 of {cite}`AliprantisBurkinshaw2006`.
+:::
+
+:::{prf:proof}
+If $Qa=-Qb$ with $a,b\in E_+$, then $0\leq a\leq a+b\in J$, so $a\in J$ and $Qa=0$. So $Q(E_+)$
+is the cone of an order that makes $E/J$ an ordered vector space, and $Q$ is positive. Clearly
+$Q(x\vee y)$ is an upper bound of $Qx$ and $Qy$. If $Qz$ is another one, there are $j,j'\in J$
+with $z+j\geq x$ and $z+j'\geq y$. Then $z+|j|+|j'|\geq x\vee y$, so $Qz\geq Q(x\vee y)$. Hence
+$Q(x\vee y)=Qx\vee Qy$, and by passing to negatives $Q(x\wedge y)=Qx\wedge Qy$. For the
+statement on $[0,y]$ take $x'=x^+\wedge y$.
+
+Let $E$ be a Banach lattice and $J$ closed. Then $E/J$ is a Banach space
+({prf:ref}`prop-quotient-space`). Let $|Qx|\leq|Qy|$ and $j\in J$. Then
+$Q|x|\leq Q|y+j|$, so $|x|\leq|y+j|+i$ for some $i\in J$ with $i\geq0$. By
+{prf:ref}`prop-vector-lattice-rules`(6), $x=x_1+x_2$ with $|x_1|\leq|y+j|$ and
+$|x_2|\leq i$, so $x_2\in J$ and $\|Qx\|\leq\|x_1\|\leq\|y+j\|$. The infimum over $j$ gives
+$\|Qx\|\leq\|Qy\|$.
+
+Let $T$ be as in the last statement. It is positive, hence bounded, so its kernel is a closed
+ideal. The induced map $E/\ker T\to F$ is a bijective lattice homomorphism, so it and its
+inverse are positive, and both are bounded by {prf:ref}`prop-positive-operators`.
+:::
+
+:::{prf:lemma} Extension from the cone
+:label: lem-additive-extension
+
+Let $E$ and $F$ be vector lattices with $F$ Archimedean, and let $S\colon E_+\to F_+$ satisfy
+$S(x+y)=Sx+Sy$ for all $x,y\in E_+$. Then $S$ extends uniquely to a positive linear map
+$T\colon E\to F$, namely $Tx=Sx^+-Sx^-$ (Theorem 1.10 of {cite}`AliprantisBurkinshaw2006`).
+:::
+
+:::{prf:proof}
+An extension must have this form. The map $S$ is increasing, since $x\leq y$ implies
+$Sy=Sx+S(y-x)\geq Sx$, and $S(rx)=rSx$ for rational $r\geq0$. Let $a\geq0$ be real, $x\in E_+$
+and $n\in\mathbb{N}$, and choose rational $r,s$ with $0\leq r\leq a\leq s\leq r+\frac1n$. Then
+$S(ax)$ and $aSx$ both lie in $[rSx,sSx]$, so $|S(ax)-aSx|\leq\frac1nSx$. Since $n$ is arbitrary
+and $F$ is Archimedean, $S(ax)=aSx$. If $x=u-v$ with $u,v\in E_+$, then $x^++v=u+x^-$, so
+$Tx=Su-Sv$. Hence $T$ is additive, and $T(ax)=aTx$ for $a\geq0$. Since $T(-x)=-Tx$, the map $T$
+is linear.
+:::
+
+:::{prf:theorem} F. Riesz–Kantorovich
+:label: thm-riesz-kantorovich
+
+Let $E$ and $F$ be vector lattices with $F$ Dedekind complete. A linear map $E\to F$ is order
+bounded if and only if it is regular, and the space $L_b(E,F)$ of these maps, with the order of
+{prf:ref}`def-regular-operator`, is a Dedekind complete vector lattice. For
+$S,T\in L_b(E,F)$ and $x\in E_+$
+
+$$
+ T^+x=\sup\{Ty:0\leq y\leq x\},\qquad
+ |T|x=\sup\{|Ty|:y\in E,\ |y|\leq x\},
+$$
+
+$$
+ (S\vee T)x=\sup\{Sy+Tz:y,z\in E_+,\ y+z=x\},
+$$
+
+$$
+ (S\wedge T)x=\inf\{Sy+Tz:y,z\in E_+,\ y+z=x\}.
+$$
+
+Moreover $|Tx|\leq|T|\,|x|$ for every $x\in E$; and if $(T_i)$ is an increasing net in
+$L_b(E,F)$ that is bounded above, then its supremum $T$ satisfies $Tx=\sup_iT_ix$ for
+$x\in E_+$. See Theorem 1.18 of {cite}`AliprantisBurkinshaw2006` and Theorem 1.3.2 and
+Corollary 1.3.4 of {cite}`MeyerNieberg1991`.
+:::
+
+:::{prf:proof}
+Regular maps are order bounded, since a positive linear map sends $[x,y]$ into $[Tx,Ty]$. The
+space $F$ is Archimedean ({prf:ref}`prop-vector-lattice-rules`(7)), so
+{prf:ref}`lem-additive-extension` applies.
+
+Let $T\in L_b(E,F)$ and put $Rx=\sup\{Ty:0\leq y\leq x\}\geq0$ for $x\in E_+$. By the Riesz
+decomposition lemma $[0,x+x']=[0,x]+[0,x']$, so $R(x+x')=Rx+Rx'$, and $R$ extends to a positive
+linear map on $E$. Clearly $R\geq T$. If $U\geq0$ and $U\geq T$, then $Ux\geq Uy\geq Ty$ for
+$0\leq y\leq x$, so $U\geq R$. Hence $R$ is the supremum of $T$ and $0$ in the ordered vector
+space $L_b(E,F)$, and $T=R-(R-T)$ is regular. It follows that $S\vee T=S+(T-S)^+$ and
+$S\wedge T=-((-S)\vee(-T))$ exist, with the formulas stated. In particular
+$|T|x=\sup\{Ty-Tz:y,z\in E_+,\ y+z=x\}$. The elements $y-z$ with $y,z\in E_+$ and $y+z=x$ are
+exactly those $w$ with $|w|\leq x$, as one sees from $y=\frac12(x+w)$ and $z=\frac12(x-w)$.
+Since $|w|\leq x$ implies $|-w|\leq x$, the supremum of the elements $Tw$ is that of the
+elements $|Tw|$. This is the formula for $|T|$, and it implies $|Tx|\leq|T|\,|x|$.
+
+Let $(T_i)$ be increasing and bounded above by $U$. Passing to the indices $i\geq i_0$ and
+subtracting $T_{i_0}$, we may assume that $T_i\geq0$. Then $Tx=\sup_iT_ix\leq Ux$ defines an
+additive map on $E_+$, which extends to a positive linear map, and this is the supremum of
+$(T_i)$. Since the finite suprema of elements of a non-empty set form an increasing net,
+$L_b(E,F)$ is Dedekind complete.
+:::
+
+:::{prf:theorem} The dual of a normed vector lattice
+:label: thm-dual-banach-lattice
+
+Let $E$ be a normed vector lattice. With the order in which $f\geq0$ means that $f(x)\geq0$ for
+all $x\in E_+$, the dual space $E^*$ is a Dedekind complete Banach lattice. For $f\in E^*$ and
+$x\in E_+$,
+
+$$
+ f^+(x)=\sup\{f(y):0\leq y\leq x\},\qquad |f|(x)=\sup\{|f(y)|:y\in E,\ |y|\leq x\}.
+$$
+
+1. If $E$ is a Banach lattice, every order bounded linear functional on $E$ is continuous.
+2. For $f\in E^*$ we have $\|f\|=\sup\{|f|(x):x\in E_+,\ \|x\|\leq1\}$.
+3. For $x\in E$ and $f\in E^*$ with $f\geq0$, $f(x^+)=\max\{g(x):g\in E^*,\ 0\leq g\leq f\}$
+   and $f(|x|)=\max\{g(x):g\in E^*,\ |g|\leq f\}$.
+4. An element $x\in E$ is positive if and only if $f(x)\geq0$ for every positive $f\in E^*$;
+   and for $x\in E_+$ we have $\|x\|=\max\{f(x):f\in E^*,\ f\geq0,\ \|f\|\leq1\}$.
+5. The canonical embedding $J\colon E\to E^{**}$ is an isometric lattice homomorphism. So the
+   closure of $J(E)$ in $E^{**}$ is a Banach lattice, which is a completion of $E$.
+
+See Propositions 1.3.7, 1.4.2 and 1.4.5, Lemma 1.4.4 of {cite}`MeyerNieberg1991` and
+Theorems 4.1 and 4.2, Corollary 4.5 of {cite}`AliprantisBurkinshaw2006`.
+:::
+
+:::{prf:proof}
+A functional $f\in E^*$ is order bounded, since $|f(y)|\leq\|f\|\,\|x\|$ for $|y|\leq x$. Let
+$E^\sim=L_b(E,\mathbb{R})$, let $f\in E^*$ and $g\in E^\sim$ with $|g|\leq|f|$, and let
+$x\in E$. By {prf:ref}`thm-riesz-kantorovich`
+
+$$
+ |g(x)|\leq|g|(|x|)\leq|f|(|x|)=\sup\{|f(y)|:|y|\leq|x|\}\leq\|f\|\,\|x\|.
+$$
+
+So $g\in E^*$ and $\|g\|\leq\|f\|$. This shows that $E^*$ is an ideal of the Dedekind complete
+vector lattice $E^\sim$, hence itself Dedekind complete, and that its norm is a lattice norm. It
+is a Banach space. Taking $g=|f|$ we see that $|f|(x)\leq\|f\|\,\|x\|$ for $x\in E_+$, and
+$|f(x)|\leq|f|(|x|)$ gives (2). Every order bounded functional is the difference of two positive
+ones, which are continuous if $E$ is a Banach lattice
+({prf:ref}`prop-positive-operators`); this is (1).
+
+(3) The inequalities $g(x)\leq g(x^+)\leq f(x^+)$ for $0\leq g\leq f$ and
+$g(x)\leq|g|(|x|)\leq f(|x|)$ for $|g|\leq f$ are clear. The functions $p(y)=f(y^+)$ and
+$q(y)=f(|y|)$ on $E$ are sublinear. The linear functional $ax\mapsto af(x^+)$ on $\mathbb{R}x$
+is dominated by $p$, because $af(x^+)\leq0$ for $a<0$. By
+{prf:ref}`thm-hahn-banach-sublinear` it extends to a linear functional $g$ on $E$ with
+$g\leq p$. For $y\in E_+$ we get $g(-y)\leq f((-y)^+)=0$ and $g(y)\leq f(y)$, so
+$0\leq g\leq f$; in particular $g\in E^*$, and $g(x)=f(x^+)$. Similarly $ax\mapsto af(|x|)$
+extends to a linear functional $g\leq q$. Then $|g(y)|\leq f(|y|)$ for every $y$, so $g\in E^*$
+and $|g|\leq f$, and $g(x)=f(|x|)$.
+
+(4) If $f(x)\geq0$ for all positive $f$, then (3), applied to $-x$, gives $f(x^-)\leq0$, hence
+$f(x^-)=0$, for all positive $f$. So all elements of $E^*$ vanish at $x^-$, and $x^-=0$. If
+$x\geq0$, there is $f\in E^*$ with $\|f\|\leq1$ and $f(x)=\|x\|$
+({prf:ref}`cor-norming-functionals`), and then $|f|(x)\geq\|x\|$ and $\|\,|f|\,\|\leq1$.
+
+(5) The map $J$ is a linear isometry ({prf:ref}`def-bidual`). For $x\in E$ and $f\geq0$ in
+$E^*$, (3) gives $(J|x|)(f)=f(|x|)=\sup\{(Jx)(g):|g|\leq f\}=|Jx|(f)$. So $J|x|=|Jx|$, and $J$
+is a lattice homomorphism. The closure of $J(E)$ is a vector sublattice of the Banach lattice
+$E^{**}$ ({prf:ref}`prop-lattice-norm`(4)).
+:::
+
+We regard $E$ as a vector sublattice of $E^{**}$ through $J$.
+
+(sec-am-spaces)=
+## AM-spaces and Kakutani's theorem
+
+:::{prf:definition} AM-spaces, AL-spaces and units
+:label: def-am-space
+
+A Banach lattice $E$ is an *AM-space* if $\|x\vee y\|=\max\{\|x\|,\|y\|\}$ for all
+$x,y\in E_+$, and an *AL-space* if $\|x+y\|=\|x\|+\|y\|$ for all $x,y\in E_+$
+(Definitions II.7.1 and II.8.1 of {cite}`Schaefer1974`).
+
+Let $E$ be a vector lattice and $u\in E_+$. If $E_u=E$, then $u$ is an *order unit* of $E$.
+If $x\in E$ and $u\wedge|x|=0$ imply $x=0$, then $u$ is a *weak order unit*
+(Section 1.a of {cite}`LindenstraussTzafriri1979`). If $E$ is a normed vector lattice and $E_u$ is
+dense in $E$, then $u$ is a *quasi-interior point* of $E_+$
+(Definition 1.2.12 of {cite}`MeyerNieberg1991`). If $E$ is an AM-space and $u\in E_+$ is such that
+the closed unit ball of $E$ is the order interval $[-u,u]$, then $E$ is an *AM-space with
+unit* $u$ (Definition II.7.1 of {cite}`Schaefer1974`).
+:::
+
+For example, $C(K)$ is an AM-space with unit the constant function $1$, $c_0$ is an AM-space
+without a unit, and $L^1(\mu)$ is an AL-space. Some authors require the two identities only for
+disjoint $x$ and $y$; this gives the same classes of Banach lattices. See Definition 4.20,
+Theorems 4.27 and 4.29 of {cite}`AliprantisBurkinshaw2006` and Definition 1.b.1 and Remark 1 after
+Theorem 1.b.6 of {cite}`LindenstraussTzafriri1979`.
+
+:::{prf:proposition} Principal ideals
+:label: prop-principal-ideals
+
+Let $E$ be a Banach lattice and $u\in E_+$.
+
+1. $\|x\|_u=\min\{t\geq0:|x|\leq tu\}$ defines a lattice norm on $E_u$ with
+   $\|x\|\leq\|u\|\,\|x\|_u$, and with this norm $E_u$ is an AM-space with unit $u$.
+2. If $u$ is an order unit of $E$, then $\|\cdot\|_u$ is equivalent to the norm of $E$.
+3. A quasi-interior point of $E_+$ is a weak order unit.
+4. If $E$ is separable, then $E_+$ has a quasi-interior point.
+
+See Theorem 4.21 of {cite}`AliprantisBurkinshaw2006`, Corollary 1.2.14 of {cite}`MeyerNieberg1991` and
+Proposition II.6.2 of {cite}`Schaefer1974`.
+:::
+
+:::{prf:proof}
+(1) The minimum exists because $E_+$ is closed. Clearly $\|\cdot\|_u$ is a lattice norm with
+closed unit ball $[-u,u]$, and $\|x\|\leq\|u\|\,\|x\|_u$. If $0\leq x\leq su$ and
+$0\leq y\leq tu$, then $x\vee y\leq\max\{s,t\}u$; this is the AM-identity. Let $(x_n)$ be a
+Cauchy sequence for $\|\cdot\|_u$. It converges in $E$ to some $x$. For $\varepsilon>0$ there is
+$N$ with $|x_n-x_m|\leq\varepsilon u$ for $n,m\geq N$, and letting $m\to\infty$ we get
+$|x_n-x|\leq\varepsilon u$ for $n\geq N$. So $x\in E_u$ and $x_n\to x$ for $\|\cdot\|_u$.
+
+(2) follows from (1) and {prf:ref}`prop-positive-operators`.
+
+(3) Let $u\wedge|x|=0$. For $|y|\leq nu$, {prf:ref}`prop-vector-lattice-rules`(4) gives
+$|y|\wedge|x|\leq n(u\wedge|x|)=0$. So $E_u$ is contained in the band $\{x\}^\perp$, which is
+closed ({prf:ref}`prop-bands`(1) and {prf:ref}`prop-lattice-norm`(4)). If $E_u$ is dense,
+then $x\perp x$ and $x=0$.
+
+(4) Let $\{x_n:n\in\mathbb{N}\}$ be dense in $E$, and put $u=\sum_n2^{-n}(1+\|x_n\|)^{-1}|x_n|$.
+Then $x_n\in E_u$ for every $n$.
+:::
+
+:::{prf:lemma} Stone–Weierstrass, lattice form
+:label: lem-lattice-stone-weierstrass
+
+Let $K$ be a compact Hausdorff space and $U$ a vector sublattice of $C(K)$ that contains the
+constant function $1$ and separates the points of $K$. Then $U$ is dense in $C(K)$
+(Theorem 2.1.1 of {cite}`MeyerNieberg1991`).
+:::
+
+:::{prf:proof}
+For $s\neq t$ in $K$ and $a,b\in\mathbb{R}$ there is $g\in U$ with $g(s)=a$ and $g(t)=b$,
+because $U$ is a linear subspace that contains $1$ and a function with different values at $s$
+and $t$. Let $f\in C(K)$ and $\varepsilon>0$. Fix $s\in K$, and for each $t\in K$ choose
+$g_t\in U$ with $g_t(s)=f(s)$ and $g_t(t)=f(t)$. The open sets $\{g_t<f+\varepsilon\}$ cover
+$K$, so the minimum $h_s$ of finitely many of the $g_t$ satisfies $h_s<f+\varepsilon$ and
+$h_s(s)=f(s)$. The open sets $\{h_s>f-\varepsilon\}$, $s\in K$, cover $K$, so the maximum $h$ of
+finitely many of the $h_s$ satisfies $f-\varepsilon<h<f+\varepsilon$, and $h\in U$.
+:::
+
+:::{prf:theorem} Kakutani; M. Krein–S. Krein
+:label: thm-kakutani-am
+
+Let $E\neq\{0\}$ be an AM-space with unit $u$. There are a compact Hausdorff space $K$ and an
+isometric lattice isomorphism of $E$ onto $C(K)$ that maps $u$ to the constant function $1$. The
+space $K$ is unique up to homeomorphism. More generally, if $K$ and $L$ are compact Hausdorff
+spaces and $T\colon C(K)\to C(L)$ is a lattice homomorphism with $T1=1$, then there is a unique
+continuous map $\varphi\colon L\to K$ with $Tf=f\circ\varphi$ for every $f\in C(K)$, and
+$\varphi$ is a homeomorphism if $T$ is bijective. See Theorem 2.1.3 of {cite}`MeyerNieberg1991` and
+Theorems 2.33, 2.34 and 4.29 of {cite}`AliprantisBurkinshaw2006`.
+:::
+
+:::{prf:proof}
+Let $B=\{f\in E^*:f\geq0,\ f(u)=1\}$ and let $K$ be the set of the lattice homomorphisms
+$f\colon E\to\mathbb{R}$ with $f(u)=1$. Since $|f(x)|\leq f(|x|)\leq\|x\|f(u)$ for positive $f$,
+we have $K\subseteq B$, and $B$ is contained in the unit ball of $E^*$. The set $B$ is convex
+and weak* closed, and so is weak* closed its subset
+$K=\{f\in B:f(|x|)=|f(x)|\text{ for all }x\in E\}$
+({prf:ref}`prop-lattice-homomorphisms`). By the Banach–Alaoglu theorem both are weak*
+compact.
+
+*Every extreme point $f$ of $B$ belongs to $K$.* Let $y,z\in E$ with $y\wedge z=0$ and
+suppose that $f(y)>0$. We show that $f(z)=0$; this is enough by
+{prf:ref}`prop-lattice-homomorphisms`. For $x\in E_+$ put $g(x)=\lim_nf(x\wedge ny)$, the
+limit of an increasing sequence bounded by $f(x)$. Since
+
+$$
+ (x+x')\wedge ny\leq x\wedge ny+x'\wedge ny\leq(x+x')\wedge2ny
+$$
+
+for $x,x'\in E_+$, the function $g$ is additive on $E_+$, so it extends to a positive functional
+$g$ on $E$ with $g\leq f$ ({prf:ref}`lem-additive-extension`). We have $g(y)=f(y)>0$, and
+$g(z)=0$ because $z\wedge ny\leq n(z\wedge y)=0$. Let $a=g(u)$. Then $0<a\leq1$, since
+$0<g(y)\leq\|y\|g(u)\leq\|y\|f(u)$. If $a=1$, then $f-g$ is a positive functional that vanishes
+at $u$, so $f=g$. If $a<1$, then $f$ is the convex combination of the elements $a^{-1}g$ and
+$(1-a)^{-1}(f-g)$ of $B$ with the coefficients $a$ and $1-a$, so $f=a^{-1}g$. In both cases
+$f(z)=0$.
+
+*The map $R\colon E\to C(K)$, $(Rx)(f)=f(x)$, is an isometric lattice isomorphism.* It is a
+lattice homomorphism with $Ru=1$, and $|Rx|\leq\|x\|$ on $K$. Let $x\in E_+$, $x\neq0$. By
+{prf:ref}`thm-dual-banach-lattice`(4) there is a positive $f\in E^*$ with $\|f\|\leq1$ and
+$f(x)=\|x\|$. Then $f(u)\leq1$, since $\|u\|\leq1$, and $\|x\|=f(x)\leq\|x\|f(u)$, so $f\in B$.
+Hence $B_x=\{f\in B:f(x)=\|x\|\}$ is a non-empty weak* compact convex face of $B$. By the
+Krein–Milman theorem it has an extreme point, which is an extreme point of $B$ and so belongs
+to $K$. Thus $\|Rx\|=\|x\|$ for $x\in E_+$, and for every $x\in E$ because $|Rx|=R|x|$. So
+$K\neq\emptyset$, and $R(E)$ is a closed vector sublattice of $C(K)$ that contains $1$ and
+separates the points of $K$. By {prf:ref}`lem-lattice-stone-weierstrass`, $R(E)=C(K)$.
+
+*Homomorphisms.* First let $\chi\colon C(K)\to\mathbb{R}$ be a lattice homomorphism with
+$\chi(1)=1$. We claim that $\chi$ is the evaluation at a point of $K$. Otherwise for each
+$s\in K$ there is $f_s\in C(K)$ with $\chi(f_s)\neq f_s(s)$, and $g_s=|f_s-\chi(f_s)1|$
+satisfies $\chi(g_s)=0$, $g_s\geq0$ and $g_s(s)>0$. By compactness a finite sum $g$ of such
+functions is strictly positive on $K$, so $g\geq\varepsilon1$ for some $\varepsilon>0$, and
+$0=\chi(g)\geq\varepsilon$, a contradiction. The point is unique, since $C(K)$ separates points.
+Now let $T$ be as in the statement. For $t\in L$ the map $f\mapsto(Tf)(t)$ is such a
+homomorphism $\chi$, so there is a unique $\varphi(t)\in K$ with $(Tf)(t)=f(\varphi(t))$ for all
+$f$. The map $\varphi$ is continuous because $f\circ\varphi$ is continuous for every $f\in C(K)$
+and $K$ has the coarsest topology that makes the functions in $C(K)$ continuous. If $T$ is
+bijective, $T^{-1}$ gives a continuous map $\psi\colon K\to L$, and $f\circ\varphi\circ\psi=f$
+and $g\circ\psi\circ\varphi=g$ for all $f\in C(K)$ and $g\in C(L)$, so $\varphi$ and $\psi$ are
+inverse to each other. In particular $K$ is unique up to homeomorphism.
+:::
+
+:::{prf:proposition} Duality of AM- and AL-spaces
+:label: prop-am-al-duality
+
+A Banach lattice $E$ is an AM-space if and only if $E^*$ is an AL-space, and it is an AL-space
+if and only if $E^*$ is an AM-space. In the second case $E^*$ is an AM-space with unit $e$,
+where $e(x)=\|x\|$ for $x\in E_+$. See Proposition 1.4.7 of {cite}`MeyerNieberg1991` and
+Theorem 4.23 of {cite}`AliprantisBurkinshaw2006`.
+:::
+
+:::{prf:proof}
+Let $E$ be an AL-space. Then $x\mapsto\|x\|$ extends from $E_+$ to a positive functional $e$ on
+$E$ ({prf:ref}`lem-additive-extension`), which is continuous
+({prf:ref}`prop-positive-operators`). For $f\in E^*$ and $t\geq0$,
+{prf:ref}`thm-dual-banach-lattice`(2) shows that $\|f\|\leq t$ if and only if
+$|f|(x)\leq t\|x\|=te(x)$ for all $x\in E_+$, that is, $|f|\leq te$. So the norm of $E^*$ is
+$\|\cdot\|_e$, and $E^*$ is an AM-space with unit $e$ by
+{prf:ref}`prop-principal-ideals`(1).
+
+Let $E$ be an AM-space and $f,g\in E^*$ positive. If $x,y\in E_+$ have norm at most $1$, then
+$f(x)+g(y)\leq(f+g)(x\vee y)\leq\|f+g\|$. So $\|f\|+\|g\|\leq\|f+g\|$, and $E^*$ is an AL-space.
+
+If $E^*$ is an AL-space or an AM-space, then $E^{**}$ is an AM-space or an AL-space,
+respectively, and so is its vector sublattice $E$ ({prf:ref}`thm-dual-banach-lattice`(5)).
+:::
+
+:::{prf:theorem} Kakutani; Bohnenblust; Nakano
+:label: thm-abstract-lp
+
+Let $1\leq p<\infty$ and let $E$ be a Banach lattice such that $\|x+y\|^p=\|x\|^p+\|y\|^p$ for
+all disjoint $x,y\in E_+$. Then there are a measure space $(\Omega,\mu)$ and an isometric
+lattice isomorphism of $E$ onto $L^p(\mu)$. In particular, every AL-space is of the form
+$L^1(\mu)$. See Theorem 4.27 of {cite}`AliprantisBurkinshaw2006` and
+Theorem 1.b.2 of {cite}`LindenstraussTzafriri1979`.
+:::
+
+(sec-homogeneous-calculus)=
+## The calculus of homogeneous functions
+
+:::{prf:definition} Homogeneous functions
+:label: def-homogeneous-functions
+
+For $n\in\mathbb{N}$, $H_n$ is the space of the continuous functions
+$h\colon\mathbb{R}^n\to\mathbb{R}$ that are *positively homogeneous*, that is,
+$h(t\xi)=th(\xi)$ for $t\geq0$ and $\xi\in\mathbb{R}^n$, with the pointwise order and the norm
+
+$$
+ \|h\|=\max\{|h(\xi)|:\xi\in\mathbb{R}^n,\ \max_i|\xi_i|=1\}.
+$$
+
+Restriction to the compact set $S_n=\{\xi\in\mathbb{R}^n:\max_i|\xi_i|=1\}$ identifies $H_n$
+with $C(S_n)$, so $H_n$ is a Banach lattice. The *coordinate functions*
+$\pi_1,\dots,\pi_n\in H_n$ are given by $\pi_i(\xi)=\xi_i$ (Section 2.1 of {cite}`MeyerNieberg1991`).
+:::
+
+:::{prf:theorem} Yudin; Krivine
+:label: thm-homogeneous-calculus
+
+Let $E$ be a Banach lattice and $x=(x_1,\dots,x_n)\in E^n$. There is a unique lattice
+homomorphism $\Phi\colon H_n\to E$ with $\Phi(\pi_i)=x_i$ for all $i$. For $h\in H_n$ the
+element $\Phi(h)$ is written $h(x)$ or $h(x_1,\dots,x_n)$.
+
+1. $|h(x_1,\dots,x_n)|\leq\|h\|\,(|x_1|\vee\dots\vee|x_n|)$ for $h\in H_n$.
+2. If $T\colon E\to F$ is a lattice homomorphism into a Banach lattice, then
+   $T(h(x))=h(Tx_1,\dots,Tx_n)$.
+3. If $g\in H_m$ and $h_1,\dots,h_m\in H_n$, then the function $k$ on $\mathbb{R}^n$ with
+   $k(\xi)=g(h_1(\xi),\dots,h_m(\xi))$ belongs to $H_n$, and $k(x)=g(h_1(x),\dots,h_m(x))$.
+4. For fixed $h\in H_n$ the map $x\mapsto h(x)$ from $E^n$ to $E$ is continuous.
+
+See Theorem 1.d.1 of {cite}`LindenstraussTzafriri1979` and Theorem 2.1.20 of {cite}`MeyerNieberg1991`;
+for (2) and (4) see also Corollaries 2.3 and 2.5 of {cite}`JardonSanchezEtAl2022`.
+:::
+
+:::{prf:proof}
+*Existence and* (1). Let $u=|x_1|\vee\dots\vee|x_n|$. If $u=0$, take $\Phi=0$. Otherwise
+$E_u$ with the norm $\|\cdot\|_u$ can be identified with some $C(K)$ such that $u$ corresponds
+to $1$ ({prf:ref}`prop-principal-ideals` and {prf:ref}`thm-kakutani-am`). The elements
+$x_i$ are then continuous functions on $K$ with $\max_i|x_i(s)|=1$ for all $s\in K$. Put
+$\Phi(h)(s)=h(x_1(s),\dots,x_n(s))$. This is a lattice homomorphism $H_n\to C(K)=E_u\subseteq E$
+with $\Phi(\pi_i)=x_i$ and $|\Phi(h)|\leq\|h\|u$.
+
+*Uniqueness.* Let $\Phi$ and $\Phi'$ be two such homomorphisms. They are positive, hence
+continuous ({prf:ref}`prop-positive-operators`). The set of those $h$ with
+$\Phi(h)=\Phi'(h)$ is a closed vector sublattice of $H_n$ that contains $\pi_1,\dots,\pi_n$ and
+hence $|\pi_1|\vee\dots\vee|\pi_n|$. On the set $S_n$ the last function is $1$, and the $\pi_i$
+separate the points. By {prf:ref}`lem-lattice-stone-weierstrass` the set is $H_n$.
+
+(2) and (3) follow from uniqueness. The map $h\mapsto T(h(x))$ is a lattice homomorphism
+$H_n\to F$ that maps $\pi_i$ to $Tx_i$. With $k$ as in (3), the map $g\mapsto k(x)$ is a lattice
+homomorphism $H_m\to E$ that maps the coordinate functions to the elements
+$h_1(x),\dots,h_m(x)$.
+
+(4) Let $\delta>0$. We claim that there is $C\geq0$ such that for all $\xi,\eta\in\mathbb{R}^n$
+
+$$
+ |h(\xi)-h(\eta)|\leq\delta\sum_i(|\xi_i|+|\eta_i|)+C\sum_i|\xi_i-\eta_i| .
+$$
+
+Both sides are positively homogeneous in $(\xi,\eta)$. If the claim fails, then for every
+$C\in\mathbb{N}$ there are $\xi^C,\eta^C$ with $\sum_i(|\xi^C_i|+|\eta^C_i|)=1$ for which the
+inequality fails. The numbers $|h(\xi^C)-h(\eta^C)|$ are bounded, so $\xi^C-\eta^C\to0$, and
+then $h(\xi^C)-h(\eta^C)\to0$ by uniform continuity on bounded sets; but these numbers have
+absolute value greater than $\delta$, a contradiction. Both sides of the claimed inequality
+belong to $H_{2n}$. Lattice homomorphisms are positive, so by (3) the same inequality holds for
+all $x,y\in E^n$:
+
+$$
+ |h(x)-h(y)|\leq\delta\sum_i(|x_i|+|y_i|)+C\sum_i|x_i-y_i| .
+$$
+
+Taking norms and letting first $y_i\to x_i$ and then $\delta\to0$ we obtain (4).
+:::
+
+In particular, an identity or inequality between expressions formed from finitely many variables
+with linear and lattice operations, and more generally with functions in the classes $H_n$,
+holds in every Banach lattice if it holds for real numbers (Section 2.1 of {cite}`MeyerNieberg1991`).
+In $C(K)$ the calculus is pointwise, by {prf:ref}`thm-homogeneous-calculus`(2) applied to the
+evaluations, and in $L^p(\mu)$ it is pointwise almost everywhere, by uniqueness.
+
+:::{prf:definition} Sums of powers
+:label: def-p-sum
+
+For elements $x_1,\dots,x_n$ of a Banach lattice and $1\leq p<\infty$, $(\sum_i|x_i|^p)^{1/p}$
+is the element $h(x_1,\dots,x_n)$ for the function $h(\xi)=(\sum_i|\xi_i|^p)^{1/p}$ in $H_n$.
+For $p=\infty$ the same expression denotes $|x_1|\vee\dots\vee|x_n|$, which corresponds to
+$h(\xi)=\max_i|\xi_i|$, and for real numbers $a_i$ the expression $(\sum_i|a_i|^p)^{1/p}$
+denotes $\max_i|a_i|$ if $p=\infty$ (pp. 42 and 44 of {cite}`LindenstraussTzafriri1979`).
+:::
+
+:::{prf:lemma} Sums of powers as suprema
+:label: lem-p-sums
+
+Let $E$ be a Banach lattice, $1\leq p,q\leq\infty$ with $1/p+1/q=1$, and $x_1,\dots,x_n\in E$.
+Then
+
+$$
+ \Bigl(\sum_i|x_i|^p\Bigr)^{1/p}=\sup\Bigl\{\sum_ia_ix_i:a_i\in\mathbb{R},\ \Bigl(\sum_i|a_i|^q\Bigr)^{1/q}\leq1\Bigr\}.
+$$
+
+Hence $(\sum_i|x_i+y_i|^p)^{1/p}\leq(\sum_i|x_i|^p)^{1/p}+(\sum_i|y_i|^p)^{1/p}$ for
+$y_1,\dots,y_n\in E$, and $(\sum_i|x_i|^p)^{1/p}\leq(\sum_i|y_i|^p)^{1/p}$ if $|x_i|\leq|y_i|$
+for all $i$. If $z\in E_+$ and $x_i=a_iz$ with $a_i\in\mathbb{R}$, then
+$(\sum_i|x_i|^p)^{1/p}=(\sum_i|a_i|^p)^{1/p}z$. See
+pp. 42–43 of {cite}`LindenstraussTzafriri1979`.
+:::
+
+:::{prf:proof}
+Let $h(\xi)=(\sum_i|\xi_i|^p)^{1/p}$ and let $A$ be the set of the $a\in\mathbb{R}^n$ with
+$(\sum_i|a_i|^q)^{1/q}\leq1$. By Hölder's inequality $h(\xi)=\max_{a\in A}\sum_ia_i\xi_i$ for
+$\xi\in\mathbb{R}^n$. The calculus preserves inequalities, so $h(x_1,\dots,x_n)$ is an upper
+bound of the elements $\sum_ia_ix_i$ with $a\in A$. Let $z$ be another one, and let
+$\varepsilon>0$. There is a finite set $A_0\subseteq A$ such that for every $a\in A$ some
+$b\in A_0$ satisfies $\sum_i|a_i-b_i|\leq\varepsilon$. Then
+$h(\xi)\leq\max_{b\in A_0}\sum_ib_i\xi_i+\varepsilon\max_i|\xi_i|$, so
+$h(x_1,\dots,x_n)\leq z+\varepsilon(|x_1|\vee\dots\vee|x_n|)$. Since $E_+$ is closed,
+$h(x_1,\dots,x_n)\leq z$.
+
+The triangle inequality follows from the formula. If $|x_i|\leq|y_i|$, then for $a\in A$ we have
+$\sum_ia_ix_i\leq\sum_i|a_i|\,|y_i|\leq h(y_1,\dots,y_n)$, the last step by the calculus. The
+last statement holds because $h(a_1\zeta,\dots,a_n\zeta)=h(a_1,\dots,a_n)|\zeta|$ for
+$\zeta\in\mathbb{R}$.
+:::
+
+:::{prf:lemma} Sums of powers in the dual
+:label: lem-dual-p-sums
+
+Let $E$ be a Banach lattice, $1\leq p,q\leq\infty$ with $1/p+1/q=1$, $x_1,\dots,x_n\in E$ and
+$f_1,\dots,f_n\in E^*$. Put $s=(\sum_i|x_i|^p)^{1/p}$ in $E$ and $g=(\sum_i|f_i|^q)^{1/q}$ in
+$E^*$.
+
+1. If $x\in E_+$, then $g(x)$ is the supremum of the numbers $\sum_if_i(y_i)$, where
+   $y_i\in E$ and $(\sum_i|y_i|^p)^{1/p}\leq x$.
+2. $\sum_if_i(x_i)\leq g(s)\leq\|g\|\,\|s\|$.
+3. The norm $\|g\|$ is the supremum of the numbers $\sum_if_i(y_i)$, where $y_i\in E$ and the
+   norm of $(\sum_i|y_i|^p)^{1/p}$ is at most $1$.
+4. The norm $\|s\|$ is the maximum of the numbers $\sum_ik_i(x_i)$, where $k_i\in E^*$ and
+   the norm of $(\sum_i|k_i|^q)^{1/q}$ is at most $1$.
+
+See Proposition 1.d.2(iii) and pp. 47–48 of {cite}`LindenstraussTzafriri1979`.
+:::
+
+:::{prf:proof}
+(1) Let $A$ be the set of the $a\in\mathbb{R}^n$ with $(\sum_i|a_i|^p)^{1/p}\leq1$. By
+{prf:ref}`lem-p-sums`, $g$ is the supremum of the functionals $\sum_ia_if_i$ with $a\in A$,
+hence of the increasing net of the suprema of finitely many of them. Let $a^1,\dots,a^m\in A$
+and $k_j=\sum_ia^j_if_i$. By {prf:ref}`thm-riesz-kantorovich` and induction on $m$, the
+number $(k_1\vee\dots\vee k_m)(x)$ is the supremum of the sums $\sum_jk_j(z_j)$ with
+$z_j\in E_+$ and $\sum_jz_j=x$. Such a sum is $\sum_if_i(y_i)$ with $y_i=\sum_ja^j_iz_j$, and
+{prf:ref}`lem-p-sums` gives
+
+$$
+ \Bigl(\sum_i|y_i|^p\Bigr)^{1/p}\leq\sum_j\Bigl(\sum_i|a^j_iz_j|^p\Bigr)^{1/p}\leq\sum_jz_j=x .
+$$
+
+So $g(x)$ is at most the supremum in (1), again by {prf:ref}`thm-riesz-kantorovich`.
+
+Conversely, let $(\sum_i|y_i|^p)^{1/p}\leq x$. If $x=0$, then $y_i=0$ for all $i$. Otherwise
+identify $E_x$ with a space $C(K)$ in which $x$ is the constant function $1$
+({prf:ref}`prop-principal-ideals` and {prf:ref}`thm-kakutani-am`). Then the $y_i$ are
+functions on $K$ with $(\sum_i|y_i(t)|^p)^{1/p}\leq1$ for all $t\in K$. Let $\varepsilon>0$. By
+compactness there are a continuous partition of unity $p_1,\dots,p_m$ on $K$ and points
+$t_1,\dots,t_m$ in $K$ such that $|y_i-\sum_jy_i(t_j)p_j|\leq\varepsilon$ on $K$ for every $i$.
+Since $(y_i(t_j))_i\in A$,
+
+$$
+ \sum_if_i\Bigl(\sum_jy_i(t_j)p_j\Bigr)=\sum_j\Bigl(\sum_iy_i(t_j)f_i\Bigr)(p_j)\leq\sum_jg(p_j)=g(x),
+$$
+
+and the left-hand side differs from $\sum_if_i(y_i)$ by at most $\varepsilon\sum_i|f_i|(x)$. So
+$\sum_if_i(y_i)\leq g(x)$.
+
+(2) is (1) for $x=s$ and $y_i=x_i$. (3) follows from (1) and
+{prf:ref}`thm-dual-banach-lattice`(2), applied to $g\geq0$.
+
+(4) By (2) these numbers are at most $\|s\|$. Choose a positive $f\in E^*$ with $\|f\|\leq1$ and
+$f(s)=\|s\|$ ({prf:ref}`thm-dual-banach-lattice`(4)). By {prf:ref}`lem-p-sums` the function
+$P(y_1,\dots,y_n)=f((\sum_i|y_i|^p)^{1/p})$ is sublinear on $E^n$. The linear functional
+$a(x_1,\dots,x_n)\mapsto a\|s\|$ on the line through $(x_1,\dots,x_n)$ is dominated by $P$, so
+by {prf:ref}`thm-hahn-banach-sublinear` it has a linear extension to $E^n$ dominated by $P$.
+This extension has the form $(y_1,\dots,y_n)\mapsto\sum_ik_i(y_i)$ with linear functionals $k_i$
+on $E$, and $|k_i(y)|\leq f(|y|)$ for $y\in E$, so $k_i\in E^*$. By (1),
+$(\sum_i|k_i|^q)^{1/q}\leq f$, so its norm is at most $1$, and $\sum_ik_i(x_i)=\|s\|$.
+:::
+
+(sec-complex-banach-lattices)=
+## Complex Banach lattices
+
+:::{prf:definition} Complex Banach lattice
+:label: def-complex-banach-lattice
+
+Let $E$ be a Banach lattice, and let $E_{\mathbb{C}}=\{x+iy:x,y\in E\}$ be the complexification
+of the vector space $E$. The *modulus* of $z=x+iy$ is the element
+
+$$
+ |z|=\bigl(|x|^2+|y|^2\bigr)^{1/2}=\sup_{0\leq\theta\leq2\pi}\bigl((\cos\theta)x+(\sin\theta)y\bigr)
+$$
+
+of $E_+$, and its norm is $\|z\|=\|\,|z|\,\|$. The space $E_{\mathbb{C}}$ with the modulus and
+this norm is called a *complex Banach lattice*, with *real part* $E$. Its positive
+elements are the positive elements of $E$. If $E$ has a property that is defined by the order
+and the norm, for instance if it is Dedekind complete, one says that $E_{\mathbb{C}}$ has it. A
+linear map $E_{\mathbb{C}}\to F_{\mathbb{C}}$ is *positive*, or a *lattice
+homomorphism*, if it maps $E$ into $F$ and its restriction $E\to F$ is positive, or a lattice
+homomorphism. See Propositions 2.2.1 and 2.2.2, Definition 2.2.3 of {cite}`MeyerNieberg1991`,
+Section II.11 of {cite}`Schaefer1974` and p. 43 of {cite}`LindenstraussTzafriri1979`.
+:::
+
+The two expressions for the modulus agree by {prf:ref}`lem-p-sums` with $p=q=2$: the supremum
+there is over the disc $a_1^2+a_2^2\leq1$, which is the convex hull of the circle, so the two
+sets of elements have the same upper bounds. For $C(K)$ and $L^p(\mu)$ one obtains the spaces of
+complex functions with their usual modulus and norm.
+
+:::{prf:proposition} The modulus
+:label: prop-complex-banach-lattice
+
+Let $E$ and $F$ be Banach lattices, $z,w\in E_{\mathbb{C}}$ and $a\in\mathbb{C}$.
+
+1. $|az|=|a|\,|z|$ and $|z+w|\leq|z|+|w|$, and $|z|=0$ only for $z=0$. If $z=x+iy$ with
+   $x,y\in E$, then $|x|\vee|y|\leq|z|\leq|x|+|y|$. With its norm $E_{\mathbb{C}}$ is a complex
+   Banach space.
+2. If $T\colon E\to F$ is positive, its complex-linear extension
+   $T\colon E_{\mathbb{C}}\to F_{\mathbb{C}}$ satisfies $|Tz|\leq T|z|$ and has the same norm as
+   $T\colon E\to F$. If $T$ is a lattice homomorphism, then $|Tz|=T|z|$.
+3. Let $u\in E_+$, $u\neq0$, and identify $E_u$ with $C(K)$ as in
+   {prf:ref}`thm-kakutani-am`. Then
+   $\{z\in E_{\mathbb{C}}:|z|\leq nu\text{ for some }n\in\mathbb{N}\}$ is the space of the
+   continuous complex functions on $K$, with the pointwise modulus.
+4. If $|z|\leq u_1+\dots+u_n$ with $u_j\in E_+$, then $z=z_1+\dots+z_n$ for some
+   $z_j\in E_{\mathbb{C}}$ with $|z_j|\leq u_j$.
+5. For $f\in(E_{\mathbb{C}})^*$ let $g$ and $h$ be the real and imaginary parts of the
+   restriction of $f$ to $E$. Then $f\mapsto g+ih$ is an isometric isomorphism of
+   $(E_{\mathbb{C}})^*$ onto $(E^*)_{\mathbb{C}}$, and
+   $|g+ih|(x)=\sup\{|f(z)|:z\in E_{\mathbb{C}},\ |z|\leq x\}$ for $x\in E_+$.
+
+See Propositions 2.2.1, 2.2.2, 2.2.4 and 2.2.6, and p. 71 of {cite}`MeyerNieberg1991` and
+Section II.11 of {cite}`Schaefer1974`.
+:::
+
+:::{prf:proof}
+(1) The identities and inequalities hold for complex numbers, so they hold in $E$ by the
+calculus of {prf:ref}`thm-homogeneous-calculus`. They show that $\|\cdot\|$ is a norm with
+$\max\{\|x\|,\|y\|\}\leq\|x+iy\|\leq\|x\|+\|y\|$, so $E_{\mathbb{C}}$ is complete.
+
+(2) Let $z=x+iy$. For every $\theta$ the element $(\cos\theta)Tx+(\sin\theta)Ty$ is at most
+$T|z|$, so $|Tz|\leq T|z|$ and $\|Tz\|\leq\|T\|\,\|z\|$. The last statement is
+{prf:ref}`thm-homogeneous-calculus`(2).
+
+(3) By (1), $|x+iy|\leq nu$ for some $n$ if and only if $x,y\in E_u$. The modulus of $x+iy$ is
+the same in $E$ and in $E_u$, by {prf:ref}`thm-homogeneous-calculus`(2) for the inclusion
+$E_u\to E$, and it is pointwise in $C(K)$.
+
+(4) Let $u=\sum_ju_j$; we may assume that $u\neq0$. In the notation of (3), $z$ and the $u_j$
+are functions on $K$ with $|z|\leq1$ and $\sum_ju_j=1$. Take $z_j=zu_j$.
+
+(5) Clearly $f\mapsto g+ih$ is a complex-linear bijection onto $(E^*)_{\mathbb{C}}$. For
+$x,y\in E$ the real part of $f(x+iy)$ is $g(x)-h(y)$. {prf:ref}`lem-dual-p-sums`(1) with
+$p=q=2$ and the functionals $g$ and $-h$ shows that for $x_0\in E_+$ the number $|g+ih|(x_0)$ is
+the supremum of the real parts of $f(z)$ with $|z|\leq x_0$, and by (1) this is the supremum of
+the numbers $|f(z)|$. The supremum over the $x_0\in E_+$ with $\|x_0\|\leq1$ is $\|\,|g+ih|\,\|$
+by {prf:ref}`thm-dual-banach-lattice`(2), and it is $\|f\|$, since $\|z\|=\|\,|z|\,\|$.
+:::
+
+(sec-order-continuous-norms)=
+## Order continuous norms
+
+:::{prf:definition} Order continuous norms and KB-spaces
+:label: def-order-continuous-norm
+
+Let $E$ be a Banach lattice. Its norm is *order continuous* if $\|x_i\|\to0$ for every net
+$x_i\downarrow0$ in $E$ (Definition 2.4.1 of {cite}`MeyerNieberg1991`). The space $E$ is a
+*KB-space* (Kantorovich–Banach space) if every increasing norm bounded sequence in $E_+$
+converges in norm (Definition 4.58 of {cite}`AliprantisBurkinshaw2006`). It is *monotonically
+complete* if every increasing norm bounded net in $E_+$ has a supremum, and it has the
+*Fatou property* if $\|x\|=\sup_i\|x_i\|$ for every net $x_i\uparrow x$ in $E_+$
+(Definition 2.4.18 of {cite}`MeyerNieberg1991`).
+:::
+
+:::{prf:lemma} Disjoint sequences
+:label: lem-disjoint-sequences
+
+Let $E$ be a Banach lattice and $x\in E_+$, and suppose that every sequence of pairwise disjoint
+elements of $[0,x]$ converges to $0$ in norm. If $y_n\in E_+$ and $y_1+\dots+y_n\leq x$ for all
+$n$, then $\|y_n\|\to0$ (Theorems 4.12 and 4.13 of {cite}`AliprantisBurkinshaw2006`).
+:::
+
+:::{prf:proof}
+We may assume that $x\neq0$. The proof uses the $k$-disjoint sequences of Fremlin, as in the
+proof of Theorem 4.12 of {cite}`AliprantisBurkinshaw2006`. For $k\geq2$ call a sequence $(u_n)$ in
+$[0,x]$ *$k$-disjoint* if $u_{n_1}\wedge\dots\wedge u_{n_k}=0$ whenever $n_1<\dots<n_k$. We
+show by induction on $k$ that every $k$-disjoint sequence in $[0,x]$ converges to $0$ in norm.
+For $k=2$ this is the hypothesis. Let it hold for $k$, let $(u_n)$ be $(k+1)$-disjoint and
+$0<\varepsilon<1$. Put $s_n=\varepsilon^{-1}\sum_{i<n}u_i$ and
+
+$$
+ v_n=(u_n-s_n-\varepsilon x)^+,\qquad w_n=u_n\wedge s_n .
+$$
+
+For $n<m$ we have $v_m\leq(x-\varepsilon^{-1}u_n)^+=\varepsilon^{-1}(\varepsilon x-u_n)^+$ and
+$v_n\leq(u_n-\varepsilon x)^+$, so $v_n\wedge v_m=0$. By
+{prf:ref}`prop-vector-lattice-rules`(4), for $n_1<\dots<n_k$
+
+$$
+ w_{n_1}\wedge\dots\wedge w_{n_k}\leq u_{n_1}\wedge\dots\wedge u_{n_k}\wedge s_{n_1}
+ \leq\varepsilon^{-1}\sum_{i<n_1}u_{n_1}\wedge\dots\wedge u_{n_k}\wedge u_i=0 .
+$$
+
+So $(v_n)$ is $2$-disjoint and $(w_n)$ is $k$-disjoint, and both converge to $0$ in norm. Since
+$u_n=w_n+(u_n-s_n)^+\leq w_n+v_n+\varepsilon x$, we get $\limsup_n\|u_n\|\leq\varepsilon\|x\|$,
+and $\varepsilon$ is arbitrary.
+
+Now let $(y_n)$ be as in the lemma, let $k\in\mathbb{N}$ and $u_n=(y_n-\frac1{k+1}x)^+$.
+Identify $E_x$ with a space $C(K)$ in which $x$ is the constant function $1$
+({prf:ref}`prop-principal-ideals` and {prf:ref}`thm-kakutani-am`). If $k+1$ of the
+functions $u_n$ were positive at a point of $K$, the sum of the corresponding $y_n$ would be
+greater than $1$ there. So $(u_n)$ is $(k+1)$-disjoint, and $\|u_n\|\to0$. Since
+$y_n\leq u_n+\frac1{k+1}x$, it follows that $\limsup_n\|y_n\|\leq\frac1{k+1}\|x\|$ for every
+$k$.
+:::
+
+:::{prf:theorem} Order continuity of the norm
+:label: thm-order-continuous-norm
+
+For a Banach lattice $E$ the following are equivalent.
+
+1. The norm of $E$ is order continuous.
+2. Every increasing order bounded sequence in $E$ converges in norm.
+3. Every order bounded sequence of pairwise disjoint elements of $E_+$ converges to $0$ in
+   norm.
+4. $E$ is $\sigma$-Dedekind complete, and $\|x_n\|\to0$ for every sequence $x_n\downarrow0$
+   in $E$.
+5. Every order interval of $E$ is weakly compact.
+6. $E$ is an ideal of $E^{**}$.
+7. Every positive functional on $E$ is order continuous.
+
+In this case $E$ is Dedekind complete, and every increasing order bounded net in $E$ converges
+in norm to its supremum. See Theorem 2.4.2 of {cite}`MeyerNieberg1991`, Theorems 4.9
+and 4.14, Corollary 4.10 of {cite}`AliprantisBurkinshaw2006` and Proposition 1.a.8 and
+Theorem 1.b.16 of {cite}`LindenstraussTzafriri1979`.
+:::
+
+:::{prf:proof}
+(1)$\Rightarrow$(2). Let $(x_n)$ be increasing with an upper bound, and let $D$ be the set of
+all upper bounds of $(x_n)$. If $y,y'\in D$, then $y\wedge y'\in D$, so the elements $y-x_n$
+with $y\in D$ and $n\in\mathbb{N}$ form a decreasing net in $E_+$. If $0\leq z\leq y-x_n$ for
+all $y\in D$ and all $n$, then $y-z\in D$ for all $y\in D$, so $y-kz\in D$ for all
+$k\in\mathbb{N}$ and $kz\leq y-x_1$; since $E$ is Archimedean, $z=0$. Hence the infimum of the
+net is $0$. By (1), for $\varepsilon>0$ there are $y\in D$ and $n$ with
+$\|y-x_n\|\leq\varepsilon$, and then $\|x_m-x_n\|\leq\varepsilon$ for $m\geq n$. So $(x_n)$ is a
+Cauchy sequence.
+
+(2) *implies* (1), (4) *and the last statement.* Let $(x_i)$ be an increasing order
+bounded net. If it were not a Cauchy net, there would be $\varepsilon>0$ and indices
+$i_1\leq i_2\leq\dots$ with $\|x_{i_{n+1}}-x_{i_n}\|\geq\varepsilon$ for all $n$, against (2).
+So it converges in norm, and the limit is its supremum ({prf:ref}`prop-lattice-norm`(3)).
+Applying this to the finite suprema of the elements of an order bounded set we see that $E$ is
+Dedekind complete. If $x_i\downarrow0$, then $-x_i\uparrow0$ and the net $(-x_i)_{i\geq i_0}$ is
+order bounded, so $\|x_i\|\to0$. This gives (1) and (4).
+
+(4)$\Rightarrow$(2). If $(x_n)$ is increasing and order bounded, then it has a supremum $x$, and
+$x-x_n\downarrow0$.
+
+(2)$\Leftrightarrow$(3). Let $(x_n)$ be a sequence of pairwise disjoint elements of $[0,x]$. By
+{prf:ref}`prop-vector-lattice-rules`(4) and (5),
+$x_1+\dots+x_n=x_1\vee\dots\vee x_n\leq x$, so under (2) the series $\sum_nx_n$ converges and
+$\|x_n\|\to0$. Conversely, let (3) hold and let $(x_n)$ be increasing and order bounded. If
+$(x_n)$ does not converge, then after passing to a subsequence $\|x_{n+1}-x_n\|\geq\varepsilon$
+for some $\varepsilon>0$ and all $n$. But the elements $y_n=x_{n+1}-x_n$ are positive, and their
+partial sums $x_{n+1}-x_1$ have a common upper bound, so $\|y_n\|\to0$ by
+{prf:ref}`lem-disjoint-sequences`, a contradiction.
+
+(1)$\Leftrightarrow$(7). If $f$ is a positive functional, it is continuous, so (1) implies
+$f(x_i)\downarrow0$ for $x_i\downarrow0$. Conversely, let (7) hold and $x_i\downarrow0$. Every
+element of $E^*$ is a difference of positive functionals, so the increasing net $(-x_i)$
+converges weakly to $0$. The cone $E_+$ is normal, so it converges in norm by Dini's theorem
+({prf:ref}`thm-dini-normal-cone`).
+
+(2)$\Rightarrow$(5). It is enough to consider $[0,x]$ with $x\in E_+$. This set is convex and
+norm closed, hence weakly closed ({prf:ref}`thm-mazur`). Let $f\in E^*$. By James's theorem
+({prf:ref}`thm-james`) it is enough to show that $f$ attains its supremum on $[0,x]$, which
+is $f^+(x)$. Choose $y_n\in[0,x]$ with $f(y_n)\geq f^+(x)-2^{-n}$. Since $f=f^+-f^-$,
+
+$$
+ f^+(x-y_n)+f^-(y_n)=f^+(x)-f(y_n)\leq2^{-n},
+$$
+
+and both terms on the left are at least $0$. As we have seen, $E$ is Dedekind complete. Let
+$z_n=\sup_{k\geq n}y_k$. The elements $y_n\vee\dots\vee y_m$ converge in norm to $z_n$ as
+$m\to\infty$, and $f^-(y_n\vee\dots\vee y_m)\leq\sum_{k=n}^mf^-(y_k)$, so $f^-(z_n)\leq2^{1-n}$.
+Also $f^+(x-z_n)\leq f^+(x-y_n)\leq2^{-n}$. The sequence $(z_n)$ in $[0,x]$ is decreasing, so it
+converges in norm to some $z\in[0,x]$, and $f^-(z)=0=f^+(x-z)$. Hence $f(z)=f^+(z)=f^+(x)$.
+
+(5)$\Rightarrow$(6). Let $x\in E_+$ and $\Phi\in E^{**}$ with $0\leq\Phi\leq x$. We claim that
+$\Phi$ is in the weak* closure of the convex set $[0,x]\subseteq E$. Otherwise, by
+{prf:ref}`thm-separation` for the weak* topology and
+{prf:ref}`prop-weak-continuous-functionals`, there is $f\in E^*$ with
+$\Phi(f)>\sup\{f(y):y\in[0,x]\}=f^+(x)$; but $\Phi(f)\leq\Phi(f^+)\leq f^+(x)$. The weak*
+topology of $E^{**}$ induces on $E$ the weak topology, so by (5) the set $[0,x]$ is weak*
+compact, hence weak* closed, and $\Phi\in E$. If $\Psi\in E^{**}$ and $|\Psi|\leq|y|$ with
+$y\in E$, then $\Psi^+$ and $\Psi^-$ are between $0$ and $|y|$, so $\Psi\in E$.
+
+(6)$\Rightarrow$(5). Let $x\in E_+$. By (6), $[0,x]$ is also the order interval between $0$ and
+$x$ in $E^{**}$. This is norm bounded and weak* closed, so it is weak* compact by the
+Banach–Alaoglu theorem, and so $[0,x]$ is weakly compact.
+
+(5)$\Rightarrow$(2). Let $(x_n)$ be increasing in an order interval, and let $x$ be a weak
+cluster point of it. For positive $f\in E^*$ the sequence $(f(x_n))$ is increasing and bounded,
+so it converges to $f(x)$. Hence $x_n\rightharpoonup x$, and $x_n\to x$ in norm by
+{prf:ref}`thm-dini-normal-cone`.
+:::
+
+By {prf:ref}`thm-order-continuous-norm`(2), a closed vector sublattice of a Banach lattice
+with order continuous norm has order continuous norm.
+
+:::{prf:proposition} Monotone completeness
+:label: prop-monotonically-complete
+
+Let $E$ be a Banach lattice and $F$ a normed vector lattice.
+
+1. If $E$ is monotonically complete, then it is Dedekind complete.
+2. The Banach lattice $F^*$ is monotonically complete and has the Fatou property.
+3. If $E$ is a KB-space, then every increasing norm bounded net in $E_+$ converges in norm to
+   its supremum. So a KB-space is monotonically complete and has the Fatou property, and its norm
+   is order continuous.
+
+See Proposition 2.4.19 of {cite}`MeyerNieberg1991` and the remarks after
+Definition 4.58 of {cite}`AliprantisBurkinshaw2006`.
+:::
+
+:::{prf:proof}
+(1) Let $A$ be a non-empty set with an upper bound $y$, and let $a\in A$. The elements $b-a$,
+where $b$ is the supremum of $a$ and of finitely many elements of $A$, form an increasing net in
+$[0,y-a]$, which is norm bounded. If $s$ is its supremum, then $s+a=\sup A$. Infima are obtained
+by passing to negatives.
+
+(2) Let $(f_i)$ be an increasing net of positive functionals with $\|f_i\|\leq M$. For
+$x\in E_+$ let $f(x)=\sup_if_i(x)\leq M\|x\|$. This is additive on $E_+$, so it extends to a
+positive functional $f$ with $|f(x)|\leq f(|x|)\leq M\|x\|$. Clearly $f=\sup_if_i$ and
+$\|f\|\leq\sup_i\|f_i\|\leq\|f\|$. This proves both statements.
+
+(3) As in the proof of {prf:ref}`thm-order-continuous-norm`, an increasing net in $E_+$ that
+is not a Cauchy net contains an increasing sequence that is not a Cauchy sequence. So in a
+KB-space every increasing norm bounded net in $E_+$ converges in norm, and its limit is its
+supremum. Hence the first two statements hold. An increasing order bounded sequence $(x_n)$
+converges in norm, because $(x_n-x_1)$ does, so the norm is order continuous by
+{prf:ref}`thm-order-continuous-norm`.
+:::
+
+:::{prf:theorem} KB-spaces and the bidual
+:label: thm-kb-space
+
+A Banach lattice $E$ is a KB-space if and only if it is a band of $E^{**}$. In particular, every
+reflexive Banach lattice is a KB-space. See Theorem 2.4.12 of {cite}`MeyerNieberg1991` and
+Theorem 4.60 of {cite}`AliprantisBurkinshaw2006`.
+:::
+
+:::{prf:proof}
+Let $E$ be a KB-space. Its norm is order continuous, so $E$ is an ideal of $E^{**}$
+({prf:ref}`thm-order-continuous-norm`). Let $A\subseteq E$ be a non-empty set with supremum
+$\Phi$ in $E^{**}$, and let $a\in A$. The elements $b-a$, where $b$ is the supremum of $a$ and
+of finitely many elements of $A$, form an increasing net in $E_+$ with supremum $\Phi-a$ in
+$E^{**}$, and it is norm bounded. By {prf:ref}`prop-monotonically-complete`(3) it
+converges in norm to some $y\in E$, and $y=\Phi-a$ by {prf:ref}`prop-lattice-norm`(3),
+applied in $E^{**}$. So $\Phi\in E$.
+
+Conversely, let $E$ be a band of $E^{**}$ and $(x_n)$ an increasing norm bounded sequence in
+$E_+$. By {prf:ref}`prop-monotonically-complete`(2) it has a supremum $\Phi$ in $E^{**}$,
+and $\Phi\in E$ because $E$ is a band. So $(x_n)$ is order bounded in $E$. Since $E$ is an ideal
+of $E^{**}$, its norm is order continuous, and $(x_n)$ converges in norm
+({prf:ref}`thm-order-continuous-norm`).
+:::
+
+A Banach lattice is a KB-space if and only if it is weakly sequentially complete (see
+{prf:ref}`prop-ell1`), that is, every sequence $(x_n)$ in it for which $(f(x_n))$
+converges for every $f\in E^*$ converges weakly; and also if and only if it has no closed vector
+sublattice that is lattice isomorphic to $c_0$ (Theorem 4.60 of {cite}`AliprantisBurkinshaw2006`).
+
+:::{prf:example}
+:label: ex-order-continuity
+
+For $1\leq p<\infty$ the space $L^p(\mu)$ is a KB-space: an increasing norm bounded sequence of
+positive functions converges almost everywhere to a function in $L^p(\mu)$ by the monotone
+convergence theorem, and then in norm by the dominated convergence theorem.
+
+The norm of $c_0$ is order continuous by {prf:ref}`thm-order-continuous-norm`(2), since an
+increasing order bounded sequence converges uniformly. But $c_0$ is not a KB-space, and not
+monotonically complete, because the sequence $(e_1+\dots+e_n)_n$ has no upper bound in $c_0$.
+
+The space $\ell^\infty$ is the dual of $\ell^1$, so it is monotonically complete and has the
+Fatou property. Its norm is not order continuous: the unit vectors $e_n$ are pairwise disjoint
+and lie in the order interval between $0$ and the constant sequence $1$.
+
+If $K$ is an infinite compact Hausdorff space, the norm of $C(K)$ is not order continuous.
+Indeed, $K$ has a sequence of pairwise disjoint non-empty open subsets, and so there are
+pairwise disjoint functions $f_n\in C(K)$ with $0\leq f_n\leq1$ and $\|f_n\|=1$. A positive
+functional on $C(K)$ need not be order continuous: on $C([0,1])$ the functions
+$f_n(t)=\max\{0,1-nt\}$ satisfy $f_n\downarrow0$, but $f_n(0)=1$ for all $n$.
+:::
+
+(sec-p-convex-lattices)=
+## Convexity and concavity
+
+:::{prf:definition} Convexity and concavity
+:label: def-p-convex-lattice
+
+Let $E$ be a Banach lattice and $1\leq p\leq\infty$. It is *$p$-convex* if there is a
+constant $M$ such that
+
+$$
+ \Bigl\|\Bigl(\sum_i|x_i|^p\Bigr)^{1/p}\Bigr\|\leq M\Bigl(\sum_i\|x_i\|^p\Bigr)^{1/p}
+$$
+
+for all finite families $x_1,\dots,x_n$ in $E$, and *$p$-concave* if there is a constant
+$M$ such that
+
+$$
+ \Bigl(\sum_i\|x_i\|^p\Bigr)^{1/p}\leq M\Bigl\|\Bigl(\sum_i|x_i|^p\Bigr)^{1/p}\Bigr\|
+$$
+
+for all such families; we then also say that $E$ is $p$-convex, or $p$-concave, *with
+constant* $M$ (Definition 1.d.3 of {cite}`LindenstraussTzafriri1979`).
+:::
+
+Every Banach lattice is $1$-convex and $\infty$-concave with constant $1$. The space $L^p(\mu)$
+is $p$-convex and $p$-concave with constant $1$, since for $p<\infty$ both sides are equal to
+$(\int\sum_i|f_i|^p\,d\mu)^{1/p}$. It follows from the definitions that the Banach lattices that
+are $\infty$-convex with constant $1$ are the AM-spaces, and those that are $1$-concave with
+constant $1$ are the AL-spaces. If $E$ is $p$-convex with constant $M$ and $1\leq r\leq p$, then
+$E$ is $r$-convex with constant $M$, and if $E$ is $p$-concave with constant $M$ and
+$p\leq r\leq\infty$, then $E$ is $r$-concave with constant $M$
+(Proposition 1.d.5 of {cite}`LindenstraussTzafriri1979`).
+
+:::{prf:theorem} Duality of convexity and concavity
+:label: thm-convexity-duality
+
+Let $E$ be a Banach lattice, $1\leq p,q\leq\infty$ with $1/p+1/q=1$, and $M\geq0$. Then $E$ is
+$p$-convex with constant $M$ if and only if $E^*$ is $q$-concave with constant $M$, and $E$ is
+$p$-concave with constant $M$ if and only if $E^*$ is $q$-convex with constant $M$
+(Proposition 1.d.4 of {cite}`LindenstraussTzafriri1979`).
+:::
+
+:::{prf:proof}
+Let $f_1,\dots,f_n\in E^*$ and $g=(\sum_i|f_i|^q)^{1/q}$.
+
+Let $E$ be $p$-convex with constant $M$, and $0<\varepsilon<1$. Choose $x_i\in E$ with
+$\|x_i\|\leq1$ and $f_i(x_i)\geq(1-\varepsilon)\|f_i\|$, and $a_i\geq0$ with
+$(\sum_ia_i^p)^{1/p}\leq1$ and $\sum_ia_i\|f_i\|=(\sum_i\|f_i\|^q)^{1/q}$. By
+{prf:ref}`lem-dual-p-sums`(2)
+
+$$
+ (1-\varepsilon)\Bigl(\sum_i\|f_i\|^q\Bigr)^{1/q}\leq\sum_if_i(a_ix_i)
+ \leq\|g\|\,\Bigl\|\Bigl(\sum_i|a_ix_i|^p\Bigr)^{1/p}\Bigr\|\leq M\|g\| .
+$$
+
+So $E^*$ is $q$-concave with constant $M$.
+
+Let $E$ be $p$-concave with constant $M$. Let $y_1,\dots,y_n\in E$ be such that the norm of
+$(\sum_i|y_i|^p)^{1/p}$ is at most $1$. By Hölder's inequality
+
+$$
+ \sum_if_i(y_i)\leq\Bigl(\sum_i\|f_i\|^q\Bigr)^{1/q}\Bigl(\sum_i\|y_i\|^p\Bigr)^{1/p}
+ \leq M\Bigl(\sum_i\|f_i\|^q\Bigr)^{1/q} .
+$$
+
+By {prf:ref}`lem-dual-p-sums`(3) the left-hand sides have the supremum $\|g\|$, so $E^*$ is
+$q$-convex with constant $M$.
+
+For the converse implications apply these statements to $E^*$: if $E^*$ is $q$-concave with
+constant $M$, then $E^{**}$ is $p$-convex with constant $M$, and if $E^*$ is $q$-convex with
+constant $M$, then $E^{**}$ is $p$-concave with constant $M$. By
+{prf:ref}`thm-dual-banach-lattice`(5) and {prf:ref}`thm-homogeneous-calculus`(2) these properties
+pass to $E$.
+:::
