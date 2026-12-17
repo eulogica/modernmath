@@ -189,6 +189,7 @@ stem	primary	secondary	note
 46-functional-analysis/03-extreme-points	46A55	46B20	the Krein–Milman theorem, not the Krein–Milman property (46B22)
 46-functional-analysis/68-choquet-theory	46A55	52A07	
 46-functional-analysis/69-boundary-measures	46A55	28A12 28C15 03E35	
+46-functional-analysis/71-simplicial-function-spaces	46A55	28A05 46E15 54H05	
 46-functional-analysis/04-normed-spaces	46B03	47B01	
 46-functional-analysis/05-classical-spaces	46B25	46E30 46E15	
 46-functional-analysis/06-finite-dimension	46B20		
@@ -207,6 +208,7 @@ stem	primary	secondary	note
 46-functional-analysis/19-banach-descriptive	46B20	03E15 54H05	judgement call: Banach or descriptive primary
 46-functional-analysis/62-ordered-banach-spaces	46B40	46B50 46B25	cones in Banach spaces, not Banach lattices (46B42)
 46-functional-analysis/70-banach-lattices	46B42	46A40 47B60 47B65	after ordered Banach spaces, which it uses
+46-functional-analysis/72-free-banach-lattices	46B42	46A40 46M15 46M40	
 46-functional-analysis/20-hilbert-spaces	46C05		
 46-functional-analysis/64-bilipschitz-derivatives	46G05	03E15 46T20	
 46-functional-analysis/21-banach-algebras	46H05	46J05 47A10	
