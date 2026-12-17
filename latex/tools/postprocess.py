@@ -265,11 +265,18 @@ ITEMS = labelled_items()
 
 
 def anchor_equations_and_items(pages):
-    """plasTeX numbers equations in its own way, not as the PDF does, and the pages show
-    no number on them; it gives an anchor to the first label of a display only, and none
-    to a labelled \\item. Show on each labelled equation its number in the PDF, give
-    references to equations and items that number, and give every label an anchor."""
+    """plasTeX numbers equations in its own way, not as the PDF does: it writes its number
+    beside an equation environment, and none on an align. It gives an anchor to the first
+    label of a display only, and none to a labelled \\item. Show on each labelled equation
+    its number in the PDF, give references to equations and items that number, and give
+    every label an anchor."""
     for soup in pages.values():
+        for span in soup.select("div.equation .equation_label") if NUMBERS else ():
+            number = NUMBERS.get(span.find_parent("div", class_="equation").get("id"))
+            if number:
+                span.string = number
+            else:  # no label: the number in the PDF is not known, and nothing refers to it
+                span.decompose()
         for div in soup.find_all("div", class_="displaymath"):
             labels = [l for s in div.find_all(string=True) for l in LABEL_RE.findall(s)]
             for s in list(div.find_all(string=True)):
