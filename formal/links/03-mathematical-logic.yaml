@@ -2568,9 +2568,10 @@ def:stage-evaluation:
   - decl: Nat.Partrec.Code.evaln
     match: definition
     note: >-
-      evaln s c x is the value φ_{e,s}(x) of the entry, for the code c with
-      number e, as an element of Option ℕ, with none for ↑. The formulas are the
-      same; the guard n ≤ k at stage k + 1 is the condition x < s.
+      For the code c with number e, evaln s c x is the value at x of the function
+      that the entry computes from the index e in s stages, as an element of
+      Option ℕ, with none for ↑. The formulas are the same; the guard n ≤ k at
+      stage k + 1 is the condition x < s.
     checked: 2026-12-17
 
 prop:stage-evaluation-basic:
@@ -2895,8 +2896,9 @@ def:enumerable-set:
       REPred p says that the partial function into the type with one element that
       is defined exactly at the elements with p is partial recursive. By
       Partrec.dom_re this agrees with the domains of partial recursive functions.
-      The sets W_e and W_{e,s} have no names in Mathlib; they are the domains of
-      Nat.Partrec.Code.eval and Nat.Partrec.Code.evaln.
+      The enumerable set with index e and its part found in s stages have no
+      names in Mathlib; they are the domains of Nat.Partrec.Code.eval and
+      Nat.Partrec.Code.evaln for the code with number e.
     checked: 2026-12-17
 
 prop:computable-set-closure:
