@@ -98,9 +98,9 @@ class at `/msc/<code>/`, and a link to the entry in the interactive page
 breadcrumb at the top of the page: on the LaTeX site down to the subject of the primary
 code (`crumbs_html`), on the MyST site the theme's own, down to the sub-area.
 
-The page of a class that holds no entry, is no area and is not in `SUBJECT_HUBS`
-(`tools/pages.py`) carries `noindex,follow`: it only repeats MSC2020. The others are in
-the sitemap (`tools/sitemap.py`).
+The sitemap (`tools/sitemap.py`) lists the classes that hold an entry, the areas and
+`SUBJECT_HUBS` (`tools/pages.py`). The pages of the other classes only repeat MSC2020 and
+are left out of it, but search engines may show them.
 
 ## Updating
 
