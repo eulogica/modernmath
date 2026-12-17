@@ -46,7 +46,7 @@ TYPE_LABEL = {"see also": "see also", "see mainly": "see mainly", "for ... see":
 KIND = {0: "Root", 1: "Area", 2: "Sub-area", 3: "Subject", 4: "Entry"}
 CHILDREN = {0: "Areas", 1: "Sub-areas", 2: "Subjects", 3: "Entries of ModernMath"}
 # Classes that ModernMath's other domains forward to: pages that readers arrive at from
-# outside, so search engines keep them even while they hold no entry.
+# outside, so they are in the sitemap even while they hold no entry.
 SUBJECT_HUBS = {
     "03B38", "03B70", "03Cxx", "03Dxx", "03E15", "03Exx", "03Fxx", "03G30", "03Gxx",
     "05-XX", "05D10", "05Exx", "06Axx", "08-XX", "08Axx", "13-XX", "14-XX", "18Gxx",
@@ -142,10 +142,10 @@ class Tree:
         return [e["source"] for e in self.inc.get(code, []) if e["type"] == msc.SECONDARY]
 
     def is_hub(self, code):
-        """Whether the page of a class is for search engines: an area, a class of
-        SUBJECT_HUBS, or a class that holds entries or is a secondary code of one. Those
-        pages are in the sitemap (sitemap.py). The others, most of MSC2020, only repeat its
-        title and its place in the tree: they stay open to readers and are marked noindex."""
+        """Whether the page of a class is in the sitemap (sitemap.py): an area, a class of
+        SUBJECT_HUBS, or a class that holds entries or is a secondary code of one. The
+        others, most of MSC2020, only repeat its title and its place in the tree; search
+        engines may still show them, since readers arrive at ModernMath from them."""
         return bool(self.node[code]["rank"] == 1 or code in SUBJECT_HUBS
                     or self.entries_under(code) or self.secondary_of(code))
 
@@ -387,7 +387,6 @@ def page(t, code, guide=None):
     xr += "</section>"
     blocks.append(xr)
     title_plain = plain(t.title(code))
-    robots = "" if t.is_hub(code) else '\n<meta name="robots" content="noindex,follow">'
     tab = f"{code} {title_plain}"
     description = f"{tab}: its place in the tree of ModernMath (MSC2020), its children and its cross-references."
     heading = f'<h1><span class="code">{esc(code)}</span> {tex(t.title(code))}</h1>'
@@ -400,7 +399,7 @@ def page(t, code, guide=None):
     return f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(tab)} · ModernMath</title>
-<meta name="description" content="{esc(description)}">{robots}
+<meta name="description" content="{esc(description)}">
 {breadcrumb_json(t, code, url(code))}
 <link rel="icon" href="/favicon.ico">
 <link rel="stylesheet" href="{BASE}msc.css">

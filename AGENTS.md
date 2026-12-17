@@ -211,11 +211,12 @@ statements), and the context of the entry. Keep that list in step with the state
 See `msc/README.md`, which also
 gives the licence of MSC2020 (CC BY-NC-SA 4.0).
 
-Search engines are told which pages to show. The page of a class that holds no entry
-and is no subject hub (`SUBJECT_HUBS` in `msc/tools/pages.py`) is marked `noindex`; the
-same rule, `Tree.is_hub`, chooses the classes in the sitemap. On the LaTeX site, the page
-of an entry or of an area's introduction names its page in the MyST version as the
-canonical one and links to it. The tag page of a statement with a name has that name in
+Search engines are told which pages to show. The sitemap lists the classes that hold an
+entry, the areas and the subject hubs (`Tree.is_hub` and `SUBJECT_HUBS` in
+`msc/tools/pages.py`); the pages of the other classes are left out of it, but not marked
+`noindex`, since readers arrive from search results at some of them. On the LaTeX site,
+the page of an entry, of an area or of its introduction names its page in the MyST version
+as the canonical one and links to it. The tag page of a statement with a name has that name in
 its title; the other tag pages (unnamed statements, sections, equations, items, figures
 and tables) are marked `noindex`, and stay permanent addresses to cite.
 
