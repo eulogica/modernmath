@@ -393,7 +393,12 @@ way upstream").
   first entry of each of its strands, one per sub-area, in a `% strand:` line, and
   an entry belongs to the strand of the entry before it. In
   `myst/index.md` the line `% map-of-the-encyclopaedia` marks where the map
-  goes; on the LaTeX site `postprocess.py` puts it under the title.
+  goes, and `myst/tools/site_map.py` writes the data into the line
+  `const DATA = null;` of the widget at build time; on the LaTeX site
+  `postprocess.py` puts the map under the title, with its data in the page. Never
+  write large data into the body of a directive, on one line or on many: mystmd parses the
+  body as Markdown first, in a time that grows much faster than its length (with 1 MB
+  of data in `index.md` the build took 51 minutes).
 * The same files build with two engines:
   * Sphinx (older engine, configured in `myst/conf.py`):
     `cd myst && ./build.sh` → `_site/myst/index.html`.
@@ -573,7 +578,9 @@ way upstream").
   front page (`myst/widgets/search-box.mjs`, where `% search-of-modernmath` stands in
   `myst/index.md`). Each result links to every view that shows it. Nothing in it is
   edited by hand: a new view loads `/search/search.js` and calls `MMSearch.attach` on
-  its search box (the head of `search.js` gives the options).
+  its search box (the head of `search.js` gives the options). Ctrl K and the search
+  button of the MyST site open the same search (`head_tags.py` adds the script to every
+  MyST page); a query that finds nothing is tried again with its typing errors corrected.
 * `latex/tools/copies.py` publishes each entry as Markdown at the address of its page with
   `.md` for the last `/`, and the data of all statements at `/data/statements.json`. The
   guide describes both for their readers ("Copies for programs"): a change of the form of

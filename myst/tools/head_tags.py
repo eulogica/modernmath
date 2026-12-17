@@ -42,6 +42,9 @@ the social card), og:url, a canonical link where the page has none, and the
 home-screen icon. Pages that forward to another address, pages that already have
 Open Graph tags and the "Page not found" page are left alone.
 
+Every MyST page also loads the search of ModernMath, /search/search.js, which the search
+button of the theme and Ctrl K open.
+
 Usage (from myst/, as in .github/workflows/build.yml):
     python3 tools/head_tags.py SITE
     python3 tools/head_tags.py --rest SITE      (from the repository's root folder)
@@ -89,6 +92,9 @@ KEEP_TITLE = (
     'new MutationObserver(keep).observe(document.head,'
     '{childList:true,subtree:true,characterData:true})})()</script>'
 )
+
+# The search of ModernMath (latex/tools/search.js), behind Ctrl K and the search button.
+SEARCH = '<script id="mm-search-script" src="/search/search.js" defer></script>'
 
 LONGEST = 300   # characters of a description taken from an opening
 ENOUGH = 120    # a first sentence shorter than this is followed by the next, if it fits
@@ -349,7 +355,7 @@ def main():
                  meta("name", "twitter:card", "summary_large_image"),
                  f'<link rel="canonical" href="{url}"/>',
                  '<link rel="apple-touch-icon" href="/apple-touch-icon.png"/>',
-                 SAME_TAB]
+                 SAME_TAB, SEARCH]
         if relative in copies:
             copy, changed = copies[relative]
             tags.append(f'<link rel="alternate" type="text/markdown" href="{copy}"/>')

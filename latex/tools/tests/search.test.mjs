@@ -351,3 +351,29 @@ test("an insertion, a deletion and a reordering of equal length are each refused
     assert.equal(S.status().text, "ready", what);
   }
 });
+
+test("typing errors and questions find what they mean, and say so", async () => {
+  const { S } = boot(deployed(INDEX, TEXT));
+  const queries = { "hopkins levitzky": /Hopkins/, "wederburn artin": /Wedderburn/, "what is a polish group": /Polish group/i,
+    "definition of amenabel group": /amenable/i, "krein millman": /Krein/ };
+  for (const read of [() => S.load(), () => S.loadText()]) {
+    await read();
+    for (const [q, title] of Object.entries(queries)) {
+      const rs = S.find(q);
+      assert.ok(rs.slice(0, 5).some((r) => title.test(r.title)), `${q}: ${rs.slice(0, 5).map((r) => r.title).join("; ")}`);
+    }
+  }
+  assert.equal(S.find("hopkins levitzky").query, "hopkins levitzki");
+  assert.equal(S.find("what is a polish group")[0].kind, "definition");
+  const start = Date.now();
+  S.find("hopkkins levitzzky theorrem");
+  assert.ok(Date.now() - start < 2000);
+});
+
+test("a query that finds something is never changed, and nonsense finds nothing", async () => {
+  const { S } = boot(deployed(INDEX, TEXT));
+  await S.loadText();
+  for (const q of ["compact group", "Theorem 32.47", "hopkins levitzki", "banach", "exact pointclasses"]) assert.equal(S.find(q).query, undefined, q);
+  for (const q of ["qqxyzzyqq", "9999999", "the", ""]) assert.equal(S.find(q).query, undefined, q);
+  assert.equal(S.find("qqxyzzyqq").length, 0);
+});
