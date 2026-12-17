@@ -11,7 +11,9 @@ under its title (place_markdown() and place_html()). This script writes, into SI
     the hyphen classes such as 46-01, which cross-references can point to): its
     place in the tree, all its children (for a subject, the entries of ModernMath
     placed under it, msc/entries.tsv), its note, the cross-references from it and
-    to it, and a drawing of its neighbourhood in the cross-reference graph;
+    to it, and a drawing of its neighbourhood in the cross-reference graph; for the
+    classes of msc/guides.yaml, all this follows a reading guide, what the subject is
+    and the entries to start with;
   * /msc/, the interactive tree and cross-reference graph (msc/tools/viewer.html);
   * /msc/data/: msc.sqlite, msc-tree.json and msc-crossref.json (msc.py build), and
     the compact msc.json that the interactive page reads.
@@ -35,6 +37,7 @@ sys.path.insert(0, str(HERE.parents[1] / "latex" / "tools"))
 import msc  # noqa: E402
 import site_map  # noqa: E402
 
+GUIDES = HERE.parent / "guides.yaml"
 SITE_URL = "https://modernmath.com"
 BASE = "/msc/"
 TYPE_CLASS = {"see also": "t-also", "see mainly": "t-mainly", "for ... see": "t-for"}
@@ -263,7 +266,41 @@ def neighbourhood(t, code):
             f'{heads}{"".join(parts)}</svg>')
 
 
-def page(t, code):
+GUIDE_LINK = re.compile(r"\[([^\]]+)\]\(([^)\s]+)\)")
+
+
+def guides(t):
+    """The reading guides of msc/guides.yaml, by class, checked against the tree."""
+    import yaml
+    found = yaml.safe_load(GUIDES.read_text(encoding="utf-8"))
+    for code, guide in found.items():
+        if code not in t.node:
+            raise ValueError(f"{GUIDES.name}: {code} is not a class of MSC2020")
+        linked = [stem for text in guide["about"] for _, stem in GUIDE_LINK.findall(text)]
+        linked += [e["entry"] for group in guide["start"] for e in group["entries"]]
+        unknown = [stem for stem in linked if stem not in t.entries]
+        if unknown:
+            raise ValueError(f"{GUIDES.name}: {code} links to unknown entries: {', '.join(unknown)}")
+        if len(guide["description"]) > 160:
+            raise ValueError(f"{GUIDES.name}: the description of {code} is longer than 160 characters")
+    return found
+
+
+def guide_html(t, code, guide):
+    """What a subject is and the entries to start with, above its place in the tree."""
+    def linked(text):
+        return GUIDE_LINK.sub(lambda m: f'<a href="{esc(t.entries[m.group(2)]["url"])}">{m.group(1)}</a>', tex(text))
+    about = "".join(f"<p>{linked(text)}</p>" for text in guide["about"])
+    groups = "".join(
+        f'<div><h3>{tex(group["heading"])}</h3><ol>' + "".join(
+            f'<li><a href="{esc(t.entries[e["entry"]]["url"])}">{tex(e["text"])}</a>'
+            f'<span>{tex(e["about"])}</span></li>' for e in group["entries"]) + "</ol></div>"
+        for group in guide["start"])
+    return (f'<section class="guide">{about}<h2>Start here</h2><div class="start">{groups}</div></section>'
+            f'<h2 class="place">{esc(code)} in the tree of ModernMath</h2>')
+
+
+def page(t, code, guide=None):
     n = t.node[code]
     form = code in t.forms
     rank = n["rank"]
@@ -333,10 +370,19 @@ def page(t, code):
     xr += "</section>"
     blocks.append(xr)
     title_plain = plain(t.title(code))
+    tab = f"{code} {title_plain}"
+    description = f"{tab}: its place in the tree of ModernMath (MSC2020), its children and its cross-references."
+    heading = f'<h1><span class="code">{esc(code)}</span> {tex(t.title(code))}</h1>'
+    if guide:
+        tab = f"{guide['title']}: {guide['topics']} ({code})"
+        description = guide["description"]
+        heading = (f'<h1>{tex(guide["title"])}</h1>'
+                   f'<p class="class-title"><span class="code">{esc(code)}</span> {tex(t.title(code))}</p>'
+                   + guide_html(t, code, guide))
     return f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{esc(code)} {esc(title_plain)} · ModernMath</title>
-<meta name="description" content="{esc(f'{code} {title_plain}: its place in the tree of ModernMath (MSC2020), its children and its cross-references.')}">
+<title>{esc(tab)} · ModernMath</title>
+<meta name="description" content="{esc(description)}">
 {breadcrumb_json(t, code, url(code))}
 <link rel="icon" href="/favicon.ico">
 <link rel="stylesheet" href="{BASE}msc.css">
@@ -346,7 +392,7 @@ def page(t, code):
 <header class="top"><a class="home" href="/">ModernMath</a><nav aria-label="ModernMath"><a href="{BASE}">Tree and cross-reference graph</a><a href="/latex/">LaTeX version</a><a href="/proof-tree/">Proof tree</a><a href="/atlas/">Atlas</a></nav><form class="mm-search" action="/search/" role="search"><input type="search" name="q" placeholder="Search ModernMath (/)" aria-label="Search ModernMath"></form></header>
 <main>
 <nav class="crumbs" aria-label="Path from the root">{crumbs}<span>{esc(code)}</span></nav>
-<h1><span class="code">{esc(code)}</span> {tex(t.title(code))}</h1>
+{heading}
 <p class="kind">{kind}</p>
 {note_html(t, code)}
 <div class="cols">{"".join(blocks)}</div>
@@ -494,11 +540,12 @@ def main(argv):
     viewer = (HERE / "viewer.html").read_text().replace("<!-- licence -->", LICENCE_HTML)
     (out / "index.html").write_text(viewer)
     count = 0
+    guided = guides(t)
     for code in t.node:
         if code == msc.ROOT or code in t.entries:  # the home page, and the entries' own pages
             continue
         (out / code).mkdir()
-        (out / code / "index.html").write_text(page(t, code))
+        (out / code / "index.html").write_text(page(t, code, guided.get(code)))
         count += 1
     print(f"Wrote the pages of the tree of ModernMath: {count} classes of MSC2020 at /msc/<code>/, "
           f"the interactive tree and cross-reference graph at /msc/, and the data at /msc/data/")

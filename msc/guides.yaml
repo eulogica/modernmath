@@ -1,0 +1,106 @@
+# Reading guides: for a class of MSC2020 whose page at /msc/<code>/ is a subject that
+# readers look for, what the subject is and the entries to start with. msc/tools/pages.py
+# writes a guide above the class's place in the tree, its children and its
+# cross-references, which stay as they are for every class.
+#
+#   title        the heading of the page and the first words of its browser-tab title
+#   topics       the rest of the browser-tab title
+#   description  the search description, plain text of at most 160 characters
+#   about        paragraphs; [text](stem) links to an entry, named by its stem (entries.tsv)
+#   start        groups of entries, each with its link text and what the reader finds there
+#
+# The rules for content apply (AGENTS.md): a guide says only what its entries state.
+46Lxx:
+  title: Operator algebras
+  topics: C*-algebras and von Neumann algebras
+  description: >-
+    An introduction to operator algebras: what C*-algebras and von Neumann algebras are,
+    how they differ, and where to start reading, with definitions and proofs.
+  about:
+    - >-
+      The operator algebras of this subject are algebras of bounded operators on a Hilbert
+      space that contain the adjoint of each of their elements. There are two main kinds.
+      A C*-algebra of operators is closed in the norm; a von Neumann algebra contains the
+      identity and is closed in the weak operator topology, so it is also a C*-algebra.
+    - >-
+      C*-algebras can be defined without a Hilbert space, by the C*-identity
+      \(\|a^*a\|=\|a\|^2\), and every one of them is isomorphic to an algebra of operators.
+      The commutative ones are the algebras \(C_0(X)\) of continuous functions.
+      [The enveloping von Neumann algebra](46-functional-analysis/32-w-star-algebras)
+      of a C*-algebra connects the two theories.
+  start:
+    - heading: C*-algebras
+      entries:
+        - entry: 46-functional-analysis/22-cstar-algebras
+          text: C*-algebras and the C*-identity
+          about: The definition, and the first examples, algebras of operators and of continuous functions.
+        - entry: 46-functional-analysis/23-commutative
+          text: Commutative C*-algebras and the functional calculus
+          about: Commutative C*-algebras as algebras of functions, and continuous functions of a normal element.
+        - entry: 46-functional-analysis/29-states
+          text: States and the Gelfand–Naimark–Segal construction
+          about: Why every C*-algebra is an algebra of operators on a Hilbert space.
+        - entry: 46-functional-analysis/41-af-algebras
+          text: AF algebras and their classification
+          about: Limits of finite-dimensional C*-algebras, Bratteli diagrams and Elliott's theorem.
+    - heading: Von Neumann algebras
+      entries:
+        - entry: 46-functional-analysis/27-von-neumann
+          text: Von Neumann algebras and the double commutant theorem
+          about: The weak and strong operator topologies, the definition and the density theorems.
+        - entry: 46-functional-analysis/30-spectral-theorem
+          text: The spectral theorem and the Borel functional calculus
+          about: Normal operators as integrals against projection-valued measures.
+        - entry: 46-functional-analysis/35-type-classification
+          text: The types I, II and III of von Neumann algebras
+          about: The classification by types, from the comparison of projections.
+        - entry: 46-functional-analysis/39-factors
+          text: Examples of factors
+          about: Factors from groups and their actions, and the hyperfinite factor of type II₁.
+03E15:
+  title: Descriptive set theory
+  topics: standard Borel spaces and Borel reducibility
+  description: >-
+    An introduction to descriptive set theory: Polish and standard Borel spaces, Borel and
+    analytic sets, Borel reducibility, and where to start reading.
+  about:
+    - >-
+      Descriptive set theory studies the definable subsets of
+      [Polish spaces](54-general-topology/03-polish-spaces), the separable completely
+      metrizable spaces, among them the real line. The Borel sets are built from the open
+      sets by complements and countable unions, and the analytic sets are the continuous
+      images of Polish spaces.
+    - >-
+      Much of the theory depends only on the Borel sets of a Polish space, which make it a
+      standard Borel space. When the objects of a classification problem form a standard
+      Borel space, the problem becomes an equivalence relation on it, and Borel reducibility
+      compares the difficulty of two such problems.
+  start:
+    - heading: Spaces and sets
+      entries:
+        - entry: 03-mathematical-logic/02-standard-borel-spaces
+          text: Standard Borel spaces
+          about: The definition, and why a standard Borel space is determined by its cardinality.
+        - entry: 03-mathematical-logic/04-borel-hierarchy
+          text: The Borel hierarchy
+          about: How many complements and countable unions it takes to build a Borel set.
+        - entry: 03-mathematical-logic/03-analytic-sets
+          text: Analytic and coanalytic sets
+          about: Continuous images of Borel sets, and Souslin's theorem.
+    - heading: Classification problems
+      entries:
+        - entry: 03-mathematical-logic/09-borel-reducibility
+          text: Borel reducibility
+          about: Reductions and embeddings between equivalence relations.
+        - entry: 03-mathematical-logic/11-dichotomies
+          text: The Silver and Glimm–Effros dichotomies
+          about: The bottom of the order of Borel reducibility.
+        - entry: 03-mathematical-logic/13-countable-borel
+          text: Countable Borel equivalence relations
+          about: Orbit equivalence relations of countable groups, hyperfinite and universal.
+        - entry: 03-mathematical-logic/19-countable-structures
+          text: Classification by countable structures
+          about: Isomorphism of countable structures as an orbit equivalence relation.
+        - entry: 03-mathematical-logic/23-turbulence
+          text: Turbulence
+          about: Hjorth's obstruction to classification by countable structures.

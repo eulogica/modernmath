@@ -203,6 +203,11 @@ itself: the build writes its place in the tree under its title, on both sites, s
 do not write it in the sources. See `msc/README.md`, which also
 gives the licence of MSC2020 (CC BY-NC-SA 4.0).
 
+A class whose subject readers look for can have a
+reading guide in `msc/guides.yaml`: what the subject is and the entries to start with,
+shown on its page above its place in the tree. It says only what its entries state, and
+names them by their stems; the build fails on a stem that is not an entry.
+
 ## Flags of the results
 
 Every theorem, proposition, lemma and corollary is flagged on the sites as
