@@ -94,9 +94,9 @@ An entry's page is the entry itself, on both sites. After its opening, the build
 its place in the tree: its primary and secondary codes, each linked to the page of its
 class at `/msc/<code>/`, and a link to the entry in the interactive page
 (`classified_markdown` and `classified_html` in `tools/pages.py`, called by
-`myst/tools/site_map.py` and `latex/tools/postprocess.py`). The path from the root to the
-subject of the primary code is a breadcrumb at the top of the page: the theme's own on
-the MyST site, `crumbs_html` on the LaTeX site.
+`myst/tools/site_map.py` and `latex/tools/postprocess.py`). The path from the root is a
+breadcrumb at the top of the page: on the LaTeX site down to the subject of the primary
+code (`crumbs_html`), on the MyST site the theme's own, down to the sub-area.
 
 The page of a class that holds no entry, is no area and is not in `SUBJECT_HUBS`
 (`tools/pages.py`) carries `noindex,follow`: it only repeats MSC2020. The others are in

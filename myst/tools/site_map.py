@@ -34,8 +34,8 @@ nothing the second time.
   * After the opening of every entry, everything before its first statement, figure or
     subsection, comes its place in the tree of ModernMath: its primary and secondary
     MSC2020 codes and a link to it in the interactive tree (msc/tools/pages.py), with its
-    dependency graph. The path from the root is the breadcrumb that the theme shows above
-    the title.
+    dependency graph. The theme shows the path from the root to its sub-area above the
+    title.
   * The line "% map-of-the-encyclopaedia" in index.md becomes the map, drawn by
     widgets/encyclopaedia-map.mjs from data that latex/tools/site_map.py reads
     from the LaTeX sources, and the line "% search-of-modernmath" the search box of
@@ -598,7 +598,7 @@ def main():
         print("Listed the areas of MSC2020, the children of the root, in index.md")
 
     # Each entry is a node of the tree (rank 4): after its opening, its place in the tree.
-    # The path from the root is in the breadcrumb that the theme shows above the title.
+    # The theme shows the path from the root to its sub-area above the title.
     tree = msc_pages.Tree()
     placed = 0
     for path in entries:
