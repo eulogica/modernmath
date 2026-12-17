@@ -105,6 +105,13 @@ def meta(attribute, name, content):
     return f'<meta {attribute}="{name}" content="{html.escape(content, quote=True)}"/>'
 
 
+def strip_meta(head, attribute, name):
+    """Remove existing instances of a generated meta tag, including mystmd's."""
+    pattern = (rf'<meta\\b(?=[^>]*\\s{attribute}\\s*=\\s*["\\']'
+               rf'{re.escape(name)}["\\'])[^>]*>')
+    return re.sub(pattern, "", head, flags=re.I)
+
+
 def absolute(url):
     return ORIGIN + url if url.startswith("/") else url
 
@@ -265,11 +272,11 @@ def main():
                      meta("property", "og:image:alt", alt)]
         description = described.get(relative)
         if description:
-            description_tag = meta("name", "description", description)
-            head, replaced = re.subn(r'<meta name="description"[^>]*>',
-                                     lambda _: description_tag, head, count=1)
-            if not replaced:
-                tags.append(description_tag)
+            head = strip_meta(head, "name", "description")
+            tags.append(meta("name", "description", description))
+        # Newer versions of mystmd already emit og:description from front matter.
+        # Keep exactly one, with the same authoritative description as above.
+        head = strip_meta(head, "property", "og:description")
         tags += [meta("property", "og:description", description or SUBTITLE),
                  meta("property", "og:type", "website"),
                  meta("property", "og:site_name", "ModernMath"),
