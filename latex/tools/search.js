@@ -21,6 +21,13 @@
  *       options.onResults function(results): called with the results of each query
  *                        (again when the text of the statements has been read);
  *       options.target   "_top" to open other pages in the whole window (in a frame).
+ *       options.into     the element that holds the results, under the box (in a dialog).
+ *   MMSearch.open()  opens the search in a dialog: Ctrl K or Command K on every page and,
+ *   on the MyST site, the search button of the theme, whose own search of the words of the
+ *   pages can be reached from the dialog.
+ *   A query that finds nothing as it is written, or only inside texts, is tried without its small words ("what is
+ *   a Polish group"), and then with the words that ModernMath does not have replaced by the
+ *   nearest that it has ("hopkins levitzky"): meant(); the results say which query it was.
  *   Any <form class="mm-search"> is attached on its own, with data-here for options.here;
  *   without the script, the form sends its query to the search page. The key "/" goes
  *   to the first search box of the page.
@@ -258,17 +265,95 @@
     return s - r.k.length * 0.02;
   }
 
-  /* The results of a query, best first: [{...record, score}]. */
+  // Words of a question that name nothing: dropped when the query finds nothing with them.
+  const SMALL = new Set(("a an and are as at by can define defined definition do does explain for from give how in " +
+    "into is it its mean meaning me of on or show tell that the there to was what whats when where which who why with").split(" "));
+
+  /* How many letters have to be changed, added, dropped or exchanged with the next to turn
+     a into b, or most + 1 if more than most. */
+  function distance(a, b, most) {
+    if (Math.abs(a.length - b.length) > most) return most + 1;
+    let before = [], last = Array.from({ length: b.length + 1 }, (_, i) => i);
+    for (let i = 1; i <= a.length; i++) {
+      const row = [i];
+      for (let k = 1; k <= b.length; k++) {
+        row[k] = Math.min(last[k] + 1, row[k - 1] + 1, last[k - 1] + (a[i - 1] === b[k - 1] ? 0 : 1));
+        if (i > 1 && k > 1 && a[i - 1] === b[k - 2] && a[i - 2] === b[k - 1]) row[k] = Math.min(row[k], before[k - 2] + 1);
+      }
+      if (Math.min(...row) > most) return most + 1;
+      before = last;
+      last = row;
+    }
+    return last[b.length];
+  }
+
+  /* The words of the titles and names, and of the texts once they are read, with the number
+     of results that have each. */
+  let VOCABULARY = null, vocabularyOf = null;
+  function vocabulary() {
+    const of = TEXT || RECS;
+    if (vocabularyOf === of) return VOCABULARY;
+    VOCABULARY = [new Map(), new Map()];
+    for (const r of RECS) {
+      for (const w of new Set(r.k.concat(r.x))) VOCABULARY[0].set(w, (VOCABULARY[0].get(w) || 0) + 1);
+      for (const w of r.tw || []) VOCABULARY[1].set(w, (VOCABULARY[1].get(w) || 0) + 1);
+    }
+    vocabularyOf = of;
+    return VOCABULARY;
+  }
+
+  /* The word of ModernMath nearest to a word that begins none of its words: one change away,
+     or two if it has eight letters or more; a word of a title or a name before one that is
+     only in a text, then the commonest. The word itself if it is known, short or has none. */
+  function nearest(t) {
+    if (t.length < 4 || /[0-9]/.test(t)) return t;
+    const lists = vocabulary();
+    for (const list of lists) for (const w of list.keys()) if (w.startsWith(t)) return t;
+    const most = t.length < 8 ? 1 : 2;
+    for (let d = 1; d <= most; d++) {
+      for (const list of lists) {
+        let best = null, times = 0;
+        for (const [w, n] of list) if (n > times && w.length > 3 && distance(t, w, d) <= d) { best = w; times = n; }
+        if (best) return best;
+      }
+    }
+    return t;
+  }
+
+  /* The queries to try in place of one that finds nothing, as lists of words. */
+  function meant(ts) {
+    const few = ts.filter((t) => !SMALL.has(t)), out = [];
+    if (few.length && few.length < ts.length) out.push(few);
+    const near = (few.length ? few : ts).map(nearest);
+    if (near.join(" ") !== (few.length ? few : ts).join(" ")) out.push(near);
+    return out;
+  }
+
+  /* The results of a query, best first: [{...record, score}]. If it finds nothing as it is
+     written, those of the first of meant() that finds something, with that query as .query.
+     So too for a query with small words that are found only inside texts, since they are in
+     most texts ("what is a Polish group"); a question puts the definitions first. */
   function find(query, limit) {
     if (!RECS) return [];
     const q = String(query || "").trim().toLowerCase();
     const ts = words(q);
+    const asked = /^(what|define|definition|meaning)$/.test(ts[0]) && ts.length > 1;
+    const out = matches(q, ts, limit);
+    if (!ts.length || out.some((r) => !r.via) || (out.length && !ts.some((t) => SMALL.has(t)))) return out;
+    for (const other of meant(ts)) {
+      const found = matches(other.join(" "), other, limit, asked);
+      if (found.length) { found.query = other.join(" "); return found; }
+    }
+    return out;
+  }
+
+  function matches(q, ts, limit, asked) {
     if (!ts.length) return [];
     const out = [];
     for (const r of RECS) {
       const via = {};
       const s = score(r, ts, q, via);
-      if (s > 0) out.push([s, r, via]);
+      if (s > 0) out.push([asked && r.kind === "definition" && r.title ? s + 2 : s, r, via]);
     }
     out.sort((a, b) => b[0] - a[0] || a[1].order - b[1].order);
     return out.slice(0, limit || out.length).map(([s, r, via]) =>
@@ -394,6 +479,16 @@ html.dark .mm-s-snip mark{background:#5c4d12}
 .mm-s-c{background:#8fd07e;border-color:#2f7d1f}.mm-s-p{background:#d7ecd0;border-color:#5a9a45}.mm-s-o{background:#fae0c8;border-color:#c4661f}
 .mm-s-note{padding:8px 12px;color:var(--mm-s-soft)}
 .mm-s-all{display:block;padding:8px 12px;border-top:1px solid var(--mm-s-rule);color:var(--mm-s-link)!important;text-decoration:none}
+.mm-s-dialog{width:min(44rem,calc(100vw - 24px));max-height:min(80vh,44rem);margin:8vh auto auto;padding:12px;box-sizing:border-box;
+ border:1px solid #c3cad1;border-radius:10px;background:#fff;color:#1f2933;font:15px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;overflow:auto}
+.mm-s-dialog::backdrop{background:rgba(10,18,30,.45)}
+.mm-s-form{display:flex;gap:8px;margin:0}
+.mm-s-form input{flex:1;min-width:0;font:inherit;font-size:16px;padding:8px 10px;border:1px solid #c3cad1;border-radius:6px;background:transparent;color:inherit}
+.mm-s-dialog button{font:inherit;font-size:13px;color:inherit;background:none;border:1px solid #c3cad1;border-radius:6px;padding:4px 10px;cursor:pointer}
+.mm-s-words{margin-top:10px}
+.mm-s-into .mm-s-pop{position:static;max-height:none;margin-top:10px;border:0;border-radius:0;box-shadow:none}
+@media (prefers-color-scheme: dark){html:not(.light) .mm-s-dialog{background:#1b1f24;color:#dde3e8;border-color:#333b44}}
+html.dark .mm-s-dialog{background:#1b1f24;color:#dde3e8;border-color:#333b44}
 form.mm-search{margin:0}
 form.mm-search input{box-sizing:border-box;width:100%;font:inherit;font-size:14px;padding:5px 8px;border:1px solid #c3cad1;border-radius:6px;background:Canvas;color:CanvasText}
 `;
@@ -421,7 +516,7 @@ form.mm-search input{box-sizing:border-box;width:100%;font:inherit;font-size:14p
     pop.id = id;
     pop.hidden = true;
     pop.setAttribute("role", "listbox");
-    document.body.appendChild(pop);
+    (opts.into || document.body).appendChild(pop);
     input.setAttribute("role", "combobox");
     input.setAttribute("aria-autocomplete", "list");
     input.setAttribute("aria-controls", id);
@@ -432,6 +527,7 @@ form.mm-search input{box-sizing:border-box;width:100%;font:inherit;font-size:14p
 
     function place() {
       const b = input.getBoundingClientRect();
+      if (opts.into) return;
       const w = Math.min(Math.max(b.width, 360), document.documentElement.clientWidth - 16);
       let left = b.left + window.scrollX;
       left = Math.max(8 + window.scrollX, Math.min(left, window.scrollX + document.documentElement.clientWidth - w - 8));
@@ -472,10 +568,11 @@ form.mm-search input{box-sizing:border-box;width:100%;font:inherit;font-size:14p
       const all = find(q);
       results = all.slice(0, 12);
       if (opts.onResults) opts.onResults(all);
+      const instead = all.query ? `<div class="mm-s-note">Results for “${esc(all.query)}”</div>` : "";
       const more = `<a class="mm-s-all" href="${esc(BASE + "?q=" + encodeURIComponent(q))}"${opts.target ? ` target="${esc(opts.target)}"` : ""}>` +
         (all.length > results.length ? `All ${all.length} results for “${esc(q)}”` : "Open the search page") + " →</a>";
       pop.innerHTML = results.length
-        ? `<ul>${results.map((r, i) => `<li class="mm-s-item" role="option" id="${id}-${i}" data-i="${i}">${html(r, Object.assign({ query: q }, opts))}</li>`).join("")}</ul>${more}`
+        ? `${instead}<ul>${results.map((r, i) => `<li class="mm-s-item" role="option" id="${id}-${i}" data-i="${i}">${html(r, Object.assign({ query: all.query || q }, opts))}</li>`).join("")}</ul>${more}`
         : `<div class="mm-s-note">${TEXT || textFailed ? `Nothing in ModernMath matches “${esc(q)}”. The search finds statements by title, tag, label, number or text, entries, areas and classes of MSC2020.` : "Reading the text of the statements…"}</div>${more}`;
       open();
       mark(results.length ? 0 : -1);
@@ -531,6 +628,55 @@ form.mm-search input{box-sizing:border-box;width:100%;font:inherit;font-size:14p
       if (input) attach(input, { here: form.dataset.here || "read", target: form.dataset.target || "" });
     }
   }
+  // ------------------------------------------------------------------ the dialog
+  let dialog = null, passing = false;
+
+  /* The search button of the theme of the MyST site, which opens the theme's own search. */
+  function themeButton() { return document.querySelector("button.myst-search-bar"); }
+
+  function openDialog() {
+    if (!dialog) {
+      style();
+      dialog = document.createElement("dialog");
+      dialog.className = "mm-s-dialog";
+      dialog.setAttribute("aria-label", "Search ModernMath");
+      dialog.innerHTML = `<form class="mm-s-form" action="${esc(BASE)}" role="search"><input type="search" name="q" ` +
+        `placeholder="A title, a tag, Theorem 5.2, an entry, an area, 46B20…" aria-label="Search ModernMath: statements, entries, areas and classes of MSC2020">` +
+        `<button type="button" class="mm-s-close">Close</button></form><div class="mm-s-into"></div>` +
+        (themeButton() ? `<button type="button" class="mm-s-words">Search the words of the pages instead</button>` : "");
+      document.body.appendChild(dialog);
+      const input = dialog.querySelector("input");
+      const box = attach(input, { into: dialog.querySelector(".mm-s-into"), onPick: () => { dialog.close(); return false; } });
+      dialog.addEventListener("click", (ev) => { if (ev.target === dialog) dialog.close(); });   // outside it
+      dialog.addEventListener("close", box.close);
+      dialog.querySelector(".mm-s-close").addEventListener("click", () => dialog.close());
+      const other = dialog.querySelector(".mm-s-words");
+      if (other) other.addEventListener("click", () => {
+        dialog.close();
+        passing = true;
+        try { themeButton().click(); } finally { passing = false; }
+      });
+    }
+    if (!dialog.open) dialog.showModal();
+    const input = dialog.querySelector("input");
+    input.focus();
+    input.select();
+  }
+
+  // Before the theme of the MyST site sees them: on the window, on the way down.
+  window.addEventListener("keydown", (ev) => {
+    if (String(ev.key).toLowerCase() !== "k" || !(ev.ctrlKey || ev.metaKey) || ev.shiftKey || ev.altKey) return;
+    ev.preventDefault();
+    ev.stopImmediatePropagation();
+    openDialog();
+  }, true);
+  window.addEventListener("click", (ev) => {
+    if (passing || !ev.target.closest || !ev.target.closest("button.myst-search-bar")) return;
+    ev.preventDefault();
+    ev.stopImmediatePropagation();
+    openDialog();
+  }, true);
+
   document.addEventListener("keydown", (ev) => {
     if (ev.key !== "/" || ev.ctrlKey || ev.metaKey || ev.altKey || !boxes.length) return;
     const a = focused();
@@ -541,5 +687,5 @@ form.mm-search input{box-sizing:border-box;width:100%;font:inherit;font-size:14p
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", auto);
   else auto();
 
-  window.MMSearch = { attach, load, loadText, find, links, html, words, status, base: BASE, root: ROOT, data: () => DATA };
+  window.MMSearch = { attach, open: openDialog, load, loadText, find, links, html, words, status, base: BASE, root: ROOT, data: () => DATA };
 })();

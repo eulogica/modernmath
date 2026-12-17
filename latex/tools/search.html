@@ -60,9 +60,12 @@ button.more { margin-top: .5rem; font: inherit; font-size: .9rem; padding: .25re
   K<sub>σ</sub>). Each result links to
   every view that shows it: its page, its tag page, its proof tree, its place in the
   dependency graph of its area, in the tree of ModernMath and in the atlas. The search
-  box on every page of ModernMath uses the same index (key <kbd>/</kbd>). To search the
-  words of the pages themselves, the text between the statements included, use the search
-  of the <a href="../">main site</a> (<kbd>Ctrl</kbd> <kbd>K</kbd> or <kbd>⌘</kbd> <kbd>K</kbd>).</p>
+  box on every page of ModernMath uses the same index (key <kbd>/</kbd>, or <kbd>Ctrl</kbd>
+  <kbd>K</kbd> or <kbd>⌘</kbd> <kbd>K</kbd>). A query that finds nothing is tried again without
+  its small words, and then with the nearest words that ModernMath has in place of those it
+  does not have. To search the words of the pages themselves, the text between the statements
+  included, choose “Search the words of the pages instead” in the search of the
+  <a href="../">main site</a>.</p>
   <p class="note key"><span><span class="mm-s-flag mm-s-c"></span>certified</span><span><span class="mm-s-flag mm-s-p"></span>published</span><span><span class="mm-s-flag mm-s-o"></span>only in preprints</span></p>
   <div id="out" aria-live="polite"></div>
   <p class="note" id="built"></p>
@@ -101,14 +104,14 @@ button.more { margin-top: .5rem; font: inherit; font-size: .9rem; padding: .25re
     const lost = failure ? `<p class="note">${esc(failure.message)} The results are those found by title, tag, label, number, entry, area or code.</p>` : "";
     if (!all.length) { out.innerHTML = `<p>Nothing in ModernMath matches “${esc(v)}”.</p>` + lost; return; }
     const texts = all.filter((r) => r.via).length;
-    let h = `<p class="note">${all.length} result${all.length === 1 ? "" : "s"} for “${esc(v)}”` +
-      (texts ? `, ${texts} of them statements found by their text or the text of their proofs` : "") + ".</p>" + lost;
+    let h = `<p class="note">${all.length} result${all.length === 1 ? "" : "s"} for “${esc(all.query || v)}”` +
+      (texts ? `, ${texts} of them statements found by their text or the text of their proofs` : "") + (all.query ? `, instead of “${esc(v)}”` : "") + ".</p>" + lost;
     for (const [t, name] of GROUPS) {
       const rs = all.filter((r) => r.type === t);
       if (!rs.length) continue;
       const n = shown[t] || FIRST[t];
       h += `<h2>${name} <span class="n">(${rs.length})</span></h2><ul class="res">` +
-        rs.slice(0, n).map((r) => `<li>${MMSearch.html(r, { query: v })}</li>`).join("") + "</ul>" +
+        rs.slice(0, n).map((r) => `<li>${MMSearch.html(r, { query: all.query || v })}</li>`).join("") + "</ul>" +
         (rs.length > n ? `<button class="more" type="button" data-t="${t}">Show all ${rs.length}</button>` : "");
     }
     out.innerHTML = h;

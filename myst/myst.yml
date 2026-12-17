@@ -70,12 +70,16 @@ site:
       url: /guide
     - title: Search
       url: https://modernmath.com/search/
-    - title: Dependency graphs
-      url: https://modernmath.com/depgraph/
-    - title: Atlas
-      url: https://modernmath.com/atlas/
-    - title: Proof trees
-      url: https://modernmath.com/proof-tree/
+    - title: Explore
+      children:
+        - title: Tree of subjects
+          url: https://modernmath.com/msc/
+        - title: Dependency graphs
+          url: https://modernmath.com/depgraph/
+        - title: Proof trees
+          url: https://modernmath.com/proof-tree/
+        - title: Atlas
+          url: https://modernmath.com/atlas/
     - title: LaTeX version
       url: https://modernmath.com/latex/
   options:

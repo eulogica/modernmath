@@ -578,7 +578,9 @@ way upstream").
   front page (`myst/widgets/search-box.mjs`, where `% search-of-modernmath` stands in
   `myst/index.md`). Each result links to every view that shows it. Nothing in it is
   edited by hand: a new view loads `/search/search.js` and calls `MMSearch.attach` on
-  its search box (the head of `search.js` gives the options).
+  its search box (the head of `search.js` gives the options). Ctrl K and the search
+  button of the MyST site open the same search (`head_tags.py` adds the script to every
+  MyST page); a query that finds nothing is tried again with its typing errors corrected.
 * `latex/tools/copies.py` publishes each entry as Markdown at the address of its page with
   `.md` for the last `/`, and the data of all statements at `/data/statements.json`. The
   guide describes both for their readers ("Copies for programs"): a change of the form of
