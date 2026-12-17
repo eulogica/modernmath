@@ -48,7 +48,7 @@ the closed subsets of the Cuntz algebra $\mathcal{O}_2$
 classification of unital simple AI algebras by $K_0$ and traces, and the upper
 bound a Borel version of Kirchberg's theorem that $A\otimes\mathcal{O}_2\cong\mathcal{O}_2$
 for such algebras (Section 1 of {cite}`FarahTomsTornquist2014`). Affine homeomorphism
-of metrizable Choquet simplices is likewise turbulent and Borel reducible to an
+of metrizable Choquet simplices ({prf:ref}`def-choquet-simplex`) is likewise turbulent and Borel reducible to an
 orbit equivalence relation of a Polish group action
 (Theorem 1.3 of {cite}`FarahTomsTornquist2014`), and the complete $K_\sigma$
 equivalence relation is Borel reducible to bi-embeddability of unital AF
