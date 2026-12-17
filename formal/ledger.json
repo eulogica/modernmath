@@ -2,7 +2,7 @@
  {
   "decl": "ModernMath.IsComplementedSubspace",
   "source": "modernmath",
-  "file": "ModernMath\\Defs\\FunctionalAnalysis\\BairePrinciples.lean",
+  "file": "ModernMath/Defs/FunctionalAnalysis/BairePrinciples.lean",
   "kind": "def",
   "line": 42,
   "labels": [
@@ -19,7 +19,7 @@
  {
   "decl": "ModernMath.IsGenericallyErgodic",
   "source": "modernmath",
-  "file": "ModernMath\\Defs\\MathematicalLogic\\BorelReducibility.lean",
+  "file": "ModernMath/Defs/MathematicalLogic/BorelReducibility.lean",
   "kind": "def",
   "line": 51,
   "labels": [
@@ -36,7 +36,7 @@
  {
   "decl": "ModernMath.uniform_boundedness",
   "source": "modernmath",
-  "file": "ModernMath\\Proofs\\FunctionalAnalysis\\BairePrinciples.lean",
+  "file": "ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean",
   "kind": "theorem",
   "line": 42,
   "labels": [
@@ -53,7 +53,7 @@
  {
   "decl": "ModernMath.open_mapping",
   "source": "modernmath",
-  "file": "ModernMath\\Proofs\\FunctionalAnalysis\\BairePrinciples.lean",
+  "file": "ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean",
   "kind": "theorem",
   "line": 49,
   "labels": [
@@ -70,7 +70,7 @@
  {
   "decl": "ModernMath.inverse_mapping",
   "source": "modernmath",
-  "file": "ModernMath\\Proofs\\FunctionalAnalysis\\BairePrinciples.lean",
+  "file": "ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean",
   "kind": "theorem",
   "line": 60,
   "labels": [
@@ -87,7 +87,7 @@
  {
   "decl": "ModernMath.closed_graph",
   "source": "modernmath",
-  "file": "ModernMath\\Proofs\\FunctionalAnalysis\\BairePrinciples.lean",
+  "file": "ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean",
   "kind": "theorem",
   "line": 67,
   "labels": [
@@ -104,7 +104,7 @@
  {
   "decl": "ModernMath.closed_graph_of_tendsto_zero",
   "source": "modernmath",
-  "file": "ModernMath\\Proofs\\FunctionalAnalysis\\BairePrinciples.lean",
+  "file": "ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean",
   "kind": "theorem",
   "line": 74,
   "labels": [
@@ -121,7 +121,7 @@
  {
   "decl": "ModernMath.not_isSmooth_of_isGenericallyErgodic",
   "source": "modernmath",
-  "file": "ModernMath\\Proofs\\MathematicalLogic\\BorelReducibility.lean",
+  "file": "ModernMath/Proofs/MathematicalLogic/BorelReducibility.lean",
   "kind": "theorem",
   "line": 45,
   "labels": [
@@ -138,7 +138,7 @@
  {
   "decl": "ModernMath.uniform_boundedness",
   "source": "modernmath",
-  "file": "ModernMath\\Statements\\FunctionalAnalysis\\BairePrinciples.lean",
+  "file": "ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean",
   "kind": "theorem",
   "line": 57,
   "labels": [
@@ -155,7 +155,7 @@
  {
   "decl": "ModernMath.uniform_boundedness_isMeagre",
   "source": "modernmath",
-  "file": "ModernMath\\Statements\\FunctionalAnalysis\\BairePrinciples.lean",
+  "file": "ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean",
   "kind": "theorem",
   "line": 64,
   "labels": [
@@ -172,7 +172,7 @@
  {
   "decl": "ModernMath.banach_steinhaus_limit",
   "source": "modernmath",
-  "file": "ModernMath\\Statements\\FunctionalAnalysis\\BairePrinciples.lean",
+  "file": "ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean",
   "kind": "theorem",
   "line": 71,
   "labels": [
@@ -189,7 +189,7 @@
  {
   "decl": "ModernMath.open_mapping",
   "source": "modernmath",
-  "file": "ModernMath\\Statements\\FunctionalAnalysis\\BairePrinciples.lean",
+  "file": "ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean",
   "kind": "theorem",
   "line": 80,
   "labels": [
@@ -206,7 +206,7 @@
  {
   "decl": "ModernMath.inverse_mapping",
   "source": "modernmath",
-  "file": "ModernMath\\Statements\\FunctionalAnalysis\\BairePrinciples.lean",
+  "file": "ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean",
   "kind": "theorem",
   "line": 87,
   "labels": [
@@ -223,7 +223,7 @@
  {
   "decl": "ModernMath.quotient_ker_equiv",
   "source": "modernmath",
-  "file": "ModernMath\\Statements\\FunctionalAnalysis\\BairePrinciples.lean",
+  "file": "ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean",
   "kind": "theorem",
   "line": 94,
   "labels": [
@@ -240,7 +240,7 @@
  {
   "decl": "ModernMath.norm_le_of_bounded_linearEquiv",
   "source": "modernmath",
-  "file": "ModernMath\\Statements\\FunctionalAnalysis\\BairePrinciples.lean",
+  "file": "ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean",
   "kind": "theorem",
   "line": 104,
   "labels": [
@@ -257,7 +257,7 @@
  {
   "decl": "ModernMath.closed_graph",
   "source": "modernmath",
-  "file": "ModernMath\\Statements\\FunctionalAnalysis\\BairePrinciples.lean",
+  "file": "ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean",
   "kind": "theorem",
   "line": 110,
   "labels": [
@@ -274,7 +274,7 @@
  {
   "decl": "ModernMath.closed_graph_of_tendsto_zero",
   "source": "modernmath",
-  "file": "ModernMath\\Statements\\FunctionalAnalysis\\BairePrinciples.lean",
+  "file": "ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean",
   "kind": "theorem",
   "line": 117,
   "labels": [
@@ -291,7 +291,7 @@
  {
   "decl": "ModernMath.isComplementedSubspace_iff",
   "source": "modernmath",
-  "file": "ModernMath\\Statements\\FunctionalAnalysis\\BairePrinciples.lean",
+  "file": "ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean",
   "kind": "theorem",
   "line": 126,
   "labels": [
@@ -308,7 +308,7 @@
  {
   "decl": "ModernMath.complement_of_idempotent",
   "source": "modernmath",
-  "file": "ModernMath\\Statements\\FunctionalAnalysis\\BairePrinciples.lean",
+  "file": "ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean",
   "kind": "theorem",
   "line": 137,
   "labels": [
@@ -325,7 +325,7 @@
  {
   "decl": "ModernMath.isBounded_iff_forall_dual",
   "source": "modernmath",
-  "file": "ModernMath\\Statements\\FunctionalAnalysis\\BairePrinciples.lean",
+  "file": "ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean",
   "kind": "theorem",
   "line": 152,
   "labels": [
@@ -342,7 +342,7 @@
  {
   "decl": "ModernMath.isBounded_iff_forall_apply",
   "source": "modernmath",
-  "file": "ModernMath\\Statements\\FunctionalAnalysis\\BairePrinciples.lean",
+  "file": "ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean",
   "kind": "theorem",
   "line": 159,
   "labels": [
@@ -359,7 +359,7 @@
  {
   "decl": "ModernMath.not_isSmooth_of_isGenericallyErgodic",
   "source": "modernmath",
-  "file": "ModernMath\\Statements\\MathematicalLogic\\BorelReducibility.lean",
+  "file": "ModernMath/Statements/MathematicalLogic/BorelReducibility.lean",
   "kind": "theorem",
   "line": 43,
   "labels": [

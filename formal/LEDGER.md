@@ -32,28 +32,28 @@ group.
 
 | Declaration | Library | Kind | File | ModernMath statements | Review | Upstream |
 |---|---|---|---|---|---|---|
-| `ModernMath.IsComplementedSubspace` | ModernMath | def | `ModernMath\Defs\FunctionalAnalysis\BairePrinciples.lean`, line 42 | `def:complemented-subspace` |  | candidate for a Tau Ceti roadmap |
-| `ModernMath.IsGenericallyErgodic` | ModernMath | def | `ModernMath\Defs\MathematicalLogic\BorelReducibility.lean`, line 51 | `def:generically-ergodic` |  | candidate for a Tau Ceti roadmap |
-| `ModernMath.uniform_boundedness` | ModernMath | theorem | `ModernMath\Proofs\FunctionalAnalysis\BairePrinciples.lean`, line 42 | `thm:uniform-boundedness` |  | candidate for a Tau Ceti roadmap |
-| `ModernMath.open_mapping` | ModernMath | theorem | `ModernMath\Proofs\FunctionalAnalysis\BairePrinciples.lean`, line 49 | `thm:open-mapping` |  | candidate for a Tau Ceti roadmap |
-| `ModernMath.inverse_mapping` | ModernMath | theorem | `ModernMath\Proofs\FunctionalAnalysis\BairePrinciples.lean`, line 60 | `cor:inverse-mapping` |  | candidate for a Tau Ceti roadmap |
-| `ModernMath.closed_graph` | ModernMath | theorem | `ModernMath\Proofs\FunctionalAnalysis\BairePrinciples.lean`, line 67 | `thm:closed-graph` |  | candidate for a Tau Ceti roadmap |
-| `ModernMath.closed_graph_of_tendsto_zero` | ModernMath | theorem | `ModernMath\Proofs\FunctionalAnalysis\BairePrinciples.lean`, line 74 | `thm:closed-graph` |  | candidate for a Tau Ceti roadmap |
-| `ModernMath.not_isSmooth_of_isGenericallyErgodic` | ModernMath | theorem | `ModernMath\Proofs\MathematicalLogic\BorelReducibility.lean`, line 45 | `prop:generically-ergodic-not-smooth` |  | candidate for a Tau Ceti roadmap |
-| `ModernMath.uniform_boundedness` | ModernMath | theorem | `ModernMath\Statements\FunctionalAnalysis\BairePrinciples.lean`, line 57 | `thm:uniform-boundedness` |  | candidate for a Tau Ceti roadmap |
-| `ModernMath.uniform_boundedness_isMeagre` | ModernMath | theorem | `ModernMath\Statements\FunctionalAnalysis\BairePrinciples.lean`, line 64 | `thm:uniform-boundedness` |  | candidate for a Tau Ceti roadmap |
-| `ModernMath.banach_steinhaus_limit` | ModernMath | theorem | `ModernMath\Statements\FunctionalAnalysis\BairePrinciples.lean`, line 71 | `cor:banach-steinhaus` |  | candidate for a Tau Ceti roadmap |
-| `ModernMath.open_mapping` | ModernMath | theorem | `ModernMath\Statements\FunctionalAnalysis\BairePrinciples.lean`, line 80 | `thm:open-mapping` |  | candidate for a Tau Ceti roadmap |
-| `ModernMath.inverse_mapping` | ModernMath | theorem | `ModernMath\Statements\FunctionalAnalysis\BairePrinciples.lean`, line 87 | `cor:inverse-mapping` |  | candidate for a Tau Ceti roadmap |
-| `ModernMath.quotient_ker_equiv` | ModernMath | theorem | `ModernMath\Statements\FunctionalAnalysis\BairePrinciples.lean`, line 94 | `cor:inverse-mapping` |  | candidate for a Tau Ceti roadmap |
-| `ModernMath.norm_le_of_bounded_linearEquiv` | ModernMath | theorem | `ModernMath\Statements\FunctionalAnalysis\BairePrinciples.lean`, line 104 | `cor:inverse-mapping` |  | candidate for a Tau Ceti roadmap |
-| `ModernMath.closed_graph` | ModernMath | theorem | `ModernMath\Statements\FunctionalAnalysis\BairePrinciples.lean`, line 110 | `thm:closed-graph` |  | candidate for a Tau Ceti roadmap |
-| `ModernMath.closed_graph_of_tendsto_zero` | ModernMath | theorem | `ModernMath\Statements\FunctionalAnalysis\BairePrinciples.lean`, line 117 | `thm:closed-graph` |  | candidate for a Tau Ceti roadmap |
-| `ModernMath.isComplementedSubspace_iff` | ModernMath | theorem | `ModernMath\Statements\FunctionalAnalysis\BairePrinciples.lean`, line 126 | `prop:complemented-projections` |  | candidate for a Tau Ceti roadmap |
-| `ModernMath.complement_of_idempotent` | ModernMath | theorem | `ModernMath\Statements\FunctionalAnalysis\BairePrinciples.lean`, line 137 | `prop:complemented-projections` |  | candidate for a Tau Ceti roadmap |
-| `ModernMath.isBounded_iff_forall_dual` | ModernMath | theorem | `ModernMath\Statements\FunctionalAnalysis\BairePrinciples.lean`, line 152 | `cor:weakly-bounded` |  | candidate for a Tau Ceti roadmap |
-| `ModernMath.isBounded_iff_forall_apply` | ModernMath | theorem | `ModernMath\Statements\FunctionalAnalysis\BairePrinciples.lean`, line 159 | `cor:weakly-bounded` |  | candidate for a Tau Ceti roadmap |
-| `ModernMath.not_isSmooth_of_isGenericallyErgodic` | ModernMath | theorem | `ModernMath\Statements\MathematicalLogic\BorelReducibility.lean`, line 43 | `prop:generically-ergodic-not-smooth` |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.IsComplementedSubspace` | ModernMath | def | `ModernMath/Defs/FunctionalAnalysis/BairePrinciples.lean`, line 42 | `def:complemented-subspace` |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.IsGenericallyErgodic` | ModernMath | def | `ModernMath/Defs/MathematicalLogic/BorelReducibility.lean`, line 51 | `def:generically-ergodic` |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.uniform_boundedness` | ModernMath | theorem | `ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean`, line 42 | `thm:uniform-boundedness` |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.open_mapping` | ModernMath | theorem | `ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean`, line 49 | `thm:open-mapping` |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.inverse_mapping` | ModernMath | theorem | `ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean`, line 60 | `cor:inverse-mapping` |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.closed_graph` | ModernMath | theorem | `ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean`, line 67 | `thm:closed-graph` |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.closed_graph_of_tendsto_zero` | ModernMath | theorem | `ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean`, line 74 | `thm:closed-graph` |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.not_isSmooth_of_isGenericallyErgodic` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/BorelReducibility.lean`, line 45 | `prop:generically-ergodic-not-smooth` |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.uniform_boundedness` | ModernMath | theorem | `ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean`, line 57 | `thm:uniform-boundedness` |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.uniform_boundedness_isMeagre` | ModernMath | theorem | `ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean`, line 64 | `thm:uniform-boundedness` |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.banach_steinhaus_limit` | ModernMath | theorem | `ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean`, line 71 | `cor:banach-steinhaus` |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.open_mapping` | ModernMath | theorem | `ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean`, line 80 | `thm:open-mapping` |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.inverse_mapping` | ModernMath | theorem | `ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean`, line 87 | `cor:inverse-mapping` |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.quotient_ker_equiv` | ModernMath | theorem | `ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean`, line 94 | `cor:inverse-mapping` |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.norm_le_of_bounded_linearEquiv` | ModernMath | theorem | `ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean`, line 104 | `cor:inverse-mapping` |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.closed_graph` | ModernMath | theorem | `ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean`, line 110 | `thm:closed-graph` |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.closed_graph_of_tendsto_zero` | ModernMath | theorem | `ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean`, line 117 | `thm:closed-graph` |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.isComplementedSubspace_iff` | ModernMath | theorem | `ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean`, line 126 | `prop:complemented-projections` |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.complement_of_idempotent` | ModernMath | theorem | `ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean`, line 137 | `prop:complemented-projections` |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.isBounded_iff_forall_dual` | ModernMath | theorem | `ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean`, line 152 | `cor:weakly-bounded` |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.isBounded_iff_forall_apply` | ModernMath | theorem | `ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean`, line 159 | `cor:weakly-bounded` |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.not_isSmooth_of_isGenericallyErgodic` | ModernMath | theorem | `ModernMath/Statements/MathematicalLogic/BorelReducibility.lean`, line 43 | `prop:generically-ergodic-not-smooth` |  | candidate for a Tau Ceti roadmap |
 
 ## 2. Reviewed by a person (ModernMath), or from Mathlib or Tau Ceti
 
