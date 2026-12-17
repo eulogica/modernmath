@@ -38,9 +38,12 @@ nothing the second time.
     title.
   * The line "% map-of-the-encyclopaedia" in index.md becomes the map, drawn by
     widgets/encyclopaedia-map.mjs from data that latex/tools/site_map.py reads
-    from the LaTeX sources, and the line "% search-of-modernmath" the search box of
-    widgets/search-box.mjs, which loads the search of every view (/search/search.js,
-    latex/tools/search.py).
+    from the LaTeX sources. The data go into the widget, not into the page: mystmd
+    parses the body of a directive as Markdown before it reads it as JSON, in a time
+    that grows faster than its length (with 1 MB of data the build took 51 minutes, on
+    17 December 2026), but only copies the file of a widget. The line
+    "% search-of-modernmath" becomes the search box of widgets/search-box.mjs, which
+    loads the search of every view (/search/search.js, latex/tools/search.py).
   * mystmd shows page titles (in the heading, the sidebar, the breadcrumbs, the
     links to other pages and the browser tab) and the titles in its
     bibliographies as plain text, so maths there would appear as raw TeX. Each
@@ -73,6 +76,8 @@ import atlas  # noqa: E402  (latex/tools/atlas.py)
 SITE = layout.SITE
 FORMAL = formal.Formal()
 MARK = "% map-of-the-encyclopaedia"
+MAP_WIDGET = MYST / "widgets" / "encyclopaedia-map.mjs"
+MAP_DATA = re.compile(r"^const DATA = .*;$", re.M)  # the line of the widget that holds its data
 SEARCH_MARK = "% search-of-modernmath"
 EXPLORE_MARK = "% explore-modernmath"
 AREAS = "% areas-of-modernmath"
@@ -460,6 +465,15 @@ def after_opening(lines, title):
     return end
 
 
+def with_map_data(code, data):
+    """The code of the map's widget with its data in it (JSON is JavaScript)."""
+    line = f"const DATA = {json.dumps(data, ensure_ascii=False)};"
+    code, n = MAP_DATA.subn(lambda _: line, code)
+    if n != 1:
+        sys.exit(f"{MAP_WIDGET.name} must have one line 'const DATA = ...;' for the data of the map")
+    return code
+
+
 def plain_titles(paths):
     """Write the maths in each page's title in Unicode; the titles changed."""
     changed = []
@@ -571,12 +585,13 @@ def main():
     index = MYST / "index.md"
     text = index.read_text()
     if MARK in text:
-        data = json.dumps({"data": site_map.map_data(src, "myst")}, ensure_ascii=False)
+        code = MAP_WIDGET.read_text(encoding="utf-8")
+        MAP_WIDGET.write_text(with_map_data(code, site_map.map_data(src, "myst")), encoding="utf-8")
         # The map is wider than the text: it runs into the right margin, which the
         # front page leaves free (`site: hide_outline` in its front matter).
         block = ("## The areas\n\n"
-                 ":::{anywidget} ./widgets/encyclopaedia-map.mjs\n"
-                 ":class: col-page-right\n" + data + "\n:::")
+                 f":::{{anywidget}} ./widgets/{MAP_WIDGET.name}\n"
+                 ":class: col-page-right\n{}\n:::")
         text = text.replace(MARK, block, 1)
         print("Drew the map of the encyclopaedia in index.md")
     if SEARCH_MARK in text:
