@@ -53,7 +53,8 @@ following definitions could also be formulated with quotients $E/J$.
 
 Let $\lambda>1$. A Banach lattice $A$ is *$\lambda$-projective* if for every lattice
 quotient map $q\colon E\to F$ and every lattice homomorphism $T\colon A\to F$ there is a lattice
-homomorphism $S\colon A\to E$ with $qS=T$ and $\|S\|\leq\lambda\|T\|$. It is
+homomorphism $S\colon A\to E$ with $qS=T$ and $\|S\|\leq\lambda\|T\|$. A linear map $S$ with
+$qS=T$ is called a *lift* of $T$ along $q$. The Banach lattice $A$ is
 *$\lambda$-projective for separable Banach lattices* if this holds whenever $E$ is
 separable. It is *$1^+$-projective* if it is $\lambda$-projective for every $\lambda>1$,
 and *$\infty$-projective* if it is $\lambda$-projective for some $\lambda>1$. The terms
@@ -223,8 +224,9 @@ $\|S\|\leq\|e\|\leq\lambda\|T\|$.
 :::
 
 If $K$ is metrisable, then we can take $P=[0,1]^{\mathbb{N}}$ in this proof. So a compact
-metrisable space is an absolute neighbourhood retract if it is homeomorphic to a subspace of
-$[0,1]^{\mathbb{N}}$ that is a retract of one of its neighbourhoods.
+metrisable space is an absolute neighbourhood retract if it is homeomorphic to a subspace $K$ of
+$[0,1]^{\mathbb{N}}$ for which there are an open set $W\supseteq K$ of $[0,1]^{\mathbb{N}}$ and
+a continuous map $r\colon W\to K$ with $r(t)=t$ for $t\in K$.
 
 :::{prf:example}
 :label: ex-convergent-sequences-not-projective
@@ -253,8 +255,9 @@ $$
  \Bigl\|\sum_{i=1}^Na_ix_{n_i}\Bigr\|\geq\frac{1}{2\lambda\|T\|}\sum_{i=1}^N|a_i|\qquad(N\in\mathbb{N},\ a_1,\dots,a_N\in\mathbb{R}).
 $$
 
-For $\infty$-projective Banach lattices and arbitrary bounded sequences $(x_n)$ with $Tx_n=e_n$
-see Theorem 1.2 of {cite}`AvilesMartinezCervantesRodriguezAbellan2020`.
+This is a version of Theorem 1.2 of {cite}`AvilesMartinezCervantesRodriguezAbellan2020`, which
+concerns $\infty$-projective Banach lattices and bounded sequences $(x_n)$ with $Tx_n=e_n$ that
+need not be disjoint.
 :::
 
 :::{prf:proof}
@@ -314,19 +317,20 @@ $[0,1]$ that vanishes outside $(\frac1{n+1},\frac1n)$ and has the value $1$ at s
 $a\mapsto\sum_na_nb_n$ is an isometric lattice homomorphism of $c_0$ into $C([0,1])$. The space
 $C([0,1])$ is $1^+$-projective, and $c_0$ is not $\infty$-projective.
 
-In p. 140 of {cite}`DePagterWickstead2015` this statement is illustrated by the space $c$ and the
-map of $c$ into $C([0,1])$ whose values are affine on the intervals $[\frac1{n+1},\frac1n]$.
-This map is not a lattice homomorphism, since the maximum of two affine functions need not be
-affine. In fact $c$ is not lattice isomorphic to a closed vector sublattice of $C([0,1])$.
-Otherwise there would be a lattice homomorphism $S\colon c\to C([0,1])$ and a $\delta>0$ with
-$\|Sx\|\geq\delta\|x\|$ for all $x\in c$. Let $w$ be the image of the constant sequence $1$, and
-choose $t_n\in[0,1]$ with $(Se_n)(t_n)\geq\delta$. Then $w(t_n)\geq\delta$. Let $t$ be an
-accumulation point of the sequence $(t_n)$. Then $w(t)\geq\delta$, so $w>0$ on an interval $I$
-that is a neighbourhood of $t$ in $[0,1]$. Let $K$ be as in
-{prf:ref}`ex-convergent-sequences-not-projective`, and identify $c$ with $C(K)$. For $s\in I$
-the map $x\mapsto(Sx)(s)/w(s)$ is the evaluation at a point $\theta(s)$ of $K$
-({prf:ref}`thm-kakutani-am`). The map $\theta\colon I\to K$ is continuous, so it is constant.
-But $\theta(t_n)=\frac1n$ for all $n$ with $t_n\in I$, and there are infinitely many such $n$.
+De Pagter and Wickstead illustrate this statement by the space $c$ and the map of $c$ into
+$C([0,1])$ whose values are affine on the intervals $[\frac1{n+1},\frac1n]$
+(p. 140 of {cite}`DePagterWickstead2015`). This map is not a lattice homomorphism, since the maximum
+of two affine functions need not be affine. In fact $c$ is not lattice isomorphic to a closed
+vector sublattice of $C([0,1])$. Otherwise there would be a lattice homomorphism
+$S\colon c\to C([0,1])$ and a $\delta>0$ with $\|Sx\|\geq\delta\|x\|$ for all $x\in c$. Let $w$
+be the image of the constant sequence $1$, and choose $t_n\in[0,1]$ with
+$(Se_n)(t_n)\geq\delta$. Then $w(t_n)\geq\delta$. Let $t$ be an accumulation point of the
+sequence $(t_n)$. Then $w(t)\geq\delta$, so $w>0$ on an interval $I$ that is a neighbourhood of
+$t$ in $[0,1]$. Let $K$ be as in {prf:ref}`ex-convergent-sequences-not-projective`, and
+identify $c$ with $C(K)$. For $s\in I$ the map $x\mapsto(Sx)(s)/w(s)$ is the evaluation at a
+point $\theta(s)$ of $K$ ({prf:ref}`thm-kakutani-am`). The map $\theta\colon I\to K$ is
+continuous, so it is constant. But $\theta(t_n)=\frac1n$ for all $n$ with $t_n\in I$, and there
+are infinitely many such $n$.
 :::
 
 (sec-semiprojective-lattices)=
@@ -355,9 +359,9 @@ Let $A$ be a Banach lattice.
 In (1) the number $n$ must not depend on $\varepsilon$, and $A$ need not be separable. The
 corresponding notions for $C^*$-algebras are older. For a compact metrisable space $K$ the
 $C^*$-algebra of the continuous complex functions on $K$ is semiprojective if and only if it is
-$\ell$-open, and if and only if $K$ is an absolute neighbourhood retract of dimension at most
-$1$ (Theorem 5.3 of {cite}`OyetunbiTikuisis2026`). Every $\ell$-open $C^*$-algebra is $\ell$-closed
-(Corollary 3.12 of {cite}`OyetunbiTikuisis2026`).
+$\ell$-open, and if and only if $K$ is an absolute neighbourhood retract of covering dimension
+at most $1$ (Theorem 5.3 of {cite}`OyetunbiTikuisis2026`). Every $\ell$-open $C^*$-algebra is
+$\ell$-closed (Corollary 3.12 of {cite}`OyetunbiTikuisis2026`).
 
 :::{prf:theorem} Lupini
 :label: thm-semiprojective-characterisation
@@ -635,13 +639,13 @@ Since $F$ is separable, $\Gamma_0$ is countable.
 For $\gamma\in\Gamma_0$ there is a lattice homomorphism $S_\gamma\colon A_\gamma\to E$ with
 $qS_\gamma=T_\gamma$ and $\|S_\gamma\|\leq\lambda\|T\|$. In (2) this follows from
 {prf:ref}`thm-semiprojective-characterisation`. Let $R_\gamma$ be the lattice homomorphisms
-that {prf:ref}`lem-disjoint-ranges` gives for the maps $S_\gamma$, and let $R_\gamma=0$ for
-$\gamma\notin\Gamma_0$. Then $Ra=\sum_\gamma R_\gamma a_\gamma$ defines a linear map
-$R\colon A\to E$ with $\|R\|\leq\lambda\|T\|$ and $qR=T$. If $a$ has only finitely many nonzero
-coordinates, then $|Ra|=\sum_\gamma|R_\gamma a_\gamma|=R|a|$
-({prf:ref}`prop-vector-lattice-rules`(5)). By continuity this is true for all $a\in A$,
-so $R$ is a lattice homomorphism. This proves (1) and, by
-{prf:ref}`thm-semiprojective-characterisation`, that $A$ is semiprojective in (2).
+that {prf:ref}`lem-disjoint-ranges` gives for the maps $S_\gamma$ (if $\Gamma_0$ is finite, we
+add maps on the lattice $\{0\}$), and let $R_\gamma=0$ for $\gamma\notin\Gamma_0$. Then
+$Ra=\sum_\gamma R_\gamma a_\gamma$ defines a linear map $R\colon A\to E$ with
+$\|R\|\leq\lambda\|T\|$ and $qR=T$. If $a$ has only finitely many nonzero coordinates, then
+$|Ra|=\sum_\gamma|R_\gamma a_\gamma|=R|a|$ ({prf:ref}`prop-vector-lattice-rules`(5)). By
+continuity this is true for all $a\in A$, so $R$ is a lattice homomorphism. This proves (1) and,
+by {prf:ref}`thm-semiprojective-characterisation`, that $A$ is semiprojective in (2).
 
 Conversely, suppose that $A$ is semiprojective. The inclusion $A_\gamma\to A$ and the projection
 $A\to A_\gamma$ are contractive lattice homomorphisms, and their composition is the identity map
@@ -651,11 +655,15 @@ of $A_\gamma$. So $A_\gamma$ is semiprojective by {prf:ref}`lem-projective-retra
 
 Kania and Niwiński proved (2) if $\Gamma$ is finite, and if all $A_\gamma$ are
 $1^+$-projective for separable Banach lattices (Theorems 4.4 and 4.5 of {cite}`KaniaNiwinski2026`).
-They asked whether countable $\ell^1$-sums of semiprojective Banach lattices are semiprojective
-(Question 8.2 of {cite}`KaniaNiwinski2026`). The quasi-interior points cannot be omitted in (1). If
-$\Gamma$ is uncountable, then $\mathbb{R}\oplus_1\mathrm{FBL}^{(1)}[\ell^1(\Gamma)]$ is not
-$1^+$-projective (Example 11.12 of {cite}`DePagterWickstead2015`), but it is semiprojective by (2)
-and {prf:ref}`prop-free-projective`(1).
+In the first version of {cite}`KaniaNiwinski2026` they asked whether semiprojectivity passes to
+finite direct sums with the $\ell^1$-norm or with the maximum norm (Question 5.14), and in the
+second version whether countable $\ell^1$-sums of semiprojective Banach lattices are
+semiprojective (Question 8.2 of {cite}`KaniaNiwinski2026`). Part (2) answers the questions on
+$\ell^1$-sums, and {prf:ref}`thm-maximum-sums` the one on the maximum norm. The
+quasi-interior points cannot be omitted in (1). If $\Gamma$ is uncountable, then
+$\mathbb{R}\oplus_1\mathrm{FBL}^{(1)}[\ell^1(\Gamma)]$ is not $1^+$-projective
+(Example 11.12 of {cite}`DePagterWickstead2015`), but it is semiprojective by (2) and
+{prf:ref}`prop-free-projective`(1).
 
 :::{prf:corollary}
 :label: cor-ell-one-index-set
@@ -681,8 +689,13 @@ $\gamma\in\Gamma_0$ would be nonzero, positive and pairwise disjoint. Each of th
 coordinate, and two of them cannot have a common one. So $\Gamma_0$ would be countable.
 :::
 
-So the restriction to separable Banach lattices $B$ in the definition of semiprojectivity is
-essential if $A$ is not separable.
+The restriction to separable Banach lattices $B$ cannot be omitted in the definition of
+semiprojectivity. Let $\Gamma$ be uncountable, let $T$ be as in the last proof, and let $I_n$ be
+the closed ideal of the sequences in $\ell^\infty$ that vanish at all $k>n$. The closure of
+$\bigcup_nI_n$ is $c_0$, and $\ell^\infty/I_n$ is lattice isomorphic to $\ell^\infty$. So the
+argument of the last proof shows that $T$ has no lift $\ell^1(\Gamma)\to\ell^\infty/I_n$ for any
+$n$. For separable $A$ the restriction makes no difference
+({prf:ref}`cor-separable-semiprojective`).
 
 (sec-maximum-sums)=
 ## Sums with the maximum norm and extensions
@@ -700,7 +713,11 @@ Let $A$ and $A'$ be Banach lattices. Suppose that there are a nonzero lattice ho
 $\varphi\colon A\to\mathbb{R}$, a contractive lattice homomorphism $\varrho\colon A'\to c_0$ and
 elements $x_1,x_2,\dots\in A'_+$ with $\|x_k\|\leq1$ such that the $k$-th coordinate of
 $\varrho x_k$ is $1$ for every $k$. Then $A\oplus_\infty A'$ is not $\lambda$-projective for
-separable Banach lattices if $1<\lambda<2$. It is neither semiprojective nor $\ell$-closed.
+separable Banach lattices if $1<\lambda<2$. It is neither semiprojective nor $\ell$-closed. More
+precisely, there are $B$, $I_n$, $I$ and $\pi_n$ as in
+{prf:ref}`def-semiprojective-banach-lattice`(1) and a contractive lattice homomorphism
+$T\colon A\oplus_\infty A'\to B/I$ such that $\|S\|\geq2$ for every $n$ and every positive
+linear map $S\colon A\oplus_\infty A'\to B/I_n$ with $\pi_nS=T$.
 
 That $A\oplus_\infty A'$ is not semiprojective is Theorem 6.9 of {cite}`KaniaNiwinski2026`. For
 $A=\mathbb{R}$ and $A'=\ell^1$ see Theorem 5.2, Proposition 5.4 and
@@ -764,40 +781,89 @@ $1^+$-liftable. So $A\oplus_\infty A'$ is not $\ell$-closed.
 :::
 
 The number $2$ in this proof cannot be replaced by a larger one. If $w$ is the constant sequence
-$1$, then $(x,y)\mapsto(\varphi(x)w,\varrho y)$ is a lift of $T$ to $B$ of norm at most $2$.
+$1$, then $(x,y)\mapsto(\varphi(x)w,\varrho y)$ is a lift of $T$ to $B$ of norm at most $2$. For
+$X=\ell^1\oplus_\infty\mathbb{R}$ the preprint uses the Banach lattice $\ell^1\times c$ with the
+norm $\max\{\|x\|,\sup_k(|x_k|+|u_k|)\}$ instead of $B$. With this choice $T$ is the identity
+map of $X$ (Theorem 5.2 of {cite}`LupiniSemiprojectivity2026`).
 
 :::{prf:corollary} Lupini; Kania–Niwiński
 :label: cor-ell-one-maximum-sum
 
 The Banach lattice $\ell^1\oplus_\infty\mathbb{R}$ is neither semiprojective nor $\ell$-closed.
-It is $\lambda$-projective for $\lambda>2$ and not $\lambda$-projective for $1<\lambda<2$. The
-Banach lattice $\ell^1\oplus_1\mathbb{R}$, which has an equivalent norm, is $1^+$-projective.
-See Theorem 5.2, Proposition 5.4 and Corollary 5.5 of {cite}`LupiniSemiprojectivity2026` and
+It is $\lambda$-projective if and only if $\lambda>2$. The Banach lattice
+$\ell^1\oplus_1\mathbb{R}$, which has an equivalent norm, is $1^+$-projective. See
+Theorem 5.2, Proposition 5.4 and Corollary 5.5 of {cite}`LupiniSemiprojectivity2026` and
+Corollary 6.11 of {cite}`KaniaNiwinski2026`. The preprint {cite}`LupiniSemiprojectivity2026` leaves
+the case $\lambda=2$ open.
+:::
+
+:::{prf:proof}
+The first statement follows from {prf:ref}`thm-maximum-sums` for $A=\mathbb{R}$, $A'=\ell^1$,
+the identity map $\varphi$ of $\mathbb{R}$, the inclusion $\varrho$ of $\ell^1$ in $c_0$, and
+$x_k=e_k$. The Banach lattice $\ell^1\oplus_1\mathbb{R}$ is isometrically lattice isomorphic to
+$\ell^1$, so it is $1^+$-projective by {prf:ref}`cor-ell-one-index-set`. The identity maps
+$\ell^1\oplus_\infty\mathbb{R}\to\ell^1\oplus_1\mathbb{R}$ and
+$\ell^1\oplus_1\mathbb{R}\to\ell^1\oplus_\infty\mathbb{R}$ have the norms $2$ and $1$. So
+$\ell^1\oplus_\infty\mathbb{R}$ is $\lambda$-projective for $\lambda>2$ by
+{prf:ref}`lem-projective-retract`.
+
+It remains to show that $\ell^1\oplus_\infty\mathbb{R}$ is not $2$-projective. Let $B'$ be the
+vector lattice $c\times c_0$ with the norm
+
+$$
+ \|(u,v)\|'=\sup_{k\in\mathbb{N}}(|u_k|+|v_k|)+\sum_{k=1}^\infty2^{-k}|u_k| ,
+$$
+
+which is a lattice norm equivalent to the maximum norm. The map
+$q\colon B'\to\mathbb{R}\oplus_\infty c_0$ with $q(u,v)=(\lim_ku_k,v)$ is a contractive lattice
+homomorphism. It is a lattice quotient map. Let $(a,v)\in\mathbb{R}\oplus_\infty c_0$ and
+$r=\max\{|a|,\|v\|\}$. For $N\in\mathbb{N}$ let $u_k=0$ if $k\leq N$, and let $u_k$ be the
+number with the sign of $a$ and $|u_k|=\min\{|a|,r-|v_k|\}$ if $k>N$. Then $q(u,v)=(a,v)$ and
+$\|(u,v)\|'\leq r+2^{-N}|a|$.
+
+The map $T\colon\ell^1\oplus_\infty\mathbb{R}\to\mathbb{R}\oplus_\infty c_0$ with $T(x,a)=(a,x)$
+is a lattice homomorphism with $\|T\|=1$. Let $S$ be a positive linear map with $qS=T$. Then
+$S(0,1)=(u,0)$ with $u\geq0$ and $\lim_ku_k=1$, and $S(e_k,0)=(u^k,e_k)$ with $u^k\geq0$. Since
+$(e_k,1)$ has norm $1$, we obtain
+
+$$
+ \|S\|\geq\|S(e_k,1)\|'\geq u_k+1+\sum_{l=1}^\infty2^{-l}u_l\qquad(k\in\mathbb{N}).
+$$
+
+For $k\to\infty$ it follows that $\|S\|\geq2+\sum_l2^{-l}u_l>2$.
+:::
+
+:::{prf:corollary} Lupini; Kania–Niwiński
+:label: cor-semiprojective-extensions
+
+There are a Banach lattice $X$ that is not semiprojective and a closed ideal $J$ of $X$ with the
+following properties.
+
+1. $J$ and $X/J$ are $1^+$-projective, and $J_+$ and $(X/J)_+$ have quasi-interior points.
+2. There is a contractive lattice homomorphism $X/J\to X$ whose composition with the quotient
+   map $X\to X/J$ is the identity.
+3. $X$ is isometrically lattice isomorphic to $J\oplus_\infty(X/J)$.
+
+See Corollary 5.3 of {cite}`LupiniSemiprojectivity2026` and
 Corollary 6.11 of {cite}`KaniaNiwinski2026`.
 :::
 
 :::{prf:proof}
-The negative statements follow from {prf:ref}`thm-maximum-sums` for $A=\mathbb{R}$,
-$A'=\ell^1$, the identity map $\varphi$ of $\mathbb{R}$, the inclusion $\varrho$ of $\ell^1$ in
-$c_0$, and $x_k=e_k$. The Banach lattice $\ell^1\oplus_1\mathbb{R}$ is isometrically lattice
-isomorphic to $\ell^1$, so it is $1^+$-projective by {prf:ref}`cor-ell-one-index-set`. The
-identity maps $\ell^1\oplus_\infty\mathbb{R}\to\ell^1\oplus_1\mathbb{R}$ and
-$\ell^1\oplus_1\mathbb{R}\to\ell^1\oplus_\infty\mathbb{R}$ have the norms $2$ and $1$. So
-$\ell^1\oplus_\infty\mathbb{R}$ is $\lambda$-projective for $\lambda>2$ by
-{prf:ref}`lem-projective-retract`.
+Let $X=\ell^1\oplus_\infty\mathbb{R}$ and $J=\ell^1\times\{0\}$. Then $J$ is isometrically
+lattice isomorphic to $\ell^1$ and $X/J$ to $\mathbb{R}$, and these are $1^+$-projective. They
+are separable, so their positive cones have quasi-interior points
+({prf:ref}`prop-principal-ideals`(4)). The map $a\mapsto(0,a)$ has the property in (2).
 :::
 
-The closed ideal $\ell^1\times\{0\}$ of $\ell^1\oplus_\infty\mathbb{R}$ is isometrically lattice
-isomorphic to $\ell^1$. The quotient by this ideal is $\mathbb{R}$, and $a\mapsto(0,a)$ is a
-contractive lattice homomorphism that splits the quotient map. So a split extension of a
-$1^+$-projective Banach lattice by another one need not be semiprojective. This gives a negative
-answer to a question of Kania and Niwiński on extensions (Question 5.18 in the first version
-of {cite}`KaniaNiwinski2026`). It also gives a negative answer to the question of Buskes whether
-$A\oplus_\infty A'$ is $1^+$-projective if $A$ and $A'$ are $1^+$-projective and $A_+$ and
-$A'_+$ have quasi-interior points (Question 12.13 of {cite}`DePagterWickstead2015`). By
-{prf:ref}`cor-ell-one-maximum-sum` there is a $1^+$-projective Banach lattice with an
-equivalent lattice norm for which it is $\infty$-projective and not $1^+$-projective. Avilés,
-Martínez-Cervantes and Rodríguez Abellán asked for such an example (Section 4,
-Problem 1 of {cite}`AvilesMartinezCervantesRodriguezAbellan2020`). It does not answer the question whether
-every $\infty$-projective Banach lattice is lattice isomorphic to a $1^+$-projective one
-(Question 12.21 of {cite}`DePagterWickstead2015`).
+{prf:ref}`cor-semiprojective-extensions` gives a negative answer to a question of Kania and
+Niwiński, who asked whether $X$ is semiprojective if $J$ and $X/J$ are semiprojective
+(Question 5.18 in the first version of {cite}`KaniaNiwinski2026`). It also gives a negative
+answer to the question of Buskes whether $A\oplus_\infty A'$ is $1^+$-projective if $A$ and $A'$
+are $1^+$-projective and $A_+$ and $A'_+$ have quasi-interior points
+(Question 12.13 of {cite}`DePagterWickstead2015`). By {prf:ref}`cor-ell-one-maximum-sum` there
+is a $1^+$-projective Banach lattice with an equivalent lattice norm for which it is
+$\infty$-projective and not $1^+$-projective. Avilés, Martínez-Cervantes and Rodríguez
+Abellán asked for such an example (Section 4,
+Problem 1 of {cite}`AvilesMartinezCervantesRodriguezAbellan2020`). The corollary does not answer the
+question whether every $\infty$-projective Banach lattice is lattice isomorphic to a
+$1^+$-projective one (Question 12.21 of {cite}`DePagterWickstead2015`).
