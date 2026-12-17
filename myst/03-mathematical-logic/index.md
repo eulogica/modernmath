@@ -1,13 +1,15 @@
 ---
-description: "Mathematical logic and descriptive set theory, including Polish group actions, standard Borel spaces, and classification by Borel reducibility."
+description: "Mathematical logic: model theory, computability, ordinals and cardinals, and descriptive set theory, with classification by Borel reducibility."
 ---
 
 (sec-about-mathematical-logic)=
 # Mathematical logic and foundations
 
 This area of [ModernMath](#sec-modernmath) is the area 03-XX of MSC2020, the
-Mathematics Subject Classification. Its entries treat descriptive set theory,
-in the sub-area 03Exx Set theory: the actions of Polish groups, standard Borel
+Mathematics Subject Classification. Its entries treat model theory, computability
+theory, set theory, and the part of proof theory and arithmetic that concerns ordinal
+notations and Presburger arithmetic. The largest group of entries, in the sub-area
+03Exx Set theory, treats descriptive set theory: the actions of Polish groups, standard Borel
 spaces and the complexity of sets, definable equivalence relations under Borel
 reducibility, and the Borel classes of Polish subgroups and operator ranges.
 Permanent tags assigned in this area begin with 9; items that already had a
@@ -16,7 +18,32 @@ tag keep it.
 Its entries are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
 the [tree of ModernMath](https://modernmath.com/msc/03-XX/) shows the area
-with its sub-areas and subjects. *03Exx Set theory* opens with
+with its sub-areas and subjects. *03Cxx Model theory* begins with
+[first-order languages and structures](#sec-first-order-structures) and
+[first-order formulas and theories](#sec-first-order-formulas). Its main tools are
+[ultraproducts and the compactness theorem](#sec-ultraproducts-compactness) and
+[elementary substructures and the Löwenheim–Skolem theorems](#sec-elementary-substructures); with
+them it treats [definable sets](#sec-definable-sets),
+[types and type spaces](#sec-types),
+[categorical theories, with the dense linear orders as the main example](#sec-categoricity),
+[Fraïssé limits](#sec-fraisse-limits) and
+[the model theory of algebraically closed fields](#sec-model-theory-acf).
+*03Dxx Computability and recursion theory* treats
+[finite automata, regular languages and context-free grammars](#sec-automata),
+[primitive recursive functions](#sec-primitive-recursive) and
+[partial recursive functions](#sec-partial-recursive), the
+[Turing machines](#sec-turing-machines) that compute them,
+[enumerable sets and many-one reducibility](#sec-enumerable-sets),
+[relative computability and the Turing degrees](#sec-turing-degrees) and
+[Diophantine sets](#sec-diophantine-sets).
+
+*03Exx Set theory* opens with [well-founded relations](#sec-well-founded-relations),
+[ordinals](#sec-ordinals), [cardinals](#sec-cardinals) and
+[their arithmetic](#sec-cardinal-arithmetic),
+[cofinality, regular cardinals and club sets](#sec-cofinality),
+[normal functions and the Cantor normal form](#sec-normal-functions), and the
+[sets and classes of Zermelo and Fraenkel](#sec-zfc-sets). It then goes on to
+descriptive set theory, with
 [continuous and Borel actions of Polish groups](#sec-actions), their orbits
 and stabilisers, universal actions and the logic action of $S_\infty$ on
 countable structures. It sets up [standard Borel spaces](#sec-standard-borel)
@@ -63,7 +90,11 @@ quasi-isometry of finitely generated groups that it draws from two papers of
 LogicArtificialis are proved in the entry on the classification of finitely generated
 groups ([](#sec-fg-groups-classification)).
 
-These entries rely on the area
+*03Fxx Proof theory and constructive mathematics* treats
+[ordinal notations and fundamental sequences](#sec-ordinal-notations) and
+[Presburger arithmetic, whose definable sets are the semilinear sets](#sec-presburger).
+
+The entries on descriptive set theory rely on the area
 [Topological groups, Lie groups](#sec-about-topological-groups) for Polish
 groups, and on the area [General topology](#sec-about-general-topology) for
 [Polish spaces](#sec-polish-spaces). The area
@@ -82,7 +113,13 @@ Functional analysis,
 [Riemann surfaces](#sec-riemann-surfaces-classification) in Functions of a complex
 variable.
 
-**Conventions.** $\mathbb{N}=\{0,1,2,\dots\}$. The Baire space
+**Conventions.** $\mathbb{N}=\{0,1,2,\dots\}$, and $\omega$ is the first infinite
+ordinal. Ordinals are von Neumann ordinals, $\alpha=\{\beta:\beta<\alpha\}$, and
+cardinals are initial ordinals; $|X|$ is the cardinality of a set $X$, and a set is
+countable if it is finite or countably infinite. The axiom of choice is assumed. The
+structures of model theory may be empty, and a statement that needs a nonempty
+structure says so. A set of natural numbers is called enumerable when it is recursively
+enumerable, and a function computable when it is total recursive. The Baire space
 $\mathcal{N}=\mathbb{N}^{\mathbb{N}}$ and the Cantor space $2^{\mathbb{N}}$
 carry the product of the discrete topologies. Topological groups are
 Hausdorff and actions are left actions. The Borel classes are written in
