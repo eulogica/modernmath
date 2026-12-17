@@ -157,6 +157,10 @@ def embed_url(file, base=SITE_URL):
     return f"{base}/depgraph/{slug(layout.part_of(file))}/?embed#entry={file}"
 
 
+# In the MyST file of an entry of layout.OPENING_FIRST, the line that site_map.py writes
+# where the opening ends: the graph goes there instead of under the title.
+OPENED = "% after-the-opening"
+
 ENTRY_TEXT = "its statements, what each rests on and what rests on it"
 
 
@@ -207,13 +211,17 @@ def latex_entry_graphs(site, src):
         if heading is None:
             continue
         after = heading
+        # After the opening of an entry of layout.OPENING_FIRST, where postprocess.py puts
+        # the rest of its place in the tree.
+        opened = main.select_one("p.mm-classified")
         for sib in heading.find_next_siblings():
             if sib.name == "p" and set(sib.get("class") or []) & {"msc-path", "source-links", "fold-note"}:
                 after = sib
             else:
                 break
         title = html.escape(site_map.untex(e["title"]))
-        after.insert_after(BeautifulSoup(
+        put = opened.insert_before if opened else after.insert_after
+        put(BeautifulSoup(
             f'<details class="entry-graph"><summary>Dependency graph of this entry</summary>'
             f'<p>The dependency graph of this entry: {html.escape(ENTRY_TEXT)}. '
             f'<a href="{graph_url(e["file"], base="..")}">Open it in the graph of the area</a>.</p>'
@@ -228,11 +236,14 @@ def latex_entry_graphs(site, src):
 
 def myst_entry_graph(path, file, title):
     """Fold the graph of the entry under the head of its MyST file (after the place in
-    the tree of ModernMath that tools/site_map.py writes there)."""
+    the tree of ModernMath that tools/site_map.py writes there), or after its opening
+    (layout.OPENING_FIRST)."""
     lines = path.read_text(encoding="utf-8").split("\n")
     if any("?embed#entry=" in l for l in lines):
         return False
-    at = next((i for i, l in enumerate(lines) if l.startswith("**In the tree of ModernMath:**")), None)
+    at = next((i for i, l in enumerate(lines) if l == OPENED), None)
+    if at is None:
+        at = next((i for i, l in enumerate(lines) if l.startswith("**In the tree of ModernMath:**")), None)
     if at is None:
         at = next((i for i, l in enumerate(lines) if l.startswith("# ")), None)
     if at is None:

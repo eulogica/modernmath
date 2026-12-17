@@ -200,7 +200,14 @@ workflow runs `msc/tools/pages.py`, which writes a page for every class at
 cross-reference graph at /msc/. The root's page is the home page, which lists the
 areas (`% areas-of-modernmath` in `myst/index.md`), and an entry's page is the entry
 itself: the build writes its place in the tree under its title, on both sites, so
-do not write it in the sources. See `msc/README.md`, which also
+do not write it in the sources. An entry listed in `OPENING_FIRST` in
+`latex/tools/layout.py` opens for a reader who comes from a search: the path in
+the tree is a compact breadcrumb (the build writes it on the LaTeX site; the theme of
+the MyST site has its own), and the build puts the dependency graph and the other codes
+after the opening of the entry. The opening, everything before the first
+statement, is written in both sources: a brief definition, one concrete example, the
+list "This entry contains" with a reference to each statement and what it says, and
+the context of the entry. Keep that list in step with the statements. See `msc/README.md`, which also
 gives the licence of MSC2020 (CC BY-NC-SA 4.0).
 
 A class whose subject readers look for can have a

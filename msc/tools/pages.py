@@ -470,6 +470,26 @@ ATLAS = "in the atlas"
 MARKUP = re.compile(r"([\\`*_{}\[\]<>#+!|~^$&])")
 
 
+def crumbs(t, stem, link):
+    """The path from the root to the subject of an entry's primary code, as a compact
+    breadcrumb for the entries of layout.OPENING_FIRST: the titles of the classes, with the
+    code of the last one. link(code, text) writes a class (None for the root)."""
+    path = t.path(stem)[1:-1]
+    return " › ".join([link(None, "ModernMath")] + [link(c, None) for c in path]
+                      ) + f" ({path[-1]})"
+
+
+def classified(t, stem, link, viewer, atlas):
+    """What place() says besides the path, for the entries whose path is a breadcrumb."""
+    e = t.entries[stem]
+    sec = [link(c) for c in e["secondary"]]
+    text = f"Primary MSC2020 code {link(e['primary'])}"
+    if sec:
+        names = sec[0] if len(sec) == 1 else ", ".join(sec[:-1]) + " and " + sec[-1]
+        text += f"; secondary {'code' if len(sec) == 1 else 'codes'} {names}"
+    return f"{text}. {viewer(VIEW)}, or {atlas(ATLAS)}."
+
+
 def place(t, stem, link, viewer, atlas):
     """The sentence that shows an entry's place in the tree, in the words of both
     versions: the path from the root to the subject of its primary code, then its
@@ -507,6 +527,29 @@ def place_markdown(t, stem):
         return f"[{c} {markdown(t.title(c))}]({SITE_URL}{url(c)})"
     return f"**{PLACE}** " + place(t, stem, link, lambda text: f"[{text}]({SITE_URL}{BASE}#entry={stem})",
                                    lambda text: f"[{text}]({SITE_URL}/atlas/#entry={stem})")
+
+
+def classified_markdown(t, stem):
+    """The rest of its place in the tree, for after the opening of its MyST page."""
+    body = classified(t, stem, lambda c: f"[{c} {markdown(t.title(c))}]({SITE_URL}{url(c)})",
+                      lambda text: f"[{text}]({SITE_URL}{BASE}#entry={stem})",
+                      lambda text: f"[{text}]({SITE_URL}/atlas/#entry={stem})")
+    return f":::{{div}}\n:class: mm-classified\n\n{body}\n:::"
+
+
+def crumbs_html(t, stem):
+    """The breadcrumb of an entry of layout.OPENING_FIRST, for the LaTeX site."""
+    def link(c, text):
+        return f'<a href="/">{text}</a>' if c is None else f'<a href="{url(c)}">{tex(t.title(c))}</a>'
+    return f'<p class="msc-path mm-crumbs">{crumbs(t, stem, link)}</p>'
+
+
+def classified_html(t, stem):
+    """The rest of its place in the tree, for after the opening of its LaTeX page."""
+    body = classified(t, stem, lambda c: f'<a href="{url(c)}">{esc(c)} {tex(t.title(c))}</a>',
+                      lambda text: f'<a href="{BASE}#entry={esc(stem)}">{text}</a>',
+                      lambda text: f'<a href="/atlas/#entry={esc(stem)}">{text}</a>')
+    return f'<p class="mm-classified">{body}</p>'
 
 
 def place_html(t, stem):

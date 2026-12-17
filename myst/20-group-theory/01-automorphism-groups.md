@@ -1,15 +1,38 @@
 ---
-description: "Automorphism groups of countable structures, their pointwise convergence topology, non-Archimedean Polish groups, the infinite symmetric group and the small index property."
+description: "The automorphism group of a structure: definition, the example of a graph, and why countable structures give exactly the closed subgroups of S∞."
 ---
 
 (sec-automorphism-groups)=
 # Automorphism groups of countable structures
 
-An automorphism group collects the symmetries of a structure under composition.
-For a graph, its elements are permutations of the vertices that preserve
-adjacency in both directions. When the underlying set is countable, the
-pointwise convergence topology describes agreement on finite sets of points
-({prf:ref}`def-automorphism-group`).
+An *automorphism* of a structure is a permutation of its points that preserves
+the structure in both directions. The automorphisms form a group under
+composition, the *automorphism group* of the structure. For a graph, they are
+the permutations of the vertices under which two vertices are adjacent if and
+only if their images are adjacent.
+
+For example, take the integers as vertices and join $m$ and $n$ by an edge when
+$|m-n|=1$. The translations $n\mapsto n+a$ and the reflections $n\mapsto a-n$,
+for $a\in\mathbb{Z}$, are automorphisms of this graph, and there are no others,
+since an automorphism is determined by the images of $0$ and $1$, which are
+adjacent.
+
+This entry contains:
+
+- {prf:ref}`def-automorphism-group`: automorphisms, the group $\mathrm{Aut}(M)$ and
+  its topology;
+- {prf:ref}`thm-automorphism-groups`: the closed subgroups of the group
+  $S_\infty$ of all permutations of $\mathbb{N}$, as automorphism groups;
+- {prf:ref}`thm-isometry-relations`: isometries that preserve closed relations;
+- {prf:ref}`thm-kallman`: the only Polish group topology on $S_\infty$;
+- {prf:ref}`def-small-index` and {prf:ref}`prop-small-index`: the small index
+  property;
+- {prf:ref}`rem-s-infinity`: further properties of $S_\infty$.
+
+The countable case matters because of its topology. An automorphism of a
+countable structure can be approximated by its values on finite sets of points,
+and for this topology, that of pointwise convergence, the automorphism group is a
+Polish group ({prf:ref}`def-automorphism-group`).
 
 The closed subgroups of $S_\infty$ are exactly the automorphism groups of
 countable structures in countable relational languages. This is the bridge

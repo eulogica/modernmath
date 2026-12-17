@@ -33,7 +33,9 @@ nothing the second time.
     part.tex do.
   * Under the title of every entry comes its place in the tree of ModernMath: the
     path from the root to the subject of its primary MSC2020 code, its secondary
-    codes, and a link to it in the interactive tree (msc/tools/pages.py).
+    codes, and a link to it in the interactive tree (msc/tools/pages.py). In the
+    entries of layout.OPENING_FIRST the path is a compact breadcrumb, and the rest comes
+    after the opening of the entry, with its dependency graph.
   * The line "% map-of-the-encyclopaedia" in index.md becomes the map, drawn by
     widgets/encyclopaedia-map.mjs from data that latex/tools/site_map.py reads
     from the LaTeX sources, and the line "% search-of-modernmath" the search box of
@@ -107,6 +109,7 @@ def explore_cards():
                 f"![](../images/modernmath/art/{image})", "^^^", line, ":::", ""]
     return "\n".join(out + ["::::"])
 PLACE = "% place-in-the-tree"
+OPENED = depgraph.OPENED  # where the opening of an entry of layout.OPENING_FIRST ends
 DONE = "% statement-links"
 DIRECTIVE = re.compile(r"^:::\{prf:(\w+)\}(.*)$")
 FIGURE = re.compile(r"^:::\{figure\}")
@@ -447,6 +450,17 @@ def check_proofs(path, ctx):
     return odd
 
 
+def after_opening(lines, title):
+    """The line where the opening of an entry ends: its first statement, figure or
+    subsection after the title, with the label that stands before it."""
+    end = next((i for i in range(title + 1, len(lines))
+                if DIRECTIVE.match(lines[i]) or FIGURE.match(lines[i]) or lines[i].startswith("## ")),
+               len(lines))
+    while end > title + 1 and (not lines[end - 1].strip() or re.match(r"\([\w-]+\)=$", lines[end - 1])):
+        end -= 1
+    return end
+
+
 def plain_titles(paths):
     """Write the maths in each page's title in Unicode; the titles changed."""
     changed = []
@@ -593,7 +607,14 @@ def main():
         if PLACE in lines:
             continue
         title = next(i for i, line in enumerate(lines) if line.startswith("# "))
-        lines[title + 1:title + 1] = ["", PLACE, "", msc_pages.place_markdown(tree, layout.stem_of_myst(path))]
+        stem = layout.stem_of_myst(path)
+        if stem in layout.OPENING_FIRST:
+            end = after_opening(lines, title)
+            lines[end:end] = ["", OPENED, "", *msc_pages.classified_markdown(tree, stem).split("\n")]
+            head = []  # the theme already shows a breadcrumb above the title
+        else:
+            head = ["", *msc_pages.place_markdown(tree, stem).split("\n")]
+        lines[title + 1:title + 1] = ["", PLACE, *head]
         path.write_text("\n".join(lines))
         placed += 1
     print(f"Showed the place in the tree of ModernMath of {placed} entries")

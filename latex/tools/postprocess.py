@@ -86,6 +86,9 @@ nav.toc ul.extra-nav{margin-top:1.2em;padding-top:.8em;border-top:1px solid rgba
 .source-links a{color:#2e4a6b}
 .msc-path{font-size:.9em;color:#4a5560;margin:.3em 0 .2em}
 .msc-path a{color:#2e4a6b}
+.msc-path.mm-crumbs{font-size:.85em;margin:.2em 0 1em}
+.mm-classified{font-size:.85em;color:#4a5560;margin:.6em 0}
+.mm-classified a{color:#2e4a6b}
 .tag-page .tree-note{font-size:.9em;color:#555;margin:.2em 0 .6em}
 .tag-page .graph-wrap{max-height:80vh}
 .graph-wrap svg a{text-decoration:none}
@@ -636,6 +639,17 @@ def proof_tree_svg(root, items, uses, cites, bib, name_of, tag_prefix="", bib_pr
         print(f"warning: no proof tree for {root}: {drawn.stderr.strip()}", file=sys.stderr)
         return None
     return drawn.stdout[drawn.stdout.find("<svg"):]
+
+
+def after_opening(heading):
+    """Where the opening of an entry ends on its page: its first statement, figure or
+    subsection after the title."""
+    for node in heading.find_next_siblings():
+        classes = " ".join(node.get("class") or [])
+        if node.name in ("figure", "h2", "h3") or "_thmwrapper" in classes \
+                or node.find(class_=re.compile("_thmwrapper$")):
+            return node
+    return None
 
 
 def main():
@@ -1765,7 +1779,18 @@ def main():
         heading = main_text.find(["h1", "h2"]) if main_text else None
         if not heading or main_text.find("p", class_="msc-path"):
             continue
-        for node in reversed(frag(msc_pages.place_html(tree, stem))):
+        end = after_opening(heading) if stem in layout.OPENING_FIRST else None
+        if end is None:
+            head = msc_pages.place_html(tree, stem)
+        else:
+            # The opening of the entry comes first: the rest of its place in the tree, and
+            # the notes on its sources and proofs, go after it (depgraph.py puts the
+            # dependency graph before them).
+            head = msc_pages.crumbs_html(tree, stem)
+            for node in frag(msc_pages.classified_html(tree, stem)) \
+                    + heading.find_next_siblings("p", class_=["source-links", "fold-note"]):
+                end.insert_before(node)
+        for node in reversed(frag(head)):
             heading.insert_after(node)
         placed += 1
     print(f"place in the tree of ModernMath under the title of {placed} of {len(tree.entries)} entries")
