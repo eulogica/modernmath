@@ -12,7 +12,7 @@ labels and permanent tags, and how to keep the two versions in sync.
 
 By proposing a change you agree that your contribution is published under the licence of
 what it changes: [CC BY 4.0](LICENSE) for the text, the figures and the data, the
-[Apache License 2.0](formal/lean/LICENSE) for the Lean code. Propose only what you may
+[Apache License 2.0](LICENSE-APACHE) for the programs and the Lean code. Propose only what you may
 publish under it; the [README](README.md) says what each licence covers.
 
 ## Where each page comes from

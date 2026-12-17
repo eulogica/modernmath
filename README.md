@@ -109,16 +109,21 @@ licence, and say whether you changed anything. For example:
 > "Dual spaces and adjoint operators", ModernMath, edited by LogicArtificialis,
 > <https://modernmath.com/functional-analysis/duality/>, CC BY 4.0.
 
-It does not cover:
+The programs of ModernMath are under the [Apache License 2.0](LICENSE-APACHE): the scripts,
+style sheets, page templates and configuration that build and check the site and draw its
+figures (`latex/build.sh`, `latex/depgraph.sty`, `latex/tools/`, `myst/tools/`,
+`myst/widgets/`, `msc/tools/`, `formal/tools/`, `tools/`, `figures/*.py`, `.github/` and
+the like), and ModernMath's own Lean code (`formal/lean/`, [its copy of the
+licence](formal/lean/LICENSE)). What they write keeps the licence of what it is made from.
 
-* ModernMath's own Lean code (`formal/lean/`), under the [Apache License 2.0](formal/lean/LICENSE);
+Neither licence covers:
+
 * the code, docstrings and lists taken from Mathlib and other libraries, each under its own
   licence ([formal/README.md](formal/README.md), "Credits and licences");
 * the classes of MSC2020 and the files made from them, under CC BY-NC-SA 4.0
   ([msc/README.md](msc/README.md), "Licence");
 * passages quoted from other works, which remain their authors';
-* the logos, emblems and artwork in `images/`, and the programs that build the site, for
-  which no licence has been chosen yet.
+* the logos, emblems and artwork in `images/`, for which no licence has been chosen yet.
 
 ## Contributing
 
