@@ -107,6 +107,14 @@ class LatexPagesTest(unittest.TestCase):
                          "Topological groups (tag 7002)")
         self.assertIsNone(title("Equation", ""))
 
+    def test_a_displayed_equation_is_not_taken_for_a_section(self):
+        # Its TeX would be the title of its tag page.
+        for kind in ("equation", "displaymath", "eq-anchor"):
+            el = soup_of(f'<div class="{kind}" id="eq:x">\\begin{{equation}} bG\\cong bQ \\end{{equation}} 249</div>').div
+            kind, _, title = postprocess.describe(el)
+            self.assertEqual((kind, title), ("Equation", ""))
+            self.assertIsNone(postprocess.tag_page_title(dict(kind=kind, title=title, tag="007O"), "", ""))
+
     def test_names_of_statements_leave_out_the_works_they_cite(self):
         names = postprocess.statement_names(site_map.read(layout.LATEX))
         self.assertGreater(len(names), 1000)

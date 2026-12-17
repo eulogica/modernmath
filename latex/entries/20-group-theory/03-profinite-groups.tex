@@ -1,13 +1,43 @@
 \section{Profinite groups}\label{sec:profinite}
 
-A profinite group is an inverse limit of finite groups
-(Definition~\ref{def:inverse-limit}). Its elements are compatible families of
-elements in the finite groups. For example, a $p$-adic integer specifies a
-residue modulo each power of $p$, with each residue reducing to the previous
-one (Example~\ref{ex:p-adic-integers}). By van Dantzig's
-theorem these are exactly the compact totally disconnected groups. They
-include the $p$-adic integers, the completions of residually finite groups in
-their profinite topology, and the Galois groups of infinite Galois
+A \emph{profinite group} is a topological group that is an inverse limit of finite groups
+with the discrete topology (Definitions~\ref{def:inverse-limit}
+and~\ref{def:profinite-group}). Its elements are the
+compatible families of elements of these finite groups. Equivalently, it is a compact
+Hausdorff group that is totally disconnected (Theorem~\ref{thm:profinite-characterisation}).
+
+For example, a $p$-adic integer is a family of residues modulo $p,p^2,p^3,\dots$ in
+which each residue reduces to the previous one, and two families are added term by
+term (Example~\ref{ex:p-adic-integers}). Every integer gives such a family: for $p=2$, the
+integer $-1$ is the family of the residues $1,3,7,15,\dots$ modulo $2,4,8,16,\dots$.
+
+This entry contains:
+\begin{itemize}
+\item Definition~\ref{def:profinite-group}: profinite groups and pro-$p$ groups;
+\item Theorem~\ref{thm:profinite-characterisation}: the characterisation by compactness and
+  total disconnectedness;
+\item Propositions~\ref{prop:profinite-subgroups} and~\ref{prop:profinite-closed-intersection} and
+  Corollary~\ref{cor:profinite-closed-normal-intersection}: open and closed subgroups, and
+  quotients;
+\item Example~\ref{ex:p-adic-integers}: the $p$-adic integers and the group
+  $\widehat{\mathbb{Z}}$;
+\item Proposition~\ref{prop:profinite-completion}: completions of residually finite groups;
+\item Theorem~\ref{thm:galois-profinite}: Galois groups and the Galois correspondence;
+\item Remark~\ref{rem:profinite-polish}: the profinite groups that are Polish;
+\item Section~\ref{sec:free-profinite-groups}, on free profinite groups, Sylow subgroups and
+  projectivity: also the completions of free groups, the Schreier
+  formula and Frattini covers;
+\item Section~\ref{sec:relative-pro-p-completions}, on relative pro-$p$ completions:
+  completions that keep a finite quotient of the group;
+\item Section~\ref{sec:fibre-products-finite-perfect}, on fibre products over a finite
+  perfect group: subgroups of free profinite groups obtained
+  from a finite perfect group;
+\item Section~\ref{sec:nonindicable-subgroup}, on a finitely presented nonindicable
+  subgroup of $\widehat{F}_2$: the example given by the alternating group $A_5$.
+\end{itemize}
+
+Profinite groups include the completions of residually finite groups in
+their profinite topology and the Galois groups of infinite Galois
 extensions, whose closed subgroups correspond to the intermediate fields. Every
 closed subgroup of a profinite group is an intersection of open subgroups, a
 statement formalised in Mathlib, in the file
