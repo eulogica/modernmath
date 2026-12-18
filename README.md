@@ -42,7 +42,7 @@ can be compared before one is chosen:
 Every result is flagged as certified by a proof assistant, published in the
 literature or only in preprints (<https://modernmath.com/latex/status.html>).
 Statements that have been formalised are linked to the declarations of Mathlib
-(the Lean library) that formalise them, which the site reproduces with credit and
+(the Lean library) that formalise them, which the site links to, at a pinned commit, and
 marks in the proof trees; see [formal/README.md](formal/README.md) and
 <https://modernmath.com/latex/formalisation.html>.
 

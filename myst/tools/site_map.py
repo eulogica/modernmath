@@ -180,39 +180,47 @@ class Context:
         return shown
 
     def lean_row(self, label):
-        """The formalisations of a statement (formal/), as on the LaTeX site."""
+        """The formalisations of a statement (formal/), as on the LaTeX site. A declaration
+        of Mathlib or Tau Ceti is pointed to, by its documentation and its source at the
+        pinned commit, not reproduced."""
         parts = []
         for l in FORMAL.links[label]:
             src = FORMAL.sources[l["source"]]
             native = l["source"] == "modernmath"
-            decls = ", ".join(
-                f"[`{d}`]({FORMAL.decl_url(l['source'], d)})"
-                + (f" ({formal.flags_markdown(FORMAL.flags(l['source'], d)[1:])})" if native else "")
-                for d in l["decls"])
+            decls = []
+            for d in l["decls"]:
+                text = f"[`{d}`]({FORMAL.decl_url(l['source'], d)})"
+                info = FORMAL.info(l["source"], d)
+                if native:
+                    text += f" ({formal.flags_markdown(FORMAL.flags(l['source'], d)[1:])})"
+                elif info.get("file") and src.get("docs"):
+                    text += f" ([source]({formal.source_url(src, info)}))"
+                decls.append(text)
             parts.append(f"*{formal.MATCHES[l['match']]}* in {src['name']} "
-                         f"({'native' if native else 'imported'}): {decls}")
+                         f"({'native' if native else 'imported'}): {', '.join(decls)}")
         row = "**Lean** " + "; ".join(parts)
         if label in self.tags:
             row += f" · [details]({SITE}/latex/tag/{self.tags[label]}.html#formalisation)"
         return row
 
     def lean_code(self, label):
-        """The Lean code of the declarations linked to a statement, folded, each with its
-        full statement as Lean prints it and its credit, as on the LaTeX site."""
-        parts, names = [], []
+        """The Lean code of ModernMath's own declarations linked to a statement, folded,
+        each with its full statement as Lean prints it and its credit, as on the LaTeX
+        site. The code of Mathlib and Tau Ceti is not reproduced: lean_row() points to it."""
+        parts = []
         for l in FORMAL.links.get(label, []):
             src = FORMAL.sources[l["source"]]
+            if src.get("kind") != "native":
+                continue
             for d in l["decls"]:
                 info = FORMAL.info(l["source"], d)
                 code = formal.code_of(info)
                 if not info.get("file") or not code:
                     continue
-                names.append(src["name"])
                 texts = [code] + ([info["signature"]] if info.get("signature") else [])
                 fence = "`" * max([3] + [len(r) + 1 for x in texts for r in re.findall(r"`+", x)])
                 flags = formal.flags_markdown(FORMAL.flags(l["source"], d))
-                origin = "native" if l["source"] == "modernmath" else "imported"
-                flags = flags.replace(src["name"], f"{src['name']}, {origin}", 1)
+                flags = flags.replace(src["name"], f"{src['name']}, native", 1)
                 parts += ["", f"**`{d}`** ({formal.MATCHES[l['match']]}; {flags})", "", f"{fence}lean"] \
                     + code.split("\n") + [fence]
                 if info.get("signature"):
@@ -221,25 +229,19 @@ class Context:
                 owner = "; ".join(x for x in (
                     f"Copyright (c) {info['copyright']}" if info.get("copyright") else "",
                     f"authors: {info['authors']}" if info.get("authors") else "") if x)
-                commit = src.get("commit", "")
-                if src.get("kind") == "native":
-                    parts += ["", f"ModernMath's own code, [formal/lean/{info['file']}, lines "
-                              f"{info.get('start', info['line'])}–{info.get('end', info['line'])}]"
-                              f"({formal.source_url(src, info)})" + (f" ({owner})" if owner else "")
-                              + f", under the [{src['licence']}]({src['licence_url']})."]
-                    continue
-                parts += ["", f"Reproduced from {src['name']}, "
-                          f"[{info['file']}, lines {info.get('start', info['line'])}–{info.get('end', info['line'])}]"
-                          f"({formal.source_url(src, info)}), at commit "
-                          f"[{commit[:7]}]({src['repository']}/tree/{commit})"
-                          + (f" ({owner})" if owner else "")
+                parts += ["", f"ModernMath's own code, [formal/lean/{info['file']}, lines "
+                          f"{info.get('start', info['line'])}–{info.get('end', info['line'])}]"
+                          f"({formal.source_url(src, info)})" + (f" ({owner})" if owner else "")
                           + f", under the [{src['licence']}]({src['licence_url']})."]
         if not parts:
             return []
-        where = " and ".join(dict.fromkeys(names))
-        return [f":::{{dropdown}} Lean code in {where}"] + parts + [":::"]
+        return [":::{dropdown} Lean code in ModernMath"] + parts + [":::"]
 
     def block(self, label):
+        """The box after a statement. Its flag shows; the rest, which readers open when
+        they want it and programs read in the page as it is, is folded: what the statement
+        and its proof use, what uses it, its formalisations and ModernMath's own Lean
+        code, its certificate, and the links to its other views."""
         d = self.deps.get(label, {"statement": [], "proof": []})
         rows = []
         if self.listing(d["statement"], label):
@@ -262,7 +264,8 @@ class Context:
         if label in self.tags:
             tag = self.tags[label]
             last.append(f"[Tag {tag}]({SITE}/latex/tag/{tag}.html)")
-        if label in FORMAL.links:
+        lean = label in FORMAL.links
+        if lean:
             rows.append(self.lean_row(label))
         cert = formal.certificates().get(label)
         if cert and not cert["stale"]:
@@ -273,19 +276,21 @@ class Context:
                 row += f" · [details]({SITE}/latex/tag/{self.tags[label]}.html#certificate)"
             rows.append(row)
         rows.append(" · ".join(last))
-        # The flag of a result (latex/tools/status.py): the first row, shown as a chip, and
+        code = self.lean_code(label)
+        # The folded part; a block inside it (the Lean code) needs one colon fewer.
+        colons = "::::" if code else ":::"
+        fold = [f"{colons}{{dropdown}} {site_map.links_summary(lean or bool(cert))}", ""] \
+            + "\n\n".join(rows).split("\n") + ([""] + code if code else []) + [colons]
+        # The flag of a result (latex/tools/status.py): shown as a chip above the fold, and
         # the colour of the box's edge.
         flag = self.flag.get(label)
         cls = "dep-links"
+        head = []
         if flag:
-            rows.insert(0, f"[{result_status.LONG[flag]}]({SITE}/latex/status.html)")
+            head = [f"[{result_status.LONG[flag]}]({SITE}/latex/status.html)", ""]
             cls += f" flag-{flag}"
-        code = self.lean_code(label)
-        if code:
-            # The folded Lean code inside the block: its fence needs one colon more.
-            return ["::::{div}", f":class: {cls}", ""] + "\n\n".join(rows).split("\n") + [""] \
-                + code + ["::::"]
-        return [":::{div}", f":class: {cls}", ""] + "\n\n".join(rows).split("\n") + [":::"]
+        outer = colons + ":"
+        return [f"{outer}{{div}}", f":class: {cls}", ""] + head + fold + [outer]
 
 
 NAMED_PROOF = re.compile(r"^\s*\*Proof of \{prf:ref\}`[^`]+`\.?\*\.?\s*")
