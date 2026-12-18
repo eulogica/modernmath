@@ -37,6 +37,12 @@ def light(letter, display=False):
             f'"application/x-tex">\\mathbb{{{letter}}}</annotation></semantics></math>')
 
 
+def short(letter, display=False):
+    """A formula in the content of a light page."""
+    attribute = ' display="block"' if display else ""
+    return f'<math{attribute} data-tex="\\mathbb{{{letter}}}"><mi>{letter}</mi></math>'
+
+
 BODY = (f'<p>Let <span>{katex("G")}</span> be a group.</p>'
         f'<div><span class="katex-display">{katex("H", True)}</span></div><span>End</span>')
 DATA = ["article", {"html": f"<span>{katex('G')}</span>", "value": "\\mathbb{G}"},
@@ -61,8 +67,23 @@ def string_of(html):
 class LightPages(unittest.TestCase):
     def test_formulas_become_mathml_once(self):
         body = light_pages.lighten(page()).split("</head>")[1].split("<script>")[0]
-        self.assertEqual(body, f'<body><p>Let <span>{light("G")}</span> be a group.</p><div><span '
-                               f'class="katex-display">{light("H", True)}</span></div><span>End</span>')
+        self.assertEqual(body, f'<body><p>Let <span>{short("G")}</span> be a group.</p><div><span '
+                               f'class="katex-display">{short("H", True)}</span></div><span>End</span>')
+
+    def test_tex_is_safe_in_an_attribute(self):
+        made = light_pages.trimmed('<math><semantics><mrow><mo>&lt;</mo><mo separator="true">,</mo></mrow><annotation '
+                                   'encoding="application/x-tex">a&lt;"b"&amp;</annotation></semantics></math>,')
+        self.assertEqual(made, '<math data-tex="a&lt;&quot;b&quot;&amp;"><mo>&lt;</mo><mo>,</mo></math>,')
+
+    def test_only_hidden_icons_lose_their_drawing(self):
+        icon = '<svg viewBox="0 0 24 24" class="link-icon"><path d="M13"></path></svg>'
+        bare = '<svg class="link-icon"><path></path></svg>'
+        link = '<a href="{}" class="link"><span>T</span>{}</a>'
+        own, other = "https://modernmath.com/atlas/", "https://doi.org/10.1/x"
+        self.assertEqual(light_pages.trimmed(link.format(own, icon) + link.format(other, icon)),
+                         link.format(own, bare) + link.format(other, icon))
+        css = (ROOT / "myst" / "encyclopaedia.css").read_text(encoding="utf-8")
+        self.assertIn('a.link[href^="https://modernmath.com/"] > .link-icon { display: none !important; }', css)
 
     def test_data_of_the_theme_stay_the_same(self):
         html = light_pages.lighten(page())
