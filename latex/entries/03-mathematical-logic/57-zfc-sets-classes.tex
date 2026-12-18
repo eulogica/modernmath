@@ -35,19 +35,6 @@ $\mathcal{P}(x)$, and $\bigcup x$ is the union of the elements of $x$. Ordinals 
 $\alpha,\beta,\lambda$; as in Definition~\ref{def:ordinal}, an ordinal is a transitive set that
 is well-ordered by $\in$. The supremum of an empty set of ordinals is $0$.
 
-The statements of this entry are formalised in Mathlib, in the files
-\texttt{Mathlib/SetTheory/ZFC/PSet.lean}, \texttt{Basic.lean} and \texttt{Class.lean} and
-\texttt{Mathlib/SetTheory/Lists.lean} (by Mario Carneiro), \texttt{Rank.lean} and
-\texttt{Cardinal.lean} (by Dexin Zhang), \texttt{Ordinal.lean} and \texttt{VonNeumann.lean} (by
-Violeta Hernández Palacios). Proposition~\ref{prop:pre-set-equivalence},
-Theorem~\ref{thm:zfc-axioms-model} and Theorem~\ref{thm:classes-over-v-kappa} are proved there
-for a universe of types in the place of an inaccessible cardinal
-(Remark~\ref{rem:zfset-mathlib}). Not in Mathlib are the least transitive set in
-Lemma~\ref{lem:least-transitive-set}, the uniqueness in
-Proposition~\ref{prop:ordinals-order-types}(1), part (2) of
-Proposition~\ref{prop:inaccessible-hierarchy}, the isomorphisms with $V_\kappa$ and with
-$V_\omega$, and the satisfaction of the axioms as first-order sentences.
-
 \begin{lemma}\label{lem:least-transitive-set}
 \uses{def:ordinal, def:well-founded-relation}
 \begin{enumerate}
@@ -910,3 +897,18 @@ first in a paper by Mirimanov of 1917, the axiom of regularity was introduced by
 Neumann in 1925, and the collapse by the recursion $\pi(x)=\{\pi(z):z\mathrel{E}x\}$,
 which is used in Theorem~\ref{thm:pre-set-collapse}, was defined by Mostowski in 1949.
 \end{remark}
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib, in the files
+\texttt{Mathlib/SetTheory/ZFC/PSet.lean}, \texttt{Basic.lean} and \texttt{Class.lean} and
+\texttt{Mathlib/SetTheory/Lists.lean} (by Mario Carneiro), \texttt{Rank.lean} and
+\texttt{Cardinal.lean} (by Dexin Zhang), \texttt{Ordinal.lean} and \texttt{VonNeumann.lean} (by
+Violeta Hernández Palacios). Proposition~\ref{prop:pre-set-equivalence},
+Theorem~\ref{thm:zfc-axioms-model} and Theorem~\ref{thm:classes-over-v-kappa} are proved there
+for a universe of types in the place of an inaccessible cardinal
+(Remark~\ref{rem:zfset-mathlib}). Not in Mathlib are the least transitive set in
+Lemma~\ref{lem:least-transitive-set}, the uniqueness in
+Proposition~\ref{prop:ordinals-order-types}(1), part (2) of
+Proposition~\ref{prop:inaccessible-hierarchy}, the isomorphisms with $V_\kappa$ and with
+$V_\omega$, and the satisfaction of the axioms as first-order sentences.

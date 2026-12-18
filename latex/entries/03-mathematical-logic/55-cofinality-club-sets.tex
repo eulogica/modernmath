@@ -40,18 +40,6 @@ except in Proposition~\ref{prop:cofinality-ordinals}(5). The rules for infinite 
 of Theorem~\ref{thm:cardinal-absorption} are used throughout; in particular, if $\mu$ is
 infinite and $\kappa,\lambda<\mu$, then $\kappa\cdot\lambda<\mu$.
 
-The statements of this entry are formalised in Mathlib, in files of the directory
-\texttt{Mathlib/SetTheory/Cardinal}. These are \texttt{Cofinality/Basic.lean} and
-\texttt{Cofinality/Ordinal.lean} (by Mario Carneiro, Floris van Doorn and Violeta
-Hernández Palacios), \texttt{Cofinality/Enum.lean}, \texttt{Cofinality/Club.lean} and
-\texttt{EventuallyConst.lean} (by Violeta Hernández Palacios), \texttt{Regular.lean} (by
-Mario Carneiro, Floris van Doorn, Violeta Hernández Palacios and Nir Paz) and
-\texttt{Pigeonhole.lean} (by Mario Carneiro and Floris van Doorn), and, for a statement
-on unions, \texttt{HasCardinalLT.lean} (by Joël Riou). The theorems on closed unbounded
-sets are stated there for a well-ordered set in place of an ordinal.
-Proposition~\ref{prop:small-unions} and Example~\ref{ex:stationary-cofinality} are not in
-Mathlib.
-
 \begin{definition}[Cofinal subset, cofinality]\label{def:cofinality}
 \uses{def:cardinality, def:ordinal}
 Let $P$ be a preordered set. A subset $A\subseteq P$ is \emph{cofinal} in $P$ if for
@@ -746,3 +734,17 @@ Proposition~\ref{prop:club-basics}(2) and Proposition~\ref{prop:stationary-basic
 According to the historical notes of \cite[Chapter~8]{Jech2003}, the definition of
 stationary sets is due to Bloch, the theorem was proved by Fodor, and a precursor of it is
 due to Alexandroff and Urysohn.
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib, in files of the directory
+\texttt{Mathlib/SetTheory/Cardinal}. These are \texttt{Cofinality/Basic.lean} and
+\texttt{Cofinality/Ordinal.lean} (by Mario Carneiro, Floris van Doorn and Violeta
+Hernández Palacios), \texttt{Cofinality/Enum.lean}, \texttt{Cofinality/Club.lean} and
+\texttt{EventuallyConst.lean} (by Violeta Hernández Palacios), \texttt{Regular.lean} (by
+Mario Carneiro, Floris van Doorn, Violeta Hernández Palacios and Nir Paz) and
+\texttt{Pigeonhole.lean} (by Mario Carneiro and Floris van Doorn), and, for a statement
+on unions, \texttt{HasCardinalLT.lean} (by Joël Riou). The theorems on closed unbounded
+sets are stated there for a well-ordered set in place of an ordinal.
+Proposition~\ref{prop:small-unions} and Example~\ref{ex:stationary-cofinality} are not in
+Mathlib.

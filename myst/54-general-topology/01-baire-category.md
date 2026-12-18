@@ -32,16 +32,6 @@ subsets of $X$ are exactly the sets $f^{-1}(V)$ with $V\subseteq Y$ open; an
 *open embedding* is an injective inducing map with open image, that is, a
 homeomorphism onto an open subspace of $Y$.
 
-The statements of this entry are formalised in Mathlib, in the files
-`Mathlib/Topology/GDelta/Basic.lean` (by Sébastien Gouëzel and Yury
-Kudryashov), `Mathlib/Topology/GDelta/MetrizableSpace.lean` (Gouëzel,
-Kudryashov and Aaron Liu), `Mathlib/Topology/Separation/GDelta.lean`
-(Johannes Hölzl and Mario Carneiro), `Mathlib/Topology/Baire/Lemmas.lean`
-(Gouëzel), `Mathlib/Topology/Baire/LocallyCompactRegular.lean` (Damien
-Thomine) and `Mathlib/Topology/Baire/BaireMeasurable.lean` (Felix
-Weilacher), with the class of Baire spaces in
-`Mathlib/Topology/Defs/Basic.lean` (Hölzl, Carneiro and Jeremy Avigad).
-
 :::{prf:definition} $G_\delta$ set
 :label: def-gdelta
 
@@ -475,3 +465,15 @@ first part, and $G$ is a dense $G_\delta$ subset of $\overline{G}$ (the intersec
 with $\overline{G}$ of open subsets of $X$). So $G$ is a Baire space by
 {prf:ref}`prop-baire-subspaces` (2).
 :::
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib, in the files
+`Mathlib/Topology/GDelta/Basic.lean` (by Sébastien Gouëzel and Yury
+Kudryashov), `Mathlib/Topology/GDelta/MetrizableSpace.lean` (Gouëzel,
+Kudryashov and Aaron Liu), `Mathlib/Topology/Separation/GDelta.lean`
+(Johannes Hölzl and Mario Carneiro), `Mathlib/Topology/Baire/Lemmas.lean`
+(Gouëzel), `Mathlib/Topology/Baire/LocallyCompactRegular.lean` (Damien
+Thomine) and `Mathlib/Topology/Baire/BaireMeasurable.lean` (Felix
+Weilacher), with the class of Baire spaces in
+`Mathlib/Topology/Defs/Basic.lean` (Hölzl, Carneiro and Jeremy Avigad).

@@ -47,15 +47,6 @@ finite or countably infinite. A class $\mathcal{K}$ of structures *has countably
 many isomorphism types* if there is a countable subset of $\mathcal{K}$ such that
 every member of $\mathcal{K}$ is isomorphic to a structure in it.
 
-The statements of this entry are formalised in Mathlib, in the files
-`Mathlib/ModelTheory/DirectLimit.lean` and
-`Mathlib/ModelTheory/Fraisse.lean`, by Aaron Anderson and Gabin Kolly,
-`Mathlib/ModelTheory/PartialEquiv.lean`, by Aaron Anderson, Gabin Kolly and
-David Wärn, and, for linear orders, `Mathlib/ModelTheory/Order.lean`, by Aaron
-Anderson. The exceptions are the existence of the limit in
-{prf:ref}`thm-fraisse-theorem` and {prf:ref}`ex-joint-embedding-independent`,
-which are not in Mathlib.
-
 :::{prf:definition} Direct limit of a system of embeddings
 :label: def-direct-limit-structures
 
@@ -731,3 +722,14 @@ pp. 381–383 of {cite}`Fraisse1954`). Fraïssé calls these structures *homogen
 do many other authors. The word *ultrahomogeneous* comes from Woodrow, who used
 it with a slightly different definition (p. 357 of {cite}`Hodges1993`).
 :::
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib, in the files
+`Mathlib/ModelTheory/DirectLimit.lean` and
+`Mathlib/ModelTheory/Fraisse.lean`, by Aaron Anderson and Gabin Kolly,
+`Mathlib/ModelTheory/PartialEquiv.lean`, by Aaron Anderson, Gabin Kolly and
+David Wärn, and, for linear orders, `Mathlib/ModelTheory/Order.lean`, by Aaron
+Anderson. The exceptions are the existence of the limit in
+{prf:ref}`thm-fraisse-theorem` and {prf:ref}`ex-joint-embedding-independent`,
+which are not in Mathlib.

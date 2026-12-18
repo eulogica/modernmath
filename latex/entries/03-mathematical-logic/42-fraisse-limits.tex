@@ -46,15 +46,6 @@ finite or countably infinite. A class $\mathcal{K}$ of structures \emph{has coun
 many isomorphism types} if there is a countable subset of $\mathcal{K}$ such that
 every member of $\mathcal{K}$ is isomorphic to a structure in it.
 
-The statements of this entry are formalised in Mathlib, in the files
-\texttt{Mathlib/ModelTheory/DirectLimit.lean} and
-\texttt{Mathlib/ModelTheory/Fraisse.lean}, by Aaron Anderson and Gabin Kolly,
-\texttt{Mathlib/ModelTheory/PartialEquiv.lean}, by Aaron Anderson, Gabin Kolly and
-David Wärn, and, for linear orders, \texttt{Mathlib/ModelTheory/Order.lean}, by Aaron
-Anderson. The exceptions are the existence of the limit in
-Theorem~\ref{thm:fraisse-theorem} and Example~\ref{ex:joint-embedding-independent},
-which are not in Mathlib.
-
 \begin{definition}[Direct limit of a system of embeddings]\label{def:direct-limit-structures}
 \uses{def:first-order-structure, def:structure-homomorphism}
 Let $I$ be a nonempty set with a preorder $\le$ that is \emph{directed}: for all
@@ -761,3 +752,14 @@ pp.~381--383]{Fraisse1954}. Fraïssé calls these structures \emph{homogeneous},
 do many other authors. The word \emph{ultrahomogeneous} comes from Woodrow, who used
 it with a slightly different definition \cite[p.~357]{Hodges1993}.
 \end{remark}
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib, in the files
+\texttt{Mathlib/ModelTheory/DirectLimit.lean} and
+\texttt{Mathlib/ModelTheory/Fraisse.lean}, by Aaron Anderson and Gabin Kolly,
+\texttt{Mathlib/ModelTheory/PartialEquiv.lean}, by Aaron Anderson, Gabin Kolly and
+David Wärn, and, for linear orders, \texttt{Mathlib/ModelTheory/Order.lean}, by Aaron
+Anderson. The exceptions are the existence of the limit in
+Theorem~\ref{thm:fraisse-theorem} and Example~\ref{ex:joint-embedding-independent},
+which are not in Mathlib.

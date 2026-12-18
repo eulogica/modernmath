@@ -36,13 +36,6 @@ $\langle f(x),h(x)\rangle\downarrow$ requires $f(x)\downarrow$ and $h(x)\downarr
 \emph{characteristic function} $\chi_A\colon\mathbb{N}\to\mathbb{N}$ of a set
 $A\subseteq\mathbb{N}$ has the value $1$ on $A$ and $0$ off $A$.
 
-The definitions and the statements on reducibility of this entry are formalised in
-Mathlib, in the files \texttt{Mathlib/Computability/RecursiveIn.lean} and
-\texttt{Mathlib/Computability/TuringDegree.lean} (by Tanner Duve and Elan Roth).
-Propositions~\ref{prop:relative-cases}, \ref{prop:oracles-finite-countable}
-and~\ref{prop:turing-sets-functions}, Theorem~\ref{thm:turing-join} and
-Corollary~\ref{cor:turing-degrees-size} are not in Mathlib.
-
 \begin{definition}[Functions recursive in oracles]\label{def:recursive-in}
 \uses{def:pairing-function}
 Let $\mathcal{O}$ be a set of partial functions $\subseteq\mathbb{N}\to\mathbb{N}$, called
@@ -445,3 +438,12 @@ Corollary~\ref{cor:turing-degrees-size} uses a counting argument. The jump is no
 in Mathlib. In the order of the degrees of total functions, two degrees need not have a greatest
 lower bound \cite[p.~449]{Odifreddi1989}.
 \end{remark}
+
+% formalisation-note
+
+The definitions and the statements on reducibility of this entry are formalised in
+Mathlib, in the files \texttt{Mathlib/Computability/RecursiveIn.lean} and
+\texttt{Mathlib/Computability/TuringDegree.lean} (by Tanner Duve and Elan Roth).
+Propositions~\ref{prop:relative-cases}, \ref{prop:oracles-finite-countable}
+and~\ref{prop:turing-sets-functions}, Theorem~\ref{thm:turing-join} and
+Corollary~\ref{cor:turing-degrees-size} are not in Mathlib.

@@ -35,13 +35,6 @@ denotes $a$ (Definition~\ref{def:language-expansion}). For disjoint sets $I$ and
 element of $M^{I\cup J}$ is written $(b,c)$ with $b\in M^I$ and $c\in M^J$, and $I\sqcup J$
 is the disjoint union of any two sets.
 
-The statements of this entry are formalised in Mathlib, in the files
-\texttt{Mathlib/ModelTheory/Definability.lean} (by Aaron Anderson) and
-\texttt{Mathlib/ModelTheory/Algebra/Ring/Definability.lean} (by Chris Hughes). Not in
-Mathlib are Propositions~\ref{prop:definable-automorphisms},
-\ref{prop:number-of-definable-sets} and~\ref{prop:definable-map-graph},
-Corollary~\ref{cor:definable-images}, and the examples.
-
 \begin{definition}[Definable set]\label{def:definable-set}
 \uses{def:satisfaction, def:language-expansion}
 Let $M$ be an $L$-structure, $A\subseteq M$ and $I$ a set. A subset $D$ of $M^I$ is
@@ -487,3 +480,12 @@ intersection of these sets over the finitely many $p\in S$ is $A$-definable by
 Proposition~\ref{prop:definable-sets-boolean-algebra}(2). Compare
 \cite[p.~19]{Marker2002}.
 \end{proof}
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib, in the files
+\texttt{Mathlib/ModelTheory/Definability.lean} (by Aaron Anderson) and
+\texttt{Mathlib/ModelTheory/Algebra/Ring/Definability.lean} (by Chris Hughes). Not in
+Mathlib are Propositions~\ref{prop:definable-automorphisms},
+\ref{prop:number-of-definable-sets} and~\ref{prop:definable-map-graph},
+Corollary~\ref{cor:definable-images}, and the examples.

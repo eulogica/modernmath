@@ -233,6 +233,12 @@ statement, is written in both sources. The best ones have a brief definition, on
 concrete example, the list "This entry contains" with a reference to each statement and
 what it says (in a long entry, a reference to each subsection instead of its
 statements), and the context of the entry. Keep that list in step with the statements.
+Where an entry is formalised, the note that says where (the files of Mathlib or another
+library, their authors, what is not formalised) is not in the opening: it ends the entry,
+in both sources, after a line `% formalisation-note`. On the MyST site
+`myst/tools/source_links.py` puts it, folded, in the dropdown at the foot of the page,
+with the source links, the date and the licence; in the LaTeX version it is the last
+paragraph of the entry.
 See `msc/README.md`, which also
 gives the licence of MSC2020 (CC BY-NC-SA 4.0).
 

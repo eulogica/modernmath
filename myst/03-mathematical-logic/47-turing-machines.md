@@ -35,19 +35,6 @@ $f(x)\uparrow$ mean that it is defined or not defined at $x$, and
 $f(x)\simeq g(y)$ means that both sides are undefined or both are defined and equal. The
 elements of a disjoint union are named as in the sets of which it is formed.
 
-The statements of this entry are formalised in Mathlib, in two files of the directory
-`Mathlib/Computability`, `StateTransition` (by Mario Carneiro, Pim Spelier
-and Daan van Gent) and `Encoding` (by Pim Spelier and Daan van Gent), and in the
-files of its subdirectory `TuringMachine`: `Tape`, `Config`,
-`ToPartrec`, `PostTuringMachine` and `StackTuringMachine` are by Mario
-Carneiro, and `Computable` is by Pim Spelier and Daan van Gent. The three kinds of
-machines are called there TM0, TM1 and TM2. Not in Mathlib are
-{prf:ref}`prop-two-letter-alphabet`(3), the simulation of a tape by stacks, which
-proves that (2) implies (3) in {prf:ref}`thm-turing-model-equivalence`, the fact that
-every Turing computable function is partial recursive
-({prf:ref}`thm-turing-computes-partial-recursive`), and items (2) and (3) of
-{prf:ref}`prop-polynomial-time-functions`.
-
 :::{prf:definition} Transition system
 :label: def-transition-system
 
@@ -985,3 +972,18 @@ for every command $L$, $R$ or $\mathrm{write}_f$ that is executed and one step f
 command, $\mathrm{goto}_l$ or $\mathrm{halt}$. The number of these steps is bounded by a
 constant.
 :::
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib, in two files of the directory
+`Mathlib/Computability`, `StateTransition` (by Mario Carneiro, Pim Spelier
+and Daan van Gent) and `Encoding` (by Pim Spelier and Daan van Gent), and in the
+files of its subdirectory `TuringMachine`: `Tape`, `Config`,
+`ToPartrec`, `PostTuringMachine` and `StackTuringMachine` are by Mario
+Carneiro, and `Computable` is by Pim Spelier and Daan van Gent. The three kinds of
+machines are called there TM0, TM1 and TM2. Not in Mathlib are
+{prf:ref}`prop-two-letter-alphabet`(3), the simulation of a tape by stacks, which
+proves that (2) implies (3) in {prf:ref}`thm-turing-model-equivalence`, the fact that
+every Turing computable function is partial recursive
+({prf:ref}`thm-turing-computes-partial-recursive`), and items (2) and (3) of
+{prf:ref}`prop-polynomial-time-functions`.

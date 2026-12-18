@@ -36,19 +36,6 @@ $\mathcal{P}(x)$, and $\bigcup x$ is the union of the elements of $x$. Ordinals 
 $\alpha,\beta,\lambda$; as in {prf:ref}`def-ordinal`, an ordinal is a transitive set that
 is well-ordered by $\in$. The supremum of an empty set of ordinals is $0$.
 
-The statements of this entry are formalised in Mathlib, in the files
-`Mathlib/SetTheory/ZFC/PSet.lean`, `Basic.lean` and `Class.lean` and
-`Mathlib/SetTheory/Lists.lean` (by Mario Carneiro), `Rank.lean` and
-`Cardinal.lean` (by Dexin Zhang), `Ordinal.lean` and `VonNeumann.lean` (by
-Violeta Hernández Palacios). {prf:ref}`prop-pre-set-equivalence`,
-{prf:ref}`thm-zfc-axioms-model` and {prf:ref}`thm-classes-over-v-kappa` are proved there
-for a universe of types in the place of an inaccessible cardinal
-({prf:ref}`rem-zfset-mathlib`). Not in Mathlib are the least transitive set in
-{prf:ref}`lem-least-transitive-set`, the uniqueness in
-{prf:ref}`prop-ordinals-order-types`(1), part (2) of
-{prf:ref}`prop-inaccessible-hierarchy`, the isomorphisms with $V_\kappa$ and with
-$V_\omega$, and the satisfaction of the axioms as first-order sentences.
-
 :::{prf:lemma}
 :label: lem-least-transitive-set
 
@@ -896,3 +883,18 @@ first in a paper by Mirimanov of 1917, the axiom of regularity was introduced by
 Neumann in 1925, and the collapse by the recursion $\pi(x)=\{\pi(z):z\mathrel{E}x\}$,
 which is used in {prf:ref}`thm-pre-set-collapse`, was defined by Mostowski in 1949.
 :::
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib, in the files
+`Mathlib/SetTheory/ZFC/PSet.lean`, `Basic.lean` and `Class.lean` and
+`Mathlib/SetTheory/Lists.lean` (by Mario Carneiro), `Rank.lean` and
+`Cardinal.lean` (by Dexin Zhang), `Ordinal.lean` and `VonNeumann.lean` (by
+Violeta Hernández Palacios). {prf:ref}`prop-pre-set-equivalence`,
+{prf:ref}`thm-zfc-axioms-model` and {prf:ref}`thm-classes-over-v-kappa` are proved there
+for a universe of types in the place of an inaccessible cardinal
+({prf:ref}`rem-zfset-mathlib`). Not in Mathlib are the least transitive set in
+{prf:ref}`lem-least-transitive-set`, the uniqueness in
+{prf:ref}`prop-ordinals-order-types`(1), part (2) of
+{prf:ref}`prop-inaccessible-hierarchy`, the isomorphisms with $V_\kappa$ and with
+$V_\omega$, and the satisfaction of the axioms as first-order sentences.

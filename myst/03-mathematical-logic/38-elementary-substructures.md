@@ -37,15 +37,6 @@ map $h\colon M\to N$ and a tuple $\bar a=(a_1,\dots,a_n)$ of elements of $M$,
 $h(\bar a)=(h(a_1),\dots,h(a_n))$. If $\bar a\in M^n$ and $b\in M$, then
 $(\bar a,b)\in M^{n+1}$ is the tuple $\bar a$ followed by $b$.
 
-The statements of this entry are formalised in Mathlib, in the files
-`Mathlib/ModelTheory/ElementaryMaps.lean`,
-`Mathlib/ModelTheory/ElementarySubstructures.lean`,
-`Mathlib/ModelTheory/Skolem.lean` and
-`Mathlib/ModelTheory/Satisfiability.lean` (by Aaron Anderson).
-{prf:ref}`prop-elementary-extensions`,
-{prf:ref}`ex-elementary-substructures`, {prf:ref}`thm-elementary-directed-unions`
-and the remarks are not in Mathlib.
-
 :::{prf:definition} Elementary embedding
 :label: def-elementary-map
 
@@ -572,3 +563,14 @@ contains the first statement of the downward theorem in the form of
 theorem in the form of {prf:ref}`thm-upward-lowenheim-skolem`
 (p. 318 of {cite}`Hodges1993`).
 :::
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib, in the files
+`Mathlib/ModelTheory/ElementaryMaps.lean`,
+`Mathlib/ModelTheory/ElementarySubstructures.lean`,
+`Mathlib/ModelTheory/Skolem.lean` and
+`Mathlib/ModelTheory/Satisfiability.lean` (by Aaron Anderson).
+{prf:ref}`prop-elementary-extensions`,
+{prf:ref}`ex-elementary-substructures`, {prf:ref}`thm-elementary-directed-unions`
+and the remarks are not in Mathlib.

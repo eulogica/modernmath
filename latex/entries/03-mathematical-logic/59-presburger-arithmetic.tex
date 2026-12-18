@@ -35,12 +35,6 @@ addition, and it is partially ordered by $x\leq y$ if $x_i\leq y_i$ for all $i$,
 $y=x+z$ for some $z\in\mathbb{N}^n$. For $x\in\mathbb{N}^n$ let $|x|=x_1+\dots+x_n$. The case
 $n=0$ is included; $\mathbb{N}^0$ has one element.
 
-The statements of this entry are formalised in Mathlib, in the files \texttt{Basic},
-\texttt{Definability}, \texttt{Semilinear/Defs} and \texttt{Semilinear/Basic} (all by Dexin
-Zhang) of the directory \texttt{Mathlib/ModelTheory/Arithmetic/Presburger}.
-Example~\ref{ex:presburger-definable-sets} and the facts quoted in
-Remark~\ref{rem:presburger-decidable} are not there.
-
 \begin{definition}[Linear and semilinear sets]\label{def:semilinear-set}
 Let $M$ be a commutative monoid. A subset $S$ of $M$ is \emph{linear} if there are $a\in M$
 and a finite set $t\subseteq M$ with
@@ -616,3 +610,11 @@ with the order and the congruences. Compare \cite[Theorem~12.5.5]{Avigad2023} an
 structure $(\mathbb{N},+,\cdot)$, whose theory is not decidable
 \cite[p.~295]{BoolosBurgessJeffrey2007}, has more definable sets.
 \end{remark}
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib, in the files \texttt{Basic},
+\texttt{Definability}, \texttt{Semilinear/Defs} and \texttt{Semilinear/Basic} (all by Dexin
+Zhang) of the directory \texttt{Mathlib/ModelTheory/Arithmetic/Presburger}.
+Example~\ref{ex:presburger-definable-sets} and the facts quoted in
+Remark~\ref{rem:presburger-decidable} are not there.

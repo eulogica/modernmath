@@ -8,6 +8,11 @@ editor, and gives its licence, the date when its text last changed (latex/tools/
 copy for programs (latex/tools/copies.py). The files in the repository never contain the footer, so authors do
 not need to maintain it. Running the script twice does nothing the second time.
 
+The footer is folded, in a dropdown that stays in the page for programs and that readers open
+when they want it. When an entry ends with a note on its formalisation, after the line
+`% formalisation-note` (where it was moved from the opening on 18 December 2026), the note goes
+into the same dropdown, first.
+
 Usage: python3 tools/source_links.py        (from the myst/ folder or anywhere)
 """
 import os
@@ -27,6 +32,7 @@ else:
 BRANCH = "main"
 # A MyST comment: mystmd prints an HTML comment as text.
 MARK = "% source-links"
+NOTE = "% formalisation-note"
 
 
 def links(path):
@@ -50,8 +56,11 @@ def main():
         sources = links(rel)
         if (ROOT / tex).exists():
             sources += f" and {links(tex)}"
-        footer = (f"\n\n{MARK}\n\n---\n\n"
-                  f"*Source of this page:* {sources}. To propose a change, see "
+        note = ""
+        if NOTE in text.split("\n"):
+            text, _, note = text.partition(f"\n{NOTE}\n")
+            note = note.strip("\n")
+        footer = (f"*Source of this page:* {sources}. To propose a change, see "
                   f"[how to contribute]({REPO}/blob/{BRANCH}/CONTRIBUTING.md).\n")
         # The front page shows every entry, so the date of its own text would mislead.
         if stem != layout.FRONT:
@@ -62,6 +71,10 @@ def main():
                        f"[the data of all statements](#sec-copies-for-programs).\n")
         footer += (f"\n*Licence of the text and the figures:* [{layout.LICENCE}]({layout.LICENCE_URL}). "
                    f"[How to reuse them](#sec-licence).\n")
+        title = "Formalisation, source and licence" if note else "Source and licence"
+        body = (f"{note}\n\n" if note else "") + footer
+        # A block in the note (a code fence) is fenced with backticks, so three colons close it.
+        footer = f"\n\n{MARK}\n\n---\n\n:::{{dropdown}} {title}\n\n{body.rstrip()}\n:::\n"
         page.write_text(text.rstrip("\n") + footer)
     print(f"Added source links to {added} of {len(pages)} pages")
 

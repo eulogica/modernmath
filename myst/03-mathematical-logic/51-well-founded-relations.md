@@ -43,22 +43,6 @@ a step of a computation is written $\to$, and $x\to y$ is read “$x$ reduces to
 $y$”. The supremum of a set of ordinals is as in
 {prf:ref}`def-supremum-ordinals`, and the supremum of the empty set is $0$.
 
-The statements of this entry are formalised in Mathlib, in the files
-`Mathlib/Order/WellFounded.lean` (by Jeremy Avigad and Mario Carneiro),
-`Mathlib/Order/RelClasses.lean` (by Jeremy Avigad, Mario Carneiro and Yury
-Kudryashov), `Mathlib/Order/GameAdd.lean` and
-`Mathlib/Logic/Hydra.lean` (by Junyan Xu),
-`Mathlib/SetTheory/Ordinal/Rank.lean` (by Yaël Dillies),
-`Mathlib/Logic/Relation.lean` (by Johannes Hölzl) and
-`Mathlib/Data/Multiset/DershowitzManna.lean` (by Haitian Wang and Malvin
-Gattinger). The notions of a well-founded relation and of an accessible point and
-the theorem that the transitive closure of a well-founded relation is well-founded
-belong to the core library of Lean. The minimality in
-{prf:ref}`cor-ordinal-valued-well-founded`, the general form of
-{prf:ref}`lem-newman-diamond`, the implication from (4) to (1) in
-{prf:ref}`prop-confluence-conversion` and part (1) of {prf:ref}`thm-hydra` for
-relations that are not irreflexive are not stated in Mathlib.
-
 :::{prf:definition} Well-founded relation
 :label: def-well-founded-relation
 
@@ -760,3 +744,21 @@ by {prf:ref}`thm-hydra`; its termination can be proved with an ordering of terms
 is built from the multiset ordering (p. 555 of {cite}`DershowitzPlaisted2001`), and it is not
 formalised in Mathlib.
 :::
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib, in the files
+`Mathlib/Order/WellFounded.lean` (by Jeremy Avigad and Mario Carneiro),
+`Mathlib/Order/RelClasses.lean` (by Jeremy Avigad, Mario Carneiro and Yury
+Kudryashov), `Mathlib/Order/GameAdd.lean` and
+`Mathlib/Logic/Hydra.lean` (by Junyan Xu),
+`Mathlib/SetTheory/Ordinal/Rank.lean` (by Yaël Dillies),
+`Mathlib/Logic/Relation.lean` (by Johannes Hölzl) and
+`Mathlib/Data/Multiset/DershowitzManna.lean` (by Haitian Wang and Malvin
+Gattinger). The notions of a well-founded relation and of an accessible point and
+the theorem that the transitive closure of a well-founded relation is well-founded
+belong to the core library of Lean. The minimality in
+{prf:ref}`cor-ordinal-valued-well-founded`, the general form of
+{prf:ref}`lem-newman-diamond`, the implication from (4) to (1) in
+{prf:ref}`prop-confluence-conversion` and part (1) of {prf:ref}`thm-hydra` for
+relations that are not irreflexive are not stated in Mathlib.

@@ -38,16 +38,6 @@ $(M,b)$, in which $c_i$ is interpreted by $b_i$, of the nonempty models $M$ of $
 families $b\in M^I$ with $M\models\varphi[b]$ for all $\varphi\in\Phi$
 (Proposition~\ref{prop:satisfaction-expansion}).
 
-The statements of this entry are formalised in Mathlib, in the files
-\texttt{Mathlib/ModelTheory/Types.lean} (by Aaron Anderson) and
-\texttt{Mathlib/ModelTheory/Topology/Types.lean} (by Jonas van der Schaaf and Anish
-Rajeev). There a complete type is a maximal theory in the language with the constants
-$c_i$. Not in Mathlib are Proposition~\ref{prop:types-as-maximal-theories},
-Corollaries~\ref{cor:all-types-realised}
-and~\ref{cor:types-realised-elementary-extension},
-Proposition~\ref{prop:clopen-sets-type-space}, and the results on isolated types and on
-the omission of types.
-
 \begin{definition}[Complete type]\label{def:complete-type}
 \uses{def:first-order-theory, def:satisfaction, def:language-expansion}
 Let $M$ be an $L$-structure and $\Phi$ a set of formulas in the variables
@@ -568,3 +558,15 @@ of $T$, choose $d\in D$ that does not occur in $\theta$, and change the interpre
 to $a$. The structure obtained is a model of $T$ in which $a$ satisfies $\theta$ and $x_1=d$,
 so that $T\models\theta\to\neg(x_1=d)$ is false.
 \end{remark}
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib, in the files
+\texttt{Mathlib/ModelTheory/Types.lean} (by Aaron Anderson) and
+\texttt{Mathlib/ModelTheory/Topology/Types.lean} (by Jonas van der Schaaf and Anish
+Rajeev). There a complete type is a maximal theory in the language with the constants
+$c_i$. Not in Mathlib are Proposition~\ref{prop:types-as-maximal-theories},
+Corollaries~\ref{cor:all-types-realised}
+and~\ref{cor:types-realised-elementary-extension},
+Proposition~\ref{prop:clopen-sets-type-space}, and the results on isolated types and on
+the omission of types.
