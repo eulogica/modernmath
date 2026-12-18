@@ -219,6 +219,70 @@ SPLIT = (
 )
 
 
+# React Router changes the URL with pushState/replaceState, neither of which emits
+# hashchange. Load this tiny shared script into each MyST document so that it
+# survives client-side navigation from an entry that has never been split.
+SPA_ROUTE_ASSET = "split-anchor-routes.js"
+SPA_ROUTE_TAG = f'<script id="mm-spa-split-routes" src="/{SPA_ROUTE_ASSET}" defer></script>'
+SPA_ROUTES = r"""
+(function () {
+    const routes = {routes};
+    let pending = false;
+    function follow() {
+        pending = false;
+        let fragment;
+        try { fragment = decodeURIComponent(location.hash.slice(1)); }
+        catch (_) { return; }
+        const path = location.pathname.replace(/\/?$/, "/");
+        if (!Object.prototype.hasOwnProperty.call(routes, path)) return;
+        const anchors = routes[path];
+        if (!Object.prototype.hasOwnProperty.call(anchors, fragment)) return;
+        location.replace(anchors[fragment] + location.search + location.hash);
+    }
+    function schedule() {
+        if (!pending) {
+            pending = true;
+            queueMicrotask(follow);
+        }
+    }
+    for (const method of ["pushState", "replaceState"]) {
+        const original = history[method];
+        history[method] = function (...args) {
+            const result = original.apply(this, args);
+            schedule();
+            return result;
+        };
+    }
+    addEventListener("popstate", schedule);
+    addEventListener("hashchange", schedule);
+})();
+"""
+
+
+def install_spa_routes(site, by_page):
+    """Expose validated MyST routes across client-side navigations, without body changes."""
+    routes = {old: entries for old, entries in by_page.items() if old.endswith("/")}
+    if not routes:
+        return
+    (site / SPA_ROUTE_ASSET).write_text(
+        SPA_ROUTES.replace("{routes}", js(routes), 1), encoding="utf-8")
+    for path in sorted(site.rglob("index.html")):
+        # Distinguish MyST pages from legacy aliases, tag pages and other tools.
+        with path.open(encoding="utf-8") as file:
+            prefix = file.read(65536)
+            head = prefix.find("</head>")
+            if 'content="mystmd"' not in (prefix if head < 0 else prefix[:head]):
+                continue
+            if head >= 0 and SPA_ROUTE_TAG in prefix[:head]:
+                continue
+            text = prefix + file.read()
+        head = text.find("</head>")
+        if head < 0:
+            raise ValueError(f"Missing </head> in MyST page {path}")
+        if SPA_ROUTE_TAG not in text[:head]:
+            path.write_text(text[:head] + SPA_ROUTE_TAG + text[head:], encoding="utf-8")
+
+
 def split_pages(site):
     """Inject explicit fragment routes; reject stale or ambiguous destinations at build time."""
     table = ROOT / "legacy" / "split-pages.tsv"
@@ -259,6 +323,7 @@ def split_pages(site):
             raise ValueError(f"Missing </head> in {old}")
         path.write_text(text[:head] + script + text[head:], encoding="utf-8")
         count += 1
+    install_spa_routes(site, by_page)
     return count
 
 

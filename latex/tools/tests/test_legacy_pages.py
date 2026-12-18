@@ -78,6 +78,55 @@ for (const [hash, query, present, event, expected] of [
 """
         subprocess.run(["node", "-e", driver, json.dumps(script)], check=True)
 
+    def test_myst_spa_history_routes(self):
+        # The script belongs on unrelated MyST pages as well as the old page:
+        # the router can navigate from them without creating a new document.
+        page = self.site / "unrelated/index.html"
+        page.parent.mkdir()
+        page.write_text(PAGE.replace("<head>", '<head><meta name="generator" content="mystmd">'))
+        self.run_it()
+        self.assertIn(legacy_pages.SPA_ROUTE_TAG, page.read_text())
+        self.run_it()
+        self.assertEqual(page.read_text().count(legacy_pages.SPA_ROUTE_TAG), 1)
+        script = (self.site / legacy_pages.SPA_ROUTE_ASSET).read_text()
+        driver = r"""
+const vm = require('node:vm');
+const assert = require('node:assert/strict');
+const script = JSON.parse(process.argv[1]);
+for (const [url, event, expected] of [
+    ['/area/old#m%6Fved?q', 'pushState', null],
+    ['/area/old?x=1#m%6Fved', 'pushState', '/area/new/?x=1#m%6Fved'],
+    ['/area/old/#equation', 'replaceState', '/area/new/#equation'],
+    ['/area/old/#moved', 'popstate', '/area/new/#moved'],
+    ['/area/old/#kept', 'pushState', null],
+    ['/area/old/#unknown', 'pushState', null],
+    ['/area/old/#%ZZ', 'pushState', null],
+    ['/area/new/#moved', 'pushState', null],
+    ['/other/#moved', 'pushState', null],
+]) {
+    const location = {pathname: '/unrelated/', search: '', hash: ''};
+    let actual = null;
+    location.replace = url => actual = url;
+    function update(url) {
+        const target = new URL(url, 'https://modernmath.com');
+        Object.assign(location, {pathname: target.pathname, search: target.search, hash: target.hash});
+    }
+    const original = function (state, title, url) {
+        update(url); return 42;
+    };
+    const history = {pushState:original, replaceState:original};
+    const listeners = {};
+    vm.runInNewContext(script, {history, location, queueMicrotask:f=>f(), addEventListener:(e,f)=>listeners[e]=f});
+    if (event === 'popstate') {
+        update(url); listeners[event]();
+    } else {
+        assert.equal(history[event]({}, '', url), 42);
+    }
+    assert.equal(actual, expected, url);
+}
+"""
+        subprocess.run(["node", "-e", driver, json.dumps(script)], check=True)
+
     def test_proofs_alias_preserves_query_and_chooses_fragment_base(self):
         path = self.site / "alias.html"
         legacy_pages.forward(path, "/area/new/#intro", "/area/old/", "sec-proofs-old")
