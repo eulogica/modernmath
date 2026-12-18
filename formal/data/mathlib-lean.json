@@ -1787,7 +1787,7 @@
     "FirstOrder.Language.funMap_quotient_mk'",
     "FirstOrder.Language.Ultraproduct.setoidPrestructure",
     "Filter.inter_mem_iff",
-    "FirstOrder.Language.Ultraproduct.structure",
+    "FirstOrder.Language.Ultraproduct.«structure»",
     "FirstOrder.Language.Theory.IsSatisfiable.mono",
     "FirstOrder.Language.Theory.models_sentence_iff",
     "FirstOrder.Language.Theory.models_formula_iff",
@@ -8912,7 +8912,7 @@
     "FirstOrder.Language.funMap_quotient_mk'",
     "FirstOrder.Language.Ultraproduct.setoidPrestructure",
     "Filter.inter_mem_iff",
-    "FirstOrder.Language.Ultraproduct.structure",
+    "FirstOrder.Language.Ultraproduct.«structure»",
     "FirstOrder.Language.Theory.IsSatisfiable.mono",
     "FirstOrder.Language.Theory.models_sentence_iff",
     "FirstOrder.Language.Theory.models_formula_iff",
@@ -45873,7 +45873,7 @@
     "FirstOrder.Language.funMap_quotient_mk'",
     "FirstOrder.Language.Ultraproduct.setoidPrestructure",
     "Filter.inter_mem_iff",
-    "FirstOrder.Language.Ultraproduct.structure",
+    "FirstOrder.Language.Ultraproduct.«structure»",
     "FirstOrder.Language.Theory.IsSatisfiable.mono",
     "FirstOrder.Language.Theory.models_sentence_iff",
     "FirstOrder.Language.Theory.models_formula_iff",
@@ -46328,7 +46328,7 @@
     "FirstOrder.Language.funMap_quotient_mk'",
     "FirstOrder.Language.Ultraproduct.setoidPrestructure",
     "Filter.inter_mem_iff",
-    "FirstOrder.Language.Ultraproduct.structure",
+    "FirstOrder.Language.Ultraproduct.«structure»",
     "FirstOrder.Language.Theory.IsSatisfiable.mono",
     "FirstOrder.Language.Theory.models_sentence_iff",
     "FirstOrder.Language.Theory.models_formula_iff",
@@ -47156,7 +47156,7 @@
     "FirstOrder.Language.funMap_quotient_mk'",
     "FirstOrder.Language.Ultraproduct.setoidPrestructure",
     "Filter.inter_mem_iff",
-    "FirstOrder.Language.Ultraproduct.structure",
+    "FirstOrder.Language.Ultraproduct.«structure»",
     "FirstOrder.Language.Theory.IsSatisfiable.mono",
     "FirstOrder.Language.Theory.models_sentence_iff",
     "FirstOrder.Language.Theory.models_formula_iff",
@@ -47749,7 +47749,7 @@
     "FirstOrder.Language.funMap_quotient_mk'",
     "FirstOrder.Language.Ultraproduct.setoidPrestructure",
     "Filter.inter_mem_iff",
-    "FirstOrder.Language.Ultraproduct.structure",
+    "FirstOrder.Language.Ultraproduct.«structure»",
     "FirstOrder.Language.Theory.IsSatisfiable.mono",
     "FirstOrder.Language.Theory.models_sentence_iff",
     "FirstOrder.Language.Theory.models_formula_iff",
@@ -48200,7 +48200,7 @@
     "FirstOrder.Language.funMap_quotient_mk'",
     "FirstOrder.Language.Ultraproduct.setoidPrestructure",
     "Filter.inter_mem_iff",
-    "FirstOrder.Language.Ultraproduct.structure",
+    "FirstOrder.Language.Ultraproduct.«structure»",
     "FirstOrder.Language.Theory.IsSatisfiable.mono",
     "FirstOrder.Language.Theory.models_sentence_iff",
     "FirstOrder.Language.Theory.models_formula_iff",
@@ -48979,7 +48979,7 @@
     "FirstOrder.Language.funMap_quotient_mk'",
     "FirstOrder.Language.Ultraproduct.setoidPrestructure",
     "Filter.inter_mem_iff",
-    "FirstOrder.Language.Ultraproduct.structure"
+    "FirstOrder.Language.Ultraproduct.«structure»"
    ]
   },
   "FirstOrder.Field.genericMonicPolyHasRoot": {
@@ -69321,7 +69321,7 @@
     "FirstOrder.Language.funMap_quotient_mk'",
     "FirstOrder.Language.Ultraproduct.setoidPrestructure",
     "Filter.inter_mem_iff",
-    "FirstOrder.Language.Ultraproduct.structure",
+    "FirstOrder.Language.Ultraproduct.«structure»",
     "FirstOrder.Language.Theory.IsSatisfiable.mono"
    ]
   },
@@ -69876,7 +69876,7 @@
     "FirstOrder.Language.funMap_quotient_mk'",
     "FirstOrder.Language.Ultraproduct.setoidPrestructure",
     "Filter.inter_mem_iff",
-    "FirstOrder.Language.Ultraproduct.structure",
+    "FirstOrder.Language.Ultraproduct.«structure»",
     "FirstOrder.Language.Theory.IsSatisfiable.mono"
    ]
   },
@@ -70236,7 +70236,7 @@
     "FirstOrder.Language.funMap_quotient_mk'",
     "FirstOrder.Language.Ultraproduct.setoidPrestructure",
     "Filter.inter_mem_iff",
-    "FirstOrder.Language.Ultraproduct.structure",
+    "FirstOrder.Language.Ultraproduct.«structure»",
     "FirstOrder.Language.Theory.IsSatisfiable.mono",
     "FirstOrder.Language.Theory.Model.mono"
    ]
@@ -70372,7 +70372,7 @@
     "FirstOrder.Language.funMap_quotient_mk'",
     "FirstOrder.Language.Ultraproduct.setoidPrestructure",
     "Filter.inter_mem_iff",
-    "FirstOrder.Language.Ultraproduct.structure",
+    "FirstOrder.Language.Ultraproduct.«structure»",
     "FirstOrder.Language.Theory.IsSatisfiable.mono",
     "FirstOrder.Language.Theory.Model.mono",
     "FirstOrder.Language.Theory.IsSatisfiable",
@@ -70497,7 +70497,7 @@
     "FirstOrder.Language.funMap_quotient_mk'",
     "FirstOrder.Language.Ultraproduct.setoidPrestructure",
     "Filter.inter_mem_iff",
-    "FirstOrder.Language.Ultraproduct.structure",
+    "FirstOrder.Language.Ultraproduct.«structure»",
     "FirstOrder.Language.Theory.IsSatisfiable.mono",
     "FirstOrder.Language.Theory.Model.mono",
     "FirstOrder.Language.Theory.IsSatisfiable",
@@ -71124,7 +71124,7 @@
     "FirstOrder.Language.funMap_quotient_mk'",
     "FirstOrder.Language.Ultraproduct.setoidPrestructure",
     "Filter.inter_mem_iff",
-    "FirstOrder.Language.Ultraproduct.structure",
+    "FirstOrder.Language.Ultraproduct.«structure»",
     "FirstOrder.Language.Theory.IsSatisfiable.mono",
     "FirstOrder.Language.Theory.Model.mono"
    ]
@@ -71583,7 +71583,7 @@
     "FirstOrder.Language.funMap_quotient_mk'",
     "FirstOrder.Language.Ultraproduct.setoidPrestructure",
     "Filter.inter_mem_iff",
-    "FirstOrder.Language.Ultraproduct.structure",
+    "FirstOrder.Language.Ultraproduct.«structure»",
     "FirstOrder.Language.Theory.models_iff_not_satisfiable",
     "FirstOrder.Language.BoundedFormula.not",
     "FirstOrder.Language.Theory.models_sentence_iff",
@@ -72637,7 +72637,7 @@
     "FirstOrder.Language.BoundedFormula.Realize",
     "FirstOrder.Language.Formula.Realize",
     "FirstOrder.Language.Formula",
-    "FirstOrder.Language.Ultraproduct.structure",
+    "FirstOrder.Language.Ultraproduct.«structure»",
     "Filter.Product",
     "FirstOrder.Language.Sentence.Realize",
     "FirstOrder.Language.Sentence"
@@ -72682,37 +72682,6 @@
     "Filter.principal",
     "Filter.productSetoid",
     "FirstOrder.Language.Prestructure"
-   ]
-  },
-  "FirstOrder.Language.Ultraproduct.structure": {
-   "axioms": [
-    "propext",
-    "Classical.choice",
-    "Quot.sound"
-   ],
-   "lean_kind": "def",
-   "signature": "FirstOrder.Language.Ultraproduct.structure.{u, v, u_1, u_2} {α : Type u_1} {M : α → Type u_2} {u : Ultrafilter α}\n  {L : FirstOrder.Language} [(a : α) → L.Structure (M a)] : L.Structure ((↑u).Product M)",
-   "uses": [
-    "Ultrafilter",
-    "FirstOrder.Language",
-    "FirstOrder.Language.Structure",
-    "Filter.Product",
-    "Ultrafilter.toFilter"
-   ],
-   "uses_linked": [
-    "FirstOrder.Language.Prestructure",
-    "FirstOrder.Language.Structure",
-    "FirstOrder.Language",
-    "FirstOrder.Language.Ultraproduct.setoidPrestructure",
-    "Filter.inter_mem_iff",
-    "Filter",
-    "iSup",
-    "CompleteLattice",
-    "Ultrafilter",
-    "Filter.NeBot",
-    "Filter.principal",
-    "Filter.productSetoid",
-    "Filter.Product"
    ]
   },
   "FirstOrder.Language.Ultraproduct.term_realize_cast": {
@@ -72772,6 +72741,37 @@
     "Filter.NeBot",
     "Filter.principal",
     "Filter.productSetoid"
+   ]
+  },
+  "FirstOrder.Language.Ultraproduct.«structure»": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "def",
+   "signature": "FirstOrder.Language.Ultraproduct.structure.{u, v, u_1, u_2} {α : Type u_1} {M : α → Type u_2} {u : Ultrafilter α}\n  {L : FirstOrder.Language} [(a : α) → L.Structure (M a)] : L.Structure ((↑u).Product M)",
+   "uses": [
+    "Ultrafilter",
+    "FirstOrder.Language",
+    "FirstOrder.Language.Structure",
+    "Filter.Product",
+    "Ultrafilter.toFilter"
+   ],
+   "uses_linked": [
+    "FirstOrder.Language.Prestructure",
+    "FirstOrder.Language.Structure",
+    "FirstOrder.Language",
+    "FirstOrder.Language.Ultraproduct.setoidPrestructure",
+    "Filter.inter_mem_iff",
+    "Filter",
+    "iSup",
+    "CompleteLattice",
+    "Ultrafilter",
+    "Filter.NeBot",
+    "Filter.principal",
+    "Filter.productSetoid",
+    "Filter.Product"
    ]
   },
   "FirstOrder.Language.age": {
@@ -75667,7 +75667,7 @@
     "FirstOrder.Language.Ultraproduct.term_realize_cast",
     "FirstOrder.Language.Ultraproduct.setoidPrestructure",
     "Filter.inter_mem_iff",
-    "FirstOrder.Language.Ultraproduct.structure",
+    "FirstOrder.Language.Ultraproduct.«structure»",
     "FirstOrder.Language.Theory.IsSatisfiable.mono",
     "FirstOrder.Language.Theory.models_sentence_iff",
     "FirstOrder.Language.Theory.models_formula_iff",
@@ -77473,7 +77473,7 @@
     "FirstOrder.Language.funMap_quotient_mk'",
     "FirstOrder.Language.Ultraproduct.setoidPrestructure",
     "Filter.inter_mem_iff",
-    "FirstOrder.Language.Ultraproduct.structure",
+    "FirstOrder.Language.Ultraproduct.«structure»",
     "FirstOrder.Language.Theory.IsSatisfiable.mono"
    ]
   },
@@ -77798,7 +77798,7 @@
     "FirstOrder.Language.funMap_quotient_mk'",
     "FirstOrder.Language.Ultraproduct.setoidPrestructure",
     "Filter.inter_mem_iff",
-    "FirstOrder.Language.Ultraproduct.structure",
+    "FirstOrder.Language.Ultraproduct.«structure»",
     "FirstOrder.Language.Theory.IsSatisfiable.mono"
    ]
   },
@@ -78169,7 +78169,7 @@
     "FirstOrder.Language.funMap_quotient_mk'",
     "FirstOrder.Language.Ultraproduct.setoidPrestructure",
     "Filter.inter_mem_iff",
-    "FirstOrder.Language.Ultraproduct.structure",
+    "FirstOrder.Language.Ultraproduct.«structure»",
     "FirstOrder.Language.Theory.IsSatisfiable.mono"
    ]
   },
@@ -202780,7 +202780,7 @@
     "FirstOrder.Language.funMap_quotient_mk'",
     "FirstOrder.Language.Ultraproduct.setoidPrestructure",
     "Filter.inter_mem_iff",
-    "FirstOrder.Language.Ultraproduct.structure",
+    "FirstOrder.Language.Ultraproduct.«structure»",
     "FirstOrder.Language.Theory.IsSatisfiable.mono",
     "FirstOrder.Language.Theory.models_sentence_iff",
     "FirstOrder.Language.Theory.models_formula_iff",
@@ -203375,7 +203375,7 @@
     "FirstOrder.Language.funMap_quotient_mk'",
     "FirstOrder.Language.Ultraproduct.setoidPrestructure",
     "Filter.inter_mem_iff",
-    "FirstOrder.Language.Ultraproduct.structure",
+    "FirstOrder.Language.Ultraproduct.«structure»",
     "FirstOrder.Language.Theory.IsSatisfiable.mono",
     "FirstOrder.Language.Theory.models_sentence_iff",
     "FirstOrder.Language.Theory.models_formula_iff",
@@ -203885,7 +203885,7 @@
     "FirstOrder.Language.funMap_quotient_mk'",
     "FirstOrder.Language.Ultraproduct.setoidPrestructure",
     "Filter.inter_mem_iff",
-    "FirstOrder.Language.Ultraproduct.structure",
+    "FirstOrder.Language.Ultraproduct.«structure»",
     "FirstOrder.Language.Theory.IsSatisfiable.mono",
     "FirstOrder.Language.Theory.models_sentence_iff",
     "FirstOrder.Language.Theory.models_formula_iff",

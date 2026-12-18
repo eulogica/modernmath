@@ -2469,7 +2469,7 @@
   "labels": [
    "prop:strong-limit-small-subsets"
   ],
-  "sha256": "1118f24d26a1806f25d4b601044a02deb176517313b1b12a358fa81cbaadf422",
+  "sha256": "8581434e235150740b7e05ad5697a493ee01bc9c251f01c245464d76ebc9b922",
   "group": 2,
   "review": "Mathlib"
  },
@@ -3381,7 +3381,7 @@
   "labels": [
    "prop:limit-cardinals"
   ],
-  "sha256": "e0575bd4c7afc937857a71a61f4b1309fa8464e8e844bfde18632f5c2c302115",
+  "sha256": "496405333638331d81d6a39c9d32fda886889807521acf2af50616351e41d240",
   "group": 2,
   "review": "Mathlib"
  },
@@ -3784,7 +3784,7 @@
   "labels": [
    "prop:hierarchy-cardinality"
   ],
-  "sha256": "988683e30b59223003b7c815194e9631c2bbeb74a111409e9f156fd4a0e338fd",
+  "sha256": "ae00ab6b4922858a2c6faa9bb45c0c7e5f87a36ce66cb486d0074de86bdefcdc",
   "group": 2,
   "review": "Mathlib"
  },
@@ -4384,7 +4384,7 @@
   "labels": [
    "def:transfinite-iteration"
   ],
-  "sha256": "013822a1472566d74fed2a832e4b41d829ad64564e15039736b1b957b8ba430a",
+  "sha256": "674de3ec36f80f401a410f6dbb30ef70bdf0e8b0dc648e4dd54a325ae730ad09",
   "group": 2,
   "review": "Mathlib"
  },
@@ -4842,7 +4842,7 @@
   "labels": [
    "thm:halting-problem"
   ],
-  "sha256": "f97e12f2759134d2ea241a2bf38e1e9f3ccdf830c01f3d63561eef66fd4f6620",
+  "sha256": "78f8353e16f9abb55ab022a694524a8c3050d5b6c6c610ec12692cce56a96dd5",
   "group": 2,
   "review": "Mathlib"
  },
@@ -4855,7 +4855,7 @@
   "labels": [
    "thm:halting-problem"
   ],
-  "sha256": "fbfed7a38926d8d3f4bb6fc3e5638afbba159da4b19f58086960084e9dc25f06",
+  "sha256": "69c0d53d9ce00b22ed549af681f08b3e9cca4aed687ebc375510286ea11bc7f0",
   "group": 2,
   "review": "Mathlib"
  },
@@ -4894,7 +4894,7 @@
   "labels": [
    "prop:computable-set-closure"
   ],
-  "sha256": "899787085dbff7ceb612d25097d8ce78e5aa5c67e276e3567160aacc2c8379e4",
+  "sha256": "90ded9025b2083ce9efb4a19588671bc36a01c058fb531e869f194f01c4432a6",
   "group": 2,
   "review": "Mathlib"
  },
@@ -5115,7 +5115,7 @@
   "labels": [
    "def:context-free-grammar"
   ],
-  "sha256": "239db3f8c7652c187062e67fca6cc66d9941b9475ee80f3920b70e0b845dc5a9",
+  "sha256": "45425442670bf6a3ae74e58653ecc8e17c3f9e0a34e9e1bac7df6aa9267b50a1",
   "group": 2,
   "review": "Mathlib"
  },
@@ -5219,7 +5219,7 @@
   "labels": [
    "def:topological-group"
   ],
-  "sha256": "c5b39af1993f00ce1019b3453a833a58acd6b38ca37aeaa44a656d80d61adcbe",
+  "sha256": "9ad129b8b2703071eb795da99e115ce8b19b6b1b1ea3204a628a4e3264520383",
   "group": 2,
   "review": "Mathlib"
  },
@@ -5818,7 +5818,7 @@
   "labels": [
    "prop:diophantine-closure"
   ],
-  "sha256": "0fb915949ee1b5305b4fd001526ddd5fafbd6d9a44a0d9aa812f05a36fefdc35",
+  "sha256": "16068a27476d72a93eaddb0f1684c47ce1770099176c2ed2c81dc2cbbf02cc07",
   "group": 2,
   "review": "Mathlib"
  },
@@ -5987,7 +5987,7 @@
   "labels": [
    "prop:diophantine-closure"
   ],
-  "sha256": "fff9669a499ee6f4c8d7116741e7e3d2380348231f3f96241a599dd8e23b75f6",
+  "sha256": "b1352ff0d0edd79bbf83552e93844eba834deaf10b2f94e73bce6a9b60f31c48",
   "group": 2,
   "review": "Mathlib"
  },
@@ -7417,7 +7417,7 @@
   "labels": [
    "prop:finite-ordinals"
   ],
-  "sha256": "94ad91da17d9c96dff80bdbc8f344989c7d41dde2e465c7ca7b642cb8ea1c08c",
+  "sha256": "399b36228b0b41acf5df8f359968f5595f45506198e77c09a67e4e1bed0628f2",
   "group": 2,
   "review": "Mathlib"
  },
@@ -7535,7 +7535,7 @@
   "labels": [
    "def:theory-acf"
   ],
-  "sha256": "7c846be14e12a702b7bccbf9d339d571932d2173e9abd51de3da311193ebbfc3",
+  "sha256": "fc24dee4bf48db0a4945d04f53e51ef1ce84f8826c284cd5ff1f178eeb1d8e83",
   "group": 2,
   "review": "Mathlib"
  },
@@ -7730,7 +7730,7 @@
   "labels": [
    "def:first-order-formula"
   ],
-  "sha256": "044e2effb46446744b0d351497f8efca505924a4296fe152564657660bd526f9",
+  "sha256": "0cf7eaa84b850e7008f530be4b5bf664f9a6b1f54a4dc65d313b3f4ec9720cd4",
   "group": 2,
   "review": "Mathlib"
  },
@@ -7743,7 +7743,7 @@
   "labels": [
    "def:quantifier-free-formula"
   ],
-  "sha256": "4d1d3634a86bbcdbdba80a229a39a23082fa2b0322433b5a808614723106cb39",
+  "sha256": "0c0431e836c8dd37e135ae64bcbc3fd35d954300a4cc44032159c55bdce747e9",
   "group": 2,
   "review": "Mathlib"
  },
@@ -7769,7 +7769,7 @@
   "labels": [
    "def:quantifier-free-formula"
   ],
-  "sha256": "4307c9d7e099dbfaf73903930bbf5f99f1f584aa850d4e1a6ada48eebb9f133d",
+  "sha256": "76805963d911141805ff6c80e48599884c202b86aabd81025c89795ff1aa7206",
   "group": 2,
   "review": "Mathlib"
  },
@@ -7795,7 +7795,7 @@
   "labels": [
    "def:quantifier-free-formula"
   ],
-  "sha256": "e7c97c00ef1788cc2e56739825cd4658987d558f0e991aa412e021f35eea8d58",
+  "sha256": "4db59287459163eeae0674eb35f73a6e4b06d585b0a7ae6308fd0539e84d79e1",
   "group": 2,
   "review": "Mathlib"
  },
@@ -7808,7 +7808,7 @@
   "labels": [
    "def:quantifier-free-formula"
   ],
-  "sha256": "598f0fbbc5b8bb880b82ec2e302e036e93c68f2a10401505ea36f3ab3f6e8419",
+  "sha256": "1d208046023628c6fd3256a7b9f1849a5633c608e2125a81a1b2bc6ad2c812c8",
   "group": 2,
   "review": "Mathlib"
  },
@@ -7835,7 +7835,7 @@
   "labels": [
    "def:quantifier-free-formula"
   ],
-  "sha256": "57edec3b1ebaea03a85f5d2ebf9a97f5a4e5d433c52be19ef3576b01c530a3ef",
+  "sha256": "f7d896177c0f1fbe85f899c5c55f160377dbd74533d3bd5c4f3bca52607e30a1",
   "group": 2,
   "review": "Mathlib"
  },
@@ -7861,7 +7861,7 @@
   "labels": [
    "def:satisfaction"
   ],
-  "sha256": "695345771adcb92db27cd24b739b6f5f7624f9a92003eb3844fdaed0eb36eb63",
+  "sha256": "6ff169a5df8bc9b164ccf51c71c6fe188525a12b742a78e7caaf4fda28d4b160",
   "group": 2,
   "review": "Mathlib"
  },
@@ -7939,7 +7939,7 @@
   "labels": [
    "def:first-order-formula"
   ],
-  "sha256": "d00870fa1c5a6dca9483f99b7d9451490a5703c9da1a26185420385c636ced93",
+  "sha256": "ed8a38d8be7d2baaefa651e530c730316aeddfc54b9b8655b3b434a7f74b2b48",
   "group": 2,
   "review": "Mathlib"
  },
@@ -8056,7 +8056,7 @@
   "labels": [
    "lem:unique-readability"
   ],
-  "sha256": "e7fe69dda96b08b42eab8b1828881e7a63b7ac1fba51c2cab9396dd3f1b91ba9",
+  "sha256": "1be4a07b7612f3cd0bc7469b533fbbd4d853fb1ae4f4d5fad5f209e74e94a112",
   "group": 2,
   "review": "Mathlib"
  },
@@ -8330,7 +8330,7 @@
   "labels": [
    "thm:prenex-normal-form"
   ],
-  "sha256": "c0de80f0275fa129846fe981d33dca3219c7921c03f9908cb7418b0471f77b1a",
+  "sha256": "4581a554aaf62c8fd90ef3598477c52ca9f84c68942a99763699d41220009e85",
   "group": 2,
   "review": "Mathlib"
  },
@@ -8682,7 +8682,7 @@
   "labels": [
    "prop:direct-limit-basic"
   ],
-  "sha256": "c8ce2cac714981e30ad35ad296778031a3e21ed77fd0bfbe0bb400714cae6019",
+  "sha256": "c6bfe13f47288970a801a0ac7ecc350b35705c309f2e70854ad49ed883555fed",
   "group": 2,
   "review": "Mathlib"
  },
@@ -10004,7 +10004,7 @@
   "labels": [
    "prop:satisfaction-expansion"
   ],
-  "sha256": "bee7e69a5f71166b24f43fa510b038dc85227e713a073d1a451b21c4eb6730b3",
+  "sha256": "cd87c40dda91158c54e8807c7a55973b44fa146bda119846937f30bbc4d00659",
   "group": 2,
   "review": "Mathlib"
  },
@@ -10303,7 +10303,7 @@
   "labels": [
    "prop:partial-equivalence-basic"
   ],
-  "sha256": "2dcb33e6e44c6d20e853704cd8f360a194d2bf8eab89cca4f5cba6a7b2324750",
+  "sha256": "e763aea29406adb95380335fd827356d2536f03800cc83af7baafef665fac1d6",
   "group": 2,
   "review": "Mathlib"
  },
@@ -11370,7 +11370,7 @@
   "labels": [
    "prop:substructure-lattice"
   ],
-  "sha256": "8d03ed089599e8fd25b60c18311f6c2bd59ffff81d23c968c206f09de576830c",
+  "sha256": "03899f478397ccdda3ba7a69dd8cdd696c153aff30d0fbbdb3971b32a54606ce",
   "group": 2,
   "review": "Mathlib"
  },
@@ -11475,7 +11475,7 @@
   "labels": [
    "def:first-order-term"
   ],
-  "sha256": "b0f6790028e90adbd9b46062e3bb15b4f6a40582bf693c6a284cae30b78229a9",
+  "sha256": "34e6bf488fa1422da385e029ab44bccb7c64231b8737ce871da21329d51d127f",
   "group": 2,
   "review": "Mathlib"
  },
@@ -11527,7 +11527,7 @@
   "labels": [
    "lem:unique-readability"
   ],
-  "sha256": "63758c1922558b7fcfe2fef08ff1c242922560f8a925fa4ccd89939c12db4f5e",
+  "sha256": "6cc6c36327f986ea5046568f92777ec1192affa164f64baff8ffcc4bbfc93c60",
   "group": 2,
   "review": "Mathlib"
  },
@@ -11553,7 +11553,7 @@
   "labels": [
    "def:satisfaction"
   ],
-  "sha256": "c24ec31adfe38a6a081bc265dbef4ab9b2ed40106cb4610097ddbeea29cf434e",
+  "sha256": "7b608d327cbfc599daedbcf2398b38fe1541fce1b3a68156462269f0396ad8d1",
   "group": 2,
   "review": "Mathlib"
  },
@@ -11605,7 +11605,7 @@
   "labels": [
    "def:first-order-formula"
   ],
-  "sha256": "29d40d4730b698dd0902b19b52e4dcf22c4e4d01750e5b3b592419f34eef29be",
+  "sha256": "d6a96b580a2b5f542729668189e625fb07b08b03927bb2d15e25cfccec674314",
   "group": 2,
   "review": "Mathlib"
  },
@@ -11618,7 +11618,7 @@
   "labels": [
    "def:first-order-term"
   ],
-  "sha256": "0cd3fa3a0ac74a834e8140ff0f9c2651613c6b3f9f07a088e3f4dbe03f19bb33",
+  "sha256": "bbc5bba04a26f41b26921bed253e506fe9ee51a19db874687f26e782a8a32339",
   "group": 2,
   "review": "Mathlib"
  },
@@ -12975,7 +12975,7 @@
   "labels": [
    "def:language-expansion"
   ],
-  "sha256": "6474f1b053a8fe2e7ffcc58e458f25640acabbc299ab8c702653e266bbb9e888",
+  "sha256": "283e770fae395ce8c9bfe087b8f3e860b0b17af40116947c4ba96a0b906508ae",
   "group": 2,
   "review": "Mathlib"
  },
@@ -14116,7 +14116,7 @@
   "labels": [
    "def:language-of-rings"
   ],
-  "sha256": "148a18e9f6c7538ed2e19b74fa3d86344f0e12cee7ca2833c21daa707aa717ca",
+  "sha256": "41fd8110978c54708a702d94cfea7771cb8c0d3137eec984c6a9c5dd8639f23a",
   "group": 2,
   "review": "Mathlib"
  },
@@ -14220,7 +14220,7 @@
   "labels": [
    "def:presburger-arithmetic"
   ],
-  "sha256": "6a18be9272d6d6c1e8316fcb0759fc0f5618749a6ce62384f07f13c0b39c5013",
+  "sha256": "9bd251bf733df2463ac1825faf3bd0a8a2ffcc58faa295e43794509a6c252445",
   "group": 2,
   "review": "Mathlib"
  },
@@ -14246,7 +14246,7 @@
   "labels": [
    "def:language-of-rings"
   ],
-  "sha256": "00ff05b8572f3141b3da91bd7f0b2170003bd32fca01d8803f299b92460706fd",
+  "sha256": "08e48ea903a3ed7065f121d7c64ed98ed8c393f101917b68b87a442e298580fe",
   "group": 2,
   "review": "Mathlib"
  },
@@ -14675,7 +14675,7 @@
   "labels": [
    "thm:cantor-cardinality"
   ],
-  "sha256": "9e5a780fa4e8dfcd82ac7b703210fdda265e9afe1deaedd56c25e67b8dcaa3cb",
+  "sha256": "676600bfe39a85a2f4299da663679afcba57712669fd462909c060f4b2ee098f",
   "group": 2,
   "review": "Mathlib"
  },
@@ -15078,7 +15078,7 @@
   "labels": [
    "def:topological-group"
   ],
-  "sha256": "d715e27f203f1c8ecb85b87e5621a603b777cfc850c389048f67d0e325ff4e2c",
+  "sha256": "b0f891adc764303c7552a8238595fe9ced5b61638a7df438e86ff074b4b8af9e",
   "group": 2,
   "review": "Mathlib"
  },
@@ -16591,7 +16591,7 @@
   "labels": [
    "def:diophantine-set"
   ],
-  "sha256": "17b89e090d7c0d69660536d4c692f5d3e94a80aea6de163973ccd9e03f2eb97b",
+  "sha256": "f461bc4e0c6f5bb167e6003951cab0d8438d56a5e844ac77dc84ff7d81652889",
   "group": 2,
   "review": "Mathlib"
  },
@@ -17073,7 +17073,7 @@
   "labels": [
    "def:topological-group"
   ],
-  "sha256": "6cf62b9ad4c65c9224cac7a27b11a5dfac68ec9bfdeeab903a6749d88e132c1a",
+  "sha256": "2bc6a1dde9c770711ea2a1e31cc419d66793582b61e8137e6bc520716996b337",
   "group": 2,
   "review": "Mathlib"
  },
@@ -17376,7 +17376,7 @@
   "labels": [
    "def:formal-language"
   ],
-  "sha256": "42486026db25478000e8ea256ec7219df398f75f6b8ef73fc3599bd6af58faf1",
+  "sha256": "483c06ab6239ad423de28cfeb921f0b370e958e27210504433d606e6c6d01339",
   "group": 2,
   "review": "Mathlib"
  },
@@ -17951,7 +17951,7 @@
   "labels": [
    "prop:hereditarily-finite-lists"
   ],
-  "sha256": "c29c0fe5868fad8b1b5852517832a5928c63b81958f31859514f4f903b283412",
+  "sha256": "c239d6d60cdc8098375f37b8a806093da7eecfe0e273df20f24fb947633b394d",
   "group": 2,
   "review": "Mathlib"
  },
@@ -18042,7 +18042,7 @@
   "labels": [
    "def:hereditarily-finite-list"
   ],
-  "sha256": "693cea97139473abc2770b5d83b4ef7df0a309ed4c4d63d1e5ee9fbd586d205d",
+  "sha256": "a3d1cf37406dd22f495350d0cadb242f0a91331a7d6b4dd24aef1d7f97909ed6",
   "group": 2,
   "review": "Mathlib"
  },
@@ -18303,7 +18303,7 @@
   "labels": [
    "prop:many-one-preorder"
   ],
-  "sha256": "02fae6c87781c18188cca67b2137994f72a4d0f7ecb3d2100cdd1269d3cc5647",
+  "sha256": "c85d06dc2dbd7ce31a6956c19ea9a88c4e78dff72552c9ef121b05497d7f5d9f",
   "group": 2,
   "review": "Mathlib"
  },
@@ -18629,7 +18629,7 @@
   "labels": [
    "def:countably-generated"
   ],
-  "sha256": "1d39834fa88a6841b2fea087d29b9923ddb997bba2a06fe1aeb2476b46b75ad2",
+  "sha256": "81f9ab2e741d530c5cf4b507e87545986a0a14bc41de123559617d54c85dd899",
   "group": 2,
   "review": "Mathlib"
  },
@@ -18970,7 +18970,7 @@
   "labels": [
    "cor:standard-borel-real"
   ],
-  "sha256": "1c5ab824743da96076a69c0604d7b8d0ad6250b06b6a0792acd6bbbe5ac4bc4a",
+  "sha256": "da9f8d9f9b2d247bb449f727df6092bc92d8a6a9dc6b6d70d11dd2ba11e3dfe2",
   "group": 2,
   "review": "Mathlib"
  },
@@ -19569,7 +19569,7 @@
   "labels": [
    "def:nondeterministic-automaton"
   ],
-  "sha256": "6d88eea73a23adf695a30b26a5c87d21c7de36ee23d6836c6365b5e9113639ca",
+  "sha256": "e7419afc6c0f0e2dbaa2a9db568532cbf734df240638ae40141f80beed225346",
   "group": 2,
   "review": "Mathlib"
  },
@@ -19777,7 +19777,7 @@
   "labels": [
    "def:ordinal-notation"
   ],
-  "sha256": "d008c99b230c5a487ec446a0ffc7b15172da793869219179258a251349066875",
+  "sha256": "b43e4dde93a3584360b16546b9d3ec73c0736cf97b460e036c6479a5c49e6fdd",
   "group": 2,
   "review": "Mathlib"
  },
@@ -19881,7 +19881,7 @@
   "labels": [
    "def:partial-recursive"
   ],
-  "sha256": "88dab02617cbe8ba3f9d696052cac6528694e33871996f2ba97dc63ca67cd2d3",
+  "sha256": "4e549e2b2403ae7406c7738a9d829372e06e236ce1f1ed57e0277dfd72fb19f8",
   "group": 2,
   "review": "Mathlib"
  },
@@ -19895,7 +19895,7 @@
    "def:partial-recursive",
    "prop:search-total-functions"
   ],
-  "sha256": "081d848420190f6dfc3e251ba60438315a95876a1918f11437f58d22dcbb0ff5",
+  "sha256": "06b1da3aa5a3b59aaef0ef62469108d759dacce92c2518d4829c18820801a160",
   "group": 2,
   "review": "Mathlib"
  },
@@ -19923,7 +19923,7 @@
   "labels": [
    "def:recursive-index"
   ],
-  "sha256": "ed8f198492eed00f92cc152efeb1fa51fde4a551d1e5810b1a6702eb3b551a6f",
+  "sha256": "ca521a5617ef73f2a219e624fc0a60cbd076e285ebd9e781dcdc4f17fd10f697",
   "group": 2,
   "review": "Mathlib"
  },
@@ -19976,7 +19976,7 @@
   "labels": [
    "def:recursive-index"
   ],
-  "sha256": "45863c7361e19e85b23399d209474106de34c44e2c4203cc8c456b51e0849d0b",
+  "sha256": "8ad1cbde0566644429d8c141fc9cdfb284b45466d6a8d63423f61354cf498f13",
   "group": 2,
   "review": "Mathlib"
  },
@@ -19989,7 +19989,7 @@
   "labels": [
    "def:recursive-index"
   ],
-  "sha256": "ae3d2b354033fbd342185a89494aa657a3514785c727caded0dcb2a32389f0ee",
+  "sha256": "db1fa8b94ae303f3ec744d979dd494903442e1c1e1e71d57222877c2472e6d9e",
   "group": 2,
   "review": "Mathlib"
  },
@@ -20069,7 +20069,7 @@
   "labels": [
    "def:stage-evaluation"
   ],
-  "sha256": "75c07b3e35646d3939c3e533b8a13032f87244513c42fc6ff6775d8d1a864918",
+  "sha256": "cf21332195596ae35cc952f749d180a349e0c5b3c480dc745a5261d431de9c37",
   "group": 2,
   "review": "Mathlib"
  },
@@ -20082,7 +20082,7 @@
   "labels": [
    "prop:stage-evaluation-basic"
   ],
-  "sha256": "7c46d474db4873828f8f4c8ddfcca8be5beb06231606db7117ba6862abc50669",
+  "sha256": "4f8f23ea05980664b36daa011ccc000e4c683fbd4600398d16772319ce3a9ea1",
   "group": 2,
   "review": "Mathlib"
  },
@@ -20280,7 +20280,7 @@
   "labels": [
    "prop:primitive-recursive-unary"
   ],
-  "sha256": "3013edb53a0ebc2ce39270ddae2d79a62bb0b880f3a6050ad8e6c1fefa2dc70f",
+  "sha256": "adb906ac6223bf1cfc6e6cd98ccfd1a61da905c66bb3e43f85dfa84d9585e3c6",
   "group": 2,
   "review": "Mathlib"
  },
@@ -20293,7 +20293,7 @@
   "labels": [
    "def:primitive-recursive"
   ],
-  "sha256": "cd4f19d938b61ab8a3793529b3df671c2962656cb4355f424cfbe3121e6fcff3",
+  "sha256": "4bb009e5ed8b14d327c9049ca2c26a2975785ece879267097c5b040123a59fe6",
   "group": 2,
   "review": "Mathlib"
  },
@@ -20333,7 +20333,7 @@
   "labels": [
    "prop:primitive-recursive-closure"
   ],
-  "sha256": "d5ed66a7deb2db515a6a3ca6589ec1b7b7090665cbb70344befe45b52f79e81f",
+  "sha256": "eae00748f03922ef7d7ab6cd076df31808b274bb378589f0a5741838a9bfc8ac",
   "group": 2,
   "review": "Mathlib"
  },
@@ -20841,7 +20841,7 @@
   "labels": [
    "def:ordinal-notation"
   ],
-  "sha256": "0b4666ff240ba091ac90e0868181300a9704b3db3daf600436d80feb0f7924ec",
+  "sha256": "50372fa4938766c7c68841793c149b297b458b530a2771f6047594b66b4c17cd",
   "group": 2,
   "review": "Mathlib"
  },
@@ -20854,7 +20854,7 @@
   "labels": [
    "thm:fundamental-sequence-cantor"
   ],
-  "sha256": "a012b486ae3125a39c072656a18eecb2f25eed1bdd01259c7a1feed9390f652a",
+  "sha256": "e4f205bc1597a29d4ec343b3db8f97e23563e059e70c636897c970bb3b118242",
   "group": 2,
   "review": "Mathlib"
  },
@@ -20893,7 +20893,7 @@
   "labels": [
    "def:ordinal-notation"
   ],
-  "sha256": "46fb9753773e8b0997b4c7a6fc2c531cdab12195ffeb21b301fa6a8d038a7bf5",
+  "sha256": "8e1ecebc03764645d42e288313c940e05f4d59288f00c365a76c5b756caecf16",
   "group": 2,
   "review": "Mathlib"
  },
@@ -20919,7 +20919,7 @@
   "labels": [
    "prop:ordinal-notation-comparison"
   ],
-  "sha256": "c93deb7196825c4859e88ebd9cf9e94f4934a9e047bc5f0d7f159112bbcf795b",
+  "sha256": "16bc941a100c1b7087b299128bc720c4695c2ef4f45ad6f2ce4ffeddcfc15dbf",
   "group": 2,
   "review": "Mathlib"
  },
@@ -20932,7 +20932,7 @@
   "labels": [
    "def:ordinal-notation-arithmetic"
   ],
-  "sha256": "02bfecd866e748f4dcaf2917424208059ad29fea58e961817eb2a8930b7ed03f",
+  "sha256": "13ea1940f0e638ae76287046a531a1895dbd6929995ae6d7d7b50c87da3ffa3a",
   "group": 2,
   "review": "Mathlib"
  },
@@ -20958,7 +20958,7 @@
   "labels": [
    "thm:ordinal-notation-arithmetic"
   ],
-  "sha256": "6e13cb975c06280cc80e7c2c65678b16462e6024057c69558e19cfeaa2ffb011",
+  "sha256": "9afa72f9ef6fa346c6b289cb4233b18802ce09820d211195bcdcfb0882d72c62",
   "group": 2,
   "review": "Mathlib"
  },
@@ -20971,7 +20971,7 @@
   "labels": [
    "prop:ordinal-notation-comparison"
   ],
-  "sha256": "6660d68fd158ca5e0be296ee9a8e09e39b60149af44358d4d653fd136d55d07e",
+  "sha256": "4e5ced6fb1b0b0f6a0d01c95aded78a79b9b6dec98184402859ffdd2cd367aa9",
   "group": 2,
   "review": "Mathlib"
  },
@@ -21169,7 +21169,7 @@
    "def:fundamental-sequence-cantor",
    "prop:fundamental-sequence-notation"
   ],
-  "sha256": "b01c7b29bca0eb8a365d295b0780a8f74e625b76f1bbe63845b93d7f81711315",
+  "sha256": "b1230ccbb3c571aba85e00f8d95fbfbd4b58257024b3964a7c6fa34fa56d278b",
   "group": 2,
   "review": "Mathlib"
  },
@@ -21196,7 +21196,7 @@
   "labels": [
    "def:ordinal-notation-arithmetic"
   ],
-  "sha256": "bc8268ccb6dd08a165fca9ee48951a82dc8759f54d3d6f69d49e0ce7d6735cec",
+  "sha256": "334dca2a57086cbc067f5853f0909da3308cff645b12530ce640ae268a3e6303",
   "group": 2,
   "review": "Mathlib"
  },
@@ -21209,7 +21209,7 @@
   "labels": [
    "def:ordinal-notation-arithmetic"
   ],
-  "sha256": "498dae5590074e35658f4f6eb227aa8165ba153afc222608df00059cf2797c6c",
+  "sha256": "d49cbe36d09485f7b7bc30479d7e37bc1a8de40b452001b89797efddfc304d20",
   "group": 2,
   "review": "Mathlib"
  },
@@ -21235,7 +21235,7 @@
   "labels": [
    "thm:ordinal-notation-arithmetic"
   ],
-  "sha256": "4bd5e3c31e1135f7c9d83bc0e79cfb57fe1acf1563fa7f8a044d6a202e3da8dc",
+  "sha256": "b0a6dec051e1597ed4bf3499f82ec9c93f239bb29cdd9edb26785386529f4cb5",
   "group": 2,
   "review": "Mathlib"
  },
@@ -21249,7 +21249,7 @@
    "prop:ordinal-notation-comparison",
    "thm:ordinal-notation-values"
   ],
-  "sha256": "fd083e44ccfc2b4aae3417c6337c0bf8da2a62e9a5e3849cc2ceaec47db32a0e",
+  "sha256": "1aa1b360929ed91032617efb8be4cf39532b4a3cb116cf7c6ff2cddc4b57b4b6",
   "group": 2,
   "review": "Mathlib"
  },
@@ -21369,7 +21369,7 @@
   "labels": [
    "def:ordinal-notation"
   ],
-  "sha256": "7a1caa0fe3ae73f2aa72d1cbe059839cf2ca5b80b15aa6afdfc272307195ab6f",
+  "sha256": "83337c674b04922ad5e6b602582b2320462c97720ec6f42f78812cbf75af0d3b",
   "group": 2,
   "review": "Mathlib"
  },
@@ -21408,7 +21408,7 @@
   "labels": [
    "def:ordinal-notation-arithmetic"
   ],
-  "sha256": "eadb17f829f80459ef1032d12842b20defc774ec9dce48cb8b48db63f5ad9d44",
+  "sha256": "7d4fc07eb9fe4e4e66de430f74f911a8586fa0454c6f5c6759999797643e2c23",
   "group": 2,
   "review": "Mathlib"
  },
@@ -21434,7 +21434,7 @@
   "labels": [
    "def:ordinal-notation"
   ],
-  "sha256": "6b999521d50ed7a0c0f0deecc40921a1d80cd1f7348893ae4b08f9d80da0d046",
+  "sha256": "0bced11f43c58374c3cb1eebaa4d60daa59889b1db8c0dc57fec9d37bdad7199",
   "group": 2,
   "review": "Mathlib"
  },
@@ -21552,7 +21552,7 @@
   "labels": [
    "def:ordinal-notation-arithmetic"
   ],
-  "sha256": "4fa5670d9244ad61430fed9017d7d2a7ca3b2bb8c0f7736913c0766baaa55190",
+  "sha256": "78ff7e6a3a601755debc5815b9c519095a96e11aa60820f687d7195d0047a19d",
   "group": 2,
   "review": "Mathlib"
  },
@@ -21617,7 +21617,7 @@
   "labels": [
    "def:ordinal-notation-arithmetic"
   ],
-  "sha256": "2e50656e686f93c75e6fca6f3378dbc3565409025c7efa294ef9de8e0009d606",
+  "sha256": "4354ccd84de1ff34fe75a93e146910fd9de7bae0bc6920e9694437e5b5582c90",
   "group": 2,
   "review": "Mathlib"
  },
@@ -21630,7 +21630,7 @@
   "labels": [
    "thm:ordinal-notation-arithmetic"
   ],
-  "sha256": "cff527d327bf5206ac7d0c00cb0337945aafe4815bb89aaca219175c21e05e3b",
+  "sha256": "73221975c22903819091b44ebae6b70f8ed3851c120153b3b488991807f041b8",
   "group": 2,
   "review": "Mathlib"
  },
@@ -21695,7 +21695,7 @@
   "labels": [
    "prop:many-one-preorder"
   ],
-  "sha256": "8c958620898ef547cb68905971445554a9253a24ef40780d95ef75dfd065e6d2",
+  "sha256": "b3e8500aadf976df8a9d0367dde3f29974d8210683d2c77b17deeb5a52ec7231",
   "group": 2,
   "review": "Mathlib"
  },
@@ -21773,7 +21773,7 @@
   "labels": [
    "prop:many-one-preorder"
   ],
-  "sha256": "59769bebf7cafbfdbc0996d3544b4e2cda44914e8e03872711aa8f5dc2ade4fc",
+  "sha256": "f0cd6add665efbfad278e4c0cba986dd6778c71864d65e237aa90a625d49d12b",
   "group": 2,
   "review": "Mathlib"
  },
@@ -21786,7 +21786,7 @@
   "labels": [
    "prop:many-one-preorder"
   ],
-  "sha256": "c8e72a7055b18087458c351e3d10a73700c2fec06850f5e8927f2fa4f51cc136",
+  "sha256": "ccb3e93693e342f46acd78de165b9f79e600467bb15d969e3442e850efc25483",
   "group": 2,
   "review": "Mathlib"
  },
@@ -21851,7 +21851,7 @@
   "labels": [
    "prop:operations-open-subgroups"
   ],
-  "sha256": "e1b92c34038980b3b2a01c780624db950b9c87b92d7bbf63dd1fc49f6473ad5b",
+  "sha256": "6f2df8d0bfdcc3e29d6827d1d7b6a13d3bc6bb30adc6b875a4ed231ddfb7d556",
   "group": 2,
   "review": "Mathlib"
  },
@@ -23601,7 +23601,7 @@
   "labels": [
    "prop:derivative-normal-function"
   ],
-  "sha256": "c58d32dd9c05266ee65e0cbd3f8e5f82e6a9044b26755864b804a1b3e72d8c6e",
+  "sha256": "6922a83c4a5b496c63cb43886f1636b995d4ce27722e7a74584311b68ecd0e39",
   "group": 2,
   "review": "Mathlib"
  },
@@ -23668,7 +23668,7 @@
   "labels": [
    "prop:ordinal-division-rules"
   ],
-  "sha256": "32bbef8b0f8ddeefbc04aeede9694d883f9b7861681b71fe891fd3c1a75ff638",
+  "sha256": "d29a5470e96806b37cbb1fea46c17c78a2a32345ded7875eda6b26993c27cbfd",
   "group": 2,
   "review": "Mathlib"
  },
@@ -23721,7 +23721,7 @@
   "labels": [
    "def:enumerating-function"
   ],
-  "sha256": "15444c07e47983167db4cabb3a0eb8f89321f5c28b95c2fc53d3ff44155de010",
+  "sha256": "d62946dfa6b1a19bd8da4e6cf0fcdaf9048f02793eaa1a389373670dd53c480e",
   "group": 2,
   "review": "Mathlib"
  },
@@ -23734,7 +23734,7 @@
   "labels": [
    "prop:enumerating-function"
   ],
-  "sha256": "6e5601fd963d8df8db8aa41f99617942e704bfa3774a9c6daad95f305374c717",
+  "sha256": "0ecf96c4ac0c36c12f74ff3234807e6442a08dc6f835394e6111276fa674810b",
   "group": 2,
   "review": "Mathlib"
  },
@@ -25424,7 +25424,7 @@
   "labels": [
    "prop:omega-arithmetic"
   ],
-  "sha256": "5c4eeee30155314fd2d8da860282e1d9135fd174f0c1365b7856bf2007e6dee3",
+  "sha256": "a416681921f2ab408a832896d80aca25152c126268fac14044d86b036c4767ff",
   "group": 2,
   "review": "Mathlib"
  },
@@ -25464,7 +25464,7 @@
   "labels": [
    "prop:omega-arithmetic"
   ],
-  "sha256": "330ce84b655ad830d98f2554d351a6bdd40a6137b35561eda636fb8ce09d944f",
+  "sha256": "ee546b0d6dd43f88b45be3f18dcffbe6a95da7e3989c694b2e651de0c357c956",
   "group": 2,
   "review": "Mathlib"
  },
@@ -26335,7 +26335,7 @@
   "labels": [
    "def:veblen-functions"
   ],
-  "sha256": "adf426b51420e0f5bc1e9a98da750f4073f0a5f9f834944bb5f90da90435da03",
+  "sha256": "b4b0bfef2a2f308538c9610741792754a1625504a70b7699361095cf2b0c76dc",
   "group": 2,
   "review": "Mathlib"
  },
@@ -26544,7 +26544,7 @@
   "labels": [
    "def:transfinite-iteration"
   ],
-  "sha256": "ed095c7467475c9061fd78d137e60291780c77ac6015d9c9fb67b3bea573e225",
+  "sha256": "2197be02198ac36479da5ff6ac5fdc9c9291a3873d950c1737454fe1c29b514a",
   "group": 2,
   "review": "Mathlib"
  },
@@ -26570,7 +26570,7 @@
   "labels": [
    "def:transfinite-iteration"
   ],
-  "sha256": "5cb4ac03eaa68d2d8b21a7314c2034780579e834e3ad761132335f0edce78f82",
+  "sha256": "fc55eeeadbc981d6c65c1026eeb9bc934791393cc346224699b07dd68486218c",
   "group": 2,
   "review": "Mathlib"
  },
@@ -26765,7 +26765,7 @@
   "labels": [
    "def:extensional-equivalence"
   ],
-  "sha256": "e09b3939307243f20d958a9f7ebb6e8f056bb97436e1c1b4a18ca4063ea11c91",
+  "sha256": "a676ddb052dc0e679c79612471bb09552cb2a40e63f50fca46d15241d377c2b7",
   "group": 2,
   "review": "Mathlib"
  },
@@ -26778,7 +26778,7 @@
   "labels": [
    "prop:pre-set-equivalence"
   ],
-  "sha256": "7582c57467fb40dcc5f73124235580e2425af03ca6ac6995f3f83b3565197d9e",
+  "sha256": "a83f9e1c88505ad71e722c50faf77659996ba20176cfbf54a2d09f69c6e4b512",
   "group": 2,
   "review": "Mathlib"
  },
@@ -26830,7 +26830,7 @@
   "labels": [
    "prop:pre-set-equivalence"
   ],
-  "sha256": "b40e915fce8d2f409994fae99c55b8ecc21c27f3ce34e569ea29573e5a186748",
+  "sha256": "959e28882b78f2d59220e25443408196481cd47063337ec32787574b563f34da",
   "group": 2,
   "review": "Mathlib"
  },
@@ -26843,7 +26843,7 @@
   "labels": [
    "prop:pre-set-equivalence"
   ],
-  "sha256": "4b23d676eb952abb324c7d80b10c31f10e97ccd49976e84a0a79091ee998fad4",
+  "sha256": "0c0ca9e9e9b38f2b40d6f781a5af53fa2468d0ebefd31a5be1b722d61e7faaa9",
   "group": 2,
   "review": "Mathlib"
  },
@@ -26856,7 +26856,7 @@
   "labels": [
    "def:extensional-equivalence"
   ],
-  "sha256": "b600211eb90e77cfb11af2280d04ddd8c5808a5d4826f9a13c15151ddf46312d",
+  "sha256": "552f5331109f12d242e75843c563861f3370bfe649728eae8910f78a492c8ec8",
   "group": 2,
   "review": "Mathlib"
  },
@@ -27261,7 +27261,7 @@
   "labels": [
    "def:pell-sequences"
   ],
-  "sha256": "a3729b2c0819718c452295cbc73cc14681bc192752e831d2ff0eb7b9d7e372cf",
+  "sha256": "e376f8a46eceb4144c7d1bb55d619509e67d4351799c9c15077b7697bba1d648",
   "group": 2,
   "review": "Mathlib"
  },
@@ -27354,7 +27354,7 @@
   "labels": [
    "prop:pell-basic"
   ],
-  "sha256": "3313a6f698e493952d55b3c68a072e8199a8f47dd44862de114426c3de4aae47",
+  "sha256": "ce0da97e44ba33b4511657fd74c013c8eb1a31f6188e4ced6e28df58096c4621",
   "group": 2,
   "review": "Mathlib"
  },
@@ -27459,7 +27459,7 @@
   "labels": [
    "prop:pell-basic"
   ],
-  "sha256": "d1bf61ab343d236049eda577a22721ecffbfb6e4061f4c2b1b5ea34d411fcebc",
+  "sha256": "e50c8f52c7b737746afc625edaf71b46a7472dd30b7b19f72adb55c236749b8d",
   "group": 2,
   "review": "Mathlib"
  },
@@ -27537,7 +27537,7 @@
   "labels": [
    "prop:pell-basic"
   ],
-  "sha256": "e9bc28fb82f0e356033818e666fb204dcbea577a808995d12e2e4a8f7f6b7a44",
+  "sha256": "aa09e7b9dc1df5dd34bbf430d522fd3e138e7e1dc82ce425437589feefc047e4",
   "group": 2,
   "review": "Mathlib"
  },
@@ -27550,7 +27550,7 @@
   "labels": [
    "prop:pell-basic"
   ],
-  "sha256": "8006dd8f44f8c5cbe9c240919f0ec4c4d2b3691363b451837050c98b667bda2d",
+  "sha256": "89331532e393a3be1005b536b0a73a6bd243978bf9c76bc5ea0d7472107ee26f",
   "group": 2,
   "review": "Mathlib"
  },
@@ -27563,7 +27563,7 @@
   "labels": [
    "prop:pell-basic"
   ],
-  "sha256": "be1e6396be82bbaeeb5f94a1be39c79d3188932926b29a52b4c0d5b22d9321d7",
+  "sha256": "657d8e60599c5506c150990ffce25b1f27ff68c847e3318683e8b2a43d9c2de1",
   "group": 2,
   "review": "Mathlib"
  },
@@ -28265,7 +28265,7 @@
   "labels": [
    "def:cylinder"
   ],
-  "sha256": "6ac445a04563d5b96150e47c1f7edab277394de6e233dd44f25b90667c71dde0",
+  "sha256": "0a0f0f893d11142e9ab2b7d0507ccb55dbbb6e916b102e85e30dad8beb1e90c8",
   "group": 2,
   "review": "Mathlib"
  },
@@ -28278,7 +28278,7 @@
   "labels": [
    "def:polish-space"
   ],
-  "sha256": "518464b7ec9bfd1647189138cf6a06727b02146d587dc9145dfeb57425a7078b",
+  "sha256": "bf7c3de87b947434eb19e79424441f6ca631d5eda27043e19926629c2ff08242",
   "group": 2,
   "review": "Mathlib"
  },
@@ -28330,7 +28330,7 @@
   "labels": [
    "prop:clopenable"
   ],
-  "sha256": "ab69edcf2fe20d146e4d42f09bc9a432c1c11103d827b4bb7d91cc40e16afa07",
+  "sha256": "8feb797eff60a09aa2397ef4319d66cf85720615780ba24231fc1355896f621d",
   "group": 2,
   "review": "Mathlib"
  },
@@ -28966,7 +28966,7 @@
   "labels": [
    "prop:primitive-recursive-closure"
   ],
-  "sha256": "79db683314400d9c4f8925d8363affd3e3fd6cc003b691337ace45dcf49302fe",
+  "sha256": "134983aea60e1d8aa1c70dec7ab4b4d7f0f103718ef5ab67686ac72b8d11768e",
   "group": 2,
   "review": "Mathlib"
  },
@@ -29307,7 +29307,7 @@
    "prop:primitive-recursive-closure",
    "prop:primitive-recursive-encoded"
   ],
-  "sha256": "4a7a3e8784ebfcaca24e49dd21fd4bde99ae8385645c3279845ce7eff10677dc",
+  "sha256": "2d09844139d661004cb4b7b5fe353fbe810bb58204c5a928e7f28a49c6c3d120",
   "group": 2,
   "review": "Mathlib"
  },
@@ -29321,7 +29321,7 @@
    "prop:primitive-recursive-closure",
    "prop:primitive-recursive-encoded"
   ],
-  "sha256": "af493faac45586d7949fb3655177f74bf383d2f14e30236f18a67ff6a63919c2",
+  "sha256": "c182e54ec732f2accda2d5128b2448d7b0025d433e924ef7298d981a02ed8501",
   "group": 2,
   "review": "Mathlib"
  },
@@ -29334,7 +29334,7 @@
   "labels": [
    "prop:computable-set-closure"
   ],
-  "sha256": "c8c1f3a1e808c8fd4bdc1c7b48ba20b2ae3a14a8833113847cb71e35461c02e4",
+  "sha256": "ab2c4077769122647f975c8b3b947ee00b38f4ee9612101effd53455f6b5692b",
   "group": 2,
   "review": "Mathlib"
  },
@@ -29348,7 +29348,7 @@
    "prop:primitive-recursive-closure",
    "prop:primitive-recursive-encoded"
   ],
-  "sha256": "a849fd06966f0b0e9dc3de0bd3c01fdccceb528593e06b3b54e02e736cf147ec",
+  "sha256": "96de548c282cda525a9fd9c37abeb8787a00ba8f6c9bb6cd396dff3296788863",
   "group": 2,
   "review": "Mathlib"
  },
@@ -29362,7 +29362,7 @@
    "prop:primitive-recursive-closure",
    "prop:primitive-recursive-encoded"
   ],
-  "sha256": "76fb69db0110bae3e47529eec1cc35429f0046dec6846ca3ffd699e4b2bf603b",
+  "sha256": "4ad75acd9f60daaf947bef1231af4fb41a8d86da559332b1f3c4238423ea4405",
   "group": 2,
   "review": "Mathlib"
  },
@@ -29927,7 +29927,7 @@
   "labels": [
    "def:regular-expression"
   ],
-  "sha256": "9f02c4c1dabc8ef5b95d6e9ab9bc64767d90ccea5f51b7b8fef8a71e036926b3",
+  "sha256": "f42130ea9aa18fa2a36a4b9708a1a48606315d0f3f6af66e679174d2e485ea9b",
   "group": 2,
   "review": "Mathlib"
  },
@@ -29940,7 +29940,7 @@
   "labels": [
    "def:regular-expression-derivative"
   ],
-  "sha256": "2afb7d91d3cb4a699d29ccb97fad389bc05ba46269ebb962944d6786c65bd570",
+  "sha256": "99e3ca7061e23f9d96d7f71a39db19f9a0e8064de05dbaf435332bad240a3cd7",
   "group": 2,
   "review": "Mathlib"
  },
@@ -29953,7 +29953,7 @@
   "labels": [
    "def:regular-expression"
   ],
-  "sha256": "0d1bef8c4f507ba5fae18a3bf9d0bbedd55e32dda3cbf0308dbc38e81890a283",
+  "sha256": "29fb329d166ee91115b35c2d544fbe6e027bdfde303c863631cff4a0898ac093",
   "group": 2,
   "review": "Mathlib"
  },
@@ -29966,7 +29966,7 @@
   "labels": [
    "def:regular-expression-derivative"
   ],
-  "sha256": "67b1e7b7c5400c18359ae3d36c820829bc050d53a75aca84db1732866ea85d2f",
+  "sha256": "38da2904cce1de393081a282a931801238dd204d651c5344e715a657c74648b2",
   "group": 2,
   "review": "Mathlib"
  },
@@ -29979,7 +29979,7 @@
   "labels": [
    "def:regular-expression"
   ],
-  "sha256": "d8aea04050fb82ccf2e4ffa514e3cc9b52ec37661a632292a978ca8a353cd9d0",
+  "sha256": "86cb536263865d6ea64f9c351dafb463e6d0347ca5ba8acca414474cad4e69a1",
   "group": 2,
   "review": "Mathlib"
  },
@@ -29992,7 +29992,7 @@
   "labels": [
    "prop:regular-expression-operations"
   ],
-  "sha256": "7fc3af1fe55b93d721e771beedf6e99cac90e7476b8b4c34d1f6540f5f78a122",
+  "sha256": "c81481626892b5af68c034ee9a3ce03255ba24fc3bc7ba792a739b283dd6849e",
   "group": 2,
   "review": "Mathlib"
  },
@@ -30005,7 +30005,7 @@
   "labels": [
    "prop:regular-expression-operations"
   ],
-  "sha256": "93438187ab1f2cc76ce45ea736bada3b50a4a6351178d9e90982502fe4992615",
+  "sha256": "e07cc93eda6b0c2aa8f639ecfbb795d14168efd635c47179c59da13bf7ffd5c6",
   "group": 2,
   "review": "Mathlib"
  },
@@ -30018,7 +30018,7 @@
   "labels": [
    "prop:regular-expression-derivative"
   ],
-  "sha256": "fa44c128e49c850c702cc325d6e13a5ed36481b143b6696ad4249a49e731d51f",
+  "sha256": "b43156d27e60e12aaa087c69bcd29c1c103c379bd8fe7bde4971cbb3fb5a8ab7",
   "group": 2,
   "review": "Mathlib"
  },
@@ -30057,7 +30057,7 @@
   "labels": [
    "cor:embedded-well-orders"
   ],
-  "sha256": "ba622cf52573afab37db0c6b6e1d4ed755af3e0fd58fc27a1ccfd0d066e29003",
+  "sha256": "7531d6833b7d3cb01a294851104912a076bce02890867345fddd91b33b77bf75",
   "group": 2,
   "review": "Mathlib"
  },
@@ -30109,7 +30109,7 @@
   "labels": [
    "def:relation-closures"
   ],
-  "sha256": "81bd9eddd44030f90000cac5044c77c7cfe0bc3b8a19b77c283c242e7e3404b9",
+  "sha256": "c631f69b716f9c57ab0941606536bdd1cc567f6cb102c0fc84784ed909e0c17f",
   "group": 2,
   "review": "Mathlib"
  },
@@ -30122,7 +30122,7 @@
   "labels": [
    "def:relation-closures"
   ],
-  "sha256": "8fb2be5498f3b3ce40800229aa2de43fe1213bb3e9033066d2eff2bae65ae6cb",
+  "sha256": "ef040378146f6e9932c753d1766dde398c188e8144cdf8fc7562eae1735ffc40",
   "group": 2,
   "review": "Mathlib"
  },
@@ -30279,7 +30279,7 @@
    "prop:confluence-conversion",
    "prop:relation-closures"
   ],
-  "sha256": "633ea49f4b8a5040e76429243d27009874a74417d54c0a6f3d92965cdc3a4e0c",
+  "sha256": "c7b6949acffefd6bba89a0e91ad9fed899f60c4df28ef7106ac99ab8099c3827",
   "group": 2,
   "review": "Mathlib"
  },
@@ -31375,7 +31375,7 @@
   "labels": [
    "def:simulation-transition-systems"
   ],
-  "sha256": "8d51a1bd97650426146b9fa061c5cd60b38f4fda3cca6149ce40ec5b50cb68e9",
+  "sha256": "f49db97fca53a9e6805a51b1162a5deb1e85bb4209ca14ed973aa65eccff5f96",
   "group": 2,
   "review": "Mathlib"
  },
@@ -31805,13 +31805,13 @@
  {
   "decl": "Subgroup.isMulCommutative_topologicalClosure",
   "source": "mathlib",
-  "file": "Mathlib/Algebra/HierarchyDesign.lean",
+  "file": "Mathlib/Topology/Algebra/Group/Subgroup.lean",
   "kind": "instance",
-  "line": 310,
+  "line": 118,
   "labels": [
    "prop:extension-of-identities"
   ],
-  "sha256": "e0d1a9676eb54db5c4f3f8658910c34d75affefe9bf41c6d991b32e8a98c77a1",
+  "sha256": "14966f7f7567d8ffc47655ea2c7dababd588274e13389e7cd9af2889cbb3638d",
   "group": 2,
   "review": "Mathlib"
  },
@@ -32306,7 +32306,7 @@
   "labels": [
    "def:polish-space"
   ],
-  "sha256": "ad8054a1f8c437c68da08ca13e17b73c5482c1e1f52de4abc25b63f14ecf4666",
+  "sha256": "2dff49c370fc213f637f43796f28a3b47b0e10abbcbda08ed7d6201b7c661c5f",
   "group": 2,
   "review": "Mathlib"
  },
@@ -32554,7 +32554,7 @@
   "labels": [
    "thm:sequence-functions-stack-machines"
   ],
-  "sha256": "ca0b0601eb3b127e30a5c1121ef846f13a93ad1eee1ba1559b165a256c45470c",
+  "sha256": "f95c527020b5f5d1b3929ebd51fe4f65c19bf2c17fdf5b0f1cd0761009307a52",
   "group": 2,
   "review": "Mathlib"
  },
@@ -32567,7 +32567,7 @@
   "labels": [
    "def:turing-computable-function"
   ],
-  "sha256": "d0296d7c1032770bfb236e0ec3a48c26543873396cad180339f0b6b18bd43411",
+  "sha256": "30393a0e6492685d1a8b64549c7034f99dd738dda359406d5ef07f3c725eb58d",
   "group": 2,
   "review": "Mathlib"
  },
@@ -32634,7 +32634,7 @@
   "labels": [
    "def:turing-machine"
   ],
-  "sha256": "e7a58dd668ac9fabb2d70c143aefc9fb1505856ecdd5c05ce2dd99becb0d5500",
+  "sha256": "4819bf81e9e7f7f3d6da665c6d1ff5fff4751be58f3d255d0ff7a22c4f5079ef",
   "group": 2,
   "review": "Mathlib"
  },
@@ -32647,7 +32647,7 @@
   "labels": [
    "prop:turing-machine-states"
   ],
-  "sha256": "9f0cbd53ef83bfe45e8146bab647a95434316996245f298d2fde173c8e078ee5",
+  "sha256": "9de30d001574542f06e9a65e711da0b363ea1eaae2d8d7351bbf7006efccba1b",
   "group": 2,
   "review": "Mathlib"
  },
@@ -32673,7 +32673,7 @@
   "labels": [
    "prop:turing-machine-states"
   ],
-  "sha256": "923307f6b1f3ddb72d4446fe32c7e6264df9ca7745e60b06941f605c4b55127b",
+  "sha256": "409ec16df9584d7a692930427092831974cd779245e3cbb1cc93b243ac6a69df",
   "group": 2,
   "review": "Mathlib"
  },
@@ -32686,7 +32686,7 @@
   "labels": [
    "def:turing-machine"
   ],
-  "sha256": "e0e74cacd288742101f455d6e5836818b6ad7fe9d3b75f6e9d43756884929fb5",
+  "sha256": "16d756f84c3480c1f61d1424450ba3215e5d76e9685d43774002a3a14d1ea3a4",
   "group": 2,
   "review": "Mathlib"
  },
@@ -32764,7 +32764,7 @@
   "labels": [
    "prop:turing-to-program-machine"
   ],
-  "sha256": "7ee3bfc86c0825c9ff8b6ea643700a2e79dab1939b2bb4acdde87ccc5e3acec5",
+  "sha256": "49d03c2197399e582d753308764d53e98891405c3bb60700aef6c123d497bf40",
   "group": 2,
   "review": "Mathlib"
  },
@@ -32777,7 +32777,7 @@
   "labels": [
    "prop:turing-to-program-machine"
   ],
-  "sha256": "e4cf62c5c5d8918cb8e8a96fb27139de39246e017d4bdbbf5c793759f1d42d6d",
+  "sha256": "9844d642eb942f71461cde6c2036864696544c77eb5313e68df0fd347ebf501d",
   "group": 2,
   "review": "Mathlib"
  },
@@ -32817,7 +32817,7 @@
   "labels": [
    "def:program-machine"
   ],
-  "sha256": "6586d04f946df35640855f0fee02f440e4d7d214ea3436c7eb03dbbafc87df7f",
+  "sha256": "6a943ee0d2e60506528157e06039173ef0185818bd4ad6785e9be221530f08fd",
   "group": 2,
   "review": "Mathlib"
  },
@@ -32856,7 +32856,7 @@
   "labels": [
    "def:program-machine"
   ],
-  "sha256": "ad46d083a3f81ae9fd90080ccbfe455e20b34d328f578a943f6f8b58f49350d7",
+  "sha256": "c2a0f069682707b59510ea2759df6ac95b5c35b3e2aa2f1bec4aa4977ce66968",
   "group": 2,
   "review": "Mathlib"
  },
@@ -32869,7 +32869,7 @@
   "labels": [
    "def:program-machine"
   ],
-  "sha256": "8ab9e79f188d5696c60360a08cf12612d67d2dd5ed047e2a6530430dffd4b210",
+  "sha256": "2ff74e6633b2c8db0bdc77073f2fb2dfc7bfdba0afc59073e1be8555d48c8173",
   "group": 2,
   "review": "Mathlib"
  },
@@ -32882,7 +32882,7 @@
   "labels": [
    "prop:program-to-turing-machine"
   ],
-  "sha256": "bbc206a286dfb509f8b38157abd87cb933fa2a7909da3da7befbb992dad0b423",
+  "sha256": "adf9417db7c62669cbe5c27c8c1c0d70185a5901b0a8e84ef70057c2e4da9b06",
   "group": 2,
   "review": "Mathlib"
  },
@@ -32895,7 +32895,7 @@
   "labels": [
    "prop:program-to-turing-machine"
   ],
-  "sha256": "ecca1299da0c0289e1d253ad2a559c580dc4f718025a539fa504aefc37ed371f",
+  "sha256": "a6b35a8805de8eea6ca9581e7377c5ad12f306d71fd53defd05eb038c982ce52",
   "group": 2,
   "review": "Mathlib"
  },
@@ -32975,7 +32975,7 @@
   "labels": [
    "prop:two-letter-alphabet"
   ],
-  "sha256": "a08e55b1b5bb49e799ab675676be2ae38e3c433728247a887a4b4c8c645e71ee",
+  "sha256": "93ebe20ea45f2d281c726d9bcf92ac49bfdfa280a277437a888fb0245e3765a7",
   "group": 2,
   "review": "Mathlib"
  },
@@ -32988,7 +32988,7 @@
   "labels": [
    "prop:two-letter-alphabet"
   ],
-  "sha256": "e6fe14bd500666cc73b4fd0833e387bcd55b63ec5c8a1a74a19d114ac7445436",
+  "sha256": "5a492c3037beae91287238fab67d65933400883c681c8489a646599853ac517a",
   "group": 2,
   "review": "Mathlib"
  },
@@ -33053,7 +33053,7 @@
   "labels": [
    "def:stack-machine"
   ],
-  "sha256": "a82feb164567d7f66b69a737c9f6550ec6e172ade9251800e3e681cb7d179c81",
+  "sha256": "ef57505b116bbc5b45244759e1bb3719a455f2536d4f103802a4f4c1af0ea70f",
   "group": 2,
   "review": "Mathlib"
  },
@@ -33092,7 +33092,7 @@
   "labels": [
    "def:stack-machine"
   ],
-  "sha256": "5f8653c1d9f8ef376be69373b44e47123da13f3810c6e888b9a2ed8f24f251fa",
+  "sha256": "a37ff7dffbd5b6fb1702ecf9680fb83468d662e031bfe30d61ea854f1fa4fc41",
   "group": 2,
   "review": "Mathlib"
  },
@@ -33105,7 +33105,7 @@
   "labels": [
    "def:stack-machine"
   ],
-  "sha256": "6da62683163665d9da5da461150ab0f9cebe03efb8ec478fc1ab885a213b24d7",
+  "sha256": "7caefc87ae333263242a8471399e3ec5c20be7d8592376b8492fb4421e4e713c",
   "group": 2,
   "review": "Mathlib"
  },
@@ -33157,7 +33157,7 @@
   "labels": [
    "prop:stack-to-program-machine"
   ],
-  "sha256": "fbb07c7ff48304659627bdabc9ece73cf8a0e00d73d67d583e5e70e8d695b08e",
+  "sha256": "2bca89afb7e8e1677d288049da0b3cba83353bbfed2d26776d8b8db2fc803b6a",
   "group": 2,
   "review": "Mathlib"
  },
@@ -33170,7 +33170,7 @@
   "labels": [
    "prop:stack-to-program-machine"
   ],
-  "sha256": "e160edc105ab61701fe18f9085dcee7b0659fae127095bdcfffc12c813142ead",
+  "sha256": "89534852a9dab98bcb1457f024f5c759bcecd9fdede87f1ed4d81005391fd238",
   "group": 2,
   "review": "Mathlib"
  },
@@ -33277,7 +33277,7 @@
   "labels": [
    "def:turing-machine"
   ],
-  "sha256": "80ce421fc2c58840e6dad6d7fac1608a2dbe728f3c0f2589581fd23c4cdac247",
+  "sha256": "050619921bea58b7aef5acce7f1f776b12a0737706cc458c0f703f48f4df80c1",
   "group": 2,
   "review": "Mathlib"
  },
@@ -33290,7 +33290,7 @@
   "labels": [
    "def:turing-machine"
   ],
-  "sha256": "4e4ba90e0e20634a74911d954edd14874212a0b38fe674a5320c268eeda4d4af",
+  "sha256": "994562eae30e26995257dd3280d155ca0687b205b767cd4e492b5ebac67b8df4",
   "group": 2,
   "review": "Mathlib"
  },
@@ -33316,7 +33316,7 @@
   "labels": [
    "def:sequence-functions"
   ],
-  "sha256": "9891d69f0a2f01a2184fd7a68759fca90e6d24cc093648f2b5b724becbe6fcfd",
+  "sha256": "2c1f8f71ddd9663ba7c73b07f8b40713fca31d90b0c093c83df54d97cff5c374",
   "group": 2,
   "review": "Mathlib"
  },
@@ -33368,7 +33368,7 @@
   "labels": [
    "def:sequence-functions"
   ],
-  "sha256": "114cbfba1d02fbe1ce2da1e66886a0c255f192158bb22f2110636f8185207764",
+  "sha256": "8d61f0fff00852405980a07f3624fe291d69ae459017aaac69b1f2124e2e8e0f",
   "group": 2,
   "review": "Mathlib"
  },
@@ -34778,7 +34778,7 @@
   "labels": [
    "prop:hereditary-classes"
   ],
-  "sha256": "92d3f46181d3668285401e57afc3076288641ad419d43de3a34e2049249028c6",
+  "sha256": "978d110ca8109ac77b133b1b80b204c2ec7712431c6ba2f7577379832f38081d",
   "group": 2,
   "review": "Mathlib"
  },
@@ -35225,7 +35225,7 @@
   "labels": [
    "thm:von-neumann-hierarchy"
   ],
-  "sha256": "2419d973022427d50afe28b36cbdce5853eae3f29f0dc370fe55704f8e93c09b",
+  "sha256": "dd52a1b2b8b02fe1351d003cb94d5bd960c5d341feeac5094053eb6f6981621b",
   "group": 2,
   "review": "Mathlib"
  },
@@ -35698,7 +35698,7 @@
   "labels": [
    "thm:von-neumann-hierarchy"
   ],
-  "sha256": "9b0bc54346ba773c28b9b479d40455e5d7d52361a52e2ad8a474b5180c8c02f5",
+  "sha256": "b5f4e9adb7b36353db1e8f7b86041ebcf24d43449af4e95cef72a32773d7693b",
   "group": 2,
   "review": "Mathlib"
  },
@@ -35725,7 +35725,7 @@
   "labels": [
    "thm:von-neumann-hierarchy"
   ],
-  "sha256": "2c13aa065a3b82fddce53dec10f8770a1cc652b6cf5d7a3e2ac92f349f0709af",
+  "sha256": "73e4ccc7a9b1131c984b7b6c61b77c9102ff8133932b8d5abd9c8270e8ab3b03",
   "group": 2,
   "review": "Mathlib"
  },
@@ -35738,7 +35738,7 @@
   "labels": [
    "def:von-neumann-hierarchy"
   ],
-  "sha256": "3d1c08ee3c690cd384410a55179c47ea989275a6349c90569a07c4cfd8ef97c6",
+  "sha256": "7b4d2c8b283adf93b533d57ff7282c80421860c5ce3d7c7353279eb8c27e5062",
   "group": 2,
   "review": "Mathlib"
  },
@@ -35856,7 +35856,7 @@
   "labels": [
    "def:ackermann-function"
   ],
-  "sha256": "95011557dc0496dde4aee8a8730aa8ff08755930c45d59751fa7401312513a04",
+  "sha256": "41a1ff1ccd03312950e65668732fd8378195a5ded2adf5672f6ca9352bf7b527",
   "group": 2,
   "review": "Mathlib"
  },
@@ -35882,7 +35882,7 @@
   "labels": [
    "prop:ackermann-function-basic"
   ],
-  "sha256": "7ee03ec87704e2ef81a97c41f39ebf969244c3c1326d3c3a18717fa1bddc1aec",
+  "sha256": "0694360bd620cf5149e5c7502d8ba40526277499bf81f2cfa9d9594cf2d43c48",
   "group": 2,
   "review": "Mathlib"
  },
@@ -35935,7 +35935,7 @@
   "labels": [
    "prop:ackermann-function-basic"
   ],
-  "sha256": "9e3f9acd603a4df32fb60bd1efe06e894edc8678ec6296502c4aac061c1115ed",
+  "sha256": "6122bd4c4bb66af90be52421f074ef036a2320e154661cf5a437ba8968b280b8",
   "group": 2,
   "review": "Mathlib"
  },
@@ -36312,7 +36312,7 @@
   "labels": [
    "prop:countably-generated"
   ],
-  "sha256": "ee31932223dcbfee42b3bafcf0280dbfa914c19de8051e44a4cfbdc67cebb66a",
+  "sha256": "f5658bae18ea13cc66a294837caac0d73e7f823585f50871aa957416aefb5183",
   "group": 2,
   "review": "Mathlib"
  },
@@ -36521,7 +36521,7 @@
   "labels": [
    "prop:many-one-join"
   ],
-  "sha256": "b616615bf71efe08217bac49c334721ffc43de1baa3924daffaac44d13b0e1b0",
+  "sha256": "4a4aab43930be2510730281b307c870b49e4ffe49b14b9271fd399a258ce1fb4",
   "group": 2,
   "review": "Mathlib"
  },
@@ -37291,7 +37291,7 @@
   "labels": [
    "thm:jacobson-density"
   ],
-  "sha256": "3642b1054fe59febf50aca15454f4484fdd9b8b0612b7f2b9405074a27326876",
+  "sha256": "f6f8073eac7dd0a3d7a92fdaa3f73a00dac754562397ebd7497d42629f791475",
   "group": 2,
   "review": "Mathlib"
  },
@@ -37382,7 +37382,7 @@
   "labels": [
    "prop:countably-generated"
   ],
-  "sha256": "c021f14fced8673ccee61969d77963a3254a3419cb9e2d67b992ae72a9ffa3a8",
+  "sha256": "7507e492b6bb662853374cd7193d5e9c4d098168169dccb34a17cc02c7a3698b",
   "group": 2,
   "review": "Mathlib"
  },
@@ -37733,7 +37733,7 @@
   "labels": [
    "def:cantor-set"
   ],
-  "sha256": "e04f1df7e0dcc30472d12d4eb007284fd6171b422022a8cd9dd6045935aa2b75",
+  "sha256": "e178f61acd1ebc3a3bd048767b9266f4715c691615a3758c70128bb8aaa14bbf",
   "group": 2,
   "review": "Mathlib"
  },
@@ -38058,7 +38058,7 @@
   "labels": [
    "def:standard-borel"
   ],
-  "sha256": "4d63854dace74f2a23b19fdcbbcd6bb0475fd1cbe59cf1baf798d8c7312b7721",
+  "sha256": "6fbe64decbbe192175a53c665de21294e743e5a7c1fc3e62c8faa8ab52e4bd45",
   "group": 2,
   "review": "Mathlib"
  },
@@ -38162,7 +38162,7 @@
   "labels": [
    "def:epsilon-automaton"
   ],
-  "sha256": "68752374cd8295b99d15c7182c2ec8dac91d5f8fd4d20216612e2b1be82d8bcc",
+  "sha256": "757a775f84c6fa337bf6abbb72707f6ffef839d697eb1090a5d56b9344f3187a",
   "group": 2,
   "review": "Mathlib"
  },
