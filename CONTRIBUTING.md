@@ -111,8 +111,9 @@ old ones, help them find the right page and understand it.
 * **Keep addresses and labels.** Other sites link to them. If a file has to be moved or
   renamed, add its old address to `legacy/moved-pages.tsv`. To split an entry, keep its
   file, title and labels for one part, give the other part a new file, and add the two
-  pages to `legacy/split-pages.tsv`, which sends links to the statements that moved on
-  to their new page.
+  pages and each verified moved fragment to `legacy/split-pages.tsv` (old page,
+  destination page, exact fragment). Compare the published HTML from both versions;
+  unknown fragments stay on the original page. Test actual navigation before merging.
 
 The rest is written by the build, so do not add it by hand: descriptions taken from the
 opening, dates of the last change, the sitemap, the Markdown copies, the data of the

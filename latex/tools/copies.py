@@ -143,7 +143,19 @@ class Copies:
                 cited.update(dict.fromkeys(keys))
                 return "[" + ", ".join(keys) + "]"
             if kind == "eq":
-                return f"({self.equations.get(stem, {}).get(layout.myst_id(arg), arg)})"
+                key = layout.myst_id(arg)
+                local = self.equations.get(stem, {})
+                if key in local:
+                    return f"({local[key]})"
+                # An entry split can turn a local equation reference into a
+                # cross-entry one. Equation numbers are page-local: link the
+                # number to its owning entry, rather than emitting a raw label.
+                matches = [(owner, numbers[key]) for owner, numbers in self.equations.items()
+                           if key in numbers]
+                if len(matches) == 1:
+                    owner, number = matches[0]
+                    return f"[({number})]({address(owner, key)})"
+                return f"({arg})"
             named = re.fullmatch(r"(.*?)\s*<([^<>]+)>", arg, re.S)
             name, to = self.target(named.group(2) if named else arg, stem)
             return f"[{named.group(1) if named else name}]({to})"

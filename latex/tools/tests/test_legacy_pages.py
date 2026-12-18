@@ -1,58 +1,127 @@
-"""Tests of latex/tools/legacy_pages.py: the anchors that leave a page when its entry
-is split (legacy/split-pages.tsv).
-
-Run with ``python3 -m unittest discover -s latex/tools/tests -p 'test_*.py'``.
-"""
+"""Regression tests for the explicit split-anchor manifest."""
 import sys
+import subprocess
+import json
+import re
 import tempfile
 import unittest
 from pathlib import Path
 from unittest import mock
-
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "latex" / "tools"))
-
-import legacy_pages  # noqa: E402
-
+import legacy_pages
 PAGE = '<html><head><title>Old</title></head><body><p id="kept">x</p></body></html>'
-
+NEW = '<html><head></head><body><p id="moved">m</p><p id="equation">e</p></body></html>'
 
 class SplitPages(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
         base = Path(self.tmp.name)
         self.root, self.site = base / "repo", base / "site"
         (self.root / "legacy").mkdir(parents=True)
-        (self.root / "legacy" / "split-pages.tsv").write_text(
-            "# comment\n/area/old\t/area/new\n/latex/sec-old.html\t/latex/sec-new.html\n"
-            "/area/gone\t/area/new\n")
-        for path in ("area/old/index.html", "latex/sec-old.html"):
-            (self.site / path).parent.mkdir(parents=True, exist_ok=True)
-            (self.site / path).write_text(PAGE)
-
-    def tearDown(self):
-        self.tmp.cleanup()
+        self.table = self.root / "legacy" / "split-pages.tsv"
+        self.table.write_text("/area/old/\t/area/new/\tmoved\n/area/old/\t/area/new/\tequation\n"
+                              "/latex/sec-old.html\t/latex/sec-new.html\tmoved\n")
+        for path, body in (("area/old/index.html", PAGE), ("latex/sec-old.html", PAGE),
+                           ("area/new/index.html", NEW), ("latex/sec-new.html", NEW)):
+            p = self.site / path
+            p.parent.mkdir(parents=True, exist_ok=True)
+            p.write_text(body)
 
     def run_it(self):
         with mock.patch.object(legacy_pages, "ROOT", self.root):
             return legacy_pages.split_pages(self.site)
 
-    def test_the_old_pages_send_missing_anchors_on(self):
+    def test_explicit_routes_body_unchanged_idempotence(self):
         self.assertEqual(self.run_it(), 2)
-        myst = (self.site / "area/old/index.html").read_text()
-        latex = (self.site / "latex/sec-old.html").read_text()
-        self.assertIn('location.replace("/area/new/"+location.hash)', myst)
-        self.assertIn('location.replace("/latex/sec-new.html"+location.hash)', latex)
-        # in the head, and the body is untouched, so the page still hydrates
-        self.assertLess(myst.index("<script>"), myst.index("</head>"))
-        self.assertTrue(myst.endswith('<body><p id="kept">x</p></body></html>'))
-        self.assertFalse((self.site / "area/gone").exists())
-
-    def test_running_twice_adds_the_script_once(self):
-        self.run_it()
+        text = (self.site / "area/old/index.html").read_text()
+        self.assertIn('"moved": "/area/new/"', text)
+        self.assertIn('"equation": "/area/new/"', text)
+        self.assertNotIn('"kept":', text)
+        self.assertTrue(text.endswith('<body><p id="kept">x</p></body></html>'))
         self.assertEqual(self.run_it(), 0)
-        self.assertEqual((self.site / "area/old/index.html").read_text().count("<script>"), 1)
+        self.assertEqual(text.count(legacy_pages.SPLIT_MARKER), 1)
 
+    def test_script_destination_behavior(self):
+        self.run_it()
+        html = (self.site / "area/old/index.html").read_text()
+        script = re.search(r'<script id="mm-split-anchor-redirect">(.*?)</script>', html).group(1)
+        # Execute the exact injected script, not a second implementation of it.
+        driver = r"""
+const vm = require('node:vm');
+const assert = require('node:assert/strict');
+const script = JSON.parse(process.argv[1]);
+for (const [hash, query, present, event, expected] of [
+    ['', '', [], 'DOMContentLoaded', null],
+    ['#kept', '', ['kept'], 'DOMContentLoaded', null],
+    ['#unknown', '', [], 'DOMContentLoaded', null],
+    ['#%ZZ', '', [], 'DOMContentLoaded', null],
+    ['#moved', '?q=1', [], 'DOMContentLoaded', '/area/new/?q=1#moved'],
+    ['#m%6Fved', '', [], 'DOMContentLoaded', '/area/new/#m%6Fved'],
+    ['#equation', '', [], 'hashchange', '/area/new/#equation'],
+    ['#moved', '', ['moved'], 'DOMContentLoaded', null],
+    ['#constructor', '', [], 'DOMContentLoaded', null],
+]) {
+    const listeners = {};
+    let actual = null;
+    const context = {
+        document: {addEventListener: (e, f) => listeners[e] = f,
+                   getElementById: id => present.includes(id) ? {} : null},
+        window: {addEventListener: (e, f) => listeners[e] = f},
+        location: {hash, search: query, replace: url => actual = url},
+    };
+    vm.runInNewContext(script, context);
+    listeners[event]();
+    assert.equal(actual, expected, hash);
+}
+"""
+        subprocess.run(["node", "-e", driver, json.dumps(script)], check=True)
+
+    def test_proofs_alias_preserves_query_and_chooses_fragment_base(self):
+        path = self.site / "alias.html"
+        legacy_pages.forward(path, "/area/new/#intro", "/area/old/", "sec-proofs-old")
+        script = re.search(r'<script>(.*?)</script>', path.read_text()).group(1)
+        driver = r"""
+const vm = require('node:vm');
+const assert = require('node:assert/strict');
+const script = JSON.parse(process.argv[1]);
+for (const [hash, expected] of [
+    ['', 'https://modernmath.com/area/new/?q=1#intro'],
+    ['#sec-proofs-old', 'https://modernmath.com/area/new/?q=1#intro'],
+    ['#moved', 'https://modernmath.com/area/old/?q=1#moved'],
+    ['#kept', 'https://modernmath.com/area/old/?q=1#kept'],
+    ['#%ZZ', 'https://modernmath.com/area/old/?q=1#%ZZ']
+]) {
+    let result=null;
+    vm.runInNewContext(script, {location:{hash,search:'?q=1',replace:v=>result=v}});
+    assert.equal(result,expected);
+}
+"""
+        subprocess.run(["node", "-e", driver, json.dumps(script)], check=True)
+
+    def test_missing_target_and_retained_anchor_fail(self):
+        self.table.write_text("/area/old/\t/area/new/\tunknown\n")
+        with self.assertRaisesRegex(ValueError, "unique"):
+            self.run_it()
+        self.table.write_text("/area/old/\t/area/new/\tkept\n")
+        with self.assertRaisesRegex(ValueError, "unique"):
+            self.run_it()
+
+    def test_duplicate_target_fails(self):
+        p = self.site / "area/new/index.html"
+        p.write_text(NEW.replace("</body>", '<p id="moved">duplicate</p></body>'))
+        with self.assertRaisesRegex(ValueError, "unique"):
+            self.run_it()
+
+    def test_missing_file_or_duplicate_rule_fails(self):
+        self.table.write_text("/area/old/\t/area/gone/\tmoved\n")
+        with self.assertRaisesRegex(ValueError, "Missing split page"):
+            self.run_it()
+        rule = "/area/old/\t/area/new/\tmoved\n"
+        self.table.write_text(rule * 2)
+        with self.assertRaisesRegex(ValueError, "Ambiguous"):
+            self.run_it()
 
 if __name__ == "__main__":
     unittest.main()
