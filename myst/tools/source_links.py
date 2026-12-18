@@ -11,7 +11,8 @@ not need to maintain it. Running the script twice does nothing the second time.
 The footer is folded, in a dropdown that stays in the page for programs and that readers open
 when they want it. When an entry ends with a note on its formalisation, after the line
 `% formalisation-note` (where it was moved from the opening on 18 December 2026), the note goes
-into the same dropdown, first.
+into the same dropdown, first. The references, which the theme writes after the page, are
+hidden while the dropdown is closed (myst/encyclopaedia.css), so that they open with it.
 
 Usage: python3 tools/source_links.py        (from the myst/ folder or anywhere)
 """
@@ -33,6 +34,7 @@ BRANCH = "main"
 # A MyST comment: mystmd prints an HTML comment as text.
 MARK = "% source-links"
 NOTE = "% formalisation-note"
+FOOT = "mm-page-foot"
 
 
 def links(path):
@@ -71,10 +73,13 @@ def main():
                        f"[the data of all statements](#sec-copies-for-programs).\n")
         footer += (f"\n*Licence of the text and the figures:* [{layout.LICENCE}]({layout.LICENCE_URL}). "
                    f"[How to reuse them](#sec-licence).\n")
-        title = "Formalisation, source and licence" if note else "Source and licence"
+        title = ("Formalisation, source, licence and references" if note
+                 else "Source, licence and references")
         body = (f"{note}\n\n" if note else "") + footer
-        # A block in the note (a code fence) is fenced with backticks, so three colons close it.
-        footer = f"\n\n{MARK}\n\n---\n\n:::{{dropdown}} {title}\n\n{body.rstrip()}\n:::\n"
+        # The div marks the dropdown for encyclopaedia.css, which also hides the references
+        # (written by the theme after the page) while the dropdown is closed.
+        footer = (f"\n\n{MARK}\n\n---\n\n::::{{dropdown}} {title}\n\n:::{{div}}\n:class: {FOOT}\n\n"
+                  f"{body.rstrip()}\n:::\n::::\n")
         page.write_text(text.rstrip("\n") + footer)
     print(f"Added source links to {added} of {len(pages)} pages")
 

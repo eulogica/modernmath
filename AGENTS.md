@@ -237,7 +237,7 @@ Where an entry is formalised, the note that says where (the files of Mathlib or 
 library, their authors, what is not formalised) is not in the opening: it ends the entry,
 in both sources, after a line `% formalisation-note`. On the MyST site
 `myst/tools/source_links.py` puts it, folded, in the dropdown at the foot of the page,
-with the source links, the date and the licence; in the LaTeX version it is the last
+with the source links, the date and the licence, and the references open and close with it; in the LaTeX version it is the last
 paragraph of the entry.
 See `msc/README.md`, which also
 gives the licence of MSC2020 (CC BY-NC-SA 4.0).
