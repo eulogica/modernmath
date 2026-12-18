@@ -610,8 +610,9 @@ way upstream").
   guide describes both for their readers ("Copies for programs"): a change of the form of
   the data needs a new `FORMAT` there and a change of the guide. The build fails on a
   reference to nothing or a statement without a text in the MyST files.
-* The text, the figures and the data are under CC BY 4.0 (`LICENSE`; the README says what it
-  does not cover). `layout.LICENCE` and `layout.LICENCE_URL` name it for the pages, the copies
+* The text, the figures and the data are under CC BY 4.0 (`LICENSE`), the programs and the
+  Lean code under the Apache License 2.0 (`LICENSE-APACHE`); the README says what neither
+  covers. Copy code from elsewhere only if its licence allows it, with its notice. `layout.LICENCE` and `layout.LICENCE_URL` name it for the pages, the copies
   and the data, `project.license` in `myst/myst.yml` for the theme. Do not bring in text or
   figures from works whose licence does not allow it.
 * `latex/tools/dates.py` reads from the history when the text of each entry last changed
