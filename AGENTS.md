@@ -188,14 +188,16 @@ search of the site lead readers to it. Read it before writing. In short:
 * **An entry stays under 2 MB as a page**, the part that Google reads: a MyST file under
   250 KB, split by topic before 330 KB (`wc -c myst/<area>/<entry>.md`; the page is about
   six times the file). Never add to an entry that is over the limit: put the new material
-  in an entry of its own topic. On 17 December 2026 one entry is over it,
-  `46-functional-analysis/54-dynamical-length-cartan-pairs`, and three are
-  close to it: 51, 56 and 58 of the same area.
+  in an entry of its own topic. On 18 December 2026 no entry is over it, and five are
+  close to it: 51, 54, 56, 58 and 73 of `46-functional-analysis` (54 and 73 are the two
+  halves of a split entry: see `legacy/split-pages.tsv`).
 * The title is the usual name of the topic; the first sentence says what the topic is and
   makes sense alone, in plain text of at most 300 characters, or the front matter has a
   `description`; named results carry their name, on one line.
-* Addresses and labels are permanent: a moved, renamed or split file gets a line in
-  `legacy/moved-pages.tsv`.
+* Addresses and labels are permanent: a moved or renamed file gets a line in
+  `legacy/moved-pages.tsv`; when an entry is split, the part that keeps its title keeps
+  its file, the labels keep their names, and a line in `legacy/split-pages.tsv` sends
+  links to the anchors that moved on to the new entry.
 * What tells search engines about a page (title, description, canonical address, dates,
   sitemap, `noindex`, Markdown copy, licence) is written by the build, and tested in
   `latex/tools/tests/test_search_signals.py` and `test_copies.py`. Change the tools, never

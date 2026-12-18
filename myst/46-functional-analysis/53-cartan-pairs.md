@@ -183,7 +183,7 @@ mutual distance $2$; the commutator with the subalgebra controls the distance to
 (metric normality); and an automorphism preserving a Cartan subalgebra that is
 close to an inner automorphism is implemented by a unitary close to a unitary
 normaliser (normaliser correction). These properties underlie the relative lengths
-of [](#sec-dynamical-length-cartan-pairs).
+of [](#sec-relative-lengths-cartan-pairs).
 
 :::{prf:definition} Relative symmetry groups
 :label: def-cp-relative-groups
