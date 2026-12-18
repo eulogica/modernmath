@@ -79,25 +79,34 @@ def reach (env : Environment) (cache : IO.Ref (Std.HashMap Name (Array Name)))
 def main : MetaM Unit := do
   let env ← getEnv
   let text ← IO.FS.readFile "decls.txt"
-  let wanted := (text.splitOn "\n").filter (· ≠ "") |>.map String.toName
+  let spellings := (text.splitOn "\n").filter (· ≠ "")
+  let wanted := spellings.map String.toName
   let targets : NameSet := wanted.foldl (·.insert ·) {}
+  -- Lean may print an escaped identifier (e.g. «structure») without the
+  -- delimiters used by formal/links. Preserve the requested spelling as the
+  -- key, including for dependency edges, so the two JSON inventories join.
+  let targetSpellings : Std.HashMap Name String :=
+    spellings.foldl (fun m s => m.insert s.toName s) {}
+  if targetSpellings.size != spellings.length then
+    throwError "Multiple linked spellings identify the same Lean declaration"
   let cache ← IO.mkRef ({} : Std.HashMap Name (Array Name))
   let mut entries : Array (String × Json) := #[]
   let mut missing : Array String := #[]
-  for n in wanted do
+  for spelling in spellings do
+    let n := spelling.toName
     match env.find? n with
-    | none => missing := missing.push n.toString
+    | none => missing := missing.push spelling
     | some c =>
       let sig ← PrettyPrinter.ppSignature n
       let axioms ← collectAxioms n
       let linked ← reach env cache targets n
       let direct := (refs env c).foldl (fun (acc : Array Name) m =>
         if named env m && !acc.contains m && m != n then acc.push m else acc) #[]
-      entries := entries.push (n.toString, Json.mkObj [
+      entries := entries.push (spelling, Json.mkObj [
         ("lean_kind", Json.str (kindOf c)),
         ("signature", Json.str (toString sig.fmt)),
         ("axioms", toJson (axioms.map (·.toString))),
-        ("uses_linked", toJson (linked.map (·.toString))),
+        ("uses_linked", toJson (linked.map (fun n => targetSpellings[n]!))),
         ("uses", toJson ((direct.extract 0 80).map (·.toString)))])
   IO.FS.writeFile "out.json" (Json.mkObj [
     ("declarations", Json.mkObj entries.toList),

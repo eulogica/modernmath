@@ -56,10 +56,11 @@ def native():
     authors), which the sites show with it."""
     out = []
     for path in sorted(LIB.rglob("*.lean")):
-        lines, decls = locate.declarations(path)
+        mutual_members = set()
+        lines, decls = locate.declarations(path, mutual_members)
         copyright_, authors = locate.header(lines)
         for full, kind, i, _ in decls:
-            doc, _, end, _, first = locate.excerpt(lines, i)
+            doc, _, end, _, first = locate.excerpt(lines, i, i in mutual_members)
             code = "\n".join(lines[first:end + 1]).rstrip()
             out.append(dict(decl=full, source="modernmath", file=str(path.relative_to(LEAN)),
                             kind=kind, line=i + 1, code=code,
