@@ -253,7 +253,12 @@ def excerpt(lines, i, mutual=False):
     lex.command_text(lines[i])
     boundary = len(lines)
     indent = len(lines[i]) - len(lines[i].lstrip())
+    # Lines that begin inside a string, raw string or bracket of this declaration
+    # continue it, even at the left margin.
+    continued = set()
     for j in range(i + 1, len(lines)):
+        if lex.depth or lex.string or lex.raw_end is not None:
+            continued.add(j)
         stripped = lex.command_text(lines[j])
         if not stripped:
             continue
@@ -262,6 +267,9 @@ def excerpt(lines, i, mutual=False):
                 and OTHER_COMMAND.match(stripped)):
             _, _, boundary = leading(lines, j)
             break
+    else:
+        if lex.depth or lex.string or lex.raw_end is not None or lex.comment:
+            continued.clear()  # still open at the end of the file: not to be trusted
     member_end = max(i, boundary - 1)
     while member_end > i and not lines[member_end].strip():
         member_end -= 1
@@ -302,7 +310,7 @@ def excerpt(lines, i, mutual=False):
     while k <= member_end:
         if not lines[k].strip():
             k += 1
-        elif lines[k][:1].isspace() or re.match(
+        elif lines[k][:1].isspace() or k in continued or re.match(
                 r"^(?:\||termination_by\b|decreasing_by\b|where\b|deriving\b)", lines[k]):
             last, k = k, k + 1
         else:

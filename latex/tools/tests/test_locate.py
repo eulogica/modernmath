@@ -140,6 +140,30 @@ class LocateTest(unittest.TestCase):
         doc, stmt, last, _, first = locate.excerpt(lines, i)
         self.assertEqual((doc, stmt, first, last),
                          ("Actual indented sibling.", "  def indented : Nat", i - 1, i))
+        _, i, _ = decls["OutsideLexical.raw"]
+        _, stmt, last, _, first = locate.excerpt(lines, i)
+        self.assertEqual((stmt, first, last), ("def raw", i, i + 5))
+        self.assertEqual(lines[last], '"#')
+
+    def test_left_margin_continuation_of_strings_and_brackets(self):
+        lines, decls = self.read("LeftMarginContinuation.lean")
+        expected = {
+            "LeftMarginContinuation.xs": ("def xs : List String", 'def xs : List String := [\n"a",\n"b"]'),
+            "LeftMarginContinuation.text": ("def text : String",
+                                            'def text : String := "first line\nsecond line"'),
+            "LeftMarginContinuation.after": ("def after : Nat", "def after : Nat := 0"),
+        }
+        for name, (stmt, code) in expected.items():
+            with self.subTest(name=name):
+                _, i, _ = decls[name]
+                _, actual_stmt, last, _, first = locate.excerpt(lines, i)
+                self.assertEqual(actual_stmt, stmt)
+                self.assertEqual("\n".join(lines[first:last + 1]), code)
+
+    def test_unclosed_string_does_not_extend_to_end_of_file(self):
+        lines = ['def broken : String := "open', "next line", "", "more text"]
+        _, _, last, _, first = locate.excerpt(lines, 0)
+        self.assertEqual((first, last), (0, 0))
 
     def test_equation_body_and_sibling_boundary(self):
         lines, decls = self.read("OutsideEquations.lean")
