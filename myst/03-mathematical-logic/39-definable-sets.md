@@ -39,13 +39,6 @@ denotes $a$ ({prf:ref}`def-language-expansion`). For disjoint sets $I$ and $J$, 
 element of $M^{I\cup J}$ is written $(b,c)$ with $b\in M^I$ and $c\in M^J$, and $I\sqcup J$
 is the disjoint union of any two sets.
 
-The statements of this entry are formalised in Mathlib, in the files
-`Mathlib/ModelTheory/Definability.lean` (by Aaron Anderson) and
-`Mathlib/ModelTheory/Algebra/Ring/Definability.lean` (by Chris Hughes). Not in
-Mathlib are {prf:ref}`prop-definable-automorphisms`,
-{prf:ref}`prop-number-of-definable-sets` and {prf:ref}`prop-definable-map-graph`,
-{prf:ref}`cor-definable-images`, and the examples.
-
 :::{prf:definition} Definable set
 :label: def-definable-set
 
@@ -485,3 +478,12 @@ intersection of these sets over the finitely many $p\in S$ is $A$-definable by
 {prf:ref}`prop-definable-sets-boolean-algebra`(2). Compare
 p. 19 of {cite}`Marker2002`.
 :::
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib, in the files
+`Mathlib/ModelTheory/Definability.lean` (by Aaron Anderson) and
+`Mathlib/ModelTheory/Algebra/Ring/Definability.lean` (by Chris Hughes). Not in
+Mathlib are {prf:ref}`prop-definable-automorphisms`,
+{prf:ref}`prop-number-of-definable-sets` and {prf:ref}`prop-definable-map-graph`,
+{prf:ref}`cor-definable-images`, and the examples.

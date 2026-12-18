@@ -36,12 +36,6 @@ addition, and it is partially ordered by $x\leq y$ if $x_i\leq y_i$ for all $i$,
 $y=x+z$ for some $z\in\mathbb{N}^n$. For $x\in\mathbb{N}^n$ let $|x|=x_1+\dots+x_n$. The case
 $n=0$ is included; $\mathbb{N}^0$ has one element.
 
-The statements of this entry are formalised in Mathlib, in the files `Basic`,
-`Definability`, `Semilinear/Defs` and `Semilinear/Basic` (all by Dexin
-Zhang) of the directory `Mathlib/ModelTheory/Arithmetic/Presburger`.
-{prf:ref}`ex-presburger-definable-sets` and the facts quoted in
-{prf:ref}`rem-presburger-decidable` are not there.
-
 :::{prf:definition} Linear and semilinear sets
 :label: def-semilinear-set
 
@@ -619,3 +613,11 @@ Corollary 3.1.21 of {cite}`Marker2002`. By {prf:ref}`thm-multiplication-not-defi
 structure $(\mathbb{N},+,\cdot)$, whose theory is not decidable
 (p. 295 of {cite}`BoolosBurgessJeffrey2007`), has more definable sets.
 :::
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib, in the files `Basic`,
+`Definability`, `Semilinear/Defs` and `Semilinear/Basic` (all by Dexin
+Zhang) of the directory `Mathlib/ModelTheory/Arithmetic/Presburger`.
+{prf:ref}`ex-presburger-definable-sets` and the facts quoted in
+{prf:ref}`rem-presburger-decidable` are not there.

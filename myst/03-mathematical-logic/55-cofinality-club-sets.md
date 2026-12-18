@@ -41,18 +41,6 @@ except in {prf:ref}`prop-cofinality-ordinals`(5). The rules for infinite cardina
 of {prf:ref}`thm-cardinal-absorption` are used throughout; in particular, if $\mu$ is
 infinite and $\kappa,\lambda<\mu$, then $\kappa\cdot\lambda<\mu$.
 
-The statements of this entry are formalised in Mathlib, in files of the directory
-`Mathlib/SetTheory/Cardinal`. These are `Cofinality/Basic.lean` and
-`Cofinality/Ordinal.lean` (by Mario Carneiro, Floris van Doorn and Violeta
-Hernández Palacios), `Cofinality/Enum.lean`, `Cofinality/Club.lean` and
-`EventuallyConst.lean` (by Violeta Hernández Palacios), `Regular.lean` (by
-Mario Carneiro, Floris van Doorn, Violeta Hernández Palacios and Nir Paz) and
-`Pigeonhole.lean` (by Mario Carneiro and Floris van Doorn), and, for a statement
-on unions, `HasCardinalLT.lean` (by Joël Riou). The theorems on closed unbounded
-sets are stated there for a well-ordered set in place of an ordinal.
-{prf:ref}`prop-small-unions` and {prf:ref}`ex-stationary-cofinality` are not in
-Mathlib.
-
 :::{prf:definition} Cofinal subset, cofinality
 :label: def-cofinality
 
@@ -721,3 +709,17 @@ $\alpha>0$ of $S$. This is no more general: $S\setminus\{0\}$ is stationary if $
 According to the historical notes of Chapter 8 of {cite}`Jech2003`, the definition of
 stationary sets is due to Bloch, the theorem was proved by Fodor, and a precursor of it is
 due to Alexandroff and Urysohn.
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib, in files of the directory
+`Mathlib/SetTheory/Cardinal`. These are `Cofinality/Basic.lean` and
+`Cofinality/Ordinal.lean` (by Mario Carneiro, Floris van Doorn and Violeta
+Hernández Palacios), `Cofinality/Enum.lean`, `Cofinality/Club.lean` and
+`EventuallyConst.lean` (by Violeta Hernández Palacios), `Regular.lean` (by
+Mario Carneiro, Floris van Doorn, Violeta Hernández Palacios and Nir Paz) and
+`Pigeonhole.lean` (by Mario Carneiro and Floris van Doorn), and, for a statement
+on unions, `HasCardinalLT.lean` (by Joël Riou). The theorems on closed unbounded
+sets are stated there for a well-ordered set in place of an ordinal.
+{prf:ref}`prop-small-unions` and {prf:ref}`ex-stationary-cofinality` are not in
+Mathlib.

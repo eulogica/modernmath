@@ -39,20 +39,6 @@ cardinalities of unions, products and sets of functions
 an injective function $X\to Y$ or a surjective function $Y\to X$
 (Proposition~\ref{prop:cardinality-basic}).
 
-The statements of this entry are formalised in Mathlib, in files of the directory
-\texttt{Mathlib/SetTheory/Cardinal}. These are \texttt{Aleph.lean} (by Johannes Hölzl,
-Mario Carneiro, Floris van Doorn and Violeta Hernández Palacios),
-\texttt{Arithmetic.lean} (by Johannes Hölzl, Mario Carneiro and Floris van Doorn),
-\texttt{Ordinal.lean} (by Violeta Hernández Palacios), \texttt{Continuum.lean} (by Yury
-Kudryashov), \texttt{CountableCover.lean} (by Sébastien Gouëzel),
-\texttt{DirectLimit.lean} (by Zikang Yu), \texttt{Divisibility.lean} (by Eric
-Rodriguez), \texttt{Finsupp.lean} (by Violeta Hernández Palacios and Junyan Xu),
-\texttt{Free.lean} (by Eric Wieser and Daniel Weber) and \texttt{Subfield.lean} (by
-Junyan Xu). The cardinality of the real and of the complex numbers is in
-\texttt{Mathlib/Analysis/Real/Cardinality.lean} (by Floris van Doorn) and
-\texttt{Mathlib/Analysis/Complex/Cardinality.lean} (by Violeta Hernández Palacios).
-Remark~\ref{rem:continuum-hypothesis} is not formalised there.
-
 \begin{definition}[Aleph numbers]\label{def:aleph-numbers}
 \uses{def:cardinality, def:successor-cardinal, thm:cardinal-comparability,
   thm:transfinite-induction}
@@ -771,3 +757,19 @@ the finite sequences of elements of $I$, and there are at most
 $\max(|I|,\aleph_0)\leq\kappa\leq\mu$ of these, by
 Theorem~\ref{thm:finite-sequences-cardinality}(1) if $I\neq\emptyset$. So (2) applies.
 \end{proof}
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib, in files of the directory
+\texttt{Mathlib/SetTheory/Cardinal}. These are \texttt{Aleph.lean} (by Johannes Hölzl,
+Mario Carneiro, Floris van Doorn and Violeta Hernández Palacios),
+\texttt{Arithmetic.lean} (by Johannes Hölzl, Mario Carneiro and Floris van Doorn),
+\texttt{Ordinal.lean} (by Violeta Hernández Palacios), \texttt{Continuum.lean} (by Yury
+Kudryashov), \texttt{CountableCover.lean} (by Sébastien Gouëzel),
+\texttt{DirectLimit.lean} (by Zikang Yu), \texttt{Divisibility.lean} (by Eric
+Rodriguez), \texttt{Finsupp.lean} (by Violeta Hernández Palacios and Junyan Xu),
+\texttt{Free.lean} (by Eric Wieser and Daniel Weber) and \texttt{Subfield.lean} (by
+Junyan Xu). The cardinality of the real and of the complex numbers is in
+\texttt{Mathlib/Analysis/Real/Cardinality.lean} (by Floris van Doorn) and
+\texttt{Mathlib/Analysis/Complex/Cardinality.lean} (by Violeta Hernández Palacios).
+Remark~\ref{rem:continuum-hypothesis} is not formalised there.

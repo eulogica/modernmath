@@ -29,10 +29,6 @@ $(x_1,\dots,x_n,y_1,\dots,y_m)\in\mathbb{N}^{n+m}$. For integers $u,v$ and $c$,
 $u\mid v$ means that $v=uw$ for an integer $w$, and $u\equiv v\pmod c$ means $c\mid u-v$; this
 includes $c=0$, where $u\equiv v\pmod0$ if and only if $u=v$. The convention $0^0=1$ is used.
 
-The statements of this entry are formalised in Mathlib, in the files
-\texttt{Mathlib/NumberTheory/Dioph.lean} and
-\texttt{Mathlib/NumberTheory/PellMatiyasevic.lean} (by Mario Carneiro).
-
 \begin{definition}[Diophantine set, Diophantine function]\label{def:diophantine-set}
 Let $n\in\mathbb{N}$. A set $S\subseteq\mathbb{N}^n$ is \emph{Diophantine} if there are
 $m\in\mathbb{N}$ and a polynomial $P\in\mathbb{Z}[X_1,\dots,X_n,Y_1,\dots,Y_m]$ such that, for
@@ -488,3 +484,9 @@ before that exponentiation is Diophantine if some Diophantine relation has expon
 growth \cite[Section~1]{Matijasevic1971}. The theorem that every enumerable set is
 Diophantine is not formalised in Mathlib, where it is mentioned as an aim.
 \end{remark}
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib, in the files
+\texttt{Mathlib/NumberTheory/Dioph.lean} and
+\texttt{Mathlib/NumberTheory/PellMatiyasevic.lean} (by Mario Carneiro).

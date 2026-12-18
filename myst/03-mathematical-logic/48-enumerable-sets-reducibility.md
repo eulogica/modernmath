@@ -43,15 +43,6 @@ function of $A\subseteq X$ is $\chi_A\colon X\to\mathbb{N}$, with $\chi_A(x)=1$ 
 $x\in A$ and $\chi_A(x)=0$ for $x\notin A$. A subset $R$ of a product
 $X_1\times\dots\times X_n$ is also called a relation.
 
-The statements of this entry are formalised in Mathlib, in the files
-`Mathlib/Computability/RE.lean`, `Mathlib/Computability/Halting.lean`
-(by Mario Carneiro) and `Mathlib/Computability/Reduce.lean` (by Minchao Wu and
-Mario Carneiro). Not in Mathlib are {prf:ref}`thm-enumerable-characterisation`,
-{prf:ref}`cor-enumerable-image` and {prf:ref}`prop-halting-complete`
-and {prf:ref}`prop-many-one-computable-degrees`, and parts of
-{prf:ref}`prop-computable-set-closure`, {prf:ref}`prop-enumerable-set-closure`
-and {prf:ref}`prop-many-one-preserves`.
-
 :::{prf:definition} Computable set
 :label: def-computable-set
 
@@ -701,3 +692,14 @@ that $\mathbf{0}_m$ is the least degree (p. 257 of {cite}`Odifreddi1989`). A coa
 comparison of sets, in which the computation of one set may use any number of
 questions about the other set, is Turing reducibility
 ([](#sec-turing-degrees)).
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib, in the files
+`Mathlib/Computability/RE.lean`, `Mathlib/Computability/Halting.lean`
+(by Mario Carneiro) and `Mathlib/Computability/Reduce.lean` (by Minchao Wu and
+Mario Carneiro). Not in Mathlib are {prf:ref}`thm-enumerable-characterisation`,
+{prf:ref}`cor-enumerable-image` and {prf:ref}`prop-halting-complete`
+and {prf:ref}`prop-many-one-computable-degrees`, and parts of
+{prf:ref}`prop-computable-set-closure`, {prf:ref}`prop-enumerable-set-closure`
+and {prf:ref}`prop-many-one-preserves`.

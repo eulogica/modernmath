@@ -40,10 +40,7 @@ This entry contains:
 Profinite groups include the completions of residually finite groups in
 their profinite topology and the Galois groups of infinite Galois
 extensions, whose closed subgroups correspond to the intermediate fields. Every
-closed subgroup of a profinite group is an intersection of open subgroups, a
-statement formalised in Mathlib, in the file
-`Mathlib/Topology/Algebra/ClopenNhdofOne.lean` (Nailin Guan, Yi Song,
-Xuchun Li and Bryan Wang).
+closed subgroup of a profinite group is an intersection of open subgroups.
 
 The last four subsections treat free profinite groups and the abstract finitely
 generated subgroups that they contain. Their main results come from a preprint of
@@ -1362,3 +1359,10 @@ finite abelian quotients, which are then not continuous for the topology induced
 closure, and $K$ is a quotient of the profinite completion of $H$ but not that completion
 (Section 5 of {cite}`LupiniNonindicable2026`).
 :::
+
+% formalisation-note
+
+That every closed subgroup of a profinite group is an intersection of open
+subgroups is formalised in Mathlib, in the file
+`Mathlib/Topology/Algebra/ClopenNhdofOne.lean` (Nailin Guan, Yi Song,
+Xuchun Li and Bryan Wang).

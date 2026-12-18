@@ -37,19 +37,6 @@ of $X$ and ${}^{X}Y$ is the set of all functions from $X$ to $Y$; the letters
 $\kappa,\lambda,\mu,\nu$ stand for cardinals. The supremum of a set $A$ of ordinals
 is $\sup A=\bigcup A$, so $\sup\emptyset=0$.
 
-The statements of this entry are formalised in Mathlib, in files of the directory
-`Mathlib/SetTheory/Cardinal`. These are `Defs.lean`,
-`Order.lean` and `Basic.lean` (by Johannes Hölzl, Mario Carneiro and
-Floris van Doorn), `SchroederBernstein.lean` (by Johannes Hölzl and Mario
-Carneiro), `Finite.lean` and `ToNat.lean` (by Aaron Anderson),
-`NatCard.lean` (by Kyle Miller), `ENat.lean` (by Yury Kudryashov),
-`Embedding.lean` (by Antoine Chambert-Loir) and `Rat.lean` (by Chris
-Hughes and Floris van Doorn). There a cardinal is a class of equinumerous types of a
-fixed universe, not an ordinal; the cardinals of this entry are the least ordinals of
-given cardinality, which Mathlib treats in the file
-`Mathlib/SetTheory/Ordinal/Basic.lean` (by Mario Carneiro and Floris van
-Doorn).
-
 :::{prf:theorem} Schröder–Bernstein theorem
 :label: thm-schroeder-bernstein
 
@@ -730,3 +717,18 @@ in the proof that an infinite set has a countable infinite subset
 countable union of countable sets ({prf:ref}`prop-countable-sets`(4)) cannot be
 proved without the axiom of choice (p. 48 of {cite}`Jech2003`).
 :::
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib, in files of the directory
+`Mathlib/SetTheory/Cardinal`. These are `Defs.lean`,
+`Order.lean` and `Basic.lean` (by Johannes Hölzl, Mario Carneiro and
+Floris van Doorn), `SchroederBernstein.lean` (by Johannes Hölzl and Mario
+Carneiro), `Finite.lean` and `ToNat.lean` (by Aaron Anderson),
+`NatCard.lean` (by Kyle Miller), `ENat.lean` (by Yury Kudryashov),
+`Embedding.lean` (by Antoine Chambert-Loir) and `Rat.lean` (by Chris
+Hughes and Floris van Doorn). There a cardinal is a class of equinumerous types of a
+fixed universe, not an ordinal; the cardinals of this entry are the least ordinals of
+given cardinality, which Mathlib treats in the file
+`Mathlib/SetTheory/Ordinal/Basic.lean` (by Mario Carneiro and Floris van
+Doorn).

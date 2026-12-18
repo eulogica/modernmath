@@ -53,14 +53,6 @@ $$
 is a *polynomial map*. For $e=(e_1,\dots,e_n)\in\mathbb{N}^n$ one writes
 $\bar X^e=X_1^{e_1}\cdots X_n^{e_n}$.
 
-The statements of this entry are formalised in Mathlib (by Chris Hughes), in the files
-`Ring/Basic.lean`, `Ring/FreeCommRing.lean`, `Field/Basic.lean`,
-`Field/CharP.lean` and `Field/IsAlgClosed.lean` of the folder
-`Mathlib/ModelTheory/Algebra`, and in the files `AxGrothendieck.lean` and
-`IsAlgClosed/Classification.lean` of the folder `Mathlib/FieldTheory`.
-Not in Mathlib are the theory $\mathrm{ACF}$ without a fixed characteristic and the
-examples.
-
 :::{prf:definition} Language of rings
 :label: def-language-of-rings
 
@@ -557,3 +549,13 @@ later gave a topological proof of Ax's theorem and Rudin an algebraic one
 (p. 68 of {cite}`Marker2002`). Part (1) of {prf:ref}`thm-ax-grothendieck`, for
 definable sets, is stated here in the form in which it is proved in Mathlib.
 :::
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib (by Chris Hughes), in the files
+`Ring/Basic.lean`, `Ring/FreeCommRing.lean`, `Field/Basic.lean`,
+`Field/CharP.lean` and `Field/IsAlgClosed.lean` of the folder
+`Mathlib/ModelTheory/Algebra`, and in the files `AxGrothendieck.lean` and
+`IsAlgClosed/Classification.lean` of the folder `Mathlib/FieldTheory`.
+Not in Mathlib are the theory $\mathrm{ACF}$ without a fixed characteristic and the
+examples.

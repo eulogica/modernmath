@@ -39,20 +39,6 @@ automaton has a set of states that may be infinite too; it is called finite when
 set of states is finite. The books and papers cited below assume that alphabets are
 finite, and the automata of {cite}`Downey2024` start in a single state $q_0$.
 
-The statements of this entry are formalised in Mathlib, in the files
-`Language.lean` (by Fox Thomson, Martin Dvorak and Rudy Peterson),
-`DFA.lean` (by Fox Thomson, Chris Wong and Rudy Peterson), `NFA.lean` (by
-Fox Thomson, Maja Kądziołka, Chris Wong and Rudy Peterson), `EpsilonNFA.lean` (by
-Fox Thomson, Yaël Dillies and Anthony DeRossi), `RegularExpressions.lean` (by Fox
-Thomson), `MyhillNerode.lean` (by Chris Wong) and `ContextFreeGrammar.lean`
-(by Martin Dvorak) of the directory `Mathlib/Computability`. Not in
-Mathlib are the closure of the regular languages under concatenation and star
-({prf:ref}`prop-regular-concatenation-star`), Kleene's theorem
-({prf:ref}`thm-kleene-regular-languages`), the minimality statement of
-{prf:ref}`cor-minimal-automaton`, {prf:ref}`prop-regular-context-free` and
-{prf:ref}`ex-equal-blocks-language`; and the bound of
-{prf:ref}`cor-pumping-nondeterministic` is weaker there.
-
 :::{prf:definition} Formal language
 :label: def-formal-language
 
@@ -768,3 +754,19 @@ only if $a^nb^m\in L$, that is, $m=n$. So the left quotients $(a^n)^{-1}L$,
 $n\in\mathbb{N}$, are pairwise different, and $L$ is not regular by
 {prf:ref}`thm-myhill-nerode`(3) (Proposition 2.7.1 of {cite}`Downey2024`).
 :::
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib, in the files
+`Language.lean` (by Fox Thomson, Martin Dvorak and Rudy Peterson),
+`DFA.lean` (by Fox Thomson, Chris Wong and Rudy Peterson), `NFA.lean` (by
+Fox Thomson, Maja Kądziołka, Chris Wong and Rudy Peterson), `EpsilonNFA.lean` (by
+Fox Thomson, Yaël Dillies and Anthony DeRossi), `RegularExpressions.lean` (by Fox
+Thomson), `MyhillNerode.lean` (by Chris Wong) and `ContextFreeGrammar.lean`
+(by Martin Dvorak) of the directory `Mathlib/Computability`. Not in
+Mathlib are the closure of the regular languages under concatenation and star
+({prf:ref}`prop-regular-concatenation-star`), Kleene's theorem
+({prf:ref}`thm-kleene-regular-languages`), the minimality statement of
+{prf:ref}`cor-minimal-automaton`, {prf:ref}`prop-regular-context-free` and
+{prf:ref}`ex-equal-blocks-language`; and the bound of
+{prf:ref}`cor-pumping-nondeterministic` is weaker there.

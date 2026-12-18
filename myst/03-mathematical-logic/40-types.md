@@ -39,16 +39,6 @@ $(M,b)$, in which $c_i$ is interpreted by $b_i$, of the nonempty models $M$ of $
 families $b\in M^I$ with $M\models\varphi[b]$ for all $\varphi\in\Phi$
 ({prf:ref}`prop-satisfaction-expansion`).
 
-The statements of this entry are formalised in Mathlib, in the files
-`Mathlib/ModelTheory/Types.lean` (by Aaron Anderson) and
-`Mathlib/ModelTheory/Topology/Types.lean` (by Jonas van der Schaaf and Anish
-Rajeev). There a complete type is a maximal theory in the language with the constants
-$c_i$. Not in Mathlib are {prf:ref}`prop-types-as-maximal-theories`,
-{prf:ref}`cor-all-types-realised`
-and {prf:ref}`cor-types-realised-elementary-extension`,
-{prf:ref}`prop-clopen-sets-type-space`, and the results on isolated types and on
-the omission of types.
-
 :::{prf:definition} Complete type
 :label: def-complete-type
 
@@ -558,3 +548,15 @@ of $T$, choose $d\in D$ that does not occur in $\theta$, and change the interpre
 to $a$. The structure obtained is a model of $T$ in which $a$ satisfies $\theta$ and $x_1=d$,
 so that $T\models\theta\to\neg(x_1=d)$ is false.
 :::
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib, in the files
+`Mathlib/ModelTheory/Types.lean` (by Aaron Anderson) and
+`Mathlib/ModelTheory/Topology/Types.lean` (by Jonas van der Schaaf and Anish
+Rajeev). There a complete type is a maximal theory in the language with the constants
+$c_i$. Not in Mathlib are {prf:ref}`prop-types-as-maximal-theories`,
+{prf:ref}`cor-all-types-realised`
+and {prf:ref}`cor-types-realised-elementary-extension`,
+{prf:ref}`prop-clopen-sets-type-space`, and the results on isolated types and on
+the omission of types.

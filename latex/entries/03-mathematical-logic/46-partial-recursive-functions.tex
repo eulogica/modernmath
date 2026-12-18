@@ -46,16 +46,6 @@ function $g\colon\subseteq\mathbb{N}\to\mathbb{N}$, $\mu y\,(g(y)=0)$ is the lea
 such that $g(y)=0$ and $g(i)\downarrow$ for all $i<y$; it is undefined if there is no
 such $y$.
 
-The statements of this entry are formalised in Mathlib, in the files
-\texttt{Mathlib/Computability/Partrec.lean},
-\texttt{Mathlib/Computability/PartrecBasis.lean},
-\texttt{Mathlib/Computability/PartrecCode.lean} and
-\texttt{Mathlib/Computability/RE.lean} (by Mario Carneiro) and, for the Ackermann
-function, \texttt{Mathlib/Computability/Ackermann.lean} (by Violeta Hernández
-Palacios). The normal form of Theorem~\ref{thm:kleene-normal-form} and the version
-with several parameters of the $s$-$m$-$n$ theorem,
-Corollary~\ref{cor:smn-parameters}, are not stated there.
-
 \begin{definition}[Partial recursive function]\label{def:partial-recursive}
 \uses{def:primitive-recursive}
 The class of \emph{partial recursive functions} is the smallest class $\mathcal{P}$ of
@@ -814,3 +804,15 @@ Proposition~\ref{prop:partial-recursive-closure}(2). It is total, so it is compu
 
 By Theorem~\ref{thm:ackermann-not-primitive-recursive} the Ackermann function is thus
 a computable function that is not primitive recursive.
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib, in the files
+\texttt{Mathlib/Computability/Partrec.lean},
+\texttt{Mathlib/Computability/PartrecBasis.lean},
+\texttt{Mathlib/Computability/PartrecCode.lean} and
+\texttt{Mathlib/Computability/RE.lean} (by Mario Carneiro) and, for the Ackermann
+function, \texttt{Mathlib/Computability/Ackermann.lean} (by Violeta Hernández
+Palacios). The normal form of Theorem~\ref{thm:kleene-normal-form} and the version
+with several parameters of the $s$-$m$-$n$ theorem,
+Corollary~\ref{cor:smn-parameters}, are not stated there.

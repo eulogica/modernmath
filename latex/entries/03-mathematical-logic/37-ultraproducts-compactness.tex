@@ -43,22 +43,6 @@ nonempty model of $T$ satisfies $\varphi$ under every assignment
 (Definition~\ref{def:semantic-consequence}). For a set $I$, $\mathcal{P}(I)$ is the set
 of its subsets.
 
-The statements of this entry are formalised in Mathlib. In the folder
-\texttt{Mathlib/ModelTheory} they are in the files \texttt{Ultraproducts.lean} and
-\texttt{Satisfiability.lean} (by Aaron Anderson) and, for
-Lemma~\ref{lem:distinct-constants}(1), in \texttt{Semantics.lean} (by Aaron Anderson,
-Jesse Michael Han and Floris van Doorn). Filters and ultrafilters are in the folder
-\texttt{Mathlib/Order/Filter}, in the files \texttt{Defs.lean}, \texttt{Basic.lean} and
-\texttt{Finite.lean} (by Johannes Hölzl and Jeremy Avigad), \texttt{Cofinite.lean},
-\texttt{Ultrafilter/Defs.lean} and \texttt{Ultrafilter/Basic.lean} (by Johannes Hölzl,
-Jeremy Avigad and Yury Kudryashov), \texttt{Bases/Finite.lean} (by Yury Kudryashov,
-Johannes Hölzl, Mario Carneiro and Patrick Massot), \texttt{Germ/Basic.lean} (by Yury
-Kudryashov and Abhimanyu Pallavi Sudhir) and \texttt{Ultrafilter/Cardinality.lean} (by
-Aaron Liu). Not in
-Mathlib are Corollaries~\ref{cor:ultrapower-elementary}
-and~\ref{cor:finiteness-not-axiomatisable}, the examples, and the part of
-Theorem~\ref{thm:large-models} on theories that are only known to have finite models.
-
 \begin{definition}[Filter, ultrafilter]\label{def:ultrafilter}
 Let $I$ be a set. A \emph{filter} on $I$ is a set $\mathcal{F}\subseteq\mathcal{P}(I)$
 such that $I\in\mathcal{F}$; if $X\in\mathcal{F}$ and $X\subseteq Y\subseteq I$, then
@@ -822,3 +806,21 @@ $\mathrm{Th}(M)$ is maximal and complete by Proposition~\ref{prop:maximal-theori
 and~(2). A finitely satisfiable theory is satisfiable by
 Theorem~\ref{thm:compactness-first-order}.
 \end{proof}
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib. In the folder
+\texttt{Mathlib/ModelTheory} they are in the files \texttt{Ultraproducts.lean} and
+\texttt{Satisfiability.lean} (by Aaron Anderson) and, for
+Lemma~\ref{lem:distinct-constants}(1), in \texttt{Semantics.lean} (by Aaron Anderson,
+Jesse Michael Han and Floris van Doorn). Filters and ultrafilters are in the folder
+\texttt{Mathlib/Order/Filter}, in the files \texttt{Defs.lean}, \texttt{Basic.lean} and
+\texttt{Finite.lean} (by Johannes Hölzl and Jeremy Avigad), \texttt{Cofinite.lean},
+\texttt{Ultrafilter/Defs.lean} and \texttt{Ultrafilter/Basic.lean} (by Johannes Hölzl,
+Jeremy Avigad and Yury Kudryashov), \texttt{Bases/Finite.lean} (by Yury Kudryashov,
+Johannes Hölzl, Mario Carneiro and Patrick Massot), \texttt{Germ/Basic.lean} (by Yury
+Kudryashov and Abhimanyu Pallavi Sudhir) and \texttt{Ultrafilter/Cardinality.lean} (by
+Aaron Liu). Not in
+Mathlib are Corollaries~\ref{cor:ultrapower-elementary}
+and~\ref{cor:finiteness-not-axiomatisable}, the examples, and the part of
+Theorem~\ref{thm:large-models} on theories that are only known to have finite models.

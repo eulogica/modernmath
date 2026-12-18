@@ -44,14 +44,6 @@ increasing* if $x<y$ implies $f(x)<f(y)$; such a map is injective, and $f(x)<f(y
 implies $x<y$, since $y\le x$ would give $f(y)\le f(x)$. An *isomorphism* of
 linearly ordered sets is a strictly increasing bijection.
 
-The statements of this entry are formalised in Mathlib, in the files
-`Mathlib/ModelTheory/Order.lean`, `Mathlib/ModelTheory/Complexity.lean`
-and `Mathlib/ModelTheory/Satisfiability.lean`, all by Aaron Anderson, and, for the
-theorems on countable orders, in the file
-`Mathlib/Order/CountableDenseLinearOrder.lean`, by David Wärn.
-{prf:ref}`ex-categorical-not-complete`
-and {prf:ref}`ex-dlo-not-continuum-categorical` are not in Mathlib.
-
 :::{prf:definition} Categorical theory
 :label: def-categorical-theory
 
@@ -370,3 +362,13 @@ according to the same book, to two papers of Łoś and of Vaught, both of 1954
 pointed out in papers of Łoś and of himself (p. 315, footnote 17 of {cite}`Vaught1961`).
 It is also called Vaught's test (Theorem 2.3.4 of {cite}`TentZiegler2012`).
 :::
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib, in the files
+`Mathlib/ModelTheory/Order.lean`, `Mathlib/ModelTheory/Complexity.lean`
+and `Mathlib/ModelTheory/Satisfiability.lean`, all by Aaron Anderson, and, for the
+theorems on countable orders, in the file
+`Mathlib/Order/CountableDenseLinearOrder.lean`, by David Wärn.
+{prf:ref}`ex-categorical-not-complete`
+and {prf:ref}`ex-dlo-not-continuum-categorical` are not in Mathlib.
