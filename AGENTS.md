@@ -276,18 +276,19 @@ with no source, hence no flag.
 
 Statements can be linked to the declarations that formalise them in Mathlib (or
 another Lean library), in `formal/links/<area>.yaml`; the site shows the links,
-reproduces the declarations with credit and marks formalised statements in the
-proof trees. `formal/README.md` explains the files and the steps. The rules for
+points to the declarations (their documentation and their source at the pinned commit)
+and marks formalised statements in the proof trees. `formal/README.md` explains the files and the steps. The rules for
 content apply: link a declaration only after reading it, at the pinned commit,
 against the statement, and say in the link's note how the two differ. Links
 belong to the area of their statement's entry. Run `python3 formal/tools/check.py` after
 changing them. Link to Mathlib when it formalises the statement, and otherwise to
 Tau Ceti (`source: tauceti`), a library downstream of Mathlib written by AI
 contributors under human-directed roadmaps; ModernMath's Lean code imports in the
-same order (formal/README.md, "Mathlib first, then Tau Ceti"). Both sites show the
-full code of each linked declaration, read by `formal/tools/locate.py` from a
-checkout of the library at the pinned commit, with its credit; run it again after
-changing links. LEAN-PLAN.md plans the next step:
+same order (formal/README.md, "Mathlib first, then Tau Ceti"). The sites do not
+reproduce the code of Mathlib, Tau Ceti or any other library: they link to it, at the
+pinned commit, from the locations that `formal/tools/locate.py` reads from a checkout of
+the library; run it again after changing links. Only ModernMath's own Lean code is shown
+on the pages. LEAN-PLAN.md plans the next step:
 Lean code for every definition, and Lean code and certificates for every result, in
 ModernMath's own Lean library. That code is released under the Apache License 2.0,
 Mathlib's licence (`formal/lean/LICENSE`), and is written to Mathlib's standards
@@ -389,9 +390,13 @@ way upstream").
 * Do not write lists of dependencies or links to proofs by hand either. The
   same step labels every proof `proof-<label>` (from its LaTeX twin: the proofs
   of an entry come in the same order in both versions) and adds after every
-  statement a short block of links, from the `\uses` lists: what the statement
-  and its proof use, what uses it, its tag and its proof tree. On the LaTeX site
-  `postprocess.py` adds the same block. Its style is in `myst/encyclopaedia.css`.
+  statement a short block, from the `\uses` lists: the flag of the result, and
+  folded under it (a dropdown titled "Dependencies and links", or "Dependencies, links
+  and Lean"), what the statement and its proof use, what uses it, its formalisations
+  and ModernMath's own Lean code, its certificate, and the links to its tag, proof tree,
+  dependency graph and atlas. The folded part stays in the HTML, so that programs read
+  it, but readers see it only when they open it. On the LaTeX site `postprocess.py`
+  adds the same block. Its style is in `myst/encyclopaedia.css`.
 * Every proof is shown folded under its statement, on both sites and on every
   page (click "Proof" to open it; the LaTeX site also has a button that opens all
   the proofs of a page). The PDF shows the proofs where the sources put them.

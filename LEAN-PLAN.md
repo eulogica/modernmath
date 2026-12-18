@@ -11,7 +11,7 @@ how they were done, as MERGE-PLAN.md is for the merge.
 Scale, on 6 December 2026: 2187 statements, of which 325 definitions and 1486
 theorems, propositions, lemmas and corollaries (the rest are remarks, examples and
 conjectures); 27 statements are linked to 36 declarations of Mathlib so far, and the
-sites already show the full code of these declarations under the statements.
+sites link to the code of these declarations under the statements.
 
 Three decisions frame the plan.
 
@@ -236,14 +236,13 @@ ModernMath builds on Mathlib and Tau Ceti, not beside them.
   proved in one line from Mathlib's theorem, and its link records the match. Where
   ModernMath's notion must differ (other conventions, more generality), an agreement
   theorem says how the two relate.
-* **Mathlib's code on the sites.** For every statement linked to Mathlib, both sites
-  show, folded under the statement and on its tag page, the full code of the linked
-  declarations as written in Mathlib (docstring, attributes, statement, and proof or
-  definition), unmodified, with Lean's full statement (which shows the `variable`
-  lines in force) and the credit the Apache License asks for: file, lines, commit,
-  copyright notice, authors and licence. `formal/tools/locate.py` reads the code
-  from a checkout of Mathlib at the pinned commit (only the files it needs); the Lean
-  extraction adds the full statements and the axioms.
+* **Mathlib's code on the sites.** The sites do not reproduce the code of Mathlib or
+  Tau Ceti (decided on 18 December 2026, to keep the pages light). For every statement
+  linked to them, both sites link, under the statement and on its tag page, to the
+  documentation of each declaration and to its source at the pinned commit (file and
+  lines). `formal/tools/locate.py` reads those locations from a checkout of the library
+  at the pinned commit (only the files it needs); the Lean extraction adds the full
+  statements and the axioms, which the tools use but the pages do not show.
 * **Certificates for Mathlib's results.** A result linked to Mathlib with match `same`
   or `general` is flagged certified today on the strength of the reviewed link. With
   the library it also gets a certificate: its statement file states it in ModernMath's

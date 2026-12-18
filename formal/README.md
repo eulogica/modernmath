@@ -2,19 +2,19 @@
 
 ModernMath points to formal proofs of its statements in public libraries of
 formalised mathematics, above all [Mathlib](https://github.com/leanprover-community/mathlib4)
-for the Lean proof assistant. It also reproduces, with credit, what helps a reader
-see whether a result has been formalised, where, and how its formal proof depends
-on others. This folder holds the links and the reproduced data. The site shows them:
+for the Lean proof assistant. It does not copy their code onto the pages: it links
+to it, at the commit pinned in `sources.yaml`. This folder holds the links and the
+data read from the libraries (locations, statements, axioms, dependencies), which the
+tools use to point to the code and to draw the proof trees. The site shows them:
 
-* below each linked statement, a line **Lean** names the declarations, says how
-  they relate to the statement, and links to their documentation; under it, a
-  folded block *Lean code in Mathlib* holds the full code of each declaration as
-  written in its source file (docstring, attributes, statement, and proof or
-  definition), its full statement as Lean prints it, with the `variable` lines in
-  force, and the credit: file, lines, commit, copyright notice, authors and licence;
-* the statement's tag page has a section *Formalisation* with the same code (folded
-  when it is long), its file, lines and authors, the axioms its proof rests on, and
-  the other formalised statements its formal proof depends on;
+* below each linked statement, in the folded box of its links, a line **Lean** names
+  the declarations, says how they relate to the statement, and links to their
+  documentation and to their source at the pinned commit (file and lines). Only
+  ModernMath's own code (`lean/ModernMath`) is shown in full, in a folded block
+  *Lean code in ModernMath*;
+* the statement's tag page has a section *Formalisation* with the same links, the
+  axioms its proof rests on, and the other formalised statements its formal proof
+  depends on;
 * in the proof trees (on the tag pages and the interactive one) and in the
   dependency graph, formalised statements have a green outline, dashed when only
   part of the statement is formalised;
