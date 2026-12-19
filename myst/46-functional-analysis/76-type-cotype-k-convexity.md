@@ -167,7 +167,7 @@ the second one for $X^*$.
 :::{prf:definition} Rademacher projection and $K$-convexity
 :label: def-rademacher-projection
 
-Let $N\geq1$. For $A\subseteq[N]$ the *Walsh function* $\chi_A$ on $\Omega_N$ is
+Let $N\geq1$ and $[N]=\{1,\dots,N\}$. For $A\subseteq[N]$ the *Walsh function* $\chi_A$ on $\Omega_N$ is
 $\chi_A(\varepsilon)=\prod_{j\in A}\varepsilon_j$, and for a function $f$ on $\Omega_N$ with values
 in a vector space, $\widehat f(A)=\mathbb{E}_\varepsilon\chi_A(\varepsilon)f(\varepsilon)$. For a
 Banach space $X$, the *Rademacher projection* on $L_2(\Omega_N;X)$ is
@@ -606,9 +606,11 @@ $K(X)\leq64e^2C\log(30C^2)$, gives $K(X)\leq896e^2s\log(5880s^2)\leq9000s\log(60
 :::{prf:remark} Hinrichs
 :label: rem-walsh-operators
 
-{prf:ref}`thm-walsh-k-convexity` has no analogue for operators. For $0<\alpha<1/2$ let
-$D_\alpha$ be the diagonal operator $(x_k)\mapsto(k^{-\alpha}x_k)$ on the $\ell_2$-sum $Z$ of the
-spaces $\ell_\infty^{2^k}$, $k\geq1$. Then $w_n(D_\alpha)=n^{-\alpha}$, which tends to $0$, while
+{prf:ref}`thm-walsh-k-convexity` has no analogue for operators. Let $\ell_\infty^m$ be
+$\mathbb{R}^m$ with the maximum norm, and let $Z$ be the space of sequences $(x_k)_{k\geq1}$ with
+$x_k\in\ell_\infty^{2^k}$ and $\|(x_k)\|=(\sum_k\|x_k\|^2)^{1/2}<\infty$. For $0<\alpha<1/2$ let
+$D_\alpha$ be the diagonal operator $(x_k)\mapsto(k^{-\alpha}x_k)$ on $Z$. Then
+$w_n(D_\alpha)=n^{-\alpha}$ for $n\geq1$, which tends to $0$, while
 the norm of $(D_\alpha)_{\Omega_n}P_1^{(n)}$ on $L_2(\Omega_n;Z)$ is bounded above and below by
 constant multiples of $n^{1/2-\alpha}$ (Example 4.4, p. 139 of {cite}`Hinrichs1999`), where $w_n(T)$
 is written $2^{-n/2}w_{2^n}(T)$ and $(D_\alpha)_{\Omega_n}P_1^{(n)}$ is written $[R_n,D_\alpha]$.
@@ -1020,7 +1022,7 @@ Appendix A.2 of {cite}`LupiniKConvexity2026`.
 Let $r,s\geq0$ and $n\geq1$. If $(U,V)$ and $(U',V')$ are pairs of frames in $V_n$ of lengths
 $r$ and $s$ with $u_i\cdot v_j=u_i'\cdot v_j'$ for all $i,j$, there is
 $H\in\mathrm{GL}(n,\mathbb{F}_2)$ with $Hu_i=u_i'$ and $H^{-t}v_j=v_j'$ for all $i,j$. If
-$n\geq r+s$, every binary $r\times s$ matrix is the matrix $(u_i\cdot v_j)$ of some such pair.
+$n\geq r+s$, every $r\times s$ matrix over $\mathbb{F}_2$ is the matrix $(u_i\cdot v_j)$ of some such pair.
 See Lemma 4.1 of {cite}`OpenAI2026` and Lemma A.3 of {cite}`LupiniKConvexity2026`.
 :::
 
@@ -1035,7 +1037,7 @@ on $W\cap K$, and injective, because $\varphi(w)+\psi(k)=0$ implies $\pi(w)=0$, 
 $\psi(w+k)=0$. Also $\pi'H_0=\pi$, and $W+K=\pi^{-1}(\pi(W))$, $W'+K'=\pi'^{-1}(\pi(W))$. Choose
 $c_1,\dots,c_e$ with $\pi(c_l)$ a basis of a complement of $\pi(W)$ in $\mathbb{F}_2^s$, and
 $c_l'$ with $\pi'(c_l')=\pi(c_l)$; setting $Hc_l=c_l'$ extends $H_0$ to an invertible $H$ with
-$\pi'H=\pi$. For existence, given a binary $r\times s$ matrix $D$, take $u_i=(e_i,0)$ and
+$\pi'H=\pi$. For existence, given an $r\times s$ matrix $D$ over $\mathbb{F}_2$, take $u_i=(e_i,0)$ and
 $v_j=(D_{:,j},e_j)$ in $\mathbb{F}_2^r\times\mathbb{F}_2^s$, extended by zeros to $V_n$.
 :::
 
@@ -1353,8 +1355,9 @@ $s\leq48B_t^{6t}H^{6t}$.
 :label: thm-pisier-cotype
 
 Let $2\leq q,r<\infty$ with $1/q+1/r>1/2$, and let $X$ be a real Banach space with a Schauder
-basis, or, more generally, with a family of finite-dimensional subspaces, directed by inclusion and
-uniformly complemented, whose union is dense. If $C_q(X)<\infty$ and $C_r(X^*)<\infty$, then $X$
+basis or, more generally, with a family $(E_i)_{i\in I}$ of finite-dimensional subspaces, directed
+by inclusion, whose union is dense, and bounded linear projections $P_i$ of $X$ onto $E_i$ with
+$\sup_i\|P_i\|<\infty$. If $C_q(X)<\infty$ and $C_r(X^*)<\infty$, then $X$
 is $K$-convex (Theorem 1 and Remark 2(ii), p. VII.1 of {cite}`Pisier1981`).
 :::
 
@@ -1363,7 +1366,7 @@ Pisier conjectured that the restriction $1/q+1/r>1/2$ can be removed
 spaces with the bounded approximation property (p. VII.9 of {cite}`Pisier1981`).
 {prf:ref}`thm-cotype-k-convexity` removes the restriction for every space with the
 approximation property (Section 1.1 of {cite}`OpenAI2026`); these include the spaces with a Schauder
-basis (introduction of {cite}`Enflo1973`).
+basis ([](#sec-schauder-bases)).
 
 :::{prf:theorem} Lupini; OpenAI
 :label: thm-cotype-k-convexity
