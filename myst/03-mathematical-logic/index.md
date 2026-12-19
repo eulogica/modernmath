@@ -8,7 +8,8 @@ description: "Mathematical logic: model theory, computability, ordinals and card
 This area of [ModernMath](#sec-modernmath) is the area 03-XX of MSC2020, the
 Mathematics Subject Classification. Its entries treat model theory, computability
 theory, set theory, the part of proof theory and arithmetic that concerns ordinal
-notations and Presburger arithmetic, and the hyperreal numbers of nonstandard analysis.
+notations and Presburger arithmetic, Heyting algebras, and the hyperreal numbers of
+nonstandard analysis.
 The largest group of entries, in the sub-area
 03Exx Set theory, treats descriptive set theory: the actions of Polish groups, standard Borel
 spaces and the complexity of sets, definable equivalence relations under Borel
@@ -94,6 +95,11 @@ groups ([](#sec-fg-groups-classification)).
 *03Fxx Proof theory and constructive mathematics* treats
 [ordinal notations and fundamental sequences](#sec-ordinal-notations) and
 [Presburger arithmetic, whose definable sets are the semilinear sets](#sec-presburger).
+
+*03Gxx Algebraic logic* treats [Heyting algebras](#sec-heyting-algebras), the algebras of
+intuitionistic propositional logic, among them the algebras of open sets of topological
+spaces, and their regular elements, which form Boolean algebras. It uses Zorn's lemma
+from the [entry on ordinals](#sec-ordinals).
 
 *03Hxx Nonstandard models* treats [the hyperreal numbers](#sec-hyperreal-numbers), the
 ultrapower of the real numbers on which nonstandard analysis does calculus with
