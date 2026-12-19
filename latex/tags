@@ -6158,3 +6158,16 @@ H5SG thm:nonisomorphic-generators
 93KY ex:presburger-definable-sets
 93KZ rem:presburger-decidable
 H5SH sec:relative-lengths-cartan-pairs
+93L0 sec:hyperreal-numbers
+93L1 def:infinitesimal
+93L2 prop:finite-elements
+93L3 prop:archimedean-infinitesimals
+93L4 thm:standard-part
+93L5 prop:finite-residue-field
+93L6 prop:standard-part-rules
+93L7 def:hyperreals
+93L8 prop:hyperreals-ordered-field
+93L9 prop:omega-epsilon
+93LA prop:hyperreal-limits
+93LB thm:transfer-principle
+93LC rem:hyperreals-history

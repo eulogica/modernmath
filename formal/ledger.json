@@ -479,6 +479,451 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ArchimedeanClass.FiniteElement",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Ring/StandardPart.lean",
+  "kind": "def",
+  "line": 49,
+  "labels": [
+   "def:infinitesimal",
+   "prop:finite-elements"
+  ],
+  "sha256": "b92f6eb2e0f487c033c1d6b44ec8688d77b471872626a10b9c083e4b164973a5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArchimedeanClass.FiniteElement.isUnit_iff_mk_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Ring/StandardPart.lean",
+  "kind": "theorem",
+  "line": 102,
+  "labels": [
+   "prop:finite-elements"
+  ],
+  "sha256": "b9a80dda7d015fa6c538583b8cc3bb720820eff9a6e83cf770b470da6b2b8979",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArchimedeanClass.FiniteElement.not_isUnit_iff_mk_pos",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Ring/StandardPart.lean",
+  "kind": "theorem",
+  "line": 99,
+  "labels": [
+   "prop:finite-elements"
+  ],
+  "sha256": "2404981115ea7140274ff75cd9067015c77f5f69ccbab3da648bab4fca90121d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArchimedeanClass.FiniteResidueField",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Ring/StandardPart.lean",
+  "kind": "def",
+  "line": 123,
+  "labels": [
+   "prop:finite-residue-field"
+  ],
+  "sha256": "d0bbddc715e7624136f1fafbdc9a33206f166662dd875f944bb383cc325bfd86",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArchimedeanClass.FiniteResidueField.mk",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Ring/StandardPart.lean",
+  "kind": "def",
+  "line": 148,
+  "labels": [
+   "prop:finite-residue-field"
+  ],
+  "sha256": "e2d315c8f94b2f71f3f9ae9d9a689b98b1b2d569b89a74624c0c4227592b8328",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArchimedeanClass.FiniteResidueField.mk_eq_mk",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Ring/StandardPart.lean",
+  "kind": "theorem",
+  "line": 161,
+  "labels": [
+   "prop:finite-residue-field"
+  ],
+  "sha256": "424887c601688cfb205a95a54c93c26693c28f8cf12615b5252f0040f4c63048",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArchimedeanClass.FiniteResidueField.mk_le_mk",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Ring/StandardPart.lean",
+  "kind": "theorem",
+  "line": 174,
+  "labels": [
+   "prop:finite-residue-field"
+  ],
+  "sha256": "205b4c788d2e2fd23c68175b4682668b95498c295e2dcb7bd830b4d9d84b730d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArchimedeanClass.FiniteResidueField.ofArchimedean",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Ring/StandardPart.lean",
+  "kind": "def",
+  "line": 235,
+  "labels": [
+   "prop:finite-residue-field"
+  ],
+  "sha256": "d1431697c3d2c70a27691a4de688b54100a5e93f9923862ee41aa14756160321",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArchimedeanClass.FiniteResidueField.ofArchimedean_injective",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Ring/StandardPart.lean",
+  "kind": "theorem",
+  "line": 253,
+  "labels": [
+   "prop:finite-residue-field"
+  ],
+  "sha256": "b22298bbd44d66c102e2bdacee490300644a6f4a2ed3e66e2d2e08a5e2d21114",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArchimedeanClass.addValuation",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Ring/Archimedean.lean",
+  "kind": "def",
+  "line": 132,
+  "labels": [
+   "def:infinitesimal",
+   "prop:finite-elements"
+  ],
+  "sha256": "7f572e825c875242a797d0b9d6111f31b10745fe7652e2a02a6dcd2a6f1bbf65",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArchimedeanClass.exists_nat_ge_of_mk_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Ring/Archimedean.lean",
+  "kind": "theorem",
+  "line": 209,
+  "labels": [
+   "prop:finite-elements"
+  ],
+  "sha256": "18c2a5553a0d50287fae54f745a7d2ea90338fd4ae25aaf0edb67ea9c531e55a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArchimedeanClass.lt_of_lt_stdPart",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Ring/StandardPart.lean",
+  "kind": "theorem",
+  "line": 421,
+  "labels": [
+   "prop:standard-part-rules"
+  ],
+  "sha256": "4a518be989e387f5efdb24e0c03f17a473d1e08837cc25f613569f27f2958778",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArchimedeanClass.mk_eq_zero_of_archimedean",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Ring/Archimedean.lean",
+  "kind": "theorem",
+  "line": 144,
+  "labels": [
+   "prop:archimedean-infinitesimals"
+  ],
+  "sha256": "6de9b2672eb68ab634286e8f9d4fc2aeb24e5dcacd6375a375c75081e3ebe298",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArchimedeanClass.mk_inv",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Ring/Archimedean.lean",
+  "kind": "theorem",
+  "line": 292,
+  "labels": [
+   "prop:archimedean-infinitesimals",
+   "prop:finite-elements"
+  ],
+  "sha256": "bd8ff34f86801d08291145398ede610abe51db7ff0461b913f18e96f88dcd145",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArchimedeanClass.mk_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Ring/Archimedean.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "prop:finite-elements"
+  ],
+  "sha256": "7c27a45b85cba6ffc34cceb54810f2191295afd59c42d5d8fe88bb2ae9bcaf23",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArchimedeanClass.mk_one",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Ring/Archimedean.lean",
+  "kind": "theorem",
+  "line": 59,
+  "labels": [
+   "def:infinitesimal"
+  ],
+  "sha256": "b55f9908610ccab2f4730f896e2d77fc8b19f369cc84983c850c1d318c9571cf",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArchimedeanClass.mk_ratCast",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Ring/Archimedean.lean",
+  "kind": "theorem",
+  "line": 325,
+  "labels": [
+   "prop:finite-elements"
+  ],
+  "sha256": "0440b891c699bb55810971d80c7d8b2d4b4a20127a1f436fcc91d952511be812",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArchimedeanClass.mk_ratCast_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Ring/Archimedean.lean",
+  "kind": "theorem",
+  "line": 328,
+  "labels": [
+   "prop:finite-elements"
+  ],
+  "sha256": "c5c1f1af3e29b2cef9e83e2c8d85ea3df6838b31980f30456bf36539a265125e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArchimedeanClass.mk_sub_pos_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Ring/StandardPart.lean",
+  "kind": "theorem",
+  "line": 411,
+  "labels": [
+   "thm:standard-part"
+  ],
+  "sha256": "447cafb55fc6781b8065f043ab6322bc721b674d56e2fcd0ca96e41ab5261dcf",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArchimedeanClass.mk_sub_stdPart_pos",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Ring/StandardPart.lean",
+  "kind": "theorem",
+  "line": 418,
+  "labels": [
+   "thm:standard-part"
+  ],
+  "sha256": "389d6f790c9af288ab216a4c8528c8a6be29cd280eca3e8bfbd94b645dff45cd",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArchimedeanClass.ofArchimedean_stdPart",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Ring/StandardPart.lean",
+  "kind": "theorem",
+  "line": 396,
+  "labels": [
+   "prop:finite-residue-field"
+  ],
+  "sha256": "3e786c1ba42bff6c0880aeeff3695884f73a3da220d89acce8ec6457b6a3c6a1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArchimedeanClass.stdPart",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Ring/StandardPart.lean",
+  "kind": "def",
+  "line": 274,
+  "labels": [
+   "thm:standard-part"
+  ],
+  "sha256": "1d2e3cc48f68770390e71eeb6c49c8092d01610f383dd8f0fa111bc9fc75e4c5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArchimedeanClass.stdPart_add",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Ring/StandardPart.lean",
+  "kind": "theorem",
+  "line": 335,
+  "labels": [
+   "prop:standard-part-rules"
+  ],
+  "sha256": "d85a4767a691c8981eb44732321293bf4bf569fbe7ee9b6d05992a719463b073",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArchimedeanClass.stdPart_div",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Ring/StandardPart.lean",
+  "kind": "theorem",
+  "line": 365,
+  "labels": [
+   "prop:standard-part-rules"
+  ],
+  "sha256": "c2da63567454174437a514c4dfb98c942fdf2e48a35d63d304e4fc1106504787",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArchimedeanClass.stdPart_eq_sInf",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Ring/StandardPart.lean",
+  "kind": "theorem",
+  "line": 450,
+  "labels": [
+   "thm:standard-part"
+  ],
+  "sha256": "9b4782870480b008185c1013134b4a049d45757eabde39a67b2d2162a9f8c288",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArchimedeanClass.stdPart_eq_sSup",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Ring/StandardPart.lean",
+  "kind": "theorem",
+  "line": 468,
+  "labels": [
+   "thm:standard-part"
+  ],
+  "sha256": "55cde707768ab0b874f0c3dce4ffc89d062ed585acf4f2b0543cc8ab2c17dc9b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArchimedeanClass.stdPart_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Ring/StandardPart.lean",
+  "kind": "theorem",
+  "line": 285,
+  "labels": [
+   "prop:standard-part-rules"
+  ],
+  "sha256": "0ffbe2810d6020901d583a142c949aba2afcb9d0fa50d42d20c906bc6baa25f1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArchimedeanClass.stdPart_inv",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Ring/StandardPart.lean",
+  "kind": "theorem",
+  "line": 321,
+  "labels": [
+   "prop:standard-part-rules"
+  ],
+  "sha256": "1458afddbeadabc877d4ecc42b35b0e150f6c236bb45d903bc5e7c52f0fe59a6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArchimedeanClass.stdPart_le_of_le",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Ring/StandardPart.lean",
+  "kind": "theorem",
+  "line": 433,
+  "labels": [
+   "prop:standard-part-rules"
+  ],
+  "sha256": "284bc8f54c2c3591a5ec0b63b627827166b0b3ee3d183cb6c97968c992e8e379",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArchimedeanClass.stdPart_map_real",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Ring/StandardPart.lean",
+  "kind": "theorem",
+  "line": 388,
+  "labels": [
+   "prop:standard-part-rules"
+  ],
+  "sha256": "446784e804e2a5506005bb0681d221aec7b6f72b8b9ea6bc04669add1a123e9b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArchimedeanClass.stdPart_monotoneOn",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Ring/StandardPart.lean",
+  "kind": "theorem",
+  "line": 298,
+  "labels": [
+   "prop:standard-part-rules"
+  ],
+  "sha256": "ef6afd2974d29be8da4fb95c91582bda5f156406c46851f5a24b195cd7b4c0ba",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArchimedeanClass.stdPart_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Ring/StandardPart.lean",
+  "kind": "theorem",
+  "line": 360,
+  "labels": [
+   "prop:standard-part-rules"
+  ],
+  "sha256": "fe23974d54e08cb025ba6697a7038a35cebdeaf0ac6006a9941477a32d9b769c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArchimedeanClass.stdPart_neg",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Ring/StandardPart.lean",
+  "kind": "theorem",
+  "line": 314,
+  "labels": [
+   "prop:standard-part-rules"
+  ],
+  "sha256": "7cac789a1dbbaf02d8449220cd6227e7d23ea77841dd9677896e3a6799e8a906",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArchimedeanClass.stdPart_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Ring/StandardPart.lean",
+  "kind": "theorem",
+  "line": 401,
+  "labels": [
+   "prop:standard-part-rules"
+  ],
+  "sha256": "cef4f0fca2f38ddf3376ca1642facb7feeeecd237f34b44c2d2b11487b5960a7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "BaireMeasurableSet",
   "source": "mathlib",
   "file": "Mathlib/Topology/Baire/BaireMeasurable.lean",
@@ -7123,6 +7568,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Filter.Germ",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Filter/Germ/Basic.lean",
+  "kind": "def",
+  "line": 77,
+  "labels": [
+   "def:hyperreals"
+  ],
+  "sha256": "1367fcc42e9036a925cd4f8eccf34851a62760da018ae259d9012d6b27e38006",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Filter.Germ.coe_lt",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Filter/FilterProduct.lean",
+  "kind": "theorem",
+  "line": 69,
+  "labels": [
+   "prop:hyperreals-ordered-field"
+  ],
+  "sha256": "2500a55cf9df523af8d0963918ee8184cc10e49fe532356b0d5dec81715522b4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Filter.Germ.instField",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Filter/FilterProduct.lean",
+  "kind": "instance",
+  "line": 65,
+  "labels": [
+   "prop:hyperreals-ordered-field"
+  ],
+  "sha256": "6101f73ed514c879c621e15bf93b31ceebf4e9a99a4715d30c336dc3c66b6e06",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Filter.Germ.instIsStrictOrderedRing",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Filter/FilterProduct.lean",
+  "kind": "instance",
+  "line": 95,
+  "labels": [
+   "prop:hyperreals-ordered-field"
+  ],
+  "sha256": "2c047ee9faa8adc0402ddcab1c5aa4b9a6270be5fe2cab38b911c7afe20f5bfd",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Filter.Germ.instLinearOrder",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Filter/FilterProduct.lean",
+  "kind": "instance",
+  "line": 92,
+  "labels": [
+   "prop:hyperreals-ordered-field"
+  ],
+  "sha256": "6e37f3663a92fa000b9f81acfbea69bc8f04e50b7cf5dc6301c41ba0d6a269bc",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Filter.HasBasis.iInter_mul_left_eq_closure",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Pointwise.lean",
@@ -7259,6 +7769,7 @@
   "kind": "def",
   "line": 100,
   "labels": [
+   "def:hyperreals",
    "lem:ultrafilter-lemma"
   ],
   "sha256": "1cd59730c65718285fb4897a67d7436fd0be8f34073b0d575809ddbc93115014",
@@ -7272,6 +7783,7 @@
   "kind": "theorem",
   "line": 105,
   "labels": [
+   "def:hyperreals",
    "lem:ultrafilter-lemma"
   ],
   "sha256": "b8870a49e2914387b9b3a3cbc13ef38ba422a26b76169330f6df8d5d48bcf2aa",
@@ -12672,7 +13184,8 @@
   "kind": "theorem",
   "line": 146,
   "labels": [
-   "thm:los"
+   "thm:los",
+   "thm:transfer-principle"
   ],
   "sha256": "336b4ccb165761674b89e4a06220b22ac109fa3fb7d14818c2c38de12a595223",
   "group": 2,
@@ -15196,6 +15709,318 @@
    "prop:translations"
   ],
   "sha256": "5e0712c2d2caac5993cd0518dc603da0bd1806c8d8945d8dec91095afa5ea6fd",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Hyperreal",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Real/Hyperreal.lean",
+  "kind": "def",
+  "line": 45,
+  "labels": [
+   "def:hyperreals"
+  ],
+  "sha256": "04f9e2617dfc51fcfd2983183d2d207f3d38c9d61600bb0c33fe7ccb0fe1ce4b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Hyperreal.archimedeanClassMk_epsilon_pos",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Real/Hyperreal.lean",
+  "kind": "theorem",
+  "line": 256,
+  "labels": [
+   "prop:omega-epsilon"
+  ],
+  "sha256": "70761cca917b2dff3ab497b47d12453d726ed4ef2524791bfec82d7dd0da14f8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Hyperreal.archimedeanClassMk_nonneg_of_tendsto",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Real/Hyperreal.lean",
+  "kind": "theorem",
+  "line": 295,
+  "labels": [
+   "prop:hyperreal-limits"
+  ],
+  "sha256": "a5ff9244ad3f2ca286f06c35238f3d45d98846646d4dac04dc66bc9aa15221ff",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Hyperreal.archimedeanClassMk_omega_neg",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Real/Hyperreal.lean",
+  "kind": "theorem",
+  "line": 218,
+  "labels": [
+   "prop:omega-epsilon"
+  ],
+  "sha256": "8055ea1e5a67b86692889b35c746d440dd4b6adcdf98219bd5e54319a139cf3b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Hyperreal.coeRingHom",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Real/Hyperreal.lean",
+  "kind": "def",
+  "line": 157,
+  "labels": [
+   "prop:hyperreals-ordered-field"
+  ],
+  "sha256": "8c7e0f18d824481c38bb5b7b87a36bb0c00a5c626dbba37d787d945ec089b64d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Hyperreal.coe_eq_coe",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Real/Hyperreal.lean",
+  "kind": "theorem",
+  "line": 68,
+  "labels": [
+   "prop:hyperreals-ordered-field"
+  ],
+  "sha256": "0c8a47aae7ece264a1d1dc34116119c0892af1a6e20bb7bccbe0fed2ff05078d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Hyperreal.coe_le_coe",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Real/Hyperreal.lean",
+  "kind": "theorem",
+  "line": 128,
+  "labels": [
+   "prop:hyperreals-ordered-field"
+  ],
+  "sha256": "dd22cf7e971ca4c7beccee79135b2a96f68e24b17c44841ac71a689d66240a43",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Hyperreal.coe_lt_coe",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Real/Hyperreal.lean",
+  "kind": "theorem",
+  "line": 132,
+  "labels": [
+   "prop:hyperreals-ordered-field"
+  ],
+  "sha256": "2a673896dbff078bc44f2c2a77a94c13c83fac6ffd3661e6b1e109e151fc33eb",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Hyperreal.coe_lt_omega",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Real/Hyperreal.lean",
+  "kind": "theorem",
+  "line": 200,
+  "labels": [
+   "prop:omega-epsilon"
+  ],
+  "sha256": "5e0e25fc03bf65ab005f3ae094856a9af8370fb5c6f46eabe31faba9c632ba8d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Hyperreal.epsilon",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Real/Hyperreal.lean",
+  "kind": "def",
+  "line": 229,
+  "labels": [
+   "prop:omega-epsilon"
+  ],
+  "sha256": "6237fd6d02a10b210cfe443ae480d4d8ad6e412fa14acc0258cd1d1efa3a2d09",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Hyperreal.epsilon_lt_of_pos",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Real/Hyperreal.lean",
+  "kind": "theorem",
+  "line": 314,
+  "labels": [
+   "prop:omega-epsilon"
+  ],
+  "sha256": "8e4c4bfc96dc52422d4e9f0347d86450dd8438c005e54120d8efe88949a1c354",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Hyperreal.epsilon_pos",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Real/Hyperreal.lean",
+  "kind": "theorem",
+  "line": 244,
+  "labels": [
+   "prop:omega-epsilon"
+  ],
+  "sha256": "abbe7cf92f1383b930cd4c0bbb7d7e3645fdaddf5142d4cd7036d70743dd2fac",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Hyperreal.inv_omega",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Real/Hyperreal.lean",
+  "kind": "theorem",
+  "line": 236,
+  "labels": [
+   "prop:omega-epsilon"
+  ],
+  "sha256": "1237cb0a7979739493b31edfe681afb773e12646be44c474cd395836c13b909f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Hyperreal.ofReal",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Real/Hyperreal.lean",
+  "kind": "def",
+  "line": 63,
+  "labels": [
+   "def:hyperreals"
+  ],
+  "sha256": "39e993451b6c60a334157dc8a883ddd8d11e4c090f9491a6b3240e22b8825f94",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Hyperreal.ofSeq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Real/Hyperreal.lean",
+  "kind": "def",
+  "line": 182,
+  "labels": [
+   "def:hyperreals"
+  ],
+  "sha256": "d7c592fc825255c888fba2ebd2f0a88ad661556d9cc953ea1e2083caacac6fcb",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Hyperreal.ofSeq_le_ofSeq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Real/Hyperreal.lean",
+  "kind": "theorem",
+  "line": 189,
+  "labels": [
+   "def:hyperreals"
+  ],
+  "sha256": "7d08eb5cfa03e5f3c36dcc2533d9d7a357fd8ba71fd0ad385cdb1f73e930e8e8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Hyperreal.ofSeq_lt_ofSeq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Real/Hyperreal.lean",
+  "kind": "theorem",
+  "line": 186,
+  "labels": [
+   "prop:hyperreals-ordered-field"
+  ],
+  "sha256": "8c45a3b2c344d2b187ce315ab7a12f310d161e9968acfb4e3052c0d363374e4f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Hyperreal.omega",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Real/Hyperreal.lean",
+  "kind": "def",
+  "line": 195,
+  "labels": [
+   "prop:omega-epsilon"
+  ],
+  "sha256": "29b75eb8a4d72f1b304c7870c2d9d2e2fd4c2c794206578b376dc35ed17702ef",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Hyperreal.omega_pos",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Real/Hyperreal.lean",
+  "kind": "theorem",
+  "line": 206,
+  "labels": [
+   "prop:omega-epsilon"
+  ],
+  "sha256": "4fdea396d82624ec2d79cc6df6c8db198d25bbcd9fdf3c32796676aed91337a8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Hyperreal.stdPart_map",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Real/Hyperreal.lean",
+  "kind": "theorem",
+  "line": 268,
+  "labels": [
+   "prop:hyperreal-limits"
+  ],
+  "sha256": "e76bd06f1ed765cf042f7ff221d9b76e7b344c03412efc6554ed8c80d13fab5c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Hyperreal.stdPart_of_tendsto",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Real/Hyperreal.lean",
+  "kind": "theorem",
+  "line": 302,
+  "labels": [
+   "prop:hyperreal-limits"
+  ],
+  "sha256": "09476df7fd6a968c33f7449c97ab5dabb92ac3588abd52986718246948f73a03",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Hyperreal.tendsto_atTop_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Real/Hyperreal.lean",
+  "kind": "theorem",
+  "line": 340,
+  "labels": [
+   "prop:hyperreal-limits"
+  ],
+  "sha256": "903bc33d19f5d6c18595ddfb41feefafce81e5e8eda1691d9b80c6c43e1b1bb4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Hyperreal.tendsto_iff_forall",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Real/Hyperreal.lean",
+  "kind": "theorem",
+  "line": 280,
+  "labels": [
+   "prop:hyperreal-limits"
+  ],
+  "sha256": "9d14a9b4e85e74ceaf3132e0b9148f4cfb194693d80bccfdd51c13c6b4b48e4c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Hyperreal.tendsto_ofSeq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Real/Hyperreal.lean",
+  "kind": "theorem",
+  "line": 264,
+  "labels": [
+   "prop:hyperreal-limits"
+  ],
+  "sha256": "76a0773fe7d412146ec18fb7a0f51a693f4429c5f06784333015ef74e0d279da",
   "group": 2,
   "review": "Mathlib"
  },
@@ -19509,6 +20334,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MulArchimedeanClass.mulArchimedean_of_mk_eq_mk",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Archimedean/Class.lean",
+  "kind": "theorem",
+  "line": 505,
+  "labels": [
+   "prop:archimedean-infinitesimals"
+  ],
+  "sha256": "10df6c04ef60c12484ac7d78b039837c8567a697196e8dcf098c6974bd2de20f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Multiset.IsDershowitzMannaLT",
   "source": "mathlib",
   "file": "Mathlib/Data/Multiset/DershowitzManna.lean",
@@ -20582,6 +21420,19 @@
    "prop:finite-cardinals"
   ],
   "sha256": "be238d12fd581b41cc76a987461a12b54d01eb53c838bbb881fc6a26faaf7082",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.hyperfilter_le_atTop",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Filter/Ultrafilter/Basic.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "prop:hyperreal-limits"
+  ],
+  "sha256": "ada861345ee903a33942e264d1ebca9a0e839998def6fa7d9614285df0cd039e",
   "group": 2,
   "review": "Mathlib"
  },
@@ -35988,6 +36839,19 @@
    "prop:ackermann-function-basic"
   ],
   "sha256": "cc212ceec1fc5a165bf3a10a657d002f513eaa12f043b5b8623b4facb20de232",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "archimedean_iff_nat_lt",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Archimedean/Basic.lean",
+  "kind": "theorem",
+  "line": 312,
+  "labels": [
+   "prop:archimedean-infinitesimals"
+  ],
+  "sha256": "757e1eb47f6e62e9a9225f24429ac9f4e9c23908de8bf29421ab35ce9281f0cb",
   "group": 2,
   "review": "Mathlib"
  },
