@@ -61,7 +61,7 @@ def from_tag(t: str) -> int:
 def read_tags():
     pairs = []
     if TAGS.exists():
-        for line in TAGS.read_text().splitlines():
+        for line in TAGS.read_text(encoding="utf-8").splitlines():
             line = line.strip()
             if line and not line.startswith("#"):
                 tag, label = line.split()
@@ -94,7 +94,7 @@ def labels_in_order():
     """(label, stem) in document order."""
     out = []
     for stem, path in entry_files():
-        out += [(label, stem) for label in LABEL_RE.findall(path.read_text())]
+        out += [(label, stem) for label in LABEL_RE.findall(path.read_text(encoding="utf-8"))]
     return out
 
 
@@ -109,7 +109,7 @@ def items_with_two_labels():
     of the proof trees, and the other label's tag never gets a page."""
     groups = []
     for _, path in entry_files():
-        text = re.sub(r"(?<!\\)%.*", "", path.read_text())
+        text = re.sub(r"(?<!\\)%.*", "", path.read_text(encoding="utf-8"))
         current = []
         for m in ITEM_OR_LABEL_RE.finditer(text):
             if not m.group(1):
@@ -173,7 +173,7 @@ def main():
     if new_lines:
         header = "" if TAGS.exists() else (
             "# Permanent tags: TAG LABEL. Append-only; never edit or delete lines.\n")
-        with TAGS.open("a") as fh:
+        with TAGS.open("a", encoding="utf-8", newline="\n") as fh:
             fh.write(header + "\n".join(new_lines) + "\n")
     print(f"Assigned {len(new_lines)} new tag(s); {len(pairs) + len(new_lines)} in total.")
 

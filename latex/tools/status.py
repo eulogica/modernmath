@@ -74,7 +74,7 @@ def overrides():
     if not OVERRIDES.exists():
         return {}
     import yaml
-    data = yaml.safe_load(OVERRIDES.read_text()) or {}
+    data = yaml.safe_load(OVERRIDES.read_text(encoding="utf-8")) or {}
     return {label: (v["status"], v.get("reason", "")) for label, v in data.items()}
 
 
@@ -83,7 +83,7 @@ def bib_types():
     types = {}
     for f in layout.bibliographies():
         if f.exists():
-            for m in ENTRY.finditer(f.read_text()):
+            for m in ENTRY.finditer(f.read_text(encoding="utf-8")):
                 types.setdefault(m.group(2), m.group(1).lower())
     return types
 

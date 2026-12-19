@@ -560,17 +560,18 @@ def main(argv):
     (out / "data").mkdir(parents=True)
     t = Tree()
     msc.write(out / "data", t.nodes, t.forms_list, t.tree, t.crossref)
-    (out / "data" / "msc.json").write_text(json.dumps(compact(t), ensure_ascii=False, separators=(",", ":")))
+    (out / "data" / "msc.json").write_text(json.dumps(compact(t), ensure_ascii=False, separators=(",", ":")),
+                                           encoding="utf-8", newline="\n")
     shutil.copy(HERE / "msc.css", out / "msc.css")
-    viewer = (HERE / "viewer.html").read_text().replace("<!-- licence -->", LICENCE_HTML)
-    (out / "index.html").write_text(viewer)
+    viewer = (HERE / "viewer.html").read_text(encoding="utf-8").replace("<!-- licence -->", LICENCE_HTML)
+    (out / "index.html").write_text(viewer, encoding="utf-8", newline="\n")
     count = 0
     guided = guides(t)
     for code in t.node:
         if code == msc.ROOT or code in t.entries:  # the home page, and the entries' own pages
             continue
         (out / code).mkdir()
-        (out / code / "index.html").write_text(page(t, code, guided.get(code)))
+        (out / code / "index.html").write_text(page(t, code, guided.get(code)), encoding="utf-8", newline="\n")
         count += 1
     print(f"Wrote the pages of the tree of ModernMath: {count} classes of MSC2020 at /msc/<code>/, "
           f"the interactive tree and cross-reference graph at /msc/, and the data at /msc/data/")

@@ -188,7 +188,7 @@ def latex_links(site, src):
             continue
         heading.insert_after(BeautifulSoup(
             link_html(f"../depgraph/{slug(layout.part_of(e['file']))}/"), "html.parser"))
-        page.write_text(str(soup), encoding="utf-8")
+        page.write_text(str(soup), encoding="utf-8", newline="\n")
         done += 1
     return done
 
@@ -228,7 +228,7 @@ def latex_entry_graphs(site, src):
             f'title="Dependency graph of {title}" '
             f'style="width:100%;height:32rem;border:1px solid #d6dbe0;border-radius:6px"></iframe>'
             f'</details>', "html.parser"))
-        page.write_text(str(soup), encoding="utf-8")
+        page.write_text(str(soup), encoding="utf-8", newline="\n")
         done += 1
     return done
 
@@ -251,7 +251,7 @@ def myst_entry_graph(path, file, title):
              f":::{{iframe}} {embed_url(file)}", ":width: 100%",
              f":title: Dependency graph of {title}", ":::", "::::"]
     lines[at + 1:at + 1] = block
-    path.write_text("\n".join(lines), encoding="utf-8")
+    path.write_text("\n".join(lines), encoding="utf-8", newline="\n")
     return True
 
 
@@ -288,7 +288,7 @@ def myst_links():
                 at = below_banner(lines, i)
                 lines[at:at] = ["", f"[Dependency graph]({url}) of this area: {LINK_TEXT}."]
                 break
-        path.write_text("\n".join(lines), encoding="utf-8")
+        path.write_text("\n".join(lines), encoding="utf-8", newline="\n")
         done += 1
     print(f"Linked the dependency graph from the introductions of {done} areas (MyST)")
     src = site_map.read(ROOT / "latex")
@@ -375,7 +375,7 @@ def main(argv):
             data["vaultAll"] = "../ModernMath.zip"
         page = template.replace("%%TITLE%%", html.escape(f"Dependency graph: {data['area']}"))
         page = page.replace("%%DATA%%", json.dumps(data, ensure_ascii=False).replace("</", "<\\/"))
-        (folder / "index.html").write_text(page, encoding="utf-8")
+        (folder / "index.html").write_text(page, encoding="utf-8", newline="\n")
         vault_cell = (f'<a href="{data["slug"]}/{data["vault"]}">{name}</a>' if data["vault"] else "")
         rows.append(f'<tr><td><a href="{data["slug"]}/">{html.escape(title)}</a></td>'
                     f'<td class="n">{len(data["entries"])}</td><td class="n">{len(data["nodes"])}</td>'
@@ -388,7 +388,7 @@ def main(argv):
                   'are rebuilt with them.') if whole else ""
     (out / "index.html").write_text(INDEX.format(rows="\n".join(rows), vault=vault_note, repo=REPO_URL,
                                                  commit=commit, short=commit[:7], licence=layout.LICENCE,
-                                                 licence_url=layout.LICENCE_URL), encoding="utf-8")
+                                                 licence_url=layout.LICENCE_URL), encoding="utf-8", newline="\n")
     if (site / "latex").is_dir():
         print(f"Linked the dependency graph from the introductions of {latex_links(site, src)} "
               "areas (LaTeX)")

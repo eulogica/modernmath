@@ -209,8 +209,9 @@ stem	primary	secondary	note
 46-functional-analysis/18-asplund-rnp	46B22	46G05 46B10	
 46-functional-analysis/19-banach-descriptive	46B20	03E15 54H05	judgement call: Banach or descriptive primary
 46-functional-analysis/62-ordered-banach-spaces	46B40	46B50 46B25	cones in Banach spaces, not Banach lattices (46B42)
-46-functional-analysis/70-banach-lattices	46B42	46A40 47B60 47B65	after ordered Banach spaces, which it uses
+46-functional-analysis/70-banach-lattices	46B42	46A40 47A10 47B60 47B65 47D06	after ordered Banach spaces, which it uses
 46-functional-analysis/72-free-banach-lattices	46B42	46A40 46M15 46M40	
+46-functional-analysis/74-projective-banach-lattices	46B42	46E05 46M10 54C55	
 46-functional-analysis/20-hilbert-spaces	46C05		
 46-functional-analysis/64-bilipschitz-derivatives	46G05	03E15 46T20	
 46-functional-analysis/21-banach-algebras	46H05	46J05 47A10	

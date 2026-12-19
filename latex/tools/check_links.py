@@ -29,7 +29,7 @@ ids_cache = {}
 def ids_of(path):
     if path not in ids_cache:
         try:
-            ids_cache[path] = {m.group(2) for m in IDS.finditer(path.read_text(errors="replace"))}
+            ids_cache[path] = {m.group(2) for m in IDS.finditer(path.read_text(encoding="utf-8", errors="replace"))}
         except Exception:
             ids_cache[path] = set()
     return ids_cache[path]
@@ -58,7 +58,7 @@ pages = list(SITE.rglob("*.html"))
 checked = 0
 for page in pages:
     # Links in the markup only: scripts (the tag lookup, the data of the MyST pages) are left out.
-    text = SCRIPT.sub("", page.read_text(errors="replace"))
+    text = SCRIPT.sub("", page.read_text(encoding="utf-8", errors="replace"))
     for m in ATTR.finditer(text):
         url = m.group(2).strip()
         if not url or url.startswith(("mailto:", "javascript:", "data:", "tel:", "{", "$")):
