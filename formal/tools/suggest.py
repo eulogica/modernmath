@@ -54,7 +54,7 @@ def main():
     print("|---|---|---|---|---|")
     for stem in layout.stems(latex):
         for kind, title, label in ((m.group(1), m.group(2), m.group(3)) for m in
-                                   ENV.finditer((latex / "entries" / f"{stem}.tex").read_text())):
+                                   ENV.finditer((latex / "entries" / f"{stem}.tex").read_text(encoding="utf-8"))):
             if not title or label in linked:
                 continue
             w = words(title)

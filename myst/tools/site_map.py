@@ -538,6 +538,10 @@ def grouped_toc():
 
 
 def main():
+    # The titles printed below have maths in Unicode. A redirected stdout on Windows
+    # encodes in the code page (cp1252), which lacks those letters; Linux uses UTF-8.
+    if sys.stdout.encoding.lower() != "utf-8":
+        sys.stdout.reconfigure(encoding="utf-8")
     src = site_map.read(ROOT / "latex")
     ctx = Context(src)
     entries = [ROOT / layout.myst_rel(s) for s in layout.stems() if not layout.is_intro(s)]

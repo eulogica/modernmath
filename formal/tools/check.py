@@ -74,7 +74,7 @@ def main():
     latex = formal.ROOT / "latex"
     labels = set()
     for stem in layout.stems(latex):
-        labels |= set(re.findall(r"\\label\{([^}]+)\}", (latex / "entries" / f"{stem}.tex").read_text()))
+        labels |= set(re.findall(r"\\label\{([^}]+)\}", (latex / "entries" / f"{stem}.tex").read_text(encoding="utf-8")))
     parts = {slug for slug, _, _ in layout.PARTS}
     sources = formal.sources()
     data = formal.data()

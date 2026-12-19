@@ -62,7 +62,7 @@ def native():
         for full, kind, i, _ in decls:
             doc, _, end, _, first = locate.excerpt(lines, i)
             code = "\n".join(lines[first:end + 1]).rstrip()
-            out.append(dict(decl=full, source="modernmath", file=str(path.relative_to(LEAN)),
+            out.append(dict(decl=full, source="modernmath", file=path.relative_to(LEAN).as_posix(),
                             kind=kind, line=i + 1, code=code,
                             labels=sorted(set(LABEL.findall(doc))), start=first + 1,
                             end=end + 1, copyright=copyright_, authors=authors))
@@ -91,7 +91,7 @@ def imported():
 
 
 def reviews():
-    doc = yaml.safe_load(REVIEWS.read_text()) if REVIEWS.exists() else None
+    doc = yaml.safe_load(REVIEWS.read_text(encoding="utf-8")) if REVIEWS.exists() else None
     return (doc or {}).get("reviews") or []
 
 
@@ -218,15 +218,15 @@ def main():
     md, js = build()
     if a.check:
         stale = [p for p, text in ((LEDGER, md), (JSON, js))
-                 if not p.exists() or p.read_text() != text]
+                 if not p.exists() or p.read_text(encoding="utf-8") != text]
         if stale:
-            sys.exit("Out of date: " + ", ".join(str(p.relative_to(formal.ROOT)) for p in stale)
+            sys.exit("Out of date: " + ", ".join(p.relative_to(formal.ROOT).as_posix() for p in stale)
                      + ". Run python3 formal/tools/ledger.py and commit the result.")
         print("The ledger of the Lean code is up to date.")
         return
-    LEDGER.write_text(md)
-    JSON.write_text(js)
-    print(f"Wrote {LEDGER.relative_to(formal.ROOT)} and {JSON.relative_to(formal.ROOT)}")
+    LEDGER.write_text(md, encoding="utf-8", newline="\n")
+    JSON.write_text(js, encoding="utf-8", newline="\n")
+    print(f"Wrote {LEDGER.relative_to(formal.ROOT).as_posix()} and {JSON.relative_to(formal.ROOT).as_posix()}")
 
 
 if __name__ == "__main__":
