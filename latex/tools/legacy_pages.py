@@ -267,6 +267,9 @@ SPA_ROUTES = r"""
     addEventListener("pageshow", (event) => {
         if (event.persisted) window.mmSplitTarget = null;
     });
+    // The router starts from an async module script and may already have changed the
+    // address before this deferred script ran.
+    schedule();
 })();
 """
 

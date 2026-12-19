@@ -177,6 +177,34 @@ assert.deepEqual(page.replaced, ['/area/new/#moved', '/area/new/#moved']);
 """
         subprocess.run(["node", "-e", driver, json.dumps([inline, shared])], check=True)
 
+    def test_myst_route_taken_before_the_shared_script_runs(self):
+        # React Router starts from an async module script and may navigate before the
+        # deferred shared script has wrapped history: the script must still follow the
+        # address it finds when it runs, and only that one.
+        self.run_it()
+        script = (self.site / legacy_pages.SPA_ROUTE_ASSET).read_text()
+        driver = r"""
+const vm = require('node:vm');
+const assert = require('node:assert/strict');
+const script = JSON.parse(process.argv[1]);
+for (const [path, hash, expected] of [
+    ['/area/old/', '#moved', ['/area/new/#moved']],
+    ['/area/old/', '#kept', []],
+    ['/area/old/', '', []],
+    ['/unrelated/', '#moved', []],
+]) {
+    const replaced = [];
+    const location = {pathname: path, search: '', hash, replace: url => replaced.push(url)};
+    const original = function () { return undefined; };
+    const context = {history: {pushState: original, replaceState: original}, location,
+                     queueMicrotask: f => f(), addEventListener: () => {}};
+    context.window = context;
+    vm.runInNewContext(script, context);
+    assert.deepEqual(replaced, expected, path + hash);
+}
+"""
+        subprocess.run(["node", "-e", driver, json.dumps(script)], check=True)
+
     def test_proofs_alias_preserves_query_and_chooses_fragment_base(self):
         path = self.site / "alias.html"
         legacy_pages.forward(path, "/area/new/#intro", "/area/old/", "sec-proofs-old")
