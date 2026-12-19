@@ -3932,6 +3932,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Cardinal.small_iff_lift_mk_lt_univ",
+  "source": "mathlib",
+  "file": "Mathlib/SetTheory/Ordinal/Univ.lean",
+  "kind": "theorem",
+  "line": 174,
+  "labels": [
+   "thm:zfc-axioms-model"
+  ],
+  "sha256": "9f4eb3afd83440a2fa1f607a369e2268c7d456623999e34a8ac70fd12331b2b0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Cardinal.succ_aleph",
   "source": "mathlib",
   "file": "Mathlib/SetTheory/Cardinal/Aleph.lean",
