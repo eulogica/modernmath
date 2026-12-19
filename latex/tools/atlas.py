@@ -123,7 +123,7 @@ def read_ledger():
     if not path.exists():
         return {}
     try:
-        return {(it["source"], it["decl"]): it["group"] for it in json.loads(path.read_text())}
+        return {(it["source"], it["decl"]): it["group"] for it in json.loads(path.read_text(encoding="utf-8"))}
     except (json.JSONDecodeError, KeyError, TypeError):
         return {}
 
@@ -470,12 +470,12 @@ def main(argv):
     out = Path(argv[0]).resolve() / "atlas"
     out.mkdir(parents=True, exist_ok=True)
     blob = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
-    (out / "atlas.json").write_text(blob, encoding="utf-8")
+    (out / "atlas.json").write_text(blob, encoding="utf-8", newline="\n")
     (out / "README.md").write_text(README.format(commit=data["commit"], largest=data["largest"]),
-                                   encoding="utf-8")
+                                   encoding="utf-8", newline="\n")
     page = (HERE / "atlas.html").read_text(encoding="utf-8")
     page = page.replace("%%DATA%%", blob.replace("</", "<\\/"))
-    (out / "index.html").write_text(page, encoding="utf-8")
+    (out / "index.html").write_text(page, encoding="utf-8", newline="\n")
     print(f"Wrote {out / 'index.html'} ({len(page) // 1024} KB)")
 
 

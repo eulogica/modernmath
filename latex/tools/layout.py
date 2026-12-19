@@ -72,7 +72,7 @@ STRAND = re.compile(r"^%\s*strand:\s*(\S+)\s+(.+?)\s*$", re.M)
 
 def part_files(latex_dir=LATEX):
     """The part.tex files, as stems ("polish-groups/part"), in document order."""
-    main = (Path(latex_dir) / MAIN).read_text()
+    main = (Path(latex_dir) / MAIN).read_text(encoding="utf-8")
     return [name for name in INPUT.findall(main) if name.endswith("/part")]
 
 
@@ -80,9 +80,9 @@ def stems(latex_dir=LATEX):
     """Every entry file, as a stem, in document order."""
     latex_dir = Path(latex_dir)
     out = []
-    for name in INPUT.findall((latex_dir / MAIN).read_text()):
+    for name in INPUT.findall((latex_dir / MAIN).read_text(encoding="utf-8")):
         if name.endswith("/part"):
-            out += INPUT.findall((latex_dir / "entries" / f"{name}.tex").read_text())
+            out += INPUT.findall((latex_dir / "entries" / f"{name}.tex").read_text(encoding="utf-8"))
         else:
             out.append(name)
     return out
@@ -94,7 +94,7 @@ def strands(latex_dir=LATEX):
     out = []
     for name in part_files(latex_dir):
         part = name.split("/")[0]
-        text = (latex_dir / "entries" / f"{name}.tex").read_text()
+        text = (latex_dir / "entries" / f"{name}.tex").read_text(encoding="utf-8")
         out += [(f"{part}/{stem}", title) for stem, title in STRAND.findall(text)]
     return out
 

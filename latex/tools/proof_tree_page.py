@@ -40,7 +40,7 @@ def myst_slugs(myst_dir):
         if not path.exists():
             continue
         slug = layout.myst_slug(layout.stem_of_myst(path))
-        for m in re.finditer(r"^:label:\s*(\S+)", path.read_text(), re.M):
+        for m in re.finditer(r"^:label:\s*(\S+)", path.read_text(encoding="utf-8"), re.M):
             out[m.group(1)] = slug
     return out
 
@@ -162,7 +162,7 @@ def write(out_file, items, uses_stmt, uses_proof, cites, bib_links, pages, locs,
     page = VIEWER.replace("__DATA__", json.dumps(data, ensure_ascii=False).replace("</", "<\\/"))
     out_file = Path(out_file)
     out_file.parent.mkdir(parents=True, exist_ok=True)
-    out_file.write_text(page)
+    out_file.write_text(page, encoding="utf-8", newline="\n")
     if trees:
         main_file = out_file.parent / "main" / "index.html"
         drawn = write_main(main_file, [n for n in nodes if n["main"]], items, uses_stmt, uses_proof,
@@ -240,7 +240,7 @@ def write_main(out_file, mains, items, uses_stmt, uses_proof, cites, bib_links, 
             .replace("__ROWS__", "".join(rows)).replace("__BLOCKS__", "\n".join(blocks)))
     out_file = Path(out_file)
     out_file.parent.mkdir(parents=True, exist_ok=True)
-    out_file.write_text(page)
+    out_file.write_text(page, encoding="utf-8", newline="\n")
     return drawn
 
 

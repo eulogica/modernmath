@@ -25,10 +25,10 @@ class SplitPages(unittest.TestCase):
         (self.root / "legacy").mkdir(parents=True)
         (self.root / "legacy" / "split-pages.tsv").write_text(
             "# comment\n/area/old\t/area/new\n/latex/sec-old.html\t/latex/sec-new.html\n"
-            "/area/gone\t/area/new\n")
+            "/area/gone\t/area/new\n", encoding="utf-8", newline="\n")
         for path in ("area/old/index.html", "latex/sec-old.html"):
             (self.site / path).parent.mkdir(parents=True, exist_ok=True)
-            (self.site / path).write_text(PAGE)
+            (self.site / path).write_text(PAGE, encoding="utf-8", newline="\n")
 
     def tearDown(self):
         self.tmp.cleanup()
@@ -39,8 +39,8 @@ class SplitPages(unittest.TestCase):
 
     def test_the_old_pages_send_missing_anchors_on(self):
         self.assertEqual(self.run_it(), 2)
-        myst = (self.site / "area/old/index.html").read_text()
-        latex = (self.site / "latex/sec-old.html").read_text()
+        myst = (self.site / "area/old/index.html").read_text(encoding="utf-8")
+        latex = (self.site / "latex/sec-old.html").read_text(encoding="utf-8")
         self.assertIn('location.replace("/area/new/"+location.hash)', myst)
         self.assertIn('location.replace("/latex/sec-new.html"+location.hash)', latex)
         # in the head, and the body is untouched, so the page still hydrates
@@ -51,7 +51,7 @@ class SplitPages(unittest.TestCase):
     def test_running_twice_adds_the_script_once(self):
         self.run_it()
         self.assertEqual(self.run_it(), 0)
-        self.assertEqual((self.site / "area/old/index.html").read_text().count("<script>"), 1)
+        self.assertEqual((self.site / "area/old/index.html").read_text(encoding="utf-8").count("<script>"), 1)
 
 
 if __name__ == "__main__":

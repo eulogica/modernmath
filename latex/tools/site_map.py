@@ -173,7 +173,7 @@ def read(latex_dir):
     raw = []  # (label, where, uses) before aliases are resolved
     section = 0
     for stem in files:
-        text = (latex_dir / "entries" / f"{stem}.tex").read_text()
+        text = (latex_dir / "entries" / f"{stem}.tex").read_text(encoding="utf-8")
         text = re.sub(r"(?<!\\)%.*", "", text)
         # Figures are numbered within their section, as \\numberwithin{figure}{section}.
         for k, fm in enumerate(FIGURE.finditer(text), 1):
