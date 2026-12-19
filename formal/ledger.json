@@ -23189,6 +23189,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Order.Frame.ofMinimalAxioms",
+  "source": "mathlib",
+  "file": "Mathlib/Order/CompleteBooleanAlgebra.lean",
+  "kind": "abbrev",
+  "line": 175,
+  "labels": [
+   "thm:frame-heyting"
+  ],
+  "sha256": "18fc2b78ba81e07b9cbd1b1ff7e2c9cd150d4d98cda0f8b24a9abc208083e683",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Order.Ideal.IsPrime.toPrimePair",
   "source": "mathlib",
   "file": "Mathlib/Order/PrimeIdeal.lean",
@@ -38418,6 +38431,19 @@
    "thm:boolean-heyting"
   ],
   "sha256": "a3059ad2e159617974478ad30322d62a4a1f2ea78e8b70712bc247222c453c02",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "himp_eq_sSup",
+  "source": "mathlib",
+  "file": "Mathlib/Order/CompleteBooleanAlgebra.lean",
+  "kind": "theorem",
+  "line": 455,
+  "labels": [
+   "thm:frame-heyting"
+  ],
+  "sha256": "bf8eb3913acda2b5925a8fe0d0114f47806f26ae3adab2451a3da10556361cdf",
   "group": 2,
   "review": "Mathlib"
  },

@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 22 | 22 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 3048 | 62 | 0 | 3110 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 3050 | 62 | 0 | 3112 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -1806,6 +1806,7 @@ group.
 | `Order.Frame` | Mathlib | class | `Mathlib/Order/CompleteBooleanAlgebra.lean`, line 76 | `def:frame` | Mathlib |  |
 | `Order.Frame.MinimalAxioms` | Mathlib | structure | `Mathlib/Order/CompleteBooleanAlgebra.lean`, line 63 | `def:frame` | Mathlib |  |
 | `Order.Frame.MinimalAxioms.of` | Mathlib | theorem | `Mathlib/Order/CompleteBooleanAlgebra.lean`, line 165 | `thm:frame-heyting` | Mathlib |  |
+| `Order.Frame.ofMinimalAxioms` | Mathlib | abbrev | `Mathlib/Order/CompleteBooleanAlgebra.lean`, line 175 | `thm:frame-heyting` | Mathlib |  |
 | `Order.Ideal.IsPrime.toPrimePair` | Mathlib | def | `Mathlib/Order/PrimeIdeal.lean`, line 89 | `lem:prime-filter` | Mathlib |  |
 | `Order.Ideal.PrimePair.F_isPrime` | Mathlib | theorem | `Mathlib/Order/PrimeIdeal.lean`, line 202 | `lem:prime-filter` | Mathlib |  |
 | `Order.IsNormal` | Mathlib | structure | `Mathlib/Order/IsNormal.lean`, line 41 | `def:normal-function` | Mathlib |  |
@@ -2968,6 +2969,7 @@ group.
 | `hasCardinalLT_iUnion` | Mathlib | lemma | `Mathlib/SetTheory/Cardinal/HasCardinalLT.lean`, line 176 | `prop:regular-singular-cardinals` | Mathlib |  |
 | `himp_bot` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 536 | `def:heyting-algebra` | Mathlib |  |
 | `himp_eq` | Mathlib | theorem | `Mathlib/Order/BooleanAlgebra/Basic.lean`, line 431 | `prop:heyting-examples`, `thm:boolean-heyting` | Mathlib |  |
+| `himp_eq_sSup` | Mathlib | theorem | `Mathlib/Order/CompleteBooleanAlgebra.lean`, line 455 | `thm:frame-heyting` | Mathlib |  |
 | `himp_eq_top_iff` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 241 | `prop:heyting-adjunction` | Mathlib |  |
 | `himp_himp` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 255 | `prop:implication-rules` | Mathlib |  |
 | `himp_inf_distrib` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 276 | `prop:implication-rules` | Mathlib |  |

@@ -5096,14 +5096,16 @@ def:frame:
     checked: 2026-12-19
 
 thm:frame-heyting:
-  - decl: [inf_sSup_eq, Order.Frame.MinimalAxioms.of]
-    match: partial
+  - decl: [inf_sSup_eq, Order.Frame.MinimalAxioms.of, Order.Frame.ofMinimalAxioms, himp_eq_sSup]
+    match: same
     note: >-
-      inf_sSup_eq is the infinite distributive law in a frame of Mathlib, that is, in a
-      complete Heyting algebra, and MinimalAxioms.of packages it. The formula for the
-      implication (himp_eq_sSup) and the converse, that a complete lattice with the
-      infinite distributive law is a Heyting algebra with that implication
-      (Order.Frame.ofMinimalAxioms), are in the same file but are not linked here.
+      A frame of Mathlib (Order.Frame) is a complete Heyting algebra, and the frames of the
+      entry are Order.Frame.MinimalAxioms (Definition~\ref{def:frame}), so the equivalence
+      is stated as two constructions. inf_sSup_eq is the infinite distributive law in a
+      complete Heyting algebra, and MinimalAxioms.of packages it. Conversely,
+      Order.Frame.ofMinimalAxioms makes a complete lattice with that law a Heyting algebra
+      with a ⇨ b = sSup {c | c ⊓ a ≤ b}, and himp_eq_sSup gives this formula for the
+      implication of every complete Heyting algebra.
     checked: 2026-12-19
 
 cor:finite-distributive-heyting:

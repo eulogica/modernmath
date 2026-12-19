@@ -22792,6 +22792,19 @@
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Yaël Dillies"
   },
+  "Order.Frame.ofMinimalAxioms": {
+   "file": "Mathlib/Order/CompleteBooleanAlgebra.lean",
+   "module": "Mathlib.Order.CompleteBooleanAlgebra",
+   "line": 175,
+   "end": 180,
+   "start": 171,
+   "kind": "abbrev",
+   "doc": "Construct a frame instance using the minimal amount of work needed.\n\nThis sets `a ⇨ b := sSup {c | c ⊓ a ≤ b}` and `aᶜ := a ⇨ ⊥`.",
+   "statement": "abbrev ofMinimalAxioms [CompleteLattice α] (minAx : MinimalAxioms α) : Frame α",
+   "code": "/-- Construct a frame instance using the minimal amount of work needed.\n\nThis sets `a ⇨ b := sSup {c | c ⊓ a ≤ b}` and `aᶜ := a ⇨ ⊥`. -/\n-- See note [reducible non-instances]\nabbrev ofMinimalAxioms [CompleteLattice α] (minAx : MinimalAxioms α) : Frame α where\n  compl a := sSup {c | c ⊓ a ≤ ⊥}\n  himp a b := sSup {c | c ⊓ a ≤ b}\n  le_himp_iff _ b c :=\n    ⟨fun h ↦ (inf_le_inf_right _ h).trans (by simp [minAx.sSup_inf_eq]), fun h ↦ le_sSup h⟩\n  himp_bot _ := rfl",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Yaël Dillies"
+  },
   "Order.Ideal.IsPrime.toPrimePair": {
    "file": "Mathlib/Order/PrimeIdeal.lean",
    "module": "Mathlib.Order.PrimeIdeal",
@@ -37924,6 +37937,19 @@
    "code": "theorem himp_eq : x ⇨ y = y ⊔ xᶜ :=\n  BooleanAlgebra.himp_eq x y",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Bryan Gin-ge Chen"
+  },
+  "himp_eq_sSup": {
+   "file": "Mathlib/Order/CompleteBooleanAlgebra.lean",
+   "module": "Mathlib.Order.CompleteBooleanAlgebra",
+   "line": 455,
+   "end": 456,
+   "start": 455,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem himp_eq_sSup : a ⇨ b = sSup {w | w ⊓ a ≤ b}",
+   "code": "theorem himp_eq_sSup : a ⇨ b = sSup {w | w ⊓ a ≤ b} :=\n  (isGreatest_himp a b).isLUB.sSup_eq.symm",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Yaël Dillies"
   },
   "himp_eq_top_iff": {
    "file": "Mathlib/Order/Heyting/Basic.lean",
