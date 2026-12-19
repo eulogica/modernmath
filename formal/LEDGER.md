@@ -25,7 +25,7 @@ group.
 
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
-| 1. Not reviewed by a person | 0 | 0 | 22 | 22 |
+| 1. Not reviewed by a person | 0 | 0 | 92 | 92 |
 | 2. Reviewed by a person, or from Mathlib or Tau Ceti | 2905 | 62 | 0 | 2967 |
 
 ## 1. Not reviewed by a person (ModernMath)
@@ -34,12 +34,77 @@ group.
 |---|---|---|---|---|---|---|
 | `ModernMath.IsComplementedSubspace` | ModernMath | def | `ModernMath/Defs/FunctionalAnalysis/BairePrinciples.lean`, line 42 | `def:complemented-subspace` |  | candidate for a Tau Ceti roadmap |
 | `ModernMath.IsGenericallyErgodic` | ModernMath | def | `ModernMath/Defs/MathematicalLogic/BorelReducibility.lean`, line 51 | `def:generically-ergodic` |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.coeffNorm` | ModernMath | def | `ModernMath/Defs/MathematicalLogic/OrdinalNotations.lean`, line 47 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.height` | ModernMath | def | `ModernMath/Defs/MathematicalLogic/OrdinalNotations.lean`, line 54 |  |  | candidate for a Tau Ceti roadmap |
 | `ModernMath.uniform_boundedness` | ModernMath | theorem | `ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean`, line 42 | `thm:uniform-boundedness` |  | candidate for a Tau Ceti roadmap |
 | `ModernMath.open_mapping` | ModernMath | theorem | `ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean`, line 49 | `thm:open-mapping` |  | candidate for a Tau Ceti roadmap |
 | `ModernMath.inverse_mapping` | ModernMath | theorem | `ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean`, line 60 | `cor:inverse-mapping` |  | candidate for a Tau Ceti roadmap |
 | `ModernMath.closed_graph` | ModernMath | theorem | `ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean`, line 67 | `thm:closed-graph` |  | candidate for a Tau Ceti roadmap |
 | `ModernMath.closed_graph_of_tendsto_zero` | ModernMath | theorem | `ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean`, line 74 | `thm:closed-graph` |  | candidate for a Tau Ceti roadmap |
 | `ModernMath.not_isSmooth_of_isGenericallyErgodic` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/BorelReducibility.lean`, line 45 | `prop:generically-ergodic-not-smooth` |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.coeffNorm_zero` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 63 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.coeffNorm_oadd` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 65 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.height_zero` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 68 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.height_oadd` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 70 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.iterate_ge` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 75 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.iterate_mono` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 84 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.onote_induction` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 95 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.fastGrowing_ge` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 100 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.fastGrowing_le_of_succ` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 117 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.fastGrowing_lt_of_succ` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 123 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.fastGrowing_at_one` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 134 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.lt_oadd_cases` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 150 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.lt_of_lt_omega_opow` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 168 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.lt_omega_opow_of_nfBelow` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 175 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.not_lt_zero` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 178 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.lt_of_lt_omega_opow_succ` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 185 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.lt_of_lt_omega_opow_limit` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 204 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.lt_fundamentalSequence` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 216 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.fastGrowing_lt_fastGrowing` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 311 | `thm:fast-growing-domination` |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.tower` | ModernMath | def | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 343 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.tower_zero` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 345 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.tower_succ` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 347 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.nf_tower` | ModernMath | instance | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 350 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.repr_tower_succ` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 355 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.tower_le_tower_succ` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 358 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.tower_mono` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 361 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.lt_tower_height` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 367 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.tower_height_le` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 378 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.coeffNorm_tower_le` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 398 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.fastGrowingε₀_eq` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 403 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.fastGrowing_lt_fastGrowingε₀` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 407 | `thm:fast-growing-domination` |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.Step` | ModernMath | def | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 418 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.Reach` | ModernMath | def | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 422 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.Step.fastGrowing_le` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 424 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.Reach.fastGrowing_le` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 431 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.Step.under` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 438 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.Reach.under` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 444 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.reach_zero` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 451 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.reach_oadd_pred` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 466 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.reach_oadd_le` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 480 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.natPred_one` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 492 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.Step.opow` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 495 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.Reach.opow` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 503 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.le_of_not_lt'` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 511 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.reach_of_succ_case` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 514 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.reach_of_limit_case` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 531 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.reach_fundamentalSequence` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 543 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.lt_add_one_onote` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 632 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.exists_succ` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 636 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.oadd_zero_le_oadd` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 656 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.oadd_le_oadd_right` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 663 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.omega_opow_le_oadd` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 667 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.fundamentalSequence_oadd_succ` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 676 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.exists_straddle` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 692 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.exists_fastGrowing_le` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 769 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.isLeast_fastGrowing_lt_fastGrowing` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 781 | `thm:fast-growing-domination` |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.isLeast_fastGrowing_lt_fastGrowingε₀` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 799 | `thm:fast-growing-domination` |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.fundamentalSequence_tower` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 824 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.height_iterate` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 833 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.coeffNorm_iterate` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 839 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.nf_iterate` | ModernMath | instance | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 845 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.coeffNorm_needed_at_ε₀` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 853 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.fastGrowing_four_lt` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 866 | `thm:fast-growing-domination` |  | candidate for a Tau Ceti roadmap |
 | `ModernMath.uniform_boundedness` | ModernMath | theorem | `ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean`, line 57 | `thm:uniform-boundedness` |  | candidate for a Tau Ceti roadmap |
 | `ModernMath.uniform_boundedness_isMeagre` | ModernMath | theorem | `ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean`, line 64 | `thm:uniform-boundedness` |  | candidate for a Tau Ceti roadmap |
 | `ModernMath.banach_steinhaus_limit` | ModernMath | theorem | `ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean`, line 71 | `cor:banach-steinhaus` |  | candidate for a Tau Ceti roadmap |
@@ -54,6 +119,11 @@ group.
 | `ModernMath.isBounded_iff_forall_dual` | ModernMath | theorem | `ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean`, line 152 | `cor:weakly-bounded` |  | candidate for a Tau Ceti roadmap |
 | `ModernMath.isBounded_iff_forall_apply` | ModernMath | theorem | `ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean`, line 159 | `cor:weakly-bounded` |  | candidate for a Tau Ceti roadmap |
 | `ModernMath.not_isSmooth_of_isGenericallyErgodic` | ModernMath | theorem | `ModernMath/Statements/MathematicalLogic/BorelReducibility.lean`, line 43 | `prop:generically-ergodic-not-smooth` |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.fastGrowing_lt_fastGrowing` | ModernMath | theorem | `ModernMath/Statements/MathematicalLogic/OrdinalNotations.lean`, line 53 | `thm:fast-growing-domination` |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.fastGrowing_lt_fastGrowingε₀` | ModernMath | theorem | `ModernMath/Statements/MathematicalLogic/OrdinalNotations.lean`, line 59 | `thm:fast-growing-domination` |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.isLeast_fastGrowing_lt_fastGrowing` | ModernMath | theorem | `ModernMath/Statements/MathematicalLogic/OrdinalNotations.lean`, line 66 | `thm:fast-growing-domination` |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.isLeast_fastGrowing_lt_fastGrowingε₀` | ModernMath | theorem | `ModernMath/Statements/MathematicalLogic/OrdinalNotations.lean`, line 75 | `thm:fast-growing-domination` |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.ONote.fastGrowing_four_lt` | ModernMath | theorem | `ModernMath/Statements/MathematicalLogic/OrdinalNotations.lean`, line 84 | `thm:fast-growing-domination` |  | candidate for a Tau Ceti roadmap |
 
 ## 2. Reviewed by a person (ModernMath), or from Mathlib or Tau Ceti
 
