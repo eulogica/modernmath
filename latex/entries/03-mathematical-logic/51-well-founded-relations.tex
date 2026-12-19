@@ -42,22 +42,6 @@ a step of a computation is written $\to$, and $x\to y$ is read ``$x$ reduces to
 $y$''. The supremum of a set of ordinals is as in
 Definition~\ref{def:supremum-ordinals}, and the supremum of the empty set is $0$.
 
-The statements of this entry are formalised in Mathlib, in the files
-\texttt{Mathlib/Order/WellFounded.lean} (by Jeremy Avigad and Mario Carneiro),
-\texttt{Mathlib/Order/RelClasses.lean} (by Jeremy Avigad, Mario Carneiro and Yury
-Kudryashov), \texttt{Mathlib/Order/GameAdd.lean} and
-\texttt{Mathlib/Logic/Hydra.lean} (by Junyan Xu),
-\texttt{Mathlib/SetTheory/Ordinal/Rank.lean} (by Yaël Dillies),
-\texttt{Mathlib/Logic/Relation.lean} (by Johannes Hölzl) and
-\texttt{Mathlib/Data/Multiset/DershowitzManna.lean} (by Haitian Wang and Malvin
-Gattinger). The notions of a well-founded relation and of an accessible point and
-the theorem that the transitive closure of a well-founded relation is well-founded
-belong to the core library of Lean. The minimality in
-Corollary~\ref{cor:ordinal-valued-well-founded}, the general form of
-Lemma~\ref{lem:newman-diamond}, the implication from (4) to (1) in
-Proposition~\ref{prop:confluence-conversion} and part (1) of Theorem~\ref{thm:hydra} for
-relations that are not irreflexive are not stated in Mathlib.
-
 \begin{definition}[Well-founded relation]\label{def:well-founded-relation}
 Let $R$ be a relation on a set $X$ and $S\subseteq X$. A point $m\in S$ is an
 \emph{$R$-minimal element} of $S$ if there is no $x\in S$ with $x\mathrel{R}m$. The
@@ -748,3 +732,21 @@ by Theorem~\ref{thm:hydra}; its termination can be proved with an ordering of te
 is built from the multiset ordering \cite[p.~555]{DershowitzPlaisted2001}, and it is not
 formalised in Mathlib.
 \end{remark}
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib, in the files
+\texttt{Mathlib/Order/WellFounded.lean} (by Jeremy Avigad and Mario Carneiro),
+\texttt{Mathlib/Order/RelClasses.lean} (by Jeremy Avigad, Mario Carneiro and Yury
+Kudryashov), \texttt{Mathlib/Order/GameAdd.lean} and
+\texttt{Mathlib/Logic/Hydra.lean} (by Junyan Xu),
+\texttt{Mathlib/SetTheory/Ordinal/Rank.lean} (by Yaël Dillies),
+\texttt{Mathlib/Logic/Relation.lean} (by Johannes Hölzl) and
+\texttt{Mathlib/Data/Multiset/DershowitzManna.lean} (by Haitian Wang and Malvin
+Gattinger). The notions of a well-founded relation and of an accessible point and
+the theorem that the transitive closure of a well-founded relation is well-founded
+belong to the core library of Lean. The minimality in
+Corollary~\ref{cor:ordinal-valued-well-founded}, the general form of
+Lemma~\ref{lem:newman-diamond}, the implication from (4) to (1) in
+Proposition~\ref{prop:confluence-conversion} and part (1) of Theorem~\ref{thm:hydra} for
+relations that are not irreflexive are not stated in Mathlib.

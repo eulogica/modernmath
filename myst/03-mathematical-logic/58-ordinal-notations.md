@@ -35,15 +35,6 @@ form of $\alpha$ to the base $\omega$ ({prf:ref}`thm-cantor-normal-form`), which
 meant when no base is mentioned. For a function $f\colon\mathbb{N}\to\mathbb{N}$ the
 $n$-th iterate is $f^n$, so that $f^0(x)=x$ and $f^{n+1}(x)=f(f^n(x))$.
 
-Most statements of this entry are formalised in Mathlib, in the files
-`Mathlib/SetTheory/Ordinal/Notation.lean` (by Mario Carneiro) and
-`Mathlib/SetTheory/Ordinal/FundamentalSequence.lean` (by Violeta Hernández Palacios
-and Mario Carneiro). These files do not contain the statement that the notations in normal
-form represent all the ordinals below $\varepsilon_0$, in
-{prf:ref}`thm-ordinal-notation-values`, or the comparison of the growth of the
-functions, {prf:ref}`thm-fast-growing-domination`, and only special cases of
-{prf:ref}`prop-cantor-normal-form-arithmetic` are separate statements there.
-
 :::{prf:definition} Ordinal notation, value, normal form
 :label: def-ordinal-notation
 
@@ -709,3 +700,14 @@ following points.
    $\omega,\omega^\omega,\dots$, which starts with $\tau_2$ in the notation of
    {prf:ref}`def-fast-growing-hierarchy`.
 :::
+
+% formalisation-note
+
+Most statements of this entry are formalised in Mathlib, in the files
+`Mathlib/SetTheory/Ordinal/Notation.lean` (by Mario Carneiro) and
+`Mathlib/SetTheory/Ordinal/FundamentalSequence.lean` (by Violeta Hernández Palacios
+and Mario Carneiro). These files do not contain the statement that the notations in normal
+form represent all the ordinals below $\varepsilon_0$, in
+{prf:ref}`thm-ordinal-notation-values`, or the comparison of the growth of the
+functions, {prf:ref}`thm-fast-growing-domination`, and only special cases of
+{prf:ref}`prop-cantor-normal-form-arithmetic` are separate statements there.

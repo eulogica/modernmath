@@ -36,19 +36,6 @@ of $X$ and ${}^{X}Y$ is the set of all functions from $X$ to $Y$; the letters
 $\kappa,\lambda,\mu,\nu$ stand for cardinals. The supremum of a set $A$ of ordinals
 is $\sup A=\bigcup A$, so $\sup\emptyset=0$.
 
-The statements of this entry are formalised in Mathlib, in files of the directory
-\texttt{Mathlib/SetTheory/Cardinal}. These are \texttt{Defs.lean},
-\texttt{Order.lean} and \texttt{Basic.lean} (by Johannes Hölzl, Mario Carneiro and
-Floris van Doorn), \texttt{SchroederBernstein.lean} (by Johannes Hölzl and Mario
-Carneiro), \texttt{Finite.lean} and \texttt{ToNat.lean} (by Aaron Anderson),
-\texttt{NatCard.lean} (by Kyle Miller), \texttt{ENat.lean} (by Yury Kudryashov),
-\texttt{Embedding.lean} (by Antoine Chambert-Loir) and \texttt{Rat.lean} (by Chris
-Hughes and Floris van Doorn). There a cardinal is a class of equinumerous types of a
-fixed universe, not an ordinal; the cardinals of this entry are the least ordinals of
-given cardinality, which Mathlib treats in the file
-\texttt{Mathlib/SetTheory/Ordinal/Basic.lean} (by Mario Carneiro and Floris van
-Doorn).
-
 \begin{theorem}[Schröder--Bernstein theorem]\label{thm:schroeder-bernstein}
 Let $X$ and $Y$ be sets and let $f\colon X\to Y$ and $g\colon Y\to X$ be injective
 functions. There is a bijection $h\colon X\to Y$ such that, for every $x\in X$,
@@ -738,3 +725,18 @@ in the proof that an infinite set has a countable infinite subset
 countable union of countable sets (Proposition~\ref{prop:countable-sets}(4)) cannot be
 proved without the axiom of choice \cite[p.~48]{Jech2003}.
 \end{remark}
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib, in files of the directory
+\texttt{Mathlib/SetTheory/Cardinal}. These are \texttt{Defs.lean},
+\texttt{Order.lean} and \texttt{Basic.lean} (by Johannes Hölzl, Mario Carneiro and
+Floris van Doorn), \texttt{SchroederBernstein.lean} (by Johannes Hölzl and Mario
+Carneiro), \texttt{Finite.lean} and \texttt{ToNat.lean} (by Aaron Anderson),
+\texttt{NatCard.lean} (by Kyle Miller), \texttt{ENat.lean} (by Yury Kudryashov),
+\texttt{Embedding.lean} (by Antoine Chambert-Loir) and \texttt{Rat.lean} (by Chris
+Hughes and Floris van Doorn). There a cardinal is a class of equinumerous types of a
+fixed universe, not an ordinal; the cardinals of this entry are the least ordinals of
+given cardinality, which Mathlib treats in the file
+\texttt{Mathlib/SetTheory/Ordinal/Basic.lean} (by Mario Carneiro and Floris van
+Doorn).

@@ -52,14 +52,6 @@ f\colon R^n\to R^n,\qquad f(\bar a)=(f_1(\bar a),\dots,f_n(\bar a)),
 is a \emph{polynomial map}. For $e=(e_1,\dots,e_n)\in\mathbb{N}^n$ one writes
 $\bar X^e=X_1^{e_1}\cdots X_n^{e_n}$.
 
-The statements of this entry are formalised in Mathlib (by Chris Hughes), in the files
-\texttt{Ring/Basic.lean}, \texttt{Ring/FreeCommRing.lean}, \texttt{Field/Basic.lean},
-\texttt{Field/CharP.lean} and \texttt{Field/IsAlgClosed.lean} of the folder
-\texttt{Mathlib/ModelTheory/Algebra}, and in the files \texttt{AxGrothendieck.lean} and
-\texttt{IsAlgClosed/Classification.lean} of the folder \texttt{Mathlib/FieldTheory}.
-Not in Mathlib are the theory $\mathrm{ACF}$ without a fixed characteristic and the
-examples.
-
 \begin{definition}[Language of rings]\label{def:language-of-rings}
 \uses{def:first-order-language, def:first-order-structure,
 def:structure-homomorphism}
@@ -568,3 +560,13 @@ later gave a topological proof of Ax's theorem and Rudin an algebraic one
 \cite[p.~68]{Marker2002}. Part (1) of Theorem~\ref{thm:ax-grothendieck}, for
 definable sets, is stated here in the form in which it is proved in Mathlib.
 \end{remark}
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib (by Chris Hughes), in the files
+\texttt{Ring/Basic.lean}, \texttt{Ring/FreeCommRing.lean}, \texttt{Field/Basic.lean},
+\texttt{Field/CharP.lean} and \texttt{Field/IsAlgClosed.lean} of the folder
+\texttt{Mathlib/ModelTheory/Algebra}, and in the files \texttt{AxGrothendieck.lean} and
+\texttt{IsAlgClosed/Classification.lean} of the folder \texttt{Mathlib/FieldTheory}.
+Not in Mathlib are the theory $\mathrm{ACF}$ without a fixed characteristic and the
+examples.

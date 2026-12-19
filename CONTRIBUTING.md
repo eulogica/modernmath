@@ -12,7 +12,7 @@ labels and permanent tags, and how to keep the two versions in sync.
 
 By proposing a change you agree that your contribution is published under the licence of
 what it changes: [CC BY 4.0](LICENSE) for the text, the figures and the data, the
-[Apache License 2.0](formal/lean/LICENSE) for the Lean code. Propose only what you may
+[Apache License 2.0](LICENSE-APACHE) for the programs and the Lean code. Propose only what you may
 publish under it; the [README](README.md) says what each licence covers.
 
 ## Where each page comes from
@@ -77,10 +77,46 @@ delete its existing lines.
   Its log shows any LaTeX error, any missing tag, and the MyST build.
 * The editor reviews the pull request. Discussion happens in its comments, and
   line-by-line suggestions can be accepted with one click.
-* Once merged, the change is live on the website within a few minutes.
+* Once merged, the change is live on the website when the site has been rebuilt, usually
+  within two hours.
 
 To suggest a new entry or report an error without writing it yourself, open an
 issue.
+
+## Writing entries that readers find
+
+Most readers arrive from a search engine, more and more of them through an AI assistant,
+and often in the middle of ModernMath. These rules, for new entries and for changes to
+old ones, help them find the right page and understand it.
+
+* **Keep every entry under 2 MB.** Google reads only the first 2 MB of a page: what comes
+  after cannot be found by a search. The page of a long entry is about six times as large
+  as its MyST file, because of the formulas and the links under each statement. Keep the MyST file
+  under 250 KB, and split the entry by topic before it reaches 330 KB. The build warns, with
+  the size, when the page of an entry passes 2 MB.
+* **Give the entry the title a reader would search for**: the usual name of its topic, in
+  words rather than symbols, and different from the titles of other entries.
+* **Open with what the topic is.** The first paragraph says it in plain words, with a brief
+  definition, so that it makes sense to someone who has read nothing else; an example and
+  the list of what the entry contains follow. Put the most important results early.
+* **Make the first sentence one that can stand alone.** Search engines show it under the
+  title, up to about 300 characters. If it needs formulas that plain text cannot write, or
+  refers to a numbered statement, add a `description` to the front matter of the MyST file.
+* **Name the results that have a name** ("Hopkins–Levitzki theorem"), in the usual
+  spelling, on one line. The search of the site puts names first, and only the tag pages of
+  named statements are shown to search engines.
+* **Link with words that say where the link goes**: "[compact operators](...)", not "here".
+  Link to the entry of a notion where the notion first appears.
+* **Describe every figure** in its alternative text: what it shows, not that it is a figure.
+* **Keep addresses and labels.** Other sites link to them. If a file has to be moved or
+  renamed, add its old address to `legacy/moved-pages.tsv`. To split an entry, keep its
+  file, title and labels for one part, give the other part a new file, and add the two
+  pages to `legacy/split-pages.tsv`, which sends links to the statements that moved on
+  to their new page.
+
+The rest is written by the build, so do not add it by hand: descriptions taken from the
+opening, dates of the last change, the sitemap, the Markdown copies, the data of the
+statements, and the licence.
 
 ## Comparing revisions
 

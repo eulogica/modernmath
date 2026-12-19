@@ -44,22 +44,6 @@ nonempty model of $T$ satisfies $\varphi$ under every assignment
 ({prf:ref}`def-semantic-consequence`). For a set $I$, $\mathcal{P}(I)$ is the set
 of its subsets.
 
-The statements of this entry are formalised in Mathlib. In the folder
-`Mathlib/ModelTheory` they are in the files `Ultraproducts.lean` and
-`Satisfiability.lean` (by Aaron Anderson) and, for
-{prf:ref}`lem-distinct-constants`(1), in `Semantics.lean` (by Aaron Anderson,
-Jesse Michael Han and Floris van Doorn). Filters and ultrafilters are in the folder
-`Mathlib/Order/Filter`, in the files `Defs.lean`, `Basic.lean` and
-`Finite.lean` (by Johannes Hölzl and Jeremy Avigad), `Cofinite.lean`,
-`Ultrafilter/Defs.lean` and `Ultrafilter/Basic.lean` (by Johannes Hölzl,
-Jeremy Avigad and Yury Kudryashov), `Bases/Finite.lean` (by Yury Kudryashov,
-Johannes Hölzl, Mario Carneiro and Patrick Massot), `Germ/Basic.lean` (by Yury
-Kudryashov and Abhimanyu Pallavi Sudhir) and `Ultrafilter/Cardinality.lean` (by
-Aaron Liu). Not in
-Mathlib are {prf:ref}`cor-ultrapower-elementary`
-and {prf:ref}`cor-finiteness-not-axiomatisable`, the examples, and the part of
-{prf:ref}`thm-large-models` on theories that are only known to have finite models.
-
 :::{prf:definition} Filter, ultrafilter
 :label: def-ultrafilter
 
@@ -815,3 +799,21 @@ $\mathrm{Th}(M)$ is maximal and complete by {prf:ref}`prop-maximal-theories`(1)
 and (2). A finitely satisfiable theory is satisfiable by
 {prf:ref}`thm-compactness-first-order`.
 :::
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib. In the folder
+`Mathlib/ModelTheory` they are in the files `Ultraproducts.lean` and
+`Satisfiability.lean` (by Aaron Anderson) and, for
+{prf:ref}`lem-distinct-constants`(1), in `Semantics.lean` (by Aaron Anderson,
+Jesse Michael Han and Floris van Doorn). Filters and ultrafilters are in the folder
+`Mathlib/Order/Filter`, in the files `Defs.lean`, `Basic.lean` and
+`Finite.lean` (by Johannes Hölzl and Jeremy Avigad), `Cofinite.lean`,
+`Ultrafilter/Defs.lean` and `Ultrafilter/Basic.lean` (by Johannes Hölzl,
+Jeremy Avigad and Yury Kudryashov), `Bases/Finite.lean` (by Yury Kudryashov,
+Johannes Hölzl, Mario Carneiro and Patrick Massot), `Germ/Basic.lean` (by Yury
+Kudryashov and Abhimanyu Pallavi Sudhir) and `Ultrafilter/Cardinality.lean` (by
+Aaron Liu). Not in
+Mathlib are {prf:ref}`cor-ultrapower-elementary`
+and {prf:ref}`cor-finiteness-not-axiomatisable`, the examples, and the part of
+{prf:ref}`thm-large-models` on theories that are only known to have finite models.

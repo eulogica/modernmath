@@ -42,7 +42,7 @@ can be compared before one is chosen:
 Every result is flagged as certified by a proof assistant, published in the
 literature or only in preprints (<https://modernmath.com/latex/status.html>).
 Statements that have been formalised are linked to the declarations of Mathlib
-(the Lean library) that formalise them, which the site reproduces with credit and
+(the Lean library) that formalise them, which the site links to, at a pinned commit, and
 marks in the proof trees; see [formal/README.md](formal/README.md) and
 <https://modernmath.com/latex/formalisation.html>.
 
@@ -109,16 +109,21 @@ licence, and say whether you changed anything. For example:
 > "Dual spaces and adjoint operators", ModernMath, edited by LogicArtificialis,
 > <https://modernmath.com/functional-analysis/duality/>, CC BY 4.0.
 
-It does not cover:
+The programs of ModernMath are under the [Apache License 2.0](LICENSE-APACHE): the scripts,
+style sheets, page templates and configuration that build and check the site and draw its
+figures (`latex/build.sh`, `latex/depgraph.sty`, `latex/tools/`, `myst/tools/`,
+`myst/widgets/`, `msc/tools/`, `formal/tools/`, `tools/`, `figures/*.py`, `.github/` and
+the like), and ModernMath's own Lean code (`formal/lean/`, [its copy of the
+licence](formal/lean/LICENSE)). What they write keeps the licence of what it is made from.
 
-* ModernMath's own Lean code (`formal/lean/`), under the [Apache License 2.0](formal/lean/LICENSE);
+Neither licence covers:
+
 * the code, docstrings and lists taken from Mathlib and other libraries, each under its own
   licence ([formal/README.md](formal/README.md), "Credits and licences");
 * the classes of MSC2020 and the files made from them, under CC BY-NC-SA 4.0
   ([msc/README.md](msc/README.md), "Licence");
 * passages quoted from other works, which remain their authors';
-* the logos, emblems and artwork in `images/`, and the programs that build the site, for
-  which no licence has been chosen yet.
+* the logos, emblems and artwork in `images/`, for which no licence has been chosen yet.
 
 ## Contributing
 

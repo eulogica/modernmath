@@ -179,6 +179,31 @@ note stays at the old place (see "MyST version" below). Do not copy a proof by h
    ModernMath: the MSC2020 codes, not Tau Ceti's list of roadmaps, decide where an
    entry lies.
 
+## Entries that readers find
+
+[CONTRIBUTING.md](CONTRIBUTING.md), "Writing entries that readers find", gives the rules
+that every new or changed entry follows so that search engines, AI assistants and the
+search of the site lead readers to it. Read it before writing. In short:
+
+* **An entry stays under 2 MB as a page**, the part that Google reads: a MyST file under
+  250 KB, split by topic before 330 KB (`wc -c myst/<area>/<entry>.md`; the page is about
+  six times the file). Never add to an entry that is over the limit: put the new material
+  in an entry of its own topic. On 18 December 2026 no entry is over it, and five are
+  close to it: 51, 54, 56, 58 and 73 of `46-functional-analysis` (54 and 73 are the two
+  halves of a split entry: see `legacy/split-pages.tsv`).
+* The title is the usual name of the topic; the first sentence says what the topic is and
+  makes sense alone, in plain text of at most 300 characters, or the front matter has a
+  `description`; named results carry their name, on one line.
+* Addresses and labels are permanent: a moved or renamed file gets a line in
+  `legacy/moved-pages.tsv`; when an entry is split, the part that keeps its title keeps
+  its file, the labels keep their names, and a line in `legacy/split-pages.tsv` sends
+  links to the anchors that moved on to the new entry.
+* What tells search engines about a page (title, description, canonical address, dates,
+  sitemap, `noindex`, Markdown copy, licence) is written by the build, and tested in
+  `latex/tools/tests/test_search_signals.py` and `test_copies.py`. Change the tools, never
+  the pages, and do not mark a class of MSC2020 `noindex`: readers arrive from search at
+  classes without entries too.
+
 ## The tree of ModernMath (`msc/`)
 
 ModernMath is organised as a tree: its root (rank 0) is the home page, and the
@@ -208,6 +233,12 @@ statement, is written in both sources. The best ones have a brief definition, on
 concrete example, the list "This entry contains" with a reference to each statement and
 what it says (in a long entry, a reference to each subsection instead of its
 statements), and the context of the entry. Keep that list in step with the statements.
+Where an entry is formalised, the note that says where (the files of Mathlib or another
+library, their authors, what is not formalised) is not in the opening: it ends the entry,
+in both sources, after a line `% formalisation-note`. On the MyST site
+`myst/tools/source_links.py` puts it, folded, in the dropdown at the foot of the page,
+with the source links, the date and the licence, and the references open and close with it; in the LaTeX version it is the last
+paragraph of the entry.
 See `msc/README.md`, which also
 gives the licence of MSC2020 (CC BY-NC-SA 4.0).
 
@@ -251,18 +282,19 @@ with no source, hence no flag.
 
 Statements can be linked to the declarations that formalise them in Mathlib (or
 another Lean library), in `formal/links/<area>.yaml`; the site shows the links,
-reproduces the declarations with credit and marks formalised statements in the
-proof trees. `formal/README.md` explains the files and the steps. The rules for
+points to the declarations (their documentation and their source at the pinned commit)
+and marks formalised statements in the proof trees. `formal/README.md` explains the files and the steps. The rules for
 content apply: link a declaration only after reading it, at the pinned commit,
 against the statement, and say in the link's note how the two differ. Links
 belong to the area of their statement's entry. Run `python3 formal/tools/check.py` after
 changing them. Link to Mathlib when it formalises the statement, and otherwise to
 Tau Ceti (`source: tauceti`), a library downstream of Mathlib written by AI
 contributors under human-directed roadmaps; ModernMath's Lean code imports in the
-same order (formal/README.md, "Mathlib first, then Tau Ceti"). Both sites show the
-full code of each linked declaration, read by `formal/tools/locate.py` from a
-checkout of the library at the pinned commit, with its credit; run it again after
-changing links. LEAN-PLAN.md plans the next step:
+same order (formal/README.md, "Mathlib first, then Tau Ceti"). The sites do not
+reproduce the code of Mathlib, Tau Ceti or any other library: they link to it, at the
+pinned commit, from the locations that `formal/tools/locate.py` reads from a checkout of
+the library; run it again after changing links. Only ModernMath's own Lean code is shown
+on the pages. LEAN-PLAN.md plans the next step:
 Lean code for every definition, and Lean code and certificates for every result, in
 ModernMath's own Lean library. That code is released under the Apache License 2.0,
 Mathlib's licence (`formal/lean/LICENSE`), and is written to Mathlib's standards
@@ -364,9 +396,13 @@ way upstream").
 * Do not write lists of dependencies or links to proofs by hand either. The
   same step labels every proof `proof-<label>` (from its LaTeX twin: the proofs
   of an entry come in the same order in both versions) and adds after every
-  statement a short block of links, from the `\uses` lists: what the statement
-  and its proof use, what uses it, its tag and its proof tree. On the LaTeX site
-  `postprocess.py` adds the same block. Its style is in `myst/encyclopaedia.css`.
+  statement a short block, from the `\uses` lists: the flag of the result, and
+  folded under it (a dropdown titled "Dependencies and links", or "Dependencies, links
+  and Lean"), what the statement and its proof use, what uses it, its formalisations
+  and ModernMath's own Lean code, its certificate, and the links to its tag, proof tree,
+  dependency graph and atlas. The folded part stays in the HTML, so that programs read
+  it, but readers see it only when they open it. On the LaTeX site `postprocess.py`
+  adds the same block. Its style is in `myst/encyclopaedia.css`.
 * Every proof is shown folded under its statement, on both sites and on every
   page (click "Proof" to open it; the LaTeX site also has a button that opens all
   the proofs of a page). The PDF shows the proofs where the sources put them.
@@ -499,14 +535,15 @@ way upstream").
   file of a LaTeX page or tag page, the code of a class, or the graph's area),
   otherwise the social card, and as description a tag page's "How to cite" line, the
   page's own description or the subtitle, always in Unicode, never TeX.
-* Search engines read only the first 2 MB of a page, and mystmd writes each formula four
-  times (MathML and the HTML of KaTeX, in the page and again in the data of the theme).
-  `myst/tools/light_pages.py`, which runs after `head_tags.py`, rewrites the pages of more
-  than 2 MB so that each formula is there as MathML only, and adds a script that draws it
+* mystmd writes each formula four times (MathML and the HTML of KaTeX, in the page and again
+  in the data of the theme). `myst/tools/light_pages.py`, which runs after `head_tags.py`,
+  rewrites the pages of more than 2 MB so that each formula is there as MathML only, drops
+  the drawing of icons that the style sheet hides, and adds a script that draws a formula
   with KaTeX when it comes near the screen: readers see the page as before. `KATEX` in that
-  script must be the version that mystmd uses. An entry whose content is still over 2 MB is
-  named in the build log; the part beyond is not found by search engines until the entry is
-  split, so keep new entries well below that (about 3,000 formulas).
+  script must be the version that mystmd uses. It may change attributes and the inside of
+  formulas, but never add or remove an element of the theme, which takes over the elements
+  it finds. The build warns of an entry whose content is still over 2 MB ("Entries that
+  readers find").
 * The editor's mark, monogram, seal and emblem are not figures either: they are
   images in `images/logicartificialis/`, taken from <https://logicartificialis.org>
   and resized, with no number, label or tag. The monogram is under the editor's
@@ -586,8 +623,9 @@ way upstream").
   guide describes both for their readers ("Copies for programs"): a change of the form of
   the data needs a new `FORMAT` there and a change of the guide. The build fails on a
   reference to nothing or a statement without a text in the MyST files.
-* The text, the figures and the data are under CC BY 4.0 (`LICENSE`; the README says what it
-  does not cover). `layout.LICENCE` and `layout.LICENCE_URL` name it for the pages, the copies
+* The text, the figures and the data are under CC BY 4.0 (`LICENSE`), the programs and the
+  Lean code under the Apache License 2.0 (`LICENSE-APACHE`); the README says what neither
+  covers. Copy code from elsewhere only if its licence allows it, with its notice. `layout.LICENCE` and `layout.LICENCE_URL` name it for the pages, the copies
   and the data, `project.license` in `myst/myst.yml` for the theme. Do not bring in text or
   figures from works whose licence does not allow it.
 * `latex/tools/dates.py` reads from the history when the text of each entry last changed

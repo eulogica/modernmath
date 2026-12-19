@@ -37,13 +37,6 @@ $\langle f(x),h(x)\rangle\downarrow$ requires $f(x)\downarrow$ and $h(x)\downarr
 *characteristic function* $\chi_A\colon\mathbb{N}\to\mathbb{N}$ of a set
 $A\subseteq\mathbb{N}$ has the value $1$ on $A$ and $0$ off $A$.
 
-The definitions and the statements on reducibility of this entry are formalised in
-Mathlib, in the files `Mathlib/Computability/RecursiveIn.lean` and
-`Mathlib/Computability/TuringDegree.lean` (by Tanner Duve and Elan Roth).
-{prf:ref}`prop-relative-cases`, {prf:ref}`prop-oracles-finite-countable`
-and {prf:ref}`prop-turing-sets-functions`, {prf:ref}`thm-turing-join` and
-{prf:ref}`cor-turing-degrees-size` are not in Mathlib.
-
 :::{prf:definition} Functions recursive in oracles
 :label: def-recursive-in
 
@@ -444,3 +437,12 @@ degree is larger than that of $A$; it gives an explicit larger degree, where
 in Mathlib. In the order of the degrees of total functions, two degrees need not have a greatest
 lower bound (p. 449 of {cite}`Odifreddi1989`).
 :::
+
+% formalisation-note
+
+The definitions and the statements on reducibility of this entry are formalised in
+Mathlib, in the files `Mathlib/Computability/RecursiveIn.lean` and
+`Mathlib/Computability/TuringDegree.lean` (by Tanner Duve and Elan Roth).
+{prf:ref}`prop-relative-cases`, {prf:ref}`prop-oracles-finite-countable`
+and {prf:ref}`prop-turing-sets-functions`, {prf:ref}`thm-turing-join` and
+{prf:ref}`cor-turing-degrees-size` are not in Mathlib.

@@ -35,19 +35,6 @@ abbreviations. An assignment gives values to the variables in a set that contain
 least the free variables of the formula considered, so that no element of the structure
 is needed to speak of the truth of a formula without free variables.
 
-The statements of this entry are formalised in Mathlib, in the files
-`Mathlib/ModelTheory/Syntax.lean` and
-`Mathlib/ModelTheory/Semantics.lean` (by Aaron Anderson, Jesse Michael Han and
-Floris van Doorn), and `Mathlib/ModelTheory/Complexity.lean`,
-`Mathlib/ModelTheory/Equivalence.lean`,
-`Mathlib/ModelTheory/Encoding.lean`, `Mathlib/ModelTheory/Graph.lean` and
-`Mathlib/ModelTheory/Satisfiability.lean` (by Aaron Anderson). There the bound
-variables have no names, so that formulas are counted up to renaming of bound
-variables. {prf:ref}`lem-unique-readability` is formalised only for terms and
-formulas. The converse directions of {prf:ref}`lem-homomorphisms-atomic-formulas` and
-{prf:ref}`rem-prenex-empty-structure` are not in Mathlib, and the renaming of bound
-variables has no counterpart there.
-
 :::{prf:definition} Term
 :label: def-first-order-term
 
@@ -882,3 +869,18 @@ Let $L$ be a first-order language and $M$ an $L$-structure.
    with $a,b\in A$ and $a\neq b$. For a map $g\colon A\to M$, $(M,g)\models D_A$ if and
    only if $g$ is injective. Hence every model of $D_A$ has at least $|A|$ elements.
 :::
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib, in the files
+`Mathlib/ModelTheory/Syntax.lean` and
+`Mathlib/ModelTheory/Semantics.lean` (by Aaron Anderson, Jesse Michael Han and
+Floris van Doorn), and `Mathlib/ModelTheory/Complexity.lean`,
+`Mathlib/ModelTheory/Equivalence.lean`,
+`Mathlib/ModelTheory/Encoding.lean`, `Mathlib/ModelTheory/Graph.lean` and
+`Mathlib/ModelTheory/Satisfiability.lean` (by Aaron Anderson). There the bound
+variables have no names, so that formulas are counted up to renaming of bound
+variables. {prf:ref}`lem-unique-readability` is formalised only for terms and
+formulas. The converse directions of {prf:ref}`lem-homomorphisms-atomic-formulas` and
+{prf:ref}`rem-prenex-empty-structure` are not in Mathlib, and the renaming of bound
+variables has no counterpart there.

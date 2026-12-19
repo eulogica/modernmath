@@ -35,14 +35,6 @@ Hodges {cite}`Hodges1993`; Marker {cite}`Marker2002` and Tent and Ziegler
 allowed, which these books exclude. A structure and its underlying set are denoted by
 the same letter.
 
-The statements of this entry are formalised in Mathlib, in the files
-`Mathlib/ModelTheory/Basic.lean` and
-`Mathlib/ModelTheory/LanguageMap.lean` (by Aaron Anderson, Jesse Michael Han
-and Floris van Doorn), `Mathlib/ModelTheory/Substructures.lean` (by Aaron
-Anderson and Gabin Kolly), and `Mathlib/ModelTheory/Bundled.lean`,
-`Mathlib/ModelTheory/FinitelyGenerated.lean` and
-`Mathlib/ModelTheory/Quotients.lean` (by Aaron Anderson).
-
 :::{prf:definition} First-order language
 :label: def-first-order-language
 
@@ -550,3 +542,13 @@ says that $f^{M/{\sim}}(\pi(\bar a))=\pi(f^M(\bar a))$ and that $R^{M/{\sim}}(\p
 is equivalent to $R^M(\bar a)$. The map $\pi$ is surjective by the definition of the
 quotient set.
 :::
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib, in the files
+`Mathlib/ModelTheory/Basic.lean` and
+`Mathlib/ModelTheory/LanguageMap.lean` (by Aaron Anderson, Jesse Michael Han
+and Floris van Doorn), `Mathlib/ModelTheory/Substructures.lean` (by Aaron
+Anderson and Gabin Kolly), and `Mathlib/ModelTheory/Bundled.lean`,
+`Mathlib/ModelTheory/FinitelyGenerated.lean` and
+`Mathlib/ModelTheory/Quotients.lean` (by Aaron Anderson).

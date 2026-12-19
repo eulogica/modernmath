@@ -42,15 +42,6 @@ $s=(s(0),\dots,s(k-1))$ of elements of $X$; the *length* of $s$ is $|s|=k\geq0$,
 the empty sequence is $()$, and $s^\frown t$ is $s$ followed by $t$. A set is
 *countable* if it is finite or countably infinite.
 
-The statements of this entry are formalised in Mathlib, in the files
-`Mathlib/Computability/Primrec/Basic.lean` and
-`Mathlib/Computability/Primrec/List.lean` (by Mario Carneiro),
-`Mathlib/Computability/Ackermann.lean` (by Violeta Hernández Palacios) and
-`Mathlib/Logic/Godel/GodelBetaFunction.lean` (by Shogo Saito, adapted for
-Mathlib by Hunter Monroe), with the pairing function in
-`Mathlib/Data/Nat/Pairing.lean` (by Leonardo de Moura and Mario Carneiro).
-Mathlib proves {prf:ref}`thm-ackermann-domination` for functions of one variable.
-
 :::{prf:definition} Pairing function
 :label: def-pairing-function
 
@@ -967,3 +958,14 @@ composition and search for a least number, a theorem that he attributes to Göde
 Kleene (Theorem I.1.8 of {cite}`Odifreddi1989`). With $\beta$, statements about finite
 sequences of numbers can be expressed by formulas of the arithmetic of addition and
 multiplication.
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib, in the files
+`Mathlib/Computability/Primrec/Basic.lean` and
+`Mathlib/Computability/Primrec/List.lean` (by Mario Carneiro),
+`Mathlib/Computability/Ackermann.lean` (by Violeta Hernández Palacios) and
+`Mathlib/Logic/Godel/GodelBetaFunction.lean` (by Shogo Saito, adapted for
+Mathlib by Hunter Monroe), with the pairing function in
+`Mathlib/Data/Nat/Pairing.lean` (by Leonardo de Moura and Mario Carneiro).
+Mathlib proves {prf:ref}`thm-ackermann-domination` for functions of one variable.

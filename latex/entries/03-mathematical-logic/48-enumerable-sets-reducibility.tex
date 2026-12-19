@@ -42,15 +42,6 @@ function of $A\subseteq X$ is $\chi_A\colon X\to\mathbb{N}$, with $\chi_A(x)=1$ 
 $x\in A$ and $\chi_A(x)=0$ for $x\notin A$. A subset $R$ of a product
 $X_1\times\dots\times X_n$ is also called a relation.
 
-The statements of this entry are formalised in Mathlib, in the files
-\texttt{Mathlib/Computability/RE.lean}, \texttt{Mathlib/Computability/Halting.lean}
-(by Mario Carneiro) and \texttt{Mathlib/Computability/Reduce.lean} (by Minchao Wu and
-Mario Carneiro). Not in Mathlib are Theorem~\ref{thm:enumerable-characterisation},
-Corollary~\ref{cor:enumerable-image} and Propositions~\ref{prop:halting-complete}
-and~\ref{prop:many-one-computable-degrees}, and parts of
-Propositions~\ref{prop:computable-set-closure}, \ref{prop:enumerable-set-closure}
-and~\ref{prop:many-one-preserves}.
-
 \begin{definition}[Computable set]\label{def:computable-set}
 \uses{def:primitive-recursive, def:computable-function}
 Let $X$ be an encoded set. A set $A\subseteq X$ is \emph{computable}, or
@@ -724,3 +715,14 @@ that $\mathbf{0}_m$ is the least degree \cite[p.~257]{Odifreddi1989}. A coarser
 comparison of sets, in which the computation of one set may use any number of
 questions about the other set, is Turing reducibility
 (Section~\ref{sec:turing-degrees}).
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib, in the files
+\texttt{Mathlib/Computability/RE.lean}, \texttt{Mathlib/Computability/Halting.lean}
+(by Mario Carneiro) and \texttt{Mathlib/Computability/Reduce.lean} (by Minchao Wu and
+Mario Carneiro). Not in Mathlib are Theorem~\ref{thm:enumerable-characterisation},
+Corollary~\ref{cor:enumerable-image} and Propositions~\ref{prop:halting-complete}
+and~\ref{prop:many-one-computable-degrees}, and parts of
+Propositions~\ref{prop:computable-set-closure}, \ref{prop:enumerable-set-closure}
+and~\ref{prop:many-one-preserves}.

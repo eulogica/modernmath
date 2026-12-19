@@ -38,20 +38,6 @@ automaton has a set of states that may be infinite too; it is called finite when
 set of states is finite. The books and papers cited below assume that alphabets are
 finite, and the automata of \cite{Downey2024} start in a single state $q_0$.
 
-The statements of this entry are formalised in Mathlib, in the files
-\texttt{Language.lean} (by Fox Thomson, Martin Dvorak and Rudy Peterson),
-\texttt{DFA.lean} (by Fox Thomson, Chris Wong and Rudy Peterson), \texttt{NFA.lean} (by
-Fox Thomson, Maja Kądziołka, Chris Wong and Rudy Peterson), \texttt{EpsilonNFA.lean} (by
-Fox Thomson, Yaël Dillies and Anthony DeRossi), \texttt{RegularExpressions.lean} (by Fox
-Thomson), \texttt{MyhillNerode.lean} (by Chris Wong) and \texttt{ContextFreeGrammar.lean}
-(by Martin Dvorak) of the directory \texttt{Mathlib/Computability}. Not in
-Mathlib are the closure of the regular languages under concatenation and star
-(Proposition~\ref{prop:regular-concatenation-star}), Kleene's theorem
-(Theorem~\ref{thm:kleene-regular-languages}), the minimality statement of
-Corollary~\ref{cor:minimal-automaton}, Proposition~\ref{prop:regular-context-free} and
-Example~\ref{ex:equal-blocks-language}; and the bound of
-Corollary~\ref{cor:pumping-nondeterministic} is weaker there.
-
 \begin{definition}[Formal language]\label{def:formal-language}
 Let $A$ be a set. A \emph{word} over $A$ is a finite sequence $w=a_1a_2\cdots a_n$ of
 elements of $A$; its length is $|w|=n$, and the word of length $0$ is the empty word
@@ -766,3 +752,19 @@ only if $a^nb^m\in L$, that is, $m=n$. So the left quotients $(a^n)^{-1}L$,
 $n\in\mathbb{N}$, are pairwise different, and $L$ is not regular by
 Theorem~\ref{thm:myhill-nerode}(3) \cite[Proposition~2.7.1]{Downey2024}.
 \end{example}
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib, in the files
+\texttt{Language.lean} (by Fox Thomson, Martin Dvorak and Rudy Peterson),
+\texttt{DFA.lean} (by Fox Thomson, Chris Wong and Rudy Peterson), \texttt{NFA.lean} (by
+Fox Thomson, Maja Kądziołka, Chris Wong and Rudy Peterson), \texttt{EpsilonNFA.lean} (by
+Fox Thomson, Yaël Dillies and Anthony DeRossi), \texttt{RegularExpressions.lean} (by Fox
+Thomson), \texttt{MyhillNerode.lean} (by Chris Wong) and \texttt{ContextFreeGrammar.lean}
+(by Martin Dvorak) of the directory \texttt{Mathlib/Computability}. Not in
+Mathlib are the closure of the regular languages under concatenation and star
+(Proposition~\ref{prop:regular-concatenation-star}), Kleene's theorem
+(Theorem~\ref{thm:kleene-regular-languages}), the minimality statement of
+Corollary~\ref{cor:minimal-automaton}, Proposition~\ref{prop:regular-context-free} and
+Example~\ref{ex:equal-blocks-language}; and the bound of
+Corollary~\ref{cor:pumping-nondeterministic} is weaker there.

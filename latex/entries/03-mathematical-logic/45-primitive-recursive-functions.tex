@@ -41,15 +41,6 @@ $s=(s(0),\dots,s(k-1))$ of elements of $X$; the \emph{length} of $s$ is $|s|=k\g
 the empty sequence is $()$, and $s^\frown t$ is $s$ followed by $t$. A set is
 \emph{countable} if it is finite or countably infinite.
 
-The statements of this entry are formalised in Mathlib, in the files
-\texttt{Mathlib/Computability/Primrec/Basic.lean} and
-\texttt{Mathlib/Computability/Primrec/List.lean} (by Mario Carneiro),
-\texttt{Mathlib/Computability/Ackermann.lean} (by Violeta Hernández Palacios) and
-\texttt{Mathlib/Logic/Godel/GodelBetaFunction.lean} (by Shogo Saito, adapted for
-Mathlib by Hunter Monroe), with the pairing function in
-\texttt{Mathlib/Data/Nat/Pairing.lean} (by Leonardo de Moura and Mario Carneiro).
-Mathlib proves Theorem~\ref{thm:ackermann-domination} for functions of one variable.
-
 \begin{definition}[Pairing function]\label{def:pairing-function}
 The \emph{pairing function} is the function
 $\langle\cdot,\cdot\rangle\colon\mathbb{N}^2\to\mathbb{N}$ given by
@@ -968,3 +959,14 @@ composition and search for a least number, a theorem that he attributes to Göde
 Kleene \cite[Theorem~I.1.8]{Odifreddi1989}. With $\beta$, statements about finite
 sequences of numbers can be expressed by formulas of the arithmetic of addition and
 multiplication.
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib, in the files
+\texttt{Mathlib/Computability/Primrec/Basic.lean} and
+\texttt{Mathlib/Computability/Primrec/List.lean} (by Mario Carneiro),
+\texttt{Mathlib/Computability/Ackermann.lean} (by Violeta Hernández Palacios) and
+\texttt{Mathlib/Logic/Godel/GodelBetaFunction.lean} (by Shogo Saito, adapted for
+Mathlib by Hunter Monroe), with the pairing function in
+\texttt{Mathlib/Data/Nat/Pairing.lean} (by Leonardo de Moura and Mario Carneiro).
+Mathlib proves Theorem~\ref{thm:ackermann-domination} for functions of one variable.

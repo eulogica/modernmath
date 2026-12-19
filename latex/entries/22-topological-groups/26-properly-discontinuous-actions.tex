@@ -9,22 +9,7 @@ onto the orbit space is a covering map. The discrete subgroups of a Hausdorff
 group act in this way by translations, on the group and, in the locally compact
 case, on its quotients by compact subgroups; so the discrete subgroups of
 $\mathrm{SL}_2(\mathbb{R})$, such as $\mathrm{SL}_2(\mathbb{Z})$, act properly
-discontinuously on the upper half-plane. Most of these statements are
-formalised in Mathlib, in the files
-\texttt{Mathlib/Topology/Algebra/ConstMulAction.lean} (Alex Kontorovich and
-Heather Macbeth), \texttt{Mathlib/Topology/Algebra/Group/Subgroup.lean}
-(Johannes Hölzl, Mario Carneiro and Patrick Massot),
-\texttt{Mathlib/Topology/Algebra/OpenSubgroup.lean} (Johan Commelin, Nailin Guan,
-Yi Song and Xuchun Li),
-\texttt{Mathlib/Topology/Algebra/ProperAction/Basic.lean} (Anatole Dedecker,
-Etienne Marion, Florestan Martin-Baillon and Vincent Guirardel),
-\texttt{Mathlib/Topology/Algebra/ProperAction/CompactlyGenerated.lean} (Etienne
-Marion), \texttt{Mathlib/Topology/Covering/Basic.lean} (Thomas Browning),
-\texttt{Mathlib/Topology/Covering/Quotient.lean} (Junyan Xu), and
-\texttt{Mathlib/Topology/Algebra/Group/DiscontinuousSubgroup.lean},
-\texttt{Mathlib/Analysis/Complex/UpperHalfPlane/ProperAction.lean} and
-\texttt{Mathlib/NumberTheory/ModularForms/ProperlyDiscontinuous.lean} (David
-Loeffler).
+discontinuously on the upper half-plane.
 
 In this entry a subset of a topological space is \emph{compact} if each of its
 open covers has a finite subcover, whether the space is Hausdorff or not, and a
@@ -323,3 +308,22 @@ $\mathbb{R}/\mathbb{Z}$ is a covering map, and so is that of
 $\mathrm{SL}_n(\mathbb{R})$ onto
 $\mathrm{SL}_n(\mathbb{R})/\mathrm{SL}_n(\mathbb{Z})$
 (Example~\ref{ex:matrix-groups}).
+
+% formalisation-note
+
+Most statements of this entry are
+formalised in Mathlib, in the files
+\texttt{Mathlib/Topology/Algebra/ConstMulAction.lean} (Alex Kontorovich and
+Heather Macbeth), \texttt{Mathlib/Topology/Algebra/Group/Subgroup.lean}
+(Johannes Hölzl, Mario Carneiro and Patrick Massot),
+\texttt{Mathlib/Topology/Algebra/OpenSubgroup.lean} (Johan Commelin, Nailin Guan,
+Yi Song and Xuchun Li),
+\texttt{Mathlib/Topology/Algebra/ProperAction/Basic.lean} (Anatole Dedecker,
+Etienne Marion, Florestan Martin-Baillon and Vincent Guirardel),
+\texttt{Mathlib/Topology/Algebra/ProperAction/CompactlyGenerated.lean} (Etienne
+Marion), \texttt{Mathlib/Topology/Covering/Basic.lean} (Thomas Browning),
+\texttt{Mathlib/Topology/Covering/Quotient.lean} (Junyan Xu), and
+\texttt{Mathlib/Topology/Algebra/Group/DiscontinuousSubgroup.lean},
+\texttt{Mathlib/Analysis/Complex/UpperHalfPlane/ProperAction.lean} and
+\texttt{Mathlib/NumberTheory/ModularForms/ProperlyDiscontinuous.lean} (David
+Loeffler).

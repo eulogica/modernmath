@@ -30,10 +30,6 @@ $(x_1,\dots,x_n,y_1,\dots,y_m)\in\mathbb{N}^{n+m}$. For integers $u,v$ and $c$,
 $u\mid v$ means that $v=uw$ for an integer $w$, and $u\equiv v\pmod c$ means $c\mid u-v$; this
 includes $c=0$, where $u\equiv v\pmod0$ if and only if $u=v$. The convention $0^0=1$ is used.
 
-The statements of this entry are formalised in Mathlib, in the files
-`Mathlib/NumberTheory/Dioph.lean` and
-`Mathlib/NumberTheory/PellMatiyasevic.lean` (by Mario Carneiro).
-
 :::{prf:definition} Diophantine set, Diophantine function
 :label: def-diophantine-set
 
@@ -487,3 +483,9 @@ before that exponentiation is Diophantine if some Diophantine relation has expon
 growth (Section 1 of {cite}`Matijasevic1971`). The theorem that every enumerable set is
 Diophantine is not formalised in Mathlib, where it is mentioned as an aim.
 :::
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib, in the files
+`Mathlib/NumberTheory/Dioph.lean` and
+`Mathlib/NumberTheory/PellMatiyasevic.lean` (by Mario Carneiro).

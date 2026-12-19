@@ -19,17 +19,18 @@ def main():
     if what == "input":
         decls = sorted({d for ls in formal.links().values() for l in ls if l["source"] == "mathlib"
                         for d in l["decls"]})
-        (LEAN / "decls.txt").write_text("\n".join(decls) + "\n")
+        (LEAN / "decls.txt").write_text("\n".join(decls) + "\n", encoding="utf-8", newline="\n")
         print(f"{len(decls)} declarations to read")
     elif what == "output":
-        out = json.loads((LEAN / "out.json").read_text())
+        out = json.loads((LEAN / "out.json").read_text(encoding="utf-8"))
         src = formal.sources()["mathlib"]
         data = dict(source="mathlib", commit=src["commit"],
                     note="Read from Mathlib with Lean by formal/lean/Extract.lean; Mathlib is "
                          "under the Apache License 2.0.",
                     declarations=out["declarations"])
         path = formal.FORMAL / "data" / "mathlib-lean.json"
-        path.write_text(json.dumps(data, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
+        path.write_text(json.dumps(data, ensure_ascii=False, indent=1, sort_keys=True) + "\n",
+                        encoding="utf-8", newline="\n")
         print(f"{len(out['declarations'])} declarations in {path}")
         if out.get("missing"):
             sys.exit("Not found by Lean: " + ", ".join(out["missing"]))

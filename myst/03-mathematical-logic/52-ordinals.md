@@ -46,21 +46,6 @@ ordinal $0$ is neither a successor nor a limit; in {cite}`Jech2003` it is counte
 limit ordinal. The natural number $n$ is identified with the ordinal
 $\{0,1,\dots,n-1\}$, and $\mathbb{N}$ with $\omega$.
 
-The statements of this entry are formalised in Mathlib, in the following files of the
-directory `Mathlib/SetTheory/Ordinal`: `Basic.lean` and
-`Univ.lean` (by Mario Carneiro and Floris van Doorn), `Arithmetic.lean`,
-`Exponential.lean` and `Family.lean` (by Mario Carneiro, Floris van
-Doorn and Violeta Hernández Palacios), `Enum.lean` (by Violeta Hernández
-Palacios) and `Commute.lean` (by Snir Broshi). Initial segments are in
-`Mathlib/Order/InitialSeg.lean` (by the authors of `Arithmetic.lean`),
-normal functions in `Mathlib/Order/IsNormal.lean` (by Violeta Hernández
-Palacios), Zorn's lemma is in `Mathlib/Order/Zorn.lean` (by Johannes Hölzl) and
-the well-ordering theorem in `Mathlib/SetTheory/Cardinal/Order.lean` (by
-Johannes Hölzl, Mario Carneiro and Floris van Doorn). In Mathlib an ordinal is an
-isomorphism class of well-ordered types of a fixed universe; such a class corresponds
-to the ordinal, in the sense of this entry, to which its members are isomorphic, and
-the subsets of the type of ordinals play the part of the classes of ordinals.
-
 :::{prf:definition} Well-ordered set, initial segment
 :label: def-well-order
 
@@ -1243,3 +1228,20 @@ other axioms of set theory each of the statements of {prf:ref}`thm-well-ordering
 {prf:ref}`thm-zorn-lemma` is equivalent to the axiom of choice
 (remark after Theorem 5.1 and Exercise 5.5 of {cite}`Jech2003`).
 :::
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib, in the following files of the
+directory `Mathlib/SetTheory/Ordinal`: `Basic.lean` and
+`Univ.lean` (by Mario Carneiro and Floris van Doorn), `Arithmetic.lean`,
+`Exponential.lean` and `Family.lean` (by Mario Carneiro, Floris van
+Doorn and Violeta Hernández Palacios), `Enum.lean` (by Violeta Hernández
+Palacios) and `Commute.lean` (by Snir Broshi). Initial segments are in
+`Mathlib/Order/InitialSeg.lean` (by the authors of `Arithmetic.lean`),
+normal functions in `Mathlib/Order/IsNormal.lean` (by Violeta Hernández
+Palacios), Zorn's lemma is in `Mathlib/Order/Zorn.lean` (by Johannes Hölzl) and
+the well-ordering theorem in `Mathlib/SetTheory/Cardinal/Order.lean` (by
+Johannes Hölzl, Mario Carneiro and Floris van Doorn). In Mathlib an ordinal is an
+isomorphism class of well-ordered types of a fixed universe; such a class corresponds
+to the ordinal, in the sense of this entry, to which its members are isomorphic, and
+the subsets of the type of ordinals play the part of the classes of ordinals.

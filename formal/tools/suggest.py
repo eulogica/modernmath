@@ -37,7 +37,7 @@ def main():
     linked = set(formal.links())
     entries = {}
     for name in ("100", "1000"):
-        doc = yaml.safe_load((formal.FORMAL / "vendor" / "mathlib" / "docs" / f"{name}.yaml").read_text())
+        doc = yaml.safe_load((formal.FORMAL / "vendor" / "mathlib" / "docs" / f"{name}.yaml").read_text(encoding="utf-8"))
         for key, e in doc.items():
             entries.setdefault(words(e["title"]), []).append((name, str(key), e))
     tagged = {}
@@ -51,7 +51,7 @@ def main():
     print("|---|---|---|---|---|")
     for stem in layout.stems(latex):
         for kind, title, label in ((m.group(1), m.group(2), m.group(3)) for m in
-                                   ENV.finditer((latex / "entries" / f"{stem}.tex").read_text())):
+                                   ENV.finditer((latex / "entries" / f"{stem}.tex").read_text(encoding="utf-8"))):
             if not title or label in linked:
                 continue
             w = words(title)

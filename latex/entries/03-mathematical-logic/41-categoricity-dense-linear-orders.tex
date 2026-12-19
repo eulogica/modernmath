@@ -40,14 +40,6 @@ increasing} if $x<y$ implies $f(x)<f(y)$; such a map is injective, and $f(x)<f(y
 implies $x<y$, since $y\le x$ would give $f(y)\le f(x)$. An \emph{isomorphism} of
 linearly ordered sets is a strictly increasing bijection.
 
-The statements of this entry are formalised in Mathlib, in the files
-\texttt{Mathlib/ModelTheory/Order.lean}, \texttt{Mathlib/ModelTheory/Complexity.lean}
-and \texttt{Mathlib/ModelTheory/Satisfiability.lean}, all by Aaron Anderson, and, for the
-theorems on countable orders, in the file
-\texttt{Mathlib/Order/CountableDenseLinearOrder.lean}, by David Wärn.
-Examples~\ref{ex:categorical-not-complete}
-and~\ref{ex:dlo-not-continuum-categorical} are not in Mathlib.
-
 \begin{definition}[Categorical theory]\label{def:categorical-theory}
 \uses{def:first-order-theory, def:structure-homomorphism, def:cardinality}
 Let $T$ be an $L$-theory and $\kappa\geq1$ a cardinal. The theory $T$ is
@@ -368,3 +360,13 @@ according to the same book, to two papers of Łoś and of Vaught, both of 1954
 pointed out in papers of Łoś and of himself \cite[p.~315, footnote~17]{Vaught1961}.
 It is also called Vaught's test \cite[Theorem~2.3.4]{TentZiegler2012}.
 \end{remark}
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib, in the files
+\texttt{Mathlib/ModelTheory/Order.lean}, \texttt{Mathlib/ModelTheory/Complexity.lean}
+and \texttt{Mathlib/ModelTheory/Satisfiability.lean}, all by Aaron Anderson, and, for the
+theorems on countable orders, in the file
+\texttt{Mathlib/Order/CountableDenseLinearOrder.lean}, by David Wärn.
+Examples~\ref{ex:categorical-not-complete}
+and~\ref{ex:dlo-not-continuum-categorical} are not in Mathlib.

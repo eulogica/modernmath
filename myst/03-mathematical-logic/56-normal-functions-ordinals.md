@@ -44,17 +44,6 @@ closed class, unbounded class and enumerating function are those of
 and {prf:ref}`def-supremum-ordinals`. For a function $F$ the $n$-th iterate is $F^n$, so that
 $F^0(\alpha)=\alpha$ and $F^{n+1}(\alpha)=F(F^n(\alpha))$.
 
-The statements of this entry are formalised in Mathlib, in the following files of the
-directory `Mathlib/SetTheory/Ordinal`: `FixedPoint.lean` (by Violeta
-Hernández Palacios and Mario Carneiro), `Principal.lean`, `Veblen.lean`
-and `Topology.lean` (by Violeta Hernández Palacios),
-`CantorNormalForm.lean` (by Mario Carneiro and Violeta Hernández Palacios) and
-`FixedPointApproximants.lean` (by Ira Fesefeldt); the continuity of normal
-functions is in `Mathlib/Topology/Order/IsNormal.lean` (by Violeta Hernández
-Palacios). {prf:ref}`prop-gamma-numbers-closed` and the comparison of Cantor
-normal forms to an arbitrary base
-({prf:ref}`prop-cantor-normal-form-comparison`) are not in these files.
-
 :::{prf:theorem} Fixed points of normal functions
 :label: thm-normal-function-fixed-points
 
@@ -1020,3 +1009,16 @@ particular $x_\kappa\leq y$.
 (5) The first statement is (4) for $x=\bot$, and the second is the first for the reverse
 order.
 :::
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib, in the following files of the
+directory `Mathlib/SetTheory/Ordinal`: `FixedPoint.lean` (by Violeta
+Hernández Palacios and Mario Carneiro), `Principal.lean`, `Veblen.lean`
+and `Topology.lean` (by Violeta Hernández Palacios),
+`CantorNormalForm.lean` (by Mario Carneiro and Violeta Hernández Palacios) and
+`FixedPointApproximants.lean` (by Ira Fesefeldt); the continuity of normal
+functions is in `Mathlib/Topology/Order/IsNormal.lean` (by Violeta Hernández
+Palacios). {prf:ref}`prop-gamma-numbers-closed` and the comparison of Cantor
+normal forms to an arbitrary base
+({prf:ref}`prop-cantor-normal-form-comparison`) are not in these files.

@@ -40,20 +40,6 @@ cardinalities of unions, products and sets of functions
 an injective function $X\to Y$ or a surjective function $Y\to X$
 ({prf:ref}`prop-cardinality-basic`).
 
-The statements of this entry are formalised in Mathlib, in files of the directory
-`Mathlib/SetTheory/Cardinal`. These are `Aleph.lean` (by Johannes Hölzl,
-Mario Carneiro, Floris van Doorn and Violeta Hernández Palacios),
-`Arithmetic.lean` (by Johannes Hölzl, Mario Carneiro and Floris van Doorn),
-`Ordinal.lean` (by Violeta Hernández Palacios), `Continuum.lean` (by Yury
-Kudryashov), `CountableCover.lean` (by Sébastien Gouëzel),
-`DirectLimit.lean` (by Zikang Yu), `Divisibility.lean` (by Eric
-Rodriguez), `Finsupp.lean` (by Violeta Hernández Palacios and Junyan Xu),
-`Free.lean` (by Eric Wieser and Daniel Weber) and `Subfield.lean` (by
-Junyan Xu). The cardinality of the real and of the complex numbers is in
-`Mathlib/Analysis/Real/Cardinality.lean` (by Floris van Doorn) and
-`Mathlib/Analysis/Complex/Cardinality.lean` (by Violeta Hernández Palacios).
-{prf:ref}`rem-continuum-hypothesis` is not formalised there.
-
 :::{prf:definition} Aleph numbers
 :label: def-aleph-numbers
 
@@ -750,3 +736,19 @@ the finite sequences of elements of $I$, and there are at most
 $\max(|I|,\aleph_0)\leq\kappa\leq\mu$ of these, by
 {prf:ref}`thm-finite-sequences-cardinality`(1) if $I\neq\emptyset$. So (2) applies.
 :::
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib, in files of the directory
+`Mathlib/SetTheory/Cardinal`. These are `Aleph.lean` (by Johannes Hölzl,
+Mario Carneiro, Floris van Doorn and Violeta Hernández Palacios),
+`Arithmetic.lean` (by Johannes Hölzl, Mario Carneiro and Floris van Doorn),
+`Ordinal.lean` (by Violeta Hernández Palacios), `Continuum.lean` (by Yury
+Kudryashov), `CountableCover.lean` (by Sébastien Gouëzel),
+`DirectLimit.lean` (by Zikang Yu), `Divisibility.lean` (by Eric
+Rodriguez), `Finsupp.lean` (by Violeta Hernández Palacios and Junyan Xu),
+`Free.lean` (by Eric Wieser and Daniel Weber) and `Subfield.lean` (by
+Junyan Xu). The cardinality of the real and of the complex numbers is in
+`Mathlib/Analysis/Real/Cardinality.lean` (by Floris van Doorn) and
+`Mathlib/Analysis/Complex/Cardinality.lean` (by Violeta Hernández Palacios).
+{prf:ref}`rem-continuum-hypothesis` is not formalised there.

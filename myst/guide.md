@@ -18,8 +18,9 @@ a reference to a definition or theorem shows a preview of it, and the
 [PDF](https://modernmath.com/latex/modernmath.pdf) of the whole work. Every
 definition, theorem and remark has a permanent *tag*, a four-character identifier
 that never changes and is never reused: cite results by tag, not by number. On both
-sites, each statement is followed by links to what it uses, to what uses it, to its
-tag and to its proof tree. The [search](https://modernmath.com/search/), also in a
+sites, each statement is followed by its flag and a folded box (click
+"Dependencies and links" to open it) with links to what it uses, to what uses it, to
+the Lean declarations that formalise it, to its tag and to its proof tree. The [search](https://modernmath.com/search/), also in a
 box or the menu of every page, finds statements, entries, areas and classes of
 MSC2020. Ctrl K or Command K opens it on every page; on this site, it also leads to a
 search of the words of the pages.

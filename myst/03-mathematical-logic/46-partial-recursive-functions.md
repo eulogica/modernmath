@@ -47,16 +47,6 @@ function $g\colon\subseteq\mathbb{N}\to\mathbb{N}$, $\mu y\,(g(y)=0)$ is the lea
 such that $g(y)=0$ and $g(i)\downarrow$ for all $i<y$; it is undefined if there is no
 such $y$.
 
-The statements of this entry are formalised in Mathlib, in the files
-`Mathlib/Computability/Partrec.lean`,
-`Mathlib/Computability/PartrecBasis.lean`,
-`Mathlib/Computability/PartrecCode.lean` and
-`Mathlib/Computability/RE.lean` (by Mario Carneiro) and, for the Ackermann
-function, `Mathlib/Computability/Ackermann.lean` (by Violeta Hernández
-Palacios). The normal form of {prf:ref}`thm-kleene-normal-form` and the version
-with several parameters of the $s$-$m$-$n$ theorem,
-{prf:ref}`cor-smn-parameters`, are not stated there.
-
 :::{prf:definition} Partial recursive function
 :label: def-partial-recursive
 
@@ -795,3 +785,15 @@ Thus $A(m,n)=\varphi_{c(m)}(n)$, and $A$ is partial recursive by
 
 By {prf:ref}`thm-ackermann-not-primitive-recursive` the Ackermann function is thus
 a computable function that is not primitive recursive.
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib, in the files
+`Mathlib/Computability/Partrec.lean`,
+`Mathlib/Computability/PartrecBasis.lean`,
+`Mathlib/Computability/PartrecCode.lean` and
+`Mathlib/Computability/RE.lean` (by Mario Carneiro) and, for the Ackermann
+function, `Mathlib/Computability/Ackermann.lean` (by Violeta Hernández
+Palacios). The normal form of {prf:ref}`thm-kleene-normal-form` and the version
+with several parameters of the $s$-$m$-$n$ theorem,
+{prf:ref}`cor-smn-parameters`, are not stated there.

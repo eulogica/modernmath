@@ -31,16 +31,6 @@ subsets of $X$ are exactly the sets $f^{-1}(V)$ with $V\subseteq Y$ open; an
 \emph{open embedding} is an injective inducing map with open image, that is, a
 homeomorphism onto an open subspace of $Y$.
 
-The statements of this entry are formalised in Mathlib, in the files
-\texttt{Mathlib/Topology/GDelta/Basic.lean} (by Sébastien Gouëzel and Yury
-Kudryashov), \texttt{Mathlib/Topology/GDelta/MetrizableSpace.lean} (Gouëzel,
-Kudryashov and Aaron Liu), \texttt{Mathlib/Topology/Separation/GDelta.lean}
-(Johannes Hölzl and Mario Carneiro), \texttt{Mathlib/Topology/Baire/Lemmas.lean}
-(Gouëzel), \texttt{Mathlib/Topology/Baire/LocallyCompactRegular.lean} (Damien
-Thomine) and \texttt{Mathlib/Topology/Baire/BaireMeasurable.lean} (Felix
-Weilacher), with the class of Baire spaces in
-\texttt{Mathlib/Topology/Defs/Basic.lean} (Hölzl, Carneiro and Jeremy Avigad).
-
 \begin{definition}[$G_\delta$ set]\label{def:gdelta}
 A subset of a topological space $X$ is a \emph{$G_\delta$ set} if it is the
 intersection of a sequence $(U_n)_{n\in\mathbb{N}}$ of open subsets of $X$
@@ -478,3 +468,15 @@ first part, and $G$ is a dense $G_\delta$ subset of $\overline{G}$ (the intersec
 with $\overline{G}$ of open subsets of $X$). So $G$ is a Baire space by
 Proposition~\ref{prop:baire-subspaces}~(2).
 \end{proof}
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib, in the files
+\texttt{Mathlib/Topology/GDelta/Basic.lean} (by Sébastien Gouëzel and Yury
+Kudryashov), \texttt{Mathlib/Topology/GDelta/MetrizableSpace.lean} (Gouëzel,
+Kudryashov and Aaron Liu), \texttt{Mathlib/Topology/Separation/GDelta.lean}
+(Johannes Hölzl and Mario Carneiro), \texttt{Mathlib/Topology/Baire/Lemmas.lean}
+(Gouëzel), \texttt{Mathlib/Topology/Baire/LocallyCompactRegular.lean} (Damien
+Thomine) and \texttt{Mathlib/Topology/Baire/BaireMeasurable.lean} (Felix
+Weilacher), with the class of Baire spaces in
+\texttt{Mathlib/Topology/Defs/Basic.lean} (Hölzl, Carneiro and Jeremy Avigad).
