@@ -16,8 +16,8 @@ had a tag keep it.
   the philosophical and critical aspects of logic and foundations, and logic in the
   philosophy of science.
 * [03Bxx General logic](https://modernmath.com/msc/03Bxx/): classical and nonclassical
-  logics, among them modal, many-valued and intuitionistic logic, type theory and the
-  lambda calculus, and the decidability of theories.
+  logics (modal, many-valued, intuitionistic and others), type theory, the lambda
+  calculus and the decidability of theories.
 * [03Cxx Model theory](https://modernmath.com/msc/03Cxx/): first-order structures and
   formulas, ultraproducts and the compactness theorem, elementary substructures,
   definable sets, types, categorical theories, Fraïssé limits and algebraically closed
@@ -26,7 +26,7 @@ had a tag keep it.
   automata and formal languages, primitive recursive and partial recursive functions,
   Turing machines, enumerable sets, the Turing degrees and Diophantine sets.
 * [03Exx Set theory](https://modernmath.com/msc/03Exx/): ordinals, cardinals and the
-  axioms of Zermelo and Fraenkel, and descriptive set theory: actions of Polish groups,
+  theory of Zermelo and Fraenkel, and descriptive set theory: actions of Polish groups,
   standard Borel spaces and the Borel hierarchy, and the classification of equivalence
   relations by Borel reducibility.
 * [03Fxx Proof theory and constructive mathematics](https://modernmath.com/msc/03Fxx/):
