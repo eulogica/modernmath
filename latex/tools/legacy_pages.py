@@ -208,14 +208,20 @@ def anchor_counts(path):
 
 
 SPLIT_MARKER = '<script id="mm-split-anchor-redirect">'
+# On an old MyST page this script and SPA_ROUTES may both see one change of address
+# (hashchange and popstate, or the router's first replaceState after DOMContentLoaded).
+# window.mmSplitTarget, the address this document has already asked for, makes them ask
+# for it once; a page restored from the back/forward cache forgets it.
 SPLIT = (
     SPLIT_MARKER + '(function(){{var routes={routes};'
-    'function follow(){{var h;try{{h=decodeURIComponent(location.hash.slice(1))}}'
+    'function follow(){{var h,t;try{{h=decodeURIComponent(location.hash.slice(1))}}'
     'catch(e){{return}}'
     'if(!h||document.getElementById(h)||!Object.prototype.hasOwnProperty.call(routes,h))return;'
-    'location.replace(routes[h]+location.search+location.hash)}}'
+    't=routes[h]+location.search+location.hash;'
+    'if(window.mmSplitTarget===t)return;window.mmSplitTarget=t;location.replace(t)}}'
     'document.addEventListener("DOMContentLoaded",follow);'
-    'window.addEventListener("hashchange",follow)}})()</script>'
+    'window.addEventListener("hashchange",follow);'
+    'window.addEventListener("pageshow",function(e){{if(e.persisted)window.mmSplitTarget=null}})}})()</script>'
 )
 
 
@@ -237,7 +243,10 @@ SPA_ROUTES = r"""
         if (!Object.prototype.hasOwnProperty.call(routes, path)) return;
         const anchors = routes[path];
         if (!Object.prototype.hasOwnProperty.call(anchors, fragment)) return;
-        location.replace(anchors[fragment] + location.search + location.hash);
+        const target = anchors[fragment] + location.search + location.hash;
+        if (window.mmSplitTarget === target) return;
+        window.mmSplitTarget = target;
+        location.replace(target);
     }
     function schedule() {
         if (!pending) {
@@ -255,6 +264,9 @@ SPA_ROUTES = r"""
     }
     addEventListener("popstate", schedule);
     addEventListener("hashchange", schedule);
+    addEventListener("pageshow", (event) => {
+        if (event.persisted) window.mmSplitTarget = null;
+    });
 })();
 """
 

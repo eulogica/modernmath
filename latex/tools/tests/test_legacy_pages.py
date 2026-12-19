@@ -116,7 +116,9 @@ for (const [url, event, expected] of [
     };
     const history = {pushState:original, replaceState:original};
     const listeners = {};
-    vm.runInNewContext(script, {history, location, queueMicrotask:f=>f(), addEventListener:(e,f)=>listeners[e]=f});
+    const context = {history, location, queueMicrotask:f=>f(), addEventListener:(e,f)=>listeners[e]=f};
+    context.window = context;
+    vm.runInNewContext(script, context);
     if (event === 'popstate') {
         update(url); listeners[event]();
     } else {
@@ -126,6 +128,54 @@ for (const [url, event, expected] of [
 }
 """
         subprocess.run(["node", "-e", driver, json.dumps(script)], check=True)
+
+    def test_old_myst_page_navigates_once(self):
+        # An old MyST page runs both scripts in one window. A change of fragment fires
+        # popstate and hashchange, and the router's first replaceState can follow the
+        # inline redirect: each must still lead to a single location.replace.
+        page = self.site / "area/old/index.html"
+        page.write_text(PAGE.replace("<head>", '<head><meta name="generator" content="mystmd">'))
+        self.run_it()
+        html = page.read_text()
+        self.assertIn(legacy_pages.SPA_ROUTE_TAG, html)
+        inline = re.search(r'<script id="mm-split-anchor-redirect">(.*?)</script>', html).group(1)
+        shared = (self.site / legacy_pages.SPA_ROUTE_ASSET).read_text()
+        driver = r"""
+const vm = require('node:vm');
+const assert = require('node:assert/strict');
+const [inline, shared] = JSON.parse(process.argv[1]);
+function load(hash) {
+    const listeners = {}, replaced = [];
+    const on = (e, f) => (listeners[e] = listeners[e] || []).push(f);
+    const location = {pathname: '/area/old/', search: '', hash, replace: url => replaced.push(url)};
+    const original = function () { return undefined; };
+    const window = {history: {pushState: original, replaceState: original}, location,
+                    document: {addEventListener: on, getElementById: () => null},
+                    queueMicrotask: f => f(), addEventListener: on};
+    window.window = window;
+    const context = vm.createContext(window);
+    vm.runInContext(inline, context);
+    vm.runInContext(shared, context);
+    const fire = (e, event = {}) => (listeners[e] || []).forEach(f => f(event));
+    return {window, location, replaced, fire};
+}
+// Assigning location.hash: popstate, then hashchange.
+let page = load('');
+page.location.hash = '#moved';
+page.fire('popstate'); page.fire('hashchange');
+assert.deepEqual(page.replaced, ['/area/new/#moved']);
+// Direct load: the inline redirect, then the router's own replaceState before the new
+// document arrives; an ordinary pageshow does not reopen the way.
+page = load('#moved');
+page.fire('DOMContentLoaded'); page.fire('pageshow', {persisted: false});
+page.window.history.replaceState({idx: 0}, '');
+assert.deepEqual(page.replaced, ['/area/new/#moved']);
+// A page restored from the back/forward cache may navigate again.
+page.fire('pageshow', {persisted: true});
+page.window.history.pushState(null, '', '');
+assert.deepEqual(page.replaced, ['/area/new/#moved', '/area/new/#moved']);
+"""
+        subprocess.run(["node", "-e", driver, json.dumps([inline, shared])], check=True)
 
     def test_proofs_alias_preserves_query_and_chooses_fragment_base(self):
         path = self.site / "alias.html"
