@@ -1250,7 +1250,8 @@ class Vault:
                   "cited (Obsidian 1.9 or later, with the Bases core plugin on).", "",
                   "## Sources and licences", "",
                   f"The entries are those of [ModernMath]({SITE}/) (editor: LogicArtificialis); each entry "
-                  "note links to its pages on both sites and to its source file. The classes, titles and "
+                  "note links to its pages on both sites and to its source file. Their text and figures are "
+                  f"under [{layout.LICENCE}]({layout.LICENCE_URL}). The classes, titles and "
                   "notes of MSC2020 are © 2020 Mathematical Reviews and zbMATH, published under "
                   "[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).", ""]
         return "\n".join(lines).rstrip() + "\n"

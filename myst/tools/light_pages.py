@@ -10,8 +10,12 @@ browser has to lay out all of it.
 Run on the published folder after head_tags.py, this script rewrites each MyST page of
 more than LIMIT bytes:
 
-* each formula stays once as MathML, with its TeX in <annotation>, both in the page and in
-  the data. Browsers show MathML by themselves, so the page can be read without scripts;
+* each formula stays once as MathML, both in the page and in the data, with its TeX: in
+  <annotation>, or in the page in the attribute data-tex, which is shorter. Browsers show
+  MathML by themselves, so the page can be read without scripts;
+* what a reader does not see goes from the page: the drawing of the icon that
+  encyclopaedia.css hides on links within modernmath.com. The elements stay, since the
+  theme takes over the elements it finds and does not compare their attributes;
 * a script draws each formula with KaTeX, from its TeX, when it comes near the screen, so
   that the page looks as before. It must be the version of KaTeX that mystmd uses (KATEX):
   on 17 December 2026 it gave the same HTML as mystmd for each of the 33,735 different
@@ -19,24 +23,28 @@ more than LIMIT bytes:
 * the data for the theme are written with no more escapes than they need.
 
 The other pages stay as mystmd wrote them. The content of a page that is still longer than
-LIMIT is reported: such an entry has to be split to be read whole.
+LIMIT is reported as a warning: such an entry has to be split to be read whole.
 
 Usage (from myst/, as in .github/workflows/build.yml):
     python3 tools/light_pages.py SITE
 """
 
 import json
+import os
 import re
 import sys
 from pathlib import Path
 
-LIMIT = 2 * 1024 * 1024
+LIMIT = 2_000_000   # bytes: "2 MB" in the stricter reading
 KATEX = "0.15.6"
 INTEGRITY = "sha384-ljao5I1l+8KYFXG7LNEA7DyaFvuvSCmedUf6Y6JI7LJqiu8q5dEivP2nDdFH31V4"
 DONE = "<!-- light_pages.py -->"
 XMLNS = ' xmlns={q}http://www.w3.org/1998/Math/MathML{q}'
 DATA = re.compile(r'(<script>window\.__reactRouterContext\.streamController\.enqueue\()'
                   r'("(?:[^"\\]|\\.)*")(\);?</script>)')
+FORMULA = re.compile(r'<semantics>(.*?)<annotation encoding="application/x-tex">(.*?)</annotation></semantics>', re.S)
+HIDDEN_ICON = re.compile(r'(<a\b[^>]*\bhref="https://modernmath\.com/[^>]*>(?:(?!</a>|<svg\b).)*)'
+                         r'<svg\b[^>]*\bclass="link-icon"[^>]*>.*?</svg>', re.S)
 SPAN = re.compile(r"<span\b|</span>")
 
 # Draws the formulas near the screen, a few milliseconds at a time, also those that the
@@ -44,9 +52,9 @@ SPAN = re.compile(r"<span\b|</span>")
 DRAW = """<script>document.addEventListener("DOMContentLoaded",function(){
 if(!window.katex||!window.IntersectionObserver)return;
 var queue=[],busy=false;
-function draw(m){var a=m.querySelector("annotation"),s=document.createElement("span"),k;
-if(!a||!m.isConnected||m.closest(".katex"))return;
-try{s.innerHTML=katex.renderToString(a.textContent,{displayMode:m.getAttribute("display")==="block",throwOnError:false,strict:false})}
+function draw(m){var a=m.querySelector("annotation"),x=a?a.textContent:m.getAttribute("data-tex"),s=document.createElement("span"),k;
+if(x===null||!m.isConnected||m.closest(".katex"))return;
+try{s.innerHTML=katex.renderToString(x,{displayMode:m.getAttribute("display")==="block",throwOnError:false,strict:false})}
 catch(e){return}
 if(k=s.querySelector(".katex"))m.replaceWith(k)}
 function work(){var t=performance.now();while(queue.length&&performance.now()-t<8)draw(queue.shift());
@@ -92,6 +100,25 @@ def only_mathml(text, quote='"'):
             raise ValueError("A formula of KaTeX does not end")
 
 
+def trimmed(body):
+    """The content of a page, its formulas already MathML, without what nobody sees."""
+    def formula(m):
+        inner, tex = m.groups()
+        # A row inside <math> is implied, and separators need no mark.
+        if inner.startswith("<mrow>"):   # KaTeX writes one element, so this row is all of it
+            inner = inner[len("<mrow>"):-len("</mrow>")]
+        return f'{inner.replace(' separator="true"', "")}</math>', tex.replace('"', "&quot;")
+
+    out, done = [], 0
+    for m in FORMULA.finditer(body):
+        start = body.rindex("<math", done, m.start())
+        inner, tex = formula(m)
+        out += [body[done:start], body[start:m.start() - 1], f' data-tex="{tex}">', inner]
+        done = m.end() + len("</math>")
+    body = "".join(out) + body[done:]
+    return HIDDEN_ICON.sub(r'\1<svg class="link-icon"><path></path></svg>', body)
+
+
 def js_string(text):
     """A string of JavaScript for an inline script, with no more escapes than it needs."""
     text = json.dumps(text, ensure_ascii=False)[1:-1].replace('\\"', '"').replace("'", "\\'")
@@ -107,7 +134,7 @@ def lighten(page):
         return page
     head, body = page[:data.start()].split("</head>", 1)
     text = only_mathml(json.loads(data.group(2)), '\\"')
-    return (head + HEAD + "</head>" + only_mathml(body) + data.group(1) + js_string(text)
+    return (head + HEAD + "</head>" + trimmed(only_mathml(body)) + data.group(1) + js_string(text)
             + data.group(3) + page[data.end():])
 
 
@@ -127,8 +154,10 @@ def main():
         after += len(light.encode())
         content = content_size(light)
         if content > LIMIT:
-            print(f"/{path.parent.relative_to(site).as_posix()}/: the content is still "
-                  f"{content / 2**20:.1f} MB, of which search engines read the first 2")
+            # GitHub shows a line that begins so as a warning of the build.
+            print(f"{'::warning::' if os.environ.get('GITHUB_ACTIONS') else ''}/{path.parent.relative_to(site).as_posix()}/: the content is still "
+                  f"{content / 1e6:.2f} MB, of which search engines read the first 2: split this "
+                  "entry by topic (CONTRIBUTING.md)")
     print(f"Lightened {done} long MyST pages: {before / 1e6:.0f} MB to {after / 1e6:.0f} MB")
 
 

@@ -1,0 +1,914 @@
+\section{Sets and classes in the theory of Zermelo and Fraenkel}\label{sec:zfc-sets}
+
+The axiom of regularity says that membership is a well-founded relation. So sets can be
+studied by induction along $\in$, and every set is obtained from the empty set by iterating
+the power set operation transfinitely. The first part of the entry develops this picture. It
+contains induction on sets (Theorem~\ref{thm:membership-induction}), transitive sets
+(Proposition~\ref{prop:transitive-sets}), the rank of a set and the cumulative hierarchy of the
+sets $V_\alpha$ (Definition~\ref{def:von-neumann-hierarchy}, Proposition~\ref{prop:rank-rules},
+Theorem~\ref{thm:von-neumann-hierarchy} and Proposition~\ref{prop:hierarchy-cardinality}), the
+characterisations of the ordinals among the transitive sets
+(Propositions~\ref{prop:von-neumann-ordinals}, \ref{prop:ordinals-hierarchy}
+and~\ref{prop:ordinals-order-types}), ordered pairs and functions
+(Proposition~\ref{prop:kuratowski-pairs}) and hereditary properties
+(Proposition~\ref{prop:hereditary-classes}).
+
+The second part constructs a model of set theory from well-founded trees. Let $\kappa$ be an
+inaccessible cardinal. A pre-set is a family of pre-sets indexed by an ordinal less than
+$\kappa$ (Definition~\ref{def:pre-set}), and two pre-sets are equivalent if they have the same
+members up to equivalence (Definition~\ref{def:extensional-equivalence} and
+Proposition~\ref{prop:pre-set-equivalence}). The equivalence classes form a structure
+$M_\kappa$ (Definition~\ref{def:zfc-set-model}), which is isomorphic to $V_\kappa$
+(Theorem~\ref{thm:pre-set-collapse} and Corollary~\ref{cor:model-collapse}) and satisfies the
+axioms of Zermelo and Fraenkel with choice (Theorem~\ref{thm:zfc-axioms-model} and
+Corollary~\ref{cor:inaccessible-zfc}). This is the way in which set theory is formalised in
+Mathlib, and Remark~\ref{rem:zfset-mathlib} makes the comparison. The entry ends with the
+classes over $V_\kappa$ (Theorem~\ref{thm:classes-over-v-kappa}) and with a finite variant of
+the construction, the hereditarily finite lists with atoms
+(Propositions~\ref{prop:hereditarily-finite-lists} and~\ref{prop:lists-v-omega}).
+
+The axioms are those of Zermelo and Fraenkel with the axiom of choice, ZFC, as listed in
+\cite[p.~3]{Jech2003}: extensionality, pairing, separation, union, power set, infinity,
+replacement, regularity and choice. A class is a collection of sets that is defined by a
+property, possibly with sets as parameters. The power set of $x$ is denoted by
+$\mathcal{P}(x)$, and $\bigcup x$ is the union of the elements of $x$. Ordinals are denoted by
+$\alpha,\beta,\lambda$; as in Definition~\ref{def:ordinal}, an ordinal is a transitive set that
+is well-ordered by $\in$. The supremum of an empty set of ordinals is $0$.
+
+\begin{lemma}\label{lem:least-transitive-set}
+\uses{def:ordinal, def:well-founded-relation}
+\begin{enumerate}
+\item The relation $\in$ is well-founded on every set.
+\item For every set $x$ there is a least transitive set $T_x$ with $x\in T_x$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(1) Let $S$ be a nonempty subset of a set. By the axiom of regularity there is $m\in S$ such
+that no element of $S$ is an element of $m$.
+
+(2) Let $S_0=\{x\}$ and $S_{n+1}=\bigcup S_n$ for $n\in\mathbb{N}$, and let
+$T_x=\bigcup_{n\in\mathbb{N}}S_n$, which is a set by the axioms of replacement and union. If
+$z\in y\in T_x$, then $y\in S_n$ for some $n$, and $z\in S_{n+1}\subseteq T_x$. So $T_x$ is
+transitive, and $x\in T_x$. If $T$ is another transitive set with $x\in T$, then
+$S_n\subseteq T$ for all $n$ by induction, so $T_x\subseteq T$ (see also
+\cite[Lemma~6.1]{Jech2003}).
+\end{proof}
+
+\begin{theorem}[Induction on sets]\label{thm:membership-induction}
+\uses{def:well-founded-relation}
+\begin{enumerate}
+\item Let $C$ be a class such that every set all of whose elements belong to $C$ belongs to
+  $C$. The class $C$ contains every set \cite[Theorem~6.4]{Jech2003}.
+\item There is no set $x$ with $x\in x$, there are no sets $x$ and $y$ with $x\in y$ and
+  $y\in x$, and there is no sequence $(x_n)_{n\in\mathbb{N}}$ of sets with $x_{n+1}\in x_n$ for
+  every $n$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{lem:least-transitive-set}
+(1) Suppose that $x\notin C$, and let $S=\{y\in T_x:y\notin C\}$. Since $x\in S$, there is an
+element $m$ of $S$ that has no element in common with $S$, by
+Lemma~\ref{lem:least-transitive-set}(1). The elements of $m$ belong to $T_x$ because $T_x$ is
+transitive, and they do not belong to $S$. So they belong to $C$, and $m\in C$, a contradiction.
+
+(2) Each of the sets $\{x\}$, $\{x,y\}$ and $\{x_n:n\in\mathbb{N}\}$ would be nonempty
+without an $\in$-minimal element, against Lemma~\ref{lem:least-transitive-set}(1).
+\end{proof}
+
+\begin{proposition}[Transitive sets]\label{prop:transitive-sets}
+\uses{def:ordinal}
+Let $x$ and $y$ be sets.
+\begin{enumerate}
+\item $x$ is transitive if and only if $\bigcup x\subseteq x$, and if and only if
+  $x\subseteq\mathcal{P}(x)$.
+\item The empty set is transitive. If $x$ and $y$ are transitive, then so are $x\cap y$,
+  $x\cup y$, $\bigcup x$ and $\mathcal{P}(x)$. If all elements of $x$ are transitive, then
+  $\bigcup x$ is transitive.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(1) Each of the three conditions says that $z\in y\in x$ implies $z\in x$ for all sets $y$ and
+$z$.
+
+(2) The empty set has no elements. If $v\in u\in x\cap y$, then $v\in x$ and $v\in y$; and if
+$v\in u\in x\cup y$, then $v\in x$ or $v\in y$. Let $x$ be transitive. If
+$u\in\bigcup x$, then $u\in x$ by (1), so all elements of $u$ belong to $\bigcup x$. If
+$u\in\mathcal{P}(x)$ and $v\in u$, then $v\in x$, hence $v\subseteq x$ and $v\in\mathcal{P}(x)$.
+Finally let all elements of $x$ be transitive, and let $v\in u\in\bigcup x$. There is $y\in x$
+with $u\in y$, and $v\in y\subseteq\bigcup x$.
+\end{proof}
+
+\begin{definition}[Rank, cumulative hierarchy]\label{def:von-neumann-hierarchy}
+\uses{def:ordinal, lem:least-transitive-set, def:rank-function-relation,
+  def:supremum-ordinals, thm:transfinite-induction}
+Let $x$ be a set and $T$ a transitive set with $x\in T$. The \emph{rank} of $x$ is the rank of
+$x$ with respect to the well-founded relation $\in$ on $T$
+(Definition~\ref{def:rank-function-relation}); it is denoted by $\operatorname{rank}(x)$. It
+does not depend on $T$. Indeed, if $\rho$ is the rank function of $\in$ on $T$, then, as $T$ is
+transitive, $\rho(y)=\sup\{\rho(z)+1:z\in y\}$ for every $y\in T$, and this equation determines
+the restriction of $\rho$ to the transitive subset $T_x$ of $T$. So the rank is the class
+function from sets to ordinals with
+\[
+\operatorname{rank}(x)=\sup\{\operatorname{rank}(y)+1:y\in x\}\quad\text{for every set }x.
+\]
+
+The sets $V_\alpha$ are defined for all ordinals $\alpha$ by recursion
+(Theorem~\ref{thm:transfinite-induction}(3)):
+\[
+V_\alpha=\bigcup_{\beta<\alpha}\mathcal{P}(V_\beta).
+\]
+They form the \emph{cumulative hierarchy} \cite[p.~64]{Jech2003}.
+\end{definition}
+
+\begin{proposition}[Computation of ranks]\label{prop:rank-rules}
+\uses{def:von-neumann-hierarchy, def:supremum-ordinals}
+Let $x$ and $y$ be sets, $(x_i)_{i\in I}$ a family of sets and $\alpha$ an ordinal.
+\begin{enumerate}
+\item $\operatorname{rank}(x)\leq\alpha$ if and only if $\operatorname{rank}(y)<\alpha$
+for every $y\in x$.
+\item If $y\in x$, then $\operatorname{rank}(y)<\operatorname{rank}(x)$. If $y\subseteq x$, then
+  $\operatorname{rank}(y)\leq\operatorname{rank}(x)$.
+\item $\operatorname{rank}(\{x_i:i\in I\})=\sup_{i\in I}(\operatorname{rank}(x_i)+1)$ and
+  $\operatorname{rank}(\bigcup_{i\in I}x_i)=\sup_{i\in I}\operatorname{rank}(x_i)$.
+\item $\operatorname{rank}(\emptyset)=0$ and
+  $\operatorname{rank}(\{x\})=\operatorname{rank}(x)+1$. If $\mu$ is the larger one of the
+  ordinals $\operatorname{rank}(x)$ and $\operatorname{rank}(y)$, then
+  $\operatorname{rank}(\{x,y\})=\mu+1$ and $\operatorname{rank}(x\cup y)=\mu$.
+\item $\operatorname{rank}(\mathcal{P}(x))=\operatorname{rank}(x)+1$, and
+  $\operatorname{rank}(x)$ is equal to $\operatorname{rank}(\bigcup x)$ or to
+  $\operatorname{rank}(\bigcup x)+1$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(1) The ordinal $\operatorname{rank}(x)$ is the least upper bound of the ordinals
+$\operatorname{rank}(y)+1$ with $y\in x$, and $\operatorname{rank}(y)+1\leq\alpha$ means
+$\operatorname{rank}(y)<\alpha$.
+
+(2) This follows from (1) for $\alpha=\operatorname{rank}(x)$.
+
+(3) The first equation is the definition. Let $\sigma=\sup_{i\in I}\operatorname{rank}(x_i)$ and
+$u=\bigcup_{i\in I}x_i$. If $z\in u$, then $z\in x_i$ for some $i$, and
+$\operatorname{rank}(z)<\operatorname{rank}(x_i)\leq\sigma$. So
+$\operatorname{rank}(u)\leq\sigma$ by (1). On the other hand $x_i\subseteq u$, so
+$\operatorname{rank}(x_i)\leq\operatorname{rank}(u)$ for every $i$, by (2).
+
+(4) These are special cases of (3).
+
+(5) If $y\subseteq x$, then $\operatorname{rank}(y)<\operatorname{rank}(x)+1$ by (2), so
+$\operatorname{rank}(\mathcal{P}(x))\leq\operatorname{rank}(x)+1$ by (1), and
+$\operatorname{rank}(x)<\operatorname{rank}(\mathcal{P}(x))$ since $x\in\mathcal{P}(x)$. By (3)
+and (2), $\operatorname{rank}(\bigcup x)=\sup_{y\in x}\operatorname{rank}(y)\leq
+\operatorname{rank}(x)$. As $x\subseteq\mathcal{P}(\bigcup x)$,
+$\operatorname{rank}(x)\leq\operatorname{rank}(\bigcup x)+1$ by (2) and the first equation.
+\end{proof}
+
+\begin{theorem}[The cumulative hierarchy]\label{thm:von-neumann-hierarchy}
+\uses{def:von-neumann-hierarchy}
+Let $x$ be a set and let $\alpha$ and $\beta$ be ordinals.
+\begin{enumerate}
+\item $x\in V_\alpha$ if and only if $\operatorname{rank}(x)<\alpha$, and
+  $x\subseteq V_\alpha$ if and only if $\operatorname{rank}(x)\leq\alpha$. So every set
+belongs to $V_\alpha$ for some ordinal $\alpha$, and $\operatorname{rank}(x)$ is the
+least $\alpha$ with $x\subseteq V_\alpha$.
+\item $V_\alpha$ is transitive.
+\item $V_0=\emptyset$, $V_{\alpha+1}=\mathcal{P}(V_\alpha)$, and
+  $V_\lambda=\bigcup_{\beta<\lambda}V_\beta$ for every limit ordinal $\lambda$.
+\item $\operatorname{rank}(V_\alpha)=\alpha$. Moreover, $V_\alpha\in V_\beta$ if and only if
+  $\alpha<\beta$, and $V_\alpha\subseteq V_\beta$ if and only if $\alpha\leq\beta$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{prop:rank-rules, thm:transfinite-induction, thm:order-type}
+(1) The second equivalence for $\alpha$ follows from the first one for the same $\alpha$, by
+Proposition~\ref{prop:rank-rules}(1). We prove the first one by induction on $\alpha$
+(Theorem~\ref{thm:transfinite-induction}(1)). By definition, $x\in V_\alpha$ if and only if
+$x\subseteq V_\beta$ for some $\beta<\alpha$. By the induction hypothesis this means that
+$\operatorname{rank}(x)\leq\beta$ for some $\beta<\alpha$, that is,
+$\operatorname{rank}(x)<\alpha$. The remaining claims follow with
+$\alpha=\operatorname{rank}(x)+1$ and $\alpha=\operatorname{rank}(x)$.
+
+(2) If $y\in x\in V_\alpha$, then
+$\operatorname{rank}(y)<\operatorname{rank}(x)<\alpha$ by Proposition~\ref{prop:rank-rules}(2),
+so $y\in V_\alpha$ by (1).
+
+(3) No ordinal is smaller than $0$. By (1), $x\in V_{\alpha+1}$ if and only if
+$\operatorname{rank}(x)\leq\alpha$, that is, $x\subseteq V_\alpha$. If $\lambda$ is a limit
+ordinal, then $\operatorname{rank}(x)<\lambda$ if and only if $\operatorname{rank}(x)<\beta$ for
+some $\beta<\lambda$: take $\beta=\operatorname{rank}(x)+1$.
+
+(4) From $V_\alpha\subseteq V_\alpha$ and (1) we get $\operatorname{rank}(V_\alpha)\leq\alpha$.
+Suppose that there is an ordinal $\alpha$ with $\operatorname{rank}(V_\alpha)<\alpha$, and let
+$\alpha$ be the least one (Theorem~\ref{thm:order-type}(1)). Let
+$\beta=\operatorname{rank}(V_\alpha)$. Then $\operatorname{rank}(V_\beta)=\beta<\alpha$, so
+$V_\beta\in V_\alpha$ by (1), and $\beta=\operatorname{rank}(V_\beta)<
+\operatorname{rank}(V_\alpha)=\beta$, a contradiction. The other claims are (1) for
+$x=V_\alpha$.
+\end{proof}
+
+The elements of $V_0$, $V_1$, $V_2$ and $V_3$ are easily listed: $V_0=\emptyset$,
+$V_1=\{\emptyset\}$, $V_2=\{\emptyset,\{\emptyset\}\}$ and
+$V_3=\{\emptyset,\{\emptyset\},\{\{\emptyset\}\},\{\emptyset,\{\emptyset\}\}\}$.
+
+\begin{definition}[Von Neumann ordinal]\label{def:von-neumann-ordinal-set}
+\uses{def:ordinal}
+A \emph{von Neumann ordinal} is a transitive set $x$ such that, for all sets $u$ and $v$
+and every $w\in x$, $u\in v$ and $v\in w$ imply $u\in w$.
+\end{definition}
+
+\begin{proposition}[Characterisations of ordinals]\label{prop:von-neumann-ordinals}
+\uses{def:von-neumann-ordinal-set, def:ordinal}
+For every set $x$ the following conditions are equivalent.
+\begin{enumerate}
+\item $x$ is a von Neumann ordinal.
+\item $x$ and all elements of $x$ are transitive sets.
+\item $x$ is transitive, and all elements of $x$ are von Neumann ordinals.
+\item $x$ is transitive, and for all $u,v\in x$ one of $u\in v$, $u=v$ and $v\in u$ holds.
+\item $x$ is an ordinal in the sense of Definition~\ref{def:ordinal}, that is, $x$ is transitive
+  and well-ordered by $\in$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{lem:least-transitive-set, thm:membership-induction, prop:ordinals-as-sets}
+(1) and (2) are equivalent, since the condition on $w$ in
+Definition~\ref{def:von-neumann-ordinal-set} says that $w$ is transitive. (3) implies (2), since
+von Neumann ordinals are transitive. Conversely, assume (2) and let $y\in x$. Then $y$ is
+transitive, and the elements of $y$ are elements of $x$ and so transitive; hence (2) holds for
+$y$, and $y$ is a von Neumann ordinal. This shows (3).
+
+(2) implies (4). Let us call two sets comparable if one of them is an element of the other one
+or they are equal. Suppose that not all pairs of elements of $x$ are comparable. By
+Lemma~\ref{lem:least-transitive-set}(1) there is an $\in$-minimal element $u$ of the set
+of those elements of $x$ that are not comparable with every element of $x$, and an
+$\in$-minimal element $v$ of the set of the elements of $x$ that are not comparable with
+$u$. We show $u=v$, which is a contradiction. Let $z\in u$. Then $z\in x$, as $x$ is
+transitive, so $z$ is comparable with $v$ by the choice of $u$. If $v=z$ or $v\in z$,
+then $v\in u$, as $u$ is transitive, against the choice of $v$. So $z\in v$. Let now
+$z\in v$. Then $z\in x$, and $z$ is comparable with $u$ by the choice of $v$. If $u=z$ or
+$u\in z$, then $u\in v$, as $v$ is transitive, against the choice of $v$. So $z\in u$.
+Hence $u$ and $v$ have the same elements.
+
+(4) implies (5). By Theorem~\ref{thm:membership-induction}(2) the relation $\in$ on $x$ is
+irreflexive. Let $u,v,w\in x$ with $u\in v$ and $v\in w$. If $u=w$, then $u\in v$ and $v\in u$,
+which is impossible. If $w\in u$, then the set $\{u,v,w\}$ has no $\in$-minimal element, against
+Lemma~\ref{lem:least-transitive-set}(1). So $u\in w$ by (4). Hence $\in$ is a linear
+order of $x$, and every nonempty subset of $x$ has a least element by
+Lemma~\ref{lem:least-transitive-set}(1).
+
+(5) implies (2), since the elements of an ordinal are ordinals by
+Proposition~\ref{prop:ordinals-as-sets}(1).
+\end{proof}
+
+\begin{proposition}[Ordinals in the hierarchy]\label{prop:ordinals-hierarchy}
+\uses{def:von-neumann-hierarchy, def:von-neumann-ordinal-set}
+Let $\alpha$ be an ordinal.
+\begin{enumerate}
+\item $\operatorname{rank}(\alpha)=\alpha$. So a set $x$ is a von Neumann ordinal if and only if
+  $x=\operatorname{rank}(x)$.
+\item The set of the ordinals in $V_\alpha$ is $\alpha$. In particular,
+  $\alpha\subseteq V_\alpha$ and $|\alpha|\leq|V_\alpha|$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{thm:transfinite-induction, thm:von-neumann-hierarchy, prop:von-neumann-ordinals,
+  prop:supremum-ordinals, prop:ordinals-as-sets, prop:cardinality-basic}
+(1) By induction on $\alpha$,
+$\operatorname{rank}(\alpha)=\sup\{\operatorname{rank}(\xi)+1:\xi<\alpha\}=
+\sup\{\xi+1:\xi<\alpha\}=\alpha$. The last equation holds because $\xi+1\leq\beta$ for every
+$\xi<\alpha$ means that $\xi<\beta$ for every $\xi<\alpha$, that is, $\alpha\leq\beta$.
+Von Neumann ordinals and ordinals are the same by
+Proposition~\ref{prop:von-neumann-ordinals}, and the ranks are ordinals.
+
+(2) An ordinal $\xi$ belongs to $V_\alpha$ if and only if
+$\xi=\operatorname{rank}(\xi)<\alpha$, by Theorem~\ref{thm:von-neumann-hierarchy}(1),
+that is, $\xi\in\alpha$.
+\end{proof}
+
+\begin{proposition}[Ordinals and order types]\label{prop:ordinals-order-types}
+\uses{def:von-neumann-ordinal-set, def:von-neumann-hierarchy, def:ordinal, def:cardinality}
+Let $W$ and $W'$ be well-ordered sets, and for $w\in W$ let $W_{<w}=\{v\in W:v<w\}$.
+\begin{enumerate}
+\item There is exactly one function $F$ with domain $W$ such that $F(w)=\{F(v):v<w\}$ for every
+  $w\in W$. It is given by $F(w)=\operatorname{otp}(W_{<w})$, and its image is
+  $\operatorname{otp}(W)$ \cite[Theorem~2.12, proof]{Jech2003}.
+\item A set is a von Neumann ordinal if and only if it is the order type of some
+well-ordered set.
+\item $\operatorname{otp}(W)=\operatorname{otp}(W')$ if and only if $W$ and $W'$ are isomorphic,
+  and $\operatorname{otp}(W)\in\operatorname{otp}(W')$ if and only if $W$ is isomorphic to
+  $W'_{<w}$ for some $w\in W'$.
+\item $|\operatorname{otp}(W)|=|W|$ and $\operatorname{rank}(\operatorname{otp}(W))=
+  \operatorname{otp}(W)$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{thm:order-type, thm:well-founded-induction, prop:von-neumann-ordinals,
+  prop:ordinals-hierarchy}
+(1) The function $F$ is unique by recursion on the well-founded relation $<$
+(Theorem~\ref{thm:well-founded-induction}(2)). By Theorem~\ref{thm:order-type}(2), the function
+$w\mapsto\operatorname{otp}(W_{<w})$ is an isomorphism from $W$ to
+$\operatorname{otp}(W)$. So its image is $\operatorname{otp}(W)$, and the elements of
+$\operatorname{otp}(W_{<w})$ are the order types of the sets $(W_{<w})_{<v}=W_{<v}$ with $v<w$.
+
+(2) Order types are ordinals, and an ordinal is its own order type. Ordinals are the von Neumann
+ordinals by Proposition~\ref{prop:von-neumann-ordinals}.
+
+(3) The first claim follows from Theorem~\ref{thm:order-type}(2). By (1), the elements of
+$\operatorname{otp}(W')$ are the order types of the sets $W'_{<w}$ with $w\in W'$, and
+the second claim follows from the first one.
+
+(4) The isomorphism in (1) is a bijection, and $\operatorname{otp}(W)$ is an ordinal, so
+Proposition~\ref{prop:ordinals-hierarchy}(1) applies.
+\end{proof}
+
+In Mathlib an ordinal is an isomorphism class of well-ordered types, and
+Proposition~\ref{prop:ordinals-order-types} describes the correspondence between these
+classes and the von Neumann ordinals.
+
+\begin{proposition}[Cardinality of $V_\alpha$]\label{prop:hierarchy-cardinality}
+\uses{def:von-neumann-hierarchy, def:beth-numbers, def:cardinality}
+\begin{enumerate}
+\item For $n\in\mathbb{N}$ the set $V_n$ is finite, $|V_0|=0$ and $|V_{n+1}|=2^{|V_n|}$.
+\item $|V_{\omega+\alpha}|=\beth_\alpha$ for every ordinal $\alpha$. In particular,
+  $|V_\omega|=\aleph_0$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{thm:von-neumann-hierarchy, prop:cardinality-set-operations, prop:finite-cardinals,
+  prop:countable-sets, thm:transfinite-induction, def:ordinal-arithmetic,
+  prop:normal-function-basic, thm:cardinal-absorption, prop:beth-numbers,
+  prop:cardinality-basic}
+(1) This follows from $V_0=\emptyset$ and $V_{n+1}=\mathcal{P}(V_n)$, by
+Proposition~\ref{prop:cardinality-set-operations}(2).
+
+(2) We use induction on $\alpha$ (Theorem~\ref{thm:transfinite-induction}(2)). By
+Theorem~\ref{thm:von-neumann-hierarchy}(3), $V_\omega=\bigcup_{n\in\mathbb{N}}V_n$. So
+$V_\omega$ is countable by (1) and Proposition~\ref{prop:countable-sets}(4), and it is
+infinite since it contains the sets $V_n$, which are pairwise different by
+Theorem~\ref{thm:von-neumann-hierarchy}(4). Hence $|V_\omega|=\aleph_0=\beth_0$. If the
+claim holds for $\alpha$, then $V_{\omega+(\alpha+1)}=\mathcal{P}(V_{\omega+\alpha})$ has
+cardinality $2^{\beth_\alpha}=\beth_{\alpha+1}$. Let $\lambda$ be a limit ordinal, and
+suppose that the claim holds for every $\alpha<\lambda$. The ordinal
+$\omega+\lambda=\sup_{\alpha<\lambda}(\omega+\alpha)$ is a limit ordinal by
+Proposition~\ref{prop:normal-function-basic}(3) and (7), so
+$V_{\omega+\lambda}=\bigcup_{\alpha<\lambda}V_{\omega+\alpha}$ by
+Theorem~\ref{thm:von-neumann-hierarchy}(3) and (4). The cardinality of this set is at
+least $\beth_\alpha$ for every $\alpha<\lambda$, hence at least $\beth_\lambda$. It is at
+most $\beth_\lambda$ by Theorem~\ref{thm:cardinal-absorption}(3), since
+$|\lambda|\leq\beth_\lambda$ by Proposition~\ref{prop:beth-numbers}(2) and
+$|V_{\omega+\alpha}|=\beth_\alpha\leq\beth_\lambda$ for $\alpha<\lambda$.
+\end{proof}
+
+\begin{definition}[Ordered pair, product, function]\label{def:kuratowski-pair}
+The \emph{ordered pair} of the sets $a$ and $b$ is $(a,b)=\{\{a\},\{a,b\}\}$
+\cite[p.~7]{Jech2003}. The \emph{product} $x\times y$ of two sets consists of the pairs $(a,b)$
+with $a\in x$ and $b\in y$. A \emph{function} from $x$ to $y$ is a subset $f$ of
+$x\times y$ such that for every $a\in x$ there is exactly one $b$ with $(a,b)\in f$; this
+$b$ is denoted by $f(a)$.
+\end{definition}
+
+\begin{proposition}[Pairs and functions as sets]\label{prop:kuratowski-pairs}
+\uses{def:kuratowski-pair}
+\begin{enumerate}
+\item If $(a,b)=(a',b')$, then $a=a'$ and $b=b'$.
+\item For all sets $x$ and $y$, the product $x\times y$ is a set, and so is the
+collection of all functions from $x$ to $y$.
+\item Let $F$ be a class function that is defined for all elements of a set $x$. The collection
+  $f=\{(a,F(a)):a\in x\}$ is a set. If $y$ is a set, then $f$ is a function from $x$ to
+$y$ if and only if $F(a)\in y$ for every $a\in x$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(1) The intersection of the elements of $(a,b)$ is $\{a\}$, and their union is $\{a,b\}$. So
+$\{a\}=\{a'\}$ and $\{a,b\}=\{a',b'\}$. Hence $a=a'$. If $b\neq b'$, then $b\in\{a,b'\}$ gives
+$b=a$, and $b'\in\{a,b\}$ gives $b'=a$ or $b'=b$, so $b'=a=b$, a contradiction.
+
+(2) If $a\in x$ and $b\in y$, then $(a,b)\subseteq\mathcal{P}(x\cup y)$. So
+$x\times y$ is a subclass of $\mathcal{P}(\mathcal{P}(x\cup y))$, and it is a set by separation.
+The functions from $x$ to $y$ form a subclass of $\mathcal{P}(x\times y)$.
+
+(3) The first claim is an instance of the axiom of replacement. By (1), $F(a)$ is the only $b$
+with $(a,b)\in f$, for $a\in x$. So $f$ is a function from $x$ to $y$ if and only if
+$f\subseteq x\times y$, which means that $F(a)\in y$ for every $a\in x$.
+\end{proof}
+
+\begin{proposition}[Hereditary properties]\label{prop:hereditary-classes}
+Let $A$ be a class. There is exactly one class $H$ such that, for every set $x$,
+\[
+x\in H\quad\text{if and only if}\quad x\in A\text{ and }x\subseteq H
+\]
+\cite[Corollary~6.6]{Jech2003}. The elements of $H$ are said to be \emph{hereditarily} in $A$.
+\end{proposition}
+
+\begin{proof}
+\uses{lem:least-transitive-set, thm:membership-induction}
+Let $H$ be the class of the sets $x$ with $T_x\subseteq A$, where $T_x$ is the least
+transitive set with $x\in T_x$ (Lemma~\ref{lem:least-transitive-set}). Let $x\in H$. Then
+$x\in T_x\subseteq A$. If $y\in x$, then $T_x$ is a transitive set with $y\in T_x$, so
+$T_y\subseteq T_x\subseteq A$ and $y\in H$. Conversely, let $x\in A$ and $x\subseteq H$.
+The set $\{x\}\cup\bigcup_{y\in x}T_y$ is transitive and has $x$ as an element, so it
+contains $T_x$, and it is contained in $A$. Hence $x\in H$.
+
+Let $H'$ be another class with this property. If $x$ is a set such that $y\in H$ is
+equivalent to $y\in H'$ for every $y\in x$, then $x\subseteq H$ is equivalent to
+$x\subseteq H'$, and so $x\in H$ is equivalent to $x\in H'$. By
+Theorem~\ref{thm:membership-induction}(1), $H=H'$.
+\end{proof}
+
+\begin{example}[Hereditarily finite sets]\label{ex:hereditarily-finite-sets}
+\uses{prop:hereditary-classes, thm:von-neumann-hierarchy, prop:hierarchy-cardinality}
+A set $x$ belongs to $V_\omega$ if and only if $x$ is finite and $x\subseteq V_\omega$. In the
+notation of Proposition~\ref{prop:hereditary-classes}, $V_\omega$ is the class $H$ for the class
+$A$ of the finite sets; its elements are the \emph{hereditarily finite sets}
+\cite[Exercise~12.9]{Jech2003}. Indeed, if $x\in V_\omega$, then $x\in V_{n+1}$ for some
+$n$, so $x$ is a subset of the finite set $V_n$ by
+Theorem~\ref{thm:von-neumann-hierarchy}(3) and
+Proposition~\ref{prop:hierarchy-cardinality}(1). If $x$ is finite and
+$x\subseteq V_\omega$, then the finitely many elements of $x$ have ranks smaller than some
+$n\in\mathbb{N}$, and $x\in V_{n+1}$.
+\end{example}
+
+\begin{proposition}[The set $V_\kappa$]\label{prop:inaccessible-hierarchy}
+\uses{def:von-neumann-hierarchy, def:regular-cardinal, def:cardinality}
+Let $\kappa$ be an inaccessible cardinal.
+\begin{enumerate}
+\item $|V_\alpha|<\kappa$ for every $\alpha<\kappa$, and $|V_\kappa|=\kappa$.
+\item A set $x$ belongs to $V_\kappa$ if and only if $x\subseteq V_\kappa$ and $|x|<\kappa$.
+\end{enumerate}
+That $|V_\kappa|=\kappa$, and that $|x|<\kappa$ for every $x\in V_\kappa$, is stated in the
+proof of \cite[Lemma~12.13]{Jech2003}.
+\end{proposition}
+
+\begin{proof}
+\uses{thm:von-neumann-hierarchy, thm:transfinite-induction, prop:cofinality-ordinals,
+  thm:cardinal-absorption, prop:cardinality-set-operations, prop:ordinals-hierarchy,
+  prop:rank-rules, prop:cardinality-basic, prop:finite-cardinals}
+(1) We show $|V_\alpha|<\kappa$ by induction on $\alpha<\kappa$. For $\alpha=0$ the set
+is empty. If $|V_\alpha|<\kappa$, then $|V_{\alpha+1}|=2^{|V_\alpha|}<\kappa$, as
+$\kappa$ is a strong limit cardinal. Let $\alpha<\kappa$ be a limit ordinal with
+$|V_\beta|<\kappa$ for every $\beta<\alpha$. Since $|\alpha|<\kappa$ and $\kappa$ is
+regular, $\mu=\sup_{\beta<\alpha}|V_\beta|$ is smaller than $\kappa$ by
+Proposition~\ref{prop:cofinality-ordinals}(2). By
+Proposition~\ref{prop:cardinality-set-operations}(4) and
+Theorem~\ref{thm:cardinal-absorption}(2),
+$|V_\alpha|=|\bigcup_{\beta<\alpha}V_\beta|\leq|\alpha|\cdot\mu<\kappa$. The cardinal
+$\kappa$ is a limit ordinal, so $V_\kappa=\bigcup_{\alpha<\kappa}V_\alpha$, and
+$|V_\kappa|\leq\kappa$ by Theorem~\ref{thm:cardinal-absorption}(3). Finally
+$\kappa\leq|V_\kappa|$ by Proposition~\ref{prop:ordinals-hierarchy}(2).
+
+(2) Let $x\in V_\kappa$ and $\alpha=\operatorname{rank}(x)$. By
+Theorem~\ref{thm:von-neumann-hierarchy}, $x\subseteq V_\kappa$, $\alpha<\kappa$ and
+$x\subseteq V_\alpha$, so $|x|\leq|V_\alpha|<\kappa$ by (1). Conversely, let
+$x\subseteq V_\kappa$ and $|x|<\kappa$. The set $X=\{\operatorname{rank}(y):y\in x\}$ is
+a set of ordinals less than $\kappa$ with $|X|\leq|x|<\kappa=\operatorname{cf}(\kappa)$. So
+$\operatorname{rank}(x)=\sup\{\xi+1:\xi\in X\}<\kappa$ by
+Proposition~\ref{prop:cofinality-ordinals}(2), and $x\in V_\kappa$.
+\end{proof}
+
+\begin{definition}[Pre-set]\label{def:pre-set}
+\uses{def:regular-cardinal, def:ordinal, thm:transfinite-induction}
+Let $\kappa$ be an inaccessible cardinal. For every ordinal $\alpha$ let $P_\alpha$ be
+the set of all functions $x$ such that the domain of $x$ is an ordinal less than $\kappa$
+and the values of $x$ belong to $\bigcup_{\beta<\alpha}P_\beta$. This is a definition by
+recursion (Theorem~\ref{thm:transfinite-induction}(3)). A \emph{pre-set} over $\kappa$ is
+an element of $P=P_\kappa$. The domain of a pre-set $x$ is denoted by
+$\operatorname{dom}(x)$, and the values $x(\xi)$, for $\xi\in\operatorname{dom}(x)$, are
+the \emph{components} of $x$.
+\end{definition}
+
+\begin{lemma}\label{lem:pre-sets}
+\uses{def:pre-set, def:well-founded-relation}
+Let $\kappa$ be an inaccessible cardinal and $P$ the set of the pre-sets over $\kappa$.
+\begin{enumerate}
+\item The elements of $P$ are precisely the functions from an ordinal less than $\kappa$ to $P$.
+\item The relation between $y$ and $x$ in $P$ that $y$ is a component of $x$ is well-founded.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+\uses{prop:cofinality-ordinals, thm:order-type}
+(1) By definition, $P_\alpha\subseteq P_\beta$ for $\alpha\leq\beta$. We first show
+$P=\bigcup_{\alpha<\kappa}P_\alpha$. Let $x\in P_\kappa$ and
+$\lambda=\operatorname{dom}(x)<\kappa$. For every $\xi<\lambda$ let $\alpha_\xi$ be the
+least $\alpha<\kappa$ with $x(\xi)\in P_\alpha$. The set of the $\alpha_\xi$ has at most
+$|\lambda|<\kappa=\operatorname{cf}(\kappa)$ elements, so
+$\alpha=\sup_{\xi<\lambda}(\alpha_\xi+1)<\kappa$ by
+Proposition~\ref{prop:cofinality-ordinals}(2), and $x\in P_\alpha$. Hence the functions
+from an ordinal less than $\kappa$ to $P$ are the functions from an ordinal less than
+$\kappa$ to $\bigcup_{\alpha<\kappa}P_\alpha$, which are the elements of $P_\kappa=P$.
+
+(2) For $x\in P$ let $\delta(x)$ be the least $\alpha$ with $x\in P_\alpha$. If $y$ is a
+component of $x$, then $y\in P_\beta$ for some $\beta<\delta(x)$, so
+$\delta(y)<\delta(x)$. If $S$ is a nonempty subset of $P$, an element $x$ of $S$ for
+which $\delta(x)$ is as small as possible has no component in $S$.
+\end{proof}
+
+A pre-set can be pictured as a tree with a root: to the root of $x$ the trees of its
+components are attached, in the order of their indices. Lemma~\ref{lem:pre-sets}(2) says
+that there are no infinite branches.
+
+\begin{definition}[Equivalence, membership]\label{def:extensional-equivalence}
+\uses{def:pre-set, lem:pre-sets, thm:well-founded-induction}
+Let $P$ be the set of the pre-sets over an inaccessible cardinal. The \emph{extensional
+equivalence} $x\equiv y$ between $x,y\in P$ is defined by recursion on $x$
+(Theorem~\ref{thm:well-founded-induction}(2) and Lemma~\ref{lem:pre-sets}(2)):
+$x\equiv y$ if and only if
+\[
+\begin{aligned}
+&\text{for every }\xi\in\operatorname{dom}(x)\text{ there is }\eta\in\operatorname{dom}(y)
+\text{ with }x(\xi)\equiv y(\eta)\text{, and}\\
+&\text{for every }\eta\in\operatorname{dom}(y)\text{ there is }\xi\in\operatorname{dom}(x)
+\text{ with }x(\xi)\equiv y(\eta).
+\end{aligned}
+\]
+The pre-set $x$ is a \emph{member} of $y$, in symbols $x\mathrel{E}y$, if
+$x\equiv y(\eta)$ for some $\eta\in\operatorname{dom}(y)$.
+\end{definition}
+
+\begin{example}\label{ex:pre-sets}
+\uses{def:extensional-equivalence}
+The only pre-set with domain $0$ is the empty function $o$. The function $e$ with domain
+$1=\{0\}$ and value $o$ and the function $e'$ with domain $2=\{0,1\}$ and both values $o$
+are different pre-sets, but $e\equiv e'$. Both represent the set whose only element is
+the empty set.
+\end{example}
+
+\begin{theorem}[Pre-sets and $V_\kappa$]\label{thm:pre-set-collapse}
+\uses{def:extensional-equivalence, def:von-neumann-hierarchy}
+Let $\kappa$ be an inaccessible cardinal and $P$ the set of the pre-sets over $\kappa$. There is
+exactly one function $\pi$ with domain $P$ such that
+\[
+\pi(x)=\{\pi(x(\xi)):\xi\in\operatorname{dom}(x)\}\quad\text{for every }x\in P.
+\]
+The image of $\pi$ is $V_\kappa$. For $x,y\in P$, $x\equiv y$ if and only if
+$\pi(x)=\pi(y)$, and $x\mathrel{E}y$ if and only if $\pi(x)\in\pi(y)$.
+\end{theorem}
+
+\begin{proof}
+\uses{lem:pre-sets, thm:well-founded-induction, thm:membership-induction,
+  prop:inaccessible-hierarchy, prop:cardinality-basic}
+The function $\pi$ exists and is unique by recursion on the relation of
+Lemma~\ref{lem:pre-sets}(2) (Theorem~\ref{thm:well-founded-induction}(2)); see
+\cite[Example~6.13]{Jech2003} for this construction.
+
+We show $\pi(x)\in V_\kappa$ by induction on $x$. If $\pi(x(\xi))\in V_\kappa$ for every
+$\xi\in\operatorname{dom}(x)$, then $\pi(x)$ is a subset of $V_\kappa$ with
+$|\pi(x)|\leq|\operatorname{dom}(x)|<\kappa$. By
+Proposition~\ref{prop:inaccessible-hierarchy}(2), $\pi(x)\in V_\kappa$.
+
+We show by induction on sets (Theorem~\ref{thm:membership-induction}(1)) that every
+$a\in V_\kappa$ belongs to the image of $\pi$. By
+Proposition~\ref{prop:inaccessible-hierarchy}(2), $a\subseteq V_\kappa$ and
+$\lambda=|a|<\kappa$. Let $\xi\mapsto a_\xi$ be a bijection from $\lambda$ to $a$. By the
+induction hypothesis and the axiom of choice there are $x_\xi\in P$ with
+$\pi(x_\xi)=a_\xi$. The function $x\colon\xi\mapsto x_\xi$ with domain $\lambda$ belongs
+to $P$ by Lemma~\ref{lem:pre-sets}(1), and $\pi(x)=a$.
+
+We show by induction on $x$ that, for every $y\in P$, $x\equiv y$ if and only if
+$\pi(x)=\pi(y)$. By the induction hypothesis, $x(\xi)\equiv y(\eta)$ means
+$\pi(x(\xi))=\pi(y(\eta))$. So the two conditions in the definition of $x\equiv y$ say
+that $\pi(x)\subseteq\pi(y)$ and $\pi(y)\subseteq\pi(x)$. Finally, $x\mathrel{E}y$ if and
+only if $\pi(x)=\pi(y(\eta))$ for some $\eta\in\operatorname{dom}(y)$, that is,
+$\pi(x)\in\pi(y)$.
+\end{proof}
+
+\begin{proposition}\label{prop:pre-set-equivalence}
+\uses{def:extensional-equivalence, def:well-founded-relation}
+Let $P$ be the set of the pre-sets over an inaccessible cardinal.
+\begin{enumerate}
+\item The relation $\equiv$ is an equivalence relation on $P$.
+\item For $x,y\in P$, $x\equiv y$ if and only if $x$ and $y$ have the same members.
+\item If $x\equiv x'$ and $y\equiv y'$, then $x\mathrel{E}y$ if and only if $x'\mathrel{E}y'$.
+\item The relation $E$ on $P$ is well-founded.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{thm:pre-set-collapse, lem:least-transitive-set, thm:von-neumann-hierarchy}
+Let $\kappa$ be the inaccessible cardinal and $\pi\colon P\to V_\kappa$ the function of
+Theorem~\ref{thm:pre-set-collapse}. (1) and (3) are immediate from that theorem. For (2),
+the sets $\pi(x)$ and $\pi(y)$ are subsets of $V_\kappa$, because $V_\kappa$ is
+transitive, and every element of $V_\kappa$ is of the form $\pi(z)$. So $\pi(x)=\pi(y)$
+if and only if, for every $z\in P$, $\pi(z)\in\pi(x)$ is equivalent to $\pi(z)\in\pi(y)$.
+For (4), let $S$ be a nonempty subset of $P$. By Lemma~\ref{lem:least-transitive-set}(1)
+there is $x\in S$ for which $\pi(x)$ is an $\in$-minimal element of $\pi(S)$, and there
+is no $y\in S$ with $y\mathrel{E}x$.
+\end{proof}
+
+\begin{definition}[The model $M_\kappa$]\label{def:zfc-set-model}
+\uses{def:extensional-equivalence, prop:pre-set-equivalence}
+Let $\kappa$ be an inaccessible cardinal and $P$ the set of the pre-sets over $\kappa$.
+The elements of $M_\kappa$ are the equivalence classes $[x]$ of the pre-sets $x\in P$
+under $\equiv$. For $x,y\in P$ let $[x]\in[y]$ if $x\mathrel{E}y$; this is well defined by
+Proposition~\ref{prop:pre-set-equivalence}(1) and~(3). When $M_\kappa$ is considered, the symbol
+$\in$ denotes this relation, and an \emph{element} of $a\in M_\kappa$ is a $b\in M_\kappa$ with
+$b\in a$ in this sense.
+\end{definition}
+
+\begin{corollary}\label{cor:model-collapse}
+\uses{def:zfc-set-model, def:von-neumann-hierarchy}
+Let $\kappa$ be an inaccessible cardinal. There is exactly one isomorphism from
+$(M_\kappa,\in)$ to $(V_\kappa,\in)$, that is, one bijection
+$\varphi\colon M_\kappa\to V_\kappa$ such that $b\in a$ if and only if
+$\varphi(b)\in\varphi(a)$, for $a,b\in M_\kappa$. The uniqueness is a case of Mostowski's
+collapsing theorem \cite[Theorem~6.15]{Jech2003}.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:pre-set-collapse, prop:pre-set-equivalence, thm:well-founded-induction,
+  thm:von-neumann-hierarchy}
+By Theorem~\ref{thm:pre-set-collapse}, $\varphi([x])=\pi(x)$ defines an isomorphism. Let
+$\psi$ be another one. For $a\in M_\kappa$ the elements of the set $\varphi(a)$ belong to
+$V_\kappa$, as $V_\kappa$ is transitive, so they are the sets $\varphi(b)$ with $b\in a$;
+and the same holds for $\psi$. If $\varphi(b)=\psi(b)$ for every $b\in a$, it follows
+that $\varphi(a)=\psi(a)$. The relation $\in$ on $M_\kappa$ is well-founded by
+Proposition~\ref{prop:pre-set-equivalence}(4), so $\varphi=\psi$ by induction
+(Theorem~\ref{thm:well-founded-induction}(1)).
+\end{proof}
+
+\begin{theorem}[The axioms in $M_\kappa$]\label{thm:zfc-axioms-model}
+\uses{def:zfc-set-model, def:regular-cardinal, def:kuratowski-pair,
+  def:von-neumann-hierarchy}
+Let $\kappa$ be an inaccessible cardinal and let $a,b\in M_\kappa$.
+\begin{enumerate}
+\item (Extensionality) If $a$ and $b$ have the same elements, then $a=b$.
+\item (Small collections) For a subset $A$ of $M_\kappa$ there is an element of $M_\kappa$ whose
+  elements are precisely the elements of $A$ if and only if $|A|<\kappa$.
+\item (Separation) For every subset $A$ of $M_\kappa$ there is an element of $M_\kappa$
+whose elements are those elements of $a$ that belong to $A$.
+\item (Replacement) For every function $F\colon M_\kappa\to M_\kappa$ there is an element of
+  $M_\kappa$ whose elements are the $F(c)$ with $c\in a$.
+\item (Empty set, pairing, union, power set) There are elements of $M_\kappa$ whose
+elements are, respectively: none; $a$ and $b$; the elements of the elements of $a$; the
+$c\in M_\kappa$ all of whose elements are elements of $a$. They are denoted by
+$\emptyset$, $\{a,b\}$, $\bigcup a$ and $\mathcal{P}(a)$.
+\item (Infinity) There is $w\in M_\kappa$ such that $\emptyset\in w$, and $c\in w$ implies
+  $c\cup\{c\}\in w$, where $c\cup\{c\}=\bigcup\{c,\{c,c\}\}$.
+\item (Regularity) If $a\neq\emptyset$, then $a$ has an element that has no element in
+common with $a$.
+\item (Choice) If $\emptyset\notin a$, there is $f\in M_\kappa$ whose elements are the
+ordered pairs $(c,F(c))=\{\{c\},\{c,F(c)\}\}$ with $c\in a$, for a function $F$ with
+$F(c)\in c$ for every $c\in a$.
+\end{enumerate}
+For $(V_\kappa,\in)$ in place of $(M_\kappa,\in)$, (1) and (5) to (8) are contained in
+\cite[Lemma~12.13]{Jech2003}, and (4) is shown in its proof.
+\end{theorem}
+
+\begin{proof}
+\uses{cor:model-collapse, prop:inaccessible-hierarchy, prop:rank-rules,
+  thm:von-neumann-hierarchy, prop:ordinals-hierarchy, prop:cardinality-basic,
+  lem:least-transitive-set}
+All statements are preserved by isomorphisms, so by
+Corollary~\ref{cor:model-collapse} we may replace $M_\kappa$ by $V_\kappa$ with the
+membership relation of sets. Since $V_\kappa$ is transitive, the elements of a set
+$a\in V_\kappa$ in the sense of this structure are the elements of $a$. So (1) holds, and
+(2) is Proposition~\ref{prop:inaccessible-hierarchy}(2). The sets $\{c\in a:c\in A\}$ in
+(3) and $\{F(c):c\in a\}$ in (4) are subsets of $V_\kappa$ of cardinality at most
+$|a|<\kappa$, so they belong to $V_\kappa$ by (2).
+
+(5) The sets $\emptyset$ and $\{a,b\}$ are subsets of $V_\kappa$ with fewer than $\kappa$
+elements. By Proposition~\ref{prop:rank-rules}(5) the ranks of $\bigcup a$ and
+$\mathcal{P}(a)$ are at most $\operatorname{rank}(a)+1$, which is smaller than $\kappa$,
+so these sets belong to $V_\kappa$. The subsets of $a$ are subsets of $V_\kappa$ of
+cardinality less than $\kappa$ and belong to $V_\kappa$ as well, so $\mathcal{P}(a)$ is
+the set of the $c\in V_\kappa$ with $c\subseteq a$.
+
+(6) The ordinal $\omega$ has rank $\omega<\kappa$, so it belongs to $V_\kappa$, and it
+has the required properties.
+
+(7) This is Lemma~\ref{lem:least-transitive-set}(1).
+
+(8) By the axiom of choice there is a function $F$ on $a$ with $F(c)\in c$ for every
+$c\in a$. Then $F(c)\in V_\kappa$, as $V_\kappa$ is transitive, and
+$(c,F(c))\in V_\kappa$ by (5). The set $f=\{(c,F(c)):c\in a\}$ is a subset of $V_\kappa$
+with $|f|\leq|a|<\kappa$. So $f\in V_\kappa$ by (2).
+\end{proof}
+
+\begin{corollary}\label{cor:inaccessible-zfc}
+\uses{def:zfc-set-model, def:von-neumann-hierarchy, def:regular-cardinal, def:satisfaction,
+  def:first-order-theory}
+Let $\kappa$ be an inaccessible cardinal. The structures $(M_\kappa,\in)$ and
+$(V_\kappa,\in)$, for the first-order language with one binary relation symbol, are
+models of ZFC \cite[Lemma~12.13]{Jech2003}.
+\end{corollary}
+
+\begin{proof}
+\uses{cor:model-collapse, thm:zfc-axioms-model, prop:cardinality-basic}
+By Corollary~\ref{cor:model-collapse} it suffices to consider $M=M_\kappa$. The axioms of
+extensionality, pairing, union, power set, infinity, regularity and choice express the
+parts (1), (5), (6), (7) and (8) of Theorem~\ref{thm:zfc-axioms-model}. For the axiom of
+separation that belongs to a formula $\varphi(u,p)$ and for $p\in M$, apply (3) to the
+set $A$ of the $u\in M$ with $M\models\varphi(u,p)$. For the axiom of replacement, let
+$\varphi(u,v,p)$ be a formula and $p\in M$, such that for every $u\in M$ there is at most
+one $v\in M$ with $M\models\varphi(u,v,p)$. If $a\in M$, the set $A$ of the $v\in M$ with
+$M\models\varphi(u,v,p)$ for some $u\in a$ has at most as many elements as $a$, which are
+fewer than $\kappa$ by (2). So, again by (2), there is an element of $M$ whose elements
+are those of $A$.
+\end{proof}
+
+\begin{remark}[Mathlib's model of set theory]\label{rem:zfset-mathlib}
+\uses{def:zfc-set-model, thm:zfc-axioms-model, cor:inaccessible-zfc}
+In Mathlib a pre-set consists of a type of a fixed universe and a family of pre-sets
+indexed by this type. The type of pre-sets is an inductive type; this corresponds to
+Lemma~\ref{lem:pre-sets}. The quotient by extensional equivalence is called
+\texttt{ZFSet}, and there is one such type for every universe. In set-theoretic terms the
+types of the universe play the role of the sets of cardinality less than $\kappa$, and
+\texttt{ZFSet} that of $M_\kappa$. A type is called small if it is equivalent to a type
+of the universe, and (2) of Theorem~\ref{thm:zfc-axioms-model} says in Mathlib that the
+subsets of \texttt{ZFSet} that are the extension of an element are precisely the small
+ones. Inaccessible cardinals do not occur in the construction. They are implicit in the
+universes of the type theory, since the cardinality of the type of all ordinals of a
+universe, as a cardinal of the next universe, is inaccessible.
+
+The subset $A$ in (3) and the function $F$ in (4) are arbitrary, whereas the axioms of
+separation and replacement of ZFC concern only subsets and functions that are defined by
+a formula with parameters. So the structure $M_\kappa$ satisfies second-order versions of
+these axioms, and this is also the form in which they are proved in Mathlib.
+
+If ZFC is consistent, the existence of an inaccessible cardinal cannot be proved in ZFC
+\cite[Theorem~12.12]{Jech2003}. So the existence of $\kappa$ is an additional
+assumption in this part of the entry. If $\kappa$ is the least inaccessible cardinal, then
+$V_\kappa$ is a model of ZFC in which there is no inaccessible cardinal
+\cite[p.~167]{Jech2003}.
+\end{remark}
+
+\begin{definition}[Class over $V_\kappa$]\label{def:class-of-sets}
+\uses{def:von-neumann-hierarchy, def:regular-cardinal}
+Let $\kappa$ be an inaccessible cardinal. A \emph{class} over $V_\kappa$ is a subset $A$
+of $V_\kappa$. It \emph{is a set} over $V_\kappa$ if $A\in V_\kappa$, and it is a
+\emph{proper class} otherwise. For a class $A$ let
+\[
+\bigcup A=\{x:x\in y\text{ for some }y\in A\},\quad
+\bigcap A=\{x\in V_\kappa:x\in y\text{ for every }y\in A\},\quad
+P(A)=\{x\in V_\kappa:x\subseteq A\}.
+\]
+These are again classes over $V_\kappa$.
+\end{definition}
+
+So the classes over $V_\kappa$ are the elements of $V_{\kappa+1}$, and they need not be
+definable by a formula.
+
+\begin{theorem}[Sets and proper classes]\label{thm:classes-over-v-kappa}
+\uses{def:class-of-sets}
+Let $\kappa$ be an inaccessible cardinal and $A$ a class over $V_\kappa$.
+\begin{enumerate}
+\item $A$ is a set if and only if $|A|<\kappa$, and if and only if $A$ is an element of
+some class.
+\item The class $V_\kappa$ of all sets is proper. It is equal to
+$\{x\in V_\kappa:x\notin x\}$. The class of all ordinals in $V_\kappa$ is equal to
+$\kappa$, and it is proper.
+\item If $A$ is a set, then $\bigcup A$ and $P(A)$ are sets, $P(A)=\mathcal{P}(A)$, and
+$\bigcap A$ is a set if $A\neq\emptyset$. For the empty class, $\bigcap\emptyset=V_\kappa$.
+\item If $P(A)\subseteq A$, then $A=V_\kappa$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{prop:inaccessible-hierarchy, thm:membership-induction, prop:ordinals-hierarchy,
+  prop:rank-rules, thm:von-neumann-hierarchy, prop:cardinality-basic}
+(1) The first equivalence is Proposition~\ref{prop:inaccessible-hierarchy}(2). If
+$A\in B$ for a class $B$, then $A\in V_\kappa$; and if $A\in V_\kappa$, then $A$ is an
+element of the class $V_\kappa$.
+
+(2) By Theorem~\ref{thm:membership-induction}(2), $V_\kappa\notin V_\kappa$ and
+$x\notin x$ for every $x$. The ordinals in $V_\kappa$ form the set $\kappa$ by
+Proposition~\ref{prop:ordinals-hierarchy}(2), and $|\kappa|=\kappa$, so this class is
+proper by (1).
+
+(3) Let $A\in V_\kappa$. All subsets of $A$ are subsets of $V_\kappa$ of cardinality less
+than $\kappa$, so they belong to $V_\kappa$ by (1), and $P(A)=\mathcal{P}(A)$. By
+Proposition~\ref{prop:rank-rules}(5), the ranks of $\bigcup A$ and $\mathcal{P}(A)$ are at most
+$\operatorname{rank}(A)+1<\kappa$, so these sets belong to $V_\kappa$ by
+Theorem~\ref{thm:von-neumann-hierarchy}(1). If $A$ has an element $y$, then
+$\bigcap A\subseteq y$, and $\bigcap A$ is a set by (1). The last claim holds since the
+condition on $x$ in the definition of $\bigcap\emptyset$ is void.
+
+(4) We show by induction on sets (Theorem~\ref{thm:membership-induction}(1)) that every
+$x\in V_\kappa$ belongs to $A$. The elements of $x$ belong to $V_\kappa$, so they belong
+to $A$ by the induction hypothesis. Hence $x\subseteq A$ and $x\in P(A)\subseteq A$.
+\end{proof}
+
+By Theorem~\ref{thm:classes-over-v-kappa}(1) and
+Proposition~\ref{prop:inaccessible-hierarchy}(1), all proper classes over $V_\kappa$ have the
+same cardinality $\kappa$: a class over $V_\kappa$ is proper if and
+only if there is a bijection between it and the class $V_\kappa$ of all sets.
+
+\begin{definition}[Hereditarily finite list]\label{def:hereditarily-finite-list}
+\uses{def:well-founded-relation, thm:well-founded-induction}
+Let $A$ be a set, whose elements are called \emph{atoms}, and let
+$L(A)=\bigcup_{n\in\mathbb{N}}L_n$, where $L_0=\emptyset$ and $L_{n+1}$ consists of the
+pairs $(0,a)$ with $a\in A$ and the pairs $(1,s)$ where $s$ is a finite sequence,
+possibly empty, of elements of $L_n$. By induction, $L_n\subseteq L_{n+1}$ for every $n$.
+The elements of $L(A)$ are the \emph{hereditarily finite lists} with atoms in $A$. One
+writes $a$ for $(0,a)$, and $[l_1,\dots,l_k]$ for $(1,(l_1,\dots,l_k))$. Elements of the
+second kind are called \emph{proper lists}, and $l_1,\dots,l_k$ are the \emph{components}
+of $[l_1,\dots,l_k]$. The relation between components and lists is well-founded, since
+the least $n$ with $l\in L_n$ is larger than the corresponding number for every component
+of $l$.
+
+The \emph{equivalence} $l\sim m$ of $l,m\in L(A)$ is defined by recursion on $l$
+(Theorem~\ref{thm:well-founded-induction}(2)): an atom is equivalent only to itself, a
+proper list is not equivalent to an atom, and for two proper lists
+$l=[l_1,\dots,l_k]$ and $m=[m_1,\dots,m_r]$,
+$l\sim m$ if for every $i$ there is $j$ with $l_i\sim m_j$, and for every $j$ there is $i$
+with $l_i\sim m_j$. An element $l$ of $L(A)$ is a \emph{member} of $m$ if $m$ is a proper list
+and $l$ is equivalent to a component of $m$.
+\end{definition}
+
+\begin{proposition}[Lists up to equivalence]\label{prop:hereditarily-finite-lists}
+\uses{def:hereditarily-finite-list}
+Let $A$ be a set and $l,l',m,m'\in L(A)$.
+\begin{enumerate}
+\item The relation $\sim$ is an equivalence relation on $L(A)$.
+\item If $l$ and $m$ are proper lists, then $l\sim m$ if and only if $l$ and $m$ have the
+same members.
+\item If $l\sim l'$ and $m\sim m'$, then $l$ is a member of $m$ if and only if $l'$ is a
+member of $m'$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{thm:well-founded-induction}
+(1) We use induction on $l$ (Theorem~\ref{thm:well-founded-induction}(1)) and suppose
+that the following claims hold for the components of $l$ in the place of $l$, and all
+$m,p\in L(A)$: $l\sim l$; $l\sim m$ if and only if $m\sim l$; and if $l\sim m$ and
+$m\sim p$, then $l\sim p$. If $l$ is an atom, then $l\sim m$ and $m\sim l$ both mean
+$l=m$, and the three claims hold. Let $l=[l_1,\dots,l_k]$. The first claim is immediate.
+If $l\sim m$ or $m\sim l$, then $m$ is a proper list $[m_1,\dots,m_r]$. By the induction
+hypothesis $l_i\sim m_j$ is equivalent to $m_j\sim l_i$, and the second claim follows.
+Let $l\sim m$ and $m\sim p$, so that $p=[p_1,\dots,p_s]$ is a proper list. For every $i$
+there are $j$ and $h$ with $l_i\sim m_j$ and $m_j\sim p_h$, and $l_i\sim p_h$ by the
+induction hypothesis. For every $h$ there is $j$ with $m_j\sim p_h$, and there is $i$ with
+$l_i\sim m_j$; so $l_i\sim p_h$ again. Hence $l\sim p$.
+
+(2) Let $l=[l_1,\dots,l_k]$ and $m=[m_1,\dots,m_r]$. If $l\sim m$ and $p$ is a member of
+$l$, then $p\sim l_i$ for some $i$ and $l_i\sim m_j$ for some $j$, so $p\sim m_j$ by (1),
+and $p$ is a member of $m$. The other inclusion follows by symmetry. Conversely, suppose
+that $l$ and $m$ have the same members. Every $l_i$ is a member of $l$, as $l_i\sim l_i$,
+so it is a member of $m$ and equivalent to some $m_j$. In the same way every $m_j$ is
+equivalent to some $l_i$, and $l_i\sim m_j$ by (1). So $l\sim m$.
+
+(3) By symmetry it suffices to show one implication. Let $l$ be a member of $m$. Then $m$
+is a proper list, and so is $m'$. By (2), $l$ is a member of $m'$, so $l'\sim l\sim m'_j$
+for a component $m'_j$ of $m'$, and $l'$ is a member of $m'$ by (1).
+\end{proof}
+
+If it can be decided whether two atoms are equal, then the recursion that defines $\sim$
+is an algorithm that decides, after finitely many steps, whether two lists are equivalent
+and whether one list is a member of another one. This is the purpose of the hereditarily
+finite lists in Mathlib. Without atoms they represent the hereditarily finite sets.
+
+\begin{proposition}\label{prop:lists-v-omega}
+\uses{def:hereditarily-finite-list, def:von-neumann-hierarchy}
+There is exactly one function $\pi$ on $L(\emptyset)$ with
+$\pi([l_1,\dots,l_k])=\{\pi(l_1),\dots,\pi(l_k)\}$ for all
+$l_1,\dots,l_k\in L(\emptyset)$. Its image is $V_\omega$. For $l,m\in L(\emptyset)$,
+$l\sim m$ if and only if $\pi(l)=\pi(m)$, and $l$ is a member of $m$ if and only if
+$\pi(l)\in\pi(m)$.
+\end{proposition}
+
+\begin{proof}
+\uses{ex:hereditarily-finite-sets, thm:well-founded-induction, thm:membership-induction}
+All elements of $L(\emptyset)$ are proper lists, so $\pi$ exists and is unique by recursion
+(Theorem~\ref{thm:well-founded-induction}(2)). By
+Example~\ref{ex:hereditarily-finite-sets}, a set belongs to $V_\omega$ if and only if it
+is a finite subset of $V_\omega$. So $\pi(l)\in V_\omega$ by induction on $l$, and by
+induction on sets (Theorem~\ref{thm:membership-induction}(1)) every $x\in V_\omega$ is in
+the image: if $x=\{x_1,\dots,x_k\}$ and $x_i=\pi(l_i)$, then $x=\pi([l_1,\dots,l_k])$.
+Let $l=[l_1,\dots,l_k]$ and $m=[m_1,\dots,m_r]$. By induction on $l$ we may assume that
+$l_i\sim m_j$ if and only if $\pi(l_i)=\pi(m_j)$. So $l\sim m$ says that every $\pi(l_i)$
+is an element of $\pi(m)$ and every $\pi(m_j)$ is an element of $\pi(l)$, that is,
+$\pi(l)=\pi(m)$. Finally $l$ is a member of $m$ if and only if $\pi(l)=\pi(m_j)$ for some $j$,
+that is, $\pi(l)\in\pi(m)$.
+\end{proof}
+
+\begin{remark}[History]\label{rem:zfc-sets-history}
+\uses{def:von-neumann-hierarchy, thm:membership-induction, thm:pre-set-collapse}
+According to the historical notes in \cite[p.~71]{Jech2003}, the rank of a set appears
+first in a paper by Mirimanov of 1917, the axiom of regularity was introduced by von
+Neumann in 1925, and the collapse by the recursion $\pi(x)=\{\pi(z):z\mathrel{E}x\}$,
+which is used in Theorem~\ref{thm:pre-set-collapse}, was defined by Mostowski in 1949.
+\end{remark}
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib, in the files
+\texttt{Mathlib/SetTheory/ZFC/PSet.lean}, \texttt{Basic.lean} and \texttt{Class.lean} and
+\texttt{Mathlib/SetTheory/Lists.lean} (by Mario Carneiro), \texttt{Rank.lean} and
+\texttt{Cardinal.lean} (by Dexin Zhang), \texttt{Ordinal.lean} and \texttt{VonNeumann.lean} (by
+Violeta Hernández Palacios). Proposition~\ref{prop:pre-set-equivalence},
+Theorem~\ref{thm:zfc-axioms-model} and Theorem~\ref{thm:classes-over-v-kappa} are proved there
+for a universe of types in the place of an inaccessible cardinal
+(Remark~\ref{rem:zfset-mathlib}). Not in Mathlib are the least transitive set in
+Lemma~\ref{lem:least-transitive-set}, the uniqueness in
+Proposition~\ref{prop:ordinals-order-types}(1), part (2) of
+Proposition~\ref{prop:inaccessible-hierarchy}, the isomorphisms with $V_\kappa$ and with
+$V_\omega$, and the satisfaction of the axioms as first-order sentences.

@@ -429,3 +429,10 @@ def map_data(src, version):
                 nodes=nodes, edges=induced(results, pred), edgesWithDefs=induced(with_defs, pred),
                 proofTree="proof-tree/" if version == "myst" else "../proof-tree/",
                 version=version)
+
+
+def links_summary(lean):
+    """The title of the folded box after each statement, on both sites
+    (myst/tools/site_map.py and postprocess.py): what the statement and its proof use,
+    what uses it, its formalisations (lean) and the links to its other views."""
+    return "Dependencies, links and Lean" if lean else "Dependencies and links"

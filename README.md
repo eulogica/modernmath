@@ -42,7 +42,7 @@ can be compared before one is chosen:
 Every result is flagged as certified by a proof assistant, published in the
 literature or only in preprints (<https://modernmath.com/latex/status.html>).
 Statements that have been formalised are linked to the declarations of Mathlib
-(the Lean library) that formalise them, which the site reproduces with credit and
+(the Lean library) that formalise them, which the site links to, at a pinned commit, and
 marks in the proof trees; see [formal/README.md](formal/README.md) and
 <https://modernmath.com/latex/formalisation.html>.
 
@@ -95,6 +95,35 @@ The GitHub workflow builds everything on every push to `main` and on every pull
 request (builds of different branches never cancel each other), and publishes the `main`
 branch to <https://modernmath.com> through GitHub Pages: the mystmd
 build at the root and the LaTeX build under `/latex/`.
+
+## Licence
+
+The text, the figures and the data of ModernMath are under the Creative Commons
+Attribution 4.0 International licence, [CC BY 4.0](LICENSE): the entries in `latex/` and
+`myst/`, the figures in `figures/`, the [PDF](https://modernmath.com/latex/modernmath.pdf),
+the Markdown copies and the [data of the statements](https://modernmath.com/data/statements.json).
+Anyone may copy, share and adapt them, for any purpose, with credit: name ModernMath and its
+editor, LogicArtificialis, link to the entry (or to the tag of the statement) and to the
+licence, and say whether you changed anything. For example:
+
+> "Dual spaces and adjoint operators", ModernMath, edited by LogicArtificialis,
+> <https://modernmath.com/functional-analysis/duality/>, CC BY 4.0.
+
+The programs of ModernMath are under the [Apache License 2.0](LICENSE-APACHE): the scripts,
+style sheets, page templates and configuration that build and check the site and draw its
+figures (`latex/build.sh`, `latex/depgraph.sty`, `latex/tools/`, `myst/tools/`,
+`myst/widgets/`, `msc/tools/`, `formal/tools/`, `tools/`, `figures/*.py`, `.github/` and
+the like), and ModernMath's own Lean code (`formal/lean/`, [its copy of the
+licence](formal/lean/LICENSE)). What they write keeps the licence of what it is made from.
+
+Neither licence covers:
+
+* the code, docstrings and lists taken from Mathlib and other libraries, each under its own
+  licence ([formal/README.md](formal/README.md), "Credits and licences");
+* the classes of MSC2020 and the files made from them, under CC BY-NC-SA 4.0
+  ([msc/README.md](msc/README.md), "Licence");
+* passages quoted from other works, which remain their authors';
+* the logos, emblems and artwork in `images/`, for which no licence has been chosen yet.
 
 ## Contributing
 

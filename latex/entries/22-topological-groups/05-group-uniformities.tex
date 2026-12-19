@@ -11,17 +11,7 @@ the entries on topological dynamics (Definition~\ref{def:ruc}). A
 \emph{uniform group} is a group with a uniformity for which the group
 operations are uniformly continuous; a topological group carries such a
 uniformity, compatible with its topology, exactly when its left and right
-uniformities coincide, and the uniformity is then unique. Uniform structures
-and their products are defined in Mathlib, in the files
-\texttt{Mathlib/Topology/UniformSpace/Defs.lean} and
-\texttt{Mathlib/Topology/UniformSpace/Basic.lean} (Johannes Hölzl, Mario
-Carneiro and Patrick Massot); the left and right uniformities and uniform
-groups are defined, and the statements on them that are formalised are
-proved, in the files
-\texttt{Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean} (Patrick Massot,
-Johannes Hölzl and Anatole Dedecker) and
-\texttt{Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean} (Patrick Massot
-and Johannes Hölzl).
+uniformities coincide, and the uniformity is then unique.
 
 \begin{definition}[Uniform structures]\label{def:uniform-structure}
 A \emph{uniformity} on a set $X$ is a filter $\mathcal{U}$ on $X\times X$,
@@ -289,3 +279,17 @@ group is topologically simple and \emph{minimal}, that is, it admits no
 strictly coarser Hausdorff group topology
 \cite[Section~1 and Main Theorem~1.1]{Uspenskij2001}.
 \end{example}
+
+% formalisation-note
+
+Uniform structures
+and their products are defined in Mathlib, in the files
+\texttt{Mathlib/Topology/UniformSpace/Defs.lean} and
+\texttt{Mathlib/Topology/UniformSpace/Basic.lean} (Johannes Hölzl, Mario
+Carneiro and Patrick Massot); the left and right uniformities and uniform
+groups are defined, and the statements on them that are formalised are
+proved, in the files
+\texttt{Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean} (Patrick Massot,
+Johannes Hölzl and Anatole Dedecker) and
+\texttt{Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean} (Patrick Massot
+and Johannes Hölzl).

@@ -1,0 +1,713 @@
+(sec-ordinal-notations)=
+# Ordinal notations and fundamental sequences
+
+Every ordinal below $\varepsilon_0$, the least solution of
+$\omega^\varepsilon=\varepsilon$, is a finite sum of powers of $\omega$ whose exponents
+are smaller ordinals. Writing the exponents in the same way, one obtains a finite
+expression for the ordinal, and the comparison and the arithmetic of ordinals become
+computations with expressions. The same expressions supply for every limit ordinal
+$\lambda<\varepsilon_0$ a definite increasing sequence with the supremum $\lambda$, and
+with these sequences functions $\mathbb{N}\to\mathbb{N}$ of faster and faster growth are
+defined by recursion along $\varepsilon_0$. This entry sets out the notations and their
+values ({prf:ref}`def-ordinal-notation` and
+{prf:ref}`thm-ordinal-notation-values`); their comparison
+({prf:ref}`prop-ordinal-notation-comparison`); their arithmetic
+({prf:ref}`prop-cantor-normal-form-arithmetic`,
+{prf:ref}`def-ordinal-notation-arithmetic`,
+{prf:ref}`thm-ordinal-notation-arithmetic` and
+{prf:ref}`ex-ordinal-notation`); fundamental sequences of arbitrary ordinals
+({prf:ref}`def-fundamental-sequence` and {prf:ref}`thm-fundamental-sequences`)
+and the standard ones below $\varepsilon_0$
+({prf:ref}`def-fundamental-sequence-cantor`,
+{prf:ref}`thm-fundamental-sequence-cantor` and
+{prf:ref}`prop-fundamental-sequence-notation`); and the fast-growing hierarchy
+({prf:ref}`def-fast-growing-hierarchy`,
+{prf:ref}`prop-fast-growing-values`,
+{prf:ref}`thm-fast-growing-domination` and
+{prf:ref}`rem-fast-growing-conventions`).
+
+Greek letters denote ordinals, and their sums, products and powers are those of ordinal
+arithmetic ({prf:ref}`def-ordinal-arithmetic`). Every ordinal $\alpha\geq1$ has
+exactly one representation $\alpha=\omega^\gamma n+\rho$ with $1\leq n<\omega$ and
+$\rho<\omega^\gamma$, where $\gamma=\log_\omega\alpha$
+({prf:ref}`thm-ordinal-division`(3)); repeated for $\rho$, this gives the Cantor normal
+form of $\alpha$ to the base $\omega$ ({prf:ref}`thm-cantor-normal-form`), which is
+meant when no base is mentioned. For a function $f\colon\mathbb{N}\to\mathbb{N}$ the
+$n$-th iterate is $f^n$, so that $f^0(x)=x$ and $f^{n+1}(x)=f(f^n(x))$.
+
+:::{prf:definition} Ordinal notation, value, normal form
+:label: def-ordinal-notation
+
+The *ordinal notations* are the finite expressions that are built by the following
+rules: the symbol $0$ is a notation, and if $e$ and $a$ are notations and $n\geq1$ is a
+natural number, then the triple $\langle e,n,a\rangle$ is a notation. Every notation
+different from $0$ is $\langle e,n,a\rangle$ for exactly one triple, so functions of
+notations are defined by recursion on the construction of the notation. The *value*
+$\operatorname{val}(a)$ of a notation $a$ is the ordinal defined by
+$$
+\operatorname{val}(0)=0,\qquad
+\operatorname{val}(\langle e,n,a\rangle)=
+\omega^{\operatorname{val}(e)}n+\operatorname{val}(a).
+$$
+The notation $0$ is in *normal form*, and $\langle e,n,a\rangle$ is in normal form if
+$e$ and $a$ are in normal form and
+$\operatorname{val}(a)<\omega^{\operatorname{val}(e)}$.
+
+For $n\geq1$ let $\underline{n}=\langle0,n,0\rangle$, and let $\underline{0}=0$ and
+$\underline{\omega}=\langle\underline{1},1,0\rangle$. These notations are in normal form,
+with the values $n$ and $\omega$.
+:::
+
+:::{prf:theorem} Notations for the ordinals below $\varepsilon_0$
+:label: thm-ordinal-notation-values
+
+1. Let $a=\langle e_1,n_1,\langle e_2,n_2,\dots\langle e_k,n_k,0\rangle\dots\rangle
+  \rangle$ with $k\geq1$. The notation $a$ is in normal form if and only if
+   $e_1,\dots,e_k$ are in normal form and
+   $\operatorname{val}(e_1)>\dots>\operatorname{val}(e_k)$, and in this case
+   $$
+   \operatorname{val}(a)=\omega^{\operatorname{val}(e_1)}n_1+\dots+
+   \omega^{\operatorname{val}(e_k)}n_k
+   $$
+   is the Cantor normal form of $\operatorname{val}(a)$.
+1. The value of every notation is smaller than $\varepsilon_0$, and for every ordinal
+   $\alpha<\varepsilon_0$ there is exactly one notation in normal form with the value
+   $\alpha$.
+1. The notations in normal form, ordered by
+   $\operatorname{val}(a)<\operatorname{val}(b)$, are a well-ordered set of order type
+   $\varepsilon_0$.
+
+For slightly different notations, (2) and (3) are
+(Theorem 3.3.17 and Lemma 3.3.18 of {cite}`Pohlers2009`).
+:::
+
+:::{prf:proof}
+(1) This is shown by induction on $k$. For $k=1$ the condition
+$\operatorname{val}(0)<\omega^{\operatorname{val}(e_1)}$ is satisfied. Let $k\geq2$ and
+$a=\langle e_1,n_1,a'\rangle$. If $a'$ is in normal form, then its value has the Cantor
+normal form with the first exponent $\operatorname{val}(e_2)$, so
+$\operatorname{val}(a')<\omega^{\operatorname{val}(e_1)}$ if and only if
+$\operatorname{val}(e_2)<\operatorname{val}(e_1)$ by
+{prf:ref}`thm-cantor-normal-form`(2).
+
+(2) The ordinal $\varepsilon_0=\omega^{\varepsilon_0}$ is additively principal by
+{prf:ref}`thm-additively-principal`. If $\operatorname{val}(e)$ and
+$\operatorname{val}(a)$ are smaller than $\varepsilon_0$, then so are
+$\omega^{\operatorname{val}(e)}<\omega^{\varepsilon_0}=\varepsilon_0$, its multiple
+$\omega^{\operatorname{val}(e)}n$ by {prf:ref}`prop-additively-principal-rules`(2)
+and the value of $\langle e,n,a\rangle$. By induction on the construction every value is
+smaller than $\varepsilon_0$.
+
+Existence is shown by induction on $\alpha$. The ordinal $0$ is the value of $0$. Let
+$1\leq\alpha<\varepsilon_0$ and write $\alpha=\omega^\gamma n+\rho$ with $1\leq n<\omega$
+and $\rho<\omega^\gamma\leq\alpha$. Then $\gamma\leq\omega^\gamma\leq\alpha$. If $\gamma$
+were equal to $\alpha$, then $\omega^\alpha\leq\alpha$, and $\varepsilon_0\leq\alpha$ by
+{prf:ref}`prop-epsilon-numbers`(3). So $\gamma,\rho<\alpha$, and by the induction
+hypothesis there are notations $e$ and $a$ in normal form with the values $\gamma$ and
+$\rho$. The notation $\langle e,n,a\rangle$ is in normal form and has the value $\alpha$.
+
+Uniqueness is shown by induction on the construction of one of the two notations. A
+notation $\langle e,n,a\rangle$ has a value $\geq\omega^{\operatorname{val}(e)}\geq1$, so
+$0$ is the only notation with the value $0$. Let $\langle e,n,a\rangle$ and
+$\langle f,m,b\rangle$ be in normal form with the same value. By the uniqueness in
+{prf:ref}`thm-ordinal-division`(3),
+$\operatorname{val}(e)=\operatorname{val}(f)$, $n=m$ and
+$\operatorname{val}(a)=\operatorname{val}(b)$. By the induction hypothesis $e=f$ and
+$a=b$.
+
+(3) By (2) the function $\operatorname{val}$ is an isomorphism from this ordered set onto
+the ordinal $\varepsilon_0$.
+:::
+
+:::{prf:proposition} Comparison of notations
+:label: prop-ordinal-notation-comparison
+
+Let $a$ and $b$ be notations in normal form.
+
+1. If $a=0$, then $\operatorname{val}(a)<\operatorname{val}(b)$ if and only if
+   $b\neq0$. If $a=\langle e,n,a'\rangle$ and $b=\langle f,m,b'\rangle$, then
+   $\operatorname{val}(a)<\operatorname{val}(b)$ if and only if
+   $\operatorname{val}(e)<\operatorname{val}(f)$, or $e=f$ and $n<m$, or $e=f$, $n=m$ and
+   $\operatorname{val}(a')<\operatorname{val}(b')$.
+1. Exactly one of the three relations
+   $\operatorname{val}(a)<\operatorname{val}(b)$, $a=b$ and
+   $\operatorname{val}(b)<\operatorname{val}(a)$ holds. By (1) it is found by a recursion on
+   the two expressions, without computing ordinals.
+1. Let $c$ and $d$ be notations and $k\geq1$. The notation $\langle c,k,d\rangle$ is in
+   normal form if and only if $c$ and $d$ are in normal form and either $d=0$ or
+   $d=\langle f,m,d'\rangle$ with $\operatorname{val}(f)<\operatorname{val}(c)$. So it can be
+   decided by a recursion on the expression whether a notation is in normal form.
+:::
+
+:::{prf:proof}
+(1) The value of $b$ is $0$ only for $b=0$. Let $a=\langle e,n,a'\rangle$ and
+$b=\langle f,m,b'\rangle$. If $\operatorname{val}(e)<\operatorname{val}(f)$, then
+$\operatorname{val}(a)<\omega^{\operatorname{val}(e)+1}\leq
+\omega^{\operatorname{val}(f)}\leq\operatorname{val}(b)$ by
+{prf:ref}`prop-ordinal-division-rules`(5). If $e=f$ and $n<m$, then
+$\operatorname{val}(a)<\omega^{\operatorname{val}(e)}(n+1)\leq
+\omega^{\operatorname{val}(e)}m\leq\operatorname{val}(b)$. If $e=f$ and $n=m$, then
+$\operatorname{val}(a)<\operatorname{val}(b)$ if and only if
+$\operatorname{val}(a')<\operatorname{val}(b')$. By
+{prf:ref}`thm-ordinal-notation-values`(2),
+$\operatorname{val}(e)=\operatorname{val}(f)$ only for $e=f$. So in the remaining cases
+$\operatorname{val}(f)<\operatorname{val}(e)$, or $e=f$ and $m<n$, and
+$\operatorname{val}(b)<\operatorname{val}(a)$ by what was shown.
+
+(2) If the values of $a$ and $b$ are equal, then $a=b$ by
+{prf:ref}`thm-ordinal-notation-values`(2). In (1) the comparison of $a$ and $b$ is
+reduced to the comparison of the parts $e$, $f$ and $a'$, $b'$ of the expressions and to
+that of $n$ and $m$.
+
+(3) This follows from {prf:ref}`thm-ordinal-notation-values`(1), and the relation
+$\operatorname{val}(f)<\operatorname{val}(c)$ is decided by (2).
+:::
+
+:::{prf:proposition} Arithmetic with Cantor normal forms
+:label: prop-cantor-normal-form-arithmetic
+
+Let $\alpha=\omega^\varepsilon n+\rho$ and $\beta=\omega^\varphi m+\sigma$ with ordinals
+$\varepsilon$ and $\varphi$, natural numbers $n,m\geq1$, $\rho<\omega^\varepsilon$ and
+$\sigma<\omega^\varphi$.
+
+1. If $\varepsilon<\varphi$, then $\alpha+\beta=\beta$. If $\varepsilon=\varphi$, then
+   $\alpha+\beta=\omega^\varepsilon(n+m)+\sigma$.
+1. Let $\beta\leq\alpha$. If $\varphi<\varepsilon$, then $\alpha-\beta=\alpha$. If
+   $\varphi=\varepsilon$ and $m<n$, then $\alpha-\beta=\omega^\varepsilon(n-m)+\rho$. If
+   $\varphi=\varepsilon$ and $m=n$, then $\sigma\leq\rho$ and $\alpha-\beta=\rho-\sigma$.
+1. $\alpha k=\omega^\varepsilon(nk)+\rho$ for every natural number $k\geq1$, and
+   $\alpha\omega^\gamma=\omega^{\varepsilon+\gamma}$ for every ordinal $\gamma\geq1$.
+1. If $\varepsilon\geq1$ and $\lambda$ is a limit ordinal, then
+   $\alpha^\lambda=\omega^{\varepsilon\lambda}$. If $k\geq2$ is a natural number and
+   $\gamma$ is an ordinal, then $k^{\omega\gamma}=\omega^\gamma$.
+1. Let $\gamma$ be an ordinal. The power $\omega^\gamma$ divides $\alpha$ if and only if
+   $\gamma\leq\varepsilon$ and $\omega^\gamma$ divides $\rho$.
+:::
+
+:::{prf:proof}
+By {prf:ref}`prop-additively-principal-rules`(1), $\xi+\eta=\eta$ whenever
+$\xi<\omega^\gamma\leq\eta$. This rule is called absorption here.
+
+(1) If $\varepsilon<\varphi$, then
+$\alpha<\omega^{\varepsilon+1}\leq\omega^\varphi\leq\beta$ by
+{prf:ref}`prop-ordinal-division-rules`(5). If $\varepsilon=\varphi$, then
+$\rho<\omega^\varepsilon\leq\beta$, so
+$\alpha+\beta=\omega^\varepsilon n+\beta=\omega^\varepsilon(n+m)+\sigma$. Both cases use
+absorption.
+
+(2) If $\varphi<\varepsilon$, then $\beta+\alpha=\alpha$ by (1). Let
+$\varphi=\varepsilon$. If $m<n$, then $\sigma<\omega^\varepsilon\leq
+\omega^\varepsilon(n-m)$, so by absorption
+$\beta+\omega^\varepsilon(n-m)+\rho=\omega^\varepsilon m+\omega^\varepsilon(n-m)+\rho=
+\alpha$. If $m=n$, then $\beta\leq\alpha$ gives $\sigma\leq\rho$, and
+$\beta+(\rho-\sigma)=\omega^\varepsilon n+\rho=\alpha$.
+
+(3) By absorption $\rho+\omega^\varepsilon n=\omega^\varepsilon n$, so the first equality
+is {prf:ref}`prop-limit-ordinal-arithmetic`(4) for the ordinals
+$\omega^\varepsilon n$, $\rho$ and $k-1$. For the second let $\gamma=1+\gamma'$. Since
+$(n+1)\omega=\omega$ by {prf:ref}`prop-omega-arithmetic`(2),
+$(n+1)\omega^\gamma=\omega^\gamma$. As
+$\omega^\varepsilon\leq\alpha\leq\omega^\varepsilon(n+1)$,
+$$
+\omega^{\varepsilon+\gamma}=\omega^\varepsilon\omega^\gamma\leq\alpha\omega^\gamma\leq
+\omega^\varepsilon(n+1)\omega^\gamma=\omega^{\varepsilon+\gamma}.
+$$
+
+(4) One has $\omega^\varepsilon\leq\alpha<\omega^{\varepsilon+1}$. As $\varepsilon\geq1$,
+$\varepsilon+1\leq\varepsilon2$, hence
+$\alpha^j\leq\omega^{(\varepsilon+1)j}\leq\omega^{\varepsilon(2j)}\leq
+\omega^{\varepsilon\omega}$ for every natural number $j$. So
+$\alpha^\omega\leq\omega^{\varepsilon\omega}=
+(\omega^\varepsilon)^\omega\leq\alpha^\omega$. By
+{prf:ref}`prop-omega-arithmetic`(4) there is $\gamma$ with $\lambda=\omega\gamma$,
+and $\alpha^\lambda=(\alpha^\omega)^\gamma=(\omega^{\varepsilon\omega})^\gamma=
+\omega^{\varepsilon\lambda}$. If $k\geq2$, then $k^\omega=\omega$ by
+{prf:ref}`prop-omega-arithmetic`(2), so
+$k^{\omega\gamma}=(k^\omega)^\gamma=\omega^\gamma$.
+
+(5) If $\gamma\leq\varepsilon$, then $\omega^\gamma$ divides
+$\omega^\varepsilon=\omega^\gamma\omega^{\varepsilon-\gamma}$ and its multiple
+$\omega^\varepsilon n$, and it divides $\alpha$ if and only if it divides $\rho$, by
+{prf:ref}`prop-ordinal-division-rules`(3). If $\omega^\gamma$ divides $\alpha$,
+then $\omega^\gamma\leq\alpha$, hence $\gamma\leq\log_\omega\alpha=\varepsilon$ by
+{prf:ref}`prop-ordinal-division-rules`(3) and (4).
+:::
+
+:::{prf:definition} Arithmetic of notations
+:label: def-ordinal-notation-arithmetic
+
+For notations $a$ and $b$ the notations $a+b$, $a-b$ and $a\cdot b$ are defined by recursion
+on the construction, and so is $a^b$ if $a$ and $b$ are in normal form. If $a$ and $b$ are
+in normal form, then so are all notations that occur, see also
+{prf:ref}`thm-ordinal-notation-arithmetic`, and their values are compared by means of
+{prf:ref}`prop-ordinal-notation-comparison`, without computing ordinals.
+
+*Sum.* $0+b=b$. If $a=\langle e,n,a'\rangle$, let $c=a'+b$. If $c=0$, then
+$a+b=\langle e,n,0\rangle$. If $c=\langle f,m,d\rangle$, then
+$$
+a+b=
+\begin{cases}
+c & \text{if }\operatorname{val}(e)<\operatorname{val}(f),\\
+\langle e,n+m,d\rangle & \text{if }\operatorname{val}(e)=\operatorname{val}(f),\\
+\langle e,n,c\rangle & \text{if }\operatorname{val}(f)<\operatorname{val}(e).
+\end{cases}
+$$
+
+*Difference.* $0-b=0$ and $a-0=a$. If $a=\langle e,n,a'\rangle$ and
+$b=\langle f,m,b'\rangle$, then
+$$
+a-b=
+\begin{cases}
+0 & \text{if }\operatorname{val}(e)<\operatorname{val}(f),\\
+0 & \text{if }\operatorname{val}(e)=\operatorname{val}(f)\text{ and }n<m,\\
+a'-b' & \text{if }\operatorname{val}(e)=\operatorname{val}(f)\text{ and }n=m,\\
+\langle e,n-m,a'\rangle &
+\text{if }\operatorname{val}(e)=\operatorname{val}(f)\text{ and }m<n,\\
+a & \text{if }\operatorname{val}(f)<\operatorname{val}(e).
+\end{cases}
+$$
+
+*Product.* $0\cdot b=0$ and $a\cdot0=0$. If $a=\langle e,n,a'\rangle$ and
+$b=\langle f,m,b'\rangle$, then
+$$
+a\cdot b=
+\begin{cases}
+\langle e,nm,a'\rangle & \text{if }f=0,\\
+\langle e+f,m,a\cdot b'\rangle & \text{if }f\neq0.
+\end{cases}
+$$
+
+*Power.* Let $a$ and $b$ be in normal form. By
+{prf:ref}`thm-ordinal-notation-values`(1) the exponents of the terms of $b$ are
+decreasing, so only the last term can have the exponent $0$. Let
+$k\in\mathbb{N}$ be the coefficient of this term, or $0$ if there is none; let $b_0$ be $b$
+without this term, and let $q$ be the notation that is obtained from $b_0$ by replacing
+every exponent $f$ of $b_0$ by $f-\underline{1}$. Then
+$$
+a^b=
+\begin{cases}
+\underline{1} & \text{if }b=0\text{ or }a=\underline{1},\\
+0 & \text{if }a=0\text{ and }b\neq0,\\
+\langle q,n^k,0\rangle & \text{if }a=\underline{n}\text{ with }n\geq2,\\
+\langle e\cdot b_0,1,0\rangle\cdot a\cdots a\ \ (k\text{ factors }a) &
+\text{if }a=\langle e,n,a'\rangle\text{ with }e\neq0.
+\end{cases}
+$$
+The factors in the last line are multiplied one after the other, from the left.
+:::
+
+:::{prf:theorem} Correctness of the arithmetic of notations
+:label: thm-ordinal-notation-arithmetic
+
+Let $a$ and $b$ be notations in normal form. The notations $a+b$, $a-b$, $a\cdot b$ and
+$a^b$ are in normal form. One has
+$$
+\operatorname{val}(a+b)=\operatorname{val}(a)+\operatorname{val}(b),\qquad
+\operatorname{val}(a\cdot b)=\operatorname{val}(a)\operatorname{val}(b),\qquad
+\operatorname{val}(a^b)=\operatorname{val}(a)^{\operatorname{val}(b)}.
+$$
+If $\operatorname{val}(b)\leq\operatorname{val}(a)$, then
+$\operatorname{val}(a-b)=\operatorname{val}(a)-\operatorname{val}(b)$, and if
+$\operatorname{val}(a)\leq\operatorname{val}(b)$, then $a-b=0$.
+:::
+
+:::{prf:proof}
+All inductions are on the construction of the notations. Let
+$a=\langle e,n,a'\rangle$ if $a\neq0$ and $b=\langle f,m,b'\rangle$ if $b\neq0$, and write
+$\alpha=\operatorname{val}(a)$ and $\beta=\operatorname{val}(b)$.
+
+*Sum.* The case $a=0$ holds. For $a\neq0$ the induction hypothesis says that
+$c=a'+b$ is in normal form and has the value $\operatorname{val}(a')+\beta$, so that
+$\alpha+\beta=\omega^{\operatorname{val}(e)}n+\operatorname{val}(c)$. If $c=0$, the
+statement holds. If $c=\langle f,m,d\rangle$, the value of $a+b$ is correct by
+{prf:ref}`prop-cantor-normal-form-arithmetic`(1) in the first two cases and by
+definition in the third. In the first case $a+b=c$ is in normal form. In the second
+$\operatorname{val}(d)<\omega^{\operatorname{val}(f)}=\omega^{\operatorname{val}(e)}$. In
+the third $\operatorname{val}(c)<\omega^{\operatorname{val}(f)+1}\leq
+\omega^{\operatorname{val}(e)}$ by {prf:ref}`prop-ordinal-division-rules`(5).
+
+*Difference.* The cases $a=0$ and $b=0$ hold. Let $a,b\neq0$. If
+$\operatorname{val}(e)<\operatorname{val}(f)$, or $e=f$ and $n<m$, then $\alpha<\beta$ by
+{prf:ref}`prop-ordinal-notation-comparison`(1). In the last two cases of the
+definition $\beta<\alpha$ by the same proposition, the value of $a-b$ is correct by
+{prf:ref}`prop-cantor-normal-form-arithmetic`(2), and $a-b$ is in normal form. Let
+$e=f$ and $n=m$. Then $\beta\leq\alpha$ if and only if
+$\operatorname{val}(b')\leq\operatorname{val}(a')$, and in this case
+$\alpha-\beta=\operatorname{val}(a')-\operatorname{val}(b')$ by
+{prf:ref}`prop-cantor-normal-form-arithmetic`(2). So
+the statement for $a$ and $b$ follows from the statement for $a'$ and $b'$.
+
+*Product.* The cases $a=0$ and $b=0$ hold. Let $a,b\neq0$, and let $a$ be fixed. If
+$f=0$, then $\operatorname{val}(b')<\omega^0=1$, so $b'=0$ and $\beta=m$. The value of
+$\langle e,nm,a'\rangle$ is $\alpha m$ by
+{prf:ref}`prop-cantor-normal-form-arithmetic`(3). Let $f\neq0$ and
+$\varphi=\operatorname{val}(f)$, so that $\varphi\geq1$. By the induction hypothesis
+$a\cdot b'$ is in normal form and has the value $\alpha\operatorname{val}(b')$. By
+{prf:ref}`prop-cantor-normal-form-arithmetic`(3),
+$\alpha\omega^\varphi=\omega^{\operatorname{val}(e)+\varphi}$. Since
+$e+f$ has the value $\operatorname{val}(e)+\varphi$, the value of
+$\langle e+f,m,a\cdot b'\rangle$ is
+$\alpha\omega^\varphi m+\alpha\operatorname{val}(b')=\alpha\beta$. The notation is in normal
+form because
+$\alpha\operatorname{val}(b')<\alpha\omega^\varphi=\omega^{\operatorname{val}(e)+\varphi}$.
+
+*Power.* By {prf:ref}`thm-ordinal-notation-values`(1), $b_0$ is in normal form and
+$\beta=\operatorname{val}(b_0)+k$. Every exponent $f$ of $b_0$ is different from $0$, so
+$\operatorname{val}(f)=1+\operatorname{val}(f-\underline{1})$, and
+$\omega^{\operatorname{val}(f)}=\omega\,\omega^{\operatorname{val}(f-\underline{1})}$. As
+$1+\xi<1+\eta$ implies $\xi<\eta$, the exponents of $q$ are decreasing, so $q$ is in normal
+form by the same theorem, and
+$\operatorname{val}(b_0)=\omega\operatorname{val}(q)$. If $b=0$, then $\alpha^\beta=1$. If
+$\alpha=0$ and $\beta\geq1$, then $\alpha^\beta=0$, and if $\alpha=1$, then
+$\alpha^\beta=1$. If $\alpha=n$ is a natural number $n\geq2$, then
+$\alpha^\beta=n^{\omega\operatorname{val}(q)}n^k=\omega^{\operatorname{val}(q)}n^k$ by
+{prf:ref}`prop-cantor-normal-form-arithmetic`(4), which is the value of
+$\langle q,n^k,0\rangle$. In the last case $\varepsilon=\operatorname{val}(e)\geq1$, and
+$\lambda=\operatorname{val}(b_0)$ is $0$ or a limit ordinal by
+{prf:ref}`prop-omega-arithmetic`(4). So
+$\alpha^\beta=\alpha^\lambda\alpha^k=\omega^{\varepsilon\lambda}\alpha^k$, by
+{prf:ref}`prop-cantor-normal-form-arithmetic`(4) if $\lambda$ is a limit ordinal. By
+the statement for products, $e\cdot b_0$ has the value $\varepsilon\lambda$, and $a^b$ is
+in normal form with the value $\omega^{\varepsilon\lambda}\alpha^k$.
+:::
+
+:::{prf:example}
+:label: ex-ordinal-notation
+
+Let $a=\langle\underline{1},2,\underline{3}\rangle$, with the value $\omega2+3$, and let
+$b=\langle\underline{1},1,\underline{2}\rangle$, with the value $\omega+2$. Then
+$a+b=\langle\underline{1},3,\underline{2}\rangle$ and
+$b+a=\langle\underline{1},3,\underline{3}\rangle$, with the values $\omega3+2$ and
+$\omega3+3$. The product $a\cdot b$ is
+$\langle\underline{2},1,a\cdot\underline{2}\rangle$ with
+$a\cdot\underline{2}=\langle\underline{1},4,\underline{3}\rangle$, so
+$(\omega2+3)(\omega+2)=\omega^2+\omega4+3$. For the power $a^b$ one has
+$b_0=\underline{\omega}$ and $k=2$, so
+$(\omega2+3)^{\omega+2}=\omega^\omega(\omega2+3)(\omega2+3)=
+\omega^\omega(\omega^22+\omega6+3)=\omega^{\omega+2}2+\omega^{\omega+1}6+\omega^\omega3$.
+:::
+
+:::{prf:definition} Fundamental sequence
+:label: def-fundamental-sequence
+
+Let $\delta$ be an ordinal and let $\operatorname{cf}(\delta)$ be its cofinality. A
+*fundamental sequence* for $\delta$ is a strictly increasing function
+$s\colon\operatorname{cf}(\delta)\to\delta$ whose set of values is cofinal in $\delta$,
+that is, for every $\xi<\delta$ there is $\eta<\operatorname{cf}(\delta)$ with
+$\xi\leq s(\eta)$.
+:::
+
+:::{prf:theorem} Fundamental sequences
+:label: thm-fundamental-sequences
+
+Let $\delta$ be an ordinal.
+
+1. There is a fundamental sequence for $\delta$. The empty function is one for $0$,
+   and the function $1\to\delta+1$ with the value $\delta$ is one for $\delta+1$. If
+   $\operatorname{cf}(\delta)=\delta$, for example if $\delta$ is a regular cardinal, then
+   the identity is one for $\delta$.
+1. If $\gamma\leq\operatorname{cf}(\delta)$ is an ordinal and
+   $s\colon\gamma\to\delta$ is strictly increasing with a set of values that is cofinal in
+   $\delta$, then $\gamma=\operatorname{cf}(\delta)$ and
+   $\sup_{\xi<\gamma}(s(\xi)+1)=\delta$. If $\delta$ is a limit ordinal, then also
+   $\sup_{\xi<\gamma}s(\xi)=\delta$.
+1. If $s$ is a fundamental sequence for $\delta$ and $t$ is a fundamental sequence for
+   $\operatorname{cf}(\delta)$, then $s\circ t$ is a fundamental sequence for $\delta$.
+1. If $\delta$ is a limit ordinal, $s$ is a fundamental sequence for $\delta$ and $F$ is
+   a normal function, then $F\circ s$ is a fundamental sequence for $F(\delta)$.
+:::
+
+:::{prf:proof}
+(1) Let $\kappa=\operatorname{cf}(\delta)$, and let $\xi\mapsto\alpha_\xi$ be a bijection
+from $\kappa$ onto a cofinal subset of $\delta$. Let $B$ be the set of the $\alpha_\xi$
+such that $\alpha_\eta<\alpha_\xi$ for every $\eta<\xi$. The
+set $B$ is cofinal in $\delta$: if $\zeta<\delta$, let $\xi$ be the least index with
+$\zeta\leq\alpha_\xi$; then $\alpha_\eta<\zeta\leq\alpha_\xi$ for $\eta<\xi$, so
+$\alpha_\xi\in B$. If $\alpha_\xi,\alpha_\eta\in B$ and $\eta<\xi$, then
+$\alpha_\eta<\alpha_\xi$; so $\alpha_\xi\mapsto\xi$ is a strictly increasing map from $B$
+to $\kappa$, and $\operatorname{otp}(B)\leq\kappa$ by
+{prf:ref}`prop-order-type-comparison`(3). As $B$ is cofinal,
+$\kappa\leq|B|\leq\operatorname{otp}(B)$. Hence $\operatorname{otp}(B)=\kappa$, and the
+isomorphism $\kappa\to B$ is a fundamental sequence for $\delta$. The other statements hold
+because the functions are strictly increasing with cofinal sets of values, with
+$\operatorname{cf}(0)=0$ and $\operatorname{cf}(\delta+1)=1$.
+
+(2) The set of values of $s$ is cofinal in $\delta$ and has the cardinality $|\gamma|$. So
+$\operatorname{cf}(\delta)\leq|\gamma|\leq\gamma\leq\operatorname{cf}(\delta)$. One has
+$s(\xi)+1\leq\delta$ for $\xi<\gamma$, and if $\zeta<\delta$, there is $\xi<\gamma$ with
+$\zeta\leq s(\xi)<s(\xi)+1$; so the supremum of the ordinals $s(\xi)+1$ is $\delta$. If
+$\delta$ is a limit ordinal and $\zeta<\delta$, then $\zeta+1<\delta$, so there is
+$\xi<\gamma$ with $\zeta<\zeta+1\leq s(\xi)$, and $\sup_{\xi<\gamma}s(\xi)=\delta$.
+
+(3) Let $\kappa=\operatorname{cf}(\delta)$. The function
+$s\circ t\colon\operatorname{cf}(\kappa)\to\delta$ is strictly increasing, and its set of
+values is cofinal: if $\zeta<\delta$, there are $\xi<\kappa$ with $\zeta\leq s(\xi)$ and
+$\eta<\operatorname{cf}(\kappa)$ with $\xi\leq t(\eta)$, so
+$\zeta\leq s(\xi)\leq s(t(\eta))$. As $\kappa$ is cofinal in itself,
+$\operatorname{cf}(\kappa)\leq|\kappa|=\kappa$. So (2) applies.
+
+(4) The function $F\circ s\colon\operatorname{cf}(\delta)\to F(\delta)$ is strictly
+increasing. Let $\zeta<F(\delta)=\sup_{\xi<\delta}F(\xi)$. There is $\xi<\delta$ with
+$\zeta<F(\xi)$, and there is $\eta$ with $\xi\leq s(\eta)$, so $\zeta<F(s(\eta))$. So the
+set of values is cofinal. By (2) it is enough to show that
+$\operatorname{cf}(\delta)\leq\operatorname{cf}(F(\delta))$. Let $C$ be a cofinal subset
+of $F(\delta)$ with $|C|=\operatorname{cf}(F(\delta))$. For $\zeta\in C$ let $g(\zeta)$ be
+the least $\xi<\delta$ with $\zeta\leq F(\xi)$. The set $g(C)$ is cofinal in $\delta$: if
+$\xi<\delta$, then $F(\xi)<F(\delta)$, so there is $\zeta\in C$ with
+$F(\xi)\leq\zeta\leq F(g(\zeta))$, and $\xi\leq g(\zeta)$. Hence
+$\operatorname{cf}(\delta)\leq|g(C)|\leq|C|$.
+:::
+
+:::{prf:definition} Standard fundamental sequences
+:label: def-fundamental-sequence-cantor
+
+For every limit ordinal $\lambda<\varepsilon_0$ and every $i\in\mathbb{N}$ an ordinal
+$\lambda[i]$ is defined by recursion on $\lambda$. Let $\omega^\gamma n$ be the last term of
+the Cantor normal form of $\lambda$ and let $\sigma$ be the ordinal that is obtained from
+this normal form when the last coefficient $n$ is replaced by $n-1$, so that
+$\lambda=\sigma+\omega^\gamma$. Since $\lambda$ is a limit ordinal, $\gamma\geq1$. Put
+$$
+\lambda[i]=
+\begin{cases}
+\sigma+\omega^{\gamma'}(i+1) & \text{if }\gamma=\gamma'+1,\\
+\sigma+\omega^{\gamma[i]} & \text{if }\gamma\text{ is a limit ordinal}.
+\end{cases}
+$$
+In the second case $\gamma<\lambda$: one has
+$\gamma\leq\omega^\gamma\leq\lambda<\varepsilon_0$, and $\gamma=\omega^\gamma$ is
+impossible by {prf:ref}`prop-epsilon-numbers`(3). These sequences are those of
+Section 4.2.1 of {cite}`SchwichtenbergWainer2012` and of
+Definition 10.6.1 of {cite}`Pohlers2009`. For example
+$\omega[i]=i+1$, $\omega^2[i]=\omega(i+1)$ and $\omega^\omega[i]=\omega^{i+1}$.
+:::
+
+:::{prf:theorem} Standard sequences are fundamental
+:label: thm-fundamental-sequence-cantor
+
+Let $\lambda<\varepsilon_0$ be a limit ordinal. One has
+$\lambda[i]<\lambda[i+1]<\lambda$ for every $i\in\mathbb{N}$, and
+$\sup_{i\in\mathbb{N}}\lambda[i]=\lambda$. So $\operatorname{cf}(\lambda)=\omega$, and
+$i\mapsto\lambda[i]$ is a fundamental sequence for $\lambda$.
+:::
+
+:::{prf:proof}
+This is shown by induction on $\lambda$. Write $\lambda=\sigma+\omega^\gamma$ as in
+{prf:ref}`def-fundamental-sequence-cantor`. Let $\gamma=\gamma'+1$. The function
+$\xi\mapsto\sigma+\omega^{\gamma'}\xi$ is normal by
+{prf:ref}`prop-normal-function-basic`(5) and (7), so its values at
+$i+1$, for $i\in\mathbb{N}$, are strictly increasing with the supremum
+$\sigma+\omega^{\gamma'}\omega=\lambda$. Let $\gamma$ be a limit ordinal. By the induction
+hypothesis the ordinals $\gamma[i]$ are strictly increasing with the supremum $\gamma$.
+The function $\xi\mapsto\sigma+\omega^\xi$ is normal, so the ordinals
+$\lambda[i]=\sigma+\omega^{\gamma[i]}$ are strictly increasing with the supremum
+$\sigma+\omega^\gamma=\lambda$, by {prf:ref}`prop-normal-function-basic`(4). In both
+cases $\lambda[i]<\lambda[i+1]\leq\lambda$ for every $i$.
+
+The set $\{\lambda[i]:i\in\mathbb{N}\}$ is cofinal in $\lambda$, so
+$\operatorname{cf}(\lambda)\leq\aleph_0$. A finite set of ordinals smaller than $\lambda$
+is empty or has a greatest element $\mu$, and $\mu+1<\lambda$, so it is not cofinal. Hence
+$\operatorname{cf}(\lambda)=\aleph_0=\omega$.
+:::
+
+:::{prf:proposition} Computation with notations
+:label: prop-fundamental-sequence-notation
+
+Let $a=\langle e,n,a'\rangle$ be a notation in normal form, and let $\alpha$ be its value.
+Let $a^-$ be $\langle e,n-1,0\rangle$ if $n\geq2$, and $0$ if $n=1$.
+
+1. Let $a'\neq0$. The ordinal $\alpha$ is a successor ordinal if and only if
+   $\operatorname{val}(a')$ is. If $\operatorname{val}(a')=\operatorname{val}(c)+1$ with $c$
+   in normal form, then $\alpha=\operatorname{val}(\langle e,n,c\rangle)+1$. If
+   $\operatorname{val}(a')$ is a limit ordinal and $c$ is the notation in normal form of
+   $\operatorname{val}(a')[i]$, then
+   $\alpha[i]=\operatorname{val}(\langle e,n,c\rangle)$.
+1. Let $a'=0$. If $e=0$, then $\alpha=\operatorname{val}(a^-)+1$. If
+   $\operatorname{val}(e)=\operatorname{val}(g)+1$ with $g$ in normal form, then $\alpha$ is
+   a limit ordinal and $\alpha[i]=\operatorname{val}(a^-+\langle g,i+1,0\rangle)$. If
+   $\operatorname{val}(e)$ is a limit ordinal and $g$ is the notation in normal form of
+   $\operatorname{val}(e)[i]$, then $\alpha$ is a limit ordinal and
+   $\alpha[i]=\operatorname{val}(a^-+\langle g,1,0\rangle)$.
+
+The notations $\langle e,n,c\rangle$ in (1) are in normal form. So there is a recursive
+computation that decides for every notation $a$ in normal form whether its value is $0$, a
+successor ordinal or a limit ordinal, and that yields the notation of the predecessor, or,
+given $i\in\mathbb{N}$, the notation of $\operatorname{val}(a)[i]$.
+:::
+
+:::{prf:proof}
+(1) Since $\alpha=\omega^{\operatorname{val}(e)}n+\operatorname{val}(a')$ and
+$\operatorname{val}(a')\geq1$, $\alpha$ is a limit ordinal if and only if
+$\operatorname{val}(a')$ is, by {prf:ref}`prop-limit-ordinal-arithmetic`(1). In both
+cases $\operatorname{val}(c)<\operatorname{val}(a')<\omega^{\operatorname{val}(e)}$, by
+{prf:ref}`thm-fundamental-sequence-cantor` in the second, so
+$\langle e,n,c\rangle$ is in normal form. For a successor ordinal the statement follows
+from the associativity of the sum. Let $\operatorname{val}(a')=\sigma+\omega^\gamma$ be a
+limit ordinal, with $\sigma$ and $\gamma$ as in
+{prf:ref}`def-fundamental-sequence-cantor`. By
+{prf:ref}`thm-ordinal-notation-values`(1) the last term of the normal form of $\alpha$ is
+that of $\operatorname{val}(a')$, so
+$\alpha=(\omega^{\operatorname{val}(e)}n+\sigma)+\omega^\gamma$ is the corresponding
+representation of $\alpha$, and
+$\alpha[i]=\omega^{\operatorname{val}(e)}n+\operatorname{val}(a')[i]$.
+
+(2) Here $\alpha=\operatorname{val}(a^-)+\omega^{\operatorname{val}(e)}$, and this is the
+representation in {prf:ref}`def-fundamental-sequence-cantor` if
+$\operatorname{val}(e)\geq1$; in this case $\omega^{\operatorname{val}(e)}$ and $\alpha$ are
+limit ordinals by {prf:ref}`prop-limit-ordinal-arithmetic`(1) and (3). The
+statements follow from the definition and from
+{prf:ref}`thm-ordinal-notation-arithmetic`.
+
+The computation is a recursion on the construction of $a$: by (1) and (2) the result for
+$a=\langle e,n,a'\rangle$ is obtained from the results for $a'$ and $e$.
+:::
+
+:::{prf:definition} Fast-growing hierarchy
+:label: def-fast-growing-hierarchy
+
+For every ordinal $\alpha<\varepsilon_0$ a function $f_\alpha\colon\mathbb{N}\to\mathbb{N}$
+is defined by recursion on $\alpha$:
+$$
+f_0(n)=n+1,\qquad f_{\alpha+1}(n)=f_\alpha^n(n),\qquad
+f_\lambda(n)=f_{\lambda[n]}(n)\ \text{ for a limit ordinal }\lambda,
+$$
+where $f_\alpha^n$ is the $n$-th iterate of $f_\alpha$. The family
+$(f_\alpha)_{\alpha<\varepsilon_0}$ is the *fast-growing hierarchy*. It is extended by
+one function: $f_{\varepsilon_0}(n)=f_{\tau_n}(n)$, where $\tau_0=0$ and
+$\tau_{n+1}=\omega^{\tau_n}$. By {prf:ref}`prop-epsilon-numbers`(2) the supremum
+of the ordinals $\tau_n$ is $\varepsilon_0$. Conventions differ between authors, see also
+{prf:ref}`rem-fast-growing-conventions`.
+:::
+
+:::{prf:proposition} First functions of the hierarchy
+:label: prop-fast-growing-values
+
+For every $n\in\mathbb{N}$, $f_1(n)=2n$, $f_2(n)=2^nn$ and $f_\omega(n)=f_{n+1}(n)$. The
+first values of $f_{\varepsilon_0}$ are $f_{\varepsilon_0}(0)=1$, $f_{\varepsilon_0}(1)=2$
+and $f_{\varepsilon_0}(2)=2048$.
+:::
+
+:::{prf:proof}
+One has $f_1(n)=f_0^n(n)=n+n$. Hence $f_1^k(n)=2^kn$ for every $k$, and
+$f_2(n)=f_1^n(n)=2^nn$. As $\omega[n]=n+1$, $f_\omega(n)=f_{n+1}(n)$. With
+$\tau_0=0$, $\tau_1=1$ and $\tau_2=\omega$ it follows that
+$f_{\varepsilon_0}(0)=f_0(0)=1$, $f_{\varepsilon_0}(1)=f_1(1)=2$ and
+$f_{\varepsilon_0}(2)=f_\omega(2)=f_3(2)=f_2(f_2(2))=f_2(8)=2^8\cdot8=2048$.
+:::
+
+:::{prf:theorem} Growth along the hierarchy
+:label: thm-fast-growing-domination
+
+Let $\alpha<\beta\leq\varepsilon_0$. There is $n_0\in\mathbb{N}$ such that
+$f_\alpha(n)<f_\beta(n)$ for every $n\geq n_0$. For the conventions of
+{cite}`Odifreddi1999` and $\beta<\varepsilon_0$ this is, with $\leq$ in place of $<$,
+(Proposition VIII.9.14 of {cite}`Odifreddi1999`).
+:::
+
+:::{prf:proof}
+First, $f_\alpha(x)\geq x+1$ for every $\alpha<\varepsilon_0$ and every $x\geq1$. This holds
+for $\alpha=0$, and it passes to limit ordinals. If it holds for $\alpha$, then
+$f_\alpha^k(x)\geq x+k$ for every $k$, so $f_{\alpha+1}(x)=f_\alpha^x(x)\geq2x\geq x+1$ for
+$x\geq1$.
+
+For $n\in\mathbb{N}$ and ordinals smaller than $\varepsilon_0$ let an *$n$-step* lead
+from $\xi+1$ to $\xi$ and from a limit ordinal $\lambda$ to $\lambda[n]$, and write
+$\beta\to_n\alpha$ if $\alpha$ is reached from $\beta$ by finitely many $n$-steps, possibly
+by none. Since $n$-steps lead to smaller ordinals and are possible from every ordinal but
+$0$, $\beta\to_n0$ for every $\beta$. Let $\sigma+\omega^\gamma$ be an ordinal such that
+$\sigma=0$ or the last exponent of the Cantor normal form of $\sigma$ is at least $\gamma$.
+For every $\xi\leq\omega^\gamma$ the normal form of $\sigma+\xi$ consists of that of
+$\sigma$ followed by that of $\xi$, except that for $\xi=\omega^\gamma$ the last two terms
+may have to be joined. So an $n$-step from $\xi\geq1$ to $\xi'$ gives the $n$-step from
+$\sigma+\xi$ to $\sigma+\xi'$, and consequently
+$$
+\sigma+\omega^\gamma\to_n\sigma.
+$$
+
+*Claim 1.* If $\gamma\to_n\delta$, then $\sigma+\omega^\gamma\to_n\sigma+\omega^\delta$
+for every $\sigma$ as above. It is enough to consider one step, as the last exponent of
+$\sigma$ is also at least $\delta$. If $\gamma=\delta+1$, then
+$(\sigma+\omega^\gamma)[n]=\sigma+\omega^\delta(n+1)\to_n\sigma+\omega^\delta$ by $n$
+applications of what was shown. If $\gamma$ is a limit ordinal and $\delta=\gamma[n]$, then
+$(\sigma+\omega^\gamma)[n]=\sigma+\omega^\delta$.
+
+*Claim 2.* If $\lambda<\varepsilon_0$ is a limit ordinal and $i\leq j$, then
+$\lambda[j]\to_n\lambda[i]$ for every $n\in\mathbb{N}$. It is enough to consider $j=i+1$.
+Let $\lambda=\sigma+\omega^\gamma$ as in
+{prf:ref}`def-fundamental-sequence-cantor`. If $\gamma=\gamma'+1$, then
+$\lambda[i+1]=\lambda[i]+\omega^{\gamma'}\to_n\lambda[i]$. If $\gamma$ is a limit ordinal,
+then $\gamma[i+1]\to_n\gamma[i]$ by induction on $\lambda$, and Claim 1 gives
+$\lambda[i+1]=\sigma+\omega^{\gamma[i+1]}\to_n\sigma+\omega^{\gamma[i]}=\lambda[i]$.
+
+*Claim 3.* If $\beta\to_n\alpha$ and $m\geq n$, then $\beta\to_m\alpha$. It is enough to
+consider one step from a limit ordinal $\lambda$ to $\lambda[n]$, and
+$\lambda\to_m\lambda[m]\to_m\lambda[n]$ by Claim 2.
+
+*Claim 4.* If $\alpha<\beta<\varepsilon_0$, then there is $n$ with
+$\beta\to_n\alpha$. This is shown by induction on $\beta$. If $\beta=\xi+1$, then
+$\alpha=\xi$, or $\xi\to_n\alpha$ for some $n$ by the induction hypothesis; in both cases
+$\beta\to_n\alpha$ for some $n$. If $\beta$ is a limit ordinal, there is $i$ with
+$\alpha<\beta[i]$ by {prf:ref}`thm-fundamental-sequence-cantor`, and
+$\beta[i]\to_k\alpha$ for some $k$. For $n\geq i$ and $n\geq k$ one has
+$\beta\to_n\beta[n]\to_n\beta[i]\to_n\alpha$ by Claims 2 and 3.
+
+*Claim 5.* If $n\geq1$ and $\beta\to_n\alpha$, then $f_\alpha(n)\leq f_\beta(n)$. It is
+enough to consider one step. For a step from a limit ordinal the two values are equal. For a
+step from $\alpha+1$ to $\alpha$,
+$f_{\alpha+1}(n)=f_\alpha^n(n)\geq f_\alpha(n)$ because $n\geq1$ and $f_\alpha(x)\geq x$ for
+$x\geq1$.
+
+Let $\alpha<\beta<\varepsilon_0$, so that $\alpha+1\leq\beta$. By Claims 3 and 4 there is
+$n_0\geq2$ with $\beta\to_n\alpha+1$ for every $n\geq n_0$; for $\beta=\alpha+1$ one may
+take $n_0=2$. For $n\geq n_0$, Claim 5 gives
+$$
+f_\beta(n)\geq f_{\alpha+1}(n)=f_\alpha^n(n)\geq f_\alpha(f_\alpha(n))>f_\alpha(n),
+$$
+because $n\geq2$ and $f_\alpha(x)>x$ for $x\geq1$.
+
+Let $\beta=\varepsilon_0$. By {prf:ref}`prop-epsilon-numbers`(2) there is $k\geq1$
+with $\alpha+1<\tau_k$. For every $n$ one has $\tau_{j+1}\to_n\tau_j$ for all
+$j\in\mathbb{N}$: this holds for $j=0$, and it passes from $j$ to $j+1$ by Claim 1 with
+$\sigma=0$. By Claims 3 and 4 there is $n_0\geq\max(k,2)$ with $\tau_k\to_n\alpha+1$ for
+every $n\geq n_0$. Then $\tau_n\to_n\tau_k\to_n\alpha+1$ for $n\geq n_0$, and
+$f_{\varepsilon_0}(n)=f_{\tau_n}(n)\geq f_{\alpha+1}(n)>f_\alpha(n)$ as before.
+:::
+
+:::{prf:remark} Conventions
+:label: rem-fast-growing-conventions
+
+The definitions of this entry are those of Mathlib. The sources differ from it in the
+following points.
+
+1. In Section 3.3.1 of {cite}`Pohlers2009` a notation is a finite sequence
+   $\langle a_1,\dots,a_k\rangle$ with the value
+   $\omega^{|a_1|}+\dots+\omega^{|a_k|}$, where $|a_1|\geq\dots\geq|a_k|$ are the values of
+   the terms, so that a term with the coefficient $n$ is written $n$ times. The notations are
+   coded by natural numbers there, and the set of the notations and the order of their values
+   are shown to be primitive recursive.
+1. In Definition VIII.7.13 of {cite}`Odifreddi1999` the fundamental sequences are
+   $(\omega^{\gamma+1})_x=\omega^\gamma x$ in place of $\omega^\gamma(x+1)$, so that
+   $\omega_x=x$, while the rules for the other limit ordinals are the same.
+1. The functions of the hierarchy in Definition VIII.9.13 of {cite}`Odifreddi1999`, where it
+   is attributed to works of Robbin, Constable, Löb and Wainer, and Schwichtenberg from
+   the years 1965 to 1971, are defined by the same rules as here, with $f_{\alpha+1}(n)$ the
+   $n$-fold iterate at $n$. With the sequences of (2) the function with the index $\omega$ is
+   $n\mapsto f_n(n)$ there and $n\mapsto f_{n+1}(n)$ here.
+1. In Section 4.2.2 of {cite}`SchwichtenbergWainer2012` the fundamental sequences are the same
+   as here, but the function with the index $\alpha+1$ is $n\mapsto F_\alpha^{n+1}(n)$, with
+   one iteration more. So $F_1(n)=2n+1$, while $f_1(n)=2n$.
+1. For $\varepsilon_0$ itself (Definition VIII.7.13 of {cite}`Odifreddi1999`) and
+   Section 4.2.3 of {cite}`SchwichtenbergWainer2012` take the sequence
+   $\omega,\omega^\omega,\dots$, which starts with $\tau_2$ in the notation of
+   {prf:ref}`def-fast-growing-hierarchy`.
+:::
+
+% formalisation-note
+
+Most statements of this entry are formalised in Mathlib, in the files
+`Mathlib/SetTheory/Ordinal/Notation.lean` (by Mario Carneiro) and
+`Mathlib/SetTheory/Ordinal/FundamentalSequence.lean` (by Violeta Hernández Palacios
+and Mario Carneiro). These files do not contain the statement that the notations in normal
+form represent all the ordinals below $\varepsilon_0$, in
+{prf:ref}`thm-ordinal-notation-values`, or the comparison of the growth of the
+functions, {prf:ref}`thm-fast-growing-domination`, and only special cases of
+{prf:ref}`prop-cantor-normal-form-arithmetic` are separate statements there.
