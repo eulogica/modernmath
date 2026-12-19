@@ -22,12 +22,12 @@ class SplitPages(unittest.TestCase):
         (self.root / "legacy").mkdir(parents=True)
         self.table = self.root / "legacy" / "split-pages.tsv"
         self.table.write_text("/area/old/\t/area/new/\tmoved\n/area/old/\t/area/new/\tequation\n"
-                              "/latex/sec-old.html\t/latex/sec-new.html\tmoved\n")
+                              "/latex/sec-old.html\t/latex/sec-new.html\tmoved\n", encoding="utf-8", newline="\n")
         for path, body in (("area/old/index.html", PAGE), ("latex/sec-old.html", PAGE),
                            ("area/new/index.html", NEW), ("latex/sec-new.html", NEW)):
             p = self.site / path
             p.parent.mkdir(parents=True, exist_ok=True)
-            p.write_text(body)
+            p.write_text(body, encoding="utf-8", newline="\n")
 
     def run_it(self):
         with mock.patch.object(legacy_pages, "ROOT", self.root):
@@ -35,7 +35,7 @@ class SplitPages(unittest.TestCase):
 
     def test_explicit_routes_body_unchanged_idempotence(self):
         self.assertEqual(self.run_it(), 2)
-        text = (self.site / "area/old/index.html").read_text()
+        text = (self.site / "area/old/index.html").read_text(encoding="utf-8")
         self.assertIn('"moved": "/area/new/"', text)
         self.assertIn('"equation": "/area/new/"', text)
         self.assertNotIn('"kept":', text)
@@ -45,7 +45,7 @@ class SplitPages(unittest.TestCase):
 
     def test_script_destination_behavior(self):
         self.run_it()
-        html = (self.site / "area/old/index.html").read_text()
+        html = (self.site / "area/old/index.html").read_text(encoding="utf-8")
         script = re.search(r'<script id="mm-split-anchor-redirect">(.*?)</script>', html).group(1)
         # Execute the exact injected script, not a second implementation of it.
         driver = r"""
@@ -83,12 +83,12 @@ for (const [hash, query, present, event, expected] of [
         # the router can navigate from them without creating a new document.
         page = self.site / "unrelated/index.html"
         page.parent.mkdir()
-        page.write_text(PAGE.replace("<head>", '<head><meta name="generator" content="mystmd">'))
+        page.write_text(PAGE.replace("<head>", '<head><meta name="generator" content="mystmd">'), encoding="utf-8", newline="\n")
         self.run_it()
-        self.assertIn(legacy_pages.SPA_ROUTE_TAG, page.read_text())
+        self.assertIn(legacy_pages.SPA_ROUTE_TAG, page.read_text(encoding="utf-8"))
         self.run_it()
-        self.assertEqual(page.read_text().count(legacy_pages.SPA_ROUTE_TAG), 1)
-        script = (self.site / legacy_pages.SPA_ROUTE_ASSET).read_text()
+        self.assertEqual(page.read_text(encoding="utf-8").count(legacy_pages.SPA_ROUTE_TAG), 1)
+        script = (self.site / legacy_pages.SPA_ROUTE_ASSET).read_text(encoding="utf-8")
         driver = r"""
 const vm = require('node:vm');
 const assert = require('node:assert/strict');
@@ -134,12 +134,12 @@ for (const [url, event, expected] of [
         # popstate and hashchange, and the router's first replaceState can follow the
         # inline redirect: each must still lead to a single location.replace.
         page = self.site / "area/old/index.html"
-        page.write_text(PAGE.replace("<head>", '<head><meta name="generator" content="mystmd">'))
+        page.write_text(PAGE.replace("<head>", '<head><meta name="generator" content="mystmd">'), encoding="utf-8", newline="\n")
         self.run_it()
-        html = page.read_text()
+        html = page.read_text(encoding="utf-8")
         self.assertIn(legacy_pages.SPA_ROUTE_TAG, html)
         inline = re.search(r'<script id="mm-split-anchor-redirect">(.*?)</script>', html).group(1)
-        shared = (self.site / legacy_pages.SPA_ROUTE_ASSET).read_text()
+        shared = (self.site / legacy_pages.SPA_ROUTE_ASSET).read_text(encoding="utf-8")
         driver = r"""
 const vm = require('node:vm');
 const assert = require('node:assert/strict');
@@ -182,7 +182,7 @@ assert.deepEqual(page.replaced, ['/area/new/#moved', '/area/new/#moved']);
         # deferred shared script has wrapped history: the script must still follow the
         # address it finds when it runs, and only that one.
         self.run_it()
-        script = (self.site / legacy_pages.SPA_ROUTE_ASSET).read_text()
+        script = (self.site / legacy_pages.SPA_ROUTE_ASSET).read_text(encoding="utf-8")
         driver = r"""
 const vm = require('node:vm');
 const assert = require('node:assert/strict');
@@ -208,7 +208,7 @@ for (const [path, hash, expected] of [
     def test_proofs_alias_preserves_query_and_chooses_fragment_base(self):
         path = self.site / "alias.html"
         legacy_pages.forward(path, "/area/new/#intro", "/area/old/", "sec-proofs-old")
-        script = re.search(r'<script>(.*?)</script>', path.read_text()).group(1)
+        script = re.search(r'<script>(.*?)</script>', path.read_text(encoding="utf-8")).group(1)
         driver = r"""
 const vm = require('node:vm');
 const assert = require('node:assert/strict');
@@ -228,25 +228,25 @@ for (const [hash, expected] of [
         subprocess.run(["node", "-e", driver, json.dumps(script)], check=True)
 
     def test_missing_target_and_retained_anchor_fail(self):
-        self.table.write_text("/area/old/\t/area/new/\tunknown\n")
+        self.table.write_text("/area/old/\t/area/new/\tunknown\n", encoding="utf-8", newline="\n")
         with self.assertRaisesRegex(ValueError, "unique"):
             self.run_it()
-        self.table.write_text("/area/old/\t/area/new/\tkept\n")
+        self.table.write_text("/area/old/\t/area/new/\tkept\n", encoding="utf-8", newline="\n")
         with self.assertRaisesRegex(ValueError, "unique"):
             self.run_it()
 
     def test_duplicate_target_fails(self):
         p = self.site / "area/new/index.html"
-        p.write_text(NEW.replace("</body>", '<p id="moved">duplicate</p></body>'))
+        p.write_text(NEW.replace("</body>", '<p id="moved">duplicate</p></body>'), encoding="utf-8", newline="\n")
         with self.assertRaisesRegex(ValueError, "unique"):
             self.run_it()
 
     def test_missing_file_or_duplicate_rule_fails(self):
-        self.table.write_text("/area/old/\t/area/gone/\tmoved\n")
+        self.table.write_text("/area/old/\t/area/gone/\tmoved\n", encoding="utf-8", newline="\n")
         with self.assertRaisesRegex(ValueError, "Missing split page"):
             self.run_it()
         rule = "/area/old/\t/area/new/\tmoved\n"
-        self.table.write_text(rule * 2)
+        self.table.write_text(rule * 2, encoding="utf-8", newline="\n")
         with self.assertRaisesRegex(ValueError, "Ambiguous"):
             self.run_it()
 

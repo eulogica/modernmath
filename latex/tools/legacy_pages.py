@@ -72,7 +72,7 @@ def forward(path, target, fragment_base=None, old_section=None):
         f"<meta http-equiv=\"refresh\" content=\"0; url={t}\">"
         f"<script>{script}</script></head>"
         f"<body><p>This page is now part of ModernMath: <a href=\"{t}\">{t}</a>.</p></body></html>\n",
-        encoding="utf-8")
+        encoding="utf-8", newline="\n")
 
 
 def section_pages(site):
@@ -80,7 +80,7 @@ def section_pages(site):
     page of its own, a subsection is an anchor in the page of its section."""
     where = {}
     for f in sorted((site / "latex").glob("*.html")):
-        for label in re.findall(r'<h[1-6][^>]*\sid="(sec:[^"]+)"', f.read_text(errors="replace")):
+        for label in re.findall(r'<h[1-6][^>]*\sid="(sec:[^"]+)"', f.read_text(encoding="utf-8", errors="replace")):
             where.setdefault(label, f.name)
     return where
 
@@ -99,7 +99,7 @@ def merged_labels():
     merged = {}
     table = ROOT / "legacy" / "merged-labels.tsv"
     if table.exists():
-        for line in table.read_text().splitlines():
+        for line in table.read_text(encoding="utf-8").splitlines():
             if line.startswith("#") or not line.strip():
                 continue
             old, new = line.split("\t")[:2]
@@ -118,7 +118,7 @@ def ids_of(site, address):
     path = page_file(site, address)
     if not path.exists():
         return None
-    return set(re.findall(r'\sid="([^"]+)"', path.read_text(errors="replace")))
+    return set(re.findall(r'\sid="([^"]+)"', path.read_text(encoding="utf-8", errors="replace")))
 
 
 def settled(site, new, merged):
@@ -164,7 +164,7 @@ def moved_pages(site):
     rules = {}
     fragment_bases = {}
     if table.exists():
-        for line in table.read_text().splitlines():
+        for line in table.read_text(encoding="utf-8").splitlines():
             if line.startswith("#") or not line.strip():
                 continue
             old, new, *extra = line.split("\t")
@@ -280,7 +280,7 @@ def install_spa_routes(site, by_page):
     if not routes:
         return
     (site / SPA_ROUTE_ASSET).write_text(
-        SPA_ROUTES.replace("{routes}", js(routes), 1), encoding="utf-8")
+        SPA_ROUTES.replace("{routes}", js(routes), 1), encoding="utf-8", newline="\n")
     for path in sorted(site.rglob("index.html")):
         # Distinguish MyST pages from legacy aliases, tag pages and other tools.
         with path.open(encoding="utf-8") as file:
@@ -295,7 +295,7 @@ def install_spa_routes(site, by_page):
         if head < 0:
             raise ValueError(f"Missing </head> in MyST page {path}")
         if SPA_ROUTE_TAG not in text[:head]:
-            path.write_text(text[:head] + SPA_ROUTE_TAG + text[head:], encoding="utf-8")
+            path.write_text(text[:head] + SPA_ROUTE_TAG + text[head:], encoding="utf-8", newline="\n")
 
 
 def split_pages(site):
@@ -305,7 +305,7 @@ def split_pages(site):
         return 0
     by_page = defaultdict(dict)
     counts = {}
-    for line in table.read_text().splitlines():
+    for line in table.read_text(encoding="utf-8").splitlines():
         if line.startswith("#") or not line.strip():
             continue
         old, new, anchor = line.split("\t")
@@ -336,7 +336,7 @@ def split_pages(site):
         head = text.find("</head>")
         if head < 0:
             raise ValueError(f"Missing </head> in {old}")
-        path.write_text(text[:head] + script + text[head:], encoding="utf-8")
+        path.write_text(text[:head] + script + text[head:], encoding="utf-8", newline="\n")
         count += 1
     install_spa_routes(site, by_page)
     return count
@@ -370,19 +370,19 @@ wikis now name the same items in the LaTeX version.</p>
 
 def main(site):
     if not (site / "404.html").exists():
-        (site / "404.html").write_text(NOT_FOUND)
+        (site / "404.html").write_text(NOT_FOUND, encoding="utf-8", newline="\n")
     written = moved_pages(site)
     print(f"Sent the anchors that left {split_pages(site)} split pages on to their new pages")
     where = section_pages(site)
     in_sources = {l for f in (ROOT / "latex" / "entries").rglob("*.tex")
-                  for l in re.findall(r"\\label\{([^}]+)\}", f.read_text())}
+                  for l in re.findall(r"\\label\{([^}]+)\}", f.read_text(encoding="utf-8"))}
     lost = []
     for table in sorted((ROOT / "legacy").glob("*.tsv")):
         if table.name in ("moved-pages.tsv", "merged-labels.tsv", "split-pages.tsv"):
             continue
         part = table.stem
         base = site / part
-        for line in table.read_text().splitlines():
+        for line in table.read_text(encoding="utf-8").splitlines():
             if line.startswith("#") or not line.strip():
                 continue
             old_tag, new_tag, old_label, new_label = line.split("\t")

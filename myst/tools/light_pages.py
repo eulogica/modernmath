@@ -148,7 +148,7 @@ def main():
         light = lighten(page)
         if light == page:
             continue
-        path.write_text(light, encoding="utf-8")
+        path.write_text(light, encoding="utf-8", newline="\n")
         done += 1
         before += len(page.encode())
         after += len(light.encode())

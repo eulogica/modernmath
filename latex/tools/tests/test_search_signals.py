@@ -131,6 +131,26 @@ class LatexPagesTest(unittest.TestCase):
             self.assertEqual((kind, title), ("Equation", ""))
             self.assertIsNone(postprocess.tag_page_title(dict(kind=kind, title=title, tag="007O"), "", ""))
 
+    def test_equations_show_the_numbers_that_references_to_them_give(self):
+        # As plasTeX writes them, with its own count (390, 349) beside the equation.
+        html = """<div class="equation" id="eq:x"><p><div class="equation_content">
+            \\begin{equation} a=b \\label{eq:x} \\end{equation}</div>
+            <span class="equation_label">390</span></p></div>
+            <div class="equation" id="a0000002987"><p><div class="equation_content">
+            \\begin{equation} c=d \\end{equation}</div><span class="equation_label">349</span></p></div>
+            <div class="displaymath" id="eq:y">\\begin{align} e \\label{eq:y} \\end{align}</div>
+            <a class="eqref" href="s.html#eq:x">(390)</a>"""
+        with mock.patch.object(postprocess, "NUMBERS", {"eq:x": "296", "eq:y": "297"}):
+            soup = soup_of(html)
+            postprocess.anchor_equations_and_items({"s.html": soup})
+        self.assertEqual([s.get_text() for s in soup.select(".equation_label")], ["296"])
+        self.assertEqual(soup.select_one(".eqref").get_text(), "(296)")
+        self.assertIn(r"\tag{297}\label{eq:y}", soup.find(id="eq:y").get_text())
+        with mock.patch.object(postprocess, "NUMBERS", {}):  # no PDF was made: as it was
+            soup = soup_of(html)
+            postprocess.anchor_equations_and_items({"s.html": soup})
+        self.assertEqual([s.get_text() for s in soup.select(".equation_label")], ["390", "349"])
+
     def test_names_of_statements_leave_out_the_works_they_cite(self):
         names = postprocess.statement_names(site_map.read(layout.LATEX))
         self.assertGreater(len(names), 1000)
@@ -186,8 +206,8 @@ class FrontPageTest(unittest.TestCase):
             site = Path(folder)
             entry = site / "topological-groups" / "topological-groups" / "index.html"
             entry.parent.mkdir(parents=True)
-            (site / "index.html").write_text(page.format("ModernMath"), encoding="utf-8")
-            entry.write_text(page.format("Topological groups - ModernMath"), encoding="utf-8")
+            (site / "index.html").write_text(page.format("ModernMath"), encoding="utf-8", newline="\n")
+            entry.write_text(page.format("Topological groups - ModernMath"), encoding="utf-8", newline="\n")
             with mock.patch.object(sys, "argv", ["head_tags.py", folder]), redirect_stdout(io.StringIO()):
                 head_tags.main()
             front, other = (p.read_text(encoding="utf-8") for p in (site / "index.html", entry))

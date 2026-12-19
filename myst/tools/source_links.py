@@ -48,7 +48,7 @@ def main():
     changed = dates.modified()
     added = 0
     for page in pages:
-        text = page.read_text()
+        text = page.read_text(encoding="utf-8")
         if MARK in text:
             continue
         added += 1
@@ -80,7 +80,7 @@ def main():
         # (written by the theme after the page) while the dropdown is closed.
         footer = (f"\n\n{MARK}\n\n---\n\n::::{{dropdown}} {title}\n\n:::{{div}}\n:class: {FOOT}\n\n"
                   f"{body.rstrip()}\n:::\n::::\n")
-        page.write_text(text.rstrip("\n") + footer)
+        page.write_text(text.rstrip("\n") + footer, encoding="utf-8", newline="\n")
     print(f"Added source links to {added} of {len(pages)} pages")
 
 
