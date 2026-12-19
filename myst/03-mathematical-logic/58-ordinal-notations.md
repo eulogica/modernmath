@@ -614,11 +614,10 @@ n_0=\begin{cases}
 \max\{2,c(\alpha),h(\alpha)+1\},&\beta=\varepsilon_0.
 \end{cases}
 $$
-For each fixed $\alpha$ the first bound is the least threshold, that is, the least
-such $n_0$, valid simultaneously
-for all $\alpha<\beta<\varepsilon_0$, and the second is the least threshold valid
-simultaneously for all $\alpha<\beta\leq\varepsilon_0$. Neither is asserted to be
-the least threshold for a particular pair $(\alpha,\beta)$.
+For each fixed $\alpha$, the first bound is the least $n_0$ that works for all
+$\beta$ with $\alpha<\beta<\varepsilon_0$ simultaneously, and the second is the least
+that works for all $\beta$ with $\alpha<\beta\leq\varepsilon_0$; for a particular pair
+$(\alpha,\beta)$, neither need be the least.
 For Odifreddi's conventions, Proposition VIII.9.14, pp. 327–329 of {cite}`Odifreddi1999` gives eventual
 non-strict domination when $\beta<\varepsilon_0$.
 :::
@@ -639,22 +638,22 @@ $f_{\xi+1}(n)=f_\xi^n(n)\geq f_\xi(n)$ by the preceding inequality. The descent 
 for the bound $\max\{2,c(\alpha)\}$ is in {cite}`SchwichtenbergWainer2012` (Section 4.2.1, p. 158),
 with the same fundamental sequences: if $\alpha<\beta$ and $c(\alpha)\leq n$, then
 $\alpha$ lies in the finite set denoted by $\beta[n]$ there, that is,
-$\beta\to_n\alpha+1$; see also {cite}`Schmitz2014` (Section 3.2.4, equations (18)–(19) of the author version). For their
-hierarchy, in which the function with the index $\alpha+1$ iterates once more,
-Section 4.2.2, pp. 162–163 of {cite}`SchwichtenbergWainer2012` derives the corresponding
-strict inequality for $n\geq1$. In Wainer's original hierarchy, whose fundamental
+$\beta\to_n\alpha+1$; see also {cite}`Schmitz2014` (Section 3.2.4, equations (18)–(19) of the author version). In the
+hierarchy of Schwichtenberg and Wainer the function with the index $\alpha+1$ iterates
+once more, and they derive the corresponding strict inequality for $n\geq1$
+(Section 4.2.2, pp. 162–163 of {cite}`SchwichtenbergWainer2012`). In Wainer's original hierarchy, whose fundamental
 sequences and functions differ from those used here, the function with a smaller index
 is strictly below the function with a larger index at every argument larger than a code
 number of the smaller index (Lemma 3.2, p. 143 of {cite}`Wainer1970`).
 
-We first record two properties of the steps. If $\sigma=0$ or the last exponent in
+The $n$-steps have two properties. First, if $\sigma=0$ or the last exponent in
 the Cantor normal form of $\sigma$ is at least $\gamma$, an $n$-step from
 $0<\xi\leq\omega^\gamma$ to $\xi'$ gives the $n$-step from $\sigma+\xi$ to
 $\sigma+\xi'$. Indeed, the normal form of the sum is obtained by appending that
 of $\xi$ to that of $\sigma$, joining their boundary terms if the exponents agree.
 Thus $\sigma+\omega^\gamma\to_n\sigma$, and more generally such a final summand
 $\xi$ can be reduced to zero with $\sigma$ held fixed.
-Also, $\gamma\to_n\delta$ implies $\sigma+\omega^\gamma\to_n\sigma+\omega^\delta$
+Second, $\gamma\to_n\delta$ implies $\sigma+\omega^\gamma\to_n\sigma+\omega^\delta$
 under the same hypothesis on $\sigma$. For one step from a successor
 $\gamma=\delta+1$, the fundamental sequence gives the step to
 $\sigma+\omega^\delta(n+1)$, from which $n$ copies of $\omega^\delta$ can be removed
@@ -684,7 +683,7 @@ $\omega^\eta$ to reach $\sigma+\omega^\eta$, and use the second property of the
 steps to reach $\sigma+\omega^{\gamma[n]}=\lambda[n]$. This proves both conclusions.
 
 If $n\geq c(\alpha)$ and $\alpha<\lambda<\varepsilon_0$ for a limit $\lambda$,
-the result just proved gives $\alpha<\lambda[n]$. Fix
+the interval property gives $\alpha<\lambda[n]$. Fix
 $n\geq\max\{2,c(\alpha)\}$ and $\alpha<\beta<\varepsilon_0$. Starting at $\beta$,
 as long as the current ordinal is greater than $\alpha+1$, neither a successor
 step nor a limit step can go below $\alpha+1$. Well-foundedness therefore gives
@@ -693,7 +692,8 @@ $$
 f_\beta(n)\geq f_{\alpha+1}(n)=f_\alpha^n(n)
 \geq f_\alpha(f_\alpha(n))>f_\alpha(n).
 $$
-This proves the bound for $\beta<\varepsilon_0$.
+The last two inequalities hold because $n\geq2$ and $f_\alpha(x)>x$ for $x\geq1$. This
+proves the bound for $\beta<\varepsilon_0$.
 
 For its optimality, we show that if $c(\alpha)>n$, there is a limit ordinal
 $\lambda<\varepsilon_0$ with $\lambda[n]\leq\alpha<\lambda$. Use induction
@@ -728,15 +728,15 @@ of $h(\alpha)$. Comparison of normal forms yields the two inequalities.
 For $n\geq\max\{2,c(\alpha),h(\alpha)+1\}$ we have
 $\alpha<\tau_n<\varepsilon_0$ and hence
 $f_{\varepsilon_0}(n)=f_{\tau_n}(n)>f_\alpha(n)$ by the bound already proved.
-For the necessity of the height bound when $h(\alpha)=d\geq2$, take $n=d$.
+To see that the term $h(\alpha)+1$ is needed when $h(\alpha)=d\geq2$, take $n=d$.
 One has $\tau_d\leq\alpha$ and $c(\tau_d)=1$. If $\tau_d<\alpha$ the bound
 for ordinals below $\varepsilon_0$ gives $f_{\tau_d}(d)<f_\alpha(d)$; if
 $\tau_d=\alpha$ these values agree. In either case,
 $f_{\varepsilon_0}(d)=f_{\tau_d}(d)\leq f_\alpha(d)$. Together with the preceding
-lower bounds this proves the optimality of the threshold uniform over all
-$\alpha<\beta\leq\varepsilon_0$.
+lower bounds, this shows that $\max\{2,c(\alpha),h(\alpha)+1\}$ is the least threshold
+valid for all $\beta$ with $\alpha<\beta\leq\varepsilon_0$.
 
-Even for the single upper index $\varepsilon_0$, the coefficient condition
+Even for $\beta=\varepsilon_0$ alone, the condition $n\geq c(\alpha)$
 cannot be dropped in general. For any $n\geq2$, take $\alpha=\tau_n[n]$.
 From $\tau_2[n]=n+1$ and $\tau_{j+1}[n]=\omega^{\tau_j[n]}$ for $j\geq2$,
 we obtain $h(\alpha)=n-1$, $c(\alpha)=n+1$ and

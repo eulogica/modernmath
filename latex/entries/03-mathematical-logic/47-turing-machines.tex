@@ -439,9 +439,9 @@ at the end of the run of $\widehat{P}$ is $T_{S'}$.
 \begin{proof}
 \uses{thm:simulation-transition-systems}
 Let $\mathcal{S}$ be the set of all statements that occur in the statements $P_\ell$, these
-included. Beside $\Lambda$, the labels of $\widehat{P}$ are the fresh symbols
-$\mathrm{go}_{\alpha,s}$ and $\mathrm{ret}_s$ for all $\alpha\cdot s\in\mathcal{S}$ with a
-stack command $\alpha$, chosen disjoint from $\Lambda$. For $s\in\mathcal{S}$ let
+included. Besides $\Lambda$, the labels of $\widehat{P}$ are new symbols
+$\mathrm{go}_{\alpha,s}$ and $\mathrm{ret}_s$, not in $\Lambda$, for all
+$\alpha\cdot s\in\mathcal{S}$ with a stack command $\alpha$. For $s\in\mathcal{S}$ let
 $s^\circ$ be the statement obtained from
 $s$ by replacing every largest part of the form $\alpha\cdot t$, $\alpha$ a stack command, by
 $\mathrm{goto}_{\mathrm{go}_{\alpha,t}}$; so $\mathrm{halt}^\circ=\mathrm{halt}$,
@@ -540,12 +540,12 @@ and~\ref{prop:turing-to-program-machine}, as the machines constructed there have
 alphabet and the same results.
 
 (2) implies (3). Let $P=(\Lambda,\ell_0,V,v_0,(P_\ell)_\ell)$ be a finite program machine over
-$\Gamma$ that computes $F$. Choose all the auxiliary labels distinct and outside the labels
-of $P$. We construct a stack machine with three stacks $l$, $r$ and $e$,
+$\Gamma$ that computes $F$. The labels added below are distinct from one another and from
+the labels of $P$. We construct a stack machine with three stacks $l$, $r$ and $e$,
 each with the alphabet $\Gamma$. Its variable has three components
 $(v,x,u)\in V\times\Gamma\times(\Gamma\cup\{\bot\})$, with initial value
-$(v_0,\square,\bot)$. Here $x$ is the letter read by $P$, and $u$ is an auxiliary
-register for stack commands at the end of the simulation. We say that $(x,S)$ represents
+$(v_0,\square,\bot)$. Here $x$ is the letter read by $P$, and $u$ receives the
+letters popped after the simulation of $P$ has ended. We say that $(x,S)$ represents
 the tape $T$ if $x=T(0)$, $S_e=\varepsilon$, and for every $i\geq1$ the letter with the number $i$ of $S_r$, counted
 from the top, is $T(i)$ and that of $S_l$ is $T(-i)$, where a letter that does not exist
 counts as $\square$. The statements of $P$ are translated as follows. The commands $\mathrm{write}_f$ and
@@ -567,7 +567,8 @@ $(a_1,\dots,a_m,\square,\dots)$, where $F(w)=a_1\cdots a_m$. At $\ell_1$ it push
 $r$, so that $r$ contains $F(w)\square^j$ for some $j\geq0$. It repeatedly pops a letter
 from $r$ into $u$ and, unless $u=\bot$, pushes it on $e$. It then repeatedly pops a letter
 from $e$ into $u$ and, unless $u$ is $\bot$ or $\square$, pushes it on $r$. Each loop
-ends when $u=\bot$; this is distinct from a blank letter. Finally it repeatedly pops
+ends when $u=\bot$, which happens exactly when its stack is empty; a popped blank does
+not end it. Finally it repeatedly pops
 from $l$ into $u$ until $u=\bot$, and halts. The stacks are now $[F(w)]_r$, because
 $\square$ does not occur in $F(w)$. Each of these three tasks is a loop at one label.
 So the stack machine computes $F$ with the stack $r$.
@@ -575,11 +576,10 @@ So the stack machine computes $F$ with the stack $r$.
 (3) implies (2). Let $P$ be a finite stack machine that computes $F$ with the stack $k$. Let
 $P_1$ be the following stack machine with one more stack $t$, with the alphabet $\Gamma_k$,
 and with an auxiliary variable component $u\in\Gamma_k\cup\{\bot\}$, initially $\bot$.
-It moves the letters of $t$ one by one to $k$, popping into $u$ and pushing whenever
-$u\neq\bot$, until it obtains $u=\bot$. It then sets the original variable to $v_0$ and
-works like $P$, ignoring and preserving the auxiliary component. Instead of halting, it
-moves the letters of $k$ one by one to $t$ by the same procedure, and halts when it obtains
-$u=\bot$. Moving all letters of a stack to an empty stack reverses the word. So for
+It moves the letters of $t$ one by one to $k$: it repeatedly pops a letter from $t$ into
+$u$ and, unless $u=\bot$, pushes it on $k$. When $u=\bot$, it sets the original variable
+to $v_0$ and works like $P$, ignoring and preserving the auxiliary component. Instead of
+halting, it moves the letters of $k$ to $t$ in the same way, and halts when $u=\bot$. Moving all letters of a stack to an empty stack reverses the word. So for
 $w\in D$ the machine $P_1$ halts from the stacks $[w^R]_t$ if and only if $F(w)\downarrow$,
 and then the stacks at the end are $[F(w)^R]_t$.
 
@@ -589,8 +589,8 @@ first letter of $w$. So the tape that belongs to the stacks $[w^R]_t$ has the co
 $x_t=a_{i+1}$ in the cell $i$ for $0\leq i<n$, where $w=a_1\cdots a_n$; it has $b=1$ in the
 cell $0$, and all its other components are $0$ and $\bot$. We describe a program machine
 $P_2$ over the disjoint union of $\Theta$ and $\Sigma$, whose blank $\square$ is that of
-$\Theta$. It uses the variable and initial value of $\widehat{P}_1$, begins on the tape $T_w$ and
-works in three parts, using fresh labels for the first and third parts. We identify the
+$\Theta$. It has the variable and the initial value of $\widehat{P}_1$, begins on the tape $T_w$
+and works in three parts, with new labels for the first and third parts. We identify the
 alphabets with their copies in the disjoint union. The commands can be completed
 arbitrarily on letters that are never read in the runs described below.
 
