@@ -100,6 +100,7 @@ nav.toc ul.extra-nav{margin-top:1.2em;padding-top:.8em;border-top:1px solid rgba
 .dep-links{font-size:.85em;line-height:1.5;color:#4a5560;background:#f3f5f8;border-left:3px solid #a9b8c9;
   padding:.3em .8em;margin:.3em 0 1.2em}
 .dep-links p{margin:.15em 0}.dep-links b{color:#2b3540;font-weight:600}
+.dep-links>details>summary{cursor:pointer;color:#2b3540;margin:.1em 0}
 .fold-note{font-size:.85em;color:#4a5560;margin:.2em 0 1em}
 .fold-note button.all-proofs{font:inherit;color:inherit;background:none;border:1px solid #a9b8c9;
   border-radius:3px;padding:0 .5em;cursor:pointer}
@@ -486,7 +487,8 @@ def section_source_note(tex_path):
     twin_part = (f" and {file_links(twin)}" if (ROOT.parent / twin).exists() else "")
     return frag(f'<p class="source-links">Source of this section: {file_links(tex_path)}'
                 f'{twin_part}. To propose a change, see '
-                f'<a href="{REPO}/blob/{BRANCH}/CONTRIBUTING.md">how to contribute</a>.</p>')
+                f'<a href="{REPO}/blob/{BRANCH}/CONTRIBUTING.md">how to contribute</a>. Licence of the text and the figures: '
+                f'<a rel="license" href="{layout.LICENCE_URL}">{layout.LICENCE}</a>.</p>')
 
 
 def extract_dot():
@@ -858,12 +860,21 @@ def main():
         return (it["num"], f'{it["page"]}#{label}') if it else (label, None)
 
     def lean_row(label):
+        """The formalisations of a statement. A declaration of Mathlib or Tau Ceti is
+        pointed to, by its documentation and its source at the pinned commit, not
+        reproduced."""
+        def decl_html(source, d):
+            out = f'<a href="{html.escape(F.decl_url(source, d))}"><code>{html.escape(d)}</code></a>'
+            if source == "modernmath":
+                return out + " " + formal.flags_html(F.flags(source, d)[1:])
+            src, info = F.sources[source], F.info(source, d)
+            if info.get("file") and src.get("docs"):
+                out += f' (<a href="{html.escape(formal.source_url(src, info))}">source</a>)'
+            return out
+
         parts = []
         for l in F.links.get(label, []):
-            decls = ", ".join(
-                f'<a href="{html.escape(F.decl_url(l["source"], d))}"><code>{html.escape(d)}</code></a>'
-                + (" " + formal.flags_html(F.flags(l["source"], d)[1:]) if l["source"] == "modernmath" else "")
-                for d in l["decls"])
+            decls = ", ".join(decl_html(l["source"], d) for d in l["decls"])
             parts.append(f'<span class="lean-badge {l["match"]}">{formal.MATCHES[l["match"]]}</span> '
                          f'in {formal.flags_html(F.flags(l["source"], l["decls"][0])[:1])}: {decls}')
         return ("<b>Lean</b> " + "; ".join(parts)
@@ -908,11 +919,14 @@ def main():
                   f'{html.escape(src["licence"])}</a>.</p>')
 
     def lean_code_details(label):
-        """Under a statement on its section page: the Lean code of the declarations
-        linked to it, folded, each with its credit."""
+        """Under a statement on its section page: the Lean code of ModernMath's own
+        declarations linked to it, folded, each with its credit. The code of Mathlib and
+        Tau Ceti is not reproduced: lean_row() points to it."""
         parts, names = [], []
         for l in F.links.get(label, []):
             src = F.sources[l["source"]]
+            if src.get("kind") != "native":
+                continue
             for d in l["decls"]:
                 info = F.info(l["source"], d)
                 if not info.get("file"):
@@ -951,12 +965,13 @@ def main():
                 refs += [f'Wikidata <a href="https://www.wikidata.org/wiki/{q}">{q}</a>'
                          for q in info.get("wikidata", [])]
                 body.append(f'<p><code>{html.escape(d)}</code> · ' + " · ".join(refs) + "</p>")
-                body.append(lean_code_html(info, open_up_to=40))
+                if src.get("kind") == "native":  # the code of other libraries is linked, not copied
+                    body.append(lean_code_html(info, open_up_to=40))
                 if info.get("axioms") is not None:
                     ax = ", ".join(f"<code>{html.escape(a)}</code>" for a in info["axioms"]) or "none"
                     body.append(f'<p>Lean checks this {html.escape(info.get("kind", "declaration"))}; '
                                 f'the axioms it rests on: {ax}.</p>')
-                if info.get("file"):
+                if info.get("file") and src.get("kind") == "native":
                     body.append(lean_credit(src, info))
             listed = F.listed(l["decls"])
             wikidata = sorted({q for d in l["decls"] for q in F.info(l["source"], d).get("wikidata", [])}
@@ -1665,14 +1680,19 @@ def main():
                         'Dependency graph</a>')
             last.append(f'<a href="{html.escape(atlas.atlas_url(label=label, base=".."))}">Atlas</a>')
         code = ""
-        if label in F.links:
+        lean = label in F.links
+        if lean:
             rows.append(lean_row(label))
             code = lean_code_details(label)
-        if label in CERTS and not CERTS[label]["stale"]:
+        cert = label in CERTS and not CERTS[label]["stale"]
+        if cert:
             rows.append(certificate_row(label))
         rows.append(" · ".join(last))
+        # Folded, as on the MyST site (myst/tools/site_map.py): readers open it when they
+        # want it, and programs read it in the page as it is.
         nav = frag(f'<nav class="dep-links" aria-label="Links for {html.escape(site_map.untex(name_of(label)))}">'
-                   + "".join(f"<p>{r}</p>" for r in rows) + code + "</nav>")
+                   f'<details><summary>{site_map.links_summary(lean or cert)}</summary>'
+                   + "".join(f"<p>{r}</p>" for r in rows) + code + "</details></nav>")
         el.insert_after(nav[0])
 
     # Every proof is shown under its statement, folded (click its heading to open

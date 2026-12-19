@@ -4,6 +4,29 @@
 # and a note on the choice. Every entry has exactly one line, in document order;
 # msc/tools/msc.py check fails otherwise. Codes are five-character subjects of MSC2020.
 stem	primary	secondary	note
+03-mathematical-logic/35-first-order-structures	03C07	03C05 08A05	
+03-mathematical-logic/36-first-order-formulas	03C07	03B10	
+03-mathematical-logic/37-ultraproducts-compactness	03C20	03C07	
+03-mathematical-logic/38-elementary-substructures	03C07	03C35	
+03-mathematical-logic/39-definable-sets	03C07	03C60	
+03-mathematical-logic/40-types	03C07	54H30	
+03-mathematical-logic/41-categoricity-dense-linear-orders	03C35	03C64 06A05	
+03-mathematical-logic/42-fraisse-limits	03C15	03C50	
+03-mathematical-logic/43-model-theory-algebraically-closed-fields	03C60	12L12 14A99	
+03-mathematical-logic/44-automata-regular-languages	03D05	68Q45	
+03-mathematical-logic/45-primitive-recursive-functions	03D20		
+03-mathematical-logic/46-partial-recursive-functions	03D20	03D10	
+03-mathematical-logic/47-turing-machines	03D10	68Q04	
+03-mathematical-logic/48-enumerable-sets-reducibility	03D25	03D30	
+03-mathematical-logic/49-turing-degrees	03D28	03D30	
+03-mathematical-logic/50-diophantine-sets	03D35	11U05 11D09	
+03-mathematical-logic/51-well-founded-relations	03E20	06A07 68Q42	
+03-mathematical-logic/52-ordinals	03E10	06A05	
+03-mathematical-logic/53-cardinals	03E10		
+03-mathematical-logic/54-cardinal-arithmetic	03E10	03E50	
+03-mathematical-logic/55-cofinality-club-sets	03E04	03E05 03E55	
+03-mathematical-logic/56-normal-functions-ordinals	03E10	03F15	
+03-mathematical-logic/57-zfc-sets-classes	03E30	03E10 03E70	
 03-mathematical-logic/01-polish-group-actions	03E15	54H15 22F05	
 03-mathematical-logic/02-standard-borel-spaces	03E15	28A05 54H05	
 03-mathematical-logic/03-analytic-sets	03E15	54H05 28A05	
@@ -38,6 +61,8 @@ stem	primary	secondary	note
 03-mathematical-logic/32-computability-relations	03E15	03D30 03D28	Turing equivalence and other computability-theoretic relations as countable Borel equivalence relations
 03-mathematical-logic/33-compact-realisations	03E15	46B45	ℓ^p equivalence relations on the Hilbert cube and on a dyadic grid; Gao's reduction to ℓ^∞
 03-mathematical-logic/34-reducibility-map	03E15	20F65 20K15 37B05 37B10	A map of Borel reducibility among benchmarks and classification problems from algebra, dynamics and geometric group theory
+03-mathematical-logic/58-ordinal-notations	03F15	03D20 03E10	
+03-mathematical-logic/59-presburger-arithmetic	03F30	03C10 20M14	
 06-order/01-partially-ordered-groups	06F15	20F60	
 06-order/02-bi-orderable-groups	06F15	20F60	
 06-order/03-archimedean-groups	06F15	06F20	Hölder: Archimedean groups are abelian
@@ -221,6 +246,7 @@ stem	primary	secondary	note
 46-functional-analysis/51-derivation-automorphism-length	46L57	46L40 03E15 22A05	
 46-functional-analysis/52-lengths-primitive-ideal-space	46L40	46L57 03E15 54H05	
 46-functional-analysis/53-cartan-pairs	46L05	22A22 46L55	
+46-functional-analysis/73-relative-lengths-cartan-pairs	46L40	46L57 22A22 03E15	
 46-functional-analysis/54-dynamical-length-cartan-pairs	46L40	46L57 22A22 03E15 54H05	
 46-functional-analysis/55-fell-algebras	46L05	46L35 46L45	
 46-functional-analysis/63-positive-decompositions-preduals	46L10	46B40 46L05 47B10	after subhomogeneous algebras, which it uses

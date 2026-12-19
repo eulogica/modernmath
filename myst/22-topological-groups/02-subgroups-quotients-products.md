@@ -11,23 +11,7 @@ is open. So the short exact sequences of topological groups are, up to
 topological isomorphism, those given by a closed normal subgroup and the
 quotient by it; the quotient by the closure of the commutator subgroup is the
 largest Hausdorff abelian quotient. The metrizable case, for Polish groups, is in
-[](#sec-subgroups-quotients). The statements on the induced topology
-of a subgroup, on open, closed and discrete subgroups and on strict morphisms,
-the definitions of short exact sequences and of the topological abelianisation,
-and the sequence given by a closed normal subgroup
-are formalised in Mathlib, in the files
-`Mathlib/Topology/Algebra/Group/Basic.lean` and
-`Mathlib/Topology/Algebra/Group/Neighborhood.lean` (Johannes Hölzl, Mario
-Carneiro and Patrick Massot), `Mathlib/Topology/Algebra/OpenSubgroup.lean`
-(Johan Commelin, Nailin Guan, Yi Song and Xuchun Li),
-`Mathlib/Topology/Algebra/Group/ClosedSubgroup.lean` (Nailin Guan),
-`Mathlib/Topology/Algebra/IsUniformGroup/DiscreteSubgroup.lean` (David
-Loeffler), `Mathlib/Topology/Maps/Strict/Basic.lean` and
-`Mathlib/Topology/Maps/Strict/Group.lean` (Ziyan Wei and Anatole
-Dedecker), `Mathlib/Topology/Algebra/Group/Extension.lean` (Thomas
-Browning), and
-`Mathlib/Topology/Algebra/Group/TopologicalAbelianization.lean` (María
-Inés de Frutos-Fernández).
+[](#sec-subgroups-quotients).
 
 :::{prf:proposition} Subgroups
 :label: prop-topological-subgroups
@@ -598,3 +582,23 @@ When the $G_i$ are
 Hausdorff, $\varprojlim G_i$ is a closed subgroup of $\prod_iG_i$
 (Remark 3.3.7 of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
 :::
+
+% formalisation-note
+
+The statements on the induced topology
+of a subgroup, on open, closed and discrete subgroups and on strict morphisms,
+the definitions of short exact sequences and of the topological abelianisation,
+and the sequence given by a closed normal subgroup
+are formalised in Mathlib, in the files
+`Mathlib/Topology/Algebra/Group/Basic.lean` and
+`Mathlib/Topology/Algebra/Group/Neighborhood.lean` (Johannes Hölzl, Mario
+Carneiro and Patrick Massot), `Mathlib/Topology/Algebra/OpenSubgroup.lean`
+(Johan Commelin, Nailin Guan, Yi Song and Xuchun Li),
+`Mathlib/Topology/Algebra/Group/ClosedSubgroup.lean` (Nailin Guan),
+`Mathlib/Topology/Algebra/IsUniformGroup/DiscreteSubgroup.lean` (David
+Loeffler), `Mathlib/Topology/Maps/Strict/Basic.lean` and
+`Mathlib/Topology/Maps/Strict/Group.lean` (Ziyan Wei and Anatole
+Dedecker), `Mathlib/Topology/Algebra/Group/Extension.lean` (Thomas
+Browning), and
+`Mathlib/Topology/Algebra/Group/TopologicalAbelianization.lean` (María
+Inés de Frutos-Fernández).

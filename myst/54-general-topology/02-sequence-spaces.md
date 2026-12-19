@@ -53,12 +53,6 @@ and $t$; $s$ is an *initial segment* of $t$ if $s=t|k$ for some $k$, that is,
 if $t=s^\frown u$ for some $u$. The empty sequence is written $\emptyset$. A
 countable set is finite or countably infinite.
 
-The statements of this entry are formalised in Mathlib, in the files
-`Mathlib/Topology/MetricSpace/PiNat.lean` (by Sébastien Gouëzel) and
-`Mathlib/SetTheory/Descriptive/Tree.lean` (by Sven Manthe), except that
-Mathlib defines neither the body of a tree nor pruned trees, and does not state
-{prf:ref}`prop-tree-closed-sets`.
-
 :::{prf:definition} First difference, cylinder
 :label: def-cylinder
 
@@ -355,3 +349,11 @@ $s^\frown(T_s)\subseteq T$. Finally, if $s^\frown S\subseteq T$, then
 $S=(s^\frown S)_s\subseteq T_s$ by (2); and if $S\subseteq T_s$, then
 $s^\frown S\subseteq s^\frown(T_s)\subseteq T$.
 :::
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib, in the files
+`Mathlib/Topology/MetricSpace/PiNat.lean` (by Sébastien Gouëzel) and
+`Mathlib/SetTheory/Descriptive/Tree.lean` (by Sven Manthe), except that
+Mathlib defines neither the body of a tree nor pruned trees, and does not state
+{prf:ref}`prop-tree-closed-sets`.

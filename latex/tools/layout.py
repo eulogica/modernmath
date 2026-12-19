@@ -32,6 +32,9 @@ MYST = ROOT / "myst"
 TITLE = "ModernMath"
 SUBTITLE = "A living, hypertextual encyclopaedia of modern mathematics"
 SITE = "https://modernmath.com"
+# The licence of the text, the figures and the data (LICENSE; README.md, "Licence").
+LICENCE = "CC BY 4.0"
+LICENCE_URL = "https://creativecommons.org/licenses/by/4.0/"
 # The repository is renamed eulogica/modernmath at the switch-over (MERGE-PLAN.md);
 # GitHub redirects the old name, so links made with it keep working.
 REPO = "https://github.com/eulogica/modernmath"

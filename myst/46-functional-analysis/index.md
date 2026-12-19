@@ -103,10 +103,12 @@ derivation length and automorphism length of separable unital C*-algebras
 ([](#sec-derivation-automorphism-length)) and their dependence on the
 primitive ideal space ([](#sec-lengths-primitive-ideal-space)), from
 preprints of LogicArtificialis. Cartan pairs and Renault's
-twisted groupoid model ([](#sec-cartan-pairs)) lead to the dynamical
-length of a Cartan pair, which compares the cohomological lengths of its Weyl
-groupoid with these lengths ([](#sec-dynamical-length-cartan-pairs)), from
-a preprint of LogicArtificialis. Fell algebras,
+twisted groupoid model ([](#sec-cartan-pairs)) lead to the relative
+lengths of a Cartan pair, which grade its derivations and automorphisms that
+preserve the diagonal ([](#sec-relative-lengths-cartan-pairs)), and to its
+dynamical length, which compares the cohomological lengths of its Weyl groupoid with
+these lengths ([](#sec-dynamical-length-cartan-pairs)), from preprints of
+LogicArtificialis. Fell algebras,
 subhomogeneous and scattered C*-algebras and the standard diagonals of AF algebras
 ([](#sec-fell-algebras)) lead to the dynamical spectra of AF algebras,
 which already contain every dynamical length of a separable unital C*-algebra,

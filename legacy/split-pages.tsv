@@ -1,0 +1,7 @@
+# Entries that were split: a page that still exists, under modernmath.com, and the page
+# that now holds part of what it held. latex/tools/legacy_pages.py adds to the first a
+# script that sends a visit whose #fragment is not on it to the second, with the fragment.
+# On 18 December 2026 the relative lengths, their small values and the cocycle dictionary
+# left "Dynamical length of Cartan pairs" for "Relative lengths of Cartan pairs".
+/functional-analysis/dynamical-length-cartan-pairs	/functional-analysis/relative-lengths-cartan-pairs
+/latex/sec-dynamical-length-cartan-pairs.html	/latex/sec-relative-lengths-cartan-pairs.html
