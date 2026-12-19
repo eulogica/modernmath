@@ -24,9 +24,11 @@ A positive block matrix reduces general operators to positive ones
 $S_E(H)$ with a constant that depends only on the convexity data of $E$
 ({prf:ref}`prop-ideal-absolute-value`).
 
-Scalars are real or complex, $\mathcal{K}(H)$ is the space of compact operators on a Hilbert
-space $H$, $c_{00}$ is the space of finitely supported sequences, $e_1,e_2,\dots$ are the unit
-vectors, and $P_nx=(x_1,\dots,x_n,0,0,\dots)$. A finite sequence $(x_1,\dots,x_n)$ is identified
+Scalars are real or complex, and Hilbert spaces may be real: unlike the entries on C*-algebras,
+which take complex scalars, this entry allows real Hilbert spaces and reduces them to complex ones
+by complexification ({prf:ref}`def-singular-values`). We write $\mathcal{K}(H)$ for the
+space of compact operators on a Hilbert space $H$, $c_{00}$ for the space of finitely supported
+sequences, $e_1,e_2,\dots$ for the unit vectors, and $P_nx=(x_1,\dots,x_n,0,0,\dots)$. A finite sequence $(x_1,\dots,x_n)$ is identified
 with $(x_1,\dots,x_n,0,0,\dots)$. For a sequence $x$, $|x|=(|x_n|)_n$, and $x\leq y$ means
 $x_n\leq y_n$ for all $n$. The unit ball of a normed space $X$ is $B_X$.
 
@@ -36,8 +38,8 @@ $x_n\leq y_n$ for all $n$. The unit ball of a normed space $X$ is $B_X$.
 :::{prf:definition} Symmetric sequence spaces
 :label: def-symmetric-sequence-space
 
-A *symmetric sequence space* is a Banach space $E$ of real or complex sequences in
-which the unit vectors form a Schauder basis that is *$1$-symmetric*, that is,
+Let $E$ be a Banach space of real or complex sequences. It is a *symmetric sequence space*
+if the unit vectors form a Schauder basis of $E$ that is *$1$-symmetric*, that is,
 
 $$
  \Bigl\|\sum_n\theta_nx_{\pi(n)}e_n\Bigr\|=\Bigl\|\sum_nx_ne_n\Bigr\|
@@ -93,21 +95,44 @@ $\sum_jx_je_{\sigma(j)}$ form a Cauchy sequence, and its sum $y$ has norm
 $\lim_n\|\sum_{j\leq n}x_je_{\sigma(j)}\|=\lim_n\|P_nx\|=\|x\|$.
 :::
 
-By (2), a symmetric sequence space is a Banach lattice, and it is called *$p$-convex* or
-*$q$-concave with constant $M$* if its real sequences are
-({prf:ref}`def-p-convex-lattice`). Since $\|x\|=\||x|\|$, the defining inequalities then
-hold for all complex $x_1,\dots,x_n$ as well.
-
 :::{prf:definition} Singular values
 :label: def-singular-values
 
-Let $X$ be a compact operator on a Hilbert space $H$, and $|X|=(X^*X)^{1/2}$. The non-zero
+Let $X$ be a compact operator on a complex Hilbert space $H$, and $|X|=(X^*X)^{1/2}$. The non-zero
 eigenvalues of $|X|$, counted with multiplicity and arranged in decreasing order, followed by
 zeros if there are only finitely many of them, form the sequence
 $s(X)=(s_1(X),s_2(X),\dots)$ of *singular values* of $X$. It tends to zero,
 $s_1(X)=\|X\|$, and $s(X^*)=s(X)$ (I.8.4.1 and I.8.4.2 of {cite}`Blackadar2006`), where it is called
 the characteristic list and is numbered from $0$. Clearly $s(|X|)=s(X)$, and
 $s(X^*X)=(s_i(X)^2)_i$.
+
+If $H$ is a real Hilbert space, let $H_{\mathbb{C}}=H\oplus H$, whose elements are written
+$\xi+i\eta$, with the inner product
+
+$$
+ \langle\xi+i\eta,\xi'+i\eta'\rangle=\langle\xi,\xi'\rangle+\langle\eta,\eta'\rangle
+ +i\bigl(\langle\eta,\xi'\rangle-\langle\xi,\eta'\rangle\bigr),
+$$
+
+and for $X\in B(H)$ let $X_{\mathbb{C}}(\xi+i\eta)=X\xi+iX\eta$. Then
+$(X_{\mathbb{C}})^*=(X^*)_{\mathbb{C}}$ and $\|X_{\mathbb{C}}\|=\|X\|$, and $X_{\mathbb{C}}$ is
+compact if $X$ is. The conjugation $C(\xi+i\eta)=\xi-i\eta$ commutes with $X_{\mathbb{C}}$, and
+$C|X_{\mathbb{C}}|C$ is a positive square root of $(X^*X)_{\mathbb{C}}$, so
+$C|X_{\mathbb{C}}|C=|X_{\mathbb{C}}|$ by uniqueness of positive square roots
+({prf:ref}`cor-square-root`). Hence $|X_{\mathbb{C}}|$ maps $H$, the set of fixed points of
+$C$, into itself, and its restriction $|X|$ to $H$ is positive, with $|X|^2=X^*X$ and
+$|X|_{\mathbb{C}}=|X_{\mathbb{C}}|$. Every eigenspace of $|X_{\mathbb{C}}|$ for a real eigenvalue is
+the complexification of the corresponding eigenspace of $|X|$. So for compact $X$ the non-zero
+eigenvalues of $|X|$, counted with multiplicity and arranged in decreasing order, followed by zeros,
+form the sequence $s(X)=s(X_{\mathbb{C}})$ of singular values of $X$. If
+$X_{\mathbb{C}}=U|X_{\mathbb{C}}|$ is the polar decomposition
+({prf:ref}`thm-polar-decomposition`), then $CUC$ is a partial isometry with the same initial
+and final spaces as $U$, since $C$ commutes with $|X_{\mathbb{C}}|$ and $X_{\mathbb{C}}$, and
+$CUC|X_{\mathbb{C}}|=X_{\mathbb{C}}$, so $CUC=U$ by uniqueness; the restriction
+$V$ of $U$ to $H$ is a partial isometry on $H$ with $X=V|X|$, initial space
+$\overline{\operatorname{Ran}|X|}$ and final space $\overline{\operatorname{Ran}X}$. In this way
+the results below for real Hilbert spaces follow from the complex case; compare the end of
+Section 5 of {cite}`LupiniSymmetricIdeals2026`.
 :::
 
 :::{prf:lemma} Singular-value inequalities
@@ -127,10 +152,14 @@ See Lemma 2.5 and Theorem 4.4 of {cite}`FackKosaki1986`.
 :::
 
 :::{prf:proof}
-Fack and Kosaki work in a von Neumann algebra with a faithful normal semifinite trace $\tau$; take
-$B(H)$ with its usual trace. For $t>0$ and a bounded operator $T$ their $t$th singular number is
+By {prf:ref}`def-singular-values` we may assume that $H$ is complex: for real $H$, each
+assertion follows from the one for the complexifications of $X$, $Y$, $R$ and $S$, since
+$\operatorname{Tr}X_{\mathbb{C}}=\operatorname{Tr}X$ and
+$\langle X_{\mathbb{C}}\xi,\xi\rangle=\langle X\xi,\xi\rangle$ for $\xi\in H$. Fack and Kosaki work
+in a von Neumann algebra with a faithful normal semifinite trace $\tau$; take $B(H)$ with its usual
+trace. For $t>0$ and a bounded operator $T$ their $t$th singular number is
 $\mu_t(T)=\inf\{s\geq0:\tau(E_{(s,\infty)}(|T|))\leq t\}$
-(Definition 1.3 and Proposition 2.2 of {cite}`FackKosaki1986`). If $T$ is compact,
+(Definitions 1.3 and 2.1 and Proposition 2.2 of {cite}`FackKosaki1986`). If $T$ is compact,
 $\tau(E_{(s,\infty)}(|T|))$ is the number of indices $i$ with $s_i(T)>s$, so
 $\mu_t(T)=s_n(T)$ for $n-1\leq t<n$. Now (1) is Lemma 2.5(vi) of {cite}`FackKosaki1986`. By
 Lemma 2.5(v) of {cite}`FackKosaki1986` with $t=m-1+\varepsilon$ and $s=n-1+\varepsilon$, where
@@ -158,7 +187,8 @@ $\sum_i|\langle X\xi_i,\xi_i\rangle|\leq\sum_{i\leq k}s_i(PWXP)\leq\sum_{i\leq k
 Let $E$ be a symmetric sequence space with norm $L$, and $H$ a Hilbert space. The
 *symmetric operator ideal* $S_E(H)$ is the set of compact operators $X$ on $H$ with
 $s(X)\in E$, normed by $\|X\|_{S_E}=L(X)=L(s(X))$
-(Section 1 of {cite}`LupiniSymmetricIdeals2026`). When $H$ is separable it is the space
+(Section 1 of {cite}`LupiniSymmetricIdeals2026`). For every symmetric norm $N$ on $E$ we likewise write
+$N(X)=N(s(X))$. When $H$ is separable it is the space
 $I(\mathfrak{S}_\Phi^{(0)})$ of Section 1 of {cite}`Kosaki1992` for the symmetric norm
 $\Phi(x)=L(x)/L(e_1)$ on $c_{00}$, with the norm multiplied by $L(e_1)$. For $E=\ell^p$, $1\leq p<\infty$, it is the Schatten
 class $S_p(H)$ with norm $\|X\|_p=(\sum_is_i(X)^p)^{1/p}$
@@ -182,6 +212,11 @@ Let $E$ be a symmetric sequence space with norm $L$, and $H$ a Hilbert space.
    span of $u_1,\dots,u_k$ (of $u_i$ for $i\leq k$ with $s_i(X)>0$). Then $|XQ_k|=|X|Q_k$,
    $s(X-XQ_k)=(s_{k+1}(X),s_{k+2}(X),\dots)$, and $L(X-XQ_k)\to0$. In particular the finite-rank
    operators are dense in $S_E(H)$.
+3. Let $X$ have finite rank, and let $H_0$ be a finite-dimensional subspace of $H$ containing
+   the ranges of $X$ and $X^*$. Then $X$ maps $H_0$ into itself and vanishes on $H_0^\perp$, and
+   $s(X)=s(X|_{H_0})$. Hence, with $H_0$ containing the ranges of finitely many finite-rank
+   operators and of their adjoints, inequalities between the singular values of square matrices,
+   and between their norms $L$, hold for these operators.
 
 See Section 1 of {cite}`Kosaki1992` and I.8.7.5 of {cite}`Blackadar2006`.
 :::
@@ -201,17 +236,17 @@ clear, and $L(X)=0$ only if $s(X)=0$, that is, $X=0$. The inequality $L(RXS)\leq
 including $RXS\in S_E(H)$, follows from {prf:ref}`lem-singular-value-inequalities`(1) and
 {prf:ref}`lem-weak-majorisation`(2), and $L(X^*)=L(X)$ from $s(X^*)=s(X)$.
 
-(2) $Q_k$ commutes with $|X|$, so $|XQ_k|^2=Q_k|X|^2Q_k=(|X|Q_k)^2$, and similarly
+(2) $Q_k$ commutes with $|X|$, so $|XQ_k|^2=Q_k|X|^2Q_k=(|X|Q_k)^2$, and $|X|Q_k$ is positive;
+hence $|XQ_k|=|X|Q_k$ by {prf:ref}`cor-square-root`. Similarly
 $|X-XQ_k|=|X|(1-Q_k)$, whose non-zero eigenvalues are the $s_i(X)>0$ with $i>k$. The sequence
 $(s_{k+1}(X),s_{k+2}(X),\dots)$ has the norm of $s(X)-P_ks(X)$, by
 {prf:ref}`lem-weak-majorisation`(4), and $L(s(X)-P_ks(X))\to0$ because $(e_n)$ is a basis.
+
+(3) Since $\operatorname{Ran}X\subseteq H_0$, $X$ maps $H_0$ into itself, and since
+$\operatorname{Ran}X^*\subseteq H_0$, $\ker X=(\operatorname{Ran}X^*)^\perp\supseteq H_0^\perp$.
+So $X=X_0\oplus0$ with respect to $H=H_0\oplus H_0^\perp$, where $X_0=X|_{H_0}$, and
+$|X|=|X_0|\oplus0$ by {prf:ref}`cor-square-root`, which gives $s(X)=s(X_0)$.
 :::
-
-For a symmetric norm $L$ and an operator $X$, we also write $L(X)$ for $L(s(X))$.
-
-A finite-rank operator $X$ on $H$ is reduced by every finite-dimensional subspace $K$ containing the ranges of $X$ and
-$X^*$, and the singular values of $X$ and of its restriction to $K$ coincide, so inequalities
-between finite matrices apply to finite-rank operators.
 
 :::{prf:definition} Moduli of convexity and smoothness
 :label: def-moduli-convexity-smoothness
@@ -232,10 +267,10 @@ one with $\|x-y\|=\varepsilon$ in the definition of the modulus of convexity
 (Definition 1.e.1 of {cite}`LindenstraussTzafriri1979`). The modulus of smoothness is *of power
 type $2$* if $\rho_X(t)\leq St^2$ for some constant $S$ and all $t$, and the modulus of
 convexity is *of power type $p$* if $\delta_X(\varepsilon)\geq K\varepsilon^p$ for some
-$K>0$ and all $\varepsilon$ (p. 61 of {cite}`LindenstraussTzafriri1979`).
+$K>0$ and all $\varepsilon$ (p. 63 of {cite}`LindenstraussTzafriri1979`).
 :::
 
-:::{prf:definition} Lower estimates
+:::{prf:definition} Convexity, concavity and lower estimates
 :label: def-lower-estimate
 
 Let $1\leq p<\infty$. A Banach lattice $X$ has a *lower $p$-estimate with constant $Q$* if
@@ -245,9 +280,12 @@ $$
 $$
 
 for all pairwise disjoint $x_1,\dots,x_m\in X$ (Definition 1.f.4 of {cite}`LindenstraussTzafriri1979`).
-A symmetric sequence space has a lower $p$-estimate with constant $Q$ if its real sequences do;
-since $\|x\|=\||x|\|$, the inequality then holds for all sequences $x_1,\dots,x_m$ in the space
-with pairwise disjoint supports.
+The real sequences in a symmetric sequence space $E$ form a Banach lattice, by part (2) of
+{prf:ref}`lem-weak-majorisation`. The space $E$ is *$p$-convex*, or *$q$-concave*, with constant $M$ if this
+lattice is ({prf:ref}`def-p-convex-lattice`), and $E$ has a lower $p$-estimate with constant
+$Q$ if this lattice does. Since $\|x\|=\||x|\|$, the defining inequalities then hold for all
+sequences $x_1,\dots,x_m$ in $E$, real or complex, with pairwise disjoint supports in the case of
+lower estimates.
 :::
 
 (sec-symmetric-renorming)=
@@ -275,15 +313,15 @@ $$
  \frac{\|x+y\|^2+\|x-y\|^2}{2}\leq\|x\|^2+C_0\|y\|^2.
 $$ (eq-smoothness-quadratic)
 
-This is clear if $x=0$. Let $a=\|x\|>0$ and $t=\|y\|/a$. If $t\leq1$, put
+This is clear if $x=0$ or $y=0$. Otherwise let $a=\|x\|$ and $t=\|y\|/a$. If $t\leq1$, put
 $m=(\|x+y\|+\|x-y\|)/(2a)$ and $d=(\|x+y\|-\|x-y\|)/(2a)$. Then $m\leq1+\rho_E(t)\leq1+St^2$ and
 $|d|\leq t$, so the left-hand side of {eq}`eq-smoothness-quadratic` is
 $a^2(m^2+d^2)\leq a^2(1+(2S+1)t^2+S^2t^4)\leq a^2+(2S+S^2+1)\|y\|^2$. If $t\geq1$, it is at most
 $(\|x\|+\|y\|)^2\leq4\|y\|^2$.
 
-Let $\varepsilon_1,\dots,\varepsilon_n$ be independent random signs. Apply
-{eq}`eq-smoothness-quadratic` to $x=\sum_{j<n}\varepsilon_jx_j$ and $y=x_n$, and average over
-$\varepsilon_n$; by induction,
+Let $\varepsilon_1,\dots,\varepsilon_n$ be independent random signs. By
+{eq}`eq-smoothness-quadratic` for $y=x_n$ and $x=\sum_{j<n}\varepsilon_jx_j$, averaged over
+$\varepsilon_n$, and by induction,
 
 $$
  \mathbb{E}\Bigl\|\sum_j\varepsilon_jx_j\Bigr\|^2\leq C_0\sum_j\|x_j\|^2.
@@ -315,13 +353,17 @@ $r_j^p-r_{j-1}^p\geq r_j^{p-1}(r_j-r_{j-1})\geq2^pK\|x_j\|^p$. If $r_j=0$, then 
 inequality also holds. Summing over $j$ gives $2^pK\sum_j\|x_j\|^p\leq\|\sum_jx_j\|^p$.
 :::
 
-:::{prf:lemma} Lupini
+:::{prf:lemma} Uniform concavity
 :label: lem-uniform-concavity
 
 Let $1<p<q<\infty$. There is a constant $C_{p,q}$ such that for every $n$ and every norm $M$ on
 $\mathbb{R}^n$ that is a lattice norm for the coordinatewise order and has a lower $p$-estimate
-with constant one, $(\mathbb{R}^n,M)$ is $q$-concave with constant $C_{p,q}$
-(Section 2 of {cite}`LupiniSymmetricIdeals2026`).
+with constant one, $(\mathbb{R}^n,M)$ is $q$-concave with constant $C_{p,q}$.
+See Section 2 of {cite}`LupiniSymmetricIdeals2026`, which attributes it to
+Theorem 1.f.7 and Lemma 1.f.8 of {cite}`LindenstraussTzafriri1979`. By
+Theorem 1.f.7 of {cite}`LindenstraussTzafriri1979`, a Banach lattice with a lower $p$-estimate is
+$q$-concave for every $q>p$; the proof below, from the same section of the preprint, deduces the
+uniform constant from this.
 :::
 
 :::{prf:proof}
@@ -453,28 +495,29 @@ $p$-estimate for finitely many disjoint vectors.
 
 *Step 4.* Fix an infinitely differentiable probability density on $\mathbb{R}$ supported in
 $[-1,1]$, let $t_1,t_2,\dots$ be independent random variables with this density, put
-$D_tx=(e^{t_i}x_i)_i$ and
+$\Delta_tx=(e^{t_i}x_i)_i$ and
 
 $$
- N(x)=\bigl(\mathbb{E}N_1(D_tx)^2\bigr)^{1/2}.
+ N(x)=\bigl(\mathbb{E}N_1(\Delta_tx)^2\bigr)^{1/2}.
 $$
 
 This is a symmetric lattice norm with $e^{-1}N_1\leq N\leq eN_1$; with {eq}`eq-renorming-M` this
 gives (1) on $c_{00}$. For $x\in(0,\infty)^r$ and $u_i=\log x_i$, $N(x)^2$ is the convolution of
 the continuous function $u\mapsto N_1((e^{u_i})_{i\leq r})^2$ on $\mathbb{R}^r$ with an
-infinitely differentiable density with compact support, which gives (3). Since $D_t$ commutes
+infinitely differentiable density with compact support, which gives (3). Since $\Delta_t$ commutes
 with the lattice operations, $2$-convexity with constant one follows by averaging the squares of
 the inequalities for $N_1$. For $q$-concavity, by the inequality
 $\ell^q(L^2)\leq L^2(\ell^q)$ for $q\geq2$,
 
 $$
- \Bigl(\sum_kN(x_k)^q\Bigr)^{1/q}\leq\Bigl(\mathbb{E}\Bigl(\sum_kN_1(D_tx_k)^q\Bigr)^{2/q}\Bigr)^{1/2}
+ \Bigl(\sum_kN(x_k)^q\Bigr)^{1/q}\leq\Bigl(\mathbb{E}\Bigl(\sum_kN_1(\Delta_tx_k)^q\Bigr)^{2/q}\Bigr)^{1/2}
  \leq N\Bigl(\Bigl(\sum_k|x_k|^q\Bigr)^{1/q}\Bigr).
 $$
 
 For disjointly supported $x,y$, by the lower $p$-estimate of $N_1$ and the inequality
 $\ell^p(L^2)\leq L^2(\ell^p)$ for $p\geq2$,
-$N(x+y)\geq(\mathbb{E}(N_1(D_tx)^p+N_1(D_ty)^p)^{2/p})^{1/2}\geq(N(x)^p+N(y)^p)^{1/p}$.
+$N(x+y)\geq(\mathbb{E}(N_1(\Delta_tx)^p+N_1(\Delta_ty)^p)^{2/p})^{1/2}\geq(N(x)^p+N(y)^p)^{1/p}$, and
+induction gives the lower $p$-estimate for finitely many disjoint vectors.
 
 Finally, $N$ is equivalent to the norm of $E$ on $c_{00}$, so it extends to an equivalent norm on
 $E$. The $1$-symmetry of $(e_n)$ under $N$, and the inequalities of (2), pass from $c_{00}$ to $E$
@@ -484,6 +527,44 @@ by continuity, since $\|x-x1_F\|\leq\|x-P_mx\|$ whenever $F\supseteq\{1,\dots,m\
 
 (sec-ideal-convexity)=
 ## Convexity of the operator ideal
+
+:::{prf:lemma} Concavification
+:label: lem-concavification
+
+Let $E$ be a symmetric sequence space, with norm $N$, that is $2$-convex with constant one. For
+$z\in c_{00}$ put $G(z)=N(\sqrt{|z|})^2$, where $\sqrt{|z|}=(|z_n|^{1/2})_n$.
+
+1. $G$ is a norm on $c_{00}$, $G(\sum_n\theta_nz_{\pi(n)}e_n)=G(z)$ for every permutation $\pi$
+   of $\mathbb{N}$ and all scalars $\theta_n$ of modulus one, and $G(z)\leq G(w)$ whenever
+   $|z|\leq|w|$.
+2. For every $n$, $X\mapsto G(s(X))$ is a norm on $n\times n$ matrices, and
+   $N(X)^2=G(s(X^*X))$.
+3. If $2\leq p<\infty$ and $E$ has a lower $p$-estimate with constant one, then
+   $G(z+z')^{p/2}\geq G(z)^{p/2}+G(z')^{p/2}$ for all $z,z'\in c_{00}$ with disjoint supports.
+
+See the proof of Lemma 3.1 of {cite}`LupiniSymmetricIdeals2026`.
+:::
+
+:::{prf:proof}
+(1) For nonnegative $z,z'\in c_{00}$, $2$-convexity with constant one, applied to $\sqrt z$ and
+$\sqrt{z'}$, gives $N(\sqrt{z+z'})^2\leq N(\sqrt z)^2+N(\sqrt{z'})^2$. The invariance follows from
+$1$-symmetry and the monotonicity from {prf:ref}`lem-weak-majorisation`(2). For arbitrary
+$z,z'\in c_{00}$, $|z+z'|\leq|z|+|z'|$, so $G(z+z')\leq G(|z|+|z'|)\leq G(z)+G(z')$. Clearly
+$G(tz)=|t|G(z)$, and $G(z)=0$ only if $z=0$.
+
+(2) By (1), $G$ satisfies the hypothesis on $\Lambda$ in {prf:ref}`lem-weak-majorisation`(1). For
+$n\times n$ matrices $X$ and $Y$, the partial sums of $s(X+Y)$ are bounded by those of
+$s(X)+s(Y)$ by {prf:ref}`lem-singular-value-inequalities`(3), so
+$G(s(X+Y))\leq G(s(X)+s(Y))\leq G(s(X))+G(s(Y))$. Homogeneity is clear, and $G(s(X))=0$ only if
+$X=0$. Finally $s(X^*X)=(s_i(X)^2)_i$, so $G(s(X^*X))=N(s(X))^2$.
+
+(3) The sequences $\sqrt{|z|}$ and $\sqrt{|z'|}$ have disjoint supports and sum to
+$\sqrt{|z+z'|}$, so the lower $p$-estimate gives
+
+$$
+ N(\sqrt{|z+z'|})^p\geq N(\sqrt{|z|})^p+N(\sqrt{|z'|})^p.
+$$
+:::
 
 :::{prf:lemma} Lupini
 :label: lem-ideal-clarkson
@@ -507,13 +588,9 @@ Lemma 3.1 of {cite}`LupiniSymmetricIdeals2026`.
 :::
 
 :::{prf:proof}
-By {prf:ref}`prop-symmetric-ideal-norm`(2) and continuity it suffices to treat $n\times n$
-matrices $A$ and $B$. Put $G(z)=N(\sqrt{|z|})^2$ for $z\in c_{00}$. By $2$-convexity with constant
-one, $G$ is subadditive on nonnegative sequences, so it is a norm on $c_{00}$ invariant under
-permutations and changes of phase of the coordinates, and $G(X)=G(s(X))$ is a norm on $n\times n$
-matrices by the proof of {prf:ref}`prop-symmetric-ideal-norm`(1), which for finite-rank
-operators uses only {prf:ref}`lem-weak-majorisation`(1). If $z,z'\geq0$ are disjointly supported, then
-$G(z+z')^r\geq G(z)^r+G(z')^r$ with $r=p/2$, by the lower $p$-estimate of $N$.
+By {prf:ref}`prop-symmetric-ideal-norm`(2) and (3) and continuity it suffices to treat
+$n\times n$ matrices $A$ and $B$. Let $G$ be as in {prf:ref}`lem-concavification`, write
+$G(X)=G(s(X))$ for matrices $X$, and put $r=p/2$.
 
 For positive matrices $X$ and $Y$, the partial sums of the decreasing rearrangement of the
 concatenation of $s(X)$ and $s(Y)$ are bounded by those of $s(X+Y)$. Indeed, $k$ largest terms of
@@ -524,13 +601,14 @@ and $\operatorname{Tr}(PY)\geq\operatorname{Tr}(P_YY)$ since $X,Y\geq0$, and
 $\operatorname{Tr}(P(X+Y))\leq\sum_{i\leq k}s_i(X+Y)$ by
 {prf:ref}`lem-singular-value-inequalities`(5); for $k>n$ use
 $\operatorname{Tr}X+\operatorname{Tr}Y=\operatorname{Tr}(X+Y)$. By
-{prf:ref}`lem-weak-majorisation`(1) and (4) and the property of $G$ on disjoint sequences,
+{prf:ref}`lem-weak-majorisation`(1), applied to $\Lambda=G$, and
+{prf:ref}`lem-concavification`(3), applied to copies of $s(X)$ and $s(Y)$ with disjoint supports,
 
 $$
  G(X+Y)^r\geq G(X)^r+G(Y)^r.
 $$ (eq-positive-superadditive)
 
-As $s(X^*X)=(s_i(X)^2)_i$, $N(X)^2=G(X^*X)$. By the triangle inequality for $G$, the identity
+By {prf:ref}`lem-concavification`(2), $N(X)^2=G(X^*X)$. By the triangle inequality for $G$, the identity
 $(A+B)^*(A+B)+(A-B)^*(A-B)=2(A^*A+B^*B)$ and {eq}`eq-positive-superadditive`,
 
 $$
@@ -569,7 +647,7 @@ We may assume $X\neq\{0\}$. Put $d=\|x-y\|$. Since $k2^p\leq\delta_X(2)\leq1$ an
 $k\leq1/4$. If $y=0$, then $(J_x-J_y)(x-y)=d^2=d^pd^{2-p}\geq R^{2-p}d^p$, and similarly if $x=0$.
 Otherwise we may assume $\|x\|=r\geq s=\|y\|>0$; write $x=ru$, $y=sv$ with unit vectors $u,v$, and
 $j_u=J_x/r$, $j_v=J_y/s$. From $\|(u+v)/2\|\leq1-\delta_X(\|u-v\|)$ one gets
-$2+j_u(v)=j_u(u+v)\leq2-2\delta_X(\|u-v\|)$, so $j_u(v)\leq1-2k\|u-v\|^p$, and likewise for
+$1+j_u(v)=j_u(u+v)\leq\|u+v\|\leq2-2\delta_X(\|u-v\|)$, so $j_u(v)\leq1-2k\|u-v\|^p$, and likewise for
 $j_v(u)$. Hence
 
 $$
@@ -589,12 +667,12 @@ term is at least $4ks^{2-p}(d/2)^p\geq2^{2-p}kR^{2-p}d^p$.
 
 Let $2<q<\infty$, let $E$ be a symmetric sequence space, with norm $N$, that is $2$-convex and
 $q$-concave, both with constant one, and let $r\geq1$ be such that $\varphi=N^2/2$ is twice
-differentiable on $(0,\infty)^r$. For $x\in(0,\infty)^r$ put $J=\nabla\varphi(x)$,
-$H=\nabla^2\varphi(x)$ and $D=\operatorname{diag}(D_1,\dots,D_r)$ with $D_i=J_i/x_i$. Then
-$D_i>0$ for all $i$, $D\leq H\leq(q-1)D$ as quadratic forms on $\mathbb{R}^r$,
+differentiable on $(0,\infty)^r$. For $x\in(0,\infty)^r$ put $J=\nabla\varphi(x)$ and
+$D=\operatorname{diag}(D_1,\dots,D_r)$ with $D_i=J_i/x_i$. Then $D_i>0$ for all $i$,
+$D\leq\nabla^2\varphi(x)\leq(q-1)D$ as quadratic forms on $\mathbb{R}^r$,
 
 $$
- \sum_iD_i|v_i|^2\leq N(v)^2\qquad(v\in\mathbb{C}^r),
+ \sum_iD_i|v_i|^2\leq N(v)^2\qquad(v\in\mathbb{R}^r),
 $$
 
 and if $x_i\geq x_j$, then
@@ -607,10 +685,10 @@ Lemma 4.1 of {cite}`LupiniSymmetricIdeals2026`.
 :::
 
 :::{prf:proof}
-On nonnegative $z\in\mathbb{R}^r$ the function $g(z)=N(\sqrt z)^2$ is positively homogeneous of
-degree one and, by $2$-convexity with constant one, subadditive; hence it is convex. Its gradient
-at $z=x^2$ is $(D_i)_i$, and with $B=\operatorname{diag}(x_i)$ the chain rule gives
-$\nabla^2g(x^2)=\frac12B^{-1}(H-D)B^{-1}$, so $H\geq D$. By convexity and Euler's identity
+On nonnegative $z\in\mathbb{R}^r$ the function $g(z)=N(\sqrt z)^2$ is the restriction of the norm
+$G$ of {prf:ref}`lem-concavification`, so it is convex and positively homogeneous of degree one.
+Its gradient at $z=x^2$ is $(D_i)_i$, and with $B=\operatorname{diag}(x_i)$ the chain rule gives
+$\nabla^2g(x^2)=\frac12B^{-1}(\nabla^2\varphi(x)-D)B^{-1}$, so $\nabla^2\varphi(x)\geq D$. By convexity and Euler's identity
 $g(w)\geq\sum_iD_iw_i$ for $w\geq0$; with $w_i=|v_i|^2$ this gives $\sum_iD_i|v_i|^2\leq N(v)^2$.
 
 The function $h(w)=N(w^{1/q})^q$ on nonnegative $w\in\mathbb{R}^r$ is positively homogeneous of
@@ -618,10 +696,10 @@ degree one and, by $q$-concavity with constant one, superadditive; hence it is c
 $W=\operatorname{diag}(x_i^{1-q})$ the chain rule gives
 
 $$
- \nabla^2h(x^q)=\frac{N(x)^{q-2}}{q}W\Bigl(H-(q-1)D+(q-2)\frac{JJ^{\mathsf T}}{N(x)^2}\Bigr)W,
+ \nabla^2h(x^q)=\frac{N(x)^{q-2}}{q}W\Bigl(\nabla^2\varphi(x)-(q-1)D+(q-2)\frac{JJ^{\mathsf T}}{N(x)^2}\Bigr)W,
 $$
 
-which is negative semidefinite, so $H\leq(q-1)D$. For $t>0$, superadditivity and concavity give
+which is negative semidefinite, so $\nabla^2\varphi(x)\leq(q-1)D$. For $t>0$, superadditivity and concavity give
 $tN(e_i)^q\leq h(x^q+te_i)\leq h(x^q)+t\,\partial_ih(x^q)$, so
 $\partial_ih(x^q)\geq N(e_i)^q>0$ as $t\to\infty$; since
 $\partial_ih(x^q)=N(x)^{q-2}D_ix_i^{2-q}$, this gives $D_i>0$.
@@ -648,7 +726,7 @@ $$
 
 Then $\mathcal{F}(A)$ does not depend on the choice of the $u_i$, and $\mathcal{F}$ extends
 uniquely to a continuous map from the positive operators in $S_E(H)$ to $S_2(H)$ such that, for
-all positive $A,B\in S_E(H)$ and every $R\geq\max\{N(A),N(B)\}$,
+all positive $A,B\in S_E(H)$ and every $R>0$ with $R\geq\max\{N(A),N(B)\}$,
 
 $$
 \begin{aligned}
@@ -687,8 +765,8 @@ $$
 
 and $P_k\,d\mathcal{F}_n(T)\,P_k=(df_a(\tau))_kP_k$, where $\tau_i=a_i'(0)$ and
 $P_kTP_k=\tau_kP_k$. In an orthonormal eigenbasis of $A$, write $T_{kl}$ for the entries of $T$.
-By the chain rule, $df_a=\frac12D^{-1/2}(D+H)$, with $D$ and $H$ as in
-{prf:ref}`lem-symmetric-hessians` at $x=a$; as $D^{-1/2}HD^{-1/2}$ has eigenvalues in
+By the chain rule, $df_a=\frac12D^{-1/2}(D+\nabla^2\varphi(a))$, with $D$ and $\varphi$ as in
+{prf:ref}`lem-symmetric-hessians` at $x=a$; as $D^{-1/2}\nabla^2\varphi(a)D^{-1/2}$ has eigenvalues in
 $[1,q-1]$, $\|df_a(\tau)\|^2\leq\frac{q^2}4\sum_kD_k|\tau_k|^2$. Let $D$ also denote the
 matrix $\operatorname{diag}(D_1,\dots,D_n)$ in the eigenbasis. If $a_k>a_l$ and $t=a_l/a_k$, then
 $D_l\leq D_k$ and $D_l\geq D_kt^{q-2}$ by {prf:ref}`lem-symmetric-hessians`, so
@@ -704,12 +782,13 @@ $$
  +\frac{q^2}2\sum_{k<l}\max\{D_k,D_l\}|T_{kl}|^2\leq\frac{q^2}2\operatorname{Tr}(DT^2),
 $$
 
-since $\operatorname{Tr}(DT^2)=\sum_kD_k|T_{kk}|^2+\sum_{k<l}(D_k+D_l)|T_{kl}|^2$. Finally, by the
-proof of {prf:ref}`lem-symmetric-hessians`, $\operatorname{Tr}(DT^2)=\sum_kD_k(T^2)_{kk}\leq
-g(((T^2)_{kk})_k)$ with $g(z)=N(\sqrt z)^2$; the diagonal of the positive matrix $T^2$ is weakly
-majorised by $s(T^2)$ ({prf:ref}`lem-singular-value-inequalities`(5)), and $g$ is the restriction
-of a symmetric norm to nonnegative sequences (proof of {prf:ref}`lem-ideal-clarkson`), so by
-{prf:ref}`lem-weak-majorisation`(1) $\operatorname{Tr}(DT^2)\leq g(s(T^2))=N(T)^2$. Thus
+since $\operatorname{Tr}(DT^2)=\sum_kD_k|T_{kk}|^2+\sum_{k<l}(D_k+D_l)|T_{kl}|^2$. Finally, let $G$
+be as in {prf:ref}`lem-concavification` and $d=((T^2)_{kk})_k$. The inequality of
+{prf:ref}`lem-symmetric-hessians` with $v=\sqrt d$ gives
+$\operatorname{Tr}(DT^2)=\sum_kD_kd_k\leq G(d)$. The diagonal $d$ of the positive matrix $T^2$ is
+weakly majorised by $s(T^2)$ ({prf:ref}`lem-singular-value-inequalities`(5)), so by
+{prf:ref}`lem-weak-majorisation`(1), applied to $\Lambda=G$,
+$\operatorname{Tr}(DT^2)\leq G(s(T^2))=N(T)^2$. Thus
 $\|d\mathcal{F}_n(T)\|_{\mathrm{HS}}\leq(q/\sqrt2)N(T)$.
 
 *Upper estimate for matrices.* Let $A,B$ be positive definite and suppose $A$ has simple
@@ -750,11 +829,15 @@ $|J_A(X)|\leq\sum_iJ_i(a)|X_{ii}|$; the vector $d=(|X_{ii}|)_i$ satisfies $N(d)\
 $\sum_iJ_i(a)d_i=N(a)\lim_{t\downarrow0}(N(a+td)-N(a))/t\leq N(a)N(d)$. So
 $|J_A(X)|\leq N(A)N(X)$. By {prf:ref}`lem-ideal-clarkson` the modulus of convexity of the
 matrices with the norm $N$ is at least $k_p\varepsilon^p$, and {prf:ref}`lem-duality-gap`, with
-any choice of functionals at the matrices that are not positive definite, gives the lower estimate
+the functional $J_X$ above at each positive definite matrix $X$, and
+$Y\mapsto N(X)\operatorname{Re}\psi_X(Y)$ at every other matrix $X$, where $\psi_X$ is a functional
+as in {prf:ref}`cor-norming-functionals` for the norm $N$ with $\psi_X(X)=N(X)$, gives the
+lower estimate
 for positive definite $A,B$, and by continuity for positive semidefinite ones.
 
 *Operators.* Let $A,B$ be positive finite-rank operators on $H$. Both estimates hold for them,
-computed in a finite-dimensional subspace containing their ranges, by compatibility. Let $A\geq0$
+computed in a finite-dimensional subspace containing their ranges, by compatibility and
+{prf:ref}`prop-symmetric-ideal-norm`(3). Let $A\geq0$
 in $S_E(H)$. The operators $A_k=AQ_k$ of {prf:ref}`prop-symmetric-ideal-norm`(2) are
 positive, of finite rank, and $N(A-A_k)\to0$. By the upper estimate $(\mathcal{F}(A_k))$ is a
 Cauchy sequence in $S_2(H)$; let $\mathcal{F}(A)$ be its limit. By the upper estimate this does
@@ -787,13 +870,6 @@ This is Corollary 5 of {cite}`Davies1988`; see also Lemma 6 of {cite}`Davies1988
 $\lambda_i$ and $\mu_j$.
 :::
 
-We fix such constants $\gamma_s$, and for $2\leq p<\infty$ put
-
-$$
- I_p=\frac{2\gamma_{3/2}}{1-2^{-1/6}}+\frac{\sqrt2\,\gamma_{2p}}{1-2^{-1/(2p)}},\qquad
- K_p=2\sqrt2(1+I_p).
-$$
-
 :::{prf:lemma} Lupini
 :label: lem-ideal-interpolation
 
@@ -823,7 +899,7 @@ Let $x=s(X)$, padded by zeros, and for $k\geq1$ put
 
 $$
  H_a(x)_k=\Bigl(\frac1k\sum_{i\leq k}x_i^a\Bigr)^{1/a},\qquad
- T_b(x)_k=\Bigl(\frac1k\sum_{i>k}x_i^b\Bigr)^{1/b}.
+ R_b(x)_k=\Bigl(\frac1k\sum_{i>k}x_i^b\Bigr)^{1/b}.
 $$
 
 The integers in $(k/2^{j+1},k/2^j]$, $j\geq0$, are at most $k2^{-j}$ in number and at least
@@ -837,25 +913,25 @@ $$
  L(H_a(x))\leq\frac{\sqrt2}{1-2^{1/2-1/a}}L(x).
 $$
 
-Similarly the intervals $(2^jk,2^{j+1}k]$ give $T_b(x)_k\leq\sum_{j\geq0}2^{j/b}x_{2^jk}$, and the
+Similarly the intervals $(2^jk,2^{j+1}k]$ give $R_b(x)_k\leq\sum_{j\geq0}2^{j/b}x_{2^jk}$, and the
 bound for $(x_{jm})_j$ with $m=2^j$ gives
 
 $$
- L(T_b(x))\leq\frac1{1-2^{1/b-1/p}}L(x).
+ L(R_b(x))\leq\frac1{1-2^{1/b-1/p}}L(x).
 $$
 
 Let $X_0$ be the part of a singular value decomposition of $X$ with the $k$ largest singular values,
-and $X_1=X-X_0$. By {prf:ref}`lem-singular-value-inequalities`(2), $s_{2k}(TX)\leq s_{2k-1}(TX)$
-and
+and $X_1=X-X_0$. Then $s_{2k}(TX)\leq s_{2k-1}(TX)$ and, by
+{prf:ref}`lem-singular-value-inequalities`(2),
 
 $$
 \begin{aligned}
  s_{2k-1}(TX)&\leq s_k(TX_0)+s_k(TX_1)\leq k^{-1/a}\|TX_0\|_a+k^{-1/b}\|TX_1\|_b\\
- &\leq M_aH_a(x)_k+M_bT_b(x)_k.
+ &\leq M_aH_a(x)_k+M_bR_b(x)_k.
 \end{aligned}
 $$
 
-Hence $s(TX)\leq D_2(M_aH_a(x)+M_bT_b(x))$, and the bounds above with
+Hence $s(TX)\leq D_2(M_aH_a(x)+M_bR_b(x))$, and the bounds above with
 {prf:ref}`lem-weak-majorisation`(2) give the assertion.
 :::
 
@@ -864,19 +940,27 @@ Hence $s(TX)\leq D_2(M_aH_a(x)+M_bT_b(x))$, and the bounds above with
 
 Let $2\leq p<\infty$, let $E$ be a symmetric sequence space, with norm $L$, that is $2$-convex and
 has a lower $p$-estimate, both with constant one, and let $H$ be a real or complex Hilbert space.
+Let $\gamma_{3/2}$ and $\gamma_{2p}$ be constants as in {prf:ref}`lem-davies-multiplier`, and put
+
+$$
+ I_p=\frac{2\gamma_{3/2}}{1-2^{-1/6}}+\frac{\sqrt2\,\gamma_{2p}}{1-2^{-1/(2p)}},\qquad
+ K_p=2\sqrt2(1+I_p).
+$$
+
 Then
 
 $$
  L(|A|-|B|)\leq K_pL(A-B)\qquad(A,B\in S_E(H))
 $$
 
-Section 5 of {cite}`LupiniSymmetricIdeals2026`.
+Section 5 of {cite}`LupiniSymmetricIdeals2026`; compare Corollary 7 and Theorem 11 of {cite}`Kosaki1992`.
 :::
 
 :::{prf:proof}
 *Self-adjoint matrices.* Let $A$ and $B$ be self-adjoint $n\times n$ matrices, with
 orthonormal eigenvectors $u_i$ and $v_j$ and eigenvalues $\lambda_i$ and $\mu_j$. A real matrix is
-a complex matrix with the same singular values, so we may assume the scalars are complex. In the
+a complex matrix with the same singular values ({prf:ref}`def-singular-values`), so we may
+assume the scalars are complex. In the
 orthonormal bases $(v_j)$ and $(u_i)$, the matrix of $A-B$ has entries
 $C_{ij}=(\lambda_i-\mu_j)\langle v_j,u_i\rangle$ and that of $|A|-|B|$ has entries
 $(|\lambda_i|-|\mu_j|)\langle v_j,u_i\rangle$; where $\lambda_i=\mu_j$ both vanish. Split the rows
@@ -898,8 +982,8 @@ matrix with diagonal blocks $|A^*|$ and $|A|$, and the singular values of $\wide
 are those of $A-B$, each repeated twice, so $L(\widetilde A-\widetilde B)\leq\sqrt2L(A-B)$ by
 $2$-convexity as in the proof of {prf:ref}`lem-ideal-interpolation`. Compressing to a diagonal
 corner and using the self-adjoint case,
-$L(|A|-|B|)\leq L(|\widetilde A|-|\widetilde B|)\leq2\sqrt2(1+I_p)L(A-B)$. By the remark following
-{prf:ref}`prop-symmetric-ideal-norm` this holds for finite-rank operators on $H$.
+$L(|A|-|B|)\leq L(|\widetilde A|-|\widetilde B|)\leq2\sqrt2(1+I_p)L(A-B)$. By
+{prf:ref}`prop-symmetric-ideal-norm`(3) this holds for finite-rank operators on $H$.
 
 *Operators.* Let $A,B\in S_E(H)$, and let $A_k=AQ_k$ and $B_k=BQ_k'$ be as in
 {prf:ref}`prop-symmetric-ideal-norm`(2). Then $|A_k|=|A|Q_k$, so
@@ -919,7 +1003,8 @@ through dilation operators on sequences, are non-trivial (Theorem 11 of {cite}`K
 :label: lem-positive-dilation
 
 Let $2\leq p<\infty$, let $E$ be a symmetric sequence space, with norm $L$, that is $2$-convex and
-has a lower $p$-estimate, both with constant one, and let $H$ be a Hilbert space. For
+has a lower $p$-estimate, both with constant one, let $H$ be a Hilbert space, and let $K_p$ be as
+in {prf:ref}`prop-ideal-absolute-value`. For
 $A\in S_E(H)$ put
 
 $$
@@ -937,8 +1022,9 @@ Section 5 of {cite}`LupiniSymmetricIdeals2026`.
 :::
 
 :::{prf:proof}
-Let $A=V|A|$ be the polar decomposition ({prf:ref}`thm-polar-decomposition`), so that
-$|A^*|=V|A|V^*$, and let $Z\colon H\oplus H\to H$ be $Z(\xi,\eta)=|A|^{1/2}V^*\xi+|A|^{1/2}\eta$.
+Let $A=V|A|$ be the polar decomposition ({prf:ref}`thm-polar-decomposition`). Then $V|A|V^*$ is
+positive and $(V|A|V^*)^2=V|A|^2V^*=AA^*$, so $|A^*|=V|A|V^*$ by
+{prf:ref}`cor-square-root`. Let $Z\colon H\oplus H\to H$ be $Z(\xi,\eta)=|A|^{1/2}V^*\xi+|A|^{1/2}\eta$.
 Then $Z^*Z=\mathcal{P}(A)$, so that $\mathcal{P}(A)$ is positive, and
 $ZZ^*=|A|^{1/2}V^*V|A|^{1/2}+|A|=2|A|$.
 Regarding $Z$ as the operator $\widetilde Z(\xi,\eta)=(Z(\xi,\eta),0)$ on $H\oplus H$, one has
@@ -977,6 +1063,8 @@ Theorem 1.1 of {cite}`LupiniSymmetricIdeals2026`. This answers a conjecture of N
 :::
 
 :::{prf:proof}
+Fix, for each $1<s<\infty$, a constant $\gamma_s$ as in {prf:ref}`lem-davies-multiplier`, and let
+$K_p$ be as in {prf:ref}`prop-ideal-absolute-value`.
 By {prf:ref}`lem-lattice-constants-from-moduli`, $E$ is $2$-convex with constant $A_0$ and has a
 lower $p$-estimate with constant $Q_0$, where $A_0$ and $Q_0$ depend only on $p$, $S$ and $K$. Let
 $q=2p$, and let $N$ be the symmetric norm of {prf:ref}`lem-symmetric-renorming`, so that
@@ -996,7 +1084,7 @@ $$
  \geq2^{2-p}k_p(2\beta)^{2-p}\alpha^p\|A-B\|_{S_E}^p.
 $$
 
-So $C=2\sqrt2\,p\beta(K_p+1)$ and $c=(2^{2-p}k_p(2\beta)^{2-p}\alpha^p)^{1/2}$ will do, and they
+So $C=2\sqrt2\,p\beta(K_p+1)$ and $c=(2^{2-p}k_p(2\beta)^{2-p}\alpha^p)^{1/2}$ satisfy the assertion, and they
 depend only on $p$, $S$ and $K$.
 :::
 
