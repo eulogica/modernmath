@@ -111,7 +111,6 @@ details.lean-code-block{margin:.4em 0 .2em}
 details.lean-code-block>summary{cursor:pointer;font-weight:600;color:#2b3540}
 details.lean-code-block .lean-decl{margin:.6em 0 .2em}
 details.lean-long>summary{cursor:pointer;color:#2e4a6b;margin:.3em 0}
-.lean-signature-head{margin:.4em 0 .1em}
 figure{margin:1.2em 0 1.4em}
 figure img{display:block;margin:0 auto}
 figure>.tag-badge{align-self:center;margin:.4em 0 0}
@@ -881,9 +880,9 @@ def main():
                 + f' · <a href="tag/{items[label]["tag"]}.html#formalisation">details</a>')
 
     def lean_code_html(info, open_up_to=0):
-        """The code of a declaration as written in its library (highlighted), then its
-        full statement as Lean prints it, with the variables in force. Code longer than
-        open_up_to lines starts folded."""
+        """The code of a declaration of ModernMath's own library (highlighted); code
+        longer than open_up_to lines starts folded. The code of Mathlib and Tau Ceti is
+        not copied: the pages link to it."""
         code = formal.code_of(info)
         if not code:
             return ""
@@ -892,28 +891,16 @@ def main():
         if n > open_up_to:
             block = (f'<details class="lean-long"><summary>The code as written in the library '
                      f'({n} lines)</summary>{block}</details>')
-        if info.get("signature"):  # from the Lean extraction, when it has run
-            block += ('<p class="lean-signature-head">Its full statement, as Lean prints it, with the '
-                      'variables in force:</p><div class="lean-code"><pre class="lean"><code>'
-                      f'{formal.highlighted(info["signature"])}</code></pre></div>')
         return block
 
     def lean_credit(src, info):
-        commit = src.get("commit", "")
+        """Where a declaration of ModernMath's own library is, with its file's notice."""
         owner = "; ".join(x for x in (
             f'Copyright (c) {html.escape(info["copyright"])}' if info.get("copyright") else "",
             f'authors: {html.escape(info["authors"])}' if info.get("authors") else "") if x)
-        if src.get("kind") == "native":
-            return (f'<p class="credit">ModernMath\'s own code, '
-                    f'<a href="{html.escape(formal.source_url(src, info))}">formal/lean/{html.escape(info["file"])}, '
-                    f'lines {info.get("start", info["line"])}–{info.get("end", info["line"])}</a>'
-                    + (f" ({owner})" if owner else "")
-                    + f', under the <a href="{html.escape(src["licence_url"])}">'
-                      f'{html.escape(src["licence"])}</a>.</p>')
-        return (f'<p class="credit">Reproduced from {html.escape(src["name"])}, '
-                f'<a href="{html.escape(formal.source_url(src, info))}">{html.escape(info["file"])}, '
-                f'lines {info.get("start", info["line"])}–{info.get("end", info["line"])}</a>, at commit '
-                f'<a href="{html.escape(src["repository"])}/tree/{commit}">{commit[:7]}</a>'
+        return (f'<p class="credit">ModernMath\'s own code, '
+                f'<a href="{html.escape(formal.source_url(src, info))}">formal/lean/{html.escape(info["file"])}, '
+                f'lines {info.get("start", info["line"])}–{info.get("end", info["line"])}</a>'
                 + (f" ({owner})" if owner else "")
                 + f', under the <a href="{html.escape(src["licence_url"])}">'
                   f'{html.escape(src["licence"])}</a>.</p>')
@@ -1396,8 +1383,9 @@ def main():
         '<h1>Formalisation</h1>'
         '<p>Some statements of this encyclopaedia have been formalised: stated, and usually proved, '
         'in a proof assistant, whose kernel checks every step. Below each such statement a line '
-        '<b>Lean</b> names the declarations that formalise it, with links to their documentation; '
-        'the statement\'s tag page shows them in full, with their source and their authors. A '
+        '<b>Lean</b> names the declarations that formalise it, with links to their documentation '
+        'and to their source; the statement\'s tag page says more about them. ModernMath does not '
+        'copy the code of Mathlib or Tau Ceti: it links to it, at the commit named below. A '
         'result formalised as stated, or in greater generality, is flagged <span class="status-badge '
         'st-certified">Certified</span> (<a href="status.html">flags of the results</a>), and has a '
         'full green outline in the proof trees and the dependency graph. A result that '
@@ -1447,9 +1435,9 @@ def main():
         'theorem appears twice when its proof file repeats the statement of its statement '
         'file.</p>' + native_table +
         '<h2>Sources and credits</h2>'
-        '<p>The links point to, and these pages reproduce excerpts of, the following works. Each '
-        'excerpt of a Lean library (a declaration as written in its source file, and its docstring) '
-        'is shown with that file\'s copyright notice and authors.</p>'
+        '<p>The links point to the following works, at the commits named. ModernMath copies '
+        'none of their Lean code: each declaration is linked to its documentation and to its '
+        'source file, where its copyright notice and authors are.</p>'
         f'<ul>{credits}</ul>'
         f'<p>How the links are kept and checked, and how to add one: '
         f'<a href="{REPO}/blob/{BRANCH}/formal/README.md">formal/README.md</a>.</p>')

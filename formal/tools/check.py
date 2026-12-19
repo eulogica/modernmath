@@ -2,7 +2,8 @@
 an allowed match and a check date, and every linked declaration was located at the
 pinned commit (formal/data/), or, for ModernMath's own code, exists in formal/lean; and
 every record of formal/upstream.yaml names a file or declaration of formal/lean, a stage,
-and a link where the stage needs one. Run by the build workflow.
+and a link where the stage needs one; and ModernMath holds no copy of another library's
+code (copy_problems). Run by the build workflow.
 
     python3 formal/tools/check.py
 """
@@ -16,6 +17,26 @@ import ledger  # noqa: E402
 
 sys.path.insert(0, str(formal.ROOT / "latex" / "tools"))
 import layout  # noqa: E402
+
+
+# What formal/data/ may say of a declaration of another library: where it is, for the
+# links to it, and what Lean says of it. Its code, docstring, signature and file notice
+# stay in the library, which the sites link to (formal/README.md).
+COPIED = {"code", "statement", "doc", "signature", "copyright", "authors"}
+
+
+def copy_problems(data):
+    """Copies of the code of Mathlib, Tau Ceti or another library in formal/."""
+    out = []
+    for src, d in data.items():
+        found = sorted({k for info in d["declarations"].values() for k in info} & COPIED)
+        if found:
+            out.append(f"formal/data has the {', '.join(found)} of {src} declarations: ModernMath "
+                       "links to their source instead of copying it (formal/README.md)")
+    if (formal.FORMAL / "vendor" / "mathlib").exists():
+        out.append("formal/vendor/mathlib holds files copied from Mathlib: link to them at the "
+                   "pinned commit instead (formal/README.md)")
+    return out
 
 
 def upstream_problems(native):
@@ -57,7 +78,7 @@ def main():
     parts = {slug for slug, _, _ in layout.PARTS}
     sources = formal.sources()
     data = formal.data()
-    problems = []
+    problems = copy_problems(data)
     for src, d in data.items():
         if src in sources and d["commit"] != sources[src].get("commit"):
             problems.append(f"formal/data has {src} at {d['commit']}, sources.yaml pins "

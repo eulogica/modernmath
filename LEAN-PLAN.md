@@ -241,8 +241,10 @@ ModernMath builds on Mathlib and Tau Ceti, not beside them.
   linked to them, both sites link, under the statement and on its tag page, to the
   documentation of each declaration and to its source at the pinned commit (file and
   lines). `formal/tools/locate.py` reads those locations from a checkout of the library
-  at the pinned commit (only the files it needs); the Lean extraction adds the full
-  statements and the axioms, which the tools use but the pages do not show.
+  at the pinned commit (only the files it needs); the Lean extraction adds the axioms and
+  the dependencies. Nothing of their code is kept in the repository either: `formal/data/`
+  holds only the locations, and Mathlib's lists of theorems are read from the checkout
+  instead of being copied (decided on 19 December 2026).
 * **Certificates for Mathlib's results.** A result linked to Mathlib with match `same`
   or `general` is flagged certified today on the strength of the reviewed link. With
   the library it also gets a certificate: its statement file states it in ModernMath's
@@ -336,7 +338,7 @@ line:
 * **After a merge**, the ModernMath declaration is removed, its uses point to
   Mathlib's, the statement's link becomes a link to Mathlib (match `same`), and the
   certificate is issued again at the Mathlib commit that contains it. The sites then
-  show Mathlib's code, with its new copyright notice and authors.
+  link to Mathlib's code, where its new copyright notice and authors are.
 
 ## Exporting to Tau Ceti as roadmaps
 

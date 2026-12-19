@@ -1,9 +1,10 @@
 """Find the declarations linked in formal/links/ in a checkout of a Lean library,
-and write formal/data/<source>.json: for each, its file and lines, its module, its
-docstring, its statement and its full code (docstring, attributes, statement and
-proof or definition) as written in the source, and the file's copyright notice and
-authors. This is what ModernMath reproduces of the library, with that
-notice, under the library's licence (formal/sources.yaml).
+and write formal/data/<source>.json: for each, where it is (its file, its module, the
+line of its name and the lines of its code), its kind, Mathlib's own cross-references
+(@[wikidata ...], @[stacks ...]) and, for Mathlib, the entries of its lists of
+theorems that name it. ModernMath copies none of the library's code: the sites link to
+the declaration's documentation and to its source at the pinned commit
+(formal/sources.yaml), from these locations.
 
     git clone --filter=blob:none --sparse https://github.com/leanprover-community/mathlib4 m
     git -C m checkout <commit in formal/sources.yaml>
@@ -12,9 +13,11 @@ notice, under the library's licence (formal/sources.yaml).
     python3 formal/tools/locate.py m <source>   # another Lean library of sources.yaml
 
 It reads the source as text: it follows `namespace` and `section`, and finds a
-declaration by the name it is declared with. The Lean extraction
-(formal/lean/, run by .github/workflows/formal.yml) adds what needs Lean itself:
-the full signature, the axioms the proof uses, and the dependencies.
+declaration by the name it is declared with. The lists of theorems (docs/100.yaml and
+docs/1000.yaml) are read from the checkout's commit with `git show`, so the sparse
+checkout need not include them. The Lean extraction (formal/lean/, run by
+.github/workflows/formal.yml) adds what needs Lean itself: the axioms the proof uses,
+and the dependencies.
 """
 import json
 import re
@@ -155,11 +158,41 @@ def excerpt(lines, i):
     return doc, stmt, last, attrs, first
 
 
+NOTE = ("Where the declarations linked in formal/links/ are in the source of {name} at this "
+        "commit, for the links to them; ModernMath copies none of their code.")
+
+
 def header(lines):
     text = "\n".join(lines[:12])
     c = re.search(r"Copyright \(c\) (.*?)\.? All rights reserved", text)
     a = re.search(r"Authors?: (.*)", text)
     return (c.group(1).strip() if c else ""), (a.group(1).strip() if a else "")
+
+
+def list_entries(texts):
+    """The entries of a library's lists of theorems that name a declaration:
+    decl -> [[list, id, title]], from texts, list name -> the YAML text of the list
+    (Mathlib's docs/100.yaml and docs/1000.yaml)."""
+    import yaml
+    out = {}
+    for name, text in texts.items():
+        for key, entry in (yaml.safe_load(text) or {}).items():
+            entry = entry or {}
+            decls = entry.get("decls") or entry.get("decl") or []
+            for d in decls if isinstance(decls, list) else [decls]:
+                out.setdefault(d, []).append([name, str(key), entry.get("title", "")])
+    return out
+
+
+def lists_at(repo, src):
+    """list_entries() of the lists of src (formal/sources.yaml, key lists), read from the
+    commit of the checkout repo."""
+    texts = {}
+    for name in src.get("lists") or {}:
+        texts[name] = subprocess.run(["git", "-C", str(repo), "show", f"HEAD:docs/{name}.yaml"],
+                                     capture_output=True, text=True, encoding="utf-8",
+                                     check=True).stdout
+    return list_entries(texts)
 
 
 def main():
@@ -180,18 +213,18 @@ def main():
     files = [f for f in subprocess.run(["grep", "-rlwE", "--include=*.lean", "|".join(re.escape(s) for s in shorts), top],
                                       cwd=repo, capture_output=True, text=True).stdout.split()
              if "/.lake/" not in f]
+    listed = lists_at(repo, src)
     found = {}
     for rel in sorted(files):
         lines, decls = declarations(repo / rel)
         for full, kind, i, exported in decls:
             if full in wanted and full not in found:
-                doc, stmt, end, attrs, first = excerpt(lines, i)
-                copyright_, authors = header(lines)
+                _, _, end, attrs, first = excerpt(lines, i)
                 rel = rel.removeprefix("./")
                 found[full] = dict(file=rel, module=rel[:-5].replace("/", "."), line=i + 1,
-                                   end=end + 1, start=first + 1, kind=kind, doc=doc, statement=stmt,
-                                   code="\n".join(lines[first:end + 1]).rstrip(),
-                                   copyright=copyright_, authors=authors)
+                                   end=end + 1, start=first + 1, kind=kind)
+                if full in listed:
+                    found[full]["lists"] = listed[full]
                 # Mathlib's own cross-references: @[wikidata Q...] and @[stacks TAG].
                 wd = re.findall(r"\bwikidata\s+(Q\d+)", attrs)
                 st = re.findall(r"\bstacks\s+([0-9A-Z]{4})", attrs)
@@ -202,9 +235,7 @@ def main():
                 if not exported:
                     found[full]["exported"] = False
     missing = [w for w in wanted if w not in found]
-    out = dict(source=name, commit=src["commit"],
-               note=f"Excerpts of {src['name']} ({src['repository']}), {src['licence']}; "
-                    "each with its file's copyright notice.",
+    out = dict(source=name, commit=src["commit"], note=NOTE.format(name=src["name"]),
                declarations={k: found[k] for k in sorted(found)})
     path = formal.FORMAL / "data" / f"{name}.json"
     path.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n")

@@ -3,12 +3,14 @@
     formal/sources.yaml        the libraries and lists, each pinned to a commit
     formal/links/<area>.yaml   for statements of an area, the declarations that
                                formalise them, checked by hand (see README.md)
-    formal/data/<source>.json  what ModernMath reproduces of those declarations
-                               (written by locate.py and by the Lean extraction)
+    formal/data/<source>.json  where those declarations are in their library, for the
+                               links to them, and what Lean says of them (axioms,
+                               dependencies); written by locate.py and by the Lean
+                               extraction. ModernMath copies none of their code.
     formal/lean/ModernMath     ModernMath's own Lean code (source "modernmath"), read
                                as it is, with its reviews (formal/reviews.yaml, through
                                ledger.py) and its way upstream (formal/upstream.yaml)
-    formal/vendor/             unmodified copies of the lists, with their licences
+    formal/vendor/1000-plus/   the 1000+ theorems data (public domain)
     _certificates/             the certificates of ModernMath's Lean proofs, fetched by
                                the build of the site from the branch formal-data, where
                                .github/workflows/certify.yml writes them (another folder
@@ -237,18 +239,6 @@ def status(label_links):
     return next((m for m in order if m in found), None)
 
 
-def lists():
-    """Mathlib's lists of theorems: decl -> [(list, id, title)]."""
-    out = {}
-    for name in ("100", "1000"):
-        doc = yaml.safe_load((FORMAL / "vendor" / "mathlib" / "docs" / f"{name}.yaml").read_text())
-        for key, entry in doc.items():
-            decls = entry.get("decls") or entry.get("decl") or []
-            for d in decls if isinstance(decls, list) else [decls]:
-                out.setdefault(d, []).append((name, str(key), entry.get("title", "")))
-    return out
-
-
 def thousand_plus():
     return json.loads((FORMAL / "vendor" / "1000-plus" / "theorems.json").read_text())
 
@@ -263,13 +253,10 @@ def source_url(src, info):
 
 
 def code_of(info):
-    """The Lean code of a declaration as written in its library: the full code when
-    tools/locate.py has read it (docstring, attributes, statement and proof or
-    definition), else the docstring and the statement."""
-    if info.get("code"):
-        return info["code"]
-    text = f"/-- {info['doc']} -/\n" if info.get("doc") else ""
-    return text + info.get("statement", "")
+    """The Lean code of a declaration of ModernMath's own library, as ledger.py reads it
+    (docstring, attributes, statement and proof or definition). The code of Mathlib and
+    Tau Ceti is not copied, so their declarations have none: the sites link to it."""
+    return info.get("code", "")
 
 
 def highlighted(code):
@@ -337,7 +324,6 @@ class Formal:
         self.sources = sources()
         self.links = links()
         self.data = data()
-        self.lists = lists()
         self.thousand = thousand_plus()
 
     def labels_of(self, source, decl):
@@ -421,11 +407,12 @@ class Formal:
         return out
 
     def listed(self, decls):
-        """Entries of Mathlib's lists naming one of decls: [(list, id, title, url)]."""
+        """Entries of Mathlib's lists of theorems naming one of decls, as locate.py read
+        them at the pinned commit: [(list, id, title, url)]."""
         seen, out = set(), []
         src = self.sources["mathlib"]
         for d in decls:
-            for name, key, title in self.lists.get(d, []):
+            for name, key, title in self.info("mathlib", d).get("lists", []):
                 if (name, key) not in seen:
                     seen.add((name, key))
                     out.append((name, key, title, src["lists"][name].format(id=key)))

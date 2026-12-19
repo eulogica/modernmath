@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """The ledger of ModernMath's Lean code, by provenance and human review: formal/LEDGER.md.
 
-Every declaration of Lean code that ModernMath contains or shows is in one of two groups:
+Every declaration of Lean code that ModernMath contains or links to is in one of two groups:
 
   1. native to ModernMath (formal/lean/ModernMath), and not reviewed by a person;
   2. native to ModernMath and reviewed by a person; or imported from Mathlib, whose code
@@ -9,11 +9,12 @@ Every declaration of Lean code that ModernMath contains or shows is in one of tw
      ModernMath accepts without review, as it accepts Mathlib's (LEAN-PLAN.md, "Decided").
 
 The declarations are: the Mathlib and Tau Ceti declarations that formal/links/ links to
-statements of ModernMath (their code is in formal/data/<source>.json), and every
-declaration of the library in formal/lean/ModernMath. A review is recorded in
-formal/reviews.yaml by the person who made it. It covers the declaration's code as it
-was then: the SHA-256 of that code is part of the record, so a declaration that has
-changed since its review is back in group 1 until it is reviewed again.
+statements of ModernMath (whose code ModernMath does not copy: formal/data/<source>.json
+says where it is), and every declaration of the library in formal/lean/ModernMath. A
+review is recorded in formal/reviews.yaml by the person who made it. It covers the
+declaration's code as it was then: the SHA-256 of that code is part of the record, so a
+declaration that has changed since its review is back in group 1 until it is reviewed
+again.
 
 Usage:
   python3 formal/tools/ledger.py            write formal/LEDGER.md and formal/ledger.json
@@ -82,7 +83,7 @@ def imported():
                     info = data.get(l["source"], {}).get("declarations", {}).get(d, {})
                     by_decl[key] = dict(decl=d, source=l["source"], file=info.get("file", ""),
                                         kind=info.get("kind", ""), line=info.get("line"),
-                                        code=info.get("code", ""), labels=[])
+                                        code="", labels=[])
                 by_decl[key]["labels"].append(label)
     for v in by_decl.values():
         v["labels"] = sorted(set(v["labels"]))
@@ -136,8 +137,8 @@ def rows(items, group):
 HEAD = """# Ledger of ModernMath's Lean code
 
 This file is written by `formal/tools/ledger.py`; do not edit it by hand. It sorts every
-declaration of Lean code that ModernMath contains or shows by provenance and human
-review:
+declaration of Lean code that ModernMath contains or links to by provenance and human
+review (ModernMath copies no code of Mathlib or Tau Ceti: it links to it):
 
 1. **Not reviewed by a person:** native to ModernMath (the library in
    `formal/lean/ModernMath`), with no current review in `formal/reviews.yaml`.
