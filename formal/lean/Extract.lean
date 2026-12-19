@@ -3,7 +3,6 @@ What ModernMath reads from Mathlib with Lean itself (see formal/README.md).
 
 For each declaration named in `decls.txt` (one per line: the declarations that
 formal/links/ links to statements of the encyclopaedia), write to `out.json`:
-* `signature`: the declaration as Lean prints it, with all its arguments;
 * `axioms`: the axioms its definition or proof rests on (as `#print axioms`);
 * `uses_linked`: the other declarations of `decls.txt` that it depends on,
   directly or through any other declarations;
@@ -88,14 +87,12 @@ def main : MetaM Unit := do
     match env.find? n with
     | none => missing := missing.push n.toString
     | some c =>
-      let sig ← PrettyPrinter.ppSignature n
       let axioms ← collectAxioms n
       let linked ← reach env cache targets n
       let direct := (refs env c).foldl (fun (acc : Array Name) m =>
         if named env m && !acc.contains m && m != n then acc.push m else acc) #[]
       entries := entries.push (n.toString, Json.mkObj [
         ("lean_kind", Json.str (kindOf c)),
-        ("signature", Json.str (toString sig.fmt)),
         ("axioms", toJson (axioms.map (·.toString))),
         ("uses_linked", toJson (linked.map (·.toString))),
         ("uses", toJson ((direct.extract 0 80).map (·.toString)))])

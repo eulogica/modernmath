@@ -1,7 +1,8 @@
-# The formal libraries and lists that ModernMath points to, and from which it
-# reproduces data (statements, docstrings, locations, dependencies) with credit.
-# See formal/README.md. Each library is pinned to one commit: the links in
-# formal/links/ were checked against it, and formal/data/ was extracted from it.
+# The formal libraries and lists that ModernMath points to. It copies none of their
+# code: formal/data/ records where the linked declarations are (for the links to their
+# documentation and source) and what Lean says of them. See formal/README.md. Each
+# library is pinned to one commit: the links in formal/links/ were checked against it,
+# and formal/data/ was extracted from it.
 # To move to a newer commit, change it here, run formal/tools/locate.py (and
 # the Lean extraction workflow), and check the links again (formal/tools/check.py).
 
@@ -17,7 +18,7 @@ mathlib:
   lean: leanprover/lean4:v4.37.0-rc1
   licence: Apache License 2.0
   licence_url: https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/LICENSE
-  copyright: each file's own notice (shown with every reproduced statement)
+  copyright: each file's own notice, in the source file that every declaration links to
   docs: https://leanprover-community.github.io/mathlib4_docs/find/#doc/{decl}
   source: https://github.com/leanprover-community/mathlib4/blob/{commit}/{file}#L{line}-L{end}
   lists:
@@ -37,7 +38,7 @@ tauceti:
   mathlib: 9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52
   licence: Apache License 2.0
   licence_url: https://github.com/TauCetiProject/TauCeti/blob/860c6c9a179f1e0b50ebf0c325d8c7ae5242a0f1/LICENSE
-  copyright: each file's own notice (shown with every reproduced statement)
+  copyright: each file's own notice, in the source file that every declaration links to
   docs: https://taucetiproject.github.io/TauCeti/docs/find/#doc/{decl}
   source: https://github.com/TauCetiProject/TauCeti/blob/{commit}/{file}#L{line}-L{end}
 

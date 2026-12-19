@@ -3,9 +3,10 @@
 ModernMath points to formal proofs of its statements in public libraries of
 formalised mathematics, above all [Mathlib](https://github.com/leanprover-community/mathlib4)
 for the Lean proof assistant. It does not copy their code onto the pages: it links
-to it, at the commit pinned in `sources.yaml`. This folder holds the links and the
-data read from the libraries (locations, statements, axioms, dependencies), which the
-tools use to point to the code and to draw the proof trees. The site shows them:
+to it, at the commit pinned in `sources.yaml`, and keeps no copy of it, nor of any of
+their files. This folder holds the links and what is read from the libraries for them
+(where each declaration is, the axioms it rests on, its dependencies), which the tools
+use to point to the code and to draw the proof trees. The site shows them:
 
 * below each linked statement, in the folded box of its links, a line **Lean** names
   the declarations, says how they relate to the statement, and links to their
@@ -28,9 +29,8 @@ tools use to point to the code and to draw the proof trees. The site shows them:
 |---|---|
 | `sources.yaml` | the libraries (Mathlib, Tau Ceti) and lists used, each pinned to a commit, with its licence; and ModernMath's own library (`modernmath`), read from this repository |
 | `links/<area>.yaml` | for statements of the entries of an area, the declarations that formalise them, checked by hand |
-| `data/mathlib.json` | the code of the linked declarations as written in Mathlib's source at the pinned commit, with their files, lines, docstrings, copyright notices and authors (`tools/locate.py`) |
-| `data/mathlib-lean.json` | what Lean itself says about them: full signature, axioms, dependencies (`lean/Extract.lean`) |
-| `vendor/mathlib/` | Mathlib's lists of theorems (`docs/100.yaml`, `1000.yaml`, `overview.yaml`, `undergrad.yaml`), unmodified, with Mathlib's licence |
+| `data/<source>.json` | where the linked declarations of Mathlib (`mathlib.json`) and Tau Ceti (`tauceti.json`) are at the pinned commit: file, module and lines, for the links to their source; their kind; Mathlib's `@[wikidata]` and `@[stacks]` tags; and the entries of Mathlib's lists of theorems that name them (`tools/locate.py`). No code, docstring or file notice: those stay in the library |
+| `data/mathlib-lean.json` | what Lean itself says about them: kind, axioms, dependencies (`lean/Extract.lean`) |
 | `vendor/1000-plus/` | the [1000+ theorems](https://1000-plus.github.io) data (public domain), compacted to one JSON file |
 | `tools/` | `formal.py` (read by the site tools), `locate.py`, `check.py`, `suggest.py`, `lean_data.py`, `certify.py`, `ledger.py` |
 | `lean/` | a Lake project that depends on Mathlib at the pinned commit: the extraction script, and ModernMath's own Lean library (`lean/ModernMath`: definitions, statement files and proof files, with `lean/comparator/`), under the Apache License 2.0 (`lean/LICENSE`) |
@@ -205,7 +205,8 @@ a checkout of Tau Ceti at the commit pinned in `sources.yaml`:
     git -C t checkout <commit in formal/sources.yaml>
     python3 formal/tools/locate.py t tauceti
 
-Both sites then show its code, folded under the statement, with Tau Ceti's notice.
+Both sites then link to its documentation and to its source at that commit, as for
+Mathlib.
 The Lean library imports Tau Ceti at that commit, with Mathlib at the commit of Tau
 Ceti's `lake-manifest.json`, so that both are compiled against the same Mathlib
 (`lean/lakefile.toml`; LEAN-PLAN.md, "Importing Mathlib and Tau Ceti"). LEAN-PLAN.md also
@@ -217,17 +218,20 @@ roadmaps.
 Another Lean library, for instance the formalisation project behind a blueprint,
 is added to `sources.yaml` with `kind: lean`, its repository, commit, licence and
 the patterns of its documentation and source links. Its links name it in
-`source:`, and `tools/locate.py <checkout> <source>` reads its declarations. The
-Lean extraction reads Mathlib only, for now. Before reproducing anything from a
-library, check its licence and say it in `sources.yaml`.
+`source:`, and `tools/locate.py <checkout> <source>` reads where its declarations are.
+The Lean extraction reads Mathlib only, for now. As for Mathlib, nothing of the library
+is copied into ModernMath; say its licence in `sources.yaml` all the same.
 
 ## Credits and licences
 
-Mathlib is distributed under the Apache License 2.0 (`vendor/mathlib/LICENSE`).
-Each declaration reproduced here is shown on the site unmodified, with its file's
-copyright notice and authors, its lines, and the commit it was read from. The files in
-`vendor/mathlib/` are unmodified copies; `data/` holds excerpts and data derived
-from Mathlib's sources. The 1000+ theorems data are in the public domain
+ModernMath copies no code of Mathlib, Tau Ceti or any other Lean library, nor any of
+their files (Mathlib's lists of theorems included): the sites link to each declaration's
+documentation and to its source file at the pinned commit, where its copyright notice and
+authors are, and `data/` holds only where the declarations are and what Lean says of them
+(their axioms and dependencies). `tools/check.py`, run by the build, fails if code, a
+docstring, a signature or a file notice of another library comes back into `data/`, or if
+`vendor/mathlib/` does. Mathlib and Tau Ceti are distributed under the Apache License 2.0
+(`sources.yaml`). The 1000+ theorems data are in the public domain
 (`vendor/1000-plus/LICENSE`).
 
 ModernMath's own Lean code, in `lean/`, is released under the same licence, the
