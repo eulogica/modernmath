@@ -5015,3 +5015,163 @@ thm:transfer-principle:
       Filter.Product, a type different from the germs that define ℝ*, and lists the
       transfer principle for ℝ* as still to be done in Mathlib/Analysis/Real/Hyperreal.lean.
     checked: 2026-12-19
+
+def:lattice:
+  - decl: [Lattice, DistribLattice, BoundedOrder, CompleteLattice, IsCompl, BooleanAlgebra, LatticeHom]
+    match: definition
+    note: >-
+      Mathlib defines a lattice as a partial order with binary suprema and infima, and a
+      distributive lattice by the law (a ⊔ b) ⊓ (a ⊔ c) ≤ a ⊔ b ⊓ c, which is equivalent
+      to the one in the entry. A bounded order has a least and a greatest element, IsCompl
+      says that two elements are complements, and a Boolean algebra is a distributive
+      lattice with a complement operation, which also carries an implication and a
+      difference.
+    checked: 2026-12-19
+
+def:heyting-algebra:
+  - decl: [HeytingAlgebra, GeneralizedHeytingAlgebra, le_himp_iff, himp_bot]
+    match: definition
+    note: >-
+      Mathlib's Heyting algebra is a lattice with a greatest element, an implication himp
+      (written ⇨) with le_himp_iff, a least element and a pseudocomplement compl with
+      himp_bot: a ⇨ ⊥ = aᶜ. The greatest element is part of the structure, whereas the
+      entry derives it in Proposition~\ref{prop:heyting-adjunction}.
+    checked: 2026-12-19
+
+prop:heyting-adjunction:
+  - decl: [le_himp_iff, inf_himp_le, le_compl_iff_disjoint_right, himp_self, himp_eq_top_iff, gc_inf_himp, GaloisConnection.isLUB_l_image, GeneralizedHeytingAlgebra.toDistribLattice]
+    match: general
+    note: >-
+      le_himp_iff and inf_himp_le give (1); the uniqueness of the implication follows from
+      them. himp_self and himp_eq_top_iff are (2). gc_inf_himp says that a ⊓ · is left
+      adjoint to a ⇨ ·, and isLUB_l_image, that a left adjoint preserves least upper
+      bounds, which is (3); toDistribLattice is the distributivity of a Heyting algebra.
+    checked: 2026-12-19
+
+prop:implication-rules:
+  - decl: [le_himp, inf_himp_self, top_himp, himp_top, bot_himp, himp_inf_distrib, sup_himp_distrib, himp_himp, himp_triangle, himp_le_himp]
+    match: same
+    note: >-
+      Each rule is one of the declarations; (a ⇒ b) ∧ b = b in (1) is le_himp written as
+      an equality.
+    checked: 2026-12-19
+
+prop:pseudocomplement-rules:
+  - decl: [inf_compl_self, compl_bot, compl_top, compl_anti, le_compl_compl, compl_compl_compl, compl_sup, compl_sup_compl_le, compl_sup_le_himp, compl_compl_inf_distrib, compl_compl_himp_distrib]
+    match: same
+    note: >-
+      Each rule is one of the declarations; compl_anti says that the pseudocomplement
+      reverses the order.
+    checked: 2026-12-19
+
+prop:heyting-examples:
+  - decl: [BooleanAlgebra.toBiheytingAlgebra, himp_eq, LinearOrder.toBiheytingAlgebra, Pi.instHeytingAlgebra, Prod.instHeytingAlgebra]
+    match: same
+    note: >-
+      In Mathlib a Boolean algebra is a bi-Heyting algebra, with x ⇨ y = y ⊔ xᶜ (himp_eq).
+      LinearOrder.toBiheytingAlgebra makes a bounded linear order a bi-Heyting algebra with
+      the implication and the pseudocomplement of (2). The product of a family is
+      Pi.instHeytingAlgebra, and Prod.instHeytingAlgebra treats two factors.
+    checked: 2026-12-19
+
+thm:boolean-heyting:
+  - decl: [BooleanAlgebra.ofRegular, Heyting.isRegular_of_boolean, sup_compl_eq_top, himp_eq]
+    match: partial
+    note: >-
+      BooleanAlgebra.ofRegular makes a Heyting algebra in which every a ⊔ aᶜ is regular a
+      Boolean algebra with the same pseudocomplement, which gives (1) from (2) or from (3).
+      In a Boolean algebra, isRegular_of_boolean, sup_compl_eq_top and himp_eq give (2),
+      (3) and a ⇒ b = ¬a ∨ b. Mathlib does not state that every complement of a is ¬a in
+      a Heyting algebra.
+    checked: 2026-12-19
+
+def:frame:
+  - decl: [Order.Frame.MinimalAxioms, Order.Frame]
+    match: definition
+    note: >-
+      Order.Frame.MinimalAxioms is the definition of the entry, with the infinite
+      distributive law stated for subsets. Order.Frame, the class that Mathlib uses, is a
+      complete lattice with the structure of a Heyting algebra; the two agree by
+      Theorem~\ref{thm:frame-heyting}.
+    checked: 2026-12-19
+
+thm:frame-heyting:
+  - decl: [inf_sSup_eq, Order.Frame.MinimalAxioms.of, Order.Frame.ofMinimalAxioms, himp_eq_sSup]
+    match: same
+    note: >-
+      A frame of Mathlib (Order.Frame) is a complete Heyting algebra, and the frames of the
+      entry are Order.Frame.MinimalAxioms (Definition~\ref{def:frame}), so the equivalence
+      is stated as two constructions. inf_sSup_eq is the infinite distributive law in a
+      complete Heyting algebra, and MinimalAxioms.of packages it. Conversely,
+      Order.Frame.ofMinimalAxioms makes a complete lattice with that law a Heyting algebra
+      with a ⇨ b = sSup {c | c ⊓ a ≤ b}, and himp_eq_sSup gives this formula for the
+      implication of every complete Heyting algebra.
+    checked: 2026-12-19
+
+cor:finite-distributive-heyting:
+  - decl: [Fintype.toBoundedOrder, Fintype.toCompleteDistribLattice]
+    match: same
+    note: >-
+      A finite nonempty lattice is bounded (toBoundedOrder), and a finite bounded
+      distributive lattice is a complete distributive lattice (toCompleteDistribLattice),
+      which in Mathlib is in particular a frame, hence a complete Heyting algebra.
+    checked: 2026-12-19
+
+thm:open-sets-heyting:
+  - decl: [TopologicalSpace.Opens, TopologicalSpace.Opens.instFrame, TopologicalSpace.Opens.coe_himp, TopologicalSpace.Opens.coe_compl_eq_interior_compl, interior_compl]
+    match: same
+    note: >-
+      Opens X is the lattice of open sets, a frame by instFrame. coe_himp says that U ⇨ V
+      is the interior of U ⇨ V computed among sets, which is (X ∖ U) ∪ V;
+      coe_compl_eq_interior_compl gives ¬U, and interior_compl that the interior of the
+      complement is the complement of the closure. The joins and meets of families are
+      given by the lattice structure of Opens X.
+    checked: 2026-12-19
+
+def:heyting-homomorphism:
+  - decl: [HeytingHom, HeytingHomClass, map_compl]
+    match: definition
+    note: >-
+      A HeytingHom is a lattice homomorphism that preserves ⊥ and ⇨; the class
+      HeytingHomClass has the field map_himp, and map_compl says that such a map
+      preserves the pseudocomplement.
+    checked: 2026-12-19
+
+def:regular-element:
+  - decl: [Heyting.IsRegular, Heyting.Regular]
+    match: definition
+    note: >-
+      IsRegular a says aᶜᶜ = a, and Regular α is the type of the regular elements.
+    checked: 2026-12-19
+
+thm:regular-boolean:
+  - decl: [Heyting.isRegular_bot, Heyting.isRegular_top, Heyting.isRegular_compl, Heyting.IsRegular.inf, Heyting.IsRegular.himp, Heyting.Regular.gi, Heyting.Regular.toRegular, Heyting.Regular.coe_inf, Heyting.Regular.coe_sup, Heyting.Regular.coe_himp, Heyting.Regular.coe_compl, compl_compl_inf_distrib, compl_compl_himp_distrib]
+    match: partial
+    note: >-
+      The first five declarations give (1), except that IsRegular.himp asks that both a
+      and b be regular. gi is the Galois insertion of (2), with toRegular, the map
+      a ↦ aᶜᶜ, as its lower adjoint. Mathlib makes Regular α a Boolean algebra through an
+      unnamed instance, whose operations are those of (3) by coe_inf, coe_sup, coe_himp
+      and coe_compl. With compl_compl_inf_distrib and compl_compl_himp_distrib, toRegular
+      preserves meets and implications, but Mathlib does not state (4) as a homomorphism
+      of Heyting algebras.
+    checked: 2026-12-19
+
+def:lattice-filter:
+  - decl: [Order.PFilter, Order.PFilter.IsPrime]
+    match: definition
+    note: >-
+      A PFilter is a nonempty, downward directed and upward closed subset, which in a
+      lattice is the same as a filter of the entry. A PFilter is prime (IsPrime) if its
+      complement is an ideal, which in a lattice means that it is a prime filter.
+    checked: 2026-12-19
+
+lem:prime-filter:
+  - decl: [DistribLattice.prime_ideal_of_disjoint_filter_ideal, Order.Ideal.IsPrime.toPrimePair, Order.Ideal.PrimePair.F_isPrime]
+    match: general
+    note: >-
+      In a distributive lattice, an ideal I disjoint from a filter F is contained in a prime
+      ideal disjoint from F. Applied to the principal filter of a and the principal ideal of
+      b, it gives a prime ideal that contains b and not a, whose complement is a prime filter
+      by toPrimePair and F_isPrime.
+    checked: 2026-12-19
