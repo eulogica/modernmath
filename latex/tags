@@ -6158,3 +6158,16 @@ H5SG thm:nonisomorphic-generators
 93KY ex:presburger-definable-sets
 93KZ rem:presburger-decidable
 H5SH sec:relative-lengths-cartan-pairs
+H5SI sec:positive-contractions
+H5SJ def:positive-contraction
+H5SK thm:fixed-space-lattice
+H5SL ex:fixed-space-not-sublattice
+H5SM lem:bounded-functions-lattice
+H5SN def:character-eigenspace
+H5SO prop:bounded-trajectories
+H5SP lem:phase-powers
+H5SQ thm:peripheral-dimension
+H5SR def:c0-semigroup
+H5SS cor:peripheral-eigenvalues
+H5ST cor:order-continuous-power-bounded
+H5SU ex:peripheral-eigenvalues-fail
