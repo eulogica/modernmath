@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 22 | 22 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 2904 | 62 | 0 | 2966 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 2970 | 62 | 0 | 3032 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -67,6 +67,40 @@ group.
 | `AddMonoidHom.continuous_extension` | Mathlib | theorem | `Mathlib/Topology/Algebra/GroupCompletion.lean`, line 235 | `thm:raikov-completion` | Mathlib |  |
 | `AddMonoidHom.extension` | Mathlib | def | `Mathlib/Topology/Algebra/GroupCompletion.lean`, line 218 | `thm:raikov-completion`, `thm:weil-completion` | Mathlib |  |
 | `AddMonoidHom.extension_coe` | Mathlib | theorem | `Mathlib/Topology/Algebra/GroupCompletion.lean`, line 230 | `thm:raikov-completion` | Mathlib |  |
+| `ArchimedeanClass.FiniteElement` | Mathlib | def | `Mathlib/Algebra/Order/Ring/StandardPart.lean`, line 49 | `def:infinitesimal`, `prop:finite-elements` | Mathlib |  |
+| `ArchimedeanClass.FiniteElement.isUnit_iff_mk_eq_zero` | Mathlib | theorem | `Mathlib/Algebra/Order/Ring/StandardPart.lean`, line 102 | `prop:finite-elements` | Mathlib |  |
+| `ArchimedeanClass.FiniteElement.not_isUnit_iff_mk_pos` | Mathlib | theorem | `Mathlib/Algebra/Order/Ring/StandardPart.lean`, line 99 | `prop:finite-elements` | Mathlib |  |
+| `ArchimedeanClass.FiniteResidueField` | Mathlib | def | `Mathlib/Algebra/Order/Ring/StandardPart.lean`, line 123 | `prop:finite-residue-field` | Mathlib |  |
+| `ArchimedeanClass.FiniteResidueField.mk` | Mathlib | def | `Mathlib/Algebra/Order/Ring/StandardPart.lean`, line 148 | `prop:finite-residue-field` | Mathlib |  |
+| `ArchimedeanClass.FiniteResidueField.mk_eq_mk` | Mathlib | theorem | `Mathlib/Algebra/Order/Ring/StandardPart.lean`, line 161 | `prop:finite-residue-field` | Mathlib |  |
+| `ArchimedeanClass.FiniteResidueField.mk_le_mk` | Mathlib | theorem | `Mathlib/Algebra/Order/Ring/StandardPart.lean`, line 174 | `prop:finite-residue-field` | Mathlib |  |
+| `ArchimedeanClass.FiniteResidueField.ofArchimedean` | Mathlib | def | `Mathlib/Algebra/Order/Ring/StandardPart.lean`, line 235 | `prop:finite-residue-field` | Mathlib |  |
+| `ArchimedeanClass.FiniteResidueField.ofArchimedean_injective` | Mathlib | theorem | `Mathlib/Algebra/Order/Ring/StandardPart.lean`, line 253 | `prop:finite-residue-field` | Mathlib |  |
+| `ArchimedeanClass.addValuation` | Mathlib | def | `Mathlib/Algebra/Order/Ring/Archimedean.lean`, line 132 | `def:infinitesimal`, `prop:finite-elements` | Mathlib |  |
+| `ArchimedeanClass.exists_nat_ge_of_mk_nonneg` | Mathlib | theorem | `Mathlib/Algebra/Order/Ring/Archimedean.lean`, line 209 | `prop:finite-elements` | Mathlib |  |
+| `ArchimedeanClass.lt_of_lt_stdPart` | Mathlib | theorem | `Mathlib/Algebra/Order/Ring/StandardPart.lean`, line 421 | `prop:standard-part-rules` | Mathlib |  |
+| `ArchimedeanClass.mk_eq_zero_of_archimedean` | Mathlib | theorem | `Mathlib/Algebra/Order/Ring/Archimedean.lean`, line 144 | `prop:archimedean-infinitesimals` | Mathlib |  |
+| `ArchimedeanClass.mk_inv` | Mathlib | theorem | `Mathlib/Algebra/Order/Ring/Archimedean.lean`, line 292 | `prop:archimedean-infinitesimals`, `prop:finite-elements` | Mathlib |  |
+| `ArchimedeanClass.mk_mul` | Mathlib | theorem | `Mathlib/Algebra/Order/Ring/Archimedean.lean`, line 78 | `prop:finite-elements` | Mathlib |  |
+| `ArchimedeanClass.mk_one` | Mathlib | theorem | `Mathlib/Algebra/Order/Ring/Archimedean.lean`, line 59 | `def:infinitesimal` | Mathlib |  |
+| `ArchimedeanClass.mk_ratCast` | Mathlib | theorem | `Mathlib/Algebra/Order/Ring/Archimedean.lean`, line 325 | `prop:finite-elements` | Mathlib |  |
+| `ArchimedeanClass.mk_ratCast_nonneg` | Mathlib | theorem | `Mathlib/Algebra/Order/Ring/Archimedean.lean`, line 328 | `prop:finite-elements` | Mathlib |  |
+| `ArchimedeanClass.mk_sub_pos_iff` | Mathlib | theorem | `Mathlib/Algebra/Order/Ring/StandardPart.lean`, line 411 | `thm:standard-part` | Mathlib |  |
+| `ArchimedeanClass.mk_sub_stdPart_pos` | Mathlib | theorem | `Mathlib/Algebra/Order/Ring/StandardPart.lean`, line 418 | `thm:standard-part` | Mathlib |  |
+| `ArchimedeanClass.ofArchimedean_stdPart` | Mathlib | theorem | `Mathlib/Algebra/Order/Ring/StandardPart.lean`, line 396 | `prop:finite-residue-field` | Mathlib |  |
+| `ArchimedeanClass.stdPart` | Mathlib | def | `Mathlib/Algebra/Order/Ring/StandardPart.lean`, line 274 | `thm:standard-part` | Mathlib |  |
+| `ArchimedeanClass.stdPart_add` | Mathlib | theorem | `Mathlib/Algebra/Order/Ring/StandardPart.lean`, line 335 | `prop:standard-part-rules` | Mathlib |  |
+| `ArchimedeanClass.stdPart_div` | Mathlib | theorem | `Mathlib/Algebra/Order/Ring/StandardPart.lean`, line 365 | `prop:standard-part-rules` | Mathlib |  |
+| `ArchimedeanClass.stdPart_eq_sInf` | Mathlib | theorem | `Mathlib/Algebra/Order/Ring/StandardPart.lean`, line 450 | `thm:standard-part` | Mathlib |  |
+| `ArchimedeanClass.stdPart_eq_sSup` | Mathlib | theorem | `Mathlib/Algebra/Order/Ring/StandardPart.lean`, line 468 | `thm:standard-part` | Mathlib |  |
+| `ArchimedeanClass.stdPart_eq_zero` | Mathlib | theorem | `Mathlib/Algebra/Order/Ring/StandardPart.lean`, line 285 | `prop:standard-part-rules` | Mathlib |  |
+| `ArchimedeanClass.stdPart_inv` | Mathlib | theorem | `Mathlib/Algebra/Order/Ring/StandardPart.lean`, line 321 | `prop:standard-part-rules` | Mathlib |  |
+| `ArchimedeanClass.stdPart_le_of_le` | Mathlib | theorem | `Mathlib/Algebra/Order/Ring/StandardPart.lean`, line 433 | `prop:standard-part-rules` | Mathlib |  |
+| `ArchimedeanClass.stdPart_map_real` | Mathlib | theorem | `Mathlib/Algebra/Order/Ring/StandardPart.lean`, line 388 | `prop:standard-part-rules` | Mathlib |  |
+| `ArchimedeanClass.stdPart_monotoneOn` | Mathlib | theorem | `Mathlib/Algebra/Order/Ring/StandardPart.lean`, line 298 | `prop:standard-part-rules` | Mathlib |  |
+| `ArchimedeanClass.stdPart_mul` | Mathlib | theorem | `Mathlib/Algebra/Order/Ring/StandardPart.lean`, line 360 | `prop:standard-part-rules` | Mathlib |  |
+| `ArchimedeanClass.stdPart_neg` | Mathlib | theorem | `Mathlib/Algebra/Order/Ring/StandardPart.lean`, line 314 | `prop:standard-part-rules` | Mathlib |  |
+| `ArchimedeanClass.stdPart_nonneg` | Mathlib | theorem | `Mathlib/Algebra/Order/Ring/StandardPart.lean`, line 401 | `prop:standard-part-rules` | Mathlib |  |
 | `BaireMeasurableSet` | Mathlib | def | `Mathlib/Topology/Baire/BaireMeasurable.lean`, line 88 | `def:baire-property` | Mathlib |  |
 | `BaireMeasurableSet.compl` | Mathlib | theorem | `Mathlib/Topology/Baire/BaireMeasurable.lean`, line 107 | `prop:baire-property` | Mathlib |  |
 | `BaireMeasurableSet.iUnion` | Mathlib | theorem | `Mathlib/Topology/Baire/BaireMeasurable.lean`, line 114 | `prop:baire-property` | Mathlib |  |
@@ -577,6 +611,11 @@ group.
 | `Filter` | Mathlib | structure | `Mathlib/Order/Filter/Defs.lean`, line 75 | `def:ultrafilter` | Mathlib |  |
 | `Filter.EventuallyConst.of_antitone_of_lt_cof` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/EventuallyConst.lean`, line 49 | `prop:eventually-constant` | Mathlib |  |
 | `Filter.EventuallyConst.of_monotone_of_lt_cof` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/EventuallyConst.lean`, line 40 | `prop:eventually-constant` | Mathlib |  |
+| `Filter.Germ` | Mathlib | def | `Mathlib/Order/Filter/Germ/Basic.lean`, line 77 | `def:hyperreals` | Mathlib |  |
+| `Filter.Germ.coe_lt` | Mathlib | theorem | `Mathlib/Order/Filter/FilterProduct.lean`, line 69 | `prop:hyperreals-ordered-field` | Mathlib |  |
+| `Filter.Germ.instField` | Mathlib | instance | `Mathlib/Order/Filter/FilterProduct.lean`, line 65 | `prop:hyperreals-ordered-field` | Mathlib |  |
+| `Filter.Germ.instIsStrictOrderedRing` | Mathlib | instance | `Mathlib/Order/Filter/FilterProduct.lean`, line 95 | `prop:hyperreals-ordered-field` | Mathlib |  |
+| `Filter.Germ.instLinearOrder` | Mathlib | instance | `Mathlib/Order/Filter/FilterProduct.lean`, line 92 | `prop:hyperreals-ordered-field` | Mathlib |  |
 | `Filter.HasBasis.iInter_mul_left_eq_closure` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Pointwise.lean`, line 334 | `prop:closures-in-groups` | Mathlib |  |
 | `Filter.HasBasis.iInter_mul_right_eq_closure` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Pointwise.lean`, line 319 | `prop:closures-in-groups` | Mathlib |  |
 | `Filter.NeBot` | Mathlib | class | `Mathlib/Order/Filter/Defs.lean`, line 271 | `def:ultrafilter` | Mathlib |  |
@@ -587,8 +626,8 @@ group.
 | `Filter.eq_principal_of_finite` | Mathlib | theorem | `Mathlib/Order/Filter/Finite.lean`, line 236 | `prop:filter-generation` | Mathlib |  |
 | `Filter.generate` | Mathlib | def | `Mathlib/Order/Filter/Basic.lean`, line 170 | `prop:filter-generation` | Mathlib |  |
 | `Filter.generate_neBot_iff` | Mathlib | theorem | `Mathlib/Order/Filter/Bases/Finite.lean`, line 59 | `prop:filter-generation` | Mathlib |  |
-| `Filter.hyperfilter` | Mathlib | def | `Mathlib/Order/Filter/Ultrafilter/Basic.lean`, line 100 | `lem:ultrafilter-lemma` | Mathlib |  |
-| `Filter.hyperfilter_le_cofinite` | Mathlib | theorem | `Mathlib/Order/Filter/Ultrafilter/Basic.lean`, line 105 | `lem:ultrafilter-lemma` | Mathlib |  |
+| `Filter.hyperfilter` | Mathlib | def | `Mathlib/Order/Filter/Ultrafilter/Basic.lean`, line 100 | `def:hyperreals`, `lem:ultrafilter-lemma` | Mathlib |  |
+| `Filter.hyperfilter_le_cofinite` | Mathlib | theorem | `Mathlib/Order/Filter/Ultrafilter/Basic.lean`, line 105 | `def:hyperreals`, `lem:ultrafilter-lemma` | Mathlib |  |
 | `Filter.inter_mem_iff` | Mathlib | theorem | `Mathlib/Order/Filter/Basic.lean`, line 100 | `prop:ultrafilter-properties` | Mathlib |  |
 | `Filter.le_generate_iff` | Mathlib | theorem | `Mathlib/Order/Filter/Basic.lean`, line 179 | `prop:filter-generation` | Mathlib |  |
 | `Filter.mem_cofinite` | Mathlib | theorem | `Mathlib/Order/Filter/Cofinite.lean`, line 45 | `def:ultrafilter` | Mathlib |  |
@@ -1001,7 +1040,7 @@ group.
 | `FirstOrder.Language.Theory.typesWith` | Mathlib | def | `Mathlib/ModelTheory/Types.lean`, line 68 | `def:type-space` | Mathlib |  |
 | `FirstOrder.Language.Ultraproduct.Product.instNonempty` | Mathlib | instance | `Mathlib/ModelTheory/Ultraproducts.lean`, line 160 | `def:ultraproduct` | Mathlib |  |
 | `FirstOrder.Language.Ultraproduct.funMap_cast` | Mathlib | theorem | `Mathlib/ModelTheory/Ultraproducts.lean`, line 77 | `def:ultraproduct` | Mathlib |  |
-| `FirstOrder.Language.Ultraproduct.realize_formula_cast` | Mathlib | theorem | `Mathlib/ModelTheory/Ultraproducts.lean`, line 146 | `thm:los` | Mathlib |  |
+| `FirstOrder.Language.Ultraproduct.realize_formula_cast` | Mathlib | theorem | `Mathlib/ModelTheory/Ultraproducts.lean`, line 146 | `thm:los`, `thm:transfer-principle` | Mathlib |  |
 | `FirstOrder.Language.Ultraproduct.sentence_realize` | Mathlib | theorem | `Mathlib/ModelTheory/Ultraproducts.lean`, line 154 | `thm:los` | Mathlib |  |
 | `FirstOrder.Language.Ultraproduct.setoidPrestructure` | Mathlib | instance | `Mathlib/ModelTheory/Ultraproducts.lean`, line 49 | `lem:ultraproduct-relation` | Mathlib |  |
 | `FirstOrder.Language.Ultraproduct.term_realize_cast` | Mathlib | theorem | `Mathlib/ModelTheory/Ultraproducts.lean`, line 82 | `lem:ultraproduct-terms` | Mathlib |  |
@@ -1195,6 +1234,30 @@ group.
 | `Homeomorph.inv` | Mathlib | def | `Mathlib/Topology/Algebra/Group/ContinuousInv.lean`, line 182 | `prop:translations` | Mathlib |  |
 | `Homeomorph.mulLeft` | Mathlib | def | `Mathlib/Topology/Algebra/Group/Basic.lean`, line 54 | `prop:translations` | Mathlib |  |
 | `Homeomorph.mulRight` | Mathlib | def | `Mathlib/Topology/Algebra/Group/Basic.lean`, line 88 | `prop:translations` | Mathlib |  |
+| `Hyperreal` | Mathlib | def | `Mathlib/Analysis/Real/Hyperreal.lean`, line 45 | `def:hyperreals` | Mathlib |  |
+| `Hyperreal.archimedeanClassMk_epsilon_pos` | Mathlib | theorem | `Mathlib/Analysis/Real/Hyperreal.lean`, line 256 | `prop:omega-epsilon` | Mathlib |  |
+| `Hyperreal.archimedeanClassMk_nonneg_of_tendsto` | Mathlib | theorem | `Mathlib/Analysis/Real/Hyperreal.lean`, line 295 | `prop:hyperreal-limits` | Mathlib |  |
+| `Hyperreal.archimedeanClassMk_omega_neg` | Mathlib | theorem | `Mathlib/Analysis/Real/Hyperreal.lean`, line 218 | `prop:omega-epsilon` | Mathlib |  |
+| `Hyperreal.coeRingHom` | Mathlib | def | `Mathlib/Analysis/Real/Hyperreal.lean`, line 157 | `prop:hyperreals-ordered-field` | Mathlib |  |
+| `Hyperreal.coe_eq_coe` | Mathlib | theorem | `Mathlib/Analysis/Real/Hyperreal.lean`, line 68 | `prop:hyperreals-ordered-field` | Mathlib |  |
+| `Hyperreal.coe_le_coe` | Mathlib | theorem | `Mathlib/Analysis/Real/Hyperreal.lean`, line 128 | `prop:hyperreals-ordered-field` | Mathlib |  |
+| `Hyperreal.coe_lt_coe` | Mathlib | theorem | `Mathlib/Analysis/Real/Hyperreal.lean`, line 132 | `prop:hyperreals-ordered-field` | Mathlib |  |
+| `Hyperreal.coe_lt_omega` | Mathlib | theorem | `Mathlib/Analysis/Real/Hyperreal.lean`, line 200 | `prop:omega-epsilon` | Mathlib |  |
+| `Hyperreal.epsilon` | Mathlib | def | `Mathlib/Analysis/Real/Hyperreal.lean`, line 229 | `prop:omega-epsilon` | Mathlib |  |
+| `Hyperreal.epsilon_lt_of_pos` | Mathlib | theorem | `Mathlib/Analysis/Real/Hyperreal.lean`, line 314 | `prop:omega-epsilon` | Mathlib |  |
+| `Hyperreal.epsilon_pos` | Mathlib | theorem | `Mathlib/Analysis/Real/Hyperreal.lean`, line 244 | `prop:omega-epsilon` | Mathlib |  |
+| `Hyperreal.inv_omega` | Mathlib | theorem | `Mathlib/Analysis/Real/Hyperreal.lean`, line 236 | `prop:omega-epsilon` | Mathlib |  |
+| `Hyperreal.ofReal` | Mathlib | def | `Mathlib/Analysis/Real/Hyperreal.lean`, line 63 | `def:hyperreals` | Mathlib |  |
+| `Hyperreal.ofSeq` | Mathlib | def | `Mathlib/Analysis/Real/Hyperreal.lean`, line 182 | `def:hyperreals` | Mathlib |  |
+| `Hyperreal.ofSeq_le_ofSeq` | Mathlib | theorem | `Mathlib/Analysis/Real/Hyperreal.lean`, line 189 | `def:hyperreals` | Mathlib |  |
+| `Hyperreal.ofSeq_lt_ofSeq` | Mathlib | theorem | `Mathlib/Analysis/Real/Hyperreal.lean`, line 186 | `prop:hyperreals-ordered-field` | Mathlib |  |
+| `Hyperreal.omega` | Mathlib | def | `Mathlib/Analysis/Real/Hyperreal.lean`, line 195 | `prop:omega-epsilon` | Mathlib |  |
+| `Hyperreal.omega_pos` | Mathlib | theorem | `Mathlib/Analysis/Real/Hyperreal.lean`, line 206 | `prop:omega-epsilon` | Mathlib |  |
+| `Hyperreal.stdPart_map` | Mathlib | theorem | `Mathlib/Analysis/Real/Hyperreal.lean`, line 268 | `prop:hyperreal-limits` | Mathlib |  |
+| `Hyperreal.stdPart_of_tendsto` | Mathlib | theorem | `Mathlib/Analysis/Real/Hyperreal.lean`, line 302 | `prop:hyperreal-limits` | Mathlib |  |
+| `Hyperreal.tendsto_atTop_iff` | Mathlib | theorem | `Mathlib/Analysis/Real/Hyperreal.lean`, line 340 | `prop:hyperreal-limits` | Mathlib |  |
+| `Hyperreal.tendsto_iff_forall` | Mathlib | theorem | `Mathlib/Analysis/Real/Hyperreal.lean`, line 280 | `prop:hyperreal-limits` | Mathlib |  |
+| `Hyperreal.tendsto_ofSeq` | Mathlib | theorem | `Mathlib/Analysis/Real/Hyperreal.lean`, line 264 | `prop:hyperreal-limits` | Mathlib |  |
 | `Infinite.natEmbedding` | Mathlib | def | `Mathlib/Data/Fintype/EquivFin.lean`, line 547 | `prop:finite-cardinals` | Mathlib |  |
 | `Infinite.of_injective` | Mathlib | theorem | `Mathlib/Data/Fintype/EquivFin.lean`, line 460 | `prop:finite-cardinals` | Mathlib |  |
 | `InitialSeg` | Mathlib | structure | `Mathlib/Order/InitialSeg.lean`, line 56 | `def:well-order` | Mathlib |  |
@@ -1525,6 +1588,7 @@ group.
 | `MulAction.period_eq_minimalPeriod` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 562 | `prop:action-period` | Mathlib |  |
 | `MulAction.pow_smul_eq_iff_period_dvd` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 584 | `prop:action-period` | Mathlib |  |
 | `MulAction.zpow_smul_eq_iff_period_dvd` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 589 | `prop:action-period` | Mathlib |  |
+| `MulArchimedeanClass.mulArchimedean_of_mk_eq_mk` | Mathlib | theorem | `Mathlib/Algebra/Order/Archimedean/Class.lean`, line 505 | `prop:archimedean-infinitesimals` | Mathlib |  |
 | `Multiset.IsDershowitzMannaLT` | Mathlib | def | `Mathlib/Data/Multiset/DershowitzManna.lean`, line 46 | `cor:multiset-ordering` | Mathlib |  |
 | `Multiset.IsDershowitzMannaLT.trans` | Mathlib | lemma | `Mathlib/Data/Multiset/DershowitzManna.lean`, line 54 | `cor:multiset-ordering` | Mathlib |  |
 | `Multiset.wellFounded_isDershowitzMannaLT` | Mathlib | theorem | `Mathlib/Data/Multiset/DershowitzManna.lean`, line 165 | `cor:multiset-ordering` | Mathlib |  |
@@ -1607,6 +1671,7 @@ group.
 | `Nat.beta_unbeta_coe` | Mathlib | lemma | `Mathlib/Logic/Godel/GodelBetaFunction.lean`, line 102 | `thm:goedel-beta` | Mathlib |  |
 | `Nat.bijective_iff_injective_and_card` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Finite.lean`, line 111 | `prop:finite-cardinals` | Mathlib |  |
 | `Nat.bijective_iff_surjective_and_card` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Finite.lean`, line 121 | `prop:finite-cardinals` | Mathlib |  |
+| `Nat.hyperfilter_le_atTop` | Mathlib | theorem | `Mathlib/Order/Filter/Ultrafilter/Basic.lean`, line 108 | `prop:hyperreal-limits` | Mathlib |  |
 | `Nat.isLinearSet_iff_exists_matrix` | Mathlib | theorem | `Mathlib/ModelTheory/Arithmetic/Presburger/Semilinear/Basic.lean`, line 206 | `prop:semilinear-basic` | Mathlib |  |
 | `Nat.isSemilinearSet_iff_ultimately_periodic` | Mathlib | theorem | `Mathlib/ModelTheory/Arithmetic/Presburger/Semilinear/Defs.lean`, line 394 | `prop:semilinear-ultimately-periodic` | Mathlib |  |
 | `Nat.isSemilinearSet_setOfPred_mulVec_eq` | Mathlib | theorem | `Mathlib/ModelTheory/Arithmetic/Presburger/Semilinear/Basic.lean`, line 189 | `prop:linear-equations-semilinear` | Mathlib |  |
@@ -2782,6 +2847,7 @@ group.
 | `ack_three` | Mathlib | theorem | `Mathlib/Computability/Ackermann.lean`, line 93 | `prop:ackermann-function-basic` | Mathlib |  |
 | `ack_two` | Mathlib | theorem | `Mathlib/Computability/Ackermann.lean`, line 87 | `prop:ackermann-function-basic` | Mathlib |  |
 | `add_lt_ack` | Mathlib | theorem | `Mathlib/Computability/Ackermann.lean`, line 156 | `prop:ackermann-function-basic` | Mathlib |  |
+| `archimedean_iff_nat_lt` | Mathlib | theorem | `Mathlib/Algebra/Order/Archimedean/Basic.lean`, line 312 | `prop:archimedean-infinitesimals` | Mathlib |  |
 | `ax_grothendieck_of_definable` | Mathlib | theorem | `Mathlib/FieldTheory/AxGrothendieck.lean`, line 199 | `thm:ax-grothendieck` | Mathlib |  |
 | `ax_grothendieck_of_locally_finite` | Mathlib | theorem | `Mathlib/FieldTheory/AxGrothendieck.lean`, line 45 | `lem:polynomial-maps-locally-finite` | Mathlib |  |
 | `ax_grothendieck_univ` | Mathlib | theorem | `Mathlib/FieldTheory/AxGrothendieck.lean`, line 239 | `thm:ax-grothendieck` | Mathlib |  |

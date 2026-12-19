@@ -4880,3 +4880,138 @@ thm:multiplication-not-definable:
     note: >-
       The same statement, for every set A of parameters.
     checked: 2026-12-17
+
+def:infinitesimal:
+  - decl: [ArchimedeanClass.FiniteElement, ArchimedeanClass.addValuation, ArchimedeanClass.mk_one]
+    match: definition
+    note: >-
+      Mathlib describes these notions through the Archimedean class mk x of x
+      (ArchimedeanClass.mk, the additive form of MulArchimedeanClass.mk), ordered so that
+      smaller elements have larger classes, with mk 1 = 0. An element x is finite if and
+      only if 0 ≤ mk x, infinitesimal if and only if 0 < mk x, and infinite if and only if
+      mk x < 0; x and y are infinitely close if and only if 0 < mk (x - y).
+      FiniteElement K is the subring of the finite elements, and addValuation is mk seen
+      as an additive valuation.
+    checked: 2026-12-19
+
+prop:finite-elements:
+  - decl: [ArchimedeanClass.addValuation, ArchimedeanClass.mk_mul, ArchimedeanClass.mk_inv, ArchimedeanClass.FiniteElement, ArchimedeanClass.FiniteElement.isUnit_iff_mk_eq_zero, ArchimedeanClass.FiniteElement.not_isUnit_iff_mk_pos, ArchimedeanClass.exists_nat_ge_of_mk_nonneg, ArchimedeanClass.mk_ratCast, ArchimedeanClass.mk_ratCast_nonneg]
+    match: general
+    note: >-
+      In terms of the Archimedean class (see Definition~\ref{def:infinitesimal}), Mathlib
+      proves that mk (x * y) = mk x + mk y, mk x⁻¹ = -mk x and mk (x + y) ≥ min (mk x)
+      (mk y), the axioms of the valuation addValuation; the rules of (2) to (4) follow at
+      once. FiniteElement K is a valuation subring, by an unnamed instance, its units are
+      the x with mk x = 0 and its non-units those with 0 < mk x, the infinitesimals.
+      exists_nat_ge_of_mk_nonneg bounds a finite element by a natural number, and
+      mk_ratCast and mk_ratCast_nonneg give the class of a rational number.
+    checked: 2026-12-19
+
+prop:archimedean-infinitesimals:
+  - decl: [archimedean_iff_nat_lt, ArchimedeanClass.mk_eq_zero_of_archimedean, MulArchimedeanClass.mulArchimedean_of_mk_eq_mk, ArchimedeanClass.mk_inv]
+    match: general
+    note: >-
+      archimedean_iff_nat_lt is the equivalence of (1) and (3) for ordered fields, with
+      Mathlib's definition of Archimedean ordered monoids. mk_eq_zero_of_archimedean says
+      that in an Archimedean ordered ring every nonzero element has class 0, so it is
+      finite and not infinitesimal. mulArchimedean_of_mk_eq_mk, through its additive form
+      archimedean_of_mk_eq_mk, says that an ordered group whose nonzero elements all have
+      the same class is Archimedean; with mk x⁻¹ = -mk x it gives that (2) or (4) implies
+      (1).
+    checked: 2026-12-19
+
+thm:standard-part:
+  - decl: [ArchimedeanClass.stdPart, ArchimedeanClass.mk_sub_stdPart_pos, ArchimedeanClass.mk_sub_pos_iff, ArchimedeanClass.stdPart_eq_sInf, ArchimedeanClass.stdPart_eq_sSup]
+    match: same
+    note: >-
+      Mathlib takes an ordered field K with an embedding f of ordered rings of ℝ into K in
+      place of an inclusion. stdPart x is defined for every x in K, with the value 0 when
+      x is infinite. mk_sub_stdPart_pos says that x - f (stdPart x) is infinitesimal for
+      finite x, and mk_sub_pos_iff that stdPart x is the only real number with this
+      property. The two formulas hold for every x, as Mathlib takes 0 for the infimum and
+      the supremum of a set of real numbers that is empty or unbounded.
+    checked: 2026-12-19
+
+prop:finite-residue-field:
+  - decl: [ArchimedeanClass.FiniteResidueField, ArchimedeanClass.FiniteResidueField.mk, ArchimedeanClass.FiniteResidueField.mk_le_mk, ArchimedeanClass.FiniteResidueField.mk_eq_mk, ArchimedeanClass.FiniteResidueField.ofArchimedean, ArchimedeanClass.FiniteResidueField.ofArchimedean_injective, ArchimedeanClass.ofArchimedean_stdPart]
+    match: general
+    note: >-
+      FiniteResidueField K is the residue field of FiniteElement K; unnamed instances make
+      it a linearly ordered field that is Archimedean. Its map mk from the finite elements
+      is an order-preserving ring homomorphism, mk_le_mk describes the order as in (1),
+      and mk_eq_mk says that two finite elements have the same class if and only if their
+      difference is infinitesimal. For an embedding f of ordered rings of an Archimedean
+      ring into K, ofArchimedean f is the induced embedding into the residue field, which
+      is injective; for f from ℝ, ofArchimedean_stdPart says that it sends stdPart x to the
+      class of x, so it is onto, which gives (2). The uniqueness of the order in (1) is
+      not stated.
+    checked: 2026-12-19
+
+prop:standard-part-rules:
+  - decl: [ArchimedeanClass.stdPart_map_real, ArchimedeanClass.stdPart_eq_zero, ArchimedeanClass.stdPart_monotoneOn, ArchimedeanClass.lt_of_lt_stdPart, ArchimedeanClass.stdPart_le_of_le, ArchimedeanClass.stdPart_nonneg, ArchimedeanClass.stdPart_add, ArchimedeanClass.stdPart_neg, ArchimedeanClass.stdPart_mul, ArchimedeanClass.stdPart_inv, ArchimedeanClass.stdPart_div]
+    match: same
+    note: >-
+      For an embedding f of ordered rings of ℝ into K. stdPart_eq_zero says that
+      stdPart x = 0 if and only if mk x ≠ 0, that is, for finite x, if and only if x is
+      infinitesimal. stdPart_monotoneOn is monotonicity on the finite elements, whose
+      contrapositive is the first assertion of (2). stdPart_neg and stdPart_inv hold for
+      every x, by the convention that stdPart is 0 on infinite elements; stdPart_div asks
+      that x be finite and y not infinitesimal.
+    checked: 2026-12-19
+
+def:hyperreals:
+  - decl: [Hyperreal, Filter.hyperfilter, Filter.hyperfilter_le_cofinite, Filter.Germ, Hyperreal.ofSeq, Hyperreal.ofReal, Hyperreal.ofSeq_le_ofSeq]
+    match: definition
+    note: >-
+      Mathlib defines ℝ* as the germs of real sequences along hyperfilter ℕ, the
+      ultrafilter on ℕ that it chooses to contain the cofinite sets (hyperfilter_le_cofinite),
+      so U is fixed. The germs along a filter are the classes of functions that agree on a
+      set of the filter, the classes of the ultrapower. ofSeq f is the class of f, ofReal
+      is the diagonal embedding, and ofSeq_le_ofSeq is the definition of the order in the
+      entry; the operations and the order come from instances on germs.
+    checked: 2026-12-19
+
+prop:hyperreals-ordered-field:
+  - decl: [Filter.Germ.instField, Filter.Germ.instLinearOrder, Filter.Germ.instIsStrictOrderedRing, Filter.Germ.coe_lt, Hyperreal.ofSeq_lt_ofSeq, Hyperreal.coeRingHom, Hyperreal.coe_eq_coe, Hyperreal.coe_le_coe, Hyperreal.coe_lt_coe]
+    match: same
+    note: >-
+      The instances on germs along an ultrafilter give a field, a linear order and a
+      strictly ordered ring, which ℝ* inherits through unnamed instances; Germ.coe_lt and
+      ofSeq_lt_ofSeq are the description of the strict order in (1). coeRingHom is the
+      diagonal embedding as an order-preserving ring homomorphism, and coe_eq_coe,
+      coe_le_coe and coe_lt_coe say that it is injective and reflects the order.
+    checked: 2026-12-19
+
+prop:omega-epsilon:
+  - decl: [Hyperreal.omega, Hyperreal.coe_lt_omega, Hyperreal.omega_pos, Hyperreal.archimedeanClassMk_omega_neg, Hyperreal.epsilon, Hyperreal.inv_omega, Hyperreal.epsilon_pos, Hyperreal.archimedeanClassMk_epsilon_pos, Hyperreal.epsilon_lt_of_pos]
+    match: partial
+    note: >-
+      Mathlib writes ω for Ω, and defines ε as the class of n ↦ n⁻¹, where 0⁻¹ = 0 in Lean;
+      inv_omega says that ω⁻¹ = ε. The declarations give (1): Ω is larger than every real
+      number and infinite (archimedeanClassMk_omega_neg), and ε is a positive infinitesimal
+      (archimedeanClassMk_epsilon_pos) below every positive real number. Item (2) follows
+      from them; item (3) is not among them.
+    checked: 2026-12-19
+
+prop:hyperreal-limits:
+  - decl: [Hyperreal.tendsto_ofSeq, Hyperreal.tendsto_iff_forall, Hyperreal.stdPart_of_tendsto, Hyperreal.archimedeanClassMk_nonneg_of_tendsto, Nat.hyperfilter_le_atTop, Hyperreal.tendsto_atTop_iff, Hyperreal.stdPart_map]
+    match: general
+    note: >-
+      Mathlib says that a germ x tends to a filter if a sequence of its class does, and
+      tendsto_ofSeq is this for ofSeq f along hyperfilter ℕ. tendsto_iff_forall is the
+      first equivalence of (1), and stdPart_of_tendsto and
+      archimedeanClassMk_nonneg_of_tendsto give that the limit is the standard part of a
+      finite element; the converse follows from tendsto_iff_forall and Theorem~\ref{thm:standard-part}.
+      Nat.hyperfilter_le_atTop gives (2), tendsto_atTop_iff is (3), and stdPart_map gives
+      (4) with stdPart_of_tendsto.
+    checked: 2026-12-19
+
+thm:transfer-principle:
+  - decl: [FirstOrder.Language.Ultraproduct.realize_formula_cast]
+    match: general
+    note: >-
+      The theorem of Łoś for formulas, from which (2) follows as in the entry, applied to
+      constant families. Mathlib states it for its ultraproduct structure on
+      Filter.Product, a type different from the germs that define ℝ*, and lists the
+      transfer principle for ℝ* as still to be done in Mathlib/Analysis/Real/Hyperreal.lean.
+    checked: 2026-12-19
