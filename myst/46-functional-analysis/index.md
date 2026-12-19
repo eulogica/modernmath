@@ -85,6 +85,8 @@ classification](#sec-type-classification), [tensor products](#sec-von-neumann-te
 approximation theorem](#sec-traces-von-neumann) and [examples of factors, among
 them the hyperfinite factor of type II$_1$](#sec-factors). The entries then
 treat [compact operators](#sec-compact-operators),
+[symmetric operator ideals, with Lipschitz embeddings of their unit balls into Hilbert space
+from a preprint of Lupini](#sec-symmetric-operator-ideals),
 [AF algebras](#sec-af-algebras),
 [multiplier algebras and extensions](#sec-multipliers),
 [completely positive maps](#sec-completely-positive),
