@@ -1800,9 +1800,8 @@ def main():
             'b.dataset.open=open?"1":"";b.textContent=open?"fold them again":"open all proofs";});'
             'function reveal(id){var t=id&&document.getElementById(id);'
             'var w=t&&t.closest("div.proof_wrapper");if(w)set(w,true);}'
-            'reveal(decodeURIComponent(location.hash.slice(1)));'
-            'window.addEventListener("hashchange",function(){'
-            'reveal(decodeURIComponent(location.hash.slice(1)))});'
+            'function revealHash(){try{reveal(decodeURIComponent(location.hash.slice(1)))}catch(e){if(!(e instanceof URIError))throw e;}}'
+            'revealHash();window.addEventListener("hashchange",revealHash);'
             'document.querySelectorAll("a.proof[href], .moved-proof a[href]").forEach(function(a){'
             'a.addEventListener("click",function(){reveal(a.getAttribute("href").split("#")[1])})});'
             '});')
