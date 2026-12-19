@@ -557,7 +557,8 @@ limit ordinals by {prf:ref}`prop-limit-ordinal-arithmetic`(1) and (3). The
 statements follow from the definition and from
 {prf:ref}`thm-ordinal-notation-arithmetic`.
 
-The computation is a recursion on the construction of $a$: by (1) and (2) the result for
+The computation is a recursion on the construction of $a$. For $a=0$ the value is zero.
+By (1) and (2) the result for
 $a=\langle e,n,a'\rangle$ is obtained from the results for $a'$ and $e$.
 :::
 
@@ -597,10 +598,28 @@ $f_{\varepsilon_0}(2)=f_\omega(2)=f_3(2)=f_2(f_2(2))=f_2(8)=2^8\cdot8=2048$.
 :::{prf:theorem} Growth along the hierarchy
 :label: thm-fast-growing-domination
 
-Let $\alpha<\beta\leq\varepsilon_0$. There is $n_0\in\mathbb{N}$ such that
-$f_\alpha(n)<f_\beta(n)$ for every $n\geq n_0$. For the conventions of
-{cite}`Odifreddi1999` and $\beta<\varepsilon_0$ this is, with $\leq$ in place of $<$,
-(Proposition VIII.9.14 of {cite}`Odifreddi1999`).
+For $\alpha<\varepsilon_0$, define natural numbers $c(\alpha)$ and $h(\alpha)$ by
+recursion on its Cantor normal form: $c(0)=h(0)=0$, and if
+$\alpha=\omega^{\alpha_1}m_1+\dots+\omega^{\alpha_k}m_k>0$ is in Cantor normal form,
+then
+$$
+c(\alpha)=\max_{1\leq i\leq k}\{m_i,c(\alpha_i)\},\qquad
+h(\alpha)=1+\max_{1\leq i\leq k}h(\alpha_i).
+$$
+Let $\alpha<\beta\leq\varepsilon_0$. Then $f_\alpha(n)<f_\beta(n)$ for every
+$n\geq n_0$, where one may take
+$$
+n_0=\begin{cases}
+\max\{2,c(\alpha)\},&\beta<\varepsilon_0,\\
+\max\{2,c(\alpha),h(\alpha)+1\},&\beta=\varepsilon_0.
+\end{cases}
+$$
+For each fixed $\alpha$ the first bound is the least threshold valid simultaneously
+for all $\alpha<\beta<\varepsilon_0$, and the second is the least threshold valid
+simultaneously for all $\alpha<\beta\leq\varepsilon_0$. Neither is asserted to be
+the least threshold for a particular pair $(\alpha,\beta)$.
+For Odifreddi's conventions, Proposition VIII.9.14, pp. 327–329 of {cite}`Odifreddi1999` gives eventual
+non-strict domination when $\beta<\varepsilon_0$.
 :::
 
 :::{prf:proof}
@@ -609,67 +628,107 @@ for $\alpha=0$, and it passes to limit ordinals. If it holds for $\alpha$, then
 $f_\alpha^k(x)\geq x+k$ for every $k$, so $f_{\alpha+1}(x)=f_\alpha^x(x)\geq2x\geq x+1$ for
 $x\geq1$.
 
-For $n\in\mathbb{N}$ and ordinals smaller than $\varepsilon_0$ let an *$n$-step* lead
-from $\xi+1$ to $\xi$ and from a limit ordinal $\lambda$ to $\lambda[n]$, and write
-$\beta\to_n\alpha$ if $\alpha$ is reached from $\beta$ by finitely many $n$-steps, possibly
-by none. Since $n$-steps lead to smaller ordinals and are possible from every ordinal but
-$0$, $\beta\to_n0$ for every $\beta$. Let $\sigma+\omega^\gamma$ be an ordinal such that
-$\sigma=0$ or the last exponent of the Cantor normal form of $\sigma$ is at least $\gamma$.
-For every $\xi\leq\omega^\gamma$ the normal form of $\sigma+\xi$ consists of that of
-$\sigma$ followed by that of $\xi$, except that for $\xi=\omega^\gamma$ the last two terms
-may have to be joined. So an $n$-step from $\xi\geq1$ to $\xi'$ gives the $n$-step from
-$\sigma+\xi$ to $\sigma+\xi'$, and consequently
+For a fixed $n\in\mathbb{N}$ an *$n$-step* leads from $\xi+1$ to $\xi$ and from a limit
+ordinal $\lambda<\varepsilon_0$ to $\lambda[n]$. Write $\beta\to_n\alpha$ if $\alpha$ is
+reached from $\beta$ by finitely many $n$-steps, possibly by none. Every nonzero ordinal
+below $\varepsilon_0$ admits a step to a smaller ordinal, so $\beta\to_n0$ for every
+$\beta<\varepsilon_0$. For $n\geq1$ and $\beta\to_n\alpha$,
+$f_\beta(n)\geq f_\alpha(n)$: the values agree at a limit step, and at a successor step
+$f_{\xi+1}(n)=f_\xi^n(n)\geq f_\xi(n)$ by the preceding inequality. The coefficient norm
+and a related descent bound appear in {cite}`Schmitz2014` (Section 3.2.4, equations (18)–(19) of the author version).
+
+We first record two properties of the steps. If $\sigma=0$ or the last exponent in
+the Cantor normal form of $\sigma$ is at least $\gamma$, an $n$-step from
+$0<\xi\leq\omega^\gamma$ to $\xi'$ gives the $n$-step from $\sigma+\xi$ to
+$\sigma+\xi'$. Indeed, the normal form of the sum is obtained by appending that
+of $\xi$ to that of $\sigma$, joining their boundary terms if the exponents agree.
+Thus $\sigma+\omega^\gamma\to_n\sigma$, and more generally such a final summand
+$\xi$ can be reduced to zero with $\sigma$ held fixed.
+Also, $\gamma\to_n\delta$ implies $\sigma+\omega^\gamma\to_n\sigma+\omega^\delta$
+under the same hypothesis on $\sigma$. For one step from a successor
+$\gamma=\delta+1$, the fundamental sequence gives the step to
+$\sigma+\omega^\delta(n+1)$, from which $n$ copies of $\omega^\delta$ can be removed
+by the first property. For one step from a limit $\gamma$ the fundamental sequence gives
+the step to $\sigma+\omega^{\gamma[n]}$ directly. These two cases prove the assertion
+for any finite sequence of steps.
+
+We now show that, whenever $\lambda<\varepsilon_0$ is a limit ordinal,
 $$
-\sigma+\omega^\gamma\to_n\sigma.
+\lambda[n]\leq\xi<\lambda
+\quad\Longrightarrow\quad c(\xi)\geq n+1\text{ and }\xi\to_n\lambda[n].
 $$
+Use induction on $\lambda$, writing $\lambda=\sigma+\omega^\gamma$ as in
+{prf:ref}`def-fundamental-sequence-cantor`. The hypothesis gives
+$\sigma<\xi<\sigma+\omega^\gamma$, so $\xi=\sigma+\rho$ with $0<\rho<\omega^\gamma$,
+by comparison of normal forms. Write $\rho=\omega^\eta k+u$ with
+$k\geq1$ and $u<\omega^\eta$. If $\gamma=\delta+1$, comparison with
+$\lambda[n]=\sigma+\omega^\delta(n+1)$ gives $\eta=\delta$ and $k\geq n+1$. Thus
+$c(\xi)\geq n+1$, and $\xi\to_n\lambda[n]$ by removing $u$ and then
+$k-(n+1)$ copies of $\omega^\delta$. If $\gamma$ is a limit ordinal, comparison
+with $\lambda[n]=\sigma+\omega^{\gamma[n]}$ gives $\gamma[n]\leq\eta<\gamma$.
+Since $\gamma<\lambda$, induction gives $c(\eta)\geq n+1$ and
+$\eta\to_n\gamma[n]$. Thus $c(\xi)\geq n+1$. Remove $u$ and $k-1$ copies of
+$\omega^\eta$ to reach $\sigma+\omega^\eta$, and use the second property of the
+steps to reach $\sigma+\omega^{\gamma[n]}=\lambda[n]$. This proves both conclusions.
 
-*Claim 1.* If $\gamma\to_n\delta$, then $\sigma+\omega^\gamma\to_n\sigma+\omega^\delta$
-for every $\sigma$ as above. It is enough to consider one step, as the last exponent of
-$\sigma$ is also at least $\delta$. If $\gamma=\delta+1$, then
-$(\sigma+\omega^\gamma)[n]=\sigma+\omega^\delta(n+1)\to_n\sigma+\omega^\delta$ by $n$
-applications of what was shown. If $\gamma$ is a limit ordinal and $\delta=\gamma[n]$, then
-$(\sigma+\omega^\gamma)[n]=\sigma+\omega^\delta$.
-
-*Claim 2.* If $\lambda<\varepsilon_0$ is a limit ordinal and $i\leq j$, then
-$\lambda[j]\to_n\lambda[i]$ for every $n\in\mathbb{N}$. It is enough to consider $j=i+1$.
-Let $\lambda=\sigma+\omega^\gamma$ as in
-{prf:ref}`def-fundamental-sequence-cantor`. If $\gamma=\gamma'+1$, then
-$\lambda[i+1]=\lambda[i]+\omega^{\gamma'}\to_n\lambda[i]$. If $\gamma$ is a limit ordinal,
-then $\gamma[i+1]\to_n\gamma[i]$ by induction on $\lambda$, and Claim 1 gives
-$\lambda[i+1]=\sigma+\omega^{\gamma[i+1]}\to_n\sigma+\omega^{\gamma[i]}=\lambda[i]$.
-
-*Claim 3.* If $\beta\to_n\alpha$ and $m\geq n$, then $\beta\to_m\alpha$. It is enough to
-consider one step from a limit ordinal $\lambda$ to $\lambda[n]$, and
-$\lambda\to_m\lambda[m]\to_m\lambda[n]$ by Claim 2.
-
-*Claim 4.* If $\alpha<\beta<\varepsilon_0$, then there is $n$ with
-$\beta\to_n\alpha$. This is shown by induction on $\beta$. If $\beta=\xi+1$, then
-$\alpha=\xi$, or $\xi\to_n\alpha$ for some $n$ by the induction hypothesis; in both cases
-$\beta\to_n\alpha$ for some $n$. If $\beta$ is a limit ordinal, there is $i$ with
-$\alpha<\beta[i]$ by {prf:ref}`thm-fundamental-sequence-cantor`, and
-$\beta[i]\to_k\alpha$ for some $k$. For $n\geq i$ and $n\geq k$ one has
-$\beta\to_n\beta[n]\to_n\beta[i]\to_n\alpha$ by Claims 2 and 3.
-
-*Claim 5.* If $n\geq1$ and $\beta\to_n\alpha$, then $f_\alpha(n)\leq f_\beta(n)$. It is
-enough to consider one step. For a step from a limit ordinal the two values are equal. For a
-step from $\alpha+1$ to $\alpha$,
-$f_{\alpha+1}(n)=f_\alpha^n(n)\geq f_\alpha(n)$ because $n\geq1$ and $f_\alpha(x)\geq x$ for
-$x\geq1$.
-
-Let $\alpha<\beta<\varepsilon_0$, so that $\alpha+1\leq\beta$. By Claims 3 and 4 there is
-$n_0\geq2$ with $\beta\to_n\alpha+1$ for every $n\geq n_0$; for $\beta=\alpha+1$ one may
-take $n_0=2$. For $n\geq n_0$, Claim 5 gives
+If $n\geq c(\alpha)$ and $\alpha<\lambda<\varepsilon_0$ for a limit $\lambda$,
+the result just proved gives $\alpha<\lambda[n]$. Fix
+$n\geq\max\{2,c(\alpha)\}$ and $\alpha<\beta<\varepsilon_0$. Starting at $\beta$,
+as long as the current ordinal is greater than $\alpha+1$, neither a successor
+step nor a limit step can go below $\alpha+1$. Well-foundedness therefore gives
+$\beta\to_n\alpha+1$. By the inequality for the function values along the steps,
 $$
-f_\beta(n)\geq f_{\alpha+1}(n)=f_\alpha^n(n)\geq f_\alpha(f_\alpha(n))>f_\alpha(n),
+f_\beta(n)\geq f_{\alpha+1}(n)=f_\alpha^n(n)
+\geq f_\alpha(f_\alpha(n))>f_\alpha(n).
 $$
-because $n\geq2$ and $f_\alpha(x)>x$ for $x\geq1$.
+This proves the bound for $\beta<\varepsilon_0$.
 
-Let $\beta=\varepsilon_0$. By {prf:ref}`prop-epsilon-numbers`(2) there is $k\geq1$
-with $\alpha+1<\tau_k$. For every $n$ one has $\tau_{j+1}\to_n\tau_j$ for all
-$j\in\mathbb{N}$: this holds for $j=0$, and it passes from $j$ to $j+1$ by Claim 1 with
-$\sigma=0$. By Claims 3 and 4 there is $n_0\geq\max(k,2)$ with $\tau_k\to_n\alpha+1$ for
-every $n\geq n_0$. Then $\tau_n\to_n\tau_k\to_n\alpha+1$ for $n\geq n_0$, and
-$f_{\varepsilon_0}(n)=f_{\tau_n}(n)\geq f_{\alpha+1}(n)>f_\alpha(n)$ as before.
+For its optimality, we show that if $c(\alpha)>n$, there is a limit ordinal
+$\lambda<\varepsilon_0$ with $\lambda[n]\leq\alpha<\lambda$. Use induction
+on $\alpha$. If a term of its Cantor normal form has a coefficient $k\geq n+1$,
+write $\alpha=\sigma+\omega^\eta k+u$ using that term, with $u<\omega^\eta$.
+Put $\lambda=\sigma+\omega^{\eta+1}$. All exponents of $\sigma$ are at least
+$\eta+1$, so $\lambda[n]=\sigma+\omega^\eta(n+1)\leq\alpha<\lambda$.
+Otherwise some exponent $\gamma$ of $\alpha$ has $c(\gamma)>n$. By induction
+there is a limit ordinal $\delta<\varepsilon_0$ with
+$\delta[n]\leq\gamma<\delta$. Let $\sigma$ consist of all the initial terms
+of $\alpha$ with exponents at least $\delta$; the remaining summand is nonzero
+and its leading exponent is at least $\gamma$ and smaller than $\delta$.
+Put $\lambda=\sigma+\omega^\delta$. Then
+$\lambda[n]=\sigma+\omega^{\delta[n]}\leq\alpha<\lambda$, as required.
+In both cases $\lambda<\varepsilon_0$ since $\varepsilon_0$ is closed under
+addition and powers of $\omega$.
+
+For $c(\alpha)\geq3$, take $n=c(\alpha)-1$ and choose such a $\lambda$.
+The interval property gives $\alpha\to_n\lambda[n]$, so that
+$f_\alpha(n)\geq f_{\lambda[n]}(n)=f_\lambda(n)$. Also $f_\xi(1)=2$ for every
+$\xi<\varepsilon_0$, by induction on $\xi$: at a successor the iterate is of
+length one, and at a limit we use the preceding fundamental-sequence term.
+Thus no smaller threshold works for every $\beta$ strictly between $\alpha$
+and $\varepsilon_0$.
+
+To include $\beta=\varepsilon_0$, we show by induction on the normal form that
+$\tau_{h(\alpha)}\leq\alpha<\tau_{h(\alpha)+1}$. This holds for $0$. If
+$\alpha>0$, all its exponents are smaller than $\tau_{h(\alpha)}$ by induction,
+and at least one exponent is at least $\tau_{h(\alpha)-1}$, by the definition
+of $h(\alpha)$. Comparison of normal forms yields the two inequalities.
+For $n\geq\max\{2,c(\alpha),h(\alpha)+1\}$ we have
+$\alpha<\tau_n<\varepsilon_0$ and hence
+$f_{\varepsilon_0}(n)=f_{\tau_n}(n)>f_\alpha(n)$ by the bound already proved.
+For the necessity of the height bound when $h(\alpha)=d\geq2$, take $n=d$.
+One has $\tau_d\leq\alpha$ and $c(\tau_d)=1$. If $\tau_d<\alpha$ the bound
+for ordinals below $\varepsilon_0$ gives $f_{\tau_d}(d)<f_\alpha(d)$; if
+$\tau_d=\alpha$ these values agree. In either case,
+$f_{\varepsilon_0}(d)=f_{\tau_d}(d)\leq f_\alpha(d)$. Together with the preceding
+lower bounds this proves the optimality of the threshold uniform over all
+$\alpha<\beta\leq\varepsilon_0$.
+
+Even for the single upper index $\varepsilon_0$, the coefficient condition
+cannot be dropped in general. For any $n\geq2$, take $\alpha=\tau_n[n]$.
+From $\tau_2[n]=n+1$ and $\tau_{j+1}[n]=\omega^{\tau_j[n]}$ for $j\geq2$,
+we obtain $h(\alpha)=n-1$, $c(\alpha)=n+1$ and
+$f_\alpha(n)=f_{\tau_n}(n)=f_{\varepsilon_0}(n)$.
+
 :::
 
 :::{prf:remark} Conventions
@@ -684,18 +743,18 @@ following points.
    the terms, so that a term with the coefficient $n$ is written $n$ times. The notations are
    coded by natural numbers there, and the set of the notations and the order of their values
    are shown to be primitive recursive.
-1. In Definition VIII.7.13 of {cite}`Odifreddi1999` the fundamental sequences are
+1. In Definition VIII.7.13, p. 281 of {cite}`Odifreddi1999` the fundamental sequences are
    $(\omega^{\gamma+1})_x=\omega^\gamma x$ in place of $\omega^\gamma(x+1)$, so that
    $\omega_x=x$, while the rules for the other limit ordinals are the same.
-1. The functions of the hierarchy in Definition VIII.9.13 of {cite}`Odifreddi1999`, where it
-   is attributed to works of Robbin, Constable, Löb and Wainer, and Schwichtenberg from
+1. The functions of the hierarchy in Definition VIII.9.13, pp. 326–327 of {cite}`Odifreddi1999`, where it
+   is denoted by $(h_\alpha)$ and attributed to works of Robbin, Constable, Löb and Wainer, and Schwichtenberg from
    the years 1965 to 1971, are defined by the same rules as here, with $f_{\alpha+1}(n)$ the
    $n$-fold iterate at $n$. With the sequences of (2) the function with the index $\omega$ is
-   $n\mapsto f_n(n)$ there and $n\mapsto f_{n+1}(n)$ here.
+   $n\mapsto h_n(n)$ there and $n\mapsto f_{n+1}(n)$ here.
 1. In Section 4.2.2 of {cite}`SchwichtenbergWainer2012` the fundamental sequences are the same
    as here, but the function with the index $\alpha+1$ is $n\mapsto F_\alpha^{n+1}(n)$, with
    one iteration more. So $F_1(n)=2n+1$, while $f_1(n)=2n$.
-1. For $\varepsilon_0$ itself (Definition VIII.7.13 of {cite}`Odifreddi1999`) and
+1. For $\varepsilon_0$ itself (Definition VIII.7.13, p. 281 of {cite}`Odifreddi1999`) and
    Section 4.2.3 of {cite}`SchwichtenbergWainer2012` take the sequence
    $\omega,\omega^\omega,\dots$, which starts with $\tau_2$ in the notation of
    {prf:ref}`def-fast-growing-hierarchy`.

@@ -8,14 +8,15 @@ countable linearly ordered sets. Fraïssé described a way of building $\mathbb{
 the finite linear orders, which works for many other countable structures
 (Section 7.1 of {cite}`Hodges1993`). The age of a
 structure is the class of the finitely generated structures that embed in it
-({prf:ref}`def-age`). Fraïssé's theorem ({prf:ref}`thm-fraisse-theorem`) says,
-for a language with only countably many function symbols, which classes $\mathcal{K}$
-are ages of countable ultrahomogeneous structures
+({prf:ref}`def-age`). Fraïssé's theorem ({prf:ref}`thm-fraisse-theorem`) characterises, for an arbitrary first-order language,
+the classes $\mathcal{K}$ that are ages of countable ultrahomogeneous structures
 ({prf:ref}`def-ultrahomogeneous-structure`), namely the nonempty classes of
-finitely generated structures with the hereditary property, the joint embedding
+countable finitely generated structures with the hereditary property, the joint embedding
 property and the amalgamation property that have only countably many isomorphism types
-({prf:ref}`def-amalgamation-class`), and that the structure is determined by
+({prf:ref}`def-amalgamation-class`). It also says that the structure is determined by
 $\mathcal{K}$ up to isomorphism; it is the Fraïssé limit of $\mathcal{K}$.
+If the language has countably many function symbols, countability of the finitely
+generated structures is automatic. No restriction on the number of relation symbols is needed.
 
 The entry has four parts. The first treats direct limits of systems of embeddings
 ({prf:ref}`def-direct-limit-structures` and
@@ -462,8 +463,7 @@ substructure $S$ of $M$ every embedding $S\to M$ extends to an automorphism of $
 Equivalently, every isomorphism between finitely generated substructures of $M$
 extends to an automorphism of $M$ (Section 7.1, p. 325 of {cite}`Hodges1993`).
 
-Let $L$ have only countably many function symbols and let $\mathcal{K}$ be a class of
-$L$-structures. A *Fraïssé limit* of $\mathcal{K}$ is a countable ultrahomogeneous
+Let $\mathcal{K}$ be a class of $L$-structures. A *Fraïssé limit* of $\mathcal{K}$ is a countable ultrahomogeneous
 structure whose age is $\mathcal{K}$.
 :::
 
@@ -524,8 +524,8 @@ hold by (1) and by {prf:ref}`prop-age-properties`(1) and (3).
 :::{prf:theorem} Uniqueness of Fraïssé limits
 :label: thm-fraisse-uniqueness
 
-Let $L$ have only countably many function symbols, let $\mathcal{K}$ be a class of
-$L$-structures, and let $M$ and $N$ be Fraïssé limits of $\mathcal{K}$.
+Let $\mathcal{K}$ be a class of $L$-structures, and let $M$ and $N$ be Fraïssé limits
+of $\mathcal{K}$.
 
 1. The pair $(M,N)$ is an extension pair.
 1. Every isomorphism from a finitely generated substructure of $M$ to a finitely
@@ -559,20 +559,27 @@ generated substructure of $N$. By (2) it extends to an isomorphism $M\to N$.
 :::{prf:theorem} Fraïssé's theorem
 :label: thm-fraisse-theorem
 
-Let $L$ be a language with only countably many function symbols and let $\mathcal{K}$
-be a class of $L$-structures. The class $\mathcal{K}$ has a Fraïssé limit, that is,
-it is the age of a countable ultrahomogeneous structure, if and only if it is a
-Fraïssé class. Any two Fraïssé limits of $\mathcal{K}$ are isomorphic. For countable
-languages see Theorems 7.1.2 and 7.1.7 of {cite}`Hodges1993` and
+Let $L$ be any first-order language and let $\mathcal{K}$ be a class of $L$-structures.
+The class $\mathcal{K}$ has a Fraïssé limit if and only if it is a Fraïssé class and
+every member of $\mathcal{K}$ is countable. Any two Fraïssé limits of $\mathcal{K}$ are
+isomorphic. In particular, if $L$ has only countably many function symbols, every
+Fraïssé class has a Fraïssé limit. For countable languages see Theorems 7.1.2 and 7.1.7 of {cite}`Hodges1993` and
 Theorem 4.4.4 of {cite}`TentZiegler2012`.
 :::
 
 :::{prf:proof}
 The age of a countable ultrahomogeneous structure is a Fraïssé class by
-{prf:ref}`thm-fraisse-necessity`(2), and two Fraïssé limits are isomorphic by
-{prf:ref}`thm-fraisse-uniqueness`(3). It remains to construct a Fraïssé limit of a
-Fraïssé class $\mathcal{K}$. Every member of $\mathcal{K}$ is finitely generated,
-hence countable, by {prf:ref}`prop-finitely-generated-structures`(4).
+{prf:ref}`thm-fraisse-necessity`(2), and its members embed in a countable structure
+and hence are countable, by {prf:ref}`def-age`. Any two Fraïssé limits are
+isomorphic by {prf:ref}`thm-fraisse-uniqueness`(3). If $L$ has only countably many
+function symbols, each finitely generated structure is countable by
+{prf:ref}`prop-finitely-generated-structures`(4).
+It remains to construct a Fraïssé limit of a Fraïssé class $\mathcal{K}$ whose members
+are countable.
+
+The countable set of embeddings between representatives permits this construction for
+arbitrary languages. Compare the more general construction of Fraïssé sequences in
+categories (Corollary 3.8, p. 12 of the author version of {cite}`Kubis2014`).
 
 Step 1: tasks. Let $\mathcal{K}_0\subseteq\mathcal{K}$ be a countable set that
 contains a structure isomorphic to $A$ for every $A\in\mathcal{K}$, and let
@@ -588,17 +595,19 @@ $(A,\mathrm{id}_A,A)\in E$.
 
 Step 2: construction. Let $\pi\colon\mathbb{N}\times\mathbb{N}\to\mathbb{N}$ be a
 bijection with $\pi(k,j)\ge k$ for all $k$ and $j$, for example
-$\pi(k,j)=2^j(2k+1)-1$. We construct structures $D_n\in\mathcal{K}$ and embeddings
+$\pi(k,j)=2^j(2k+1)-1$. We construct structures $D_n\in\mathcal{K}_0$ and embeddings
 $g_n\colon D_n\to D_{n+1}$; for $k\le n$ let
 $g_{kn}=g_{n-1}\circ\dots\circ g_k\colon D_k\to D_n$. As soon as $D_k$ is
 constructed, let $\tau_{k,0},\tau_{k,1},\dots$ be a sequence that contains every task
-for $D_k$ and only tasks for $D_k$. Let $D_0$ be any member of $\mathcal{K}$. Suppose
+for $D_k$ and only tasks for $D_k$. Let $D_0$ be any member of $\mathcal{K}_0$. Suppose
 that $D_0,\dots,D_n$ have been constructed, and let $n=\pi(k,j)$. Then $k\le n$, so
 the task $\tau_{k,j}=(A,e,B,f)$ is defined. The amalgamation property for the
 embeddings $g_{kn}\circ f\colon A\to D_n$ and $e\colon A\to B$ gives
-$D'\in\mathcal{K}$ and embeddings $u\colon D_n\to D'$ and $v\colon B\to D'$ with
+$D'\in\mathcal{K}_0$ and embeddings $u\colon D_n\to D'$ and $v\colon B\to D'$ with
 $u\circ g_{kn}\circ f=v\circ e$. By the joint embedding property there are
-$D_{n+1}\in\mathcal{K}$ and embeddings $w\colon D'\to D_{n+1}$ and $C_n\to D_{n+1}$.
+$D_{n+1}\in\mathcal{K}_0$ and embeddings $w\colon D'\to D_{n+1}$ and $C_n\to D_{n+1}$.
+Both the amalgam $D'$ and the joint embedding target $D_{n+1}$ can be chosen in
+$\mathcal{K}_0$ by composing the embeddings with isomorphisms to representatives.
 Let $g_n=w\circ u$. The construction has the following two properties.
 
 1. For every $n$, $C_n$ embeds in $D_{n+1}$.
@@ -708,17 +717,26 @@ orders is treated elsewhere, compare {prf:ref}`ex-kpt-rationals`. The finite
 graphs form another Fraïssé class; its limit is known as Rado's graph or the random
 graph (Example 2.2.1 of {cite}`Macpherson2011`).
 
+The countability condition in {prf:ref}`thm-fraisse-theorem` concerns the members of
+the class, not the language. For a relational language all finitely generated structures
+are finite; if the Fraïssé class has members of arbitrarily large finite cardinality, its limit
+is countably infinite. On the other hand, let $I$ be an uncountable set, and give the
+set $I$ a structure in the language with a constant symbol $c_i$ for each $i\in I$,
+interpreted by $i$. Its age consists of its isomorphic copies: every substructure
+contains all the constants. This is a Fraïssé class (all embeddings between its members
+are isomorphisms), but it has no countable limit.
+
 The results go back to a paper of Fraïssé of 1954. It treats relations with a fixed
 number $n$ of arguments, that is, structures for a language whose only symbol is a
 relation symbol of arity $n$, and it proves the following for them. A nonempty class
 of finite structures is the age of a structure if and only if it has the hereditary
 property and the joint embedding property (Théorème II, p. 366 of {cite}`Fraisse1954`). A
 countable structure is ultrahomogeneous if and only if it has the extension property
-of {prf:ref}`prop-ultrahomogeneous-extension`(1) (5.5.1,
+for finite structures, as in {prf:ref}`prop-ultrahomogeneous-extension`(1) (5.5.1,
 p. 379 of {cite}`Fraisse1954`). An age is the age of an ultrahomogeneous structure if and only
 if it has the amalgamation property, and there is then exactly one countable
 structure of this kind, up to isomorphism (7.1 and Théorème VI,
-pp. 381–383 of {cite}`Fraisse1954`). Fraïssé calls these structures *homogeneous*, and so
+p. 381 and pp. 383–385 of {cite}`Fraisse1954`). Fraïssé calls these structures *homogeneous*, and so
 do many other authors. The word *ultrahomogeneous* comes from Woodrow, who used
 it with a slightly different definition (p. 357 of {cite}`Hodges1993`).
 :::
@@ -730,6 +748,7 @@ The statements of this entry are formalised in Mathlib, in the files
 `Mathlib/ModelTheory/Fraisse.lean`, by Aaron Anderson and Gabin Kolly,
 `Mathlib/ModelTheory/PartialEquiv.lean`, by Aaron Anderson, Gabin Kolly and
 David Wärn, and, for linear orders, `Mathlib/ModelTheory/Order.lean`, by Aaron
-Anderson. The exceptions are the existence of the limit in
+Anderson. The exceptions include the existence of the limit in
 {prf:ref}`thm-fraisse-theorem` and {prf:ref}`ex-joint-embedding-independent`,
-which are not in Mathlib.
+which are not in Mathlib. The results on Fraïssé limits in Mathlib assume that the
+language has countably many function symbols.

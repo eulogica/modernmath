@@ -647,14 +647,15 @@ Let $\kappa$ be an inaccessible cardinal and let $a,b\in M_\kappa$.
    ordered pairs $(c,F(c))=\{\{c\},\{c,F(c)\}\}$ with $c\in a$, for a function $F$ with
    $F(c)\in c$ for every $c\in a$.
 
-For $(V_\kappa,\in)$ in place of $(M_\kappa,\in)$, (1) and (5) to (8) are contained in
-Lemma 12.13 of {cite}`Jech2003`, and (4) is shown in its proof.
+The assertion that $(V_\kappa,\in)$ satisfies the first-order axioms of ZFC is
+Lemma 12.13 of {cite}`Jech2003`; the external closure property (4) for $V_\kappa$ is
+equation (12.21) in its proof.
 :::
 
 :::{prf:proof}
-All statements are preserved by isomorphisms, so by
-{prf:ref}`cor-model-collapse` we may replace $M_\kappa$ by $V_\kappa$ with the
-membership relation of sets. Since $V_\kappa$ is transitive, the elements of a set
+The bijective membership isomorphism of {prf:ref}`cor-model-collapse`
+transports the subsets and functions in the statement and preserves cardinalities,
+so we may replace $M_\kappa$ by $V_\kappa$ with the membership relation of sets. Since $V_\kappa$ is transitive, the elements of a set
 $a\in V_\kappa$ in the sense of this structure are the elements of $a$. So (1) holds, and
 (2) is {prf:ref}`prop-inaccessible-hierarchy`(2). The sets $\{c\in a:c\in A\}$ in
 (3) and $\{F(c):c\in a\}$ in (4) are subsets of $V_\kappa$ of cardinality at most
@@ -688,15 +689,18 @@ models of ZFC (Lemma 12.13 of {cite}`Jech2003`).
 
 :::{prf:proof}
 By {prf:ref}`cor-model-collapse` it suffices to consider $M=M_\kappa$. The axioms of
-extensionality, pairing, union, power set, infinity, regularity and choice express the
-parts (1), (5), (6), (7) and (8) of {prf:ref}`thm-zfc-axioms-model`. For the axiom of
-separation that belongs to a formula $\varphi(u,p)$ and for $p\in M$, apply (3) to the
-set $A$ of the $u\in M$ with $M\models\varphi(u,p)$. For the axiom of replacement, let
-$\varphi(u,v,p)$ be a formula and $p\in M$, such that for every $u\in M$ there is at most
-one $v\in M$ with $M\models\varphi(u,v,p)$. If $a\in M$, the set $A$ of the $v\in M$ with
-$M\models\varphi(u,v,p)$ for some $u\in a$ has at most as many elements as $a$, which are
-fewer than $\kappa$ by (2). So, again by (2), there is an element of $M$ whose elements
-are those of $A$.
+extensionality, empty set, pairing, union, power set, infinity, regularity and choice express the
+parts (1), (5), (6), (7) and (8) of {prf:ref}`thm-zfc-axioms-model`. For separation, let
+$\varphi(u,\bar p)$ be a formula with a finite tuple $\bar p$ of parameters from $M$.
+Apply (3) to the set $A$ of all $u\in M$ with $M\models\varphi(u,\bar p)$. For
+replacement, let $a\in M$ and $\varphi(u,v,\bar p)$ be a formula with parameters such
+that, for each $u\in a$, there is a unique $v\in M$ with $M\models\varphi(u,v,\bar p)$.
+The set $A$ of these values has cardinality at most the cardinality of the extension
+of $a$, which is less than $\kappa$ by (2). Again by (2), it is the extension of an
+element of $M$. The form of replacement requiring only at most one value for each
+$u\in a$ follows by the same argument, taking the image of the (possibly partial)
+function.
+
 :::
 
 :::{prf:remark} Mathlib's model of set theory
@@ -705,25 +709,83 @@ are those of $A$.
 In Mathlib a pre-set consists of a type of a fixed universe and a family of pre-sets
 indexed by this type. The type of pre-sets is an inductive type; this corresponds to
 {prf:ref}`lem-pre-sets`. The quotient by extensional equivalence is called
-`ZFSet`, and there is one such type for every universe. In set-theoretic terms the
-types of the universe play the role of the sets of cardinality less than $\kappa$, and
-`ZFSet` that of $M_\kappa$. A type is called small if it is equivalent to a type
-of the universe, and (2) of {prf:ref}`thm-zfc-axioms-model` says in Mathlib that the
-subsets of `ZFSet` that are the extension of an element are precisely the small
-ones. Inaccessible cardinals do not occur in the construction. They are implicit in the
-universes of the type theory, since the cardinality of the type of all ordinals of a
-universe, as a cardinal of the next universe, is inaccessible.
+`ZFSet`, and there is one such type for every universe. A type is called small
+if it is equivalent to a type of the fixed universe. In Mathlib the subsets of
+`ZFSet` that are the extension of an element are precisely the small ones,
+as in (2) of {prf:ref}`thm-zfc-axioms-model`. The Mathlib theorem
+`Cardinal.small_iff_lift_mk_lt_univ` expresses smallness by a strict
+cardinal bound involving the universe cardinal, with the appropriate universe lifts.
 
-The subset $A$ in (3) and the function $F$ in (4) are arbitrary, whereas the axioms of
-separation and replacement of ZFC concern only subsets and functions that are defined by
-a formula with parameters. So the structure $M_\kappa$ satisfies second-order versions of
-these axioms, and this is also the form in which they are proved in Mathlib.
+The set-theoretic interpretation of this construction can be described precisely.
+A nonempty *Grothendieck universe* is a transitive set $U$ closed under unordered
+pairs, power sets and unions of arbitrary families $(x_i)_{i\in I}$ of members of
+$U$ indexed by a set $I\in U$. These are external closure conditions: the family
+need not be definable over $U$. In ZFC such a universe is exactly $V_\kappa$ for
+$\kappa=\omega$ or an inaccessible cardinal $\kappa$, and the additional condition
+$\omega\in U$ excludes the case $\kappa=\omega$. See {cite}`GrothendieckVerdier1972` (Exposé I, appendix, Sections 5–6).
+
+To see this, let $\kappa$ be the ordinal consisting of all the ordinals in $U$.
+Since $U$ is nonempty and transitive, and closed under power sets, $\emptyset\in U$.
+It is closed under successors of ordinals by the pair and indexed union conditions.
+Hence $\kappa$ is a nonzero limit ordinal. By induction on sets, if $x\in U$ then
+$\operatorname{rank}(x)\in U$: each $y\in x$ is in $U$ by transitivity, and the
+rank formula expresses $\operatorname{rank}(x)$ as the union of the successors of
+the ranks of the $y\in x$, with index set $x\in U$. Thus $U\subseteq V_\kappa$.
+Conversely, by induction on $\alpha<\kappa$, the set $V_\alpha$ belongs to $U$:
+it is obtained by the power set operation at a successor stage and by the union
+indexed by $\alpha\in U$ at a limit stage. Transitivity gives $V_\kappa\subseteq U$.
+
+For every $a\in U$ one has $|a|<\kappa$. Otherwise there is a surjection
+$a\to\kappa$, and taking the union of its ordinal values by the indexed union
+condition would give $\kappa\in U$, a contradiction. Applying the same index
+condition to a cofinal sequence in $\kappa$ shows that $\operatorname{cf}(\kappa)=\kappa$;
+in particular $\kappa$ is a regular cardinal. For every cardinal $\mu<\kappa$ one
+has $\mu\in U$ and therefore $\mathcal{P}(\mu)\in U$, so
+$2^\mu=|\mathcal{P}(\mu)|<\kappa$. This proves the assertion about $\kappa$.
+The converse for inaccessible $\kappa$ follows from {prf:ref}`prop-inaccessible-hierarchy`,
+and for $V_\omega$ it follows from the closure of the hereditarily finite sets
+under the indicated finite operations, by {prf:ref}`ex-hereditarily-finite-sets`.
+
+Suppose that a set-theoretic interpretation of the universe of types uses all
+sets in a Grothendieck universe $V_\kappa$ containing $\omega$, and interprets
+the inductive type of pre-sets by the corresponding well-founded trees. Then
+their extensional quotient is isomorphic to $(V_\kappa,\in)$: collapse a tree to
+the set of the collapses of its immediate subtrees. The proof of
+{prf:ref}`thm-pre-set-collapse` applies, since the index sets have cardinality less
+than $\kappa$ and every such cardinal is represented by an index set in the
+universe. This is a conditional identification in a set-theoretic interpretation,
+not the identification of a Lean type universe with a specified ordinal of ZFC.
+In Lean itself, the theorem `Cardinal.IsInaccessible.univ` shows that the cardinal
+of the type of all ordinals of a fixed universe is inaccessible as a cardinal of
+a higher universe.
+
+The subset $A$ in (3) and the function $F$ in (4) of {prf:ref}`thm-zfc-axioms-model`
+are arbitrary, whereas the first-order schemata of separation and replacement of
+ZFC concern only subsets and functions defined by formulas with parameters. Thus
+the theorem provides the corresponding external closure properties, stronger than
+first-order satisfaction; the same forms of the closure statements are proved
+for `ZFSet` in Mathlib.
+
+In particular, if an inaccessible cardinal exists, the conclusion
+$V_\delta\models\mathrm{ZFC}$ alone does not imply that its height $\delta$ is inaccessible. Suppose $\kappa$ is inaccessible. Starting with
+some $\omega<\alpha_0<\kappa$, choose strictly increasing $\alpha_j<\kappa$ so that for
+every existential formula with parameters in $V_{\alpha_j}$ that has a witness in
+$V_\kappa$, some witness belongs to $V_{\alpha_{j+1}}$. This is possible because the
+language of set theory is countable, there are fewer than $\kappa$ finite tuples
+in each $V_{\alpha_j}$, and $\kappa$ is regular. Then
+$\delta=\sup_{j\in\mathbb{N}}\alpha_j<\kappa$ has cofinality $\omega$. The
+Tarski–Vaught test ({prf:ref}`thm-tarski-vaught`) gives $V_\delta\preceq V_\kappa$.
+In particular $V_\delta\models\mathrm{ZFC}$ by {prf:ref}`cor-inaccessible-zfc`,
+although $\delta$ is not inaccessible. Indeed, the external function from $\omega$ to
+$V_\delta$ taking $j$ to $\alpha_j$ has a range of rank $\delta$, and its range
+therefore does not belong to $V_\delta$.
 
 If ZFC is consistent, the existence of an inaccessible cardinal cannot be proved in ZFC
 (Theorem 12.12 of {cite}`Jech2003`). So the existence of $\kappa$ is an additional
 assumption in this part of the entry. If $\kappa$ is the least inaccessible cardinal, then
 $V_\kappa$ is a model of ZFC in which there is no inaccessible cardinal
 (p. 167 of {cite}`Jech2003`).
+
 :::
 
 :::{prf:definition} Class over $V_\kappa$
@@ -878,20 +940,22 @@ that is, $\pi(l)\in\pi(m)$.
 :::{prf:remark} History
 :label: rem-zfc-sets-history
 
-According to the historical notes in p. 71 of {cite}`Jech2003`, the rank of a set appears
-first in a paper by Mirimanov of 1917, the axiom of regularity was introduced by von
-Neumann in 1925, and the collapse by the recursion $\pi(x)=\{\pi(z):z\mathrel{E}x\}$,
-which is used in {prf:ref}`thm-pre-set-collapse`, was defined by Mostowski in 1949.
+The historical notes on p. 71 of {cite}`Jech2003` trace the rank of a set to Mirimanoff
+(1917), the regularity principle to von Neumann's work of 1925, and the
+well-founded collapse recursion to Mostowski (1949).
+The recursion in {prf:ref}`thm-pre-set-collapse` is on the relation of being an
+immediate component; the induced membership isomorphism on the extensional quotient
+in {prf:ref}`cor-model-collapse` is an instance of Mostowski's collapsing theorem.
 :::
 
 % formalisation-note
 
-The statements of this entry are formalised in Mathlib, in the files
+Many of the statements of this entry have counterparts in Mathlib, in the files
 `Mathlib/SetTheory/ZFC/PSet.lean`, `Basic.lean` and `Class.lean` and
 `Mathlib/SetTheory/Lists.lean` (by Mario Carneiro), `Rank.lean` and
 `Cardinal.lean` (by Dexin Zhang), `Ordinal.lean` and `VonNeumann.lean` (by
 Violeta Hernández Palacios). {prf:ref}`prop-pre-set-equivalence`,
-{prf:ref}`thm-zfc-axioms-model` and {prf:ref}`thm-classes-over-v-kappa` are proved there
+{prf:ref}`thm-zfc-axioms-model` and {prf:ref}`thm-classes-over-v-kappa` have counterparts there
 for a universe of types in the place of an inaccessible cardinal
 ({prf:ref}`rem-zfset-mathlib`). Not in Mathlib are the least transitive set in
 {prf:ref}`lem-least-transitive-set`, the uniqueness in

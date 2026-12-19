@@ -1859,9 +1859,9 @@ def:ultrahomogeneous-structure:
     match: definition
     note: >-
       IsUltrahomogeneous L M is the first form of the definition, with embeddings of
-      finitely generated substructures into M. IsFraisseLimit K M assumes, as the entry
-      does, that M is countable and that L has countably many function symbols.
-    checked: 2026-12-17
+      finitely generated substructures into M. IsFraisseLimit K M assumes M is countable
+      and, unlike the definition in the entry, that L has countably many function symbols.
+    checked: 2026-12-18
 
 prop:ultrahomogeneous-extension:
   - decl: [FirstOrder.Language.IsUltrahomogeneous.extend_embedding, FirstOrder.Language.isUltrahomogeneous_iff_IsExtensionPair]
@@ -1880,22 +1880,24 @@ thm:fraisse-necessity:
 
 thm:fraisse-uniqueness:
   - decl: [FirstOrder.Language.IsFraisseLimit.isExtensionPair, FirstOrder.Language.equiv_between_cg, FirstOrder.Language.Structure.cg_of_countable, FirstOrder.Language.IsFraisseLimit.nonempty_equiv]
-    match: same
+    match: partial
     note: >-
-      Item (1) is isExtensionPair and item (3) is nonempty_equiv. Item (2) is
-      equiv_between_cg applied to (1) for (M, N) and for (N, M), with cg_of_countable;
-      Mathlib uses it in this way in the proof of nonempty_equiv.
-    checked: 2026-12-17
+      Under the additional hypothesis that L has countably many function symbols, item (1)
+      is isExtensionPair and item (3) is nonempty_equiv. Item (2) is equiv_between_cg applied
+      to (1) for (M, N) and for (N, M), with cg_of_countable. The statement in the entry
+      allows an arbitrary language.
+    checked: 2026-12-18
 
 thm:fraisse-theorem:
   - decl: [FirstOrder.Language.IsFraisseLimit.isFraisse, FirstOrder.Language.IsFraisseLimit.nonempty_equiv]
     match: partial
     note: >-
       Mathlib proves that a class with a Fraïssé limit is a Fraïssé class and that two
-      Fraïssé limits of a class are isomorphic. The existence of a Fraïssé limit for
-      every Fraïssé class is not in Mathlib at this commit; the file Fraisse.lean lists
-      it as a task.
-    checked: 2026-12-17
+      Fraïssé limits of a class are isomorphic, under the additional assumption that L
+      has countably many function symbols. The arbitrary-language existence theorem for
+      Fraïssé classes of countable structures is not in Mathlib at this commit; the file
+      Fraisse.lean lists existence even under its narrower hypothesis as a task.
+    checked: 2026-12-18
 
 prop:fraisse-finite-sets:
   - decl: [FirstOrder.Language.empty.isFraisseLimit_of_countable_infinite, FirstOrder.Language.empty.isFraisse_finite]
@@ -4088,9 +4090,8 @@ rem:inaccessible-existence:
     match: related
     note: >-
       The cardinality of the type of all ordinals of a universe, as a cardinal of a higher universe, is
-      inaccessible. So, as the
-      docstring notes, the foundations of Lean prove the existence of such cardinals.
-    checked: 2026-12-17
+      inaccessible. This asserts existence in Lean's foundations, not in ZFC.
+    checked: 2026-12-18
 
 thm:koenig-cofinality:
   - decl: [Cardinal.lt_power_cof_ord, Cardinal.lt_cof_ord_power]
@@ -4596,8 +4597,9 @@ rem:zfset-mathlib:
     match: related
     note: >-
       Cardinal.univ, the cardinality of the type of all ordinals of a universe as a cardinal of a higher
-      universe, is inaccessible.
-    checked: 2026-12-17
+      universe, is inaccessible in Lean's foundations. This does not formalise the conditional
+      set-theoretic interpretation of the pre-set quotient or the Grothendieck-universe characterisation.
+    checked: 2026-12-18
 
 def:class-of-sets:
   - decl: [ZFClass, ZFClass.CMem, ZFClass.cmem_univ, ZFClass.sUnion, ZFClass.sInter, ZFClass.powerset]
