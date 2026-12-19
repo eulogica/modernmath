@@ -206,8 +206,8 @@ class FrontPageTest(unittest.TestCase):
             site = Path(folder)
             entry = site / "topological-groups" / "topological-groups" / "index.html"
             entry.parent.mkdir(parents=True)
-            (site / "index.html").write_text(page.format("ModernMath"), encoding="utf-8")
-            entry.write_text(page.format("Topological groups - ModernMath"), encoding="utf-8")
+            (site / "index.html").write_text(page.format("ModernMath"), encoding="utf-8", newline="\n")
+            entry.write_text(page.format("Topological groups - ModernMath"), encoding="utf-8", newline="\n")
             with mock.patch.object(sys, "argv", ["head_tags.py", folder]), redirect_stdout(io.StringIO()):
                 head_tags.main()
             front, other = (p.read_text(encoding="utf-8") for p in (site / "index.html", entry))

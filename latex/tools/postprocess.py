@@ -201,7 +201,7 @@ MAX_TREE = 120
 
 def read_tags():
     pairs = []
-    for line in (ROOT / "tags").read_text().splitlines():
+    for line in (ROOT / "tags").read_text(encoding="utf-8").splitlines():
         line = line.strip()
         if line and not line.startswith("#"):
             tag, label = line.split()
@@ -213,7 +213,7 @@ def load_pages():
     pages = {}
     for path in sorted(SITE.glob("*.html")):
         if path.name not in SKIP:
-            pages[path.name] = BeautifulSoup(path.read_text(), "html.parser")
+            pages[path.name] = BeautifulSoup(path.read_text(encoding="utf-8"), "html.parser")
     return pages
 
 
@@ -223,7 +223,7 @@ def pdf_numbers():
     aux = ROOT / "modernmath.aux"
     if not aux.exists():
         return {}
-    return dict(re.findall(r"\\newlabel\{([^}]+)\}\{\{([^}]*)\}", aux.read_text(errors="replace")))
+    return dict(re.findall(r"\\newlabel\{([^}]+)\}\{\{([^}]*)\}", aux.read_text(encoding="utf-8", errors="replace")))
 
 
 NUMBERS = pdf_numbers()
@@ -238,7 +238,7 @@ def labelled_items():
     env = re.compile(r"\\begin\{(%s)\*?\}" % "|".join(THEOREM_ENVS))
     out = {}
     for f in sorted((ROOT / "entries").rglob("*.tex")):
-        text = f.read_text()
+        text = f.read_text(encoding="utf-8")
         for m in re.finditer(r"\\item(?:\[[^\]]*\])?\s*\\label\{([^}]+)\}", text):
             begin = None
             for b in env.finditer(text, 0, m.start()):
@@ -470,7 +470,7 @@ def source_locations():
     locs = {}
     for stem in layout.stems(ROOT):
         path = ROOT / "entries" / f"{stem}.tex"
-        for i, line in enumerate(path.read_text().splitlines(), 1):
+        for i, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
             for m in LABEL_RE.finditer(line):
                 locs[m.group(1)] = (layout.tex_rel(stem), i)
     return locs
@@ -499,7 +499,7 @@ def section_source_note(tex_path):
 
 
 def extract_dot():
-    page = (SITE / "dep_graph_document.html").read_text()
+    page = (SITE / "dep_graph_document.html").read_text(encoding="utf-8")
     m = re.search(r"renderDot\(`(.*?)`\)", page, re.S)
     return m.group(1) if m else None
 
@@ -541,7 +541,7 @@ def source_dependencies():
     deps = {}
     for path in [ROOT / "entries" / f"{stem}.tex" for stem in layout.stems(ROOT)]:
         last = None
-        for m in ENV_RE.finditer(path.read_text()):
+        for m in ENV_RE.finditer(path.read_text(encoding="utf-8")):
             env, body = m.group(1), m.group(2)
             if env != "proof":
                 lab = LABEL_RE.search(body)
@@ -663,7 +663,7 @@ def proof_tree_svg(root, items, uses, cites, bib, name_of, tag_prefix="", bib_pr
         lines.append(f'"{u}" -> "{v}"{" [style=dashed]" if u.startswith("cite:") else ""};')
     lines.append("}")
     dot = "\n".join(lines)
-    drawn = subprocess.run(["dot", "-Tsvg"], input=dot, capture_output=True, text=True)
+    drawn = subprocess.run(["dot", "-Tsvg"], input=dot, capture_output=True, text=True, encoding="utf-8")
     if drawn.returncode != 0:
         print(f"warning: no proof tree for {root}: {drawn.stderr.strip()}", file=sys.stderr)
         return None
@@ -747,7 +747,7 @@ def main():
                 continue
             (SITE / "figures").mkdir(exist_ok=True)
             shutil.copy(svg_file, SITE / "figures" / svg_file.name)
-            title = re.search(r"<title>(.*?)</title>", svg_file.read_text(), re.S)
+            title = re.search(r"<title>(.*?)</title>", svg_file.read_text(encoding="utf-8"), re.S)
             img["src"] = f"figures/{svg_file.name}"
             img["alt"] = html.unescape(title.group(1)) if title else ""
             img["style"] = "width:100%;max-width:680px;height:auto"
@@ -1252,13 +1252,13 @@ def main():
             # page of the entry: a statement without a name, a section, an equation, an
             # item, a figure or a table.
             soup.head.append(soup.new_tag("meta", attrs={"name": "robots", "content": "noindex,follow"}))
-        (SITE / "tag" / f"{it['tag']}.html").write_text(str(soup))
+        (SITE / "tag" / f"{it['tag']}.html").write_text(str(soup), encoding="utf-8", newline="\n")
 
     # Tags whose items were removed. latex/tags is append-only and a tag is never given
     # to another item, so the tag keeps a page, which says that its item is gone. A
     # label that is still in the sources but has no anchor on the pages is a fault of
     # this script: stop, so that it is fixed.
-    in_sources = {l for f in (ROOT / "entries").rglob("*.tex") for l in LABEL_RE.findall(f.read_text())}
+    in_sources = {l for f in (ROOT / "entries").rglob("*.tex") for l in LABEL_RE.findall(f.read_text(encoding="utf-8"))}
     unanchored = sorted(l for _, l in pairs if l not in items and l in in_sources)
     if unanchored:
         sys.exit("Labels with no anchor on the pages: " + ", ".join(unanchored))
@@ -1266,7 +1266,7 @@ def main():
     merged = {}
     table = ROOT.parent / "legacy" / "merged-labels.tsv"
     if table.exists():
-        for line in table.read_text().splitlines():
+        for line in table.read_text(encoding="utf-8").splitlines():
             if line.strip() and not line.startswith("#"):
                 old_label, new_label = line.split("\t")
                 merged[old_label] = new_label.strip()
@@ -1297,7 +1297,7 @@ def main():
         add_chrome(soup, 1)
         # A retired tag remains a permanent address for references to the old item.
         soup.head.append(soup.new_tag("meta", attrs={"name": "robots", "content": "noindex,follow"}))
-        (SITE / "tag" / f"{tag}.html").write_text(str(soup))
+        (SITE / "tag" / f"{tag}.html").write_text(str(soup), encoding="utf-8", newline="\n")
 
     # Tag index.
     soup = copy.deepcopy(pages["index.html"])
@@ -1321,7 +1321,7 @@ def main():
         'if(/^[0-9A-Z]{4}$/.test(v))location.href="tag/"+v+".html";});}</script>')
     set_main(soup, nodes, "All tags")
     add_chrome(soup, 0)
-    (SITE / "tags.html").write_text(str(soup))
+    (SITE / "tags.html").write_text(str(soup), encoding="utf-8", newline="\n")
 
     # The formalisations: what is formalised, part by part, and where the data come from.
     soup = copy.deepcopy(pages["index.html"])
@@ -1479,7 +1479,8 @@ def main():
             here = u in rests_on_all(v)
             lines.append(f'"{u}" -> "{v}"{"" if here else " [style=dashed]"};')
         lines.append("}")
-        drawn = subprocess.run(["dot", "-Tsvg"], input="\n".join(lines), capture_output=True, text=True)
+        drawn = subprocess.run(["dot", "-Tsvg"], input="\n".join(lines), capture_output=True, text=True,
+                               encoding="utf-8")
         if drawn.returncode == 0:
             nodes += frag(
                 '<h2>How the formalisations depend on each other</h2>'
@@ -1494,7 +1495,7 @@ def main():
             main_text_nodes.append(wrap)
     set_main(soup, nodes, "Formalisation")
     add_chrome(soup, 0)
-    (SITE / "formalisation.html").write_text(str(soup))
+    (SITE / "formalisation.html").write_text(str(soup), encoding="utf-8", newline="\n")
 
     # The flags of the results: what each means, how many, and which.
     soup = copy.deepcopy(pages["index.html"])
@@ -1548,7 +1549,7 @@ def main():
         'latex/tools/status.py</a>.</p>')
     set_main(soup, nodes, "Flags of the results")
     add_chrome(soup, 0)
-    (SITE / "status.html").write_text(str(soup))
+    (SITE / "status.html").write_text(str(soup), encoding="utf-8", newline="\n")
 
     # Static dependency graph.
     dot = extract_dot()
@@ -1570,7 +1571,7 @@ def main():
         dot = re.sub(r'"([^"]+)"\s*\[label=[^\]]*\]', relabel, dot)
         dot = dot.replace("graph [bgcolor=transparent];",
                           "graph [bgcolor=transparent, rankdir=TB, nodesep=0.25, ranksep=0.45];")
-        svg = subprocess.run(["dot", "-Tsvg"], input=dot, capture_output=True, text=True,
+        svg = subprocess.run(["dot", "-Tsvg"], input=dot, capture_output=True, text=True, encoding="utf-8",
                              check=True).stdout
         svg = svg[svg.find("<svg"):]
         soup = copy.deepcopy(pages["index.html"])
@@ -1596,14 +1597,14 @@ def main():
         set_main(soup, nodes, "Dependency graph")
         soup.find("div", class_="content-wrapper")["class"] = ["content-wrapper", "wide"]
         add_chrome(soup, 0)
-        (SITE / "graph.html").write_text(str(soup))
+        (SITE / "graph.html").write_text(str(soup), encoding="utf-8", newline="\n")
 
     # The plugin's interactive graph page gets the same navigation.
     dg = SITE / "dep_graph_document.html"
     if dg.exists():
-        soup = BeautifulSoup(dg.read_text(), "html.parser")
+        soup = BeautifulSoup(dg.read_text(encoding="utf-8"), "html.parser")
         add_chrome(soup, 0)
-        dg.write_text(str(soup))
+        dg.write_text(str(soup), encoding="utf-8", newline="\n")
 
     # Links from each section page to its source files.
     for label, it in items.items():
@@ -1891,7 +1892,8 @@ def main():
     # Each entry, and each area, is also a page of the MyST version.
     print(f"{name_twins(pages, page_of_file)} pages name their page in the MyST version as the canonical one")
 
-    (SITE / "styles" / "encyclopaedia.css").write_text(CSS + formal.highlight_css(".lean-code pre") + "\n")
+    (SITE / "styles" / "encyclopaedia.css").write_text(CSS + formal.highlight_css(".lean-code pre") + "\n",
+                                                       encoding="utf-8", newline="\n")
     for name, soup in pages.items():
         # Browser tabs and tooltips (such as those of the arrows to the previous and
         # next sections) show titles as they are, so write their maths in Unicode.
@@ -1899,7 +1901,7 @@ def main():
             soup.title.string = site_map.untex(soup.title.string)
         for el in soup.find_all(title=True):
             el["title"] = site_map.untex(el["title"])
-        (SITE / name).write_text(str(soup))
+        (SITE / name).write_text(str(soup), encoding="utf-8", newline="\n")
     print(f"{len(items)} tagged items, {len(pages)} pages, tag pages in {SITE / 'tag'}")
 
 

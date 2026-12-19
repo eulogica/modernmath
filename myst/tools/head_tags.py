@@ -287,7 +287,7 @@ def other_pages(site):
             tags.append(f'<link rel="canonical" href="{url}"/>')
         if "apple-touch-icon" not in head:
             tags.append('<link rel="apple-touch-icon" href="/apple-touch-icon.png"/>')
-        page.write_text(head + "".join(tags) + tail, encoding="utf-8")
+        page.write_text(head + "".join(tags) + tail, encoding="utf-8", newline="\n")
         done += 1
     print(f"Completed the head of {done} other pages (link previews)")
 
@@ -366,7 +366,7 @@ def main():
             tags.append(KEEP_TITLE)
         if path in entry_stems:
             tags.append(breadcrumb_json(tree, entry_stems[path], path))
-        page.write_text(head + "".join(tags) + rest, encoding="utf-8")
+        page.write_text(head + "".join(tags) + rest, encoding="utf-8", newline="\n")
         done += 1
     print(f"Completed the head of {done} MyST pages "
           f"({len(described)} with a description of their own, {len(cards)} area cards)")
