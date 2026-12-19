@@ -146,7 +146,7 @@ $U_j\subsetneq U_{j+1}$.
 :label: lem-slice-sets-semilinear
 
 Let $S\subseteq\mathbb{N}^n$ have the following property: if $x,y,z\in\mathbb{N}^n$ and the
-elements $x$, $x+y$ and $x+z$ are in $S$, then $x+y+z$ is in $S$. The set $S$ is semilinear (Theorem 3.1 in {cite}`GanardiEtAl2022`).
+elements $x$, $x+y$ and $x+z$ are in $S$, then $x+y+z$ is in $S$. The set $S$ is semilinear (Theorem 3.1 of {cite}`GanardiEtAl2022`).
 :::
 
 :::{prf:proof}

@@ -614,7 +614,8 @@ n_0=\begin{cases}
 \max\{2,c(\alpha),h(\alpha)+1\},&\beta=\varepsilon_0.
 \end{cases}
 $$
-For each fixed $\alpha$ the first bound is the least threshold valid simultaneously
+For each fixed $\alpha$ the first bound is the least threshold, that is, the least
+such $n_0$, valid simultaneously
 for all $\alpha<\beta<\varepsilon_0$, and the second is the least threshold valid
 simultaneously for all $\alpha<\beta\leq\varepsilon_0$. Neither is asserted to be
 the least threshold for a particular pair $(\alpha,\beta)$.
@@ -634,8 +635,17 @@ reached from $\beta$ by finitely many $n$-steps, possibly by none. Every nonzero
 below $\varepsilon_0$ admits a step to a smaller ordinal, so $\beta\to_n0$ for every
 $\beta<\varepsilon_0$. For $n\geq1$ and $\beta\to_n\alpha$,
 $f_\beta(n)\geq f_\alpha(n)$: the values agree at a limit step, and at a successor step
-$f_{\xi+1}(n)=f_\xi^n(n)\geq f_\xi(n)$ by the preceding inequality. The coefficient norm
-and a related descent bound appear in {cite}`Schmitz2014` (Section 3.2.4, equations (18)–(19) of the author version).
+$f_{\xi+1}(n)=f_\xi^n(n)\geq f_\xi(n)$ by the preceding inequality. The descent used below
+for the bound $\max\{2,c(\alpha)\}$ is in {cite}`SchwichtenbergWainer2012` (Section 4.2.1, p. 158),
+with the same fundamental sequences: if $\alpha<\beta$ and $c(\alpha)\leq n$, then
+$\alpha$ lies in the finite set denoted by $\beta[n]$ there, that is,
+$\beta\to_n\alpha+1$; see also {cite}`Schmitz2014` (Section 3.2.4, equations (18)–(19) of the author version). For their
+hierarchy, in which the function with the index $\alpha+1$ iterates once more,
+Section 4.2.2, pp. 162–163 of {cite}`SchwichtenbergWainer2012` derives the corresponding
+strict inequality for $n\geq1$. In Wainer's original hierarchy, whose fundamental
+sequences and functions differ from those used here, the function with a smaller index
+is strictly below the function with a larger index at every argument larger than a code
+number of the smaller index (Lemma 3.2, p. 143 of {cite}`Wainer1970`).
 
 We first record two properties of the steps. If $\sigma=0$ or the last exponent in
 the Cantor normal form of $\sigma$ is at least $\gamma$, an $n$-step from
@@ -649,10 +659,12 @@ under the same hypothesis on $\sigma$. For one step from a successor
 $\gamma=\delta+1$, the fundamental sequence gives the step to
 $\sigma+\omega^\delta(n+1)$, from which $n$ copies of $\omega^\delta$ can be removed
 by the first property. For one step from a limit $\gamma$ the fundamental sequence gives
-the step to $\sigma+\omega^{\gamma[n]}$ directly. These two cases prove the assertion
-for any finite sequence of steps.
+the step to $\sigma+\omega^{\gamma[n]}$ directly. Since the exponents only decrease
+along the steps, the hypothesis on $\sigma$ is preserved, and these two cases prove the
+assertion for any finite sequence of steps.
 
-We now show that, whenever $\lambda<\varepsilon_0$ is a limit ordinal,
+We now prove the *interval property*: whenever $\lambda<\varepsilon_0$ is a limit
+ordinal,
 $$
 \lambda[n]\leq\xi<\lambda
 \quad\Longrightarrow\quad c(\xi)\geq n+1\text{ and }\xi\to_n\lambda[n].
@@ -689,7 +701,8 @@ on $\alpha$. If a term of its Cantor normal form has a coefficient $k\geq n+1$,
 write $\alpha=\sigma+\omega^\eta k+u$ using that term, with $u<\omega^\eta$.
 Put $\lambda=\sigma+\omega^{\eta+1}$. All exponents of $\sigma$ are at least
 $\eta+1$, so $\lambda[n]=\sigma+\omega^\eta(n+1)\leq\alpha<\lambda$.
-Otherwise some exponent $\gamma$ of $\alpha$ has $c(\gamma)>n$. By induction
+Otherwise some exponent $\gamma$ of $\alpha$ has $c(\gamma)>n$, and
+$\gamma<\omega^\gamma\leq\alpha$ by {prf:ref}`prop-epsilon-numbers`(3). By induction
 there is a limit ordinal $\delta<\varepsilon_0$ with
 $\delta[n]\leq\gamma<\delta$. Let $\sigma$ consist of all the initial terms
 of $\alpha$ with exponents at least $\delta$; the remaining summand is nonzero
@@ -703,7 +716,7 @@ For $c(\alpha)\geq3$, take $n=c(\alpha)-1$ and choose such a $\lambda$.
 The interval property gives $\alpha\to_n\lambda[n]$, so that
 $f_\alpha(n)\geq f_{\lambda[n]}(n)=f_\lambda(n)$. Also $f_\xi(1)=2$ for every
 $\xi<\varepsilon_0$, by induction on $\xi$: at a successor the iterate is of
-length one, and at a limit we use the preceding fundamental-sequence term.
+length one, and $f_\lambda(1)=f_{\lambda[1]}(1)$ at a limit $\lambda$.
 Thus no smaller threshold works for every $\beta$ strictly between $\alpha$
 and $\varepsilon_0$.
 

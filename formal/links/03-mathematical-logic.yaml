@@ -4564,13 +4564,13 @@ def:extensional-equivalence:
 
 prop:pre-set-equivalence:
   - decl: [PSet.Equiv.refl, PSet.Equiv.symm, PSet.Equiv.trans, PSet.equiv_iff_mem, PSet.Mem.congr_left, PSet.Mem.congr_right, PSet.mem_wf]
-    match: partial
+    match: related
     note: >-
-      In the order of the statements, for the pre-sets of Mathlib, that is, for a universe of types in the
-      place of the inaccessible cardinal of the entry. The statement for an arbitrary inaccessible
-      cardinal is not in Mathlib. Mathlib proves the items by induction on pre-sets; the entry deduces
-      them from the function to V_kappa, which is not in Mathlib.
-    checked: 2026-12-17
+      The analogue in Lean's type theory: the same items, in the order of the statements, for the pre-sets
+      of Mathlib over a universe of types, where no inaccessible cardinal of ZFC is involved. The
+      statement for an arbitrary inaccessible cardinal is not in Mathlib. Mathlib proves the items by
+      induction on pre-sets; the entry deduces them from the function to V_kappa, which is not in Mathlib.
+    checked: 2026-12-18
 
 def:zfc-set-model:
   - decl: [ZFSet, ZFSet.mk, ZFSet.eq, ZFSet.mk_mem_iff]
@@ -4581,16 +4581,17 @@ def:zfc-set-model:
     checked: 2026-12-17
 
 thm:zfc-axioms-model:
-  - decl: [ZFSet.ext, ZFSet.coeEquiv, ZFSet.mem_sep, ZFSet.mem_image, ZFSet.notMem_empty, ZFSet.mem_pair, ZFSet.mem_sUnion, ZFSet.mem_powerset, ZFSet.omega_zero, ZFSet.omega_succ, ZFSet.regularity, ZFSet.choice, ZFSet.choice_isFunc, ZFSet.choice_cmem]
-    match: partial
+  - decl: [ZFSet.ext, ZFSet.coeEquiv, Cardinal.small_iff_lift_mk_lt_univ, ZFSet.mem_sep, ZFSet.mem_image, ZFSet.notMem_empty, ZFSet.mem_pair, ZFSet.mem_sUnion, ZFSet.mem_powerset, ZFSet.omega_zero, ZFSet.omega_succ, ZFSet.regularity, ZFSet.choice, ZFSet.choice_isFunc, ZFSet.choice_cmem]
+    match: related
     note: >-
-      All items, in the order of the statements, for the model ZFSet, that is, for a universe of types in
-      the place of the inaccessible cardinal of the entry. The statement for an arbitrary inaccessible
-      cardinal is not in Mathlib. For (2) see ZFSet.coeEquiv, a bijection between ZFSet and the small
-      subsets of ZFSet. In (4) the instance ZFSet.Definable is supplied for every function by
+      The analogue in Lean's type theory: all items, in the order of the statements, for the model ZFSet
+      of a universe of types, where no inaccessible cardinal of ZFC is involved. The statement for an
+      arbitrary inaccessible cardinal is not in Mathlib. For (2) see ZFSet.coeEquiv, a bijection between
+      ZFSet and the small subsets of ZFSet, and Cardinal.small_iff_lift_mk_lt_univ, which expresses
+      smallness by a cardinal bound. In (4) the instance ZFSet.Definable is supplied for every function by
       Classical.allZFSetDefinable. In (8) the value of the choice function is expressed with the function
       values ZFClass.fval for classes.
-    checked: 2026-12-17
+    checked: 2026-12-18
 
 rem:zfset-mathlib:
   - decl: Cardinal.IsInaccessible.univ
@@ -4612,13 +4613,13 @@ def:class-of-sets:
 
 thm:classes-over-v-kappa:
   - decl: [ZFSet.coeEquiv, ZFClass.cmem_univ, ZFClass.univ_notCMem_univ, ZFSet.mem_irrefl, ZFSet.isOrdinal_notCMem_univ, ZFClass.coe_sUnion, ZFClass.coe_powerset, ZFClass.coe_sInter, ZFClass.sInter_empty, ZFClass.eq_univ_of_powerset_subset]
-    match: partial
+    match: related
     note: >-
-      In the order of the statements, for the classes over the model ZFSet, that is, for a universe of
-      types in the place of the inaccessible cardinal of the entry. The statement for V_kappa with an
-      arbitrary inaccessible cardinal kappa is not in Mathlib, and neither is the equality of the class of
-      the ordinals in V_kappa with kappa.
-    checked: 2026-12-17
+      The analogue in Lean's type theory: the items, in the order of the statements, for the classes over
+      the model ZFSet of a universe of types, where no inaccessible cardinal of ZFC is involved. The
+      statement for V_kappa with an arbitrary inaccessible cardinal kappa is not in Mathlib, and neither
+      is the equality of the class of the ordinals in V_kappa with kappa.
+    checked: 2026-12-18
 
 def:hereditarily-finite-list:
   - decl: [Lists, Lists.ofList, Lists.instSetoidLists, Lists.mem, Finsets]
