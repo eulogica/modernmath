@@ -36,7 +36,7 @@ LONGEST = 40  # problems listed in full; the rest are counted
 
 
 def problems(path):
-    html = path.read_text(errors="replace")
+    html = path.read_text(encoding="utf-8", errors="replace")
     mathjax = "mathjax" in html.lower()
     soup = BeautifulSoup(html, "html.parser")
     found = []

@@ -162,7 +162,7 @@ class Context:
             for target in f["illustrates"]:
                 self.illustrated.setdefault(target, []).append(f)
         self.tags = {}
-        for line in (ROOT / "latex" / "tags").read_text().splitlines():
+        for line in (ROOT / "latex" / "tags").read_text(encoding="utf-8").splitlines():
             parts = line.split()
             if len(parts) == 2 and not line.startswith("#"):
                 self.tags[parts[1]] = parts[0]
@@ -331,7 +331,7 @@ def relocate(entries, ctx):
     pending = []
     for path in entries:
         stem = layout.stem_of_myst(path)
-        lines = path.read_text().split("\n")
+        lines = path.read_text(encoding="utf-8").split("\n")
         if DONE in lines:
             continue
         expected = list(ctx.proofs.get(stem, []))
@@ -353,13 +353,13 @@ def relocate(entries, ctx):
         ctx.proofs[stem] = [p for p in ctx.proofs[stem] if p[3]]
         pending.append((path, lines))
     for path, lines in pending:
-        path.write_text("\n".join(lines))
+        path.write_text("\n".join(lines), encoding="utf-8", newline="\n")
     return sum(len(v) for v in ctx.moved.values())
 
 
 def annotate(path, ctx):
     """Numbers, proof labels and link blocks for one entry."""
-    lines = path.read_text().split("\n")
+    lines = path.read_text(encoding="utf-8").split("\n")
     if DONE in lines:
         return 0, 0, []
     proofs = list(ctx.proofs.get(layout.stem_of_myst(path), []))
@@ -429,7 +429,7 @@ def annotate(path, ctx):
                             ":enumerated: false"] + body + [":::"]
         i = end + 1
     out += ["", DONE]
-    path.write_text("\n".join(out))
+    path.write_text("\n".join(out), encoding="utf-8", newline="\n")
     if proofs:
         missing.append(f"{len(proofs)} LaTeX proofs of {layout.stem_of_myst(path)} without a MyST twin")
     return numbered, linked, missing
@@ -438,7 +438,7 @@ def annotate(path, ctx):
 def check_proofs(path, ctx):
     """The proof labels taken from the LaTeX twins, against the MyST text: each MyST
     proof should follow its statement or name it in its title."""
-    lines, expected = path.read_text().split("\n"), list(ctx.proofs.get(layout.stem_of_myst(path), []))
+    lines, expected = path.read_text(encoding="utf-8").split("\n"), list(ctx.proofs.get(layout.stem_of_myst(path), []))
     if DONE in lines:  # already annotated (and its proofs moved): nothing to check
         return []
     last, odd = None, []
@@ -483,12 +483,12 @@ def plain_titles(paths):
     """Write the maths in each page's title in Unicode; the titles changed."""
     changed = []
     for path in paths:
-        lines = path.read_text().split("\n")
+        lines = path.read_text(encoding="utf-8").split("\n")
         for i, line in enumerate(lines):
             if line.startswith("# "):
                 if site_map.untex(line) != line:
                     lines[i] = site_map.untex(line)
-                    path.write_text("\n".join(lines))
+                    path.write_text("\n".join(lines), encoding="utf-8", newline="\n")
                     changed.append(lines[i][2:])
                 break
     return changed
@@ -497,7 +497,7 @@ def plain_titles(paths):
 def plain_bibliography():
     """Point the build at copies of the .bib files with their maths in Unicode."""
     yml = MYST / "myst.yml"
-    text = yml.read_text()
+    text = yml.read_text(encoding="utf-8")
     if not BIBLIOGRAPHY.search(text):
         return False
     PLAIN_BIBLIOGRAPHY.mkdir(exist_ok=True)
@@ -505,10 +505,10 @@ def plain_bibliography():
     def plain(m):
         name = m.group(2)
         copy = PLAIN_BIBLIOGRAPHY / f"{name}.bib"
-        copy.write_text(site_map.untex((ROOT / "references" / f"{name}.bib").read_text(),
-                                       superscripts=False))
+        copy.write_text(site_map.untex((ROOT / "references" / f"{name}.bib").read_text(encoding="utf-8"),
+                                       superscripts=False), encoding="utf-8", newline="\n")
         return f"{m.group(1)}- {copy}"
-    yml.write_text(BIBLIOGRAPHY.sub(plain, text))
+    yml.write_text(BIBLIOGRAPHY.sub(plain, text), encoding="utf-8", newline="\n")
     return True
 
 
@@ -517,7 +517,7 @@ def grouped_toc():
     myst.yml (the sidebar), as the strands of part.tex do; the file itself lists each
     area's entries by pattern, so that a new entry needs no line there."""
     yml = MYST / "myst.yml"
-    text = yml.read_text()
+    text = yml.read_text(encoding="utf-8")
     start, end = text.index("  toc:\n"), text.index("  exclude:\n")
     if "        - title:" in text[start:end]:
         return False
@@ -537,7 +537,7 @@ def grouped_toc():
             group = starts[stem]
             rows += [f"        - title: {json.dumps(group, ensure_ascii=False)}", "          children:"]
         rows.append(f"            - file: {layout.myst_rel(stem)[len('myst/'):]}")
-    yml.write_text(text[:start] + "\n".join(rows) + "\n" + text[end:])
+    yml.write_text(text[:start] + "\n".join(rows) + "\n" + text[end:], encoding="utf-8", newline="\n")
     return True
 
 
@@ -572,7 +572,7 @@ def main():
         code, slug = path.parent.name[:2], path.parent.name[3:]
         if not (ROOT / "images" / "modernmath" / "art" / "areas" / f"{slug}-banner.svg").is_file():
             continue
-        lines = path.read_text().split("\n")
+        lines = path.read_text(encoding="utf-8").split("\n")
         if any("mm-area-banner" in line for line in lines):
             continue
         title = next(i for i, line in enumerate(lines) if line.startswith("# "))
@@ -583,15 +583,15 @@ def main():
                       f":alt: The area {name}: its code {code} in MSC2020, beside a network of nodes.",
                       f":class: mm-area-banner mm-area-banner-{theme}", "```"]
         lines[title + 1:title + 1] = block
-        path.write_text("\n".join(lines))
+        path.write_text("\n".join(lines), encoding="utf-8", newline="\n")
         banners += 1
     print(f"Put the banners of {banners} areas under their titles")
 
     index = MYST / "index.md"
-    text = index.read_text()
+    text = index.read_text(encoding="utf-8")
     if MARK in text:
         code = MAP_WIDGET.read_text(encoding="utf-8")
-        MAP_WIDGET.write_text(with_map_data(code, site_map.map_data(src, "myst")), encoding="utf-8")
+        MAP_WIDGET.write_text(with_map_data(code, site_map.map_data(src, "myst")), encoding="utf-8", newline="\n")
         # The map is wider than the text: it runs into the right margin, which the
         # front page leaves free (`site: hide_outline` in its front matter).
         block = ("## The areas\n\n"
@@ -605,16 +605,16 @@ def main():
     if EXPLORE_MARK in text:
         text = text.replace(EXPLORE_MARK, explore_cards(), 1)
         print("Put the cards of the views of ModernMath on the front page")
-    index.write_text(text)
+    index.write_text(text, encoding="utf-8", newline="\n")
 
     # The root of the tree of ModernMath is the home page: list its children, the
     # areas of MSC2020 (msc/tools/pages.py writes a page for every node at /msc/).
-    text = index.read_text()
+    text = index.read_text(encoding="utf-8")
     sys.path.insert(0, str(ROOT / "msc" / "tools"))
     import pages as msc_pages  # noqa: E402  (msc/tools/pages.py)
     if AREAS in text:
         listed = f":::{{div}}\n:class: mm-areas\n\n{msc_pages.areas_markdown()}\n:::"
-        index.write_text(text.replace(AREAS, listed, 1))
+        index.write_text(text.replace(AREAS, listed, 1), encoding="utf-8", newline="\n")
         print("Listed the areas of MSC2020, the children of the root, in index.md")
 
     # Each entry is a node of the tree (rank 4): after its opening, its place in the tree.
@@ -622,14 +622,14 @@ def main():
     tree = msc_pages.Tree()
     placed = 0
     for path in entries:
-        lines = path.read_text().split("\n")
+        lines = path.read_text(encoding="utf-8").split("\n")
         if OPENED in lines:
             continue
         title = next(i for i, line in enumerate(lines) if line.startswith("# "))
         stem = layout.stem_of_myst(path)
         end = after_opening(lines, title)
         lines[end:end] = ["", OPENED, "", *msc_pages.classified_markdown(tree, stem).split("\n")]
-        path.write_text("\n".join(lines))
+        path.write_text("\n".join(lines), encoding="utf-8", newline="\n")
         placed += 1
     print(f"Showed the place in the tree of ModernMath of {placed} entries")
 
