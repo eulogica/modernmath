@@ -70,7 +70,7 @@ def rename(text, part, myst):
 
 def read_strands(src):
     """The strands of a wiki's map, from its latex/tools/site_map.py."""
-    text = (src / "latex/tools/site_map.py").read_text()
+    text = (src / "latex/tools/site_map.py").read_text(encoding="utf-8")
     block = re.search(r"^STRANDS = \[(.*?)^\]", text, re.S | re.M).group(1)
     return re.findall(r'\("([^"]+)",\s*"([^"]+)"\)', block)
 
@@ -88,7 +88,7 @@ layout_alphabet = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ"
 
 def read_tags(src):
     pairs = []
-    for line in (src / "latex/tags").read_text().splitlines():
+    for line in (src / "latex/tags").read_text(encoding="utf-8").splitlines():
         line = line.strip()
         if line and not line.startswith("#"):
             tag, label = line.split()
@@ -133,7 +133,7 @@ def main():
         if not src.exists():
             continue
         part_inputs.append(slug)
-        main_tex = (src / "latex/main.tex").read_text()
+        main_tex = (src / "latex/main.tex").read_text(encoding="utf-8")
         stems = re.findall(r"\\input\{entries/([^}]+)\}", main_tex)
         out_tex = ROOT / "latex/entries" / slug
         out_md = ROOT / "myst" / slug
@@ -142,17 +142,20 @@ def main():
 
         # Entries, LaTeX and MyST.
         for stem in stems:
-            tex = (src / "latex/entries" / f"{stem}.tex").read_text()
+            tex = (src / "latex/entries" / f"{stem}.tex").read_text(encoding="utf-8")
             if stem == "00-about":
                 tex = tex.replace("\\section{About this encyclopaedia}", "\\section{About this part}", 1)
-            (out_tex / f"{stem}.tex").write_text(rename(tex, slug, myst=False))
+            (out_tex / f"{stem}.tex").write_text(rename(tex, slug, myst=False),
+                                                 encoding="utf-8", newline="\n")
             md = src / "myst/entries" / f"{stem}.md"
             if stem == "00-about":
-                text = (src / "myst/index.md").read_text()
+                text = (src / "myst/index.md").read_text(encoding="utf-8")
                 text = intro_page(text)
-                (out_md / "index.md").write_text(rename(text, slug, myst=True))
+                (out_md / "index.md").write_text(rename(text, slug, myst=True),
+                                                 encoding="utf-8", newline="\n")
             elif md.exists():
-                (out_md / f"{stem}.md").write_text(rename(md.read_text(), slug, myst=True))
+                (out_md / f"{stem}.md").write_text(rename(md.read_text(encoding="utf-8"), slug, myst=True),
+                                                   encoding="utf-8", newline="\n")
         strands = read_strands(src)
         lines = [f"% {title}: a part of ModernMath (see latex/tools/layout.py).",
                  f"% Former wiki: https://github.com/eulogica/{REPOS[slug]}",
@@ -162,7 +165,7 @@ def main():
                    for stem, t in strands],
                  "",
                  *[f"\\input{{entries/{slug}/{stem}}}" for stem in stems]]
-        (out_tex / "part.tex").write_text("\n".join(lines) + "\n")
+        (out_tex / "part.tex").write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
 
         # Tags.
         old_pairs = read_tags(src)
@@ -177,10 +180,11 @@ def main():
                 n += 1
             tag_lines.append(f"{new_tag} {new_label}")
             legacy.append(f"{old_tag}\t{new_tag}\t{old_label}\t{new_label}")
-        (ROOT / "legacy" / f"{slug}.tsv").write_text("\n".join(legacy) + "\n")
+        (ROOT / "legacy" / f"{slug}.tsv").write_text("\n".join(legacy) + "\n",
+                                                     encoding="utf-8", newline="\n")
 
         # Bibliography.
-        for key, text in bib_entries((src / "references.bib").read_text()):
+        for key, text in bib_entries((src / "references.bib").read_text(encoding="utf-8")):
             entry = bib.setdefault(key, {"text": text, "parts": []})
             if len(text) > len(entry["text"]):
                 entry["text"] = text  # keep the fuller record
@@ -192,10 +196,11 @@ def main():
             target = ROOT / "figures" / f"{name}.svg"
             assert not target.exists(), f"figure {name}.svg in two parts"
             shutil.copy(svg, target)
-        script = (src / "figures/make_figures.py").read_text()
+        script = (src / "figures/make_figures.py").read_text(encoding="utf-8")
         for old, new in FIGURE_RENAMES.get(slug, {}).items():
             script = script.replace(f'"{old}.svg"', f'"{new}.svg"').replace(f"'{old}.svg'", f"'{new}.svg'")
-        (ROOT / "figures" / f"make_{slug.replace('-', '_')}.py").write_text(script)
+        (ROOT / "figures" / f"make_{slug.replace('-', '_')}.py").write_text(script, encoding="utf-8",
+                                                                            newline="\n")
 
         # Widgets: the same two in every wiki, plus the topological dynamics illustrations.
         for w in sorted((src / "myst/widgets").glob("*")):
@@ -203,17 +208,17 @@ def main():
                 shutil.copy(w, ROOT / "myst/widgets" / w.name)
                 widgets_done.add(w.name)
 
-    (ROOT / "latex/tags").write_text("\n".join(tag_lines) + "\n")
+    (ROOT / "latex/tags").write_text("\n".join(tag_lines) + "\n", encoding="utf-8", newline="\n")
 
     shared = {k: v for k, v in bib.items() if len(set(v["parts"])) > 1}
     (ROOT / "references/shared.bib").write_text(
         "% Works cited in more than one part of ModernMath.\n\n"
-        + "\n".join(v["text"] for k, v in sorted(shared.items())))
+        + "\n".join(v["text"] for k, v in sorted(shared.items())), encoding="utf-8", newline="\n")
     for slug in part_inputs:
         own = {k: v for k, v in bib.items() if k not in shared and v["parts"][0] == slug}
         (ROOT / "references" / f"{slug}.bib").write_text(
             f"% Works cited in the part {layout.PART_TITLE[slug]} of ModernMath.\n\n"
-            + "\n".join(v["text"] for k, v in own.items()))
+            + "\n".join(v["text"] for k, v in own.items()), encoding="utf-8", newline="\n")
 
     write_main(part_inputs)
     write_front_matter(part_inputs)
@@ -236,7 +241,7 @@ def intro_page(text):
 
 
 def write_main(parts):
-    old = (SOURCES / "topological-dynamics/latex/main.tex").read_text()
+    old = (SOURCES / "topological-dynamics/latex/main.tex").read_text(encoding="utf-8")
     preamble = old[old.index("\\documentclass"):old.index("\\title{")]
     bibs = ",".join(["references/shared"] + [f"references/{p}" for p in parts])
     text = f"""% ModernMath: a living, hypertextual encyclopaedia of modern mathematics.
@@ -262,7 +267,7 @@ def write_main(parts):
 \\bibliography{{{bibs}}}
 \\end{{document}}
 """
-    (ROOT / "latex" / layout.MAIN).write_text(text)
+    (ROOT / "latex" / layout.MAIN).write_text(text, encoding="utf-8", newline="\n")
 
 
 def write_front_matter(parts):
@@ -277,7 +282,7 @@ are added and revised over time. Its parts are:
 \\begin{{itemize}}
 {items}
 \\end{{itemize}}
-""")
+""", encoding="utf-8", newline="\n")
     links = "\n".join(f"- [{layout.PART_TITLE[p]}](#{'sec-about' if p == 'topological-dynamics' else 'sec-about-' + CODES[p]})"
                       for p in parts)
     (ROOT / "myst/index.md").write_text(f"""(sec-modernmath)=
@@ -300,12 +305,12 @@ reference to a definition or theorem to preview it. Its parts are:
 */index
 bibliography
 ```
-""")
+""", encoding="utf-8", newline="\n")
 
 
 def write_myst_config(parts):
     path = ROOT / "myst/myst.yml"
-    text = path.read_text()
+    text = path.read_text(encoding="utf-8")
     toc = ["  toc:", "    - file: index.md"]
     for p in parts:
         toc += [f"    - file: {p}/index.md", "      children:", f"        - pattern: {p}/[0-9]*.md"]
@@ -317,7 +322,7 @@ def write_myst_config(parts):
     text = re.sub(r"^    logo_text: .*$", "    logo_text: ModernMath", text, flags=re.M)
     if "folders: true" not in text:
         text = text.replace("  options:\n", "  options:\n    # Each part is a folder: modernmath.com/<part>/<entry>.\n    folders: true\n", 1)
-    path.write_text(text)
+    path.write_text(text, encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":
