@@ -306,7 +306,10 @@ it can be submitted to Mathlib.
 or from Mathlib or Tau Ceti, whose code ModernMath accepts without review (LEAN-PLAN.md,
 "Decided"). Run `python3 formal/tools/ledger.py`
 after changing the Lean library or the links, and commit the result: the build fails
-when the ledger is out of date. A review is recorded in `formal/reviews.yaml` only by
+when the ledger is out of date. Likewise run `python3 formal/tools/formalization_yaml.py`
+after changing the Lean library or its comparator configurations: it writes the generated part
+of `formal/lean/formalization.yaml`, the library's self-report in the format of the Mathlib
+Initiative (formal/README.md, "The self-report"), which the build also checks. A review is recorded in `formal/reviews.yaml` only by
 the person who made it; never add, change or remove a record yourself, and never move
 code into the second group by any other means (formal/README.md, "The ledger").
 `formal/upstream.yaml` records how far ModernMath's own code has gone towards Mathlib or

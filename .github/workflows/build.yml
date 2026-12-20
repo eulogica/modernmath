@@ -68,6 +68,7 @@ jobs:
         run: |
           python3 formal/tools/check.py
           python3 formal/tools/ledger.py --check
+          python3 formal/tools/formalization_yaml.py --check
 
       - name: Get the certificates of the Lean proofs (branch formal-data)
         # Written by certify.yml; both sites show them, the atlas counts them, and a result
