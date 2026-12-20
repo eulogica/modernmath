@@ -141,7 +141,8 @@ img.emblem{width:auto;height:auto;max-width:100%;max-height:200px;margin:.4em 1e
 .lean-flag[class*=upstream-]{background:#f4f6f8;color:#3c4a57;border-color:#c5ced8}
 .lean-flag.upstream-accepted{background:#e7f3e8;color:#1f5f24;border-color:#9cc9a0}
 a>.lean-flag{text-decoration:underline}
-.native-table td:nth-child(3){font-size:.85em;overflow-wrap:anywhere}
+.native-table td:first-child{white-space:normal}
+.native-table td:nth-child(3){font-size:.85em}
 .cert-table td:last-child{white-space:nowrap}
 .dep-links code,.formal code{font-size:.92em}
 .formal{border:1px solid #cfe3d1;border-left:3px solid #2e7d32;background:#fafdfa;padding:.5em .9em;
@@ -415,6 +416,12 @@ def status_badge(soup, label):
 
 def frag(markup):
     return list(BeautifulSoup(markup, "html.parser").contents)
+
+
+def breakable(text, after):
+    """text, escaped for HTML, with a line break allowed after each `after` (a "." in a Lean
+    name, a "/" in a path) and nowhere else, so that a long name wraps at its parts."""
+    return f"{after}<wbr>".join(html.escape(part) for part in text.split(after))
 
 
 def add_chrome(soup, depth):
@@ -1345,7 +1352,7 @@ def main():
     for label in sorted((l for l in F.links if l in items), key=lambda l: items[l]["tag"]):
         for l in F.links[label]:
             src = F.sources[l["source"]]
-            decls = "<br>".join(f'<a href="{html.escape(F.decl_url(l["source"], d))}"><code>{html.escape(d)}</code></a>'
+            decls = "<br>".join(f'<a href="{html.escape(F.decl_url(l["source"], d))}"><code>{breakable(d, ".")}</code></a>'
                                 for d in l["decls"])
             link_rows.append(
                 f'<tr><td><a href="tag/{items[label]["tag"]}.html#formalisation">{items[label]["tag"]}</a></td>'
@@ -1392,9 +1399,9 @@ def main():
         stmts = ", ".join(f'<a href="tag/{items[x]["tag"]}.html">{items[x]["tag"]}</a>'
                           for x in it["labels"] if x in items) or "auxiliary"
         native_rows.append(
-            f'<tr><td><a href="{html.escape(formal.source_url(nsrc, it))}"><code>{html.escape(it["decl"])}</code></a></td>'
+            f'<tr><td><a href="{html.escape(formal.source_url(nsrc, it))}"><code>{breakable(it["decl"], ".")}</code></a></td>'
             f'<td>{html.escape(it["kind"])}</td>'
-            f'<td><code>{html.escape(it["file"].removeprefix("ModernMath/"))}</code></td>'
+            f'<td><code>{breakable(it["file"].removeprefix("ModernMath/"), "/")}</code></td>'
             f'<td>{stmts}</td><td>{formal.flags_html([review])}</td><td>{formal.flags_html([upstream])}</td></tr>')
     native_table = (
         '<table class="tag-index native-table"><thead><tr><th>Declaration</th><th>Kind</th><th>File</th>'
@@ -1461,7 +1468,12 @@ def main():
         '<p>The declarations of ModernMath\'s Lean library (formal/lean), released under the '
         'Apache License 2.0, as the ledger of the Lean code (formal/LEDGER.md) lists them. A '
         'theorem appears twice when its proof file repeats the statement of its statement '
-        'file.</p>' + native_table +
+        'file.</p>'
+        '<p>The library describes itself in <a href="'
+        f'{REPO}/blob/{BRANCH}/formal/lean/formalization.yaml">formal/lean/formalization.yaml</a>, '
+        'in the <a href="https://github.com/mathlib-initiative/formalization.yaml">formalization.yaml'
+        '</a> format: what it formalises, how much of it is proved, which axioms it uses, how it '
+        'was written and how far a person has reviewed it.</p>' + native_table +
         '<h2>Sources and credits</h2>'
         '<p>The links point to, and these pages reproduce excerpts of, the following works. Each '
         'excerpt of a Lean library (a declaration as written in its source file, and its docstring) '
