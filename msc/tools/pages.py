@@ -596,7 +596,7 @@ def main(argv):
         if code == msc.ROOT or code in t.entries:  # the home page, and the entries' own pages
             continue
         (out / code).mkdir()
-        (out / code / "index.html").write_text(page(t, code, guided.get(code)), encoding="utf-8", newline="\n")
+        (out / code / "index.html").write_text(page(t, code, guided.get(code), lib), encoding="utf-8", newline="\n")
         count += 1
     print(f"Wrote the pages of the tree of ModernMath: {count} classes of MSC2020 at /msc/<code>/, "
           f"the interactive tree and cross-reference graph at /msc/, and the data at /msc/data/")
