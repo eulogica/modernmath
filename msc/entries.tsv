@@ -63,6 +63,7 @@ stem	primary	secondary	note
 03-mathematical-logic/34-reducibility-map	03E15	20F65 20K15 37B05 37B10	A map of Borel reducibility among benchmarks and classification problems from algebra, dynamics and geometric group theory
 03-mathematical-logic/58-ordinal-notations	03F15	03D20 03E10	
 03-mathematical-logic/59-presburger-arithmetic	03F30	03C10 20M14	
+03-mathematical-logic/61-heyting-algebras	03G10	06D20 03B20 03G05	
 03-mathematical-logic/60-hyperreal-numbers	03H05	26E35 12J15	
 06-order/01-partially-ordered-groups	06F15	20F60	
 06-order/02-bi-orderable-groups	06F15	20F60	

@@ -1056,6 +1056,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "BooleanAlgebra",
+  "source": "mathlib",
+  "file": "Mathlib/Order/BooleanAlgebra/Defs.lean",
+  "kind": "class",
+  "line": 101,
+  "labels": [
+   "def:lattice"
+  ],
+  "sha256": "8635d9d79201cda75101855eec06e899c32284588af5bb6920b8c0b61febe40b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BooleanAlgebra.ofRegular",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Regular.lean",
+  "kind": "abbrev",
+  "line": 82,
+  "labels": [
+   "prop:boolean-heyting"
+  ],
+  "sha256": "9aeda0e301fb59a63484cf47ce1aa8a40fe8c900308461d60d4483105f1abad4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BooleanAlgebra.toBiheytingAlgebra",
+  "source": "mathlib",
+  "file": "Mathlib/Order/BooleanAlgebra/Basic.lean",
+  "kind": "instance",
+  "line": 446,
+  "labels": [
+   "prop:boolean-heyting"
+  ],
+  "sha256": "92b2985a78eba752c1059aaff971d717c76c47f568765fb2bf790226444f3b96",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "BorelSpace",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Constructions/BorelSpace/Basic.lean",
@@ -1065,6 +1104,45 @@
    "def:borel-sets"
   ],
   "sha256": "4249d0fd3160f191501f2ce4ae6aaed2c32c9cd1d691d6367c22852e6a737880",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoundedLatticeHom",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Hom/BoundedLattice.lean",
+  "kind": "structure",
+  "line": 56,
+  "labels": [
+   "def:lattice"
+  ],
+  "sha256": "693ed4a509a6daa80440e9b8887cf5fbdf968a6d897adf7c9fdbe2d4acf9c22a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoundedLatticeHomClass.toBiheytingHomClass",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Hom.lean",
+  "kind": "instance",
+  "line": 179,
+  "labels": [
+   "prop:boolean-heyting"
+  ],
+  "sha256": "09a6d960b4f7c7dd36c3154d90686fefb1b85d10f210fd4e2c036aa768fe512a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoundedOrder",
+  "source": "mathlib",
+  "file": "Mathlib/Order/BoundedOrder/Basic.lean",
+  "kind": "class",
+  "line": 268,
+  "labels": [
+   "def:lattice"
+  ],
+  "sha256": "ad9b7987fad2c04cd5a541075cd1376cf43b129b4a4d3fea1d0d0869cd7f7a6b",
   "group": 2,
   "review": "Mathlib"
  },
@@ -6515,6 +6593,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "DistribLattice",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Defs/Lattice.lean",
+  "kind": "class",
+  "line": 293,
+  "labels": [
+   "def:lattice"
+  ],
+  "sha256": "255f33926af0671513c2d4d9feedcb4bb393073de6e48e38712f7b12220fe874",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DistribLattice.prime_ideal_of_disjoint_filter_ideal",
+  "source": "mathlib",
+  "file": "Mathlib/Order/PrimeSeparator.lean",
+  "kind": "theorem",
+  "line": 46,
+  "labels": [
+   "thm:prime-ideal"
+  ],
+  "sha256": "f20c17f966e3dbb353899a1037d9ec246dc9018cef4b0a41df4790bb31965029",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Dynamics.IsDynCoverOf",
   "source": "mathlib",
   "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
@@ -7943,6 +8047,19 @@
    "def:hereditarily-finite-list"
   ],
   "sha256": "7ed580cdac46c3fb62040a7e5019f8b99a3c91e61a50f898e5b4b2c76ea0b804",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Fintype.toCompleteDistribLattice",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Fintype/Order.lean",
+  "kind": "abbrev",
+  "line": 116,
+  "labels": [
+   "ex:heyting-algebras"
+  ],
+  "sha256": "3b05fed84827e9d4693a87762eefe33383595aa65fa59ba6cb20cb819f1f90d2",
   "group": 2,
   "review": "Mathlib"
  },
@@ -15531,6 +15648,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "GeneralizedHeytingAlgebra",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Basic.lean",
+  "kind": "class",
+  "line": 96,
+  "labels": [
+   "def:heyting-algebra"
+  ],
+  "sha256": "36ab57597c4489b10f540d48a44a96a47d72fb882a31b5ec3de0dbcb236ea4c1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GeneralizedHeytingAlgebra.toDistribLattice",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Basic.lean",
+  "kind": "instance",
+  "line": 352,
+  "labels": [
+   "prop:heyting-rules"
+  ],
+  "sha256": "736d559cc20c1e94d3d597827951117feebefed8a0d62f2c354c986cff51214f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "GroupFilterBasis",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/FilterBasis.lean",
@@ -15670,6 +15813,214 @@
    "def:countably-generated"
   ],
   "sha256": "b036180ed01b4b7f30ecaa49fbf717d6d2c53725a1e25798d824dc4dac18c1e4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Heyting.IsRegular",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Regular.lean",
+  "kind": "def",
+  "line": 46,
+  "labels": [
+   "thm:regular-elements"
+  ],
+  "sha256": "aef2a7c1104d84fdc571ce5ce1c5cfd9f34383ea8af4cbe210063c713759a114",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Heyting.IsRegular.himp",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Regular.lean",
+  "kind": "theorem",
+  "line": 68,
+  "labels": [
+   "thm:regular-elements"
+  ],
+  "sha256": "018487b81db5226212129d642cfb98f3ceac7ab3ebdfcb990e8933ae83a417a5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Heyting.IsRegular.inf",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Regular.lean",
+  "kind": "theorem",
+  "line": 65,
+  "labels": [
+   "thm:regular-elements"
+  ],
+  "sha256": "4e2c8f65e391a0580cf91cc53545401496e27ed083982b320f4211f115109106",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Heyting.Regular",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Regular.lean",
+  "kind": "def",
+  "line": 96,
+  "labels": [
+   "thm:regular-elements"
+  ],
+  "sha256": "c96851dea44b66085f27ae1834a093b4d2834cc1d76db1a79c5dc09055a192c3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Heyting.Regular.coe_compl",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Regular.lean",
+  "kind": "theorem",
+  "line": 150,
+  "labels": [
+   "thm:regular-elements"
+  ],
+  "sha256": "69ff344786be442a7c9d3ac38f641369acf57cee9ff108a627f321e23f3773a7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Heyting.Regular.coe_himp",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Regular.lean",
+  "kind": "theorem",
+  "line": 146,
+  "labels": [
+   "thm:regular-elements"
+  ],
+  "sha256": "3341aa6bd0a655f3a568d65d78c26a0d10630a4886a550b33fab5832c3c29dfb",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Heyting.Regular.coe_sup",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Regular.lean",
+  "kind": "theorem",
+  "line": 196,
+  "labels": [
+   "thm:regular-elements"
+  ],
+  "sha256": "1f173f4b3e9fee46c8ef7a31de557e98f402c480a2e9488b8813359c5b76215d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Heyting.Regular.gi",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Regular.lean",
+  "kind": "def",
+  "line": 184,
+  "labels": [
+   "thm:regular-elements"
+  ],
+  "sha256": "83c66529a627df8806f32769e9518bccf640a26f9fb14af07af818f5f56928fd",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Heyting.Regular.toRegular",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Regular.lean",
+  "kind": "def",
+  "line": 171,
+  "labels": [
+   "thm:regular-elements"
+  ],
+  "sha256": "614cd12e20202008e6dcb4440024185bd6fe62a7f8bb35717b1508ea796202cb",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Heyting.isRegular_bot",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Regular.lean",
+  "kind": "theorem",
+  "line": 61,
+  "labels": [
+   "thm:regular-elements"
+  ],
+  "sha256": "e4288aa39237c8ff82ec53f911ab8be84666781ed7684693e470b0770d1e65aa",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Heyting.isRegular_compl",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Regular.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "thm:regular-elements"
+  ],
+  "sha256": "c465b57070c52448db9e2e9e99ada8bbf15ccdeb32f90d78c451ada3cb8aac9d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Heyting.isRegular_of_boolean",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Regular.lean",
+  "kind": "theorem",
+  "line": 230,
+  "labels": [
+   "prop:boolean-heyting"
+  ],
+  "sha256": "a283fe43371504a851e535d5258f0af5bca49df47091a8e0a755b27202f697b1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Heyting.isRegular_top",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Regular.lean",
+  "kind": "theorem",
+  "line": 63,
+  "labels": [
+   "thm:regular-elements"
+  ],
+  "sha256": "efd42aefaea42e13395471223b37b06cc47d764fa9cc94f9e4ada72d0f2f937f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HeytingAlgebra",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Basic.lean",
+  "kind": "class",
+  "line": 112,
+  "labels": [
+   "def:heyting-algebra"
+  ],
+  "sha256": "add5ff106af30f3b8bd3f428b4fcadcf9666f652bd46c5d5decb69d7a29e786a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HeytingHom",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Hom.lean",
+  "kind": "structure",
+  "line": 41,
+  "labels": [
+   "def:heyting-homomorphism"
+  ],
+  "sha256": "766b7154434b8905d5ed441e6d08b9a667164867cb3fe34a47ef046e6c654757",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HeytingHomClass",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Hom.lean",
+  "kind": "class",
+  "line": 69,
+  "labels": [
+   "def:heyting-homomorphism"
+  ],
+  "sha256": "f407389258248847398cb7d05bf09bb1936910f17aa42826f820b3a0f7087ac5",
   "group": 2,
   "review": "Mathlib"
  },
@@ -16533,6 +16884,32 @@
    "prop:compact-sets-in-groups"
   ],
   "sha256": "47ab17a3857d18fc4a77a0641d8f59c5da2a6313e2f922ec320d8be7f9259318",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompl",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Disjoint.lean",
+  "kind": "structure",
+  "line": 312,
+  "labels": [
+   "def:lattice"
+  ],
+  "sha256": "36ffc98b5ab68bfee796c279e6b2135bda818706e94acbeed8c0443520a356af",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompl.right_unique",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Disjoint.lean",
+  "kind": "theorem",
+  "line": 409,
+  "labels": [
+   "prop:boolean-heyting"
+  ],
+  "sha256": "f4b946d295fcddc122e0a5baf5835347628a94f26c20576069f6a273dec663c6",
   "group": 2,
   "review": "Mathlib"
  },
@@ -18716,6 +19093,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Lattice",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Defs/Lattice.lean",
+  "kind": "class",
+  "line": 225,
+  "labels": [
+   "def:lattice"
+  ],
+  "sha256": "365e25334500bbb7c28da458afe338162e91ac9d1c6b1b3d14a0a12383cf2dd3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LinearMap.continuous_of_isClosed_graph",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Operator/Banach.lean",
@@ -18725,6 +19115,19 @@
    "thm:closed-graph"
   ],
   "sha256": "4cfc92419c1cbd43e19ac7b4591e13adf25ba673cf34cd0cd5a8ec8bdcfd5af3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearOrder.toBiheytingAlgebra",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Basic.lean",
+  "kind": "abbrev",
+  "line": 792,
+  "labels": [
+   "ex:heyting-algebras"
+  ],
+  "sha256": "10913cfe9ddab901d2dc05b76928200502896b38689e1652ae0dfa8532a6359f",
   "group": 2,
   "review": "Mathlib"
  },
@@ -22733,6 +23136,137 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Order.Frame",
+  "source": "mathlib",
+  "file": "Mathlib/Order/CompleteBooleanAlgebra.lean",
+  "kind": "class",
+  "line": 76,
+  "labels": [
+   "def:heyting-algebra",
+   "prop:complete-heyting"
+  ],
+  "sha256": "6b54f3fea09239bb0270f33cbcec45902c248d53096c5fa6f6f32990e077eca0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Order.Frame.MinimalAxioms",
+  "source": "mathlib",
+  "file": "Mathlib/Order/CompleteBooleanAlgebra.lean",
+  "kind": "structure",
+  "line": 63,
+  "labels": [
+   "prop:complete-heyting"
+  ],
+  "sha256": "55360e5ad8e3f1a732ad7dd4e705a11e29345482cf97dc13a551917c64f6c698",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Order.Frame.ofMinimalAxioms",
+  "source": "mathlib",
+  "file": "Mathlib/Order/CompleteBooleanAlgebra.lean",
+  "kind": "abbrev",
+  "line": 175,
+  "labels": [
+   "prop:complete-heyting"
+  ],
+  "sha256": "18fc2b78ba81e07b9cbd1b1ff7e2c9cd150d4d98cda0f8b24a9abc208083e683",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Order.Ideal",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Ideal.lean",
+  "kind": "structure",
+  "line": 65,
+  "labels": [
+   "def:lattice"
+  ],
+  "sha256": "9986dcf5c0dd8341d0a1bccf3f76ca1607c07afd420065842481c1a1c8552b28",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Order.Ideal.IsMaximal",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Ideal.lean",
+  "kind": "class",
+  "line": 185,
+  "labels": [
+   "def:lattice"
+  ],
+  "sha256": "62b6a3219f74d3e1527f36c9849df076071d8773159c13b6639333fba4f4db78",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Order.Ideal.IsPrime",
+  "source": "mathlib",
+  "file": "Mathlib/Order/PrimeIdeal.lean",
+  "kind": "class",
+  "line": 80,
+  "labels": [
+   "def:lattice"
+  ],
+  "sha256": "e6b0dc6901ebc976befcc48d73af2dc49caf1ab0c0f2c90d00d169e8bc71a94b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Order.Ideal.IsPrime.isMaximal",
+  "source": "mathlib",
+  "file": "Mathlib/Order/PrimeIdeal.lean",
+  "kind": "instance",
+  "line": 172,
+  "labels": [
+   "cor:boolean-two-valued"
+  ],
+  "sha256": "6fef7baafe3eb18d7c05c60d0971a7e17b320b02a11a04654f80e545d8cf56fa",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Order.Ideal.IsProper",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Ideal.lean",
+  "kind": "class",
+  "line": 170,
+  "labels": [
+   "def:lattice"
+  ],
+  "sha256": "d1a20c92c961125b504a054eb982e6a383a3911ebe154f8726bfaf7ad9b75594",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Order.Ideal.isPrime_iff_mem_or_compl_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Order/PrimeIdeal.lean",
+  "kind": "theorem",
+  "line": 169,
+  "labels": [
+   "cor:boolean-two-valued"
+  ],
+  "sha256": "a0fb977ed600e24b944f9a3bc43d981169e5d09f9128852cf181785b9bb2beea",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Order.Ideal.isPrime_iff_mem_or_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Order/PrimeIdeal.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "def:lattice"
+  ],
+  "sha256": "c35137f63382729099cabd2a3aa139c239feb0aaf36e3b0fadbcdd3203ae6a63",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Order.IsNormal",
   "source": "mathlib",
   "file": "Mathlib/Order/IsNormal.lean",
@@ -22873,6 +23407,19 @@
    "prop:supremum-ordinals"
   ],
   "sha256": "269706e898c8988028ded7a7e427d93dc909369039a30ae610877b3cb941f35b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Order.PFilter",
+  "source": "mathlib",
+  "file": "Mathlib/Order/PFilter.lean",
+  "kind": "structure",
+  "line": 44,
+  "labels": [
+   "def:lattice"
+  ],
+  "sha256": "1d75defbbf8e706f994ab93c2347d99a05a4c52b7da86eb3cb73ae46a4cbf22e",
   "group": 2,
   "review": "Mathlib"
  },
@@ -33136,6 +33683,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "TopologicalSpace.Opens.coe_compl_eq_interior_compl",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/Opens.lean",
+  "kind": "theorem",
+  "line": 285,
+  "labels": [
+   "ex:heyting-algebras"
+  ],
+  "sha256": "118549e0a8ca47525edef4ccc760ea4679a6f315002b4c50dd672c1926e24c70",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.Opens.coe_himp",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/Opens.lean",
+  "kind": "theorem",
+  "line": 276,
+  "labels": [
+   "ex:heyting-algebras"
+  ],
+  "sha256": "556edb8b01e4c6e6b40d8678bf2b2a863eaaa3048d9a1ea52654efdddebfe5fe",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.Opens.instFrame",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/Opens.lean",
+  "kind": "instance",
+  "line": 262,
+  "labels": [
+   "ex:heyting-algebras"
+  ],
+  "sha256": "9312792dda9f157f4cff9b137627a222ebf577ed17727db233e4b3202edc3719",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "TopologicalSpace.PositiveCompacts.locallyCompactSpace_of_group",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Compact.lean",
@@ -36960,6 +37546,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "bot_himp",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Basic.lean",
+  "kind": "theorem",
+  "line": 540,
+  "labels": [
+   "prop:heyting-rules"
+  ],
+  "sha256": "b1ffb064fe7560758cf38ac27b13158e0e6ea77aeda93eda3f7e7cdf5ab9a67b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "cantorSet",
   "source": "mathlib",
   "file": "Mathlib/Topology/Instances/CantorSet.lean",
@@ -37125,6 +37724,138 @@
    "prop:compact-sets-in-groups"
   ],
   "sha256": "d14fa5cbea0f3a2df97c316ec69a43362ae33e08118bffb6cfadad47c3b5e4ef",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "compl_anti",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Basic.lean",
+  "kind": "theorem",
+  "line": 670,
+  "labels": [
+   "prop:pseudocomplement-rules"
+  ],
+  "sha256": "107bd5863d9b41b8d94f45de85b3ea5255ab0d19d07972d00e22bfaf1b4b1960",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "compl_bot",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Basic.lean",
+  "kind": "theorem",
+  "line": 645,
+  "labels": [
+   "prop:pseudocomplement-rules"
+  ],
+  "sha256": "668d1dc7c70c6b047d6600e445c9adf3bab96ee1ec6a3aff7c28f704d290b0ef",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "compl_compl_compl",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Basic.lean",
+  "kind": "theorem",
+  "line": 678,
+  "labels": [
+   "prop:pseudocomplement-rules"
+  ],
+  "sha256": "9033c09210183746a961c7913edbefc88a3fa3266ba275cf5cc2bae83e324fed",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "compl_compl_himp_distrib",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Basic.lean",
+  "kind": "theorem",
+  "line": 701,
+  "labels": [
+   "prop:pseudocomplement-rules",
+   "thm:regular-elements"
+  ],
+  "sha256": "da8cf589033f4705aedb9b19be953735b672e58879414d81fde8520a8dd4e47c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "compl_compl_inf_distrib",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Basic.lean",
+  "kind": "theorem",
+  "line": 694,
+  "labels": [
+   "prop:pseudocomplement-rules",
+   "thm:regular-elements"
+  ],
+  "sha256": "cb8ee9d71d6ef89fc42b0e8a166fa2f61c9d3615dc17e2bac720f37305b6e4bf",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "compl_le_himp",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Basic.lean",
+  "kind": "theorem",
+  "line": 552,
+  "labels": [
+   "prop:pseudocomplement-rules"
+  ],
+  "sha256": "14c0358f1d646f33351de050096eb520e93910669dcdb7afc132f5312248ac1a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "compl_sup",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Basic.lean",
+  "kind": "theorem",
+  "line": 548,
+  "labels": [
+   "prop:pseudocomplement-rules"
+  ],
+  "sha256": "701716b7c783fc67d2ca64d493586f9c3d8a4382822a2409cd9f0381531f6d3a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "compl_sup_compl_le",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Basic.lean",
+  "kind": "theorem",
+  "line": 690,
+  "labels": [
+   "prop:pseudocomplement-rules"
+  ],
+  "sha256": "accc41045bbd65799d4a86c71d59bbb77915b7afc2e36ec6805424a5aaa69a70",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "compl_top",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Basic.lean",
+  "kind": "theorem",
+  "line": 641,
+  "labels": [
+   "prop:pseudocomplement-rules"
+  ],
+  "sha256": "7964df0e2e6895408a6bc1821b7ecedf94471437667dc28e562b37422d827116",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "compl_unique",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Basic.lean",
+  "kind": "theorem",
+  "line": 621,
+  "labels": [
+   "prop:boolean-heyting"
+  ],
+  "sha256": "da33ed5c3ebdbce5b8bd72b1fb760ea97994429edc2b3ed3ba2fa25e504b2801",
   "group": 2,
   "review": "Mathlib"
  },
@@ -37664,6 +38395,123 @@
   "review": "Mathlib"
  },
  {
+  "decl": "himp_bot",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Basic.lean",
+  "kind": "theorem",
+  "line": 536,
+  "labels": [
+   "def:heyting-algebra"
+  ],
+  "sha256": "61e3aa0f38b61712ae01d7d87cae5f603a977ba6c373c513c508158745d0181b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "himp_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Order/BooleanAlgebra/Basic.lean",
+  "kind": "theorem",
+  "line": 431,
+  "labels": [
+   "prop:boolean-heyting"
+  ],
+  "sha256": "a3059ad2e159617974478ad30322d62a4a1f2ea78e8b70712bc247222c453c02",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "himp_eq_top_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Basic.lean",
+  "kind": "theorem",
+  "line": 241,
+  "labels": [
+   "prop:heyting-rules"
+  ],
+  "sha256": "8f80ea58eca4659119611a71ab98f5dace0eedb26e89caa65ac543e5bc31d48f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "himp_himp",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Basic.lean",
+  "kind": "theorem",
+  "line": 255,
+  "labels": [
+   "prop:heyting-rules"
+  ],
+  "sha256": "f4ef10057dc63cf3c06df1ca9878d959fb26d72eda6dfa31f491cd7dd333f461",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "himp_inf_distrib",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Basic.lean",
+  "kind": "theorem",
+  "line": 276,
+  "labels": [
+   "prop:heyting-rules"
+  ],
+  "sha256": "4738cc68367b9c9baa8ab8abf763a35ef4053edc087b2408f1dcf68835cfa70c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "himp_le_himp_left",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Basic.lean",
+  "kind": "theorem",
+  "line": 286,
+  "labels": [
+   "prop:heyting-rules"
+  ],
+  "sha256": "b7bdb7d26cb1ba118c1094b8f1864729be9245a30f0fd26668726e3b2c3db0f9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "himp_le_himp_right",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Basic.lean",
+  "kind": "theorem",
+  "line": 290,
+  "labels": [
+   "prop:heyting-rules"
+  ],
+  "sha256": "bf3e0435bd9e28f9db158cb0085324e5967dbaf18cdb706764fb45a33c3d0a12",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "himp_self",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Basic.lean",
+  "kind": "theorem",
+  "line": 215,
+  "labels": [
+   "prop:heyting-rules"
+  ],
+  "sha256": "c6562ebb08300e223936174e59ebc59d4ee77b79891300094359ae2cc716c2f5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "himp_top",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Basic.lean",
+  "kind": "theorem",
+  "line": 245,
+  "labels": [
+   "prop:heyting-rules"
+  ],
+  "sha256": "313432489effe4894367a24f859bcf716c9706894222e04dcd97b7e2e5ec04d1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "iSup",
   "source": "mathlib",
   "file": "Mathlib/Order/SetNotation.lean",
@@ -37673,6 +38521,45 @@
    "def:supremum-ordinals"
   ],
   "sha256": "9f58652be8b17f013b9caa75ace77d39e3cbde4b1f636463ee66f1a288bac0c5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "inf_compl_self",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Basic.lean",
+  "kind": "theorem",
+  "line": 625,
+  "labels": [
+   "prop:pseudocomplement-rules"
+  ],
+  "sha256": "df0a050a11124e6ab3ec51a195a7a8cb8d8bbaa3ec3abe2f7e71d1e70110534e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "inf_himp_self",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Basic.lean",
+  "kind": "theorem",
+  "line": 229,
+  "labels": [
+   "prop:heyting-rules"
+  ],
+  "sha256": "e1ec85a5f403e0088043f1eb12aa9ef9ada451f4af32211ecabfa8686a36f8e8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "inf_sSup_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Order/CompleteBooleanAlgebra.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "prop:complete-heyting"
+  ],
+  "sha256": "3881cf1b1a78e4e6d2f9ee1b50fc38b1e57da1b119ded95fe97c0bc56e5769b7",
   "group": 2,
   "review": "Mathlib"
  },
@@ -38173,6 +39060,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "le_compl_compl",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Basic.lean",
+  "kind": "theorem",
+  "line": 666,
+  "labels": [
+   "prop:pseudocomplement-rules"
+  ],
+  "sha256": "d84e048ed7d18cae1bbde7e1e73040736eab10c9db6559e30747bca160759997",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "le_compl_iff_disjoint_right",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Basic.lean",
+  "kind": "theorem",
+  "line": 572,
+  "labels": [
+   "prop:pseudocomplement-rules"
+  ],
+  "sha256": "27c1a55a6ad3ccd4f1d5a97fb6a5e42408f7f6c1f93b387f99d316b01a1b6bcf",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "le_himp",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Basic.lean",
+  "kind": "theorem",
+  "line": 206,
+  "labels": [
+   "prop:heyting-rules"
+  ],
+  "sha256": "daa9345dfe61f74dd333393b5f890b5e3ae0271ac051481190f94b6467e004ad",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "le_himp_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Basic.lean",
+  "kind": "theorem",
+  "line": 193,
+  "labels": [
+   "def:heyting-algebra"
+  ],
+  "sha256": "4a2164efbdfdb7eb150d67d4a921a4254231df1122aaf4cf512af8d6bd71d3e7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "littleWedderburn",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/LittleWedderburn.lean",
@@ -38208,6 +39147,19 @@
    "prop:many-one-natural-numbers"
   ],
   "sha256": "50cbc675cb1954ff9dcb7e9c1753542ff97e91a172d620e407649b2b4498a7f3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "map_compl'",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Hom/BoundedLattice.lean",
+  "kind": "theorem",
+  "line": 163,
+  "labels": [
+   "prop:boolean-heyting"
+  ],
+  "sha256": "58eb0b295f9fa427dfc01337d71c23d4da3580e3e6f93a213b4b2f89aa519a0a",
   "group": 2,
   "review": "Mathlib"
  },
@@ -38771,6 +39723,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "sup_compl_eq_top",
+  "source": "mathlib",
+  "file": "Mathlib/Order/BooleanAlgebra/Basic.lean",
+  "kind": "theorem",
+  "line": 419,
+  "labels": [
+   "prop:boolean-heyting"
+  ],
+  "sha256": "8dbb34c1ca85dda434ceb5c36746fdce5b032197fdf1b013a82bb56c807d7da6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "sup_himp_distrib",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Basic.lean",
+  "kind": "theorem",
+  "line": 280,
+  "labels": [
+   "prop:heyting-rules"
+  ],
+  "sha256": "977af285803cdb5de6901da0186960aa4691096499cc739eb1b68846c3d47e06",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "t2Space_of_properlyDiscontinuousSMul_of_t2Space",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/ConstMulAction.lean",
@@ -38832,6 +39810,19 @@
    "def:uniform-structure"
   ],
   "sha256": "79114620e132628f383d28f09c8b102c47c7d480f55ea4790b00215f6ea8159d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "top_himp",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Basic.lean",
+  "kind": "theorem",
+  "line": 250,
+  "labels": [
+   "prop:heyting-rules"
+  ],
+  "sha256": "9e269bb9b432a8a44adb7b78869028c80b340944623b2971bed1e122503a4388",
   "group": 2,
   "review": "Mathlib"
  },

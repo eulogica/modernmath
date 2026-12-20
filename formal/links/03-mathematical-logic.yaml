@@ -4881,6 +4881,8 @@ thm:multiplication-not-definable:
       The same statement, for every set A of parameters.
     checked: 2026-12-17
 
+# 60 Hyperreal numbers
+
 def:infinitesimal:
   - decl: [ArchimedeanClass.FiniteElement, ArchimedeanClass.addValuation, ArchimedeanClass.mk_one]
     match: definition
@@ -5014,4 +5016,125 @@ thm:transfer-principle:
       constant families. Mathlib states it for its ultraproduct structure on
       Filter.Product, a type different from the germs that define ℝ*, and lists the
       transfer principle for ℝ* as still to be done in Mathlib/Analysis/Real/Hyperreal.lean.
+    checked: 2026-12-19
+
+# 61 Heyting algebras
+
+def:lattice:
+  - decl: [Lattice, BoundedOrder, DistribLattice, IsCompl, BooleanAlgebra, BoundedLatticeHom, Order.Ideal, Order.Ideal.IsProper, Order.Ideal.IsPrime, Order.Ideal.isPrime_iff_mem_or_mem, Order.Ideal.IsMaximal, Order.PFilter]
+    match: definition
+    note: >-
+      Mathlib's lattices are partial orders with the operations ⊔ and ⊓ as data, and a
+      bounded order has ⊥ and ⊤. IsCompl a b says that b is a complement of a. A
+      BooleanAlgebra carries its complement, its difference and its implication as data,
+      with axioms that make the first a complement and the implication equal to b ⊔ aᶜ. An ideal of a preorder is a nonempty lower set
+      that is directed, which in a lattice is the same as closed under joins; a PFilter is
+      the dual notion. IsPrime asks that the ideal be proper and its complement a filter, which
+      isPrime_iff_mem_or_mem shows to be the definition here, and IsMaximal
+      that every larger ideal be the whole lattice.
+    checked: 2026-12-19
+
+def:heyting-algebra:
+  - decl: [HeytingAlgebra, GeneralizedHeytingAlgebra, le_himp_iff, himp_bot, Order.Frame]
+    match: definition
+    note: >-
+      A HeytingAlgebra is a lattice with ⊤ and ⊥ and an operation ⇨ such that
+      a ≤ b ⇨ c ↔ a ⊓ b ≤ c (the field le_himp_iff of GeneralizedHeytingAlgebra), with
+      the complement as data equal to a ⇨ ⊥ (himp_bot). A frame, Order.Frame, is a complete
+      Heyting algebra.
+    checked: 2026-12-19
+
+prop:heyting-rules:
+  - decl: [GeneralizedHeytingAlgebra.toDistribLattice, inf_himp_self, le_himp, himp_eq_top_iff, himp_self, himp_top, bot_himp, top_himp, himp_le_himp_left, himp_le_himp_right, himp_inf_distrib, sup_himp_distrib, himp_himp]
+    match: same
+    note: >-
+      Item (1) is the instance GeneralizedHeytingAlgebra.toDistribLattice, for Heyting
+      algebras that need not have a least element; (2) is inf_himp_self and le_himp, (3) is
+      himp_eq_top_iff with himp_self, himp_top, bot_himp and top_himp, (4) is
+      himp_le_himp_left and himp_le_himp_right, (5) is himp_inf_distrib and
+      sup_himp_distrib, and (6) is himp_himp, written a ⇨ b ⇨ c = a ⊓ b ⇨ c.
+    checked: 2026-12-19
+
+prop:pseudocomplement-rules:
+  - decl: [le_compl_iff_disjoint_right, inf_compl_self, compl_bot, compl_top, compl_le_himp, le_compl_compl, compl_anti, compl_compl_compl, compl_sup, compl_sup_compl_le, compl_compl_inf_distrib, compl_compl_himp_distrib]
+    match: same
+    note: >-
+      Mathlib writes ¬a as aᶜ. le_compl_iff_disjoint_right is the equivalence of (1), with
+      Disjoint a b meaning a ⊓ b = ⊥; inf_compl_self, compl_bot, compl_top and
+      compl_le_himp are the rest of (1); le_compl_compl, compl_anti and compl_compl_compl
+      are (2); compl_sup and compl_sup_compl_le are (3); compl_compl_inf_distrib and
+      compl_compl_himp_distrib are (4).
+    checked: 2026-12-19
+
+prop:complete-heyting:
+  - decl: [Order.Frame, inf_sSup_eq, Order.Frame.MinimalAxioms, Order.Frame.ofMinimalAxioms]
+    match: same
+    note: >-
+      inf_sSup_eq is the distributive law in a frame, a complete Heyting algebra, written
+      with an indexed join over the members of the set. Order.Frame.ofMinimalAxioms makes a
+      frame of a complete lattice that satisfies one inequality of the law (the other holds
+      in every complete lattice), with a ⇨ b = sSup {c | c ⊓ a ≤ b}.
+    checked: 2026-12-19
+
+ex:heyting-algebras:
+  - decl: [LinearOrder.toBiheytingAlgebra, TopologicalSpace.Opens.instFrame, TopologicalSpace.Opens.coe_himp, TopologicalSpace.Opens.coe_compl_eq_interior_compl, Fintype.toCompleteDistribLattice]
+    match: partial
+    note: >-
+      LinearOrder.toBiheytingAlgebra is (1), with a ⇨ b = ⊤ if a ≤ b and b otherwise.
+      Opens.instFrame, coe_himp and coe_compl_eq_interior_compl are (2), with
+      interior (Uᶜ ∪ V) written interior (U ⇨ V) in the Boolean algebra of sets.
+      Fintype.toCompleteDistribLattice makes a finite bounded distributive lattice a
+      complete distributive lattice, which is a frame, as in (3). The lattice of (4) is not
+      in Mathlib.
+    checked: 2026-12-19
+
+prop:boolean-heyting:
+  - decl: [IsCompl.right_unique, BooleanAlgebra.toBiheytingAlgebra, himp_eq, compl_unique, BooleanAlgebra.ofRegular, Heyting.isRegular_of_boolean, sup_compl_eq_top, map_compl', BoundedLatticeHomClass.toBiheytingHomClass]
+    match: same
+    note: >-
+      IsCompl.right_unique is (1), in a distributive lattice. BooleanAlgebra.toBiheytingAlgebra
+      and himp_eq (x ⇨ y = y ⊔ xᶜ) are (2), and compl_unique is (3). For (4),
+      isRegular_of_boolean and sup_compl_eq_top give (i)⇒(ii) and (i)⇒(iii), and
+      BooleanAlgebra.ofRegular makes a Boolean algebra of a Heyting algebra in which every
+      a ⊔ aᶜ is regular, which holds under (ii) and under (iii). map_compl' and the instance
+      BoundedLatticeHomClass.toBiheytingHomClass are (5).
+    checked: 2026-12-19
+
+def:heyting-homomorphism:
+  - decl: [HeytingHom, HeytingHomClass]
+    match: definition
+    note: >-
+      A HeytingHom is a lattice homomorphism that preserves ⊥ and ⇨; HeytingHomClass is
+      the class of the types of such maps, whose members also preserve ⊤ and the
+      complement.
+    checked: 2026-12-19
+
+thm:regular-elements:
+  - decl: [Heyting.IsRegular, Heyting.Regular, Heyting.isRegular_compl, Heyting.isRegular_bot, Heyting.isRegular_top, Heyting.IsRegular.inf, Heyting.IsRegular.himp, Heyting.Regular.coe_sup, Heyting.Regular.coe_compl, Heyting.Regular.coe_himp, Heyting.Regular.toRegular, Heyting.Regular.gi, compl_compl_inf_distrib, compl_compl_himp_distrib]
+    match: partial
+    note: >-
+      Heyting.Regular is the type of the regular elements, with a Boolean algebra structure
+      given by an unnamed instance; isRegular_compl and the closure lemmas are (1), and
+      coe_sup, coe_compl and coe_himp describe the operations of (2). toRegular is
+      a ↦ aᶜᶜ, and gi makes it a Galois insertion, which gives the last claim of (3) and
+      that it preserves joins; compl_compl_inf_distrib and compl_compl_himp_distrib give
+      that it preserves meets and implications. Mathlib does not bundle it as a
+      homomorphism of Heyting algebras.
+    checked: 2026-12-19
+
+thm:prime-ideal:
+  - decl: DistribLattice.prime_ideal_of_disjoint_filter_ideal
+    match: same
+    note: >-
+      The same statement, with the filter a PFilter and the disjointness of the filter
+      and the ideals stated for their underlying sets.
+    checked: 2026-12-19
+
+cor:boolean-two-valued:
+  - decl: [Order.Ideal.isPrime_iff_mem_or_compl_mem, Order.Ideal.IsPrime.isMaximal]
+    match: partial
+    note: >-
+      The two parts of (1), for a proper ideal of a Boolean algebra; IsPrime.isMaximal is
+      an instance. The homomorphisms to the two-element algebra of (2) and (3) are not
+      stated.
     checked: 2026-12-19
