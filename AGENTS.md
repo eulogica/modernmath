@@ -41,6 +41,7 @@ every tool reads; in the LaTeX document and in the code of the tools an area is 
 | 30-XX Functions of a complex variable | `30-complex-variable` | `I` |
 | 37-XX Dynamical systems and ergodic theory | `37-dynamical-systems` | `G` |
 | 46-XX Functional analysis | `46-functional-analysis` | `H` |
+| 47-XX Operator theory | `47-operator-theory` | `K` |
 | 54-XX General topology | `54-general-topology` | `J` |
 
 The areas replaced, on 2 December 2026, the nine parts into which the former wikis

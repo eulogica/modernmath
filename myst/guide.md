@@ -109,7 +109,7 @@ To cite a statement, give its tag: numbers change when entries are added, tags n
 
 ## The areas
 
-The entries of ModernMath lie in eleven areas of MSC2020, which come in the
+The entries of ModernMath lie in twelve areas of MSC2020, which come in the
 order of MSC2020. Each area opens with an introduction that describes its
 entries and fixes its conventions.
 
@@ -238,6 +238,12 @@ with the cohomological lengths of the Weyl groupoid, Fell algebras and the
 dynamical spectra of AF and scattered algebras, and the spectral ranks and the recursive
 classification of preliminary algebras, and the Borel complexity of the
 classification of separable operator algebras.
+
+[Operator theory](#sec-about-operator-theory) treats bounded operators between
+Banach spaces: invertible operators, left and right inverses and the spectrum of an
+operator; Fredholm operators, with Atkinson's theorem and the stability of the index under
+small and compact perturbations; and compact operators, with the Fredholm alternative
+and the spectrum of a compact operator.
 
 [General topology](#sec-about-general-topology) treats Polish spaces, with the
 Baire category theorem, the classification of compact metrizable spaces by

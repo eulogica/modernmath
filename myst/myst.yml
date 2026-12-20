@@ -60,6 +60,9 @@ project:
     - file: 46-functional-analysis/index.md
       children:
         - pattern: 46-functional-analysis/[0-9]*.md
+    - file: 47-operator-theory/index.md
+      children:
+        - pattern: 47-operator-theory/[0-9]*.md
     - file: 54-general-topology/index.md
       children:
         - pattern: 54-general-topology/[0-9]*.md
