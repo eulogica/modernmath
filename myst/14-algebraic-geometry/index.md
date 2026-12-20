@@ -42,7 +42,7 @@ Mathlib, the community library of formalised mathematics for the Lean theorem pr
 * [**14Kxx**](https://modernmath.com/msc/14Kxx/) Abelian varieties and schemes
   * [**14K05**](https://modernmath.com/msc/14K05/) Algebraic theory of abelian varieties: [`Mathlib/AlgebraicGeometry/Group/Abelian.lean`](https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/AlgebraicGeometry/Group/Abelian.lean)
 * [**14Lxx**](https://modernmath.com/msc/14Lxx/) Algebraic groups
-  * [**14L05**](https://modernmath.com/msc/14L05/) Formal groups, \(p\)-divisible groups: [`Mathlib/RingTheory/FormalGroup`](https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/RingTheory/FormalGroup)
+  * [**14L05**](https://modernmath.com/msc/14L05/) Formal groups, $p$-divisible groups: [`Mathlib/RingTheory/FormalGroup`](https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/RingTheory/FormalGroup)
   * [**14L15**](https://modernmath.com/msc/14L15/) Group schemes: [`Mathlib/AlgebraicGeometry/Group`](https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/AlgebraicGeometry/Group)
 * [**14Mxx**](https://modernmath.com/msc/14Mxx/) Special varieties
   * [**14M15**](https://modernmath.com/msc/14M15/) Grassmannians, Schubert varieties, flag manifolds: [`Mathlib/RingTheory/Grassmannian.lean`](https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/RingTheory/Grassmannian.lean)

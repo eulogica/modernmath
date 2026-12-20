@@ -127,10 +127,17 @@ def tex_text(s):
     return s.replace("\\", "\\textbackslash{}").replace("&", "\\&").replace("_", "\\_").replace("#", "\\#")
 
 
+MATH = re.compile(r"(\$[^$]*\$|\\\(.*?\\\))")
+
+
 def tex_title(title):
-    """A title of MSC2020 for LaTeX: its maths kept, the rest escaped."""
-    parts = re.split(r"(\$[^$]*\$)", title)
-    return "".join(p if p.startswith("$") else tex_text(p) for p in parts)
+    """A title of MSC2020 for LaTeX: its maths, $...$ or \\(...\\), kept, the rest escaped."""
+    return "".join(p if MATH.fullmatch(p) else tex_text(p) for p in MATH.split(title))
+
+
+def myst_title(title):
+    """A title of MSC2020 for MyST, whose maths is written $...$."""
+    return MATH.sub(lambda m: "$" + m.group(0)[2:-2] + "$" if m.group(0).startswith("\\(") else m.group(0), title)
 
 
 def latex_block(area, mapping, classes):
@@ -139,24 +146,24 @@ def latex_block(area, mapping, classes):
         return (f"\\href{{{layout.SITE}/msc/{code}/}}{{\\textbf{{{code}}}}} "
                 f"{tex_title(msc.title(code, classes[code]))}")
     def paths(ps):
-        return ", ".join(f"\\href{{{source_url(p)}}}{{\\texttt{{{tex_text(p)}}}}}" for p in ps)
+        return ", ".join(f"\\href{{{source_url(p)}}}{{\\nolinkurl{{{p}}}}}" for p in ps)
     lines = [BEGIN, "\\subsection*{Mathlib in this area}", "",
              INTRO.format(commit=f"\\href{{{repo}/tree/{commit}}}{{\\texttt{{{commit[:7]}}}}}"), "",
-             "\\begin{itemize}"]
+             "{\\sloppy", "\\begin{itemize}"]
     for code, ps, subjects in outline(area, mapping):
         lines.append(f"\\item {cls(code)}" + (f": {paths(ps)}" if ps else ""))
         if subjects:
             lines.append("  \\begin{itemize}")
             lines += [f"  \\item {cls(c)}: {paths(sp)}" for c, sp in subjects]
             lines.append("  \\end{itemize}")
-    lines += ["\\end{itemize}", END]
+    lines += ["\\end{itemize}", "\\par}", END]
     return "\n".join(lines)
 
 
 def myst_block(area, mapping, classes):
     repo, commit = pinned()
     def cls(code):
-        return f"[**{code}**]({layout.SITE}/msc/{code}/) {msc.title(code, classes[code])}"
+        return f"[**{code}**]({layout.SITE}/msc/{code}/) {myst_title(msc.title(code, classes[code]))}"
     def paths(ps):
         return ", ".join(f"[`{p}`]({source_url(p)})" for p in ps)
     lines = [BEGIN, "## Mathlib in this area", "",
