@@ -51,6 +51,8 @@ Amir–Lindenstrauss theorem](#sec-wcg-wld),
 [Asplund spaces and the Radon–Nikodým property](#sec-asplund-rnp),
 [the standard Borel space of separable Banach spaces](#sec-banach-descriptive),
 with the complexity of isomorphism and of linear isometry,
+[ideal Schauder bases, the Borel classes of their critical ideals and the covering widths that
+decide the P-property, from a preprint of Lupini](#sec-ideal-schauder-bases),
 [ordered Banach spaces, normal cones, the sequential Dini property and Lipschitz
 decompositions](#sec-ordered-banach-spaces),
 [Banach lattices, Kakutani's representation theorem, order continuous norms,
