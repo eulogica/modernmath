@@ -280,7 +280,8 @@ $$
 
 Section 1 of {cite}`LupiniSymmetricIdeals2026`; Lindenstrauss and Tzafriri take $x$ and $y$ of norm
 one with $\|x-y\|=\varepsilon$ in the definition of the modulus of convexity
-(Definition 1.e.1 of {cite}`LindenstraussTzafriri1979`). The modulus of smoothness is *of power
+(Definition 1.e.1 of {cite}`LindenstraussTzafriri1979`), which gives the same function
+(p. 60 of {cite}`LindenstraussTzafriri1979`). The modulus of smoothness is *of power
 type $2$* if $\rho_X(t)\leq St^2$ for some constant $S$ and all $t$, and the modulus of
 convexity is *of power type $p$* if $\delta_X(\varepsilon)\geq K\varepsilon^p$ for some
 $K>0$ and all $\varepsilon$ (p. 63 of {cite}`LindenstraussTzafriri1979`).
