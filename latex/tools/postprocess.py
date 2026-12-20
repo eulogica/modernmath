@@ -102,8 +102,11 @@ nav.toc ul.extra-nav{margin-top:1.2em;padding-top:.8em;border-top:1px solid rgba
 .dep-links p{margin:.15em 0}.dep-links b{color:#2b3540;font-weight:600}
 .dep-links>details>summary{cursor:pointer;color:#2b3540;margin:.1em 0}
 .fold-note{font-size:.85em;color:#4a5560;margin:.2em 0 1em}
-.fold-note button.all-proofs{font:inherit;color:inherit;background:none;border:1px solid #a9b8c9;
-  border-radius:3px;padding:0 .5em;cursor:pointer}
+.fold-note button.all-proofs,.fold-note button.all-links{font:inherit;color:inherit;background:none;
+  border:1px solid #a9b8c9;border-radius:3px;padding:0 .5em;cursor:pointer}
+details.links-area>summary{cursor:pointer;margin:.5em 0;font-weight:600;color:#2b3540}
+details.links-area .links-count{font-weight:400;color:#4a5560;font-size:.9em}
+@media (max-width:1023.98px){.table-scroll{overflow-x:auto}}
 .moved-proof{font-size:.85em;color:#4a5560;border-left:3px solid #d5dbe3;padding:.1em .8em;margin:.4em 0 1em}
 .moved-proof p{margin:.2em 0}
 .lean-code pre{font-size:.85em;line-height:1.45;padding:.6em .8em;overflow:auto;max-height:36em;white-space:pre;border-radius:3px;margin:.3em 0 .6em}
@@ -428,6 +431,12 @@ def breakable(text, after):
     (such as "." and "_" in a Lean name, "/" in a path) and nowhere else, so that a long name
     wraps at its parts. (html.escape writes none of ".", "_" and "/".)"""
     return re.sub(f"([{re.escape(after)}])", r"\1<wbr>", html.escape(text))
+
+
+def scroll_box(table):
+    """A wide table in a box of its own, which on a screen without the side menu (narrower
+    than 1024 pixels) scrolls sideways by itself instead of moving the whole page (.table-scroll)."""
+    return f'<div class="table-scroll">{table}</div>'
 
 
 def add_chrome(soup, depth):
@@ -1344,6 +1353,24 @@ def main():
 
     # The formalisations: what is formalised, part by part, and where the data come from.
     soup = copy.deepcopy(pages["index.html"])
+    # All links, area by area (None: a statement in no area). Each area is folded on the
+    # page: the links are most of its length, and the sections after them stay in reach.
+    def area_of(label):
+        loc = locs[label][0] if label in locs else ""
+        return next((slug for slug, _, _ in layout.PARTS if f"entries/{slug}/" in loc), None)
+
+    link_rows = {}
+    for label in sorted((l for l in F.links if l in items), key=lambda l: items[l]["tag"]):
+        area = area_of(label)
+        for l in F.links[label]:
+            src = F.sources[l["source"]]
+            decls = "<br>".join(f'<a href="{html.escape(F.decl_url(l["source"], d))}"><code>{breakable(d, "._")}</code></a>'
+                                for d in l["decls"])
+            link_rows.setdefault(area, []).append(
+                f'<tr><td><a href="tag/{items[label]["tag"]}.html#formalisation">{items[label]["tag"]}</a></td>'
+                f'<td>{html.escape(name_of(label))}</td>'
+                f'<td><span class="lean-badge {l["match"]}">{formal.MATCHES[l["match"]]}</span></td>'
+                f'<td>{formal.flags_html(F.flags(l["source"], l["decls"][0])[:1])}: {decls}</td></tr>')
     part_rows = []
     for slug, title, _ in layout.PARTS:
         own = [l for l, it in items.items() if l in locs and f"entries/{slug}/" in locs[l][0]
@@ -1351,20 +1378,33 @@ def main():
         if not own:
             continue
         linked = [l for l in own if l in F.links]
-        part_rows.append(f'<tr><td>{html.escape(title)}</td><td>{len(own)}</td>'
+        name = (f'<a href="#links-{slug}">{html.escape(title)}</a>' if slug in link_rows
+                else html.escape(title))
+        part_rows.append(f'<tr><td>{name}</td><td>{len(own)}</td>'
                          f'<td>{sum(LEAN.get(l) == "yes" for l in own)}</td>'
                          f'<td>{sum(LEAN.get(l) == "partial" for l in own)}</td><td>{len(linked)}</td></tr>')
-    link_rows = []
-    for label in sorted((l for l in F.links if l in items), key=lambda l: items[l]["tag"]):
-        for l in F.links[label]:
-            src = F.sources[l["source"]]
-            decls = "<br>".join(f'<a href="{html.escape(F.decl_url(l["source"], d))}"><code>{breakable(d, "._")}</code></a>'
-                                for d in l["decls"])
-            link_rows.append(
-                f'<tr><td><a href="tag/{items[label]["tag"]}.html#formalisation">{items[label]["tag"]}</a></td>'
-                f'<td>{html.escape(name_of(label))}</td>'
-                f'<td><span class="lean-badge {l["match"]}">{formal.MATCHES[l["match"]]}</span></td>'
-                f'<td>{formal.flags_html(F.flags(l["source"], l["decls"][0])[:1])}: {decls}</td></tr>')
+    titles = {slug: title for slug, title, _ in layout.PARTS}
+    link_sections = "".join(
+        f'<details class="links-area" id="links-{area or "other"}"><summary>'
+        f'{html.escape(titles.get(area, "Other statements"))} <span class="links-count">'
+        f'({len(link_rows[area])} link{"s" * (len(link_rows[area]) != 1)})</span></summary>'
+        + scroll_box('<table class="tag-index formal-table"><thead><tr><th>Tag</th><th>Statement</th>'
+                     '<th>Link</th><th>Declarations</th></tr></thead><tbody>'
+                     + "".join(link_rows[area]) + '</tbody></table>')
+        + '</details>'
+        for area in [s for s, _, _ in layout.PARTS if s in link_rows] + [None] * (None in link_rows))
+    # Open all areas at once, or the one a link (#links-…) leads to.
+    links_script = (
+        '<script>{const b=document.querySelector("button.all-links"),'
+        'd=[...document.querySelectorAll("details.links-area")];'
+        'b.addEventListener("click",()=>{const o=b.dataset.open!=="1";d.forEach(x=>{x.open=o});'
+        'b.dataset.open=o?"1":"";b.textContent=o?"fold them again":"open all areas";});'
+        'const reveal=id=>{const t=id&&document.getElementById(id),x=t&&t.closest("details");'
+        'if(x)x.open=true;};'
+        'reveal(decodeURIComponent(location.hash.slice(1)));'
+        'window.addEventListener("hashchange",()=>reveal(decodeURIComponent(location.hash.slice(1))));'
+        'document.querySelectorAll(\'a[href^="#links-"]\').forEach(a=>a.addEventListener("click",'
+        '()=>reveal(a.getAttribute("href").slice(1))));}</script>')
     credits = "".join(
         f'<li><a href="{html.escape(src["repository"])}">{html.escape(src["name"])}</a>, {html.escape(src["about"])}: '
         f'commit <a href="{html.escape(src["repository"])}/tree/{src["commit"]}">{src["commit"][:7]}</a> '
@@ -1385,7 +1425,7 @@ def main():
             f'<tr><td><a href="tag/{items[label]["tag"]}.html#certificate">{items[label]["tag"]}</a></td>'
             f'<td>{html.escape(name_of(label))}</td><td>{coverage}</td><td>{review}</td>'
             f'<td>{state}</td></tr>')
-    cert_table = (
+    cert_table = scroll_box(
         '<table class="tag-index cert-table"><thead><tr><th>Tag</th><th>Statement</th><th>Lean statements '
         'proved</th><th>Review by a person</th><th>Issued</th></tr></thead><tbody>'
         + "".join(cert_rows) + '</tbody></table>') if cert_rows else '<p>None yet.</p>'
@@ -1409,7 +1449,7 @@ def main():
             f'<td>{html.escape(it["kind"])}</td>'
             f'<td><code>{breakable(it["file"].removeprefix("ModernMath/"), "/")}</code></td>'
             f'<td>{stmts}</td><td>{formal.flags_html([review])}</td><td>{formal.flags_html([upstream])}</td></tr>')
-    native_table = (
+    native_table = scroll_box(
         '<table class="tag-index native-table"><thead><tr><th>Declaration</th><th>Kind</th><th>File</th>'
         '<th>Statements</th><th>Review</th><th>Upstream</th></tr></thead><tbody>'
         + "".join(native_rows) + '</tbody></table>') if native_rows else '<p>None yet.</p>'
@@ -1433,11 +1473,13 @@ def main():
         'link says one of the following.</p>'
         f'<ul>{phrases}</ul>'
         '<h2>By area</h2>'
-        '<table class="tag-index"><thead><tr><th>Area</th><th>Statements</th><th>Formalised</th>'
-        '<th>Partly</th><th>Linked</th></tr></thead><tbody>' + "".join(part_rows) + '</tbody></table>'
-        '<h2>All links</h2>'
-        '<table class="tag-index formal-table"><thead><tr><th>Tag</th><th>Statement</th><th>Link</th>'
-        '<th>Declarations</th></tr></thead><tbody>' + "".join(link_rows) + '</tbody></table>'
+        + scroll_box('<table class="tag-index"><thead><tr><th>Area</th><th>Statements</th>'
+                     '<th>Formalised</th><th>Partly</th><th>Linked</th></tr></thead><tbody>'
+                     + "".join(part_rows) + '</tbody></table>') +
+        '<h2 id="links">All links</h2>'
+        '<p class="fold-note">The links are folded by area: click an area to open it, or '
+        '<button type="button" class="all-links">open all areas</button></p>'
+        + link_sections + links_script +
         '<h2 id="certificates">Certificates</h2>'
         '<p>ModernMath\'s own Lean proofs are checked by machine at every change to its Lean '
         'library: <code>lake comparator --paranoid</code> verifies that each Lean theorem of a '
