@@ -204,6 +204,7 @@ stem	primary	secondary	note
 46-functional-analysis/14-subspace-structure	46B03	46B20 46B15	
 46-functional-analysis/15-uniform-convexity	46B20	46B10	
 46-functional-analysis/16-superreflexivity	46B07	46B10 46B20	finite representability is local theory
+46-functional-analysis/76-type-cotype-k-convexity	46B07	46B09 46B28 42C10 47D06	Rademacher type, cotype and K-convexity are local theory
 46-functional-analysis/17-wcg-wld	46B26	46B50 54D30	
 46-functional-analysis/18-asplund-rnp	46B22	46G05 46B10	
 46-functional-analysis/19-banach-descriptive	46B20	03E15 54H05	judgement call: Banach or descriptive primary
@@ -233,6 +234,7 @@ stem	primary	secondary	note
 46-functional-analysis/38-traces-von-neumann	46L10	46L51	
 46-functional-analysis/39-factors	46L36	46L10 46L55	
 46-functional-analysis/40-compact-operators	46L05	47B07	
+46-functional-analysis/75-symmetric-operator-ideals	46L52	47B10 46B80 46B20	symmetric ideals of compact operators; under 46L so that it follows Hilbert spaces and compact operators
 46-functional-analysis/41-af-algebras	46L35	46L05 19K14	Elliott's classification, dimension groups
 46-functional-analysis/42-multipliers-extensions	46L05	19K33	
 46-functional-analysis/43-completely-positive	46L07	46L05	
