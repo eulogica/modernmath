@@ -419,9 +419,10 @@ def frag(markup):
 
 
 def breakable(text, after):
-    """text, escaped for HTML, with a line break allowed after each `after` (a "." in a Lean
-    name, a "/" in a path) and nowhere else, so that a long name wraps at its parts."""
-    return f"{after}<wbr>".join(html.escape(part) for part in text.split(after))
+    """text, escaped for HTML, with a line break allowed after each of the characters `after`
+    (such as "." and "_" in a Lean name, "/" in a path) and nowhere else, so that a long name
+    wraps at its parts. (html.escape writes none of ".", "_" and "/".)"""
+    return re.sub(f"([{re.escape(after)}])", r"\1<wbr>", html.escape(text))
 
 
 def add_chrome(soup, depth):
@@ -1352,7 +1353,7 @@ def main():
     for label in sorted((l for l in F.links if l in items), key=lambda l: items[l]["tag"]):
         for l in F.links[label]:
             src = F.sources[l["source"]]
-            decls = "<br>".join(f'<a href="{html.escape(F.decl_url(l["source"], d))}"><code>{breakable(d, ".")}</code></a>'
+            decls = "<br>".join(f'<a href="{html.escape(F.decl_url(l["source"], d))}"><code>{breakable(d, "._")}</code></a>'
                                 for d in l["decls"])
             link_rows.append(
                 f'<tr><td><a href="tag/{items[label]["tag"]}.html#formalisation">{items[label]["tag"]}</a></td>'
