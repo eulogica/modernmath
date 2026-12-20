@@ -597,7 +597,8 @@ p.~315]{Rasiowa1974}.
 
 % formalisation-note
 
-The statements of this entry are formalised in Mathlib: in the files \texttt{Basic},
+Except as said at the end of this note, the statements of this entry are formalised in
+Mathlib: in the files \texttt{Basic},
 \texttt{Regular} and \texttt{Hom} of the directory \texttt{Mathlib/Order/Heyting} (by Yaël
 Dillies); \texttt{Defs} and \texttt{Basic} of \texttt{Mathlib/Order/BooleanAlgebra} (by
 Johannes Hölzl and Bryan Gin-ge Chen); \texttt{CompleteBooleanAlgebra} (by Johannes Hölzl
@@ -612,5 +613,11 @@ the greatest element and the pseudocomplement as part of their structure, with t
 condition that the pseudocomplement of $a$ is $a\Rightarrow\bot$, and its frames are
 complete lattices with the structure of a Heyting algebra. Mathlib also treats co-Heyting
 and bi-Heyting algebras, and Heyting algebras without a least element, which this entry
-does not. The representation theorem (Theorem~\ref{thm:heyting-representation}) and the
-regular open sets (Corollary~\ref{cor:regular-open-sets}) are not in Mathlib.
+does not. Mathlib proves Theorem~\ref{thm:regular-boolean} only in part: there,
+$a\Rightarrow b$ is regular when both $a$ and $b$ are, and the map $a\mapsto\neg\neg a$ is
+not stated to be a homomorphism of Heyting algebras. Example~\ref{ex:heyting-not-boolean}
+and Remark~\ref{rem:heyting-logic} are not linked to Mathlib, nor are the frame
+homomorphisms of Definition~\ref{def:heyting-homomorphism}; Mathlib does not define Heyting
+subalgebras. Mathlib states neither the representation theorem
+(Theorem~\ref{thm:heyting-representation}) nor Corollary~\ref{cor:regular-open-sets},
+although its Boolean algebra of regular elements applies to the open sets of a space.

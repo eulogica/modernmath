@@ -5075,15 +5075,17 @@ prop:heyting-examples:
     checked: 2026-12-19
 
 thm:boolean-heyting:
-  - decl: [BooleanAlgebra.ofRegular, Heyting.isRegular_of_boolean, sup_compl_eq_top, himp_eq]
-    match: partial
+  - decl: [BooleanAlgebra.ofRegular, Heyting.isRegular_top, isCompl_compl, Heyting.isRegular_of_boolean, sup_compl_eq_top, himp_eq, compl_unique]
+    match: same
     note: >-
-      BooleanAlgebra.ofRegular makes a Heyting algebra in which every a ⊔ aᶜ is regular a
-      Boolean algebra with the same pseudocomplement, which gives (1) from (2) or from (3).
-      In a Boolean algebra, isRegular_of_boolean, sup_compl_eq_top and himp_eq give (2),
-      (3) and a ⇒ b = ¬a ∨ b. Mathlib does not state that every complement of a is ¬a in
-      a Heyting algebra.
-    checked: 2026-12-19
+      In a Heyting algebra, compl_unique says that every complement of a is aᶜ, which gives
+      (2) from (1) and that ¬a is the only complement of a. BooleanAlgebra.ofRegular makes
+      a Heyting algebra in which every a ⊔ aᶜ is regular a Boolean algebra with the same
+      lattice, implication and pseudocomplement: from (3), or from (2), since isRegular_top
+      makes a ⊔ aᶜ = ⊤ regular. In that Boolean algebra, isCompl_compl says that aᶜ is a
+      complement of a, which gives (1); isRegular_of_boolean gives (3), sup_compl_eq_top
+      gives (2), and himp_eq gives a ⇒ b = ¬a ∨ b.
+    checked: 2026-12-20
 
 def:frame:
   - decl: [Order.Frame.MinimalAxioms, Order.Frame]
@@ -5145,17 +5147,21 @@ def:regular-element:
     checked: 2026-12-19
 
 thm:regular-boolean:
-  - decl: [Heyting.isRegular_bot, Heyting.isRegular_top, Heyting.isRegular_compl, Heyting.IsRegular.inf, Heyting.IsRegular.himp, Heyting.Regular.gi, Heyting.Regular.toRegular, Heyting.Regular.coe_inf, Heyting.Regular.coe_sup, Heyting.Regular.coe_himp, Heyting.Regular.coe_compl, compl_compl_inf_distrib, compl_compl_himp_distrib]
+  - decl: [Heyting.isRegular_bot, Heyting.isRegular_top, Heyting.isRegular_compl, Heyting.IsRegular.inf, Heyting.IsRegular.himp, Heyting.Regular.gi, Heyting.Regular.toRegular, GaloisConnection.l_sup, Heyting.Regular.coe_le_coe, Heyting.Regular.coe_inf, Heyting.Regular.coe_sup, Heyting.Regular.coe_himp, Heyting.Regular.coe_compl, compl_compl_inf_distrib, compl_compl_himp_distrib, Heyting.Regular.toRegular_coe]
     match: partial
     note: >-
       The first five declarations give (1), except that IsRegular.himp asks that both a
-      and b be regular. gi is the Galois insertion of (2), with toRegular, the map
-      a ↦ aᶜᶜ, as its lower adjoint. Mathlib makes Regular α a Boolean algebra through an
-      unnamed instance, whose operations are those of (3) by coe_inf, coe_sup, coe_himp
-      and coe_compl. With compl_compl_inf_distrib and compl_compl_himp_distrib, toRegular
-      preserves meets and implications, but Mathlib does not state (4) as a homomorphism
-      of Heyting algebras.
-    checked: 2026-12-19
+      and b be regular, where (1) asks it of b alone. gi is the Galois insertion of (2),
+      with toRegular, the map a ↦ aᶜᶜ, as its lower adjoint, and coe_le_coe says that
+      Regular α is ordered as α. Mathlib makes Regular α a Boolean algebra through an
+      instance that its source leaves unnamed (Lean calls it
+      Heyting.Regular.instBooleanAlgebra), whose operations are those of (3) by coe_inf,
+      coe_sup, coe_himp and coe_compl. As the lower adjoint of gi, toRegular preserves
+      joins (GaloisConnection.l_sup), and it preserves ⊥ by isRegular_bot; with
+      compl_compl_inf_distrib and compl_compl_himp_distrib it preserves meets and
+      implications, and toRegular_coe makes it surjective; but Mathlib does not state (4)
+      as a homomorphism of Heyting algebras.
+    checked: 2026-12-20
 
 def:lattice-filter:
   - decl: [Order.PFilter, Order.PFilter.IsPrime]

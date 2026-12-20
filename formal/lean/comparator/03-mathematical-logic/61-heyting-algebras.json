@@ -1,0 +1,12 @@
+{
+  "challenge_module": "ModernMath.Statements.MathematicalLogic.HeytingAlgebras",
+  "solution_module": "ModernMath.Proofs.MathematicalLogic.HeytingAlgebras",
+  "theorem_names": [
+    "ModernMath.isRegular_himp_of_isRegular",
+    "ModernMath.isRegular_bot_top_compl_inf_himp",
+    "ModernMath.compl_compl_le_iff_le",
+    "ModernMath.exists_booleanAlgebra_regular",
+    "ModernMath.exists_heytingHom_toRegular"
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}
