@@ -13,28 +13,33 @@ $\boldsymbol{\Sigma}^0_2$ ideals are the ideals $\mathrm{Fin}(\varphi)$
 ({prf:ref}`thm-mazur-fsigma`), and by Solecki's theorem the analytic P-ideals are the
 ideals $\mathrm{Exh}(\varphi)$ ({prf:ref}`thm-solecki-analytic-p-ideals`). An analytic
 P-ideal is either $\boldsymbol{\Sigma}^0_2$ or $\boldsymbol{\Pi}^0_3$-complete
-({prf:ref}`cor-analytic-p-ideal-complexity`). An ideal that is the intersection of a
+({prf:ref}`cor-analytic-p-ideal-complexity`). No proper ideal is
+$\boldsymbol{\Pi}^0_2$ ({prf:ref}`prop-proper-ideal-not-gdelta`), and an ideal that
+is the intersection of a
 $\boldsymbol{\Sigma}^0_2$ set and a $\boldsymbol{\Pi}^0_2$ set is already
 $\boldsymbol{\Sigma}^0_2$ ({prf:ref}`thm-ideal-fsigma-gdelta`); hence no ideal is
 homeomorphic to $\mathbb{Q}\times\mathcal{N}$
 ({prf:ref}`cor-ideal-not-rationals-baire`). An analytic ideal fails to be a
 P$^+$-ideal exactly when a copy of $\mathrm{Fin}^{\omega}$ sits in it on pairwise disjoint
-finite cells ({prf:ref}`lem-finite-cells-p-plus`). The results headed Lupini are from the
-preprint {cite}`LupiniCriticalIdeals2026` of Lupini, posted on Zenodo, which has not been
-refereed. {prf:ref}`prop-fin-fin-complete` and {prf:ref}`lem-fsigma-p-plus`
-and {prf:ref}`lem-meagre-hereditary-cells` are older results that the preprint recalls, and they
-are cited here from it.
+finite cells ({prf:ref}`lem-finite-cells-p-plus`); the cells come from the theorem of
+Jalali-Naini and Talagrand on meagre hereditary families
+({prf:ref}`thm-hereditary-nonmeagre`). The results headed Lupini are from the preprint
+{cite}`LupiniCriticalIdeals2026` of Lupini, posted on Zenodo, which has not been refereed.
+{prf:ref}`prop-fin-fin-complete` and {prf:ref}`prop-proper-ideal-not-gdelta` and
+{prf:ref}`lem-fsigma-p-plus` and {prf:ref}`lem-meagre-hereditary-cells` are cited from the
+preprint, which recalls them from earlier work or proves them in passing.
 
 This entry contains:
 
-- [](#sec-ideals-borel-classes): ideals, P-ideals, the ideals $\mathrm{Fin}$,
-  $\mathrm{Fin}^{\omega}$ and $\mathrm{Fin}\otimes\mathrm{Fin}$ and their Borel classes,
-  and ideals that are the intersection of a $\boldsymbol{\Sigma}^0_2$ set and a
+- [](#sec-ideals-borel-classes): ideals, P-ideals and tall ideals, the ideals
+  $\mathrm{Fin}$, $\mathrm{Fin}^{\omega}$ and $\mathrm{Fin}\otimes\mathrm{Fin}$ and their
+  Borel classes, and ideals that are the intersection of a $\boldsymbol{\Sigma}^0_2$ set and a
   $\boldsymbol{\Pi}^0_2$ set;
 - [](#sec-ideals-submeasures): lower semicontinuous submeasures, the theorems of
   Mazur and Solecki, and the $\boldsymbol{\Sigma}^0_2$ P-ideals;
-- [](#sec-ideals-finite-cells): P$^+$-ideals, finite-cell schemes and partitions
-  into finite cells of meagre hereditary families.
+- [](#sec-ideals-finite-cells): P$^+$-ideals, finite-cell schemes, the theorem of
+  Jalali-Naini and Talagrand, and partitions into finite cells of meagre hereditary
+  families.
 
 (sec-ideals-borel-classes)=
 ## Ideals and their Borel classes
@@ -53,7 +58,9 @@ $A\setminus B$ is finite. A *pseudointersection* of a family of subsets of $M$ i
 $B\subseteq M$ with $B\subseteq^*A$ for every member $A$ of the family. An ideal
 $\mathcal{I}$ is a *P-ideal* if for every sequence $(A_n)$ in $\mathcal{I}$ there is
 $A\in\mathcal{I}$ with $A_n\subseteq^*A$ for every $n$
-(Section 1.2 of {cite}`LupiniCriticalIdeals2026`; p. 340 of {cite}`Solecki1996`).
+(Section 1.2 of {cite}`LupiniCriticalIdeals2026`; p. 340 of {cite}`Solecki1996`). It is *tall*
+if every infinite subset of $M$ has an infinite subset that belongs to $\mathcal{I}$
+(Section 1.2 of {cite}`LupiniCriticalIdeals2026`).
 
 Identifying each subset of $M$ with its characteristic function identifies $\mathcal{P}(M)$
 with the space $2^M$, the product of the discrete topologies, which is compact, metrizable
@@ -152,6 +159,36 @@ $\mathrm{Fin}\otimes\mathrm{Fin}$ is $\boldsymbol{\Sigma}^0_4$-hard, hence
 $\boldsymbol{\Sigma}^0_4$-complete ({prf:ref}`def-complete-set`). It is not
 $\boldsymbol{\Pi}^0_4$ by {prf:ref}`thm-wadge-complete`, since
 $2^{\mathbb{N}\times\mathbb{N}}$ is a zero-dimensional Polish space.
+:::
+
+:::{prf:proposition}
+:label: prop-proper-ideal-not-gdelta
+
+Let $\mathcal{I}$ be a proper ideal on a countably infinite set $M$. Then $\mathcal{I}$ is not
+$\boldsymbol{\Pi}^0_2$ in $\mathcal{P}(M)$. In particular, if $\mathcal{I}$ is
+$\boldsymbol{\Sigma}^0_2$, then it is $\boldsymbol{\Sigma}^0_2$-complete
+(discussion after Theorem 2.6 of {cite}`LupiniCriticalIdeals2026`).
+:::
+
+:::{prf:proof}
+Every nonempty basic open subset $\{B:B\cap T_0=s\}$ of $\mathcal{P}(M)$, with $T_0\subseteq M$
+finite and $s\subseteq T_0$, contains the finite set $s$, which belongs to $\mathcal{I}$; so
+$\mathcal{I}$ is dense. Suppose that $\mathcal{I}$ is $\boldsymbol{\Pi}^0_2$, the intersection
+of a sequence of open sets $U_n$. Each $U_n$ is dense, since it contains $\mathcal{I}$, so its
+complement is closed with empty interior, hence nowhere dense
+({prf:ref}`prop-nowhere-dense`), and $\mathcal{I}$ is comeagre
+({prf:ref}`prop-meagre`). The map $B\mapsto M\setminus B$ is a homeomorphism of
+$\mathcal{P}(M)$, so the family $\{B:M\setminus B\in\mathcal{I}\}$ is comeagre as well, and so
+is its intersection with $\mathcal{I}$. The space $\mathcal{P}(M)$ is compact metrizable, hence
+Polish ({prf:ref}`ex-polish-spaces`), so by the Baire category theorem
+({prf:ref}`thm-baire-category`) a comeagre subset of it, which contains the intersection of
+a sequence of dense open sets, is nonempty. If $B$ lies in this intersection, then $B$ and
+$M\setminus B$ belong to $\mathcal{I}$, and so does their union $M$, a contradiction.
+
+If $\mathcal{I}$ is $\boldsymbol{\Sigma}^0_2$, it is therefore in
+$\boldsymbol{\Sigma}^0_2\setminus\boldsymbol{\Pi}^0_2$, and it is
+$\boldsymbol{\Sigma}^0_2$-complete by {prf:ref}`thm-wadge-complete`, since $\mathcal{P}(M)$
+is a zero-dimensional Polish space.
 :::
 
 The intersections of a $\boldsymbol{\Sigma}^0_2$ set and a $\boldsymbol{\Pi}^0_2$ set are
@@ -445,6 +482,21 @@ belongs to $\mathcal{I}$ if and only if $a\in\mathcal{K}$
 a continuous reduction of $\mathcal{K}$ to $\mathcal{I}$.
 :::
 
+:::{prf:theorem} Jalali-Naini, Talagrand
+:label: thm-hereditary-nonmeagre
+
+Let $\mathcal{J}$ be a family of subsets of $\mathbb{N}$ that contains every subset of each of its members.
+
+1. The family $\mathcal{J}$ is not meagre in $2^{\mathbb{N}}$ if and only if for every sequence
+   $(s_i)_{i\geq1}$ of disjoint finite subsets of $\mathbb{N}$ there is an infinite set $a\subseteq\mathbb{N}$ with
+   $\bigcup_{i\in a}s_i\in\mathcal{J}$.
+2. If moreover $\mathcal{J}$ contains all finite sets, is closed under finite unions and does not contain
+   $\mathbb{N}$, then $\mathcal{J}$ has the Baire property if and only if it is meagre
+
+Theorem 3.10.1(a) and Corollary 3.10.2 of {cite}`Farah2000`. Farah attributes the second statement to
+Jalali-Naini and Talagrand, whose proofs he follows for the first.
+:::
+
 :::{prf:lemma}
 :label: lem-meagre-hereditary-cells
 
@@ -456,28 +508,22 @@ many of the sets $F_j$ does not belong to $\mathcal{H}$
 :::
 
 :::{prf:proof}
-Enumerate $A=\{a_0,a_1,\dots\}$ without repetitions and identify $\mathcal{P}(A)$ with
-$2^{\mathbb{N}}$, sending $B\subseteq A$ to the sequence $x$ with $x(k)=1$ if $a_k\in B$ and
-$x(k)=0$ otherwise. For a finite binary string $s$, let $N_s$ be the set of
-$x\in2^{\mathbb{N}}$ that extend $s$. Since $\mathcal{H}$ is meagre, it is covered by closed
-nowhere dense sets $C_0,C_1,\dots$ ({prf:ref}`prop-meagre`
-and {prf:ref}`prop-nowhere-dense`). Choose integers $0=n_0<n_1<\cdots$ inductively such that for
-every string $s$ of length $n_j$ there is an extension $t_s$ of $s$ of length $n_{j+1}$ with
-$N_{t_s}$ disjoint from $C_0\cup\dots\cup C_j$. This is possible: the finite union
-$C_0\cup\dots\cup C_j$ is closed and nowhere dense ({prf:ref}`prop-nowhere-dense`),
-so each of the finitely many nonempty open sets $N_s$ contains some $N_t$ disjoint from it,
-every extension of $t$ has the same property, and $n_{j+1}$ can be taken larger than $n_j$
-and than the lengths of all these strings $t$. Let $F_j=\{a_k:n_j\leq k<n_{j+1}\}$ for
-$j\in\mathbb{N}$.
-
-Suppose that the union $U$ of the sets $F_j$, $j\in J$, belongs to $\mathcal{H}$ for an
-infinite set $J$. Define $x\in2^{\mathbb{N}}$ interval by interval: if
-$x\restriction n_j=s$ is defined and $j\in J$, let $x\restriction n_{j+1}=t_s$; if $j\notin
-J$, let $x$ vanish on $\{n_j,\dots,n_{j+1}-1\}$. The corresponding set $B'\subseteq A$ is
-contained in $U$, since $F_j\subseteq U$ for $j\in J$, so $B'\in\mathcal{H}$ because
-$\mathcal{H}$ is closed under subsets. But for each $k$ there is $j\in J$ with $j\geq k$, and
-then $x\in N_{x\restriction n_{j+1}}$, which is disjoint from $C_k$; so $x$ lies in no
-$C_k$, and $B'\notin\mathcal{H}$. This contradiction proves the lemma.
+If $\mathcal{H}$ is empty, the partition of $A$ into singletons will do; so let $\mathcal{H}$
+be nonempty, and hence $\emptyset\in\mathcal{H}$. Enumerate $A=\{a_0,a_1,\dots\}$ without
+repetitions. The bijection $k\mapsto a_k$ induces a homeomorphism from $2^{\mathbb{N}}$ onto
+$\mathcal{P}(A)$, which carries a family $\mathcal{H}'$ of subsets of $\mathbb{N}$ onto
+$\mathcal{H}$; this family contains every subset of each of its members and is meagre in
+$2^{\mathbb{N}}$ ({prf:ref}`prop-meagre`). By {prf:ref}`thm-hereditary-nonmeagre`(1)
+there is a sequence $(s_i)_{i\geq1}$ of disjoint finite subsets of $\mathbb{N}$ such that
+$\bigcup_{i\in a}s_i\notin\mathcal{H}'$ for every infinite set $a$. Only finitely many $s_i$
+are empty, since the union of infinitely many empty ones is $\emptyset\in\mathcal{H}'$. Let
+$t_0,t_1,\dots$ be the nonempty sets $s_i$, in their order, and let $r_0,r_1,\dots$ be the
+elements of $\mathbb{N}$ outside $\bigcup_it_i$, finitely or infinitely many. Put
+$F_j=\{a_k:k\in t_j\}\cup\{a_{r_j}\}$ if $r_j$ is defined, and
+$F_j=\{a_k:k\in t_j\}$ otherwise. The sets $F_j$, $j\in\mathbb{N}$, are nonempty, finite and
+pairwise disjoint, and they cover $A$. A union of infinitely many of them contains the set
+$\{a_k:k\in t_j\text{ for some }j\in J\}$ for an infinite set $J$, which does not belong to
+$\mathcal{H}$; since $\mathcal{H}$ is closed under subsets, neither does the union.
 :::
 
 :::{prf:lemma} Lupini
@@ -499,20 +545,13 @@ $B$, the union of $B\cap Y_0$ and the finite set $B\setminus Y_0$, belongs to
 $\mathcal{I}$. Thus the decreasing sequence $(Y_k)$ of positive sets has no positive
 pseudointersection, and $\mathcal{I}$ is not a P$^+$-ideal.
 
-Conversely, we use the following claim: if $T$ is a countably infinite set and
-$\mathcal{J}$ is an analytic ideal on $T$, then $\mathcal{J}$ is meagre or comeagre in
-$\mathcal{P}(T)$, and it is meagre if it is proper. Indeed, $\mathcal{J}$ has the Baire
-property ({prf:ref}`def-baire-property`). If it is not meagre, there is a nonempty
-open set $V$ such that the symmetric difference of $\mathcal{J}$ and $V$ is meagre, and $V$
-contains a basic open set $W=\{B:B\cap T_0=s\}$ with $T_0\subseteq T$ finite and
-$s\subseteq T_0$. For $s'\subseteq T_0$ the homeomorphism $B\mapsto B\triangle(s\triangle s')$
-of $\mathcal{P}(T)$ maps $W$ onto $\{B:B\cap T_0=s'\}$ and $\mathcal{J}$ onto $\mathcal{J}$,
-since $\mathcal{J}$ contains the finite sets; so $\mathcal{J}$ is comeagre in each of these
-finitely many sets, which cover $\mathcal{P}(T)$, and $\mathcal{J}$ is comeagre
-({prf:ref}`prop-meagre`). If $\mathcal{J}$ is proper and comeagre, its image under
-the homeomorphism $B\mapsto T\setminus B$ is comeagre too, so by the Baire category theorem
-({prf:ref}`thm-baire-category`) some $B$ lies in both; then $B$ and $T\setminus B$ belong
-to $\mathcal{J}$, and so does $T$, a contradiction.
+Conversely, we use the following claim: if $T$ is a countably infinite set, every proper
+analytic ideal $\mathcal{J}$ on $T$ is meagre in $\mathcal{P}(T)$. Indeed, $\mathcal{J}$ has
+the Baire property ({prf:ref}`def-baire-property`). A bijection from $\mathbb{N}$ onto
+$T$ induces a homeomorphism of $2^{\mathbb{N}}$ onto $\mathcal{P}(T)$, which carries a family
+of subsets of $\mathbb{N}$ satisfying the hypotheses of
+{prf:ref}`thm-hereditary-nonmeagre`(2) onto $\mathcal{J}$; that family has the Baire
+property, so it is meagre, and so is $\mathcal{J}$ ({prf:ref}`prop-meagre`).
 
 Now let $(X_n)$ be a decreasing sequence of positive sets with no positive
 pseudointersection. Its intersection $X_\infty$ is a pseudointersection, so it belongs to
