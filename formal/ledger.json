@@ -136,6 +136,91 @@
   }
  },
  {
+  "decl": "ModernMath.isRegular_himp_of_isRegular",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/HeytingAlgebras.lean",
+  "kind": "theorem",
+  "line": 59,
+  "labels": [
+   "thm:regular-boolean"
+  ],
+  "sha256": "9e11c18188193dc53ca81cf21023af2b5f328304b992639a4ef362dfe6ee9d0f",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.isRegular_bot_top_compl_inf_himp",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/HeytingAlgebras.lean",
+  "kind": "theorem",
+  "line": 68,
+  "labels": [
+   "thm:regular-boolean"
+  ],
+  "sha256": "7e2d8e89ce564d108d0a02e21b4f45251c4435a4e289727ed4d0373c190bf128",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.compl_compl_le_iff_le",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/HeytingAlgebras.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "thm:regular-boolean"
+  ],
+  "sha256": "6deb728d66f51fd9b4fd7f0e747d9514bfebdc8ebc02804cabe63940b83603e9",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.exists_booleanAlgebra_regular",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/HeytingAlgebras.lean",
+  "kind": "theorem",
+  "line": 89,
+  "labels": [
+   "thm:regular-boolean"
+  ],
+  "sha256": "60cb96a56dc526cdbae913b9679a328cf8b1d7a565b5fa5f13d4a6eb311bde32",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.exists_heytingHom_toRegular",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/HeytingAlgebras.lean",
+  "kind": "theorem",
+  "line": 100,
+  "labels": [
+   "thm:regular-boolean"
+  ],
+  "sha256": "9d169272ca93c39c94b65935c1e01304b1bcc839e68e95af05cd01773c50feb0",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
   "decl": "ModernMath.uniform_boundedness",
   "source": "modernmath",
   "file": "ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean",
@@ -366,6 +451,91 @@
    "prop:generically-ergodic-not-smooth"
   ],
   "sha256": "c947c98bff918982aedaccaee851d4abdab9cd4997974e4d996e733eacaaffcf",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.isRegular_himp_of_isRegular",
+  "source": "modernmath",
+  "file": "ModernMath/Statements/MathematicalLogic/HeytingAlgebras.lean",
+  "kind": "theorem",
+  "line": 51,
+  "labels": [
+   "thm:regular-boolean"
+  ],
+  "sha256": "ebe3acf5f91cec0c47747b8ae876a24586fb88fb0b4e73bdcc68748b66b2622c",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.isRegular_bot_top_compl_inf_himp",
+  "source": "modernmath",
+  "file": "ModernMath/Statements/MathematicalLogic/HeytingAlgebras.lean",
+  "kind": "theorem",
+  "line": 58,
+  "labels": [
+   "thm:regular-boolean"
+  ],
+  "sha256": "e7e53e1ecb9fb5b673f410254c83bcf3a613c9683454578c4981777bdfe1921d",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.compl_compl_le_iff_le",
+  "source": "modernmath",
+  "file": "ModernMath/Statements/MathematicalLogic/HeytingAlgebras.lean",
+  "kind": "theorem",
+  "line": 67,
+  "labels": [
+   "thm:regular-boolean"
+  ],
+  "sha256": "45ae2f09e8c50edc15720ffd9c793f32c5d27490cb77d9f6d19b108cf04e9449",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.exists_booleanAlgebra_regular",
+  "source": "modernmath",
+  "file": "ModernMath/Statements/MathematicalLogic/HeytingAlgebras.lean",
+  "kind": "theorem",
+  "line": 76,
+  "labels": [
+   "thm:regular-boolean"
+  ],
+  "sha256": "2034b4f3454dfd3d095b3f5af279951d7e2dc022cfbf7948d42751c58f34540e",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.exists_heytingHom_toRegular",
+  "source": "modernmath",
+  "file": "ModernMath/Statements/MathematicalLogic/HeytingAlgebras.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "thm:regular-boolean"
+  ],
+  "sha256": "1ddae5e00d2e6f884fc0929e6d8a4faf84ff2ea46dea84bd03d9115f99893c3c",
   "group": 1,
   "review": "",
   "upstream": {
@@ -15649,6 +15819,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "GaloisConnection.l_sup",
+  "source": "mathlib",
+  "file": "Mathlib/Order/GaloisConnection/Basic.lean",
+  "kind": "theorem",
+  "line": 92,
+  "labels": [
+   "thm:regular-boolean"
+  ],
+  "sha256": "6ffefc8d48c8eaec8d7c5758daee5a61936a407e50460494c6e4363906324803",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "GeneralizedHeytingAlgebra",
   "source": "mathlib",
   "file": "Mathlib/Order/Heyting/Basic.lean",
@@ -15909,6 +16092,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Heyting.Regular.coe_le_coe",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Regular.lean",
+  "kind": "theorem",
+  "line": 163,
+  "labels": [
+   "thm:regular-boolean"
+  ],
+  "sha256": "5d3825ea36e339ba2f10b34e85832f884b6e0e4d66f68869de439fe8a0286b61",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Heyting.Regular.coe_sup",
   "source": "mathlib",
   "file": "Mathlib/Order/Heyting/Regular.lean",
@@ -15944,6 +16140,19 @@
    "thm:regular-boolean"
   ],
   "sha256": "614cd12e20202008e6dcb4440024185bd6fe62a7f8bb35717b1508ea796202cb",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Heyting.Regular.toRegular_coe",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Regular.lean",
+  "kind": "theorem",
+  "line": 180,
+  "labels": [
+   "thm:regular-boolean"
+  ],
+  "sha256": "ee7a7a9abe88ec74c38e297ceef12a6a9009340bfa9d0deccaa44d8326ecc633",
   "group": 2,
   "review": "Mathlib"
  },
@@ -15993,6 +16202,7 @@
   "kind": "theorem",
   "line": 63,
   "labels": [
+   "thm:boolean-heyting",
    "thm:regular-boolean"
   ],
   "sha256": "efd42aefaea42e13395471223b37b06cc47d764fa9cc94f9e4ada72d0f2f937f",
@@ -37860,6 +38070,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "compl_unique",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Heyting/Basic.lean",
+  "kind": "theorem",
+  "line": 621,
+  "labels": [
+   "thm:boolean-heyting"
+  ],
+  "sha256": "da33ed5c3ebdbce5b8bd72b1fb760ea97994429edc2b3ed3ba2fa25e504b2801",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "computable₂_ack",
   "source": "mathlib",
   "file": "Mathlib/Computability/Ackermann.lean",
@@ -38782,6 +39005,19 @@
    "prop:cantor-set-basic"
   ],
   "sha256": "64cf13012344258969b01fa41d3a62fd2334d892350eb81453888eec3ccd10ed",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isCompl_compl",
+  "source": "mathlib",
+  "file": "Mathlib/Order/BooleanAlgebra/Basic.lean",
+  "kind": "theorem",
+  "line": 425,
+  "labels": [
+   "thm:boolean-heyting"
+  ],
+  "sha256": "77401ed5da7dcd9bf81ffe7c1492aaa17dd47adbf60f4a819c98e4f85c266557",
   "group": 2,
   "review": "Mathlib"
  },

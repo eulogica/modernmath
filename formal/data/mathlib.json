@@ -15276,6 +15276,19 @@
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl"
   },
+  "GaloisConnection.l_sup": {
+   "file": "Mathlib/Order/GaloisConnection/Basic.lean",
+   "module": "Mathlib.Order.GaloisConnection.Basic",
+   "line": 92,
+   "end": 93,
+   "start": 91,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem l_sup (gc : GaloisConnection l u) : l (a₁ ⊔ a₂) = l a₁ ⊔ l a₂",
+   "code": "@[to_dual (rename := α ↔ β, a₁ → b₁, a₂ → b₂)]\ntheorem l_sup (gc : GaloisConnection l u) : l (a₁ ⊔ a₂) = l a₁ ⊔ l a₂ :=\n  (gc.isLUB_l_image isLUB_pair).unique <| by simp [isLUB_pair]",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl"
+  },
   "GeneralizedHeytingAlgebra": {
    "file": "Mathlib/Order/Heyting/Basic.lean",
    "module": "Mathlib.Order.Heyting.Basic",
@@ -15536,6 +15549,19 @@
    "copyright": "2022 Yaël Dillies",
    "authors": "Yaël Dillies"
   },
+  "Heyting.Regular.coe_le_coe": {
+   "file": "Mathlib/Order/Heyting/Regular.lean",
+   "module": "Mathlib.Order.Heyting.Regular",
+   "line": 163,
+   "end": 164,
+   "start": 162,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem coe_le_coe {a b : Regular α} : (a : α) ≤ b ↔ a ≤ b",
+   "code": "@[simp, norm_cast]\ntheorem coe_le_coe {a b : Regular α} : (a : α) ≤ b ↔ a ≤ b :=\n  Iff.rfl",
+   "copyright": "2022 Yaël Dillies",
+   "authors": "Yaël Dillies"
+  },
   "Heyting.Regular.coe_sup": {
    "file": "Mathlib/Order/Heyting/Regular.lean",
    "module": "Mathlib.Order.Heyting.Regular",
@@ -15572,6 +15598,19 @@
    "doc": "**Regularization** of `a`. The smallest regular element greater than `a`.",
    "statement": "def toRegular : α →o Regular α",
    "code": "/-- **Regularization** of `a`. The smallest regular element greater than `a`. -/\ndef toRegular : α →o Regular α :=\n  ⟨fun a => ⟨aᶜᶜ, isRegular_compl _⟩, fun _ _ h =>\n    coe_le_coe.1 <| compl_le_compl <| compl_le_compl h⟩",
+   "copyright": "2022 Yaël Dillies",
+   "authors": "Yaël Dillies"
+  },
+  "Heyting.Regular.toRegular_coe": {
+   "file": "Mathlib/Order/Heyting/Regular.lean",
+   "module": "Mathlib.Order.Heyting.Regular",
+   "line": 180,
+   "end": 181,
+   "start": 179,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem toRegular_coe (a : Regular α) : toRegular (a : α) = a",
+   "code": "@[simp]\ntheorem toRegular_coe (a : Regular α) : toRegular (a : α) = a :=\n  coe_injective a.property",
    "copyright": "2022 Yaël Dillies",
    "authors": "Yaël Dillies"
   },
@@ -37360,6 +37399,19 @@
    "copyright": "2022 Yaël Dillies",
    "authors": "Yaël Dillies"
   },
+  "compl_unique": {
+   "file": "Mathlib/Order/Heyting/Basic.lean",
+   "module": "Mathlib.Order.Heyting.Basic",
+   "line": 621,
+   "end": 622,
+   "start": 620,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem compl_unique (h₀ : a ⊓ b = ⊥) (h₁ : a ⊔ b = ⊤) : aᶜ = b",
+   "code": "@[to_dual none]\ntheorem compl_unique (h₀ : a ⊓ b = ⊥) (h₁ : a ⊔ b = ⊤) : aᶜ = b :=\n  (IsCompl.of_eq h₀ h₁).compl_eq",
+   "copyright": "2022 Yaël Dillies",
+   "authors": "Yaël Dillies"
+  },
   "computable₂_ack": {
    "file": "Mathlib/Computability/Ackermann.lean",
    "module": "Mathlib.Computability.Ackermann",
@@ -38288,6 +38340,19 @@
    "code": "/-- The ternary Cantor set is compact. -/\nlemma isCompact_cantorSet : IsCompact cantorSet :=\n  isCompact_Icc.of_isClosed_subset isClosed_cantorSet cantorSet_subset_unitInterval",
    "copyright": "2024 Jana Göken",
    "authors": "Artur Szafarczyk, Suraj Krishna M S, Jean-Baptiste Stiegler, Isabelle Dubois,"
+  },
+  "isCompl_compl": {
+   "file": "Mathlib/Order/BooleanAlgebra/Basic.lean",
+   "module": "Mathlib.Order.BooleanAlgebra.Basic",
+   "line": 425,
+   "end": 426,
+   "start": 425,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem isCompl_compl : IsCompl x xᶜ",
+   "code": "theorem isCompl_compl : IsCompl x xᶜ :=\n  IsCompl.of_eq inf_compl_eq_bot' sup_compl_eq_top",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Bryan Gin-ge Chen"
   },
   "isFixedPt_of_tendsto_iterate": {
    "file": "Mathlib/Dynamics/FixedPoints/Topology.lean",

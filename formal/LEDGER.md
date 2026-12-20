@@ -25,8 +25,8 @@ group.
 
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
-| 1. Not reviewed by a person | 0 | 0 | 22 | 22 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 3050 | 62 | 0 | 3112 |
+| 1. Not reviewed by a person | 0 | 0 | 32 | 32 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 3055 | 62 | 0 | 3117 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -40,6 +40,11 @@ group.
 | `ModernMath.closed_graph` | ModernMath | theorem | `ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean`, line 67 | `thm:closed-graph` |  | candidate for a Tau Ceti roadmap |
 | `ModernMath.closed_graph_of_tendsto_zero` | ModernMath | theorem | `ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean`, line 74 | `thm:closed-graph` |  | candidate for a Tau Ceti roadmap |
 | `ModernMath.not_isSmooth_of_isGenericallyErgodic` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/BorelReducibility.lean`, line 45 | `prop:generically-ergodic-not-smooth` |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.isRegular_himp_of_isRegular` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/HeytingAlgebras.lean`, line 59 | `thm:regular-boolean` |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.isRegular_bot_top_compl_inf_himp` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/HeytingAlgebras.lean`, line 68 | `thm:regular-boolean` |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.compl_compl_le_iff_le` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/HeytingAlgebras.lean`, line 78 | `thm:regular-boolean` |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.exists_booleanAlgebra_regular` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/HeytingAlgebras.lean`, line 89 | `thm:regular-boolean` |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.exists_heytingHom_toRegular` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/HeytingAlgebras.lean`, line 100 | `thm:regular-boolean` |  | candidate for a Tau Ceti roadmap |
 | `ModernMath.uniform_boundedness` | ModernMath | theorem | `ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean`, line 57 | `thm:uniform-boundedness` |  | candidate for a Tau Ceti roadmap |
 | `ModernMath.uniform_boundedness_isMeagre` | ModernMath | theorem | `ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean`, line 64 | `thm:uniform-boundedness` |  | candidate for a Tau Ceti roadmap |
 | `ModernMath.banach_steinhaus_limit` | ModernMath | theorem | `ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean`, line 71 | `cor:banach-steinhaus` |  | candidate for a Tau Ceti roadmap |
@@ -54,6 +59,11 @@ group.
 | `ModernMath.isBounded_iff_forall_dual` | ModernMath | theorem | `ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean`, line 152 | `cor:weakly-bounded` |  | candidate for a Tau Ceti roadmap |
 | `ModernMath.isBounded_iff_forall_apply` | ModernMath | theorem | `ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean`, line 159 | `cor:weakly-bounded` |  | candidate for a Tau Ceti roadmap |
 | `ModernMath.not_isSmooth_of_isGenericallyErgodic` | ModernMath | theorem | `ModernMath/Statements/MathematicalLogic/BorelReducibility.lean`, line 43 | `prop:generically-ergodic-not-smooth` |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.isRegular_himp_of_isRegular` | ModernMath | theorem | `ModernMath/Statements/MathematicalLogic/HeytingAlgebras.lean`, line 51 | `thm:regular-boolean` |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.isRegular_bot_top_compl_inf_himp` | ModernMath | theorem | `ModernMath/Statements/MathematicalLogic/HeytingAlgebras.lean`, line 58 | `thm:regular-boolean` |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.compl_compl_le_iff_le` | ModernMath | theorem | `ModernMath/Statements/MathematicalLogic/HeytingAlgebras.lean`, line 67 | `thm:regular-boolean` |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.exists_booleanAlgebra_regular` | ModernMath | theorem | `ModernMath/Statements/MathematicalLogic/HeytingAlgebras.lean`, line 76 | `thm:regular-boolean` |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.exists_heytingHom_toRegular` | ModernMath | theorem | `ModernMath/Statements/MathematicalLogic/HeytingAlgebras.lean`, line 87 | `thm:regular-boolean` |  | candidate for a Tau Ceti roadmap |
 
 ## 2. Reviewed by a person (ModernMath), or from Mathlib or Tau Ceti
 
@@ -1229,6 +1239,7 @@ group.
 | `Function.ptsOfPeriod` | Mathlib | def | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 180 | `def:periodic-point` | Mathlib |  |
 | `GaloisConnection.cof_le` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Cofinality/Basic.lean`, line 174 | `prop:cofinality-orders` | Mathlib |  |
 | `GaloisConnection.isLUB_l_image` | Mathlib | theorem | `Mathlib/Order/GaloisConnection/Basic.lean`, line 73 | `prop:heyting-adjunction` | Mathlib |  |
+| `GaloisConnection.l_sup` | Mathlib | theorem | `Mathlib/Order/GaloisConnection/Basic.lean`, line 92 | `thm:regular-boolean` | Mathlib |  |
 | `GeneralizedHeytingAlgebra` | Mathlib | class | `Mathlib/Order/Heyting/Basic.lean`, line 96 | `def:heyting-algebra` | Mathlib |  |
 | `GeneralizedHeytingAlgebra.toDistribLattice` | Mathlib | instance | `Mathlib/Order/Heyting/Basic.lean`, line 352 | `prop:heyting-adjunction` | Mathlib |  |
 | `GroupFilterBasis` | Mathlib | class | `Mathlib/Topology/Algebra/FilterBasis.lean`, line 53 | `thm:identity-neighbourhoods` | Mathlib |  |
@@ -1249,13 +1260,15 @@ group.
 | `Heyting.Regular.coe_compl` | Mathlib | theorem | `Mathlib/Order/Heyting/Regular.lean`, line 150 | `thm:regular-boolean` | Mathlib |  |
 | `Heyting.Regular.coe_himp` | Mathlib | theorem | `Mathlib/Order/Heyting/Regular.lean`, line 146 | `thm:regular-boolean` | Mathlib |  |
 | `Heyting.Regular.coe_inf` | Mathlib | theorem | `Mathlib/Order/Heyting/Regular.lean`, line 142 | `thm:regular-boolean` | Mathlib |  |
+| `Heyting.Regular.coe_le_coe` | Mathlib | theorem | `Mathlib/Order/Heyting/Regular.lean`, line 163 | `thm:regular-boolean` | Mathlib |  |
 | `Heyting.Regular.coe_sup` | Mathlib | theorem | `Mathlib/Order/Heyting/Regular.lean`, line 196 | `thm:regular-boolean` | Mathlib |  |
 | `Heyting.Regular.gi` | Mathlib | def | `Mathlib/Order/Heyting/Regular.lean`, line 184 | `thm:regular-boolean` | Mathlib |  |
 | `Heyting.Regular.toRegular` | Mathlib | def | `Mathlib/Order/Heyting/Regular.lean`, line 171 | `thm:regular-boolean` | Mathlib |  |
+| `Heyting.Regular.toRegular_coe` | Mathlib | theorem | `Mathlib/Order/Heyting/Regular.lean`, line 180 | `thm:regular-boolean` | Mathlib |  |
 | `Heyting.isRegular_bot` | Mathlib | theorem | `Mathlib/Order/Heyting/Regular.lean`, line 61 | `thm:regular-boolean` | Mathlib |  |
 | `Heyting.isRegular_compl` | Mathlib | theorem | `Mathlib/Order/Heyting/Regular.lean`, line 71 | `thm:regular-boolean` | Mathlib |  |
 | `Heyting.isRegular_of_boolean` | Mathlib | theorem | `Mathlib/Order/Heyting/Regular.lean`, line 230 | `thm:boolean-heyting` | Mathlib |  |
-| `Heyting.isRegular_top` | Mathlib | theorem | `Mathlib/Order/Heyting/Regular.lean`, line 63 | `thm:regular-boolean` | Mathlib |  |
+| `Heyting.isRegular_top` | Mathlib | theorem | `Mathlib/Order/Heyting/Regular.lean`, line 63 | `thm:boolean-heyting`, `thm:regular-boolean` | Mathlib |  |
 | `HeytingAlgebra` | Mathlib | class | `Mathlib/Order/Heyting/Basic.lean`, line 112 | `def:heyting-algebra` | Mathlib |  |
 | `HeytingHom` | Mathlib | structure | `Mathlib/Order/Heyting/Hom.lean`, line 41 | `def:heyting-homomorphism` | Mathlib |  |
 | `HeytingHomClass` | Mathlib | class | `Mathlib/Order/Heyting/Hom.lean`, line 69 | `def:heyting-homomorphism` | Mathlib |  |
@@ -2925,6 +2938,7 @@ group.
 | `compl_sup_compl_le` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 690 | `prop:pseudocomplement-rules` | Mathlib |  |
 | `compl_sup_le_himp` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 556 | `prop:pseudocomplement-rules` | Mathlib |  |
 | `compl_top` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 641 | `prop:pseudocomplement-rules` | Mathlib |  |
+| `compl_unique` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 621 | `thm:boolean-heyting` | Mathlib |  |
 | `computable₂_ack` | Mathlib | theorem | `Mathlib/Computability/Ackermann.lean`, line 387 | `prop:ackermann-computable` | Mathlib |  |
 | `continuous_of_continuousAt_one` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Neighborhood.lean`, line 118 | `prop:continuous-homomorphisms` | Mathlib |  |
 | `countableInterFilter_residual` | Mathlib | instance | `Mathlib/Topology/GDelta/Basic.lean`, line 176 | `prop:comeagre` | Mathlib |  |
@@ -2996,6 +3010,7 @@ group.
 | `isClosed_preCantorSet` | Mathlib | lemma | `Mathlib/Topology/Instances/CantorSet.lean`, line 121 | `prop:cantor-set-basic` | Mathlib |  |
 | `isCofinal_of_isCofinal_iUnion` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Cofinality/Basic.lean`, line 200 | `prop:cofinality-orders` | Mathlib |  |
 | `isCompact_cantorSet` | Mathlib | lemma | `Mathlib/Topology/Instances/CantorSet.lean`, line 136 | `prop:cantor-set-basic` | Mathlib |  |
+| `isCompl_compl` | Mathlib | theorem | `Mathlib/Order/BooleanAlgebra/Basic.lean`, line 425 | `thm:boolean-heyting` | Mathlib |  |
 | `isFixedPt_of_tendsto_iterate` | Mathlib | theorem | `Mathlib/Dynamics/FixedPoints/Topology.lean`, line 35 | `prop:fixed-points` | Mathlib |  |
 | `isGδ_iff_eq_iInter_nat` | Mathlib | lemma | `Mathlib/Topology/GDelta/Basic.lean`, line 92 | `def:gdelta` | Mathlib |  |
 | `isLinearSet_iff` | Mathlib | theorem | `Mathlib/ModelTheory/Arithmetic/Presburger/Semilinear/Defs.lean`, line 67 | `def:semilinear-set` | Mathlib |  |
