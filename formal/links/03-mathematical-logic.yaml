@@ -4781,9 +4781,9 @@ thm:fast-growing-domination:
       defined by recursion on the notation, which is the Cantor normal form of its value. The
       first two theorems give the two thresholds, the next two say that each is the least
       threshold that works for all β at once, and the fifth shows that neither need be the least
-      for a particular pair: for α = 4 both are 4, but f_4(n) < f_{ω+1}(n) and
-      f_4(n) < f_{ε₀}(n) for every n ≥ 3. That every ordinal below ε₀ is the value of a notation
-      (Theorem~\ref{thm:ordinal-notation-values}) is not in Mathlib.
+      for a particular pair: for α = 4 both are 4, but at every n ≥ 3 the function with the
+      index 4 is smaller than those with the indices ω + 1 and ε₀. That every ordinal below ε₀ is
+      the value of a notation (Theorem~\ref{thm:ordinal-notation-values}) is not in Mathlib.
     checked: 2026-12-19
 
 # 59 Presburger arithmetic and semilinear sets
