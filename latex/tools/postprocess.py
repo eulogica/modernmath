@@ -141,8 +141,13 @@ img.emblem{width:auto;height:auto;max-width:100%;max-height:200px;margin:.4em 1e
 .lean-flag[class*=upstream-]{background:#f4f6f8;color:#3c4a57;border-color:#c5ced8}
 .lean-flag.upstream-accepted{background:#e7f3e8;color:#1f5f24;border-color:#9cc9a0}
 a>.lean-flag{text-decoration:underline}
+.native-table code,.formal-table code{font-size:.92em}
 .native-table td:first-child{white-space:normal}
 .native-table td:nth-child(3){font-size:.85em}
+.native-table td:nth-child(3) code{font-size:inherit}
+.native-table .lean-flag{white-space:normal}
+.native-table td:nth-child(5){min-width:7em}
+.native-table td:nth-child(6){min-width:8em}
 .cert-table td:last-child{white-space:nowrap}
 .dep-links code,.formal code{font-size:.92em}
 .formal{border:1px solid #cfe3d1;border-left:3px solid #2e7d32;background:#fafdfa;padding:.5em .9em;
@@ -1400,7 +1405,7 @@ def main():
         stmts = ", ".join(f'<a href="tag/{items[x]["tag"]}.html">{items[x]["tag"]}</a>'
                           for x in it["labels"] if x in items) or "auxiliary"
         native_rows.append(
-            f'<tr><td><a href="{html.escape(formal.source_url(nsrc, it))}"><code>{breakable(it["decl"], ".")}</code></a></td>'
+            f'<tr><td><a href="{html.escape(formal.source_url(nsrc, it))}"><code>{breakable(it["decl"], "._")}</code></a></td>'
             f'<td>{html.escape(it["kind"])}</td>'
             f'<td><code>{breakable(it["file"].removeprefix("ModernMath/"), "/")}</code></td>'
             f'<td>{stmts}</td><td>{formal.flags_html([review])}</td><td>{formal.flags_html([upstream])}</td></tr>')
