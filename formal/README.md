@@ -156,6 +156,15 @@ put them in `_certificates/`:
     mkdir -p _certificates && git fetch origin formal-data && \
       git archive FETCH_HEAD certificates | tar -x -C _certificates --strip-components=1
 
+`.github/workflows/recheck.yml`, *Check a certificate again*, checks one certificate again
+from scratch, for a reader who runs it from a fork of ModernMath with the tag of the
+statement: it verifies the certificate's signed provenance (`gh attestation verify`, which
+must name `certify.yml` as the signer), checks out the commit named in the certificate,
+checks the SHA-256 of the files it read, the Lean toolchain and the Mathlib commit against
+those it records, and runs `lake comparator --paranoid` in a workspace where nothing else
+has been built. Its summary gives the outcome of each step. On pull requests that change
+it, it checks the certificate of tag 9300.
+
 ## The way upstream
 
 ModernMath's own Lean code is written to be proposed, after revision, to Mathlib or to
