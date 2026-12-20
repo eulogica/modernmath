@@ -1359,10 +1359,9 @@ def main():
         loc = locs[label][0] if label in locs else ""
         return next((slug for slug, _, _ in layout.PARTS if f"entries/{slug}/" in loc), None)
 
-    link_rows, link_labels = {}, {}
+    link_rows = {}
     for label in sorted((l for l in F.links if l in items), key=lambda l: items[l]["tag"]):
         area = area_of(label)
-        link_labels.setdefault(area, set()).add(label)
         for l in F.links[label]:
             src = F.sources[l["source"]]
             decls = "<br>".join(f'<a href="{html.escape(F.decl_url(l["source"], d))}"><code>{breakable(d, "._")}</code></a>'
@@ -1388,8 +1387,7 @@ def main():
     link_sections = "".join(
         f'<details class="links-area" id="links-{area or "other"}"><summary>'
         f'{html.escape(titles.get(area, "Other statements"))} <span class="links-count">'
-        f'({len(link_labels[area])} statement{"s" * (len(link_labels[area]) != 1)}, '
-        f'{len(link_rows[area])} link{"s" * (len(link_rows[area]) != 1)})</span></summary>'
+        f'({len(link_rows[area])} link{"s" * (len(link_rows[area]) != 1)})</span></summary>'
         + scroll_box('<table class="tag-index formal-table"><thead><tr><th>Tag</th><th>Statement</th>'
                      '<th>Link</th><th>Declarations</th></tr></thead><tbody>'
                      + "".join(link_rows[area]) + '</tbody></table>')
