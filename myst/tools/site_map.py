@@ -49,7 +49,9 @@ nothing the second time.
     bibliographies as plain text, so maths there would appear as raw TeX. Each
     page title gets its maths in Unicode ("S∞"), and the build reads a copy of
     references.bib with the same change, kept in the temporary folder: the LaTeX
-    version uses references.bib as it is.
+    version uses references.bib as it is. In the copy the name of every journal is
+    also marked so that mystmd shows it as written, not in English title case
+    (journals_as_written()).
 
 It fails (and the build with it) if a MyST statement has no LaTeX twin or the
 proofs of an entry do not follow the LaTeX order.
@@ -123,6 +125,8 @@ ABBR = {"definition": "Def.", "theorem": "Thm.", "proposition": "Prop.", "coroll
 LONGEST = 12  # longer lists end with a link to the tag page
 BIBLIOGRAPHY = re.compile(r"^(\s*)- \.\./references/([\w-]+)\.bib$", re.M)
 PLAIN_BIBLIOGRAPHY = Path(tempfile.gettempdir()) / "modernmath-references"
+JOURNAL = re.compile(r"^(\s*journal(?:title)?\s*=\s*)\{", re.M | re.I)
+NOCASE = '<span class="nocase">{}</span>'  # citeproc leaves the case of this text alone
 
 
 def myst_label(label):
@@ -494,8 +498,26 @@ def plain_titles(paths):
     return changed
 
 
+def journals_as_written(bib):
+    """The .bib text with the name of every journal marked so that mystmd shows it as written.
+
+    mystmd writes its bibliographies in the APA style of citation-js, which puts the name
+    of a journal in English title case: "Journal Für Die Reine Und Angewandte Mathematik",
+    "Bulletin de La Société Mathématique de France". Braces in the .bib file do not stop
+    it (citation-js drops them), and a langid field would give the language of the paper,
+    not of the journal. The .bib files write each name as the journal does, so the copies
+    mark every name as text whose case citeproc must not change."""
+    out, i = [], 0
+    for m in JOURNAL.finditer(bib):
+        name, end = site_map.balanced(bib, m.end() - 1)
+        out += [bib[i:m.end()], NOCASE.format(name), "}"]
+        i = end
+    return "".join(out) + bib[i:]
+
+
 def plain_bibliography():
-    """Point the build at copies of the .bib files with their maths in Unicode."""
+    """Point the build at copies of the .bib files with their maths in Unicode and the
+    names of the journals as written."""
     yml = MYST / "myst.yml"
     text = yml.read_text(encoding="utf-8")
     if not BIBLIOGRAPHY.search(text):
@@ -505,8 +527,9 @@ def plain_bibliography():
     def plain(m):
         name = m.group(2)
         copy = PLAIN_BIBLIOGRAPHY / f"{name}.bib"
-        copy.write_text(site_map.untex((ROOT / "references" / f"{name}.bib").read_text(encoding="utf-8"),
-                                       superscripts=False), encoding="utf-8", newline="\n")
+        bib = (ROOT / "references" / f"{name}.bib").read_text(encoding="utf-8")
+        copy.write_text(journals_as_written(site_map.untex(bib, superscripts=False)),
+                        encoding="utf-8", newline="\n")
         return f"{m.group(1)}- {copy}"
     yml.write_text(BIBLIOGRAPHY.sub(plain, text), encoding="utf-8", newline="\n")
     return True
