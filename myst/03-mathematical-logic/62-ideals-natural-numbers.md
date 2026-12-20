@@ -14,7 +14,12 @@ $\boldsymbol{\Sigma}^0_2$ ideals are the ideals $\mathrm{Fin}(\varphi)$
 ideals $\mathrm{Exh}(\varphi)$, and also the ideals that are Polish subgroups of
 $(\mathcal{P}(\mathbb{N}),\triangle)$ ({prf:ref}`thm-solecki-analytic-p-ideals`). An analytic
 P-ideal is either $\boldsymbol{\Sigma}^0_2$ or $\boldsymbol{\Pi}^0_3$-complete
-({prf:ref}`cor-analytic-p-ideal-complexity`). No proper ideal is
+({prf:ref}`cor-analytic-p-ideal-complexity`). Nonpathological submeasures, the suprema of
+the measures they dominate, define nonpathological ideals in two senses
+({prf:ref}`def-nonpathological-submeasure` and {prf:ref}`def-nonpathological-ideal`); summable
+ideals and Farah ideals are examples ({prf:ref}`def-summable-farah-ideals`), and by a theorem
+of Filipów and Tryba a proper ideal that is nonpathological in the first sense is an intersection
+of summable ideals ({prf:ref}`lem-nonpathological-summable-extension`). No proper ideal is
 $\boldsymbol{\Pi}^0_2$ ({prf:ref}`prop-proper-ideal-not-gdelta`), and an ideal that
 is the intersection of a
 $\boldsymbol{\Sigma}^0_2$ set and a $\boldsymbol{\Pi}^0_2$ set is already
@@ -38,6 +43,8 @@ This entry contains:
   $\boldsymbol{\Pi}^0_2$ set;
 - [](#sec-ideals-submeasures): lower semicontinuous submeasures, the theorems of
   Mazur and Solecki, the $\boldsymbol{\Sigma}^0_2$ P-ideals and the density-zero ideal;
+  nonpathological submeasures and ideals, summable and Farah ideals and the theorem of Filipów and
+  Tryba on summable extensions; isomorphisms and direct sums of ideals;
 - [](#sec-ideals-finite-cells): P$^+$-ideals, finite-cell schemes, the theorem of
   Jalali-Naini and Talagrand, and partitions into finite cells of meagre hereditary
   families.
@@ -480,6 +487,117 @@ $\mathcal{Z}$ is Borel ({prf:ref}`def-borel-hierarchy`), hence analytic
 ({prf:ref}`prop-analytic-closure`), so it is an analytic P-ideal that is not
 $\boldsymbol{\Sigma}^0_2$, and {prf:ref}`cor-analytic-p-ideal-complexity` shows that it
 is $\boldsymbol{\Pi}^0_3$-complete.
+:::
+
+:::{prf:definition} Nonpathological submeasures
+:label: def-nonpathological-submeasure
+
+Let $M$ be $\mathbb{N}$ or a nonempty finite set. Submeasures on $\mathbb{N}$ are as in
+{prf:ref}`def-lsc-submeasure`; for finite $M$, a *submeasure* on $M$ is a map
+$\varphi\colon\mathcal{P}(M)\to[0,\infty)$ with $\varphi(\emptyset)=0$ that is monotone and
+subadditive. For $w\colon M\to[0,\infty)$ the *measure* $\mu_w$ on $M$ is
+$\mu_w(A)=\sum_{n\in A}w(n)$. For maps $\psi,\varphi\colon\mathcal{P}(M)\to[0,\infty]$ write
+$\psi\leq\varphi$ if $\psi(A)\leq\varphi(A)$ for every $A\subseteq M$. A submeasure $\varphi$ on $M$
+is *nonpathological* if
+
+$$
+\varphi(A)=\sup\{\mu_w(A):\mu_w\leq\varphi\}\qquad(A\subseteq M),
+$$
+
+and *pathological* otherwise. If $W$ is a set of maps $w\colon\mathbb{N}\to[0,\infty)$ with
+$\sup_{w\in W}w(n)<\infty$ for every $n$, then $\varphi(A)=\sup_{w\in W}\mu_w(A)$ is a
+nonpathological lower semicontinuous submeasure on $\mathbb{N}$: it vanishes at $\emptyset$, it is
+monotone and subadditive because every $\mu_w$ is, it is finite on singletons by assumption, it is
+lower semicontinuous because
+$\varphi(A)=\sup_{w\in W}\sup_n\mu_w(A\cap\{0,\dots,n-1\})=\sup_n\varphi(A\cap\{0,\dots,n-1\})$,
+and $\mu_w\leq\varphi$ for every $w\in W$. In particular a nonpathological submeasure on
+$\mathbb{N}$ is lower semicontinuous, taking for $W$ the set of $w$ with $\mu_w\leq\varphi$, and
+every measure $\mu_w$ is a nonpathological submeasure. For lower semicontinuous submeasures this
+is the notion of Section 3 of {cite}`MartinezMezaUzcategui2024`,
+Section 4 of {cite}`BorodulinNadziejaFarkas2020` and Section 1.2 of {cite}`LupiniCriticalIdeals2026`. In
+Definition 3.1 of {cite}`FilipowTryba2024` the supremum is taken over finitely additive measures; for
+lower semicontinuous submeasures the two notions agree
+(Proposition 4.1(7)(a) of {cite}`FilipowTryba2024`).
+:::
+
+:::{prf:definition} Nonpathological ideals
+:label: def-nonpathological-ideal
+
+An ideal $\mathcal{I}$ on $\mathbb{N}$ is *nonpathological in the $\mathrm{Fin}$ sense* if
+$\mathcal{I}=\mathrm{Fin}(\varphi)$ for a nonpathological submeasure $\varphi$ on $\mathbb{N}$, and
+*nonpathological in the $\mathrm{Exh}$ sense* if $\mathcal{I}=\mathrm{Exh}(\varphi)$ for a
+nonpathological submeasure $\varphi$ on $\mathbb{N}$. The first notion is used for
+$\boldsymbol{\Sigma}^0_2$ ideals in Definition 3.1 of {cite}`MartinezMezaUzcategui2024`, the second
+for analytic P-ideals in Section 4 of {cite}`BorodulinNadziejaFarkas2020`, and both in
+Definition 8.3 of {cite}`FilipowTryba2024` and Section 1.2 of {cite}`LupiniCriticalIdeals2026`.
+:::
+
+:::{prf:definition} Summable and Farah ideals
+:label: def-summable-farah-ideals
+
+For $h\colon\mathbb{N}\to[0,\infty)$ the *summable ideal* of $h$ is
+
+$$
+\mathcal{I}_h=\Bigl\{A\subseteq\mathbb{N}:\sum_{n\in A}h(n)<\infty\Bigr\}
+=\mathrm{Fin}(\mu_h)=\mathrm{Exh}(\mu_h),
+$$
+
+the last equality because the tails of a convergent series tend to $0$. Let $(P_k)_{k\in\mathbb{N}}$
+be a partition of $\mathbb{N}$ into finite nonempty sets and, for each $k$, let $\vartheta_k$ be a
+submeasure on $P_k$ ({prf:ref}`def-nonpathological-submeasure`). The *Farah ideal* of
+$(\vartheta_k)$ is
+
+$$
+\mathcal{J}=\Bigl\{A\subseteq\mathbb{N}:\sum_k\vartheta_k(A\cap P_k)<\infty\Bigr\}.
+$$
+
+The map $\varphi(A)=\sum_k\vartheta_k(A\cap P_k)$ is a lower semicontinuous submeasure, as every
+$P_k$ is finite, and $\mathcal{J}=\mathrm{Fin}(\varphi)=\mathrm{Exh}(\varphi)$: if
+$\varphi(A)<\infty$, then $\varphi(A\setminus\{0,\dots,n-1\})$ is at most the sum of
+$\vartheta_k(A\cap P_k)$ over the $k$ with $P_k\not\subseteq\{0,\dots,n-1\}$, which tends to $0$ as
+$n\to\infty$. Partitioning $\mathbb{N}$ into singletons shows that summable ideals are Farah ideals
+(Example 2.2 of {cite}`BorodulinNadziejaFarkas2020`).
+:::
+
+:::{prf:lemma} Filipów–Tryba
+:label: lem-nonpathological-summable-extension
+
+Let $\psi$ be a nonpathological submeasure on $\mathbb{N}$, and let $X\subseteq\mathbb{N}$ with
+$X\notin\mathrm{Fin}(\psi)$. There is $h\colon\mathbb{N}\to[0,\infty)$ with
+$\mathrm{Fin}(\psi)\subseteq\mathcal{I}_h$ and $X\notin\mathcal{I}_h$. In particular a proper ideal
+that is nonpathological in the $\mathrm{Fin}$ sense is contained in a proper summable ideal, and it is
+the intersection of the summable ideals that contain it (Theorem 11.2 and
+Corollary 11.3 of {cite}`FilipowTryba2024`; Lemma 7.9 of {cite}`LupiniCriticalIdeals2026`).
+:::
+
+:::{prf:proof}
+As $\psi(X)=\infty$ and $\psi$ is lower semicontinuous, for every $l\geq1$ there is a finite
+$F_l\subseteq X$ with $\psi(F_l)>2^l$, and as $\psi$ is nonpathological there is $w_l$ with
+$\mu_{w_l}\leq\psi$ and $\mu_{w_l}(F_l)\geq2^l$. Let $h(n)=\sum_{l\geq1}2^{-l}w_l(n)$; then
+$h(n)\leq\sum_l2^{-l}\psi(\{n\})=\psi(\{n\})<\infty$. For $A\subseteq\mathbb{N}$,
+$\sum_{n\in A}h(n)=\sum_l2^{-l}\mu_{w_l}(A)\leq\psi(A)$, so $\mathrm{Fin}(\psi)\subseteq\mathcal{I}_h$;
+and $\sum_{n\in X}h(n)\geq\sum_l2^{-l}\mu_{w_l}(F_l)\geq\sum_l1=\infty$. If
+$\mathcal{I}=\mathrm{Fin}(\psi)$ is proper, taking $X=\mathbb{N}$ gives a proper summable ideal
+containing $\mathcal{I}$, and taking every $X\notin\mathcal{I}$ shows that $\mathcal{I}$ is the
+intersection of the summable ideals containing it.
+:::
+
+:::{prf:definition} Isomorphic ideals and direct sums
+:label: def-ideal-isomorphism
+
+Ideals $\mathcal{I}$ on a countably infinite set $M$ and $\mathcal{J}$ on a countably infinite set
+$N$ are *isomorphic* if there is a bijection $f\colon N\to M$ such that, for every
+$A\subseteq M$, $f^{-1}[A]\in\mathcal{J}$ if and only if $A\in\mathcal{I}$. The *direct sum* of
+$\mathcal{I}$ and $\mathcal{J}$ is the ideal
+
+$$
+\mathcal{I}\oplus\mathcal{J}=\bigl\{A\subseteq(\{0\}\times M)\cup(\{1\}\times N):A(0)\in\mathcal{I},\
+A(1)\in\mathcal{J}\bigr\}
+$$
+
+on $(\{0\}\times M)\cup(\{1\}\times N)$, where $A(0)=\{m:(0,m)\in A\}$ and $A(1)=\{n:(1,n)\in A\}$.
+Isomorphism is as in Section 1.2 of {cite}`LupiniCriticalIdeals2026`, where $f$ is required to be a
+bijection, and direct sums are as in Section 1.1 of {cite}`KwelaSwaczyna2025`.
 :::
 
 (sec-ideals-finite-cells)=

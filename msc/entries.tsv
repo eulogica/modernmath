@@ -210,6 +210,7 @@ stem	primary	secondary	note
 46-functional-analysis/19-banach-descriptive	46B20	03E15 54H05	judgement call: Banach or descriptive primary
 46-functional-analysis/77-ideal-schauder-bases	46B15	40A35 03E15	bases and summability along ideals; the critical ideals are classified by Borel class
 46-functional-analysis/78-borel-complexity-critical-ideals	46B15	03E15	Borel classes of critical ideals: the trichotomy, dichotomies and Polishable critical ideals
+46-functional-analysis/79-realisation-critical-ideals	46B15	03E15	constructions of bases with prescribed critical ideals; the ideals come from descriptive set theory
 46-functional-analysis/62-ordered-banach-spaces	46B40	46B50 46B25	cones in Banach spaces, not Banach lattices (46B42)
 46-functional-analysis/70-banach-lattices	46B42	46A40 47A10 47B60 47B65 47D06	after ordered Banach spaces, which it uses
 46-functional-analysis/72-free-banach-lattices	46B42	46A40 46M15 46M40	

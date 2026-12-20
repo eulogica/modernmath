@@ -55,6 +55,8 @@ with the complexity of isomorphism and of linear isometry,
 decide the P-property, from a preprint of Lupini](#sec-ideal-schauder-bases),
 [the trichotomy for the Borel classes of critical ideals, from the same
 preprint](#sec-borel-complexity-critical-ideals),
+[the realisation of ideals as critical ideals, in Hilbert spaces, reflexive spaces and
+$\ell^1\oplus c_0$, from the same preprint](#sec-realisation-critical-ideals),
 [ordered Banach spaces, normal cones, the sequential Dini property and Lipschitz
 decompositions](#sec-ordered-banach-spaces),
 [Banach lattices, Kakutani's representation theorem, order continuous norms,
