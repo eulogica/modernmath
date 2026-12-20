@@ -27,8 +27,8 @@ had a tag keep it.
   Turing machines, enumerable sets, the Turing degrees and Diophantine sets.
 * [03Exx Set theory](https://modernmath.com/msc/03Exx/): ordinals, cardinals and the
   theory of Zermelo and Fraenkel, and descriptive set theory: actions of Polish groups,
-  standard Borel spaces and the Borel hierarchy, and the classification of equivalence
-  relations by Borel reducibility.
+  standard Borel spaces and the Borel hierarchy, the classification of equivalence
+  relations by Borel reducibility, and ideals on the natural numbers.
 * [03Fxx Proof theory and constructive mathematics](https://modernmath.com/msc/03Fxx/):
   ordinal notations and fundamental sequences, and Presburger arithmetic.
 * [03Gxx Algebraic logic](https://modernmath.com/msc/03Gxx/): Boolean algebras and other

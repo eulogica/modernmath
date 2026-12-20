@@ -61,6 +61,7 @@ stem	primary	secondary	note
 03-mathematical-logic/32-computability-relations	03E15	03D30 03D28	Turing equivalence and other computability-theoretic relations as countable Borel equivalence relations
 03-mathematical-logic/33-compact-realisations	03E15	46B45	ℓ^p equivalence relations on the Hilbert cube and on a dyadic grid; Gao's reduction to ℓ^∞
 03-mathematical-logic/34-reducibility-map	03E15	20F65 20K15 37B05 37B10	A map of Borel reducibility among benchmarks and classification problems from algebra, dynamics and geometric group theory
+03-mathematical-logic/62-ideals-natural-numbers	03E15	03E05 28A12 54H05	Ideals on the natural numbers: Borel classes, lower semicontinuous submeasures, P-ideals and P⁺-ideals
 03-mathematical-logic/58-ordinal-notations	03F15	03D20 03E10	
 03-mathematical-logic/59-presburger-arithmetic	03F30	03C10 20M14	
 06-order/01-partially-ordered-groups	06F15	20F60	
