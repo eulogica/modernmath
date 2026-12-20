@@ -219,15 +219,72 @@ def links():
     return out
 
 
-def data():
-    """source -> {"commit": ..., "declarations": {name: info}}, merging the Lean extraction."""
+def name_parts(name):
+    """The components of a Lean name, as Lean reads them (`String.toName`): the name is
+    split at its dots, except inside «...», which quotes one component, dots included.
+    So `A.«structure»` and `A.structure` are the same name (Lean prints a keyword such as
+    `structure` without the quotes, as in formal/data/mathlib-lean.json), while `A.«b.c»`
+    (two components) and `A.b.c` (three) are different names. A string that Lean does not
+    read as a name (a « never closed, an empty component) gives only a best guess: a « that
+    is never closed is kept as written."""
+    parts, cur, quoted, i = [], [], False, 0
+    while i < len(name):
+        c = name[i]
+        if quoted:
+            if c == "»":
+                quoted = False
+            else:
+                cur.append(c)
+        elif c == "«" and "»" in name[i + 1:]:
+            quoted = True
+        elif c == ".":
+            parts.append("".join(cur))
+            cur = []
+        else:
+            cur.append(c)
+        i += 1
+    parts.append("".join(cur))
+    return tuple(parts)
+
+
+def merge(documents, spellings=()):
+    """source -> {"commit": ..., "declarations": {name: info}} from the documents of
+    formal/data (locate.py's and the Lean extraction's), joining the records of one
+    declaration by its Lean name (name_parts), not by how each tool spells it. A
+    declaration is filed under its spelling in spellings, the names that formal/links/
+    gives (which locate.py found as written in the library's source), else under its
+    first spelling; the names in uses_linked are written the same way. If formal/links/
+    spells one name in two ways (check.py reports it), the first in sorted order is used."""
     out = {}
-    for path in sorted((FORMAL / "data").glob("*.json")):
-        d = json.loads(path.read_text(encoding="utf-8"))
+    for d in documents:
         src = out.setdefault(d["source"], {"commit": d["commit"], "declarations": {}})
+        mine = {}
+        for s in sorted(spellings.get(d["source"], ())) if spellings else ():
+            mine.setdefault(name_parts(s), s)
+        index = src.setdefault("_index", {})
         for name, info in d["declarations"].items():
-            src["declarations"].setdefault(name, {}).update(info)
+            key = name_parts(name)
+            spelt = index.setdefault(key, mine.get(key, name))
+            info = dict(info)
+            if "uses_linked" in info:
+                info["uses_linked"] = [mine.get(name_parts(u), u) for u in info["uses_linked"]]
+            src["declarations"].setdefault(spelt, {}).update(info)
+    for src in out.values():
+        del src["_index"]
     return out
+
+
+def data():
+    """source -> {"commit": ..., "declarations": {name: info}}, merging the Lean extraction
+    (merge: the records of a declaration are joined by its Lean name, and filed under the
+    spelling of formal/links/)."""
+    documents = [json.loads(p.read_text(encoding="utf-8"))
+                 for p in sorted((FORMAL / "data").glob("*.json"))]
+    spellings = {}
+    for ls in links().values():
+        for l in ls:
+            spellings.setdefault(l["source"], set()).update(l["decls"])
+    return merge(documents, spellings)
 
 
 def status(label_links):

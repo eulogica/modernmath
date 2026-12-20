@@ -50,6 +50,12 @@ thm:jacobson-density:            # the statement's LaTeX label
     checked: 2026-11-29          # when someone read the declaration against the statement
 ```
 
+Write `decl` as the library's source declares it, with `«»` around a name that is a
+keyword (`FirstOrder.Language.Ultraproduct.«structure»`): `tools/locate.py` finds it by
+that spelling. The Lean extraction prints the same name without the quotes; the tools
+join the two by the name Lean reads (`formal.name_parts`, for which `A.«b.c»` and `A.b.c`
+are different names), and file it under the spelling of the link.
+
 `match` is one of the following:
 
 * `same`: the declaration states this result, up to notation and the usual

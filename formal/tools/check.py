@@ -49,6 +49,27 @@ def upstream_problems(native):
     return out
 
 
+def located(info):
+    """Whether locate.py found a declaration in the library's source: the Lean extraction
+    alone, which gives no file, does not show its code to readers."""
+    return info is not None and "file" in info
+
+
+def spelling_problems(links):
+    """Declarations that formal/links/ spells in two ways that Lean reads as one name
+    (`Foo.«def»` and `Foo.def`; `A.«b.c»` and `A.b.c` are two names)."""
+    seen, out = {}, []
+    for label, ls in sorted(links.items()):
+        for l in ls:
+            for d in l["decls"]:
+                key = (l["source"], formal.name_parts(d))
+                first = seen.setdefault(key, (d, label))
+                if first[0] != d:
+                    out.append(f"formal/links/{l['part']}.yaml, {label}: {d} is the name that "
+                               f"{first[1]} spells {first[0]}; spell it in one way")
+    return out
+
+
 def main():
     latex = formal.ROOT / "latex"
     labels = set()
@@ -87,7 +108,7 @@ def main():
             if sources[l["source"]].get("kind") == "lean":
                 for d in l["decls"]:
                     info = data.get(l["source"], {}).get("declarations", {}).get(d)
-                    if info is None:
+                    if not located(info):
                         problems.append(f"{where}: {d} was not located; run formal/tools/locate.py")
                     elif info.get("exported") is False:
                         problems.append(f"{where}: {d} is private to its file (module system), so "
@@ -96,6 +117,7 @@ def main():
                 for d in l["decls"]:
                     if d not in native_decls:
                         problems.append(f"{where}: {d} is not a declaration of formal/lean/ModernMath")
+    problems += spelling_problems(links)
     problems += upstream_problems(native)
     for p in problems:
         print(p)
