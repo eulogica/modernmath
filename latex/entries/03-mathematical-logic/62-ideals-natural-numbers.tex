@@ -10,7 +10,8 @@ $\boldsymbol{\Sigma}^0_2$, $\boldsymbol{\Pi}^0_3$ and $\boldsymbol{\Sigma}^0_4$
 semicontinuous submeasures describe two large classes of ideals: by Mazur's theorem the
 $\boldsymbol{\Sigma}^0_2$ ideals are the ideals $\mathrm{Fin}(\varphi)$
 (Theorem~\ref{thm:mazur-fsigma}), and by Solecki's theorem the analytic P-ideals are the
-ideals $\mathrm{Exh}(\varphi)$ (Theorem~\ref{thm:solecki-analytic-p-ideals}). An analytic
+ideals $\mathrm{Exh}(\varphi)$, and also the ideals that are Polish subgroups of
+$(\mathcal{P}(\mathbb{N}),\triangle)$ (Theorem~\ref{thm:solecki-analytic-p-ideals}). An analytic
 P-ideal is either $\boldsymbol{\Sigma}^0_2$ or $\boldsymbol{\Pi}^0_3$-complete
 (Corollary~\ref{cor:analytic-p-ideal-complexity}). No proper ideal is
 $\boldsymbol{\Pi}^0_2$ (Proposition~\ref{prop:proper-ideal-not-gdelta}), and an ideal that
@@ -35,7 +36,7 @@ This entry contains:
   Borel classes, and ideals that are the intersection of a $\boldsymbol{\Sigma}^0_2$ set and a
   $\boldsymbol{\Pi}^0_2$ set;
 \item Section~\ref{sec:ideals-submeasures}: lower semicontinuous submeasures, the theorems of
-  Mazur and Solecki, and the $\boldsymbol{\Sigma}^0_2$ P-ideals;
+  Mazur and Solecki, the $\boldsymbol{\Sigma}^0_2$ P-ideals and the density-zero ideal;
 \item Section~\ref{sec:ideals-finite-cells}: P$^+$-ideals, finite-cell schemes, the theorem of
   Jalali-Naini and Talagrand, and partitions into finite cells of meagre hereditary
   families.
@@ -345,11 +346,28 @@ reduction of $\mathcal{J}$ to $\mathcal{I}$.
 \end{definition}
 
 \begin{theorem}[Solecki]\label{thm:solecki-analytic-p-ideals}
-\uses{def:lsc-submeasure, def:ideal-countable-set, def:analytic}
-An ideal $\mathcal{I}$ on $\mathbb{N}$ is an analytic P-ideal if and only if
-$\mathcal{I}=\mathrm{Exh}(\varphi)$ for some finite lower semicontinuous submeasure
-$\varphi$ on $\mathbb{N}$ \cite[Theorem~3.1]{Solecki1996}.
+\uses{def:lsc-submeasure, def:ideal-countable-set, def:analytic, def:cc-polish-subgroup, rem:cc-terminology, prop:cc-polish-subgroup-ranges, thm:lusin-souslin}
+For an ideal $\mathcal{I}$ on $\mathbb{N}$ the following are equivalent
+\cite[Theorem~3.1]{Solecki1996}:
+\begin{enumerate}
+\item $\mathcal{I}$ is a Polish subgroup of the compact group $(\mathcal{P}(\mathbb{N}),\triangle)$,
+  where $\triangle$ is symmetric difference;
+\item $\mathcal{I}$ is an analytic P-ideal;
+\item $\mathcal{I}=\mathrm{Exh}(\varphi)$ for some finite lower semicontinuous submeasure
+  $\varphi$ on $\mathbb{N}$.
+\end{enumerate}
 \end{theorem}
+
+In \cite[p.~340]{Solecki1996} the first condition reads: $\mathcal{I}$ is
+\emph{Polishable}, that is, some Polish group topology on $\mathcal{I}$ has as its Borel sets
+the Borel subsets of $\mathcal{I}$ for the topology inherited from $\mathcal{P}(\mathbb{N})$.
+This is the same as being a Polish subgroup (Remark~\ref{rem:cc-terminology}). A Polish group
+topology on a Polish subgroup generates the inherited Borel structure
+(Proposition~\ref{prop:cc-polish-subgroup-ranges}). Conversely, if $\tau$ is a Polish group
+topology on $\mathcal{I}$ whose Borel sets are the Borel subsets of $\mathcal{I}$, the
+inclusion of $(\mathcal{I},\tau)$ in $\mathcal{P}(\mathbb{N})$ is an injective Borel map, so
+$\mathcal{I}$ is Borel by Theorem~\ref{thm:lusin-souslin}, and the open sets of $\tau$ are
+Borel in $\mathcal{P}(\mathbb{N})$.
 
 \begin{theorem}[Solecki]\label{thm:solecki-dichotomy}
 \uses{def:lsc-submeasure, def:fin-ideals, def:finite-to-one-reduction, def:analytic, def:ideal-countable-set}
@@ -412,6 +430,31 @@ Example~\ref{ex:complete-sets}) and reduces continuously to $\mathcal{I}$
 Theorem~\ref{thm:wadge-complete}; but $\boldsymbol{\Sigma}^0_2$ sets are
 $\boldsymbol{\Sigma}^0_3$ (Proposition~\ref{prop:hierarchy-inclusions}). So the second
 alternative of Theorem~\ref{thm:solecki-dichotomy} holds.
+\end{proof}
+
+\begin{definition}[The density-zero ideal]\label{def:density-zero-ideal}
+\uses{def:ideal-countable-set}
+The \emph{density-zero ideal} is
+\[
+\mathcal{Z}=\Bigl\{A\subseteq\mathbb{N}:\lim_{n\to\infty}\frac{|A\cap\{0,1,\dots,n\}|}{n+1}=0\Bigr\},
+\]
+the ideal of sets of asymptotic density zero \cite[Example~1.3]{KwelaSwaczyna2025}.
+\end{definition}
+
+\begin{proposition}\label{prop:density-zero-ideal}
+\uses{def:density-zero-ideal, def:ideal-countable-set, def:borel-hierarchy, def:complete-set}
+The density-zero ideal $\mathcal{Z}$ is a tall P-ideal; it is $\boldsymbol{\Pi}^0_3$ and not
+$\boldsymbol{\Sigma}^0_2$ \cite[Example~1.3]{KwelaSwaczyna2025}. Hence it is
+$\boldsymbol{\Pi}^0_3$-complete.
+\end{proposition}
+
+\begin{proof}
+\uses{cor:analytic-p-ideal-complexity, prop:analytic-closure, def:borel-hierarchy}
+The first sentence is \cite[Example~1.3]{KwelaSwaczyna2025}. Being $\boldsymbol{\Pi}^0_3$,
+$\mathcal{Z}$ is Borel (Definition~\ref{def:borel-hierarchy}), hence analytic
+(Proposition~\ref{prop:analytic-closure}), so it is an analytic P-ideal that is not
+$\boldsymbol{\Sigma}^0_2$, and Corollary~\ref{cor:analytic-p-ideal-complexity} shows that it
+is $\boldsymbol{\Pi}^0_3$-complete.
 \end{proof}
 
 \subsection{Finite cells and P\texorpdfstring{$^+$}{+}-ideals}\label{sec:ideals-finite-cells}
