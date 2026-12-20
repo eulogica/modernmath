@@ -374,20 +374,44 @@ inherit that topic. So:
   that material through its supplier contracts instead of building it again, as the
   rule "Mathlib first, then Tau Ceti" asks.
 
-**How ModernMath maps to a roadmap.** A planned tool, `formal/tools/roadmap.py`,
-writes the directory of a roadmap from the sources:
+**How ModernMath maps to a roadmap.** `formal/tools/roadmap.py` writes the directories
+of the roadmaps of a sub-area from the sources, reading the structure (statements,
+subsections, `\uses`) from the LaTeX version and the text, as Markdown, from the MyST
+version:
 
 | Roadmap | From ModernMath |
 |---|---|
 | `README.md`, `# Roadmap: <title>` and the overview starting **Summary.** (main objects, headline theorems with their real hypotheses, the two to five neighbouring roadmaps or library areas) | for a sub-area, the introduction of its area and the entries of its strand; for an entry, its title, its introduction, the statements that no other statement of the group uses, and its MSC2020 subjects |
 | `## Conventions` | the conventions in the introduction of the entry's area |
-| `## Layer k: …`, in build order, each with its `### Dependencies` | the statements, in the order of the dependency graph (`\uses`), grouped by subsection |
-| Checks (sanity tests of key definitions and theorems) and `## Worked examples` | the entry's examples |
-| `## Scope and ownership`, `## Exact supplier contracts` (`### From …`) | the links to Mathlib and Tau Ceti of the statements used but not built, and the roadmaps they come from |
-| `## Provenance`, kept secondary | the entry and the works it cites |
-| `## References` | the bibliography of the entry |
-| `Suggested.lean`, opened with Tau Ceti's standard note that the `README.md` is definitive | the entry's statement file, with the ModernMath declarations it uses written in place, so that it imports only Mathlib and Tau Ceti |
-| `metadata.toml`, `topic` (an arXiv class), for the sub-area's roadmap only | the sub-area: for instance 03Exx → math.LO, 37Bxx → math.DS, 46Bxx → math.FA, 46Lxx → math.OA, 22Axx → math.GR, 18Axx → math.CT, 16Dxx → math.RA, 54Hxx → math.GN |
+| `## Layer k: …`, in build order, each with its `### Dependencies` | the subsections of the entry, in the order of the dependency graph (`\uses`) where it differs from theirs; each definition and result is a section `### k.i`, with a `*Needs:*` paragraph from the `\uses` of its statement and proof, and the remarks, tables and prose between them stay in their layer |
+| `## Worked examples` | the entry's examples that no statement uses (an example that one uses is a section) |
+| `## Scope and ownership`, `## Exact supplier contracts` (`### From …`) | the links to Mathlib and Tau Ceti (match `same`, `general` or `definition`) of the statements used: such a statement is not a target, and is cited by its declarations; and the sections needed from the other roadmaps |
+| `## Provenance`, kept secondary | the entry, and each section's statement in it, with its tag |
+| `## References` | the works the roadmap cites, from the bibliography |
+| `Suggested.lean`, opened with Tau Ceti's standard note that the `README.md` is definitive | the entry's statement file, with the ModernMath declarations it uses written in place, so that it imports only Mathlib and Tau Ceti, in the namespace `TauCetiRoadmap.<Roadmap>.<Entry>` |
+| `metadata.toml`, `topic` (an arXiv class), for the sub-area's roadmap only | the sub-area, by the table `TOPIC` of the tool: for instance 03Exx → math.LO, 37Bxx → math.DS, 46Bxx → math.FA, 46Lxx → math.OA, 22Axx → math.GR, 18Axx → math.CT, 16Dxx → math.RA, 54Hxx → math.GN |
+
+The roadmap of a sub-area is named after its MSC2020 title (`SetTheory`, or another name
+with `--name`), and the roadmap of an entry after the entry's file name
+(`07-vaught-transforms` → `VaughtTransforms`). A section takes its heading from the
+statement's title, or, when the title only attributes the statement (`Becker–Kechris`,
+`Lemma 5.1 of …`), from its label (`Topological realisation (Becker–Kechris)`): such
+headings are to be read, and improved where the label is terse. For example:
+
+    python3 formal/tools/roadmap.py --list
+    python3 formal/tools/roadmap.py 03Exx --entries polish-group-actions vaught-transforms \
+        polish-subgroups complexity-classes --with-dependencies
+
+writes `_roadmaps/SetTheory/`, which git ignores: the roadmaps are not kept in
+ModernMath. `--with-dependencies` adds the entries of the same sub-area that the chosen
+ones need. The tool then checks what TauCetiRoadmap's rules let it check: the order of the
+parts of each README, that every reference of a `*Needs:*` paragraph names a section,
+layer or roadmap of the export that exists, that no sections need each other in a cycle,
+and that the wording is timeless. It also reports the entries of other sub-areas that the
+export needs: those are exported too, or cited through the roadmaps of Tau Ceti that build
+them. On 20 December 2026 every one of the 40 sub-areas that hold entries exported, as
+263 roadmaps, with no finding of these checks. `Suggested.lean` is not compiled by the
+tool.
 
 **What this asks of the entries.** Tau Ceti's rules for roadmaps are rules for every
 entry, those already written included (AGENTS.md, rule 7), and most are rules of
