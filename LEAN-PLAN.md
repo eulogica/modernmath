@@ -117,12 +117,17 @@ A certificate counts for the flags only when this review exists and the reviewed
 statement is the one certified (the hash in the certificate equals the hash in the
 review); when the Lean statement changes, the review must be made again.
 
-How a reader checks a certificate. The page *How to check a certificate* explains,
-in a few commands: clone the repository at the commit named in the certificate, run
-`lake exe cache get`, then run `lake comparator --config comparator/<area>/<entry>.json
---paranoid` in `formal/lean`; or, more
-quickly, verify the signed provenance with `gh attestation verify`, which proves that
-the certificate was issued by this repository's workflow at that commit.
+How a reader checks a certificate. The section *Certificate* of each tag page gives three
+ways. Without installing anything: fork the repository on GitHub, enable Actions in the
+fork and run the workflow *Check a certificate again* (`.github/workflows/recheck.yml`)
+with the tag, which, on GitHub's machines and under the reader's account, verifies the
+signed provenance, checks out the commit named in the certificate, checks that the files
+it read have the SHA-256 it records, and runs `lake comparator --paranoid` again. More
+quickly, verify the signed provenance alone with `gh attestation verify`, which proves
+that the certificate was issued by this repository's workflow at that commit. On a Linux
+computer with bubblewrap, the sandbox of `lake comparator`: clone the repository at the
+commit named in the certificate, run `lake update` and `lake exe cache get`, then run
+`lake comparator --config comparator/<area>/<entry>.json --paranoid` in `formal/lean`.
 
 ## The Lean library
 
