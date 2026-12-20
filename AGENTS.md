@@ -78,7 +78,8 @@ has no strand yet, add one, in order. If its area has no folder yet, add the are
 its folders, `part.tex`, an introduction in both versions (as the other areas'
 introductions: what its entries treat, the entries by sub-area, its relations to
 other areas and its conventions), a line in
-`layout.PARTS` with the next free tag block, and its `\input` line in
+`layout.PARTS` with a free tag block (one of K-Y for an area with much to come,
+otherwise one of Z0-ZZ under Z), and its `\input` line in
 `latex/modernmath.tex` and its `toc` entry in `myst/myst.yml`, both in the order of
 MSC2020. Add the entry's line to `msc/entries.tsv`. `python3 msc/tools/msc.py
 check` fails when an entry is not in the area and sub-area of its primary code.
@@ -346,8 +347,11 @@ way upstream").
   (add with `\newtheorem` if needed), `remark`, `example`, `proof`.
 * **Permanent tags** (`latex/tags`). Each label gets a four-character tag such
   as `000I`, assigned automatically by `latex/tools/tags.py assign` (run by
-  `build.sh`). The first character of a new tag is the block of the label's area
-  (`H…` for Functional analysis); tags assigned before 2 December 2026 begin with
+  `build.sh`). A new tag begins with the block of the label's area
+  (`H…` for Functional analysis): one character, or two under Z (`Z0…` to `ZZ…`,
+  1,296 tags each), the blocks of `layout.PARTS`; an area whose block is full gets a
+  second one there, and `tags.py check` fails on a block that is malformed or given to
+  two areas; tags assigned before 2 December 2026 begin with
   the block of the former part (`2…` for Polish groups) and keep it when their
   item moves. Topological dynamics keeps its tags from before the merge, and
   `legacy/<part>.tsv` records the old tags of the other former wikis. The file is **append-only**: never edit, reorder, reuse or
