@@ -36,7 +36,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-from bs4 import BeautifulSoup
+from bs4 import BeautifulSoup, NavigableString
 
 import layout
 import proof_tree_page
@@ -358,20 +358,68 @@ def tag_page_title(it, name, entry):
             else f'{it["kind"]}{where} (tag {it["tag"]})')
 
 
+def tab_title(doc_title, tab=None):
+    """The title in the browser tab of a page made from another: tab followed by the site's
+    name, or the site's name and doc_title."""
+    return site_map.untex(f"{tab} · {TITLE}" if tab else f"{TITLE}: {doc_title}")
+
+
 def set_main(soup, nodes, doc_title, tab=None):
     """Put nodes in the main text of a page made from another, and give it its title in the
-    browser tab: tab followed by the site's name, or the site's name and doc_title."""
+    browser tab (tab_title)."""
     main = soup.find("div", class_="main-text")
     main.clear()
     for n in nodes:
         main.append(n)
     if soup.title:
-        soup.title.string = site_map.untex(f"{tab} · {TITLE}" if tab else f"{TITLE}: {doc_title}")
+        soup.title.string = tab_title(doc_title, tab)
     for li in soup.select("nav.toc li"):
         li["class"] = [c for c in li.get("class", []) if c not in ("active", "current")]
     pun = soup.find("nav", class_="prev_up_next")
     if pun:
         pun.decompose()
+
+
+# A tag page is the page of its item with another main text and title, its links made
+# relative to tag/. All the tag pages made from one page share the rest, their frame
+# (tag_frame), which is made once and filled in for each (tag_page): making each tag page
+# from a whole copy of its page took most of the time of this script.
+TITLE_MARK, HEAD_MARK, MAIN_MARK = "\ue000title\ue000", "\ue000head\ue000", "\ue000main\ue000"
+NOINDEX = str(BeautifulSoup("", "html.parser").new_tag(
+    "meta", attrs={"name": "robots", "content": "noindex,follow"}))
+
+
+def tag_frame(page):
+    """The text of the tag pages made from page (a parsed page of the site), with marks
+    for the title in the browser tab, the end of the head and the main text."""
+    soup = copy.deepcopy(page)
+    set_main(soup, [], "")
+    if soup.title:
+        soup.title.string = TITLE_MARK
+    main = soup.find("div", class_="main-text")
+    main["class"] = ["main-text", "tag-page"]
+    for b in soup.select("nav.toc ul.extra-nav"):
+        b.decompose()
+    prefix_relative(soup, "../")
+    add_chrome(soup, 1)
+    soup.head.append(HEAD_MARK)
+    main.append(MAIN_MARK)
+    frame = str(soup)
+    if [frame.count(m) for m in (TITLE_MARK, HEAD_MARK, MAIN_MARK)] != [int(bool(soup.title)), 1, 1]:
+        sys.exit("The marks of tag_frame() occur in the page itself: change them")
+    return frame
+
+
+def tag_page(frame, nodes, title, noindex):
+    """A tag page: its frame (tag_frame) with title in the browser tab and nodes as main
+    text, marked noindex for search engines if noindex."""
+    text = BeautifulSoup("", "html.parser")
+    for n in nodes:
+        text.append(n)
+    prefix_relative(text, "../")
+    return (frame.replace(TITLE_MARK, NavigableString(title).output_ready(), 1)
+            .replace(HEAD_MARK, NOINDEX if noindex else "", 1)
+            .replace(MAIN_MARK, text.decode_contents(), 1))
 
 
 # How the formalised statements look in the drawn trees and graphs (set in main()).
@@ -1138,23 +1186,36 @@ def main():
     entry_title = {e["file"]: e["title"] for e in sources["entries"]}
     statement_entry = {s["label"]: entry_title.get(s["file"], "") for s in sources["statements"]}
 
-    # Tag pages.
+    # Tag pages (tag_frame, tag_page), made from the pages of their items, which do not
+    # change until the tag pages are written.
     (SITE / "tag").mkdir(exist_ok=True)
+    frames, anchors = {}, {}
+
+    def frame_of(name):
+        if name not in frames:
+            frames[name] = tag_frame(pages[name])
+        return frames[name]
+
     for label, it in items.items():
         src = pages[it["page"]]
-        soup = copy.deepcopy(src)
-        block = copy.deepcopy(soup.find(id=label))
+        if it["page"] not in anchors:
+            anchors[it["page"]] = first = {}  # id -> the first element with it, as find(id=...)
+            for el in src.find_all(id=True):
+                first.setdefault(el["id"], el)
+        anchor = anchors[it["page"]][label]
         if it["kind"] == "Section":
-            block = soup.new_tag("p")
+            block = src.new_tag("p")
             block.string = it["title"]
-        elif "eq-anchor" in (block.get("class") or []):
-            block = copy.deepcopy(soup.find(id=label).find_next_sibling("div", class_="displaymath"))
-        elif block.name == "li":
-            div = soup.new_tag("div")
+        elif "eq-anchor" in (anchor.get("class") or []):
+            block = copy.deepcopy(anchor.find_next_sibling("div", class_="displaymath"))
+        elif anchor.name == "li":
+            div = src.new_tag("div")
             div["class"] = ["item-block"]
-            for c in list(block.contents):
+            for c in list(copy.deepcopy(anchor).contents):
                 div.append(c)
             block = div
+        else:
+            block = copy.deepcopy(anchor)
         for b in block.find_all("a", class_="tag-badge"):
             b.decompose()
         sec = section_of.get(it["page"], ("", ""))
@@ -1226,7 +1287,7 @@ def main():
                     f'these statements and proofs cite. This is {below}. Click a node to open its tag, '
                     f'or {interactive}.</p>'
                     f'<p class="graph-legend">{legend}</p>')
-                wrap = soup.new_tag("div")
+                wrap = src.new_tag("div")
                 wrap["class"] = ["graph-wrap"]
                 wrap.append(BeautifulSoup(svg, "html.parser"))
                 nodes.append(wrap)
@@ -1239,20 +1300,14 @@ def main():
                     'w.scrollLeft+=r.left+r.width/2-b.left-b.width/2;w.scrollTop=w.scrollHeight;}}</script>')
         nodes += frag(f'<h2>How to cite</h2><p class="cite-as">{html.escape(TITLE)}, '
                       f'Tag {it["tag"]} ({html.escape(name_of(label))}).</p>')
-        set_main(soup, nodes, f"Tag {it['tag']}",
-                 tag_page_title(it, name, statement_entry.get(label, "")))
-        soup.find("div", class_="main-text")["class"] = ["main-text", "tag-page"]
-        for b in soup.select("nav.toc ul.extra-nav"):
-            b.decompose()
-        prefix_relative(soup, "../")
-        add_chrome(soup, 1)
-        if not name:
-            # Search engines keep the pages of the statements that have a name, which
-            # readers look for. The others are addresses to cite, and their text is on the
-            # page of the entry: a statement without a name, a section, an equation, an
-            # item, a figure or a table.
-            soup.head.append(soup.new_tag("meta", attrs={"name": "robots", "content": "noindex,follow"}))
-        (SITE / "tag" / f"{it['tag']}.html").write_text(str(soup), encoding="utf-8", newline="\n")
+        # Search engines keep the pages of the statements that have a name, which readers
+        # look for. The others are addresses to cite, and their text is on the page of the
+        # entry: a statement without a name, a section, an equation, an item, a figure or a
+        # table.
+        page = tag_page(frame_of(it["page"]), nodes,
+                        tab_title(f"Tag {it['tag']}", tag_page_title(it, name, statement_entry.get(label, ""))),
+                        noindex=not name)
+        (SITE / "tag" / f"{it['tag']}.html").write_text(page, encoding="utf-8", newline="\n")
 
     # Tags whose items were removed. latex/tags is append-only and a tag is never given
     # to another item, so the tag keeps a page, which says that its item is gone. A
@@ -1273,7 +1328,6 @@ def main():
     for tag, label in pairs:
         if label in items:
             continue
-        soup = copy.deepcopy(pages["index.html"])
         holder = items.get(merged.get(label))
         if holder is not None:
             nodes = frag(f'<h1>Tag {tag}</h1><p class="context">The item that had this tag '
@@ -1289,15 +1343,9 @@ def main():
                          f'(its label was <code>{html.escape(label)}</code>) is no longer part of '
                          f'{html.escape(TITLE)}. Tags are never reused, so no other item will have '
                          'this tag.</p><p><a href="tags.html">All tags</a></p>')
-        set_main(soup, nodes, f"Tag {tag}")
-        soup.find("div", class_="main-text")["class"] = ["main-text", "tag-page"]
-        for b in soup.select("nav.toc ul.extra-nav"):
-            b.decompose()
-        prefix_relative(soup, "../")
-        add_chrome(soup, 1)
         # A retired tag remains a permanent address for references to the old item.
-        soup.head.append(soup.new_tag("meta", attrs={"name": "robots", "content": "noindex,follow"}))
-        (SITE / "tag" / f"{tag}.html").write_text(str(soup), encoding="utf-8", newline="\n")
+        page = tag_page(frame_of("index.html"), nodes, tab_title(f"Tag {tag}"), noindex=True)
+        (SITE / "tag" / f"{tag}.html").write_text(page, encoding="utf-8", newline="\n")
 
     # Tag index.
     soup = copy.deepcopy(pages["index.html"])
