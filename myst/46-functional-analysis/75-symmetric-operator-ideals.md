@@ -11,9 +11,8 @@ smoothness of power type $2$ and modulus of convexity of power type $p$
 ({prf:ref}`thm-symmetric-ideal-embedding`). Naor and Ren conjectured this
 (Section 1.4, pp. 16–17 of {cite}`NaorRen2026`). For the Schatten classes they deduce it
 (Section 1.4, p. 16 of {cite}`NaorRen2026`) from Ricard's Hölder estimates for the noncommutative
-Mazur maps (Section 1 of {cite}`Ricard2015`). The theorem and the lemmas of
-its proof are from the preprint {cite}`LupiniSymmetricIdeals2026` of Lupini, which has not been
-refereed.
+Mazur maps (Section 1 of {cite}`Ricard2015`). The results headed Lupini are from the preprint
+{cite}`LupiniSymmetricIdeals2026` of Lupini, which has not been refereed.
 
 The map is built in three steps. First, a renorming of $E$ makes it $2$-convex and $q$-concave,
 with a lower $p$-estimate, all with constant one ({prf:ref}`lem-symmetric-renorming`). On positive
@@ -23,6 +22,22 @@ A positive block matrix reduces general operators to positive ones
 ({prf:ref}`lem-positive-dilation`). This needs a Lipschitz bound for the absolute value on
 $S_E(H)$ with a constant that depends only on the convexity data of $E$
 ({prf:ref}`prop-ideal-absolute-value`).
+
+This entry contains:
+
+- [](#sec-singular-values): symmetric sequence spaces, singular values, symmetric
+  operator ideals and their norms, the moduli of convexity and smoothness, and convexity,
+  concavity and lower estimates;
+- [](#sec-symmetric-renorming): lattice constants from the moduli, uniform
+  concavity, and a renorming with all constants equal to one;
+- [](#sec-ideal-convexity): the concavification of a $2$-convex norm, a Clarkson
+  inequality for symmetric operator ideals, and a quantitative monotonicity of duality maps under
+  a modulus of convexity of power type;
+- [](#sec-positive-spectral-map): the positive spectral map and its two-sided
+  estimates;
+- [](#sec-ideal-absolute-value): Davies's multiplier estimate, a Lipschitz bound for
+  the absolute value with a controlled constant, and a positive dilation;
+- [](#sec-ideal-embeddings): the embedding of the unit ball into Hilbert space.
 
 Scalars are real or complex, and Hilbert spaces may be real: unlike the entries on C*-algebras,
 which take complex scalars, this entry allows real Hilbert spaces and reduces them to complex ones
@@ -251,7 +266,8 @@ $|X|=|X_0|\oplus0$ by {prf:ref}`cor-square-root`, which gives $s(X)=s(X_0)$.
 :::{prf:definition} Moduli of convexity and smoothness
 :label: def-moduli-convexity-smoothness
 
-The *modulus of smoothness* and the *modulus of convexity* of a normed space $X$ are
+The *modulus of smoothness* and the *modulus of convexity* of a normed space $X$, with
+closed unit ball $B_X$, are
 
 $$
  \rho_X(t)=\sup\Bigl\{\frac{\|x+ty\|+\|x-ty\|}{2}-1:\|x\|=\|y\|=1\Bigr\}\quad(t>0),
@@ -367,7 +383,7 @@ uniform constant from this.
 :::
 
 :::{prf:proof}
-Otherwise, for every $k$ there are $n_k$ and a lattice norm $M_k$ on $\mathbb{R}^{n_k}$ with a
+Suppose that there is no such constant. Then for every $k$ there are $n_k$ and a lattice norm $M_k$ on $\mathbb{R}^{n_k}$ with a
 lower $p$-estimate with constant one whose $q$-concavity constant exceeds $k$. Let $X$ be the
 $\ell^p$-sum of the Banach lattices $(\mathbb{R}^{n_k},M_k)$, with the coordinatewise order. If
 $u^{(1)},\dots,u^{(m)}\in X$ are pairwise disjoint, so are their components $u^{(j)}_k$, and
@@ -646,7 +662,7 @@ Lemma 3.2 of {cite}`LupiniSymmetricIdeals2026`.
 We may assume $X\neq\{0\}$. Put $d=\|x-y\|$. Since $k2^p\leq\delta_X(2)\leq1$ and $p\geq2$, one has $2^{2-p}k\leq1$ and
 $k\leq1/4$. If $y=0$, then $(J_x-J_y)(x-y)=d^2=d^pd^{2-p}\geq R^{2-p}d^p$, and similarly if $x=0$.
 Otherwise we may assume $\|x\|=r\geq s=\|y\|>0$; write $x=ru$, $y=sv$ with unit vectors $u,v$, and
-$j_u=J_x/r$, $j_v=J_y/s$. From $\|(u+v)/2\|\leq1-\delta_X(\|u-v\|)$ one gets
+$j_u=J_x/r$, $j_v=J_y/s$, so that $j_u(u)=1$ and $|j_u(w)|\leq\|w\|$ for all $w$. From $\|(u+v)/2\|\leq1-\delta_X(\|u-v\|)$ one gets
 $1+j_u(v)=j_u(u+v)\leq\|u+v\|\leq2-2\delta_X(\|u-v\|)$, so $j_u(v)\leq1-2k\|u-v\|^p$, and likewise for
 $j_v(u)$. Hence
 
@@ -920,8 +936,8 @@ $$
  L(R_b(x))\leq\frac1{1-2^{1/b-1/p}}L(x).
 $$
 
-Let $X_0$ be the part of a singular value decomposition of $X$ with the $k$ largest singular values,
-and $X_1=X-X_0$. Then $s_{2k}(TX)\leq s_{2k-1}(TX)$ and, by
+Let $X_0$ be the part of a singular value decomposition of $X$ with the $k$ largest singular values
+($X_0=X$ if $k$ is at least the rank of $X$), and $X_1=X-X_0$. Then $s_{2k}(TX)\leq s_{2k-1}(TX)$ and, by
 {prf:ref}`lem-singular-value-inequalities`(2),
 
 $$

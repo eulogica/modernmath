@@ -10,9 +10,8 @@ smoothness of power type $2$ and modulus of convexity of power type $p$
 (Theorem~\ref{thm:symmetric-ideal-embedding}). Naor and Ren conjectured this
 \cite[Section~1.4, pp.~16--17]{NaorRen2026}. For the Schatten classes they deduce it
 \cite[Section~1.4, p.~16]{NaorRen2026} from Ricard's H\"older estimates for the noncommutative
-Mazur maps \cite[Section~1]{Ricard2015}. The theorem and the lemmas of
-its proof are from the preprint \cite{LupiniSymmetricIdeals2026} of Lupini, which has not been
-refereed.
+Mazur maps \cite[Section~1]{Ricard2015}. The results headed Lupini are from the preprint
+\cite{LupiniSymmetricIdeals2026} of Lupini, which has not been refereed.
 
 The map is built in three steps. First, a renorming of $E$ makes it $2$-convex and $q$-concave,
 with a lower $p$-estimate, all with constant one (Lemma~\ref{lem:symmetric-renorming}). On positive
@@ -22,6 +21,23 @@ A positive block matrix reduces general operators to positive ones
 (Lemma~\ref{lem:positive-dilation}). This needs a Lipschitz bound for the absolute value on
 $S_E(H)$ with a constant that depends only on the convexity data of $E$
 (Proposition~\ref{prop:ideal-absolute-value}).
+
+This entry contains:
+\begin{itemize}
+\item Section~\ref{sec:singular-values}: symmetric sequence spaces, singular values, symmetric
+  operator ideals and their norms, the moduli of convexity and smoothness, and convexity,
+  concavity and lower estimates;
+\item Section~\ref{sec:symmetric-renorming}: lattice constants from the moduli, uniform
+  concavity, and a renorming with all constants equal to one;
+\item Section~\ref{sec:ideal-convexity}: the concavification of a $2$-convex norm, a Clarkson
+  inequality for symmetric operator ideals, and a quantitative monotonicity of duality maps under
+  a modulus of convexity of power type;
+\item Section~\ref{sec:positive-spectral-map}: the positive spectral map and its two-sided
+  estimates;
+\item Section~\ref{sec:ideal-absolute-value}: Davies's multiplier estimate, a Lipschitz bound for
+  the absolute value with a controlled constant, and a positive dilation;
+\item Section~\ref{sec:ideal-embeddings}: the embedding of the unit ball into Hilbert space.
+\end{itemize}
 
 Scalars are real or complex, and Hilbert spaces may be real: unlike the entries on C*-algebras,
 which take complex scalars, this entry allows real Hilbert spaces and reduces them to complex ones
@@ -175,7 +191,7 @@ $\sum_i|\langle X\xi_i,\xi_i\rangle|\leq\sum_{i\leq k}s_i(PWXP)\leq\sum_{i\leq k
 \end{proof}
 
 \begin{definition}[Symmetric operator ideals]\label{def:symmetric-operator-ideal}
-\uses{def:symmetric-sequence-space, def:singular-values}
+\uses{def:symmetric-sequence-space, def:singular-values, def:sigma-topologies}
 Let $E$ be a symmetric sequence space with norm $L$, and $H$ a Hilbert space. The
 \emph{symmetric operator ideal} $S_E(H)$ is the set of compact operators $X$ on $H$ with
 $s(X)\in E$, normed by $\|X\|_{S_E}=L(X)=L(s(X))$
@@ -242,7 +258,8 @@ $|X|=|X_0|\oplus0$ by Corollary~\ref{cor:square-root}, which gives $s(X)=s(X_0)$
 
 \begin{definition}[Moduli of convexity and smoothness]\label{def:moduli-convexity-smoothness}
 \uses{def:normed-space}
-The \emph{modulus of smoothness} and the \emph{modulus of convexity} of a normed space $X$ are
+The \emph{modulus of smoothness} and the \emph{modulus of convexity} of a normed space $X$, with
+closed unit ball $B_X$, are
 \[
  \rho_X(t)=\sup\Bigl\{\frac{\|x+ty\|+\|x-ty\|}{2}-1:\|x\|=\|y\|=1\Bigr\}\quad(t>0),
 \]
@@ -342,7 +359,7 @@ uniform constant from this.
 
 \begin{proof}
 \uses{def:lower-estimate, def:p-convex-lattice, def:banach-lattice}
-Otherwise, for every $k$ there are $n_k$ and a lattice norm $M_k$ on $\mathbb{R}^{n_k}$ with a
+Suppose that there is no such constant. Then for every $k$ there are $n_k$ and a lattice norm $M_k$ on $\mathbb{R}^{n_k}$ with a
 lower $p$-estimate with constant one whose $q$-concavity constant exceeds $k$. Let $X$ be the
 $\ell^p$-sum of the Banach lattices $(\mathbb{R}^{n_k},M_k)$, with the coordinatewise order. If
 $u^{(1)},\dots,u^{(m)}\in X$ are pairwise disjoint, so are their components $u^{(j)}_k$, and
@@ -584,7 +601,7 @@ all $y$. Then for every $R>0$ and all $x,y\in X$ with $\|x\|,\|y\|\leq R$,
 We may assume $X\neq\{0\}$. Put $d=\|x-y\|$. Since $k2^p\leq\delta_X(2)\leq1$ and $p\geq2$, one has $2^{2-p}k\leq1$ and
 $k\leq1/4$. If $y=0$, then $(J_x-J_y)(x-y)=d^2=d^pd^{2-p}\geq R^{2-p}d^p$, and similarly if $x=0$.
 Otherwise we may assume $\|x\|=r\geq s=\|y\|>0$; write $x=ru$, $y=sv$ with unit vectors $u,v$, and
-$j_u=J_x/r$, $j_v=J_y/s$. From $\|(u+v)/2\|\leq1-\delta_X(\|u-v\|)$ one gets
+$j_u=J_x/r$, $j_v=J_y/s$, so that $j_u(u)=1$ and $|j_u(w)|\leq\|w\|$ for all $w$. From $\|(u+v)/2\|\leq1-\delta_X(\|u-v\|)$ one gets
 $1+j_u(v)=j_u(u+v)\leq\|u+v\|\leq2-2\delta_X(\|u-v\|)$, so $j_u(v)\leq1-2k\|u-v\|^p$, and likewise for
 $j_v(u)$. Hence
 \[
@@ -824,8 +841,8 @@ bound for $(x_{jm})_j$ with $m=2^j$ gives
 \[
  L(R_b(x))\leq\frac1{1-2^{1/b-1/p}}L(x).
 \]
-Let $X_0$ be the part of a singular value decomposition of $X$ with the $k$ largest singular values,
-and $X_1=X-X_0$. Then $s_{2k}(TX)\leq s_{2k-1}(TX)$ and, by
+Let $X_0$ be the part of a singular value decomposition of $X$ with the $k$ largest singular values
+($X_0=X$ if $k$ is at least the rank of $X$), and $X_1=X-X_0$. Then $s_{2k}(TX)\leq s_{2k-1}(TX)$ and, by
 Lemma~\ref{lem:singular-value-inequalities}(2),
 \begin{align*}
  s_{2k-1}(TX)&\leq s_k(TX_0)+s_k(TX_1)\leq k^{-1/a}\|TX_0\|_a+k^{-1/b}\|TX_1\|_b\\
@@ -949,7 +966,7 @@ complex Hilbert space $H$ there is a map $F\colon B_{S_E(H)}\to S_2(H\oplus H)$ 
 \end{theorem}
 
 \begin{proof}
-\uses{lem:lattice-constants-from-moduli, lem:symmetric-renorming, prop:positive-spectral-map, lem:positive-dilation, prop:ideal-absolute-value, lem:davies-multiplier}
+\uses{lem:lattice-constants-from-moduli, lem:uniform-concavity, lem:symmetric-renorming, prop:positive-spectral-map, lem:positive-dilation, prop:ideal-absolute-value, lem:davies-multiplier}
 Fix, for each $1<s<\infty$, a constant $\gamma_s$ as in Lemma~\ref{lem:davies-multiplier}, and let
 $K_p$ be as in Proposition~\ref{prop:ideal-absolute-value}.
 By Lemma~\ref{lem:lattice-constants-from-moduli}, $E$ is $2$-convex with constant $A_0$ and has a
