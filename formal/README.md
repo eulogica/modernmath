@@ -32,8 +32,8 @@ tools use to point to the code and to draw the proof trees. The site shows them:
 | `data/mathlib-lean.json` | what Lean itself says about them: full signature, axioms, dependencies (`lean/Extract.lean`) |
 | `vendor/mathlib/` | Mathlib's lists of theorems (`docs/100.yaml`, `1000.yaml`, `overview.yaml`, `undergrad.yaml`), unmodified, with Mathlib's licence |
 | `vendor/1000-plus/` | the [1000+ theorems](https://1000-plus.github.io) data (public domain), compacted to one JSON file |
-| `tools/` | `formal.py` (read by the site tools), `locate.py`, `check.py`, `suggest.py`, `lean_data.py`, `certify.py`, `ledger.py` |
-| `lean/` | a Lake project that depends on Mathlib at the pinned commit: the extraction script, and ModernMath's own Lean library (`lean/ModernMath`: definitions, statement files and proof files, with `lean/comparator/`), under the Apache License 2.0 (`lean/LICENSE`) |
+| `tools/` | `formal.py` (read by the site tools), `locate.py`, `check.py`, `suggest.py`, `lean_data.py`, `certify.py`, `ledger.py`, `formalization_yaml.py` |
+| `lean/` | a Lake project that depends on Mathlib at the pinned commit: the extraction script, and ModernMath's own Lean library (`lean/ModernMath`: definitions, statement files and proof files, with `lean/comparator/`), under the Apache License 2.0 (`lean/LICENSE`), and its self-report, `lean/formalization.yaml` ("The self-report") |
 | `LEDGER.md`, `ledger.json` | the ledger of ModernMath's Lean code by provenance and human review (`tools/ledger.py`) |
 | `reviews.yaml` | the human reviews of Lean code native to ModernMath, recorded by the reviewers |
 | `upstream.yaml` | the way of ModernMath's own Lean code to Mathlib or Tau Ceti: the stages it has reached ("The way upstream") |
@@ -164,6 +164,26 @@ checks the SHA-256 of the files it read, the Lean toolchain and the Mathlib comm
 those it records, and runs `lake comparator --paranoid` in a workspace where nothing else
 has been built. Its summary gives the outcome of each step. On pull requests that change
 it, it checks the certificate of tag 9300.
+
+### The self-report
+
+`lean/formalization.yaml` reports on ModernMath's Lean library in the format
+[formalization.yaml](https://github.com/mathlib-initiative/formalization.yaml) (version
+v0.4) of the Mathlib Initiative: what it formalises, how its code was produced, how
+faithfully it follows the entries and how it has been reviewed. The fields above its marker
+line are written by hand: the project, its automation, its fidelity, its review and its
+acknowledgements. Everything below the marker is written by `tools/formalization_yaml.py`
+from the repository: the entries formalised, one for each configuration in
+`lean/comparator/`, with their MSC2020 codes and the arXiv categories of their areas; the
+sorries of the proof and definition files, the axioms that `lake comparator` permits and the
+main results, the theorems it checks; every definition and statement of ModernMath that the
+library states, with its Lean declaration and whether it is proved; and the libraries that
+`lean/lakefile.toml` requires, at their pinned commits. Run it after changing the Lean
+library or its comparator configurations, and commit the result: the build runs it with
+`--check`, which fails when the file is out of date, when the hand-written part lacks a
+field that the format requires, or when it says that the code is unchecked although
+`reviews.yaml` records a review of ModernMath's own code. An area that gains Lean code needs
+its arXiv category in `ARXIV` in the script.
 
 ## The way upstream
 
