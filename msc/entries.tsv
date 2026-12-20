@@ -232,6 +232,7 @@ stem	primary	secondary	note
 46-functional-analysis/38-traces-von-neumann	46L10	46L51	
 46-functional-analysis/39-factors	46L36	46L10 46L55	
 46-functional-analysis/40-compact-operators	46L05	47B07	
+46-functional-analysis/75-symmetric-operator-ideals	46L52	47B10 46B80 46B20	symmetric ideals of compact operators; under 46L so that it follows Hilbert spaces and compact operators
 46-functional-analysis/41-af-algebras	46L35	46L05 19K14	Elliott's classification, dimension groups
 46-functional-analysis/42-multipliers-extensions	46L05	19K33	
 46-functional-analysis/43-completely-positive	46L07	46L05	
