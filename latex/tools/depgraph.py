@@ -144,6 +144,12 @@ def has_graph(file):
     return not layout.is_intro(file) and file != layout.FRONT
 
 
+def area_has_graph(part):
+    """Whether an area has a graph: one that holds no entry yet, only its introduction,
+    has none (main() writes no page for it), so nothing links to one."""
+    return any(layout.part_of(stem) == part and has_graph(stem) for stem in layout.stems())
+
+
 def graph_url(file, label=None, base=SITE_URL):
     """The address of the graph of the entry with this source file, opened at the
     statement `label`, or at the entry itself; `base` is the site's root, absolute or
@@ -174,7 +180,8 @@ def latex_links(site, src):
     from bs4 import BeautifulSoup
     done = 0
     for e in src["entries"]:
-        if not (layout.is_intro(e["file"]) and e["file"] != layout.FRONT and e["label"]):
+        if not (layout.is_intro(e["file"]) and e["file"] != layout.FRONT and e["label"]
+                and area_has_graph(layout.part_of(e["file"]))):
             continue
         page = site / "latex" / (e["label"].replace(":", "-") + ".html")
         if not page.exists():
@@ -277,7 +284,7 @@ def myst_links():
     done = 0
     for part, _, _ in layout.PARTS:
         path = ROOT / layout.myst_rel(f"{part}/00-about")
-        if not path.exists():
+        if not path.exists() or not area_has_graph(part):
             continue
         lines = path.read_text(encoding="utf-8").split("\n")
         if any("/depgraph/" in l for l in lines):
