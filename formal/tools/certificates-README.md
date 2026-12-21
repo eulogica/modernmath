@@ -19,10 +19,20 @@ permanent tag (<https://modernmath.com/latex/tag/<tag>.html>). It records:
   person has, the certificate shows that the Lean statements are proved, not that they
   say what the entry says.
 
-To check that a certificate was issued by this workflow, download it and run
+To check a certificate again without installing anything, fork
+<https://github.com/eulogica/modernmath> on GitHub, enable Actions in the fork and run its
+workflow *Check a certificate again* (`.github/workflows/recheck.yml`) with the tag. On
+GitHub's machines, under your account, it verifies the signed provenance, checks out
+ModernMath at the commit named in the certificate, checks that the files it read have the
+SHA-256 it records, and runs `lake comparator --paranoid` again.
+
+To check only that a certificate was issued by this workflow, download it and run
 
     gh attestation verify <tag>.json --repo eulogica/modernmath
 
-To check the proofs yourself, clone ModernMath at the commit named in the certificate and,
+To check the proofs on a computer of your own, which needs Linux with bubblewrap (the
+sandbox of `lake comparator`), clone ModernMath at the commit named in the certificate and,
 in `formal/lean`, run `lake update`, `lake exe cache get` and
-`lake comparator --config comparator/<area>/<entry>.json --paranoid`.
+`lake comparator --config comparator/<area>/<entry>.json --paranoid`. On Ubuntu 24.04,
+which lets only privileged programs create user namespaces, bubblewrap may first need
+`sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0`, as in `certify.yml`.

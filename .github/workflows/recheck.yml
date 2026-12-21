@@ -1,0 +1,213 @@
+# Checks one certificate of ModernMath's Lean proofs again, from scratch (LEAN-PLAN.md,
+# "What a certificate is"), so that a reader can check it without installing anything:
+# fork eulogica/modernmath on GitHub, enable Actions in the fork (a fork has them off until
+# its owner enables them), and in the fork's tab Actions run the workflow "Check a
+# certificate again" with the tag of the statement (9300 for
+# https://modernmath.com/latex/tag/9300.html). It runs on GitHub's machines under the
+# fork's account, and uses nothing that a run of this repository produced except the
+# certificate itself:
+#
+# 1. it downloads certificates/<tag>.json from the branch formal-data of the repository
+#    named (eulogica/modernmath unless another is given);
+# 2. it checks the certificate's signed provenance with `gh attestation verify`, which
+#    fails unless the workflow certify.yml of that repository issued this very file;
+# 3. it checks out that repository at the commit named in the certificate, and checks that
+#    the Lean files the certificate read have the SHA-256 it records, and that the Lean
+#    toolchain and the Mathlib commit are the ones it records;
+# 4. as the job certify of certify.yml does, it gets Mathlib's compiled files and runs
+#    `lake comparator --config comparator/<entry>.json --paranoid` in a workspace where
+#    nothing else has been built: the proof file is built in a bubblewrap sandbox, compared
+#    with the statement file, and checked by Lean's kernel and the other checkers bundled
+#    with Lean.
+#
+# The summary of the run gives the outcome of each step. On pull requests that change this
+# file it checks the certificate of tag 9300, so that the workflow is known to work.
+name: Check a certificate again
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Tag of the statement whose certificate to check, as 9300"
+        required: true
+      repository:
+        description: "Repository that issued the certificate"
+        required: true
+        default: eulogica/modernmath
+  pull_request:
+    paths:
+      - ".github/workflows/recheck.yml"
+
+permissions:
+  contents: read
+  attestations: read
+
+jobs:
+  recheck:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      TAG: ${{ inputs.tag || '9300' }}
+      SOURCE: ${{ inputs.repository || 'eulogica/modernmath' }}
+    steps:
+      - name: Download the certificate
+        id: cert
+        run: |
+          if ! [[ "$TAG" =~ ^[0-9A-Z]{4}$ ]]; then
+            echo "::error::A tag is four digits or capital letters, as 9300; got '$TAG'."
+            exit 1
+          fi
+          if ! [[ "$SOURCE" =~ ^[A-Za-z0-9-]+/[A-Za-z0-9._-]+$ ]]; then
+            echo "::error::The repository is named as owner/name, as eulogica/modernmath; got '$SOURCE'."
+            exit 1
+          fi
+          CERT="$RUNNER_TEMP/certificate/$TAG.json"
+          mkdir -p "$RUNNER_TEMP/certificate"
+          if ! curl -sSfL -o "$CERT" \
+              "https://raw.githubusercontent.com/$SOURCE/formal-data/certificates/$TAG.json"; then
+            echo "::error::$SOURCE has no certificate for the tag $TAG on its branch formal-data."
+            exit 1
+          fi
+          echo "CERT=$CERT" >> "$GITHUB_ENV"
+          python3 - "$CERT" <<'EOF'
+          import json, os, re, sys
+          def fail(msg):
+              print(f"::error::{msg}")
+              sys.exit(1)
+          c = json.load(open(sys.argv[1], encoding="utf-8"))
+          commit, entry = c.get("modernmath", ""), c.get("entry", "")
+          if not re.fullmatch(r"[0-9a-f]{40}", commit):
+              fail(f"The certificate names no commit: {commit!r}")
+          if not re.fullmatch(r"[0-9]{2}-[a-z0-9-]+/[0-9]{2}-[a-z0-9-]+", entry):
+              fail(f"The certificate names no entry: {entry!r}")
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as out:
+              print(f"commit={commit}", file=out)
+              print(f"entry={entry}", file=out)
+          decls = ", ".join(f"`{d.get('decl')}`" for d in c.get("certified") or [])
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as s:
+              print(f"## Certificate {c.get('tag')}: {c.get('label')}\n", file=s)
+              print(f"Issued on {c.get('issued', '')[:10]} by {c.get('run')}, at commit "
+                    f"`{commit[:7]}` of {os.environ['SOURCE']}, with {c.get('toolchain')} and "
+                    f"Mathlib at commit `{c.get('mathlib', '')[:7]}`. It certifies {decls}.\n",
+                    file=s)
+          EOF
+
+      - name: Check its signed provenance
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh attestation verify "$CERT" --repo "$SOURCE" \
+            --signer-workflow "$SOURCE/.github/workflows/certify.yml"
+          echo "- Signed provenance: issued by \`$SOURCE/.github/workflows/certify.yml\` (\`gh attestation verify\`)." >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Check out the commit named in the certificate
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ env.SOURCE }}
+          ref: ${{ steps.cert.outputs.commit }}
+
+      - name: Check the Lean files against the certificate
+        run: |
+          python3 - "$CERT" <<'EOF'
+          import hashlib, json, os, sys
+          from pathlib import Path
+          def fail(msg):
+              print(f"::error::{msg}")
+              sys.exit(1)
+          c = json.load(open(sys.argv[1], encoding="utf-8"))
+          bad = []
+          for path, want in sorted((c.get("sources") or {}).items()):
+              f = Path(path)
+              # The SHA-256 of the text, as formal/tools/certify.py computes it.
+              got = (hashlib.sha256(f.read_text(encoding="utf-8").encode("utf-8")).hexdigest()
+                     if f.is_file() else "missing")
+              print(f"{'same' if got == want else 'DIFFERENT'}  {path}")
+              if got != want:
+                  bad.append(path)
+          toolchain = Path("formal/lean/lean-toolchain").read_text(encoding="utf-8").strip()
+          if toolchain != c.get("toolchain"):
+              bad.append(f"formal/lean/lean-toolchain ({toolchain}, not {c.get('toolchain')})")
+          if bad or not c.get("sources"):
+              fail("These files are not the ones the certificate read: "
+                       + (", ".join(bad) or "the certificate lists none"))
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as s:
+              print(f"- Files: the {len(c['sources'])} files the certificate read have the "
+                    f"SHA-256 it records, and the toolchain is {toolchain}.", file=s)
+          EOF
+
+      - name: Install elan, the Lean version manager
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh \
+            | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Install bubblewrap, the sandbox of lake comparator
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends bubblewrap
+          # Ubuntu 24.04 lets only privileged programs create user namespaces;
+          # bubblewrap needs them to build the proof file in its sandbox.
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 || true
+          bwrap --version
+
+      - name: Get Mathlib at the pinned commit, with its compiled files
+        working-directory: formal/lean
+        run: |
+          lake update
+          lake exe cache get
+          python3 - "$CERT" <<'EOF'
+          import json, os, sys
+          def fail(msg):
+              print(f"::error::{msg}")
+              sys.exit(1)
+          c = json.load(open(sys.argv[1], encoding="utf-8"))
+          packages = json.load(open("lake-manifest.json", encoding="utf-8")).get("packages", [])
+          rev = next((p.get("rev") for p in packages if p.get("name") == "mathlib"), None)
+          if rev != c.get("mathlib"):
+              fail(f"Mathlib is at {rev}, not at {c.get('mathlib')} as the certificate records.")
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as s:
+              print(f"- Mathlib: at commit `{rev[:7]}`, as the certificate records.", file=s)
+          EOF
+
+      - name: Compare the proofs with the statements again
+        working-directory: formal/lean
+        env:
+          ENTRY: ${{ steps.cert.outputs.entry }}
+        run: |
+          status=0
+          lake comparator --config "comparator/$ENTRY.json" --paranoid --json \
+            > "$RUNNER_TEMP/report.json" || status=$?
+          echo "Comparator exit status: $status"
+          python3 - "$RUNNER_TEMP/report.json" "$status" <<'EOF'
+          import json, os, sys
+          try:
+              report = json.load(open(sys.argv[1], encoding="utf-8"))
+          except (OSError, json.JSONDecodeError):
+              report = {}
+          print(json.dumps(report, indent=1)[:20000])
+          r = report.get("report", {})
+          # The verdict of each step and of each kernel, as formal/tools/certify.py reads them.
+          steps = {k: v.get("judgement") for k, v in r.items() if isinstance(v, dict) and "judgement" in v}
+          kernels = {k: v.get("judgement") for k, v in r.get("kernel_reports", {}).items()}
+          verdict = report.get("judgement")
+          accepted = verdict == "accepted" and sys.argv[2] == "0"
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as s:
+              print(f"- `lake comparator --paranoid`: **{verdict or 'no verdict'}** "
+                    f"(exit status {sys.argv[2]}).\n", file=s)
+              print("| Step or checker | Verdict |\n|---|---|", file=s)
+              for k, v in list(steps.items()) + list(kernels.items()):
+                  print(f"| {k} | {v} |", file=s)
+              print("\n" + ("The certificate holds: its proofs were checked again from scratch."
+                            if accepted else "**The check failed**: see the log of this step."),
+                    file=s)
+          sys.exit(0 if accepted else 1)
+          EOF
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: recheck-${{ env.TAG }}
+          path: |
+            ${{ runner.temp }}/certificate
+            ${{ runner.temp }}/report.json
+          if-no-files-found: ignore

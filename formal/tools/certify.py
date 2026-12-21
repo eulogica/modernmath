@@ -68,10 +68,10 @@ def tags():
 def mathlib_commit():
     manifest = LEAN / "lake-manifest.json"
     if manifest.exists():
-        for p in json.loads(manifest.read_text()).get("packages", []):
+        for p in json.loads(manifest.read_text(encoding="utf-8")).get("packages", []):
             if p.get("name") == "mathlib":
                 return p.get("rev")
-    m = re.search(r'rev\s*=\s*"([0-9a-f]+)"', (LEAN / "lakefile.toml").read_text())
+    m = re.search(r'rev\s*=\s*"([0-9a-f]+)"', (LEAN / "lakefile.toml").read_text(encoding="utf-8"))
     return m.group(1) if m else None
 
 
@@ -100,16 +100,16 @@ def main():
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
     tag_of = tags()
-    toolchain = (LEAN / "lean-toolchain").read_text().strip()
+    toolchain = (LEAN / "lean-toolchain").read_text(encoding="utf-8").strip()
     common = dict(toolchain=toolchain, mathlib=mathlib_commit(), modernmath=repo_commit(),
                   run=a.run, issued=datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
     written, failed = 0, 0
     for path in sorted(Path(a.reports).glob("*.json")):
         area, entry = path.stem.split("__", 1)
         config_path = LEAN / "comparator" / area / f"{entry}.json"
-        config = json.loads(config_path.read_text())
+        config = json.loads(config_path.read_text(encoding="utf-8"))
         try:
-            report = json.loads(path.read_text() or "{}")
+            report = json.loads(path.read_text(encoding="utf-8") or "{}")
         except json.JSONDecodeError:
             report = {}
         steps, kernels = judgements(report)
@@ -122,9 +122,9 @@ def main():
         files = [module_file(config["challenge_module"]), module_file(config["solution_module"]),
                  config_path]
         files += sorted((LEAN / "ModernMath" / "Defs").rglob("*.lean"))
-        sources = {str(f.relative_to(ROOT)): sha256(f.read_text(encoding="utf-8")) for f in files}
+        sources = {f.relative_to(ROOT).as_posix(): sha256(f.read_text(encoding="utf-8")) for f in files}
         # The reviews of the statement file's declarations that are current (ledger.py).
-        stmt_file = str(module_file(config["challenge_module"]).relative_to(LEAN))
+        stmt_file = module_file(config["challenge_module"]).relative_to(LEAN).as_posix()
         reviewed = {it["decl"]: it["review"] for it in ledger.classify(ledger.native(), ledger.reviews())
                     if it["file"] == stmt_file and it["group"] == 2}
         by_label = {}
@@ -144,8 +144,8 @@ def main():
                 coverage="full" if len(decls) == len(all_decls) else "part",
                 certified=decls,
                 not_yet_proved=[n for n in all_decls if n not in {d["decl"] for d in decls}],
-                statement_file=str(module_file(config["challenge_module"]).relative_to(ROOT)),
-                proof_file=str(module_file(config["solution_module"]).relative_to(ROOT)),
+                statement_file=module_file(config["challenge_module"]).relative_to(ROOT).as_posix(),
+                proof_file=module_file(config["solution_module"]).relative_to(ROOT).as_posix(),
                 axioms=config["permitted_axioms"],
                 checks=dict(tool="lake comparator --paranoid", sandboxed=report.get("sandboxed"),
                             steps=steps, kernels=kernels, judgement=report.get("judgement")),
@@ -156,7 +156,8 @@ def main():
                 reviewed=all(d["reviewed"] for d in decls),
                 sources=sources, **common)
             name = f"{tag or label.replace(':', '-')}.json"
-            (out / name).write_text(json.dumps(cert, ensure_ascii=False, indent=1) + "\n")
+            (out / name).write_text(json.dumps(cert, ensure_ascii=False, indent=1) + "\n",
+                                     encoding="utf-8", newline="\n")
             written += 1
             print(f"{label} ({tag}): {cert['coverage']}, {len(decls)} of {len(all_decls)} Lean statements")
     print(f"Wrote {written} certificates; {failed} comparisons not accepted")

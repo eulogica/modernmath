@@ -1285,7 +1285,7 @@ class Vault:
         for note in self.notes.values():
             path = self.dir / note.path
             path.parent.mkdir(parents=True, exist_ok=True)
-            path.write_text(re.sub(r"\n{3,}", "\n\n", note.text), encoding="utf-8")
+            path.write_text(re.sub(r"\n{3,}", "\n\n", note.text), encoding="utf-8", newline="\n")
         figdir = self.dir / "Figures"
         for img in sorted(self.figures):
             src = ROOT / "figures" / img
@@ -1358,8 +1358,8 @@ views:
       - note.year
       - note.title
 """
-        (self.dir / "ModernMath entries.base").write_text(entries, encoding="utf-8")
-        (self.dir / "References.base").write_text(refs, encoding="utf-8")
+        (self.dir / "ModernMath entries.base").write_text(entries, encoding="utf-8", newline="\n")
+        (self.dir / "References.base").write_text(refs, encoding="utf-8", newline="\n")
 
     def write_settings(self):
         ob = self.dir / ".obsidian"
@@ -1391,8 +1391,9 @@ views:
                                {"type": "file", "path": "ModernMath entries.base", "title": "Entries (table)"}]}
         for name, data in (("graph.json", graph), ("app.json", app), ("appearance.json", appearance),
                            ("bookmarks.json", bookmarks)):
-            (ob / name).write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-        (ob / "snippets" / "modernmath.css").write_text(CSS, encoding="utf-8")
+            (ob / name).write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n",
+                                   encoding="utf-8", newline="\n")
+        (ob / "snippets" / "modernmath.css").write_text(CSS, encoding="utf-8", newline="\n")
 
 
 def mm_title_of(mm, label, s):
