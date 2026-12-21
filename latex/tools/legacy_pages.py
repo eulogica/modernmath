@@ -25,6 +25,8 @@ import json
 import re
 import sys
 from pathlib import Path
+from collections import Counter, defaultdict
+from html.parser import HTMLParser
 
 from layout import SITE as ORIGIN
 
@@ -41,7 +43,7 @@ def page_file(site, address):
     return path if address.endswith(".html") else path / "index.html"
 
 
-def forward(path, target):
+def forward(path, target, fragment_base=None, old_section=None):
     """A page at path that forwards to target. The #fragment of the old address is
     kept; if target has one of its own, it is used only when the old address has none."""
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -53,10 +55,17 @@ def forward(path, target):
     canonical = ORIGIN + address
     target = canonical + separator + fragment
     t = html.escape(target, quote=True)
-    if separator:
-        script = f"location.replace(location.hash ? {canonical!r} + location.hash : {target!r})"
-    else:
-        script = f"location.replace({canonical!r} + location.hash)"
+    # Put the query before the fragment and preserve incoming fragments. A legacy
+    # Proofs page may contain links to either half of a later split. Send explicit
+    # fragments through the retained page and let its split manifest route them.
+    fragment_base = ORIGIN + fragment_base if fragment_base else canonical
+    default_hash = separator + fragment
+    script = (
+        "var h=location.hash;var oldSection=" + js(old_section) + ";"
+        "if(oldSection&&h){try{if(decodeURIComponent(h.slice(1))===oldSection)h=''}catch(e){}}"
+        "location.replace((h?" + js(fragment_base) + ":" + js(canonical) + ")"
+        "+location.search+(h||" + js(default_hash) + "))"
+    )
     path.write_text(
         "<!DOCTYPE html>\n<html lang=\"en\"><head><meta charset=\"utf-8\">"
         f"<title>Moved to ModernMath</title><link rel=\"canonical\" href=\"{html.escape(canonical, quote=True)}\">"
@@ -153,51 +162,183 @@ def moved_pages(site):
     table = ROOT / "legacy" / "moved-pages.tsv"
     merged = merged_labels()
     rules = {}
+    fragment_bases = {}
     if table.exists():
         for line in table.read_text(encoding="utf-8").splitlines():
             if line.startswith("#") or not line.strip():
                 continue
-            old, new = line.split("\t")
+            old, new, *extra = line.split("\t")
+            if extra and len(extra) != 1:
+                raise ValueError(f"Bad moved-page rule: {line}")
+            if extra:
+                fragment_bases[old.rstrip("/")] = extra[0]
             if not page_file(site, old).exists():  # a current page takes precedence
                 rules[old.rstrip("/")] = new
     for old in rules:
-        forward(page_file(site, old), settled(site, final_target(old, rules), merged))
+        fragment_base = fragment_bases.get(old)
+        if fragment_base and not page_file(site, fragment_base).is_file():
+            raise ValueError(f"Missing retained split page: {fragment_base}")
+        old_section = None
+        if fragment_base:
+            slug = old.rsplit("/", 1)[-1].removesuffix(".html")
+            old_section = slug.replace("sec-", "sec:", 1) if old.endswith(".html") else "sec-" + slug
+        forward(page_file(site, old), settled(site, final_target(old, rules), merged),
+                fragment_base, old_section)
     return len(rules)
 
 
-SPLIT = ('<script>document.addEventListener("DOMContentLoaded",function(){{'
-         'var h=decodeURIComponent(location.hash.slice(1));'
-         'if(h&&!document.getElementById(h))location.replace({target}+location.hash)}})</script>')
+def js(value):
+    """JSON safe to embed in an inline script (including literal </script>)."""
+    return json.dumps(value, ensure_ascii=True).replace("<", "\\u003c")
+
+
+class AnchorIDs(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.ids = Counter()
+
+    def handle_starttag(self, tag, attrs):
+        self.ids.update(v for k, v in attrs if k == "id" and v is not None)
+
+
+def anchor_counts(path):
+    parser = AnchorIDs()
+    parser.feed(path.read_text(encoding="utf-8"))
+    return parser.ids
+
+
+SPLIT_MARKER = '<script id="mm-split-anchor-redirect">'
+# On an old MyST page this script and SPA_ROUTES may both see one change of address
+# (hashchange and popstate, or the router's first replaceState after DOMContentLoaded).
+# window.mmSplitTarget, the address this document has already asked for, makes them ask
+# for it once; a page restored from the back/forward cache forgets it.
+SPLIT = (
+    SPLIT_MARKER + '(function(){{var routes={routes};'
+    'function follow(){{var h,t;try{{h=decodeURIComponent(location.hash.slice(1))}}'
+    'catch(e){{return}}'
+    'if(!h||document.getElementById(h)||!Object.prototype.hasOwnProperty.call(routes,h))return;'
+    't=routes[h]+location.search+location.hash;'
+    'if(window.mmSplitTarget===t)return;window.mmSplitTarget=t;location.replace(t)}}'
+    'document.addEventListener("DOMContentLoaded",follow);'
+    'window.addEventListener("hashchange",follow);'
+    'window.addEventListener("pageshow",function(e){{if(e.persisted)window.mmSplitTarget=null}})}})()</script>'
+)
+
+
+# React Router changes the URL with pushState/replaceState, neither of which emits
+# hashchange. Load this tiny shared script into each MyST document so that it
+# survives client-side navigation from an entry that has never been split.
+SPA_ROUTE_ASSET = "split-anchor-routes.js"
+SPA_ROUTE_TAG = f'<script id="mm-spa-split-routes" src="/{SPA_ROUTE_ASSET}" defer></script>'
+SPA_ROUTES = r"""
+(function () {
+    const routes = {routes};
+    let pending = false;
+    function follow() {
+        pending = false;
+        let fragment;
+        try { fragment = decodeURIComponent(location.hash.slice(1)); }
+        catch (_) { return; }
+        const path = location.pathname.replace(/\/?$/, "/");
+        if (!Object.prototype.hasOwnProperty.call(routes, path)) return;
+        const anchors = routes[path];
+        if (!Object.prototype.hasOwnProperty.call(anchors, fragment)) return;
+        const target = anchors[fragment] + location.search + location.hash;
+        if (window.mmSplitTarget === target) return;
+        window.mmSplitTarget = target;
+        location.replace(target);
+    }
+    function schedule() {
+        if (!pending) {
+            pending = true;
+            queueMicrotask(follow);
+        }
+    }
+    for (const method of ["pushState", "replaceState"]) {
+        const original = history[method];
+        history[method] = function (...args) {
+            const result = original.apply(this, args);
+            schedule();
+            return result;
+        };
+    }
+    addEventListener("popstate", schedule);
+    addEventListener("hashchange", schedule);
+    addEventListener("pageshow", (event) => {
+        if (event.persisted) window.mmSplitTarget = null;
+    });
+    // The router starts from an async module script and may already have changed the
+    // address before this deferred script ran.
+    schedule();
+})();
+"""
+
+
+def install_spa_routes(site, by_page):
+    """Expose validated MyST routes across client-side navigations, without body changes."""
+    routes = {old: entries for old, entries in by_page.items() if old.endswith("/")}
+    if not routes:
+        return
+    (site / SPA_ROUTE_ASSET).write_text(
+        SPA_ROUTES.replace("{routes}", js(routes), 1), encoding="utf-8", newline="\n")
+    for path in sorted(site.rglob("index.html")):
+        # Distinguish MyST pages from legacy aliases, tag pages and other tools.
+        with path.open(encoding="utf-8") as file:
+            prefix = file.read(65536)
+            head = prefix.find("</head>")
+            if 'content="mystmd"' not in (prefix if head < 0 else prefix[:head]):
+                continue
+            if head >= 0 and SPA_ROUTE_TAG in prefix[:head]:
+                continue
+            text = prefix + file.read()
+        head = text.find("</head>")
+        if head < 0:
+            raise ValueError(f"Missing </head> in MyST page {path}")
+        if SPA_ROUTE_TAG not in text[:head]:
+            path.write_text(text[:head] + SPA_ROUTE_TAG + text[head:], encoding="utf-8", newline="\n")
 
 
 def split_pages(site):
-    """Entries that were split: legacy/split-pages.tsv gives a page that still exists and
-    the page that now holds part of what it held. A visit to the first page whose
-    #fragment is not on it goes on to the second, keeping the fragment, so that links to
-    the statements that moved keep working. The script only reads the page and changes
-    the address, never the page itself, so the MyST pages still hydrate."""
+    """Inject explicit fragment routes; reject stale or ambiguous destinations at build time."""
     table = ROOT / "legacy" / "split-pages.tsv"
-    count = 0
     if not table.exists():
-        return count
+        return 0
+    by_page = defaultdict(dict)
+    counts = {}
     for line in table.read_text(encoding="utf-8").splitlines():
         if line.startswith("#") or not line.strip():
             continue
-        old, new = line.split("\t")
-        path = page_file(site, old)
-        if not path.exists():
-            continue
+        old, new, anchor = line.split("\t")
         if not new.endswith((".html", "/")):
             new += "/"
-        script = SPLIT.format(target=json.dumps(new))
+        if not old.endswith((".html", "/")):
+            old += "/"
+        if old == new or not anchor or anchor in by_page[old]:
+            raise ValueError(f"Ambiguous split-anchor rule: {line}")
+        for address in (old, new):
+            if address not in counts:
+                path = page_file(site, address)
+                if not path.is_file():
+                    raise ValueError(f"Missing split page: {address}")
+                counts[address] = anchor_counts(path)
+        if counts[old][anchor] or counts[new][anchor] != 1:
+            raise ValueError(f"Split anchor must be absent at source and unique at destination: {line}")
+        by_page[old][anchor] = new
+    count = 0
+    for old, routes in by_page.items():
+        path = page_file(site, old)
         text = path.read_text(encoding="utf-8")
+        script = SPLIT.format(routes=js(routes))
         if script in text:
             continue
+        if SPLIT_MARKER in text:
+            raise ValueError(f"Stale split script in {old}; rebuild from clean HTML")
         head = text.find("</head>")
         if head < 0:
-            continue
+            raise ValueError(f"Missing </head> in {old}")
         path.write_text(text[:head] + script + text[head:], encoding="utf-8", newline="\n")
         count += 1
+    install_spa_routes(site, by_page)
     return count
 
 
