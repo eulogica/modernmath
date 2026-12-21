@@ -20,6 +20,7 @@ the norm, not of the isomorphism class (Section 3.7, Remark 21 of {cite}`Brezis2
 :label: ex-uniformly-convex-spaces
 
 1. Hilbert spaces are uniformly convex, by the parallelogram law
+   ({prf:ref}`prop-parallelogram-law`)
    (Proposition 5.1 of {cite}`Brezis2011`).
 1. $L^p$ and $\ell^p$ are uniformly convex for $1<p<\infty$, by Clarkson's
    inequalities (proof of Theorem 4.10, Section 4.3, Remark 3, and

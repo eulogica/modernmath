@@ -51,7 +51,8 @@ decompositions](#sec-ordered-banach-spaces), and
 [Banach lattices, Kakutani's representation theorem, order continuous norms and
 $p$-convexity](#sec-banach-lattices).
 *46Cxx Inner product spaces and their generalizations, Hilbert spaces* treats
-[Hilbert spaces](#sec-hilbert-spaces). *46Gxx Measures, integration,
+[Hilbert spaces](#sec-hilbert-spaces). *46Exx Linear function spaces
+and their duals* treats [reproducing kernel Hilbert spaces and their kernels](#sec-reproducing-kernels). *46Gxx Measures, integration,
 derivative, holomorphy (all involving infinite-dimensional spaces)* treats [the derivatives of
 bi-Lipschitz maps and the complexity
 of the set of points at which the range of the derivative contains a given vector](#sec-bilipschitz-derivatives),

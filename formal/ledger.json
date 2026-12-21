@@ -571,6 +571,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CStarAlgebra.nonneg_iff_eq_star_mul_self",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean",
+  "kind": "theorem",
+  "line": 375,
+  "labels": [
+   "prop:positive-spectrum"
+  ],
+  "sha256": "d42c843be3dcc8baff1de39ded6b81c69f5f68730e6aabee95cad86bc9764387",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CantorScheme.Antitone",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/CantorScheme.lean",
@@ -1000,6 +1013,415 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContinuousLinearMap.IsIdempotentElem.TFAE",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Positive.lean",
+  "kind": "theorem",
+  "line": 535,
+  "labels": [
+   "prop:projections"
+  ],
+  "sha256": "9a7d9edbe4440241629e2e34b52296b23331eabddf505078297d21ff20a25816",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.IsIdempotentElem.isClosed_range",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/ContinuousLinearMap/Idempotent.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "prop:projections"
+  ],
+  "sha256": "ed4d066f8118a98e558b53beee31202f1ed68ebeb5bdef4859714b624aeb3416",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.IsPositive",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Positive.lean",
+  "kind": "def",
+  "line": 274,
+  "labels": [
+   "def:positive-operator"
+  ],
+  "sha256": "2270d61fa195d290e2556f5d8ab3573d6949c9821f640d1cae8a1317fc768751",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.IsPositive.adjoint_conj",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Positive.lean",
+  "kind": "theorem",
+  "line": 375,
+  "labels": [
+   "prop:hilbert-positive-operators"
+  ],
+  "sha256": "895224ea03787cde93a254e7612198643cda8b05e7a70f2d2e4feb53c1978a4b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.IsPositive.conj_adjoint",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Positive.lean",
+  "kind": "theorem",
+  "line": 363,
+  "labels": [
+   "prop:hilbert-positive-operators"
+  ],
+  "sha256": "e0c0da7ac70f178a2d3b5f5660345675f3e17a289cb4f67c23d34e8368c61765",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.IsPositive.isSelfAdjoint",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Positive.lean",
+  "kind": "theorem",
+  "line": 289,
+  "labels": [
+   "prop:positive-spectrum"
+  ],
+  "sha256": "e795b6c0ec11365ffbc7ced01696730d3c304a50602c6ffe91af7058775791df",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.IsPositive.spectrumRestricts",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/StarOrder.lean",
+  "kind": "lemma",
+  "line": 37,
+  "labels": [
+   "prop:positive-spectrum"
+  ],
+  "sha256": "6be6c92068d6309986700bb5569bbfbc13c7ca46a69142ef8a8ce43eed2ee391",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.IsStarNormal.ker_adjoint_eq_ker",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "theorem",
+  "line": 432,
+  "labels": [
+   "prop:normal-operators"
+  ],
+  "sha256": "21ef9ba41e8d5e7085604b28549d201664dbb448cd3d952f1da5ede92b0b379a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.IsStarNormal.orthogonal_range",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "theorem",
+  "line": 440,
+  "labels": [
+   "prop:normal-operators"
+  ],
+  "sha256": "84aae2f29e3a3f560db469d885eb2da6c178d1d9778af76d72ee247a05fea0c2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.abs",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Abs.lean",
+  "kind": "def",
+  "line": 51,
+  "labels": [
+   "def:operator-absolute-value"
+  ],
+  "sha256": "6f4ad7908312e16f7d743c8cfe706bbd72e9c385c6e7151b9b0c66240c5d8149",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.abs_abs",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Abs.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "prop:operator-absolute-value"
+  ],
+  "sha256": "06fbd87df72f1e45cb4ab800d1ac207f92c44aa22911f508daf0b0126b6bcceb",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.abs_adjoint_comp_self",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Abs.lean",
+  "kind": "theorem",
+  "line": 139,
+  "labels": [
+   "prop:operator-absolute-value"
+  ],
+  "sha256": "1c04d7a892f9242980eb7af46b7329cb459368a33dbb18dc2721ee0c981414c1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.abs_comp_abs",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Abs.lean",
+  "kind": "theorem",
+  "line": 94,
+  "labels": [
+   "prop:operator-absolute-value"
+  ],
+  "sha256": "182fddf9d95688b83499869eadcacb0056d6ef8e913edc6483572825ea9cdd53",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.abs_eq_neg_self",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Abs.lean",
+  "kind": "theorem",
+  "line": 149,
+  "labels": [
+   "prop:operator-absolute-value"
+  ],
+  "sha256": "e5e90d29c1cbe9fe8885433629e655f19b1f0499c0429f0648f4b69fcfd94041",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.abs_eq_self",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Abs.lean",
+  "kind": "theorem",
+  "line": 146,
+  "labels": [
+   "prop:operator-absolute-value"
+  ],
+  "sha256": "f3cd6a7fdbaea1bd13565040bd2e787c0e00481f3859b58c7ca468636db74125",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.abs_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Abs.lean",
+  "kind": "theorem",
+  "line": 89,
+  "labels": [
+   "prop:operator-absolute-value"
+  ],
+  "sha256": "b23f51c7b89aeca0f270c2e0d0633024a02d1982284982e9493a2226f1114b12",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.abs_linearIsometry_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Abs.lean",
+  "kind": "theorem",
+  "line": 168,
+  "labels": [
+   "prop:operator-absolute-value"
+  ],
+  "sha256": "4c25931cf977398582f039bb75d8f493d6457b6c8fa10498aa2e2643060c571b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.abs_neg",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Abs.lean",
+  "kind": "theorem",
+  "line": 60,
+  "labels": [
+   "prop:operator-absolute-value"
+  ],
+  "sha256": "5527d4d2839959662d94e03f4212c990605dd268e63d3510ed941e81adc5cc17",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.abs_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Abs.lean",
+  "kind": "theorem",
+  "line": 157,
+  "labels": [
+   "prop:operator-absolute-value"
+  ],
+  "sha256": "a0fa33b868f4adc6fe4986eb450429c29ed44ea84d76e70b5b9aea2615c14742",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.abs_rayleighQuotient_le_of_norm_mem_resolventSet",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Rayleigh.lean",
+  "kind": "theorem",
+  "line": 172,
+  "labels": [
+   "prop:rayleigh-norm"
+  ],
+  "sha256": "93c906955a41fa972fb4113c810542296a3e0f87f8835ac9ea12b64daa5b2a02",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.abs_self_comp_adjoint",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Abs.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "prop:operator-absolute-value"
+  ],
+  "sha256": "addaddfbb65cdf5e6ef4112c04b7c27b7bdf295654d6af07900257367e3dc5fa",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.abs_smul",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Abs.lean",
+  "kind": "theorem",
+  "line": 160,
+  "labels": [
+   "prop:operator-absolute-value"
+  ],
+  "sha256": "bd14c0b67786105782d5ba0cca9ece021daa2bd3322f29ac418fd04446c81efd",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.adjoint",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "def",
+  "line": 111,
+  "labels": [
+   "def:hilbert-adjoint",
+   "lem:hilbert-adjoint-existence",
+   "prop:hilbert-adjoint"
+  ],
+  "sha256": "48b59ea87e994f20c15ee9f949c13004ec82112a46cfc1bd9a90194457264cf1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.adjoint_adjoint",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "theorem",
+  "line": 129,
+  "labels": [
+   "prop:bh-cstar-algebra",
+   "prop:hilbert-adjoint"
+  ],
+  "sha256": "49fa7c4197d0691a6a9c0ea0254332acef5b684c53bf3f0cbcf611582c751d93",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.adjoint_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "prop:bh-cstar-algebra",
+   "prop:hilbert-adjoint"
+  ],
+  "sha256": "b52e987d9b5427878d5fd951a82c40aa31f36de4b9fe1b70c30f9d42fbe08ed9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.adjoint_comp_self_eq_zero_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "theorem",
+  "line": 300,
+  "labels": [
+   "prop:hilbert-adjoint"
+  ],
+  "sha256": "df0ff25c6b296fca10e94ea290d6273afd843ac3a5bf3be6fe7a72785e665758",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.adjoint_id",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "lemma",
+  "line": 170,
+  "labels": [
+   "prop:hilbert-adjoint",
+   "prop:self-adjoint-symmetric"
+  ],
+  "sha256": "9307753cff16096698626577c01f259ec6a3ae688938f7265b524d40b6e6a39e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.adjoint_inner_left",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "theorem",
+  "line": 120,
+  "labels": [
+   "lem:hilbert-adjoint-existence"
+  ],
+  "sha256": "ca51f352a99f189bca426cc731578203a03426af0b57ee8350000760cf0903b9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.adjoint_inner_right",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "lem:hilbert-adjoint-existence",
+   "prop:adjoint-wot-continuous"
+  ],
+  "sha256": "05f8ef70e6bc8e136908090ad6a7f71057de619fbe01a3fd8f1a7aded90bd5a3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.antilipschitz_of_forall_le_inner_map",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Positive.lean",
+  "kind": "lemma",
+  "line": 435,
+  "labels": [
+   "lem:coercive-invertible"
+  ],
+  "sha256": "5a7b1700c7399ec79afd947badd8880016e9ed8fa43065a05f9349e4c79972ea",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.eq_adjoint_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "theorem",
+  "line": 160,
+  "labels": [
+   "lem:hilbert-adjoint-existence"
+  ],
+  "sha256": "41cf31641812ea176f68b75c3a81f2f74305d3b1fa2e6708cafd988209cc7e73",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousLinearMap.exists_preimage_norm_le",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Operator/Banach.lean",
@@ -1013,6 +1435,84 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContinuousLinearMap.forall_norm_sub_apply_le_iff_adjoint_apply_sub_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "theorem",
+  "line": 212,
+  "labels": [
+   "prop:least-squares"
+  ],
+  "sha256": "df724aa9fd4e031267cd6e7ed223f5a92dce7535100dc300b476390e7d7573d8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.innerSL_apply_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "theorem",
+  "line": 322,
+  "labels": [
+   "prop:banach-hilbert-adjoint"
+  ],
+  "sha256": "2923a743c43d42a70e956f9b8459059f75e28ecd58550364ae988cd055112efa",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.inner_map_map_iff_adjoint_comp_self",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "theorem",
+  "line": 846,
+  "labels": [
+   "prop:isometries-unitaries"
+  ],
+  "sha256": "7b646afdb6b3355b1bf1857069fc406415ad6eedd2eec2c150f73f378ef2807d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.instCompleteSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/Spaces/ContinuousLinearMap.lean",
+  "kind": "instance",
+  "line": 180,
+  "labels": [
+   "prop:bh-cstar-algebra"
+  ],
+  "sha256": "6ebfa26ae752a7fdc526ee4bc81b8686e749d0d07c782ade7dbd32cd3a4215b5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.instLoewnerPartialOrder",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Positive.lean",
+  "kind": "instance",
+  "line": 472,
+  "labels": [
+   "def:positive-operator"
+  ],
+  "sha256": "c4d04d6eb108d5dfb6bd3d7eb5a99a0bc988ea41c6c0c4e4ff37083fe55f7691",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.instStarOrderedRing",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/StarOrder.lean",
+  "kind": "instance",
+  "line": 81,
+  "labels": [
+   "prop:positive-spectrum"
+  ],
+  "sha256": "0c5e11f85ce1471e4785e6adbf7ffaf2c807e387212c8db2769339ba5756277e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousLinearMap.isOpenMap",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Operator/Banach.lean",
@@ -1022,6 +1522,477 @@
    "thm:open-mapping"
   ],
   "sha256": "d8bb4f67862d0803fdb47e33e491ae487e5e9115046476451a1e2be521f2ee6b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.isPositive_abs",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Abs.lean",
+  "kind": "theorem",
+  "line": 67,
+  "labels": [
+   "prop:operator-absolute-value"
+  ],
+  "sha256": "adc31f95950c98988262323336091c3ae4aab5da43adfd2241dd1a4634c3475e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.isPositive_adjoint_comp_self",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Positive.lean",
+  "kind": "theorem",
+  "line": 381,
+  "labels": [
+   "prop:hilbert-positive-operators"
+  ],
+  "sha256": "63d2b85dcdc28f8828ad71c52f1db1039e41dbf6ce90fb1d54252ddc84af178e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.isPositive_iff'",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Positive.lean",
+  "kind": "theorem",
+  "line": 321,
+  "labels": [
+   "def:positive-operator"
+  ],
+  "sha256": "b74186a3f95721bd7e6cf1afff07875422e95226d2bab95bb5afdcef85280472",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.isPositive_iff_eq_sum_rankOne",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Positive.lean",
+  "kind": "theorem",
+  "line": 579,
+  "labels": [
+   "cor:spectral-invariants"
+  ],
+  "sha256": "d0d91ff947b17af73c5e17e92d121fcc77fabb91bf361062a48af8f04e9bd22e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.isPositive_self_comp_adjoint",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Positive.lean",
+  "kind": "theorem",
+  "line": 370,
+  "labels": [
+   "prop:hilbert-positive-operators"
+  ],
+  "sha256": "bb2c2957869aaaa9ae27a7c3ce0fef62b8f6d8ba90f567ac4468f6ceb41a7f73",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.isSelfAdjoint_abs",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Abs.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "prop:operator-absolute-value"
+  ],
+  "sha256": "0f771032e13b4d6d1137881b35890f52105c2df0d2b9f2e5a81fe7dacda88963",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.isSelfAdjoint_iff'",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "theorem",
+  "line": 276,
+  "labels": [
+   "prop:unbounded-adjoint-bounded"
+  ],
+  "sha256": "20004570c4f501465e84071e17dad136c22c8bbad623ebb7fdbb3a3cd522db60",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.isSelfAdjoint_iff_isSymmetric",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "theorem",
+  "line": 384,
+  "labels": [
+   "prop:self-adjoint-symmetric",
+   "prop:unbounded-adjoint-bounded"
+  ],
+  "sha256": "ec2f1f3357046d0dc28ec758c02ddf24077dad0826ee7ace3dc2e486e19cdca2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.isStarNormal_iff_norm_eq_adjoint",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "theorem",
+  "line": 413,
+  "labels": [
+   "prop:normal-operators"
+  ],
+  "sha256": "a7ea3dd25af926ef0358df6e8c2f4a17c48e3462326c83434e3c44cba00fb2d7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.isUnit_of_forall_le_norm_inner_map",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Positive.lean",
+  "kind": "lemma",
+  "line": 446,
+  "labels": [
+   "lem:coercive-invertible"
+  ],
+  "sha256": "bcbf8bcc81ee51bffd9536119befa1841c4af28b69b7f24d080115f1c5d6bb82",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.ker_abs",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Abs.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "prop:operator-absolute-value"
+  ],
+  "sha256": "59fdeff99887478d2eed9137d5a070c1d4b345b81617921585f899263a0232cc",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.ker_adjoint_comp_self",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "theorem",
+  "line": 229,
+  "labels": [
+   "prop:hilbert-adjoint"
+  ],
+  "sha256": "d5e6c4df2867e0b6c8ffa6545dc4224902b9228a253877bae46604eecece9dca",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.le_def",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Positive.lean",
+  "kind": "lemma",
+  "line": 478,
+  "labels": [
+   "def:positive-operator"
+  ],
+  "sha256": "6a1f9c650df498e7a911652662c043808c3e121f82c2e93c3889487ad1542dc1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.mem_invtSubmodule_adjoint_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "theorem",
+  "line": 496,
+  "labels": [
+   "prop:invariant-subspaces"
+  ],
+  "sha256": "95e4f03eb8782facf35c7501d554c2d2196171c2ca91755bc55b527ab2c4d91b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.nonneg_iff_isPositive",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Positive.lean",
+  "kind": "lemma",
+  "line": 485,
+  "labels": [
+   "prop:positive-spectrum"
+  ],
+  "sha256": "68ec075b356a5cbca527b9805ccde1cdbdc91e4a8583123edb3ac82d16960838",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.norm_abs",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Abs.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "prop:operator-absolute-value"
+  ],
+  "sha256": "67ead6d9779175fc8505802c585b05316532857956d709db81b0c524753988f6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.norm_abs_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Abs.lean",
+  "kind": "theorem",
+  "line": 99,
+  "labels": [
+   "prop:operator-absolute-value"
+  ],
+  "sha256": "f3d031f97064264b90def96d6c6a5d19739d624a2cdabd6d5dda5a11dec999c1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.norm_adjoint_comp_self",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "theorem",
+  "line": 281,
+  "labels": [
+   "prop:bh-cstar-algebra",
+   "prop:hilbert-adjoint"
+  ],
+  "sha256": "0bbd47910167715cf08165adfa8a1aa99e31364545b877aea1aad2f5b3cca7a6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.norm_eq_iInf_range_iff_adjoint_apply_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "theorem",
+  "line": 205,
+  "labels": [
+   "prop:least-squares"
+  ],
+  "sha256": "8dfcdf1e04a1b1c517fdb1ca8c6bf7ed86223ea553cd2401613ccdb220fb2ed8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.norm_eq_iSup_rayleighQuotient",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Rayleigh.lean",
+  "kind": "theorem",
+  "line": 120,
+  "labels": [
+   "prop:rayleigh-norm"
+  ],
+  "sha256": "ad18660a66593aa20be300698a8b77ff12a702e8cdd315fddc20e82af595419c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.norm_map_iff_adjoint_comp_self",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "theorem",
+  "line": 853,
+  "labels": [
+   "prop:isometries-unitaries"
+  ],
+  "sha256": "59fb7afde3f8251c4f0b5b19ba4e3c91e97478eab726759df427dceb496dbc9d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.norm_map_le_norm_iff_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Positive.lean",
+  "kind": "theorem",
+  "line": 516,
+  "labels": [
+   "prop:hilbert-positive-operators"
+  ],
+  "sha256": "9abb5d1c48c42323705902af1fa3f310a989e2d11dc9b08abef9747b47b0ca6f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.norm_map_le_norm_map_iff_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Positive.lean",
+  "kind": "theorem",
+  "line": 508,
+  "labels": [
+   "prop:hilbert-positive-operators"
+  ],
+  "sha256": "9ead1b0b68b443fdfa83eb6dbafacb52f7332f2a4cdf927e168a9ba1635c63f6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.opNorm_le_of_re_inner_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/LinearMap.lean",
+  "kind": "theorem",
+  "line": 412,
+  "labels": [
+   "lem:operator-norm-inner"
+  ],
+  "sha256": "a5306e6c390bc71825bb2a14e7b14dd66992fca9992ce668ace8f5e96e9c2fe6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.orthogonal_ker",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "theorem",
+  "line": 189,
+  "labels": [
+   "prop:hilbert-adjoint"
+  ],
+  "sha256": "6ef86278c0babf5ed58f07c799722e59eb3fbe7f94a3e5723251a9177fc412aa",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.orthogonal_mem_invtSubmodule",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "theorem",
+  "line": 489,
+  "labels": [
+   "prop:invariant-subspaces"
+  ],
+  "sha256": "b4c4e37211bab1b0f662e996ba4fd64346df293c45a398446057e366b99e0674",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.orthogonal_range",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "theorem",
+  "line": 199,
+  "labels": [
+   "prop:hilbert-adjoint"
+  ],
+  "sha256": "c09cc6d3f58caf9bdb3586054205b0c433dd9d90d1b98a431be530c918d00b82",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.rayleighQuotient",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Rayleigh.lean",
+  "kind": "abbrev",
+  "line": 56,
+  "labels": [
+   "prop:rayleigh-norm"
+  ],
+  "sha256": "1f23c11185a60b1796f8dee04e9db6a915fdc5e6097e80c60ca9e8fa93a96927",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.rayleighQuotient_le_norm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Rayleigh.lean",
+  "kind": "theorem",
+  "line": 112,
+  "labels": [
+   "prop:rayleigh-norm"
+  ],
+  "sha256": "af645a634774604b8064636f99b60db77049f6db955029c9c9d26031bbb85331",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.spectralRadius_eq_eNorm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Rayleigh.lean",
+  "kind": "theorem",
+  "line": 182,
+  "labels": [
+   "prop:rayleigh-norm"
+  ],
+  "sha256": "ec4eab8b37913d91879866461709e909e6ff0b733c374750ae3ffe5196be6e4c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.star_eq_adjoint",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "theorem",
+  "line": 272,
+  "labels": [
+   "def:hilbert-adjoint",
+   "prop:bh-cstar-algebra"
+  ],
+  "sha256": "7373201b6ae37b58905fcb2e23cf59ec31d2c6b253dee04aa82137921001970a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.tendsto_birkhoffAverage_orthogonalProjection",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/MeanErgodic.lean",
+  "kind": "theorem",
+  "line": 89,
+  "labels": [
+   "thm:mean-ergodic-hilbert"
+  ],
+  "sha256": "24c98b4208ee393cc8a52650c589dc0f739d8871f507feed00d1e9f1c43ba4d3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.toNormedAlgebra",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/Basic.lean",
+  "kind": "instance",
+  "line": 421,
+  "labels": [
+   "prop:bh-cstar-algebra"
+  ],
+  "sha256": "a558b90550d705879a284fbb58d426ad6a4661b08e1044087f200c1ace3de4b2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.toPMap_adjoint_eq_adjoint_toPMap_of_dense",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 211,
+  "labels": [
+   "prop:unbounded-adjoint-bounded"
+  ],
+  "sha256": "fa5bcca71f27156ff40ffe55496779c572c8e9d662c09ed907af05232580af31",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMapWOT.continuous_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/WeakOperatorTopology.lean",
+  "kind": "lemma",
+  "line": 71,
+  "labels": [
+   "prop:adjoint-wot-continuous"
+  ],
+  "sha256": "287c34be5f46e7a5206a061a595f0d25decadca903131d134c7ea1782b49c78f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMapWOT.star_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/WeakOperatorTopology.lean",
+  "kind": "lemma",
+  "line": 83,
+  "labels": [
+   "prop:adjoint-wot-continuous"
+  ],
+  "sha256": "2dead1b9391bde2390ce02d073b345ca55b89d691d4c7f4393fbd4ea68ded663",
   "group": 2,
   "review": "Mathlib"
  },
@@ -1074,6 +2045,19 @@
    "thm:lusin-souslin"
   ],
   "sha256": "fd9ebb9dc1c8ec0897ee21c2f4ed98975a0fd1ba4b4e897cb645d4e904734e7d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dense.eq_zero_of_inner_left",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Continuous.lean",
+  "kind": "theorem",
+  "line": 105,
+  "labels": [
+   "prop:orthogonality"
+  ],
+  "sha256": "b72cc13c6b157b5329811eef2bac386467957559051c53cd2e98188f43bcc7fe",
   "group": 2,
   "review": "Mathlib"
  },
@@ -2145,6 +3129,20 @@
   "review": "Mathlib"
  },
  {
+  "decl": "EuclideanSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "abbrev",
+  "line": 113,
+  "labels": [
+   "def:hilbert-sum",
+   "ex:hilbert-spaces"
+  ],
+  "sha256": "5a57e3a4f4a73d54fb9c746f8c650cfaf079c096ce99b631ee3b27541171a7fa",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Filter.HasBasis.iInter_mul_left_eq_closure",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Pointwise.lean",
@@ -2167,6 +3165,33 @@
    "prop:closures-in-groups"
   ],
   "sha256": "4bcf03607e9229b40711cbce06ca5db686fbf8dcc3e36aaed366075fe4c71e9a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FiniteDimensional.complete",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/FiniteDimension.lean",
+  "kind": "alias",
+  "line": 547,
+  "labels": [
+   "ex:hilbert-spaces",
+   "thm:orthonormal-basis-existence"
+  ],
+  "sha256": "c0bfd95a5d36931822bcf12493bcaa1f1f408a5a0fe3a4103c894aa5fe726510",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FiniteDimensional.completeSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/FiniteDimension.lean",
+  "kind": "theorem",
+  "line": 542,
+  "labels": [
+   "prop:adjoint-finite-dimensional"
+  ],
+  "sha256": "890ecb4218fec50abe446fb3ceb3230741616e9084a9b3f1e6ca5d676200c2f1",
   "group": 2,
   "review": "Mathlib"
  },
@@ -2938,6 +3963,194 @@
   "review": "Mathlib"
  },
  {
+  "decl": "HilbertBasis",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/l2Space.lean",
+  "kind": "structure",
+  "line": 376,
+  "labels": [
+   "def:orthonormal-basis",
+   "prop:hilbert-dimension"
+  ],
+  "sha256": "4796c01b8a47a9d981a54bf8b9438c0aa2a0e77097bcb55a718999efada9549e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HilbertBasis.dense_span",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/l2Space.lean",
+  "kind": "theorem",
+  "line": 452,
+  "labels": [
+   "thm:orthonormal-basis-characterisation"
+  ],
+  "sha256": "24e129cbe47957020e4a8deaed1bad7c6fc902a6772b9a4966713d51be04fa10",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HilbertBasis.hasSum_inner_mul_inner",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/l2Space.lean",
+  "kind": "theorem",
+  "line": 464,
+  "labels": [
+   "thm:orthonormal-basis-characterisation"
+  ],
+  "sha256": "a9948bc63b618b5f3686e82e7c88ab92bcf1445a46d13423e207b835fdfa1450",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HilbertBasis.hasSum_norm_inner_sq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/l2Space.lean",
+  "kind": "theorem",
+  "line": 480,
+  "labels": [
+   "thm:orthonormal-basis-characterisation",
+   "thm:orthonormal-sets"
+  ],
+  "sha256": "766d48d375f53ef72375932d1355f398171dcad39e0b87d145bf72f20e0297dd",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HilbertBasis.hasSum_orthogonalProjectionOnto",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/l2Space.lean",
+  "kind": "theorem",
+  "line": 562,
+  "labels": [
+   "thm:orthonormal-sets"
+  ],
+  "sha256": "b9c92d92b566822c192260f2d805b9411d32ea4c7e11ef58d3fcdd734d402cf8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HilbertBasis.hasSum_repr",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/l2Space.lean",
+  "kind": "theorem",
+  "line": 448,
+  "labels": [
+   "thm:orthonormal-basis-characterisation"
+  ],
+  "sha256": "51e59ea98099d13c671f50997341071a5695069c539dc118395892d1cb2340cf",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HilbertBasis.hasSum_repr_symm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/l2Space.lean",
+  "kind": "theorem",
+  "line": 431,
+  "labels": [
+   "thm:orthonormal-sets"
+  ],
+  "sha256": "7a2b2e1db7c053884e295c0984cf86bf481880e519b54e085f8e119f1a17f3b3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HilbertBasis.mk",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/l2Space.lean",
+  "kind": "def",
+  "line": 586,
+  "labels": [
+   "cor:separable-orthonormal-basis",
+   "def:orthonormal-basis",
+   "thm:orthonormal-basis-characterisation",
+   "thm:orthonormal-sets"
+  ],
+  "sha256": "65064cec2fbcdc9bb00f35758e11dbfed5660a334c700cad24a192adc8952e83",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HilbertBasis.mkOfOrthogonalEqBot",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/l2Space.lean",
+  "kind": "def",
+  "line": 602,
+  "labels": [
+   "thm:orthonormal-basis-characterisation"
+  ],
+  "sha256": "06cb4d9c2d04f5ae8c45e9f71f0aee63691cb57e6ea7302e209f2c7d10589208",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HilbertBasis.reindex",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/l2Space.lean",
+  "kind": "def",
+  "line": 653,
+  "labels": [
+   "prop:hilbert-dimension"
+  ],
+  "sha256": "8e80a01f5a33deab2a931c6cb2310a6e9375336acb66140744443cfab5ec0505",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HilbertBasis.repr_apply_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/l2Space.lean",
+  "kind": "theorem",
+  "line": 416,
+  "labels": [
+   "thm:orthonormal-basis-characterisation",
+   "thm:orthonormal-sets"
+  ],
+  "sha256": "94876614b106e8851a4b3d4e34eedf716633ef2526e398b7c9511865bc1447aa",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HilbertBasis.toSchauderBasis",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/l2Space.lean",
+  "kind": "def",
+  "line": 556,
+  "labels": [
+   "thm:orthonormal-basis-characterisation"
+  ],
+  "sha256": "441f9052c73b81728acbd10500b5d336af5530aaa6e71e6eb7af4133ab3f2a89",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HilbertBasis.toUnconditionalSchauderBasis",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/l2Space.lean",
+  "kind": "def",
+  "line": 543,
+  "labels": [
+   "thm:orthonormal-basis-characterisation"
+  ],
+  "sha256": "ae57e73a6f4ee50de5d9fc6a6d902c7b5d74444b2ea96b566ba7a5868a479f5b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HilbertSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Defs.lean",
+  "kind": "structure",
+  "line": 607,
+  "labels": [
+   "def:hilbert-space"
+  ],
+  "sha256": "f8a9ea05b6745df206871538ed41039286d50b21b3562c29802c2e132808f7a0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Homeomorph.inv",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/ContinuousInv.lean",
@@ -2973,6 +4186,570 @@
    "prop:translations"
   ],
   "sha256": "5e0712c2d2caac5993cd0518dc603da0bd1806c8d8945d8dec91095afa5ea6fd",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Defs.lean",
+  "kind": "class",
+  "line": 113,
+  "labels": [
+   "def:hilbert-space"
+  ],
+  "sha256": "3f9949a2c0ee4384e2e2dd7f1168df0d6b5bca1d6fb1f3f5f3b6b94e6179dc4e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductSpace.Core",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Defs.lean",
+  "kind": "structure",
+  "line": 158,
+  "labels": [
+   "def:hilbert-space"
+  ],
+  "sha256": "5eaf36d737c2c397b97e4038c8b53c9cb1a2199fd322de88f4bad9a58929976a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductSpace.Core.inner_mul_inner_self_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Defs.lean",
+  "kind": "theorem",
+  "line": 358,
+  "labels": [
+   "prop:cauchy-schwarz"
+  ],
+  "sha256": "b29e3631808a25211445bf7ae105fedeab09c438dc6fdd82a79ffe95307d4b8a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductSpace.Core.toNormedAddCommGroup",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Defs.lean",
+  "kind": "def",
+  "line": 476,
+  "labels": [
+   "prop:inner-product-norm"
+  ],
+  "sha256": "92518754fb3c0cc38e7b06ad4e508da82376cabc9ce0d8b484526040a8bbc7e1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductSpace.Core.toNormedSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Defs.lean",
+  "kind": "def",
+  "line": 423,
+  "labels": [
+   "prop:inner-product-norm"
+  ],
+  "sha256": "0df12e36486e5bf78ed7312a165519f6c8fa2fc44f09e670493b422619c9f3bf",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductSpace.Core.toSeminormedAddCommGroup",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Defs.lean",
+  "kind": "def",
+  "line": 403,
+  "labels": [
+   "prop:inner-product-norm"
+  ],
+  "sha256": "1310c8089dd4c9cbf68ba77e123ac63a0f5341d14cd8049562e86ca024604e01",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductSpace.adjoint_rankOne",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "lemma",
+  "line": 331,
+  "labels": [
+   "prop:rank-one-operators"
+  ],
+  "sha256": "f94eee752d0aaa53d89dd86794f698479246cc1d22b86a912393b7f9dd693b9d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductSpace.comp_rankOne",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/LinearMap.lean",
+  "kind": "lemma",
+  "line": 327,
+  "labels": [
+   "prop:rank-one-operators"
+  ],
+  "sha256": "272c85da652f4ac162ad2aca91af46638c943e3ddfb2cf4651a2bf3adbf66fee",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductSpace.continuousLinearMapOfBilin",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Dual.lean",
+  "kind": "def",
+  "line": 193,
+  "labels": [
+   "prop:bounded-sesquilinear-forms"
+  ],
+  "sha256": "4c764e56e7f825ae36fff8ec4ad5a69a4e6b848b03234d8b25900e59560e4a11",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductSpace.continuousLinearMapOfBilin_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Dual.lean",
+  "kind": "theorem",
+  "line": 205,
+  "labels": [
+   "prop:bounded-sesquilinear-forms"
+  ],
+  "sha256": "bae9fcfd19419e5e16e6069e52f190727072849386a619312d7525e492dbcff8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductSpace.gramSchmidt",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/GramSchmidtOrtho.lean",
+  "kind": "def",
+  "line": 51,
+  "labels": [
+   "thm:gram-schmidt"
+  ],
+  "sha256": "ccfd2886cf2f03cedd73815e41d9d59fed661eaf45ef5014752a9665617e8c33",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductSpace.gramSchmidtNormed_orthonormal",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/GramSchmidtOrtho.lean",
+  "kind": "theorem",
+  "line": 259,
+  "labels": [
+   "thm:gram-schmidt"
+  ],
+  "sha256": "9e3c342215e36dceb2be55983304d8b607648d44b23d250a028d0eec2c9c4b87",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductSpace.gramSchmidtNormed_orthonormal'",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/GramSchmidtOrtho.lean",
+  "kind": "theorem",
+  "line": 273,
+  "labels": [
+   "cor:separable-orthonormal-basis",
+   "thm:gram-schmidt"
+  ],
+  "sha256": "a4119f69491b54eb755008d591cf84b152280eafd1bc55e9918469b50fe169ed",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductSpace.gramSchmidt_def''",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/GramSchmidtOrtho.lean",
+  "kind": "theorem",
+  "line": 65,
+  "labels": [
+   "thm:gram-schmidt"
+  ],
+  "sha256": "6a3b8ed8efa63fc715db1191418aa2ef17560372d4bd246efe8f259a9ff8d362",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductSpace.gramSchmidt_ne_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/GramSchmidtOrtho.lean",
+  "kind": "theorem",
+  "line": 208,
+  "labels": [
+   "thm:gram-schmidt"
+  ],
+  "sha256": "bff1e28bb47bcb690236f86c581b1ba8435c5ad0915cfc8d4d28e7102e84668f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductSpace.gramSchmidt_of_orthogonal",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/GramSchmidtOrtho.lean",
+  "kind": "theorem",
+  "line": 167,
+  "labels": [
+   "thm:gram-schmidt"
+  ],
+  "sha256": "d9d1c3b27c06101b1d9bb75cba7ab88c55f929f186a3aeba5b7e29e4c77c5019",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductSpace.gramSchmidt_orthogonal",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/GramSchmidtOrtho.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "thm:gram-schmidt"
+  ],
+  "sha256": "bf2ad3d17d87750ec5be4e726a7455c1f68e39292fa533f50c46a45319f9c88e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductSpace.inner_left_rankOne_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/LinearMap.lean",
+  "kind": "lemma",
+  "line": 343,
+  "labels": [
+   "prop:rank-one-operators"
+  ],
+  "sha256": "78eee707b4a7a324fecf79eefaf6560383a023f30880c7589985a08b4eb8ed1a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductSpace.isIdempotentElem_rankOne_self_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/LinearMap.lean",
+  "kind": "theorem",
+  "line": 362,
+  "labels": [
+   "prop:rank-one-operators"
+  ],
+  "sha256": "eb907bfa5054eedb5166bac9d34d9e01fa26e5a41c8c0213c41218cfbc0822b4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductSpace.isPositive_rankOne_self",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Positive.lean",
+  "kind": "lemma",
+  "line": 571,
+  "labels": [
+   "prop:hilbert-positive-operators"
+  ],
+  "sha256": "9c9432f794fc8a695db4325c532ed9b858469f337b91a850d870ceb3353e3c72",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductSpace.isStarProjection_rankOne_self",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "theorem",
+  "line": 485,
+  "labels": [
+   "prop:projections"
+  ],
+  "sha256": "3531c21e25e5fab982eae168c2e66be708d967e1856ac83487d9c8f221934e1a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductSpace.isSymmetric_rankOne_self",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Symmetric.lean",
+  "kind": "theorem",
+  "line": 227,
+  "labels": [
+   "prop:rank-one-operators"
+  ],
+  "sha256": "f944b77c1db59c5bb860f9757d5b6458dbc6710d3a0368c6a5e8f090cd1f3d45",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductSpace.norm_rankOne",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/LinearMap.lean",
+  "kind": "theorem",
+  "line": 312,
+  "labels": [
+   "prop:rank-one-operators"
+  ],
+  "sha256": "5d732fce810f8989e5be3f995f5eb9dcfa40cac9c5519252ee45025829bd7b22",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductSpace.ofCore",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Defs.lean",
+  "kind": "def",
+  "line": 575,
+  "labels": [
+   "prop:inner-product-norm"
+  ],
+  "sha256": "430cb090a86eb0eaf8e30ccc9da85029023bbf8bb9eaadbaa5763ade127d7bc8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductSpace.ofNorm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/OfNorm.lean",
+  "kind": "def",
+  "line": 206,
+  "labels": [
+   "thm:jordan-von-neumann"
+  ],
+  "sha256": "724a9ce938c62efee6b65364bd34870ad85138d1acafc158b71075f6a51d2bc8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductSpace.rankOne",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/LinearMap.lean",
+  "kind": "def",
+  "line": 302,
+  "labels": [
+   "def:rank-one-kernel",
+   "def:rank-one-operator"
+  ],
+  "sha256": "3103f495a9b6ebbdca4991f656a7f700c418aeba4dada096154eaac8554d0604",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductSpace.rankOne_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "lemma",
+  "line": 335,
+  "labels": [
+   "prop:rank-one-operators"
+  ],
+  "sha256": "88165f1a7dfb0680c0b23e55d6c636d8f3ea39c9f875a86f838aee35b3528e2c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductSpace.rankOne_comp_rankOne",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/LinearMap.lean",
+  "kind": "lemma",
+  "line": 339,
+  "labels": [
+   "prop:rank-one-operators"
+  ],
+  "sha256": "6eaee1719621be7bfdb51e06f5733be23941fe4f676c3170d5060a07195b7c5d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductSpace.rankOne_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/LinearMap.lean",
+  "kind": "theorem",
+  "line": 355,
+  "labels": [
+   "prop:rank-one-operators"
+  ],
+  "sha256": "47cafd9d6aff2b6432650ca1a309a9e201b080ac3e901514ba480dc43fc3a40d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductSpace.rclikeToReal",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Basic.lean",
+  "kind": "abbrev",
+  "line": 972,
+  "labels": [
+   "ex:uniformly-convex-spaces"
+  ],
+  "sha256": "e656d4f593dd2eaed72d88abd8352b39c6bd68819aedb8e55306eeaf21066806",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductSpace.span_gramSchmidt",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/GramSchmidtOrtho.lean",
+  "kind": "theorem",
+  "line": 160,
+  "labels": [
+   "cor:separable-orthonormal-basis",
+   "thm:gram-schmidt"
+  ],
+  "sha256": "f349af31ed4417306b96a017b657de6f2527359349e2bf12fceda2519daff617",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductSpace.span_gramSchmidtNormed",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/GramSchmidtOrtho.lean",
+  "kind": "theorem",
+  "line": 282,
+  "labels": [
+   "thm:gram-schmidt"
+  ],
+  "sha256": "5a15fe14f7eaab7e13bb71d32f44f09e05d1298da253902255e7c3537cba815c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductSpace.span_gramSchmidtNormed_range",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/GramSchmidtOrtho.lean",
+  "kind": "theorem",
+  "line": 294,
+  "labels": [
+   "cor:separable-orthonormal-basis"
+  ],
+  "sha256": "d2ce39c9d93ca735e91e59061db97eb6a2a06f39de4fe11d7991ff0155207fb1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductSpace.span_gramSchmidt_Iic",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/GramSchmidtOrtho.lean",
+  "kind": "theorem",
+  "line": 147,
+  "labels": [
+   "thm:gram-schmidt"
+  ],
+  "sha256": "28b27a4f318e0584101b600fb02ddb83bcc1ffa0b7a349a3a1c69515deb9a2dc",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductSpace.toDual",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Dual.lean",
+  "kind": "def",
+  "line": 136,
+  "labels": [
+   "prop:banach-hilbert-adjoint",
+   "thm:lax-milgram",
+   "thm:riesz-frechet"
+  ],
+  "sha256": "17630b3f2f2ae1677bdfcf5bcfaf183717f60b782caeaf809a62e953bbe1c683",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductSpace.toDualMap",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Dual.lean",
+  "kind": "def",
+  "line": 67,
+  "labels": [
+   "thm:riesz-frechet"
+  ],
+  "sha256": "19f2ef1e56b7b59dd2b7901a43e2e19494afeb9350ddde3fb8d5ad4b5e7ea663",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductSpace.toDual_apply_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Dual.lean",
+  "kind": "theorem",
+  "line": 175,
+  "labels": [
+   "thm:riesz-frechet"
+  ],
+  "sha256": "c977a7bc56f907007c01657b9efc3c34862bed8f156a8ea4ac69f428282376a7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductSpace.toDual_symm_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Dual.lean",
+  "kind": "theorem",
+  "line": 178,
+  "labels": [
+   "thm:riesz-frechet"
+  ],
+  "sha256": "2cd5d76e1f590a89736f235dd65387af73aa03f33d7f0066b046f7645a05c553",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductSpace.toUniformConvexSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Convex.lean",
+  "kind": "instance",
+  "line": 35,
+  "labels": [
+   "ex:uniformly-convex-spaces"
+  ],
+  "sha256": "5f57c5a0c4b69c9c9a55464d6c6b95ecc6f94ffc29c9935643b3bc885220d5ca",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductSpace.trace_rankOne",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Trace.lean",
+  "kind": "lemma",
+  "line": 51,
+  "labels": [
+   "cor:spectral-invariants"
+  ],
+  "sha256": "4e068269b09eb7c994591ef58c5eb932d79103a4aa02e4fa1d6d1589f9073437",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductSpace.unique_continuousLinearMapOfBilin",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Dual.lean",
+  "kind": "theorem",
+  "line": 208,
+  "labels": [
+   "prop:bounded-sesquilinear-forms"
+  ],
+  "sha256": "d07ed4479431de7b633eb6973a1c6e3c39c9a2946d7d2597175c0eca6b7fa760",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductSpaceable.to_uniformConvexSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/OfNorm.lean",
+  "kind": "instance",
+  "line": 235,
+  "labels": [
+   "ex:uniformly-convex-spaces"
+  ],
+  "sha256": "ae5375646ff9f0b7dcb3644fb048624dbd407747008366960a42f02b6ceabbea",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsClosed.completeSpace_coe",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/UniformEmbedding.lean",
+  "kind": "instance",
+  "line": 323,
+  "labels": [
+   "ex:hilbert-spaces"
+  ],
+  "sha256": "408a472ebf6ee7e39d891a4be9463253ed5f0d8bbc28b555ebb65f440f31509f",
   "group": 2,
   "review": "Mathlib"
  },
@@ -3078,6 +4855,72 @@
    "prop:polish-operations"
   ],
   "sha256": "d6483bdea726efd5b519fd43ce0d665698a6c61509fdf779e5664d929440852a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsClosed.submodule_topologicalClosure_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/Basic.lean",
+  "kind": "theorem",
+  "line": 201,
+  "labels": [
+   "prop:closure",
+   "prop:symmetric-operators"
+  ],
+  "sha256": "eb301f0baf6c05448f95c7ece8a911b04b2cc59fe63dec692e4aa3c4d904f00c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCoercive",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/NormedSpace.lean",
+  "kind": "def",
+  "line": 339,
+  "labels": [
+   "thm:lax-milgram"
+  ],
+  "sha256": "09dbb8aca237bd595244b4bce1e11c234edc91793bee02691bb41702dd73af8a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCoercive.continuousLinearEquivOfBilin",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/LaxMilgram.lean",
+  "kind": "def",
+  "line": 105,
+  "labels": [
+   "thm:lax-milgram"
+  ],
+  "sha256": "03e30a6bdbb56502a954dba1667b68838d7a2874b4d47df970187fe0b843c67c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCoercive.continuousLinearEquivOfBilin_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/LaxMilgram.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "thm:lax-milgram"
+  ],
+  "sha256": "a8bf2b5bf3d4742f692accbbbf289bf385951bb3c09cf61ae7b3571c3604bffb",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCoercive.unique_continuousLinearEquivOfBilin",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/LaxMilgram.lean",
+  "kind": "theorem",
+  "line": 113,
+  "labels": [
+   "thm:lax-milgram"
+  ],
+  "sha256": "3fe74ad533bc765ebe48a892fd908fc2108f45c051843d26c3e3253b7b44fb02",
   "group": 2,
   "review": "Mathlib"
  },
@@ -3403,6 +5246,32 @@
    "prop:gdelta-operations"
   ],
   "sha256": "ed042d3371f142967460ccf8515e16bdb502da0900482e1c700ba5a58c6cf299",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsHilbertSum.linearIsometryEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/l2Space.lean",
+  "kind": "def",
+  "line": 297,
+  "labels": [
+   "prop:orthogonal-family"
+  ],
+  "sha256": "a6cfc594e671de2c5cd721d336e9d5fb4cbe23450aa0fa166df69896ecc4a910",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsHilbertSum.mkInternal",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/l2Space.lean",
+  "kind": "theorem",
+  "line": 287,
+  "labels": [
+   "prop:orthogonal-family"
+  ],
+  "sha256": "a874630a1896060465e1a7be24c621cb0e2028d0773d26bfdb072f16d2b19681",
   "group": 2,
   "review": "Mathlib"
  },
@@ -3954,6 +5823,112 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsSelfAdjoint",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Star/SelfAdjoint.lean",
+  "kind": "def",
+  "line": 54,
+  "labels": [
+   "def:self-adjoint-operator",
+   "def:unbounded-self-adjoint"
+  ],
+  "sha256": "fd7caf69dd566d9f3136650c1ad4141d77d49102604e51e3f90afb18129e5a3a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsSelfAdjoint.adjoint_conj",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "theorem",
+  "line": 378,
+  "labels": [
+   "prop:self-adjoint-symmetric"
+  ],
+  "sha256": "56a1197fde4f01dde89f9de6cb8fe500cda05ceafe4e7a481a56c5312515dc6b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsSelfAdjoint.conj_adjoint",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "theorem",
+  "line": 371,
+  "labels": [
+   "prop:self-adjoint-symmetric"
+  ],
+  "sha256": "43c0a7328c897e3e54183da201dfee2d22219c6f3cf294a4d9ea2a9d5b543ffe",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsSelfAdjoint.dense_domain",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 240,
+  "labels": [
+   "def:unbounded-self-adjoint",
+   "prop:self-adjoint-closed"
+  ],
+  "sha256": "a8f2be70025b8feaadf17c8517f7c1d95822b722e32a66c5bc03ae1c6fbf9675",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsSelfAdjoint.hasEigenvector_of_isMaxOn",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Rayleigh.lean",
+  "kind": "theorem",
+  "line": 278,
+  "labels": [
+   "thm:rayleigh-quotient"
+  ],
+  "sha256": "77ffa17f1d275122365ff28227f3d8fedac8e703056e50ee956c809b36516921",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsSelfAdjoint.hasEigenvector_of_isMinOn",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Rayleigh.lean",
+  "kind": "theorem",
+  "line": 297,
+  "labels": [
+   "thm:rayleigh-quotient"
+  ],
+  "sha256": "cd5bdc449df5bf0656e5ac084613a0f45988ad02dedc19e0a05d6e02bcc2396d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsSelfAdjoint.isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 339,
+  "labels": [
+   "prop:self-adjoint-closed"
+  ],
+  "sha256": "8b73d922e9c60fd49efe8293abfc940dcc96d52cc664d0dbdef1101a0c94a22a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsSelfAdjoint.mem_spectrum_eq_re",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/Spectrum.lean",
+  "kind": "theorem",
+  "line": 178,
+  "labels": [
+   "prop:positive-spectrum"
+  ],
+  "sha256": "82f86a7387d8cb5a67bceeeb5e26bcb32306d34565d0eb6c841e91e8c6f9b169",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsSemisimpleRing",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/SimpleModule/Basic.lean",
@@ -3989,6 +5964,32 @@
    "thm:wedderburn-artin"
   ],
   "sha256": "847791409de8df48cfed2e228c98e958f6ad33b66c53d99f9f989a0de63a38b2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsStarNormal",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Star/SelfAdjoint.lean",
+  "kind": "class",
+  "line": 59,
+  "labels": [
+   "def:self-adjoint-operator"
+  ],
+  "sha256": "9980bfd5821c55f9c2b6c7da7a00d71982325f42c93a2c517d0586ac16e2588e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsStarProjection",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Star/StarProjection.lean",
+  "kind": "structure",
+  "line": 29,
+  "labels": [
+   "def:self-adjoint-operator"
+  ],
+  "sha256": "34abf378ea7555d7cbbf47636599660826b21f74e1ca65d67c736201b3312be1",
   "group": 2,
   "review": "Mathlib"
  },
@@ -4283,6 +6284,684 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LinearIsometry",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/LinearIsometry.lean",
+  "kind": "structure",
+  "line": 47,
+  "labels": [
+   "def:self-adjoint-operator"
+  ],
+  "sha256": "cc0c9584b0bc1acfe5a35dd3587af613d6bd217f60da0cfdec5f57255f26975b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearIsometry.inner_map_map",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/LinearMap.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "prop:orthogonal-family",
+   "prop:polarization"
+  ],
+  "sha256": "def27e7ccf4fe5ecbad43e0250616d4d7327049e055f935ee232e8c4a64fed23",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearIsometryEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/LinearIsometry.lean",
+  "kind": "structure",
+  "line": 438,
+  "labels": [
+   "def:self-adjoint-operator"
+  ],
+  "sha256": "e0f5e94fe815262613f13113a82d2475ad35ce3835adcfb6e07d0b313001c889",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearIsometryEquiv.adjoint_eq_symm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "lemma",
+  "line": 862,
+  "labels": [
+   "prop:isometries-unitaries"
+  ],
+  "sha256": "ab8864a07583a6280496aaeba025288132bd03a84c1cef1c3cd583e76c7fa3e4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearIsometryEquiv.conjStarAlgEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "def",
+  "line": 905,
+  "labels": [
+   "prop:unitary-conjugation"
+  ],
+  "sha256": "07527062c354efcd26ffcf9661706b127f0de0277cfa5135dcdef06c30b78ad0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearIsometryEquiv.conjStarAlgEquiv_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "lemma",
+  "line": 915,
+  "labels": [
+   "prop:unitary-conjugation"
+  ],
+  "sha256": "f961d9d0f355c15b3994a4e087a858578416b1da099db0fcfc3ca58392fff2a6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearIsometryEquiv.conjStarAlgEquiv_ext_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "theorem",
+  "line": 928,
+  "labels": [
+   "prop:unitary-conjugation"
+  ],
+  "sha256": "1ca7cd584606b9145a6ee3b7b5bfba5290a5ed03e1bbf197b5e21f481d55fcc9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearIsometryEquiv.inner_map_map",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/LinearMap.lean",
+  "kind": "theorem",
+  "line": 116,
+  "labels": [
+   "prop:orthogonal-decomposition"
+  ],
+  "sha256": "27d97d703dc5b983aebd7c7b35cc818a0a63a62bb1039952071a6695e583749b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearIsometryEquiv.symm_conjStarAlgEquiv_apply_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "theorem",
+  "line": 912,
+  "labels": [
+   "prop:unitary-conjugation"
+  ],
+  "sha256": "ba8c577662d1f386cd715fd1a2c51c26bc214c9e2fa9dee040f4610371597a3d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsPositive",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Positive.lean",
+  "kind": "def",
+  "line": 61,
+  "labels": [
+   "def:positive-operator"
+  ],
+  "sha256": "686b55a243ad98c4560ed0282ee4f1839c8cd4ff5101a30ec5e2aa3883fd4bac",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsPositive.add",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Positive.lean",
+  "kind": "theorem",
+  "line": 126,
+  "labels": [
+   "prop:hilbert-positive-operators"
+  ],
+  "sha256": "d96b0fe01d4ef8c7e71c4893994bc547472824bee05a258cadefc5f6e6caa691",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsPositive.isPositive_smul_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Positive.lean",
+  "kind": "theorem",
+  "line": 150,
+  "labels": [
+   "prop:hilbert-positive-operators"
+  ],
+  "sha256": "7b3e5cf1775b1eee75cf8962cf53fb9d03eabcedfcaf5b188685b10009dec7ba",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsPositive.nonneg_eigenvalues",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Positive.lean",
+  "kind": "theorem",
+  "line": 157,
+  "labels": [
+   "cor:spectral-invariants"
+  ],
+  "sha256": "c7acdb09ab960804b4aa4bed3394c0cc32a28e6c54d0d27b5bef9a9fc1c93a31",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsPositive.smul_of_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Positive.lean",
+  "kind": "theorem",
+  "line": 142,
+  "labels": [
+   "prop:hilbert-positive-operators"
+  ],
+  "sha256": "9900aad588c76680654630ac6e39621b887589dddf573089a63e73e2a35700e6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsPositive.toLinearMap_symm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Positive.lean",
+  "kind": "theorem",
+  "line": 562,
+  "labels": [
+   "prop:hilbert-positive-operators"
+  ],
+  "sha256": "bca1d318779c1e97ee55113e4b2e412fc4674a44d722de76a5c25cb5328294dd",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsPositive.trace_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Positive.lean",
+  "kind": "theorem",
+  "line": 250,
+  "labels": [
+   "cor:spectral-invariants"
+  ],
+  "sha256": "3487a1591841cad94f8d02f80e6dbd438c4c701ab4c6b2080b69800327042cba",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsSymmetric",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Symmetric.lean",
+  "kind": "def",
+  "line": 58,
+  "labels": [
+   "def:self-adjoint-operator"
+  ],
+  "sha256": "94273f6596a81d8ea3b52e99bbafde42400c42f954d7fc66134f0453cb475c07",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsSymmetric.apply_eigenvectorBasis",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Spectrum.lean",
+  "kind": "theorem",
+  "line": 318,
+  "labels": [
+   "thm:finite-dimensional-spectral-theorem"
+  ],
+  "sha256": "d9ecd3938ce980f2c43b0161b1dfe3ca0a369032759f0c1edf8f34b73a44fee4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsSymmetric.card_filter_eigenvalues_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Spectrum.lean",
+  "kind": "theorem",
+  "line": 286,
+  "labels": [
+   "thm:finite-dimensional-spectral-theorem"
+  ],
+  "sha256": "0487d69e5929000a350b01b5a110b1b158dd4bad0d130728b6fd96ed1ff6fe7d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsSymmetric.charpoly_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Spectrum.lean",
+  "kind": "theorem",
+  "line": 349,
+  "labels": [
+   "cor:spectral-invariants"
+  ],
+  "sha256": "101cb3f8544a1d42cc9239f30eb4d130bae983dd7d3ebffb98dac12c0716313e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsSymmetric.conj_eigenvalue_eq_self",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Spectrum.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "prop:self-adjoint-eigenvalues"
+  ],
+  "sha256": "d93a64fb8fe92074d9ccff32f99ce7368f8fb3d2ac79d4a09a9fcd81f00c3c79",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsSymmetric.continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Symmetric.lean",
+  "kind": "theorem",
+  "line": 255,
+  "labels": [
+   "thm:hellinger-toeplitz"
+  ],
+  "sha256": "57726c051d94a7962e63bcde24c71b202eca69a0e014f033d45a0cc9b4234e4e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsSymmetric.det_eq_prod_eigenvalues",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Spectrum.lean",
+  "kind": "theorem",
+  "line": 383,
+  "labels": [
+   "cor:spectral-invariants"
+  ],
+  "sha256": "8bb1c0dfbe79c1cce53c551002c806a1964257027b3a31614ca387611dcc6798",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsSymmetric.diagonalization_apply_self_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Spectrum.lean",
+  "kind": "theorem",
+  "line": 191,
+  "labels": [
+   "thm:finite-dimensional-spectral-theorem"
+  ],
+  "sha256": "238007f3535d0539a019af6e8bd7aa23426553fa5817bb6fb208f71dfc5a9373",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsSymmetric.directSum_isInternal_of_pairwise_commute",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/JointEigenspace.lean",
+  "kind": "theorem",
+  "line": 136,
+  "labels": [
+   "thm:simultaneous-diagonalisation"
+  ],
+  "sha256": "92fe6959fb1bb3ed615358fd1bf74965fc8430212edc8992949d9046db7ae1db",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsSymmetric.direct_sum_isInternal",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Spectrum.lean",
+  "kind": "theorem",
+  "line": 168,
+  "labels": [
+   "thm:finite-dimensional-spectral-theorem"
+  ],
+  "sha256": "cb5a66a662f07fedf60372b9d89d5cd555c6880dffed9764f860d265a8aaf1ab",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsSymmetric.eigenvalues",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Spectrum.lean",
+  "kind": "def",
+  "line": 276,
+  "labels": [
+   "thm:finite-dimensional-spectral-theorem"
+  ],
+  "sha256": "3dac0cdfcf55cc564e58c4c204d73b8efaab2687af1dc5bdac54a28983d52c6a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsSymmetric.eigenvalues_antitone",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Spectrum.lean",
+  "kind": "theorem",
+  "line": 308,
+  "labels": [
+   "thm:finite-dimensional-spectral-theorem"
+  ],
+  "sha256": "fbde182892187478e253a78fb7b476a3eae40e4b20ab2a738733ed0552b0873b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsSymmetric.eigenvectorBasis",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Spectrum.lean",
+  "kind": "def",
+  "line": 296,
+  "labels": [
+   "thm:finite-dimensional-spectral-theorem"
+  ],
+  "sha256": "a9267e9d6d4f570b9b2785e025789e3b9c1dcabcef49c3ebdecd7b30debc132d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsSymmetric.eigenvectorBasis_apply_self_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Spectrum.lean",
+  "kind": "theorem",
+  "line": 325,
+  "labels": [
+   "thm:finite-dimensional-spectral-theorem"
+  ],
+  "sha256": "b4403daca3f4ea59bb51db7f335761d500a0ddc7097034d0a71071cfec451c91",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsSymmetric.exists_eigenvalues_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Spectrum.lean",
+  "kind": "theorem",
+  "line": 280,
+  "labels": [
+   "thm:finite-dimensional-spectral-theorem"
+  ],
+  "sha256": "ee4b3df6e3cc38d648f4d1151505f363fb1e1542bf8b9256b13f48eaa68551b0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsSymmetric.hasEigenvalue_eigenvalues",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Spectrum.lean",
+  "kind": "theorem",
+  "line": 313,
+  "labels": [
+   "thm:finite-dimensional-spectral-theorem"
+  ],
+  "sha256": "a351f0ad24460c525b0e2376f3fec09968f1057703550d4fe74387381e64516a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsSymmetric.hasEigenvalue_iInf_of_finiteDimensional",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Rayleigh.lean",
+  "kind": "theorem",
+  "line": 346,
+  "labels": [
+   "thm:rayleigh-quotient"
+  ],
+  "sha256": "3f829eefb3d128c1c491e3acd20ef5f4f517734d2ed60b5cc4a9ee6b40e7bdb5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsSymmetric.hasEigenvalue_iSup_of_finiteDimensional",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Rayleigh.lean",
+  "kind": "theorem",
+  "line": 327,
+  "labels": [
+   "thm:rayleigh-quotient"
+  ],
+  "sha256": "da2308cce868357e0f3abbf136579163d983530b7408fd1b38a1824b0b1d5b93",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsSymmetric.iSup_iInf_eq_top_of_commute",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/JointEigenspace.lean",
+  "kind": "theorem",
+  "line": 121,
+  "labels": [
+   "thm:simultaneous-diagonalisation"
+  ],
+  "sha256": "c16b2022a9cd35325d752d011f414a1de6e16a14ee67b0a2f376374ee66978be",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsSymmetric.inner_map_polarization",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Symmetric.lean",
+  "kind": "theorem",
+  "line": 199,
+  "labels": [
+   "prop:quadratic-form"
+  ],
+  "sha256": "4464d25f325c816f864286169e7a5bc5b4fa561041d66d4654ffa9c20e0afa16",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsSymmetric.inner_map_self_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Symmetric.lean",
+  "kind": "theorem",
+  "line": 272,
+  "labels": [
+   "prop:quadratic-form"
+  ],
+  "sha256": "cbe0d79c7e0a2b846b680b2cf88921e0f2b76a50ab2c7bb2f6e480651e5660b4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsSymmetric.invariant_orthogonalComplement_eigenspace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Spectrum.lean",
+  "kind": "theorem",
+  "line": 86,
+  "labels": [
+   "prop:self-adjoint-eigenvalues"
+  ],
+  "sha256": "f234e5beabf81b39a8ff0bc3200d95dc3d36f1925e393b6c4b6015db8848c4e4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsSymmetric.isFinitelySemisimple",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Semisimple.lean",
+  "kind": "theorem",
+  "line": 37,
+  "labels": [
+   "prop:invariant-subspaces"
+  ],
+  "sha256": "61aed8dc7c17179b4d09dbfd70d668cc0b907d8728f27599acf66a889a679fe7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsSymmetric.orthogonalComplement_iSup_eigenspaces",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Spectrum.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "prop:self-adjoint-eigenvalues"
+  ],
+  "sha256": "1836813bc2f45c6dfeb86d0c260767baf092a9096386f2f833c864f936083c59",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsSymmetric.orthogonalComplement_iSup_eigenspaces_eq_bot",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Spectrum.lean",
+  "kind": "theorem",
+  "line": 137,
+  "labels": [
+   "thm:finite-dimensional-spectral-theorem"
+  ],
+  "sha256": "a182a8e3993438e0eeeb87da3805f037c65084b51e5293e1658045d68f9ada76",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsSymmetric.orthogonalComplement_iSup_eigenspaces_invariant",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Spectrum.lean",
+  "kind": "theorem",
+  "line": 117,
+  "labels": [
+   "prop:self-adjoint-eigenvalues"
+  ],
+  "sha256": "c67fffe437b7cb0623d17a9e6eb6e09ce33595650aecaf61610565f9c2319bb1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsSymmetric.orthogonalComplement_mem_invtSubmodule",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Semisimple.lean",
+  "kind": "lemma",
+  "line": 32,
+  "labels": [
+   "prop:invariant-subspaces"
+  ],
+  "sha256": "3034591e63e70aa834f8cfad649c8fe829efc41e65c625d57d42441aa551c388",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsSymmetric.orthogonalFamily_eigenspaces",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Spectrum.lean",
+  "kind": "theorem",
+  "line": 100,
+  "labels": [
+   "prop:self-adjoint-eigenvalues",
+   "thm:finite-dimensional-spectral-theorem"
+  ],
+  "sha256": "2160689f0b576ce44478f367617b7f9726dece6764ade2879dda0d0fb20eac1e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsSymmetric.orthogonalFamily_iInf_eigenspaces",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/JointEigenspace.lean",
+  "kind": "theorem",
+  "line": 72,
+  "labels": [
+   "thm:simultaneous-diagonalisation"
+  ],
+  "sha256": "430572c8f2ca6e5cbbb159494a8afa17ea0a4c223f1d50590bcf6187d1abaf9f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsSymmetric.toMatrix_eigenvectorBasis",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Spectrum.lean",
+  "kind": "theorem",
+  "line": 341,
+  "labels": [
+   "thm:finite-dimensional-spectral-theorem"
+  ],
+  "sha256": "f94d307cf1d041573a35788bb5d0195ee84e9f0e26f11c5f1fac41c3a347b6f0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsSymmetric.toSelfAdjoint",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "def",
+  "line": 531,
+  "labels": [
+   "thm:hellinger-toeplitz"
+  ],
+  "sha256": "b0612c37bf31aa26abb265f06537d6570fc260703614d6656e3a96ecb6cf77c5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsSymmetric.trace_eq_sum_eigenvalues",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Trace.lean",
+  "kind": "lemma",
+  "line": 40,
+  "labels": [
+   "cor:spectral-invariants"
+  ],
+  "sha256": "8f16e1360330d2953f1bc3d112281899abf35309ac9a74c6d7f9e45a3b6ca2ed",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsSymmetricProjection.sub_of_range_le_range",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Symmetric.lean",
+  "kind": "theorem",
+  "line": 358,
+  "labels": [
+   "prop:projections"
+  ],
+  "sha256": "84ea202b6cbb70d094ea0185e85117953b5b097086d644085211cf5ed69f5162",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.adjoint",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "def",
+  "line": 549,
+  "labels": [
+   "prop:adjoint-finite-dimensional"
+  ],
+  "sha256": "a9f149f579161e13e5cb1fd0a2237186ba553c9b72322c8886ca185b95f2ca52",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.adjoint_toContinuousLinearMap",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "theorem",
+  "line": 565,
+  "labels": [
+   "prop:adjoint-finite-dimensional"
+  ],
+  "sha256": "6564f0eb7bdff89abfd25360ca019ad493b69c9633a93cfcd33230a65450f030",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.card_support_singularValues",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/SingularValues.lean",
+  "kind": "theorem",
+  "line": 174,
+  "labels": [
+   "prop:singular-values"
+  ],
+  "sha256": "e61d0100c2158994307b149017ad4749dacab97f816f3275e982f233570cf9a3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LinearMap.continuous_of_isClosed_graph",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Operator/Banach.lean",
@@ -4292,6 +6971,1325 @@
    "thm:closed-graph"
   ],
   "sha256": "4cfc92419c1cbd43e19ac7b4591e13adf25ba673cf34cd0cd5a8ec8bdcfd5af3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.eq_adjoint_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "theorem",
+  "line": 615,
+  "labels": [
+   "prop:adjoint-finite-dimensional"
+  ],
+  "sha256": "e525016ea47ff9d676c8b5de6f0c614956df8a3965800c2216f9bb0bcda13293",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.finrank_range_adjoint",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "theorem",
+  "line": 680,
+  "labels": [
+   "prop:adjoint-finite-dimensional"
+  ],
+  "sha256": "928ef2d1fce5a8013e36956d7a7ff8c383f4ca7aa1c6701a7df1dd84336e8180",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.hasEigenvalue_adjoint_comp_self_sq_singularValues",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/SingularValues.lean",
+  "kind": "theorem",
+  "line": 137,
+  "labels": [
+   "prop:singular-values"
+  ],
+  "sha256": "e5f2148a39c9c1cea823d9a4101c0456c2ca6b9e8df16c6f907f5ea6d8084264",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.injective_iff_forall_lt_finrank_singularValues_pos",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/SingularValues.lean",
+  "kind": "theorem",
+  "line": 156,
+  "labels": [
+   "prop:singular-values"
+  ],
+  "sha256": "852a8877f5695d75c6fd4c76685ed0da770ab5a16e63d5a762bbfab4180d9bf9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.instIsOrderedModule",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Positive.lean",
+  "kind": "instance",
+  "line": 188,
+  "labels": [
+   "prop:hilbert-positive-operators"
+  ],
+  "sha256": "d84819b88bdd36e6e2c63aa87e66622184816db126f7f349204654642c9c8554",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.instLoewnerPartialOrder",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Positive.lean",
+  "kind": "instance",
+  "line": 168,
+  "labels": [
+   "def:positive-operator",
+   "prop:hilbert-positive-operators"
+  ],
+  "sha256": "39552080ce519e2950a1f34bb169ebffbecd1a58201282efa76f19b239e793cf",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.isPositive_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Positive.lean",
+  "kind": "theorem",
+  "line": 92,
+  "labels": [
+   "def:positive-operator"
+  ],
+  "sha256": "42485538a1232b3746921babe9dabe23efe03cab4a9c17d3b46e147f31bf9171",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.isPositive_iff_complex",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Positive.lean",
+  "kind": "theorem",
+  "line": 79,
+  "labels": [
+   "prop:hilbert-positive-operators"
+  ],
+  "sha256": "235d9549317a768a4ccaaead8e626e01468ebdd0735aff2a269e6db9384f225e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.isPositive_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Positive.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "prop:hilbert-positive-operators"
+  ],
+  "sha256": "5faeac6c039b81c3243ca73dad2ffa9c2bddc72f0f45c3c18bd6402a0071698a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.isPositive_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Positive.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "prop:hilbert-positive-operators"
+  ],
+  "sha256": "25dfafd428450d9abb20deced61a1cdd8ef57755c202d3c6b3da81787addf84e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.isSymmetricProjection_iff_eq_coe_starProjection_range",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean",
+  "kind": "theorem",
+  "line": 684,
+  "labels": [
+   "prop:orthogonal-projection"
+  ],
+  "sha256": "8e783c4ca50bc81e74fde1c884490731006ebbe0f7f507a905d7cf179da9a37f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.isSymmetric_iff_inner_map_self_real",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Symmetric.lean",
+  "kind": "theorem",
+  "line": 179,
+  "labels": [
+   "prop:quadratic-form"
+  ],
+  "sha256": "882f4e34e46acf622c5d2c2de0609dae4e52ca7b40a2504c5388b2bb7d76e81b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.le_def",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Positive.lean",
+  "kind": "lemma",
+  "line": 181,
+  "labels": [
+   "def:positive-operator",
+   "prop:hilbert-positive-operators"
+  ],
+  "sha256": "ca6e22cdb0591609cb803b7797a1f5361f2095a97d78b9014908612133449950",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.norm_map_iff_inner_map_map",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/LinearMap.lean",
+  "kind": "theorem",
+  "line": 151,
+  "labels": [
+   "prop:isometries-unitaries"
+  ],
+  "sha256": "4437faefb815223ebc8f0a46d5205c9a7ea1116bfad64be9a1fbcdd7b6bbd606",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.orthogonal_ker",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "lemma",
+  "line": 631,
+  "labels": [
+   "prop:adjoint-finite-dimensional"
+  ],
+  "sha256": "d77cbb610909d8690b5eed7cf95632454d7294b43681dfe6d38f60137cf519dd",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.orthogonal_range",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "lemma",
+  "line": 638,
+  "labels": [
+   "prop:adjoint-finite-dimensional"
+  ],
+  "sha256": "3dbf2a3b2138cd8bcdc437f4a2d347f4f8d657ed2defcce97123cf2b333821d9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.range_adjoint_comp_self",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "lemma",
+  "line": 671,
+  "labels": [
+   "prop:adjoint-finite-dimensional"
+  ],
+  "sha256": "2c360ebad3b0a08eaae64512f73d4f9211960a2da6d7b3e133e57a5422afb09d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.range_self_comp_adjoint",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "lemma",
+  "line": 676,
+  "labels": [
+   "prop:adjoint-finite-dimensional"
+  ],
+  "sha256": "411b90188d4e3c23908a9f0c18ddab5d5a1ef84185c0af18fa87ffef4f6816d4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.singularValues",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/SingularValues.lean",
+  "kind": "def",
+  "line": 95,
+  "labels": [
+   "def:singular-values"
+  ],
+  "sha256": "779b6ee074241f22848911eff0f1de012b051114a48b1f34ce8e5e976ccb669d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.singularValues_antitone",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/SingularValues.lean",
+  "kind": "theorem",
+  "line": 142,
+  "labels": [
+   "prop:singular-values"
+  ],
+  "sha256": "1ae3e3a17b7e08a3db95599331e02a86cc114f4a85c4b7a3270769efc45fb7a1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.singularValues_eq_zero_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/SingularValues.lean",
+  "kind": "theorem",
+  "line": 217,
+  "labels": [
+   "prop:singular-values"
+  ],
+  "sha256": "1747359c2977b461bafcfc1b3eb3edf821e0aa9a634ed9da7d8edcc982a36b1e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.singularValues_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/SingularValues.lean",
+  "kind": "theorem",
+  "line": 101,
+  "labels": [
+   "prop:singular-values"
+  ],
+  "sha256": "8736b8c44343c5b814d72d89c8f2d3025693b82dc3ef5e00778889bf1daa7676",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.singularValues_pos_iff_lt_finrank_range",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/SingularValues.lean",
+  "kind": "theorem",
+  "line": 197,
+  "labels": [
+   "prop:singular-values"
+  ],
+  "sha256": "4e70eb60eda3ff627aab75e0b78942cb0029687cc5a26ac31060c35a83b643cc",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.tendsto_birkhoffAverage_of_ker_subset_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/MeanErgodic.lean",
+  "kind": "theorem",
+  "line": 47,
+  "labels": [
+   "lem:mean-ergodic-normed"
+  ],
+  "sha256": "03642f0a6ca7a92db7bd0a49089fb366be5a81c207192ceec56385db9828e89d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.toContinuousLinearMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/FiniteDimension.lean",
+  "kind": "def",
+  "line": 311,
+  "labels": [
+   "prop:adjoint-finite-dimensional"
+  ],
+  "sha256": "78ec1434b7b8f0e5de9ba64fff7819ac2d83bed04d39e1cde14a628b44375dcf",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.toMatrixOrthonormal",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "def",
+  "line": 1034,
+  "labels": [
+   "prop:adjoint-finite-dimensional"
+  ],
+  "sha256": "ed543598e3f3c872c5e6c7b10121cdf1cd235f8b1d008c5b34dbff730a4c6aa3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.toMatrixOrthonormal_apply_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "lemma",
+  "line": 1039,
+  "labels": [
+   "prop:adjoint-finite-dimensional"
+  ],
+  "sha256": "9287eabffb00d217e45dbd4ac21ae4c81d1637eeae79f92fa19f93cb5b80fc2e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.toMatrix_adjoint",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "lemma",
+  "line": 1027,
+  "labels": [
+   "prop:adjoint-finite-dimensional"
+  ],
+  "sha256": "b2ee9464a9151a4768e2be21990b128580107f9c5f56d52420ccbae9b06c686e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.toPMap",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearPMap.lean",
+  "kind": "def",
+  "line": 708,
+  "labels": [
+   "def:partially-defined-operator"
+  ],
+  "sha256": "d6acf666dd5d6ad1bbb24bef2a0f59fede2ed1f3def5676f14289222376ba0a3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.trace_eq_sum_inner",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Trace.lean",
+  "kind": "lemma",
+  "line": 28,
+  "labels": [
+   "cor:spectral-invariants"
+  ],
+  "sha256": "7e1d3c3dbab0e8bc7553534a4982e20e47aeb98ace071f65bed838264ed95567",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearPMap.lean",
+  "kind": "structure",
+  "line": 40,
+  "labels": [
+   "def:partially-defined-operator"
+  ],
+  "sha256": "dc30d86daf640e407874106ee7dc295f7d94e5a6d300055923ea38fcb24278fc",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.HasCore",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/LinearPMap.lean",
+  "kind": "structure",
+  "line": 141,
+  "labels": [
+   "def:core"
+  ],
+  "sha256": "4e6bc41532fdec1a2525d23a87a5f372926b90888488073fc4b86df9ef368817",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.IsClosable",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/LinearPMap.lean",
+  "kind": "def",
+  "line": 66,
+  "labels": [
+   "def:closed-operator"
+  ],
+  "sha256": "b36bb0c4ae0d160960db94eeb3107efafe52ec40fd96ee830b75de02d432aaa2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.IsClosable.closureIsClosable",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 129,
+  "labels": [
+   "prop:closure"
+  ],
+  "sha256": "ad8261253f046bd976672f9d71f8f029bbe4d8560d529871adc9f644e44969aa",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.IsClosable.closure_isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "prop:closure"
+  ],
+  "sha256": "e6a109ba879dacaddfe63b294dcb030b998a4e354c0f4983aab17ad609246129",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.IsClosable.closure_mono",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 116,
+  "labels": [
+   "prop:closure",
+   "prop:symmetric-operators"
+  ],
+  "sha256": "a9b63f6ceee5976c05ccbb47d9465909c548a25916fd92a65f7e774d556bb8c0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.IsClosable.existsUnique",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "def:closed-operator"
+  ],
+  "sha256": "b6eaeea0b7dcc93704106f54df5a9e9846c5b410b1fa8ea15343741cb5311468",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.IsClosable.graph_closure_eq_closure_graph",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 103,
+  "labels": [
+   "def:closed-operator",
+   "prop:closure",
+   "prop:symmetric-operators"
+  ],
+  "sha256": "559af15435af19bb0246376b15576e2cf8a72e71e2c269258feed547096c0994",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.IsClosable.leIsClosable",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "prop:closure"
+  ],
+  "sha256": "50eaab27bc781761754bd4a902c43898b531433b9231bb28367ae3b18328e753",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.IsClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/LinearPMap.lean",
+  "kind": "def",
+  "line": 59,
+  "labels": [
+   "def:closed-operator"
+  ],
+  "sha256": "811abd14671d735c6703702c8cb906065db917ef18c159c1bdd5cf7db4a4cf82",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.IsClosed.isClosable",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 70,
+  "labels": [
+   "prop:closure",
+   "prop:symmetric-operators"
+  ],
+  "sha256": "ec6ff1b5f68e0dcb82510bdec67a9414eb038ac25a44d733e88e0d15095cc233",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.IsFormalAdjoint",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/LinearPMap.lean",
+  "kind": "def",
+  "line": 72,
+  "labels": [
+   "def:formal-adjoint",
+   "def:unbounded-self-adjoint"
+  ],
+  "sha256": "124c5a59233dd44a3ede48c70d3f98b76bf232c9d8ba06cfd2f85f06102b0782",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.IsFormalAdjoint.le_adjoint",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 193,
+  "labels": [
+   "prop:symmetric-operators",
+   "prop:unbounded-adjoint"
+  ],
+  "sha256": "afcf6fce6e027478824abff6154b3420bfabb61279e0af5a67d9a07d4ec1c609",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.IsFormalAdjoint.symm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "def:formal-adjoint",
+   "prop:unbounded-adjoint"
+  ],
+  "sha256": "7a386eb4d3a0872baf3091dd91abfecc5578d7c29505936af59cc52ae1c55e32",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.adjoint",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/LinearPMap.lean",
+  "kind": "def",
+  "line": 150,
+  "labels": [
+   "def:unbounded-adjoint"
+  ],
+  "sha256": "332e69b9116bece20485902b39eb90b6359a2bd479193bfee1fbd0e405b01b6c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.adjointDomain",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/LinearPMap.lean",
+  "kind": "def",
+  "line": 88,
+  "labels": [
+   "def:unbounded-adjoint"
+  ],
+  "sha256": "be5cdb1b99c1b2df814b3a6b24b057b5dc7fb24545029becd8a101996b924fda",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.adjoint_apply_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 182,
+  "labels": [
+   "def:unbounded-adjoint",
+   "prop:unbounded-adjoint"
+  ],
+  "sha256": "090a53d9e7d2c2c17f8a6cf4da1a8c44647521de02a98e8524b29a7e8da458ea",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.adjoint_apply_of_dense",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 176,
+  "labels": [
+   "def:unbounded-adjoint"
+  ],
+  "sha256": "960667137d1184b9f4a183ac8fc31543113c6188063800ef58db03baa4768b6d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.adjoint_apply_of_not_dense",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 171,
+  "labels": [
+   "def:unbounded-adjoint"
+  ],
+  "sha256": "aab250ccb55c7b19af9ef1365681592f745763403bb4296821ae57306c296ffb",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.adjoint_graph_eq_graph_adjoint",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 291,
+  "labels": [
+   "thm:unbounded-adjoint-closed"
+  ],
+  "sha256": "a8a21e81c714b6bb8e68b3ed4a8170b36c0585a5943f13a95686e76c7c73fa2b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.adjoint_isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 331,
+  "labels": [
+   "prop:symmetric-operators",
+   "thm:unbounded-adjoint-closed"
+  ],
+  "sha256": "a121396529903cc686848013dae39c331b721b0e79a75ee221ec02dd3be6df62",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.adjoint_isFormalAdjoint",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 188,
+  "labels": [
+   "prop:symmetric-operators",
+   "prop:unbounded-adjoint"
+  ],
+  "sha256": "a6c062b0e2b587c6b86d97a1283172ff5f2c675d804e3d59e79d1f33ad867316",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/LinearPMap.lean",
+  "kind": "def",
+  "line": 93,
+  "labels": [
+   "def:closed-operator"
+  ],
+  "sha256": "8888c2aa3212430920b86bb61a76d960358d2da7ef6a71deeef17a769fc11dfe",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.closureHasCore",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 152,
+  "labels": [
+   "prop:closure-core"
+  ],
+  "sha256": "08f59249c1e6c70f6a15ad3d3cb299b7380c9e0193a0063e25a95f4f322f756f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.closure_def",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 96,
+  "labels": [
+   "def:closed-operator"
+  ],
+  "sha256": "7d904acd67b448102b95689b0897424e16b227d55330ca95192f2f846a3d47c6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.closure_def'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 99,
+  "labels": [
+   "def:closed-operator"
+  ],
+  "sha256": "6fea54de6ab77798fa5a14aed377b7c1d4d97ede1000272e833520ee26f5dca0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.closure_inverse_graph",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 182,
+  "labels": [
+   "prop:inverse-closed"
+  ],
+  "sha256": "fd45ab881f997ce5a62ff4997f219c2070a31d49dae14190392818d13c784ee9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.domRestrict",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearPMap.lean",
+  "kind": "def",
+  "line": 767,
+  "labels": [
+   "def:partially-defined-operator"
+  ],
+  "sha256": "2b9fb84f88a6332cd0c08365f20a91101b71388824346448cbc06e0a71276e83",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.domain_sup",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 348,
+  "labels": [
+   "prop:extension-order"
+  ],
+  "sha256": "b2a73e14ad3aa32b373ac893446fe0436fefd48437205462f2d42cd0e4ce8280",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.eqLocus",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearPMap.lean",
+  "kind": "def",
+  "line": 258,
+  "labels": [
+   "prop:extension-order"
+  ],
+  "sha256": "434d0f5de354e2861c2c13d9745fe29c012207620f3e5f7d07a752fa963a8498",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.eq_of_eq_graph",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 933,
+  "labels": [
+   "prop:closure",
+   "prop:partially-defined-graph",
+   "prop:symmetric-operators"
+  ],
+  "sha256": "76e244f1cdc99bd891d2be31229c46b30aa98d0a24bb9d5b89e0b19b23c01c41",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.eq_of_le_of_domain_eq",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 252,
+  "labels": [
+   "prop:extension-order"
+  ],
+  "sha256": "2ea55677f8f109ca615a7220b44be284bd0523a153de3d91ada80bf17de8fdda",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.ext_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 95,
+  "labels": [
+   "def:partially-defined-operator"
+  ],
+  "sha256": "27699ac7f8a9c4f90b647ef43e256df1de39b2e44a200923f7591fe3badeb0f4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.graph",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearPMap.lean",
+  "kind": "def",
+  "line": 792,
+  "labels": [
+   "def:partially-defined-operator"
+  ],
+  "sha256": "bdc2a53d246f0fff3ffca0d590c96e0e32d5eff8e006e9997b93d2e088bef045",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.graph_adjoint_toLinearPMap_eq_adjoint",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 312,
+  "labels": [
+   "thm:unbounded-adjoint-closed"
+  ],
+  "sha256": "47af910c454bae664309bee998df2e74d116f8e8a6c0c9e4164f8ed331ee6e91",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.graph_fst_eq_zero_snd",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 880,
+  "labels": [
+   "prop:closure",
+   "prop:partially-defined-graph"
+  ],
+  "sha256": "450a87550dcbf51042bd51eda7969e2d3c00a33a1677292bea66f57ecad23ed4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.graph_map_fst_eq_domain",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 807,
+  "labels": [
+   "prop:partially-defined-graph"
+  ],
+  "sha256": "692972216137af733a8aff808116a9d92f206254decd04c2c4497f419067d784",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.graph_map_snd_eq_range",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 818,
+  "labels": [
+   "prop:partially-defined-graph"
+  ],
+  "sha256": "cd9256fb9d0f4d35fe101012428878f73e106a4dc3767f3ac4b73baa3358157b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.hasCore_def",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 145,
+  "labels": [
+   "def:core"
+  ],
+  "sha256": "e97b34061b102de409fae1e7e5fa7c606378cdeadc0f63be589d588821e1f741",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.instStar",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/LinearPMap.lean",
+  "kind": "instance",
+  "line": 228,
+  "labels": [
+   "def:unbounded-self-adjoint"
+  ],
+  "sha256": "7e2f4daf7a151792dbce17e82fc50f0780d49a56f40970765d9124740cbd80c2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.inverse",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearPMap.lean",
+  "kind": "def",
+  "line": 1056,
+  "labels": [
+   "def:partially-defined-inverse"
+  ],
+  "sha256": "d6e7746b1be0dfa7619bce5b9adfcda7eb66476f41ca3b3865959a1444b3ed02",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.inverse_apply_eq",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 1090,
+  "labels": [
+   "def:partially-defined-inverse"
+  ],
+  "sha256": "02d7c2ac3345264febcfb408061a873ad4272c36cf503a1c8dc18f87c7366243",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.inverse_closed_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 173,
+  "labels": [
+   "prop:inverse-closed"
+  ],
+  "sha256": "29041d6af11c3e81cb7697e8fa5c1c7791cfc12784d219636dcddbafbd25c2c0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.inverse_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 218,
+  "labels": [
+   "prop:inverse-closed"
+  ],
+  "sha256": "84261a1aa70fc201cb5570fa1dc8ed7cf54db754e5173c6bd6242945221cffb9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.inverse_domain",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 1061,
+  "labels": [
+   "def:partially-defined-inverse"
+  ],
+  "sha256": "7d5b8d61339f39fde1ebd9fe772e3e26a4e3bdecee4d6a1062e21e33c8ca2921",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.inverse_graph",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 1079,
+  "labels": [
+   "def:partially-defined-inverse"
+  ],
+  "sha256": "6a419ad874b9437e245a927606b67d8e9bf22794dc3be3c03e9f36f4b4eea134",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.inverse_isClosable_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 197,
+  "labels": [
+   "prop:inverse-closed"
+  ],
+  "sha256": "5e8e428b437b3d0214a0b339eb0a9775435f7280bce43040de9875ee765e3a72",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.inverse_range",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 1083,
+  "labels": [
+   "def:partially-defined-inverse"
+  ],
+  "sha256": "1270735af97ba40f6bd7b9c7caceeadd1d28d738ffb0eb7203c733ee717d7d53",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.isClosable_iff_exists_closed_extension",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 132,
+  "labels": [
+   "prop:closure",
+   "prop:symmetric-operators"
+  ],
+  "sha256": "ef14c000c080c80220fbf71ab9c43692b9ba213c4a66dc04c6977581240d93f1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.isSelfAdjoint_def",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 233,
+  "labels": [
+   "def:unbounded-self-adjoint",
+   "prop:symmetric-operators",
+   "prop:unbounded-adjoint-bounded"
+  ],
+  "sha256": "194895835722735d49436d84971272fe99be6ca1db5f1a1cb481fcbbbd4b3328",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.ker",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearPMap.lean",
+  "kind": "def",
+  "line": 136,
+  "labels": [
+   "def:partially-defined-operator"
+  ],
+  "sha256": "9f9b730515a1d3d3b0fde7ed75362eabf19678ac292e1e8cb9619fff5eeaf447",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.ker_eq_bot",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "def:partially-defined-operator"
+  ],
+  "sha256": "410112d44373e0840a6e792a4a305f4502d6d50ac52b348fedf208d008184bef",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.le",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearPMap.lean",
+  "kind": "instance",
+  "line": 241,
+  "labels": [
+   "def:partially-defined-operator"
+  ],
+  "sha256": "0fbced88358a1ddb7f696e8e9ce699df8e7a67d0a25075d4dfbc7badc5c51748",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.le_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "prop:closure"
+  ],
+  "sha256": "82a4ae742b7613cab7f45e835a373b959e02422c7f640cc8634b41e95bd24e26",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.le_graph_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 930,
+  "labels": [
+   "prop:partially-defined-graph"
+  ],
+  "sha256": "992ac04a6515db1a362c1d0019688498118549bd886198c56b5e3d998c0bce68",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.le_sSup",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 684,
+  "labels": [
+   "prop:extension-order"
+  ],
+  "sha256": "99e43359caefc1b382a39bce58c945fbee902d5f101130fd90225ba11431da5b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.left_le_sup",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 358,
+  "labels": [
+   "prop:extension-order"
+  ],
+  "sha256": "37288a9449e41dca190f48c759dd05dc6d1ba8a2362b3f8f813cdcca6424b0c4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.mem_adjoint_domain_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 157,
+  "labels": [
+   "def:unbounded-adjoint",
+   "prop:unbounded-adjoint"
+  ],
+  "sha256": "e3b20c2198aad3011398508c4d72d2df634eed01b108b2aa4104d68cab6d2659",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.mem_adjoint_domain_of_exists",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 162,
+  "labels": [
+   "prop:unbounded-adjoint"
+  ],
+  "sha256": "4928d3315ac493df55aa3ab091cf7564dc83469a5a37fbd78f436fb21ce517af",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.mem_domain_sSup_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 677,
+  "labels": [
+   "prop:extension-order"
+  ],
+  "sha256": "4d5ce29cbe49ce5f0195b6b9228a39d785d305b45e3c4419e1c32ad9a880f605",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.mem_graph_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 799,
+  "labels": [
+   "def:partially-defined-operator"
+  ],
+  "sha256": "8ca7639cc787dbfdffcaa7ab272bb9f1d24f6c510358af6ab0b323099623c8e0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.orderBot",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearPMap.lean",
+  "kind": "instance",
+  "line": 294,
+  "labels": [
+   "prop:extension-order"
+  ],
+  "sha256": "38a61066be595414826671ffb79c855acff7b1bb7a04fc1a2a92bd3116546261",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.right_le_sup",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 365,
+  "labels": [
+   "prop:extension-order"
+  ],
+  "sha256": "429cf10a0c0f9593f81d4135b8734b84f4653477cb78eaa72bf908d7e2eb132a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.sSup",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearPMap.lean",
+  "kind": "def",
+  "line": 670,
+  "labels": [
+   "prop:extension-order"
+  ],
+  "sha256": "b752d2d24e07d3fae3a073689c79dee45f1a820a5bd0f9a7618f3720838ffb28",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.sSup_apply",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 696,
+  "labels": [
+   "prop:extension-order"
+  ],
+  "sha256": "b55af800fc32b02f4861adc6ba32e56f5dd69ee9065dab6f1869516df393f7aa",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.sSup_le",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 688,
+  "labels": [
+   "prop:extension-order"
+  ],
+  "sha256": "8b7692f5d0c69e58ad890570718264c75be0458828300409491ba152cb369884",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.semilatticeInf",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearPMap.lean",
+  "kind": "instance",
+  "line": 276,
+  "labels": [
+   "prop:extension-order"
+  ],
+  "sha256": "c2afa7588768fbbf1bd4bd9beb2046b1d2e2e705e37f644a2f55a2a39ab550c3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.sup",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearPMap.lean",
+  "kind": "def",
+  "line": 343,
+  "labels": [
+   "prop:extension-order"
+  ],
+  "sha256": "88039cedad936bb00bbf2f769db9c20853679663221a84ba9957fe71f5b1913c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.sup_apply",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 353,
+  "labels": [
+   "prop:extension-order"
+  ],
+  "sha256": "1eab11346c18800b1da5532ba8b5c4431991cf1f81fbd0ad6b72918dbd6f0e6b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearPMap.sup_le",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 372,
+  "labels": [
+   "prop:extension-order"
+  ],
+  "sha256": "827d80ddb259a28a2889614a46f7adf0ce5608b9c2a45e2e30f28ba4391ba952",
   "group": 2,
   "review": "Mathlib"
  },
@@ -4331,6 +8329,46 @@
    "prop:general-linear-groups"
   ],
   "sha256": "3a25b72769c068ad665fc8196df92f6843878e6b4010973dca1ff91adaf06dbc",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsHermitian",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Hermitian.lean",
+  "kind": "def",
+  "line": 44,
+  "labels": [
+   "def:positive-semidefinite-kernel"
+  ],
+  "sha256": "d1c8f12c24fb443fd24b11c4a9798353ea9c4f988c74189c928814acc2309779",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.PosSemidef",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+  "kind": "def",
+  "line": 63,
+  "labels": [
+   "def:positive-semidefinite-kernel",
+   "prop:positive-semidefinite-kernel-forms"
+  ],
+  "sha256": "fea1633c534ff499dd2ad120c37c2d315cb44911a23bcf1528389461f59e3756",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.PosSemidef.add",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+  "kind": "lemma",
+  "line": 106,
+  "labels": [
+   "cor:rkhs-kernel-sum"
+  ],
+  "sha256": "f5ea76533e2e671dcc0fd841957aaac070f9e7538370e5d23409daebcf8afc79",
   "group": 2,
   "review": "Mathlib"
  },
@@ -4817,6 +8855,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.L2.innerProductSpace",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/L2Space.lean",
+  "kind": "instance",
+  "line": 191,
+  "labels": [
+   "ex:hilbert-spaces"
+  ],
+  "sha256": "46d06699cbb9fc4b91fed0fa7c3d71c5b41d51218260ae1a3403a4ac1291d274",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.L2.inner_def",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/L2Space.lean",
+  "kind": "theorem",
+  "line": 136,
+  "labels": [
+   "ex:hilbert-spaces"
+  ],
+  "sha256": "3acbd5958be8ed4831c4954ee683d1311c51534fa924205a7e79842744c932fb",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Lp.instCompleteSpace",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/LpSpace/Complete.lean",
+  "kind": "instance",
+  "line": 387,
+  "labels": [
+   "ex:hilbert-spaces"
+  ],
+  "sha256": "d61f7ee530a0454c2f38ce6018f52b376848c343fb2d219f79c1bde2b4c42da3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.MeasurablySeparable",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
@@ -5210,6 +9287,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Module.End.invtSubmodule.inf_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/Submodule/Invariant.lean",
+  "kind": "lemma",
+  "line": 96,
+  "labels": [
+   "prop:invariant-subspaces"
+  ],
+  "sha256": "b973449cfde90ee6acfe6078a9c41191e9542069cb4e8315d1edf41ab0331b25",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.End.isFinitelySemisimple_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Semisimple.lean",
+  "kind": "lemma",
+  "line": 101,
+  "labels": [
+   "prop:invariant-subspaces"
+  ],
+  "sha256": "11dd4534fbd1530d5f362839304c5483ea5e28185ddf53e6b2abcc54b987b432",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MonoidAlgebra.Submodule.exists_isCompl",
   "source": "mathlib",
   "file": "Mathlib/RepresentationTheory/Maschke.lean",
@@ -5584,6 +9687,176 @@
    "prop:operations-open-subgroups"
   ],
   "sha256": "669fc98be835f3375ed2d01370d6201aedbb6a03d9df607fa2cbb6462fba10c7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OrthogonalFamily",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Subspace.lean",
+  "kind": "def",
+  "line": 94,
+  "labels": [
+   "prop:orthogonal-family"
+  ],
+  "sha256": "38e184ded34f3f05d47d5ea242d50bddbe8e94f638df612e9f46d146cf4e1ff4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OrthogonalFamily.hasSum_linearIsometry",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/l2Space.lean",
+  "kind": "theorem",
+  "line": 212,
+  "labels": [
+   "prop:orthogonal-family",
+   "thm:orthonormal-sets"
+  ],
+  "sha256": "c55f2a16d8c45a52963eb2c073f6cefe400ae6d54b6decc6fd55beb45f5d446a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OrthogonalFamily.linearIsometry",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/l2Space.lean",
+  "kind": "def",
+  "line": 192,
+  "labels": [
+   "prop:orthogonal-family"
+  ],
+  "sha256": "68075f3aa4151321ed1c6ee843a29e2347fc3eb51be19001cd2b0402cc822835",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OrthogonalFamily.range_linearIsometry",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/l2Space.lean",
+  "kind": "theorem",
+  "line": 233,
+  "labels": [
+   "prop:orthogonal-family"
+  ],
+  "sha256": "01e10e225b4bcda84062d5afa3e023e7022c591c19fe5631f800eccf938c08f7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OrthogonalFamily.summable_iff_norm_sq_summable",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Subspace.lean",
+  "kind": "theorem",
+  "line": 211,
+  "labels": [
+   "prop:orthogonal-family"
+  ],
+  "sha256": "61af76080f9d6adf19a0f88dc509715dfadd669b9b5258f3fef6fe09fa250043",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Orthonormal",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Orthonormal.lean",
+  "kind": "def",
+  "line": 51,
+  "labels": [
+   "def:orthonormal-basis"
+  ],
+  "sha256": "4164e69f58e0b4465a6adbf8cb5cc5a531f9a2ce6629b94afe0855bf4b09ab8a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Orthonormal.exists_hilbertBasis_extension",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/l2Space.lean",
+  "kind": "theorem",
+  "line": 628,
+  "labels": [
+   "thm:orthonormal-basis-existence"
+  ],
+  "sha256": "74a4ba6774d7cc6915aa698feefde2cba3f769682747c17f9ccf047dec722fbe",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Orthonormal.inner_products_summable",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Orthonormal.lean",
+  "kind": "theorem",
+  "line": 466,
+  "labels": [
+   "thm:orthonormal-sets"
+  ],
+  "sha256": "dfa88d93dc4f9a040b6ad3e47dc4dab7e7f7c0bc4098df9e4d9b130bc496f868",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Orthonormal.inner_sum",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Orthonormal.lean",
+  "kind": "theorem",
+  "line": 171,
+  "labels": [
+   "prop:orthogonality"
+  ],
+  "sha256": "0d3a97208d6705aeed1b24dbdc03e96bc89bfeaa88ef7d55490b302e00c64e5c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Orthonormal.linearIndependent",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Orthonormal.lean",
+  "kind": "theorem",
+  "line": 187,
+  "labels": [
+   "prop:orthogonality"
+  ],
+  "sha256": "bcd1bd605c50fa2d5544209693d28c3c68f1321dbfb45759208f67feb6ac7091",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Orthonormal.orthogonalFamily",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Subspace.lean",
+  "kind": "theorem",
+  "line": 102,
+  "labels": [
+   "thm:orthonormal-sets"
+  ],
+  "sha256": "0a485f7bead3dcef3a33fd263211d65ce54115a4f479f746435abaec4e794ae0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Orthonormal.tmul",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+  "kind": "theorem",
+  "line": 830,
+  "labels": [
+   "prop:tensor-product-inner-product"
+  ],
+  "sha256": "2b6672813d153a0a650f06271ea45b28889af5c8889769b8cab960d7b03e60fd",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Orthonormal.tsum_inner_products_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Orthonormal.lean",
+  "kind": "theorem",
+  "line": 460,
+  "labels": [
+   "thm:orthonormal-sets"
+  ],
+  "sha256": "93e3999ad01ab00826cc5ec806081f76ae8fd8a2673287f3e7b8c3047294fe39",
   "group": 2,
   "review": "Mathlib"
  },
@@ -6368,6 +10641,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "PreInnerProductSpace.Core",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Defs.lean",
+  "kind": "structure",
+  "line": 143,
+  "labels": [
+   "def:hilbert-space"
+  ],
+  "sha256": "8cadfbda77125fb4c0098d3c03aa67c2c3c87179d667c1f74ec9d57951296bf9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Preperfect",
   "source": "mathlib",
   "file": "Mathlib/Topology/Perfect.lean",
@@ -6654,6 +10940,866 @@
   "review": "Mathlib"
  },
  {
+  "decl": "RKHS",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "class",
+  "line": 66,
+  "labels": [
+   "def:reproducing-kernel-hilbert-space"
+  ],
+  "sha256": "2f24cca8ba227b2c70e318dec74e187a1b080f4b6a99a0d1e56003f153237f43",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.Add'.OfKernelAddEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing/Operations.lean",
+  "kind": "def",
+  "line": 105,
+  "labels": [
+   "cor:rkhs-kernel-sum"
+  ],
+  "sha256": "0a40e0e9a8d54be5b0cfcb1824347b3ef8a76f3d3d7652e28662691d8b8274d0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.Add'.exists_eq_add_and_norm_sq_eq_add",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing/Operations.lean",
+  "kind": "theorem",
+  "line": 147,
+  "labels": [
+   "cor:rkhs-kernel-sum",
+   "thm:rkhs-sum"
+  ],
+  "sha256": "bf9f718f17822a39f4ce5010166c3835d5d65af6535fd28c0098a9297a08ead5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.Add'.generator",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing/Operations.lean",
+  "kind": "def",
+  "line": 40,
+  "labels": [
+   "def:rkhs-sum"
+  ],
+  "sha256": "086de7c865b025cbc6c9edcf7cf466dba071a37cbd4983836cb5b46a79a31ee1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.Add'.generator_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing/Operations.lean",
+  "kind": "lemma",
+  "line": 46,
+  "labels": [
+   "cor:rkhs-kernel-sum",
+   "def:rkhs-sum"
+  ],
+  "sha256": "45253bd802b7f05d28b13283cc21ce775846f2466e9e53b2f0075e1473a02e65",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.Add'.kerFun_apply_eq_mk",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing/Operations.lean",
+  "kind": "lemma",
+  "line": 80,
+  "labels": [
+   "thm:rkhs-sum"
+  ],
+  "sha256": "0927f4081f8b7054c212a6e52f96690575d7801a1b6cdea92c9ba19d06f6e524",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.Add'.kerFun_mem_orthogonal",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing/Operations.lean",
+  "kind": "lemma",
+  "line": 74,
+  "labels": [
+   "thm:rkhs-sum"
+  ],
+  "sha256": "103cbec4132e981fbd8c568c8ba28b7c573cce76aa1cdda714ea2b2872e9ed88",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.Add'.kernel_sum_eq_sum_of_kernel",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing/Operations.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "thm:rkhs-sum"
+  ],
+  "sha256": "c62e8ada87850d611ed4313dda6b962ea8f86bfe0028e31e3fca3976b3bd3a88",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.Add'.mk_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing/Operations.lean",
+  "kind": "lemma",
+  "line": 67,
+  "labels": [
+   "cor:rkhs-kernel-sum",
+   "def:rkhs-sum"
+  ],
+  "sha256": "23486851909888a0d30086349bee6c45404e7eac436e59469aa38f46337b72df",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.Add'.mk_projection",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing/Operations.lean",
+  "kind": "lemma",
+  "line": 130,
+  "labels": [
+   "thm:rkhs-sum"
+  ],
+  "sha256": "3ca7b7a295a97d66aef29fad103d535598220c68dd76f267c0195747592c6517",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.Add'.norm_sq_kerFun_add",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing/Operations.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "thm:rkhs-sum"
+  ],
+  "sha256": "2a9ff5a5a30230517cd732073cdedd302750affbcc6df736596c2c3f16a80a54",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.Add'.norm_sq_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing/Operations.lean",
+  "kind": "theorem",
+  "line": 159,
+  "labels": [
+   "cor:rkhs-kernel-sum",
+   "thm:rkhs-sum"
+  ],
+  "sha256": "f088c77a2600538f0ae844c7e591626bf7529d248ee897859a0572e009177ff9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.Add'.projection",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing/Operations.lean",
+  "kind": "def",
+  "line": 114,
+  "labels": [
+   "thm:rkhs-sum"
+  ],
+  "sha256": "752fc816a43d3280684491b2cf07fa68cafd2d3cbcc28701f127b8615f7b404f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.Add'.projection_kerFun",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing/Operations.lean",
+  "kind": "theorem",
+  "line": 138,
+  "labels": [
+   "thm:rkhs-sum"
+  ],
+  "sha256": "236344484a05b041ef12c16eddc34f7fd1c93c844fe6d2fa0fe4bc23253b94cd",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.Add'.range_projection",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing/Operations.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "thm:rkhs-sum"
+  ],
+  "sha256": "06e440fdeaef00dd51240a70b0a6791c3706754c367dc36132701af61050f207",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.Add'.sumSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing/Operations.lean",
+  "kind": "abbrev",
+  "line": 54,
+  "labels": [
+   "def:rkhs-sum"
+  ],
+  "sha256": "32c863774275d453805dca0923eb2a38d4d7cc098d4939488012d2a5567c964b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.OfKernel",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "abbrev",
+  "line": 424,
+  "labels": [
+   "thm:moore-aronszajn"
+  ],
+  "sha256": "f8b34d46bf09bffc59384b05350a8a3be02b2c5b620dc43979f44555087ae396",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.OfKernel.instRKHS",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "instance",
+  "line": 456,
+  "labels": [
+   "thm:moore-aronszajn"
+  ],
+  "sha256": "9f418564c64cc9b4a8d47c0e6e8a7ae36ad8b78110a897d098b8f8acabd65bb4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.OfKernel.kernel_ofKernel",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "theorem",
+  "line": 479,
+  "labels": [
+   "prop:rank-one-kernel",
+   "thm:moore-aronszajn"
+  ],
+  "sha256": "b83bccb539064a5f8e6c814f7ce0e1616a9e02ee0fdff993a1ec34586d1b2e8e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.adjoint_kerFun",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "lemma",
+  "line": 158,
+  "labels": [
+   "prop:rkhs-reproducing"
+  ],
+  "sha256": "72ac4779c6affe0d23541bef8e059dbc38a40ef90e4ff11eb9627bcfcac0827f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.apply_eq_zero_of_mem_orthogonal_span_kerFun",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "lemma",
+  "line": 280,
+  "labels": [
+   "prop:rkhs-kernel-functions-dense"
+  ],
+  "sha256": "ce2207eb460129d6abbfa9ac52c63667c3ca84d71ebd3e296dd52360a88918d0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.coe_equiv",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "theorem",
+  "line": 547,
+  "labels": [
+   "cor:rkhs-kernel-sum",
+   "prop:rank-one-kernel",
+   "prop:rkhs-same-kernel",
+   "thm:moore-aronszajn"
+  ],
+  "sha256": "3529b89764f4b353898923f8ad5b4075df3a610fe4bc65275018f5d8b38d6188",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.continuous_eval_const",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "lemma",
+  "line": 131,
+  "labels": [
+   "def:reproducing-kernel-hilbert-space"
+  ],
+  "sha256": "15187f933cebf3d9a761bf29f0d6206aa8c7ff7f9c88699586f3c63f3b8324b6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.continuous_eval_iff_continuous_kerFun",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "theorem",
+  "line": 224,
+  "labels": [
+   "thm:rkhs-continuous-kernel"
+  ],
+  "sha256": "42db7735ed32059306582f7c95e51d65bc66b1edfc1061edae6d90e86c502820",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.continuous_kernel_iff_continuous_eval",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "theorem",
+  "line": 228,
+  "labels": [
+   "thm:rkhs-continuous-kernel"
+  ],
+  "sha256": "0c47080fc05e605ee939db9a347b78559baa9ce0fc9424e7fa5424bbe9e1880f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.continuous_kernel_iff_continuous_kerFun",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "theorem",
+  "line": 220,
+  "labels": [
+   "thm:rkhs-continuous-kernel"
+  ],
+  "sha256": "8cbcfb7375a68cec2a1752ec1c90a9cfa52178810a4c619470a9a79ff76fb585",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.continuous_kernel_tfae",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "theorem",
+  "line": 204,
+  "labels": [
+   "thm:rkhs-continuous-kernel"
+  ],
+  "sha256": "6e822042b09a4d6fe5eef7c5117f4184973337fa74c9951d709fd59eec5faa4e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.continuous_of_continuous_kernel",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "theorem",
+  "line": 233,
+  "labels": [
+   "thm:rkhs-continuous-kernel"
+  ],
+  "sha256": "3c4830a25a6a5425703cd60346da8d0423174fd9a58300a48bddbfcc47cf4b63",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.equiv",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "def",
+  "line": 534,
+  "labels": [
+   "prop:rank-one-kernel",
+   "prop:rkhs-same-kernel",
+   "thm:moore-aronszajn"
+  ],
+  "sha256": "63d4ee038c0a24fb546ef88f6e654cca64b74f172af8b879e40c10a58e10a8df",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.equiv_kerFun",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "theorem",
+  "line": 537,
+  "labels": [
+   "prop:rkhs-same-kernel"
+  ],
+  "sha256": "b9963a2beca3a6374330955a38ba94d2a9f11d875bdd53d0e178827ee3795ff3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.eval",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "def",
+  "line": 123,
+  "labels": [
+   "def:reproducing-kernel-hilbert-space"
+  ],
+  "sha256": "3cac233e624396077b53efca9e81ceea90cc453d87b756eac6377a31d8c8f137",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.ext",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "lemma",
+  "line": 101,
+  "labels": [
+   "prop:rkhs-same-kernel"
+  ],
+  "sha256": "91eb27d0532b6cfdc783ea9fc2719a259da229282496d390e58edacd9504a9ca",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.inner_kerFun",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "lemma",
+  "line": 170,
+  "labels": [
+   "prop:rkhs-reproducing"
+  ],
+  "sha256": "69c931c7b2dcd641239c18b5910edf279afebc5ef1e0fa410b9ad1f15f5a0ea6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.instRKHSSubmodule",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "instance",
+  "line": 558,
+  "labels": [
+   "prop:rkhs-closed-subspace"
+  ],
+  "sha256": "a76fb66e9bb3224c49546ff1c5d970608a5751cca5729c68e6012fa4e9dd1385",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.isHermitian_kernel",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "lemma",
+  "line": 309,
+  "labels": [
+   "thm:rkhs-kernel"
+  ],
+  "sha256": "6718b07e26e07774579aaad5bcd04b035e77f6591b847b4209fcf5c4a87e16bc",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.kerFun",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "def",
+  "line": 140,
+  "labels": [
+   "def:rkhs-kernel"
+  ],
+  "sha256": "56533f214c9af9bb3b8d241e599b76d33e3e0b7d6b82d7df516cedc5d8db2036",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.kerFun_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "lemma",
+  "line": 149,
+  "labels": [
+   "prop:rkhs-reproducing",
+   "thm:moore-aronszajn"
+  ],
+  "sha256": "a397497f005737f1cdaeb71f76bf581f2f0e94a4ac765b967c293c135ca3f59d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.kerFun_dense",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "theorem",
+  "line": 270,
+  "labels": [
+   "prop:rkhs-kernel-functions-dense",
+   "thm:moore-aronszajn"
+  ],
+  "sha256": "f6df70c25aac0e9a3db3c90371adf8e4fe1cec17f2a8031046bbec35b1615d2b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.kerFun_eq_adjoint_eval",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "lemma",
+  "line": 142,
+  "labels": [
+   "def:rkhs-kernel"
+  ],
+  "sha256": "ca5a69fab88bd56f4e807975bdfc15d5a57b19ab20bbb80e42a86836cbd1de48",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.kerFun_inner",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "lemma",
+  "line": 164,
+  "labels": [
+   "prop:rkhs-reproducing"
+  ],
+  "sha256": "5d1089186fab25cec1ffeb0523c1f7efa2b75907ea86be49fc5dcfe90e26fca3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.kerFun_submodule",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "lemma",
+  "line": 570,
+  "labels": [
+   "prop:rkhs-closed-subspace"
+  ],
+  "sha256": "00d6705fd53554a50ac3c62d672ccb1ed0a63b0c7a0a0d2022fa3c4e7ea278d0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.kernel",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "def",
+  "line": 146,
+  "labels": [
+   "def:rkhs-kernel"
+  ],
+  "sha256": "d8a38d9b27b258f941e9263761c735c64e1583af0777dc46a8e7a150c3962377",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.kernel_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "lemma",
+  "line": 152,
+  "labels": [
+   "def:rkhs-kernel"
+  ],
+  "sha256": "8a4592da3531e03b0597203c6f0c9b4b20c7feaac5859f1a3ccf583f47e814b3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.kernel_inner",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "lemma",
+  "line": 174,
+  "labels": [
+   "prop:rkhs-reproducing",
+   "thm:moore-aronszajn"
+  ],
+  "sha256": "1f2a4297872a676c48a61ffeaa5dfa95a625e9c63ac6631990cd1b1da1eaae00",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.kernel_orthogonal",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "lemma",
+  "line": 582,
+  "labels": [
+   "prop:rkhs-closed-subspace"
+  ],
+  "sha256": "8b5ed3d9093deb62635af60094be4135f3ccc093e1b53fe306089c724d5f922c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.kernel_span_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "lemma",
+  "line": 633,
+  "labels": [
+   "prop:rank-one-kernel"
+  ],
+  "sha256": "1e027a8821d325bf57859022cb10ee293b2de0b32148bd724467b2fffa063255",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.kernel_submodule",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "lemma",
+  "line": 576,
+  "labels": [
+   "prop:rkhs-closed-subspace"
+  ],
+  "sha256": "10ff28ad0ddc25efd76cd24a793b457b419f5dfeb14ceb4fdfad4a7e7de115b7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.mem_topologicalClosure_span_kerFun",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "theorem",
+  "line": 293,
+  "labels": [
+   "thm:representer"
+  ],
+  "sha256": "1cb19c85362aa9729d4552eb94ce1576dcf8d7dcbc0f8ceee755f76241839377",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.norm_apply_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "lemma",
+  "line": 242,
+  "labels": [
+   "prop:rkhs-kernel-norms"
+  ],
+  "sha256": "ebef4813e29ccb7ac77293e3b6e7dbe27d9afc761266f41f965dce6e0498cde7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.norm_kerFun_eq_sqrt_norm_kernel",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "lemma",
+  "line": 181,
+  "labels": [
+   "prop:rkhs-kernel-norms"
+  ],
+  "sha256": "205bcff8bd3b9ff2605e38aeb242cf78184b29ebc61bf9e64c736993e7024c6b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.norm_kerFun_sub_kerFun",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "lemma",
+  "line": 189,
+  "labels": [
+   "prop:rkhs-kernel-norms"
+  ],
+  "sha256": "2ed7e29aa7a741239222431ca86de73eea35804158aa5c801da3424507286b19",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.norm_kerFun_sub_kerFun_sq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "lemma",
+  "line": 184,
+  "labels": [
+   "prop:rkhs-kernel-norms"
+  ],
+  "sha256": "c928e3c4d9ef35453001f0c437ef3199f1d84ddafdf6e478fcbd749b667324eb",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.norm_kernel_eq_norm_kerFun_sq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "lemma",
+  "line": 178,
+  "labels": [
+   "prop:rkhs-kernel-norms"
+  ],
+  "sha256": "cc962266046e5ea0b808d7118f01ee357e3ba12d182e196e1d18abfe32836db1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.norm_kernel_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "lemma",
+  "line": 193,
+  "labels": [
+   "prop:rkhs-kernel-norms"
+  ],
+  "sha256": "d622103b5e1f2f3c1ac371bb4b18d4c82abc788ff0e83c6bfcfadb86f85eb101",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.norm_kernel_sq_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "lemma",
+  "line": 197,
+  "labels": [
+   "prop:rkhs-kernel-norms"
+  ],
+  "sha256": "27bb4d8c47f95498a131189916afc11b9def7346808c7c2eefa29a337b122829",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.outerKernel",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "def",
+  "line": 593,
+  "labels": [
+   "def:rank-one-kernel"
+  ],
+  "sha256": "53caf0f0ae102e941412b00714e52addf4c456ed59022924b5274b5f0ac671ff",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.outerKernel_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "lemma",
+  "line": 599,
+  "labels": [
+   "def:rank-one-kernel"
+  ],
+  "sha256": "f1ff15b1f45943e79874870481b346f8e4b8b198e201faf83649f2d4e30a8c2a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.posSemidef_iff_re_sum_kernel",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "theorem",
+  "line": 372,
+  "labels": [
+   "prop:positive-semidefinite-kernel-forms"
+  ],
+  "sha256": "a049d37a8179dbf71c1d351c520bf66b04fb481ebc1edc6f27945a361c222a81",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.posSemidef_iff_re_sum_kernel'",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "theorem",
+  "line": 378,
+  "labels": [
+   "def:positive-semidefinite-kernel",
+   "prop:positive-semidefinite-kernel-forms",
+   "thm:rkhs-kernel"
+  ],
+  "sha256": "3116d242fcc67f563dcbd08dea668f788a3f272885a22bed783b5213c48aa961",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.posSemidef_kernel",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "theorem",
+  "line": 317,
+  "labels": [
+   "thm:rkhs-kernel"
+  ],
+  "sha256": "a31ae4f8b90c4994494e74376fdeb9426004203d344779aff7293c51fd25fa07",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.posSemidef_norm_sq_smul_kernel_sub_outerKernel",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "theorem",
+  "line": 639,
+  "labels": [
+   "prop:rank-one-kernel"
+  ],
+  "sha256": "0802e3387e5bb9a009a610e80ce9f1fd124e68efb7afc0c1e089f876c20bbb3a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.posSemidef_outerKernel",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "lemma",
+  "line": 622,
+  "labels": [
+   "prop:rank-one-kernel"
+  ],
+  "sha256": "ddd84a245ad8a00b068e549f8debf557dea551296cba0c83a67def0116cacbc0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.posSemidef_tfae",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "theorem",
+  "line": 339,
+  "labels": [
+   "prop:positive-semidefinite-kernel-forms"
+  ],
+  "sha256": "9d11a42406b4af61d429414131af83839be2ca4f1fb5aa4e6441f78da4f59187",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.tendstoUniformlyOn_of_norm_kerFun_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "theorem",
+  "line": 248,
+  "labels": [
+   "prop:rkhs-uniform-convergence"
+  ],
+  "sha256": "34e1e5fdf1e19fb83785f41fd0bf40b7a15ef6a7c4e8abf820c2cc62d5585eb9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RKHS.tendstoUniformly_of_norm_kerFun_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Reproducing.lean",
+  "kind": "theorem",
+  "line": 263,
+  "labels": [
+   "prop:rkhs-uniform-convergence"
+  ],
+  "sha256": "88710d1cd0737aada694f7a1e29afee254850e037f438667d3de90e9880b691e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SeparableWeaklyLocallyCompactGroup.sigmaCompactSpace",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
@@ -6663,6 +11809,19 @@
    "prop:one-compact-neighbourhood"
   ],
   "sha256": "115129da2667cc52cb2c6464f6c4225ea46fbbabae683efb3ff9dbb460ec1bfe",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SeparationQuotient.inner_mk_mk",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Completion.lean",
+  "kind": "theorem",
+  "line": 43,
+  "labels": [
+   "prop:inner-product-norm"
+  ],
+  "sha256": "1789796bcbd090e5fe6ca6c17cf2295fc1896962e826a5e4a0ac06aea173f44b",
   "group": 2,
   "review": "Mathlib"
  },
@@ -6767,6 +11926,19 @@
    "def:standard-borel"
   ],
   "sha256": "bbf081bfb37ccfdb92e979e783f5e6c0d1d3060f8d31c16dc9aa82a07a8c18bf",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StarOrderedRing.nonneg_iff_spectrum_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean",
+  "kind": "lemma",
+  "line": 942,
+  "labels": [
+   "prop:positive-spectrum"
+  ],
+  "sha256": "95fa50dd3458919edbcc81666e0c1933edbb8c134e4f89ed7de99912b25808c5",
   "group": 2,
   "review": "Mathlib"
  },
@@ -7109,6 +12281,84 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Submodule.HasOrthogonalProjection",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean",
+  "kind": "class",
+  "line": 50,
+  "labels": [
+   "def:orthogonal-projection"
+  ],
+  "sha256": "7ef3561de57b60caa752749a934ddca42810c4a4bbe588221894b8a4c400edc2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.HasOrthogonalProjection.ofCompleteSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean",
+  "kind": "instance",
+  "line": 55,
+  "labels": [
+   "def:orthogonal-projection"
+  ],
+  "sha256": "bc62a0a555793c9f33a90759df483caa0da2c78868541ec0bfeb12981725a9dd",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.IsOrtho",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Orthogonal.lean",
+  "kind": "def",
+  "line": 259,
+  "labels": [
+   "def:orthonormal-basis"
+  ],
+  "sha256": "be371033afba3902b924d3248d9494cc164244ddf9c58535ded80461076bc116",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.Quotient.inner_mk_mk",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/ProdL2.lean",
+  "kind": "theorem",
+  "line": 192,
+  "labels": [
+   "prop:orthogonal-decomposition"
+  ],
+  "sha256": "8990dfc017e5e2ff867bfbcdeaee2243fa10279ebf700987719858feb05f2193",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.adjoint",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/LinearPMap.lean",
+  "kind": "def",
+  "line": 265,
+  "labels": [
+   "thm:unbounded-adjoint-closed"
+  ],
+  "sha256": "7dc8b1370f47668cf4f29cac65777670a798bc09c4efe9e4e278d6b7c7ff1f82",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.coe_iSup_of_directed",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Span/Defs.lean",
+  "kind": "theorem",
+  "line": 349,
+  "labels": [
+   "prop:projection-limits"
+  ],
+  "sha256": "ca3c43cb34cdbe8ecb1da597b9913f1a6618bb686cebbd3b8224a48ae6f0c7f2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Submodule.eq_bot_of_le_smul_of_le_jacobson",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Nakayama.lean",
@@ -7118,6 +12368,786 @@
    "thm:nakayama"
   ],
   "sha256": "8fd36633c41babce76f0a594de20644a06d277dc929147e6ee9924f4e8437bad",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.eq_starProjection_of_mem_of_inner_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean",
+  "kind": "theorem",
+  "line": 182,
+  "labels": [
+   "prop:orthogonal-projection"
+  ],
+  "sha256": "3507418484ec33117a1e5bd80020d01ebc078b2693fc3c7d3e5af2cf4d8d951f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.existsUnique_from_graph",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 949,
+  "labels": [
+   "prop:partially-defined-graph"
+  ],
+  "sha256": "510568027f154cac5ce7da5b0caaa0cbcdc0f259f4ef4ab3c6e0208756453fba",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.exists_add_mem_mem_orthogonal",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean",
+  "kind": "theorem",
+  "line": 488,
+  "labels": [
+   "prop:orthogonal-complement"
+  ],
+  "sha256": "a25bfbe9171938613549159c8a7ff19a763bbdcd84f402f3cba68cdee398fea4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.exists_norm_eq_iInf_of_complete_subspace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Projection/Minimal.lean",
+  "kind": "theorem",
+  "line": 237,
+  "labels": [
+   "thm:closed-convex-projection"
+  ],
+  "sha256": "38b7e03440e568b0c7806dccbdf229982e1ed67eb5e387fe0d93106aeb339b01",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.inf_orthogonal_eq_bot",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Orthogonal.lean",
+  "kind": "theorem",
+  "line": 112,
+  "labels": [
+   "prop:invariant-subspaces",
+   "prop:orthogonality"
+  ],
+  "sha256": "67a7bd68b6e6e52b59122a833b5bfbb4bbf95e769372f63f918ed0305a56b580",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.innerProductSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Subspace.lean",
+  "kind": "instance",
+  "line": 36,
+  "labels": [
+   "ex:hilbert-spaces"
+  ],
+  "sha256": "183f2b26c7dd314301ccff9610409620e199dcb213c4924ee4f56555768d4208",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.inner_quotient_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/ProdL2.lean",
+  "kind": "theorem",
+  "line": 188,
+  "labels": [
+   "prop:orthogonal-decomposition"
+  ],
+  "sha256": "4f0a7f664ac35bc785621bccce93deea234898579823790c66ab61a6412f824b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.inner_starProjection_left_eq_right",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean",
+  "kind": "theorem",
+  "line": 664,
+  "labels": [
+   "prop:orthogonal-projection"
+  ],
+  "sha256": "878dcd1c0680cb24b7ddcb56166f4b818b38c224e9f597a69787951c8f1dbc37",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.instQuotientInnerProductSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/ProdL2.lean",
+  "kind": "instance",
+  "line": 179,
+  "labels": [
+   "prop:orthogonal-decomposition",
+   "thm:rkhs-sum"
+  ],
+  "sha256": "80bca17cc6b28eb78afc26336058158f926073ae8a8f07f84b1ffb6d7dc7940d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.isClosed_orthogonal",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Orthogonal.lean",
+  "kind": "theorem",
+  "line": 128,
+  "labels": [
+   "prop:orthogonality",
+   "prop:rkhs-closed-subspace"
+  ],
+  "sha256": "d5a604ff9d420ac0a29685f22bb088dbe9e0d4eb43533e1de10001e483e6def1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.isCompl_orthogonal",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "prop:orthogonal-complement"
+  ],
+  "sha256": "41cb0fe9ccf1be6e0223c5f6fada2c7bfb92fdfc7f232ee32093c0c04de662bf",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.isIdempotentElem_starProjection",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean",
+  "kind": "lemma",
+  "line": 309,
+  "labels": [
+   "prop:orthogonal-projection"
+  ],
+  "sha256": "d141d4f2ac8a2cc9c80cd76f63998d4e56349fe931a9681ed038676c3b351b27",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.isOrtho_span",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Orthogonal.lean",
+  "kind": "theorem",
+  "line": 366,
+  "labels": [
+   "prop:orthogonality"
+  ],
+  "sha256": "d7e3e58199b148021c83a0385b99e474eb243f79d52fd6cb3368b6eb73184628",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.isSymmetric_projection_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Symmetric.lean",
+  "kind": "theorem",
+  "line": 290,
+  "labels": [
+   "prop:projections"
+  ],
+  "sha256": "f28af96a57eef838a7dc374d1059a5870b7d328669b55c75eb25532c3b728b4c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.ker_starProjection",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean",
+  "kind": "lemma",
+  "line": 346,
+  "labels": [
+   "prop:orthogonal-projection",
+   "thm:orthonormal-sets"
+  ],
+  "sha256": "80260441fd676548b9c320006b57f380cbe5b08b04723b09ba2a1e8df2c181fc",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.le_orthogonal_orthogonal",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Orthogonal.lean",
+  "kind": "theorem",
+  "line": 182,
+  "labels": [
+   "prop:orthogonality"
+  ],
+  "sha256": "10265cba22035a95034d4df0c5ac1a4c75f2d27b79a5503fa4182034e45549c2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.mem_adjoint_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 271,
+  "labels": [
+   "thm:unbounded-adjoint-closed"
+  ],
+  "sha256": "8c07c311d3bbc38d6497c3f664184fa201a51bddf90f41ab9c5e2b8dc458083c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.norm_eq_iInf_iff_inner_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Projection/Minimal.lean",
+  "kind": "theorem",
+  "line": 292,
+  "labels": [
+   "prop:orthogonal-projection",
+   "thm:closed-convex-projection"
+  ],
+  "sha256": "5cdd5970610ed1539658779b7039fdeb21dce95804f6aa8544f0bf6f4f9dcfbe",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.norm_sq_eq_add_norm_sq_starProjection",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean",
+  "kind": "theorem",
+  "line": 619,
+  "labels": [
+   "prop:orthogonal-complement",
+   "prop:orthogonal-projection"
+  ],
+  "sha256": "a0520b178e83dec2a8404205aad4db2d44ec280eb5f3a660c0bcbb782eab27e0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.norm_starProjection",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean",
+  "kind": "theorem",
+  "line": 448,
+  "labels": [
+   "prop:orthogonal-projection"
+  ],
+  "sha256": "7ae187a79d1b32136471fdb6cf428d1b8b5f61cee89bc1992e32d124cca7888c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.orthogonal",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Orthogonal.lean",
+  "kind": "def",
+  "line": 42,
+  "labels": [
+   "def:orthonormal-basis"
+  ],
+  "sha256": "37528be74da849756998f2010d1242d5172afa8a4f33b2f35a1f82d90409f93e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.orthogonalDecomposition",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/ProdL2.lean",
+  "kind": "def",
+  "line": 88,
+  "labels": [
+   "prop:orthogonal-decomposition"
+  ],
+  "sha256": "827e2f0fc01da30c3bd8c50bc662cbe12a3e3bdfb0113da52663f72ceb180d4e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.orthogonalProjectionOnto",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean",
+  "kind": "def",
+  "line": 122,
+  "labels": [
+   "def:orthogonal-projection"
+  ],
+  "sha256": "77e7347e69f1d5461dc0aa4c3d30f52bc19fece047a61350546f7b173caa87a6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.orthogonal_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Orthogonal.lean",
+  "kind": "lemma",
+  "line": 225,
+  "labels": [
+   "prop:orthogonality"
+  ],
+  "sha256": "465ceb5cf10827a4ca6318532851ea1dd96e2dd3d295aed0b833f2c8df16a1d9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.orthogonal_eq_bot_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Projection/Submodule.lean",
+  "kind": "theorem",
+  "line": 125,
+  "labels": [
+   "prop:orthogonal-complement"
+  ],
+  "sha256": "e88438126466aed5fe5d695b597ea9a9abe941af4282bc3cadfbb3a2d566dfce",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.orthogonal_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Orthogonal.lean",
+  "kind": "theorem",
+  "line": 173,
+  "labels": [
+   "prop:orthogonality"
+  ],
+  "sha256": "dd4a6de5c1ca73ea779f658fd1cf567074b7efe6459d543c7503eafa7cc4860d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.orthogonal_orthogonal",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Projection/Submodule.lean",
+  "kind": "theorem",
+  "line": 59,
+  "labels": [
+   "prop:orthogonal-complement"
+  ],
+  "sha256": "70cf6bbdcf78a3daeb405849657fedb34fd636684e52720cde38ab33602b1fde",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.orthogonal_orthogonal_eq_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Projection/Submodule.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "prop:orthogonal-complement"
+  ],
+  "sha256": "3334016daa9f9e4dfa457ec867dfa29623ffaa9573f58bbf4c7419e93dfa54f9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.quotientEquivOrthogonal",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/ProdL2.lean",
+  "kind": "def",
+  "line": 143,
+  "labels": [
+   "prop:orthogonal-decomposition",
+   "thm:rkhs-sum"
+  ],
+  "sha256": "b85aa83a57f99603c444913a85770910a4966972016fe81d45a17143e9170619",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.range_starProjection",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean",
+  "kind": "lemma",
+  "line": 313,
+  "labels": [
+   "prop:orthogonal-projection",
+   "prop:projections"
+  ],
+  "sha256": "5e75621ecadd51d4aa49ed2fe16eef91cd446779476a9059c8beb5b38af85058",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.re_inner_starProjection_eq_normSq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean",
+  "kind": "lemma",
+  "line": 710,
+  "labels": [
+   "prop:orthogonal-projection"
+  ],
+  "sha256": "9f265a18fe6b31a1a4bb11e3a3aa5c96915ae65cb67ad679ed9f00ff3b2519d3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.reflection",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Projection/Reflection.lean",
+  "kind": "def",
+  "line": 53,
+  "labels": [
+   "prop:reflection"
+  ],
+  "sha256": "1d9815b9a6236be7c7974b65b7103c3c0db1056b86734835ea6ea96e0bce9e76",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.reflection_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Projection/Reflection.lean",
+  "kind": "theorem",
+  "line": 68,
+  "labels": [
+   "prop:reflection"
+  ],
+  "sha256": "3c753ceb84dd9e3527d231883587bd6584d651b33d4bd40102c7fc8b2eadb7ec",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.reflection_eq_self_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Projection/Reflection.lean",
+  "kind": "theorem",
+  "line": 115,
+  "labels": [
+   "prop:reflection"
+  ],
+  "sha256": "ae14474de0d34f35c60820143c649a5d5239774e612d6e7aa24075432233bc9d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.reflection_mem_subspace_orthogonalComplement_eq_neg",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Projection/Reflection.lean",
+  "kind": "theorem",
+  "line": 144,
+  "labels": [
+   "prop:reflection"
+  ],
+  "sha256": "21f35cdc4fc2731984fae0b475da76e5ca81a171acb570e7d28e7107d968a736",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.reflection_orthogonal_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Projection/Reflection.lean",
+  "kind": "theorem",
+  "line": 102,
+  "labels": [
+   "prop:reflection"
+  ],
+  "sha256": "9df8ea374989fba05994afff5cd9c25830afeb2daf61b8e3e42832807d5a2912",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.reflection_reflection",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Projection/Reflection.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "prop:reflection"
+  ],
+  "sha256": "bc91a208198e0c1f564aec5e66b31fe93eca099a3c4132ff7e1bc1a56d6fdb9e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.reflection_sub",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Projection/Reflection.lean",
+  "kind": "theorem",
+  "line": 157,
+  "labels": [
+   "prop:reflection"
+  ],
+  "sha256": "d218a23a245784de4d2e63d906a9eb4612bc4084d867557cbd06f02dc825b05d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.starProjection",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean",
+  "kind": "def",
+  "line": 133,
+  "labels": [
+   "def:orthogonal-projection",
+   "prop:orthogonal-projection",
+   "thm:closed-convex-projection"
+  ],
+  "sha256": "047ee11a3452f8043f3a8a32baf0175795afdabeaa767bd20629a6865d37d942",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.starProjection_comp_starProjection_eq_zero_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean",
+  "kind": "theorem",
+  "line": 530,
+  "labels": [
+   "prop:orthogonal-projection"
+  ],
+  "sha256": "d4b44818704051bce7a7b482c5664e170c21b5901639d50c5c616ef22ec25b4b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.starProjection_comp_starProjection_of_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean",
+  "kind": "theorem",
+  "line": 566,
+  "labels": [
+   "prop:orthogonal-projection"
+  ],
+  "sha256": "71f1fc8de414fffbbbd1adb2ff29bbab90415d7c16bffab4de2075d5125ba693",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.starProjection_eq_self_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean",
+  "kind": "theorem",
+  "line": 301,
+  "labels": [
+   "prop:orthogonal-projection"
+  ],
+  "sha256": "34d1009c506086809eb2f5b802f4a0d2011601d5ed72e6e7d050cf85a46c9f47",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.starProjection_inj",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Positive.lean",
+  "kind": "theorem",
+  "line": 557,
+  "labels": [
+   "prop:projections"
+  ],
+  "sha256": "3013eb52dcf2005b9c4e8b81d30d8866fbee1efb47d78a6f81068915e7fff193",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.starProjection_le_starProjection_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Positive.lean",
+  "kind": "theorem",
+  "line": 549,
+  "labels": [
+   "prop:projections"
+  ],
+  "sha256": "f646895d35a6c37f7c29d8ea70e9a293a860927efbc009cc28262a93c25d92bd",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.starProjection_minimal",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean",
+  "kind": "theorem",
+  "line": 229,
+  "labels": [
+   "prop:orthogonal-complement",
+   "prop:orthogonal-projection"
+  ],
+  "sha256": "fad8e5ce8e2952fee37d520ba17a8a771fd484ad8d9398efdeb03fef25363d19",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.starProjection_norm_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean",
+  "kind": "theorem",
+  "line": 397,
+  "labels": [
+   "prop:orthogonal-projection"
+  ],
+  "sha256": "74750798a20950640ba9631546bec2bcfe20d6450555b6e39c3a4363e1dea33b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.starProjection_orthogonal",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean",
+  "kind": "lemma",
+  "line": 218,
+  "labels": [
+   "prop:orthogonal-complement",
+   "prop:orthogonal-projection"
+  ],
+  "sha256": "fa366f90a2927ed2448ef48b9f1f9fbcdbfc17bf336aa4ed7cf81c1858cb9f1a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.starProjection_tendsto_closure_iSup",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Projection/Submodule.lean",
+  "kind": "theorem",
+  "line": 138,
+  "labels": [
+   "prop:projection-limits"
+  ],
+  "sha256": "09b9675cab397f27eacee65d2e45f831859a7babe567398177a9a15723e23a56",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.starProjection_tendsto_self",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Projection/Submodule.lean",
+  "kind": "theorem",
+  "line": 166,
+  "labels": [
+   "prop:projection-limits"
+  ],
+  "sha256": "d010f759180d3e1b2a59f10f5a9d1e76189aa3e0d0be02e0569519bdd23b4236",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.sup_orthogonal_inf_of_hasOrthogonalProjection",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Projection/Submodule.lean",
+  "kind": "theorem",
+  "line": 39,
+  "labels": [
+   "prop:invariant-subspaces"
+  ],
+  "sha256": "22dace55158c8511a2fb9bb57c122bf453bfb7feec86a9d4ab3416bed25e9663",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.sup_orthogonal_of_hasOrthogonalProjection",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Projection/Submodule.lean",
+  "kind": "theorem",
+  "line": 52,
+  "labels": [
+   "thm:orthonormal-sets"
+  ],
+  "sha256": "5b3894a703fab511d3afc79639e87e1838973a87a90586c78d1203a83eaacab7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.toLinearPMap",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearPMap.lean",
+  "kind": "def",
+  "line": 997,
+  "labels": [
+   "prop:partially-defined-graph"
+  ],
+  "sha256": "3f2efd622e8277b999b0c79579da8fee223236398c0cb566d4ac38bf0bbfb607",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.toLinearPMap_domain",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 1002,
+  "labels": [
+   "prop:partially-defined-graph"
+  ],
+  "sha256": "f31a70833726c269f168f50f536c3cad5cc4bbbaee538e6366b32bc99f17334f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.toLinearPMap_graph_eq",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 1023,
+  "labels": [
+   "prop:closure",
+   "prop:partially-defined-graph"
+  ],
+  "sha256": "3f1027cc88c4b13e87cc58c4bc8fd90530e4d395e139f762e7b36c7e8ef1d06f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.toLinearPMap_range",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearPMap.lean",
+  "kind": "theorem",
+  "line": 1040,
+  "labels": [
+   "prop:partially-defined-graph"
+  ],
+  "sha256": "7c2f093bc9ac159518570cb3e57cbd53632ac83c2da81757ce708d58cf2bf02d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.top_orthogonal_eq_bot",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Orthogonal.lean",
+  "kind": "theorem",
+  "line": 200,
+  "labels": [
+   "prop:orthogonality"
+  ],
+  "sha256": "ed3d5a465c34ef76a95e9a794a0fcc476191ea4fa21828307738eaff00027c33",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.topologicalClosure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/Basic.lean",
+  "kind": "def",
+  "line": 171,
+  "labels": [
+   "prop:closure"
+  ],
+  "sha256": "b0baaa89c3fc267bba35b74ebcace60b95b631dce68ee4b5c9a21fb8bbbe4383",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.topologicalClosure_eq_top_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Projection/Submodule.lean",
+  "kind": "theorem",
+  "line": 182,
+  "labels": [
+   "prop:orthogonal-complement"
+  ],
+  "sha256": "f767c17b5143b533fead76a8263267d931d0bea263331dc42056e8dcb9257a75",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.triorthogonal_eq_orthogonal",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Projection/Submodule.lean",
+  "kind": "theorem",
+  "line": 178,
+  "labels": [
+   "prop:orthogonality"
+  ],
+  "sha256": "f4b57e7c7bbaa9ac1747c7cc4ce15f2b9a8e294ca9bad1a91de35696f4ed695a",
   "group": 2,
   "review": "Mathlib"
  },
@@ -7145,6 +13175,58 @@
    "prop:units-products"
   ],
   "sha256": "9193cd11ec15f38020cb98f963cec24ae075c43f62ce04a8f2b122b84605a617",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Summable.of_norm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Group/InfiniteSum.lean",
+  "kind": "theorem",
+  "line": 215,
+  "labels": [
+   "lem:unconditional-cauchy"
+  ],
+  "sha256": "1b7fe1c7555ca6907a3ce05ba5ee86ec5bfd12a4165c5c5823a78e5ffd2e0199",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorProduct.inner_tmul",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+  "kind": "theorem",
+  "line": 69,
+  "labels": [
+   "prop:tensor-product-inner-product"
+  ],
+  "sha256": "c1ba50a908a60c0cf7059165fb80880ec61f0c01abdb2238b328f96c00e25504",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorProduct.instInnerProductSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+  "kind": "instance",
+  "line": 144,
+  "labels": [
+   "prop:tensor-product-inner-product"
+  ],
+  "sha256": "577574c8795f1c9d466558b9bac0120dbb2bd15d8085b567b324887e4dc8b503",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorProduct.norm_tmul",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+  "kind": "theorem",
+  "line": 146,
+  "labels": [
+   "prop:tensor-product-inner-product"
+  ],
+  "sha256": "c9ec9fa385b7f8689ce9abab8bb02e990ea3970720754c24ba7677b7dd64c7c4",
   "group": 2,
   "review": "Mathlib"
  },
@@ -7607,6 +13689,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "UniformSpace.Completion.completeSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Completion.lean",
+  "kind": "instance",
+  "line": 302,
+  "labels": [
+   "prop:hilbert-completion"
+  ],
+  "sha256": "a785d8cd5fda7de0e8cfe83d2fdd025433675e953408478a27b4180981250b1e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformSpace.Completion.denseRange_coe",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Completion.lean",
+  "kind": "theorem",
+  "line": 326,
+  "labels": [
+   "prop:hilbert-completion"
+  ],
+  "sha256": "8f7d67540d730d9a058878b8e699c990371fc4fc81742077ff7e337fe8935550",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformSpace.Completion.innerProductSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Completion.lean",
+  "kind": "instance",
+  "line": 92,
+  "labels": [
+   "prop:hilbert-completion"
+  ],
+  "sha256": "444a4a97a2e3d2fc8237621fd3828e0ab4b62586eb0455090d2a121dcd66654e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformSpace.Completion.inner_coe",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Completion.lean",
+  "kind": "theorem",
+  "line": 69,
+  "labels": [
+   "prop:hilbert-completion"
+  ],
+  "sha256": "bed62988c9e5b36b0dafb27c7cfb5cf15401407b9e74904add859f065649ff53",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "UniformSpace.Completion.instAddCommGroup",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/GroupCompletion.lean",
@@ -7661,6 +13795,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "UniformSpace.Completion.toComplₗᵢ",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Completion.lean",
+  "kind": "def",
+  "line": 49,
+  "labels": [
+   "prop:hilbert-completion"
+  ],
+  "sha256": "6704e5674ac02d1a47f69a1d2f6bfe08881e535eed84965fde08e719ea3b1f34",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "UniformSpace.toCompletelyRegularSpace",
   "source": "mathlib",
   "file": "Mathlib/Topology/UniformSpace/Uniformizable.lean",
@@ -7670,6 +13817,19 @@
    "thm:groups-completely-regular"
   ],
   "sha256": "8663d8a5b9bfbbeb37eea28ee2a17c96060bc2625286e7925960383f57c491db",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Unitary.linearIsometryEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "def",
+  "line": 968,
+  "labels": [
+   "prop:isometries-unitaries"
+  ],
+  "sha256": "5caff0d6e0d4ae03726bdd167d3fbcf17ec31e5aaa7049bf05d4b97b3f679e93",
   "group": 2,
   "review": "Mathlib"
  },
@@ -7892,6 +14052,20 @@
    "thm:banach-alaoglu"
   ],
   "sha256": "6334cc293dc2fd9341408924b7eb3222f7fbcba222d6f234491cf6374589975c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WithLp.instProdInnerProductSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/ProdL2.lean",
+  "kind": "instance",
+  "line": 31,
+  "labels": [
+   "def:hilbert-sum",
+   "prop:hilbert-dimension"
+  ],
+  "sha256": "1b5a5c7d681ba1c5cc14bec98e0599f5ce8a3561adb5be6a3b665c1935550160",
   "group": 2,
   "review": "Mathlib"
  },
@@ -8130,6 +14304,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "continuous_inner",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Continuous.lean",
+  "kind": "theorem",
+  "line": 63,
+  "labels": [
+   "prop:inner-product-norm"
+  ],
+  "sha256": "f3c3ac5cee5e80ba4f2b26e042ad79916bb2831fdb8a234977272430f256d0ec",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "continuous_of_continuousAt_one",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Neighborhood.lean",
@@ -8352,6 +14539,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "eigenvalue_nonneg_of_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Spectrum.lean",
+  "kind": "theorem",
+  "line": 401,
+  "labels": [
+   "prop:self-adjoint-eigenvalues"
+  ],
+  "sha256": "0620b236ca414cc348efdf3f0da8f5776e6ee51ff36047d9d6bbb3ab40eaaa00",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "eigenvalue_pos_of_pos",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Spectrum.lean",
+  "kind": "theorem",
+  "line": 410,
+  "labels": [
+   "prop:self-adjoint-eigenvalues"
+  ],
+  "sha256": "cc63efa87aac938d0d76a4a7cc6d94a00d96cf4d02566884f3aa84f1f9db7570",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "eq_borel_upgradeStandardBorel",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
@@ -8457,6 +14670,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "exists_forall_closed_ball_dist_add_le_two_sub",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Uniform.lean",
+  "kind": "theorem",
+  "line": 55,
+  "labels": [
+   "ex:uniformly-convex-spaces"
+  ],
+  "sha256": "c53d8710915f6c0a1cfcd3979e7d513f1beb61d2540aaacd920279085a932dc9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "exists_hilbertBasis",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/l2Space.lean",
+  "kind": "theorem",
+  "line": 640,
+  "labels": [
+   "thm:orthonormal-basis-existence"
+  ],
+  "sha256": "14bd4f19dbef4bb9d76ab698ca6307b1d29992f1b71b507cb0cccb9933217478",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "exists_maximal_orthonormal",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Orthonormal.lean",
+  "kind": "theorem",
+  "line": 268,
+  "labels": [
+   "thm:orthonormal-basis-existence"
+  ],
+  "sha256": "b161cfb25ba1da598d4747239ab2b2c873f42494984194a8262d79b95e87b69e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "exists_nat_nat_continuous_surjective_of_completeSpace",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
@@ -8466,6 +14718,19 @@
    "thm:baire-space-surjection"
   ],
   "sha256": "4117efe4f6e4b8d91e7c4b66cfe83873bd9edc5fa320baae09f1650c8e99c6e2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "exists_norm_eq_iInf_of_complete_convex",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Projection/Minimal.lean",
+  "kind": "theorem",
+  "line": 40,
+  "labels": [
+   "thm:closed-convex-projection"
+  ],
+  "sha256": "2251274f803acb77a647989afc9b978d7de96c66e1f3abbec9c20846914a1e52",
   "group": 2,
   "review": "Mathlib"
  },
@@ -8483,6 +14748,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "exists_orthonormalBasis",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "theorem",
+  "line": 1054,
+  "labels": [
+   "thm:orthonormal-basis-existence"
+  ],
+  "sha256": "2fe793a7e9dcb153a4e0759a565801a1ce02f6828679eef683543578af972f40",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "exists_perfect_nonempty_of_isClosed_of_not_countable",
   "source": "mathlib",
   "file": "Mathlib/Topology/Perfect.lean",
@@ -8492,6 +14770,45 @@
    "cor:perfect-subset-closed"
   ],
   "sha256": "73197a2b06c41a63a64a9b418325036091826e053dc74c1d2fd3a54d1fd9535b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ext_inner_left",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 323,
+  "labels": [
+   "prop:orthogonality"
+  ],
+  "sha256": "0a69a103326277b6a105f184880e0eed16be9744550c3203789299f093d28230",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ext_inner_map",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/LinearMap.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "prop:quadratic-form"
+  ],
+  "sha256": "8a06db3c731fa41132004bb3dfaaa91a4fa121cbb5b069a4d39fb20f173d9999",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ext_inner_right",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 329,
+  "labels": [
+   "lem:hilbert-adjoint-existence"
+  ],
+  "sha256": "8a558ee2bddfe6a83cdaf7714dc7c8b7a21c136a5c75b45fd81c02f02e37cef5",
   "group": 2,
   "review": "Mathlib"
  },
@@ -8544,6 +14861,72 @@
    "thm:hahn"
   ],
   "sha256": "37d0f043498c5f73bff75e09302d87273eb9ebe5ee706146a90de359cdb313e9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "inner_eq_sum_norm_sq_div_four",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 553,
+  "labels": [
+   "prop:polarization",
+   "thm:jordan-von-neumann"
+  ],
+  "sha256": "d05174218b9c4c922b09cb84663855a89c9ea1c105e8668e707997aac2c10e4b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "inner_eq_zero_of_left",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Basic.lean",
+  "kind": "lemma",
+  "line": 481,
+  "labels": [
+   "prop:inner-product-norm"
+  ],
+  "sha256": "f0c2b980e1070be2f2801bf6622c8ee733225a874d07d56bdabe7f7b5518205c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "inner_map_polarization'",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/LinearMap.lean",
+  "kind": "theorem",
+  "line": 65,
+  "labels": [
+   "prop:quadratic-form"
+  ],
+  "sha256": "a868a3ad9271d0962ac0028773840ea81c6f6ecdd00fd9b62389b4ec07a9cd6f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "inner_map_self_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/LinearMap.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "prop:quadratic-form"
+  ],
+  "sha256": "9d2f694a1470ba09c0cafda9328676dfa848a2de33874498e00f41fbfcb3a721",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "inner_mul_inner_self_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 280,
+  "labels": [
+   "prop:cauchy-schwarz"
+  ],
+  "sha256": "5e60d296b4f1528867299010cc5c722294cbd2b1edf665e6af9abf15383959b9",
   "group": 2,
   "review": "Mathlib"
  },
@@ -8874,6 +15257,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isStarProjection_iff_eq_starProjection_range",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "theorem",
+  "line": 512,
+  "labels": [
+   "prop:projections"
+  ],
+  "sha256": "8928b6ee4ba1f93103a42246df1f1b5e0d5860817597babbcb4941d56bf55fab",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isStarProjection_starProjection",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
+  "kind": "theorem",
+  "line": 506,
+  "labels": [
+   "prop:projections"
+  ],
+  "sha256": "5213af8fc7d3b6bcf5cc36554f3385997508335f4bdbd7b678784ed39b9d8df0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isTopologicalGroup_induced",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
@@ -8927,6 +15336,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "linearIndependent_of_ne_zero_of_inner_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 351,
+  "labels": [
+   "prop:orthogonality"
+  ],
+  "sha256": "fc2e5a59cf6a39041c5d9dc1f2e6030aeb06dfefdba6f864cb614c45d2549f3f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "littleWedderburn",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/LittleWedderburn.lean",
@@ -8936,6 +15358,99 @@
    "thm:wedderburn-little"
   ],
   "sha256": "3df62372c05c896d6f5e507536c38bf829fe1e44eade899bdd0e7000e6a6e290",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "lp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Lp/lpSpace.lean",
+  "kind": "def",
+  "line": 378,
+  "labels": [
+   "def:hilbert-sum"
+  ],
+  "sha256": "767c59c4ba0b47cddbc3a27ce2f9d61d918d3009f2add755cf7cce81feffe1fa",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "lp.completeSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Lp/lpSpace.lean",
+  "kind": "instance",
+  "line": 1364,
+  "labels": [
+   "ex:hilbert-spaces",
+   "prop:hilbert-sum"
+  ],
+  "sha256": "f3d875fda0e4b3d1fcc27b2be95094d1e91e2084e282154cdc0ec7be03f2763f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "lp.hasSum_inner",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/l2Space.lean",
+  "kind": "theorem",
+  "line": 156,
+  "labels": [
+   "prop:hilbert-sum"
+  ],
+  "sha256": "67d327affe492dd4c239cd9945ff83bb7c12773198adb70a122b1ba1c45752fe",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "lp.hasSum_norm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Lp/lpSpace.lean",
+  "kind": "theorem",
+  "line": 474,
+  "labels": [
+   "prop:orthogonal-family"
+  ],
+  "sha256": "56584754978b82e4e7d94d93c34a1ed6e654c7955de8d2df481103c58a726217",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "lp.inner_eq_tsum",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/l2Space.lean",
+  "kind": "theorem",
+  "line": 153,
+  "labels": [
+   "prop:hilbert-sum"
+  ],
+  "sha256": "9479ddf60317a358fdffbaee3b8787eee65bd9f47105694117378861c0c4336f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "lp.instInnerProductSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/l2Space.lean",
+  "kind": "instance",
+  "line": 116,
+  "labels": [
+   "def:hilbert-sum",
+   "prop:hilbert-sum"
+  ],
+  "sha256": "48246771def405aab05248017e6d44e1fe0a8bd43fe243a8f9d4dbf593ab494f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "lp.summable_inner",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/l2Space.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "prop:hilbert-sum"
+  ],
+  "sha256": "2d7fdb0ed2c0685bf0f2df4c5325a5bea8f45f3a5d497e50619d855337a3e2f1",
   "group": 2,
   "review": "Mathlib"
  },
@@ -8966,6 +15481,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "maximal_orthonormal_iff_orthogonalComplement_eq_bot",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Projection/FiniteDimensional.lean",
+  "kind": "theorem",
+  "line": 343,
+  "labels": [
+   "thm:orthonormal-basis-characterisation"
+  ],
+  "sha256": "f6a472642b1d9c7baae6be315b2c19ded0538b0fc238caf62370c609b8cd4b81",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "measurableSingleton_of_standardBorel",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
@@ -8975,6 +15503,19 @@
    "prop:countably-generated"
   ],
   "sha256": "c021f14fced8673ccee61969d77963a3254a3419cb9e2d67b992ae72a9ffa3a8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "mem_closure_iff_seq_limit",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sequences.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "prop:closure"
+  ],
+  "sha256": "d3c5a6429e807f4722bf1f40c129eaaf2f962c55fa100adf65ae3a83ed615d93",
   "group": 2,
   "review": "Mathlib"
  },
@@ -9018,6 +15559,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "nonempty_innerProductSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/OfNorm.lean",
+  "kind": "theorem",
+  "line": 223,
+  "labels": [
+   "thm:jordan-von-neumann"
+  ],
+  "sha256": "96468c66bb52c0f553a8e7a37ad52ae4f1d2dd8fc407b215dc6548c7ead7ba6d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "nonempty_interior_of_iUnion_of_closed",
   "source": "mathlib",
   "file": "Mathlib/Topology/Baire/Lemmas.lean",
@@ -9040,6 +15594,84 @@
    "prop:meagre"
   ],
   "sha256": "2bb2057fb4b2979346aff669b31ae26ead0ffe8c6f13851e0baba39f0abf34a2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "norm_add_sq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 401,
+  "labels": [
+   "prop:polarization"
+  ],
+  "sha256": "dd1c1b2f0c967d728e41635092107454fe9f75e4e36af643dce13ab19e72dcb5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "norm_add_sq_eq_norm_sq_add_norm_sq_of_inner_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 586,
+  "labels": [
+   "prop:polarization"
+  ],
+  "sha256": "eb448dcb6b2ff330f817d000dfbc57e3354f6c0aeecc8f30060abe4a3e7dd124",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "norm_eq_iInf_iff_real_inner_le_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Projection/Minimal.lean",
+  "kind": "theorem",
+  "line": 145,
+  "labels": [
+   "thm:closed-convex-projection"
+  ],
+  "sha256": "12d0e0060965554d513509599492ef1f8baaa7d686a0ef637f5fa32ff834d720",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "norm_inner_eq_norm_tfae",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 729,
+  "labels": [
+   "prop:cauchy-schwarz"
+  ],
+  "sha256": "e92fc6027b0576e20fdb7d1cdd68f7adcad520651bf16810254c7b337e400464",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "norm_inner_le_norm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 454,
+  "labels": [
+   "prop:cauchy-schwarz"
+  ],
+  "sha256": "885bfff24eef3145853cb893e551c3e4889d8576149c31fe1fa632ca1c2df5ff",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "norm_sub_sq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 429,
+  "labels": [
+   "prop:polarization"
+  ],
+  "sha256": "1a10faee9269d5fede2b6cb4e968de1c8e1201450427c4e6a44c601794bbcd74",
   "group": 2,
   "review": "Mathlib"
  },
@@ -9083,6 +15715,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "nullSubmodule",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Group/NullSubmodule.lean",
+  "kind": "def",
+  "line": 62,
+  "labels": [
+   "prop:inner-product-norm"
+  ],
+  "sha256": "ad4b0b1dbef7bb1eed3b390bb1bf0367bc57ce484f51fa5c5d8b4613b23e6948",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ofDigits_cantorToTernary",
   "source": "mathlib",
   "file": "Mathlib/Topology/Instances/CantorSet.lean",
@@ -9118,6 +15763,19 @@
    "thm:cantor-set-ternary"
   ],
   "sha256": "5d1230aee17cd95bcd59becd548d46c36ba01ebf33d6daaccfc7aaf0c7860162",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "parallelogram_law_with_norm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 499,
+  "labels": [
+   "prop:parallelogram-law"
+  ],
+  "sha256": "e4d367478c61f5525e4d5bd650ecf9f660551839b8768a7ddbebc6dad5c5b7c9",
   "group": 2,
   "review": "Mathlib"
  },
@@ -9239,6 +15897,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "re_inner_eq_norm_add_mul_self_sub_norm_sub_mul_self_div_four",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 541,
+  "labels": [
+   "prop:polarization"
+  ],
+  "sha256": "85823be29536eda3d8f3e39515d6612daf108bfe682ea6d80ae010df1d78293e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "residual",
   "source": "mathlib",
   "file": "Mathlib/Topology/GDelta/Basic.lean",
@@ -9300,6 +15971,19 @@
    "prop:invariant-under-power-preimage"
   ],
   "sha256": "47b66ad44f7eb39ad307a8d99f3b31365bfdea78a5aa830eb555cd8a8554ab34",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "summable_iff_vanishing_norm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Group/InfiniteSum.lean",
+  "kind": "theorem",
+  "line": 54,
+  "labels": [
+   "lem:unconditional-cauchy"
+  ],
+  "sha256": "eb50483bfa015ede73522f0de9102078b7c73a0156872fa45bb66c87a9f9e8eb",
   "group": 2,
   "review": "Mathlib"
  },
@@ -9404,6 +16088,19 @@
    "def:uniform-structure"
   ],
   "sha256": "7c4575c62b2a0b35ef24c03b965f22b76ae89b24fe64060ba66bd54ef9496791",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "unitary",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Star/Unitary.lean",
+  "kind": "def",
+  "line": 38,
+  "labels": [
+   "def:self-adjoint-operator"
+  ],
+  "sha256": "23ce0b53a4d04a594c949c437adcb38eee55bc0b4bb2f94e2ac55d96be2b637c",
   "group": 2,
   "review": "Mathlib"
  },

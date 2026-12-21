@@ -217,6 +217,17 @@
 % Added the same day: BalcarFranek1997, the source of prop:extremely-disconnected
 % and cor:discrete-cohen, whose published text is not in Zotero.
 
+% Added on 21 December 2026 with the import of Hilbert spaces and their
+% operators from Mathlib (area 46, batch 1: the entries 46/20 Hilbert spaces,
+% 46/71 Reproducing kernel Hilbert spaces, 47/01 Operators on Hilbert spaces
+% and 47/02 Unbounded operators): the originals and textbooks those entries
+% would cite. Their new results are proved in full and linked to Mathlib, and
+% cite no new work. The session that added these entries had no Zotero
+% connector, so none of these works was searched for in Zotero: each entry is
+% removed as soon as a search finds its readable full text there. Every record
+% was checked on zbMATH or Crossref, as its annotation says (keyword
+% banach-spaces; c-star-algebras for KadisonRingrose1983).
+
 % ----------------------------------------------------------------- missing
 
 
@@ -330,6 +341,427 @@
                 TCJVEMWJ, without a file.},
 }
 
+@article{JordanvonNeumann1935,
+  author       = {Jordan, P. and von Neumann, J.},
+  title        = {On inner products in linear, metric spaces},
+  journaltitle = {Annals of Mathematics. Second Series},
+  volume       = {36},
+  number       = {3},
+  pages        = {719--723},
+  date         = {1935},
+  doi          = {10.2307/1968653},
+  keywords     = {missing, banach-spaces},
+  annotation   = {Zotero: not searched (no Zotero connector in the session that
+                  added this entry). Data checked on zbMATH (Zbl 0012.30702) and
+                  Crossref. The original of the theorem that a norm satisfying the
+                  parallelogram law comes from an inner product
+                  (thm:jordan-von-neumann in 46/20), which the entry names as
+                  Mathlib does and proves, citing no work; Mathlib's OfNorm.lean
+                  cites this paper.},
+}
+
+@article{Frechet1935,
+  author       = {Fr{\'e}chet, Maurice},
+  title        = {Sur la d{\'e}finition axiomatique d'une classe d'espaces
+                  vectoriels distanci{\'e}s applicables vectoriellement sur
+                  l'espace de {H}ilbert},
+  journaltitle = {Annals of Mathematics. Second Series},
+  volume       = {36},
+  number       = {3},
+  pages        = {705--718},
+  date         = {1935},
+  doi          = {10.2307/1968652},
+  keywords     = {missing, banach-spaces},
+  annotation   = {Zotero: not searched (no Zotero connector in the session that
+                  added this entry). Data checked on zbMATH (Zbl 0012.30701, JFM
+                  61.0435.03) and Crossref. With JordanvonNeumann1935, the source
+                  of the Fr{\'e}chet--von Neumann--Jordan theorem
+                  (thm:jordan-von-neumann in 46/20), which the entry names after
+                  Mathlib's OfNorm.lean, without attribution.},
+}
+
+@incollection{LaxMilgram1954,
+  author     = {Lax, P. D. and Milgram, A. N.},
+  title      = {Parabolic equations},
+  booktitle  = {Contributions to the theory of partial differential equations},
+  editor     = {Bers, Lipman and Bochner, Salomon and John, Fritz},
+  series     = {Annals of Mathematics Studies},
+  number     = {33},
+  publisher  = {Princeton University Press},
+  location   = {Princeton},
+  pages      = {167--190},
+  date       = {1954},
+  keywords   = {missing, banach-spaces},
+  annotation = {Zotero: not searched (no Zotero connector in the session that
+                added this entry). Data checked on zbMATH (Zbl 0058.08703 for the
+                paper, Zbl 0056.31602 for the volume). The original of the
+                Lax--Milgram theorem (thm:lax-milgram in 46/20), now stated under
+                its name only.},
+}
+
+@article{Aronszajn1950,
+  author       = {Aronszajn, N.},
+  title        = {Theory of reproducing kernels},
+  journaltitle = {Transactions of the American Mathematical Society},
+  volume       = {68},
+  number       = {3},
+  pages        = {337--404},
+  date         = {1950},
+  doi          = {10.2307/1990404},
+  keywords     = {missing, banach-spaces},
+  annotation   = {Zotero: not searched (no Zotero connector in the session that
+                  added this entry). Data checked on zbMATH (Zbl 0037.20701) and
+                  Crossref. The theory of reproducing kernels: the Moore--Aronszajn
+                  theorem (thm:moore-aronszajn in 46/71), sums and restrictions of
+                  kernels (thm:rkhs-sum, cor:rkhs-kernel-sum,
+                  prop:rkhs-closed-subspace), the bound by rank-one kernels
+                  (prop:rank-one-kernel).},
+}
+
+@book{Moore1935,
+  author     = {Moore, E. H.},
+  title      = {General Analysis},
+  subtitle   = {Part I},
+  note       = {With the cooperation of R. W. Barnard},
+  series     = {Memoirs of the American Philosophical Society},
+  number     = {1},
+  publisher  = {The American Philosophical Society},
+  location   = {Philadelphia},
+  date       = {1935},
+  keywords   = {missing, banach-spaces},
+  annotation = {Zotero: not searched (no Zotero connector in the session that
+                added this entry). Data checked on zbMATH (Zbl 0013.11605, JFM
+                61.0433.06). The existence part of thm:moore-aronszajn in 46/71,
+                which Mathlib's Reproducing.lean calls essentially Moore's
+                theorem.},
+}
+
+@book{PaulsenRaghupathi2016,
+  author     = {Paulsen, Vern I. and Raghupathi, Mrinal},
+  title      = {An Introduction to the Theory of Reproducing Kernel Hilbert Spaces},
+  series     = {Cambridge Studies in Advanced Mathematics},
+  number     = {152},
+  publisher  = {Cambridge University Press},
+  location   = {Cambridge},
+  date       = {2016},
+  doi        = {10.1017/CBO9781316219232},
+  keywords   = {missing, banach-spaces},
+  annotation = {Zotero: not searched (no Zotero connector in the session that
+                added this entry). Data checked on zbMATH (Zbl 1364.46004) and
+                Crossref. Mathlib's reference for Reproducing.lean; the textbook
+                source of every statement of 46/71 (definitions, reproducing
+                property, kernels, Moore--Aronszajn, subspaces and sums,
+                representer theorem), whose results now rest on their formal
+                links alone.},
+}
+
+@book{Weidmann1980,
+  author     = {Weidmann, Joachim},
+  title      = {Linear Operators in Hilbert Spaces},
+  translator = {Sz{\"u}cs, Joseph},
+  series     = {Graduate Texts in Mathematics},
+  number     = {68},
+  publisher  = {Springer-Verlag},
+  location   = {New York},
+  date       = {1980},
+  doi        = {10.1007/978-1-4612-6027-1},
+  keywords   = {missing, banach-spaces},
+  annotation = {Zotero: not searched (no Zotero connector in the session that
+                added this entry). Data checked on zbMATH (Zbl 0434.47001) and
+                Crossref. Mathlib's reference for LinearPMap.lean; the textbook
+                source of 47/02 (closed and closable operators, closure, cores,
+                the adjoint of a densely defined operator, symmetric and
+                self-adjoint operators).},
+}
+
+@book{ReedSimon1980,
+  author     = {Reed, Michael and Simon, Barry},
+  title      = {Methods of Modern Mathematical Physics},
+  subtitle   = {I: Functional Analysis},
+  edition    = {Revised and enlarged},
+  publisher  = {Academic Press},
+  location   = {New York},
+  date       = {1980},
+  keywords   = {missing, banach-spaces},
+  annotation = {Zotero: not searched (no Zotero connector in the session that
+                added this entry). Data checked on zbMATH (Zbl 0459.46001).
+                A textbook source for unbounded operators (47/02), and for
+                Hilbert spaces and bounded operators (46/20 and 47/01).},
+}
+
+@book{Schmudgen2012,
+  author     = {Schm{\"u}dgen, Konrad},
+  title      = {Unbounded Self-adjoint Operators on Hilbert Space},
+  series     = {Graduate Texts in Mathematics},
+  number     = {265},
+  publisher  = {Springer},
+  location   = {Dordrecht},
+  date       = {2012},
+  doi        = {10.1007/978-94-007-4753-1},
+  keywords   = {missing, banach-spaces},
+  annotation = {Zotero: not searched (no Zotero connector in the session that
+                added this entry). Data checked on zbMATH (Zbl 1257.47001) and
+                Crossref. The modern textbook on partially defined operators, a
+                source for 47/02.},
+}
+
+@article{vonNeumann1930,
+  author       = {von Neumann, J.},
+  title        = {Allgemeine Eigenwerttheorie Hermitescher Funktionaloperatoren},
+  journaltitle = {Mathematische Annalen},
+  volume       = {102},
+  number       = {1},
+  pages        = {49--131},
+  date         = {1930},
+  doi          = {10.1007/BF01782338},
+  keywords     = {missing, banach-spaces},
+  annotation   = {Zotero: not searched (no Zotero connector in the session that
+                  added this entry). Data checked on Crossref (volume 102, 1930)
+                  and zbMATH (JFM 55.0824.02, which dates it 1929). The adjoint of
+                  a densely defined operator and its closedness, the original of
+                  thm:unbounded-adjoint-closed and def:unbounded-self-adjoint in
+                  47/02.},
+}
+
+@article{vonNeumann1932Ergodic,
+  author       = {von Neumann, J.},
+  title        = {Proof of the quasi-ergodic hypothesis},
+  journaltitle = {Proceedings of the National Academy of Sciences of the United
+                  States of America},
+  volume       = {18},
+  number       = {1},
+  pages        = {70--82},
+  date         = {1932},
+  doi          = {10.1073/pnas.18.1.70},
+  keywords     = {missing, banach-spaces},
+  annotation   = {Zotero: not searched (no Zotero connector in the session that
+                  added this entry). Data checked on zbMATH (Zbl 0004.31004) and
+                  Crossref. The original of the mean ergodic theorem
+                  (thm:mean-ergodic-hilbert in 47/01).},
+}
+
+@article{HellingerToeplitz1910,
+  author       = {Hellinger, E. and Toeplitz, O.},
+  title        = {Grundlagen f{\"u}r eine Theorie der unendlichen Matrizen},
+  journaltitle = {Mathematische Annalen},
+  volume       = {69},
+  number       = {3},
+  pages        = {289--330},
+  date         = {1910},
+  doi          = {10.1007/BF01456325},
+  keywords     = {missing, banach-spaces},
+  annotation   = {Zotero: not searched (no Zotero connector in the session that
+                  added this entry). Data checked on zbMATH (JFM 41.0381.01) and
+                  Crossref. The original of the Hellinger--Toeplitz theorem
+                  (thm:hellinger-toeplitz in 47/01).},
+}
+
+@article{Riesz1907,
+  author       = {Riesz, F.},
+  title        = {Sur une esp{\`e}ce de g{\'e}om{\'e}trie analytique des
+                  syst{\`e}mes de fonctions sommables},
+  journaltitle = {Comptes Rendus Hebdomadaires des S{\'e}ances de l'Acad{\'e}mie
+                  des Sciences},
+  volume       = {144},
+  pages        = {1409--1411},
+  date         = {1907},
+  keywords     = {missing, banach-spaces},
+  annotation   = {Zotero: not searched (no Zotero connector in the session that
+                  added this entry). Data checked on zbMATH (JFM 38.0422.03). With
+                  Frechet1907, the original of the Riesz--Fr{\'e}chet
+                  representation theorem (thm:riesz-frechet in 46/20), which is
+                  cited from Davidson2025 and Brezis2011.},
+}
+
+@article{Frechet1907,
+  author       = {Fr{\'e}chet, M.},
+  title        = {Sur les ensembles de fonctions et les op{\'e}rations
+                  lin{\'e}aires},
+  journaltitle = {Comptes Rendus Hebdomadaires des S{\'e}ances de l'Acad{\'e}mie
+                  des Sciences},
+  volume       = {144},
+  pages        = {1414--1416},
+  date         = {1907},
+  keywords     = {missing, banach-spaces},
+  annotation   = {Zotero: not searched (no Zotero connector in the session that
+                  added this entry). Data checked on zbMATH (JFM 38.0423.01). See
+                  Riesz1907.},
+}
+
+@article{Schmidt1907,
+  author       = {Schmidt, Erhard},
+  title        = {Zur Theorie der linearen und nichtlinearen Integralgleichungen},
+  journaltitle = {Mathematische Annalen},
+  volume       = {63},
+  number       = {4},
+  pages        = {433--476},
+  date         = {1907},
+  doi          = {10.1007/BF01449770},
+  keywords     = {missing, banach-spaces},
+  annotation   = {Zotero: not searched (no Zotero connector in the session that
+                  added this entry). Data checked on zbMATH (JFM 38.0377.02) and
+                  Crossref. The orthonormalisation process (thm:gram-schmidt in
+                  46/20).},
+}
+
+@book{EinsiedlerWard2017,
+  author     = {Einsiedler, Manfred and Ward, Thomas},
+  title      = {Functional Analysis, Spectral Theory, and Applications},
+  series     = {Graduate Texts in Mathematics},
+  number     = {276},
+  publisher  = {Springer},
+  location   = {Cham},
+  date       = {2017},
+  doi        = {10.1007/978-3-319-58540-6},
+  keywords   = {missing, banach-spaces},
+  annotation = {Zotero: not searched (no Zotero connector in the session that
+                added this entry). Data checked on zbMATH (Zbl 1387.46001) and
+                Crossref. Mathlib's reference for Dual.lean (the Riesz--Fr{\'e}chet
+                theorem); a textbook source for 46/20 and 47/01.},
+}
+
+@book{Axler2024,
+  author     = {Axler, Sheldon},
+  title      = {Linear Algebra Done Right},
+  edition    = {4},
+  series     = {Undergraduate Texts in Mathematics},
+  publisher  = {Springer},
+  location   = {Cham},
+  date       = {2024},
+  doi        = {10.1007/978-3-031-41026-0},
+  keywords   = {missing, banach-spaces},
+  annotation = {Zotero: not searched (no Zotero connector in the session that
+                added this entry). Data checked on zbMATH (Zbl 1531.15001) and
+                Crossref; open access. Mathlib's reference for Adjoint.lean and
+                SingularValues.lean: the finite-dimensional spectral theorem and
+                singular values in 47/01.},
+}
+
+@book{KadisonRingrose1983,
+  author     = {Kadison, Richard V. and Ringrose, John R.},
+  title      = {Fundamentals of the Theory of Operator Algebras},
+  subtitle   = {Volume I: Elementary Theory},
+  series     = {Pure and Applied Mathematics},
+  number     = {100},
+  publisher  = {Academic Press},
+  location   = {New York},
+  date       = {1983},
+  keywords   = {missing, c-star-algebras},
+  annotation = {Zotero: not searched (no Zotero connector in the session that
+                added this entry). Data checked on zbMATH (Zbl 0518.46046).
+                A textbook source for 47/01 (adjoints, self-adjoint, normal,
+                positive and unitary operators), and for the C*-algebra entries
+                of later batches.},
+}
+
+@book{Rudin1991,
+  author     = {Rudin, Walter},
+  title      = {Functional Analysis},
+  edition    = {2},
+  series     = {International Series in Pure and Applied Mathematics},
+  publisher  = {McGraw-Hill},
+  location   = {New York},
+  date       = {1991},
+  keywords   = {missing, banach-spaces},
+  annotation = {Zotero: not searched (no Zotero connector in the session that
+                added this entry). Data checked on zbMATH (Zbl 0867.46001).
+                A textbook source for bounded operators on Hilbert spaces (47/01)
+                and unbounded operators (47/02), and for topological vector
+                spaces and distributions in later batches.},
+}
+
+@book{Bourbaki1987,
+  author     = {Bourbaki, N.},
+  title      = {Topological Vector Spaces},
+  subtitle   = {Chapters 1--5},
+  translator = {Eggleston, H. G. and Madan, S.},
+  series     = {Elements of Mathematics},
+  publisher  = {Springer-Verlag},
+  location   = {Berlin},
+  date       = {1987},
+  keywords   = {missing, banach-spaces},
+  annotation = {Zotero: not searched (no Zotero connector in the session that
+                added this entry). Data checked on zbMATH (Zbl 0622.46001); no
+                DOI given, since the one Crossref lists belongs to the printing
+                of 2003. Mathlib's reference for Positive.lean (positive
+                operators are self-adjoint by definition) and for its files on
+                locally convex spaces (barrelled spaces, bounded sets, polars),
+                which later batches import.},
+}
+
+@incollection{ScholkopfHerbrichSmola2001,
+  author     = {Sch{\"o}lkopf, Bernhard and Herbrich, Ralf and Smola, Alex J.},
+  title      = {A generalized representer theorem},
+  editor     = {Helmbold, David and others},
+  booktitle  = {Computational Learning Theory. 14th Annual Conference, {COLT} 2001,
+                and 5th European Conference, {EuroCOLT} 2001, Amsterdam, The
+                Netherlands, July 16--19, 2001. Proceedings},
+  series     = {Lecture Notes in Computer Science},
+  volume     = {2111},
+  publisher  = {Springer},
+  location   = {Berlin},
+  pages      = {416--426},
+  date       = {2001},
+  doi        = {10.1007/3-540-44581-1_27},
+  keywords   = {missing, banach-spaces},
+  annotation = {Zotero: not searched (no Zotero connector in the session that
+                added this entry). Data checked on zbMATH (Zbl 0992.68088) and
+                Crossref. Mathlib's Reproducing.lean credits the representer
+                theorem in the form of thm:representer (46/71) to this paper;
+                the entry uses the name only.},
+}
+
+@article{KimeldorfWahba1971,
+  author       = {Kimeldorf, George and Wahba, Grace},
+  title        = {Some results on {T}chebycheffian spline functions},
+  journaltitle = {Journal of Mathematical Analysis and Applications},
+  volume       = {33},
+  number       = {1},
+  pages        = {82--95},
+  date         = {1971},
+  doi          = {10.1016/0022-247X(71)90184-3},
+  keywords     = {missing, banach-spaces},
+  annotation   = {Zotero: not searched (no Zotero connector in the session that
+                  added this entry). Data checked on Crossref; zbMATH (Zbl
+                  0201.39702) gives the title as "Some results on Tchebycheffian
+                  spline functions and stochastic processes", to be settled from
+                  the paper. A source for the representer theorem, thm:representer
+                  in 46/71, in its form for spline functions.},
+}
+
+@article{MicchelliPontil2005,
+  author       = {Micchelli, Charles A. and Pontil, Massimiliano},
+  title        = {On learning vector-valued functions},
+  journaltitle = {Neural Computation},
+  volume       = {17},
+  number       = {1},
+  pages        = {177--204},
+  date         = {2005},
+  doi          = {10.1162/0899766052530802},
+  keywords     = {missing, banach-spaces},
+  annotation   = {Zotero: not searched (no Zotero connector in the session that
+                  added this entry). Data checked on zbMATH (Zbl 1092.93045) and
+                  Crossref. Reproducing kernel Hilbert spaces of vector-valued
+                  functions with operator-valued kernels, the setting of 46/71.},
+}
+
+@article{CarmeliDeVitoToigo2006,
+  author       = {Carmeli, Claudio and De Vito, Ernesto and Toigo, Alessandro},
+  title        = {Vector valued reproducing kernel {H}ilbert spaces of integrable
+                  functions and {M}ercer theorem},
+  journaltitle = {Analysis and Applications},
+  volume       = {4},
+  number       = {4},
+  pages        = {377--408},
+  date         = {2006},
+  doi          = {10.1142/S0219530506000838},
+  keywords     = {missing, banach-spaces},
+  annotation   = {Zotero: not searched (no Zotero connector in the session that
+                  added this entry). Data checked on Crossref. Continuity of the
+                  functions of a vector-valued reproducing kernel Hilbert space
+                  and of its kernel, a source for thm:rkhs-continuous-kernel and
+                  prop:rkhs-uniform-convergence in 46/71.},
+}
 
 % ------------------------------------------------------------ unreadable
 

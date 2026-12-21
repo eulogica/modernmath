@@ -183,6 +183,7 @@ stem	primary	secondary	note
 46-functional-analysis/62-ordered-banach-spaces	46B40	46B50 46B25	cones in Banach spaces, not Banach lattices (46B42)
 46-functional-analysis/70-banach-lattices	46B42	46A40 47B60 47B65	after ordered Banach spaces, which it uses
 46-functional-analysis/20-hilbert-spaces	46C05		
+46-functional-analysis/71-reproducing-kernels	46E22	46C05	
 46-functional-analysis/64-bilipschitz-derivatives	46G05	03E15 46T20	
 46-functional-analysis/21-banach-algebras	46H05	46J05 47A10	
 46-functional-analysis/22-cstar-algebras	46L05		
@@ -229,6 +230,8 @@ stem	primary	secondary	note
 46-functional-analysis/59-matrix-bundles	46L05	46L35 55R15 18F20	
 46-functional-analysis/60-recursive-classification	46L35	46L05 18F20	
 46-functional-analysis/61-operator-algebra-classification	46L35	46L40 46L36 03E15	Borel complexity of isomorphism of separable operator algebras
+47-operator-theory/01-hilbert-space-operators	47B02	47A05 47B15 47B65 47A35 46C05	
+47-operator-theory/02-unbounded-operators	47B25	47A05 46C05	partially defined operators; after the bounded ones, which it uses
 54-general-topology/01-baire-category	54E52	54H05 03E15	G-delta, nowhere dense, meagre and comeagre sets; Baire spaces
 54-general-topology/02-sequence-spaces	54E35	03E15 54C15 54B10	the metric of first differences on products of discrete spaces, retractions onto closed sets and countable products of metric spaces (54E35); trees, as in descriptive set theory (03E15)
 54-general-topology/03-polish-spaces	54E50	54E52 03E15	

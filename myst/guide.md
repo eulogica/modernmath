@@ -44,7 +44,7 @@ what is formalised at the centre.
 
 ## The areas
 
-The entries of ModernMath lie in eleven areas of MSC2020, which come in the
+The entries of ModernMath lie in twelve areas of MSC2020, which come in the
 order of MSC2020. Each area opens with an introduction that describes its
 entries, fixes its conventions and states how its entries were written and
 checked.
@@ -174,6 +174,11 @@ with the cohomological lengths of the Weyl groupoid, Fell algebras and the
 dynamical spectra of AF and scattered algebras, and the spectral ranks and the recursive
 classification of preliminary algebras, and the Borel complexity of the
 classification of separable operator algebras.
+
+[Operator theory](#sec-about-operator-theory) treats operators on
+Hilbert spaces: the adjoint of a bounded operator, self-adjoint, normal, positive and
+unitary operators and their spectra, and partially defined operators with their
+adjoints and closures.
 
 [General topology](#sec-about-general-topology) treats Polish spaces, with the
 Baire category theorem, the classification of compact metrizable spaces by
