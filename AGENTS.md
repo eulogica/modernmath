@@ -198,8 +198,8 @@ search of the site lead readers to it. Read it before writing. In short:
   `description`; named results carry their name, on one line.
 * Addresses and labels are permanent: a moved or renamed file gets a line in
   `legacy/moved-pages.tsv`; when an entry is split, the part that keeps its title keeps
-  its file, the labels keep their names, and a line in `legacy/split-pages.tsv` sends
-  links to the anchors that moved on to the new entry.
+  its file, the labels keep their names, and one row per moved fragment in `legacy/split-pages.tsv` sends
+  links to the verified new entry. Check both rendered versions and their legacy aliases.
 * What tells search engines about a page (title, description, canonical address, dates,
   sitemap, `noindex`, Markdown copy, licence) is written by the build, and tested in
   `latex/tools/tests/test_search_signals.py` and `test_copies.py`. Change the tools, never
