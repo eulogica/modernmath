@@ -6,7 +6,7 @@ the inverse mapping theorem this happens exactly when it is bijective. On an
 infinite-dimensional space an operator can have an inverse on one side only: the
 unilateral shift $S(x_1,x_2,\dots)=(0,x_1,x_2,\dots)$ on $\ell^p$, $1\leq p<\infty$, is an
 isometry, and the backward shift $T(x_1,x_2,\dots)=(x_2,x_3,\dots)$ satisfies $TS=I$,
-while neither $S$ nor $T$ is invertible (Example 4.3.2 of {cite}`Davidson2025`).
+while neither $S$ nor $T$ is invertible (Examples 4.3.2(2) and (3) of {cite}`Davidson2025`).
 
 This entry contains the definition of invertible and bounded below operators
 ({prf:ref}`def-invertible-operator`); the criteria for invertibility
@@ -48,16 +48,20 @@ Let $X$ and $Y$ be Banach spaces and $T\in B(X,Y)$. The following are equivalent
 1. $T$ is injective and surjective;
 1. $T$ is bounded below and has dense range.
 
-An invertible operator $T$ satisfies $\|Tx\|\geq\|T^{-1}\|^{-1}\|x\|$ for all $x\in X$,
-and an operator that is bounded below is injective
+An invertible operator $T$ satisfies
+$\|Tx\|\geq(1+\|T^{-1}\|)^{-1}\|x\|$ for all $x\in X$.
+If $X\neq\{0\}$, then $\|T^{-1}\|>0$ and the sharper bound
+$\|Tx\|\geq\|T^{-1}\|^{-1}\|x\|$ holds. Every operator that is bounded below is injective
 (Proposition 4.3.3 of {cite}`Davidson2025`).
 :::
 
 :::{prf:proof}
 If $T$ is invertible, it is bijective, and (2) implies (1) by
 {prf:ref}`cor-inverse-mapping`(1). If $T$ is invertible, then
-$\|x\|=\|T^{-1}Tx\|\leq\|T^{-1}\|\,\|Tx\|$, so $T$ is bounded below, and its range is
-$Y$. If $\|Tx\|\geq\varepsilon\|x\|$ for all $x$, then $Tx=0$ forces $x=0$, so $T$ is
+$\|x\|=\|T^{-1}Tx\|\leq\|T^{-1}\|\,\|Tx\|\leq(1+\|T^{-1}\|)\|Tx\|$,
+so the stated positive lower bound holds, including when $X=Y=\{0\}$, and the range is
+$Y$. If $X\neq\{0\}$, then $T^{-1}\neq0$, so $\|T^{-1}\|>0$ and division by this
+norm gives the sharper bound. If $\|Tx\|\geq\varepsilon\|x\|$ for all $x$, then $Tx=0$ forces $x=0$, so $T$ is
 injective. Suppose that $T$ is bounded below, with $\varepsilon$, and has dense range,
 and let $y\in Y$. Choose $x_n\in X$ with $Tx_n\to y$. Then
 $\|x_m-x_n\|\leq\varepsilon^{-1}\|Tx_m-Tx_n\|$, so $(x_n)$ is a Cauchy sequence; its
@@ -91,8 +95,9 @@ $$
 \|(I-A)^{-1}\|\leq\frac1{1-\|A\|}.
 $$
 If $Y$ is a Banach space, $T\in B(X,Y)$ is invertible and $S\in B(X,Y)$ satisfies
-$\|S-T\|<\|T^{-1}\|^{-1}$, then $S$ is invertible
-(Proposition 4.3.5 and its proof of {cite}`Davidson2025`).
+$\|T^{-1}\|\,\|S-T\|<1$, then $S$ is invertible
+(Proposition 4.3.5 and its proof of {cite}`Davidson2025`). Davidson states the second assertion
+for $Y=X$.
 :::
 
 :::{prf:proof}
@@ -113,17 +118,20 @@ $B(X)$, and $S$ is invertible with inverse $(I-T^{-1}(T-S))^{-1}T^{-1}$
 
 Let $X$ and $Y$ be Banach spaces. The invertible operators form an open subset of
 $B(X,Y)$, and the map $T\mapsto T^{-1}$ is continuous on $B(X)^{-1}$
-(Propositions 4.3.5 and 4.3.7 of {cite}`Davidson2025`).
+(Propositions 4.3.5 and 4.3.7 of {cite}`Davidson2025`). Davidson states the first assertion for
+$Y=X$.
 :::
 
 :::{prf:proof}
 The first statement follows from {prf:ref}`prop-neumann-series`, which shows that
-the open ball of radius $\|T^{-1}\|^{-1}$ about an invertible $T$ consists of invertible
-operators. If $A_k\to0$ in $B(X)$, then for $\|A_k\|<1$
+the open ball of positive radius $(1+\|T^{-1}\|)^{-1}$ about an invertible $T$
+consists of invertible operators: throughout this ball,
+$\|T^{-1}\|\,\|S-T\|<1$. If $A_k\to0$ in $B(X)$, then for $\|A_k\|<1$
 $$
 \|I-(I-A_k)^{-1}\|=\Big\|\sum_{n\geq1}A_k^n\Big\|\leq\frac{\|A_k\|}{1-\|A_k\|}\to0,
 $$
-so inversion is continuous at $I$. If $T$ is invertible and $S_k\to T$, then
+so inversion is continuous at $I$. If $T$ is invertible and $S_k\to T$, then $S_k$ is
+invertible for all sufficiently large $k$ by the first assertion, and
 $T^{-1}S_k\to I$, hence $S_k^{-1}T=(T^{-1}S_k)^{-1}\to I$ and
 $S_k^{-1}=(S_k^{-1}T)T^{-1}\to T^{-1}$ (proof of Proposition 4.3.7 of {cite}`Davidson2025`).
 :::
@@ -168,7 +176,7 @@ basis $(y_i)$ of $Y$ and extend linearly, so that $TS=I_Y$. In both cases $S$ is
 linear map defined on the finite-dimensional space $Y$; it is bounded, because by
 {prf:ref}`thm-finite-dimensional-norms` the norm of $Y$ is equivalent to the norm
 $\sum_i|a_i|$ of the coefficients in the basis, and
-$\|S\sum_ia_iy_i\|\leq\max_i\|Sy_i\|\sum_i|a_i|$.
+$\|S\sum_ia_iy_i\|\leq\big(\sum_i\|Sy_i\|\big)\sum_i|a_i|$, with empty sums equal to $0$.
 :::
 
 :::{prf:theorem} Right inverses and complemented kernels
