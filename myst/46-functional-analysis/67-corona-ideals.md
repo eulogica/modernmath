@@ -98,7 +98,7 @@ approximate unit (Lemma 4.2 of {cite}`VignatiYilmaz2026`).
 
 For $A=c_0$, an ideal $\mathcal{I}$ of $M(A)=\ell^\infty$ that contains $c_0$ is nonmeagre if and only if the
 family of the sets $S\subseteq\mathbb{N}$ whose characteristic function is in $\mathcal{I}$ is not meagre in
-$2^{\mathbb{N}}$. This follows from {prf:ref}`thm-hereditary-nonmeagre` below, with the characteristic
+$2^{\mathbb{N}}$. This follows from {prf:ref}`thm-hereditary-nonmeagre`, with the characteristic
 functions of the sets $\{1,\dots,n\}$ as approximate unit.
 
 :::{prf:theorem} Vignati–Yilmaz
@@ -115,21 +115,6 @@ ideal:
    and $s([q])=1$ has only finitely many extreme points
 
 Propositions 4.8 and 4.14 of {cite}`VignatiYilmaz2026`.
-:::
-
-:::{prf:theorem} Jalali-Naini, Talagrand
-:label: thm-hereditary-nonmeagre
-
-Let $\mathcal{J}$ be a family of subsets of $\mathbb{N}$ that contains every subset of each of its members.
-
-1. The family $\mathcal{J}$ is not meagre in $2^{\mathbb{N}}$ if and only if for every sequence
-   $(s_i)_{i\geq1}$ of disjoint finite subsets of $\mathbb{N}$ there is an infinite set $a\subseteq\mathbb{N}$ with
-   $\bigcup_{i\in a}s_i\in\mathcal{J}$.
-2. If moreover $\mathcal{J}$ contains all finite sets, is closed under finite unions and does not contain
-   $\mathbb{N}$, then $\mathcal{J}$ has the Baire property if and only if it is meagre
-
-Theorem 3.10.1(a) and Corollary 3.10.2 of {cite}`Farah2000`. Farah attributes the second statement to
-Jalali-Naini and Talagrand, whose proofs he follows for the first.
 :::
 
 :::{prf:theorem} Lupini
