@@ -47,6 +47,11 @@ Let $E$ be a topological vector space over $\mathbb{F}$.
    $B=\{x:g_B(x)\leq1\}$.
 1. $E$ is barrelled if and only if every barrel in $E$ is a neighbourhood of $0$.
 
+For locally convex spaces, Köthe proves (1) and (2) (§21, no. 2, proof of (3) of {cite}`Koethe1969`),
+and (3) follows from §21, no. 2, (2) and (3) of {cite}`Koethe1969`, where barrelled spaces are
+defined by barrels. For every topological vector space, Trèves proves that $g_B$ is the unique
+seminorm whose closed unit ball is $B$, and that it is continuous if and only if $B$ is a
+neighbourhood of $0$ (Proposition 7.5 of {cite}`Treves1967`).
 :::
 
 :::{prf:proof}
@@ -217,6 +222,9 @@ Let $E$ be a topological vector space over $\mathbb{F}$.
 1. A product of Hausdorff topological vector spaces with the Heine–Borel property, with the
    product topology, has the Heine–Borel property.
 
+Köthe proves that products of Montel spaces are Montel spaces
+(§27, no. 2, (4) of {cite}`Koethe1969`); the part of his proof that concerns bounded sets is the
+proof of (2).
 :::
 
 :::{prf:proof}
@@ -233,7 +241,11 @@ $\prod_iK_i$, which is compact by Tychonoff's theorem, so $B$ is compact.
 
 Let $E$ be a Hausdorff topological vector space over $\mathbb{F}$ with the Heine–Borel
 property and $G$ a locally convex space over $\mathbb{F}$. On $L(E,G)$ the topologies of compact
-convergence and of bounded convergence coincide.
+convergence and of bounded convergence coincide. Trèves proves this for Montel spaces $E$,
+which he takes to be Hausdorff, locally convex and barrelled
+(Definition 34.2 of {cite}`Treves1967`), and every topological vector space $G$
+(Proposition 34.5 of {cite}`Treves1967`); his proof uses only that the closure of a bounded subset of
+$E$ is compact.
 :::
 
 :::{prf:proof}
