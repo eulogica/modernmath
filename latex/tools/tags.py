@@ -16,19 +16,32 @@ Rules (also stated in AGENTS.md):
     within the block of the entry's part: a tag begins with its block, one
     character (A...) or, under Z, two (Z0 ... ZZ) (latex/tools/layout.py), so work
     on different parts never assigns the same tag. A part with several blocks
-    takes the first that has room.
+    takes the first that has room. A block is never given to another part, and
+    the blocks 0-8 of the former parts to none.
 
 Usage:
     python3 tools/tags.py assign    # give every new \\label a tag (appends)
     python3 tools/tags.py check     # fail if some \\label has no tag, if an
                                     # item has two labels, if two items (in
-                                    # any parts) have the same label, or if
+                                    # any parts) have the same label, if
                                     # latex/tags gives one tag to two labels or
                                     # two tags to one label (as when work on the
-                                    # same block, done in parallel, is merged)
+                                    # same block, done in parallel, is merged),
+                                    # if a tag is malformed or lies in a block
+                                    # that no part owns, or if the tag blocks or
+                                    # the registration of the parts are wrong
+    python3 tools/tags.py check --base REV
+                                    # also fail unless latex/tags begins with
+                                    # its lines at the commit REV, unchanged and
+                                    # in order, and each tag added since REV is
+                                    # in the block of its label's part (the
+                                    # build: REV is the base of the pull
+                                    # request, or main before the push)
 """
 import re
+import subprocess
 import sys
+from collections import Counter
 from pathlib import Path
 
 import layout
@@ -37,6 +50,9 @@ ROOT = Path(__file__).resolve().parent.parent
 TAGS = ROOT / "tags"
 MAIN = ROOT / layout.MAIN
 ALPHABET = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+# The blocks of the nine former parts (2 December 2026), whose tags keep naming their
+# items: no area is given one. 0 is also the block of the front matter (block_of).
+LEGACY = tuple("012345678")
 LABEL_RE = re.compile(r"\\label\{([^}]+)\}")
 # A \label names the last item opened before it: a section, an environment, an
 # \item or a line of a displayed equation.
@@ -60,15 +76,89 @@ def from_tag(t: str) -> int:
     return n
 
 
-def read_tags():
+def parse_tags(text, name="latex/tags"):
+    """(tag, label) for each line of a text of latex/tags, but blank lines and comments."""
     pairs = []
-    if TAGS.exists():
-        for line in TAGS.read_text(encoding="utf-8").splitlines():
-            line = line.strip()
-            if line and not line.startswith("#"):
-                tag, label = line.split()
-                pairs.append((tag, label))
+    for n, line in enumerate(text.splitlines(), 1):
+        line = line.strip()
+        if line and not line.startswith("#"):
+            fields = line.split()
+            if len(fields) != 2:
+                sys.exit(f"{name}:{n}: a line holds a tag and a label: {line!r}")
+            pairs.append((fields[0], fields[1]))
     return pairs
+
+
+def read_tags():
+    return parse_tags(TAGS.read_text(encoding="utf-8")) if TAGS.exists() else []
+
+
+def malformed_tags(pairs):
+    """The tags that are not four characters, digits and capital letters."""
+    return [tag for tag, _ in pairs if len(tag) != 4 or any(c not in ALPHABET for c in tag)]
+
+
+def block_of_tag(tag):
+    """The block a tag lies in: its first character, or its first two under Z."""
+    return tag[:2] if tag.startswith("Z") else tag[:1]
+
+
+def ledger_at(rev):
+    """The lines of latex/tags at the commit rev (none if the file did not exist yet)."""
+    def git(*args):
+        return subprocess.run(["git", "-C", str(layout.ROOT), *args], capture_output=True,
+                              text=True, encoding="utf-8")
+    path = TAGS.relative_to(layout.ROOT).as_posix()
+    if git("rev-parse", "--verify", "--quiet", f"{rev}^{{commit}}").returncode:
+        sys.exit(f"tags.py check --base {rev}: no such commit in this clone (fetch it)")
+    if git("cat-file", "-e", f"{rev}:{path}").returncode:
+        return []
+    shown = git("show", f"{rev}:{path}")
+    if shown.returncode:
+        sys.exit(f"tags.py check --base {rev}: {shown.stderr.strip()}")
+    return shown.stdout.splitlines()
+
+
+def ledger_errors(old, new):
+    """What breaks the rule that latex/tags is append-only, given its lines at the base
+    (old) and now (new): the lines of the base must begin the file, unchanged and in
+    order. Only the first difference is reported."""
+    for n, line in enumerate(old, 1):
+        if n > len(new):
+            return [f"latex/tags has {len(new)} lines, against {len(old)} at the base: "
+                    f"its lines {n}-{len(old)} were dropped"]
+        if new[n - 1] != line:
+            if line in new[n:]:
+                return [f"latex/tags:{n}: lines were inserted before the line {line!r} of the "
+                        "base; new lines go at the end"]
+            return [f"latex/tags:{n}: the line {line!r} of the base was changed or dropped "
+                    f"(the file now has {new[n - 1]!r} there)"]
+    return []
+
+
+def new_tag_errors(old_pairs, pairs, where):
+    """What is wrong with the tags added since the base, the tags of pairs that old_pairs
+    does not have: each must name a label that an entry defines and begin with a block
+    of that entry's part (the front matter's: 0), as tags.py assign gives them. They are
+    not published yet, so their lines can be dropped. where: {label: stem}."""
+    old = {tag for tag, _ in old_pairs}
+    errors = []
+    for tag, label in pairs:
+        if tag in old:
+            continue
+        stem = where.get(label)
+        part = layout.part_of(stem) if stem else None
+        if stem is None:
+            errors.append(f"latex/tags: the new tag {tag} names {label}, which no entry "
+                          "defines; drop its line")
+        elif part and part not in layout.BLOCK:
+            errors.append(f"latex/tags: the new tag {tag} of {label} is in {part}, which has no "
+                          "tag block: it is not in latex/tools/layout.py (PARTS)")
+        elif not tag.startswith(block_of(stem)):
+            errors.append(f"latex/tags: the new tag {tag} of {label} is not in the block of "
+                          f"{layout.part_of(stem) or 'the front matter'} "
+                          f"({', '.join(block_of(stem))}); drop its line and run tools/tags.py assign")
+    return errors
 
 
 def tags_used_twice(pairs):
@@ -105,22 +195,51 @@ def block_of(stem):
     return layout.BLOCK.get(layout.part_of(stem) or "", ("0",))
 
 
+def registered_blocks():
+    """(part, blocks) for each line of layout.PARTS, a part registered twice included
+    (layout.BLOCK, a dict, keeps only its last line)."""
+    return [(slug, (block,) if isinstance(block, str) else tuple(block))
+            for slug, _, block in layout.PARTS]
+
+
 def block_errors(blocks=None):
-    """What is wrong with the tag blocks of layout.PARTS: a block that is not one
-    character or Z and a second one, a block given to two parts, or a block under Z
-    beside Z itself, which would share its tags."""
-    blocks = layout.BLOCK if blocks is None else blocks
-    errors, owner = [], {}
-    for slug, prefixes in blocks.items():
+    """What is wrong with the tag blocks of layout.PARTS: a part registered twice or with
+    no block, a block that is not one character or Z and a second one, a block of the
+    former parts (0-8), a block given to two parts, or a block under Z beside Z itself,
+    which would share its tags. blocks: (part, blocks) pairs, or a dict."""
+    blocks = registered_blocks() if blocks is None else blocks
+    errors, owner, seen = [], {}, set()
+    for slug, prefixes in (blocks.items() if isinstance(blocks, dict) else blocks):
+        if slug in seen:
+            errors.append(f"{slug}: registered twice in latex/tools/layout.py (PARTS); keep one line")
+            continue
+        seen.add(slug)
+        if not prefixes:
+            errors.append(f"{slug}: no tag block")
         for p in prefixes:
             if not (len(p) == 1 and p in ALPHABET and p != "Z"
                     or len(p) == 2 and p[0] == "Z" and p[1] in ALPHABET):
                 errors.append(f"{slug}: the tag block {p!r} is neither one character "
                               "(0-9, A-Y) nor Z and one character (Z0 ... ZZ)")
+            elif p in LEGACY:
+                errors.append(f"{slug}: the tag block {p} is reserved: 0 is the block of the "
+                              "front matter, and 0-8 were those of the former parts, whose "
+                              "tags keep naming their items")
             if p in owner:
                 errors.append(f"{slug}: the tag block {p} is also the block of {owner[p]}")
             owner.setdefault(p, slug)
     return errors
+
+
+def stray_blocks(pairs, blocks=None):
+    """{block: number of tags} for each block that holds tags in latex/tags but belongs
+    to no part of layout.PARTS and to none of the former parts (0-8): its part has lost
+    it, as when a part is given another block, and it could be given to a new part,
+    which would assign again tags that pages already use."""
+    blocks = registered_blocks() if blocks is None else blocks
+    owned = {p for _, prefixes in (blocks.items() if isinstance(blocks, dict) else blocks)
+             for p in prefixes} | set(LEGACY)
+    return dict(Counter(block_of_tag(t) for t, _ in pairs if block_of_tag(t) not in owned))
 
 
 def next_tag(prefixes, used):
@@ -163,7 +282,13 @@ def labels_used_twice():
 
 
 def main():
-    cmd = sys.argv[1] if len(sys.argv) > 1 else "check"
+    args = sys.argv[1:]
+    cmd = args.pop(0) if args else "check"
+    base = None
+    if cmd == "check" and len(args) == 2 and args[0] == "--base":
+        base = args[1]
+    elif args:
+        sys.exit(__doc__)
     pairs = read_tags()
     known = {label for _, label in pairs}
     missing = [(l, stem) for l, stem in labels_in_order() if l not in known]
@@ -185,12 +310,39 @@ def main():
         retagged = labels_tagged_twice(pairs)
         for label, tags in retagged.items():
             print(f"latex/tags gives the label {label} the tags {', '.join(tags)}; keep one")
-        wrong = block_errors()
+        malformed = malformed_tags(pairs)
+        if malformed:
+            print("latex/tags has tags that are not four digits and capital letters:",
+                  ", ".join(malformed))
+        stray = stray_blocks(pairs)
+        for block, n in stray.items():
+            print(f"latex/tags has {n} tags in the block {block}, which no part of "
+                  "latex/tools/layout.py (PARTS) owns: give it back to the part of those tags "
+                  "(a block is never given to another part)")
+        wrong = block_errors() + layout.registration_errors()
         for line in wrong:
             print(line)
-        if doubled or missing or twice or shared or retagged or wrong:
+        grown = fresh = []
+        if base:
+            old = ledger_at(base)
+            grown = ledger_errors(old, TAGS.read_text(encoding="utf-8").splitlines()
+                                  if TAGS.exists() else [])
+            for line in grown:
+                print(line)
+            if grown:
+                print(f"latex/tags is append-only: take its version of {base} "
+                      f"(git checkout {base} -- latex/tags), then run tools/tags.py assign, "
+                      "which appends tags for the labels left without one")
+            old_pairs = parse_tags("\n".join(old), f"latex/tags at {base}")
+            fresh = new_tag_errors(old_pairs, pairs, dict(labels_in_order()))
+            for line in fresh:
+                print(line)
+        if (doubled or missing or twice or shared or retagged or malformed or stray or wrong
+                or grown or fresh):
             sys.exit(1)
-        print(f"All labels have tags ({len(pairs)} tags).")
+        kept = (f"; it begins with the {len(old_pairs)} tags of {base} and adds "
+                f"{len(pairs) - len(old_pairs)}" if base else "")
+        print(f"All labels have tags ({len(pairs)} tags){kept}.")
         return
     if cmd != "assign":
         sys.exit(__doc__)

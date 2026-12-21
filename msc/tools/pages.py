@@ -527,11 +527,10 @@ def crumbs(t, stem, link):
 
 def classified(t, stem, link):
     """The rest of an entry's place in the tree, in the words of both versions: its primary
-    code, then its secondary codes, each followed by its role, as in "03D20 ... (primary);
-    03D10 ... (secondary)". link(code) writes a class."""
+    code, then its secondary codes, which each version shows one to a line, with no word for
+    their role: the first is the primary one. link(code) writes a class."""
     e = t.entries[stem]
-    return "; ".join([f"{link(e['primary'])} (primary)"]
-                     + [f"{link(c)} (secondary)" for c in e["secondary"]])
+    return [link(e["primary"])] + [link(c) for c in e["secondary"]]
 
 
 def shown(graph, atlas):
@@ -560,7 +559,8 @@ def entry_info_markdown(t, stem):
     codes = classified(t, stem, lambda c: f"[{c} {markdown(t.title(c))}]({SITE_URL}{url(c)})")
     links = shown(lambda text: f"[{text}]({depgraph.graph_url(stem)})",
                   lambda text: f"[{text}]({SITE_URL}/atlas/#entry={stem})")
-    return "\n".join([f"::::{{dropdown}} {INFO}", codes, "",
+    # A backslash at the end of a line breaks it (a hard line break of CommonMark).
+    return "\n".join([f"::::{{dropdown}} {INFO}", "\\\n".join(codes), "",
                       f":::{{iframe}} {depgraph.embed_url(stem)}", ":width: 100%",
                       f":title: Dependency graph of {t.entries[stem]['title']}", ":::", "",
                       links, "::::"])
@@ -577,7 +577,8 @@ def crumbs_html(t, stem):
 
 def entry_info_html(t, stem):
     """The same dropdown, for under the breadcrumb of an entry's LaTeX page."""
-    codes = classified(t, stem, lambda c: f'<a href="{url(c)}">{esc(c)} {tex(t.title(c))}</a>')
+    codes = "<br>".join(classified(
+        t, stem, lambda c: f'<a href="{url(c)}">{esc(c)} {tex(t.title(c))}</a>'))
     links = shown(lambda text: f'<a href="{esc(depgraph.graph_url(stem, base=".."))}">{text}</a>',
                   lambda text: f'<a href="/atlas/#entry={esc(stem)}">{text}</a>')
     return (f'<details class="mm-entry-info"><summary>{INFO}</summary><p>{codes}</p>'
