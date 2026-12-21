@@ -526,14 +526,11 @@ def crumbs(t, stem, link):
 
 def classified(t, stem, link):
     """The rest of an entry's place in the tree, in the words of both versions: its primary
-    and secondary codes. link(code) writes a class."""
+    code, then its secondary codes, each followed by its role, as in "03D20 ... (primary);
+    03D10 ... (secondary)". link(code) writes a class."""
     e = t.entries[stem]
-    sec = [link(c) for c in e["secondary"]]
-    text = f"Primary MSC2020 code {link(e['primary'])}"
-    if sec:
-        names = sec[0] if len(sec) == 1 else ", ".join(sec[:-1]) + " and " + sec[-1]
-        text += f"; secondary {'code' if len(sec) == 1 else 'codes'} {names}"
-    return f"{text}."
+    return "; ".join([f"{link(e['primary'])} (primary)"]
+                     + [f"{link(c)} (secondary)" for c in e["secondary"]])
 
 
 def shown(graph, atlas):
@@ -563,7 +560,6 @@ def entry_info_markdown(t, stem):
     links = shown(lambda text: f"[{text}]({depgraph.graph_url(stem)})",
                   lambda text: f"[{text}]({SITE_URL}/atlas/#entry={stem})")
     return "\n".join([f"::::{{dropdown}} {INFO}", codes, "",
-                      f"The dependency graph of this entry: {depgraph.ENTRY_TEXT}.", "",
                       f":::{{iframe}} {depgraph.embed_url(stem)}", ":width: 100%",
                       f":title: Dependency graph of {t.entries[stem]['title']}", ":::", "",
                       links, "::::"])
@@ -584,7 +580,6 @@ def entry_info_html(t, stem):
     links = shown(lambda text: f'<a href="{esc(depgraph.graph_url(stem, base=".."))}">{text}</a>',
                   lambda text: f'<a href="/atlas/#entry={esc(stem)}">{text}</a>')
     return (f'<details class="mm-entry-info"><summary>{INFO}</summary><p>{codes}</p>'
-            f'<p>The dependency graph of this entry: {esc(depgraph.ENTRY_TEXT)}.</p>'
             f'<iframe src="{esc(depgraph.embed_url(stem, base=".."))}" loading="lazy" '
             f'title="Dependency graph of {esc(t.entries[stem]["title"])}" '
             'style="width:100%;height:32rem;border:1px solid #d6dbe0;border-radius:6px"></iframe>'
