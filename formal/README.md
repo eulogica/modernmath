@@ -33,6 +33,7 @@ tools use to point to the code and to draw the proof trees. The site shows them:
 | `vendor/mathlib/` | Mathlib's lists of theorems (`docs/100.yaml`, `1000.yaml`, `overview.yaml`, `undergrad.yaml`), unmodified, with Mathlib's licence |
 | `vendor/1000-plus/` | the [1000+ theorems](https://1000-plus.github.io) data (public domain), compacted to one JSON file |
 | `tools/` | `formal.py` (read by the site tools), `locate.py`, `check.py`, `suggest.py`, `lean_data.py`, `certify.py`, `ledger.py`, `formalization_yaml.py`, `roadmap.py` (writes the entries as roadmaps for Tau Ceti: LEAN-PLAN.md, "Exporting to Tau Ceti as roadmaps") |
+| `roadmap-audit/` | the audit of `tools/roadmap.py` of 21 December 2026: its report, the reconciliation of its figures, the obligations it leaves to the maintainers, and the findings of the agent that reviewed its repair |
 | `lean/` | a Lake project that depends on Mathlib at the pinned commit: the extraction script, and ModernMath's own Lean library (`lean/ModernMath`: definitions, statement files and proof files, with `lean/comparator/`), under the Apache License 2.0 (`lean/LICENSE`), and its self-report, `lean/formalization.yaml` ("The self-report") |
 | `LEDGER.md`, `ledger.json` | the ledger of ModernMath's Lean code by provenance and human review (`tools/ledger.py`) |
 | `reviews.yaml` | the human reviews of Lean code native to ModernMath, recorded by the reviewers |
@@ -289,3 +290,8 @@ usage or input/output errors. `--report PATH` saves the validation evidence as J
 written drafts remain available when validation returns 1. Regression tests are in
 `latex/tools/tests/test_roadmap.py` and `test_roadmap_strict.py` and run with the normal
 `python3 -m unittest discover -s latex/tools/tests -p 'test_*.py'` suite.
+
+The exporter was audited on 21 December 2026 ([roadmap-audit/](roadmap-audit/README.md)).
+The decisions that the audit leaves to the maintainers are in
+[roadmap-audit/OBLIGATIONS.md](roadmap-audit/OBLIGATIONS.md). They include the names that
+clash with each other or with Tau Ceti's, and the seven entries with no section.
