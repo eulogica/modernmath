@@ -573,3 +573,694 @@ prop:cantor-space-power:
       homeomorphism induced by the bijection Nat.pairEquiv of ℕ × ℕ with ℕ and of
       currying.
     checked: 2026-12-11
+
+# 08-topological-spaces
+
+def:topological-space:
+  - decl: [TopologicalSpace, IsOpen, IsClosed, IsClopen]
+    match: definition
+    note: >-
+      A TopologicalSpace X is the predicate IsOpen on sets of X with the axioms
+      that the whole space is open, the intersection of two open sets is open and
+      the union ⋃₀ of every set of open sets is open; the empty intersection and
+      the finite ones follow. IsClosed s says that the complement sᶜ is open, and
+      IsClopen s says that s is closed and open.
+    checked: 2026-12-21
+
+prop:open-closed-sets:
+  - decl: [isOpen_empty, isOpen_univ, IsOpen.inter, Set.Finite.isOpen_sInter, isOpen_sUnion, isOpen_iUnion, isClosed_empty, isClosed_univ, IsClosed.union, Set.Finite.isClosed_biUnion, isClosed_sInter, isClosed_iInter, isOpen_compl_iff, isClopen_empty, isClopen_univ, IsClopen.compl, IsClopen.union, IsClopen.inter, TopologicalSpace.ofClosed, TopologicalSpace.ext]
+    match: same
+    note: >-
+      Items (1) to (3) in order, with unions and intersections of sets of sets
+      and of indexed families, and finite intersections and unions over finite
+      sets. In item (4), TopologicalSpace.ofClosed builds the topology whose
+      closed sets are those of a family containing ∅ and closed under ⋂₀ and
+      binary unions; TopologicalSpace.ext says that a topology is determined by
+      its open sets, which gives the uniqueness.
+    checked: 2026-12-21
+
+def:neighbourhood:
+  - decl: [nhds, nhdsSet, nhdsWithin, Filter.HasBasis]
+    match: definition
+    note: >-
+      Mathlib defines the neighbourhood filter 𝓝 x as the infimum of the
+      principal filters of the open sets containing x, whose sets are the
+      neighbourhoods of x, and 𝓝ˢ A as the supremum of the filters 𝓝 x for
+      x ∈ A. The filter 𝓝[A] x within A is 𝓝 x ⊓ 𝓟 A, whose sets are those of
+      the definition. A fundamental system of neighbourhoods is expressed by
+      Filter.HasBasis, a family of sets that generates the filter.
+    checked: 2026-12-21
+
+prop:neighbourhoods:
+  - decl: [mem_nhdsSet_iff_forall, isOpen_iff_mem_nhds, mem_nhds_iff, nhds_basis_opens, mem_nhdsSet_iff_exists]
+    match: same
+    note: >-
+      Item (1) is mem_nhdsSet_iff_forall and isOpen_iff_mem_nhds; item (2) is
+      mem_nhds_iff and nhds_basis_opens for a point, and mem_nhdsSet_iff_exists
+      for a set.
+    checked: 2026-12-21
+
+prop:neighbourhood-axioms:
+  - decl: [mem_of_mem_nhds, eventually_mem_nhds_iff, nhds_neBot, self_mem_nhdsWithin, nhdsWithin_le_nhds, nhdsWithin_univ, mem_nhdsWithin_iff_exists_mem_nhds_inter]
+    match: same
+    note: >-
+      Properties (V_I) and (V_II) hold because 𝓝 x is a Filter. Property (V_III)
+      is mem_of_mem_nhds, (V_IV) in its second form is eventually_mem_nhds_iff,
+      and nhds_neBot says that 𝓝 x is proper. For the filter within A, the
+      inequality 𝓝[A] x ≤ 𝓝 x of nhdsWithin_le_nhds says that it contains every
+      neighbourhood of x, in Mathlib's order of filters (finer is smaller).
+    checked: 2026-12-21
+
+prop:topology-from-neighbourhoods:
+  - decl: [TopologicalSpace.mkOfNhds, TopologicalSpace.nhds_mkOfNhds, TopologicalSpace.ext_iff_nhds]
+    match: same
+    note: >-
+      The neighbourhood systems are given as a map n from points to filters,
+      which includes (V_I), (V_II) and X ∈ n(x). The hypothesis pure ≤ n of
+      nhds_mkOfNhds is (V_III), and its second hypothesis, that every s ∈ n a
+      belongs to n y for y near a in n a, is (V_IV). The open sets of mkOfNhds n
+      are those of the statement. TopologicalSpace.ext_iff_nhds is the
+      uniqueness.
+    checked: 2026-12-21
+
+def:interior-closure:
+  - decl: [interior, closure, frontier]
+    match: definition
+    note: >-
+      interior s is the union ⋃₀ of the open subsets of s, closure s the
+      intersection ⋂₀ of the closed supersets of s, and frontier s is
+      closure s \ interior s, as in the definition. Mathlib has no name for the
+      exterior; it is interior sᶜ.
+    checked: 2026-12-21
+
+prop:interior:
+  - decl: [interior_subset, isOpen_interior, interior_maximal, interior_eq_iff_isOpen, interior_mono, interior_interior, interior_inter, interior_univ, interior_empty, mem_interior_iff_mem_nhds, subset_interior_iff_mem_nhdsSet]
+    match: same
+    note: >-
+      Items (1) to (4) in order; item (4) is mem_interior_iff_mem_nhds for a
+      point and subset_interior_iff_mem_nhdsSet for a set.
+    checked: 2026-12-21
+
+prop:closure:
+  - decl: [subset_closure, isClosed_closure, closure_minimal, closure_eq_iff_isClosed, closure_mono, closure_closure, closure_union, closure_empty, closure_univ, closure_compl, interior_compl, mem_closure_iff_nhds, mem_closure_iff, IsOpen.inter_closure]
+    match: same
+    note: >-
+      Items (1) to (6) in order. closure_compl and interior_compl give the
+      complements as closure sᶜ = (interior s)ᶜ and interior sᶜ = (closure s)ᶜ;
+      in item (5), mem_closure_iff_nhds uses all neighbourhoods and
+      mem_closure_iff the open sets.
+    checked: 2026-12-21
+
+prop:frontier:
+  - decl: [frontier_eq_closure_inter_closure, isClosed_frontier, frontier_compl, disjoint_interior_frontier, closure_eq_interior_union_frontier, frontier_eq_inter_compl_interior, frontier_subset_iff_isClosed]
+    match: same
+    note: >-
+      Items (1) to (4) in order. Item (3) is disjoint_interior_frontier,
+      closure_eq_interior_union_frontier and frontier_eq_inter_compl_interior,
+      which says that the frontier is the complement of the union of the
+      interior and the exterior.
+    checked: 2026-12-21
+
+def:dense:
+  - decl: [Dense, DenseRange]
+    match: definition
+    note: >-
+      Dense s says that every point belongs to closure s, that is,
+      closure s = univ; DenseRange f says that the range of f is dense.
+    checked: 2026-12-21
+
+prop:dense:
+  - decl: [dense_iff_closure_eq, dense_iff_inter_open, interior_eq_empty_iff_dense_compl, Dense.mono, dense_univ, Dense.inter_of_isOpen_left]
+    match: same
+    note: >-
+      Items (1) to (3) in order. interior_eq_empty_iff_dense_compl is stated for
+      the complement: interior s = ∅ if and only if sᶜ is dense.
+    checked: 2026-12-21
+
+# 09-filter-convergence
+
+def:filter-convergence:
+  - decl: [Filter.le_def, Filter.map, Filter.Tendsto, Filter.atTop, Nat.cofinite_eq_atTop]
+    match: definition
+    note: >-
+      Mathlib orders filters so that F ≤ G means that every set of G belongs to
+      F, that is, F is finer than G (Filter.le_def). A filter F converges to x
+      when F ≤ 𝓝 x, and Tendsto f F (𝓝 y) says map f F ≤ 𝓝 y, where map f F is
+      the image filter. Filter.atTop is the filter of sections of a preorder,
+      generated by the sets Ici a, and Nat.cofinite_eq_atTop identifies it with
+      the cofinite filter on ℕ. Mathlib uses filters in place of sequences and
+      nets.
+    checked: 2026-12-21
+
+prop:filter-convergence:
+  - decl: [Filter.HasBasis.ge_iff, nhds_basis_opens, Filter.le_iff_ultrafilter, pure_le_nhds]
+    match: same
+    note: >-
+      Item (1) is the transitivity of ≤ on filters. Item (2) is
+      Filter.HasBasis.ge_iff applied to a basis of 𝓝 x, such as the open sets
+      containing x (nhds_basis_opens). Item (3) is Filter.le_iff_ultrafilter with
+      𝓝 x as the coarser filter, and item (4) is pure_le_nhds, the improper
+      filter being the least filter ⊥.
+    checked: 2026-12-21
+
+def:cluster-point:
+  - decl: [ClusterPt, MapClusterPt, clusterPt_iff_forall_mem_closure]
+    match: definition
+    note: >-
+      ClusterPt x F is defined as NeBot (𝓝 x ⊓ F), condition (c) of
+      Proposition~\ref{prop:cluster-points}; clusterPt_iff_forall_mem_closure is
+      the equivalence with the definition. MapClusterPt x F u is
+      ClusterPt x (map u F).
+    checked: 2026-12-21
+
+prop:cluster-points:
+  - decl: [clusterPt_iff_nonempty, clusterPt_iff_ultrafilter, ClusterPt.of_le_nhds, Ultrafilter.clusterPt_iff, ClusterPt.mono, isClosed_setOfPred_clusterPt]
+    match: same
+    note: >-
+      In item (1), (c) is the definition of ClusterPt, clusterPt_iff_nonempty is
+      (b) and clusterPt_iff_ultrafilter is (e); (d) lies between (e) and (b).
+      Items (2) to (5) are ClusterPt.of_le_nhds (for a filter with NeBot),
+      Ultrafilter.clusterPt_iff, ClusterPt.mono and
+      isClosed_setOfPred_clusterPt; the formula for the set of cluster points is
+      clusterPt_iff_forall_mem_closure.
+    checked: 2026-12-21
+
+prop:closure-filters:
+  - decl: [mem_closure_iff_clusterPt, mem_closure_iff_nhdsWithin_neBot, mem_closure_iff_ultrafilter, isClosed_iff_ultrafilter, isOpen_iff_ultrafilter]
+    match: same
+    note: >-
+      The equivalence of (a) with (b), (c) and (e) is mem_closure_iff_clusterPt
+      (with the principal filter 𝓟 s), mem_closure_iff_nhdsWithin_neBot and
+      mem_closure_iff_ultrafilter; (d) lies between (e) and (c). The last two
+      statements are isClosed_iff_ultrafilter and isOpen_iff_ultrafilter.
+    checked: 2026-12-21
+
+prop:map-limits:
+  - decl: [Filter.HasBasis.tendsto_right_iff, mapClusterPt_iff_frequently, mapClusterPt_iff_ultrafilter, Filter.Tendsto.mapClusterPt, mapClusterPt_atTop_iff_forall_mem_closure]
+    match: same
+    note: >-
+      Items (1) to (5) in order. mapClusterPt_iff_frequently says that for every
+      neighbourhood s of x, u a ∈ s frequently along F, that is, every set of F
+      contains a point a with u a ∈ s. In item (5), mapClusterPt_atTop_iff_forall_mem_closure
+      is stated for a nonempty directed preorder.
+    checked: 2026-12-21
+
+# 10-comparison-of-topologies
+
+def:finer-topology:
+  - decl: [TopologicalSpace.le_def, DiscreteTopology, IndiscreteTopology]
+    match: definition
+    note: >-
+      Mathlib orders the topologies on a type so that t ≤ s means that every
+      s-open set is t-open, that is, t is finer than s (TopologicalSpace.le_def):
+      the discrete topology is the least element ⊥ and the indiscrete topology
+      the greatest ⊤. DiscreteTopology α and IndiscreteTopology α say that the
+      topology of α is ⊥ and ⊤.
+    checked: 2026-12-21
+
+prop:finer-topology:
+  - decl: [le_iff_nhds, nhds_mono, IsOpen.mono, IsClosed.mono, closure.mono]
+    match: same
+    note: >-
+      Item (1) is le_iff_nhds, in which 𝓝 x for the finer topology is the
+      smaller filter, and nhds_mono; item (2) is IsClosed.mono and closure.mono.
+    checked: 2026-12-21
+
+def:generated-topology:
+  - decl: [TopologicalSpace.generateFrom, TopologicalSpace.GenerateOpen]
+    match: definition
+    note: >-
+      generateFrom g is the topology whose open sets are those of the inductive
+      predicate GenerateOpen g: the sets of g, the whole space, intersections of
+      two of them and unions of sets of them. This is the smallest family of
+      sets containing g that is a topology, as in the definition.
+    checked: 2026-12-21
+
+prop:generated-topology:
+  - decl: [TopologicalSpace.isOpen_generateFrom_of_mem, TopologicalSpace.le_generateFrom_iff_subset_isOpen, TopologicalSpace.nhds_generateFrom, TopologicalSpace.isTopologicalBasis_of_subbasis]
+    match: same
+    note: >-
+      Item (1) is isOpen_generateFrom_of_mem and le_generateFrom_iff_subset_isOpen
+      (t ≤ generateFrom g means that t is finer). In item (2), nhds_generateFrom
+      writes the neighbourhood filter as the infimum of the principal filters of
+      the sets of g containing the point, whose sets are those of the statement,
+      and isTopologicalBasis_of_subbasis says that the finite intersections of
+      sets of g form a basis of the topology.
+    checked: 2026-12-21
+
+prop:lattice-of-topologies:
+  - decl: [isOpen_iSup_iff, generateFrom_iUnion_isOpen, nhds_iInf, discreteTopology_bot, TopologicalSpace.isOpen_top_iff]
+    match: same
+    note: >-
+      In Mathlib's order the finest topology coarser than every t i is the
+      supremum ⨆ i, t i, whose open sets are given by isOpen_iSup_iff (item (1)),
+      and the coarsest topology finer than every t i is the infimum ⨅ i, t i,
+      which generateFrom_iUnion_isOpen identifies with the topology generated by
+      the union and nhds_iInf describes by neighbourhoods (item (2)). The
+      topologies on a type form a complete lattice (an instance), with ⊥
+      discrete and ⊤ indiscrete (item (3)).
+    checked: 2026-12-21
+
+prop:discrete-indiscrete:
+  - decl: [discreteTopology_iff_isOpen_singleton, discreteTopology_iff_nhds, nhds_discrete, isOpen_discrete, isClosed_discrete, closure_discrete, dense_discrete, Filter.le_pure_iff, IndiscreteTopology.isOpen_iff, IndiscreteTopology.nhds_eq, closure_indiscrete, dense_indiscrete]
+    match: same
+    note: >-
+      Item (1): discreteTopology_iff_nhds says that 𝓝 x = pure x, the principal
+      ultrafilter, and convergence to x is F ≤ pure x, which Filter.le_pure_iff
+      turns into {x} ∈ F. Item (2): IndiscreteTopology.nhds_eq says that 𝓝 x is
+      the filter ⊤ = {univ}, so every filter converges to every point;
+      closure_indiscrete and dense_indiscrete are stated for nonempty sets.
+    checked: 2026-12-21
+
+# 11-continuous-maps
+
+def:continuous-map:
+  - decl: [ContinuousAt, Continuous, continuousAt_def]
+    match: definition
+    note: >-
+      ContinuousAt f x is Tendsto f (𝓝 x) (𝓝 (f x)), and continuousAt_def is the
+      condition on preimages of neighbourhoods. Mathlib defines Continuous f by
+      the condition that preimages of open sets are open, which
+      Theorem~\ref{thm:continuity-criteria} shows equivalent
+      (continuous_iff_continuousAt).
+    checked: 2026-12-21
+
+prop:continuity-at-point:
+  - decl: [Filter.HasBasis.tendsto_right_iff, mem_closure_image, continuousAt_iff_ultrafilter, ContinuousAt.tendsto, Filter.Tendsto.comp]
+    match: same
+    note: >-
+      Item (1) is Filter.HasBasis.tendsto_right_iff for a basis of 𝓝 (f x), and
+      item (2) is mem_closure_image. In item (3), the condition on filters is
+      the definition of Tendsto with the transitivity of ≤, and the one on
+      ultrafilters is continuousAt_iff_ultrafilter. Item (4) is
+      Filter.Tendsto.comp with ContinuousAt.tendsto.
+    checked: 2026-12-21
+
+thm:continuity-criteria:
+  - decl: [continuous_iff_continuousAt, continuous_iff_image_closure_subset_closure_image, continuous_iff_isClosed, continuous_def, continuous_iff_ultrafilter]
+    match: same
+    note: >-
+      Each declaration is the equivalence of one condition with Continuous f,
+      which is defined by condition (4) (continuous_def); condition (1) is
+      continuous_iff_continuousAt and (5) is continuous_iff_ultrafilter.
+    checked: 2026-12-21
+
+prop:continuous-composition:
+  - decl: [ContinuousAt.comp, Continuous.comp, continuous_id, continuousAt_id, continuous_const, continuousAt_const, DenseRange.dense_image]
+    match: same
+    note: >-
+      Items (1) to (3) in order.
+    checked: 2026-12-21
+
+prop:continuity-comparison:
+  - decl: [continuous_id_iff_le, continuous_le_dom, continuous_le_rng, continuous_bot, continuous_top, continuous_of_discreteTopology, continuous_of_indiscreteTopology, continuous_discrete_rng]
+    match: same
+    note: >-
+      Items (1) to (3) in order, in Mathlib's order of topologies, in which the
+      finer topology is the smaller. continuous_bot and continuous_top are the
+      cases of the discrete topology on the domain and the indiscrete topology on
+      the codomain.
+    checked: 2026-12-21
+
+def:relative-continuity:
+  - decl: [ContinuousWithinAt, ContinuousOn]
+    match: definition
+    note: >-
+      ContinuousWithinAt f s x is Tendsto f (𝓝[s] x) (𝓝 (f x)), and
+      ContinuousOn f s says that f is continuous within s at every point of s,
+      as in the definition.
+    checked: 2026-12-21
+
+prop:relative-continuity:
+  - decl: [continuousOn_univ, ContinuousAt.continuousWithinAt, ContinuousWithinAt.mono, ContinuousOn.mono, continuousWithinAt_iff_continuousAt, IsOpen.continuousOn_iff, continuousOn_iff', continuousOn_iff_isClosed, ContinuousOn.comp]
+    match: same
+    note: >-
+      Items (1) to (4) in order. In item (4), ContinuousOn.comp takes the
+      inclusion f(A) ⊆ B as Set.MapsTo f A B.
+    checked: 2026-12-21
+
+prop:pasting:
+  - decl: [continuous_of_cover_nhds, ContinuousOn.union_of_isClosed, continuousOn_union_iff_of_isClosed, Continuous.piecewise]
+    match: same
+    note: >-
+      In item (1), continuous_of_cover_nhds asks that every point have one of
+      the sets as a neighbourhood, which is the condition that their interiors
+      cover the space. Item (2) is ContinuousOn.union_of_isClosed, with the
+      converse continuousOn_union_iff_of_isClosed, and item (3) is
+      Continuous.piecewise, for a set with decidable membership.
+    checked: 2026-12-21
+
+def:induced-coinduced:
+  - decl: [TopologicalSpace.induced, TopologicalSpace.coinduced]
+    match: definition
+    note: >-
+      induced f t has as open sets the preimages of the t-open sets, and
+      coinduced f t the sets whose preimages are t-open, as in the definition.
+      The initial and final topologies of a family are ⨅ i, induced (f i) (t i)
+      and ⨆ i, coinduced (f i) (t i), since in Mathlib's order a finer topology
+      is smaller.
+    checked: 2026-12-21
+
+prop:initial-topologies:
+  - decl: [continuous_iff_le_induced, continuous_induced_dom, continuous_induced_rng, continuous_iInf_rng, isOpen_induced_iff, isClosed_induced_iff, nhds_induced, induced_compose]
+    match: same
+    note: >-
+      Item (1) is continuous_iff_le_induced and continuous_induced_dom; item (2)
+      is continuous_induced_rng for one map and continuous_iInf_rng for the
+      infimum; item (3) is isOpen_induced_iff, isClosed_induced_iff and
+      nhds_induced, by which 𝓝 x is the inverse image filter comap f (𝓝 (f x));
+      item (4) is induced_compose.
+    checked: 2026-12-21
+
+prop:final-topologies:
+  - decl: [isOpen_coinduced, isClosed_coinduced, isOpen_iSup_iff, isClosed_iSup_iff, continuous_iff_coinduced_le, coinduced_le_iff_le_induced, continuous_coinduced_rng, continuous_coinduced_dom, continuous_iSup_dom, coinduced_compose]
+    match: same
+    note: >-
+      Item (1) is isOpen_coinduced and isClosed_coinduced with isOpen_iSup_iff
+      and isClosed_iSup_iff; item (2) is continuous_iff_coinduced_le,
+      coinduced_le_iff_le_induced and continuous_coinduced_rng; item (3) is
+      continuous_coinduced_dom for one map and continuous_iSup_dom for the
+      supremum; item (4) is coinduced_compose.
+    checked: 2026-12-21
+
+def:subspace:
+  - decl: [instTopologicalSpaceSubtype]
+    match: definition
+    note: >-
+      Mathlib gives a subtype {x // p x}, in particular the subtype of a set A,
+      the topology induced by the coercion to X, the inverse image of the
+      topology of X under the inclusion, as in the definition.
+    checked: 2026-12-21
+
+prop:subspaces:
+  - decl: [isClosed_induced_iff, nhds_subtype_eq_comap, mem_nhds_subtype, Topology.IsEmbedding.inclusion, IsOpen.trans, IsClosed.trans]
+    match: same
+    note: >-
+      isClosed_induced_iff gives the closed sets of an induced topology, here
+      that of the inclusion. nhds_subtype_eq_comap says that the neighbourhood
+      filter of x in A is the inverse image of that of x in X, and
+      mem_nhds_subtype that a set is a neighbourhood in A if and only if it
+      contains the trace of a neighbourhood in X. The second part is
+      Topology.IsEmbedding.inclusion: Set.inclusion of B into A, for their
+      topologies as subspaces of X, is an embedding, that is, the two
+      topologies on B agree. IsOpen.trans and
+      IsClosed.trans say that a set open, or closed, in an open, or closed,
+      subspace is open, or closed, in X.
+    checked: 2026-12-21
+
+prop:subspace-closure:
+  - decl: [closure_subtype, Subtype.dense_iff]
+    match: same
+    note: >-
+      closure_subtype says that a point of A lies in the closure in A of a set
+      if and only if it lies in the closure in X of its image, which is the
+      equality of the statement; Subtype.dense_iff is the criterion for density
+      in A.
+    checked: 2026-12-21
+
+prop:subspace-maps:
+  - decl: [continuous_subtypeVal, Topology.IsInducing.subtypeVal, Topology.IsInducing.continuous_iff, Continuous.subtype_mk, Continuous.codRestrict, Continuous.restrict, continuousOn_iff_continuous_domRestrict]
+    match: same
+    note: >-
+      The inclusion is continuous (continuous_subtypeVal) and inducing, and
+      IsInducing.continuous_iff gives the criterion for maps into A.
+      Continuous.subtype_mk and Continuous.codRestrict give continuity as a map
+      into the subspace, Continuous.restrict the map from A to B agreeing with f
+      (for f mapping A into B), and continuousOn_iff_continuous_domRestrict the
+      third part, Set.domRestrict f A being the restriction of f to A.
+    checked: 2026-12-21
+
+def:embedding:
+  - decl: [Topology.IsInducing, Topology.IsEmbedding]
+    match: definition
+    note: >-
+      IsInducing f says that the topology of the domain is the topology induced
+      by f, and IsEmbedding f adds that f is injective, as in the definition.
+    checked: 2026-12-21
+
+prop:embeddings:
+  - decl: [Topology.isInducing_iff_nhds, Topology.IsInducing.continuous, Topology.IsInducing.continuous_iff, Topology.IsInducing.closure_eq_preimage_closure_image, Topology.IsInducing.comp, Topology.IsInducing.of_comp_iff, Topology.IsEmbedding.comp, Topology.IsEmbedding.of_comp_iff, Topology.IsEmbedding.subtypeVal, Homeomorph.isEmbedding, Topology.IsEmbedding.toHomeomorph]
+    match: same
+    note: >-
+      isInducing_iff_nhds states the criterion as the equality of the
+      neighbourhood filter of x with the inverse image of that of f(x).
+      IsEmbedding.toHomeomorph is the homeomorphism of X onto Set.range f, the
+      image of f, that agrees with f.
+    checked: 2026-12-21
+
+def:locally-closed:
+  - decl: [IsLocallyClosedAt, IsLocallyClosed]
+    match: definition
+    note: >-
+      IsLocallyClosedAt s x asks for a neighbourhood U of x and a closed set Z
+      with U ∩ s = U ∩ Z, and IsLocallyClosed s for an open set U and a closed
+      set Z with s = U ∩ Z, as in the definition.
+    checked: 2026-12-21
+
+prop:locally-closed:
+  - decl: [isLocallyClosed_tfae, IsOpen.isLocallyClosed, IsClosed.isLocallyClosed, IsLocallyClosed.inter, IsLocallyClosed.preimage]
+    match: same
+    note: >-
+      Conditions (a), (b) and (d) are the first, second and fourth of the six
+      conditions of isLocallyClosed_tfae, and its fifth and sixth are the two
+      forms of (c); its third asks that s be locally closed at each point of its
+      coborder. The fourth says that coborder s, the complement of
+      closure s \ s, is open, which is condition (d).
+    checked: 2026-12-21
+
+
+def:product-topology:
+  - decl: [Pi.topologicalSpace, instTopologicalSpaceProd]
+    match: definition
+    note: >-
+      The topology of a product of a family is the infimum of the topologies
+      induced by the evaluations, the initial topology of the projections in
+      Mathlib's order, in which a coarser topology is larger; that of X × Y is
+      the infimum of the topologies induced by Prod.fst and Prod.snd.
+    checked: 2026-12-21
+
+prop:product-topology:
+  - decl: [isOpen_set_pi, IsOpen.prod, isOpen_pi_iff, isOpen_prod_iff, nhds_pi, nhds_prod_eq, mem_nhds_prod_iff]
+    match: same
+    note: >-
+      The set of the first part is Set.pi J U, the set of the x with x j in U j
+      for j in J. nhds_pi says that the neighbourhood filter of a point of a
+      product is the product filter of the neighbourhood filters of its
+      coordinates, whose sets are those described in the third part, and
+      nhds_prod_eq is the case of two factors.
+    checked: 2026-12-21
+
+prop:product-continuity:
+  - decl: [continuous_apply, continuous_fst, continuous_snd, continuousAt_pi, continuous_pi_iff, continuous_prodMk, Continuous.piMap, Continuous.prodMap, ContinuousAt.prodMap]
+    match: same
+    note: >-
+      Pi.map g is the product map of a family, and Prod.map g h that of two maps.
+    checked: 2026-12-21
+
+prop:product-sections:
+  - decl: [isEmbedding_graph, isEmbedding_prodMkLeft, isEmbedding_prodMkRight, Continuous.curry_left, Continuous.curry_right, isOpenMap_fst, isOpenMap_snd, isOpenMap_eval]
+    match: same
+    note: >-
+      The homeomorphism of X onto the graph is that of an embedding onto its
+      image (Proposition~\ref{prop:embeddings}). Function.eval i is the
+      projection onto the factor i.
+    checked: 2026-12-21
+
+prop:product-associativity:
+  - decl: [Homeomorph.prodComm, Homeomorph.prodAssoc, Homeomorph.piCongrLeft, Homeomorph.piEquivPiSubtypeProd]
+    match: same
+    note: >-
+      Lean writes X × Y × Z for X × (Y × Z). piCongrLeft is stated for an
+      equivalence e between two index types; for a permutation σ of I it is the
+      inverse of the homeomorphism of the second part. piEquivPiSubtypeProd is
+      that of the third part, for the set K of the indices that satisfy a
+      decidable predicate.
+    checked: 2026-12-21
+
+prop:product-subspaces:
+  - decl: [inducing_iInf_to_pi, Topology.IsInducing.piMap, Topology.IsInducing.prodMap, Topology.IsEmbedding.prodMap, Homeomorph.Set.prod]
+    match: same
+    note: >-
+      inducing_iInf_to_pi says that, for the infimum of the induced topologies,
+      the initial topology, the map x ↦ (f i x) is inducing. The statement on
+      products of subspaces is IsInducing.piMap applied to the inclusions, which
+      are inducing, and Homeomorph.Set.prod is the homeomorphism of the subspace
+      A × B onto the product of the subspaces.
+    checked: 2026-12-21
+
+prop:product-closure:
+  - decl: [closure_pi_set, closure_prod_eq, isClosed_set_pi, IsClosed.prod, dense_pi, Dense.prod]
+    match: same
+    note: >-
+      Set.pi J A is the set of the x with x j in A j for j in J, the set of the
+      statement.
+    checked: 2026-12-21
+
+def:sum-topology:
+  - decl: [instTopologicalSpaceSigma, instTopologicalSpaceSum]
+    match: definition
+    note: >-
+      The sum of a family is the type Sigma X, whose topology is the supremum
+      of the topologies coinduced by the injections Sigma.mk i, the final
+      topology in Mathlib's order; that of X ⊕ Y is the supremum of those
+      coinduced by Sum.inl and Sum.inr.
+    checked: 2026-12-21
+
+prop:sum-topology:
+  - decl: [isOpen_sigma_iff, isClosed_sigma_iff, isOpen_sum_iff, isClosed_sum_iff, Topology.IsOpenEmbedding.sigmaMk, Topology.IsClosedEmbedding.sigmaMk, Topology.IsOpenEmbedding.inl, Topology.IsOpenEmbedding.inr, Topology.IsClosedEmbedding.inl, Topology.IsClosedEmbedding.inr, continuous_sigma_iff, continuous_sum_dom]
+    match: same
+    note: >-
+      The lemmas on Sigma are those for a family and the lemmas on ⊕ those for
+      two spaces.
+    checked: 2026-12-21
+
+
+def:quotient-space:
+  - decl: [instTopologicalSpaceQuotient]
+    match: definition
+    note: >-
+      Mathlib describes an equivalence relation as a setoid s and gives
+      Quotient s the topology coinduced by the canonical map Quotient.mk', as in
+      the definition; it gives the quotient Quot r by any relation r the
+      topology coinduced in the same way.
+    checked: 2026-12-21
+
+def:quotient-map:
+  - decl: [Topology.IsCoinducing, Topology.IsQuotientMap]
+    match: definition
+    note: >-
+      IsCoinducing f says that the topology of the codomain is the topology
+      coinduced by f, and IsQuotientMap f that f is coinducing and surjective,
+      as in the definition.
+    checked: 2026-12-21
+
+prop:quotient-maps:
+  - decl: [Topology.isQuotientMap_iff_isClosed, Topology.IsQuotientMap.homeomorph, Topology.IsQuotientMap.continuous, Homeomorph.isQuotientMap, isQuotientMap_quotient_mk']
+    match: same
+    note: >-
+      IsQuotientMap.homeomorph is the homeomorphism of Quotient (Setoid.ker f),
+      the quotient by the relation f(x) = f(x'), onto Y that agrees with f, which
+      gives (c) from (a). Conversely, if this bijection is a homeomorphism, f is
+      its composite with the quotient map Quotient.mk', so f is a quotient map
+      by Homeomorph.isQuotientMap and IsQuotientMap.comp
+      (Proposition~\ref{prop:quotient-map-composition}). The criterion (b) is
+      isQuotientMap_iff_isClosed.
+    checked: 2026-12-21
+
+prop:quotient-universal:
+  - decl: [Topology.IsQuotientMap.continuous_iff, Continuous.quotient_lift, Continuous.quotient_map']
+    match: same
+    note: >-
+      Quotient.lift g is the map induced on the quotient by a map g constant on
+      the classes, and Quotient.map' f the map induced by a compatible map f.
+    checked: 2026-12-21
+
+prop:quotient-map-composition:
+  - decl: [Topology.IsQuotientMap.comp, Topology.IsQuotientMap.of_comp, isHomeomorph_iff_isQuotientMap_injective]
+    match: same
+    note: >-
+      IsHomeomorph f, a homeomorphism given by the map f, is equivalent to the
+      bundled homeomorphisms of Definition~\ref{def:homeomorphism}
+      (Proposition~\ref{prop:homeomorphism-criteria}).
+    checked: 2026-12-21
+
+prop:quotient-criteria:
+  - decl: [IsOpenMap.isQuotientMap, IsClosedMap.isQuotientMap, Topology.IsQuotientMap.of_inverse, Topology.IsQuotientMap.restrictPreimage_isOpen]
+    match: same
+    note: >-
+      IsQuotientMap.of_inverse says that a continuous map g with a continuous
+      map f such that g ∘ f is the identity is a quotient map; here g is the
+      surjection and f the section, and the homeomorphism of the second part
+      follows by Proposition~\ref{prop:quotient-maps}. Set.restrictPreimage U f is the map from
+      f⁻¹(U) to U that agrees with f.
+    checked: 2026-12-21
+
+def:open-quotient-map:
+  - decl: [IsOpenQuotientMap]
+    match: definition
+    note: >-
+      IsOpenQuotientMap f asks that f be surjective, continuous and open, as in
+      the definition; an open equivalence relation is one whose canonical map is
+      an open quotient map.
+    checked: 2026-12-21
+
+prop:open-quotient-maps:
+  - decl: [IsOpenQuotientMap.isQuotientMap, IsOpenQuotientMap.comp, IsOpenQuotientMap.piMap, IsOpenQuotientMap.prodMap]
+    match: same
+    note: >-
+      Pi.map f is the product map of a family and Prod.map f h that of two maps.
+    checked: 2026-12-21
+
+
+def:homeomorphism:
+  - decl: [Homeomorph, IsHomeomorph]
+    match: definition
+    note: >-
+      Homeomorph X Y, written X ≃ₜ Y, bundles a bijection, given with its
+      inverse, and the continuity of both, as in the definition. IsHomeomorph f
+      says that the map f is continuous, open and bijective, which is equivalent
+      (Proposition~\ref{prop:homeomorphism-criteria}).
+    checked: 2026-12-21
+
+prop:homeomorphisms:
+  - decl: [Homeomorph.refl, Homeomorph.symm, Homeomorph.trans, Homeomorph.isOpen_image, Homeomorph.isOpen_preimage, Homeomorph.isClosed_image, Homeomorph.isClosed_preimage, Homeomorph.image_closure, Homeomorph.image_interior, Homeomorph.image_frontier, Homeomorph.map_nhds_eq]
+    match: same
+    note: >-
+      Homeomorph.refl, symm and trans are the identity, the inverse and the
+      composite. map_nhds_eq says that the image of the neighbourhood filter of
+      x is the neighbourhood filter of f(x).
+    checked: 2026-12-21
+
+def:open-closed-map:
+  - decl: [IsOpenMap, IsClosedMap]
+    match: definition
+    note: >-
+      As in the definition, no continuity is assumed; IsOpenMap.isOpen_range and
+      IsClosedMap.isClosed_range give the statement on f(X).
+    checked: 2026-12-21
+
+prop:open-closed-maps:
+  - decl: [IsOpenMap.id, IsClosedMap.id, IsOpenMap.comp, IsClosedMap.comp, IsOpenMap.of_comp, IsClosedMap.of_comp_surjective, IsOpenMap.restrictPreimage, IsClosedMap.restrictPreimage, IsOpen.isOpenMap_subtypeVal, IsClosed.isClosedMap_subtypeVal, IsOpenMap.of_inverse, IsClosedMap.of_inverse]
+    match: same
+    note: >-
+      Set.restrictPreimage B f is the map from f⁻¹(B) to B that agrees with f.
+      IsOpenMap.of_inverse and IsClosedMap.of_inverse say that a map with a
+      continuous two-sided inverse is open and closed.
+    checked: 2026-12-21
+
+prop:open-map-criteria:
+  - decl: [isOpenMap_iff_nhds_le, IsOpenMap.image_mem_nhds, isOpenMap_iff_image_interior, isClosedMap_iff_closure_image, IsClosedMap.closure_image_eq_of_continuous]
+    match: same
+    note: >-
+      isOpenMap_iff_nhds_le states the criterion by neighbourhoods as the
+      inequality of filters 𝓝 (f x) ≤ map f (𝓝 x), which says that the image of
+      every neighbourhood of x is a neighbourhood of f(x). The third part is
+      IsClosedMap.closure_image_eq_of_continuous together with
+      isClosedMap_iff_closure_image.
+    checked: 2026-12-21
+
+prop:homeomorphism-criteria:
+  - decl: [isHomeomorph_iff_exists_inverse, isHomeomorph_iff_continuous_isClosedMap_bijective, isHomeomorph_iff_isEmbedding_surjective, Homeomorph.isHomeomorph, IsHomeomorph.homeomorph]
+    match: same
+    note: >-
+      Condition (c) is Mathlib's definition of IsHomeomorph f. The lemmas
+      isHomeomorph_iff_* give its equivalence with (b), (d) and (e), and
+      Homeomorph.isHomeomorph and IsHomeomorph.homeomorph its equivalence with
+      the bundled homeomorphisms of (a).
+    checked: 2026-12-21
+
+def:open-closed-embedding:
+  - decl: [Topology.IsOpenEmbedding, Topology.IsClosedEmbedding]
+    match: definition
+    note: >-
+      An open, or closed, embedding is an embedding whose range is open, or
+      closed, as in the definition.
+    checked: 2026-12-21
+
+prop:open-closed-embeddings:
+  - decl: [Topology.isOpenEmbedding_iff_isEmbedding_isOpenMap, Topology.isOpenEmbedding_iff_continuous_injective_isOpenMap, Topology.IsClosedEmbedding.isClosedEmbedding_iff_continuous_injective_isClosedMap, IsOpen.isOpenEmbedding_subtypeVal, IsClosed.isClosedEmbedding_subtypeVal, Topology.IsOpenEmbedding.comp, Topology.IsClosedEmbedding.comp]
+    match: same
+    note: >-
+      The criterion for closed embeddings is stated in the namespace
+      Topology.IsClosedEmbedding.
+    checked: 2026-12-21
