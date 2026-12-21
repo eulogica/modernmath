@@ -37,7 +37,8 @@ class TinyLibrary(roadmap.Library):
         self.sources = {"mathlib": dict(kind="lean", commit=PIN)}
         self.data = {"mathlib": dict(commit=PIN, declarations={
             "Fixture.proved": dict(file="Mathlib/Fixture.lean", line=1, end=2,
-                                   kind="theorem", exported=True),
+                                   kind="theorem", exported=True,
+                                   axioms=["propext", "Classical.choice", "Quot.sound"]),
         })}
         self.source_data_problems = {}
         self.strands = {"03Exx": ("Set theory", [A]),
@@ -924,6 +925,28 @@ class StricterContracts(unittest.TestCase):
     def test_a_check_date_in_the_future_is_rejected(self):
         self.link["checked"] = "2999-01-01"
         self.assertEqual(self.lib.supplied("thm:b"), [])
+
+    def test_a_declaration_without_an_axiom_audit_is_rejected(self):
+        # An inventory that records no axioms (#print axioms) is no evidence that the
+        # declaration rests on the standard ones only (formal/roadmap-audit/OBLIGATIONS.md, C1).
+        self.lib.data["mathlib"]["declarations"]["Fixture.proved"].pop("axioms")
+        self.assertEqual(self.lib.supplied("thm:b"), [])
+        self.assertTrue(any("no axiom audit" in p
+                            for p in roadmap.supplier_problems(self.lib, self.link)))
+
+    def test_tau_ceti_declarations_meet_the_axiom_rule_of_mathlib(self):
+        absent = object()
+        cases = ((absent, False), ([], True), (["propext", "Classical.choice", "Quot.sound"], True),
+                 (["sorryAx"], False), (["propext", "TauCeti.extraAxiom"], False))
+        self.lib.sources["tauceti"] = dict(kind="lean", commit=PIN, mathlib=PIN)
+        for axioms, accepted in cases:
+            with self.subTest(axioms=axioms):
+                info = dict(file="TauCeti/Fixture.lean", line=1, end=2, kind="theorem")
+                if axioms is not absent:
+                    info["axioms"] = axioms
+                self.lib.data["tauceti"] = dict(commit=PIN, declarations={"TauCeti.proved": info})
+                link = self.lib.contract(source="tauceti", decls=["TauCeti.proved"])
+                self.assertEqual(self.lib.supplied("thm:b"), [link] if accepted else [])
 
 
 class ReportAndNames(unittest.TestCase):

@@ -15,8 +15,10 @@ the change was pushed to PR #243 as two commits (see "After the audit" below).
 | `RECONCILIATION.md` | The reconciliation table against the brief's figures and the earlier audit's records |
 | `OBLIGATIONS.md` | Outstanding layer-ordering, naming, supplier-evidence and Lean-compilation obligations: the decisions the audit leaves to the maintainers |
 | `review/findings.md` | The report of the separate agent that reviewed the repair, as it was delivered |
+| `TAUCETI-PIN.md` | Written after the audit: the axioms of the Tau Ceti declarations (C1) and their check at the Tau Ceti commit of TauCetiRoadmap (C2), declaration by declaration |
 
-These four files are the audit's own, byte for byte.
+The first four files are the audit's own, byte for byte, except items C1 and C2 of
+`OBLIGATIONS.md`, which were brought up to date on 21 December 2026 (`TAUCETI-PIN.md`).
 
 ## What is in the archive only
 
@@ -54,8 +56,9 @@ repository:
   They do change 182 files of content, so a corpus export from `main` would give
   different counts. All figures here are for the PR head.
 - TauCetiRoadmap: local clone at `a47988c64e2efa5c54aed2e25890d6d3f5cb722a`. Its
-  lake-manifest pins Tau Ceti `f98bd9c208db35fc8f57a4d28b8c152fb83008` and Mathlib
-  `9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52`.
+  lake-manifest pins Tau Ceti `f98bd9c3c208db35fc8f57a4d28b8c152fb83008` and Mathlib
+  `9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52` (the audit wrote the first without the `3c`
+  after `f98bd9c`).
 - Environment: Windows 11, Python 3.12.10, git 2.56.1, Lean 4.37.0-rc1 (Lake 5.0.0).
   The Lean workspace was ModernMath's `formal/lean`, with Mathlib `9a422c5` and Tau Ceti
   `860c6c9a179f1e0b50ebf0c325d8c7ae5242a0f1` built.
