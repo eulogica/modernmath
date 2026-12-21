@@ -6,6 +6,9 @@ The Polish actions trial also checks that the original partial export remains us
 import contextlib
 import io
 import json
+import os
+import shutil
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -184,7 +187,7 @@ class GlobalReadmes(unittest.TestCase):
 
     def test_multiple_needs_paragraphs_are_allowed_and_all_are_used(self):
         path = self.write(self.left, "Alpha", "Beta §1.1.")
-        path.write_text(path.read_text().replace(
+        path.write_text(path.read_text(encoding="utf-8").replace(
             "*Needs:* Beta §1.1.", "*Needs:* Beta §1.1.\n\n*Needs:* Mathlib."),
             encoding="utf-8")
         self.write(self.right, "Beta", "Alpha §1.1.")
@@ -213,7 +216,7 @@ class GlobalReadmes(unittest.TestCase):
 
     def test_duplicate_section_ids_are_rejected(self):
         path = self.write(self.left, "Alpha")
-        path.write_text(path.read_text().replace("### 1.2 Second", "### 1.1 Second"),
+        path.write_text(path.read_text(encoding="utf-8").replace("### 1.2 Second", "### 1.1 Second"),
                         encoding="utf-8")
         found = self.check(strict=True)
         self.assertTrue(any("duplicate" in p.lower() and "1.1" in p for p in found), found)
@@ -406,7 +409,7 @@ class PolishTrialAndStatuses(unittest.TestCase):
             self.assertEqual(len(roots), 1)
             self.assertEqual(len(readmes), 13)
             self.assertIn("229 sections", output)
-            self.assertTrue(any("PolishGroups" in p.read_text() for p in readmes))
+            self.assertTrue(any("PolishGroups" in p.read_text(encoding="utf-8") for p in readmes))
 
     def test_strict_partial_trial_fails_without_losing_output(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -423,7 +426,7 @@ class PolishTrialAndStatuses(unittest.TestCase):
             self.assertTrue((Path(tmp) / "SetTheory" / "PolishGroupActions" / "README.md").is_file())
             self.assertTrue(stale.is_file())
             self.assertIn("PolishGroups", output)
-            report = json.loads(report_path.read_text())
+            report = json.loads(report_path.read_text(encoding="utf-8"))
             self.assertFalse(report["valid"])
             self.assertTrue(report["unresolved"])
 
@@ -438,7 +441,7 @@ class PolishTrialAndStatuses(unittest.TestCase):
             self.assertEqual(status, 0, output)
             self.assertGreater(len(list(Path(tmp).glob("*/metadata.toml"))), 1)
             self.assertEqual(len(list(Path(tmp).glob("*/PolishGroups/README.md"))), 1)
-            report = json.loads(report_path.read_text())
+            report = json.loads(report_path.read_text(encoding="utf-8"))
             self.assertEqual(report["mode"], "strict-global")
             self.assertTrue(report["valid"])
             self.assertEqual(report["unresolved"], [])
@@ -518,6 +521,565 @@ class InventorySchemaErrors(unittest.TestCase):
         self.check_invalid_inventory({"source": "mathlib", "commit": PIN, "declarations": {
             "Fixture.proved": {"kind": "theorem", "exported": "false"},
         }})
+
+
+# ------------------------------------------------------------------ the real planner
+#
+# The tests below run the real Plan and Writer on entries given as MyST items (read_myst
+# is patched), so that what is written can be compared with what the statements need.
+
+
+class PlannedLibrary(TinyLibrary):
+    """Two (or three) entries whose MyST items are given here, planned by the real Plan."""
+
+    def __init__(self):
+        super().__init__()
+        self.statements.clear()
+        self.src["statements"].clear()
+        self.src["deps"].clear()
+        self.used.clear()
+        self.codes, self.msc_title, self.bib, self.tags = {}, {}, {}, {}
+        self.myst = {A: [], B: []}
+
+    def section(self, stem, title, label=None):
+        self.myst[stem].append(dict(type="section", label=label and label.replace(":", "-", 1),
+                                    title=title))
+        if label:
+            self.subsection[label] = dict(file=stem, label=label, title=title)
+
+    def item(self, stem, label, kind="theorem", needs=(), body=None):
+        self.add(label, stem, needs, kind)
+        self.myst[stem].append(dict(type="block", kind=kind, label=label.replace(":", "-", 1),
+                                    title=label, body=body or f"Statement {label}."))
+
+    def text(self, stem, body):
+        self.myst[stem].append(dict(type="block", kind="text", label=None, title="", body=body))
+
+    def read(self, stem):
+        return self.name[stem], "Fixture.", [dict(x) for x in self.myst[stem]]
+
+    def plan(self, stem):
+        return roadmap.Library.plan(self, stem)
+
+
+def needs_of(markdown):
+    """{section id: its Needs value} of a written layer or README."""
+    out, cur = {}, None
+    for line in markdown.split("\n"):
+        if line.startswith("### "):
+            cur = line.split()[1]
+        elif line.startswith("*Needs:*") and cur:
+            out[cur] = line[len("*Needs:*"):].strip()
+    return out
+
+
+class RealPlanner(unittest.TestCase):
+    def setUp(self):
+        self.lib = PlannedLibrary()
+        patcher = patch.object(roadmap, "read_myst", side_effect=self.lib.read)
+        patcher.start()
+        self.addCleanup(patcher.stop)
+
+    def written(self, stem=A):
+        plan = self.lib.plan(stem)
+        w = roadmap.Writer(self.lib, plan, {A, B})
+        return plan, w, "\n".join(w.layer(g) for g in plan.layers)
+
+    # A dependency through prose (defect D1: the emitted Needs dropped it).
+
+    def test_a_remark_of_the_same_layer_passes_on_its_needs(self):
+        lib = self.lib
+        lib.section(A, "Only", "sec:only")
+        lib.item(A, "thm:s")
+        lib.item(A, "rem:r", "remark", ["thm:s"])
+        lib.item(A, "thm:t", needs=["rem:r"])
+        _, _, md = self.written()
+        self.assertEqual(needs_of(md)["1.2"], "§1.1.", md)
+
+    def test_a_remark_passes_on_a_need_of_another_sub_area(self):
+        lib = self.lib
+        lib.section(B, "Beta layer", "sec:beta-layer")
+        lib.item(B, "thm:b")
+        lib.section(A, "Only", "sec:only")
+        lib.item(A, "rem:bridge", "remark", ["thm:b"])
+        lib.item(A, "thm:a", needs=["rem:bridge"])
+        plan, w, md = self.written()
+        self.assertEqual(needs_of(md)["1.1"], "Beta §1.1.", md)
+        self.assertEqual(w.other, {"Beta": {"§1.1"}})
+
+    def test_a_chain_of_remarks_and_a_supplied_statement_are_seen_through(self):
+        lib = self.lib
+        lib.contract("thm:lib")
+        lib.section(A, "Only", "sec:only")
+        lib.item(A, "thm:lib")
+        lib.item(A, "rem:one", "remark", ["rem:two"])
+        lib.item(A, "rem:two", "remark", ["thm:lib"])
+        lib.item(A, "thm:t", needs=["rem:one"])
+        _, w, md = self.written()
+        self.assertEqual(needs_of(md)["1.1"], "Mathlib `Fixture.proved`.", md)
+        self.assertIn("thm:lib", w.supplier)
+
+    def test_a_remark_leading_back_to_its_section_keeps_the_cycle_visible(self):
+        lib = self.lib
+        lib.section(A, "Only", "sec:only")
+        lib.item(A, "rem:loop", "remark", ["thm:t"])
+        lib.item(A, "thm:t", needs=["rem:loop"])
+        _, _, md = self.written()
+        self.assertEqual(needs_of(md)["1.1"], "§1.1.", md)
+
+    # A whole roadmap (defects D2 and D3: collapsed to its sections, or written bare).
+
+    def test_a_whole_roadmap_is_written_as_its_layers_even_beside_a_section(self):
+        lib = self.lib
+        lib.section(B, "First", "sec:beta-first")
+        lib.item(B, "thm:b")
+        lib.section(B, "Second", "sec:beta-second")
+        lib.item(B, "thm:b2")
+        lib.section(A, "Only", "sec:only")
+        lib.item(A, "thm:whole", needs=["sec:beta"])
+        lib.item(A, "thm:mixed", needs=["sec:beta", "thm:b"])
+        _, w, md = self.written()
+        needs = needs_of(md)
+        self.assertEqual(needs["1.1"], "Beta Layer 1, Layer 2.", md)
+        self.assertEqual(needs["1.2"], "Beta Layer 1, §1.1, Layer 2.", md)
+        self.assertTrue(all(ids for _, ids in roadmap.parse_needs(needs["1.1"])))
+
+    def test_a_divided_subsection_is_cited_as_all_of_its_layers(self):
+        self.divided_entry()
+        lib = self.lib
+        lib.section(B, "Beta layer", "sec:beta-layer")
+        lib.item(B, "thm:b", needs=["sec:first"])
+        _, _, md = self.written(B)
+        self.assertEqual(needs_of(md)["1.1"], "Alpha Layer 1, Layer 3.", md)
+
+    # Layers whose subsections need each other (the layer-ordering advisories).
+
+    def divided_entry(self):
+        lib = self.lib
+        lib.section(A, "First", "sec:first")
+        lib.item(A, "thm:t2")
+        lib.text(A, "Before the next statement.")
+        lib.item(A, "thm:t1", needs=["thm:u1"])
+        lib.section(A, "Second", "sec:second")
+        lib.item(A, "thm:u1", needs=["thm:t2"])
+        lib.item(A, "thm:u2")
+
+    def test_subsections_that_need_each_other_are_divided_in_build_order(self):
+        self.divided_entry()
+        plan, _, md = self.written()
+        self.assertEqual([g["title"] for g in plan.layers],
+                         ["First (part 1 of 2)", "Second", "First (part 2 of 2)"])
+        self.assertEqual({k: plan.where[k] for k in ("thm:t2", "thm:u1", "thm:u2", "thm:t1")},
+                         {"thm:t2": "§1.1", "thm:u1": "§2.1", "thm:u2": "§2.2", "thm:t1": "§3.1"})
+        for label, where in plan.where.items():
+            if where.startswith("§"):
+                for u in self.lib.terminals(label):
+                    if plan.where.get(u, "").startswith("§"):
+                        self.assertLessEqual(roadmap.section_key(plan.where[u])[0],
+                                             roadmap.section_key(where)[0], (label, u))
+        # The prose before thm:t1 stays with it, in its layer.
+        self.assertLess(md.index("Before the next statement."), md.index("### 3.1"))
+        self.assertGreater(md.index("Before the next statement."), md.index("## Layer 3"))
+        self.assertEqual([a["kind"] for a in plan.advisories], ["divided"])
+
+    def test_a_cycle_of_sections_cannot_be_divided_and_is_reported(self):
+        lib = self.lib
+        lib.section(A, "First", "sec:first")
+        lib.item(A, "thm:t1", needs=["thm:u1"])
+        lib.section(A, "Second", "sec:second")
+        lib.item(A, "thm:u1", needs=["thm:t1"])
+        plan, _, _ = self.written()
+        self.assertEqual(sorted(plan.where[x] for x in ("thm:t1", "thm:u1")), ["§1.1", "§2.1"])
+        self.assertIn("unsplittable", [a["kind"] for a in plan.advisories])
+
+    def test_a_subsection_without_sections_opens_the_next_layer(self):
+        lib = self.lib
+        lib.section(A, "Background", "sec:background")
+        lib.item(A, "rem:notation", "remark", body="The notation.")
+        lib.section(A, "Main", "sec:main")
+        lib.item(A, "thm:m", needs=["rem:notation"])
+        plan, _, md = self.written()
+        self.assertEqual([g["title"] for g in plan.layers], ["Main"])
+        self.assertTrue(all(any(it["role"] == "target" for it in g["items"]) for g in plan.layers))
+        self.assertLess(md.index("**Background.**"), md.index("The notation."))
+        self.assertLess(md.index("The notation."), md.index("### 1.1"))
+        self.assertEqual(plan.where["sec:background"], "Layer 1")
+        self.assertEqual([a["kind"] for a in plan.advisories], ["merged"])
+
+    def test_a_link_to_the_entry_itself_is_not_its_first_layer(self):
+        lib = self.lib
+        lib.item(A, "thm:first")
+        lib.text(A, "The notation of [](#sec-alpha).")
+        _, w, md = self.written()
+        self.assertIn("The notation of this roadmap.", md)
+
+    # The check of what is written against the source graph.
+
+    def readme_tree(self, tmp):
+        for stem in (A, B):
+            plan = self.lib.plan(stem)
+            path = Path(tmp) / self.lib.subarea[stem] / plan.name / "README.md"
+            path.parent.mkdir(parents=True)
+            path.write_text(roadmap.Writer(self.lib, plan, {A, B}).readme(), encoding="utf-8")
+        return [Path(tmp) / code for code in ("03Exx", "22Axx")]
+
+    def test_needs_lost_through_prose_are_detected_in_what_is_written(self):
+        lib = self.lib
+        lib.section(B, "Beta layer", "sec:beta-layer")
+        lib.item(B, "thm:b")
+        lib.section(A, "Only", "sec:only")
+        lib.item(A, "thm:s")
+        lib.item(A, "rem:r", "remark", ["thm:s", "thm:b"])
+        lib.item(A, "thm:t", needs=["rem:r"])
+        with tempfile.TemporaryDirectory() as tmp:
+            # Written as the exporter did before: direct needs only, so the remark is dropped.
+            with patch.object(PlannedLibrary, "terminals", lambda self, label: self.needs(label)):
+                roots = self.readme_tree(tmp)
+            parsed = {}
+            self.assertEqual(roadmap.check(roots[0], strict=True, other_roots=roots[1:],
+                                           parsed=parsed), [])
+            found = roadmap.coverage_problems(lib, [lib.plan(A), lib.plan(B)], parsed)
+            self.assertTrue(any("Alpha §1.2" in p and "omit §1.1" in p for p in found), found)
+            self.assertTrue(any("Alpha §1.2" in p and "omit Beta §1.1" in p for p in found), found)
+        with tempfile.TemporaryDirectory() as tmp:
+            roots = self.readme_tree(tmp)
+            parsed = {}
+            self.assertEqual(roadmap.check(roots[0], strict=True, other_roots=roots[1:],
+                                           parsed=parsed), [])
+            self.assertEqual(roadmap.coverage_problems(lib, [lib.plan(A), lib.plan(B)], parsed), [])
+
+    def test_a_reference_that_the_statement_does_not_need_is_detected(self):
+        lib = self.lib
+        lib.section(A, "Only", "sec:only")
+        lib.item(A, "thm:s")
+        lib.item(A, "thm:t")
+        parsed = dict(sections={"Alpha": ["1.1", "1.2"]}, layers={"Alpha": {"1"}},
+                      needs={("Alpha", "1.1"): ["Mathlib."], ("Alpha", "1.2"): ["§1.1; Mathlib `X.y`."]})
+        found = roadmap.coverage_problems(lib, [lib.plan(A)], parsed)
+        self.assertTrue(any("cite §1.1" in p for p in found), found)
+        self.assertTrue(any("Mathlib `X.y`" in p for p in found), found)
+
+    def test_partial_closure_follows_a_subsection_reference_in_the_same_sub_area(self):
+        lib = self.lib
+        c = "03-mathematical-logic/02-gamma"
+        lib.strands["03Exx"][1].append(c)
+        lib.subarea[c], lib.name[c], lib.entry_label[c] = "03Exx", "Gamma", "sec:gamma"
+        lib.section_entry["sec:gamma"] = c
+        lib.myst[c] = []
+        lib.section(c, "Gamma layer", "sec:gamma-layer")
+        lib.item(c, "thm:c")
+        lib.section(A, "Only", "sec:only")
+        lib.item(A, "thm:a", needs=["sec:gamma-layer"])
+        self.assertEqual(roadmap.closure(lib, [A], "03Exx"), [A, c])
+
+    # What the independent review of the repair found (latent in the corpus, but for 1).
+
+    def coverage(self, stem=A):
+        """The coverage problems of a roadmap as written, read back from its layers."""
+        plan, _, md = self.written(stem)
+        needs = needs_of(md)
+        parsed = dict(sections={plan.name: list(needs)},
+                      needs={(plan.name, k): [v] for k, v in needs.items()})
+        return roadmap.coverage_problems(self.lib, [plan], parsed)
+
+    def test_an_example_with_a_covering_link_stays_a_section_everywhere(self):
+        # ex:first-order-structures and ex:cardinality-sentences: used examples with a
+        # covering link were sections of their roadmaps, yet cited as Mathlib declarations
+        # and taken as leaves by the closures.
+        lib = self.lib
+        lib.contract("ex:e")
+        lib.section(A, "Only", "sec:only")
+        lib.item(A, "ex:e", "example")
+        lib.item(A, "thm:t", needs=["ex:e"])
+        plan, w, md = self.written()
+        self.assertEqual(plan.where["ex:e"], "§1.1")
+        self.assertEqual(needs_of(md)["1.2"], "§1.1.", md)
+        self.assertEqual((lib.supplied("ex:e"), w.supplier), ([], {}))
+        self.assertNotIn("ex:e", roadmap.analyse_dependencies(lib, [A])["suppliers"])
+        self.assertEqual(self.coverage(), [])
+
+    def test_a_whole_roadmap_of_supplied_statements_is_cited_by_their_declarations(self):
+        lib = self.lib
+        lib.contract("thm:b")
+        lib.section(B, "Beta first", "sec:beta-first")
+        lib.item(B, "thm:b")
+        lib.section(A, "Only", "sec:only")
+        lib.item(A, "thm:whole", needs=["sec:beta"])
+        _, w, md = self.written()
+        self.assertEqual(needs_of(md)["1.1"], "Mathlib `Fixture.proved`.", md)
+        self.assertEqual(w.other, {})
+        self.assertNotIn("the roadmap as a whole", w.contracts())
+        self.assertEqual(self.coverage(), [])
+
+    def test_a_cited_subsection_passes_on_what_its_remarks_need(self):
+        lib = self.lib
+        lib.section(B, "Background", "sec:beta-bg")
+        lib.item(B, "rem:bg", "remark", ["thm:b2"])
+        lib.section(B, "Main", "sec:beta-main")
+        lib.item(B, "thm:b2")
+        lib.section(A, "Only", "sec:only")
+        lib.item(A, "thm:a", needs=["sec:beta-bg"])
+        lib.item(A, "thm:whole", needs=["sec:beta"])
+        _, w, md = self.written()
+        # The background holds no section: what its remark needs is the need.
+        self.assertEqual(needs_of(md)["1.1"], "Beta §1.1.", md)
+        # The whole roadmap is its layer; the section the remark needs is in it.
+        self.assertEqual(needs_of(md)["1.2"], "Beta Layer 1.", md)
+        self.assertEqual(w.other, {"Beta": {"§1.1", "Layer 1"}})
+        self.assertEqual(self.coverage(), [])
+        graph = roadmap.analyse_dependencies(lib, [A])["graph"]
+        self.assertIn("rem:bg", graph["sec:beta-bg"])
+        self.assertIn("thm:b2", graph["rem:bg"])
+
+    def test_a_section_citing_its_own_subsection_is_reported_and_divides_nothing(self):
+        lib = self.lib
+        lib.section(A, "First", "sec:first")
+        lib.item(A, "thm:t2")
+        lib.item(A, "thm:t1", needs=["thm:u1"])
+        lib.section(A, "Second", "sec:second")
+        lib.item(A, "thm:u1", needs=["thm:t2", "sec:second"])
+        lib.item(A, "thm:u2", needs=["sec:second"])
+        plan, _, md = self.written()
+        # A valid build order exists; the reference to the subsection holding a section
+        # makes its sections no needs of each other.
+        self.assertEqual([g["title"] for g in plan.layers],
+                         ["First (part 1 of 2)", "Second", "First (part 2 of 2)"])
+        self.assertEqual([a["kind"] for a in plan.advisories], ["divided"])
+        self.assertEqual(needs_of(md), {"1.1": "Mathlib.", "2.1": "§1.1.", "2.2": "Mathlib.",
+                                        "3.1": "§2.1."}, md)
+        found = self.coverage()
+        for at, label in (("Alpha §2.1", "thm:u1"), ("Alpha §2.2", "thm:u2")):
+            self.assertTrue(any(p.startswith(at) and "sec:second" in p and "holding it" in p
+                                for p in found), found)
+
+    def test_a_section_citing_its_own_roadmap_is_reported(self):
+        lib = self.lib
+        lib.section(A, "Only", "sec:only")
+        lib.item(A, "thm:s")
+        lib.item(A, "thm:t", needs=["sec:alpha"])
+        _, _, md = self.written()
+        self.assertEqual(needs_of(md)["1.2"], "Mathlib.", md)
+        self.assertTrue(any("Alpha §1.2" in p and "holding it" in p for p in self.coverage()))
+
+
+def empty_layer_readme(name, first):
+    return readme(name, first).replace("## Scope and ownership",
+                                       "## Layer 2: Text only\n\nProse.\n\n## Scope and ownership")
+
+
+class CheckedReferences(unittest.TestCase):
+    setUp, write, check = GlobalReadmes.setUp, GlobalReadmes.write, GlobalReadmes.check
+
+    def test_a_layer_without_sections_satisfies_no_need(self):
+        self.write(self.left, "Alpha", "Beta Layer 2.")
+        path = self.right / "Beta" / "README.md"
+        path.parent.mkdir(parents=True)
+        path.write_text(empty_layer_readme("Beta", "Mathlib."), encoding="utf-8")
+        found = self.check(strict=True)
+        self.assertTrue(any("Beta Layer 2" in p and "no sections" in p for p in found), found)
+
+    def test_a_need_of_a_later_layer_is_a_gap(self):
+        path = self.left / "Alpha" / "README.md"
+        path.parent.mkdir(parents=True)
+        text = readme("Alpha", "§2.1.").replace(
+            "## Scope and ownership",
+            "## Layer 2: Later\n\n### 2.1 Later\n\n**Theorem.** C.\n\n*Needs:* Mathlib.\n\n"
+            "## Scope and ownership")
+        path.write_text(text, encoding="utf-8")
+        for strict in (False, True):
+            found = self.check(strict=strict)
+            self.assertTrue(any("§2.1" in p and "later layer" in p for p in found), (strict, found))
+
+    def test_a_bare_roadmap_name_is_reported(self):
+        self.write(self.left, "Alpha", "Beta.")
+        self.write(self.right, "Beta")
+        found = self.check()
+        self.assertTrue(any("names the roadmap Beta without a section or a layer" in p
+                            for p in found), found)
+
+    def test_a_sub_area_and_a_roadmap_of_the_same_name_are_reported(self):
+        # Tau Ceti's ids are unique over every roadmap, the sub-area's included
+        # (roadmap_ids.py): RiemannSurfaces/RiemannSurfaces is refused there.
+        (self.right / "metadata.toml").write_text('topic = "math.GR"\n', encoding="utf-8")
+        (self.right / "README.md").write_text("# Roadmap: the sub-area\n", encoding="utf-8")
+        self.write(self.left, "Alpha")
+        self.write(self.right, "TopologicalGroups")
+        for strict in (False, True):
+            found = self.check(strict=strict)
+            self.assertTrue(any("TopologicalGroups" in p and "both" in p for p in found),
+                            (strict, found))
+
+
+class StricterContracts(unittest.TestCase):
+    setUp = SupplierContracts.setUp
+
+    def test_nonstandard_axioms_are_rejected(self):
+        self.lib.data["mathlib"]["declarations"]["Fixture.proved"]["axioms"] = [
+            "propext", "Fixture.extraAxiom"]
+        self.assertEqual(self.lib.supplied("thm:b"), [])
+        self.lib.data["mathlib"]["declarations"]["Fixture.proved"]["axioms"] = [
+            "propext", "Classical.choice", "Quot.sound"]
+        self.assertEqual(self.lib.supplied("thm:b"), [self.link])
+
+    def test_a_check_date_in_the_future_is_rejected(self):
+        self.link["checked"] = "2999-01-01"
+        self.assertEqual(self.lib.supplied("thm:b"), [])
+
+
+class ReportAndNames(unittest.TestCase):
+    setUpClass = classmethod(PolishTrialAndStatuses.setUpClass.__func__)
+    run_main = PolishTrialAndStatuses.run_main
+
+    def unchanged(self, tmp, args):
+        root = Path(tmp) / "SetTheory"
+        root.mkdir(exist_ok=True)
+        (root / "sentinel.txt").write_text("Keep the existing export.\n", encoding="utf-8")
+        before = sorted(p.relative_to(tmp) for p in Path(tmp).rglob("*"))
+        status, output = self.run_main(["03Exx", "--entries", "polish-group-actions",
+                                        "--out", tmp] + args)
+        self.assertEqual(status, 2, output)
+        self.assertEqual(sorted(p.relative_to(tmp) for p in Path(tmp).rglob("*")), before)
+        self.assertNotIn("Traceback", output)
+
+    def test_a_report_under_a_regular_file_is_refused_before_exporting(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            (Path(tmp) / "plain").write_text("A file.\n", encoding="utf-8")
+            self.unchanged(tmp, ["--report", str(Path(tmp) / "plain" / "report.json")])
+
+    def test_a_report_at_or_above_the_output_directory_is_refused(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp) / "out"
+            for report in (out, Path(tmp) / "out" / "SetTheory"):
+                with self.subTest(report=report):
+                    status, output = self.run_main([
+                        "03Exx", "--entries", "polish-group-actions", "--out", str(out),
+                        "--report", str(report)])
+                    self.assertEqual(status, 2, output)
+                    self.assertFalse(out.exists())
+
+    @unittest.skipUnless(os.name == "nt", "Windows renames these paths when it writes them")
+    def test_a_report_path_that_windows_would_rename_is_refused(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp) / "out"
+            for report in (f"{out}\\SetTheory.\\README.md", f"{out}\\SetTheory \\r.json",
+                           f"\\\\?\\{out}\\SetTheory\\r.json"):
+                with self.subTest(report=report):
+                    status, output = self.run_main([
+                        "03Exx", "--entries", "polish-group-actions", "--out", str(out),
+                        "--report", report])
+                    self.assertEqual(status, 2, output)
+                    self.assertFalse(out.exists())
+
+    def test_a_report_that_resolves_into_the_export_once_written_is_refused(self):
+        # A short name (SETTHE~1) or a link that comes to name an exported directory only
+        # once it exists: the report is checked again before it is written.
+        with tempfile.TemporaryDirectory() as tmp:
+            out, alias = Path(tmp) / "out", Path(tmp) / "alias"
+            real_export = roadmap.export
+
+            def export_then_alias(*args, **kwargs):
+                result = real_export(*args, **kwargs)
+                if os.name == "nt":
+                    import _winapi
+                    _winapi.CreateJunction(str(out / "SetTheory"), str(alias))
+                else:
+                    alias.symlink_to(out / "SetTheory", target_is_directory=True)
+                return result
+            with patch.object(roadmap, "export", side_effect=export_then_alias):
+                status, output = self.run_main([
+                    "03Exx", "--entries", "polish-group-actions", "--out", str(out),
+                    "--report", str(alias / "README.md")])
+            self.assertEqual(status, 2, output)
+            self.assertTrue((out / "SetTheory" / "README.md").read_text(encoding="utf-8")
+                            .startswith("# Roadmap"))
+
+    def test_a_name_that_is_no_tau_ceti_id_is_refused(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            status, output = self.run_main(["03Exx", "--entries", "polish-group-actions",
+                                            "--name", "Set_Theory", "--out", tmp])
+            self.assertEqual(status, 2, output)
+            self.assertEqual(list(Path(tmp).iterdir()), [])
+
+    def test_a_sub_area_named_as_one_of_its_roadmaps_is_refused(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            status, output = self.run_main(["03Exx", "--entries", "polish-group-actions",
+                                            "--name", "PolishGroupActions", "--out", tmp])
+            self.assertEqual(status, 2, output)
+            self.assertIn("PolishGroupActions", output)
+            self.assertEqual(list(Path(tmp).iterdir()), [])
+
+    def test_a_name_taken_in_tau_ceti_is_a_problem(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            tauceti = Path(tmp) / "TauCetiRoadmap-checkout"
+            taken = tauceti / "TauCetiRoadmap" / "Elsewhere" / "PolishGroupActions" / "README.md"
+            taken.parent.mkdir(parents=True)
+            taken.write_text("# Roadmap: taken\n", encoding="utf-8")
+            report = Path(tmp) / "report.json"
+            status, output = self.run_main([
+                "03Exx", "--entries", "polish-group-actions", "--out", str(Path(tmp) / "out"),
+                "--tauceti-roadmap", str(tauceti), "--report", str(report)])
+            self.assertEqual(status, 1, output)
+            self.assertIn("PolishGroupActions is taken in TauCetiRoadmap", output)
+            self.assertIn("tauceti_roadmap", json.loads(report.read_text(encoding="utf-8")))
+
+    def test_the_report_records_advisories_and_declaration_evidence(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            report_path = Path(tmp) / "validation.json"
+            status, output = self.run_main([
+                "03Exx", "--entries", "polish-group-actions", "vaught-transforms",
+                "polish-subgroups", "complexity-classes", "--with-dependencies",
+                "--strict", "--out", tmp, "--report", str(report_path)])
+            self.assertEqual(status, 0, output)
+            raw = report_path.read_bytes()
+            self.assertNotIn(b"\r\n", raw)
+            report = json.loads(raw.decode("utf-8"))
+            self.assertTrue(all({"entry", "kind", "text"} <= set(a) for a in report["advisories"]))
+            self.assertIn("divided", {a["kind"] for a in report["advisories"]})
+            contracts = [l for links in report["suppliers"].values() for l in links]
+            self.assertTrue(contracts)
+            self.assertTrue(all(set(l["evidence"]) == set(l["decls"]) for l in contracts))
+
+
+@unittest.skipUnless(shutil.which("git"), "needs git")
+class TauCetiCheckout(unittest.TestCase):
+    @staticmethod
+    def git(*args, cwd):
+        return subprocess.run(["git", "-c", "user.name=Fixture", "-c", "user.email=fixture@localhost",
+                               *args], cwd=cwd, capture_output=True, text=True, check=True).stdout
+
+    def checkout(self, tmp):
+        tc = Path(tmp) / "checkout"
+        for rel, meta in (("Area/Literal", "id = 'GroupTheory'\n"),
+                          ("Area/Nested", '[extra]\nid = "Inner"\n')):
+            folder = tc / "TauCetiRoadmap" / rel
+            folder.mkdir(parents=True)
+            (folder / "README.md").write_text("# Roadmap: fixture\n", encoding="utf-8")
+            (folder / "metadata.toml").write_text(meta, encoding="utf-8")
+        return tc
+
+    def test_ids_are_read_as_tau_ceti_reads_them(self):
+        # roadmap_ids.py reads the top-level `id` of metadata.toml with tomllib.
+        with tempfile.TemporaryDirectory() as tmp:
+            ids = roadmap.tauceti_ids(self.checkout(tmp))["ids"]
+            self.assertIn("GroupTheory", ids)
+            self.assertNotIn("Inner", ids)
+            self.assertIn("Literal", ids)
+
+    def test_the_head_is_the_checkout_s_own(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            self.git("init", "-q", ".", cwd=tmp)
+            self.git("commit", "-q", "--allow-empty", "-m", "enclosing", cwd=tmp)
+            tc = self.checkout(tmp)
+            # Not a repository of its own (git passes over an empty .git and finds the
+            # enclosing one): no head, not the enclosing repository's.
+            (tc / ".git").mkdir()
+            self.assertIsNone(roadmap.tauceti_ids(tc)["head"])
+            with patch.object(roadmap.subprocess, "run", side_effect=FileNotFoundError("git")):
+                self.assertIsNone(roadmap.tauceti_ids(tc)["head"])
+            (tc / ".git").rmdir()
+            self.git("init", "-q", ".", cwd=tc)
+            self.git("commit", "-q", "--allow-empty", "-m", "checkout", cwd=tc)
+            self.assertEqual(roadmap.tauceti_ids(tc)["head"], self.git("rev-parse", "HEAD", cwd=tc).strip())
 
 
 if __name__ == "__main__":

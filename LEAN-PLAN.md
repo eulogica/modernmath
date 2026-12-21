@@ -429,17 +429,48 @@ Strict validation combines:
 - the raw statement and proof dependencies, including self-edges, unknown labels and
   dependencies reached through remarks or other prose;
 - one graph of the rendered sections in all directories written by this invocation,
-  expanding whole-roadmap and layer references and detecting cross-area cycles;
+  expanding layer references and detecting cross-area cycles;
 - checks that each referenced roadmap, layer and section exists, without treating stale
   sibling output directories as evidence;
 - the README order and timeless-wording checks, plus duplicate-name and duplicate-ID
   checks.
 
+In both modes, and whatever the export, the written `*Needs:*` paragraphs are read back
+and compared with the source graph: a section must cite every section and supplier
+declaration its statement needs, and nothing else. A remark, a conjecture or a table is
+not a section, so a section that cites one needs what that prose rests on (its own
+`\uses`, followed through further prose); a self-need reached that way is kept and
+reported as a cycle. A subsection, or another entry as a whole, stands for what it
+holds: its layers that have sections, cited one by one, the declarations of its supplied
+statements, and what its prose needs. Tau Ceti's tooling reads no dependency from the
+bare name of a roadmap, so a bare name is a problem, as is a reference to a layer
+without sections or to a later layer of the same roadmap (a gap). A section that cites
+the subsection holding it, or its own entry, would need itself: nothing is written for
+that citation, it takes no part in the build order, and it is reported in both modes, so
+that the source can cite what the section needs instead.
+
+The layers are in build order. Subsections are ordered by what their sections need,
+keeping the order of the entry where it is one and, where no need forbids it, placing a
+subsection before the sections that cite its remarks. Subsections that need each other
+(while no section needs itself) are divided into layers titled "(part k of n)", in build
+order, each remark staying with the next section of its subsection; a subsection
+without sections (notation, background, remarks or supplied statements) opens the next
+layer under its title in bold, as Tau Ceti reads a layer without sections as unfinished
+work. No statement, need or text is dropped by this. Each such decision is printed as a
+note and recorded in the report under `advisories`; an entry with no section at all
+stays text only and is reported, as is a cycle of sections, which no division removes.
+
 A named external roadmap is a requirement, not evidence that its targets have been
-proved. Only a covering `same`, `general` or `definition` link to Mathlib or Tau Ceti
-can terminate a source dependency. Its check date must be valid; its declarations must
-all occur in the pinned inventory; every extraction shard must agree with the source
-pin; and no declaration may be private, an axiom or recorded as depending on `sorryAx`.
+proved. Only a covering `same`, `general` or `definition` link to Mathlib or Tau Ceti,
+of a definition or a result, can terminate a source dependency: an example that a
+statement uses stays a section of its roadmap whatever its links say, in the closure as
+in the written Needs. Its check date must be valid and not in the future;
+its declarations must all occur in the pinned inventory; every extraction shard must
+agree with the source pin; and no declaration may be private, an axiom, or recorded as
+depending on `sorryAx` or on any axiom beyond `propext`, `Classical.choice` and
+`Quot.sound`. The Tau Ceti inventory records no axioms, so for its declarations no axiom
+audit has been made; the report gives each declaration's recorded location and axioms
+(`null` where none are recorded).
 Partial and related matches do not discharge targets. Invalid covering links remain
 explicit strict-validation problems, even when another link for the statement is valid.
 The checked date and mathematical match remain reviewed repository metadata: this tool
@@ -450,10 +481,25 @@ Exit status **0** means the selected mode's checks passed. Status **1** means va
 failed, including local problems in partial mode or unresolved requirements in strict
 mode. Status **2** denotes usage or input/output errors. Draft files remain available
 after validation failure. `--report PATH` writes a JSON report with the mode, counts,
-required and exported entries, unresolved entries, problems, advisory ordering notes, and
-supplier contracts with their pins. The report must be outside the exported sub-area
-directories so it cannot overwrite validated roadmap files. Its `valid` field is relative
-to its `mode`.
+required and exported entries, unresolved entries, problems, notes, the layer
+`advisories`, and supplier contracts with their pins and declaration evidence. The
+report must be a file outside the exported sub-area directories, neither one of them nor
+above them, under directories only, so that it cannot overwrite or remove validated
+roadmap files; this is checked before anything is written. On Windows, a path of
+`--report` or `--out` with a name ending in a dot or a space, which Windows writes
+without it, or with a `\\?\` or `\\.\` prefix, is refused. The report is checked again
+before it is written, when the exported directories exist, so that a short name such as
+`SETTHE~1` or a link that comes to name one of them is refused too; the export then
+stands and the report is not written. Its `valid` field is relative to its `mode`.
+`--name` must be a letter followed by letters and digits, the form of a Tau Ceti roadmap
+id. Tau Ceti's ids are unique over all its roadmaps, those of the sub-areas included, so
+a sub-area may not share its name with a roadmap of the export either: that is refused
+before anything is written, and reported by the check. With `--tauceti-roadmap DIR`, a
+checkout of TauCetiRoadmap, a roadmap name that it already uses (an id, read from
+`metadata.toml` as its `roadmap_ids.py` reads it, or a directory name, under
+`TauCetiRoadmap/` or `Completed/`) is a problem, and a difference between its Mathlib or
+Tau Ceti pin and the pins of `formal/sources.yaml` is noted. The report records the
+checkout's HEAD only when `DIR` is itself a git repository.
 
 `Suggested.lean` is not compiled by the tool. A passing dependency check does not certify
 mathematical completeness of the recorded dependencies, statement equivalence or Lean
