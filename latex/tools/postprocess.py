@@ -15,8 +15,9 @@ Adds, on top of plasTeX + plastexdepgraph:
   * links from every section page and tag page to its source files on GitHub
     (LaTeX and MyST twins), their history and the GitHub editor;
   * under the title of every entry, the path from the root of the tree of ModernMath to
-    the subject of its primary MSC2020 code, and after its opening, its codes
-    (msc/tools/pages.py);
+    the subject of its primary MSC2020 code, and a dropdown with its codes, its
+    dependency graph and the links to its place in the dependency graph of its area and
+    in the atlas (msc/tools/pages.py);
   * on the page of every entry, of every area and of its introduction, the page in the
     MyST version as the canonical address, with a link to it;
   * extra navigation links and a small stylesheet;
@@ -92,8 +93,8 @@ nav.toc ul.extra-nav{margin-top:1.2em;padding-top:.8em;border-top:1px solid rgba
 .msc-path{font-size:.9em;color:#4a5560;margin:.3em 0 .2em}
 .msc-path a{color:#2e4a6b}
 .msc-path.mm-crumbs{font-size:.85em;margin:.2em 0 1em}
-.mm-classified{font-size:.85em;color:#4a5560;margin:.6em 0}
-.mm-classified a{color:#2e4a6b}
+details.mm-entry-info{margin:.2em 0 1.2em}
+details.mm-entry-info>summary{cursor:pointer;font-weight:600;color:#2b3540}
 .tag-page .tree-note{font-size:.9em;color:#555;margin:.2em 0 .6em}
 .tag-page .graph-wrap{max-height:80vh}
 .graph-wrap svg a{text-decoration:none}
@@ -704,15 +705,15 @@ def after_opening(heading):
 
 
 def place_entry(heading, tree, stem):
-    """Put an entry's place in the tree on its page: the breadcrumb under its title, then
-    the opening, then its codes and the notes on its sources and proofs (depgraph.py puts
-    the dependency graph before them)."""
+    """Put an entry's place in the tree on its page: under its title the breadcrumb and the
+    dropdown with its codes and its dependency graph, then the opening, then the notes on
+    its sources and proofs."""
     end = after_opening(heading)
     put = end.insert_before if end else heading.parent.append
-    for node in frag(msc_pages.classified_html(tree, stem)) \
-            + heading.find_next_siblings("p", class_=["source-links", "fold-note"]):
+    for node in heading.find_next_siblings("p", class_=["source-links", "fold-note"]):
         put(node)
-    for node in reversed(frag(msc_pages.crumbs_html(tree, stem))):
+    for node in reversed(frag(msc_pages.crumbs_html(tree, stem))
+                         + frag(msc_pages.entry_info_html(tree, stem))):
         heading.insert_after(node)
 
 

@@ -31,11 +31,11 @@ nothing the second time.
   * The table of contents in myst.yml lists each area's entries by pattern; the
     sidebar groups them by sub-area of MSC2020, as the strands of the area's
     part.tex do.
-  * After the opening of every entry, everything before its first statement, figure or
-    subsection, comes its place in the tree of ModernMath: its primary and secondary
-    MSC2020 codes and a link to it in the interactive tree (msc/tools/pages.py), with its
-    dependency graph. The theme shows the path from the root to its sub-area above the
-    title.
+  * Under the title of every entry comes a dropdown with its primary and secondary
+    MSC2020 codes, its place in the tree of ModernMath, and its dependency graph, with
+    links to its place in the dependency graph of its area and in the atlas
+    (msc/tools/pages.py). The theme shows the path from the root to its sub-area above
+    the title.
   * The line "% map-of-the-encyclopaedia" in index.md becomes the map, drawn by
     widgets/encyclopaedia-map.mjs from data that latex/tools/site_map.py reads
     from the LaTeX sources. The data go into the widget, not into the page: mystmd
@@ -113,7 +113,6 @@ def explore_cards():
         out += [f":::{{card}} {title}", f":link: {url}",
                 f"![](../images/modernmath/art/{image})", "^^^", line, ":::", ""]
     return "\n".join(out + ["::::"])
-OPENED = depgraph.OPENED  # where the opening of an entry ends
 DONE = "% statement-links"
 DIRECTIVE = re.compile(r"^:::\{prf:(\w+)\}(.*)$")
 FIGURE = re.compile(r"^:::\{figure\}")
@@ -459,17 +458,6 @@ def check_proofs(path, ctx):
     return odd
 
 
-def after_opening(lines, title):
-    """The line where the opening of an entry ends: its first statement, figure or
-    subsection after the title, with the label that stands before it."""
-    end = next((i for i in range(title + 1, len(lines))
-                if DIRECTIVE.match(lines[i]) or FIGURE.match(lines[i]) or lines[i].startswith("## ")),
-               len(lines))
-    while end > title + 1 and (not lines[end - 1].strip() or re.match(r"\([\w-]+\)=$", lines[end - 1])):
-        end -= 1
-    return end
-
-
 def with_map_data(code, data):
     """The code of the map's widget with its data in it (JSON is JavaScript)."""
     line = f"const DATA = {json.dumps(data, ensure_ascii=False)};"
@@ -624,21 +612,21 @@ def main():
         index.write_text(text.replace(AREAS, listed, 1), encoding="utf-8", newline="\n")
         print("Listed the areas of MSC2020, the children of the root, in index.md")
 
-    # Each entry is a node of the tree (rank 4): after its opening, its place in the tree.
-    # The theme shows the path from the root to its sub-area above the title.
+    # Each entry is a node of the tree (rank 4): under its title, a dropdown with its codes
+    # and its dependency graph. The theme shows the path from the root to its sub-area above
+    # the title.
     tree = msc_pages.Tree()
     placed = 0
     for path in entries:
         lines = path.read_text(encoding="utf-8").split("\n")
-        if OPENED in lines:
+        info = msc_pages.entry_info_markdown(tree, layout.stem_of_myst(path)).split("\n")
+        if info[0] in lines:
             continue
         title = next(i for i, line in enumerate(lines) if line.startswith("# "))
-        stem = layout.stem_of_myst(path)
-        end = after_opening(lines, title)
-        lines[end:end] = ["", OPENED, "", *msc_pages.classified_markdown(tree, stem).split("\n")]
+        lines[title + 1:title + 1] = ["", *info, ""]
         path.write_text("\n".join(lines), encoding="utf-8", newline="\n")
         placed += 1
-    print(f"Showed the place in the tree of ModernMath of {placed} entries")
+    print(f"Put the MSC2020 codes and the dependency graph under the titles of {placed} entries")
 
     titles = plain_titles([index] + intros + entries)
     if titles:
