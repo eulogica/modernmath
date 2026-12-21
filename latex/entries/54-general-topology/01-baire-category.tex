@@ -31,16 +31,6 @@ subsets of $X$ are exactly the sets $f^{-1}(V)$ with $V\subseteq Y$ open; an
 \emph{open embedding} is an injective inducing map with open image, that is, a
 homeomorphism onto an open subspace of $Y$.
 
-The statements of this entry are formalised in Mathlib, in the files
-\texttt{Mathlib/Topology/GDelta/Basic.lean} (by Sébastien Gouëzel and Yury
-Kudryashov), \texttt{Mathlib/Topology/GDelta/MetrizableSpace.lean} (Gouëzel,
-Kudryashov and Aaron Liu), \texttt{Mathlib/Topology/Separation/GDelta.lean}
-(Johannes Hölzl and Mario Carneiro), \texttt{Mathlib/Topology/Baire/Lemmas.lean}
-(Gouëzel), \texttt{Mathlib/Topology/Baire/LocallyCompactRegular.lean} (Damien
-Thomine) and \texttt{Mathlib/Topology/Baire/BaireMeasurable.lean} (Felix
-Weilacher), with the class of Baire spaces in
-\texttt{Mathlib/Topology/Defs/Basic.lean} (Hölzl, Carneiro and Jeremy Avigad).
-
 \begin{definition}[$G_\delta$ set]\label{def:gdelta}
 A subset of a topological space $X$ is a \emph{$G_\delta$ set} if it is the
 intersection of a sequence $(U_n)_{n\in\mathbb{N}}$ of open subsets of $X$
@@ -255,9 +245,9 @@ Proposition~\ref{prop:meagre}~(1) for the complements.
 \end{proof}
 
 \begin{lemma}\label{lem:locally-closed-boundary}
-\uses{prop:nowhere-dense, prop:meagre}
-Let $X$ be a topological space and $A\subseteq X$ a locally closed set, the
-intersection of an open set and a closed set. Then $\overline{A}\setminus A$ is
+\uses{def:locally-closed, prop:nowhere-dense, prop:meagre}
+Let $X$ be a topological space and $A\subseteq X$ a locally closed set
+(Definition~\ref{def:locally-closed}), the intersection of an open set and a closed set. Then $\overline{A}\setminus A$ is
 closed and nowhere dense; in particular it is meagre, so the symmetric difference
 of $\overline{A}$ and $A$ is meagre. This applies to every open set $A$
 \cite[proof of Proposition~8.22]{Kechris1995}.
@@ -478,3 +468,15 @@ first part, and $G$ is a dense $G_\delta$ subset of $\overline{G}$ (the intersec
 with $\overline{G}$ of open subsets of $X$). So $G$ is a Baire space by
 Proposition~\ref{prop:baire-subspaces}~(2).
 \end{proof}
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib, in the files
+\texttt{Mathlib/Topology/GDelta/Basic.lean} (by Sébastien Gouëzel and Yury
+Kudryashov), \texttt{Mathlib/Topology/GDelta/MetrizableSpace.lean} (Gouëzel,
+Kudryashov and Aaron Liu), \texttt{Mathlib/Topology/Separation/GDelta.lean}
+(Johannes Hölzl and Mario Carneiro), \texttt{Mathlib/Topology/Baire/Lemmas.lean}
+(Gouëzel), \texttt{Mathlib/Topology/Baire/LocallyCompactRegular.lean} (Damien
+Thomine) and \texttt{Mathlib/Topology/Baire/BaireMeasurable.lean} (Felix
+Weilacher), with the class of Baire spaces in
+\texttt{Mathlib/Topology/Defs/Basic.lean} (Hölzl, Carneiro and Jeremy Avigad).

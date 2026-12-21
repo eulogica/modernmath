@@ -1,3 +1,7 @@
+---
+description: "A finite von Neumann algebra carries a unique centre-valued trace, and Dixmier's approximation theorem gives one construction of it. Semifinite algebras carry faithful normal semifinite traces."
+---
+
 (sec-traces-von-neumann)=
 # Traces on von Neumann algebras
 

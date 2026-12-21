@@ -203,7 +203,7 @@ class Write(unittest.TestCase):
             out = Path(tmp) / "search"
             out.mkdir()
             for name in ("index.json", "text.json", "text-0123456789abcdef.json"):
-                (out / name).write_text("{}", encoding="utf-8")
+                (out / name).write_text("{}", encoding="utf-8", newline="\n")
             search.write(tmp, DATA, TEXT)
             name = search.text_file(TEXT["id"])
             self.assertEqual(sorted(p.name for p in out.iterdir()),

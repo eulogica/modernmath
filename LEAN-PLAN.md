@@ -11,7 +11,7 @@ how they were done, as MERGE-PLAN.md is for the merge.
 Scale, on 6 December 2026: 2187 statements, of which 325 definitions and 1486
 theorems, propositions, lemmas and corollaries (the rest are remarks, examples and
 conjectures); 27 statements are linked to 36 declarations of Mathlib so far, and the
-sites already show the full code of these declarations under the statements.
+sites link to the code of these declarations under the statements.
 
 Three decisions frame the plan.
 
@@ -117,12 +117,17 @@ A certificate counts for the flags only when this review exists and the reviewed
 statement is the one certified (the hash in the certificate equals the hash in the
 review); when the Lean statement changes, the review must be made again.
 
-How a reader checks a certificate. The page *How to check a certificate* explains,
-in a few commands: clone the repository at the commit named in the certificate, run
-`lake exe cache get`, then run `lake comparator --config comparator/<area>/<entry>.json
---paranoid` in `formal/lean`; or, more
-quickly, verify the signed provenance with `gh attestation verify`, which proves that
-the certificate was issued by this repository's workflow at that commit.
+How a reader checks a certificate. The section *Certificate* of each tag page gives three
+ways. Without installing anything: fork the repository on GitHub, enable Actions in the
+fork and run the workflow *Check a certificate again* (`.github/workflows/recheck.yml`)
+with the tag, which, on GitHub's machines and under the reader's account, verifies the
+signed provenance, checks out the commit named in the certificate, checks that the files
+it read have the SHA-256 it records, and runs `lake comparator --paranoid` again. More
+quickly, verify the signed provenance alone with `gh attestation verify`, which proves
+that the certificate was issued by this repository's workflow at that commit. On a Linux
+computer with bubblewrap, the sandbox of `lake comparator`: clone the repository at the
+commit named in the certificate, run `lake update` and `lake exe cache get`, then run
+`lake comparator --config comparator/<area>/<entry>.json --paranoid` in `formal/lean`.
 
 ## The Lean library
 
@@ -236,14 +241,13 @@ ModernMath builds on Mathlib and Tau Ceti, not beside them.
   proved in one line from Mathlib's theorem, and its link records the match. Where
   ModernMath's notion must differ (other conventions, more generality), an agreement
   theorem says how the two relate.
-* **Mathlib's code on the sites.** For every statement linked to Mathlib, both sites
-  show, folded under the statement and on its tag page, the full code of the linked
-  declarations as written in Mathlib (docstring, attributes, statement, and proof or
-  definition), unmodified, with Lean's full statement (which shows the `variable`
-  lines in force) and the credit the Apache License asks for: file, lines, commit,
-  copyright notice, authors and licence. `formal/tools/locate.py` reads the code
-  from a checkout of Mathlib at the pinned commit (only the files it needs); the Lean
-  extraction adds the full statements and the axioms.
+* **Mathlib's code on the sites.** The sites do not reproduce the code of Mathlib or
+  Tau Ceti (decided on 18 December 2026, to keep the pages light). For every statement
+  linked to them, both sites link, under the statement and on its tag page, to the
+  documentation of each declaration and to its source at the pinned commit (file and
+  lines). `formal/tools/locate.py` reads those locations from a checkout of the library
+  at the pinned commit (only the files it needs); the Lean extraction adds the full
+  statements and the axioms, which the tools use but the pages do not show.
 * **Certificates for Mathlib's results.** A result linked to Mathlib with match `same`
   or `general` is flagged certified today on the strength of the reviewed link. With
   the library it also gets a certificate: its statement file states it in ModernMath's
@@ -370,20 +374,136 @@ inherit that topic. So:
   that material through its supplier contracts instead of building it again, as the
   rule "Mathlib first, then Tau Ceti" asks.
 
-**How ModernMath maps to a roadmap.** A planned tool, `formal/tools/roadmap.py`,
-writes the directory of a roadmap from the sources:
+**How ModernMath maps to a roadmap.** `formal/tools/roadmap.py` writes the directories
+of the roadmaps of a sub-area from the sources, reading the structure (statements,
+subsections, `\uses`) from the LaTeX version and the text, as Markdown, from the MyST
+version:
 
 | Roadmap | From ModernMath |
 |---|---|
 | `README.md`, `# Roadmap: <title>` and the overview starting **Summary.** (main objects, headline theorems with their real hypotheses, the two to five neighbouring roadmaps or library areas) | for a sub-area, the introduction of its area and the entries of its strand; for an entry, its title, its introduction, the statements that no other statement of the group uses, and its MSC2020 subjects |
 | `## Conventions` | the conventions in the introduction of the entry's area |
-| `## Layer k: …`, in build order, each with its `### Dependencies` | the statements, in the order of the dependency graph (`\uses`), grouped by subsection |
-| Checks (sanity tests of key definitions and theorems) and `## Worked examples` | the entry's examples |
-| `## Scope and ownership`, `## Exact supplier contracts` (`### From …`) | the links to Mathlib and Tau Ceti of the statements used but not built, and the roadmaps they come from |
-| `## Provenance`, kept secondary | the entry and the works it cites |
-| `## References` | the bibliography of the entry |
-| `Suggested.lean`, opened with Tau Ceti's standard note that the `README.md` is definitive | the entry's statement file, with the ModernMath declarations it uses written in place, so that it imports only Mathlib and Tau Ceti |
-| `metadata.toml`, `topic` (an arXiv class), for the sub-area's roadmap only | the sub-area: for instance 03Exx → math.LO, 37Bxx → math.DS, 46Bxx → math.FA, 46Lxx → math.OA, 22Axx → math.GR, 18Axx → math.CT, 16Dxx → math.RA, 54Hxx → math.GN |
+| `## Layer k: …`, in build order, each with its `### Dependencies` | the subsections of the entry, in the order of the dependency graph (`\uses`) where it differs from theirs; each definition and result is a section `### k.i`, with a `*Needs:*` paragraph from the `\uses` of its statement and proof, and the remarks, tables and prose between them stay in their layer |
+| `## Worked examples` | the entry's examples that no statement uses (an example that one uses is a section) |
+| `## Scope and ownership`, `## Exact supplier contracts` (`### From …`) | the links to Mathlib and Tau Ceti (match `same`, `general` or `definition`) of the statements used: such a statement is not a target, and is cited by its declarations; and the sections needed from the other roadmaps |
+| `## Provenance`, kept secondary | the entry, and each section's statement in it, with its tag |
+| `## References` | the works the roadmap cites, from the bibliography |
+| `Suggested.lean`, opened with Tau Ceti's standard note that the `README.md` is definitive | the entry's statement file, with the ModernMath declarations it uses written in place, so that it imports only Mathlib and Tau Ceti, in the namespace `TauCetiRoadmap.<Roadmap>.<Entry>` |
+| `metadata.toml`, `topic` (an arXiv class), for the sub-area's roadmap only | the sub-area, by the table `TOPIC` of the tool: for instance 03Exx → math.LO, 37Bxx → math.DS, 46Bxx → math.FA, 46Lxx → math.OA, 22Axx → math.GR, 18Axx → math.CT, 16Dxx → math.RA, 54Hxx → math.GN |
+
+The roadmap of a sub-area is named after its MSC2020 title (`SetTheory`, or another name
+with `--name`), and the roadmap of an entry after the entry's file name
+(`07-vaught-transforms` → `VaughtTransforms`). A section takes its heading from the
+statement's title, or, when the title only attributes the statement (`Becker–Kechris`,
+`Lemma 5.1 of …`), from its label (`Topological realisation (Becker–Kechris)`): such
+headings are to be read, and improved where the label is terse. For example:
+
+    python3 formal/tools/roadmap.py --list
+    python3 formal/tools/roadmap.py 03Exx --entries polish-group-actions vaught-transforms \
+        polish-subgroups complexity-classes --with-dependencies
+
+writes `_roadmaps/SetTheory/`, which git ignores: the roadmaps are not kept in
+ModernMath. Without `--strict`, `--with-dependencies` adds entries of the same sub-area.
+This remains a **partial export**: missing external roadmaps are reported and marked
+unresolved in the supplier-contract section. A successful partial check does not claim
+global completeness. The reported export of 263 roadmaps on 20 December 2026 used these
+local checks only.
+
+For a global dependency export and strict validation, add `--strict`:
+
+    python3 formal/tools/roadmap.py 03Exx --entries polish-group-actions vaught-transforms \
+        polish-subgroups complexity-classes --with-dependencies --strict \
+        --out _roadmaps-strict --report _roadmaps-strict/validation.json
+
+`--strict --with-dependencies` closes across **all** sub-areas, preserves the MSC2020
+hierarchy and writes one top-level directory per needed sub-area. Because an entry is
+exported in full, the closure includes every target of every required entry, not only
+the initially cited sections. `--name` changes only the requested sub-area's directory;
+additional sub-areas retain their default names. Names must not collide.
+
+`--strict` without `--with-dependencies` keeps the selected export small and fails if
+its transitive requirements are not supplied. It still inspects the full reachable
+source graph, so leaving an entry outside the export cannot hide a cross-area cycle.
+Strict validation combines:
+
+- the raw statement and proof dependencies, including self-edges, unknown labels and
+  dependencies reached through remarks or other prose;
+- one graph of the rendered sections in all directories written by this invocation,
+  expanding layer references and detecting cross-area cycles;
+- checks that each referenced roadmap, layer and section exists, without treating stale
+  sibling output directories as evidence;
+- the README order and timeless-wording checks, plus duplicate-name and duplicate-ID
+  checks.
+
+In both modes, and whatever the export, the written `*Needs:*` paragraphs are read back
+and compared with the source graph: a section must cite every section and supplier
+declaration its statement needs, and nothing else. A remark, a conjecture or a table is
+not a section, so a section that cites one needs what that prose rests on (its own
+`\uses`, followed through further prose); a self-need reached that way is kept and
+reported as a cycle. A subsection, or another entry as a whole, stands for what it
+holds: its layers that have sections, cited one by one, the declarations of its supplied
+statements, and what its prose needs. Tau Ceti's tooling reads no dependency from the
+bare name of a roadmap, so a bare name is a problem, as is a reference to a layer
+without sections or to a later layer of the same roadmap (a gap). A section that cites
+the subsection holding it, or its own entry, would need itself: nothing is written for
+that citation, it takes no part in the build order, and it is reported in both modes, so
+that the source can cite what the section needs instead.
+
+The layers are in build order. Subsections are ordered by what their sections need,
+keeping the order of the entry where it is one and, where no need forbids it, placing a
+subsection before the sections that cite its remarks. Subsections that need each other
+(while no section needs itself) are divided into layers titled "(part k of n)", in build
+order, each remark staying with the next section of its subsection; a subsection
+without sections (notation, background, remarks or supplied statements) opens the next
+layer under its title in bold, as Tau Ceti reads a layer without sections as unfinished
+work. No statement, need or text is dropped by this. Each such decision is printed as a
+note and recorded in the report under `advisories`; an entry with no section at all
+stays text only and is reported, as is a cycle of sections, which no division removes.
+
+A named external roadmap is a requirement, not evidence that its targets have been
+proved. Only a covering `same`, `general` or `definition` link to Mathlib or Tau Ceti,
+of a definition or a result, can terminate a source dependency: an example that a
+statement uses stays a section of its roadmap whatever its links say, in the closure as
+in the written Needs. Its check date must be valid and not in the future;
+its declarations must all occur in the pinned inventory; every extraction shard must
+agree with the source pin; and no declaration may be private, an axiom, or recorded as
+depending on `sorryAx` or on any axiom beyond `propext`, `Classical.choice` and
+`Quot.sound`. The Tau Ceti inventory records no axioms, so for its declarations no axiom
+audit has been made; the report gives each declaration's recorded location and axioms
+(`null` where none are recorded).
+Partial and related matches do not discharge targets. Invalid covering links remain
+explicit strict-validation problems, even when another link for the statement is valid.
+The checked date and mathematical match remain reviewed repository metadata: this tool
+checks their consistency and does not re-prove the match or compile Lean. A URL, a
+roadmap name or the heading `Exact supplier contracts` alone cannot discharge a need.
+
+Exit status **0** means the selected mode's checks passed. Status **1** means validation
+failed, including local problems in partial mode or unresolved requirements in strict
+mode. Status **2** denotes usage or input/output errors. Draft files remain available
+after validation failure. `--report PATH` writes a JSON report with the mode, counts,
+required and exported entries, unresolved entries, problems, notes, the layer
+`advisories`, and supplier contracts with their pins and declaration evidence. The
+report must be a file outside the exported sub-area directories, neither one of them nor
+above them, under directories only, so that it cannot overwrite or remove validated
+roadmap files; this is checked before anything is written. On Windows, a path of
+`--report` or `--out` with a name ending in a dot or a space, which Windows writes
+without it, or with a `\\?\` or `\\.\` prefix, is refused. The report is checked again
+before it is written, when the exported directories exist, so that a short name such as
+`SETTHE~1` or a link that comes to name one of them is refused too; the export then
+stands and the report is not written. Its `valid` field is relative to its `mode`.
+`--name` must be a letter followed by letters and digits, the form of a Tau Ceti roadmap
+id. Tau Ceti's ids are unique over all its roadmaps, those of the sub-areas included, so
+a sub-area may not share its name with a roadmap of the export either: that is refused
+before anything is written, and reported by the check. With `--tauceti-roadmap DIR`, a
+checkout of TauCetiRoadmap, a roadmap name that it already uses (an id, read from
+`metadata.toml` as its `roadmap_ids.py` reads it, or a directory name, under
+`TauCetiRoadmap/` or `Completed/`) is a problem, and a difference between its Mathlib or
+Tau Ceti pin and the pins of `formal/sources.yaml` is noted. The report records the
+checkout's HEAD only when `DIR` is itself a git repository.
+
+`Suggested.lean` is not compiled by the tool. A passing dependency check does not certify
+mathematical completeness of the recorded dependencies, statement equivalence or Lean
+compilation; the human review below remains necessary.
 
 **What this asks of the entries.** Tau Ceti's rules for roadmaps are rules for every
 entry, those already written included (AGENTS.md, rule 7), and most are rules of

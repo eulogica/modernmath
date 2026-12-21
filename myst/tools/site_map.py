@@ -29,18 +29,23 @@ nothing the second time.
   * The line "% areas-of-modernmath" in index.md becomes the list of the areas of
     MSC2020, the children of the root of the tree of ModernMath (msc/tools/pages.py).
   * The table of contents in myst.yml lists each area's entries by pattern; the
-    sidebar groups them by sub-area of MSC2020, as the strands of the area's
-    part.tex do.
-  * Under the title of every entry comes its place in the tree of ModernMath: the
-    path from the root to the subject of its primary MSC2020 code, its secondary
-    codes, and a link to it in the interactive tree (msc/tools/pages.py). In the
-    entries of layout.OPENING_FIRST the path is a compact breadcrumb, and the rest comes
-    after the opening of the entry, with its dependency graph.
+    sidebar, the menu of the site, groups them by sub-area of MSC2020, as the strands
+    of the area's part.tex do, and within a sub-area by subject, the full code of
+    MSC2020 that is the entry's primary code (msc/entries.tsv). A sub-area lists all
+    its subjects; one that holds no entry links to its page in the tree (menu()).
+  * Under the title of every entry comes a dropdown with its primary and secondary
+    MSC2020 codes, its place in the tree of ModernMath, and its dependency graph, with
+    links to its place in the dependency graph of its area and in the atlas
+    (msc/tools/pages.py). The theme shows the path from the root to its subject above
+    the title, as the menu has it.
   * The line "% map-of-the-encyclopaedia" in index.md becomes the map, drawn by
     widgets/encyclopaedia-map.mjs from data that latex/tools/site_map.py reads
-    from the LaTeX sources, and the line "% search-of-modernmath" the search box of
-    widgets/search-box.mjs, which loads the search of every view (/search/search.js,
-    latex/tools/search.py).
+    from the LaTeX sources. The data go into the widget, not into the page: mystmd
+    parses the body of a directive as Markdown before it reads it as JSON, in a time
+    that grows faster than its length (with 1 MB of data the build took 51 minutes, on
+    17 December 2026), but only copies the file of a widget. The line
+    "% search-of-modernmath" becomes the search box of widgets/search-box.mjs, which
+    loads the search of every view (/search/search.js, latex/tools/search.py).
   * mystmd shows page titles (in the heading, the sidebar, the breadcrumbs, the
     links to other pages and the browser tab) and the titles in its
     bibliographies as plain text, so maths there would appear as raw TeX. Each
@@ -69,10 +74,14 @@ import formal  # noqa: E402  (formal/tools/formal.py)
 import status as result_status  # noqa: E402  (latex/tools/status.py)
 import depgraph  # noqa: E402  (latex/tools/depgraph.py)
 import atlas  # noqa: E402  (latex/tools/atlas.py)
+sys.path.insert(0, str(ROOT / "msc" / "tools"))
+import pages as msc_pages  # noqa: E402  (msc/tools/pages.py)
 
 SITE = layout.SITE
 FORMAL = formal.Formal()
 MARK = "% map-of-the-encyclopaedia"
+MAP_WIDGET = MYST / "widgets" / "encyclopaedia-map.mjs"
+MAP_DATA = re.compile(r"^const DATA = .*;$", re.M)  # the line of the widget that holds its data
 SEARCH_MARK = "% search-of-modernmath"
 EXPLORE_MARK = "% explore-modernmath"
 AREAS = "% areas-of-modernmath"
@@ -108,8 +117,6 @@ def explore_cards():
         out += [f":::{{card}} {title}", f":link: {url}",
                 f"![](../images/modernmath/art/{image})", "^^^", line, ":::", ""]
     return "\n".join(out + ["::::"])
-PLACE = "% place-in-the-tree"
-OPENED = depgraph.OPENED  # where the opening of an entry of layout.OPENING_FIRST ends
 DONE = "% statement-links"
 DIRECTIVE = re.compile(r"^:::\{prf:(\w+)\}(.*)$")
 FIGURE = re.compile(r"^:::\{figure\}")
@@ -158,7 +165,7 @@ class Context:
             for target in f["illustrates"]:
                 self.illustrated.setdefault(target, []).append(f)
         self.tags = {}
-        for line in (ROOT / "latex" / "tags").read_text().splitlines():
+        for line in (ROOT / "latex" / "tags").read_text(encoding="utf-8").splitlines():
             parts = line.split()
             if len(parts) == 2 and not line.startswith("#"):
                 self.tags[parts[1]] = parts[0]
@@ -176,39 +183,47 @@ class Context:
         return shown
 
     def lean_row(self, label):
-        """The formalisations of a statement (formal/), as on the LaTeX site."""
+        """The formalisations of a statement (formal/), as on the LaTeX site. A declaration
+        of Mathlib or Tau Ceti is pointed to, by its documentation and its source at the
+        pinned commit, not reproduced."""
         parts = []
         for l in FORMAL.links[label]:
             src = FORMAL.sources[l["source"]]
             native = l["source"] == "modernmath"
-            decls = ", ".join(
-                f"[`{d}`]({FORMAL.decl_url(l['source'], d)})"
-                + (f" ({formal.flags_markdown(FORMAL.flags(l['source'], d)[1:])})" if native else "")
-                for d in l["decls"])
+            decls = []
+            for d in l["decls"]:
+                text = f"[`{d}`]({FORMAL.decl_url(l['source'], d)})"
+                info = FORMAL.info(l["source"], d)
+                if native:
+                    text += f" ({formal.flags_markdown(FORMAL.flags(l['source'], d)[1:])})"
+                elif info.get("file") and src.get("docs"):
+                    text += f" ([source]({formal.source_url(src, info)}))"
+                decls.append(text)
             parts.append(f"*{formal.MATCHES[l['match']]}* in {src['name']} "
-                         f"({'native' if native else 'imported'}): {decls}")
+                         f"({'native' if native else 'imported'}): {', '.join(decls)}")
         row = "**Lean** " + "; ".join(parts)
         if label in self.tags:
             row += f" · [details]({SITE}/latex/tag/{self.tags[label]}.html#formalisation)"
         return row
 
     def lean_code(self, label):
-        """The Lean code of the declarations linked to a statement, folded, each with its
-        full statement as Lean prints it and its credit, as on the LaTeX site."""
-        parts, names = [], []
+        """The Lean code of ModernMath's own declarations linked to a statement, folded,
+        each with its full statement as Lean prints it and its credit, as on the LaTeX
+        site. The code of Mathlib and Tau Ceti is not reproduced: lean_row() points to it."""
+        parts = []
         for l in FORMAL.links.get(label, []):
             src = FORMAL.sources[l["source"]]
+            if src.get("kind") != "native":
+                continue
             for d in l["decls"]:
                 info = FORMAL.info(l["source"], d)
                 code = formal.code_of(info)
                 if not info.get("file") or not code:
                     continue
-                names.append(src["name"])
                 texts = [code] + ([info["signature"]] if info.get("signature") else [])
                 fence = "`" * max([3] + [len(r) + 1 for x in texts for r in re.findall(r"`+", x)])
                 flags = formal.flags_markdown(FORMAL.flags(l["source"], d))
-                origin = "native" if l["source"] == "modernmath" else "imported"
-                flags = flags.replace(src["name"], f"{src['name']}, {origin}", 1)
+                flags = flags.replace(src["name"], f"{src['name']}, native", 1)
                 parts += ["", f"**`{d}`** ({formal.MATCHES[l['match']]}; {flags})", "", f"{fence}lean"] \
                     + code.split("\n") + [fence]
                 if info.get("signature"):
@@ -217,25 +232,19 @@ class Context:
                 owner = "; ".join(x for x in (
                     f"Copyright (c) {info['copyright']}" if info.get("copyright") else "",
                     f"authors: {info['authors']}" if info.get("authors") else "") if x)
-                commit = src.get("commit", "")
-                if src.get("kind") == "native":
-                    parts += ["", f"ModernMath's own code, [formal/lean/{info['file']}, lines "
-                              f"{info.get('start', info['line'])}–{info.get('end', info['line'])}]"
-                              f"({formal.source_url(src, info)})" + (f" ({owner})" if owner else "")
-                              + f", under the [{src['licence']}]({src['licence_url']})."]
-                    continue
-                parts += ["", f"Reproduced from {src['name']}, "
-                          f"[{info['file']}, lines {info.get('start', info['line'])}–{info.get('end', info['line'])}]"
-                          f"({formal.source_url(src, info)}), at commit "
-                          f"[{commit[:7]}]({src['repository']}/tree/{commit})"
-                          + (f" ({owner})" if owner else "")
+                parts += ["", f"ModernMath's own code, [formal/lean/{info['file']}, lines "
+                          f"{info.get('start', info['line'])}–{info.get('end', info['line'])}]"
+                          f"({formal.source_url(src, info)})" + (f" ({owner})" if owner else "")
                           + f", under the [{src['licence']}]({src['licence_url']})."]
         if not parts:
             return []
-        where = " and ".join(dict.fromkeys(names))
-        return [f":::{{dropdown}} Lean code in {where}"] + parts + [":::"]
+        return [":::{dropdown} Lean code in ModernMath"] + parts + [":::"]
 
     def block(self, label):
+        """The box after a statement. Its flag shows; the rest, which readers open when
+        they want it and programs read in the page as it is, is folded: what the statement
+        and its proof use, what uses it, its formalisations and ModernMath's own Lean
+        code, its certificate, and the links to its other views."""
         d = self.deps.get(label, {"statement": [], "proof": []})
         rows = []
         if self.listing(d["statement"], label):
@@ -258,7 +267,8 @@ class Context:
         if label in self.tags:
             tag = self.tags[label]
             last.append(f"[Tag {tag}]({SITE}/latex/tag/{tag}.html)")
-        if label in FORMAL.links:
+        lean = label in FORMAL.links
+        if lean:
             rows.append(self.lean_row(label))
         cert = formal.certificates().get(label)
         if cert and not cert["stale"]:
@@ -269,19 +279,21 @@ class Context:
                 row += f" · [details]({SITE}/latex/tag/{self.tags[label]}.html#certificate)"
             rows.append(row)
         rows.append(" · ".join(last))
-        # The flag of a result (latex/tools/status.py): the first row, shown as a chip, and
+        code = self.lean_code(label)
+        # The folded part; a block inside it (the Lean code) needs one colon fewer.
+        colons = "::::" if code else ":::"
+        fold = [f"{colons}{{dropdown}} {site_map.links_summary(lean or bool(cert))}", ""] \
+            + "\n\n".join(rows).split("\n") + ([""] + code if code else []) + [colons]
+        # The flag of a result (latex/tools/status.py): shown as a chip above the fold, and
         # the colour of the box's edge.
         flag = self.flag.get(label)
         cls = "dep-links"
+        head = []
         if flag:
-            rows.insert(0, f"[{result_status.LONG[flag]}]({SITE}/latex/status.html)")
+            head = [f"[{result_status.LONG[flag]}]({SITE}/latex/status.html)", ""]
             cls += f" flag-{flag}"
-        code = self.lean_code(label)
-        if code:
-            # The folded Lean code inside the block: its fence needs one colon more.
-            return ["::::{div}", f":class: {cls}", ""] + "\n\n".join(rows).split("\n") + [""] \
-                + code + ["::::"]
-        return [":::{div}", f":class: {cls}", ""] + "\n\n".join(rows).split("\n") + [":::"]
+        outer = colons + ":"
+        return [f"{outer}{{div}}", f":class: {cls}", ""] + head + fold + [outer]
 
 
 NAMED_PROOF = re.compile(r"^\s*\*Proof of \{prf:ref\}`[^`]+`\.?\*\.?\s*")
@@ -322,7 +334,7 @@ def relocate(entries, ctx):
     pending = []
     for path in entries:
         stem = layout.stem_of_myst(path)
-        lines = path.read_text().split("\n")
+        lines = path.read_text(encoding="utf-8").split("\n")
         if DONE in lines:
             continue
         expected = list(ctx.proofs.get(stem, []))
@@ -344,13 +356,13 @@ def relocate(entries, ctx):
         ctx.proofs[stem] = [p for p in ctx.proofs[stem] if p[3]]
         pending.append((path, lines))
     for path, lines in pending:
-        path.write_text("\n".join(lines))
+        path.write_text("\n".join(lines), encoding="utf-8", newline="\n")
     return sum(len(v) for v in ctx.moved.values())
 
 
 def annotate(path, ctx):
     """Numbers, proof labels and link blocks for one entry."""
-    lines = path.read_text().split("\n")
+    lines = path.read_text(encoding="utf-8").split("\n")
     if DONE in lines:
         return 0, 0, []
     proofs = list(ctx.proofs.get(layout.stem_of_myst(path), []))
@@ -420,7 +432,7 @@ def annotate(path, ctx):
                             ":enumerated: false"] + body + [":::"]
         i = end + 1
     out += ["", DONE]
-    path.write_text("\n".join(out))
+    path.write_text("\n".join(out), encoding="utf-8", newline="\n")
     if proofs:
         missing.append(f"{len(proofs)} LaTeX proofs of {layout.stem_of_myst(path)} without a MyST twin")
     return numbered, linked, missing
@@ -429,7 +441,7 @@ def annotate(path, ctx):
 def check_proofs(path, ctx):
     """The proof labels taken from the LaTeX twins, against the MyST text: each MyST
     proof should follow its statement or name it in its title."""
-    lines, expected = path.read_text().split("\n"), list(ctx.proofs.get(layout.stem_of_myst(path), []))
+    lines, expected = path.read_text(encoding="utf-8").split("\n"), list(ctx.proofs.get(layout.stem_of_myst(path), []))
     if DONE in lines:  # already annotated (and its proofs moved): nothing to check
         return []
     last, odd = None, []
@@ -450,27 +462,25 @@ def check_proofs(path, ctx):
     return odd
 
 
-def after_opening(lines, title):
-    """The line where the opening of an entry ends: its first statement, figure or
-    subsection after the title, with the label that stands before it."""
-    end = next((i for i in range(title + 1, len(lines))
-                if DIRECTIVE.match(lines[i]) or FIGURE.match(lines[i]) or lines[i].startswith("## ")),
-               len(lines))
-    while end > title + 1 and (not lines[end - 1].strip() or re.match(r"\([\w-]+\)=$", lines[end - 1])):
-        end -= 1
-    return end
+def with_map_data(code, data):
+    """The code of the map's widget with its data in it (JSON is JavaScript)."""
+    line = f"const DATA = {json.dumps(data, ensure_ascii=False)};"
+    code, n = MAP_DATA.subn(lambda _: line, code)
+    if n != 1:
+        sys.exit(f"{MAP_WIDGET.name} must have one line 'const DATA = ...;' for the data of the map")
+    return code
 
 
 def plain_titles(paths):
     """Write the maths in each page's title in Unicode; the titles changed."""
     changed = []
     for path in paths:
-        lines = path.read_text().split("\n")
+        lines = path.read_text(encoding="utf-8").split("\n")
         for i, line in enumerate(lines):
             if line.startswith("# "):
                 if site_map.untex(line) != line:
                     lines[i] = site_map.untex(line)
-                    path.write_text("\n".join(lines))
+                    path.write_text("\n".join(lines), encoding="utf-8", newline="\n")
                     changed.append(lines[i][2:])
                 break
     return changed
@@ -479,7 +489,7 @@ def plain_titles(paths):
 def plain_bibliography():
     """Point the build at copies of the .bib files with their maths in Unicode."""
     yml = MYST / "myst.yml"
-    text = yml.read_text()
+    text = yml.read_text(encoding="utf-8")
     if not BIBLIOGRAPHY.search(text):
         return False
     PLAIN_BIBLIOGRAPHY.mkdir(exist_ok=True)
@@ -487,43 +497,108 @@ def plain_bibliography():
     def plain(m):
         name = m.group(2)
         copy = PLAIN_BIBLIOGRAPHY / f"{name}.bib"
-        copy.write_text(site_map.untex((ROOT / "references" / f"{name}.bib").read_text(),
-                                       superscripts=False))
+        copy.write_text(site_map.untex((ROOT / "references" / f"{name}.bib").read_text(encoding="utf-8"),
+                                       superscripts=False), encoding="utf-8", newline="\n")
         return f"{m.group(1)}- {copy}"
-    yml.write_text(BIBLIOGRAPHY.sub(plain, text))
+    yml.write_text(BIBLIOGRAPHY.sub(plain, text), encoding="utf-8", newline="\n")
     return True
 
 
-def grouped_toc():
-    """Group the entries of each area under its sub-areas in the table of contents of
-    myst.yml (the sidebar), as the strands of part.tex do; the file itself lists each
-    area's entries by pattern, so that a new entry needs no line there."""
-    yml = MYST / "myst.yml"
-    text = yml.read_text()
+def subject_url(code):
+    """The page of a class of MSC2020 in the tree of ModernMath (msc/tools/pages.py)."""
+    return f"{SITE}/msc/{code}/"
+
+
+def subject_title(tree, code):
+    """The title of a subject of MSC2020 in the menu: mystmd shows it as plain text, so its
+    maths is written in Unicode, as in the tooltips of the tree ("General theory of
+    C*-algebras"), and TeX's quotation marks become typographic ones."""
+    title = tree.title(code).replace("``", "“").replace("''", "”")
+    return f"{code} {msc_pages.plain(title)}"
+
+
+def menu(text, tree):
+    """The text of myst.yml with its table of contents (the sidebar, the menu of the site)
+    in the tree of ModernMath: each area's entries grouped under its sub-areas, as the
+    strands of part.tex do, and within a sub-area under its subjects, the full codes of
+    MSC2020. A sub-area lists every subject of MSC2020 under it, in the order of MSC2020:
+    a subject opens the entries whose primary code it is (msc/entries.tsv), in the order
+    of part.tex, and a subject that holds no entry links to its page in the tree. None
+    when the table is grouped already. The file itself lists each area's entries by
+    pattern, so that a new entry needs no line there.
+
+    tree is msc/tools/pages.py's Tree, whose reading of msc/entries.tsv has checked that
+    every entry has one primary code, in the strand of its sub-area."""
     start, end = text.index("  toc:\n"), text.index("  exclude:\n")
     if "        - title:" in text[start:end]:
-        return False
+        return None
     starts = dict(layout.strands())
+
+    def rel(stem):
+        return layout.myst_rel(stem)[len("myst/"):]
+
+    def quoted(title):
+        return json.dumps(title, ensure_ascii=False)
+
+    # The areas, each with its strands (title, entries in the order of part.tex).
+    areas = []
+    for stem in layout.stems():
+        if stem == layout.FRONT:
+            continue
+        if layout.is_intro(stem):
+            areas.append((stem, []))
+        elif stem in starts:
+            areas[-1][1].append((starts[stem], [stem]))
+        elif areas[-1][1]:
+            areas[-1][1][-1][1].append(stem)
+        else:
+            raise SystemExit(f"{stem} comes before the first strand of {layout.part_of(stem)}/part.tex")
+
     # Pages at the top of the folder other than the front page (the guide) stay where
     # myst.yml puts them, after the front page and before the areas.
     pages = re.findall(r"^    - file: ((?!index\.md$)[^/\n]+\.md)$", text[start:end], re.M)
     rows = ["  toc:", "    - file: index.md"] + [f"    - file: {page}" for page in pages]
-    group = None
-    for stem in layout.stems():
-        if stem == layout.FRONT:
-            continue
-        if stem.endswith("/00-about"):
-            rows += [f"    - file: {layout.myst_rel(stem)[len('myst/'):]}", "      children:"]
-            continue
-        if stem in starts:
-            group = starts[stem]
-            rows += [f"        - title: {json.dumps(group, ensure_ascii=False)}", "          children:"]
-        rows.append(f"            - file: {layout.myst_rel(stem)[len('myst/'):]}")
-    yml.write_text(text[:start] + "\n".join(rows) + "\n" + text[end:])
+    for intro, strands in areas:
+        rows.append(f"    - file: {rel(intro)}")
+        if not strands:
+            continue  # an area with no entries yet has no children: an empty list would be null
+        rows.append("      children:")
+        for title, stems in strands:
+            sub = title.split()[0]
+            rows += [f"        - title: {quoted(title)}", "          children:"]
+            placed = []
+            for code in tree.children.get(sub, []):
+                if tree.node[code]["rank"] != 3:
+                    continue
+                held = [s for s in stems if tree.entries[s]["primary"] == code]
+                rows.append(f"            - title: {quoted(subject_title(tree, code))}")
+                if held:
+                    rows.append("              children:")
+                    rows += [f"                - file: {rel(s)}" for s in held]
+                else:
+                    rows.append(f"              url: {subject_url(code)}")
+                placed += held
+            lost = [s for s in stems if s not in placed]
+            if lost:
+                raise SystemExit(f"Not under a subject of {sub} in the menu: {', '.join(lost)}")
+    return text[:start] + "\n".join(rows) + "\n" + text[end:]
+
+
+def grouped_toc(tree):
+    """Write the menu of the site into myst.yml (menu()); whether it changed."""
+    yml = MYST / "myst.yml"
+    text = menu(yml.read_text(encoding="utf-8"), tree)
+    if text is None:
+        return False
+    yml.write_text(text, encoding="utf-8", newline="\n")
     return True
 
 
 def main():
+    # The titles printed below have maths in Unicode. A redirected stdout on Windows
+    # encodes in the code page (cp1252), which lacks those letters; Linux uses UTF-8.
+    if sys.stdout.encoding.lower() != "utf-8":
+        sys.stdout.reconfigure(encoding="utf-8")
     src = site_map.read(ROOT / "latex")
     ctx = Context(src)
     entries = [ROOT / layout.myst_rel(s) for s in layout.stems() if not layout.is_intro(s)]
@@ -554,7 +629,7 @@ def main():
         code, slug = path.parent.name[:2], path.parent.name[3:]
         if not (ROOT / "images" / "modernmath" / "art" / "areas" / f"{slug}-banner.svg").is_file():
             continue
-        lines = path.read_text().split("\n")
+        lines = path.read_text(encoding="utf-8").split("\n")
         if any("mm-area-banner" in line for line in lines):
             continue
         title = next(i for i, line in enumerate(lines) if line.startswith("# "))
@@ -565,19 +640,20 @@ def main():
                       f":alt: The area {name}: its code {code} in MSC2020, beside a network of nodes.",
                       f":class: mm-area-banner mm-area-banner-{theme}", "```"]
         lines[title + 1:title + 1] = block
-        path.write_text("\n".join(lines))
+        path.write_text("\n".join(lines), encoding="utf-8", newline="\n")
         banners += 1
     print(f"Put the banners of {banners} areas under their titles")
 
     index = MYST / "index.md"
-    text = index.read_text()
+    text = index.read_text(encoding="utf-8")
     if MARK in text:
-        data = json.dumps({"data": site_map.map_data(src, "myst")}, ensure_ascii=False)
+        code = MAP_WIDGET.read_text(encoding="utf-8")
+        MAP_WIDGET.write_text(with_map_data(code, site_map.map_data(src, "myst")), encoding="utf-8", newline="\n")
         # The map is wider than the text: it runs into the right margin, which the
         # front page leaves free (`site: hide_outline` in its front matter).
         block = ("## The areas\n\n"
-                 ":::{anywidget} ./widgets/encyclopaedia-map.mjs\n"
-                 ":class: col-page-right\n" + data + "\n:::")
+                 f":::{{anywidget}} ./widgets/{MAP_WIDGET.name}\n"
+                 ":class: col-page-right\n{}\n:::")
         text = text.replace(MARK, block, 1)
         print("Drew the map of the encyclopaedia in index.md")
     if SEARCH_MARK in text:
@@ -586,44 +662,37 @@ def main():
     if EXPLORE_MARK in text:
         text = text.replace(EXPLORE_MARK, explore_cards(), 1)
         print("Put the cards of the views of ModernMath on the front page")
-    index.write_text(text)
+    index.write_text(text, encoding="utf-8", newline="\n")
 
     # The root of the tree of ModernMath is the home page: list its children, the
     # areas of MSC2020 (msc/tools/pages.py writes a page for every node at /msc/).
-    text = index.read_text()
-    sys.path.insert(0, str(ROOT / "msc" / "tools"))
-    import pages as msc_pages  # noqa: E402  (msc/tools/pages.py)
+    text = index.read_text(encoding="utf-8")
     if AREAS in text:
         listed = f":::{{div}}\n:class: mm-areas\n\n{msc_pages.areas_markdown()}\n:::"
-        index.write_text(text.replace(AREAS, listed, 1))
+        index.write_text(text.replace(AREAS, listed, 1), encoding="utf-8", newline="\n")
         print("Listed the areas of MSC2020, the children of the root, in index.md")
 
-    # Each entry is a node of the tree (rank 4): under its title, its place in the
-    # tree, from the root down to the subject of its primary MSC2020 code.
+    # Each entry is a node of the tree (rank 4): under its title, a dropdown with its codes
+    # and its dependency graph. The theme shows the path from the root to its subject above
+    # the title (menu()).
     tree = msc_pages.Tree()
     placed = 0
     for path in entries:
-        lines = path.read_text().split("\n")
-        if PLACE in lines:
+        lines = path.read_text(encoding="utf-8").split("\n")
+        info = msc_pages.entry_info_markdown(tree, layout.stem_of_myst(path)).split("\n")
+        if info[0] in lines:
             continue
         title = next(i for i, line in enumerate(lines) if line.startswith("# "))
-        stem = layout.stem_of_myst(path)
-        if stem in layout.OPENING_FIRST:
-            end = after_opening(lines, title)
-            lines[end:end] = ["", OPENED, "", *msc_pages.classified_markdown(tree, stem).split("\n")]
-            head = []  # the theme already shows a breadcrumb above the title
-        else:
-            head = ["", *msc_pages.place_markdown(tree, stem).split("\n")]
-        lines[title + 1:title + 1] = ["", PLACE, *head]
-        path.write_text("\n".join(lines))
+        lines[title + 1:title + 1] = ["", *info, ""]
+        path.write_text("\n".join(lines), encoding="utf-8", newline="\n")
         placed += 1
-    print(f"Showed the place in the tree of ModernMath of {placed} entries")
+    print(f"Put the MSC2020 codes and the dependency graph under the titles of {placed} entries")
 
     titles = plain_titles([index] + intros + entries)
     if titles:
         print("Wrote the maths in Unicode in the titles:", "; ".join(titles))
-    if grouped_toc():
-        print("Grouped the entries of each area by sub-area in the table of contents")
+    if grouped_toc(tree):
+        print("Grouped the entries of each area by sub-area and subject in the table of contents")
     if plain_bibliography():
         print(f"The build reads the bibliography with its maths in Unicode, from {PLAIN_BIBLIOGRAPHY}/")
 

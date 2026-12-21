@@ -38,8 +38,10 @@ title of a result, of its name (kind and number, tag, label, code) or, for a sta
 of its text or of the text of its proof, in that order of weight; a result found in a
 text shows the words around the match. An exact tag, label or MSC2020 code comes first. Each result links to every view that shows it: its
 page, its tag page, its proof tree, its place in the dependency graph of its area, in the
-tree of ModernMath (/msc/) and in the atlas. The search of the MyST site (Ctrl K or
-Command K) searches the words of the pages themselves.
+tree of ModernMath (/msc/) and in the atlas. Ctrl K or
+Command K opens the search on every page, and so does the search button of the MyST site; the
+theme's own search, of the words of the pages themselves, can be reached from there. A query
+that finds nothing is tried without its small words and with its misspelt words corrected.
 
 Usage:
   python3 latex/tools/search.py SITE      writes SITE/search/
@@ -380,10 +382,11 @@ def write(site, data=None, text=None):
         if old.name != name:
             old.unlink(missing_ok=True)
     for fname, d in ((INDEX, data), (name, text)):
-        (out / fname).write_text(json.dumps(d, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        (out / fname).write_text(json.dumps(d, ensure_ascii=False, separators=(",", ":")),
+                                 encoding="utf-8", newline="\n")
     shutil.copyfile(HERE / "search.js", out / "search.js")
     page = (HERE / "search.html").read_text(encoding="utf-8")
-    (out / "index.html").write_text(page, encoding="utf-8")
+    (out / "index.html").write_text(page, encoding="utf-8", newline="\n")
     return out
 
 

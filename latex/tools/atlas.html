@@ -425,7 +425,7 @@ function panel() {
   const v = state.view;
   let h = "";
   if (v === "statement") {
-    const s = ST[state.i], e = EN[s.e], a = AR[e.a], anchor = s.id.replace(":", "-");
+    const s = ST[state.i], e = EN[s.e], a = AR[e.a], anchor = s.id.replace(":", "-").toLowerCase();
     const uses = [...s.u].sort((x, y) => ST[x].d - ST[y].d), used = [...users[state.i]].sort((x, y) => ST[x].d - ST[y].d);
     const rest = closureOf([state.i]); rest.delete(state.i);
     const open = [...rest].filter(x => ST[x].z !== 1 && "TPCLD".includes(ST[x].k)).length;

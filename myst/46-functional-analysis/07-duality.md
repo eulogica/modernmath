@@ -1,3 +1,7 @@
+---
+description: "The duals of the classical Banach spaces, the adjoint of a bounded operator, and the closed range theorem."
+---
+
 (sec-duality)=
 # Dual spaces and adjoint operators
 

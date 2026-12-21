@@ -1,3 +1,7 @@
+---
+description: "Separable Banach spaces: how separability interacts with duality and weak topologies, and the universal spaces that contain every separable Banach space isometrically."
+---
+
 (sec-separability)=
 # Separable Banach spaces
 
@@ -71,7 +75,8 @@ $f\colon2^{\mathbb{N}}\to E$ be a continuous surjection. Then $x\mapsto
 (\sigma\mapsto f(\sigma)(x))$ is a linear isometry of $X$ into $C(2^{\mathbb{N}})$
 by {prf:ref}`cor-norming-functionals` (proof of
 Theorem 1.8 of {cite}`Dodos2010`). For $\ell^\infty$, if $(x_n)$ is dense in $X$ and
-$f_n\in X^*$ are norm-one functionals with $f_n(x_n)=\|x_n\|$, then
+$f_n\in X^*$ satisfy $\|f_n\|\leq1$ and $f_n(x_n)=\|x_n\|$
+({prf:ref}`cor-norming-functionals`), then
 $x\mapsto(f_n(x))_n$ is an isometry (proof of
 Theorem 2.5.7 of {cite}`AlbiacKalton2006`).
 :::

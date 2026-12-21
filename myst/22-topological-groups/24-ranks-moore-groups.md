@@ -1,3 +1,7 @@
+---
+description: "The Pedersen length, the Pedersen rank and the Fell rank of the C*-algebra of a second countable Moore group, and which pairs of Fell and Pedersen ranks occur."
+---
+
 (sec-ranks-moore-groups)=
 # Fell and Pedersen ranks of Moore groups
 

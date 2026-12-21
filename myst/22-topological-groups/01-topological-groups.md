@@ -37,9 +37,7 @@ and $p$-adic topologies, are the first examples beyond the classical groups of
 analysis. Topological groups are not assumed to be Hausdorff in this entry
 and in the other entries on topological groups in general
 ([](#sec-about-topological-groups)); separation is the subject of
-[](#sec-separation). The final group topology of a map is defined in
-Mathlib, in the file `Mathlib/Topology/Algebra/Group/GroupTopology.lean`
-(by Johannes Hölzl, Mario Carneiro and Patrick Massot).
+[](#sec-separation).
 
 For groups built from finite quotients, see [](#sec-profinite); for groups with
 separable, completely metrisable topologies, see [](#sec-polish-groups).
@@ -207,3 +205,9 @@ largest element of $S$. If a group topology $\sigma$ is coarser than $\tau$,
 every $\sigma$-open set is $\tau$-open, so $f$ is continuous for $\sigma$; the
 converse holds because $\tau$ is an upper bound of $S$.
 :::
+
+% formalisation-note
+
+The final group topology of a map is defined in
+Mathlib, in the file `Mathlib/Topology/Algebra/Group/GroupTopology.lean`
+(by Johannes Hölzl, Mario Carneiro and Patrick Massot).
