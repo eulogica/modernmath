@@ -16,7 +16,8 @@ the change was pushed to PR #243 as two commits (see "After the audit" below).
 | `OBLIGATIONS.md` | Outstanding layer-ordering, naming, supplier-evidence and Lean-compilation obligations: the decisions the audit leaves to the maintainers |
 | `review/findings.md` | The report of the separate agent that reviewed the repair, as it was delivered |
 
-These four files are the audit's own, byte for byte.
+These four files are the audit's own, byte for byte, except that `OBLIGATIONS.md` now
+records a recheck on `main` and the closing of B1.
 
 ## What is in the archive only
 
@@ -119,7 +120,6 @@ TopologicalFields (B1). The table `NAME` of the exporter now names them
 `RiemannSurfaceTheory` (30Fxx) and `TopologicalFieldsAndValuations` (12Jxx). Neither name
 is used in TauCetiRoadmap. The others remain open:
 
-- the names already used in TauCetiRoadmap, such as CompactOperators and BanachAlgebras
-  (B2);
-- the seven entries with no section (A1);
+- the names already used in TauCetiRoadmap, such as BanachAlgebras (B2);
+- the entries with no section, fifteen on `main` at `8d716f1` (A1);
 - the Tau Ceti pin, `860c6c9` in ModernMath against `f98bd9c` in TauCetiRoadmap (C2).
