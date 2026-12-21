@@ -66,6 +66,53 @@ The output (default `msc/_build/`, not committed):
 * `msc-crossref.json`: the nodes and edges of the cross-reference graph (tree edges
   have type `tree`).
 
+## Links to Mathlib
+
+`mathlib.yaml` lists folders and files of Mathlib under MSC2020 classes, at the
+commit in `formal/sources.yaml`. Each exact path belongs under the most specific
+class that fits its main topic. Repeating the same path under that class and an
+MSC ancestor is rejected. Links from other classes can record different
+mathematical viewpoints, such as real elementary functions and classical special
+functions.
+
+A folder link provides navigation to material whose contents may span several
+classes. It does not recursively assign every file to that MSC code. A folder and
+a more specific descendant may therefore both be listed. The class pages collect
+the explicitly listed links of their MSC descendants; they do not expand
+directories into files. Folder containment alone cannot establish whether a
+classification is useful or misleading.
+
+The map covers the areas whose introductions carry the generated list: at present
+the 33 areas that were added with it. Mathlib material whose main subject lies in
+another area of ModernMath, such as the continuous functional calculus (46H30,
+47A60), is not recorded here, so a missing link is not a claim that Mathlib lacks
+the subject.
+
+```sh
+python3 msc/tools/mathlib.py check [CHECKOUT]
+python3 msc/tools/mathlib.py audit
+python3 msc/tools/mathlib.py audit --json
+python3 msc/tools/mathlib.py write
+```
+
+`check` validates the YAML structure, MSC codes, canonical paths, exact repeated
+paths under MSC ancestors and generated introductions. With `CHECKOUT`, it also
+checks the pinned Git commit, and that each path is a file (`.lean`) or folder
+that Git tracks at that commit, spelt exactly as in the repository: the paths
+are read with `git ls-tree`, so a case-insensitive file system or an untracked
+file cannot hide a broken link. It does not verify mathematical suitability.
+`audit` reports exact sharing and strict directory containment, with the
+relationship between the two MSC classes, for human review. Its overlaps are
+informational and do not make a valid map fail. The JSON report counts
+code/path placements separately from distinct paths; each overlap record
+describes a pair of placements. `write` regenerates both versions
+of the area introductions.
+
+For every proposed classification, compare MSC2020's title and cross-references
+with the module documentation at the pinned Mathlib commit. Retain a shared link
+when it serves a distinct supported subject; narrow a mixed directory when its
+placement would suggest specialist coverage that its contents do not support.
+
 ## On the site
 
 `tools/pages.py SITE`, run by the workflow after the two versions are built, writes
