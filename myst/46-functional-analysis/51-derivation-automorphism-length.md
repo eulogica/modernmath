@@ -1,3 +1,7 @@
+---
+description: "The derivation length and the automorphism length of a separable unital C*-algebra grade whether its derivations and automorphisms are inner, and whether the inner ones form closed sets."
+---
+
 (sec-derivation-automorphism-length)=
 # Derivation length and automorphism length
 

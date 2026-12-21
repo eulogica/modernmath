@@ -4,8 +4,11 @@
 The root of the tree is the home page of ModernMath; its children are the 63 areas
 of MSC2020, listed there (myst/tools/site_map.py and latex/tools/postprocess.py call
 areas_markdown() and areas_html()). The nodes of rank 4 are the entries, whose pages
-are the entries themselves: the same two scripts write each entry's place in the tree
-under its title (place_markdown() and place_html()). This script writes, into SITE/msc/:
+are the entries themselves: the same two scripts write under each entry's title a
+dropdown with its MSC2020 codes, its dependency graph and the links to its place in the
+dependency graph of its area and in the atlas (entry_info_markdown() and
+entry_info_html()), and the LaTeX site its breadcrumb above it (crumbs_html()). This
+script writes, into SITE/msc/:
 
   * one page for every class of MSC2020, at /msc/<code>/ (46-XX, 46Bxx, 46B20, and
     the hyphen classes such as 46-01, which cross-references can point to): its
@@ -13,7 +16,8 @@ under its title (place_markdown() and place_html()). This script writes, into SI
     placed under it, msc/entries.tsv), its note, the cross-references from it and
     to it, and a drawing of its neighbourhood in the cross-reference graph; for the
     classes of msc/guides.yaml, all this follows a reading guide, what the subject is
-    and the entries to start with;
+    and the entries to start with; and for the classes of msc/mathlib.yaml, and those
+    above them, the folders and files of Mathlib on the class (msc/tools/mathlib.py);
   * /msc/, the interactive tree and cross-reference graph (msc/tools/viewer.html);
   * /msc/data/: msc.sqlite, msc-tree.json and msc-crossref.json (msc.py build), and
     the compact msc.json that the interactive page reads.
@@ -34,6 +38,8 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(HERE.parents[1] / "latex" / "tools"))
+import depgraph  # noqa: E402  (latex/tools/depgraph.py: the addresses of the graphs)
+import mathlib  # noqa: E402
 import msc  # noqa: E402
 import site_map  # noqa: E402
 
@@ -44,6 +50,14 @@ TYPE_CLASS = {"see also": "t-also", "see mainly": "t-mainly", "for ... see": "t-
 TYPE_LABEL = {"see also": "see also", "see mainly": "see mainly", "for ... see": "for … see"}
 KIND = {0: "Root", 1: "Area", 2: "Sub-area", 3: "Subject", 4: "Entry"}
 CHILDREN = {0: "Areas", 1: "Sub-areas", 2: "Subjects", 3: "Entries of ModernMath"}
+# Classes that ModernMath's other domains forward to: pages that readers arrive at from
+# outside, so they are in the sitemap even while they hold no entry.
+SUBJECT_HUBS = {
+    "03B38", "03B70", "03Cxx", "03Dxx", "03E15", "03Exx", "03Fxx", "03G30", "03Gxx",
+    "05-XX", "05D10", "05Exx", "06Axx", "08-XX", "08Axx", "13-XX", "14-XX", "18Gxx",
+    "20Cxx", "20F65", "22Axx", "26-XX", "28-XX", "37Axx", "46Lxx", "47-XX", "51F30",
+    "51M10", "53C20", "55-XX", "58B34", "68Q15", "68Q19", "68T05", "90C25", "92C20",
+}
 MATHJAX = ('<script>MathJax={tex:{inlineMath:[["\\\\(","\\\\)"]]},svg:{fontCache:"global"}};</script>\n'
            '<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js" async></script>')
 
@@ -131,6 +145,14 @@ class Tree:
     def secondary_of(self, code):
         """The entries that have this subject as a secondary code."""
         return [e["source"] for e in self.inc.get(code, []) if e["type"] == msc.SECONDARY]
+
+    def is_hub(self, code):
+        """Whether the page of a class is in the sitemap (sitemap.py): an area, a class of
+        SUBJECT_HUBS, or a class that holds entries or is a secondary code of one. The
+        others, most of MSC2020, only repeat its title and its place in the tree; search
+        engines may still show them, since readers arrive at ModernMath from them."""
+        return bool(self.node[code]["rank"] == 1 or code in SUBJECT_HUBS
+                    or self.entries_under(code) or self.secondary_of(code))
 
     def msc_out(self, code):
         return [e for e in self.out.get(code, []) if e["type"] != msc.SECONDARY]
@@ -300,7 +322,28 @@ def guide_html(t, code, guide):
             f'<h2 class="place">{esc(code)} in the tree of ModernMath</h2>')
 
 
-def page(t, code, guide=None):
+def mathlib_html(t, code, lib):
+    """The folders and files of Mathlib on a class, and on the classes under it."""
+    own = lib.get(code, [])
+    below = [c for c in lib if c != code and code in t.path(c)]
+    if not own and not below:
+        return ""
+    def paths(ps):
+        return ", ".join(f'<a href="{esc(mathlib.source_url(p))}"><code>{esc(p)}</code></a>' for p in ps)
+    partial = " " + esc(mathlib.PARTIAL) if f"{code[:2]}-XX" in mathlib.PAGES_ONLY else ""
+    out = ('<section class="kids mathlib"><h2>In Mathlib</h2><p class="sub">Folders and files of '
+           'Mathlib mainly about this class, at the commit pinned by ModernMath, each under the most '
+           'specific class it fits (msc/mathlib.yaml). ' + esc(mathlib.SCOPE) + partial + '</p>')
+    out += (f'<ul class="list">' + "".join(f"<li>{paths([p])}</li>" for p in own) + "</ul>" if own
+            else '<p class="none">No folder or file of Mathlib is listed under this class itself.</p>')
+    if below:
+        out += (f'<h3>Under the classes below it ({len(below)})</h3><ul class="list">'
+                + "".join("<li>" + link(t, c) + f'<span class="n">{paths(lib[c])}</span></li>' for c in below)
+                + "</ul>")
+    return out + "</section>"
+
+
+def page(t, code, guide=None, lib=None):
     n = t.node[code]
     form = code in t.forms
     rank = n["rank"]
@@ -354,6 +397,8 @@ def page(t, code, guide=None):
             blocks.append(f'<section class="kids"><h2>Entries of ModernMath ({len(kids)})</h2>'
                           f'<p class="sub">Each entry is placed under the subject of its primary MSC2020 code.</p>'
                           f'{body}</section>')
+    if lib and not form:
+        blocks.append(mathlib_html(t, code, lib))
     out = t.msc_out(code)
     inc = t.msc_in(code)
     xr = '<section class="xref"><h2>Cross-references</h2>'
@@ -462,29 +507,38 @@ def areas_html():
 # ------------------------------------------------------------------- the entry pages
 
 
-PLACE = "In the tree of ModernMath:"
-VIEW = "Show it in the tree and the cross-reference graph"
-ATLAS = "in the atlas"
+# The summary of the dropdown under the title of every entry (entry_info_markdown and
+# entry_info_html): its codes, its dependency graph and the links to its place in the
+# dependency graph of its area and in the atlas.
+INFO = "MSC2020 codes and dependency graph"
 # CommonMark lets any ASCII punctuation be escaped; these are the ones that would
 # otherwise start markup in a title of MSC2020.
 MARKUP = re.compile(r"([\\`*_{}\[\]<>#+!|~^$&])")
 
 
-def place(t, stem, link, viewer, atlas):
-    """The sentence that shows an entry's place in the tree, in the words of both
-    versions: the path from the root to the subject of its primary code, then its
-    secondary codes. link(code) writes a class (None for the root); viewer(text)
-    writes the link to the entry in the interactive page, atlas(text) the link to its
-    place in the atlas (latex/tools/atlas.py)."""
+def crumbs(t, stem, link):
+    """The path from the root to the subject of an entry's primary code, as a compact
+    breadcrumb: the titles of the classes, with the code of the last one. link(code, text)
+    writes a class (None for the root)."""
+    path = t.path(stem)[1:-1]
+    return " › ".join([link(None, "ModernMath")] + [link(c, None) for c in path]
+                      ) + f" ({path[-1]})"
+
+
+def classified(t, stem, link):
+    """The rest of an entry's place in the tree, in the words of both versions: its primary
+    code, then its secondary codes, which each version shows one to a line, with no word for
+    their role: the first is the primary one. link(code) writes a class."""
     e = t.entries[stem]
-    path = [link(None)] + [link(c) for c in t.path(stem)[1:-1]]
-    text = " › ".join(path) + ", the subject of its primary MSC2020 code"
-    sec = [link(c) for c in e["secondary"]]
-    if sec:
-        names = sec[0] if len(sec) == 1 else ", ".join(sec[:-1]) + " and " + sec[-1]
-        text += (f"; its secondary code {names} is a cross-reference" if len(sec) == 1 else
-                 f"; its secondary codes {names} are cross-references")
-    return f"{text}. {viewer(VIEW)}, or {atlas(ATLAS)}."
+    return [link(e["primary"])] + [link(c) for c in e["secondary"]]
+
+
+def shown(graph, atlas):
+    """The links to an entry's place in the dependency graph of its area
+    (latex/tools/depgraph.py) and in the atlas (latex/tools/atlas.py), in the words of both
+    versions: graph(text) and atlas(text) write them."""
+    return (f"Show this entry in {graph('the full dependency graph of its area')} "
+            f"or {atlas('in the atlas')}.")
 
 
 def markdown(s):
@@ -499,26 +553,39 @@ def markdown(s):
     return "".join(out)
 
 
-def place_markdown(t, stem):
-    """An entry's place in the tree, for its MyST page (myst/tools/site_map.py)."""
-    def link(c):
-        if c is None:
-            return f"[ModernMath]({SITE_URL}/)"
-        return f"[{c} {markdown(t.title(c))}]({SITE_URL}{url(c)})"
-    return f"**{PLACE}** " + place(t, stem, link, lambda text: f"[{text}]({SITE_URL}{BASE}#entry={stem})",
-                                   lambda text: f"[{text}]({SITE_URL}/atlas/#entry={stem})")
+def entry_info_markdown(t, stem):
+    """The dropdown under the title of an entry's MyST page: its codes, its dependency
+    graph, and the links to its place in the graph of its area and in the atlas."""
+    codes = classified(t, stem, lambda c: f"[{c} {markdown(t.title(c))}]({SITE_URL}{url(c)})")
+    links = shown(lambda text: f"[{text}]({depgraph.graph_url(stem)})",
+                  lambda text: f"[{text}]({SITE_URL}/atlas/#entry={stem})")
+    # A backslash at the end of a line breaks it (a hard line break of CommonMark).
+    return "\n".join([f"::::{{dropdown}} {INFO}", "\\\n".join(codes), "",
+                      f":::{{iframe}} {depgraph.embed_url(stem)}", ":width: 100%",
+                      f":title: Dependency graph of {t.entries[stem]['title']}", ":::", "",
+                      links, "::::"])
 
 
-def place_html(t, stem):
-    """An entry's place in the tree, for its page on the LaTeX site
-    (latex/tools/postprocess.py). Maths stays between \\( \\), for MathJax."""
-    def link(c):
-        if c is None:
-            return '<a href="/">ModernMath</a>'
-        return f'<a href="{url(c)}">{esc(c)} {tex(t.title(c))}</a>'
-    body = place(t, stem, link, lambda text: f'<a href="{BASE}#entry={esc(stem)}">{text}</a>',
-                 lambda text: f'<a href="/atlas/#entry={esc(stem)}">{text}</a>')
-    return f'<p class="msc-path"><b>{PLACE}</b> {body}</p>'
+def crumbs_html(t, stem):
+    """The breadcrumb of an entry for the LaTeX site, with the link to its page in the MyST
+    version, which has the same text and is the one that search engines show."""
+    def link(c, text):
+        return f'<a href="/">{text}</a>' if c is None else f'<a href="{url(c)}">{tex(t.title(c))}</a>'
+    return (f'<p class="msc-path mm-crumbs">{crumbs(t, stem, link)} · '
+            f'<a href="{esc(t.entries[stem]["url"])}">MyST version of this entry</a></p>')
+
+
+def entry_info_html(t, stem):
+    """The same dropdown, for under the breadcrumb of an entry's LaTeX page."""
+    codes = "<br>".join(classified(
+        t, stem, lambda c: f'<a href="{url(c)}">{esc(c)} {tex(t.title(c))}</a>'))
+    links = shown(lambda text: f'<a href="{esc(depgraph.graph_url(stem, base=".."))}">{text}</a>',
+                  lambda text: f'<a href="/atlas/#entry={esc(stem)}">{text}</a>')
+    return (f'<details class="mm-entry-info"><summary>{INFO}</summary><p>{codes}</p>'
+            f'<iframe src="{esc(depgraph.embed_url(stem, base=".."))}" loading="lazy" '
+            f'title="Dependency graph of {esc(t.entries[stem]["title"])}" '
+            'style="width:100%;height:32rem;border:1px solid #d6dbe0;border-radius:6px"></iframe>'
+            f'<p>{links}</p></details>')
 
 
 # ---------------------------------------------------------------------------- writing
@@ -535,17 +602,19 @@ def main(argv):
     (out / "data").mkdir(parents=True)
     t = Tree()
     msc.write(out / "data", t.nodes, t.forms_list, t.tree, t.crossref)
-    (out / "data" / "msc.json").write_text(json.dumps(compact(t), ensure_ascii=False, separators=(",", ":")))
+    (out / "data" / "msc.json").write_text(json.dumps(compact(t), ensure_ascii=False, separators=(",", ":")),
+                                           encoding="utf-8", newline="\n")
     shutil.copy(HERE / "msc.css", out / "msc.css")
-    viewer = (HERE / "viewer.html").read_text().replace("<!-- licence -->", LICENCE_HTML)
-    (out / "index.html").write_text(viewer)
+    viewer = (HERE / "viewer.html").read_text(encoding="utf-8").replace("<!-- licence -->", LICENCE_HTML)
+    (out / "index.html").write_text(viewer, encoding="utf-8", newline="\n")
     count = 0
     guided = guides(t)
+    lib = mathlib.read(t.classes)
     for code in t.node:
         if code == msc.ROOT or code in t.entries:  # the home page, and the entries' own pages
             continue
         (out / code).mkdir()
-        (out / code / "index.html").write_text(page(t, code, guided.get(code)))
+        (out / code / "index.html").write_text(page(t, code, guided.get(code), lib), encoding="utf-8", newline="\n")
         count += 1
     print(f"Wrote the pages of the tree of ModernMath: {count} classes of MSC2020 at /msc/<code>/, "
           f"the interactive tree and cross-reference graph at /msc/, and the data at /msc/data/")

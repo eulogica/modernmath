@@ -70,6 +70,11 @@ function without(k) {
 
 const deployed = (index, text) => ({ "index-v2.json": index, [index.text.file]: text });
 const statement = (S, label) => S.find(label).find((r) => r.id === label);
+/* A statement as readers name it now, as "Theorem 5.2": a new entry changes the numbers after it. */
+const numbered = (id) => {
+  const [, kind, number] = INDEX.statements.find((s) => s[0] === id);
+  return `${kind[0].toUpperCase()}${kind.slice(1)} ${number}`;
+};
 
 /* Which statement each proof text was given to, against the labels the text names. */
 function attribution(S) {
@@ -141,7 +146,7 @@ test("a page whose index is older than the site reads the new index and its text
     [FILE]: () => (deployedNow ? TEXT : 404),
   });
   await S.load();
-  const before = S.find("Theorem 32.47")[0];
+  const before = S.find(numbered("thm:cc-polish-subgroup-classification"))[0];
   assert.equal(before.id, "thm:cc-polish-subgroup-classification");
   deployedNow = true;                  // a deployment while the page is open
   await S.loadText();
@@ -252,8 +257,8 @@ test("no text is read until it is asked for", async () => {
 test("names, tags, labels, numbers, entries, areas and codes: found first, with or without the text", async () => {
   const area = INDEX.areas[3], entry = INDEX.entries.find((e) => !e[8]);
   const queries = {
-    "1041": "thm:cc-polish-subgroup-classification", "thm:cc-polish-subgroup-classification": "thm:cc-polish-subgroup-classification", "Theorem 32.47": "thm:cc-polish-subgroup-classification",
-    "9146": "def:map-relations", "def:map-relations": "def:map-relations", "Definition 36.1": "def:map-relations",
+    "1041": "thm:cc-polish-subgroup-classification", "thm:cc-polish-subgroup-classification": "thm:cc-polish-subgroup-classification", [numbered("thm:cc-polish-subgroup-classification")]: "thm:cc-polish-subgroup-classification",
+    "9146": "def:map-relations", "def:map-relations": "def:map-relations", [numbered("def:map-relations")]: "def:map-relations",
     [area[1]]: area[0], [entry[2]]: entry[0], "03E15": "03E15", "46B20": "46B20", "Borel": null, "K sigma": null,
   };
   const { S } = boot(deployed(INDEX, TEXT));
@@ -345,4 +350,30 @@ test("an insertion, a deletion and a reordering of equal length are each refused
     await S.loadText();
     assert.equal(S.status().text, "ready", what);
   }
+});
+
+test("typing errors and questions find what they mean, and say so", async () => {
+  const { S } = boot(deployed(INDEX, TEXT));
+  const queries = { "hopkins levitzky": /Hopkins/, "wederburn artin": /Wedderburn/, "what is a polish group": /Polish group/i,
+    "definition of amenabel group": /amenable/i, "krein millman": /Krein/ };
+  for (const read of [() => S.load(), () => S.loadText()]) {
+    await read();
+    for (const [q, title] of Object.entries(queries)) {
+      const rs = S.find(q);
+      assert.ok(rs.slice(0, 5).some((r) => title.test(r.title)), `${q}: ${rs.slice(0, 5).map((r) => r.title).join("; ")}`);
+    }
+  }
+  assert.equal(S.find("hopkins levitzky").query, "hopkins levitzki");
+  assert.equal(S.find("what is a polish group")[0].kind, "definition");
+  const start = Date.now();
+  S.find("hopkkins levitzzky theorrem");
+  assert.ok(Date.now() - start < 2000);
+});
+
+test("a query that finds something is never changed, and nonsense finds nothing", async () => {
+  const { S } = boot(deployed(INDEX, TEXT));
+  await S.loadText();
+  for (const q of ["compact group", "Theorem 32.47", "hopkins levitzki", "banach", "exact pointclasses"]) assert.equal(S.find(q).query, undefined, q);
+  for (const q of ["qqxyzzyqq", "9999999", "the", ""]) assert.equal(S.find(q).query, undefined, q);
+  assert.equal(S.find("qqxyzzyqq").length, 0);
 });

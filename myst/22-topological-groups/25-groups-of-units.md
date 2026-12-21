@@ -9,14 +9,7 @@ of the ring of adeles, is the classical example; the two agree when inversion is
 continuous for the induced topology, as in topological division rings and in the rings that Bourbaki calls Gelfand
 rings, whose group of units is moreover open. Applied to matrix rings, the
 construction gives the topological groups $\mathrm{GL}_n(R)$, and with them
-$\mathrm{SL}_n(R)$, for every commutative topological ring $R$. Most of these
-statements are formalised in Mathlib, in the files
-`Mathlib/Topology/Algebra/Constructions.lean` (Nicolò Cavalleri),
-`Mathlib/Topology/Algebra/Group/Units.lean` (Ruben Van de Velde and David
-Ledvinka), `Mathlib/Topology/Algebra/GroupWithZero.lean` (Yury
-Kudryashov), `Mathlib/Topology/Algebra/IsOpenUnits.lean` (Andrew Yang),
-`Mathlib/Analysis/Normed/Ring/Units.lean` (Heather Macbeth)
-and `Mathlib/Topology/Algebra/Group/Matrix.lean` (David Loeffler).
+$\mathrm{SL}_n(R)$, for every commutative topological ring $R$.
 Throughout, rings have an identity, which homomorphisms of rings preserve.
 
 :::{prf:definition} Topological monoids and the unit topology
@@ -414,3 +407,13 @@ of $\mathrm{GL}_n(\mathbb{R})$ and $\mathrm{SL}_n(\mathbb{R})$, by
 {prf:ref}`prop-general-linear-groups`(ii)
 and {prf:ref}`prop-special-linear-groups`(iii).
 :::
+
+% formalisation-note
+
+Most statements of this entry are formalised in Mathlib, in the files
+`Mathlib/Topology/Algebra/Constructions.lean` (Nicolò Cavalleri),
+`Mathlib/Topology/Algebra/Group/Units.lean` (Ruben Van de Velde and David
+Ledvinka), `Mathlib/Topology/Algebra/GroupWithZero.lean` (Yury
+Kudryashov), `Mathlib/Topology/Algebra/IsOpenUnits.lean` (Andrew Yang),
+`Mathlib/Analysis/Normed/Ring/Units.lean` (Heather Macbeth)
+and `Mathlib/Topology/Algebra/Group/Matrix.lean` (David Loeffler).

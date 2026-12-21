@@ -13,6 +13,7 @@ to the new address, keeping the #fragment:
   /<part>/latex/, graph, tags, ...   ->  the same page of /latex/
   /<part>/proof-tree/, /main/        ->  /proof-tree/, /proof-tree/main/
   a MyST page that moved to another part or was removed (legacy/moved-pages.tsv)
+  an anchor that left a page when its entry was split (legacy/split-pages.tsv)
 
 It also writes /404.html, which GitHub Pages shows for an address with no page.
 
@@ -20,6 +21,7 @@ Usage: python3 latex/tools/legacy_pages.py SITE    (the folder the workflow publ
 """
 
 import html
+import json
 import re
 import sys
 from pathlib import Path
@@ -61,7 +63,7 @@ def forward(path, target):
         f"<meta http-equiv=\"refresh\" content=\"0; url={t}\">"
         f"<script>{script}</script></head>"
         f"<body><p>This page is now part of ModernMath: <a href=\"{t}\">{t}</a>.</p></body></html>\n",
-        encoding="utf-8")
+        encoding="utf-8", newline="\n")
 
 
 def section_pages(site):
@@ -69,7 +71,7 @@ def section_pages(site):
     page of its own, a subsection is an anchor in the page of its section."""
     where = {}
     for f in sorted((site / "latex").glob("*.html")):
-        for label in re.findall(r'<h[1-6][^>]*\sid="(sec:[^"]+)"', f.read_text(errors="replace")):
+        for label in re.findall(r'<h[1-6][^>]*\sid="(sec:[^"]+)"', f.read_text(encoding="utf-8", errors="replace")):
             where.setdefault(label, f.name)
     return where
 
@@ -88,7 +90,7 @@ def merged_labels():
     merged = {}
     table = ROOT / "legacy" / "merged-labels.tsv"
     if table.exists():
-        for line in table.read_text().splitlines():
+        for line in table.read_text(encoding="utf-8").splitlines():
             if line.startswith("#") or not line.strip():
                 continue
             old, new = line.split("\t")[:2]
@@ -107,7 +109,7 @@ def ids_of(site, address):
     path = page_file(site, address)
     if not path.exists():
         return None
-    return set(re.findall(r'\sid="([^"]+)"', path.read_text(errors="replace")))
+    return set(re.findall(r'\sid="([^"]+)"', path.read_text(encoding="utf-8", errors="replace")))
 
 
 def settled(site, new, merged):
@@ -152,7 +154,7 @@ def moved_pages(site):
     merged = merged_labels()
     rules = {}
     if table.exists():
-        for line in table.read_text().splitlines():
+        for line in table.read_text(encoding="utf-8").splitlines():
             if line.startswith("#") or not line.strip():
                 continue
             old, new = line.split("\t")
@@ -161,6 +163,42 @@ def moved_pages(site):
     for old in rules:
         forward(page_file(site, old), settled(site, final_target(old, rules), merged))
     return len(rules)
+
+
+SPLIT = ('<script>document.addEventListener("DOMContentLoaded",function(){{'
+         'var h=decodeURIComponent(location.hash.slice(1));'
+         'if(h&&!document.getElementById(h))location.replace({target}+location.hash)}})</script>')
+
+
+def split_pages(site):
+    """Entries that were split: legacy/split-pages.tsv gives a page that still exists and
+    the page that now holds part of what it held. A visit to the first page whose
+    #fragment is not on it goes on to the second, keeping the fragment, so that links to
+    the statements that moved keep working. The script only reads the page and changes
+    the address, never the page itself, so the MyST pages still hydrate."""
+    table = ROOT / "legacy" / "split-pages.tsv"
+    count = 0
+    if not table.exists():
+        return count
+    for line in table.read_text(encoding="utf-8").splitlines():
+        if line.startswith("#") or not line.strip():
+            continue
+        old, new = line.split("\t")
+        path = page_file(site, old)
+        if not path.exists():
+            continue
+        if not new.endswith((".html", "/")):
+            new += "/"
+        script = SPLIT.format(target=json.dumps(new))
+        text = path.read_text(encoding="utf-8")
+        if script in text:
+            continue
+        head = text.find("</head>")
+        if head < 0:
+            continue
+        path.write_text(text[:head] + script + text[head:], encoding="utf-8", newline="\n")
+        count += 1
+    return count
 
 
 NOT_FOUND = """<!DOCTYPE html>
@@ -191,18 +229,19 @@ wikis now name the same items in the LaTeX version.</p>
 
 def main(site):
     if not (site / "404.html").exists():
-        (site / "404.html").write_text(NOT_FOUND)
+        (site / "404.html").write_text(NOT_FOUND, encoding="utf-8", newline="\n")
     written = moved_pages(site)
+    print(f"Sent the anchors that left {split_pages(site)} split pages on to their new pages")
     where = section_pages(site)
     in_sources = {l for f in (ROOT / "latex" / "entries").rglob("*.tex")
-                  for l in re.findall(r"\\label\{([^}]+)\}", f.read_text())}
+                  for l in re.findall(r"\\label\{([^}]+)\}", f.read_text(encoding="utf-8"))}
     lost = []
     for table in sorted((ROOT / "legacy").glob("*.tsv")):
-        if table.name in ("moved-pages.tsv", "merged-labels.tsv"):
+        if table.name in ("moved-pages.tsv", "merged-labels.tsv", "split-pages.tsv"):
             continue
         part = table.stem
         base = site / part
-        for line in table.read_text().splitlines():
+        for line in table.read_text(encoding="utf-8").splitlines():
             if line.startswith("#") or not line.strip():
                 continue
             old_tag, new_tag, old_label, new_label = line.split("\t")

@@ -1,3 +1,7 @@
+---
+description: "Amenable groups and amenable equivalence relations: every hyperfinite equivalence relation is amenable, the free group F₂ is not amenable, and so E∞ is not hyperfinite."
+---
+
 (sec-amenable-relations)=
 # Amenable groups and amenable equivalence relations
 

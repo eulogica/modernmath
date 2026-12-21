@@ -1,3 +1,7 @@
+---
+description: "C*-algebras of type I and Glimm's theorem: for separable C*-algebras the usual definitions of type I are all equivalent, and an algebra that is not of type I has no reasonable parametrisation of its representations."
+---
+
 (sec-type-i-cstar-algebras)=
 # Type I C*-algebras and Glimm's theorem
 

@@ -1,23 +1,46 @@
 ---
-description: "Profinite groups as inverse limits of finite groups: compact totally disconnected groups, open normal subgroups, profinite completions and free profinite groups."
+description: "Profinite groups are inverse limits of finite groups: definition, the p-adic integers, Galois groups, profinite completions and free profinite groups."
 ---
 
 (sec-profinite)=
 # Profinite groups
 
-A profinite group is an inverse limit of finite discrete groups
-({prf:ref}`def-inverse-limit`). Its elements are compatible families of
-elements in the finite groups. For a prime $p$, a $p$-adic integer specifies a
-residue modulo each power of $p$, with each residue reducing to the previous
-one ({prf:ref}`ex-p-adic-integers`). Profinite groups are precisely the
-compact Hausdorff totally disconnected groups. They include the $p$-adic
-integers, the completions of residually finite groups in their profinite
-topology, and the Galois groups of infinite Galois
+A *profinite group* is a topological group that is an inverse limit of finite groups
+with the discrete topology ({prf:ref}`def-inverse-limit` and
+{prf:ref}`def-profinite-group`). Its elements are the
+compatible families of elements of these finite groups. Equivalently, it is a compact
+Hausdorff group that is totally disconnected ({prf:ref}`thm-profinite-characterisation`).
+
+For example, a $p$-adic integer is a family of residues modulo $p,p^2,p^3,\dots$ in
+which each residue reduces to the previous one, and two families are added term by
+term ({prf:ref}`ex-p-adic-integers`). Every integer gives such a family: for $p=2$, the
+integer $-1$ is the family of the residues $1,3,7,15,\dots$ modulo $2,4,8,16,\dots$.
+
+This entry contains:
+
+- {prf:ref}`def-profinite-group`: profinite groups and pro-$p$ groups;
+- {prf:ref}`thm-profinite-characterisation`: the characterisation by compactness and
+  total disconnectedness;
+- {prf:ref}`prop-profinite-subgroups`, {prf:ref}`prop-profinite-closed-intersection` and
+  {prf:ref}`cor-profinite-closed-normal-intersection`: open and closed subgroups, and
+  quotients;
+- {prf:ref}`ex-p-adic-integers`: the $p$-adic integers and the group
+  $\widehat{\mathbb{Z}}$;
+- {prf:ref}`prop-profinite-completion`: completions of residually finite groups;
+- {prf:ref}`thm-galois-profinite`: Galois groups and the Galois correspondence;
+- {prf:ref}`rem-profinite-polish`: the profinite groups that are Polish;
+- [](#sec-free-profinite-groups): also the completions of free groups, the Schreier
+  formula and Frattini covers;
+- [](#sec-relative-pro-p-completions): completions that keep a finite quotient of the
+  group;
+- [](#sec-fibre-products-finite-perfect): subgroups of free profinite groups obtained
+  from a finite perfect group;
+- [](#sec-nonindicable-subgroup): the example given by the alternating group $A_5$.
+
+Profinite groups include the completions of residually finite groups in
+their profinite topology and the Galois groups of infinite Galois
 extensions, whose closed subgroups correspond to the intermediate fields. Every
-closed subgroup of a profinite group is an intersection of open subgroups, a
-statement formalised in Mathlib, in the file
-`Mathlib/Topology/Algebra/ClopenNhdofOne.lean` (Nailin Guan, Yi Song,
-Xuchun Li and Bryan Wang).
+closed subgroup of a profinite group is an intersection of open subgroups.
 
 The last four subsections treat free profinite groups and the abstract finitely
 generated subgroups that they contain. Their main results come from a preprint of
@@ -1336,3 +1359,10 @@ finite abelian quotients, which are then not continuous for the topology induced
 closure, and $K$ is a quotient of the profinite completion of $H$ but not that completion
 (Section 5 of {cite}`LupiniNonindicable2026`).
 :::
+
+% formalisation-note
+
+That every closed subgroup of a profinite group is an intersection of open
+subgroups is formalised in Mathlib, in the file
+`Mathlib/Topology/Algebra/ClopenNhdofOne.lean` (Nailin Guan, Yi Song,
+Xuchun Li and Bryan Wang).

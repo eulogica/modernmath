@@ -1,18 +1,35 @@
 ---
-description: "Continuous unitary representations into the unitary group of a Hilbert space: irreducibility, group C*-algebras, the unitary dual and Fell topology."
+description: "The unitary group U(n) of unitary matrices and U(H) of a Hilbert space, unitary representations of topological groups, and the unitary dual."
 ---
 
 (sec-unitary-duals)=
 # Unitary groups, representations and the unitary dual
 
-The unitary group $U(H)$ consists of the surjective linear maps of a complex
-Hilbert space $H$ that preserve its inner product, with composition as the
-group operation. In finite dimension this is the group $U(n)$ of unitary
-matrices. A unitary representation of a topological group is a group
-homomorphism into $U(H)$ that is continuous for the strong operator topology
-({prf:ref}`def-unitary-representation`). For separable $H$, this topology
-is discussed among the examples in the entry on Polish groups
-([](#sec-polish-groups)).
+For $n\geq1$, the *unitary group* $U(n)$ is the group of unitary $n\times n$
+matrices: the complex matrices $u$ with $u^*u=uu^*=1$, where $u^*$ is the conjugate
+transpose of $u$, under matrix multiplication. These are the matrices of the linear
+maps of $\mathbb{C}^n$ that preserve its inner product, and $U(1)$ is the circle
+group.
+
+More generally, the unitary group $U(H)$ of a complex Hilbert space $H$ consists of
+the surjective linear maps of $H$ to itself that preserve its inner product, with
+composition as the group operation. A *unitary representation* of a topological group
+on $H$ is a homomorphism from the group to $U(H)$ that is continuous for the strong
+operator topology ({prf:ref}`def-unitary-representation`). For example, integers
+$k_1,\dots,k_n$ give the unitary representation
+$z\mapsto\operatorname{diag}(z^{k_1},\dots,z^{k_n})$ of the circle group on
+$\mathbb{C}^n$. The strong operator topology on $U(H)$ is discussed among the
+examples in the entry on Polish groups ([](#sec-polish-groups)).
+
+This entry contains:
+
+- {prf:ref}`def-unitary-representation`: unitary representations, irreducibility and
+  equivalence;
+- {prf:ref}`def-group-cstar-algebra`: the group C*-algebra;
+- {prf:ref}`thm-unitary-dual`: the unitary dual and the Fell topology;
+- {prf:ref}`thm-frobenius-reciprocity`: Frobenius reciprocity for induced
+  representations;
+- {prf:ref}`thm-dual-products`: the dual of a product of groups.
 
 A unitary representation of a locally compact group is the same thing as a
 nondegenerate representation of its group C*-algebra. The dual of the group, the

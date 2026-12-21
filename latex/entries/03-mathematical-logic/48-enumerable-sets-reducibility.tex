@@ -1,0 +1,728 @@
+\section{Enumerable sets and many-one reducibility}\label{sec:enumerable-sets}
+
+A set is computable if a computable function decides membership in it, and enumerable
+if it is the domain of a partial recursive function: for its elements a computation
+stops, for other elements it does not (Definitions~\ref{def:computable-set}
+and~\ref{def:enumerable-set}). After closure properties of the two classes
+(Propositions~\ref{prop:computable-set-closure}, \ref{prop:merging-partial-functions}
+and~\ref{prop:enumerable-set-closure}), the entry proves that a nonempty set is
+enumerable if and only if a computable function lists its elements
+(Theorem~\ref{thm:enumerable-characterisation}), and that a set is computable if and
+only if the set and its complement are enumerable
+(Theorem~\ref{thm:post-complementation}). The basic negative results are Rice's
+theorem, by which no nontrivial property of partial recursive functions can be decided
+from their indices (Theorem~\ref{thm:rice}), and the undecidability of the halting
+problem (Theorem~\ref{thm:halting-problem}). Many-one reducibility compares decision
+problems: $A$ is reducible to $B$ if a computable function translates questions about
+$A$ into questions about $B$ (Definition~\ref{def:many-one-reducibility}). Its basic
+properties are in Propositions~\ref{prop:many-one-preorder},
+\ref{prop:many-one-preserves} and~\ref{prop:many-one-bijection}. The halting problem
+is the largest enumerable set in this comparison
+(Proposition~\ref{prop:halting-complete}). Every subset of a nonempty encoded set is
+equivalent to a set of natural numbers
+(Proposition~\ref{prop:many-one-natural-numbers}), the disjoint union of two sets is
+their least upper bound (Definition~\ref{def:many-one-join},
+Proposition~\ref{prop:many-one-join}), and so the many-one degrees form an upper
+semilattice (Definition~\ref{def:many-one-degree},
+Theorem~\ref{thm:many-one-semilattice}), whose smallest elements are described in
+Proposition~\ref{prop:many-one-computable-degrees}.
+
+In this entry $X$, $Y$ and $Z$ are encoded sets with codings
+$x\mapsto\ulcorner x\urcorner$ (Definition~\ref{def:primitive-recursive}), for
+instance $\mathbb{N}=\{0,1,2,\dots\}$, $\mathbb{N}^n$ or the set of finite sequences
+of natural numbers. The notions of partial recursive and computable functions between
+encoded sets are those of Definitions~\ref{def:partial-recursive}
+and~\ref{def:computable-function}, $f\colon\subseteq X\to Y$ is a partial function
+from $X$ to $Y$, $f(x)\downarrow$ means that $f(x)$ is defined, $f(x)\uparrow$ that it
+is not, and $a\simeq b$ means that $a$ and $b$ are both undefined or both defined and
+equal. The partial recursive function with index $e$ is $\varphi_e$
+(Definition~\ref{def:recursive-index}), and $\varphi_{e,s}(x)$ is its value at $x$
+computed by stage $s$ (Definition~\ref{def:stage-evaluation}). The characteristic
+function of $A\subseteq X$ is $\chi_A\colon X\to\mathbb{N}$, with $\chi_A(x)=1$ for
+$x\in A$ and $\chi_A(x)=0$ for $x\notin A$. A subset $R$ of a product
+$X_1\times\dots\times X_n$ is also called a relation.
+
+\begin{definition}[Computable set]\label{def:computable-set}
+\uses{def:primitive-recursive, def:computable-function}
+Let $X$ be an encoded set. A set $A\subseteq X$ is \emph{computable}, or
+\emph{recursive}, or \emph{decidable}, if its characteristic function
+$\chi_A\colon X\to\mathbb{N}$ is computable.
+\end{definition}
+
+\begin{definition}[Enumerable set]\label{def:enumerable-set}
+\uses{def:primitive-recursive, def:partial-recursive, def:recursive-index, def:stage-evaluation}
+Let $X$ be an encoded set. A set $A\subseteq X$ is \emph{enumerable} if it is the
+domain of a partial recursive function $f\colon\subseteq X\to\mathbb{N}$
+\cite[Definition~II.1.9]{Odifreddi1989}. Such sets are also called \emph{recursively
+enumerable} or \emph{computably enumerable}. For $e,s\in\mathbb{N}$ let
+\[
+W_e=\{x\in\mathbb{N}:\varphi_e(x)\downarrow\},\qquad
+W_{e,s}=\{x\in\mathbb{N}:\varphi_{e,s}(x)\downarrow\}.
+\]
+\end{definition}
+
+The name \emph{enumerable} is explained by
+Theorem~\ref{thm:enumerable-characterisation}: the elements of such a set can be
+listed by an algorithm. The sets $W_{e,s}$ are finite, they increase with $s$, and
+their union over all $s$ is $W_e$ (compare
+Proposition~\ref{prop:stage-evaluation-basic}).
+
+\begin{proposition}[Computable sets]\label{prop:computable-set-closure}
+\uses{def:primitive-recursive, def:computable-function, def:computable-set}
+Let $X$ and $Y$ be encoded sets and let $A,B\subseteq X$ be computable.
+\begin{enumerate}
+\item Every primitive recursive subset of $X$ is computable. In particular
+  $\emptyset$, $X$ and the finite subsets of $X$ are computable.
+\item The sets $X\setminus A$, $A\cap B$ and $A\cup B$ are computable.
+\item If $h\colon Y\to X$ is computable, then $h^{-1}(A)=\{y\in Y:h(y)\in A\}$ is
+  computable.
+\item If $g,h\colon X\to Y$ are computable, then so is the function with value $g(x)$
+  if $x\in A$ and $h(x)$ if $x\notin A$.
+\item Let $R\subseteq\mathbb{N}\times X$ be computable, and suppose that for every
+  $x\in X$ there is an $n\in\mathbb{N}$ with $(n,x)\in R$. The function that maps
+  $x\in X$ to the least $n$ with $(n,x)\in R$ is computable.
+\end{enumerate}
+For sets of natural numbers, (2) and (3) are \cite[Corollary~II.1.22]{Odifreddi1989}.
+\end{proposition}
+
+\begin{proof}
+\uses{prop:primitive-recursive-closure, prop:primitive-recursive-encoded,
+  prop:partial-recursive-closure}
+(1) The characteristic function of a primitive recursive subset of $X$ is primitive
+recursive, so it is computable by Proposition~\ref{prop:partial-recursive-closure}(1).
+For $a\in X$ the set $\{a\}=\{x\in X:x=a\}$ is primitive recursive, and so are finite
+unions of such sets, $X$ and $\emptyset=X\setminus X$, by
+Proposition~\ref{prop:primitive-recursive-encoded}(3).
+
+(2) We have $\chi_{X\setminus A}(x)=1\mathbin{\dot-}\chi_A(x)$,
+$\chi_{A\cap B}(x)=\min(\chi_A(x),\chi_B(x))$ and
+$\chi_{A\cup B}(x)=\max(\chi_A(x),\chi_B(x))$, and
+Proposition~\ref{prop:partial-recursive-closure}(2) applies.
+
+(3) The characteristic function is $\chi_A\circ h$.
+
+(4) Apply Proposition~\ref{prop:partial-recursive-closure}(4) with
+$c(x)=1\mathbin{\dot-}\chi_A(x)$.
+
+(5) The function is $x\mapsto\mu n\,(1\mathbin{\dot-}\chi_R(n,x)=0)$. It is partial
+recursive by Proposition~\ref{prop:partial-recursive-closure}(6), and it is total by
+assumption.
+\end{proof}
+
+\begin{proposition}[Merging two partial functions]\label{prop:merging-partial-functions}
+\uses{def:partial-recursive}
+Let $X$ and $Y$ be encoded sets and let $f,g\colon\subseteq X\to Y$ be partial
+recursive.
+\begin{enumerate}
+\item There is a partial recursive function $k\colon\subseteq X\to Y$ with
+  $\operatorname{dom}(k)=\operatorname{dom}(f)\cup\operatorname{dom}(g)$ such that for
+  every $x\in\operatorname{dom}(k)$ either $f(x)\downarrow$ and $k(x)=f(x)$, or
+  $g(x)\downarrow$ and $k(x)=g(x)$.
+\item Suppose that $f(x)=g(x)$ for all
+  $x\in\operatorname{dom}(f)\cap\operatorname{dom}(g)$. The partial function with
+  domain $\operatorname{dom}(f)\cup\operatorname{dom}(g)$ that extends $f$ and $g$ is
+  partial recursive.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{def:stage-evaluation, prop:primitive-recursive-encoded, prop:standard-codings-products,
+  prop:partial-recursive-closure, thm:index-existence, prop:stage-evaluation-basic,
+  thm:stage-evaluation-primitive-recursive}
+(1) By Theorem~\ref{thm:index-existence} there are $a,b\in\mathbb{N}$ with
+$\varphi_a(\ulcorner x\urcorner)\simeq\ulcorner f(x)\urcorner$ and
+$\varphi_b(\ulcorner x\urcorner)\simeq\ulcorner g(x)\urcorner$ for all $x\in X$. For
+$s\in\mathbb{N}$ and $x\in X$ let $h(s,x)\in\mathbb{N}_\uparrow$ be
+$\varphi_{a,s}(\ulcorner x\urcorner)$ if
+$\varphi_{a,s}(\ulcorner x\urcorner)\downarrow$, and
+$\varphi_{b,s}(\ulcorner x\urcorner)$ otherwise. The function
+$h\colon\mathbb{N}\times X\to\mathbb{N}_\uparrow$ is primitive recursive by
+Theorem~\ref{thm:stage-evaluation-primitive-recursive} and
+Proposition~\ref{prop:primitive-recursive-encoded}(3). Let
+$k'\colon\subseteq X\to\mathbb{N}$ be the partial function with $k'(x)=h(s,x)$ for the
+least $s$ with $h(s,x)\neq{\uparrow}$, and $k'(x)\uparrow$ if there is no such $s$. It
+is partial recursive by Proposition~\ref{prop:partial-recursive-closure}(7). By
+Proposition~\ref{prop:stage-evaluation-basic}(3), $k'(x)\downarrow$ if and only if
+$f(x)\downarrow$ or $g(x)\downarrow$, and in this case $k'(x)$ is
+$\ulcorner f(x)\urcorner$ with $f(x)\downarrow$, or $\ulcorner g(x)\urcorner$ with
+$g(x)\downarrow$. Let $k(x)$ be the element of $Y$ with code $k'(x)$. As
+$\ulcorner k(x)\urcorner\simeq k'(x)$, the partial function $k$ is partial recursive.
+
+(2) Under this assumption the function $k$ of (1) extends $f$ and $g$.
+\end{proof}
+
+The function $k$ is computed by running the computations of $f(x)$ and of $g(x)$ side
+by side until one of them stops. If one first computed $f(x)$ and then $g(x)$, the
+second computation would never begin when $f(x)\uparrow$.
+
+\begin{proposition}[Enumerable sets]\label{prop:enumerable-set-closure}
+\uses{def:partial-recursive, def:recursive-index, def:computable-set, def:enumerable-set}
+Let $X$ and $Y$ be encoded sets.
+\begin{enumerate}
+\item The domain of every partial recursive function $f\colon\subseteq X\to Y$ is
+  enumerable.
+\item Every computable subset of $X$ is enumerable.
+\item A set $A\subseteq X$ is enumerable if and only if there is an $e\in\mathbb{N}$
+  with $A=\{x\in X:\ulcorner x\urcorner\in W_e\}$. In particular the enumerable
+  subsets of $\mathbb{N}$ are the sets $W_e$, $e\in\mathbb{N}$.
+\item The set $\{(e,x)\in\mathbb{N}^2:x\in W_e\}$ is enumerable.
+\item If $A\subseteq X$ is enumerable and $h\colon\subseteq Y\to X$ is partial
+  recursive, then the set of all $y\in Y$ with $h(y)\downarrow$ and $h(y)\in A$ is
+  enumerable.
+\item If $A,B\subseteq X$ are enumerable, so are $A\cap B$ and $A\cup B$.
+\end{enumerate}
+For sets of natural numbers, (5) and (6) are
+\cite[Proposition~II.1.21]{Odifreddi1989}.
+\end{proposition}
+
+\begin{proof}
+\uses{prop:primitive-recursive-encoded, prop:partial-recursive-closure, thm:index-existence,
+  thm:universal-function, prop:partial-recursive-cases, prop:merging-partial-functions}
+(1) The domain of $f$ is the domain of the partial recursive function
+$x\mapsto\ulcorner f(x)\urcorner$ from $X$ to $\mathbb{N}$.
+
+(2) Let $A\subseteq X$ be computable. The partial function with value $0$ if
+$1\mathbin{\dot-}\chi_A(x)=0$ and undefined otherwise is partial recursive, by
+Proposition~\ref{prop:partial-recursive-closure}(1) and
+Proposition~\ref{prop:partial-recursive-cases}. Its domain is $A$.
+
+(3) If $A$ is the domain of $f\colon\subseteq X\to\mathbb{N}$, there is an $e$ with
+$\varphi_e(\ulcorner x\urcorner)\simeq f(x)$ for all $x\in X$, by
+Theorem~\ref{thm:index-existence}(2). Conversely,
+$x\mapsto\varphi_e(\ulcorner x\urcorner)$ is partial recursive by
+Theorem~\ref{thm:index-existence}(1) and its domain is
+$\{x\in X:\ulcorner x\urcorner\in W_e\}$.
+
+(4) This is the domain of the partial function $(e,x)\mapsto\varphi_e(x)$, which is
+partial recursive by Theorem~\ref{thm:universal-function}(2).
+
+(5) If $A$ is the domain of $f$, the set is the domain of $y\mapsto f(h(y))$.
+
+(6) Let $A$ and $B$ be the domains of $f,g\colon\subseteq X\to\mathbb{N}$. The set
+$A\cap B$ is the domain of $x\mapsto f(x)+g(x)$, and $A\cup B$ is the domain of the
+function given by Proposition~\ref{prop:merging-partial-functions}(1).
+\end{proof}
+
+\begin{theorem}[Characterisation of enumerable sets]\label{thm:enumerable-characterisation}
+\uses{def:primitive-recursive, def:partial-recursive, def:enumerable-set}
+Let $X$ be an encoded set and let $A\subseteq X$. The following conditions are
+equivalent.
+\begin{enumerate}
+\item $A$ is enumerable.
+\item There is a primitive recursive relation $R\subseteq\mathbb{N}\times X$ such that
+  $A=\{x\in X:(n,x)\in R\text{ for some }n\in\mathbb{N}\}$.
+\item There is an enumerable relation $R\subseteq\mathbb{N}\times X$ such that
+  $A=\{x\in X:(n,x)\in R\text{ for some }n\in\mathbb{N}\}$.
+\item $A=\emptyset$, or there is a primitive recursive function
+  $h\colon\mathbb{N}\to X$ with $A=\{h(n):n\in\mathbb{N}\}$.
+\item There is a partial recursive function $h\colon\subseteq\mathbb{N}\to X$ with
+  $A=\{h(n):n\in\operatorname{dom}(h)\}$.
+\end{enumerate}
+For $X=\mathbb{N}$ the equivalence of (1), (4) and (5), and of (2) with a computable
+relation $R$, is \cite[Theorem~11.4.2]{Avigad2023}. That of (1), (4) and (5), with a
+computable function $h$ in (4), is \cite[Theorem~II.1.16]{Odifreddi1989}, where it is
+attributed to Kleene; see also \cite[Theorem~2.1.10]{Soare2016}.
+\end{theorem}
+
+\begin{proof}
+\uses{prop:primitive-recursive-closure, prop:primitive-recursive-encoded,
+  prop:standard-codings-products, prop:partial-recursive-closure, thm:index-existence,
+  prop:stage-evaluation-basic, thm:stage-evaluation-primitive-recursive,
+  prop:computable-set-closure, prop:enumerable-set-closure}
+(1) implies (2). By Proposition~\ref{prop:enumerable-set-closure}(3) there is an $e$
+with $A=\{x\in X:\varphi_e(\ulcorner x\urcorner)\downarrow\}$. Let $R$ be the set of
+all $(s,x)$ with $\varphi_{e,s}(\ulcorner x\urcorner)\downarrow$. It is primitive
+recursive by Theorem~\ref{thm:stage-evaluation-primitive-recursive}, and $x\in A$ if
+and only if $(s,x)\in R$ for some $s$, by
+Proposition~\ref{prop:stage-evaluation-basic}(3).
+
+(2) implies (3), since primitive recursive relations are computable
+(Proposition~\ref{prop:computable-set-closure}(1)) and computable relations are
+enumerable (Proposition~\ref{prop:enumerable-set-closure}(2)).
+
+(3) implies (4). Let $R$ be as in (3) and let $A\neq\emptyset$, say $a\in A$. The
+implication from (1) to (2) for the encoded set $\mathbb{N}\times X$ and its subset
+$R$ gives a primitive recursive relation
+$Q\subseteq\mathbb{N}\times(\mathbb{N}\times X)$ such that $(n,x)\in R$ if and only if
+$(s,(n,x))\in Q$ for some $s$. For $m\in\mathbb{N}$ let $s=(m)_0$, $n=((m)_1)_0$ and
+$i=((m)_1)_1$. Let $h(m)=x$ if $i$ is the code of an element $x\in X$ and
+$(s,(n,x))\in Q$, and let $h(m)=a$ otherwise. The function $h$ is primitive recursive:
+the function $\mathbb{N}\to X_\uparrow$ that maps $i=\ulcorner x\urcorner$ to $x$ and
+the other numbers to $\uparrow$ is primitive recursive, and functions on
+$\mathbb{N}^2\times X_\uparrow$ can be defined by cases
+(Proposition~\ref{prop:standard-codings-products}(3) and
+Proposition~\ref{prop:primitive-recursive-encoded}(3)). All values of $h$ belong to
+$A$. If $x\in A$, there are $n$ and $s$ with $(s,(n,x))\in Q$, and $h(\langle
+s,\langle n,\ulcorner x\urcorner\rangle\rangle)=x$.
+
+(4) implies (5), since $\emptyset$ is the set of values of the function with empty
+domain, and primitive recursive functions are partial recursive
+(Proposition~\ref{prop:partial-recursive-closure}(1)).
+
+(5) implies (1). By Theorem~\ref{thm:index-existence}(2) there is an $e$ with
+$\varphi_e(n)\simeq\ulcorner h(n)\urcorner$ for all $n\in\mathbb{N}$. By
+Proposition~\ref{prop:stage-evaluation-basic}(3), $x\in A$ if and only if there is an
+$m\in\mathbb{N}$ with $\varphi_{e,(m)_0}((m)_1)=\ulcorner x\urcorner$. Let $Q$ be the
+set of all $(m,x)\in\mathbb{N}\times X$ with this property. It is primitive recursive
+by Theorem~\ref{thm:stage-evaluation-primitive-recursive}. So
+$x\mapsto\mu m\,(1\mathbin{\dot-}\chi_Q(m,x)=0)$ is a partial recursive function, by
+Proposition~\ref{prop:partial-recursive-closure}(6), and its domain is $A$.
+\end{proof}
+
+\begin{corollary}[Images]\label{cor:enumerable-image}
+\uses{def:partial-recursive, def:enumerable-set}
+Let $X$ and $Y$ be encoded sets, let $f\colon\subseteq X\to Y$ be partial recursive
+and let $A\subseteq X$ be enumerable. The set $f(A)=\{f(x):x\in A,\ f(x)\downarrow\}$
+is enumerable. In particular, if $R\subseteq Y\times X$ is enumerable, then the
+projection $\{x\in X:(y,x)\in R\text{ for some }y\in Y\}$ is enumerable. For sets and
+relations of natural numbers the first claim is \cite[Proposition~II.1.21]{Odifreddi1989}
+and the second is \cite[Corollary~2.1.6]{Soare2016}.
+\end{corollary}
+
+\begin{proof}
+\uses{prop:standard-codings-products, prop:partial-recursive-closure,
+  thm:enumerable-characterisation}
+By Theorem~\ref{thm:enumerable-characterisation} there is a partial recursive
+$h\colon\subseteq\mathbb{N}\to X$ whose set of values is $A$. The set of values of the
+partial recursive function $f\circ h$ is $f(A)$, so $f(A)$ is enumerable by the same
+theorem. The projection of $R$ is the image of $R$ under the primitive recursive
+function $(y,x)\mapsto x$.
+\end{proof}
+
+\begin{theorem}[Post's complementation theorem]\label{thm:post-complementation}
+\uses{def:computable-set, def:enumerable-set}
+Let $X$ be an encoded set. A set $A\subseteq X$ is computable if and only if $A$ and
+$X\setminus A$ are enumerable \cite[Theorem~II.1.19]{Odifreddi1989},
+\cite[Theorem~2.1.14]{Soare2016}.
+\end{theorem}
+
+\begin{proof}
+\uses{prop:partial-recursive-closure, prop:computable-set-closure,
+  prop:merging-partial-functions, prop:enumerable-set-closure}
+If $A$ is computable, then so is $X\setminus A$
+(Proposition~\ref{prop:computable-set-closure}(2)), and both are enumerable
+(Proposition~\ref{prop:enumerable-set-closure}(2)). Conversely, let $A$ be the domain
+of $f\colon\subseteq X\to\mathbb{N}$ and $X\setminus A$ the domain of
+$g\colon\subseteq X\to\mathbb{N}$, with $f$ and $g$ partial recursive. By composition
+with constant functions we can assume that $f(x)=1$ for all $x\in A$ and $g(x)=0$ for
+all $x\in X\setminus A$. The domains are disjoint and their union is $X$, so the
+function that extends $f$ and $g$ is $\chi_A$. It is partial recursive by
+Proposition~\ref{prop:merging-partial-functions}(2), and it is total. So $A$ is
+computable.
+\end{proof}
+
+\begin{theorem}[Rice's theorem]\label{thm:rice}
+\uses{def:partial-recursive, def:recursive-index, def:computable-set}
+\begin{enumerate}
+\item Let $\mathcal{C}$ be a set of partial functions $\mathbb{N}\to\mathbb{N}$ such
+  that the set $\{e\in\mathbb{N}:\varphi_e\in\mathcal{C}\}$ is computable. If
+  $\mathcal{C}$ contains one partial recursive function, then it contains all partial
+  recursive functions $\mathbb{N}\to\mathbb{N}$.
+\item Let $I\subseteq\mathbb{N}$ be an \emph{index set}, that is, a set such that for
+  all $a,b\in\mathbb{N}$ with $\varphi_a=\varphi_b$ we have $a\in I$ if and only if
+  $b\in I$. The set $I$ is computable if and only if $I=\emptyset$ or $I=\mathbb{N}$
+  \cite[Theorem~II.2.9]{Odifreddi1989}, \cite[Corollary~1.6.14]{Soare2016}.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{thm:index-existence, prop:partial-recursive-cases, thm:recursion-theorem,
+  prop:computable-set-closure}
+(1) Let $I=\{e\in\mathbb{N}:\varphi_e\in\mathcal{C}\}$, let $f\in\mathcal{C}$ be
+partial recursive and let $g\colon\subseteq\mathbb{N}\to\mathbb{N}$ be partial
+recursive. Let
+\[
+\psi(e,x)\simeq
+\begin{cases}
+g(x) & \text{if } e\in I,\\
+f(x) & \text{if } e\notin I.
+\end{cases}
+\]
+As $I$ is computable, $\psi\colon\subseteq\mathbb{N}^2\to\mathbb{N}$ is partial
+recursive, by Proposition~\ref{prop:partial-recursive-cases}. By
+Theorem~\ref{thm:recursion-theorem}(2) there is an $e$ with
+$\varphi_e(x)\simeq\psi(e,x)$ for all $x$. If $e\notin I$, then
+$\varphi_e=f\in\mathcal{C}$, so $e\in I$, a contradiction. Hence $e\in I$. Then
+$\varphi_e\in\mathcal{C}$ and $\varphi_e=g$, so $g\in\mathcal{C}$.
+
+(2) The sets $\emptyset$ and $\mathbb{N}$ are computable
+(Proposition~\ref{prop:computable-set-closure}(1)). Conversely, let $I$ be a
+computable index set with an element $a$, and let $\mathcal{C}=\{\varphi_e:e\in I\}$.
+If $\varphi_b\in\mathcal{C}$, then $\varphi_b=\varphi_e$ for some $e\in I$, so
+$b\in I$. Hence $\{e\in\mathbb{N}:\varphi_e\in\mathcal{C}\}=I$ is computable. As
+$\mathcal{C}$ contains $\varphi_a$, it contains every partial recursive function by
+(1). So $\varphi_b\in\mathcal{C}$ and $b\in I$ for every $b\in\mathbb{N}$
+(Theorem~\ref{thm:index-existence}(1)).
+\end{proof}
+
+For example, there is no algorithm that decides from an index $e$ whether $\varphi_e$
+is total, whether its domain is finite, or whether it is a given partial recursive
+function.
+
+\begin{theorem}[Halting problem]\label{thm:halting-problem}
+\uses{def:recursive-index, def:computable-set, def:enumerable-set}
+Let $x\in\mathbb{N}$. The set $H_x=\{e\in\mathbb{N}:\varphi_e(x)\downarrow\}$ is
+enumerable and not computable, and its complement $\mathbb{N}\setminus H_x$ is not
+enumerable.
+\end{theorem}
+
+\begin{proof}
+\uses{prop:partial-recursive-closure, thm:index-existence, thm:universal-function,
+  prop:enumerable-set-closure, thm:post-complementation, thm:rice}
+The partial function $e\mapsto\varphi_e(x)$ is partial recursive by
+Theorem~\ref{thm:universal-function}(2) and
+Proposition~\ref{prop:partial-recursive-closure}(2), and $H_x$ is its domain. So $H_x$
+is enumerable. The set $H_x$ is an index set. It contains $0$, as $\varphi_0$ is the
+constant function $0$. It does not contain the indices of the partial recursive
+function with empty domain, and such indices exist
+(Proposition~\ref{prop:partial-recursive-closure}(1) and
+Theorem~\ref{thm:index-existence}(2)). So $H_x$ is not computable, by
+Theorem~\ref{thm:rice}(2). If $\mathbb{N}\setminus H_x$ were enumerable, then $H_x$
+would be computable by Theorem~\ref{thm:post-complementation}.
+\end{proof}
+
+Theorem~\ref{thm:halting-problem} says that no algorithm decides, for a program $e$,
+whether its computation with the fixed input $x$ stops. Odifreddi calls the statement
+that the set of all pairs $(x,e)$ with $\varphi_e(x)\downarrow$ is enumerable and not
+computable the unsolvability of the halting problem, and attributes it to Turing
+\cite[Theorem~II.2.7]{Odifreddi1989}. This version, and the one with the input $x=e$,
+are in Proposition~\ref{prop:halting-complete}.
+
+\begin{definition}[Many-one and one-one reducibility]\label{def:many-one-reducibility}
+\uses{def:primitive-recursive, def:computable-function}
+Let $X$ and $Y$ be encoded sets, $A\subseteq X$ and $B\subseteq Y$.
+\begin{enumerate}
+\item $A$ is \emph{many-one reducible} to $B$, written $A\leq_mB$, if there is a
+  computable function $f\colon X\to Y$ such that for all $x\in X$
+  \[
+  x\in A\quad\text{if and only if}\quad f(x)\in B .
+  \]
+  Such an $f$ is called a \emph{reduction} of $A$ to $B$.
+\item $A$ is \emph{one-one reducible} to $B$, written $A\leq_1B$, if there is an
+  injective reduction of $A$ to $B$.
+\item $A$ and $B$ are \emph{many-one equivalent}, written $A\equiv_mB$, if $A\leq_mB$
+  and $B\leq_mA$, and \emph{one-one equivalent}, written $A\equiv_1B$, if $A\leq_1B$
+  and $B\leq_1A$.
+\end{enumerate}
+\end{definition}
+
+For sets of natural numbers these are \cite[Definitions~III.2.1
+and~III.7.1]{Odifreddi1989} and \cite[Definitions~1.6.8 and~1.6.9]{Soare2016}.
+Odifreddi attributes both notions to Post.
+
+\begin{proposition}\label{prop:many-one-preorder}
+\uses{def:many-one-reducibility}
+Let $X,Y,Z$ be encoded sets, $A\subseteq X$, $B\subseteq Y$ and $C\subseteq Z$.
+\begin{enumerate}
+\item $A\leq_mA$ and $A\leq_1A$.
+\item If $A\leq_mB$ and $B\leq_mC$, then $A\leq_mC$. If $A\leq_1B$ and $B\leq_1C$,
+  then $A\leq_1C$.
+\item If $A\leq_1B$, then $A\leq_mB$. If $A\equiv_1B$, then $A\equiv_mB$.
+\item On the set of all subsets of $X$ the relations $\equiv_m$ and $\equiv_1$ are
+  equivalence relations.
+\item If $A\equiv_mB$, then $A\leq_mC$ if and only if $B\leq_mC$, and $C\leq_mA$ if
+  and only if $C\leq_mB$. The same holds with $\equiv_1$ and $\leq_1$ in place of
+  $\equiv_m$ and $\leq_m$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:partial-recursive-closure}
+(1) The identity of $X$ is an injective reduction of $A$ to $A$.
+
+(2) If $f$ is a reduction of $A$ to $B$ and $g$ is a reduction of $B$ to $C$, then
+$g\circ f$ is computable (Proposition~\ref{prop:partial-recursive-closure}(2)), and
+$x\in A$ if and only if $f(x)\in B$, if and only if $g(f(x))\in C$. If $f$ and $g$ are
+injective, so is $g\circ f$.
+
+(3) This holds by definition.
+
+(4) Reflexivity is (1), symmetry holds by definition, and transitivity follows from
+(2).
+
+(5) If $A\leq_mC$, then $B\leq_mA\leq_mC$, and if $C\leq_mA$, then $C\leq_mA\leq_mB$.
+The converse implications follow by exchanging $A$ and $B$, and the proof for $\leq_1$
+is the same.
+\end{proof}
+
+\begin{proposition}\label{prop:many-one-preserves}
+\uses{def:computable-set, def:enumerable-set, def:many-one-reducibility}
+Let $X$ and $Y$ be encoded sets, and let $A\subseteq X$ and $B\subseteq Y$ be sets
+with $A\leq_mB$.
+\begin{enumerate}
+\item If $B$ is computable, then $A$ is computable.
+\item If $B$ is enumerable, then $A$ is enumerable.
+\item $X\setminus A\leq_mY\setminus B$, and if $A\leq_1B$, then
+  $X\setminus A\leq_1Y\setminus B$.
+\end{enumerate}
+For sets of natural numbers, (1) is \cite[Proposition~11.3.4]{Avigad2023}, (2) is
+\cite[Proposition~11.4.6]{Avigad2023}, and (3) is noted after
+\cite[Definition~1.6.8]{Soare2016}.
+\end{proposition}
+
+\begin{proof}
+\uses{prop:computable-set-closure, prop:enumerable-set-closure}
+Let $f$ be a reduction of $A$ to $B$, so that $A=f^{-1}(B)$. Then (1) is
+Proposition~\ref{prop:computable-set-closure}(3) and (2) is
+Proposition~\ref{prop:enumerable-set-closure}(5). For (3), $x\in X\setminus A$ if and
+only if $f(x)\in Y\setminus B$, so $f$ is also a reduction of $X\setminus A$ to
+$Y\setminus B$.
+\end{proof}
+
+Proposition~\ref{prop:many-one-preserves} is the usual way to prove that a set $B$ is
+not computable: one reduces to $B$ a set $A$ that is known not to be computable, such
+as a set $H_x$ of Theorem~\ref{thm:halting-problem}. The next statement says that all
+enumerable sets are reducible to the halting problem.
+
+\begin{proposition}[The halting problem is complete]\label{prop:halting-complete}
+\uses{def:recursive-index, def:computable-set, def:enumerable-set, def:many-one-reducibility}
+Let
+\[
+K=\{e\in\mathbb{N}:\varphi_e(e)\downarrow\},\quad
+K_0=\{(x,e)\in\mathbb{N}^2:\varphi_e(x)\downarrow\},\quad
+H_x=\{e\in\mathbb{N}:\varphi_e(x)\downarrow\}\text{ for } x\in\mathbb{N}.
+\]
+\begin{enumerate}
+\item If $X$ is an encoded set and $A\subseteq X$ is enumerable, then $A\leq_1K$,
+  $A\leq_1K_0$ and $A\leq_1H_x$ for every $x\in\mathbb{N}$.
+\item The sets $K$, $K_0$ and $H_x$, $x\in\mathbb{N}$, are enumerable, not computable,
+  and one-one equivalent to each other, and their complements are not enumerable.
+\item A subset $A$ of an encoded set is enumerable if and only if $A\leq_mK$.
+\end{enumerate}
+For sets of natural numbers, (1) for $K$ and $K_0$ is \cite[Theorem~2.4.2]{Soare2016},
+and (3) is \cite[Proposition~III.2.4]{Odifreddi1989}, attributed there to Post.
+\end{proposition}
+
+\begin{proof}
+\uses{prop:standard-codings-products, prop:partial-recursive-closure, thm:universal-function,
+  cor:smn-parameters, prop:enumerable-set-closure, thm:halting-problem, prop:many-one-preserves}
+(1) Let $A$ be the domain of the partial recursive function
+$f\colon\subseteq X\to\mathbb{N}$. The partial function $(x,y)\mapsto f(x)$ from
+$X\times\mathbb{N}$ to $\mathbb{N}$ is partial recursive. By
+Corollary~\ref{cor:smn-parameters}(1) there is an injective primitive recursive
+function $\sigma\colon X\to\mathbb{N}$ with $\varphi_{\sigma(x)}(y)\simeq f(x)$ for
+all $x\in X$ and $y\in\mathbb{N}$. If $x\in A$, then $\varphi_{\sigma(x)}$ is total.
+If $x\notin A$, then $\varphi_{\sigma(x)}$ has empty domain. So $\sigma$ is a
+reduction of $A$ to $K$ and to every $H_y$, and the injective function
+$x\mapsto(0,\sigma(x))$ is a reduction of $A$ to $K_0$.
+
+(2) The partial functions $e\mapsto\varphi_e(e)$ and $(x,e)\mapsto\varphi_e(x)$ are
+partial recursive by Theorem~\ref{thm:universal-function}(2) and
+Proposition~\ref{prop:partial-recursive-closure}(2), so $K$ and $K_0$ are enumerable.
+So are the sets $H_x$, by Theorem~\ref{thm:halting-problem}. By (1) all these sets are
+one-one reducible to each other. The set $H_0$ is not computable and its complement is
+not enumerable, by Theorem~\ref{thm:halting-problem}. As $H_0$ is reducible to each of
+the other sets, the same holds for them, by Proposition~\ref{prop:many-one-preserves}.
+
+(3) If $A$ is enumerable, then $A\leq_mK$ by (1). The converse is
+Proposition~\ref{prop:many-one-preserves}(2), as $K$ is enumerable by (2).
+\end{proof}
+
+For sets of natural numbers, the version of Proposition~\ref{prop:halting-complete}(3)
+with $\leq_1$ is remarked after \cite[Definition~III.7.1]{Odifreddi1989}.
+
+\begin{proposition}[Computable bijections]\label{prop:many-one-bijection}
+\uses{def:primitive-recursive, def:standard-codings, def:computable-function,
+  def:many-one-reducibility}
+Let $X$ and $Y$ be encoded sets.
+\begin{enumerate}
+\item Let $h\colon X\to Y$ be a bijection such that $h$ and $h^{-1}$ are computable.
+  For every $B\subseteq Y$ we have $h^{-1}(B)\equiv_1B$, and so $h^{-1}(B)\equiv_mB$.
+\item If the coding of $X$ is a bijection from $X$ to $\mathbb{N}$, then the coding
+  and its inverse are computable. This is the case for $X=\mathbb{N}^n$ with $n\geq1$,
+  for $X=\mathbb{N}\sqcup\mathbb{N}$ and for the set $X=\mathbb{N}^{<\mathbb{N}}$ of
+  finite sequences.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:pairing-function-basic, prop:primitive-recursive-encoded,
+  prop:finite-sequences-primitive-recursive, prop:partial-recursive-closure,
+  prop:many-one-preorder}
+(1) The injective function $h$ is a reduction of $h^{-1}(B)$ to $B$. For $y\in Y$ we
+have $y\in B$ if and only if $h^{-1}(y)\in h^{-1}(B)$, so $h^{-1}$ is an injective
+reduction of $B$ to $h^{-1}(B)$. The second statement follows from
+Proposition~\ref{prop:many-one-preorder}(3).
+
+(2) The coding $c\colon X\to\mathbb{N}$ is primitive recursive
+(Proposition~\ref{prop:primitive-recursive-encoded}(2)). Its inverse
+$c^{-1}\colon\mathbb{N}\to X$ is primitive recursive, because
+$\ulcorner c^{-1}(n)\urcorner=n$, that is, it is given by the identity of
+$\mathbb{N}$. Primitive recursive functions are computable
+(Proposition~\ref{prop:partial-recursive-closure}(1)). The coding of $\mathbb{N}^n$ is
+a bijection onto $\mathbb{N}$, as the pairing function is
+(Proposition~\ref{prop:pairing-function-basic}), the coding of
+$\mathbb{N}\sqcup\mathbb{N}$ maps one copy of $\mathbb{N}$ onto the even numbers and
+the other copy onto the odd numbers, and the coding of $\mathbb{N}^{<\mathbb{N}}$ is a
+bijection by Proposition~\ref{prop:finite-sequences-primitive-recursive}(1).
+\end{proof}
+
+\begin{proposition}[Transfer to natural numbers]\label{prop:many-one-natural-numbers}
+\uses{def:primitive-recursive, def:computable-function, def:many-one-reducibility}
+Let $X$ be a nonempty encoded set, let $x_0\in X$, and let $d\colon\mathbb{N}\to X$ be
+the function with $d(\ulcorner x\urcorner)=x$ for $x\in X$ and $d(n)=x_0$ for all
+other numbers $n$.
+\begin{enumerate}
+\item The function $d$ is computable, and $d^{-1}(A)\equiv_mA$ for every
+  $A\subseteq X$. So every subset of a nonempty encoded set is many-one equivalent to
+  a set of natural numbers.
+\item If $x_0\notin A$, then $d^{-1}(A)=\{\ulcorner x\urcorner:x\in A\}$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:primitive-recursive-encoded, prop:standard-codings-products,
+  prop:partial-recursive-closure}
+(1) By Proposition~\ref{prop:standard-codings-products}(3) the function
+$\mathbb{N}\to X_\uparrow$ that maps $\ulcorner x\urcorner$ to $x$ and the other
+numbers to $\uparrow$ is primitive recursive, and so is the function $X_\uparrow\to X$
+that is the identity on $X$ and maps $\uparrow$ to $x_0$. Their composite is $d$. So
+$d$ is computable, and it is a reduction of $d^{-1}(A)$ to $A$. The coding
+$x\mapsto\ulcorner x\urcorner$ is computable, and it is a reduction of $A$ to
+$d^{-1}(A)$, since $x\in A$ if and only if $d(\ulcorner x\urcorner)\in A$.
+
+(2) If $x_0\notin A$, then $d(n)\in A$ if and only if $n$ is the code of an element of
+$A$.
+\end{proof}
+
+\begin{definition}[Disjoint union of sets]\label{def:many-one-join}
+\uses{def:primitive-recursive, def:standard-codings}
+Let $X$ and $Y$ be encoded sets, $A\subseteq X$ and $B\subseteq Y$. The \emph{disjoint
+union}, or \emph{join}, $A\oplus B$ is the subset of the encoded set $X\sqcup Y$ that
+consists of the copies of the elements of $A$ in $X$ and the copies of the elements of
+$B$ in $Y$. For $A,B\subseteq\mathbb{N}$ the coding of $\mathbb{N}\sqcup\mathbb{N}$
+identifies $A\oplus B$ with the set $\{2n:n\in A\}\cup\{2n+1:n\in B\}$ of natural
+numbers.
+\end{definition}
+
+\begin{proposition}[The join is a least upper bound]\label{prop:many-one-join}
+\uses{def:many-one-reducibility, def:many-one-join}
+Let $X,Y,Z$ be encoded sets, $A\subseteq X$, $B\subseteq Y$ and $C\subseteq Z$.
+\begin{enumerate}
+\item $A\leq_1A\oplus B$ and $B\leq_1A\oplus B$.
+\item $A\oplus B\leq_mC$ if and only if $A\leq_mC$ and $B\leq_mC$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{def:standard-codings, prop:primitive-recursive-closure, prop:standard-codings-products,
+  prop:partial-recursive-closure, prop:partial-recursive-cases, prop:many-one-preorder}
+(1) The inclusions $X\to X\sqcup Y$ and $Y\to X\sqcup Y$ are primitive recursive
+(Proposition~\ref{prop:standard-codings-products}(2)) and injective, and by definition
+of $A\oplus B$ they are reductions of $A$ and of $B$ to $A\oplus B$.
+
+(2) If $A\oplus B\leq_mC$, then $A\leq_mC$ and $B\leq_mC$ by (1) and
+Proposition~\ref{prop:many-one-preorder}(2),(3). Conversely, let $f\colon X\to Z$ and
+$g\colon Y\to Z$ be reductions of $A$ and of $B$ to $C$. Let $h\colon X\sqcup Y\to Z$
+be the function with $h(x)=f(x)$ for $x\in X$ and $h(y)=g(y)$ for $y\in Y$. By
+definition of $A\oplus B$, $z\in A\oplus B$ if and only if $h(z)\in C$. It remains to
+show that $h$ is computable. Let $F$ and $G$ be partial recursive functions with
+$F(\ulcorner x\urcorner)=\ulcorner f(x)\urcorner$ and
+$G(\ulcorner y\urcorner)=\ulcorner g(y)\urcorner$ for all $x\in X$ and $y\in Y$. Let
+$r(n)$ be the remainder of $n$ divided by $2$. The partial function $H$ with
+$H(n)\simeq F(\lfloor n/2\rfloor)$ if $r(n)=0$ and $H(n)\simeq G(\lfloor n/2\rfloor)$
+if $r(n)=1$ is partial recursive by Proposition~\ref{prop:partial-recursive-cases},
+and $H(\ulcorner z\urcorner)=\ulcorner h(z)\urcorner$ for all $z\in X\sqcup Y$.
+\end{proof}
+
+\begin{definition}[Many-one degree]\label{def:many-one-degree}
+\uses{def:many-one-reducibility, prop:many-one-preorder, prop:many-one-natural-numbers}
+The \emph{many-one degrees} are the equivalence classes of the relation $\equiv_m$ on
+the set of all subsets of $\mathbb{N}$ (compare
+Proposition~\ref{prop:many-one-preorder}(4)). Their set is denoted by $\mathcal{D}_m$.
+For a subset $A$ of a nonempty encoded set the \emph{degree} $\deg_m(A)$ of $A$ is the
+class of the sets $B\subseteq\mathbb{N}$ with $B\equiv_mA$, which is a many-one degree
+by Propositions~\ref{prop:many-one-natural-numbers} and~\ref{prop:many-one-preorder}.
+For $\mathbf{a},\mathbf{b}\in\mathcal{D}_m$ let $\mathbf{a}\leq\mathbf{b}$ if
+$A\leq_mB$ for some, equivalently for all, $A\in\mathbf{a}$ and $B\in\mathbf{b}$.
+\end{definition}
+
+\begin{theorem}[The order of the many-one degrees]\label{thm:many-one-semilattice}
+\uses{def:many-one-reducibility, def:many-one-join, def:many-one-degree}
+Let $A$ and $B$ be subsets of nonempty encoded sets.
+\begin{enumerate}
+\item $\deg_m(A)=\deg_m(B)$ if and only if $A\equiv_mB$, and $\deg_m(A)\leq\deg_m(B)$
+  if and only if $A\leq_mB$.
+\item The relation $\leq$ is a partial order on $\mathcal{D}_m$.
+\item In $(\mathcal{D}_m,\leq)$ the degree $\deg_m(A\oplus B)$ is the least upper
+  bound of $\deg_m(A)$ and $\deg_m(B)$. So any two many-one degrees have a least upper
+  bound, that is, $(\mathcal{D}_m,\leq)$ is an upper semilattice
+  \cite[Proposition~VI.1.1]{Odifreddi1989}, \cite[Exercise~1.6.21]{Soare2016}.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{prop:many-one-preorder, prop:many-one-natural-numbers, prop:many-one-join}
+(1) Let $A'\in\deg_m(A)$ and $B'\in\deg_m(B)$, so that $A',B'\subseteq\mathbb{N}$,
+$A'\equiv_mA$ and $B'\equiv_mB$. By Proposition~\ref{prop:many-one-preorder}(5),
+$A'\leq_mB'$ if and only if $A\leq_mB$. This is the second statement. The first
+follows, since $\deg_m(A)=\deg_m(B)$ if and only if $A'\equiv_mB'$.
+
+(2) Reflexivity and transitivity follow from
+Proposition~\ref{prop:many-one-preorder}(1),(2). If $\mathbf{a}\leq\mathbf{b}$ and
+$\mathbf{b}\leq\mathbf{a}$, then $A\equiv_mB$ for $A\in\mathbf{a}$ and
+$B\in\mathbf{b}$, so $\mathbf{a}=\mathbf{b}$.
+
+(3) By (1) and Proposition~\ref{prop:many-one-join}(1), $\deg_m(A\oplus B)$ is an
+upper bound. Let $\mathbf{c}=\deg_m(C)$ be an upper bound, $C\subseteq\mathbb{N}$.
+Then $A\leq_mC$ and $B\leq_mC$ by (1), so $A\oplus B\leq_mC$ by
+Proposition~\ref{prop:many-one-join}(2), that is, $\deg_m(A\oplus B)\leq\mathbf{c}$.
+\end{proof}
+
+\begin{proposition}[Degrees of computable sets]\label{prop:many-one-computable-degrees}
+\uses{def:recursive-index, def:computable-set, def:enumerable-set, def:many-one-degree}
+\begin{enumerate}
+\item The degrees $\deg_m(\emptyset)=\{\emptyset\}$ and
+  $\deg_m(\mathbb{N})=\{\mathbb{N}\}$ are two different minimal elements of
+  $\mathcal{D}_m$, and neither of them is below the other.
+\item The computable sets $A\subseteq\mathbb{N}$ with $A\neq\emptyset$ and
+  $A\neq\mathbb{N}$ form a many-one degree $\mathbf{0}_m$, and
+  $\mathbf{0}_m\leq\mathbf{a}$ for every degree $\mathbf{a}$ other than the two
+  degrees in (1) \cite[p.~257]{Odifreddi1989}.
+\item The degree of $K=\{e\in\mathbb{N}:\varphi_e(e)\downarrow\}$ is the greatest
+  degree that contains an enumerable set, and it is different from $\mathbf{0}_m$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:computable-set-closure, prop:many-one-preserves, prop:halting-complete}
+(1) If $A\leq_m\emptyset$ by a reduction $f$, then $x\in A$ implies
+$f(x)\in\emptyset$, so $A=\emptyset$. If $A\leq_m\mathbb{N}$ by $f$, then
+$f(x)\in\mathbb{N}$ implies $x\in A$ for all $x$, so $A=\mathbb{N}$. Hence the only
+set $A\subseteq\mathbb{N}$ with $A\leq_m\emptyset$ is $\emptyset$, and the only one
+with $A\leq_m\mathbb{N}$ is $\mathbb{N}$.
+
+(2) Let $A\subseteq\mathbb{N}$ be computable and let $B\subseteq\mathbb{N}$,
+$B\neq\emptyset$ and $B\neq\mathbb{N}$. Choose $b\in B$ and
+$c\in\mathbb{N}\setminus B$. The function with value $b$ on $A$ and $c$ outside $A$ is
+computable (Proposition~\ref{prop:computable-set-closure}(4)), and it is a reduction
+of $A$ to $B$. So $A\leq_mB$. In particular, two computable sets other than
+$\emptyset$ and $\mathbb{N}$ are many-one equivalent. A set that is many-one
+equivalent to a computable set is computable
+(Proposition~\ref{prop:many-one-preserves}(1)), and by (1) a set that is many-one
+equivalent to a set other than $\emptyset$ and $\mathbb{N}$ is itself different from
+$\emptyset$ and $\mathbb{N}$. So these sets form a degree $\mathbf{0}_m$, and
+$\mathbf{0}_m\leq\deg_m(B)$ for all $B$ as above.
+
+(3) By Proposition~\ref{prop:halting-complete} the set $K$ is enumerable, $A\leq_mK$
+for every enumerable set $A\subseteq\mathbb{N}$, and $K$ is not computable.
+\end{proof}
+
+Because of the two degrees in part~(1) of
+Proposition~\ref{prop:many-one-computable-degrees} the partial order $\mathcal{D}_m$
+has no least element. Many authors leave out the sets $\emptyset$ and $\mathbb{N}$, so
+that $\mathbf{0}_m$ is the least degree \cite[p.~257]{Odifreddi1989}. A coarser
+comparison of sets, in which the computation of one set may use any number of
+questions about the other set, is Turing reducibility
+(Section~\ref{sec:turing-degrees}).
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib, in the files
+\texttt{Mathlib/Computability/RE.lean}, \texttt{Mathlib/Computability/Halting.lean}
+(by Mario Carneiro) and \texttt{Mathlib/Computability/Reduce.lean} (by Minchao Wu and
+Mario Carneiro). Not in Mathlib are Theorem~\ref{thm:enumerable-characterisation},
+Corollary~\ref{cor:enumerable-image} and Propositions~\ref{prop:halting-complete}
+and~\ref{prop:many-one-computable-degrees}, and parts of
+Propositions~\ref{prop:computable-set-closure}, \ref{prop:enumerable-set-closure}
+and~\ref{prop:many-one-preserves}.

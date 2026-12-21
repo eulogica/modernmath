@@ -37,7 +37,9 @@ concurrency:
   cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
 
 jobs:
-  build:
+  # Not "build": main requires the check of that name, the job of build.yml, and GitHub
+  # cannot tell two checks with one name apart.
+  lean-library:
     # Compiles the whole library, so that errors in the Lean files show in the pull
     # request. The certificates come from the separate job below, which starts clean.
     runs-on: ubuntu-latest
@@ -62,7 +64,7 @@ jobs:
         run: lake build ModernMath
 
   certify:
-    needs: build
+    needs: lean-library
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:

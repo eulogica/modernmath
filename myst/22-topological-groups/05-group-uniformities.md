@@ -12,17 +12,7 @@ the entries on topological dynamics ({prf:ref}`def-ruc`). A
 *uniform group* is a group with a uniformity for which the group
 operations are uniformly continuous; a topological group carries such a
 uniformity, compatible with its topology, exactly when its left and right
-uniformities coincide, and the uniformity is then unique. Uniform structures
-and their products are defined in Mathlib, in the files
-`Mathlib/Topology/UniformSpace/Defs.lean` and
-`Mathlib/Topology/UniformSpace/Basic.lean` (Johannes Hölzl, Mario
-Carneiro and Patrick Massot); the left and right uniformities and uniform
-groups are defined, and the statements on them that are formalised are
-proved, in the files
-`Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean` (Patrick Massot,
-Johannes Hölzl and Anatole Dedecker) and
-`Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean` (Patrick Massot
-and Johannes Hölzl).
+uniformities coincide, and the uniformity is then unique.
 
 :::{prf:definition} Uniform structures
 :label: def-uniform-structure
@@ -303,3 +293,17 @@ group is topologically simple and *minimal*, that is, it admits no
 strictly coarser Hausdorff group topology
 (Section 1 and Main Theorem 1.1 of {cite}`Uspenskij2001`).
 :::
+
+% formalisation-note
+
+Uniform structures
+and their products are defined in Mathlib, in the files
+`Mathlib/Topology/UniformSpace/Defs.lean` and
+`Mathlib/Topology/UniformSpace/Basic.lean` (Johannes Hölzl, Mario
+Carneiro and Patrick Massot); the left and right uniformities and uniform
+groups are defined, and the statements on them that are formalised are
+proved, in the files
+`Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean` (Patrick Massot,
+Johannes Hölzl and Anatole Dedecker) and
+`Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean` (Patrick Massot
+and Johannes Hölzl).

@@ -32,16 +32,6 @@ subsets of $X$ are exactly the sets $f^{-1}(V)$ with $V\subseteq Y$ open; an
 *open embedding* is an injective inducing map with open image, that is, a
 homeomorphism onto an open subspace of $Y$.
 
-The statements of this entry are formalised in Mathlib, in the files
-`Mathlib/Topology/GDelta/Basic.lean` (by Sébastien Gouëzel and Yury
-Kudryashov), `Mathlib/Topology/GDelta/MetrizableSpace.lean` (Gouëzel,
-Kudryashov and Aaron Liu), `Mathlib/Topology/Separation/GDelta.lean`
-(Johannes Hölzl and Mario Carneiro), `Mathlib/Topology/Baire/Lemmas.lean`
-(Gouëzel), `Mathlib/Topology/Baire/LocallyCompactRegular.lean` (Damien
-Thomine) and `Mathlib/Topology/Baire/BaireMeasurable.lean` (Felix
-Weilacher), with the class of Baire spaces in
-`Mathlib/Topology/Defs/Basic.lean` (Hölzl, Carneiro and Jeremy Avigad).
-
 :::{prf:definition} $G_\delta$ set
 :label: def-gdelta
 
@@ -257,8 +247,8 @@ is dense, so $G$ is comeagre by (1). The last two assertions are
 :::{prf:lemma}
 :label: lem-locally-closed-boundary
 
-Let $X$ be a topological space and $A\subseteq X$ a locally closed set, the
-intersection of an open set and a closed set. Then $\overline{A}\setminus A$ is
+Let $X$ be a topological space and $A\subseteq X$ a locally closed set
+({prf:ref}`def-locally-closed`), the intersection of an open set and a closed set. Then $\overline{A}\setminus A$ is
 closed and nowhere dense; in particular it is meagre, so the symmetric difference
 of $\overline{A}$ and $A$ is meagre. This applies to every open set $A$
 (proof of Proposition 8.22 of {cite}`Kechris1995`).
@@ -475,3 +465,15 @@ first part, and $G$ is a dense $G_\delta$ subset of $\overline{G}$ (the intersec
 with $\overline{G}$ of open subsets of $X$). So $G$ is a Baire space by
 {prf:ref}`prop-baire-subspaces` (2).
 :::
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib, in the files
+`Mathlib/Topology/GDelta/Basic.lean` (by Sébastien Gouëzel and Yury
+Kudryashov), `Mathlib/Topology/GDelta/MetrizableSpace.lean` (Gouëzel,
+Kudryashov and Aaron Liu), `Mathlib/Topology/Separation/GDelta.lean`
+(Johannes Hölzl and Mario Carneiro), `Mathlib/Topology/Baire/Lemmas.lean`
+(Gouëzel), `Mathlib/Topology/Baire/LocallyCompactRegular.lean` (Damien
+Thomine) and `Mathlib/Topology/Baire/BaireMeasurable.lean` (Felix
+Weilacher), with the class of Baire spaces in
+`Mathlib/Topology/Defs/Basic.lean` (Hölzl, Carneiro and Jeremy Avigad).
