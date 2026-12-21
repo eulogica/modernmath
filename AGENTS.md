@@ -443,7 +443,9 @@ way upstream").
   read copies of the `.bib` files with their maths in Unicode. `postprocess.py`
   does the same for browser-tab titles and tooltips on the LaTeX site. Never
   put Unicode maths in the `.bib` files themselves: pdflatex rejects characters
-  such as 𝕊 or ∞.
+  such as 𝕊 or ∞. In the copies the name of every journal is also marked so that
+  mystmd shows it as written, not in English title case ("Journal für die reine
+  und angewandte Mathematik"): write each name as the journal does.
 * The front page of both versions shows the map of ModernMath, drawn by
   `myst/widgets/encyclopaedia-map.mjs`: the areas, the entries of each by
   sub-area, and for each sub-area a map of its results. Its data come from the
