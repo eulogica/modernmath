@@ -76,7 +76,8 @@ def update(site, paths, changed=None):
             (ET.SubElement(item, f"{{{NS}}}lastmod") if found is None else found).text = day
     ET.register_namespace("", NS)
     ET.indent(xml, space="  ")
-    xml.write(sitemap, encoding="utf-8", xml_declaration=True)
+    with open(sitemap, "wb") as f:  # a binary file, so that ElementTree writes "\n" as it is
+        xml.write(f, encoding="utf-8", xml_declaration=True)
     dated = sum(1 for _ in root.iter(f"{{{NS}}}lastmod"))
     print(f"Wrote {len(urls)} canonical URLs to {sitemap}, {dated} with the date of their last change")
 

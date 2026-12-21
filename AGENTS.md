@@ -41,6 +41,7 @@ every tool reads; in the LaTeX document and in the code of the tools an area is 
 | 30-XX Functions of a complex variable | `30-complex-variable` | `I` |
 | 37-XX Dynamical systems and ergodic theory | `37-dynamical-systems` | `G` |
 | 46-XX Functional analysis | `46-functional-analysis` | `H` |
+| 47-XX Operator theory | `47-operator-theory` | `K` |
 | 54-XX General topology | `54-general-topology` | `J` |
 
 The areas replaced, on 2 December 2026, the nine parts into which the former wikis
@@ -78,7 +79,8 @@ has no strand yet, add one, in order. If its area has no folder yet, add the are
 its folders, `part.tex`, an introduction in both versions (as the other areas'
 introductions: what its entries treat, the entries by sub-area, its relations to
 other areas and its conventions), a line in
-`layout.PARTS` with the next free tag block, and its `\input` line in
+`layout.PARTS` with an unused two-character tag block under Z (currently ZJ-ZZ;
+check the existing registrations before choosing), and its `\input` line in
 `latex/modernmath.tex` and its `toc` entry in `myst/myst.yml`, both in the order of
 MSC2020. Add the entry's line to `msc/entries.tsv`. `python3 msc/tools/msc.py
 check` fails when an entry is not in the area and sub-area of its primary code.
@@ -227,8 +229,11 @@ areas (`% areas-of-modernmath` in `myst/index.md`), and an entry's page is the e
 itself: the build writes its place in the tree on both sites, so do not write it in
 the sources. Every entry opens for a reader who comes from a search: the path in
 the tree is a compact breadcrumb (the build writes it on the LaTeX site; the theme of
-the MyST site has its own), and the build puts the dependency graph and the codes
-after the opening of the entry. The opening, everything before the first
+the MyST site has its own), and right under the title the build puts a folded
+dropdown, "MSC2020 codes and dependency graph": the entry's primary and secondary codes,
+its dependency graph, and links to its place in the dependency graph of its area and in
+the atlas (`entry_info_markdown` and `entry_info_html` in `msc/tools/pages.py`). The
+opening, everything before the first
 statement, is written in both sources. The best ones have a brief definition, one
 concrete example, the list "This entry contains" with a reference to each statement and
 what it says (in a long entry, a reference to each subsection instead of its
@@ -306,7 +311,10 @@ it can be submitted to Mathlib.
 or from Mathlib or Tau Ceti, whose code ModernMath accepts without review (LEAN-PLAN.md,
 "Decided"). Run `python3 formal/tools/ledger.py`
 after changing the Lean library or the links, and commit the result: the build fails
-when the ledger is out of date. A review is recorded in `formal/reviews.yaml` only by
+when the ledger is out of date. Likewise run `python3 formal/tools/formalization_yaml.py`
+after changing the Lean library or its comparator configurations: it writes the generated part
+of `formal/lean/formalization.yaml`, the library's self-report in the format of the Mathlib
+Initiative (formal/README.md, "The self-report"), which the build also checks. A review is recorded in `formal/reviews.yaml` only by
 the person who made it; never add, change or remove a record yourself, and never move
 code into the second group by any other means (formal/README.md, "The ledger").
 `formal/upstream.yaml` records how far ModernMath's own code has gone towards Mathlib or
@@ -343,8 +351,14 @@ way upstream").
   (add with `\newtheorem` if needed), `remark`, `example`, `proof`.
 * **Permanent tags** (`latex/tags`). Each label gets a four-character tag such
   as `000I`, assigned automatically by `latex/tools/tags.py assign` (run by
-  `build.sh`). The first character of a new tag is the block of the label's area
-  (`H…` for Functional analysis); tags assigned before 2 December 2026 begin with
+  `build.sh`). A new tag begins with the block of the label's area
+  (`H…` for Functional analysis): one character, or two under Z (`Z0…` to `ZZ…`,
+  1,296 tags each), the blocks of `layout.PARTS`; an area whose block is full gets a
+  second one there. A block, once given, is never given to another area, and the
+  blocks `0`-`8` to none: `tags.py check` fails on an area registered twice, on a
+  block that is malformed, reserved or given to two areas, and on tags in a block
+  that no area owns (as when an area is given a new block). Tags assigned before
+  2 December 2026 begin with
   the block of the former part (`2…` for Polish groups) and keep it when their
   item moves. Topological dynamics keeps its tags from before the merge, and
   `legacy/<part>.tsv` records the old tags of the other former wikis. The file is **append-only**: never edit, reorder, reuse or
@@ -355,7 +369,15 @@ way upstream").
   gives one tag to two labels or two tags to one label. The lines of the work not
   yet merged are the ones to change, since no published page uses them yet: drop
   them and run `tags.py assign` again, which gives their labels the next free tags
-  in the same order.
+  in the same order. The build runs `tags.py check --base` with the base of the
+  pull request (on `main`, the commit before the push): it fails unless `latex/tags`
+  begins with the lines of the base, unchanged and in order, and each tag added
+  since lies in the block of its label's area. To resolve a conflict in
+  `latex/tags`, take the base's file (`git checkout origin/main -- latex/tags`) and
+  run `tags.py assign`; run `tags.py check --base origin/main` before pushing.
+  `tags.py check` also fails unless each area of `layout.PARTS` has its `\input`
+  line in `latex/modernmath.tex` and its `toc` entry in `myst/myst.yml`, once each
+  and in the same order.
 * **One `\label` per item.** plasTeX keeps only the last label of an item, so a
   `\uses` of another one is lost and the dependency drops out of the proof
   trees. `tags.py check` fails on an item with two labels.
@@ -444,7 +466,11 @@ way upstream").
     names start with a digit (the `pattern:` lines of `toc:` in `myst.yml`, and a
     `:glob:` toctree in each area's `index.md`), so a new entry needs no change
     there; at build time `myst/tools/site_map.py` replaces the patterns by the
-    entries grouped by sub-area, in the order of `part.tex`. mystmd warns about the toctree directives; that warning is expected
+    menu of the site, the tree of ModernMath below each area: its sub-areas (the strands
+    of `part.tex`), under each sub-area every subject of MSC2020 in it, and under each
+    subject the entries whose primary code it is (`msc/entries.tsv`), in the order of
+    `part.tex`; a subject that holds no entry links to its page at /msc/<code>/
+    (`menu()`, tested in `latex/tools/tests/test_menu.py`). mystmd warns about the toctree directives; that warning is expected
     while both engines are used.
 
 ## Figures (both versions)
@@ -580,7 +606,9 @@ way upstream").
   open a pull request; the build workflow in `.github/workflows/build.yml` must
   pass before merging.
 * Besides building, the workflow fails if a label has no tag or an item has two
-  labels (`latex/tools/tags.py check`); if a MyST statement has no LaTeX twin or
+  labels, if `latex/tags` changes, moves or drops a line of the base, or if the tag
+  blocks or the registration of the areas are wrong (`latex/tools/tags.py check
+  --base`); if a MyST statement has no LaTeX twin or
   the proofs of an entry are not in the LaTeX order (`myst/tools/site_map.py`);
   or if raw TeX shows anywhere on the built site, such as maths in a MyST page
   title or a stray `\label` in a MyST file (`latex/tools/check_site.py`).
@@ -589,7 +617,7 @@ way upstream").
   links implied by others removed; the same step zips the Obsidian vaults of
   `tools/obsidian/make_vaults.py` for download. At build time, too, the link to the
   graph goes under the title of each area's introduction, and the graph of each entry
-  is folded after its opening, in both versions; the links block of each
+  is folded under its title, with its codes, in both versions; the links block of each
   statement links to its place in the graph (`#s=<label>`), and the menus of both
   sites link to `/depgraph/`. Nothing in them is edited by hand.
 * The atlas (`/atlas/`) is written by `latex/tools/atlas.py` from the same data: the

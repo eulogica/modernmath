@@ -314,7 +314,7 @@ def main():
             rel = layout.markdown_rel(stem)
         target = site / rel
         target.parent.mkdir(parents=True, exist_ok=True)
-        size += target.write_text(copies.entry(stem, path), encoding="utf-8")
+        size += target.write_text(copies.entry(stem, path), encoding="utf-8", newline="\n")
     if copies.unknown:
         sys.exit("References to nothing: " + "; ".join(copies.unknown[:20]))
     data = copies.data()
@@ -323,7 +323,7 @@ def main():
         sys.exit("Statements without a text in the MyST files: " + ", ".join(silent[:20]))
     target = site / DATA
     target.parent.mkdir(parents=True, exist_ok=True)
-    target.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    target.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8", newline="\n")
     print(f"Wrote {len(stems) + 1} Markdown copies ({size / 1e6:.1f} million characters) and "
           f"{len(data['statements'])} statements ({target.stat().st_size / 1e6:.1f} MB)")
 
