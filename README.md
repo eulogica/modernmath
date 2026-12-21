@@ -11,7 +11,7 @@ modernmath.com/*area*/; the LaTeX version of the whole encyclopaedia is at
 <https://modernmath.com/proof-tree/>, the proof trees of the main results at
 <https://modernmath.com/proof-tree/main/>, and the dependency graph of each area, with
 the Obsidian vaults to download, at <https://modernmath.com/depgraph/>; each entry shows
-its own graph after its opening; the atlas, every statement on one map by how much of what
+its own graph, with its MSC2020 codes, in a dropdown under its title; the atlas, every statement on one map by how much of what
 it rests on remains to be formalised, is at <https://modernmath.com/atlas/>; the search of
 all of them, statements by title or text, entries, areas and classes of MSC2020, is at
 <https://modernmath.com/search/>, and in a box or the menu of every page). Every page
@@ -21,7 +21,7 @@ this repository. To propose a change, see [CONTRIBUTING.md](CONTRIBUTING.md).
 A living, hypertextual encyclopaedia of modern mathematics. Editor:
 LogicArtificialis. Its entries are arranged in the tree of the Mathematics Subject
 Classification, MSC2020 ([msc/README.md](msc/README.md)): each lies in the area of its
-primary MSC2020 code, and eleven areas hold entries so far, from mathematical logic and
+primary MSC2020 code, and twelve areas hold entries so far, from mathematical logic and
 foundations to general topology. The seed entries were drafted with AI
 assistance from the cited literature and still await expert review. ModernMath
 was formed on 28 November 2026 by merging five wikis into nine parts (MERGE-PLAN.md);

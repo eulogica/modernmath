@@ -1,13 +1,15 @@
 ---
-description: "General topology, including spaces of sequences and trees, Polish and compact metrizable spaces, Baire category, perfect sets, automatic continuity, and the topology of operator images."
+description: "General topology, including topological spaces, filters, subspaces, products and quotients, continuous and open maps, spaces of sequences and trees, Polish and compact metrizable spaces, Baire category, perfect sets, automatic continuity, and the topology of operator images."
 ---
 
 (sec-about-general-topology)=
 # General topology
 
 This area of [ModernMath](#sec-modernmath) is the area 54-XX of MSC2020, the
-Mathematics Subject Classification. Its entries treat Baire category and Baire
-spaces, spaces of sequences and trees, Polish spaces, the classification of compact metrizable spaces by Borel
+Mathematics Subject Classification. Its entries treat topological spaces, limits
+and cluster points of filters, the comparison of topologies, subspaces, products, sums and quotient spaces,
+continuous maps, homeomorphisms and open and closed maps, Baire
+category and Baire spaces, spaces of sequences and trees, Polish spaces, the classification of compact metrizable spaces by Borel
 reducibility, perfect sets and the Cantor set, Baire category and automatic
 continuity for Polish groups, and the topology of operator images. Permanent tags assigned
 in this area begin with J; items that already had a tag keep it.
@@ -15,8 +17,22 @@ in this area begin with J; items that already had a tag keep it.
 Its entries are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
 the [tree of ModernMath](https://modernmath.com/msc/54-XX/) shows the area
-with its sub-areas and subjects. *54Exx Topological spaces with richer
-structures* treats [Baire category](#sec-baire-category): $G_\delta$ sets,
+with its sub-areas and subjects. *54Axx Generalities in topology* treats
+[topological spaces](#sec-topological-spaces): open and closed sets,
+neighbourhoods, interiors, closures, frontiers and dense sets;
+[limits and cluster points of filters](#sec-filter-convergence), with the
+description of closures by ultrafilters; and the
+[comparison of topologies](#sec-comparison-of-topologies): generated topologies and
+the complete lattice of the topologies on a set. *54Bxx Basic constructions in
+general topology* treats [subspaces and embeddings](#sec-subspaces), with locally
+closed sets; [products and sums](#sec-products-and-sums); and
+[quotient spaces and quotient maps](#sec-quotient-spaces), with open quotient maps.
+*54Cxx Maps and general types of
+topological spaces defined by maps* treats [continuous maps](#sec-continuous-maps):
+the criteria for continuity, continuity relative to a set and pasting, and initial
+and final topologies; and
+[homeomorphisms, open maps and closed maps](#sec-open-closed-maps), with open and
+closed embeddings. *54Exx Topological spaces with richer structures* treats [Baire category](#sec-baire-category): $G_\delta$ sets,
 nowhere dense, meagre and comeagre sets, and Baire spaces, with the second Baire
 theorem; [spaces of sequences and trees](#sec-sequence-spaces): the
 metric of first differences on products of discrete spaces, retractions onto
@@ -34,6 +50,13 @@ Polish groups, with the open mapping theorem for Polish groups; and the
 classes, $Z$-sets, strong universality and absorbing spaces, with universal operator
 images of $\ell^1$ in every additive class.
 
+[](#sec-topological-spaces), [](#sec-filter-convergence),
+[](#sec-comparison-of-topologies) and [](#sec-continuous-maps) follow Chapter I of
+{cite}`Bourbaki1989`, and they use the [filters and ultrafilters](#sec-ultraproducts-compactness)
+of the area Mathematical logic and foundations.
+[](#sec-subspaces), [](#sec-products-and-sums), [](#sec-quotient-spaces)
+and [](#sec-open-closed-maps) follow the same chapter together with Sections 1.4
+and 2.1–2.4 of {cite}`Engelking1989`.
 [](#sec-baire-category), [](#sec-sequence-spaces), [](#sec-polish-spaces)
 and [](#sec-perfect-sets) set up the spaces and the
 notions of size of descriptive set theory, in the
@@ -51,7 +74,9 @@ there. The operator images of [](#sec-operator-image-topology) are the
 [Fréchet subspaces](#sec-operator-ranges) of the area Mathematical logic and
 foundations, seen with the topology inherited from their targets.
 
-**Conventions.** $\mathbb{N}=\{0,1,2,\dots\}$, and the Baire space
+**Conventions.** Filters are as in {prf:ref}`def-ultrafilter` and may be
+improper, and of two topologies on one set the finer has more open sets.
+$\mathbb{N}=\{0,1,2,\dots\}$, and the Baire space
 $\mathbb{N}^{\mathbb{N}}$ carries the product of the discrete topologies. A
 Polish space is a separable, completely metrizable topological space.
 Topological groups are Hausdorff. In [](#sec-automatic-continuity), the

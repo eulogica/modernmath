@@ -142,12 +142,35 @@ P=\operatorname{ran}(I-P)$ is closed, $x=Px+(I-P)x$, and $Y\cap\ker P=\{0\}$
 \cite[discussion following Definition~2.7.1]{Davidson2025}.
 \end{proof}
 
+\begin{proposition}[Finite-dimensional and finite-codimensional subspaces]\label{prop:finite-complemented}
+\uses{def:complemented-subspace}
+Let $X$ be a Banach space and $V$ a closed subspace of $X$. If $V$ is
+finite-dimensional, or if $X/V$ is finite-dimensional, then $V$ is complemented
+\cite[Lemma~5.2.1]{Davidson2025}, \cite[Section~2.4, Examples~1 and~2]{Brezis2011}.
+\end{proposition}
+
+\begin{proof}
+\uses{thm:hahn-banach, thm:finite-dimensional-norms, prop:complemented-projections, prop:quotient-space}
+Let $v_1,\dots,v_n$ be a basis of $V$ and $\varphi_1,\dots,\varphi_n$ the coordinate
+functionals on $V$, with $\varphi_i(v_j)=1$ for $i=j$ and $0$ otherwise. They are
+continuous, since by Theorem~\ref{thm:finite-dimensional-norms} the norm of $V$ is
+equivalent to the norm $\sum_i|a_i|$ of the coefficients, and by
+Theorem~\ref{thm:hahn-banach} they extend to $\tilde\varphi_i\in X^*$. Then
+$Px=\sum_i\tilde\varphi_i(x)v_i$ is a bounded idempotent with range $V$, so $V$ is
+complemented by Proposition~\ref{prop:complemented-projections}. If instead $X/V$ has
+finite dimension $n$, choose $x_1,\dots,x_n\in X$ whose classes form a basis of $X/V$,
+and let $W$ be their span. Every $x\in X$ satisfies $x+V=\sum_ia_i(x_i+V)$ for some
+scalars $a_i$, so $x-\sum_ia_ix_i\in V$ and $X=V+W$; and if $\sum_ia_ix_i\in V$, then
+$\sum_ia_i(x_i+V)=0$, so all $a_i=0$ and $V\cap W=\{0\}$. The subspace $W$ is
+finite-dimensional, hence closed (Theorem~\ref{thm:finite-dimensional-norms}), so it is
+a complement of $V$ \cite[proof of Lemma~5.2.1]{Davidson2025}.
+\end{proof}
+
 \begin{example}\label{ex:complemented-subspaces}
-\uses{def:complemented-subspace, thm:hahn-banach, thm:closed-convex-projection}
+\uses{def:complemented-subspace, prop:finite-complemented, thm:closed-convex-projection}
 \begin{enumerate}
 \item Finite-dimensional subspaces and closed subspaces of finite codimension of
-  a Banach space are complemented; for the former, one extends the coordinate
-  functionals by Theorem~\ref{thm:hahn-banach}
+  a Banach space are complemented (Proposition~\ref{prop:finite-complemented})
   \cite[Section~2.4, Examples~1 and~2]{Brezis2011}.
 \item Every closed subspace of a Hilbert space is complemented, by its
   orthogonal complement (Theorem~\ref{thm:closed-convex-projection})
