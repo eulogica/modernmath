@@ -229,8 +229,11 @@ areas (`% areas-of-modernmath` in `myst/index.md`), and an entry's page is the e
 itself: the build writes its place in the tree on both sites, so do not write it in
 the sources. Every entry opens for a reader who comes from a search: the path in
 the tree is a compact breadcrumb (the build writes it on the LaTeX site; the theme of
-the MyST site has its own), and the build puts the dependency graph and the codes
-after the opening of the entry. The opening, everything before the first
+the MyST site has its own), and right under the title the build puts a folded
+dropdown, "MSC2020 codes and dependency graph": the entry's primary and secondary codes,
+its dependency graph, and links to its place in the dependency graph of its area and in
+the atlas (`entry_info_markdown` and `entry_info_html` in `msc/tools/pages.py`). The
+opening, everything before the first
 statement, is written in both sources. The best ones have a brief definition, one
 concrete example, the list "This entry contains" with a reference to each statement and
 what it says (in a long entry, a reference to each subsection instead of its
@@ -597,7 +600,7 @@ way upstream").
   links implied by others removed; the same step zips the Obsidian vaults of
   `tools/obsidian/make_vaults.py` for download. At build time, too, the link to the
   graph goes under the title of each area's introduction, and the graph of each entry
-  is folded after its opening, in both versions; the links block of each
+  is folded under its title, with its codes, in both versions; the links block of each
   statement links to its place in the graph (`#s=<label>`), and the menus of both
   sites link to `/depgraph/`. Nothing in them is edited by hand.
 * The atlas (`/atlas/`) is written by `latex/tools/atlas.py` from the same data: the

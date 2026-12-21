@@ -33,11 +33,6 @@ a.link[href^="https://modernmath.com/"] > .link-icon { display: none !important;
 .dep-links details > summary + * { padding: 0.1rem 0 0.2rem; border: none; }
 .dark .dep-links details > summary { color: #dde3e8; }
 
-/* The classification of an entry, after its opening (tools/site_map.py). */
-.mm-classified { font-size: 0.86rem; line-height: 1.5; color: #4a5560; }
-.mm-classified p { margin: 0.6rem 0 1.4rem; }
-.dark .mm-classified { color: #b8c0c8; }
-
 /* The flag of a result (latex/tools/status.py): certified by a proof assistant (full
    green), published (light green), only in preprints (orange). The first row of the
    links is the flag, shown as a chip, and the box's edge takes its colour. */
