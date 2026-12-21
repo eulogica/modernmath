@@ -249,7 +249,9 @@ Nash and Filippo A. E. Nuccio) and `Open.lean` (by Anatole Dedecker) of the
 directory `Mathlib/Analysis/Normed/Operator/Fredholm`, and, where Mathlib does not
 state a result, to the files `ClosedRange.lean`, `CompactPerturbation.lean`,
 `Calkin.lean` and `ContinuousFamily.lean` (by the Tau Ceti contributors) of
-the directory `TauCeti/Analysis/Fredholm` of Tau Ceti. The header of Mathlib's
+the directory `TauCeti/Analysis/Fredholm` and `Index.lean` (by the Tau Ceti
+contributors) of the directory `TauCeti/Topology/Algebra/Module/ContinuousLinearMap`
+of Tau Ceti. The header of Mathlib's
 `Basic.lean` attributes its treatment to Bourbaki's *Théories spectrales*,
 Chapter III, Section 3, no. 2. Mathlib's definition additionally requires closed range,
 complemented kernel and openness onto the range. For real or complex Banach spaces these
