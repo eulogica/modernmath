@@ -1,0 +1,232 @@
+\section{Sequential spaces and Fréchet--Urysohn spaces}\label{sec:sequential-spaces}
+
+Sequences do not describe a topology in general, but they do in the spaces treated
+here. The sequential closure of a set consists of the limits of the sequences in it, and
+sequentially closed sets and sequentially continuous maps are defined by sequences
+(Definition~\ref{def:sequential-closure} and
+Proposition~\ref{prop:sequential-closure}). In a Fréchet--Urysohn space closures are
+sequential closures, and in a sequential space the sequentially closed sets are the
+closed sets (Definition~\ref{def:sequential-space}); first countable spaces are
+Fréchet--Urysohn, and Fréchet--Urysohn spaces are sequential
+(Theorem~\ref{thm:first-countable-frechet}). Limits of maps can be computed with
+sequences in Fréchet--Urysohn spaces (Proposition~\ref{prop:frechet-urysohn}), and
+continuity can be tested on sequences in sequential spaces, a class closed under
+quotients and sums (Proposition~\ref{prop:sequential-spaces}). In a first countable
+space every cluster point of a sequence is the limit of a subsequence
+(Theorem~\ref{thm:cluster-point-subsequence}). The treatment follows Section~1.6 of
+\cite{Engelking1989} and Chapter~2 of \cite{Kelley1975}.
+
+Sequences are maps $\mathbb{N}\to X$, and their limits and cluster points are taken
+along the filter of sections of $\mathbb{N}$, the cofinite filter
+(Definitions~\ref{def:filter-convergence} and~\ref{def:cluster-point}). Engelking calls
+Fréchet--Urysohn spaces Fréchet spaces \cite[Section~1.6]{Engelking1989}; the name used
+here is Mathlib's, and avoids a clash with the Fréchet spaces of functional analysis.
+
+The statements are formalised in Mathlib, in the files
+\texttt{Topology/Defs/Sequences.lean} and \texttt{Topology/Sequences.lean}, by
+Jan-David Salchow, Patrick Massot and Yury Kudryashov, and, for subsequences, in
+\texttt{Topology/Bases.lean}, by Johannes Hölzl and Mario Carneiro.
+
+\begin{definition}[Sequential closure, sequentially closed set, sequential continuity]\label{def:sequential-closure}
+\uses{def:filter-convergence}
+Let $X$ be a topological space and $A\subseteq X$. The \emph{sequential closure} of $A$
+is the set $[A]_{\mathrm{seq}}$ of the points $x\in X$ such that some sequence of
+points of $A$ converges to $x$ \cite[Exercise~1.6.F]{Engelking1989}. The set $A$ is
+\emph{sequentially closed} if it contains the limits of all convergent sequences of its
+points, that is, if $x\in A$ whenever $x_n\in A$ for every $n$ and $(x_n)$ converges to
+$x$ \cite[Section~1.6]{Engelking1989}. A map $f\colon X\to Y$ to a topological space $Y$
+is \emph{sequentially continuous} if $(f(x_n))$ converges to $f(x)$ for every sequence
+$(x_n)$ in $X$ that converges to a point $x$.
+\end{definition}
+
+The sequential closure of a set need not be sequentially closed
+\cite[Exercise~1.6.F]{Engelking1989}.
+
+\begin{proposition}[Sequential closure]\label{prop:sequential-closure}
+\uses{def:sequential-closure, def:interior-closure, def:continuous-map}
+Let $X$ and $Y$ be topological spaces and $A\subseteq X$.
+\begin{enumerate}
+\item $A\subseteq[A]_{\mathrm{seq}}\subseteq\overline{A}$. The set $A$ is sequentially
+  closed if and only if $[A]_{\mathrm{seq}}=A$, and every closed set is sequentially
+  closed.
+\item Every continuous map $f\colon X\to Y$ is sequentially continuous. If
+  $f\colon X\to Y$ is sequentially continuous and $B\subseteq Y$ is sequentially closed,
+  then $f^{-1}(B)$ is sequentially closed.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:closure, prop:filter-convergence, prop:continuity-at-point}
+(1) The constant sequence at a point of $A$ converges to it. If $x_n\in A$ for every $n$
+and $(x_n)$ converges to $x$, every neighbourhood of $x$ contains some $x_n$, so it
+meets $A$, and $x\in\overline{A}$ by Proposition~\ref{prop:closure}. The set $A$ is
+sequentially closed if and only if $[A]_{\mathrm{seq}}\subseteq A$, which together with
+$A\subseteq[A]_{\mathrm{seq}}$ gives the second statement. If $A$ is closed, then
+$[A]_{\mathrm{seq}}\subseteq\overline{A}=A$ (Proposition~\ref{prop:closure}).
+
+(2) A continuous map is continuous at every point, and the composite of a sequence
+converging to $x$ with a map continuous at $x$ converges to $f(x)$
+(Proposition~\ref{prop:continuity-at-point}). If $x_n\in f^{-1}(B)$ for every $n$ and
+$(x_n)$ converges to $x$, then $(f(x_n))$ is a sequence in $B$ that converges to $f(x)$,
+so $f(x)\in B$.
+\end{proof}
+
+\begin{definition}[Fréchet--Urysohn space, sequential space]\label{def:sequential-space}
+\uses{def:sequential-closure, def:interior-closure}
+A topological space $X$ is a \emph{Fréchet--Urysohn space} if $\overline{A}\subseteq
+[A]_{\mathrm{seq}}$ for every $A\subseteq X$, that is, if every point of the closure of a
+set is the limit of a sequence of points of the set. It is a \emph{sequential space} if
+every sequentially closed subset of $X$ is closed
+\cite[Section~1.6]{Engelking1989}.
+\end{definition}
+
+\begin{theorem}[First countable spaces are Fréchet--Urysohn spaces]\label{thm:first-countable-frechet}
+\uses{def:sequential-space, def:countability-axioms}
+Every first countable space is a Fréchet--Urysohn space, and every Fréchet--Urysohn space
+is a sequential space \cite[Theorem~1.6.14]{Engelking1989},
+\cite[Chapter~2, Theorem~8(a) and~(b)]{Kelley1975}.
+\end{theorem}
+
+\begin{proof}
+\uses{prop:first-countable, prop:closure, prop:sequential-closure, def:filter-convergence}
+Let $X$ be first countable, $A\subseteq X$ and $x\in\overline{A}$. By
+Proposition~\ref{prop:first-countable}, $x$ has a fundamental system of neighbourhoods
+$V_0\supseteq V_1\supseteq\cdots$. Every $V_n$ meets $A$
+(Proposition~\ref{prop:closure}); choose $x_n\in V_n\cap A$. Every neighbourhood of $x$
+contains some $V_m$, hence $x_n$ for every $n\geq m$, so $(x_n)$ converges to $x$ and
+$x\in[A]_{\mathrm{seq}}$.
+
+Let $X$ be a Fréchet--Urysohn space and $A$ a sequentially closed subset. Then
+$\overline{A}\subseteq[A]_{\mathrm{seq}}=A$ (Proposition~\ref{prop:sequential-closure}),
+so $A$ is closed (Proposition~\ref{prop:closure}).
+\end{proof}
+
+\begin{proposition}[Fréchet--Urysohn spaces]\label{prop:frechet-urysohn}
+\uses{def:sequential-space, def:filter-convergence, def:embedding, def:subspace}
+Let $X$ be a Fréchet--Urysohn space, $A\subseteq X$ and $x\in X$.
+\begin{enumerate}
+\item The point $x$ belongs to $\overline{A}$ if and only if some sequence of points of
+  $A$ converges to $x$; that is, $[A]_{\mathrm{seq}}=\overline{A}$.
+\item Let $f\colon X\to Y$ be a map to a topological space and $y\in Y$. Then $f$ has
+  limit $y$ along $\mathcal{N}(x)$ if and only if $(f(x_n))$ converges to $y$ for every
+  sequence $(x_n)$ that converges to $x$.
+\item If $g\colon Z\to X$ is an inducing map of topological spaces, then $Z$ is a
+  Fréchet--Urysohn space. In particular every subspace of a Fréchet--Urysohn space is a
+  Fréchet--Urysohn space \cite[Exercise~2.1.H(b)]{Engelking1989}.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:sequential-closure, prop:closure, prop:interior, prop:embeddings, prop:continuity-at-point}
+(1) This is the definition together with $[A]_{\mathrm{seq}}\subseteq\overline{A}$
+(Proposition~\ref{prop:sequential-closure}).
+
+(2) If $f$ has limit $y$ along $\mathcal{N}(x)$ and $(x_n)$ converges to $x$, then for
+every neighbourhood $W$ of $y$ the set $f^{-1}(W)$ is a neighbourhood of $x$, which
+contains $x_n$ for all but finitely many $n$; so $f(x_n)\in W$ for all but finitely many
+$n$. Conversely, suppose that $f$ does not have limit $y$: some neighbourhood $W$ of $y$
+has $f^{-1}(W)\notin\mathcal{N}(x)$. Then $x\notin\operatorname{int}(f^{-1}(W))$
+(Proposition~\ref{prop:interior}), that is, $x$ lies in the closure of
+$X\setminus f^{-1}(W)$ (Proposition~\ref{prop:closure}). By (1) there is a sequence
+$(x_n)$ in $X\setminus f^{-1}(W)$ that converges to $x$, and no $f(x_n)$ lies in $W$, so
+$(f(x_n))$ does not converge to $y$.
+
+(3) Let $A\subseteq Z$ and $z\in\overline{A}$. The map $g$ is continuous
+(Proposition~\ref{prop:embeddings}), so $g(z)\in\overline{g(A)}$
+(Proposition~\ref{prop:continuity-at-point}), and by (1) there is a sequence $(a_n)$ in
+$A$ such that $(g(a_n))$ converges to $g(z)$. Every neighbourhood of $z$ contains
+$g^{-1}(V)$ for a neighbourhood $V$ of $g(z)$ (Proposition~\ref{prop:embeddings}), and
+$a_n\in g^{-1}(V)$ for all but finitely many $n$; so $(a_n)$ converges to $z$. The
+inclusion of a subspace is inducing.
+\end{proof}
+
+\begin{proposition}[Sequential spaces]\label{prop:sequential-spaces}
+\uses{def:sequential-space, def:continuous-map, def:quotient-map, def:quotient-space, def:induced-coinduced, def:sum-topology, def:finer-topology}
+\begin{enumerate}
+\item Let $X$ be a sequential space. A subset of $X$ is closed if and only if it is
+  sequentially closed, and a map $f\colon X\to Y$ to a topological space is continuous
+  if and only if it is sequentially continuous \cite[Proposition~1.6.15]{Engelking1989}.
+\item Let $X$ be a sequential space, $S$ a set and $f\colon X\to S$ a map. Then $S$ with
+  the topology coinduced by $f$ is a sequential space. In particular, if
+  $f\colon X\to Y$ is a quotient map of topological spaces, then $Y$ is a sequential
+  space \cite[Exercise~2.4.G(a)]{Engelking1989}, and every quotient space of $X$ is
+  sequential.
+\item Let $(\mathcal{T}_i)_{i\in I}$ be a family of topologies on a set $S$, for each of
+  which $S$ is a sequential space. Then $S$ is a sequential space for the topology whose
+  open sets are the sets open for every $\mathcal{T}_i$.
+\item The sum of a family of sequential spaces is a sequential space.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:sequential-closure, thm:continuity-criteria, prop:final-topologies, prop:lattice-of-topologies, prop:continuity-comparison, prop:continuity-at-point, prop:sum-topology}
+(1) Closed sets are sequentially closed (Proposition~\ref{prop:sequential-closure}), and
+the converse is the definition. Continuous maps are sequentially continuous
+(Proposition~\ref{prop:sequential-closure}). If $f$ is sequentially continuous and
+$F\subseteq Y$ is closed, then $F$ is sequentially closed, so $f^{-1}(F)$ is sequentially
+closed (Proposition~\ref{prop:sequential-closure}) and therefore closed, and $f$ is
+continuous by Theorem~\ref{thm:continuity-criteria}.
+
+(2) Let $B\subseteq S$ be sequentially closed for the coinduced topology. The map $f$ is
+continuous for it (Proposition~\ref{prop:final-topologies}), hence sequentially
+continuous, so $f^{-1}(B)$ is sequentially closed in $X$ and therefore closed. A set
+whose preimage is closed is closed for the coinduced topology, since the open sets are
+those whose preimage is open and preimages commute with complements; so $B$ is closed.
+A quotient map is surjective and its codomain carries the coinduced topology
+(Definition~\ref{def:quotient-map}), and the quotient topology is coinduced by the
+canonical map (Definition~\ref{def:quotient-space}).
+
+(3) Let $\mathcal{T}$ be the topology of the sets open for every $\mathcal{T}_i$
+(Proposition~\ref{prop:lattice-of-topologies}); it is coarser than every $\mathcal{T}_i$,
+so a sequence that converges for $\mathcal{T}_i$ converges for $\mathcal{T}$
+(Proposition~\ref{prop:continuity-comparison} and
+Proposition~\ref{prop:continuity-at-point}). Hence a $\mathcal{T}$-sequentially closed
+set $B$ is $\mathcal{T}_i$-sequentially closed for every $i$, so it is
+$\mathcal{T}_i$-closed for every $i$, and its complement is $\mathcal{T}$-open.
+
+(4) Let $B$ be a sequentially closed subset of the sum $\bigsqcup_iX_i$. Every
+injection $\mathrm{in}_i$ is continuous (Proposition~\ref{prop:sum-topology}), so
+$\mathrm{in}_i^{-1}(B)$ is sequentially closed in $X_i$
+(Proposition~\ref{prop:sequential-closure}) and therefore closed, and $B$ is closed by
+Proposition~\ref{prop:sum-topology}.
+\end{proof}
+
+\begin{theorem}[Cluster points and subsequences]\label{thm:cluster-point-subsequence}
+\uses{def:countability-axioms, def:cluster-point, def:filter-convergence, prop:filter-generation}
+Let $X$ be a first countable space and $x\in X$.
+\begin{enumerate}
+\item Let $I$ be a set, $\mathcal{F}$ the filter on $I$ generated by a countable set of
+  subsets of $I$, and $f\colon I\to X$ a map of which $x$ is a cluster point along
+  $\mathcal{F}$. Then there is a sequence $(i_n)$ in $I$ such that, for every
+  $M\in\mathcal{F}$, $i_n\in M$ for all but finitely many $n$, and $(f(i_n))$ converges
+  to $x$. In particular, if $x$ is a cluster point of such a filter $\mathcal{F}$ on $X$,
+  some sequence converges to $x$ and lies eventually in every set of $\mathcal{F}$.
+\item If $x$ is a cluster point of a sequence $(x_n)$ in $X$, there is a strictly
+  increasing map $\varphi\colon\mathbb{N}\to\mathbb{N}$ such that the subsequence
+  $(x_{\varphi(k)})$ converges to $x$ \cite[Chapter~2, Theorem~8(c)]{Kelley1975}.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{prop:first-countable, prop:filter-generation, prop:map-limits}
+(1) Let $\mathcal{G}$ be a countable set of subsets that generates $\mathcal{F}$, and
+$G_0,G_1,\dots$ an enumeration of $\mathcal{G}\cup\{I\}$. The sets
+$M_n=G_0\cap\dots\cap G_n$ decrease, belong to $\mathcal{F}$, and every set of
+$\mathcal{F}$ contains one of them, since it contains a finite intersection of sets of
+$\mathcal{G}$ (Proposition~\ref{prop:filter-generation}). Let $V_0\supseteq
+V_1\supseteq\cdots$ be a fundamental system of neighbourhoods of $x$
+(Proposition~\ref{prop:first-countable}). As $x$ is a cluster point of $f$ along
+$\mathcal{F}$, for every $n$ there is $i_n\in M_n$ with $f(i_n)\in V_n$
+(Proposition~\ref{prop:map-limits}). If $M\in\mathcal{F}$ contains $M_m$, then $i_n\in
+M_n\subseteq M$ for every $n\geq m$; and if a neighbourhood $V$ of $x$ contains $V_m$,
+then $f(i_n)\in V$ for every $n\geq m$. For the second statement take $I=X$ and $f$ the
+identity.
+
+(2) The cofinite filter on $\mathbb{N}$ is generated by the countable set of the sets
+$\{n:n\geq m\}$, $m\in\mathbb{N}$, so (1) gives a sequence $(j_n)$ in $\mathbb{N}$ such
+that, for every $m$, $j_n\geq m$ for all but finitely many $n$, and such that $(x_{j_n})$
+converges to $x$. Define $n_0=0$ and, recursively, $n_{k+1}>n_k$ with
+$j_{n_{k+1}}>j_{n_k}$; then $\varphi(k)=j_{n_k}$ is strictly increasing, and
+$(x_{\varphi(k)})$ converges to $x$, since for every neighbourhood $V$ of $x$ all but
+finitely many $x_{j_n}$ lie in $V$ and $n_k\geq k$.
+\end{proof}
