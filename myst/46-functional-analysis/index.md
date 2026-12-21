@@ -43,6 +43,9 @@ Maurey](#sec-subspace-structure); and finally classes of Banach spaces:
 [uniformly convex and uniformly smooth spaces and the Milman–Pettis
 theorem](#sec-uniform-convexity),
 [superreflexivity and Enflo's renorming theorem](#sec-superreflexivity),
+[Rademacher type and cotype and $K$-convexity, with $K$-convexity under finite cotype of a space
+and of its dual from a preprint of OpenAI and polynomial bounds for the norm of the Rademacher
+projection from a preprint of Lupini](#sec-type-cotype-k-convexity),
 [weakly compactly generated and weakly Lindelöf determined spaces and the
 Amir–Lindenstrauss theorem](#sec-wcg-wld),
 [Asplund spaces and the Radon–Nikodým property](#sec-asplund-rnp),
@@ -85,6 +88,8 @@ classification](#sec-type-classification), [tensor products](#sec-von-neumann-te
 approximation theorem](#sec-traces-von-neumann) and [examples of factors, among
 them the hyperfinite factor of type II$_1$](#sec-factors). The entries then
 treat [compact operators](#sec-compact-operators),
+[symmetric operator ideals, with Lipschitz embeddings of their unit balls into Hilbert space
+from a preprint of Lupini](#sec-symmetric-operator-ideals),
 [AF algebras](#sec-af-algebras),
 [multiplier algebras and extensions](#sec-multipliers),
 [completely positive maps](#sec-completely-positive),

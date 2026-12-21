@@ -205,6 +205,7 @@ stem	primary	secondary	note
 46-functional-analysis/14-subspace-structure	46B03	46B20 46B15	
 46-functional-analysis/15-uniform-convexity	46B20	46B10	
 46-functional-analysis/16-superreflexivity	46B07	46B10 46B20	finite representability is local theory
+46-functional-analysis/76-type-cotype-k-convexity	46B07	46B09 46B28 42C10 47D06	Rademacher type, cotype and K-convexity are local theory
 46-functional-analysis/17-wcg-wld	46B26	46B50 54D30	
 46-functional-analysis/18-asplund-rnp	46B22	46G05 46B10	
 46-functional-analysis/19-banach-descriptive	46B20	03E15 54H05	judgement call: Banach or descriptive primary
@@ -234,6 +235,7 @@ stem	primary	secondary	note
 46-functional-analysis/38-traces-von-neumann	46L10	46L51	
 46-functional-analysis/39-factors	46L36	46L10 46L55	
 46-functional-analysis/40-compact-operators	46L05	47B07	
+46-functional-analysis/75-symmetric-operator-ideals	46L52	47B10 46B80 46B20	symmetric ideals of compact operators; under 46L so that it follows Hilbert spaces and compact operators
 46-functional-analysis/41-af-algebras	46L35	46L05 19K14	Elliott's classification, dimension groups
 46-functional-analysis/42-multipliers-extensions	46L05	19K33	
 46-functional-analysis/43-completely-positive	46L07	46L05	
@@ -260,6 +262,17 @@ stem	primary	secondary	note
 46-functional-analysis/59-matrix-bundles	46L05	46L35 55R15 18F20	
 46-functional-analysis/60-recursive-classification	46L35	46L05 18F20	
 46-functional-analysis/61-operator-algebra-classification	46L35	46L40 46L36 03E15	Borel complexity of isomorphism of separable operator algebras
+47-operator-theory/01-invertible-operators	47A05	47A10	invertible operators, one-sided inverses and the spectrum of an operator (47A10)
+47-operator-theory/02-fredholm-operators	47A53	47B07	
+47-operator-theory/03-compact-operators	47B07	47A10 47A53	the Riesz theory of compact operators and the Fredholm alternative; their spectrum (47A10)
+54-general-topology/08-topological-spaces	54A05		open and closed sets, neighbourhoods, interior, closure, frontier and dense sets
+54-general-topology/09-filter-convergence	54A20		limits and cluster points of filters, maps, sequences and nets
+54-general-topology/10-comparison-of-topologies	54A10		finer and coarser topologies, generated topologies, the lattice of topologies, discrete and indiscrete spaces
+54-general-topology/12-subspaces	54B05		subspaces, embeddings and locally closed sets
+54-general-topology/13-products-and-sums	54B10		product and sum topologies, their open sets, closures and maps
+54-general-topology/14-quotient-spaces	54B15		quotient spaces, quotient maps and open quotient maps
+54-general-topology/11-continuous-maps	54C05	54A10	continuity, relative continuity and pasting (54C05); induced, coinduced, initial and final topologies (54A10)
+54-general-topology/15-open-closed-maps	54C10	54C05	open and closed maps, open and closed embeddings (54C10); homeomorphisms (54C05)
 54-general-topology/01-baire-category	54E52	54H05 03E15	G-delta, nowhere dense, meagre and comeagre sets; Baire spaces
 54-general-topology/02-sequence-spaces	54E35	03E15 54C15 54B10	the metric of first differences on products of discrete spaces, retractions onto closed sets and countable products of metric spaces (54E35); trees, as in descriptive set theory (03E15)
 54-general-topology/03-polish-spaces	54E50	54E52 03E15	
