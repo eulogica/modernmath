@@ -263,7 +263,8 @@ $$
 and the polar $D^\circ\subseteq E$ of a set $D\subseteq F$ is defined in the same way. For a
 topological vector space $E$ and the pairing of $E$ and $E^*$, the polar of $A\subseteq E$ is a
 subset of $E^*$, and the polar of $D\subseteq E^*$ is a subset of $E$; the set $A^{\circ\circ}$
-is the *bipolar* of $A$ (Definition 3.18 of {cite}`Osborne2014`).
+is the *bipolar* of $A$ (Definition 3.18 of {cite}`Osborne2014`). Robertson and Robertson define polars and bipolars for pairings that separate the points of
+both spaces (Chapter II, §4 of {cite}`RobertsonRobertson1973`).
 :::
 
 :::{prf:proposition} Properties of polars
@@ -280,7 +281,11 @@ and let $A,A_i\subseteq E$.
    F:\langle x,y\rangle=0\text{ for every }x\in A\}$; and if the pairing separates the points of
    $F$, then $E^\circ=\{0\}$.
 
-(Proposition 3.19 and Theorem 3.20(g) of {cite}`Osborne2014`).
+(Proposition 3.19 and Theorem 3.20(g) of {cite}`Osborne2014`). For pairings that separate the points of both spaces, Robertson and Robertson prove
+(2), that $A^\circ$ is absolutely convex and $\sigma(F,E)$-closed, $A\subseteq A^{\circ\circ}$
+and the description of $A^\circ$ for a linear subspace $A$
+(Chapter II, §4, Proposition 9 and the remarks after it of {cite}`RobertsonRobertson1973`), and $A^{\circ\circ\circ}=A^\circ$
+(Chapter II, §4, Corollary 2 to Theorem 4 of {cite}`RobertsonRobertson1973`).
 :::
 
 :::{prf:proof}
@@ -303,7 +308,8 @@ Let $E$ be a locally convex space over $\mathbb{F}$ and $A\subseteq E$. For the 
 and $E^*$, the bipolar $A^{\circ\circ}$ is the closed absolutely convex hull of
 $A\cup\{0\}$, the smallest closed absolutely convex set containing $A$ and $0$. In particular,
 $B^{\circ\circ}=B$ for every non-empty closed absolutely convex set $B\subseteq E$
-(Theorem 3.20(a) and (b) of {cite}`Osborne2014`).
+(Theorem 3.20(a) and (b) of {cite}`Osborne2014`). Robertson and Robertson prove it for Hausdorff $E$ and non-empty $A$
+(Chapter II, §4, Corollary 1 to Theorem 4 of {cite}`RobertsonRobertson1973`).
 :::
 
 :::{prf:proof}

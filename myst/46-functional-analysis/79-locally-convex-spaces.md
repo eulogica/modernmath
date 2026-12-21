@@ -111,7 +111,12 @@ contained in $A$, the *balanced core* $\operatorname{core}(A)$, the union of all
 balanced subsets of $A$. The intersection of all absolutely convex sets containing $A$
 is the *absolutely convex hull* $\operatorname{absconv}(A)$, the smallest
 absolutely convex set containing $A$. If $E$ is a topological vector space, the
-intersection of all closed absolutely convex sets containing $A$ is the *closed absolutely convex hull* of $A$.
+intersection of all closed absolutely convex sets containing $A$ is the *closed absolutely convex hull* of $A$. Bourbaki calls these sets the balanced envelope, the
+balanced core, the balanced convex envelope and the balanced closed convex envelope; he
+defines the first two for vector spaces over valued division rings
+(Chapter I, §1, no. 5 of {cite}`Bourbaki1987TVS`), and the last two for real spaces
+(Chapter II, §2, nos 3 and 6 of {cite}`Bourbaki1987TVS`) and for complex spaces
+(Chapter II, §8, no. 2 of {cite}`Bourbaki1987TVS`).
 :::
 
 :::{prf:proposition} Balanced hulls and cores
@@ -127,6 +132,9 @@ Let $E$ be a vector space over $\mathbb{F}$ and $A\subseteq E$.
 1. If $E$ is a topological vector space, the closed absolutely convex hull of $A$ is
    the closure of $\operatorname{absconv}(A)$.
 
+Bourbaki notes (1) and (2) (Chapter I, §1, no. 5 of {cite}`Bourbaki1987TVS`), (3) and (4) for real
+spaces (Chapter II, §2, nos 3 and 6 of {cite}`Bourbaki1987TVS`), and (4) for complex spaces
+(Chapter II, §8, no. 2 of {cite}`Bourbaki1987TVS`).
 :::
 
 :::{prf:proof}
