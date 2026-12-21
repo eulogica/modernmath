@@ -466,7 +466,11 @@ way upstream").
     names start with a digit (the `pattern:` lines of `toc:` in `myst.yml`, and a
     `:glob:` toctree in each area's `index.md`), so a new entry needs no change
     there; at build time `myst/tools/site_map.py` replaces the patterns by the
-    entries grouped by sub-area, in the order of `part.tex`. mystmd warns about the toctree directives; that warning is expected
+    menu of the site, the tree of ModernMath below each area: its sub-areas (the strands
+    of `part.tex`), under each sub-area every subject of MSC2020 in it, and under each
+    subject the entries whose primary code it is (`msc/entries.tsv`), in the order of
+    `part.tex`; a subject that holds no entry links to its page at /msc/<code>/
+    (`menu()`, tested in `latex/tools/tests/test_menu.py`). mystmd warns about the toctree directives; that warning is expected
     while both engines are used.
 
 ## Figures (both versions)
