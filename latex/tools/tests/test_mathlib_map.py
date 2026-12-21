@@ -30,6 +30,29 @@ class MathlibMapTest(unittest.TestCase):
         for path, text in mathlib.targets(self.map, self.tree.classes):
             self.assertEqual(path.read_text(encoding="utf-8"), text, path)
 
+    def test_areas_mapped_on_the_class_pages_only_get_no_list(self):
+        written = {path.relative_to(mathlib.ROOT).as_posix() for path, _ in
+                   mathlib.targets(self.map, self.tree.classes)}
+        for area in mathlib.PAGES_ONLY:
+            slug = mathlib.folder_of(area)
+            with self.subTest(area=area):
+                self.assertTrue(slug)
+                self.assertNotIn(mathlib.layout.tex_rel(f"{slug}/00-about"), written)
+                self.assertNotIn(mathlib.layout.myst_rel(f"{slug}/00-about"), written)
+
+    def test_a_list_in_an_introduction_of_an_area_mapped_on_pages_only_fails(self):
+        mapping = {"46H30": ["Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean"]}
+        stray = f"About.\n{mathlib.BEGIN}\n{mathlib.END}\n"
+        with mock.patch.object(Path, "read_text", return_value=stray), \
+                self.assertRaisesRegex(SystemExit, "class pages only"):
+            mathlib.targets(mapping, self.tree.classes)
+
+    def test_class_pages_of_partially_mapped_areas_say_so(self):
+        for code in ("46-XX", "46H30", "47A60"):
+            with self.subTest(code=code):
+                self.assertIn(pages.esc(mathlib.PARTIAL), pages.mathlib_html(self.tree, code, self.map))
+        self.assertNotIn(pages.esc(mathlib.PARTIAL), pages.mathlib_html(self.tree, "33-XX", self.map))
+
     def test_the_classes_come_in_the_order_of_msc2020(self):
         codes = list(self.map)
         self.assertEqual(codes, sorted(codes, key=mathlib.sort_key))
