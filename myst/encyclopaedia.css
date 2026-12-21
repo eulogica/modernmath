@@ -7,6 +7,11 @@
    (tools/head_tags.py), so they drop the icon; links to other sites keep it. The theme
    shows the icon by a longer selector, which a plain rule here would lose to. */
 a.link[href^="https://modernmath.com/"] > .link-icon { display: none !important; }
+/* So do the subjects of MSC2020 in the menu that hold no entry: each links to its page in
+   the tree of ModernMath (menu() in tools/site_map.py). They are in a lighter tone, so
+   that the subjects that hold entries stand out. */
+.myst-primary-sidebar-toc a[href^="https://modernmath.com/"] > svg { display: none !important; }
+.myst-primary-sidebar-toc a[href^="https://modernmath.com/msc/"] { opacity: 0.6; }
 
 /* The links after each statement, written by tools/site_map.py at build time. */
 .dep-links {
