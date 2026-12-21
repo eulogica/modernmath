@@ -43,6 +43,9 @@ Maurey](#sec-subspace-structure); and finally classes of Banach spaces:
 [uniformly convex and uniformly smooth spaces and the Milman–Pettis
 theorem](#sec-uniform-convexity),
 [superreflexivity and Enflo's renorming theorem](#sec-superreflexivity),
+[Rademacher type and cotype and $K$-convexity, with $K$-convexity under finite cotype of a space
+and of its dual from a preprint of OpenAI and polynomial bounds for the norm of the Rademacher
+projection from a preprint of Lupini](#sec-type-cotype-k-convexity),
 [weakly compactly generated and weakly Lindelöf determined spaces and the
 Amir–Lindenstrauss theorem](#sec-wcg-wld),
 [Asplund spaces and the Radon–Nikodým property](#sec-asplund-rnp),
@@ -50,11 +53,13 @@ Amir–Lindenstrauss theorem](#sec-wcg-wld),
 with the complexity of isomorphism and of linear isometry,
 [ordered Banach spaces, normal cones, the sequential Dini property and Lipschitz
 decompositions](#sec-ordered-banach-spaces),
-[Banach lattices, Kakutani's representation theorem, order continuous norms and
-$p$-convexity](#sec-banach-lattices), and
+[Banach lattices, Kakutani's representation theorem, order continuous norms,
+$p$-convexity and eigenvectors of positive contractions](#sec-banach-lattices),
 [free Banach lattices, their norms for classes defined by homogeneous
 inequalities, and nonisomorphic spaces with isomorphic free
-lattices](#sec-free-banach-lattices).
+lattices](#sec-free-banach-lattices), and
+[projective and semiprojective Banach lattices, which are defined by liftings of lattice
+homomorphisms](#sec-projective-banach-lattices).
 *46Cxx Inner product spaces and their generalizations, Hilbert spaces* treats
 [Hilbert spaces](#sec-hilbert-spaces). *46Gxx Measures, integration,
 derivative, holomorphy (all involving infinite-dimensional spaces)* treats [the derivatives of
@@ -83,6 +88,8 @@ classification](#sec-type-classification), [tensor products](#sec-von-neumann-te
 approximation theorem](#sec-traces-von-neumann) and [examples of factors, among
 them the hyperfinite factor of type II$_1$](#sec-factors). The entries then
 treat [compact operators](#sec-compact-operators),
+[symmetric operator ideals, with Lipschitz embeddings of their unit balls into Hilbert space
+from a preprint of Lupini](#sec-symmetric-operator-ideals),
 [AF algebras](#sec-af-algebras),
 [multiplier algebras and extensions](#sec-multipliers),
 [completely positive maps](#sec-completely-positive),

@@ -240,7 +240,7 @@ def read_entries(classes):
                 problems.append(f"{stem}: {code!r} is not a five-character subject of MSC2020")
         if primary in secondary:
             problems.append(f"{stem}: {primary} is both primary and secondary")
-        text = (LATEX_TOOLS.parents[1] / "latex" / "entries" / f"{stem}.tex").read_text()
+        text = (LATEX_TOOLS.parents[1] / "latex" / "entries" / f"{stem}.tex").read_text(encoding="utf-8")
         m = re.search(r"\\section\{(.*?)\}\\label", text)
         out.append({"stem": stem, "title": site_map.plain(m.group(1)) if m else stem,
                     "url": f"/{site_map.myst_slug(stem)}", "part": layout.PART_TITLE[layout.part_of(stem)],
@@ -405,14 +405,16 @@ def write(outdir, nodes, forms, tree, crossref):
     db.close()
     meta = {"source": SOURCE, "sha256": SHA256, "licence": LICENCE}
     (outdir / "msc-tree.json").write_text(json.dumps({"meta": meta, "tree": nested(nodes)},
-                                                     ensure_ascii=False, separators=(",", ":")))
+                                                     ensure_ascii=False, separators=(",", ":")),
+                                          encoding="utf-8", newline="\n")
     used_forms = {e["target"] for e in crossref} | {e["source"] for e in crossref}
     graph_nodes = [{k: n[k] for k in ("id", "rank", "kind", "title", "url") if n.get(k) is not None}
                    for n in nodes + [f for f in forms if f["id"] in used_forms]]
     edges = ([{"source": e["parent"], "target": e["child"], "type": "tree"} for e in tree]
              + [{k: v for k, v in e.items() if v is not None} for e in crossref])
     (outdir / "msc-crossref.json").write_text(json.dumps({"meta": meta, "nodes": graph_nodes, "edges": edges},
-                                                         ensure_ascii=False, separators=(",", ":")))
+                                                         ensure_ascii=False, separators=(",", ":")),
+                                              encoding="utf-8", newline="\n")
     return path
 
 

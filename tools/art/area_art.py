@@ -120,7 +120,8 @@ def cards(areas):
         page = browser.new_page(viewport={"width": 1200, "height": 630})
         for code, slug, title in areas:
             size = 62 if len(title) < 24 else 52 if len(title) < 38 else 46
-            page_file.write_text(CARD.format(art=art, title=title, code=code, slug=slug, size=size))
+            page_file.write_text(CARD.format(art=art, title=title, code=code, slug=slug, size=size),
+                                 encoding="utf-8", newline="\n")
             page.goto(page_file.as_uri())
             page.wait_for_timeout(250)
             png = OUT / f"{slug}-card.png"
@@ -138,7 +139,8 @@ def main():
     areas = [(folder[:2], folder[3:], title) for folder, title, _ in layout.PARTS]
     for code, slug, title in areas:
         for theme, suffix in (("light", ""), ("dark", "-dark")):
-            (OUT / f"{slug}-banner{suffix}.svg").write_text(banner(code, title, theme))
+            (OUT / f"{slug}-banner{suffix}.svg").write_text(banner(code, title, theme),
+                                                            encoding="utf-8", newline="\n")
     print(f"Drew the banners of {len(areas)} areas")
     if "--banners-only" not in sys.argv:
         cards(areas)

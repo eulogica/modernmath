@@ -81,7 +81,7 @@ def items(latex_dir):
     for stem in layout.stems(latex_dir):
         if layout.is_intro(stem):
             continue
-        text = re.sub(r"(?<!\\)%.*", "", (latex_dir / "entries" / f"{stem}.tex").read_text())
+        text = re.sub(r"(?<!\\)%.*", "", (latex_dir / "entries" / f"{stem}.tex").read_text(encoding="utf-8"))
         last = None
         for m in ENV.finditer(text):
             env = m.group(1)
@@ -171,7 +171,7 @@ def check(latex_dir):
     for stem in layout.stems(latex_dir):
         if layout.is_intro(stem):
             continue
-        text = re.sub(r"(?<!\\)%.*", "", (latex_dir / "entries" / f"{stem}.tex").read_text())
+        text = re.sub(r"(?<!\\)%.*", "", (latex_dir / "entries" / f"{stem}.tex").read_text(encoding="utf-8"))
         text = re.sub(r"\\(cite|ref|label|uses|eqref)[a-z]*\*?(\[[^\]]*\])*\{[^}]*\}", "", text)
         for m in SCOPE.finditer(text):
             line = text.count("\n", 0, m.start()) + 1
@@ -239,7 +239,7 @@ def main():
         for f in fs:
             counts[stem][f["check"]] += 1
     if a.json:
-        Path(a.json).write_text(json.dumps(found, ensure_ascii=False, indent=1) + "\n")
+        Path(a.json).write_text(json.dumps(found, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     if a.entry:
         for f in found.get(a.entry, []):
             print(f'{f["check"]:12} {f["label"] or "":45} {f["detail"]}')

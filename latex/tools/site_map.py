@@ -100,7 +100,7 @@ SYMBOLS = {"infty": "∞", "ell": "ℓ", "omega": "ω", "alpha": "α", "beta": "
            "times": "×", "otimes": "⊗", "rtimes": "⋊", "le": "≤", "leq": "≤", "ge": "≥",
            "geq": "≥", "to": "→", "colon": ":", "ldots": "…", "cdots": "⋯", "lt": "<", "gt": ">",
            "cong": "≅", "subseteq": "⊆", "in": "∈", "nu": "ν", "rho": "ρ", "Omega": "Ω",
-           "sim": "∼", "dashv": "⊣"}
+           "sim": "∼", "dashv": "⊣", "Gamma": "Γ", "dots": "…"}
 BLACKBOARD = {"Z": "ℤ", "N": "ℕ", "Q": "ℚ", "R": "ℝ", "C": "ℂ", "T": "𝕋", "S": "𝕊"}
 SCRIPT = dict(zip("ABCDEFGHIJKLMNOPQRSTUVWXYZ", "𝒜ℬ𝒞𝒟ℰℱ𝒢ℋℐ𝒥𝒦ℒℳ𝒩𝒪𝒫𝒬ℛ𝒮𝒯𝒰𝒱𝒲𝒳𝒴𝒵"))
 WRAPPERS = r"mathrm|operatorname|mathcal|mathfrak|mathbf|mathsf|mathit|text|textup|textrm|" \
@@ -173,7 +173,7 @@ def read(latex_dir):
     raw = []  # (label, where, uses) before aliases are resolved
     section = 0
     for stem in files:
-        text = (latex_dir / "entries" / f"{stem}.tex").read_text()
+        text = (latex_dir / "entries" / f"{stem}.tex").read_text(encoding="utf-8")
         text = re.sub(r"(?<!\\)%.*", "", text)
         # Figures are numbered within their section, as \\numberwithin{figure}{section}.
         for k, fm in enumerate(FIGURE.finditer(text), 1):

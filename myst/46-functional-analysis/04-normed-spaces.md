@@ -70,6 +70,22 @@ $\|Tx-T_nx\|\leq\varepsilon$ for $\|x\|\leq1$ and $n\geq N$, so $T$ is bounded
 and $\|T-T_n\|\to0$ (proof of Proposition 2.2.3 of {cite}`Davidson2025`).
 :::
 
+:::{prf:definition} Compact operators
+:label: def-compact-operator
+
+An operator $T\colon X\to Y$ between Banach spaces is *compact* if the closure of
+$T(B_X)$ is compact, and has *finite rank* if $T(X)$ is finite-dimensional
+(Definition 5.1.1 and Example 5.1.3 of {cite}`Davidson2025`).
+:::
+
+:::{prf:proposition}
+:label: prop-compact-operators
+
+For Banach spaces $X$ and $Y$, the compact operators from $X$ to $Y$ form a norm-closed subspace
+of $B(X,Y)$ that contains the operators of finite rank
+(Theorem 5.1.2 and Example 5.1.3 of {cite}`Davidson2025`).
+:::
+
 :::{prf:definition} Equivalent norms, isomorphisms and isometries
 :label: def-equivalent-norms
 

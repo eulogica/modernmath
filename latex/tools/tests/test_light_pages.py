@@ -116,7 +116,7 @@ class LightPages(unittest.TestCase):
             short, long = Path(folder, "a", "index.html"), Path(folder, "b", "index.html")
             for path, html in ((short, page()), (long, page(BODY * 40))):
                 path.parent.mkdir()
-                path.write_text(html, encoding="utf-8")
+                path.write_text(html, encoding="utf-8", newline="\n")
             with mock.patch.object(light_pages, "LIMIT", len(page()) + 1000), \
                     mock.patch.object(sys, "argv", ["light_pages.py", folder]), \
                     redirect_stdout(io.StringIO()) as said:
@@ -128,7 +128,7 @@ class LightPages(unittest.TestCase):
     def test_tex_in_mathml_is_not_raw_tex(self):
         with tempfile.TemporaryDirectory() as folder:
             path = Path(folder, "index.html")
-            path.write_text(light_pages.lighten(page()), encoding="utf-8")
+            path.write_text(light_pages.lighten(page()), encoding="utf-8", newline="\n")
             self.assertEqual(check_site.problems(path), [])
 
 

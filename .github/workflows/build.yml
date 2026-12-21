@@ -68,6 +68,7 @@ jobs:
         run: |
           python3 formal/tools/check.py
           python3 formal/tools/ledger.py --check
+          python3 formal/tools/formalization_yaml.py --check
 
       - name: Get the certificates of the Lean proofs (branch formal-data)
         # Written by certify.yml; both sites show them, the atlas counts them, and a result
@@ -87,7 +88,9 @@ jobs:
         run: python3 latex/tools/roadmap_ready.py || true
 
       - name: Check the MSC2020 data of the tree of ModernMath
-        run: python3 msc/tools/msc.py check
+        run: |
+          python3 msc/tools/msc.py check
+          python3 msc/tools/mathlib.py check
 
       - uses: actions/setup-node@v4
         with:

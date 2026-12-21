@@ -13,8 +13,10 @@ Rules (also stated in AGENTS.md):
     renumbered or reworded. If an item is removed for good, keep its line: the
     tag page will say the item no longer exists.
   * Tags are four characters, digits and capital letters, assigned in order
-    within the block of the entry's part: the first character is the block
-    (latex/tools/layout.py), so work on different parts never assigns the same tag.
+    within the block of the entry's part: a tag begins with its block, one
+    character (A...) or, under Z, two (Z0 ... ZZ) (latex/tools/layout.py), so work
+    on different parts never assigns the same tag. A part with several blocks
+    takes the first that has room.
 
 Usage:
     python3 tools/tags.py assign    # give every new \\label a tag (appends)
@@ -61,7 +63,7 @@ def from_tag(t: str) -> int:
 def read_tags():
     pairs = []
     if TAGS.exists():
-        for line in TAGS.read_text().splitlines():
+        for line in TAGS.read_text(encoding="utf-8").splitlines():
             line = line.strip()
             if line and not line.startswith("#"):
                 tag, label = line.split()
@@ -94,13 +96,43 @@ def labels_in_order():
     """(label, stem) in document order."""
     out = []
     for stem, path in entry_files():
-        out += [(label, stem) for label in LABEL_RE.findall(path.read_text())]
+        out += [(label, stem) for label in LABEL_RE.findall(path.read_text(encoding="utf-8"))]
     return out
 
 
 def block_of(stem):
-    """The tag block of an entry: its part's, or 0 for the front matter."""
-    return layout.BLOCK.get(layout.part_of(stem) or "", 0)
+    """The tag blocks of an entry, as prefixes: its part's, or ("0",) for the front matter."""
+    return layout.BLOCK.get(layout.part_of(stem) or "", ("0",))
+
+
+def block_errors(blocks=None):
+    """What is wrong with the tag blocks of layout.PARTS: a block that is not one
+    character or Z and a second one, a block given to two parts, or a block under Z
+    beside Z itself, which would share its tags."""
+    blocks = layout.BLOCK if blocks is None else blocks
+    errors, owner = [], {}
+    for slug, prefixes in blocks.items():
+        for p in prefixes:
+            if not (len(p) == 1 and p in ALPHABET and p != "Z"
+                    or len(p) == 2 and p[0] == "Z" and p[1] in ALPHABET):
+                errors.append(f"{slug}: the tag block {p!r} is neither one character "
+                              "(0-9, A-Y) nor Z and one character (Z0 ... ZZ)")
+            if p in owner:
+                errors.append(f"{slug}: the tag block {p} is also the block of {owner[p]}")
+            owner.setdefault(p, slug)
+    return errors
+
+
+def next_tag(prefixes, used):
+    """The next free tag of a part whose blocks are these prefixes: one after the last
+    tag of the first block with room. A block is full when its last tag is used."""
+    for p in prefixes:
+        last = max((t for t in used if t.startswith(p)), default=None)
+        n = from_tag(p.ljust(4, "0")) if last is None else from_tag(last) + 1
+        if n <= from_tag(p.ljust(4, "Z")):
+            return to_tag(n)
+    sys.exit(f"The tag blocks {', '.join(prefixes)} are full: give the area another "
+             "block in latex/tools/layout.py (PARTS)")
 
 
 def items_with_two_labels():
@@ -109,7 +141,7 @@ def items_with_two_labels():
     of the proof trees, and the other label's tag never gets a page."""
     groups = []
     for _, path in entry_files():
-        text = re.sub(r"(?<!\\)%.*", "", path.read_text())
+        text = re.sub(r"(?<!\\)%.*", "", path.read_text(encoding="utf-8"))
         current = []
         for m in ITEM_OR_LABEL_RE.finditer(text):
             if not m.group(1):
@@ -153,27 +185,29 @@ def main():
         retagged = labels_tagged_twice(pairs)
         for label, tags in retagged.items():
             print(f"latex/tags gives the label {label} the tags {', '.join(tags)}; keep one")
-        if doubled or missing or twice or shared or retagged:
+        wrong = block_errors()
+        for line in wrong:
+            print(line)
+        if doubled or missing or twice or shared or retagged or wrong:
             sys.exit(1)
         print(f"All labels have tags ({len(pairs)} tags).")
         return
     if cmd != "assign":
         sys.exit(__doc__)
-    # The next tag of each block: the first character of a tag is its part's block.
-    taken = {}
-    for t, _ in pairs:
-        n = from_tag(t)
-        taken[n // 36 ** 3] = max(taken.get(n // 36 ** 3, 0), n)
+    # A new tag begins with one of its part's blocks (block_of, next_tag).
+    wrong = block_errors()
+    if wrong:
+        sys.exit("\n".join(wrong))
+    used = {t for t, _ in pairs}
     new_lines = []
     for label, stem in missing:
-        block = block_of(stem)
-        n = taken.get(block, block * 36 ** 3 - 1) + 1
-        taken[block] = n
-        new_lines.append(f"{to_tag(n)} {label}")
+        tag = next_tag(block_of(stem), used)
+        used.add(tag)
+        new_lines.append(f"{tag} {label}")
     if new_lines:
         header = "" if TAGS.exists() else (
             "# Permanent tags: TAG LABEL. Append-only; never edit or delete lines.\n")
-        with TAGS.open("a") as fh:
+        with TAGS.open("a", encoding="utf-8", newline="\n") as fh:
             fh.write(header + "\n".join(new_lines) + "\n")
     print(f"Assigned {len(new_lines)} new tag(s); {len(pairs) + len(new_lines)} in total.")
 
