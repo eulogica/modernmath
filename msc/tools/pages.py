@@ -14,7 +14,8 @@ breadcrumb under the title (crumbs_html()). This script writes, into SITE/msc/:
     placed under it, msc/entries.tsv), its note, the cross-references from it and
     to it, and a drawing of its neighbourhood in the cross-reference graph; for the
     classes of msc/guides.yaml, all this follows a reading guide, what the subject is
-    and the entries to start with;
+    and the entries to start with; and for the classes of msc/mathlib.yaml, and those
+    above them, the folders and files of Mathlib on the class (msc/tools/mathlib.py);
   * /msc/, the interactive tree and cross-reference graph (msc/tools/viewer.html);
   * /msc/data/: msc.sqlite, msc-tree.json and msc-crossref.json (msc.py build), and
     the compact msc.json that the interactive page reads.
@@ -35,6 +36,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(HERE.parents[1] / "latex" / "tools"))
+import mathlib  # noqa: E402
 import msc  # noqa: E402
 import site_map  # noqa: E402
 
@@ -317,7 +319,27 @@ def guide_html(t, code, guide):
             f'<h2 class="place">{esc(code)} in the tree of ModernMath</h2>')
 
 
-def page(t, code, guide=None):
+def mathlib_html(t, code, lib):
+    """The folders and files of Mathlib on a class, and on the classes under it."""
+    own = lib.get(code, [])
+    below = [c for c in lib if c != code and code in t.path(c)]
+    if not own and not below:
+        return ""
+    def paths(ps):
+        return ", ".join(f'<a href="{esc(mathlib.source_url(p))}"><code>{esc(p)}</code></a>' for p in ps)
+    out = ('<section class="kids mathlib"><h2>In Mathlib</h2><p class="sub">Folders and files of '
+           'Mathlib mainly about this class, at the commit pinned by ModernMath, each under the most '
+           'specific class it fits (msc/mathlib.yaml).</p>')
+    out += (f'<ul class="list">' + "".join(f"<li>{paths([p])}</li>" for p in own) + "</ul>" if own
+            else '<p class="none">No folder or file of Mathlib is listed under this class itself.</p>')
+    if below:
+        out += (f'<h3>Under the classes below it ({len(below)})</h3><ul class="list">'
+                + "".join("<li>" + link(t, c) + f'<span class="n">{paths(lib[c])}</span></li>' for c in below)
+                + "</ul>")
+    return out + "</section>"
+
+
+def page(t, code, guide=None, lib=None):
     n = t.node[code]
     form = code in t.forms
     rank = n["rank"]
@@ -371,6 +393,8 @@ def page(t, code, guide=None):
             blocks.append(f'<section class="kids"><h2>Entries of ModernMath ({len(kids)})</h2>'
                           f'<p class="sub">Each entry is placed under the subject of its primary MSC2020 code.</p>'
                           f'{body}</section>')
+    if lib and not form:
+        blocks.append(mathlib_html(t, code, lib))
     out = t.msc_out(code)
     inc = t.msc_in(code)
     xr = '<section class="xref"><h2>Cross-references</h2>'
@@ -567,11 +591,12 @@ def main(argv):
     (out / "index.html").write_text(viewer, encoding="utf-8", newline="\n")
     count = 0
     guided = guides(t)
+    lib = mathlib.read(t.classes)
     for code in t.node:
         if code == msc.ROOT or code in t.entries:  # the home page, and the entries' own pages
             continue
         (out / code).mkdir()
-        (out / code / "index.html").write_text(page(t, code, guided.get(code)), encoding="utf-8", newline="\n")
+        (out / code / "index.html").write_text(page(t, code, guided.get(code), lib), encoding="utf-8", newline="\n")
         count += 1
     print(f"Wrote the pages of the tree of ModernMath: {count} classes of MSC2020 at /msc/<code>/, "
           f"the interactive tree and cross-reference graph at /msc/, and the data at /msc/data/")
