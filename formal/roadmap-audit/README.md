@@ -117,7 +117,6 @@ checks of the audit need the archive's scripts, whose commands its own README gi
 
 - the sub-areas named as one of their roadmaps, RiemannSurfaces and TopologicalFields
   (B1): a partial export of 12Jxx or 30Fxx exits 2 without `--name`;
-- the names already used in TauCetiRoadmap, such as CompactOperators and BanachAlgebras
-  (B2);
-- the seven entries with no section (A1);
+- the names already used in TauCetiRoadmap, such as BanachAlgebras (B2);
+- the entries with no section, fifteen on `main` at `8d716f1` (A1);
 - the Tau Ceti pin, `860c6c9` in ModernMath against `f98bd9c` in TauCetiRoadmap (C2).
