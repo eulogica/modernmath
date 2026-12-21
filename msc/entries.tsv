@@ -61,8 +61,11 @@ stem	primary	secondary	note
 03-mathematical-logic/32-computability-relations	03E15	03D30 03D28	Turing equivalence and other computability-theoretic relations as countable Borel equivalence relations
 03-mathematical-logic/33-compact-realisations	03E15	46B45	ℓ^p equivalence relations on the Hilbert cube and on a dyadic grid; Gao's reduction to ℓ^∞
 03-mathematical-logic/34-reducibility-map	03E15	20F65 20K15 37B05 37B10	A map of Borel reducibility among benchmarks and classification problems from algebra, dynamics and geometric group theory
+03-mathematical-logic/62-ideals-natural-numbers	03E15	03E05 28A12 54H05	Ideals on the natural numbers: Borel classes, lower semicontinuous submeasures, P-ideals and P⁺-ideals
 03-mathematical-logic/58-ordinal-notations	03F15	03D20 03E10	
 03-mathematical-logic/59-presburger-arithmetic	03F30	03C10 20M14	
+03-mathematical-logic/61-heyting-algebras	03G25	06D20 06D22	
+03-mathematical-logic/60-hyperreal-numbers	03H05	26E35 12J15	
 06-order/01-partially-ordered-groups	06F15	20F60	
 06-order/02-bi-orderable-groups	06F15	20F60	
 06-order/03-archimedean-groups	06F15	06F20	Hölder: Archimedean groups are abelian
@@ -271,6 +274,9 @@ stem	primary	secondary	note
 54-general-topology/14-quotient-spaces	54B15		quotient spaces, quotient maps and open quotient maps
 54-general-topology/11-continuous-maps	54C05	54A10	continuity, relative continuity and pasting (54C05); induced, coinduced, initial and final topologies (54A10)
 54-general-topology/15-open-closed-maps	54C10	54C05	open and closed maps, open and closed embeddings (54C10); homeomorphisms (54C05)
+54-general-topology/16-bases-countability	54D70	54D65	bases and subbases, first and second countability (54D70); separable spaces and separable sets (54D65)
+54-general-topology/17-sequential-spaces	54D55	54A20	sequential closure, Fréchet–Urysohn spaces and sequential spaces (54D55); cluster points and subsequences in first countable spaces (54A20)
+54-general-topology/18-lindelof-spaces	54D20		Lindelöf and hereditarily Lindelöf sets and spaces, and Lindelöf's theorem
 54-general-topology/01-baire-category	54E52	54H05 03E15	G-delta, nowhere dense, meagre and comeagre sets; Baire spaces
 54-general-topology/02-sequence-spaces	54E35	03E15 54C15 54B10	the metric of first differences on products of discrete spaces, retractions onto closed sets and countable products of metric spaces (54E35); trees, as in descriptive set theory (03E15)
 54-general-topology/03-polish-spaces	54E50	54E52 03E15	
