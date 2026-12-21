@@ -32,8 +32,9 @@ tools use to point to the code and to draw the proof trees. The site shows them:
 | `data/mathlib-lean.json` | what Lean itself says about them: full signature, axioms, dependencies (`lean/Extract.lean`) |
 | `vendor/mathlib/` | Mathlib's lists of theorems (`docs/100.yaml`, `1000.yaml`, `overview.yaml`, `undergrad.yaml`), unmodified, with Mathlib's licence |
 | `vendor/1000-plus/` | the [1000+ theorems](https://1000-plus.github.io) data (public domain), compacted to one JSON file |
-| `tools/` | `formal.py` (read by the site tools), `locate.py`, `check.py`, `suggest.py`, `lean_data.py`, `certify.py`, `ledger.py` |
-| `lean/` | a Lake project that depends on Mathlib at the pinned commit: the extraction script, and ModernMath's own Lean library (`lean/ModernMath`: definitions, statement files and proof files, with `lean/comparator/`), under the Apache License 2.0 (`lean/LICENSE`) |
+| `tools/` | `formal.py` (read by the site tools), `locate.py`, `check.py`, `suggest.py`, `lean_data.py`, `certify.py`, `ledger.py`, `formalization_yaml.py`, `roadmap.py` (writes the entries as roadmaps for Tau Ceti: LEAN-PLAN.md, "Exporting to Tau Ceti as roadmaps") |
+| `roadmap-audit/` | the audit of `tools/roadmap.py` of 21 December 2026: its report, the reconciliation of its figures, the obligations it leaves to the maintainers, and the findings of the agent that reviewed its repair |
+| `lean/` | a Lake project that depends on Mathlib at the pinned commit: the extraction script, and ModernMath's own Lean library (`lean/ModernMath`: definitions, statement files and proof files, with `lean/comparator/`), under the Apache License 2.0 (`lean/LICENSE`), and its self-report, `lean/formalization.yaml` ("The self-report") |
 | `LEDGER.md`, `ledger.json` | the ledger of ModernMath's Lean code by provenance and human review (`tools/ledger.py`) |
 | `reviews.yaml` | the human reviews of Lean code native to ModernMath, recorded by the reviewers |
 | `upstream.yaml` | the way of ModernMath's own Lean code to Mathlib or Tau Ceti: the stages it has reached ("The way upstream") |
@@ -156,6 +157,35 @@ put them in `_certificates/`:
     mkdir -p _certificates && git fetch origin formal-data && \
       git archive FETCH_HEAD certificates | tar -x -C _certificates --strip-components=1
 
+`.github/workflows/recheck.yml`, *Check a certificate again*, checks one certificate again
+from scratch, for a reader who runs it from a fork of ModernMath with the tag of the
+statement: it verifies the certificate's signed provenance (`gh attestation verify`, which
+must name `certify.yml` as the signer), checks out the commit named in the certificate,
+checks the SHA-256 of the files it read, the Lean toolchain and the Mathlib commit against
+those it records, and runs `lake comparator --paranoid` in a workspace where nothing else
+has been built. Its summary gives the outcome of each step. On pull requests that change
+it, it checks the certificate of tag 9300.
+
+### The self-report
+
+`lean/formalization.yaml` reports on ModernMath's Lean library in the format
+[formalization.yaml](https://github.com/mathlib-initiative/formalization.yaml) (version
+v0.4) of the Mathlib Initiative: what it formalises, how its code was produced, how
+faithfully it follows the entries and how it has been reviewed. The fields above its marker
+line are written by hand: the project, its automation, its fidelity, its review and its
+acknowledgements. Everything below the marker is written by `tools/formalization_yaml.py`
+from the repository: the entries formalised, one for each configuration in
+`lean/comparator/`, with their MSC2020 codes and the arXiv categories of their areas; the
+sorries of the proof and definition files, the axioms that `lake comparator` permits and the
+main results, the theorems it checks; every definition and statement of ModernMath that the
+library states, with its Lean declaration and whether it is proved; and the libraries that
+`lean/lakefile.toml` requires, at their pinned commits. Run it after changing the Lean
+library or its comparator configurations, and commit the result: the build runs it with
+`--check`, which fails when the file is out of date, when the hand-written part lacks a
+field that the format requires, or when it says that the code is unchecked although
+`reviews.yaml` records a review of ModernMath's own code. An area that gains Lean code needs
+its arXiv category in `ARXIV` in the script.
+
 ## The way upstream
 
 ModernMath's own Lean code is written to be proposed, after revision, to Mathlib or to
@@ -237,3 +267,31 @@ Mathlib's copyright header ("Copyright (c) YEAR AUTHORS. All rights reserved. /
 Released under Apache 2.0 license as described in the file LICENSE. / Authors:
 ..."), and follows Mathlib's naming conventions, style and documentation
 guidelines. LEAN-PLAN.md describes the library and the way to Mathlib.
+
+## Roadmap export validation
+
+`python3 formal/tools/roadmap.py --list` lists the sub-areas available for export.
+The default mode supports partial exports and reports dependencies outside their scope.
+Use `--strict --with-dependencies` to export the transitive entry closure across sub-areas
+and validate it globally. Use `--strict` alone to keep an explicitly selected subset and
+fail on requirements that the subset does not supply. Full usage, supplier trust rules
+and exit statuses are in [LEAN-PLAN.md](../LEAN-PLAN.md#exporting-to-tau-ceti-as-roadmaps).
+
+Strict mode checks the raw source graph as well as a single graph over the written
+roadmap directories, and detects cross-area cycles. In both modes the written `*Needs:*`
+paragraphs are compared with the source graph, so that a dependency that rendering
+would omit, including one reached through a remark, is a problem. It accepts a library
+supplier only when its covering link agrees with the pinned declaration inventories; an
+external roadmap reference remains a required target, not a proved supplier. This is
+metadata and dependency validation, not a Lean build.
+
+Exit status is 0 for success in the selected mode, 1 for validation problems, and 2 for
+usage or input/output errors. `--report PATH` saves the validation evidence as JSON;
+written drafts remain available when validation returns 1. Regression tests are in
+`latex/tools/tests/test_roadmap.py` and `test_roadmap_strict.py` and run with the normal
+`python3 -m unittest discover -s latex/tools/tests -p 'test_*.py'` suite.
+
+The exporter was audited on 21 December 2026 ([roadmap-audit/](roadmap-audit/README.md)).
+The decisions that the audit leaves to the maintainers are in
+[roadmap-audit/OBLIGATIONS.md](roadmap-audit/OBLIGATIONS.md). They include the names that
+Tau Ceti already uses, and the entries with no section.

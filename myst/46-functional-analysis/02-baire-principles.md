@@ -139,12 +139,35 @@ P=\operatorname{ran}(I-P)$ is closed, $x=Px+(I-P)x$, and $Y\cap\ker P=\{0\}$
 (discussion following Definition 2.7.1 of {cite}`Davidson2025`).
 :::
 
+:::{prf:proposition} Finite-dimensional and finite-codimensional subspaces
+:label: prop-finite-complemented
+
+Let $X$ be a Banach space and $V$ a closed subspace of $X$. If $V$ is
+finite-dimensional, or if $X/V$ is finite-dimensional, then $V$ is complemented
+(Lemma 5.2.1 of {cite}`Davidson2025`; Section 2.4, Examples 1 and 2 of {cite}`Brezis2011`).
+:::
+
+:::{prf:proof}
+Let $v_1,\dots,v_n$ be a basis of $V$ and $\varphi_1,\dots,\varphi_n$ the coordinate
+functionals on $V$, with $\varphi_i(v_j)=1$ for $i=j$ and $0$ otherwise. They are
+continuous, since by {prf:ref}`thm-finite-dimensional-norms` the norm of $V$ is
+equivalent to the norm $\sum_i|a_i|$ of the coefficients, and by
+{prf:ref}`thm-hahn-banach` they extend to $\tilde\varphi_i\in X^*$. Then
+$Px=\sum_i\tilde\varphi_i(x)v_i$ is a bounded idempotent with range $V$, so $V$ is
+complemented by {prf:ref}`prop-complemented-projections`. If instead $X/V$ has
+finite dimension $n$, choose $x_1,\dots,x_n\in X$ whose classes form a basis of $X/V$,
+and let $W$ be their span. Every $x\in X$ satisfies $x+V=\sum_ia_i(x_i+V)$ for some
+scalars $a_i$, so $x-\sum_ia_ix_i\in V$ and $X=V+W$; and if $\sum_ia_ix_i\in V$, then
+$\sum_ia_i(x_i+V)=0$, so all $a_i=0$ and $V\cap W=\{0\}$. The subspace $W$ is
+finite-dimensional, hence closed ({prf:ref}`thm-finite-dimensional-norms`), so it is
+a complement of $V$ (proof of Lemma 5.2.1 of {cite}`Davidson2025`).
+:::
+
 :::{prf:example}
 :label: ex-complemented-subspaces
 
 1. Finite-dimensional subspaces and closed subspaces of finite codimension of
-   a Banach space are complemented; for the former, one extends the coordinate
-   functionals by {prf:ref}`thm-hahn-banach`
+   a Banach space are complemented ({prf:ref}`prop-finite-complemented`)
    (Section 2.4, Examples 1 and 2 of {cite}`Brezis2011`).
 1. Every closed subspace of a Hilbert space is complemented, by its
    orthogonal complement ({prf:ref}`thm-closed-convex-projection`)
