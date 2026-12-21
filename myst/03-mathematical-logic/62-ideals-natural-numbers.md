@@ -11,7 +11,8 @@ $\boldsymbol{\Sigma}^0_2$, $\boldsymbol{\Pi}^0_3$ and $\boldsymbol{\Sigma}^0_4$
 semicontinuous submeasures describe two large classes of ideals: by Mazur's theorem the
 $\boldsymbol{\Sigma}^0_2$ ideals are the ideals $\mathrm{Fin}(\varphi)$
 ({prf:ref}`thm-mazur-fsigma`), and by Solecki's theorem the analytic P-ideals are the
-ideals $\mathrm{Exh}(\varphi)$ ({prf:ref}`thm-solecki-analytic-p-ideals`). An analytic
+ideals $\mathrm{Exh}(\varphi)$, and also the ideals that are Polish subgroups of
+$(\mathcal{P}(\mathbb{N}),\triangle)$ ({prf:ref}`thm-solecki-analytic-p-ideals`). An analytic
 P-ideal is either $\boldsymbol{\Sigma}^0_2$ or $\boldsymbol{\Pi}^0_3$-complete
 ({prf:ref}`cor-analytic-p-ideal-complexity`). No proper ideal is
 $\boldsymbol{\Pi}^0_2$ ({prf:ref}`prop-proper-ideal-not-gdelta`), and an ideal that
@@ -36,7 +37,7 @@ This entry contains:
   Borel classes, and ideals that are the intersection of a $\boldsymbol{\Sigma}^0_2$ set and a
   $\boldsymbol{\Pi}^0_2$ set;
 - [](#sec-ideals-submeasures): lower semicontinuous submeasures, the theorems of
-  Mazur and Solecki, and the $\boldsymbol{\Sigma}^0_2$ P-ideals;
+  Mazur and Solecki, the $\boldsymbol{\Sigma}^0_2$ P-ideals and the density-zero ideal;
 - [](#sec-ideals-finite-cells): P$^+$-ideals, finite-cell schemes, the theorem of
   Jalali-Naini and Talagrand, and partitions into finite cells of meagre hereditary
   families.
@@ -367,10 +368,26 @@ reduction of $\mathcal{J}$ to $\mathcal{I}$.
 :::{prf:theorem} Solecki
 :label: thm-solecki-analytic-p-ideals
 
-An ideal $\mathcal{I}$ on $\mathbb{N}$ is an analytic P-ideal if and only if
-$\mathcal{I}=\mathrm{Exh}(\varphi)$ for some finite lower semicontinuous submeasure
-$\varphi$ on $\mathbb{N}$ (Theorem 3.1 of {cite}`Solecki1996`).
+For an ideal $\mathcal{I}$ on $\mathbb{N}$ the following are equivalent
+(Theorem 3.1 of {cite}`Solecki1996`):
+
+1. $\mathcal{I}$ is a Polish subgroup of the compact group $(\mathcal{P}(\mathbb{N}),\triangle)$,
+   where $\triangle$ is symmetric difference;
+2. $\mathcal{I}$ is an analytic P-ideal;
+3. $\mathcal{I}=\mathrm{Exh}(\varphi)$ for some finite lower semicontinuous submeasure
+   $\varphi$ on $\mathbb{N}$.
 :::
+
+In p. 340 of {cite}`Solecki1996` the first condition reads: $\mathcal{I}$ is
+*Polishable*, that is, some Polish group topology on $\mathcal{I}$ has as its Borel sets
+the Borel subsets of $\mathcal{I}$ for the topology inherited from $\mathcal{P}(\mathbb{N})$.
+This is the same as being a Polish subgroup ({prf:ref}`rem-cc-terminology`). A Polish group
+topology on a Polish subgroup generates the inherited Borel structure
+({prf:ref}`prop-cc-polish-subgroup-ranges`). Conversely, if $\tau$ is a Polish group
+topology on $\mathcal{I}$ whose Borel sets are the Borel subsets of $\mathcal{I}$, the
+inclusion of $(\mathcal{I},\tau)$ in $\mathcal{P}(\mathbb{N})$ is an injective Borel map, so
+$\mathcal{I}$ is Borel by {prf:ref}`thm-lusin-souslin`, and the open sets of $\tau$ are
+Borel in $\mathcal{P}(\mathbb{N})$.
 
 :::{prf:theorem} Solecki
 :label: thm-solecki-dichotomy
@@ -435,6 +452,34 @@ $\boldsymbol{\Pi}^0_3$-complete ({prf:ref}`def-fin-ideals` and
 {prf:ref}`thm-wadge-complete`; but $\boldsymbol{\Sigma}^0_2$ sets are
 $\boldsymbol{\Sigma}^0_3$ ({prf:ref}`prop-hierarchy-inclusions`). So the second
 alternative of {prf:ref}`thm-solecki-dichotomy` holds.
+:::
+
+:::{prf:definition} The density-zero ideal
+:label: def-density-zero-ideal
+
+The *density-zero ideal* is
+
+$$
+\mathcal{Z}=\Bigl\{A\subseteq\mathbb{N}:\lim_{n\to\infty}\frac{|A\cap\{0,1,\dots,n\}|}{n+1}=0\Bigr\},
+$$
+
+the ideal of sets of asymptotic density zero (Example 1.3 of {cite}`KwelaSwaczyna2025`).
+:::
+
+:::{prf:proposition}
+:label: prop-density-zero-ideal
+
+The density-zero ideal $\mathcal{Z}$ is a tall P-ideal; it is $\boldsymbol{\Pi}^0_3$ and not
+$\boldsymbol{\Sigma}^0_2$ (Example 1.3 of {cite}`KwelaSwaczyna2025`). Hence it is
+$\boldsymbol{\Pi}^0_3$-complete.
+:::
+
+:::{prf:proof}
+The first sentence is Example 1.3 of {cite}`KwelaSwaczyna2025`. Being $\boldsymbol{\Pi}^0_3$,
+$\mathcal{Z}$ is Borel ({prf:ref}`def-borel-hierarchy`), hence analytic
+({prf:ref}`prop-analytic-closure`), so it is an analytic P-ideal that is not
+$\boldsymbol{\Sigma}^0_2$, and {prf:ref}`cor-analytic-p-ideal-complexity` shows that it
+is $\boldsymbol{\Pi}^0_3$-complete.
 :::
 
 (sec-ideals-finite-cells)=
