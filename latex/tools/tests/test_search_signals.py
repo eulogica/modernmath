@@ -89,6 +89,18 @@ class EntryInfoTest(unittest.TestCase):
         lines = block.split("\n")
         self.assertEqual(lines[0], "::::{dropdown} MSC2020 codes and dependency graph")
         self.assertEqual(lines[-1], "::::")
+        # The codes one to a line, the primary one first, with no word for their role, and
+        # no caption over the graph.
+        link = lambda c: f"[{c} {pages.markdown(self.tree.title(c))}](https://modernmath.com/msc/{c}/)"
+        codes = [link(c) for c in (self.entry["primary"], *self.entry["secondary"])]
+        self.assertGreater(len(codes), 1)
+        n = len(codes)
+        self.assertEqual(lines[1:1 + n], [c + "\\" for c in codes[:-1]] + codes[-1:])
+        self.assertEqual(lines[1 + n:3 + n],
+                         ["", f":::{{iframe}} https://modernmath.com{self.graph}?embed#entry={STEM}"])
+        for gone in ("(primary)", "(secondary)", "; ["):
+            self.assertNotIn(gone, block)
+        self.assertNotIn("The dependency graph of this entry", block)
         for code in (self.entry["primary"], *self.entry["secondary"]):
             self.assertIn(f"(https://modernmath.com/msc/{code}/)", block)
         self.assertIn(f":::{{iframe}} https://modernmath.com{self.graph}?embed#entry={STEM}", lines)
@@ -104,6 +116,15 @@ class EntryInfoTest(unittest.TestCase):
         self.assertEqual(hrefs, [pages.url(c) for c in (self.entry["primary"], *self.entry["secondary"])]
                          + [f"..{self.graph}#entry={STEM}", f"/atlas/#entry={STEM}"])
         self.assertEqual(info.iframe["src"], f"..{self.graph}?embed#entry={STEM}")
+        codes, links = info.find_all("p")
+        # One code to a line, the primary one first, with nothing but a line break between.
+        n = len(codes.find_all("a"))
+        self.assertGreater(n, 1)
+        self.assertEqual([el.name for el in codes.children], ["a"] + ["br", "a"] * (n - 1))
+        self.assertNotIn("(primary)", info.get_text())
+        self.assertNotIn(";", codes.get_text())
+        self.assertEqual(codes.find_next_sibling().name, "iframe")
+        self.assertNotIn("The dependency graph of this entry", info.get_text())
 
 
 class LatexPagesTest(unittest.TestCase):

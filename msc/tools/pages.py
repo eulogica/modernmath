@@ -330,9 +330,10 @@ def mathlib_html(t, code, lib):
         return ""
     def paths(ps):
         return ", ".join(f'<a href="{esc(mathlib.source_url(p))}"><code>{esc(p)}</code></a>' for p in ps)
+    partial = " " + esc(mathlib.PARTIAL) if f"{code[:2]}-XX" in mathlib.PAGES_ONLY else ""
     out = ('<section class="kids mathlib"><h2>In Mathlib</h2><p class="sub">Folders and files of '
            'Mathlib mainly about this class, at the commit pinned by ModernMath, each under the most '
-           'specific class it fits (msc/mathlib.yaml). ' + esc(mathlib.SCOPE) + '</p>')
+           'specific class it fits (msc/mathlib.yaml). ' + esc(mathlib.SCOPE) + partial + '</p>')
     out += (f'<ul class="list">' + "".join(f"<li>{paths([p])}</li>" for p in own) + "</ul>" if own
             else '<p class="none">No folder or file of Mathlib is listed under this class itself.</p>')
     if below:
@@ -526,14 +527,10 @@ def crumbs(t, stem, link):
 
 def classified(t, stem, link):
     """The rest of an entry's place in the tree, in the words of both versions: its primary
-    and secondary codes. link(code) writes a class."""
+    code, then its secondary codes, which each version shows one to a line, with no word for
+    their role: the first is the primary one. link(code) writes a class."""
     e = t.entries[stem]
-    sec = [link(c) for c in e["secondary"]]
-    text = f"Primary MSC2020 code {link(e['primary'])}"
-    if sec:
-        names = sec[0] if len(sec) == 1 else ", ".join(sec[:-1]) + " and " + sec[-1]
-        text += f"; secondary {'code' if len(sec) == 1 else 'codes'} {names}"
-    return f"{text}."
+    return [link(e["primary"])] + [link(c) for c in e["secondary"]]
 
 
 def shown(graph, atlas):
@@ -562,8 +559,8 @@ def entry_info_markdown(t, stem):
     codes = classified(t, stem, lambda c: f"[{c} {markdown(t.title(c))}]({SITE_URL}{url(c)})")
     links = shown(lambda text: f"[{text}]({depgraph.graph_url(stem)})",
                   lambda text: f"[{text}]({SITE_URL}/atlas/#entry={stem})")
-    return "\n".join([f"::::{{dropdown}} {INFO}", codes, "",
-                      f"The dependency graph of this entry: {depgraph.ENTRY_TEXT}.", "",
+    # A backslash at the end of a line breaks it (a hard line break of CommonMark).
+    return "\n".join([f"::::{{dropdown}} {INFO}", "\\\n".join(codes), "",
                       f":::{{iframe}} {depgraph.embed_url(stem)}", ":width: 100%",
                       f":title: Dependency graph of {t.entries[stem]['title']}", ":::", "",
                       links, "::::"])
@@ -580,11 +577,11 @@ def crumbs_html(t, stem):
 
 def entry_info_html(t, stem):
     """The same dropdown, for under the breadcrumb of an entry's LaTeX page."""
-    codes = classified(t, stem, lambda c: f'<a href="{url(c)}">{esc(c)} {tex(t.title(c))}</a>')
+    codes = "<br>".join(classified(
+        t, stem, lambda c: f'<a href="{url(c)}">{esc(c)} {tex(t.title(c))}</a>'))
     links = shown(lambda text: f'<a href="{esc(depgraph.graph_url(stem, base=".."))}">{text}</a>',
                   lambda text: f'<a href="/atlas/#entry={esc(stem)}">{text}</a>')
     return (f'<details class="mm-entry-info"><summary>{INFO}</summary><p>{codes}</p>'
-            f'<p>The dependency graph of this entry: {esc(depgraph.ENTRY_TEXT)}.</p>'
             f'<iframe src="{esc(depgraph.embed_url(stem, base=".."))}" loading="lazy" '
             f'title="Dependency graph of {esc(t.entries[stem]["title"])}" '
             'style="width:100%;height:32rem;border:1px solid #d6dbe0;border-radius:6px"></iframe>'
