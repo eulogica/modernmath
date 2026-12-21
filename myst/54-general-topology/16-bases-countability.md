@@ -119,8 +119,8 @@ topology of $X$ is the coarsest such topology
 1. In the same situation, the sets $\mathrm{in}_i(B)$ with $i\in I$ and
    $B\in\mathcal{B}_i$ form a base of the sum $\bigsqcup_{i\in I}X_i$.
 1. Let $f\colon X\to Y$ be an open quotient map and $\mathcal{B}$ a base of $X$. Then
-   $\{f(B):B\in\mathcal{B}\}$ is a base of $Y$ \cite[proof of
-   Theorem 1.4.16]{Engelking1989}. In particular, if $R$ is an open equivalence relation
+   $\{f(B):B\in\mathcal{B}\}$ is a base of $Y$ (proof of
+   Theorem 1.4.16 of {cite}`Engelking1989`). In particular, if $R$ is an open equivalence relation
    on $X$, the images of the sets of $\mathcal{B}$ in $X/R$ form a base of $X/R$.
 
 :::
@@ -328,8 +328,8 @@ Let $X$ be a topological space.
    (Chapter 1, Problem F of {cite}`Kelley1975`; Theorem 1.1.15 of {cite}`Engelking1989`), and
    every set of subsets that generates the topology of $X$ contains a countable set that
    generates it.
-1. Every second countable space is first countable \cite[Chapter 1,
-   p. 50]{Kelley1975} and separable (Chapter 1, Theorem 14 of {cite}`Kelley1975`; Corollary 1.3.8 of {cite}`Engelking1989`). Every finite space is second countable.
+1. Every second countable space is first countable (Chapter 1,
+   p. 50 of {cite}`Kelley1975`) and separable (Chapter 1, Theorem 14 of {cite}`Kelley1975`; Corollary 1.3.8 of {cite}`Engelking1989`). Every finite space is second countable.
 1. If $f$ is a map of a set $S$ to a second countable space, the topology induced by
    $f$ on $S$ is second countable; in particular subspaces of second countable spaces are
    second countable (Section 2.1 of {cite}`Engelking1989`). If $(\mathcal{T}_n)$ is a countable

@@ -1,5 +1,5 @@
 (sec-sequential-spaces)=
-# Sequential spaces and Fréchet--Urysohn spaces
+# Sequential spaces and Fréchet–Urysohn spaces
 
 Sequences do not describe a topology in general, but they do in the spaces treated
 here. The sequential closure of a set consists of the limits of the sequences in it, and
