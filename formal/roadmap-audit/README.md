@@ -16,7 +16,8 @@ the change was pushed to PR #243 as two commits (see "After the audit" below).
 | `OBLIGATIONS.md` | Outstanding layer-ordering, naming, supplier-evidence and Lean-compilation obligations: the decisions the audit leaves to the maintainers |
 | `review/findings.md` | The report of the separate agent that reviewed the repair, as it was delivered |
 
-These four files are the audit's own, byte for byte.
+These four files are the audit's own, byte for byte, except that `OBLIGATIONS.md` now
+records a recheck on `main` and the closing of B1.
 
 ## What is in the archive only
 
@@ -75,11 +76,11 @@ Each committed file has the same git blob id as the file in the archive's `final
 and each file of `a01f1c6` has the same id as the handoff's. The full suite (204 tests)
 passed on `0f6a8ec`. No comment was posted, and the PR's description was not changed.
 
-A third commit, `62af055`, followed. `main` had gained entries in 47Axx and 47Bxx, and
-the exporter stops on a strand without an arXiv topic, so `test_every_strand_has_a_topic`
-failed on the PR as merged with `main`. The commit gives both strands the topic math.FA
-in `TOPIC`. It changes that one line of `formal/tools/roadmap.py` and is not covered by
-the audit.
+Two more commits followed, and the audit covers neither. `main` had gained entries in
+new strands, and the exporter stops on a strand without an arXiv topic, so
+`test_every_strand_has_a_topic` failed on the PR as merged with `main`. `62af055` gives
+47Axx and 47Bxx the topic math.FA, and `fee845d` gives 54Axx–54Dxx math.GN. Each adds a
+line to `TOPIC` in `formal/tools/roadmap.py`.
 
 ## Reproducing
 
@@ -113,10 +114,12 @@ checks of the audit need the archive's scripts, whose commands its own README gi
 
 ## Open decisions
 
-`OBLIGATIONS.md` lists what the audit leaves to the maintainers. These include:
+`OBLIGATIONS.md` lists what the audit leaves to the maintainers. One of them is settled:
+the sub-areas whose titles named them as one of their roadmaps, RiemannSurfaces and
+TopologicalFields (B1). The table `NAME` of the exporter now names them
+`RiemannSurfaceTheory` (30Fxx) and `TopologicalFieldsAndValuations` (12Jxx). Neither name
+is used in TauCetiRoadmap. The others remain open:
 
-- the sub-areas named as one of their roadmaps, RiemannSurfaces and TopologicalFields
-  (B1): a partial export of 12Jxx or 30Fxx exits 2 without `--name`;
 - the names already used in TauCetiRoadmap, such as BanachAlgebras (B2);
 - the entries with no section, fifteen on `main` at `8d716f1` (A1);
 - the Tau Ceti pin, `860c6c9` in ModernMath against `f98bd9c` in TauCetiRoadmap (C2).

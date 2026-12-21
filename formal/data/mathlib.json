@@ -2241,6 +2241,19 @@
    "start": 506,
    "kind": "theorem"
   },
+  "Cardinal.small_iff_lift_mk_lt_univ": {
+   "file": "Mathlib/SetTheory/Ordinal/Univ.lean",
+   "module": "Mathlib.SetTheory.Ordinal.Univ",
+   "line": 174,
+   "end": 181,
+   "start": 174,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem small_iff_lift_mk_lt_univ {α : Type u} :\n    Small.{v} α ↔ lift.{v + 1, u} #α < univ.{v, max u (v + 1)}",
+   "code": "theorem small_iff_lift_mk_lt_univ {α : Type u} :\n    Small.{v} α ↔ lift.{v + 1, u} #α < univ.{v, max u (v + 1)} := by\n  rw [lt_univ']\n  constructor\n  · rintro ⟨β, e⟩\n    exact ⟨#β, lift_mk_eq.{u, _, v + 1}.2 e⟩\n  · rintro ⟨c, hc⟩\n    exact ⟨⟨c.out, lift_mk_eq.{u, _, v + 1}.1 (hc.trans (congr rfl c.mk_out.symm))⟩⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Mario Carneiro, Floris van Doorn"
+  },
   "Cardinal.succ_aleph": {
    "file": "Mathlib/SetTheory/Cardinal/Aleph.lean",
    "module": "Mathlib.SetTheory.Cardinal.Aleph",

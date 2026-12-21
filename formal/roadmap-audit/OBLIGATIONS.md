@@ -13,8 +13,8 @@ outside what the exporter can check.
 has 45 sub-areas, 274 roadmaps and 3,101 sections. Its written *Needs* still agree with
 the source graph: 8,158 dependencies, none omitted, none to a later layer, and no cycle.
 Tau Ceti's reader finds the same 7,282 edges as ModernMath's. A1, B2 and the counts in
-D1 give the figures of that check. A2, A3 and B1 are unchanged, and the other items were
-not rechecked.
+D1 give the figures of that check. A2, A3 and B1 were unchanged, and the other items were
+not rechecked. B1 has since been closed.
 
 ## A. Layer ordering
 
@@ -101,6 +101,11 @@ exporter now refuses such an export before writing (exit 2), and `check()` repor
 sub-area), or write a distinct `id` into the sub-area's `metadata.toml`. This is a
 naming decision for the maintainers. Until then, a partial export of 12Jxx or 30Fxx,
 which the original exporter wrote, is refused unless `--name` renames the sub-area.
+*Closed* after the recheck. The table `NAME` of the exporter names the two sub-areas
+after what MSC2020 puts under them: 12Jxx is `TopologicalFieldsAndValuations` and 30Fxx
+`RiemannSurfaceTheory`, and the entries keep their names. Neither name is used in
+TauCetiRoadmap, at `a47988c` or at `c1c913c`, its head on 21 December 2026. Every
+sub-area now exports with its default name.
 
 **B2. Names already used in TauCetiRoadmap** (checkout `a47988c`): `BanachAlgebras` (in
 the Polish trial, and in the corpus), `LocallyCompactAbelianGroups` (a sub-area name)

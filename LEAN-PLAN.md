@@ -395,7 +395,10 @@ version:
 
 The roadmap of a sub-area is named after its MSC2020 title (`SetTheory`, or another name
 with `--name`), and the roadmap of an entry after the entry's file name
-(`07-vaught-transforms` → `VaughtTransforms`). A section takes its heading from the
+(`07-vaught-transforms` → `VaughtTransforms`). Where the title of a sub-area would give it
+the name of one of its entries, the table `NAME` of the tool names it instead, by what
+MSC2020 puts under it: 12Jxx is `TopologicalFieldsAndValuations` and 30Fxx
+`RiemannSurfaceTheory`, beside their entries `TopologicalFields` and `RiemannSurfaces`. A section takes its heading from the
 statement's title, or, when the title only attributes the statement (`Becker–Kechris`,
 `Lemma 5.1 of …`), from its label (`Topological realisation (Becker–Kechris)`): such
 headings are to be read, and improved where the label is terse. For example:
