@@ -70,7 +70,7 @@ def upstream_target(file):
 
 
 def upstream_records():
-    doc = yaml.safe_load(UPSTREAM.read_text()) if UPSTREAM.exists() else None
+    doc = yaml.safe_load(UPSTREAM.read_text(encoding="utf-8")) if UPSTREAM.exists() else None
     return (doc or {}).get("upstream") or []
 
 
@@ -202,14 +202,14 @@ def certificate_phrase(c):
 
 
 def sources():
-    return yaml.safe_load((FORMAL / "sources.yaml").read_text())
+    return yaml.safe_load((FORMAL / "sources.yaml").read_text(encoding="utf-8"))
 
 
 def links():
     """label -> list of links {source, decls, match, note, checked}, in file order."""
     out = {}
     for path in sorted((FORMAL / "links").glob("*.yaml")):
-        for label, items in (yaml.safe_load(path.read_text()) or {}).items():
+        for label, items in (yaml.safe_load(path.read_text(encoding="utf-8")) or {}).items():
             for it in items:
                 decls = it["decl"] if isinstance(it["decl"], list) else [it["decl"]]
                 out.setdefault(label, []).append(dict(
@@ -223,7 +223,7 @@ def data():
     """source -> {"commit": ..., "declarations": {name: info}}, merging the Lean extraction."""
     out = {}
     for path in sorted((FORMAL / "data").glob("*.json")):
-        d = json.loads(path.read_text())
+        d = json.loads(path.read_text(encoding="utf-8"))
         src = out.setdefault(d["source"], {"commit": d["commit"], "declarations": {}})
         for name, info in d["declarations"].items():
             src["declarations"].setdefault(name, {}).update(info)
@@ -241,7 +241,7 @@ def lists():
     """Mathlib's lists of theorems: decl -> [(list, id, title)]."""
     out = {}
     for name in ("100", "1000"):
-        doc = yaml.safe_load((FORMAL / "vendor" / "mathlib" / "docs" / f"{name}.yaml").read_text())
+        doc = yaml.safe_load((FORMAL / "vendor" / "mathlib" / "docs" / f"{name}.yaml").read_text(encoding="utf-8"))
         for key, entry in doc.items():
             decls = entry.get("decls") or entry.get("decl") or []
             for d in decls if isinstance(decls, list) else [decls]:
@@ -250,7 +250,7 @@ def lists():
 
 
 def thousand_plus():
-    return json.loads((FORMAL / "vendor" / "1000-plus" / "theorems.json").read_text())
+    return json.loads((FORMAL / "vendor" / "1000-plus" / "theorems.json").read_text(encoding="utf-8"))
 
 
 def docs_url(src, decl):

@@ -382,10 +382,11 @@ def write(site, data=None, text=None):
         if old.name != name:
             old.unlink(missing_ok=True)
     for fname, d in ((INDEX, data), (name, text)):
-        (out / fname).write_text(json.dumps(d, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        (out / fname).write_text(json.dumps(d, ensure_ascii=False, separators=(",", ":")),
+                                 encoding="utf-8", newline="\n")
     shutil.copyfile(HERE / "search.js", out / "search.js")
     page = (HERE / "search.html").read_text(encoding="utf-8")
-    (out / "index.html").write_text(page, encoding="utf-8")
+    (out / "index.html").write_text(page, encoding="utf-8", newline="\n")
     return out
 
 

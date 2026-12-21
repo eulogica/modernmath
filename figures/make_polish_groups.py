@@ -111,5 +111,5 @@ FIGURES = {
 
 if __name__ == "__main__":
     for name, draw in FIGURES.items():
-        (HERE / f"{name}.svg").write_text(draw())
+        (HERE / f"{name}.svg").write_text(draw(), encoding="utf-8", newline="\n")
     print(f"Wrote {len(FIGURES)} figures in {HERE}")

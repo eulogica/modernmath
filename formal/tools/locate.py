@@ -11,8 +11,8 @@ notice, under the library's licence (formal/sources.yaml).
     python3 formal/tools/locate.py m            # Mathlib
     python3 formal/tools/locate.py m <source>   # another Lean library of sources.yaml
 
-It reads the source as text: it follows `namespace` and `section`, and finds a
-declaration by the name it is declared with. The Lean extraction
+It reads the source as text: it follows `namespace`, `section` and `mutual` blocks, and
+finds a declaration by the name it is declared with. The Lean extraction
 (formal/lean/, run by .github/workflows/formal.yml) adds what needs Lean itself:
 the full signature, the axioms the proof uses, and the dependencies.
 """
@@ -30,35 +30,42 @@ KEYWORDS = ("theorem", "lemma", "def", "abbrev", "instance", "structure", "class
 DECL = re.compile(
     r"^(?:@\[.*?\]\s*)*(?P<mods>(?:(?:private|public|protected|noncomputable|partial|unsafe|nonrec|scoped)\s+)*)"
     r"(?P<kw>" + "|".join(KEYWORDS) + r")\s+(?:\(priority\s*:=\s*[^)]*\)\s+)?(?P<name>[^\s:({\[⦃]+)")
-SCOPE = re.compile(r"^(?:@\[.*?\]\s*)*(namespace|end|(?:public |noncomputable |public noncomputable )*section)\b\s*(\S*)")
+# A command that opens or closes a scope: `namespace N`, `section [N]` (possibly
+# `@[expose] public noncomputable meta section`), `end [N]`, or `mutual`, whose block
+# ends with a bare `end`. The name, if any, stops before a `--` comment.
+SCOPE = re.compile(r"^(?:@\[.*?\]\s*)*(namespace|end|mutual|(?:(?:public|noncomputable|meta)\s+)*section)"
+                   r"\b\s*([^\s-]\S*)?")
 
 
 def declarations(path):
     """(full name, kind, line index, exported) of every named declaration of a Lean file.
     In a file of the module system (one that starts with `module`), a declaration is
     exported, that is visible to other files and in the documentation, only inside a
-    `public section` or when marked `public`."""
-    lines = path.read_text().splitlines()
+    `public section` or when marked `public`.
+
+    It follows the scopes as Lean does: `namespace A.B` and `section A.B` open a scope for
+    each component of the name and `end A.B` closes as many; a bare `end` closes one, an
+    anonymous section or a `mutual` block. Block comments nest."""
+    lines = path.read_text(encoding="utf-8").splitlines()
     is_module = any(l.strip() == "module" for l in lines[:20])
-    stack, out, in_comment = [], [], False
+    stack, out, depth = [], [], 0
     for i, line in enumerate(lines):
         s = line.strip()
-        if in_comment:
-            if "-/" in s:
-                in_comment = False
-            continue
-        if s.startswith("/-") and "-/" not in s:
-            in_comment = True
+        if depth or s.startswith("/-"):  # inside a block comment, or a line that opens one
+            depth = max(depth + s.count("/-") - s.count("-/"), 0)
             continue
         m = SCOPE.match(s)
         if m:
-            what, name = m.groups()
+            what, name = m.group(1), m.group(2) or ""
+            parts = name.split(".")
             if what == "namespace":
-                stack.append(("ns", name))
-            elif what.endswith("section"):
-                stack.append(("pub" if "public" in what else "sec", name))
-            elif stack:
-                stack.pop()
+                stack += [("ns", p) for p in parts]
+            elif what == "mutual":
+                stack.append(("mutual", ""))
+            elif what == "end":
+                del stack[max(len(stack) - len(parts), 0):]
+            else:
+                stack += [("pub" if "public" in what else "sec", p) for p in parts]
             continue
         m = DECL.match(s)
         if not m or line[:1].isspace():
@@ -174,12 +181,15 @@ def main():
         sys.exit(f"The checkout is at {head}, but formal/sources.yaml pins {src['commit']}.")
     wanted = sorted({d for ls in formal.links().values() for l in ls if l["source"] == name
                      for d in l["decls"]})
-    # Only read the files that mention a wanted name's last component.
-    shorts = {w.rsplit(".", 1)[-1] for w in wanted}
+    # Only read the files that mention a wanted name's last component. The names go to
+    # grep on its standard input, one a line, as bytes (a text pipe would end the lines
+    # with \r on Windows): on the command line they would exceed Windows' limit.
+    shorts = sorted({w.rsplit(".", 1)[-1] for w in wanted})
     top = "Mathlib" if name == "mathlib" else "."
-    files = [f for f in subprocess.run(["grep", "-rlwE", "--include=*.lean", "|".join(re.escape(s) for s in shorts), top],
-                                      cwd=repo, capture_output=True, text=True).stdout.split()
-             if "/.lake/" not in f]
+    grep = subprocess.run(["grep", "-rlwF", "--include=*.lean", "-f", "-", top],
+                          input="".join(s + "\n" for s in shorts).encode("utf-8"), cwd=repo,
+                          capture_output=True)
+    files = [f for f in grep.stdout.decode("utf-8").splitlines() if "/.lake/" not in f]
     found = {}
     for rel in sorted(files):
         lines, decls = declarations(repo / rel)
@@ -207,7 +217,7 @@ def main():
                     "each with its file's copyright notice.",
                declarations={k: found[k] for k in sorted(found)})
     path = formal.FORMAL / "data" / f"{name}.json"
-    path.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n")
+    path.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     print(f"{len(found)} of {len(wanted)} declarations located, in {path}")
     if missing:
         sys.exit("Not found (check the name and namespace): " + ", ".join(missing))

@@ -17,11 +17,16 @@ done
 
 python3 tools/tags.py assign          # gives new \label{...} a permanent tag (append-only)
 
-# PDF, and the .bbl file that plasTeX reads for the bibliography.
+# PDF, and the .bbl file that plasTeX reads for the bibliography. After bibtex, pdflatex
+# runs again until LaTeX no longer asks for a rerun, so that the cross-references and the
+# page numbers of the table of contents have settled (at most six runs).
 pdflatex -interaction=nonstopmode -halt-on-error modernmath.tex >/dev/null
 bibtex modernmath >/dev/null
-pdflatex -interaction=nonstopmode -halt-on-error modernmath.tex >/dev/null
-pdflatex -interaction=nonstopmode -halt-on-error modernmath.tex >/dev/null
+for run in 1 2 3 4 5 6; do
+  pdflatex -interaction=nonstopmode -halt-on-error modernmath.tex >/dev/null
+  grep -q 'Rerun to get' modernmath.log || break
+  if [ "$run" = 6 ]; then echo "warning: the PDF still asks for a rerun after $run runs" >&2; fi
+done
 
 # Website.
 rm -rf "$OUT"
