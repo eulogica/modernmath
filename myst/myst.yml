@@ -117,6 +117,9 @@ project:
     - file: 46-functional-analysis/index.md
       children:
         - pattern: 46-functional-analysis/[0-9]*.md
+    - file: 47-operator-theory/index.md
+      children:
+        - pattern: 47-operator-theory/[0-9]*.md
     - file: 49-calculus-of-variations/index.md
       children:
         - pattern: 49-calculus-of-variations/[0-9]*.md

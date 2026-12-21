@@ -1,0 +1,252 @@
+\section{Invertible operators and one-sided inverses}\label{sec:invertible-operators}
+
+An operator between Banach spaces is invertible when it has a bounded inverse, and by
+the inverse mapping theorem this happens exactly when it is bijective. On an
+infinite-dimensional space an operator can have an inverse on one side only: the
+unilateral shift $S(x_1,x_2,\dots)=(0,x_1,x_2,\dots)$ on $\ell^p$, $1\leq p<\infty$, is an
+isometry, and the backward shift $T(x_1,x_2,\dots)=(x_2,x_3,\dots)$ satisfies $TS=I$,
+while neither $S$ nor $T$ is invertible \cite[Example~4.3.2]{Davidson2025}.
+
+This entry contains the definition of invertible and bounded below operators
+(Definition~\ref{def:invertible-operator}); the criteria for invertibility
+(Proposition~\ref{prop:invertibility-criteria}) and the description of the injective
+operators with closed range as those bounded below
+(Proposition~\ref{prop:closed-range-bounded-below}); the Neumann series and the
+perturbation of invertible operators (Proposition~\ref{prop:neumann-series}), with the
+consequence that the invertible operators form an open set on which inversion is
+continuous (Proposition~\ref{prop:invertible-operators-open}); left and right inverses
+(Definition~\ref{def:one-sided-inverse} and Proposition~\ref{prop:one-sided-inverses}),
+with the criteria for their existence by complemented subspaces
+(Theorems~\ref{thm:right-inverse-complemented-kernel}
+and~\ref{thm:left-inverse-complemented-range}); and the spectrum of an operator, with
+its compactness (Definition~\ref{def:operator-spectrum} and
+Proposition~\ref{prop:operator-spectrum-compact}). The spectrum of an operator on a
+complex Banach space is its spectrum as an element of the Banach algebra $B(X)$ (compare
+Definition~\ref{def:spectrum}); here it is defined over $\mathbb{R}$ as well, as the
+spectral theory of compact operators (Section~\ref{sec:compact-operator-theory}) needs
+it over both fields.
+
+\begin{definition}[Invertible and bounded below operators]\label{def:invertible-operator}
+\uses{def:operator-norm, def:equivalent-norms}
+Let $X$ and $Y$ be Banach spaces. An operator $T\in B(X,Y)$ is \emph{invertible} if
+there is $S\in B(Y,X)$ with $ST=I_X$ and $TS=I_Y$, where $I_X$ is the identity of $X$;
+then $S$ is unique, it is the \emph{inverse} $T^{-1}$ of $T$, and $T$ is an isomorphism
+in the sense of Definition~\ref{def:equivalent-norms}. The invertible operators in
+$B(X)$ form a group under composition, written $B(X)^{-1}$. An operator $T\in B(X,Y)$ is
+\emph{bounded below} if there is $\varepsilon>0$ with $\|Tx\|\geq\varepsilon\|x\|$ for
+all $x\in X$ \cite[Definition~4.3.1]{Davidson2025}.
+\end{definition}
+
+\begin{proposition}[Invertibility criteria]\label{prop:invertibility-criteria}
+\uses{def:invertible-operator, cor:inverse-mapping}
+Let $X$ and $Y$ be Banach spaces and $T\in B(X,Y)$. The following are equivalent:
+\begin{enumerate}
+\item $T$ is invertible;
+\item $T$ is injective and surjective;
+\item $T$ is bounded below and has dense range.
+\end{enumerate}
+An invertible operator $T$ satisfies $\|Tx\|\geq\|T^{-1}\|^{-1}\|x\|$ for all $x\in X$,
+and an operator that is bounded below is injective
+\cite[Proposition~4.3.3]{Davidson2025}.
+\end{proposition}
+
+\begin{proof}
+\uses{def:invertible-operator, cor:inverse-mapping}
+If $T$ is invertible, it is bijective, and (2) implies (1) by
+Corollary~\ref{cor:inverse-mapping}(1). If $T$ is invertible, then
+$\|x\|=\|T^{-1}Tx\|\leq\|T^{-1}\|\,\|Tx\|$, so $T$ is bounded below, and its range is
+$Y$. If $\|Tx\|\geq\varepsilon\|x\|$ for all $x$, then $Tx=0$ forces $x=0$, so $T$ is
+injective. Suppose that $T$ is bounded below, with $\varepsilon$, and has dense range,
+and let $y\in Y$. Choose $x_n\in X$ with $Tx_n\to y$. Then
+$\|x_m-x_n\|\leq\varepsilon^{-1}\|Tx_m-Tx_n\|$, so $(x_n)$ is a Cauchy sequence; its
+limit $x$ satisfies $Tx=y$. So $T$ is surjective, and (3) implies (2)
+\cite[proof of Proposition~4.3.3]{Davidson2025}.
+\end{proof}
+
+\begin{proposition}[Closed range and bounded below operators]\label{prop:closed-range-bounded-below}
+\uses{def:invertible-operator, prop:invertibility-criteria}
+Let $X$ and $Y$ be Banach spaces and let $T\in B(X,Y)$ be injective. Then the range of
+$T$ is closed if and only if $T$ is bounded below.
+\end{proposition}
+
+\begin{proof}
+\uses{prop:invertibility-criteria}
+If the range $TX$ is closed, it is a Banach space, and $T$ is a bounded bijection of $X$
+onto $TX$; by Proposition~\ref{prop:invertibility-criteria} it is invertible as an
+operator from $X$ to $TX$, so it is bounded below. Conversely, if
+$\|Tx\|\geq\varepsilon\|x\|$ for all $x$ and $Tx_n\to y$, then $(x_n)$ is a Cauchy
+sequence, and its limit $x$ satisfies $Tx=y$; so $TX$ is closed
+\cite[proof of Proposition~4.3.3]{Davidson2025}.
+\end{proof}
+
+\begin{proposition}[Neumann series]\label{prop:neumann-series}
+\uses{def:invertible-operator, prop:operator-space-complete}
+Let $X$ be a Banach space and $A\in B(X)$ with $\|A\|<1$. Then $I-A$ is invertible,
+\[
+(I-A)^{-1}=\sum_{n\geq0}A^n,
+\qquad
+\|(I-A)^{-1}\|\leq\frac1{1-\|A\|}.
+\]
+If $Y$ is a Banach space, $T\in B(X,Y)$ is invertible and $S\in B(X,Y)$ satisfies
+$\|S-T\|<\|T^{-1}\|^{-1}$, then $S$ is invertible
+\cite[Proposition~4.3.5 and its proof]{Davidson2025}.
+\end{proposition}
+
+\begin{proof}
+\uses{prop:operator-space-complete}
+For operators $A$ and $B$ on $X$ we have $\|ABx\|\leq\|A\|\,\|Bx\|\leq\|A\|\,\|B\|\,\|x\|$,
+so $\|AB\|\leq\|A\|\,\|B\|$ and $\|A^n\|\leq\|A\|^n$. Hence the series
+$\sum_nA^n$ converges absolutely in $B(X)$, which is complete by
+Proposition~\ref{prop:operator-space-complete}, and its sum $R$ has norm at most
+$\sum_n\|A\|^n=(1-\|A\|)^{-1}$. Since
+$(I-A)\sum_{n=0}^NA^n=\sum_{n=0}^NA^n(I-A)=I-A^{N+1}$ and $A^{N+1}\to0$, we get
+$(I-A)R=R(I-A)=I$. For the second statement write $S=T(I-T^{-1}(T-S))$; here
+$\|T^{-1}(T-S)\|\leq\|T^{-1}\|\,\|T-S\|<1$, so $I-T^{-1}(T-S)$ is invertible in
+$B(X)$, and $S$ is invertible with inverse $(I-T^{-1}(T-S))^{-1}T^{-1}$
+\cite[proof of Proposition~4.3.5]{Davidson2025}.
+\end{proof}
+
+\begin{proposition}[Invertible operators form an open set]\label{prop:invertible-operators-open}
+\uses{prop:neumann-series}
+Let $X$ and $Y$ be Banach spaces. The invertible operators form an open subset of
+$B(X,Y)$, and the map $T\mapsto T^{-1}$ is continuous on $B(X)^{-1}$
+\cite[Propositions~4.3.5 and~4.3.7]{Davidson2025}.
+\end{proposition}
+
+\begin{proof}
+\uses{prop:neumann-series}
+The first statement follows from Proposition~\ref{prop:neumann-series}, which shows that
+the open ball of radius $\|T^{-1}\|^{-1}$ about an invertible $T$ consists of invertible
+operators. If $A_k\to0$ in $B(X)$, then for $\|A_k\|<1$
+\[
+\|I-(I-A_k)^{-1}\|=\Big\|\sum_{n\geq1}A_k^n\Big\|\leq\frac{\|A_k\|}{1-\|A_k\|}\to0,
+\]
+so inversion is continuous at $I$. If $T$ is invertible and $S_k\to T$, then
+$T^{-1}S_k\to I$, hence $S_k^{-1}T=(T^{-1}S_k)^{-1}\to I$ and
+$S_k^{-1}=(S_k^{-1}T)T^{-1}\to T^{-1}$ \cite[proof of Proposition~4.3.7]{Davidson2025}.
+\end{proof}
+
+\begin{definition}[Left and right inverses]\label{def:one-sided-inverse}
+\uses{def:invertible-operator}
+Let $X$ and $Y$ be Banach spaces and $T\in B(X,Y)$. A \emph{left inverse} of $T$ is an
+operator $S\in B(Y,X)$ with $ST=I_X$, and a \emph{right inverse} of $T$ is an operator
+$S\in B(Y,X)$ with $TS=I_Y$ \cite[Section~2.4, Definition]{Brezis2011}.
+\end{definition}
+
+\begin{proposition}[Properties of one-sided inverses]\label{prop:one-sided-inverses}
+\uses{def:one-sided-inverse, thm:finite-dimensional-norms}
+Let $X$, $Y$ and $Z$ be Banach spaces, $T\in B(X,Y)$ and $T'\in B(Y,Z)$.
+\begin{enumerate}
+\item If $T$ has a left inverse $S$, then $\|x\|\leq\|S\|\,\|Tx\|$ for all $x\in X$, so
+  $T$ is injective, and the range of $T$ is closed. If $T$ has a right inverse, then
+  $T$ is surjective.
+\item If $T$ is invertible, then $T^{-1}$ is a left and a right inverse of $T$.
+\item If $T$ and $T'$ have left inverses, so does $T'T$; if they have right inverses, so
+  does $T'T$.
+\item If $T'T$ has a left inverse, so does $T$; if $T'T$ has a right inverse, so does
+  $T'$.
+\item If $Y$ is finite-dimensional, then $T$ has a left inverse if it is injective, and a
+  right inverse if it is surjective.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{thm:finite-dimensional-norms}
+(1) From $x=STx$ we get $\|x\|\leq\|S\|\,\|Tx\|$. The range of $T$ is the kernel of the
+bounded operator $TS-I_Y$: if $y=Tx$ then $TSy=TSTx=Tx=y$, and if $TSy=y$ then $y$ lies
+in the range of $T$. Hence it is closed. If $TS=I_Y$, every $y=T(Sy)$ lies in the range
+of $T$. (2) is the definition of the inverse. (3) If $ST=I_X$ and $S'T'=I_Y$, then
+$(SS')(T'T)=I_X$; if $TS=I_Y$ and $T'S'=I_Z$, then $(T'T)(SS')=I_Z$. (4) If
+$R(T'T)=I_X$, then $RT'$ is a left inverse of $T$; if $(T'T)R=I_Z$, then $TR$ is a right
+inverse of $T'$. (5) If $T$ is injective, then $X$ is finite-dimensional as well, and
+there is a linear map $S\colon Y\to X$ with $ST=I_X$, obtained by inverting $T$ on its
+range and extending linearly; if $T$ is surjective, choose $Sy_i\in T^{-1}(y_i)$ on a
+basis $(y_i)$ of $Y$ and extend linearly, so that $TS=I_Y$. In both cases $S$ is a
+linear map defined on the finite-dimensional space $Y$; it is bounded, because by
+Theorem~\ref{thm:finite-dimensional-norms} the norm of $Y$ is equivalent to the norm
+$\sum_i|a_i|$ of the coefficients in the basis, and
+$\|S\sum_ia_iy_i\|\leq\max_i\|Sy_i\|\sum_i|a_i|$.
+\end{proof}
+
+\begin{theorem}[Right inverses and complemented kernels]\label{thm:right-inverse-complemented-kernel}
+\uses{def:one-sided-inverse, def:complemented-subspace}
+Let $X$ and $Y$ be Banach spaces and let $T\in B(X,Y)$ be surjective. Then $T$ has a
+right inverse if and only if $\ker T$ is complemented in $X$
+\cite[Theorem~2.12]{Brezis2011}.
+\end{theorem}
+
+\begin{proof}
+\uses{prop:complemented-projections, cor:inverse-mapping}
+If $TS=I_Y$, then $P=ST$ is a bounded idempotent: $P^2=S(TS)T=P$. Its kernel is
+$\ker T$, since $Tx=TSTx=TPx$, and its range is the range of $S$, since $S=STS=PS$. So
+the range of $S$ is a complement of $\ker T$
+(Proposition~\ref{prop:complemented-projections}). Conversely, let $L$ be a complement
+of $\ker T$. Then $T$ restricts to a bounded bijection of the Banach space $L$ onto $Y$:
+it is injective on $L$ because $L\cap\ker T=\{0\}$, and surjective because every $x\in X$
+is the sum of an element of $L$ and an element of $\ker T$. By
+Corollary~\ref{cor:inverse-mapping}(1) its inverse $S\colon Y\to L\subseteq X$ is
+bounded, and $TS=I_Y$ \cite[proof of Theorem~2.12]{Brezis2011}.
+\end{proof}
+
+\begin{theorem}[Left inverses and complemented ranges]\label{thm:left-inverse-complemented-range}
+\uses{def:one-sided-inverse, def:complemented-subspace}
+Let $X$ and $Y$ be Banach spaces and let $T\in B(X,Y)$ be injective. Then $T$ has a
+left inverse if and only if the range of $T$ is closed and complemented in $Y$
+\cite[Theorem~2.13]{Brezis2011}.
+\end{theorem}
+
+\begin{proof}
+\uses{prop:one-sided-inverses, prop:complemented-projections, cor:inverse-mapping}
+If $ST=I_X$, the range of $T$ is closed by Proposition~\ref{prop:one-sided-inverses}(1),
+and $TS$ is a bounded idempotent with range $TX$: $(TS)^2=T(ST)S=TS$ and $TSTx=Tx$. So
+$TX$ is complemented, by $\ker S=\ker TS$
+(Proposition~\ref{prop:complemented-projections}). Conversely, let $P$ be a bounded
+idempotent on $Y$ with range $TX$ (Proposition~\ref{prop:complemented-projections}).
+Since $TX$ is closed, $T$ is a bounded bijection of $X$ onto the Banach space $TX$, with
+bounded inverse $R$ by Corollary~\ref{cor:inverse-mapping}(1). Then $S=RP$ satisfies
+$STx=RTx=x$ \cite[proof of Theorem~2.13]{Brezis2011}.
+\end{proof}
+
+\begin{definition}[Spectrum and eigenvalues of an operator]\label{def:operator-spectrum}
+\uses{def:invertible-operator}
+Let $X$ be a Banach space over $\mathbb{F}$ and $T\in B(X)$. The \emph{resolvent set}
+of $T$ is $\rho(T)=\{\lambda\in\mathbb{F}:\lambda I-T\text{ is invertible}\}$, and the
+\emph{spectrum} of $T$ is $\sigma(T)=\mathbb{F}\setminus\rho(T)$. A scalar $\lambda$ is
+an \emph{eigenvalue} of $T$ if $\ker(\lambda I-T)\neq\{0\}$; the non-zero elements of
+$\ker(\lambda I-T)$ are the corresponding \emph{eigenvectors}, and the set
+$\sigma_p(T)$ of eigenvalues is the \emph{point spectrum} of $T$
+\cite[Definition~4.3.4]{Davidson2025}, \cite[Section~6.3, Definition]{Brezis2011}.
+Davidson defines these notions for complex Banach spaces, and Brezis for real ones.
+\end{definition}
+
+\begin{proposition}[The spectrum is compact]\label{prop:operator-spectrum-compact}
+\uses{def:operator-spectrum}
+Let $X$ be a Banach space and $T\in B(X)$. The spectrum $\sigma(T)$ is a closed subset
+of $\{\lambda\in\mathbb{F}:|\lambda|\leq\|T\|\}$, hence compact
+\cite[Proposition~4.3.6]{Davidson2025}, \cite[Proposition~6.7]{Brezis2011}.
+\end{proposition}
+
+\begin{proof}
+\uses{prop:neumann-series, prop:invertible-operators-open}
+If $|\lambda|>\|T\|$, then $\lambda I-T=\lambda(I-\lambda^{-1}T)$ with
+$\|\lambda^{-1}T\|<1$, so it is invertible by Proposition~\ref{prop:neumann-series}. The
+map $\lambda\mapsto\lambda I-T$ from $\mathbb{F}$ to $B(X)$ is continuous, and $\rho(T)$
+is the preimage under it of the open set $B(X)^{-1}$
+(Proposition~\ref{prop:invertible-operators-open}); so $\rho(T)$ is open and
+$\sigma(T)$ is closed. A closed bounded subset of $\mathbb{F}$ is compact
+\cite[proof of Proposition~4.3.6]{Davidson2025}.
+\end{proof}
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib, in the files
+\texttt{ContinuousInverse.lean} (by Michael Rothgang) of the directory
+\texttt{Mathlib/Analysis/Normed/Module}, \texttt{Banach.lean} (by Sébastien Gouëzel) and
+\texttt{BoundedLinearMaps.lean} (by Patrick Massot and Johannes Hölzl) of the directory
+\texttt{Mathlib/Analysis/Normed/Operator}, \texttt{Units.lean} (by Heather Macbeth) of
+the directory \texttt{Mathlib/Analysis/Normed/Ring}, and \texttt{Spectrum.lean} (by
+Jireh Loreaux) of the directory \texttt{Mathlib/Analysis/Normed/Algebra}. Not in Mathlib
+are the invertibility criteria of Proposition~\ref{prop:invertibility-criteria}, the
+criterion for right inverses of Theorem~\ref{thm:right-inverse-complemented-kernel}, and
+the perturbation of invertible operators between two different spaces in
+Proposition~\ref{prop:neumann-series}, which Mathlib states for $B(X)$ only.
