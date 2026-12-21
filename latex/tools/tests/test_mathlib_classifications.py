@@ -64,6 +64,20 @@ class ReviewedMathlibClassificationsTest(unittest.TestCase):
         self.assertTrue({"41A55", "65D32"} <= codes)
         self.assertNotIn("65D30", codes)
 
+    CFC = "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus"
+
+    def test_functional_calculus_modules_have_both_routes(self):
+        modules = [p for p in self.mapping["46H30"] if p.startswith(self.CFC + "/")]
+        self.assertEqual(len(modules), 12)
+        self.assertEqual(sorted(modules), sorted(p for p in self.mapping["47A60"]
+                                                 if p.startswith(self.CFC + "/")))
+        for path in modules:
+            with self.subTest(path=path):
+                self.assertTrue(path.endswith(".lean"))
+                self.assertEqual(self.codes_for(path), {"46H30", "47A60"})
+        self.assertEqual(self.codes_for(self.CFC), set(), "the modules are listed one by one")
+        self.assertIn("Mathlib/Analysis/SpecialFunctions", self.mapping["33-XX"])
+
     @unittest.skipUnless(os.environ.get("MATHLIB_CHECKOUT"),
                          "set MATHLIB_CHECKOUT for the pinned coverage check")
     def test_kernel_split_covers_every_pinned_module(self):
@@ -86,6 +100,20 @@ class ReviewedMathlibClassificationsTest(unittest.TestCase):
             covered.update({path} & tracked if path.endswith(".lean")
                            else {p for p in expected if p.startswith(path + "/")})
         self.assertEqual(covered, expected)
+
+    @unittest.skipUnless(os.environ.get("MATHLIB_CHECKOUT"),
+                         "set MATHLIB_CHECKOUT for the pinned coverage check")
+    def test_functional_calculus_routes_cover_every_pinned_module(self):
+        checkout = Path(os.environ["MATHLIB_CHECKOUT"])
+        _, pin = mathlib.pinned()
+        tracked, _ = mathlib.pinned_tree(checkout, pin)
+        expected = {p for p in tracked if p.startswith(self.CFC + "/") and p.endswith(".lean")}
+        self.assertEqual(len(expected), 12, "the functional-calculus tree changed: recheck "
+                                            "its routes (msc/mathlib-review.md)")
+        for code in ("46H30", "47A60"):
+            with self.subTest(code=code):
+                self.assertEqual({p for p in self.mapping[code] if p.startswith(self.CFC + "/")},
+                                 expected)
 
 
 if __name__ == "__main__":

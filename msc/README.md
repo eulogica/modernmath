@@ -82,10 +82,12 @@ the explicitly listed links of their MSC descendants; they do not expand
 directories into files. Folder containment alone cannot establish whether a
 classification is useful or misleading.
 
-The map covers the areas whose introductions carry the generated list: at present
-the 33 areas that were added with it. Mathlib material whose main subject lies in
-another area of ModernMath, such as the continuous functional calculus (46H30,
-47A60), is not recorded here, so a missing link is not a claim that Mathlib lacks
+The map covers the areas whose introductions carry the generated list: the 33
+areas that were added with it, and Functional analysis (46-XX) and Operator theory
+(47-XX), where it records only the files on functions defined through the continuous
+functional calculus (46H30, 47A60).
+Mathlib material on the other classes of those two areas and of the other areas of
+ModernMath is not recorded here, so a missing link is not a claim that Mathlib lacks
 the subject.
 
 ```sh

@@ -932,8 +932,8 @@
   - Mathlib/Geometry/Manifold/Complex.lean
 33-XX:
   # A mixed browsing overview: e.g. Bernstein and SmoothTransition have their own
-  # subject links in 41A36 and 26E10, and the functional-calculus modules belong to
-  # 46H30/47A60, outside this map. This is not a classification of the whole subtree.
+  # subject links in 41A36 and 26E10, and the functional-calculus modules in 46H30 and
+  # 47A60. This is not a classification of the whole subtree.
   - Mathlib/Analysis/SpecialFunctions
 33Bxx:
   # Ordinary logarithms: shared with 26A09, not the higher logarithms of 33B30.
@@ -1089,6 +1089,34 @@
 44A35:
   - Mathlib/Analysis/Convolution.lean
   - Mathlib/Analysis/LConvolution.lean
+46H30:
+  # Functions of elements of C*-algebras, and of operators and matrices, defined through
+  # the continuous functional calculus; each is listed under 47A60 as well.
+  - Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean
+  - Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean
+  - Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Order.lean
+  - Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/PosPart/Basic.lean
+  - Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/PosPart/Isometric.lean
+  - Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean
+  - Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/ConjSqrt.lean
+  - Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/IntegralRepresentation.lean
+  - Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Isometric.lean
+  - Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Measurable.lean
+  - Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Order.lean
+  - Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/RingInverseOrder.lean
+47A60:
+  - Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean
+  - Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean
+  - Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Order.lean
+  - Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/PosPart/Basic.lean
+  - Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/PosPart/Isometric.lean
+  - Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean
+  - Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/ConjSqrt.lean
+  - Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/IntegralRepresentation.lean
+  - Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Isometric.lean
+  - Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Measurable.lean
+  - Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Order.lean
+  - Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/RingInverseOrder.lean
 49J35:
   - Mathlib/Topology/Sion.lean
 49K27:
