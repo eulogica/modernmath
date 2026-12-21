@@ -82,11 +82,18 @@ the explicitly listed links of their MSC descendants; they do not expand
 directories into files. Folder containment alone cannot establish whether a
 classification is useful or misleading.
 
-The map covers the areas whose introductions carry the generated list: at present
-the 33 areas that were added with it. Mathlib material whose main subject lies in
-another area of ModernMath, such as the continuous functional calculus (46H30,
-47A60), is not recorded here, so a missing link is not a claim that Mathlib lacks
-the subject.
+The map covers the 33 areas that were added with it, whose introductions carry the
+generated list, and two areas that ModernMath already had, 46-XX and 47-XX, on the
+class pages only (`PAGES_ONLY` in `tools/mathlib.py`). In these two areas it lists
+only the twelve modules of `Analysis/SpecialFunctions/ContinuousFunctionalCalculus`,
+under both 46H30 and 47A60. Their introductions therefore carry no list, which would
+understate Mathlib there, and `check` fails if one gains the lines of the list; their
+class pages say that the map is partial. Their entries link the Mathlib declarations
+that formalise their statements (`formal/links/`). That is a different level from
+the module links of the map, which do not repeat them: an entry that links, say,
+`CFC.sqrt` leaves its module in the map. Mathlib material whose main subject lies in
+another area is not recorded here, so a missing link is not a claim that Mathlib
+lacks the subject.
 
 ```sh
 python3 msc/tools/mathlib.py check [CHECKOUT]
@@ -106,7 +113,7 @@ relationship between the two MSC classes, for human review. Its overlaps are
 informational and do not make a valid map fail. The JSON report counts
 code/path placements separately from distinct paths; each overlap record
 describes a pair of placements. `write` regenerates both versions
-of the area introductions.
+of the area introductions, except those of `PAGES_ONLY`.
 
 For every proposed classification, compare MSC2020's title and cross-references
 with the module documentation at the pinned Mathlib commit. Retain a shared link

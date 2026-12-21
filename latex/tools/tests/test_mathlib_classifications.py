@@ -2,7 +2,8 @@
 
 These record editorial decisions supported by pinned documentation; they are not
 an automated proof of mathematical suitability. Set MATHLIB_CHECKOUT to a clean
-checkout at formal/sources.yaml's pin to also verify the Kernel coverage split.
+checkout at formal/sources.yaml's pin to also verify the Kernel coverage split and
+the coverage of the functional-calculus modules.
 """
 import os
 import subprocess
@@ -63,6 +64,37 @@ class ReviewedMathlibClassificationsTest(unittest.TestCase):
         codes = self.codes_for(path)
         self.assertTrue({"41A55", "65D32"} <= codes)
         self.assertNotIn("65D30", codes)
+
+    CFC = "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus"
+    CFC_MODULES = ("Abs", "ExpLog/Basic", "ExpLog/Order", "PosPart/Basic", "PosPart/Isometric",
+                   "Rpow/Basic", "Rpow/ConjSqrt", "Rpow/IntegralRepresentation", "Rpow/Isometric",
+                   "Rpow/Measurable", "Rpow/Order", "Rpow/RingInverseOrder")
+
+    def test_functional_calculus_modules_have_both_functional_calculus_subjects(self):
+        for module in self.CFC_MODULES:
+            path = f"{self.CFC}/{module}.lean"
+            with self.subTest(path=path):
+                self.assertEqual(self.codes_for(path), {"46H30", "47A60"})
+        self.assertEqual(len(self.mapping["46H30"]), len(self.CFC_MODULES))
+        self.assertEqual(self.mapping["46H30"], self.mapping["47A60"])
+        # The non-recursive overview of SpecialFunctions stays at 33-XX.
+        self.assertIn("Mathlib/Analysis/SpecialFunctions", self.mapping["33-XX"])
+
+    def test_areas_without_a_generated_list_are_only_46_and_47(self):
+        self.assertEqual(mathlib.PAGES_ONLY, {"46-XX", "47-XX"})
+        mapped = {code for code in self.mapping if code[:2] in ("46", "47")}
+        self.assertEqual(mapped, {"46H30", "47A60"})
+
+    @unittest.skipUnless(os.environ.get("MATHLIB_CHECKOUT"),
+                         "set MATHLIB_CHECKOUT for the pinned coverage check")
+    def test_functional_calculus_links_cover_every_pinned_module(self):
+        checkout = Path(os.environ["MATHLIB_CHECKOUT"])
+        _, pin = mathlib.pinned()
+        tracked, _ = mathlib.pinned_tree(checkout, pin)
+        expected = {p for p in tracked if p.startswith(self.CFC + "/") and p.endswith(".lean")}
+        self.assertEqual(expected, {f"{self.CFC}/{m}.lean" for m in self.CFC_MODULES},
+                         "the functional-calculus modules changed: recheck their placement "
+                         "(msc/mathlib-review.md)")
 
     @unittest.skipUnless(os.environ.get("MATHLIB_CHECKOUT"),
                          "set MATHLIB_CHECKOUT for the pinned coverage check")

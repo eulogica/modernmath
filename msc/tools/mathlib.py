@@ -20,7 +20,9 @@ in the tree of ModernMath. The list stands between the lines
     % end mathlib
 
 of latex/entries/<area>/00-about.tex and myst/<area>/index.md; do not edit it by hand.
-msc/tools/pages.py shows the same paths on the page of each class at /msc/<code>/.
+The areas of PAGES_ONLY have no such list: their entries link the Mathlib declarations
+that formalise their statements, and the map lists only some of Mathlib there.
+msc/tools/pages.py shows the paths of every area on the page of each class at /msc/<code>/.
 
 Usage:
     python3 msc/tools/mathlib.py check [CHECKOUT]  # check the file, and that the lists are
@@ -54,6 +56,13 @@ PATH = re.compile(r"Mathlib(/[A-Za-z0-9_.']+)+")
 SCOPE = ("Folder links provide navigation to material whose contents may span several MSC "
          "classes; they do not assign every contained file to one class. More specific "
          "descendant links and links from different classes may also be listed.")
+# Areas whose classes have Mathlib paths on their pages at /msc/<code>/ but whose
+# introductions carry no generated list. Their entries link Mathlib at the level of
+# declarations (formal/links/), which the module links of the map do not repeat, and the
+# map lists only some of Mathlib there, so a list in the introduction would understate it.
+PAGES_ONLY = {"46-XX", "47-XX"}
+PARTIAL = ("In this area the map lists only some of Mathlib; the entries of ModernMath "
+           "link the Mathlib declarations that formalise their statements.")
 
 
 def pinned():
@@ -285,12 +294,20 @@ BLOCK = re.compile(re.escape(BEGIN) + r".*?" + re.escape(END), re.S)
 
 
 def targets(mapping, classes):
-    """[(file, text it should have)] for the introduction of every area covered."""
+    """[(file, text it should have)] for the introduction of every area covered, except
+    those of PAGES_ONLY, which must not carry the lines of the list."""
     out, problems = [], []
     for area in by_area(mapping):
         slug = folder_of(area)
         if not slug:
             problems.append(f"{area} has Mathlib paths but no folder in latex/tools/layout.py (PARTS)")
+            continue
+        if area in PAGES_ONLY:
+            for rel in (layout.tex_rel(f"{slug}/00-about"), layout.myst_rel(f"{slug}/00-about")):
+                text = (ROOT / rel).read_text(encoding="utf-8")
+                if BEGIN in text or END in text:
+                    problems.append(f"{rel}: {area} is mapped on the class pages only "
+                                    f"(PAGES_ONLY); remove the lines {BEGIN!r} and {END!r}")
             continue
         for rel, block in ((layout.tex_rel(f"{slug}/00-about"), latex_block(area, mapping, classes)),
                            (layout.myst_rel(f"{slug}/00-about"), myst_block(area, mapping, classes))):
