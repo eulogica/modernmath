@@ -260,6 +260,9 @@ stem	primary	secondary	note
 46-functional-analysis/59-matrix-bundles	46L05	46L35 55R15 18F20	
 46-functional-analysis/60-recursive-classification	46L35	46L05 18F20	
 46-functional-analysis/61-operator-algebra-classification	46L35	46L40 46L36 03E15	Borel complexity of isomorphism of separable operator algebras
+47-operator-theory/01-invertible-operators	47A05	47A10	invertible operators, one-sided inverses and the spectrum of an operator (47A10)
+47-operator-theory/02-fredholm-operators	47A53	47B07	
+47-operator-theory/03-compact-operators	47B07	47A10 47A53	the Riesz theory of compact operators and the Fredholm alternative; their spectrum (47A10)
 54-general-topology/08-topological-spaces	54A05		open and closed sets, neighbourhoods, interior, closure, frontier and dense sets
 54-general-topology/09-filter-convergence	54A20		limits and cluster points of filters, maps, sequences and nets
 54-general-topology/10-comparison-of-topologies	54A10		finer and coarser topologies, generated topologies, the lattice of topologies, discrete and indiscrete spaces

@@ -479,6 +479,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AntilipschitzWith",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
+  "kind": "def",
+  "line": 39,
+  "labels": [
+   "def:invertible-operator"
+  ],
+  "sha256": "85581e2e3e1493fbc9b69492176654261a7515e193ee41053243fa0b85999057",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "BaireMeasurableSet",
   "source": "mathlib",
   "file": "Mathlib/Topology/Baire/BaireMeasurable.lean",
@@ -5315,6 +5328,319 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContinuousLinearEquiv.ofBijective",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/Banach.lean",
+  "kind": "def",
+  "line": 439,
+  "labels": [
+   "cor:inverse-mapping"
+  ],
+  "sha256": "79875bff388132049b207abeff1d4272bfc0c054a4b97c143eb1cf7485a874ce",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.HasLeftInverse",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/ContinuousInverse.lean",
+  "kind": "def",
+  "line": 85,
+  "labels": [
+   "def:one-sided-inverse"
+  ],
+  "sha256": "4b2933740e3df23a38fb40cd1c6e2e074199eb862089f54199c48c69033014db",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.HasLeftInverse.closedComplemented_range",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/ContinuousInverse.lean",
+  "kind": "lemma",
+  "line": 206,
+  "labels": [
+   "thm:left-inverse-complemented-range"
+  ],
+  "sha256": "7899818421e161f03696c58ef71d3704f70c1a70378c39f2e74023920e8f5415",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.HasLeftInverse.comp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/ContinuousInverse.lean",
+  "kind": "lemma",
+  "line": 141,
+  "labels": [
+   "prop:one-sided-inverses"
+  ],
+  "sha256": "9bfe800247bfa76fe301d662dc822d09801cfaf3dc259ad659192e065fb635ce",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.HasLeftInverse.injective",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/ContinuousInverse.lean",
+  "kind": "lemma",
+  "line": 104,
+  "labels": [
+   "prop:one-sided-inverses"
+  ],
+  "sha256": "05d9b806406a032a772789dd16d77b06c452411e8d8300dc35c1b71fb8871417",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.HasLeftInverse.isClosed_range",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/ContinuousInverse.lean",
+  "kind": "lemma",
+  "line": 222,
+  "labels": [
+   "prop:one-sided-inverses",
+   "thm:left-inverse-complemented-range"
+  ],
+  "sha256": "fbc46f2acb049cc1873ba0a2fbb93cef8ca76edfd9ec3f45d877304aacccabfa",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.HasLeftInverse.of_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/ContinuousInverse.lean",
+  "kind": "lemma",
+  "line": 149,
+  "labels": [
+   "prop:one-sided-inverses"
+  ],
+  "sha256": "b47356ab1109d12659c975fdbb307a0cecdbdbf08f9a6da89e298a6ddd4dd363",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.HasLeftInverse.of_injective_of_finiteDimensional",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/ContinuousInverse.lean",
+  "kind": "lemma",
+  "line": 185,
+  "labels": [
+   "prop:one-sided-inverses"
+  ],
+  "sha256": "665fa18742c1ba99399bcb5a77a008e9f5c40da9214f3f446c27ebb04550de2c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.HasLeftInverse.of_injective_of_isClosed_range_of_closedComplement_range",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/ContinuousInverse.lean",
+  "kind": "lemma",
+  "line": 252,
+  "labels": [
+   "thm:left-inverse-complemented-range"
+  ],
+  "sha256": "f3d39f1484759ceb7820b6ec4892bd2ddefe7b8e0ad7672e3c70f550452e576e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.HasLeftInverse.of_isInvertible",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/ContinuousInverse.lean",
+  "kind": "lemma",
+  "line": 127,
+  "labels": [
+   "prop:one-sided-inverses"
+  ],
+  "sha256": "981fbe528853829098f111f7797e9aeedb312a06e044a12eca94945c5f251ad8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.HasRightInverse",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/ContinuousInverse.lean",
+  "kind": "def",
+  "line": 89,
+  "labels": [
+   "def:one-sided-inverse"
+  ],
+  "sha256": "ba7bc40242e7bd2a56d80933142e6572a40550407fe69eff5ff230391c11d4ee",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.HasRightInverse.comp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/ContinuousInverse.lean",
+  "kind": "lemma",
+  "line": 308,
+  "labels": [
+   "prop:one-sided-inverses"
+  ],
+  "sha256": "11e770a3fed75b01a7f05b49db31ef1e036827258390cdaeefcc190661058806",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.HasRightInverse.of_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/ContinuousInverse.lean",
+  "kind": "lemma",
+  "line": 316,
+  "labels": [
+   "prop:one-sided-inverses"
+  ],
+  "sha256": "8ecf236f89180feaed7e129b4cb06777a8c0fe74e9c34cc3383fc7723d533716",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.HasRightInverse.of_isInvertible",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/ContinuousInverse.lean",
+  "kind": "lemma",
+  "line": 294,
+  "labels": [
+   "prop:one-sided-inverses"
+  ],
+  "sha256": "00c05e988c866563d2253ec3f63d1a5bc7e3eeeea98bde202aca827ab807cb1f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.HasRightInverse.of_surjective_of_finiteDimensional",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/ContinuousInverse.lean",
+  "kind": "lemma",
+  "line": 350,
+  "labels": [
+   "prop:one-sided-inverses"
+  ],
+  "sha256": "4a87b4f567c75500209583e8c39eb19a2dc7ef2443960df7b23785638a63092e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.HasRightInverse.surjective",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/ContinuousInverse.lean",
+  "kind": "lemma",
+  "line": 276,
+  "labels": [
+   "prop:one-sided-inverses"
+  ],
+  "sha256": "d2000f1b6601f26d6e0336cc43b6d079a40a5702e84f393c6d1bca6566bfa0bf",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.IsFredholm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/Fredholm/Basic.lean",
+  "kind": "structure",
+  "line": 123,
+  "labels": [
+   "def:fredholm-operator"
+  ],
+  "sha256": "d058cc25c584cde0c834365b75064dbaef00cad48bec54c63c0c4f915a64520a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.IsFredholm.add_hasFiniteRange",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/Fredholm/Basic.lean",
+  "kind": "theorem",
+  "line": 534,
+  "labels": [
+   "cor:compact-perturbation"
+  ],
+  "sha256": "baf89a44ae9137b9bc363b526b0aa3f7453bc4b930ec0e804fdf0178a299ac42",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.IsFredholm.comp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/Fredholm/Basic.lean",
+  "kind": "theorem",
+  "line": 544,
+  "labels": [
+   "thm:index-product"
+  ],
+  "sha256": "1995529b48bd149599bb94f4beec5c10303110c432edf9817040e677b40d7c27",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.IsFredholm.eventually_nhds_index_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/Fredholm/Open.lean",
+  "kind": "theorem",
+  "line": 89,
+  "labels": [
+   "thm:fredholm-open"
+  ],
+  "sha256": "032e1d29ec7c0dcd462850d400605cd262348f691236e9d99ef17f138b3ed495",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.IsFredholm.index_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/Fredholm/Basic.lean",
+  "kind": "lemma",
+  "line": 613,
+  "labels": [
+   "thm:index-product"
+  ],
+  "sha256": "120252ce4279f88d7852110db4541524b76ef345cced9bb98233ea9907f00dfc",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.IsIdempotentElem.isTopCompl",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/Complement.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "prop:complemented-projections"
+  ],
+  "sha256": "e94c294e9c990bf4403a4a3cf4fb0ddf4a7fe60af264a77f70863a3c40d705f0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.IsInvertible",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/ContinuousLinearMap/Invertible.lean",
+  "kind": "def",
+  "line": 37,
+  "labels": [
+   "def:invertible-operator"
+  ],
+  "sha256": "a0d554cbae981979b444cdd4f27bb7a597f99738939a6a4d807e2ddf31772236",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.IsInvertible.isFredholm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/Fredholm/Basic.lean",
+  "kind": "theorem",
+  "line": 423,
+  "labels": [
+   "prop:invertible-fredholm"
+  ],
+  "sha256": "5d9fe2d4dbf9fa1e46b6ed36bf3ec00d511ff9813f38e47b21780845ca3d8605",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousLinearMap.exists_preimage_norm_le",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Operator/Banach.lean",
@@ -5328,6 +5654,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContinuousLinearMap.index_continuousOn_isFredholm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/Fredholm/Open.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "cor:index-homotopy"
+  ],
+  "sha256": "9a927018bd9e08b646626c2c64b549c4976bf87666c54879c71a8b237c5d8fc7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.instCompleteSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/Spaces/ContinuousLinearMap.lean",
+  "kind": "instance",
+  "line": 180,
+  "labels": [
+   "prop:operator-space-complete"
+  ],
+  "sha256": "6ebfa26ae752a7fdc526ee4bc81b8686e749d0d07c782ade7dbd32cd3a4215b5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.isClosed_range_iff_antilipschitz_of_injective",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/Banach.lean",
+  "kind": "lemma",
+  "line": 407,
+  "labels": [
+   "prop:closed-range-bounded-below"
+  ],
+  "sha256": "ad340d790d608021cdf882ccf56f8f5100d90970a32b9e240d2711c800628be1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.isFredholm_tfae",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/Fredholm/Basic.lean",
+  "kind": "theorem",
+  "line": 343,
+  "labels": [
+   "thm:fredholm-characterisations"
+  ],
+  "sha256": "3acecbc8f707c1e4a9e6f6cfff756577d25d87aefe7480775efb68462e2d864d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.isInvertible_iff_isFredholm_and_bijective",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/Fredholm/Basic.lean",
+  "kind": "theorem",
+  "line": 435,
+  "labels": [
+   "prop:invertible-fredholm"
+  ],
+  "sha256": "cc27fcd24f95ea01b33c86ea28d1078dd540b900013f33711a8b56cb472fc44e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousLinearMap.isOpenMap",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Operator/Banach.lean",
@@ -5337,6 +5728,45 @@
    "thm:open-mapping"
   ],
   "sha256": "d8bb4f67862d0803fdb47e33e491ae487e5e9115046476451a1e2be521f2ee6b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.isOpen_setOfPred_isFredholm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/Fredholm/Open.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "thm:fredholm-open"
+  ],
+  "sha256": "de2bbd9931dc2accfe01df9b0d6fc5c172608fb48f6d5739af970d967c9ca5b6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.isOpen_setOfPred_isInvertible",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/BoundedLinearMaps.lean",
+  "kind": "theorem",
+  "line": 563,
+  "labels": [
+   "prop:invertible-operators-open"
+  ],
+  "sha256": "037d891a0b28a8541da5bc381d22d9fef639e664fa2fa919ddc9e6674517853f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.opNorm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/Basic.lean",
+  "kind": "def",
+  "line": 170,
+  "labels": [
+   "def:operator-norm"
+  ],
+  "sha256": "0e01d6e9f72f05696ad907466bbdb7e1054c9d505846e6e065251ad0e85c4a83",
   "group": 2,
   "review": "Mathlib"
  },
@@ -7848,6 +8278,45 @@
    "prop:finite-ordinals"
   ],
   "sha256": "94ad91da17d9c96dff80bdbc8f344989c7d41dde2e465c7ca7b642cb8ea1c08c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FiniteDimensional.completeSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/FiniteDimension.lean",
+  "kind": "theorem",
+  "line": 542,
+  "labels": [
+   "thm:finite-dimensional-norms"
+  ],
+  "sha256": "890ecb4218fec50abe446fb3ceb3230741616e9084a9b3f1e6ca5d676200c2f1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FiniteDimensional.of_isCompact_closedBall₀",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/FiniteDimension.lean",
+  "kind": "theorem",
+  "line": 474,
+  "labels": [
+   "thm:riesz-compact-ball"
+  ],
+  "sha256": "1c6a3ee290a63fe8e1b0d6bcb1380b024ef6d634660a81b9bb80878cf2ac8317",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FiniteDimensional.proper",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/FiniteDimension.lean",
+  "kind": "theorem",
+  "line": 552,
+  "labels": [
+   "thm:riesz-compact-ball"
+  ],
+  "sha256": "3497ec24c4fa2767370e520a7c75aa5fb89c72a65fb0a6f18128967f03e5bdf8",
   "group": 2,
   "review": "Mathlib"
  },
@@ -15841,6 +16310,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsBoundedLinearMap.isLinearMap_and_continuous_iff_isBoundedLinearMap",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/BoundedLinearMaps.lean",
+  "kind": "theorem",
+  "line": 317,
+  "labels": [
+   "prop:bounded-operators"
+  ],
+  "sha256": "102020f2d18947b747de0f01be2b0a0348a257d94ba988b91c0c70011f789b51",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsChain",
   "source": "mathlib",
   "file": "Mathlib/Order/Preorder/Chain.lean",
@@ -16268,6 +16750,98 @@
    "prop:compact-sets-in-groups"
   ],
   "sha256": "47ab17a3857d18fc4a77a0641d8f59c5da2a6313e2f922ec320d8be7f9259318",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompactOperator",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/Compact/Basic.lean",
+  "kind": "def",
+  "line": 69,
+  "labels": [
+   "def:compact-operator"
+  ],
+  "sha256": "cf8f6f51a103ea9efca2ee33aefdb905209eb4fd6bfb73c534d04ce9439c1eb8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompactOperator.antilipschitz_of_not_hasEigenvalue",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/Compact/FredholmAlternative.lean",
+  "kind": "theorem",
+  "line": 55,
+  "labels": [
+   "cor:compact-bounded-below"
+  ],
+  "sha256": "49bac266ce06170d4cc10b262e7c66cfb373b20e712f63c500abebb7986f1a9d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompactOperator.clm_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/Compact/Basic.lean",
+  "kind": "theorem",
+  "line": 285,
+  "labels": [
+   "prop:compact-identity",
+   "prop:compact-operator-ideal"
+  ],
+  "sha256": "a9a815e1b191fa12ab6ab0014a6abc4e3022db5122631bc5ca342b559e6897d5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompactOperator.comp_clm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/Compact/Basic.lean",
+  "kind": "theorem",
+  "line": 271,
+  "labels": [
+   "prop:compact-operator-ideal"
+  ],
+  "sha256": "34504c665920387043903dd7969acf7755cd2b82fdb1ec44c273c9d5ef37eec4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompactOperator.hasEigenvalue_iff_mem_spectrum",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/Compact/FredholmAlternative.lean",
+  "kind": "theorem",
+  "line": 222,
+  "labels": [
+   "thm:compact-operator-spectrum"
+  ],
+  "sha256": "20ba787a81c09f6c4fd9fea8469b2f09d17a1790a642f5635388828963f0aaa2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompactOperator.hasEigenvalue_or_mem_resolventSet",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/Compact/FredholmAlternative.lean",
+  "kind": "theorem",
+  "line": 165,
+  "labels": [
+   "thm:fredholm-alternative"
+  ],
+  "sha256": "5c2fd8b86f8f35d29bac47abe770c163aae98a8341699fec91120962535e90cb",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompactOperator.restrict",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/Compact/Basic.lean",
+  "kind": "theorem",
+  "line": 331,
+  "labels": [
+   "prop:compact-restriction"
+  ],
+  "sha256": "044c174d74f64317fdea1fdf2c7715907f343816ed88cb905d01a058be8b4c91",
   "group": 2,
   "review": "Mathlib"
  },
@@ -18516,6 +19090,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LinearEquiv.continuous_symm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/Banach.lean",
+  "kind": "theorem",
+  "line": 320,
+  "labels": [
+   "cor:inverse-mapping"
+  ],
+  "sha256": "fb6ccbc86362e3262d4c6a74773b22ab65c93d5c45c1d63174d292004f1662c7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearEquiv.toContinuousLinearEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/FiniteDimension.lean",
+  "kind": "def",
+  "line": 372,
+  "labels": [
+   "thm:finite-dimensional-norms"
+  ],
+  "sha256": "2c598000b7234925c1200f95d3177081d5567bf26e2d32c2ef7cbccac36ecd7f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.continuous_of_finiteDimensional",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/FiniteDimension.lean",
+  "kind": "theorem",
+  "line": 288,
+  "labels": [
+   "thm:finite-dimensional-norms"
+  ],
+  "sha256": "022a34e1f0c2bc2703e2d01ec69842064c7cc3a3314fced1be382fbb152f40d9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LinearMap.continuous_of_isClosed_graph",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Operator/Banach.lean",
@@ -18525,6 +19138,32 @@
    "thm:closed-graph"
   ],
   "sha256": "4cfc92419c1cbd43e19ac7b4591e13adf25ba673cf34cd0cd5a8ec8bdcfd5af3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.index",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/LinearMap/Index.lean",
+  "kind": "def",
+  "line": 38,
+  "labels": [
+   "def:fredholm-operator"
+  ],
+  "sha256": "788156f395f09805622569f82cc94b612cd70d5d5393423de37a917ca96ca0b3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.index_of_bijective",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/LinearMap/Index.lean",
+  "kind": "lemma",
+  "line": 78,
+  "labels": [
+   "prop:invertible-fredholm"
+  ],
+  "sha256": "8cbcd0ffb5a040e4292e7f8314395610424b538c0326c887f104c72a1dc11fff",
   "group": 2,
   "review": "Mathlib"
  },
@@ -19856,6 +20495,19 @@
    "def:chain-partial-order"
   ],
   "sha256": "e1a9ebd1b0d918c76565649e73c86a3ee070c8f6b28b7d13575b952eb34ef2f9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.End.HasEigenvalue",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Eigenspace/Basic.lean",
+  "kind": "abbrev",
+  "line": 443,
+  "labels": [
+   "def:operator-spectrum"
+  ],
+  "sha256": "ab8e39a68e3e95c3e8d0ee327da77e43bee1953b7ba508f0044517a43f056183",
   "group": 2,
   "review": "Mathlib"
  },
@@ -21480,6 +22132,71 @@
    "def:dense-linear-order-theory"
   ],
   "sha256": "ce4ab9fac6590441ed083068c77c5d922e2b2357bcc4ed9603f65c1d31ccac6c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NormedAddCommGroup",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Group/Defs.lean",
+  "kind": "class",
+  "line": 282,
+  "labels": [
+   "def:normed-space"
+  ],
+  "sha256": "db2733d80901a7a61c527385b4347cde986748320cfa9dc9d8641b8c49788641",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NormedRing.inverse_continuousAt",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Ring/Units.lean",
+  "kind": "theorem",
+  "line": 183,
+  "labels": [
+   "prop:invertible-operators-open"
+  ],
+  "sha256": "42be01b2571b437d0331d391a256e132dc6ae01a626b6bb6923b56c834f0dd3d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NormedSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Basic.lean",
+  "kind": "class",
+  "line": 37,
+  "labels": [
+   "def:normed-space"
+  ],
+  "sha256": "6cf46007acce88d94a9667806d67a977e12ef4b50e6190b6cce9e2a025cea525",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NormedSpace.inclusionInDoubleDualLi",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/DoubleDual.lean",
+  "kind": "def",
+  "line": 87,
+  "labels": [
+   "def:bidual"
+  ],
+  "sha256": "0c93f6a02ae1c106f2903b78183da5bbc40c245342b4cfa2d18f885f084d4f1b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NormedSpace.norm_le_dual_bound",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/DoubleDual.lean",
+  "kind": "theorem",
+  "line": 97,
+  "labels": [
+   "cor:norming-functionals"
+  ],
+  "sha256": "f78423ccc4d5bb4dfc2c8daa203b868a61acf53e2c58272724edf5dfaa1a1eba",
   "group": 2,
   "review": "Mathlib"
  },
@@ -31130,6 +31847,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SemilinearMapClass.bound_of_continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/Basic.lean",
+  "kind": "theorem",
+  "line": 113,
+  "labels": [
+   "prop:bounded-operators"
+  ],
+  "sha256": "f8ee3acb12e095349ca1435e52a15c2145c4b0d0d9e8477775b357749b364dbe",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SeparableWeaklyLocallyCompactGroup.sigmaCompactSpace",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
@@ -32701,6 +33431,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Submodule.ClosedComplemented",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/Complement.lean",
+  "kind": "def",
+  "line": 86,
+  "labels": [
+   "def:complemented-subspace"
+  ],
+  "sha256": "75133b859ca82078098f3e5ef5ea417262e538f1f04d9cb06ec07b7315f0cf33",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.ClosedComplemented.of_finiteDimensional",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/HahnBanach.lean",
+  "kind": "lemma",
+  "line": 121,
+  "labels": [
+   "prop:finite-complemented"
+  ],
+  "sha256": "cc558ffcd2c586101581789a66b72c0f083bd81126de4b3df1becce09f29e9b9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.ClosedComplemented.of_finiteDimensional_quotient",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/FiniteDimension.lean",
+  "kind": "theorem",
+  "line": 795,
+  "labels": [
+   "prop:finite-complemented"
+  ],
+  "sha256": "9832903f66287152b6121509ccd32af274cecd38bf880745dc8ed39e6380b17c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.IsTopCompl",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/Complement.lean",
+  "kind": "structure",
+  "line": 81,
+  "labels": [
+   "def:complemented-subspace"
+  ],
+  "sha256": "71fb72cf63a3c39c1795dfaccec0e97d8e49ac0431cdd845b75b15c7754c07f1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.closedComplemented_iff_isClosed_exists_isClosed_isCompl",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Complemented.lean",
+  "kind": "theorem",
+  "line": 142,
+  "labels": [
+   "prop:complemented-projections"
+  ],
+  "sha256": "1c7a8112e4747d39de6574b7e6e47c6b3eb9f3a70db0497746e15b9717a0bc3b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Submodule.eq_bot_of_le_smul_of_le_jacobson",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Nakayama.lean",
@@ -32710,6 +33505,58 @@
    "thm:nakayama"
   ],
   "sha256": "8fd36633c41babce76f0a594de20644a06d277dc929147e6ee9924f4e8437bad",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.isClosed_of_finiteDimensional",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/FiniteDimension.lean",
+  "kind": "theorem",
+  "line": 569,
+  "labels": [
+   "thm:finite-dimensional-norms"
+  ],
+  "sha256": "d1ed70efcdec41e5589d0b3977f87d49ae00e0aa2044d90f5d6da57b005396cc",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.isTopCompl_iff_isCompl_isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Complemented.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "prop:complemented-projections"
+  ],
+  "sha256": "b35f66a818f4c0ff1a0941b37064dbd7e204cd6ed12c5bbe21a1ad4a097d3ed0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.prodEquivOfIsTopCompl",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/Complement.lean",
+  "kind": "def",
+  "line": 435,
+  "labels": [
+   "prop:complemented-projections"
+  ],
+  "sha256": "07b326d207c11ca9b78329469c15bedc411d1d68b430b54e6e3881dc64aaeabd",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.quotientEquivOfIsTopCompl",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/Complement.lean",
+  "kind": "def",
+  "line": 475,
+  "labels": [
+   "prop:complemented-projections"
+  ],
+  "sha256": "5d49d9f0066a448a22140772e47cba1963f8fc7507be26e43513825cbe4f200c",
   "group": 2,
   "review": "Mathlib"
  },
@@ -35087,6 +35934,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Units.ofNearby",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Ring/Units.lean",
+  "kind": "def",
+  "line": 62,
+  "labels": [
+   "prop:neumann-series"
+  ],
+  "sha256": "cf7e52e582d70f63133dd32117e96dcce72f3ea0d7e0c93cee3c552da8b11654",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Units.oneSub",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
+  "kind": "def",
+  "line": 472,
+  "labels": [
+   "prop:neumann-series"
+  ],
+  "sha256": "56a68991d79dacf644c671c209e88054bec20d4f1bc9372b2df812a722a2ea34",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Units.range_embedProduct",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Units.lean",
@@ -37371,6 +38244,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "compactOperator",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/Compact/Basic.lean",
+  "kind": "def",
+  "line": 256,
+  "labels": [
+   "prop:compact-operators"
+  ],
+  "sha256": "ba1b217f74461ff9ba6df89e555f58184070a7021ae9c5c0770deea46cae5f14",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "compact_covered_by_mul_left_translates",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
@@ -38335,6 +39221,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "exists_dual_vector",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/HahnBanach.lean",
+  "kind": "theorem",
+  "line": 66,
+  "labels": [
+   "cor:norming-functionals"
+  ],
+  "sha256": "1b2d441468ba54d7d42b21d55e29397833465e2292e0b0ea6a5e9028a5d27440",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "exists_dual_vector''",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/HahnBanach.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "cor:norming-functionals"
+  ],
+  "sha256": "966622de68ff4cb494e9b70bacc27c60b8ae3e104077e9b424edca2bb290d2d6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "exists_extension_norm_eq",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Module/HahnBanach.lean",
@@ -38513,6 +39425,19 @@
    "prop:lattice-of-topologies"
   ],
   "sha256": "f28114e919366c0caea742a5806edd38cf6e9e86b4f24df9b1c0d18bf5fe35d7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "geom_series_eq_inverse",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
+  "kind": "theorem",
+  "line": 478,
+  "labels": [
+   "prop:neumann-series"
+  ],
+  "sha256": "7c986a9b6ce6ce3a5ad586ae08ac3037b1a9e1fbaea7e197b59bfd3bf63577da",
   "group": 2,
   "review": "Mathlib"
  },
@@ -39050,6 +39975,20 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isClosed_setOfPred_isCompactOperator",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/Compact/Basic.lean",
+  "kind": "theorem",
+  "line": 413,
+  "labels": [
+   "prop:compact-operator-ideal",
+   "prop:compact-operators"
+  ],
+  "sha256": "d0fe7d1f2e71a9bc7fa8cd65ef8404300157d622d75388a17879b57e94aaf4b4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isClosed_univ",
   "source": "mathlib",
   "file": "Mathlib/Topology/Basic.lean",
@@ -39072,6 +40011,32 @@
    "prop:cofinality-orders"
   ],
   "sha256": "e336be81d9b1693efb7845ab5e753e5915a1dade7e13adac1e7b8e3bd7b8ac2a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isCompactOperator_id_iff_finiteDimensional",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/Compact/FiniteDimension.lean",
+  "kind": "theorem",
+  "line": 29,
+  "labels": [
+   "prop:compact-identity"
+  ],
+  "sha256": "f0fb00fc4daaf2c996a573c8bd2105823885b551eece5508043136b01ee1939f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isCompactOperator_iff_isCompact_closure_image_ball",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/Compact/Basic.lean",
+  "kind": "theorem",
+  "line": 184,
+  "labels": [
+   "def:compact-operator"
+  ],
+  "sha256": "82f3f6737afb157afeb546a1b122be3efb6a1b44c8db3b84f5d995dcd56fbcf6",
   "group": 2,
   "review": "Mathlib"
  },
@@ -40510,6 +41475,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "resolventSet",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
+  "kind": "def",
+  "line": 64,
+  "labels": [
+   "def:operator-spectrum"
+  ],
+  "sha256": "98237229065e3303bac840a454c3585cf52bec38a305ef50ca1b127287fb2151",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "riesz_lemma",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/RieszLemma.lean",
+  "kind": "theorem",
+  "line": 44,
+  "labels": [
+   "lem:riesz-lemma"
+  ],
+  "sha256": "2033454cfeb3a5014eb4b16d6e25895e642bf90481bf67165892768e76ade6e6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "riesz_lemma_of_lt_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/RieszLemma.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "lem:riesz-lemma"
+  ],
+  "sha256": "a4a49c134c8f1e5dc3297d3c6ba205ff0dfbe3a9898b995ef035a05602d9652c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "self_mem_nhdsWithin",
   "source": "mathlib",
   "file": "Mathlib/Topology/NhdsWithin.lean",
@@ -40545,6 +41549,58 @@
    "prop:invariant-under-power-preimage"
   ],
   "sha256": "47b66ad44f7eb39ad307a8d99f3b31365bfdea78a5aa830eb555cd8a8554ab34",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "spectrum",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
+  "kind": "def",
+  "line": 72,
+  "labels": [
+   "def:operator-spectrum"
+  ],
+  "sha256": "4ba53240daf5770b842c02af1884a79c2ff250b8a0b8ab31dc88fa640ab1aef9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "spectrum.isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
+  "kind": "theorem",
+  "line": 315,
+  "labels": [
+   "prop:operator-spectrum-compact"
+  ],
+  "sha256": "1390d72f39053a8d5482b43a69c81d93130f1b1f77fdedcad69df864c0914305",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "spectrum.isCompact",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
+  "kind": "theorem",
+  "line": 351,
+  "labels": [
+   "prop:operator-spectrum-compact"
+  ],
+  "sha256": "43b9293133423b325d7bc03cb936be9e82c860979d49caa4dc05d88af50148d1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "spectrum.subset_closedBall_norm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
+  "kind": "theorem",
+  "line": 332,
+  "labels": [
+   "prop:operator-spectrum-compact"
+  ],
+  "sha256": "3ce90fd838077185b4542b395ac538e35d5c234edccad88c5c5572c63d6cd660",
   "group": 2,
   "review": "Mathlib"
  },
@@ -40636,6 +41692,19 @@
    "def:uniform-structure"
   ],
   "sha256": "79114620e132628f383d28f09c8b102c47c7d480f55ea4790b00215f6ea8159d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "tsum_geometric_le_of_norm_lt_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
+  "kind": "theorem",
+  "line": 430,
+  "labels": [
+   "prop:neumann-series"
+  ],
+  "sha256": "5be4e517572782d2abd2fe4b1ee5e9f6b7243fa74eccfcd161a1a025ed831d8b",
   "group": 2,
   "review": "Mathlib"
  },

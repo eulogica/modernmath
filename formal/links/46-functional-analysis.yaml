@@ -60,3 +60,145 @@ thm:commutative-gelfand-naimark:
       isometric. The non-unital case, onto C_0 of the maximal ideal space, is
       not part of the declaration.
     checked: 2026-11-29
+
+def:normed-space:
+  - decl: [NormedAddCommGroup, NormedSpace]
+    match: definition
+    note: >-
+      A normed space is a normed additive commutative group with a NormedSpace
+      structure over a normed field, which asks only ‖c • x‖ ≤ ‖c‖ ‖x‖ (equality
+      follows); a Banach space is one that is also a CompleteSpace.
+    checked: 2026-12-20
+
+prop:bounded-operators:
+  - decl: [SemilinearMapClass.bound_of_continuous, IsBoundedLinearMap.isLinearMap_and_continuous_iff_isBoundedLinearMap]
+    match: partial
+    note: >-
+      The equivalence of continuity and boundedness for linear maps between
+      normed spaces; the Lipschitz property and continuity at 0 are not part of
+      these declarations.
+    checked: 2026-12-20
+
+def:operator-norm:
+  - decl: ContinuousLinearMap.opNorm
+    match: definition
+    note: >-
+      Defined as the infimum of the bounds c ≥ 0 with ‖f x‖ ≤ c ‖x‖, which is
+      the supremum of ‖f x‖ over the unit ball; for continuous semilinear maps
+      between seminormed spaces. The dual space is StrongDual.
+    checked: 2026-12-20
+
+prop:operator-space-complete:
+  - decl: ContinuousLinearMap.instCompleteSpace
+    match: general
+    note: >-
+      Continuous linear maps from a sequential topological vector space, such as
+      a normed space, to a complete uniform additive group form a complete
+      space; for normed spaces the topology is that of the operator norm.
+    checked: 2026-12-20
+
+def:compact-operator:
+  - decl: [IsCompactOperator, isCompactOperator_iff_isCompact_closure_image_ball]
+    match: definition
+    note: >-
+      IsCompactOperator f says that f maps a neighbourhood of 0 into a compact
+      set; for linear maps between normed spaces this is equivalent to the
+      closure of the image of a ball being compact.
+    checked: 2026-12-20
+
+prop:compact-operators:
+  - decl: [compactOperator, isClosed_setOfPred_isCompactOperator]
+    match: partial
+    note: >-
+      The compact operators form a closed submodule of the operators; that
+      operators of finite rank are compact is not stated as such.
+    checked: 2026-12-20
+
+cor:inverse-mapping:
+  - decl: [LinearEquiv.continuous_symm, ContinuousLinearEquiv.ofBijective]
+    match: partial
+    note: >-
+      Part (1), for Banach spaces over any nontrivially normed field: the
+      inverse of a continuous linear bijection is continuous.
+    checked: 2026-12-20
+
+def:complemented-subspace:
+  - decl: [Submodule.ClosedComplemented, Submodule.IsTopCompl]
+    match: definition
+    note: >-
+      ClosedComplemented p asks for a continuous projection onto p; IsTopCompl p
+      q says that q is an algebraic complement of p with continuous projections,
+      which for Banach spaces means that p and q are closed
+      (Submodule.isTopCompl_iff_isCompl_isClosed).
+    checked: 2026-12-20
+
+prop:complemented-projections:
+  - decl:
+      - Submodule.closedComplemented_iff_isClosed_exists_isClosed_isCompl
+      - Submodule.isTopCompl_iff_isCompl_isClosed
+      - ContinuousLinearMap.IsIdempotentElem.isTopCompl
+      - Submodule.prodEquivOfIsTopCompl
+      - Submodule.quotientEquivOfIsTopCompl
+    match: same
+    note: >-
+      For Banach spaces over a complete nontrivially normed field; the
+      isomorphisms with the product and with the quotient are for topological
+      complements.
+    checked: 2026-12-20
+
+prop:finite-complemented:
+  - decl: [Submodule.ClosedComplemented.of_finiteDimensional, Submodule.ClosedComplemented.of_finiteDimensional_quotient]
+    match: general
+    note: >-
+      Finite-dimensional subspaces of locally convex (polynormable) spaces over
+      ℝ or ℂ, and closed subspaces of finite codimension of topological vector
+      spaces over a complete nontrivially normed field.
+    checked: 2026-12-20
+
+thm:finite-dimensional-norms:
+  - decl:
+      - FiniteDimensional.completeSpace
+      - Submodule.isClosed_of_finiteDimensional
+      - LinearEquiv.toContinuousLinearEquiv
+      - LinearMap.continuous_of_finiteDimensional
+    match: general
+    note: >-
+      For Hausdorff topological vector spaces over a complete nontrivially
+      normed field: every linear map from a finite-dimensional space is
+      continuous, so linear equivalences are homeomorphisms (equivalence of
+      norms), finite-dimensional spaces are complete and their subspaces closed.
+    checked: 2026-12-20
+
+lem:riesz-lemma:
+  - decl: [riesz_lemma, riesz_lemma_of_lt_one]
+    match: partial
+    note: >-
+      riesz_lemma_of_lt_one is the lemma over ℝ or ℂ, with a unit vector;
+      riesz_lemma holds over any normed field. The case ε = 0 for
+      finite-dimensional subspaces is not stated.
+    checked: 2026-12-20
+
+thm:riesz-compact-ball:
+  - decl: [FiniteDimensional.of_isCompact_closedBall₀, FiniteDimensional.proper]
+    match: same
+    note: >-
+      Over a complete nontrivially normed field: a normed space with a compact
+      closed ball of positive radius is finite-dimensional, and a
+      finite-dimensional normed space is proper.
+    checked: 2026-12-20
+
+cor:norming-functionals:
+  - decl: [exists_dual_vector, exists_dual_vector'', NormedSpace.norm_le_dual_bound]
+    match: partial
+    note: >-
+      Over ℝ or ℂ: a norming functional of norm 1 for every nonzero x, hence the
+      formula for the norm and the separation of points. That the norm of a
+      functional need not be attained is not stated.
+    checked: 2026-12-20
+
+def:bidual:
+  - decl: NormedSpace.inclusionInDoubleDualLi
+    match: definition
+    note: >-
+      The canonical map into the bidual as a linear isometry, over ℝ or ℂ.
+    checked: 2026-12-20

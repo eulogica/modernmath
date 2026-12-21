@@ -41,6 +41,7 @@ every tool reads; in the LaTeX document and in the code of the tools an area is 
 | 30-XX Functions of a complex variable | `30-complex-variable` | `I` |
 | 37-XX Dynamical systems and ergodic theory | `37-dynamical-systems` | `G` |
 | 46-XX Functional analysis | `46-functional-analysis` | `H` |
+| 47-XX Operator theory | `47-operator-theory` | `K` |
 | 54-XX General topology | `54-general-topology` | `J` |
 
 The areas replaced, on 2 December 2026, the nine parts into which the former wikis
@@ -78,8 +79,8 @@ has no strand yet, add one, in order. If its area has no folder yet, add the are
 its folders, `part.tex`, an introduction in both versions (as the other areas'
 introductions: what its entries treat, the entries by sub-area, its relations to
 other areas and its conventions), a line in
-`layout.PARTS` with a free tag block (one of K-Y for an area with much to come,
-otherwise one of Z0-ZZ under Z), and its `\input` line in
+`layout.PARTS` with an unused two-character tag block under Z (currently ZJ-ZZ;
+check the existing registrations before choosing), and its `\input` line in
 `latex/modernmath.tex` and its `toc` entry in `myst/myst.yml`, both in the order of
 MSC2020. Add the entry's line to `msc/entries.tsv`. `python3 msc/tools/msc.py
 check` fails when an entry is not in the area and sub-area of its primary code.
