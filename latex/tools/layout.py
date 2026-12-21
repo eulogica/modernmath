@@ -115,6 +115,43 @@ def part_files(latex_dir=LATEX):
     return [name for name in INPUT.findall(main) if name.endswith("/part")]
 
 
+def toc_areas(myst_dir=MYST):
+    """The areas in the table of contents of myst.yml (the lines of their index.md), in
+    order."""
+    text = (Path(myst_dir) / "myst.yml").read_text(encoding="utf-8")
+    start, end = text.find("  toc:\n"), text.find("  exclude:\n")
+    toc = text[start:end] if 0 <= start < end else ""
+    return re.findall(r"^    - file: ([^/\n]+)/index\.md$", toc, re.M)
+
+
+def registration_errors(latex_dir=LATEX, myst_dir=MYST):
+    """What is wrong with the registration of the areas: each area of PARTS has its
+    part.tex input once in latex/modernmath.tex and its index.md once at the top of the
+    table of contents of myst/myst.yml, both in the order of PARTS (that of MSC2020).
+    The build rewrites that table of contents from the part.tex files
+    (myst/tools/site_map.py), so a stale one shows only in a local build of the MyST
+    site; tags.py check finds it."""
+    areas = list(dict.fromkeys(slug for slug, _, _ in PARTS))
+    errors = []
+    for where, found in ((f"latex/{MAIN}", [name.split("/")[0] for name in part_files(latex_dir)]),
+                         ("the toc of myst/myst.yml", toc_areas(myst_dir))):
+        twice = sorted({area for area in found if found.count(area) > 1})
+        missing = [area for area in areas if area not in found]
+        unknown = [area for area in dict.fromkeys(found) if area not in areas]
+        if twice:
+            errors.append(f"{where}: {', '.join(twice)} listed more than once")
+        if missing:
+            errors.append(f"{where}: no line for {', '.join(missing)}")
+        if unknown:
+            errors.append(f"{where}: {', '.join(unknown)} is not an area of "
+                          "latex/tools/layout.py (PARTS)")
+        if not (twice or missing or unknown) and found != areas:
+            k = next(i for i, (a, b) in enumerate(zip(found, areas)) if a != b)
+            errors.append(f"{where}: the areas are not in the order of PARTS (that of "
+                          f"MSC2020): {found[k]} comes where {areas[k]} should")
+    return errors
+
+
 def stems(latex_dir=LATEX):
     """Every entry file, as a stem, in document order."""
     latex_dir = Path(latex_dir)
