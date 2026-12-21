@@ -88,8 +88,11 @@ For $X=Y$, the equivalence of (1) and (4) says that $T$ is Fredholm if and only 
 class in the quotient of $B(X)$ by the ideal of compact operators is invertible.
 Invertibility here is relative to the quotient identity $[I_X]$, also when the
 quotient is the zero algebra, as it is for finite-dimensional $X$
-(Theorem 5.3.8 and its proof of {cite}`Davidson2025`; Comments on Chapter 6, item 1(b) of {cite}`Brezis2011`). Davidson states the case $X=Y$ in this
-form, and Brezis the implications from (1) to (2) and from (4) to (1).
+(Theorem 5.3.8 and its proof of {cite}`Davidson2025`; Comments on Chapter 6, item 1(b) of {cite}`Brezis2011`; Theorem I of {cite}`Atkinson1951`).
+Davidson states the case $X=Y$ in this form, and Brezis the implications from (1) to (2)
+and from (4) to (1). Atkinson proves the equivalence of (1) and (2) for $X=Y$ a complex
+Banach space, with (1) in the form: $\ker T$ and the annihilator of $TX$ in $X^*$ are
+finite-dimensional and $TX$ is closed.
 :::
 
 :::{prf:proof}
@@ -127,7 +130,8 @@ Davidson proves the case $X=Y$ by the arguments for (1) implies (2) and for (4) 
 Let $X$ and $Y$ be Banach spaces. The set of Fredholm operators is open in $B(X,Y)$, and
 the index is locally constant on it: every Fredholm operator $T$ has a neighbourhood in
 $B(X,Y)$ consisting of Fredholm operators of index $\operatorname{ind}T$
-(Theorem 5.3.5 of {cite}`Davidson2025`; Comments on Chapter 6, item 1(a) of {cite}`Brezis2011`).
+(Theorem 5.3.5 of {cite}`Davidson2025`; Comments on Chapter 6, item 1(a) of {cite}`Brezis2011`;
+Theorem IV of {cite}`Atkinson1951`). Atkinson states this for $X=Y$ a complex Banach space.
 :::
 
 :::{prf:proof}
@@ -162,7 +166,9 @@ using $\dim(\ker S\oplus Z)=\dim X/V=\dim N$ (proof of Theorem 5.3.5 of {cite}`D
 Let $X$ and $Y$ be Banach spaces. The index is constant on each connected component of
 the set of Fredholm operators in $B(X,Y)$. In particular, if $t\mapsto T_t$ is a
 norm-continuous map from $[0,1]$ to $B(X,Y)$ and every $T_t$ is Fredholm, then
-$\operatorname{ind}T_0=\operatorname{ind}T_1$ (Corollary 5.3.6 of {cite}`Davidson2025`).
+$\operatorname{ind}T_0=\operatorname{ind}T_1$ (Corollary 5.3.6 of {cite}`Davidson2025`;
+Section 4, after Theorem IV of {cite}`Atkinson1951`). Atkinson states the first assertion for
+$X=Y$ a complex Banach space.
 :::
 
 :::{prf:proof}
@@ -195,7 +201,8 @@ decomposition of $X$ into the kernel and the range of a power of $\lambda I-K$
 Let $X$, $Y$ and $Z$ be Banach spaces, and let $T\in B(X,Y)$ and $S\in B(Y,Z)$ be
 Fredholm operators. Then $ST$ is a Fredholm operator and
 $\operatorname{ind}(ST)=\operatorname{ind}S+\operatorname{ind}T$
-(Theorem 5.3.11 of {cite}`Davidson2025`; Comments on Chapter 6, item 1(d) of {cite}`Brezis2011`).
+(Theorem 5.3.11 of {cite}`Davidson2025`; Comments on Chapter 6, item 1(d) of {cite}`Brezis2011`;
+Theorem II of {cite}`Atkinson1951`). Atkinson states this for $X=Y=Z$ a complex Banach space.
 :::
 
 :::{prf:proof}
@@ -226,8 +233,9 @@ Davidson computes the index with complements chosen in the spaces
 
 Let $X$ and $Y$ be Banach spaces, $T\in B(X,Y)$ a Fredholm operator and $K\in B(X,Y)$
 compact. Then $T+K$ is a Fredholm operator and $\operatorname{ind}(T+K)=\operatorname{ind}T$
-(Corollary 5.3.9 of {cite}`Davidson2025`; Comments on Chapter 6, item 1(c) of {cite}`Brezis2011`).
-Davidson states this for $X=Y$.
+(Corollary 5.3.9 of {cite}`Davidson2025`; Comments on Chapter 6, item 1(c) of {cite}`Brezis2011`;
+Theorem III of {cite}`Atkinson1951`). Davidson states this for $X=Y$, and Atkinson for $X=Y$ a
+complex Banach space.
 :::
 
 :::{prf:proof}
