@@ -50,8 +50,8 @@ class CertificatesTest(unittest.TestCase):
         items = [dict(decl=d, file=STATEMENTS, group=2) for d in reviewed]
         with tempfile.TemporaryDirectory() as folder:
             for c in certs:
-                Path(folder, f"{c['tag']}.json").write_text(json.dumps(c), encoding="utf-8")
-            Path(folder, "broken.json").write_text("{", encoding="utf-8")
+                Path(folder, f"{c['tag']}.json").write_text(json.dumps(c), encoding="utf-8", newline="\n")
+            Path(folder, "broken.json").write_text("{", encoding="utf-8", newline="\n")
             with mock.patch.object(ledger, "native", return_value=[]), \
                     mock.patch.object(ledger, "classify", return_value=items):
                 return formal.read_certificates(folder)

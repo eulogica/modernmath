@@ -40,7 +40,7 @@ def myst_slugs(myst_dir):
         if not path.exists():
             continue
         slug = layout.myst_slug(layout.stem_of_myst(path))
-        for m in re.finditer(r"^:label:\s*(\S+)", path.read_text(), re.M):
+        for m in re.finditer(r"^:label:\s*(\S+)", path.read_text(encoding="utf-8"), re.M):
             out[m.group(1)] = slug
     return out
 
@@ -81,14 +81,15 @@ def bibliography(pages):
 
 
 def write(out_file, items, uses_stmt, uses_proof, cites, bib_links, pages, locs, myst_dir, kind_abbr,
-          trees=None, legend="", sections=None, formal_of=None, status_of=None):
+          trees=None, legend="", sections=None, formal_of=None, status_of=None, too_large=None):
     """items: label -> dict(tag, page, kind, num, title); uses_*: label -> [labels];
     cites: label -> [(key, locator)]; bib_links: key -> (href, number). With trees, also
     write main/index.html beside out_file; legend is the key to the trees' colours and
     sections maps a page to its section's (number, title). formal_of(label) is None or
     (status, phrase, links): how the statement is formalised ("yes" or "partial"), in
     words, and links to the declarations. status_of(label) is the flag of a result
-    (status.py): "certified", "published", "preprint" or None."""
+    (status.py): "certified", "published", "preprint" or None. too_large(label) says
+    whether trees(label) leaves the tree undrawn because it rests on too many statements."""
     slugs = myst_slugs(myst_dir)
     bib_text = bibliography(pages)
     keep = [l for l, it in items.items() if it["kind"] in FAMILY]
@@ -162,11 +163,11 @@ def write(out_file, items, uses_stmt, uses_proof, cites, bib_links, pages, locs,
     page = VIEWER.replace("__DATA__", json.dumps(data, ensure_ascii=False).replace("</", "<\\/"))
     out_file = Path(out_file)
     out_file.parent.mkdir(parents=True, exist_ok=True)
-    out_file.write_text(page)
+    out_file.write_text(page, encoding="utf-8", newline="\n")
     if trees:
         main_file = out_file.parent / "main" / "index.html"
         drawn = write_main(main_file, [n for n in nodes if n["main"]], items, uses_stmt, uses_proof,
-                           cites, bib_links, trees, legend, sections or {})
+                           cites, bib_links, trees, legend, sections or {}, too_large)
         print("proof trees of the main results: %d of %d drawn, in %s"
               % (drawn, sum(n["main"] for n in nodes), main_file))
     return len(nodes), len(edges), sum(n["main"] for n in nodes)
@@ -205,8 +206,11 @@ def one_level_down(fragment, items):
     return str(soup)
 
 
-def write_main(out_file, mains, items, uses_stmt, uses_proof, cites, bib_links, trees, legend, sections):
-    """The page of the proof trees of the main results. Returns how many trees it draws."""
+def write_main(out_file, mains, items, uses_stmt, uses_proof, cites, bib_links, trees, legend, sections,
+               too_large=None):
+    """The page of the proof trees of the main results. Returns how many trees it draws.
+    A result without a tree rests on nothing, on too many statements (too_large), or has
+    a tree that Graphviz could not draw; its caption says which."""
     rows, blocks, drawn = [], [], 0
     for n in sorted(mains, key=lambda n: n["order"]):
         label, it = n["id"], items[n["id"]]
@@ -230,6 +234,11 @@ def write_main(out_file, mains, items, uses_stmt, uses_proof, cites, bib_links, 
             tree = (f'<p class="size">Rests on {size}.'
                     f' <button class="btn fit" type="button" aria-pressed="false">Fit to width</button></p>'
                     f'<div class="graph-wrap" data-root="{anchor}">{svg}</div>')
+        elif too_large and too_large(label):
+            tree = (f'<p class="size">Rests on {size}, too many for its tree to be drawn on this page: '
+                    f'<a href="../#tree={anchor}">open it in the interactive proof tree</a>.</p>')
+        elif res or defs or cited:
+            tree = f'<p class="size">Rests on {size}; its tree could not be drawn.</p>'
         else:
             tree = '<p class="size">Rests on no other statement of the encyclopaedia.</p>'
         blocks.append(f'<section class="result" id="{anchor}"><h2>{html.escape(n["name"])}{title}</h2>'
@@ -240,7 +249,7 @@ def write_main(out_file, mains, items, uses_stmt, uses_proof, cites, bib_links, 
             .replace("__ROWS__", "".join(rows)).replace("__BLOCKS__", "\n".join(blocks)))
     out_file = Path(out_file)
     out_file.parent.mkdir(parents=True, exist_ok=True)
-    out_file.write_text(page)
+    out_file.write_text(page, encoding="utf-8", newline="\n")
     return drawn
 
 
