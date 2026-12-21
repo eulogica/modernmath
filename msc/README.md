@@ -151,7 +151,8 @@ its dependency graph, and links to its place in the dependency graph of its area
 the atlas (`entry_info_markdown` and `entry_info_html` in `tools/pages.py`, called by
 `myst/tools/site_map.py` and `latex/tools/postprocess.py`). The path from the root is a
 breadcrumb at the top of the page: on the LaTeX site down to the subject of the primary
-code (`crumbs_html`), on the MyST site the theme's own, down to the sub-area.
+code (`crumbs_html`), on the MyST site the theme's own, down to the subject as in the
+menu (`menu()` in `myst/tools/site_map.py`).
 
 The sitemap (`tools/sitemap.py`) lists the classes that hold an entry, the areas and
 `SUBJECT_HUBS` (`tools/pages.py`). The pages of the other classes only repeat MSC2020 and
