@@ -332,7 +332,7 @@ def mathlib_html(t, code, lib):
         return ", ".join(f'<a href="{esc(mathlib.source_url(p))}"><code>{esc(p)}</code></a>' for p in ps)
     out = ('<section class="kids mathlib"><h2>In Mathlib</h2><p class="sub">Folders and files of '
            'Mathlib mainly about this class, at the commit pinned by ModernMath, each under the most '
-           'specific class it fits (msc/mathlib.yaml).</p>')
+           'specific class it fits (msc/mathlib.yaml). ' + esc(mathlib.SCOPE) + '</p>')
     out += (f'<ul class="list">' + "".join(f"<li>{paths([p])}</li>" for p in own) + "</ul>" if own
             else '<p class="none">No folder or file of Mathlib is listed under this class itself.</p>')
     if below:
