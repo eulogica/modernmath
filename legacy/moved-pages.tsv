@@ -3,6 +3,8 @@
 # 2 December 2026 the nine parts gave way to the areas of MSC2020, and the
 # introduction of each part forwards to the area that holds most of its entries.
 # latex/tools/legacy_pages.py writes a forwarding page at each old address.
+# Optional third column: retained split page for explicit incoming fragments;
+# the second column supplies the default destination without a fragment.
 /borel-complexity/polish-groups	/topological-groups/polish-groups
 /polish-groups/orbit-equivalence-relations	/mathematical-logic/orbit-equivalence-relations
 /noncommutative-algebra	/associative-rings
@@ -190,8 +192,8 @@
 /latex/sec-proofs-derivation-automorphism-length.html	/latex/sec-derivation-automorphism-length.html#sec:proofs-derivation-automorphism-length
 /functional-analysis/proofs-lengths-primitive-ideal-space	/functional-analysis/lengths-primitive-ideal-space#sec-proofs-lengths-primitive-ideal-space
 /latex/sec-proofs-lengths-primitive-ideal-space.html	/latex/sec-lengths-primitive-ideal-space.html#sec:proofs-lengths-primitive-ideal-space
-/functional-analysis/proofs-dynamical-length-cartan-pairs	/functional-analysis/relative-lengths-cartan-pairs#sec-proofs-dynamical-length-cartan-pairs
-/latex/sec-proofs-dynamical-length-cartan-pairs.html	/latex/sec-relative-lengths-cartan-pairs.html#sec:proofs-dynamical-length-cartan-pairs
+/functional-analysis/proofs-dynamical-length-cartan-pairs	/functional-analysis/relative-lengths-cartan-pairs#sec-proofs-dynamical-length-cartan-pairs	/functional-analysis/dynamical-length-cartan-pairs/
+/latex/sec-proofs-dynamical-length-cartan-pairs.html	/latex/sec-relative-lengths-cartan-pairs.html#sec:proofs-dynamical-length-cartan-pairs	/latex/sec-dynamical-length-cartan-pairs.html
 /functional-analysis/proofs-dynamical-spectra-af	/functional-analysis/dynamical-spectra-af#sec-proofs-dynamical-spectra-af
 /latex/sec-proofs-dynamical-spectra-af.html	/latex/sec-dynamical-spectra-af.html#sec:proofs-dynamical-spectra-af
 /functional-analysis/proofs-fell-pedersen-ranks	/functional-analysis/spectral-ranks#sec-proofs-fell-pedersen-ranks
