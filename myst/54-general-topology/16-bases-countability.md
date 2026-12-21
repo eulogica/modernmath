@@ -203,7 +203,7 @@ and the image of a countable set is countable.
 (2) Let $D\subseteq X$ be countable and dense. Then $f(D)$ is countable, and by
 {prf:ref}`prop-continuity-at-point` $f(X)=f(\overline{D})\subseteq
 \overline{f(D)}$, so $\overline{f(D)}$ contains the dense set $f(X)$ and is $Y$. Quotient
-maps are continuous and surjective.
+maps are continuous and surjective ({prf:ref}`prop-quotient-maps`).
 
 (3) Let $D\subseteq Y$ be countable and dense, and $U=f(X)$, which is open. For $d\in
 D\cap U$ choose $x_d$ with $f(x_d)=d$; the set $E=\{x_d:d\in D\cap U\}$ is countable. If

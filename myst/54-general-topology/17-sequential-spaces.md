@@ -139,7 +139,7 @@ $(f(x_n))$ does not converge to $y$.
 $A$ such that $(g(a_n))$ converges to $g(z)$. Every neighbourhood of $z$ contains
 $g^{-1}(V)$ for a neighbourhood $V$ of $g(z)$ ({prf:ref}`prop-embeddings`), and
 $a_n\in g^{-1}(V)$ for all but finitely many $n$; so $(a_n)$ converges to $z$. The
-inclusion of a subspace is inducing.
+inclusion of a subspace is an embedding, hence inducing ({prf:ref}`prop-embeddings`).
 :::
 
 :::{prf:proposition} Sequential spaces
