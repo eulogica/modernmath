@@ -742,7 +742,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "AntilipschitzWith.{u_1, u_2} {α : Type u_1} {β : Type u_2} [PseudoEMetricSpace α] [PseudoEMetricSpace β] (K : NNReal)\n  (f : α → β) : Prop",
    "uses": [
     "PseudoEMetricSpace",
     "NNReal",
@@ -32728,7 +32727,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "ClusterPt.{u_1} {X : Type u_1} [TopologicalSpace X] (x : X) (F : Filter X) : Prop",
    "uses": [
     "TopologicalSpace",
     "Filter",
@@ -32753,7 +32751,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "ClusterPt.mono.{u} {X : Type u} [TopologicalSpace X] {x : X} {f g : Filter X} (H : ClusterPt x f) (h : f ≤ g) :\n  ClusterPt x g",
    "uses": [
     "TopologicalSpace",
     "Filter",
@@ -32791,7 +32788,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "ClusterPt.of_le_nhds.{u} {X : Type u} [TopologicalSpace X] {x : X} {f : Filter X} (H : f ≤ nhds x) [f.NeBot] :\n  ClusterPt x f",
    "uses": [
     "TopologicalSpace",
     "Filter",
@@ -36903,7 +36899,6 @@
   "Continuous": {
    "axioms": [],
    "lean_kind": "inductive",
-   "signature": "Continuous.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] (f : X → Y) : Prop",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -36922,7 +36917,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Continuous.codRestrict.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] {f : X → Y}\n  {s : Set Y} (hf : Continuous f) (hs : ∀ (a : X), f a ∈ s) : Continuous (Set.codRestrict f s hs)",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -36960,7 +36954,6 @@
   "Continuous.comp": {
    "axioms": [],
    "lean_kind": "theorem",
-   "signature": "Continuous.comp.{u_1, u_2, u_3} {X : Type u_1} {Y : Type u_2} {Z : Type u_3} [TopologicalSpace X] [TopologicalSpace Y]\n  [TopologicalSpace Z] {f : X → Y} {g : Y → Z} (hg : Continuous g) (hf : Continuous f) : Continuous (g ∘ f)",
    "uses": [
     "TopologicalSpace",
     "Continuous",
@@ -36986,7 +36979,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Continuous.curry_left.{u, v, u_2} {X : Type u} {Y : Type v} {Z : Type u_2} [TopologicalSpace X] [TopologicalSpace Y]\n  [TopologicalSpace Z] {f : X × Y → Z} (hf : Continuous f) {y : Y} : Continuous fun x => f (x, y)",
    "uses": [
     "TopologicalSpace",
     "Prod",
@@ -37051,7 +37043,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Continuous.curry_right.{u, v, u_2} {X : Type u} {Y : Type v} {Z : Type u_2} [TopologicalSpace X] [TopologicalSpace Y]\n  [TopologicalSpace Z] {f : X × Y → Z} (hf : Continuous f) {x : X} : Continuous fun y => f (x, y)",
    "uses": [
     "TopologicalSpace",
     "Prod",
@@ -37515,7 +37506,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Continuous.piMap.{u_2, u_3, u_4} {ι : Type u_2} {A : ι → Type u_3} {B : ι → Type u_4}\n  [T : (i : ι) → TopologicalSpace (A i)] [(i : ι) → TopologicalSpace (B i)] {f : (i : ι) → A i → B i}\n  (hf : ∀ (i : ι), Continuous (f i)) : Continuous (Pi.map f)",
    "uses": [
     "TopologicalSpace",
     "Continuous",
@@ -37564,7 +37554,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Continuous.piecewise.{u_1, u_2} {α : Type u_1} {β : Type u_2} [TopologicalSpace α] [TopologicalSpace β] {f g : α → β}\n  {s : Set α} [(a : α) → Decidable (a ∈ s)] (hs : ∀ a ∈ frontier s, f a = g a) (hf : Continuous f) (hg : Continuous g) :\n  Continuous (s.piecewise f g)",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -37639,7 +37628,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Continuous.prodMap.{u, v, u_1, u_2} {X : Type u} {Y : Type v} {W : Type u_1} {Z : Type u_2} [TopologicalSpace X]\n  [TopologicalSpace Y] [TopologicalSpace Z] [TopologicalSpace W] {f : Z → X} {g : W → Y} (hf : Continuous f)\n  (hg : Continuous g) : Continuous (Prod.map f g)",
    "uses": [
     "TopologicalSpace",
     "Continuous",
@@ -37690,7 +37678,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Continuous.quotient_lift.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] {s : Setoid X}\n  {f : X → Y} (h : Continuous f) (hs : ∀ (a b : X), a ≈ b → f a = f b) : Continuous (Quotient.lift f hs)",
    "uses": [
     "TopologicalSpace",
     "Setoid",
@@ -37732,7 +37719,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Continuous.quotient_map'.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] {s : Setoid X}\n  {t : Setoid Y} {f : X → Y} (hf : Continuous f) (H : Relator.LiftFun (⇑s) (⇑t) f f) : Continuous (Quotient.map' f H)",
    "uses": [
     "TopologicalSpace",
     "Setoid",
@@ -37776,7 +37762,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Continuous.restrict.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] {f : X → Y} {s : Set X}\n  {t : Set Y} (h1 : Set.MapsTo f s t) (h2 : Continuous f) : Continuous (Set.MapsTo.restrict f s t h1)",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -37945,7 +37930,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Continuous.subtype_mk.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] {p : X → Prop}\n  {f : Y → X} (h : Continuous f) (hp : ∀ (x : Y), p (f x)) : Continuous fun x => ⟨f x, ⋯⟩",
    "uses": [
     "TopologicalSpace",
     "Continuous",
@@ -37985,7 +37969,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "ContinuousAt.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [TopologicalSpace X] [TopologicalSpace Y] (f : X → Y) (x : X) :\n  Prop",
    "uses": [
     "TopologicalSpace",
     "Filter.Tendsto",
@@ -38007,7 +37990,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "ContinuousAt.comp.{u_1, u_2, u_3} {X : Type u_1} {Y : Type u_2} {Z : Type u_3} [TopologicalSpace X] [TopologicalSpace Y]\n  [TopologicalSpace Z] {f : X → Y} {x : X} {g : Y → Z} (hg : ContinuousAt g (f x)) (hf : ContinuousAt f x) :\n  ContinuousAt (g ∘ f) x",
    "uses": [
     "TopologicalSpace",
     "ContinuousAt",
@@ -38034,7 +38016,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "ContinuousAt.continuousWithinAt.{u_1, u_2} {α : Type u_1} {β : Type u_2} [TopologicalSpace α] [TopologicalSpace β]\n  {f : α → β} {s : Set α} {x : α} (h : ContinuousAt f x) : ContinuousWithinAt f s x",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -38071,7 +38052,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "ContinuousAt.prodMap.{u, v, u_1, u_2} {X : Type u} {Y : Type v} {W : Type u_1} {Z : Type u_2} [TopologicalSpace X]\n  [TopologicalSpace Y] [TopologicalSpace Z] [TopologicalSpace W] {f : X → Z} {g : Y → W} {p : X × Y}\n  (hf : ContinuousAt f p.1) (hg : ContinuousAt g p.2) : ContinuousAt (Prod.map f g) p",
    "uses": [
     "TopologicalSpace",
     "Prod",
@@ -38136,7 +38116,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "ContinuousAt.tendsto.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [TopologicalSpace X] [TopologicalSpace Y] {f : X → Y}\n  {x : X} (h : ContinuousAt f x) : Filter.Tendsto f (nhds x) (nhds (f x))",
    "uses": [
     "TopologicalSpace",
     "ContinuousAt",
@@ -38255,7 +38234,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "ContinuousLinearEquiv.ofBijective.{u_1, u_2, u_3, u_4} {𝕜 : Type u_1} {𝕜' : Type u_2} [NontriviallyNormedField 𝕜]\n  [NontriviallyNormedField 𝕜'] {σ : 𝕜 →+* 𝕜'} {E : Type u_3} [NormedAddCommGroup E] [NormedSpace 𝕜 E] {F : Type u_4}\n  [NormedAddCommGroup F] [NormedSpace 𝕜' F] {σ' : 𝕜' →+* 𝕜} [RingHomInvPair σ σ'] [RingHomIsometric σ]\n  [RingHomIsometric σ'] [CompleteSpace F] [CompleteSpace E] [RingHomInvPair σ' σ] (f : E →SL[σ] F) (hinj : (↑f).ker = ⊥)\n  (hsurj : (↑f).range = ⊤) : E ≃SL[σ] F",
    "uses": [
     "NontriviallyNormedField",
     "RingHom",
@@ -38488,7 +38466,6 @@
   "ContinuousLinearMap.HasLeftInverse": {
    "axioms": [],
    "lean_kind": "def",
-   "signature": "ContinuousLinearMap.HasLeftInverse.{u_1, u_2, u_4} {R : Type u_1} [Semiring R] {E : Type u_2} {F : Type u_4}\n  [TopologicalSpace E] [AddCommMonoid E] [_root_.Module R E] [TopologicalSpace F] [AddCommMonoid F] [_root_.Module R F]\n  (f : E →L[R] F) : Prop",
    "uses": [
     "Semiring",
     "TopologicalSpace",
@@ -38515,7 +38492,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "ContinuousLinearMap.HasLeftInverse.closedComplemented_range.{u_7, u_8, u_9} {R : Type u_7} {E : Type u_8} {F : Type u_9}\n  [Ring R] [TopologicalSpace E] [AddCommGroup E] [_root_.Module R E] [TopologicalSpace F] [AddCommGroup F]\n  [_root_.Module R F] {f : E →L[R] F} (hf : f.HasLeftInverse) : (↑f).range.ClosedComplemented",
    "uses": [
     "Ring",
     "TopologicalSpace",
@@ -38593,7 +38569,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "ContinuousLinearMap.HasLeftInverse.comp.{u_1, u_2, u_4, u_6} {R : Type u_1} [Semiring R] {E : Type u_2} {F : Type u_4}\n  {G : Type u_6} [TopologicalSpace E] [AddCommMonoid E] [_root_.Module R E] [TopologicalSpace F] [AddCommMonoid F]\n  [_root_.Module R F] {f : E →L[R] F} [TopologicalSpace G] [AddCommMonoid G] [_root_.Module R G] {g : F →L[R] G}\n  (hg : g.HasLeftInverse) (hf : f.HasLeftInverse) : (g ∘SL f).HasLeftInverse",
    "uses": [
     "Semiring",
     "TopologicalSpace",
@@ -38628,7 +38603,6 @@
     "Classical.choice"
    ],
    "lean_kind": "theorem",
-   "signature": "ContinuousLinearMap.HasLeftInverse.injective.{u_1, u_2, u_4} {R : Type u_1} [Semiring R] {E : Type u_2} {F : Type u_4}\n  [TopologicalSpace E] [AddCommMonoid E] [_root_.Module R E] [TopologicalSpace F] [AddCommMonoid F] [_root_.Module R F]\n  {f : E →L[R] F} (h : f.HasLeftInverse) : Function.Injective ⇑f",
    "uses": [
     "Semiring",
     "TopologicalSpace",
@@ -38659,7 +38633,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "ContinuousLinearMap.HasLeftInverse.isClosed_range.{u_7, u_8, u_9} {R : Type u_7} {E : Type u_8} {F : Type u_9} [Ring R]\n  [TopologicalSpace E] [AddCommGroup E] [_root_.Module R E] [TopologicalSpace F] [AddCommGroup F] [_root_.Module R F]\n  {f : E →L[R] F} [T1Space F] (hf : f.HasLeftInverse) [IsTopologicalAddGroup F] : IsClosed (Set.range ⇑f)",
    "uses": [
     "Ring",
     "TopologicalSpace",
@@ -38750,7 +38723,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "ContinuousLinearMap.HasLeftInverse.of_comp.{u_1, u_2, u_4, u_6} {R : Type u_1} [Semiring R] {E : Type u_2}\n  {F : Type u_4} {G : Type u_6} [TopologicalSpace E] [AddCommMonoid E] [_root_.Module R E] [TopologicalSpace F]\n  [AddCommMonoid F] [_root_.Module R F] {f : E →L[R] F} [TopologicalSpace G] [AddCommMonoid G] [_root_.Module R G]\n  {g : F →L[R] G} (hfg : (g ∘SL f).HasLeftInverse) : f.HasLeftInverse",
    "uses": [
     "Semiring",
     "TopologicalSpace",
@@ -38785,7 +38757,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "ContinuousLinearMap.HasLeftInverse.of_injective_of_finiteDimensional.{u_7, u_8, u_9} {𝕜 : Type u_7}\n  [NontriviallyNormedField 𝕜] {E : Type u_8} {F : Type u_9} [TopologicalSpace E] [AddCommGroup E] [_root_.Module 𝕜 E]\n  [IsTopologicalAddGroup E] [ContinuousSMul 𝕜 E] [TopologicalSpace F] [AddCommGroup F] [_root_.Module 𝕜 F]\n  [IsTopologicalAddGroup F] [ContinuousSMul 𝕜 F] [T2Space F] {f : E →L[𝕜] F} [CompleteSpace 𝕜] [FiniteDimensional 𝕜 F]\n  (hf : Function.Injective ⇑f) : f.HasLeftInverse",
    "uses": [
     "NontriviallyNormedField",
     "TopologicalSpace",
@@ -39197,7 +39168,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "ContinuousLinearMap.HasLeftInverse.of_injective_of_isClosed_range_of_closedComplement_range.{u_7, u_8, u_9}\n  {R : Type u_7} {E : Type u_8} {F : Type u_9} [NontriviallyNormedField R] [NormedAddCommGroup E] [NormedSpace R E]\n  [CompleteSpace E] [NormedAddCommGroup F] [NormedSpace R F] [CompleteSpace F] {f : E →L[R] F}\n  (hf : Function.Injective ⇑f) (hf' : IsClosed (Set.range ⇑f)) (hf'' : (↑f).range.ClosedComplemented) : f.HasLeftInverse",
    "uses": [
     "NontriviallyNormedField",
     "NormedAddCommGroup",
@@ -39481,7 +39451,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "ContinuousLinearMap.HasLeftInverse.of_isInvertible.{u_1, u_2, u_4} {R : Type u_1} [Semiring R] {E : Type u_2}\n  {F : Type u_4} [TopologicalSpace E] [AddCommMonoid E] [_root_.Module R E] [TopologicalSpace F] [AddCommMonoid F]\n  [_root_.Module R F] {f : E →L[R] F} (hf : f.IsInvertible) : f.HasLeftInverse",
    "uses": [
     "Semiring",
     "TopologicalSpace",
@@ -39514,7 +39483,6 @@
   "ContinuousLinearMap.HasRightInverse": {
    "axioms": [],
    "lean_kind": "def",
-   "signature": "ContinuousLinearMap.HasRightInverse.{u_1, u_2, u_4} {R : Type u_1} [Semiring R] {E : Type u_2} {F : Type u_4}\n  [TopologicalSpace E] [AddCommMonoid E] [_root_.Module R E] [TopologicalSpace F] [AddCommMonoid F] [_root_.Module R F]\n  (f : E →L[R] F) : Prop",
    "uses": [
     "Semiring",
     "TopologicalSpace",
@@ -39540,7 +39508,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "ContinuousLinearMap.HasRightInverse.comp.{u_1, u_2, u_4, u_6} {R : Type u_1} [Semiring R] {E : Type u_2} {F : Type u_4}\n  {G : Type u_6} [TopologicalSpace E] [AddCommMonoid E] [_root_.Module R E] [TopologicalSpace F] [AddCommMonoid F]\n  [_root_.Module R F] {f : E →L[R] F} [TopologicalSpace G] [AddCommMonoid G] [_root_.Module R G] {g : F →L[R] G}\n  (hg : g.HasRightInverse) (hf : f.HasRightInverse) : (g ∘SL f).HasRightInverse",
    "uses": [
     "Semiring",
     "TopologicalSpace",
@@ -39576,7 +39543,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "ContinuousLinearMap.HasRightInverse.of_comp.{u_1, u_2, u_4, u_6} {R : Type u_1} [Semiring R] {E : Type u_2}\n  {F : Type u_4} {G : Type u_6} [TopologicalSpace E] [AddCommMonoid E] [_root_.Module R E] [TopologicalSpace F]\n  [AddCommMonoid F] [_root_.Module R F] {f : E →L[R] F} [TopologicalSpace G] [AddCommMonoid G] [_root_.Module R G]\n  {g : F →L[R] G} (hfg : (g ∘SL f).HasRightInverse) : g.HasRightInverse",
    "uses": [
     "Semiring",
     "TopologicalSpace",
@@ -39610,7 +39576,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "ContinuousLinearMap.HasRightInverse.of_isInvertible.{u_1, u_2, u_4} {R : Type u_1} [Semiring R] {E : Type u_2}\n  {F : Type u_4} [TopologicalSpace E] [AddCommMonoid E] [_root_.Module R E] [TopologicalSpace F] [AddCommMonoid F]\n  [_root_.Module R F] {f : E →L[R] F} (hf : f.IsInvertible) : f.HasRightInverse",
    "uses": [
     "Semiring",
     "TopologicalSpace",
@@ -39647,7 +39612,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "ContinuousLinearMap.HasRightInverse.of_surjective_of_finiteDimensional.{u_7, u_8, u_9} {𝕜 : Type u_7}\n  [NontriviallyNormedField 𝕜] {E : Type u_8} {F : Type u_9} [TopologicalSpace E] [AddCommGroup E] [_root_.Module 𝕜 E]\n  [IsTopologicalAddGroup E] [ContinuousSMul 𝕜 E] [TopologicalSpace F] [AddCommGroup F] [_root_.Module 𝕜 F]\n  [IsTopologicalAddGroup F] [ContinuousSMul 𝕜 F] [T2Space F] {f : E →L[𝕜] F} [CompleteSpace 𝕜] [FiniteDimensional 𝕜 F]\n  (hf : Function.Surjective ⇑f) : f.HasRightInverse",
    "uses": [
     "NontriviallyNormedField",
     "TopologicalSpace",
@@ -40058,7 +40022,6 @@
     "Classical.choice"
    ],
    "lean_kind": "theorem",
-   "signature": "ContinuousLinearMap.HasRightInverse.surjective.{u_1, u_2, u_4} {R : Type u_1} [Semiring R] {E : Type u_2} {F : Type u_4}\n  [TopologicalSpace E] [AddCommMonoid E] [_root_.Module R E] [TopologicalSpace F] [AddCommMonoid F] [_root_.Module R F]\n  {f : E →L[R] F} (h : f.HasRightInverse) : Function.Surjective ⇑f",
    "uses": [
     "Semiring",
     "TopologicalSpace",
@@ -40089,7 +40052,6 @@
     "Quot.sound"
    ],
    "lean_kind": "inductive",
-   "signature": "ContinuousLinearMap.IsFredholm.{u_1, u_2, u_3} {𝕜 : Type u_1} {E : Type u_2} {F : Type u_3} [NontriviallyNormedField 𝕜]\n  [AddCommGroup E] [AddCommGroup F] [_root_.Module 𝕜 E] [_root_.Module 𝕜 F] [TopologicalSpace E] [TopologicalSpace F]\n  (u : E →L[𝕜] F) : Prop",
    "uses": [
     "NontriviallyNormedField",
     "AddCommGroup",
@@ -40161,7 +40123,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "ContinuousLinearMap.IsFredholm.add_hasFiniteRange.{u_1, u_2, u_3} {𝕜 : Type u_1} {E : Type u_2} {F : Type u_3}\n  [NontriviallyNormedField 𝕜] [AddCommGroup E] [AddCommGroup F] [_root_.Module 𝕜 E] [_root_.Module 𝕜 F]\n  [TopologicalSpace E] [TopologicalSpace F] [CompleteSpace 𝕜] [IsTopologicalAddGroup E] [IsTopologicalAddGroup F]\n  [ContinuousSMul 𝕜 E] [ContinuousSMul 𝕜 F] [T2Space E] [T2Space F] {u v : E →L[𝕜] F} (hu : u.IsFredholm)\n  (hv : (↑v).HasFiniteRange) : (u + v).IsFredholm",
    "uses": [
     "NontriviallyNormedField",
     "AddCommGroup",
@@ -40626,7 +40587,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "ContinuousLinearMap.IsFredholm.closedComplemented_range.{u_1, u_2, u_3} {𝕜 : Type u_1} {E : Type u_2} {F : Type u_3}\n  [NontriviallyNormedField 𝕜] [AddCommGroup E] [AddCommGroup F] [_root_.Module 𝕜 E] [_root_.Module 𝕜 F]\n  [TopologicalSpace E] [TopologicalSpace F] [CompleteSpace 𝕜] [IsTopologicalAddGroup F] [ContinuousSMul 𝕜 F]\n  {u : E →L[𝕜] F} (u_fred : u.IsFredholm) : (↑u).range.ClosedComplemented",
    "uses": [
     "NontriviallyNormedField",
     "AddCommGroup",
@@ -41030,7 +40990,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "ContinuousLinearMap.IsFredholm.comp.{u_1, u_2, u_3, u_4} {𝕜 : Type u_1} {E : Type u_2} {F : Type u_3} {G : Type u_4}\n  [NontriviallyNormedField 𝕜] [AddCommGroup E] [AddCommGroup F] [AddCommGroup G] [_root_.Module 𝕜 E] [_root_.Module 𝕜 F]\n  [_root_.Module 𝕜 G] [TopologicalSpace E] [TopologicalSpace F] [TopologicalSpace G] [CompleteSpace 𝕜]\n  [IsTopologicalAddGroup E] [IsTopologicalAddGroup F] [IsTopologicalAddGroup G] [ContinuousSMul 𝕜 E]\n  [ContinuousSMul 𝕜 F] [ContinuousSMul 𝕜 G] [T2Space E] [T2Space F] [T2Space G] {f' : F →L[𝕜] G} {f : E →L[𝕜] F}\n  (hf' : f'.IsFredholm) (hf : f.IsFredholm) : (f' ∘SL f).IsFredholm",
    "uses": [
     "NontriviallyNormedField",
     "AddCommGroup",
@@ -41470,7 +41429,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "ContinuousLinearMap.IsFredholm.eventually_nhds_index_eq.{u_1, u_2, u_3} {𝕜 : Type u_1} {E : Type u_2} {F : Type u_3}\n  [NontriviallyNormedField 𝕜] [NormedAddCommGroup E] [NormedAddCommGroup F] [NormedSpace 𝕜 E] [NormedSpace 𝕜 F]\n  [CompleteSpace E] [CompleteSpace 𝕜] {T₀ : E →L[𝕜] F} (hT₀ : T₀.IsFredholm) :\n  ∀ᶠ (T : E →L[𝕜] F) in nhds T₀, (↑T).index = (↑T₀).index",
    "uses": [
     "NontriviallyNormedField",
     "NormedAddCommGroup",
@@ -41966,7 +41924,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "ContinuousLinearMap.IsFredholm.index_comp.{u_1, u_2, u_3, u_4} {𝕜 : Type u_1} {E : Type u_2} {F : Type u_3}\n  {G : Type u_4} [NontriviallyNormedField 𝕜] [AddCommGroup E] [AddCommGroup F] [AddCommGroup G] [_root_.Module 𝕜 E]\n  [_root_.Module 𝕜 F] [_root_.Module 𝕜 G] [TopologicalSpace E] [TopologicalSpace F] [TopologicalSpace G] {g : F →L[𝕜] G}\n  {f : E →L[𝕜] F} (hg : g.IsFredholm) (hf : f.IsFredholm) : (↑(g ∘SL f)).index = (↑g).index + (↑f).index",
    "uses": [
     "NontriviallyNormedField",
     "AddCommGroup",
@@ -42220,7 +42177,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "ContinuousLinearMap.IsIdempotentElem.isTopCompl.{u_1, u_2} {R : Type u_1} [Ring R] {M : Type u_2} [TopologicalSpace M]\n  [AddCommGroup M] [_root_.Module R M] {f : M →L[R] M} (hf : IsIdempotentElem f) :\n  Submodule.IsTopCompl (↑f).range (↑f).ker",
    "uses": [
     "Ring",
     "TopologicalSpace",
@@ -42267,7 +42223,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "ContinuousLinearMap.IsInvertible.{u_1, u_2, u_3} {R : Type u_1} {M : Type u_2} {M₂ : Type u_3} [TopologicalSpace M]\n  [TopologicalSpace M₂] [Semiring R] [AddCommMonoid M] [_root_.Module R M] [AddCommMonoid M₂] [_root_.Module R M₂]\n  (f : M →L[R] M₂) : Prop",
    "uses": [
     "TopologicalSpace",
     "Semiring",
@@ -42295,7 +42250,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "ContinuousLinearMap.IsInvertible.isFredholm.{u_1, u_2, u_3} {𝕜 : Type u_1} {E : Type u_2} {F : Type u_3}\n  [NontriviallyNormedField 𝕜] [AddCommGroup E] [AddCommGroup F] [_root_.Module 𝕜 E] [_root_.Module 𝕜 F]\n  [TopologicalSpace E] [TopologicalSpace F] {f : E →L[𝕜] F} (hf : f.IsInvertible) : f.IsFredholm",
    "uses": [
     "NontriviallyNormedField",
     "AddCommGroup",
@@ -42467,7 +42421,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "ContinuousLinearMap.closedComplemented_ker_of_rightInverse.{u_1, u_2, u_3} {R : Type u_1} [Ring R] {M : Type u_2}\n  {N : Type u_3} [TopologicalSpace M] [TopologicalSpace N] [AddCommGroup M] [AddCommGroup N] [_root_.Module R M]\n  [_root_.Module R N] [ContinuousSub M] (f₁ : M →L[R] N) (f₂ : N →L[R] M) (h : Function.RightInverse ⇑f₂ ⇑f₁) :\n  (↑f₁).ker.ClosedComplemented",
    "uses": [
     "Ring",
     "TopologicalSpace",
@@ -42835,7 +42788,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "ContinuousLinearMap.index_continuousOn_isFredholm.{u_1, u_2, u_3} {𝕜 : Type u_1} {E : Type u_2} {F : Type u_3}\n  [NontriviallyNormedField 𝕜] [NormedAddCommGroup E] [NormedAddCommGroup F] [NormedSpace 𝕜 E] [NormedSpace 𝕜 F]\n  [CompleteSpace E] [CompleteSpace 𝕜] : ContinuousOn (fun T => (↑T).index) {T | T.IsFredholm}",
    "uses": [
     "NontriviallyNormedField",
     "NormedAddCommGroup",
@@ -43303,7 +43255,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "ContinuousLinearMap.instCompleteSpace.{u_1, u_2, u_4, u_5} {𝕜₁ : Type u_1} {𝕜₂ : Type u_2} [NormedField 𝕜₁]\n  [NormedField 𝕜₂] {σ : 𝕜₁ →+* 𝕜₂} {E : Type u_4} {F : Type u_5} [AddCommGroup E] [_root_.Module 𝕜₁ E] [AddCommGroup F]\n  [_root_.Module 𝕜₂ F] [TopologicalSpace E] [IsTopologicalAddGroup E] [ContinuousSMul 𝕜₁ E] [SequentialSpace E]\n  [UniformSpace F] [IsUniformAddGroup F] [ContinuousSMul 𝕜₂ F] [CompleteSpace F] : CompleteSpace (E →SL[σ] F)",
    "uses": [
     "NormedField",
     "RingHom",
@@ -43527,7 +43478,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "ContinuousLinearMap.isClosed_range_iff_antilipschitz_of_injective.{u_1, u_5, u_6} {𝕜 : Type u_1}\n  [NontriviallyNormedField 𝕜] {E : Type u_5} {F : Type u_6} [NormedAddCommGroup E] [NormedSpace 𝕜 E]\n  [NormedAddCommGroup F] [NormedSpace 𝕜 F] [CompleteSpace E] [CompleteSpace F] (f : E →L[𝕜] F)\n  (hf : Function.Injective ⇑f) : IsClosed (Set.range ⇑f) ↔ ∃ K, AntilipschitzWith K ⇑f",
    "uses": [
     "NontriviallyNormedField",
     "NormedAddCommGroup",
@@ -43777,7 +43727,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "ContinuousLinearMap.isFredholm_tfae.{u_1, u_2, u_3} {𝕜 : Type u_1} {E : Type u_2} {F : Type u_3}\n  [NontriviallyNormedField 𝕜] [AddCommGroup E] [AddCommGroup F] [_root_.Module 𝕜 E] [_root_.Module 𝕜 F]\n  [TopologicalSpace E] [TopologicalSpace F] [CompleteSpace 𝕜] [IsTopologicalAddGroup E] [ContinuousSMul 𝕜 E]\n  [IsTopologicalAddGroup F] [ContinuousSMul 𝕜 F] [T2Space E] [T2Space F] (u : E →L[𝕜] F) :\n  [u.IsFredholm, ∃ v, (↑v).IsQuasiInverse ↑u,\n      ∃ E₁ F₁,\n        IsClosed ↑E₁ ∧ IsClosed ↑F₁ ∧ E₁.CoFG ∧ F₁.CoFG ∧ ∃ (h : Set.MapsTo ⇑u ↑E₁ ↑F₁), (u.restrict h).IsInvertible,\n      Nonempty u.FredholmPackage].TFAE",
    "uses": [
     "NontriviallyNormedField",
     "AddCommGroup",
@@ -44238,7 +44187,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "ContinuousLinearMap.isInvertible_iff_isFredholm_and_bijective.{u_1, u_2, u_3} {𝕜 : Type u_1} {E : Type u_2}\n  {F : Type u_3} [NontriviallyNormedField 𝕜] [AddCommGroup E] [AddCommGroup F] [_root_.Module 𝕜 E] [_root_.Module 𝕜 F]\n  [TopologicalSpace E] [TopologicalSpace F] {f : E →L[𝕜] F} : f.IsInvertible ↔ f.IsFredholm ∧ Function.Bijective ⇑f",
    "uses": [
     "NontriviallyNormedField",
     "AddCommGroup",
@@ -44685,7 +44633,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "ContinuousLinearMap.isOpen_setOfPred_isFredholm.{u_1, u_2, u_3} {𝕜 : Type u_1} {E : Type u_2} {F : Type u_3}\n  [NontriviallyNormedField 𝕜] [NormedAddCommGroup E] [NormedAddCommGroup F] [NormedSpace 𝕜 E] [NormedSpace 𝕜 F]\n  [CompleteSpace E] [CompleteSpace 𝕜] : IsOpen {T | T.IsFredholm}",
    "uses": [
     "NontriviallyNormedField",
     "NormedAddCommGroup",
@@ -45153,7 +45100,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "ContinuousLinearMap.isOpen_setOfPred_isInvertible.{u_1, u_2, u_3} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜]\n  {E : Type u_2} [NormedAddCommGroup E] [NormedSpace 𝕜 E] {F : Type u_3} [SeminormedAddCommGroup F] [NormedSpace 𝕜 F]\n  [CompleteSpace E] : IsOpen {T | T.IsInvertible}",
    "uses": [
     "NontriviallyNormedField",
     "NormedAddCommGroup",
@@ -45381,7 +45327,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "ContinuousLinearMap.lipschitz.{u_1, u_2, u_4, u_5} {𝕜 : Type u_1} {𝕜₂ : Type u_2} {E : Type u_4} {F : Type u_5}\n  [NontriviallyNormedField 𝕜] [NontriviallyNormedField 𝕜₂] [SeminormedAddCommGroup E] [SeminormedAddCommGroup F]\n  [NormedSpace 𝕜 E] [NormedSpace 𝕜₂ F] {σ₁₂ : 𝕜 →+* 𝕜₂} [RingHomIsometric σ₁₂] (f : E →SL[σ₁₂] F) :\n  LipschitzWith ‖f‖₊ ⇑f",
    "uses": [
     "NontriviallyNormedField",
     "SeminormedAddCommGroup",
@@ -45560,7 +45505,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "ContinuousLinearMap.opNorm.{u_1, u_2, u_4, u_5} {𝕜 : Type u_1} {𝕜₂ : Type u_2} {E : Type u_4} {F : Type u_5}\n  [SeminormedAddCommGroup E] [SeminormedAddCommGroup F] [NontriviallyNormedField 𝕜] [NontriviallyNormedField 𝕜₂]\n  [NormedSpace 𝕜 E] [NormedSpace 𝕜₂ F] {σ₁₂ : 𝕜 →+* 𝕜₂} (f : E →SL[σ₁₂] F) : ℝ",
    "uses": [
     "SeminormedAddCommGroup",
     "NontriviallyNormedField",
@@ -45858,7 +45802,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "ContinuousOn.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [TopologicalSpace X] [TopologicalSpace Y] (f : X → Y)\n  (s : Set X) : Prop",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -45885,7 +45828,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "ContinuousOn.comp.{u_1, u_2, u_3} {α : Type u_1} {β : Type u_2} {γ : Type u_3} [TopologicalSpace α] [TopologicalSpace β]\n  [TopologicalSpace γ] {f : α → β} {s : Set α} {g : β → γ} {t : Set β} (hg : ContinuousOn g t) (hf : ContinuousOn f s)\n  (h : Set.MapsTo f s t) : ContinuousOn (g ∘ f) s",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -46236,7 +46178,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "ContinuousOn.mono.{u_1, u_2} {α : Type u_1} {β : Type u_2} [TopologicalSpace α] [TopologicalSpace β] {f : α → β}\n  {s t : Set α} (hf : ContinuousOn f s) (h : t ⊆ s) : ContinuousOn f t",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -46272,7 +46213,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "ContinuousOn.union_of_isClosed.{u_1, u_2} {α : Type u_1} {β : Type u_2} [TopologicalSpace α] [TopologicalSpace β]\n  {s t : Set α} {f : α → β} (hfs : ContinuousOn f s) (hft : ContinuousOn f t) (hs : IsClosed s) (ht : IsClosed t) :\n  ContinuousOn f (s ∪ t)",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -46334,7 +46274,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "ContinuousWithinAt.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [TopologicalSpace X] [TopologicalSpace Y] (f : X → Y)\n  (s : Set X) (x : X) : Prop",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -46360,7 +46299,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "ContinuousWithinAt.mono.{u_1, u_2} {α : Type u_1} {β : Type u_2} [TopologicalSpace α] [TopologicalSpace β] {f : α → β}\n  {s t : Set α} {x : α} (h : ContinuousWithinAt f t x) (hs : s ⊆ t) : ContinuousWithinAt f s x",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -46808,7 +46746,6 @@
   "Dense": {
    "axioms": [],
    "lean_kind": "def",
-   "signature": "Dense.{u} {X : Type u} [TopologicalSpace X] (s : Set X) : Prop",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -46913,7 +46850,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Dense.inter_of_isOpen_left.{u} {X : Type u} [TopologicalSpace X] {s t : Set X} (hs : Dense s) (ht : Dense t)\n  (hso : IsOpen s) : Dense (s ∩ t)",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -46973,7 +46909,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Dense.mono.{u} {X : Type u} [TopologicalSpace X] {s₁ s₂ : Set X} (h : s₁ ⊆ s₂) (hd : Dense s₁) : Dense s₂",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -47007,7 +46942,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Dense.prod.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] {s : Set X} {t : Set Y}\n  (hs : Dense s) (ht : Dense t) : Dense (s ×ˢ t)",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -47070,7 +47004,6 @@
   "DenseRange": {
    "axioms": [],
    "lean_kind": "def",
-   "signature": "DenseRange.{u, u_1} {X : Type u} [TopologicalSpace X] {α : Type u_1} (f : α → X) : Prop",
    "uses": [
     "TopologicalSpace",
     "Dense",
@@ -47091,7 +47024,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "DenseRange.dense_image.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [TopologicalSpace X] [TopologicalSpace Y] {s : Set X}\n  {f : X → Y} (hf' : DenseRange f) (hf : Continuous f) (hs : Dense s) : Dense (f '' s)",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -50005,7 +49937,6 @@
     "Quot.sound"
    ],
    "lean_kind": "inductive",
-   "signature": "DiscreteTopology.{u_2} (α : Type u_2) [t : TopologicalSpace α] : Prop",
    "uses": [
     "TopologicalSpace",
     "Eq",
@@ -58778,7 +58709,6 @@
   "Filter.HasBasis": {
    "axioms": [],
    "lean_kind": "inductive",
-   "signature": "Filter.HasBasis.{u_1, u_3} {α : Type u_1} {ι : Sort u_3} (l : Filter α) (p : ι → Prop) (s : ι → Set α) : Prop",
    "uses": [
     "Filter",
     "Set",
@@ -58800,7 +58730,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Filter.HasBasis.ge_iff.{u_1, u_4} {α : Type u_1} {ι' : Sort u_4} {l l' : Filter α} {p' : ι' → Prop} {s' : ι' → Set α}\n  (hl' : l'.HasBasis p' s') : l ≤ l' ↔ ∀ (i' : ι'), p' i' → s' i' ∈ l",
    "uses": [
     "Filter",
     "Set",
@@ -59111,7 +59040,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Filter.HasBasis.tendsto_right_iff.{u_1, u_2, u_4} {α : Type u_1} {β : Type u_2} {ι' : Sort u_4} {la : Filter α}\n  {lb : Filter β} {pb : ι' → Prop} {sb : ι' → Set β} {f : α → β} (hlb : lb.HasBasis pb sb) :\n  Filter.Tendsto f la lb ↔ ∀ (i : ι'), pb i → ∀ᶠ (x : α) in la, f x ∈ sb i",
    "uses": [
     "Filter",
     "Set",
@@ -59181,7 +59109,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "Filter.Tendsto.{u_1, u_2} {α : Type u_1} {β : Type u_2} (f : α → β) (l₁ : Filter α) (l₂ : Filter β) : Prop",
    "uses": [
     "Filter",
     "LE.le",
@@ -59201,7 +59128,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Filter.Tendsto.comp.{u_1, u_2, u_3} {α : Type u_1} {β : Type u_2} {γ : Type u_3} {f : α → β} {g : β → γ} {x : Filter α}\n  {y : Filter β} {z : Filter γ} (hg : Filter.Tendsto g y z) (hf : Filter.Tendsto f x y) : Filter.Tendsto (g ∘ f) x z",
    "uses": [
     "Filter",
     "Filter.Tendsto",
@@ -59224,7 +59150,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Filter.Tendsto.mapClusterPt.{u, u_1} {X : Type u} [TopologicalSpace X] {α : Type u_1} {F : Filter α} {u : α → X} {x : X}\n  [F.NeBot] (h : Filter.Tendsto u F (nhds x)) : MapClusterPt x F u",
    "uses": [
     "TopologicalSpace",
     "Filter",
@@ -59259,7 +59184,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "Filter.atTop.{u_2} {α : Type u_2} [Preorder α] : Filter α",
    "uses": [
     "Preorder",
     "Filter",
@@ -59566,7 +59490,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Filter.le_def.{u_1} {α : Type u_1} {f g : Filter α} : f ≤ g ↔ ∀ x ∈ g, x ∈ f",
    "uses": [
     "Filter",
     "Iff",
@@ -59620,7 +59543,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Filter.le_iff_ultrafilter.{u} {α : Type u} {f₁ f₂ : Filter α} : f₁ ≤ f₂ ↔ ∀ (g : Ultrafilter α), ↑g ≤ f₁ → ↑g ≤ f₂",
    "uses": [
     "Filter",
     "Iff",
@@ -59665,7 +59587,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Filter.le_pure_iff.{u_1} {α : Type u_1} {f : Filter α} {a : α} : f ≤ pure a ↔ {a} ∈ f",
    "uses": [
     "Filter",
     "Iff",
@@ -59698,7 +59619,6 @@
   "Filter.map": {
    "axioms": [],
    "lean_kind": "def",
-   "signature": "Filter.map.{u_1, u_2} {α : Type u_1} {β : Type u_2} (m : α → β) (f : Filter α) : Filter β",
    "uses": [
     "Filter",
     "Set.preimage",
@@ -60205,7 +60125,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "FiniteDimensional.completeSpace.{u_1, u_2} (𝕜 : Type u_1) (E : Type u_2) [NontriviallyNormedField 𝕜] [CompleteSpace 𝕜]\n  [AddCommGroup E] [UniformSpace E] [T2Space E] [IsUniformAddGroup E] [_root_.Module 𝕜 E] [ContinuousSMul 𝕜 E]\n  [FiniteDimensional 𝕜 E] : CompleteSpace E",
    "uses": [
     "NontriviallyNormedField",
     "CompleteSpace",
@@ -60609,7 +60528,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "FiniteDimensional.of_isCompact_closedBall₀.{u, u_1} (𝕜 : Type u) [NontriviallyNormedField 𝕜] [CompleteSpace 𝕜]\n  {V : Type u_1} [NormedAddCommGroup V] [_root_.Module 𝕜 V] [ContinuousSMul 𝕜 V] {r : ℝ} (rpos : 0 < r)\n  (h : IsCompact (Metric.closedBall 0 r)) : FiniteDimensional 𝕜 V",
    "uses": [
     "NontriviallyNormedField",
     "CompleteSpace",
@@ -61027,7 +60945,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "FiniteDimensional.proper.{u, v} (𝕜 : Type u) [NontriviallyNormedField 𝕜] (E : Type v) [NormedAddCommGroup E]\n  [NormedSpace 𝕜 E] [LocallyCompactSpace 𝕜] [FiniteDimensional 𝕜 E] : ProperSpace E",
    "uses": [
     "NontriviallyNormedField",
     "NormedAddCommGroup",
@@ -101982,7 +101899,6 @@
   "Homeomorph": {
    "axioms": [],
    "lean_kind": "inductive",
-   "signature": "Homeomorph.{u_4, u_5} (X : Type u_4) (Y : Type u_5) [TopologicalSpace X] [TopologicalSpace Y] : Type (max u_4 u_5)",
    "uses": [
     "TopologicalSpace",
     "Equiv",
@@ -102004,7 +101920,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "Homeomorph.Set.prod.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [TopologicalSpace X] [TopologicalSpace Y] (s : Set X)\n  (t : Set Y) : ↑(s ×ˢ t) ≃ₜ ↑s × ↑t",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -102063,7 +101978,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Homeomorph.image_closure.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [TopologicalSpace X] [TopologicalSpace Y] (h : X ≃ₜ Y)\n  (s : Set X) : ⇑h '' closure s = closure (⇑h '' s)",
    "uses": [
     "TopologicalSpace",
     "Homeomorph",
@@ -102132,7 +102046,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Homeomorph.image_frontier.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [TopologicalSpace X] [TopologicalSpace Y]\n  (h : X ≃ₜ Y) (s : Set X) : ⇑h '' frontier s = frontier (⇑h '' s)",
    "uses": [
     "TopologicalSpace",
     "Homeomorph",
@@ -102204,7 +102117,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Homeomorph.image_interior.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [TopologicalSpace X] [TopologicalSpace Y]\n  (h : X ≃ₜ Y) (s : Set X) : ⇑h '' interior s = interior (⇑h '' s)",
    "uses": [
     "TopologicalSpace",
     "Homeomorph",
@@ -102284,7 +102196,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Homeomorph.isClosed_image.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [TopologicalSpace X] [TopologicalSpace Y]\n  (h : X ≃ₜ Y) {s : Set X} : IsClosed (⇑h '' s) ↔ IsClosed s",
    "uses": [
     "TopologicalSpace",
     "Homeomorph",
@@ -102341,7 +102252,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Homeomorph.isClosed_preimage.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [TopologicalSpace X] [TopologicalSpace Y]\n  (h : X ≃ₜ Y) {s : Set Y} : IsClosed (⇑h ⁻¹' s) ↔ IsClosed s",
    "uses": [
     "TopologicalSpace",
     "Homeomorph",
@@ -102396,7 +102306,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Homeomorph.isEmbedding.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [TopologicalSpace X] [TopologicalSpace Y] (h : X ≃ₜ Y) :\n  Topology.IsEmbedding ⇑h",
    "uses": [
     "TopologicalSpace",
     "Homeomorph",
@@ -102436,7 +102345,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Homeomorph.isHomeomorph.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [TopologicalSpace X] [TopologicalSpace Y]\n  (h : X ≃ₜ Y) : IsHomeomorph ⇑h",
    "uses": [
     "TopologicalSpace",
     "Homeomorph",
@@ -102483,7 +102391,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Homeomorph.isOpen_image.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [TopologicalSpace X] [TopologicalSpace Y] (h : X ≃ₜ Y)\n  {s : Set X} : IsOpen (⇑h '' s) ↔ IsOpen s",
    "uses": [
     "TopologicalSpace",
     "Homeomorph",
@@ -102537,7 +102444,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Homeomorph.isOpen_preimage.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [TopologicalSpace X] [TopologicalSpace Y]\n  (h : X ≃ₜ Y) {s : Set Y} : IsOpen (⇑h ⁻¹' s) ↔ IsOpen s",
    "uses": [
     "TopologicalSpace",
     "Homeomorph",
@@ -102583,7 +102489,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Homeomorph.isQuotientMap.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [TopologicalSpace X] [TopologicalSpace Y]\n  (h : X ≃ₜ Y) : Topology.IsQuotientMap ⇑h",
    "uses": [
     "TopologicalSpace",
     "Homeomorph",
@@ -102632,7 +102537,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Homeomorph.map_nhds_eq.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [TopologicalSpace X] [TopologicalSpace Y] (h : X ≃ₜ Y)\n  (x : X) : Filter.map (⇑h) (nhds x) = nhds (h x)",
    "uses": [
     "TopologicalSpace",
     "Homeomorph",
@@ -102748,7 +102652,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "Homeomorph.piCongrLeft.{u_5, u_6, u_7} {ι : Type u_5} {ι' : Type u_6} {Y : ι' → Type u_7}\n  [(j : ι') → TopologicalSpace (Y j)] (e : ι ≃ ι') : ((i : ι) → Y (e i)) ≃ₜ ((j : ι') → Y j)",
    "uses": [
     "TopologicalSpace",
     "Equiv",
@@ -102798,7 +102701,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "Homeomorph.piEquivPiSubtypeProd.{u_5, u_6} {ι : Type u_5} (p : ι → Prop) (Y : ι → Type u_6)\n  [(i : ι) → TopologicalSpace (Y i)] [DecidablePred p] :\n  ((i : ι) → Y i) ≃ₜ ((i : { x // p x }) → Y ↑i) × ((i : { x // ¬p x }) → Y ↑i)",
    "uses": [
     "TopologicalSpace",
     "DecidablePred",
@@ -102857,7 +102759,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "Homeomorph.prodAssoc.{u, v, u_2} (X : Type u) (Y : Type v) (Z : Type u_2) [TopologicalSpace X] [TopologicalSpace Y]\n  [TopologicalSpace Z] : (X × Y) × Z ≃ₜ X × Y × Z",
    "uses": [
     "TopologicalSpace",
     "Homeomorph",
@@ -102905,7 +102806,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "Homeomorph.prodComm.{u, v} (X : Type u) (Y : Type v) [TopologicalSpace X] [TopologicalSpace Y] : X × Y ≃ₜ Y × X",
    "uses": [
     "TopologicalSpace",
     "Homeomorph",
@@ -102948,7 +102848,6 @@
   "Homeomorph.refl": {
    "axioms": [],
    "lean_kind": "def",
-   "signature": "Homeomorph.refl.{u_4} (X : Type u_4) [TopologicalSpace X] : X ≃ₜ X",
    "uses": [
     "TopologicalSpace",
     "Homeomorph",
@@ -102967,7 +102866,6 @@
   "Homeomorph.symm": {
    "axioms": [],
    "lean_kind": "def",
-   "signature": "Homeomorph.symm.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [TopologicalSpace X] [TopologicalSpace Y] (h : X ≃ₜ Y) : Y ≃ₜ X",
    "uses": [
     "TopologicalSpace",
     "Homeomorph",
@@ -102989,7 +102887,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "Homeomorph.trans.{u_1, u_2, u_3} {X : Type u_1} {Y : Type u_2} {Z : Type u_3} [TopologicalSpace X] [TopologicalSpace Y]\n  [TopologicalSpace Z] (h₁ : X ≃ₜ Y) (h₂ : Y ≃ₜ Z) : X ≃ₜ Z",
    "uses": [
     "TopologicalSpace",
     "Homeomorph",
@@ -103013,7 +102910,6 @@
     "Quot.sound"
    ],
    "lean_kind": "inductive",
-   "signature": "IndiscreteTopology.{u_2} (α : Type u_2) [TopologicalSpace α] : Prop",
    "uses": [
     "TopologicalSpace",
     "Eq",
@@ -103050,7 +102946,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IndiscreteTopology.isOpen_iff.{u_1} {α : Type u_1} {t₂ : TopologicalSpace α} [IndiscreteTopology α] (U : Set α) :\n  IsOpen U ↔ U = ∅ ∨ U = Set.univ",
    "uses": [
     "TopologicalSpace",
     "IndiscreteTopology",
@@ -103147,7 +103042,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IndiscreteTopology.nhds_eq.{u} {α : Type u} [TopologicalSpace α] [IndiscreteTopology α] (a : α) : nhds a = ⊤",
    "uses": [
     "TopologicalSpace",
     "IndiscreteTopology",
@@ -104826,7 +104720,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsBoundedLinearMap.isLinearMap_and_continuous_iff_isBoundedLinearMap.{u_1, u_2, u_3} {𝕜 : Type u_1}\n  [NontriviallyNormedField 𝕜] {E : Type u_2} [SeminormedAddCommGroup E] [NormedSpace 𝕜 E] {F : Type u_3}\n  [SeminormedAddCommGroup F] [NormedSpace 𝕜 F] (f : E → F) : IsLinearMap 𝕜 f ∧ Continuous f ↔ IsBoundedLinearMap 𝕜 f",
    "uses": [
     "NontriviallyNormedField",
     "SeminormedAddCommGroup",
@@ -105031,7 +104924,6 @@
   "IsClopen": {
    "axioms": [],
    "lean_kind": "def",
-   "signature": "IsClopen.{u} {X : Type u} [TopologicalSpace X] (s : Set X) : Prop",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -105052,7 +104944,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsClopen.compl.{u} {X : Type u} [TopologicalSpace X] {s : Set X} (hs : IsClopen s) : IsClopen sᶜ",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -105081,7 +104972,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsClopen.inter.{u} {X : Type u} [TopologicalSpace X] {s t : Set X} (hs : IsClopen s) (ht : IsClopen t) :\n  IsClopen (s ∩ t)",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -105115,7 +105005,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsClopen.union.{u} {X : Type u} [TopologicalSpace X] {s t : Set X} (hs : IsClopen s) (ht : IsClopen t) :\n  IsClopen (s ∪ t)",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -105146,7 +105035,6 @@
   "IsClosed": {
    "axioms": [],
    "lean_kind": "inductive",
-   "signature": "IsClosed.{u} {X : Type u} [TopologicalSpace X] (s : Set X) : Prop",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -105690,7 +105578,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsClosed.isClosedEmbedding_subtypeVal.{u} {X : Type u} [TopologicalSpace X] {s : Set X} (hs : IsClosed s) :\n  Topology.IsClosedEmbedding Subtype.val",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -105728,7 +105615,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsClosed.isClosedMap_subtypeVal.{u} {X : Type u} [TopologicalSpace X] {s : Set X} (hs : IsClosed s) :\n  IsClosedMap Subtype.val",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -105798,7 +105684,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsClosed.isLocallyClosed.{u} {X : Type u} {s : Set X} [TopologicalSpace X] (hs : IsClosed s) : IsLocallyClosed s",
    "uses": [
     "Set",
     "TopologicalSpace",
@@ -105955,7 +105840,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsClosed.mono.{u_1} {α : Type u_1} {t₁ t₂ : TopologicalSpace α} {s : Set α} (hs : IsClosed s) (h : t₁ ≤ t₂) : IsClosed s",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -106482,7 +106366,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsClosed.prod.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] {s₁ : Set X} {s₂ : Set Y}\n  (h₁ : IsClosed s₁) (h₂ : IsClosed s₂) : IsClosed (s₁ ×ˢ s₂)",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -106557,7 +106440,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsClosed.trans.{u} {X : Type u} [TopologicalSpace X] {s : Set X} {t : Set ↑s} (ht : IsClosed t) (hs : IsClosed s) :\n  IsClosed (Subtype.val '' t)",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -106611,7 +106493,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsClosed.union.{u} {X : Type u} {s₁ s₂ : Set X} [TopologicalSpace X] : IsClosed s₁ → IsClosed s₂ → IsClosed (s₁ ∪ s₂)",
    "uses": [
     "Set",
     "TopologicalSpace",
@@ -106643,7 +106524,6 @@
   "IsClosedMap": {
    "axioms": [],
    "lean_kind": "def",
-   "signature": "IsClosedMap.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] (f : X → Y) : Prop",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -106663,7 +106543,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsClosedMap.closure_image_eq_of_continuous.{u_1, u_2} {X : Type u_1} {Y : Type u_2} {f : X → Y} [TopologicalSpace X]\n  [TopologicalSpace Y] (f_closed : IsClosedMap f) (f_cont : Continuous f) (s : Set X) :\n  closure (f '' s) = f '' closure s",
    "uses": [
     "TopologicalSpace",
     "IsClosedMap",
@@ -106729,7 +106608,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsClosedMap.comp.{u_1, u_2, u_3} {X : Type u_1} {Y : Type u_2} {Z : Type u_3} {f : X → Y} {g : Y → Z}\n  [TopologicalSpace X] [TopologicalSpace Y] [TopologicalSpace Z] (hg : IsClosedMap g) (hf : IsClosedMap f) :\n  IsClosedMap (g ∘ f)",
    "uses": [
     "TopologicalSpace",
     "IsClosedMap",
@@ -106756,7 +106634,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsClosedMap.id.{u_1} {X : Type u_1} [TopologicalSpace X] : IsClosedMap id",
    "uses": [
     "TopologicalSpace",
     "IsClosedMap",
@@ -106783,7 +106660,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsClosedMap.isQuotientMap.{u_1, u_2} {X : Type u_1} {Y : Type u_2} {f : X → Y} [TopologicalSpace X] [TopologicalSpace Y]\n  (hcl : IsClosedMap f) (hcont : Continuous f) (hsurj : Function.Surjective f) : Topology.IsQuotientMap f",
    "uses": [
     "TopologicalSpace",
     "IsClosedMap",
@@ -106830,7 +106706,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsClosedMap.of_comp_surjective.{u_1, u_2, u_3} {X : Type u_1} {Y : Type u_2} {Z : Type u_3} {f : X → Y} {g : Y → Z}\n  [TopologicalSpace X] [TopologicalSpace Y] [TopologicalSpace Z] (hf : Function.Surjective f) (hf' : Continuous f)\n  (hfg : IsClosedMap (g ∘ f)) : IsClosedMap g",
    "uses": [
     "TopologicalSpace",
     "Function.Surjective",
@@ -106868,7 +106743,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsClosedMap.of_inverse.{u_1, u_2} {X : Type u_1} {Y : Type u_2} {f : X → Y} [TopologicalSpace X] [TopologicalSpace Y]\n  {f' : Y → X} (h : Continuous f') (l_inv : Function.LeftInverse f f') (r_inv : Function.RightInverse f f') :\n  IsClosedMap f",
    "uses": [
     "TopologicalSpace",
     "Continuous",
@@ -106904,7 +106778,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsClosedMap.restrictPreimage.{u_1, u_2} {α : Type u_1} {β : Type u_2} [TopologicalSpace α] [TopologicalSpace β]\n  {f : α → β} (H : IsClosedMap f) (s : Set β) : IsClosedMap (s.restrictPreimage f)",
    "uses": [
     "TopologicalSpace",
     "IsClosedMap",
@@ -108301,7 +108174,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "IsCompactOperator.{u_1, u_2} {M₁ : Type u_1} {M₂ : Type u_2} [Zero M₁] [TopologicalSpace M₁] [TopologicalSpace M₂]\n  (f : M₁ → M₂) : Prop",
    "uses": [
     "Zero",
     "TopologicalSpace",
@@ -108334,7 +108206,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsCompactOperator.antilipschitz_of_not_hasEigenvalue.{u_1, u_2} {𝕜 : Type u_1} {X : Type u_2}\n  [NontriviallyNormedField 𝕜] [NormedAddCommGroup X] [NormedSpace 𝕜 X] {T : X →L[𝕜] X} {μ : 𝕜}\n  (hT : IsCompactOperator ⇑T) (hμ : μ ≠ 0) (h : ¬Module.End.HasEigenvalue (↑T) μ) :\n  ∃ K, AntilipschitzWith K ⇑(T - μ • 1)",
    "uses": [
     "NontriviallyNormedField",
     "NormedAddCommGroup",
@@ -108557,7 +108428,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsCompactOperator.clm_comp.{u_2, u_3, u_4, u_5, u_6} {R₂ : Type u_2} {R₃ : Type u_3} [Semiring R₂] [Semiring R₃]\n  {σ₂₃ : R₂ →+* R₃} {M₁ : Type u_4} {M₂ : Type u_5} {M₃ : Type u_6} [TopologicalSpace M₁] [TopologicalSpace M₂]\n  [TopologicalSpace M₃] [AddCommMonoid M₁] [AddCommMonoid M₂] [_root_.Module R₂ M₂] [AddCommMonoid M₃]\n  [_root_.Module R₃ M₃] {f : M₁ → M₂} (hf : IsCompactOperator f) (g : M₂ →SL[σ₂₃] M₃) : IsCompactOperator (⇑g ∘ f)",
    "uses": [
     "Semiring",
     "RingHom",
@@ -108625,7 +108495,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsCompactOperator.comp_clm.{u_1, u_2, u_4, u_5, u_6} {R₁ : Type u_1} {R₂ : Type u_2} [Semiring R₁] [Semiring R₂]\n  {σ₁₂ : R₁ →+* R₂} {M₁ : Type u_4} {M₂ : Type u_5} {M₃ : Type u_6} [TopologicalSpace M₁] [TopologicalSpace M₂]\n  [TopologicalSpace M₃] [AddCommMonoid M₁] [_root_.Module R₁ M₁] [AddCommMonoid M₂] [_root_.Module R₂ M₂] {f : M₂ → M₃}\n  (hf : IsCompactOperator f) (g : M₁ →SL[σ₁₂] M₂) : IsCompactOperator (f ∘ ⇑g)",
    "uses": [
     "Semiring",
     "RingHom",
@@ -108698,7 +108567,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsCompactOperator.hasEigenvalue_iff_mem_spectrum.{u_1, u_2} {𝕜 : Type u_1} {X : Type u_2} [NontriviallyNormedField 𝕜]\n  [NormedAddCommGroup X] [NormedSpace 𝕜 X] {T : X →L[𝕜] X} {μ : 𝕜} [CompleteSpace X] (hT : IsCompactOperator ⇑T)\n  (hμ : μ ≠ 0) : Module.End.HasEigenvalue (↑T) μ ↔ μ ∈ spectrum 𝕜 T",
    "uses": [
     "NontriviallyNormedField",
     "NormedAddCommGroup",
@@ -108993,7 +108861,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsCompactOperator.hasEigenvalue_or_mem_resolventSet.{u_1, u_2} {𝕜 : Type u_1} {X : Type u_2} [NontriviallyNormedField 𝕜]\n  [NormedAddCommGroup X] [NormedSpace 𝕜 X] {T : X →L[𝕜] X} {μ : 𝕜} [CompleteSpace X] (hT : IsCompactOperator ⇑T)\n  (hμ : μ ≠ 0) : Module.End.HasEigenvalue (↑T) μ ∨ μ ∈ resolventSet 𝕜 T",
    "uses": [
     "NontriviallyNormedField",
     "NormedAddCommGroup",
@@ -109286,7 +109153,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsCompactOperator.restrict.{u_1, u_3} {R₁ : Type u_1} [Semiring R₁] {M₁ : Type u_3} [TopologicalSpace M₁]\n  [AddCommMonoid M₁] [_root_.Module R₁ M₁] {f : M₁ →ₗ[R₁] M₁} (hf : IsCompactOperator ⇑f) {V : Submodule R₁ M₁}\n  (hV : ∀ v ∈ V, f v ∈ V) (h_closed : IsClosed ↑V) : IsCompactOperator ⇑(f.restrict hV)",
    "uses": [
     "Semiring",
     "TopologicalSpace",
@@ -111398,7 +111264,6 @@
   "IsHomeomorph": {
    "axioms": [],
    "lean_kind": "inductive",
-   "signature": "IsHomeomorph.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [TopologicalSpace X] [TopologicalSpace Y] (f : X → Y) : Prop",
    "uses": [
     "TopologicalSpace",
     "Continuous",
@@ -111419,7 +111284,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "IsHomeomorph.homeomorph.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [TopologicalSpace X] [TopologicalSpace Y] (f : X → Y)\n  (hf : IsHomeomorph f) : X ≃ₜ Y",
    "uses": [
     "TopologicalSpace",
     "IsHomeomorph",
@@ -111990,7 +111854,6 @@
   "IsLocallyClosed": {
    "axioms": [],
    "lean_kind": "def",
-   "signature": "IsLocallyClosed.{u} {X : Type u} [TopologicalSpace X] (s : Set X) : Prop",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -112015,7 +111878,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsLocallyClosed.inter.{u_1} {X : Type u_1} [TopologicalSpace X] {s t : Set X} (hs : IsLocallyClosed s)\n  (ht : IsLocallyClosed t) : IsLocallyClosed (s ∩ t)",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -112055,7 +111917,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsLocallyClosed.preimage.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [TopologicalSpace X] [TopologicalSpace Y] {s : Set Y}\n  (hs : IsLocallyClosed s) {f : X → Y} (hf : Continuous f) : IsLocallyClosed (f ⁻¹' s)",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -112094,7 +111955,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "IsLocallyClosedAt.{u_1} {X : Type u_1} [TopologicalSpace X] (s : Set X) (x : X) : Prop",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -113007,7 +112867,6 @@
   "IsOpen": {
    "axioms": [],
    "lean_kind": "def",
-   "signature": "IsOpen.{u} {X : Type u} [TopologicalSpace X] : Set X → Prop",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -113161,7 +113020,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsOpen.continuousOn_iff.{u_1, u_2} {α : Type u_1} {β : Type u_2} [TopologicalSpace α] [TopologicalSpace β] {f : α → β}\n  {s : Set α} (hs : IsOpen s) : ContinuousOn f s ↔ ∀ ⦃a : α⦄, a ∈ s → ContinuousAt f a",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -113409,7 +113267,6 @@
   "IsOpen.inter": {
    "axioms": [],
    "lean_kind": "theorem",
-   "signature": "IsOpen.inter.{u} {X : Type u} [TopologicalSpace X] {s t : Set X} (hs : IsOpen s) (ht : IsOpen t) : IsOpen (s ∩ t)",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -113430,7 +113287,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsOpen.inter_closure.{u} {X : Type u} [TopologicalSpace X] {s t : Set X} (h : IsOpen s) :\n  s ∩ closure t ⊆ closure (s ∩ t)",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -113755,7 +113611,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsOpen.isLocallyClosed.{u} {X : Type u} {s : Set X} [TopologicalSpace X] (hs : IsOpen s) : IsLocallyClosed s",
    "uses": [
     "Set",
     "TopologicalSpace",
@@ -113792,7 +113647,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsOpen.isOpenEmbedding_subtypeVal.{u} {X : Type u} [TopologicalSpace X] {s : Set X} (hs : IsOpen s) :\n  Topology.IsOpenEmbedding Subtype.val",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -113833,7 +113687,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsOpen.isOpenMap_subtypeVal.{u} {X : Type u} [TopologicalSpace X] {s : Set X} (hs : IsOpen s) : IsOpenMap Subtype.val",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -113888,7 +113741,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsOpen.mono.{u_1} {α : Type u_1} {t₁ t₂ : TopologicalSpace α} {s : Set α} (hs : IsOpen s) (h : t₁ ≤ t₂) : IsOpen s",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -114342,7 +114194,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsOpen.prod.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] {s : Set X} {t : Set Y}\n  (hs : IsOpen s) (ht : IsOpen t) : IsOpen (s ×ˢ t)",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -114396,7 +114247,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsOpen.trans.{u} {X : Type u} [TopologicalSpace X] {s : Set X} {t : Set ↑s} (ht : IsOpen t) (hs : IsOpen s) :\n  IsOpen (Subtype.val '' t)",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -114442,7 +114292,6 @@
   "IsOpenMap": {
    "axioms": [],
    "lean_kind": "def",
-   "signature": "IsOpenMap.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] (f : X → Y) : Prop",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -114460,7 +114309,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsOpenMap.comp.{u_1, u_2, u_3} {X : Type u_1} {Y : Type u_2} {Z : Type u_3} {f : X → Y} {g : Y → Z} [TopologicalSpace X]\n  [TopologicalSpace Y] [TopologicalSpace Z] (hg : IsOpenMap g) (hf : IsOpenMap f) : IsOpenMap (g ∘ f)",
    "uses": [
     "TopologicalSpace",
     "IsOpenMap",
@@ -114486,7 +114334,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsOpenMap.id.{u_1} {X : Type u_1} [TopologicalSpace X] : IsOpenMap id",
    "uses": [
     "TopologicalSpace",
     "IsOpenMap",
@@ -114512,7 +114359,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsOpenMap.image_mem_nhds.{u_1, u_2} {X : Type u_1} {Y : Type u_2} {f : X → Y} [TopologicalSpace X] [TopologicalSpace Y]\n  (hf : IsOpenMap f) {x : X} {s : Set X} (hx : s ∈ nhds x) : f '' s ∈ nhds (f x)",
    "uses": [
     "TopologicalSpace",
     "IsOpenMap",
@@ -114558,7 +114404,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsOpenMap.isQuotientMap.{u_1, u_2} {X : Type u_1} {Y : Type u_2} {f : X → Y} [TopologicalSpace X] [TopologicalSpace Y]\n  (open_map : IsOpenMap f) (cont : Continuous f) (surj : Function.Surjective f) : Topology.IsQuotientMap f",
    "uses": [
     "TopologicalSpace",
     "IsOpenMap",
@@ -114603,7 +114448,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsOpenMap.of_comp.{u_1, u_2, u_3} {X : Type u_1} {Y : Type u_2} {Z : Type u_3} {f : X → Y} {g : Y → Z}\n  [TopologicalSpace X] [TopologicalSpace Y] [TopologicalSpace Z] (hf : Continuous f) (f_surj : Function.Surjective f)\n  (h : IsOpenMap (g ∘ f)) : IsOpenMap g",
    "uses": [
     "TopologicalSpace",
     "Continuous",
@@ -114637,7 +114481,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsOpenMap.of_inverse.{u_1, u_2} {X : Type u_1} {Y : Type u_2} {f : X → Y} [TopologicalSpace X] [TopologicalSpace Y]\n  {f' : Y → X} (h : Continuous f') (l_inv : Function.LeftInverse f f') (r_inv : Function.RightInverse f f') :\n  IsOpenMap f",
    "uses": [
     "TopologicalSpace",
     "Continuous",
@@ -114687,7 +114530,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsOpenMap.restrictPreimage.{u_1, u_2} {α : Type u_1} {β : Type u_2} [TopologicalSpace α] [TopologicalSpace β]\n  {f : α → β} (H : IsOpenMap f) (s : Set β) : IsOpenMap (s.restrictPreimage f)",
    "uses": [
     "TopologicalSpace",
     "IsOpenMap",
@@ -114735,7 +114577,6 @@
   "IsOpenQuotientMap": {
    "axioms": [],
    "lean_kind": "inductive",
-   "signature": "IsOpenQuotientMap.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] (f : X → Y) : Prop",
    "uses": [
     "TopologicalSpace",
     "Function.Surjective",
@@ -114836,7 +114677,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsOpenQuotientMap.comp.{u_1, u_2, u_3} {X : Type u_1} {Y : Type u_2} {Z : Type u_3} [TopologicalSpace X]\n  [TopologicalSpace Y] [TopologicalSpace Z] {f : X → Y} {g : Y → Z} (hg : IsOpenQuotientMap g)\n  (hf : IsOpenQuotientMap f) : IsOpenQuotientMap (g ∘ f)",
    "uses": [
     "TopologicalSpace",
     "IsOpenQuotientMap",
@@ -114900,7 +114740,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsOpenQuotientMap.piMap.{u_2, u_3, u_4} {ι : Type u_2} {A : ι → Type u_3} {B : ι → Type u_4}\n  [T : (i : ι) → TopologicalSpace (A i)] [(i : ι) → TopologicalSpace (B i)] {f : (i : ι) → A i → B i}\n  (hf : ∀ (i : ι), IsOpenQuotientMap (f i)) : IsOpenQuotientMap (Pi.map f)",
    "uses": [
     "TopologicalSpace",
     "IsOpenQuotientMap",
@@ -114985,7 +114824,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsOpenQuotientMap.prodMap.{u, v, u_1, u_2} {X : Type u} {Y : Type v} {W : Type u_1} {Z : Type u_2} [TopologicalSpace X]\n  [TopologicalSpace Y] [TopologicalSpace Z] [TopologicalSpace W] {f : X → Y} {g : Z → W} (hf : IsOpenQuotientMap f)\n  (hg : IsOpenQuotientMap g) : IsOpenQuotientMap (Prod.map f g)",
    "uses": [
     "TopologicalSpace",
     "IsOpenQuotientMap",
@@ -121663,7 +121501,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "LinearEquiv.continuous_symm.{u_1, u_2, u_3, u_4} {𝕜 : Type u_1} {𝕜' : Type u_2} [NontriviallyNormedField 𝕜]\n  [NontriviallyNormedField 𝕜'] {σ : 𝕜 →+* 𝕜'} {E : Type u_3} [NormedAddCommGroup E] [NormedSpace 𝕜 E] {F : Type u_4}\n  [NormedAddCommGroup F] [NormedSpace 𝕜' F] {σ' : 𝕜' →+* 𝕜} [RingHomInvPair σ σ'] [RingHomIsometric σ]\n  [RingHomIsometric σ'] [CompleteSpace F] [CompleteSpace E] [RingHomInvPair σ' σ] (e : E ≃ₛₗ[σ] F) (h : Continuous ⇑e) :\n  Continuous ⇑e.symm",
    "uses": [
     "NontriviallyNormedField",
     "RingHom",
@@ -121906,7 +121743,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "LinearEquiv.toContinuousLinearEquiv.{u, v, w} {𝕜 : Type u} [hnorm : NontriviallyNormedField 𝕜] {E : Type v}\n  [AddCommGroup E] [_root_.Module 𝕜 E] [TopologicalSpace E] [IsTopologicalAddGroup E] [ContinuousSMul 𝕜 E] {F : Type w}\n  [AddCommGroup F] [_root_.Module 𝕜 F] [TopologicalSpace F] [IsTopologicalAddGroup F] [ContinuousSMul 𝕜 F]\n  [CompleteSpace 𝕜] [T2Space E] [T2Space F] [FiniteDimensional 𝕜 E] (e : E ≃ₗ[𝕜] F) : E ≃L[𝕜] F",
    "uses": [
     "NontriviallyNormedField",
     "AddCommGroup",
@@ -122298,7 +122134,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "LinearMap.continuous_of_finiteDimensional.{u, v, x} {𝕜 : Type u} [hnorm : NontriviallyNormedField 𝕜] {E : Type v}\n  [AddCommGroup E] [_root_.Module 𝕜 E] [TopologicalSpace E] [IsTopologicalAddGroup E] [ContinuousSMul 𝕜 E] {F' : Type x}\n  [AddCommGroup F'] [_root_.Module 𝕜 F'] [TopologicalSpace F'] [IsTopologicalAddGroup F'] [ContinuousSMul 𝕜 F']\n  [CompleteSpace 𝕜] [T2Space E] [FiniteDimensional 𝕜 E] (f : E →ₗ[𝕜] F') : Continuous ⇑f",
    "uses": [
     "NontriviallyNormedField",
     "AddCommGroup",
@@ -122973,7 +122808,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "LinearMap.index.{u_1, u_2, u_3} {M : Type u_1} {N : Type u_2} [AddCommGroup M] [AddCommGroup N] {R : Type u_3} [Ring R]\n  [_root_.Module R M] [_root_.Module R N] (f : M →ₗ[R] N) : ℤ",
    "uses": [
     "AddCommGroup",
     "Ring",
@@ -123057,7 +122891,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "LinearMap.index_comp.{u_1, u_2, u_3, u_4} {M : Type u_1} {N : Type u_2} [AddCommGroup M] [AddCommGroup N] {k : Type u_3}\n  [DivisionRing k] [_root_.Module k M] [_root_.Module k N] {P : Type u_4} [AddCommGroup P] [_root_.Module k P]\n  (g : N →ₗ[k] P) (f : M →ₗ[k] N) [FiniteDimensional k ↥f.ker] [FiniteDimensional k ↥g.ker]\n  [FiniteDimensional k (N ⧸ f.range)] [FiniteDimensional k (P ⧸ g.range)] : (g ∘ₗ f).index = g.index + f.index",
    "uses": [
     "AddCommGroup",
     "DivisionRing",
@@ -123325,7 +123158,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "LinearMap.index_of_bijective.{u_1, u_2, u_3} {M : Type u_1} {N : Type u_2} [AddCommGroup M] [AddCommGroup N]\n  {R : Type u_3} [Ring R] [_root_.Module R M] [_root_.Module R N] {f : M →ₗ[R] N} [StrongRankCondition R]\n  (hf : Function.Bijective ⇑f) : f.index = 0",
    "uses": [
     "AddCommGroup",
     "Ring",
@@ -125141,7 +124973,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "MapClusterPt.{u_1, u_3} {X : Type u_1} [TopologicalSpace X] {ι : Type u_3} (x : X) (F : Filter ι) (u : ι → X) : Prop",
    "uses": [
     "TopologicalSpace",
     "Filter",
@@ -138692,7 +138523,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "Module.End.HasEigenvalue.{v, w} {R : Type v} {M : Type w} [CommRing R] [AddCommGroup M] [_root_.Module R M]\n  (f : Module.End R M) (a : R) : Prop",
    "uses": [
     "CommRing",
     "AddCommGroup",
@@ -145890,7 +145720,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Nat.cofinite_eq_atTop : Filter.cofinite = Filter.atTop",
    "uses": [
     "Eq",
     "Filter",
@@ -146943,7 +146772,6 @@
     "Quot.sound"
    ],
    "lean_kind": "inductive",
-   "signature": "NormedAddCommGroup.{u_4} (E : Type u_4) : Type u_4",
    "uses": [
     "Norm",
     "AddCommGroup",
@@ -146984,7 +146812,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "NormedRing.inverse_continuousAt.{u_1} {R : Type u_1} [NormedRing R] [HasSummableGeomSeries R] (x : Rˣ) :\n  ContinuousAt Ring.inverse ↑x",
    "uses": [
     "NormedRing",
     "HasSummableGeomSeries",
@@ -147207,7 +147034,6 @@
     "Quot.sound"
    ],
    "lean_kind": "inductive",
-   "signature": "NormedSpace.{u_6, u_7} (𝕜 : Type u_6) (E : Type u_7) [NormedField 𝕜] [SeminormedAddCommGroup E] : Type (max u_6 u_7)",
    "uses": [
     "NormedField",
     "SeminormedAddCommGroup",
@@ -147257,7 +147083,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "NormedSpace.inclusionInDoubleDualLi.{u, v} (𝕜 : Type v) [RCLike 𝕜] {E : Type u} [SeminormedAddCommGroup E]\n  [NormedSpace 𝕜 E] : E →ₗᵢ[𝕜] StrongDual 𝕜 (StrongDual 𝕜 E)",
    "uses": [
     "RCLike",
     "SeminormedAddCommGroup",
@@ -147486,7 +147311,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "NormedSpace.norm_le_dual_bound.{u, v} (𝕜 : Type v) [RCLike 𝕜] {E : Type u} [SeminormedAddCommGroup E] [NormedSpace 𝕜 E]\n  (x : E) {M : ℝ} (hMp : 0 ≤ M) (hM : ∀ (f : StrongDual 𝕜 E), ‖f x‖ ≤ M * ‖f‖) : ‖x‖ ≤ M",
    "uses": [
     "RCLike",
     "SeminormedAddCommGroup",
@@ -201100,7 +200924,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "Pi.topologicalSpace.{v, u_2} {ι : Type u_2} {Y : ι → Type v} [t₂ : (i : ι) → TopologicalSpace (Y i)] :\n  TopologicalSpace ((i : ι) → Y i)",
    "uses": [
     "TopologicalSpace",
     "iInf",
@@ -215808,7 +215631,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "SemilinearMapClass.bound_of_continuous.{u_1, u_2, u_4, u_5, u_8} {𝕜 : Type u_1} {𝕜₂ : Type u_2} {E : Type u_4}\n  {F : Type u_5} {𝓕 : Type u_8} [SeminormedAddCommGroup E] [SeminormedAddCommGroup F] [NontriviallyNormedField 𝕜]\n  [NontriviallyNormedField 𝕜₂] [NormedSpace 𝕜 E] [NormedSpace 𝕜₂ F] {σ₁₂ : 𝕜 →+* 𝕜₂} [FunLike 𝓕 E F]\n  [RingHomIsometric σ₁₂] [SemilinearMapClass 𝓕 σ₁₂ E F] (f : 𝓕) (hf : Continuous ⇑f) :\n  ∃ C, 0 < C ∧ ∀ (x : E), ‖f x‖ ≤ C * ‖x‖",
    "uses": [
     "SeminormedAddCommGroup",
     "NontriviallyNormedField",
@@ -218192,7 +218014,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Set.Finite.isClosed_biUnion.{u, u_1} {X : Type u} {α : Type u_1} [TopologicalSpace X] {s : Set α} {f : α → Set X}\n  (hs : s.Finite) (h : ∀ i ∈ s, IsClosed (f i)) : IsClosed (⋃ i ∈ s, f i)",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -218364,7 +218185,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Set.Finite.isOpen_sInter.{u} {X : Type u} [TopologicalSpace X] {s : Set (Set X)} (hs : s.Finite)\n  (h : ∀ t ∈ s, IsOpen t) : IsOpen (⋂₀ s)",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -225086,7 +224906,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "Submodule.ClosedComplemented.{u_1, u_2} {R : Type u_1} [Ring R] {M : Type u_2} [TopologicalSpace M] [AddCommGroup M]\n  [_root_.Module R M] (p : Submodule R M) : Prop",
    "uses": [
     "Ring",
     "TopologicalSpace",
@@ -225131,7 +224950,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Submodule.ClosedComplemented.of_finiteDimensional.{u_1, u_3} {𝕜 : Type u_1} [NormedField 𝕜] [IsRCLikeNormedField 𝕜]\n  {F : Type u_3} [AddCommGroup F] [TopologicalSpace F] [IsTopologicalAddGroup F] [_root_.Module 𝕜 F]\n  [ContinuousSMul 𝕜 F] [T2Space F] [PolynormableSpace 𝕜 F] (S : Submodule 𝕜 F) [FiniteDimensional 𝕜 ↥S] :\n  S.ClosedComplemented",
    "uses": [
     "NormedField",
     "IsRCLikeNormedField",
@@ -225561,7 +225379,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Submodule.ClosedComplemented.of_finiteDimensional_quotient.{u_1, u_2} {𝕜 : Type u_1} {E : Type u_2}\n  [NontriviallyNormedField 𝕜] [CompleteSpace 𝕜] [AddCommGroup E] [TopologicalSpace E] [IsTopologicalAddGroup E]\n  [_root_.Module 𝕜 E] [ContinuousSMul 𝕜 E] {p : Submodule 𝕜 E} (hp : IsClosed ↑p) [hq : FiniteDimensional 𝕜 (E ⧸ p)] :\n  p.ClosedComplemented",
    "uses": [
     "NontriviallyNormedField",
     "CompleteSpace",
@@ -225969,7 +225786,6 @@
     "Quot.sound"
    ],
    "lean_kind": "inductive",
-   "signature": "Submodule.IsTopCompl.{u_1, u_2} {R : Type u_1} [Ring R] {M : Type u_2} [TopologicalSpace M] [AddCommGroup M]\n  [_root_.Module R M] (p q : Submodule R M) : Prop",
    "uses": [
     "Ring",
     "TopologicalSpace",
@@ -226006,7 +225822,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Submodule.closedComplemented_iff_isClosed_exists_isClosed_isCompl.{u_1, u_2} {𝕜 : Type u_1} {E : Type u_2}\n  [NontriviallyNormedField 𝕜] [NormedAddCommGroup E] [NormedSpace 𝕜 E] [CompleteSpace E] {p : Subspace 𝕜 E} :\n  Submodule.ClosedComplemented p ↔ IsClosed ↑p ∧ ∃ q, IsClosed ↑q ∧ IsCompl p q",
    "uses": [
     "NontriviallyNormedField",
     "NormedAddCommGroup",
@@ -226314,7 +226129,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Submodule.isClosed_of_finiteDimensional.{u_1, u_2} {𝕜 : Type u_1} {E : Type u_2} [NontriviallyNormedField 𝕜]\n  [CompleteSpace 𝕜] [AddCommGroup E] [TopologicalSpace E] [IsTopologicalAddGroup E] [_root_.Module 𝕜 E]\n  [ContinuousSMul 𝕜 E] [T2Space E] (s : Submodule 𝕜 E) [FiniteDimensional 𝕜 ↥s] : IsClosed ↑s",
    "uses": [
     "NontriviallyNormedField",
     "CompleteSpace",
@@ -226739,7 +226553,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Submodule.isTopCompl_iff_isCompl_isClosed.{u_1, u_2} {𝕜 : Type u_1} {E : Type u_2} [NontriviallyNormedField 𝕜]\n  [NormedAddCommGroup E] [NormedSpace 𝕜 E] [CompleteSpace E] {p q : Subspace 𝕜 E} :\n  Submodule.IsTopCompl p q ↔ IsCompl p q ∧ IsClosed ↑p ∧ IsClosed ↑q",
    "uses": [
     "NontriviallyNormedField",
     "NormedAddCommGroup",
@@ -226988,7 +226801,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "Submodule.prodEquivOfIsTopCompl.{u_1, u_2} {R : Type u_1} [Ring R] {M : Type u_2} [TopologicalSpace M] [AddCommGroup M]\n  [_root_.Module R M] (p q : Submodule R M) [IsTopologicalAddGroup M] (h : Submodule.IsTopCompl p q) : (↥p × ↥q) ≃L[R] M",
    "uses": [
     "Ring",
     "TopologicalSpace",
@@ -227087,7 +226899,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "Submodule.quotientEquivOfIsTopCompl.{u_1, u_2} {R : Type u_1} [Ring R] {M : Type u_2} [TopologicalSpace M]\n  [AddCommGroup M] [_root_.Module R M] (p q : Submodule R M) [IsTopologicalAddGroup M] (h : Submodule.IsTopCompl p q) :\n  (M ⧸ p) ≃L[R] ↥q",
    "uses": [
     "Ring",
     "TopologicalSpace",
@@ -227440,7 +227251,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Subtype.dense_iff.{u} {X : Type u} [TopologicalSpace X] {s : Set X} {t : Set ↑s} :\n  Dense t ↔ s ⊆ closure (Subtype.val '' t)",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -230241,7 +230051,6 @@
   "TopologicalSpace": {
    "axioms": [],
    "lean_kind": "inductive",
-   "signature": "TopologicalSpace.{u} (X : Type u) : Type u",
    "uses": [
     "Set",
     "Set.univ",
@@ -230256,7 +230065,6 @@
   "TopologicalSpace.GenerateOpen": {
    "axioms": [],
    "lean_kind": "inductive",
-   "signature": "TopologicalSpace.GenerateOpen.{u} {α : Type u} (g : Set (Set α)) : Set α → Prop",
    "uses": [
     "Set",
     "Membership.mem",
@@ -230745,7 +230553,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "TopologicalSpace.coinduced.{u_1, u_2} {X : Type u_1} {Y : Type u_2} (f : X → Y) (t : TopologicalSpace X) :\n  TopologicalSpace Y",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -230768,7 +230575,6 @@
   "TopologicalSpace.ext": {
    "axioms": [],
    "lean_kind": "theorem",
-   "signature": "TopologicalSpace.ext.{u} {X : Type u} {f g : TopologicalSpace X} : IsOpen = IsOpen → f = g",
    "uses": [
     "TopologicalSpace",
     "Eq",
@@ -230794,7 +230600,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "TopologicalSpace.ext_iff_nhds.{u_2} {X : Type u_2} {t t' : TopologicalSpace X} : t = t' ↔ ∀ (x : X), nhds x = nhds x",
    "uses": [
     "TopologicalSpace",
     "Iff",
@@ -230852,7 +230657,6 @@
   "TopologicalSpace.generateFrom": {
    "axioms": [],
    "lean_kind": "def",
-   "signature": "TopologicalSpace.generateFrom.{u} {α : Type u} (g : Set (Set α)) : TopologicalSpace α",
    "uses": [
     "Set",
     "TopologicalSpace",
@@ -230870,7 +230674,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "TopologicalSpace.induced.{u_1, u_2} {X : Type u_1} {Y : Type u_2} (f : X → Y) (t : TopologicalSpace Y) :\n  TopologicalSpace X",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -230895,7 +230698,6 @@
   "TopologicalSpace.isOpen_generateFrom_of_mem": {
    "axioms": [],
    "lean_kind": "theorem",
-   "signature": "TopologicalSpace.isOpen_generateFrom_of_mem.{u} {α : Type u} {g : Set (Set α)} {s : Set α} (hs : s ∈ g) : IsOpen s",
    "uses": [
     "Set",
     "Membership.mem",
@@ -230917,7 +230719,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "TopologicalSpace.isOpen_top_iff.{u_2} {α : Type u_2} (U : Set α) : IsOpen U ↔ U = ∅ ∨ U = Set.univ",
    "uses": [
     "Set",
     "Iff",
@@ -230966,7 +230767,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "TopologicalSpace.isTopologicalBasis_of_subbasis.{u} {α : Type u} [t : TopologicalSpace α] {s : Set (Set α)}\n  (hs : t = TopologicalSpace.generateFrom s) :\n  TopologicalSpace.IsTopologicalBasis ((fun f => ⋂₀ f) '' {f | f.Finite ∧ f ⊆ s})",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -231045,7 +230845,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "TopologicalSpace.le_def.{u_1} {α : Type u_1} {t s : TopologicalSpace α} : t ≤ s ↔ IsOpen ≤ IsOpen",
    "uses": [
     "TopologicalSpace",
     "Iff",
@@ -231071,7 +230870,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "TopologicalSpace.le_generateFrom_iff_subset_isOpen.{u} {α : Type u} {g : Set (Set α)} {t : TopologicalSpace α} :\n  t ≤ TopologicalSpace.generateFrom g ↔ g ⊆ {s | IsOpen s}",
    "uses": [
     "Set",
     "TopologicalSpace",
@@ -231109,7 +230907,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "TopologicalSpace.mkOfNhds.{u} {α : Type u} (n : α → Filter α) : TopologicalSpace α",
    "uses": [
     "Filter",
     "TopologicalSpace",
@@ -231132,7 +230929,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "TopologicalSpace.nhds_generateFrom.{u} {α : Type u} {g : Set (Set α)} {a : α} :\n  nhds a = ⨅ s ∈ {s | a ∈ s ∧ s ∈ g}, Filter.principal s",
    "uses": [
     "Set",
     "Eq",
@@ -231213,7 +231009,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "TopologicalSpace.nhds_mkOfNhds.{u} {α : Type u} (n : α → Filter α) (a : α) (h₀ : pure ≤ n)\n  (h₁ : ∀ (a : α), ∀ s ∈ n a, ∀ᶠ (y : α) in n a, s ∈ n y) : nhds a = n a",
    "uses": [
     "Filter",
     "LE.le",
@@ -231258,7 +231053,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "TopologicalSpace.ofClosed.{u} {X : Type u} (T : Set (Set X)) (empty_mem : ∅ ∈ T) (sInter_mem : ∀ A ⊆ T, ⋂₀ A ∈ T)\n  (union_mem : ∀ A ∈ T, ∀ B ∈ T, A ∪ B ∈ T) : TopologicalSpace X",
    "uses": [
     "Set",
     "Membership.mem",
@@ -231332,7 +231126,6 @@
   "Topology.IsClosedEmbedding": {
    "axioms": [],
    "lean_kind": "inductive",
-   "signature": "Topology.IsClosedEmbedding.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [tX : TopologicalSpace X] [tY : TopologicalSpace Y]\n  (f : X → Y) : Prop",
    "uses": [
     "TopologicalSpace",
     "Topology.IsEmbedding",
@@ -231360,7 +231153,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Topology.IsClosedEmbedding.comp.{u_1, u_2, u_3} {X : Type u_1} {Y : Type u_2} {Z : Type u_3} {f : X → Y} {g : Y → Z}\n  [TopologicalSpace X] [TopologicalSpace Y] [TopologicalSpace Z] (hg : Topology.IsClosedEmbedding g)\n  (hf : Topology.IsClosedEmbedding f) : Topology.IsClosedEmbedding (g ∘ f)",
    "uses": [
     "TopologicalSpace",
     "Topology.IsClosedEmbedding",
@@ -231611,7 +231403,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Topology.IsClosedEmbedding.inl.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] :\n  Topology.IsClosedEmbedding Sum.inl",
    "uses": [
     "TopologicalSpace",
     "Topology.IsClosedEmbedding",
@@ -231680,7 +231471,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Topology.IsClosedEmbedding.inr.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] :\n  Topology.IsClosedEmbedding Sum.inr",
    "uses": [
     "TopologicalSpace",
     "Topology.IsClosedEmbedding",
@@ -231749,7 +231539,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Topology.IsClosedEmbedding.isClosedEmbedding_iff_continuous_injective_isClosedMap.{u_1, u_2} {X : Type u_1}\n  {Y : Type u_2} [TopologicalSpace X] [TopologicalSpace Y] {f : X → Y} :\n  Topology.IsClosedEmbedding f ↔ Continuous f ∧ Function.Injective f ∧ IsClosedMap f",
    "uses": [
     "TopologicalSpace",
     "Iff",
@@ -232005,7 +231794,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Topology.IsClosedEmbedding.sigmaMk.{u_2, u_4} {ι : Type u_2} {σ : ι → Type u_4} [(i : ι) → TopologicalSpace (σ i)]\n  {i : ι} : Topology.IsClosedEmbedding (Sigma.mk i)",
    "uses": [
     "TopologicalSpace",
     "Topology.IsClosedEmbedding",
@@ -232428,7 +232216,6 @@
     "Quot.sound"
    ],
    "lean_kind": "inductive",
-   "signature": "Topology.IsCoinducing.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [tX : TopologicalSpace X] [tY : TopologicalSpace Y]\n  (f : X → Y) : Prop",
    "uses": [
     "TopologicalSpace",
     "Eq",
@@ -232452,7 +232239,6 @@
     "Quot.sound"
    ],
    "lean_kind": "inductive",
-   "signature": "Topology.IsEmbedding.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [tX : TopologicalSpace X] [tY : TopologicalSpace Y]\n  (f : X → Y) : Prop",
    "uses": [
     "TopologicalSpace",
     "Topology.IsInducing",
@@ -232477,7 +232263,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Topology.IsEmbedding.comp.{u_1, u_2, u_3} {X : Type u_1} {Y : Type u_2} {Z : Type u_3} {f : X → Y} {g : Y → Z}\n  [TopologicalSpace X] [TopologicalSpace Y] [TopologicalSpace Z] (hg : Topology.IsEmbedding g)\n  (hf : Topology.IsEmbedding f) : Topology.IsEmbedding (g ∘ f)",
    "uses": [
     "TopologicalSpace",
     "Topology.IsEmbedding",
@@ -232624,7 +232409,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Topology.IsEmbedding.inclusion.{u} {X : Type u} [TopologicalSpace X] {s t : Set X} (h : s ⊆ t) :\n  Topology.IsEmbedding (Set.inclusion h)",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -232705,7 +232489,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Topology.IsEmbedding.of_comp_iff.{u_1, u_2, u_3} {X : Type u_1} {Y : Type u_2} {Z : Type u_3} {f : X → Y} {g : Y → Z}\n  [TopologicalSpace X] [TopologicalSpace Y] [TopologicalSpace Z] (hg : Topology.IsEmbedding g) :\n  Topology.IsEmbedding (g ∘ f) ↔ Topology.IsEmbedding f",
    "uses": [
     "TopologicalSpace",
     "Topology.IsEmbedding",
@@ -232753,7 +232536,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Topology.IsEmbedding.prodMap.{u, v, u_1, u_2} {X : Type u} {Y : Type v} {W : Type u_1} {Z : Type u_2}\n  [TopologicalSpace X] [TopologicalSpace Y] [TopologicalSpace Z] [TopologicalSpace W] {f : X → Y} {g : Z → W}\n  (hf : Topology.IsEmbedding f) (hg : Topology.IsEmbedding g) : Topology.IsEmbedding (Prod.map f g)",
    "uses": [
     "TopologicalSpace",
     "Topology.IsEmbedding",
@@ -232931,7 +232713,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Topology.IsEmbedding.subtypeVal.{u} {X : Type u} [TopologicalSpace X] {p : X → Prop} : Topology.IsEmbedding Subtype.val",
    "uses": [
     "TopologicalSpace",
     "Topology.IsEmbedding",
@@ -232963,7 +232744,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "Topology.IsEmbedding.toHomeomorph.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [TopologicalSpace X] [TopologicalSpace Y]\n  {f : X → Y} (hf : Topology.IsEmbedding f) : X ≃ₜ ↑(Set.range f)",
    "uses": [
     "TopologicalSpace",
     "Topology.IsEmbedding",
@@ -233148,7 +232928,6 @@
     "Quot.sound"
    ],
    "lean_kind": "inductive",
-   "signature": "Topology.IsInducing.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [tX : TopologicalSpace X] [tY : TopologicalSpace Y]\n  (f : X → Y) : Prop",
    "uses": [
     "TopologicalSpace",
     "Eq",
@@ -233172,7 +232951,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Topology.IsInducing.closure_eq_preimage_closure_image.{u_1, u_2} {X : Type u_1} {Y : Type u_2} {f : X → Y}\n  [TopologicalSpace Y] [TopologicalSpace X] (hf : Topology.IsInducing f) (s : Set X) :\n  closure s = f ⁻¹' closure (f '' s)",
    "uses": [
     "TopologicalSpace",
     "Topology.IsInducing",
@@ -233228,7 +233006,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Topology.IsInducing.comp.{u_1, u_2, u_3} {X : Type u_1} {Y : Type u_2} {Z : Type u_3} {f : X → Y} {g : Y → Z}\n  [TopologicalSpace Y] [TopologicalSpace X] [TopologicalSpace Z] (hg : Topology.IsInducing g)\n  (hf : Topology.IsInducing f) : Topology.IsInducing (g ∘ f)",
    "uses": [
     "TopologicalSpace",
     "Topology.IsInducing",
@@ -233262,7 +233039,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Topology.IsInducing.continuous.{u_1, u_2} {X : Type u_1} {Y : Type u_2} {f : X → Y} [TopologicalSpace Y]\n  [TopologicalSpace X] (hf : Topology.IsInducing f) : Continuous f",
    "uses": [
     "TopologicalSpace",
     "Topology.IsInducing",
@@ -233320,7 +233096,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Topology.IsInducing.continuous_iff.{u_1, u_2, u_3} {X : Type u_1} {Y : Type u_2} {Z : Type u_3} {f : X → Y} {g : Y → Z}\n  [TopologicalSpace Y] [TopologicalSpace X] [TopologicalSpace Z] (hg : Topology.IsInducing g) :\n  Continuous f ↔ Continuous (g ∘ f)",
    "uses": [
     "TopologicalSpace",
     "Topology.IsInducing",
@@ -233659,7 +233434,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Topology.IsInducing.of_comp_iff.{u_1, u_2, u_3} {X : Type u_1} {Y : Type u_2} {Z : Type u_3} {f : X → Y} {g : Y → Z}\n  [TopologicalSpace Y] [TopologicalSpace X] [TopologicalSpace Z] (hg : Topology.IsInducing g) :\n  Topology.IsInducing (g ∘ f) ↔ Topology.IsInducing f",
    "uses": [
     "TopologicalSpace",
     "Topology.IsInducing",
@@ -233697,7 +233471,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Topology.IsInducing.piMap.{u_2, u_3, u_4} {ι : Type u_2} {A : ι → Type u_3} {B : ι → Type u_4}\n  [T : (i : ι) → TopologicalSpace (A i)] [(i : ι) → TopologicalSpace (B i)] {f : (i : ι) → A i → B i}\n  (hf : ∀ (i : ι), Topology.IsInducing (f i)) : Topology.IsInducing (Pi.map f)",
    "uses": [
     "TopologicalSpace",
     "Topology.IsInducing",
@@ -233764,7 +233537,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Topology.IsInducing.prodMap.{u, v, u_1, u_2} {X : Type u} {Y : Type v} {W : Type u_1} {Z : Type u_2}\n  [TopologicalSpace X] [TopologicalSpace Y] [TopologicalSpace Z] [TopologicalSpace W] {f : X → Y} {g : Z → W}\n  (hf : Topology.IsInducing f) (hg : Topology.IsInducing g) : Topology.IsInducing (Prod.map f g)",
    "uses": [
     "TopologicalSpace",
     "Topology.IsInducing",
@@ -233838,7 +233610,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Topology.IsInducing.subtypeVal.{v} {Y : Type v} [TopologicalSpace Y] {t : Set Y} : Topology.IsInducing Subtype.val",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -233870,7 +233641,6 @@
     "Quot.sound"
    ],
    "lean_kind": "inductive",
-   "signature": "Topology.IsOpenEmbedding.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [tX : TopologicalSpace X] [tY : TopologicalSpace Y]\n  (f : X → Y) : Prop",
    "uses": [
     "TopologicalSpace",
     "Topology.IsEmbedding",
@@ -234053,7 +233823,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Topology.IsOpenEmbedding.comp.{u_1, u_2, u_3} {X : Type u_1} {Y : Type u_2} {Z : Type u_3} {f : X → Y} {g : Y → Z}\n  [TopologicalSpace X] [TopologicalSpace Y] [TopologicalSpace Z] (hg : Topology.IsOpenEmbedding g)\n  (hf : Topology.IsOpenEmbedding f) : Topology.IsOpenEmbedding (g ∘ f)",
    "uses": [
     "TopologicalSpace",
     "Topology.IsOpenEmbedding",
@@ -234107,7 +233876,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Topology.IsOpenEmbedding.inl.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] :\n  Topology.IsOpenEmbedding Sum.inl",
    "uses": [
     "TopologicalSpace",
     "Topology.IsOpenEmbedding",
@@ -234173,7 +233941,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Topology.IsOpenEmbedding.inr.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] :\n  Topology.IsOpenEmbedding Sum.inr",
    "uses": [
     "TopologicalSpace",
     "Topology.IsOpenEmbedding",
@@ -234239,7 +234006,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Topology.IsOpenEmbedding.sigmaMk.{u_2, u_4} {ι : Type u_2} {σ : ι → Type u_4} [(i : ι) → TopologicalSpace (σ i)]\n  {i : ι} : Topology.IsOpenEmbedding (Sigma.mk i)",
    "uses": [
     "TopologicalSpace",
     "Topology.IsOpenEmbedding",
@@ -234309,7 +234075,6 @@
     "Quot.sound"
    ],
    "lean_kind": "inductive",
-   "signature": "Topology.IsQuotientMap.{u_3, u_4} {X : Type u_3} {Y : Type u_4} [TopologicalSpace X] [TopologicalSpace Y] (f : X → Y) :\n  Prop",
    "uses": [
     "TopologicalSpace",
     "Topology.IsCoinducing",
@@ -234334,7 +234099,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Topology.IsQuotientMap.comp.{u_1, u_2, u_3} {X : Type u_1} {Y : Type u_2} {Z : Type u_3} {f : X → Y} {g : Y → Z}\n  [TopologicalSpace X] [TopologicalSpace Y] [TopologicalSpace Z] (hg : Topology.IsQuotientMap g)\n  (hf : Topology.IsQuotientMap f) : Topology.IsQuotientMap (g ∘ f)",
    "uses": [
     "TopologicalSpace",
     "Topology.IsQuotientMap",
@@ -234366,7 +234130,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Topology.IsQuotientMap.continuous.{u_1, u_2} {X : Type u_1} {Y : Type u_2} {f : X → Y} [TopologicalSpace X]\n  [TopologicalSpace Y] (hf : Topology.IsQuotientMap f) : Continuous f",
    "uses": [
     "TopologicalSpace",
     "Topology.IsQuotientMap",
@@ -234404,7 +234167,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Topology.IsQuotientMap.continuous_iff.{u_1, u_2, u_3} {X : Type u_1} {Y : Type u_2} {Z : Type u_3} {f : X → Y}\n  {g : Y → Z} [TopologicalSpace X] [TopologicalSpace Y] [TopologicalSpace Z] (hf : Topology.IsQuotientMap f) :\n  Continuous g ↔ Continuous (g ∘ f)",
    "uses": [
     "TopologicalSpace",
     "Topology.IsQuotientMap",
@@ -234451,7 +234213,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "Topology.IsQuotientMap.homeomorph.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [TopologicalSpace X] [TopologicalSpace Y]\n  {f : C(X, Y)} (hf : Topology.IsQuotientMap ⇑f) : Quotient (Setoid.ker ⇑f) ≃ₜ Y",
    "uses": [
     "TopologicalSpace",
     "ContinuousMap",
@@ -234496,7 +234257,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Topology.IsQuotientMap.of_comp.{u_1, u_2, u_3} {X : Type u_1} {Y : Type u_2} {Z : Type u_3} {f : X → Y} {g : Y → Z}\n  [TopologicalSpace X] [TopologicalSpace Y] [TopologicalSpace Z] (hf : Continuous f) (hg : Continuous g)\n  (hgf : Topology.IsQuotientMap (g ∘ f)) : Topology.IsQuotientMap g",
    "uses": [
     "TopologicalSpace",
     "Continuous",
@@ -234534,7 +234294,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Topology.IsQuotientMap.of_inverse.{u_1, u_2} {X : Type u_1} {Y : Type u_2} {f : X → Y} [TopologicalSpace X]\n  [TopologicalSpace Y] {g : Y → X} (hf : Continuous f) (hg : Continuous g) (h : Function.LeftInverse g f) :\n  Topology.IsQuotientMap g",
    "uses": [
     "TopologicalSpace",
     "Continuous",
@@ -234576,7 +234335,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Topology.IsQuotientMap.restrictPreimage_isOpen.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X]\n  [TopologicalSpace Y] {f : X → Y} (hf : Topology.IsQuotientMap f) {s : Set Y} (hs : IsOpen s) :\n  Topology.IsQuotientMap (s.restrictPreimage f)",
    "uses": [
     "TopologicalSpace",
     "Topology.IsQuotientMap",
@@ -234770,7 +234528,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Topology.isInducing_iff_nhds.{u_1, u_2} {X : Type u_1} {Y : Type u_2} {f : X → Y} [TopologicalSpace Y]\n  [TopologicalSpace X] : Topology.IsInducing f ↔ ∀ (x : X), nhds x = Filter.comap f (nhds (f x))",
    "uses": [
     "TopologicalSpace",
     "Iff",
@@ -234819,7 +234576,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Topology.isOpenEmbedding_iff_continuous_injective_isOpenMap.{u_1, u_2} {X : Type u_1} {Y : Type u_2} {f : X → Y}\n  [TopologicalSpace X] [TopologicalSpace Y] :\n  Topology.IsOpenEmbedding f ↔ Continuous f ∧ Function.Injective f ∧ IsOpenMap f",
    "uses": [
     "TopologicalSpace",
     "Iff",
@@ -234890,7 +234646,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Topology.isOpenEmbedding_iff_isEmbedding_isOpenMap.{u_1, u_2} {X : Type u_1} {Y : Type u_2} {f : X → Y}\n  [TopologicalSpace X] [TopologicalSpace Y] : Topology.IsOpenEmbedding f ↔ Topology.IsEmbedding f ∧ IsOpenMap f",
    "uses": [
     "TopologicalSpace",
     "Iff",
@@ -234942,7 +234697,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Topology.isQuotientMap_iff_isClosed.{u_1, u_2} {X : Type u_1} {Y : Type u_2} {f : X → Y} [TopologicalSpace X]\n  [TopologicalSpace Y] :\n  Topology.IsQuotientMap f ↔ Function.Surjective f ∧ ∀ (s : Set Y), IsClosed s ↔ IsClosed (f ⁻¹' s)",
    "uses": [
     "TopologicalSpace",
     "Iff",
@@ -238116,7 +237870,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Ultrafilter.clusterPt_iff.{u} {X : Type u} {x : X} [TopologicalSpace X] {f : Ultrafilter X} :\n  ClusterPt x ↑f ↔ ↑f ≤ nhds x",
    "uses": [
     "TopologicalSpace",
     "Ultrafilter",
@@ -241375,7 +241128,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "Units.ofNearby.{u_1} {R : Type u_1} [NormedRing R] [HasSummableGeomSeries R] (x : Rˣ) (y : R)\n  (h : ‖y - ↑x‖ < ‖↑x⁻¹‖⁻¹) : Rˣ",
    "uses": [
     "NormedRing",
     "HasSummableGeomSeries",
@@ -241529,7 +241281,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "Units.oneSub.{u_2} {R : Type u_2} [NormedRing R] [HasSummableGeomSeries R] (t : R) (h : ‖t‖ < 1) : Rˣ",
    "uses": [
     "NormedRing",
     "HasSummableGeomSeries",
@@ -252598,7 +252349,6 @@
   "closure": {
    "axioms": [],
    "lean_kind": "def",
-   "signature": "closure.{u} {X : Type u} [TopologicalSpace X] (s : Set X) : Set X",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -252621,7 +252371,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "closure.mono.{u_1} {α : Type u_1} {t₁ t₂ : TopologicalSpace α} {s : Set α} (h : t₁ ≤ t₂) : closure s ⊆ closure s",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -252662,7 +252411,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "closure_closure.{u} {X : Type u} [TopologicalSpace X] {s : Set X} : closure (closure s) = closure s",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -252694,7 +252442,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "closure_compl.{u} {X : Type u} [TopologicalSpace X] {s : Set X} : closure sᶜ = (interior s)ᶜ",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -253164,7 +252911,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "closure_discrete.{u_1} {α : Type u_1} [TopologicalSpace α] [DiscreteTopology α] (s : Set α) : closure s = s",
    "uses": [
     "TopologicalSpace",
     "DiscreteTopology",
@@ -253203,7 +252949,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "closure_empty.{u} {X : Type u} [TopologicalSpace X] : closure ∅ = ∅",
    "uses": [
     "TopologicalSpace",
     "Eq",
@@ -253236,7 +252981,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "closure_eq_iff_isClosed.{u} {X : Type u} [TopologicalSpace X] {s : Set X} : closure s = s ↔ IsClosed s",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -253270,7 +253014,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "closure_eq_interior_union_frontier.{u} {X : Type u} [TopologicalSpace X] (s : Set X) :\n  closure s = interior s ∪ frontier s",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -253306,7 +253049,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "closure_indiscrete.{u_1} {α : Type u_1} {t₂ : TopologicalSpace α} [IndiscreteTopology α] {s : Set α} (h : s.Nonempty) :\n  closure s = Set.univ",
    "uses": [
     "TopologicalSpace",
     "IndiscreteTopology",
@@ -253352,7 +253094,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "closure_minimal.{u} {X : Type u} [TopologicalSpace X] {s t : Set X} (h₁ : s ⊆ t) (h₂ : IsClosed t) : closure s ⊆ t",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -253379,7 +253120,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "closure_mono.{u} {X : Type u} [TopologicalSpace X] {s t : Set X} (h : s ⊆ t) : closure s ⊆ closure t",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -253414,7 +253154,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "closure_pi_set.{u_3, u_4} {ι : Type u_3} {α : ι → Type u_4} [(i : ι) → TopologicalSpace (α i)] (I : Set ι)\n  (s : (i : ι) → Set (α i)) : closure (I.pi s) = I.pi fun i => closure (s i)",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -253477,7 +253216,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "closure_prod_eq.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] {s : Set X} {t : Set Y} :\n  closure (s ×ˢ t) = closure s ×ˢ closure t",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -253675,7 +253413,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "closure_subtype.{u} {X : Type u} [TopologicalSpace X] {p : X → Prop} {x : { a // p a }} {s : Set { a // p a }} :\n  x ∈ closure s ↔ ↑x ∈ closure (Subtype.val '' s)",
    "uses": [
     "TopologicalSpace",
     "Subtype",
@@ -253722,7 +253459,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "closure_union.{u} {X : Type u} [TopologicalSpace X] {s t : Set X} : closure (s ∪ t) = closure s ∪ closure t",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -253790,7 +253526,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "closure_univ.{u} {X : Type u} [TopologicalSpace X] : closure Set.univ = Set.univ",
    "uses": [
     "TopologicalSpace",
     "Eq",
@@ -253822,7 +253557,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "clusterPt_iff_forall_mem_closure.{u} {X : Type u} [TopologicalSpace X] {x : X} {F : Filter X} :\n  ClusterPt x F ↔ ∀ s ∈ F, x ∈ closure s",
    "uses": [
     "TopologicalSpace",
     "Filter",
@@ -253866,7 +253600,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "clusterPt_iff_nonempty.{u} {X : Type u} [TopologicalSpace X] {x : X} {F : Filter X} :\n  ClusterPt x F ↔ ∀ ⦃U : Set X⦄, U ∈ nhds x → ∀ ⦃V : Set X⦄, V ∈ F → (U ∩ V).Nonempty",
    "uses": [
     "TopologicalSpace",
     "Filter",
@@ -253901,7 +253634,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "clusterPt_iff_ultrafilter.{u} {X : Type u} {x : X} [TopologicalSpace X] {f : Filter X} :\n  ClusterPt x f ↔ ∃ u, ↑u ≤ f ∧ ↑u ≤ nhds x",
    "uses": [
     "TopologicalSpace",
     "Filter",
@@ -254066,7 +253798,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "coinduced_compose.{u_1, u_2, u_3} {α : Type u_1} {β : Type u_2} {γ : Type u_3} [tα : TopologicalSpace α] {f : α → β}\n  {g : β → γ} : TopologicalSpace.coinduced g (TopologicalSpace.coinduced f tα) = TopologicalSpace.coinduced (g ∘ f) tα",
    "uses": [
     "TopologicalSpace",
     "Eq",
@@ -254096,7 +253827,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "coinduced_le_iff_le_induced.{u_1, u_2} {α : Type u_1} {β : Type u_2} {f : α → β} {tα : TopologicalSpace α}\n  {tβ : TopologicalSpace β} : TopologicalSpace.coinduced f tα ≤ tβ ↔ tα ≤ TopologicalSpace.induced f tβ",
    "uses": [
     "TopologicalSpace",
     "Iff",
@@ -254134,7 +253864,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "compactOperator.{u_1, u_2, u_3, u_5} {R₁ : Type u_1} {R₄ : Type u_2} [Semiring R₁] [CommSemiring R₄] (σ₁₄ : R₁ →+* R₄)\n  (M₁ : Type u_3) (M₄ : Type u_5) [TopologicalSpace M₁] [AddCommMonoid M₁] [TopologicalSpace M₄] [AddCommGroup M₄]\n  [_root_.Module R₁ M₁] [_root_.Module R₄ M₄] [ContinuousConstSMul R₄ M₄] [IsTopologicalAddGroup M₄] :\n  Submodule R₄ (M₁ →SL[σ₁₄] M₄)",
    "uses": [
     "Semiring",
     "CommSemiring",
@@ -254646,7 +254375,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "continuousAt_const.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [TopologicalSpace X] [TopologicalSpace Y] {x : X} {y : Y} :\n  ContinuousAt (fun x => y) x",
    "uses": [
     "TopologicalSpace",
     "ContinuousAt",
@@ -254676,7 +254404,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "continuousAt_def.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [TopologicalSpace X] [TopologicalSpace Y] {f : X → Y}\n  {x : X} : ContinuousAt f x ↔ ∀ A ∈ nhds (f x), f ⁻¹' A ∈ nhds x",
    "uses": [
     "TopologicalSpace",
     "Iff",
@@ -254707,7 +254434,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "continuousAt_id.{u_1} {X : Type u_1} [TopologicalSpace X] {x : X} : ContinuousAt id x",
    "uses": [
     "TopologicalSpace",
     "ContinuousAt",
@@ -254744,7 +254470,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "continuousAt_iff_ultrafilter.{u, v} {X : Type u} {Y : Type v} {x : X} [TopologicalSpace X] [TopologicalSpace Y]\n  {f : X → Y} : ContinuousAt f x ↔ ∀ (g : Ultrafilter X), ↑g ≤ nhds x → Filter.Tendsto f (↑g) (nhds (f x))",
    "uses": [
     "TopologicalSpace",
     "Iff",
@@ -254794,7 +254519,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "continuousAt_pi.{u, u_2, u_3} {X : Type u} {ι : Type u_2} {A : ι → Type u_3} [TopologicalSpace X]\n  [T : (i : ι) → TopologicalSpace (A i)] {f : X → (i : ι) → A i} {x : X} :\n  ContinuousAt f x ↔ ∀ (i : ι), ContinuousAt (fun y => f y i) x",
    "uses": [
     "TopologicalSpace",
     "Iff",
@@ -254841,7 +254565,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "continuousOn_iff'.{u_1, u_2} {α : Type u_1} {β : Type u_2} [TopologicalSpace α] [TopologicalSpace β] {f : α → β}\n  {s : Set α} : ContinuousOn f s ↔ ∀ (t : Set β), IsOpen t → ∃ u, IsOpen u ∧ f ⁻¹' t ∩ s = u ∩ s",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -254934,7 +254657,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "continuousOn_iff_continuous_domRestrict.{u_1, u_2} {α : Type u_1} {β : Type u_2} [TopologicalSpace α]\n  [TopologicalSpace β] {f : α → β} {s : Set α} : ContinuousOn f s ↔ Continuous (s.domRestrict f)",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -255006,7 +254728,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "continuousOn_iff_isClosed.{u_1, u_2} {α : Type u_1} {β : Type u_2} [TopologicalSpace α] [TopologicalSpace β] {f : α → β}\n  {s : Set α} : ContinuousOn f s ↔ ∀ (t : Set β), IsClosed t → ∃ u, IsClosed u ∧ f ⁻¹' t ∩ s = u ∩ s",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -255100,7 +254821,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "continuousOn_union_iff_of_isClosed.{u_1, u_2} {α : Type u_1} {β : Type u_2} [TopologicalSpace α] [TopologicalSpace β]\n  {s t : Set α} {f : α → β} (hs : IsClosed s) (ht : IsClosed t) :\n  ContinuousOn f (s ∪ t) ↔ ContinuousOn f s ∧ ContinuousOn f t",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -255159,7 +254879,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "continuousOn_univ.{u_1, u_2} {α : Type u_1} {β : Type u_2} [TopologicalSpace α] [TopologicalSpace β] {f : α → β} :\n  ContinuousOn f Set.univ ↔ Continuous f",
    "uses": [
     "TopologicalSpace",
     "Iff",
@@ -255228,7 +254947,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "continuousWithinAt_iff_continuousAt.{u_1, u_2} {α : Type u_1} {β : Type u_2} [TopologicalSpace α] [TopologicalSpace β]\n  {f : α → β} {s : Set α} {x : α} (h : s ∈ nhds x) : ContinuousWithinAt f s x ↔ ContinuousAt f x",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -255277,7 +254995,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "continuous_apply.{u_2, u_3} {ι : Type u_2} {A : ι → Type u_3} [T : (i : ι) → TopologicalSpace (A i)] (i : ι) :\n  Continuous fun p => p i",
    "uses": [
     "TopologicalSpace",
     "Continuous",
@@ -255319,7 +255036,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "continuous_bot.{u, v} {α : Type u} {β : Type v} {f : α → β} {t : TopologicalSpace β} : Continuous f",
    "uses": [
     "TopologicalSpace",
     "Continuous",
@@ -255370,7 +255086,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "continuous_coinduced_dom.{u, v, u_1} {α : Type u} {β : Type v} {γ : Type u_1} {f : α → β} {g : β → γ}\n  {t₁ : TopologicalSpace α} {t₂ : TopologicalSpace γ} : Continuous g ↔ Continuous (g ∘ f)",
    "uses": [
     "TopologicalSpace",
     "Iff",
@@ -255413,7 +255128,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "continuous_coinduced_rng.{u, v} {α : Type u} {β : Type v} {f : α → β} {t : TopologicalSpace α} : Continuous f",
    "uses": [
     "TopologicalSpace",
     "Continuous",
@@ -255448,7 +255162,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "continuous_const.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [TopologicalSpace X] [TopologicalSpace Y] {y : Y} :\n  Continuous fun x => y",
    "uses": [
     "TopologicalSpace",
     "Continuous",
@@ -255492,7 +255205,6 @@
   "continuous_def": {
    "axioms": [],
    "lean_kind": "theorem",
-   "signature": "continuous_def.{u_1, u_2} {X : Type u_1} {Y : Type u_2} {x✝ : TopologicalSpace X} {x✝¹ : TopologicalSpace Y}\n  {f : X → Y} : Continuous f ↔ ∀ (s : Set Y), IsOpen s → IsOpen (f ⁻¹' s)",
    "uses": [
     "TopologicalSpace",
     "Iff",
@@ -255515,7 +255227,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "continuous_discrete_rng.{u_2, u_3} {β : Type u_2} {α : Type u_3} [TopologicalSpace α] [TopologicalSpace β]\n  [DiscreteTopology β] {f : α → β} : Continuous f ↔ ∀ (b : β), IsOpen (f ⁻¹' {b})",
    "uses": [
     "TopologicalSpace",
     "DiscreteTopology",
@@ -255566,7 +255277,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "continuous_fst.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] : Continuous Prod.fst",
    "uses": [
     "TopologicalSpace",
     "Continuous",
@@ -255615,7 +255325,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "continuous_iInf_rng.{u, v, u_2} {α : Type u} {β : Type v} {f : α → β} {ι : Sort u_2} {t₁ : TopologicalSpace α}\n  {t₂ : ι → TopologicalSpace β} : Continuous f ↔ ∀ (i : ι), Continuous f",
    "uses": [
     "TopologicalSpace",
     "Iff",
@@ -255668,7 +255377,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "continuous_iSup_dom.{u, v, u_2} {α : Type u} {β : Type v} {f : α → β} {ι : Sort u_2} {t₁ : ι → TopologicalSpace α}\n  {t₂ : TopologicalSpace β} : Continuous f ↔ ∀ (i : ι), Continuous f",
    "uses": [
     "TopologicalSpace",
     "Iff",
@@ -255720,7 +255428,6 @@
   "continuous_id": {
    "axioms": [],
    "lean_kind": "theorem",
-   "signature": "continuous_id.{u_1} {X : Type u_1} [TopologicalSpace X] : Continuous id",
    "uses": [
     "TopologicalSpace",
     "Continuous",
@@ -255744,7 +255451,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "continuous_id_iff_le.{u} {α : Type u} {t t' : TopologicalSpace α} : Continuous id ↔ t ≤ t'",
    "uses": [
     "TopologicalSpace",
     "Iff",
@@ -255771,7 +255477,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "continuous_iff_coinduced_le.{u, v} {α : Type u} {β : Type v} {f : α → β} {t₁ : TopologicalSpace α}\n  {t₂ : TopologicalSpace β} : Continuous f ↔ TopologicalSpace.coinduced f t₁ ≤ t₂",
    "uses": [
     "TopologicalSpace",
     "Iff",
@@ -255804,7 +255509,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "continuous_iff_continuousAt.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [TopologicalSpace X] [TopologicalSpace Y]\n  {f : X → Y} : Continuous f ↔ ∀ (x : X), ContinuousAt f x",
    "uses": [
     "TopologicalSpace",
     "Iff",
@@ -255861,7 +255565,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "continuous_iff_image_closure_subset_closure_image.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [TopologicalSpace X]\n  [TopologicalSpace Y] {f : X → Y} : Continuous f ↔ ∀ (s : Set X), f '' closure s ⊆ closure (f '' s)",
    "uses": [
     "TopologicalSpace",
     "Iff",
@@ -255942,7 +255645,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "continuous_iff_isClosed.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [TopologicalSpace X] [TopologicalSpace Y] {f : X → Y} :\n  Continuous f ↔ ∀ (s : Set Y), IsClosed s → IsClosed (f ⁻¹' s)",
    "uses": [
     "TopologicalSpace",
     "Iff",
@@ -255984,7 +255686,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "continuous_iff_le_induced.{u, v} {α : Type u} {β : Type v} {f : α → β} {t₁ : TopologicalSpace α}\n  {t₂ : TopologicalSpace β} : Continuous f ↔ t₁ ≤ TopologicalSpace.induced f t₂",
    "uses": [
     "TopologicalSpace",
     "Iff",
@@ -256024,7 +255725,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "continuous_iff_ultrafilter.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] {f : X → Y} :\n  Continuous f ↔ ∀ (x : X) (g : Ultrafilter X), ↑g ≤ nhds x → Filter.Tendsto f (↑g) (nhds (f x))",
    "uses": [
     "TopologicalSpace",
     "Iff",
@@ -256099,7 +255799,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "continuous_induced_dom.{u, v} {α : Type u} {β : Type v} {f : α → β} {t : TopologicalSpace β} : Continuous f",
    "uses": [
     "TopologicalSpace",
     "Continuous",
@@ -256138,7 +255837,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "continuous_induced_rng.{u, v, u_1} {α : Type u} {β : Type v} {γ : Type u_1} {f : α → β} {g : γ → α}\n  {t₂ : TopologicalSpace β} {t₁ : TopologicalSpace γ} : Continuous g ↔ Continuous (f ∘ g)",
    "uses": [
     "TopologicalSpace",
     "Iff",
@@ -256184,7 +255882,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "continuous_le_dom.{u, v} {α : Type u} {β : Type v} {f : α → β} {t₁ t₂ : TopologicalSpace α} {t₃ : TopologicalSpace β}\n  (h₁ : t₂ ≤ t₁) (h₂ : Continuous f) : Continuous f",
    "uses": [
     "TopologicalSpace",
     "LE.le",
@@ -256227,7 +255924,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "continuous_le_rng.{u, v} {α : Type u} {β : Type v} {f : α → β} {t₁ : TopologicalSpace α} {t₂ t₃ : TopologicalSpace β}\n  (h₁ : t₂ ≤ t₃) (h₂ : Continuous f) : Continuous f",
    "uses": [
     "TopologicalSpace",
     "LE.le",
@@ -256368,7 +256064,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "continuous_of_cover_nhds.{u_1, u_2, u_5} {α : Type u_1} {β : Type u_2} [TopologicalSpace α] [TopologicalSpace β]\n  {f : α → β} {ι : Sort u_5} {s : ι → Set α} (hs : ∀ (x : α), ∃ i, s i ∈ nhds x)\n  (hf : ∀ (i : ι), ContinuousOn f (s i)) : Continuous f",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -256435,7 +256130,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "continuous_of_discreteTopology.{u_1, u_2} {α : Type u_1} [TopologicalSpace α] [DiscreteTopology α] {β : Type u_2}\n  [TopologicalSpace β] {f : α → β} : Continuous f",
    "uses": [
     "TopologicalSpace",
     "DiscreteTopology",
@@ -256473,7 +256167,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "continuous_of_indiscreteTopology.{u_1, u_2} {α : Type u_1} {t₂ : TopologicalSpace α} {β : Type u_2} [TopologicalSpace β]\n  [IndiscreteTopology β] {f : α → β} : Continuous f",
    "uses": [
     "TopologicalSpace",
     "IndiscreteTopology",
@@ -256525,7 +256218,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "continuous_pi_iff.{u, u_2, u_3} {X : Type u} {ι : Type u_2} {A : ι → Type u_3} [TopologicalSpace X]\n  [T : (i : ι) → TopologicalSpace (A i)] {f : X → (i : ι) → A i} : Continuous f ↔ ∀ (i : ι), Continuous fun a => f a i",
    "uses": [
     "TopologicalSpace",
     "Iff",
@@ -256581,7 +256273,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "continuous_prodMk.{u, v, u_2} {X : Type u} {Y : Type v} {Z : Type u_2} [TopologicalSpace X] [TopologicalSpace Y]\n  [TopologicalSpace Z] {f : X → Y} {g : X → Z} : (Continuous fun x => (f x, g x)) ↔ Continuous f ∧ Continuous g",
    "uses": [
     "TopologicalSpace",
     "Iff",
@@ -256637,7 +256328,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "continuous_sigma_iff.{u, u_2, u_4} {X : Type u} {ι : Type u_2} {σ : ι → Type u_4} [(i : ι) → TopologicalSpace (σ i)]\n  [TopologicalSpace X] {f : Sigma σ → X} : Continuous f ↔ ∀ (i : ι), Continuous fun a => f ⟨i, a⟩",
    "uses": [
     "TopologicalSpace",
     "Sigma",
@@ -256693,7 +256383,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "continuous_snd.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] : Continuous Prod.snd",
    "uses": [
     "TopologicalSpace",
     "Continuous",
@@ -256742,7 +256431,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "continuous_subtypeVal.{u} {X : Type u} [TopologicalSpace X] {p : X → Prop} : Continuous Subtype.val",
    "uses": [
     "TopologicalSpace",
     "Continuous",
@@ -256779,7 +256467,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "continuous_sum_dom.{u, v, u_2} {X : Type u} {Y : Type v} {Z : Type u_2} [TopologicalSpace X] [TopologicalSpace Y]\n  [TopologicalSpace Z] {f : X ⊕ Y → Z} : Continuous f ↔ Continuous (f ∘ Sum.inl) ∧ Continuous (f ∘ Sum.inr)",
    "uses": [
     "TopologicalSpace",
     "Sum",
@@ -256833,7 +256520,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "continuous_top.{u, v} {α : Type u} {β : Type v} {f : α → β} {t : TopologicalSpace α} : Continuous f",
    "uses": [
     "TopologicalSpace",
     "Continuous",
@@ -257274,7 +256960,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "dense_discrete.{u_1} {α : Type u_1} [TopologicalSpace α] [DiscreteTopology α] {s : Set α} : Dense s ↔ s = Set.univ",
    "uses": [
     "TopologicalSpace",
     "DiscreteTopology",
@@ -257536,7 +257221,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "dense_iff_closure_eq.{u} {X : Type u} [TopologicalSpace X] {s : Set X} : Dense s ↔ closure s = Set.univ",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -257565,7 +257249,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "dense_iff_inter_open.{u} {X : Type u} [TopologicalSpace X] {s : Set X} :\n  Dense s ↔ ∀ (U : Set X), IsOpen U → U.Nonempty → (U ∩ s).Nonempty",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -257606,7 +257289,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "dense_indiscrete.{u_1} {α : Type u_1} {t₂ : TopologicalSpace α} [IndiscreteTopology α] {s : Set α} (h : s.Nonempty) :\n  Dense s",
    "uses": [
     "TopologicalSpace",
     "IndiscreteTopology",
@@ -257797,7 +257479,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "dense_pi.{u_3, u_4} {ι : Type u_3} {α : ι → Type u_4} [(i : ι) → TopologicalSpace (α i)] {s : (i : ι) → Set (α i)}\n  (I : Set ι) (hs : ∀ i ∈ I, Dense (s i)) : Dense (I.pi s)",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -258091,7 +257772,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "dense_univ.{u} {X : Type u} [TopologicalSpace X] : Dense Set.univ",
    "uses": [
     "TopologicalSpace",
     "Dense",
@@ -258117,7 +257797,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "discreteTopology_bot.{u_2} (α : Type u_2) : DiscreteTopology α",
    "uses": [
     "DiscreteTopology",
     "Bot.bot",
@@ -258156,7 +257835,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "discreteTopology_iff_isOpen_singleton.{u_1} {α : Type u_1} [TopologicalSpace α] :\n  DiscreteTopology α ↔ ∀ (a : α), IsOpen {a}",
    "uses": [
     "TopologicalSpace",
     "Iff",
@@ -258262,7 +257940,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "discreteTopology_iff_nhds.{u_1} {α : Type u_1} [TopologicalSpace α] : DiscreteTopology α ↔ ∀ (x : α), nhds x = pure x",
    "uses": [
     "TopologicalSpace",
     "Iff",
@@ -258528,7 +258205,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "disjoint_interior_frontier.{u} {X : Type u} [TopologicalSpace X] {s : Set X} : Disjoint (interior s) (frontier s)",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -258950,7 +258626,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "eventually_mem_nhds_iff.{u} {X : Type u} [TopologicalSpace X] {x : X} {s : Set X} :\n  (∀ᶠ (x' : X) in nhds x, s ∈ nhds x') ↔ s ∈ nhds x",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -259504,7 +259179,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "exists_dual_vector.{u, v} (𝕜 : Type v) [RCLike 𝕜] {E : Type u} [SeminormedAddCommGroup E] [NormedSpace 𝕜 E] (x : E)\n  (h : ‖x‖ ≠ 0) : ∃ g, ‖g‖ = 1 ∧ g x = ↑‖x‖",
    "uses": [
     "RCLike",
     "SeminormedAddCommGroup",
@@ -259749,7 +259423,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "exists_dual_vector''.{u, v} (𝕜 : Type v) [RCLike 𝕜] {E : Type u} [SeminormedAddCommGroup E] [NormedSpace 𝕜 E] (x : E) :\n  ∃ g, ‖g‖ ≤ 1 ∧ g x = ↑‖x‖",
    "uses": [
     "RCLike",
     "SeminormedAddCommGroup",
@@ -260968,7 +260641,6 @@
   "frontier": {
    "axioms": [],
    "lean_kind": "def",
-   "signature": "frontier.{u} {X : Type u} [TopologicalSpace X] (s : Set X) : Set X",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -260992,7 +260664,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "frontier_compl.{u} {X : Type u} [TopologicalSpace X] (s : Set X) : frontier sᶜ = frontier s",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -261035,7 +260706,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "frontier_eq_closure_inter_closure.{u} {X : Type u} [TopologicalSpace X] {s : Set X} :\n  frontier s = closure s ∩ closure sᶜ",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -261076,7 +260746,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "frontier_eq_inter_compl_interior.{u} {X : Type u} [TopologicalSpace X] {s : Set X} :\n  frontier s = (interior s)ᶜ ∩ (interior sᶜ)ᶜ",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -261121,7 +260790,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "frontier_subset_iff_isClosed.{u} {X : Type u} [TopologicalSpace X] {s : Set X} : frontier s ⊆ s ↔ IsClosed s",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -261767,7 +261435,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "generateFrom_iUnion_isOpen.{u, v} {α : Type u} {ι : Sort v} (f : ι → TopologicalSpace α) :\n  TopologicalSpace.generateFrom (⋃ i, {s | IsOpen s}) = ⨅ i, f i",
    "uses": [
     "TopologicalSpace",
     "Eq",
@@ -261818,7 +261485,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "geom_series_eq_inverse.{u_2} {R : Type u_2} [NormedRing R] [HasSummableGeomSeries R] (x : R) (h : ‖x‖ < 1) :\n  ∑' (i : ℕ), x ^ i = Ring.inverse (1 - x)",
    "uses": [
     "NormedRing",
     "HasSummableGeomSeries",
@@ -262587,7 +262253,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "induced_compose.{u_1, u_2, u_3} {α : Type u_1} {β : Type u_2} {γ : Type u_3} {tγ : TopologicalSpace γ} {f : α → β}\n  {g : β → γ} : TopologicalSpace.induced f (TopologicalSpace.induced g tγ) = TopologicalSpace.induced (g ∘ f) tγ",
    "uses": [
     "TopologicalSpace",
     "Eq",
@@ -262620,7 +262285,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "inducing_iInf_to_pi.{u_2, u_3, u_6} {ι : Type u_2} {A : ι → Type u_3} [T : (i : ι) → TopologicalSpace (A i)]\n  {X : Type u_6} (f : (i : ι) → X → A i) : Topology.IsInducing fun x i => f i x",
    "uses": [
     "TopologicalSpace",
     "Topology.IsInducing",
@@ -262786,7 +262450,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "instTopologicalSpaceProd.{u, v} {X : Type u} {Y : Type v} [t₁ : TopologicalSpace X] [t₂ : TopologicalSpace Y] :\n  TopologicalSpace (X × Y)",
    "uses": [
     "TopologicalSpace",
     "Prod",
@@ -262823,7 +262486,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "instTopologicalSpaceQuotient.{u} {X : Type u} {s : Setoid X} [t : TopologicalSpace X] : TopologicalSpace (Quotient s)",
    "uses": [
     "Setoid",
     "TopologicalSpace",
@@ -262849,7 +262511,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "instTopologicalSpaceSigma.{v, u_2} {ι : Type u_2} {X : ι → Type v} [t₂ : (i : ι) → TopologicalSpace (X i)] :\n  TopologicalSpace (Sigma X)",
    "uses": [
     "TopologicalSpace",
     "Sigma",
@@ -262885,7 +262546,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "instTopologicalSpaceSubtype.{u_1} {X : Type u_1} {p : X → Prop} [t : TopologicalSpace X] : TopologicalSpace (Subtype p)",
    "uses": [
     "TopologicalSpace",
     "Subtype",
@@ -262910,7 +262570,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "instTopologicalSpaceSum.{u, v} {X : Type u} {Y : Type v} [t₁ : TopologicalSpace X] [t₂ : TopologicalSpace Y] :\n  TopologicalSpace (X ⊕ Y)",
    "uses": [
     "TopologicalSpace",
     "Sum",
@@ -262986,7 +262645,6 @@
   "interior": {
    "axioms": [],
    "lean_kind": "def",
-   "signature": "interior.{u} {X : Type u} [TopologicalSpace X] (s : Set X) : Set X",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -263067,7 +262725,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "interior_compl.{u} {X : Type u} [TopologicalSpace X] {s : Set X} : interior sᶜ = (closure s)ᶜ",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -263103,7 +262760,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "interior_empty.{u} {X : Type u} [TopologicalSpace X] : interior ∅ = ∅",
    "uses": [
     "TopologicalSpace",
     "Eq",
@@ -263134,7 +262790,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "interior_eq_empty_iff_dense_compl.{u} {X : Type u} [TopologicalSpace X] {s : Set X} : interior s = ∅ ↔ Dense sᶜ",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -263177,7 +262832,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "interior_eq_iff_isOpen.{u} {X : Type u} [TopologicalSpace X] {s : Set X} : interior s = s ↔ IsOpen s",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -263306,7 +262960,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "interior_inter.{u} {X : Type u} [TopologicalSpace X] {s t : Set X} : interior (s ∩ t) = interior s ∩ interior t",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -263355,7 +263008,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "interior_interior.{u} {X : Type u} [TopologicalSpace X] {s : Set X} : interior (interior s) = interior s",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -263384,7 +263036,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "interior_maximal.{u} {X : Type u} [TopologicalSpace X] {s t : Set X} (h₁ : t ⊆ s) (h₂ : IsOpen t) : t ⊆ interior s",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -263410,7 +263061,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "interior_mono.{u} {X : Type u} [TopologicalSpace X] {s t : Set X} (h : s ⊆ t) : interior s ⊆ interior t",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -263512,7 +263162,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "interior_subset.{u} {X : Type u} [TopologicalSpace X] {s : Set X} : interior s ⊆ s",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -263539,7 +263188,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "interior_univ.{u} {X : Type u} [TopologicalSpace X] : interior Set.univ = Set.univ",
    "uses": [
     "TopologicalSpace",
     "Eq",
@@ -263568,7 +263216,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isClopen_empty.{u} {X : Type u} [TopologicalSpace X] : IsClopen ∅",
    "uses": [
     "TopologicalSpace",
     "IsClopen",
@@ -263600,7 +263247,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isClopen_univ.{u} {X : Type u} [TopologicalSpace X] : IsClopen Set.univ",
    "uses": [
     "TopologicalSpace",
     "IsClopen",
@@ -263630,7 +263276,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isClosedMap_iff_closure_image.{u_1, u_2} {X : Type u_1} {Y : Type u_2} {f : X → Y} [TopologicalSpace X]\n  [TopologicalSpace Y] : IsClosedMap f ↔ ∀ (s : Set X), closure (f '' s) ⊆ f '' closure s",
    "uses": [
     "TopologicalSpace",
     "Iff",
@@ -263833,7 +263478,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isClosed_closure.{u} {X : Type u} [TopologicalSpace X] {s : Set X} : IsClosed (closure s)",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -263865,7 +263509,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isClosed_coinduced.{u_1, u_2} {α : Type u_1} {β : Type u_2} {t : TopologicalSpace α} {s : Set β} {f : α → β} :\n  IsClosed s ↔ IsClosed (f ⁻¹' s)",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -263905,7 +263548,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isClosed_discrete.{u_1} {α : Type u_1} [TopologicalSpace α] [DiscreteTopology α] (s : Set α) : IsClosed s",
    "uses": [
     "TopologicalSpace",
     "DiscreteTopology",
@@ -263940,7 +263582,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isClosed_empty.{u} {X : Type u} [TopologicalSpace X] : IsClosed ∅",
    "uses": [
     "TopologicalSpace",
     "IsClosed",
@@ -264034,7 +263675,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isClosed_frontier.{u} {X : Type u} [TopologicalSpace X] {s : Set X} : IsClosed (frontier s)",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -264078,7 +263718,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isClosed_iInter.{u, v} {X : Type u} {ι : Sort v} [TopologicalSpace X] {f : ι → Set X} (h : ∀ (i : ι), IsClosed (f i)) :\n  IsClosed (⋂ i, f i)",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -264110,7 +263749,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isClosed_iSup_iff.{u, v} {α : Type u} {ι : Sort v} {t : ι → TopologicalSpace α} {s : Set α} :\n  IsClosed s ↔ ∀ (i : ι), IsClosed s",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -264160,7 +263798,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isClosed_iff_ultrafilter.{u} {X : Type u} {s : Set X} [TopologicalSpace X] :\n  IsClosed s ↔ ∀ (x : X) (u : Ultrafilter X), ↑u ≤ nhds x → s ∈ u → x ∈ s",
    "uses": [
     "Set",
     "TopologicalSpace",
@@ -264244,7 +263881,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isClosed_induced_iff.{u_1, u_2} {α : Type u_1} {β : Type u_2} [t : TopologicalSpace β] {s : Set α} {f : α → β} :\n  IsClosed s ↔ ∃ t_1, IsClosed t_1 ∧ f ⁻¹' t_1 = s",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -264569,7 +264205,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isClosed_sInter.{u} {X : Type u} [TopologicalSpace X] {s : Set (Set X)} : (∀ t ∈ s, IsClosed t) → IsClosed (⋂₀ s)",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -264612,7 +264247,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isClosed_setOfPred_clusterPt.{u} {X : Type u} [TopologicalSpace X] {f : Filter X} : IsClosed {x | ClusterPt x f}",
    "uses": [
     "TopologicalSpace",
     "Filter",
@@ -264670,7 +264304,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isClosed_setOfPred_isCompactOperator.{u_1, u_2, u_3, u_4} {𝕜₁ : Type u_1} {𝕜₂ : Type u_2} [NontriviallyNormedField 𝕜₁]\n  [NormedField 𝕜₂] {σ₁₂ : 𝕜₁ →+* 𝕜₂} {M₁ : Type u_3} {M₂ : Type u_4} [SeminormedAddCommGroup M₁] [AddCommGroup M₂]\n  [NormedSpace 𝕜₁ M₁] [_root_.Module 𝕜₂ M₂] [UniformSpace M₂] [IsUniformAddGroup M₂] [ContinuousConstSMul 𝕜₂ M₂]\n  [T2Space M₂] [CompleteSpace M₂] : IsClosed {f | IsCompactOperator ⇑f}",
    "uses": [
     "NontriviallyNormedField",
     "NormedField",
@@ -264890,7 +264523,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isClosed_set_pi.{u_2, u_3} {ι : Type u_2} {A : ι → Type u_3} [T : (i : ι) → TopologicalSpace (A i)] {i : Set ι}\n  {s : (a : ι) → Set (A a)} (hs : ∀ a ∈ i, IsClosed (s a)) : IsClosed (i.pi s)",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -264950,7 +264582,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isClosed_sigma_iff.{u_2, u_4} {ι : Type u_2} {σ : ι → Type u_4} [(i : ι) → TopologicalSpace (σ i)] {s : Set (Sigma σ)} :\n  IsClosed s ↔ ∀ (i : ι), IsClosed (Sigma.mk i ⁻¹' s)",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -264999,7 +264630,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isClosed_sum_iff.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] {s : Set (X ⊕ Y)} :\n  IsClosed s ↔ IsClosed (Sum.inl ⁻¹' s) ∧ IsClosed (Sum.inr ⁻¹' s)",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -265047,7 +264677,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isClosed_univ.{u} {X : Type u} [TopologicalSpace X] : IsClosed Set.univ",
    "uses": [
     "TopologicalSpace",
     "IsClosed",
@@ -265137,7 +264766,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isCompactOperator_id_iff_finiteDimensional.{u_1, u_2} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] [CompleteSpace 𝕜]\n  {E : Type u_2} [AddCommGroup E] [_root_.Module 𝕜 E] [TopologicalSpace E] [T2Space E] [IsTopologicalAddGroup E]\n  [ContinuousSMul 𝕜 E] [LocallyCompactSpace 𝕜] : IsCompactOperator id ↔ FiniteDimensional 𝕜 E",
    "uses": [
     "NontriviallyNormedField",
     "CompleteSpace",
@@ -265565,7 +265193,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isCompactOperator_iff_isCompact_closure_image_ball.{u_1, u_2, u_3, u_4} {𝕜₁ : Type u_1} {𝕜₂ : Type u_2}\n  [NontriviallyNormedField 𝕜₁] [SeminormedRing 𝕜₂] {σ₁₂ : 𝕜₁ →+* 𝕜₂} {M₁ : Type u_3} {M₂ : Type u_4}\n  [SeminormedAddCommGroup M₁] [TopologicalSpace M₂] [AddCommMonoid M₂] [NormedSpace 𝕜₁ M₁] [_root_.Module 𝕜₂ M₂]\n  [ContinuousConstSMul 𝕜₂ M₂] [T2Space M₂] (f : M₁ →ₛₗ[σ₁₂] M₂) {r : ℝ} (hr : 0 < r) :\n  IsCompactOperator ⇑f ↔ IsCompact (closure (⇑f '' Metric.ball 0 r))",
    "uses": [
     "NontriviallyNormedField",
     "SeminormedRing",
@@ -265898,7 +265525,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isEmbedding_graph.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] {f : X → Y}\n  (hf : Continuous f) : Topology.IsEmbedding fun x => (x, f x)",
    "uses": [
     "TopologicalSpace",
     "Continuous",
@@ -265951,7 +265577,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isEmbedding_prodMkLeft.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] (y : Y) :\n  Topology.IsEmbedding fun x => (x, y)",
    "uses": [
     "TopologicalSpace",
     "Topology.IsEmbedding",
@@ -266021,7 +265646,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isEmbedding_prodMkRight.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] (x : X) :\n  Topology.IsEmbedding (Prod.mk x)",
    "uses": [
     "TopologicalSpace",
     "Topology.IsEmbedding",
@@ -266256,7 +265880,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isHomeomorph_iff_continuous_isClosedMap_bijective.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [TopologicalSpace X]\n  [TopologicalSpace Y] {f : X → Y} : IsHomeomorph f ↔ Continuous f ∧ IsClosedMap f ∧ Function.Bijective f",
    "uses": [
     "TopologicalSpace",
     "Iff",
@@ -266320,7 +265943,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isHomeomorph_iff_exists_inverse.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [TopologicalSpace X] [TopologicalSpace Y]\n  {f : X → Y} : IsHomeomorph f ↔ Continuous f ∧ ∃ g, Function.LeftInverse g f ∧ Function.RightInverse g f ∧ Continuous g",
    "uses": [
     "TopologicalSpace",
     "Iff",
@@ -266382,7 +266004,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isHomeomorph_iff_isEmbedding_surjective.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [TopologicalSpace X]\n  [TopologicalSpace Y] {f : X → Y} : IsHomeomorph f ↔ Topology.IsEmbedding f ∧ Function.Surjective f",
    "uses": [
     "TopologicalSpace",
     "Iff",
@@ -266471,7 +266092,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isHomeomorph_iff_isQuotientMap_injective.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [TopologicalSpace X]\n  [TopologicalSpace Y] {f : X → Y} : IsHomeomorph f ↔ Topology.IsQuotientMap f ∧ Function.Injective f",
    "uses": [
     "TopologicalSpace",
     "Iff",
@@ -266753,7 +266373,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isLocallyClosed_tfae.{u_1} {X : Type u_1} [TopologicalSpace X] (s : Set X) :\n  [IsLocallyClosed s, ∀ x ∈ s, IsLocallyClosedAt s x, ∀ x ∈ coborder s, IsLocallyClosedAt s x, IsOpen (coborder s),\n      ∃ U, IsOpen U ∧ s = U ∩ closure s, IsOpen (Subtype.val ⁻¹' s)].TFAE",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -267388,7 +267007,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isOpenMap_eval.{u_1, u_2} {ι : Type u_1} {X : ι → Type u_2} [(i : ι) → TopologicalSpace (X i)] (i : ι) :\n  IsOpenMap (Function.eval i)",
    "uses": [
     "TopologicalSpace",
     "IsOpenMap",
@@ -267492,7 +267110,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isOpenMap_fst.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] : IsOpenMap Prod.fst",
    "uses": [
     "TopologicalSpace",
     "IsOpenMap",
@@ -267573,7 +267190,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isOpenMap_iff_image_interior.{u_1, u_2} {X : Type u_1} {Y : Type u_2} {f : X → Y} [TopologicalSpace X]\n  [TopologicalSpace Y] : IsOpenMap f ↔ ∀ (s : Set X), f '' interior s ⊆ interior (f '' s)",
    "uses": [
     "TopologicalSpace",
     "Iff",
@@ -267614,7 +267230,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isOpenMap_iff_nhds_le.{u_1, u_2} {X : Type u_1} {Y : Type u_2} {f : X → Y} [TopologicalSpace X] [TopologicalSpace Y] :\n  IsOpenMap f ↔ ∀ (x : X), nhds (f x) ≤ Filter.map f (nhds x)",
    "uses": [
     "TopologicalSpace",
     "Iff",
@@ -267662,7 +267277,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isOpenMap_snd.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] : IsOpenMap Prod.snd",
    "uses": [
     "TopologicalSpace",
     "IsOpenMap",
@@ -267743,7 +267357,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isOpen_coinduced.{u_1, u_2} {α : Type u_1} {β : Type u_2} {t : TopologicalSpace α} {s : Set β} {f : α → β} :\n  IsOpen s ↔ IsOpen (f ⁻¹' s)",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -267767,7 +267380,6 @@
   "isOpen_compl_iff": {
    "axioms": [],
    "lean_kind": "theorem",
-   "signature": "isOpen_compl_iff.{u} {X : Type u} {s : Set X} [TopologicalSpace X] : IsOpen sᶜ ↔ IsClosed s",
    "uses": [
     "Set",
     "TopologicalSpace",
@@ -267791,7 +267403,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isOpen_discrete.{u_1} {α : Type u_1} [TopologicalSpace α] [DiscreteTopology α] (s : Set α) : IsOpen s",
    "uses": [
     "TopologicalSpace",
     "DiscreteTopology",
@@ -267835,7 +267446,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isOpen_empty.{u} {X : Type u} [TopologicalSpace X] : IsOpen ∅",
    "uses": [
     "TopologicalSpace",
     "IsOpen",
@@ -267867,7 +267477,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isOpen_iSup_iff.{u, v} {α : Type u} {ι : Sort v} {t : ι → TopologicalSpace α} {s : Set α} :\n  IsOpen s ↔ ∀ (i : ι), IsOpen s",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -267911,7 +267520,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isOpen_iUnion.{u, v} {X : Type u} {ι : Sort v} [TopologicalSpace X] {f : ι → Set X} (h : ∀ (i : ι), IsOpen (f i)) :\n  IsOpen (⋃ i, f i)",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -267938,7 +267546,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isOpen_iff_mem_nhds.{u} {X : Type u} [TopologicalSpace X] {s : Set X} : IsOpen s ↔ ∀ x ∈ s, s ∈ nhds x",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -267989,7 +267596,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isOpen_iff_ultrafilter.{u} {X : Type u} {s : Set X} [TopologicalSpace X] :\n  IsOpen s ↔ ∀ x ∈ s, ∀ (l : Ultrafilter X), ↑l ≤ nhds x → s ∈ l",
    "uses": [
     "Set",
     "TopologicalSpace",
@@ -268062,7 +267668,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isOpen_induced_iff.{u_1, u_2} {α : Type u_1} {β : Type u_2} [t : TopologicalSpace β] {s : Set α} {f : α → β} :\n  IsOpen s ↔ ∃ t_1, IsOpen t_1 ∧ f ⁻¹' t_1 = s",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -268089,7 +267694,6 @@
   "isOpen_interior": {
    "axioms": [],
    "lean_kind": "theorem",
-   "signature": "isOpen_interior.{u} {X : Type u} [TopologicalSpace X] {s : Set X} : IsOpen (interior s)",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -268115,7 +267719,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isOpen_pi_iff.{u_2, u_3} {ι : Type u_2} {A : ι → Type u_3} [T : (i : ι) → TopologicalSpace (A i)]\n  {s : Set ((a : ι) → A a)} : IsOpen s ↔ ∀ f ∈ s, ∃ I u, (∀ a ∈ I, IsOpen (u a) ∧ f a ∈ u a) ∧ (↑I).pi u ⊆ s",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -268241,7 +267844,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isOpen_prod_iff.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] {s : Set (X × Y)} :\n  IsOpen s ↔ ∀ (a : X) (b : Y), (a, b) ∈ s → ∃ u v, IsOpen u ∧ IsOpen v ∧ a ∈ u ∧ b ∈ v ∧ u ×ˢ v ⊆ s",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -268310,7 +267912,6 @@
   "isOpen_sUnion": {
    "axioms": [],
    "lean_kind": "theorem",
-   "signature": "isOpen_sUnion.{u} {X : Type u} [TopologicalSpace X] {s : Set (Set X)} (h : ∀ t ∈ s, IsOpen t) : IsOpen (⋃₀ s)",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -268332,7 +267933,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isOpen_set_pi.{u_2, u_3} {ι : Type u_2} {A : ι → Type u_3} [T : (i : ι) → TopologicalSpace (A i)] {i : Set ι}\n  {s : (a : ι) → Set (A a)} (hi : i.Finite) (hs : ∀ a ∈ i, IsOpen (s a)) : IsOpen (i.pi s)",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -268389,7 +267989,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isOpen_sigma_iff.{u_2, u_4} {ι : Type u_2} {σ : ι → Type u_4} [(i : ι) → TopologicalSpace (σ i)] {s : Set (Sigma σ)} :\n  IsOpen s ↔ ∀ (i : ι), IsOpen (Sigma.mk i ⁻¹' s)",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -268519,7 +268118,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isOpen_sum_iff.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] {s : Set (X ⊕ Y)} :\n  IsOpen s ↔ IsOpen (Sum.inl ⁻¹' s) ∧ IsOpen (Sum.inr ⁻¹' s)",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -268552,7 +268150,6 @@
   "isOpen_univ": {
    "axioms": [],
    "lean_kind": "theorem",
-   "signature": "isOpen_univ.{u} {X : Type u} [TopologicalSpace X] : IsOpen Set.univ",
    "uses": [
     "TopologicalSpace",
     "IsOpen",
@@ -268818,7 +268415,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "isQuotientMap_quotient_mk'.{u} {X : Type u} [TopologicalSpace X] {s : Setoid X} : Topology.IsQuotientMap Quotient.mk'",
    "uses": [
     "TopologicalSpace",
     "Setoid",
@@ -269577,7 +269173,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "le_iff_nhds.{u_1} {α : Type u_1} (t t' : TopologicalSpace α) : t ≤ t' ↔ ∀ (x : α), nhds x ≤ nhds x",
    "uses": [
     "TopologicalSpace",
     "Iff",
@@ -270126,7 +269721,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "mapClusterPt_atTop_iff_forall_mem_closure.{u, u_3} {X : Type u} [TopologicalSpace X] {ι : Type u_3} [Preorder ι]\n  [IsDirectedOrder ι] [Nonempty ι] {x : ι → X} {a : X} :\n  MapClusterPt a Filter.atTop x ↔ ∀ (i : ι), a ∈ closure (x '' Set.Ici i)",
    "uses": [
     "TopologicalSpace",
     "Preorder",
@@ -270189,7 +269783,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "mapClusterPt_iff_frequently.{u, u_1} {X : Type u} [TopologicalSpace X] {α : Type u_1} {F : Filter α} {u : α → X}\n  {x : X} : MapClusterPt x F u ↔ ∀ s ∈ nhds x, ∃ᶠ (a : α) in F, u a ∈ s",
    "uses": [
     "TopologicalSpace",
     "Filter",
@@ -270227,7 +269820,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "mapClusterPt_iff_ultrafilter.{u, u_1} {X : Type u} {α : Type u_1} {x : X} [TopologicalSpace X] {F : Filter α}\n  {u : α → X} : MapClusterPt x F u ↔ ∃ U, ↑U ≤ F ∧ Filter.Tendsto u (↑U) (nhds x)",
    "uses": [
     "TopologicalSpace",
     "Filter",
@@ -270620,7 +270212,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "mem_closure_iff.{u} {X : Type u} [TopologicalSpace X] {x : X} {s : Set X} :\n  x ∈ closure s ↔ ∀ (o : Set X), IsOpen o → x ∈ o → (o ∩ s).Nonempty",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -270664,7 +270255,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "mem_closure_iff_clusterPt.{u} {X : Type u} [TopologicalSpace X] {x : X} {s : Set X} :\n  x ∈ closure s ↔ ClusterPt x (Filter.principal s)",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -270711,7 +270301,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "mem_closure_iff_nhds.{u} {X : Type u} [TopologicalSpace X] {x : X} {s : Set X} :\n  x ∈ closure s ↔ ∀ t ∈ nhds x, (t ∩ s).Nonempty",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -270762,7 +270351,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "mem_closure_iff_nhdsWithin_neBot.{u} {X : Type u} [TopologicalSpace X] {x : X} {s : Set X} :\n  x ∈ closure s ↔ (nhdsWithin x s).NeBot",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -270806,7 +270394,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "mem_closure_iff_ultrafilter.{u} {X : Type u} {x : X} {s : Set X} [TopologicalSpace X] :\n  x ∈ closure s ↔ ∃ u, s ∈ u ∧ ↑u ≤ nhds x",
    "uses": [
     "Set",
     "TopologicalSpace",
@@ -270884,7 +270471,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "mem_closure_image.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [TopologicalSpace X] [TopologicalSpace Y] {f : X → Y}\n  {s : Set X} {x : X} (hf : ContinuousAt f x) (hx : x ∈ closure s) : f x ∈ closure (f '' s)",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -270931,7 +270517,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "mem_interior_iff_mem_nhds.{u} {X : Type u} [TopologicalSpace X] {x : X} {s : Set X} : x ∈ interior s ↔ s ∈ nhds x",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -270975,7 +270560,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "mem_nhdsSet_iff_exists.{u_2} {X : Type u_2} [TopologicalSpace X] {s t : Set X} :\n  s ∈ nhdsSet t ↔ ∃ U, IsOpen U ∧ t ⊆ U ∧ U ⊆ s",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -271030,7 +270614,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "mem_nhdsSet_iff_forall.{u_2} {X : Type u_2} [TopologicalSpace X] {s t : Set X} : s ∈ nhdsSet t ↔ ∀ x ∈ t, s ∈ nhds x",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -271070,7 +270653,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "mem_nhdsWithin_iff_exists_mem_nhds_inter.{u_1} {α : Type u_1} [TopologicalSpace α] {t : Set α} {a : α} {s : Set α} :\n  t ∈ nhdsWithin a s ↔ ∃ u ∈ nhds a, u ∩ s ⊆ t",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -271110,7 +270692,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "mem_nhds_iff.{u} {X : Type u} [TopologicalSpace X] {x : X} {s : Set X} : s ∈ nhds x ↔ ∃ t ⊆ s, IsOpen t ∧ x ∈ t",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -271153,7 +270734,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "mem_nhds_prod_iff.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] {x : X} {y : Y}\n  {s : Set (X × Y)} : s ∈ nhds (x, y) ↔ ∃ u ∈ nhds x, ∃ v ∈ nhds y, u ×ˢ v ⊆ s",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -271212,7 +270792,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "mem_nhds_subtype.{u} {X : Type u} [TopologicalSpace X] (s : Set X) (x : { x // x ∈ s }) (t : Set { x // x ∈ s }) :\n  t ∈ nhds x ↔ ∃ u ∈ nhds ↑x, Subtype.val ⁻¹' u ⊆ t",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -271259,7 +270838,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "mem_of_mem_nhds.{u} {X : Type u} [TopologicalSpace X] {x : X} {s : Set X} : s ∈ nhds x → x ∈ s",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -271454,7 +271032,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "nhds.{u_1} {X : Type u_1} [TopologicalSpace X] (x : X) : Filter X",
    "uses": [
     "TopologicalSpace",
     "Filter",
@@ -271480,7 +271057,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "nhdsSet.{u_1} {X : Type u_1} [TopologicalSpace X] (s : Set X) : Filter X",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -271505,7 +271081,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "nhdsWithin.{u_1} {X : Type u_1} [TopologicalSpace X] (x : X) (s : Set X) : Filter X",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -271530,7 +271105,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "nhdsWithin_le_nhds.{u_1} {α : Type u_1} [TopologicalSpace α] {a : α} {s : Set α} : nhdsWithin a s ≤ nhds a",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -271571,7 +271145,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "nhdsWithin_univ.{u_1} {α : Type u_1} [TopologicalSpace α] (a : α) : nhdsWithin a Set.univ = nhds a",
    "uses": [
     "TopologicalSpace",
     "Eq",
@@ -271622,7 +271195,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "nhds_basis_opens.{u} {X : Type u} [TopologicalSpace X] (x : X) :\n  (nhds x).HasBasis (fun s => x ∈ s ∧ IsOpen s) fun s => s",
    "uses": [
     "TopologicalSpace",
     "Filter.HasBasis",
@@ -271675,7 +271247,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "nhds_discrete.{u_3} (α : Type u_3) [TopologicalSpace α] [DiscreteTopology α] : nhds = pure",
    "uses": [
     "TopologicalSpace",
     "DiscreteTopology",
@@ -271726,7 +271297,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "nhds_iInf.{u, u_1} {α : Type u} {ι : Sort u_1} {t : ι → TopologicalSpace α} {a : α} : nhds a = ⨅ i, nhds a",
    "uses": [
     "TopologicalSpace",
     "Eq",
@@ -271769,7 +271339,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "nhds_induced.{u, v} {α : Type u} {β : Type v} [T : TopologicalSpace α] (f : β → α) (a : β) :\n  nhds a = Filter.comap f (nhds (f a))",
    "uses": [
     "TopologicalSpace",
     "Eq",
@@ -271820,7 +271389,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "nhds_mono.{u} {α : Type u} {t₁ t₂ : TopologicalSpace α} {a : α} (h : t₁ ≤ t₂) : nhds a ≤ nhds a",
    "uses": [
     "TopologicalSpace",
     "LE.le",
@@ -271852,7 +271420,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "nhds_neBot.{u} {X : Type u} [TopologicalSpace X] {x : X} : (nhds x).NeBot",
    "uses": [
     "TopologicalSpace",
     "Filter.NeBot",
@@ -271968,7 +271535,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "nhds_pi.{u_2, u_3} {ι : Type u_2} {A : ι → Type u_3} [T : (i : ι) → TopologicalSpace (A i)] {a : (i : ι) → A i} :\n  nhds a = Filter.pi fun i => nhds (a i)",
    "uses": [
     "TopologicalSpace",
     "Eq",
@@ -272029,7 +271595,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "nhds_prod_eq.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] {x : X} {y : Y} :\n  nhds (x, y) = nhds x ×ˢ nhds y",
    "uses": [
     "TopologicalSpace",
     "Eq",
@@ -272090,7 +271655,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "nhds_subtype_eq_comap.{u} {X : Type u} [TopologicalSpace X] {p : X → Prop} {x : X} {h : p x} :\n  nhds ⟨x, h⟩ = Filter.comap Subtype.val (nhds x)",
    "uses": [
     "TopologicalSpace",
     "Eq",
@@ -274897,7 +274461,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "pure_le_nhds.{u} {X : Type u} [TopologicalSpace X] : pure ≤ nhds",
    "uses": [
     "TopologicalSpace",
     "LE.le",
@@ -275154,7 +274717,6 @@
   "resolventSet": {
    "axioms": [],
    "lean_kind": "def",
-   "signature": "resolventSet.{u, v} (R : Type u) {A : Type v} [CommSemiring R] [Ring A] [Algebra R A] (a : A) : Set R",
    "uses": [
     "CommSemiring",
     "Ring",
@@ -275185,7 +274747,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "riesz_lemma.{u_1, u_2} {𝕜 : Type u_1} [NormedField 𝕜] {E : Type u_2} [NormedAddCommGroup E] [NormedSpace 𝕜 E]\n  {F : Subspace 𝕜 E} (hFc : IsClosed ↑F) (hF : ∃ x, x ∉ F) {r : ℝ} (hr : r < 1) : ∃ x₀ ∉ F, ∀ y ∈ F, r * ‖x₀‖ ≤ ‖x₀ - y‖",
    "uses": [
     "NormedField",
     "NormedAddCommGroup",
@@ -275331,7 +274892,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "riesz_lemma_of_lt_one.{u_4, u_5} {𝕜 : Type u_4} [RCLike 𝕜] {E : Type u_5} [NormedAddCommGroup E] [NormedSpace 𝕜 E]\n  {F : Subspace 𝕜 E} (hFc : IsClosed ↑F) (hF : ∃ x, x ∉ F) {r : ℝ} (hr : r < 1) :\n  ∃ x₀ ∉ F, ‖x₀‖ = 1 ∧ ∀ y ∈ F, r ≤ ‖x₀ - y‖",
    "uses": [
     "RCLike",
     "NormedAddCommGroup",
@@ -275517,7 +275077,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "self_mem_nhdsWithin.{u_1} {α : Type u_1} [TopologicalSpace α] {a : α} {s : Set α} : s ∈ nhdsWithin a s",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -275753,7 +275312,6 @@
   "spectrum": {
    "axioms": [],
    "lean_kind": "def",
-   "signature": "spectrum.{u, v} (R : Type u) {A : Type v} [CommSemiring R] [Ring A] [Algebra R A] (a : A) : Set R",
    "uses": [
     "CommSemiring",
     "Ring",
@@ -275775,7 +275333,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "spectrum.isClosed.{u_1, u_2} (𝕜 : Type u_1) {A : Type u_2} [NormedField 𝕜] [NormedRing A] [NormedAlgebra 𝕜 A]\n  [HasSummableGeomSeries A] (a : A) : IsClosed (spectrum 𝕜 a)",
    "uses": [
     "NormedField",
     "NormedRing",
@@ -275952,7 +275509,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "spectrum.isCompact.{u_1, u_2} (𝕜 : Type u_1) {A : Type u_2} [NormedField 𝕜] [NormedRing A] [NormedAlgebra 𝕜 A]\n  [HasSummableGeomSeries A] [ProperSpace 𝕜] (a : A) : IsCompact (spectrum 𝕜 a)",
    "uses": [
     "NormedField",
     "NormedRing",
@@ -276138,7 +275694,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "spectrum.subset_closedBall_norm.{u_1, u_2} {𝕜 : Type u_1} {A : Type u_2} [NormedField 𝕜] [NormedRing A]\n  [NormedAlgebra 𝕜 A] [HasSummableGeomSeries A] (a : A) : spectrum 𝕜 a ⊆ Metric.closedBall 0 ‖a‖",
    "uses": [
     "NormedField",
     "NormedRing",
@@ -276328,7 +275883,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "subset_closure.{u} {X : Type u} [TopologicalSpace X] {s : Set X} : s ⊆ closure s",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -276356,7 +275910,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "subset_interior_iff_mem_nhdsSet.{u_2} {X : Type u_2} [TopologicalSpace X] {s t : Set X} : s ⊆ interior t ↔ t ∈ nhdsSet s",
    "uses": [
     "TopologicalSpace",
     "Set",
@@ -276792,7 +276345,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "tsum_geometric_le_of_norm_lt_one.{u_2} {R : Type u_2} [NormedRing R] (x : R) (h : ‖x‖ < 1) :\n  ‖∑' (n : ℕ), x ^ n‖ ≤ ‖1‖ - 1 + (1 - ‖x‖)⁻¹",
    "uses": [
     "NormedRing",
     "LT.lt",
