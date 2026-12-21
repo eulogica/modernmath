@@ -109,7 +109,7 @@ To cite a statement, give its tag: numbers change when entries are added, tags n
 
 ## The areas
 
-The entries of ModernMath lie in eleven areas of MSC2020, which come in the
+The entries of ModernMath lie in twelve areas of MSC2020, which come in the
 order of MSC2020. Each area opens with an introduction that describes its
 entries and fixes its conventions.
 
@@ -239,6 +239,12 @@ dynamical spectra of AF and scattered algebras, and the spectral ranks and the r
 classification of preliminary algebras, and the Borel complexity of the
 classification of separable operator algebras.
 
+[Operator theory](#sec-about-operator-theory) treats bounded operators between
+Banach spaces: invertible operators, left and right inverses and the spectrum of an
+operator; Fredholm operators, with Atkinson's theorem and the stability of the index under
+small and compact perturbations; and compact operators, with the Fredholm alternative
+and the spectrum of a compact operator.
+
 [General topology](#sec-about-general-topology) treats Polish spaces, with the
 Baire category theorem, the classification of compact metrizable spaces by
 Borel reducibility, and Baire category and automatic continuity for Polish
@@ -251,3 +257,39 @@ structures and of C\*-algebras such as the AF algebras and the Cuntz algebras.
 The entries on descriptive set theory rely on those on Polish groups for these
 groups and their actions, and study the orbit equivalence relations of the
 actions under Borel reducibility.
+
+Thirty-three other areas of MSC2020 open with an introduction that lists the folders
+and files of Mathlib on their subjects, by sub-area and subject:
+[Combinatorics](#sec-about-combinatorics), [Number
+theory](#sec-about-number-theory), [Commutative
+algebra](#sec-about-commutative-algebra), [Algebraic
+geometry](#sec-about-algebraic-geometry), [Linear and multilinear algebra; matrix
+theory](#sec-about-linear-algebra), [Nonassociative rings and
+algebras](#sec-about-nonassociative-rings), [Real
+functions](#sec-about-real-functions), [Measure and
+integration](#sec-about-measure-and-integration), [Potential
+theory](#sec-about-potential-theory), [Several complex variables and analytic
+spaces](#sec-about-several-complex-variables), [Special
+functions](#sec-about-special-functions), [Ordinary differential
+equations](#sec-about-ordinary-differential-equations), [Partial differential
+equations](#sec-about-partial-differential-equations), [Difference and functional
+equations](#sec-about-difference-and-functional-equations), [Sequences, series,
+summability](#sec-about-sequences-series-summability), [Approximations and
+expansions](#sec-about-approximations-and-expansions), [Harmonic analysis on
+Euclidean spaces](#sec-about-harmonic-analysis), [Abstract harmonic
+analysis](#sec-about-abstract-harmonic-analysis), [Integral transforms, operational
+calculus](#sec-about-integral-transforms), [Calculus of variations and optimal
+control; optimization](#sec-about-calculus-of-variations),
+[Geometry](#sec-about-geometry), [Convex and discrete
+geometry](#sec-about-convex-and-discrete-geometry), [Differential
+geometry](#sec-about-differential-geometry), [Algebraic
+topology](#sec-about-algebraic-topology), [Manifolds and cell
+complexes](#sec-about-manifolds-and-cell-complexes), [Global analysis, analysis on
+manifolds](#sec-about-global-analysis), [Probability theory and stochastic
+processes](#sec-about-probability), [Statistics](#sec-about-statistics), [Numerical
+analysis](#sec-about-numerical-analysis), [Computer
+science](#sec-about-computer-science), [Operations research, mathematical
+programming](#sec-about-operations-research), [Game theory, economics, finance, and
+other social and behavioral sciences](#sec-about-game-theory-economics) and
+[Information and communication theory,
+circuits](#sec-about-information-and-communication-theory).
