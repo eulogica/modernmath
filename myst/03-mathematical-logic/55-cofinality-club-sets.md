@@ -323,10 +323,11 @@ $\kappa\leq\aleph_\kappa\leq\beth_\kappa$ by {prf:ref}`prop-aleph-numbers`(3) an
 
 The cardinal $\aleph_0$ is a regular strong limit cardinal, which is why inaccessible
 cardinals are required to be uncountable. The regular uncountable limit cardinals are
-called weakly inaccessible. The existence of weakly inaccessible cardinals cannot be proved
-from the axioms of set theory ZFC (p. 33 of {cite}`Jech2003`), and so neither can the existence
+called weakly inaccessible. If ZFC is consistent, the existence of weakly inaccessible
+cardinals cannot be proved from its axioms (p. 33 of {cite}`Jech2003`), and so neither can the existence
 of inaccessible ones. In Mathlib the cardinality of the type of all ordinals of a universe,
-as a cardinal of a higher universe, is inaccessible.
+as a cardinal of a higher universe, is inaccessible. This is a theorem of Lean's type
+theory, not a theorem asserting the existence of an inaccessible cardinal in ZFC.
 :::
 
 :::{prf:theorem}
