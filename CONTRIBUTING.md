@@ -40,6 +40,35 @@ of one kind and follow the same rules: an entry treats one topic, and the theore
 of a preprint go into the entries of their topics, with adapted proofs (AGENTS.md,
 "Results from preprints").
 
+### The dropdown under the title of an entry
+
+Right under the title of every entry, on both sites, the build puts a folded dropdown,
+**MSC2020 codes and dependency graph**. On the page of
+[partial recursive functions](https://modernmath.com/mathematical-logic/partial-recursive-functions/)
+it opens on:
+
+> [03D20 Recursive functions and relations, subrecursive hierarchies](https://modernmath.com/msc/03D20/)\
+> [03D10 Turing machines and related notions](https://modernmath.com/msc/03D10/)
+>
+> *(the dependency graph of the entry)*
+>
+> Show this entry in [the full dependency graph of its area](https://modernmath.com/depgraph/mathematical-logic/#entry=03-mathematical-logic/46-partial-recursive-functions)
+> or [in the atlas](https://modernmath.com/atlas/#entry=03-mathematical-logic/46-partial-recursive-functions).
+
+* **The codes** come one to a line, the primary code first, then the secondary codes, each
+  with the title of its class in MSC2020 and a link to the page of the class. No word says
+  which is primary and nothing separates them.
+* **The graph** is the dependency graph of the entry's area, opened at the entry, with no
+  caption.
+* **The last line** links to the entry in the full graph of its area and in the atlas.
+  There is no link to the tree of ModernMath.
+
+The build writes all of it, so do not write it in the sources. The codes come from the
+entry's line in `msc/entries.tsv`: its stem, its primary code, then its secondary codes.
+To change the codes of an entry, change that line. A new entry needs its line before the
+build passes. [AGENTS.md](AGENTS.md) ("The tree of ModernMath") gives the full
+specification and the programs that write the dropdown.
+
 ## Proposing a change
 
 ### Small corrections, in the browser
@@ -60,6 +89,7 @@ git clone https://github.com/eulogica/modernmath.git
 cd modernmath
 git switch -c my-change          # one branch per topic
 # edit latex/entries/<area>/, myst/<area>/ and references/*.bib
+# (and, for a new entry, add its line to msc/entries.tsv)
 (cd latex && ./build.sh)         # LaTeX site and PDF; also assigns new permanent tags
 (cd myst && ./build.sh)          # quick check of the MyST files with Sphinx
 git add -A && git commit -m "Describe the change"
@@ -114,8 +144,9 @@ old ones, help them find the right page and understand it.
   pages to `legacy/split-pages.tsv`, which sends links to the statements that moved on
   to their new page.
 
-The rest is written by the build, so do not add it by hand: descriptions taken from the
-opening, dates of the last change, the sitemap, the Markdown copies, the data of the
+The rest is written by the build, so do not add it by hand: the dropdown of MSC2020 codes
+and dependency graph under the title, descriptions taken from the opening, dates of the
+last change, the sitemap, the Markdown copies, the data of the
 statements, and the licence.
 
 ## Comparing revisions
