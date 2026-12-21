@@ -29,13 +29,15 @@ nothing the second time.
   * The line "% areas-of-modernmath" in index.md becomes the list of the areas of
     MSC2020, the children of the root of the tree of ModernMath (msc/tools/pages.py).
   * The table of contents in myst.yml lists each area's entries by pattern; the
-    sidebar groups them by sub-area of MSC2020, as the strands of the area's
-    part.tex do.
-  * After the opening of every entry, everything before its first statement, figure or
-    subsection, comes its place in the tree of ModernMath: its primary and secondary
-    MSC2020 codes and a link to it in the interactive tree (msc/tools/pages.py), with its
-    dependency graph. The theme shows the path from the root to its sub-area above the
-    title.
+    sidebar, the menu of the site, groups them by sub-area of MSC2020, as the strands
+    of the area's part.tex do, and within a sub-area by subject, the full code of
+    MSC2020 that is the entry's primary code (msc/entries.tsv). A sub-area lists all
+    its subjects; one that holds no entry links to its page in the tree (menu()).
+  * Under the title of every entry comes a dropdown with its primary and secondary
+    MSC2020 codes, its place in the tree of ModernMath, and its dependency graph, with
+    links to its place in the dependency graph of its area and in the atlas
+    (msc/tools/pages.py). The theme shows the path from the root to its subject above
+    the title, as the menu has it.
   * The line "% map-of-the-encyclopaedia" in index.md becomes the map, drawn by
     widgets/encyclopaedia-map.mjs from data that latex/tools/site_map.py reads
     from the LaTeX sources. The data go into the widget, not into the page: mystmd
@@ -74,6 +76,8 @@ import formal  # noqa: E402  (formal/tools/formal.py)
 import status as result_status  # noqa: E402  (latex/tools/status.py)
 import depgraph  # noqa: E402  (latex/tools/depgraph.py)
 import atlas  # noqa: E402  (latex/tools/atlas.py)
+sys.path.insert(0, str(ROOT / "msc" / "tools"))
+import pages as msc_pages  # noqa: E402  (msc/tools/pages.py)
 
 SITE = layout.SITE
 FORMAL = formal.Formal()
@@ -115,7 +119,6 @@ def explore_cards():
         out += [f":::{{card}} {title}", f":link: {url}",
                 f"![](../images/modernmath/art/{image})", "^^^", line, ":::", ""]
     return "\n".join(out + ["::::"])
-OPENED = depgraph.OPENED  # where the opening of an entry ends
 DONE = "% statement-links"
 DIRECTIVE = re.compile(r"^:::\{prf:(\w+)\}(.*)$")
 FIGURE = re.compile(r"^:::\{figure\}")
@@ -463,17 +466,6 @@ def check_proofs(path, ctx):
     return odd
 
 
-def after_opening(lines, title):
-    """The line where the opening of an entry ends: its first statement, figure or
-    subsection after the title, with the label that stands before it."""
-    end = next((i for i in range(title + 1, len(lines))
-                if DIRECTIVE.match(lines[i]) or FIGURE.match(lines[i]) or lines[i].startswith("## ")),
-               len(lines))
-    while end > title + 1 and (not lines[end - 1].strip() or re.match(r"\([\w-]+\)=$", lines[end - 1])):
-        end -= 1
-    return end
-
-
 def with_map_data(code, data):
     """The code of the map's widget with its data in it (JSON is JavaScript)."""
     line = f"const DATA = {json.dumps(data, ensure_ascii=False)};"
@@ -535,32 +527,93 @@ def plain_bibliography():
     return True
 
 
-def grouped_toc():
-    """Group the entries of each area under its sub-areas in the table of contents of
-    myst.yml (the sidebar), as the strands of part.tex do; the file itself lists each
-    area's entries by pattern, so that a new entry needs no line there."""
-    yml = MYST / "myst.yml"
-    text = yml.read_text(encoding="utf-8")
+def subject_url(code):
+    """The page of a class of MSC2020 in the tree of ModernMath (msc/tools/pages.py)."""
+    return f"{SITE}/msc/{code}/"
+
+
+def subject_title(tree, code):
+    """The title of a subject of MSC2020 in the menu: mystmd shows it as plain text, so its
+    maths is written in Unicode, as in the tooltips of the tree ("General theory of
+    C*-algebras"), and TeX's quotation marks become typographic ones."""
+    title = tree.title(code).replace("``", "“").replace("''", "”")
+    return f"{code} {msc_pages.plain(title)}"
+
+
+def menu(text, tree):
+    """The text of myst.yml with its table of contents (the sidebar, the menu of the site)
+    in the tree of ModernMath: each area's entries grouped under its sub-areas, as the
+    strands of part.tex do, and within a sub-area under its subjects, the full codes of
+    MSC2020. A sub-area lists every subject of MSC2020 under it, in the order of MSC2020:
+    a subject opens the entries whose primary code it is (msc/entries.tsv), in the order
+    of part.tex, and a subject that holds no entry links to its page in the tree. None
+    when the table is grouped already. The file itself lists each area's entries by
+    pattern, so that a new entry needs no line there.
+
+    tree is msc/tools/pages.py's Tree, whose reading of msc/entries.tsv has checked that
+    every entry has one primary code, in the strand of its sub-area."""
     start, end = text.index("  toc:\n"), text.index("  exclude:\n")
     if "        - title:" in text[start:end]:
-        return False
+        return None
     starts = dict(layout.strands())
+
+    def rel(stem):
+        return layout.myst_rel(stem)[len("myst/"):]
+
+    def quoted(title):
+        return json.dumps(title, ensure_ascii=False)
+
+    # The areas, each with its strands (title, entries in the order of part.tex).
+    areas = []
+    for stem in layout.stems():
+        if stem == layout.FRONT:
+            continue
+        if layout.is_intro(stem):
+            areas.append((stem, []))
+        elif stem in starts:
+            areas[-1][1].append((starts[stem], [stem]))
+        elif areas[-1][1]:
+            areas[-1][1][-1][1].append(stem)
+        else:
+            raise SystemExit(f"{stem} comes before the first strand of {layout.part_of(stem)}/part.tex")
+
     # Pages at the top of the folder other than the front page (the guide) stay where
     # myst.yml puts them, after the front page and before the areas.
     pages = re.findall(r"^    - file: ((?!index\.md$)[^/\n]+\.md)$", text[start:end], re.M)
     rows = ["  toc:", "    - file: index.md"] + [f"    - file: {page}" for page in pages]
-    group = None
-    for stem in layout.stems():
-        if stem == layout.FRONT:
-            continue
-        if stem.endswith("/00-about"):
-            rows += [f"    - file: {layout.myst_rel(stem)[len('myst/'):]}", "      children:"]
-            continue
-        if stem in starts:
-            group = starts[stem]
-            rows += [f"        - title: {json.dumps(group, ensure_ascii=False)}", "          children:"]
-        rows.append(f"            - file: {layout.myst_rel(stem)[len('myst/'):]}")
-    yml.write_text(text[:start] + "\n".join(rows) + "\n" + text[end:], encoding="utf-8", newline="\n")
+    for intro, strands in areas:
+        rows.append(f"    - file: {rel(intro)}")
+        if not strands:
+            continue  # an area with no entries yet has no children: an empty list would be null
+        rows.append("      children:")
+        for title, stems in strands:
+            sub = title.split()[0]
+            rows += [f"        - title: {quoted(title)}", "          children:"]
+            placed = []
+            for code in tree.children.get(sub, []):
+                if tree.node[code]["rank"] != 3:
+                    continue
+                held = [s for s in stems if tree.entries[s]["primary"] == code]
+                rows.append(f"            - title: {quoted(subject_title(tree, code))}")
+                if held:
+                    rows.append("              children:")
+                    rows += [f"                - file: {rel(s)}" for s in held]
+                else:
+                    rows.append(f"              url: {subject_url(code)}")
+                placed += held
+            lost = [s for s in stems if s not in placed]
+            if lost:
+                raise SystemExit(f"Not under a subject of {sub} in the menu: {', '.join(lost)}")
+    return text[:start] + "\n".join(rows) + "\n" + text[end:]
+
+
+def grouped_toc(tree):
+    """Write the menu of the site into myst.yml (menu()); whether it changed."""
+    yml = MYST / "myst.yml"
+    text = menu(yml.read_text(encoding="utf-8"), tree)
+    if text is None:
+        return False
+    yml.write_text(text, encoding="utf-8", newline="\n")
     return True
 
 
@@ -637,34 +690,32 @@ def main():
     # The root of the tree of ModernMath is the home page: list its children, the
     # areas of MSC2020 (msc/tools/pages.py writes a page for every node at /msc/).
     text = index.read_text(encoding="utf-8")
-    sys.path.insert(0, str(ROOT / "msc" / "tools"))
-    import pages as msc_pages  # noqa: E402  (msc/tools/pages.py)
     if AREAS in text:
         listed = f":::{{div}}\n:class: mm-areas\n\n{msc_pages.areas_markdown()}\n:::"
         index.write_text(text.replace(AREAS, listed, 1), encoding="utf-8", newline="\n")
         print("Listed the areas of MSC2020, the children of the root, in index.md")
 
-    # Each entry is a node of the tree (rank 4): after its opening, its place in the tree.
-    # The theme shows the path from the root to its sub-area above the title.
+    # Each entry is a node of the tree (rank 4): under its title, a dropdown with its codes
+    # and its dependency graph. The theme shows the path from the root to its subject above
+    # the title (menu()).
     tree = msc_pages.Tree()
     placed = 0
     for path in entries:
         lines = path.read_text(encoding="utf-8").split("\n")
-        if OPENED in lines:
+        info = msc_pages.entry_info_markdown(tree, layout.stem_of_myst(path)).split("\n")
+        if info[0] in lines:
             continue
         title = next(i for i, line in enumerate(lines) if line.startswith("# "))
-        stem = layout.stem_of_myst(path)
-        end = after_opening(lines, title)
-        lines[end:end] = ["", OPENED, "", *msc_pages.classified_markdown(tree, stem).split("\n")]
+        lines[title + 1:title + 1] = ["", *info, ""]
         path.write_text("\n".join(lines), encoding="utf-8", newline="\n")
         placed += 1
-    print(f"Showed the place in the tree of ModernMath of {placed} entries")
+    print(f"Put the MSC2020 codes and the dependency graph under the titles of {placed} entries")
 
     titles = plain_titles([index] + intros + entries)
     if titles:
         print("Wrote the maths in Unicode in the titles:", "; ".join(titles))
-    if grouped_toc():
-        print("Grouped the entries of each area by sub-area in the table of contents")
+    if grouped_toc(tree):
+        print("Grouped the entries of each area by sub-area and subject in the table of contents")
     if plain_bibliography():
         print(f"The build reads the bibliography with its maths in Unicode, from {PLAIN_BIBLIOGRAPHY}/")
 

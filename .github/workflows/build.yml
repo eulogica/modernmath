@@ -61,8 +61,16 @@ jobs:
           pip install plastex plastexdepgraph beautifulsoup4 pyyaml \
             sphinx myst-parser sphinx-proof sphinx-book-theme sphinxcontrib-bibtex sphinx-tippy
 
-      - name: Check that every LaTeX label has a permanent tag
-        run: python3 latex/tools/tags.py check
+      - name: Check the permanent tags and the registration of the areas
+        # latex/tags is append-only: it must begin with its lines at the base of the pull
+        # request, or of main before the push; a run by hand compares it with main.
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          case "$BASE" in
+            "" | 0000000000000000000000000000000000000000) BASE=$(git merge-base HEAD origin/main) ;;
+          esac
+          python3 latex/tools/tags.py check --base "$BASE"
 
       - name: Check the links to formalisations
         run: |
@@ -88,7 +96,9 @@ jobs:
         run: python3 latex/tools/roadmap_ready.py || true
 
       - name: Check the MSC2020 data of the tree of ModernMath
-        run: python3 msc/tools/msc.py check
+        run: |
+          python3 msc/tools/msc.py check
+          python3 msc/tools/mathlib.py check
 
       - uses: actions/setup-node@v4
         with:
