@@ -4597,6 +4597,19 @@
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Jeremy Avigad"
   },
+  "ClusterPt.exists_seq_tendsto": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 751,
+   "end": 756,
+   "start": 749,
+   "kind": "theorem",
+   "doc": "In a first-countable space, a cluster point `x` of a countably generated filter is the limit of\nsome sequence.",
+   "statement": "theorem _root_.ClusterPt.exists_seq_tendsto {f : Filter α} [IsCountablyGenerated f]\n    (hx : ClusterPt x f) :\n    ∃ ψ : ℕ → α, Tendsto ψ atTop (𝓝 x) ∧ Tendsto ψ atTop f",
+   "code": "/-- In a first-countable space, a cluster point `x` of a countably generated filter is the limit of\nsome sequence. -/\ntheorem _root_.ClusterPt.exists_seq_tendsto {f : Filter α} [IsCountablyGenerated f]\n    (hx : ClusterPt x f) :\n    ∃ ψ : ℕ → α, Tendsto ψ atTop (𝓝 x) ∧ Tendsto ψ atTop f := by\n  unfold ClusterPt at hx\n  obtain ⟨g, hg⟩ := Filter.exists_seq_tendsto (𝓝 x ⊓ f)\n  exact ⟨g, (tendsto_inf.1 hg).1, (tendsto_inf.1 hg).2⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
   "ClusterPt.mono": {
    "file": "Mathlib/Topology/ClusterPt.lean",
    "module": "Mathlib.Topology.ClusterPt",
@@ -5571,6 +5584,19 @@
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
   },
+  "Continuous.seqContinuous": {
+   "file": "Mathlib/Topology/Sequences.lean",
+   "module": "Mathlib.Topology.Sequences",
+   "line": 212,
+   "end": 213,
+   "start": 211,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "protected theorem Continuous.seqContinuous {f : X → Y} (hf : Continuous f) : SeqContinuous f",
+   "code": "-- A continuous function is sequentially continuous.\nprotected theorem Continuous.seqContinuous {f : X → Y} (hf : Continuous f) : SeqContinuous f :=\n  fun _x p hx => (hf.tendsto p).comp hx",
+   "copyright": "2018 Jan-David Salchow",
+   "authors": "Jan-David Salchow, Patrick Massot, Yury Kudryashov"
+  },
   "Continuous.specialLinearGroup_map": {
    "file": "Mathlib/Topology/Algebra/Group/Matrix.lean",
    "module": "Mathlib.Topology.Algebra.Group.Matrix",
@@ -6286,6 +6312,19 @@
    "copyright": "2019 Reid Barton",
    "authors": "Sébastien Gouëzel"
   },
+  "Countable.LindelofSpace": {
+   "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+   "module": "Mathlib.Topology.Compactness.Lindelof",
+   "line": 669,
+   "end": 670,
+   "start": 668,
+   "kind": "instance",
+   "doc": "Countable topological spaces are Lindelof.",
+   "statement": "instance (priority := 100) Countable.LindelofSpace [Countable X] : LindelofSpace X",
+   "code": "/-- Countable topological spaces are Lindelof. -/\ninstance (priority := 100) Countable.LindelofSpace [Countable X] : LindelofSpace X where\n  isLindelof_univ := countable_univ.isLindelof",
+   "copyright": "2023 Josha Dekker",
+   "authors": "Josha Dekker"
+  },
   "DFA": {
    "file": "Mathlib/Computability/DFA.lean",
    "module": "Mathlib.Computability.DFA",
@@ -6445,6 +6484,19 @@
     "Q673444"
    ]
   },
+  "Dense.exists_countable_dense_subset": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 672,
+   "end": 676,
+   "start": 672,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem Dense.exists_countable_dense_subset {α : Type*} [TopologicalSpace α] {s : Set α}\n    [SeparableSpace s] (hs : Dense s) : ∃ t ⊆ s, t.Countable ∧ Dense t",
+   "code": "theorem Dense.exists_countable_dense_subset {α : Type*} [TopologicalSpace α] {s : Set α}\n    [SeparableSpace s] (hs : Dense s) : ∃ t ⊆ s, t.Countable ∧ Dense t :=\n  let ⟨t, htc, htd⟩ := exists_countable_dense s\n  ⟨(↑) '' t, Subtype.coe_image_subset s t, htc.image Subtype.val,\n    hs.denseRange_subtypeVal.dense_image continuous_subtypeVal htd⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
   "Dense.inter_of_Gδ": {
    "file": "Mathlib/Topology/Baire/Lemmas.lean",
    "module": "Mathlib.Topology.Baire.Lemmas",
@@ -6522,6 +6574,19 @@
    "code": "/-- The image of a dense set under a continuous map with dense range is a dense set. -/\ntheorem DenseRange.dense_image {f : X → Y} (hf' : DenseRange f) (hf : Continuous f)\n    (hs : Dense s) : Dense (f '' s) :=\n  (hf'.mono <| hf.range_subset_closure_image_dense hs).of_closure",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Jeremy Avigad"
+  },
+  "DenseRange.separableSpace": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 398,
+   "end": 401,
+   "start": 396,
+   "kind": "theorem",
+   "doc": "If `α` is a separable space and `f : α → β` is a continuous map with dense range, then `β` is\na separable space as well. E.g., the completion of a separable uniform space is separable.",
+   "statement": "protected theorem _root_.DenseRange.separableSpace [SeparableSpace α] [TopologicalSpace β]\n    {f : α → β} (h : DenseRange f) (h' : Continuous f) : SeparableSpace β",
+   "code": "/-- If `α` is a separable space and `f : α → β` is a continuous map with dense range, then `β` is\na separable space as well. E.g., the completion of a separable uniform space is separable. -/\nprotected theorem _root_.DenseRange.separableSpace [SeparableSpace α] [TopologicalSpace β]\n    {f : α → β} (h : DenseRange f) (h' : Continuous f) : SeparableSpace β :=\n  let ⟨s, s_cnt, s_dense⟩ := exists_countable_dense α\n  ⟨⟨f '' s, Countable.image s_cnt f, h.dense_image h' s_dense⟩⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
   },
   "DenselyOrdered": {
    "file": "Mathlib/Order/Basic.lean",
@@ -8525,6 +8590,19 @@
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Jeremy Avigad"
   },
+  "Filter.exists_antitone_basis": {
+   "file": "Mathlib/Order/Filter/CountablyGenerated.lean",
+   "module": "Mathlib.Order.Filter.CountablyGenerated",
+   "line": 142,
+   "end": 145,
+   "start": 141,
+   "kind": "theorem",
+   "doc": "A countably generated filter admits a basis formed by an antitone sequence of sets.",
+   "statement": "theorem exists_antitone_basis (f : Filter α) [f.IsCountablyGenerated] :\n    ∃ x : ℕ → Set α, f.HasAntitoneBasis x",
+   "code": "/-- A countably generated filter admits a basis formed by an antitone sequence of sets. -/\ntheorem exists_antitone_basis (f : Filter α) [f.IsCountablyGenerated] :\n    ∃ x : ℕ → Set α, f.HasAntitoneBasis x :=\n  let ⟨x, _, hx⟩ := f.basis_sets.exists_antitone_subbasis\n  ⟨x, hx⟩",
+   "copyright": "2019 Gabriel Ebner",
+   "authors": "Gabriel Ebner, Yury Kudryashov, Patrick Massot"
+  },
   "Filter.generate": {
    "file": "Mathlib/Order/Filter/Basic.lean",
    "module": "Mathlib.Order.Filter.Basic",
@@ -8759,6 +8837,19 @@
    "copyright": "2025 Antoine Chambert-Loir",
    "authors": "Antoine Chambert-Loir"
   },
+  "Finite.toSecondCountableTopology": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 801,
+   "end": 803,
+   "start": 801,
+   "kind": "instance",
+   "doc": "",
+   "statement": "instance _root_.Finite.toSecondCountableTopology [Finite α] : SecondCountableTopology α",
+   "code": "instance _root_.Finite.toSecondCountableTopology [Finite α] : SecondCountableTopology α where\n  is_open_generated_countable :=\n    ⟨_, {U | IsOpen U}.to_countable, TopologicalSpace.isTopologicalBasis_opens.eq_generateFrom⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
   "Finite.to_wellFoundedLT": {
    "file": "Mathlib/Data/Fintype/Card.lean",
    "module": "Mathlib.Data.Fintype.Card",
@@ -8849,6 +8940,32 @@
    "code": "/-- A finite bounded distributive lattice is completely distributive. -/\nnoncomputable abbrev toCompleteDistribLattice [DistribLattice α] [BoundedOrder α] :\n    CompleteDistribLattice α := .ofMinimalAxioms (toCompleteDistribLatticeMinimalAxioms _)",
    "copyright": "2021 Peter Nelson",
    "authors": "Peter Nelson, Yaël Dillies"
+  },
+  "FirstCountableTopology": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 715,
+   "end": 717,
+   "start": 713,
+   "kind": "class",
+   "doc": "A first-countable space is one in which every point has a\n  countable neighborhood basis.",
+   "statement": "class _root_.FirstCountableTopology : Prop",
+   "code": "/-- A first-countable space is one in which every point has a\n  countable neighborhood basis. -/\nclass _root_.FirstCountableTopology : Prop where\n  /-- The filter `𝓝 a` is countably generated for all points `a`. -/\n  nhds_generated_countable : ∀ a : α, (𝓝 a).IsCountablyGenerated",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "FirstCountableTopology.frechetUrysohnSpace": {
+   "file": "Mathlib/Topology/Sequences.lean",
+   "module": "Mathlib.Topology.Sequences",
+   "line": 148,
+   "end": 150,
+   "start": 147,
+   "kind": "instance",
+   "doc": "Every first-countable space is a Fréchet-Urysohn space.",
+   "statement": "instance (priority := 100) FirstCountableTopology.frechetUrysohnSpace\n    [FirstCountableTopology X] : FrechetUrysohnSpace X",
+   "code": "/-- Every first-countable space is a Fréchet-Urysohn space. -/\ninstance (priority := 100) FirstCountableTopology.frechetUrysohnSpace\n    [FirstCountableTopology X] : FrechetUrysohnSpace X :=\n  FrechetUrysohnSpace.of_seq_tendsto_imp_tendsto fun _ _ => tendsto_iff_seq_tendsto.2",
+   "copyright": "2018 Jan-David Salchow",
+   "authors": "Jan-David Salchow, Patrick Massot, Yury Kudryashov"
   },
   "FirstOrder.ACF_models_genericPolyMapSurjOnOfInjOn_of_prime": {
    "file": "Mathlib/FieldTheory/AxGrothendieck.lean",
@@ -15623,6 +15740,32 @@
    "copyright": "2023 Chris Hughes",
    "authors": "Chris Hughes"
   },
+  "FrechetUrysohnSpace": {
+   "file": "Mathlib/Topology/Defs/Sequences.lean",
+   "module": "Mathlib.Topology.Defs.Sequences",
+   "line": 87,
+   "end": 88,
+   "start": 84,
+   "kind": "class",
+   "doc": "A topological space is called a *Fréchet-Urysohn space*, if the sequential closure of any set\nis equal to its closure. Since one of the inclusions is trivial, we require only the non-trivial one\nin the definition.",
+   "statement": "class FrechetUrysohnSpace : Prop",
+   "code": "/-- A topological space is called a *Fréchet-Urysohn space*, if the sequential closure of any set\nis equal to its closure. Since one of the inclusions is trivial, we require only the non-trivial one\nin the definition. -/\nclass FrechetUrysohnSpace : Prop where\n  closure_subset_seqClosure : ∀ s : Set X, closure s ⊆ seqClosure s",
+   "copyright": "2018 Jan-David Salchow",
+   "authors": "Jan-David Salchow, Patrick Massot, Yury Kudryashov"
+  },
+  "FrechetUrysohnSpace.to_sequentialSpace": {
+   "file": "Mathlib/Topology/Sequences.lean",
+   "module": "Mathlib.Topology.Sequences",
+   "line": 154,
+   "end": 156,
+   "start": 153,
+   "kind": "instance",
+   "doc": "Every Fréchet-Urysohn space is a sequential space.",
+   "statement": "instance (priority := 100) FrechetUrysohnSpace.to_sequentialSpace [FrechetUrysohnSpace X] :\n    SequentialSpace X",
+   "code": "/-- Every Fréchet-Urysohn space is a sequential space. -/\ninstance (priority := 100) FrechetUrysohnSpace.to_sequentialSpace [FrechetUrysohnSpace X] :\n    SequentialSpace X :=\n  ⟨fun s hs => by rw [← closure_eq_iff_isClosed, ← seqClosure_eq_closure, hs.seqClosure_eq]⟩",
+   "copyright": "2018 Jan-David Salchow",
+   "authors": "Jan-David Salchow, Patrick Massot, Yury Kudryashov"
+  },
   "FreeGroup.Red.church_rosser": {
    "file": "Mathlib/GroupTheory/FreeGroup/Basic.lean",
    "module": "Mathlib.GroupTheory.FreeGroup.Basic",
@@ -16571,6 +16714,58 @@
    "code": "/-- We say that a type `α` has a *countable separating family of sets* satisfying a predicate\n`p : Set α → Prop` on a set `t` if there exists a countable family of sets `S : Set (Set α)` such\nthat all sets `s ∈ S` satisfy `p` and any two distinct points `x y ∈ t`, `x ≠ y`, can be separated\nby `s ∈ S`: there exists `s ∈ S` such that exactly one of `x` and `y` belongs to `s`.\n\nE.g., if `α` is a `T₀` topological space with second countable topology, then it has a countable\nseparating family of open sets and a countable separating family of closed sets.\n-/\nclass HasCountableSeparatingOn (α : Type*) (p : Set α → Prop) (t : Set α) : Prop where\n  exists_countable_separating : ∃ S : Set (Set α), S.Countable ∧ (∀ s ∈ S, p s) ∧\n    ∀ x ∈ t, ∀ y ∈ t, (∀ s ∈ S, x ∈ s ↔ y ∈ s) → x = y",
    "copyright": "2023 Yury Kudryashov",
    "authors": "Yury Kudryashov"
+  },
+  "HereditarilyLindelof.to_Lindelof": {
+   "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+   "module": "Mathlib.Topology.Compactness.Lindelof",
+   "line": 715,
+   "end": 717,
+   "start": 715,
+   "kind": "instance",
+   "doc": "",
+   "statement": "instance (priority := 100) HereditarilyLindelof.to_Lindelof [HereditarilyLindelofSpace X] :\n    LindelofSpace X",
+   "code": "instance (priority := 100) HereditarilyLindelof.to_Lindelof [HereditarilyLindelofSpace X] :\n    LindelofSpace X where\n  isLindelof_univ := HereditarilyLindelofSpace.isHereditarilyLindelof_univ.isLindelof",
+   "copyright": "2023 Josha Dekker",
+   "authors": "Josha Dekker"
+  },
+  "HereditarilyLindelofSpace": {
+   "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+   "module": "Mathlib.Topology.Compactness.Lindelof",
+   "line": 705,
+   "end": 707,
+   "start": 704,
+   "kind": "class",
+   "doc": "Type class for Hereditarily Lindelöf spaces.",
+   "statement": "class HereditarilyLindelofSpace (X : Type*) [TopologicalSpace X] : Prop",
+   "code": "/-- Type class for Hereditarily Lindelöf spaces. -/\nclass HereditarilyLindelofSpace (X : Type*) [TopologicalSpace X] : Prop where\n  /-- In a Hereditarily Lindelöf space, `Set.univ` is a Hereditarily Lindelöf set. -/\n  isHereditarilyLindelof_univ : IsHereditarilyLindelof (univ : Set X)",
+   "copyright": "2023 Josha Dekker",
+   "authors": "Josha Dekker"
+  },
+  "HereditarilyLindelofSpace.isLindelof": {
+   "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+   "module": "Mathlib.Topology.Compactness.Lindelof",
+   "line": 719,
+   "end": 722,
+   "start": 719,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem HereditarilyLindelofSpace.isLindelof [HereditarilyLindelofSpace X] (s : Set X) :\n    IsLindelof s",
+   "code": "theorem HereditarilyLindelofSpace.isLindelof [HereditarilyLindelofSpace X] (s : Set X) :\n    IsLindelof s := by\n  apply HereditarilyLindelofSpace.isHereditarilyLindelof_univ\n  exact subset_univ s",
+   "copyright": "2023 Josha Dekker",
+   "authors": "Josha Dekker"
+  },
+  "HereditarilyLindelofSpace.of_forall_isOpen": {
+   "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+   "module": "Mathlib.Topology.Compactness.Lindelof",
+   "line": 724,
+   "end": 729,
+   "start": 724,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem HereditarilyLindelofSpace.of_forall_isOpen (H : ∀ s : Set X, IsOpen s → IsLindelof s) :\n    HereditarilyLindelofSpace X",
+   "code": "theorem HereditarilyLindelofSpace.of_forall_isOpen (H : ∀ s : Set X, IsOpen s → IsLindelof s) :\n    HereditarilyLindelofSpace X := by\n  refine ⟨fun s _ ↦ isLindelof_of_countable_subcover fun U U_open hU ↦ ?_⟩\n  obtain ⟨t, t_count, ht⟩ := H (⋃ i, U i) (isOpen_iUnion U_open)\n    |>.elim_countable_subcover U U_open subset_rfl\n  exact ⟨t, t_count, hU.trans ht⟩",
+   "copyright": "2023 Josha Dekker",
+   "authors": "Josha Dekker"
   },
   "Heyting.IsRegular": {
    "file": "Mathlib/Order/Heyting/Regular.lean",
@@ -17816,6 +18011,19 @@
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro"
   },
+  "IsClosed.isLindelof": {
+   "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+   "module": "Mathlib.Topology.Compactness.Lindelof",
+   "line": 516,
+   "end": 517,
+   "start": 516,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem IsClosed.isLindelof [LindelofSpace X] (h : IsClosed s) : IsLindelof s",
+   "code": "theorem IsClosed.isLindelof [LindelofSpace X] (h : IsClosed s) : IsLindelof s :=\n  isLindelof_univ.of_isClosed_subset h (subset_univ _)",
+   "copyright": "2023 Josha Dekker",
+   "authors": "Josha Dekker"
+  },
   "IsClosed.isLocallyClosed": {
    "file": "Mathlib/Topology/Basic.lean",
    "module": "Mathlib.Topology.Basic",
@@ -17841,6 +18049,19 @@
    "code": "/-- A closed set is nowhere dense iff its interior is empty. -/\nlemma IsClosed.isNowhereDense_iff {s : Set X} (hs : IsClosed s) :\n    IsNowhereDense s ↔ interior s = ∅ := by\n  rw [IsNowhereDense, IsClosed.closure_eq hs]",
    "copyright": "2019 Sébastien Gouëzel",
    "authors": "Sébastien Gouëzel, Yury Kudryashov"
+  },
+  "IsClosed.isSeqClosed": {
+   "file": "Mathlib/Topology/Sequences.lean",
+   "module": "Mathlib.Topology.Sequences",
+   "line": 100,
+   "end": 101,
+   "start": 99,
+   "kind": "theorem",
+   "doc": "A set is sequentially closed if it is closed.",
+   "statement": "protected theorem IsClosed.isSeqClosed {s : Set X} (hc : IsClosed s) : IsSeqClosed s",
+   "code": "/-- A set is sequentially closed if it is closed. -/\nprotected theorem IsClosed.isSeqClosed {s : Set X} (hc : IsClosed s) : IsSeqClosed s :=\n  fun _u _x hu hx => hc.mem_of_tendsto hx (Eventually.of_forall hu)",
+   "copyright": "2018 Jan-David Salchow",
+   "authors": "Jan-David Salchow, Patrick Massot, Yury Kudryashov"
   },
   "IsClosed.locallyCompactSpace": {
    "file": "Mathlib/Topology/Compactness/LocallyCompact.lean",
@@ -18670,6 +18891,19 @@
    "copyright": "2019 Sébastien Gouëzel",
    "authors": "Sébastien Gouëzel, Yury Kudryashov"
   },
+  "IsHereditarilyLindelof": {
+   "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+   "module": "Mathlib.Topology.Compactness.Lindelof",
+   "line": 701,
+   "end": 702,
+   "start": 699,
+   "kind": "def",
+   "doc": "A set `s` is Hereditarily Lindelöf if every subset is a Lindelof set. We require this only\nfor open sets in the definition, and then conclude that this holds for all sets by ADD.",
+   "statement": "def IsHereditarilyLindelof (s : Set X)",
+   "code": "/-- A set `s` is Hereditarily Lindelöf if every subset is a Lindelof set. We require this only\nfor open sets in the definition, and then conclude that this holds for all sets by ADD. -/\ndef IsHereditarilyLindelof (s : Set X) :=\n  ∀ t ⊆ s, IsLindelof t",
+   "copyright": "2023 Josha Dekker",
+   "authors": "Josha Dekker"
+  },
   "IsHomeomorph": {
    "file": "Mathlib/Topology/Homeomorph/Defs.lean",
    "module": "Mathlib.Topology.Homeomorph.Defs",
@@ -18737,6 +18971,97 @@
    "code": "/-- A locally compact left-uniform group is complete. -/\n@[to_additive\n/-- A locally compact left-uniform additive group is complete. -/]\ntheorem completeSpace_of_weaklyLocallyCompactSpace\n    [WeaklyLocallyCompactSpace G] : CompleteSpace G where\n  complete {f} hf := by\n    have : f.NeBot := hf.1\n    obtain ⟨K, K_compact, K_mem⟩ := WeaklyLocallyCompactSpace.exists_compact_mem_nhds (1 : G)\n    obtain ⟨x, hx⟩ : ∃ x, ∀ᶠ y in f, x⁻¹ * y ∈ K := by\n      rw [cauchy_iff_le, uniformity_eq_comap_inv_mul_nhds_one, ← tendsto_iff_comap] at hf\n      exact hf.eventually_mem K_mem |>.curry.exists\n    simp_rw [← smul_eq_mul, ← Set.mem_smul_set_iff_inv_smul_mem] at hx\n    have Kx_complete : IsComplete (x • K) := K_compact.smul _ |>.isComplete\n    obtain ⟨l, -, hl⟩ := Kx_complete f hf (by simpa using hx)\n    exact ⟨l, hl⟩",
    "copyright": "2018 Patrick Massot",
    "authors": "Patrick Massot, Johannes Hölzl"
+  },
+  "IsLindelof": {
+   "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+   "module": "Mathlib.Topology.Compactness.Lindelof",
+   "line": 53,
+   "end": 54,
+   "start": 50,
+   "kind": "def",
+   "doc": "A set `s` is Lindelöf if every nontrivial filter `f` with the countable intersection\n  property that contains `s`, has a cluster point in `s`. The filter-free definition is given by\n  `isLindelof_iff_countable_subcover`.",
+   "statement": "def IsLindelof (s : Set X)",
+   "code": "/-- A set `s` is Lindelöf if every nontrivial filter `f` with the countable intersection\n  property that contains `s`, has a cluster point in `s`. The filter-free definition is given by\n  `isLindelof_iff_countable_subcover`. -/\ndef IsLindelof (s : Set X) :=\n  ∀ ⦃f⦄ [NeBot f] [CountableInterFilter f], f ≤ 𝓟 s → ∃ x ∈ s, ClusterPt x f",
+   "copyright": "2023 Josha Dekker",
+   "authors": "Josha Dekker"
+  },
+  "IsLindelof.elim_countable_subcover": {
+   "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+   "module": "Mathlib.Topology.Compactness.Lindelof",
+   "line": 135,
+   "end": 157,
+   "start": 134,
+   "kind": "theorem",
+   "doc": "For every open cover of a Lindelöf set, there exists a countable subcover.",
+   "statement": "theorem IsLindelof.elim_countable_subcover {ι : Type v} (hs : IsLindelof s) (U : ι → Set X)\n    (hUo : ∀ i, IsOpen (U i)) (hsU : s ⊆ ⋃ i, U i) :\n    ∃ r : Set ι, r.Countable ∧ (s ⊆ ⋃ i ∈ r, U i)",
+   "code": "/-- For every open cover of a Lindelöf set, there exists a countable subcover. -/\ntheorem IsLindelof.elim_countable_subcover {ι : Type v} (hs : IsLindelof s) (U : ι → Set X)\n    (hUo : ∀ i, IsOpen (U i)) (hsU : s ⊆ ⋃ i, U i) :\n    ∃ r : Set ι, r.Countable ∧ (s ⊆ ⋃ i ∈ r, U i) := by\n  have hmono : ∀ ⦃s t : Set X⦄, s ⊆ t → (∃ r : Set ι, r.Countable ∧ t ⊆ ⋃ i ∈ r, U i)\n      → (∃ r : Set ι, r.Countable ∧ s ⊆ ⋃ i ∈ r, U i) := by\n    intro _ _ hst ⟨r, ⟨hrcountable, hsub⟩⟩\n    exact ⟨r, hrcountable, Subset.trans hst hsub⟩\n  have hcountable_union : ∀ (S : Set (Set X)), S.Countable\n      → (∀ s ∈ S, ∃ r : Set ι, r.Countable ∧ (s ⊆ ⋃ i ∈ r, U i))\n      → ∃ r : Set ι, r.Countable ∧ (⋃₀ S ⊆ ⋃ i ∈ r, U i) := by\n    intro S hS hsr\n    choose! r hr using hsr\n    refine ⟨⋃ s ∈ S, r s, hS.biUnion_iff.mpr (fun s hs ↦ (hr s hs).1), ?_⟩\n    refine sUnion_subset ?h.right.h\n    simp only [mem_iUnion, exists_prop, iUnion_exists, biUnion_and']\n    exact fun i is x hx ↦ mem_biUnion is ((hr i is).2 hx)\n  have h_nhds : ∀ x ∈ s, ∃ t ∈ 𝓝[s] x, ∃ r : Set ι, r.Countable ∧ (t ⊆ ⋃ i ∈ r, U i) := by\n    intro x hx\n    let ⟨i, hi⟩ := mem_iUnion.1 (hsU hx)\n    refine ⟨U i, mem_nhdsWithin_of_mem_nhds ((hUo i).mem_nhds hi), {i}, by simp, ?_⟩\n    simp only [mem_singleton_iff, iUnion_iUnion_eq_left]\n    exact Subset.refl _\n  exact hs.induction_on hmono hcountable_union h_nhds",
+   "copyright": "2023 Josha Dekker",
+   "authors": "Josha Dekker"
+  },
+  "IsLindelof.image": {
+   "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+   "module": "Mathlib.Topology.Compactness.Lindelof",
+   "line": 119,
+   "end": 120,
+   "start": 118,
+   "kind": "theorem",
+   "doc": "A continuous image of a Lindelöf set is a Lindelöf set within the codomain.",
+   "statement": "theorem IsLindelof.image {f : X → Y} (hs : IsLindelof s) (hf : Continuous f) :\n    IsLindelof (f '' s)",
+   "code": "/-- A continuous image of a Lindelöf set is a Lindelöf set within the codomain. -/\ntheorem IsLindelof.image {f : X → Y} (hs : IsLindelof s) (hf : Continuous f) :\n    IsLindelof (f '' s) := hs.image_of_continuousOn hf.continuousOn",
+   "copyright": "2023 Josha Dekker",
+   "authors": "Josha Dekker"
+  },
+  "IsLindelof.image_of_continuousOn": {
+   "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+   "module": "Mathlib.Topology.Compactness.Lindelof",
+   "line": 104,
+   "end": 116,
+   "start": 103,
+   "kind": "theorem",
+   "doc": "A continuous image of a Lindelöf set is a Lindelöf set.",
+   "statement": "theorem IsLindelof.image_of_continuousOn {f : X → Y} (hs : IsLindelof s) (hf : ContinuousOn f s) :\n    IsLindelof (f '' s)",
+   "code": "/-- A continuous image of a Lindelöf set is a Lindelöf set. -/\ntheorem IsLindelof.image_of_continuousOn {f : X → Y} (hs : IsLindelof s) (hf : ContinuousOn f s) :\n    IsLindelof (f '' s) := by\n  intro l lne _ ls\n  have : NeBot (l.comap f ⊓ 𝓟 s) :=\n    comap_inf_principal_neBot_of_image_mem lne (le_principal_iff.1 ls)\n  obtain ⟨x, hxs, hx⟩ : ∃ x ∈ s, ClusterPt x (l.comap f ⊓ 𝓟 s) := @hs _ this _ inf_le_right\n  have := hx.neBot\n  use f x, mem_image_of_mem f hxs\n  have : Tendsto f (𝓝 x ⊓ (comap f l ⊓ 𝓟 s)) (𝓝 (f x) ⊓ l) := by\n    convert (hf x hxs).inf (@tendsto_comap _ _ f l) using 1\n    rw [nhdsWithin]\n    ac_rfl\n  exact this.neBot",
+   "copyright": "2023 Josha Dekker",
+   "authors": "Josha Dekker"
+  },
+  "IsLindelof.inter_right": {
+   "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+   "module": "Mathlib.Topology.Compactness.Lindelof",
+   "line": 84,
+   "end": 89,
+   "start": 83,
+   "kind": "theorem",
+   "doc": "The intersection of a Lindelöf set and a closed set is a Lindelöf set.",
+   "statement": "theorem IsLindelof.inter_right (hs : IsLindelof s) (ht : IsClosed t) : IsLindelof (s ∩ t)",
+   "code": "/-- The intersection of a Lindelöf set and a closed set is a Lindelöf set. -/\ntheorem IsLindelof.inter_right (hs : IsLindelof s) (ht : IsClosed t) : IsLindelof (s ∩ t) := by\n  intro f hnf _ hstf\n  rw [← inf_principal, le_inf_iff] at hstf\n  obtain ⟨x, hsx, hx⟩ : ∃ x ∈ s, ClusterPt x f := hs hstf.1\n  have hxt : x ∈ t := ht.mem_of_nhdsWithin_neBot <| hx.mono hstf.2\n  exact ⟨x, ⟨hsx, hxt⟩, hx⟩",
+   "copyright": "2023 Josha Dekker",
+   "authors": "Josha Dekker"
+  },
+  "IsLindelof.of_isClosed_subset": {
+   "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+   "module": "Mathlib.Topology.Compactness.Lindelof",
+   "line": 100,
+   "end": 101,
+   "start": 99,
+   "kind": "theorem",
+   "doc": "A closed subset of a Lindelöf set is a Lindelöf set.",
+   "statement": "theorem IsLindelof.of_isClosed_subset (hs : IsLindelof s) (ht : IsClosed t) (h : t ⊆ s) :\n    IsLindelof t",
+   "code": "/-- A closed subset of a Lindelöf set is a Lindelöf set. -/\ntheorem IsLindelof.of_isClosed_subset (hs : IsLindelof s) (ht : IsClosed t) (h : t ⊆ s) :\n    IsLindelof t := inter_eq_self_of_subset_right h ▸ hs.inter_right ht",
+   "copyright": "2023 Josha Dekker",
+   "authors": "Josha Dekker"
+  },
+  "IsLindelof.union": {
+   "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+   "module": "Mathlib.Topology.Compactness.Lindelof",
+   "line": 379,
+   "end": 380,
+   "start": 379,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem IsLindelof.union (hs : IsLindelof s) (ht : IsLindelof t) : IsLindelof (s ∪ t)",
+   "code": "theorem IsLindelof.union (hs : IsLindelof s) (ht : IsLindelof t) : IsLindelof (s ∪ t) := by\n  rw [union_eq_iUnion]; exact isLindelof_iUnion fun b => by cases b <;> assumption",
+   "copyright": "2023 Josha Dekker",
+   "authors": "Josha Dekker"
   },
   "IsLinearSet": {
    "file": "Mathlib/ModelTheory/Arithmetic/Presburger/Semilinear/Defs.lean",
@@ -19556,6 +19881,19 @@
    "copyright": "2024 Yury Kudryashov",
    "authors": "Yury Kudryashov"
   },
+  "IsOpenQuotientMap.isTopologicalBasis": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 1129,
+   "end": 1138,
+   "start": 1128,
+   "kind": "theorem",
+   "doc": "The image of a topological basis under an open quotient map is a topological basis.",
+   "statement": "theorem _root_.IsOpenQuotientMap.isTopologicalBasis (h : IsOpenQuotientMap π)\n    {V : Set (Set X)} (hV : IsTopologicalBasis V) : IsTopologicalBasis (Set.image π '' V)",
+   "code": "/-- The image of a topological basis under an open quotient map is a topological basis. -/\ntheorem _root_.IsOpenQuotientMap.isTopologicalBasis (h : IsOpenQuotientMap π)\n    {V : Set (Set X)} (hV : IsTopologicalBasis V) : IsTopologicalBasis (Set.image π '' V) := by\n  refine .of_hasBasis_nhds <| h.surjective.forall.mpr fun x ↦ ?_\n  have : 𝓝 (π x) |>.HasBasis (fun s ↦ s ∈ V ∧ x ∈ s) (fun s ↦ π '' s) := by\n    simpa only [← h.map_nhds_eq] using hV.nhds_hasBasis.map _\n  refine this.to_hasBasis' ?_ ?_\n  · intro s ⟨hs, hxs⟩\n    exact ⟨π '' s, ⟨mem_image_of_mem _ hs, mem_image_of_mem _ hxs⟩, .rfl⟩\n  · rintro - ⟨⟨s, hs, rfl⟩, hxs⟩\n    exact h.isOpenMap s (hV.isOpen hs) |>.mem_nhds hxs",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
   "IsOpenQuotientMap.piMap": {
    "file": "Mathlib/Topology/Constructions.lean",
    "module": "Mathlib.Topology.Constructions",
@@ -20049,6 +20387,58 @@
    "code": "/-- The **Wedderburn–Artin Theorem**: a semisimple ring is isomorphic to a\nproduct of matrix rings over division rings. -/\ntheorem exists_ringEquiv_pi_matrix_divisionRing :\n    ∃ (n : ℕ) (D : Fin n → Type u) (d : Fin n → ℕ) (_ : ∀ i, DivisionRing (D i)),\n      (∀ i, NeZero (d i)) ∧ Nonempty (R ≃+* Π i, Matrix (Fin (d i)) (Fin (d i)) (D i)) :=\n  have ⟨n, D, d, _, _, hd, ⟨e⟩⟩ := exists_algEquiv_pi_matrix_divisionRing ℕ R\n  ⟨n, D, d, _, hd, ⟨e⟩⟩",
    "copyright": "2025 Junyan Xu",
    "authors": "Junyan Xu"
+  },
+  "IsSeqClosed": {
+   "file": "Mathlib/Topology/Defs/Sequences.lean",
+   "module": "Mathlib.Topology.Defs.Sequences",
+   "line": 61,
+   "end": 62,
+   "start": 58,
+   "kind": "def",
+   "doc": "A set `s` is sequentially closed if for any converging sequence `x n` of elements of `s`, the\nlimit belongs to `s` as well. Note that the sequential closure of a set is not guaranteed to be\nsequentially closed.",
+   "statement": "def IsSeqClosed (s : Set X) : Prop",
+   "code": "/-- A set `s` is sequentially closed if for any converging sequence `x n` of elements of `s`, the\nlimit belongs to `s` as well. Note that the sequential closure of a set is not guaranteed to be\nsequentially closed. -/\ndef IsSeqClosed (s : Set X) : Prop :=\n  ∀ ⦃x : ℕ → X⦄ ⦃p : X⦄, (∀ n, x n ∈ s) → Tendsto x atTop (𝓝 p) → p ∈ s",
+   "copyright": "2018 Jan-David Salchow",
+   "authors": "Jan-David Salchow, Patrick Massot, Yury Kudryashov"
+  },
+  "IsSeqClosed.isClosed": {
+   "file": "Mathlib/Topology/Defs/Sequences.lean",
+   "module": "Mathlib.Topology.Defs.Sequences",
+   "line": 98,
+   "end": 100,
+   "start": 97,
+   "kind": "theorem",
+   "doc": "In a sequential space, a sequentially closed set is closed.",
+   "statement": "protected theorem IsSeqClosed.isClosed [SequentialSpace X] {s : Set X} (hs : IsSeqClosed s) :\n    IsClosed s",
+   "code": "/-- In a sequential space, a sequentially closed set is closed. -/\nprotected theorem IsSeqClosed.isClosed [SequentialSpace X] {s : Set X} (hs : IsSeqClosed s) :\n    IsClosed s :=\n  SequentialSpace.isClosed_of_seq s hs",
+   "copyright": "2018 Jan-David Salchow",
+   "authors": "Jan-David Salchow, Patrick Massot, Yury Kudryashov"
+  },
+  "IsSeqClosed.preimage": {
+   "file": "Mathlib/Topology/Sequences.lean",
+   "module": "Mathlib.Topology.Sequences",
+   "line": 208,
+   "end": 209,
+   "start": 206,
+   "kind": "theorem",
+   "doc": "The preimage of a sequentially closed set under a sequentially continuous map is sequentially\nclosed.",
+   "statement": "theorem IsSeqClosed.preimage {f : X → Y} {s : Set Y} (hs : IsSeqClosed s) (hf : SeqContinuous f) :\n    IsSeqClosed (f ⁻¹' s)",
+   "code": "/-- The preimage of a sequentially closed set under a sequentially continuous map is sequentially\nclosed. -/\ntheorem IsSeqClosed.preimage {f : X → Y} {s : Set Y} (hs : IsSeqClosed s) (hf : SeqContinuous f) :\n    IsSeqClosed (f ⁻¹' s) := fun _x _p hx hp => hs hx (hf hp)",
+   "copyright": "2018 Jan-David Salchow",
+   "authors": "Jan-David Salchow, Patrick Massot, Yury Kudryashov"
+  },
+  "IsSeqClosed.seqClosure_eq": {
+   "file": "Mathlib/Topology/Sequences.lean",
+   "module": "Mathlib.Topology.Sequences",
+   "line": 88,
+   "end": 89,
+   "start": 87,
+   "kind": "theorem",
+   "doc": "The sequential closure of a sequentially closed set is the set itself.",
+   "statement": "theorem IsSeqClosed.seqClosure_eq {s : Set X} (hs : IsSeqClosed s) : seqClosure s = s",
+   "code": "/-- The sequential closure of a sequentially closed set is the set itself. -/\ntheorem IsSeqClosed.seqClosure_eq {s : Set X} (hs : IsSeqClosed s) : seqClosure s = s :=\n  Subset.antisymm (fun _p ⟨_x, hx, hp⟩ => hs hx hp) subset_seqClosure",
+   "copyright": "2018 Jan-David Salchow",
+   "authors": "Jan-David Salchow, Patrick Massot, Yury Kudryashov"
   },
   "IsStationary": {
    "file": "Mathlib/SetTheory/Cardinal/Cofinality/Club.lean",
@@ -20950,6 +21340,45 @@
    "copyright": "2022 Yaël Dillies",
    "authors": "Yaël Dillies"
   },
+  "LindelofSpace": {
+   "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+   "module": "Mathlib.Topology.Compactness.Lindelof",
+   "line": 487,
+   "end": 489,
+   "start": 486,
+   "kind": "class",
+   "doc": "X is a Lindelöf space iff every open cover has a countable subcover.",
+   "statement": "class LindelofSpace (X : Type*) [TopologicalSpace X] : Prop",
+   "code": "/-- X is a Lindelöf space iff every open cover has a countable subcover. -/\nclass LindelofSpace (X : Type*) [TopologicalSpace X] : Prop where\n  /-- In a Lindelöf space, `Set.univ` is a Lindelöf set. -/\n  isLindelof_univ : IsLindelof (univ : Set X)",
+   "copyright": "2023 Josha Dekker",
+   "authors": "Josha Dekker"
+  },
+  "LindelofSpace.elim_nhds_subcover": {
+   "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+   "module": "Mathlib.Topology.Compactness.Lindelof",
+   "line": 504,
+   "end": 508,
+   "start": 504,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem LindelofSpace.elim_nhds_subcover [LindelofSpace X] (U : X → Set X) (hU : ∀ x, U x ∈ 𝓝 x) :\n    ∃ t : Set X, t.Countable ∧ ⋃ x ∈ t, U x = univ",
+   "code": "theorem LindelofSpace.elim_nhds_subcover [LindelofSpace X] (U : X → Set X) (hU : ∀ x, U x ∈ 𝓝 x) :\n    ∃ t : Set X, t.Countable ∧ ⋃ x ∈ t, U x = univ := by\n  obtain ⟨t, tc, -, s⟩ := IsLindelof.elim_nhds_subcover isLindelof_univ U fun x _ => hU x\n  use t, tc\n  apply top_unique s",
+   "copyright": "2023 Josha Dekker",
+   "authors": "Josha Dekker"
+  },
+  "LindelofSpace.of_continuous_surjective": {
+   "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+   "module": "Mathlib.Topology.Compactness.Lindelof",
+   "line": 693,
+   "end": 697,
+   "start": 692,
+   "kind": "theorem",
+   "doc": "A continuous image of a Lindelöf set is a Lindelöf set within the codomain.",
+   "statement": "theorem LindelofSpace.of_continuous_surjective {f : X → Y} [LindelofSpace X] (hf : Continuous f)\n    (hsur : Function.Surjective f) : LindelofSpace Y",
+   "code": "/-- A continuous image of a Lindelöf set is a Lindelöf set within the codomain. -/\ntheorem LindelofSpace.of_continuous_surjective {f : X → Y} [LindelofSpace X] (hf : Continuous f)\n    (hsur : Function.Surjective f) : LindelofSpace Y where\n  isLindelof_univ := by\n    rw [← Set.image_univ_of_surjective hsur]\n    exact IsLindelof.image (isLindelof_univ_iff.mpr ‹_›) hf",
+   "copyright": "2023 Josha Dekker",
+   "authors": "Josha Dekker"
+  },
   "LinearEquiv.continuous_symm": {
    "file": "Mathlib/Analysis/Normed/Operator/Banach.lean",
    "module": "Mathlib.Analysis.Normed.Operator.Banach",
@@ -21469,6 +21898,32 @@
    "code": "/-- A point `x` is a cluster point of a sequence `u` along a filter `F` if it is a cluster point\nof `map u F`. -/\ndef MapClusterPt {ι : Type*} (x : X) (F : Filter ι) (u : ι → X) : Prop :=\n  ClusterPt x (map u F)",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Jeremy Avigad"
+  },
+  "MapClusterPt.exists_seq_tendsto": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 758,
+   "end": 761,
+   "start": 758,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem _root_.MapClusterPt.exists_seq_tendsto {ι : Type*} {f : Filter ι} [IsCountablyGenerated f]\n    {x : α} {u : ι → α} (hx : MapClusterPt x f u) :\n    ∃ ψ : ℕ → ι, Tendsto (u ∘ ψ) atTop (𝓝 x) ∧ Tendsto ψ atTop f",
+   "code": "theorem _root_.MapClusterPt.exists_seq_tendsto {ι : Type*} {f : Filter ι} [IsCountablyGenerated f]\n    {x : α} {u : ι → α} (hx : MapClusterPt x f u) :\n    ∃ ψ : ℕ → ι, Tendsto (u ∘ ψ) atTop (𝓝 x) ∧ Tendsto ψ atTop f := by\n  grind [exists_seq_comp_tendsto hx]",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "MapClusterPt.tendsto_subseq": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 765,
+   "end": 767,
+   "start": 763,
+   "kind": "theorem",
+   "doc": "In a first-countable space, a cluster point `x` of a sequence\nis the limit of some subsequence.",
+   "statement": "theorem _root_.MapClusterPt.tendsto_subseq {u : ℕ → α} (hx : MapClusterPt x atTop u) :\n    ∃ ψ : ℕ → ℕ, StrictMono ψ ∧ Tendsto (u ∘ ψ) atTop (𝓝 x)",
+   "code": "/-- In a first-countable space, a cluster point `x` of a sequence\nis the limit of some subsequence. -/\ntheorem _root_.MapClusterPt.tendsto_subseq {u : ℕ → α} (hx : MapClusterPt x atTop u) :\n    ∃ ψ : ℕ → ℕ, StrictMono ψ ∧ Tendsto (u ∘ ψ) atTop (𝓝 x) :=\n  subseq_tendsto_of_neBot hx",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
   },
   "Matrix.GeneralLinearGroup": {
    "file": "Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/Defs.lean",
@@ -24033,6 +24488,19 @@
    "code": "/-- Order without top elements. -/\n@[to_dual, mk_iff noTopOrder_iff']\nclass NoTopOrder (α : Type*) [LE α] : Prop where\n  /-- For each term `a`, there is some `b` which is either incomparable or strictly larger. -/\n  exists_not_le (a : α) : ∃ b, ¬b ≤ a",
    "copyright": "2014 Jeremy Avigad",
    "authors": "Jeremy Avigad, Yury Kudryashov, Yaël Dillies"
+  },
+  "NonLindelofSpace": {
+   "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+   "module": "Mathlib.Topology.Compactness.Lindelof",
+   "line": 541,
+   "end": 543,
+   "start": 540,
+   "kind": "class",
+   "doc": "`X` is a non-Lindelöf topological space if it is not a Lindelöf space.",
+   "statement": "class NonLindelofSpace (X : Type*) [TopologicalSpace X] : Prop",
+   "code": "/-- `X` is a non-Lindelöf topological space if it is not a Lindelöf space. -/\nclass NonLindelofSpace (X : Type*) [TopologicalSpace X] : Prop where\n  /-- In a non-Lindelöf space, `Set.univ` is not a Lindelöf set. -/\n  nonLindelof_univ : ¬IsLindelof (univ : Set X)",
+   "copyright": "2023 Josha Dekker",
+   "authors": "Josha Dekker"
   },
   "NonUnitalAlgHom.norm_apply_le_self": {
    "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
@@ -30296,6 +30764,19 @@
    "copyright": "2018 Mario Carneiro",
    "authors": "Mario Carneiro"
   },
+  "Pairwise.countable_of_isOpen_disjoint": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 478,
+   "end": 486,
+   "start": 477,
+   "kind": "theorem",
+   "doc": "In a separable space, a family of nonempty disjoint open sets is countable.",
+   "statement": "theorem _root_.Pairwise.countable_of_isOpen_disjoint [SeparableSpace α] {ι : Type*}\n    {s : ι → Set α} (hd : Pairwise (Disjoint on s)) (ho : ∀ i, IsOpen (s i))\n    (hne : ∀ i, (s i).Nonempty) : Countable ι",
+   "code": "/-- In a separable space, a family of nonempty disjoint open sets is countable. -/\ntheorem _root_.Pairwise.countable_of_isOpen_disjoint [SeparableSpace α] {ι : Type*}\n    {s : ι → Set α} (hd : Pairwise (Disjoint on s)) (ho : ∀ i, IsOpen (s i))\n    (hne : ∀ i, (s i).Nonempty) : Countable ι := by\n  rcases exists_countable_dense α with ⟨u, u_countable, u_dense⟩\n  choose f hfu hfs using fun i ↦ u_dense.exists_mem_open (ho i) (hne i)\n  have f_inj : Injective f := fun i j hij ↦\n    hd.eq <| not_disjoint_iff.2 ⟨f i, hfs i, hij.symm ▸ hfs j⟩\n  have := u_countable.to_subtype\n  exact (f_inj.codRestrict hfu).countable",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
   "Partrec": {
    "file": "Mathlib/Computability/Partrec.lean",
    "module": "Mathlib.Computability.Partrec",
@@ -33065,6 +33546,32 @@
    "copyright": "2021 Alex Kontorovich, Heather Macbeth",
    "authors": "Alex Kontorovich, Heather Macbeth"
   },
+  "Quotient.instSequentialSpace": {
+   "file": "Mathlib/Topology/Sequences.lean",
+   "module": "Mathlib.Topology.Sequences",
+   "line": 248,
+   "end": 250,
+   "start": 247,
+   "kind": "instance",
+   "doc": "The quotient of a sequential space is a sequential space.",
+   "statement": "instance Quotient.instSequentialSpace [SequentialSpace X] {s : Setoid X} :\n    SequentialSpace (Quotient s)",
+   "code": "/-- The quotient of a sequential space is a sequential space. -/\ninstance Quotient.instSequentialSpace [SequentialSpace X] {s : Setoid X} :\n    SequentialSpace (Quotient s) :=\n  isQuotientMap_quot_mk.sequentialSpace",
+   "copyright": "2018 Jan-David Salchow",
+   "authors": "Jan-David Salchow, Patrick Massot, Yury Kudryashov"
+  },
+  "Quotient.lindelofSpace": {
+   "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+   "module": "Mathlib.Topology.Compactness.Lindelof",
+   "line": 689,
+   "end": 690,
+   "start": 689,
+   "kind": "instance",
+   "doc": "",
+   "statement": "instance Quotient.lindelofSpace {s : Setoid X} [LindelofSpace X] : LindelofSpace (Quotient s)",
+   "code": "instance Quotient.lindelofSpace {s : Setoid X} [LindelofSpace X] : LindelofSpace (Quotient s) :=\n  Quot.lindelofSpace",
+   "copyright": "2023 Josha Dekker",
+   "authors": "Josha Dekker"
+  },
   "QuotientGroup.completeSpace_left'": {
    "file": "Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean",
    "module": "Mathlib.Topology.Algebra.IsUniformGroup.Basic",
@@ -33884,6 +34391,32 @@
    "copyright": "2018 Johannes Hölzl",
    "authors": "Johannes Hölzl"
   },
+  "SecondCountableTopology": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 789,
+   "end": 791,
+   "start": 788,
+   "kind": "class",
+   "doc": "A second-countable space is one with a countable basis.",
+   "statement": "class _root_.SecondCountableTopology : Prop",
+   "code": "/-- A second-countable space is one with a countable basis. -/\nclass _root_.SecondCountableTopology : Prop where\n  /-- There exists a countable set of sets that generates the topology. -/\n  is_open_generated_countable : ∃ b : Set (Set α), b.Countable ∧ t = TopologicalSpace.generateFrom b",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "SecondCountableTopology.toHereditarilyLindelof": {
+   "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+   "module": "Mathlib.Topology.Compactness.Lindelof",
+   "line": 731,
+   "end": 739,
+   "start": 731,
+   "kind": "instance",
+   "doc": "",
+   "statement": "instance (priority := 100) SecondCountableTopology.toHereditarilyLindelof\n    [SecondCountableTopology X] : HereditarilyLindelofSpace X",
+   "code": "instance (priority := 100) SecondCountableTopology.toHereditarilyLindelof\n    [SecondCountableTopology X] : HereditarilyLindelofSpace X where\n  isHereditarilyLindelof_univ t _ _ := by\n    apply isLindelof_iff_countable_subcover.mpr\n    intro ι U hι hcover\n    have := @isOpen_iUnion_countable X _ _ ι U hι\n    rcases this with ⟨t, ⟨htc, htu⟩⟩\n    use t, htc\n    exact subset_of_subset_of_eq hcover (id htu.symm)",
+   "copyright": "2023 Josha Dekker",
+   "authors": "Josha Dekker"
+  },
   "SemilinearMapClass.bound_of_continuous": {
    "file": "Mathlib/Analysis/Normed/Operator/Basic.lean",
    "module": "Mathlib.Analysis.Normed.Operator.Basic",
@@ -33910,6 +34443,71 @@
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
   },
+  "SeqContinuous": {
+   "file": "Mathlib/Topology/Defs/Sequences.lean",
+   "module": "Mathlib.Topology.Defs.Sequences",
+   "line": 66,
+   "end": 67,
+   "start": 64,
+   "kind": "def",
+   "doc": "A function between topological spaces is sequentially continuous if it commutes with limit of\nconvergent sequences.",
+   "statement": "def SeqContinuous (f : X → Y) : Prop",
+   "code": "/-- A function between topological spaces is sequentially continuous if it commutes with limit of\nconvergent sequences. -/\ndef SeqContinuous (f : X → Y) : Prop :=\n  ∀ ⦃x : ℕ → X⦄ ⦃p : X⦄, Tendsto x atTop (𝓝 p) → Tendsto (f ∘ x) atTop (𝓝 (f p))",
+   "copyright": "2018 Jan-David Salchow",
+   "authors": "Jan-David Salchow, Patrick Massot, Yury Kudryashov"
+  },
+  "SeqContinuous.continuous": {
+   "file": "Mathlib/Topology/Sequences.lean",
+   "module": "Mathlib.Topology.Sequences",
+   "line": 216,
+   "end": 218,
+   "start": 215,
+   "kind": "theorem",
+   "doc": "A sequentially continuous function defined on a sequential space is continuous.",
+   "statement": "protected theorem SeqContinuous.continuous [SequentialSpace X] {f : X → Y} (hf : SeqContinuous f) :\n    Continuous f",
+   "code": "/-- A sequentially continuous function defined on a sequential space is continuous. -/\nprotected theorem SeqContinuous.continuous [SequentialSpace X] {f : X → Y} (hf : SeqContinuous f) :\n    Continuous f :=\n  continuous_iff_isClosed.mpr fun _s hs => (hs.isSeqClosed.preimage hf).isClosed",
+   "copyright": "2018 Jan-David Salchow",
+   "authors": "Jan-David Salchow, Patrick Massot, Yury Kudryashov"
+  },
+  "SequentialSpace": {
+   "file": "Mathlib/Topology/Defs/Sequences.lean",
+   "module": "Mathlib.Topology.Defs.Sequences",
+   "line": 92,
+   "end": 93,
+   "start": 90,
+   "kind": "class",
+   "doc": "A topological space is said to be a *sequential space* if any sequentially closed set in this\nspace is closed. This condition is weaker than being a Fréchet-Urysohn space.",
+   "statement": "class SequentialSpace : Prop",
+   "code": "/-- A topological space is said to be a *sequential space* if any sequentially closed set in this\nspace is closed. This condition is weaker than being a Fréchet-Urysohn space. -/\nclass SequentialSpace : Prop where\n  isClosed_of_seq : ∀ s : Set X, IsSeqClosed s → IsClosed s",
+   "copyright": "2018 Jan-David Salchow",
+   "authors": "Jan-David Salchow, Patrick Massot, Yury Kudryashov"
+  },
+  "SequentialSpace.coinduced": {
+   "file": "Mathlib/Topology/Sequences.lean",
+   "module": "Mathlib.Topology.Sequences",
+   "line": 226,
+   "end": 229,
+   "start": 226,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem SequentialSpace.coinduced [SequentialSpace X] {Y} (f : X → Y) :\n    @SequentialSpace Y (.coinduced f ‹_›)",
+   "code": "theorem SequentialSpace.coinduced [SequentialSpace X] {Y} (f : X → Y) :\n    @SequentialSpace Y (.coinduced f ‹_›) :=\n  letI : TopologicalSpace Y := .coinduced f ‹_›\n  ⟨fun _ hs ↦ isClosed_coinduced.2 (hs.preimage continuous_coinduced_rng.seqContinuous).isClosed⟩",
+   "copyright": "2018 Jan-David Salchow",
+   "authors": "Jan-David Salchow, Patrick Massot, Yury Kudryashov"
+  },
+  "SequentialSpace.iSup": {
+   "file": "Mathlib/Topology/Sequences.lean",
+   "module": "Mathlib.Topology.Sequences",
+   "line": 231,
+   "end": 236,
+   "start": 231,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "protected theorem SequentialSpace.iSup {X} {ι : Sort*} {t : ι → TopologicalSpace X}\n    (h : ∀ i, @SequentialSpace X (t i)) : @SequentialSpace X (⨆ i, t i)",
+   "code": "protected theorem SequentialSpace.iSup {X} {ι : Sort*} {t : ι → TopologicalSpace X}\n    (h : ∀ i, @SequentialSpace X (t i)) : @SequentialSpace X (⨆ i, t i) := by\n  let : TopologicalSpace X := ⨆ i, t i\n  refine ⟨fun s hs ↦ isClosed_iSup_iff.2 fun i ↦ ?_⟩\n  let := t i\n  exact IsSeqClosed.isClosed fun u x hus hux ↦ hs hus <| hux.mono_right <| nhds_mono <| le_iSup _ _",
+   "copyright": "2018 Jan-David Salchow",
+   "authors": "Jan-David Salchow, Patrick Massot, Yury Kudryashov"
+  },
   "Set.Countable.image": {
    "file": "Mathlib/Data/Set/Countable.lean",
    "module": "Mathlib.Data.Set.Countable",
@@ -33933,6 +34531,45 @@
    "doc": "",
    "statement": "theorem Set.Countable.isGδ_compl {s : Set X} [T1Space X] (hs : s.Countable) : IsGδ sᶜ",
    "code": "theorem Set.Countable.isGδ_compl {s : Set X} [T1Space X] (hs : s.Countable) : IsGδ sᶜ := by\n  rw [← biUnion_of_singleton s, compl_iUnion₂]\n  exact .biInter hs fun x _ => .compl_singleton x",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "Set.Countable.isLindelof": {
+   "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+   "module": "Mathlib.Topology.Compactness.Lindelof",
+   "line": 363,
+   "end": 364,
+   "start": 363,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem Set.Countable.isLindelof (hs : s.Countable) : IsLindelof s",
+   "code": "theorem Set.Countable.isLindelof (hs : s.Countable) : IsLindelof s :=\n  biUnion_of_singleton s ▸ hs.isLindelof_biUnion fun _ _ => isLindelof_singleton",
+   "copyright": "2023 Josha Dekker",
+   "authors": "Josha Dekker"
+  },
+  "Set.Countable.isLindelof_biUnion": {
+   "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+   "module": "Mathlib.Topology.Compactness.Lindelof",
+   "line": 321,
+   "end": 337,
+   "start": 321,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem Set.Countable.isLindelof_biUnion {s : Set ι} {f : ι → Set X} (hs : s.Countable)\n    (hf : ∀ i ∈ s, IsLindelof (f i)) : IsLindelof (⋃ i ∈ s, f i)",
+   "code": "theorem Set.Countable.isLindelof_biUnion {s : Set ι} {f : ι → Set X} (hs : s.Countable)\n    (hf : ∀ i ∈ s, IsLindelof (f i)) : IsLindelof (⋃ i ∈ s, f i) := by\n  apply isLindelof_of_countable_subcover\n  intro i U hU hUcover\n  have hiU : ∀ i ∈ s, f i ⊆ ⋃ i, U i :=\n    fun _ is ↦ _root_.subset_trans (subset_biUnion_of_mem is) hUcover\n  have iSets := fun i is ↦ (hf i is).elim_countable_subcover U hU (hiU i is)\n  choose! r hr using iSets\n  use ⋃ i ∈ s, r i\n  constructor\n  · refine (Countable.biUnion_iff hs).mpr ?h.left.a\n    exact fun s hs ↦ (hr s hs).1\n  · refine iUnion₂_subset ?h.right.h\n    intro i is\n    simp only [mem_iUnion, exists_prop, iUnion_exists, biUnion_and']\n    intro x hx\n    exact mem_biUnion is ((hr i is).2 hx)",
+   "copyright": "2023 Josha Dekker",
+   "authors": "Josha Dekker"
+  },
+  "Set.Countable.isSeparable": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 537,
+   "end": 538,
+   "start": 537,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem _root_.Set.Countable.isSeparable {s : Set α} (hs : s.Countable) : IsSeparable s",
+   "code": "theorem _root_.Set.Countable.isSeparable {s : Set α} (hs : s.Countable) : IsSeparable s :=\n  ⟨s, hs, subset_closure⟩",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro"
   },
@@ -34391,6 +35028,19 @@
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro"
   },
+  "Set.Finite.isLindelof": {
+   "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+   "module": "Mathlib.Topology.Compactness.Lindelof",
+   "line": 366,
+   "end": 367,
+   "start": 366,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem Set.Finite.isLindelof (hs : s.Finite) : IsLindelof s",
+   "code": "theorem Set.Finite.isLindelof (hs : s.Finite) : IsLindelof s :=\n  biUnion_of_singleton s ▸ hs.isLindelof_biUnion fun _ _ => isLindelof_singleton",
+   "copyright": "2023 Josha Dekker",
+   "authors": "Josha Dekker"
+  },
   "Set.Finite.isOpen_sInter": {
    "file": "Mathlib/Topology/Basic.lean",
    "module": "Mathlib.Topology.Basic",
@@ -34403,6 +35053,19 @@
    "code": "theorem Set.Finite.isOpen_sInter {s : Set (Set X)} (hs : s.Finite) (h : ∀ t ∈ s, IsOpen t) :\n    IsOpen (⋂₀ s) := by\n  induction s, hs using Set.Finite.induction_on with\n  | empty => rw [sInter_empty]; exact isOpen_univ\n  | insert _ _ ih =>\n    simp only [sInter_insert, forall_mem_insert] at h ⊢\n    exact h.1.inter (ih h.2)",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Jeremy Avigad"
+  },
+  "Set.PairwiseDisjoint.countable_of_isOpen": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 489,
+   "end": 492,
+   "start": 488,
+   "kind": "theorem",
+   "doc": "In a separable space, a family of nonempty disjoint open sets is countable.",
+   "statement": "theorem _root_.Set.PairwiseDisjoint.countable_of_isOpen [SeparableSpace α] {ι : Type*}\n    {s : ι → Set α} {a : Set ι} (h : a.PairwiseDisjoint s) (ho : ∀ i ∈ a, IsOpen (s i))\n    (hne : ∀ i ∈ a, (s i).Nonempty) : a.Countable",
+   "code": "/-- In a separable space, a family of nonempty disjoint open sets is countable. -/\ntheorem _root_.Set.PairwiseDisjoint.countable_of_isOpen [SeparableSpace α] {ι : Type*}\n    {s : ι → Set α} {a : Set ι} (h : a.PairwiseDisjoint s) (ho : ∀ i ∈ a, IsOpen (s i))\n    (hne : ∀ i ∈ a, (s i).Nonempty) : a.Countable :=\n  (h.subtype _ _).countable_of_isOpen_disjoint (Subtype.forall.2 ho) (Subtype.forall.2 hne)",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
   },
   "Set.TermDefinable": {
    "file": "Mathlib/ModelTheory/Definability.lean",
@@ -34728,6 +35391,19 @@
    "code": "theorem termDefinable₁_iff_exists_term {f : M → M} : A.TermDefinable₁ L f ↔\n    ∃ φ : L[[A]].Term Unit, f = φ.realize ∘ Function.const _ := by\n  refine exists_congr fun φ ↦ ?_\n  rw [funext_iff, funext_iff, (Equiv.funUnique Unit M).forall_congr']\n  simp only [Equiv.funUnique_symm_apply, uniqueElim_const, Function.comp_apply]\n  congr!",
    "copyright": "2021 Aaron Anderson",
    "authors": "Aaron Anderson"
+  },
+  "Sigma.instSequentialSpace": {
+   "file": "Mathlib/Topology/Sequences.lean",
+   "module": "Mathlib.Topology.Sequences",
+   "line": 258,
+   "end": 260,
+   "start": 257,
+   "kind": "instance",
+   "doc": "The disjoint union of an indexed family of sequential spaces is a sequential space.",
+   "statement": "instance Sigma.instSequentialSpace {ι : Type*} {X : ι → Type*}\n    [∀ i, TopologicalSpace (X i)] [∀ i, SequentialSpace (X i)] : SequentialSpace (Σ i, X i)",
+   "code": "/-- The disjoint union of an indexed family of sequential spaces is a sequential space. -/\ninstance Sigma.instSequentialSpace {ι : Type*} {X : ι → Type*}\n    [∀ i, TopologicalSpace (X i)] [∀ i, SequentialSpace (X i)] : SequentialSpace (Σ i, X i) :=\n  .iSup fun _ ↦ .coinduced _",
+   "copyright": "2018 Jan-David Salchow",
+   "authors": "Jan-David Salchow, Patrick Massot, Yury Kudryashov"
   },
   "SimpleGraph.structure": {
    "file": "Mathlib/ModelTheory/Graph.lean",
@@ -35658,6 +36334,19 @@
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
   },
+  "Subtype.instFrechetUrysohnSpace": {
+   "file": "Mathlib/Topology/Sequences.lean",
+   "module": "Mathlib.Topology.Sequences",
+   "line": 168,
+   "end": 170,
+   "start": 167,
+   "kind": "instance",
+   "doc": "Subtype of a Fréchet-Urysohn space is a Fréchet-Urysohn space.",
+   "statement": "instance Subtype.instFrechetUrysohnSpace [FrechetUrysohnSpace X] {p : X → Prop} :\n    FrechetUrysohnSpace (Subtype p)",
+   "code": "/-- Subtype of a Fréchet-Urysohn space is a Fréchet-Urysohn space. -/\ninstance Subtype.instFrechetUrysohnSpace [FrechetUrysohnSpace X] {p : X → Prop} :\n    FrechetUrysohnSpace (Subtype p) :=\n  IsInducing.subtypeVal.frechetUrysohnSpace",
+   "copyright": "2018 Jan-David Salchow",
+   "authors": "Jan-David Salchow, Patrick Massot, Yury Kudryashov"
+  },
   "SuccOrder.accPt_principal": {
    "file": "Mathlib/Topology/Order/SuccPred.lean",
    "module": "Mathlib.Topology.Order.SuccPred",
@@ -35709,6 +36398,19 @@
    "code": "instance linearOrder [LinearOrder α] [LinearOrder β] : LinearOrder (α ⊕ₗ β) :=\n  { Lex.partialOrder with\n    le_total := total_of (Lex (· ≤ ·) (· ≤ ·)),\n    toDecidableLE := instDecidableRelSumLex,\n    toDecidableLT := instDecidableRelSumLex,\n    toDecidableEq := instDecidableEqSum }",
    "copyright": "2021 Yaël Dillies",
    "authors": "Yaël Dillies"
+  },
+  "Sum.instSequentialSpace": {
+   "file": "Mathlib/Topology/Sequences.lean",
+   "module": "Mathlib.Topology.Sequences",
+   "line": 253,
+   "end": 255,
+   "start": 252,
+   "kind": "instance",
+   "doc": "The sum (disjoint union) of two sequential spaces is a sequential space.",
+   "statement": "instance Sum.instSequentialSpace [SequentialSpace X] [SequentialSpace Y] :\n    SequentialSpace (X ⊕ Y)",
+   "code": "/-- The sum (disjoint union) of two sequential spaces is a sequential space. -/\ninstance Sum.instSequentialSpace [SequentialSpace X] [SequentialSpace Y] :\n    SequentialSpace (X ⊕ Y) :=\n  .sup (.coinduced Sum.inl) (.coinduced Sum.inr)",
+   "copyright": "2018 Jan-David Salchow",
+   "authors": "Jan-David Salchow, Patrick Massot, Yury Kudryashov"
   },
   "TopologicalAbelianization": {
    "file": "Mathlib/Topology/Algebra/Group/TopologicalAbelianization.lean",
@@ -35856,6 +36558,19 @@
     "Q179899"
    ]
   },
+  "TopologicalSpace.Countable.to_separableSpace": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 385,
+   "end": 386,
+   "start": 385,
+   "kind": "instance",
+   "doc": "",
+   "statement": "instance (priority := 100) Countable.to_separableSpace [Countable α] : SeparableSpace α",
+   "code": "instance (priority := 100) Countable.to_separableSpace [Countable α] : SeparableSpace α where\n  exists_countable_dense := ⟨Set.univ, Set.countable_univ, dense_univ⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
   "TopologicalSpace.GenerateOpen": {
    "file": "Mathlib/Topology/Order.lean",
    "module": "Mathlib.Topology.Order",
@@ -35907,6 +36622,305 @@
    "code": "/-- A disjoint union of completely metrizable spaces is completely metrizable. -/\ninstance sigma {ι : Type*} {X : ι → Type*} [∀ n, TopologicalSpace (X n)]\n    [∀ n, IsCompletelyMetrizableSpace (X n)] : IsCompletelyMetrizableSpace (Σ n, X n) :=\n  letI := fun n ↦ upgradeIsCompletelyMetrizable (X n)\n  letI : MetricSpace (Σ n, X n) := Metric.Sigma.metricSpace\n  haveI : CompleteSpace (Σ n, X n) := Metric.Sigma.completeSpace\n  inferInstance",
    "copyright": "2025 Etienne Marion",
    "authors": "Etienne Marion"
+  },
+  "TopologicalSpace.IsSeparable": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 505,
+   "end": 506,
+   "start": 500,
+   "kind": "def",
+   "doc": "A set `s` in a topological space is separable if it is contained in the closure of a countable\nset `c`. Beware that this definition does not require that `c` is contained in `s` (to express the\nlatter, use `TopologicalSpace.SeparableSpace s` or\n`TopologicalSpace.IsSeparable (univ : Set s)`). In metric spaces, the two definitions are\nequivalent, see `TopologicalSpace.IsSeparable.separableSpace`.",
+   "statement": "def IsSeparable (s : Set α)",
+   "code": "/-- A set `s` in a topological space is separable if it is contained in the closure of a countable\nset `c`. Beware that this definition does not require that `c` is contained in `s` (to express the\nlatter, use `TopologicalSpace.SeparableSpace s` or\n`TopologicalSpace.IsSeparable (univ : Set s)`). In metric spaces, the two definitions are\nequivalent, see `TopologicalSpace.IsSeparable.separableSpace`. -/\ndef IsSeparable (s : Set α) :=\n  ∃ c : Set α, c.Countable ∧ s ⊆ closure c",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "TopologicalSpace.IsSeparable.iUnion": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 512,
+   "end": 516,
+   "start": 512,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem IsSeparable.iUnion {ι : Sort*} [Countable ι] {s : ι → Set α}\n    (hs : ∀ i, IsSeparable (s i)) : IsSeparable (⋃ i, s i)",
+   "code": "theorem IsSeparable.iUnion {ι : Sort*} [Countable ι] {s : ι → Set α}\n    (hs : ∀ i, IsSeparable (s i)) : IsSeparable (⋃ i, s i) := by\n  choose c hc h'c using hs\n  refine ⟨⋃ i, c i, countable_iUnion hc, iUnion_subset_iff.2 fun i => ?_⟩\n  exact (h'c i).trans (closure_mono (subset_iUnion _ i))",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "TopologicalSpace.IsSeparable.image": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 579,
+   "end": 584,
+   "start": 579,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem IsSeparable.image {β : Type*} [TopologicalSpace β] {s : Set α} (hs : IsSeparable s)\n    {f : α → β} (hf : Continuous f) : IsSeparable (f '' s)",
+   "code": "theorem IsSeparable.image {β : Type*} [TopologicalSpace β] {s : Set α} (hs : IsSeparable s)\n    {f : α → β} (hf : Continuous f) : IsSeparable (f '' s) := by\n  rcases hs with ⟨c, c_count, hc⟩\n  refine ⟨f '' c, c_count.image _, ?_⟩\n  rw [image_subset_iff]\n  exact hc.trans (closure_subset_preimage_closure_image hf)",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "TopologicalSpace.IsSeparable.mono": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 508,
+   "end": 510,
+   "start": 508,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem IsSeparable.mono {s u : Set α} (hs : IsSeparable s) (hu : u ⊆ s) : IsSeparable u",
+   "code": "theorem IsSeparable.mono {s u : Set α} (hs : IsSeparable s) (hu : u ⊆ s) : IsSeparable u := by\n  rcases hs with ⟨c, c_count, hs⟩\n  exact ⟨c, c_count, hu.trans hs⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "TopologicalSpace.IsSeparable.of_separableSpace": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 601,
+   "end": 602,
+   "start": 601,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem IsSeparable.of_separableSpace [h : SeparableSpace α] (s : Set α) : IsSeparable s",
+   "code": "theorem IsSeparable.of_separableSpace [h : SeparableSpace α] (s : Set α) : IsSeparable s :=\n  IsSeparable.mono (isSeparable_univ_iff.2 h) (subset_univ _)",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "TopologicalSpace.IsSeparable.of_subtype": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 598,
+   "end": 599,
+   "start": 598,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem IsSeparable.of_subtype (s : Set α) [SeparableSpace s] : IsSeparable s",
+   "code": "theorem IsSeparable.of_subtype (s : Set α) [SeparableSpace s] : IsSeparable s := by\n  simpa using isSeparable_range (continuous_subtypeVal (p := (· ∈ s)))",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "TopologicalSpace.IsSeparable.prod": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 570,
+   "end": 577,
+   "start": 570,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "lemma IsSeparable.prod {β : Type*} [TopologicalSpace β]\n    {s : Set α} {t : Set β} (hs : IsSeparable s) (ht : IsSeparable t) :\n    IsSeparable (s ×ˢ t)",
+   "code": "lemma IsSeparable.prod {β : Type*} [TopologicalSpace β]\n    {s : Set α} {t : Set β} (hs : IsSeparable s) (ht : IsSeparable t) :\n    IsSeparable (s ×ˢ t) := by\n  rcases hs with ⟨cs, cs_count, hcs⟩\n  rcases ht with ⟨ct, ct_count, hct⟩\n  refine ⟨cs ×ˢ ct, cs_count.prod ct_count, ?_⟩\n  rw [closure_prod_eq]\n  gcongr",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "TopologicalSpace.IsSeparable.univ_pi": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 543,
+   "end": 563,
+   "start": 543,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem IsSeparable.univ_pi {ι : Type*} [Countable ι] {X : ι → Type*} {s : ∀ i, Set (X i)}\n    [∀ i, TopologicalSpace (X i)] (h : ∀ i, IsSeparable (s i)) :\n    IsSeparable (univ.pi s)",
+   "code": "theorem IsSeparable.univ_pi {ι : Type*} [Countable ι] {X : ι → Type*} {s : ∀ i, Set (X i)}\n    [∀ i, TopologicalSpace (X i)] (h : ∀ i, IsSeparable (s i)) :\n    IsSeparable (univ.pi s) := by\n  classical\n  rcases eq_empty_or_nonempty (univ.pi s) with he | ⟨f₀, -⟩\n  · rw [he]\n    exact countable_empty.isSeparable\n  · choose c c_count hc using h\n    have := fun i ↦ (c_count i).to_subtype\n    set g : (I : Finset ι) × ((i : I) → c i) → (i : ι) → X i := fun ⟨I, f⟩ i ↦\n      if hi : i ∈ I then f ⟨i, hi⟩ else f₀ i\n    refine ⟨range g, countable_range g, fun f hf ↦ mem_closure_iff.2 fun o ho hfo ↦ ?_⟩\n    rcases isOpen_pi_iff.1 ho f hfo with ⟨I, u, huo, hI⟩\n    rsuffices ⟨f, hf⟩ : ∃ f : (i : I) → c i, g ⟨I, f⟩ ∈ Set.pi I u\n    · exact ⟨g ⟨I, f⟩, hI hf, mem_range_self (f := g) ⟨I, f⟩⟩\n    suffices H : ∀ i ∈ I, (u i ∩ c i).Nonempty by\n      choose f hfu hfc using H\n      refine ⟨fun i ↦ ⟨f i i.property, hfc i i.property⟩, fun i (hi : i ∈ I) ↦ ?_⟩\n      simpa only [g, dite_eq_left hi] using hfu i hi\n    intro i hi\n    exact mem_closure_iff.1 (hc i <| hf _ trivial) _ (huo i hi).1 (huo i hi).2",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "TopologicalSpace.IsTopologicalBasis": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 74,
+   "end": 80,
+   "start": 71,
+   "kind": "structure",
+   "doc": "A topological basis is one that satisfies the necessary conditions so that\n  it suffices to take unions of the basis sets to get a topology (without taking\n  finite intersections as well).",
+   "statement": "structure IsTopologicalBasis (s : Set (Set α)) : Prop",
+   "code": "/-- A topological basis is one that satisfies the necessary conditions so that\n  it suffices to take unions of the basis sets to get a topology (without taking\n  finite intersections as well). -/\nstructure IsTopologicalBasis (s : Set (Set α)) : Prop where\n  /-- For every point `x`, the set of `t ∈ s` such that `x ∈ t` is directed downwards. -/\n  exists_subset_inter : ∀ t₁ ∈ s, ∀ t₂ ∈ s, ∀ x ∈ t₁ ∩ t₂, ∃ t₃ ∈ s, x ∈ t₃ ∧ t₃ ⊆ t₁ ∩ t₂\n  /-- The sets from `s` cover the whole space. -/\n  sUnion_eq : ⋃₀ s = univ\n  /-- The topology is generated by sets from `s`. -/\n  eq_generateFrom : t = generateFrom s",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "TopologicalSpace.IsTopologicalBasis.continuous_iff": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 303,
+   "end": 306,
+   "start": 303,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "protected theorem IsTopologicalBasis.continuous_iff [TopologicalSpace β]\n    {B : Set (Set β)} (hB : IsTopologicalBasis B) {f : α → β} :\n    Continuous f ↔ ∀ s ∈ B, IsOpen (f ⁻¹' s)",
+   "code": "protected theorem IsTopologicalBasis.continuous_iff [TopologicalSpace β]\n    {B : Set (Set β)} (hB : IsTopologicalBasis B) {f : α → β} :\n    Continuous f ↔ ∀ s ∈ B, IsOpen (f ⁻¹' s) := by\n  rw [hB.eq_generateFrom, continuous_generateFrom_iff]",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "TopologicalSpace.IsTopologicalBasis.dense_iff": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 232,
+   "end": 235,
+   "start": 231,
+   "kind": "theorem",
+   "doc": "A set is dense iff it has non-trivial intersection with all basis sets.",
+   "statement": "theorem IsTopologicalBasis.dense_iff {b : Set (Set α)} (hb : IsTopologicalBasis b) {s : Set α} :\n    Dense s ↔ ∀ o ∈ b, Set.Nonempty o → (o ∩ s).Nonempty",
+   "code": "/-- A set is dense iff it has non-trivial intersection with all basis sets. -/\ntheorem IsTopologicalBasis.dense_iff {b : Set (Set α)} (hb : IsTopologicalBasis b) {s : Set α} :\n    Dense s ↔ ∀ o ∈ b, Set.Nonempty o → (o ∩ s).Nonempty := by\n  simp only [Dense, hb.mem_closure_iff]\n  exact ⟨fun h o hb ⟨a, ha⟩ => h a o hb ha, fun h a o hb ha => h o hb ⟨a, ha⟩⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "TopologicalSpace.IsTopologicalBasis.exists_countable": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 1004,
+   "end": 1026,
+   "start": 1002,
+   "kind": "lemma",
+   "doc": "In a second countable topological space, any topological basis contains a countable subset\nwhich is also a topological basis.",
+   "statement": "lemma IsTopologicalBasis.exists_countable\n    [SecondCountableTopology α] {t : Set (Set α)} (ht : IsTopologicalBasis t) :\n    ∃ s ⊆ t, s.Countable ∧ IsTopologicalBasis s",
+   "code": "/-- In a second countable topological space, any topological basis contains a countable subset\nwhich is also a topological basis. -/\nlemma IsTopologicalBasis.exists_countable\n    [SecondCountableTopology α] {t : Set (Set α)} (ht : IsTopologicalBasis t) :\n    ∃ s ⊆ t, s.Countable ∧ IsTopologicalBasis s := by\n  have A : ∀ u ∈ countableBasis α, ∃ s ⊆ t, s.Countable ∧ u = ⋃ a ∈ s, a :=\n    fun u hu ↦ ht.exists_countable_biUnion_of_isOpen ((isBasis_countableBasis α).isOpen hu)\n  choose! s hst s_count hs using A\n  refine ⟨⋃ u ∈ countableBasis α, s u, by simpa using hst,\n    (countable_countableBasis α).biUnion s_count, ?_⟩\n  apply isTopologicalBasis_of_isOpen_of_nhds\n  · simp only [mem_iUnion, exists_prop, forall_exists_index, and_imp]\n    have := @ht.isOpen\n    grind\n  · intro x v hx hv\n    simp only [mem_iUnion, exists_prop]\n    obtain ⟨u, u_mem, xu, uv⟩ : ∃ u ∈ countableBasis α, x ∈ u ∧ u ⊆ v :=\n      (isBasis_countableBasis α).isOpen_iff.1 hv _ hx\n    have : x ∈ ⋃ a ∈ s u, a := by\n      convert xu\n      exact (hs u u_mem).symm\n    obtain ⟨w, ws, xw⟩ : ∃ w ∈ s u, x ∈ w := by simpa using this\n    refine ⟨w, ⟨u, u_mem, ws⟩, xw, ?_⟩\n    apply Subset.trans (Subset.trans _ (hs u u_mem).symm.subset) uv\n    exact subset_iUnion₂_of_subset w ws (Subset.refl _)",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "TopologicalSpace.IsTopologicalBasis.exists_subset_of_mem_open": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 176,
+   "end": 178,
+   "start": 176,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem IsTopologicalBasis.exists_subset_of_mem_open {b : Set (Set α)} (hb : IsTopologicalBasis b)\n    {a : α} {u : Set α} (au : a ∈ u) (ou : IsOpen u) : ∃ v ∈ b, a ∈ v ∧ v ⊆ u",
+   "code": "theorem IsTopologicalBasis.exists_subset_of_mem_open {b : Set (Set α)} (hb : IsTopologicalBasis b)\n    {a : α} {u : Set α} (au : a ∈ u) (ou : IsOpen u) : ∃ v ∈ b, a ∈ v ∧ v ⊆ u :=\n  hb.mem_nhds_iff.1 <| IsOpen.mem_nhds ou au",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "TopologicalSpace.IsTopologicalBasis.isOpenMap_iff": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 237,
+   "end": 241,
+   "start": 237,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem IsTopologicalBasis.isOpenMap_iff [TopologicalSpace β] {B : Set (Set α)}\n    (hB : IsTopologicalBasis B) {f : α → β} : IsOpenMap f ↔ ∀ s ∈ B, IsOpen (f '' s)",
+   "code": "theorem IsTopologicalBasis.isOpenMap_iff [TopologicalSpace β] {B : Set (Set α)}\n    (hB : IsTopologicalBasis B) {f : α → β} : IsOpenMap f ↔ ∀ s ∈ B, IsOpen (f '' s) := by\n  refine ⟨fun H o ho => H _ (hB.isOpen ho), fun hf o ho => ?_⟩\n  rw [hB.open_eq_sUnion' ho, sUnion_eq_iUnion, image_iUnion]\n  exact isOpen_iUnion fun s => hf s s.property.1",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "TopologicalSpace.IsTopologicalBasis.mem_closure_iff": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 227,
+   "end": 229,
+   "start": 226,
+   "kind": "theorem",
+   "doc": "A point `a` is in the closure of `s` iff all basis sets containing `a` intersect `s`.",
+   "statement": "theorem IsTopologicalBasis.mem_closure_iff {b : Set (Set α)} (hb : IsTopologicalBasis b) {s : Set α}\n    {a : α} : a ∈ closure s ↔ ∀ o ∈ b, a ∈ o → (o ∩ s).Nonempty",
+   "code": "/-- A point `a` is in the closure of `s` iff all basis sets containing `a` intersect `s`. -/\ntheorem IsTopologicalBasis.mem_closure_iff {b : Set (Set α)} (hb : IsTopologicalBasis b) {s : Set α}\n    {a : α} : a ∈ closure s ↔ ∀ o ∈ b, a ∈ o → (o ∩ s).Nonempty :=\n  (mem_closure_iff_nhds_basis' hb.nhds_hasBasis).trans <| by simp only [and_imp]",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "TopologicalSpace.IsTopologicalBasis.mem_nhds_iff": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 129,
+   "end": 139,
+   "start": 127,
+   "kind": "theorem",
+   "doc": "A set `s` is in the neighbourhood of `a` iff there is some basis set `t`, which\ncontains `a` and is itself contained in `s`.",
+   "statement": "theorem IsTopologicalBasis.mem_nhds_iff {a : α} {s : Set α} {b : Set (Set α)}\n    (hb : IsTopologicalBasis b) : s ∈ 𝓝 a ↔ ∃ t ∈ b, a ∈ t ∧ t ⊆ s",
+   "code": "/-- A set `s` is in the neighbourhood of `a` iff there is some basis set `t`, which\ncontains `a` and is itself contained in `s`. -/\ntheorem IsTopologicalBasis.mem_nhds_iff {a : α} {s : Set α} {b : Set (Set α)}\n    (hb : IsTopologicalBasis b) : s ∈ 𝓝 a ↔ ∃ t ∈ b, a ∈ t ∧ t ⊆ s := by\n  change s ∈ (𝓝 a).sets ↔ ∃ t ∈ b, a ∈ t ∧ t ⊆ s\n  rw [hb.eq_generateFrom, nhds_generateFrom, biInf_sets_eq]\n  · simp [and_assoc, and_left_comm]\n  · rintro s ⟨hs₁, hs₂⟩ t ⟨ht₁, ht₂⟩\n    let ⟨u, hu₁, hu₂, hu₃⟩ := hb.exists_subset_inter _ hs₂ _ ht₂ _ ⟨hs₁, ht₁⟩\n    exact ⟨u, ⟨hu₂, hu₁⟩, le_principal_iff.2 (hu₃.trans inter_subset_left),\n      le_principal_iff.2 (hu₃.trans inter_subset_right)⟩\n  · rcases eq_univ_iff_forall.1 hb.sUnion_eq a with ⟨i, h1, h2⟩\n    exact ⟨i, h2, h1⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "TopologicalSpace.IsTopologicalBasis.open_eq_sUnion'": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 189,
+   "end": 195,
+   "start": 188,
+   "kind": "theorem",
+   "doc": "Any open set is the union of the basis sets contained in it.",
+   "statement": "theorem IsTopologicalBasis.open_eq_sUnion' {B : Set (Set α)} (hB : IsTopologicalBasis B) {u : Set α}\n    (ou : IsOpen u) : u = ⋃₀ { s ∈ B | s ⊆ u }",
+   "code": "/-- Any open set is the union of the basis sets contained in it. -/\ntheorem IsTopologicalBasis.open_eq_sUnion' {B : Set (Set α)} (hB : IsTopologicalBasis B) {u : Set α}\n    (ou : IsOpen u) : u = ⋃₀ { s ∈ B | s ⊆ u } :=\n  ext fun _a =>\n    ⟨fun ha =>\n      let ⟨b, hb, ab, bu⟩ := hB.exists_subset_of_mem_open ha ou\n      ⟨b, ⟨hb, bu⟩, ab⟩,\n      fun ⟨_b, ⟨_, bu⟩, ab⟩ => bu ab⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "TopologicalSpace.IsTopologicalBasis.open_iff_eq_sUnion": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 201,
+   "end": 203,
+   "start": 201,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem IsTopologicalBasis.open_iff_eq_sUnion {B : Set (Set α)} (hB : IsTopologicalBasis B)\n    {u : Set α} : IsOpen u ↔ ∃ S ⊆ B, u = ⋃₀ S",
+   "code": "theorem IsTopologicalBasis.open_iff_eq_sUnion {B : Set (Set α)} (hB : IsTopologicalBasis B)\n    {u : Set α} : IsOpen u ↔ ∃ S ⊆ B, u = ⋃₀ S :=\n  ⟨hB.open_eq_sUnion, fun ⟨_S, hSB, hu⟩ => hu.symm ▸ isOpen_sUnion fun _s hs => hB.isOpen (hSB hs)⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "TopologicalSpace.IsTopologicalBasis.prod": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 283,
+   "end": 286,
+   "start": 283,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "protected theorem IsTopologicalBasis.prod [TopologicalSpace β] {B₁ : Set (Set α)}\n    {B₂ : Set (Set β)} (h₁ : IsTopologicalBasis B₁) (h₂ : IsTopologicalBasis B₂) :\n    IsTopologicalBasis (image2 (· ×ˢ ·) B₁ B₂)",
+   "code": "protected theorem IsTopologicalBasis.prod [TopologicalSpace β] {B₁ : Set (Set α)}\n    {B₂ : Set (Set β)} (h₁ : IsTopologicalBasis B₁) (h₂ : IsTopologicalBasis B₂) :\n    IsTopologicalBasis (image2 (· ×ˢ ·) B₁ B₂) :=\n  h₁.inf_induced h₂ Prod.fst Prod.snd",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "TopologicalSpace.IsTopologicalBasis.quotient": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 1162,
+   "end": 1166,
+   "start": 1161,
+   "kind": "theorem",
+   "doc": "The image of a topological basis \"downstairs\" in an open quotient is a topological basis.",
+   "statement": "theorem IsTopologicalBasis.quotient {V : Set (Set X)} (hV : IsTopologicalBasis V)\n    (h : IsOpenMap (Quotient.mk' : X → Quotient S)) :\n    IsTopologicalBasis (Set.image (Quotient.mk' : X → Quotient S) '' V)",
+   "code": "/-- The image of a topological basis \"downstairs\" in an open quotient is a topological basis. -/\ntheorem IsTopologicalBasis.quotient {V : Set (Set X)} (hV : IsTopologicalBasis V)\n    (h : IsOpenMap (Quotient.mk' : X → Quotient S)) :\n    IsTopologicalBasis (Set.image (Quotient.mk' : X → Quotient S) '' V) :=\n  IsOpenQuotientMap.of_isOpenMap_isQuotientMap h isQuotientMap_quotient_mk'\n    |>.isTopologicalBasis hV",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "TopologicalSpace.IsTopologicalBasis.secondCountableTopology": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 793,
+   "end": 795,
+   "start": 793,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "protected theorem IsTopologicalBasis.secondCountableTopology {b : Set (Set α)}\n    (hb : IsTopologicalBasis b) (hc : b.Countable) : SecondCountableTopology α",
+   "code": "protected theorem IsTopologicalBasis.secondCountableTopology {b : Set (Set α)}\n    (hb : IsTopologicalBasis b) (hc : b.Countable) : SecondCountableTopology α :=\n  ⟨⟨b, hc, hb.eq_generateFrom⟩⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "TopologicalSpace.IsTopologicalBasis.sigma": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 1070,
+   "end": 1076,
+   "start": 1068,
+   "kind": "theorem",
+   "doc": "In a disjoint union space `Σ i, E i`, one can form a topological basis by taking the union of\ntopological bases on each of the parts of the space.",
+   "statement": "theorem IsTopologicalBasis.sigma {s : ∀ i : ι, Set (Set (E i))}\n    (hs : ∀ i, IsTopologicalBasis (s i)) :\n    IsTopologicalBasis (⋃ i : ι, (fun u => (Sigma.mk i '' u : Set (Σ i, E i))) '' s i)",
+   "code": "/-- In a disjoint union space `Σ i, E i`, one can form a topological basis by taking the union of\ntopological bases on each of the parts of the space. -/\ntheorem IsTopologicalBasis.sigma {s : ∀ i : ι, Set (Set (E i))}\n    (hs : ∀ i, IsTopologicalBasis (s i)) :\n    IsTopologicalBasis (⋃ i : ι, (fun u => (Sigma.mk i '' u : Set (Σ i, E i))) '' s i) := by\n  refine .of_hasBasis_nhds fun a ↦ ?_\n  rw [Sigma.nhds_eq]\n  convert! (((hs a.1).nhds_hasBasis).map _).to_image_id\n  aesop",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "TopologicalSpace.IsTopologicalBasis.sum": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 1094,
+   "end": 1109,
+   "start": 1092,
+   "kind": "theorem",
+   "doc": "In a sum space `α ⊕ β`, one can form a topological basis by taking the union of\ntopological bases on each of the two components.",
+   "statement": "theorem IsTopologicalBasis.sum {s : Set (Set α)} (hs : IsTopologicalBasis s) {t : Set (Set β)}\n    (ht : IsTopologicalBasis t) :\n    IsTopologicalBasis ((fun u => Sum.inl '' u) '' s ∪ (fun u => Sum.inr '' u) '' t)",
+   "code": "/-- In a sum space `α ⊕ β`, one can form a topological basis by taking the union of\ntopological bases on each of the two components. -/\ntheorem IsTopologicalBasis.sum {s : Set (Set α)} (hs : IsTopologicalBasis s) {t : Set (Set β)}\n    (ht : IsTopologicalBasis t) :\n    IsTopologicalBasis ((fun u => Sum.inl '' u) '' s ∪ (fun u => Sum.inr '' u) '' t) := by\n  apply isTopologicalBasis_of_isOpen_of_nhds\n  · rintro u (⟨w, hw, rfl⟩ | ⟨w, hw, rfl⟩)\n    · exact IsOpenEmbedding.inl.isOpenMap w (hs.isOpen hw)\n    · exact IsOpenEmbedding.inr.isOpenMap w (ht.isOpen hw)\n  · rintro (x | x) u hxu u_open\n    · obtain ⟨v, vs, xv, vu⟩ : ∃ v ∈ s, x ∈ v ∧ v ⊆ Sum.inl ⁻¹' u :=\n        hs.exists_subset_of_mem_open hxu (isOpen_sum_iff.1 u_open).1\n      exact ⟨Sum.inl '' v, mem_union_left _ (mem_image_of_mem _ vs), mem_image_of_mem _ xv,\n        image_subset_iff.2 vu⟩\n    · obtain ⟨v, vs, xv, vu⟩ : ∃ v ∈ t, x ∈ v ∧ v ⊆ Sum.inr ⁻¹' u :=\n        ht.exists_subset_of_mem_open hxu (isOpen_sum_iff.1 u_open).2\n      exact ⟨Sum.inr '' v, mem_union_right _ (mem_image_of_mem _ vs), mem_image_of_mem _ xv,\n        image_subset_iff.2 vu⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
   },
   "TopologicalSpace.Opens": {
    "file": "Mathlib/Topology/Sets/Opens.lean",
@@ -35973,6 +36987,97 @@
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
   },
+  "TopologicalSpace.Quotient.secondCountableTopology": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 1169,
+   "end": 1172,
+   "start": 1168,
+   "kind": "theorem",
+   "doc": "An open quotient of a second countable space is second countable.",
+   "statement": "theorem Quotient.secondCountableTopology [SecondCountableTopology X]\n    (h : IsOpenMap (Quotient.mk' : X → Quotient S)) : SecondCountableTopology (Quotient S)",
+   "code": "/-- An open quotient of a second countable space is second countable. -/\ntheorem Quotient.secondCountableTopology [SecondCountableTopology X]\n    (h : IsOpenMap (Quotient.mk' : X → Quotient S)) : SecondCountableTopology (Quotient S) :=\n  IsOpenQuotientMap.of_isOpenMap_isQuotientMap h isQuotientMap_quotient_mk'\n    |>.secondCountableTopology",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "TopologicalSpace.SecondCountableTopology.to_firstCountableTopology": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 855,
+   "end": 860,
+   "start": 854,
+   "kind": "instance",
+   "doc": "",
+   "statement": "instance (priority := 100) SecondCountableTopology.to_firstCountableTopology\n    [SecondCountableTopology α] : FirstCountableTopology α",
+   "code": "-- see Note [lower instance priority]\ninstance (priority := 100) SecondCountableTopology.to_firstCountableTopology\n    [SecondCountableTopology α] : FirstCountableTopology α :=\n  ⟨fun x => HasCountableBasis.isCountablyGenerated\n      ⟨(isBasis_countableBasis α).nhds_hasBasis,\n        (countable_countableBasis α).mono\n          (inter_subset_left (s := countableBasis α) (t := {t | x ∈ t}))⟩⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "TopologicalSpace.SecondCountableTopology.to_separableSpace": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 920,
+   "end": 924,
+   "start": 919,
+   "kind": "instance",
+   "doc": "",
+   "statement": "instance (priority := 100) SecondCountableTopology.to_separableSpace [SecondCountableTopology α] :\n    SeparableSpace α",
+   "code": "-- see Note [lower instance priority]\ninstance (priority := 100) SecondCountableTopology.to_separableSpace [SecondCountableTopology α] :\n    SeparableSpace α := by\n  choose p hp using fun s : countableBasis α => nonempty_of_mem_countableBasis s.property\n  exact ⟨⟨range p, countable_range _, (isBasis_countableBasis α).dense_iff.2 fun o ho _ =>\n          ⟨p ⟨o, ho⟩, hp ⟨o, _⟩, mem_range_self _⟩⟩⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "TopologicalSpace.SeparableSpace": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 347,
+   "end": 349,
+   "start": 335,
+   "kind": "class",
+   "doc": "A separable space is one with a countable dense subset, available through\n`TopologicalSpace.exists_countable_dense`. If `α` is also known to be nonempty, then\n`TopologicalSpace.denseSeq` provides a sequence `ℕ → α` with dense range, see\n`TopologicalSpace.denseRange_denseSeq`.\n\nIf `α` is a uniform space with countably generated uniformity filter (e.g., an `EMetricSpace`), then\nthis condition is equivalent to `SecondCountableTopology α`. In this case the\nlatter should be used as a typeclass argument in theorems because Lean can automatically deduce\n`TopologicalSpace.SeparableSpace` from `SecondCountableTopology` using\n`TopologicalSpace.SecondCountableTopology.to_separableSpace`, but deducing\n`SecondCountableTopology` from `TopologicalSpace.SeparableSpace` requires more assumptions.",
+   "statement": "@[mk_iff] class SeparableSpace : Prop",
+   "code": "/-- A separable space is one with a countable dense subset, available through\n`TopologicalSpace.exists_countable_dense`. If `α` is also known to be nonempty, then\n`TopologicalSpace.denseSeq` provides a sequence `ℕ → α` with dense range, see\n`TopologicalSpace.denseRange_denseSeq`.\n\nIf `α` is a uniform space with countably generated uniformity filter (e.g., an `EMetricSpace`), then\nthis condition is equivalent to `SecondCountableTopology α`. In this case the\nlatter should be used as a typeclass argument in theorems because Lean can automatically deduce\n`TopologicalSpace.SeparableSpace` from `SecondCountableTopology` using\n`TopologicalSpace.SecondCountableTopology.to_separableSpace`, but deducing\n`SecondCountableTopology` from `TopologicalSpace.SeparableSpace` requires more assumptions.\n-/\n@[mk_iff] class SeparableSpace : Prop where\n  /-- There exists a countable dense set. -/\n  exists_countable_dense : ∃ s : Set α, s.Countable ∧ Dense s",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "TopologicalSpace.SeparableSpace.of_denseRange": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 390,
+   "end": 392,
+   "start": 388,
+   "kind": "theorem",
+   "doc": "If `f` has a dense range and its domain is countable, then its codomain is a separable space.\nSee also `DenseRange.separableSpace`.",
+   "statement": "theorem SeparableSpace.of_denseRange {ι : Sort _} [Countable ι] (u : ι → α) (hu : DenseRange u) :\n    SeparableSpace α",
+   "code": "/-- If `f` has a dense range and its domain is countable, then its codomain is a separable space.\nSee also `DenseRange.separableSpace`. -/\ntheorem SeparableSpace.of_denseRange {ι : Sort _} [Countable ι] (u : ι → α) (hu : DenseRange u) :\n    SeparableSpace α :=\n  ⟨⟨range u, countable_range u, hu⟩⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "TopologicalSpace.Subtype.firstCountableTopology": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 730,
+   "end": 732,
+   "start": 730,
+   "kind": "instance",
+   "doc": "",
+   "statement": "instance Subtype.firstCountableTopology (s : Set α) [FirstCountableTopology α] :\n    FirstCountableTopology s",
+   "code": "instance Subtype.firstCountableTopology (s : Set α) [FirstCountableTopology α] :\n    FirstCountableTopology s :=\n  firstCountableTopology_induced s α (↑)",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "TopologicalSpace.Subtype.secondCountableTopology": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 891,
+   "end": 893,
+   "start": 891,
+   "kind": "instance",
+   "doc": "",
+   "statement": "instance Subtype.secondCountableTopology (s : Set α) [SecondCountableTopology α] :\n    SecondCountableTopology s",
+   "code": "instance Subtype.secondCountableTopology (s : Set α) [SecondCountableTopology α] :\n    SecondCountableTopology s :=\n  secondCountableTopology_induced s α (↑)",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
   "TopologicalSpace.coinduced": {
    "file": "Mathlib/Topology/Defs/Induced.lean",
    "module": "Mathlib.Topology.Defs.Induced",
@@ -35985,6 +37090,71 @@
    "code": "/-- Given `f : X → Y` and a topology on `X`,\n  the coinduced topology on `Y` is defined such that\n  `s : Set Y` is open if the preimage of `s` is open.\n  This is the finest topology that makes `f` continuous. -/\n@[instance_reducible]\ndef coinduced (f : X → Y) (t : TopologicalSpace X) : TopologicalSpace Y where\n  IsOpen s := IsOpen (f ⁻¹' s)\n  isOpen_univ := t.isOpen_univ\n  isOpen_inter _ _ h₁ h₂ := h₁.inter h₂\n  isOpen_sUnion s h := by simpa only [preimage_sUnion] using isOpen_biUnion h",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Jeremy Avigad"
+  },
+  "TopologicalSpace.countable_cover_nhds": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 961,
+   "end": 968,
+   "start": 958,
+   "kind": "theorem",
+   "doc": "In a topological space with second countable topology, if `f` is a function that sends each\npoint `x` to a neighborhood of `x`, then for some countable set `s`, the neighborhoods `f x`,\n`x ∈ s`, cover the whole space.",
+   "statement": "theorem countable_cover_nhds [SecondCountableTopology α] {f : α → Set α} (hf : ∀ x, f x ∈ 𝓝 x) :\n    ∃ s : Set α, s.Countable ∧ ⋃ x ∈ s, f x = univ",
+   "code": "/-- In a topological space with second countable topology, if `f` is a function that sends each\npoint `x` to a neighborhood of `x`, then for some countable set `s`, the neighborhoods `f x`,\n`x ∈ s`, cover the whole space. -/\ntheorem countable_cover_nhds [SecondCountableTopology α] {f : α → Set α} (hf : ∀ x, f x ∈ 𝓝 x) :\n    ∃ s : Set α, s.Countable ∧ ⋃ x ∈ s, f x = univ := by\n  rcases isOpen_iUnion_countable (fun x => interior (f x)) fun x => isOpen_interior with\n    ⟨s, hsc, hsU⟩\n  suffices ⋃ x ∈ s, interior (f x) = univ from\n    ⟨s, hsc, flip eq_univ_of_subset this <| iUnion₂_mono fun _ _ => interior_subset⟩\n  simp only [hsU, eq_univ_iff_forall, mem_iUnion]\n  exact fun x => ⟨x, mem_interior_iff_mem_nhds.2 (hf x)⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "TopologicalSpace.exists_countable_basis": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 807,
+   "end": 811,
+   "start": 807,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem exists_countable_basis [SecondCountableTopology α] :\n    ∃ b : Set (Set α), b.Countable ∧ ∅ ∉ b ∧ IsTopologicalBasis b",
+   "code": "theorem exists_countable_basis [SecondCountableTopology α] :\n    ∃ b : Set (Set α), b.Countable ∧ ∅ ∉ b ∧ IsTopologicalBasis b := by\n  obtain ⟨b, hb₁, hb₂⟩ := @SecondCountableTopology.is_open_generated_countable α _ _\n  refine ⟨_, ?_, notMem_sdiff_of_mem ?_, (isTopologicalBasis_of_subbasis hb₂).sdiff_empty⟩\n  exacts [((countable_ofPred_finite_subset hb₁).image _).mono sdiff_subset, rfl]",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "TopologicalSpace.exists_countable_dense": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 351,
+   "end": 352,
+   "start": 351,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem exists_countable_dense [SeparableSpace α] : ∃ s : Set α, s.Countable ∧ Dense s",
+   "code": "theorem exists_countable_dense [SeparableSpace α] : ∃ s : Set α, s.Countable ∧ Dense s :=\n  SeparableSpace.exists_countable_dense",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "TopologicalSpace.exists_countable_of_generateFrom": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 1030,
+   "end": 1062,
+   "start": 1028,
+   "kind": "lemma",
+   "doc": "In a second countable topological space, any family generating the topology admits a\ncountable generating subfamily.",
+   "statement": "lemma exists_countable_of_generateFrom\n    {α : Type*} [ts : TopologicalSpace α] [SecondCountableTopology α] {t : Set (Set α)}\n    (ht : ts = generateFrom t) :\n    ∃ s ⊆ t, s.Countable ∧ ts = generateFrom s",
+   "code": "/-- In a second countable topological space, any family generating the topology admits a\ncountable generating subfamily. -/\nlemma exists_countable_of_generateFrom\n    {α : Type*} [ts : TopologicalSpace α] [SecondCountableTopology α] {t : Set (Set α)}\n    (ht : ts = generateFrom t) :\n    ∃ s ⊆ t, s.Countable ∧ ts = generateFrom s := by\n  let t' := (fun f => ⋂₀ f) '' { f : Set (Set α) | f.Finite ∧ f ⊆ t }\n  have : IsTopologicalBasis t' := TopologicalSpace.isTopologicalBasis_of_subbasis ht\n  obtain ⟨s', s't', s'_count, hs'⟩ : ∃ s' ⊆ t', s'.Countable ∧ IsTopologicalBasis s' :=\n    this.exists_countable\n  have A : ∀ u ∈ s', ∃ (f : Set (Set α)), f.Finite ∧ f ⊆ t ∧ ⋂₀ f = u :=\n    fun u hu ↦ by simpa [t', and_assoc] using s't' hu\n  choose! f f_fin ft hf using A\n  refine ⟨⋃ u ∈ s', f u, by simpa using ft, ?_, ?_⟩\n  · apply s'_count.biUnion\n    intro u hu\n    exact Finite.countable (f_fin u hu)\n  · apply le_antisymm\n    · apply le_generateFrom_iff_subset_isOpen.2\n      simp only [iUnion_subset_iff]\n      intro u hu v hv\n      rw [ht]\n      apply isOpen_generateFrom_of_mem\n      exact ft u hu hv\n    · rw [hs'.eq_generateFrom]\n      apply le_generateFrom_iff_subset_isOpen.2\n      intro u hu\n      rw [← hf u hu, sInter_eq_biInter]\n      change IsOpen[generateFrom _] (⋂ i ∈ f u, i)\n      apply @Finite.isOpen_biInter _ _ (generateFrom (⋃ u ∈ s', f u)) _ _\n      · apply f_fin u hu\n      · intro i hi\n        apply isOpen_generateFrom_of_mem\n        simp\n        grind",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "TopologicalSpace.exists_dense_seq": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 366,
+   "end": 369,
+   "start": 360,
+   "kind": "theorem",
+   "doc": "A nonempty separable space admits a sequence with dense range. Instead of running `cases` on the\nconclusion of this lemma, you might want to use `TopologicalSpace.denseSeq` and\n`TopologicalSpace.denseRange_denseSeq`.\n\nIf `α` might be empty, then `TopologicalSpace.exists_countable_dense` is the main way to use\nseparability of `α`.",
+   "statement": "theorem exists_dense_seq [SeparableSpace α] [Nonempty α] : ∃ u : ℕ → α, DenseRange u",
+   "code": "/-- A nonempty separable space admits a sequence with dense range. Instead of running `cases` on the\nconclusion of this lemma, you might want to use `TopologicalSpace.denseSeq` and\n`TopologicalSpace.denseRange_denseSeq`.\n\nIf `α` might be empty, then `TopologicalSpace.exists_countable_dense` is the main way to use\nseparability of `α`. -/\ntheorem exists_dense_seq [SeparableSpace α] [Nonempty α] : ∃ u : ℕ → α, DenseRange u := by\n  obtain ⟨s : Set α, hs, s_dense⟩ := exists_countable_dense α\n  obtain ⟨u, hu⟩ := Set.countable_iff_exists_subset_range.mp hs\n  exact ⟨u, s_dense.mono hu⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
   },
   "TopologicalSpace.ext": {
    "file": "Mathlib/Topology/Basic.lean",
@@ -36011,6 +37181,19 @@
    "code": "theorem TopologicalSpace.ext_iff_nhds {X} {t t' : TopologicalSpace X} :\n    t = t' ↔ ∀ x, @nhds _ t x = @nhds _ t' x :=\n  ⟨fun H _ ↦ congrFun (congrArg _ H) _, fun H ↦ by ext; simp_rw [@isOpen_iff_nhds _ _ _, H]⟩",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Jeremy Avigad"
+  },
+  "TopologicalSpace.firstCountableTopology_induced": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 723,
+   "end": 726,
+   "start": 721,
+   "kind": "theorem",
+   "doc": "If `β` is a first-countable space, then its induced topology via `f` on `α` is also\nfirst-countable.",
+   "statement": "theorem firstCountableTopology_induced (α β : Type*) [t : TopologicalSpace β]\n    [FirstCountableTopology β] (f : α → β) : @FirstCountableTopology α (t.induced f)",
+   "code": "/-- If `β` is a first-countable space, then its induced topology via `f` on `α` is also\nfirst-countable. -/\ntheorem firstCountableTopology_induced (α β : Type*) [t : TopologicalSpace β]\n    [FirstCountableTopology β] (f : α → β) : @FirstCountableTopology α (t.induced f) :=\n  let _ := t.induced f\n  ⟨fun x ↦ nhds_induced f x ▸ inferInstance⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
   },
   "TopologicalSpace.generateFrom": {
    "file": "Mathlib/Topology/Order.lean",
@@ -36054,6 +37237,32 @@
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro"
   },
+  "TopologicalSpace.isOpen_iUnion_countable": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 938,
+   "end": 946,
+   "start": 935,
+   "kind": "theorem",
+   "doc": "In a second-countable space, an open set, given as a union of open sets,\nis equal to the union of countably many of those sets.\nIn particular, any open covering of `α` has a countable subcover: α is a Lindelöf space.",
+   "statement": "theorem isOpen_iUnion_countable [SecondCountableTopology α] {ι} (s : ι → Set α)\n    (H : ∀ i, IsOpen (s i)) : ∃ T : Set ι, T.Countable ∧ ⋃ i ∈ T, s i = ⋃ i, s i",
+   "code": "/-- In a second-countable space, an open set, given as a union of open sets,\nis equal to the union of countably many of those sets.\nIn particular, any open covering of `α` has a countable subcover: α is a Lindelöf space. -/\ntheorem isOpen_iUnion_countable [SecondCountableTopology α] {ι} (s : ι → Set α)\n    (H : ∀ i, IsOpen (s i)) : ∃ T : Set ι, T.Countable ∧ ⋃ i ∈ T, s i = ⋃ i, s i := by\n  let B := { b ∈ countableBasis α | ∃ i, b ⊆ s i }\n  choose f hf using fun b : B => b.property.2\n  have : Countable B := ((countable_countableBasis α).mono (sep_subset _ _)).to_subtype\n  refine ⟨_, countable_range f, (iUnion₂_subset_iUnion _ _).antisymm (sUnion_subset ?_)⟩\n  rintro _ ⟨i, rfl⟩ x xs\n  rcases (isBasis_countableBasis α).exists_subset_of_mem_open xs (H _) with ⟨b, hb, xb, bs⟩\n  exact ⟨_, ⟨_, rfl⟩, _, ⟨⟨⟨_, hb, _, bs⟩, rfl⟩, rfl⟩, hf _ xb⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "TopologicalSpace.isOpen_sUnion_countable": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 954,
+   "end": 956,
+   "start": 954,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem isOpen_sUnion_countable [SecondCountableTopology α] (S : Set (Set α))\n    (H : ∀ s ∈ S, IsOpen s) : ∃ T : Set (Set α), T.Countable ∧ T ⊆ S ∧ ⋃₀ T = ⋃₀ S",
+   "code": "theorem isOpen_sUnion_countable [SecondCountableTopology α] (S : Set (Set α))\n    (H : ∀ s ∈ S, IsOpen s) : ∃ T : Set (Set α), T.Countable ∧ T ⊆ S ∧ ⋃₀ T = ⋃₀ S := by\n  simpa only [and_left_comm, sUnion_eq_biUnion] using! isOpen_biUnion_countable S id H",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
   "TopologicalSpace.isOpen_top_iff": {
    "file": "Mathlib/Topology/Order.lean",
    "module": "Mathlib.Topology.Order",
@@ -36067,6 +37276,45 @@
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro"
   },
+  "TopologicalSpace.isSeparable_closure": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 532,
+   "end": 533,
+   "start": 531,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem isSeparable_closure : IsSeparable (closure s) ↔ IsSeparable s",
+   "code": "@[simp]\ntheorem isSeparable_closure : IsSeparable (closure s) ↔ IsSeparable s := by\n  simp only [IsSeparable, isClosed_closure.closure_subset_iff]",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "TopologicalSpace.isSeparable_univ_iff": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 591,
+   "end": 592,
+   "start": 591,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem isSeparable_univ_iff : IsSeparable (univ : Set α) ↔ SeparableSpace α",
+   "code": "theorem isSeparable_univ_iff : IsSeparable (univ : Set α) ↔ SeparableSpace α :=\n  dense_univ.isSeparable_iff",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "TopologicalSpace.isTopologicalBasis_of_isOpen_of_nhds": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 120,
+   "end": 125,
+   "start": 118,
+   "kind": "theorem",
+   "doc": "If a family of open sets `s` is such that every open neighbourhood contains some\nmember of `s`, then `s` is a topological basis.",
+   "statement": "theorem isTopologicalBasis_of_isOpen_of_nhds {s : Set (Set α)} (h_open : ∀ u ∈ s, IsOpen u)\n    (h_nhds : ∀ (a : α) (u : Set α), a ∈ u → IsOpen u → ∃ v ∈ s, a ∈ v ∧ v ⊆ u) :\n    IsTopologicalBasis s",
+   "code": "/-- If a family of open sets `s` is such that every open neighbourhood contains some\nmember of `s`, then `s` is a topological basis. -/\ntheorem isTopologicalBasis_of_isOpen_of_nhds {s : Set (Set α)} (h_open : ∀ u ∈ s, IsOpen u)\n    (h_nhds : ∀ (a : α) (u : Set α), a ∈ u → IsOpen u → ∃ v ∈ s, a ∈ v ∧ v ⊆ u) :\n    IsTopologicalBasis s :=\n  .of_hasBasis_nhds <| fun a ↦\n    (nhds_basis_opens a).to_hasBasis' (by simpa [and_assoc] using h_nhds a)\n      fun _ ⟨hts, hat⟩ ↦ (h_open _ hts).mem_nhds hat",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
   "TopologicalSpace.isTopologicalBasis_of_subbasis": {
    "file": "Mathlib/Topology/Bases.lean",
    "module": "Mathlib.Topology.Bases",
@@ -36077,6 +37325,19 @@
    "doc": "If a family of sets `s` generates the topology, then intersections of finite\nsubcollections of `s` form a topological basis.",
    "statement": "theorem isTopologicalBasis_of_subbasis {s : Set (Set α)} (hs : t = generateFrom s) :\n    IsTopologicalBasis ((fun f => ⋂₀ f) '' { f : Set (Set α) | f.Finite ∧ f ⊆ s })",
    "code": "/-- If a family of sets `s` generates the topology, then intersections of finite\nsubcollections of `s` form a topological basis. -/\ntheorem isTopologicalBasis_of_subbasis {s : Set (Set α)} (hs : t = generateFrom s) :\n    IsTopologicalBasis ((fun f => ⋂₀ f) '' { f : Set (Set α) | f.Finite ∧ f ⊆ s }) := by\n  subst t; let := generateFrom s\n  refine ⟨?_, ?_, le_antisymm (le_generateFrom ?_) <| generateFrom_anti fun t ht => ?_⟩\n  · rintro _ ⟨t₁, ⟨hft₁, ht₁b⟩, rfl⟩ _ ⟨t₂, ⟨hft₂, ht₂b⟩, rfl⟩ x h\n    exact ⟨_, ⟨_, ⟨hft₁.union hft₂, union_subset ht₁b ht₂b⟩, sInter_union t₁ t₂⟩, h, Subset.rfl⟩\n  · rw [sUnion_image, iUnion₂_eq_univ_iff]\n    exact fun x => ⟨∅, ⟨finite_empty, empty_subset _⟩, sInter_empty.substr <| mem_univ x⟩\n  · rintro _ ⟨t, ⟨hft, htb⟩, rfl⟩\n    exact hft.isOpen_sInter fun s hs ↦ GenerateOpen.basic _ <| htb hs\n  · rw [← sInter_singleton t]\n    exact ⟨{t}, ⟨finite_singleton t, singleton_subset_iff.2 ht⟩, rfl⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "TopologicalSpace.isTopologicalBasis_opens": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 249,
+   "end": 250,
+   "start": 249,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem isTopologicalBasis_opens : IsTopologicalBasis { U : Set α | IsOpen U }",
+   "code": "theorem isTopologicalBasis_opens : IsTopologicalBasis { U : Set α | IsOpen U } :=\n  isTopologicalBasis_of_isOpen_of_nhds (by tauto) (by tauto)",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro"
   },
@@ -36158,6 +37419,45 @@
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Jeremy Avigad"
   },
+  "TopologicalSpace.secondCountableTopology_iInf": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 903,
+   "end": 907,
+   "start": 903,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "lemma secondCountableTopology_iInf {α ι} [Countable ι] {t : ι → TopologicalSpace α}\n    (ht : ∀ i, @SecondCountableTopology α (t i)) : @SecondCountableTopology α (⨅ i, t i)",
+   "code": "lemma secondCountableTopology_iInf {α ι} [Countable ι] {t : ι → TopologicalSpace α}\n    (ht : ∀ i, @SecondCountableTopology α (t i)) : @SecondCountableTopology α (⨅ i, t i) := by\n  rw [funext fun i => @eq_generateFrom_countableBasis α (t i) (ht i), ← generateFrom_iUnion]\n  exact SecondCountableTopology.mk' <|\n    countable_iUnion fun i => @countable_countableBasis _ (t i) (ht i)",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "TopologicalSpace.secondCountableTopology_induced": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 882,
+   "end": 887,
+   "start": 880,
+   "kind": "theorem",
+   "doc": "If `β` is a second-countable space, then its induced topology via\n`f` on `α` is also second-countable.",
+   "statement": "theorem secondCountableTopology_induced (α β) [t : TopologicalSpace β] [SecondCountableTopology β]\n    (f : α → β) : @SecondCountableTopology α (t.induced f)",
+   "code": "/-- If `β` is a second-countable space, then its induced topology via\n`f` on `α` is also second-countable. -/\ntheorem secondCountableTopology_induced (α β) [t : TopologicalSpace β] [SecondCountableTopology β]\n    (f : α → β) : @SecondCountableTopology α (t.induced f) := by\n  rcases @SecondCountableTopology.is_open_generated_countable β _ _ with ⟨b, hb, eq⟩\n  let := t.induced f\n  refine { is_open_generated_countable := ⟨preimage f '' b, hb.image _, ?_⟩ }\n  rw [eq, induced_generateFrom_eq]",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "TopologicalSpace.separableSpace_iff_countable": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 474,
+   "end": 475,
+   "start": 473,
+   "kind": "theorem",
+   "doc": "A topological space with discrete topology is separable iff it is countable.",
+   "statement": "theorem separableSpace_iff_countable [DiscreteTopology α] : SeparableSpace α ↔ Countable α",
+   "code": "/-- A topological space with discrete topology is separable iff it is countable. -/\ntheorem separableSpace_iff_countable [DiscreteTopology α] : SeparableSpace α ↔ Countable α := by\n  simp [separableSpace_iff, countable_univ_iff]",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
   "TopologicalSpace.upgradeIsCompletelyMetrizable": {
    "file": "Mathlib/Topology/Metrizable/CompletelyMetrizable.lean",
    "module": "Mathlib.Topology.Metrizable.CompletelyMetrizable",
@@ -36183,6 +37483,19 @@
    "code": "/-- A closed embedding is an embedding with closed image. -/\n@[fun_prop, mk_iff]\nstructure IsClosedEmbedding (f : X → Y) : Prop extends IsEmbedding f where\n  /-- The range of a closed embedding is a closed set. -/\n  isClosed_range : IsClosed <| range f",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Jeremy Avigad"
+  },
+  "Topology.IsClosedEmbedding.LindelofSpace": {
+   "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+   "module": "Mathlib.Topology.Compactness.Lindelof",
+   "line": 664,
+   "end": 666,
+   "start": 664,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "protected theorem Topology.IsClosedEmbedding.LindelofSpace [h : LindelofSpace Y] {f : X → Y}\n    (hf : IsClosedEmbedding f) : LindelofSpace X",
+   "code": "protected theorem Topology.IsClosedEmbedding.LindelofSpace [h : LindelofSpace Y] {f : X → Y}\n    (hf : IsClosedEmbedding f) : LindelofSpace X :=\n  ⟨by rw [hf.isInducing.isLindelof_iff, image_univ]; exact hf.isClosed_range.isLindelof⟩",
+   "copyright": "2023 Josha Dekker",
+   "authors": "Josha Dekker"
   },
   "Topology.IsClosedEmbedding.comp": {
    "file": "Mathlib/Topology/Maps/Basic.lean",
@@ -36248,6 +37561,19 @@
    "code": "lemma isClosedEmbedding_iff_continuous_injective_isClosedMap {f : X → Y} :\n    IsClosedEmbedding f ↔ Continuous f ∧ Injective f ∧ IsClosedMap f where\n  mp h := ⟨h.continuous, h.injective, h.isClosedMap⟩\n  mpr h := .of_continuous_injective_isClosedMap h.1 h.2.1 h.2.2",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
+  },
+  "Topology.IsClosedEmbedding.isLindelof_preimage": {
+   "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+   "module": "Mathlib.Topology.Compactness.Lindelof",
+   "line": 628,
+   "end": 630,
+   "start": 627,
+   "kind": "theorem",
+   "doc": "The preimage of a Lindelöf set under a closed embedding is a Lindelöf set.",
+   "statement": "theorem Topology.IsClosedEmbedding.isLindelof_preimage {f : X → Y} (hf : IsClosedEmbedding f)\n    {K : Set Y} (hK : IsLindelof K) : IsLindelof (f ⁻¹' K)",
+   "code": "/-- The preimage of a Lindelöf set under a closed embedding is a Lindelöf set. -/\ntheorem Topology.IsClosedEmbedding.isLindelof_preimage {f : X → Y} (hf : IsClosedEmbedding f)\n    {K : Set Y} (hK : IsLindelof K) : IsLindelof (f ⁻¹' K) :=\n  hf.isInducing.isLindelof_preimage (hf.isClosed_range) hK",
+   "copyright": "2023 Josha Dekker",
+   "authors": "Josha Dekker"
   },
   "Topology.IsClosedEmbedding.polishSpace": {
    "file": "Mathlib/Topology/MetricSpace/Polish.lean",
@@ -36522,6 +37848,45 @@
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
   },
+  "Topology.IsInducing.firstCountableTopology": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 734,
+   "end": 738,
+   "start": 734,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "protected theorem _root_.Topology.IsInducing.firstCountableTopology {β : Type*}\n    [TopologicalSpace β] [FirstCountableTopology β] {f : α → β} (hf : IsInducing f) :\n    FirstCountableTopology α",
+   "code": "protected theorem _root_.Topology.IsInducing.firstCountableTopology {β : Type*}\n    [TopologicalSpace β] [FirstCountableTopology β] {f : α → β} (hf : IsInducing f) :\n    FirstCountableTopology α := by\n  rw [hf.eq_induced]\n  exact firstCountableTopology_induced α β f",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "Topology.IsInducing.frechetUrysohnSpace": {
+   "file": "Mathlib/Topology/Sequences.lean",
+   "module": "Mathlib.Topology.Sequences",
+   "line": 158,
+   "end": 165,
+   "start": 158,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem Topology.IsInducing.frechetUrysohnSpace [FrechetUrysohnSpace Y] {f : X → Y}\n    (hf : IsInducing f) : FrechetUrysohnSpace X",
+   "code": "theorem Topology.IsInducing.frechetUrysohnSpace [FrechetUrysohnSpace Y] {f : X → Y}\n    (hf : IsInducing f) : FrechetUrysohnSpace X := by\n  refine ⟨fun s x hx ↦ ?_⟩\n  rw [hf.closure_eq_preimage_closure_image, mem_preimage, mem_closure_iff_seq_limit] at hx\n  rcases hx with ⟨u, hus, hu⟩\n  choose v hv hvu using hus\n  refine ⟨v, hv, ?_⟩\n  simpa only [hf.tendsto_nhds_iff, Function.comp_def, hvu]",
+   "copyright": "2018 Jan-David Salchow",
+   "authors": "Jan-David Salchow, Patrick Massot, Yury Kudryashov"
+  },
+  "Topology.IsInducing.isLindelof_iff": {
+   "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+   "module": "Mathlib.Topology.Compactness.Lindelof",
+   "line": 609,
+   "end": 614,
+   "start": 607,
+   "kind": "theorem",
+   "doc": "If `f : X → Y` is an inducing map, the image `f '' s` of a set `s` is Lindelöf\n  if and only if `s` is compact.",
+   "statement": "theorem Topology.IsInducing.isLindelof_iff {f : X → Y} (hf : IsInducing f) :\n    IsLindelof s ↔ IsLindelof (f '' s)",
+   "code": "/-- If `f : X → Y` is an inducing map, the image `f '' s` of a set `s` is Lindelöf\n  if and only if `s` is compact. -/\ntheorem Topology.IsInducing.isLindelof_iff {f : X → Y} (hf : IsInducing f) :\n    IsLindelof s ↔ IsLindelof (f '' s) := by\n  refine ⟨fun hs => hs.image hf.continuous, fun hs F F_ne_bot _ F_le => ?_⟩\n  obtain ⟨_, ⟨x, x_in : x ∈ s, rfl⟩, hx : ClusterPt (f x) (map f F)⟩ :=\n    hs ((map_mono F_le).trans_eq map_principal)\n  exact ⟨x, x_in, hf.mapClusterPt_iff.1 hx⟩",
+   "copyright": "2023 Josha Dekker",
+   "authors": "Josha Dekker"
+  },
   "Topology.IsInducing.isMeagre_image": {
    "file": "Mathlib/Topology/GDelta/Basic.lean",
    "module": "Mathlib.Topology.GDelta.Basic",
@@ -36547,6 +37912,19 @@
    "code": "/-- The image of a nowhere dense set through an inducing map is nowhere dense. -/\nlemma Topology.IsInducing.isNowhereDense_image [TopologicalSpace Y] {f : X → Y}\n    (hf : Topology.IsInducing f) {s : Set X} (h : IsNowhereDense s) : IsNowhereDense (f '' s) := by\n  rw [isNowhereDense_iff_forall_notMem_nhds, forall_mem_image] at *\n  simp_rw [hf.nhds_eq_comap, hf.closure_eq_preimage_closure_image] at h\n  exact fun x x_mem hx ↦ h x x_mem (preimage_mem_comap hx)",
    "copyright": "2019 Sébastien Gouëzel",
    "authors": "Sébastien Gouëzel, Yury Kudryashov"
+  },
+  "Topology.IsInducing.isTopologicalBasis": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 252,
+   "end": 257,
+   "start": 252,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "protected lemma _root_.Topology.IsInducing.isTopologicalBasis [TopologicalSpace β] {f : α → β}\n    (hf : IsInducing f) {T : Set (Set β)} (h : IsTopologicalBasis T) :\n    IsTopologicalBasis ((preimage f) '' T)",
+   "code": "protected lemma _root_.Topology.IsInducing.isTopologicalBasis [TopologicalSpace β] {f : α → β}\n    (hf : IsInducing f) {T : Set (Set β)} (h : IsTopologicalBasis T) :\n    IsTopologicalBasis ((preimage f) '' T) :=\n  .of_hasBasis_nhds fun a ↦ by\n    convert! (hf.basis_nhds (h.nhds_hasBasis (a := f a))).to_image_id with s\n    aesop",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
   },
   "Topology.IsInducing.isTopologicalGroup": {
    "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
@@ -36678,6 +38056,19 @@
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
   },
+  "Topology.IsOpenEmbedding.separableSpace": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 425,
+   "end": 427,
+   "start": 425,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem _root_.Topology.IsOpenEmbedding.separableSpace [TopologicalSpace β] [SeparableSpace β]\n    {f : α → β} (h : IsOpenEmbedding f) : SeparableSpace α",
+   "code": "theorem _root_.Topology.IsOpenEmbedding.separableSpace [TopologicalSpace β] [SeparableSpace β]\n    {f : α → β} (h : IsOpenEmbedding f) : SeparableSpace α :=\n  h.isOpenMap.separableSpace_of_injective h.injective",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
   "Topology.IsOpenEmbedding.sigmaMk": {
    "file": "Mathlib/Topology/Constructions.lean",
    "module": "Mathlib.Topology.Constructions",
@@ -36690,6 +38081,19 @@
    "code": "lemma Topology.IsOpenEmbedding.sigmaMk {i : ι} : IsOpenEmbedding (@Sigma.mk ι σ i) :=\n  .of_continuous_injective_isOpenMap continuous_sigmaMk sigma_mk_injective isOpenMap_sigmaMk",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
+  },
+  "Topology.IsOpenQuotientMap.secondCountableTopology": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 1146,
+   "end": 1151,
+   "start": 1145,
+   "kind": "theorem",
+   "doc": "A second countable space is mapped by an open quotient map to a second countable space.",
+   "statement": "theorem _root_.Topology.IsOpenQuotientMap.secondCountableTopology [SecondCountableTopology X]\n    (h : IsOpenQuotientMap π) : SecondCountableTopology Y",
+   "code": "/-- A second countable space is mapped by an open quotient map to a second countable space. -/\ntheorem _root_.Topology.IsOpenQuotientMap.secondCountableTopology [SecondCountableTopology X]\n    (h : IsOpenQuotientMap π) : SecondCountableTopology Y where\n  is_open_generated_countable := by\n    obtain ⟨V, V_countable, -, V_generates⟩ := exists_countable_basis X\n    exact ⟨Set.image π '' V, V_countable.image (Set.image π),\n      (h.isTopologicalBasis V_generates).eq_generateFrom⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
   },
   "Topology.IsQuotientMap": {
    "file": "Mathlib/Topology/Defs/Induced.lean",
@@ -36794,6 +38198,32 @@
    "code": "/-- If `f : X → Y` is a quotient map,\nthen its restriction to the preimage of an open set is a quotient map too. -/\ntheorem Topology.IsQuotientMap.restrictPreimage_isOpen {f : X → Y} (hf : IsQuotientMap f)\n    {s : Set Y} (hs : IsOpen s) : IsQuotientMap (s.restrictPreimage f) :=\n  (isQuotientMap_iff _).2\n    ⟨.restrictPreimage_of_isOpen hf.isCoinducing hs, hf.surjective.restrictPreimage _⟩",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
+  },
+  "Topology.IsQuotientMap.separableSpace": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 403,
+   "end": 405,
+   "start": 403,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem _root_.Topology.IsQuotientMap.separableSpace [SeparableSpace α] [TopologicalSpace β]\n    {f : α → β} (hf : IsQuotientMap f) : SeparableSpace β",
+   "code": "theorem _root_.Topology.IsQuotientMap.separableSpace [SeparableSpace α] [TopologicalSpace β]\n    {f : α → β} (hf : IsQuotientMap f) : SeparableSpace β :=\n  hf.surjective.denseRange.separableSpace hf.continuous",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "Topology.IsQuotientMap.sequentialSpace": {
+   "file": "Mathlib/Topology/Sequences.lean",
+   "module": "Mathlib.Topology.Sequences",
+   "line": 244,
+   "end": 245,
+   "start": 244,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "lemma Topology.IsQuotientMap.sequentialSpace [SequentialSpace X] {f : X → Y}\n    (hf : IsQuotientMap f) : SequentialSpace Y",
+   "code": "lemma Topology.IsQuotientMap.sequentialSpace [SequentialSpace X] {f : X → Y}\n    (hf : IsQuotientMap f) : SequentialSpace Y := hf.isCoinducing.eq_coinduced.symm ▸ .coinduced f",
+   "copyright": "2018 Jan-David Salchow",
+   "authors": "Jan-David Salchow, Patrick Massot, Yury Kudryashov"
   },
   "Topology.IsStrictMap": {
    "file": "Mathlib/Topology/Maps/Strict/Basic.lean",
@@ -41588,6 +43018,19 @@
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro"
   },
+  "continuous_iff_seqContinuous": {
+   "file": "Mathlib/Topology/Sequences.lean",
+   "module": "Mathlib.Topology.Sequences",
+   "line": 222,
+   "end": 224,
+   "start": 220,
+   "kind": "theorem",
+   "doc": "If the domain of a function is a sequential space, then continuity of this function is\nequivalent to its sequential continuity.",
+   "statement": "theorem continuous_iff_seqContinuous [SequentialSpace X] {f : X → Y} :\n    Continuous f ↔ SeqContinuous f",
+   "code": "/-- If the domain of a function is a sequential space, then continuity of this function is\nequivalent to its sequential continuity. -/\ntheorem continuous_iff_seqContinuous [SequentialSpace X] {f : X → Y} :\n    Continuous f ↔ SeqContinuous f :=\n  ⟨Continuous.seqContinuous, SeqContinuous.continuous⟩",
+   "copyright": "2018 Jan-David Salchow",
+   "authors": "Jan-David Salchow, Patrick Massot, Yury Kudryashov"
+  },
   "continuous_iff_ultrafilter": {
    "file": "Mathlib/Topology/Ultrafilter.lean",
    "module": "Mathlib.Topology.Ultrafilter",
@@ -41808,6 +43251,32 @@
    "code": "instance countableInterFilter_residual : CountableInterFilter (residual X) := by\n  rw [residual]; infer_instance",
    "copyright": "2019 Sébastien Gouëzel",
    "authors": "Sébastien Gouëzel, Yury Kudryashov"
+  },
+  "countable_cover_nhds": {
+   "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+   "module": "Mathlib.Topology.Compactness.Lindelof",
+   "line": 585,
+   "end": 589,
+   "start": 585,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem countable_cover_nhds [LindelofSpace X] {U : X → Set X} (hU : ∀ x, U x ∈ 𝓝 x) :\n    ∃ t : Set X, t.Countable ∧ ⋃ x ∈ t, U x = univ",
+   "code": "theorem countable_cover_nhds [LindelofSpace X] {U : X → Set X} (hU : ∀ x, U x ∈ 𝓝 x) :\n    ∃ t : Set X, t.Countable ∧ ⋃ x ∈ t, U x = univ :=\n  let ⟨t, ht⟩ := countable_cover_nhds_interior hU\n  ⟨t, ⟨ht.1, univ_subset_iff.1 <| ht.2.symm.subset.trans <|\n    iUnion₂_mono fun _ _ => interior_subset⟩⟩",
+   "copyright": "2023 Josha Dekker",
+   "authors": "Josha Dekker"
+  },
+  "countable_of_Lindelof_of_discrete": {
+   "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+   "module": "Mathlib.Topology.Compactness.Lindelof",
+   "line": 576,
+   "end": 577,
+   "start": 576,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem countable_of_Lindelof_of_discrete [LindelofSpace X] [DiscreteTopology X] : Countable X",
+   "code": "theorem countable_of_Lindelof_of_discrete [LindelofSpace X] [DiscreteTopology X] : Countable X :=\n  countable_univ_iff.mp isLindelof_univ.countable_of_discrete",
+   "copyright": "2023 Josha Dekker",
+   "authors": "Josha Dekker"
   },
   "countablyGenerated_of_standardBorel": {
    "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
@@ -42173,6 +43642,19 @@
    "copyright": "2022 Sébastien Gouëzel",
    "authors": "Sébastien Gouëzel, Felix Weilacher"
   },
+  "eq_closed_inter_countable": {
+   "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+   "module": "Mathlib.Topology.Compactness.Lindelof",
+   "line": 759,
+   "end": 762,
+   "start": 759,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "lemma eq_closed_inter_countable [HereditarilyLindelofSpace X] {ι : Type*} (C : ι → Set X)\n    (h : ∀ i, IsClosed (C i)) : ∃ t : Set ι, t.Countable ∧ ⋂ i ∈ t, C i = ⋂ i, C i",
+   "code": "lemma eq_closed_inter_countable [HereditarilyLindelofSpace X] {ι : Type*} (C : ι → Set X)\n    (h : ∀ i, IsClosed (C i)) : ∃ t : Set ι, t.Countable ∧ ⋂ i ∈ t, C i = ⋂ i, C i := by\n  conv in _ = _ => rw [← compl_inj_iff]; simp\n  exact eq_open_union_countable (fun i ↦ (C i)ᶜ) (fun i ↦ (h i).isOpen_compl)",
+   "copyright": "2023 Josha Dekker",
+   "authors": "Josha Dekker"
+  },
   "eq_empty_or_univ_of_smul_invariant_closed": {
    "file": "Mathlib/Dynamics/Minimal.lean",
    "module": "Mathlib.Dynamics.Minimal",
@@ -42185,6 +43667,19 @@
    "code": "@[to_additive]\ntheorem eq_empty_or_univ_of_smul_invariant_closed [IsMinimal M α] {s : Set α} (hs : IsClosed s)\n    (hsmul : ∀ c : M, c • s ⊆ s) : s = ∅ ∨ s = univ :=\n  s.eq_empty_or_nonempty.imp_right fun hne ↦\n    hs.closure_eq ▸ (dense_of_nonempty_smul_invariant M hne hsmul).closure_eq",
    "copyright": "2021 Yury Kudryashov",
    "authors": "Yury Kudryashov"
+  },
+  "eq_open_union_countable": {
+   "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+   "module": "Mathlib.Topology.Compactness.Lindelof",
+   "line": 741,
+   "end": 746,
+   "start": 741,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "lemma eq_open_union_countable [HereditarilyLindelofSpace X] {ι : Type*} (U : ι → Set X)\n    (h : ∀ i, IsOpen (U i)) : ∃ t : Set ι, t.Countable ∧ ⋃ i ∈ t, U i = ⋃ i, U i",
+   "code": "lemma eq_open_union_countable [HereditarilyLindelofSpace X] {ι : Type*} (U : ι → Set X)\n    (h : ∀ i, IsOpen (U i)) : ∃ t : Set ι, t.Countable ∧ ⋃ i ∈ t, U i = ⋃ i, U i := by\n  have : IsLindelof (⋃ i, U i) := HereditarilyLindelofSpace.isLindelof (⋃ i, U i)\n  rcases this.elim_countable_subcover U h (Eq.subset rfl) with ⟨t, ⟨htc, htu⟩⟩\n  use t, htc\n  apply eq_of_subset_of_subset (iUnion₂_subset_iUnion (fun i ↦ i ∈ t) fun i ↦ U i) htu",
+   "copyright": "2023 Josha Dekker",
+   "authors": "Josha Dekker"
   },
   "eq_zero_or_locallyCompactSpace_of_support_subset_isCompact_of_group": {
    "file": "Mathlib/Topology/Algebra/Group/Pointwise.lean",
@@ -43579,6 +45074,84 @@
    "copyright": "2019 Reid Barton",
    "authors": "Johannes Hölzl, Patrick Massot, Sébastien Gouëzel, Zhouhang Zhou, Reid Barton"
   },
+  "isLindelof_iUnion": {
+   "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+   "module": "Mathlib.Topology.Compactness.Lindelof",
+   "line": 360,
+   "end": 361,
+   "start": 360,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem isLindelof_iUnion {ι : Sort*} {f : ι → Set X} [Countable ι] (h : ∀ i, IsLindelof (f i)) :\n    IsLindelof (⋃ i, f i)",
+   "code": "theorem isLindelof_iUnion {ι : Sort*} {f : ι → Set X} [Countable ι] (h : ∀ i, IsLindelof (f i)) :\n    IsLindelof (⋃ i, f i) := (countable_range f).isLindelof_sUnion <| forall_mem_range.2 h",
+   "copyright": "2023 Josha Dekker",
+   "authors": "Josha Dekker"
+  },
+  "isLindelof_iff_countable": {
+   "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+   "module": "Mathlib.Topology.Compactness.Lindelof",
+   "line": 376,
+   "end": 377,
+   "start": 376,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem isLindelof_iff_countable [DiscreteTopology X] : IsLindelof s ↔ s.Countable",
+   "code": "theorem isLindelof_iff_countable [DiscreteTopology X] : IsLindelof s ↔ s.Countable :=\n  ⟨fun h => h.countable_of_discrete, fun h => h.isLindelof⟩",
+   "copyright": "2023 Josha Dekker",
+   "authors": "Josha Dekker"
+  },
+  "isLindelof_iff_countable_subcover": {
+   "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+   "module": "Mathlib.Topology.Compactness.Lindelof",
+   "line": 293,
+   "end": 296,
+   "start": 291,
+   "kind": "theorem",
+   "doc": "A set `s` is Lindelöf if and only if\nfor every open cover of `s`, there exists a countable subcover.",
+   "statement": "theorem isLindelof_iff_countable_subcover :\n    IsLindelof s ↔ ∀ {ι : Type u} (U : ι → Set X),\n      (∀ i, IsOpen (U i)) → (s ⊆ ⋃ i, U i) → ∃ t : Set ι, t.Countable ∧ s ⊆ ⋃ i ∈ t, U i",
+   "code": "/-- A set `s` is Lindelöf if and only if\nfor every open cover of `s`, there exists a countable subcover. -/\ntheorem isLindelof_iff_countable_subcover :\n    IsLindelof s ↔ ∀ {ι : Type u} (U : ι → Set X),\n      (∀ i, IsOpen (U i)) → (s ⊆ ⋃ i, U i) → ∃ t : Set ι, t.Countable ∧ s ⊆ ⋃ i ∈ t, U i :=\n  ⟨fun hs ↦ hs.elim_countable_subcover, isLindelof_of_countable_subcover⟩",
+   "copyright": "2023 Josha Dekker",
+   "authors": "Josha Dekker"
+  },
+  "isLindelof_iff_countable_subfamily_closed": {
+   "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+   "module": "Mathlib.Topology.Compactness.Lindelof",
+   "line": 301,
+   "end": 305,
+   "start": 298,
+   "kind": "theorem",
+   "doc": "A set `s` is Lindelöf if and only if\nfor every family of closed sets whose intersection avoids `s`,\nthere exists a countable subfamily whose intersection avoids `s`.",
+   "statement": "theorem isLindelof_iff_countable_subfamily_closed :\n    IsLindelof s ↔ ∀ {ι : Type u} (t : ι → Set X),\n    (∀ i, IsClosed (t i)) → (s ∩ ⋂ i, t i) = ∅\n    → ∃ u : Set ι, u.Countable ∧ (s ∩ ⋂ i ∈ u, t i) = ∅",
+   "code": "/-- A set `s` is Lindelöf if and only if\nfor every family of closed sets whose intersection avoids `s`,\nthere exists a countable subfamily whose intersection avoids `s`. -/\ntheorem isLindelof_iff_countable_subfamily_closed :\n    IsLindelof s ↔ ∀ {ι : Type u} (t : ι → Set X),\n    (∀ i, IsClosed (t i)) → (s ∩ ⋂ i, t i) = ∅\n    → ∃ u : Set ι, u.Countable ∧ (s ∩ ⋂ i ∈ u, t i) = ∅ :=\n  ⟨fun hs ↦ hs.elim_countable_subfamily_closed, isLindelof_of_countable_subfamily_closed⟩",
+   "copyright": "2023 Josha Dekker",
+   "authors": "Josha Dekker"
+  },
+  "isLindelof_iff_lindelofSpace": {
+   "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+   "module": "Mathlib.Topology.Compactness.Lindelof",
+   "line": 648,
+   "end": 649,
+   "start": 648,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem isLindelof_iff_lindelofSpace : IsLindelof s ↔ LindelofSpace s",
+   "code": "theorem isLindelof_iff_lindelofSpace : IsLindelof s ↔ LindelofSpace s :=\n  isLindelof_iff_isLindelof_univ.trans isLindelof_univ_iff",
+   "copyright": "2023 Josha Dekker",
+   "authors": "Josha Dekker"
+  },
+  "isLindelof_range": {
+   "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+   "module": "Mathlib.Topology.Compactness.Lindelof",
+   "line": 601,
+   "end": 602,
+   "start": 601,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem isLindelof_range [LindelofSpace X] {f : X → Y} (hf : Continuous f) :\n    IsLindelof (range f)",
+   "code": "theorem isLindelof_range [LindelofSpace X] {f : X → Y} (hf : Continuous f) :\n    IsLindelof (range f) := by rw [← image_univ]; exact isLindelof_univ.image hf",
+   "copyright": "2023 Josha Dekker",
+   "authors": "Josha Dekker"
+  },
   "isLinearSet_iff": {
    "file": "Mathlib/ModelTheory/Arithmetic/Presburger/Semilinear/Defs.lean",
    "module": "Mathlib.ModelTheory.Arithmetic.Presburger.Semilinear.Defs",
@@ -44125,6 +45698,32 @@
    "copyright": "2025 Dexin Zhang",
    "authors": "Dexin Zhang"
   },
+  "isSeqClosed_iff": {
+   "file": "Mathlib/Topology/Sequences.lean",
+   "module": "Mathlib.Topology.Sequences",
+   "line": 96,
+   "end": 97,
+   "start": 95,
+   "kind": "theorem",
+   "doc": "A set is sequentially closed iff it is equal to its sequential closure.",
+   "statement": "theorem isSeqClosed_iff {s : Set X} : IsSeqClosed s ↔ seqClosure s = s",
+   "code": "/-- A set is sequentially closed iff it is equal to its sequential closure. -/\ntheorem isSeqClosed_iff {s : Set X} : IsSeqClosed s ↔ seqClosure s = s :=\n  ⟨IsSeqClosed.seqClosure_eq, isSeqClosed_of_seqClosure_eq⟩",
+   "copyright": "2018 Jan-David Salchow",
+   "authors": "Jan-David Salchow, Patrick Massot, Yury Kudryashov"
+  },
+  "isSeqClosed_iff_isClosed": {
+   "file": "Mathlib/Topology/Sequences.lean",
+   "module": "Mathlib.Topology.Sequences",
+   "line": 173,
+   "end": 174,
+   "start": 172,
+   "kind": "theorem",
+   "doc": "In a sequential space, a set is closed iff it's sequentially closed.",
+   "statement": "theorem isSeqClosed_iff_isClosed [SequentialSpace X] {M : Set X} : IsSeqClosed M ↔ IsClosed M",
+   "code": "/-- In a sequential space, a set is closed iff it's sequentially closed. -/\ntheorem isSeqClosed_iff_isClosed [SequentialSpace X] {M : Set X} : IsSeqClosed M ↔ IsClosed M :=\n  ⟨IsSeqClosed.isClosed, IsClosed.isSeqClosed⟩",
+   "copyright": "2018 Jan-David Salchow",
+   "authors": "Jan-David Salchow, Patrick Massot, Yury Kudryashov"
+  },
   "isStationary_iUnion_iff": {
    "file": "Mathlib/SetTheory/Cardinal/Cofinality/Club.lean",
    "module": "Mathlib.SetTheory.Cardinal.Cofinality.Club",
@@ -44137,6 +45736,32 @@
    "code": "theorem isStationary_iUnion_iff {ι : Type u} {f : ι → Set α} (hα : cof α ≠ ℵ₀)\n    (hι : lift.{v} #ι < lift.{u} (cof α)) : IsStationary (⋃ i, f i) ↔ ∃ i, IsStationary (f i) := by\n  rw [← sUnion_range, isStationary_sUnion_iff hα]\n  · simp\n  · rw [← lift_lt]\n    exact mk_range_le_lift.trans_lt hι",
    "copyright": "2026 Violeta Hernández Palacios",
    "authors": "Violeta Hernández Palacios"
+  },
+  "isTopologicalBasis_pi": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 638,
+   "end": 642,
+   "start": 638,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem isTopologicalBasis_pi {ι : Type*} {X : ι → Type*} [∀ i, TopologicalSpace (X i)]\n    {T : ∀ i, Set (Set (X i))} (cond : ∀ i, IsTopologicalBasis (T i)) :\n    IsTopologicalBasis { S | ∃ (U : ∀ i, Set (X i)) (F : Finset ι),\n      (∀ i, i ∈ F → U i ∈ T i) ∧ S = (F : Set ι).pi U }",
+   "code": "theorem isTopologicalBasis_pi {ι : Type*} {X : ι → Type*} [∀ i, TopologicalSpace (X i)]\n    {T : ∀ i, Set (Set (X i))} (cond : ∀ i, IsTopologicalBasis (T i)) :\n    IsTopologicalBasis { S | ∃ (U : ∀ i, Set (X i)) (F : Finset ι),\n      (∀ i, i ∈ F → U i ∈ T i) ∧ S = (F : Set ι).pi U } := by\n  simpa only [Set.pi_def] using! IsTopologicalBasis.iInf_induced cond eval",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "isTopologicalBasis_subtype": {
+   "file": "Mathlib/Topology/Bases.lean",
+   "module": "Mathlib.Topology.Bases",
+   "line": 649,
+   "end": 653,
+   "start": 649,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem isTopologicalBasis_subtype\n    {α : Type*} [TopologicalSpace α] {B : Set (Set α)}\n    (h : TopologicalSpace.IsTopologicalBasis B) (p : α → Prop) :\n    IsTopologicalBasis (Set.preimage (Subtype.val (p := p)) '' B)",
+   "code": "theorem isTopologicalBasis_subtype\n    {α : Type*} [TopologicalSpace α] {B : Set (Set α)}\n    (h : TopologicalSpace.IsTopologicalBasis B) (p : α → Prop) :\n    IsTopologicalBasis (Set.preimage (Subtype.val (p := p)) '' B) :=\n  IsInducing.subtypeVal.isTopologicalBasis h",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
   },
   "isTopologicalGroup_induced": {
    "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
@@ -44267,6 +45892,19 @@
    "code": "theorem le_iff_nhds {α : Type*} (t t' : TopologicalSpace α) :\n    t ≤ t' ↔ ∀ x, @nhds α t x ≤ @nhds α t' x :=\n  ⟨fun h _ => nhds_mono h, le_of_nhds_le_nhds⟩",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "lindelofSpace_of_countable_subfamily_closed": {
+   "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+   "module": "Mathlib.Topology.Compactness.Lindelof",
+   "line": 510,
+   "end": 514,
+   "start": 510,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem lindelofSpace_of_countable_subfamily_closed\n    (h : ∀ {ι : Type u} (t : ι → Set X), (∀ i, IsClosed (t i)) → ⋂ i, t i = ∅ →\n      ∃ u : Set ι, u.Countable ∧ ⋂ i ∈ u, t i = ∅) :\n    LindelofSpace X",
+   "code": "theorem lindelofSpace_of_countable_subfamily_closed\n    (h : ∀ {ι : Type u} (t : ι → Set X), (∀ i, IsClosed (t i)) → ⋂ i, t i = ∅ →\n      ∃ u : Set ι, u.Countable ∧ ⋂ i ∈ u, t i = ∅) :\n    LindelofSpace X where\n  isLindelof_univ := isLindelof_of_countable_subfamily_closed fun t => by simpa using h t",
+   "copyright": "2023 Josha Dekker",
+   "authors": "Josha Dekker"
   },
   "littleWedderburn": {
    "file": "Mathlib/RingTheory/LittleWedderburn.lean",
@@ -44449,6 +46087,19 @@
    "code": "theorem mem_closure_iff_nhdsWithin_neBot : x ∈ closure s ↔ NeBot (𝓝[s] x) :=\n  mem_closure_iff_clusterPt",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Jeremy Avigad"
+  },
+  "mem_closure_iff_seq_limit": {
+   "file": "Mathlib/Topology/Sequences.lean",
+   "module": "Mathlib.Topology.Sequences",
+   "line": 108,
+   "end": 111,
+   "start": 106,
+   "kind": "theorem",
+   "doc": "In a Fréchet-Urysohn space, a point belongs to the closure of a set iff it is a limit\nof a sequence taking values in this set.",
+   "statement": "theorem mem_closure_iff_seq_limit [FrechetUrysohnSpace X] {s : Set X} {a : X} :\n    a ∈ closure s ↔ ∃ x : ℕ → X, (∀ n : ℕ, x n ∈ s) ∧ Tendsto x atTop (𝓝 a)",
+   "code": "/-- In a Fréchet-Urysohn space, a point belongs to the closure of a set iff it is a limit\nof a sequence taking values in this set. -/\ntheorem mem_closure_iff_seq_limit [FrechetUrysohnSpace X] {s : Set X} {a : X} :\n    a ∈ closure s ↔ ∃ x : ℕ → X, (∀ n : ℕ, x n ∈ s) ∧ Tendsto x atTop (𝓝 a) := by\n  rw [← seqClosure_eq_closure]\n  rfl",
+   "copyright": "2018 Jan-David Salchow",
+   "authors": "Jan-David Salchow, Patrick Massot, Yury Kudryashov"
   },
   "mem_closure_iff_ultrafilter": {
    "file": "Mathlib/Topology/Ultrafilter.lean",
@@ -45340,6 +46991,45 @@
    "copyright": "2019 Jeremy Avigad",
    "authors": "Jeremy Avigad, Sébastien Gouëzel"
   },
+  "seqClosure": {
+   "file": "Mathlib/Topology/Defs/Sequences.lean",
+   "module": "Mathlib.Topology.Defs.Sequences",
+   "line": 55,
+   "end": 56,
+   "start": 52,
+   "kind": "def",
+   "doc": "The sequential closure of a set `s : Set X` in a topological space `X` is the set of all `a : X`\nwhich arise as limit of sequences in `s`. Note that the sequential closure of a set is not\nguaranteed to be sequentially closed.",
+   "statement": "def seqClosure (s : Set X) : Set X",
+   "code": "/-- The sequential closure of a set `s : Set X` in a topological space `X` is the set of all `a : X`\nwhich arise as limit of sequences in `s`. Note that the sequential closure of a set is not\nguaranteed to be sequentially closed. -/\ndef seqClosure (s : Set X) : Set X :=\n  { a | ∃ x : ℕ → X, (∀ n : ℕ, x n ∈ s) ∧ Tendsto x atTop (𝓝 a) }",
+   "copyright": "2018 Jan-David Salchow",
+   "authors": "Jan-David Salchow, Patrick Massot, Yury Kudryashov"
+  },
+  "seqClosure_eq_closure": {
+   "file": "Mathlib/Topology/Sequences.lean",
+   "module": "Mathlib.Topology.Sequences",
+   "line": 103,
+   "end": 104,
+   "start": 103,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem seqClosure_eq_closure [FrechetUrysohnSpace X] (s : Set X) : seqClosure s = closure s",
+   "code": "theorem seqClosure_eq_closure [FrechetUrysohnSpace X] (s : Set X) : seqClosure s = closure s :=\n  seqClosure_subset_closure.antisymm <| FrechetUrysohnSpace.closure_subset_seqClosure s",
+   "copyright": "2018 Jan-David Salchow",
+   "authors": "Jan-David Salchow, Patrick Massot, Yury Kudryashov"
+  },
+  "seqClosure_subset_closure": {
+   "file": "Mathlib/Topology/Sequences.lean",
+   "module": "Mathlib.Topology.Sequences",
+   "line": 84,
+   "end": 85,
+   "start": 82,
+   "kind": "theorem",
+   "doc": "The sequential closure of a set is contained in the closure of that set.\nThe converse is not true.",
+   "statement": "theorem seqClosure_subset_closure {s : Set X} : seqClosure s ⊆ closure s",
+   "code": "/-- The sequential closure of a set is contained in the closure of that set.\nThe converse is not true. -/\ntheorem seqClosure_subset_closure {s : Set X} : seqClosure s ⊆ closure s := fun _p ⟨_x, xM, xp⟩ =>\n  mem_closure_of_tendsto xp (univ_mem' xM)",
+   "copyright": "2018 Jan-David Salchow",
+   "authors": "Jan-David Salchow, Patrick Massot, Yury Kudryashov"
+  },
   "smul_connectedComponent": {
    "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
    "module": "Mathlib.Topology.Algebra.Group.Basic",
@@ -45538,6 +47228,19 @@
    "copyright": "2022 Floris van Doorn",
    "authors": "Floris van Doorn, Patrick Massot"
   },
+  "subset_seqClosure": {
+   "file": "Mathlib/Topology/Sequences.lean",
+   "module": "Mathlib.Topology.Sequences",
+   "line": 79,
+   "end": 80,
+   "start": 79,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem subset_seqClosure {s : Set X} : s ⊆ seqClosure s",
+   "code": "theorem subset_seqClosure {s : Set X} : s ⊆ seqClosure s := fun p hp =>\n  ⟨const ℕ p, fun _ => hp, tendsto_const_nhds⟩",
+   "copyright": "2018 Jan-David Salchow",
+   "authors": "Jan-David Salchow, Patrick Massot, Yury Kudryashov"
+  },
   "sup_compl_eq_top": {
    "file": "Mathlib/Order/BooleanAlgebra/Basic.lean",
    "module": "Mathlib.Order.BooleanAlgebra.Basic",
@@ -45576,6 +47279,19 @@
    "code": "/-- The quotient by a discontinuous group action of a locally compact T₂ space is T₂. -/\n@[to_additive /-- The quotient by a discontinuous group action of a locally compact T₂\nspace is T₂. -/]\ninstance (priority := 100) t2Space_of_properlyDiscontinuousSMul_of_t2Space [T2Space T]\n    [LocallyCompactSpace T] [ContinuousConstSMul Γ T] [ProperlyDiscontinuousSMul Γ T] :\n    T2Space (Quotient (MulAction.orbitRel Γ T)) := by\n  let := MulAction.orbitRel Γ T\n  set Q := Quotient (MulAction.orbitRel Γ T)\n  rw [t2Space_iff_nhds]\n  let f : T → Q := Quotient.mk'\n  have f_op : IsOpenMap f := isOpenMap_quotient_mk'_mul\n  rintro ⟨x₀⟩ ⟨y₀⟩ (hxy : f x₀ ≠ f y₀)\n  change ∃ U ∈ 𝓝 (f x₀), ∃ V ∈ 𝓝 (f y₀), _\n  have hγx₀y₀ : ∀ γ : Γ, γ • x₀ ≠ y₀ := not_exists.mp (mt Quotient.sound hxy.symm :)\n  obtain ⟨K₀, hK₀, K₀_in⟩ := exists_compact_mem_nhds x₀\n  obtain ⟨L₀, hL₀, L₀_in⟩ := exists_compact_mem_nhds y₀\n  let bad_Γ_set := { γ : Γ | ((γ • ·) '' K₀ ∩ L₀).Nonempty }\n  have bad_Γ_finite : bad_Γ_set.Finite := finite_disjoint_inter_image (Γ := Γ) hK₀ hL₀\n  choose u v hu hv u_v_disjoint using fun γ => t2_separation_nhds (hγx₀y₀ γ)\n  let U₀₀ := ⋂ γ ∈ bad_Γ_set, (γ • ·) ⁻¹' u γ\n  let U₀ := U₀₀ ∩ K₀\n  let V₀₀ := ⋂ γ ∈ bad_Γ_set, v γ\n  let V₀ := V₀₀ ∩ L₀\n  have U_nhds : f '' U₀ ∈ 𝓝 (f x₀) := by\n    refine f_op.image_mem_nhds (inter_mem ((biInter_mem bad_Γ_finite).mpr fun γ _ => ?_) K₀_in)\n    exact (continuous_const_smul _).continuousAt (hu γ)\n  have V_nhds : f '' V₀ ∈ 𝓝 (f y₀) :=\n    f_op.image_mem_nhds (inter_mem ((biInter_mem bad_Γ_finite).mpr fun γ _ => hv γ) L₀_in)\n  refine ⟨f '' U₀, U_nhds, f '' V₀, V_nhds, MulAction.disjoint_image_image_iff.2 ?_⟩\n  rintro x ⟨x_in_U₀₀, x_in_K₀⟩ γ\n  by_cases H : γ ∈ bad_Γ_set\n  · exact fun h => (u_v_disjoint γ).le_bot ⟨mem_iInter₂.mp x_in_U₀₀ γ H, mem_iInter₂.mp h.1 γ H⟩\n  · rintro ⟨-, h'⟩\n    simp only [bad_Γ_set, image_smul, not_nonempty_iff_eq_empty, mem_ofPred_eq] at H\n    exact eq_empty_iff_forall_notMem.mp H (γ • x) ⟨mem_image_of_mem _ x_in_K₀, h'⟩",
    "copyright": "2021 Alex Kontorovich, Heather Macbeth",
    "authors": "Alex Kontorovich, Heather Macbeth"
+  },
+  "tendsto_nhds_iff_seq_tendsto": {
+   "file": "Mathlib/Topology/Sequences.lean",
+   "module": "Mathlib.Topology.Sequences",
+   "line": 119,
+   "end": 128,
+   "start": 113,
+   "kind": "theorem",
+   "doc": "If the domain of a function `f : α → β` is a Fréchet-Urysohn space, then convergence\nis equivalent to sequential convergence. See also `Filter.tendsto_iff_seq_tendsto` for a version\nthat works for any pair of filters assuming that the filter in the domain is countably generated.\n\nThis property is equivalent to the definition of `FrechetUrysohnSpace`, see\n`FrechetUrysohnSpace.of_seq_tendsto_imp_tendsto`.",
+   "statement": "theorem tendsto_nhds_iff_seq_tendsto [FrechetUrysohnSpace X] {f : X → Y} {a : X} {b : Y} :\n    Tendsto f (𝓝 a) (𝓝 b) ↔ ∀ u : ℕ → X, Tendsto u atTop (𝓝 a) → Tendsto (f ∘ u) atTop (𝓝 b)",
+   "code": "/-- If the domain of a function `f : α → β` is a Fréchet-Urysohn space, then convergence\nis equivalent to sequential convergence. See also `Filter.tendsto_iff_seq_tendsto` for a version\nthat works for any pair of filters assuming that the filter in the domain is countably generated.\n\nThis property is equivalent to the definition of `FrechetUrysohnSpace`, see\n`FrechetUrysohnSpace.of_seq_tendsto_imp_tendsto`. -/\ntheorem tendsto_nhds_iff_seq_tendsto [FrechetUrysohnSpace X] {f : X → Y} {a : X} {b : Y} :\n    Tendsto f (𝓝 a) (𝓝 b) ↔ ∀ u : ℕ → X, Tendsto u atTop (𝓝 a) → Tendsto (f ∘ u) atTop (𝓝 b) := by\n  refine\n    ⟨fun hf u hu => hf.comp hu, fun h =>\n      ((nhds_basis_closeds _).tendsto_iff (nhds_basis_closeds _)).2 ?_⟩\n  rintro s ⟨hbs, hsc⟩\n  refine ⟨closure (f ⁻¹' s), ⟨mt ?_ hbs, isClosed_closure⟩, fun x => mt fun hx => subset_closure hx⟩\n  rw [← seqClosure_eq_closure]\n  rintro ⟨u, hus, hu⟩\n  exact hsc.mem_of_tendsto (h u hu) (Eventually.of_forall hus)",
+   "copyright": "2018 Jan-David Salchow",
+   "authors": "Jan-David Salchow, Patrick Massot, Yury Kudryashov"
   },
   "toNat": {
    "file": "Mathlib/Computability/Reduce.lean",
