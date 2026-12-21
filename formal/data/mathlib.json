@@ -107,6 +107,19 @@
    "copyright": "2018 Patrick Massot",
    "authors": "Patrick Massot, Johannes Hölzl"
   },
+  "AlgHom.norm_toStrongDual_toNonUnitalAlgHom": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Spectrum",
+   "line": 831,
+   "end": 835,
+   "start": 830,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem AlgHom.norm_toStrongDual_toNonUnitalAlgHom [NormOneClass A] (φ : A →ₐ[𝕜] 𝕜) :\n    ‖(φ : A →ₙₐ[𝕜] 𝕜).toStrongDual‖ = 1",
+   "code": "@[simp]\ntheorem AlgHom.norm_toStrongDual_toNonUnitalAlgHom [NormOneClass A] (φ : A →ₐ[𝕜] 𝕜) :\n    ‖(φ : A →ₙₐ[𝕜] 𝕜).toStrongDual‖ = 1 :=\n  le_antisymm (φ : A →ₙₐ[𝕜] 𝕜).norm_toStrongDual_le <| by\n    simpa using\n      (φ : A →ₙₐ[𝕜] 𝕜).toStrongDual.le_opNorm_of_le (x := 1) (c := 1) (by simp)",
+   "copyright": "2021 Jireh Loreaux",
+   "authors": "Jireh Loreaux"
+  },
   "AntilipschitzWith": {
    "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
    "module": "Mathlib.Topology.MetricSpace.Antilipschitz",
@@ -4583,6 +4596,22 @@
    "code": "protected theorem _root_.CompletePseudometrizable.iInf {ι : Type*} [Countable ι]\n    {t : ι → TopologicalSpace α} (ht₀ : ∃ t₀, @T2Space α t₀ ∧ ∀ i, t i ≤ t₀)\n    (ht : ∀ i, ∃ u : UniformSpace α, CompleteSpace α ∧ 𝓤[u].IsCountablyGenerated ∧\n      u.toTopologicalSpace = t i) :\n    ∃ u : UniformSpace α, CompleteSpace α ∧\n      𝓤[u].IsCountablyGenerated ∧ u.toTopologicalSpace = ⨅ i, t i := by\n  choose u hcomp hcount hut using ht\n  obtain rfl : t = fun i ↦ (u i).toTopologicalSpace := (funext hut).symm\n  refine ⟨⨅ i, u i, .iInf hcomp ht₀, ?_, UniformSpace.toTopologicalSpace_iInf⟩\n  rw [iInf_uniformity]\n  infer_instance",
    "copyright": "2022 Sébastien Gouëzel",
    "authors": "Sébastien Gouëzel, Justin Palumbo"
+  },
+  "CompleteSpace": {
+   "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+   "module": "Mathlib.Topology.UniformSpace.Cauchy",
+   "line": 369,
+   "end": 371,
+   "start": 366,
+   "kind": "class",
+   "doc": "A complete space is defined here using uniformities. A uniform space\n  is complete if every Cauchy filter converges.",
+   "statement": "class CompleteSpace (α : Type u) [UniformSpace α] : Prop",
+   "code": "/-- A complete space is defined here using uniformities. A uniform space\n  is complete if every Cauchy filter converges. -/\n@[wikidata Q848569]\nclass CompleteSpace (α : Type u) [UniformSpace α] : Prop where\n  /-- In a complete uniform space, every Cauchy filter converges. -/\n  complete : ∀ {f : Filter α}, Cauchy f → ∃ x, f ≤ 𝓝 x",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro",
+   "wikidata": [
+    "Q848569"
+   ]
   },
   "CompleteType.isClopen_typesWith": {
    "file": "Mathlib/ModelTheory/Topology/Types.lean",
@@ -17014,6 +17043,32 @@
    "copyright": "2019 Abhimanyu Pallavi Sudhir",
    "authors": "Abhimanyu Pallavi Sudhir, Violeta Hernández Palacios"
   },
+  "Ideal.toCharacterSpace": {
+   "file": "Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.GelfandDuality",
+   "line": 84,
+   "end": 88,
+   "start": 80,
+   "kind": "def",
+   "doc": "Every maximal ideal in a commutative complex Banach algebra gives rise to a character on that\nalgebra. In particular, the character, which may be identified as an algebra homomorphism due to\n`WeakDual.CharacterSpace.equivAlgHom`, is given by the composition of the quotient map and\nthe Gelfand-Mazur isomorphism `NormedRing.algEquivComplexOfComplete`.",
+   "statement": "noncomputable def Ideal.toCharacterSpace : characterSpace ℂ A",
+   "code": "/-- Every maximal ideal in a commutative complex Banach algebra gives rise to a character on that\nalgebra. In particular, the character, which may be identified as an algebra homomorphism due to\n`WeakDual.CharacterSpace.equivAlgHom`, is given by the composition of the quotient map and\nthe Gelfand-Mazur isomorphism `NormedRing.algEquivComplexOfComplete`. -/\nnoncomputable def Ideal.toCharacterSpace : characterSpace ℂ A :=\n  CharacterSpace.equivAlgHom.symm <|\n    ((NormedRing.algEquivComplexOfComplete\n      (letI := Quotient.field I; isUnit_iff_ne_zero (G₀ := A ⧸ I))).symm : A ⧸ I →ₐ[ℂ] ℂ).comp <|\n    Quotient.mkₐ ℂ I",
+   "copyright": "2022 Jireh Loreaux",
+   "authors": "Jireh Loreaux"
+  },
+  "Ideal.toCharacterSpace_apply_eq_zero_of_mem": {
+   "file": "Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.GelfandDuality",
+   "line": 90,
+   "end": 96,
+   "start": 90,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem Ideal.toCharacterSpace_apply_eq_zero_of_mem {a : A} (ha : a ∈ I) :\n    I.toCharacterSpace a = 0",
+   "code": "theorem Ideal.toCharacterSpace_apply_eq_zero_of_mem {a : A} (ha : a ∈ I) :\n    I.toCharacterSpace a = 0 := by\n  unfold Ideal.toCharacterSpace\n  simp only [CharacterSpace.equivAlgHom_symm_coe, AlgHom.coe_comp, AlgEquiv.coe_toAlgHom,\n    Quotient.mkₐ_eq_mk, Function.comp_apply, NormedRing.algEquivComplexOfComplete_symm_apply]\n  simp_rw [Quotient.eq_zero_iff_mem.mpr ha, spectrum.zero_eq]\n  exact Set.eq_of_mem_singleton (Set.singleton_nonempty (0 : ℂ)).some_mem",
+   "copyright": "2022 Jireh Loreaux",
+   "authors": "Jireh Loreaux"
+  },
   "IndiscreteTopology": {
    "file": "Mathlib/Topology/Order.lean",
    "module": "Mathlib.Topology.Order",
@@ -23563,6 +23618,32 @@
    "copyright": "2014 Jeremy Avigad",
    "authors": "Jeremy Avigad, Yury Kudryashov, Yaël Dillies"
   },
+  "NonUnitalAlgHom.norm_apply_le_self": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Spectrum",
+   "line": 775,
+   "end": 777,
+   "start": 775,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem norm_apply_le_self [FunLike F A 𝕜] [NonUnitalAlgHomClass F 𝕜 A 𝕜]\n    (f : F) (a : A) : ‖f a‖ ≤ ‖a‖",
+   "code": "theorem norm_apply_le_self [FunLike F A 𝕜] [NonUnitalAlgHomClass F 𝕜 A 𝕜]\n    (f : F) (a : A) : ‖f a‖ ≤ ‖a‖ :=\n  quasispectrum.norm_le_norm_of_mem (apply_mem_quasispectrum f _)",
+   "copyright": "2021 Jireh Loreaux",
+   "authors": "Jireh Loreaux"
+  },
+  "NonUnitalNormedRing": {
+   "file": "Mathlib/Analysis/Normed/Ring/Basic.lean",
+   "module": "Mathlib.Analysis.Normed.Ring.Basic",
+   "line": 68,
+   "end": 72,
+   "start": 66,
+   "kind": "class",
+   "doc": "A non-unital normed ring is a not-necessarily-unital ring\nendowed with a norm which satisfies the inequality `‖x y‖ ≤ ‖x‖ ‖y‖`.",
+   "statement": "class NonUnitalNormedRing (α : Type*) extends Norm α, NonUnitalRing α, MetricSpace α",
+   "code": "/-- A non-unital normed ring is a not-necessarily-unital ring\nendowed with a norm which satisfies the inequality `‖x y‖ ≤ ‖x‖ ‖y‖`. -/\nclass NonUnitalNormedRing (α : Type*) extends Norm α, NonUnitalRing α, MetricSpace α where\n  /-- The distance is induced by the norm. -/\n  dist_eq : ∀ x y, dist x y = norm (-x + y)\n  /-- The norm is submultiplicative. -/\n  norm_mul_le : ∀ a b, norm (a * b) ≤ norm a * norm b",
+   "copyright": "2018 Patrick Massot",
+   "authors": "Patrick Massot, Johannes Hölzl"
+  },
   "NormedAddCommGroup": {
    "file": "Mathlib/Analysis/Normed/Group/Defs.lean",
    "module": "Mathlib.Analysis.Normed.Group.Defs",
@@ -23575,6 +23656,45 @@
    "code": "/-- A normed group is an additive group endowed with a norm for which `dist x y = ‖-x + y‖` defines\na metric space structure. -/\nclass NormedAddCommGroup (E : Type*) extends Norm E, AddCommGroup E, MetricSpace E where\n  dist := fun x y => ‖-x + y‖\n  /-- The distance function is induced by the norm. -/\n  dist_eq : ∀ x y, dist x y = ‖-x + y‖ := by aesop",
    "copyright": "2018 Patrick Massot",
    "authors": "Patrick Massot, Johannes Hölzl, Yaël Dillies"
+  },
+  "NormedAlgebra": {
+   "file": "Mathlib/Analysis/Normed/Module/Basic.lean",
+   "module": "Mathlib.Analysis.Normed.Module.Basic",
+   "line": 271,
+   "end": 273,
+   "start": 262,
+   "kind": "class",
+   "doc": "A normed algebra `𝕜'` over `𝕜` is normed module that is also an algebra.\n\nSee the implementation notes for `Algebra` for a discussion about non-unital algebras. Following\nthe strategy there, a non-unital *normed* algebra can be written as:\n```lean\nvariable [NormedField 𝕜] [NonUnitalSeminormedRing 𝕜']\nvariable [NormedSpace 𝕜 𝕜'] [SMulCommClass 𝕜 𝕜' 𝕜'] [IsScalarTower 𝕜 𝕜' 𝕜']\n```",
+   "statement": "class NormedAlgebra (𝕜 : Type*) (𝕜' : Type*) [NormedField 𝕜] [SeminormedRing 𝕜'] extends\n  Algebra 𝕜 𝕜'",
+   "code": "/-- A normed algebra `𝕜'` over `𝕜` is normed module that is also an algebra.\n\nSee the implementation notes for `Algebra` for a discussion about non-unital algebras. Following\nthe strategy there, a non-unital *normed* algebra can be written as:\n```lean\nvariable [NormedField 𝕜] [NonUnitalSeminormedRing 𝕜']\nvariable [NormedSpace 𝕜 𝕜'] [SMulCommClass 𝕜 𝕜' 𝕜'] [IsScalarTower 𝕜 𝕜' 𝕜']\n```\n-/\nclass NormedAlgebra (𝕜 : Type*) (𝕜' : Type*) [NormedField 𝕜] [SeminormedRing 𝕜'] extends\n  Algebra 𝕜 𝕜' where\n  norm_smul_le : ∀ (r : 𝕜) (x : 𝕜'), ‖r • x‖ ≤ ‖r‖ * ‖x‖",
+   "copyright": "2018 Patrick Massot",
+   "authors": "Patrick Massot, Johannes Hölzl"
+  },
+  "NormedRing": {
+   "file": "Mathlib/Analysis/Normed/Ring/Basic.lean",
+   "module": "Mathlib.Analysis.Normed.Ring.Basic",
+   "line": 84,
+   "end": 88,
+   "start": 83,
+   "kind": "class",
+   "doc": "A normed ring is a ring endowed with a norm which satisfies the inequality `‖x y‖ ≤ ‖x‖ ‖y‖`.",
+   "statement": "class NormedRing (α : Type*) extends Norm α, Ring α, MetricSpace α",
+   "code": "/-- A normed ring is a ring endowed with a norm which satisfies the inequality `‖x y‖ ≤ ‖x‖ ‖y‖`. -/\nclass NormedRing (α : Type*) extends Norm α, Ring α, MetricSpace α where\n  /-- The distance is induced by the norm. -/\n  dist_eq : ∀ x y, dist x y = norm (-x + y)\n  /-- The norm is submultiplicative. -/\n  norm_mul_le : ∀ a b, norm (a * b) ≤ norm a * norm b",
+   "copyright": "2018 Patrick Massot",
+   "authors": "Patrick Massot, Johannes Hölzl"
+  },
+  "NormedRing.algEquivComplexOfComplete": {
+   "file": "Mathlib/Analysis/Normed/Algebra/GelfandFormula.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.GelfandFormula",
+   "line": 223,
+   "end": 232,
+   "start": 213,
+   "kind": "def",
+   "doc": "**Gelfand-Mazur theorem**: For a complex Banach division algebra, the natural `algebraMap ℂ A`\nis an algebra isomorphism whose inverse is given by selecting the (unique) element of\n`spectrum ℂ a`. In addition, `algebraMap_isometry` guarantees this map is an isometry.\n\nNote: because `NormedDivisionRing` requires the field `norm_mul : ∀ a b, ‖a * b‖ = ‖a‖ * ‖b‖`, we\ndon't use this type class and instead opt for a `NormedRing` in which the nonzero elements are\nprecisely the units. This allows for the application of this isomorphism in broader contexts, e.g.,\nto the quotient of a complex Banach algebra by a maximal ideal. In the case when `A` is actually a\n`NormedDivisionRing`, one may fill in the argument `hA` with the lemma `isUnit_iff_ne_zero`.",
+   "statement": "noncomputable def _root_.NormedRing.algEquivComplexOfComplete (hA : ∀ {a : A}, IsUnit a ↔ a ≠ 0) :\n    ℂ ≃ₐ[ℂ] A",
+   "code": "/-- **Gelfand-Mazur theorem**: For a complex Banach division algebra, the natural `algebraMap ℂ A`\nis an algebra isomorphism whose inverse is given by selecting the (unique) element of\n`spectrum ℂ a`. In addition, `algebraMap_isometry` guarantees this map is an isometry.\n\nNote: because `NormedDivisionRing` requires the field `norm_mul : ∀ a b, ‖a * b‖ = ‖a‖ * ‖b‖`, we\ndon't use this type class and instead opt for a `NormedRing` in which the nonzero elements are\nprecisely the units. This allows for the application of this isomorphism in broader contexts, e.g.,\nto the quotient of a complex Banach algebra by a maximal ideal. In the case when `A` is actually a\n`NormedDivisionRing`, one may fill in the argument `hA` with the lemma `isUnit_iff_ne_zero`. -/\n@[simps]\nnoncomputable def _root_.NormedRing.algEquivComplexOfComplete (hA : ∀ {a : A}, IsUnit a ↔ a ≠ 0) :\n    ℂ ≃ₐ[ℂ] A :=\n  let nt : Nontrivial A := ⟨⟨1, 0, hA.mp ⟨⟨1, 1, mul_one _, mul_one _⟩, rfl⟩⟩⟩\n  { Algebra.ofId ℂ A with\n    toFun := algebraMap ℂ A\n    invFun := fun a => (@spectrum.nonempty _ _ _ _ nt a).some\n    left_inv := fun z => by\n      simpa only [@scalar_eq _ _ _ _ _ nt _] using!\n        (@spectrum.nonempty _ _ _ _ nt <| algebraMap ℂ A z).some_mem\n    right_inv := fun a => algebraMap_eq_of_mem (@hA) (@spectrum.nonempty _ _ _ _ nt a).some_mem }",
+   "copyright": "2021 Jireh Loreaux",
+   "authors": "Jireh Loreaux"
   },
   "NormedRing.inverse_continuousAt": {
    "file": "Mathlib/Analysis/Normed/Ring/Units.lean",
@@ -34118,6 +34238,32 @@
    "copyright": "2022 Sébastien Gouëzel",
    "authors": "Sébastien Gouëzel, Felix Weilacher"
   },
+  "StarModule": {
+   "file": "Mathlib/Algebra/Star/Basic.lean",
+   "module": "Mathlib.Algebra.Star.Basic",
+   "line": 421,
+   "end": 423,
+   "start": 410,
+   "kind": "class",
+   "doc": "A star module `A` over a star ring `R` is a module which is a star additive monoid,\nand the two star structures are compatible in the sense\n`star (r • a) = star r • star a`.\n\nNote that it is up to the user of this typeclass to enforce\n`[Semiring R] [StarRing R] [AddCommMonoid A] [StarAddMonoid A] [Module R A]`, and that\nthe statement only requires `[Star R] [Star A] [SMul R A]`.\n\nIf used as `[CommRing R] [StarRing R] [Semiring A] [StarRing A] [Algebra R A]`, this represents a\nstar algebra.",
+   "statement": "class StarModule (R : Type u) (A : Type v) [Star R] [Star A] [SMul R A] : Prop",
+   "code": "/-- A star module `A` over a star ring `R` is a module which is a star additive monoid,\nand the two star structures are compatible in the sense\n`star (r • a) = star r • star a`.\n\nNote that it is up to the user of this typeclass to enforce\n`[Semiring R] [StarRing R] [AddCommMonoid A] [StarAddMonoid A] [Module R A]`, and that\nthe statement only requires `[Star R] [Star A] [SMul R A]`.\n\nIf used as `[CommRing R] [StarRing R] [Semiring A] [StarRing A] [Algebra R A]`, this represents a\nstar algebra.\n-/\nclass StarModule (R : Type u) (A : Type v) [Star R] [Star A] [SMul R A] : Prop where\n  /-- `star` commutes with scalar multiplication -/\n  star_smul : ∀ (r : R) (a : A), star (r • a) = star r • star a",
+   "copyright": "2020 Kim Morrison",
+   "authors": "Kim Morrison"
+  },
+  "StarRing": {
+   "file": "Mathlib/Algebra/Star/Basic.lean",
+   "module": "Mathlib.Algebra.Star.Basic",
+   "line": 293,
+   "end": 295,
+   "start": 290,
+   "kind": "class",
+   "doc": "A \\*-ring `R` is a non-unital, non-associative (semi)ring with an involutive `star` operation\nwhich is additive which makes `R` with its multiplicative structure into a \\*-multiplication\n(i.e. `star (r * s) = star s * star r`).",
+   "statement": "class StarRing (R : Type u) [NonUnitalNonAssocSemiring R] extends StarMul R",
+   "code": "/-- A \\*-ring `R` is a non-unital, non-associative (semi)ring with an involutive `star` operation\nwhich is additive which makes `R` with its multiplicative structure into a \\*-multiplication\n(i.e. `star (r * s) = star s * star r`). -/\nclass StarRing (R : Type u) [NonUnitalNonAssocSemiring R] extends StarMul R where\n  /-- `star` commutes with addition -/\n  star_add : ∀ r s : R, star (r + s) = star r + star s",
+   "copyright": "2020 Kim Morrison",
+   "authors": "Kim Morrison"
+  },
   "StateTransition.EvalsTo": {
    "file": "Mathlib/Computability/StateTransition.lean",
    "module": "Mathlib.Computability.StateTransition",
@@ -37900,6 +38046,123 @@
    "copyright": "2026 David Loeffler",
    "authors": "David Loeffler"
   },
+  "WeakDual.CharacterSpace.exists_apply_eq_zero": {
+   "file": "Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.GelfandDuality",
+   "line": 100,
+   "end": 106,
+   "start": 98,
+   "kind": "theorem",
+   "doc": "If `a : A` is not a unit, then some character takes the value zero at `a`. This is equivalent\nto `gelfandTransform ℂ A a` takes the value zero at some character.",
+   "statement": "theorem WeakDual.CharacterSpace.exists_apply_eq_zero {a : A} (ha : ¬IsUnit a) :\n    ∃ f : characterSpace ℂ A, f a = 0",
+   "code": "/-- If `a : A` is not a unit, then some character takes the value zero at `a`. This is equivalent\nto `gelfandTransform ℂ A a` takes the value zero at some character. -/\ntheorem WeakDual.CharacterSpace.exists_apply_eq_zero {a : A} (ha : ¬IsUnit a) :\n    ∃ f : characterSpace ℂ A, f a = 0 := by\n  obtain ⟨M, hM, haM⟩ := (span {a}).exists_le_maximal (span_singleton_ne_top ha)\n  exact\n    ⟨M.toCharacterSpace,\n      M.toCharacterSpace_apply_eq_zero_of_mem\n        (haM (mem_span_singleton.mpr ⟨1, (mul_one a).symm⟩))⟩",
+   "copyright": "2022 Jireh Loreaux",
+   "authors": "Jireh Loreaux"
+  },
+  "WeakDual.CharacterSpace.ext": {
+   "file": "Mathlib/Topology/Algebra/Module/Spaces/CharacterSpace.lean",
+   "module": "Mathlib.Topology.Algebra.Module.Spaces.CharacterSpace",
+   "line": 75,
+   "end": 76,
+   "start": 74,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem ext {φ ψ : characterSpace 𝕜 A} (h : ∀ x, φ x = ψ x) : φ = ψ",
+   "code": "@[ext]\ntheorem ext {φ ψ : characterSpace 𝕜 A} (h : ∀ x, φ x = ψ x) : φ = ψ :=\n  DFunLike.ext _ _ h",
+   "copyright": "2022 Frédéric Dupuis",
+   "authors": "Frédéric Dupuis"
+  },
+  "WeakDual.CharacterSpace.ext_ker": {
+   "file": "Mathlib/Topology/Algebra/Module/Spaces/CharacterSpace.lean",
+   "module": "Mathlib.Topology.Algebra.Module.Spaces.CharacterSpace",
+   "line": 188,
+   "end": 192,
+   "start": 188,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem ext_ker {φ ψ : characterSpace 𝕜 A} (h : RingHom.ker φ = RingHom.ker ψ) : φ = ψ",
+   "code": "theorem ext_ker {φ ψ : characterSpace 𝕜 A} (h : RingHom.ker φ = RingHom.ker ψ) : φ = ψ := by\n  ext x\n  have : x - algebraMap 𝕜 A (ψ x) ∈ RingHom.ker φ := by\n    simpa only [h, RingHom.mem_ker, map_sub, AlgHomClass.commutes] using! sub_self (ψ x)\n  rwa [RingHom.mem_ker, map_sub, AlgHomClass.commutes, sub_eq_zero] at this",
+   "copyright": "2022 Frédéric Dupuis",
+   "authors": "Frédéric Dupuis"
+  },
+  "WeakDual.CharacterSpace.isClosed": {
+   "file": "Mathlib/Topology/Algebra/Module/Spaces/CharacterSpace.lean",
+   "module": "Mathlib.Topology.Algebra.Module.Spaces.CharacterSpace",
+   "line": 172,
+   "end": 176,
+   "start": 170,
+   "kind": "theorem",
+   "doc": "under suitable mild assumptions on `𝕜`, the character space is a closed set in\n`WeakDual 𝕜 A`.",
+   "statement": "protected theorem isClosed [Nontrivial 𝕜] [T2Space 𝕜] [ContinuousMul 𝕜] :\n    IsClosed (characterSpace 𝕜 A)",
+   "code": "/-- under suitable mild assumptions on `𝕜`, the character space is a closed set in\n`WeakDual 𝕜 A`. -/\nprotected theorem isClosed [Nontrivial 𝕜] [T2Space 𝕜] [ContinuousMul 𝕜] :\n    IsClosed (characterSpace 𝕜 A) := by\n  rw [eq_set_map_one_map_mul, Set.ofPred_and]\n  refine IsClosed.inter (isClosed_eq (by fun_prop) continuous_const) ?_\n  simpa only [(union_zero 𝕜 A).symm] using union_zero_isClosed _ _",
+   "copyright": "2022 Frédéric Dupuis",
+   "authors": "Frédéric Dupuis"
+  },
+  "WeakDual.CharacterSpace.mem_spectrum_iff_exists": {
+   "file": "Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.GelfandDuality",
+   "line": 108,
+   "end": 115,
+   "start": 108,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem WeakDual.CharacterSpace.mem_spectrum_iff_exists {a : A} {z : ℂ} :\n    z ∈ spectrum ℂ a ↔ ∃ f : characterSpace ℂ A, f a = z",
+   "code": "theorem WeakDual.CharacterSpace.mem_spectrum_iff_exists {a : A} {z : ℂ} :\n    z ∈ spectrum ℂ a ↔ ∃ f : characterSpace ℂ A, f a = z := by\n  refine ⟨fun hz => ?_, ?_⟩\n  · obtain ⟨f, hf⟩ := WeakDual.CharacterSpace.exists_apply_eq_zero hz\n    simp only [map_sub, sub_eq_zero, AlgHomClass.commutes] at hf\n    exact ⟨_, hf.symm⟩\n  · rintro ⟨f, rfl⟩\n    exact AlgHom.apply_mem_spectrum f a",
+   "copyright": "2022 Jireh Loreaux",
+   "authors": "Jireh Loreaux"
+  },
+  "WeakDual.CharacterSpace.norm_toStrongDual_le_one": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Basic.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Basic",
+   "line": 56,
+   "end": 59,
+   "start": 56,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem norm_toStrongDual_le_one (φ : characterSpace 𝕜 A) :\n    ‖toStrongDual (φ : WeakDual 𝕜 A)‖ ≤ 1",
+   "code": "theorem norm_toStrongDual_le_one (φ : characterSpace 𝕜 A) :\n    ‖toStrongDual (φ : WeakDual 𝕜 A)‖ ≤ 1 :=\n  ContinuousLinearMap.opNorm_le_bound _ zero_le_one fun a ↦ by\n    simpa using spectrum.norm_le_norm_of_mem (apply_mem_spectrum φ a)",
+   "copyright": "2022 Frédéric Dupuis",
+   "authors": "Frédéric Dupuis"
+  },
+  "WeakDual.characterSpace": {
+   "file": "Mathlib/Topology/Algebra/Module/Spaces/CharacterSpace.lean",
+   "module": "Mathlib.Topology.Algebra.Module.Spaces.CharacterSpace",
+   "line": 42,
+   "end": 44,
+   "start": 40,
+   "kind": "def",
+   "doc": "The character space of a topological algebra is the subset of elements of the weak dual that\nare also algebra homomorphisms.",
+   "statement": "def characterSpace (𝕜 : Type*) (A : Type*) [CommSemiring 𝕜] [TopologicalSpace 𝕜] [ContinuousAdd 𝕜]\n    [ContinuousConstSMul 𝕜 𝕜] [NonUnitalNonAssocSemiring A] [TopologicalSpace A] [Module 𝕜 A]",
+   "code": "/-- The character space of a topological algebra is the subset of elements of the weak dual that\nare also algebra homomorphisms. -/\ndef characterSpace (𝕜 : Type*) (A : Type*) [CommSemiring 𝕜] [TopologicalSpace 𝕜] [ContinuousAdd 𝕜]\n    [ContinuousConstSMul 𝕜 𝕜] [NonUnitalNonAssocSemiring A] [TopologicalSpace A] [Module 𝕜 A] :=\n  {φ : WeakDual 𝕜 A | φ ≠ 0 ∧ ∀ x y : A, φ (x * y) = φ x * φ y}",
+   "copyright": "2022 Frédéric Dupuis",
+   "authors": "Frédéric Dupuis"
+  },
+  "WeakDual.gelfandTransform": {
+   "file": "Mathlib/Topology/Algebra/Module/Spaces/CharacterSpace.lean",
+   "module": "Mathlib.Topology.Algebra.Module.Spaces.CharacterSpace",
+   "line": 220,
+   "end": 228,
+   "start": 216,
+   "kind": "def",
+   "doc": "The **Gelfand transform** is an algebra homomorphism (over `𝕜`) from a topological `𝕜`-algebra\n`A` into the `𝕜`-algebra of continuous `𝕜`-valued functions on the `characterSpace 𝕜 A`.\nThe character space itself consists of all algebra homomorphisms from `A` to `𝕜`.",
+   "statement": "noncomputable def gelfandTransform : A →ₐ[𝕜] C(characterSpace 𝕜 A, 𝕜)",
+   "code": "/-- The **Gelfand transform** is an algebra homomorphism (over `𝕜`) from a topological `𝕜`-algebra\n`A` into the `𝕜`-algebra of continuous `𝕜`-valued functions on the `characterSpace 𝕜 A`.\nThe character space itself consists of all algebra homomorphisms from `A` to `𝕜`. -/\n@[simps]\nnoncomputable def gelfandTransform : A →ₐ[𝕜] C(characterSpace 𝕜 A, 𝕜) where\n  toFun a :=\n    { toFun := fun φ => φ a\n      continuous_toFun := continuous_eval continuous_induced_dom a }\n  map_one' := by ext a; simp only [coe_mk, coe_one, Pi.one_apply, map_one a]\n  map_mul' a b := by ext; simp only [map_mul, coe_mk, coe_mul, Pi.mul_apply]\n  map_zero' := by ext; simp only [map_zero, coe_mk, coe_zero, Pi.zero_apply]\n  map_add' a b := by ext; simp only [map_add, coe_mk, coe_add, Pi.add_apply]\n  commutes' k := by ext; simp [AlgHomClass.commutes]",
+   "copyright": "2022 Frédéric Dupuis",
+   "authors": "Frédéric Dupuis"
+  },
+  "WeakDual.instT2Space": {
+   "file": "Mathlib/Topology/Algebra/Module/Spaces/WeakDual.lean",
+   "module": "Mathlib.Topology.Algebra.Module.Spaces.WeakDual",
+   "line": 210,
+   "end": 211,
+   "start": 210,
+   "kind": "instance",
+   "doc": "",
+   "statement": "instance instT2Space [T2Space 𝕜] : T2Space (WeakDual 𝕜 E)",
+   "code": "instance instT2Space [T2Space 𝕜] : T2Space (WeakDual 𝕜 E) :=\n  isWeak.isEmbedding ContinuousLinearMap.coe_injective |>.t2Space",
+   "copyright": "2021 Kalle Kytölä",
+   "authors": "Kalle Kytölä, Moritz Doll"
+  },
   "WeakDual.isCompact_closedBall": {
    "file": "Mathlib/Analysis/Normed/Module/WeakDual.lean",
    "module": "Mathlib.Analysis.Normed.Module.WeakDual",
@@ -37912,6 +38175,19 @@
    "code": "/-- The **Banach-Alaoglu theorem**: closed balls of the dual of a normed space `E` are compact in\nthe weak-star topology. -/\ntheorem isCompact_closedBall [ProperSpace 𝕜] (x' : StrongDual 𝕜 E) (r : ℝ) :\n    IsCompact (toStrongDual ⁻¹' closedBall x' r) :=\n  isCompact_of_bounded_of_closed (isBounded_closedBall x' r) (isClosed_closedBall x' r)",
    "copyright": "2021 Kalle Kytölä",
    "authors": "Kalle Kytölä, Yury Kudryashov, Michał Świętek"
+  },
+  "WeakDual.ker_isMaximal": {
+   "file": "Mathlib/Topology/Algebra/Module/Spaces/CharacterSpace.lean",
+   "module": "Mathlib.Topology.Algebra.Module.Spaces.CharacterSpace",
+   "line": 204,
+   "end": 205,
+   "start": 203,
+   "kind": "instance",
+   "doc": "The `RingHom.ker` of `φ : characterSpace 𝕜 A` is maximal.",
+   "statement": "instance ker_isMaximal (φ : characterSpace 𝕜 A) : (RingHom.ker φ).IsMaximal",
+   "code": "/-- The `RingHom.ker` of `φ : characterSpace 𝕜 A` is maximal. -/\ninstance ker_isMaximal (φ : characterSpace 𝕜 A) : (RingHom.ker φ).IsMaximal :=\n  RingHom.ker_isMaximal_of_surjective φ fun z ↦ ⟨algebraMap 𝕜 A z, by simp [AlgHomClass.commutes]⟩",
+   "copyright": "2022 Frédéric Dupuis",
+   "authors": "Frédéric Dupuis"
   },
   "WellFounded.apply'": {
    "file": "Mathlib/Order/RelClasses.lean",
@@ -42744,6 +43020,19 @@
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
   },
+  "isOpen_resolventSet": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Spectrum",
+   "line": 299,
+   "end": 300,
+   "start": 299,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem isOpen_resolventSet (a : A) : IsOpen (resolventSet 𝕜 a)",
+   "code": "theorem isOpen_resolventSet (a : A) : IsOpen (resolventSet 𝕜 a) :=\n  Units.isOpen.preimage (by fun_prop)",
+   "copyright": "2021 Jireh Loreaux",
+   "authors": "Jireh Loreaux"
+  },
   "isOpen_sUnion": {
    "file": "Mathlib/Topology/Defs/Basic.lean",
    "module": "Mathlib.Topology.Defs.Basic",
@@ -43998,6 +44287,19 @@
    "copyright": "2019 Sébastien Gouëzel",
    "authors": "Sébastien Gouëzel, Yury Kudryashov"
   },
+  "resolvent": {
+   "file": "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
+   "module": "Mathlib.Algebra.Algebra.Spectrum.Basic",
+   "line": 80,
+   "end": 80,
+   "start": 77,
+   "kind": "def",
+   "doc": "Given an `a : A` where `A` is an `R`-algebra, the *resolvent* is\n    a map `R → A` which sends `r : R` to `(algebraMap R A r - a)⁻¹` when\n    `r ∈ resolvent R A` and `0` when `r ∈ spectrum R A`.",
+   "statement": "noncomputable def resolvent (a : A) (r : R) : A",
+   "code": "/-- Given an `a : A` where `A` is an `R`-algebra, the *resolvent* is\n    a map `R → A` which sends `r : R` to `(algebraMap R A r - a)⁻¹` when\n    `r ∈ resolvent R A` and `0` when `r ∈ spectrum R A`. -/\nnoncomputable def resolvent (a : A) (r : R) : A := (↑ₐ r - a)⁻¹ʳ",
+   "copyright": "2021 Jireh Loreaux",
+   "authors": "Jireh Loreaux"
+  },
   "resolventSet": {
    "file": "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
    "module": "Mathlib.Algebra.Algebra.Spectrum.Basic",
@@ -44076,6 +44378,22 @@
    "copyright": "2022 Oliver Nash",
    "authors": "Oliver Nash"
   },
+  "spectralRadius": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Spectrum",
+   "line": 78,
+   "end": 81,
+   "start": 68,
+   "kind": "def",
+   "doc": "The *spectral radius* is the supremum of the `eNorm` (`‖·‖ₑ`) of elements in the quasispectrum.\n\nIt is also possible that `quasispectrum 𝕜 a` be unbounded (though not for Banach\nalgebras, see `spectrum.isBounded`/`quasispectrum.isBounded`, below). In this case,\n`spectralRadius a = ∞`.\n\nWhen `A` is unital, `spectrum` and `quasispectrum` differ only by the inclusion of `0` which does\nnot affect the spectral radius, so in the unital case, one may take the spectral radius to be the\nsupremum over the spectrum instead of the quasispectrum (see `spectralRadius_eq_of_unital`).",
+   "statement": "noncomputable def spectralRadius (𝕜 : Type*) {A : Type*}\n    [NormedField 𝕜] [NonUnitalRing A] [Module 𝕜 A]\n    (a : A) : ℝ≥0∞",
+   "code": "/-- The *spectral radius* is the supremum of the `eNorm` (`‖·‖ₑ`) of elements in the quasispectrum.\n\nIt is also possible that `quasispectrum 𝕜 a` be unbounded (though not for Banach\nalgebras, see `spectrum.isBounded`/`quasispectrum.isBounded`, below). In this case,\n`spectralRadius a = ∞`.\n\nWhen `A` is unital, `spectrum` and `quasispectrum` differ only by the inclusion of `0` which does\nnot affect the spectral radius, so in the unital case, one may take the spectral radius to be the\nsupremum over the spectrum instead of the quasispectrum (see `spectralRadius_eq_of_unital`). -/\n@[wikidata Q249748]\nnoncomputable def spectralRadius (𝕜 : Type*) {A : Type*}\n    [NormedField 𝕜] [NonUnitalRing A] [Module 𝕜 A]\n    (a : A) : ℝ≥0∞ :=\n  ⨆ k ∈ σₙ 𝕜 a, ‖k‖ₑ",
+   "copyright": "2021 Jireh Loreaux",
+   "authors": "Jireh Loreaux",
+   "wikidata": [
+    "Q249748"
+   ]
+  },
   "spectrum": {
    "file": "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
    "module": "Mathlib.Algebra.Algebra.Spectrum.Basic",
@@ -44086,6 +44404,32 @@
    "doc": "Given a commutative ring `R` and an `R`-algebra `A`, the *spectrum* of `a : A`\nis the `Set R` consisting of those `r : R` for which `r•1 - a` is not a unit of the\nalgebra `A`.\n\nThe spectrum is simply the complement of the resolvent set.",
    "statement": "def spectrum (a : A) : Set R",
    "code": "/-- Given a commutative ring `R` and an `R`-algebra `A`, the *spectrum* of `a : A`\nis the `Set R` consisting of those `r : R` for which `r•1 - a` is not a unit of the\nalgebra `A`.\n\nThe spectrum is simply the complement of the resolvent set. -/\ndef spectrum (a : A) : Set R :=\n  (resolventSet R a)ᶜ",
+   "copyright": "2021 Jireh Loreaux",
+   "authors": "Jireh Loreaux"
+  },
+  "spectrum.gelfandTransform_eq": {
+   "file": "Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.GelfandDuality",
+   "line": 118,
+   "end": 122,
+   "start": 117,
+   "kind": "theorem",
+   "doc": "The Gelfand transform is spectrum-preserving.",
+   "statement": "theorem spectrum.gelfandTransform_eq (a : A) :\n    spectrum ℂ (gelfandTransform ℂ A a) = spectrum ℂ a",
+   "code": "/-- The Gelfand transform is spectrum-preserving. -/\ntheorem spectrum.gelfandTransform_eq (a : A) :\n    spectrum ℂ (gelfandTransform ℂ A a) = spectrum ℂ a := by\n  ext z\n  rw [ContinuousMap.spectrum_eq_range, WeakDual.CharacterSpace.mem_spectrum_iff_exists]\n  exact Iff.rfl",
+   "copyright": "2022 Jireh Loreaux",
+   "authors": "Jireh Loreaux"
+  },
+  "spectrum.hasDerivAt_resolvent_const_left": {
+   "file": "Mathlib/Analysis/Normed/Algebra/GelfandFormula.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.GelfandFormula",
+   "line": 54,
+   "end": 60,
+   "start": 54,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem hasDerivAt_resolvent_const_left {a : A} {k : 𝕜} (hk : k ∈ resolventSet 𝕜 a) :\n    HasDerivAt (resolvent a) (-resolvent a k ^ 2) k",
+   "code": "theorem hasDerivAt_resolvent_const_left {a : A} {k : 𝕜} (hk : k ∈ resolventSet 𝕜 a) :\n    HasDerivAt (resolvent a) (-resolvent a k ^ 2) k := by\n  have H₁ : HasFDerivAt Ring.inverse _ (algebraMap 𝕜 A k - a) :=\n    hasFDerivAt_ringInverse (𝕜 := 𝕜) hk.unit\n  have H₂ : HasDerivAt (fun k => algebraMap 𝕜 A k - a) 1 k := by\n    simpa using! (Algebra.linearMap 𝕜 A).hasDerivAt.sub_const a\n  simpa [resolvent, sq, hk.unit_spec, ← Ring.inverse_unit hk.unit] using! H₁.comp_hasDerivAt k H₂",
    "copyright": "2021 Jireh Loreaux",
    "authors": "Jireh Loreaux"
   },
@@ -44112,6 +44456,58 @@
    "doc": "",
    "statement": "protected theorem spectrum.isCompact (a : A) : IsCompact (σ 𝕜 a)",
    "code": "@[simp]\nprotected theorem spectrum.isCompact (a : A) : IsCompact (σ 𝕜 a) :=\n  Metric.isCompact_of_isClosed_isBounded (spectrum.isClosed 𝕜 a) (isBounded 𝕜 a)",
+   "copyright": "2021 Jireh Loreaux",
+   "authors": "Jireh Loreaux"
+  },
+  "spectrum.map_polynomial_aeval": {
+   "file": "Mathlib/Analysis/Normed/Algebra/GelfandFormula.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.GelfandFormula",
+   "line": 193,
+   "end": 196,
+   "start": 192,
+   "kind": "theorem",
+   "doc": "The **spectral mapping theorem** for polynomials in a Banach algebra over `ℂ`.",
+   "statement": "theorem map_polynomial_aeval (a : A) (p : ℂ[X]) :\n    spectrum ℂ (aeval a p) = (fun k => eval k p) '' spectrum ℂ a",
+   "code": "/-- The **spectral mapping theorem** for polynomials in a Banach algebra over `ℂ`. -/\ntheorem map_polynomial_aeval (a : A) (p : ℂ[X]) :\n    spectrum ℂ (aeval a p) = (fun k => eval k p) '' spectrum ℂ a := by\n  nontriviality A\n  exact map_polynomial_aeval_of_nonempty a p (spectrum.nonempty a)",
+   "copyright": "2021 Jireh Loreaux",
+   "authors": "Jireh Loreaux"
+  },
+  "spectrum.nonempty": {
+   "file": "Mathlib/Analysis/Normed/Algebra/GelfandFormula.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.GelfandFormula",
+   "line": 159,
+   "end": 171,
+   "start": 158,
+   "kind": "theorem",
+   "doc": "In a (nontrivial) complex Banach algebra, every element has nonempty spectrum.",
+   "statement": "protected theorem nonempty (a : A) : (spectrum ℂ a).Nonempty",
+   "code": "/-- In a (nontrivial) complex Banach algebra, every element has nonempty spectrum. -/\nprotected theorem nonempty (a : A) : (spectrum ℂ a).Nonempty := by\n  /- Suppose `σ a = ∅`, then resolvent set is `ℂ`, any `(z • 1 - a)` is a unit, and `resolvent a`\n    is differentiable on `ℂ`. -/\n  by_contra! h\n  have H₀ : resolventSet ℂ a = Set.univ := by rwa [spectrum, Set.compl_empty_iff] at h\n  have H₁ : Differentiable ℂ fun z : ℂ => resolvent a z := fun z =>\n    hasDerivAt_resolvent_const_left (H₀.symm ▸ Set.mem_univ z : z ∈ resolventSet ℂ a)\n      |>.differentiableAt\n  /- Since `resolvent a` tends to zero at infinity, by Liouville's theorem `resolvent a = 0`,\n  which contradicts that `resolvent a z` is invertible. -/\n  have H₃ := H₁.apply_eq_of_tendsto_cocompact 0 <| by\n    simpa [Metric.cobounded_eq_cocompact] using _root_.resolvent_tendsto_cobounded a (𝕜 := ℂ)\n  exact not_isUnit_zero <| H₃ ▸ (isUnit_resolvent.mp <| H₀.symm ▸ Set.mem_univ 0)",
+   "copyright": "2021 Jireh Loreaux",
+   "authors": "Jireh Loreaux"
+  },
+  "spectrum.pow_nnNorm_pow_one_div_tendsto_nhds_spectralRadius": {
+   "file": "Mathlib/Analysis/Normed/Algebra/GelfandFormula.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.GelfandFormula",
+   "line": 124,
+   "end": 127,
+   "start": 122,
+   "kind": "theorem",
+   "doc": "**Gelfand's formula**: Given an element `a : A` of a complex Banach algebra, the\n`spectralRadius` of `a` is the limit of the sequence `‖a ^ n‖₊ ^ (1 / n)`.",
+   "statement": "theorem pow_nnNorm_pow_one_div_tendsto_nhds_spectralRadius (a : A) :\n    Tendsto (fun n : ℕ => (‖a ^ n‖₊ : ℝ≥0∞) ^ (1 / n : ℝ)) atTop (𝓝 (spectralRadius ℂ a))",
+   "code": "/-- **Gelfand's formula**: Given an element `a : A` of a complex Banach algebra, the\n`spectralRadius` of `a` is the limit of the sequence `‖a ^ n‖₊ ^ (1 / n)`. -/\ntheorem pow_nnNorm_pow_one_div_tendsto_nhds_spectralRadius (a : A) :\n    Tendsto (fun n : ℕ => (‖a ^ n‖₊ : ℝ≥0∞) ^ (1 / n : ℝ)) atTop (𝓝 (spectralRadius ℂ a)) :=\n  tendsto_of_le_liminf_of_limsup_le (spectralRadius_le_liminf_pow_eNorm_rPow_one_div ℂ a)\n    (limsup_pow_nnNorm_pow_one_div_le_spectralRadius a)",
+   "copyright": "2021 Jireh Loreaux",
+   "authors": "Jireh Loreaux"
+  },
+  "spectrum.pow_norm_pow_one_div_tendsto_nhds_spectralRadius": {
+   "file": "Mathlib/Analysis/Normed/Algebra/GelfandFormula.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.GelfandFormula",
+   "line": 139,
+   "end": 145,
+   "start": 137,
+   "kind": "theorem",
+   "doc": "**Gelfand's formula**: Given an element `a : A` of a complex Banach algebra, the\n`spectralRadius` of `a` is the limit of the sequence `‖a ^ n‖ ^ (1 / n)`.",
+   "statement": "theorem pow_norm_pow_one_div_tendsto_nhds_spectralRadius (a : A) :\n    Tendsto (fun n : ℕ => ENNReal.ofReal (‖a ^ n‖ ^ (1 / n : ℝ))) atTop\n      (𝓝 (spectralRadius ℂ a))",
+   "code": "/-- **Gelfand's formula**: Given an element `a : A` of a complex Banach algebra, the\n`spectralRadius` of `a` is the limit of the sequence `‖a ^ n‖ ^ (1 / n)`. -/\ntheorem pow_norm_pow_one_div_tendsto_nhds_spectralRadius (a : A) :\n    Tendsto (fun n : ℕ => ENNReal.ofReal (‖a ^ n‖ ^ (1 / n : ℝ))) atTop\n      (𝓝 (spectralRadius ℂ a)) := by\n  convert pow_nnNorm_pow_one_div_tendsto_nhds_spectralRadius a using 1\n  ext1\n  rw [← ofReal_rpow_of_nonneg (norm_nonneg _) _, ← coe_nnNorm, coe_nnreal_eq]\n  simp",
    "copyright": "2021 Jireh Loreaux",
    "authors": "Jireh Loreaux"
   },
