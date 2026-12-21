@@ -216,7 +216,8 @@ $(x_\lambda)$ in $E$ is *Cauchy* if it is Cauchy in the additive group of $E$, t
 if for every neighbourhood $U$ of $0$ there is $\lambda_0$ with $x_\lambda-x_\mu\in U$ for all
 $\lambda,\mu\geq\lambda_0$. A set $A\subseteq E$ is *complete* if every Cauchy net in $A$
 converges to a point of $A$, and $E$ is complete if $E$ is a complete subset of itself. The
-space $E$ is *quasi-complete* if every closed bounded subset of $E$ is complete.
+space $E$ is *quasi-complete* if every closed bounded subset of $E$ is complete. Bourbaki defines
+quasi-complete locally convex spaces in this way (Chapter III, §1, no. 6, Definition 6 of {cite}`Bourbaki1987TVS`).
 :::
 
 :::{prf:proposition} Quasi-complete spaces
@@ -232,7 +233,9 @@ Let $E$ be a topological vector space over $\mathbb{F}$.
 
 Osborne defines quasi-completeness of Hausdorff locally convex spaces by (2)
 (Definition 4.23 of {cite}`Osborne2014`), and proves (1) and (3) for them in the remarks after
-it.
+it. Bourbaki observes (1) and the second half of (3) for locally convex spaces
+(Chapter III, §1, no. 6 of {cite}`Bourbaki1987TVS`), and proves the first half of (3)
+(Chapter III, §1, no. 2, corollary to Proposition 2 of {cite}`Bourbaki1987TVS`).
 :::
 
 :::{prf:proof}
@@ -288,7 +291,7 @@ Theorem 4.28 of {cite}`Osborne2014`.
 :label: thm-quasi-complete-compact
 
 In a Hausdorff quasi-complete locally convex space over $\mathbb{F}$, the closure of a
-totally bounded set is compact. Osborne gives the argument in the proof of
+totally bounded set is compact (Chapter III, §1, no. 6 of {cite}`Bourbaki1987TVS`). Osborne gives the argument in the proof of
 Corollary 4.29 of {cite}`Osborne2014`.
 :::
 
@@ -304,7 +307,9 @@ complete, and a complete totally bounded set is compact
 
 In a Hausdorff quasi-complete locally convex space over $\mathbb{F}$, the closed convex hull
 of a compact set, that is, the closure of its convex hull, is compact
-(Corollary 4.29 of {cite}`Osborne2014`).
+(Corollary 4.29 of {cite}`Osborne2014`). Bourbaki proves that the closed absolutely convex hull of a
+totally bounded set, which contains its closed convex hull, is compact
+(Chapter III, §1, no. 6 of {cite}`Bourbaki1987TVS`).
 :::
 
 :::{prf:proof}

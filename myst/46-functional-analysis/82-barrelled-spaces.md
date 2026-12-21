@@ -34,7 +34,10 @@ on $E$ is *lower semicontinuous* if $\{x\in E:p(x)\leq t\}$ is closed for every
 $t\in\mathbb{R}$. The space $E$ is *barrelled* if every lower semicontinuous seminorm on
 $E$ is continuous. Osborne calls a Hausdorff locally convex space barrelled when every barrel is
 a neighbourhood of $0$ (Definition 4.1(ii) of {cite}`Osborne2014`); the two definitions agree
-(compare {prf:ref}`prop-barrels`(3)).
+(compare {prf:ref}`prop-barrels`(3)). Bourbaki defines barrels in this way, and calls a
+locally convex space barrelled when every barrel is a neighbourhood of $0$, or equivalently
+every lower semicontinuous seminorm is continuous
+(Chapter III, §4, no. 1, Definitions 1 and 2 of {cite}`Bourbaki1987TVS`).
 :::
 
 :::{prf:proposition} Barrels and lower semicontinuous seminorms
@@ -49,7 +52,9 @@ Let $E$ be a topological vector space over $\mathbb{F}$.
 
 For locally convex spaces, Köthe proves (1) and (2) (§21, no. 2, proof of (3) of {cite}`Koethe1969`),
 and (3) follows from §21, no. 2, (2) and (3) of {cite}`Koethe1969`, where barrelled spaces are
-defined by barrels. For every topological vector space, Trèves proves that $g_B$ is the unique
+defined by barrels. For locally convex spaces, Bourbaki proves (1), (3), and that every barrel is
+$\{x:p(x)\leq1\}$ for some lower semicontinuous seminorm $p$
+(Chapter III, §4, no. 1, Proposition 1 and its corollary of {cite}`Bourbaki1987TVS`). For every topological vector space, Trèves proves that $g_B$ is the unique
 seminorm whose closed unit ball is $B$, and that it is continuous if and only if $B$ is a
 neighbourhood of $0$ (Proposition 7.5 of {cite}`Treves1967`).
 :::
@@ -73,7 +78,8 @@ neighbourhood of $0$, and $p$ is continuous by {prf:ref}`prop-seminorm-continuit
 A topological vector space over $\mathbb{F}$ that is a Baire space is barrelled. In particular,
 Fréchet spaces, and so Banach spaces, are barrelled. Osborne proves that a Hausdorff locally
 convex space of the second category is barrelled, and that Fréchet spaces are barrelled
-(Theorem 4.5 of {cite}`Osborne2014`).
+(Theorem 4.5 of {cite}`Osborne2014`). Bourbaki proves both statements for locally convex spaces
+(Chapter III, §4, no. 1, Proposition 2 and its corollary of {cite}`Bourbaki1987TVS`).
 :::
 
 :::{prf:proof}
@@ -92,7 +98,8 @@ $\mathcal{T}\subseteq L(E,G)$ be *pointwise bounded*, that is, $\{T(x):T\in\math
 is bounded for every $x\in E$. Then $\mathcal{T}$ is *equicontinuous*: for every
 neighbourhood $V$ of $0$ in $G$ there is a neighbourhood $U$ of $0$ in $E$ with $T(U)\subseteq V$
 for every $T\in\mathcal{T}$. Osborne proves this for Hausdorff spaces
-(Proposition 4.14(a) and Theorem 4.16(d) of {cite}`Osborne2014`).
+(Proposition 4.14(a) and Theorem 4.16(d) of {cite}`Osborne2014`). Bourbaki proves it for locally convex $E$
+(Chapter III, §4, no. 2, Theorem 1 of {cite}`Bourbaki1987TVS`).
 :::
 
 :::{prf:proof}
@@ -113,7 +120,9 @@ Let $E$ be a barrelled space and $G$ a Hausdorff locally convex space over $\mat
 $(T_n)$ be a sequence in $L(E,G)$ such that $T(x)=\lim_nT_n(x)$ exists for every $x\in E$. Then
 $T$ is linear and continuous. Osborne proves the linearity (Proposition 4.19 of {cite}`Osborne2014`),
 and Rudin proves the continuity when the topology of $E$ is defined by a complete
-translation-invariant metric (Theorem 2.8 of {cite}`Rudin1991`).
+translation-invariant metric (Theorem 2.8 of {cite}`Rudin1991`). Bourbaki proves it for locally convex $E$,
+together with the uniform convergence of $(T_n)$ to $T$ on totally bounded subsets of $E$
+(Chapter III, §4, no. 2, Corollary 2 to Theorem 1 of {cite}`Bourbaki1987TVS`).
 :::
 
 :::{prf:proof}
@@ -140,7 +149,13 @@ bounded subsets of $E$ it is the topology of *pointwise*, of *compact* and of
 *bounded convergence*; the space $E^*$ with the topology of bounded convergence is the
 *strong dual* of $E$. Osborne defines the topologies of bounded and of pointwise
 convergence in this way for locally convex spaces $E$ and $G$, and notes that on $E^*$ the
-topology of bounded convergence is the strong topology (Section 3.6 of {cite}`Osborne2014`).
+topology of bounded convergence is the strong topology (Section 3.6 of {cite}`Osborne2014`). Bourbaki defines this topology, the
+$\mathfrak{S}$-topology, for every family $\mathfrak{S}$ of subsets of a set and every topological
+vector space $G$, through the uniform structure of $\mathfrak{S}$-convergence, and notes that when
+$\mathfrak{S}$ is closed under finite unions the sets $N(A,V)$ form a base of neighbourhoods of $0$
+(Chapter III, §3, no. 1, Remark 2 of {cite}`Bourbaki1987TVS`); for locally convex $E$ and $G$ he names the topologies
+of pointwise (simple), compact and bounded convergence and the strong dual
+(Chapter III, §3, no. 1, Examples 1 to 4 of {cite}`Bourbaki1987TVS`).
 :::
 
 :::{prf:proposition} Topologies of uniform convergence
@@ -163,7 +178,11 @@ $\mathfrak{S}$ be as in {prf:ref}`def-s-topology`.
 1. On $E^*=L(E,\mathbb{F})$ the topology of pointwise convergence is the weak\* topology.
 
 Osborne shows, for locally convex $E$ and $G$, that the topologies of bounded and of pointwise
-convergence are locally convex (Section 3.6 of {cite}`Osborne2014`).
+convergence are locally convex (Section 3.6 of {cite}`Osborne2014`). For locally convex $E$ and $G$,
+Bourbaki proves (1) (Chapter III, §3, no. 1, corollary to Proposition 1, and formula (1) of {cite}`Bourbaki1987TVS`),
+and (3) under the weaker hypothesis that the union of the members of $\mathfrak{S}$ spans a dense
+subspace of $E$ (Chapter III, §3, no. 2, Proposition 3 of {cite}`Bourbaki1987TVS`), and notes (5)
+(Chapter III, §3, no. 1, Example 4 of {cite}`Bourbaki1987TVS`).
 :::
 
 :::{prf:proof}
