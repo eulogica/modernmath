@@ -229,15 +229,38 @@ areas (`% areas-of-modernmath` in `myst/index.md`), and an entry's page is the e
 itself: the build writes its place in the tree on both sites, so do not write it in
 the sources. Every entry opens for a reader who comes from a search: the path in
 the tree is a compact breadcrumb (the build writes it on the LaTeX site; the theme of
-the MyST site has its own), and right under the title the build puts a folded
-dropdown, "MSC2020 codes and dependency graph": the entry's primary and secondary codes,
-its dependency graph, and links to its place in the dependency graph of its area and in
-the atlas (`entry_info_markdown` and `entry_info_html` in `msc/tools/pages.py`). The
-opening, everything before the first
-statement, is written in both sources. The best ones have a brief definition, one
-concrete example, the list "This entry contains" with a reference to each statement and
-what it says (in a long entry, a reference to each subsection instead of its
-statements), and the context of the entry. Keep that list in step with the statements.
+the MyST site has its own), and right under the title (on the LaTeX site, under the
+breadcrumb) the build puts a folded dropdown, "MSC2020 codes and dependency graph". It is
+the same on every entry and in both versions, and holds, in this order:
+
+* the entry's MSC2020 codes, one to a line: the primary code first, then the secondary
+  codes in the order of its line in `msc/entries.tsv`. Each is the code and the title
+  of its class in MSC2020, linked to the page of the class at `/msc/<code>/`. No word
+  gives their role ("primary", "secondary") and nothing separates them: the first line
+  is the primary code. The page of partial recursive functions shows
+  "03D20 Recursive functions and relations, subrecursive hierarchies", and under it
+  "03D10 Turing machines and related notions".
+* the entry's dependency graph: the graph of its area, opened at the entry
+  (`/depgraph/<area>/?embed#entry=<stem>`) and embedded at the width of the page,
+  with no caption.
+* one line of links: "Show this entry in the full dependency graph of its area or in
+  the atlas.", to `/depgraph/<area>/#entry=<stem>` and `/atlas/#entry=<stem>`.
+
+It has no link to the tree of ModernMath (`/msc/#entry=`), and the page gives the codes
+nowhere else. `entry_info_markdown` and `entry_info_html` in `msc/tools/pages.py` write
+it: on the MyST site a `{dropdown}` with an `{iframe}`, which `myst/tools/site_map.py`
+puts under the `# title` (a backslash at the end of a line breaks it), and on the LaTeX
+site a `<details class="mm-entry-info">` with `<br>` between the codes, which
+`place_entry` in `latex/tools/postprocess.py` puts under the breadcrumb. `EntryInfoTest`
+in `latex/tools/tests/test_search_signals.py` checks both. Write none of it in the
+sources: to change the codes of an entry, change its line in `msc/entries.tsv`; to change
+the dropdown, change `pages.py` and the test, for both versions at once.
+
+The opening, everything before the first statement, is written in both sources. The best
+ones have a brief definition, one concrete example, the list "This entry contains" with a
+reference to each statement and what it says (in a long entry, a reference to each
+subsection instead of its statements), and the context of the entry. Keep that list in
+step with the statements.
 Where an entry is formalised, the note that says where (the files of Mathlib or another
 library, their authors, what is not formalised) is not in the opening: it ends the entry,
 in both sources, after a line `% formalisation-note`. On the MyST site
