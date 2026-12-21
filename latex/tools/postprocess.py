@@ -1129,6 +1129,11 @@ def main():
                     stack.append(u)
         return seen
 
+    def too_large_tree(label):
+        """Whether the proof tree of a statement is too large to draw (MAX_TREE)."""
+        return len({u for u in rests_on_all(label)
+                    if u in items and items[u]["kind"] not in TREE_SKIP}) > MAX_TREE
+
     def formal_of(label):
         if label not in LEAN:
             return None
@@ -1232,8 +1237,7 @@ def main():
             if label in file_of and depgraph.has_graph(file_of[label]):
                 below += (f'; <a href="{html.escape(depgraph.graph_url(file_of[label], label, base=".."))}">'
                              'its place in the dependency graph of its area</a> also shows what rests on it')
-            if not svg and len({u for u in rests_on_all(label)
-                                if u in items and items[u]["kind"] not in TREE_SKIP}) > MAX_TREE:
+            if not svg and too_large_tree(label):
                 nodes += frag(
                     f'<h2>{heading}</h2><p class="tree-note">This statement rests on more than '
                     f'{MAX_TREE} statements, too many for its tree to be drawn on this page: '
@@ -1706,7 +1710,7 @@ def main():
         trees=lambda label: proof_tree_svg(label, items, uses_all, cites, bib, name_of,
                                            tag_prefix="../../latex/tag/", bib_prefix="../../latex/"),
         legend=tree_legend + STATUS_LEGEND, sections=section_of, formal_of=formal_of,
-        status_of=lambda label: STATUS.get(label))
+        status_of=lambda label: STATUS.get(label), too_large=too_large_tree)
     print("interactive proof tree: %d nodes, %d dependencies, %d main results, in %s" % (count + (out,)))
 
     # Links after every statement on the section pages: what the statement and its
