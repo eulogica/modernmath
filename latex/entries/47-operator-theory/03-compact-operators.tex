@@ -221,12 +221,18 @@ $\mu_n$ have modulus at least $\varepsilon$, so $\mu_n\to0$ \cite[proof of Theor
 
 % formalisation-note
 
-The statements of this entry are formalised in Mathlib, in the files
+The formalisation links in this entry point to the Mathlib files
 \texttt{Basic.lean} (by Anatole Dedecker), \texttt{FiniteDimension.lean} (by Anatole
 Dedecker, Bhavik Mehta and Thomas Browning) and \texttt{FredholmAlternative.lean} (by
-Bhavik Mehta) of the directory \texttt{Mathlib/Analysis/Normed/Operator/Compact}. Not in
-Mathlib are the key lemma (Lemma~\ref{lem:key-lemma}), Theorem~\ref{thm:riesz-compact},
-Proposition~\ref{prop:fredholm-alternative-converse}, and the first and third parts of
-Theorem~\ref{thm:compact-operator-spectrum}. Mathlib proves the Fredholm alternative over
-every complete non-trivially normed field, by an argument of Tao that does not go
-through Theorem~\ref{thm:riesz-compact}.
+Bhavik Mehta) of the directory \texttt{Mathlib/Analysis/Normed/Operator/Compact}, and to
+the files \texttt{RieszTheory.lean} and \texttt{Spectrum.lean} (by the Tau Ceti
+contributors) of the directory \texttt{TauCeti/Analysis/Normed/Operator/Compact} of Tau
+Ceti. Tau Ceti proves Theorem~\ref{thm:riesz-compact} for $\lambda=1$, the first and
+third parts of Theorem~\ref{thm:compact-operator-spectrum}, and the case of the key lemma
+(Lemma~\ref{lem:key-lemma}) in which the scalars are bounded away from $0$, where it says
+that no such chain of subspaces exists. The links do not cover
+Proposition~\ref{prop:fredholm-alternative-converse}.
+Mathlib proves the Fredholm alternative for complete normed spaces over every
+non-trivially normed field, without requiring the field itself to be complete.
+Its source credits an argument of Tao that does not go through
+Theorem~\ref{thm:riesz-compact}.

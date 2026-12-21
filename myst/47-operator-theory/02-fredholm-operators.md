@@ -243,18 +243,26 @@ $\operatorname{ind}(T+K)=\operatorname{ind}T$
 
 % formalisation-note
 
-The statements of this entry are formalised in Mathlib, in the files
+The formalisation links in this entry point to Mathlib's Fredholm theory, including
 `Basic.lean` (by Jon Bannon, Anatole Dedecker, Yongxi Lin, Patrick Massot, Oliver
 Nash and Filippo A. E. Nuccio) and `Open.lean` (by Anatole Dedecker) of the
-directory `Mathlib/Analysis/Normed/Operator/Fredholm`, which follow Bourbaki's
-*Théories spectrales*, for topological vector spaces over a complete non-trivially
-normed field. Mathlib's definition of a Fredholm operator asks in addition that the
-range be closed, that the kernel be complemented and that the operator be open onto its
-range; for Banach spaces over $\mathbb{R}$ or $\mathbb{C}$ these follow from
-{prf:ref}`def-fredholm-operator`, by {prf:ref}`prop-fredholm-closed-range`
-and the open mapping theorem. Not in Mathlib are
-{prf:ref}`prop-fredholm-closed-range` itself, the characterisation by compact
-operators in {prf:ref}`thm-fredholm-characterisations`(4),
-{prf:ref}`prop-identity-minus-compact-index`, and the invariance of the index under
-compact perturbations of {prf:ref}`cor-compact-perturbation`, which Mathlib proves
-for perturbations of finite rank.
+directory `Mathlib/Analysis/Normed/Operator/Fredholm`, and, where Mathlib does not
+state a result, to the files `ClosedRange.lean`, `CompactPerturbation.lean`,
+`Calkin.lean` and `ContinuousFamily.lean` (by the Tau Ceti contributors) of
+the directory `TauCeti/Analysis/Fredholm` of Tau Ceti. The header of Mathlib's
+`Basic.lean` attributes its treatment to Bourbaki's *Théories spectrales*,
+Chapter III, Section 3, no. 2. Mathlib's definition additionally requires closed range,
+complemented kernel and openness onto the range. For real or complex Banach spaces these
+follow from {prf:ref}`def-fredholm-operator`, {prf:ref}`prop-fredholm-closed-range`
+and the open mapping theorem; Tau Ceti proves that the two definitions agree there, and
+the links to results stated with Mathlib's definition rest on this. For
+{prf:ref}`thm-fredholm-characterisations`, Mathlib covers the finite-rank conditions and
+Tau Ceti the compact-parametrix condition and its form in the quotient algebra. Tau Ceti
+proves {prf:ref}`cor-index-homotopy` and {prf:ref}`cor-compact-perturbation` as stated,
+and {prf:ref}`prop-identity-minus-compact-index` for $\lambda=1$; Mathlib proves
+only that the Fredholm property survives perturbations of finite rank. Two links, to Tau
+Ceti and to Mathlib, together cover {prf:ref}`prop-fredholm-closed-range`. The
+algebraic index identity in
+{prf:ref}`thm-index-product` is also linked to `LinearMap.index_comp` in
+`Mathlib/Algebra/Module/LinearMap/Index.lean` (by Oliver Nash), whose hypotheses
+are finite-dimensional kernels and cokernels.

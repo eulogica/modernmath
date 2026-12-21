@@ -5373,6 +5373,19 @@
    "copyright": "2026 Anatole Dedecker",
    "authors": "Jon Bannon, Anatole Dedecker, Yongxi Lin, Patrick Massot, Oliver Nash, Filippo A. E. Nuccio"
   },
+  "ContinuousLinearMap.IsFredholm.closedComplemented_range": {
+   "file": "Mathlib/Analysis/Normed/Operator/Fredholm/Basic.lean",
+   "module": "Mathlib.Analysis.Normed.Operator.Fredholm.Basic",
+   "line": 132,
+   "end": 135,
+   "start": 131,
+   "kind": "lemma",
+   "doc": "A Fredholm operator has (topologically) complemented range.",
+   "statement": "lemma IsFredholm.closedComplemented_range {u : E →L[𝕜] F} (u_fred : IsFredholm u) :\n    u.range.ClosedComplemented",
+   "code": "/-- A Fredholm operator has (topologically) complemented range. -/\nlemma IsFredholm.closedComplemented_range {u : E →L[𝕜] F} (u_fred : IsFredholm u) :\n    u.range.ClosedComplemented :=\n  have := u_fred.finite_coker\n  ClosedComplemented.of_finiteDimensional_quotient u_fred.isClosed_range",
+   "copyright": "2026 Anatole Dedecker",
+   "authors": "Jon Bannon, Anatole Dedecker, Yongxi Lin, Patrick Massot, Oliver Nash, Filippo A. E. Nuccio"
+  },
   "ContinuousLinearMap.IsFredholm.comp": {
    "file": "Mathlib/Analysis/Normed/Operator/Fredholm/Basic.lean",
    "module": "Mathlib.Analysis.Normed.Operator.Fredholm.Basic",
@@ -5450,6 +5463,19 @@
    "code": "theorem IsInvertible.isFredholm {f : E →L[𝕜] F} (hf : f.IsInvertible) :\n    IsFredholm f := by\n  rcases hf with ⟨e, rfl⟩\n  exact e.isFredholm",
    "copyright": "2026 Anatole Dedecker",
    "authors": "Jon Bannon, Anatole Dedecker, Yongxi Lin, Patrick Massot, Oliver Nash, Filippo A. E. Nuccio"
+  },
+  "ContinuousLinearMap.closedComplemented_ker_of_rightInverse": {
+   "file": "Mathlib/Topology/Algebra/Module/Complement.lean",
+   "module": "Mathlib.Topology.Algebra.Module.Complement",
+   "line": 385,
+   "end": 388,
+   "start": 385,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem _root_.ContinuousLinearMap.closedComplemented_ker_of_rightInverse [ContinuousSub M]\n    (f₁ : M →L[R] N) (f₂ : N →L[R] M) (h : Function.RightInverse f₂ f₁) :\n    f₁.ker.ClosedComplemented",
+   "code": "theorem _root_.ContinuousLinearMap.closedComplemented_ker_of_rightInverse [ContinuousSub M]\n    (f₁ : M →L[R] N) (f₂ : N →L[R] M) (h : Function.RightInverse f₂ f₁) :\n    f₁.ker.ClosedComplemented :=\n  f₂.isTopCompl_range_ker_of_leftInverse f₁ h.leftInverse |>.symm.closedComplemented",
+   "copyright": "2026 Anatole Dedecker",
+   "authors": "Anatole Dedecker, Sharvil Kesarwani"
   },
   "ContinuousLinearMap.exists_preimage_norm_le": {
    "file": "Mathlib/Analysis/Normed/Operator/Banach.lean",
@@ -5567,6 +5593,19 @@
    "code": "theorem ContinuousLinearMap.isOpen_setOfPred_isInvertible [CompleteSpace E] :\n    IsOpen {T : E →L[𝕜] F | T.IsInvertible} :=\n  ContinuousLinearEquiv.isOpen",
    "copyright": "2018 Patrick Massot",
    "authors": "Patrick Massot, Johannes Hölzl"
+  },
+  "ContinuousLinearMap.lipschitz": {
+   "file": "Mathlib/Analysis/Normed/Operator/NNNorm.lean",
+   "module": "Mathlib.Analysis.Normed.Operator.NNNorm",
+   "line": 140,
+   "end": 140,
+   "start": 139,
+   "kind": "alias",
+   "doc": "continuous linear maps are Lipschitz continuous.",
+   "statement": "@[deprecated (since := \"2026-08-16\")] alias lipschitz",
+   "code": "/-- continuous linear maps are Lipschitz continuous. -/\n@[deprecated (since := \"2026-08-16\")] alias lipschitz := lipschitzWith",
+   "copyright": "2019 Jan-David Salchow",
+   "authors": "Jan-David Salchow, Sébastien Gouëzel, Jean Lo"
   },
   "ContinuousLinearMap.opNorm": {
    "file": "Mathlib/Analysis/Normed/Operator/Basic.lean",
@@ -19683,6 +19722,19 @@
    "doc": "The index of a linear map with sign convention `index = dim ker - dim coker`.\n\nIn the case that either the kernel or cokernel has infinite rank, the value is junk.",
    "statement": "public def index : ℤ",
    "code": "/-- The index of a linear map with sign convention `index = dim ker - dim coker`.\n\nIn the case that either the kernel or cokernel has infinite rank, the value is junk. -/\npublic def index : ℤ := finrank R f.ker - finrank R (N ⧸ f.range)",
+   "copyright": "2026 Oliver Nash",
+   "authors": "Oliver Nash"
+  },
+  "LinearMap.index_comp": {
+   "file": "Mathlib/Algebra/Module/LinearMap/Index.lean",
+   "module": "Mathlib.Algebra.Module.LinearMap.Index",
+   "line": 112,
+   "end": 132,
+   "start": 112,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "@[simp] public lemma index_comp {P : Type*} [AddCommGroup P] [Module k P]\n    (g : N →ₗ[k] P) (f : M →ₗ[k] N)\n    [FiniteDimensional k f.ker] [FiniteDimensional k g.ker]\n    [FiniteDimensional k (N ⧸ f.range)] [FiniteDimensional k (P ⧸ g.range)] :\n    (g ∘ₗ f).index = g.index + f.index",
+   "code": "@[simp] public lemma index_comp {P : Type*} [AddCommGroup P] [Module k P]\n    (g : N →ₗ[k] P) (f : M →ₗ[k] N)\n    [FiniteDimensional k f.ker] [FiniteDimensional k g.ker]\n    [FiniteDimensional k (N ⧸ f.range)] [FiniteDimensional k (P ⧸ g.range)] :\n    (g ∘ₗ f).index = g.index + f.index := by\n  -- `0 → f.ker → (g ∘ₗ f).ker → g.ker → f.coker → (g ∘ₗ f).coker → g.coker → 0`\n  have aux : f.range ≤ comap g (g ∘ₗ f).range := by rw [← map_le_iff_le_comap, range_comp]\n  let f₀ : f.ker →ₗ[k] (g ∘ₗ f).ker := inclusion <| ker_le_ker_comp f g\n  let f₁ : (g ∘ₗ f).ker →ₗ[k] g.ker := f.restrict <| by simp\n  let f₂ : g.ker →ₗ[k] N ⧸ f.range := f.range.mkQ ∘ₗ g.ker.subtype\n  let f₃ : (N ⧸ f.range) →ₗ[k] P ⧸ (g ∘ₗ f).range := f.range.mapQ (g ∘ₗ f).range g aux\n  let f₄ : (P ⧸ (g ∘ₗ f).range) →ₗ[k] P ⧸ g.range := factor <| range_comp_le_range f g\n  have h₀ : Injective f₀ := inclusion_injective _\n  have h₁ : Exact f₀ f₁ := by rw [exact_iff]; simp [f₀, f₁, ker_restrict, range_inclusion]\n  have h₂ : Exact f₁ f₂ := by rw [exact_iff]; simp [f₁, f₂, ker_comp, map_comap_eq]\n  have h₃ : Exact f₂ f₃ := by rw [exact_iff]; simp [f₂, f₃, range_comp, ker_mapQ, comap_map_eq]\n  have h₄ : Exact f₃ f₄ := by rw [exact_iff]; simp [f₃, f₄, factor, ker_mapQ, range_mapQ]\n  have h₅ : Surjective f₄ := factor_surjective _\n  have : FiniteDimensional k (g ∘ₗ f).ker := by rw [ker_comp]; infer_instance\n  have : FiniteDimensional k (P ⧸ (g ∘ₗ f).range) := by rw [range_comp]; infer_instance\n  grind [index, sum_neg_one_pow_finrank_eq_zero_of_exact_six f₀ f₁ f₂ f₃ f₄ h₀ h₁ h₂ h₃ h₄ h₅]",
    "copyright": "2026 Oliver Nash",
    "authors": "Oliver Nash"
   },

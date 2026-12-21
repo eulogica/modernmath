@@ -251,14 +251,19 @@ $\sigma(T)$ is closed. A closed bounded subset of $\mathbb{F}$ is compact
 
 % formalisation-note
 
-The statements of this entry are formalised in Mathlib, in the files
+The formalisation links in this entry point to Mathlib, including the files
 `ContinuousInverse.lean` (by Michael Rothgang) of the directory
-`Mathlib/Analysis/Normed/Module`, `Banach.lean` (by Sébastien Gouëzel) and
+`Mathlib/Analysis/Normed/Module`, `Complement.lean` (by Anatole Dedecker and
+Sharvil Kesarwani) of the directory `Mathlib/Topology/Algebra/Module`,
+`Banach.lean` (by Sébastien Gouëzel) and
 `BoundedLinearMaps.lean` (by Patrick Massot and Johannes Hölzl) of the directory
 `Mathlib/Analysis/Normed/Operator`, `Units.lean` (by Heather Macbeth) of
 the directory `Mathlib/Analysis/Normed/Ring`, and `Spectrum.lean` (by
-Jireh Loreaux) of the directory `Mathlib/Analysis/Normed/Algebra`. Not in Mathlib
-are the invertibility criteria of {prf:ref}`prop-invertibility-criteria`, the
-criterion for right inverses of {prf:ref}`thm-right-inverse-complemented-kernel`, and
-the perturbation of invertible operators between two different spaces in
-{prf:ref}`prop-neumann-series`, which Mathlib states for $B(X)$ only.
+Jireh Loreaux) of the directory `Mathlib/Analysis/Normed/Algebra`. Of the
+invertibility criteria of {prf:ref}`prop-invertibility-criteria` the links cover
+only the implication from (2) to (1), and of the criterion for right inverses of
+{prf:ref}`thm-right-inverse-complemented-kernel` only the implication from a right
+inverse to a complemented kernel. They do not cover the full perturbation assertion of
+{prf:ref}`prop-neumann-series` for operators between different spaces. The linked perturbation declaration concerns
+endomorphisms and has a reciprocal-radius hypothesis; the product condition in the
+proposition also covers the zero space.

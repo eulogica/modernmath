@@ -31,7 +31,7 @@ The area rests on the basic theory of Banach spaces in the area
 operators on a complex Banach space, the spectrum of an operator treated here, and the
 [compact operators on a Hilbert space as a C\*-algebra](#sec-compact-operators) are treated
 in their own entry. The statements of the area are linked to their formalisations in
-Mathlib.
+Mathlib and, where Mathlib does not state them, in Tau Ceti.
 
 **Conventions.** The scalar field $\mathbb{F}$ is $\mathbb{R}$ or $\mathbb{C}$,
 and every statement of the area is asserted for both fields, also when its only source
