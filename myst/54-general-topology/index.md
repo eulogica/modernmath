@@ -8,7 +8,8 @@ description: "General topology, including topological spaces, filters, subspaces
 This area of [ModernMath](#sec-modernmath) is the area 54-XX of MSC2020, the
 Mathematics Subject Classification. Its entries treat topological spaces, limits
 and cluster points of filters, the comparison of topologies, subspaces, products, sums and quotient spaces,
-continuous maps, homeomorphisms and open and closed maps, Baire
+continuous maps, homeomorphisms and open and closed maps, bases, the countability
+axioms and separable spaces, sequential spaces, Lindelöf spaces, Baire
 category and Baire spaces, spaces of sequences and trees, Polish spaces, the classification of compact metrizable spaces by Borel
 reducibility, perfect sets and the Cantor set, Baire category and automatic
 continuity for Polish groups, and the topology of operator images. Permanent tags assigned
@@ -32,7 +33,11 @@ topological spaces defined by maps* treats [continuous maps](#sec-continuous-map
 the criteria for continuity, continuity relative to a set and pasting, and initial
 and final topologies; and
 [homeomorphisms, open maps and closed maps](#sec-open-closed-maps), with open and
-closed embeddings. *54Exx Topological spaces with richer structures* treats [Baire category](#sec-baire-category): $G_\delta$ sets,
+closed embeddings. *54Dxx Fairly general properties of topological spaces* treats
+[bases, first and second countable spaces and separable spaces](#sec-bases-countability);
+[sequential and Fréchet–Urysohn spaces](#sec-sequential-spaces), with subsequences
+converging to cluster points; and [Lindelöf spaces](#sec-lindelof-spaces), with
+Lindelöf's theorem. *54Exx Topological spaces with richer structures* treats [Baire category](#sec-baire-category): $G_\delta$ sets,
 nowhere dense, meagre and comeagre sets, and Baire spaces, with the second Baire
 theorem; [spaces of sequences and trees](#sec-sequence-spaces): the
 metric of first differences on products of discrete spaces, retractions onto
@@ -57,6 +62,9 @@ of the area Mathematical logic and foundations.
 [](#sec-subspaces), [](#sec-products-and-sums), [](#sec-quotient-spaces)
 and [](#sec-open-closed-maps) follow the same chapter together with Sections 1.4
 and 2.1–2.4 of {cite}`Engelking1989`.
+[](#sec-bases-countability), [](#sec-sequential-spaces)
+and [](#sec-lindelof-spaces) follow Chapters 1 and 2 of {cite}`Kelley1975` and
+Sections 1.1–1.6 and 2.1–2.3 of {cite}`Engelking1989`.
 [](#sec-baire-category), [](#sec-sequence-spaces), [](#sec-polish-spaces)
 and [](#sec-perfect-sets) set up the spaces and the
 notions of size of descriptive set theory, in the
