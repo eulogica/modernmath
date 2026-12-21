@@ -1,0 +1,1423 @@
+# The folders and files of Mathlib on the classes of MSC2020, at the commit of Mathlib
+# pinned in formal/sources.yaml (msc/tools/mathlib.py, which also says how they are shown).
+#
+#   <code>: the class of MSC2020, an area (13-XX), a sub-area (13Axx) or a subject (13A15)
+#     - <path>: a folder or a .lean file of Mathlib mainly about that class, from the root
+#       of Mathlib's repository
+#
+# A path is listed under the most specific class it fits, never also under an ancestor of
+# that class; a path that treats classes of two areas is listed under both. The classes
+# come in the order of MSC2020. The file points to Mathlib and copies none of it: a path is
+# listed after reading the module documentation of its files at the pinned commit.
+
+05-XX:
+  - Mathlib/Combinatorics
+05Axx:
+  - Mathlib/Combinatorics/Enumerative
+05A05:
+  - Mathlib/Combinatorics/Derangements
+05A10:
+  - Mathlib/Data/Nat/Choose
+  - Mathlib/Data/Nat/Factorial
+  - Mathlib/RingTheory/Polynomial/Pochhammer.lean
+05A15:
+  - Mathlib/Combinatorics/Enumerative/Catalan
+  - Mathlib/Combinatorics/Enumerative/DyckWord.lean
+  - Mathlib/Combinatorics/Enumerative/Schroder.lean
+  - Mathlib/Data/Sym/Card.lean
+05A17:
+  - Mathlib/Combinatorics/Enumerative/Partition
+  - Mathlib/Combinatorics/Enumerative/Composition.lean
+05A18:
+  - Mathlib/Combinatorics/Enumerative/Bell.lean
+05A19:
+  - Mathlib/Combinatorics/Enumerative/DoubleCounting.lean
+  - Mathlib/Combinatorics/Enumerative/InclusionExclusion.lean
+05B05:
+  - Mathlib/Combinatorics/Design
+05B25:
+  - Mathlib/Combinatorics/Configuration.lean
+05B35:
+  - Mathlib/Combinatorics/Matroid
+05B45:
+  - Mathlib/Combinatorics/Tiling
+05Cxx:
+  - Mathlib/Combinatorics/SimpleGraph
+  - Mathlib/Combinatorics/Graph
+05C05:
+  - Mathlib/Combinatorics/SimpleGraph/Acyclic.lean
+  - Mathlib/Combinatorics/Quiver/Arborescence.lean
+05C07:
+  - Mathlib/Combinatorics/SimpleGraph/DegreeSum.lean
+05C12:
+  - Mathlib/Combinatorics/SimpleGraph/Metric.lean
+  - Mathlib/Combinatorics/SimpleGraph/Diam.lean
+05C15:
+  - Mathlib/Combinatorics/SimpleGraph/Coloring
+05C20:
+  - Mathlib/Combinatorics/Digraph
+  - Mathlib/Combinatorics/Quiver
+05C25:
+  - Mathlib/Combinatorics/SimpleGraph/Cayley.lean
+  - Mathlib/Combinatorics/SimpleGraph/Circulant.lean
+  - Mathlib/Combinatorics/Quiver/Schreier.lean
+05C35:
+  - Mathlib/Combinatorics/SimpleGraph/Extremal
+  - Mathlib/Combinatorics/SimpleGraph/Regularity
+  - Mathlib/Combinatorics/SimpleGraph/Triangle
+  - Mathlib/Combinatorics/Extremal
+05C38:
+  - Mathlib/Combinatorics/SimpleGraph/Walk
+  - Mathlib/Combinatorics/SimpleGraph/Paths.lean
+  - Mathlib/Combinatorics/SimpleGraph/Girth.lean
+  - Mathlib/Combinatorics/SimpleGraph/CycleGraph.lean
+05C40:
+  - Mathlib/Combinatorics/SimpleGraph/Connectivity
+  - Mathlib/Combinatorics/Graph/Connected
+05C45:
+  - Mathlib/Combinatorics/SimpleGraph/Hamiltonian.lean
+  - Mathlib/Combinatorics/SimpleGraph/Hamiltonian
+  - Mathlib/Combinatorics/SimpleGraph/Trails.lean
+05C50:
+  - Mathlib/Combinatorics/SimpleGraph/AdjMatrix.lean
+  - Mathlib/Combinatorics/SimpleGraph/LapMatrix.lean
+  - Mathlib/Combinatorics/SimpleGraph/IncMatrix.lean
+05C60:
+  - Mathlib/Combinatorics/SimpleGraph/Copy.lean
+  - Mathlib/Combinatorics/SimpleGraph/Maps.lean
+05C62:
+  - Mathlib/Combinatorics/SimpleGraph/UnitDistance
+05C63:
+  - Mathlib/Combinatorics/SimpleGraph/Ends
+05C65:
+  - Mathlib/Combinatorics/Hypergraph
+05C69:
+  - Mathlib/Combinatorics/SimpleGraph/Clique.lean
+  - Mathlib/Combinatorics/SimpleGraph/VertexCover.lean
+05C70:
+  - Mathlib/Combinatorics/SimpleGraph/Matching.lean
+  - Mathlib/Combinatorics/SimpleGraph/Tutte.lean
+  - Mathlib/Combinatorics/SimpleGraph/Hall.lean
+05C76:
+  - Mathlib/Combinatorics/SimpleGraph/LineGraph.lean
+  - Mathlib/Combinatorics/SimpleGraph/Prod.lean
+  - Mathlib/Combinatorics/SimpleGraph/Sum.lean
+05D05:
+  - Mathlib/Combinatorics/SetFamily
+  - Mathlib/Combinatorics/KatonaCircle.lean
+  - Mathlib/Combinatorics/Colex.lean
+05D10:
+  - Mathlib/Combinatorics/HalesJewett.lean
+  - Mathlib/Combinatorics/Hindman.lean
+05D15:
+  - Mathlib/Combinatorics/Hall
+05D40:
+  - Mathlib/Combinatorics/Nullstellensatz.lean
+05E05:
+  - Mathlib/RingTheory/MvPolynomial/Symmetric
+05E10:
+  - Mathlib/Combinatorics/Young
+05E30:
+  - Mathlib/Combinatorics/SimpleGraph/StronglyRegular.lean
+11-XX:
+  - Mathlib/NumberTheory
+11Axx:
+  - Mathlib/NumberTheory/Multiplicity.lean
+11A05:
+  - Mathlib/Data/Nat/GCD
+  - Mathlib/Data/Int/GCD.lean
+  - Mathlib/Data/PNat/Xgcd.lean
+11A07:
+  - Mathlib/Data/Nat/ModEq.lean
+  - Mathlib/Data/Int/ModEq.lean
+  - Mathlib/Data/Nat/ChineseRemainder.lean
+  - Mathlib/Data/ZMod
+  - Mathlib/NumberTheory/Wilson.lean
+  - Mathlib/NumberTheory/PowModTotient.lean
+11A15:
+  - Mathlib/NumberTheory/LegendreSymbol
+11A25:
+  - Mathlib/NumberTheory/ArithmeticFunction
+  - Mathlib/NumberTheory/Divisors.lean
+  - Mathlib/Data/Nat/Totient.lean
+  - Mathlib/NumberTheory/FactorisationProperties.lean
+  - Mathlib/NumberTheory/DirichletCharacter
+11A41:
+  - Mathlib/Data/Nat/Prime
+  - Mathlib/NumberTheory/Primorial.lean
+  - Mathlib/NumberTheory/Fermat.lean
+11A51:
+  - Mathlib/Data/Nat/Factorization
+  - Mathlib/Data/Nat/Factors.lean
+  - Mathlib/Data/Nat/Squarefree.lean
+  - Mathlib/NumberTheory/FermatPsp.lean
+  - Mathlib/NumberTheory/CarmichaelNumber.lean
+  - Mathlib/NumberTheory/LucasLehmer.lean
+  - Mathlib/NumberTheory/LucasPrimality.lean
+  - Mathlib/NumberTheory/AlmostPrime.lean
+11A55:
+  - Mathlib/Algebra/ContinuedFractions
+11A63:
+  - Mathlib/Data/Nat/Digits
+11B05:
+  - Mathlib/Combinatorics/Schnirelmann.lean
+11B25:
+  - Mathlib/Combinatorics/Additive/AP
+11B30:
+  - Mathlib/Combinatorics/Additive
+11B37:
+  - Mathlib/Algebra/LinearRecurrence.lean
+  - Mathlib/NumberTheory/EllipticDivisibilitySequence.lean
+11B39:
+  - Mathlib/Data/Nat/Fib
+  - Mathlib/Data/Int/Fib
+  - Mathlib/NumberTheory/Real/GoldenRatio.lean
+11B65:
+  - Mathlib/Data/Nat/Choose/Lucas.lean
+11B68:
+  - Mathlib/NumberTheory/Bernoulli.lean
+  - Mathlib/NumberTheory/BernoulliPolynomials.lean
+11B73:
+  - Mathlib/Combinatorics/Enumerative/Stirling.lean
+11B75:
+  - Mathlib/NumberTheory/MaricaSchoenheim.lean
+11B83:
+  - Mathlib/NumberTheory/Rayleigh.lean
+  - Mathlib/NumberTheory/Harmonic
+11C08:
+  - Mathlib/RingTheory/Polynomial/Cyclotomic
+11D07:
+  - Mathlib/NumberTheory/FrobeniusNumber.lean
+11D09:
+  - Mathlib/NumberTheory/Pell.lean
+  - Mathlib/NumberTheory/PythagoreanTriples.lean
+11D41:
+  - Mathlib/NumberTheory/FLT
+11D68:
+  - Mathlib/NumberTheory/ADEInequality.lean
+11E04:
+  - Mathlib/LinearAlgebra/QuadraticForm
+11E10:
+  - Mathlib/LinearAlgebra/QuadraticForm/Real.lean
+  - Mathlib/LinearAlgebra/QuadraticForm/Signature.lean
+11E25:
+  - Mathlib/NumberTheory/SumTwoSquares.lean
+  - Mathlib/NumberTheory/SumFourSquares.lean
+11Fxx:
+  - Mathlib/NumberTheory/ModularForms
+11F06:
+  - Mathlib/NumberTheory/Modular.lean
+  - Mathlib/NumberTheory/ModularForms/CongruenceSubgroups.lean
+  - Mathlib/NumberTheory/ModularForms/ArithmeticSubgroups.lean
+  - Mathlib/LinearAlgebra/Matrix/FixedDetMatrices.lean
+11F11:
+  - Mathlib/NumberTheory/ModularForms/EisensteinSeries
+  - Mathlib/NumberTheory/ModularForms/LevelOne
+11F20:
+  - Mathlib/NumberTheory/ModularForms/DedekindEta.lean
+11F25:
+  - Mathlib/NumberTheory/HeckeRing
+11F27:
+  - Mathlib/NumberTheory/ModularForms/JacobiTheta
+11F30:
+  - Mathlib/NumberTheory/ModularForms/QExpansion.lean
+11F66:
+  - Mathlib/NumberTheory/ModularForms/LFunction.lean
+11G07:
+  - Mathlib/AlgebraicGeometry/EllipticCurve/Reduction.lean
+11G40:
+  - Mathlib/AlgebraicGeometry/EllipticCurve/LFunction.lean
+11G50:
+  - Mathlib/NumberTheory/Height
+11H06:
+  - Mathlib/MeasureTheory/Group/GeometryOfNumbers.lean
+  - Mathlib/NumberTheory/NumberField/CanonicalEmbedding/ConvexBody.lean
+11Jxx:
+  - Mathlib/NumberTheory/SiegelsLemma.lean
+11J04:
+  - Mathlib/NumberTheory/DiophantineApproximation/Basic.lean
+  - Mathlib/NumberTheory/DiophantineApproximation/Hurwitz.lean
+11J70:
+  - Mathlib/NumberTheory/DiophantineApproximation/ContinuedFractions.lean
+11J72:
+  - Mathlib/NumberTheory/Real/Irrational.lean
+  - Mathlib/Analysis/Real/Pi/Irrational.lean
+11J81:
+  - Mathlib/NumberTheory/Transcendental
+11J83:
+  - Mathlib/NumberTheory/WellApproximable.lean
+11L05:
+  - Mathlib/NumberTheory/GaussSum.lean
+  - Mathlib/NumberTheory/JacobiSum
+11Mxx:
+  - Mathlib/NumberTheory/LSeries
+11M06:
+  - Mathlib/NumberTheory/LSeries/RiemannZeta.lean
+  - Mathlib/NumberTheory/LSeries/Dirichlet.lean
+  - Mathlib/NumberTheory/LSeries/DirichletContinuation.lean
+  - Mathlib/NumberTheory/LSeries/Nonvanishing.lean
+  - Mathlib/NumberTheory/EulerProduct
+  - Mathlib/NumberTheory/ZetaValues.lean
+  - Mathlib/NumberTheory/Harmonic/ZetaAsymp.lean
+11M26:
+  - Mathlib/NumberTheory/LSeries/ZetaZeros.lean
+11M35:
+  - Mathlib/NumberTheory/LSeries/HurwitzZeta.lean
+  - Mathlib/NumberTheory/LSeries/HurwitzZetaEven.lean
+  - Mathlib/NumberTheory/LSeries/HurwitzZetaOdd.lean
+  - Mathlib/NumberTheory/LSeries/HurwitzZetaValues.lean
+11M45:
+  - Mathlib/NumberTheory/LSeries/WienerIkehara.lean
+11N05:
+  - Mathlib/NumberTheory/Bertrand.lean
+  - Mathlib/NumberTheory/PrimeCounting.lean
+  - Mathlib/NumberTheory/Chebyshev.lean
+  - Mathlib/NumberTheory/SumPrimeReciprocals.lean
+  - Mathlib/NumberTheory/LSeries/WeakPNT.lean
+11N13:
+  - Mathlib/NumberTheory/LSeries/PrimesInAP.lean
+  - Mathlib/NumberTheory/PrimesCongruentOne.lean
+11N25:
+  - Mathlib/NumberTheory/SmoothNumbers.lean
+11N35:
+  - Mathlib/NumberTheory/SelbergSieve.lean
+11P84:
+  - Mathlib/Combinatorics/Enumerative/Pentagonal
+11Rxx:
+  - Mathlib/NumberTheory/NumberField
+11R04:
+  - Mathlib/NumberTheory/KummerDedekind.lean
+  - Mathlib/NumberTheory/NumberField/Ideal
+11R06:
+  - Mathlib/NumberTheory/MahlerMeasure.lean
+  - Mathlib/NumberTheory/NumberField/House.lean
+11R09:
+  - Mathlib/RingTheory/Polynomial/Selmer.lean
+11R11:
+  - Mathlib/NumberTheory/Zsqrtd
+  - Mathlib/NumberTheory/FundamentalDiscriminant.lean
+11R18:
+  - Mathlib/NumberTheory/Cyclotomic
+  - Mathlib/NumberTheory/NumberField/Cyclotomic
+11R27:
+  - Mathlib/NumberTheory/NumberField/Units
+  - Mathlib/RingTheory/RootsOfUnity/CyclotomicUnits.lean
+11R29:
+  - Mathlib/NumberTheory/ClassNumber
+  - Mathlib/NumberTheory/NumberField/ClassNumber.lean
+  - Mathlib/NumberTheory/NumberField/Discriminant
+11R32:
+  - Mathlib/RingTheory/Frobenius.lean
+11R42:
+  - Mathlib/NumberTheory/NumberField/DedekindZeta.lean
+  - Mathlib/NumberTheory/NumberField/HeckeLFunction.lean
+11R45:
+  - Mathlib/NumberTheory/NumberField/DirichletDensity.lean
+11R56:
+  - Mathlib/NumberTheory/NumberField/AdeleRing.lean
+  - Mathlib/NumberTheory/NumberField/FiniteAdeleRing.lean
+  - Mathlib/NumberTheory/NumberField/InfiniteAdeleRing.lean
+  - Mathlib/RingTheory/DedekindDomain/FiniteAdeleRing.lean
+11R58:
+  - Mathlib/NumberTheory/FunctionField.lean
+11R80:
+  - Mathlib/NumberTheory/NumberField/InfinitePlace/TotallyRealComplex.lean
+11Sxx:
+  - Mathlib/NumberTheory/Padics
+  - Mathlib/NumberTheory/LocalField
+11S05:
+  - Mathlib/NumberTheory/Padics/Hensel.lean
+11S15:
+  - Mathlib/NumberTheory/RamificationInertia
+11S80:
+  - Mathlib/NumberTheory/Padics/Measure
+  - Mathlib/NumberTheory/Padics/MahlerBasis.lean
+11T06:
+  - Mathlib/FieldTheory/ChevalleyWarning.lean
+  - Mathlib/RingTheory/Polynomial/Dickson.lean
+11T24:
+  - Mathlib/NumberTheory/MulChar
+  - Mathlib/NumberTheory/LegendreSymbol/QuadraticChar
+11U05:
+  - Mathlib/NumberTheory/Dioph.lean
+  - Mathlib/NumberTheory/PellMatiyasevic.lean
+13-XX:
+  - Mathlib/RingTheory
+13A02:
+  - Mathlib/RingTheory/GradedAlgebra
+13A05:
+  - Mathlib/RingTheory/Coprime
+  - Mathlib/RingTheory/Prime.lean
+  - Mathlib/RingTheory/ChainOfDivisors.lean
+  - Mathlib/RingTheory/Multiplicity.lean
+  - Mathlib/Algebra/GCDMonoid
+13A15:
+  - Mathlib/RingTheory/Ideal
+  - Mathlib/RingTheory/FractionalIdeal
+  - Mathlib/RingTheory/IsPrimary.lean
+  - Mathlib/RingTheory/Lasker.lean
+13A18:
+  - Mathlib/RingTheory/Valuation
+13A30:
+  - Mathlib/RingTheory/ReesAlgebra.lean
+  - Mathlib/RingTheory/Filtration.lean
+13A35:
+  - Mathlib/RingTheory/Perfection.lean
+13A50:
+  - Mathlib/RingTheory/Invariant
+13B05:
+  - Mathlib/RingTheory/IsGaloisGroup
+13B10:
+  - Mathlib/RingTheory/RingHom
+  - Mathlib/RingTheory/RingHomProperties.lean
+13B21:
+  - Mathlib/RingTheory/Ideal/GoingUp.lean
+  - Mathlib/RingTheory/Ideal/GoingDown.lean
+  - Mathlib/RingTheory/Ideal/HasGoingUp.lean
+  - Mathlib/RingTheory/IntegralClosure/GoingDown.lean
+  - Mathlib/RingTheory/IntegralClosure/IsIntegral
+13B22:
+  - Mathlib/RingTheory/IntegralClosure
+  - Mathlib/RingTheory/Conductor.lean
+13B25:
+  - Mathlib/RingTheory/Polynomial
+  - Mathlib/Algebra/Polynomial
+13B30:
+  - Mathlib/RingTheory/Localization
+13B35:
+  - Mathlib/RingTheory/AdicCompletion
+13B40:
+  - Mathlib/RingTheory/Etale
+  - Mathlib/RingTheory/Unramified
+  - Mathlib/RingTheory/Smooth
+13C05:
+  - Mathlib/Algebra/Module/PID.lean
+13C10:
+  - Mathlib/LinearAlgebra/FreeModule/PID.lean
+13C11:
+  - Mathlib/RingTheory/Flat
+13C15:
+  - Mathlib/RingTheory/KrullDimension
+  - Mathlib/RingTheory/Depth
+  - Mathlib/RingTheory/Regular
+  - Mathlib/RingTheory/Ideal/Height.lean
+  - Mathlib/RingTheory/Ideal/KrullsHeightTheorem.lean
+13C20:
+  - Mathlib/RingTheory/ClassGroup
+  - Mathlib/RingTheory/ClassGroup.lean
+  - Mathlib/RingTheory/PicardGroup.lean
+13C40:
+  - Mathlib/RingTheory/MvPolynomial/DeterminantalIdeal.lean
+13D03:
+  - Mathlib/RingTheory/Kaehler/JacobiZariski.lean
+  - Mathlib/RingTheory/Extension/Cotangent
+13D40:
+  - Mathlib/RingTheory/Polynomial/HilbertPoly.lean
+13E05:
+  - Mathlib/RingTheory/Noetherian
+13E10:
+  - Mathlib/RingTheory/Artinian
+13E15:
+  - Mathlib/RingTheory/Finiteness
+  - Mathlib/RingTheory/FiniteType.lean
+  - Mathlib/RingTheory/FinitePresentation.lean
+  - Mathlib/RingTheory/EssentialFiniteness.lean
+  - Mathlib/RingTheory/FiniteStability.lean
+13F05:
+  - Mathlib/RingTheory/DedekindDomain
+13F07:
+  - Mathlib/RingTheory/EuclideanDomain.lean
+  - Mathlib/Algebra/EuclideanDomain
+13F10:
+  - Mathlib/RingTheory/PrincipalIdealDomain.lean
+  - Mathlib/RingTheory/PrincipalIdealDomainOfPrime.lean
+  - Mathlib/RingTheory/Bezout.lean
+13F15:
+  - Mathlib/RingTheory/UniqueFactorizationDomain
+13F20:
+  - Mathlib/RingTheory/MvPolynomial
+  - Mathlib/RingTheory/MvPolynomial.lean
+  - Mathlib/Algebra/MvPolynomial
+  - Mathlib/RingTheory/Nullstellensatz.lean
+  - Mathlib/RingTheory/NoetherNormalization.lean
+13F25:
+  - Mathlib/RingTheory/PowerSeries
+  - Mathlib/RingTheory/MvPowerSeries
+  - Mathlib/RingTheory/LaurentSeries.lean
+  - Mathlib/RingTheory/HahnSeries
+13F30:
+  - Mathlib/RingTheory/DiscreteValuationRing
+  - Mathlib/RingTheory/Valuation/ValuationRing.lean
+  - Mathlib/RingTheory/Valuation/ValuationSubring.lean
+13F35:
+  - Mathlib/RingTheory/WittVector
+13G05:
+  - Mathlib/RingTheory/IntegralDomain.lean
+13Hxx:
+  - Mathlib/RingTheory/LocalRing
+13H05:
+  - Mathlib/RingTheory/RegularLocalRing
+13J15:
+  - Mathlib/RingTheory/Henselian.lean
+13N05:
+  - Mathlib/RingTheory/Kaehler
+13N15:
+  - Mathlib/RingTheory/Derivation
+13P10:
+  - Mathlib/RingTheory/MvPolynomial/Groebner.lean
+  - Mathlib/RingTheory/MvPolynomial/MonomialOrder.lean
+  - Mathlib/RingTheory/MvPolynomial/MonomialOrder
+  - Mathlib/Data/Finsupp/MonomialOrder.lean
+  - Mathlib/Data/Finsupp/MonomialOrder
+13P15:
+  - Mathlib/RingTheory/Polynomial/Resultant
+14-XX:
+  - Mathlib/AlgebraicGeometry
+14A05:
+  - Mathlib/RingTheory/Spectrum
+14A10:
+  - Mathlib/AlgebraicGeometry/AlgClosed
+14A15:
+  - Mathlib/AlgebraicGeometry/Scheme.lean
+  - Mathlib/AlgebraicGeometry/AffineScheme.lean
+  - Mathlib/AlgebraicGeometry/Spec.lean
+  - Mathlib/AlgebraicGeometry/StructureSheaf.lean
+  - Mathlib/AlgebraicGeometry/GammaSpecAdjunction.lean
+  - Mathlib/AlgebraicGeometry/Gluing.lean
+  - Mathlib/AlgebraicGeometry/Pullbacks.lean
+  - Mathlib/AlgebraicGeometry/OpenImmersion.lean
+  - Mathlib/AlgebraicGeometry/Properties.lean
+  - Mathlib/AlgebraicGeometry/Restrict.lean
+  - Mathlib/AlgebraicGeometry/Stalk.lean
+  - Mathlib/AlgebraicGeometry/ResidueField.lean
+  - Mathlib/AlgebraicGeometry/Noetherian.lean
+  - Mathlib/AlgebraicGeometry/Artinian.lean
+  - Mathlib/AlgebraicGeometry/AffineSpace.lean
+  - Mathlib/AlgebraicGeometry/QuasiAffine.lean
+  - Mathlib/AlgebraicGeometry/Fiber.lean
+  - Mathlib/AlgebraicGeometry/Over.lean
+  - Mathlib/AlgebraicGeometry/Limits.lean
+  - Mathlib/AlgebraicGeometry/FunctionField.lean
+  - Mathlib/AlgebraicGeometry/Normalization.lean
+  - Mathlib/AlgebraicGeometry/SpreadingOut.lean
+  - Mathlib/AlgebraicGeometry/ValuativeCriterion.lean
+  - Mathlib/AlgebraicGeometry/ZariskisMainTheorem.lean
+  - Mathlib/AlgebraicGeometry/Morphisms
+  - Mathlib/AlgebraicGeometry/Cover
+  - Mathlib/AlgebraicGeometry/IdealSheaf
+  - Mathlib/AlgebraicGeometry/ProjectiveSpectrum
+  - Mathlib/AlgebraicGeometry/Geometrically
+14B25:
+  - Mathlib/AlgebraicGeometry/Morphisms/Etale.lean
+  - Mathlib/AlgebraicGeometry/Morphisms/Smooth.lean
+  - Mathlib/AlgebraicGeometry/Morphisms/Flat.lean
+  - Mathlib/AlgebraicGeometry/Morphisms/FormallyUnramified.lean
+14C20:
+  - Mathlib/AlgebraicGeometry/OrderOfVanishing
+14C25:
+  - Mathlib/AlgebraicGeometry/AlgebraicCycle
+14E05:
+  - Mathlib/AlgebraicGeometry/Birational
+14F06:
+  - Mathlib/AlgebraicGeometry/Modules
+14F20:
+  - Mathlib/AlgebraicGeometry/Sites
+14G45:
+  - Mathlib/RingTheory/Perfectoid
+14H52:
+  - Mathlib/AlgebraicGeometry/EllipticCurve
+14K05:
+  - Mathlib/AlgebraicGeometry/Group/Abelian.lean
+14L05:
+  - Mathlib/RingTheory/FormalGroup
+14L15:
+  - Mathlib/AlgebraicGeometry/Group
+14M15:
+  - Mathlib/RingTheory/Grassmannian.lean
+15-XX:
+  - Mathlib/LinearAlgebra
+15Axx:
+  - Mathlib/Data/Matrix
+  - Mathlib/LinearAlgebra/Matrix
+  - Mathlib/LinearAlgebra/Dual
+15A03:
+  - Mathlib/LinearAlgebra/Basis
+  - Mathlib/LinearAlgebra/LinearIndependent
+  - Mathlib/LinearAlgebra/Dimension
+  - Mathlib/LinearAlgebra/FiniteDimensional
+  - Mathlib/LinearAlgebra/Span
+  - Mathlib/LinearAlgebra/Matrix/Rank.lean
+15A04:
+  - Mathlib/LinearAlgebra/Matrix/ToLin.lean
+15A09:
+  - Mathlib/LinearAlgebra/Matrix/NonsingularInverse.lean
+  - Mathlib/LinearAlgebra/Matrix/Adjugate.lean
+15A15:
+  - Mathlib/LinearAlgebra/Determinant.lean
+  - Mathlib/LinearAlgebra/Matrix/Determinant
+  - Mathlib/LinearAlgebra/Matrix/Permanent.lean
+  - Mathlib/LinearAlgebra/Matrix/Trace.lean
+  - Mathlib/LinearAlgebra/Trace.lean
+  - Mathlib/LinearAlgebra/Vandermonde.lean
+  - Mathlib/LinearAlgebra/Matrix/Block.lean
+15A16:
+  - Mathlib/Analysis/Normed/Algebra/MatrixExponential.lean
+15A18:
+  - Mathlib/LinearAlgebra/Eigenspace
+  - Mathlib/LinearAlgebra/Charpoly
+  - Mathlib/LinearAlgebra/Matrix/Charpoly
+  - Mathlib/Analysis/Matrix/Spectrum.lean
+15A20:
+  - Mathlib/LinearAlgebra/JordanChevalley.lean
+  - Mathlib/LinearAlgebra/Semisimple.lean
+15A21:
+  - Mathlib/LinearAlgebra/Matrix/Echelon
+  - Mathlib/LinearAlgebra/Matrix/Hessenberg
+15A23:
+  - Mathlib/Analysis/Matrix/LDL.lean
+15A42:
+  - Mathlib/LinearAlgebra/Matrix/Gershgorin.lean
+15A60:
+  - Mathlib/Analysis/Matrix/Normed.lean
+15A63:
+  - Mathlib/LinearAlgebra/BilinearForm
+  - Mathlib/LinearAlgebra/SesquilinearForm
+  - Mathlib/LinearAlgebra/QuadraticForm
+  - Mathlib/LinearAlgebra/Matrix/BilinearForm.lean
+  - Mathlib/LinearAlgebra/Matrix/SesquilinearForm.lean
+15A66:
+  - Mathlib/LinearAlgebra/CliffordAlgebra
+15A69:
+  - Mathlib/LinearAlgebra/Multilinear
+  - Mathlib/LinearAlgebra/TensorProduct
+  - Mathlib/LinearAlgebra/PiTensorProduct
+  - Mathlib/LinearAlgebra/TensorPower
+  - Mathlib/LinearAlgebra/Contraction.lean
+  - Mathlib/LinearAlgebra/Matrix/Kronecker.lean
+15A72:
+  - Mathlib/LinearAlgebra/CrossProduct.lean
+15A75:
+  - Mathlib/LinearAlgebra/ExteriorAlgebra
+  - Mathlib/LinearAlgebra/ExteriorPower
+  - Mathlib/LinearAlgebra/Alternating
+15A78:
+  - Mathlib/LinearAlgebra/TensorAlgebra
+  - Mathlib/LinearAlgebra/SymmetricAlgebra
+15A80:
+  - Mathlib/Algebra/Tropical
+15B05:
+  - Mathlib/LinearAlgebra/Matrix/Circulant.lean
+15B10:
+  - Mathlib/LinearAlgebra/Matrix/Orthogonal.lean
+15B30:
+  - Mathlib/Algebra/Lie/Matrix.lean
+15B34:
+  - Mathlib/LinearAlgebra/Matrix/HadamardMatrix.lean
+15B36:
+  - Mathlib/LinearAlgebra/Matrix/Integer.lean
+  - Mathlib/LinearAlgebra/Matrix/Determinant/TotallyUnimodular.lean
+15B48:
+  - Mathlib/LinearAlgebra/Matrix/PosDef.lean
+  - Mathlib/Analysis/Matrix/PosDef.lean
+  - Mathlib/LinearAlgebra/Matrix/Irreducible
+  - Mathlib/LinearAlgebra/Matrix/Determinant/TotallyNonneg.lean
+15B51:
+  - Mathlib/LinearAlgebra/Matrix/Stochastic.lean
+  - Mathlib/Analysis/Convex/DoublyStochasticMatrix.lean
+15B57:
+  - Mathlib/LinearAlgebra/Matrix/Hermitian.lean
+  - Mathlib/Analysis/Matrix/Hermitian.lean
+  - Mathlib/LinearAlgebra/Matrix/Symmetric.lean
+17A50:
+  - Mathlib/Algebra/FreeNonUnitalNonAssocAlgebra.lean
+17Bxx:
+  - Mathlib/Algebra/Lie
+17B01:
+  - Mathlib/Algebra/Lie/Free.lean
+17B10:
+  - Mathlib/Algebra/Lie/Weights
+  - Mathlib/Algebra/Lie/Character.lean
+  - Mathlib/Algebra/Lie/Sl2.lean
+17B20:
+  - Mathlib/Algebra/Lie/Semisimple
+  - Mathlib/Algebra/Lie/Killing.lean
+  - Mathlib/Algebra/Lie/Classical.lean
+  - Mathlib/Algebra/Lie/SerreConstruction.lean
+  - Mathlib/Algebra/Lie/Basis
+  - Mathlib/Algebra/Lie/CartanCriterion.lean
+17B22:
+  - Mathlib/LinearAlgebra/RootSystem
+  - Mathlib/LinearAlgebra/Matrix/Cartan
+17B30:
+  - Mathlib/Algebra/Lie/Solvable.lean
+  - Mathlib/Algebra/Lie/Nilpotent.lean
+  - Mathlib/Algebra/Lie/Engel.lean
+  - Mathlib/Algebra/Lie/LieTheorem.lean
+17B35:
+  - Mathlib/Algebra/Lie/UniversalEnveloping.lean
+17B40:
+  - Mathlib/Algebra/Lie/Derivation
+17B56:
+  - Mathlib/Algebra/Lie/Cochain.lean
+17B60:
+  - Mathlib/Algebra/Lie/OfAssociative.lean
+17B66:
+  - Mathlib/Algebra/LieRinehartAlgebra
+17B67:
+  - Mathlib/Algebra/Lie/Loop.lean
+17B69:
+  - Mathlib/Algebra/Vertex
+17B70:
+  - Mathlib/Algebra/Lie/Graded.lean
+17Cxx:
+  - Mathlib/Algebra/Jordan
+17C50:
+  - Mathlib/Algebra/Symmetrized.lean
+17D25:
+  - Mathlib/Algebra/NonAssoc
+26-XX:
+  - Mathlib/Analysis/Calculus
+26A03:
+  - Mathlib/Topology/Instances/Real
+26A09:
+  - Mathlib/Analysis/Real/Sqrt.lean
+  - Mathlib/Analysis/SpecialFunctions/Sqrt.lean
+  - Mathlib/Analysis/SpecialFunctions/Log
+  - Mathlib/Analysis/SpecialFunctions/Pow/Real.lean
+  - Mathlib/Analysis/SpecialFunctions/Pow/NNReal.lean
+  - Mathlib/Analysis/SpecialFunctions/Arsinh.lean
+  - Mathlib/Analysis/SpecialFunctions/Arcosh.lean
+  - Mathlib/Analysis/SpecialFunctions/Artanh.lean
+  - Mathlib/Analysis/SpecialFunctions/Trigonometric/Arctan.lean
+  - Mathlib/Analysis/SpecialFunctions/Trigonometric/Inverse.lean
+  - Mathlib/Analysis/SpecialFunctions/Trigonometric/InverseDeriv.lean
+26A12:
+  - Mathlib/Analysis/Asymptotics
+  - Mathlib/Analysis/SpecialFunctions/Pow/Asymptotics.lean
+  - Mathlib/Analysis/SpecialFunctions/PolynomialExp.lean
+  - Mathlib/MeasureTheory/Function/BorelGrowth.lean
+26A15:
+  - Mathlib/Analysis/Oscillation.lean
+  - Mathlib/Topology/Order/IntermediateValue.lean
+  - Mathlib/Topology/Semicontinuity/Defs.lean
+  - Mathlib/Topology/Semicontinuity/Basic.lean
+26A16:
+  - Mathlib/Topology/MetricSpace/Holder.lean
+  - Mathlib/Topology/MetricSpace/HolderNorm.lean
+26A24:
+  - Mathlib/Analysis/Calculus/Deriv
+  - Mathlib/Analysis/Calculus/IteratedDeriv
+  - Mathlib/Analysis/Calculus/Darboux.lean
+  - Mathlib/Analysis/Calculus/DSlope.lean
+  - Mathlib/Analysis/Calculus/LHopital.lean
+  - Mathlib/Analysis/Calculus/MeanValue.lean
+  - Mathlib/Analysis/Calculus/LocalExtr/Rolle.lean
+  - Mathlib/Analysis/Calculus/DerivativeTest.lean
+26A39:
+  - Mathlib/Analysis/BoxIntegral
+26A42:
+  - Mathlib/MeasureTheory/Integral/IntervalIntegral
+  - Mathlib/MeasureTheory/Measure/Stieltjes.lean
+  - Mathlib/MeasureTheory/Function/JacobianOneDim.lean
+26A45:
+  - Mathlib/Topology/EMetricSpace/BoundedVariation.lean
+  - Mathlib/Topology/EMetricSpace/VariationOnFromTo.lean
+  - Mathlib/Analysis/BoundedVariation.lean
+  - Mathlib/Analysis/ConstantSpeed.lean
+26A46:
+  - Mathlib/MeasureTheory/Function/AbsolutelyContinuous.lean
+  - Mathlib/MeasureTheory/Integral/IntervalIntegral/AbsolutelyContinuousFun.lean
+26A48:
+  - Mathlib/Topology/Order/MonotoneContinuity.lean
+  - Mathlib/Analysis/Calculus/Monotone.lean
+  - Mathlib/Analysis/Calculus/AbsolutelyMonotone.lean
+26A51:
+  - Mathlib/Analysis/Convex/Deriv.lean
+  - Mathlib/Analysis/Convex/Slope.lean
+  - Mathlib/Analysis/Convex/SpecificFunctions
+  - Mathlib/Analysis/Convex/Mul.lean
+  - Mathlib/Analysis/Convex/Piecewise.lean
+26B05:
+  - Mathlib/Analysis/Calculus/FDeriv
+  - Mathlib/Analysis/Calculus/ContDiff
+  - Mathlib/Analysis/Calculus/LineDeriv
+  - Mathlib/Analysis/Calculus/TangentCone
+  - Mathlib/Analysis/Calculus/Rademacher.lean
+26B10:
+  - Mathlib/Analysis/Calculus/Implicit.lean
+  - Mathlib/Analysis/Calculus/ImplicitContDiff.lean
+  - Mathlib/Analysis/Calculus/ImplicitFunction
+  - Mathlib/Analysis/Calculus/InverseFunctionTheorem
+26B12:
+  - Mathlib/Analysis/Calculus/Gradient
+26B15:
+  - Mathlib/MeasureTheory/Function/Jacobian.lean
+  - Mathlib/Analysis/SpecialFunctions/PolarCoord.lean
+26B20:
+  - Mathlib/MeasureTheory/Integral/DivergenceTheorem.lean
+  - Mathlib/Analysis/BoxIntegral/DivergenceTheorem.lean
+  - Mathlib/MeasureTheory/Integral/CurveIntegral
+26B25:
+  - Mathlib/Analysis/Convex/Function.lean
+  - Mathlib/Analysis/Convex/Continuous.lean
+  - Mathlib/Analysis/Convex/Quasiconvex.lean
+  - Mathlib/Analysis/Convex/Strong.lean
+  - Mathlib/Analysis/Convex/Extrema.lean
+  - Mathlib/Analysis/Convex/FunctionTopology.lean
+  - Mathlib/Analysis/Convex/Approximation.lean
+26B35:
+  - Mathlib/Analysis/Calculus/ContDiffHolder
+26C05:
+  - Mathlib/Analysis/Polynomial/Basic.lean
+  - Mathlib/Analysis/Polynomial/SignRight.lean
+26C10:
+  - Mathlib/Algebra/Polynomial/RuleOfSigns.lean
+  - Mathlib/Algebra/Polynomial/Sturm
+  - Mathlib/Analysis/Polynomial/Order.lean
+  - Mathlib/Analysis/Calculus/LocalExtr/Polynomial.lean
+26C15:
+  - Mathlib/Analysis/Polynomial/CauchyIndex.lean
+26D05:
+  - Mathlib/Analysis/SpecialFunctions/Trigonometric/Bounds.lean
+26D10:
+  - Mathlib/Analysis/ODE/Gronwall.lean
+26D15:
+  - Mathlib/Analysis/MeanInequalities.lean
+  - Mathlib/Analysis/MeanInequalitiesPow.lean
+  - Mathlib/MeasureTheory/Integral/MeanInequalities.lean
+  - Mathlib/Analysis/Convex/Jensen.lean
+  - Mathlib/Analysis/Convex/Integral.lean
+  - Mathlib/Algebra/Order/Chebyshev.lean
+  - Mathlib/Algebra/Order/Rearrangement.lean
+  - Mathlib/Analysis/SumIntegralComparisons.lean
+  - Mathlib/Analysis/SumIntegralExpDecay.lean
+  - Mathlib/Analysis/ODE/DiscreteGronwall.lean
+26E10:
+  - Mathlib/Analysis/Calculus/BumpFunction
+  - Mathlib/Analysis/SpecialFunctions/SmoothTransition.lean
+26E30:
+  - Mathlib/NumberTheory/Padics/MahlerBasis.lean
+26E35:
+  - Mathlib/Analysis/Real/Hyperreal.lean
+26E60:
+  - Mathlib/Analysis/SpecialFunctions/ArithmeticGeometricMean.lean
+28-XX:
+  - Mathlib/MeasureTheory
+28Axx:
+  - Mathlib/MeasureTheory/Measure
+28A05:
+  - Mathlib/MeasureTheory/MeasurableSpace
+  - Mathlib/MeasureTheory/PiSystem.lean
+  - Mathlib/MeasureTheory/SetAlgebra.lean
+  - Mathlib/MeasureTheory/SetSemiring.lean
+  - Mathlib/MeasureTheory/Constructions/BorelSpace
+  - Mathlib/MeasureTheory/Constructions/Polish
+  - Mathlib/MeasureTheory/Constructions/Cylinders.lean
+28A10:
+  - Mathlib/MeasureTheory/Measure/Complex.lean
+  - Mathlib/MeasureTheory/Measure/PreVariation.lean
+  - Mathlib/MeasureTheory/VectorMeasure/Decomposition
+28A12:
+  - Mathlib/MeasureTheory/OuterMeasure
+  - Mathlib/MeasureTheory/Measure/OuterMeasure.lean
+  - Mathlib/MeasureTheory/Measure/MeasureSpaceDef.lean
+  - Mathlib/MeasureTheory/Measure/MeasureSpace.lean
+  - Mathlib/MeasureTheory/Measure/NullMeasurable.lean
+  - Mathlib/MeasureTheory/Measure/AddContent.lean
+  - Mathlib/MeasureTheory/Measure/AddContent
+  - Mathlib/MeasureTheory/Measure/Content.lean
+  - Mathlib/MeasureTheory/Measure/Count.lean
+  - Mathlib/MeasureTheory/Measure/Dirac
+  - Mathlib/MeasureTheory/Measure/Typeclasses
+28A15:
+  - Mathlib/MeasureTheory/Measure/Decomposition
+  - Mathlib/MeasureTheory/Covering
+28A20:
+  - Mathlib/MeasureTheory/Function/SimpleFunc.lean
+  - Mathlib/MeasureTheory/Function/SimpleFuncDense.lean
+  - Mathlib/MeasureTheory/Function/StronglyMeasurable
+  - Mathlib/MeasureTheory/Measure/AEMeasurable.lean
+  - Mathlib/MeasureTheory/Function/AEMeasurableSequence.lean
+  - Mathlib/MeasureTheory/Function/AEMeasurableOrder.lean
+  - Mathlib/MeasureTheory/Function/AEEqFun.lean
+  - Mathlib/MeasureTheory/Function/Egorov.lean
+  - Mathlib/MeasureTheory/Function/ConvergenceInMeasure.lean
+  - Mathlib/MeasureTheory/Function/UniformIntegrable.lean
+  - Mathlib/MeasureTheory/Function/UnifTight.lean
+  - Mathlib/MeasureTheory/Function/EssSup.lean
+  - Mathlib/MeasureTheory/Function/FactorsThrough.lean
+  - Mathlib/MeasureTheory/Function/Piecewise.lean
+  - Mathlib/MeasureTheory/Function/Floor.lean
+  - Mathlib/MeasureTheory/Function/SpecialFunctions
+  - Mathlib/MeasureTheory/Function/AlmostCompactRange.lean
+28A25:
+  - Mathlib/MeasureTheory/Integral
+  - Mathlib/MeasureTheory/Function/L1Space
+  - Mathlib/MeasureTheory/Function/LocallyIntegrable.lean
+  - Mathlib/MeasureTheory/Function/AEEqOfIntegral.lean
+  - Mathlib/MeasureTheory/Function/AEEqOfLIntegral.lean
+28A33:
+  - Mathlib/MeasureTheory/Measure/FiniteMeasure.lean
+  - Mathlib/MeasureTheory/Measure/FiniteMeasureExt.lean
+  - Mathlib/MeasureTheory/Measure/ProbabilityMeasure.lean
+  - Mathlib/MeasureTheory/Measure/Portmanteau.lean
+  - Mathlib/MeasureTheory/Measure/LevyProkhorovMetric.lean
+  - Mathlib/MeasureTheory/Measure/Prokhorov.lean
+  - Mathlib/MeasureTheory/Measure/Tight.lean
+  - Mathlib/MeasureTheory/Measure/TightNormed.lean
+  - Mathlib/MeasureTheory/Measure/TotalVariation
+  - Mathlib/MeasureTheory/Measure/GiryMonad.lean
+28A35:
+  - Mathlib/MeasureTheory/Measure/Prod.lean
+  - Mathlib/MeasureTheory/Constructions/Pi.lean
+  - Mathlib/MeasureTheory/Integral/Prod.lean
+  - Mathlib/MeasureTheory/Integral/Pi.lean
+  - Mathlib/MeasureTheory/Integral/Marginal.lean
+  - Mathlib/MeasureTheory/Measure/FiniteMeasureProd.lean
+  - Mathlib/MeasureTheory/Measure/FiniteMeasurePi.lean
+  - Mathlib/MeasureTheory/Constructions/KolmogorovExtension.lean
+  - Mathlib/MeasureTheory/Constructions/Projective.lean
+  - Mathlib/MeasureTheory/Constructions/ProjectiveFamilyContent.lean
+28A50:
+  - Mathlib/Probability/Kernel/Disintegration
+28A75:
+  - Mathlib/MeasureTheory/Measure/Lebesgue
+28A78:
+  - Mathlib/MeasureTheory/Measure/Hausdorff.lean
+  - Mathlib/Topology/MetricSpace/HausdorffDimension.lean
+  - Mathlib/Topology/Connected/HausdorffMeasure.lean
+28B05:
+  - Mathlib/MeasureTheory/VectorMeasure
+  - Mathlib/MeasureTheory/Integral/Bochner
+  - Mathlib/MeasureTheory/Integral/SetToL1
+  - Mathlib/MeasureTheory/Integral/SetToL1.lean
+  - Mathlib/MeasureTheory/Integral/FinMeasAdditive.lean
+  - Mathlib/MeasureTheory/SpecificCodomains
+28C05:
+  - Mathlib/MeasureTheory/Integral/RieszMarkovKakutani
+  - Mathlib/MeasureTheory/Integral/Regular.lean
+  - Mathlib/MeasureTheory/Integral/CompactlySupported.lean
+28C10:
+  - Mathlib/MeasureTheory/Measure/Haar
+  - Mathlib/MeasureTheory/Group
+28C15:
+  - Mathlib/MeasureTheory/Measure/Regular.lean
+  - Mathlib/MeasureTheory/Measure/RegularityCompacts.lean
+  - Mathlib/MeasureTheory/Measure/OpenPos.lean
+  - Mathlib/MeasureTheory/Measure/Support.lean
+28C20:
+  - Mathlib/Probability/Distributions/Gaussian/Basic.lean
+  - Mathlib/Probability/Distributions/Gaussian/Fernique.lean
+28D05:
+  - Mathlib/Dynamics/Ergodic/MeasurePreserving.lean
+  - Mathlib/MeasureTheory/Measure/QuasiMeasurePreserving.lean
+28E15:
+  - Mathlib/MeasureTheory/Constructions/Dieudonne.lean
+31Axx:
+  - Mathlib/Analysis/Complex/Harmonic
+31A05:
+  - Mathlib/Analysis/Complex/Harmonic/Analytic.lean
+  - Mathlib/Analysis/Complex/Harmonic/Liouville.lean
+  - Mathlib/Analysis/Complex/Harmonic/MeanValue.lean
+31A10:
+  - Mathlib/Analysis/Complex/Harmonic/Poisson.lean
+31B05:
+  - Mathlib/Analysis/InnerProductSpace/Harmonic
+32A26:
+  - Mathlib/MeasureTheory/Integral/TorusIntegral.lean
+32Qxx:
+  - Mathlib/Geometry/Manifold/Complex.lean
+33-XX:
+  - Mathlib/Analysis/SpecialFunctions
+33Bxx:
+  - Mathlib/Analysis/SpecialFunctions/Log
+  - Mathlib/Analysis/SpecialFunctions/Pow
+  - Mathlib/Analysis/SpecialFunctions/Complex/Log.lean
+  - Mathlib/Analysis/SpecialFunctions/Complex/LogDeriv.lean
+  - Mathlib/Analysis/SpecialFunctions/Complex/LogBounds.lean
+  - Mathlib/Analysis/SpecialFunctions/Complex/Arg.lean
+33B10:
+  - Mathlib/Analysis/Complex/Exponential.lean
+  - Mathlib/Analysis/Complex/Trigonometric.lean
+  - Mathlib/Analysis/SpecialFunctions/Exp.lean
+  - Mathlib/Analysis/SpecialFunctions/ExpDeriv.lean
+  - Mathlib/Analysis/SpecialFunctions/Arcosh.lean
+  - Mathlib/Analysis/SpecialFunctions/Arsinh.lean
+  - Mathlib/Analysis/SpecialFunctions/Artanh.lean
+  - Mathlib/Analysis/SpecialFunctions/Trigonometric
+  - Mathlib/Analysis/SpecialFunctions/Complex/Arctan.lean
+33B15:
+  - Mathlib/Analysis/SpecialFunctions/Gamma
+  - Mathlib/MeasureTheory/Integral/Gamma.lean
+  - Mathlib/NumberTheory/Harmonic/GammaDeriv.lean
+33C05:
+  - Mathlib/Analysis/SpecialFunctions/OrdinaryHypergeometric.lean
+33C10:
+  - Mathlib/Analysis/SpecialFunctions/Bessel.lean
+33C20:
+  - Mathlib/Analysis/SpecialFunctions/RegularizedHypergeometric.lean
+33C45:
+  - Mathlib/Analysis/SpecialFunctions/Trigonometric/Chebyshev
+  - Mathlib/RingTheory/Polynomial/Chebyshev.lean
+  - Mathlib/RingTheory/Polynomial/Hermite
+  - Mathlib/RingTheory/Polynomial/ShiftedLegendre.lean
+33E05:
+  - Mathlib/Analysis/SpecialFunctions/Elliptic
+34-XX:
+  - Mathlib/Analysis/ODE
+34Axx:
+  - Mathlib/Analysis/ODE/Basic.lean
+  - Mathlib/Analysis/ODE/Transform.lean
+34A12:
+  - Mathlib/Analysis/ODE/ExistUnique.lean
+  - Mathlib/Analysis/ODE/PicardLindelof.lean
+34A40:
+  - Mathlib/Analysis/ODE/Gronwall.lean
+34C40:
+  - Mathlib/Geometry/Manifold/IntegralCurve
+35J05:
+  - Mathlib/Analysis/InnerProductSpace/Laplacian.lean
+39A06:
+  - Mathlib/Algebra/LinearRecurrence.lean
+39A22:
+  - Mathlib/Analysis/ODE/DiscreteGronwall.lean
+39A70:
+  - Mathlib/Algebra/Group/ForwardDiff.lean
+39B62:
+  - Mathlib/Analysis/Subadditive.lean
+40Axx:
+  - Mathlib/Topology/Algebra/InfiniteSum
+40A05:
+  - Mathlib/Analysis/SpecificLimits
+  - Mathlib/Analysis/PSeries.lean
+  - Mathlib/Analysis/PSeriesComplex.lean
+  - Mathlib/Analysis/Subadditive.lean
+  - Mathlib/Topology/Order/MonotoneConvergence.lean
+  - Mathlib/Analysis/Normed/Group/InfiniteSum.lean
+  - Mathlib/Analysis/Normed/Ring/InfiniteSum.lean
+40A10:
+  - Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean
+  - Mathlib/MeasureTheory/Integral/ExpDecay.lean
+  - Mathlib/Analysis/SpecialFunctions/ImproperIntegrals.lean
+  - Mathlib/Analysis/SpecialFunctions/NonIntegrable.lean
+40A15:
+  - Mathlib/Algebra/ContinuedFractions/Computation/ApproximationCorollaries.lean
+40A20:
+  - Mathlib/Analysis/Normed/Ring/InfiniteProd.lean
+  - Mathlib/Analysis/Normed/Module/MultipliableUniformlyOn.lean
+  - Mathlib/Analysis/SpecialFunctions/Log/Summable.lean
+40A30:
+  - Mathlib/Analysis/Normed/Group/FunctionSeries.lean
+  - Mathlib/Analysis/Calculus/SmoothSeries.lean
+  - Mathlib/Analysis/Calculus/UniformLimitsDeriv.lean
+  - Mathlib/Topology/Algebra/InfiniteSum/UniformOn.lean
+  - Mathlib/Topology/Algebra/InfiniteSum/TsumUniformlyOn.lean
+40E05:
+  - Mathlib/NumberTheory/LSeries/WienerIkehara.lean
+40G10:
+  - Mathlib/Analysis/Complex/AbelLimit.lean
+40J05:
+  - Mathlib/Topology/Algebra/InfiniteSum/SummationFilter.lean
+41A05:
+  - Mathlib/LinearAlgebra/Lagrange.lean
+41A10:
+  - Mathlib/Topology/ContinuousMap/Weierstrass.lean
+41A17:
+  - Mathlib/Analysis/SpecialFunctions/Trigonometric/Chebyshev/Extremal.lean
+41A35:
+  - Mathlib/MeasureTheory/Integral/PeakFunction.lean
+41A36:
+  - Mathlib/Analysis/SpecialFunctions/Bernstein.lean
+41A55:
+  - Mathlib/MeasureTheory/Integral/IntervalIntegral/TrapezoidalRule.lean
+  - Mathlib/Analysis/SpecialFunctions/Trigonometric/Chebyshev/ChebyshevGauss.lean
+41A58:
+  - Mathlib/Analysis/Calculus/Taylor.lean
+  - Mathlib/Analysis/Calculus/TaylorIntegral.lean
+41A60:
+  - Mathlib/Analysis/SpecialFunctions/Stirling.lean
+41A65:
+  - Mathlib/Topology/ContinuousMap/StoneWeierstrass.lean
+42-XX:
+  - Mathlib/Analysis/Fourier
+42A16:
+  - Mathlib/Analysis/Fourier/AddCircle.lean
+  - Mathlib/Analysis/Polynomial/Fourier.lean
+42A38:
+  - Mathlib/Analysis/Fourier/PoissonSummation.lean
+42B05:
+  - Mathlib/Analysis/Fourier/AddCircleMulti.lean
+42B10:
+  - Mathlib/Analysis/Fourier/FourierTransform.lean
+  - Mathlib/Analysis/Fourier/FourierTransformDeriv.lean
+  - Mathlib/Analysis/Fourier/Inversion.lean
+  - Mathlib/Analysis/Fourier/LpSpace.lean
+  - Mathlib/Analysis/Fourier/RiemannLebesgueLemma.lean
+  - Mathlib/Analysis/Fourier/Convolution.lean
+  - Mathlib/Analysis/Distribution/SchwartzSpace/Fourier.lean
+  - Mathlib/Analysis/SpecialFunctions/Gaussian/FourierTransform.lean
+42B15:
+  - Mathlib/Analysis/Distribution/FourierMultiplier.lean
+43A05:
+  - Mathlib/MeasureTheory/Group/Measure.lean
+  - Mathlib/MeasureTheory/Group/ModularCharacter.lean
+  - Mathlib/MeasureTheory/Measure/Haar/Basic.lean
+  - Mathlib/MeasureTheory/Measure/Haar/Unique.lean
+  - Mathlib/MeasureTheory/Measure/Haar/MulEquivHaarChar.lean
+  - Mathlib/MeasureTheory/Measure/Haar/DistribChar.lean
+43A07:
+  - Mathlib/MeasureTheory/Group/FoelnerFilter.lean
+43A10:
+  - Mathlib/MeasureTheory/Group/Convolution.lean
+  - Mathlib/MeasureTheory/Group/IntegralConvolution.lean
+43A25:
+  - Mathlib/Analysis/Fourier/ZMod.lean
+43A40:
+  - Mathlib/Analysis/Fourier/FiniteAbelian
+  - Mathlib/Topology/Algebra/PontryaginDual.lean
+44A15:
+  - Mathlib/Analysis/MellinTransform.lean
+  - Mathlib/Analysis/MellinInversion.lean
+  - Mathlib/MeasureTheory/Measure/ResolventTransform.lean
+44A35:
+  - Mathlib/Analysis/Convolution.lean
+  - Mathlib/Analysis/LConvolution.lean
+49J35:
+  - Mathlib/Topology/Sion.lean
+49K27:
+  - Mathlib/Analysis/Calculus/LagrangeMultipliers.lean
+  - Mathlib/Analysis/Calculus/LocalExtr/Basic.lean
+  - Mathlib/Analysis/Calculus/LocalExtr/LineDeriv.lean
+51E15:
+  - Mathlib/Combinatorics/Configuration.lean
+51Fxx:
+  - Mathlib/Analysis/Normed/Affine/MazurUlam.lean
+  - Mathlib/Topology/MetricSpace/GromovProduct.lean
+51G05:
+  - Mathlib/Analysis/Convex/Between.lean
+  - Mathlib/Analysis/Convex/BetweenList.lean
+  - Mathlib/Analysis/Convex/Side.lean
+51M04:
+  - Mathlib/Geometry/Euclidean/Triangle.lean
+  - Mathlib/Geometry/Euclidean/Congruence.lean
+  - Mathlib/Geometry/Euclidean/Similarity.lean
+  - Mathlib/Geometry/Euclidean/BritishFlag.lean
+  - Mathlib/Geometry/Euclidean/EulerQuadrilateral.lean
+  - Mathlib/Geometry/Euclidean/NinePointCircle.lean
+  - Mathlib/Geometry/Euclidean/MongePoint.lean
+  - Mathlib/Geometry/Euclidean/Sphere/Ptolemy.lean
+  - Mathlib/Geometry/Euclidean/Sphere/Power.lean
+  - Mathlib/LinearAlgebra/AffineSpace/Ceva.lean
+  - Mathlib/Analysis/Normed/Affine/Ceva.lean
+51M05:
+  - Mathlib/Geometry/Euclidean
+51M20:
+  - Mathlib/Geometry/Polygon
+51M25:
+  - Mathlib/Geometry/Euclidean/Volume
+51N10:
+  - Mathlib/LinearAlgebra/AffineSpace
+51N15:
+  - Mathlib/LinearAlgebra/Projectivization
+52Axx:
+  - Mathlib/Analysis/Convex
+52A01:
+  - Mathlib/Geometry/Convex
+52A05:
+  - Mathlib/Analysis/Convex/Basic.lean
+  - Mathlib/Analysis/Convex/Combination.lean
+  - Mathlib/Analysis/Convex/Hull.lean
+  - Mathlib/Analysis/Convex/Segment.lean
+  - Mathlib/Analysis/Convex/Join.lean
+  - Mathlib/Analysis/Convex/Independent.lean
+  - Mathlib/Analysis/Convex/Extreme.lean
+  - Mathlib/Analysis/Convex/StoneSeparation.lean
+  - Mathlib/Geometry/Convex/Cone
+52A07:
+  - Mathlib/Analysis/Convex/Topology.lean
+  - Mathlib/Analysis/Convex/Gauge.lean
+  - Mathlib/Analysis/Convex/Exposed.lean
+  - Mathlib/Analysis/Convex/KreinMilman.lean
+  - Mathlib/Analysis/Convex/Cone
+52A30:
+  - Mathlib/Analysis/Convex/Star.lean
+  - Mathlib/Geometry/Convex/Star.lean
+52A35:
+  - Mathlib/Analysis/Convex/Radon.lean
+  - Mathlib/Analysis/Convex/Caratheodory.lean
+52A37:
+  - Mathlib/Analysis/Convex/Visible.lean
+52A41:
+  - Mathlib/Analysis/Convex/Function.lean
+  - Mathlib/Analysis/Convex/Jensen.lean
+  - Mathlib/Analysis/Convex/Extrema.lean
+  - Mathlib/Analysis/Convex/Continuous.lean
+52B12:
+  - Mathlib/Analysis/Convex/Birkhoff.lean
+52C07:
+  - Mathlib/MeasureTheory/Group/GeometryOfNumbers.lean
+52C22:
+  - Mathlib/Combinatorics/Tiling
+53B05:
+  - Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/Torsion.lean
+  - Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/LeviCivita.lean
+53C05:
+  - Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative
+53C20:
+  - Mathlib/Geometry/Manifold/Riemannian
+53C23:
+  - Mathlib/Topology/MetricSpace/GromovHausdorff.lean
+  - Mathlib/Topology/MetricSpace/GromovHausdorffRealized.lean
+55-XX:
+  - Mathlib/AlgebraicTopology
+55Nxx:
+  - Mathlib/AlgebraicTopology/SimplicialSet/Homology
+55N10:
+  - Mathlib/AlgebraicTopology/SingularHomology
+55N40:
+  - Mathlib/AlgebraicTopology/EilenbergSteenrod.lean
+55Pxx:
+  - Mathlib/Topology/Homotopy
+55P10:
+  - Mathlib/Topology/Homotopy/Equiv.lean
+  - Mathlib/Topology/Homotopy/Contractible.lean
+55P45:
+  - Mathlib/Topology/Homotopy/HSpaces.lean
+55Q05:
+  - Mathlib/AlgebraicTopology/FundamentalGroupoid
+  - Mathlib/Topology/Homotopy/HomotopyGroup.lean
+55Q52:
+  - Mathlib/Topology/Covering/FundamentalGroupCircle.lean
+55R10:
+  - Mathlib/Topology/FiberBundle
+55R25:
+  - Mathlib/Topology/VectorBundle
+55U10:
+  - Mathlib/AlgebraicTopology/SimplicialSet
+  - Mathlib/AlgebraicTopology/SimplexCategory
+  - Mathlib/AlgebraicTopology/SimplicialObject
+  - Mathlib/AlgebraicTopology/SimplicialComplex
+  - Mathlib/AlgebraicTopology/CechNerve.lean
+  - Mathlib/AlgebraicTopology/ExtraDegeneracy.lean
+  - Mathlib/AlgebraicTopology/SingularSet.lean
+  - Mathlib/AlgebraicTopology/TopologicalSimplex.lean
+  - Mathlib/AlgebraicTopology/SimplicialNerve.lean
+55U15:
+  - Mathlib/AlgebraicTopology/AlternatingFaceMapComplex.lean
+  - Mathlib/AlgebraicTopology/MooreComplex.lean
+  - Mathlib/AlgebraicTopology/DoldKan
+55U35:
+  - Mathlib/AlgebraicTopology/ModelCategory
+  - Mathlib/AlgebraicTopology/Reedy
+  - Mathlib/AlgebraicTopology/RelativeCellComplex
+  - Mathlib/AlgebraicTopology/Quasicategory
+  - Mathlib/AlgebraicTopology/SimplicialCategory
+55U40:
+  - Mathlib/Topology/Convenient
+  - Mathlib/Topology/Category/DeltaGenerated.lean
+57-XX:
+  - Mathlib/Topology/CWComplex
+57M10:
+  - Mathlib/Topology/Covering
+  - Mathlib/Topology/Homotopy/Lifting.lean
+  - Mathlib/Analysis/Complex/CoveringMap.lean
+57M15:
+  - Mathlib/Topology/CWComplex/Classical/Graph.lean
+57Nxx:
+  - Mathlib/Geometry/Manifold/Metrizable.lean
+57Q05:
+  - Mathlib/Analysis/Convex/SimplicialComplex
+57R12:
+  - Mathlib/Geometry/Manifold/SmoothApprox.lean
+57R22:
+  - Mathlib/Geometry/Manifold/VectorBundle
+57R25:
+  - Mathlib/Geometry/Manifold/VectorField
+  - Mathlib/Geometry/Manifold/IntegralCurve
+57R35:
+  - Mathlib/Geometry/Manifold/Submersion.lean
+57R40:
+  - Mathlib/Geometry/Manifold/SmoothEmbedding.lean
+  - Mathlib/Geometry/Manifold/WhitneyEmbedding.lean
+57R42:
+  - Mathlib/Geometry/Manifold/Immersion.lean
+  - Mathlib/Geometry/Manifold/ImmersionDiff.lean
+57R75:
+  - Mathlib/Geometry/Manifold/Bordism.lean
+57Sxx:
+  - Mathlib/Geometry/Manifold/Algebra/SMul.lean
+57S30:
+  - Mathlib/Topology/Algebra/Group/DiscontinuousSubgroup.lean
+58Axx:
+  - Mathlib/Geometry/Manifold
+58A05:
+  - Mathlib/Geometry/Manifold/ChartedSpace.lean
+  - Mathlib/Geometry/Manifold/IsManifold
+  - Mathlib/Geometry/Manifold/LocalInvariantProperties.lean
+  - Mathlib/Geometry/Manifold/Instances/Real.lean
+  - Mathlib/Geometry/Manifold/Instances/Icc.lean
+  - Mathlib/Geometry/Manifold/Instances/Sphere.lean
+  - Mathlib/Geometry/Manifold/BumpFunction.lean
+  - Mathlib/Geometry/Manifold/PartitionOfUnity.lean
+  - Mathlib/Geometry/Manifold/Sheaf
+  - Mathlib/Geometry/Manifold/Category
+58A10:
+  - Mathlib/Analysis/Calculus/DifferentialForm
+58A40:
+  - Mathlib/Geometry/Diffeology
+58B25:
+  - Mathlib/Geometry/Manifold/Instances/UnitsOfNormedAlgebra.lean
+58C10:
+  - Mathlib/Geometry/Manifold/Complex.lean
+58C20:
+  - Mathlib/Geometry/Manifold/MFDeriv
+58C25:
+  - Mathlib/Geometry/Manifold/ContMDiff
+  - Mathlib/Geometry/Manifold/ContMDiffMap.lean
+  - Mathlib/Geometry/Manifold/ContMDiffMFDeriv.lean
+58H05:
+  - Mathlib/Geometry/Manifold/StructureGroupoid.lean
+  - Mathlib/Geometry/Manifold/HasGroupoid.lean
+  - Mathlib/Geometry/Manifold/ConformalGroupoid.lean
+60-XX:
+  - Mathlib/Probability
+60Axx:
+  - Mathlib/Probability/Independence
+60A10:
+  - Mathlib/Probability/ConditionalProbability.lean
+  - Mathlib/Probability/ConditionalExpectation.lean
+  - Mathlib/Probability/CondVar.lean
+  - Mathlib/Probability/HasCondDistrib.lean
+  - Mathlib/Probability/HasLawExists.lean
+  - Mathlib/Probability/ProductMeasure.lean
+  - Mathlib/Probability/Kernel
+  - Mathlib/MeasureTheory/Function/ConditionalExpectation
+60B05:
+  - Mathlib/MeasureTheory/Measure/ProbabilityMeasure.lean
+  - Mathlib/MeasureTheory/Measure/DiracProba.lean
+  - Mathlib/MeasureTheory/Measure/FiniteMeasureProd.lean
+  - Mathlib/MeasureTheory/Measure/FiniteMeasurePi.lean
+60B10:
+  - Mathlib/MeasureTheory/Function/ConvergenceInDistribution.lean
+  - Mathlib/MeasureTheory/Measure/Portmanteau.lean
+  - Mathlib/MeasureTheory/Measure/LevyProkhorovMetric.lean
+  - Mathlib/MeasureTheory/Measure/Prokhorov.lean
+  - Mathlib/MeasureTheory/Measure/Tight.lean
+  - Mathlib/MeasureTheory/Measure/TightNormed.lean
+  - Mathlib/Probability/CramerWold.lean
+60B11:
+  - Mathlib/Probability/Distributions/Fernique.lean
+  - Mathlib/Probability/Distributions/Gaussian/Basic.lean
+  - Mathlib/Probability/Distributions/Gaussian/CharFun.lean
+  - Mathlib/Probability/Distributions/Gaussian/Fernique.lean
+  - Mathlib/Probability/Moments/CovarianceBilinDual.lean
+  - Mathlib/Probability/Moments/CovarianceBilin.lean
+60C05:
+  - Mathlib/Probability/Combinatorics
+  - Mathlib/Probability/UniformOn.lean
+60Exx:
+  - Mathlib/Probability/Moments
+60E05:
+  - Mathlib/Probability/Distributions
+  - Mathlib/Probability/ProbabilityMassFunction
+  - Mathlib/Probability/CDF.lean
+  - Mathlib/Probability/Density.lean
+  - Mathlib/Probability/HasLaw.lean
+  - Mathlib/Probability/IdentDistrib.lean
+  - Mathlib/Probability/IdentDistribIndep.lean
+60E10:
+  - Mathlib/MeasureTheory/Measure/CharacteristicFunction
+  - Mathlib/MeasureTheory/Measure/IntegralCharFun.lean
+  - Mathlib/MeasureTheory/Measure/LevyConvergence.lean
+  - Mathlib/Probability/Independence/CharacteristicFunction.lean
+  - Mathlib/Probability/Moments/ComplexMGF.lean
+  - Mathlib/Probability/Moments/IntegrableExpMul.lean
+  - Mathlib/Probability/Moments/MGFAnalytic.lean
+60E15:
+  - Mathlib/Probability/Moments/SubGaussian.lean
+  - Mathlib/MeasureTheory/Integral/Lebesgue/Markov.lean
+  - Mathlib/MeasureTheory/Function/LpSeminorm/ChebyshevMarkov.lean
+60F05:
+  - Mathlib/Probability/CentralLimitTheorem.lean
+  - Mathlib/Probability/Distributions/Poisson/PoissonLimitThm.lean
+60F15:
+  - Mathlib/Probability/StrongLaw.lean
+60F20:
+  - Mathlib/Probability/BorelCantelli.lean
+  - Mathlib/Probability/Independence/ZeroOne.lean
+60G05:
+  - Mathlib/MeasureTheory/Constructions/KolmogorovExtension.lean
+  - Mathlib/Probability/Kernel/IonescuTulcea
+  - Mathlib/Probability/Process/FiniteDimensionalLaws.lean
+60G07:
+  - Mathlib/Probability/Process
+60G15:
+  - Mathlib/Probability/Distributions/Gaussian/IsGaussianProcess
+60G17:
+  - Mathlib/Probability/Process/Kolmogorov.lean
+60G40:
+  - Mathlib/Probability/Process/Stopping.lean
+  - Mathlib/Probability/Process/HittingTime.lean
+60G42:
+  - Mathlib/Probability/Martingale
+60G51:
+  - Mathlib/Probability/Independence/Process/HasIndepIncrements
+60J05:
+  - Mathlib/Probability/Kernel/Invariance.lean
+  - Mathlib/Probability/Kernel/Irreducible.lean
+60J65:
+  - Mathlib/Probability/BrownianMotion
+62B10:
+  - Mathlib/MeasureTheory/Measure/LogLikelihoodRatio.lean
+  - Mathlib/Probability/Decision/Risk/RiskIncrease.lean
+62Cxx:
+  - Mathlib/Probability/Decision
+62C10:
+  - Mathlib/Probability/Decision/BayesEstimator.lean
+62F15:
+  - Mathlib/Probability/Kernel/Posterior.lean
+65D05:
+  - Mathlib/LinearAlgebra/Lagrange.lean
+65D30:
+  - Mathlib/MeasureTheory/Integral/IntervalIntegral/TrapezoidalRule.lean
+68P05:
+  - Mathlib/Data/Tree
+68P10:
+  - Mathlib/Data/List/Sort.lean
+68Q04:
+  - Mathlib/Computability/TuringMachine
+  - Mathlib/Computability/Encoding.lean
+  - Mathlib/Computability/StateTransition.lean
+68Q15:
+  - Mathlib/Computability/TuringMachine/Computable.lean
+68Q42:
+  - Mathlib/Computability/ContextFreeGrammar.lean
+68Q45:
+  - Mathlib/Computability/Language.lean
+  - Mathlib/Computability/DFA.lean
+  - Mathlib/Computability/NFA.lean
+  - Mathlib/Computability/EpsilonNFA.lean
+  - Mathlib/Computability/RegularExpressions.lean
+  - Mathlib/Computability/MyhillNerode.lean
+68Q70:
+  - Mathlib/Algebra/Order/Kleene.lean
+68R15:
+  - Mathlib/Data/List/PeriodicityLemma.lean
+68W30:
+  - Mathlib/LinearAlgebra/Matrix/Determinant/Bird
+68W40:
+  - Mathlib/Computability/AkraBazzi
+90C27:
+  - Mathlib/Combinatorics/Optimization
+91A05:
+  - Mathlib/Topology/Sion.lean
+  - Mathlib/Order/SaddlePoint.lean
+94-XX:
+  - Mathlib/InformationTheory
+94A17:
+  - Mathlib/InformationTheory/KullbackLeibler
+  - Mathlib/Analysis/SpecialFunctions/BinaryEntropy.lean
+94A45:
+  - Mathlib/InformationTheory/Coding
+94Bxx:
+  - Mathlib/InformationTheory/Hamming.lean

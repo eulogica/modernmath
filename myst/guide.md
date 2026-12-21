@@ -251,3 +251,39 @@ structures and of C\*-algebras such as the AF algebras and the Cuntz algebras.
 The entries on descriptive set theory rely on those on Polish groups for these
 groups and their actions, and study the orbit equivalence relations of the
 actions under Borel reducibility.
+
+Thirty-three other areas of MSC2020 open with an introduction that lists the folders
+and files of Mathlib on their subjects, by sub-area and subject:
+[Combinatorics](#sec-about-combinatorics), [Number
+theory](#sec-about-number-theory), [Commutative
+algebra](#sec-about-commutative-algebra), [Algebraic
+geometry](#sec-about-algebraic-geometry), [Linear and multilinear algebra; matrix
+theory](#sec-about-linear-algebra), [Nonassociative rings and
+algebras](#sec-about-nonassociative-rings), [Real
+functions](#sec-about-real-functions), [Measure and
+integration](#sec-about-measure-and-integration), [Potential
+theory](#sec-about-potential-theory), [Several complex variables and analytic
+spaces](#sec-about-several-complex-variables), [Special
+functions](#sec-about-special-functions), [Ordinary differential
+equations](#sec-about-ordinary-differential-equations), [Partial differential
+equations](#sec-about-partial-differential-equations), [Difference and functional
+equations](#sec-about-difference-and-functional-equations), [Sequences, series,
+summability](#sec-about-sequences-series-summability), [Approximations and
+expansions](#sec-about-approximations-and-expansions), [Harmonic analysis on
+Euclidean spaces](#sec-about-harmonic-analysis), [Abstract harmonic
+analysis](#sec-about-abstract-harmonic-analysis), [Integral transforms, operational
+calculus](#sec-about-integral-transforms), [Calculus of variations and optimal
+control; optimization](#sec-about-calculus-of-variations),
+[Geometry](#sec-about-geometry), [Convex and discrete
+geometry](#sec-about-convex-and-discrete-geometry), [Differential
+geometry](#sec-about-differential-geometry), [Algebraic
+topology](#sec-about-algebraic-topology), [Manifolds and cell
+complexes](#sec-about-manifolds-and-cell-complexes), [Global analysis, analysis on
+manifolds](#sec-about-global-analysis), [Probability theory and stochastic
+processes](#sec-about-probability), [Statistics](#sec-about-statistics), [Numerical
+analysis](#sec-about-numerical-analysis), [Computer
+science](#sec-about-computer-science), [Operations research, mathematical
+programming](#sec-about-operations-research), [Game theory, economics, finance, and
+other social and behavioral sciences](#sec-about-game-theory-economics) and
+[Information and communication theory,
+circuits](#sec-about-information-and-communication-theory).
