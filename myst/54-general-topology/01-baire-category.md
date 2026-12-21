@@ -247,8 +247,8 @@ is dense, so $G$ is comeagre by (1). The last two assertions are
 :::{prf:lemma}
 :label: lem-locally-closed-boundary
 
-Let $X$ be a topological space and $A\subseteq X$ a locally closed set, the
-intersection of an open set and a closed set. Then $\overline{A}\setminus A$ is
+Let $X$ be a topological space and $A\subseteq X$ a locally closed set
+({prf:ref}`def-locally-closed`), the intersection of an open set and a closed set. Then $\overline{A}\setminus A$ is
 closed and nowhere dense; in particular it is meagre, so the symmetric difference
 of $\overline{A}$ and $A$ is meagre. This applies to every open set $A$
 (proof of Proposition 8.22 of {cite}`Kechris1995`).
