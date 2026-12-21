@@ -479,6 +479,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AlgHom.norm_toStrongDual_toNonUnitalAlgHom",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
+  "kind": "theorem",
+  "line": 831,
+  "labels": [
+   "thm:characters"
+  ],
+  "sha256": "a0b75352dde0923d6101b43faedbb71ce302562ed23dd91cb835d2d3c4e23e4a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AntilipschitzWith",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
@@ -4463,6 +4476,19 @@
    "lem:join-polish-topologies"
   ],
   "sha256": "b04be8fa6e7d460e2d708cc906adfefb58880b8146228ada4dd9f985a64c5c3d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CompleteSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+  "kind": "class",
+  "line": 369,
+  "labels": [
+   "def:banach-algebra"
+  ],
+  "sha256": "2218a1ed590899517d90c0d127cfa628ac90f512b32355a2bd9c8bb0bbe5814e",
   "group": 2,
   "review": "Mathlib"
  },
@@ -16555,6 +16581,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Ideal.toCharacterSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean",
+  "kind": "def",
+  "line": 84,
+  "labels": [
+   "thm:characters"
+  ],
+  "sha256": "3a49fe01ef7af4079213ffc1461634d8349b377649af3e18db34f7529cef2439",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.toCharacterSpace_apply_eq_zero_of_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean",
+  "kind": "theorem",
+  "line": 90,
+  "labels": [
+   "thm:characters"
+  ],
+  "sha256": "001ff8ac5b206ccd176f51e3b929f65d38f11b9cda9065a1d78b93b9f06238b1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IndiscreteTopology",
   "source": "mathlib",
   "file": "Mathlib/Topology/Order.lean",
@@ -23074,6 +23126,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "NonUnitalAlgHom.norm_apply_le_self",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
+  "kind": "theorem",
+  "line": 775,
+  "labels": [
+   "thm:characters"
+  ],
+  "sha256": "05ca5b6a6a547e7050bc89b9baf4743babc51fc2ee5cc9ede0d3f6b9a454025c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NonUnitalNormedRing",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Ring/Basic.lean",
+  "kind": "class",
+  "line": 68,
+  "labels": [
+   "def:banach-algebra"
+  ],
+  "sha256": "70210189dff822b5db442f2c09dc9f18681c5df242f3db94257381f9abb2a54f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "NormedAddCommGroup",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Group/Defs.lean",
@@ -23083,6 +23161,45 @@
    "def:normed-space"
   ],
   "sha256": "db2733d80901a7a61c527385b4347cde986748320cfa9dc9d8641b8c49788641",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NormedAlgebra",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Basic.lean",
+  "kind": "class",
+  "line": 271,
+  "labels": [
+   "def:banach-algebra"
+  ],
+  "sha256": "7e5bd0b38607de3bfebea50ec6cd756d3c5b22083a4adc1091d5ee1f0baee78c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NormedRing",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Ring/Basic.lean",
+  "kind": "class",
+  "line": 84,
+  "labels": [
+   "def:banach-algebra"
+  ],
+  "sha256": "f17a728bf1235bbe5e0b8092f55bd903b7bc580f839272e56279865a36699e3d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NormedRing.algEquivComplexOfComplete",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/GelfandFormula.lean",
+  "kind": "def",
+  "line": 223,
+  "labels": [
+   "thm:simple-abelian"
+  ],
+  "sha256": "1400097efe515a3dfd9c4deb8001a22680b717fb0444303b12538983b528f6ef",
   "group": 2,
   "review": "Mathlib"
  },
@@ -23106,6 +23223,7 @@
   "kind": "class",
   "line": 37,
   "labels": [
+   "def:banach-algebra",
    "def:normed-space"
   ],
   "sha256": "6cf46007acce88d94a9667806d67a977e12ef4b50e6190b6cce9e2a025cea525",
@@ -33699,6 +33817,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "StarModule",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Star/Basic.lean",
+  "kind": "class",
+  "line": 421,
+  "labels": [
+   "def:banach-algebra"
+  ],
+  "sha256": "749f1a9cb7fc206fa864ae3dd1b4e78eacaf823dee18f8dd1438246ddc8f4810",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StarRing",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Star/Basic.lean",
+  "kind": "class",
+  "line": 293,
+  "labels": [
+   "def:banach-algebra"
+  ],
+  "sha256": "15784dd1a5b2594a7622c189d2c0ec3216775f76ed1fcabab11b65343aebeaaa",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "StateTransition.EvalsTo",
   "source": "mathlib",
   "file": "Mathlib/Computability/StateTransition.lean",
@@ -37438,7 +37582,8 @@
   "kind": "def",
   "line": 472,
   "labels": [
-   "prop:neumann-series"
+   "prop:neumann-series",
+   "thm:spectrum-compact"
   ],
   "sha256": "56a68991d79dacf644c671c209e88054bec20d4f1bc9372b2df812a722a2ea34",
   "group": 2,
@@ -37497,6 +37642,124 @@
   "review": "Mathlib"
  },
  {
+  "decl": "WeakDual.CharacterSpace.exists_apply_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean",
+  "kind": "theorem",
+  "line": 100,
+  "labels": [
+   "thm:gelfand-transform"
+  ],
+  "sha256": "ce2d11e0ca9f337672286a79d6eda8833236b7617eb546639c9975db94dca638",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeakDual.CharacterSpace.ext",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/Spaces/CharacterSpace.lean",
+  "kind": "theorem",
+  "line": 75,
+  "labels": [
+   "thm:gelfand-transform"
+  ],
+  "sha256": "dbc4e1d9a65f8c2e46d2d0b5c041d387d5800547dbb0f7f4ceafa06744443667",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeakDual.CharacterSpace.ext_ker",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/Spaces/CharacterSpace.lean",
+  "kind": "theorem",
+  "line": 188,
+  "labels": [
+   "thm:characters"
+  ],
+  "sha256": "dc32296d5e5b18b0d7aec1a772c6ef5f0861ce4a5f18cf3c33979846c617ddb8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeakDual.CharacterSpace.isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/Spaces/CharacterSpace.lean",
+  "kind": "theorem",
+  "line": 172,
+  "labels": [
+   "cor:maximal-ideal-space"
+  ],
+  "sha256": "a73c812ab9ef278f72b60b42292f300eadf6e1c6f950a3bf4a72d55d97f79a58",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeakDual.CharacterSpace.mem_spectrum_iff_exists",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "thm:gelfand-transform"
+  ],
+  "sha256": "124a2db94ba30c0d3438d4439c4c7769f4aebcc417f3fbd3f7d8c8580b42b233",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeakDual.CharacterSpace.norm_toStrongDual_le_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Basic.lean",
+  "kind": "theorem",
+  "line": 56,
+  "labels": [
+   "cor:maximal-ideal-space"
+  ],
+  "sha256": "62e798ad4ac747c60159b98ad8d0a89ce145a981de2da8658fccab998e7a185b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeakDual.characterSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/Spaces/CharacterSpace.lean",
+  "kind": "def",
+  "line": 42,
+  "labels": [
+   "def:gelfand-transform"
+  ],
+  "sha256": "1c9a9604ea702ebaf2faa930184fb90f448c4b4247ea35f4024937e283dbf85e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeakDual.gelfandTransform",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/Spaces/CharacterSpace.lean",
+  "kind": "def",
+  "line": 220,
+  "labels": [
+   "def:gelfand-transform",
+   "thm:gelfand-transform"
+  ],
+  "sha256": "8c9a1d16ab6fc49420598e014463866e301b381a6342d4cc091c4170b42ab856",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeakDual.instT2Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/Spaces/WeakDual.lean",
+  "kind": "instance",
+  "line": 210,
+  "labels": [
+   "cor:maximal-ideal-space"
+  ],
+  "sha256": "84129dac24c52a7876c2ff29d011bd9e9aedf5f27eb462fc6bc0f2a23f3e5a40",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "WeakDual.isCompact_closedBall",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Module/WeakDual.lean",
@@ -37506,6 +37769,19 @@
    "thm:banach-alaoglu"
   ],
   "sha256": "6334cc293dc2fd9341408924b7eb3222f7fbcba222d6f234491cf6374589975c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeakDual.ker_isMaximal",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/Spaces/CharacterSpace.lean",
+  "kind": "instance",
+  "line": 204,
+  "labels": [
+   "thm:characters"
+  ],
+  "sha256": "c1cdc072e148ffc23ac392a2cf4309c8d93a8b4a55d8be00b08963112067eb1d",
   "group": 2,
   "review": "Mathlib"
  },
@@ -42335,6 +42611,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isOpen_resolventSet",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
+  "kind": "theorem",
+  "line": 299,
+  "labels": [
+   "thm:spectrum-compact"
+  ],
+  "sha256": "d266df1202a152800f9f9bacc94d2f7ede928b016352891c5a201b76bef28de6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isOpen_sUnion",
   "source": "mathlib",
   "file": "Mathlib/Topology/Defs/Basic.lean",
@@ -43585,13 +43874,27 @@
   "review": "Mathlib"
  },
  {
+  "decl": "resolvent",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
+  "kind": "def",
+  "line": 80,
+  "labels": [
+   "def:spectrum"
+  ],
+  "sha256": "762a84ccd1a1b192a8813d7f236998be52e80b2e4fc02968f17ea289685f7f77",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "resolventSet",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
   "kind": "def",
   "line": 64,
   "labels": [
-   "def:operator-spectrum"
+   "def:operator-spectrum",
+   "def:spectrum"
   ],
   "sha256": "98237229065e3303bac840a454c3585cf52bec38a305ef50ca1b127287fb2151",
   "group": 2,
@@ -43663,15 +43966,55 @@
   "review": "Mathlib"
  },
  {
+  "decl": "spectralRadius",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
+  "kind": "def",
+  "line": 78,
+  "labels": [
+   "def:spectrum"
+  ],
+  "sha256": "44942d96684f20c1be719fdb213eb3b4d978c3c9d24a27e31496bb8dd16976c3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "spectrum",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
   "kind": "def",
   "line": 72,
   "labels": [
-   "def:operator-spectrum"
+   "def:operator-spectrum",
+   "def:spectrum"
   ],
   "sha256": "4ba53240daf5770b842c02af1884a79c2ff250b8a0b8ab31dc88fa640ab1aef9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "spectrum.gelfandTransform_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean",
+  "kind": "theorem",
+  "line": 118,
+  "labels": [
+   "thm:gelfand-transform"
+  ],
+  "sha256": "e019fe9da2ff5d1995f413fecdc3602cbf0edf147aa223245a51d5f5c69f4473",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "spectrum.hasDerivAt_resolvent_const_left",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/GelfandFormula.lean",
+  "kind": "theorem",
+  "line": 54,
+  "labels": [
+   "thm:spectrum-compact"
+  ],
+  "sha256": "88947cbe0f5e0db45cf1dbd59dc207961a1d988ede3dd54c59ee15ba2a3c6ff0",
   "group": 2,
   "review": "Mathlib"
  },
@@ -43695,9 +44038,62 @@
   "kind": "theorem",
   "line": 351,
   "labels": [
-   "prop:operator-spectrum-compact"
+   "prop:operator-spectrum-compact",
+   "thm:spectrum-compact"
   ],
   "sha256": "43b9293133423b325d7bc03cb936be9e82c860979d49caa4dc05d88af50148d1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "spectrum.map_polynomial_aeval",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/GelfandFormula.lean",
+  "kind": "theorem",
+  "line": 193,
+  "labels": [
+   "lem:polynomial-spectral-mapping"
+  ],
+  "sha256": "f30a09c3fa93312b2bc4b47c67abd50d964965f3c3d19fc0b5bc5eef4de12735",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "spectrum.nonempty",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/GelfandFormula.lean",
+  "kind": "theorem",
+  "line": 159,
+  "labels": [
+   "thm:spectrum-compact"
+  ],
+  "sha256": "b5860f95ceee291fb8844409d00fa6647cb634c6d98cd2d1e6283cd1c70423fb",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "spectrum.pow_nnNorm_pow_one_div_tendsto_nhds_spectralRadius",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/GelfandFormula.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "prop:spectral-radius"
+  ],
+  "sha256": "f124d22b7a06e505906caa2cb9d4762fd262ea61901b488320aeeeba00b39166",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "spectrum.pow_norm_pow_one_div_tendsto_nhds_spectralRadius",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/GelfandFormula.lean",
+  "kind": "theorem",
+  "line": 139,
+  "labels": [
+   "prop:spectral-radius"
+  ],
+  "sha256": "d227c3527cba452c0ada133fa90bdf29d9709ec54f5e4e81b006bc6f5672b4c6",
   "group": 2,
   "review": "Mathlib"
  },
@@ -43708,7 +44104,8 @@
   "kind": "theorem",
   "line": 332,
   "labels": [
-   "prop:operator-spectrum-compact"
+   "prop:operator-spectrum-compact",
+   "thm:spectrum-compact"
   ],
   "sha256": "3ce90fd838077185b4542b395ac538e35d5c234edccad88c5c5572c63d6cd660",
   "group": 2,
