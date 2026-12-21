@@ -90,13 +90,15 @@ The root's page is the home page of ModernMath: the line `% areas-of-modernmath`
 and `latex/tools/postprocess.py` puts the same list under "The tree of ModernMath" on
 the front page of the LaTeX site.
 
-An entry's page is the entry itself, on both sites. After its opening, the build writes
-its place in the tree: its primary and secondary codes, each linked to the page of its
-class at `/msc/<code>/`, and a link to the entry in the interactive page
-(`classified_markdown` and `classified_html` in `tools/pages.py`, called by
+An entry's page is the entry itself, on both sites. Under its title, the build writes a
+folded dropdown, "MSC2020 codes and dependency graph": its place in the tree, that is its
+primary and secondary codes, each linked to the page of its class at `/msc/<code>/`, then
+its dependency graph, and links to its place in the dependency graph of its area and in
+the atlas (`entry_info_markdown` and `entry_info_html` in `tools/pages.py`, called by
 `myst/tools/site_map.py` and `latex/tools/postprocess.py`). The path from the root is a
 breadcrumb at the top of the page: on the LaTeX site down to the subject of the primary
-code (`crumbs_html`), on the MyST site the theme's own, down to the sub-area.
+code (`crumbs_html`), on the MyST site the theme's own, down to the subject as in the
+menu (`menu()` in `myst/tools/site_map.py`).
 
 The sitemap (`tools/sitemap.py`) lists the classes that hold an entry, the areas and
 `SUBJECT_HUBS` (`tools/pages.py`). The pages of the other classes only repeat MSC2020 and

@@ -4,9 +4,11 @@
 The root of the tree is the home page of ModernMath; its children are the 63 areas
 of MSC2020, listed there (myst/tools/site_map.py and latex/tools/postprocess.py call
 areas_markdown() and areas_html()). The nodes of rank 4 are the entries, whose pages
-are the entries themselves: the same two scripts write each entry's place in the tree
-after its opening (classified_markdown() and classified_html()), and the LaTeX site its
-breadcrumb under the title (crumbs_html()). This script writes, into SITE/msc/:
+are the entries themselves: the same two scripts write under each entry's title a
+dropdown with its MSC2020 codes, its dependency graph and the links to its place in the
+dependency graph of its area and in the atlas (entry_info_markdown() and
+entry_info_html()), and the LaTeX site its breadcrumb above it (crumbs_html()). This
+script writes, into SITE/msc/:
 
   * one page for every class of MSC2020, at /msc/<code>/ (46-XX, 46Bxx, 46B20, and
     the hyphen classes such as 46-01, which cross-references can point to): its
@@ -36,6 +38,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(HERE.parents[1] / "latex" / "tools"))
+import depgraph  # noqa: E402  (latex/tools/depgraph.py: the addresses of the graphs)
 import mathlib  # noqa: E402
 import msc  # noqa: E402
 import site_map  # noqa: E402
@@ -503,8 +506,10 @@ def areas_html():
 # ------------------------------------------------------------------- the entry pages
 
 
-VIEW = "Show it in the tree and the cross-reference graph"
-ATLAS = "in the atlas"
+# The summary of the dropdown under the title of every entry (entry_info_markdown and
+# entry_info_html): its codes, its dependency graph and the links to its place in the
+# dependency graph of its area and in the atlas.
+INFO = "MSC2020 codes and dependency graph"
 # CommonMark lets any ASCII punctuation be escaped; these are the ones that would
 # otherwise start markup in a title of MSC2020.
 MARKUP = re.compile(r"([\\`*_{}\[\]<>#+!|~^$&])")
@@ -519,18 +524,24 @@ def crumbs(t, stem, link):
                       ) + f" ({path[-1]})"
 
 
-def classified(t, stem, link, viewer, atlas):
+def classified(t, stem, link):
     """The rest of an entry's place in the tree, in the words of both versions: its primary
-    and secondary codes. link(code) writes a class; viewer(text) writes the link to the entry
-    in the interactive page, atlas(text) the link to its place in the atlas
-    (latex/tools/atlas.py)."""
+    and secondary codes. link(code) writes a class."""
     e = t.entries[stem]
     sec = [link(c) for c in e["secondary"]]
     text = f"Primary MSC2020 code {link(e['primary'])}"
     if sec:
         names = sec[0] if len(sec) == 1 else ", ".join(sec[:-1]) + " and " + sec[-1]
         text += f"; secondary {'code' if len(sec) == 1 else 'codes'} {names}"
-    return f"{text}. {viewer(VIEW)}, or {atlas(ATLAS)}."
+    return f"{text}."
+
+
+def shown(graph, atlas):
+    """The links to an entry's place in the dependency graph of its area
+    (latex/tools/depgraph.py) and in the atlas (latex/tools/atlas.py), in the words of both
+    versions: graph(text) and atlas(text) write them."""
+    return (f"Show this entry in {graph('the full dependency graph of its area')} "
+            f"or {atlas('in the atlas')}.")
 
 
 def markdown(s):
@@ -545,12 +556,17 @@ def markdown(s):
     return "".join(out)
 
 
-def classified_markdown(t, stem):
-    """The rest of its place in the tree, for after the opening of its MyST page."""
-    body = classified(t, stem, lambda c: f"[{c} {markdown(t.title(c))}]({SITE_URL}{url(c)})",
-                      lambda text: f"[{text}]({SITE_URL}{BASE}#entry={stem})",
-                      lambda text: f"[{text}]({SITE_URL}/atlas/#entry={stem})")
-    return f":::{{div}}\n:class: mm-classified\n\n{body}\n:::"
+def entry_info_markdown(t, stem):
+    """The dropdown under the title of an entry's MyST page: its codes, its dependency
+    graph, and the links to its place in the graph of its area and in the atlas."""
+    codes = classified(t, stem, lambda c: f"[{c} {markdown(t.title(c))}]({SITE_URL}{url(c)})")
+    links = shown(lambda text: f"[{text}]({depgraph.graph_url(stem)})",
+                  lambda text: f"[{text}]({SITE_URL}/atlas/#entry={stem})")
+    return "\n".join([f"::::{{dropdown}} {INFO}", codes, "",
+                      f"The dependency graph of this entry: {depgraph.ENTRY_TEXT}.", "",
+                      f":::{{iframe}} {depgraph.embed_url(stem)}", ":width: 100%",
+                      f":title: Dependency graph of {t.entries[stem]['title']}", ":::", "",
+                      links, "::::"])
 
 
 def crumbs_html(t, stem):
@@ -562,12 +578,17 @@ def crumbs_html(t, stem):
             f'<a href="{esc(t.entries[stem]["url"])}">MyST version of this entry</a></p>')
 
 
-def classified_html(t, stem):
-    """The rest of its place in the tree, for after the opening of its LaTeX page."""
-    body = classified(t, stem, lambda c: f'<a href="{url(c)}">{esc(c)} {tex(t.title(c))}</a>',
-                      lambda text: f'<a href="{BASE}#entry={esc(stem)}">{text}</a>',
-                      lambda text: f'<a href="/atlas/#entry={esc(stem)}">{text}</a>')
-    return f'<p class="mm-classified">{body}</p>'
+def entry_info_html(t, stem):
+    """The same dropdown, for under the breadcrumb of an entry's LaTeX page."""
+    codes = classified(t, stem, lambda c: f'<a href="{url(c)}">{esc(c)} {tex(t.title(c))}</a>')
+    links = shown(lambda text: f'<a href="{esc(depgraph.graph_url(stem, base=".."))}">{text}</a>',
+                  lambda text: f'<a href="/atlas/#entry={esc(stem)}">{text}</a>')
+    return (f'<details class="mm-entry-info"><summary>{INFO}</summary><p>{codes}</p>'
+            f'<p>The dependency graph of this entry: {esc(depgraph.ENTRY_TEXT)}.</p>'
+            f'<iframe src="{esc(depgraph.embed_url(stem, base=".."))}" loading="lazy" '
+            f'title="Dependency graph of {esc(t.entries[stem]["title"])}" '
+            'style="width:100%;height:32rem;border:1px solid #d6dbe0;border-radius:6px"></iframe>'
+            f'<p>{links}</p></details>')
 
 
 # ---------------------------------------------------------------------------- writing
