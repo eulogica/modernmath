@@ -55,6 +55,20 @@ declaration rests only on Lean's standard axioms: 74 on `propext`, `Classical.ch
 `Quot.sound`; one on `propext` and `Quot.sound`; one on `Quot.sound`; five on none. None
 depends on `sorryAx` or on any other axiom.
 
+ModernMath's own Lean code imports two Tau Ceti modules,
+`TauCeti.SetTheory.Descriptive.BorelReducibility` and `GenericErgodicity` (in
+`formal/lean/ModernMath/{Statements,Proofs}/MathematicalLogic/BorelReducibility.lean`). Their
+import closure, 10 Tau Ceti files, is byte-identical at the two commits. Copies of the three
+files of that entry (`Defs`, `Statements`, `Proofs`), compiled one by one with `lean -o`
+against the Tau Ceti checkout at `f98bd9c3c`, exit 0; the only warning is the `sorry` of the
+statement file. At `f98bd9c3c`, `ModernMath.not_isSmooth_of_isGenericallyErgodic`, the theorem
+that `formal/lean/comparator/03-mathematical-logic/09-borel-reducibility.json` checks, depends
+on `propext`, `Classical.choice` and `Quot.sound`. `lake comparator` was not run, and the rest
+of `formal/lean/ModernMath` imports no Tau Ceti module.
+
+On 21 December 2026 the head of TauCetiRoadmap's `main`, `c1c913c51960aebfbfa449f401a95ca708952f2b`,
+still pins Tau Ceti `f98bd9c3c` and Mathlib `9a422c5`.
+
 What this does not show: that each declaration states the ModernMath statement it is linked
 to (C3); anything about the Tau Ceti declarations that ModernMath does not link to, or about
 the other files of Tau Ceti that changed between the two commits.
