@@ -88,7 +88,9 @@ jobs:
         run: python3 latex/tools/roadmap_ready.py || true
 
       - name: Check the MSC2020 data of the tree of ModernMath
-        run: python3 msc/tools/msc.py check
+        run: |
+          python3 msc/tools/msc.py check
+          python3 msc/tools/mathlib.py check
 
       - uses: actions/setup-node@v4
         with:

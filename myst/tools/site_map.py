@@ -531,8 +531,11 @@ def grouped_toc():
         if stem == layout.FRONT:
             continue
         if stem.endswith("/00-about"):
-            rows += [f"    - file: {layout.myst_rel(stem)[len('myst/'):]}", "      children:"]
+            # An area with no entries yet has no children: an empty list would be null.
+            rows.append(f"    - file: {layout.myst_rel(stem)[len('myst/'):]}")
             continue
+        if rows[-1].startswith("    - file: "):
+            rows.append("      children:")
         if stem in starts:
             group = starts[stem]
             rows += [f"        - title: {json.dumps(group, ensure_ascii=False)}", "          children:"]

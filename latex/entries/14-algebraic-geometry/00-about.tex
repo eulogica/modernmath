@@ -1,0 +1,68 @@
+\section{About this area}\label{sec:about-algebraic-geometry}
+
+This area of ModernMath (Section~\ref{sec:modernmath}) is the area 14-XX of MSC2020, the
+Mathematics Subject Classification. Permanent tags assigned in this area begin
+with O.
+
+Its entries are grouped by the sub-areas of MSC2020 that hold their primary
+codes; the map on the front page (Section~\ref{sec:modernmath}) shows these groups, and
+the \href{https://modernmath.com/msc/14-XX/}{tree of ModernMath} shows the area
+with its sub-areas and subjects. The folders and files of Mathlib on these
+subjects are listed below.
+
+% begin mathlib (msc/tools/mathlib.py)
+\subsection*{Mathlib in this area}
+
+Mathlib, the community library of formalised mathematics for the Lean theorem prover, treats the subjects of this area in the folders and files below, at the commit to which the formal links of ModernMath are pinned (\href{https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52}{\texttt{9a422c5}}). Each is listed under the most specific class of MSC2020 that it fits, and links to its source; each class links to its page in the tree of ModernMath.
+
+{\sloppy
+\begin{itemize}
+\item \href{https://modernmath.com/msc/14-XX/}{\textbf{14-XX}} Algebraic geometry: \href{https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/AlgebraicGeometry}{\nolinkurl{Mathlib/AlgebraicGeometry}}
+\item \href{https://modernmath.com/msc/14Axx/}{\textbf{14Axx}} Foundations of algebraic geometry
+  \begin{itemize}
+  \item \href{https://modernmath.com/msc/14A05/}{\textbf{14A05}} Relevant commutative algebra: \href{https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/RingTheory/Spectrum}{\nolinkurl{Mathlib/RingTheory/Spectrum}}
+  \item \href{https://modernmath.com/msc/14A10/}{\textbf{14A10}} Varieties and morphisms: \href{https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/AlgebraicGeometry/AlgClosed}{\nolinkurl{Mathlib/AlgebraicGeometry/AlgClosed}}
+  \item \href{https://modernmath.com/msc/14A15/}{\textbf{14A15}} Schemes and morphisms: \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/AlgebraicGeometry/Scheme.lean}{\nolinkurl{Mathlib/AlgebraicGeometry/Scheme.lean}}, \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/AlgebraicGeometry/AffineScheme.lean}{\nolinkurl{Mathlib/AlgebraicGeometry/AffineScheme.lean}}, \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/AlgebraicGeometry/Spec.lean}{\nolinkurl{Mathlib/AlgebraicGeometry/Spec.lean}}, \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/AlgebraicGeometry/StructureSheaf.lean}{\nolinkurl{Mathlib/AlgebraicGeometry/StructureSheaf.lean}}, \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/AlgebraicGeometry/GammaSpecAdjunction.lean}{\nolinkurl{Mathlib/AlgebraicGeometry/GammaSpecAdjunction.lean}}, \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/AlgebraicGeometry/Gluing.lean}{\nolinkurl{Mathlib/AlgebraicGeometry/Gluing.lean}}, \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/AlgebraicGeometry/Pullbacks.lean}{\nolinkurl{Mathlib/AlgebraicGeometry/Pullbacks.lean}}, \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/AlgebraicGeometry/OpenImmersion.lean}{\nolinkurl{Mathlib/AlgebraicGeometry/OpenImmersion.lean}}, \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/AlgebraicGeometry/Properties.lean}{\nolinkurl{Mathlib/AlgebraicGeometry/Properties.lean}}, \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/AlgebraicGeometry/Restrict.lean}{\nolinkurl{Mathlib/AlgebraicGeometry/Restrict.lean}}, \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/AlgebraicGeometry/Stalk.lean}{\nolinkurl{Mathlib/AlgebraicGeometry/Stalk.lean}}, \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/AlgebraicGeometry/ResidueField.lean}{\nolinkurl{Mathlib/AlgebraicGeometry/ResidueField.lean}}, \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/AlgebraicGeometry/Noetherian.lean}{\nolinkurl{Mathlib/AlgebraicGeometry/Noetherian.lean}}, \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/AlgebraicGeometry/Artinian.lean}{\nolinkurl{Mathlib/AlgebraicGeometry/Artinian.lean}}, \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/AlgebraicGeometry/AffineSpace.lean}{\nolinkurl{Mathlib/AlgebraicGeometry/AffineSpace.lean}}, \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/AlgebraicGeometry/QuasiAffine.lean}{\nolinkurl{Mathlib/AlgebraicGeometry/QuasiAffine.lean}}, \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/AlgebraicGeometry/Fiber.lean}{\nolinkurl{Mathlib/AlgebraicGeometry/Fiber.lean}}, \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/AlgebraicGeometry/Over.lean}{\nolinkurl{Mathlib/AlgebraicGeometry/Over.lean}}, \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/AlgebraicGeometry/Limits.lean}{\nolinkurl{Mathlib/AlgebraicGeometry/Limits.lean}}, \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/AlgebraicGeometry/FunctionField.lean}{\nolinkurl{Mathlib/AlgebraicGeometry/FunctionField.lean}}, \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/AlgebraicGeometry/Normalization.lean}{\nolinkurl{Mathlib/AlgebraicGeometry/Normalization.lean}}, \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/AlgebraicGeometry/SpreadingOut.lean}{\nolinkurl{Mathlib/AlgebraicGeometry/SpreadingOut.lean}}, \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/AlgebraicGeometry/ValuativeCriterion.lean}{\nolinkurl{Mathlib/AlgebraicGeometry/ValuativeCriterion.lean}}, \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/AlgebraicGeometry/ZariskisMainTheorem.lean}{\nolinkurl{Mathlib/AlgebraicGeometry/ZariskisMainTheorem.lean}}, \href{https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/AlgebraicGeometry/Morphisms}{\nolinkurl{Mathlib/AlgebraicGeometry/Morphisms}}, \href{https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/AlgebraicGeometry/Cover}{\nolinkurl{Mathlib/AlgebraicGeometry/Cover}}, \href{https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/AlgebraicGeometry/IdealSheaf}{\nolinkurl{Mathlib/AlgebraicGeometry/IdealSheaf}}, \href{https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/AlgebraicGeometry/ProjectiveSpectrum}{\nolinkurl{Mathlib/AlgebraicGeometry/ProjectiveSpectrum}}, \href{https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/AlgebraicGeometry/Geometrically}{\nolinkurl{Mathlib/AlgebraicGeometry/Geometrically}}
+  \end{itemize}
+\item \href{https://modernmath.com/msc/14Bxx/}{\textbf{14Bxx}} Local theory in algebraic geometry
+  \begin{itemize}
+  \item \href{https://modernmath.com/msc/14B25/}{\textbf{14B25}} Local structure of morphisms in algebraic geometry: étale, flat, etc.: \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/AlgebraicGeometry/Morphisms/Etale.lean}{\nolinkurl{Mathlib/AlgebraicGeometry/Morphisms/Etale.lean}}, \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/AlgebraicGeometry/Morphisms/Smooth.lean}{\nolinkurl{Mathlib/AlgebraicGeometry/Morphisms/Smooth.lean}}, \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/AlgebraicGeometry/Morphisms/Flat.lean}{\nolinkurl{Mathlib/AlgebraicGeometry/Morphisms/Flat.lean}}, \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/AlgebraicGeometry/Morphisms/FormallyUnramified.lean}{\nolinkurl{Mathlib/AlgebraicGeometry/Morphisms/FormallyUnramified.lean}}
+  \end{itemize}
+\item \href{https://modernmath.com/msc/14Cxx/}{\textbf{14Cxx}} Cycles and subschemes
+  \begin{itemize}
+  \item \href{https://modernmath.com/msc/14C20/}{\textbf{14C20}} Divisors, linear systems, invertible sheaves: \href{https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/AlgebraicGeometry/OrderOfVanishing}{\nolinkurl{Mathlib/AlgebraicGeometry/OrderOfVanishing}}
+  \item \href{https://modernmath.com/msc/14C25/}{\textbf{14C25}} Algebraic cycles: \href{https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/AlgebraicGeometry/AlgebraicCycle}{\nolinkurl{Mathlib/AlgebraicGeometry/AlgebraicCycle}}
+  \end{itemize}
+\item \href{https://modernmath.com/msc/14Exx/}{\textbf{14Exx}} Birational geometry
+  \begin{itemize}
+  \item \href{https://modernmath.com/msc/14E05/}{\textbf{14E05}} Rational and birational maps: \href{https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/AlgebraicGeometry/Birational}{\nolinkurl{Mathlib/AlgebraicGeometry/Birational}}
+  \end{itemize}
+\item \href{https://modernmath.com/msc/14Fxx/}{\textbf{14Fxx}} (Co)homology theory in algebraic geometry
+  \begin{itemize}
+  \item \href{https://modernmath.com/msc/14F06/}{\textbf{14F06}} Sheaves in algebraic geometry: \href{https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/AlgebraicGeometry/Modules}{\nolinkurl{Mathlib/AlgebraicGeometry/Modules}}
+  \item \href{https://modernmath.com/msc/14F20/}{\textbf{14F20}} Étale and other Grothendieck topologies and (co)homologies: \href{https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/AlgebraicGeometry/Sites}{\nolinkurl{Mathlib/AlgebraicGeometry/Sites}}
+  \end{itemize}
+\item \href{https://modernmath.com/msc/14Gxx/}{\textbf{14Gxx}} Arithmetic problems in algebraic geometry; Diophantine geometry
+  \begin{itemize}
+  \item \href{https://modernmath.com/msc/14G45/}{\textbf{14G45}} Perfectoid spaces and mixed characteristic: \href{https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/RingTheory/Perfectoid}{\nolinkurl{Mathlib/RingTheory/Perfectoid}}
+  \end{itemize}
+\item \href{https://modernmath.com/msc/14Hxx/}{\textbf{14Hxx}} Curves in algebraic geometry
+  \begin{itemize}
+  \item \href{https://modernmath.com/msc/14H52/}{\textbf{14H52}} Elliptic curves: \href{https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/AlgebraicGeometry/EllipticCurve}{\nolinkurl{Mathlib/AlgebraicGeometry/EllipticCurve}}
+  \end{itemize}
+\item \href{https://modernmath.com/msc/14Kxx/}{\textbf{14Kxx}} Abelian varieties and schemes
+  \begin{itemize}
+  \item \href{https://modernmath.com/msc/14K05/}{\textbf{14K05}} Algebraic theory of abelian varieties: \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/AlgebraicGeometry/Group/Abelian.lean}{\nolinkurl{Mathlib/AlgebraicGeometry/Group/Abelian.lean}}
+  \end{itemize}
+\item \href{https://modernmath.com/msc/14Lxx/}{\textbf{14Lxx}} Algebraic groups
+  \begin{itemize}
+  \item \href{https://modernmath.com/msc/14L05/}{\textbf{14L05}} Formal groups, \(p\)-divisible groups: \href{https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/RingTheory/FormalGroup}{\nolinkurl{Mathlib/RingTheory/FormalGroup}}
+  \item \href{https://modernmath.com/msc/14L15/}{\textbf{14L15}} Group schemes: \href{https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/AlgebraicGeometry/Group}{\nolinkurl{Mathlib/AlgebraicGeometry/Group}}
+  \end{itemize}
+\item \href{https://modernmath.com/msc/14Mxx/}{\textbf{14Mxx}} Special varieties
+  \begin{itemize}
+  \item \href{https://modernmath.com/msc/14M15/}{\textbf{14M15}} Grassmannians, Schubert varieties, flag manifolds: \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/RingTheory/Grassmannian.lean}{\nolinkurl{Mathlib/RingTheory/Grassmannian.lean}}
+  \end{itemize}
+\end{itemize}
+\par}
+% end mathlib
