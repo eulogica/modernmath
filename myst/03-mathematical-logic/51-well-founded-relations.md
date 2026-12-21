@@ -459,7 +459,7 @@ $(z_m,\dots,z_n)$ is a chain from $y$ to $z$.
 :label: lem-transitive-closure-well-founded
 
 Let $R$ be a relation on a set $X$. The relation $R$ is well-founded if and only if its
-transitive closure $R^{+}$ is well-founded. If $R$ is well-founded, then there is no
+transitive closure $R^{+}$ is well-founded (Lemma 2.1, p. 17 of {cite}`Wirth2004`). If $R$ is well-founded, then there is no
 $x\in X$ with $x\mathrel{R^{+}}x$; in particular, there are no $x,y,z\in X$ with
 $x\mathrel{R}x$, or with $x\mathrel{R}y$ and $y\mathrel{R}x$, or with $x\mathrel{R}y$,
 $y\mathrel{R}z$ and $z\mathrel{R}x$.
