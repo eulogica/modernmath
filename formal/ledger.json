@@ -786,8 +786,7 @@
   "kind": "class",
   "line": 90,
   "labels": [
-   "def:barrelled-space",
-   "def:montel-space"
+   "def:barrelled-space"
   ],
   "sha256": "f6c4d2aedfb272e414053dd70d2f37979fb4618087af0eb58c4df39490e87288",
   "group": 2,
@@ -4819,19 +4818,6 @@
    "lem:join-polish-topologies"
   ],
   "sha256": "b04be8fa6e7d460e2d708cc906adfefb58880b8146228ada4dd9f985a64c5c3d",
-  "group": 2,
-  "review": "Mathlib"
- },
- {
-  "decl": "CompleteSpace",
-  "source": "mathlib",
-  "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
-  "kind": "class",
-  "line": 369,
-  "labels": [
-   "def:frechet-space"
-  ],
-  "sha256": "2218a1ed590899517d90c0d127cfa628ac90f512b32355a2bd9c8bb0bbe5814e",
   "group": 2,
   "review": "Mathlib"
  },
@@ -19664,19 +19650,6 @@
   "review": "Mathlib"
  },
  {
-  "decl": "IsTopologicalAddGroup",
-  "source": "mathlib",
-  "file": "Mathlib/Topology/Algebra/Group/Defs.lean",
-  "kind": "class",
-  "line": 100,
-  "labels": [
-   "def:topological-vector-space"
-  ],
-  "sha256": "2744010c9c11ea7b00eab10e9855614129b0d757e96775266369e3d6b8553350",
-  "group": 2,
-  "review": "Mathlib"
- },
- {
   "decl": "IsTopologicalGroup",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Defs.lean",
@@ -21081,9 +21054,7 @@
   "kind": "class",
   "line": 50,
   "labels": [
-   "def:frechet-space",
-   "def:locally-convex-space",
-   "def:montel-space"
+   "def:locally-convex-space"
   ],
   "sha256": "1f0f15e4395886f53b513bb852572f6767193aa713528c4b84d395945d64954c",
   "group": 2,
@@ -35992,19 +35963,6 @@
   "review": "Mathlib"
  },
  {
-  "decl": "T2Space",
-  "source": "mathlib",
-  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
-  "kind": "class",
-  "line": 83,
-  "labels": [
-   "def:montel-space"
-  ],
-  "sha256": "70fb689e417bc4e9441954c0e94fbfaf6d6bff7498af8ad1d43fcc149894ed4f",
-  "group": 2,
-  "review": "Mathlib"
- },
- {
   "decl": "TopologicalAbelianization",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/TopologicalAbelianization.lean",
@@ -36196,19 +36154,6 @@
    "prop:polish-operations"
   ],
   "sha256": "ce9ae531ac55f035abeae0f44a0578e0953db22d99d57c8de5feac715c76e0dc",
-  "group": 2,
-  "review": "Mathlib"
- },
- {
-  "decl": "TopologicalSpace.MetrizableSpace",
-  "source": "mathlib",
-  "file": "Mathlib/Topology/Metrizable/Basic.lean",
-  "kind": "class",
-  "line": 125,
-  "labels": [
-   "def:frechet-space"
-  ],
-  "sha256": "688b69647d96094f448d8613cccb06c53c1563ca0f31aa497240abbb25e68b2e",
   "group": 2,
   "review": "Mathlib"
  },

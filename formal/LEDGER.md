@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 22 | 22 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 3539 | 92 | 0 | 3631 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 3535 | 92 | 0 | 3627 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -90,7 +90,7 @@ group.
 | `Balanced.neg_mem_iff` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Basic.lean`, line 153 | `prop:balanced-sets` | Mathlib |  |
 | `Balanced.smul` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Basic.lean`, line 137 | `prop:balanced-sets` | Mathlib |  |
 | `Balanced.zero_mem` | Mathlib | lemma | `Mathlib/Analysis/LocallyConvex/BalancedCoreHull.lean`, line 151 | `prop:balanced-sets` | Mathlib |  |
-| `BarrelledSpace` | Mathlib | class | `Mathlib/Analysis/LocallyConvex/Barrelled.lean`, line 90 | `def:barrelled-space`, `def:montel-space` | Mathlib |  |
+| `BarrelledSpace` | Mathlib | class | `Mathlib/Analysis/LocallyConvex/Barrelled.lean`, line 90 | `def:barrelled-space` | Mathlib |  |
 | `BddAbove` | Mathlib | def | `Mathlib/Order/Bounds/Defs.lean`, line 42 | `def:chain-partial-order`, `def:supremum-ordinals` | Mathlib |  |
 | `BorelSpace` | Mathlib | class | `Mathlib/MeasureTheory/Constructions/BorelSpace/Basic.lean`, line 114 | `def:borel-sets` | Mathlib |  |
 | `Bornology.IsVonNBounded` | Mathlib | def | `Mathlib/Analysis/LocallyConvex/Bounded.lean`, line 60 | `def:von-neumann-bounded` | Mathlib |  |
@@ -400,7 +400,6 @@ group.
 | `CompactConvergenceCLM` | Mathlib | abbrev | `Mathlib/Topology/Algebra/Module/Spaces/CompactConvergenceCLM.lean`, line 54 | `def:s-topology` | Mathlib |  |
 | `CompleteLattice` | Mathlib | class | `Mathlib/Order/CompleteLattice/Defs.lean`, line 142 | `def:transfinite-iteration` | Mathlib |  |
 | `CompletePseudometrizable.iInf` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Polish.lean`, line 104 | `lem:join-polish-topologies` | Mathlib |  |
-| `CompleteSpace` | Mathlib | class | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 369 | `def:frechet-space` | Mathlib |  |
 | `CompleteType.isClopen_typesWith` | Mathlib | lemma | `Mathlib/ModelTheory/Topology/Types.lean`, line 57 | `prop:type-space-basis`, `thm:type-space-compact` | Mathlib |  |
 | `CompleteType.isClosed_typesWith` | Mathlib | lemma | `Mathlib/ModelTheory/Topology/Types.lean`, line 54 | `prop:type-space-basis` | Mathlib |  |
 | `CompleteType.isOpen_typesWith` | Mathlib | lemma | `Mathlib/ModelTheory/Topology/Types.lean`, line 51 | `prop:type-space-basis` | Mathlib |  |
@@ -1537,7 +1536,6 @@ group.
 | `IsStationary.isCofinal` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Cofinality/Club.lean`, line 311 | `prop:stationary-basics` | Mathlib |  |
 | `IsStationary.mono` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Cofinality/Club.lean`, line 297 | `prop:stationary-basics` | Mathlib |  |
 | `IsStationary.of_not_isCofinal_compl` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Cofinality/Club.lean`, line 324 | `prop:stationary-basics` | Mathlib |  |
-| `IsTopologicalAddGroup` | Mathlib | class | `Mathlib/Topology/Algebra/Group/Defs.lean`, line 100 | `def:topological-vector-space` | Mathlib |  |
 | `IsTopologicalGroup` | Mathlib | class | `Mathlib/Topology/Algebra/Group/Defs.lean`, line 110 | `def:topological-group` | Mathlib |  |
 | `IsTopologicalGroup.completeSpace_rightUniformSpace_iff_leftUniformSpace` | Mathlib | lemma | `Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean`, line 374 | `def:raikov-weil-complete` | Mathlib |  |
 | `IsTopologicalGroup.continuous_conj` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Basic.lean`, line 195 | `prop:translations`, `thm:identity-neighbourhoods` | Mathlib |  |
@@ -1645,7 +1643,7 @@ group.
 | `Lists.mem` | Mathlib | def | `Mathlib/SetTheory/Lists.lean`, line 263 | `def:hereditarily-finite-list` | Mathlib |  |
 | `Lists.ofList` | Mathlib | def | `Mathlib/SetTheory/Lists.lean`, line 223 | `def:hereditarily-finite-list` | Mathlib |  |
 | `LocallyCompactSpace` | Mathlib | class | `Mathlib/Topology/Defs/Filter.lean`, line 327 | `def:locally-compact-group` | Mathlib |  |
-| `LocallyConvexSpace` | Mathlib | class | `Mathlib/Topology/Algebra/Module/LocallyConvex.lean`, line 50 | `def:frechet-space`, `def:locally-convex-space`, `def:montel-space` | Mathlib |  |
+| `LocallyConvexSpace` | Mathlib | class | `Mathlib/Topology/Algebra/Module/LocallyConvex.lean`, line 50 | `def:locally-convex-space` | Mathlib |  |
 | `LocallyConvexSpace.toPolynormableSpace` | Mathlib | instance | `Mathlib/Analysis/LocallyConvex/AbsConvexOpen.lean`, line 136 | `thm:locally-convex-seminorms` | Mathlib |  |
 | `LowerSemicontinuous` | Mathlib | abbrev | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 292 | `def:barrelled-space` | Mathlib |  |
 | `LowerSemicontinuous.isClosed_preimage` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Basic.lean`, line 237 | `prop:barrels` | Mathlib |  |
@@ -2784,7 +2782,6 @@ group.
 | `SuccOrder.isOpen_iff` | Mathlib | theorem | `Mathlib/Topology/Order/SuccPred.lean`, line 90 | `prop:order-topology-ordinals` | Mathlib |  |
 | `SuccOrder.isOpen_singleton_iff` | Mathlib | theorem | `Mathlib/Topology/Order/SuccPred.lean`, line 50 | `prop:order-topology-ordinals` | Mathlib |  |
 | `Sum.Lex.linearOrder` | Mathlib | instance | `Mathlib/Order/Sum/Order.lean`, line 416 | `def:sum-product-orders` | Mathlib |  |
-| `T2Space` | Mathlib | class | `Mathlib/Topology/Separation/Hausdorff.lean`, line 83 | `def:montel-space` | Mathlib |  |
 | `TopologicalAbelianization` | Mathlib | abbrev | `Mathlib/Topology/Algebra/Group/TopologicalAbelianization.lean`, line 44 | `def:topological-abelianisation` | Mathlib |  |
 | `TopologicalAbelianization.commGroup` | Mathlib | instance | `Mathlib/Topology/Algebra/Group/TopologicalAbelianization.lean`, line 50 | `def:topological-abelianisation` | Mathlib |  |
 | `TopologicalAddGroup.IsSES` | Mathlib | structure | `Mathlib/Topology/Algebra/Group/Extension.lean`, line 38 | `def:short-exact-sequence-topological-groups` | Mathlib |  |
@@ -2800,7 +2797,6 @@ group.
 | `TopologicalSpace.IsCompletelyMetrizableSpace` | Mathlib | class | `Mathlib/Topology/Metrizable/CompletelyMetrizable.lean`, line 159 | `def:polish-space` | Mathlib |  |
 | `TopologicalSpace.IsCompletelyMetrizableSpace.pi_countable` | Mathlib | instance | `Mathlib/Topology/Metrizable/CompletelyMetrizable.lean`, line 225 | `prop:polish-operations` | Mathlib |  |
 | `TopologicalSpace.IsCompletelyMetrizableSpace.sigma` | Mathlib | instance | `Mathlib/Topology/Metrizable/CompletelyMetrizable.lean`, line 231 | `prop:polish-operations` | Mathlib |  |
-| `TopologicalSpace.MetrizableSpace` | Mathlib | class | `Mathlib/Topology/Metrizable/Basic.lean`, line 125 | `def:frechet-space` | Mathlib |  |
 | `TopologicalSpace.PositiveCompacts.locallyCompactSpace_of_group` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Compact.lean`, line 32 | `def:locally-compact-group` | Mathlib |  |
 | `TopologicalSpace.coinduced` | Mathlib | def | `Mathlib/Topology/Defs/Induced.lean`, line 87 | `def:induced-coinduced` | Mathlib |  |
 | `TopologicalSpace.ext` | Mathlib | theorem | `Mathlib/Topology/Basic.lean`, line 61 | `prop:open-closed-sets` | Mathlib |  |

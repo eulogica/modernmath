@@ -525,7 +525,9 @@ and Bhavik Mehta) of the directory `Mathlib/Analysis/Convex`, and
 `LocallyConvex.lean` (by Anatole Dedecker) of the directory
 `Mathlib/Topology/Algebra/Module`; and to the file `SeminormMetric.lean` of
 the directory `TauCeti/Analysis/LocallyConvex` of Tau Ceti, for the metric of
-{prf:ref}`thm-locally-convex-metrizable`. Mathlib expresses convergence with filters
+{prf:ref}`thm-locally-convex-metrizable`. Mathlib has no class of Fréchet spaces
+({prf:ref}`def-frechet-space`): it assumes `LocallyConvexSpace`,
+`CompleteSpace` and `MetrizableSpace` together. Mathlib expresses convergence with filters
 rather than nets. Its Minkowski functional is defined for every set, with the value $0$
 where the infimum is over the empty set, and its results on it are stated for real vector
 spaces, which covers complex ones by restriction of scalars. Its separation statement for

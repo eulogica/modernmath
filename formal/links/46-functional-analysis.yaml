@@ -221,15 +221,16 @@ def:bidual:
 
 
 def:topological-vector-space:
-  - decl: [IsTopologicalAddGroup, ContinuousSMul]
+  - decl: ContinuousSMul
     match: definition
     note: >-
       Mathlib has no class of topological vector spaces: a topological vector
       space over 𝕜 is a 𝕜-module E with a topology and the classes
-      IsTopologicalAddGroup E and ContinuousSMul 𝕜 E, over any topological
-      field 𝕜. Neither class asks for the Hausdorff property. Continuity of
-      negation, part of IsTopologicalAddGroup, follows from that of scalar
-      multiplication.
+      IsTopologicalAddGroup E, of topological additive groups, and
+      ContinuousSMul 𝕜 E, of continuous scalar multiplication, the one linked
+      here, over any topological field 𝕜. Neither class asks for the Hausdorff
+      property. Continuity of negation, part of IsTopologicalAddGroup, follows
+      from that of scalar multiplication.
     checked: 2026-12-21
 
 def:balanced-absorbent:
@@ -417,16 +418,6 @@ thm:locally-convex-metrizable:
       family is separating, and it defines the uniform structure and the
       topology of E, which gives (4) ⇒ (3) and the formula for the metric.
       (1) ⇒ (4) is not covered.
-    checked: 2026-12-21
-
-def:frechet-space:
-  - decl: [LocallyConvexSpace, CompleteSpace, TopologicalSpace.MetrizableSpace]
-    match: definition
-    note: >-
-      Mathlib has no class of Fréchet spaces: it assumes LocallyConvexSpace ℝ E,
-      CompleteSpace E for the uniform structure of the additive group, and
-      MetrizableSpace E, together with the classes of a topological vector
-      space.
     checked: 2026-12-21
 
 ex:locally-convex-spaces:
@@ -856,14 +847,14 @@ prop:s-topology:
     checked: 2026-12-21
 
 def:montel-space:
-  - decl: [MontelSpace, BarrelledSpace, LocallyConvexSpace, T2Space]
+  - decl: MontelSpace
     match: definition
     note: >-
       MontelSpace 𝕜 E is the Heine–Borel property alone: every closed von
       Neumann bounded set is compact. Its docstring notes that the usual
       definition of a Montel space adds BarrelledSpace 𝕜 E; with
-      LocallyConvexSpace and T2Space these classes give the Montel spaces of
-      the statement.
+      LocallyConvexSpace and T2Space as well, these classes give the Montel
+      spaces of the statement.
     checked: 2026-12-21
 
 prop:heine-borel-normed:

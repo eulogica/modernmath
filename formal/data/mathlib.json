@@ -4496,22 +4496,6 @@
    "copyright": "2022 Sébastien Gouëzel",
    "authors": "Sébastien Gouëzel, Justin Palumbo"
   },
-  "CompleteSpace": {
-   "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
-   "module": "Mathlib.Topology.UniformSpace.Cauchy",
-   "line": 369,
-   "end": 371,
-   "start": 366,
-   "kind": "class",
-   "doc": "A complete space is defined here using uniformities. A uniform space\n  is complete if every Cauchy filter converges.",
-   "statement": "class CompleteSpace (α : Type u) [UniformSpace α] : Prop",
-   "code": "/-- A complete space is defined here using uniformities. A uniform space\n  is complete if every Cauchy filter converges. -/\n@[wikidata Q848569]\nclass CompleteSpace (α : Type u) [UniformSpace α] : Prop where\n  /-- In a complete uniform space, every Cauchy filter converges. -/\n  complete : ∀ {f : Filter α}, Cauchy f → ∃ x, f ≤ 𝓝 x",
-   "copyright": "2017 Johannes Hölzl",
-   "authors": "Johannes Hölzl, Mario Carneiro",
-   "wikidata": [
-    "Q848569"
-   ]
-  },
   "CompleteType.isClopen_typesWith": {
    "file": "Mathlib/ModelTheory/Topology/Types.lean",
    "module": "Mathlib.ModelTheory.Topology.Types",
@@ -19324,19 +19308,6 @@
    "code": "theorem IsStationary.of_not_isCofinal_compl (hs : ¬ IsCofinal sᶜ) : IsStationary s := by\n  intro t ht\n  obtain ⟨a, ha⟩ := not_isCofinal_iff.1 hs\n  obtain ⟨b, hb, hb'⟩ := ht.isCofinal a\n  refine ⟨b, ?_, hb⟩\n  contrapose! ha\n  exact ⟨b, ha, hb'⟩",
    "copyright": "2026 Violeta Hernández Palacios",
    "authors": "Violeta Hernández Palacios"
-  },
-  "IsTopologicalAddGroup": {
-   "file": "Mathlib/Topology/Algebra/Group/Defs.lean",
-   "module": "Mathlib.Topology.Algebra.Group.Defs",
-   "line": 100,
-   "end": 116,
-   "start": 94,
-   "kind": "class",
-   "doc": "A topological (additive) group is a group in which the addition and negation operations are\ncontinuous.\n\nWhen you declare an instance that does not already have a `UniformSpace` instance,\nyou should also provide an instance of `UniformSpace` and `IsUniformAddGroup` using\n`IsTopologicalAddGroup.rightUniformSpace` and `isUniformAddGroup_of_addCommGroup`.",
-   "statement": "class IsTopologicalAddGroup (G : Type u) [TopologicalSpace G] [AddGroup G] : Prop\n    extends ContinuousAdd G, ContinuousNeg G\n\n/-- A topological group is a group in which the multiplication and inversion operations are\ncontinuous.\n\nWhen you declare an instance that does not already have a `UniformSpace` instance,\nyou should also provide an instance of `UniformSpace` and `IsUniformGroup` using\n`IsTopologicalGroup.rightUniformSpace` and `isUniformGroup_of_commGroup`. -/\n@[to_additive]\nclass IsTopologicalGroup (G : Type*) [TopologicalSpace G] [Group G] : Prop\n    extends ContinuousMul G, ContinuousInv G\n\n/-- A typeclass saying that `p : G × G ↦ p.1 - p.2` is a continuous function. This property\nautomatically holds for topological additive groups but it also holds, e.g., for `ℝ≥0`. -/\nclass ContinuousSub (G : Type*) [TopologicalSpace G] [Sub G] : Prop",
-   "code": "/-- A topological (additive) group is a group in which the addition and negation operations are\ncontinuous.\n\nWhen you declare an instance that does not already have a `UniformSpace` instance,\nyou should also provide an instance of `UniformSpace` and `IsUniformAddGroup` using\n`IsTopologicalAddGroup.rightUniformSpace` and `isUniformAddGroup_of_addCommGroup`. -/\nclass IsTopologicalAddGroup (G : Type u) [TopologicalSpace G] [AddGroup G] : Prop\n    extends ContinuousAdd G, ContinuousNeg G\n\n/-- A topological group is a group in which the multiplication and inversion operations are\ncontinuous.\n\nWhen you declare an instance that does not already have a `UniformSpace` instance,\nyou should also provide an instance of `UniformSpace` and `IsUniformGroup` using\n`IsTopologicalGroup.rightUniformSpace` and `isUniformGroup_of_commGroup`. -/\n@[to_additive]\nclass IsTopologicalGroup (G : Type*) [TopologicalSpace G] [Group G] : Prop\n    extends ContinuousMul G, ContinuousInv G\n\n/-- A typeclass saying that `p : G × G ↦ p.1 - p.2` is a continuous function. This property\nautomatically holds for topological additive groups but it also holds, e.g., for `ℝ≥0`. -/\nclass ContinuousSub (G : Type*) [TopologicalSpace G] [Sub G] : Prop where\n  continuous_sub : Continuous fun p : G × G => p.1 - p.2",
-   "copyright": "2017 Johannes Hölzl",
-   "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
   },
   "IsTopologicalGroup": {
    "file": "Mathlib/Topology/Algebra/Group/Defs.lean",
@@ -35560,19 +35531,6 @@
    "copyright": "2021 Yaël Dillies",
    "authors": "Yaël Dillies"
   },
-  "T2Space": {
-   "file": "Mathlib/Topology/Separation/Hausdorff.lean",
-   "module": "Mathlib.Topology.Separation.Hausdorff",
-   "line": 83,
-   "end": 85,
-   "start": 79,
-   "kind": "class",
-   "doc": "A T₂ space, also known as a Hausdorff space, is one in which for every\n  `x ≠ y` there exists disjoint open sets around `x` and `y`. This is\n  the most widely used of the separation axioms.",
-   "statement": "class T2Space (X : Type u) [TopologicalSpace X] : Prop",
-   "code": "/-- A T₂ space, also known as a Hausdorff space, is one in which for every\n  `x ≠ y` there exists disjoint open sets around `x` and `y`. This is\n  the most widely used of the separation axioms. -/\n@[mk_iff]\nclass T2Space (X : Type u) [TopologicalSpace X] : Prop where\n  /-- Every two points in a Hausdorff space admit disjoint open neighbourhoods. -/\n  t2 : Pairwise fun x y => ∃ u v : Set X, IsOpen u ∧ IsOpen v ∧ x ∈ u ∧ y ∈ v ∧ Disjoint u v",
-   "copyright": "2017 Johannes Hölzl",
-   "authors": "Johannes Hölzl, Mario Carneiro"
-  },
   "TopologicalAbelianization": {
    "file": "Mathlib/Topology/Algebra/Group/TopologicalAbelianization.lean",
    "module": "Mathlib.Topology.Algebra.Group.TopologicalAbelianization",
@@ -35770,19 +35728,6 @@
    "code": "/-- A disjoint union of completely metrizable spaces is completely metrizable. -/\ninstance sigma {ι : Type*} {X : ι → Type*} [∀ n, TopologicalSpace (X n)]\n    [∀ n, IsCompletelyMetrizableSpace (X n)] : IsCompletelyMetrizableSpace (Σ n, X n) :=\n  letI := fun n ↦ upgradeIsCompletelyMetrizable (X n)\n  letI : MetricSpace (Σ n, X n) := Metric.Sigma.metricSpace\n  haveI : CompleteSpace (Σ n, X n) := Metric.Sigma.completeSpace\n  inferInstance",
    "copyright": "2025 Etienne Marion",
    "authors": "Etienne Marion"
-  },
-  "TopologicalSpace.MetrizableSpace": {
-   "file": "Mathlib/Topology/Metrizable/Basic.lean",
-   "module": "Mathlib.Topology.Metrizable.Basic",
-   "line": 125,
-   "end": 133,
-   "start": 117,
-   "kind": "class",
-   "doc": "A topological space is metrizable if there exists a metric space structure compatible with the\ntopology. To minimize imports, we implement this class in terms of the existence of a\ncountably generated uniformity inducing the topology, which is mathematically\nequivalent.\nTo endow such a space with a compatible uniformity, use\n`letI : UniformSpace X := TopologicalSpace.pseudoMetrizableSpaceUniformity X`.\nTo endow such a space with a compatible distance, use\n`letI : MetricSpace X := TopologicalSpace.metrizableSpaceMetric X`.",
-   "statement": "class MetrizableSpace (X : Type*) [t : TopologicalSpace X] : Prop extends\n    PseudoMetrizableSpace X, T0Space X\n\n-- See note [lower instance priority]\nattribute [instance 100] MetrizableSpace.toT0Space\nattribute [instance 100] MetrizableSpace.toPseudoMetrizableSpace\n\ninstance (priority := 100) PseudoMetrizableSpace.toMetrizableSpace\n    [T0Space X] [h : PseudoMetrizableSpace X] : MetrizableSpace X",
-   "code": "/-- A topological space is metrizable if there exists a metric space structure compatible with the\ntopology. To minimize imports, we implement this class in terms of the existence of a\ncountably generated uniformity inducing the topology, which is mathematically\nequivalent.\nTo endow such a space with a compatible uniformity, use\n`letI : UniformSpace X := TopologicalSpace.pseudoMetrizableSpaceUniformity X`.\nTo endow such a space with a compatible distance, use\n`letI : MetricSpace X := TopologicalSpace.metrizableSpaceMetric X`. -/\nclass MetrizableSpace (X : Type*) [t : TopologicalSpace X] : Prop extends\n    PseudoMetrizableSpace X, T0Space X\n\n-- See note [lower instance priority]\nattribute [instance 100] MetrizableSpace.toT0Space\nattribute [instance 100] MetrizableSpace.toPseudoMetrizableSpace\n\ninstance (priority := 100) PseudoMetrizableSpace.toMetrizableSpace\n    [T0Space X] [h : PseudoMetrizableSpace X] : MetrizableSpace X where",
-   "copyright": "2021 Yury Kudryashov",
-   "authors": "Yury Kudryashov"
   },
   "TopologicalSpace.PositiveCompacts.locallyCompactSpace_of_group": {
    "file": "Mathlib/Topology/Algebra/Group/Compact.lean",
