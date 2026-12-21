@@ -111,6 +111,13 @@ TOPIC = {
 # Every area of ModernMath is a core area of Tau Ceti (algebra, analysis, topology, logic,
 # ...), so every roadmap says core = true.
 
+# The name of a sub-area's roadmap where its MSC2020 title would give it the name of an
+# entry's roadmap. Tau Ceti's ids are unique over all its roadmaps (roadmap_ids.py), so
+# the entry keeps its name, and the sub-area takes one that says what MSC2020 puts under
+# it and that TauCetiRoadmap does not use. TopologicalFieldTheory would read as a
+# topological quantum field theory.
+NAME = {"12Jxx": "TopologicalFieldsAndValuations", "30Fxx": "RiemannSurfaceTheory"}
+
 SUPPLIERS = {"mathlib": "Mathlib", "tauceti": "Tau Ceti"}
 SUPPLIED = ("same", "general", "definition")
 # The axioms a declaration of Mathlib or Tau Ceti may rest on (#print axioms); any other,
@@ -157,6 +164,12 @@ def default_name(title):
     """The name of the roadmap of a sub-area: its MSC2020 title up to the first comma,
     semicolon or parenthesis, in CamelCase (SetTheory; SelfadjointOperatorAlgebras)."""
     return camel(re.split(r"[,;(]", title)[0])
+
+
+def subarea_name(code, title):
+    """The name of the roadmap of the sub-area code, whose MSC2020 title is title: its
+    name in NAME, or else default_name(title)."""
+    return NAME.get(code) or default_name(title)
 
 
 def heading(it, prefix=None):
@@ -1848,8 +1861,8 @@ def run(a, ap):
     groups = {code: [s for s in entries if s in exported]
               for code, (_, entries) in lib.strands.items()
               if any(s in exported for s in entries)}
-    names = {code: a.name if code == a.subarea and a.name else default_name(lib.strands[code][0])
-             for code in groups}
+    names = {code: a.name if code == a.subarea and a.name
+             else subarea_name(code, lib.strands[code][0]) for code in groups}
     for code, name in names.items():
         if code not in TOPIC:
             ap.error(f"{code} has no arXiv topic in TOPIC; add one")

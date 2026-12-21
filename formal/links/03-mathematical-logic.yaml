@@ -1859,9 +1859,9 @@ def:ultrahomogeneous-structure:
     match: definition
     note: >-
       IsUltrahomogeneous L M is the first form of the definition, with embeddings of
-      finitely generated substructures into M. IsFraisseLimit K M assumes, as the entry
-      does, that M is countable and that L has countably many function symbols.
-    checked: 2026-12-17
+      finitely generated substructures into M. IsFraisseLimit K M assumes M is countable
+      and, unlike the definition in the entry, that L has countably many function symbols.
+    checked: 2026-12-18
 
 prop:ultrahomogeneous-extension:
   - decl: [FirstOrder.Language.IsUltrahomogeneous.extend_embedding, FirstOrder.Language.isUltrahomogeneous_iff_IsExtensionPair]
@@ -1880,22 +1880,24 @@ thm:fraisse-necessity:
 
 thm:fraisse-uniqueness:
   - decl: [FirstOrder.Language.IsFraisseLimit.isExtensionPair, FirstOrder.Language.equiv_between_cg, FirstOrder.Language.Structure.cg_of_countable, FirstOrder.Language.IsFraisseLimit.nonempty_equiv]
-    match: same
+    match: partial
     note: >-
-      Item (1) is isExtensionPair and item (3) is nonempty_equiv. Item (2) is
-      equiv_between_cg applied to (1) for (M, N) and for (N, M), with cg_of_countable;
-      Mathlib uses it in this way in the proof of nonempty_equiv.
-    checked: 2026-12-17
+      Under the additional hypothesis that L has countably many function symbols, item (1)
+      is isExtensionPair and item (3) is nonempty_equiv. Item (2) is equiv_between_cg applied
+      to (1) for (M, N) and for (N, M), with cg_of_countable. The statement in the entry
+      allows an arbitrary language.
+    checked: 2026-12-18
 
 thm:fraisse-theorem:
   - decl: [FirstOrder.Language.IsFraisseLimit.isFraisse, FirstOrder.Language.IsFraisseLimit.nonempty_equiv]
     match: partial
     note: >-
       Mathlib proves that a class with a Fraïssé limit is a Fraïssé class and that two
-      Fraïssé limits of a class are isomorphic. The existence of a Fraïssé limit for
-      every Fraïssé class is not in Mathlib at this commit; the file Fraisse.lean lists
-      it as a task.
-    checked: 2026-12-17
+      Fraïssé limits of a class are isomorphic, under the additional assumption that L
+      has countably many function symbols. The arbitrary-language existence theorem for
+      Fraïssé classes of countable structures is not in Mathlib at this commit; the file
+      Fraisse.lean lists existence even under its narrower hypothesis as a task.
+    checked: 2026-12-18
 
 prop:fraisse-finite-sets:
   - decl: [FirstOrder.Language.empty.isFraisseLimit_of_countable_infinite, FirstOrder.Language.empty.isFraisse_finite]
@@ -4088,9 +4090,8 @@ rem:inaccessible-existence:
     match: related
     note: >-
       The cardinality of the type of all ordinals of a universe, as a cardinal of a higher universe, is
-      inaccessible. So, as the
-      docstring notes, the foundations of Lean prove the existence of such cardinals.
-    checked: 2026-12-17
+      inaccessible. This asserts existence in Lean's foundations, not in ZFC.
+    checked: 2026-12-18
 
 thm:koenig-cofinality:
   - decl: [Cardinal.lt_power_cof_ord, Cardinal.lt_cof_ord_power]
@@ -4563,13 +4564,13 @@ def:extensional-equivalence:
 
 prop:pre-set-equivalence:
   - decl: [PSet.Equiv.refl, PSet.Equiv.symm, PSet.Equiv.trans, PSet.equiv_iff_mem, PSet.Mem.congr_left, PSet.Mem.congr_right, PSet.mem_wf]
-    match: partial
+    match: related
     note: >-
-      In the order of the statements, for the pre-sets of Mathlib, that is, for a universe of types in the
-      place of the inaccessible cardinal of the entry. The statement for an arbitrary inaccessible
-      cardinal is not in Mathlib. Mathlib proves the items by induction on pre-sets; the entry deduces
-      them from the function to V_kappa, which is not in Mathlib.
-    checked: 2026-12-17
+      The analogue in Lean's type theory: the same items, in the order of the statements, for the pre-sets
+      of Mathlib over a universe of types, where no inaccessible cardinal of ZFC is involved. The
+      statement for an arbitrary inaccessible cardinal is not in Mathlib. Mathlib proves the items by
+      induction on pre-sets; the entry deduces them from the function to V_kappa, which is not in Mathlib.
+    checked: 2026-12-18
 
 def:zfc-set-model:
   - decl: [ZFSet, ZFSet.mk, ZFSet.eq, ZFSet.mk_mem_iff]
@@ -4580,24 +4581,26 @@ def:zfc-set-model:
     checked: 2026-12-17
 
 thm:zfc-axioms-model:
-  - decl: [ZFSet.ext, ZFSet.coeEquiv, ZFSet.mem_sep, ZFSet.mem_image, ZFSet.notMem_empty, ZFSet.mem_pair, ZFSet.mem_sUnion, ZFSet.mem_powerset, ZFSet.omega_zero, ZFSet.omega_succ, ZFSet.regularity, ZFSet.choice, ZFSet.choice_isFunc, ZFSet.choice_cmem]
-    match: partial
+  - decl: [ZFSet.ext, ZFSet.coeEquiv, Cardinal.small_iff_lift_mk_lt_univ, ZFSet.mem_sep, ZFSet.mem_image, ZFSet.notMem_empty, ZFSet.mem_pair, ZFSet.mem_sUnion, ZFSet.mem_powerset, ZFSet.omega_zero, ZFSet.omega_succ, ZFSet.regularity, ZFSet.choice, ZFSet.choice_isFunc, ZFSet.choice_cmem]
+    match: related
     note: >-
-      All items, in the order of the statements, for the model ZFSet, that is, for a universe of types in
-      the place of the inaccessible cardinal of the entry. The statement for an arbitrary inaccessible
-      cardinal is not in Mathlib. For (2) see ZFSet.coeEquiv, a bijection between ZFSet and the small
-      subsets of ZFSet. In (4) the instance ZFSet.Definable is supplied for every function by
+      The analogue in Lean's type theory: all items, in the order of the statements, for the model ZFSet
+      of a universe of types, where no inaccessible cardinal of ZFC is involved. The statement for an
+      arbitrary inaccessible cardinal is not in Mathlib. For (2) see ZFSet.coeEquiv, a bijection between
+      ZFSet and the small subsets of ZFSet, and Cardinal.small_iff_lift_mk_lt_univ, which expresses
+      smallness by a cardinal bound. In (4) the instance ZFSet.Definable is supplied for every function by
       Classical.allZFSetDefinable. In (8) the value of the choice function is expressed with the function
       values ZFClass.fval for classes.
-    checked: 2026-12-17
+    checked: 2026-12-18
 
 rem:zfset-mathlib:
   - decl: Cardinal.IsInaccessible.univ
     match: related
     note: >-
       Cardinal.univ, the cardinality of the type of all ordinals of a universe as a cardinal of a higher
-      universe, is inaccessible.
-    checked: 2026-12-17
+      universe, is inaccessible in Lean's foundations. This does not formalise the conditional
+      set-theoretic interpretation of the pre-set quotient or the Grothendieck-universe characterisation.
+    checked: 2026-12-18
 
 def:class-of-sets:
   - decl: [ZFClass, ZFClass.CMem, ZFClass.cmem_univ, ZFClass.sUnion, ZFClass.sInter, ZFClass.powerset]
@@ -4610,13 +4613,13 @@ def:class-of-sets:
 
 thm:classes-over-v-kappa:
   - decl: [ZFSet.coeEquiv, ZFClass.cmem_univ, ZFClass.univ_notCMem_univ, ZFSet.mem_irrefl, ZFSet.isOrdinal_notCMem_univ, ZFClass.coe_sUnion, ZFClass.coe_powerset, ZFClass.coe_sInter, ZFClass.sInter_empty, ZFClass.eq_univ_of_powerset_subset]
-    match: partial
+    match: related
     note: >-
-      In the order of the statements, for the classes over the model ZFSet, that is, for a universe of
-      types in the place of the inaccessible cardinal of the entry. The statement for V_kappa with an
-      arbitrary inaccessible cardinal kappa is not in Mathlib, and neither is the equality of the class of
-      the ordinals in V_kappa with kappa.
-    checked: 2026-12-17
+      The analogue in Lean's type theory: the items, in the order of the statements, for the classes over
+      the model ZFSet of a universe of types, where no inaccessible cardinal of ZFC is involved. The
+      statement for V_kappa with an arbitrary inaccessible cardinal kappa is not in Mathlib, and neither
+      is the equality of the class of the ordinals in V_kappa with kappa.
+    checked: 2026-12-18
 
 def:hereditarily-finite-list:
   - decl: [Lists, Lists.ofList, Lists.instSetoidLists, Lists.mem, Finsets]

@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 22 | 22 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 3497 | 81 | 0 | 3578 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 3498 | 81 | 0 | 3579 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -371,6 +371,7 @@ group.
 | `Cardinal.prod_eq_zero` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Defs.lean`, line 453 | `prop:cardinal-operations-laws` | Mathlib |  |
 | `Cardinal.prod_le_prod` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Order.lean`, line 566 | `prop:cardinal-operations-laws` | Mathlib |  |
 | `Cardinal.range_aleph` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Aleph.lean`, line 507 | `prop:aleph-numbers` | Mathlib |  |
+| `Cardinal.small_iff_lift_mk_lt_univ` | Mathlib | theorem | `Mathlib/SetTheory/Ordinal/Univ.lean`, line 174 | `thm:zfc-axioms-model` | Mathlib |  |
 | `Cardinal.succ_aleph` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Aleph.lean`, line 446 | `def:aleph-numbers` | Mathlib |  |
 | `Cardinal.succ_aleph0` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Aleph.lean`, line 520 | `prop:aleph-numbers` | Mathlib |  |
 | `Cardinal.succ_natCast` | Mathlib | lemma | `Mathlib/SetTheory/Cardinal/Basic.lean`, line 266 | `prop:finite-cardinals` | Mathlib |  |
