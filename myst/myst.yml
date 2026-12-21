@@ -33,15 +33,33 @@ project:
     - file: 03-mathematical-logic/index.md
       children:
         - pattern: 03-mathematical-logic/[0-9]*.md
+    - file: 05-combinatorics/index.md
+      children:
+        - pattern: 05-combinatorics/[0-9]*.md
     - file: 06-order/index.md
       children:
         - pattern: 06-order/[0-9]*.md
+    - file: 11-number-theory/index.md
+      children:
+        - pattern: 11-number-theory/[0-9]*.md
     - file: 12-field-theory/index.md
       children:
         - pattern: 12-field-theory/[0-9]*.md
+    - file: 13-commutative-algebra/index.md
+      children:
+        - pattern: 13-commutative-algebra/[0-9]*.md
+    - file: 14-algebraic-geometry/index.md
+      children:
+        - pattern: 14-algebraic-geometry/[0-9]*.md
+    - file: 15-linear-algebra/index.md
+      children:
+        - pattern: 15-linear-algebra/[0-9]*.md
     - file: 16-associative-rings/index.md
       children:
         - pattern: 16-associative-rings/[0-9]*.md
+    - file: 17-nonassociative-rings/index.md
+      children:
+        - pattern: 17-nonassociative-rings/[0-9]*.md
     - file: 18-category-theory/index.md
       children:
         - pattern: 18-category-theory/[0-9]*.md
@@ -51,18 +69,102 @@ project:
     - file: 22-topological-groups/index.md
       children:
         - pattern: 22-topological-groups/[0-9]*.md
+    - file: 26-real-functions/index.md
+      children:
+        - pattern: 26-real-functions/[0-9]*.md
+    - file: 28-measure-and-integration/index.md
+      children:
+        - pattern: 28-measure-and-integration/[0-9]*.md
     - file: 30-complex-variable/index.md
       children:
         - pattern: 30-complex-variable/[0-9]*.md
+    - file: 31-potential-theory/index.md
+      children:
+        - pattern: 31-potential-theory/[0-9]*.md
+    - file: 32-several-complex-variables/index.md
+      children:
+        - pattern: 32-several-complex-variables/[0-9]*.md
+    - file: 33-special-functions/index.md
+      children:
+        - pattern: 33-special-functions/[0-9]*.md
+    - file: 34-ordinary-differential-equations/index.md
+      children:
+        - pattern: 34-ordinary-differential-equations/[0-9]*.md
+    - file: 35-partial-differential-equations/index.md
+      children:
+        - pattern: 35-partial-differential-equations/[0-9]*.md
     - file: 37-dynamical-systems/index.md
       children:
         - pattern: 37-dynamical-systems/[0-9]*.md
+    - file: 39-difference-and-functional-equations/index.md
+      children:
+        - pattern: 39-difference-and-functional-equations/[0-9]*.md
+    - file: 40-sequences-series-summability/index.md
+      children:
+        - pattern: 40-sequences-series-summability/[0-9]*.md
+    - file: 41-approximations-and-expansions/index.md
+      children:
+        - pattern: 41-approximations-and-expansions/[0-9]*.md
+    - file: 42-harmonic-analysis/index.md
+      children:
+        - pattern: 42-harmonic-analysis/[0-9]*.md
+    - file: 43-abstract-harmonic-analysis/index.md
+      children:
+        - pattern: 43-abstract-harmonic-analysis/[0-9]*.md
+    - file: 44-integral-transforms/index.md
+      children:
+        - pattern: 44-integral-transforms/[0-9]*.md
     - file: 46-functional-analysis/index.md
       children:
         - pattern: 46-functional-analysis/[0-9]*.md
+    - file: 47-operator-theory/index.md
+      children:
+        - pattern: 47-operator-theory/[0-9]*.md
+    - file: 49-calculus-of-variations/index.md
+      children:
+        - pattern: 49-calculus-of-variations/[0-9]*.md
+    - file: 51-geometry/index.md
+      children:
+        - pattern: 51-geometry/[0-9]*.md
+    - file: 52-convex-and-discrete-geometry/index.md
+      children:
+        - pattern: 52-convex-and-discrete-geometry/[0-9]*.md
+    - file: 53-differential-geometry/index.md
+      children:
+        - pattern: 53-differential-geometry/[0-9]*.md
     - file: 54-general-topology/index.md
       children:
         - pattern: 54-general-topology/[0-9]*.md
+    - file: 55-algebraic-topology/index.md
+      children:
+        - pattern: 55-algebraic-topology/[0-9]*.md
+    - file: 57-manifolds-and-cell-complexes/index.md
+      children:
+        - pattern: 57-manifolds-and-cell-complexes/[0-9]*.md
+    - file: 58-global-analysis/index.md
+      children:
+        - pattern: 58-global-analysis/[0-9]*.md
+    - file: 60-probability/index.md
+      children:
+        - pattern: 60-probability/[0-9]*.md
+    - file: 62-statistics/index.md
+      children:
+        - pattern: 62-statistics/[0-9]*.md
+    - file: 65-numerical-analysis/index.md
+      children:
+        - pattern: 65-numerical-analysis/[0-9]*.md
+    - file: 68-computer-science/index.md
+      children:
+        - pattern: 68-computer-science/[0-9]*.md
+    - file: 90-operations-research/index.md
+      children:
+        - pattern: 90-operations-research/[0-9]*.md
+    - file: 91-game-theory-economics/index.md
+      children:
+        - pattern: 91-game-theory-economics/[0-9]*.md
+    - file: 94-information-and-communication-theory/index.md
+      children:
+        - pattern: 94-information-and-communication-theory/[0-9]*.md
   exclude:
     - bibliography.md
 site:

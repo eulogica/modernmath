@@ -16,7 +16,8 @@ finite-dimensional subspace of a normed space is closed
 
 \begin{proof}
 \uses{def:equivalent-norms}
-Fix a basis $x_1,\dots,x_n$ of $X$ and let
+If $X=\{0\}$, the assertions are immediate. Otherwise fix a basis
+$x_1,\dots,x_n$ of $X$, with $n\geq1$, and let
 $T(a_1,\dots,a_n)=\sum_ia_ix_i$, from $\mathbb{F}^n$ with the Euclidean norm
 onto $X$. The Cauchy--Schwarz inequality gives $\|Tu\|\leq C\|u\|_2$. The
 function $u\mapsto\|Tu\|$ is continuous and does not vanish on the compact
@@ -58,7 +59,7 @@ finite-dimensional \cite[Theorem~6.5]{Brezis2011},
 If $E$ is finite-dimensional, its norm is equivalent to a Euclidean norm by
 Theorem~\ref{thm:finite-dimensional-norms}, and closed bounded sets are
 compact. If $E$ is infinite-dimensional, choose finite-dimensional subspaces
-$E_1\subsetneq E_2\subsetneq\cdots$; they are closed, so
+$\{0\}=E_0\subsetneq E_1\subsetneq E_2\subsetneq\cdots$; they are closed, so
 Lemma~\ref{lem:riesz-lemma} gives unit vectors $u_n\in E_n$ with
 $\operatorname{dist}(u_n,E_{n-1})\geq1/2$. Then $\|u_n-u_m\|\geq1/2$ for
 $m<n$, and $(u_n)$ has no convergent subsequence
