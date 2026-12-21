@@ -374,6 +374,45 @@
   }
  },
  {
+  "decl": "AbsConvex",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/AbsConvex.lean",
+  "kind": "def",
+  "line": 54,
+  "labels": [
+   "def:balanced-absorbent"
+  ],
+  "sha256": "f021dd66f1f751e9227a52b4c114c82c1f416f0d9827aef7e3ef0084fe63d3de",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Absorbent",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bornology/Absorbs.lean",
+  "kind": "def",
+  "line": 59,
+  "labels": [
+   "def:balanced-absorbent"
+  ],
+  "sha256": "e70c0a01449bafe8a5b86504f3412501f30aae4a71ad7d9388ff56db34a50d9b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Absorbs",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bornology/Absorbs.lean",
+  "kind": "def",
+  "line": 55,
+  "labels": [
+   "def:balanced-absorbent"
+  ],
+  "sha256": "347a6df9e034b0a98e9e727c207e89c5de56d44a71a6fbd7df779d606aaa6b28",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Acc.cutExpand",
   "source": "mathlib",
   "file": "Mathlib/Logic/Hydra.lean",
@@ -584,12 +623,26 @@
   "review": "Mathlib"
  },
  {
+  "decl": "BaireSpace.instBarrelledSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Barrelled.lean",
+  "kind": "instance",
+  "line": 122,
+  "labels": [
+   "thm:baire-barrelled"
+  ],
+  "sha256": "3078bdb7c0c1732d34d1499c4a23432ef9df41916084bbc707f84f6a37b95ab1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "BaireSpace.of_completelyPseudoMetrizable",
   "source": "mathlib",
   "file": "Mathlib/Topology/Baire/CompleteMetrizable.lean",
   "kind": "instance",
   "line": 30,
   "labels": [
+   "thm:baire-barrelled",
    "thm:baire-category"
   ],
   "sha256": "f3716a508499008ec497fccf5f5b8d00b73c63e1f25ef95f69c6307751a3b5f3",
@@ -606,6 +659,137 @@
    "thm:baire-locally-compact"
   ],
   "sha256": "054e1910d92aca29f08644c64ef30ecb1aa86662a0e22d97311b41c8af4361f1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Balanced",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Basic.lean",
+  "kind": "def",
+  "line": 68,
+  "labels": [
+   "def:balanced-absorbent"
+  ],
+  "sha256": "14f20b6707e043da3cd05caf15e827bb58965737b21d18a0e1e84a3c89bc31dd",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Balanced.add",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Basic.lean",
+  "kind": "theorem",
+  "line": 160,
+  "labels": [
+   "prop:balanced-sets"
+  ],
+  "sha256": "4f9d008f3c1e2530f09ec424eacb5bfc9dcac7f41390975bec229acc5c2ffe60",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Balanced.closure",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Basic.lean",
+  "kind": "theorem",
+  "line": 129,
+  "labels": [
+   "prop:balanced-sets"
+  ],
+  "sha256": "c8a301627f04789994cc7e657cf93b81daa61279891762b0173b78682740ec11",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Balanced.image",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Basic.lean",
+  "kind": "theorem",
+  "line": 169,
+  "labels": [
+   "prop:balanced-sets"
+  ],
+  "sha256": "65bd1249fe904c6f46f5c310124695e40cfdd2a908c723af7f0da24c824dc90a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Balanced.interior",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Basic.lean",
+  "kind": "theorem",
+  "line": 270,
+  "labels": [
+   "prop:balanced-sets"
+  ],
+  "sha256": "b5e73135fbb857a1b24a540d188ee5d1a375f0001e415bbe6eeff6fa35fc160d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Balanced.mulActionHom_preimage",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Basic.lean",
+  "kind": "theorem",
+  "line": 120,
+  "labels": [
+   "prop:balanced-sets"
+  ],
+  "sha256": "3e65535da5709d3d24cbfc55c03a71d886025f0fab31ca8257d2613b695c84a7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Balanced.neg_mem_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Basic.lean",
+  "kind": "theorem",
+  "line": 153,
+  "labels": [
+   "prop:balanced-sets"
+  ],
+  "sha256": "c1616fd99009f27591947a6abd1244f7e4fa12cdc57cb7aae5a9d0578c1909b9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Balanced.smul",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Basic.lean",
+  "kind": "theorem",
+  "line": 137,
+  "labels": [
+   "prop:balanced-sets"
+  ],
+  "sha256": "eaafeaf42c4aac6d1a52acd33e549dc210968b683cd031c5d99815ffe46b4e16",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Balanced.zero_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/BalancedCoreHull.lean",
+  "kind": "lemma",
+  "line": 151,
+  "labels": [
+   "prop:balanced-sets"
+  ],
+  "sha256": "4d8ec81b7485cf11826697e7a343a4720d7d17e6691995040284053c7efde059",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BarrelledSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Barrelled.lean",
+  "kind": "class",
+  "line": 90,
+  "labels": [
+   "def:barrelled-space",
+   "def:montel-space"
+  ],
+  "sha256": "f6c4d2aedfb272e414053dd70d2f37979fb4618087af0eb58c4df39490e87288",
   "group": 2,
   "review": "Mathlib"
  },
@@ -633,6 +817,151 @@
    "def:borel-sets"
   ],
   "sha256": "4249d0fd3160f191501f2ce4ae6aaed2c32c9cd1d691d6367c22852e6a737880",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bornology.IsVonNBounded",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Bounded.lean",
+  "kind": "def",
+  "line": 60,
+  "labels": [
+   "def:von-neumann-bounded"
+  ],
+  "sha256": "25da9ea1c1c83ebbc13cca9ec127485715a5abb6b86bba97ad23f48954e14f42",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bornology.IsVonNBounded.add",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Bounded.lean",
+  "kind": "theorem",
+  "line": 123,
+  "labels": [
+   "prop:bounded-sets"
+  ],
+  "sha256": "5cd1c73e9eb4af858d67114ccc3c40c7a5dc995564849248bc22751beaa0d89a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bornology.IsVonNBounded.closure",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Bounded.lean",
+  "kind": "theorem",
+  "line": 267,
+  "labels": [
+   "prop:bounded-closure"
+  ],
+  "sha256": "b6c38ed5cd4235a9d3f22acb58a09658b40610c9cc92c8751e06d6b7d1977b97",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bornology.IsVonNBounded.image",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Bounded.lean",
+  "kind": "theorem",
+  "line": 194,
+  "labels": [
+   "prop:bounded-continuity",
+   "prop:bounded-sets"
+  ],
+  "sha256": "8fcf5b6aa0496ab832113336c2b549180b9329f04cc2e7b3d813772f1fa00c53",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bornology.IsVonNBounded.neg",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Bounded.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "prop:bounded-sets"
+  ],
+  "sha256": "02759b38c5ba5986269b0b2aab7f74da9d0c8d0b576ba59245ccb6701484c379",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bornology.IsVonNBounded.smul_tendsto_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Bounded.lean",
+  "kind": "theorem",
+  "line": 206,
+  "labels": [
+   "prop:bounded-sequences"
+  ],
+  "sha256": "d7e4f40966c6ce9d4dfa7ee510387372cea62461652eb98a54a81f262eb8ad02",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bornology.IsVonNBounded.subset",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Bounded.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "prop:bounded-sets"
+  ],
+  "sha256": "f5317b36322e470721c158bb4548461e0ec47e356fa2943e7c588dfd673ec634",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bornology.IsVonNBounded.union",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Bounded.lean",
+  "kind": "theorem",
+  "line": 89,
+  "labels": [
+   "prop:bounded-sets"
+  ],
+  "sha256": "64467ac201f3410c4dc4f32a2ea7960dfd944f1604ea834adc2c94e7c1186729",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bornology.isVonNBounded_iUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Bounded.lean",
+  "kind": "theorem",
+  "line": 103,
+  "labels": [
+   "prop:bounded-sets"
+  ],
+  "sha256": "339a1cd034d39142e202b4a94e50c90487ac3db209ab87c4c5abb0836129563c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bornology.isVonNBounded_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Bounded.lean",
+  "kind": "theorem",
+  "line": 70,
+  "labels": [
+   "def:von-neumann-bounded",
+   "lem:bounded-scalars"
+  ],
+  "sha256": "4be9bb1d723e57532012d3b2ea07a407d50492e18c0de4cf6607adf17d9558f5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bornology.isVonNBounded_iff_smul_tendsto_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Bounded.lean",
+  "kind": "theorem",
+  "line": 239,
+  "labels": [
+   "prop:bounded-sequences"
+  ],
+  "sha256": "14ad2f71bc56cea2fe1abf306af5ab2d9f8d8c3b0a33529cfd7d2666d7da32c8",
   "group": 2,
   "review": "Mathlib"
  },
@@ -4402,6 +4731,20 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CauchySeq.totallyBounded_range",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+  "kind": "theorem",
+  "line": 771,
+  "labels": [
+   "prop:quasi-complete",
+   "prop:totally-bounded-sets"
+  ],
+  "sha256": "ff8e2f4891b836c3b8a60c80850510300580609cfc9210c160e5b446f3e86111",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ClusterPt",
   "source": "mathlib",
   "file": "Mathlib/Topology/Defs/Filter.lean",
@@ -4441,6 +4784,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CompactConvergenceCLM",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/Spaces/CompactConvergenceCLM.lean",
+  "kind": "abbrev",
+  "line": 54,
+  "labels": [
+   "def:s-topology"
+  ],
+  "sha256": "884a5e11c994ccc8534166251680a504b4167529d630d267465a0f14b612ede2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CompleteLattice",
   "source": "mathlib",
   "file": "Mathlib/Order/CompleteLattice/Defs.lean",
@@ -4463,6 +4819,19 @@
    "lem:join-polish-topologies"
   ],
   "sha256": "b04be8fa6e7d460e2d708cc906adfefb58880b8146228ada4dd9f985a64c5c3d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CompleteSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+  "kind": "class",
+  "line": 369,
+  "labels": [
+   "def:frechet-space"
+  ],
+  "sha256": "2218a1ed590899517d90c0d127cfa628ac90f512b32355a2bd9c8bb0bbe5814e",
   "group": 2,
   "review": "Mathlib"
  },
@@ -5485,6 +5854,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContinuousLinearEquiv.toCompactConvergenceCLM",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Montel.lean",
+  "kind": "def",
+  "line": 104,
+  "labels": [
+   "prop:montel-compact-convergence"
+  ],
+  "sha256": "5e1c59f2f0439187d9c7678b28f30edd6afc65dd790ec8e3a13e6531055adcfa",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousLinearMap.HasLeftInverse",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Module/ContinuousInverse.lean",
@@ -5954,6 +6336,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContinuousLinearMap.topologicalSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/Spaces/ContinuousLinearMap.lean",
+  "kind": "instance",
+  "line": 71,
+  "labels": [
+   "def:s-topology"
+  ],
+  "sha256": "6461e66ba97e43f20063f813128c15c2ddf90884ad81dbfbea784975a7e4ab3e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousMulEquiv",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/ContinuousMonoidHom.lean",
@@ -6058,6 +6453,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContinuousSMul",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/MulAction.lean",
+  "kind": "class",
+  "line": 43,
+  "labels": [
+   "def:topological-vector-space"
+  ],
+  "sha256": "b9ef22a84d44093d41f0f3c962107fa59e29346aec5f85b60ed293e3752554e1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousWithinAt",
   "source": "mathlib",
   "file": "Mathlib/Topology/Defs/Filter.lean",
@@ -6080,6 +6488,20 @@
    "prop:relative-continuity"
   ],
   "sha256": "a59f3f955b6099366fa442a959ada20bc56e372f322f60f6557bd8c5fcc85997",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convex.toWeakSpace_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WeakSpace.lean",
+  "kind": "theorem",
+  "line": 40,
+  "labels": [
+   "thm:locally-convex-mazur",
+   "thm:mazur"
+  ],
+  "sha256": "1582eef23e8e92c5f83549a8c6488e345a902ea3f08f06c2cf4736431e0bcf0c",
   "group": 2,
   "review": "Mathlib"
  },
@@ -17353,6 +17775,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsCompact.isVonNBounded",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Bounded.lean",
+  "kind": "theorem",
+  "line": 446,
+  "labels": [
+   "prop:bounded-sets"
+  ],
+  "sha256": "cc3bfaeb5c460bd5ae2d40e8a565635cba21ce0ed42f9feaa6c5d49f73578fce",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsCompact.locallyCompactSpace_of_mem_nhds_of_group",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Pointwise.lean",
@@ -17375,6 +17810,20 @@
    "prop:compact-sets-in-groups"
   ],
   "sha256": "47ab17a3857d18fc4a77a0641d8f59c5da2a6313e2f922ec320d8be7f9259318",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.totallyBounded",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+  "kind": "theorem",
+  "line": 736,
+  "labels": [
+   "cor:closed-convex-hull-compact",
+   "prop:totally-bounded-sets"
+  ],
+  "sha256": "8b49d2f02ad193b7d0cc5bb172921035e1cf914aaee50b0d73b56de638b0003d",
   "group": 2,
   "review": "Mathlib"
  },
@@ -17467,6 +17916,19 @@
    "prop:compact-restriction"
   ],
   "sha256": "044c174d74f64317fdea1fdf2c7715907f343816ed88cb905d01a058be8b4c91",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsComplete",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+  "kind": "def",
+  "line": 35,
+  "labels": [
+   "def:quasi-complete"
+  ],
+  "sha256": "79f91e03ed437b00ad83bbe133856d959f6b070cdb8f0cd9657f939dbb6e493d",
   "group": 2,
   "review": "Mathlib"
  },
@@ -18065,6 +18527,19 @@
    "prop:meagre"
   ],
   "sha256": "3c33a1167734bbfd3faf44b4961aad270c7f3fde6e1d4d812a74d4d5f4391360",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsNormableSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
+  "kind": "class",
+  "line": 300,
+  "labels": [
+   "def:seminorm-topology"
+  ],
+  "sha256": "14b1e2f817df373e6fb63db3de8b91b0eae89ef9c1223a61abe2ba913a4b938f",
   "group": 2,
   "review": "Mathlib"
  },
@@ -19189,6 +19664,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsTopologicalAddGroup",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/Defs.lean",
+  "kind": "class",
+  "line": 100,
+  "labels": [
+   "def:topological-vector-space"
+  ],
+  "sha256": "2744010c9c11ea7b00eab10e9855614129b0d757e96775266369e3d6b8553350",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsTopologicalGroup",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Defs.lean",
@@ -20041,6 +20529,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LinearMap.IsWeak.continuous_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/IsWeak.lean",
+  "kind": "lemma",
+  "line": 102,
+  "labels": [
+   "prop:weak-topology"
+  ],
+  "sha256": "039d46f80b51d8586e98bfe3d2ff9c8e56d0779f7a23493eef84978edca14c2b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsWeak.tendsto_iff_forall_eval_tendsto",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/IsWeak.lean",
+  "kind": "theorem",
+  "line": 118,
+  "labels": [
+   "prop:weak-topology"
+  ],
+  "sha256": "b2eabb1b363e494c6b7c902d19ad4b9d37b35cdd13fd11e59573d3800952ee1b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.SeparatingLeft",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/SesquilinearForm/Basic.lean",
+  "kind": "def",
+  "line": 527,
+  "labels": [
+   "def:dual-pair"
+  ],
+  "sha256": "e66af4cc8de0cbcb10aa024a793e76e06f7b4cbde0f997e50e94f4e0300a1dda",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.SeparatingRight",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/SesquilinearForm/Basic.lean",
+  "kind": "def",
+  "line": 542,
+  "labels": [
+   "def:dual-pair"
+  ],
+  "sha256": "ea1a4c1ab690cb399f089b48078aafd55837452ac05964104fb6d839bba0140b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.clmOfExistsBoundedImage",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/ContinuousOfBounded.lean",
+  "kind": "def",
+  "line": 43,
+  "labels": [
+   "prop:bounded-continuity"
+  ],
+  "sha256": "a2e1085ce68f466855c03d85d8ad887ac17586177a2096c8c5198a8e2d788e2c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LinearMap.continuous_of_finiteDimensional",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Module/FiniteDimension.lean",
@@ -20063,6 +20616,58 @@
    "thm:closed-graph"
   ],
   "sha256": "4cfc92419c1cbd43e19ac7b4591e13adf25ba673cf34cd0cd5a8ec8bdcfd5af3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.continuous_of_locally_bounded",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/ContinuousOfBounded.lean",
+  "kind": "theorem",
+  "line": 125,
+  "labels": [
+   "prop:bounded-continuity"
+  ],
+  "sha256": "149919a6f2bcf46d98c2bc2fad63fa8bf37193228fabd1d93a63e51f0ba4bfbf",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.dualEmbedding_injective_of_separatingRight",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WeakDual.lean",
+  "kind": "lemma",
+  "line": 89,
+  "labels": [
+   "thm:weak-dual-representation"
+  ],
+  "sha256": "ff92ac98971d3409a851e17325a68438b75092a8cae246d35695536a0d0751bd",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.dualEmbedding_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WeakDual.lean",
+  "kind": "theorem",
+  "line": 184,
+  "labels": [
+   "thm:weak-dual-representation"
+  ],
+  "sha256": "6148e952b48cf25b5483b74c7eb10f591d9952035ff1eb8d2d5525e1913a63f8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.hasBasis_weakBilin",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WeakDual.lean",
+  "kind": "theorem",
+  "line": 221,
+  "labels": [
+   "prop:weak-topology"
+  ],
+  "sha256": "28b63166b4212bac79fa0353248ad2561241c7202a93ed7d652f9b5e27fb36f9",
   "group": 2,
   "review": "Mathlib"
  },
@@ -20102,6 +20707,201 @@
    "prop:invertible-fredholm"
   ],
   "sha256": "8cbcd0ffb5a040e4292e7f8314395610424b538c0326c887f104c72a1dc11fff",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.mem_span_iff_bound",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WeakDual.lean",
+  "kind": "theorem",
+  "line": 161,
+  "labels": [
+   "lem:span-functionals"
+  ],
+  "sha256": "9a970c75854ff0326bb96b6b39f2c3d86a7939cae989c71dd0a42ec49f779397",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.polar",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Polar.lean",
+  "kind": "def",
+  "line": 55,
+  "labels": [
+   "def:polar"
+  ],
+  "sha256": "a44cc77ee621b0e8e781fb6f0b95e09594d9b0acb7e00217704bce6c22e92c11",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.polar_AbsConvex",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Dual.lean",
+  "kind": "theorem",
+  "line": 151,
+  "labels": [
+   "prop:polar-properties"
+  ],
+  "sha256": "82e488118a41b390dd89acf323c41bc281f91eda4f200659b6119b9b677d5de0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.polar_antitone",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Polar.lean",
+  "kind": "theorem",
+  "line": 101,
+  "labels": [
+   "prop:polar-properties"
+  ],
+  "sha256": "3aa0688d35c5da57069b9bf79bf99a475503a3b22c04beb979a8d2936bd4150b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.polar_empty",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Polar.lean",
+  "kind": "theorem",
+  "line": 105,
+  "labels": [
+   "prop:polar-properties"
+  ],
+  "sha256": "5b42cffa33423ef9a7583aa135a5d1f55ca597948022e7da952196b6cb7c1dfa",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.polar_iUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Polar.lean",
+  "kind": "theorem",
+  "line": 94,
+  "labels": [
+   "prop:polar-properties"
+  ],
+  "sha256": "a29b1431cd1a46e5a0668c59e8fc1977a9bb5839d0f06a4ca190d5a22eef6d4a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.polar_isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Polar.lean",
+  "kind": "theorem",
+  "line": 68,
+  "labels": [
+   "prop:polar-properties"
+  ],
+  "sha256": "d0b7e4a68f1e8c5157c1dc4235485003efc1e696659a69a840970520164d41ce",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.polar_subMulAction",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Polar.lean",
+  "kind": "theorem",
+  "line": 157,
+  "labels": [
+   "prop:polar-properties"
+  ],
+  "sha256": "79068573b7f0a4672b892ec89fc36b87b92353db0ee1c57a0aac975cd2742c64",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.polar_univ",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Polar.lean",
+  "kind": "theorem",
+  "line": 145,
+  "labels": [
+   "prop:polar-properties"
+  ],
+  "sha256": "4bb4934e4d334153ef75b33693ef9e52dbbad4b855843f3f3c91b32936b716df",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.polar_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Polar.lean",
+  "kind": "theorem",
+  "line": 116,
+  "labels": [
+   "prop:polar-properties"
+  ],
+  "sha256": "47c1eca3b63fcecec99d6f6a19446106c95e8b662179132b4464860585a755a7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.rightDualEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WeakDual.lean",
+  "kind": "def",
+  "line": 194,
+  "labels": [
+   "thm:weak-dual-representation"
+  ],
+  "sha256": "55e2fe079e12b731b0e10b21c7423005576726b795d1d2bec90b89acd8cd4170",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.subset_bipolar",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Polar.lean",
+  "kind": "theorem",
+  "line": 120,
+  "labels": [
+   "prop:polar-properties"
+  ],
+  "sha256": "5d85c47fbed569e7ad035b7b0c9d0652210d33eb6596185308cc8e7cef824c6c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.tripolar_eq_polar",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Polar.lean",
+  "kind": "theorem",
+  "line": 125,
+  "labels": [
+   "prop:polar-properties"
+  ],
+  "sha256": "faa231147035d28ff337c9256623df441afd7e014860f09a0f8bb14d20034882",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.weakBilin_withSeminorms",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WeakDual.lean",
+  "kind": "theorem",
+  "line": 215,
+  "labels": [
+   "prop:weak-topology"
+  ],
+  "sha256": "2c99428200e5ef15f892f4d6dc0d16c68cd704aa3b9c8863d9d87fbb2e0fddb2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.zero_mem_polar",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Polar.lean",
+  "kind": "theorem",
+  "line": 75,
+  "labels": [
+   "prop:polar-properties"
+  ],
+  "sha256": "fba9ff8b4ec5b4605450ad610f05e322af77479cbaff20eb8b08681ee0c4bad6",
   "group": 2,
   "review": "Mathlib"
  },
@@ -20271,6 +21071,60 @@
    "def:locally-compact-group"
   ],
   "sha256": "688bb199af107acbbb79fd57cc67da68726c9a52005e38fbd50b4a0bacc3307a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LocallyConvexSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/LocallyConvex.lean",
+  "kind": "class",
+  "line": 50,
+  "labels": [
+   "def:frechet-space",
+   "def:locally-convex-space",
+   "def:montel-space"
+  ],
+  "sha256": "1f0f15e4395886f53b513bb852572f6767193aa713528c4b84d395945d64954c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LocallyConvexSpace.toPolynormableSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/AbsConvexOpen.lean",
+  "kind": "instance",
+  "line": 136,
+  "labels": [
+   "thm:locally-convex-seminorms"
+  ],
+  "sha256": "9fc60be482e1cc5ff1dfd01d2dabcbac68d137e65c91458ea006d60f62f82d5b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LowerSemicontinuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+  "kind": "abbrev",
+  "line": 292,
+  "labels": [
+   "def:barrelled-space"
+  ],
+  "sha256": "3b63316571d96ab89da8210948b2ea9bd1eb14224e3f1cbaa23725be43f5739f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LowerSemicontinuous.isClosed_preimage",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+  "kind": "theorem",
+  "line": 237,
+  "labels": [
+   "prop:barrels"
+  ],
+  "sha256": "1cb258d200ed3fa1173d4b63b2f1c971c81cf3ad92bd037a656825a0e71db5b7",
   "group": 2,
   "review": "Mathlib"
  },
@@ -21437,6 +22291,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Module.Dual.exists_continuous_extension_of_le_seminorm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/HahnBanach.lean",
+  "kind": "theorem",
+  "line": 82,
+  "labels": [
+   "thm:locally-convex-hahn-banach"
+  ],
+  "sha256": "31f3533d58f9749b046a0a0725cf4b1ffd8a0170e27ec89360494a47dd5f2666",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.Dual.exists_extension_of_le_seminorm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/HahnBanach.lean",
+  "kind": "theorem",
+  "line": 50,
+  "labels": [
+   "thm:locally-convex-hahn-banach"
+  ],
+  "sha256": "c6772d83f547ddd33ed506c97f1b673d2e865563f02ff195d9fc517802b04f38",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Module.End.HasEigenvalue",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Eigenspace/Basic.lean",
@@ -21576,6 +22456,32 @@
    "prop:uniformities-properties"
   ],
   "sha256": "a40bc64e8ab9fe8194fc088deb5e69d3fdfc9025cf0c6b2bc93e91e0e172d7ea",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MontelSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Montel.lean",
+  "kind": "class",
+  "line": 46,
+  "labels": [
+   "def:montel-space"
+  ],
+  "sha256": "927921c73071d5bb1e3eb8509dc15ea030b71d6139adc796ee8e3f27b1543095",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MontelSpace.finiteDimensional_of_normedSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Montel.lean",
+  "kind": "theorem",
+  "line": 69,
+  "labels": [
+   "prop:heine-borel-normed"
+  ],
+  "sha256": "fac077d8b34da48bd5c8e1c9b879250a3d19bae58d99942adeded1d645675d68",
   "group": 2,
   "review": "Mathlib"
  },
@@ -23126,6 +24032,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "NormedSpace.isVonNBounded_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Bounded.lean",
+  "kind": "theorem",
+  "line": 516,
+  "labels": [
+   "prop:bounded-seminorms"
+  ],
+  "sha256": "71c0b686cc360aaad9b7d1a670507a131b663528b5110e90262120ec5f4259a5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "NormedSpace.norm_le_dual_bound",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Module/DoubleDual.lean",
@@ -23135,6 +24054,19 @@
    "cor:norming-functionals"
   ],
   "sha256": "f78423ccc4d5bb4dfc2c8daa203b868a61acf53e2c58272724edf5dfaa1a1eba",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NormedSpace.toLocallyConvexSpace'",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
+  "kind": "theorem",
+  "line": 1131,
+  "labels": [
+   "ex:locally-convex-spaces"
+  ],
+  "sha256": "45e5467451d128c3fd9e6b02050dcb174032ed941cd5017f1a0b1b10df9ef52c",
   "group": 2,
   "review": "Mathlib"
  },
@@ -30069,6 +31001,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Pi.locallyConvexSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/LocallyConvex.lean",
+  "kind": "instance",
+  "line": 215,
+  "labels": [
+   "ex:locally-convex-spaces"
+  ],
+  "sha256": "24991fb061c90e9d0a4490f9841cd5b8487c5953ae4369e3b7e2c52013580af9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Pi.topologicalSpace",
   "source": "mathlib",
   "file": "Mathlib/Topology/Constructions.lean",
@@ -30589,6 +31534,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "PointwiseConvergenceCLM",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/Spaces/PointwiseConvergenceCLM.lean",
+  "kind": "abbrev",
+  "line": 59,
+  "labels": [
+   "def:s-topology"
+  ],
+  "sha256": "e18b2c7d73ff0d807585f51bd21e478a6f81bd4495c394e17882dfc7b54b74fb",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointwiseConvergenceCLM.equivWeakDual",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/Spaces/PointwiseConvergenceCLM.lean",
+  "kind": "def",
+  "line": 163,
+  "labels": [
+   "prop:s-topology"
+  ],
+  "sha256": "4ed8c4d93abad30f4b9db4a54d248b3e0d07f5a857e5ffc055152887fa31f80d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PointwiseConvergenceCLM.withSeminorms",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/PointwiseConvergence.lean",
+  "kind": "lemma",
+  "line": 65,
+  "labels": [
+   "prop:s-topology"
+  ],
+  "sha256": "0ae09988d23382394fb488ad4da49471824df397ac9def05a9a6e43dac491e37",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "PolishSpace",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Polish.lean",
@@ -30741,6 +31725,45 @@
    "def:diophantine-set"
   ],
   "sha256": "818548a014eb501e144e239cc65b9e0e4055f48e916d225642f6312e2a9963e3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PolynormableSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
+  "kind": "class",
+  "line": 309,
+  "labels": [
+   "def:seminorm-topology"
+  ],
+  "sha256": "fc4dc99470f278a55fe255dc98ba32dda6d96d43fcd62b34f1df89baa264613a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PolynormableSpace.banach_steinhaus",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Barrelled.lean",
+  "kind": "theorem",
+  "line": 192,
+  "labels": [
+   "thm:barrelled-banach-steinhaus"
+  ],
+  "sha256": "fb41dd76bb2cd1d7a5ca0cd71a026901803ff27e7bcae6c70b3074ddd71bac5c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PolynormableSpace.withSeminorms",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
+  "kind": "theorem",
+  "line": 320,
+  "labels": [
+   "thm:locally-convex-seminorms"
+  ],
+  "sha256": "97398b7b0a4947901881b73e4a663f1b34df0b064b0e4bcc65673c1a944ca8e7",
   "group": 2,
   "review": "Mathlib"
  },
@@ -31978,6 +33001,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "QuasiCompleteSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Bounded.lean",
+  "kind": "class",
+  "line": 569,
+  "labels": [
+   "def:quasi-complete"
+  ],
+  "sha256": "fecb1d75b6b205e05894c93a8bf4aad2a73146b3757372d93cd07a60f5f5ea2f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "QuotientGroup.completeSpace_left'",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean",
@@ -32143,6 +33179,59 @@
    "prop:quotient-groups"
   ],
   "sha256": "0378d17eaa5076b5ad51c9986385e76b8dc95a5ba24ff76219ffaaacb522aa64",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RCLike.geometric_hahn_banach_closed_compact",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Separation.lean",
+  "kind": "theorem",
+  "line": 347,
+  "labels": [
+   "thm:separation"
+  ],
+  "sha256": "f78f5941f2ff910f73205d1990eedac8d610a9945ab2ee0109f31b5dec02bf7a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RCLike.geometric_hahn_banach_compact_closed",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Separation.lean",
+  "kind": "theorem",
+  "line": 339,
+  "labels": [
+   "thm:locally-convex-separation"
+  ],
+  "sha256": "c59140cdce8282812e11b2289f7d8547c3e10eb8d68e93a668874a48eafb3b89",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RCLike.geometric_hahn_banach_open",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Separation.lean",
+  "kind": "theorem",
+  "line": 270,
+  "labels": [
+   "thm:locally-convex-separation",
+   "thm:separation"
+  ],
+  "sha256": "47ce326432dda6f5d17cf9258edda021e39c12ba45dcedd77343cf6ffaaf9660",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RCLike.iInter_halfSpaces_eq'",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Separation.lean",
+  "kind": "theorem",
+  "line": 383,
+  "labels": [
+   "thm:locally-convex-separation"
+  ],
+  "sha256": "6b519c9736bf08eab6d627f96cbffa3441aa9a80f538a125d580a4aaa92d19f9",
   "group": 2,
   "review": "Mathlib"
  },
@@ -32811,6 +33900,240 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Seminorm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Seminorm/Basic.lean",
+  "kind": "structure",
+  "line": 50,
+  "labels": [
+   "def:seminorm"
+  ],
+  "sha256": "7dd0caed1ea1cb3231ab6d2afc478a02bfe760cb9706e39eaa2efad754a7da1b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Seminorm.absorbent_ball_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Seminorm/Basic.lean",
+  "kind": "theorem",
+  "line": 939,
+  "labels": [
+   "prop:seminorm-properties"
+  ],
+  "sha256": "a0abb977473af4ef5cffcea44ba021bbf9a56d9f47c52759f62d303195f17e4a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Seminorm.absorbent_closedBall_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Seminorm/Basic.lean",
+  "kind": "theorem",
+  "line": 945,
+  "labels": [
+   "prop:barrels"
+  ],
+  "sha256": "4b1f8888e2e1c6d02b1b31622837535c28cfd59539e39bc858b5e6b3ad921e0b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Seminorm.balanced_ball_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Seminorm/Basic.lean",
+  "kind": "theorem",
+  "line": 789,
+  "labels": [
+   "prop:seminorm-properties"
+  ],
+  "sha256": "3051339740f6adf6c29226fa1c2ef2e12c4995e2352f545b86a60a70271b0bfc",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Seminorm.balanced_closedBall_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Seminorm/Basic.lean",
+  "kind": "theorem",
+  "line": 797,
+  "labels": [
+   "prop:barrels"
+  ],
+  "sha256": "c28b1436c8de861a12cd1867a7bec264977f3e89272422860cdac94bbe72f73c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Seminorm.ball",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Seminorm/Basic.lean",
+  "kind": "def",
+  "line": 605,
+  "labels": [
+   "def:seminorm"
+  ],
+  "sha256": "dcd0dd029861faffc9474a3059226515f6091c457ad3c9615245013450cc5688",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Seminorm.ball_finset_sup_eq_iInter",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Seminorm/Basic.lean",
+  "kind": "theorem",
+  "line": 804,
+  "labels": [
+   "prop:seminorm-properties"
+  ],
+  "sha256": "232648cacd12e8f6d3971195187bf073ef231c9e9d93f3c87aed262af4b6fe86",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Seminorm.bound_of_continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
+  "kind": "lemma",
+  "line": 1017,
+  "labels": [
+   "prop:seminorm-continuity"
+  ],
+  "sha256": "54538c946461c334995b212e6fc2af0303a1ec24c80cc187ca6adcb6d850e606",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Seminorm.closedBall",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Seminorm/Basic.lean",
+  "kind": "def",
+  "line": 610,
+  "labels": [
+   "def:seminorm"
+  ],
+  "sha256": "b8f3b7a7c14315ebb6d7d5a69a9886d69587b99ca933800f66a0606a94acd746",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Seminorm.closedBall_zero_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Seminorm/Basic.lean",
+  "kind": "theorem",
+  "line": 634,
+  "labels": [
+   "prop:barrels"
+  ],
+  "sha256": "68899b229a3bf6fb3cd5d11ef7984bd6fa756891696bbc57b94f831383dbfd7f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Seminorm.continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Seminorm/Basic.lean",
+  "kind": "theorem",
+  "line": 1144,
+  "labels": [
+   "prop:seminorm-continuity"
+  ],
+  "sha256": "746e457363a8396cf3ecd08646882e34ba40b3ccaf57aeafa1b0e3b777a468ab",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Seminorm.continuous_of_continuousAt_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Seminorm/Basic.lean",
+  "kind": "theorem",
+  "line": 1104,
+  "labels": [
+   "prop:seminorm-continuity"
+  ],
+  "sha256": "1042e01b1f69558aeab14c3b5431596064db5291a066c74f0e476ba888429e75",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Seminorm.continuous_of_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Seminorm/Basic.lean",
+  "kind": "theorem",
+  "line": 1167,
+  "labels": [
+   "prop:seminorm-continuity"
+  ],
+  "sha256": "65c252f9240038defb554799654cae8a6ace35b51b0008f96b5b6a070206224e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Seminorm.convex_ball",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Seminorm/Basic.lean",
+  "kind": "theorem",
+  "line": 1017,
+  "labels": [
+   "prop:seminorm-properties"
+  ],
+  "sha256": "40fc0193f0842893af1b9339e0a4047f9363479ff974662ebc2ffbadb359ca87",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Seminorm.convex_closedBall",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Seminorm/Basic.lean",
+  "kind": "theorem",
+  "line": 1021,
+  "labels": [
+   "prop:barrels"
+  ],
+  "sha256": "02ae98da9cc54bfa2b12507698b737806cdf66e1d2e51afa73f9ae3cebfa0186",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Seminorm.finset_sup_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Seminorm/Basic.lean",
+  "kind": "theorem",
+  "line": 339,
+  "labels": [
+   "def:seminorm"
+  ],
+  "sha256": "5b70df8dfb846670b6a371e157d6dedfcae537eb29963d73df1a850b2cdba85c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Seminorm.gauge_ball",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Gauge.lean",
+  "kind": "theorem",
+  "line": 538,
+  "labels": [
+   "prop:minkowski-functionals"
+  ],
+  "sha256": "067157f681e047a013dcf9623a40b6cf65aac115d5ef8993e97b29f1a7ebc61a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Seminorm.norm_sub_map_le_sub",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Seminorm/Basic.lean",
+  "kind": "theorem",
+  "line": 391,
+  "labels": [
+   "prop:seminorm-properties"
+  ],
+  "sha256": "3fe98da7b338d7f63f32513f817a404aea9f93b0e8d91b35578c2b56ba233bda",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SeparableWeaklyLocallyCompactGroup.sigmaCompactSpace",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
@@ -32820,6 +34143,19 @@
    "prop:one-compact-neighbourhood"
   ],
   "sha256": "115129da2667cc52cb2c6464f6c4225ea46fbbabae683efb3ff9dbb460ec1bfe",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SeparatingDual",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/SeparatingDual.lean",
+  "kind": "class",
+  "line": 46,
+  "labels": [
+   "def:topological-dual"
+  ],
+  "sha256": "ec499ccb8987396992ca8da5d5512468536210f0c97e931aa9104a5cbc62ae92",
   "group": 2,
   "review": "Mathlib"
  },
@@ -33317,6 +34653,19 @@
    "prop:open-closed-sets"
   ],
   "sha256": "f9ce5955f8f5f4b969f5ce496215dbbc4db65a70df66a7c008e48b811a81dbbb",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Set.Finite.isVonNBounded",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Bounded.lean",
+  "kind": "theorem",
+  "line": 289,
+  "labels": [
+   "prop:bounded-sets"
+  ],
+  "sha256": "3b3919028836802c05f04206f3f45ad0f0f7099e0552383176708991c245e5ec",
   "group": 2,
   "review": "Mathlib"
  },
@@ -34018,6 +35367,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "StrongDual",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/ContinuousLinearMap/Basic.lean",
+  "kind": "abbrev",
+  "line": 98,
+  "labels": [
+   "def:topological-dual"
+  ],
+  "sha256": "5b31c7e844e79b1fd40f7d3655eb3c54b78c6daa9ef0d60d678a40fc7c6b07e8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrongDual.exists_extension",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/HahnBanach.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "thm:locally-convex-hahn-banach"
+  ],
+  "sha256": "574e3850f91466ec8dd87c0b5e36330303bff01e3639f791ed5322910e06c11a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrongDual.polar",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Polar.lean",
+  "kind": "def",
+  "line": 194,
+  "labels": [
+   "def:polar"
+  ],
+  "sha256": "c1157fbe4f5975e7c00f47268e50bce98baf03a46a692a2d1993c16984bad903",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Subfield.cardinalMk_closure",
   "source": "mathlib",
   "file": "Mathlib/SetTheory/Cardinal/Subfield.lean",
@@ -34604,6 +35992,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "T2Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "class",
+  "line": 83,
+  "labels": [
+   "def:montel-space"
+  ],
+  "sha256": "70fb689e417bc4e9441954c0e94fbfaf6d6bff7498af8ad1d43fcc149894ed4f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "TopologicalAbelianization",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/TopologicalAbelianization.lean",
@@ -34795,6 +36196,19 @@
    "prop:polish-operations"
   ],
   "sha256": "ce9ae531ac55f035abeae0f44a0578e0953db22d99d57c8de5feac715c76e0dc",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.MetrizableSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/Basic.lean",
+  "kind": "class",
+  "line": 125,
+  "labels": [
+   "def:frechet-space"
+  ],
+  "sha256": "688b69647d96094f448d8613cccb06c53c1563ca0f31aa497240abbb25e68b2e",
   "group": 2,
   "review": "Mathlib"
  },
@@ -35707,6 +37121,99 @@
    "prop:quotient-maps"
   ],
   "sha256": "06003119bac47a64fff60333b2c331228893c569586146a895467b3cc59a9766",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TotallyBounded",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+  "kind": "def",
+  "line": 484,
+  "labels": [
+   "def:quasi-complete"
+  ],
+  "sha256": "cf81efd9dde9708c86cd86a5e304adf16e2d4ecea61129d5423b4ddfdf021457",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TotallyBounded.closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+  "kind": "theorem",
+  "line": 563,
+  "labels": [
+   "prop:totally-bounded-sets"
+  ],
+  "sha256": "eea51b6029b346b35a32fdc54e9c9bceea307da00c464d48f5d66762ee3692bc",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TotallyBounded.convexHull",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/TotallyBounded.lean",
+  "kind": "lemma",
+  "line": 36,
+  "labels": [
+   "cor:closed-convex-hull-compact",
+   "prop:totally-bounded-sets"
+  ],
+  "sha256": "d5cc5c23bd177821bcfe89e06d38aeb20fb704d82854f02be4a1d5928677fc01",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TotallyBounded.isCompact_of_isComplete",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+  "kind": "theorem",
+  "line": 747,
+  "labels": [
+   "prop:totally-bounded-sets"
+  ],
+  "sha256": "26322a557c72c3066efd7ea21788cf2d70d258013867f9911c775665e4607dac",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TotallyBounded.isVonNBounded",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Bounded.lean",
+  "kind": "theorem",
+  "line": 421,
+  "labels": [
+   "prop:quasi-complete",
+   "prop:totally-bounded-sets"
+  ],
+  "sha256": "4e89b9ce6b2ffc328653f8775117a55e8bbf2e67ab0979e8f4dfc6b9beb3de2f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TotallyBounded.subset",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+  "kind": "theorem",
+  "line": 540,
+  "labels": [
+   "prop:totally-bounded-sets"
+  ],
+  "sha256": "8e1f9648b3b54d644d91ff4ac970d664b76375c49b6ce3bd16cdd523d366dd73",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TotallyBounded.union",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+  "kind": "lemma",
+  "line": 639,
+  "labels": [
+   "prop:totally-bounded-sets"
+  ],
+  "sha256": "645948b787eeeed52a80263a4963e11fd33fc286d50916d3c58b7d67b1d3186d",
   "group": 2,
   "review": "Mathlib"
  },
@@ -37155,6 +38662,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "UniformConvergenceCLM",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/Spaces/UniformConvergenceCLM.lean",
+  "kind": "def",
+  "line": 84,
+  "labels": [
+   "def:s-topology"
+  ],
+  "sha256": "3c661b256dcb93937b271eeb8c1bff2919fd5f211f43c50699d465543cf0df2f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformConvergenceCLM.locallyConvexSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/StrongTopology.lean",
+  "kind": "theorem",
+  "line": 46,
+  "labels": [
+   "prop:s-topology"
+  ],
+  "sha256": "68e659b74b79c7b6fb2b0ae3a4c5e55f517d98a560406f48ced194e3e274e5d2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformConvergenceCLM.t2Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/Spaces/UniformConvergenceCLM.lean",
+  "kind": "theorem",
+  "line": 218,
+  "labels": [
+   "prop:s-topology"
+  ],
+  "sha256": "b8e046a66781f3a69c9a1aeddb8684a1df1f7d099786539ca76b45285a67a5e3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformConvergenceCLM.tendsto_iff_tendstoUniformlyOn",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/Spaces/UniformConvergenceCLM.lean",
+  "kind": "theorem",
+  "line": 355,
+  "labels": [
+   "prop:s-topology"
+  ],
+  "sha256": "ac23b6b4b7f8046a429adef6a31fab2f5ded984c850211d698402dd4ff71db56",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformConvergenceCLM.topologicalSpace_mono",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/Spaces/UniformConvergenceCLM.lean",
+  "kind": "theorem",
+  "line": 408,
+  "labels": [
+   "prop:s-topology"
+  ],
+  "sha256": "99f8a7d0436c3c4cfd66e663b77b076724398eb25d8e7e37e85e197f57e6d24d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "UniformEquiv.inv",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean",
@@ -37497,6 +39069,72 @@
   "review": "Mathlib"
  },
  {
+  "decl": "WeakBilin",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/Spaces/WeakBilin.lean",
+  "kind": "def",
+  "line": 66,
+  "labels": [
+   "def:dual-pair"
+  ],
+  "sha256": "6364307b9505603f785dc8ecc8db1509faba94da513843de1abc7904886ebc59",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeakBilin.locallyConvexSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WeakDual.lean",
+  "kind": "instance",
+  "line": 232,
+  "labels": [
+   "prop:weak-topology"
+  ],
+  "sha256": "737f3824ed123af109187d3b7f0ad02660e88cb705999591ce1d47faf4e2da71",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeakDual",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/Spaces/WeakDual.lean",
+  "kind": "def",
+  "line": 56,
+  "labels": [
+   "def:dual-pair",
+   "def:weak-star-topology"
+  ],
+  "sha256": "17362e05b9563218bbd214fa3a6ac11ba9c25115eccd2553f847745564e3bbb8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeakDual.instT2Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/Spaces/WeakDual.lean",
+  "kind": "instance",
+  "line": 210,
+  "labels": [
+   "prop:weak-topology"
+  ],
+  "sha256": "84129dac24c52a7876c2ff29d011bd9e9aedf5f27eb462fc6bc0f2a23f3e5a40",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeakDual.isClosed_closedBall",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/WeakDual.lean",
+  "kind": "theorem",
+  "line": 252,
+  "labels": [
+   "thm:mazur"
+  ],
+  "sha256": "f72aebd4f6651ab21fbe47435a8cafd7ce810f1abb04dfd971cbb05572cfdba9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "WeakDual.isCompact_closedBall",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Module/WeakDual.lean",
@@ -37506,6 +39144,33 @@
    "thm:banach-alaoglu"
   ],
   "sha256": "6334cc293dc2fd9341408924b7eb3222f7fbcba222d6f234491cf6374589975c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeakDual.isCompact_polar",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/WeakDual.lean",
+  "kind": "theorem",
+  "line": 315,
+  "labels": [
+   "thm:tvs-banach-alaoglu"
+  ],
+  "sha256": "c6117c05bbe5d9133e681917dee99005dd3c5eebfca9145aed37564e34de3f83",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeakSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/Spaces/WeakDual.lean",
+  "kind": "def",
+  "line": 232,
+  "labels": [
+   "def:dual-pair",
+   "def:weak-topology"
+  ],
+  "sha256": "aa662f3bcf962f4763970b11be141e0f1e7e96dd08c618a420e8db72d986ddc0",
   "group": 2,
   "review": "Mathlib"
  },
@@ -37851,6 +39516,217 @@
    "lem:minimal-elements-natural-tuples"
   ],
   "sha256": "bfa1d67f0d43ab1eb88758bd13d533abec1fe5e9bd67e77a57caf9da2602abae",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WithSeminorms",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
+  "kind": "structure",
+  "line": 288,
+  "labels": [
+   "def:seminorm-topology"
+  ],
+  "sha256": "ed8af7caf5cdfa3c3b5d74788d5b9ce4c4def49eb660a217b00dfe12beafb4cb",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WithSeminorms.T1_of_separating",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
+  "kind": "theorem",
+  "line": 429,
+  "labels": [
+   "prop:seminorm-hausdorff"
+  ],
+  "sha256": "f2acf693cb16ae29395b73d2eac5a834e020fdc09f6756f7dbb9d9bdc3cdbcab",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WithSeminorms.banach_steinhaus",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Barrelled.lean",
+  "kind": "theorem",
+  "line": 164,
+  "labels": [
+   "thm:barrelled-banach-steinhaus"
+  ],
+  "sha256": "fa06fd80c899273cf3d9c47de788add3047856ab02ef82d5e328a9a6053e5636",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WithSeminorms.continuousSMul",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
+  "kind": "theorem",
+  "line": 339,
+  "labels": [
+   "prop:seminorm-topology"
+  ],
+  "sha256": "cc84e5d8611476ed978ae8b2e7a7a38a8df0c445b51d85c84f40327f25162794",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WithSeminorms.continuous_finsetSup_seminorm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
+  "kind": "theorem",
+  "line": 544,
+  "labels": [
+   "prop:seminorm-continuity",
+   "prop:seminorm-topology"
+  ],
+  "sha256": "476c27526eb36a8bdc65240a2b4dcbc374f262fb287f10447b7ed08ab529f791",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WithSeminorms.continuous_iff_continuous_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
+  "kind": "theorem",
+  "line": 800,
+  "labels": [
+   "prop:seminorm-continuity"
+  ],
+  "sha256": "756f879c1bb934b377f86ec63c82e6377105966b6ed725265a8458ea4f2bff94",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WithSeminorms.continuous_of_isBounded",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
+  "kind": "theorem",
+  "line": 805,
+  "labels": [
+   "prop:seminorm-continuity"
+  ],
+  "sha256": "0b62b7a51828c764a66d5ff35bc4cf49f187be7d3049d16f0c89485518fc9078",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WithSeminorms.continuous_seminorm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
+  "kind": "theorem",
+  "line": 538,
+  "labels": [
+   "prop:seminorm-topology"
+  ],
+  "sha256": "21f511e34d4c629d9d5185274024b12ad58f6c3f21e9290046796e7a6a52b6c6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WithSeminorms.firstCountableTopology",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
+  "kind": "theorem",
+  "line": 1307,
+  "labels": [
+   "thm:locally-convex-metrizable"
+  ],
+  "sha256": "36568b21d08a271efe412c2711db6912bee83eb52035d695cabf1bb5dca829c7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WithSeminorms.hasBasis",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
+  "kind": "theorem",
+  "line": 349,
+  "labels": [
+   "prop:seminorm-topology"
+  ],
+  "sha256": "2e7c254facfd2428257b7fed501478cd262df72d8a259ed75985ec5e25b9dc56",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WithSeminorms.isTopologicalAddGroup",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
+  "kind": "theorem",
+  "line": 324,
+  "labels": [
+   "prop:seminorm-topology"
+  ],
+  "sha256": "4f401c0fc49350d440f684ec0c6b22234bc2a05066a2cce95f8252a0d5dbe271",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WithSeminorms.isVonNBounded_iff_seminorm_bounded",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
+  "kind": "theorem",
+  "line": 683,
+  "labels": [
+   "prop:bounded-seminorms"
+  ],
+  "sha256": "dc9190bae6c750fa15026d91d289e597bbae7be62a98dded32a53e90c3bc7d3c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WithSeminorms.separating_iff_T1",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
+  "kind": "theorem",
+  "line": 450,
+  "labels": [
+   "prop:seminorm-hausdorff",
+   "thm:kolmogorov-normability"
+  ],
+  "sha256": "de184978014e3e6993fb6c0465173a6065c89eda159c8b4c1d48346f43aafdbd",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WithSeminorms.tendsto_nhds",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
+  "kind": "theorem",
+  "line": 472,
+  "labels": [
+   "prop:seminorm-topology"
+  ],
+  "sha256": "a747940f92e51d65ee86d4e4f0af429c78686336d6e4b0537043e6c6782afe64",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WithSeminorms.toLocallyConvexSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
+  "kind": "theorem",
+  "line": 1105,
+  "labels": [
+   "prop:seminorm-topology",
+   "thm:locally-convex-seminorms"
+  ],
+  "sha256": "31b6a0925d198878bb0bcf78448e3abbc713822d8c45e709b994843cf86744f0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WithSeminorms.topologicalSpace_eq_iInf",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
+  "kind": "theorem",
+  "line": 532,
+  "labels": [
+   "prop:seminorm-topology"
+  ],
+  "sha256": "76909729c00cb10b298e16cbbc192efdf6852c9c8dd013e6b678cded19193827",
   "group": 2,
   "review": "Mathlib"
  },
@@ -39064,6 +40940,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "absConvexHull",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/AbsConvex.lean",
+  "kind": "def",
+  "line": 80,
+  "labels": [
+   "def:balanced-hull"
+  ],
+  "sha256": "d760e23e2f1074868eb719f1d40048aa6d0af8076b510110d98d730ba5c7bee6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "absConvexHull_eq_convexHull_balancedHull",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/AbsConvex.lean",
+  "kind": "theorem",
+  "line": 215,
+  "labels": [
+   "prop:balanced-hulls"
+  ],
+  "sha256": "4c5f4ec73102b867fe99177216d3343f91b81f5e0824819e028535074ff5a50f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "absorbent_nhds_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Basic.lean",
+  "kind": "theorem",
+  "line": 255,
+  "labels": [
+   "prop:balanced-sets"
+  ],
+  "sha256": "c4b19148f4f00db36621366de3e5ccb15225efa1c9366891e9285f5623580261",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "absorbs_iff_norm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Basic.lean",
+  "kind": "lemma",
+  "line": 71,
+  "labels": [
+   "lem:bounded-scalars"
+  ],
+  "sha256": "8e05730dfa6998abc040f130f47ffc8bf77b9a38b7af25c62660aab7cb7736a4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "accPt_iff_nhds",
   "source": "mathlib",
   "file": "Mathlib/Topology/ClusterPt.lean",
@@ -39326,6 +41254,110 @@
   "review": "Mathlib"
  },
  {
+  "decl": "balancedCore",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/BalancedCoreHull.lean",
+  "kind": "def",
+  "line": 69,
+  "labels": [
+   "def:balanced-hull"
+  ],
+  "sha256": "5ef296afeed0b25319e715884428c7fb67b1f9ec005dbd7a448b2e8226c83358",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "balancedCore_eq_iInter",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/BalancedCoreHull.lean",
+  "kind": "theorem",
+  "line": 249,
+  "labels": [
+   "prop:balanced-hulls"
+  ],
+  "sha256": "7e09529d03a768eb1d3ade36b8044ffba1d9c680f37dd4ec602ae6a129b2800a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "balancedCore_mem_nhds_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/BalancedCoreHull.lean",
+  "kind": "theorem",
+  "line": 298,
+  "labels": [
+   "prop:balanced-neighbourhoods"
+  ],
+  "sha256": "63fcdbe3870f1cdb78eccec801641bbab3f62bb13d637add7d301a8523869997",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "balancedCore_nonempty_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/BalancedCoreHull.lean",
+  "kind": "theorem",
+  "line": 145,
+  "labels": [
+   "prop:balanced-hulls"
+  ],
+  "sha256": "5bebdc6ab9209424f1add63a67767c7d71daadd2ba0e276e70cf5be266e74d45",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "balancedHull",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/BalancedCoreHull.lean",
+  "kind": "def",
+  "line": 78,
+  "labels": [
+   "def:balanced-hull"
+  ],
+  "sha256": "4805774c59710c8c6f304079834706cdb980347a76d2520b9fe1014de390513c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "balancedHull_eq_iUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/BalancedCoreHull.lean",
+  "kind": "theorem",
+  "line": 156,
+  "labels": [
+   "prop:balanced-hulls"
+  ],
+  "sha256": "b0aed20eb130a64042993139778d2b1dc99db4d7d0b219584611b6b10acd0811",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "balanced_iInter",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Basic.lean",
+  "kind": "theorem",
+  "line": 113,
+  "labels": [
+   "prop:balanced-sets"
+  ],
+  "sha256": "c7e1aaea2f02ddddfd13ea6acbfb47868b9289c9d6bf5004c7875b83bc5b14df",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "balanced_iUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Basic.lean",
+  "kind": "theorem",
+  "line": 100,
+  "labels": [
+   "prop:balanced-sets"
+  ],
+  "sha256": "1093b983bbd7b134c0d42eb278da6eb47be8f8a129afef66b0606b3ea7172d87",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "banach_steinhaus",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Operator/BanachSteinhaus.lean",
@@ -39452,6 +41484,45 @@
    "thm:cantor-set-ternary"
   ],
   "sha256": "346d6ebeb982e65c5695fc4239336014aa90ef215016c2ad6d81500a5a3b017a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "closedAbsConvexHull",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/AbsConvex.lean",
+  "kind": "def",
+  "line": 156,
+  "labels": [
+   "def:balanced-hull"
+  ],
+  "sha256": "b28f3404546e87403fceb35a6e4c37cc260166a18d83273ec77ba9d4e45d7335",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "closedAbsConvexHull_eq_closure_absConvexHull",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/AbsConvex.lean",
+  "kind": "theorem",
+  "line": 197,
+  "labels": [
+   "prop:balanced-hulls"
+  ],
+  "sha256": "0e93bdecf313359b1ab81aa18ed1e58d5e0f3c903202d93ba557a4f51380367f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "closedConvexHull_eq_closure_convexHull",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Topology.lean",
+  "kind": "theorem",
+  "line": 351,
+  "labels": [
+   "cor:closed-convex-hull-compact"
+  ],
+  "sha256": "eeadeaa3eccee733b6b5669fb3ebf76eeb25e7bfc6dffdd22720a882eccccc8b",
   "group": 2,
   "review": "Mathlib"
  },
@@ -39885,6 +41956,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "continuousLinearMapOfTendsto",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Barrelled.lean",
+  "kind": "def",
+  "line": 208,
+  "labels": [
+   "cor:barrelled-pointwise-limit"
+  ],
+  "sha256": "af8370ca9c1b60b0fb88c7dbbc81119ae805e9c67ae13905ecbbf3fa7818d32a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "continuousOn_iff'",
   "source": "mathlib",
   "file": "Mathlib/Topology/ContinuousOn.lean",
@@ -40063,6 +42147,19 @@
    "prop:product-continuity"
   ],
   "sha256": "92fbbf5c66b313be15e749e1a7ae96d412563f795187e751797643e277007b16",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "continuous_gauge",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Gauge.lean",
+  "kind": "theorem",
+  "line": 482,
+  "labels": [
+   "prop:minkowski-functional-continuity"
+  ],
+  "sha256": "ec81f38e5b539783a7ee7ad5898074fda2982ab8badb4f694ab39e6b2c785788",
   "group": 2,
   "review": "Mathlib"
  },
@@ -40388,6 +42485,19 @@
    "prop:continuity-comparison"
   ],
   "sha256": "3a96b62b328869fb5921161e3289a09af1270c3a94074fd88bc53100950844b0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "convexHull_union_neg_eq_absConvexHull",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/AbsConvex.lean",
+  "kind": "theorem",
+  "line": 323,
+  "labels": [
+   "prop:balanced-hulls"
+  ],
+  "sha256": "8b32ff4321d164267ea859f54ec8a20bd996cbde03db827f53671f0ddac40ab6",
   "group": 2,
   "review": "Mathlib"
  },
@@ -41066,6 +43176,110 @@
    "prop:frontier"
   ],
   "sha256": "0b4f83551e7411fa1f108f4c1bdaba2c0f7d2bb2d516469e5b5fe06812551125",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "gauge",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Gauge.lean",
+  "kind": "def",
+  "line": 56,
+  "labels": [
+   "def:minkowski-functional"
+  ],
+  "sha256": "46236ab5424a82be77489c6b5206cb336c0dc2bfa05f7f529b9a1bb40e0fb24e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "gaugeSeminorm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Gauge.lean",
+  "kind": "def",
+  "line": 520,
+  "labels": [
+   "prop:minkowski-functionals"
+  ],
+  "sha256": "b571679f4b2032e57dd1cca205a806f51dc12d3d37f9a23390446fb9516e4508",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "gaugeSeminormFamily",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/AbsConvexOpen.lean",
+  "kind": "def",
+  "line": 95,
+  "labels": [
+   "thm:locally-convex-seminorms"
+  ],
+  "sha256": "41940306c150746315548f42cf052503d557f4c3ed19bb8e9faf4d01ff9f48ec",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "gauge_add_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Gauge.lean",
+  "kind": "theorem",
+  "line": 203,
+  "labels": [
+   "prop:minkowski-functionals"
+  ],
+  "sha256": "8d7489454bfab1b09688120ea90a87bfc5bed51771bedc885925ff5a80d73ecc",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "gauge_le_one_iff_mem_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Gauge.lean",
+  "kind": "theorem",
+  "line": 501,
+  "labels": [
+   "prop:minkowski-functional-continuity"
+  ],
+  "sha256": "77a9ec4c0f40db79dcc2c9b0e9539a58dc997bdefbf3fb079cba059c0b870838",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "gauge_le_one_of_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Gauge.lean",
+  "kind": "theorem",
+  "line": 199,
+  "labels": [
+   "prop:minkowski-functionals"
+  ],
+  "sha256": "6cd93dd87cebc7763c0e9f97377f2c9ef29c1b94b8f7b0b99c5236b91ddae5b7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "gauge_lt_one_iff_mem_interior",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Gauge.lean",
+  "kind": "theorem",
+  "line": 497,
+  "labels": [
+   "prop:minkowski-functional-continuity"
+  ],
+  "sha256": "23723c2d4fc657d6bffd888899c5e3de9e8d00b17cc896173ea0d39368a64a49",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "gauge_smul_of_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Gauge.lean",
+  "kind": "theorem",
+  "line": 265,
+  "labels": [
+   "prop:minkowski-functionals"
+  ],
+  "sha256": "8da624f2f698f224172977b34fa6ce0d16e9befd18ae92cd21cbda8a3c1bec1b",
   "group": 2,
   "review": "Mathlib"
  },
@@ -41852,6 +44066,20 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isCompact_closure_of_totallyBounded_quasiComplete",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Bounded.lean",
+  "kind": "theorem",
+  "line": 582,
+  "labels": [
+   "cor:closed-convex-hull-compact",
+   "thm:quasi-complete-compact"
+  ],
+  "sha256": "03d044c8bec35f2093040bfd5a1ea56b8fc00ddf0b443adccebcb004e8de6fe8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isEmbedding_graph",
   "source": "mathlib",
   "file": "Mathlib/Topology/Constructions/SumProd.lean",
@@ -42609,6 +44837,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "locallyConvexSpace_iff_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/LocallyConvex.lean",
+  "kind": "theorem",
+  "line": 94,
+  "labels": [
+   "prop:locally-convex-bases"
+  ],
+  "sha256": "2f5b5ace5cd48823047ea8d1a4594f71b41252691f59cf6a2d57a3f76ef51732",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "lowerSemicontinuous_iff_isClosed_preimage",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+  "kind": "theorem",
+  "line": 232,
+  "labels": [
+   "def:barrelled-space"
+  ],
+  "sha256": "be116130c850e16c5c74232ea000fd20a663455f272dcc4a13a7a1e95d20fb97",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "manyOneReducible_refl",
   "source": "mathlib",
   "file": "Mathlib/Computability/Reduce.lean",
@@ -42921,6 +45175,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "mem_span_of_iInf_ker_le_ker",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Lemmas.lean",
+  "kind": "theorem",
+  "line": 401,
+  "labels": [
+   "lem:span-functionals"
+  ],
+  "sha256": "6c81e3386d83cebfd6667879f0d931888a9f2e364f052272f57ee882ea04ad8d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "mul_kstar_le_self",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Order/Kleene.lean",
@@ -42999,6 +45266,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "nhds_basis_balanced",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/BalancedCoreHull.lean",
+  "kind": "theorem",
+  "line": 320,
+  "labels": [
+   "prop:balanced-neighbourhoods"
+  ],
+  "sha256": "425e414454744ee60374bac4b8fccf75895d2659f1bcfd153a114ee697ebfe3c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "nhds_basis_closed_balanced",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/BalancedCoreHull.lean",
+  "kind": "theorem",
+  "line": 335,
+  "labels": [
+   "prop:balanced-neighbourhoods"
+  ],
+  "sha256": "077ece8f0f198e2d9a5d89d00c153d852e5cfffe71506167c5f96b078ec8c52b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "nhds_basis_open_balanced",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/BalancedCoreHull.lean",
+  "kind": "theorem",
+  "line": 328,
+  "labels": [
+   "prop:balanced-neighbourhoods"
+  ],
+  "sha256": "8211bfd1635d5b8b6d0fc3cbb408f4aa351217710cf778589607860483c2a3e4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "nhds_basis_opens",
   "source": "mathlib",
   "file": "Mathlib/Topology/Neighborhoods.lean",
@@ -43022,6 +45328,45 @@
    "prop:discrete-indiscrete"
   ],
   "sha256": "2f31c070c5c4656e5151ff488945a64955357eaf07083058b125d289fc02bd9c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "nhds_hasBasis_absConvex",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/AbsConvex.lean",
+  "kind": "theorem",
+  "line": 247,
+  "labels": [
+   "prop:locally-convex-bases"
+  ],
+  "sha256": "2514b241a8665ac2ab23e750801778b7b01ce1731bc1d0752627ca11822bf7ab",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "nhds_hasBasis_absConvex_closed",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/AbsConvex.lean",
+  "kind": "theorem",
+  "line": 261,
+  "labels": [
+   "prop:locally-convex-bases"
+  ],
+  "sha256": "6b682de990c9b272ebed44a134cd0799c535f61c43ff566057fa73139b84777f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "nhds_hasBasis_absConvex_open",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/AbsConvex.lean",
+  "kind": "theorem",
+  "line": 274,
+  "labels": [
+   "prop:locally-convex-bases"
+  ],
+  "sha256": "b42b4dc8944b7568514b2ddf978ad1a2e165089da04bd72e3655fa10318f97cb",
   "group": 2,
   "review": "Mathlib"
  },
@@ -43165,6 +45510,20 @@
    "prop:meagre"
   ],
   "sha256": "2bb2057fb4b2979346aff669b31ae26ead0ffe8c6f13851e0baba39f0abf34a2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "norm_withSeminorms",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
+  "kind": "theorem",
+  "line": 586,
+  "labels": [
+   "ex:locally-convex-spaces",
+   "prop:seminorm-topology"
+  ],
+  "sha256": "559e9890d04703bcd7d702af326837247cce66456c7d284e1ab8fd9058c75189",
   "group": 2,
   "review": "Mathlib"
  },
@@ -43637,6 +45996,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "setOfPred_gauge_lt_one_subset_self",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Gauge.lean",
+  "kind": "theorem",
+  "line": 188,
+  "labels": [
+   "prop:minkowski-functionals"
+  ],
+  "sha256": "f76e157317899bf0eeae667ae2f9121e1d8557ee216c1227c8d031e696619c15",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "smul_connectedComponent",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
@@ -43806,6 +46178,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "toWeakSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/Spaces/WeakDual.lean",
+  "kind": "def",
+  "line": 259,
+  "labels": [
+   "def:weak-topology"
+  ],
+  "sha256": "651f8706bce13f18e8ea19c0df2e9d4b3fda3dd8e831a723c0237b8f1f185c47",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "toWeakSpaceCLM",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/Spaces/WeakDual.lean",
+  "kind": "def",
+  "line": 323,
+  "labels": [
+   "prop:weak-topology"
+  ],
+  "sha256": "741a51eb5844641cbbbe3d6f5e18de30af8bcc568d16fd2d0ad9616f2d783044",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "tsum_geometric_le_of_norm_lt_one",
   "source": "mathlib",
   "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
@@ -43919,6 +46317,45 @@
    "prop:accessible-points"
   ],
   "sha256": "fcef462b8e7687b024bfb0bfe09f926c4c2a7286b1cac28ce5556d5bfdb3e95a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "withSeminorms_iff_mem_nhds_isVonNBounded",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
+  "kind": "theorem",
+  "line": 722,
+  "labels": [
+   "thm:kolmogorov-normability"
+  ],
+  "sha256": "6c40de819848db3790f64dcc6138662aac0eb9b3be271ce15d796853d3ba3ecd",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "withSeminorms_pi",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
+  "kind": "theorem",
+  "line": 1280,
+  "labels": [
+   "ex:locally-convex-spaces"
+  ],
+  "sha256": "a7215533ec4ce30f25f1c85b54706a81502a11c7887214d85d82c14a87a8e042",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "with_gaugeSeminormFamily",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/AbsConvexOpen.lean",
+  "kind": "theorem",
+  "line": 112,
+  "labels": [
+   "thm:locally-convex-seminorms"
+  ],
+  "sha256": "abada39c4644d3a3305fd10b7111dc87af8ddc6bb9feaed9b93d8060cd36bf45",
   "group": 2,
   "review": "Mathlib"
  },
@@ -44194,6 +46631,32 @@
   "sha256": "8a5ac6d0f9d8549fefc14b3c2eaa4ea06e1e2ed254825448ea3f2c3bb91b788f",
   "group": 2,
   "review": "Mathlib"
+ },
+ {
+  "decl": "AbsConvex.bipolar_eq_closure",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LocallyConvex/Bipolar.lean",
+  "kind": "theorem",
+  "line": 76,
+  "labels": [
+   "thm:bipolar"
+  ],
+  "sha256": "a88d43d69a4226fd404e50ce0e3a54089255ef1d9cab0625e2f0ecb4cb707dd0",
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AbsConvex.exists_mem_polar_norm_apply_gt_one",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LocallyConvex/Bipolar.lean",
+  "kind": "theorem",
+  "line": 52,
+  "labels": [
+   "cor:absolutely-convex-separation"
+  ],
+  "sha256": "52b92b33c7fa3c079d5f288fe60d2a1559e0487c30b66be354d5ff2ffeb400c4",
+  "group": 2,
+  "review": "Tau Ceti"
  },
  {
   "decl": "BaireMeasurableSet.eventually_eventually_left_iff_mem_residual",
@@ -44508,6 +46971,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MontelSpace.of_isClosedEmbedding",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LocallyConvex/Montel.lean",
+  "kind": "theorem",
+  "line": 42,
+  "labels": [
+   "prop:heine-borel-permanence"
+  ],
+  "sha256": "597c52093fb77d4947bbdf0f954f94b6f45ac853f9b2f8b8908820fccf390419",
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MontelSpace.pi",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LocallyConvex/Montel.lean",
+  "kind": "instance",
+  "line": 50,
+  "labels": [
+   "prop:heine-borel-permanence"
+  ],
+  "sha256": "22e9fcab0f48e1002e1bd1fd8029d039372bc10dd5a85b8ddd49973c6771cdf1",
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Path.index_eq",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Fredholm/ContinuousFamily.lean",
@@ -44517,6 +47006,19 @@
    "cor:index-homotopy"
   ],
   "sha256": "76a69d232832fb47f1b278b3c99e8e8eae23d537f6bad1f1c0bb36b9050e0661",
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SeminormFamily.frechetSeminorm",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LocallyConvex/SeminormMetric.lean",
+  "kind": "def",
+  "line": 62,
+  "labels": [
+   "thm:locally-convex-metrizable"
+  ],
+  "sha256": "b339a4044e37a391cb8bbe4aeaceea1b3b10712fa0991f99fc24a71df19e04e3",
   "group": 2,
   "review": "Tau Ceti"
  },
@@ -44848,6 +47350,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "StrongDual.bipolar_eq_closedAbsConvexHull",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LocallyConvex/Bipolar.lean",
+  "kind": "theorem",
+  "line": 92,
+  "labels": [
+   "thm:bipolar"
+  ],
+  "sha256": "e2e885a9999b682dc765fe5c00df1eae5880d35b728c9f603bb10c23b7269ec8",
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.CalkinAlgebra.isUnit_mk_iff",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Fredholm/Calkin.lean",
@@ -45135,6 +47650,33 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.exists_tendsto_sum_smul_of_tendsto_weak",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LocallyConvex/Mazur.lean",
+  "kind": "theorem",
+  "line": 97,
+  "labels": [
+   "cor:weak-convex-combinations",
+   "thm:mazur"
+  ],
+  "sha256": "042b6c2c9c4832a74260b27c625abc0f68499f89b44de89519029b0e947177d5",
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.instSeparatingDualOfLocallyConvexSpace",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LocallyConvex/Separation.lean",
+  "kind": "instance",
+  "line": 63,
+  "labels": [
+   "cor:separating-dual"
+  ],
+  "sha256": "7c094b7c194d6f6c130ceb6ec719f57dcc6913f5851c063896878f85e56bcf18",
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isFredholm_iff_exists_isCompactOperator_comp_sub_one",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Fredholm/CompactPerturbation.lean",
@@ -45248,6 +47790,45 @@
    "def:e0"
   ],
   "sha256": "8e8b81814c967f984a831d07cf328e390e4299f21a0659178ffbda9eccfa1a35",
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WithSeminorms.hasBasis_frechetSeminorm_lt",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LocallyConvex/SeminormMetric.lean",
+  "kind": "theorem",
+  "line": 146,
+  "labels": [
+   "thm:locally-convex-metrizable"
+  ],
+  "sha256": "bcaeb415b9532b213f18d246dca6bf1c709f8442f32744318beffb8b07edc641",
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WithSeminorms.toNormedAddCommGroup",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LocallyConvex/SeminormMetric.lean",
+  "kind": "abbrev",
+  "line": 220,
+  "labels": [
+   "thm:locally-convex-metrizable"
+  ],
+  "sha256": "b3884d6532bfc195058ed5ebf875e23a64ef6c0b16ec17fa6649c7a68aaae4f0",
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WithSeminorms.uniformity_eq_frechetSeminorm",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LocallyConvex/SeminormMetric.lean",
+  "kind": "theorem",
+  "line": 179,
+  "labels": [
+   "thm:locally-convex-metrizable"
+  ],
+  "sha256": "98c3a656b22de77c14406ebca06f9fb20218d096c12cdb53508eba8d9bfed872",
   "group": 2,
   "review": "Tau Ceti"
  }

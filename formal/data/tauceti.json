@@ -3,6 +3,32 @@
  "commit": "860c6c9a179f1e0b50ebf0c325d8c7ae5242a0f1",
  "note": "Excerpts of Tau Ceti (https://github.com/TauCetiProject/TauCeti), Apache License 2.0; each with its file's copyright notice.",
  "declarations": {
+  "AbsConvex.bipolar_eq_closure": {
+   "file": "TauCeti/Analysis/LocallyConvex/Bipolar.lean",
+   "module": "TauCeti.Analysis.LocallyConvex.Bipolar",
+   "line": 76,
+   "end": 83,
+   "start": 74,
+   "kind": "theorem",
+   "doc": "**The bipolar theorem:** the bipolar of a nonempty absolutely convex set equals\nits closure in the original locally convex topology.",
+   "statement": "theorem bipolar_eq_closure {s : Set E} (hs : AbsConvex 𝕜 s) (hne : s.Nonempty) :\n    (topDualPairing 𝕜 E).polar (StrongDual.polar 𝕜 s) = _root_.closure s",
+   "code": "/-- **The bipolar theorem:** the bipolar of a nonempty absolutely convex set equals\nits closure in the original locally convex topology. -/\ntheorem bipolar_eq_closure {s : Set E} (hs : AbsConvex 𝕜 s) (hne : s.Nonempty) :\n    (topDualPairing 𝕜 E).polar (StrongDual.polar 𝕜 s) = _root_.closure s := by\n  refine Subset.antisymm (fun x hx ↦ ?_) ?_\n  · by_contra h\n    obtain ⟨f, hf, hfx⟩ := hs.exists_mem_polar_norm_apply_gt_one hne h\n    exact hfx.not_ge (hx f hf)\n  · intro x hx f hf\n    exact closure_minimal hf (isClosed_le f.continuous.norm continuous_const) hx",
+   "copyright": "2026 The Tau Ceti contributors",
+   "authors": "The Tau Ceti contributors"
+  },
+  "AbsConvex.exists_mem_polar_norm_apply_gt_one": {
+   "file": "TauCeti/Analysis/LocallyConvex/Bipolar.lean",
+   "module": "TauCeti.Analysis.LocallyConvex.Bipolar",
+   "line": 52,
+   "end": 72,
+   "start": 49,
+   "kind": "theorem",
+   "doc": "A point outside the closure of a nonempty absolutely convex set is separated by a\ncontinuous linear functional whose absolute value is at most one on the set and\nstrictly greater than one at the point.",
+   "statement": "theorem exists_mem_polar_norm_apply_gt_one {s : Set E} (hs : AbsConvex 𝕜 s)\n    (hne : s.Nonempty) {x : E} (hx : x ∉ _root_.closure s) :\n    ∃ f ∈ StrongDual.polar 𝕜 s, 1 < ‖f x‖",
+   "code": "/-- A point outside the closure of a nonempty absolutely convex set is separated by a\ncontinuous linear functional whose absolute value is at most one on the set and\nstrictly greater than one at the point. -/\ntheorem exists_mem_polar_norm_apply_gt_one {s : Set E} (hs : AbsConvex 𝕜 s)\n    (hne : s.Nonempty) {x : E} (hx : x ∉ _root_.closure s) :\n    ∃ f ∈ StrongDual.polar 𝕜 s, 1 < ‖f x‖ := by\n  have : ContinuousSMul ℝ E := IsScalarTower.continuousSMul 𝕜\n  obtain ⟨f, u, hfu, hux⟩ := RCLike.geometric_hahn_banach_closed_point (𝕜 := 𝕜)\n    (hs.2.lift ℝ).closure isClosed_closure hx\n  have hu : 0 < u := by\n    simpa using hfu 0 (subset_closure (hs.1.zero_mem hne))\n  have hnorm (y : E) (hy : y ∈ s) : ‖f y‖ ≤ u := by\n    obtain ⟨c, hc, heq⟩ := RCLike.exists_norm_eq_mul_self (f y)\n    have h := hfu (c • y) (subset_closure (hs.1.smul_mem hc.le hy))\n    simpa only [map_smul, smul_eq_mul, ← heq, RCLike.ofReal_re] using h.le\n  refine ⟨(u⁻¹ : ℝ) • f, ?_, ?_⟩\n  · rw [StrongDual.mem_polar_iff]\n    intro y hy\n    simpa only [smul_apply, norm_smul, Real.norm_eq_abs,\n      abs_inv, abs_of_pos hu, ← div_eq_inv_mul, div_self hu.ne'] using\n      (div_le_div_of_nonneg_right (hnorm y hy) hu.le)\n  · have hlt : u < ‖f x‖ := hux.trans_le (RCLike.re_le_norm _)\n    simpa only [smul_apply, norm_smul, Real.norm_eq_abs,\n      abs_inv, abs_of_pos hu, ← div_eq_inv_mul] using (one_lt_div hu).mpr hlt",
+   "copyright": "2026 The Tau Ceti contributors",
+   "authors": "The Tau Ceti contributors"
+  },
   "BaireMeasurableSet.eventually_eventually_left_iff_mem_residual": {
    "file": "TauCeti/Topology/Baire/KuratowskiUlam.lean",
    "module": "TauCeti.Topology.Baire.KuratowskiUlam",
@@ -315,6 +341,32 @@
    "copyright": "2026 The Tau Ceti contributors",
    "authors": "The Tau Ceti contributors"
   },
+  "MontelSpace.of_isClosedEmbedding": {
+   "file": "TauCeti/Analysis/LocallyConvex/Montel.lean",
+   "module": "TauCeti.Analysis.LocallyConvex.Montel",
+   "line": 42,
+   "end": 47,
+   "start": 41,
+   "kind": "theorem",
+   "doc": "A space with a continuous linear closed embedding into a Montel space is a Montel space.",
+   "statement": "theorem of_isClosedEmbedding [MontelSpace 𝕜 F] (f : E →L[𝕜] F) (hf : Topology.IsClosedEmbedding f) :\n    MontelSpace 𝕜 E",
+   "code": "/-- A space with a continuous linear closed embedding into a Montel space is a Montel space. -/\ntheorem of_isClosedEmbedding [MontelSpace 𝕜 F] (f : E →L[𝕜] F) (hf : Topology.IsClosedEmbedding f) :\n    MontelSpace 𝕜 E where\n  heine_borel s hs hb := by\n    have hc : IsCompact (f '' s) :=\n      isCompact_of_isClosed_of_isVonNBounded 𝕜 (hf.isClosedMap s hs) (hb.image f)\n    simpa only [preimage_image_eq s hf.injective] using hf.isCompact_preimage hc",
+   "copyright": "2026 The Tau Ceti contributors",
+   "authors": "The Tau Ceti contributors"
+  },
+  "MontelSpace.pi": {
+   "file": "TauCeti/Analysis/LocallyConvex/Montel.lean",
+   "module": "TauCeti.Analysis.LocallyConvex.Montel",
+   "line": 50,
+   "end": 59,
+   "start": 49,
+   "kind": "instance",
+   "doc": "A product of Hausdorff topological vector spaces that are Montel spaces is a Montel space.",
+   "statement": "instance pi {ι : Type*} {E : ι → Type*} [∀ i, AddCommGroup (E i)] [∀ i, Module 𝕜 (E i)]\n    [∀ i, TopologicalSpace (E i)] [∀ i, IsTopologicalAddGroup (E i)]\n    [∀ i, ContinuousConstSMul 𝕜 (E i)] [∀ i, T1Space (E i)] [∀ i, MontelSpace 𝕜 (E i)] :\n    MontelSpace 𝕜 (∀ i, E i)",
+   "code": "/-- A product of Hausdorff topological vector spaces that are Montel spaces is a Montel space. -/\ninstance pi {ι : Type*} {E : ι → Type*} [∀ i, AddCommGroup (E i)] [∀ i, Module 𝕜 (E i)]\n    [∀ i, TopologicalSpace (E i)] [∀ i, IsTopologicalAddGroup (E i)]\n    [∀ i, ContinuousConstSMul 𝕜 (E i)] [∀ i, T1Space (E i)] [∀ i, MontelSpace 𝕜 (E i)] :\n    MontelSpace 𝕜 (∀ i, E i) where\n  heine_borel s hs hb := by\n    have hc (i : ι) : IsCompact (closure (Function.eval i '' s)) :=\n      isCompact_of_isClosed_of_isVonNBounded 𝕜 isClosed_closure\n        (hb.image (ContinuousLinearMap.proj (R := 𝕜) (φ := E) i)).closure\n    exact (isCompact_univ_pi hc).of_isClosed_subset hs fun x hx i _ ↦\n      subset_closure (mem_image_of_mem _ hx)",
+   "copyright": "2026 The Tau Ceti contributors",
+   "authors": "The Tau Ceti contributors"
+  },
   "Path.index_eq": {
    "file": "TauCeti/Analysis/Fredholm/ContinuousFamily.lean",
    "module": "TauCeti.Analysis.Fredholm.ContinuousFamily",
@@ -325,6 +377,19 @@
    "doc": "The endpoints of a continuous path of Fredholm operators have the same index.",
    "statement": "theorem _root_.Path.index_eq {T S : E →L[K] F} (A : Path T S)\n    (hFredholm : ∀ t, ContinuousLinearMap.IsFredholm (A t)) :\n    ContinuousLinearMap.index T = ContinuousLinearMap.index S",
    "code": "/-- The endpoints of a continuous path of Fredholm operators have the same index. -/\ntheorem _root_.Path.index_eq {T S : E →L[K] F} (A : Path T S)\n    (hFredholm : ∀ t, ContinuousLinearMap.IsFredholm (A t)) :\n    ContinuousLinearMap.index T = ContinuousLinearMap.index S := by\n  simpa only [A.source, A.target] using\n    Continuous.index_eq_of_preconnectedSpace A.continuous hFredholm 0 1",
+   "copyright": "2026 The Tau Ceti contributors",
+   "authors": "The Tau Ceti contributors"
+  },
+  "SeminormFamily.frechetSeminorm": {
+   "file": "TauCeti/Analysis/LocallyConvex/SeminormMetric.lean",
+   "module": "TauCeti.Analysis.LocallyConvex.SeminormMetric",
+   "line": 62,
+   "end": 76,
+   "start": 59,
+   "kind": "def",
+   "doc": "The **Fréchet group seminorm** `x ↦ ∑' n, 2⁻¹ ^ n * min 1 (p n x)` of a countable family of\nseminorms. Each term is truncated at `1` and weighted by `2⁻¹ ^ n`, so the series converges and\nis bounded by `2`. It is subadditive and invariant under negation, but not homogeneous.",
+   "statement": "def frechetSeminorm : AddGroupSeminorm E",
+   "code": "/-- The **Fréchet group seminorm** `x ↦ ∑' n, 2⁻¹ ^ n * min 1 (p n x)` of a countable family of\nseminorms. Each term is truncated at `1` and weighted by `2⁻¹ ^ n`, so the series converges and\nis bounded by `2`. It is subadditive and invariant under negation, but not homogeneous. -/\ndef frechetSeminorm : AddGroupSeminorm E where\n  toFun x := ∑' n, (2⁻¹ : ℝ) ^ n * min 1 (p n x)\n  map_zero' := by simp\n  add_le' x y := by\n    rw [← (summable_frechetTerm p x).tsum_add (summable_frechetTerm p y)]\n    refine (summable_frechetTerm p (x + y)).tsum_le_tsum (fun n ↦ ?_)\n      ((summable_frechetTerm p x).add (summable_frechetTerm p y))\n    rw [← mul_add]\n    gcongr\n    -- Truncation at `1` preserves subadditivity of nonnegative quantities.\n    have := map_add_le_add (p n) x y\n    have := apply_nonneg (p n) x\n    have := apply_nonneg (p n) y\n    grind\n  neg' x := by simp",
    "copyright": "2026 The Tau Ceti contributors",
    "authors": "The Tau Ceti contributors"
   },
@@ -653,6 +718,19 @@
    "copyright": "2026 The Tau Ceti contributors",
    "authors": "The Tau Ceti contributors"
   },
+  "StrongDual.bipolar_eq_closedAbsConvexHull": {
+   "file": "TauCeti/Analysis/LocallyConvex/Bipolar.lean",
+   "module": "TauCeti.Analysis.LocallyConvex.Bipolar",
+   "line": 92,
+   "end": 101,
+   "start": 90,
+   "kind": "theorem",
+   "doc": "**The bipolar theorem for an arbitrary set.** Its bipolar is the closed absolutely\nconvex hull of the set together with zero, including when the set is empty.",
+   "statement": "theorem bipolar_eq_closedAbsConvexHull (s : Set E) :\n    (topDualPairing 𝕜 E).polar (polar 𝕜 s) = closedAbsConvexHull 𝕜 (insert 0 s)",
+   "code": "/-- **The bipolar theorem for an arbitrary set.** Its bipolar is the closed absolutely\nconvex hull of the set together with zero, including when the set is empty. -/\ntheorem bipolar_eq_closedAbsConvexHull (s : Set E) :\n    (topDualPairing 𝕜 E).polar (polar 𝕜 s) = closedAbsConvexHull 𝕜 (insert 0 s) := by\n  have hpolar : polar 𝕜 (insert 0 s) = polar 𝕜 s := by\n    ext f\n    simp [mem_polar_iff]\n  have hne : (closedAbsConvexHull 𝕜 (insert 0 s)).Nonempty :=\n    ⟨0, subset_closedAbsConvexHull (mem_insert _ _)⟩\n  have h := absConvex_convexClosedHull.bipolar_eq_closure (𝕜 := 𝕜) hne\n  simpa only [polar_closedAbsConvexHull, hpolar, isClosed_closedAbsConvexHull.closure_eq]\n    using h",
+   "copyright": "2026 The Tau Ceti contributors",
+   "authors": "The Tau Ceti contributors"
+  },
   "TauCeti.CalkinAlgebra.isUnit_mk_iff": {
    "file": "TauCeti/Analysis/Fredholm/Calkin.lean",
    "module": "TauCeti.Analysis.Fredholm.Calkin",
@@ -939,6 +1017,32 @@
    "copyright": "2026 The Tau Ceti contributors",
    "authors": "The Tau Ceti contributors"
   },
+  "TauCeti.exists_tendsto_sum_smul_of_tendsto_weak": {
+   "file": "TauCeti/Analysis/LocallyConvex/Mazur.lean",
+   "module": "TauCeti.Analysis.LocallyConvex.Mazur",
+   "line": 97,
+   "end": 105,
+   "start": 93,
+   "kind": "theorem",
+   "doc": "**Mazur's lemma**, in sequential form: if the weak limit has a countable neighbourhood\nbasis (for instance in a seminormed space), choose a finite real convex combination from the\n`n`th tail for every `n`, so that the combinations converge to the weak limit in the original\ntopology.",
+   "statement": "theorem exists_tendsto_sum_smul_of_tendsto_weak {u : ℕ → E} {x : E}\n    [IsCountablyGenerated (𝓝 x)]\n    (hu : Tendsto (fun n ↦ toWeakSpace 𝕜 E (u n)) atTop (𝓝 (toWeakSpace 𝕜 E x))) :\n    ∃ (s : ℕ → Finset ℕ) (w : ℕ → ℕ → ℝ),\n      (∀ n i, i ∈ s n → 0 ≤ w n i) ∧ (∀ n, (∑ i ∈ s n, w n i) = 1) ∧\n        Tendsto (fun n ↦ ∑ i ∈ s n, w n i • u (n + i)) atTop (𝓝 x)",
+   "code": "/-- **Mazur's lemma**, in sequential form: if the weak limit has a countable neighbourhood\nbasis (for instance in a seminormed space), choose a finite real convex combination from the\n`n`th tail for every `n`, so that the combinations converge to the weak limit in the original\ntopology. -/\ntheorem exists_tendsto_sum_smul_of_tendsto_weak {u : ℕ → E} {x : E}\n    [IsCountablyGenerated (𝓝 x)]\n    (hu : Tendsto (fun n ↦ toWeakSpace 𝕜 E (u n)) atTop (𝓝 (toWeakSpace 𝕜 E x))) :\n    ∃ (s : ℕ → Finset ℕ) (w : ℕ → ℕ → ℝ),\n      (∀ n i, i ∈ s n → 0 ≤ w n i) ∧ (∀ n, (∑ i ∈ s n, w n i) = 1) ∧\n        Tendsto (fun n ↦ ∑ i ∈ s n, w n i • u (n + i)) atTop (𝓝 x) := by\n  obtain ⟨V, hV⟩ := (𝓝 x).exists_antitone_basis\n  choose s w hw hsum hmem using fun n ↦ exists_sum_smul_mem_of_tendsto_weak hu n (hV.mem n)\n  exact ⟨s, w, hw, hsum, hV.tendsto hmem⟩",
+   "copyright": "2026 The Tau Ceti contributors",
+   "authors": "The Tau Ceti contributors"
+  },
+  "TauCeti.instSeparatingDualOfLocallyConvexSpace": {
+   "file": "TauCeti/Analysis/LocallyConvex/Separation.lean",
+   "module": "TauCeti.Analysis.LocallyConvex.Separation",
+   "line": 63,
+   "end": 67,
+   "start": 61,
+   "kind": "instance",
+   "doc": "In a `T₁` locally convex topological vector space over `ℝ` or `ℂ`, continuous `𝕜`-linear\nfunctionals separate points.",
+   "statement": "instance instSeparatingDualOfLocallyConvexSpace {𝕜 E : Type*} [RCLike 𝕜] [AddCommGroup E]\n    [Module 𝕜 E] [Module ℝ E] [IsScalarTower ℝ 𝕜 E] [TopologicalSpace E] [IsTopologicalAddGroup E]\n    [ContinuousSMul 𝕜 E] [LocallyConvexSpace ℝ E] [T1Space E] : SeparatingDual 𝕜 E",
+   "code": "/-- In a `T₁` locally convex topological vector space over `ℝ` or `ℂ`, continuous `𝕜`-linear\nfunctionals separate points. -/\ninstance instSeparatingDualOfLocallyConvexSpace {𝕜 E : Type*} [RCLike 𝕜] [AddCommGroup E]\n    [Module 𝕜 E] [Module ℝ E] [IsScalarTower ℝ 𝕜 E] [TopologicalSpace E] [IsTopologicalAddGroup E]\n    [ContinuousSMul 𝕜 E] [LocallyConvexSpace ℝ E] [T1Space E] : SeparatingDual 𝕜 E :=\n  ⟨fun x hx ↦\n    RCLike.geometric_hahn_banach_point_point hx |>.imp fun _ hf hf' ↦ by simp [hf'] at hf⟩",
+   "copyright": "2026 The Tau Ceti contributors",
+   "authors": "The Tau Ceti contributors"
+  },
   "TauCeti.isFredholm_iff_exists_isCompactOperator_comp_sub_one": {
    "file": "TauCeti/Analysis/Fredholm/CompactPerturbation.lean",
    "module": "TauCeti.Analysis.Fredholm.CompactPerturbation",
@@ -1053,6 +1157,45 @@
    "doc": "The **Vitali relation** on `ℝ`: `x` and `y` are related when `y - x` is rational. It is the\nrelation of lying in the same coset of the image of `Rat.castHom ℝ`. It is named `vitaliRel`, as\n`TauCeti.vitali` is Vitali's convergence theorem for holomorphic maps.",
    "statement": "noncomputable def vitaliRel : Setoid ℝ",
    "code": "/-- The **Vitali relation** on `ℝ`: `x` and `y` are related when `y - x` is rational. It is the\nrelation of lying in the same coset of the image of `Rat.castHom ℝ`. It is named `vitaliRel`, as\n`TauCeti.vitali` is Vitali's convergence theorem for holomorphic maps. -/\nnoncomputable def vitaliRel : Setoid ℝ :=\n  QuotientAddGroup.leftRel (Rat.castHom ℝ).toAddMonoidHom.range",
+   "copyright": "2026 The Tau Ceti contributors",
+   "authors": "The Tau Ceti contributors"
+  },
+  "WithSeminorms.hasBasis_frechetSeminorm_lt": {
+   "file": "TauCeti/Analysis/LocallyConvex/SeminormMetric.lean",
+   "module": "TauCeti.Analysis.LocallyConvex.SeminormMetric",
+   "line": 146,
+   "end": 162,
+   "start": 144,
+   "kind": "theorem",
+   "doc": "If the topology is induced by a countable family of seminorms `p`, the sublevel sets\n`{x | p.frechetSeminorm x < ε}`, `0 < ε`, form a basis of the neighbourhoods of `0`.",
+   "statement": "theorem hasBasis_frechetSeminorm_lt [TopologicalSpace E] (hp : WithSeminorms p) :\n    (𝓝 (0 : E)).HasBasis (fun ε : ℝ ↦ 0 < ε) fun ε ↦ {x | p.frechetSeminorm x < ε}",
+   "code": "/-- If the topology is induced by a countable family of seminorms `p`, the sublevel sets\n`{x | p.frechetSeminorm x < ε}`, `0 < ε`, form a basis of the neighbourhoods of `0`. -/\ntheorem hasBasis_frechetSeminorm_lt [TopologicalSpace E] (hp : WithSeminorms p) :\n    (𝓝 (0 : E)).HasBasis (fun ε : ℝ ↦ 0 < ε) fun ε ↦ {x | p.frechetSeminorm x < ε} := by\n  refine hp.hasBasis_zero_ball.to_hasBasis ?_ fun ε hε ↦ ?_\n  · rintro ⟨s, r⟩ (hr : 0 < r)\n    -- `s ⊆ range N`, and a Fréchet bound `2⁻¹ ^ N * min 1 r` controls each `p n`, `n < N`.\n    obtain ⟨N, hN⟩ := s.exists_nat_subset_range\n    refine ⟨2⁻¹ ^ N * min 1 r, by positivity, fun x (hx : p.frechetSeminorm x < _) ↦ ?_⟩\n    rw [Seminorm.mem_ball_zero]\n    refine Seminorm.finset_sup_apply_lt hr fun n hn ↦ p.lt_of_frechetSeminorm_lt (hx.trans_le ?_)\n    exact mul_le_mul_of_nonneg_right (pow_le_pow_of_le_one (by norm_num) (by norm_num)\n      (Finset.mem_range.1 (hN hn)).le) (by positivity)\n  · -- The tail of the geometric series beyond `N` is less than `ε / 2`.\n    obtain ⟨N, hN⟩ := exists_pow_lt_of_lt_one (by positivity : 0 < ε / 4)\n      (by norm_num : (2⁻¹ : ℝ) < 1)\n    refine ⟨(Finset.range N, ε / 4), by positivity, fun x hx ↦ ?_⟩\n    rw [Seminorm.mem_ball_zero] at hx\n    exact (p.frechetSeminorm_le x N).trans_lt (by linarith)",
+   "copyright": "2026 The Tau Ceti contributors",
+   "authors": "The Tau Ceti contributors"
+  },
+  "WithSeminorms.toNormedAddCommGroup": {
+   "file": "TauCeti/Analysis/LocallyConvex/SeminormMetric.lean",
+   "module": "TauCeti.Analysis.LocallyConvex.SeminormMetric",
+   "line": 220,
+   "end": 224,
+   "start": 217,
+   "kind": "abbrev",
+   "doc": "The **Fréchet metric** of a countable family of seminorms inducing the topology of a T₀\nuniform additive group `E` is a metric: the normed additive group structure on `E` with norm\n`p.frechetSeminorm`, whose uniformity is definitionally the given one.",
+   "statement": "abbrev toNormedAddCommGroup [T0Space E] : NormedAddCommGroup E",
+   "code": "/-- The **Fréchet metric** of a countable family of seminorms inducing the topology of a T₀\nuniform additive group `E` is a metric: the normed additive group structure on `E` with norm\n`p.frechetSeminorm`, whose uniformity is definitionally the given one. -/\nabbrev toNormedAddCommGroup [T0Space E] : NormedAddCommGroup E :=\n  letI := hp.toSeminormedAddCommGroup\n  NormedAddCommGroup.ofSeparation fun x hx ↦ by\n    have : Inseparable x 0 := Metric.inseparable_iff.2 (by rwa [dist_zero_right])\n    exact this.eq",
+   "copyright": "2026 The Tau Ceti contributors",
+   "authors": "The Tau Ceti contributors"
+  },
+  "WithSeminorms.uniformity_eq_frechetSeminorm": {
+   "file": "TauCeti/Analysis/LocallyConvex/SeminormMetric.lean",
+   "module": "TauCeti.Analysis.LocallyConvex.SeminormMetric",
+   "line": 179,
+   "end": 188,
+   "start": 176,
+   "kind": "theorem",
+   "doc": "If the topology of a uniform additive group `E` is induced by a countable family of\nseminorms `p`, the uniformity of `E` is the uniformity of the pseudometric\n`(x, y) ↦ p.frechetSeminorm (-x + y)` of `AddGroupSeminorm.toSeminormedAddCommGroup`.",
+   "statement": "theorem uniformity_eq_frechetSeminorm [UniformSpace E] [IsUniformAddGroup E]\n    (hp : WithSeminorms p) :\n    𝓤 E = @uniformity E p.frechetSeminorm.toSeminormedAddCommGroup.toUniformSpace",
+   "code": "/-- If the topology of a uniform additive group `E` is induced by a countable family of\nseminorms `p`, the uniformity of `E` is the uniformity of the pseudometric\n`(x, y) ↦ p.frechetSeminorm (-x + y)` of `AddGroupSeminorm.toSeminormedAddCommGroup`. -/\ntheorem uniformity_eq_frechetSeminorm [UniformSpace E] [IsUniformAddGroup E]\n    (hp : WithSeminorms p) :\n    𝓤 E = @uniformity E p.frechetSeminorm.toSeminormedAddCommGroup.toUniformSpace := by\n  refine hp.hasBasis_uniformity_frechetSeminorm.eq_of_same_basis ?_\n  let := p.frechetSeminorm.toSeminormedAddCommGroup\n  convert Metric.uniformity_basis_dist (α := E) using 3 with ε\n  ext xy\n  -- The norm of `AddGroupSeminorm.toSeminormedAddCommGroup` is the seminorm itself.\n  rw [dist_eq_norm]\n  rfl",
    "copyright": "2026 The Tau Ceti contributors",
    "authors": "The Tau Ceti contributors"
   }
