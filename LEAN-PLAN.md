@@ -403,15 +403,61 @@ headings are to be read, and improved where the label is terse. For example:
         polish-subgroups complexity-classes --with-dependencies
 
 writes `_roadmaps/SetTheory/`, which git ignores: the roadmaps are not kept in
-ModernMath. `--with-dependencies` adds the entries of the same sub-area that the chosen
-ones need. The tool then checks what TauCetiRoadmap's rules let it check: the order of the
-parts of each README, that every reference of a `*Needs:*` paragraph names a section,
-layer or roadmap of the export that exists, that no sections need each other in a cycle,
-and that the wording is timeless. It also reports the entries of other sub-areas that the
-export needs: those are exported too, or cited through the roadmaps of Tau Ceti that build
-them. On 20 December 2026 every one of the 40 sub-areas that hold entries exported, as
-263 roadmaps, with no finding of these checks. `Suggested.lean` is not compiled by the
-tool.
+ModernMath. Without `--strict`, `--with-dependencies` adds entries of the same sub-area.
+This remains a **partial export**: missing external roadmaps are reported and marked
+unresolved in the supplier-contract section. A successful partial check does not claim
+global completeness. The reported export of 263 roadmaps on 20 December 2026 used these
+local checks only.
+
+For a global dependency export and strict validation, add `--strict`:
+
+    python3 formal/tools/roadmap.py 03Exx --entries polish-group-actions vaught-transforms \
+        polish-subgroups complexity-classes --with-dependencies --strict \
+        --out _roadmaps-strict --report _roadmaps-strict/validation.json
+
+`--strict --with-dependencies` closes across **all** sub-areas, preserves the MSC2020
+hierarchy and writes one top-level directory per needed sub-area. Because an entry is
+exported in full, the closure includes every target of every required entry, not only
+the initially cited sections. `--name` changes only the requested sub-area's directory;
+additional sub-areas retain their default names. Names must not collide.
+
+`--strict` without `--with-dependencies` keeps the selected export small and fails if
+its transitive requirements are not supplied. It still inspects the full reachable
+source graph, so leaving an entry outside the export cannot hide a cross-area cycle.
+Strict validation combines:
+
+- the raw statement and proof dependencies, including self-edges, unknown labels and
+  dependencies reached through remarks or other prose;
+- one graph of the rendered sections in all directories written by this invocation,
+  expanding whole-roadmap and layer references and detecting cross-area cycles;
+- checks that each referenced roadmap, layer and section exists, without treating stale
+  sibling output directories as evidence;
+- the README order and timeless-wording checks, plus duplicate-name and duplicate-ID
+  checks.
+
+A named external roadmap is a requirement, not evidence that its targets have been
+proved. Only a covering `same`, `general` or `definition` link to Mathlib or Tau Ceti
+can terminate a source dependency. Its check date must be valid; its declarations must
+all occur in the pinned inventory; every extraction shard must agree with the source
+pin; and no declaration may be private, an axiom or recorded as depending on `sorryAx`.
+Partial and related matches do not discharge targets. Invalid covering links remain
+explicit strict-validation problems, even when another link for the statement is valid.
+The checked date and mathematical match remain reviewed repository metadata: this tool
+checks their consistency and does not re-prove the match or compile Lean. A URL, a
+roadmap name or the heading `Exact supplier contracts` alone cannot discharge a need.
+
+Exit status **0** means the selected mode's checks passed. Status **1** means validation
+failed, including local problems in partial mode or unresolved requirements in strict
+mode. Status **2** denotes usage or input/output errors. Draft files remain available
+after validation failure. `--report PATH` writes a JSON report with the mode, counts,
+required and exported entries, unresolved entries, problems, advisory ordering notes, and
+supplier contracts with their pins. The report must be outside the exported sub-area
+directories so it cannot overwrite validated roadmap files. Its `valid` field is relative
+to its `mode`.
+
+`Suggested.lean` is not compiled by the tool. A passing dependency check does not certify
+mathematical completeness of the recorded dependencies, statement equivalence or Lean
+compilation; the human review below remains necessary.
 
 **What this asks of the entries.** Tau Ceti's rules for roadmaps are rules for every
 entry, those already written included (AGENTS.md, rule 7), and most are rules of

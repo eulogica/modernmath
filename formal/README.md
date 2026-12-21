@@ -266,3 +266,24 @@ Mathlib's copyright header ("Copyright (c) YEAR AUTHORS. All rights reserved. /
 Released under Apache 2.0 license as described in the file LICENSE. / Authors:
 ..."), and follows Mathlib's naming conventions, style and documentation
 guidelines. LEAN-PLAN.md describes the library and the way to Mathlib.
+
+## Roadmap export validation
+
+`python3 formal/tools/roadmap.py --list` lists the sub-areas available for export.
+The default mode supports partial exports and reports dependencies outside their scope.
+Use `--strict --with-dependencies` to export the transitive entry closure across sub-areas
+and validate it globally. Use `--strict` alone to keep an explicitly selected subset and
+fail on requirements that the subset does not supply. Full usage, supplier trust rules
+and exit statuses are in [LEAN-PLAN.md](../LEAN-PLAN.md#exporting-to-tau-ceti-as-roadmaps).
+
+Strict mode checks the raw source graph as well as a single graph over the written
+roadmap directories. It detects cross-area cycles and source dependencies that rendering
+would omit. It accepts a library supplier only when its covering link agrees with the
+pinned declaration inventories; an external roadmap reference remains a required target,
+not a proved supplier. This is metadata and dependency validation, not a Lean build.
+
+Exit status is 0 for success in the selected mode, 1 for validation problems, and 2 for
+usage or input/output errors. `--report PATH` saves the validation evidence as JSON;
+written drafts remain available when validation returns 1. Regression tests are in
+`latex/tools/tests/test_roadmap.py` and `test_roadmap_strict.py` and run with the normal
+`python3 -m unittest discover -s latex/tools/tests -p 'test_*.py'` suite.

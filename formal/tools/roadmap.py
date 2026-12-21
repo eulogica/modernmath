@@ -23,8 +23,10 @@ Each entry is turned into a roadmap as follows (the table in LEAN-PLAN.md):
     its layer as prose; an example is a section if a statement uses it, and otherwise a
     worked example;
   * a statement that Mathlib or Tau Ceti already formalises (formal/links/, match same,
-    general or definition) is not a target: it is cited by its declaration, where it is
-    needed, and listed in ## Exact supplier contracts;
+    general or definition, with consistent pinned declaration evidence) is not a target:
+    it is cited by its declaration, where it is needed, and listed in ## Exact supplier
+    contracts; an external roadmap requirement is explicitly marked unresolved until
+    that roadmap is included or a covering declaration contract is verified;
   * ## Scope and ownership, ## Provenance (the entry and each section's statement in
     ModernMath, kept secondary) and ## References (the works the roadmap cites);
   * Suggested.lean is the entry's statement file (formal/lean/ModernMath/Statements), with
@@ -41,12 +43,22 @@ to be reordered, and the like.
 
 Usage: python3 formal/tools/roadmap.py --list
        python3 formal/tools/roadmap.py 03Exx [--entries STEM ...] [--with-dependencies]
-                                             [--name NAME] [--out DIR]
+                                             [--strict] [--name NAME] [--out DIR]
+                                             [--report JSON]
+
+Without --strict, --with-dependencies retains its same-sub-area scope and unresolved
+external roadmaps are reported without failing a valid partial export. --strict checks
+the transitive source graph across all sub-areas and rejects unresolved needs; combined
+with --with-dependencies it exports the global closure, grouped by MSC2020 sub-area.
+Exit statuses: 0 for successful validation in the selected mode, 1 for validation
+problems (written drafts are kept), 2 for usage or input/output errors.
 """
 import argparse
+import json
 import re
 import shutil
 import sys
+from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -290,8 +302,23 @@ class Library:
         self.src = site_map.read(layout.LATEX)
         self.alias = self.src["aliases"]
         self.statements = {s["label"]: s for s in self.src["statements"]}
-        self.links = formal.links()
-        self.data = formal.data()
+        # Translate data-schema failures at the reader boundary, without hiding errors
+        # in planning, rendering or validation behind an input-error exit status.
+        try:
+            self.sources = formal.sources()
+            if not isinstance(self.sources, dict) or not all(
+                    isinstance(k, str) and isinstance(v, dict) for k, v in self.sources.items()):
+                raise ValueError("sources.yaml must map source names to source metadata")
+            self.source_data_problems = inventory_problems(self.sources)
+            self.links = formal.links()
+            for label, links in self.links.items():
+                if not isinstance(label, str) or not all(
+                        isinstance(l["source"], str) and isinstance(l["match"], str)
+                        and all(isinstance(d, str) for d in l["decls"]) for l in links):
+                    raise ValueError(f"invalid formal link for {label!r}")
+            self.data = formal.data()
+        except (KeyError, TypeError, AttributeError, formal.yaml.YAMLError) as exc:
+            raise ValueError(f"invalid formal sources, links or declaration inventory: {exc}") from exc
         self.strands = strand_of_stems()
         self.subarea = {s: code for code, (_, stems) in self.strands.items() for s in stems}
         classes = msc.read()
@@ -322,16 +349,40 @@ class Library:
         self._plans = {}
 
     def canon(self, label):
-        return self.alias.get(label, label)
+        seen = set()
+        while label in self.alias:
+            if label in seen:
+                raise ValueError(f"a cycle of label aliases includes {label}")
+            seen.add(label)
+            label = self.alias[label]
+        return label
 
     def supplied(self, label):
-        """The links of a statement to Mathlib or Tau Ceti that make it no target."""
+        """Covering links with consistent pinned inventory evidence, not just a mention.
+
+        This verifies recorded contracts, not the mathematical match or a new Lean build.
+        A partial/related link, or an invalid covering link, never removes a target.
+        """
+        label = self.canon(label)
+        if label not in self.statements:
+            return []
         return [l for l in self.links.get(label, [])
-                if l["source"] in SUPPLIERS and l["match"] in SUPPLIED]
+                if l["source"] in SUPPLIERS and l["match"] in SUPPLIED
+                and not supplier_problems(self, l)]
+
+    def raw_needs(self, label):
+        """Statement and proof dependencies, including self-edges, before rendering."""
+        label = self.canon(label)
+        d = self.src["deps"].get(label, {"statement": [], "proof": []})
+        return list(dict.fromkeys(self.canon(x) for x in d["statement"] + d["proof"]))
 
     def needs(self, label):
-        d = self.src["deps"].get(label, {"statement": [], "proof": []})
-        return [self.canon(x) for x in d["statement"] + d["proof"] if self.canon(x) != label]
+        return [x for x in self.raw_needs(label) if x != self.canon(label)]
+
+    def owner(self, label):
+        label = self.canon(label)
+        return (self.statements.get(label, {}).get("file") or self.section_entry.get(label)
+                or self.subsection.get(label, {}).get("file") or self.tables.get(label))
 
     def plan(self, stem):
         if stem not in self._plans:
@@ -700,13 +751,19 @@ class Writer:
                     rows.append(f"- **{what}** ({KIND_NAME.get(st.get('kind'), 'Statement')}, match "
                                 f"`{l['match']}`): " + ", ".join(decls) + "." + note)
             if rows:
-                out += [f"### From {SUPPLIERS[source]}", ""] + rows + [""]
+                pin = lib.sources[source]["commit"]
+                out += [f"### From {SUPPLIERS[source]}", "",
+                        f"Verified against the declaration inventory pinned to `{pin}`. "
+                        "The recorded match is a reviewed contract, not a new Lean build.", ""] + rows + [""]
         for name in sorted(self.other):
             stem = next(s for s in lib.subarea if lib.name[s] == name)
             other = lib.plan(stem)
             ids = sorted(self.other[name], key=section_key)
             rows = [f"- {i} {self.text(other.heads[i])}" if i in other.heads else f"- {i}" for i in ids]
-            out += [f"### From {name}", ""] + (rows or [f"- the roadmap as a whole"]) + [""]
+            status = ("Required roadmap targets included in this export." if stem in self.exported else
+                      "**Unresolved in this export.** These targets need their roadmap or "
+                      "verified covering declaration contracts.")
+            out += [f"### From {name}", "", status, ""] + (rows or [f"- the roadmap as a whole"]) + [""]
         if len(out) == 2:
             out += ["None beyond Mathlib.", ""]
         return "\n".join(out).rstrip()
@@ -830,6 +887,178 @@ def suggested(lib, plan, root):
 
 # --------------------------------------------------------------------------- checking
 
+def inventory_problems(sources, folder=None):
+    """Check every extraction shard: formal.data() merges them and keeps only one pin."""
+    problems = {}
+    folder = Path(folder) if folder is not None else formal.FORMAL / "data"
+    for path in sorted(folder.glob("*.json")):
+        data = json.loads(path.read_text(encoding="utf-8"))
+        if (not isinstance(data, dict) or not isinstance(data.get("source"), str)
+                or not isinstance(data.get("commit"), str)
+                or not isinstance(data.get("declarations"), dict)
+                or not all(isinstance(k, str) and isinstance(v, dict)
+                           for k, v in data.get("declarations", {}).items())):
+            raise ValueError(f"{path}: expected source, commit and a declaration mapping")
+        for decl, info in data["declarations"].items():
+            if ("axioms" in info and (not isinstance(info["axioms"], list)
+                                      or not all(isinstance(a, str) for a in info["axioms"]))):
+                raise ValueError(f"{path}, {decl}: axioms must be a list of strings")
+            if "exported" in info and not isinstance(info["exported"], bool):
+                raise ValueError(f"{path}, {decl}: exported must be a boolean")
+        source = data["source"]
+        if source in SUPPLIERS and data.get("commit") != sources.get(source, {}).get("commit"):
+            problems.setdefault(source, []).append(f"{path.name}: extraction commit "
+                                                  f"{data.get('commit')} differs from the source pin")
+    return problems
+
+
+def supplier_problems(lib, link):
+    """Mechanical evidence required of a covering external declaration contract.
+
+    The match and check date are reviewed metadata. Inventories are trusted repository
+    inputs; their consistency is checked here, but this is not Lean proof certification.
+    """
+    source = link.get("source")
+    spec, data = lib.sources.get(source, {}), lib.data.get(source, {})
+    problems = list(getattr(lib, "source_data_problems", {}).get(source, []))
+    if source not in SUPPLIERS or link.get("match") not in SUPPLIED:
+        problems.append("not a covering Mathlib or Tau Ceti contract")
+    if spec.get("kind") != "lean" or not re.fullmatch(r"[0-9a-f]{40}", str(spec.get("commit", ""))):
+        problems.append("source is not pinned to a Lean library commit")
+    if not data or data.get("commit") != spec.get("commit"):
+        problems.append("declaration inventory does not match the source pin")
+    checked = str(link.get("checked", ""))
+    try:
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", checked):
+            raise ValueError
+        date.fromisoformat(checked)
+    except ValueError:
+        problems.append("missing or invalid checked date (YYYY-MM-DD)")
+    decls = link.get("decls")
+    if not isinstance(decls, list) or not decls or not all(isinstance(d, str) and d for d in decls):
+        problems.append("contract has no nonempty declaration list")
+        decls = []
+    for decl in decls:
+        info = data.get("declarations", {}).get(decl)
+        if not isinstance(info, dict) or not info:
+            problems.append(f"{decl} is not located in the pinned inventory")
+        elif (not isinstance(info.get("axioms", []), list)
+              or not all(isinstance(a, str) for a in info.get("axioms", []))
+              or "exported" in info and not isinstance(info["exported"], bool)):
+            problems.append(f"{decl} has malformed axiom or visibility evidence")
+        elif not ((isinstance(info.get("file"), str) and info["file"]
+                   and type(info.get("line")) is int and info["line"] > 0)
+                  or (isinstance(info.get("signature"), str) and info["signature"]
+                      and isinstance(info.get("lean_kind"), str) and info["lean_kind"])):
+            problems.append(f"{decl} has neither a source location nor an extracted Lean signature")
+        elif info.get("exported") is False:
+            problems.append(f"{decl} is private to its file")
+        elif "sorryAx" in info.get("axioms", []) or info.get("lean_kind", info.get("kind")) == "axiom":
+            problems.append(f"{decl} is an axiom or depends on sorryAx")
+    if source == "tauceti" and spec.get("mathlib") and spec["mathlib"] != lib.sources.get("mathlib", {}).get("commit"):
+        problems.append("Tau Ceti and Mathlib pins are incompatible")
+    return problems
+
+
+def cycles(graph):
+    """Deterministic cycle witnesses, using an iterative DFS (including self-edges)."""
+    state, found = {}, []
+    for start in sorted(graph):
+        if state.get(start):
+            continue
+        stack, path, positions = [(start, iter(sorted(graph[start])))], [start], {start: 0}
+        state[start] = 1
+        while stack:
+            node, edges = stack[-1]
+            nxt = next(edges, None)
+            if nxt is None:
+                state[node] = 2
+                stack.pop()
+                path.pop()
+                positions.pop(node)
+            elif state.get(nxt) == 1:
+                found.append(path[positions[nxt]:] + [nxt])
+            elif not state.get(nxt):
+                state[nxt] = 1
+                positions[nxt] = len(path)
+                path.append(nxt)
+                stack.append((nxt, iter(sorted(graph.get(nxt, [])))))
+    return found
+
+
+def analyse_dependencies(lib, stems):
+    """The transitive graph of whole entries needed by the selected roadmaps.
+
+    Follow raw statement AND proof needs, including references through prose. When an
+    unsupplied dependency belongs to another entry, include that entry's targets too:
+    the exporter writes whole entries. Only verified declaration contracts are leaves.
+    This graph is independent of which sub-area directories will actually be written.
+    """
+    graph, required, problems, suppliers, todo = {}, set(), [], {}, []
+
+    def add_entry(stem):
+        if stem in required:
+            return
+        required.add(stem)
+        plan = lib.plan(stem)
+        for g in plan.layers:
+            for item in g["items"]:
+                if item["role"] in ("target", "supplied"):
+                    if item["label"]:
+                        todo.append(lib.canon(item["label"]))
+                    else:
+                        problems.append(f"{stem}: unlabelled target cannot be validated")
+        # A target omitted from MyST must not disappear from the validation graph.
+        for label, statement in lib.statements.items():
+            if statement["file"] == stem and (statement["kind"] in TARGETS
+                    or statement["kind"] == "example" and label in lib.used):
+                todo.append(label)
+
+    for stem in stems:
+        add_entry(stem)
+    while todo:
+        label = lib.canon(todo.pop())
+        if label in graph:
+            continue
+        graph[label] = set()
+        owner = lib.owner(label)
+        if owner not in lib.subarea:
+            problems.append(f"unresolved dependency {label}: no roadmap owns this label")
+            continue
+        for link in lib.links.get(label, []):
+            if link["source"] in SUPPLIERS and link["match"] in SUPPLIED:
+                problems += [f"{label}: unverified supplier contract: {p}"
+                             for p in supplier_problems(lib, link)]
+        links = lib.supplied(label)
+        if links:
+            suppliers[label] = links
+            continue
+        add_entry(owner)
+        plan = lib.plan(owner)
+        if label in lib.statements:
+            if label not in plan.where:
+                problems.append(f"{owner}: {label} has no location in the exported roadmap")
+            deps = lib.raw_needs(label)
+        elif label in lib.section_entry:
+            deps = [it["label"] for g in plan.layers for it in g["items"]
+                    if it["role"] in ("target", "supplied") and it["label"]]
+        elif label in lib.subsection:
+            deps = [it["label"] for g in plan.layers if g["label"] == label for it in g["items"]
+                    if it["role"] in ("target", "supplied") and it["label"]]
+            if label not in plan.where:
+                problems.append(f"{owner}: {label} has no layer in the exported roadmap")
+        else:  # A table has no proof dependencies; its owner must still be exported.
+            deps = []
+            if label not in plan.where:
+                problems.append(f"{owner}: {label} has no location in the exported roadmap")
+        graph[label] = {lib.canon(d) for d in deps}
+        todo.extend(sorted(graph[label], reverse=True))
+    for cycle in cycles(graph):
+        problems.append("a global cycle of needs: " + " -> ".join(
+            f"{lib.owner(label)} [{label}]" for label in cycle))
+    return dict(graph=graph, stems=[s for s in lib.subarea if s in required],
+                problems=list(dict.fromkeys(problems)), suppliers=suppliers)
+
 ORDER = ["# Roadmap:", "## Conventions", "## Layer 1:", "## Scope and ownership",
          "## Exact supplier contracts", "## Provenance", "## References"]
 TIMELESS = re.compile(r"\b(optional(ly)?|deferred|upstream|later PR)\b", re.I)
@@ -842,7 +1071,8 @@ def parse_needs(line):
     out = []
     for part in line.rstrip(".").split("; "):
         part = part.strip()
-        if not part or part.startswith(("Mathlib", "Tau Ceti")):
+        if not part or any(part == name or part.startswith(name + " ")
+                           for name in SUPPLIERS.values()):
             continue
         if part.startswith(("§", "Layer")):
             out.append((None, [x.strip() for x in part.split(", ")]))
@@ -852,91 +1082,153 @@ def parse_needs(line):
     return out
 
 
-def check(root):
-    """Check the roadmaps under root as TauCetiRoadmap's README asks ("Writing a roadmap"):
-    the order of the parts of each README, that every reference of a *Needs:* paragraph
-    names a section, layer or roadmap that exists, that the sections do not need each other
-    in a cycle, and timeless wording. Returns the problems found."""
-    problems, sections, needs = [], {}, {}
-    readmes = {d.name: (d / "README.md").read_text(encoding="utf-8")
-               for d in sorted(root.iterdir()) if (d / "README.md").exists()}
+def check(root, *, strict=False, other_roots=(), supplier_declarations=()):
+    """Check one or several export trees as a single graph, including cross-area edges.
+
+    Partial mode permits unresolved external roadmaps. Strict mode rejects them and
+    requires evidence for explicit library declarations, as supplied by Library.
+    Only these explicit roots are read; stale sibling exports cannot satisfy a need.
+    """
+    problems, sections, layers, needs, readmes, paths = [], {}, {}, {}, {}, {}
+    seen_paths = set()
+    for scope in (Path(root), *(Path(p) for p in other_roots)):
+        if not scope.is_dir():
+            problems.append(f"{scope}: no such roadmap directory")
+            continue
+        for path in sorted(scope.rglob("README.md")):
+            if (path.parent / "metadata.toml").exists():
+                continue  # the sub-area index, not an entry roadmap
+            if path.resolve() in seen_paths:
+                continue
+            seen_paths.add(path.resolve())
+            name = path.parent.name
+            if name in readmes:
+                problems.append(f"duplicate roadmap name {name}: {paths[name]} and {path}")
+                continue
+            paths[name] = path
+            readmes[name] = path.read_text(encoding="utf-8")
+    if strict and not readmes:
+        problems.append("no entry roadmaps to validate")
+    verified = set(supplier_declarations)
     for name, text in readmes.items():
-        sections[name] = re.findall(r"^### (\d+\.\d+) ", text, re.M)
+        sections[name], layers[name] = [], set()
         at = [text.find("\n" + h) if i else text.find(h) for i, h in enumerate(ORDER)]
         if any(a < 0 for a in at) or at != sorted(at):
             problems.append(f"{name}: the parts of the README are not {', '.join(ORDER)}, in order")
         for m in TIMELESS.finditer(text):
             line = text[:m.start()].count("\n") + 1
             problems.append(f"{name}/README.md:{line}: wording that is not timeless: {m.group(0)!r}")
-        cur = None
+        # A Needs paragraph may wrap across physical lines. Every sentence in the
+        # paragraph is a dependency; folding must not drop its continuation.
+        logical = []
         for line in text.split("\n"):
-            h = re.match(r"^### (\d+\.\d+) ", line)
-            if h:
-                cur = h.group(1)
-            if line.startswith("*Needs:*") and cur:
-                needs[(name, cur)] = parse_needs(line[len("*Needs:*"):].strip())
+            if (logical and logical[-1].startswith("*Needs:*") and line.strip()
+                    and not line.startswith(("#", "*Needs:*", "```", "~~~"))):
+                logical[-1] += " " + line.strip()
+            else:
+                logical.append(line)
+        cur, layer, fence = None, None, None
+        for line in logical:
+            code = re.match(r"^\s*(`{3,}|~{3,})", line)
+            if code:
+                token = code.group(1)
+                if fence is None:
+                    fence = token
+                elif token[0] == fence[0] and len(token) >= len(fence):
+                    fence = None
+                continue
+            if fence:
+                continue
+            if line.startswith("## "):
+                cur, layer = None, None
+                h = re.match(r"^## Layer (\d+):", line)
+                if h:
+                    layer = h.group(1)
+                    if layer in layers[name]:
+                        problems.append(f"{name}: duplicate layer {layer}")
+                    layers[name].add(layer)
+            if line.startswith("### "):
+                cur = None
+                h = re.match(r"^### (\d+\.\d+) ", line)
+                if h:
+                    cur = h.group(1)
+                    if cur in sections[name]:
+                        problems.append(f"{name}: duplicate section {cur}")
+                    sections[name].append(cur)
+                    if cur.split(".")[0] != layer:
+                        problems.append(f"{name} §{cur}: section is outside its layer")
+            if not line.startswith("*Needs:*"):
+                continue
+            if not cur:
+                if strict:
+                    problems.append(f"{name}: a Needs paragraph is outside a numbered section")
+                continue
+            key = (name, cur)
+            value = line[len("*Needs:*"):].strip()
+            needs.setdefault(key, []).extend(parse_needs(value))
+            if strict:
+                if not value.rstrip("."):
+                    problems.append(f"{name} §{cur}: empty Needs paragraph")
+                for part in value.rstrip(".").split("; "):
+                    part = part.strip()
+                    for source, display in SUPPLIERS.items():
+                        if part == display:
+                            break  # the ambient library, not a declaration contract
+                        if not part.startswith(display + " "):
+                            continue
+                        rest = part[len(display) + 1:]
+                        if not re.fullmatch(r"`[^`]+`(?:, `[^`]+`)*", rest):
+                            problems.append(f"{name} §{cur}: malformed supplier reference {part!r}")
+                        for decl in re.findall(r"`([^`]+)`", rest):
+                            if (source, decl) not in verified:
+                                problems.append(f"{name} §{cur}: unverified supplier {display} `{decl}`")
+                        break
+        if strict:
+            for sec in sections[name]:
+                if (name, sec) not in needs:
+                    problems.append(f"{name} §{sec}: missing Needs paragraph")
 
     def expand(name, ids):
-        own = sections.get(name, [])
+        own = sections[name]
         if not ids:
             return [(name, s) for s in own]
         out = []
-        for i in ids:
-            if i.startswith("§"):
-                out.append((name, i[1:]))
-            elif i.startswith("Layer "):
-                out += [(name, s) for s in own if s.split(".")[0] == i.split()[1]]
+        for ref in ids:
+            if re.fullmatch(r"§\d+\.\d+", ref):
+                out.append((name, ref[1:]))
+            elif re.fullmatch(r"Layer \d+", ref):
+                out += [(name, s) for s in own if s.split(".")[0] == ref.split()[1]]
         return out
 
-    graph = {}
+    graph = {(name, sec): set() for name, secs in sections.items() for sec in secs}
     for (name, sec), refs in needs.items():
-        graph[(name, sec)] = []
         for other, ids in refs:
             target = other or name
             if target not in sections:
-                continue      # a roadmap outside this export: the export reports it
-            for t in ids:
-                ok = (t.startswith("§") and t[1:] in sections[target]) or (
-                    t.startswith("Layer ") and any(s.split(".")[0] == t.split()[1]
-                                                   for s in sections[target]))
+                if strict:
+                    problems.append(f"{name} §{sec}: unresolved external roadmap {target}"
+                                    + (" " + ", ".join(ids) if ids else ""))
+                continue
+            for ref in ids:
+                ok = (ref.startswith("§") and ref[1:] in sections[target]) or (
+                    re.fullmatch(r"Layer \d+", ref) and ref.split()[1] in layers[target])
                 if not ok:
-                    problems.append(f"{name} §{sec}: needs {target} {t}, which does not exist")
-            graph[(name, sec)] += expand(target, ids)
-    # Cycles, by an iterative depth-first search.
-    state = {}
-    for start in graph:
-        if state.get(start):
-            continue
-        stack = [(start, iter(graph.get(start, [])))]
-        state[start] = 1
-        path = [start]
-        while stack:
-            node, it = stack[-1]
-            nxt = next(it, None)
-            if nxt is None:
-                state[node] = 2
-                stack.pop()
-                path.pop()
-            elif state.get(nxt) == 1:
-                cyc = path[path.index(nxt):] + [nxt]
-                problems.append("a cycle of needs: " + " -> ".join(f"{n} §{s}" for n, s in cyc))
-                state[nxt] = 2
-            elif not state.get(nxt):
-                state[nxt] = 1
-                path.append(nxt)
-                stack.append((nxt, iter(graph.get(nxt, []))))
-    return problems
+                    problems.append(f"{name} §{sec}: needs {target} {ref}, which does not exist")
+            graph[(name, sec)].update(expand(target, ids))
+    for cycle in cycles(graph):
+        problems.append("a cycle of needs: " + " -> ".join(f"{n} §{s}" for n, s in cycle))
+    return list(dict.fromkeys(problems))
 
 
 # --------------------------------------------------------------------------- the sub-area
 
-def export(lib, code, stems, name, out):
+def export(lib, code, stems, name, out, exported=None):
     title = lib.strands[code][0]
     root = out / name
     if root.exists():
         shutil.rmtree(root)
     root.mkdir(parents=True)
-    exported = set(stems)
+    exported = set(stems) if exported is None else set(exported)
     notes, missing, written = [], {}, []
     for stem in stems:
         plan = lib.plan(stem)
@@ -976,8 +1268,10 @@ def index(lib, code, title, name, written):
     return "\n".join(out).rstrip() + "\n"
 
 
-def closure(lib, stems, code):
-    """The entries of the strand that the given ones need, with them, in document order."""
+def closure(lib, stems, code=None):
+    """Entry closure in document order: one strand, or all strands when code is None."""
+    if code is None:
+        return analyse_dependencies(lib, stems)["stems"]
     want, todo = set(stems), list(stems)
     while todo:
         stem = todo.pop()
@@ -993,17 +1287,7 @@ def closure(lib, stems, code):
     return [s for s in lib.strands[code][1] if s in want]
 
 
-def main(argv=None):
-    ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    ap.add_argument("subarea", nargs="?", help="a sub-area of MSC2020 that holds entries, such as 03Exx")
-    ap.add_argument("--list", action="store_true", help="list the sub-areas and their entries")
-    ap.add_argument("--entries", nargs="+", metavar="STEM",
-                    help="export only these entries of the sub-area (stems, or their names without numbers)")
-    ap.add_argument("--with-dependencies", action="store_true",
-                    help="with --entries, add the entries of the sub-area that they need")
-    ap.add_argument("--name", help="the directory of the top-level roadmap (by default from the sub-area's title)")
-    ap.add_argument("--out", type=Path, default=OUT, help=f"where to write (default {OUT.relative_to(ROOT)})")
-    a = ap.parse_args(argv)
+def run(a, ap):
     lib = Library()
     if a.list:
         for code, (title, stems) in lib.strands.items():
@@ -1011,36 +1295,122 @@ def main(argv=None):
         return 0
     if a.subarea not in lib.strands:
         ap.error(f"{a.subarea!r} holds no entries; see --list")
-    if a.subarea not in TOPIC:
-        sys.exit(f"{a.subarea} has no arXiv topic in TOPIC; add one")
     stems = lib.strands[a.subarea][1]
     if a.entries:
         by_slug = {layout.unnumbered(s.split("/")[1]): s for s in stems}
         chosen = []
-        for e in a.entries:
-            s = e if e in stems else by_slug.get(layout.unnumbered(e.split("/")[-1]))
-            if s is None:
-                ap.error(f"{e} is not an entry of {a.subarea}")
-            chosen.append(s)
-        stems = closure(lib, chosen, a.subarea) if a.with_dependencies else [s for s in stems if s in chosen]
-    name = a.name or default_name(lib.strands[a.subarea][0])
-    notes, missing, written = export(lib, a.subarea, stems, name, a.out)
-    root = a.out / name
-    n = sum(1 for p, _ in written for g in p.layers for it in g["items"] if it["role"] == "target")
-    sup = sum(len(w.supplier) for _, w in written)
-    print(f"Wrote {root}: {len(written)} roadmaps, {n} sections, {sup} supplied statements.")
-    for note in notes:
+        for entry in a.entries:
+            stem = entry if entry in stems else by_slug.get(layout.unnumbered(entry.split("/")[-1]))
+            if stem is None:
+                ap.error(f"{entry} is not an entry of {a.subarea}")
+            chosen.append(stem)
+        stems = [s for s in stems if s in chosen]
+    analysis = analyse_dependencies(lib, stems) if a.strict else None
+    if a.with_dependencies:
+        stems = analysis["stems"] if a.strict else closure(lib, stems, a.subarea)
+    exported = set(stems)
+    groups = {code: [s for s in entries if s in exported]
+              for code, (_, entries) in lib.strands.items()
+              if any(s in exported for s in entries)}
+    names = {code: a.name if code == a.subarea and a.name else default_name(lib.strands[code][0])
+             for code in groups}
+    for code, name in names.items():
+        if code not in TOPIC:
+            ap.error(f"{code} has no arXiv topic in TOPIC; add one")
+        if not re.fullmatch(r"[A-Za-z][A-Za-z0-9_]*", name):
+            ap.error("--name must be a single directory name using letters, digits and underscores")
+    if len(set(names.values())) != len(names):
+        ap.error("top-level roadmap names collide; choose a different --name")
+    if len({lib.name[s] for s in stems}) != len(stems):
+        ap.error("entry roadmap names collide; disambiguate their names before exporting")
+    if a.report:
+        report_path = a.report.resolve()
+        if a.report.is_dir() or any(report_path.is_relative_to((a.out / name).resolve())
+                                   for name in names.values()):
+            ap.error("--report must be a file outside the exported roadmap directories")
+
+    notes, missing, written, roots = [], {}, [], []
+    for code, entries in groups.items():
+        ns, ms, ws = export(lib, code, entries, names[code], a.out, exported=exported)
+        notes += ns
+        for stem, users in ms.items():
+            missing.setdefault(stem, []).extend(users)
+        written += ws
+        roots.append(a.out / names[code])
+        count = sum(1 for p, _ in ws for g in p.layers for it in g["items"] if it["role"] == "target")
+        print(f"Wrote {roots[-1]}: {len(ws)} roadmaps, {count} sections, "
+              f"{sum(len(w.supplier) for _, w in ws)} supplied statements.")
+    suppliers = {label: links for _, w in written for label, links in w.supplier.items()}
+    if analysis:
+        suppliers.update(analysis["suppliers"])
+    declarations = {(link["source"], decl) for links in suppliers.values()
+                    for link in links for decl in link["decls"]}
+    problems = check(roots[0], strict=a.strict, other_roots=roots[1:],
+                     supplier_declarations=declarations)
+    required_missing = sorted(set(analysis["stems"]) - exported) if analysis else sorted(missing)
+    if analysis:
+        problems += analysis["problems"]
+        problems += [f"unresolved dependency: {lib.name[s]} ({s}) is required by the global "
+                     "source graph but is not in this export" for s in required_missing]
+    problems = list(dict.fromkeys(problems))
+    for note in dict.fromkeys(notes):
         print("  note: " + note)
-    for problem in check(root):
+    for problem in problems:
         print("  problem: " + problem)
-    for stem, users in missing.items():
-        print(f"  needs {lib.name[stem]} ({stem}), not in this export, from: {', '.join(sorted(set(users)))}")
-    if missing:
-        print("  Export those entries too (--with-dependencies adds those of this sub-area), "
-              "or cite the Tau Ceti roadmaps that build them.")
-    print("Read every file before proposing it (LEAN-PLAN.md, \"Proposing a roadmap\"): check it against "
-          "Tau Ceti's guidance, and cite the existing roadmaps of Tau Ceti that cover the same ground.")
-    return 0
+    for stem, users in sorted(missing.items()):
+        print(f"  unresolved: needs {lib.name[stem]} ({stem}), not in this export, from: "
+              + ", ".join(sorted(set(users))))
+    if missing or required_missing:
+        print("  Use --strict --with-dependencies to export the global entry closure, or add "
+              "reviewed covering links backed by the pinned Mathlib/Tau Ceti inventories.")
+    n = sum(1 for p, _ in written for g in p.layers for it in g["items"] if it["role"] == "target")
+    counts = dict(roadmaps=len(written), subareas=len(groups), sections=n,
+                  supplied_occurrences=sum(len(w.supplier) for _, w in written),
+                  verified_supplier_labels=len(suppliers), unresolved_entries=len(required_missing),
+                  problems=len(problems))
+    if analysis:
+        counts.update(required_roadmaps=len(analysis["stems"]), source_nodes=len(analysis["graph"]),
+                      source_edges=sum(len(v) for v in analysis["graph"].values()))
+        print(f"Strict global validation: {len(written)} exported roadmaps; "
+              f"{counts['required_roadmaps']} required roadmaps; {len(suppliers)} verified supplier "
+              f"labels; {len(required_missing)} unresolved entries; {len(problems)} problems.")
+    else:
+        print(f"Partial validation: {len(problems)} problems inside the export; "
+              f"{len(required_missing)} unresolved external entries. Global completeness is not checked.")
+    if a.report:
+        report = dict(format=1, mode="strict-global" if a.strict else "partial",
+                      valid=not problems, counts=counts, exported=stems,
+                      required=analysis["stems"] if analysis else None,
+                      unresolved=required_missing, problems=problems, notes=list(dict.fromkeys(notes)),
+                      suppliers={label: [dict(source=l["source"], match=l["match"], decls=l["decls"],
+                                               checked=l["checked"], commit=lib.sources[l["source"]]["commit"])
+                                         for l in links] for label, links in sorted(suppliers.items())})
+        a.report.parent.mkdir(parents=True, exist_ok=True)
+        a.report.write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    print('Read every file before proposing it (LEAN-PLAN.md, "Proposing a roadmap"). '
+          'Suggested.lean has not been compiled by this tool.')
+    return 1 if problems else 0
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    ap.add_argument("subarea", nargs="?", help="a sub-area of MSC2020 that holds entries, such as 03Exx")
+    ap.add_argument("--list", action="store_true", help="list the sub-areas and their entries")
+    ap.add_argument("--entries", nargs="+", metavar="STEM",
+                    help="export only these entries of the sub-area (stems, or their names without numbers)")
+    ap.add_argument("--with-dependencies", action="store_true",
+                    help="add needed entries of this sub-area, or of ALL sub-areas with --strict")
+    ap.add_argument("--strict", action="store_true",
+                    help="validate the global dependency graph and fail on unresolved or unverified needs")
+    ap.add_argument("--name", help="directory name for the requested sub-area (others keep their default names)")
+    ap.add_argument("--out", type=Path, default=OUT, help=f"where to write (default {OUT.relative_to(ROOT)})")
+    ap.add_argument("--report", type=Path, help="write JSON outside the exported sub-area directories, including on validation failure")
+    a = ap.parse_args(argv)
+    try:
+        return run(a, ap)
+    except (OSError, ValueError) as exc:
+        print(f"roadmap.py: input/output error: {exc}", file=sys.stderr)
+        return 2
 
 
 if __name__ == "__main__":
