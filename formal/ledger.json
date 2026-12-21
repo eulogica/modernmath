@@ -4925,6 +4925,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ClusterPt.exists_seq_tendsto",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 751,
+  "labels": [
+   "thm:cluster-point-subsequence"
+  ],
+  "sha256": "d44047df4df21aa9362a3fbddef086d0c39af383669adae58f47a16ace462eae",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ClusterPt.mono",
   "source": "mathlib",
   "file": "Mathlib/Topology/ClusterPt.lean",
@@ -5891,6 +5904,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Continuous.seqContinuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sequences.lean",
+  "kind": "theorem",
+  "line": 212,
+  "labels": [
+   "prop:sequential-closure"
+  ],
+  "sha256": "08aefea83088126fce51ec3461202a577dca7bedf43c2ebf4103f54a106b3b33",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Continuous.specialLinearGroup_map",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Matrix.lean",
@@ -6608,6 +6634,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Countable.LindelofSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+  "kind": "instance",
+  "line": 669,
+  "labels": [
+   "prop:lindelof-spaces"
+  ],
+  "sha256": "033def7a1327cca2497c9327c439b0ac527b09e0d93f6c4a550123cab4d3f409",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "DFA",
   "source": "mathlib",
   "file": "Mathlib/Computability/DFA.lean",
@@ -6764,6 +6803,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Dense.exists_countable_dense_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 672,
+  "labels": [
+   "prop:separable-sets"
+  ],
+  "sha256": "dbdd2100524c7f818e86e015237dc7d5769ac551ecd66fb42e6f8c1be4d8c65d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Dense.inter_of_Gδ",
   "source": "mathlib",
   "file": "Mathlib/Topology/Baire/Lemmas.lean",
@@ -6838,6 +6890,19 @@
    "prop:continuous-composition"
   ],
   "sha256": "6f422a5e10d166862638800ed6f8e6050b576429de73448c32b1c170a36aba07",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DenseRange.separableSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 398,
+  "labels": [
+   "prop:separable-spaces"
+  ],
+  "sha256": "1455e6e267399f5a70b652d219ff60b8627774300fd7681203b1a627ab4efb11",
   "group": 2,
   "review": "Mathlib"
  },
@@ -8846,6 +8911,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Filter.exists_antitone_basis",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Filter/CountablyGenerated.lean",
+  "kind": "theorem",
+  "line": 142,
+  "labels": [
+   "prop:first-countable"
+  ],
+  "sha256": "48f2c579014ffa5fbc438b832bb94383090c081cf19d4a7c794ecd34ae2c9932",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Filter.generate",
   "source": "mathlib",
   "file": "Mathlib/Order/Filter/Basic.lean",
@@ -9082,6 +9160,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Finite.toSecondCountableTopology",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "instance",
+  "line": 801,
+  "labels": [
+   "prop:second-countable"
+  ],
+  "sha256": "eb8ecff05b5dbb74c74f54906289d83ba1c675f3597df9ebbff95d42b35b5621",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Finite.to_wellFoundedLT",
   "source": "mathlib",
   "file": "Mathlib/Data/Fintype/Card.lean",
@@ -9169,6 +9260,32 @@
    "cor:finite-distributive-heyting"
   ],
   "sha256": "3b05fed84827e9d4693a87762eefe33383595aa65fa59ba6cb20cb819f1f90d2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FirstCountableTopology",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "class",
+  "line": 715,
+  "labels": [
+   "def:countability-axioms"
+  ],
+  "sha256": "90d0a29ddd73ac61a76c5672b3bb561b9d663c15e85422c133243b3b721f713c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FirstCountableTopology.frechetUrysohnSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sequences.lean",
+  "kind": "instance",
+  "line": 148,
+  "labels": [
+   "thm:first-countable-frechet"
+  ],
+  "sha256": "5489ca2702638134b84d643aacd0c3437273244ec97532ae42f76632832f54ab",
   "group": 2,
   "review": "Mathlib"
  },
@@ -15990,6 +16107,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "FrechetUrysohnSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Defs/Sequences.lean",
+  "kind": "class",
+  "line": 87,
+  "labels": [
+   "def:sequential-space"
+  ],
+  "sha256": "bb5985965100afdc8d8e4823a85db50fce77fe009a87db9bf863a66a1f855dff",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FrechetUrysohnSpace.to_sequentialSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sequences.lean",
+  "kind": "instance",
+  "line": 154,
+  "labels": [
+   "thm:first-countable-frechet"
+  ],
+  "sha256": "7f4e30c7deb77474255c1d4bf3fcb66cee669be40db83b7c13c3ae3f36add218",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "FreeGroup.Red.church_rosser",
   "source": "mathlib",
   "file": "Mathlib/GroupTheory/FreeGroup/Basic.lean",
@@ -16935,6 +17078,58 @@
    "def:countably-generated"
   ],
   "sha256": "b036180ed01b4b7f30ecaa49fbf717d6d2c53725a1e25798d824dc4dac18c1e4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HereditarilyLindelof.to_Lindelof",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+  "kind": "instance",
+  "line": 715,
+  "labels": [
+   "prop:hereditarily-lindelof"
+  ],
+  "sha256": "476f0dc2630cb29d1c516b39c80b89eb446afc42d322aa8722e9a56d505e276d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HereditarilyLindelofSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+  "kind": "class",
+  "line": 705,
+  "labels": [
+   "def:lindelof"
+  ],
+  "sha256": "e8603f71b37d0f7153ccd16e5bc549dacd814d4eec04367ff92fa7a75ed8a3a6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HereditarilyLindelofSpace.isLindelof",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+  "kind": "theorem",
+  "line": 719,
+  "labels": [
+   "prop:hereditarily-lindelof"
+  ],
+  "sha256": "2189578cda750da7d4ff2f029a1b7b5098e3b9216a76a7ce5bf0c59893689a2d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HereditarilyLindelofSpace.of_forall_isOpen",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+  "kind": "theorem",
+  "line": 724,
+  "labels": [
+   "prop:hereditarily-lindelof"
+  ],
+  "sha256": "aabcecb47f6d67f9d4d33d183a705f00d946bd43d8c8f5d2d2f29759a245e24d",
   "group": 2,
   "review": "Mathlib"
  },
@@ -18178,6 +18373,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsClosed.isLindelof",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+  "kind": "theorem",
+  "line": 516,
+  "labels": [
+   "prop:lindelof-sets"
+  ],
+  "sha256": "1d12930ddae7cf571885d97fe99eb5a3e3150508789ec2641c6bb98672fa16f9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsClosed.isLocallyClosed",
   "source": "mathlib",
   "file": "Mathlib/Topology/Basic.lean",
@@ -18200,6 +18408,19 @@
    "prop:nowhere-dense"
   ],
   "sha256": "f0bb5d0bf1f812ad3796ffc9d2ddfee0217c5bfbd73d9ea6062aa4a3dae00181",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsClosed.isSeqClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sequences.lean",
+  "kind": "theorem",
+  "line": 100,
+  "labels": [
+   "prop:sequential-closure"
+  ],
+  "sha256": "3eee7951db91155d259c5ecb191e846e1b271d582a5be7db5e32db7481fa50ea",
   "group": 2,
   "review": "Mathlib"
  },
@@ -19025,6 +19246,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsHereditarilyLindelof",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+  "kind": "def",
+  "line": 701,
+  "labels": [
+   "def:lindelof"
+  ],
+  "sha256": "3df8e46d07fc631a9d01d8096a051c15c8ee496b1334743464963bb5dcdc9da0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsHomeomorph",
   "source": "mathlib",
   "file": "Mathlib/Topology/Homeomorph/Defs.lean",
@@ -19086,6 +19320,98 @@
    "prop:locally-compact-complete"
   ],
   "sha256": "16a4ea8d5b991fb5bc351691bc313d3fa8b6a2fc9979bb31093a8bb83cf67881",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLindelof",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+  "kind": "def",
+  "line": 53,
+  "labels": [
+   "def:lindelof",
+   "thm:lindelof-criteria"
+  ],
+  "sha256": "67593e4d2f1163a4f11d8db35c66b0aa5cd3e7ca6176fe80d18831fb25a551fe",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLindelof.elim_countable_subcover",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "thm:lindelof-criteria"
+  ],
+  "sha256": "3c441de1003f7f32d8fc0ed59c195d1ccc6d6f1c9d7083292c2423cbd861051d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLindelof.image",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+  "kind": "theorem",
+  "line": 119,
+  "labels": [
+   "prop:lindelof-sets"
+  ],
+  "sha256": "21dc32c62695e502b7daa072767162c6bfa857b000b48cc0d14d2a829839046d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLindelof.image_of_continuousOn",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "prop:lindelof-sets"
+  ],
+  "sha256": "41ab9611c2c59881396477f7a7e324bd523aea7d0c131ac5e173eea846afc6f1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLindelof.inter_right",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "prop:lindelof-sets"
+  ],
+  "sha256": "0ae7c829c0c61b6ce75a9dd1211fdf721eeb94aa572778520f30559049e3190f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLindelof.of_isClosed_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+  "kind": "theorem",
+  "line": 100,
+  "labels": [
+   "prop:lindelof-sets"
+  ],
+  "sha256": "758853f7acb3b49f045a3c09b51729db7716204d1fefe1d2806c6dffecc9dcf7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLindelof.union",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+  "kind": "theorem",
+  "line": 379,
+  "labels": [
+   "prop:lindelof-sets"
+  ],
+  "sha256": "ac979ebaa15f554f2e94062c87c1e675a77db55fff0865685aa3bfa7ebb6ab7a",
   "group": 2,
   "review": "Mathlib"
  },
@@ -19897,6 +20223,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsOpenQuotientMap.isTopologicalBasis",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 1129,
+  "labels": [
+   "prop:basis-constructions"
+  ],
+  "sha256": "f5f8c7dbbefecbdfdbaf9eafe42f9802fc6294d869fd79fe332ecf79691edfbd",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsOpenQuotientMap.piMap",
   "source": "mathlib",
   "file": "Mathlib/Topology/Constructions.lean",
@@ -20388,6 +20727,58 @@
    "thm:wedderburn-artin"
   ],
   "sha256": "847791409de8df48cfed2e228c98e958f6ad33b66c53d99f9f989a0de63a38b2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsSeqClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Defs/Sequences.lean",
+  "kind": "def",
+  "line": 61,
+  "labels": [
+   "def:sequential-closure"
+  ],
+  "sha256": "a2b92f59840a79945cc8d587bdca1611719d8dfc6413de150bfa40d580a24508",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsSeqClosed.isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Defs/Sequences.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "prop:sequential-spaces"
+  ],
+  "sha256": "ad6344d253a224ce334fd61005f8a1330e231caa1e468e9cfe03c0cb2461feeb",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsSeqClosed.preimage",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sequences.lean",
+  "kind": "theorem",
+  "line": 208,
+  "labels": [
+   "prop:sequential-closure"
+  ],
+  "sha256": "c597bd0e6efb9eaeaeaa334102c9e4e4d2dc530a946e6513488ad7342aaa4a6f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsSeqClosed.seqClosure_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sequences.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "prop:sequential-closure"
+  ],
+  "sha256": "9142efc18f224ba852aa3e05dd05d6efa281590c2273e35e0365e5843c4072a5",
   "group": 2,
   "review": "Mathlib"
  },
@@ -21296,6 +21687,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LindelofSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+  "kind": "class",
+  "line": 487,
+  "labels": [
+   "def:lindelof"
+  ],
+  "sha256": "b79c99cdf28c47b3c456c12a019557fb425ca56cdaabe4574110135a4dcb4fcb",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LindelofSpace.elim_nhds_subcover",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+  "kind": "theorem",
+  "line": 504,
+  "labels": [
+   "prop:lindelof-spaces"
+  ],
+  "sha256": "a28c971a002d395656d9eeb7b16d54dcaaeeee3a3620bc3b7c8a106b23c07ccd",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LindelofSpace.of_continuous_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+  "kind": "theorem",
+  "line": 693,
+  "labels": [
+   "prop:lindelof-spaces"
+  ],
+  "sha256": "194ed4330e6ec91e41ee974e30414a5f8542dcf1f5d7e75b6c254c4ac7f0aab7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LinearEquiv.continuous_symm",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Operator/Banach.lean",
@@ -21813,6 +22243,32 @@
    "def:cluster-point"
   ],
   "sha256": "1ff0f8126a4f3e38e968821672ad1add450d50f407d0df627b2599f60b02ea81",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MapClusterPt.exists_seq_tendsto",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 758,
+  "labels": [
+   "thm:cluster-point-subsequence"
+  ],
+  "sha256": "2b49c41b750a656c6dc1c4255933a342da484bab637e8b0af898d18195cc294b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MapClusterPt.tendsto_subseq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 765,
+  "labels": [
+   "thm:cluster-point-subsequence"
+  ],
+  "sha256": "2c70d397ee82b6aa7b12840bfd78ed7a235f17ab0809a5419479fc2d19dc6d0c",
   "group": 2,
   "review": "Mathlib"
  },
@@ -24390,6 +24846,19 @@
    "def:dense-linear-order-theory"
   ],
   "sha256": "ce4ab9fac6590441ed083068c77c5d922e2b2357bcc4ed9603f65c1d31ccac6c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NonLindelofSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+  "kind": "class",
+  "line": 541,
+  "labels": [
+   "def:lindelof"
+  ],
+  "sha256": "cb81e328a8aa9cb57cad8f910af9f496e90f9acb8e56dfdb689bb0b5946aba33",
   "group": 2,
   "review": "Mathlib"
  },
@@ -30696,6 +31165,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Pairwise.countable_of_isOpen_disjoint",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 478,
+  "labels": [
+   "prop:separable-spaces"
+  ],
+  "sha256": "4b026e38397125dc8a2d75bcab03359c51e3e84ec1ddfe4c4717b1c5be412eef",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Partrec",
   "source": "mathlib",
   "file": "Mathlib/Computability/Partrec.lean",
@@ -33494,6 +33976,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Quotient.instSequentialSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sequences.lean",
+  "kind": "instance",
+  "line": 248,
+  "labels": [
+   "prop:sequential-spaces"
+  ],
+  "sha256": "b47cedf204e4baff765dd31ae8e429376f623cd09fcbfb2e4bda0322559a9705",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quotient.lindelofSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+  "kind": "instance",
+  "line": 689,
+  "labels": [
+   "prop:lindelof-spaces"
+  ],
+  "sha256": "962a54925b7139583290f6404d3e791582f366b60c907b403ef50f95b8dda484",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "QuotientGroup.completeSpace_left'",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean",
@@ -34314,6 +34822,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SecondCountableTopology",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "class",
+  "line": 789,
+  "labels": [
+   "def:countability-axioms"
+  ],
+  "sha256": "80b728b634100e8a168934c58078ec63317a4392a251863de4479c815bb8bee6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SecondCountableTopology.toHereditarilyLindelof",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+  "kind": "instance",
+  "line": 731,
+  "labels": [
+   "thm:second-countable-lindelof"
+  ],
+  "sha256": "84c30daf153d9bca15e91a9ea4170446cf42eaf0e1743f3138a6717c8cc9671e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SemilinearMapClass.bound_of_continuous",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Operator/Basic.lean",
@@ -34340,6 +34874,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SeqContinuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Defs/Sequences.lean",
+  "kind": "def",
+  "line": 66,
+  "labels": [
+   "def:sequential-closure"
+  ],
+  "sha256": "0b42599e181bc1f990a8aaebae155efbc38291ad27d79368a9b502562d59c7c2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SeqContinuous.continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sequences.lean",
+  "kind": "theorem",
+  "line": 216,
+  "labels": [
+   "prop:sequential-spaces"
+  ],
+  "sha256": "e397dbb6d4d1b077c36c15ef3b1e849ce74f048e2f5fd825857233ec8f75fac8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SequentialSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Defs/Sequences.lean",
+  "kind": "class",
+  "line": 92,
+  "labels": [
+   "def:sequential-space"
+  ],
+  "sha256": "539c4e11ae8d624b83a26cc2eaedcfbe7104b4804405a00c398e49f64b4e8fc1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SequentialSpace.coinduced",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sequences.lean",
+  "kind": "theorem",
+  "line": 226,
+  "labels": [
+   "prop:sequential-spaces"
+  ],
+  "sha256": "5cf27902021d571ffb656d091f4ab15e0d80a65ad74f87d723712fbec091a9a4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SequentialSpace.iSup",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sequences.lean",
+  "kind": "theorem",
+  "line": 231,
+  "labels": [
+   "prop:sequential-spaces"
+  ],
+  "sha256": "f7cba912392fe2476129c7b7879e4fcbfc069bdea90e7e7f0276a9c38d993bed",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Set.Countable.image",
   "source": "mathlib",
   "file": "Mathlib/Data/Set/Countable.lean",
@@ -34362,6 +34961,45 @@
    "prop:gdelta-t1"
   ],
   "sha256": "3b4a48213ca1d4c2a2977ff4ffffb0761c6e6eb753a4fd75b72bd223a1b5530f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Set.Countable.isLindelof",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+  "kind": "theorem",
+  "line": 363,
+  "labels": [
+   "prop:lindelof-sets"
+  ],
+  "sha256": "412dfa1647adcc66e000179212b2eb7adcfdd4e3c4de45af268efd567351e93d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Set.Countable.isLindelof_biUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+  "kind": "theorem",
+  "line": 321,
+  "labels": [
+   "prop:lindelof-sets"
+  ],
+  "sha256": "e35b7576c28145cbe3af1f4df0477e4ddd0a1e8934861aea46782becd02c8b3d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Set.Countable.isSeparable",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 537,
+  "labels": [
+   "prop:separable-sets"
+  ],
+  "sha256": "3c8284c683979a7676028dec7c1756185415ebedb7940ae88f41eba7be5a7b22",
   "group": 2,
   "review": "Mathlib"
  },
@@ -34824,6 +35462,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Set.Finite.isLindelof",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+  "kind": "theorem",
+  "line": 366,
+  "labels": [
+   "prop:lindelof-sets"
+  ],
+  "sha256": "43c8fdd7da8748d4fe8e0effe2d31d7170aa7a986bb867fedf21146e6c439d78",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Set.Finite.isOpen_sInter",
   "source": "mathlib",
   "file": "Mathlib/Topology/Basic.lean",
@@ -34833,6 +35484,19 @@
    "prop:open-closed-sets"
   ],
   "sha256": "f9ce5955f8f5f4b969f5ce496215dbbc4db65a70df66a7c008e48b811a81dbbb",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Set.PairwiseDisjoint.countable_of_isOpen",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 489,
+  "labels": [
+   "prop:separable-spaces"
+  ],
+  "sha256": "9215a896bdda5bb053e48d9447a004b1f7d9282aa48706f71617bf8ecbad8875",
   "group": 2,
   "review": "Mathlib"
  },
@@ -35159,6 +35823,19 @@
    "def:term-definable-function"
   ],
   "sha256": "0fe4a792bcebe812d3733f65a04ab92b504e643a8d48c733b415f6f09ca7aa7e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Sigma.instSequentialSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sequences.lean",
+  "kind": "instance",
+  "line": 258,
+  "labels": [
+   "prop:sequential-spaces"
+  ],
+  "sha256": "847a409cfd6815447ce906943da06564f0ad07876c5a2ef74f5fcd7facab31dd",
   "group": 2,
   "review": "Mathlib"
  },
@@ -36094,6 +36771,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Subtype.instFrechetUrysohnSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sequences.lean",
+  "kind": "instance",
+  "line": 168,
+  "labels": [
+   "prop:frechet-urysohn"
+  ],
+  "sha256": "201a5e0012a95ead2417a01e11fd213f68e90f728ce8798f7c8ae7b2afda7ece",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SuccOrder.accPt_principal",
   "source": "mathlib",
   "file": "Mathlib/Topology/Order/SuccPred.lean",
@@ -36142,6 +36832,19 @@
    "def:sum-product-orders"
   ],
   "sha256": "b39d81d404f0b2df2d344fba5168d17029ea244a518bc3a97ceb3c66470a5297",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Sum.instSequentialSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sequences.lean",
+  "kind": "instance",
+  "line": 253,
+  "labels": [
+   "prop:sequential-spaces"
+  ],
+  "sha256": "522f5cc283202dc6847854269ddf36ca7e670d3f51b2d5814f3ff13b53357d2a",
   "group": 2,
   "review": "Mathlib"
  },
@@ -36289,6 +36992,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "TopologicalSpace.Countable.to_separableSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "instance",
+  "line": 385,
+  "labels": [
+   "prop:separable-spaces"
+  ],
+  "sha256": "fd172072a41d5f9cd186243ca134c82d72e6d99087e25b79553da12e599713e1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "TopologicalSpace.GenerateOpen",
   "source": "mathlib",
   "file": "Mathlib/Topology/Order.lean",
@@ -36337,6 +37053,306 @@
    "prop:polish-operations"
   ],
   "sha256": "ce9ae531ac55f035abeae0f44a0578e0953db22d99d57c8de5feac715c76e0dc",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsSeparable",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "def",
+  "line": 505,
+  "labels": [
+   "def:separable"
+  ],
+  "sha256": "144b1e4550080e37c0959568a11a49241cbabc5373c2811ed0f13457d1af3f85",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsSeparable.iUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 512,
+  "labels": [
+   "prop:separable-sets"
+  ],
+  "sha256": "a1cbaa16fddcd3144a93a648df65fe35eba46586bc71fe409b228e4f4285bc33",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsSeparable.image",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 579,
+  "labels": [
+   "prop:separable-sets"
+  ],
+  "sha256": "29e1e19e40808394b7439b4d6a1d27c5c73920f80cb8cda696d3861b83de1c77",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsSeparable.mono",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 508,
+  "labels": [
+   "prop:separable-sets"
+  ],
+  "sha256": "3145fe66e649886140ec2934786a70590cb1e4b6a5cc9c1c42f2131a852bfcee",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsSeparable.of_separableSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 601,
+  "labels": [
+   "prop:separable-sets"
+  ],
+  "sha256": "ffa7c79d975a9134d124a304f280a34020b82a9c63f9765312877ac6fd15456e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsSeparable.of_subtype",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 598,
+  "labels": [
+   "prop:separable-sets"
+  ],
+  "sha256": "517e042e4cc29d23d567258e81430675a485e1ad2e314b9c3b4cd7b951bddd7d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsSeparable.prod",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "lemma",
+  "line": 570,
+  "labels": [
+   "prop:separable-sets"
+  ],
+  "sha256": "b1b6397d368b7765ed1bd2200cf6ebcf34739f44b1b5b9f35b6e010f3adcf9b0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsSeparable.univ_pi",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 543,
+  "labels": [
+   "prop:separable-sets"
+  ],
+  "sha256": "0452367bcb212b7a32a954745561c971e4e4ff984e1a4e3dadb893089c8a336b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsTopologicalBasis",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "structure",
+  "line": 74,
+  "labels": [
+   "def:topological-basis",
+   "prop:topological-basis"
+  ],
+  "sha256": "658c3405670292ac0626daf0ae74f24787f5d351c3e343ed662839f3975e3a4d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsTopologicalBasis.continuous_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 303,
+  "labels": [
+   "prop:topological-basis"
+  ],
+  "sha256": "24de12446b29020b568d8fc351b3d072a76064b83f3607fd0a1ec223bcc77a10",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsTopologicalBasis.dense_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 232,
+  "labels": [
+   "prop:topological-basis"
+  ],
+  "sha256": "ff7bf15c269d44262a851efd1e0c5102eede4549a64a7c612b562885550b5ce9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsTopologicalBasis.exists_countable",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "lemma",
+  "line": 1004,
+  "labels": [
+   "prop:second-countable"
+  ],
+  "sha256": "f8bb8d9f94fc5f2c171dc7a6e32abae71999c9d660d4cd0836970e7efd58956a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsTopologicalBasis.exists_subset_of_mem_open",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 176,
+  "labels": [
+   "prop:topological-basis"
+  ],
+  "sha256": "0c5ff70b6de6bca873507635808471367c1f9922213301b0843047ce6f405df4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsTopologicalBasis.isOpenMap_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 237,
+  "labels": [
+   "prop:topological-basis"
+  ],
+  "sha256": "4dc0c75991fd0b3c40fb392b2ec1e04c0d1e182cfb49bb2d46498f5212815d30",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsTopologicalBasis.mem_closure_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 227,
+  "labels": [
+   "prop:topological-basis"
+  ],
+  "sha256": "d14703fefff740055a16813329da42c5613e74ab7168c3c08c1bf79385292671",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsTopologicalBasis.mem_nhds_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 129,
+  "labels": [
+   "prop:topological-basis"
+  ],
+  "sha256": "6c80e6a28a8a167a6557f82d504ca69bfc592be8ce28c6e727b634d7d900d42a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsTopologicalBasis.open_eq_sUnion'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 189,
+  "labels": [
+   "prop:topological-basis"
+  ],
+  "sha256": "984c67e8b2d45353145e2e57d5715a0377e1939b805e25c07f4a891d0c11db80",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsTopologicalBasis.open_iff_eq_sUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 201,
+  "labels": [
+   "prop:topological-basis"
+  ],
+  "sha256": "244c7247bb0122a6f6655d914ccf8bd58ffc96b6581ad29ab93e92215e463fcb",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsTopologicalBasis.prod",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 283,
+  "labels": [
+   "prop:basis-constructions"
+  ],
+  "sha256": "e4d6bfbcf71f5b38971b277916348d0c1685c2da88ee8dcb6503bdc8cf8ffbcf",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsTopologicalBasis.quotient",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 1162,
+  "labels": [
+   "prop:basis-constructions"
+  ],
+  "sha256": "9a64658d0ef6ada4c714b155bc855a561d216b88a5dc5b9e522100db16d2d4e1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsTopologicalBasis.secondCountableTopology",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 793,
+  "labels": [
+   "prop:second-countable"
+  ],
+  "sha256": "9dafa6f5dcb101657f535a62dba563e4da0b6236c27a79fa0649a5688676ca4d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsTopologicalBasis.sigma",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 1070,
+  "labels": [
+   "prop:basis-constructions"
+  ],
+  "sha256": "f4d6a328b5f54e4660f84b00667f59bb9b5913023c00bd7cc7434244d8110f2d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsTopologicalBasis.sum",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 1094,
+  "labels": [
+   "prop:basis-constructions"
+  ],
+  "sha256": "ace79a565952394c57520343b6edb57624d05762ef87f9fc9e6f9c75c2d42ed3",
   "group": 2,
   "review": "Mathlib"
  },
@@ -36406,6 +37422,97 @@
   "review": "Mathlib"
  },
  {
+  "decl": "TopologicalSpace.Quotient.secondCountableTopology",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 1169,
+  "labels": [
+   "prop:second-countable"
+  ],
+  "sha256": "72167525dd38ebaee6e10904de25ebb51895364a138eee22bd30515b5a305ed5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.SecondCountableTopology.to_firstCountableTopology",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "instance",
+  "line": 855,
+  "labels": [
+   "prop:second-countable"
+  ],
+  "sha256": "280727c8ccfd8cc25322e10cec41a290b5276b27d314a4cc359578f2745a0b7f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.SecondCountableTopology.to_separableSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "instance",
+  "line": 920,
+  "labels": [
+   "prop:second-countable"
+  ],
+  "sha256": "2cf4f1f1a2b5feafd3bd63140a49f7a7b33663d4fd4b49b25c4901722b20d478",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.SeparableSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "class",
+  "line": 347,
+  "labels": [
+   "def:separable"
+  ],
+  "sha256": "f3fa611c274abbccc0695a760bef7d73e3a2102b7b674d4070d1e4489ec6a982",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.SeparableSpace.of_denseRange",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 390,
+  "labels": [
+   "prop:separable-spaces"
+  ],
+  "sha256": "5f151112f4dd7acf1a45b3dbef81a30c8ae6c05141196ab6c1c24c7801771862",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.Subtype.firstCountableTopology",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "instance",
+  "line": 730,
+  "labels": [
+   "prop:first-countable"
+  ],
+  "sha256": "1fd2588b5bef083427a8dc0e3ff07c76a46e29da5ca4db880f539516a8b56276",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.Subtype.secondCountableTopology",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "instance",
+  "line": 891,
+  "labels": [
+   "prop:second-countable"
+  ],
+  "sha256": "a5b5d934b7e08ad7223cf33786a6ef1dd1a4fdf5a5bc5a42631f5288cd36d744",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "TopologicalSpace.coinduced",
   "source": "mathlib",
   "file": "Mathlib/Topology/Defs/Induced.lean",
@@ -36415,6 +37522,71 @@
    "def:induced-coinduced"
   ],
   "sha256": "77f1abd894ea63ac0898f80e8b3f8067bd82ffd5ef1f483eb7ae8b4a4006461e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.countable_cover_nhds",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 961,
+  "labels": [
+   "thm:second-countable-lindelof"
+  ],
+  "sha256": "8a32ac6924b0a0b065ee06ee1514d526e48a01d598da6eaeba7c3371faecf4d4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.exists_countable_basis",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 807,
+  "labels": [
+   "prop:second-countable"
+  ],
+  "sha256": "a1b3fe1338f3669815399cf6debd2223d249158429b00c87dea4a532aadc9d83",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.exists_countable_dense",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 351,
+  "labels": [
+   "prop:separable-spaces"
+  ],
+  "sha256": "fa686a71be2152b36a998add8266cf8e0c60d02d4e9d71a0f91122aca57becd7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.exists_countable_of_generateFrom",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "lemma",
+  "line": 1030,
+  "labels": [
+   "prop:second-countable"
+  ],
+  "sha256": "c280e7b0767a04c42fd181291908f923391a7d066ff5d9a381ad8848a6b01bb0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.exists_dense_seq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 366,
+  "labels": [
+   "prop:separable-spaces"
+  ],
+  "sha256": "45778b358bd991da7cf08f2cf576263243c68cf423365f9ad0c3111e0ecc142e",
   "group": 2,
   "review": "Mathlib"
  },
@@ -36441,6 +37613,19 @@
    "prop:topology-from-neighbourhoods"
   ],
   "sha256": "12d2b55788522105371a7222898ee6d57abadc4d86b1687de35423a14155df6d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.firstCountableTopology_induced",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 723,
+  "labels": [
+   "prop:first-countable"
+  ],
+  "sha256": "eb0c9aa38109ed738fd8a27d977a688efa01645ef69d06321ba4eb40bdafcac8",
   "group": 2,
   "review": "Mathlib"
  },
@@ -36484,6 +37669,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "TopologicalSpace.isOpen_iUnion_countable",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 938,
+  "labels": [
+   "thm:second-countable-lindelof"
+  ],
+  "sha256": "98d64cd08e22de448897309db597831214c8df3825948b13bcf82753bd362a18",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.isOpen_sUnion_countable",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 954,
+  "labels": [
+   "thm:second-countable-lindelof"
+  ],
+  "sha256": "d69c16ee9b9bc90531501236cd773522ef1ecf6344ae51f2b6dee089e6262ce0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "TopologicalSpace.isOpen_top_iff",
   "source": "mathlib",
   "file": "Mathlib/Topology/Order.lean",
@@ -36497,6 +37708,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "TopologicalSpace.isSeparable_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 532,
+  "labels": [
+   "prop:separable-sets"
+  ],
+  "sha256": "79cb6af1be5dc6abc20b5d60c55e03cfd61cbc85e360bc067fcee68a6673cbcd",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.isSeparable_univ_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 591,
+  "labels": [
+   "prop:separable-sets"
+  ],
+  "sha256": "b212f6bf48ca549e74788d42ceba0160f22bae0272c68f644788aa46cea3b541",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.isTopologicalBasis_of_isOpen_of_nhds",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 120,
+  "labels": [
+   "prop:topological-basis"
+  ],
+  "sha256": "b297b69e1e2145295a1260fd94fded11d530f85f2a0a561c5c5cb57a88d5e0d6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "TopologicalSpace.isTopologicalBasis_of_subbasis",
   "source": "mathlib",
   "file": "Mathlib/Topology/Bases.lean",
@@ -36506,6 +37756,19 @@
    "prop:generated-topology"
   ],
   "sha256": "1223881acad3a7650379c02a4e2a3a170088b5eb4212fc663ef42654fc037e0c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.isTopologicalBasis_opens",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 249,
+  "labels": [
+   "prop:topological-basis"
+  ],
+  "sha256": "d4d5708e556ae6a06e23387eecb37604d32d6d945c073abb14da13e568865f4a",
   "group": 2,
   "review": "Mathlib"
  },
@@ -36588,6 +37851,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "TopologicalSpace.secondCountableTopology_iInf",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "lemma",
+  "line": 903,
+  "labels": [
+   "prop:second-countable"
+  ],
+  "sha256": "c5ae38e2db877c7fb6fb3b0b0ee744a98534df22465bc9afd029b8529d783b13",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.secondCountableTopology_induced",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 882,
+  "labels": [
+   "prop:second-countable"
+  ],
+  "sha256": "2d7e12003dcd6e7839a1231095ada591333f30b363b47518e12d379d90e88fcc",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.separableSpace_iff_countable",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 474,
+  "labels": [
+   "prop:separable-spaces"
+  ],
+  "sha256": "c11bb9f075a3d0d5b41aa66cb8a53bcc4914dfdc2737faaf4390e456d87009df",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "TopologicalSpace.upgradeIsCompletelyMetrizable",
   "source": "mathlib",
   "file": "Mathlib/Topology/Metrizable/CompletelyMetrizable.lean",
@@ -36610,6 +37912,19 @@
    "def:open-closed-embedding"
   ],
   "sha256": "a441c68d359b5733d855e01789a49621576cccf51cb088aaff58156810943289",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsClosedEmbedding.LindelofSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+  "kind": "theorem",
+  "line": 664,
+  "labels": [
+   "prop:lindelof-spaces"
+  ],
+  "sha256": "526e76d80689dbb51ab895defb5e54922b8e2605e32c165c8d44c4547f2c85fc",
   "group": 2,
   "review": "Mathlib"
  },
@@ -36675,6 +37990,19 @@
    "prop:open-closed-embeddings"
   ],
   "sha256": "cbf75f4babd219accc4326df7b0e81f4eb9e70e65786c2eb7baab3ef4b08ca5f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsClosedEmbedding.isLindelof_preimage",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+  "kind": "theorem",
+  "line": 628,
+  "labels": [
+   "prop:lindelof-sets"
+  ],
+  "sha256": "8e7c27fcfbd9e2844f1d27385dad1893fc56c3f6c2bd239d5b851554ee913b50",
   "group": 2,
   "review": "Mathlib"
  },
@@ -36954,6 +38282,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Topology.IsInducing.firstCountableTopology",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 734,
+  "labels": [
+   "prop:first-countable"
+  ],
+  "sha256": "16b15183344e3fddd43ce32c3ee498869def08a7abb4960b31cac7dfb2e2242c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsInducing.frechetUrysohnSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sequences.lean",
+  "kind": "theorem",
+  "line": 158,
+  "labels": [
+   "prop:frechet-urysohn"
+  ],
+  "sha256": "3cef1912986599be867a37a7e65de7466564d81c00d5a2caf586fe70636cc5c2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsInducing.isLindelof_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+  "kind": "theorem",
+  "line": 609,
+  "labels": [
+   "prop:lindelof-sets"
+  ],
+  "sha256": "5515ac40d099cd0076dc12d7d5b078f1c74fe390fdd880d7173bdb203b39d8a6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Topology.IsInducing.isMeagre_image",
   "source": "mathlib",
   "file": "Mathlib/Topology/GDelta/Basic.lean",
@@ -36976,6 +38343,19 @@
    "prop:nowhere-dense"
   ],
   "sha256": "5de35b718efcc4d92d1024873cb163f31834194adfc9f0f9ce00b2c7fca32dec",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsInducing.isTopologicalBasis",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "lemma",
+  "line": 252,
+  "labels": [
+   "prop:basis-constructions"
+  ],
+  "sha256": "5fa67b2c1594795b86669b18d450e2a1f88ae35d89d8a85ad5c487031e7fad8d",
   "group": 2,
   "review": "Mathlib"
  },
@@ -37110,6 +38490,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Topology.IsOpenEmbedding.separableSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 425,
+  "labels": [
+   "prop:separable-spaces"
+  ],
+  "sha256": "056efb0d8c365e044a4cd2eb8661e0d34ee6b829d941b356c561cedb2c97e554",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Topology.IsOpenEmbedding.sigmaMk",
   "source": "mathlib",
   "file": "Mathlib/Topology/Constructions.lean",
@@ -37119,6 +38512,19 @@
    "prop:sum-topology"
   ],
   "sha256": "5b86b0c2b2d4a12724cf65222b896a01bf2f7d53211ce0ee098c2c9d83577482",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsOpenQuotientMap.secondCountableTopology",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 1146,
+  "labels": [
+   "prop:second-countable"
+  ],
+  "sha256": "6f139ec7bb190009b0c36656377156330a64a28d87900ef7a74f4dc33cc92e79",
   "group": 2,
   "review": "Mathlib"
  },
@@ -37223,6 +38629,32 @@
    "prop:quotient-criteria"
   ],
   "sha256": "8c4fc697e438a9a1ec26fd5102f8e36593648baa806180ecb30ee6a76f3438d7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsQuotientMap.separableSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 403,
+  "labels": [
+   "prop:separable-spaces"
+  ],
+  "sha256": "5f9339288be89a56653489d9c7f1d64a6238b4ea49aa12354db93afc64620f42",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsQuotientMap.sequentialSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sequences.lean",
+  "kind": "lemma",
+  "line": 244,
+  "labels": [
+   "prop:sequential-spaces"
+  ],
+  "sha256": "dd6e3e0247bfc2a0014f8f24e02828c253b1c36737795e26caba2e173c7da3df",
   "group": 2,
   "review": "Mathlib"
  },
@@ -42055,6 +43487,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "continuous_iff_seqContinuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sequences.lean",
+  "kind": "theorem",
+  "line": 222,
+  "labels": [
+   "prop:sequential-spaces"
+  ],
+  "sha256": "5fa2b2f9b861be43159c326913d9348b2e1553b8b1789c6ce74df7fd7658328d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "continuous_iff_ultrafilter",
   "source": "mathlib",
   "file": "Mathlib/Topology/Ultrafilter.lean",
@@ -42272,6 +43717,32 @@
    "prop:comeagre"
   ],
   "sha256": "f538dd6c369b2b4de6a515249a6e0394d00415ccaa04089dcaf6f395953a6608",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "countable_cover_nhds",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+  "kind": "theorem",
+  "line": 585,
+  "labels": [
+   "prop:lindelof-spaces"
+  ],
+  "sha256": "ca23c4f9cc2d122e9741a421622f7e7d21381704a0bcab9cb8b71cd605d4a779",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "countable_of_Lindelof_of_discrete",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+  "kind": "theorem",
+  "line": 576,
+  "labels": [
+   "prop:lindelof-sets"
+  ],
+  "sha256": "07df6c4add48ffabf75c3d25802f777efb96a4b3c1a0e711fc7ea88b1873db43",
   "group": 2,
   "review": "Mathlib"
  },
@@ -42641,6 +44112,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "eq_closed_inter_countable",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+  "kind": "lemma",
+  "line": 759,
+  "labels": [
+   "prop:hereditarily-lindelof"
+  ],
+  "sha256": "b2bd7c8a5f622fb233102cb2121153ca0869326b4511c446e391842068e5e008",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "eq_empty_or_univ_of_smul_invariant_closed",
   "source": "mathlib",
   "file": "Mathlib/Dynamics/Minimal.lean",
@@ -42650,6 +44134,19 @@
    "prop:minimal-action"
   ],
   "sha256": "68b2077770fda9a70d94a8ae58498b0587a1e04127818c0e3c65ca076127fd5d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "eq_open_union_countable",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+  "kind": "lemma",
+  "line": 741,
+  "labels": [
+   "prop:hereditarily-lindelof"
+  ],
+  "sha256": "85c9d9cbc84353813ba67156ca796ccc9a2dde0b6abf90802e51ad0b4bb3d540",
   "group": 2,
   "review": "Mathlib"
  },
@@ -44037,6 +45534,84 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isLindelof_iUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+  "kind": "theorem",
+  "line": 360,
+  "labels": [
+   "prop:lindelof-sets"
+  ],
+  "sha256": "23637101607046af001eda94594251b8b91bb3bc1f99b08bc8ff6b00b16cdc24",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isLindelof_iff_countable",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+  "kind": "theorem",
+  "line": 376,
+  "labels": [
+   "prop:lindelof-sets"
+  ],
+  "sha256": "76108289f563b358bf8ee4f6988728ad26be7ad5106282c9d493fec82a6500a5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isLindelof_iff_countable_subcover",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+  "kind": "theorem",
+  "line": 293,
+  "labels": [
+   "thm:lindelof-criteria"
+  ],
+  "sha256": "a332d2c480178753eac15fbbd048fb069e4d1a5f3a925eabe000d4fa169af82d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isLindelof_iff_countable_subfamily_closed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+  "kind": "theorem",
+  "line": 301,
+  "labels": [
+   "thm:lindelof-criteria"
+  ],
+  "sha256": "9a67e2d1b9331a31f68638aab28357cf58048a45ee9a350d6fc149fcf34f43ac",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isLindelof_iff_lindelofSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+  "kind": "theorem",
+  "line": 648,
+  "labels": [
+   "prop:lindelof-sets"
+  ],
+  "sha256": "686d9f1347a237c7617ef7a69bde69f5d17510f809adf0db77a78679ea5b128a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isLindelof_range",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+  "kind": "theorem",
+  "line": 601,
+  "labels": [
+   "prop:lindelof-sets"
+  ],
+  "sha256": "0fb05b706adf522c7be6a3e228be9006745ab7a07474b06c4ebbdbc9096ebbd6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isLinearSet_iff",
   "source": "mathlib",
   "file": "Mathlib/ModelTheory/Arithmetic/Presburger/Semilinear/Defs.lean",
@@ -44585,6 +46160,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isSeqClosed_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sequences.lean",
+  "kind": "theorem",
+  "line": 96,
+  "labels": [
+   "prop:sequential-closure"
+  ],
+  "sha256": "f516601080d5b993a6af797e363e0911ac00927f468a07231397b30dc4f845a7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isSeqClosed_iff_isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sequences.lean",
+  "kind": "theorem",
+  "line": 173,
+  "labels": [
+   "prop:sequential-spaces"
+  ],
+  "sha256": "38440b2b7625ba1dea62da1bdf5e6c8f874f8763ef03d6ce3afe76df39077a75",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isStationary_iUnion_iff",
   "source": "mathlib",
   "file": "Mathlib/SetTheory/Cardinal/Cofinality/Club.lean",
@@ -44594,6 +46195,32 @@
    "prop:stationary-basics"
   ],
   "sha256": "f762f836bd63b86965a0bf954568087e2e7581d4a57da4b1b4e52fb816343790",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isTopologicalBasis_pi",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 638,
+  "labels": [
+   "prop:basis-constructions"
+  ],
+  "sha256": "f3b9ddea8138f1a960308fa28a89d336321761351dfb7d28f6967c4ddff73262",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isTopologicalBasis_subtype",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bases.lean",
+  "kind": "theorem",
+  "line": 649,
+  "labels": [
+   "prop:basis-constructions"
+  ],
+  "sha256": "08d3679668ef565d2047c931d6ecc7e4ab7b4d6fd2dd4f964cb2f7a393b324f9",
   "group": 2,
   "review": "Mathlib"
  },
@@ -44726,6 +46353,19 @@
    "prop:finer-topology"
   ],
   "sha256": "f163f6e1a99acf109d1ea6d31d87fe5e7c5c58a77a6489646e5110a091d85ef8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "lindelofSpace_of_countable_subfamily_closed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+  "kind": "theorem",
+  "line": 510,
+  "labels": [
+   "thm:lindelof-criteria"
+  ],
+  "sha256": "20ce51afb715e8e152d7270f6fbf86396b91aa5c66e97c06a00df143aaf68bb6",
   "group": 2,
   "review": "Mathlib"
  },
@@ -44908,6 +46548,19 @@
    "prop:closure-filters"
   ],
   "sha256": "256203e9e7e0a423193b4795d548c92f5770d796114c433ebd1e774390ed9961",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "mem_closure_iff_seq_limit",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sequences.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "prop:frechet-urysohn"
+  ],
+  "sha256": "d3c5a6429e807f4722bf1f40c129eaaf2f962c55fa100adf65ae3a83ed615d93",
   "group": 2,
   "review": "Mathlib"
  },
@@ -45798,6 +47451,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "seqClosure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Defs/Sequences.lean",
+  "kind": "def",
+  "line": 55,
+  "labels": [
+   "def:sequential-closure"
+  ],
+  "sha256": "9add4523082b46ccdbe3a3d3c5dca7049f2fdf9c05920fe1c00cddf100e85b2c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "seqClosure_eq_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sequences.lean",
+  "kind": "theorem",
+  "line": 103,
+  "labels": [
+   "prop:frechet-urysohn"
+  ],
+  "sha256": "35c771c12c8e21715e793f638e0efbfdc0169c12da23c30ac108916d8e3c1ba4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "seqClosure_subset_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sequences.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "prop:sequential-closure"
+  ],
+  "sha256": "524d36ac503c7e00b31d3cdf14e00b300cc6f6f6c5025f6ae7757f44670069a5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "smul_connectedComponent",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
@@ -45996,6 +47688,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "subset_seqClosure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sequences.lean",
+  "kind": "theorem",
+  "line": 79,
+  "labels": [
+   "prop:sequential-closure"
+  ],
+  "sha256": "58ee3d8c94ae395522613389f76a00375cfa87a4b30c483a0861b955cce41062",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "sup_compl_eq_top",
   "source": "mathlib",
   "file": "Mathlib/Order/BooleanAlgebra/Basic.lean",
@@ -46031,6 +47736,19 @@
    "prop:properly-discontinuous-quotient"
   ],
   "sha256": "604eb22d970c9e0720f019fe59fde76cce4fa322a7b984153f8b44a0686328ba",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "tendsto_nhds_iff_seq_tendsto",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sequences.lean",
+  "kind": "theorem",
+  "line": 119,
+  "labels": [
+   "prop:frechet-urysohn"
+  ],
+  "sha256": "5ae1a5f6e239bf25180bb2a2c3e5ab20be0f936cf58b33613778994719ad47fb",
   "group": 2,
   "review": "Mathlib"
  },
