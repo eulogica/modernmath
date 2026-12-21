@@ -125,6 +125,20 @@ class MarkdownCopy(unittest.TestCase):
         self.assertIn("[Brezis2011] Haim Brezis, *Functional analysis", works)
         self.assertIn("https://doi.org/10.1007/978-0-387-70914-7", works)
 
+    def test_equation_in_another_entry_links_to_its_owner(self):
+        made, _ = a_copy()
+        other = "46-functional-analysis/73-relative-lengths-cartan-pairs"
+        made.equations[other] = {"eq-moved": "17"}
+        self.assertEqual(made.inline("{eq}`eq-moved`", STEM, {}),
+                         "[(17)](https://modernmath.com/functional-analysis/relative-lengths-cartan-pairs/#eq-moved)")
+
+    def test_unknown_or_ambiguous_equation_does_not_guess(self):
+        made, _ = a_copy()
+        made.equations["one"] = {"eq-moved": "17"}
+        made.equations["two"] = {"eq-moved": "18"}
+        self.assertEqual(made.inline("{eq}`eq-moved`", STEM, {}), "(eq-moved)")
+        self.assertEqual(made.inline("{eq}`eq-missing`", STEM, {}), "(eq-missing)")
+
     def test_nothing_that_only_a_builder_understands_is_left(self):
         self.assertNotRegex(self.text, r"(?m):::|```|\{[\w:]+\}`|^\(sec|^:\w+:|^%|A picture")
 

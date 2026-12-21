@@ -6419,6 +6419,7 @@ J06B prop:open-map-criteria
 J06C prop:homeomorphism-criteria
 J06D def:open-closed-embedding
 J06E prop:open-closed-embeddings
+H5VT cor:af-corona-inner-invariance
 93L0 sec:hyperreal-numbers
 93L1 def:infinitesimal
 93L2 prop:finite-elements
