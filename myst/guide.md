@@ -113,8 +113,13 @@ The entries of ModernMath lie in twelve areas of MSC2020, which come in the
 order of MSC2020. Each area opens with an introduction that describes its
 entries and fixes its conventions.
 
-[Mathematical logic and foundations](#sec-about-mathematical-logic) holds the
-entries on descriptive set theory, which measures how hard it is to describe a
+[Mathematical logic and foundations](#sec-about-mathematical-logic) holds
+entries on model theory (first-order structures and formulas, the compactness and
+Löwenheim–Skolem theorems, types, Fraïssé limits, algebraically closed fields), on
+computability (automata, recursive functions, Turing machines, enumerable sets and degrees,
+Diophantine sets), on ordinals, cardinals and the sets of Zermelo and Fraenkel, and
+on ordinal notations and Presburger arithmetic. Its largest group of entries is on
+descriptive set theory, which measures how hard it is to describe a
 set or to classify a family of objects. They start from the actions of Polish
 groups, standard Borel spaces and analytic sets, rank sets by the Borel
 hierarchy and compare them by Wadge reducibility. They then compare
