@@ -314,7 +314,7 @@ $\overline{X\setminus A}$, so
 $\partial A=\overline{A}\setminus\operatorname{int}(A)=\overline{A}\cap\overline{X\setminus
 A}$, and the description by neighbourhoods follows from the fifth part of
 {prf:ref}`prop-closure`. Hence $\partial A$ is an intersection of closed sets,
-and the formula is symmetric in $A$ and $X\setminus A$. The interior of $A$ and its
+which is closed ({prf:ref}`prop-open-closed-sets`), and the formula is symmetric in $A$ and $X\setminus A$. The interior of $A$ and its
 complement $\overline{X\setminus A}$ partition $X$, and $\overline{X\setminus A}$ is
 the disjoint union of $\operatorname{int}(X\setminus A)$ and
 $\partial(X\setminus A)=\overline{X\setminus A}\setminus\operatorname{int}(X\setminus

@@ -217,7 +217,7 @@ $A=X$ this gives the second statement of the first part, and the others follow. 
 second part, if $A\in\mathcal{N}(x)$, then $V\cap A\in\mathcal{N}(x)$ for every
 $V\in\mathcal{N}(x)$, so continuity relative to $A$ at $x$ is continuity at $x$
 (Chapter I, §3, no. 2 of {cite}`Bourbaki1989`); an open set is a neighbourhood of each of
-its points. In the third part, suppose that $f$ is continuous on $A$ and let
+its points ({prf:ref}`prop-neighbourhoods`). In the third part, suppose that $f$ is continuous on $A$ and let
 $W\subseteq Y$ be open. For every $a\in A\cap f^{-1}(W)$ there is an open set $V_a$
 containing $a$ with $f(V_a\cap A)\subseteq W$; the union $U$ of the sets $V_a$ is open
 and $U\cap A=f^{-1}(W)\cap A$. Conversely, let $a\in A$ and let $W'$ be a
@@ -261,9 +261,9 @@ A$ is symmetric. For the third, let $k$ be the map of the statement. Its values 
 $\overline{A}=A\cup\partial A$ are those of $g$, since $g=h$ on $\partial A$, and its
 values on $\overline{X\setminus A}=(X\setminus A)\cup\partial A$ are those of $h$
 ({prf:ref}`prop-frontier`). Continuity on a set depends only on the values on
-that set, so $k$ is continuous on the closed sets $\overline{A}$ and
-$\overline{X\setminus A}$ ({prf:ref}`prop-relative-continuity`), whose union is
-$X$, and $k$ is continuous by the second part.
+that set, so $k$ is continuous on $\overline{A}$ and $\overline{X\setminus A}$
+({prf:ref}`prop-relative-continuity`), which are closed
+({prf:ref}`prop-closure`) and whose union is $X$, and $k$ is continuous by the second part.
 :::
 
 :::{prf:definition} Induced and coinduced topologies, initial and final topologies

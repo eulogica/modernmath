@@ -148,8 +148,8 @@ $\mathcal{U}$, then by (e) some ultrafilter $\mathcal{U}'\supseteq\mathcal{U}$
 converges to $x$, and $\mathcal{U}'=\mathcal{U}$ because ultrafilters are maximal
 proper filters ({prf:ref}`prop-ultrafilter-properties`); the converse is the
 second part. The fourth part is clear from the definition, and in the fifth the set
-of cluster points is an intersection of closed sets
-({prf:ref}`prop-closure`).
+of cluster points is an intersection of closed sets, which is closed
+({prf:ref}`prop-closure` and {prf:ref}`prop-open-closed-sets`).
 :::
 
 :::{prf:proposition} Closure and filters

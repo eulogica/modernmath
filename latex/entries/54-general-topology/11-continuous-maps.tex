@@ -206,7 +206,7 @@ $x\in X$.
 \end{proposition}
 
 \begin{proof}
-\uses{prop:neighbourhood-axioms, thm:continuity-criteria}
+\uses{prop:neighbourhood-axioms, prop:neighbourhoods, thm:continuity-criteria}
 Since $\mathcal{N}_X(x)=\mathcal{N}(x)$ (Proposition~\ref{prop:neighbourhood-axioms}),
 continuity on $X$ is continuity. If $B\subseteq A$, every set $V\cap A$ contains
 $V\cap B$, so a condition $f(V\cap A)\subseteq W$ implies $f(V\cap B)\subseteq W$; with
@@ -214,7 +214,7 @@ $A=X$ this gives the second statement of the first part, and the others follow. 
 second part, if $A\in\mathcal{N}(x)$, then $V\cap A\in\mathcal{N}(x)$ for every
 $V\in\mathcal{N}(x)$, so continuity relative to $A$ at $x$ is continuity at $x$
 \cite[Chapter~I, \S3, no.~2]{Bourbaki1989}; an open set is a neighbourhood of each of
-its points. In the third part, suppose that $f$ is continuous on $A$ and let
+its points (Proposition~\ref{prop:neighbourhoods}). In the third part, suppose that $f$ is continuous on $A$ and let
 $W\subseteq Y$ be open. For every $a\in A\cap f^{-1}(W)$ there is an open set $V_a$
 containing $a$ with $f(V_a\cap A)\subseteq W$; the union $U$ of the sets $V_a$ is open
 and $U\cap A=f^{-1}(W)\cap A$. Conversely, let $a\in A$ and let $W'$ be a
@@ -245,7 +245,7 @@ Let $X$ and $Y$ be topological spaces and $f\colon X\to Y$ a map.
 \end{proposition}
 
 \begin{proof}
-\uses{prop:relative-continuity, prop:interior, prop:frontier}
+\uses{prop:relative-continuity, prop:interior, prop:closure, prop:frontier}
 For the first part, let $x\in X$ and choose $i$ with $x\in\operatorname{int}(A_i)$.
 Then $A_i$ is a neighbourhood of $x$ (Proposition~\ref{prop:interior}), and $f$ is
 continuous at $x$ by Proposition~\ref{prop:relative-continuity}. For the second, let
@@ -258,9 +258,9 @@ A$ is symmetric. For the third, let $k$ be the map of the statement. Its values 
 $\overline{A}=A\cup\partial A$ are those of $g$, since $g=h$ on $\partial A$, and its
 values on $\overline{X\setminus A}=(X\setminus A)\cup\partial A$ are those of $h$
 (Proposition~\ref{prop:frontier}). Continuity on a set depends only on the values on
-that set, so $k$ is continuous on the closed sets $\overline{A}$ and
-$\overline{X\setminus A}$ (Proposition~\ref{prop:relative-continuity}), whose union is
-$X$, and $k$ is continuous by the second part.
+that set, so $k$ is continuous on $\overline{A}$ and $\overline{X\setminus A}$
+(Proposition~\ref{prop:relative-continuity}), which are closed
+(Proposition~\ref{prop:closure}) and whose union is $X$, and $k$ is continuous by the second part.
 \end{proof}
 
 \begin{definition}[Induced and coinduced topologies, initial and final topologies]\label{def:induced-coinduced}
