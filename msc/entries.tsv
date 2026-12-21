@@ -64,6 +64,8 @@ stem	primary	secondary	note
 03-mathematical-logic/62-ideals-natural-numbers	03E15	03E05 28A12 54H05	Ideals on the natural numbers: Borel classes, lower semicontinuous submeasures, P-ideals and P⁺-ideals
 03-mathematical-logic/58-ordinal-notations	03F15	03D20 03E10	
 03-mathematical-logic/59-presburger-arithmetic	03F30	03C10 20M14	
+03-mathematical-logic/61-heyting-algebras	03G25	06D20 06D22	
+03-mathematical-logic/60-hyperreal-numbers	03H05	26E35 12J15	
 06-order/01-partially-ordered-groups	06F15	20F60	
 06-order/02-bi-orderable-groups	06F15	20F60	
 06-order/03-archimedean-groups	06F15	06F20	Hölder: Archimedean groups are abelian
