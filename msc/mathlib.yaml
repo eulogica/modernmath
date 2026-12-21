@@ -5,10 +5,13 @@
 #     - <path>: a folder or a .lean file of Mathlib mainly about that class, from the root
 #       of Mathlib's repository
 #
-# A path is listed under the most specific class it fits, never also under an ancestor of
-# that class; a path that treats classes of two areas is listed under both. The classes
-# come in the order of MSC2020. The file points to Mathlib and copies none of it: a path is
-# listed after reading the module documentation of its files at the pinned commit.
+# An exact path is listed under the most specific class it fits, never repeated under
+# an MSC ancestor; supported links from other classes are allowed. Folder links are
+# browsing entry points, not recursive classifications of every file they contain.
+# A folder can therefore coexist with more specifically classified descendants.
+# The classes come in MSC2020 order. The file points to Mathlib and copies none of it:
+# placements are reviewed against the module documentation at the pinned commit.
+# See mathlib-review.md for the reviewed borderline placements and shared paths.
 
 05-XX:
   - Mathlib/Combinatorics
@@ -928,8 +931,12 @@
 32Qxx:
   - Mathlib/Geometry/Manifold/Complex.lean
 33-XX:
+  # A mixed browsing overview: e.g. Bernstein and SmoothTransition have their own
+  # subject links in 41A36 and 26E10, and the functional-calculus modules belong to
+  # 46H30/47A60, outside this map. This is not a classification of the whole subtree.
   - Mathlib/Analysis/SpecialFunctions
 33Bxx:
+  # Ordinary logarithms: shared with 26A09, not the higher logarithms of 33B30.
   - Mathlib/Analysis/SpecialFunctions/Log
   - Mathlib/Analysis/SpecialFunctions/Pow
   - Mathlib/Analysis/SpecialFunctions/Complex/Log.lean
@@ -1290,7 +1297,24 @@
   - Mathlib/Probability/HasCondDistrib.lean
   - Mathlib/Probability/HasLawExists.lean
   - Mathlib/Probability/ProductMeasure.lean
-  - Mathlib/Probability/Kernel
+  # General measure-valued kernel theory. The five other direct children have
+  # specific links at 28A50, 60G05, 60J05 and 62F15; see mathlib-review.md.
+  - Mathlib/Probability/Kernel/Basic.lean
+  - Mathlib/Probability/Kernel/Category
+  - Mathlib/Probability/Kernel/CompProdEqIff.lean
+  - Mathlib/Probability/Kernel/Composition
+  - Mathlib/Probability/Kernel/CondDistrib.lean
+  - Mathlib/Probability/Kernel/Condexp.lean
+  - Mathlib/Probability/Kernel/Defs.lean
+  - Mathlib/Probability/Kernel/Deterministic.lean
+  - Mathlib/Probability/Kernel/Integral.lean
+  - Mathlib/Probability/Kernel/MeasurableIntegral.lean
+  - Mathlib/Probability/Kernel/MeasurableLIntegral.lean
+  - Mathlib/Probability/Kernel/Proper.lean
+  - Mathlib/Probability/Kernel/RadonNikodym.lean
+  - Mathlib/Probability/Kernel/Representation.lean
+  - Mathlib/Probability/Kernel/SetIntegral.lean
+  - Mathlib/Probability/Kernel/WithDensity.lean
   - Mathlib/MeasureTheory/Function/ConditionalExpectation
 60B05:
   - Mathlib/MeasureTheory/Measure/ProbabilityMeasure.lean
@@ -1378,7 +1402,7 @@
   - Mathlib/Probability/Kernel/Posterior.lean
 65D05:
   - Mathlib/LinearAlgebra/Lagrange.lean
-65D30:
+65D32:
   - Mathlib/MeasureTheory/Integral/IntervalIntegral/TrapezoidalRule.lean
 68P05:
   - Mathlib/Data/Tree

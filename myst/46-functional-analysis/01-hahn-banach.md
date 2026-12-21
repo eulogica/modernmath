@@ -52,7 +52,7 @@ $|f(x)|=f(e^{-i\theta}x)=h(e^{-i\theta}x)\leq\|g\|\,\|x\|$
 :label: cor-norming-functionals
 
 Let $X$ be a normed space. For every $x_0\in X$ there is $f\in X^*$ with
-$\|f\|=1$ and $f(x_0)=\|x_0\|$. Hence
+$\|f\|\leq1$ and $f(x_0)=\|x_0\|$; when $x_0\neq0$, one can choose $\|f\|=1$. Hence
 $\|x\|=\max\{|f(x)|:f\in X^*,\ \|f\|\leq1\}$ for every $x\in X$, the maximum
 being attained, and $X^*$ separates the points of $X$
 (Corollaries 2.6.7 and 2.6.8 of {cite}`Davidson2025`; Corollaries 1.3 and 1.4 of {cite}`Brezis2011`). On the other hand, the supremum
@@ -61,8 +61,8 @@ defining the norm of $f\in X^*$ need not be attained
 :::
 
 :::{prf:proof}
-Apply {prf:ref}`thm-hahn-banach` to the functional $\lambda x_0\mapsto
-\lambda\|x_0\|$ on $\mathbb{F}x_0$, which has norm $1$ if $x_0\neq0$
+For $x_0=0$ take $f=0$. If $x_0\neq0$, apply {prf:ref}`thm-hahn-banach` to the
+functional $\lambda x_0\mapsto\lambda\|x_0\|$ on $\mathbb{F}x_0$, which has norm $1$
 (proof of Corollary 2.6.7 of {cite}`Davidson2025`).
 :::
 
