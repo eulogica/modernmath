@@ -858,7 +858,9 @@ class Vault:
             items = []
             for l in links:
                 src = mm.formal.sources[l["source"]]
-                decls = ", ".join(f"[`{x}`]({formal.docs_url(src, x)})" for x in l["decls"])
+                # decl_url: the documentation, or the source of a library without
+                # documentation pages, such as ModernMath's own code.
+                decls = ", ".join(f"[`{x}`]({mm.formal.decl_url(l['source'], x)})" for x in l["decls"])
                 items.append(f"{src['name']} {decls} ({l['match']})")
             parts.append("**Formalised** " + "; ".join(items))
         flag = mm.flags.get(label)
