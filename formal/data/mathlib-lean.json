@@ -851,6 +851,7 @@
     "Continuous",
     "DenselyOrdered",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "BddAbove",
     "NormedSpace",
     "SemilinearMapClass.bound_of_continuous",
@@ -976,8 +977,7 @@
     "isClosed_empty",
     "nhds_subtype_eq_comap",
     "instT3Space",
-    "NormedAlgebra",
-    "archimedean_iff_nat_lt"
+    "NormedAlgebra"
    ]
   },
   "AntilipschitzWith": {
@@ -19218,6 +19218,7 @@
     "StrictMono",
     "StrictMono.lt_iff_lt",
     "DenselyOrdered",
+    "archimedean_iff_nat_lt",
     "Filter",
     "Filter.atTop",
     "Filter.principal",
@@ -19466,8 +19467,7 @@
     "Cardinal.add_lt_of_lt",
     "Cardinal.mk_union_le",
     "Cardinal.mk_union_add_mk_inter",
-    "Cardinal.mk_set_le",
-    "archimedean_iff_nat_lt"
+    "Cardinal.mk_set_le"
    ]
   },
   "Cardinal.mk_Ici_real": {
@@ -19505,6 +19505,7 @@
     "StrictMono",
     "StrictMono.lt_iff_lt",
     "DenselyOrdered",
+    "archimedean_iff_nat_lt",
     "Filter",
     "Filter.atTop",
     "Filter.principal",
@@ -19753,8 +19754,7 @@
     "Cardinal.add_lt_of_lt",
     "Cardinal.mk_union_le",
     "Cardinal.mk_union_add_mk_inter",
-    "Cardinal.mk_set_le",
-    "archimedean_iff_nat_lt"
+    "Cardinal.mk_set_le"
    ]
   },
   "Cardinal.mk_Ico_real": {
@@ -19795,6 +19795,7 @@
     "StrictMono",
     "StrictMono.lt_iff_lt",
     "DenselyOrdered",
+    "archimedean_iff_nat_lt",
     "Filter",
     "Filter.atTop",
     "Filter.principal",
@@ -20043,8 +20044,7 @@
     "Cardinal.add_lt_of_lt",
     "Cardinal.mk_union_le",
     "Cardinal.mk_union_add_mk_inter",
-    "Cardinal.mk_set_le",
-    "archimedean_iff_nat_lt"
+    "Cardinal.mk_set_le"
    ]
   },
   "Cardinal.mk_Iic_lt": {
@@ -20244,6 +20244,7 @@
     "StrictMono",
     "StrictMono.lt_iff_lt",
     "DenselyOrdered",
+    "archimedean_iff_nat_lt",
     "Filter",
     "Filter.atTop",
     "Filter.principal",
@@ -20492,8 +20493,7 @@
     "Cardinal.add_lt_of_lt",
     "Cardinal.mk_union_le",
     "Cardinal.mk_union_add_mk_inter",
-    "Cardinal.mk_set_le",
-    "archimedean_iff_nat_lt"
+    "Cardinal.mk_set_le"
    ]
   },
   "Cardinal.mk_Iio_real": {
@@ -20553,6 +20553,7 @@
     "StrictMono",
     "StrictMono.lt_iff_lt",
     "DenselyOrdered",
+    "archimedean_iff_nat_lt",
     "Filter",
     "Filter.atTop",
     "Filter.principal",
@@ -20801,8 +20802,7 @@
     "Cardinal.add_lt_of_lt",
     "Cardinal.mk_union_le",
     "Cardinal.mk_union_add_mk_inter",
-    "Cardinal.mk_set_le",
-    "archimedean_iff_nat_lt"
+    "Cardinal.mk_set_le"
    ]
   },
   "Cardinal.mk_Ioc_real": {
@@ -20843,6 +20843,7 @@
     "StrictMono",
     "StrictMono.lt_iff_lt",
     "DenselyOrdered",
+    "archimedean_iff_nat_lt",
     "Filter",
     "Filter.atTop",
     "Filter.principal",
@@ -21091,8 +21092,7 @@
     "Cardinal.add_lt_of_lt",
     "Cardinal.mk_union_le",
     "Cardinal.mk_union_add_mk_inter",
-    "Cardinal.mk_set_le",
-    "archimedean_iff_nat_lt"
+    "Cardinal.mk_set_le"
    ]
   },
   "Cardinal.mk_Ioi_real": {
@@ -21190,6 +21190,7 @@
     "StrictMono",
     "StrictMono.lt_iff_lt",
     "DenselyOrdered",
+    "archimedean_iff_nat_lt",
     "Filter",
     "Filter.atTop",
     "Filter.principal",
@@ -21438,8 +21439,7 @@
     "Cardinal.add_lt_of_lt",
     "Cardinal.mk_union_le",
     "Cardinal.mk_union_add_mk_inter",
-    "Cardinal.mk_set_le",
-    "archimedean_iff_nat_lt"
+    "Cardinal.mk_set_le"
    ]
   },
   "Cardinal.mk_Ioo_real": {
@@ -21538,6 +21538,7 @@
     "StrictMono",
     "StrictMono.lt_iff_lt",
     "DenselyOrdered",
+    "archimedean_iff_nat_lt",
     "Filter",
     "Filter.atTop",
     "Filter.principal",
@@ -21786,8 +21787,7 @@
     "Cardinal.add_lt_of_lt",
     "Cardinal.mk_union_le",
     "Cardinal.mk_union_add_mk_inter",
-    "Cardinal.mk_set_le",
-    "archimedean_iff_nat_lt"
+    "Cardinal.mk_set_le"
    ]
   },
   "Cardinal.mk_arrow": {
@@ -22940,6 +22940,7 @@
     "WellFoundedLT.induction",
     "Cardinal.mk_real",
     "DenselyOrdered",
+    "archimedean_iff_nat_lt",
     "Filter",
     "Filter.atTop",
     "Filter.principal",
@@ -23082,8 +23083,7 @@
     "Cardinal.infinite_iff",
     "Cardinal.mk_le_aleph0_iff",
     "Cardinal.power_def",
-    "Cardinal.mk_prod",
-    "archimedean_iff_nat_lt"
+    "Cardinal.mk_prod"
    ]
   },
   "Cardinal.mk_embedding_eq_arrow_of_le": {
@@ -26485,6 +26485,7 @@
     "StrictMono",
     "StrictMono.lt_iff_lt",
     "DenselyOrdered",
+    "archimedean_iff_nat_lt",
     "Filter",
     "Filter.atTop",
     "Filter.principal",
@@ -26728,8 +26729,7 @@
     "Nat.unpair",
     "Cardinal.infinite_iff",
     "Cardinal.mk_le_aleph0_iff",
-    "Cardinal.power_def",
-    "archimedean_iff_nat_lt"
+    "Cardinal.power_def"
    ]
   },
   "Cardinal.mk_sdiff_eq_left'": {
@@ -30072,6 +30072,7 @@
     "StrictMono",
     "StrictMono.lt_iff_lt",
     "DenselyOrdered",
+    "archimedean_iff_nat_lt",
     "Filter",
     "Filter.atTop",
     "Filter.principal",
@@ -30293,8 +30294,7 @@
     "Nat.unpair",
     "Cardinal.infinite_iff",
     "Cardinal.mk_le_aleph0_iff",
-    "Cardinal.power_def",
-    "archimedean_iff_nat_lt"
+    "Cardinal.power_def"
    ]
   },
   "Cardinal.not_irreducible_of_aleph0_le": {
@@ -37153,6 +37153,7 @@
     "Filter.map",
     "Filter.le_pure_iff",
     "Filter.Tendsto",
+    "archimedean_iff_nat_lt",
     "Filter.atTop",
     "continuous_id",
     "continuous_def",
@@ -37619,6 +37620,7 @@
     "discreteTopology_iff_isOpen_singleton",
     "TopologicalSpace.SecondCountableTopology.to_firstCountableTopology",
     "FirstCountableTopology",
+    "Filter.Germ",
     "Dense.prod",
     "closure_prod_eq",
     "mem_closure_iff_nhds",
@@ -37700,9 +37702,7 @@
     "Cardinal.add_lt_of_lt",
     "Cardinal.mk_union_le",
     "Cardinal.mk_union_add_mk_inter",
-    "IsSemisimpleRing",
-    "archimedean_iff_nat_lt",
-    "Filter.Germ"
+    "IsSemisimpleRing"
    ]
   },
   "Computability.Encoding": {
@@ -41276,6 +41276,7 @@
     "Filter.empty_mem_iff_bot",
     "CompleteSpace",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_subtypeVal",
     "continuous_induced_dom",
     "continuous_iff_le_induced",
@@ -41496,8 +41497,7 @@
     "CompletePseudometrizable.iInf",
     "Ultrafilter.ofComplNotMemIff",
     "BorelSpace",
-    "Measurable",
-    "archimedean_iff_nat_lt"
+    "Measurable"
    ]
   },
   "Continuous.piMap": {
@@ -42362,6 +42362,7 @@
     "ContinuousLinearMap.isOpenMap",
     "DenselyOrdered",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "TopologicalSpace.mkOfNhds",
     "Filter.HasBasis",
     "nhds_basis_opens",
@@ -42530,8 +42531,7 @@
     "dense_iInter_of_isOpen",
     "isClosed_frontier",
     "frontier_eq_closure_inter_closure",
-    "dense_iff_inter_open",
-    "archimedean_iff_nat_lt"
+    "dense_iff_inter_open"
    ]
   },
   "ContinuousLinearMap.HasLeftInverse": {
@@ -42969,6 +42969,7 @@
     "Filter.NeBot",
     "Filter.empty_mem_iff_bot",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_subtypeVal",
     "continuous_induced_dom",
     "instTopologicalSpaceSubtype",
@@ -43249,8 +43250,7 @@
     "nhds_pi",
     "Topology.IsEmbedding.subtypeVal",
     "Topology.IsInducing.closure_eq_preimage_closure_image",
-    "ContinuousLinearMap.HasLeftInverse",
-    "archimedean_iff_nat_lt"
+    "ContinuousLinearMap.HasLeftInverse"
    ]
   },
   "ContinuousLinearMap.HasLeftInverse.of_injective_of_isClosed_range_of_closedComplement_range": {
@@ -43392,6 +43392,7 @@
     "Filter.NeBot",
     "Filter.empty_mem_iff_bot",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_subtypeVal",
     "continuous_induced_dom",
     "uniformity_prod",
@@ -43539,8 +43540,7 @@
     "frontier_eq_closure_inter_closure",
     "dense_iff_inter_open",
     "ContinuousLinearMap.HasLeftInverse",
-    "Submodule.ClosedComplemented",
-    "archimedean_iff_nat_lt"
+    "Submodule.ClosedComplemented"
    ]
   },
   "ContinuousLinearMap.HasLeftInverse.of_isInvertible": {
@@ -43851,6 +43851,7 @@
     "Filter.NeBot",
     "Filter.empty_mem_iff_bot",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_subtypeVal",
     "continuous_induced_dom",
     "instTopologicalSpaceSubtype",
@@ -44131,8 +44132,7 @@
     "nhds_pi",
     "Topology.IsEmbedding.subtypeVal",
     "Topology.IsInducing.closure_eq_preimage_closure_image",
-    "ContinuousLinearMap.HasRightInverse",
-    "archimedean_iff_nat_lt"
+    "ContinuousLinearMap.HasRightInverse"
    ]
   },
   "ContinuousLinearMap.HasRightInverse.surjective": {
@@ -44458,6 +44458,7 @@
     "UniformContinuous",
     "Filter.atTop",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_subtypeVal",
     "uniformity_prod",
     "instUniformSpaceProd",
@@ -44711,8 +44712,7 @@
     "ContinuousLinearMap.IsInvertible",
     "Submodule.quotientEquivOfIsTopCompl",
     "ContinuousLinearMap.IsFredholm.closedComplemented_range",
-    "Submodule.ClosedComplemented.of_finiteDimensional_quotient",
-    "archimedean_iff_nat_lt"
+    "Submodule.ClosedComplemented.of_finiteDimensional_quotient"
    ]
   },
   "ContinuousLinearMap.IsFredholm.closedComplemented_range": {
@@ -44907,6 +44907,7 @@
     "UniformContinuous",
     "Filter.atTop",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_subtypeVal",
     "uniformity_prod",
     "instUniformSpaceProd",
@@ -45129,8 +45130,7 @@
     "CompleteSpace",
     "nhds_pi",
     "Topology.IsEmbedding.subtypeVal",
-    "Topology.IsInducing.closure_eq_preimage_closure_image",
-    "archimedean_iff_nat_lt"
+    "Topology.IsInducing.closure_eq_preimage_closure_image"
    ]
   },
   "ContinuousLinearMap.IsFredholm.comp": {
@@ -45325,6 +45325,7 @@
     "UniformContinuous",
     "Filter.atTop",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_subtypeVal",
     "uniformity_prod",
     "instUniformSpaceProd",
@@ -45583,8 +45584,7 @@
     "ContinuousLinearMap.IsInvertible",
     "Submodule.quotientEquivOfIsTopCompl",
     "ContinuousLinearMap.IsFredholm.closedComplemented_range",
-    "Submodule.ClosedComplemented.of_finiteDimensional_quotient",
-    "archimedean_iff_nat_lt"
+    "Submodule.ClosedComplemented.of_finiteDimensional_quotient"
    ]
   },
   "ContinuousLinearMap.IsFredholm.eventually_nhds_index_eq": {
@@ -45841,6 +45841,7 @@
     "Filter.mem_cofinite",
     "UniformContinuous",
     "Filter.atTop",
+    "archimedean_iff_nat_lt",
     "continuous_subtypeVal",
     "uniformity_prod",
     "instUniformSpaceProd",
@@ -46106,8 +46107,7 @@
     "Units.oneSub",
     "SemilinearMapClass.bound_of_continuous",
     "ContinuousLinearMap.opNorm",
-    "ContinuousAt.tendsto",
-    "archimedean_iff_nat_lt"
+    "ContinuousAt.tendsto"
    ]
   },
   "ContinuousLinearMap.IsFredholm.index_comp": {
@@ -46852,6 +46852,7 @@
     "isOpen_interior",
     "StrictMono.lt_iff_lt",
     "DenselyOrdered",
+    "archimedean_iff_nat_lt",
     "nhdsWithin_le_nhds",
     "nhdsWithin",
     "nhdsWithin_univ",
@@ -46982,8 +46983,7 @@
     "dense_iInter_of_isOpen",
     "isClosed_frontier",
     "frontier_eq_closure_inter_closure",
-    "dense_iff_inter_open",
-    "archimedean_iff_nat_lt"
+    "dense_iff_inter_open"
    ]
   },
   "ContinuousLinearMap.index_continuousOn_isFredholm": {
@@ -47212,6 +47212,7 @@
     "Filter.mem_cofinite",
     "UniformContinuous",
     "Filter.atTop",
+    "archimedean_iff_nat_lt",
     "continuous_subtypeVal",
     "uniformity_prod",
     "instUniformSpaceProd",
@@ -47477,8 +47478,7 @@
     "Units.oneSub",
     "SemilinearMapClass.bound_of_continuous",
     "ContinuousLinearMap.opNorm",
-    "ContinuousAt.tendsto",
-    "archimedean_iff_nat_lt"
+    "ContinuousAt.tendsto"
    ]
   },
   "ContinuousLinearMap.instCompleteSpace": {
@@ -47619,6 +47619,7 @@
     "NonUnitalNormedRing",
     "NormedAddCommGroup",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "Filter.mem_cofinite",
     "Filter.inter_mem_iff",
     "TopologicalSpace.mkOfNhds",
@@ -47708,8 +47709,7 @@
     "discreteTopology_bot",
     "Filter.le_pure_iff",
     "Ultrafilter",
-    "Ultrafilter.ofComplNotMemIff",
-    "archimedean_iff_nat_lt"
+    "Ultrafilter.ofComplNotMemIff"
    ]
   },
   "ContinuousLinearMap.isClosed_range_iff_antilipschitz_of_injective": {
@@ -47772,6 +47772,7 @@
     "Filter.map",
     "BddAbove",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "iSup",
     "CompleteLattice",
     "TopologicalSpace.mkOfNhds",
@@ -47963,8 +47964,7 @@
     "dense_iInter_of_isOpen",
     "isClosed_frontier",
     "frontier_eq_closure_inter_closure",
-    "dense_iff_inter_open",
-    "archimedean_iff_nat_lt"
+    "dense_iff_inter_open"
    ]
   },
   "ContinuousLinearMap.isFredholm_tfae": {
@@ -48180,6 +48180,7 @@
     "UniformContinuous",
     "Filter.atTop",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_subtypeVal",
     "uniformity_prod",
     "instUniformSpaceProd",
@@ -48438,8 +48439,7 @@
     "ContinuousLinearMap.IsInvertible",
     "Submodule.quotientEquivOfIsTopCompl",
     "ContinuousLinearMap.IsFredholm.closedComplemented_range",
-    "Submodule.ClosedComplemented.of_finiteDimensional_quotient",
-    "archimedean_iff_nat_lt"
+    "Submodule.ClosedComplemented.of_finiteDimensional_quotient"
    ]
   },
   "ContinuousLinearMap.isInvertible_iff_isFredholm_and_bijective": {
@@ -48718,6 +48718,7 @@
     "DenselyOrdered",
     "BddAbove",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "iSup",
     "CompleteLattice",
     "TopologicalSpace.mkOfNhds",
@@ -48891,8 +48892,7 @@
     "dense_iInter_of_isOpen",
     "isClosed_frontier",
     "frontier_eq_closure_inter_closure",
-    "dense_iff_inter_open",
-    "archimedean_iff_nat_lt"
+    "dense_iff_inter_open"
    ]
   },
   "ContinuousLinearMap.isOpen_setOfPred_isFredholm": {
@@ -49121,6 +49121,7 @@
     "Filter.mem_cofinite",
     "UniformContinuous",
     "Filter.atTop",
+    "archimedean_iff_nat_lt",
     "continuous_subtypeVal",
     "uniformity_prod",
     "instUniformSpaceProd",
@@ -49386,8 +49387,7 @@
     "Units.oneSub",
     "SemilinearMapClass.bound_of_continuous",
     "ContinuousLinearMap.opNorm",
-    "ContinuousAt.tendsto",
-    "archimedean_iff_nat_lt"
+    "ContinuousAt.tendsto"
    ]
   },
   "ContinuousLinearMap.isOpen_setOfPred_isInvertible": {
@@ -49439,6 +49439,7 @@
     "Filter.map",
     "BddAbove",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "iSup",
     "CompleteLattice",
     "TopologicalSpace.mkOfNhds",
@@ -49631,8 +49632,7 @@
     "SemilinearMapClass.bound_of_continuous",
     "ContinuousLinearMap.opNorm",
     "ContinuousAt.tendsto",
-    "ContinuousLinearMap.IsInvertible",
-    "archimedean_iff_nat_lt"
+    "ContinuousLinearMap.IsInvertible"
    ]
   },
   "ContinuousLinearMap.lipschitz": {
@@ -50304,6 +50304,7 @@
     "Filter.empty_mem_iff_bot",
     "CompleteSpace",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_subtypeVal",
     "continuous_induced_dom",
     "continuous_iff_le_induced",
@@ -50526,8 +50527,7 @@
     "CompletePseudometrizable.iInf",
     "Ultrafilter.ofComplNotMemIff",
     "BorelSpace",
-    "Measurable",
-    "archimedean_iff_nat_lt"
+    "Measurable"
    ]
   },
   "ContinuousOn.mono": {
@@ -54866,6 +54866,7 @@
     "Filter.le_pure_iff",
     "Filter.Tendsto",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_id",
     "continuous_def",
     "Continuous",
@@ -54985,8 +54986,7 @@
     "isClosed_empty",
     "IsUniformAddGroup",
     "UniformContinuous.comp",
-    "Continuous.prodMap",
-    "archimedean_iff_nat_lt"
+    "Continuous.prodMap"
    ]
   },
   "Dynamics.coverEntropyEntourage": {
@@ -55023,6 +55023,7 @@
     "Filter.le_pure_iff",
     "Filter.Tendsto",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_id",
     "continuous_def",
     "Continuous",
@@ -55142,8 +55143,7 @@
     "isClosed_empty",
     "IsUniformAddGroup",
     "UniformContinuous.comp",
-    "Continuous.prodMap",
-    "archimedean_iff_nat_lt"
+    "Continuous.prodMap"
    ]
   },
   "Dynamics.coverEntropyEntourage_finite_of_isCompact_invariant": {
@@ -55250,6 +55250,7 @@
     "Filter.le_pure_iff",
     "Filter.Tendsto",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "Filter.atTop",
     "continuous_id",
     "continuous_def",
@@ -55394,8 +55395,7 @@
     "IsGreatest.csSup_eq",
     "Dynamics.coverMincard_monotone_time",
     "Dynamics.dynEntourage_mono",
-    "Dynamics.coverMincard_antitone",
-    "archimedean_iff_nat_lt"
+    "Dynamics.coverMincard_antitone"
    ]
   },
   "Dynamics.coverEntropyEntourage_le_coverEntropyInfEntourage": {
@@ -55492,6 +55492,7 @@
     "Filter.le_pure_iff",
     "Filter.Tendsto",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_id",
     "continuous_def",
     "Continuous",
@@ -55626,8 +55627,7 @@
     "IsGreatest.csSup_eq",
     "Dynamics.coverMincard_monotone_time",
     "Dynamics.dynEntourage_mono",
-    "Dynamics.coverEntropyInfEntourage",
-    "archimedean_iff_nat_lt"
+    "Dynamics.coverEntropyInfEntourage"
    ]
   },
   "Dynamics.coverEntropyEntourage_le_log_coverMincard_div": {
@@ -55743,6 +55743,7 @@
     "Filter.le_pure_iff",
     "Filter.Tendsto",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_id",
     "continuous_def",
     "Continuous",
@@ -55876,8 +55877,7 @@
     "ContinuousAt.tendsto",
     "IsGreatest.csSup_eq",
     "Dynamics.coverMincard_monotone_time",
-    "Dynamics.dynEntourage_mono",
-    "archimedean_iff_nat_lt"
+    "Dynamics.dynEntourage_mono"
    ]
   },
   "Dynamics.coverEntropyInf": {
@@ -55919,6 +55919,7 @@
     "Filter.le_pure_iff",
     "Filter.Tendsto",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_id",
     "continuous_def",
     "Continuous",
@@ -56038,8 +56039,7 @@
     "isClosed_empty",
     "IsUniformAddGroup",
     "UniformContinuous.comp",
-    "Continuous.prodMap",
-    "archimedean_iff_nat_lt"
+    "Continuous.prodMap"
    ]
   },
   "Dynamics.coverEntropyInfEntourage": {
@@ -56076,6 +56076,7 @@
     "Filter.le_pure_iff",
     "Filter.Tendsto",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_id",
     "continuous_def",
     "Continuous",
@@ -56195,8 +56196,7 @@
     "isClosed_empty",
     "IsUniformAddGroup",
     "UniformContinuous.comp",
-    "Continuous.prodMap",
-    "archimedean_iff_nat_lt"
+    "Continuous.prodMap"
    ]
   },
   "Dynamics.coverEntropyInf_antitone": {
@@ -56255,6 +56255,7 @@
     "Filter.le_pure_iff",
     "Filter.Tendsto",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_id",
     "continuous_def",
     "Continuous",
@@ -56375,8 +56376,7 @@
     "IsUniformAddGroup",
     "UniformContinuous.comp",
     "Continuous.prodMap",
-    "Dynamics.coverEntropyInf",
-    "archimedean_iff_nat_lt"
+    "Dynamics.coverEntropyInf"
    ]
   },
   "Dynamics.coverEntropyInf_closure": {
@@ -56456,6 +56456,7 @@
     "Filter.le_pure_iff",
     "Filter.Tendsto",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_id",
     "continuous_def",
     "Continuous",
@@ -56577,8 +56578,7 @@
     "Dynamics.dynEntourage_comp_subset",
     "mem_closure_iff_nhds",
     "Dynamics.dynEntourage_mono",
-    "Dynamics.coverMincard_antitone",
-    "archimedean_iff_nat_lt"
+    "Dynamics.coverMincard_antitone"
    ]
   },
   "Dynamics.coverEntropyInf_empty": {
@@ -56645,6 +56645,7 @@
     "Filter.Tendsto",
     "BddAbove",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "Filter.atTop",
     "continuous_id",
     "continuous_def",
@@ -56773,8 +56774,7 @@
     "Dynamics.coverMincard",
     "Dynamics.coverEntropyEntourage",
     "Dynamics.coverEntropyInfEntourage",
-    "Dynamics.coverEntropyInf",
-    "archimedean_iff_nat_lt"
+    "Dynamics.coverEntropyInf"
    ]
   },
   "Dynamics.coverEntropyInf_eq_coverEntropy": {
@@ -56851,6 +56851,7 @@
     "Filter.le_pure_iff",
     "Filter.Tendsto",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_id",
     "continuous_def",
     "Continuous",
@@ -56989,8 +56990,7 @@
     "Dynamics.coverMincard_antitone",
     "Dynamics.coverEntropyInf_le_coverEntropy",
     "Dynamics.coverEntropy",
-    "Dynamics.coverEntropyInf",
-    "archimedean_iff_nat_lt"
+    "Dynamics.coverEntropyInf"
    ]
   },
   "Dynamics.coverEntropyInf_eq_iSup_basis": {
@@ -57065,6 +57065,7 @@
     "Filter.le_pure_iff",
     "Filter.Tendsto",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_id",
     "continuous_def",
     "Continuous",
@@ -57185,8 +57186,7 @@
     "UniformContinuous.comp",
     "Continuous.prodMap",
     "Dynamics.coverEntropyInfEntourage",
-    "Dynamics.coverEntropyInf",
-    "archimedean_iff_nat_lt"
+    "Dynamics.coverEntropyInf"
    ]
   },
   "Dynamics.coverEntropyInf_eq_iSup_netEntropyInfEntourage": {
@@ -57270,6 +57270,7 @@
     "Filter.le_pure_iff",
     "Filter.Tendsto",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_id",
     "continuous_def",
     "Continuous",
@@ -57399,8 +57400,7 @@
     "Dynamics.isSymm_dynEntourage",
     "Dynamics.dynEntourage_comp_subset",
     "Dynamics.coverMincard_antitone",
-    "Dynamics.coverEntropyInf",
-    "archimedean_iff_nat_lt"
+    "Dynamics.coverEntropyInf"
    ]
   },
   "Dynamics.coverEntropyInf_image_le_of_uniformContinuous": {
@@ -57476,6 +57476,7 @@
     "StarRing",
     "Filter.le_pure_iff",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_id",
     "continuous_def",
     "Continuous",
@@ -57581,8 +57582,7 @@
     "Function.Semiconj.preimage_dynEntourage",
     "IsChain",
     "Dynamics.coverMincard_antitone",
-    "Dynamics.dynEntourage_mono",
-    "archimedean_iff_nat_lt"
+    "Dynamics.dynEntourage_mono"
    ]
   },
   "Dynamics.coverEntropyInf_image_of_comap": {
@@ -57676,6 +57676,7 @@
     "Filter.le_pure_iff",
     "Filter.Tendsto",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_id",
     "continuous_def",
     "Continuous",
@@ -57799,8 +57800,7 @@
     "Dynamics.coverEntropyInfEntourage",
     "Dynamics.coverEntropyInf",
     "Dynamics.coverMincard_antitone",
-    "Dynamics.dynEntourage_mono",
-    "archimedean_iff_nat_lt"
+    "Dynamics.dynEntourage_mono"
    ]
   },
   "Dynamics.coverEntropyInf_le_coverEntropy": {
@@ -57851,6 +57851,7 @@
     "Filter.le_pure_iff",
     "Filter.Tendsto",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "Filter.atTop",
     "continuous_id",
     "continuous_def",
@@ -57975,8 +57976,7 @@
     "Dynamics.coverEntropyEntourage",
     "Dynamics.coverEntropyInfEntourage",
     "Dynamics.coverEntropy",
-    "Dynamics.coverEntropyInf",
-    "archimedean_iff_nat_lt"
+    "Dynamics.coverEntropyInf"
    ]
   },
   "Dynamics.coverEntropyInf_monotone": {
@@ -58033,6 +58033,7 @@
     "Filter.le_pure_iff",
     "Filter.Tendsto",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_id",
     "continuous_def",
     "Continuous",
@@ -58154,8 +58155,7 @@
     "UniformContinuous.comp",
     "Continuous.prodMap",
     "Dynamics.coverEntropyInfEntourage",
-    "Dynamics.coverEntropyInf",
-    "archimedean_iff_nat_lt"
+    "Dynamics.coverEntropyInf"
    ]
   },
   "Dynamics.coverEntropyInf_nonneg": {
@@ -58210,6 +58210,7 @@
     "Filter.le_pure_iff",
     "Filter.Tendsto",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_id",
     "continuous_def",
     "Continuous",
@@ -58331,8 +58332,7 @@
     "UniformContinuous.comp",
     "Continuous.prodMap",
     "ContinuousAt.tendsto",
-    "Dynamics.coverEntropyInf",
-    "archimedean_iff_nat_lt"
+    "Dynamics.coverEntropyInf"
    ]
   },
   "Dynamics.coverEntropyInf_restrict_subset": {
@@ -58396,6 +58396,7 @@
     "Filter.le_pure_iff",
     "Filter.Tendsto",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_id",
     "continuous_def",
     "Continuous",
@@ -58519,8 +58520,7 @@
     "Dynamics.coverEntropyInfEntourage",
     "Dynamics.coverEntropyInf",
     "Dynamics.coverMincard_antitone",
-    "Dynamics.dynEntourage_mono",
-    "archimedean_iff_nat_lt"
+    "Dynamics.dynEntourage_mono"
    ]
   },
   "Dynamics.coverEntropy_antitone": {
@@ -58579,6 +58579,7 @@
     "Filter.le_pure_iff",
     "Filter.Tendsto",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_id",
     "continuous_def",
     "Continuous",
@@ -58699,8 +58700,7 @@
     "IsUniformAddGroup",
     "UniformContinuous.comp",
     "Continuous.prodMap",
-    "Dynamics.coverEntropy",
-    "archimedean_iff_nat_lt"
+    "Dynamics.coverEntropy"
    ]
   },
   "Dynamics.coverEntropy_biUnion_finset": {
@@ -58791,6 +58791,7 @@
     "Filter.Tendsto",
     "BddAbove",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "Filter.atTop",
     "continuous_id",
     "continuous_def",
@@ -58922,8 +58923,7 @@
     "Dynamics.coverEntropy_union",
     "Dynamics.coverMincard_monotone_subset",
     "ContinuousAt.tendsto",
-    "Dynamics.coverMincard_union_le",
-    "archimedean_iff_nat_lt"
+    "Dynamics.coverMincard_union_le"
    ]
   },
   "Dynamics.coverEntropy_closure": {
@@ -59003,6 +59003,7 @@
     "Filter.le_pure_iff",
     "Filter.Tendsto",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_id",
     "continuous_def",
     "Continuous",
@@ -59124,8 +59125,7 @@
     "Dynamics.dynEntourage_comp_subset",
     "mem_closure_iff_nhds",
     "Dynamics.dynEntourage_mono",
-    "Dynamics.coverMincard_antitone",
-    "archimedean_iff_nat_lt"
+    "Dynamics.coverMincard_antitone"
    ]
   },
   "Dynamics.coverEntropy_empty": {
@@ -59192,6 +59192,7 @@
     "Filter.Tendsto",
     "BddAbove",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "Filter.atTop",
     "continuous_id",
     "continuous_def",
@@ -59319,8 +59320,7 @@
     "IsChain",
     "Dynamics.coverMincard",
     "Dynamics.coverEntropyEntourage",
-    "Dynamics.coverEntropy",
-    "archimedean_iff_nat_lt"
+    "Dynamics.coverEntropy"
    ]
   },
   "Dynamics.coverEntropy_eq_iSup_basis": {
@@ -59395,6 +59395,7 @@
     "Filter.le_pure_iff",
     "Filter.Tendsto",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_id",
     "continuous_def",
     "Continuous",
@@ -59515,8 +59516,7 @@
     "UniformContinuous.comp",
     "Continuous.prodMap",
     "Dynamics.coverEntropyEntourage",
-    "Dynamics.coverEntropy",
-    "archimedean_iff_nat_lt"
+    "Dynamics.coverEntropy"
    ]
   },
   "Dynamics.coverEntropy_eq_iSup_netEntropyEntourage": {
@@ -59600,6 +59600,7 @@
     "Filter.le_pure_iff",
     "Filter.Tendsto",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_id",
     "continuous_def",
     "Continuous",
@@ -59729,8 +59730,7 @@
     "Dynamics.isSymm_dynEntourage",
     "Dynamics.dynEntourage_comp_subset",
     "Dynamics.coverMincard_antitone",
-    "Dynamics.coverEntropy",
-    "archimedean_iff_nat_lt"
+    "Dynamics.coverEntropy"
    ]
   },
   "Dynamics.coverEntropy_image_le_of_uniformContinuous": {
@@ -59806,6 +59806,7 @@
     "StarRing",
     "Filter.le_pure_iff",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_id",
     "continuous_def",
     "Continuous",
@@ -59911,8 +59912,7 @@
     "Function.Semiconj.preimage_dynEntourage",
     "IsChain",
     "Dynamics.coverMincard_antitone",
-    "Dynamics.dynEntourage_mono",
-    "archimedean_iff_nat_lt"
+    "Dynamics.dynEntourage_mono"
    ]
   },
   "Dynamics.coverEntropy_image_of_comap": {
@@ -60006,6 +60006,7 @@
     "Filter.le_pure_iff",
     "Filter.Tendsto",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_id",
     "continuous_def",
     "Continuous",
@@ -60129,8 +60130,7 @@
     "Dynamics.coverEntropyEntourage",
     "Dynamics.coverEntropy",
     "Dynamics.coverMincard_antitone",
-    "Dynamics.dynEntourage_mono",
-    "archimedean_iff_nat_lt"
+    "Dynamics.dynEntourage_mono"
    ]
   },
   "Dynamics.coverEntropy_monotone": {
@@ -60187,6 +60187,7 @@
     "Filter.le_pure_iff",
     "Filter.Tendsto",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_id",
     "continuous_def",
     "Continuous",
@@ -60308,8 +60309,7 @@
     "UniformContinuous.comp",
     "Continuous.prodMap",
     "Dynamics.coverEntropyEntourage",
-    "Dynamics.coverEntropy",
-    "archimedean_iff_nat_lt"
+    "Dynamics.coverEntropy"
    ]
   },
   "Dynamics.coverEntropy_restrict": {
@@ -60367,6 +60367,7 @@
     "Filter.le_pure_iff",
     "Filter.Tendsto",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_id",
     "continuous_def",
     "Continuous",
@@ -60490,8 +60491,7 @@
     "Dynamics.coverEntropyEntourage",
     "Dynamics.coverEntropy",
     "Dynamics.coverMincard_antitone",
-    "Dynamics.dynEntourage_mono",
-    "archimedean_iff_nat_lt"
+    "Dynamics.dynEntourage_mono"
    ]
   },
   "Dynamics.coverEntropy_restrict_subset": {
@@ -60555,6 +60555,7 @@
     "Filter.le_pure_iff",
     "Filter.Tendsto",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_id",
     "continuous_def",
     "Continuous",
@@ -60678,8 +60679,7 @@
     "Dynamics.coverEntropyEntourage",
     "Dynamics.coverEntropy",
     "Dynamics.coverMincard_antitone",
-    "Dynamics.dynEntourage_mono",
-    "archimedean_iff_nat_lt"
+    "Dynamics.dynEntourage_mono"
    ]
   },
   "Dynamics.coverEntropy_union": {
@@ -60745,6 +60745,7 @@
     "Filter.le_pure_iff",
     "Filter.Tendsto",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_id",
     "continuous_def",
     "Continuous",
@@ -60869,8 +60870,7 @@
     "ContinuousAt.tendsto",
     "NoTopOrder",
     "Dynamics.coverMincard_union_le",
-    "Dynamics.coverEntropy",
-    "archimedean_iff_nat_lt"
+    "Dynamics.coverEntropy"
    ]
   },
   "Dynamics.coverMincard": {
@@ -62039,6 +62039,7 @@
     "Filter.le_pure_iff",
     "Filter.Tendsto",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_id",
     "continuous_def",
     "Continuous",
@@ -62158,8 +62159,7 @@
     "isClosed_empty",
     "IsUniformAddGroup",
     "UniformContinuous.comp",
-    "Continuous.prodMap",
-    "archimedean_iff_nat_lt"
+    "Continuous.prodMap"
    ]
   },
   "Dynamics.netEntropyInfEntourage": {
@@ -62197,6 +62197,7 @@
     "Filter.le_pure_iff",
     "Filter.Tendsto",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_id",
     "continuous_def",
     "Continuous",
@@ -62316,8 +62317,7 @@
     "isClosed_empty",
     "IsUniformAddGroup",
     "UniformContinuous.comp",
-    "Continuous.prodMap",
-    "archimedean_iff_nat_lt"
+    "Continuous.prodMap"
    ]
   },
   "Dynamics.netMaxcard": {
@@ -65530,6 +65530,7 @@
     "Filter.NeBot",
     "Filter.empty_mem_iff_bot",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_subtypeVal",
     "continuous_induced_dom",
     "continuous_iff_le_induced",
@@ -65830,8 +65831,7 @@
     "ContinuousAt.continuousWithinAt",
     "ContinuousWithinAt.mono",
     "Topology.IsEmbedding.subtypeVal",
-    "Topology.IsInducing.closure_eq_preimage_closure_image",
-    "archimedean_iff_nat_lt"
+    "Topology.IsInducing.closure_eq_preimage_closure_image"
    ]
   },
   "FiniteDimensional.of_isCompact_closedBall₀": {
@@ -65955,6 +65955,7 @@
     "isOpen_interior",
     "isOpen_iff_mem_nhds",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_subtypeVal",
     "continuous_induced_dom",
     "continuous_iff_le_induced",
@@ -66262,8 +66263,7 @@
     "Cardinal.mul_lt_of_lt",
     "Cardinal.sum_le_mk_mul_iSup",
     "Cardinal.mk_iUnion_le_sum_mk",
-    "Cardinal.enat_gc",
-    "archimedean_iff_nat_lt"
+    "Cardinal.enat_gc"
    ]
   },
   "FiniteDimensional.proper": {
@@ -66404,6 +66404,7 @@
     "Filter.NeBot",
     "Filter.empty_mem_iff_bot",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_subtypeVal",
     "continuous_induced_dom",
     "continuous_iff_le_induced",
@@ -66742,8 +66743,7 @@
     "Topology.IsEmbedding.subtypeVal",
     "StarRing",
     "StarModule",
-    "LocallyCompactSpace",
-    "archimedean_iff_nat_lt"
+    "LocallyCompactSpace"
    ]
   },
   "Finsets": {
@@ -111239,6 +111239,7 @@
     "BddAbove",
     "DenselyOrdered",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "TopologicalSpace.mkOfNhds",
     "Filter.HasBasis",
     "nhds_basis_opens",
@@ -111708,6 +111709,7 @@
     "discreteTopology_iff_nhds",
     "discreteTopology_iff_isOpen_singleton",
     "TopologicalSpace.SecondCountableTopology.to_firstCountableTopology",
+    "Filter.Germ",
     "Dense.prod",
     "closure_prod_eq",
     "mem_closure_iff_nhds",
@@ -111792,9 +111794,7 @@
     "spectrum.hasDerivAt_resolvent_const_left",
     "Units.ofNearby",
     "WeakDual.characterSpace",
-    "NonUnitalAlgHom.norm_apply_le_self",
-    "archimedean_iff_nat_lt",
-    "Filter.Germ"
+    "NonUnitalAlgHom.norm_apply_le_self"
    ]
   },
   "Ideal.toCharacterSpace_apply_eq_zero_of_mem": {
@@ -111909,6 +111909,7 @@
     "DenselyOrdered",
     "Filter.le_pure_iff",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "Filter.atTop",
     "continuous_id",
     "continuous_def",
@@ -112372,6 +112373,7 @@
     "discreteTopology_iff_isOpen_singleton",
     "TopologicalSpace.SecondCountableTopology.to_firstCountableTopology",
     "FirstCountableTopology",
+    "Filter.Germ",
     "Dense.prod",
     "closure_prod_eq",
     "mem_closure_iff_nhds",
@@ -112458,9 +112460,7 @@
     "Units.ofNearby",
     "WeakDual.characterSpace",
     "NonUnitalAlgHom.norm_apply_le_self",
-    "Ideal.toCharacterSpace",
-    "archimedean_iff_nat_lt",
-    "Filter.Germ"
+    "Ideal.toCharacterSpace"
    ]
   },
   "IndiscreteTopology": {
@@ -114712,6 +114712,7 @@
     "isOpen_univ",
     "BddAbove",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "TopologicalSpace.mkOfNhds",
     "Filter.HasBasis",
     "nhds_basis_opens",
@@ -114869,8 +114870,7 @@
     "TopologicalSpace.exists_countable_basis",
     "TopologicalSpace.isTopologicalBasis_of_subbasis",
     "TopologicalSpace.isTopologicalBasis_of_isOpen_of_nhds",
-    "TopologicalSpace.upgradeIsCompletelyMetrizable",
-    "archimedean_iff_nat_lt"
+    "TopologicalSpace.upgradeIsCompletelyMetrizable"
    ]
   },
   "IsClosed.isClopenable": {
@@ -115015,6 +115015,7 @@
     "isOpen_interior",
     "DenselyOrdered",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "TopologicalSpace.mkOfNhds",
     "Filter.HasBasis.ge_iff",
     "TopologicalSpace.ext_iff_nhds",
@@ -115193,8 +115194,7 @@
     "isGδ_iff_eq_iInter_nat",
     "IsClosed.polishSpace",
     "IsClosed.isClosedEmbedding_subtypeVal",
-    "PolishSpace.IsClopenable",
-    "archimedean_iff_nat_lt"
+    "PolishSpace.IsClopenable"
    ]
   },
   "IsClosed.isClosedEmbedding_subtypeVal": {
@@ -116028,6 +116028,7 @@
     "StrictMono",
     "DenselyOrdered",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "TopologicalSpace.mkOfNhds",
     "Filter.HasBasis.ge_iff",
     "TopologicalSpace.ext_iff_nhds",
@@ -116113,8 +116114,7 @@
     "UniformContinuous",
     "AntilipschitzWith",
     "Topology.isInducing_iff_nhds",
-    "TopologicalSpace.secondCountableTopology_induced",
-    "archimedean_iff_nat_lt"
+    "TopologicalSpace.secondCountableTopology_induced"
    ]
   },
   "IsClosed.prod": {
@@ -118135,6 +118135,7 @@
     "StarRing",
     "StarModule",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_subtypeVal",
     "continuous_induced_dom",
     "instTopologicalSpaceSubtype",
@@ -118212,8 +118213,7 @@
     "UniformContinuous.comp",
     "NoTopOrder",
     "nhdsWithin_le_nhds",
-    "AntilipschitzWith",
-    "archimedean_iff_nat_lt"
+    "AntilipschitzWith"
    ]
   },
   "IsCompactOperator.clm_comp": {
@@ -118495,6 +118495,7 @@
     "pure_le_nhds",
     "mem_of_mem_nhds",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_subtypeVal",
     "continuous_induced_dom",
     "continuous_iff_le_induced",
@@ -118657,8 +118658,7 @@
     "StarRing",
     "StarModule",
     "ContinuousAt.tendsto",
-    "spectrum",
-    "archimedean_iff_nat_lt"
+    "spectrum"
    ]
   },
   "IsCompactOperator.hasEigenvalue_or_mem_resolventSet": {
@@ -118798,6 +118798,7 @@
     "pure_le_nhds",
     "mem_of_mem_nhds",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_subtypeVal",
     "continuous_induced_dom",
     "continuous_iff_le_induced",
@@ -118959,8 +118960,7 @@
     "Module.End.HasEigenvalue",
     "StarRing",
     "StarModule",
-    "ContinuousAt.tendsto",
-    "archimedean_iff_nat_lt"
+    "ContinuousAt.tendsto"
    ]
   },
   "IsCompactOperator.restrict": {
@@ -120348,6 +120348,7 @@
     "isOpen_iff_mem_nhds",
     "instTopologicalSpaceSubtype",
     "Filter.Tendsto.comp",
+    "archimedean_iff_nat_lt",
     "Topology.IsInducing",
     "Topology.IsEmbedding",
     "Topology.IsInducing.continuous",
@@ -120480,8 +120481,7 @@
     "UniformContinuous",
     "AntilipschitzWith",
     "isGδ_iff_eq_iInter_nat",
-    "IsGδ",
-    "archimedean_iff_nat_lt"
+    "IsGδ"
    ]
   },
   "IsGδ.polishSpace": {
@@ -120579,6 +120579,7 @@
     "isOpen_induced_iff",
     "isOpen_iff_mem_nhds",
     "Filter.Tendsto.comp",
+    "archimedean_iff_nat_lt",
     "Topology.IsInducing",
     "Topology.IsEmbedding",
     "Topology.IsInducing.continuous",
@@ -120703,8 +120704,7 @@
     "UniformContinuous",
     "AntilipschitzWith",
     "isGδ_iff_eq_iInter_nat",
-    "IsGδ",
-    "archimedean_iff_nat_lt"
+    "IsGδ"
    ]
   },
   "IsGδ.preimage": {
@@ -123843,6 +123843,7 @@
     "isOpen_interior",
     "DenselyOrdered",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "TopologicalSpace.mkOfNhds",
     "Filter.HasBasis.ge_iff",
     "TopologicalSpace.ext_iff_nhds",
@@ -124022,8 +124023,7 @@
     "IsClosed.polishSpace",
     "IsClosed.isClosedEmbedding_subtypeVal",
     "PolishSpace.IsClopenable",
-    "PolishSpace.IsClopenable.compl",
-    "archimedean_iff_nat_lt"
+    "PolishSpace.IsClopenable.compl"
    ]
   },
   "IsOpen.isGδ": {
@@ -124500,6 +124500,7 @@
     "isOpen_induced_iff",
     "isOpen_iff_mem_nhds",
     "Filter.Tendsto.comp",
+    "archimedean_iff_nat_lt",
     "Topology.IsInducing",
     "Topology.IsEmbedding",
     "Topology.IsInducing.continuous",
@@ -124623,8 +124624,7 @@
     "instUniformSpaceProd",
     "UniformContinuous",
     "AntilipschitzWith",
-    "isGδ_iff_eq_iInter_nat",
-    "archimedean_iff_nat_lt"
+    "isGδ_iff_eq_iInter_nat"
    ]
   },
   "IsOpen.preperfect": {
@@ -132574,6 +132574,7 @@
     "DenselyOrdered",
     "BddAbove",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "iSup",
     "CompleteLattice",
     "TopologicalSpace.mkOfNhds",
@@ -132746,8 +132747,7 @@
     "dense_iInter_of_isOpen",
     "isClosed_frontier",
     "frontier_eq_closure_inter_closure",
-    "dense_iff_inter_open",
-    "archimedean_iff_nat_lt"
+    "dense_iff_inter_open"
    ]
   },
   "LinearEquiv.toContinuousLinearEquiv": {
@@ -132873,6 +132873,7 @@
     "Filter.NeBot",
     "Filter.empty_mem_iff_bot",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_subtypeVal",
     "continuous_induced_dom",
     "instTopologicalSpaceSubtype",
@@ -133152,8 +133153,7 @@
     "CompleteSpace",
     "nhds_pi",
     "Topology.IsEmbedding.subtypeVal",
-    "Topology.IsInducing.closure_eq_preimage_closure_image",
-    "archimedean_iff_nat_lt"
+    "Topology.IsInducing.closure_eq_preimage_closure_image"
    ]
   },
   "LinearMap.continuous_of_finiteDimensional": {
@@ -133282,6 +133282,7 @@
     "Filter.NeBot",
     "Filter.empty_mem_iff_bot",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_subtypeVal",
     "continuous_induced_dom",
     "instTopologicalSpaceSubtype",
@@ -133561,8 +133562,7 @@
     "CompleteSpace",
     "nhds_pi",
     "Topology.IsEmbedding.subtypeVal",
-    "Topology.IsInducing.closure_eq_preimage_closure_image",
-    "archimedean_iff_nat_lt"
+    "Topology.IsInducing.closure_eq_preimage_closure_image"
    ]
   },
   "LinearMap.continuous_of_isClosed_graph": {
@@ -133706,6 +133706,7 @@
     "Filter.NeBot",
     "Filter.empty_mem_iff_bot",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "Filter.mem_cofinite",
     "TopologicalSpace.mkOfNhds",
     "nhds_basis_opens",
@@ -133847,8 +133848,7 @@
     "dense_iInter_of_isOpen",
     "isClosed_frontier",
     "frontier_eq_closure_inter_closure",
-    "dense_iff_inter_open",
-    "archimedean_iff_nat_lt"
+    "dense_iff_inter_open"
    ]
   },
   "LinearMap.index": {
@@ -137098,6 +137098,7 @@
     "StrictMono",
     "DenselyOrdered",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "Filter.cofinite",
     "TopologicalSpace.mkOfNhds",
     "TopologicalSpace.ext_iff_nhds",
@@ -137274,8 +137275,7 @@
     "IsClosed.isClosedEmbedding_subtypeVal",
     "PolishSpace.IsClopenable",
     "PolishSpace.IsClopenable.compl",
-    "BorelSpace",
-    "archimedean_iff_nat_lt"
+    "BorelSpace"
    ]
   },
   "Measurable.measurableEmbedding": {
@@ -137397,6 +137397,7 @@
     "Filter.atTop",
     "CompleteSpace",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_subtypeVal",
     "continuous_induced_dom",
     "continuous_iff_le_induced",
@@ -137633,8 +137634,7 @@
     "MeasurableSpace.SeparatesPoints",
     "MeasurableSpace.exists_countablyGenerated_le_of_countablySeparated",
     "HasCountableSeparatingOn",
-    "MeasurableSpace.CountablySeparated",
-    "archimedean_iff_nat_lt"
+    "MeasurableSpace.CountablySeparated"
    ]
   },
   "MeasurableEmbedding.schroederBernstein": {
@@ -137830,6 +137830,7 @@
     "instTopologicalSpaceSubtype",
     "PiNat.exists_retraction_of_isClosed",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "TopologicalSpace.mkOfNhds",
     "continuous_subtypeVal",
     "continuous_induced_dom",
@@ -138059,8 +138060,7 @@
     "TopologicalSpace.secondCountableTopology_iInf",
     "CompletePseudometrizable.iInf",
     "BorelSpace",
-    "borel",
-    "archimedean_iff_nat_lt"
+    "borel"
    ]
   },
   "MeasurableSet.analyticSet_image": {
@@ -138192,6 +138192,7 @@
     "instTopologicalSpaceSubtype",
     "PiNat.exists_retraction_of_isClosed",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "TopologicalSpace.mkOfNhds",
     "continuous_subtypeVal",
     "continuous_induced_dom",
@@ -138422,8 +138423,7 @@
     "CompletePseudometrizable.iInf",
     "Measurable.exists_continuous",
     "TopologicalSpace.IsTopologicalBasis.continuous_iff",
-    "Measurable",
-    "archimedean_iff_nat_lt"
+    "Measurable"
    ]
   },
   "MeasurableSet.baireMeasurableSet": {
@@ -138581,6 +138581,7 @@
     "Filter.empty_mem_iff_bot",
     "CompleteSpace",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_subtypeVal",
     "continuous_induced_dom",
     "continuous_iff_le_induced",
@@ -138803,8 +138804,7 @@
     "TopologicalSpace.secondCountableTopology_iInf",
     "CompletePseudometrizable.iInf",
     "Ultrafilter.ofComplNotMemIff",
-    "BorelSpace",
-    "archimedean_iff_nat_lt"
+    "BorelSpace"
    ]
   },
   "MeasurableSet.image_of_measurable_injOn": {
@@ -138962,6 +138962,7 @@
     "Filter.atTop",
     "CompleteSpace",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_subtypeVal",
     "continuous_induced_dom",
     "continuous_iff_le_induced",
@@ -139198,8 +139199,7 @@
     "MeasurableSpace.SeparatesPoints",
     "MeasurableSpace.exists_countablyGenerated_le_of_countablySeparated",
     "HasCountableSeparatingOn",
-    "MeasurableSpace.CountablySeparated",
-    "archimedean_iff_nat_lt"
+    "MeasurableSpace.CountablySeparated"
    ]
   },
   "MeasurableSet.isClopenable": {
@@ -139298,6 +139298,7 @@
     "isOpen_interior",
     "DenselyOrdered",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "TopologicalSpace.mkOfNhds",
     "Filter.HasBasis.ge_iff",
     "TopologicalSpace.ext_iff_nhds",
@@ -139486,8 +139487,7 @@
     "discreteTopology_bot",
     "Ultrafilter.ofComplNotMemIff",
     "BorelSpace",
-    "borel",
-    "archimedean_iff_nat_lt"
+    "borel"
    ]
   },
   "MeasurableSet.isClopenable'": {
@@ -139568,6 +139568,7 @@
     "isOpen_univ",
     "BddAbove",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "TopologicalSpace.mkOfNhds",
     "Filter.HasBasis",
     "nhds_basis_opens",
@@ -139836,8 +139837,7 @@
     "Ultrafilter.ofComplNotMemIff",
     "eq_borel_upgradeStandardBorel",
     "upgradeStandardBorel",
-    "StandardBorelSpace",
-    "archimedean_iff_nat_lt"
+    "StandardBorelSpace"
    ]
   },
   "MeasurableSet.residualEq_isOpen": {
@@ -140082,6 +140082,7 @@
     "isOpen_interior",
     "DenselyOrdered",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "TopologicalSpace.mkOfNhds",
     "Filter.HasBasis.ge_iff",
     "TopologicalSpace.ext_iff_nhds",
@@ -140326,8 +140327,7 @@
     "CompletePseudometrizable.iInf",
     "Ultrafilter.ofComplNotMemIff",
     "eq_borel_upgradeStandardBorel",
-    "upgradeStandardBorel",
-    "archimedean_iff_nat_lt"
+    "upgradeStandardBorel"
    ]
   },
   "MeasurableSpace.CountablyGenerated": {
@@ -140877,6 +140877,7 @@
     "instTopologicalSpaceSubtype",
     "PiNat.exists_retraction_of_isClosed",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "TopologicalSpace.mkOfNhds",
     "Filter.HasBasis.ge_iff",
     "continuous_subtypeVal",
@@ -141047,8 +141048,7 @@
     "Topology.IsClosedEmbedding.polishSpace",
     "AntilipschitzWith",
     "TopologicalSpace.secondCountableTopology_induced",
-    "isClosed_iInter",
-    "archimedean_iff_nat_lt"
+    "isClosed_iInter"
    ]
   },
   "MeasureTheory.AnalyticSet.iUnion": {
@@ -141158,6 +141158,7 @@
     "instTopologicalSpaceSubtype",
     "PiNat.exists_retraction_of_isClosed",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "TopologicalSpace.mkOfNhds",
     "Filter.HasBasis.ge_iff",
     "continuous_subtypeVal",
@@ -141335,8 +141336,7 @@
     "continuous_sigma_iff",
     "continuous_coinduced_dom",
     "coinduced_compose",
-    "continuous_iSup_dom",
-    "archimedean_iff_nat_lt"
+    "continuous_iSup_dom"
    ]
   },
   "MeasureTheory.AnalyticSet.image_of_continuous": {
@@ -141426,6 +141426,7 @@
     "instTopologicalSpaceSubtype",
     "PiNat.exists_retraction_of_isClosed",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "TopologicalSpace.mkOfNhds",
     "continuous_subtypeVal",
     "continuous_induced_dom",
@@ -141578,8 +141579,7 @@
     "Set.Countable.isLindelof_biUnion",
     "IsLindelof.elim_countable_subcover",
     "LindelofSpace",
-    "LindelofSpace.elim_nhds_subcover",
-    "archimedean_iff_nat_lt"
+    "LindelofSpace.elim_nhds_subcover"
    ]
   },
   "MeasureTheory.AnalyticSet.image_of_continuousOn": {
@@ -141686,6 +141686,7 @@
     "instTopologicalSpaceSubtype",
     "PiNat.exists_retraction_of_isClosed",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "TopologicalSpace.mkOfNhds",
     "continuous_subtypeVal",
     "continuous_induced_dom",
@@ -141838,8 +141839,7 @@
     "Set.Countable.isLindelof_biUnion",
     "IsLindelof.elim_countable_subcover",
     "LindelofSpace",
-    "LindelofSpace.elim_nhds_subcover",
-    "archimedean_iff_nat_lt"
+    "LindelofSpace.elim_nhds_subcover"
    ]
   },
   "MeasureTheory.AnalyticSet.measurableSet_of_compl": {
@@ -142228,6 +142228,7 @@
     "isOpen_interior",
     "DenselyOrdered",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "TopologicalSpace.mkOfNhds",
     "Filter.HasBasis.ge_iff",
     "TopologicalSpace.ext_iff_nhds",
@@ -142399,8 +142400,7 @@
     "Set.Countable.isLindelof_biUnion",
     "IsLindelof.elim_countable_subcover",
     "LindelofSpace",
-    "LindelofSpace.elim_nhds_subcover",
-    "archimedean_iff_nat_lt"
+    "LindelofSpace.elim_nhds_subcover"
    ]
   },
   "MeasureTheory.MeasurablySeparable": {
@@ -142503,6 +142503,7 @@
     "CompleteLattice",
     "BddAbove",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "Filter.Tendsto.comp",
     "Filter.HasBasis",
     "Filter.empty_mem_iff_bot",
@@ -142688,8 +142689,7 @@
     "Homeomorph.inv",
     "mem_nhds_prod_iff",
     "LocallyCompactSpace",
-    "mem_closure_iff_nhdsWithin_neBot",
-    "archimedean_iff_nat_lt"
+    "mem_closure_iff_nhdsWithin_neBot"
    ]
   },
   "MeasureTheory.Measure.div_mem_nhds_one_of_haar_pos_ne_top": {
@@ -142759,6 +142759,7 @@
     "CompleteLattice",
     "BddAbove",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "Filter.Tendsto.comp",
     "Filter.NeBot",
     "Filter.HasBasis",
@@ -142946,8 +142947,7 @@
     "Homeomorph.inv",
     "mem_nhds_prod_iff",
     "LocallyCompactSpace",
-    "mem_closure_iff_nhdsWithin_neBot",
-    "archimedean_iff_nat_lt"
+    "mem_closure_iff_nhdsWithin_neBot"
    ]
   },
   "MeasureTheory.Measure.haarMeasure": {
@@ -143076,6 +143076,7 @@
     "StrictMono",
     "StrictMono.lt_iff_lt",
     "DenselyOrdered",
+    "archimedean_iff_nat_lt",
     "Set.Finite.isOpen_sInter",
     "Filter.inter_mem_iff",
     "Filter.mem_cofinite",
@@ -143214,8 +143215,7 @@
     "ENat.card_sum",
     "Cardinal.toENat_ofENat",
     "BorelSpace",
-    "borel",
-    "archimedean_iff_nat_lt"
+    "borel"
    ]
   },
   "MeasureTheory.Measure.haarMeasure_unique": {
@@ -143367,6 +143367,7 @@
     "Ultrafilter.finite_sUnion_mem_iff",
     "Ultrafilter.union_mem_iff",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "isOpen_empty",
     "interior_eq_iff_isOpen",
     "interior_univ",
@@ -143616,8 +143617,7 @@
     "discreteTopology_iff_nhds",
     "discreteTopology_iff_isOpen_singleton",
     "TopologicalSpace.SecondCountableTopology.to_firstCountableTopology",
-    "FirstCountableTopology",
-    "archimedean_iff_nat_lt"
+    "FirstCountableTopology"
    ]
   },
   "MeasureTheory.Measure.isHaarMeasure_haarMeasure": {
@@ -143733,6 +143733,7 @@
     "Ultrafilter.finite_sUnion_mem_iff",
     "Ultrafilter.union_mem_iff",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "isOpen_empty",
     "interior_eq_iff_isOpen",
     "interior_univ",
@@ -143916,8 +143917,7 @@
     "ContinuousOn.mono",
     "Homeomorph.mulLeft",
     "Measurable",
-    "MeasurableEquiv",
-    "archimedean_iff_nat_lt"
+    "MeasurableEquiv"
    ]
   },
   "MeasureTheory.Measure.isMulLeftInvariant_eq_smul_of_regular": {
@@ -144024,6 +144024,7 @@
     "CompleteLattice",
     "BddAbove",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "TopologicalSpace.nhds_generateFrom",
     "OrderTopology",
     "Filter.Tendsto.comp",
@@ -144211,6 +144212,7 @@
     "NormedRing",
     "NonUnitalNormedRing",
     "NormedAddCommGroup",
+    "Filter.Germ",
     "StarRing",
     "Filter.le_pure_iff",
     "NormedAlgebra",
@@ -144525,9 +144527,7 @@
     "isGδ_iff_eq_iInter_nat",
     "exists_open_nhds_one_mul_subset",
     "MeasureTheory.Measure.isHaarMeasure_haarMeasure",
-    "Homeomorph.mulLeft",
-    "archimedean_iff_nat_lt",
-    "Filter.Germ"
+    "Homeomorph.mulLeft"
    ]
   },
   "MeasureTheory.Measure.regular_haarMeasure": {
@@ -144653,6 +144653,7 @@
     "nhdsWithin",
     "Filter.empty_mem_iff_bot",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "Set.Finite.isOpen_sInter",
     "isClosed_closure",
     "isClosed_sInter",
@@ -144831,8 +144832,7 @@
     "ContinuousOn",
     "ContinuousWithinAt",
     "ContinuousOn.mono",
-    "MeasureTheory.Measure.haarMeasure",
-    "archimedean_iff_nat_lt"
+    "MeasureTheory.Measure.haarMeasure"
    ]
   },
   "MeasureTheory.Measure.sigmaFinite_haarMeasure": {
@@ -144924,6 +144924,7 @@
     "nhdsWithin",
     "Filter.empty_mem_iff_bot",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "Set.Finite.isOpen_sInter",
     "isClosed_closure",
     "isClosed_sInter",
@@ -145111,8 +145112,7 @@
     "TopologicalSpace.IsTopologicalBasis.mem_nhds_iff",
     "TopologicalSpace.isTopologicalBasis_of_isOpen_of_nhds",
     "SecondCountableTopology",
-    "TopologicalSpace.IsTopologicalBasis.exists_subset_of_mem_open",
-    "archimedean_iff_nat_lt"
+    "TopologicalSpace.IsTopologicalBasis.exists_subset_of_mem_open"
    ]
   },
   "MeasureTheory.analyticSet_iff_exists_polishSpace_range": {
@@ -145244,6 +145244,7 @@
     "instTopologicalSpaceSubtype",
     "PiNat.exists_retraction_of_isClosed",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "TopologicalSpace.mkOfNhds",
     "Filter.HasBasis.ge_iff",
     "continuous_subtypeVal",
@@ -145404,8 +145405,7 @@
     "Set.Countable.isLindelof_biUnion",
     "IsLindelof.elim_countable_subcover",
     "LindelofSpace",
-    "LindelofSpace.elim_nhds_subcover",
-    "archimedean_iff_nat_lt"
+    "LindelofSpace.elim_nhds_subcover"
    ]
   },
   "MeasureTheory.borel_eq_borel_of_le": {
@@ -145494,6 +145494,7 @@
     "isOpen_univ",
     "BddAbove",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "TopologicalSpace.mkOfNhds",
     "Filter.HasBasis",
     "nhds_basis_opens",
@@ -145759,8 +145760,7 @@
     "PolishSpace.iInf",
     "TopologicalSpace.secondCountableTopology_iInf",
     "CompletePseudometrizable.iInf",
-    "Ultrafilter.ofComplNotMemIff",
-    "archimedean_iff_nat_lt"
+    "Ultrafilter.ofComplNotMemIff"
    ]
   },
   "MeasureTheory.embeddingReal": {
@@ -145813,6 +145813,7 @@
     "StrictMono",
     "StrictMono.lt_iff_lt",
     "DenselyOrdered",
+    "archimedean_iff_nat_lt",
     "Filter",
     "Filter.atTop",
     "Filter.principal",
@@ -146273,8 +146274,7 @@
     "exists_perfect_nonempty_of_isClosed_of_not_countable",
     "exists_countable_union_perfect_of_isClosed",
     "preperfect_iff_nhds",
-    "PolishSpace.Equiv.measurableEquiv",
-    "archimedean_iff_nat_lt"
+    "PolishSpace.Equiv.measurableEquiv"
    ]
   },
   "MeasureTheory.exists_measurableEmbedding_real": {
@@ -146347,6 +146347,7 @@
     "StrictMono",
     "StrictMono.lt_iff_lt",
     "DenselyOrdered",
+    "archimedean_iff_nat_lt",
     "Filter",
     "Filter.atTop",
     "Filter.principal",
@@ -146807,8 +146808,7 @@
     "exists_perfect_nonempty_of_isClosed_of_not_countable",
     "exists_countable_union_perfect_of_isClosed",
     "preperfect_iff_nhds",
-    "PolishSpace.Equiv.measurableEquiv",
-    "archimedean_iff_nat_lt"
+    "PolishSpace.Equiv.measurableEquiv"
    ]
   },
   "MeasureTheory.exists_subset_real_measurableEquiv": {
@@ -146924,6 +146924,7 @@
     "StrictMono",
     "StrictMono.lt_iff_lt",
     "DenselyOrdered",
+    "archimedean_iff_nat_lt",
     "Filter",
     "Filter.atTop",
     "Filter.principal",
@@ -147386,8 +147387,7 @@
     "exists_perfect_nonempty_of_isClosed_of_not_countable",
     "exists_countable_union_perfect_of_isClosed",
     "preperfect_iff_nhds",
-    "PolishSpace.Equiv.measurableEquiv",
-    "archimedean_iff_nat_lt"
+    "PolishSpace.Equiv.measurableEquiv"
    ]
   },
   "MeasureTheory.isClopenable_iff_measurableSet": {
@@ -147492,6 +147492,7 @@
     "isOpen_interior",
     "DenselyOrdered",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "TopologicalSpace.mkOfNhds",
     "Filter.HasBasis.ge_iff",
     "TopologicalSpace.ext_iff_nhds",
@@ -147731,8 +147732,7 @@
     "MeasureTheory.AnalyticSet",
     "MeasureTheory.AnalyticSet.measurablySeparable",
     "MeasureTheory.measurablySeparable_range_of_disjoint",
-    "MeasureTheory.MeasurablySeparable",
-    "archimedean_iff_nat_lt"
+    "MeasureTheory.MeasurablySeparable"
    ]
   },
   "MeasureTheory.measurableEmbedding_embeddingReal": {
@@ -147786,6 +147786,7 @@
     "StrictMono",
     "StrictMono.lt_iff_lt",
     "DenselyOrdered",
+    "archimedean_iff_nat_lt",
     "Filter",
     "Filter.atTop",
     "Filter.principal",
@@ -148247,8 +148248,7 @@
     "exists_countable_union_perfect_of_isClosed",
     "preperfect_iff_nhds",
     "PolishSpace.Equiv.measurableEquiv",
-    "MeasureTheory.embeddingReal",
-    "archimedean_iff_nat_lt"
+    "MeasureTheory.embeddingReal"
    ]
   },
   "MeasureTheory.measurableSet_range_of_continuous_injective": {
@@ -148404,6 +148404,7 @@
     "CompleteSpace",
     "instTopologicalSpaceSubtype",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_subtypeVal",
     "continuous_induced_dom",
     "continuous_iff_le_induced",
@@ -148592,8 +148593,7 @@
     "isGδ_iff_eq_iInter_nat",
     "MeasureTheory.AnalyticSet.measurablySeparable",
     "MeasureTheory.measurablySeparable_range_of_disjoint",
-    "MeasureTheory.MeasurablySeparable",
-    "archimedean_iff_nat_lt"
+    "MeasureTheory.MeasurablySeparable"
    ]
   },
   "MeasureTheory.measurablySeparable_range_of_disjoint": {
@@ -148865,6 +148865,7 @@
     "CompleteLattice",
     "BddAbove",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "Filter.Tendsto.comp",
     "Filter.NeBot",
     "Filter.HasBasis",
@@ -149068,8 +149069,7 @@
     "Homeomorph.isOpen_image",
     "Homeomorph.inv",
     "mem_nhds_prod_iff",
-    "mem_closure_iff_nhdsWithin_neBot",
-    "archimedean_iff_nat_lt"
+    "mem_closure_iff_nhdsWithin_neBot"
    ]
   },
   "Metric.PiNatEmbed": {
@@ -149173,6 +149173,7 @@
     "isOpen_iff_mem_nhds",
     "instTopologicalSpaceSubtype",
     "Filter.Tendsto.comp",
+    "archimedean_iff_nat_lt",
     "Topology.isInducing_iff_nhds",
     "Filter.atTop",
     "Filter.NeBot",
@@ -149290,8 +149291,7 @@
     "Metric.PiNatEmbed.metricSpace",
     "ContinuousAt.continuousWithinAt",
     "ContinuousWithinAt.mono",
-    "Set.Countable.image",
-    "archimedean_iff_nat_lt"
+    "Set.Countable.image"
    ]
   },
   "Metric.PiNatEmbed.continuous_toPiNat": {
@@ -149429,6 +149429,7 @@
     "isOpen_iff_mem_nhds",
     "instTopologicalSpaceSubtype",
     "Filter.Tendsto.comp",
+    "archimedean_iff_nat_lt",
     "Topology.IsInducing",
     "Topology.IsEmbedding",
     "Topology.isInducing_iff_nhds",
@@ -149545,8 +149546,7 @@
     "Topology.IsClosedEmbedding",
     "nhds_iInf",
     "Pi.topologicalSpace",
-    "Metric.PiNatEmbed.embed",
-    "archimedean_iff_nat_lt"
+    "Metric.PiNatEmbed.embed"
    ]
   },
   "Metric.PiNatEmbed.distDenseSeq": {
@@ -149749,6 +149749,7 @@
     "instTopologicalSpaceSubtype",
     "BddAbove",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "TopologicalSpace.mkOfNhds",
     "Filter.HasBasis.ge_iff",
     "TopologicalSpace.ext_iff_nhds",
@@ -149891,8 +149892,7 @@
     "isOpen_discrete",
     "continuous_of_discreteTopology",
     "Metric.PiNatEmbed.continuous_toPiNat",
-    "Topology.IsInducing.subtypeVal",
-    "archimedean_iff_nat_lt"
+    "Topology.IsInducing.subtypeVal"
    ]
   },
   "Metric.PiNatEmbed.isHomeomorph_toPiNat": {
@@ -149981,6 +149981,7 @@
     "isOpen_iff_mem_nhds",
     "instTopologicalSpaceSubtype",
     "Filter.Tendsto.comp",
+    "archimedean_iff_nat_lt",
     "Topology.IsInducing",
     "Topology.IsEmbedding",
     "Topology.isInducing_iff_nhds",
@@ -150105,8 +150106,7 @@
     "Homeomorph.isClosed_image",
     "Homeomorph.isClosed_preimage",
     "PiCountable.emetricSpace",
-    "Metric.PiNatEmbed.embed_injective",
-    "archimedean_iff_nat_lt"
+    "Metric.PiNatEmbed.embed_injective"
    ]
   },
   "Metric.PiNatEmbed.isometry_embed": {
@@ -150165,6 +150165,7 @@
     "StrictMono",
     "DenselyOrdered",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "Filter.atTop",
     "Filter.map",
     "Filter.Tendsto",
@@ -150282,8 +150283,7 @@
     "nhds_iInf",
     "Pi.topologicalSpace",
     "Metric.PiNatEmbed.embed",
-    "Metric.PiNatEmbed",
-    "archimedean_iff_nat_lt"
+    "Metric.PiNatEmbed"
    ]
   },
   "Metric.PiNatEmbed.metricSpace": {
@@ -150320,6 +150320,7 @@
     "DenselyOrdered",
     "BddAbove",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "iSup",
     "CompleteLattice",
     "PiCountable.dist_summable",
@@ -150466,8 +150467,7 @@
     "Metric.PiNatEmbed.embed",
     "Metric.PiNatEmbed",
     "PiCountable.emetricSpace",
-    "Metric.PiNatEmbed.embed_injective",
-    "archimedean_iff_nat_lt"
+    "Metric.PiNatEmbed.embed_injective"
    ]
   },
   "Metric.PiNatEmbed.toPiNatHomeo": {
@@ -150544,6 +150544,7 @@
     "isOpen_iff_mem_nhds",
     "instTopologicalSpaceSubtype",
     "Filter.Tendsto.comp",
+    "archimedean_iff_nat_lt",
     "Topology.IsInducing",
     "Topology.IsEmbedding",
     "Topology.isInducing_iff_nhds",
@@ -150668,8 +150669,7 @@
     "Homeomorph.isClosed_image",
     "Homeomorph.isClosed_preimage",
     "PiCountable.emetricSpace",
-    "Metric.PiNatEmbed.embed_injective",
-    "archimedean_iff_nat_lt"
+    "Metric.PiNatEmbed.embed_injective"
    ]
   },
   "Minimal": {
@@ -159291,6 +159291,7 @@
     "OrderTopology",
     "Preorder.topology",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "nhdsWithin_le_nhds",
     "nhdsWithin",
     "nhdsWithin_univ",
@@ -159381,8 +159382,7 @@
     "Homeomorph.symm",
     "Homeomorph.map_nhds_eq",
     "Homeomorph.isEmbedding",
-    "instT3Space",
-    "archimedean_iff_nat_lt"
+    "instT3Space"
    ]
   },
   "NonUnitalNormedRing": {
@@ -159637,6 +159637,7 @@
     "CompleteLattice",
     "BddAbove",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "Filter.atTop",
     "continuous_id",
     "continuous_def",
@@ -160103,6 +160104,7 @@
     "discreteTopology_iff_isOpen_singleton",
     "TopologicalSpace.SecondCountableTopology.to_firstCountableTopology",
     "FirstCountableTopology",
+    "Filter.Germ",
     "Dense.prod",
     "closure_prod_eq",
     "mem_closure_iff_nhds",
@@ -160185,9 +160187,7 @@
     "Cardinal.add_lt_of_lt",
     "Cardinal.mk_union_le",
     "Cardinal.mk_union_add_mk_inter",
-    "spectrum.hasDerivAt_resolvent_const_left",
-    "archimedean_iff_nat_lt",
-    "Filter.Germ"
+    "spectrum.hasDerivAt_resolvent_const_left"
    ]
   },
   "NormedRing.inverse_continuousAt": {
@@ -214115,6 +214115,7 @@
     "isOpen_univ",
     "BddAbove",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "Filter.principal",
     "Filter",
     "Filter.map",
@@ -214268,8 +214269,7 @@
     "Nat.pair_unpair",
     "Nat.unpair",
     "Nat.pair",
-    "Nat.unpair_pair",
-    "archimedean_iff_nat_lt"
+    "Nat.unpair_pair"
    ]
   },
   "Perfect.small_diam_splitting": {
@@ -215257,6 +215257,7 @@
     "isOpen_iff_mem_nhds",
     "instTopologicalSpaceSubtype",
     "Filter.Tendsto.comp",
+    "archimedean_iff_nat_lt",
     "Topology.IsInducing",
     "Topology.IsEmbedding",
     "Topology.isInducing_iff_nhds",
@@ -215337,8 +215338,7 @@
     "UniformContinuous.comp",
     "IsUniformAddGroup",
     "UniformContinuous.continuous",
-    "PiCountable.dist",
-    "archimedean_iff_nat_lt"
+    "PiCountable.dist"
    ]
   },
   "PiCountable.dist_summable": {
@@ -215475,6 +215475,7 @@
     "isOpen_iff_mem_nhds",
     "instTopologicalSpaceSubtype",
     "Filter.Tendsto.comp",
+    "archimedean_iff_nat_lt",
     "Topology.IsInducing",
     "Topology.IsEmbedding",
     "Topology.isInducing_iff_nhds",
@@ -215554,8 +215555,7 @@
     "instUniformSpaceProd",
     "UniformContinuous.comp",
     "IsUniformAddGroup",
-    "UniformContinuous.continuous",
-    "archimedean_iff_nat_lt"
+    "UniformContinuous.continuous"
    ]
   },
   "PiCountable.edist": {
@@ -215642,6 +215642,7 @@
     "DenselyOrdered",
     "BddAbove",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "iSup",
     "CompleteLattice",
     "TopologicalSpace.mkOfNhds",
@@ -215782,8 +215783,7 @@
     "CompleteSpace",
     "Filter.exists_antitone_basis",
     "nhds_iInf",
-    "Pi.topologicalSpace",
-    "archimedean_iff_nat_lt"
+    "Pi.topologicalSpace"
    ]
   },
   "PiCountable.metricSpace": {
@@ -215819,6 +215819,7 @@
     "DenselyOrdered",
     "BddAbove",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "iSup",
     "CompleteLattice",
     "PiCountable.dist_summable",
@@ -215962,8 +215963,7 @@
     "Topology.IsClosedEmbedding",
     "nhds_iInf",
     "Pi.topologicalSpace",
-    "PiCountable.emetricSpace",
-    "archimedean_iff_nat_lt"
+    "PiCountable.emetricSpace"
    ]
   },
   "PiCountable.min_dist_le_dist_pi": {
@@ -216101,6 +216101,7 @@
     "isOpen_iff_mem_nhds",
     "instTopologicalSpaceSubtype",
     "Filter.Tendsto.comp",
+    "archimedean_iff_nat_lt",
     "Topology.IsInducing",
     "Topology.IsEmbedding",
     "Topology.isInducing_iff_nhds",
@@ -216181,8 +216182,7 @@
     "UniformContinuous.comp",
     "IsUniformAddGroup",
     "UniformContinuous.continuous",
-    "PiCountable.dist",
-    "archimedean_iff_nat_lt"
+    "PiCountable.dist"
    ]
   },
   "PiCountable.pseudoMetricSpace": {
@@ -216207,6 +216207,7 @@
     "DenselyOrdered",
     "BddAbove",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "iSup",
     "CompleteLattice",
     "Filter.cofinite",
@@ -216358,8 +216359,7 @@
     "instT3Space",
     "Topology.IsClosedEmbedding",
     "nhds_iInf",
-    "Pi.topologicalSpace",
-    "archimedean_iff_nat_lt"
+    "Pi.topologicalSpace"
    ]
   },
   "PiNat.completeSpace": {
@@ -216470,6 +216470,7 @@
     "StrictMono",
     "StrictMono.lt_iff_lt",
     "DenselyOrdered",
+    "archimedean_iff_nat_lt",
     "PiNat.dist_eq_of_ne",
     "PiNat.dist",
     "Filter.atTop",
@@ -216546,8 +216547,7 @@
     "Filter.empty_mem_iff_bot",
     "CompleteSpace",
     "Filter.exists_antitone_basis",
-    "Set.countable_iff_exists_surjective",
-    "archimedean_iff_nat_lt"
+    "Set.countable_iff_exists_surjective"
    ]
   },
   "PiNat.cylinder": {
@@ -217130,6 +217130,7 @@
     "StrictMono",
     "StrictMono.lt_iff_lt",
     "DenselyOrdered",
+    "archimedean_iff_nat_lt",
     "PiNat.dist_eq_of_ne",
     "PiNat.firstDiff",
     "PiNat.dist",
@@ -217232,8 +217233,7 @@
     "isClosed_closure",
     "isClosed_sInter",
     "pure_le_nhds",
-    "mem_of_mem_nhds",
-    "archimedean_iff_nat_lt"
+    "mem_of_mem_nhds"
    ]
   },
   "PiNat.exists_retraction_of_isClosed": {
@@ -217277,6 +217277,7 @@
     "DenselyOrdered",
     "BddAbove",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "iSup",
     "CompleteLattice",
     "Filter.principal",
@@ -217383,8 +217384,7 @@
     "isClosed_closure",
     "isClosed_sInter",
     "pure_le_nhds",
-    "mem_of_mem_nhds",
-    "archimedean_iff_nat_lt"
+    "mem_of_mem_nhds"
    ]
   },
   "PiNat.exists_retraction_subtype_of_isClosed": {
@@ -217450,6 +217450,7 @@
     "DenselyOrdered",
     "BddAbove",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "Filter.principal",
     "Filter",
     "UniformSpace",
@@ -217539,8 +217540,7 @@
     "isClosed_closure",
     "isClosed_sInter",
     "pure_le_nhds",
-    "mem_of_mem_nhds",
-    "archimedean_iff_nat_lt"
+    "mem_of_mem_nhds"
    ]
   },
   "PiNat.firstDiff": {
@@ -217763,6 +217763,7 @@
     "StrictMono",
     "StrictMono.lt_iff_lt",
     "DenselyOrdered",
+    "archimedean_iff_nat_lt",
     "PiNat.dist_eq_of_ne",
     "PiNat.firstDiff",
     "PiNat.dist",
@@ -217831,8 +217832,7 @@
     "continuous_iff_coinduced_le",
     "continuous_def",
     "Continuous",
-    "continuous_le_dom",
-    "archimedean_iff_nat_lt"
+    "continuous_le_dom"
    ]
   },
   "PiNat.isTopologicalBasis_cylinders": {
@@ -218323,6 +218323,7 @@
     "StrictMono",
     "StrictMono.lt_iff_lt",
     "DenselyOrdered",
+    "archimedean_iff_nat_lt",
     "PiNat.dist_eq_of_ne",
     "PiNat.firstDiff",
     "PiNat.dist",
@@ -218402,8 +218403,7 @@
     "Filter.map",
     "Filter.mem_cofinite",
     "TopologicalSpace.mkOfNhds",
-    "Filter.HasBasis.ge_iff",
-    "archimedean_iff_nat_lt"
+    "Filter.HasBasis.ge_iff"
    ]
   },
   "PiNat.metricSpaceNatNat": {
@@ -218717,6 +218717,7 @@
     "Filter.NeBot",
     "Filter.Tendsto.comp",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_subtypeVal",
     "continuous_induced_dom",
     "continuous_iff_le_induced",
@@ -219045,8 +219046,7 @@
     "CantorScheme.Antitone.closureAntitone",
     "exists_perfect_nonempty_of_isClosed_of_not_countable",
     "exists_countable_union_perfect_of_isClosed",
-    "preperfect_iff_nhds",
-    "archimedean_iff_nat_lt"
+    "preperfect_iff_nhds"
    ]
   },
   "PolishSpace.IsClopenable": {
@@ -219240,6 +219240,7 @@
     "isOpen_interior",
     "DenselyOrdered",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "TopologicalSpace.mkOfNhds",
     "Filter.HasBasis.ge_iff",
     "TopologicalSpace.ext_iff_nhds",
@@ -219426,8 +219427,7 @@
     "CompletePseudometrizable.iInf",
     "nhds_discrete",
     "discreteTopology_bot",
-    "Ultrafilter.ofComplNotMemIff",
-    "archimedean_iff_nat_lt"
+    "Ultrafilter.ofComplNotMemIff"
    ]
   },
   "PolishSpace.borelSchroederBernstein": {
@@ -219476,6 +219476,7 @@
     "isOpen_univ",
     "BddAbove",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "TopologicalSpace.mkOfNhds",
     "Filter.HasBasis",
     "nhds_basis_opens",
@@ -219785,8 +219786,7 @@
     "MeasurableSpace.measurableEquiv_nat_bool_of_countablyGenerated",
     "MeasurableSpace.countableGeneratingSet",
     "MeasurableSpace.exists_countablyGenerated_le_of_countablySeparated",
-    "MeasurableEmbedding.schroederBernstein",
-    "archimedean_iff_nat_lt"
+    "MeasurableEmbedding.schroederBernstein"
    ]
   },
   "PolishSpace.exists_nat_nat_continuous_surjective": {
@@ -219873,6 +219873,7 @@
     "instTopologicalSpaceSubtype",
     "PiNat.exists_retraction_of_isClosed",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "TopologicalSpace.mkOfNhds",
     "Filter.HasBasis.ge_iff",
     "continuous_subtypeVal",
@@ -219998,8 +219999,7 @@
     "PiNat.metricSpaceNatNat",
     "nhds_discrete",
     "discreteTopology_bot",
-    "PiNat.metricSpaceOfDiscreteUniformity",
-    "archimedean_iff_nat_lt"
+    "PiNat.metricSpaceOfDiscreteUniformity"
    ]
   },
   "PolishSpace.exists_polishSpace_forall_le": {
@@ -220096,6 +220096,7 @@
     "StrictMono",
     "DenselyOrdered",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "Filter.cofinite",
     "TopologicalSpace.mkOfNhds",
     "TopologicalSpace.ext_iff_nhds",
@@ -220181,8 +220182,7 @@
     "discreteTopology_bot",
     "Filter.le_pure_iff",
     "Ultrafilter",
-    "Ultrafilter.ofComplNotMemIff",
-    "archimedean_iff_nat_lt"
+    "Ultrafilter.ofComplNotMemIff"
    ]
   },
   "PolishSpace.iInf": {
@@ -220313,6 +220313,7 @@
     "StrictMono",
     "DenselyOrdered",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "Filter.cofinite",
     "TopologicalSpace.mkOfNhds",
     "TopologicalSpace.ext_iff_nhds",
@@ -220398,8 +220399,7 @@
     "discreteTopology_bot",
     "Filter.le_pure_iff",
     "Ultrafilter",
-    "Ultrafilter.ofComplNotMemIff",
-    "archimedean_iff_nat_lt"
+    "Ultrafilter.ofComplNotMemIff"
    ]
   },
   "PolishSpace.measurableEquivNatBoolOfNotCountable": {
@@ -220465,6 +220465,7 @@
     "Filter.NeBot",
     "Filter.Tendsto.comp",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_subtypeVal",
     "continuous_induced_dom",
     "continuous_iff_le_induced",
@@ -220795,8 +220796,7 @@
     "CantorScheme.Antitone.closureAntitone",
     "exists_perfect_nonempty_of_isClosed_of_not_countable",
     "exists_countable_union_perfect_of_isClosed",
-    "preperfect_iff_nhds",
-    "archimedean_iff_nat_lt"
+    "preperfect_iff_nhds"
    ]
   },
   "PolishSpace.measurableEquivOfNotCountable": {
@@ -220867,6 +220867,7 @@
     "Filter.NeBot",
     "Filter.Tendsto.comp",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_subtypeVal",
     "continuous_induced_dom",
     "continuous_iff_le_induced",
@@ -221195,8 +221196,7 @@
     "CantorScheme.Antitone.closureAntitone",
     "exists_perfect_nonempty_of_isClosed_of_not_countable",
     "exists_countable_union_perfect_of_isClosed",
-    "preperfect_iff_nhds",
-    "archimedean_iff_nat_lt"
+    "preperfect_iff_nhds"
    ]
   },
   "Poly": {
@@ -235338,6 +235338,7 @@
     "isOpen_sUnion",
     "DenselyOrdered",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "TopologicalSpace.mkOfNhds",
     "Filter.HasBasis.ge_iff",
     "TopologicalSpace.ext_iff_nhds",
@@ -235440,8 +235441,7 @@
     "TopologicalSpace.IsTopologicalBasis.exists_subset_of_mem_open",
     "isOpen_set_pi",
     "upgradeStandardBorel",
-    "StandardBorelSpace",
-    "archimedean_iff_nat_lt"
+    "StandardBorelSpace"
    ]
   },
   "StandardBorelSpace.prod": {
@@ -235521,6 +235521,7 @@
     "isOpen_sUnion",
     "DenselyOrdered",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "TopologicalSpace.mkOfNhds",
     "Filter.HasBasis.ge_iff",
     "TopologicalSpace.ext_iff_nhds",
@@ -235618,8 +235619,7 @@
     "TopologicalSpace.IsTopologicalBasis.exists_subset_of_mem_open",
     "isOpen_prod_iff",
     "upgradeStandardBorel",
-    "StandardBorelSpace",
-    "archimedean_iff_nat_lt"
+    "StandardBorelSpace"
    ]
   },
   "StarModule": {
@@ -237225,6 +237225,7 @@
     "StrictMono",
     "StrictMono.lt_iff_lt",
     "DenselyOrdered",
+    "archimedean_iff_nat_lt",
     "Matrix.SpecialLinearGroup",
     "Matrix.GeneralLinearGroup",
     "CompleteLattice",
@@ -237564,8 +237565,7 @@
     "Subgroup.properlyDiscontinuousSMul_of_le",
     "Cardinal.infinite_iff",
     "Cardinal.lt_aleph0_iff_finite",
-    "Cardinal.enat_gc",
-    "archimedean_iff_nat_lt"
+    "Cardinal.enat_gc"
    ]
   },
   "Subgroup.connectedComponentOfOne": {
@@ -240793,6 +240793,7 @@
     "TopologicalSpace.mkOfNhds",
     "IsChain",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "Filter.le_pure_iff",
     "Filter.atTop",
     "TopologicalSpace.nhds_generateFrom",
@@ -241059,8 +241060,7 @@
     "Cardinal.enat_gc",
     "nhds_pi",
     "Continuous.subtype_mk",
-    "Submodule.ClosedComplemented",
-    "archimedean_iff_nat_lt"
+    "Submodule.ClosedComplemented"
    ]
   },
   "Submodule.ClosedComplemented.of_finiteDimensional_quotient": {
@@ -241258,6 +241258,7 @@
     "UniformContinuous",
     "Filter.atTop",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_subtypeVal",
     "uniformity_prod",
     "instUniformSpaceProd",
@@ -241481,8 +241482,7 @@
     "nhds_pi",
     "Topology.IsEmbedding.subtypeVal",
     "Topology.IsInducing.closure_eq_preimage_closure_image",
-    "Submodule.ClosedComplemented",
-    "archimedean_iff_nat_lt"
+    "Submodule.ClosedComplemented"
    ]
   },
   "Submodule.IsTopCompl": {
@@ -241647,6 +241647,7 @@
     "isOpen_interior",
     "Filter.atTop",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "uniformity_prod",
     "ClusterPt",
     "mem_closure_iff_clusterPt",
@@ -241775,8 +241776,7 @@
     "Topology.IsInducing.subtypeVal",
     "Submodule.ClosedComplemented",
     "Topology.IsEmbedding.subtypeVal",
-    "ContinuousLinearMap.IsIdempotentElem.isTopCompl",
-    "archimedean_iff_nat_lt"
+    "ContinuousLinearMap.IsIdempotentElem.isTopCompl"
    ]
   },
   "Submodule.eq_bot_of_le_smul_of_le_jacobson": {
@@ -241992,6 +241992,7 @@
     "UniformContinuous",
     "Filter.atTop",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_subtypeVal",
     "continuous_induced_dom",
     "continuous_iff_le_induced",
@@ -242271,8 +242272,7 @@
     "Cardinal.mul_lt_of_lt",
     "Cardinal.sum_le_mk_mul_iSup",
     "Cardinal.mk_iUnion_le_sum_mk",
-    "Cardinal.enat_gc",
-    "archimedean_iff_nat_lt"
+    "Cardinal.enat_gc"
    ]
   },
   "Submodule.isTopCompl_iff_isCompl_isClosed": {
@@ -242399,6 +242399,7 @@
     "isOpen_interior",
     "Filter.atTop",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "uniformity_prod",
     "ClusterPt",
     "mem_closure_iff_clusterPt",
@@ -242525,8 +242526,7 @@
     "dense_iff_inter_open",
     "Submodule.IsTopCompl",
     "Topology.IsInducing.subtypeVal",
-    "Topology.IsEmbedding.subtypeVal",
-    "archimedean_iff_nat_lt"
+    "Topology.IsEmbedding.subtypeVal"
    ]
   },
   "Submodule.prodEquivOfIsTopCompl": {
@@ -243961,6 +243961,7 @@
     "CompleteLattice",
     "BddAbove",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "Filter.Tendsto.comp",
     "Filter.NeBot",
     "Filter.HasBasis",
@@ -244262,6 +244263,7 @@
     "Homeomorph.isOpen_image",
     "Homeomorph.inv",
     "mem_nhds_prod_iff",
+    "Filter.Germ",
     "AntilipschitzWith",
     "ContinuousLinearMap.opNorm",
     "SemilinearMapClass.bound_of_continuous",
@@ -244299,9 +244301,7 @@
     "RelEmbedding.isWellOrder",
     "WellFounded.asymmetric₃",
     "WellFounded.asymmetric",
-    "zorn_le_nonempty",
-    "archimedean_iff_nat_lt",
-    "Filter.Germ"
+    "zorn_le_nonempty"
    ]
   },
   "TopologicalGroup.IsSES.integral_inducedMeasure": {
@@ -244400,6 +244400,7 @@
     "CompleteLattice",
     "BddAbove",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "Filter.Tendsto.comp",
     "Filter.NeBot",
     "Filter.HasBasis",
@@ -244701,6 +244702,7 @@
     "Homeomorph.isOpen_image",
     "Homeomorph.inv",
     "mem_nhds_prod_iff",
+    "Filter.Germ",
     "AntilipschitzWith",
     "ContinuousLinearMap.opNorm",
     "SemilinearMapClass.bound_of_continuous",
@@ -244739,9 +244741,7 @@
     "WellFounded.asymmetric₃",
     "WellFounded.asymmetric",
     "zorn_le_nonempty",
-    "TopologicalGroup.IsSES.inducedMeasure",
-    "archimedean_iff_nat_lt",
-    "Filter.Germ"
+    "TopologicalGroup.IsSES.inducedMeasure"
    ]
   },
   "TopologicalGroup.IsSES.isHaarMeasure_inducedMeasure": {
@@ -244857,6 +244857,7 @@
     "CompleteLattice",
     "BddAbove",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "Filter.Tendsto.comp",
     "Filter.HasBasis",
     "Filter.empty_mem_iff_bot",
@@ -245144,6 +245145,7 @@
     "isClosedMap_iff_closure_image",
     "TopologicalSpace.SecondCountableTopology.to_firstCountableTopology",
     "FirstCountableTopology",
+    "Filter.Germ",
     "AntilipschitzWith",
     "SemilinearMapClass.bound_of_continuous",
     "isClosed_iInter",
@@ -245194,9 +245196,7 @@
     "Homeomorph.mulRight",
     "TopologicalGroup.IsSES.pushforward_apply_apply",
     "TopologicalGroup.IsSES.integral_inducedMeasure",
-    "Homeomorph.mulLeft",
-    "archimedean_iff_nat_lt",
-    "Filter.Germ"
+    "Homeomorph.mulLeft"
    ]
   },
   "TopologicalGroup.IsSES.ofClosedSubgroup": {
@@ -245455,6 +245455,7 @@
     "mem_nhds_iff",
     "Filter.HasBasis.ge_iff",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "TopologicalSpace.ext_iff_nhds",
     "interior",
     "interior_subset",
@@ -245606,6 +245607,7 @@
     "ENat.card",
     "ENat.card_sum",
     "Cardinal.toENat_ofENat",
+    "Filter.Germ",
     "Set.Countable.image",
     "Set.countable_iUnion",
     "Set.Countable.mono",
@@ -245767,9 +245769,7 @@
     "Topology.IsQuotientMap.continuous_iff",
     "IsTopologicalGroup.rightUniformSpace",
     "Homeomorph.mulRight",
-    "IsClosed.union",
-    "archimedean_iff_nat_lt",
-    "Filter.Germ"
+    "IsClosed.union"
    ]
   },
   "TopologicalGroup.IsSES.pushforward_apply_apply": {
@@ -245963,6 +245963,7 @@
     "Preorder.topology",
     "DenselyOrdered",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "IsChain",
     "OrderTopology",
     "isOpen_prod_iff",
@@ -246068,6 +246069,7 @@
     "instT3Space",
     "continuousOn_iff'",
     "Continuous.prodMap",
+    "Filter.Germ",
     "Topology.IsEmbedding.subtypeVal",
     "ContinuousAt.continuousWithinAt",
     "ContinuousWithinAt.mono",
@@ -246191,9 +246193,7 @@
     "Topology.IsQuotientMap.continuous_iff",
     "IsTopologicalGroup.rightUniformSpace",
     "Homeomorph.mulRight",
-    "IsClosed.union",
-    "archimedean_iff_nat_lt",
-    "Filter.Germ"
+    "IsClosed.union"
    ]
   },
   "TopologicalSpace": {
@@ -246372,6 +246372,7 @@
     "StrictMono",
     "DenselyOrdered",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "TopologicalSpace.mkOfNhds",
     "Filter.HasBasis.ge_iff",
     "TopologicalSpace.ext_iff_nhds",
@@ -246449,8 +246450,7 @@
     "Filter.mem_cofinite",
     "Filter.atTop",
     "TopologicalSpace.IsCompletelyMetrizableSpace",
-    "TopologicalSpace.upgradeIsCompletelyMetrizable",
-    "archimedean_iff_nat_lt"
+    "TopologicalSpace.upgradeIsCompletelyMetrizable"
    ]
   },
   "TopologicalSpace.IsCompletelyMetrizableSpace.sigma": {
@@ -250960,6 +250960,7 @@
     "StrictMono",
     "DenselyOrdered",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "TopologicalSpace.mkOfNhds",
     "Filter.HasBasis.ge_iff",
     "TopologicalSpace.ext_iff_nhds",
@@ -251050,8 +251051,7 @@
     "UniformContinuous",
     "AntilipschitzWith",
     "Topology.isInducing_iff_nhds",
-    "TopologicalSpace.secondCountableTopology_induced",
-    "archimedean_iff_nat_lt"
+    "TopologicalSpace.secondCountableTopology_induced"
    ]
   },
   "Topology.IsClosedEmbedding.sigmaMk": {
@@ -261745,6 +261745,7 @@
     "StrictMono",
     "StrictMono.lt_iff_lt",
     "DenselyOrdered",
+    "archimedean_iff_nat_lt",
     "Matrix.SpecialLinearGroup",
     "Matrix.GeneralLinearGroup",
     "WellFounded.induction'",
@@ -261855,8 +261856,7 @@
     "ContinuousOn",
     "continuousWithinAt_iff_continuousAt",
     "IsUniformAddGroup",
-    "UniformContinuous.comp",
-    "archimedean_iff_nat_lt"
+    "UniformContinuous.comp"
    ]
   },
   "UpperHalfPlane.instProperlyDiscontinuousSL2RSubgroup": {
@@ -261951,6 +261951,7 @@
     "CompleteLattice",
     "BddAbove",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "Filter.atTop",
     "continuous_id",
     "continuous_def",
@@ -262226,8 +262227,7 @@
     "IsOpenQuotientMap.isQuotientMap",
     "IsOpenMap.isQuotientMap",
     "Topology.IsQuotientMap.continuous_iff",
-    "QuotientGroup.discreteTopology_iff",
-    "archimedean_iff_nat_lt"
+    "QuotientGroup.discreteTopology_iff"
    ]
   },
   "WeakDual.CharacterSpace.exists_apply_eq_zero": {
@@ -262343,6 +262343,7 @@
     "DenselyOrdered",
     "Filter.le_pure_iff",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "Filter.atTop",
     "continuous_id",
     "continuous_def",
@@ -262806,6 +262807,7 @@
     "discreteTopology_iff_isOpen_singleton",
     "TopologicalSpace.SecondCountableTopology.to_firstCountableTopology",
     "FirstCountableTopology",
+    "Filter.Germ",
     "Dense.prod",
     "closure_prod_eq",
     "mem_closure_iff_nhds",
@@ -262892,9 +262894,7 @@
     "Units.ofNearby",
     "WeakDual.characterSpace",
     "NonUnitalAlgHom.norm_apply_le_self",
-    "Ideal.toCharacterSpace",
-    "archimedean_iff_nat_lt",
-    "Filter.Germ"
+    "Ideal.toCharacterSpace"
    ]
   },
   "WeakDual.CharacterSpace.ext": {
@@ -263372,6 +263372,7 @@
     "CompleteLattice",
     "BddAbove",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "Filter.atTop",
     "continuous_id",
     "continuous_def",
@@ -263838,6 +263839,7 @@
     "discreteTopology_iff_isOpen_singleton",
     "TopologicalSpace.SecondCountableTopology.to_firstCountableTopology",
     "FirstCountableTopology",
+    "Filter.Germ",
     "Dense.prod",
     "closure_prod_eq",
     "mem_closure_iff_nhds",
@@ -263923,9 +263925,7 @@
     "spectrum.hasDerivAt_resolvent_const_left",
     "Units.ofNearby",
     "NonUnitalAlgHom.norm_apply_le_self",
-    "Ideal.toCharacterSpace",
-    "archimedean_iff_nat_lt",
-    "Filter.Germ"
+    "Ideal.toCharacterSpace"
    ]
   },
   "WeakDual.CharacterSpace.norm_toStrongDual_le_one": {
@@ -264085,6 +264085,7 @@
     "OrderTopology",
     "Preorder.topology",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "nhdsWithin_le_nhds",
     "nhdsWithin",
     "nhdsWithin_univ",
@@ -264160,8 +264161,7 @@
     "Topology.IsInducing.subtypeVal",
     "ContinuousWithinAt",
     "ContinuousOn",
-    "continuousWithinAt_iff_continuousAt",
-    "archimedean_iff_nat_lt"
+    "continuousWithinAt_iff_continuousAt"
    ]
   },
   "WeakDual.characterSpace": {
@@ -274294,6 +274294,7 @@
     "DenselyOrdered",
     "ofDigits_zero_two_sequence_unique",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "Filter",
     "TopologicalSpace",
     "Preorder.topology",
@@ -274441,8 +274442,7 @@
     "ClusterPt.of_le_nhds",
     "MapClusterPt",
     "ClusterPt.mono",
-    "ofDigits_zero_two_sequence_mem_cantorSet",
-    "archimedean_iff_nat_lt"
+    "ofDigits_zero_two_sequence_mem_cantorSet"
    ]
   },
   "cantorSetHomeomorphNatToBool": {
@@ -274479,6 +274479,7 @@
     "StrictMono",
     "DenselyOrdered",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "Filter",
     "TopologicalSpace",
     "Filter.principal",
@@ -274669,8 +274670,7 @@
     "nhds_pi",
     "nhds_iInf",
     "mem_closure_iff_nhdsWithin_neBot",
-    "ContinuousOn.mono",
-    "archimedean_iff_nat_lt"
+    "ContinuousOn.mono"
    ]
   },
   "cantorSet_eq_union_halves": {
@@ -274819,6 +274819,7 @@
     "StrictMono",
     "DenselyOrdered",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "Filter",
     "TopologicalSpace",
     "Filter.principal",
@@ -274966,8 +274967,7 @@
     "ClusterPt.of_le_nhds",
     "MapClusterPt",
     "ClusterPt.mono",
-    "cantorToTernary_ne_one",
-    "archimedean_iff_nat_lt"
+    "cantorToTernary_ne_one"
    ]
   },
   "cantorSet_subset_unitInterval": {
@@ -283529,6 +283529,7 @@
     "StrictMono",
     "DenselyOrdered",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "Filter.principal",
     "Filter",
     "UniformSpace",
@@ -283673,8 +283674,7 @@
     "PiNat.metricSpaceNatNat",
     "nhds_discrete",
     "discreteTopology_bot",
-    "PiNat.metricSpaceOfDiscreteUniformity",
-    "archimedean_iff_nat_lt"
+    "PiNat.metricSpaceOfDiscreteUniformity"
    ]
   },
   "exists_open_nhds_one_mul_subset": {
@@ -284268,6 +284268,7 @@
     "Filter.mem_cofinite",
     "TopologicalSpace.mkOfNhds",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "TopologicalSpace.ext_iff_nhds",
     "continuous_subtypeVal",
     "continuous_induced_dom",
@@ -284713,6 +284714,7 @@
     "IsClosedMap.closure_image_eq_of_continuous",
     "IsProperMap",
     "isClosedMap_iff_closure_image",
+    "Filter.Germ",
     "Dense.prod",
     "closure_prod_eq",
     "mem_closure_iff_nhds",
@@ -284794,9 +284796,7 @@
     "IsTopologicalGroup",
     "WeakDual.CharacterSpace.isClosed",
     "WeakDual.isCompact_closedBall",
-    "WeakDual.CharacterSpace.norm_toStrongDual_le_one",
-    "archimedean_iff_nat_lt",
-    "Filter.Germ"
+    "WeakDual.CharacterSpace.norm_toStrongDual_le_one"
    ]
   },
   "generateFrom_iUnion_isOpen": {
@@ -285344,6 +285344,7 @@
     "iSup",
     "BddAbove",
     "DenselyOrdered",
+    "archimedean_iff_nat_lt",
     "IsChain",
     "zorn_subset_nonempty",
     "zorn_le_nonempty₀",
@@ -285447,8 +285448,7 @@
     "Prod.Lex.lt_iff",
     "WellQuasiOrderedLE.finite_of_isAntichain",
     "Infinite.natEmbedding",
-    "zorn_le_nonempty",
-    "archimedean_iff_nat_lt"
+    "zorn_le_nonempty"
    ]
   },
   "hasCardinalLT_iUnion": {
@@ -288356,6 +288356,7 @@
     "DenselyOrdered",
     "instTopologicalSpaceSubtype",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "TopologicalSpace.mkOfNhds",
     "continuous_subtypeVal",
     "continuous_induced_dom",
@@ -288640,8 +288641,7 @@
     "mem_nhdsWithin_iff_exists_mem_nhds_inter",
     "Submodule.isClosed_of_finiteDimensional",
     "mem_nhdsSet_iff_exists",
-    "IsCompactOperator",
-    "archimedean_iff_nat_lt"
+    "IsCompactOperator"
    ]
   },
   "isCompactOperator_iff_isCompact_closure_image_ball": {
@@ -293829,6 +293829,7 @@
     "Cardinal.sum_le_mk_mul_iSup",
     "Cardinal.mk_iUnion_le_sum_mk",
     "DenselyOrdered",
+    "archimedean_iff_nat_lt",
     "Filter.principal",
     "Filter",
     "Filter.map",
@@ -293999,8 +294000,7 @@
     "acc_def",
     "Cardinal.mk_prod",
     "ENat.card_sum",
-    "zorn_subset_nonempty",
-    "archimedean_iff_nat_lt"
+    "zorn_subset_nonempty"
    ]
   },
   "manyOneReducible_refl": {
@@ -294557,6 +294557,7 @@
     "isOpen_univ",
     "BddAbove",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "TopologicalSpace.mkOfNhds",
     "Filter.HasBasis",
     "nhds_basis_opens",
@@ -294641,8 +294642,7 @@
     "Measurable",
     "IsChain",
     "TopologicalSpace.IsTopologicalBasis.exists_subset_of_mem_open",
-    "isOpen_prod_iff",
-    "archimedean_iff_nat_lt"
+    "isOpen_prod_iff"
    ]
   },
   "mem_closure_iff": {
@@ -297397,6 +297397,7 @@
     "StrictMono",
     "DenselyOrdered",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "cantorSet_subset_unitInterval",
     "preCantorSet",
     "iSup",
@@ -297529,8 +297530,7 @@
     "ClusterPt.of_le_nhds",
     "MapClusterPt",
     "ClusterPt.mono",
-    "instT3Space",
-    "archimedean_iff_nat_lt"
+    "instT3Space"
    ]
   },
   "ofDigits_zero_two_sequence_mem_cantorSet": {
@@ -298553,6 +298553,7 @@
     "StrictMono",
     "StrictMono.lt_iff_lt",
     "DenselyOrdered",
+    "archimedean_iff_nat_lt",
     "Matrix.SpecialLinearGroup",
     "Matrix.GeneralLinearGroup",
     "CompleteLattice",
@@ -298851,8 +298852,7 @@
     "IsOpenQuotientMap.isQuotientMap",
     "IsOpenMap.isQuotientMap",
     "Topology.IsQuotientMap.continuous_iff",
-    "QuotientGroup.discreteTopology_iff",
-    "archimedean_iff_nat_lt"
+    "QuotientGroup.discreteTopology_iff"
    ]
   },
   "properlyDiscontinuousSMul_iff": {
@@ -300378,6 +300378,7 @@
     "CompleteLattice",
     "BddAbove",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "Filter.atTop",
     "continuous_id",
     "continuous_def",
@@ -300844,6 +300845,7 @@
     "discreteTopology_iff_isOpen_singleton",
     "TopologicalSpace.SecondCountableTopology.to_firstCountableTopology",
     "FirstCountableTopology",
+    "Filter.Germ",
     "Dense.prod",
     "closure_prod_eq",
     "mem_closure_iff_nhds",
@@ -300935,9 +300937,7 @@
     "Units.continuous_val",
     "Units.continuous_iff",
     "IsTopologicalGroup",
-    "WeakDual.gelfandTransform",
-    "archimedean_iff_nat_lt",
-    "Filter.Germ"
+    "WeakDual.gelfandTransform"
    ]
   },
   "spectrum.hasDerivAt_resolvent_const_left": {
@@ -301094,6 +301094,7 @@
     "Filter.NeBot",
     "Filter.empty_mem_iff_bot",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "continuous_subtypeVal",
     "continuous_induced_dom",
     "instTopologicalSpaceSubtype",
@@ -301202,8 +301203,7 @@
     "tsum_geometric_le_of_norm_lt_one",
     "instT3Space",
     "Units.oneSub",
-    "resolventSet",
-    "archimedean_iff_nat_lt"
+    "resolventSet"
    ]
   },
   "spectrum.isClosed": {
@@ -301467,6 +301467,7 @@
     "OrderTopology",
     "Preorder.topology",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "nhdsWithin_le_nhds",
     "nhdsWithin",
     "nhdsWithin_univ",
@@ -301577,8 +301578,7 @@
     "ContinuousWithinAt",
     "ContinuousOn",
     "continuousWithinAt_iff_continuousAt",
-    "mem_closure_iff_nhdsWithin_neBot",
-    "archimedean_iff_nat_lt"
+    "mem_closure_iff_nhdsWithin_neBot"
    ]
   },
   "spectrum.map_polynomial_aeval": {
@@ -301677,6 +301677,7 @@
     "isOpen_sUnion",
     "TopologicalSpace.ext",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "Filter.HasBasis.tendsto_right_iff",
     "Filter.empty_mem_iff_bot",
     "Filter.NeBot",
@@ -302121,6 +302122,7 @@
     "discreteTopology_iff_isOpen_singleton",
     "TopologicalSpace.SecondCountableTopology.to_firstCountableTopology",
     "FirstCountableTopology",
+    "Filter.Germ",
     "Dense.prod",
     "closure_prod_eq",
     "mem_closure_iff_nhds",
@@ -302205,9 +302207,7 @@
     "Cardinal.mk_union_add_mk_inter",
     "spectrum.hasDerivAt_resolvent_const_left",
     "Complex.isAlgClosed",
-    "IsSemisimpleRing",
-    "archimedean_iff_nat_lt",
-    "Filter.Germ"
+    "IsSemisimpleRing"
    ]
   },
   "spectrum.nonempty": {
@@ -302339,6 +302339,7 @@
     "isOpen_sUnion",
     "TopologicalSpace.ext",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "Filter.HasBasis.tendsto_right_iff",
     "Filter.empty_mem_iff_bot",
     "Filter.NeBot",
@@ -302783,6 +302784,7 @@
     "discreteTopology_iff_isOpen_singleton",
     "TopologicalSpace.SecondCountableTopology.to_firstCountableTopology",
     "FirstCountableTopology",
+    "Filter.Germ",
     "Dense.prod",
     "closure_prod_eq",
     "mem_closure_iff_nhds",
@@ -302865,9 +302867,7 @@
     "Cardinal.add_lt_of_lt",
     "Cardinal.mk_union_le",
     "Cardinal.mk_union_add_mk_inter",
-    "spectrum.hasDerivAt_resolvent_const_left",
-    "archimedean_iff_nat_lt",
-    "Filter.Germ"
+    "spectrum.hasDerivAt_resolvent_const_left"
    ]
   },
   "spectrum.pow_nnNorm_pow_one_div_tendsto_nhds_spectralRadius": {
@@ -302955,6 +302955,7 @@
     "Filter.Tendsto",
     "CompleteLattice",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "Filter.atTop",
     "continuous_id",
     "continuous_def",
@@ -303444,6 +303445,7 @@
     "IsClosedMap.closure_image_eq_of_continuous",
     "IsProperMap",
     "isClosedMap_iff_closure_image",
+    "Filter.Germ",
     "Dense.prod",
     "closure_prod_eq",
     "mem_closure_iff_nhds",
@@ -303507,9 +303509,7 @@
     "Cardinal.mk_image_le",
     "Cardinal.add_lt_of_lt",
     "Cardinal.mk_union_le",
-    "Cardinal.mk_union_add_mk_inter",
-    "archimedean_iff_nat_lt",
-    "Filter.Germ"
+    "Cardinal.mk_union_add_mk_inter"
    ]
   },
   "spectrum.pow_norm_pow_one_div_tendsto_nhds_spectralRadius": {
@@ -303615,6 +303615,7 @@
     "Filter.Tendsto",
     "CompleteLattice",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "Filter.atTop",
     "continuous_id",
     "continuous_def",
@@ -304104,6 +304105,7 @@
     "IsClosedMap.closure_image_eq_of_continuous",
     "IsProperMap",
     "isClosedMap_iff_closure_image",
+    "Filter.Germ",
     "Dense.prod",
     "closure_prod_eq",
     "mem_closure_iff_nhds",
@@ -304167,9 +304169,7 @@
     "Cardinal.mk_image_le",
     "Cardinal.add_lt_of_lt",
     "Cardinal.mk_union_le",
-    "Cardinal.mk_union_add_mk_inter",
-    "archimedean_iff_nat_lt",
-    "Filter.Germ"
+    "Cardinal.mk_union_add_mk_inter"
    ]
   },
   "spectrum.subset_closedBall_norm": {
@@ -304274,6 +304274,7 @@
     "OrderTopology",
     "Preorder.topology",
     "StrictMono.lt_iff_lt",
+    "archimedean_iff_nat_lt",
     "nhdsWithin_le_nhds",
     "nhdsWithin",
     "nhdsWithin_univ",
@@ -304364,8 +304365,7 @@
     "Homeomorph.symm",
     "Homeomorph.map_nhds_eq",
     "Homeomorph.isEmbedding",
-    "instT3Space",
-    "archimedean_iff_nat_lt"
+    "instT3Space"
    ]
   },
   "subset_closure": {
