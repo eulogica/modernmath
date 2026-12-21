@@ -79,11 +79,12 @@ has no strand yet, add one, in order. If its area has no folder yet, add the are
 its folders, `part.tex`, an introduction in both versions (as the other areas'
 introductions: what its entries treat, the entries by sub-area, its relations to
 other areas and its conventions), a line in
-`layout.PARTS` with an unused two-character tag block under Z (currently ZJ-ZZ;
-check the existing registrations before choosing), and its `\input` line in
-`latex/modernmath.tex` and its `toc` entry in `myst/myst.yml`, both in the order of
-MSC2020. Add the entry's line to `msc/entries.tsv`. `python3 msc/tools/msc.py
-check` fails when an entry is not in the area and sub-area of its primary code.
+`layout.PARTS` with the first free tag block (the first of `ZJ`-`ZZ` that `PARTS`
+does not give yet; the areas 00, 01 and 97 get none: see "Permanent tags"), and
+its `\input` line in `latex/modernmath.tex` and its `toc` entry in `myst/myst.yml`,
+both in the order of MSC2020. Add the entry's line to `msc/entries.tsv`.
+`python3 msc/tools/msc.py check` fails when an entry is not in the area and
+sub-area of its primary code.
 
 A result belongs to one entry, the one whose subject it is; other entries cite it
 by its label instead of stating it again. Before adding a definition or theorem,
@@ -357,7 +358,17 @@ way upstream").
   second one there. A block, once given, is never given to another area, and the
   blocks `0`-`8` to none: `tags.py check` fails on an area registered twice, on a
   block that is malformed, reserved or given to two areas, and on tags in a block
-  that no area owns (as when an area is given a new block). Tags assigned before
+  that no area owns (as when an area is given a new block). Only the 17 blocks
+  `ZJ`-`ZZ` are free, for the 18 areas of MSC2020 that have none, so they are given
+  by this rule. The areas 00 (General and overarching topics), 01 (History and
+  biography) and 97 (Mathematics education) get no block and no folder: an entry is
+  placed by its mathematics, so its primary code is never in these three areas,
+  though one of their codes can be a secondary code, and what concerns ModernMath as
+  a whole belongs in the front matter. Each of the other 15 (08, 19, 45, 70, 74, 76,
+  78, 80, 81, 82, 83, 85, 86, 92 and 93) gets the first free block, in the order
+  `ZJ`, `ZK`, ..., when the area is added with its first entry or its introduction,
+  and not before. The last two blocks are then left for areas whose block fills
+  up. Tags assigned before
   2 December 2026 begin with
   the block of the former part (`2…` for Polish groups) and keep it when their
   item moves. Topological dynamics keeps its tags from before the merge, and
