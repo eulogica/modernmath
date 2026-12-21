@@ -749,7 +749,7 @@ cor:weak-convex-combinations:
       LocallyConvexSpace ℝ E, and a sequence u converging weakly to x, that
       is with toWeakSpace 𝕜 E ∘ u converging to toWeakSpace 𝕜 E x, when 𝓝 x
       is countably generated: there are finite sets s n and real weights
-      w n i ≥ 0 summing to 1 such that Σ_{i ∈ s n} w n i • u (n + i)
+      w n i ≥ 0 summing to 1 such that ∑ i ∈ s n, w n i • u (n + i)
       converges to x. The n-th combination uses only terms from u n on.
     checked: 2026-12-21
 
