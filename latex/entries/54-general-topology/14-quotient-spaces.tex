@@ -24,7 +24,7 @@ Definitions~\ref{def:homeomorphism}, \ref{def:product-topology}
 and~\ref{def:open-closed-map}.
 
 \begin{definition}[Quotient space]\label{def:quotient-space}
-\uses{def:topological-space, prop:final-topologies}
+\uses{def:topological-space, def:induced-coinduced, prop:final-topologies}
 Let $X$ be a topological space and $R$ an equivalence relation on $X$. The
 \emph{quotient topology} on $X/R$ is the finest topology on $X/R$ for which the
 canonical map $\pi\colon X\to X/R$ is continuous, the topology coinduced by $\pi$: its
@@ -135,7 +135,7 @@ open sets, which is a bijection mapping the open sets onto the open sets
 \end{proof}
 
 \begin{proposition}[Sufficient conditions for quotient maps]\label{prop:quotient-criteria}
-\uses{def:quotient-map, def:open-closed-map, def:subspace, def:continuous-map}
+\uses{def:quotient-map, def:quotient-space, def:homeomorphism, def:open-closed-map, def:subspace, def:continuous-map}
 Let $X$ and $Y$ be topological spaces and $f\colon X\to Y$ a continuous surjection.
 \begin{enumerate}
 \item If $f$ is open or closed, it is a quotient map

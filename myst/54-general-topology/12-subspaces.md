@@ -45,8 +45,7 @@ Let $X$ be a topological space and $B\subseteq A\subseteq X$.
    $x$ in $A$ are the sets $V\cap A$ with $V$ a neighbourhood of $x$ in $X$
    (Chapter I, §3, no. 1 of {cite}`Bourbaki1989`).
 1. The topology of $B$ as a subspace of the subspace $A$ is the topology of $B$ as a
-   subspace of $X$; that is, the inclusion of the subspace $B$ of $X$ into the subspace
-   $A$ of $X$ is an embedding (Chapter I, §3, no. 1 of {cite}`Bourbaki1989`; Proposition 2.1.2 of {cite}`Engelking1989`).
+   subspace of $X$ (Chapter I, §3, no. 1 of {cite}`Bourbaki1989`; Proposition 2.1.2 of {cite}`Engelking1989`).
 1. If $A$ is open in $X$, every set open in $A$ is open in $X$; if $A$ is closed in
    $X$, every set closed in $A$ is closed in $X$
    (Chapter I, §3, no. 1 of {cite}`Bourbaki1989`; Section 2.1 of {cite}`Engelking1989`).

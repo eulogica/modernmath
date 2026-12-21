@@ -148,7 +148,7 @@ the equality of the third.
 \end{proof}
 
 \begin{proposition}[Criteria for homeomorphisms]\label{prop:homeomorphism-criteria}
-\uses{def:homeomorphism, def:open-closed-map, def:embedding, prop:homeomorphisms}
+\uses{def:homeomorphism, def:continuous-map, def:open-closed-map, def:embedding, prop:homeomorphisms}
 Let $X$ and $Y$ be topological spaces and $f\colon X\to Y$ a map. The following are
 equivalent:
 \begin{enumerate}
@@ -188,7 +188,7 @@ observes \cite[Section~2.1]{Engelking1989}; cf. Proposition~\ref{prop:open-close
 \end{definition}
 
 \begin{proposition}[Open and closed embeddings]\label{prop:open-closed-embeddings}
-\uses{def:open-closed-embedding, def:open-closed-map, prop:embeddings, prop:open-closed-maps}
+\uses{def:open-closed-embedding, def:open-closed-map, def:continuous-map, def:subspace, prop:embeddings, prop:open-closed-maps}
 Let $X$, $Y$ and $Z$ be topological spaces and $f\colon X\to Y$ and $g\colon Y\to Z$
 maps.
 \begin{enumerate}
@@ -204,13 +204,13 @@ maps.
 \end{proposition}
 
 \begin{proof}
-\uses{prop:embeddings, prop:open-closed-maps, prop:subspaces, prop:homeomorphisms, prop:homeomorphism-criteria}
+\uses{prop:embeddings, prop:subspace-maps, prop:open-closed-maps, prop:subspaces, prop:homeomorphisms, prop:homeomorphism-criteria}
 Let $f$ be an embedding and $f'\colon X\to f(X)$ the homeomorphism agreeing with $f$
 (Proposition~\ref{prop:embeddings}). If $f(X)$ is open, then $f=\iota_{f(X)}\circ f'$ is
 a composite of open maps (Propositions~\ref{prop:open-closed-maps}
 and~\ref{prop:homeomorphisms}); conversely, an open map has open image. The same
 argument applies to closed embeddings. If $f$ is continuous, injective and open, then
-$f'$ is a continuous bijection, and it is open by the third part of
+$f'$ is a continuous bijection (Proposition~\ref{prop:subspace-maps}), and it is open by the third part of
 Proposition~\ref{prop:open-closed-maps} with $B=f(X)$; so $f'$ is a homeomorphism
 (Proposition~\ref{prop:homeomorphism-criteria}) and $f=\iota_{f(X)}\circ f'$ is an
 embedding (Proposition~\ref{prop:embeddings}) with open image; the closed case is the

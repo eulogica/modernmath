@@ -960,8 +960,10 @@ prop:subspaces:
       that of the inclusion. nhds_subtype_eq_comap says that the neighbourhood
       filter of x in A is the inverse image of that of x in X, and
       mem_nhds_subtype that a set is a neighbourhood in A if and only if it
-      contains the trace of a neighbourhood in X. Transitivity is the statement
-      that Set.inclusion of B into A is an embedding. IsOpen.trans and
+      contains the trace of a neighbourhood in X. The second part is
+      Topology.IsEmbedding.inclusion: Set.inclusion of B into A, for their
+      topologies as subspaces of X, is an embedding, that is, the two
+      topologies on B agree. IsOpen.trans and
       IsClosed.trans say that a set open, or closed, in an open, or closed,
       subspace is open, or closed, in X.
     checked: 2026-12-21

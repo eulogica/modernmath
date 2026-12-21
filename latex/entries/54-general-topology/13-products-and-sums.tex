@@ -29,7 +29,7 @@ written $X\sqcup Y$. Embeddings, homeomorphisms and open maps are those of
 Definitions~\ref{def:embedding}, \ref{def:homeomorphism} and~\ref{def:open-closed-map}.
 
 \begin{definition}[Product topology]\label{def:product-topology}
-\uses{def:topological-space, prop:initial-topologies}
+\uses{def:topological-space, def:induced-coinduced, prop:initial-topologies}
 Let $(X_i)_{i\in I}$ be a family of topological spaces. The \emph{product topology} on
 $X=\prod_{i\in I}X_i$ is the coarsest topology on $X$ for which every projection
 $\mathrm{pr}_i\colon X\to X_i$ is continuous, the initial topology of the family
@@ -176,7 +176,7 @@ is itself a product: their components are projections or composites of projectio
 \end{proof}
 
 \begin{proposition}[Initial topologies and subspaces of products]\label{prop:product-subspaces}
-\uses{def:product-topology, def:subspace, def:embedding, prop:initial-topologies}
+\uses{def:product-topology, def:subspace, def:embedding, def:homeomorphism, prop:initial-topologies}
 \begin{enumerate}
 \item Let $X$ be a set, $(Y_i)_{i\in I}$ a family of topological spaces and
   $f_i\colon X\to Y_i$ maps. The initial topology on $X$ for the family $(f_i)_{i\in I}$
@@ -243,7 +243,7 @@ closed, or dense, the closure is $A$, or the whole product.
 \end{proof}
 
 \begin{definition}[Sum of topological spaces]\label{def:sum-topology}
-\uses{def:topological-space, prop:final-topologies}
+\uses{def:topological-space, def:induced-coinduced, prop:final-topologies}
 Let $(X_i)_{i\in I}$ be a family of topological spaces. The \emph{sum topology} on
 $X=\bigsqcup_{i\in I}X_i$ is the finest topology on $X$ for which every injection
 $\mathrm{in}_i\colon X_i\to X$ is continuous, the final topology of the family
@@ -254,7 +254,7 @@ $X\sqcup Y$.
 \end{definition}
 
 \begin{proposition}[Sums]\label{prop:sum-topology}
-\uses{def:sum-topology, prop:final-topologies, def:open-closed-embedding}
+\uses{def:sum-topology, def:continuous-map, prop:final-topologies, def:open-closed-embedding}
 Let $(X_i)_{i\in I}$ be a family of topological spaces, $X=\bigsqcup_{i\in I}X_i$ and $Z$
 a topological space.
 \begin{enumerate}

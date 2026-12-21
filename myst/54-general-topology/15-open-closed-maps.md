@@ -212,7 +212,7 @@ Let $f$ be an embedding and $f'\colon X\to f(X)$ the homeomorphism agreeing with
 a composite of open maps ({prf:ref}`prop-open-closed-maps`
 and {prf:ref}`prop-homeomorphisms`); conversely, an open map has open image. The same
 argument applies to closed embeddings. If $f$ is continuous, injective and open, then
-$f'$ is a continuous bijection, and it is open by the third part of
+$f'$ is a continuous bijection ({prf:ref}`prop-subspace-maps`), and it is open by the third part of
 {prf:ref}`prop-open-closed-maps` with $B=f(X)$; so $f'$ is a homeomorphism
 ({prf:ref}`prop-homeomorphism-criteria`) and $f=\iota_{f(X)}\circ f'$ is an
 embedding ({prf:ref}`prop-embeddings`) with open image; the closed case is the
