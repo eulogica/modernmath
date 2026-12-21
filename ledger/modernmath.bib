@@ -232,6 +232,12 @@
 % Added on 20 December 2026, for the import of Mathlib's functional analysis
 % (batch A, issue 240): Bourbaki2023Spectral, the reference of Mathlib's file
 % on Fredholm operators (Fredholm/Basic.lean), which has no record in Zotero.
+%
+% Added on 21 December 2026, for the import of Mathlib's locally convex spaces
+% (batch B, issue 240): Bourbaki1987TVS, Koethe1969, MeiseVogt1997, Schaefer1966
+% and Treves1967, which have no file in Zotero, and RobertsonRobertson1973,
+% whose only file is a DjVu file that the connector cannot read. UNIBO's
+% EZproxy and AlmaStart were not tried in this run.
 
 % ----------------------------------------------------------------- missing
 
@@ -2045,6 +2051,128 @@
 
 % End of the missing works of operator theory.
 
+% Functional analysis, locally convex spaces (entries 46/79 to 46/82): checked
+% on 21 December 2026, by searching Zotero for the title and the author.
+
+@book{Bourbaki1987TVS,
+  author     = {Bourbaki, N.},
+  title      = {Topological Vector Spaces. {C}hapters 1--5},
+  series     = {Elements of Mathematics},
+  publisher  = {Springer},
+  location   = {Berlin},
+  date       = {1987},
+  pagetotal  = {viii+364},
+  isbn       = {978-3-540-13627-9},
+  doi        = {10.1007/978-3-642-61715-7},
+  keywords   = {missing, functional-analysis},
+  annotation = {Zotero: U7Z8SYW3, a record from MathSciNet without a file,
+                and no other record found by title (checked through the
+                connector on 21 December 2026). MathSciNet: MR 910295, as in
+                the record and in Mathlib's docs/references.bib; not checked on
+                AlmaStart or through EZproxy in this run. The reference of
+                Mathlib's files on balanced and absolutely convex sets, bounded
+                sets, barrelled spaces and the topologies of spaces of operators
+                (BalancedCoreHull.lean, AbsConvex.lean, Bounded.lean,
+                Barrelled.lean, StrongTopology.lean,
+                Spaces/UniformConvergenceCLM.lean, Spaces/ContinuousLinearMap.lean,
+                Spaces/CompactConvergenceCLM.lean); Bounded.lean and AbsConvex.lean
+                cite chapter III, section 1, no. 6 for
+                isCompact_closure_of_totallyBounded_quasiComplete and
+                isCompact_closedAbsConvexHull_of_totallyBounded. Would serve the
+                statements of entries 46/80 and 46/82 on quasi-complete spaces
+                (prop:quasi-complete, thm:quasi-complete-compact,
+                cor:closed-convex-hull-compact), on barrelled spaces
+                (def:barrelled-space, prop:barrels,
+                thm:barrelled-banach-steinhaus) and on the topologies of uniform
+                convergence (def:s-topology, prop:s-topology), which are
+                credited to Osborne and Rudin meanwhile, prop:barrels through
+                its proof only; which of them it covers is to be checked.},
+}
+
+@book{Koethe1969,
+  author     = {K{\"o}the, Gottfried},
+  title      = {Topological Vector Spaces. {I}},
+  series     = {Die Grundlehren der mathematischen Wissenschaften},
+  number     = {159},
+  publisher  = {Springer},
+  location   = {New York},
+  date       = {1969},
+  keywords   = {missing, functional-analysis},
+  annotation = {Zotero: Z2HJ7S9F and KP9SD9BP, two records from MathSciNet,
+                neither with a file, and no attachment found by title or author
+                (checked through the connector on 21 December 2026).
+                MathSciNet: MR 0248498, as in both records; not checked on
+                AlmaStart or through EZproxy in this run. Searched as a source
+                for prop:barrels of entry 46/82, the description of barrels by
+                lower semicontinuous seminorms, which no readable work in Zotero
+                states; would also serve the duality of entry 46/81. Which
+                statements it covers is to be checked.},
+}
+
+@book{MeiseVogt1997,
+  author     = {Meise, Reinhold and Vogt, Dietmar},
+  title      = {Introduction to Functional Analysis},
+  publisher  = {Oxford University Press},
+  date       = {1997},
+  keywords   = {missing, functional-analysis},
+  annotation = {Zotero: ZEFNCRJ5, a record without a file and without an MR
+                number (checked through the connector on 21 December 2026). Not
+                checked on MathSciNet, AlmaStart or EZproxy in this run.
+                Searched as a source for prop:barrels of entry 46/82, the
+                description of barrels by lower semicontinuous seminorms; which
+                statements of entries 46/79 to 46/82 it covers is to be
+                checked.},
+}
+
+@book{Schaefer1966,
+  author     = {Schaefer, Helmut H.},
+  title      = {Topological Vector Spaces},
+  publisher  = {Macmillan},
+  location   = {New York},
+  date       = {1966},
+  keywords   = {missing, functional-analysis},
+  annotation = {No record in Zotero on 21 December 2026 (searched for
+                Schaefer, whose only records are of Banach Lattices and
+                Positive Operators). Not checked on MathSciNet, AlmaStart or
+                EZproxy in this run: the data are those of Mathlib's
+                docs/references.bib, which also names the series Graduate Texts
+                in Mathematics, that of the Springer edition of 1971; the edition
+                to obtain is to be settled on MathSciNet. The reference of
+                Mathlib's files on seminorms, gauges, locally convex spaces,
+                polars and weak topologies (Normed/Module/Seminorm/Basic.lean,
+                Convex/Gauge.lean, LocallyConvex/Basic.lean, Polar.lean,
+                Spaces/WeakBilin.lean, Spaces/WeakDual.lean). Would serve the
+                statements of entries 46/79 and 46/81 on these subjects
+                (prop:seminorm-properties, prop:minkowski-functionals,
+                def:polar, prop:polar-properties, thm:bipolar,
+                prop:weak-topology, thm:weak-dual-representation), credited to
+                Osborne, Rudin and Davidson meanwhile, and prop:barrels of entry
+                46/82; which of them it covers is to be checked.},
+}
+
+@book{Treves1967,
+  author     = {Tr{\`e}ves, Fran{\c{c}}ois},
+  title      = {Topological Vector Spaces, Distributions and Kernels},
+  publisher  = {Academic Press},
+  location   = {New York and London},
+  date       = {1967},
+  pagetotal  = {xvi+624},
+  keywords   = {missing, functional-analysis},
+  annotation = {No record in Zotero on 21 December 2026 (searched for Treves
+                and for the title). MathSciNet: MR 225131, as in Mathlib's
+                docs/references.bib; not checked on MathSciNet, AlmaStart or
+                EZproxy in this run. Mathlib's Montel.lean cites its
+                Proposition 34.5 for ContinuousLinearEquiv.toCompactConvergenceCLM,
+                the coincidence of the topologies of compact and of bounded
+                convergence on the continuous linear maps out of a Montel
+                space. Would serve prop:montel-compact-convergence of entry
+                46/82, which has no literature source and is certified by that
+                declaration, and possibly prop:heine-borel-permanence; to be
+                checked.},
+}
+
+% End of the missing works of functional analysis.
+
 % ------------------------------------------------------------ unreadable
 
 @article{Jarden1982,
@@ -2222,6 +2350,33 @@
 }
 
 % End of the unreadable works of mathematical logic.
+
+% Functional analysis, locally convex spaces (entries 46/79 to 46/82): checked
+% on 21 December 2026.
+
+@book{RobertsonRobertson1973,
+  author     = {Robertson, A. P. and Robertson, Wendy},
+  title      = {Topological Vector Spaces},
+  edition    = {2},
+  series     = {Cambridge Tracts in Mathematics and Mathematical Physics},
+  number     = {53},
+  publisher  = {Cambridge University Press},
+  location   = {London and New York},
+  date       = {1973},
+  pagetotal  = {viii+172},
+  keywords   = {unreadable, functional-analysis},
+  annotation = {Zotero: WFZGYBKN, with the DjVu file YM4I9F43, whose text the
+                connector cannot read, and SBU5KDYT, a record without a file
+                (checked on 21 December 2026). MathSciNet: MR 350361, as in both
+                records. Searched as a source for prop:barrels of entry 46/82,
+                the description of barrels by lower semicontinuous seminorms,
+                which no readable work in Zotero states; would also serve the
+                barrelled spaces and the duality of entries 46/81 and 46/82.
+                Which statements it covers is to be checked once the file is
+                read.},
+}
+
+% End of the unreadable works of functional analysis.
 
 % ------------------------------------------------------------ incomplete
 
