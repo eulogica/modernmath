@@ -354,8 +354,11 @@ way upstream").
   `build.sh`). A new tag begins with the block of the label's area
   (`H…` for Functional analysis): one character, or two under Z (`Z0…` to `ZZ…`,
   1,296 tags each), the blocks of `layout.PARTS`; an area whose block is full gets a
-  second one there, and `tags.py check` fails on a block that is malformed or given to
-  two areas; tags assigned before 2 December 2026 begin with
+  second one there. A block, once given, is never given to another area, and the
+  blocks `0`-`8` to none: `tags.py check` fails on an area registered twice, on a
+  block that is malformed, reserved or given to two areas, and on tags in a block
+  that no area owns (as when an area is given a new block). Tags assigned before
+  2 December 2026 begin with
   the block of the former part (`2…` for Polish groups) and keep it when their
   item moves. Topological dynamics keeps its tags from before the merge, and
   `legacy/<part>.tsv` records the old tags of the other former wikis. The file is **append-only**: never edit, reorder, reuse or
@@ -366,7 +369,15 @@ way upstream").
   gives one tag to two labels or two tags to one label. The lines of the work not
   yet merged are the ones to change, since no published page uses them yet: drop
   them and run `tags.py assign` again, which gives their labels the next free tags
-  in the same order.
+  in the same order. The build runs `tags.py check --base` with the base of the
+  pull request (on `main`, the commit before the push): it fails unless `latex/tags`
+  begins with the lines of the base, unchanged and in order, and each tag added
+  since lies in the block of its label's area. To resolve a conflict in
+  `latex/tags`, take the base's file (`git checkout origin/main -- latex/tags`) and
+  run `tags.py assign`; run `tags.py check --base origin/main` before pushing.
+  `tags.py check` also fails unless each area of `layout.PARTS` has its `\input`
+  line in `latex/modernmath.tex` and its `toc` entry in `myst/myst.yml`, once each
+  and in the same order.
 * **One `\label` per item.** plasTeX keeps only the last label of an item, so a
   `\uses` of another one is lost and the dependency drops out of the proof
   trees. `tags.py check` fails on an item with two labels.
@@ -595,7 +606,9 @@ way upstream").
   open a pull request; the build workflow in `.github/workflows/build.yml` must
   pass before merging.
 * Besides building, the workflow fails if a label has no tag or an item has two
-  labels (`latex/tools/tags.py check`); if a MyST statement has no LaTeX twin or
+  labels, if `latex/tags` changes, moves or drops a line of the base, or if the tag
+  blocks or the registration of the areas are wrong (`latex/tools/tags.py check
+  --base`); if a MyST statement has no LaTeX twin or
   the proofs of an entry are not in the LaTeX order (`myst/tools/site_map.py`);
   or if raw TeX shows anywhere on the built site, such as maths in a MyST page
   title or a stray `\label` in a MyST file (`latex/tools/check_site.py`).

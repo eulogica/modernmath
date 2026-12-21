@@ -89,11 +89,17 @@ class EntryInfoTest(unittest.TestCase):
         lines = block.split("\n")
         self.assertEqual(lines[0], "::::{dropdown} MSC2020 codes and dependency graph")
         self.assertEqual(lines[-1], "::::")
-        # The codes, each with its role, and no caption over the graph.
+        # The codes one to a line, the primary one first, with no word for their role, and
+        # no caption over the graph.
         link = lambda c: f"[{c} {pages.markdown(self.tree.title(c))}](https://modernmath.com/msc/{c}/)"
-        self.assertEqual(lines[1], "; ".join([f"{link(self.entry['primary'])} (primary)"]
-                                             + [f"{link(c)} (secondary)" for c in self.entry["secondary"]]))
-        self.assertEqual(lines[2:4], ["", f":::{{iframe}} https://modernmath.com{self.graph}?embed#entry={STEM}"])
+        codes = [link(c) for c in (self.entry["primary"], *self.entry["secondary"])]
+        self.assertGreater(len(codes), 1)
+        n = len(codes)
+        self.assertEqual(lines[1:1 + n], [c + "\\" for c in codes[:-1]] + codes[-1:])
+        self.assertEqual(lines[1 + n:3 + n],
+                         ["", f":::{{iframe}} https://modernmath.com{self.graph}?embed#entry={STEM}"])
+        for gone in ("(primary)", "(secondary)", "; ["):
+            self.assertNotIn(gone, block)
         self.assertNotIn("The dependency graph of this entry", block)
         for code in (self.entry["primary"], *self.entry["secondary"]):
             self.assertIn(f"(https://modernmath.com/msc/{code}/)", block)
@@ -111,9 +117,12 @@ class EntryInfoTest(unittest.TestCase):
                          + [f"..{self.graph}#entry={STEM}", f"/atlas/#entry={STEM}"])
         self.assertEqual(info.iframe["src"], f"..{self.graph}?embed#entry={STEM}")
         codes, links = info.find_all("p")
-        first, *rest = codes.find_all("a")
-        self.assertEqual(codes.get_text(), "; ".join([f"{first.get_text()} (primary)"]
-                                                     + [f"{a.get_text()} (secondary)" for a in rest]))
+        # One code to a line, the primary one first, with nothing but a line break between.
+        n = len(codes.find_all("a"))
+        self.assertGreater(n, 1)
+        self.assertEqual([el.name for el in codes.children], ["a"] + ["br", "a"] * (n - 1))
+        self.assertNotIn("(primary)", info.get_text())
+        self.assertNotIn(";", codes.get_text())
         self.assertEqual(codes.find_next_sibling().name, "iframe")
         self.assertNotIn("The dependency graph of this entry", info.get_text())
 

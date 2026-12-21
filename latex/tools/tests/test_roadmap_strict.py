@@ -1008,6 +1008,25 @@ class ReportAndNames(unittest.TestCase):
             self.assertIn("PolishGroupActions", output)
             self.assertEqual(list(Path(tmp).iterdir()), [])
 
+    def test_no_two_roadmaps_of_an_export_of_everything_share_a_name(self):
+        # Tau Ceti's ids are unique over all its roadmaps (roadmap_ids.py), the sub-areas'
+        # included, so the default names of all sub-areas and entries are distinct.
+        subareas = [roadmap.subarea_name(code, title)
+                    for code, (title, _) in self.lib.strands.items()]
+        names = subareas + list(self.lib.name.values())
+        self.assertEqual(sorted(n for n in set(names) if names.count(n) > 1), [])
+        for name in subareas:
+            self.assertRegex(name, r"\A[A-Za-z][A-Za-z0-9]*\Z")
+        self.assertEqual(sorted(set(roadmap.NAME) - set(self.lib.strands)), [])
+
+    def test_a_sub_area_titled_as_its_entry_exports_under_its_name_in_name(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            status, output = self.run_main(["30Fxx", "--out", tmp])
+            self.assertEqual(status, 0, output)
+            self.assertEqual([p.name for p in Path(tmp).iterdir()], ["RiemannSurfaceTheory"])
+            self.assertTrue((Path(tmp) / "RiemannSurfaceTheory" / "RiemannSurfaces"
+                             / "README.md").is_file())
+
     def test_a_name_taken_in_tau_ceti_is_a_problem(self):
         with tempfile.TemporaryDirectory() as tmp:
             tauceti = Path(tmp) / "TauCetiRoadmap-checkout"

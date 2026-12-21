@@ -31,11 +31,12 @@ had a tag keep it.
   relations by Borel reducibility, and ideals on the natural numbers.
 * [03Fxx Proof theory and constructive mathematics](https://modernmath.com/msc/03Fxx/):
   ordinal notations and fundamental sequences, and Presburger arithmetic.
-* [03Gxx Algebraic logic](https://modernmath.com/msc/03Gxx/): Boolean algebras and other
-  algebras related to logic, cylindric and relation algebras, quantum logic, and
-  categorical logic.
-* [03Hxx Nonstandard models](https://modernmath.com/msc/03Hxx/): nonstandard models in
-  mathematics and nonstandard models of arithmetic.
+* [03Gxx Algebraic logic](https://modernmath.com/msc/03Gxx/): Heyting algebras, the
+  algebras of intuitionistic propositional logic, among them the algebras of open sets of
+  topological spaces, and their regular elements, which form Boolean algebras.
+* [03Hxx Nonstandard models](https://modernmath.com/msc/03Hxx/): the hyperreal numbers, the
+  ultrapower of the real numbers on which nonstandard analysis does calculus with
+  infinitesimals.
 
 The entries on descriptive set theory rely on the areas
 [Topological groups, Lie groups](#sec-about-topological-groups) and
