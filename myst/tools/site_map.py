@@ -74,6 +74,8 @@ import formal  # noqa: E402  (formal/tools/formal.py)
 import status as result_status  # noqa: E402  (latex/tools/status.py)
 import depgraph  # noqa: E402  (latex/tools/depgraph.py)
 import atlas  # noqa: E402  (latex/tools/atlas.py)
+sys.path.insert(0, str(ROOT / "msc" / "tools"))
+import pages as msc_pages  # noqa: E402  (msc/tools/pages.py)
 
 SITE = layout.SITE
 FORMAL = formal.Formal()
@@ -507,6 +509,14 @@ def subject_url(code):
     return f"{SITE}/msc/{code}/"
 
 
+def subject_title(tree, code):
+    """The title of a subject of MSC2020 in the menu: mystmd shows it as plain text, so its
+    maths is written in Unicode, as in the tooltips of the tree ("General theory of
+    C*-algebras"), and TeX's quotation marks become typographic ones."""
+    title = tree.title(code).replace("``", "“").replace("''", "”")
+    return f"{code} {msc_pages.plain(title)}"
+
+
 def menu(text, tree):
     """The text of myst.yml with its table of contents (the sidebar, the menu of the site)
     in the tree of ModernMath: each area's entries grouped under its sub-areas, as the
@@ -561,7 +571,7 @@ def menu(text, tree):
                 if tree.node[code]["rank"] != 3:
                     continue
                 held = [s for s in stems if tree.entries[s]["primary"] == code]
-                rows.append(f"            - title: {quoted(f'{code} {tree.title(code)}')}")
+                rows.append(f"            - title: {quoted(subject_title(tree, code))}")
                 if held:
                     rows.append("              children:")
                     rows += [f"                - file: {rel(s)}" for s in held]
@@ -657,8 +667,6 @@ def main():
     # The root of the tree of ModernMath is the home page: list its children, the
     # areas of MSC2020 (msc/tools/pages.py writes a page for every node at /msc/).
     text = index.read_text(encoding="utf-8")
-    sys.path.insert(0, str(ROOT / "msc" / "tools"))
-    import pages as msc_pages  # noqa: E402  (msc/tools/pages.py)
     if AREAS in text:
         listed = f":::{{div}}\n:class: mm-areas\n\n{msc_pages.areas_markdown()}\n:::"
         index.write_text(text.replace(AREAS, listed, 1), encoding="utf-8", newline="\n")

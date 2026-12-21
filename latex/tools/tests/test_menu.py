@@ -15,7 +15,9 @@ ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "msc" / "tools"))
 sys.path.insert(0, str(ROOT / "latex" / "tools"))
 
+import check_site  # noqa: E402  (latex/tools/check_site.py)
 import layout  # noqa: E402  (latex/tools/layout.py)
+import msc  # noqa: E402  (msc/tools/msc.py)
 import pages  # noqa: E402  (msc/tools/pages.py)
 
 spec = importlib.util.spec_from_file_location("myst_site_map", ROOT / "myst" / "tools" / "site_map.py")
@@ -55,7 +57,21 @@ class MenuTest(unittest.TestCase):
                 sub = group["title"].split()[0]
                 subjects = [c for c in self.tree.children[sub] if self.tree.node[c]["rank"] == 3]
                 self.assertEqual([s["title"] for s in group["children"]],
-                                 [f"{c} {self.tree.title(c)}" for c in subjects])
+                                 [myst_site_map.subject_title(self.tree, c) for c in subjects])
+
+    def test_no_title_of_a_subject_of_msc2020_shows_tex(self):
+        # mystmd shows the titles of the menu as they are, and check_site.py fails the build
+        # on raw TeX; every subject is checked, for the sub-areas that later entries open.
+        for code in self.tree.classes:
+            if msc.SUBJECT.fullmatch(code):
+                title = myst_site_map.subject_title(self.tree, code)
+                self.assertIsNone(check_site.TEX.search(title), title)
+                self.assertNotRegex(title, r"\\|``|''")
+        self.assertEqual(myst_site_map.subject_title(self.tree, "46L05"),
+                         "46L05 General theory of C*-algebras")
+        self.assertEqual(myst_site_map.subject_title(self.tree, "16Y80"), "16Y80 Γ and fuzzy structures")
+        self.assertEqual(myst_site_map.subject_title(self.tree, "16W55"),
+                         "16W55 \u201cSuper\u201d (or \u201cskew\u201d) structure")
 
     def test_every_entry_is_once_in_the_menu_under_its_primary_code(self):
         seen = []
