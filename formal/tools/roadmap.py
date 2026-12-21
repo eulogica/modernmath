@@ -104,6 +104,7 @@ TOPIC = {
     "46Axx": "math.FA", "46Bxx": "math.FA", "46Cxx": "math.FA", "46Gxx": "math.FA",
     "46Hxx": "math.FA", "46Lxx": "math.OA",
     "47Axx": "math.FA", "47Bxx": "math.FA",
+    "54Axx": "math.GN", "54Bxx": "math.GN", "54Cxx": "math.GN", "54Dxx": "math.GN",
     "54Exx": "math.GN", "54Hxx": "math.GN",
 }
 # Every area of ModernMath is a core area of Tau Ceti (algebra, analysis, topology, logic,
