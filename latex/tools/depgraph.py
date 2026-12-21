@@ -29,7 +29,7 @@ Usage:
       runs it before `myst build` and restores the files afterwards.
 
 The graph of each entry is embedded in its page, in the dropdown under its title that
-msc/tools/pages.py writes (with graph_url, embed_url and ENTRY_TEXT from here) for
+msc/tools/pages.py writes (with graph_url and embed_url from here) for
 myst/tools/site_map.py and latex/tools/postprocess.py.
 
 The page keeps its view in the address (#entry=<source file of an entry> or
@@ -163,11 +163,6 @@ def graph_url(file, label=None, base=SITE_URL):
 def embed_url(file, base=SITE_URL):
     """The address of the entry's graph, embedded (graph and bar only)."""
     return f"{base}/depgraph/{slug(layout.part_of(file))}/?embed#entry={file}"
-
-
-# What the graph of an entry shows, in the dropdown under the entry's title
-# (msc/tools/pages.py, entry_info_markdown and entry_info_html).
-ENTRY_TEXT = "its statements, what each rests on and what rests on it"
 
 
 def link_html(href):

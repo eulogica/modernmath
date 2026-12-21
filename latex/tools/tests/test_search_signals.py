@@ -89,6 +89,12 @@ class EntryInfoTest(unittest.TestCase):
         lines = block.split("\n")
         self.assertEqual(lines[0], "::::{dropdown} MSC2020 codes and dependency graph")
         self.assertEqual(lines[-1], "::::")
+        # The codes, each with its role, and no caption over the graph.
+        link = lambda c: f"[{c} {pages.markdown(self.tree.title(c))}](https://modernmath.com/msc/{c}/)"
+        self.assertEqual(lines[1], "; ".join([f"{link(self.entry['primary'])} (primary)"]
+                                             + [f"{link(c)} (secondary)" for c in self.entry["secondary"]]))
+        self.assertEqual(lines[2:4], ["", f":::{{iframe}} https://modernmath.com{self.graph}?embed#entry={STEM}"])
+        self.assertNotIn("The dependency graph of this entry", block)
         for code in (self.entry["primary"], *self.entry["secondary"]):
             self.assertIn(f"(https://modernmath.com/msc/{code}/)", block)
         self.assertIn(f":::{{iframe}} https://modernmath.com{self.graph}?embed#entry={STEM}", lines)
@@ -104,6 +110,12 @@ class EntryInfoTest(unittest.TestCase):
         self.assertEqual(hrefs, [pages.url(c) for c in (self.entry["primary"], *self.entry["secondary"])]
                          + [f"..{self.graph}#entry={STEM}", f"/atlas/#entry={STEM}"])
         self.assertEqual(info.iframe["src"], f"..{self.graph}?embed#entry={STEM}")
+        codes, links = info.find_all("p")
+        first, *rest = codes.find_all("a")
+        self.assertEqual(codes.get_text(), "; ".join([f"{first.get_text()} (primary)"]
+                                                     + [f"{a.get_text()} (secondary)" for a in rest]))
+        self.assertEqual(codes.find_next_sibling().name, "iframe")
+        self.assertNotIn("The dependency graph of this entry", info.get_text())
 
 
 class LatexPagesTest(unittest.TestCase):
