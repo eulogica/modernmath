@@ -5464,7 +5464,8 @@
   "kind": "def",
   "line": 439,
   "labels": [
-   "cor:inverse-mapping"
+   "cor:inverse-mapping",
+   "prop:invertibility-criteria"
   ],
   "sha256": "79875bff388132049b207abeff1d4272bfc0c054a4b97c143eb1cf7485a874ce",
   "group": 2,
@@ -5693,6 +5694,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContinuousLinearMap.IsFredholm.closedComplemented_range",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/Fredholm/Basic.lean",
+  "kind": "lemma",
+  "line": 132,
+  "labels": [
+   "prop:fredholm-closed-range"
+  ],
+  "sha256": "03d7953a5de6e453e86e719d8f660e33069a36e70db3ff50b0dc7a99f0455ae8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousLinearMap.IsFredholm.comp",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Operator/Fredholm/Basic.lean",
@@ -5767,6 +5781,19 @@
    "prop:invertible-fredholm"
   ],
   "sha256": "5d9fe2d4dbf9fa1e46b6ed36bf3ec00d511ff9813f38e47b21780845ca3d8605",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.closedComplemented_ker_of_rightInverse",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/Complement.lean",
+  "kind": "theorem",
+  "line": 385,
+  "labels": [
+   "thm:right-inverse-complemented-kernel"
+  ],
+  "sha256": "c0f01674af5856ccb9b8f6a21f2697776350721e731c7a84b9ca5acae0206320",
   "group": 2,
   "review": "Mathlib"
  },
@@ -5884,6 +5911,19 @@
    "prop:invertible-operators-open"
   ],
   "sha256": "037d891a0b28a8541da5bc381d22d9fef639e664fa2fa919ddc9e6674517853f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.lipschitz",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/NNNorm.lean",
+  "kind": "alias",
+  "line": 140,
+  "labels": [
+   "prop:bounded-operators"
+  ],
+  "sha256": "fc2ffa21635e85f7c396a388a395cca7ccadc3e34325a8d5e1cc67b07dd18b99",
   "group": 2,
   "review": "Mathlib"
  },
@@ -20023,6 +20063,19 @@
    "def:fredholm-operator"
   ],
   "sha256": "788156f395f09805622569f82cc94b612cd70d5d5393423de37a917ca96ca0b3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.index_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/LinearMap/Index.lean",
+  "kind": "lemma",
+  "line": 112,
+  "labels": [
+   "thm:index-product"
+  ],
+  "sha256": "c29e75ee1a12192be7185620012d07be0e9044e09a7150c5ef2da1797e79b209",
   "group": 2,
   "review": "Mathlib"
  },
@@ -44156,6 +44209,97 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "ContinuousLinearMap.IsFredholm.add_of_isCompactOperator",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Fredholm/CompactPerturbation.lean",
+  "kind": "theorem",
+  "line": 277,
+  "labels": [
+   "cor:compact-perturbation"
+  ],
+  "sha256": "8a4bfcb538fbd866badfa2d5bb52c08a16cc8ac28f5111b794d81dc27331892e",
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousLinearMap.IsFredholm.of_finite_ker_coker",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Fredholm/ClosedRange.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "prop:fredholm-closed-range"
+  ],
+  "sha256": "04f674406742acc57fd3e10027645de875de20bb1a59ef4661bcc741f7478b1e",
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousLinearMap.index",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Algebra/Module/ContinuousLinearMap/Index.lean",
+  "kind": "def",
+  "line": 74,
+  "labels": [
+   "def:fredholm-operator"
+  ],
+  "sha256": "12e3c51821c44003ee290e79ede692a0d9be289ee8351edb52f7e22de9441998",
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousLinearMap.index_add_of_isCompactOperator",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Fredholm/CompactPerturbation.lean",
+  "kind": "theorem",
+  "line": 298,
+  "labels": [
+   "cor:compact-perturbation"
+  ],
+  "sha256": "402a96cf58dfa4cf3be4c89192fe44f2bca099ab716ef06861063f2c0e403175",
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousLinearMap.index_one_sub_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Fredholm/CompactPerturbation.lean",
+  "kind": "theorem",
+  "line": 312,
+  "labels": [
+   "prop:identity-minus-compact-index"
+  ],
+  "sha256": "9903308d4cbf60851b6aacd9637d007ff28781e5c12eef794c4a3fe24cdedf1a",
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousLinearMap.isClosed_range_of_finite_coker",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Fredholm/ClosedRange.lean",
+  "kind": "theorem",
+  "line": 69,
+  "labels": [
+   "prop:fredholm-closed-range"
+  ],
+  "sha256": "5bd7b6632b3bc9e66b88003af4e97e275c3a021f214297227605092513190efa",
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousOn.index_eq_of_isPreconnected",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Fredholm/ContinuousFamily.lean",
+  "kind": "theorem",
+  "line": 76,
+  "labels": [
+   "cor:index-homotopy"
+  ],
+  "sha256": "bb13ed6036bf3c6e475beb1c7414a983577711dd684618ed4ac873a980678dfd",
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "FirstOrder.Language.BoundedFormulaInf",
   "source": "tauceti",
   "file": "TauCeti/ModelTheory/Infinitary/Syntax.lean",
@@ -44178,6 +44322,97 @@
    "def:infinitary-logic"
   ],
   "sha256": "ac8188ec391bea18573e63b24a420f45b6ac088335d288f7a10ee2a951477357",
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsCompactOperator.exists_succ_eq_of_ascending_chain",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Operator/Compact/RieszTheory.lean",
+  "kind": "theorem",
+  "line": 159,
+  "labels": [
+   "lem:key-lemma"
+  ],
+  "sha256": "6773460e859555ff58a99a9ce0c1a4e0dd2e1570eb06d256516ef8d7bde6ea63",
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsCompactOperator.finiteDimensional_ker_one_sub",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Operator/Compact/RieszTheory.lean",
+  "kind": "theorem",
+  "line": 105,
+  "labels": [
+   "thm:riesz-compact"
+  ],
+  "sha256": "8384ea3eade0d5fa8562001c4795543a8526c4b2eb186e58bd1fd57d69ebdb63",
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsCompactOperator.finiteDimensional_quotient_range_one_sub",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Operator/Compact/RieszTheory.lean",
+  "kind": "theorem",
+  "line": 278,
+  "labels": [
+   "thm:riesz-compact"
+  ],
+  "sha256": "3393857e0b982c4a210208b2a8930926b238b442899ac0c2d1d5e75ce5e4a2fc",
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsCompactOperator.finite_spectrum_norm_ge",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Operator/Compact/Spectrum.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "thm:compact-operator-spectrum"
+  ],
+  "sha256": "b41244638b2024039b1843f302b9a3240f19896e742455f487cbd48a1a6fd9c7",
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsCompactOperator.isClosed_range_one_sub",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Operator/Compact/RieszTheory.lean",
+  "kind": "theorem",
+  "line": 243,
+  "labels": [
+   "thm:riesz-compact"
+  ],
+  "sha256": "e0f377ed120b5b94bda57b6ad4a3fb974d2c90997fa9c9e9ff5ae7cf466258e9",
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsCompactOperator.zero_mem_spectrum",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Operator/Compact/Spectrum.lean",
+  "kind": "theorem",
+  "line": 95,
+  "labels": [
+   "thm:compact-operator-spectrum"
+  ],
+  "sha256": "547073d76bfb134e8ac08c5742ac2a07b2399688c3d89697930976fdc6650081",
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.HasFiniteRange.isCompactOperator",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Operator/Compact/Finite/Rank.lean",
+  "kind": "theorem",
+  "line": 52,
+  "labels": [
+   "prop:compact-operators"
+  ],
+  "sha256": "17232f34bca31c3268d042d5c9d5f805d3e7d73b723fc22f33ea1b23044f3ced",
   "group": 2,
   "review": "Tau Ceti"
  },
@@ -44256,6 +44491,19 @@
    "prop:orbit-er-analytic"
   ],
   "sha256": "0d69d44374ef5533cdf1c5fa2ab0556c8a6f4bb399756c9816d414a63dea2569",
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Path.index_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Fredholm/ContinuousFamily.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "cor:index-homotopy"
+  ],
+  "sha256": "76a69d232832fb47f1b278b3c99e8e8eae23d537f6bad1f1c0bb36b9050e0661",
   "group": 2,
   "review": "Tau Ceti"
  },
@@ -44587,6 +44835,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.CalkinAlgebra.isUnit_mk_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Fredholm/Calkin.lean",
+  "kind": "theorem",
+  "line": 52,
+  "labels": [
+   "thm:fredholm-characterisations"
+  ],
+  "sha256": "1e41447ce3c8ec5ef377312a0d935067d2a6fc13e7ef5e94bd152ecfab87e97a",
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.RelationalConfiguration",
   "source": "tauceti",
   "file": "TauCeti/ModelTheory/RelationalConfiguration/Basic.lean",
@@ -44857,6 +45118,45 @@
    "def:e0"
   ],
   "sha256": "09d3f458a926db75e536b8da9c008ebffc8a880d25dcd9373fd40536cdcb0b8b",
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isFredholm_iff_exists_isCompactOperator_comp_sub_one",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Fredholm/CompactPerturbation.lean",
+  "kind": "theorem",
+  "line": 268,
+  "labels": [
+   "thm:fredholm-characterisations"
+  ],
+  "sha256": "b7efb2a0b56c57f913bd297a29336fa96154a15f18c8aca29cc6f60cdee287b6",
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isFredholm_iff_finite_ker_coker",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Fredholm/ClosedRange.lean",
+  "kind": "theorem",
+  "line": 134,
+  "labels": [
+   "def:fredholm-operator"
+  ],
+  "sha256": "12d9a469923b5c9934b3e94108cbe7dfadd656ca0320f47644d33afd24f838ae",
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isFredholm_one_sub",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Fredholm/CompactPerturbation.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "prop:identity-minus-compact-index"
+  ],
+  "sha256": "c4dc3ec029f0c89248d66a56ed32eee45333fa34180b214c7c06abd145b63ebd",
   "group": 2,
   "review": "Tau Ceti"
  },

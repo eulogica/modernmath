@@ -43,7 +43,7 @@ $$
 
 Let $X$ and $Y$ be Banach spaces and $T\in B(X,Y)$ a Fredholm operator. Then the range
 of $T$ is closed, and $\ker T$ and the range of $T$ are complemented subspaces of $X$
-and of $Y$ (Proposition 5.3.2 of {cite}`Davidson2025`).
+and of $Y$ (Proposition 5.3.2 and Lemma 5.2.1 of {cite}`Davidson2025`).
 :::
 
 :::{prf:proof}
@@ -63,7 +63,7 @@ complemented by {prf:ref}`prop-finite-complemented`.
 
 Let $X$ and $Y$ be Banach spaces. Every invertible operator in $B(X,Y)$ is Fredholm of
 index $0$, and an operator in $B(X,Y)$ is invertible if and only if it is a Fredholm
-operator that is injective and surjective (Example 5.3.3(1) of {cite}`Davidson2025`).
+operator that is injective and surjective (Example 5.3.3(1) and Theorem 2.4.7 of {cite}`Davidson2025`).
 :::
 
 :::{prf:proof}
@@ -85,8 +85,11 @@ Let $X$ and $Y$ be Banach spaces and $T\in B(X,Y)$. The following are equivalent
 1. there is $S\in B(Y,X)$ such that $I_X-ST$ and $I_Y-TS$ are compact.
 
 For $X=Y$, the equivalence of (1) and (4) says that $T$ is Fredholm if and only if its
-class in the quotient of $B(X)$ by the ideal of compact operators is invertible
-(Theorem 5.3.8 and its proof of {cite}`Davidson2025`; Comments on Chapter 6, item 1(b) of {cite}`Brezis2011`).
+class in the quotient of $B(X)$ by the ideal of compact operators is invertible.
+Invertibility here is relative to the quotient identity $[I_X]$, also when the
+quotient is the zero algebra, as it is for finite-dimensional $X$
+(Theorem 5.3.8 and its proof of {cite}`Davidson2025`; Comments on Chapter 6, item 1(b) of {cite}`Brezis2011`). Davidson states the case $X=Y$ in this
+form, and Brezis the implications from (1) to (2) and from (4) to (1).
 :::
 
 :::{prf:proof}
@@ -112,8 +115,10 @@ which is the range of $I_Y-L$ and has finite codimension, by
 
 (3) implies (1). Since $T$ is injective on $X_1$, the quotient map $X\to X/X_1$ is
 injective on $\ker T$, so $\dim\ker T\leq\dim X/X_1$. The range of $T$ contains
-$Y_1=T(X_1)$, so it has finite codimension
-(proof of Theorem 5.3.8 of {cite}`Davidson2025`).
+$Y_1=T(X_1)$, so it has finite codimension.
+
+Davidson proves the case $X=Y$ by the arguments for (1) implies (2) and for (4) implies
+(1) (proof of Theorem 5.3.8 of {cite}`Davidson2025`).
 :::
 
 :::{prf:theorem} The Fredholm operators form an open set
@@ -131,15 +136,17 @@ $Y=TX\oplus W$ ({prf:ref}`prop-fredholm-closed-range`); $W$ is
 finite-dimensional. The operator $\hat T\colon V\oplus_1W\to Y$,
 $\hat T(v,w)=Tv+w$, is bounded and bijective, hence invertible
 ({prf:ref}`prop-direct-sums-banach` and {prf:ref}`cor-inverse-mapping`). Let
-$S\in B(X,Y)$ with $\|S-T\|<\|\hat T^{-1}\|^{-1}$, and define $\hat S(v,w)=Sv+w$. Then
-$\|\hat S-\hat T\|\leq\|S-T\|$, so $\hat S$ is invertible by
+$\delta=(1+\|\hat T^{-1}\|)^{-1}>0$ and take $S\in B(X,Y)$ with
+$\|S-T\|<\delta$. Define $\hat S(v,w)=Sv+w$. Then
+$\|\hat S-\hat T\|\leq\|S-T\|$ and
+$\|\hat T^{-1}\|\,\|\hat S-\hat T\|<1$, so $\hat S$ is invertible by
 {prf:ref}`prop-neumann-series`. Hence $S$ is injective on $V$, $SV$ is closed and
 $Y=SV\oplus W$. So $\dim Y/SX\leq\dim Y/SV=\dim W$, and since $\ker S\cap V=\{0\}$ the
 quotient map $X\to X/V$ is injective on $\ker S$, so $\dim\ker S\leq\dim X/V=\dim N$.
 Thus $S$ is Fredholm.
 
-For the index, the subspace $V+\ker S$ is closed of finite codimension, so there is a
-finite-dimensional $Z$ with $X=V\oplus\ker S\oplus Z$. Since $S$ is injective on $V\oplus
+For the index, the subspace $V+\ker S$ contains $V$, so it has finite codimension, and
+$V\cap\ker S=\{0\}$; so there is a finite-dimensional $Z$ with $X=V\oplus\ker S\oplus Z$. Since $S$ is injective on $V\oplus
 Z$, we get $SX=SV\oplus SZ$ with $\dim SZ=\dim Z$, and
 $\dim Y/SX=\dim W-\dim Z$. Therefore
 $$
@@ -176,9 +183,10 @@ For $t\in[0,1]$ the operator $tK$ is compact, so $\lambda I-tK$ is Fredholm by
 {prf:ref}`thm-riesz-compact`. The map $t\mapsto\lambda I-tK$ is norm-continuous, so
 by {prf:ref}`cor-index-homotopy` the index of $\lambda I-K$ equals that of the
 invertible operator $\lambda I$, which is $0$ by
-{prf:ref}`prop-invertible-fredholm`. Davidson deduces the statement instead from a
-decomposition of $X$ attached to $\lambda$ and $K$
-(proof of Proposition 5.3.4 of {cite}`Davidson2025`).
+{prf:ref}`prop-invertible-fredholm`. Davidson deduces the statement instead from the
+equality $\dim\ker(\lambda I-K)=\dim X/(\lambda I-K)X$, which he obtains from a
+decomposition of $X$ into the kernel and the range of a power of $\lambda I-K$
+(Theorem 5.2.5 and proof of Proposition 5.3.4 of {cite}`Davidson2025`).
 :::
 
 :::{prf:theorem} Index of a product
@@ -235,18 +243,28 @@ $\operatorname{ind}(T+K)=\operatorname{ind}T$
 
 % formalisation-note
 
-The statements of this entry are formalised in Mathlib, in the files
+The formalisation links in this entry point to Mathlib's Fredholm theory, including
 `Basic.lean` (by Jon Bannon, Anatole Dedecker, Yongxi Lin, Patrick Massot, Oliver
 Nash and Filippo A. E. Nuccio) and `Open.lean` (by Anatole Dedecker) of the
-directory `Mathlib/Analysis/Normed/Operator/Fredholm`, which follow Bourbaki's
-*Théories spectrales*, for topological vector spaces over a complete non-trivially
-normed field. Mathlib's definition of a Fredholm operator asks in addition that the
-range be closed, that the kernel be complemented and that the operator be open onto its
-range; for Banach spaces over $\mathbb{R}$ or $\mathbb{C}$ these follow from
-{prf:ref}`def-fredholm-operator`, by {prf:ref}`prop-fredholm-closed-range`
-and the open mapping theorem. Not in Mathlib are
-{prf:ref}`prop-fredholm-closed-range` itself, the characterisation by compact
-operators in {prf:ref}`thm-fredholm-characterisations`(4),
-{prf:ref}`prop-identity-minus-compact-index`, and the invariance of the index under
-compact perturbations of {prf:ref}`cor-compact-perturbation`, which Mathlib proves
-for perturbations of finite rank.
+directory `Mathlib/Analysis/Normed/Operator/Fredholm`, and, where Mathlib does not
+state a result, to the files `ClosedRange.lean`, `CompactPerturbation.lean`,
+`Calkin.lean` and `ContinuousFamily.lean` (by the Tau Ceti contributors) of
+the directory `TauCeti/Analysis/Fredholm` and `Index.lean` (by the Tau Ceti
+contributors) of the directory `TauCeti/Topology/Algebra/Module/ContinuousLinearMap`
+of Tau Ceti. The header of Mathlib's
+`Basic.lean` attributes its treatment to Bourbaki's *Théories spectrales*,
+Chapter III, Section 3, no. 2. Mathlib's definition additionally requires closed range,
+complemented kernel and openness onto the range. For real or complex Banach spaces these
+follow from {prf:ref}`def-fredholm-operator`, {prf:ref}`prop-fredholm-closed-range`
+and the open mapping theorem; Tau Ceti proves that the two definitions agree there, and
+the links to results stated with Mathlib's definition rest on this. For
+{prf:ref}`thm-fredholm-characterisations`, Mathlib covers the finite-rank conditions and
+Tau Ceti the compact-parametrix condition and its form in the quotient algebra. Tau Ceti
+proves {prf:ref}`cor-index-homotopy` and {prf:ref}`cor-compact-perturbation` as stated,
+and {prf:ref}`prop-identity-minus-compact-index` for $\lambda=1$; Mathlib proves
+only that the Fredholm property survives perturbations of finite rank. Two links, to Tau
+Ceti and to Mathlib, together cover {prf:ref}`prop-fredholm-closed-range`. The
+algebraic index identity in
+{prf:ref}`thm-index-product` is also linked to `LinearMap.index_comp` in
+`Mathlib/Algebra/Module/LinearMap/Index.lean` (by Oliver Nash), whose hypotheses
+are finite-dimensional kernels and cokernels.

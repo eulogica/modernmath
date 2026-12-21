@@ -8,7 +8,7 @@ $\lambda\neq0$, the equation $\lambda x-Kx=y$ has a unique solution for every $y
 soon as the homogeneous equation $\lambda x-Kx=0$ has only the solution $x=0$, as for a
 square matrix. A diagonal operator $(x_n)\mapsto(d_nx_n)$ on $\ell^p$ with $d_n\to0$ is
 compact, and its non-zero eigenvalues are the non-zero $d_n$
-(Example 5.1.3 of {cite}`Davidson2025`; Section 6.3, Remark 7 of {cite}`Brezis2011`).
+(Examples 4.3.9 and 5.1.3 of {cite}`Davidson2025`; Section 6.3, Remark 7 of {cite}`Brezis2011`).
 
 This entry contains the ideal property of the compact operators
 ({prf:ref}`prop-compact-operator-ideal`), the characterisation of the
@@ -98,7 +98,7 @@ contradiction (proof of Lemma 5.2.2 of {cite}`Davidson2025`).
 
 Let $X$ be a Banach space, $K\in B(X)$ compact and $\lambda\neq0$. Then
 $\ker(\lambda I-K)$ is finite-dimensional, and the range of $\lambda I-K$ is closed and
-has finite codimension (Theorem 5.2.3 of {cite}`Davidson2025`; Theorem 6.6(a) and (b) of {cite}`Brezis2011`).
+has finite codimension (Theorem 5.2.3 of {cite}`Davidson2025`; Theorems 6.4 and 6.6(a), (b) of {cite}`Brezis2011`).
 :::
 
 :::{prf:proof}
@@ -211,19 +211,26 @@ is absurd. The subspaces $V_n=\operatorname{span}\{e_1,\dots,e_n\}$ are closed
 ({prf:ref}`thm-finite-dimensional-norms`), $V_0=\{0\}\subsetneq V_1\subsetneq\cdots$,
 and $(\lambda_nI-K)V_n\subseteq V_{n-1}$. {prf:ref}`lem-key-lemma` gives
 $\lambda_n\to0$, which contradicts $|\lambda_n|\geq r$. So each set
-$\{\lambda\in\sigma(K):|\lambda|\geq1/m\}$ is finite, and listing these sets for
-$m=1,2,\dots$ in turn enumerates $\sigma(K)\setminus\{0\}$ as a finite set or a sequence
-tending to $0$ (proof of Theorem 6.8 and of Lemma 6.2 of {cite}`Brezis2011`; proof of Theorem 5.2.7 of {cite}`Davidson2025`).
+$F_m=\{\lambda\in\sigma(K):|\lambda|\geq1/m\}$ is finite, and
+$\sigma(K)\setminus\{0\}=\bigcup_{m\geq1}F_m$. If this union is infinite, enumerate it
+without repetitions as $(\mu_n)$. For every $\varepsilon>0$, only finitely many of the
+$\mu_n$ have modulus at least $\varepsilon$, so $\mu_n\to0$ (proof of Theorem 6.8 and of Lemma 6.2 of {cite}`Brezis2011`; proof of Theorem 5.2.7 of {cite}`Davidson2025`).
 :::
 
 % formalisation-note
 
-The statements of this entry are formalised in Mathlib, in the files
+The formalisation links in this entry point to the Mathlib files
 `Basic.lean` (by Anatole Dedecker), `FiniteDimension.lean` (by Anatole
 Dedecker, Bhavik Mehta and Thomas Browning) and `FredholmAlternative.lean` (by
-Bhavik Mehta) of the directory `Mathlib/Analysis/Normed/Operator/Compact`. Not in
-Mathlib are the key lemma ({prf:ref}`lem-key-lemma`), {prf:ref}`thm-riesz-compact`,
-{prf:ref}`prop-fredholm-alternative-converse`, and the first and third parts of
-{prf:ref}`thm-compact-operator-spectrum`. Mathlib proves the Fredholm alternative over
-every complete non-trivially normed field, by an argument of Tao that does not go
-through {prf:ref}`thm-riesz-compact`.
+Bhavik Mehta) of the directory `Mathlib/Analysis/Normed/Operator/Compact`, and to
+the files `RieszTheory.lean` and `Spectrum.lean` (by the Tau Ceti
+contributors) of the directory `TauCeti/Analysis/Normed/Operator/Compact` of Tau
+Ceti. Tau Ceti proves {prf:ref}`thm-riesz-compact` for $\lambda=1$, the first and
+third parts of {prf:ref}`thm-compact-operator-spectrum`, and the case of the key lemma
+({prf:ref}`lem-key-lemma`) in which the scalars are bounded away from $0$, where it says
+that no such chain of subspaces exists. The links do not cover
+{prf:ref}`prop-fredholm-alternative-converse`.
+Mathlib proves the Fredholm alternative for complete normed spaces over every
+non-trivially normed field, without requiring the field itself to be complete.
+Its source credits an argument of Tao that does not go through
+{prf:ref}`thm-riesz-compact`.
