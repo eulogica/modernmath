@@ -41,6 +41,7 @@ every tool reads; in the LaTeX document and in the code of the tools an area is 
 | 30-XX Functions of a complex variable | `30-complex-variable` | `I` |
 | 37-XX Dynamical systems and ergodic theory | `37-dynamical-systems` | `G` |
 | 46-XX Functional analysis | `46-functional-analysis` | `H` |
+| 47-XX Operator theory | `47-operator-theory` | `K` |
 | 54-XX General topology | `54-general-topology` | `J` |
 
 The areas replaced, on 2 December 2026, the nine parts into which the former wikis
@@ -78,7 +79,8 @@ has no strand yet, add one, in order. If its area has no folder yet, add the are
 its folders, `part.tex`, an introduction in both versions (as the other areas'
 introductions: what its entries treat, the entries by sub-area, its relations to
 other areas and its conventions), a line in
-`layout.PARTS` with the next free tag block, and its `\input` line in
+`layout.PARTS` with an unused two-character tag block under Z (currently ZJ-ZZ;
+check the existing registrations before choosing), and its `\input` line in
 `latex/modernmath.tex` and its `toc` entry in `myst/myst.yml`, both in the order of
 MSC2020. Add the entry's line to `msc/entries.tsv`. `python3 msc/tools/msc.py
 check` fails when an entry is not in the area and sub-area of its primary code.
@@ -227,8 +229,11 @@ areas (`% areas-of-modernmath` in `myst/index.md`), and an entry's page is the e
 itself: the build writes its place in the tree on both sites, so do not write it in
 the sources. Every entry opens for a reader who comes from a search: the path in
 the tree is a compact breadcrumb (the build writes it on the LaTeX site; the theme of
-the MyST site has its own), and the build puts the dependency graph and the codes
-after the opening of the entry. The opening, everything before the first
+the MyST site has its own), and right under the title the build puts a folded
+dropdown, "MSC2020 codes and dependency graph": the entry's primary and secondary codes,
+its dependency graph, and links to its place in the dependency graph of its area and in
+the atlas (`entry_info_markdown` and `entry_info_html` in `msc/tools/pages.py`). The
+opening, everything before the first
 statement, is written in both sources. The best ones have a brief definition, one
 concrete example, the list "This entry contains" with a reference to each statement and
 what it says (in a long entry, a reference to each subsection instead of its
@@ -346,8 +351,11 @@ way upstream").
   (add with `\newtheorem` if needed), `remark`, `example`, `proof`.
 * **Permanent tags** (`latex/tags`). Each label gets a four-character tag such
   as `000I`, assigned automatically by `latex/tools/tags.py assign` (run by
-  `build.sh`). The first character of a new tag is the block of the label's area
-  (`H…` for Functional analysis); tags assigned before 2 December 2026 begin with
+  `build.sh`). A new tag begins with the block of the label's area
+  (`H…` for Functional analysis): one character, or two under Z (`Z0…` to `ZZ…`,
+  1,296 tags each), the blocks of `layout.PARTS`; an area whose block is full gets a
+  second one there, and `tags.py check` fails on a block that is malformed or given to
+  two areas; tags assigned before 2 December 2026 begin with
   the block of the former part (`2…` for Polish groups) and keep it when their
   item moves. Topological dynamics keeps its tags from before the merge, and
   `legacy/<part>.tsv` records the old tags of the other former wikis. The file is **append-only**: never edit, reorder, reuse or
@@ -447,7 +455,11 @@ way upstream").
     names start with a digit (the `pattern:` lines of `toc:` in `myst.yml`, and a
     `:glob:` toctree in each area's `index.md`), so a new entry needs no change
     there; at build time `myst/tools/site_map.py` replaces the patterns by the
-    entries grouped by sub-area, in the order of `part.tex`. mystmd warns about the toctree directives; that warning is expected
+    menu of the site, the tree of ModernMath below each area: its sub-areas (the strands
+    of `part.tex`), under each sub-area every subject of MSC2020 in it, and under each
+    subject the entries whose primary code it is (`msc/entries.tsv`), in the order of
+    `part.tex`; a subject that holds no entry links to its page at /msc/<code>/
+    (`menu()`, tested in `latex/tools/tests/test_menu.py`). mystmd warns about the toctree directives; that warning is expected
     while both engines are used.
 
 ## Figures (both versions)
@@ -592,7 +604,7 @@ way upstream").
   links implied by others removed; the same step zips the Obsidian vaults of
   `tools/obsidian/make_vaults.py` for download. At build time, too, the link to the
   graph goes under the title of each area's introduction, and the graph of each entry
-  is folded after its opening, in both versions; the links block of each
+  is folded under its title, with its codes, in both versions; the links block of each
   statement links to its place in the graph (`#s=<label>`), and the menus of both
   sites link to `/depgraph/`. Nothing in them is edited by hand.
 * The atlas (`/atlas/`) is written by `latex/tools/atlas.py` from the same data: the
