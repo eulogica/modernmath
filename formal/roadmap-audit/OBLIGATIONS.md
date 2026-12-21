@@ -95,8 +95,8 @@ inventory, `formal/data/tauceti.json` (this item first called the folder
 `formal/inventories/`), recorded no axioms for its declarations, then 62 and now 81, and the
 exporter took a missing record for an empty one. They now have a Lean shard,
 `formal/data/tauceti-lean.json`, written as `mathlib-lean.json` is: signature, axioms
-(`#print axioms`) and dependencies, read with Lean 4.37.0-rc1 at ModernMath's pin `860c6c9`
-by `formal/lean/Extract.lean` through `formal/tools/lean_data.py input tauceti` and
+(`#print axioms`) and dependencies, read with Lean 4.37.0-rc1 at Tau Ceti `860c6c9`, and again
+at the new pin `f98bd9c3c` (C2) with the same result, by `formal/lean/Extract.lean` through `formal/tools/lean_data.py input tauceti` and
 `output tauceti` ([TAUCETI-PIN.md](TAUCETI-PIN.md)). Lean found all 81. 74 rest on `propext`,
 `Classical.choice` and `Quot.sound`, one on `propext` and `Quot.sound`, one on `Quot.sound`
 and five on none; none on `sorryAx` or another axiom. The exporter now applies one rule to
@@ -114,21 +114,29 @@ Tau Ceti shard. It must be written again by hand (formal/README.md, "Mathlib fir
 Tau Ceti") when the links to Tau Ceti or its pin change; until then a new covering link to
 Tau Ceti is not accepted as a supplier.
 
-**C2. Pin difference (checked on 21 December 2026; the choice of pin is open).** ModernMath
-pins Tau Ceti `860c6c9a179f1e0b50ebf0c325d8c7ae5242a0f1`. TauCetiRoadmap `a47988c` builds
-against Tau Ceti `f98bd9c3c208db35fc8f57a4d28b8c152fb83008` (its `lake-manifest.json`; this
-item first quoted it as `f98bd9c208db…`, without the `3c`, which names no commit). The
-Mathlib pins agree (`9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52`), as do the Lean toolchains
-and all the other packages. `860c6c9` is an ancestor of `f98bd9c3c`, 1,290 commits earlier.
-All 81 Tau Ceti declarations of the inventory were read with Lean at both commits: each
-exists at `f98bd9c3c` with the same kind, printed signature and type, and the same proof or
-body and axioms; `formal/tools/locate.py` finds the same code for each, and only
-`TauCeti.RelationalConfiguration.instMulActionPerm` moves, from line 422 to line 430
-([TAUCETI-PIN.md](TAUCETI-PIN.md), with the table). So the links hold at either commit.
-`--tauceti-roadmap` still prints the difference as a note. *To close:* move ModernMath's pin
-to `f98bd9c3c` (`formal/sources.yaml`, `formal/lean/lakefile.toml`, then
-`formal/tools/locate.py` and the Tau Ceti Lean data, formal/README.md), or keep `860c6c9`
-and record that decision here. This is the maintainers' decision.
+**C2. Pin difference (closed on 21 December 2026).** ModernMath pinned Tau Ceti
+`860c6c9a179f1e0b50ebf0c325d8c7ae5242a0f1`. TauCetiRoadmap `a47988c` builds against Tau Ceti
+`f98bd9c3c208db35fc8f57a4d28b8c152fb83008` (its `lake-manifest.json`; this item first quoted
+it as `f98bd9c208db…`, without the `3c`, which names no commit), and so does the head of its
+`main` on 21 December 2026, `c1c913c`. The Mathlib pins agree
+(`9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52`), as do the Lean toolchains and all the other
+packages. `860c6c9` is an ancestor of `f98bd9c3c`, 1,290 commits earlier. All 81 Tau Ceti
+declarations of the inventory were read with Lean at both commits: each exists at
+`f98bd9c3c` with the same kind, printed signature and type, and the same proof or body and
+axioms; `formal/tools/locate.py` finds the same code for each, and only
+`TauCeti.RelationalConfiguration.instMulActionPerm` moves, from line 422 to line 430. The
+files of ModernMath's own Lean code that import Tau Ceti compile against `f98bd9c3c`
+([TAUCETI-PIN.md](TAUCETI-PIN.md), with the table). On the maintainer's decision ModernMath
+now pins Tau Ceti `f98bd9c3c` (`formal/sources.yaml`, `formal/lean/lakefile.toml`).
+`locate.py` and the Tau Ceti Lean data were run again at it: the inventory changes only in
+its commit and the lines of `instMulActionPerm`, `tauceti-lean.json` only in its commit. The
+link of `def:logic-action`, which names `instMulActionPerm`, was read again against the
+definition and its check date updated; the ledger and `formal/lean/formalization.yaml` were
+rewritten. With equal pins `--tauceti-roadmap` prints no pin note. *Not done:* ModernMath's
+whole Lean library (`formal/lean`) was not built and `lake comparator` was not run at the
+new pin here. `.github/workflows/certify.yml` does both (`lake build ModernMath`, then
+`lake comparator`) on a pull request or a push to `main` that changes `formal/lean/`, as
+this change does.
 
 **C3. Matches are reviewed metadata.** A `same`, `general` or `definition` link is checked
 for consistency: a covering match, a valid past date, every declaration present in the
@@ -161,8 +169,8 @@ exported signature file is not a formalisation.
 
 **D2. Compilation.** Four files were compiled with `lake env lean`: the 2 above and the
 stubs of PolishGroupActions and DynamicalLengthCartanPairs. The toolchain was Lean
-4.37.0-rc1 with Mathlib `9a422c5` and Tau Ceti `860c6c9`, ModernMath's pins, not Tau Ceti
-`f98bd9c` (C2). All four exit 0 with no errors. The only warnings are
+4.37.0-rc1 with Mathlib `9a422c5` and Tau Ceti `860c6c9`, ModernMath's pins at the time, not
+Tau Ceti `f98bd9c3c`, its pin since (C2). All four exit 0 with no errors. The only warnings are
 "declaration uses `sorry`": 13 in `BairePrinciples`, one per theorem, and 1 in
 `BorelReducibility`. The stubs give none. Compiling shows that the signatures elaborate.
 It says nothing about whether they state the ModernMath results, and nothing is proved.

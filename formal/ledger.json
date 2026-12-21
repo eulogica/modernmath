@@ -44996,7 +44996,7 @@
   "source": "tauceti",
   "file": "TauCeti/ModelTheory/RelationalConfiguration/Basic.lean",
   "kind": "instance",
-  "line": 422,
+  "line": 430,
   "labels": [
    "def:logic-action"
   ],

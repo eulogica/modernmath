@@ -283,5 +283,5 @@ related_formalizations:
   revision: 9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52
 - id: https://github.com/TauCetiProject/TauCeti
   relationship: builds-on
-  note: Tau Ceti, imported at commit 860c6c9a179f1e0b50ebf0c325d8c7ae5242a0f1
-  revision: 860c6c9a179f1e0b50ebf0c325d8c7ae5242a0f1
+  note: Tau Ceti, imported at commit f98bd9c3c208db35fc8f57a4d28b8c152fb83008
+  revision: f98bd9c3c208db35fc8f57a4d28b8c152fb83008

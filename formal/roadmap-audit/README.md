@@ -123,4 +123,5 @@ checks of the audit need the archive's scripts, whose commands its own README gi
 - the names already used in TauCetiRoadmap, such as CompactOperators and BanachAlgebras
   (B2);
 - the seven entries with no section (A1);
-- the Tau Ceti pin, `860c6c9` in ModernMath against `f98bd9c` in TauCetiRoadmap (C2).
+- the Tau Ceti pin, `860c6c9` in ModernMath against `f98bd9c3c` in TauCetiRoadmap (C2;
+  closed on 21 December 2026, when ModernMath's pin moved to `f98bd9c3c`).

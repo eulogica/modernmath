@@ -22,7 +22,7 @@ def:logic-action:
       relational language of any cardinality. A permutation σ acts by
       restriction along σ⁻¹, which is the logic action of the definition; the
       action is continuous, and its orbit equivalence relation is isomorphism.
-    checked: 2026-12-08
+    checked: 2026-12-21
 
 thm:logic-action-universal:
   - decl: TauCeti.RelationalConfiguration.exists_measurableEmbedding_universalCode

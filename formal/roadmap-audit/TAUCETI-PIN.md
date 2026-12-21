@@ -1,14 +1,14 @@
 # The Tau Ceti pin and the axioms of the Tau Ceti declarations (21 December 2026)
 
-This closes item C1 of [OBLIGATIONS.md](OBLIGATIONS.md) and settles the question of item C2:
-whether the Tau Ceti declarations that ModernMath links to exist unchanged at the commit of
+This closes items C1 and C2 of [OBLIGATIONS.md](OBLIGATIONS.md). C2 asked whether the Tau Ceti declarations that ModernMath links to exist unchanged at the commit of
 Tau Ceti that TauCetiRoadmap builds against. Nothing here was committed to Tau Ceti or
 TauCetiRoadmap; their checkouts and the Lean workspace were outside the repository.
 
 ## The commits
 
-- ModernMath pins Tau Ceti `860c6c9a179f1e0b50ebf0c325d8c7ae5242a0f1` (6 December 2026,
-  `formal/sources.yaml`, `formal/lean/lakefile.toml`).
+- ModernMath pinned Tau Ceti `860c6c9a179f1e0b50ebf0c325d8c7ae5242a0f1` (6 December 2026,
+  `formal/sources.yaml`, `formal/lean/lakefile.toml`). It now pins `f98bd9c3c` ("The move",
+  below).
 - TauCetiRoadmap `a47988c64e2efa5c54aed2e25890d6d3f5cb722a` builds against Tau Ceti
   `f98bd9c3c208db35fc8f57a4d28b8c152fb83008` (7 December 2026), the `rev` of `TauCeti` in its
   `lake-manifest.json`. The audit quoted it as `f98bd9c208db35fc8f57a4d28b8c152fb83008`,
@@ -45,7 +45,8 @@ The declarations are the 81 of `formal/data/tauceti.json`, every Tau Ceti declar
    own tools at ModernMath's pin, `860c6c9`: `formal/tools/lean_data.py input tauceti`, then
    `lake env lean ExtractTauCeti.lean` against the Tau Ceti checkout at `860c6c9` (whose
    Mathlib is the one `formal/lean/lakefile.toml` requires), then `lean_data.py output tauceti`. Its
-   fields agree, declaration by declaration, with the copy's at `860c6c9`.
+   fields agree, declaration by declaration, with the copy's at `860c6c9`. It was written again
+   the same way at `f98bd9c3c` when the pin moved ("The move").
 
 ## Results
 
@@ -68,6 +69,36 @@ of `formal/lean/ModernMath` imports no Tau Ceti module.
 
 On 21 December 2026 the head of TauCetiRoadmap's `main`, `c1c913c51960aebfbfa449f401a95ca708952f2b`,
 still pins Tau Ceti `f98bd9c3c` and Mathlib `9a422c5`.
+
+## The move
+
+On the maintainer's decision, on 21 December 2026 ModernMath's Tau Ceti pin moved to
+`f98bd9c3c208db35fc8f57a4d28b8c152fb83008`: the `commit`, `date` and `licence_url` of `tauceti`
+in `formal/sources.yaml` (the `LICENSE` file is the same at both commits) and the `rev` of
+`TauCeti` in `formal/lean/lakefile.toml`. Then, as `formal/README.md` prescribes:
+
+- `formal/tools/locate.py`, on the Tau Ceti checkout at `f98bd9c3c`, rewrote
+  `formal/data/tauceti.json`. It changed only in its commit and in the lines of
+  `TauCeti.RelationalConfiguration.instMulActionPerm` (421–426 to 429–434), and is
+  byte-identical to the scratch copy's run of step 1.
+- `lean_data.py input tauceti`, `lake env lean ExtractTauCeti.lean` against that checkout and
+  `lean_data.py output tauceti` rewrote `formal/data/tauceti-lean.json`. Lean read all 81; the
+  file changed only in its commit.
+- The link of `def:logic-action`, the one link that names `instMulActionPerm`, was read again
+  at `f98bd9c3c` against the definition in the entry (the action `σ • c = c.restrict σ⁻¹`,
+  `perm_smul_def`, is the logic action of the definition), and its `checked` date set to
+  21 December 2026.
+- `formal/tools/ledger.py` rewrote `formal/LEDGER.md` and `formal/ledger.json` (the line of
+  `instMulActionPerm`), and `formal/tools/formalization_yaml.py` rewrote
+  `formal/lean/formalization.yaml` (the Tau Ceti revision).
+
+With TauCetiRoadmap's manifest at `a47988c`, `roadmap.py`'s `tauceti_ids` now finds no pin of
+TauCetiRoadmap that differs from ModernMath's, so `--tauceti-roadmap` prints no pin note.
+Not done here: a build of the whole of `formal/lean` and `lake comparator` at the new pin.
+`.github/workflows/certify.yml` runs both on a pull request or a push to `main` that changes
+`formal/lean/`. The certificates are not made stale by the move: they record the Mathlib
+commit and the text of ModernMath's own Lean files, not the Tau Ceti commit
+(`formal/tools/formal.py`, `read_certificates`).
 
 What this does not show: that each declaration states the ModernMath statement it is linked
 to (C3); anything about the Tau Ceti declarations that ModernMath does not link to, or about
