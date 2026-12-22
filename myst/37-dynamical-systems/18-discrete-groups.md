@@ -25,7 +25,10 @@ continuous, so $\mathrm{RUC}_b(G)=\ell^\infty(G)$, and $S(G)$ is the
 Stone–Čech compactification $\beta G$.
 :::
 
-:::{prf:proposition}
+For groups, Balcar and Franek credit the next result to Ellis
+(p. 1698 of {cite}`BalcarFranek1997`); they prove it for every discrete semigroup.
+
+:::{prf:proposition} Theorem 3.3 of {cite}`BalcarFranek1997`
 :label: prop-extremely-disconnected
 
 If $G$ is discrete, then $M(G)$ is extremely disconnected: the closure of
@@ -63,7 +66,7 @@ Boolean algebra with all its automorphisms is a minimal system
 {cite}`BalcarBlaszczyk1990`.
 :::
 
-:::{prf:corollary}
+:::{prf:corollary} Balcar–Błaszczyk; Theorem 6.6(2) of {cite}`BalcarFranek1997`
 :label: cor-discrete-cohen
 
 Let $G$ be a countably infinite discrete group. Then $M(G)$ is homeomorphic to
