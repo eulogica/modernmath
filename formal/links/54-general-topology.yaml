@@ -2521,3 +2521,291 @@ thm:compact-countably-compact:
       space is hereditarily Lindelöf and first countable, so (3) follows from the
       last two.
     checked: 2026-12-22
+
+# Locally compact, sigma-compact, paracompact and compactly generated spaces.
+
+def:locally-compact-space:
+  - decl: [WeaklyLocallyCompactSpace, LocallyCompactSpace, compact_basis_nhds, LocallyCompactSpace.of_hasBasis]
+    match: definition
+    note: >-
+      The first two declarations are the two notions. The last two say that a space
+      is locally compact if and only if every point has a fundamental system of
+      compact neighbourhoods.
+    checked: 2026-12-22
+
+prop:locally-compact-r1:
+  - decl: [isCompact_isClosed_basis_nhds, IsCompact.isCompact_isClosed_basis_nhds, exists_mem_nhds_isCompact_isClosed, WeaklyLocallyCompactSpace.locallyCompactSpace]
+    match: same
+    note: >-
+      The declarations are item (2), for an R1Space. That such a space is regular, and
+      item (1), are instances of Mathlib without a name, in the files
+      Topology/Separation/Regular.lean and Topology/Compactness/LocallyCompact.lean.
+    checked: 2026-12-22
+
+prop:compact-neighbourhoods:
+  - decl: [exists_compact_superset, exists_compact_between, exists_compact_closed_between, exists_open_between_and_isCompact_closure, exists_isOpen_superset_and_isCompact_closure]
+    match: same
+    note: >-
+      The first two declarations are items (1) and (2). The next two are item (3), for a
+      locally compact regular space; a weakly locally compact R₁ space is such a space by
+      Proposition~\ref{prop:locally-compact-r1}. The last one is item (3) for U = X.
+    checked: 2026-12-22
+
+prop:locally-compact-constructions:
+  - decl: [Topology.IsInducing.locallyCompactSpace, IsLocallyClosed.locallyCompactSpace, IsClosed.locallyCompactSpace, IsOpen.locallyCompactSpace, IsClosed.weaklyLocallyCompactSpace, Pi.locallyCompactSpace_of_finite, Pi.locallyCompactSpace, IsOpenQuotientMap.locallyCompactSpace, IsOpenQuotientMap.weaklyLocallyCompactSpace]
+    match: same
+    note: >-
+      The first four declarations are item (1), the fifth is item (2), the next two are
+      item (3) and the last two are item (4). That a finite product of weakly locally
+      compact spaces is weakly locally compact is an instance of Mathlib without a name.
+    checked: 2026-12-22
+
+prop:locally-compact-subspaces:
+  - decl: IsLocallyClosed.locallyCompactSpace
+    match: partial
+    note: >-
+      The declaration is the converse: a locally closed subspace of a locally compact
+      space is locally compact. Mathlib does not state that a locally compact subspace of
+      a Hausdorff space is locally closed.
+    checked: 2026-12-22
+
+def:function-support:
+  - decl: [mulTSupport, HasCompactMulSupport]
+    match: definition
+    note: >-
+      Mathlib derives the additive versions tsupport and HasCompactSupport, which are the
+      notions here, from these multiplicative ones, with zero in the place of one and for
+      functions with values in any type with a zero element. The set of the points at which f
+      is not zero is Function.support f.
+    checked: 2026-12-22
+
+thm:urysohn-locally-compact:
+  - decl: [exists_continuousMap_one_of_isCompact_subset_isOpen, exists_continuous_one_zero_of_isCompact, exists_continuous_one_zero_of_isCompact_of_isGδ]
+    match: same
+    note: >-
+      The first declaration is item (1), with the open set V = X ∖ F, for a locally
+      compact R₁ space, which is regular by Proposition~\ref{prop:locally-compact-r1}. The
+      second one is item (1) without the assertion on the support, and the third one is
+      item (2). Item (3) is item (1) for K = {x}.
+    checked: 2026-12-22
+
+thm:shrinking-locally-compact:
+  - decl: exists_subset_iUnion_closure_subset_t2space
+    match: general
+    note: >-
+      Mathlib states this for a family (Uᵢ) such that every point of K belongs to only
+      finitely many Uᵢ; every finite family has this property.
+    checked: 2026-12-22
+
+def:sigma-compact:
+  - decl: [IsSigmaCompact, SigmaCompactSpace, SigmaCompactSpace_iff_exists_compact_covering]
+    match: definition
+    checked: 2026-12-22
+
+prop:sigma-compact-sets:
+  - decl: [IsCompact.isSigmaCompact, isSigmaCompact_iUnion, IsSigmaCompact.of_isClosed_subset, IsClosed.sigmaCompactSpace, IsSigmaCompact.image_of_continuousOn, isSigmaCompact_iff_sigmaCompactSpace, Topology.IsInducing.isSigmaCompact_iff, IsSigmaCompact.isLindelof]
+    match: same
+    note: >-
+      The declarations are the items (1) to (5) in order; items (1), (2) and (4) have two
+      declarations each.
+    checked: 2026-12-22
+
+prop:sigma-compact-products:
+  - decl: [isSigmaCompact_iUnion_of_isCompact, compactCovering]
+    match: related
+    note: >-
+      Both assertions are instances of Mathlib without a name, in the file
+      Topology/Compactness/SigmaCompact.lean: a finite product and a countable sum of
+      σ-compact spaces are σ-compact spaces. Their proofs use compactCovering X, a chosen
+      increasing sequence of compact sets that covers X.
+    checked: 2026-12-22
+
+def:compact-exhaustion:
+  - decl: CompactExhaustion
+    match: definition
+    checked: 2026-12-22
+
+prop:compact-exhaustions:
+  - decl: [CompactExhaustion.subset_interior, CompactExhaustion.exists_mem_nhds, CompactExhaustion.exists_superset_of_isCompact]
+    match: same
+    note: >-
+      The three declarations are the three items.
+    checked: 2026-12-22
+
+thm:locally-compact-sigma-compact:
+  - decl: [CompactExhaustion.choice, CompactExhaustion.iUnion_eq, sigmaCompactSpace_of_locallyCompact_secondCountable]
+    match: same
+    note: >-
+      The first declaration is an exhaustion of a weakly locally compact σ-compact space,
+      whose existence is item (1). The second one gives the converse, because the sets of an
+      exhaustion are compact and cover the space. The third one is item (2).
+    checked: 2026-12-22
+
+prop:locally-compact-lindelof:
+  - decl: [IsSigmaCompact.isLindelof, LindelofSpace.elim_nhds_subcover, SigmaCompactSpace.of_countable]
+    match: same
+    note: >-
+      The first declaration is one half. For the other half, the second one gives countably
+      many of the compact neighbourhoods of the points that cover X, and the third one says
+      that a space covered by countably many compact sets is σ-compact.
+    checked: 2026-12-22
+
+def:locally-finite-family:
+  - decl: LocallyFinite
+    match: definition
+    checked: 2026-12-22
+
+prop:locally-finite-families:
+  - decl: [LocallyFinite.point_finite, locallyFinite_of_finite, LocallyFinite.subset, LocallyFinite.comp_injective, LocallyFinite.closure, LocallyFinite.closure_iUnion, LocallyFinite.isClosed_iUnion, LocallyFinite.preimage_continuous, LocallyFinite.prod_right, LocallyFinite.prod_left]
+    match: same
+    note: >-
+      The first two declarations are item (1), the next two are item (2), the next three are
+      item (3) and the last three are item (4).
+    checked: 2026-12-22
+
+prop:locally-finite-pasting:
+  - decl: [LocallyFinite.continuousOn_iUnion, LocallyFinite.continuous]
+    match: same
+    checked: 2026-12-22
+
+prop:locally-finite-compact:
+  - decl: [LocallyFinite.finite_nonempty_inter_compact, LocallyFinite.finite_nonempty_of_compact, LocallyFinite.countable_univ]
+    match: partial
+    note: >-
+      The first two declarations are item (1). The third one is item (2) for σ-compact
+      spaces, for a family of nonempty sets; Mathlib does not state it for Lindelöf spaces.
+    checked: 2026-12-22
+
+def:paracompact-space:
+  - decl: ParacompactSpace
+    match: definition
+    note: >-
+      Mathlib takes the index sets I and J in the universe of X. By
+      Proposition~\ref{prop:paracompact-refinements} this is no restriction.
+    checked: 2026-12-22
+
+prop:paracompact-refinements:
+  - decl: [precise_refinement_set, precise_refinement]
+    match: same
+    note: >-
+      The second declaration is the case F = X.
+    checked: 2026-12-22
+
+prop:paracompact-permanence:
+  - decl: [paracompact_of_compact, Topology.IsClosedEmbedding.paracompactSpace, Homeomorph.paracompactSpace_iff]
+    match: same
+    note: >-
+      The declarations are the items (1) and (2). Item (3) is an instance of Mathlib without a
+      name, in the file Topology/Compactness/Paracompact.lean, for the product in either order.
+    checked: 2026-12-22
+
+thm:paracompact-normal:
+  - decl: NormalSpace.of_paracompactSpace_r1Space
+    match: same
+    checked: 2026-12-22
+
+thm:locally-compact-paracompact:
+  - decl: [refinement_of_locallyCompact_sigmaCompact_of_nhds_basis_set, refinement_of_locallyCompact_sigmaCompact_of_nhds_basis, paracompact_of_locallyCompact_sigmaCompact]
+    match: same
+    note: >-
+      The first declaration is item (1), with the second one for F = X, and the third one is
+      item (2). The assertion on second countable spaces is item (2) together with
+      Theorem~\ref{thm:locally-compact-sigma-compact}.
+    checked: 2026-12-22
+
+def:partition-of-unity:
+  - decl: [PartitionOfUnity, PartitionOfUnity.IsSubordinate]
+    match: definition
+    checked: 2026-12-22
+
+prop:partition-of-unity-sums:
+  - decl: [continuous_finprod, PartitionOfUnity.continuous_finsum_smul, PartitionOfUnity.IsSubordinate.continuous_finsum_smul]
+    match: general
+    note: >-
+      The first declaration, or rather its additive version continuous_finsum, which Mathlib
+      derives from it, is item (1) for functions with values in a commutative topological
+      monoid. The other two are item (2), for functions hᵢ with values in a real
+      topological vector space.
+    checked: 2026-12-22
+
+thm:partition-of-unity-normal:
+  - decl: [PartitionOfUnity.exists_isSubordinate_of_locallyFinite, PartitionOfUnity.exists_isSubordinate]
+    match: same
+    note: >-
+      The two declarations are the two items. Mathlib first constructs functions with values
+      in [0,1] such that near every point of F one of them is equal to 1 (BumpCovering), and
+      obtains the partition of unity from them by products instead of a quotient.
+    checked: 2026-12-22
+
+thm:partition-of-unity-locally-compact:
+  - decl: [PartitionOfUnity.exists_isSubordinate_of_locallyFinite_t2space, exists_continuous_sum_one_of_isOpen_isCompact]
+    match: same
+    note: >-
+      The second declaration is the statement for finitely many open sets.
+    checked: 2026-12-22
+
+def:compactly-coherent-space:
+  - decl: CompactlyCoherentSpace
+    match: definition
+    checked: 2026-12-22
+
+prop:compactly-coherent-criteria:
+  - decl: [CompactlyCoherentSpace.isClosed_iff, CompactlyCoherentSpace.of_isClosed, Topology.IsCoherentWith.continuous_iff, CompactlyCoherentSpace.isOpen_iff_forall_compactSpace, CompactlyCoherentSpace.of_isOpen_forall_compactSpace]
+    match: same
+    note: >-
+      The first two declarations are the equivalence of (a) and (b), and the last two are the
+      equivalence of (a) and (d). The third one, for the set of the compact subsets, is that (a)
+      implies (c); the converse is (c) for the map from X to the compact coherentification of X.
+    checked: 2026-12-22
+
+thm:compactly-coherent-examples:
+  - decl: [CompactlyCoherentSpace.of_weaklyLocallyCompactSpace, CompactlyCoherentSpace.of_sequentialSpace]
+    match: same
+    checked: 2026-12-22
+
+def:compactly-generated-space:
+  - decl: [CompactlyGeneratedSpace, UCompactlyGeneratedSpace]
+    match: definition
+    note: >-
+      The first declaration takes the compact Hausdorff spaces in the universe of X; the second
+      one, for the use in categories, takes them in a given universe.
+    checked: 2026-12-22
+
+prop:compactly-generated-criteria:
+  - decl: [compactlyGeneratedSpace_of_isOpen, CompactlyGeneratedSpace.isOpen', compactlyGeneratedSpace_of_isClosed, CompactlyGeneratedSpace.isClosed', continuous_from_compactlyGeneratedSpace, compactlyGeneratedSpace_of_continuous_maps, to_compactlyCoherentSpace, of_compactlyCoherentSpace_of_t2]
+    match: same
+    note: >-
+      The first six declarations are item (1) and the last two are item (2); in Mathlib the last
+      but one is stated for Hausdorff spaces, and it follows for all spaces from
+      CompactlyGeneratedSpace.isOpen' and CompactlyCoherentSpace.of_isOpen_forall_compactSpace.
+      Item (3) is given by instances of Mathlib without a name, in the file
+      Topology/Compactness/CompactlyGeneratedSpace.lean.
+    checked: 2026-12-22
+
+prop:compactly-generated-quotients:
+  - decl: compactlyGeneratedSpace_of_coinduced
+    match: same
+    note: >-
+      The declaration is item (1). Item (2) is an instance of Mathlib without a name.
+    checked: 2026-12-22
+
+thm:proper-maps-compact-sets:
+  - decl: isProperMap_iff_isCompact_preimage
+    match: same
+    checked: 2026-12-22
+
+def:compact-coherentification:
+  - decl: [CompactCoherentification, CompactCoherentification.isOpen_iff]
+    match: definition
+    note: >-
+      The first declaration is a second name for the set X, which carries the new topology; the
+      second one says which sets are open.
+    checked: 2026-12-22
+
+prop:compact-coherentification:
+  - decl: [CompactCoherentification.continuous_mk_symm, CompactCoherentification.isCompact_iff, CompactCoherentification.continuousOn_isCompact_mk, CompactCoherentification.instCompactlyCoherentSpace, CompactCoherentification.homeo, CompactCoherentification.t2space, CompactCoherentification.continuous_dom_iff, CompactCoherentification.continuous_map_of_continuousOn, CompactCoherentification.continuous_map_of_continuous]
+    match: same
+    note: >-
+      The first three declarations are item (1), the next three are item (2) and the last three
+      are item (3).
+    checked: 2026-12-22

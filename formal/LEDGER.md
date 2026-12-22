@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 22 | 22 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 4197 | 81 | 0 | 4278 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 4306 | 81 | 0 | 4387 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -416,8 +416,35 @@ group.
 | `ClusterPt.exists_seq_tendsto` | Mathlib | theorem | `Mathlib/Topology/Bases.lean`, line 751 | `thm:cluster-point-subsequence` | Mathlib |  |
 | `ClusterPt.mono` | Mathlib | theorem | `Mathlib/Topology/ClusterPt.lean`, line 113 | `prop:cluster-points` | Mathlib |  |
 | `ClusterPt.of_le_nhds` | Mathlib | theorem | `Mathlib/Topology/ClusterPt.lean`, line 103 | `prop:cluster-points` | Mathlib |  |
+| `CompactCoherentification` | Mathlib | def | `Mathlib/Topology/Compactness/CompactlyCoherentSpace.lean`, line 123 | `def:compact-coherentification` | Mathlib |  |
+| `CompactCoherentification.continuousOn_isCompact_mk` | Mathlib | lemma | `Mathlib/Topology/Compactness/CompactlyCoherentSpace.lean`, line 188 | `prop:compact-coherentification` | Mathlib |  |
+| `CompactCoherentification.continuous_dom_iff` | Mathlib | lemma | `Mathlib/Topology/Compactness/CompactlyCoherentSpace.lean`, line 167 | `prop:compact-coherentification` | Mathlib |  |
+| `CompactCoherentification.continuous_map_of_continuous` | Mathlib | lemma | `Mathlib/Topology/Compactness/CompactlyCoherentSpace.lean`, line 216 | `prop:compact-coherentification` | Mathlib |  |
+| `CompactCoherentification.continuous_map_of_continuousOn` | Mathlib | lemma | `Mathlib/Topology/Compactness/CompactlyCoherentSpace.lean`, line 210 | `prop:compact-coherentification` | Mathlib |  |
+| `CompactCoherentification.continuous_mk_symm` | Mathlib | lemma | `Mathlib/Topology/Compactness/CompactlyCoherentSpace.lean`, line 174 | `prop:compact-coherentification` | Mathlib |  |
+| `CompactCoherentification.homeo` | Mathlib | def | `Mathlib/Topology/Compactness/CompactlyCoherentSpace.lean`, line 254 | `prop:compact-coherentification` | Mathlib |  |
+| `CompactCoherentification.instCompactlyCoherentSpace` | Mathlib | instance | `Mathlib/Topology/Compactness/CompactlyCoherentSpace.lean`, line 247 | `prop:compact-coherentification` | Mathlib |  |
+| `CompactCoherentification.isCompact_iff` | Mathlib | lemma | `Mathlib/Topology/Compactness/CompactlyCoherentSpace.lean`, line 233 | `prop:compact-coherentification` | Mathlib |  |
+| `CompactCoherentification.isOpen_iff` | Mathlib | lemma | `Mathlib/Topology/Compactness/CompactlyCoherentSpace.lean`, line 156 | `def:compact-coherentification` | Mathlib |  |
+| `CompactCoherentification.t2space` | Mathlib | instance | `Mathlib/Topology/Compactness/CompactlyCoherentSpace.lean`, line 259 | `prop:compact-coherentification` | Mathlib |  |
+| `CompactExhaustion` | Mathlib | structure | `Mathlib/Topology/Compactness/SigmaCompact.lean`, line 323 | `def:compact-exhaustion` | Mathlib |  |
+| `CompactExhaustion.choice` | Mathlib | def | `Mathlib/Topology/Compactness/SigmaCompact.lean`, line 418 | `thm:locally-compact-sigma-compact` | Mathlib |  |
+| `CompactExhaustion.exists_mem_nhds` | Mathlib | theorem | `Mathlib/Topology/Compactness/SigmaCompact.lean`, line 371 | `prop:compact-exhaustions` | Mathlib |  |
+| `CompactExhaustion.exists_superset_of_isCompact` | Mathlib | theorem | `Mathlib/Topology/Compactness/SigmaCompact.lean`, line 376 | `prop:compact-exhaustions` | Mathlib |  |
+| `CompactExhaustion.iUnion_eq` | Mathlib | theorem | `Mathlib/Topology/Compactness/SigmaCompact.lean`, line 365 | `thm:locally-compact-sigma-compact` | Mathlib |  |
+| `CompactExhaustion.subset_interior` | Mathlib | theorem | `Mathlib/Topology/Compactness/SigmaCompact.lean`, line 362 | `prop:compact-exhaustions` | Mathlib |  |
 | `CompactSpace` | Mathlib | class | `Mathlib/Topology/Defs/Filter.lean`, line 301 | `def:compact-space` | Mathlib |  |
 | `CompactSpace.nonempty_sInter` | Mathlib | lemma | `Mathlib/Topology/Compactness/Compact.lean`, line 308 | `thm:compact-criteria` | Mathlib |  |
+| `CompactlyCoherentSpace` | Mathlib | class | `Mathlib/Topology/Compactness/CompactlyCoherentSpace.lean`, line 57 | `def:compactly-coherent-space` | Mathlib |  |
+| `CompactlyCoherentSpace.isClosed_iff` | Mathlib | lemma | `Mathlib/Topology/Compactness/CompactlyCoherentSpace.lean`, line 75 | `prop:compactly-coherent-criteria` | Mathlib |  |
+| `CompactlyCoherentSpace.isOpen_iff_forall_compactSpace` | Mathlib | lemma | `Mathlib/Topology/Compactness/CompactlyCoherentSpace.lean`, line 101 | `prop:compactly-coherent-criteria` | Mathlib |  |
+| `CompactlyCoherentSpace.of_isClosed` | Mathlib | lemma | `Mathlib/Topology/Compactness/CompactlyCoherentSpace.lean`, line 87 | `prop:compactly-coherent-criteria` | Mathlib |  |
+| `CompactlyCoherentSpace.of_isOpen_forall_compactSpace` | Mathlib | lemma | `Mathlib/Topology/Compactness/CompactlyCoherentSpace.lean`, line 112 | `prop:compactly-coherent-criteria` | Mathlib |  |
+| `CompactlyCoherentSpace.of_sequentialSpace` | Mathlib | instance | `Mathlib/Topology/Compactness/CompactlyCoherentSpace.lean`, line 96 | `thm:compactly-coherent-examples` | Mathlib |  |
+| `CompactlyCoherentSpace.of_weaklyLocallyCompactSpace` | Mathlib | instance | `Mathlib/Topology/Compactness/CompactlyCoherentSpace.lean`, line 92 | `thm:compactly-coherent-examples` | Mathlib |  |
+| `CompactlyGeneratedSpace` | Mathlib | abbrev | `Mathlib/Topology/Compactness/CompactlyGeneratedSpace.lean`, line 239 | `def:compactly-generated-space` | Mathlib |  |
+| `CompactlyGeneratedSpace.isClosed'` | Mathlib | theorem | `Mathlib/Topology/Compactness/CompactlyGeneratedSpace.lean`, line 271 | `prop:compactly-generated-criteria` | Mathlib |  |
+| `CompactlyGeneratedSpace.isOpen'` | Mathlib | theorem | `Mathlib/Topology/Compactness/CompactlyGeneratedSpace.lean`, line 294 | `prop:compactly-generated-criteria` | Mathlib |  |
 | `CompleteLattice` | Mathlib | class | `Mathlib/Order/CompleteLattice/Defs.lean`, line 142 | `def:lattice`, `def:transfinite-iteration` | Mathlib |  |
 | `CompletePseudometrizable.iInf` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Polish.lean`, line 104 | `lem:join-polish-topologies` | Mathlib |  |
 | `CompleteSpace` | Mathlib | class | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 369 | `def:banach-algebra` | Mathlib |  |
@@ -1384,6 +1411,7 @@ group.
 | `GroupTopology.coinduced_continuous` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/GroupTopology.lean`, line 193 | `prop:final-group-topology` | Mathlib |  |
 | `GroupTopology.toTopologicalSpace_sInf` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/GroupTopology.lean`, line 146 | `prop:final-group-topology` | Mathlib |  |
 | `HasCardinalLT.exists_regular_cardinal_forall` | Mathlib | lemma | `Mathlib/SetTheory/Cardinal/HasCardinalLT.lean`, line 218 | `thm:successor-cardinal-regular` | Mathlib |  |
+| `HasCompactMulSupport` | Mathlib | def | `Mathlib/Topology/Algebra/Support.lean`, line 215 | `def:function-support` | Mathlib |  |
 | `HasCompactSupport.eq_zero_or_locallyCompactSpace_of_group` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Pointwise.lean`, line 510 | `prop:one-compact-neighbourhood` | Mathlib |  |
 | `HasCountableSeparatingOn` | Mathlib | class | `Mathlib/Order/Filter/CountableSeparatingOn.lean`, line 87 | `def:countably-generated` | Mathlib |  |
 | `HasSeparatingCover` | Mathlib | def | `Mathlib/Topology/Separation/SeparatedNhds.lean`, line 57 | `lem:separating-sequences` | Mathlib |  |
@@ -1428,6 +1456,7 @@ group.
 | `Homeomorph.map_nhds_eq` | Mathlib | theorem | `Mathlib/Topology/Homeomorph/Defs.lean`, line 401 | `prop:homeomorphisms` | Mathlib |  |
 | `Homeomorph.mulLeft` | Mathlib | def | `Mathlib/Topology/Algebra/Group/Basic.lean`, line 54 | `prop:translations` | Mathlib |  |
 | `Homeomorph.mulRight` | Mathlib | def | `Mathlib/Topology/Algebra/Group/Basic.lean`, line 88 | `prop:translations` | Mathlib |  |
+| `Homeomorph.paracompactSpace_iff` | Mathlib | theorem | `Mathlib/Topology/Compactness/Paracompact.lean`, line 139 | `prop:paracompact-permanence` | Mathlib |  |
 | `Homeomorph.piCongrLeft` | Mathlib | def | `Mathlib/Topology/Homeomorph/Lemmas.lean`, line 226 | `prop:product-associativity` | Mathlib |  |
 | `Homeomorph.piEquivPiSubtypeProd` | Mathlib | def | `Mathlib/Topology/Homeomorph/Lemmas.lean`, line 376 | `prop:product-associativity` | Mathlib |  |
 | `Homeomorph.prodAssoc` | Mathlib | def | `Mathlib/Topology/Constructions/SumProd.lean`, line 706 | `prop:product-associativity` | Mathlib |  |
@@ -1503,7 +1532,7 @@ group.
 | `IsClosed.isNowhereDense_iff` | Mathlib | lemma | `Mathlib/Topology/GDelta/Basic.lean`, line 241 | `prop:nowhere-dense` | Mathlib |  |
 | `IsClosed.isProperMap_subtypeVal` | Mathlib | lemma | `Mathlib/Topology/Maps/Proper/Basic.lean`, line 278 | `prop:proper-map-examples` | Mathlib |  |
 | `IsClosed.isSeqClosed` | Mathlib | theorem | `Mathlib/Topology/Sequences.lean`, line 100 | `prop:sequential-closure` | Mathlib |  |
-| `IsClosed.locallyCompactSpace` | Mathlib | theorem | `Mathlib/Topology/Compactness/LocallyCompact.lean`, line 235 | `prop:locally-compact-permanence` | Mathlib |  |
+| `IsClosed.locallyCompactSpace` | Mathlib | theorem | `Mathlib/Topology/Compactness/LocallyCompact.lean`, line 235 | `prop:locally-compact-constructions`, `prop:locally-compact-permanence` | Mathlib |  |
 | `IsClosed.mk_lt_continuum` | Mathlib | theorem | `Mathlib/Topology/Separation/NotNormal.lean`, line 71 | `thm:jones-lemma` | Mathlib |  |
 | `IsClosed.mk_lt_two_pow_mk_dense` | Mathlib | theorem | `Mathlib/Topology/Separation/NotNormal.lean`, line 55 | `thm:jones-lemma` | Mathlib |  |
 | `IsClosed.mono` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 231 | `prop:finer-topology` | Mathlib |  |
@@ -1512,11 +1541,13 @@ group.
 | `IsClosed.not_normal_of_continuum_le_mk` | Mathlib | theorem | `Mathlib/Topology/Separation/NotNormal.lean`, line 76 | `thm:jones-lemma` | Mathlib |  |
 | `IsClosed.polishSpace` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Polish.lean`, line 100 | `prop:polish-operations` | Mathlib |  |
 | `IsClosed.prod` | Mathlib | theorem | `Mathlib/Topology/Constructions/SumProd.lean`, line 570 | `prop:product-closure` | Mathlib |  |
+| `IsClosed.sigmaCompactSpace` | Mathlib | theorem | `Mathlib/Topology/Compactness/SigmaCompact.lean`, line 267 | `prop:sigma-compact-sets` | Mathlib |  |
 | `IsClosed.stableUnderSpecialization` | Mathlib | lemma | `Mathlib/Topology/Inseparable.lean`, line 264 | `prop:stable-under-specialisation` | Mathlib |  |
 | `IsClosed.trans` | Mathlib | theorem | `Mathlib/Topology/Constructions.lean`, line 1441 | `prop:subspaces` | Mathlib |  |
 | `IsClosed.two_pow_mk_le_two_pow_mk_dense` | Mathlib | theorem | `Mathlib/Topology/Separation/NotNormal.lean`, line 33 | `thm:jones-lemma` | Mathlib |  |
 | `IsClosed.two_pow_mk_lt_continuum` | Mathlib | theorem | `Mathlib/Topology/Separation/NotNormal.lean`, line 61 | `thm:jones-lemma` | Mathlib |  |
 | `IsClosed.union` | Mathlib | theorem | `Mathlib/Topology/Basic.lean`, line 151 | `prop:open-closed-sets` | Mathlib |  |
+| `IsClosed.weaklyLocallyCompactSpace` | Mathlib | theorem | `Mathlib/Topology/Compactness/LocallyCompact.lean`, line 49 | `prop:locally-compact-constructions` | Mathlib |  |
 | `IsClosedMap` | Mathlib | def | `Mathlib/Topology/Defs/Basic.lean`, line 171 | `def:open-closed-map` | Mathlib |  |
 | `IsClosedMap.closure_image_eq_of_continuous` | Mathlib | theorem | `Mathlib/Topology/Maps/Basic.lean`, line 679 | `prop:open-map-criteria` | Mathlib |  |
 | `IsClosedMap.comp` | Mathlib | theorem | `Mathlib/Topology/Maps/Basic.lean`, line 545 | `prop:open-closed-maps` | Mathlib |  |
@@ -1561,9 +1592,11 @@ group.
 | `IsCompact.inter` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 634 | `thm:compact-sets-hausdorff` | Mathlib |  |
 | `IsCompact.inter_right` | Mathlib | theorem | `Mathlib/Topology/Compactness/Compact.lean`, line 86 | `prop:compact-sets` | Mathlib |  |
 | `IsCompact.isClosed` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 599 | `thm:compact-sets-hausdorff` | Mathlib |  |
+| `IsCompact.isCompact_isClosed_basis_nhds` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 1167 | `prop:locally-compact-r1` | Mathlib |  |
 | `IsCompact.isCountablyCompact` | Mathlib | theorem | `Mathlib/Topology/Compactness/CountablyCompact.lean`, line 167 | `prop:countably-compact-sets`, `thm:compact-countably-compact` | Mathlib |  |
 | `IsCompact.isLindelof` | Mathlib | theorem | `Mathlib/Topology/Compactness/Lindelof.lean`, line 520 | `thm:compact-countably-compact` | Mathlib |  |
 | `IsCompact.isSeqCompact` | Mathlib | theorem | `Mathlib/Topology/Sequences.lean`, line 288 | `thm:sequentially-countably-compact` | Mathlib |  |
+| `IsCompact.isSigmaCompact` | Mathlib | lemma | `Mathlib/Topology/Compactness/SigmaCompact.lean`, line 36 | `prop:sigma-compact-sets` | Mathlib |  |
 | `IsCompact.lift'_closure_nhdsSet` | Mathlib | theorem | `Mathlib/Topology/Separation/Regular.lean`, line 202 | `prop:compact-sets-regular` | Mathlib |  |
 | `IsCompact.locallyCompactSpace_of_mem_nhds_of_group` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Pointwise.lean`, line 480 | `prop:one-compact-neighbourhood` | Mathlib |  |
 | `IsCompact.mem_closure_iff_exists_inseparable` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 1007 | `prop:compact-sets-r1` | Mathlib |  |
@@ -1673,6 +1706,7 @@ group.
 | `IsLocalHomeomorphOn.of_comp_right` | Mathlib | theorem | `Mathlib/Topology/IsLocalHomeomorph.lean`, line 133 | `prop:local-homeomorphism-composition` | Mathlib |  |
 | `IsLocallyClosed` | Mathlib | def | `Mathlib/Topology/Defs/Basic.lean`, line 118 | `def:locally-closed` | Mathlib |  |
 | `IsLocallyClosed.inter` | Mathlib | lemma | `Mathlib/Topology/LocallyClosed.lean`, line 305 | `prop:locally-closed` | Mathlib |  |
+| `IsLocallyClosed.locallyCompactSpace` | Mathlib | theorem | `Mathlib/Topology/Compactness/LocallyCompact.lean`, line 231 | `prop:locally-compact-constructions`, `prop:locally-compact-subspaces` | Mathlib |  |
 | `IsLocallyClosed.preimage` | Mathlib | lemma | `Mathlib/Topology/LocallyClosed.lean`, line 311 | `prop:locally-closed` | Mathlib |  |
 | `IsLocallyClosedAt` | Mathlib | def | `Mathlib/Topology/Defs/Filter.lean`, line 258 | `def:locally-closed` | Mathlib |  |
 | `IsLocallyInjective` | Mathlib | def | `Mathlib/Topology/SeparatedMap.lean`, line 123 | `def:locally-injective-map` | Mathlib |  |
@@ -1712,6 +1746,7 @@ group.
 | `IsOpen.isLocallyClosed` | Mathlib | lemma | `Mathlib/Topology/Basic.lean`, line 143 | `prop:locally-closed` | Mathlib |  |
 | `IsOpen.isOpenEmbedding_subtypeVal` | Mathlib | theorem | `Mathlib/Topology/Constructions.lean`, line 397 | `prop:open-closed-embeddings` | Mathlib |  |
 | `IsOpen.isOpenMap_subtypeVal` | Mathlib | theorem | `Mathlib/Topology/Constructions.lean`, line 401 | `prop:open-closed-maps` | Mathlib |  |
+| `IsOpen.locallyCompactSpace` | Mathlib | theorem | `Mathlib/Topology/Compactness/LocallyCompact.lean`, line 239 | `prop:locally-compact-constructions` | Mathlib |  |
 | `IsOpen.mono` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 229 | `prop:finer-topology` | Mathlib |  |
 | `IsOpen.mul_left` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Pointwise.lean`, line 98 | `prop:translations` | Mathlib |  |
 | `IsOpen.mul_right` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Pointwise.lean`, line 124 | `prop:translations` | Mathlib |  |
@@ -1736,9 +1771,10 @@ group.
 | `IsOpenQuotientMap.comp` | Mathlib | theorem | `Mathlib/Topology/Maps/OpenQuotient.lean`, line 48 | `prop:open-quotient-maps` | Mathlib |  |
 | `IsOpenQuotientMap.isQuotientMap` | Mathlib | theorem | `Mathlib/Topology/Maps/OpenQuotient.lean`, line 38 | `prop:open-quotient-maps`, `prop:quotient-homomorphisms-open` | Mathlib |  |
 | `IsOpenQuotientMap.isTopologicalBasis` | Mathlib | theorem | `Mathlib/Topology/Bases.lean`, line 1129 | `prop:basis-constructions` | Mathlib |  |
+| `IsOpenQuotientMap.locallyCompactSpace` | Mathlib | theorem | `Mathlib/Topology/Compactness/LocallyCompact.lean`, line 201 | `prop:locally-compact-constructions` | Mathlib |  |
 | `IsOpenQuotientMap.piMap` | Mathlib | theorem | `Mathlib/Topology/Constructions.lean`, line 829 | `prop:open-quotient-maps` | Mathlib |  |
 | `IsOpenQuotientMap.prodMap` | Mathlib | theorem | `Mathlib/Topology/Constructions/SumProd.lean`, line 649 | `prop:open-quotient-maps` | Mathlib |  |
-| `IsOpenQuotientMap.weaklyLocallyCompactSpace` | Mathlib | theorem | `Mathlib/Topology/Compactness/LocallyCompact.lean`, line 53 | `prop:properly-discontinuous-quotient` | Mathlib |  |
+| `IsOpenQuotientMap.weaklyLocallyCompactSpace` | Mathlib | theorem | `Mathlib/Topology/Compactness/LocallyCompact.lean`, line 53 | `prop:locally-compact-constructions`, `prop:properly-discontinuous-quotient` | Mathlib |  |
 | `IsOpenUnits` | Mathlib | class | `Mathlib/Topology/Algebra/IsOpenUnits.lean`, line 41 | `def:gelfand-ring` | Mathlib |  |
 | `IsOpenUnits.of_isAdic` | Mathlib | lemma | `Mathlib/Topology/Algebra/IsOpenUnits.lean`, line 65 | `prop:adic-open-units` | Mathlib |  |
 | `IsPoly` | Mathlib | inductive | `Mathlib/NumberTheory/Dioph.lean`, line 80 | `def:diophantine-set` | Mathlib |  |
@@ -1793,6 +1829,10 @@ group.
 | `IsSeqCompact.image` | Mathlib | theorem | `Mathlib/Topology/Sequences.lean`, line 318 | `prop:sequentially-compact-sets` | Mathlib |  |
 | `IsSeqCompact.isCountablyCompact` | Mathlib | theorem | `Mathlib/Topology/Compactness/CountablyCompact.lean`, line 176 | `thm:sequentially-countably-compact` | Mathlib |  |
 | `IsSeqCompact.subseq_of_frequently_in` | Mathlib | theorem | `Mathlib/Topology/Sequences.lean`, line 270 | `prop:sequentially-compact-sets` | Mathlib |  |
+| `IsSigmaCompact` | Mathlib | def | `Mathlib/Topology/Compactness/SigmaCompact.lean`, line 32 | `def:sigma-compact` | Mathlib |  |
+| `IsSigmaCompact.image_of_continuousOn` | Mathlib | lemma | `Mathlib/Topology/Compactness/SigmaCompact.lean`, line 97 | `prop:sigma-compact-sets` | Mathlib |  |
+| `IsSigmaCompact.isLindelof` | Mathlib | theorem | `Mathlib/Topology/Compactness/Lindelof.lean`, line 524 | `prop:locally-compact-lindelof`, `prop:sigma-compact-sets` | Mathlib |  |
+| `IsSigmaCompact.of_isClosed_subset` | Mathlib | lemma | `Mathlib/Topology/Compactness/SigmaCompact.lean`, line 89 | `prop:sigma-compact-sets` | Mathlib |  |
 | `IsStationary` | Mathlib | def | `Mathlib/SetTheory/Cardinal/Cofinality/Club.lean`, line 290 | `def:club-stationary` | Mathlib |  |
 | `IsStationary.isCofinal` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Cofinality/Club.lean`, line 311 | `prop:stationary-basics` | Mathlib |  |
 | `IsStationary.mono` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Cofinality/Club.lean`, line 297 | `prop:stationary-basics` | Mathlib |  |
@@ -1864,7 +1904,7 @@ group.
 | `LatticeHom` | Mathlib | structure | `Mathlib/Order/Hom/Lattice.lean`, line 65 | `def:lattice` | Mathlib |  |
 | `LindelofSpace` | Mathlib | class | `Mathlib/Topology/Compactness/Lindelof.lean`, line 487 | `def:lindelof` | Mathlib |  |
 | `LindelofSpace.compactSpace` | Mathlib | theorem | `Mathlib/Topology/Compactness/CountablyCompact.lean`, line 356 | `thm:compact-countably-compact` | Mathlib |  |
-| `LindelofSpace.elim_nhds_subcover` | Mathlib | theorem | `Mathlib/Topology/Compactness/Lindelof.lean`, line 504 | `prop:lindelof-spaces` | Mathlib |  |
+| `LindelofSpace.elim_nhds_subcover` | Mathlib | theorem | `Mathlib/Topology/Compactness/Lindelof.lean`, line 504 | `prop:lindelof-spaces`, `prop:locally-compact-lindelof` | Mathlib |  |
 | `LindelofSpace.of_continuous_surjective` | Mathlib | theorem | `Mathlib/Topology/Compactness/Lindelof.lean`, line 693 | `prop:lindelof-spaces` | Mathlib |  |
 | `LinearEquiv.continuous_symm` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/Banach.lean`, line 320 | `cor:inverse-mapping` | Mathlib |  |
 | `LinearEquiv.toContinuousLinearEquiv` | Mathlib | def | `Mathlib/Topology/Algebra/Module/FiniteDimension.lean`, line 372 | `thm:finite-dimensional-norms` | Mathlib |  |
@@ -1886,7 +1926,23 @@ group.
 | `Lists.instSetoidLists` | Mathlib | instance | `Mathlib/SetTheory/Lists.lean`, line 315 | `def:hereditarily-finite-list` | Mathlib |  |
 | `Lists.mem` | Mathlib | def | `Mathlib/SetTheory/Lists.lean`, line 263 | `def:hereditarily-finite-list` | Mathlib |  |
 | `Lists.ofList` | Mathlib | def | `Mathlib/SetTheory/Lists.lean`, line 223 | `def:hereditarily-finite-list` | Mathlib |  |
-| `LocallyCompactSpace` | Mathlib | class | `Mathlib/Topology/Defs/Filter.lean`, line 327 | `def:locally-compact-group` | Mathlib |  |
+| `LocallyCompactSpace` | Mathlib | class | `Mathlib/Topology/Defs/Filter.lean`, line 327 | `def:locally-compact-group`, `def:locally-compact-space` | Mathlib |  |
+| `LocallyCompactSpace.of_hasBasis` | Mathlib | theorem | `Mathlib/Topology/Compactness/LocallyCompact.lean`, line 84 | `def:locally-compact-space` | Mathlib |  |
+| `LocallyFinite` | Mathlib | def | `Mathlib/Topology/LocallyFinite.lean`, line 31 | `def:locally-finite-family` | Mathlib |  |
+| `LocallyFinite.closure` | Mathlib | theorem | `Mathlib/Topology/LocallyFinite.lean`, line 117 | `prop:locally-finite-families` | Mathlib |  |
+| `LocallyFinite.closure_iUnion` | Mathlib | theorem | `Mathlib/Topology/LocallyFinite.lean`, line 124 | `prop:locally-finite-families` | Mathlib |  |
+| `LocallyFinite.comp_injective` | Mathlib | theorem | `Mathlib/Topology/LocallyFinite.lean`, line 53 | `prop:locally-finite-families` | Mathlib |  |
+| `LocallyFinite.continuous` | Mathlib | theorem | `Mathlib/Topology/LocallyFinite.lean`, line 112 | `prop:locally-finite-pasting` | Mathlib |  |
+| `LocallyFinite.continuousOn_iUnion` | Mathlib | theorem | `Mathlib/Topology/LocallyFinite.lean`, line 103 | `prop:locally-finite-pasting` | Mathlib |  |
+| `LocallyFinite.countable_univ` | Mathlib | theorem | `Mathlib/Topology/Compactness/SigmaCompact.lean`, line 275 | `prop:locally-finite-compact` | Mathlib |  |
+| `LocallyFinite.finite_nonempty_inter_compact` | Mathlib | theorem | `Mathlib/Topology/Compactness/LocallyFinite.lean`, line 29 | `prop:locally-finite-compact` | Mathlib |  |
+| `LocallyFinite.finite_nonempty_of_compact` | Mathlib | theorem | `Mathlib/Topology/Compactness/LocallyFinite.lean`, line 40 | `prop:locally-finite-compact` | Mathlib |  |
+| `LocallyFinite.isClosed_iUnion` | Mathlib | theorem | `Mathlib/Topology/LocallyFinite.lean`, line 128 | `prop:locally-finite-families` | Mathlib |  |
+| `LocallyFinite.point_finite` | Mathlib | theorem | `Mathlib/Topology/LocallyFinite.lean`, line 39 | `prop:locally-finite-families` | Mathlib |  |
+| `LocallyFinite.preimage_continuous` | Mathlib | theorem | `Mathlib/Topology/LocallyFinite.lean`, line 182 | `prop:locally-finite-families` | Mathlib |  |
+| `LocallyFinite.prod_left` | Mathlib | theorem | `Mathlib/Topology/LocallyFinite.lean`, line 190 | `prop:locally-finite-families` | Mathlib |  |
+| `LocallyFinite.prod_right` | Mathlib | theorem | `Mathlib/Topology/LocallyFinite.lean`, line 187 | `prop:locally-finite-families` | Mathlib |  |
+| `LocallyFinite.subset` | Mathlib | theorem | `Mathlib/Topology/LocallyFinite.lean`, line 43 | `prop:locally-finite-families` | Mathlib |  |
 | `ManyOneDegree` | Mathlib | def | `Mathlib/Computability/Reduce.lean`, line 306 | `def:many-one-degree` | Mathlib |  |
 | `ManyOneDegree.add_le` | Mathlib | theorem | `Mathlib/Computability/Reduce.lean`, line 415 | `thm:many-one-semilattice` | Mathlib |  |
 | `ManyOneDegree.add_of` | Mathlib | theorem | `Mathlib/Computability/Reduce.lean`, line 405 | `def:many-one-join`, `thm:many-one-semilattice` | Mathlib |  |
@@ -2113,6 +2169,7 @@ group.
 | `NormalSpace` | Mathlib | class | `Mathlib/Topology/Separation/Regular.lean`, line 512 | `def:normal-space` | Mathlib |  |
 | `NormalSpace.instCompletelyRegularSpace` | Mathlib | instance | `Mathlib/Topology/Separation/CompletelyRegular.lean`, line 94 | `cor:normal-completely-regular` | Mathlib |  |
 | `NormalSpace.of_compactSpace_r1Space` | Mathlib | instance | `Mathlib/Topology/Separation/Regular.lean`, line 606 | `thm:compact-normal` | Mathlib |  |
+| `NormalSpace.of_paracompactSpace_r1Space` | Mathlib | instance | `Mathlib/Topology/Compactness/Paracompact.lean`, line 298 | `thm:paracompact-normal` | Mathlib |  |
 | `NormalSpace.of_regularSpace_lindelofSpace` | Mathlib | instance | `Mathlib/Topology/Separation/Regular.lean`, line 613 | `thm:regular-lindelof-normal` | Mathlib |  |
 | `NormedAddCommGroup` | Mathlib | class | `Mathlib/Analysis/Normed/Group/Defs.lean`, line 282 | `def:normed-space` | Mathlib |  |
 | `NormedAlgebra` | Mathlib | class | `Mathlib/Analysis/Normed/Module/Basic.lean`, line 271 | `def:banach-algebra` | Mathlib |  |
@@ -2622,7 +2679,15 @@ group.
 | `PSet.mem_def` | Mathlib | theorem | `Mathlib/SetTheory/ZFC/PSet.lean`, line 170 | `def:extensional-equivalence` | Mathlib |  |
 | `PSet.mem_wf` | Mathlib | instance | `Mathlib/SetTheory/ZFC/PSet.lean`, line 219 | `prop:pre-set-equivalence` | Mathlib |  |
 | `Pairwise.countable_of_isOpen_disjoint` | Mathlib | theorem | `Mathlib/Topology/Bases.lean`, line 478 | `prop:separable-spaces` | Mathlib |  |
+| `ParacompactSpace` | Mathlib | class | `Mathlib/Topology/Compactness/Paracompact.lean`, line 62 | `def:paracompact-space` | Mathlib |  |
 | `PartialHomeomorph` | Mathlib | structure | `Mathlib/Topology/PartialHomeomorph/Defs.lean`, line 52 | `def:partial-homeomorphism` | Mathlib |  |
+| `PartitionOfUnity` | Mathlib | structure | `Mathlib/Topology/PartitionOfUnity.lean`, line 100 | `def:partition-of-unity` | Mathlib |  |
+| `PartitionOfUnity.IsSubordinate` | Mathlib | def | `Mathlib/Topology/PartitionOfUnity.lean`, line 282 | `def:partition-of-unity` | Mathlib |  |
+| `PartitionOfUnity.IsSubordinate.continuous_finsum_smul` | Mathlib | theorem | `Mathlib/Topology/PartitionOfUnity.lean`, line 309 | `prop:partition-of-unity-sums` | Mathlib |  |
+| `PartitionOfUnity.continuous_finsum_smul` | Mathlib | theorem | `Mathlib/Topology/PartitionOfUnity.lean`, line 274 | `prop:partition-of-unity-sums` | Mathlib |  |
+| `PartitionOfUnity.exists_isSubordinate` | Mathlib | theorem | `Mathlib/Topology/PartitionOfUnity.lean`, line 626 | `thm:partition-of-unity-normal` | Mathlib |  |
+| `PartitionOfUnity.exists_isSubordinate_of_locallyFinite` | Mathlib | theorem | `Mathlib/Topology/PartitionOfUnity.lean`, line 618 | `thm:partition-of-unity-normal` | Mathlib |  |
+| `PartitionOfUnity.exists_isSubordinate_of_locallyFinite_t2space` | Mathlib | theorem | `Mathlib/Topology/PartitionOfUnity.lean`, line 634 | `thm:partition-of-unity-locally-compact` | Mathlib |  |
 | `Partrec` | Mathlib | def | `Mathlib/Computability/Partrec.lean`, line 231 | `def:partial-recursive` | Mathlib |  |
 | `Partrec.bind` | Mathlib | theorem | `Mathlib/Computability/Partrec.lean`, line 405 | `prop:partial-recursive-closure` | Mathlib |  |
 | `Partrec.bind_decode₂_iff` | Mathlib | theorem | `Mathlib/Computability/Partrec.lean`, line 524 | `prop:partial-recursive-closure` | Mathlib |  |
@@ -2694,8 +2759,8 @@ group.
 | `Pi.instTietzeExtension` | Mathlib | instance | `Mathlib/Topology/TietzeExtension.lean`, line 121 | `prop:tietze-extension-property` | Mathlib |  |
 | `Pi.isCompact_iff_of_isClosed` | Mathlib | lemma | `Mathlib/Topology/Compactness/Compact.lean`, line 1183 | `prop:compact-sets-in-products` | Mathlib |  |
 | `Pi.isTopologicalGroup` | Mathlib | instance | `Mathlib/Topology/Algebra/Group/Basic.lean`, line 227 | `prop:product-groups` | Mathlib |  |
-| `Pi.locallyCompactSpace` | Mathlib | instance | `Mathlib/Topology/Compactness/LocallyCompact.lean`, line 114 | `prop:locally-compact-permanence` | Mathlib |  |
-| `Pi.locallyCompactSpace_of_finite` | Mathlib | instance | `Mathlib/Topology/Compactness/LocallyCompact.lean`, line 103 | `prop:locally-compact-permanence` | Mathlib |  |
+| `Pi.locallyCompactSpace` | Mathlib | instance | `Mathlib/Topology/Compactness/LocallyCompact.lean`, line 114 | `prop:locally-compact-constructions`, `prop:locally-compact-permanence` | Mathlib |  |
+| `Pi.locallyCompactSpace_of_finite` | Mathlib | instance | `Mathlib/Topology/Compactness/LocallyCompact.lean`, line 103 | `prop:locally-compact-constructions`, `prop:locally-compact-permanence` | Mathlib |  |
 | `Pi.t2Space` | Mathlib | instance | `Mathlib/Topology/Separation/Hausdorff.lean`, line 393 | `prop:hausdorff-permanence` | Mathlib |  |
 | `Pi.topologicalSpace` | Mathlib | instance | `Mathlib/Topology/Constructions.lean`, line 64 | `def:product-topology` | Mathlib |  |
 | `Pi.wellQuasiOrderedLE` | Mathlib | instance | `Mathlib/Order/WellQuasiOrder.lean`, line 212 | `lem:minimal-elements-natural-tuples` | Mathlib |  |
@@ -3044,6 +3109,9 @@ group.
 | `Set.termDefinable₁_iff_exists_term` | Mathlib | theorem | `Mathlib/ModelTheory/Definability.lean`, line 656 | `def:term-definable-function` | Mathlib |  |
 | `Sigma.instSequentialSpace` | Mathlib | instance | `Mathlib/Topology/Sequences.lean`, line 258 | `prop:sequential-spaces` | Mathlib |  |
 | `Sigma.t2Space` | Mathlib | instance | `Mathlib/Topology/Separation/Hausdorff.lean`, line 397 | `prop:hausdorff-permanence` | Mathlib |  |
+| `SigmaCompactSpace` | Mathlib | class | `Mathlib/Topology/Compactness/SigmaCompact.lean`, line 142 | `def:sigma-compact` | Mathlib |  |
+| `SigmaCompactSpace.of_countable` | Mathlib | theorem | `Mathlib/Topology/Compactness/SigmaCompact.lean`, line 182 | `prop:locally-compact-lindelof` | Mathlib |  |
+| `SigmaCompactSpace_iff_exists_compact_covering` | Mathlib | lemma | `Mathlib/Topology/Compactness/SigmaCompact.lean`, line 156 | `def:sigma-compact` | Mathlib |  |
 | `SimpleGraph.structure` | Mathlib | def | `Mathlib/ModelTheory/Graph.lean`, line 57 | `ex:first-order-structures` | Mathlib |  |
 | `Specializes` | Mathlib | def | `Mathlib/Topology/Defs/Filter.lean`, line 210 | `def:specialisation` | Mathlib |  |
 | `Specializes.map` | Mathlib | theorem | `Mathlib/Topology/Inseparable.lean`, line 175 | `prop:specialisation-maps` | Mathlib |  |
@@ -3290,6 +3358,7 @@ group.
 | `Topology.IsClosedEmbedding.isLindelof_preimage` | Mathlib | theorem | `Mathlib/Topology/Compactness/Lindelof.lean`, line 628 | `prop:lindelof-sets` | Mathlib |  |
 | `Topology.IsClosedEmbedding.isProperMap` | Mathlib | lemma | `Mathlib/Topology/Maps/Proper/Basic.lean`, line 274 | `prop:proper-map-examples` | Mathlib |  |
 | `Topology.IsClosedEmbedding.normalSpace` | Mathlib | theorem | `Mathlib/Topology/Separation/Regular.lean`, line 594 | `prop:normal-permanence` | Mathlib |  |
+| `Topology.IsClosedEmbedding.paracompactSpace` | Mathlib | theorem | `Mathlib/Topology/Compactness/Paracompact.lean`, line 127 | `prop:paracompact-permanence` | Mathlib |  |
 | `Topology.IsClosedEmbedding.polishSpace` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Polish.lean`, line 83 | `prop:polish-operations` | Mathlib |  |
 | `Topology.IsClosedEmbedding.sigmaMk` | Mathlib | lemma | `Mathlib/Topology/Constructions.lean`, line 1295 | `prop:sum-topology` | Mathlib |  |
 | `Topology.IsClosedEmbedding.specialLinearGroup_map` | Mathlib | lemma | `Mathlib/Topology/Algebra/Group/Matrix.lean`, line 122 | `prop:special-linear-groups` | Mathlib |  |
@@ -3297,7 +3366,7 @@ group.
 | `Topology.IsClosedEmbedding.units_map` | Mathlib | lemma | `Mathlib/Topology/Algebra/Group/Units.lean`, line 124 | `prop:units-closed-embedding` | Mathlib |  |
 | `Topology.IsClosedEmbedding.weaklyLocallyCompactSpace` | Mathlib | theorem | `Mathlib/Topology/Compactness/LocallyCompact.lean`, line 43 | `prop:units-closed-embedding` | Mathlib |  |
 | `Topology.IsCoherentWith` | Mathlib | structure | `Mathlib/Topology/Defs/Induced.lean`, line 127 | `def:coherent-topology` | Mathlib |  |
-| `Topology.IsCoherentWith.continuous_iff` | Mathlib | theorem | `Mathlib/Topology/Coherent.lean`, line 51 | `prop:coherent-criteria` | Mathlib |  |
+| `Topology.IsCoherentWith.continuous_iff` | Mathlib | theorem | `Mathlib/Topology/Coherent.lean`, line 51 | `prop:coherent-criteria`, `prop:compactly-coherent-criteria` | Mathlib |  |
 | `Topology.IsCoherentWith.enlarge` | Mathlib | theorem | `Mathlib/Topology/Coherent.lean`, line 67 | `prop:coherent-examples` | Mathlib |  |
 | `Topology.IsCoherentWith.isClosed_iff` | Mathlib | theorem | `Mathlib/Topology/Coherent.lean`, line 47 | `prop:coherent-criteria` | Mathlib |  |
 | `Topology.IsCoherentWith.isOpen_iff` | Mathlib | theorem | `Mathlib/Topology/Coherent.lean`, line 43 | `def:coherent-topology` | Mathlib |  |
@@ -3342,8 +3411,10 @@ group.
 | `Topology.IsInducing.isMeagre_image` | Mathlib | lemma | `Mathlib/Topology/GDelta/Basic.lean`, line 367 | `prop:meagre` | Mathlib |  |
 | `Topology.IsInducing.isNowhereDense_image` | Mathlib | lemma | `Mathlib/Topology/GDelta/Basic.lean`, line 280 | `prop:nowhere-dense` | Mathlib |  |
 | `Topology.IsInducing.isSeqCompact_iff` | Mathlib | theorem | `Mathlib/Topology/Compactness/CountablyCompact.lean`, line 261 | `prop:sequentially-compact-sets` | Mathlib |  |
+| `Topology.IsInducing.isSigmaCompact_iff` | Mathlib | lemma | `Mathlib/Topology/Compactness/SigmaCompact.lean`, line 109 | `prop:sigma-compact-sets` | Mathlib |  |
 | `Topology.IsInducing.isTopologicalBasis` | Mathlib | lemma | `Mathlib/Topology/Bases.lean`, line 252 | `prop:basis-constructions` | Mathlib |  |
 | `Topology.IsInducing.isTopologicalGroup` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Basic.lean`, line 275 | `prop:topological-subgroups` | Mathlib |  |
+| `Topology.IsInducing.locallyCompactSpace` | Mathlib | theorem | `Mathlib/Topology/Compactness/LocallyCompact.lean`, line 210 | `prop:locally-compact-constructions` | Mathlib |  |
 | `Topology.IsInducing.of_comp_iff` | Mathlib | lemma | `Mathlib/Topology/Maps/Basic.lean`, line 77 | `prop:embeddings` | Mathlib |  |
 | `Topology.IsInducing.perfectlyNormalSpace` | Mathlib | theorem | `Mathlib/Topology/Separation/GDelta.lean`, line 120 | `prop:perfectly-normal` | Mathlib |  |
 | `Topology.IsInducing.piMap` | Mathlib | lemma | `Mathlib/Topology/Constructions.lean`, line 853 | `prop:product-subspaces` | Mathlib |  |
@@ -3472,6 +3543,7 @@ group.
 | `TuringReducible.partrec_of_const` | Mathlib | lemma | `Mathlib/Computability/TuringDegree.lean`, line 64 | `thm:turing-degrees-order`, `thm:turing-preorder` | Mathlib |  |
 | `TuringReducible.refl` | Mathlib | theorem | `Mathlib/Computability/TuringDegree.lean`, line 72 | `thm:turing-preorder` | Mathlib |  |
 | `TuringReducible.trans` | Mathlib | theorem | `Mathlib/Computability/TuringDegree.lean`, line 75 | `thm:turing-preorder` | Mathlib |  |
+| `UCompactlyGeneratedSpace` | Mathlib | class | `Mathlib/Topology/Compactness/CompactlyGeneratedSpace.lean`, line 91 | `def:compactly-generated-space` | Mathlib |  |
 | `Ultrafilter` | Mathlib | structure | `Mathlib/Order/Filter/Ultrafilter/Defs.lean`, line 44 | `def:ultrafilter`, `prop:ultrafilter-properties` | Mathlib |  |
 | `Ultrafilter.clusterPt_iff` | Mathlib | theorem | `Mathlib/Topology/Ultrafilter.lean`, line 27 | `prop:cluster-points` | Mathlib |  |
 | `Ultrafilter.comap` | Mathlib | def | `Mathlib/Order/Filter/Ultrafilter/Defs.lean`, line 201 | `prop:ultrafilter-images` | Mathlib |  |
@@ -3537,6 +3609,8 @@ group.
 | `WeakDual.instT2Space` | Mathlib | instance | `Mathlib/Topology/Algebra/Module/Spaces/WeakDual.lean`, line 210 | `cor:maximal-ideal-space` | Mathlib |  |
 | `WeakDual.isCompact_closedBall` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/WeakDual.lean`, line 271 | `thm:banach-alaoglu` | Mathlib |  |
 | `WeakDual.ker_isMaximal` | Mathlib | instance | `Mathlib/Topology/Algebra/Module/Spaces/CharacterSpace.lean`, line 204 | `thm:characters` | Mathlib |  |
+| `WeaklyLocallyCompactSpace` | Mathlib | class | `Mathlib/Topology/Defs/Filter.lean`, line 313 | `def:locally-compact-space` | Mathlib |  |
+| `WeaklyLocallyCompactSpace.locallyCompactSpace` | Mathlib | instance | `Mathlib/Topology/Separation/Basic.lean`, line 1210 | `prop:locally-compact-r1` | Mathlib |  |
 | `WellFounded.apply'` | Mathlib | theorem | `Mathlib/Order/RelClasses.lean`, line 216 | `prop:accessible-points` | Mathlib |  |
 | `WellFounded.asymmetric` | Mathlib | theorem | `Mathlib/Order/RelClasses.lean`, line 237 | `lem:transitive-closure-well-founded`, `prop:comparable-well-founded` | Mathlib |  |
 | `WellFounded.asymmetric₃` | Mathlib | theorem | `Mathlib/Order/RelClasses.lean`, line 241 | `lem:transitive-closure-well-founded`, `prop:comparable-well-founded` | Mathlib |  |
@@ -3712,11 +3786,17 @@ group.
 | `coborder_mem_residual` | Mathlib | theorem | `Mathlib/Topology/Baire/BaireMeasurable.lean`, line 74 | `lem:locally-closed-boundary` | Mathlib |  |
 | `coinduced_compose` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 515 | `prop:final-topologies` | Mathlib |  |
 | `coinduced_le_iff_le_induced` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 441 | `prop:final-topologies` | Mathlib |  |
+| `compactCovering` | Mathlib | def | `Mathlib/Topology/Compactness/SigmaCompact.lean`, line 204 | `prop:sigma-compact-products` | Mathlib |  |
 | `compactOperator` | Mathlib | def | `Mathlib/Analysis/Normed/Operator/Compact/Basic.lean`, line 256 | `prop:compact-operators` | Mathlib |  |
 | `compactSpace_generateFrom` | Mathlib | theorem | `Mathlib/Topology/Compactness/Compact.lean`, line 833 | `thm:alexander-subbase` | Mathlib |  |
 | `compactSpace_of_finite_subfamily_closed` | Mathlib | theorem | `Mathlib/Topology/Compactness/Compact.lean`, line 811 | `thm:compact-criteria` | Mathlib |  |
+| `compact_basis_nhds` | Mathlib | theorem | `Mathlib/Topology/Compactness/LocallyCompact.lean`, line 76 | `def:locally-compact-space` | Mathlib |  |
 | `compact_covered_by_mul_left_translates` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Basic.lean`, line 362 | `prop:translates-of-compact-sets` | Mathlib |  |
 | `compact_open_separated_mul_right` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Basic.lean`, line 318 | `prop:compact-sets-in-groups` | Mathlib |  |
+| `compactlyGeneratedSpace_of_coinduced` | Mathlib | theorem | `Mathlib/Topology/Compactness/CompactlyGeneratedSpace.lean`, line 309 | `prop:compactly-generated-quotients` | Mathlib |  |
+| `compactlyGeneratedSpace_of_continuous_maps` | Mathlib | lemma | `Mathlib/Topology/Compactness/CompactlyGeneratedSpace.lean`, line 253 | `prop:compactly-generated-criteria` | Mathlib |  |
+| `compactlyGeneratedSpace_of_isClosed` | Mathlib | theorem | `Mathlib/Topology/Compactness/CompactlyGeneratedSpace.lean`, line 263 | `prop:compactly-generated-criteria` | Mathlib |  |
+| `compactlyGeneratedSpace_of_isOpen` | Mathlib | theorem | `Mathlib/Topology/Compactness/CompactlyGeneratedSpace.lean`, line 286 | `prop:compactly-generated-criteria` | Mathlib |  |
 | `compl_anti` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 670 | `prop:pseudocomplement-rules` | Mathlib |  |
 | `compl_bot` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 645 | `prop:pseudocomplement-rules` | Mathlib |  |
 | `compl_compl_compl` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 678 | `prop:pseudocomplement-rules` | Mathlib |  |
@@ -3753,6 +3833,8 @@ group.
 | `continuous_const` | Mathlib | theorem | `Mathlib/Topology/Continuous.lean`, line 163 | `prop:continuous-composition` | Mathlib |  |
 | `continuous_def` | Mathlib | theorem | `Mathlib/Topology/Continuous.lean`, line 35 | `thm:continuity-criteria` | Mathlib |  |
 | `continuous_discrete_rng` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 339 | `prop:continuity-comparison` | Mathlib |  |
+| `continuous_finprod` | Mathlib | theorem | `Mathlib/Topology/Algebra/Monoid.lean`, line 995 | `prop:partition-of-unity-sums` | Mathlib |  |
+| `continuous_from_compactlyGeneratedSpace` | Mathlib | lemma | `Mathlib/Topology/Compactness/CompactlyGeneratedSpace.lean`, line 245 | `prop:compactly-generated-criteria` | Mathlib |  |
 | `continuous_fst` | Mathlib | theorem | `Mathlib/Topology/Constructions/SumProd.lean`, line 69 | `prop:product-continuity` | Mathlib |  |
 | `continuous_iInf_rng` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 857 | `prop:initial-topologies` | Mathlib |  |
 | `continuous_iSup_dom` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 824 | `prop:final-topologies` | Mathlib |  |
@@ -3828,6 +3910,13 @@ group.
 | `exists_bounded_mem_Icc_of_closed_of_le` | Mathlib | theorem | `Mathlib/Topology/UrysohnsBounded.lean`, line 50 | `thm:urysohn-lemma` | Mathlib |  |
 | `exists_closed_nhds_one_inv_eq_mul_subset` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Pointwise.lean`, line 439 | `thm:identity-neighbourhoods` | Mathlib |  |
 | `exists_clusterPt_of_compactSpace` | Mathlib | theorem | `Mathlib/Topology/Compactness/Compact.lean`, line 798 | `thm:compact-criteria` | Mathlib |  |
+| `exists_compact_between` | Mathlib | theorem | `Mathlib/Topology/Compactness/LocallyCompact.lean`, line 187 | `prop:compact-neighbourhoods` | Mathlib |  |
+| `exists_compact_closed_between` | Mathlib | theorem | `Mathlib/Topology/Separation/Regular.lean`, line 360 | `prop:compact-neighbourhoods` | Mathlib |  |
+| `exists_compact_superset` | Mathlib | theorem | `Mathlib/Topology/Compactness/LocallyCompact.lean`, line 62 | `prop:compact-neighbourhoods` | Mathlib |  |
+| `exists_continuousMap_one_of_isCompact_subset_isOpen` | Mathlib | lemma | `Mathlib/Topology/UrysohnsLemma.lean`, line 530 | `thm:urysohn-locally-compact` | Mathlib |  |
+| `exists_continuous_one_zero_of_isCompact` | Mathlib | theorem | `Mathlib/Topology/UrysohnsLemma.lean`, line 405 | `thm:urysohn-locally-compact` | Mathlib |  |
+| `exists_continuous_one_zero_of_isCompact_of_isGδ` | Mathlib | theorem | `Mathlib/Topology/UrysohnsLemma.lean`, line 434 | `thm:urysohn-locally-compact` | Mathlib |  |
+| `exists_continuous_sum_one_of_isOpen_isCompact` | Mathlib | theorem | `Mathlib/Topology/PartitionOfUnity.lean`, line 650 | `thm:partition-of-unity-locally-compact` | Mathlib |  |
 | `exists_continuous_zero_one_of_isClosed` | Mathlib | theorem | `Mathlib/Topology/UrysohnsLemma.lean`, line 323 | `thm:urysohn-lemma` | Mathlib |  |
 | `exists_countable_union_perfect_of_isClosed` | Mathlib | theorem | `Mathlib/Topology/Perfect.lean`, line 224 | `thm:cantor-bendixson`, `thm:cantor-bendixson-second-countable` | Mathlib |  |
 | `exists_disjoint_smul_of_isCompact` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Basic.lean`, line 396 | `prop:translates-of-compact-sets` | Mathlib |  |
@@ -3838,14 +3927,18 @@ group.
 | `exists_iUnion_eq_closure_subset` | Mathlib | theorem | `Mathlib/Topology/ShrinkingLemma.lean`, line 245 | `thm:shrinking-lemma` | Mathlib |  |
 | `exists_isCompact_superset_iff` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 1045 | `prop:compact-sets-r1` | Mathlib |  |
 | `exists_isOpen_singleton_of_isOpen_finite` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 191 | `prop:t0-spaces` | Mathlib |  |
+| `exists_isOpen_superset_and_isCompact_closure` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 1215 | `prop:compact-neighbourhoods` | Mathlib |  |
 | `exists_isStationary_preimage_singleton` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Cofinality/Club.lean`, line 419 | `thm:fodor` | Mathlib |  |
 | `exists_lt_ack_of_nat_primrec` | Mathlib | theorem | `Mathlib/Computability/Ackermann.lean`, line 268 | `thm:ackermann-domination` | Mathlib |  |
+| `exists_mem_nhds_isCompact_isClosed` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 1205 | `prop:locally-compact-r1` | Mathlib |  |
 | `exists_nat_nat_continuous_surjective_of_completeSpace` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 704 | `thm:baire-space-surjection` | Mathlib |  |
+| `exists_open_between_and_isCompact_closure` | Mathlib | theorem | `Mathlib/Topology/Separation/Regular.lean`, line 380 | `prop:compact-neighbourhoods` | Mathlib |  |
 | `exists_open_nhds_one_mul_subset` | Mathlib | theorem | `Mathlib/Topology/Algebra/Monoid.lean`, line 590 | `thm:identity-neighbourhoods` | Mathlib |  |
 | `exists_open_singleton_of_finite` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 208 | `prop:t0-spaces` | Mathlib |  |
 | `exists_perfect_nonempty_of_isClosed_of_not_countable` | Mathlib | theorem | `Mathlib/Topology/Perfect.lean`, line 259 | `cor:perfect-subset-closed` | Mathlib |  |
 | `exists_subset_iUnion_closed_subset` | Mathlib | theorem | `Mathlib/Topology/ShrinkingLemma.lean`, line 235 | `thm:shrinking-lemma` | Mathlib |  |
 | `exists_subset_iUnion_closure_subset` | Mathlib | theorem | `Mathlib/Topology/ShrinkingLemma.lean`, line 217 | `thm:shrinking-lemma` | Mathlib |  |
+| `exists_subset_iUnion_closure_subset_t2space` | Mathlib | theorem | `Mathlib/Topology/ShrinkingLemma.lean`, line 340 | `thm:shrinking-locally-compact` | Mathlib |  |
 | `exists_subset_nhds_of_isCompact` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 625 | `thm:compact-sets-hausdorff` | Mathlib |  |
 | `exists_subset_nhds_of_isCompact'` | Mathlib | theorem | `Mathlib/Topology/Compactness/Compact.lean`, line 532 | `prop:compact-intersections` | Mathlib |  |
 | `exists_wellFoundedLT` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Order.lean`, line 532 | `thm:well-ordering` | Mathlib |  |
@@ -3955,6 +4048,7 @@ group.
 | `isCompact_iff_finite_subcover` | Mathlib | theorem | `Mathlib/Topology/Compactness/Compact.lean`, line 387 | `def:compact-space`, `thm:compact-criteria` | Mathlib |  |
 | `isCompact_iff_finite_subfamily_closed` | Mathlib | theorem | `Mathlib/Topology/Compactness/Compact.lean`, line 394 | `thm:compact-criteria` | Mathlib |  |
 | `isCompact_iff_ultrafilter_le_nhds` | Mathlib | theorem | `Mathlib/Topology/Compactness/Compact.lean`, line 137 | `thm:compact-criteria` | Mathlib |  |
+| `isCompact_isClosed_basis_nhds` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 1199 | `prop:locally-compact-r1` | Mathlib |  |
 | `isCompact_open_iff_eq_finite_iUnion_of_isTopologicalBasis` | Mathlib | theorem | `Mathlib/Topology/Compactness/Bases.lean`, line 59 | `prop:compact-bases` | Mathlib |  |
 | `isCompact_pi_infinite` | Mathlib | theorem | `Mathlib/Topology/Compactness/Compact.lean`, line 1163 | `thm:tychonoff` | Mathlib |  |
 | `isCompact_univ_pi` | Mathlib | theorem | `Mathlib/Topology/Compactness/Compact.lean`, line 1174 | `thm:tychonoff` | Mathlib |  |
@@ -4022,6 +4116,7 @@ group.
 | `isProperMap_const_iff` | Mathlib | theorem | `Mathlib/Topology/Maps/Proper/Basic.lean`, line 306 | `prop:proper-map-examples`, `thm:closed-projection` | Mathlib |  |
 | `isProperMap_iff_isClosedMap_and_compact_fibers` | Mathlib | theorem | `Mathlib/Topology/Maps/Proper/Basic.lean`, line 225 | `thm:proper-map-criteria` | Mathlib |  |
 | `isProperMap_iff_isClosedMap_of_inj` | Mathlib | lemma | `Mathlib/Topology/Maps/Proper/Basic.lean`, line 252 | `prop:proper-map-examples` | Mathlib |  |
+| `isProperMap_iff_isCompact_preimage` | Mathlib | theorem | `Mathlib/Topology/Maps/Proper/CompactlyGenerated.lean`, line 32 | `thm:proper-maps-compact-sets` | Mathlib |  |
 | `isProperMap_iff_ultrafilter` | Mathlib | lemma | `Mathlib/Topology/Maps/Proper/Basic.lean`, line 97 | `thm:proper-map-criteria` | Mathlib |  |
 | `isProperMap_iff_ultrafilter_of_t2` | Mathlib | lemma | `Mathlib/Topology/Maps/Proper/Basic.lean`, line 112 | `thm:proper-map-criteria` | Mathlib |  |
 | `isProperMap_iff_universally_closed` | Mathlib | theorem | `Mathlib/Topology/Maps/Proper/UniversallyClosed.lean`, line 98 | `def:proper-action`, `def:proper-map`, `thm:closed-projection`, `thm:proper-map-criteria` | Mathlib |  |
@@ -4040,6 +4135,9 @@ group.
 | `isSeqClosed_iff` | Mathlib | theorem | `Mathlib/Topology/Sequences.lean`, line 96 | `prop:sequential-closure` | Mathlib |  |
 | `isSeqClosed_iff_isClosed` | Mathlib | theorem | `Mathlib/Topology/Sequences.lean`, line 173 | `prop:sequential-spaces` | Mathlib |  |
 | `isSeqCompact_iff_seqCompactSpace` | Mathlib | theorem | `Mathlib/Topology/Compactness/CountablyCompact.lean`, line 284 | `prop:sequentially-compact-sets` | Mathlib |  |
+| `isSigmaCompact_iUnion` | Mathlib | lemma | `Mathlib/Topology/Compactness/SigmaCompact.lean`, line 61 | `prop:sigma-compact-sets` | Mathlib |  |
+| `isSigmaCompact_iUnion_of_isCompact` | Mathlib | lemma | `Mathlib/Topology/Compactness/SigmaCompact.lean`, line 45 | `prop:sigma-compact-products` | Mathlib |  |
+| `isSigmaCompact_iff_sigmaCompactSpace` | Mathlib | lemma | `Mathlib/Topology/Compactness/SigmaCompact.lean`, line 174 | `prop:sigma-compact-sets` | Mathlib |  |
 | `isStationary_iUnion_iff` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Cofinality/Club.lean`, line 391 | `prop:stationary-basics` | Mathlib |  |
 | `isTopologicalBasis_pi` | Mathlib | theorem | `Mathlib/Topology/Bases.lean`, line 638 | `prop:basis-constructions` | Mathlib |  |
 | `isTopologicalBasis_subtype` | Mathlib | theorem | `Mathlib/Topology/Bases.lean`, line 649 | `prop:basis-constructions` | Mathlib |  |
@@ -4055,6 +4153,7 @@ group.
 | `le_iff_nhds` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 672 | `prop:finer-topology` | Mathlib |  |
 | `lindelofSpace_of_countable_subfamily_closed` | Mathlib | theorem | `Mathlib/Topology/Compactness/Lindelof.lean`, line 510 | `thm:lindelof-criteria` | Mathlib |  |
 | `littleWedderburn` | Mathlib | instance | `Mathlib/RingTheory/LittleWedderburn.lean`, line 168 | `thm:wedderburn-little` | Mathlib |  |
+| `locallyFinite_of_finite` | Mathlib | theorem | `Mathlib/Topology/LocallyFinite.lean`, line 34 | `prop:locally-finite-families` | Mathlib |  |
 | `manyOneReducible_refl` | Mathlib | theorem | `Mathlib/Computability/Reduce.lean`, line 52 | `prop:many-one-preorder` | Mathlib |  |
 | `manyOneReducible_toNat` | Mathlib | theorem | `Mathlib/Computability/Reduce.lean`, line 287 | `prop:many-one-natural-numbers` | Mathlib |  |
 | `mapClusterPt_atTop_iff_forall_mem_closure` | Mathlib | theorem | `Mathlib/Topology/ClusterPt.lean`, line 188 | `prop:map-limits` | Mathlib |  |
@@ -4084,6 +4183,7 @@ group.
 | `mem_residual_iff` | Mathlib | theorem | `Mathlib/Topology/GDelta/Basic.lean`, line 191 | `prop:comeagre` | Mathlib |  |
 | `minimal_nonempty_closed_eq_singleton` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 163 | `prop:t0-spaces` | Mathlib |  |
 | `minimal_nonempty_open_eq_singleton` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 186 | `prop:t0-spaces` | Mathlib |  |
+| `mulTSupport` | Mathlib | def | `Mathlib/Topology/Algebra/Support.lean`, line 49 | `def:function-support` | Mathlib |  |
 | `mul_kstar_le_self` | Mathlib | theorem | `Mathlib/Algebra/Order/Kleene.lean`, line 181 | `prop:language-operations` | Mathlib |  |
 | `nhds` | Mathlib | def | `Mathlib/Topology/Defs/Filter.lean`, line 131 | `def:neighbourhood` | Mathlib |  |
 | `nhdsKer` | Mathlib | def | `Mathlib/Topology/Defs/Filter.lean`, line 177 | `def:neighbourhood-kernel` | Mathlib |  |
@@ -4129,13 +4229,18 @@ group.
 | `ofDigits_cantorToTernary` | Mathlib | theorem | `Mathlib/Topology/Instances/CantorSet.lean`, line 289 | `thm:cantor-set-ternary` | Mathlib |  |
 | `ofDigits_zero_two_sequence_mem_cantorSet` | Mathlib | theorem | `Mathlib/Topology/Instances/CantorSet.lean`, line 149 | `thm:cantor-set-ternary` | Mathlib |  |
 | `ofDigits_zero_two_sequence_unique` | Mathlib | theorem | `Mathlib/Topology/Instances/CantorSet.lean`, line 170 | `thm:cantor-set-ternary` | Mathlib |  |
+| `of_compactlyCoherentSpace_of_t2` | Mathlib | instance | `Mathlib/Topology/Compactness/CompactlyGeneratedSpace.lean`, line 370 | `prop:compactly-generated-criteria` | Mathlib |  |
 | `oneOneReducible_refl` | Mathlib | theorem | `Mathlib/Computability/Reduce.lean`, line 83 | `prop:many-one-preorder` | Mathlib |  |
+| `paracompact_of_compact` | Mathlib | instance | `Mathlib/Topology/Compactness/Paracompact.lean`, line 179 | `prop:paracompact-permanence` | Mathlib |  |
+| `paracompact_of_locallyCompact_sigmaCompact` | Mathlib | instance | `Mathlib/Topology/Compactness/Paracompact.lean`, line 285 | `thm:locally-compact-paracompact` | Mathlib |  |
 | `partrec_iff_forall_recursiveIn_singleton` | Mathlib | theorem | `Mathlib/Computability/RecursiveIn.lean`, line 235 | `prop:recursive-in-basic` | Mathlib |  |
 | `partrec_iff_forall_turingReducible` | Mathlib | theorem | `Mathlib/Computability/TuringDegree.lean`, line 69 | `thm:turing-preorder` | Mathlib |  |
 | `perfectSpace_iff_forall_not_isolated` | Mathlib | theorem | `Mathlib/Topology/Perfect.lean`, line 279 | `def:perfect-set` | Mathlib |  |
 | `perfectlyNormalSpace_iff_forall_isClosed_preimage_zero` | Mathlib | theorem | `Mathlib/Topology/Separation/PerfectlyNormal.lean`, line 32 | `thm:perfectly-normal-zero-sets` | Mathlib |  |
 | `preCantorSet` | Mathlib | def | `Mathlib/Topology/Instances/CantorSet.lean`, line 42 | `def:cantor-set` | Mathlib |  |
 | `preCantorSet_antitone` | Mathlib | theorem | `Mathlib/Topology/Instances/CantorSet.lean`, line 92 | `prop:cantor-set-basic` | Mathlib |  |
+| `precise_refinement` | Mathlib | theorem | `Mathlib/Topology/Compactness/Paracompact.lean`, line 73 | `prop:paracompact-refinements` | Mathlib |  |
+| `precise_refinement_set` | Mathlib | theorem | `Mathlib/Topology/Compactness/Paracompact.lean`, line 98 | `prop:paracompact-refinements` | Mathlib |  |
 | `preperfect_iff_nhds` | Mathlib | theorem | `Mathlib/Topology/Perfect.lean`, line 91 | `def:preperfect` | Mathlib |  |
 | `preperfect_iff_perfect_closure` | Mathlib | theorem | `Mathlib/Topology/Perfect.lean`, line 147 | `thm:preperfect-iff-perfect-closure` | Mathlib |  |
 | `properlyDiscontinuousSL2ZRange` | Mathlib | instance | `Mathlib/NumberTheory/ModularForms/ProperlyDiscontinuous.lean`, line 26 | `prop:discrete-subgroups-half-plane` | Mathlib |  |
@@ -4145,6 +4250,8 @@ group.
 | `quarter_mem_cantorSet` | Mathlib | theorem | `Mathlib/Topology/Instances/CantorSet.lean`, line 80 | `prop:cantor-set-basic` | Mathlib |  |
 | `r1Space_iff_inseparable_or_disjoint_nhds` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 969 | `def:hausdorff-space` | Mathlib |  |
 | `recursiveIn_empty_iff` | Mathlib | lemma | `Mathlib/Computability/RecursiveIn.lean`, line 229 | `prop:recursive-in-basic` | Mathlib |  |
+| `refinement_of_locallyCompact_sigmaCompact_of_nhds_basis` | Mathlib | theorem | `Mathlib/Topology/Compactness/Paracompact.lean`, line 273 | `thm:locally-compact-paracompact` | Mathlib |  |
+| `refinement_of_locallyCompact_sigmaCompact_of_nhds_basis_set` | Mathlib | theorem | `Mathlib/Topology/Compactness/Paracompact.lean`, line 207 | `thm:locally-compact-paracompact` | Mathlib |  |
 | `regularSpace_generateFrom` | Mathlib | theorem | `Mathlib/Topology/Separation/Regular.lean`, line 139 | `thm:regular-criteria` | Mathlib |  |
 | `regularSpace_iInf` | Mathlib | theorem | `Mathlib/Topology/Separation/Regular.lean`, line 273 | `prop:regular-permanence` | Mathlib |  |
 | `regularSpace_induced` | Mathlib | theorem | `Mathlib/Topology/Separation/Regular.lean`, line 257 | `prop:regular-permanence` | Mathlib |  |
@@ -4162,6 +4269,7 @@ group.
 | `seqClosure` | Mathlib | def | `Mathlib/Topology/Defs/Sequences.lean`, line 55 | `def:sequential-closure` | Mathlib |  |
 | `seqClosure_eq_closure` | Mathlib | theorem | `Mathlib/Topology/Sequences.lean`, line 103 | `prop:frechet-urysohn` | Mathlib |  |
 | `seqClosure_subset_closure` | Mathlib | theorem | `Mathlib/Topology/Sequences.lean`, line 84 | `prop:sequential-closure` | Mathlib |  |
+| `sigmaCompactSpace_of_locallyCompact_secondCountable` | Mathlib | instance | `Mathlib/Topology/Compactness/SigmaCompact.lean`, line 187 | `thm:locally-compact-sigma-compact` | Mathlib |  |
 | `smul_connectedComponent` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Basic.lean`, line 132 | `prop:identity-component` | Mathlib |  |
 | `smul_eq_self_of_preimage_zpow_eq_self` | Mathlib | theorem | `Mathlib/Dynamics/FixedPoints/Prufer.lean`, line 36 | `prop:invariant-under-power-preimage` | Mathlib |  |
 | `specializationOrder` | Mathlib | def | `Mathlib/Topology/Separation/Basic.lean`, line 146 | `prop:t0-criteria` | Mathlib |  |
@@ -4225,6 +4333,7 @@ group.
 | `toNat_manyOneEquiv` | Mathlib | theorem | `Mathlib/Computability/Reduce.lean`, line 297 | `prop:many-one-natural-numbers` | Mathlib |  |
 | `toNat_manyOneReducible` | Mathlib | theorem | `Mathlib/Computability/Reduce.lean`, line 282 | `prop:many-one-natural-numbers` | Mathlib |  |
 | `toTopologicalSpace_prod` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Basic.lean`, line 1014 | `def:uniform-structure` | Mathlib |  |
+| `to_compactlyCoherentSpace` | Mathlib | instance | `Mathlib/Topology/Compactness/CompactlyGeneratedSpace.lean`, line 365 | `prop:compactly-generated-criteria` | Mathlib |  |
 | `top_himp` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 250 | `prop:implication-rules` | Mathlib |  |
 | `tsum_geometric_le_of_norm_lt_one` | Mathlib | theorem | `Mathlib/Analysis/SpecificLimits/Normed.lean`, line 430 | `prop:neumann-series` | Mathlib |  |
 | `uniformContinuous_inv` | Mathlib | theorem | `Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean`, line 234 | `prop:uniform-groups` | Mathlib |  |

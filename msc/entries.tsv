@@ -294,6 +294,11 @@ stem	primary	secondary	note
 54-general-topology/30-products-of-compact-spaces	54D30	54B10 54C10	Tychonoff's theorem and the tube lemma (54D30); products and sums (54B10); closed projections (54C10)
 54-general-topology/31-compact-hausdorff-spaces	54D30	54D10 54D15	compact sets in Hausdorff and regular spaces (54D30, 54D10); normality of compact Hausdorff spaces (54D15)
 54-general-topology/33-countably-compact-spaces	54D30	54D20 54D55	countably compact and sequentially compact spaces (54D30); their relation to Lindelöf spaces (54D20) and first countable spaces (54D55)
+54-general-topology/34-locally-compact-spaces	54D45	54D15 54C30	weakly locally compact and locally compact spaces (54D45); Urysohn's lemma for compact sets (54D15); functions with compact support (54C30)
+54-general-topology/35-sigma-compact-spaces	54D45	54D20	sigma-compact spaces and exhaustions by compact sets (54D45); their relation to Lindelöf spaces (54D20)
+54-general-topology/36-paracompact-spaces	54D20	54D15 54D45	locally finite families and paracompact spaces (54D20); normality (54D15); sigma-compact locally compact spaces (54D45)
+54-general-topology/37-partitions-of-unity	54D20	54C30 54D45	partitions of unity subordinate to open covers (54D20); sums of continuous real functions (54C30); locally compact spaces (54D45)
+54-general-topology/38-compactly-generated-spaces	54D50	54C10 54D55	k-spaces and compactly generated spaces (54D50); proper maps into them (54C10); sequential spaces (54D55)
 54-general-topology/01-baire-category	54E52	54H05 03E15	G-delta, nowhere dense, meagre and comeagre sets; Baire spaces
 54-general-topology/02-sequence-spaces	54E35	03E15 54C15 54B10	the metric of first differences on products of discrete spaces, retractions onto closed sets and countable products of metric spaces (54E35); trees, as in descriptive set theory (03E15)
 54-general-topology/03-polish-spaces	54E50	54E52 03E15	
