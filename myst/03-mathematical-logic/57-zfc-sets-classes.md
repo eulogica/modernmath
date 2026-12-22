@@ -21,20 +21,20 @@ members up to equivalence ({prf:ref}`def-extensional-equivalence` and
 {prf:ref}`prop-pre-set-equivalence`). The equivalence classes form a structure
 $M_\kappa$ ({prf:ref}`def-zfc-set-model`), which is isomorphic to $V_\kappa$
 ({prf:ref}`thm-pre-set-collapse` and {prf:ref}`cor-model-collapse`) and satisfies the
-axioms of Zermelo and Fraenkel with choice ({prf:ref}`thm-zfc-axioms-model` and
-{prf:ref}`cor-inaccessible-zfc`). This is the way in which set theory is formalised in
-Mathlib, and {prf:ref}`rem-zfset-mathlib` makes the comparison. The entry ends with the
+axioms of Zermelo– Fraenkel set theory with choice ({prf:ref}`thm-zfc-axioms-model` and
+{prf:ref}`cor-inaccessible-zfc`). The same construction gives a model of set theory in Lean's
+type theory ( {prf:ref}`rem-zfset-mathlib`). The entry ends with the
 classes over $V_\kappa$ ({prf:ref}`thm-classes-over-v-kappa`) and with a finite variant of
 the construction, the hereditarily finite lists with atoms
 ({prf:ref}`prop-hereditarily-finite-lists` and {prf:ref}`prop-lists-v-omega`).
 
-The axioms are those of Zermelo and Fraenkel with the axiom of choice, ZFC, as listed in
-p. 3 of {cite}`Jech2003`: extensionality, pairing, separation, union, power set, infinity,
-replacement, regularity and choice. A class is a collection of sets that is defined by a
-property, possibly with sets as parameters. The power set of $x$ is denoted by
-$\mathcal{P}(x)$, and $\bigcup x$ is the union of the elements of $x$. Ordinals are denoted by
-$\alpha,\beta,\lambda$; as in {prf:ref}`def-ordinal`, an ordinal is a transitive set that
-is well-ordered by $\in$. The supremum of an empty set of ordinals is $0$.
+The axioms are those of Zermelo– Fraenkel set theory with the axiom of choice, ZFC:
+extensionality, pairing, separation, union, power set, infinity, replacement, regularity and
+choice. A class is a collection of sets that is defined by a property, possibly with sets as
+parameters. The power set of $x$ is denoted by $\mathcal{P}(x)$, and $\bigcup x$ is the union of
+the elements of $x$. Ordinals are denoted by $\alpha,\beta,\lambda$; as in
+{prf:ref}`def-ordinal`, an ordinal is a transitive set that is well-ordered by $\in$. The
+supremum of an empty set of ordinals is $0$.
 
 :::{prf:lemma}
 :label: lem-least-transitive-set
@@ -51,15 +51,14 @@ that no element of $S$ is an element of $m$.
 $T_x=\bigcup_{n\in\mathbb{N}}S_n$, which is a set by the axioms of replacement and union. If
 $z\in y\in T_x$, then $y\in S_n$ for some $n$, and $z\in S_{n+1}\subseteq T_x$. So $T_x$ is
 transitive, and $x\in T_x$. If $T$ is another transitive set with $x\in T$, then
-$S_n\subseteq T$ for all $n$ by induction, so $T_x\subseteq T$ (see also
-Lemma 6.1 of {cite}`Jech2003`).
+$S_n\subseteq T$ for all $n$ by induction, so $T_x\subseteq T$.
 :::
 
 :::{prf:theorem} Induction on sets
 :label: thm-membership-induction
 
 1. Let $C$ be a class such that every set all of whose elements belong to $C$ belongs to
-   $C$. The class $C$ contains every set (Theorem 6.4 of {cite}`Jech2003`).
+   $C$. The class $C$ contains every set.
 1. There is no set $x$ with $x\in x$, there are no sets $x$ and $y$ with $x\in y$ and
    $y\in x$, and there is no sequence $(x_n)_{n\in\mathbb{N}}$ of sets with $x_{n+1}\in x_n$ for
    every $n$.
@@ -118,7 +117,7 @@ The sets $V_\alpha$ are defined for all ordinals $\alpha$ by recursion
 $$
 V_\alpha=\bigcup_{\beta<\alpha}\mathcal{P}(V_\beta).
 $$
-They form the *cumulative hierarchy* (p. 64 of {cite}`Jech2003`).
+They form the *cumulative hierarchy*.
 :::
 
 :::{prf:proposition} Computation of ranks
@@ -292,13 +291,12 @@ Let $W$ and $W'$ be well-ordered sets, and for $w\in W$ let $W_{<w}=\{v\in W:v<w
 
 1. There is exactly one function $F$ with domain $W$ such that $F(w)=\{F(v):v<w\}$ for every
    $w\in W$. It is given by $F(w)=\operatorname{otp}(W_{<w})$, and its image is
-   $\operatorname{otp}(W)$ (Theorem 2.12, proof of {cite}`Jech2003`). This image is von Neumann's
-   definition of the ordinal of $W$ (nos. 1, 2 and 5, pp. 200–202 of {cite}`vonNeumann1923`).
+   $\operatorname{otp}(W)$.
 1. A set is a von Neumann ordinal if and only if it is the order type of some
-   well-ordered set (Corollary 7H and Theorem 7L, pp. 187–191 of {cite}`Enderton1977`).
+   well-ordered set.
 1. $\operatorname{otp}(W)=\operatorname{otp}(W')$ if and only if $W$ and $W'$ are isomorphic,
    and $\operatorname{otp}(W)\in\operatorname{otp}(W')$ if and only if $W$ is isomorphic to
-   $W'_{<w}$ for some $w\in W'$ (nos. 14 and 15, p. 206 of {cite}`vonNeumann1923`).
+   $W'_{<w}$ for some $w\in W'$.
 1. $|\operatorname{otp}(W)|=|W|$ and $\operatorname{rank}(\operatorname{otp}(W))=
   \operatorname{otp}(W)$.
 :::
@@ -321,7 +319,7 @@ the second claim follows from the first one.
 {prf:ref}`prop-ordinals-hierarchy`(1) applies.
 :::
 
-In Mathlib an ordinal is an isomorphism class of well-ordered types, and
+Elsewhere an ordinal is an isomorphism class of well-ordered sets.
 {prf:ref}`prop-ordinals-order-types` describes the correspondence between these
 classes and the von Neumann ordinals.
 
@@ -358,8 +356,7 @@ $|V_{\omega+\alpha}|=\beth_\alpha\leq\beth_\lambda$ for $\alpha<\lambda$.
 :::{prf:definition} Ordered pair, product, function
 :label: def-kuratowski-pair
 
-The *ordered pair* of the sets $a$ and $b$ is $(a,b)=\{\{a\},\{a,b\}\}$
-(p. 7 of {cite}`Jech2003`). The *product* $x\times y$ of two sets consists of the pairs $(a,b)$
+The *ordered pair* of the sets $a$ and $b$ is $(a,b)=\{\{a\},\{a,b\}\}$. The *product* $x\times y$ of two sets consists of the pairs $(a,b)$
 with $a\in x$ and $b\in y$. A *function* from $x$ to $y$ is a subset $f$ of
 $x\times y$ such that for every $a\in x$ there is exactly one $b$ with $(a,b)\in f$; this
 $b$ is denoted by $f(a)$.
@@ -394,10 +391,12 @@ $f\subseteq x\times y$, which means that $F(a)\in y$ for every $a\in x$.
 :label: prop-hereditary-classes
 
 Let $A$ be a class. There is exactly one class $H$ such that, for every set $x$,
+
 $$
-x\in H\quad\text{if and only if}\quad x\in A\text{ and }x\subseteq H
+x\in H\quad\text{if and only if}\quad x\in A\text{ and }x\subseteq H.
 $$
-(Corollary 6.6 of {cite}`Jech2003`). The elements of $H$ are said to be *hereditarily* in $A$.
+
+The elements of $H$ are said to be *hereditarily* in $A$.
 :::
 
 :::{prf:proof}
@@ -419,8 +418,7 @@ $x\subseteq H'$, and so $x\in H$ is equivalent to $x\in H'$. By
 
 A set $x$ belongs to $V_\omega$ if and only if $x$ is finite and $x\subseteq V_\omega$. In the
 notation of {prf:ref}`prop-hereditary-classes`, $V_\omega$ is the class $H$ for the class
-$A$ of the finite sets; its elements are the *hereditarily finite sets*
-(Exercise 12.9 of {cite}`Jech2003`). Indeed, if $x\in V_\omega$, then $x\in V_{n+1}$ for some
+$A$ of the finite sets; its elements are the *hereditarily finite sets*. Indeed, if $x\in V_\omega$, then $x\in V_{n+1}$ for some
 $n$, so $x$ is a subset of the finite set $V_n$ by
 {prf:ref}`thm-von-neumann-hierarchy`(3) and
 {prf:ref}`prop-hierarchy-cardinality`(1). If $x$ is finite and
@@ -436,8 +434,6 @@ Let $\kappa$ be an inaccessible cardinal.
 1. $|V_\alpha|<\kappa$ for every $\alpha<\kappa$, and $|V_\kappa|=\kappa$.
 1. A set $x$ belongs to $V_\kappa$ if and only if $x\subseteq V_\kappa$ and $|x|<\kappa$.
 
-That $|V_\kappa|=\kappa$, and that $|x|<\kappa$ for every $x\in V_\kappa$, is stated in the
-proof of Lemma 12.13 of {cite}`Jech2003`.
 :::
 
 :::{prf:proof}
@@ -512,6 +508,7 @@ Let $P$ be the set of the pre-sets over an inaccessible cardinal. The *extension
 equivalence* $x\equiv y$ between $x,y\in P$ is defined by recursion on $x$
 ({prf:ref}`thm-well-founded-induction`(2) and {prf:ref}`lem-pre-sets`(2)):
 $x\equiv y$ if and only if
+
 $$
 \begin{aligned}
 &\text{for every }\xi\in\operatorname{dom}(x)\text{ there is }\eta\in\operatorname{dom}(y)
@@ -520,6 +517,7 @@ $$
 \text{ with }x(\xi)\equiv y(\eta).
 \end{aligned}
 $$
+
 The pre-set $x$ is a *member* of $y$, in symbols $x\mathrel{E}y$, if
 $x\equiv y(\eta)$ for some $\eta\in\operatorname{dom}(y)$.
 :::
@@ -538,17 +536,18 @@ the empty set.
 
 Let $\kappa$ be an inaccessible cardinal and $P$ the set of the pre-sets over $\kappa$. There is
 exactly one function $\pi$ with domain $P$ such that
+
 $$
 \pi(x)=\{\pi(x(\xi)):\xi\in\operatorname{dom}(x)\}\quad\text{for every }x\in P.
 $$
+
 The image of $\pi$ is $V_\kappa$. For $x,y\in P$, $x\equiv y$ if and only if
 $\pi(x)=\pi(y)$, and $x\mathrel{E}y$ if and only if $\pi(x)\in\pi(y)$.
 :::
 
 :::{prf:proof}
 The function $\pi$ exists and is unique by recursion on the relation of
-{prf:ref}`lem-pre-sets`(2) ({prf:ref}`thm-well-founded-induction`(2)); see
-Example 6.13 of {cite}`Jech2003` for this construction.
+{prf:ref}`lem-pre-sets`(2) ({prf:ref}`thm-well-founded-induction`(2)).
 
 We show $\pi(x)\in V_\kappa$ by induction on $x$. If $\pi(x(\xi))\in V_\kappa$ for every
 $\xi\in\operatorname{dom}(x)$, then $\pi(x)$ is a subset of $V_\kappa$ with
@@ -611,7 +610,7 @@ Let $\kappa$ be an inaccessible cardinal. There is exactly one isomorphism from
 $(M_\kappa,\in)$ to $(V_\kappa,\in)$, that is, one bijection
 $\varphi\colon M_\kappa\to V_\kappa$ such that $b\in a$ if and only if
 $\varphi(b)\in\varphi(a)$, for $a,b\in M_\kappa$. The uniqueness is a case of Mostowski's
-collapsing theorem (Theorem 6.15 of {cite}`Jech2003`).
+collapsing theorem.
 :::
 
 :::{prf:proof}
@@ -648,10 +647,6 @@ Let $\kappa$ be an inaccessible cardinal and let $a,b\in M_\kappa$.
    ordered pairs $(c,F(c))=\{\{c\},\{c,F(c)\}\}$ with $c\in a$, for a function $F$ with
    $F(c)\in c$ for every $c\in a$.
 
-The assertion that $(V_\kappa,\in)$ satisfies the first-order axioms of ZFC is
-Lemma 12.13 of {cite}`Jech2003`; the external closure property (4) for $V_\kappa$
-follows from (12.21) in its proof, by which every function from an element of
-$V_\kappa$ to $V_\kappa$ belongs to $V_\kappa$.
 :::
 
 :::{prf:proof}
@@ -686,7 +681,7 @@ with $|f|\leq|a|<\kappa$. So $f\in V_\kappa$ by (2).
 
 Let $\kappa$ be an inaccessible cardinal. The structures $(M_\kappa,\in)$ and
 $(V_\kappa,\in)$, for the first-order language with one binary relation symbol, are
-models of ZFC (Lemma 12.13 of {cite}`Jech2003`).
+models of ZFC.
 :::
 
 :::{prf:proof}
@@ -704,19 +699,17 @@ so defined, gives the form of replacement in which each $u\in a$ has at most one
 
 :::
 
-:::{prf:remark} Mathlib's model of set theory
+:::{prf:remark} Sets in Lean's type theory
 :label: rem-zfset-mathlib
 
-In Mathlib a pre-set consists of a type of a fixed universe and a family of pre-sets
+In Lean's type theory a pre-set consists of a type of a fixed universe and a family of pre-sets
 indexed by this type. The type of pre-sets is an inductive type; this corresponds to
-{prf:ref}`lem-pre-sets`. The quotient by extensional equivalence is called
-`ZFSet`, and there is one such type for every universe. A type is called small
-if it is equivalent to a type of the fixed universe. In Mathlib the subsets of
-`ZFSet` that are the extension of an element are precisely the small ones,
-as in (2) of {prf:ref}`thm-zfc-axioms-model`. The Mathlib theorem
-`Cardinal.small_iff_lift_mk_lt_univ` states that a type is small for a given
-universe if and only if its cardinality, lifted to a common universe, is less than
-`Cardinal.univ`, the cardinality of the type of all ordinals of the given universe.
+{prf:ref}`lem-pre-sets`. The elements of the quotient by extensional equivalence are the sets,
+and there is one such type of sets for every universe. A type is called small if it is
+equivalent to a type of the fixed universe. The collections of sets that are the extension of a
+set are precisely the small ones, as in (2) of {prf:ref}`thm-zfc-axioms-model`. A type is small
+for a given universe if and only if its cardinality, lifted to a common universe, is less than
+the cardinality of the type of all ordinals of the given universe.
 
 A *Grothendieck universe* is a transitive set $U$ closed under unordered
 pairs, power sets and unions of arbitrary families $(x_i)_{i\in I}$ of members of
@@ -724,11 +717,9 @@ $U$ indexed by a set $I\in U$. These are external closure conditions: the family
 need not be definable over $U$. The empty set is a Grothendieck universe. In ZFC the
 nonempty Grothendieck universes are exactly the sets $V_\kappa$ for $\kappa=\omega$
 and for the inaccessible cardinals $\kappa$, and the additional condition
-$\omega\in U$ excludes the case $\kappa=\omega$. The appendix by N. Bourbaki to
-Exposé I of SGA 4 puts the universes whose elements are well-founded sets, called
-artinian there, in one-to-one correspondence with the strongly inaccessible cardinals
-in its sense, which include $0$ and $\aleph_0$
-(Exposé I, appendix, Sections 5–6 of {cite}`ArtinGrothendieckVerdier1972`).
+$\omega\in U$ excludes the case $\kappa=\omega$. Elsewhere $0$ and $\aleph_0$ are also called
+strongly inaccessible. The universes whose elements are well-founded sets, also called
+artinian, are then in one-to-one correspondence with the strongly inaccessible cardinals.
 
 To prove the characterisation in ZFC, let $U$ be a nonempty Grothendieck universe and
 let $\kappa$ be the ordinal consisting of all the ordinals in $U$. Since $U$ is nonempty,
@@ -753,24 +744,21 @@ The converse for inaccessible $\kappa$ follows from {prf:ref}`prop-inaccessible-
 and for $V_\omega$ it follows from {prf:ref}`ex-hereditarily-finite-sets`, since
 pairs, power sets and finite unions of hereditarily finite sets are hereditarily finite.
 
-Suppose that a set-theoretic interpretation of Lean's type theory sends the types of
-a universe to the elements of a Grothendieck universe $V_\kappa$ with
-$\omega\in V_\kappa$, and the inductive type of pre-sets to the corresponding
-well-founded trees. Then
-the extensional quotient of these trees is isomorphic to $(V_\kappa,\in)$: collapse a tree to
-the set of the collapses of its immediate subtrees. The proof of
-{prf:ref}`thm-pre-set-collapse` applies, since the index sets have cardinality less
-than $\kappa$ and every such cardinal is represented by an index set in the
-universe. The identification depends on such an interpretation: Lean's type theory does not
-tie a type universe to a specified ordinal of ZFC. Within Lean, the Mathlib theorem
-`Cardinal.IsInaccessible.univ` shows that the cardinality of the type of all
-ordinals of a fixed universe is inaccessible as a cardinal of a higher universe.
+Suppose that a set-theoretic interpretation of Lean's type theory sends the types of a universe
+to the elements of a Grothendieck universe $V_\kappa$ with $\omega\in V_\kappa$, and the
+inductive type of pre-sets to the corresponding well-founded trees. Then the extensional
+quotient of these trees is isomorphic to $(V_\kappa,\in)$: collapse a tree to the set of the
+collapses of its immediate subtrees. The proof of {prf:ref}`thm-pre-set-collapse` applies, since
+the index sets have cardinality less than $\kappa$ and every such cardinal is represented by an
+index set in the universe. The identification depends on such an interpretation: Lean's type
+theory does not tie a type universe to a specified ordinal of ZFC. Within Lean, the cardinality
+of the type of all ordinals of a fixed universe is inaccessible as a cardinal of a higher
+universe.
 
-The subset $A$ in (3) and the function $F$ in (4) of {prf:ref}`thm-zfc-axioms-model`
-are arbitrary, whereas the first-order schemata of separation and replacement of
-ZFC concern only subsets and functions defined by formulas with parameters. Thus
-(3) and (4) are external closure properties, and Mathlib proves them in this form for
-`ZFSet`.
+The subset $A$ in (3) and the function $F$ in (4) of {prf:ref}`thm-zfc-axioms-model` are
+arbitrary, whereas the first-order schemata of separation and replacement of ZFC concern only
+subsets and functions defined by formulas with parameters. Thus (3) and (4) are external closure
+properties, and the sets of Lean's type theory have them in this form.
 
 These properties are strictly stronger than first-order satisfaction: if an inaccessible
 cardinal exists, then $V_\delta\models\mathrm{ZFC}$ does not imply that $\delta$ is
@@ -789,11 +777,9 @@ property (4) of {prf:ref}`thm-zfc-axioms-model` fails: the function from
 $\omega\in V_\delta$ to $V_\delta$ taking $j$ to $\alpha_j$ has a range of rank
 $\delta$, which does not belong to $V_\delta$.
 
-If ZFC is consistent, the existence of an inaccessible cardinal cannot be proved in ZFC
-(Theorem 12.12 of {cite}`Jech2003`). So the existence of $\kappa$ is an additional
+If ZFC is consistent, the existence of an inaccessible cardinal cannot be proved in ZFC. So the existence of $\kappa$ is an additional
 assumption in this part of the entry. If $\kappa$ is the least inaccessible cardinal, then
-$V_\kappa$ is a model of ZFC in which there is no inaccessible cardinal
-(p. 167 of {cite}`Jech2003`).
+$V_\kappa$ is a model of ZFC in which there is no inaccessible cardinal.
 
 :::
 
@@ -803,11 +789,13 @@ $V_\kappa$ is a model of ZFC in which there is no inaccessible cardinal
 Let $\kappa$ be an inaccessible cardinal. A *class* over $V_\kappa$ is a subset $A$
 of $V_\kappa$. It *is a set* over $V_\kappa$ if $A\in V_\kappa$, and it is a
 *proper class* otherwise. For a class $A$ let
+
 $$
 \bigcup A=\{x:x\in y\text{ for some }y\in A\},\quad
 \bigcap A=\{x\in V_\kappa:x\in y\text{ for every }y\in A\},\quad
 P(A)=\{x\in V_\kappa:x\subseteq A\}.
 $$
+
 These are again classes over $V_\kappa$.
 :::
 
@@ -917,10 +905,10 @@ is a proper list, and so is $m'$. By (2), $l$ is a member of $m'$, so $l'\sim l\
 for a component $m'_j$ of $m'$, and $l'$ is a member of $m'$ by (1).
 :::
 
-If it can be decided whether two atoms are equal, then the recursion that defines $\sim$
-is an algorithm that decides, after finitely many steps, whether two lists are equivalent
-and whether one list is a member of another one. This is the purpose of the hereditarily
-finite lists in Mathlib. Without atoms they represent the hereditarily finite sets.
+If it can be decided whether two atoms are equal, then the recursion that defines $\sim$ is an
+algorithm that decides, after finitely many steps, whether two lists are equivalent and whether
+one list is a member of another one. Without atoms the hereditarily finite lists represent the
+hereditarily finite sets.
 
 :::{prf:proposition}
 :label: prop-lists-v-omega
@@ -946,32 +934,90 @@ $\pi(l)=\pi(m)$. Finally $l$ is a member of $m$ if and only if $\pi(l)=\pi(m_j)$
 that is, $\pi(l)\in\pi(m)$.
 :::
 
-:::{prf:remark} History
+:::{prf:remark} The collapsing theorem
 :label: rem-zfc-sets-history
 
-The historical notes on p. 71 of {cite}`Jech2003` trace the rank of a set to Mirimanoff
-(1917), the axiom of regularity to von Neumann (1925) and the transitive collapse to
-Mostowski (1949), and note that Skolem had considered a principle similar to regularity
-earlier. Von Neumann's axiom states that no function on the natural numbers yields a
-descending sequence under membership (Axiom VI.4, p. 239 of {cite}`vonNeumann1925`), and Mostowski proves
-that a well-founded extensional relation whose field is a set is isomorphic to the
-membership relation on a transitive set (Theorem 3, p. 147 of {cite}`Mostowski1949`).
 The recursion in {prf:ref}`thm-pre-set-collapse` is on the relation of being a
 component; the induced membership isomorphism on the extensional quotient
-in {prf:ref}`cor-model-collapse` is an instance of Mostowski's collapsing theorem.
+in {prf:ref}`cor-model-collapse` is an instance of Mostowski's collapsing theorem. This theorem
+says that a well-founded extensional relation whose field is a set is isomorphic to the
+membership relation on a transitive set.
 :::
+
+% history
+
+Zermelo gave the first system of axioms in 1908: extensionality, the existence of the empty set,
+of singletons and of pairs, separation, power set, union, choice and infinity
+{cite:p}`Zermelo1908`. In 1922 Fraenkel {cite:p}`Fraenkel1922` and Skolem, in a lecture at
+Helsinki {cite:p}`Skolem1923`, pointed out that these axioms do not yield certain large sets.
+The axiom of replacement fills the gap; its history is told by Kanamori {cite:p}`Kanamori2012`.
+The ordered pair of {prf:ref}`def-kuratowski-pair` was defined by Kuratowski in 1921 (p. 171 of
+{cite}`Kuratowski1921`).
+
+The picture of the hierarchy goes back to Mirimanoff, who studied in 1917 the sets without an
+infinite descending sequence under membership {cite:p}`Mirimanoff1917`. Mirimanoff described the
+ranks of these sets, and also the sets that are now called von Neumann ordinals, with a
+characterisation as in condition (4) of {prf:ref}`prop-von-neumann-ordinals` (Section 2 of
+{cite}`Kanamori2012`). Von Neumann defined the ordinals in 1923 as the sets of their
+predecessors (nos. 1, 2 and 5, pp. 200–202 of {cite}`vonNeumann1923`), and compared them there
+as in {prf:ref}`prop-ordinals-order-types`(3) (nos. 14 and 15, p. 206 of
+{cite}`vonNeumann1923`). Condition (2) of the same proposition was proposed as the definition by
+Bernays, in a letter to Gödel of 1931 (p. 59 of {cite}`Kanamori2012`). An axiom of regularity
+stands in von Neumann's axiomatisation of 1925, in the form that no function on the natural
+numbers yields a descending sequence under membership (Axiom VI.4, p. 239 of
+{cite}`vonNeumann1925`); Skolem had considered a similar principle earlier (p. 71 of
+{cite}`Jech2003`). In 1929 von Neumann defined the sets $V_\alpha$ by transfinite recursion, and
+showed that the axiom of regularity is equivalent to the statement that every set belongs to one
+of them, and that it is consistent with the other axioms if these are consistent
+({cite}`vonNeumann1929Consistency`; Section 3 of {cite}`Kanamori2012`).
+
+Zermelo's paper of 1930 is the first in which replacement and regularity stand together among
+the axioms. It determines the models of these axioms, which are built in stages from a set of
+atoms: the number of stages is $\omega$ or an inaccessible cardinal ({cite}`Zermelo1930`;
+Section 3 of {cite}`Kanamori2012`). This is the origin of {prf:ref}`thm-zfc-axioms-model`. That
+a rank $V_\delta$ below an inaccessible cardinal $\kappa$ can be an elementary substructure of
+$V_\kappa$, as in {prf:ref}`rem-zfset-mathlib`, is due to Montague and Vaught
+{cite:p}`MontagueVaught1959`, as Jech records in the notes to Chapter 12 {cite:p}`Jech2003`.
+Mostowski proved the collapsing theorem in 1949 (Theorem 3, p. 147 of {cite}`Mostowski1949`).
+Grothendieck universes come from the seminar SGA 4, where an appendix by Bourbaki compares them
+with the strongly inaccessible cardinals (Exposé I, appendix, Sections 5–6 of
+{cite}`ArtinGrothendieckVerdier1972`); the cardinals $0$ and $\aleph_0$ are included there.
+Williams proved in 1969, in Gödel's set theory with the axiom of foundation, that they are the
+sets $V_\kappa$ with $\kappa$ inaccessible {cite:p}`Williams1969`.
+
+The model of sets as trees of types comes from Aczel, who used it in 1978 to interpret a
+constructive set theory in Martin-Löf's type theory {cite:p}`Aczel1978`. Werner adapted the
+construction in 1997 to the calculus of inductive constructions, on which Coq is based, and
+interpreted ZFC in it with the help of an axiom of choice for types. With the converse
+interpretation this compares universes of types with inaccessible cardinals
+{cite:p}`Werner1997`. {prf:ref}`def-pre-set` and {prf:ref}`def-extensional-equivalence` transfer
+Aczel's construction to functions on ordinals.
+
+For set theory in ZFC the text follows Jech's book: the axioms are those of the list on p. 3 of
+{cite}`Jech2003`, and the hierarchy, induction on sets and the collapse are treated in Chapter 6
+of {cite}`Jech2003`. That $V_\kappa$ is a model of ZFC for an inaccessible $\kappa$ is Lemma
+12.13 of {cite}`Jech2003`. The equality $|V_\kappa|=\kappa$ is stated in the proof of this
+lemma, and part (4) of {prf:ref}`thm-zfc-axioms-model` follows from formula (12.21) there. The
+description of the von Neumann ordinals as order types is also in Enderton's book (pp. 187–191
+of {cite}`Enderton1977`).
 
 % formalisation-note
 
+The model $M_\kappa$ follows the construction of the type `ZFSet` of sets in Mathlib
+({prf:ref}`rem-zfset-mathlib`). The cardinality of the type of all ordinals of a universe, which
+describes the small types in that remark, is called `Cardinal.univ`; that it is inaccessible in
+a higher universe is the theorem `Cardinal.IsInaccessible.univ`. In Mathlib an ordinal is an
+isomorphism class of well-ordered types ({prf:ref}`prop-ordinals-order-types`), and the
+hereditarily finite lists serve to decide the equivalence and the membership of finite sets.
+
 Many of the statements of this entry have counterparts in Mathlib, in the files
 `Mathlib/SetTheory/ZFC/PSet.lean`, `Basic.lean` and `Class.lean` and
-`Mathlib/SetTheory/Lists.lean` (by Mario Carneiro), `Rank.lean` and
-`Cardinal.lean` (by Dexin Zhang), `Ordinal.lean` and `VonNeumann.lean` (by
-Violeta Hernández Palacios). {prf:ref}`prop-pre-set-equivalence`,
-{prf:ref}`thm-zfc-axioms-model` and {prf:ref}`thm-classes-over-v-kappa` have counterparts there
-for a universe of types in the place of an inaccessible cardinal
-({prf:ref}`rem-zfset-mathlib`). Not in Mathlib are the least transitive set in
-{prf:ref}`lem-least-transitive-set`, the uniqueness in
-{prf:ref}`prop-ordinals-order-types`(1), part (2) of
-{prf:ref}`prop-inaccessible-hierarchy`, the isomorphisms with $V_\kappa$ and with
-$V_\omega$, and the satisfaction of the axioms as first-order sentences.
+`Mathlib/SetTheory/Lists.lean` (by Mario Carneiro), `Rank.lean` and `Cardinal.lean` (by Dexin
+Zhang), `Ordinal.lean` and `VonNeumann.lean` (by Violeta Hernández Palacios).
+{prf:ref}`prop-pre-set-equivalence`, {prf:ref}`thm-zfc-axioms-model` and
+{prf:ref}`thm-classes-over-v-kappa` have counterparts there for a universe of types in the place
+of an inaccessible cardinal ({prf:ref}`rem-zfset-mathlib`). Not in Mathlib are the least
+transitive set in {prf:ref}`lem-least-transitive-set`, the uniqueness in
+{prf:ref}`prop-ordinals-order-types`(1), part (2) of {prf:ref}`prop-inaccessible-hierarchy`, the
+isomorphisms with $V_\kappa$ and with $V_\omega$, and the satisfaction of the axioms as
+first-order sentences.

@@ -12,7 +12,7 @@ Quasi-isometries, for which the estimates need only hold up to an additive const
 
 Let $X$ and $Y$ be pseudometric spaces, $f\colon X\to Y$ a map and $K\ge0$ a real number.
 
-1. The map $f$ is *$K$-Lipschitz* if $d(f(x),f(x'))\le K\,d(x,x')$ for all $x,x'\in X$, and it is *Lipschitz* if it is $K$-Lipschitz for some $K$ (Chapter 1, Section 1, p. 11 of {cite}`BenyaminiLindenstrauss2000`).
+1. The map $f$ is *$K$-Lipschitz* if $d(f(x),f(x'))\le K\,d(x,x')$ for all $x,x'\in X$, and it is *Lipschitz* if it is $K$-Lipschitz for some $K$.
 1. For $A\subseteq X$, the map $f$ is *$K$-Lipschitz on $A$* if its restriction to $A$ is $K$-Lipschitz. It is *locally Lipschitz* if every point of $X$ has a neighbourhood on which $f$ is Lipschitz.
 1. The map $f$ is *$K$-antilipschitz* if $d(x,x')\le K\,d(f(x),f(x'))$ for all $x,x'\in X$, and it is *antilipschitz* if it is $K$-antilipschitz for some $K$.
 
@@ -82,7 +82,6 @@ Let $X$ be a pseudometric space, $A\subseteq X$ a nonempty subset and $K\ge0$.
 1. Let $I$ be a nonempty set and $\ell^\infty(I)$ the metric space of the bounded functions $u\colon I\to\mathbb{R}$, with $d(u,v)=\sup_{i\in I}|u(i)-v(i)|$. Every $K$-Lipschitz map $A\to\ell^\infty(I)$ extends to a $K$-Lipschitz map
    $X\to\ell^\infty(I)$. In particular every $K$-Lipschitz map from $A$ to $\mathbb{R}^n$ with the maximum metric extends to a $K$-Lipschitz map $X\to\mathbb{R}^n$.
 
-For metric spaces, the existence of the extensions in (1) and (2) is contained in Lemma 1.1(ii) of {cite}`BenyaminiLindenstrauss2000`, with the same formula for $g$.
 :::
 
 :::{prf:proof}
@@ -197,6 +196,30 @@ $(f(x_n))$ converges to a point $f(x)$ with $x\in A$, and $d(x_n,x)\le L\,d(f(x_
 1. The Euclidean metric and the maximum metric on $\mathbb{R}^n$ satisfy the inequalities of {prf:ref}`prop-bi-lipschitz-maps`(3) with $L=\sqrt{n}$ ({prf:ref}`prop-finite-product-metric`(2)).
 
 :::
+
+% history
+
+Lipschitz maps take their name from a condition in the theory of differential equations. In 1868
+Lipschitz proved the existence and uniqueness of the solutions of a system of ordinary
+differential equations whose right-hand side satisfies it in the unknown functions
+{cite:p}`Lipschitz1868`. The method, by polygons, was that of Euler and Cauchy; the course that
+Moigno published in 1844 after Cauchy's lectures had assumed a bounded and continuous derivative
+(Section 5 of {cite}`BufetovZavolokin2025`).
+
+The extension of Lipschitz functions was found in 1934. McShane proved
+{prf:ref}`thm-lipschitz-extension`(1) for subsets of an arbitrary metric space (Theorem 1 of
+{cite}`McShane1934`), and Whitney gave the same construction in a footnote to the paper on the
+extension of differentiable functions (p. 63 of {cite}`Whitney1934`). Both used the formula with
+the supremum; the one with the infimum was used by Czipszer and Gehér in 1955
+({cite}`CzipszerGeher1955`; {cite}`Gutev2024`). In the same year 1934 Kirszbraun showed that
+Lipschitz maps from a subset of a Euclidean space to a Euclidean space extend with the same
+constant {cite:p}`Kirszbraun1934`. For the Euclidean metric this does not follow from
+{prf:ref}`thm-lipschitz-extension`(2), which concerns the maximum metric.
+
+The definition and the extension theorem follow the first chapter of the book of Benyamini and
+Lindenstrauss {cite:p}`BenyaminiLindenstrauss2000`, whose Lemma 1.1 contains the existence of
+the extensions for metric spaces. The results on locally Lipschitz, antilipschitz and
+bi-Lipschitz maps are arranged as in Mathlib.
 
 % formalisation-note
 

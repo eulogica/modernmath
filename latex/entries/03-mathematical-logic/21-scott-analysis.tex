@@ -1,55 +1,55 @@
 \section{The Scott analysis}\label{sec:scott-analysis}
 
-Scott showed that a countable structure is determined up to isomorphism by a
+Scott's isomorphism theorem says that a countable structure is determined up to isomorphism by a
 single $L_{\omega_1\omega}$ sentence. The ranks of these sentences measure the
 complexity of isomorphism: on an invariant Borel class, isomorphism is Borel
 exactly when the Scott ranks of its members are bounded below $\omega_1$, and
-then it is reducible to an iterated Friedman--Stanley jump. Hjorth's
+then it is reducible to an iterated Friedman--Stanley jump. A
 topological version of the analysis applies to every Polish $S_\infty$-space,
-and leads to the theorems of Hjorth, Kechris and Louveau on the potential Borel
-classes of orbit equivalence relations of $S_\infty$.
+and leads to a description of the orbit equivalence relations of $S_\infty$ in low potential Borel
+classes.
 
 \begin{definition}[Quantifier rank and $\alpha$-equivalence]\label{def:alpha-equivalence}
 \uses{def:infinitary-logic}
+\source{\cite[Definition~12.1.1]{Gao2009}; \cite[Definitions~12.1.2 and~12.1.5]{Gao2009};
+  \cite[Definition~12.1.3 and Lemma~12.1.4]{Gao2009}}
 The \emph{quantifier rank} $\mathrm{qr}(\varphi)$ of an $L_{\omega_1\omega}$
 formula is $0$ for atomic formulas, unchanged by negation, the supremum of the
 ranks of the members for countable conjunctions and disjunctions, and increased
-by $1$ by a quantifier \cite[Definition~12.1.1]{Gao2009}. For
+by $1$ by a quantifier. For
 $M,N\in\mathrm{Mod}(L)$, tuples $a,b$ of the same length and $\alpha<\omega_1$,
 $(M,a)\equiv_\alpha(N,b)$ if $M\models\varphi[a]\iff N\models\varphi[b]$ for every
 formula $\varphi$ with $\mathrm{qr}(\varphi)\leq\alpha$; $M\equiv_\alpha N$ is the
 case of empty tuples, and $(M,a)\equiv_\infty(N,b)$ means
-$(M,a)\equiv_\alpha(N,b)$ for all $\alpha<\omega_1$
-\cite[Definitions~12.1.2 and~12.1.5]{Gao2009}. For each $M$, $a$ and $\alpha$
+$(M,a)\equiv_\alpha(N,b)$ for all $\alpha<\omega_1$. For each $M$, $a$ and $\alpha$
 there is a \emph{canonical Scott formula} $\varphi^{M,a}_\alpha$ of rank $\alpha$
-such that $(M,a)\equiv_\alpha(N,b)$ if and only if $N\models\varphi^{M,a}_\alpha[b]$
-\cite[Definition~12.1.3 and Lemma~12.1.4]{Gao2009}.
+such that $(M,a)\equiv_\alpha(N,b)$ if and only if $N\models\varphi^{M,a}_\alpha[b]$.
 \end{definition}
 
-\begin{lemma}[Karp]\label{lem:karp}
+\begin{lemma}[Equivalence in all ranks]\label{lem:karp}
 \uses{def:alpha-equivalence}
+\source{\cite[Lemma~12.1.6]{Gao2009}}
 For countable structures $M,N$ and tuples $a,b$, $(M,a)\equiv_\infty(N,b)$ if and
 only if there is an isomorphism of $M$ onto $N$ that maps $a$ to $b$. In
-particular, $M\equiv_\infty N$ if and only if $M\cong N$
-\cite[Lemma~12.1.6]{Gao2009}.
+particular, $M\equiv_\infty N$ if and only if $M\cong N$.
 \end{lemma}
 
 \begin{definition}[Scott rank and Scott sentence]\label{def:scott-rank}
 \uses{def:alpha-equivalence, lem:karp}
+\source{\cite[Definition~12.1.7]{Gao2009}}
 The \emph{Scott rank} $\mathrm{sr}(M)$ of $M\in\mathrm{Mod}(L)$ is the least
 ordinal $\alpha$ such that, for all tuples $a,b$ of the same length,
 $\varphi^{M,a}_\alpha=\varphi^{M,b}_\alpha$ implies
 $\varphi^{M,a}_{\alpha+1}=\varphi^{M,b}_{\alpha+1}$. The \emph{canonical Scott
 sentence} $\varphi_M$ of $M$ is the conjunction of $\varphi^{M,\emptyset}_{\mathrm{sr}(M)}$
 with, for every $n$ and every $a\in\mathbb{N}^n$, the sentence
-$\forall v_0\dots\forall v_{n-1}\bigl(\varphi^{M,a}_{\mathrm{sr}(M)}\to\varphi^{M,a}_{\mathrm{sr}(M)+1}\bigr)$
-\cite[Definition~12.1.7]{Gao2009}.
+$\forall v_0\dots\forall v_{n-1}\bigl(\varphi^{M,a}_{\mathrm{sr}(M)}\to\varphi^{M,a}_{\mathrm{sr}(M)+1}\bigr)$.
 \end{definition}
 
-\begin{theorem}[Scott]\label{thm:scott}
+\begin{theorem}[Scott's isomorphism theorem]\label{thm:scott}
 \uses{def:scott-rank}
-For $M,N\in\mathrm{Mod}(L)$ the following are equivalent
-\cite[Theorem~12.1.8]{Gao2009}.
+\source{\cite[Theorem~12.1.8]{Gao2009}}
+For $M,N\in\mathrm{Mod}(L)$ the following are equivalent.
 \begin{enumerate}
 \item $M\cong N$.
 \item $N\models\varphi_M$.
@@ -59,19 +59,21 @@ For $M,N\in\mathrm{Mod}(L)$ the following are equivalent
 
 \begin{definition}[Iterated jumps]\label{def:iterated-jumps}
 \uses{def:jump}
+\source{\cite[Notations~12.2.5 and~12.2.6]{Gao2009}}
 Define equivalence relations ${=^{\alpha+}}$, for $\alpha<\omega_1$, on
 products of copies of $\mathcal{N}$ by ${=^{0+}}=\mathrm{id}(\mathcal{N})$,
 ${=^{(\alpha+1)+}}=({=^{\alpha+}})^+$ (Definition~\ref{def:jump}), and, for a
 limit $\lambda$, ${=^{\lambda+}}$ the product of the relations ${=^{\alpha+}}$,
 $\alpha<\lambda$. Each ${=^{\alpha+}}$ is a $\boldsymbol{\Pi}^0_{1+2\alpha}$
 equivalence relation, Borel bireducible with an orbit equivalence relation of
-$S_\infty$ \cite[Notations~12.2.5 and~12.2.6]{Gao2009}.
+$S_\infty$.
 \end{definition}
 
 \begin{theorem}\label{thm:borel-isomorphism-scott}
 \uses{thm:scott, def:invariant-borel-class, def:iterated-jumps}
-Let $\varphi$ be an $L_{\omega_1\omega}$ sentence. The following are equivalent
-\cite[Theorem~12.2.4 and Corollary~12.2.8]{Gao2009}.
+\source{\cite[Theorem~12.2.4 and Corollary~12.2.8]{Gao2009};
+  \cite[Lemmas~12.2.1 and~12.2.7]{Gao2009}}
+Let $\varphi$ be an $L_{\omega_1\omega}$ sentence. The following are equivalent.
 \begin{enumerate}
 \item $\cong_\varphi$ is Borel.
 \item There is $\alpha<\omega_1$ such that $\cong_\varphi$ coincides with
@@ -81,60 +83,60 @@ Let $\varphi$ be an $L_{\omega_1\omega}$ sentence. The following are equivalent
 \item There is $\alpha<\omega_1$ such that ${\cong_\varphi}\leq_B{=^{\alpha+}}$.
 \end{enumerate}
 Each $\equiv_\alpha$ is a Borel equivalence relation whose classes are
-$\boldsymbol{\Pi}^0_{1+2\alpha}$, and it is Borel reducible to ${=^{\alpha+}}$
-\cite[Lemmas~12.2.1 and~12.2.7]{Gao2009}.
+$\boldsymbol{\Pi}^0_{1+2\alpha}$, and it is Borel reducible to ${=^{\alpha+}}$.
 \end{theorem}
 
 \begin{corollary}\label{cor:borel-s-infinity-orbits}
 \uses{thm:borel-isomorphism-scott, thm:s-infinity-spaces-sentences, thm:non-archimedean}
+\source{\cite[Corollary~12.2.9]{Gao2009}}
 Let $G$ be a closed subgroup of $S_\infty$ and $X$ a standard Borel $G$-space.
 Then $E^X_G$ is Borel if and only if $E^X_G\leq_B{=^{\alpha+}}$ for some
-$\alpha<\omega_1$ \cite[Corollary~12.2.9]{Gao2009}.
+$\alpha<\omega_1$.
 \end{corollary}
 
 \begin{remark}\label{rem:scott-rank-bounds}
 \uses{def:scott-rank, thm:borel-isomorphism-scott}
-Nadel proved that $\mathrm{sr}(M)$ is at most the least ordinal not computable
-relative to $M$; Nadel's own statement bounds the quantifier rank of the
-canonical Scott sentence of $M$ by $o(M)+\omega$, where $o(M)$ is the least
-ordinal of an admissible set on which $M$ lives \cite[Theorem~3.3]{Nadel1974}. Sacks deduced that $\cong_\varphi$ is Borel if and only if,
+\source{\cite[Theorem~3.3]{Nadel1974}; \cite[Theorems~12.3.3 and~12.3.4]{Gao2009}}
+The Scott rank $\mathrm{sr}(M)$ is at most the least ordinal not computable
+relative to $M$. The quantifier rank of the
+canonical Scott sentence of $M$ is at most $o(M)+\omega$, where $o(M)$ is the least
+ordinal of an admissible set on which $M$ lives. Moreover, $\cong_\varphi$ is Borel if and only if,
 for some $\alpha<\omega_1$, every model $M$ of $\varphi$ with
 $\mathrm{sr}(M)>\alpha$ has Scott rank below the least ordinal not computable
-relative to $M$
-\cite[Theorems~12.3.3 and~12.3.4]{Gao2009}.
+relative to $M$.
 \end{remark}
 
-\begin{theorem}[Hjorth]\label{thm:hjorth-scott}
+\begin{theorem}[Topological Scott analysis]\label{thm:hjorth-scott}
 \uses{def:g-space, thm:scott}
-Let $X$ be a Polish $S_\infty$-space. Hjorth assigns to each $x\in X$, by
-transfinite recursion on the basic open sets of $X$ and of $S_\infty$, a
+\source{\cite[Definitions~12.4.1 and~12.4.6, and Theorem~12.4.8]{Gao2009};
+  \cite[Section~6.1]{Hjorth2000}}
+Let $X$ be a Polish $S_\infty$-space. A transfinite recursion on the basic open sets of $X$ and of
+$S_\infty$ assigns to each $x\in X$ a
 countable ordinal $\gamma(x)$ and an invariant $\varphi(x)$, a hereditarily
 countable set, such that $x\mathrel{E^X_{S_\infty}}y$ if and only if
-$\varphi(x)=\varphi(y)$ \cite[Definitions~12.4.1 and~12.4.6, and
-Theorem~12.4.8]{Gao2009}, \cite[Section~6.1]{Hjorth2000}. The same argument
+$\varphi(x)=\varphi(y)$. The same argument
 applies to every Polish group with a neighbourhood base at the identity of
-clopen subgroups, that is, to every closed subgroup of $S_\infty$
-\cite[Section~6.1]{Hjorth2000}.
+clopen subgroups, that is, to every closed subgroup of $S_\infty$.
 \end{theorem}
 
 \begin{definition}[Potential Borel classes]\label{def:potential-class}
 \uses{def:borel-hierarchy, thm:change-of-topology}
+\source{\cite[Definition~12.5.1]{Gao2009}; \cite[Lemma~12.5.4]{Gao2009}}
 An equivalence relation $E$ on a Polish space $X$ is \emph{potentially
 $\boldsymbol{\Pi}^0_\alpha$}, or \emph{potentially
 $\boldsymbol{\Sigma}^0_\alpha$}, if there is a Polish topology on $X$, finer
 than the given one, in which $E$ is a $\boldsymbol{\Pi}^0_\alpha$, or
-$\boldsymbol{\Sigma}^0_\alpha$, subset of $X\times X$
-\cite[Definition~12.5.1]{Gao2009}. Such an equivalence relation is Borel. For
+$\boldsymbol{\Sigma}^0_\alpha$, subset of $X\times X$. Such an equivalence relation is Borel. For
 an orbit equivalence relation $E^X_G$ of a Polish $G$-space, being potentially
 $\boldsymbol{\Pi}^0_\alpha$ is the same as being Borel reducible to a
 $\boldsymbol{\Pi}^0_\alpha$ equivalence relation on a Polish space, and likewise
-for $\boldsymbol{\Sigma}^0_\alpha$ \cite[Lemma~12.5.4]{Gao2009}.
+for $\boldsymbol{\Sigma}^0_\alpha$.
 \end{definition}
 
 \begin{proposition}\label{prop:low-potential-classes}
 \uses{def:potential-class, def:smooth, cor:silver-dichotomy}
-Let $E$ be an equivalence relation on a Polish space
-\cite[Lemmas~12.5.2 and~12.5.3]{Gao2009}.
+\source{\cite[Lemmas~12.5.2 and~12.5.3]{Gao2009}}
+Let $E$ be an equivalence relation on a Polish space.
 \begin{enumerate}
 \item $E$ is potentially $\boldsymbol{\Sigma}^0_1$ if and only if
   $E\leq_B\mathrm{id}(\mathbb{N})$, if and only if $E$ is Borel with countably
@@ -144,14 +146,50 @@ Let $E$ be an equivalence relation on a Polish space
 \end{enumerate}
 \end{proposition}
 
-\begin{theorem}[Hjorth--Kechris--Louveau]\label{thm:hkl-potential}
+\begin{theorem}[Orbit equivalence relations of $S_\infty$ in low potential classes]\label{thm:hkl-potential}
 \uses{def:potential-class, thm:hjorth-scott, def:countable-er, def:jump}
+\source{\cite[Theorem~12.5.5]{Gao2009}; \cite[Theorem~6.11]{Hjorth2000};
+  \cite[Theorem~12.5.7]{Gao2009}}
 Let $X$ be a Polish $S_\infty$-space and $E=E^X_{S_\infty}$.
 \begin{enumerate}
-\item $E$ is potentially $\boldsymbol{\Pi}^0_3$ if and only if $E\leq_B{=^+}$
-  \cite[Theorem~12.5.5]{Gao2009}, \cite[Theorem~6.11]{Hjorth2000}.
+\item $E$ is potentially $\boldsymbol{\Pi}^0_3$ if and only if $E\leq_B{=^+}$.
 \item The following are equivalent: $E$ is potentially
   $\boldsymbol{\Sigma}^0_2$; $E$ is potentially $\boldsymbol{\Sigma}^0_3$; $E$
-  is essentially countable \cite[Theorem~12.5.7]{Gao2009}.
+  is essentially countable.
 \end{enumerate}
 \end{theorem}
+
+\history
+
+Scott published the theorem that a countable structure is determined up to isomorphism by one sentence of
+$L_{\omega_1\omega}$ in 1965 \cite{Scott1965}. In the same volume Karp characterised the structures that
+satisfy the same infinitary sentences by systems of partial isomorphisms \cite{Karp1965}, whence
+Lemma~\ref{lem:karp}. In 1974 Nadel bounded the ranks by means of admissible sets: Nadel's own statement
+is the bound $o(M)+\omega$ on the quantifier rank of the canonical Scott sentence
+\cite[Theorem~3.3]{Nadel1974}, and Gao proves the bound on the Scott rank itself
+\cite[Theorem~12.3.3]{Gao2009}. Gao credits the criterion at the end of
+Remark~\ref{rem:scott-rank-bounds} to Sacks \cite[Theorem~12.3.4]{Gao2009}.
+
+In 1989 Friedman and Stanley compared the classes of well-founded trees of bounded countable rank, up to
+isomorphism \cite[Section~1.2]{FriedmanStanley1989}; Gao explains that these are, in essence, the iterated
+jumps \cite[Section~13.2]{Gao2009}. Becker and Kechris proved in 1996 that
+isomorphism on an invariant Borel class is Borel exactly when the Scott ranks are bounded below
+$\omega_1$, and that every Borel orbit equivalence relation of $S_\infty$ is reducible to isomorphism of
+well-founded extensional relations of bounded countable rank
+\cite[Sections~7.1 and~7.3]{BeckerKechris1996}; this is
+Corollary~\ref{cor:borel-s-infinity-orbits} in another form. Friedman extended this in 2000 to all Borel
+equivalence relations that admit classification by countable structures \cite{Friedman2000}.
+
+Potential Borel classes appear in a paper of Louveau of 1994, which gives an elementary proof of a theorem
+of Harrington: for every Borel class there is a Borel equivalence relation that is not Borel reducible to
+one in that class \cite{Louveau1994}. Hjorth, Kechris and Louveau determined the potential classes of the
+Borel orbit equivalence relations of closed subgroups of $S_\infty$ in 1998, together with the invariants
+that classify them \cite{HKL1998}. Theorem~\ref{thm:hkl-potential} gives the lowest cases. The case of
+$\boldsymbol{\Sigma}^0_2$ was known from the work of Hjorth and Kechris on countable models
+\cite{HjorthKechris1996}. Hjorth's book of 2000 recasts the Scott analysis for arbitrary
+Polish $S_\infty$-spaces, as in Theorem~\ref{thm:hjorth-scott} \cite[Section~6.1]{Hjorth2000}, and then
+extends it to actions of all Polish groups \cite[Section~6.2]{Hjorth2000}.
+
+The text follows Chapter~12 of Gao's book \cite{Gao2009}, with the bound of Nadel from the original paper.
+Other definitions of the Scott rank are in use; Montalb\'an proposed one in 2015 that is tied to the
+complexity of the Scott sentences of the structure \cite{Montalban2015}.

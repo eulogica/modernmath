@@ -43,21 +43,18 @@ extensions, whose closed subgroups correspond to the intermediate fields. Every
 closed subgroup of a profinite group is an intersection of open subgroups.
 
 The last four subsections treat free profinite groups and the abstract finitely
-generated subgroups that they contain. Their main results come from a preprint of
-Lupini posted on Zenodo {cite}`LupiniNonindicable2026`, which has not been refereed: a
+generated subgroups that they contain. Their main result is a
 finitely presented subgroup of the free profinite group of rank two whose
 abelianisation is finite and nontrivial ({prf:ref}`thm-nonindicable-subgroup`), so
 that free profinite groups of rank at least two are not locally indicable
-({prf:ref}`cor-free-profinite-not-locally-indicable`). The results credited to the
-preprint are proved below by its arguments.
+({prf:ref}`cor-free-profinite-not-locally-indicable`).
 
 :::{prf:definition} Profinite groups
 :label: def-profinite-group
 
 A *profinite group* is a topological group topologically isomorphic to
 an inverse limit of finite discrete groups; if the groups are finite
-$p$-groups for a prime $p$, it is a *pro-$p$ group*
-(Definition 8.5.6 of {cite}`AussenhoferDikranjanGiordanoBruno2022`; Section 5.1 of {cite}`EnglerPrestel2005`).
+$p$-groups for a prime $p$, it is a *pro-$p$ group*.
 :::
 
 :::{prf:theorem}
@@ -71,20 +68,17 @@ For a topological group $G$ the following are equivalent:
    of neighbourhoods of $e_G$.
 
 In that case $G$ is topologically isomorphic to the inverse limit of the
-finite groups $G/N$, for $N$ the open normal subgroups of $G$
-(Remark 8.5.5 and Corollary 8.5.7 of {cite}`AussenhoferDikranjanGiordanoBruno2022`; Section 5.1 of {cite}`EnglerPrestel2005`).
+finite groups $G/N$, for $N$ the open normal subgroups of $G$.
 :::
 
 :::{prf:proof}
 A product of finite discrete groups is compact, Hausdorff and totally
-disconnected, and so is every closed subgroup of it; this gives (i)$\Rightarrow$(ii)
-(Section 5.1 of {cite}`EnglerPrestel2005`). Van Dantzig's theorem
+disconnected, and so is every closed subgroup of it; this gives (i)$\Rightarrow$(ii). Van Dantzig's theorem
 ({prf:ref}`thm-van-dantzig`) gives (ii)$\Rightarrow$(iii). Under (iii) the open
 normal subgroups have finite index, by compactness, and $G$, being complete
 ({prf:ref}`prop-locally-compact-complete`), is its own completion, which is
 the inverse limit of the finite groups $G/N$ by
-{prf:ref}`prop-linear-completion`
-(Remark 8.5.5 of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
+{prf:ref}`prop-linear-completion`.
 :::
 
 :::{prf:proposition}
@@ -93,18 +87,16 @@ the inverse limit of the finite groups $G/N$ by
 Let $G$ be a profinite group. Every open subgroup of $G$ is closed and of
 finite index, and a closed subgroup has finite index if and only if it is
 open. Every closed subgroup $H$ is profinite, being the inverse limit of the
-groups $HU/U$ for $U$ the open normal subgroups of $G$
-(Section 5.1 of {cite}`EnglerPrestel2005`). For every closed normal subgroup $L$,
+groups $HU/U$ for $U$ the open normal subgroups of $G$. For every closed normal subgroup $L$,
 the quotient $G/L$ is topologically isomorphic to the inverse limit of the
-finite groups $G/LU$ (Chapter III, §7, no. 3, Proposition 3(a) of {cite}`Bourbaki1989`).
+finite groups $G/LU$.
 :::
 
 :::{prf:proposition} Closed subgroups as intersections of open subgroups
 :label: prop-profinite-closed-intersection
 
 Let $G$ be a profinite group. Every closed subgroup $H$ of $G$ is the
-intersection of the open subgroups of $G$ that contain $H$
-(Proposition 2.1.4(d) of {cite}`RibesZalesskii2010`).
+intersection of the open subgroups of $G$ that contain $H$.
 :::
 
 :::{prf:proof}
@@ -119,8 +111,7 @@ $U$ is normal, $HU$ is a subgroup, and it is open because it contains $U$
 :label: cor-profinite-closed-normal-intersection
 
 Every closed normal subgroup $H$ of a profinite group $G$ is the intersection
-of the open normal subgroups of $G$ that contain $H$
-(Proposition 2.1.4(d) of {cite}`RibesZalesskii2010`).
+of the open normal subgroups of $G$ that contain $H$.
 :::
 
 :::{prf:proof}
@@ -133,24 +124,20 @@ subgroups $HU$ are normal when $H$ is.
 
 For a prime $p$, the group $\mathbb{J}_p$ of $p$-adic integers is the inverse
 limit of the cyclic groups $\mathbb{Z}/p^n\mathbb{Z}$ under the canonical
-projections, and it is the completion of $\mathbb{Z}$ in its $p$-adic topology
-(Example 3.3.8 and Exercise 7.3.10 of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
+projections, and it is the completion of $\mathbb{Z}$ in its $p$-adic topology.
 The inverse limit $\widehat{\mathbb{Z}}$ of all the groups
 $\mathbb{Z}/n\mathbb{Z}$, ordered by divisibility, contains $\mathbb{Z}$ as a
 dense subgroup, every open subgroup of it is of the form $m\widehat{\mathbb{Z}}$,
-and $\widehat{\mathbb{Z}}\cong\prod_p\mathbb{J}_p$
-(Section 5.1 of {cite}`EnglerPrestel2005`).
+and $\widehat{\mathbb{Z}}\cong\prod_p\mathbb{J}_p$.
 :::
 
 :::{prf:proposition} Profinite completions
 :label: prop-profinite-completion
 
 If a group $G$ is residually finite, its profinite topology is Hausdorff and
-the completion of $G$ in this topology is a profinite group
-(Remark 8.5.8 of {cite}`AussenhoferDikranjanGiordanoBruno2022`). The compact
+the completion of $G$ in this topology is a profinite group. The compact
 topology of a profinite group is coarser than its profinite topology, and the
-two need not coincide
-(Remark 8.5.8 and Exercise 8.7.10 of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
+two need not coincide.
 :::
 
 :::{prf:theorem} Galois groups
@@ -161,11 +148,10 @@ $G(N/K)$ the topology in which the groups $G(N/F)$, for $F$ the intermediate
 fields that are finite Galois extensions of $K$, form a basis of
 neighbourhoods of the identity. Then $G(N/K)$ is a profinite group,
 topologically isomorphic to the inverse limit of the finite Galois groups
-$G(F/K)$ under restriction (Section 5.1 of {cite}`EnglerPrestel2005`), and the
+$G(F/K)$ under restriction, and the
 maps $E\mapsto G(N/E)$ and $H\mapsto\mathrm{Fix}\,H$ are mutually inverse,
 inclusion-reversing bijections between the fields $E$ with $K\subseteq
-E\subseteq N$ and the closed subgroups $H$ of $G(N/K)$
-(Theorem 5.1.2 of {cite}`EnglerPrestel2005`).
+E\subseteq N$ and the closed subgroups $H$ of $G(N/K)$.
 :::
 
 :::{prf:remark}
@@ -181,34 +167,30 @@ groups.
 (sec-free-profinite-groups)=
 ## Free profinite groups, Sylow subgroups and projectivity
 
-The following subsections concern free profinite groups and the abstract finitely
-generated subgroups that they contain. This one gathers the notions of the theory of
-profinite groups on which they rest: free profinite and free pro-$p$ groups, the
-completions of an abstract group, Sylow subgroups, projective profinite groups and
-Frattini covers, as Ribes and Zalesskii present them {cite}`RibesZalesskii2010`. In
-these subsections a homomorphism between profinite groups is continuous, while a
-homomorphism whose domain is an abstract group carries no continuity requirement; a
-subset of a profinite group *topologically generates* the closed subgroup that
-it generates; $C_m$ is a cyclic group of order $m$, $F_d$ is the abstract free group of
-rank $d$, and $G_{\mathrm{ab}}=G/[G,G]$ is the abelianisation of an abstract group $G$.
+The following subsections concern free profinite groups and the abstract finitely generated
+subgroups that they contain. This one gathers the notions of the theory of profinite groups on
+which they rest: free profinite and free pro-$p$ groups, the completions of an abstract group,
+Sylow subgroups, projective profinite groups and Frattini covers. In these subsections a
+homomorphism between profinite groups is continuous, while a homomorphism whose domain is an
+abstract group carries no continuity requirement; a subset of a profinite group *topologically
+generates* the closed subgroup that it generates; $C_m$ is a cyclic group of order $m$, $F_d$ is
+the abstract free group of rank $d$, and $G_{\mathrm{ab}}=G/[G,G]$ is the abelianisation of an
+abstract group $G$.
 
 :::{prf:definition} Free profinite groups
 :label: def-free-profinite-group
 
 Let $G$ be a profinite group. A subset $Y$ of $G$ *converges to $e$* if every
 open subgroup of $G$ contains all but finitely many elements of $Y$; a map from a set
-to $G$ converges to $e$ if its image does
-(Section 3.3 of {cite}`RibesZalesskii2010`). Let $X$ be a set. A *free profinite group
+to $G$ converges to $e$ if its image does. Let $X$ be a set. A *free profinite group
 on $X$* is a profinite group $F$ that contains $X$ as a subset converging to $e$ and
 such that, for every profinite group $G$ and every map $\mu\colon X\to G$ converging to
 $e$ whose image topologically generates $G$, there is a unique continuous homomorphism
-$F\to G$ extending $\mu$ (Section 3.3 and Lemma 3.3.4 of {cite}`RibesZalesskii2010`). A
+$F\to G$ extending $\mu$. A
 *free pro-$p$ group on $X$*, for a prime $p$, is defined in the same way, with
 pro-$p$ groups in place of profinite groups. These groups exist and are unique up to an
-isomorphism that is the identity on $X$ (Proposition 3.3.2 and
-Section 3.3 of {cite}`RibesZalesskii2010`); $X$ is a *basis* of $F$, and the cardinality of
-a basis, which does not depend on the basis, is the *rank* of $F$
-(Lemma 3.3.5(a) of {cite}`RibesZalesskii2010`). For a positive integer $d$, $\widehat{F}_d$
+isomorphism that is the identity on $X$; $X$ is a *basis* of $F$, and the cardinality of
+a basis, which does not depend on the basis, is the *rank* of $F$. For a positive integer $d$, $\widehat{F}_d$
 denotes the free profinite group of rank $d$.
 :::
 
@@ -221,19 +203,18 @@ the normal subgroups of $G$ of finite $p$-power index, and the *profinite
 completion* $\widehat{G}$ of $G$ is the inverse limit of the finite groups $G/N$, for
 $N$ the normal subgroups of $G$ of finite index, with the quotient maps $G/N\to G/N'$
 for $N\le N'$; each comes with the homomorphism from $G$ whose components are the
-quotient maps $G\to G/N$, and its image is dense
-(Example 2.1.6 and Section 3.2 of {cite}`RibesZalesskii2010`). Every homomorphism $\varphi$
+quotient maps $G\to G/N$, and its image is dense. Every homomorphism $\varphi$
 from $G$ to a pro-$p$ group (respectively, a profinite group) $P$ is the composite of
 this homomorphism and a unique continuous homomorphism from $G^{\widehat{p}}$
-(respectively, $\widehat{G}$) to $P$ (Lemma 3.2.1 of {cite}`RibesZalesskii2010`): indeed
+(respectively, $\widehat{G}$) to $P$: indeed
 $\varphi^{-1}(U)$ is a normal subgroup of $G$ of finite $p$-power (respectively,
 finite) index for every open normal subgroup $U$ of $P$, so that $\varphi$ is continuous
 for the topology on $G$ to which that lemma refers. For a residually finite group this is the
-completion in the profinite topology (Section 3.2 of {cite}`RibesZalesskii2010`) (compare
+completion in the profinite topology (compare
 {prf:ref}`prop-profinite-completion`).
 :::
 
-:::{prf:proposition} Propositions 3.3.6 and 3.3.15 of {cite}`RibesZalesskii2010`
+:::{prf:proposition}
 :label: prop-free-group-completions
 
 Let $\Phi$ be an abstract free group on a finite set $X$ and let $p$ be a prime. The
@@ -245,19 +226,17 @@ is a free pro-$p$ group of rank $r$.
 :::
 
 :::{prf:proof}
-If $X$ is empty there is nothing to prove. Otherwise
-(Proposition 3.3.15 of {cite}`RibesZalesskii2010`), applied to the cyclic group $C_p$ of
-order $p$ and to the class of finite $p$-groups, which contains every finite group
-whose composition factors are all of order $p$, shows that $\Phi$ is residually a
+If $X$ is empty there is nothing to prove. Otherwise $\Phi$ is residually a
 finite $p$-group: the normal subgroups of $\Phi$ of finite $p$-power index meet in
 $\{e\}$. This intersection is the kernel of the canonical homomorphism to
 $\Phi^{\widehat{p}}$, and it contains the kernel of the canonical homomorphism to
-$\widehat{\Phi}$. By Proposition 3.3.6 of {cite}`RibesZalesskii2010`, applied to the class
-of all finite groups and to the class of finite $p$-groups, $\widehat{\Phi}$ and
+$\widehat{\Phi}$. The completion of $\Phi$ for the class
+of all finite groups, or for the class of finite $p$-groups, has the universal property of a free group on $X$ for that
+class, so $\widehat{\Phi}$ and
 $\Phi^{\widehat{p}}$ are free on $X$.
 :::
 
-:::{prf:proposition} Lemma 3.3.11 of {cite}`RibesZalesskii2010`
+:::{prf:proposition}
 :label: prop-free-profinite-retract
 
 Let $F$ be a free profinite group on a set $X$ and let $Y\subseteq X$. The closed
@@ -274,15 +253,14 @@ Let $F'$ be a free profinite group on $Y$. The map from $X$ to $F'$ that is the
 identity on $Y$ and sends $X\setminus Y$ to $e$ converges to $e$ and has an image
 that topologically generates $F'$, so it extends to a continuous homomorphism
 $\varphi\colon F\to F'$; and the inclusion of $Y$ in $F$ extends to a continuous
-homomorphism $\sigma\colon F'\to F$, with $\varphi\sigma$ the identity of $F'$
-(Lemma 3.3.11 and its proof of {cite}`RibesZalesskii2010`). Thus $\sigma$ is injective,
+homomorphism $\sigma\colon F'\to F$, with $\varphi\sigma$ the identity of $F'$. Thus $\sigma$ is injective,
 and being continuous on a compact group it is a topological isomorphism onto its
 image, which is closed and topologically generated by $Y$, hence equal to $F_Y$. The
 homomorphism $\rho=\sigma\varphi$ has the stated values. The last assertions follow by
 choosing $Y$ with two elements, and with $d$ elements in a basis of $d'$ elements.
 :::
 
-:::{prf:theorem} Schreier formula, Theorem 3.6.2 of {cite}`RibesZalesskii2010`
+:::{prf:theorem} Schreier formula
 :label: thm-profinite-schreier
 
 Let $d$ be a positive integer and let $U$ be an open subgroup of $\widehat{F}_d$. Then
@@ -297,15 +275,14 @@ where each $n(p)$ is a nonnegative integer or $\infty$; divisibility, products a
 common multiples of supernatural numbers are defined exponent by exponent. Let $G$ be a
 profinite group and $H$ a closed subgroup. The *index* $[G:H]$ is the least common
 multiple of the indices $[G/U:HU/U]$, for $U$ the open normal subgroups of $G$, and the
-*order* of $G$ is $\#G=[G:\{e\}]$; for an open subgroup the index is the usual one
-(Section 2.3 and Proposition 2.3.2 of {cite}`RibesZalesskii2010`). The group $G$ is a pro-$p$
+*order* of $G$ is $\#G=[G:\{e\}]$; for an open subgroup the index is the usual one. The group $G$ is a pro-$p$
 group, for a prime $p$, exactly when $\#G$ is a power of $p$ (possibly
-$p^\infty$) (Section 2.3 of {cite}`RibesZalesskii2010`). A *Sylow $p$-subgroup* of $G$
+$p^\infty$). A *Sylow $p$-subgroup* of $G$
 is a closed subgroup $P$ of $G$ that is a pro-$p$ group and whose index $[G:P]$ is not
-divisible by $p$ (Section 2.3 of {cite}`RibesZalesskii2010`).
+divisible by $p$.
 :::
 
-:::{prf:theorem} Sylow, Corollary 2.3.6 of {cite}`RibesZalesskii2010`
+:::{prf:theorem} Sylow subgroups of profinite groups
 :label: thm-profinite-sylow
 
 Let $G$ be a profinite group and $p$ a prime. Then $G$ has a Sylow $p$-subgroup, every
@@ -313,7 +290,7 @@ closed subgroup of $G$ that is a pro-$p$ group is contained in a Sylow $p$-subgr
 and any two Sylow $p$-subgroups of $G$ are conjugate.
 :::
 
-:::{prf:lemma} Exercise 2.3.3(b) of {cite}`RibesZalesskii2010`
+:::{prf:lemma}
 :label: lem-sylow-image
 
 Let $\rho\colon K\to E$ be a continuous epimorphism of profinite groups, let $p$ be a
@@ -322,7 +299,6 @@ $p$-subgroup of $E$.
 :::
 
 :::{prf:proof}
-The argument is the one given in proof of Proposition 3.3 of {cite}`LupiniNonindicable2026`.
 The subgroup $\rho(L)$ is compact, hence closed. Let $U$ be an open normal subgroup of
 $E$ and $V=\rho^{-1}(U)$, an open normal subgroup of $K$. The homomorphism $\rho$
 induces an isomorphism $K/V\to E/U$ that maps $LV/V$ onto $\rho(L)U/U$, so
@@ -330,9 +306,9 @@ $[E/U:\rho(L)U/U]=[K/V:LV/V]$, which divides $[K:L]$ by the definition of the in
 Taking the least common multiple over $U$, $[E:\rho(L)]$ divides $[K:L]$, and so is not
 divisible by $p$. Moreover $\rho(L)U/U\cong L/(L\cap V)$ is a finite quotient of $L$
 by an open normal subgroup, hence a $p$-group, since $\#L$ is a power of $p$ and
-$\#L=[L:L\cap V]\,\#(L\cap V)$ (Proposition 2.3.2(d) of {cite}`RibesZalesskii2010`). As the
+$\#L=[L:L\cap V]\,\#(L\cap V)$. As the
 subgroups $\rho(L)\cap U$ form a basis of open normal subgroups of $\rho(L)$,
-$\#\rho(L)$ is a power of $p$ (Proposition 2.3.2(c) of {cite}`RibesZalesskii2010`), and
+$\#\rho(L)$ is a power of $p$, and
 $\rho(L)$ is a Sylow $p$-subgroup of $E$.
 :::
 
@@ -341,19 +317,17 @@ $\rho(L)$ is a Sylow $p$-subgroup of $E$.
 
 A profinite group $P$ is *projective* if for all continuous epimorphisms
 $\varphi\colon P\to B$ and $\alpha\colon A\to B$ of profinite groups there is a
-continuous homomorphism $\psi\colon P\to A$ with $\alpha\psi=\varphi$
-(Section 7.6 of {cite}`RibesZalesskii2010`). It suffices to require this when $A$ is finite
-(Lemma 7.6.1 of {cite}`RibesZalesskii2010`).
+continuous homomorphism $\psi\colon P\to A$ with $\alpha\psi=\varphi$. It suffices to require this when $A$ is finite.
 :::
 
-:::{prf:theorem} Corollary 7.7.6 of {cite}`RibesZalesskii2010`
+:::{prf:theorem}
 :label: thm-projective-sylow-free
 
 A profinite group is projective if and only if, for every prime $p$, its Sylow
 $p$-subgroups are free pro-$p$ groups.
 :::
 
-:::{prf:lemma} Lemma 7.6.3(a) and its proof of {cite}`RibesZalesskii2010`
+:::{prf:lemma}
 :label: lem-projective-closed-subgroup-free
 
 Let $K$ be a projective profinite group topologically generated by $d$ elements, for
@@ -377,24 +351,22 @@ isomorphism onto the closed subgroup $s(K)$.
 :label: def-frattini-cover
 
 The *Frattini subgroup* $\Phi(G)$ of a profinite group $G$ is the intersection
-of the maximal open subgroups of $G$ (Section 2.8 of {cite}`RibesZalesskii2010`). A
+of the maximal open subgroups of $G$. A
 continuous epimorphism $\varphi\colon K\to G$ of profinite groups is a *Frattini
-cover* of $G$ if $\ker\varphi\subseteq\Phi(K)$ (Section 2.8, after
-Lemma 2.8.15 of {cite}`RibesZalesskii2010`).
+cover* of $G$ if $\ker\varphi\subseteq\Phi(K)$.
 :::
 
 (sec-relative-pro-p-completions)=
 ## Relative pro-$p$ completions
 
-Let $\Gamma$ be an abstract group mapped onto a finite group with a kernel that is
-free of finite rank. The relative pro-$p$ completion of $\Gamma$, in the form constructed
-by Lupini {cite}`LupiniNonindicable2026`, keeps the finite quotient and replaces the
-kernel by its pro-$p$ completion; it agrees with the relative pro-$p$ completion of
-Hain and Matsumoto ({prf:ref}`rem-relative-completion-hain-matsumoto`). When $\Gamma$
-is a free product of cyclic groups of orders prime to $p$, the Sylow $p$-subgroups of
-the completion are free pro-$p$ groups
-({prf:ref}`cor-relative-completion-cyclic`), although every homomorphism from
-$\Gamma$ to a pro-$p$ group is trivial ({prf:ref}`rem-relative-completion-not-maximal`).
+Let $\Gamma$ be an abstract group mapped onto a finite group with a kernel that is free of
+finite rank. The relative pro-$p$ completion of $\Gamma$ keeps the finite quotient and replaces
+the kernel by its pro-$p$ completion; the construction given here agrees with the one by an
+inverse limit over all extensions with pro-$p$ kernel
+({prf:ref}`rem-relative-completion-hain-matsumoto`). When $\Gamma$ is a free product of cyclic
+groups of orders prime to $p$, the Sylow $p$-subgroups of the completion are free pro-$p$ groups
+({prf:ref}`cor-relative-completion-cyclic`), although every homomorphism from $\Gamma$ to a
+pro-$p$ group is trivial ({prf:ref}`rem-relative-completion-not-maximal`).
 
 :::{prf:lemma}
 :label: lem-characteristic-p-power-index
@@ -417,7 +389,7 @@ of the finitely many quotients $R/W$, for $W$ in the orbit, which are finite
 $p$-groups; so $V$ has finite $p$-power index.
 :::
 
-:::{prf:definition} Relative pro-$p$ completions, proof of Proposition 2.2 of {cite}`LupiniNonindicable2026`
+:::{prf:definition} Relative pro-$p$ completions
 :label: def-relative-pro-p-completion
 
 Let $\theta\colon\Gamma\to S$ be an epimorphism from an abstract group onto a finite
@@ -441,15 +413,13 @@ induces.
 :::{prf:remark}
 :label: rem-relative-completion-hain-matsumoto
 
-Hain and Matsumoto define the relative pro-$\ell$ completion of a discrete or profinite
+Let $\ell$ be a prime. The relative pro-$\ell$ completion of a discrete or profinite
 group $\Gamma$ with respect to a continuous homomorphism with dense image to a profinite
-group $P$ as the inverse limit of a system of profinite groups $G$, each receiving a
+group $P$ is defined in general as the inverse limit of a system of profinite groups $G$, each receiving a
 continuous homomorphism from $\Gamma$ with dense image and mapping continuously to $P$
-with pro-$\ell$ kernel, compatibly with the given homomorphism
-(Section 1 of {cite}`HainMatsumoto2009`); it has the corresponding universal property
-(Section 2.1 of {cite}`HainMatsumoto2009`). Take $\ell=p$ and the epimorphism
+with pro-$\ell$ kernel, compatibly with the given homomorphism; it has the corresponding universal property. Take $\ell=p$ and the epimorphism
 $\theta\colon\Gamma\to S$ of {prf:ref}`def-relative-pro-p-completion`. The finite
-members of their system are the quotients $\Gamma/N$ by the normal subgroups $N$ of
+members of this system are the quotients $\Gamma/N$ by the normal subgroups $N$ of
 $\Gamma$ contained in $R$ with $R/N$ a finite $p$-group. Every member $G$ is the inverse
 limit of its quotients by the open normal subgroups contained in the kernel of $G\to S$,
 which is open, and these quotients are finite members of the system; so the inverse
@@ -457,13 +427,12 @@ limit of the whole system is the inverse limit of the groups $\Gamma/N$. Every
 $V\in\mathcal V$ is such an $N$. If $R$ is finitely generated, every such $N$, being a
 normal subgroup of $R$ of finite $p$-power index, contains a member of $\mathcal V$
 ({prf:ref}`lem-characteristic-p-power-index`); so $\mathcal V$ is cofinal among these
-subgroups, and the inverse limit of the groups $\Gamma/N$ is $E$
-(Lemma 1.1.9 of {cite}`RibesZalesskii2010`), compatibly with the maps from $\Gamma$ and to $S$.
+subgroups, and the inverse limit of the groups $\Gamma/N$ is $E$, compatibly with the maps from $\Gamma$ and to $S$.
 Thus, for $R$ finitely generated, the relative pro-$p$ completion of $\Gamma$ with respect
-to $\theta$ in the sense of Hain and Matsumoto is $E$.
+to $\theta$ in this general sense is $E$.
 :::
 
-:::{prf:proposition} Proposition 2.2 of {cite}`LupiniNonindicable2026`
+:::{prf:proposition}
 :label: prop-relative-pro-p-completion
 
 Let $\theta\colon\Gamma\to S$ be an epimorphism from an abstract group onto a finite
@@ -487,15 +456,14 @@ Since $R$ is finitely generated and has finite index in $\Gamma$, the groups $\G
 $\Delta$ are finitely generated. The group $E$ is an inverse limit of finite groups,
 hence profinite. The composite of $\iota$ with each projection $E\to\Gamma/V$ is
 surjective; so $\iota(\Gamma)$ and $E$ have the same images in all the groups
-$\Gamma/V$, and $\iota(\Gamma)$ is dense (Corollary 1.1.8 of {cite}`RibesZalesskii2010`).
+$\Gamma/V$, and $\iota(\Gamma)$ is dense.
 The homomorphism $\bar\theta$ factors through a projection, so it is continuous, and
 $\bar\theta\iota=\theta$, which is surjective.
 
 The kernel of $\bar\theta$ consists of the elements of $E$ whose components lie in the
 subgroups $R/V$, so it is the inverse limit of the groups $R/V$. By
 {prf:ref}`lem-characteristic-p-power-index`, $\mathcal V$ is cofinal among the normal
-subgroups of $R$ of finite $p$-power index, so this inverse limit is $R^{\widehat{p}}$
-(Lemma 1.1.9 of {cite}`RibesZalesskii2010`), compatibly with the maps from $R$. The kernel of
+subgroups of $R$ of finite $p$-power index, so this inverse limit is $R^{\widehat{p}}$, compatibly with the maps from $R$. The kernel of
 $\iota$ is $\bigcap_{V\in\mathcal V}V$. Every normal subgroup of $R$ of finite
 $p$-power index contains a member of $\mathcal V$, and these normal subgroups meet in
 $\{e\}$ because the canonical homomorphism from the free group $R$ of finite rank to
@@ -509,7 +477,7 @@ $p$-power index. Then $W\cap R$ is normal in $R$, and $R/(W\cap R)$ embeds in
 $\Delta/W$, so its order is a power of $p$; {prf:ref}`lem-characteristic-p-power-index`
 gives $V\in\mathcal V$ with $V\le W\cap R\le W$. Thus $\mathcal V$ is cofinal among the
 normal subgroups of $\Delta$ of finite $p$-power index, and $\varprojlim_{V\in\mathcal
-V}\Delta/V$ is $\Delta^{\widehat{p}}$ (Lemma 1.1.9 of {cite}`RibesZalesskii2010`). An element of
+V}\Delta/V$ is $\Delta^{\widehat{p}}$. An element of
 $E$ lies in $\bar\theta^{-1}(T)$ exactly when its components lie in the subgroups
 $\Delta/V$, so $\bar\theta^{-1}(T)=\varprojlim_{V\in\mathcal V}\Delta/V$, compatibly with
 the maps from $\Delta$, and it is a pro-$p$ group. As $\bar\theta$ is a continuous
@@ -524,7 +492,7 @@ conjugate to $\bar\theta^{-1}(T)$ ({prf:ref}`thm-profinite-sylow`), hence free p
 of rank $r$.
 :::
 
-:::{prf:corollary} Corollary 2.3 of {cite}`LupiniNonindicable2026`
+:::{prf:corollary}
 :label: cor-relative-completion-cyclic
 
 Let $p$ be a prime, let $\Gamma=C_{m_1}*\cdots*C_{m_k}$ be the free product of finitely
@@ -564,7 +532,7 @@ gives the remaining assertions.
 In the setting of {prf:ref}`cor-relative-completion-cyclic`, if $\Gamma\ne\{e\}$,
 the relative completion $E$, which contains a copy of $\Gamma$, is not the pro-$p$
 completion of $\Gamma$: every homomorphism from
-$\Gamma$ to a pro-$p$ group $P$ is trivial (Remark 2.4 of {cite}`LupiniNonindicable2026`).
+$\Gamma$ to a pro-$p$ group $P$ is trivial.
 Indeed the image of a factor $C_{m_i}$ in each finite $p$-group $P/U$, for $U$ an open
 normal subgroup of $P$, has order dividing both $m_i$ and a power of $p$, so it is
 trivial, and these factors generate $\Gamma$. The construction of $E$ keeps the finite
@@ -574,18 +542,16 @@ quotient $S$ while completing the free kernel $R$ at $p$.
 (sec-fibre-products-finite-perfect)=
 ## Fibre products over a finite perfect group
 
-A finite group $S$ is *perfect* if $S=[S,S]$. Given epimorphisms
-$\theta_i\colon\Gamma_i\to S$, the *fibre product* of the groups $\Gamma_i$ over
-$S$ is the subgroup of $\prod_i\Gamma_i$ of the tuples $(g_i)_i$ for which
-$\theta_i(g_i)$ does not depend on $i$. Lupini takes, for every prime $p$ dividing the
-order of a finite perfect group $S$, a free product $\Gamma_p$ of cyclic groups of
-orders prime to $p$ mapped onto $S$, and compares the abstract fibre product $H$ of the
-groups $\Gamma_p$ with the fibre product $K$ of their relative pro-$p$ completions
-{cite}`LupiniNonindicable2026`. The abstract group $H$ has finite abelianisation, while
-$K$ is projective and embeds in a free profinite group of finite rank
-({prf:ref}`prop-fibre-product-construction`). Here $\operatorname{Hom}(G,\mathbb{Q})$
-is the group of homomorphisms from an abstract group $G$ to the additive group of
-$\mathbb{Q}$, with no topology involved.
+A finite group $S$ is *perfect* if $S=[S,S]$. Given epimorphisms $\theta_i\colon\Gamma_i\to S$,
+the *fibre product* of the groups $\Gamma_i$ over $S$ is the subgroup of $\prod_i\Gamma_i$ of
+the tuples $(g_i)_i$ for which $\theta_i(g_i)$ does not depend on $i$. For every prime $p$
+dividing the order of a finite perfect group $S$, this subsection takes a free product
+$\Gamma_p$ of cyclic groups of orders prime to $p$ mapped onto $S$, and it compares the abstract
+fibre product $H$ of the groups $\Gamma_p$ with the fibre product $K$ of their relative pro-$p$
+completions. The abstract group $H$ has finite abelianisation, while $K$ is projective and
+embeds in a free profinite group of finite rank ({prf:ref}`prop-fibre-product-construction`).
+Here $\operatorname{Hom}(G,\mathbb{Q})$ is the group of homomorphisms from an abstract group $G$
+to the additive group of $\mathbb{Q}$, with no topology involved.
 
 :::{prf:lemma}
 :label: lem-invariant-rational-character
@@ -612,7 +578,7 @@ $Rtr=Rt$ by normality, so $t_r=t$ and $r(t,r)=trt^{-1}$; the invariance of $\lam
 gives $\widetilde\lambda(r)=\lambda(r)$.
 :::
 
-:::{prf:lemma} Lemma 3.2 of {cite}`LupiniNonindicable2026`
+:::{prf:lemma}
 :label: lem-fibre-product-characters
 
 Let $S$ be a finite group and let $\theta_i\colon\Gamma_i\to S$, for $1\le i\le k$, be
@@ -670,7 +636,7 @@ $P/Z(P)$ would be trivial, making $P$ abelian and perfect, hence trivial. Thus $
 trivial.
 :::
 
-:::{prf:proposition} Section 3, after Proposition 3.3, and proof of Theorem 1.2 of {cite}`LupiniNonindicable2026`
+:::{prf:proposition}
 :label: prop-perfect-cyclic-presentations
 
 Let $S$ be a nontrivial finite group. Then $S$ is perfect, that is, $S=[S,S]$, if and
@@ -695,7 +661,7 @@ that sends the generator of $C_{m_j}$ to $s_j$, which exists by the universal pr
 the free product, is surjective and injective on each factor.
 :::
 
-:::{prf:proposition} Proposition 3.3 of {cite}`LupiniNonindicable2026`
+:::{prf:proposition}
 :label: prop-fibre-product-construction
 
 Let $S$ be a nontrivial finite group and $\pi$ the set of primes dividing $|S|$. For
@@ -743,8 +709,7 @@ tuples supported in a single coordinate generating it. By
 The hypotheses force $k_p\ge2$ for every $p\in\pi$: $k_p\ge1$ since $S\ne\{e\}$, and if
 $k_p=1$, then $\theta_p$ would identify $S$ with a cyclic group of order $m_{p,1}$,
 prime to $p$, although $p$ divides $|S|$. Let $g_1\in C_{m_{p,1}}$ and $g_2\in
-C_{m_{p,2}}$ be different from $e$. By the normal form theorem for free products
-(Chapter I, §1.2, Theorem 1 of {cite}`Serre2003`), $(g_1g_2)^n$ has the reduced
+C_{m_{p,2}}$ be different from $e$. By the normal form theorem for free products, $(g_1g_2)^n$ has the reduced
 decomposition $g_1g_2\cdots g_1g_2$ of length $2n$, so it is not $e$ for $n\ge1$, and
 $g_1g_2\ne g_2g_1$. So $\Gamma_p$ is infinite and not abelian, and $R_p$, of finite index
 $|S|$ in $\Gamma_p$, is infinite; so is $H\supseteq R_p$.
@@ -752,8 +717,7 @@ $|S|$ in $\Gamma_p$, is infinite; so is $H\supseteq R_p$.
 Torsion-freeness. Let $h=(g_p)_p\in H$ have finite order, and let $s$ be its common
 image. Writing $\Gamma_p=C_{m_{p,1}}*(C_{m_{p,2}}*\cdots*C_{m_{p,k_p}})$ and applying
 repeatedly that every finite subgroup of a free product of two groups lies in a
-conjugate of one of the factors (Chapter I, §4.3, Corollary to
-Theorem 8 of {cite}`Serre2003`), the finite group $\langle g_p\rangle$ lies in a conjugate of some
+conjugate of one of the factors, the finite group $\langle g_p\rangle$ lies in a conjugate of some
 factor $C_{m_{p,j}}$, so the order of $g_p$, and hence that of $s=\theta_p(g_p)$, is prime
 to $p$. This holds for every $p\in\pi$, while the order of $s$ divides $|S|$; so $s=e$
 and $h\in N$. A cyclic subgroup of a free group is free
@@ -809,14 +773,13 @@ proves (iii); write $P_q=\ker\bar\theta_q$.
 Fix $p\in\pi$ and let $\rho_p\colon K\to E_p$ be the projection. It is surjective: to
 lift $x\in E_p$, choose in every other coordinate an element mapped to $\bar\theta_p(x)$.
 Its kernel is $\prod_{q\in\pi,\,q\ne p}P_q$, whose order is a product of powers of primes
-$q\ne p$ (Proposition 2.3.2(g) of {cite}`RibesZalesskii2010`). Let $L$ be a Sylow $p$-subgroup
+$q\ne p$. Let $L$ be a Sylow $p$-subgroup
 of $K$. The order of $L\cap\ker\rho_p$ divides both $\#L$, a power of $p$, and
-$\#\ker\rho_p$ (Proposition 2.3.2(d) of {cite}`RibesZalesskii2010`), so $L\cap\ker\rho_p$ is
+$\#\ker\rho_p$, so $L\cap\ker\rho_p$ is
 trivial, and $\rho_p$ restricts to a topological isomorphism from $L$ onto $\rho_p(L)$,
 which is a Sylow $p$-subgroup of $E_p$ ({prf:ref}`lem-sylow-image`) and so a free
 pro-$p$ group ({prf:ref}`cor-relative-completion-cyclic`). For a prime
-$\ell\notin\pi$, $\#K=|S|\prod_q\#P_q$ (Proposition 2.3.2(d) and
-(g) of {cite}`RibesZalesskii2010`) is not divisible by $\ell$, so a Sylow $\ell$-subgroup of $K$,
+$\ell\notin\pi$, $\#K=|S|\prod_q\#P_q$ is not divisible by $\ell$, so a Sylow $\ell$-subgroup of $K$,
 whose order is a power of $\ell$ dividing $\#K$, is trivial, the free pro-$\ell$ group on
 the empty set. By {prf:ref}`thm-projective-sylow-free`, $K$ is projective. This
 proves (iv).
@@ -832,7 +795,7 @@ of rank $1+(d-1)(2-1)=d$. Thus $H\cong j(H)\le K$ is isomorphic to a subgroup of
 \widehat{F}_2$. This proves (v).
 :::
 
-:::{prf:theorem} Theorem 1.2 of {cite}`LupiniNonindicable2026`
+:::{prf:theorem}
 :label: thm-perfect-quotient-free-profinite
 
 Let $S$ be a nontrivial finite group with $S=[S,S]$ and let $\pi$ be the set of primes
@@ -851,7 +814,7 @@ isomorphic to a subgroup of $\widehat{F}_2$, which is isomorphic to a closed sub
 $\widehat{F}_d$ for $d\ge2$ ({prf:ref}`prop-free-profinite-retract`).
 :::
 
-:::{prf:proposition} Proposition 5.1 of {cite}`LupiniNonindicable2026`
+:::{prf:proposition}
 :label: prop-fibre-product-closure-perfect
 
 Let $S$, $\Gamma_p$, $\theta_p$, $H$, $K$ and $j$ be as in
@@ -869,14 +832,13 @@ $P_q=\ker\bar\theta_q$ and $\rho_p\colon K\to E_p$ of the proof of
 Fix $p\in\pi$, and let $f\colon E_p\to A$ be a continuous epimorphism onto a finite
 abelian group. As $E_p/P_p\cong S$ is perfect, its abelian quotient $A/f(P_p)$ is
 trivial, so $A=f(P_p)$ is a quotient of the pro-$p$ group $P_p$ by an open normal
-subgroup, hence a $p$-group (Proposition 2.3.2(d) of {cite}`RibesZalesskii2010`). Each
+subgroup, hence a $p$-group. Each
 factor $C_{m_{p,j}}$ of $\Gamma_p$ has order prime to $p$, so $f\iota_p$ kills it, and
 these factors generate $\Gamma_p$; since $\iota_p(\Gamma_p)$ is dense and $A$ is
 discrete, $f$ is trivial.
 
 Let $f\colon K\to C_\ell$ be a continuous homomorphism, for a prime $\ell$. Its image has
-order dividing $\#K=|S|\prod_q\#P_q$ (Proposition 2.3.2(d) and
-(g) of {cite}`RibesZalesskii2010`), so $f$ is trivial if $\ell\notin\pi$. If $\ell\in\pi$, the
+order dividing $\#K=|S|\prod_q\#P_q$, so $f$ is trivial if $\ell\notin\pi$. If $\ell\in\pi$, the
 image of $\ker\rho_\ell=\prod_{q\ne\ell}P_q$ has order dividing both $\ell$ and
 $\#\ker\rho_\ell$, which is prime to $\ell$, so $f$ factors through the continuous
 epimorphism $\rho_\ell$ of compact groups, as $f=f'\rho_\ell$ with $f'\colon E_\ell\to
@@ -900,14 +862,13 @@ finite abelian group $C_{m_{p,1}}$, extended to $\widehat{H}$, would give a nont
 continuous homomorphism from $K$ to $C_{m_{p,1}}$; so $\hat\jmath$ is not injective.
 :::
 
-:::{prf:proposition} Section 5, after Proposition 5.1 of {cite}`LupiniNonindicable2026`
+:::{prf:proposition}
 :label: prop-frattini-cover-retract
 
 Let $S$ and $K$ be as in {prf:ref}`prop-fibre-product-construction`, let
 $\pi_S\colon K\to S$ be the continuous epimorphism given by the common image, and let
 $\varphi\colon\widetilde{S}\to S$ be a Frattini cover of $S$ with $\widetilde{S}$
-projective, for instance the universal Frattini cover of $S$ constructed by Ershov and
-Fried (Section 1 and Theorem 1.1 of {cite}`ErshovFried1980`). Then there is a continuous
+projective, for instance the universal Frattini cover of $S$. Then there is a continuous
 epimorphism $\psi\colon K\to\widetilde{S}$ with $\varphi\psi=\pi_S$, and every continuous
 epimorphism $\psi\colon K\to\widetilde{S}$ has a continuous homomorphism
 $\sigma\colon\widetilde{S}\to K$ with $\psi\sigma=\mathrm{id}_{\widetilde{S}}$; so
@@ -916,25 +877,25 @@ of $K$, which is the image of the retraction $\sigma\psi$ of $K$.
 :::
 
 :::{prf:proof}
-Ershov and Fried call a surjective homomorphism a frattini cover when its kernel lies in
-the intersection of all maximal proper subgroups of its domain, and their universal
-Frattini cover $\widetilde{S}\to S$ of a finite group $S$ is such a cover of a profinite
-group that is projective in their sense (Section 1 and Theorem 1.1,
-p. 235 of {cite}`ErshovFried1980`). A maximal open subgroup $M$ of a profinite
+The universal
+Frattini cover $\widetilde{S}\to S$ of a finite group $S$ is an epimorphism
+from a profinite
+group $\widetilde{S}$ whose kernel lies in the intersection of all maximal
+proper subgroups of $\widetilde{S}$, and $\widetilde{S}$ has the lifting property of
+projective groups for homomorphisms with
+open kernel to finite groups. A maximal open subgroup $M$ of a profinite
 group is a maximal proper subgroup, since every subgroup containing $M$ is a union of
 cosets of $M$ and so is open; hence that kernel lies in $\Phi(\widetilde{S})$, and the
 universal Frattini cover is a Frattini cover in the sense of
-{prf:ref}`def-frattini-cover`. Their projectivity, tested on homomorphisms with
-open kernel to finite groups, gives projectivity in the sense of
-{prf:ref}`def-projective-profinite-group` by
-Lemma 7.6.1 of {cite}`RibesZalesskii2010`.
+{prf:ref}`def-frattini-cover`. The lifting property for homomorphisms with
+open kernel to finite groups gives projectivity in the sense of
+{prf:ref}`def-projective-profinite-group`, where finite groups $A$ suffice.
 
 The group $K$ is projective ({prf:ref}`prop-fibre-product-construction`), so the
 continuous epimorphisms $\pi_S$ and $\varphi$ give a continuous homomorphism
 $\psi\colon K\to\widetilde{S}$ with $\varphi\psi=\pi_S$. Its image $L$ is closed and
 $\varphi(L)=S$, so $L\ker\varphi=\widetilde{S}$, and since
-$\ker\varphi\subseteq\Phi(\widetilde{S})$, $L=\widetilde{S}$
-(Corollary 2.8.5 of {cite}`RibesZalesskii2010`). If $\psi\colon K\to\widetilde{S}$ is any
+$\ker\varphi\subseteq\Phi(\widetilde{S})$, $L=\widetilde{S}$. If $\psi\colon K\to\widetilde{S}$ is any
 continuous epimorphism, the projectivity of $\widetilde{S}$, applied to
 $\mathrm{id}_{\widetilde{S}}$ and $\psi$, gives $\sigma$ with
 $\psi\sigma=\mathrm{id}_{\widetilde{S}}$; then $\sigma$ is injective and continuous on a
@@ -942,7 +903,7 @@ compact group, hence a topological isomorphism onto its closed image, and $\sigm
 a continuous retraction of $K$ onto $\sigma(\widetilde{S})$.
 :::
 
-:::{prf:proposition} Proposition 5.2 of {cite}`LupiniNonindicable2026`
+:::{prf:proposition}
 :label: prop-fibre-product-no-perfect
 
 Let $H$ be as in {prf:ref}`prop-fibre-product-construction`. Then $\{e\}$ is
@@ -993,17 +954,16 @@ well.
 
 Let $\Sigma^*(2,3,5)$ be the group generated by the reflections in the sides of a
 spherical triangle with angles $\pi/2$, $\pi/3$, $\pi/5$, and $\Sigma(2,3,5)$ its subgroup
-of index two of the orientation-preserving elements (Section 2, p. 179 of {cite}`Milnor1975`).
-The group $\Sigma^*(2,3,5)$ has order $4/(\tfrac12+\tfrac13+\tfrac15-1)=120$
-(Corollary 2.4, p. 182 of {cite}`Milnor1975`), so $\Sigma(2,3,5)$ has order $60$, and
+of index two of the orientation-preserving elements.
+The group $\Sigma^*(2,3,5)$ has order $4/(\tfrac12+\tfrac13+\tfrac15-1)=120$, so $\Sigma(2,3,5)$ has order $60$, and
 $\Sigma(2,3,5)$ has the presentation with generators $\tau_1,\tau_2,\tau_3$ and relations
-$\tau_1^2=\tau_2^3=\tau_3^5=\tau_1\tau_2\tau_3=e$ (Corollary 2.5, p. 182 of {cite}`Milnor1975`).
+$\tau_1^2=\tau_2^3=\tau_3^5=\tau_1\tau_2\tau_3=e$.
 Eliminating $\tau_3=(\tau_1\tau_2)^{-1}$ gives the presentation of $T$, so $|T|=60$. Since
 $x^2=y^3=(xy)^5=e$, the assignment $a\mapsto x$, $b\mapsto y$ extends to a homomorphism
 $T\to A_5$, which is surjective, hence bijective.
 :::
 
-:::{prf:lemma} Lemma 3.1 and Corollary 3.2 of {cite}`Milnor1975`
+:::{prf:lemma}
 :label: lem-binary-icosahedral
 
 Let $\Gamma'$ be the group with generators $y_1,y_2,y_3$ and relations
@@ -1014,23 +974,22 @@ $y_3\mapsto(xy)^{-1}$ extends to an epimorphism $\Gamma'\to A_5$ with kernel $\{
 :::
 
 :::{prf:proof}
-As $c=y_1^2=y_2^3=y_3^5$, $c$ commutes with the generators, so it is central. By
-Lemma 3.1, p. 186 of {cite}`Milnor1975`, $\Gamma'$ is the centrally extended triangle group
+As $c=y_1^2=y_2^3=y_3^5$, $c$ commutes with the generators, so it is central. The
+group $\Gamma'$ is the centrally extended triangle group
 $\Gamma'(2,3,5)$, which contains a central subgroup $C$ with quotient $\Sigma(2,3,5)$;
-$C$ is generated by $y_1y_2y_3=c$ (Section 3, pp. 186–188 of {cite}`Milnor1975`), and since
-$\tfrac12+\tfrac13+\tfrac15>1$ (the spherical case) it is cyclic of order two
-(Section 3, p. 186 of {cite}`Milnor1975`). So $c$ has order two. The abelianisation of
-$\Gamma'(p,q,r)$ has order $|qr+pr+pq-pqr|$ (Corollary 3.2, p. 190 of {cite}`Milnor1975`),
+$C$ is generated by $y_1y_2y_3=c$, and since
+$\tfrac12+\tfrac13+\tfrac15>1$ (the spherical case) it is cyclic of order two. So $c$ has order two. The abelianisation of
+$\Gamma'(p,q,r)$ has order $|qr+pr+pq-pqr|$,
 which is $|15+10+6-30|=1$ here; so $\Gamma'$ is perfect. Adding the relation $c=e$ to the
-presentation of $\Gamma'$ gives the presentation of $\Sigma(2,3,5)$ of
-Corollary 2.5 of {cite}`Milnor1975`, and eliminating $y_3=(y_1y_2)^{-1}$ gives that of the
+presentation of $\Gamma'$ gives the presentation of $\Sigma(2,3,5)$ in the proof of
+{prf:ref}`lem-a5-triangle-presentation`, and eliminating $y_3=(y_1y_2)^{-1}$ gives that of the
 group $T$ of {prf:ref}`lem-a5-triangle-presentation`, with $y_1\mapsto a$ and
 $y_2\mapsto b$. Composing with the isomorphism $T\to A_5$ of that lemma gives the
 epimorphism $\Gamma'\to A_5$, whose kernel is the normal subgroup $\{e,c\}$ generated by
 $c$.
 :::
 
-:::{prf:definition} The group $H_{A_5}$, Section 4 of {cite}`LupiniNonindicable2026`
+:::{prf:definition} The group $H_{A_5}$
 :label: def-a5-fibre-product
 
 Let $x,y,z\in A_5$ be as in {prf:ref}`lem-a5-triangle-presentation`, and let
@@ -1065,7 +1024,7 @@ $\bar\theta_p$, is the relative pro-$p$ completion of $\Gamma_p$ along $\theta_p
 ({prf:ref}`def-relative-pro-p-completion`).
 :::
 
-:::{prf:proposition} Section 4, equations (11) and (12) of {cite}`LupiniNonindicable2026`
+:::{prf:proposition}
 :label: prop-a5-fibre-product-ranks
 
 In the notation of {prf:ref}`def-a5-fibre-product`:
@@ -1108,7 +1067,7 @@ groups of the rank of $\theta_p^{-1}(T_p)$ ({prf:ref}`cor-relative-completion-cy
 and trivial for the other primes.
 :::
 
-:::{prf:lemma} proof of Theorem 1.1 of {cite}`LupiniNonindicable2026`
+:::{prf:lemma}
 :label: lem-a5-fibre-product-generators
 
 In the notation of {prf:ref}`def-a5-fibre-product`:
@@ -1156,7 +1115,7 @@ and $y$ generate it ({prf:ref}`lem-a5-triangle-presentation`). Thus $L=H_{A_5}$,
 (ii). The group $H_{A_5}$ maps onto the nonabelian group $A_5$, so it is not cyclic.
 :::
 
-:::{prf:proposition} Proposition 4.1 of {cite}`LupiniNonindicable2026`
+:::{prf:proposition}
 :label: prop-a5-fibre-product-abelianization
 
 The abelianisation $H_{A_5}/[H_{A_5},H_{A_5}]$ of the group $H_{A_5}$ of
@@ -1164,10 +1123,7 @@ The abelianisation $H_{A_5}/[H_{A_5},H_{A_5}]$ of the group $H_{A_5}$ of
 :::
 
 :::{prf:proof}
-The structure of the argument is that of Proposition 4.1 of {cite}`LupiniNonindicable2026`,
-which computes the groups $M_p$ and the element $\zeta$ below with the five-term exact
-sequence of integral homology and the Schur multiplier of $A_5$; here the central
-extension $\Gamma'$ of {prf:ref}`lem-binary-icosahedral` takes their place. Write
+Write
 $H=H_{A_5}$, and let $N=R_2\times R_3\times R_5$, the kernel of the epimorphism $H\to A_5$
 given by the common image.
 
@@ -1262,7 +1218,7 @@ $(\mathbb{Z}/4\mathbb{Z})^2$. So $H_{\mathrm{ab}}\cong(\mathbb{Z}/4\mathbb{Z})^2
 (\mathbb{Z}/3\mathbb{Z})^2\times(\mathbb{Z}/5\mathbb{Z})^2\cong(\mathbb{Z}/60\mathbb{Z})^2$.
 :::
 
-:::{prf:theorem} Theorem 1.1 of {cite}`LupiniNonindicable2026`
+:::{prf:theorem}
 :label: thm-nonindicable-subgroup
 
 In the notation of {prf:ref}`def-a5-fibre-product`, the homomorphisms $\theta_2$,
@@ -1296,7 +1252,7 @@ $\widehat{F}_2$, which is isomorphic to a closed subgroup of $\widehat{F}_d$ for
 ({prf:ref}`prop-free-profinite-retract`).
 :::
 
-:::{prf:corollary} Section 4, after Proposition 4.1 of {cite}`LupiniNonindicable2026`
+:::{prf:corollary}
 :label: cor-free-profinite-not-locally-indicable
 
 Let $F$ be a free profinite group on a set with at least two elements, for instance
@@ -1318,30 +1274,16 @@ subgroup of $F$ that is not indicable, and $F$ is not locally indicable
 :::{prf:remark}
 :label: rem-local-indicability-context
 
-Jaikin-Zapirain proved that a finitely generated residually finite group with the same
+A finitely generated residually finite group with the same
 finite quotients as a finitely generated free group or a surface group is locally
-indicable (Corollary 1.2, p. 3 of {cite}`JaikinZapirain2023`), and conjectured that every
-finitely generated free profinite group is locally indicable as an abstract group
-(Conjecture 4, p. 3 of {cite}`JaikinZapirain2023`). The question is Problem 25 of the problem
-list of the workshop Profinite Rigidity held in Madrid in June 2023
-(p. 3 of {cite}`ProfiniteRigidityProblems2023`), and Conte recalls the conjecture in her thesis
-(pp. 113–114 of {cite}`Conte2023`). {prf:ref}`cor-free-profinite-not-locally-indicable`
-shows that the conjecture fails {cite}`LupiniNonindicable2026`.
+indicable. By {prf:ref}`cor-free-profinite-not-locally-indicable` this does not extend
+to the free profinite groups of rank at least two, regarded as abstract groups.
 
-Right after stating the conjecture, Jaikin-Zapirain observes that a nonabelian free
-profinite group, unlike a free pro-$p$ group, has finitely generated closed subgroups with
-trivial abelianisation, namely the universal Frattini covers of finite perfect groups
-(p. 3 of {cite}`JaikinZapirain2023`). Nikolov conjectured that every finitely generated perfect
-profinite group has a dense finitely generated subgroup that is perfect as an abstract
-group (Conjecture B2, p. 1 of {cite}`Nikolov2023`), and noted that this conjecture for perfect
-profinite groups with an open pronilpotent subgroup, applied to universal Frattini covers,
-would answer Jaikin-Zapirain's question in the negative (p. 1 of {cite}`Nikolov2023`). Pagano
-and Shusterman constructed, for every $d\ge2$, a projective profinite group topologically
-generated by $d$ elements, perfect as an abstract group, whose finite continuous quotients
-are exactly the finite perfect groups generated by $d$ elements
-(Theorem 7.1(ii) and (iv) of {cite}`PaganoShusterman2026`); this proves Nikolov's
-Conjecture B1, and they distinguish it from Conjecture B2
-(Remark 7.14 of {cite}`PaganoShusterman2026`).
+A nonabelian free profinite group, unlike a free pro-$p$ group, has finitely generated closed
+subgroups with trivial abelianisation, namely the universal Frattini covers of finite perfect
+groups. Moreover, for every $d\ge2$ there is a projective profinite group topologically
+generated by $d$ elements, perfect as an abstract group, whose finite continuous quotients are
+exactly the finite perfect groups generated by $d$ elements.
 
 For local indicability a finite abelianisation suffices, and no perfect subgroup is
 needed. In {prf:ref}`prop-fibre-product-construction`, the closure $K$ of $H$ is
@@ -1356,9 +1298,68 @@ abelianisation and no perfect subgroup other than $\{e\}$
 and {prf:ref}`prop-fibre-product-no-perfect`). So a finitely generated dense subgroup of a
 profinite group without nontrivial continuous abelian quotients can have nontrivial
 finite abelian quotients, which are then not continuous for the topology induced from the
-closure, and $K$ is a quotient of the profinite completion of $H$ but not that completion
-(Section 5 of {cite}`LupiniNonindicable2026`).
+closure, and $K$ is a quotient of the profinite completion of $H$ but not that completion.
 :::
+
+% history
+
+Profinite groups arose in number theory. The $p$-adic integers are due to Hensel, who developed
+them from 1897 on {cite}`Hensel1899`. In 1928 Krull extended Galois theory to infinite
+extensions: Krull observed that not every subgroup of the Galois group comes from an
+intermediate field, gave the group a topology, and showed that the closed subgroups are those
+that do ({prf:ref}`thm-galois-profinite`) {cite:p}`Krull1928`. Van Dantzig studied the compact
+totally disconnected groups in 1936, under the name of Cantor groups, and gave them an order,
+the formal and possibly infinite product of the orders of finite quotients
+{cite:p}`VanDantzig1936`. Many of the basic results, such as the theorem on Sylow subgroups
+({prf:ref}`thm-profinite-sylow`), are due to Tate, who published little of them; the first
+systematic account is Serre's book on Galois cohomology {cite:p}`Serre1964`, which established
+the terms profinite and pro-$p$ (Section 2.12 of {cite}`RibesZalesskii2010`).
+
+Free objects for classes of finite groups appear in the work of Iwasawa on solvable extensions
+of number fields in 1953 {cite:p}`Iwasawa1953`, and free pro-$p$ groups with their universal
+property in Serre's book. Binz, Neukirch and Wenzel treated the subgroups of free products of
+profinite groups in 1971, and with them the open subgroups of free profinite groups
+({prf:ref}`thm-profinite-schreier`) {cite:p}`BinzNeukirchWenzel1971`. Gruenberg studied
+projective profinite groups and the Frattini subgroup in 1967 {cite:p}`Gruenberg1967`; the
+description of the projective groups by their Sylow subgroups
+({prf:ref}`thm-projective-sylow-free`) rests on the cohomological work of Tate. Frattini covers
+were studied in 1980 by Cossey, Kegel and Kovács {cite:p}`CosseyKegelKovacs1980` and by Ershov
+and Fried, who used the universal Frattini cover of a finite group in the study of the
+elementary theory of fields {cite:p}`ErshovFried1980`. For these credits see the notes of Ribes
+and Zalesskii (Sections 2.12, 3.7 and 7.10 of {cite}`RibesZalesskii2010`). The relative
+pro-$\ell$ completions were developed by Hain and Matsumoto for mapping class groups
+{cite:p}`HainMatsumoto2009` ({prf:ref}`rem-relative-completion-hain-matsumoto`).
+
+Jaikin-Zapirain proved in 2023 that a finitely generated residually finite group with the finite
+quotients of a finitely generated free group or of a surface group is locally indicable
+(Corollary 1.2 of {cite}`JaikinZapirain2023`), and conjectured that every finitely generated
+free profinite group is locally indicable as an abstract group (Conjecture 4 of
+{cite}`JaikinZapirain2023`). The question is Problem 25 in the list of a workshop held in Madrid
+in June 2023 {cite:p}`ProfiniteRigidityProblems2023`, and Conte recalls the conjecture in a
+thesis (pp. 113–114 of {cite}`Conte2023`). Lupini disproved it: the constructions of
+[](#sec-relative-pro-p-completions) to [](#sec-nonindicable-subgroup), and
+{prf:ref}`cor-free-profinite-not-locally-indicable` in particular, are from a preprint of 2026
+that has not been refereed {cite:p}`LupiniNonindicable2026`. The proofs given here follow it,
+except that in {prf:ref}`prop-a5-fibre-product-abelianization` the preprint uses the five-term
+exact sequence of integral homology and the Schur multiplier of $A_5$, where the text uses the
+binary icosahedral group. The presentations of the triangle groups come from Milnor's paper on
+Brieskorn manifolds {cite:p}`Milnor1975`, and the free products are treated with the trees of
+Serre {cite:p}`Serre2003`.
+
+The conjecture is related to perfect profinite groups. Nikolov conjectured in a preprint of 2023
+that every finitely generated perfect profinite group has a dense finitely generated subgroup
+that is perfect as an abstract group, and noted that the case of groups with an open
+pronilpotent subgroup, applied to universal Frattini covers, would refute the conjecture of
+Jaikin-Zapirain (Conjecture B2, p. 1 of {cite}`Nikolov2023`). Pagano and Shusterman constructed
+the projective profinite groups at the end of the second paragraph of
+{prf:ref}`rem-local-indicability-context` in a preprint of 2026, and so proved another
+conjecture of Nikolov, Conjecture B1, which they distinguish from the one above (Theorem 7.1 and
+Remark 7.14 of {cite}`PaganoShusterman2026`).
+
+The first part of the text follows the books of Aussenhofer, Dikranjan and Giordano Bruno
+{cite:p}`AussenhoferDikranjanGiordanoBruno2022`, of Engler and Prestel for Galois groups
+{cite:p}`EnglerPrestel2005`, and of Bourbaki {cite:p}`Bourbaki1989`; the part on free profinite
+groups follows the book of Ribes and Zalesskii {cite:p}`RibesZalesskii2010`.
 
 % formalisation-note
 

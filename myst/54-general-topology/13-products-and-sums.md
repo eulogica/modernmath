@@ -16,9 +16,7 @@ product of their closures ({prf:ref}`prop-product-closure`). Dually, the sum of
 a family of topological spaces carries the finest topology for which the injections
 are continuous ({prf:ref}`def-sum-topology`); each summand is an open and closed
 subspace of it, and a map from it is continuous if and only if its restrictions to the
-summands are ({prf:ref}`prop-sum-topology`). The treatment follows Chapter I,
-§2, no. 3–4, and §4, no. 1–3 of {cite}`Bourbaki1989` and Sections 2.2 and 2.3 of
-{cite}`Engelking1989`.
+summands are ({prf:ref}`prop-sum-topology`).
 
 For a family $(X_i)_{i\in I}$ of sets, $\prod_{i\in I}X_i$ is the set of families
 $x=(x_i)_{i\in I}$ with $x_i\in X_i$, $\mathrm{pr}_i\colon x\mapsto x_i$ is the $i$-th
@@ -36,8 +34,7 @@ Let $(X_i)_{i\in I}$ be a family of topological spaces. The *product topology* o
 $X=\prod_{i\in I}X_i$ is the coarsest topology on $X$ for which every projection
 $\mathrm{pr}_i\colon X\to X_i$ is continuous, the initial topology of the family
 $(\mathrm{pr}_i)_{i\in I}$; the set $X$ with this topology is the *product* of the
-spaces $X_i$, and the $X_i$ are its *factors*
-(Chapter I, §2, no. 3, Example 3, and §4, no. 1, Definition 1 of {cite}`Bourbaki1989`; Section 2.3 of {cite}`Engelking1989`). For two spaces $X$ and $Y$ the product is written
+spaces $X_i$, and the $X_i$ are its *factors*. For two spaces $X$ and $Y$ the product is written
 $X\times Y$. An *elementary set* is a set $\prod_{i\in I}U_i$ with $U_i$ open in
 $X_i$ for every $i$ and $U_i=X_i$ for all but finitely many $i$.
 :::
@@ -62,8 +59,6 @@ Let $(X_i)_{i\in I}$ be a family of topological spaces and $X=\prod_{i\in I}X_i$
    $V_i=X_i$ for all but finitely many $i$. In a product $X\times Y$, a set is a
    neighbourhood of $(x,y)$ if and only if it contains $U\times V$ for a neighbourhood
    $U$ of $x$ and a neighbourhood $V$ of $y$.
-
-(Chapter I, §4, no. 1 of {cite}`Bourbaki1989`; Proposition 2.3.1 of {cite}`Engelking1989`).
 :::
 
 :::{prf:proof}
@@ -72,7 +67,7 @@ sets $\mathrm{pr}_i^{-1}(U_i)$ with $U_i$ open in $X_i$, and the finite intersec
 these sets are the sets of the first part. By {prf:ref}`prop-generated-topology`,
 a set is a neighbourhood of $x$ if and only if it contains such a finite intersection
 containing $x$, and the open sets are the unions of finite intersections, which gives
-the second part (Chapter I, §4, no. 1 of {cite}`Bourbaki1989`). For the third, a set
+the second part. For the third, a set
 $\prod_iV_i$ as in the statement contains the set $\prod_{j\in J}U_j\times\prod_{i\notin
 J}X_i$, where $J$ is the finite set of the $i$ with $V_i\neq X_i$ and $U_j\subseteq V_j$
 is open with $x_j\in U_j$; and a set of the first part containing $x$ is of the form
@@ -88,14 +83,12 @@ a map with components $f_i=\mathrm{pr}_i\circ f$, and $a\in Y$.
 1. The projections are continuous. The map $f$ is continuous at $a$ if and only if
    every $f_i$ is continuous at $a$, and $f$ is continuous if and only if every $f_i$ is
    continuous. For topological spaces $Z$ and $W$, a map $y\mapsto(g(y),h(y))$ from $Y$
-   to $Z\times W$ is continuous if and only if $g$ and $h$ are continuous
-   (Chapter I, §4, no. 1, Proposition 1 of {cite}`Bourbaki1989`; Proposition 2.3.6 of {cite}`Engelking1989`).
+   to $Z\times W$ is continuous if and only if $g$ and $h$ are continuous.
 1. If $(Y_i)_{i\in I}$ are topological spaces and $g_i\colon X_i\to Y_i$ are
    continuous, the product map $(x_i)_{i\in I}\mapsto(g_i(x_i))_{i\in I}$ from $X$ to
    $\prod_iY_i$ is continuous. If $g\colon Z\to Z'$ and $h\colon W\to W'$ are maps of
    topological spaces continuous at $z$ and at $w$, then $(z',w')\mapsto(g(z'),h(w'))$ is
-   continuous at $(z,w)$
-   (Chapter I, §4, no. 1, Corollary 1 to Proposition 1 of {cite}`Bourbaki1989`).
+   continuous at $(z,w)$.
 
 :::
 
@@ -106,7 +99,7 @@ $a$: if $f$ is continuous at $a$, so is $f_i=\mathrm{pr}_i\circ f$; conversely, 
 neighbourhood of $f(a)$ contains a set $\prod_{j\in J}U_j\times\prod_{i\notin J}X_i$ with
 $J$ finite and $U_j$ a neighbourhood of $f_j(a)$ ({prf:ref}`prop-product-topology`),
 whose inverse image under $f$ is the finite intersection of the neighbourhoods
-$f_j^{-1}(U_j)$ of $a$ (Chapter I, §2, no. 3, Proposition 4 of {cite}`Bourbaki1989`). The
+$f_j^{-1}(U_j)$ of $a$. The
 second part follows, since the components of the product map are the maps
 $g_i\circ\mathrm{pr}_i$ ({prf:ref}`prop-continuous-composition`).
 :::
@@ -117,19 +110,16 @@ $g_i\circ\mathrm{pr}_i$ ({prf:ref}`prop-continuous-composition`).
 Let $X$, $Y$ and $Z$ be topological spaces.
 
 1. If $f\colon X\to Y$ is continuous, the map $x\mapsto(x,f(x))$ is a homeomorphism
-   of $X$ onto the graph of $f$, a subspace of $X\times Y$
-   (Chapter I, §4, no. 1, Corollary 2 to Proposition 1 of {cite}`Bourbaki1989`); so it is an
+   of $X$ onto the graph of $f$, a subspace of $X\times Y$; so it is an
    embedding of $X$ into $X\times Y$.
 1. For $a\in X$ the map $y\mapsto(a,y)$ is a homeomorphism of $Y$ onto the subspace
-   $\{a\}\times Y$ of $X\times Y$ (Chapter I, §4, no. 2, Proposition 4 of {cite}`Bourbaki1989`),
+   $\{a\}\times Y$ of $X\times Y$,
    and for $b\in Y$ the map $x\mapsto(x,b)$ is a homeomorphism of $X$ onto
    $X\times\{b\}$; so both are embeddings into $X\times Y$.
 1. If $f\colon X\times Y\to Z$ is continuous, then for $a\in X$ and $b\in Y$ the
-   partial maps $x\mapsto f(x,b)$ and $y\mapsto f(a,y)$ are continuous
-   (Chapter I, §4, no. 2, Proposition 6 of {cite}`Bourbaki1989`).
+   partial maps $x\mapsto f(x,b)$ and $y\mapsto f(a,y)$ are continuous.
 1. The projections of $X\times Y$ onto $X$ and onto $Y$, and those of a product
-   $\prod_{i\in I}X_i$ of topological spaces onto its factors, are open maps
-   (Chapter I, §4, no. 2, Proposition 5, and §5, no. 1, Example 4 of {cite}`Bourbaki1989`).
+   $\prod_{i\in I}X_i$ of topological spaces onto its factors, are open maps.
 
 :::
 
@@ -137,8 +127,7 @@ Let $X$, $Y$ and $Z$ be topological spaces.
 In the first part the map $g\colon x\mapsto(x,f(x))$ is a continuous bijection of $X$
 onto the graph $G$ of $f$ ({prf:ref}`prop-product-continuity`
 and {prf:ref}`prop-subspace-maps`), and its inverse is the restriction to $G$ of the first
-projection, which is continuous; so $g$ is a homeomorphism of $X$ onto $G$
-(Chapter I, §4, no. 1, proof of Corollary 2 to Proposition 1 of {cite}`Bourbaki1989`). It is
+projection, which is continuous; so $g$ is a homeomorphism of $X$ onto $G$. It is
 an embedding, as the composite of this homeomorphism with the inclusion of $G$
 ({prf:ref}`prop-embeddings`). The second part is the case of a constant map
 $f$, with the factors exchanged for $y\mapsto(a,y)$. The third part follows from
@@ -156,20 +145,17 @@ projection of every open set is open ({prf:ref}`prop-product-topology`).
    homeomorphism of $(X\times Y)\times Z$ onto $X\times(Y\times Z)$.
 1. Let $(X_i)_{i\in I}$ be a family of topological spaces and $\sigma$ a permutation
    of $I$. The map $(x_i)_{i\in I}\mapsto(x_{\sigma(i)})_{i\in I}$ is a homeomorphism of
-   $\prod_{i\in I}X_i$ onto $\prod_{i\in I}X_{\sigma(i)}$
-   (Chapter I, §4, no. 1, Corollary to Proposition 2 of {cite}`Bourbaki1989`; Proposition 2.3.8 of {cite}`Engelking1989`).
+   $\prod_{i\in I}X_i$ onto $\prod_{i\in I}X_{\sigma(i)}$.
 1. Let $(X_i)_{i\in I}$ be a family of topological spaces and $K\subseteq I$. The map
    $x\mapsto((x_i)_{i\in K},(x_i)_{i\in I\setminus K})$ is a homeomorphism of
-   $\prod_{i\in I}X_i$ onto $\prod_{i\in K}X_i\times\prod_{i\in I\setminus K}X_i$
-   (Chapter I, §4, no. 1, Proposition 2 of {cite}`Bourbaki1989`; Proposition 2.3.7 of {cite}`Engelking1989`).
+   $\prod_{i\in I}X_i$ onto $\prod_{i\in K}X_i\times\prod_{i\in I\setminus K}X_i$.
 
 :::
 
 :::{prf:proof}
 Each of these maps is a bijection, and it and its inverse are continuous by
 {prf:ref}`prop-product-continuity`, applied twice where a factor of the codomain
-is itself a product: their components are projections or composites of projections
-(proof of Proposition 2.3.7 of {cite}`Engelking1989`).
+is itself a product: their components are projections or composites of projections.
 :::
 
 :::{prf:proposition} Initial topologies and subspaces of products
@@ -179,8 +165,7 @@ is itself a product: their components are projections or composites of projectio
    $f_i\colon X\to Y_i$ maps. The initial topology on $X$ for the family $(f_i)_{i\in I}$
    is the inverse image of the product topology under the map
    $x\mapsto(f_i(x))_{i\in I}$ of $X$ into $\prod_{i\in I}Y_i$; that is, for this
-   topology the map is inducing
-   (Chapter I, §4, no. 1, Proposition 3 of {cite}`Bourbaki1989`).
+   topology the map is inducing.
 1. If $g_i\colon X_i\to Y_i$ are inducing maps of topological spaces, the product map
    $\prod_iX_i\to\prod_iY_i$ is inducing. In particular, if $A_i\subseteq X_i$ for every
    $i$, the product topology on $\prod_iA_i$ is the topology induced by that of
@@ -189,8 +174,6 @@ is itself a product: their components are projections or composites of projectio
 1. For subsets $A$ and $B$ of topological spaces $X$ and $Y$, the subspace $A\times B$
    of $X\times Y$ is homeomorphic, by the identity, to the product of the subspaces $A$
    and $B$.
-
-(Chapter I, §4, no. 1, Corollary to Proposition 3 of {cite}`Bourbaki1989`; Proposition 2.3.2 of {cite}`Engelking1989`).
 :::
 
 :::{prf:proof}
@@ -219,8 +202,7 @@ $A_j\subseteq X_j$ for $j\in J$. The closure of $\prod_{j\in J}A_j\times\prod_{i
 J}X_i$ in $\prod_{i\in I}X_i$ is $\prod_{j\in J}\overline{A_j}\times\prod_{i\notin
 J}X_i$; in particular the closure of $\prod_{i\in I}A_i$ is $\prod_{i\in I}\overline{A_i}$,
 and the closure of $A\times B$ in $X\times Y$ is $\overline{A}\times\overline{B}$.
-Consequently, a product of closed sets is closed, and a product of dense sets is dense
-(Chapter I, §4, no. 3, Proposition 7 and Corollary of {cite}`Bourbaki1989`; Proposition 2.3.3 and Corollaries 2.3.4–2.3.5 of {cite}`Engelking1989`).
+Consequently, a product of closed sets is closed, and a product of dense sets is dense.
 :::
 
 :::{prf:proof}
@@ -231,8 +213,7 @@ let $x_j\in\overline{A_j}$ for every $j\in J$, and let $\prod_iU_i$ be an elemen
 containing $x$. For $j\in J$ the open set $U_j$ contains a point $y_j\in A_j$
 ({prf:ref}`prop-closure`); setting $y_i=x_i$ for $i\notin J$ gives a point $y$ of
 $A$ in $\prod_iU_i$. So every neighbourhood of $x$ meets $A$
-({prf:ref}`prop-product-topology`) and $x\in\overline{A}$
-(Chapter I, §4, no. 3, proof of Proposition 7 of {cite}`Bourbaki1989`). If every $A_j$ is
+({prf:ref}`prop-product-topology`) and $x\in\overline{A}$. If every $A_j$ is
 closed, or dense, the closure is $A$, or the whole product.
 :::
 
@@ -243,7 +224,7 @@ Let $(X_i)_{i\in I}$ be a family of topological spaces. The *sum topology* on
 $X=\bigsqcup_{i\in I}X_i$ is the finest topology on $X$ for which every injection
 $\mathrm{in}_i\colon X_i\to X$ is continuous, the final topology of the family
 $(\mathrm{in}_i)_{i\in I}$; the set $X$ with this topology is the *sum* of the
-spaces $X_i$ (Chapter I, §2, no. 4, Example 3 of {cite}`Bourbaki1989`; Section 2.2 of {cite}`Engelking1989`). For two spaces $X$ and $Y$ the sum is written
+spaces $X_i$. For two spaces $X$ and $Y$ the sum is written
 $X\sqcup Y$.
 :::
 
@@ -254,13 +235,11 @@ Let $(X_i)_{i\in I}$ be a family of topological spaces, $X=\bigsqcup_{i\in I}X_i
 a topological space.
 
 1. A set $U\subseteq X$ is open, or closed, if and only if $\mathrm{in}_i^{-1}(U)$ is
-   open, or closed, in $X_i$ for every $i\in I$
-   (Chapter I, §2, no. 4, Example 3 of {cite}`Bourbaki1989`; Proposition 2.2.1 of {cite}`Engelking1989`).
+   open, or closed, in $X_i$ for every $i\in I$.
 1. Every injection $\mathrm{in}_i$ is an open embedding and a closed embedding; in
-   particular its image is open and closed in $X$
-   (Chapter I, §2, no. 4, Example 3 of {cite}`Bourbaki1989`; Section 2.2 and Corollary 2.2.2 of {cite}`Engelking1989`).
+   particular its image is open and closed in $X$.
 1. A map $f\colon X\to Z$ is continuous if and only if $f\circ\mathrm{in}_i$ is
-   continuous for every $i\in I$ (Chapter I, §2, no. 4, Proposition 6 of {cite}`Bourbaki1989`; Proposition 2.2.6 of {cite}`Engelking1989`).
+   continuous for every $i\in I$.
 
 The same holds for the sum $X\sqcup Y$ of two topological spaces and its two injections.
 :::
@@ -273,6 +252,32 @@ first part shows that $\mathrm{in}_i$ maps open sets onto open sets and closed s
 closed sets; it is continuous and injective, so it is an open and a closed embedding
 ({prf:ref}`prop-open-closed-embeddings`).
 :::
+
+% history
+
+Products appeared first for special spaces and finitely many factors: Steinitz defined the
+product of two manifolds in 1908 {cite:p}`Steinitz1908`, and Fréchet considered finite products
+of abstract sets with convergent sequences in 1910 {cite:p}`Frechet1910` (notes to Section 2.3
+of {cite}`Engelking1989`). In a paper of 1923 on the axioms of topology Tietze introduced both
+sums and products of arbitrary families of spaces {cite:p}`Tietze1923`. The sums are those of
+{prf:ref}`def-sum-topology`, but in the products of that paper all the products of open sets are
+open; this topology, now called the box topology, is finer than the product topology when there
+are infinitely many factors.
+
+The product topology for infinitely many factors is due to Tychonoff. A paper of 1930 uses it
+for powers of the unit interval, in order to embed completely regular spaces into compact ones
+{cite:p}`Tychonoff1930`, and a paper of 1935 identifies such a power with a space of functions,
+in which a function is near to another one when their values at finitely many points are near
+{cite:p}`Tychonoff1935`. A second paper of the same year considers arbitrary families of spaces
+{cite:p}`Tychonoff1935Fixpunkt`. Čech gave the general definition too, in 1937, apparently
+without knowledge of that paper {cite:p}`Cech1937`. Herrlich and Strecker discuss this history
+and the opinions about it (Section 0.2 of {cite}`HerrlichStrecker1997`). The first edition of
+Bourbaki's book, of 1940, contains a detailed study of the products of arbitrary families of
+spaces {cite:p}`Bourbaki1940`. Bourbaki treats products as a case of the initial topologies, and
+sums as a case of the final topologies.
+
+The text follows Bourbaki (Chapter I, §2, no. 3–4, and §4, no. 1–3 of {cite}`Bourbaki1989`) and
+Engelking (Sections 2.2 and 2.3 of {cite}`Engelking1989`).
 
 % formalisation-note
 

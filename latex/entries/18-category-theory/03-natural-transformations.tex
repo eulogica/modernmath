@@ -3,53 +3,52 @@
 Category theory began with the question of what makes an isomorphism
 ``natural''. A finite-dimensional vector space is isomorphic to its dual, but
 only through the choice of a basis, while its isomorphism with its double dual
-is defined at once for all spaces and commutes with all linear maps. Eilenberg
-and Mac Lane made this precise in a short note of 1942 on natural
-isomorphisms in group theory \cite{EilenbergMacLane1942}, and in 1945 they
-introduced categories, functors and natural transformations in general
-\cite{EilenbergMacLane1945}.
+is defined at once for all spaces and commutes with all linear maps. A natural transformation
+between two functors is a family of morphisms, one for each object, that commutes with all
+morphisms in this way.
 
 \begin{definition}[Natural transformation]\label{def:natural-transformation}
 \uses{def:functor}
+\source{\cite[Definition~1.4.1 and Exercise~1.4.i]{Riehl2016};
+  \cite[\S7]{EilenbergMacLane1945}}
 Let $F,G\colon\mathcal{C}\to\mathcal{D}$ be functors. A \emph{natural
 transformation} $\alpha\colon F\Rightarrow G$ consists of a morphism
 $\alpha_c\colon Fc\to Gc$ of $\mathcal{D}$ for each object $c$ of
 $\mathcal{C}$, its \emph{component} at $c$, such that
 $\alpha_{c'}\circ Ff=Gf\circ\alpha_c$ for every morphism $f\colon c\to c'$. It is
 a \emph{natural isomorphism} if every component is an isomorphism; then the
-inverses of the components form a natural isomorphism $G\Rightarrow F$
-\cite[Definition~1.4.1 and Exercise~1.4.i]{Riehl2016}. This is the definition
-of Eilenberg and Mac Lane, who called natural isomorphisms \emph{natural
-equivalences} \cite[\S7]{EilenbergMacLane1945}.
+inverses of the components form a natural isomorphism $G\Rightarrow F$. Natural isomorphisms are
+also called \emph{natural equivalences}.
 \end{definition}
 
 \begin{example}[The double dual]\label{ex:double-dual}
 \uses{def:natural-transformation, ex:functors}
+\source{\cite[Example~1.4.3]{Riehl2016};
+  \cite[Introduction, pp.~231--233]{EilenbergMacLane1945};
+  \cite[\S\S1 and~5]{EilenbergMacLane1942}}
 For every vector space $V$ over a field $k$, the map $V\to V^{**}$ that sends
 $v$ to evaluation at $v$ is the component of a natural transformation from the
 identity functor to the double dual functor; for finite-dimensional spaces it
 is a natural isomorphism. By contrast, the isomorphisms between a
 finite-dimensional space and its dual do not form a natural transformation:
 the identity functor is covariant and the dual functor is contravariant, and
-the isomorphisms depend on a choice of basis
-\cite[Example~1.4.3]{Riehl2016}. This is the example that opens Eilenberg and
-Mac Lane's paper of 1945 \cite[Introduction, pp.~231--233]{EilenbergMacLane1945}.
-Their note of 1942 makes the same point for abelian groups: a locally compact
-abelian group is naturally isomorphic to the character group of its character
+the isomorphisms depend on a choice of basis. The same happens for abelian groups: a locally
+compact abelian group is naturally isomorphic to the character group of its character
 group, while a finite abelian group is isomorphic to its character group, but
-not naturally \cite[\S\S1 and~5]{EilenbergMacLane1942}; the first isomorphism
+not naturally; the first isomorphism
 is Pontryagin duality (compare Theorem~\ref{thm:pontryagin-van-kampen}).
 \end{example}
 
 \begin{proposition}\label{prop:torsion-not-natural}
 \uses{def:natural-transformation}
+\source{\cite[Proposition~1.4.4]{Riehl2016}}
 Every finitely generated abelian group $A$ is isomorphic to $TA\oplus(A/TA)$,
 where $TA$ is its torsion subgroup, but no family of such isomorphisms is
-natural in $A$ on the category of finitely generated abelian groups
-\cite[Proposition~1.4.4]{Riehl2016}.
+natural in $A$ on the category of finitely generated abelian groups.
 \end{proposition}
 
 \begin{proof}
+\source{\cite[proof of Proposition~1.4.4]{Riehl2016}}
 Suppose that isomorphisms $\phi_A\colon TA\oplus(A/TA)\to A$ are natural in
 $A$. Composing the quotient map $A\to A/TA$, the inclusion
 $A/TA\to TA\oplus(A/TA)$ and $\phi_A$ gives a natural transformation $\alpha$
@@ -58,35 +57,58 @@ correspond to elements of $A$, naturality forces $\alpha_A(a)=n\cdot a$, where
 $\alpha_{\mathbb{Z}}$ is multiplication by $n$; here $n\neq0$, because
 $\alpha_{\mathbb{Z}}$ is an isomorphism. But for $A=\mathbb{Z}/2n\mathbb{Z}$
 the map $\alpha_A$ factors through $A/TA=0$, so it is zero, while
-multiplication by $n$ is not \cite[proof of Proposition~1.4.4]{Riehl2016}.
+multiplication by $n$ is not.
 \end{proof}
 
 \begin{definition}[Functor categories]\label{def:functor-category}
 \uses{def:natural-transformation}
+\source{\cite[Lemma~1.7.1 and Corollary~1.7.2]{Riehl2016}; \cite[\S8]{EilenbergMacLane1945};
+  \cite[Remark~1.7.3]{Riehl2016}}
 Natural transformations $\alpha\colon F\Rightarrow G$ and $\beta\colon
 G\Rightarrow H$ compose componentwise to $\beta\alpha\colon F\Rightarrow H$,
 and the functors $\mathcal{C}\to\mathcal{D}$ with the natural transformations
-between them form a category $\mathcal{D}^{\mathcal{C}}$, the \emph{functor
-category} \cite[Lemma~1.7.1 and Corollary~1.7.2]{Riehl2016}; Eilenberg and Mac
-Lane already considered categories of functors
-\cite[\S8]{EilenbergMacLane1945}. If $\mathcal{C}$ is small and
+between them form a category $\mathcal{D}^{\mathcal{C}}$, the \emph{functor category}. If
+$\mathcal{C}$ is small and
 $\mathcal{D}$ is locally small, then $\mathcal{D}^{\mathcal{C}}$ is locally
-small; this need not hold if $\mathcal{C}$ is only locally small
-\cite[Remark~1.7.3]{Riehl2016}. A natural transformation is an isomorphism in
+small; this need not hold if $\mathcal{C}$ is only locally small. A natural transformation is an isomorphism in
 $\mathcal{D}^{\mathcal{C}}$ exactly when it is a natural isomorphism.
 \end{definition}
 
-\begin{remark}[Origins]\label{rem:eilenberg-mac-lane}
+\begin{remark}[Passage to limits]\label{rem:eilenberg-mac-lane}
 \uses{def:natural-transformation, def:category}
-Riehl recounts that Eilenberg and Mac Lane were led to these notions by their
-work on group extensions and the universal coefficient theorem, where they
-needed to know that certain isomorphisms of groups pass to direct and inverse
-limits, which they do because they are natural
-\cite[pp.~1--2]{Riehl2016}; Eilenberg and Mac Lane say the same in a footnote
-\cite[p.~236, footnote~4]{EilenbergMacLane1945}. Their 1942 note defines
-functors and natural equivalences only for groups and announces a general
-axiomatic theory \cite[\S\S2, 4 and~6]{EilenbergMacLane1942}; the paper of
-1945 gives it, with axioms for categories in terms of the partially defined
-composition of their ``mappings'' and with what are now called isomorphisms
-under the name ``equivalences'' \cite[\S1]{EilenbergMacLane1945}.
+\source{\cite[pp.~1--2]{Riehl2016}; \cite[p.~236, footnote~4]{EilenbergMacLane1945};
+  \cite[\S\S2, 4 and~6]{EilenbergMacLane1942}; \cite[\S1]{EilenbergMacLane1945}}
+Natural isomorphisms of groups pass to direct and inverse limits: isomorphisms between the terms
+of two direct systems, or of two inverse systems, that commute with the maps of the systems induce
+an isomorphism of the limits. Isomorphisms of the terms that are not natural need not do so. A
+category can also be described by its morphisms alone, with their partially defined composition,
+because its objects correspond to its identity morphisms.
 \end{remark}
+
+\history
+
+Eilenberg and Mac Lane were led to natural transformations by their work on group extensions and
+the universal coefficient theorem \cite{EilenbergMacLane1942Extensions}. There they needed to know
+that certain isomorphisms of groups pass to direct and inverse limits, as in
+Remark~\ref{rem:eilenberg-mac-lane}, and this holds because the isomorphisms are natural. They say
+so in a footnote of the paper of 1945 \cite[p.~236, footnote~4]{EilenbergMacLane1945}, and Riehl
+\cite[pp.~1--2]{Riehl2016} tells the story in more detail.
+
+The note of 1942 on natural isomorphisms in group theory \cite{EilenbergMacLane1942} defined
+functors and natural equivalences only for groups and announced a general axiomatic theory. It
+compared the isomorphism of a locally compact abelian group with its second character group, which
+is natural, with the isomorphism of a finite abelian group with its character group, which is not
+\cite[\S\S1 and~5]{EilenbergMacLane1942}. The paper of 1945 \cite{EilenbergMacLane1945} introduced
+categories, functors and natural transformations in general. It opens with the double dual of a
+vector space, the first part of Example~\ref{ex:double-dual}. Its axioms for a category are stated
+in terms of the partially defined composition of the morphisms, there called mappings, and
+isomorphisms are called equivalences. Definition~\ref{def:natural-transformation} is the one given
+there in \S7, and \S8 considers categories of functors.
+
+The importance of functor categories was stressed later by Grothendieck
+\cite[\S1.6]{Grothendieck1957}, who studied categories of diagrams in an abelian category, and by
+Freyd \cite{Freyd1964}, as Mac Lane notes \cite[Notes to Chapter~II]{MacLane1998}.
+
+The text follows Sections~1.4 and~1.7 of the book of Riehl \cite{Riehl2016}.
+Proposition~\ref{prop:torsion-not-natural} and its proof are taken from there; Riehl learned of
+this example from Boyarchenko.

@@ -4,6 +4,7 @@ Abstract topological dynamics studies continuous actions of topological groups
 on compact spaces. The basic objects and morphisms are the following.
 
 \begin{definition}[Flow]\label{def:flow}
+\source{\cite[Section~1(A)]{KPT2005}}
 Let $G$ be a topological group. A \emph{$G$-flow} is a nonempty compact space
 $X$ together with a continuous action $G\times X\to X$, $(g,x)\mapsto gx$. If $X$
 and $Y$ are $G$-flows, a \emph{$G$-map} is a continuous map
@@ -11,7 +12,7 @@ $\varphi\colon X\to Y$ such that $\varphi(gx)=g\varphi(x)$ for all $g\in G$
 and $x\in X$. A \emph{subflow} of $X$ is a nonempty closed $G$-invariant
 subset of $X$. A $G$-flow $Y$ is a \emph{factor} of $X$ if there is a
 surjective $G$-map $X\to Y$, and $X$ and $Y$ are \emph{isomorphic} if there is
-a bijective $G$-map $X\to Y$. Flows are nonempty \cite[Section~1(A)]{KPT2005};
+a bijective $G$-map $X\to Y$. Flows are nonempty;
 the empty space has neither a minimal subflow nor a fixed point.
 \end{definition}
 
@@ -19,7 +20,7 @@ the empty space has neither a minimal subflow nor a fixed point.
 \uses{def:flow}
 By compactness, the inverse of a bijective $G$-map is continuous, so
 isomorphic flows are isomorphic in every reasonable sense. Flows are also
-called compact $G$-spaces, $G$-systems or dynamical systems in the literature.
+called compact $G$-spaces, $G$-systems or dynamical systems.
 \end{remark}
 
 \begin{example}\label{ex:flows}
@@ -35,3 +36,25 @@ called compact $G$-spaces, $G$-systems or dynamical systems in the literature.
   space of linear orders on $\mathbb{N}$; see Section~\ref{sec:glasner-weiss}.
 \end{enumerate}
 \end{example}
+
+\history
+
+Topological dynamics goes back to Poincar\'e, who brought topological methods to the study of ordinary
+differential equations, and to Birkhoff, who developed it systematically, as Gottschalk recounts
+\cite{Gottschalk1958}. Birkhoff's first paper on it is of 1912 \cite{Birkhoff1912}, and the general
+theory fills Chapter~VII of the book of 1927 \cite{Birkhoff1927}. The systems of that time are the
+motions defined by differential equations, that is, actions of the additive group of the real numbers.
+In the following years many results were freed from the differential equations.
+
+The passage from one-parameter groups to arbitrary topological groups is the subject of the book of
+Gottschalk and Hedlund, which was published in 1955 \cite{GottschalkHedlund1955}. A transformation group is
+there a topological group acting continuously, on the right, on a topological space; compactness is
+assumed where a theorem needs it. For compact spaces and discrete groups Ellis built an algebraic
+theory of these actions in papers from the end of the 1950s and in lectures published in 1969
+\cite{Ellis1969}. The homomorphisms of transformation groups, which are the $G$-maps of
+Definition~\ref{def:flow}, are studied in a paper of Ellis and Gottschalk \cite{EllisGottschalk1960}.
+Auslander's book of 1988, whose introduction describes the books that came before it, gives an
+account of the theory for minimal flows \cite{Auslander1988}.
+
+The definitions of this section are those of Kechris, Pestov and Todorcevic
+\cite[Section~1(A)]{KPT2005}, who study the flows of automorphism groups of countable structures.

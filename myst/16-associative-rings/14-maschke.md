@@ -11,15 +11,12 @@ and multiplication extends the group operation distributively
 ({prf:ref}`def-group-ring`). When $R$ is a field, the ring is also called a group
 algebra. For ordered groups, see [](#sec-group-rings).
 
-A representation of a group $G$ on a vector space over a field $k$ is the
-same thing as a module over the group algebra $kG$ ({prf:ref}`def-group-ring`);
-this point of view, Lam recalls, was introduced by Emmy Noether in the 1920s
-(p. 79 of {cite}`Lam2001`). Maschke's theorem says that the group ring of a finite
-group is semisimple exactly when the coefficient ring is semisimple and the
-group order is invertible in it; the Wedderburn–Artin theorem then describes it as a
-product of matrix rings. For infinite groups the group ring is never
-semisimple, and whether it is J-semisimple in characteristic zero is a
-problem with a long history.
+A representation of a group $G$ on a vector space over a field $k$ is the same thing as a module
+over the group algebra $kG$ ({prf:ref}`def-group-ring`). Maschke's theorem says that the group
+ring of a finite group is semisimple exactly when the coefficient ring is semisimple and the
+group order is invertible in it; the Wedderburn–Artin theorem then describes it as a product of
+matrix rings. For infinite groups the group ring is never semisimple, but over the real and the
+complex numbers it is J-semisimple.
 
 :::{prf:remark}
 :label: rem-representations-modules
@@ -29,10 +26,9 @@ over $k$ is a homomorphism $G\to GL_n(k)$; extending the action of $G$ on
 $k^n$ linearly makes $k^n$ a left $kG$-module, and conversely every left
 $kG$-module of dimension $n$ over $k$ arises in this way. Equivalent
 representations correspond to isomorphic modules, and the irreducible
-representations to the simple modules (p. 79 of {cite}`Lam2001`). The
+representations to the simple modules. The
 *augmentation map* $\varepsilon\colon kG\to k$ is the ring homomorphism
-that is the identity on $k$ and sends every element of $G$ to $1$
-(p. 80 of {cite}`Lam2001`).
+that is the identity on $k$ and sends every element of $G$ to $1$.
 :::
 
 :::{prf:lemma}
@@ -40,27 +36,23 @@ that is the identity on $k$ and sends every element of $G$ to $1$
 
 Let $k$ be a ring, $G$ a group and $\sigma\in G$ an element of finite order
 $p$. An element $r$ of $R=kG$ satisfies $r(1-\sigma)=0$ if and only if
-$r\in R(1+\sigma+\dots+\sigma^{p-1})$ (Lemma 6.2 of {cite}`Lam2001`).
+$r\in R(1+\sigma+\dots+\sigma^{p-1})$.
 :::
 
 :::{prf:proof}
 If $r=\sum_\tau r_\tau\tau$ and $r=r\sigma$, then the elements
 $\tau,\tau\sigma,\dots,\tau\sigma^{p-1}$ have the same coefficient in $r$, so
 $r-r_\tau\tau(1+\sigma+\dots+\sigma^{p-1})$ again satisfies $r'(1-\sigma)=0$
-and has fewer non-zero coefficients; induct on their number
-(Lemma 6.2 of {cite}`Lam2001`).
+and has fewer non-zero coefficients; induct on their number.
 :::
 
 :::{prf:theorem} Maschke's theorem
 :label: thm-maschke
 
 Let $k$ be a ring and $G$ a finite group. The group ring $kG$ is semisimple
-if and only if $k$ is semisimple and $|G|\cdot1$ is a unit of $k$
-(Theorem 6.1 of {cite}`Lam2001`). In particular, the group algebra $kG$ of a
+if and only if $k$ is semisimple and $|G|\cdot1$ is a unit of $k$. In particular, the group algebra $kG$ of a
 finite group over a field $k$ is semisimple if and only if the
-characteristic of $k$ does not divide $|G|$. Lam attributes the theorem to
-H. Maschke (1898), and its extension to fields whose characteristic does not
-divide $|G|$ to Dickson (p. 79 of {cite}`Lam2001`).
+characteristic of $k$ does not divide $|G|$.
 :::
 
 :::{prf:proof}
@@ -82,14 +74,14 @@ $(1-\sigma)\alpha(1-\sigma)=1-\sigma$ for some $\alpha$, so
 $(1-(1-\sigma)\alpha)(1-\sigma)=0$ and, by
 {prf:ref}`lem-maschke-annihilator`,
 $1-(1-\sigma)\alpha=\beta(1+\sigma+\dots+\sigma^{p-1})$ for some $\beta$. Applying the augmentation map gives
-$1=\varepsilon(\beta)p$, so $p$ is a unit of $k$ (Theorem 6.1 of {cite}`Lam2001`).
+$1=\varepsilon(\beta)p$, so $p$ is a unit of $k$.
 :::
 
 :::{prf:proposition}
 :label: prop-infinite-group-ring
 
 If $k\neq0$ is a ring and $G$ is an infinite group, then $kG$ is not
-semisimple (Proposition 6.3 of {cite}`Lam2001`).
+semisimple.
 :::
 
 :::{prf:proof}
@@ -99,7 +91,7 @@ $\mathfrak{A}=kGe$ and $\mathfrak{B}=kGf$ for idempotents $e+f=1$, both
 non-zero. Then $\mathfrak{A}f=0$, so $(\sigma-1)f=0$ and $f=\sigma f$ for all
 $\sigma\in G$. A group element occurring in $f$ with a non-zero coefficient
 then forces every element of $G$ to occur in $f$ with the same coefficient,
-which is impossible for a finite sum (Proposition 6.3 of {cite}`Lam2001`).
+which is impossible for a finite sum.
 :::
 
 :::{prf:theorem}
@@ -108,7 +100,6 @@ which is impossible for a finite sum (Proposition 6.3 of {cite}`Lam2001`).
 Let $G$ be a finite group and $k$ a field, let $M_1,\dots,M_r$ be a complete
 set of pairwise non-isomorphic simple left $kG$-modules, and put
 $D_i=\mathrm{End}({}_{kG}M_i)$ and $n_i=\dim_{D_i}M_i$. Then
-(Theorem 8.1 of {cite}`Lam2001`)
 $$
 kG/\mathrm{rad}\,kG\cong M_{n_1}(D_1)\times\dots\times M_{n_r}(D_r)
 $$
@@ -132,8 +123,7 @@ By Maschke's theorem $\mathrm{rad}\,kG=0$
 ({prf:ref}`thm-semisimple-j-semisimple`), and each $D_i$ is a
 finite-dimensional division algebra over $k$, hence equal to $k$ as in the
 proof of {prf:ref}`cor-wedderburn-algebras`; then $n_i=\dim_kM_i$, and
-the statement is {prf:ref}`thm-group-algebra-structure`
-(Theorem 8.1 and p. 118 of {cite}`Lam2001`).
+the statement is {prf:ref}`thm-group-algebra-structure`.
 :::
 
 :::{prf:example}
@@ -147,24 +137,15 @@ $\mathbb{Q}G\cong\mathbb{Q}\times\mathbb{Q}\times\mathbb{Q}\times\mathbb{Q}
 \times D$, and in the same way $\mathbb{R}G\cong\mathbb{R}^4\times\mathbb{H}$
 with the real quaternions $\mathbb{H}$. Over $K=\mathbb{Q}(\sqrt{-1})$ the
 last factor becomes $M_2(K)$, so $KG\cong K^4\times M_2(K)$ and
-$8=1+1+1+1+2^2$ (pp. 120–121 of {cite}`Lam2001`).
+$8=1+1+1+1+2^2$.
 :::
 
-:::{prf:theorem} Rickart
+:::{prf:theorem} Rickart's theorem
 :label: thm-rickart
 
 For every group $G$, the complex group algebra $\mathbb{C}G$ and the real
-group algebra $\mathbb{R}G$ are J-semisimple (Theorem 6.4 of {cite}`Lam2001`).
-Lam attributes the theorem to C. Rickart (1950), whose proof used Banach
-algebra methods (see also {prf:ref}`def-banach-algebra`), and reports that
-Amitsur and Herstein independently extended it to all uncountable fields of
-characteristic zero, and that Amitsur extended it to all fields of
-characteristic zero that are not algebraic over $\mathbb{Q}$; at the time of
-writing of his book (2001), Lam describes the remaining case of algebraic
-extensions of $\mathbb{Q}$ as unsolved (pp. 81–82 of {cite}`Lam2001`). Passman,
-for whom semisimple means J-semisimple, proves the complex case, attributes
-it to Rickart (1950) and recounts the same history up to 1977
-(Chapter 7, p. 268 and Theorem 1.1 of {cite}`Passman1977`).
+group algebra $\mathbb{R}G$ are J-semisimple. More generally, $kG$ is J-semisimple for
+every field $k$ of characteristic zero that is not algebraic over $\mathbb{Q}$.
 :::
 
 :::{prf:remark}
@@ -176,3 +157,34 @@ for left-orderable groups ({prf:ref}`thm-left-orderable-group-rings`); a
 group with an element $\sigma\neq1$ of finite order $p$ always gives zero
 divisors, $(1-\sigma)(1+\sigma+\dots+\sigma^{p-1})=0$.
 :::
+
+% history
+
+Maschke's theorem arose in the study of finite groups of linear substitutions. In 1898 Maschke
+investigated the arithmetical nature of the coefficients of such substitutions
+{cite:p}`Maschke1898`, and in 1899 proved that a finite group in which some coefficient outside
+the diagonal is always zero can be transformed so that the variables fall into systems which are
+only substituted among themselves {cite:p}`Maschke1899`. In present terms, every submodule has a
+complement. Lam dates the theorem to 1898, and credits Dickson with the remark that it remains
+valid over fields whose characteristic does not divide the order of the group (p. 79 of
+{cite}`Lam2001`); Dickson had carried Frobenius's theory of the group determinant over to
+arbitrary fields in 1902 {cite:p}`Dickson1902`.
+
+That representations of groups are modules over the group ring is a point of view which Noether
+introduced in the 1920s (p. 79 of {cite}`Lam2001`). Noether's paper of 1929 derives the theory
+of representations from the structure of rings, and with it many results of Frobenius and Schur
+{cite:p}`Noether1929`; {prf:ref}`thm-group-algebra-structure` is of this kind.
+
+For infinite groups semisimplicity had to be replaced by J-semisimplicity, which was available
+after Jacobson's work of 1945. {prf:ref}`thm-rickart` was proved by Rickart in 1950 for the
+complex group algebra, which is dense in the Banach algebra of the summable functions on the
+group (see also {prf:ref}`def-banach-algebra`) {cite:p}`Rickart1950`. Passman tells what
+followed (Chapter 7, p. 268 of {cite}`Passman1977`). The question whether $kG$ is J-semisimple
+for every field of characteristic zero stood on a list of problems of Kaplansky in 1957. Within
+two years Amitsur and Herstein answered it independently for uncountable fields, and then
+Amitsur for all fields that are not algebraic over $\mathbb{Q}$ {cite:p}`Amitsur1959`. For
+algebraic extensions of $\mathbb{Q}$ the problem was still open when Lam wrote in 2001 (pp.
+81–82 of {cite}`Lam2001`).
+
+The text follows Sections 6 and 8 of Lam's book {cite:p}`Lam2001`. In Passman's book
+{cite:p}`Passman1977` a semisimple ring is what is called a J-semisimple ring here.

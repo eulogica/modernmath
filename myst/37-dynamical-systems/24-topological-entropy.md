@@ -1,34 +1,24 @@
 (sec-topological-entropy)=
 # Topological entropy
 
-The topological entropy of a map $T\colon X\to X$ measures the exponential rate
-at which the number of orbit segments of length $n$ that can be told apart at a
-fixed resolution grows with $n$. Adler, Konheim and McAndrew introduced it as an
-invariant of continuous maps of compact spaces, defined through the numbers of
-sets in minimal subcovers of open covers
-(Introduction and Section 1 of {cite}`AdlerKonheimMcAndrew1965`). For a homeomorphism
-$T$ of a compact metric space $(E,\rho)$, Dinaburg expressed it through the
-metrics $\rho_n(x,y)=\max_{0\leq i<n}\rho(T^ix,T^iy)$: it is
-$\lim_{\varepsilon\to0}\lim_{n\to\infty}H_n(\varepsilon)/n$, where
-$H_n(\varepsilon)$ is the $\varepsilon$-entropy of $(E,\rho_n)$, an idea that he
-credits to Kolmogorov (Theorem 1 of {cite}`Dinaburg1970`). Bowen defined it for
-uniformly continuous maps of metric spaces, by counting spanning sets and
-separated sets (Section 1 of {cite}`Bowen1971`), and notes that on compact metric
-spaces it is the topological entropy of Adler, Konheim and McAndrew
-(pp. 401 and 403 of {cite}`Bowen1971`). Hood showed that Bowen's approach carries
-over to uniformly continuous maps of uniform spaces, with uniform neighbourhoods
-in place of balls (Section 2 and Definition 2 of {cite}`Hood1974`). This entry works
-in uniform spaces, with entourages in place of distances, as Mathlib does. It
-defines the entropy $h(T,F)$ of a map on an arbitrary subset $F$ of the space,
-with values in $[-\infty,+\infty]$, so that the empty set has entropy $-\infty$;
-the entropy of the restriction of $T$ to an invariant subset $F$ is then
-$h(T,F)$ ({prf:ref}`cor-entropy-semiconjugacy`). The definitions by covers
-and by nets give the same entropy ({prf:ref}`thm-entropy-nets`), the versions
-with an upper and a lower limit agree on invariant subsets
-({prf:ref}`thm-entropy-inf-sup`), the entropy of a subset is that of its
-closure ({prf:ref}`thm-entropy-closure`), it does not increase under
-uniformly continuous semiconjugacies ({prf:ref}`cor-entropy-semiconjugacy`),
-and on metric spaces it is Bowen's entropy ({prf:ref}`prop-entropy-metric`).
+The topological entropy of a map $T\colon X\to X$ measures the exponential rate at which the
+number of orbit segments of length $n$ that can be told apart at a fixed resolution grows with
+$n$. For continuous maps of compact spaces it can be defined through the numbers of sets in
+minimal subcovers of open covers. For a homeomorphism $T$ of a compact metric space $(E,\rho)$,
+it can be expressed through the metrics $\rho_n(x,y)=\max_{0\leq i<n}\rho(T^ix,T^iy)$: it is
+$\lim_{\varepsilon\to0}\lim_{n\to\infty}H_n(\varepsilon)/n$, where $H_n(\varepsilon)$ is the
+$\varepsilon$-entropy of $(E,\rho_n)$. For uniformly continuous maps of metric spaces, it is
+defined by counting spanning sets and separated sets, and the same can be done in uniform
+spaces, with uniform neighbourhoods in place of balls. This entry works in uniform spaces, with
+entourages in place of distances. It defines the entropy $h(T,F)$ of a map on an arbitrary
+subset $F$ of the space, with values in $[-\infty,+\infty]$, so that the empty set has entropy
+$-\infty$; the entropy of the restriction of $T$ to an invariant subset $F$ is then $h(T,F)$
+({prf:ref}`cor-entropy-semiconjugacy`). The definitions by covers and by nets give the same
+entropy ({prf:ref}`thm-entropy-nets`), the versions with an upper and a lower limit agree on
+invariant subsets ({prf:ref}`thm-entropy-inf-sup`), the entropy of a subset is that of its
+closure ({prf:ref}`thm-entropy-closure`), it does not increase under uniformly continuous
+semiconjugacies ({prf:ref}`cor-entropy-semiconjugacy`), and on metric spaces it is the Bowen
+entropy ({prf:ref}`prop-entropy-metric`).
 
 In this entry $\mathbb{N}=\{0,1,2,\dots\}$, $T^0$ is the identity and $T^{k+1}=T\circ T^k$.
 A *relation* on a set $X$ is a subset of $X\times X$. For relations $U$ and
@@ -212,13 +202,13 @@ $(z,y)\in U^T_n$, so $(x,y)\in U^T_n\circ U^T_n\subseteq(U\circ U)^T_n$ by
 :label: thm-entropy-nets
 
 Let $X$ be a uniform space, $T\colon X\to X$ a map and $F\subseteq X$. Then
+
 $$
 h(T,F)=\sup_U h_{\mathrm{net}}(T,F,U)\quad\text{and}\quad
 h^-(T,F)=\sup_U h^-_{\mathrm{net}}(T,F,U),
 $$
-where $U$ ranges over the entourages of $X$. Compare (Lemma 1 of {cite}`Bowen1971`),
-which relates spanning and separated sets in metric spaces; compare also
-(Lemma 1 of {cite}`Hood1974`), which does so in uniform spaces.
+
+where $U$ ranges over the entourages of $X$.
 :::
 
 :::{prf:proof}
@@ -373,8 +363,6 @@ Let $X$ be a uniform space, $T\colon X\to X$ a map and $F,G\subseteq X$.
    topological entropy of $T$ on $F$ for $\mathcal{U}'$ is at most that for
    $\mathcal{U}$, and likewise for $h^-$.
 
-Compare (3) with (Theorem 4 of {cite}`AdlerKonheimMcAndrew1965`), for a compact space
-that is the union of two closed sets mapped into themselves.
 :::
 
 :::{prf:proof}
@@ -505,9 +493,6 @@ equality for $h^-$.
    $h^-(T|_G,F)=h^-(T,F)$. In particular, if $T(F)\subseteq F$, then the topological
    entropy of $T|_F$ is $h(T,F)$.
 
-Compare (1) with (Theorem 5 of {cite}`AdlerKonheimMcAndrew1965`), for a quotient of a
-compact space; compare it also with (Theorem 5 of {cite}`Hood1974`), for a quotient of
-a uniform space whose quotient map is compact-covering.
 :::
 
 :::{prf:proof}
@@ -528,7 +513,7 @@ last statement is the case $G=F$, since the topological entropy of $T|_F$ is
 $h(T|_F,F)$.
 :::
 
-:::{prf:proposition} Bowen's entropy
+:::{prf:proposition} The Bowen entropy
 :label: prop-entropy-metric
 
 Let $(X,d)$ be a metric space, with the uniformity whose entourages are the sets
@@ -536,15 +521,14 @@ that contain $U_\varepsilon=\{(x,y):d(x,y)<\varepsilon\}$ for some $\varepsilon>
 (a uniformity, as $U_{\varepsilon/2}\circ U_{\varepsilon/2}\subseteq U_\varepsilon$ by the
 triangle inequality);
 let $T\colon X\to X$ be uniformly continuous and $K\subseteq X$ compact and
-nonempty. Following (Section 1 of {cite}`Bowen1971`), a set $E\subseteq X$
+nonempty. A set $E\subseteq X$
 *$(n,\varepsilon)$-spans* $K$ if for every $x\in K$ there is $y\in E$ with
 $d(T^jx,T^jy)\leq\varepsilon$ for $0\leq j<n$; $r_n(\varepsilon,K)$ is the smallest
 cardinality of a set that $(n,\varepsilon)$-spans $K$,
 $\bar r(\varepsilon,K)=\limsup_{n\to\infty}\frac1n\log r_n(\varepsilon,K)$, and
-$h_d(T,K)=\lim_{\varepsilon\to0}\bar r(\varepsilon,K)$
-(Lemma 1 and Definition 2 of {cite}`Bowen1971`). Then $h(T,K)=h_d(T,K)$. If $X$ is
-compact, $h(T,X)$ is the entropy $h_d(T)$ of $T$ defined by Bowen
-(Definition 2 of {cite}`Bowen1971`).
+$h_d(T,K)=\lim_{\varepsilon\to0}\bar r(\varepsilon,K)$. Then $h(T,K)=h_d(T,K)$. The *Bowen entropy*
+$h_d(T)$ of $T$ is the supremum of $h_d(T,K)$ over the compact sets $K\subseteq X$. If $X$ is
+compact, it is $h(T,X)$.
 :::
 
 :::{prf:proof}
@@ -568,6 +552,37 @@ by {prf:ref}`prop-cover-numbers` (1); so, by
 $h(T,K)=\sup_{\varepsilon>0}h_{\mathrm{cov}}(T,K,U_\varepsilon)=
 \lim_{\varepsilon\to0}h_{\mathrm{cov}}(T,K,U_\varepsilon)$. Letting
 $\varepsilon\to0$ in the inequalities above gives $h_d(T,K)\leq h(T,K)\leq h_d(T,K)$.
-If $X$ is compact, Bowen's entropy of $T$ is $h_d(T)=h_d(T,X)$
-(remark after Definition 2 of {cite}`Bowen1971`), which is $h(T,X)$.
+If $X$ is compact, the Bowen entropy of $T$ is $h_d(T)=h_d(T,X)$, which is $h(T,X)$.
 :::
+
+% history
+
+Topological entropy was introduced in 1965 by Adler, Konheim and McAndrew, as an invariant of
+continuous maps of compact spaces, defined through minimal subcovers of open covers
+(Introduction and Section 1 of {cite}`AdlerKonheimMcAndrew1965`). The model was the entropy of
+measure-preserving transformations, which goes back to a note of Kolmogorov of 1958
+{cite:p}`Kolmogorov1958`. Dinaburg gave in 1970 the expression through the metrics $\rho_n$, for
+homeomorphisms of compact metric spaces, and credits to Kolmogorov, who had not published it,
+the idea of relating topological entropy to the growth of $H_n(\varepsilon)$ (Theorem 1 of
+{cite}`Dinaburg1970`).
+
+The definition by spanning sets and separated sets was given by Bowen in 1971, for uniformly
+continuous maps of metric spaces that need not be compact (Section 1 of {cite}`Bowen1971`).
+Bowen notes that on compact metric spaces it agrees with the entropy of Adler, Konheim and
+McAndrew (pp. 401 and 403 of {cite}`Bowen1971`). Hood observed in 1974 that this approach
+carries over to uniform spaces, with uniform neighbourhoods in place of balls (Section 2 and
+Definition 2 of {cite}`Hood1974`).
+
+Several statements of the section have their models in these papers. {prf:ref}`thm-entropy-nets`
+corresponds to the comparison of spanning and separated sets in metric spaces (Lemma 1 of
+{cite}`Bowen1971`) and in uniform spaces (Lemma 1 of {cite}`Hood1974`). Part (3) of
+{prf:ref}`prop-entropy-basic` corresponds to Theorem 4 of {cite}`AdlerKonheimMcAndrew1965`, for
+a compact space that is the union of two closed sets mapped into themselves. The first part of
+{prf:ref}`cor-entropy-semiconjugacy` corresponds to Theorem 5 of
+{cite}`AdlerKonheimMcAndrew1965`, for a quotient of a compact space, and to Theorem 5 of
+{cite}`Hood1974`, for a quotient of a uniform space whose quotient map is compact-covering.
+
+% formalisation-note
+
+Mathlib also treats topological entropy in uniform spaces, with entourages in place of
+distances.

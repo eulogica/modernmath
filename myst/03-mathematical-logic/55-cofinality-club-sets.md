@@ -51,8 +51,9 @@ cofinality of an ordinal $\alpha$, and in particular of a cardinal, is that of t
 ordered set $\alpha$. So $\operatorname{cf}(0)=0$, and
 $\operatorname{cf}(\alpha+1)=1$, since $\{\alpha\}$ is cofinal in $\alpha+1$; a subset of
 a limit ordinal $\alpha$ is cofinal in $\alpha$ if and only if its supremum is $\alpha$,
-and it is then also called *unbounded* in $\alpha$. In p. 31 of {cite}`Jech2003` the
-cofinality is defined for limit ordinals, as the least limit ordinal that is the length
+and it is then also called *unbounded* in $\alpha$. The
+cofinality of a limit ordinal
+$\alpha$ is often defined as the least limit ordinal that is the length
 of an increasing sequence with supremum $\alpha$; this is the same cardinal, see also
 {prf:ref}`prop-cofinality-orders`(5).
 :::
@@ -200,17 +201,15 @@ ordinal; and $\alpha\cdot0=0$.
 :label: def-regular-cardinal
 
 An infinite cardinal $\kappa$ is *regular* if $\operatorname{cf}(\kappa)=\kappa$, and
-*singular* if $\operatorname{cf}(\kappa)<\kappa$ (p. 32 of {cite}`Jech2003`). A cardinal is
-*inaccessible* if it is uncountable, regular and a strong limit cardinal
-(p. 58 of {cite}`Jech2003`).
+*singular* if $\operatorname{cf}(\kappa)<\kappa$. A cardinal is
+*inaccessible* if it is uncountable, regular and a strong limit cardinal.
 :::
 
 :::{prf:theorem}
 :label: thm-successor-cardinal-regular
 
 1. For every infinite cardinal $\kappa$ the cardinal $\kappa^{+}$ is regular. So
-   $\aleph_{\alpha+1}$ is regular for every ordinal $\alpha$
-   (Corollary 5.3 of {cite}`Jech2003`).
+   $\aleph_{\alpha+1}$ is regular for every ordinal $\alpha$.
 1. For every set $A$ of cardinals there is a regular cardinal $\kappa$ with
    $\lambda<\kappa$ for every $\lambda\in A$. In particular for every cardinal $\lambda$
    there is an ordinal with cofinality greater than $\lambda$.
@@ -277,7 +276,7 @@ $\aleph_\alpha$ for some $\alpha$ ({prf:ref}`prop-aleph-numbers`(2)).
 Let $\kappa$ be an infinite cardinal. The cofinality of $\kappa$ is the least cardinal
 $\lambda$ such that $\kappa$ is the union of $\lambda$ sets of cardinality less than
 $\kappa$. So $\kappa$ is singular if and only if it is the union of fewer than $\kappa$
-sets of cardinality less than $\kappa$ (Lemma 3.10 of {cite}`Jech2003`).
+sets of cardinality less than $\kappa$.
 :::
 
 :::{prf:proof}
@@ -324,10 +323,8 @@ $\kappa\leq\aleph_\kappa\leq\beth_\kappa$ by {prf:ref}`prop-aleph-numbers`(3) an
 The cardinal $\aleph_0$ is a regular strong limit cardinal, which is why inaccessible
 cardinals are required to be uncountable. The regular uncountable limit cardinals are
 called weakly inaccessible. If ZFC is consistent, the existence of weakly inaccessible
-cardinals cannot be proved from its axioms (p. 33 of {cite}`Jech2003`), and so neither can the existence
-of inaccessible ones. In Mathlib the cardinality of the type of all ordinals of a universe,
-as a cardinal of a higher universe, is inaccessible. This is a theorem of Lean's type
-theory, not a theorem asserting the existence of an inaccessible cardinal in ZFC.
+cardinals cannot be proved from its axioms, and so neither can the existence
+of inaccessible ones.
 :::
 
 :::{prf:theorem}
@@ -335,11 +332,10 @@ theory, not a theorem asserting the existence of an inaccessible cardinal in ZFC
 
 Let $\kappa$ be an infinite cardinal.
 
-1. $\kappa<\kappa^{\operatorname{cf}(\kappa)}$ (Theorem 3.11 of {cite}`Jech2003`).
+1. $\kappa<\kappa^{\operatorname{cf}(\kappa)}$.
 1. $\kappa<\operatorname{cf}(\lambda^{\kappa})$ for every cardinal $\lambda\geq2$. In
    particular $\operatorname{cf}(2^{\kappa})>\kappa$, and the cardinality $2^{\aleph_0}$ of
-   the set of real numbers has uncountable cofinality
-   (Corollaries 5.12 and 5.13 of {cite}`Jech2003`).
+   the set of real numbers has uncountable cofinality.
 :::
 
 :::{prf:proof}
@@ -483,15 +479,14 @@ Let $\delta$ be an ordinal. A subset $C\subseteq\delta$ is *closed* in $\delta$ 
 $\sup A\in C$ for every nonempty $A\subseteq C$ with $\sup A<\delta$. A *club* in
 $\delta$, or *closed unbounded* set, is a subset of $\delta$ that is closed and
 cofinal in $\delta$. A subset $S\subseteq\delta$ is *stationary* in $\delta$ if
-$S\cap C\neq\emptyset$ for every club $C$ in $\delta$ (Definition 8.1 of {cite}`Jech2003`).
+$S\cap C\neq\emptyset$ for every club $C$ in $\delta$.
 :::
 
-In {cite}`Jech2003` $\delta$ is a regular uncountable cardinal, and it is noted there that
-the notions make sense and keep their first properties for limit ordinals of uncountable
-cofinality (p. 99 of {cite}`Jech2003`). If $\delta$ is a limit ordinal of cofinality $\omega$,
-there are disjoint clubs in $\delta$: a strictly increasing sequence with supremum
-$\delta$ gives two of them, its terms with even index and those with odd index. Compare
-{prf:ref}`thm-club-intersection`.
+These notions are mostly used for a regular uncountable cardinal $\delta$, but they make sense
+and keep their first properties for limit ordinals of uncountable cofinality. If $\delta$ is a
+limit ordinal of cofinality $\omega$, there are disjoint clubs in $\delta$: a strictly
+increasing sequence with supremum $\delta$ gives two of them, its terms with even index and
+those with odd index. Compare {prf:ref}`thm-club-intersection`.
 
 :::{prf:proposition}
 :label: prop-club-basics
@@ -534,7 +529,7 @@ Let $\kappa$ be a regular cardinal.
    $A\subseteq B\subseteq\kappa$, then $e_B(\xi)\leq e_A(\xi)$ for every $\xi<\kappa$.
 1. A cofinal subset $A$ of $\kappa$ is a club in $\kappa$ if and only if $e_A$ is normal,
    that is, $e_A(\lambda)=\sup_{\xi<\lambda}e_A(\xi)$ for every limit ordinal
-   $\lambda<\kappa$ (p. 92 of {cite}`Jech2003`).
+   $\lambda<\kappa$.
 1. A strictly increasing function $f\colon\kappa\to\kappa$ is normal if and only if its
    image is a club in $\kappa$. So $A\mapsto e_A$ is a bijection between the clubs in
    $\kappa$ and the normal functions $\kappa\to\kappa$.
@@ -583,7 +578,6 @@ $\alpha<\kappa$, that is, it is cofinal in $\kappa$; and $e_A=f$ by the uniquene
    family of clubs in $\kappa$. The *diagonal intersection*
    $\{\xi<\kappa:\xi\in C_\alpha\text{ for every }\alpha<\xi\}$ is a club in $\kappa$.
 
-For regular uncountable cardinals these are (Theorem 8.3 and Lemma 8.4 of {cite}`Jech2003`).
 :::
 
 :::{prf:proof}
@@ -676,8 +670,7 @@ $\{\xi<\delta:\xi\in C_i\text{ for every }i\in I\}$ is a club by
 :label: ex-stationary-cofinality
 
 Let $\kappa$ be a regular uncountable cardinal and $\lambda<\kappa$ a regular cardinal. The
-set $E_\lambda=\{\alpha<\kappa:\operatorname{cf}(\alpha)=\lambda\}$ is stationary in $\kappa$
-((8.4) of {cite}`Jech2003`). Indeed, let $C$ be a club in $\kappa$ and $e\colon\kappa\to\kappa$ the
+set $E_\lambda=\{\alpha<\kappa:\operatorname{cf}(\alpha)=\lambda\}$ is stationary in $\kappa$. Indeed, let $C$ be a club in $\kappa$ and $e\colon\kappa\to\kappa$ the
 strictly increasing function with image $C$, which is normal by
 {prf:ref}`prop-club-enumeration`(2). Then $e(\lambda)=\sup_{\xi<\lambda}e(\xi)$ has
 cofinality $\operatorname{cf}(\lambda)=\lambda$ by
@@ -691,8 +684,7 @@ neither of them contains a club in $\aleph_2$.
 
 Let $\kappa$ be a regular uncountable cardinal, $S$ a stationary subset of $\kappa$ and $f$ a
 function that sends every $\alpha\in S$ to an ordinal $f(\alpha)<\alpha$. There is
-$\gamma<\kappa$ such that $\{\alpha\in S:f(\alpha)=\gamma\}$ is stationary in $\kappa$
-(Theorem 8.7 of {cite}`Jech2003`).
+$\gamma<\kappa$ such that $\{\alpha\in S:f(\alpha)=\gamma\}$ is stationary in $\kappa$.
 :::
 
 :::{prf:proof}
@@ -704,23 +696,52 @@ is $\alpha\in S\cap D$. For $\gamma=f(\alpha)$ we have $\gamma<\alpha$, so
 $\alpha\in C_\gamma$, and hence $f(\alpha)\neq\gamma$, a contradiction.
 :::
 
-In {cite}`Jech2003` the condition $f(\alpha)<\alpha$ is required only for the elements
+The condition $f(\alpha)<\alpha$ is sometimes required only for the elements
 $\alpha>0$ of $S$. This is no more general: $S\setminus\{0\}$ is stationary if $S$ is, by
 {prf:ref}`prop-club-basics`(2) and {prf:ref}`prop-stationary-basics`(3).
-According to the historical notes of Chapter 8 of {cite}`Jech2003`, the definition of
-stationary sets is due to Bloch, the theorem was proved by Fodor, and a precursor of it is
-due to Alexandroff and Urysohn.
+
+% history
+
+The regularity of cardinals was investigated by Hausdorff (p. 35 of {cite}`Jech2003`). The
+systematic theory of linearly ordered sets of 1908 uses it, and there Hausdorff considered the
+possibility of a regular limit cardinal greater than $\aleph_0$ {cite:p}`Hausdorff1908`.
+Sierpiński and Tarski {cite:p}`SierpinskiTarski1930` and Zermelo {cite:p}`Zermelo1930` isolated
+in 1930 the inaccessible cardinals of {prf:ref}`def-regular-cardinal`, which are also called
+strongly inaccessible. Zermelo linked them with models of the axioms of set theory in which
+every set occurs at some layer of a hierarchy. Tarski discussed both notions of inaccessibility
+in 1938 and proposed an axiom by which there are arbitrarily large inaccessible cardinals
+{cite:p}`Tarski1938`.
+
+{prf:ref}`thm-koenig-cofinality` has its origin in the lecture on the continuum problem that
+König gave in 1904. It contains the inequality $\kappa<\kappa^{\aleph_0}$ for the cardinals
+$\kappa=\aleph_{\mu+\omega}$, and with it the result that the cardinality of the real numbers is
+not $\aleph_\omega$ {cite:p}`Konig1905`.
+
+Stationary sets are implicit in Mahlo's work of 1911 on large cardinals {cite:p}`Mahlo1911`.
+Alexandroff and Urysohn proved in their memoir on compact spaces, printed in 1929, a theorem on
+regressive functions that is a precursor of Fodor's theorem {cite:p}`AlexandroffUrysohn1929`.
+Generalisations of it were given by Neumer in 1951 {cite:p}`Neumer1951` and by Fodor in 1955
+{cite:p}`Fodor1955`. Bloch defined stationary sets of ordinals in 1953 {cite:p}`Bloch1953`, and
+Fodor proved {prf:ref}`thm-fodor` in 1956 {cite:p}`Fodor1956`. For these credits see p. 105 of
+{cite}`Jech2003`.
+
+The text follows Jech's book {cite:p}`Jech2003`, in particular its chapter on closed unbounded
+and stationary sets (Chapter 8 of {cite}`Jech2003`). There the cofinality is defined for limit
+ordinals, by means of increasing sequences (p. 31 of {cite}`Jech2003`), and closed unbounded and
+stationary sets are defined first for regular uncountable cardinals and then for limit ordinals
+of uncountable cofinality (p. 99 of {cite}`Jech2003`).
 
 % formalisation-note
 
 The statements of this entry are formalised in Mathlib, in files of the directory
-`Mathlib/SetTheory/Cardinal`. These are `Cofinality/Basic.lean` and
-`Cofinality/Ordinal.lean` (by Mario Carneiro, Floris van Doorn and Violeta
-Hernández Palacios), `Cofinality/Enum.lean`, `Cofinality/Club.lean` and
-`EventuallyConst.lean` (by Violeta Hernández Palacios), `Regular.lean` (by
-Mario Carneiro, Floris van Doorn, Violeta Hernández Palacios and Nir Paz) and
-`Pigeonhole.lean` (by Mario Carneiro and Floris van Doorn), and, for a statement
-on unions, `HasCardinalLT.lean` (by Joël Riou). The theorems on closed unbounded
-sets are stated there for a well-ordered set in place of an ordinal.
-{prf:ref}`prop-small-unions` and {prf:ref}`ex-stationary-cofinality` are not in
-Mathlib.
+`Mathlib/SetTheory/Cardinal`. These are `Cofinality/Basic.lean` and `Cofinality/Ordinal.lean`
+(by Mario Carneiro, Floris van Doorn and Violeta Hernández Palacios), `Cofinality/Enum.lean`,
+`Cofinality/Club.lean` and `EventuallyConst.lean` (by Violeta Hernández Palacios),
+`Regular.lean` (by Mario Carneiro, Floris van Doorn, Violeta Hernández Palacios and Nir Paz) and
+`Pigeonhole.lean` (by Mario Carneiro and Floris van Doorn), and, for a statement on unions,
+`HasCardinalLT.lean` (by Joël Riou). The theorems on closed unbounded sets are stated there for
+a well-ordered set in place of an ordinal. {prf:ref}`prop-small-unions` and
+{prf:ref}`ex-stationary-cofinality` are not in Mathlib. In Mathlib the cardinality of the type
+of all ordinals of a universe, as a cardinal of a higher universe, is inaccessible. This is a
+theorem of Lean's type theory, not a theorem asserting the existence of an inaccessible cardinal
+in ZFC.

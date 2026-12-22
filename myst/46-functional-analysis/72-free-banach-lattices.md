@@ -2,17 +2,12 @@
 # Free Banach lattices
 
 Every contraction of a Banach space $X$ into a Banach lattice extends to a lattice homomorphism
-on the free Banach lattice over $X$. De Pagter and Wickstead introduced the free Banach lattice
-over a set (Definition 4.1 of {cite}`DePagterWickstead2015`), and Avilés, Rodríguez and Tradacete
-the one over a Banach space {cite}`AvilesRodriguezTradacete2018`. One can require the Banach
-lattices that receive the contractions to satisfy further inequalities, for example
-$p$-convexity with constant $1$, and one can prescribe an order on $X$ and consider only
-positive contractions. Both changes can make the norm of the free lattice smaller, and they
-never make it larger. Jardón-Sánchez, Laustsen, Taylor, Tradacete and Troitsky studied
-inequalities of this kind {cite}`JardonSanchezEtAl2022`. This entry uses the more general setting
-of de Jeu and Jiang, in which an inequality may be required only for the tuples that satisfy an
-arbitrary set of homogeneous conditions, and $X$ is a pre-ordered Banach space
-{cite}`DeJeuJiang2026`.
+on the free Banach lattice over $X$. One can require the Banach lattices that receive the
+contractions to satisfy further inequalities, for example $p$-convexity with constant $1$, and
+one can prescribe an order on $X$ and consider only positive contractions. Both changes can make
+the norm of the free lattice smaller, and they never make it larger. In this entry an inequality
+may be required only for the tuples that satisfy an arbitrary set of homogeneous conditions, and
+$X$ is a pre-ordered Banach space.
 
 The free lattice for the $p$-convex Banach lattices is a space of functions on a set of
 functionals, with an explicit norm ({prf:ref}`thm-free-p-convex`). For an arbitrary class
@@ -20,24 +15,19 @@ defined by such inequalities, the free lattice is obtained from the one without 
 countably many steps. Each step replaces the unit ball by a closed solid convex hull, and the
 free norm is the infimum of the norms found in this way ({prf:ref}`thm-free-norm`). It is
 also the infimum of the free norms for finite-dimensional subspaces of $X$ and finite sets of
-conditions ({prf:ref}`thm-local-free-norm`). The construction in countably many steps, the
-two formulas for the norm and their consequences are from a preprint of Lupini posted on Zenodo
-{cite}`LupiniFreeNorm2026`. Some of its proofs are replaced here by shorter ones, based on
-{prf:ref}`prop-implication-transfer`.
+conditions ({prf:ref}`thm-local-free-norm`).
 
 The canonical map of $X$ into a free lattice need not be isometric if $X$ is considered with an
 order. [](#sec-isometric-canonical-maps) characterises the Banach lattices $X$ for
 which the canonical map into the free $p$-convex Banach lattice is isometric. For $1<p<\infty$
 this does not imply that $X$ is $p$-convex with constant $1$
-({prf:ref}`thm-isometric-not-convex`), which answers a question of de Jeu and Jiang. These
-results are from a second preprint of Lupini {cite}`LupiniIsometricMaps2026`.
+({prf:ref}`thm-isometric-not-convex`).
 
 Isomorphic Banach spaces have lattice isomorphic free Banach lattices.
 [](#sec-nonisomorphic-generators) shows that the converse is false: there are two
 nonisomorphic separable Banach spaces whose free Banach lattices are isomorphic through lattice
 isomorphisms $U$ for which $\|U\|\,\|U^{-1}\|$ is arbitrarily close to $1$
-({prf:ref}`thm-nonisomorphic-generators`). This is from a third preprint of Lupini
-{cite}`LupiniNonisomorphicSpaces2026`. None of the three preprints has been refereed.
+({prf:ref}`thm-nonisomorphic-generators`).
 
 All vector spaces are real. A *contraction* is a linear map of norm at most $1$ between
 normed spaces, and $B_E$ is the closed unit ball of a normed space $E$. We use the spaces $H_n$
@@ -69,8 +59,8 @@ $$
 
 A *convexity type* is a set $\mathcal{D}$ of convexity implications, in possibly different
 numbers of variables, and $E$ is *$\mathcal{D}$-convex* if it satisfies every element of
-$\mathcal{D}$. De Jeu and Jiang allow an implication to have several consequences with the same
-set $A$ (Section 3.2 of {cite}`DeJeuJiang2026`); it can be replaced by several implications in the
+$\mathcal{D}$. One can also allow an implication to have several consequences with the same
+set $A$; it can be replaced by several implications in the
 sense of this definition.
 :::
 
@@ -94,8 +84,7 @@ $A=\{\sum_i(|\xi_i|-\xi_i)\}$ expresses that the entries are positive.
 A nonzero Banach lattice contains a vector sublattice that is isometrically isomorphic to
 $\mathbb{R}$, spanned by a positive element. So there is a nonzero $\mathcal{D}$-convex Banach
 lattice if and only if $\mathbb{R}$ is $\mathcal{D}$-convex. For
-$\mathcal{D}=\{(\emptyset,c,d)\}$ with $c(\xi)=2\xi$ and $d(r)=r$ this is not the case. See
-Examples 3.6–3.8 and the remarks after Remark 3.13 of {cite}`DeJeuJiang2026`.
+$\mathcal{D}=\{(\emptyset,c,d)\}$ with $c(\xi)=2\xi$ and $d(r)=r$ this is not the case.
 :::
 
 :::{prf:lemma}
@@ -115,8 +104,6 @@ $$
 3. Let $\alpha=(A,c,d)$ be a convexity implication, $E$ a Banach lattice, $z\in E^n$ a tuple
    that is admissible for $\alpha$, and $p$ a seminorm on $E$ with $p(c(tz))\leq d(\nu(tz))$ for
    all $t>0$. Then $p(c(z))\leq d^\flat(\nu(z))$.
-
-This is Lemma 2.3 of {cite}`LupiniFreeNorm2026`.
 :::
 
 :::{prf:proof}
@@ -138,8 +125,7 @@ Let $A\subseteq H_n$ and $S\subseteq\{1,\dots,n\}$, let
 $Z=\{\xi\in\mathbb{R}^n:a(\xi)\leq0\text{ for all }a\in A\}$, and for $\xi\in\mathbb{R}^n$ let
 $b(\xi)$ be the sum of $\min_{\zeta\in Z}\max_i|\xi_i-\zeta_i|$ and $\sum_{i\notin S}|\xi_i|$.
 Then $b\in H_n$ and $b\geq0$. For a tuple $z$ of elements of a Banach lattice, $b(z)=0$ if and
-only if $a(z)\leq0$ for all $a\in A$ and $z_i=0$ for all $i\notin S$
-(Lemma 2.2 of {cite}`LupiniFreeNorm2026`).
+only if $a(z)\leq0$ for all $a\in A$ and $z_i=0$ for all $i\notin S$.
 :::
 
 :::{prf:proof}
@@ -176,8 +162,6 @@ $$
  \|y_i\|\leq\|z_i\|+\varepsilon\quad(1\leq i\leq n),\qquad
  \bigl|\varphi(|c(Ty)|)-\varphi(|c(Tz)|)\bigr|<\varepsilon .
 $$
-
-This is Lemma 3.1 of {cite}`LupiniFreeNorm2026`.
 :::
 
 :::{prf:proof}
@@ -245,8 +229,7 @@ $T\colon E\to F$ and a tuple $z\in E^n$ with the following properties.
 2. $\|T(c(y))\|\leq d^\flat(\nu(y))$ for every tuple $y\in E^n$ that is admissible for
    $\alpha$ and whose entries belong to a finite-dimensional vector sublattice of $E$.
 
-Then $\|c(x)\|\leq d^\flat(r)$. This is the common part of the proofs of Corollary 3.2,
-Proposition 3.3 and Theorems 4.3 and 5.1 in {cite}`LupiniFreeNorm2026`.
+Then $\|c(x)\|\leq d^\flat(r)$.
 :::
 
 :::{prf:proof}
@@ -287,16 +270,11 @@ Let $\mathcal{D}$ be a convexity type and $E$ a Banach lattice.
    $\mathcal{D}$-convex Banach lattices are $\mathcal{D}$-convex, and for $\mathcal{D}$-convex
    Banach lattices $E_\gamma$ so is the Banach lattice of all bounded families
    $(x_\gamma)\in\prod_\gamma E_\gamma$ with the norm $\sup_\gamma\|x_\gamma\|$.
-2. (Lupini) If every finite-dimensional vector sublattice of $E$ is $\mathcal{D}$-convex,
+2.  If every finite-dimensional vector sublattice of $E$ is $\mathcal{D}$-convex,
    then $E$ is $\mathcal{D}$-convex.
-3. (Lupini) If $E$ is $\mathcal{D}$-convex and $J$ is a closed ideal of $E$, then $E/J$ is
+3.  If $E$ is $\mathcal{D}$-convex and $J$ is a closed ideal of $E$, then $E/J$ is
    $\mathcal{D}$-convex.
 
-For (1) see Lemma 3.11 of {cite}`DeJeuJiang2026`. Statements (2) and (3) are Corollary 3.2
-and Proposition 3.3 of {cite}`LupiniFreeNorm2026`. Under additional assumptions, (3) is due to
-Jardón-Sánchez, Laustsen, Taylor, Tradacete and Troitsky
-(Lemma 4.7 of {cite}`JardonSanchezEtAl2022`) and to de Jeu and Jiang
-(Lemma 3.10 of {cite}`DeJeuJiang2026`).
 :::
 
 :::{prf:proof}
@@ -319,11 +297,10 @@ $\|z_i\|\leq\|x_i\|+\varepsilon$, where $z_i=0$ if $x_i=0$. Condition (2) holds 
 $\|Q(c(y))\|\leq\|c(y)\|\leq d^\flat(\nu(y))$ for admissible $y\in E^n$.
 :::
 
-De Pagter and Wickstead proved that finite-dimensional Banach lattices are projective. This
+Finite-dimensional Banach lattices are projective. This
 means that for a finite-dimensional Banach lattice $P$, a closed ideal $J$ of a Banach lattice
 $E$, a lattice homomorphism $T\colon P\to E/J$ and $\varepsilon>0$ there is a lattice
-homomorphism $T'\colon P\to E$ with $QT'=T$ and $\|T'\|\leq(1+\varepsilon)\|T\|$
-(Definition 10.1 and Theorem 11.1 of {cite}`DePagterWickstead2015`). Statement (3) of
+homomorphism $T'\colon P\to E$ with $QT'=T$ and $\|T'\|\leq(1+\varepsilon)\|T\|$. Statement (3) of
 {prf:ref}`thm-convexity-permanence` also follows from this result and (2). If $T$ is the
 inclusion of a finite-dimensional vector sublattice $P$ of $E/J$ and $x\in P^n$ is admissible,
 then so is the tuple $z$ of the elements $(1+\varepsilon)^{-1}T'x_i$, and
@@ -347,9 +324,7 @@ $p(x)\leq p(y)$.
    $B_E$. Then $p(x)=\inf\{t>0:x\in tU\}$ defines a lattice seminorm on $E$ with $p(x)\leq\|x\|$
    for all $x\in E$, and $U=\{x\in E:p(x)\leq1\}$.
 
-We call $V_p$ the *completion* of $V$ for $p$. For (1) see
-Theorem 4.2 of {cite}`AliprantisBurkinshaw2006`, where $p$ is a norm; (2) is contained in
-Lemma 4.1 of {cite}`LupiniFreeNorm2026`.
+We call $V_p$ the *completion* of $V$ for $p$.
 :::
 
 :::{prf:proof}
@@ -384,13 +359,13 @@ its closure ({prf:ref}`prop-lattice-norm`(4)). So {prf:ref}`lem-seminorm-complet
 gives a lattice seminorm with $U$ as its unit ball. We denote it by $p_{\mathcal{D},E}$, the
 completion of $E$ for it by $Q_{\mathcal{D}}(E)$, and the canonical map by
 $\eta_E\colon E\to Q_{\mathcal{D}}(E)$. The Banach lattice $Q_{\mathcal{D}}(E)$ is the
-*successor* of $E$ for $\mathcal{D}$ (Section 4 of {cite}`LupiniFreeNorm2026`).
+*successor* of $E$ for $\mathcal{D}$.
 :::
 
 If $d(\nu(z))=0$, all multiples of $c(z)$ belong to $G$, so $\eta_E(c(z))=0$. The definition
 uses only tuples in $E$ and does not refer to any $\mathcal{D}$-convex Banach lattice. Closed
 solid convex hulls also describe the unit ball of the free $p$-convex lattice over a Banach
-space (Proposition 2.4 of {cite}`Oikhberg2024`).
+space.
 
 :::{prf:proposition}
 :label: prop-convexity-successor
@@ -412,8 +387,6 @@ Let $\mathcal{D}$ be a convexity type and $E$ a Banach lattice.
    a unique contractive lattice homomorphism $Q_{\mathcal{D}}(R)$ of $Q_{\mathcal{D}}(E)$ into
    $Q_{\mathcal{D}}(F)$ with $Q_{\mathcal{D}}(R)\eta_E=\eta_FR$. So $Q_{\mathcal{D}}$ is a functor,
    and $Q_{\mathcal{D}}(\eta_E)=\eta_{Q_{\mathcal{D}}(E)}$.
-
-See Lemma 4.1, Proposition 4.2 and Theorem 4.3 of {cite}`LupiniFreeNorm2026`.
 :::
 
 :::{prf:proof}
@@ -443,12 +416,11 @@ uniqueness, $Q_{\mathcal{D}}$ preserves compositions and identity maps. The last
 because both maps have the same composition with $\eta_E$, and the range of $\eta_E$ is dense.
 :::
 
-:::{prf:corollary} Lupini
+:::{prf:corollary} Finite-dimensional generators
 :label: cor-finite-dimensional-generators
 
 The seminorm $p_{\mathcal{D},E}$ does not change if in the definition of $G$ only those
-admissible tuples are used whose entries belong to a finite-dimensional vector sublattice of $E$
-(Theorem 4.3 of {cite}`LupiniFreeNorm2026`).
+admissible tuples are used whose entries belong to a finite-dimensional vector sublattice of $E$.
 :::
 
 :::{prf:proof}
@@ -491,8 +463,6 @@ and
 $$
  \|u_iv\|=\inf_{j\geq i}\|u_{ji}v\|\qquad(i\in I,\ v\in E_i).
 $$
-
-See Theorem 4.5 and footnote 4 in Section 4.2 of {cite}`DingDeJeu2023`.
 :::
 
 :::{prf:proof}
@@ -522,7 +492,7 @@ $\|Ju_i(c(y))\|\leq d^\flat(\nu(y))$ for all $i\geq i_0$ and every tuple $y$ in 
 admissible for $\alpha$. Then $\|J(c(x))\|\leq d^\flat(\nu(x))$ for every tuple $x$ in $E$ that
 is admissible for $\alpha$. In particular, the inductive limit of a directed system of
 $\mathcal{D}$-convex Banach lattices is $\mathcal{D}$-convex, for every convexity type
-$\mathcal{D}$. For sequences see the proof of Theorem 5.1 of {cite}`LupiniFreeNorm2026`.
+$\mathcal{D}$.
 :::
 
 :::{prf:proof}
@@ -536,7 +506,7 @@ homomorphism $Ju_j\colon E_j\to F$ satisfy $\|Ju_jz_l-Jx_l\|<\varepsilon$. So
 $\|J(c(x))\|=\|c(Jx)\|\leq d^\flat(r)$. For the last statement take the identity map for $J$.
 :::
 
-:::{prf:theorem} Lupini
+:::{prf:theorem} Reflection in countably many steps
 :label: thm-countable-reflection
 
 Let $\mathcal{D}$ be a convexity type and $E_0$ a Banach lattice. Let
@@ -550,8 +520,6 @@ $q_\omega\colon E_0\to E_\omega$ the canonical map.
    lattice $F$ there is a unique contractive lattice homomorphism $T'\colon E_\omega\to F$ with
    $T=T'q_\omega$.
 3. $\|q_\omega v\|=\inf_{k\geq0}\|q_kv\|$ for every $v\in E_0$.
-
-See Theorem 5.2 of {cite}`LupiniFreeNorm2026`.
 :::
 
 :::{prf:proof}
@@ -573,14 +541,13 @@ $E_\omega$. It is unique because $q_\omega$ has dense range.
 
 So $E_\omega$ is the completion of $E_0$ for the lattice seminorm $\inf_kp_k$, where
 $p_k(v)=\|q_kv\|$. No further steps are needed after the inductive limit of the first sequence.
-Kelly proved a general principle of this kind for a functor $S$ of a cocomplete category into
-itself with natural maps $\sigma_A\colon A\to SA$ such that $S(\sigma_A)=\sigma_{SA}$. If $S$
-preserves the colimits of sequences, then the colimit of the sequence $A\to SA\to S^2A\to\cdots$
-has the universal property in {prf:ref}`thm-countable-reflection`(2) with respect to the
-objects $B$ for which $\sigma_B$ is an isomorphism (Propositions 5.2 and 5.3,
-Remark 6.3 of {cite}`Kelly1980`). Here only colimits of sequences are needed, and they exist for Banach
-lattices by {prf:ref}`lem-lattice-limit`. The functor $Q_{\mathcal{D}}$ with the maps $\eta_E$
-has the two properties of $S$ by {prf:ref}`prop-convexity-successor`(4) and the next
+There is a general principle of this kind for a functor $S$ of a cocomplete category into itself
+with natural maps $\sigma_A\colon A\to SA$ such that $S(\sigma_A)=\sigma_{SA}$. If $S$ preserves
+the colimits of sequences, then the colimit of the sequence $A\to SA\to S^2A\to\cdots$ has the
+universal property in {prf:ref}`thm-countable-reflection`(2) with respect to the objects $B$ for
+which $\sigma_B$ is an isomorphism. Here only colimits of sequences are needed, and they exist
+for Banach lattices by {prf:ref}`lem-lattice-limit`. The functor $Q_{\mathcal{D}}$ with the maps
+$\eta_E$ has the two properties of $S$ by {prf:ref}`prop-convexity-successor`(4) and the next
 theorem.
 
 :::{prf:theorem}
@@ -589,8 +556,7 @@ theorem.
 Let $\mathcal{D}$ be a convexity type and $(E,u_i)$ the inductive limit of a directed system
 $(E_i,u_{ji})$ of Banach lattices. Then $Q_{\mathcal{D}}(E)$ with the maps
 $Q_{\mathcal{D}}(u_i)$ is the inductive limit of the directed system
-$(Q_{\mathcal{D}}(E_i),Q_{\mathcal{D}}(u_{ji}))$. For sequences this is
-Theorem 5.1 of {cite}`LupiniFreeNorm2026`.
+$(Q_{\mathcal{D}}(E_i),Q_{\mathcal{D}}(u_{ji}))$.
 :::
 
 :::{prf:proof}
@@ -633,7 +599,7 @@ $(X,C)$ is a $\mathcal{D}$-convex Banach lattice $\mathrm{FBL}_{\mathcal{D}}(X,C
 positive contraction $j\colon X\to\mathrm{FBL}_{\mathcal{D}}(X,C)$ such that for every positive
 contraction $T$ of $X$ into a $\mathcal{D}$-convex Banach lattice $F$ there is a unique
 contractive lattice homomorphism $\widehat{T}\colon\mathrm{FBL}_{\mathcal{D}}(X,C)\to F$ with
-$\widehat{T}j=T$ (Definition 5.1 of {cite}`DeJeuJiang2026`). We write $j_{\mathcal{D},X}$ for $j$ if
+$\widehat{T}j=T$. We write $j_{\mathcal{D},X}$ for $j$ if
 necessary.
 
 For the types $\mathcal{D}_p$ of {prf:ref}`ex-convexity-types` we write
@@ -646,7 +612,7 @@ Two free $\mathcal{D}$-convex Banach lattices over $(X,C)$ have contractive latt
 homomorphisms to each other that are compatible with the maps of $X$ and therefore inverse to
 each other. So the free lattice is unique up to isometric lattice isomorphism. A bounded linear
 map is positive for $C$ if and only if it is positive for the closure of $C$. Hence $C$ can be
-replaced by its closure (Remark 5.2 of {cite}`DeJeuJiang2026`).
+replaced by its closure.
 
 :::{prf:lemma}
 :label: lem-norming-lp-homomorphism
@@ -654,14 +620,11 @@ replaced by its closure (Remark 5.2 of {cite}`DeJeuJiang2026`).
 Let $1\leq p\leq\infty$, let $F$ be a Banach lattice that is $p$-convex with constant $1$, and
 $u\in F$. If $p<\infty$, there are a finite measure $\mu$ and a contractive lattice homomorphism
 $R\colon F\to L^p(\mu)$ with $\|Ru\|=\|u\|$. If $p=\infty$, there is a contractive lattice
-homomorphism $R\colon F\to\mathbb{R}$ with $|Ru|=\|u\|$. See Propositions 3.1 and 3.3 and
-the proof of Theorem 3.2 of {cite}`DeJeuJiang2026`; for $1<p<\infty$ see also the proof of
-Theorem 6.1 of {cite}`JardonSanchezEtAl2022`.
+homomorphism $R\colon F\to\mathbb{R}$ with $|Ru|=\|u\|$.
 :::
 
 :::{prf:proof}
-For $1<p<\infty$ the cited proofs use the factorisation theorem of Maurey and Nikishin. The
-following argument is direct. If $u=0$, take $R=0$. Let $u\neq0$ and $e=|u|$. Identify $F_e$
+If $u=0$, take $R=0$. Let $u\neq0$ and $e=|u|$. Identify $F_e$
 with a space $C(K)$ such that $e$ corresponds to $1$ ({prf:ref}`prop-principal-ideals`
 and {prf:ref}`thm-kakutani-am`). For $y,y'\in F_+$ and $n\in\mathbb{N}$,
 {prf:ref}`prop-vector-lattice-rules`(4) gives
@@ -701,7 +664,7 @@ $(R_0y)(t)=\sup_n(y\wedge ne)(t)\leq\|y\|$. As before, $y\mapsto(R_0y)(t)$ exten
 contractive lattice homomorphism $R\colon F\to\mathbb{R}$, and $|Ru|=Re=1$.
 :::
 
-:::{prf:theorem} Avilés–Rodríguez–Tradacete; Jardón-Sánchez et al.; de Jeu–Jiang
+:::{prf:theorem} The free $p$-convex Banach lattice
 :label: thm-free-p-convex
 
 Let $(X,C)$ be a pre-ordered Banach space and $1\leq p\leq\infty$. For a function
@@ -718,11 +681,6 @@ pointwise order. For $x\in X$ let $\delta_x(f)=f(x)$. The closed vector sublatti
 generated by the functions $\delta_x$, with the map $j(x)=\delta_x$, is the free $p$-convex
 Banach lattice $\mathrm{FBL}^{(p)}(X,C)$. Its elements $h(jx)$, where $m\in\mathbb{N}$,
 $h\in H_m$ and $x\in X^m$, form a dense vector sublattice.
-
-See Theorems 6.3 and 6.9 of {cite}`DeJeuJiang2026`. For $C=\{0\}$ the theorem is due to Avilés,
-Rodríguez and Tradacete if $p=1$ (Theorem 2.5 of {cite}`AvilesRodriguezTradacete2018`), and to
-Jardón-Sánchez, Laustsen, Taylor, Tradacete and Troitsky if $p>1$ (Theorems 5.3
-and 6.1 of {cite}`JardonSanchezEtAl2022`).
 :::
 
 :::{prf:proof}
@@ -788,7 +746,7 @@ So for a suitable $\mathcal{B}$ the functions $A_{\mathcal{B}}Sx_i$ are as close
 the functions $Sx_i$. Since the calculus is continuous and $h(Sx)=Ru$, the claim follows.
 :::
 
-:::{prf:theorem} Lupini
+:::{prf:theorem} The free norm
 :label: thm-free-norm
 
 Let $(X,C)$ be a pre-ordered Banach space and $\mathcal{D}$ a convexity type. Let
@@ -803,9 +761,6 @@ $$
 $$
 
 where $T$ runs over the positive contractions of $X$ into $\mathcal{D}$-convex Banach lattices.
-The formula with the infimum is Theorem 6.1 of {cite}`LupiniFreeNorm2026`. If $\mathbb{R}$ is
-$\mathcal{D}$-convex, the existence of the free lattice and the formula with the maximum are due
-to de Jeu and Jiang (Proposition 5.6 and Lemma 5.3 of {cite}`DeJeuJiang2026`).
 :::
 
 :::{prf:proof}
@@ -818,10 +773,9 @@ homomorphisms commute with the calculus. So the first formula follows from
 with equality for $T=j$.
 :::
 
-For $C=\{0\}$ and the inequalities considered there, the existence of the free lattice is
-Theorem 3.3 of {cite}`JardonSanchezEtAl2022`. For a class $\mathcal{C}$ of Banach lattices one can
+For a class $\mathcal{C}$ of Banach lattices one can
 define a free lattice over $X$ by the supremum of the numbers $\|h(Tx)\|$ for the contractions
-$T$ of $X$ into elements of $\mathcal{C}$ (Section 2.2 of {cite}`GarciaSanchezEtAl2025`). The formula
+$T$ of $X$ into elements of $\mathcal{C}$. The formula
 with the infimum needs no Banach lattices other than the $E_k$, and the norm of $E_0$ is given
 by {prf:ref}`thm-free-p-convex`. By {prf:ref}`cor-finite-dimensional-generators`, each
 step uses only tuples in finite-dimensional vector sublattices.
@@ -840,7 +794,6 @@ is $\mathcal{D}$-convex, and $j\colon X\to\mathrm{FBL}_{\mathcal{D}}(X,C)$ the c
 3. If $X$ is a Banach lattice and $C=X_+$, then $\frac12\|x\|\leq\|jx\|\leq\|x\|$ for
    $x\in X$. If moreover $X$ is $\mathcal{D}$-convex, then $j$ is isometric.
 
-These are Lemma 5.12, Corollary 5.11 and parts of Theorem 5.13 in {cite}`DeJeuJiang2026`.
 :::
 
 :::{prf:proof}
@@ -857,20 +810,16 @@ is $\mathcal{D}$-convex, the identity map $T$ of $X$ is a positive contraction i
 $\mathcal{D}$-convex Banach lattice, and $\|x\|=\|\widehat{T}jx\|\leq\|jx\|$.
 :::
 
-In general $j$ is not isometric ({prf:ref}`ex-one-dimensional-inputs`). De Jeu and Jiang
-remark that it seems to be a nontrivial open question to give a convenient general criterion for
-$j$ to be isometric if $C\neq\{0\}$ (remark after Corollary 5.11 of {cite}`DeJeuJiang2026`).
-{prf:ref}`thm-free-norm` gives the following criterion in terms of the seminorms $p_k$. It
-does not answer the question, because it is not a condition on the norm and the wedge of $X$
-alone. For $p$-convexity with constant $1$ and $1<p<\infty$,
+In general $j$ is not isometric ({prf:ref}`ex-one-dimensional-inputs`). {prf:ref}`thm-free-norm`
+gives the following criterion in terms of the seminorms $p_k$. It is not a condition on the norm
+and the wedge of $X$ alone. For $p$-convexity with constant $1$ and $1<p<\infty$,
 {prf:ref}`thm-exact-dual-criterion` gives a condition on the dual space of $X$ and the wedge.
 
-:::{prf:corollary} Lupini
+:::{prf:corollary} Isometry of the canonical map
 :label: cor-free-isometry
 
 In the situation of {prf:ref}`thm-free-norm` let $X_0$ be a dense subset of $X$. The map $j$
-is isometric if and only if $p_k(j_0x)=\|x\|$ for all $k\geq0$ and all $x\in X_0$
-(Corollary 6.2 of {cite}`LupiniFreeNorm2026`).
+is isometric if and only if $p_k(j_0x)=\|x\|$ for all $k\geq0$ and all $x\in X_0$.
 :::
 
 :::{prf:proof}
@@ -930,8 +879,7 @@ positive $x,y\in E$. Hence $Q_{\mathcal{D}_\infty}(E)$ is an AM-space, and the n
 sequence of {prf:ref}`thm-countable-reflection` are isometric isomorphisms by
 {prf:ref}`prop-convexity-successor`(3).
 
-The first part is Example 6.3 of {cite}`LupiniFreeNorm2026`, where also $p_1(v_N)=1$ is shown for
-$\mathcal{D}_\infty$. The preprint leaves open whether infinitely many steps can be necessary
+The example does not decide whether infinitely many steps can be necessary
 for the norm of an element $jx$ with $x\in X$.
 :::
 
@@ -958,7 +906,7 @@ sets $\Sigma\subseteq\mathcal{D}$ form a directed system over the set of the pai
 ordered by inclusion in both coordinates.
 :::
 
-:::{prf:theorem} Lupini
+:::{prf:theorem} Reduction to finite-dimensional subspaces
 :label: thm-local-free-norm
 
 Let $(X,C)$ be a pre-ordered Banach space and $\mathcal{D}$ a convexity type. Then
@@ -978,7 +926,7 @@ where only the subspaces $F$ with $x\in F^m$ are used, $k$ runs over the integer
 $j_{0,F}$ and $p_{\Sigma,F,k}$ are the map $j_0$ and the seminorm $p_k$ of
 {prf:ref}`thm-free-norm` for $(F,C\cap F)$ and $\Sigma$. The first norm is also the infimum
 over $F$ of the norms of $h(j_{\mathcal{D},F}x)$ and the infimum over $\Sigma$ of the norms of
-$h(j_{\Sigma,X}x)$. See Theorem 7.1 of {cite}`LupiniFreeNorm2026`.
+$h(j_{\Sigma,X}x)$.
 :::
 
 :::{prf:proof}
@@ -1009,21 +957,13 @@ $h(j_{\Sigma,X}x)$ are at least the norm of $h(j_{\mathcal{D},X}x)$ and at most 
 $h(j_{\Sigma,F}x)$, because of the canonical maps between these lattices.
 :::
 
-For the free $p$-convex lattices with $C=\{0\}$, the reduction to finite-dimensional subspaces
-follows from the proof of a result of Oikhberg; see the proof of
-Proposition 5.1 of {cite}`Oikhberg2024` and Remark 5.4 there. The printed statement is
-$\|f\|_{\mathrm{FBL}^{(p)}[E]}\leq(1+\varepsilon)\|f\|_{\mathrm{FBL}^{(p)}[G]}$ for a
-finite-dimensional subspace $G$ of $E$, which always holds. The proof gives the inequality with
-$E$ and $G$ interchanged. The preprint proves the theorem with products instead of inductive
-limits. It uses the Banach lattice of the bounded families of elements of the lattices
+{prf:ref}`thm-local-free-norm` can also be proved with products instead of inductive limits.
+This proof uses the Banach lattice of the bounded families of elements of the lattices
 $\mathrm{FBL}_\Sigma(F,C\cap F)$, divided by the ideal of the families whose norms tend to $0$,
 and maps $x\in X$ to the class of the family of the elements $j_{\Sigma,F}x$, with the entry $0$
-for the subspaces $F$ that do not contain $x$. Dacunha-Castelle used the corresponding map of a
-Banach space into an ultraproduct of its finite-dimensional subspaces (Exemple 1,
-p. 120 of {cite}`DacunhaCastelle1972`). For quotients of this kind see also
-Section 2.1 of {cite}`Talponen2015`.
+for the subspaces $F$ that do not contain $x$.
 
-:::{prf:corollary} Lupini
+:::{prf:corollary} Finite witnesses
 :label: cor-finite-witnesses
 
 Let $(X,C)$ be a pre-ordered Banach space and $\mathcal{D}$ a convexity type. The following are
@@ -1038,7 +978,7 @@ equivalent.
 Moreover, let $h\in H_m$, $x\in X^m$ and $a>0$ with $\|h(j_{\mathcal{D},X}x)\|<a$. Then there
 are a finite-dimensional subspace $F$ with $x\in F^m$, a finite set $\Sigma\subseteq\mathcal{D}$
 and an integer $k\geq0$ with $p_{\Sigma,F,k}(h(j_{0,F}x))<a$, in the notation of
-{prf:ref}`thm-local-free-norm`. See Corollary 7.2 of {cite}`LupiniFreeNorm2026`.
+{prf:ref}`thm-local-free-norm`.
 :::
 
 :::{prf:proof}
@@ -1049,7 +989,7 @@ These numbers are at most $\|x\|$, so the infimum is $\|x\|$ if and only if all 
 $\|x\|$. The last statement is clear from the formula in the theorem.
 :::
 
-:::{prf:corollary} Lupini
+:::{prf:corollary} Countably many implications
 :label: cor-countable-convexity-type
 
 Let $(X,C)$ be a pre-ordered Banach space with $X$ separable, and let $\mathcal{D}$ be a
@@ -1060,7 +1000,7 @@ $$
  \mathrm{FBL}_{\mathcal{D}_0}(X,C)\to\mathrm{FBL}_{\mathcal{D}}(X,C)
 $$
 
-is an isometric lattice isomorphism (Corollary 7.3 of {cite}`LupiniFreeNorm2026`).
+is an isometric lattice isomorphism.
 :::
 
 :::{prf:proof}
@@ -1099,12 +1039,11 @@ $$
 $$
 
 So $j$ is not isometric, and the constant $\frac12$ in
-{prf:ref}`prop-free-canonical-map`(3) is optimal (Example 5.14 of {cite}`DeJeuJiang2026`). But
+{prf:ref}`prop-free-canonical-map`(3) is optimal. But
 $j_{\mathcal{D},F}$ is isometric for every one-dimensional subspace $F$ of $X$. Indeed $C\cap F$
 is $\{0\}$ or a half-line, so there is an $f\in P(F,C\cap F)$ with $\|f\|=1$, and
 {prf:ref}`prop-free-canonical-map`(1) applies. Therefore the finite-dimensional subspaces
-in {prf:ref}`cor-finite-witnesses` cannot be replaced by one-dimensional ones
-(Example 7.4 of {cite}`LupiniFreeNorm2026`).
+in {prf:ref}`cor-finite-witnesses` cannot be replaced by one-dimensional ones.
 :::
 
 (sec-isometric-canonical-maps)=
@@ -1112,20 +1051,18 @@ in {prf:ref}`cor-finite-witnesses` cannot be replaced by one-dimensional ones
 
 Let $X$ be a Banach lattice, considered with the wedge $X_+$. If $X$ is $\mathcal{D}$-convex,
 then the canonical map $j$ into $\mathrm{FBL}_{\mathcal{D}}(X,X_+)$ is isometric
-({prf:ref}`prop-free-canonical-map`(3)). De Jeu and Jiang asked whether the converse is
-true (Remark 5.15 of {cite}`DeJeuJiang2026`). This section contains the negative answer, from
-{cite}`LupiniIsometricMaps2026`. The converse fails for simple reasons for $p$-convexity with the
-constant $2^{1/q}$, where $1<p\leq\infty$ and $1/p+1/q=1$
+({prf:ref}`prop-free-canonical-map`(3)). The converse is false. It fails for simple reasons for
+$p$-convexity with the constant $2^{1/q}$, where $1<p\leq\infty$ and $1/p+1/q=1$
 ({prf:ref}`ex-isometric-with-constant`). It also fails for $p$-convexity with constant $1$ if
-$1<p<\infty$, in every finite dimension greater than $2$
-({prf:ref}`thm-isometric-not-convex`). The reason is that $j$ is isometric if and only if the
-inequality dual to $p$-convexity holds on the vector sublattices of $X^*$ that are spanned by
-two disjoint positive elements ({prf:ref}`thm-two-generator-criterion`).
+$1<p<\infty$, in every finite dimension greater than $2$ ({prf:ref}`thm-isometric-not-convex`).
+The reason is that $j$ is isometric if and only if the inequality dual to $p$-convexity holds on
+the vector sublattices of $X^*$ that are spanned by two disjoint positive elements
+({prf:ref}`thm-two-generator-criterion`).
 
 For $n\in\mathbb{N}$ and $1\leq p\leq\infty$ we write $\ell^p_n$ for the Banach lattice
 $\mathbb{R}^n$ with the coordinatewise order and the norm $\|\cdot\|_p$ of $\ell^p$.
 
-:::{prf:proposition} Lupini
+:::{prf:proposition} Convexity types satisfied by $\ell^1_2$
 :label: prop-ell-one-type
 
 Let $\mathcal{D}$ be a convexity type such that $\ell^1_2$ is $\mathcal{D}$-convex, $(X,C)$ a
@@ -1133,8 +1070,7 @@ pre-ordered Banach space and $j$ the canonical map of $X$ into
 $\mathrm{FBL}_{\mathcal{D}}(X,C)$. Let $A$ be the set of the $f\in X^*$ with $\|f\|\leq1$ for
 which there is a $g\in P(X,C)$ with $|f(x)|\leq g(x)$ for all $x\in C$. Then
 $\|jx\|=\max_{f\in A}|f(x)|$ for $x\in X$, and $j$ is isometric if and only if $A=B_{X^*}$. In
-particular, $j$ is isometric if $X$ is a Banach lattice and $C=X_+$. See
-Proposition 2.1 of {cite}`LupiniIsometricMaps2026`.
+particular, $j$ is isometric if $X$ is a Banach lattice and $C=X_+$.
 :::
 
 :::{prf:proof}
@@ -1180,10 +1116,9 @@ for $p<\infty$, and similarly for $p=\infty$. By {prf:ref}`prop-ell-one-type` th
 canonical map $j\colon\ell^1_3\to\mathrm{FBL}_{\mathcal{D}}(\ell^1_3,(\ell^1_3)_+)$ is
 isometric. But $\ell^1_3$ is not $\mathcal{D}$-convex: for the three unit vectors the left-hand
 side of the inequality for $p$-convexity is $3$, and the right-hand side is $2^{1/q}3^{1/p}<3$.
-For $p=2$ this is Example 2.2 of {cite}`LupiniIsometricMaps2026`.
 :::
 
-:::{prf:theorem} Lupini
+:::{prf:theorem} Dual formula for the free norm
 :label: thm-exact-dual-criterion
 
 Let $1<p<\infty$ and $1/p+1/q=1$, let $(X,C)$ be a pre-ordered Banach space and $j$ the
@@ -1199,9 +1134,6 @@ $$
    positive contractions of $X$ into $\ell^p_2$.
 2. The set $A_p$ is convex and weak* compact, and $A_p=-A_p$.
 3. The map $j$ is isometric if and only if $A_p=B_{X^*}$.
-
-See Theorem 3.1 of {cite}`LupiniIsometricMaps2026`. The formula with the contractions $T$ is due to
-de Jeu and Jiang; it is the case $m=n=1$ of Proposition 6.7 of {cite}`DeJeuJiang2026`.
 :::
 
 :::{prf:proof}
@@ -1259,7 +1191,7 @@ $f_0\in B_{X^*}$ that does not belong to $A_p$. By (2), {prf:ref}`thm-separation
 $f_0(x)>\max_{f\in A_p}f(x)=\|jx\|$. So $j$ is not isometric.
 :::
 
-:::{prf:theorem} Lupini
+:::{prf:theorem} Criterion with two disjoint functionals
 :label: thm-two-generator-criterion
 
 Let $1<p<\infty$ and $1/p+1/q=1$, and let $X$ be a Banach lattice. The following are equivalent.
@@ -1274,8 +1206,6 @@ Let $1<p<\infty$ and $1/p+1/q=1$, and let $X$ be a Banach lattice. The following
    $$
 
    is concave on $[0,\infty)^2$.
-
-See Theorem 3.2 of {cite}`LupiniIsometricMaps2026`.
 :::
 
 :::{prf:proof}
@@ -1338,10 +1268,10 @@ $$
  \|b\|=\max\bigl\{\bigl(|b_i|^q+(|b_k|+|b_l|)^q\bigr)^{1/q}:\{i,k,l\}=\{1,2,3\}\bigr\}.
 $$
 
-García-Sánchez, Leung, Taylor and Tradacete proved that $X$ has an upper $p$-estimate with
-constant $1$, and that there is no isometric lattice homomorphism of $X$ into an
-$\ell^\infty$-sum of weak $L^p$-spaces (Example 3.4 of {cite}`GarciaSanchezEtAl2026`); this is stated
-without proof in Remark 3.4 of {cite}`GarciaSanchezEtAl2025`. Here the weak $L^p$-space of a
+The space $X$ has an upper $p$-estimate with
+constant $1$, and there is no isometric lattice homomorphism of $X$ into an
+$\ell^\infty$-sum of weak $L^p$-spaces. These two facts are given here
+without proof. Here the weak $L^p$-space of a
 measure $\mu$ consists of the classes of the measurable functions $f$ for which
 $\sup_{t>0}t\,\mu(\{|f|>t\})^{1/p}$ is finite, with the norm
 
@@ -1360,8 +1290,7 @@ $$
 
 Both functions have the value $1+2^q$ at $(1,1)$. The derivatives of $G_1(1+r,1-r)$ and
 $G_2(1+r,1-r)$ at $r=0$ are $1-2^q$ and $-1$, and $1-2^q<-1$. So the maximum of the two
-functions is not concave, and {prf:ref}`thm-two-generator-criterion` applies
-(Remark 3.3 of {cite}`LupiniIsometricMaps2026`).
+functions is not concave, and {prf:ref}`thm-two-generator-criterion` applies.
 :::
 
 Let $1<p<\infty$ and $1/p+1/q=1$, and let $X$ be a Banach lattice on $\mathbb{R}^3$ with the
@@ -1386,8 +1315,7 @@ $$
 
 and let $F_\varepsilon(t)=t_1+t_2+t_3+\varepsilon g(t)$ for $\varepsilon>0$. The function
 $F_\varepsilon$ is continuous and homogeneous of degree $1$ on $[0,\infty)^3$. It is concave in
-each variable if the other two are fixed, but it is not concave. A function with the same
-properties is in Lemma 4.1 of {cite}`LupiniIsometricMaps2026`.
+each variable if the other two are fixed, but it is not concave.
 :::
 
 :::{prf:proof}
@@ -1410,14 +1338,14 @@ $g$ in this direction is $8t_3^2/s^3$. It is positive if $t_1,t_2,t_3>0$. So $F_
 not concave.
 :::
 
-:::{prf:theorem} Lupini
+:::{prf:theorem} Isometric canonical maps without $p$-convexity
 :label: thm-isometric-not-convex
 
 Let $1<p<\infty$, let $n\geq3$ be an integer and $0<\eta<1$. There is a norm $\|\cdot\|$ on
 $\mathbb{R}^n$ with $(1-\eta)\|x\|_p\leq\|x\|\leq\|x\|_p$ for all $x\in\mathbb{R}^n$ such that
 the space $X=(\mathbb{R}^n,\|\cdot\|)$ with the coordinatewise order is a Banach lattice, the
 canonical map $X\to\mathrm{FBL}^{(p)}(X,X_+)$ is isometric, and $X$ is not $p$-convex with
-constant $1$. See Theorem 1.1 and Corollary 4.3 of {cite}`LupiniIsometricMaps2026`.
+constant $1$.
 :::
 
 :::{prf:proof}
@@ -1491,16 +1419,11 @@ function $F_\varepsilon$ is concave, in contradiction to
 {prf:ref}`lem-separately-concave-function`.
 :::
 
-The function $F_\varepsilon$ takes the place of the function in
-Lemma 4.1 of {cite}`LupiniIsometricMaps2026`. There a small oscillating term is added to the
-function $(t_1^a+t_2^a+t_3^a)^{1/a}$, where $a<1$ is close to $1$. This term is homogeneous of
-degree $1$, and its restriction to the simplex of the $t\in[0,\infty)^3$ with $t_1+t_2+t_3=1$ is
-supported near the centre. For the duality of convexity and concavity, which is used in the last
-step, see also Theorem 4.1 of {cite}`GarciaSanchez2026`. The next proposition shows that the
-conditions $n\geq3$ and $p<\infty$ are necessary in {prf:ref}`thm-isometric-not-convex`. For
-$p=1$ every Banach lattice is $p$-convex with constant $1$.
+The next proposition shows that the conditions $n\geq3$ and $p<\infty$ are necessary in
+{prf:ref}`thm-isometric-not-convex`. For $p=1$ every Banach lattice is $p$-convex with constant
+$1$.
 
-:::{prf:proposition} Lupini
+:::{prf:proposition} Small dimensions and AM-spaces
 :label: prop-isometric-small-dimension
 
 Let $X$ be a Banach lattice.
@@ -1509,8 +1432,6 @@ Let $X$ be a Banach lattice.
    $\mathrm{FBL}^{(p)}(X,X_+)$ is isometric, then $X$ is $p$-convex with constant $1$.
 2. The canonical map of $X$ into $\mathrm{FBL}^{(\infty)}(X,X_+)$ is isometric if and only if
    $X$ is an AM-space.
-
-See Propositions 5.1 and 5.2 of {cite}`LupiniIsometricMaps2026`.
 :::
 
 :::{prf:proof}
@@ -1542,32 +1463,25 @@ is an AM-space by the remark after {prf:ref}`def-am-space`.
 
 An isomorphism $U\colon E\to F$ of Banach spaces extends to a lattice isomorphism of
 $\mathrm{FBL}[E]$ onto $\mathrm{FBL}[F]$, whose inverse is the extension of $U^{-1}$. Does
-$\mathrm{FBL}[E]$ determine $E$ up to isomorphism? For complex scalars the answer is negative:
-de Hevia and Tradacete proved that a complex Banach space and its complex conjugate, the same
-space with the scalar multiplication $(\lambda,x)\mapsto\overline{\lambda}x$, have isometrically
-isomorphic free complex Banach lattices, and some complex Banach spaces are not isomorphic to
-their conjugates (Proposition 4.1 and Corollary 4.2 of {cite}`HeviaTradacete2023`). They stated the
-question for real spaces (Section 1 and Remark 4.3 of {cite}`HeviaTradacete2023`); see also the
-question after Theorem 4.4 in {cite}`GarciaSanchezHeviaTradacete2024`. The same question can be
-asked for the lattices $\mathrm{FBL}^{(p)}[E]$ with $1\leq p\leq\infty$. For $p=\infty$ the
-answer is also negative: the lattices $\mathrm{FBL}^{(\infty)}[c_0]$ and
-$\mathrm{FBL}^{(\infty)}[\ell^1]$ are isometrically lattice isomorphic (Theorem 10.24 and
-Remark 10.25 of {cite}`OikhbergEtAl2026`). For $1\leq p<\infty$ the question is raised in
-Remark 10.25 of {cite}`OikhbergEtAl2026` and Remark 6.12 of {cite}`LaustsenTradacete2026`. If
+$\mathrm{FBL}[E]$ determine $E$ up to isomorphism? For complex scalars the answer is negative: a
+complex Banach space and its complex conjugate, the same space with the scalar multiplication
+$(\lambda,x)\mapsto\overline{\lambda}x$, have isometrically isomorphic free complex Banach
+lattices, and some complex Banach spaces are not isomorphic to their conjugates. The same
+question can be asked for the lattices $\mathrm{FBL}^{(p)}[E]$ with $1\leq p\leq\infty$. For
+$p=\infty$ the answer is also negative: the lattices $\mathrm{FBL}^{(\infty)}[c_0]$ and
+$\mathrm{FBL}^{(\infty)}[\ell^1]$ are isometrically lattice isomorphic. If
 $\mathrm{FBL}^{(p)}[E]$ and $\mathrm{FBL}^{(p)}[F]$ are lattice isomorphic and $p\leq r<\infty$,
-then $\mathrm{FBL}^{(r)}[E]$ and $\mathrm{FBL}^{(r)}[F]$ are also lattice isomorphic
-(Corollary 6.8 of {cite}`LaustsenTradacete2026`). In the positive direction, if the dual spaces $E^*$
-and $F^*$ are smooth, that is, if for every nonzero point $x$ there is exactly one functional
-$f$ with $\|f\|=1$ and $f(x)=\|x\|$, and $\mathrm{FBL}^{(p)}[E]$ and $\mathrm{FBL}^{(p)}[F]$ are
-isometrically lattice isomorphic for some $p$ with $1\leq p<\infty$, then $E$ and $F$ are
-isometrically isomorphic (Theorem 10.18 of {cite}`OikhbergEtAl2026`).
+then $\mathrm{FBL}^{(r)}[E]$ and $\mathrm{FBL}^{(r)}[F]$ are also lattice isomorphic. In the
+positive direction, if the dual spaces $E^*$ and $F^*$ are smooth, that is, if for every nonzero
+point $x$ there is exactly one functional $f$ with $\|f\|=1$ and $f(x)=\|x\|$, and
+$\mathrm{FBL}^{(p)}[E]$ and $\mathrm{FBL}^{(p)}[F]$ are isometrically lattice isomorphic for
+some $p$ with $1\leq p<\infty$, then $E$ and $F$ are isometrically isomorphic.
 
-This section contains a negative answer for real spaces, from
-{cite}`LupiniNonisomorphicSpaces2026`, in which the two spaces do not depend on $p$. There are
-two nonisomorphic separable Banach spaces whose free lattices have distance $1$ in the sense of
-the next definition ({prf:ref}`thm-nonisomorphic-generators`). The construction starts from a
-Banach space $X$ and its free lattice $Z=\mathrm{FBL}[X]$. The free lattices over $Z$ and over
-the direct sum of $X$ and $Z/X$ are always lattice isomorphic
+This section contains a negative answer for real spaces, in which the two spaces do not depend
+on $p$. There are two nonisomorphic separable Banach spaces whose free lattices have distance
+$1$ in the sense of the next definition ({prf:ref}`thm-nonisomorphic-generators`). The
+construction starts from a Banach space $X$ and its free lattice $Z=\mathrm{FBL}[X]$. The free
+lattices over $Z$ and over the direct sum of $X$ and $Z/X$ are always lattice isomorphic
 ({prf:ref}`thm-free-lattice-splitting`). For suitable $X$ the two Banach spaces are not
 isomorphic.
 
@@ -1578,7 +1492,7 @@ For a convexity type $\mathcal{D}$ and a Banach space $E$ we write
 $\mathrm{FBL}_{\mathcal{D}}[E]=\mathrm{FBL}_{\mathcal{D}}(E,\{0\})$. The *lattice distance*
 of two Banach lattices $L$ and $M$ is the infimum of the numbers $\|U\|\,\|U^{-1}\|$, where $U$
 runs over the lattice isomorphisms of $L$ onto $M$. It is $\infty$ if $L$ and $M$ are not
-lattice isomorphic (Section 1 of {cite}`LupiniNonisomorphicSpaces2026`).
+lattice isomorphic.
 :::
 
 :::{prf:lemma}
@@ -1588,8 +1502,7 @@ Let $\mathcal{D}$ be a convexity type such that $\mathbb{R}$ is $\mathcal{D}$-co
 a Banach space and $j$ the canonical map of $E$ into $\mathrm{FBL}_{\mathcal{D}}[E]$. For every
 bounded linear map $v$ of $E$ into a $\mathcal{D}$-convex Banach lattice there is a unique
 bounded lattice homomorphism $\widehat{v}$ on $\mathrm{FBL}_{\mathcal{D}}[E]$ with
-$\widehat{v}j=v$, the *extension* of $v$, and $\|\widehat{v}\|=\|v\|$. Compare
-Section 2 of {cite}`LupiniNonisomorphicSpaces2026`.
+$\widehat{v}j=v$, the *extension* of $v$, and $\|\widehat{v}\|=\|v\|$.
 :::
 
 :::{prf:proof}
@@ -1604,7 +1517,7 @@ $\|vx\|=\|\widehat{v}jx\|\leq\|\widehat{v}\|\,\|x\|$ for $x\in E$, so
 $\|v\|\leq\|\widehat{v}\|$.
 :::
 
-:::{prf:theorem} Lupini
+:::{prf:theorem} Free lattices over free lattices
 :label: thm-free-lattice-splitting
 
 Let $X\neq\{0\}$ be a Banach space, $Z=\mathrm{FBL}[X]$ with the canonical map $i\colon X\to Z$,
@@ -1618,9 +1531,7 @@ $$
 $$
 
 In particular, $\mathrm{FBL}_{\mathcal{D}}[\mathrm{FBL}[X]]$ and
-$\mathrm{FBL}_{\mathcal{D}}[X\oplus_1Y]$ are lattice isomorphic. See
-Theorem 2.1 of {cite}`LupiniNonisomorphicSpaces2026`, where the theorem is stated for the types
-$\mathcal{D}_p$ with $1\leq p<\infty$.
+$\mathrm{FBL}_{\mathcal{D}}[X\oplus_1Y]$ are lattice isomorphic.
 :::
 
 :::{prf:proof}
@@ -1678,11 +1589,8 @@ $\omega(az)=|u(x)|=1$ and $\omega(Tez)=1+(m+2)w(qz)=m+3$. On the other hand
 $\|ez\|=\|z\|+m\|qz\|=m+1$.
 :::
 
-For $m=0$ and $\mathcal{D}=\mathcal{D}_1$ the homomorphism $b$ in the proof of
-{prf:ref}`thm-free-lattice-splitting`, from $\mathrm{FBL}[X]$ into
-$\mathrm{FBL}[\mathrm{FBL}[X]]$, occurs in the proof of Proposition 2.3 of {cite}`AvilesEtAl2022`.
 If $X$ is isomorphic to a complemented subspace of a Banach lattice, then $i(X)$ is complemented
-in $\mathrm{FBL}[X]$ (Proposition 3.1 of {cite}`HeviaTradacete2025`). In this case $\mathrm{FBL}[X]$
+in $\mathrm{FBL}[X]$. In this case $\mathrm{FBL}[X]$
 and $X\oplus_1Y$ are isomorphic Banach spaces ({prf:ref}`prop-complemented-projections`).
 So we need a Banach space that is not isomorphic to a complemented subspace of a Banach lattice.
 
@@ -1693,26 +1601,23 @@ Let $E$ be a Banach space. For a finite-dimensional subspace $M$ of $E$ consider
 linear maps $A\colon M\to U$ and $B\colon U\to E$ with $BAx=x$ for $x\in M$, where $U$ is a
 Banach space with a finite or infinite unconditional basis, and let $K$ be the unconditional
 basis constant of this basis. Let $c(M)$ be the infimum of the numbers $K\,\|A\|\,\|B\|$. The
-*local unconditional constant* of $E$ is $\chi_u(E)=\sup_Mc(M)\in[0,\infty]$
-(Section 1 of {cite}`GordonEtAl2011`). The spaces with $\chi_u(E)<\infty$ are those with *local
-unconditional structure* in the sense of Gordon and Lewis.
+*local unconditional constant* of $E$ is $\chi_u(E)=\sup_Mc(M)\in[0,\infty]$. The spaces with $\chi_u(E)<\infty$ are those with *local
+unconditional structure* in this sense.
 :::
 
-:::{prf:proposition} Figiel–Johnson–Tzafriri
+:::{prf:proposition} Complemented subspaces of Banach lattices
 :label: prop-complemented-local-unconditional
 
 Let $L$ be a Banach lattice, $E$ a Banach space, and $J\colon E\to L$ and $R\colon L\to E$
-bounded linear maps with $RJ=\mathrm{id}_E$. Then $\chi_u(E)\leq\|R\|\,\|J\|$ (compare the proof
-of Theorem 1 of {cite}`GordonEtAl2011`). So $\chi_u(E)<\infty$ if $E$ is isomorphic to a
+bounded linear maps with $RJ=\mathrm{id}_E$. Then $\chi_u(E)\leq\|R\|\,\|J\|$. So $\chi_u(E)<\infty$ if $E$ is isomorphic to a
 complemented subspace of a Banach lattice. In fact, $\chi_u(E)<\infty$ if and only if $E^{**}$
-is isomorphic to a complemented subspace of a Banach lattice
-(Remark 2.3 of {cite}`FigielJohnsonTzafriri1975`).
+is isomorphic to a complemented subspace of a Banach lattice.
 :::
 
 :::{prf:proof}
 We prove the inequality. The second assertion follows from it: if $W$ is an isomorphism of $E$
 onto a subspace of a Banach lattice $L$, and $P$ is a bounded projection of $L$ onto $W(E)$,
-take $J=W$ and $R=W^{-1}P$.
+take $J=W$ and $R=W^{-1}P$. The last assertion is given here without proof.
 
 Let $M\neq\{0\}$ be a finite-dimensional subspace of $E$, let $G=J(M)$ and $0<\varepsilon<1$.
 
@@ -1752,7 +1657,7 @@ $x=(V^{-1}RB)(AJ)x$. So $c(M)\leq(1-\delta)^{-1}(1+\varepsilon)\|R\|\,\|J\|$. Fo
 $\varepsilon\to0$ we obtain $c(M)\leq\|R\|\,\|J\|$.
 :::
 
-:::{prf:theorem} Gordon–Junge–Meyer–Reisner
+:::{prf:theorem} Local unconditional constants of Kalton–Peck spaces
 :label: thm-kalton-peck-local-unconditional
 
 For $n\in\mathbb{N}$ and $a,b\in\mathbb{R}^n$ let
@@ -1764,18 +1669,14 @@ $$
 where $b_k\log(|b_k|/\|b\|_2)=0$ if $b_k=0$. There are a constant $C$ and norms $\nu_n$ on
 $\mathbb{R}^{2n}$ with $C^{-1}\kappa_n\leq\nu_n\leq C\kappa_n$ for all $n$. The spaces
 $K_n=(\mathbb{R}^{2n},\nu_n)$ are the finite-dimensional *Kalton–Peck spaces*. There is a
-constant $c>0$ with $\chi_u(K_n)\geq c\log n$ for all $n$ (Section 2 and
-Theorem 1 of {cite}`GordonEtAl2011`). The existence of the norms is a result of Kalton and Peck. The proof
-of the theorem refines the proof of Johnson, Lindenstrauss and Schechtman that the
-infinite-dimensional Kalton–Peck space has infinite local unconditional constant, as explained
-there.
+constant $c>0$ with $\chi_u(K_n)\geq c\log n$ for all $n$. The theorem is given here without proof.
 :::
 
 :::{prf:proposition}
 :label: prop-reflexive-not-complemented
 
 There is a separable reflexive Banach space that is not isomorphic to a complemented subspace of
-a Banach lattice (Proposition 3.1 of {cite}`LupiniNonisomorphicSpaces2026`).
+a Banach lattice.
 :::
 
 :::{prf:proof}
@@ -1791,7 +1692,7 @@ So $\chi_u(K_n)\leq\chi_u(X)$ for all $n$, and $\chi_u(X)=\infty$ by
 {prf:ref}`prop-complemented-local-unconditional`.
 :::
 
-:::{prf:corollary} Lupini
+:::{prf:corollary} Nonisomorphic spaces with lattice distance at most $3$
 :label: cor-nonisomorphic-distance-three
 
 Let $X$ be a separable Banach space that is not isomorphic to a complemented subspace of a
@@ -1799,10 +1700,7 @@ Banach lattice. In particular $X\neq\{0\}$. The Banach spaces $Z=\mathrm{FBL}[X]
 $F=X\oplus_1(Z/X)$ are separable and not isomorphic, where $X$ is identified with its image in
 $Z$. For every convexity type $\mathcal{D}$ such that $\mathbb{R}$ is $\mathcal{D}$-convex, the
 Banach lattices $\mathrm{FBL}_{\mathcal{D}}[Z]$ and $\mathrm{FBL}_{\mathcal{D}}[F]$ are lattice
-isomorphic, with lattice distance at most $3$. See
-Corollary 3.2 of {cite}`LupiniNonisomorphicSpaces2026`, where this is stated for the space of
-{prf:ref}`prop-reflexive-not-complemented` and the types $\mathcal{D}_p$ with
-$1\leq p<\infty$.
+isomorphic, with lattice distance at most $3$.
 :::
 
 :::{prf:proof}
@@ -1826,7 +1724,7 @@ $(\bigoplus_{k\in\mathbb{N}}W_k)_{\ell^1}$. Let $Q_N$ be the projection of $W$ t
 coordinates $w_k$ with $k>N$ by $0$. Let $X$ be a reflexive Banach space and $J\colon X\to W$ a
 bounded linear map. Then $\|J-Q_NJ\|\to0$ as $N\to\infty$. If $X$ is isomorphic to a
 complemented subspace of $W$, then it is isomorphic to a complemented subspace of $Q_NW$ for
-some $N$. See Lemma 4.1 of {cite}`LupiniNonisomorphicSpaces2026`.
+some $N$.
 :::
 
 :::{prf:proof}
@@ -1861,8 +1759,6 @@ $$
 $$
 
 with $\|U\|\leq\|V\|\leq\max\{1,\|U\|\}$ and $\|U^{-1}\|\leq\|V^{-1}\|\leq\max\{1,\|U^{-1}\|\}$.
-For the types $\mathcal{D}_p$ with $1\leq p<\infty$ see Lemma 4.2 and the proof of
-Theorem 1.1 of {cite}`LupiniNonisomorphicSpaces2026`.
 :::
 
 :::{prf:proof}
@@ -1885,16 +1781,14 @@ So $V'V$ is the identity map, and similarly $VV'$. Since $\iota_E$ and $\iota_F$
 and $V\iota_E=\iota_FU$, we have $\|U\|\leq\|V\|$, and similarly $\|U^{-1}\|\leq\|V^{-1}\|$.
 :::
 
-:::{prf:theorem} Lupini
+:::{prf:theorem} Nonisomorphic spaces with lattice distance $1$
 :label: thm-nonisomorphic-generators
 
 There are separable real Banach spaces $A$ and $B$ that are not isomorphic, such that for every
 convexity type $\mathcal{D}$ for which $\mathbb{R}$ is $\mathcal{D}$-convex the Banach lattices
 $\mathrm{FBL}_{\mathcal{D}}[A]$ and $\mathrm{FBL}_{\mathcal{D}}[B]$ are lattice isomorphic and
 have lattice distance $1$. In particular, this holds for $\mathrm{FBL}^{(p)}[A]$ and
-$\mathrm{FBL}^{(p)}[B]$ for all $p$ with $1\leq p\leq\infty$. See
-Theorem 1.1 of {cite}`LupiniNonisomorphicSpaces2026`, where the theorem is stated for these
-lattices with $p<\infty$.
+$\mathrm{FBL}^{(p)}[B]$ for all $p$ with $1\leq p\leq\infty$.
 :::
 
 :::{prf:proof}
@@ -1931,5 +1825,106 @@ lattice isomorphism $V$ between nonzero Banach lattices.
 
 The lattice isomorphisms of $\mathrm{FBL}_{\mathcal{D}}[A]$ onto $\mathrm{FBL}_{\mathcal{D}}[B]$
 that the proof of {prf:ref}`thm-nonisomorphic-generators` gives satisfy
-$\|V\|\,\|V^{-1}\|=1+\frac2{m+1}>1$. For $1\leq p<\infty$ the preprint leaves open whether
+$\|V\|\,\|V^{-1}\|=1+\frac2{m+1}>1$. For $1\leq p<\infty$ the proof does not show whether
 $\mathrm{FBL}^{(p)}[A]$ and $\mathrm{FBL}^{(p)}[B]$ are isometrically lattice isomorphic.
+
+% history
+
+Free vector lattices are older than free Banach lattices: Baker described them in 1968 as
+lattices of continuous piecewise linear functions on powers of the real line
+{cite:p}`Baker1968`. De Pagter and Wickstead introduced the free Banach lattice over a set in
+2015 (Definition 4.1 of {cite}`DePagterWickstead2015`), and Avilés, Rodríguez and Tradacete the
+one over a Banach space in 2018, with the norm of {prf:ref}`thm-free-p-convex` for $p=1$ and
+$C=\{0\}$ (Theorem 2.5 of {cite}`AvilesRodriguezTradacete2018`). Troitsky gave short
+constructions of both {cite}`Troitsky2019`. In 2022 Jardón-Sánchez, Laustsen, Taylor, Tradacete
+and Troitsky showed that free lattices exist for classes given by further inequalities (Theorem
+3.3 of {cite}`JardonSanchezEtAl2022`) and found the norm for $p>1$ (Theorems 5.3 and 6.1 of
+{cite}`JardonSanchezEtAl2022`); for the definition by a supremum over a class of Banach lattices
+see Section 2.2 of {cite}`GarciaSanchezEtAl2025`. The setting of this entry is that of de Jeu
+and Jiang (Section 3.2 and Definition 5.1 of {cite}`DeJeuJiang2026`), who allow inequalities for
+some tuples only, several consequences of one condition, and pre-ordered Banach spaces, in which
+the wedge can be replaced by its closure (Remark 5.2 of {cite}`DeJeuJiang2026`). They proved
+{prf:ref}`thm-free-p-convex` in the form given here (Theorems 6.3 and 6.9 of
+{cite}`DeJeuJiang2026`) and, if $\mathbb{R}$ is $\mathcal{D}$-convex, the existence of the free
+lattice and the formula with the maximum in {prf:ref}`thm-free-norm` (Proposition 5.6 and Lemma
+5.3 of {cite}`DeJeuJiang2026`). For $1<p<\infty$ the proofs of
+{prf:ref}`lem-norming-lp-homomorphism` in both papers use the factorisation theorem of Maurey
+and Nikishin (the proof of Theorem 6.1 of {cite}`JardonSanchezEtAl2022`; Propositions 3.1 and
+3.3 and the proof of Theorem 3.2 of {cite}`DeJeuJiang2026`); the argument given here is direct.
+
+The construction in countably many steps, the formula with the infimum, the reduction to
+finite-dimensional subspaces and the consequences of these results are from a preprint of Lupini
+of 2026, posted on Zenodo {cite:p}`LupiniFreeNorm2026`. Some of its proofs are replaced here by
+shorter ones, based on {prf:ref}`prop-implication-transfer`, which is the common part of several
+of them. The preprint states {prf:ref}`prop-limits-convexity` and
+{prf:ref}`thm-successor-limits` for sequences, and it proves {prf:ref}`thm-local-free-norm` with
+products. The corresponding map of a Banach space into an ultraproduct of its finite-dimensional
+subspaces was used by Dacunha-Castelle in 1972 (Exemple 1, p. 120 of
+{cite}`DacunhaCastelle1972`), and for quotients of this kind see also Talponen (Section 2.1 of
+{cite}`Talponen2015`). The completion for a lattice norm is in Theorem 4.2 of
+{cite}`AliprantisBurkinshaw2006`. Inductive limits of Banach lattices were studied by Ding and
+de Jeu (Theorem 4.5 and footnote 4 in Section 4.2 of {cite}`DingDeJeu2023`). The general
+principle after {prf:ref}`thm-countable-reflection` is due to Kelly (Propositions 5.2 and 5.3,
+Remark 6.3 of {cite}`Kelly1980`). Part (1) of {prf:ref}`thm-convexity-permanence` is Lemma 3.11
+of {cite}`DeJeuJiang2026`; part (3) was proved under additional assumptions by Jardón-Sánchez
+and coauthors (Lemma 4.7 of {cite}`JardonSanchezEtAl2022`) and by de Jeu and Jiang (Lemma 3.10
+of {cite}`DeJeuJiang2026`), and in general, with part (2), in the preprint (Corollary 3.2 and
+Proposition 3.3 of {cite}`LupiniFreeNorm2026`). That finite-dimensional Banach lattices are
+projective was shown by de Pagter and Wickstead (Definition 10.1 and Theorem 11.1 of
+{cite}`DePagterWickstead2015`). Oikhberg described the unit ball of the free $p$-convex lattices
+by closed solid convex hulls (Proposition 2.4 of {cite}`Oikhberg2024`). For $C=\{0\}$ the
+reduction to finite-dimensional subspaces for these lattices follows from the proof of
+Proposition 5.1 of {cite}`Oikhberg2024` and from Remark 5.4 there. The printed statement is
+$\|f\|_{\mathrm{FBL}^{(p)}[E]}\leq(1+\varepsilon)\|f\|_{\mathrm{FBL}^{(p)}[G]}$ for a
+finite-dimensional subspace $G$ of $E$, which always holds; the proof gives the inequality with
+$E$ and $G$ interchanged. The preprint also shows that $p_1(v_N)=1$ for $\mathcal{D}_\infty$ in
+{prf:ref}`ex-infinitely-many-steps`, and it leaves open whether infinitely many steps can be
+necessary for the norm of an element $jx$ (Example 6.3 of {cite}`LupiniFreeNorm2026`).
+
+De Jeu and Jiang proved {prf:ref}`prop-free-canonical-map` and raised two questions about it:
+for a convenient general criterion for $j$ to be isometric if $C\neq\{0\}$ (remark after
+Corollary 5.11 of {cite}`DeJeuJiang2026`), and whether $X$ is $\mathcal{D}$-convex if $X$ is a
+Banach lattice, $C=X_+$ and $j$ is isometric (Remark 5.15 of {cite}`DeJeuJiang2026`). A second
+preprint of Lupini of 2026 answers the second question in the negative; it contains the results
+of [](#sec-isometric-canonical-maps) {cite:p}`LupiniIsometricMaps2026`. The formula with
+contractions into $\ell^p_2$ in {prf:ref}`thm-exact-dual-criterion` is the case $m=n=1$ of
+Proposition 6.7 of {cite}`DeJeuJiang2026`. {prf:ref}`ex-isometric-with-constant` is in the
+preprint for $p=2$. In place of $F_\varepsilon$ the preprint has another function: a small
+oscillating term, homogeneous of degree $1$ and supported near the centre of the simplex, is
+added to $(t_1^a+t_2^a+t_3^a)^{1/a}$ for some $a<1$ close to $1$ (Lemma 4.1 of
+{cite}`LupiniIsometricMaps2026`). For the duality of convexity and concavity see also
+García-Sánchez (Theorem 4.1 of {cite}`GarciaSanchez2026`). The space of
+{prf:ref}`ex-upper-estimate-not-isometric` was found by García-Sánchez, Leung, Taylor and
+Tradacete (Example 3.4 of {cite}`GarciaSanchezEtAl2026`); an earlier paper states its property
+without proof (Remark 3.4 of {cite}`GarciaSanchezEtAl2025`).
+
+De Hevia and Tradacete proved in 2023 that a complex Banach space and its conjugate have
+isometrically isomorphic free complex Banach lattices (Proposition 4.1 and Corollary 4.2 of
+{cite}`HeviaTradacete2023`); that the two spaces need not be isomorphic had been shown by
+Bourgain in 1986 {cite:p}`Bourgain1986`. They asked whether the free Banach lattice determines a
+real Banach space (Section 1 and Remark 4.3 of {cite}`HeviaTradacete2023`), a question repeated
+by García-Sánchez, de Hevia and Tradacete (the question after Theorem 4.4 of
+{cite}`GarciaSanchezHeviaTradacete2024`). Oikhberg, Taylor, Tradacete and Troitsky settled the
+case $p=\infty$, raised the question for $1\leq p<\infty$ (Theorem 10.24 and Remark 10.25 of
+{cite}`OikhbergEtAl2026`) and proved the result on smooth dual spaces (Theorem 10.18 of
+{cite}`OikhbergEtAl2026`). Laustsen and Tradacete asked the same question (Remark 6.12 of
+{cite}`LaustsenTradacete2026`) and showed how to pass from $p$ to larger exponents (Corollary
+6.8 of {cite}`LaustsenTradacete2026`). The negative answer of [](#sec-nonisomorphic-generators)
+is from a third preprint of Lupini of 2026 {cite:p}`LupiniNonisomorphicSpaces2026`, which states
+it for the types $\mathcal{D}_p$ with $1\leq p<\infty$ and leaves open whether the two lattices
+are isometrically lattice isomorphic. None of the three preprints has been refereed. For $m=0$
+and $\mathcal{D}=\mathcal{D}_1$ the homomorphism $b$ in the proof of
+{prf:ref}`thm-free-lattice-splitting` occurs in a paper of Avilés, Martínez-Cervantes, Rodríguez
+and Tradacete (the proof of Proposition 2.3 of {cite}`AvilesEtAl2022`). That $X$ is complemented
+in $\mathrm{FBL}[X]$ if it is isomorphic to a complemented subspace of a Banach lattice was
+shown by de Hevia and Tradacete (Proposition 3.1 of {cite}`HeviaTradacete2025`).
+
+Local unconditional structure is used here in the sense of Gordon and Lewis, who studied it in
+1974 {cite:p}`GordonLewis1974`. Its connection with complemented subspaces of Banach lattices is
+due to Figiel, Johnson and Tzafriri (Remark 2.3 of {cite}`FigielJohnsonTzafriri1975`). Kalton
+and Peck constructed their spaces in 1979, in a study of twisted sums {cite:p}`KaltonPeck1979`,
+and Johnson, Lindenstrauss and Schechtman proved in 1980 that the infinite-dimensional space has
+infinite local unconditional constant {cite:p}`JohnsonLindenstraussSchechtman1980`. Gordon,
+Junge, Meyer and Reisner refined this proof to obtain
+{prf:ref}`thm-kalton-peck-local-unconditional` in 2011 (Section 2 and Theorem 1 of
+{cite}`GordonEtAl2011`).

@@ -14,7 +14,7 @@ Let $X,Y$ be sets and $A\subseteq X$, $B\subseteq Y$. A *reduction* of
 $A$ to $B$ is a map $f\colon X\to Y$ with $f^{-1}(B)=A$, that is,
 $x\in A\iff f(x)\in B$. If $X,Y$ are topological spaces, $A$ is *Wadge
 reducible* to $B$, written $A\leq_WB$, if there is a continuous reduction of
-$A$ to $B$ (Definition 21.13 of {cite}`Kechris1995`). The relation $\leq_W$ is
+$A$ to $B$. The relation $\leq_W$ is
 reflexive and transitive; it is studied on the Borel subsets of nonempty
 zero-dimensional Polish spaces, which are homeomorphic to closed subspaces of
 $\mathcal{N}$ by {prf:ref}`thm-zero-dimensional`.
@@ -30,24 +30,21 @@ $x=(n_0,n_1,n_2,\dots)$ belongs to $A$, and II wins otherwise. A
 *strategy* tells a player which number to play next given the previous
 moves; it is *winning* if that player wins every run in which the strategy
 is followed. The game is *determined* if one of the players has a winning
-strategy (Section 8.3 of {cite}`Gao2009`); see Section 20.A of {cite}`Kechris1995` for
-games on trees.
+strategy. The same definitions apply when the moves are restricted to a tree.
 :::
 
-:::{prf:theorem} {cite:t}`Martin1975`
+:::{prf:theorem} Borel determinacy
 :label: thm-borel-determinacy
 
-If $A\subseteq\mathcal{N}$ is Borel, then $G(A)$ is determined. This is
-(Theorem 8.3.2 of {cite}`Gao2009`); see Theorem 20.5 of {cite}`Kechris1995` for games
-on pruned trees.
+If $A\subseteq\mathcal{N}$ is Borel, then $G(A)$ is determined. The same is true of the games with a Borel payoff
+on a nonempty pruned tree.
 :::
 
 :::{prf:theorem} Wadge's lemma
 :label: thm-wadge-lemma
 
 Let $X,Y$ be nonempty zero-dimensional Polish spaces and $A\subseteq X$,
-$B\subseteq Y$ Borel sets. Then either $A\leq_WB$ or $B\leq_WX\setminus A$
-(Theorem 21.14 of {cite}`Kechris1995`).
+$B\subseteq Y$ Borel sets. Then either $A\leq_WB$ or $B\leq_WX\setminus A$.
 :::
 
 :::{prf:proof}
@@ -70,17 +67,15 @@ For subsets $A,B$ of $\mathcal{N}$, let $A\equiv_WB$ if $A\leq_WB$ and
 $B\leq_WA$. The equivalence classes are the *Wadge degrees*. The
 *coarse Wadge degree* of $A$ is the union of the Wadge degrees of $A$ and
 of $\mathcal{N}\setminus A$, and coarse degrees are ordered by
-$A^*\leq^*B^*$ if $A\leq_WB$ or $A\leq_W\mathcal{N}\setminus B$
-(Section 21.E of {cite}`Kechris1995`). By {prf:ref}`thm-wadge-lemma` the coarse
+$A^*\leq^*B^*$ if $A\leq_WB$ or $A\leq_W\mathcal{N}\setminus B$. By {prf:ref}`thm-wadge-lemma` the coarse
 Wadge degrees of Borel sets are linearly ordered.
 :::
 
-:::{prf:theorem} Wadge, Martin
+:::{prf:theorem} Well-ordering of the Wadge degrees
 :label: thm-wadge-well-order
 
 The coarse Wadge degrees of Borel subsets of $\mathcal{N}$, ordered by
-$\leq^*$, form a well-ordering (Theorem 21.15 of {cite}`Kechris1995`). Kechris
-gives the proof of Martin and Monk, which uses Borel determinacy.
+$\leq^*$, form a well-ordering.
 :::
 
 :::{prf:definition} Hard and complete sets
@@ -89,11 +84,11 @@ gives the proof of Martin and Monk, which uses Borel determinacy.
 Let $\Gamma$ be a class of sets in Polish spaces and $Y$ a Polish space. A set
 $A\subseteq Y$ is *$\Gamma$-hard* if $B\leq_WA$ for every $B\in\Gamma(X)$
 and every zero-dimensional Polish space $X$. If moreover $A\in\Gamma(Y)$, then
-$A$ is *$\Gamma$-complete* (Definition 22.9 of {cite}`Kechris1995`). If $A$ is
+$A$ is *$\Gamma$-complete*. If $A$ is
 $\Gamma$-hard and $A\leq_WB$, then $B$ is $\Gamma$-hard.
 :::
 
-:::{prf:theorem} Wadge
+:::{prf:theorem} Complete sets of the Borel hierarchy
 :label: thm-wadge-complete
 
 Let $X$ be a zero-dimensional Polish space and $1\leq\xi<\omega_1$. A set
@@ -101,8 +96,7 @@ $A\subseteq X$ is $\boldsymbol{\Sigma}^0_\xi$-complete if and only if
 $A\in\boldsymbol{\Sigma}^0_\xi\setminus\boldsymbol{\Pi}^0_\xi$. Moreover, a
 Borel set $A\subseteq X$ is $\boldsymbol{\Sigma}^0_\xi$-hard if and only if it
 is not $\boldsymbol{\Pi}^0_\xi$, and similarly with
-$\boldsymbol{\Sigma}^0_\xi$ and $\boldsymbol{\Pi}^0_\xi$ interchanged
-(Theorem 22.10 of {cite}`Kechris1995`).
+$\boldsymbol{\Sigma}^0_\xi$ and $\boldsymbol{\Pi}^0_\xi$ interchanged.
 :::
 
 :::{prf:proof}
@@ -125,18 +119,49 @@ $\boldsymbol{\Sigma}^0_2$-complete and the set
 $\{x : x(n)=0\text{ for infinitely many }n\}$ is
 $\boldsymbol{\Pi}^0_2$-complete. In $2^{\mathbb{N}\times\mathbb{N}}$, the set
 of $0$-$1$ matrices every row of which is eventually $0$ is
-$\boldsymbol{\Pi}^0_3$-complete (Section 23.A of {cite}`Kechris1995`). A countable
+$\boldsymbol{\Pi}^0_3$-complete. A countable
 dense subset of a nonempty perfect Polish space is
-$\boldsymbol{\Sigma}^0_2$-complete (Section 23.A of {cite}`Kechris1995`).
+$\boldsymbol{\Sigma}^0_2$-complete.
 :::
 
 :::{prf:remark}
 :label: rem-louveau-saint-raymond
 
-The proof above rests on Borel determinacy. Louveau and Saint Raymond
-introduced closed games, whose determinacy is much easier, and obtained in
-this way a proof in second order arithmetic that every
+The proof above rests on Borel determinacy. Closed games, whose determinacy is much easier, can be used instead. They give a proof in second order arithmetic that every
 $\boldsymbol{\Pi}^0_\xi$ subset of $2^{\mathbb{N}}$ that is not
-$\boldsymbol{\Sigma}^0_\xi$ is $\boldsymbol{\Pi}^0_\xi$-complete; their
-results hold in arbitrary Polish spaces {cite}`LouveauSaintRaymond1987`.
+$\boldsymbol{\Sigma}^0_\xi$ is $\boldsymbol{\Pi}^0_\xi$-complete, and the
+results obtained in this way hold in arbitrary Polish spaces.
 :::
+
+% history
+
+Gale and Stewart studied infinite games of the kind of {prf:ref}`def-games` in 1953. They proved
+that open games are determined, showed with the axiom of choice that some games are not, and
+asked whether all Borel games are {cite}`GaleStewart1953`. The answer came by stages through the
+first levels of the hierarchy {cite:p}`Larson2012`. Martin proved
+{prf:ref}`thm-borel-determinacy` in 1974 {cite:p}`Martin1975`. By a result of Friedman of 1971,
+obtained before the theorem itself, such a proof cannot do without the axiom of replacement
+{cite:p}`Friedman1971`.
+
+The Wadge game was considered by Wadge in 1968 (Section 3.5 of {cite}`Larson2012`). The
+reducibility, the lemma ({prf:ref}`thm-wadge-lemma`) and the description of the complete sets
+({prf:ref}`thm-wadge-complete`) are from that work, which became a dissertation at Berkeley with
+the title “Reducibility and determinateness on the Baire space”. For a long time little of it
+was in print. Wadge published a survey of it in 2012 {cite:p}`Wadge2012`, and an early account
+by another hand is that of Van Wesep {cite:p}`VanWesep1978`.
+
+For Borel sets the well-foundedness of the order ({prf:ref}`thm-wadge-well-order`) was proved by
+Wadge. Martin, using an idea of Monk, gave the short argument that extends to all sets of reals
+under the axiom of determinacy (Section 3.5 of {cite}`Larson2012`); it is the proof in the book
+of Kechris (Theorem 21.15 of {cite}`Kechris1995`).
+
+A result of Hurewicz of 1928 on the analytic sets that are not $\boldsymbol{\Sigma}^0_2$ is an
+earlier theorem of a similar kind {cite:p}`Hurewicz1928`. Louveau and Saint Raymond extended it
+to all Borel classes with closed games in 1987, and drew from this the proof in second order
+arithmetic of {prf:ref}`rem-louveau-saint-raymond` {cite:p}`LouveauSaintRaymond1987`. They
+showed later that second order arithmetic also proves the determinacy of the Wadge games of
+Borel sets {cite:p}`LouveauSaintRaymond1988`.
+
+The text follows Sections 20 to 23 of the book of Kechris {cite:p}`Kechris1995`, and the book of
+Gao {cite:p}`Gao2009` for the games. The coarse degrees of {prf:ref}`def-wadge-degrees` are
+often called Wadge degrees without further qualification.

@@ -1,35 +1,31 @@
 ---
-description: "Categorical theories and the test of Łoś and Vaught for completeness, with the theory of dense linear orders without endpoints and Cantor's theorem that its countable models are isomorphic to ℚ."
+description: "Categorical theories, the Łoś–Vaught test for completeness, and the theory of dense linear orders without endpoints, whose nonempty countable models are isomorphic to ℚ."
 ---
 (sec-categoricity)=
 # Categorical theories and dense linear orders
 
-A theory is categorical in a cardinal $\kappa$ if it has, up to isomorphism, at most
-one model of cardinality $\kappa$ ({prf:ref}`def-categorical-theory`). A
-first-order theory with an infinite model has models of many infinite cardinalities,
-so the most that can be asked is that it determines its models of a given
-cardinality. This has a strong consequence: by the test of Łoś and Vaught, a
-satisfiable theory without finite models that is categorical in a large enough
-cardinal is complete, that is, it decides every sentence
-({prf:ref}`thm-vaught-test`). The simplest case is that of infinite sets without
-further structure ({prf:ref}`prop-empty-language-categorical`
-and {prf:ref}`prop-infinite-sets-complete` and {prf:ref}`ex-categorical-not-complete`).
-The main example of the entry is the theory of dense linear orders without endpoints.
-The entry introduces the language of orders and the theories of preorders, partial
-orders and linear orders ({prf:ref}`def-order-language` and
-{prf:ref}`prop-models-of-order-theories`
-and {prf:ref}`prop-order-theories-universal`) and the theory $\mathrm{DLO}$
-({prf:ref}`def-dense-linear-order-theory` and
-{prf:ref}`prop-models-of-dlo`). The method of back and forth rests on two
-lemmas on finite sets of points ({prf:ref}`lem-point-between-finite-sets`
-and {prf:ref}`lem-one-point-extension-orders`). It gives the theorem of Cantor that all
-nonempty countable dense linear orders without endpoints are isomorphic
-({prf:ref}`thm-cantor-dense-orders`), and the embedding of every countable linear
-order into the rational numbers ({prf:ref}`thm-countable-orders-embed-dense`). It
-follows that $\mathrm{DLO}$ is $\aleph_0$-categorical and complete
-({prf:ref}`thm-dlo-complete`), although it is not categorical in the cardinality
-of the continuum ({prf:ref}`ex-dlo-not-continuum-categorical`). The origin of the
-two main theorems is the subject of {prf:ref}`rem-categoricity-history`.
+A theory is categorical in a cardinal $\kappa$ if it has, up to isomorphism, at most one model
+of cardinality $\kappa$ ({prf:ref}`def-categorical-theory`). A first-order theory with an
+infinite model has models of many infinite cardinalities, so the most that can be asked is that
+it determines its models of a given cardinality. This has a strong consequence: by the Łoś–
+Vaught test, a satisfiable theory without finite models that is categorical in a large enough
+cardinal is complete, that is, it decides every sentence ({prf:ref}`thm-vaught-test`). The
+simplest case is that of infinite sets without further structure
+({prf:ref}`prop-empty-language-categorical` and {prf:ref}`prop-infinite-sets-complete` and
+{prf:ref}`ex-categorical-not-complete`). The main example of the entry is the theory of dense
+linear orders without endpoints. The entry introduces the language of orders and the theories of
+preorders, partial orders and linear orders ({prf:ref}`def-order-language` and
+{prf:ref}`prop-models-of-order-theories` and {prf:ref}`prop-order-theories-universal`) and the
+theory $\mathrm{DLO}$ ({prf:ref}`def-dense-linear-order-theory` and
+{prf:ref}`prop-models-of-dlo`). The method of back and forth rests on two lemmas on finite sets
+of points ({prf:ref}`lem-point-between-finite-sets` and
+{prf:ref}`lem-one-point-extension-orders`). It gives Cantor's theorem that all nonempty
+countable dense linear orders without endpoints are isomorphic
+({prf:ref}`thm-cantor-dense-orders`), and the embedding of every countable linear order into the
+rational numbers ({prf:ref}`thm-countable-orders-embed-dense`). It follows that $\mathrm{DLO}$
+is $\aleph_0$-categorical and complete ({prf:ref}`thm-dlo-complete`), although it is not
+categorical in the cardinality of the continuum ({prf:ref}`ex-dlo-not-continuum-categorical`).
+{prf:ref}`rem-categoricity-history` is about the names of the two main methods.
 
 In this entry, $L$ is a first-order language and $|L|$ is the cardinality of its set of
 symbols ({prf:ref}`def-first-order-language`). Structures may be empty;
@@ -50,8 +46,8 @@ linearly ordered sets is a strictly increasing bijection.
 Let $T$ be an $L$-theory and $\kappa\geq1$ a cardinal. The theory $T$ is
 *$\kappa$-categorical*, or *categorical in $\kappa$*, if any two models of
 $T$ of cardinality $\kappa$ are isomorphic. A theory without models of cardinality
-$\kappa$ is $\kappa$-categorical by this definition; some authors require in addition
-that $T$ has a model of cardinality $\kappa$ (Definition 2.2.3 of {cite}`Marker2002`).
+$\kappa$ is $\kappa$-categorical by this definition; elsewhere it is required in addition
+that $T$ has a model of cardinality $\kappa$.
 :::
 
 :::{prf:theorem} Łoś–Vaught test
@@ -59,7 +55,7 @@ that $T$ has a model of cardinality $\kappa$ (Definition 2.2.3 of {cite}`Marker2
 
 Let $T$ be a satisfiable $L$-theory all of whose nonempty models are infinite, and let
 $\kappa$ be a cardinal with $\kappa\geq\max(|L|,\aleph_0)$. If $T$ is
-$\kappa$-categorical, then $T$ is complete (Theorem 2.2.6 of {cite}`Marker2002`).
+$\kappa$-categorical, then $T$ is complete.
 :::
 
 :::{prf:proof}
@@ -117,8 +113,7 @@ is $\kappa$-categorical for every $\kappa\geq1$, by
 {prf:ref}`prop-empty-language-categorical`. It is not complete: the sentence
 $\forall x\,\forall y\;x=y$ holds in a set with one element and fails in a set with
 two elements. A second example is the theory of the Abelian groups in which $x+x=0$
-for every element $x$: it is categorical in every infinite cardinal and not complete
-(Exercise 2.5.14 of {cite}`Marker2002`).
+for every element $x$: it is categorical in every infinite cardinal and not complete.
 :::
 
 :::{prf:definition} Theories of orders
@@ -187,12 +182,14 @@ $P$ there is $z\in P$ with $x<z<y$. It is *without endpoints* if it has no great
 and no least element, that is, if for every $x\in P$ there are $y,z\in P$ with $y<x<z$.
 The *theory of dense linear orders without endpoints* $\mathrm{DLO}$ is the
 $L_\le$-theory that consists of the axioms of $\mathrm{LO}$ and of the sentences
+
 $$
 \forall x\,\exists y\,\neg\,y\le x,\qquad
 \forall x\,\exists y\,\neg\,x\le y,\qquad
-\forall x\,\forall y\,(x<y\to\exists z\,(x<z\wedge z<y))
+\forall x\,\forall y\,(x<y\to\exists z\,(x<z\wedge z<y)).
 $$
-((2.32) of {cite}`Hodges1993`). The textbooks take $<$ instead of $\le$ as the symbol of the
+
+Elsewhere $<$ is taken instead of $\le$ as the symbol of the
 language; in a linear order, $x\le y$ is equivalent to $\neg\,y<x$, so this changes
 neither the models nor the isomorphisms. The sets $\mathbb{Q}$ and $\mathbb{R}$ with the
 usual order are dense linear orders without endpoints, and so is the empty set.
@@ -249,12 +246,12 @@ For $s\in S$, $s<p$ implies $g(s)<g(p)$ and $p<s$ implies $g(p)<g(s)$, by the ch
 of $q$. So $g$ is strictly increasing.
 :::
 
-:::{prf:theorem} Cantor
+:::{prf:theorem} Cantor's theorem on dense orders
 :label: thm-cantor-dense-orders
 
 Any two nonempty countable dense linear orders without endpoints are isomorphic. In
 particular, every nonempty countable dense linear order without endpoints is isomorphic
-to $(\mathbb{Q},\le)$ (Theorem 4.3 of {cite}`Jech2003`).
+to $(\mathbb{Q},\le)$.
 :::
 
 :::{prf:proof}
@@ -313,7 +310,7 @@ Let $\mathrm{DLO}$ be the theory of dense linear orders without endpoints.
 
 1. Every nonempty model of $\mathrm{DLO}$ is infinite.
 1. The theory $\mathrm{DLO}$ is $\aleph_0$-categorical.
-1. The theory $\mathrm{DLO}$ is complete (Theorem 2.4.1 of {cite}`Marker2002`).
+1. The theory $\mathrm{DLO}$ is complete.
 1. Any two nonempty dense linear orders without endpoints are elementarily
    equivalent. For example, $(\mathbb{Q},\le)$ and $(\mathbb{R},\le)$ satisfy the same
    sentences of the language of orders.
@@ -345,23 +342,51 @@ has upper bounds, the positive numbers, but no least one. So $\mathbb{R}$ and
 $\mathbb{R}\setminus\{0\}$ are not isomorphic, although they satisfy the same
 sentences of the language of orders by {prf:ref}`thm-dlo-complete`(4). For every
 uncountable cardinal $\kappa$ there are $2^\kappa$ dense linear orders of cardinality
-$\kappa$, no two of them isomorphic (Section 3.2, p. 100 of {cite}`Hodges1993`). The
+$\kappa$, no two of them isomorphic. The
 theory of algebraically closed fields of a fixed characteristic shows the opposite
 behaviour: it is categorical in all uncountable cardinals, compare
 {prf:ref}`thm-acf-categorical`.
 :::
 
-:::{prf:remark}
+:::{prf:remark} Names of the methods
 :label: rem-categoricity-history
 
-Hodges attributes {prf:ref}`thm-cantor-dense-orders` to a paper of Cantor of 1895,
-and its proof by back and forth to Huntington (1904) and Hausdorff (1914)
-(p. 128 of {cite}`Hodges1993`). The notion of categoricity in a cardinal goes back,
-according to the same book, to two papers of Łoś and of Vaught, both of 1954
-(p. 650 of {cite}`Hodges1993`). Vaught states that {prf:ref}`thm-vaught-test` was
-pointed out in papers of Łoś and of himself (p. 315, footnote 17 of {cite}`Vaught1961`).
-It is also called Vaught's test (Theorem 2.3.4 of {cite}`TentZiegler2012`).
+The proof of {prf:ref}`thm-cantor-dense-orders` is the model of the method of back and forth: a
+finite isomorphism is extended by one point at a time, and the points are taken alternately from the two orders, so that the union of the finite maps is defined everywhere and is surjective. If the
+points are taken from one order only, the union is an embedding. {prf:ref}`thm-vaught-test` is also called Vaught's test.
 :::
+
+% history
+
+Cantor proved in 1895 that the order of the rational numbers is determined by three properties:
+it is countable, it is dense, and it has no first and no last element ({cite}`Cantor1895`; p.
+128 of {cite}`Hodges1993`). The proof with maps that are extended alternately from both sides
+came later. It is due to Huntington, in an exposition of the theory of ordered sets, and to
+Hausdorff, in the treatise of 1914 ({cite}`Huntington1905`; {cite}`Hausdorff1914`; p. 128 of
+{cite}`Hodges1993`). The method has often been ascribed to Cantor, without evidence (p. 128 of
+{cite}`Hodges1993`).
+
+A system of axioms was called categorical by Veblen in 1904, in a paper on the axioms of
+geometry, if all its models are isomorphic ({cite}`Veblen1904`; p. 650 of {cite}`Hodges1993`). A
+first-order theory with infinite models never has this property. Langford proved in 1926 that
+every first-order sentence about dense orders can be proved or refuted from the axioms, once it
+is settled whether there are a first and a last element {cite:p}`Langford1926`. The proof
+reduces the number of variables of the sentence step by step. It gives the completeness of
+$\mathrm{DLO}$ in {prf:ref}`thm-dlo-complete`, without the use of countable models.
+
+Categoricity in a cardinal was introduced in 1954 by Łoś {cite:p}`Los1954Categoricity` and by
+Vaught ({cite}`Vaught1954`; p. 650 of {cite}`Hodges1993`). Both pointed out
+{prf:ref}`thm-vaught-test` (p. 315, footnote 17 of {cite}`Vaught1961`; p. 318 of
+{cite}`Hodges1993`). Łoś also asked whether a theory in a countable language that is categorical
+in one uncountable cardinal is categorical in all of them. Morley proved this in 1965
+({cite}`Morley1965`; p. 650 of {cite}`Hodges1993`).
+
+The part on categoricity follows Marker (Section 2.2 of {cite}`Marker2002`); Tent and Ziegler
+call the theorem of Łoś and Vaught Vaught's test (Theorem 2.3.4 of {cite}`TentZiegler2012`).
+Hodges requires of a theory that is categorical in $\kappa$ that it has a model of cardinality
+$\kappa$ (p. 43 of {cite}`Hodges1993`). The theorem on countable dense orders is taken from Jech
+(Theorem 4.3 of {cite}`Jech2003`), and the deduction that $\mathrm{DLO}$ is complete from Marker
+(Theorem 2.4.1 of {cite}`Marker2002`).
 
 % formalisation-note
 

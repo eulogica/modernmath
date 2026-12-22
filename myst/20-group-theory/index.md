@@ -14,28 +14,27 @@ countable abelian groups, measured by Borel reducibility.
 Permanent tags assigned in this area begin with E; items that already had a
 tag keep it.
 
-Its entries are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the map on the [front page](#sec-modernmath) shows these groups, and
-the [tree of ModernMath](https://modernmath.com/msc/20-XX/) shows the area
-with its sub-areas and subjects. *20Bxx Permutation groups* treats
-[automorphism groups of countable structures](#sec-automorphism-groups).
-*20Exx Structure and classification of infinite or finite groups* treats
-[groups acting on trees](#sec-groups-acting-on-trees), with amalgamated free products,
-HNN extensions and graphs of groups, and [profinite groups](#sec-profinite). *20Fxx Special aspects of infinite or
-finite groups* turns to [left-orderable groups](#sec-left-orderable) and
+Its entries are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on
+the [front page](#sec-modernmath) shows these groups, and the
+[tree of ModernMath](https://modernmath.com/msc/20-XX/) shows the area with its sub-areas and
+subjects. *20Bxx Permutation groups* treats
+[automorphism groups of countable structures](#sec-automorphism-groups). *20Exx Structure and
+classification of infinite or finite groups* treats
+[groups acting on trees](#sec-groups-acting-on-trees), with amalgamated free products, HNN
+extensions and graphs of groups, and [profinite groups](#sec-profinite). *20Fxx Special aspects
+of infinite or finite groups* turns to [left-orderable groups](#sec-left-orderable) and
 [the criteria for left-orderability](#sec-orderability-criteria), the
 [realisation of orders by actions on the line](#sec-dynamical-realisation),
-[Conradian orders](#sec-conradian) and [spaces of orders](#sec-spaces-of-orders);
-then to [small cancellation](#sec-small-cancellation),
+[Conradian orders](#sec-conradian) and [spaces of orders](#sec-spaces-of-orders); then to
+[small cancellation](#sec-small-cancellation),
 [quasi-isometries of finitely generated groups](#sec-quasi-isometries),
 [hyperbolic groups and patterns of geodesics](#sec-hyperbolic-groups) and
 [acylindrically hyperbolic groups](#sec-acylindrically-hyperbolic), and ends with the
-[classification of finitely generated groups](#sec-fg-groups-classification) up to
-isomorphism, commensurability, virtual isomorphism and quasi-isometry.
-*20Kxx Abelian groups* treats the
-[classification of countable abelian groups](#sec-abelian-classification),
-from the Ulm invariants and Baer's types to the torsion-free groups of finite
-rank and the Borel completeness of torsion-free abelian groups.
+[classification of finitely generated groups](#sec-fg-groups-classification) up to isomorphism,
+commensurability, virtual isomorphism and quasi-isometry. *20Kxx Abelian groups* treats the
+[classification of countable abelian groups](#sec-abelian-classification), from the Ulm
+invariants and the types of the groups of rank one to the torsion-free groups of finite rank and
+the Borel completeness of torsion-free abelian groups.
 
 [](#sec-automorphism-groups) continues the
 [non-Archimedean groups](#sec-non-archimedean) of the area
@@ -58,20 +57,17 @@ multiplicatively, with identity $1$, except that abelian groups may be written
 additively. An order on a group $G$ is a strict total order $<$ of its
 elements; it is a *left order* if $g<h$ implies $fg<fh$, a *right order* if
 $g<h$ implies $gf<hf$, and a *bi-order* if it is both, for all $f,g,h\in G$.
-The one-sided orders of these entries are left orders, as in
-{cite}`ClayRolfsen2016`; Glass works with right orders {cite}`Glass1999`, and
+The one-sided orders of these entries are left orders; elsewhere right orders are used, and
 the two kinds correspond to each other with the same positive cone
 ([](#sec-left-orderable)). The *positive cone* of an order is the set of
 elements greater than $1$, without the identity. In
 [](#sec-automorphism-groups), $\mathbb{N}=\{0,1,2,\dots\}$, the identity of a
-group $G$ is $1_G$, and *isomorphic* means isomorphic as topological groups
-(Section 1.2 of {cite}`BeckerKechris1996`). In [](#sec-profinite), the identity
+group $G$ is $1_G$, and *isomorphic* means isomorphic as topological groups. In [](#sec-profinite), the identity
 of a group $G$ is $e_G$, or $e$, compact groups are Hausdorff, and a space is
-*totally disconnected* if its connected components are points, as in
-Chapter I, §11, no. 5 of {cite}`Bourbaki1989`.
+*totally disconnected* if its connected components are points.
 In [](#sec-groups-acting-on-trees) and
 [](#sec-left-orderable)–[](#sec-acylindrically-hyperbolic),
-graphs are graphs in the sense of Serre ({prf:ref}`def-serre-graph`), with an
+graphs are those of{prf:ref}`def-serre-graph`, with an
 inverse for every edge; metric graphs, such as Cayley graphs, have edges of length one;
 and actions of groups on metric spaces are by isometries.
 
@@ -81,3 +77,49 @@ and actions of groups on metric spaces are by isometries.
 
 [0-9]*
 ```
+
+% history
+
+Schreier and Ulam determined the normal subgroups of the group of all permutations of
+$\mathbb{N}$ in 1933 {cite:p}`SchreierUlam1933`. That the topology of this group comes from its
+algebraic structure was seen later, with the uniqueness of its Polish topology, proved by
+Kallman {cite:p}`Kallman1979`, and the small index property ([](#sec-automorphism-groups)).
+
+The subgroups of free groups were studied by Nielsen {cite:p}`Nielsen1921` and Schreier
+{cite:p}`Schreier1927` in the 1920s with combinatorial methods, and the subgroups of free
+products by Kurosh {cite:p}`Kurosch1934`. Serre and Bass derived these results from actions of
+groups on trees {cite:p}`Serre1977`. The profinite groups come from the Galois theory of
+infinite extensions, which Krull developed in 1928 {cite:p}`Krull1928`; the book of Serre on
+Galois cohomology gave their theory a systematic form {cite:p}`Serre1964`. Groups with a
+one-sided order appear in papers of Cohn {cite:p}`Cohn1957` and Conrad {cite:p}`Conrad1959` of
+the late 1950s. Their links with local indicability, with actions on the line and with the
+topology of the space of orders were found from the 1970s on, by Burns and Hale
+{cite:p}`BurnsHale1972`, Brodskiĭ {cite:p}`Brodskii1984`, Sikora {cite:p}`Sikora2004`, Navas
+{cite:p}`Navas2010` and others.
+
+Dehn stated the word problem in 1911 and solved it for surface groups by means of hyperbolic
+geometry ({cite}`Dehn1911`; {cite}`Dehn1912`). Small cancellation theory made the algebraic side
+of this method general, in the work of Tartakovskiĭ {cite:p}`Tartakovskii1949`, Greendlinger
+{cite:p}`Greendlinger1960` and Lyndon {cite:p}`Lyndon1966`. The geometric side became a subject
+of its own with Gromov, who made quasi-isometry the basic relation between finitely generated
+groups {cite:p}`Gromov1984` and introduced hyperbolic groups {cite:p}`Gromov1987`.
+Acylindrically hyperbolic groups, defined by Osin in 2016 {cite:p}`Osin2016`, extend many of the
+methods to a much larger class.
+
+Ulm classified the countable torsion abelian groups in 1933 {cite:p}`Ulm1933`, and Baer the
+torsion-free groups of rank one in 1937 {cite:p}`Baer1937`. The theory of Borel reducibility
+made it possible to prove that other classes of groups have no classification of this kind.
+Thomas and Veličković did this for finitely generated groups in 1999
+{cite:p}`ThomasVelickovic1999`, Thomas for torsion-free abelian groups of finite rank in 2003
+{cite:p}`Thomas2003JAMS`, and Paolini and Shelah for countable torsion-free abelian groups in
+2024 {cite:p}`PaoliniShelah2024`. The proofs on quasi-isometry in
+[](#sec-fg-groups-classification), taken from preprints of LogicArtificialis that have not been
+refereed ({cite}`LupiniQuasiIsometry2026`; {cite}`LupiniQIKsigma2026`), combine this theory with
+small cancellation, hyperbolic groups and pattern rigidity.
+
+The sources differ in their conventions. Clay and Rolfsen use left orders
+{cite:p}`ClayRolfsen2016`, as these entries do, and Glass right orders {cite:p}`Glass1999`. The
+meaning of isomorphism in [](#sec-automorphism-groups) is that of Becker and Kechris (Section
+1.2 of {cite}`BeckerKechris1996`), and that of total disconnectedness in [](#sec-profinite) is
+that of Bourbaki (Chapter I, §11, no. 5 of {cite}`Bourbaki1989`). The History of each entry
+gives the details.

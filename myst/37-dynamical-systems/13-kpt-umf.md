@@ -1,16 +1,14 @@
 ---
-description: "The method of Kechris, Pestov and Todorcevic for computing universal minimal flows: expand a Fraïssé class by linear orders that have the Ramsey property and the ordering property."
+description: "A method for computing universal minimal flows: expand a Fraïssé class by linear orders that have the Ramsey property and the ordering property."
 ---
 
 (sec-kpt-umf)=
 # Computing universal minimal flows with order expansions
 
-Kechris, Pestov and Todorcevic turned the correspondence of
-[](#sec-kpt) into a method for computing universal minimal flows:
-expand a Fraïssé class by linear orders that have the Ramsey property and
-the ordering property, and the universal minimal flow is the space of all
-admissible orders. Throughout, $L$ is a relational signature that does not
-contain the symbol $<$.
+The correspondence of [](#sec-kpt) leads to a method for computing universal minimal flows:
+expand a Fraïssé class by linear orders that have the Ramsey property and the ordering property,
+and the universal minimal flow is the space of all admissible orders. Throughout, $L$ is a
+relational signature that does not contain the symbol $<$.
 
 :::{prf:definition} Order expansions
 :label: def-order-expansion
@@ -48,7 +46,7 @@ $\mathrm{Aut}(\mathbf{F})$ by transport of orders. Hence, when it is
 nonempty, it is an $\mathrm{Aut}(\mathbf{F})$-flow.
 :::
 
-:::{prf:theorem} {cite:t}`KPT2005`
+:::{prf:theorem} Universal minimal flows from order expansions
 :label: thm-kpt-umf
 
 Let $\mathcal{K}$ be a Fraïssé class with Fraïssé limit $\mathbf{F}$, and let
@@ -100,11 +98,10 @@ isomorphic, and the Ramsey property is the finite Ramsey theorem
 recovers {prf:ref}`thm-glasner-weiss`.
 :::
 
-:::{prf:example} Computations of Kechris, Pestov and Todorcevic
+:::{prf:example} Automorphism groups of homogeneous structures
 :label: ex-kpt-computations
 
-The following universal minimal flows are computed in Section 8 of
-{cite}`KPT2005` with {prf:ref}`thm-kpt-umf`.
+The following universal minimal flows are computed with {prf:ref}`thm-kpt-umf`.
 
 1. For the random graph, the random $K_n$-free graphs, and the random
    $r$-uniform hypergraphs, $M(\mathrm{Aut}(\mathbf{F}))$ is the space of
@@ -113,16 +110,14 @@ The following universal minimal flows are computed in Section 8 of
 2. For the countable equivalence relation with infinitely many classes,
    all of them infinite, $M(\mathrm{Aut}(\mathbf{F}))$ is the space of
    *convex* linear orders, those in which every class is an interval.
-3. For the countable atomless Boolean algebra and for the vector space of
-   countably infinite dimension over a finite field,
-   $M(\mathrm{Aut}(\mathbf{F}))$ is the space of *natural* orders, defined
-   in {cite}`KPT2005` from antilexicographic orders. For the Boolean algebra this
-   gives, by Stone duality, the universal minimal flow of the homeomorphism
-   group of the Cantor set; see [](#sec-zero-dim).
+3. For the countable atomless Boolean algebra and for the vector space of countably infinite
+   dimension over a finite field, $M(\mathrm{Aut}(\mathbf{F}))$ is the space of *natural*
+   orders, defined from antilexicographic orders. For the Boolean algebra this gives, by
+   Stone duality, the universal minimal flow of the homeomorphism group of the Cantor set;
+   see [](#sec-zero-dim).
 
 In each case the automorphism group of the Fraïssé limit of $\mathcal{K}^*$
-is extremely amenable ({prf:ref}`thm-kpt`). See also the survey
-{cite}`NguyenVanThe2014`.
+is extremely amenable ({prf:ref}`thm-kpt`).
 :::
 
 :::{figure} ../../figures/convex-orders.svg
@@ -133,3 +128,30 @@ is extremely amenable ({prf:ref}`thm-kpt`). See also the survey
 
 {prf:ref}`ex-kpt-computations`(2), on nine points of the equivalence relation in three classes, drawn as circles, squares and triangles; each order is listed from least to greatest. (a) A convex order: every class is an interval. (b) An order that is not convex: there are points of other classes between the circles.
 :::
+
+% history
+
+Kechris, Pestov and Todorcevic introduced the method in 2005 {cite:p}`KPT2005`. The model was
+the description of the universal minimal flow of $S_\infty$ by linear orders, which Glasner and
+Weiss had found {cite:p}`GlasnerWeiss2002`, and which is {prf:ref}`ex-kpt-sets`. Reasonable
+expansions and the flow of admissible orders are defined in this paper. The ordering property
+was known before for graphs and hypergraphs, by work of Nešetřil and Rödl, as the paper notes.
+Part (2) of {prf:ref}`thm-kpt-umf` is Theorem 7.4 of {cite}`KPT2005`. Part (3) is one half of an
+equivalence: the flow of admissible orders is the universal minimal flow if and only if the
+expansion has both the Ramsey property and the ordering property (Theorem 10.8 of
+{cite}`KPT2005`). The derivation of (3) given here passes through extremely amenable
+co-precompact subgroups, the technique that Pestov had used for $S_\infty$
+{cite:p}`PestovRemarks2002`.
+
+The computations of {prf:ref}`ex-kpt-computations` are in Section 8 of the same paper
+{cite:p}`KPT2005`. They rest on Ramsey theorems of others: that of Nešetřil and Rödl for ordered
+graphs and hypergraphs {cite:p}`NesetrilRodl1977, NesetrilRodl1983`, that of Graham, Leeb and
+Rothschild for vector spaces {cite:p}`GrahamLeebRothschild1972`, and that of Graham and
+Rothschild, in its dual form, for Boolean algebras {cite:p}`GrahamRothschild1971`. For the
+rational Urysohn space the Ramsey property of finite ordered metric spaces was needed. Nešetřil
+proved it in answer to a question of the three authors {cite:p}`Nesetril2007`.
+
+Some Fraïssé classes need more than one linear order. Nguyen Van Thé extended the method in 2013
+to expansions by any relations, as long as each finite structure has only finitely many of them
+{cite:p}`NguyenVanThe2013`, and listed the known computations in a survey
+{cite:p}`NguyenVanThe2014`.

@@ -15,48 +15,45 @@ compact groups and Moore groups; topological groupoids and their
 cohomology; and the properly discontinuous actions of discrete groups. Permanent tags assigned in this area
 begin with F; items that already had a tag keep it.
 
-Its entries are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the map on the [front page](#sec-modernmath) shows these groups, and
-the [tree of ModernMath](https://modernmath.com/msc/22-XX/) shows the area
-with its sub-areas and subjects. *22Axx Topological and differentiable
-algebraic systems* covers
+Its entries are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on
+the [front page](#sec-modernmath) shows these groups, and the
+[tree of ModernMath](https://modernmath.com/msc/22-XX/) shows the area with its sub-areas and
+subjects. *22Axx Topological and differentiable algebraic systems* covers
 [group topologies and the neighbourhoods of the identity](#sec-topological-groups),
 [subgroups, quotients, products, inverse limits, the isomorphism theorems and short exact sequences](#sec-subgroups-quotients-products),
-[separation](#sec-separation), where a $T_0$ group turns out to be completely
-regular, [the connected component and its relatives](#sec-connectedness), the
+[separation](#sec-separation), where a $T_0$ group turns out to be completely regular,
+[the connected component and its relatives](#sec-connectedness), the
 [left, right, two-sided and Roelcke uniformities and uniform groups](#sec-group-uniformities),
 the [Raikov and Weil completions](#sec-group-completions) and the
 [groups of units](#sec-groups-of-units) of topological rings, with the general and special
-linear groups. It then turns to
-[Polish groups and their metrics](#sec-polish-groups),
+linear groups. It then turns to [Polish groups and their metrics](#sec-polish-groups),
 [subgroups, quotients and homomorphisms](#sec-subgroups-quotients) and
-[universal Polish groups](#sec-universal), and takes up the main classes of
-Polish groups in turn: [non-Archimedean groups](#sec-non-archimedean),
-[TSI groups](#sec-tsi), [CLI groups](#sec-cli) and
-[abelian groups](#sec-abelian). It ends with
-[topological groupoids and their continuous cohomology](#sec-topological-groupoids)
-and, from a preprint of LogicArtificialis, the
-[cohomological length of groupoids](#sec-cohomological-length-groupoids), and, from a preprint
-of LogicArtificialis, the equivalence of
+[universal Polish groups](#sec-universal), and takes up the main classes of Polish groups in
+turn: [non-Archimedean groups](#sec-non-archimedean), [TSI groups](#sec-tsi),
+[CLI groups](#sec-cli) and [abelian groups](#sec-abelian). It ends with
+[topological groupoids and their continuous cohomology](#sec-topological-groupoids) , the
+[cohomological length of groupoids](#sec-cohomological-length-groupoids), and the equivalence of
 [exactness and amenability at infinity](#sec-exactness-amenability-groupoids) for étale
-groupoids. *22Bxx Locally compact abelian groups (LCA
-groups)* treats [Pontryagin duality](#sec-pontryagin-duality), and shows that
+groupoids. *22Bxx Locally compact abelian groups (LCA groups)* treats
+[Pontryagin duality](#sec-pontryagin-duality), and shows that
 [the Hausdorff, the locally compact and the Polish abelian groups](#sec-categories-abelian-groups)
-form quasi-abelian categories that are not abelian, with many thick
-subcategories, Pontryagin duality as an equivalence and the known projective
-and injective objects. *22Dxx Locally compact groups and their algebras*
-treats [locally compact groups, the open mapping theorem and Haar
+form quasi-abelian categories that are not abelian, with many thick subcategories, Pontryagin
+duality as an equivalence and the known projective and injective objects. *22Dxx Locally compact
+groups and their algebras* treats
+[locally compact groups, the open mapping theorem and Haar
 measure](#sec-locally-compact-groups),
 [van Dantzig's theorem on totally disconnected groups](#sec-van-dantzig),
-[locally compact Polish groups](#sec-locally-compact), [unitary representations,
+[locally compact Polish groups](#sec-locally-compact),
+[unitary representations,
 group C*-algebras and the dual of a locally compact group](#sec-unitary-duals),
 and [Moore groups](#sec-moore-groups), whose irreducible unitary representations are all
-finite-dimensional. From a preprint of LogicArtificialis with Alessandro
-Codenotti and Francesco Milizia, it determines [the pairs of Fell and Pedersen
-ranks of Moore groups](#sec-ranks-moore-groups). *22Fxx Noncompact transformation
-groups* treats the [properly discontinuous actions](#sec-properly-discontinuous-actions) of
-discrete groups, such as those of the discrete subgroups of a locally compact group on its
-quotients by compact subgroups, and the covering maps that they give.
+finite-dimensional. It also determines
+[the pairs of Fell and Pedersen
+ranks of Moore groups](#sec-ranks-moore-groups). *22Fxx
+Noncompact transformation groups* treats the
+[properly discontinuous actions](#sec-properly-discontinuous-actions) of discrete groups, such
+as those of the discrete subgroups of a locally compact group on its quotients by compact
+subgroups, and the covering maps that they give.
 
 The area [Group theory and generalizations](#sec-about-group-theory) treats
 [automorphism groups of countable structures](#sec-automorphism-groups) and
@@ -90,58 +87,44 @@ of their group C*-algebras, defined in the same area
 **Conventions.** The entries on topological groups in general, from
 [](#sec-topological-groups) to [](#sec-groups-of-units) and from
 [](#sec-pontryagin-duality) to [](#sec-van-dantzig), and
-[](#sec-properly-discontinuous-actions), follow
-{cite}`AussenhoferDikranjanGiordanoBruno2022` and {cite}`Bourbaki1989`.
-Topological groups are not assumed to be Hausdorff there; locally compact and
+[](#sec-properly-discontinuous-actions)
+do not assume that topological groups are Hausdorff; locally compact and
 compact groups are. The identity of a group $G$ is $e_G$, or $e$, and
 $\mathcal{V}(e_G)$ is the filter of its neighbourhoods. The right uniformity
 of $G$ has the entourages $\{(x,y):yx^{-1}\in V\}$ and the left uniformity
-the entourages $\{(x,y):x^{-1}y\in V\}$, for $V\in\mathcal{V}(e_G)$, as in
-Chapter III, §3, no. 1 of {cite}`Bourbaki1989`; the right uniformity is the
-one of {prf:ref}`def-ruc`. A group is *complete* when it is complete in the
-sense of Raikov, for its two-sided uniformity, and *Weil complete* when it is
-complete for its left (equivalently, its right) uniformity, as in Chapter 7 of
-{cite}`AussenhoferDikranjanGiordanoBruno2022`; Bourbaki's complete groups are
-the Weil complete ones. A space is *totally disconnected* if its connected
-components are points, as in Chapter I, §11, no. 5 of {cite}`Bourbaki1989` and
-Section 5.1 of {cite}`EnglerPrestel2005`; Außenhofer, Dikranjan and Giordano
-Bruno call such spaces hereditarily disconnected
+the entourages $\{(x,y):x^{-1}y\in V\}$, for $V\in\mathcal{V}(e_G)$; the right uniformity is the
+one of {prf:ref}`def-ruc`. A group is *complete*, or Raikov complete, when it is
+complete for its two-sided uniformity, and *Weil complete* when it is
+complete for its left (equivalently, its right) uniformity; elsewhere *complete*
+is also used for Weil complete. A space is *totally disconnected* if its connected
+components are points; elsewhere such spaces are also called hereditarily disconnected
 ({prf:ref}`rem-kinds-of-disconnectedness`). In the categories of topological
 groups of [](#sec-categories-abelian-groups) the morphisms are the continuous
 homomorphisms, and a Polish subgroup is as in
-{prf:ref}`def-cc-polish-subgroup`; the cited papers call these subgroups
+{prf:ref}`def-cc-polish-subgroup`; elsewhere these subgroups are called
 Polishable. Exact, left exact and right exact functors between quasi-abelian
-categories are as in {prf:ref}`def-exact-functors`, which follows Section 2.3
-of {cite}`Lupini2024Heart`; the entries on category theory also use
+categories are as in {prf:ref}`def-exact-functors`; the entries on category theory also use
 *left exact* for functors that preserve finite limits
 ({prf:ref}`def-preserve-reflect-create`).
 
-The entries on Polish groups, from [](#sec-polish-groups) to
-[](#sec-abelian) and [](#sec-locally-compact), follow
-{cite}`BeckerKechris1996` and {cite}`Gao2009`. There
-$\mathbb{N}=\{0,1,2,\dots\}$, and $\mathbb{N}^{\mathbb{N}}$ is the Baire space.
-A Polish space is a separable, completely metrizable topological space. The
-identity of a group $G$ is $1_G$. An isomorphism of topological groups is an
-algebraic isomorphism that is also a homeomorphism, and *isomorphic* always
-means isomorphic as topological groups (Section 1.2 of
-{cite}`BeckerKechris1996`). A metric $d$ on $G$ is left-invariant if
-$d(gh,gk)=d(h,k)$, right-invariant if $d(hg,kg)=d(h,k)$, and two-sided
-invariant if it is both. For a closed subgroup $H$ of $G$, $G/H$ is the space
-of left cosets $gH$, as in {cite}`BeckerKechris1996`; Gao works with right
-cosets (Section 2.2 of {cite}`Gao2009`), and the results quoted from him hold
-for either. We write *non-Archimedean*, *TSI* and *CLI*, as Gao and Xuan do
-{cite}`GaoXuan2014`; Gao writes *cli* (Definition 2.2.5 of {cite}`Gao2009`).
+In the entries on Polish groups, from [](#sec-polish-groups) to [](#sec-abelian) and
+[](#sec-locally-compact), $\mathbb{N}=\{0,1,2,\dots\}$, and $\mathbb{N}^{\mathbb{N}}$ is the
+Baire space. A Polish space is a separable, completely metrizable topological space. The
+identity of a group $G$ is $1_G$. An isomorphism of topological groups is an algebraic
+isomorphism that is also a homeomorphism, and *isomorphic* always means isomorphic as
+topological groups. A metric $d$ on $G$ is left-invariant if $d(gh,gk)=d(h,k)$, right-invariant
+if $d(hg,kg)=d(h,k)$, and two-sided invariant if it is both. For a closed subgroup $H$ of $G$,
+$G/H$ is the space of left cosets $gH$; elsewhere right cosets are used, and the results hold
+for either. We write *non-Archimedean*, *TSI* and *CLI*; elsewhere *cli* is also written.
 
-The entries on groupoids, [](#sec-topological-groupoids)
-and [](#sec-cohomological-length-groupoids), write $s$ and $r$ for the
-source and range maps, let the transformation groupoid of a left action have
-the arrows $(x,h)$ from $x$ to $hx$, and use the sign $b\circ r-b\circ s$ for
-coboundaries in degree one; Renault {cite}`Renault1980` writes $d$ for the source
-map and uses right actions. Phantom lengths are as in
+The entries on groupoids, [](#sec-topological-groupoids) and
+[](#sec-cohomological-length-groupoids), write $s$ and $r$ for the source and range maps, let
+the transformation groupoid of a left action have the arrows $(x,h)$ from $x$ to $hx$, and use
+the sign $b\circ r-b\circ s$ for coboundaries in degree one; elsewhere the source map is also
+written $d$, and right actions are used. Phantom lengths are as in
 {prf:ref}`def-la-phantom-length`. The entry on exactness,
-[](#sec-exactness-amenability-groupoids), writes the transformation groupoid
-of a left action as the set of pairs $(y,g)$ with $p(y)=r(g)$, from $g^{-1}y$ to $y$, as
-its source does ({prf:ref}`def-gex-amenable`).
+[](#sec-exactness-amenability-groupoids), writes the transformation groupoid of a left action as
+the set of pairs $(y,g)$ with $p(y)=r(g)$, from $g^{-1}y$ to $y$ ({prf:ref}`def-gex-amenable`).
 
 ```{toctree}
 :maxdepth: 1
@@ -149,3 +132,61 @@ its source does ({prf:ref}`def-gex-amenable`).
 
 [0-9]*
 ```
+
+% history
+
+The continuous groups of Lie were studied before there was a general notion of topological
+group. Schreier gave one in 1925 {cite:p}`Schreier1925`. Van Dantzig developed the theory from
+1931 on, for groups with a countable basis {cite:p}`VanDantzig1931, VanDantzig1932`. Birkhoff
+and Kakutani found in 1936 when a topological group is metrizable
+{cite:p}`Birkhoff1936, Kakutani1936`. Weil introduced uniform spaces in 1937 {cite:p}`Weil1937`,
+and in the book of 1940 on integration in topological groups gave an account of the theory
+without assumptions of countability {cite:p}`Weil1940`. Raikov proved in 1946 that every
+Hausdorff group has a completion for its two-sided uniformity {cite:p}`Raikov1946`.
+
+Haar constructed the invariant measure in 1933, on the locally compact groups with a countable
+basis {cite:p}`Haar1933`. In the following year Pontryagin published the duality between compact
+and discrete abelian groups, under the same restriction {cite:p}`Pontrjagin1934`, and van Kampen
+extended it to all locally compact abelian groups {cite:p}`VanKampen1935`. Moskowitz began the
+homological algebra of these groups in 1967 {cite:p}`Moskowitz1967`. Hoffmann and Spitzweck
+showed in 2007 that they form a quasi-abelian category {cite:p}`HoffmannSpitzweck2007`, and
+Lupini treated the abelian Polish groups in this way in 2024 {cite:p}`Lupini2024Heart`.
+
+The theorem of Peter and Weyl of 1927 on the representations of compact groups
+{cite:p}`PeterWeyl1927` was followed in 1943 by that of Gelfand and Raikov, by which every
+locally compact group has enough irreducible unitary representations to separate its points
+{cite:p}`GelfandRaikov1943`. Fell described the topology of the dual in 1960 {cite:p}`Fell1960`.
+Around 1970 Moore and Robertson determined the groups whose irreducible unitary representations
+are all finite-dimensional {cite:p}`Moore1972, Robertson1969`. The pairs of ranks of these
+groups were found by LogicArtificialis with Alessandro Codenotti and Francesco Milizia, in a
+preprint of 2026 that has not been refereed {cite:p}`CodenottiLupiniMilizia2026`.
+
+Banach studied in 1931 the groups that are now called Polish, and proved that their continuous
+surjective homomorphisms are open {cite:p}`Banach1931`. Klee proved in 1952 that a two-sided
+invariant metric on such a group is complete {cite:p}`Klee1952`. Uspenskij showed in 1986 that
+the group of homeomorphisms of the Hilbert cube contains every topological group with a
+countable basis {cite:p}`Uspenskij1986`. The book of Becker and Kechris of 1996 studies the
+actions of Polish groups with the methods of descriptive set theory {cite:p}`BeckerKechris1996`.
+
+Groupoids are due to Brandt, in 1926 {cite:p}`Brandt1926`, and topological groupoids to
+Ehresmann {cite:p}`Ehresmann1959`. Renault's book of 1980 treats their cohomology and their
+C*-algebras {cite:p}`Renault1980`. The results on the cohomological length of groupoids
+{cite:p}`LupiniGroupoidLength2026` and on the exactness of étale groupoids
+{cite:p}`LupiniExactness2026` are from preprints of LogicArtificialis, which have not been
+refereed. Discontinuous groups were studied by Poincaré in 1882, as groups of motions of the
+half-plane {cite:p}`Poincare1882`.
+
+The entries on topological groups in general follow the book of Außenhofer, Dikranjan and
+Giordano Bruno {cite:p}`AussenhoferDikranjanGiordanoBruno2022` and the treatise of Bourbaki
+{cite:p}`Bourbaki1989`. The left and right uniformities are as in Chapter III, §3, no. 1 of
+{cite}`Bourbaki1989`, and the two notions of completeness as in Chapter 7 of
+{cite}`AussenhoferDikranjanGiordanoBruno2022`; the complete groups of Bourbaki are the Weil
+complete ones. Totally disconnected spaces are defined as by Bourbaki (Chapter I, §11, no. 5 of
+{cite}`Bourbaki1989`) and by Engler and Prestel (Section 5.1 of {cite}`EnglerPrestel2005`);
+Außenhofer, Dikranjan and Giordano Bruno call them hereditarily disconnected. The exact functors
+are those of Section 2.3 of {cite}`Lupini2024Heart`. The entries on Polish groups follow the
+books of Becker and Kechris (Section 1.2 of {cite}`BeckerKechris1996`) and of Gao
+{cite:p}`Gao2009`. Gao works with right cosets (Section 2.2 of {cite}`Gao2009`) and writes cli
+(Definition 2.2.5 of {cite}`Gao2009`); the abbreviations TSI and CLI are used as by Gao and Xuan
+{cite:p}`GaoXuan2014`. In the book of Renault the source map is $d$, and groupoids act on the
+right.

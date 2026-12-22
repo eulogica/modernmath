@@ -30,13 +30,10 @@ The area rests on the basic theory of Banach spaces in the area
 [spectrum of an element of a Banach algebra](#sec-banach-algebras) is, for the algebra of
 operators on a complex Banach space, the spectrum of an operator treated here, and the
 [compact operators on a Hilbert space as a C\*-algebra](#sec-compact-operators) are treated
-in their own entry. The statements of the area are linked to their formalisations in
-Mathlib and, where Mathlib does not state them, in Tau Ceti.
+in their own entry.
 
 **Conventions.** The scalar field $\mathbb{F}$ is $\mathbb{R}$ or $\mathbb{C}$,
-and every statement of the area is asserted for both fields, also when its only source
-treats one of them: Brezis ({cite}`Brezis2011`) works over $\mathbb{R}$ and Davidson
-({cite}`Davidson2025`) over $\mathbb{F}$, with complex scalars for the spectrum, and the proofs
+and every statement of the area is asserted for both fields; the proofs
 given here do not depend on the field. An *operator* is a bounded linear map,
 $B(X,Y)$ is the space of operators from $X$ to $Y$ with the operator norm and
 $B(X)=B(X,X)$ ({prf:ref}`def-operator-norm`), $B_X$ is the closed unit ball of $X$,
@@ -51,3 +48,30 @@ complement of $V$ in $X$.
 
 [0-9]*
 ```
+
+% history
+
+The theory of operators grew out of integral equations. Fredholm proved in 1903 for the integral
+equation of the second kind an alternative like the one for finitely many linear equations
+{cite:p}`Fredholm1903`, and Hilbert treated the equation in 1906 by means of quadratic forms in
+infinitely many variables {cite:p}`Hilbert1906`. F. Riesz made the operators themselves the
+object of study, on the space of square-summable sequences in 1913 {cite:p}`Riesz1913` and, for
+the compact operators on the space of continuous functions, in 1916 {cite:p}`Riesz1916`.
+Banach's work of 1922 to 1932 gave the theory its general setting of complete normed spaces
+{cite:p}`Banach1922, Banach1932`.
+
+The index comes from the singular integral equations that Fritz Noether treated in 1920
+{cite:p}`NoetherF1920`. The general theory of Fredholm operators was formed around 1950, and
+Atkinson's paper of 1951 is one of its sources {cite:p}`Atkinson1951`. The historical note in
+Bourbaki's volume on spectral theory describes this development (Historical note, pp.
+V.517–V.525 of {cite}`Bourbaki2023Spectral`), and the histories of the three entries give the
+details.
+
+The entries follow the books of Brezis {cite:p}`Brezis2011` and Davidson {cite:p}`Davidson2025`.
+Brezis works with real scalars. Davidson allows both fields, and takes complex scalars for the
+spectrum.
+
+% formalisation-note
+
+The statements of the area are linked to their formalisations in Mathlib and, where Mathlib does
+not state them, in Tau Ceti.

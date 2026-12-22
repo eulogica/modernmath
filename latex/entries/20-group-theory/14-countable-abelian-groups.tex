@@ -2,43 +2,45 @@
 
 Countable abelian groups are classified completely in two classical cases: the
 torsion groups, by their Ulm invariants, and the torsion-free groups of rank
-one, by Baer's types. Borel reducibility explains why no comparable
+one, by their types. Borel reducibility explains why no comparable
 classification has been found beyond these cases. Isomorphism of torsion-free
 groups of finite rank is a countable Borel equivalence relation that grows
-strictly more complicated with the rank (Thomas), and torsion-free groups of
-arbitrary rank are as complicated to classify as countable graphs (Paolini and
-Shelah).
+strictly more complicated with the rank, and torsion-free groups of
+arbitrary rank are as complicated to classify as countable graphs.
 
 \begin{example}[Finitely generated abelian groups]\label{ex:fg-abelian}
 \uses{def:identity-relation}
+\source{\cite[Example~15.1.2]{Gao2009}}
 A finitely generated abelian group is isomorphic to a unique direct sum
 $\mathbb{Z}/p_1^{r_1}\mathbb{Z}\oplus\cdots\oplus\mathbb{Z}/p_n^{r_n}\mathbb{Z}\oplus\mathbb{Z}^m$,
 up to the order of the summands, with $m,n\in\mathbb{N}$, primes $p_1,\dots,p_n$
 and $r_1,\dots,r_n\geq1$. Hence isomorphism of finitely generated abelian groups
-is Borel bireducible with $\mathrm{id}(\mathbb{N})$
-\cite[Example~15.1.2]{Gao2009}.
+is Borel bireducible with $\mathrm{id}(\mathbb{N})$.
 \end{example}
 
-\begin{theorem}[Ulm]\label{thm:ulm-classification}
+\begin{theorem}[Ulm's theorem]\label{thm:ulm-classification}
 \uses{def:smooth, def:e0, thm:hkl}
+\source{\cite[Theorem~13.4.3]{Gao2009}; \cite[Section~13.4]{Gao2009};
+  \cite[Section~15.3]{Gao2009}}
 Let $p$ be a prime and $A$ a countable abelian group. Put $p^0A=A$,
 $p^{\alpha+1}A=p(p^\alpha A)$ and $p^\lambda A=\bigcap_{\alpha<\lambda}p^\alpha A$
 for a limit $\lambda$. If $A$ is $p$-torsion, its $\alpha$-th \emph{Ulm invariant}
 $f_\alpha(A)\in\mathbb{N}\cup\{\infty\}$ is the dimension over $\mathbb{Z}/p\mathbb{Z}$
 of $(p^\alpha A)[p]/(p^{\alpha+1}A)[p]$, where $B[p]=\{b\in B : pb=0\}$. Two
 countable $p$-torsion abelian groups $G$ and $H$ are isomorphic if and only if
-$f_\alpha(G)=f_\alpha(H)$ for all $\alpha<\omega_1$
-\cite[Theorem~13.4.3]{Gao2009}, and the Ulm invariants for all primes classify
-the countable torsion abelian groups \cite[Section~13.4]{Gao2009}. Gao records
-that isomorphism of countable $p$-torsion abelian groups is not smooth, while
+$f_\alpha(G)=f_\alpha(H)$ for all $\alpha<\omega_1$, and the Ulm invariants for all primes classify
+the countable torsion abelian groups.
+Isomorphism of countable $p$-torsion abelian groups is not smooth, while
 $E_0$ is not Borel reducible to it, so the Glimm--Effros dichotomy
-(Theorem~\ref{thm:hkl}) fails for it \cite[Section~13.4]{Gao2009}. Isomorphism of
+(Theorem~\ref{thm:hkl}) fails for it. Isomorphism of
 countable torsion abelian groups is one of the benchmarks among the non-Borel
-orbit equivalence relations of $S_\infty$ \cite[Section~15.3]{Gao2009}.
+orbit equivalence relations of $S_\infty$.
 \end{theorem}
 
-\begin{theorem}[Baer]\label{thm:baer-rank-one}
+\begin{theorem}[Torsion-free abelian groups of rank one]\label{thm:baer-rank-one}
 \uses{def:e0, def:borel-reduction}
+\source{\cite[Theorem~13.4.6]{Gao2009}; \cite[Corollary~13.4.7]{Gao2009};
+  \cite[Theorem~6.13]{Kechris2024}}
 An abelian group is \emph{torsion-free} if its only element of finite order is
 $0$, and a torsion-free abelian group has \emph{rank one} if any two of its
 non-zero elements are linearly dependent; these are, up to isomorphism, the
@@ -49,13 +51,13 @@ $h(g)=(h_p(g))_p$. Call two such sequences equivalent if they take the value
 $\infty$ at the same primes and agree at all but finitely many primes. Two
 countable torsion-free abelian groups $G$ and $G'$ of rank one are isomorphic if
 and only if $h(g)$ and $h(g')$ are equivalent for some non-zero $g\in G$ and
-$g'\in G'$ \cite[Theorem~13.4.6]{Gao2009}. Consequently, isomorphism of countable
-torsion-free abelian groups of rank one is Borel bireducible with $E_0$
-\cite[Corollary~13.4.7]{Gao2009}, \cite[Theorem~6.13]{Kechris2024}.
+$g'\in G'$. Consequently, isomorphism of countable
+torsion-free abelian groups of rank one is Borel bireducible with $E_0$.
 \end{theorem}
 
 \begin{definition}[Torsion-free abelian groups of finite rank]\label{def:tfa-finite-rank}
 \uses{def:countable-er, def:orbits}
+\source{\cite[Section~1]{Thomas2003JAMS}; \cite[Notation~1.4]{Thomas2003JAMS}}
 A torsion-free abelian group has \emph{rank} $n$ if it has $n$ linearly
 independent elements but not $n+1$. Up to isomorphism, the torsion-free abelian
 groups of rank at most $n$ are the non-trivial subgroups of $\mathbb{Q}^n$. These
@@ -63,80 +65,78 @@ form a Borel subset $S(\mathbb{Q}^n)$ of $2^{\mathbb{Q}^n}$, a standard Borel sp
 and $A\cong B$ if and only if $\varphi(A)=B$ for some $\varphi\in GL_n(\mathbb{Q})$;
 so the isomorphism relation ${\cong_n}$ on $S(\mathbb{Q}^n)$ is a countable Borel
 equivalence relation, the orbit equivalence relation of the action of
-$GL_n(\mathbb{Q})$ \cite[Section~1]{Thomas2003JAMS}. The groups of rank exactly $n$
-form a Borel subset $R(\mathbb{Q}^n)$ \cite[Notation~1.4]{Thomas2003JAMS}.
+$GL_n(\mathbb{Q})$. The groups of rank exactly $n$
+form a Borel subset $R(\mathbb{Q}^n)$.
 \end{definition}
 
-\begin{theorem}[Thomas]\label{thm:thomas-rank}
+\begin{theorem}[Complexity and rank]\label{thm:thomas-rank}
 \uses{def:tfa-finite-rank, thm:baer-rank-one, def:e-infinity, thm:djk}
-For every $n\geq1$, ${\cong_n}<_B{\cong_{n+1}}$
-\cite[Theorem~1.3]{Thomas2003JAMS}, \cite[Theorem~6.14]{Kechris2024}. In fact,
+\source{\cite[Theorem~1.3]{Thomas2003JAMS}; \cite[Theorem~6.14]{Kechris2024};
+  \cite[Theorem~1.2]{Thomas2003JAMS}; \cite[Section~1]{Thomas2003JAMS};
+  \cite[Conjecture~3]{Kechris2000Rank2}; \cite[Section~13.4]{Gao2009};
+  \cite[Section~1]{HjorthThomas2006}}
+For every $n\geq1$, ${\cong_n}<_B{\cong_{n+1}}$. In fact,
 let ${\cong^*_{n+1}}$ be the restriction of ${\cong_{n+1}}$ to the \emph{rigid}
 groups, whose only automorphisms are $a\mapsto a$ and $a\mapsto-a$; then
-${\cong^*_{n+1}}$ is not Borel reducible to ${\cong_n}$
-\cite[Theorem~1.2]{Thomas2003JAMS}. In particular no ${\cong_n}$ is a universal
-countable Borel equivalence relation, against a conjecture of Hjorth and
-Kechris that ${\cong_n}\sim_BE_\infty$ for $n\geq2$
-\cite[Section~1]{Thomas2003JAMS}, \cite[Conjecture~3]{Kechris2000Rank2}. The proof uses Zimmer's superrigidity theory
-\cite[Section~13.4]{Gao2009}, and makes essential use of earlier work of Adams
-and Kechris \cite[Section~1]{HjorthThomas2006}.
+${\cong^*_{n+1}}$ is not Borel reducible to ${\cong_n}$. In particular no ${\cong_n}$ is a universal
+countable Borel equivalence relation. The proof uses Zimmer's superrigidity theory.
 \end{theorem}
 
 \begin{remark}\label{rem:tfa-history}
 \uses{thm:thomas-rank, def:hyperfinite, thm:djk}
-Thomas recounts the earlier results \cite[Section~1]{Thomas2003JAMS}. Hjorth
-proved $E_0<_B{\cong_n}$ for $n\geq2$, so that ${\cong_n}$ is not hyperfinite
-(Theorem~\ref{thm:djk}), and ${\cong_1}<_B{\cong_2}$: he showed that ${\cong_2}$ is
-not hyperfinite \cite[Section~5]{Hjorth1999}, \cite[Theorem~4]{Kechris2000Rank2};
-see also \cite[Section~6.5]{Kechris2024} and \cite[Section~1]{HjorthThomas2006}. A
+\source{\cite[Section~1]{Thomas2003JAMS}; \cite[Section~5]{Hjorth1999};
+  \cite[Theorem~4]{Kechris2000Rank2}; see also \cite[Section~6.5]{Kechris2024};
+  see also \cite[Section~1]{HjorthThomas2006};
+  \cite[Section~4 and Corollary~4.10]{Hjorth1999}; \cite[Theorem~5]{Kechris2000Rank2};
+  \cite[Theorem~6.3]{Hjorth1999}; \cite[Section~1]{Kechris2000Rank2}}
+For $n\geq2$, $E_0<_B{\cong_n}$, so that ${\cong_n}$ is not hyperfinite
+(Theorem~\ref{thm:djk}); in particular ${\cong_1}<_B{\cong_2}$. A
 countable Borel equivalence relation is \emph{treeable} if it is the
-connectedness relation of an acyclic Borel graph. Hjorth proved that ${\cong_n}$
-is not treeable for $n\geq3$, writing the proof for $n=3$
-\cite[Section~4 and Corollary~4.10]{Hjorth1999}, \cite[Theorem~4]{Kechris2000Rank2},
-and Kechris that ${\cong_2}$ is not treeable \cite[Theorem~5]{Kechris2000Rank2}.
-Adams and Kechris proved that the restrictions ${\cong^*_n}$ to the rigid groups
-form a strictly increasing sequence under $\leq_B$ \cite[Theorem~6.3]{Hjorth1999},
-\cite[Section~1]{Kechris2000Rank2}.
+connectedness relation of an acyclic Borel graph. For $n\geq2$, ${\cong_n}$
+is not treeable.
+The restrictions ${\cong^*_n}$ to the rigid groups
+form a strictly increasing sequence under $\leq_B$.
 \end{remark}
 
-\begin{theorem}[Hjorth--Thomas, Thomas]\label{thm:local-tfa}
+\begin{theorem}[Local torsion-free abelian groups]\label{thm:local-tfa}
 \uses{def:tfa-finite-rank, def:e0}
+\source{\cite[Theorem~1.1]{HjorthThomas2006}; \cite[Corollary~1.2]{HjorthThomas2006};
+  \cite[Section~1]{HjorthThomas2006}; \cite[Theorem~1.1]{Thomas2011}}
 An abelian group is \emph{$p$-local}, for a prime $p$, if it is $q$-divisible for
 every prime $q\neq p$, and \emph{$S$-local}, for a set $S$ of primes, if it is
 $q$-divisible for every prime $q\notin S$. Write ${\cong^p_n}$ for isomorphism of
 $p$-local subgroups of $\mathbb{Q}^n$ of rank $n$.
 \begin{enumerate}
 \item If $p\neq q$ are primes, ${\cong^p_2}$ and ${\cong^q_2}$ are incomparable
-  under $\leq_B$ \cite[Theorem~1.1]{HjorthThomas2006}, and
+  under $\leq_B$, and
   $E_0<_B{\cong^p_2}<_B{\cong_2}$, where ${\cong_2}$ is isomorphism on
-  $R(\mathbb{Q}^2)$ \cite[Corollary~1.2]{HjorthThomas2006}. For $n\geq3$ the
-  incomparability of ${\cong^p_n}$ and ${\cong^q_n}$ is due to Thomas
-  \cite[Section~1]{HjorthThomas2006}.
+  $R(\mathbb{Q}^2)$. For $n\geq3$,
+  ${\cong^p_n}$ and ${\cong^q_n}$ are incomparable as well.
 \item For $n\geq2$ and sets $S,T$ of primes, isomorphism of $S$-local
   torsion-free abelian groups of rank $n$ is Borel reducible to isomorphism of
-  $T$-local torsion-free abelian groups of rank $n$ if and only if $S\subseteq T$
-  \cite[Theorem~1.1]{Thomas2011}.
+  $T$-local torsion-free abelian groups of rank $n$ if and only if $S\subseteq T$.
 \end{enumerate}
 \end{theorem}
 
-\begin{theorem}[Hjorth]\label{thm:hjorth-tfa-tower}
+\begin{theorem}[Torsion-free abelian groups and the Friedman--Stanley tower]\label{thm:hjorth-tfa-tower}
 \uses{def:iterated-jumps, thm:jump-increases, def:tfa-finite-rank}
+\source{\cite[Section~4]{Hjorth2002}; \cite[Section~13.4]{Gao2009}}
 Let ${\cong_{\mathrm{TFA}}}$ be isomorphism of countable torsion-free abelian
 groups. Isomorphism of torsion-free abelian groups of rank at most $n$ is Borel
 reducible to ${=^+}$ for every $n$, while every relation ${=^{k+}}$, $k<\omega$,
-of the Friedman--Stanley tower is Borel reducible to ${\cong_{\mathrm{TFA}}}$
-\cite[Section~4]{Hjorth2002}, \cite[Section~13.4]{Gao2009}. Since
+of the Friedman--Stanley tower is Borel reducible to ${\cong_{\mathrm{TFA}}}$. Since
 ${=^{k+}}<_B{=^{(k+1)+}}$ (Theorem~\ref{thm:jump-increases}),
-${\cong_{\mathrm{TFA}}}$ is not Borel reducible to any of them, and Hjorth adds
-that the same holds for all countable ordinals \cite[Section~4]{Hjorth2002}.
+${\cong_{\mathrm{TFA}}}$ is not Borel reducible to any of them, and the same
+holds for all countable ordinals.
 \end{theorem}
 
-\begin{theorem}[Paolini--Shelah]\label{thm:paolini-shelah}
+\begin{theorem}[Borel completeness of torsion-free abelian groups]\label{thm:paolini-shelah}
 \uses{def:borel-complete, thm:complete-analytic, thm:hjorth-tfa-tower}
+\source{\cite[Main Theorem]{PaoliniShelah2024}}
 The class of countable torsion-free abelian groups is Borel complete; in fact
 there is a continuous map $B$ from the countable graphs with domain $\mathbb{N}$ to
 the torsion-free abelian groups with domain $\mathbb{N}$ such that $H_1\cong H_2$
-if and only if $B(H_1)\cong B(H_2)$ \cite[Main Theorem]{PaoliniShelah2024}.
+if and only if $B(H_1)\cong B(H_2)$.
 Hence the class of countable abelian groups, which contains it, is Borel
 complete as well, and isomorphism of countable torsion-free abelian groups is a
 complete analytic set, in particular not Borel
@@ -145,14 +145,41 @@ complete analytic set, in particular not Borel
 
 \begin{remark}\label{rem:paolini-shelah-history}
 \uses{thm:paolini-shelah}
-Paolini and Shelah solved a problem open since the work of Friedman and Stanley
-in 1989 \cite[abstract]{PaoliniShelah2024}; Gao records as open whether the
-countable abelian groups, and whether the countable torsion-free abelian groups
-of infinite rank, form Borel complete classes \cite[Section~13.4]{Gao2009}.
-Earlier, Downey and Montalb\'an had shown that the set of pairs of isomorphic
-countable torsion-free abelian groups is $\Sigma^1_1$ complete
-\cite[Theorem~1.1]{DowneyMontalban2008}, a necessary condition for Borel
-completeness \cite[Section~1]{PaoliniShelah2024}. Paolini and Shelah report that
-Laskowski and Ulrich found another proof of their Main Theorem
-\cite[Section~1]{PaoliniShelah2024}.
+\source{\cite[abstract]{PaoliniShelah2024}; \cite[Section~13.4]{Gao2009};
+  \cite[Theorem~1.1]{DowneyMontalban2008}; \cite[Section~1]{PaoliniShelah2024}}
+That the set of pairs of isomorphic
+countable torsion-free abelian groups is $\Sigma^1_1$ complete is a necessary condition for Borel
+completeness. It can also be proved without Theorem~\ref{thm:paolini-shelah}.
 \end{remark}
+
+\history
+
+Pr\"ufer studied the countable abelian groups in which the orders of the elements are powers of one prime in 1923
+\cite{Pruefer1923}. Ulm classified the countable torsion groups in 1933 by a theory of elementary divisors for infinite
+matrices \cite{Ulm1933}, and Zippin gave a proof within group theory two years later \cite{Zippin1935}. For
+torsion-free groups, Baer introduced the types of elements in 1937, which classify the groups of rank one
+\cite{Baer1937}. Kurosh and Mal'cev described the groups of finite rank by matrices of
+$p$-adic numbers, in papers of 1937 and 1938 \cite{Kurosch1937}, \cite{Malcev1938}.
+
+The study of these groups by Borel reducibility started from Friedman and Stanley, who introduced it for classes of countable structures in 1989
+\cite{FriedmanStanley1989}. Hjorth and Kechris conjectured that ${\cong_n}\sim_BE_\infty$ for $n\geq2$ \cite[Conjecture~3]{Kechris2000Rank2}. Hjorth proved that
+${\cong_2}$ is not hyperfinite, so that it lies strictly above ${\cong_1}$ \cite[Section~5]{Hjorth1999}, and that ${\cong_n}$ is not treeable for
+$n\geq3$, with the proof written for $n=3$ \cite[Section~4 and Corollary~4.10]{Hjorth1999}; both results are also
+recorded by Kechris, who proved that ${\cong_2}$ is not treeable \cite[Theorems~4 and~5]{Kechris2000Rank2}. Adams and
+Kechris showed that the relations ${\cong^*_n}$ on the rigid groups increase strictly with $n$ \cite{AdamsKechris2000}, see also
+\cite[Theorem~6.3]{Hjorth1999}. With this work and Zimmer's superrigidity theory, Thomas proved Theorem~\ref{thm:thomas-rank} in
+2003 and so refuted the conjecture \cite[Theorems~1.2 and~1.3]{Thomas2003JAMS}; Section~1 of that paper recounts the
+earlier results.
+
+Part~(1) of Theorem~\ref{thm:local-tfa} is due to Hjorth and Thomas for rank two; for higher ranks it is an earlier result of
+Thomas, as they recall \cite[Section~1]{HjorthThomas2006}. Part~(2) was proved by Thomas in 2011 \cite{Thomas2011}.
+
+For groups of arbitrary rank, Hjorth proved Theorem~\ref{thm:hjorth-tfa-tower} in 2002 \cite{Hjorth2002}. Downey and Montalb\'an
+showed in 2008 that isomorphism of torsion-free abelian groups is a complete analytic set \cite[Theorem~1.1]{DowneyMontalban2008}.
+Gao's book of 2009 still lists as open whether the countable abelian groups, and the torsion-free ones of
+infinite rank, are Borel complete \cite[Section~13.4]{Gao2009}. Paolini and Shelah answered both questions affirmatively in 2024
+\cite{PaoliniShelah2024}; by their account the problem had been open since the paper of Friedman and Stanley,
+and Laskowski and Ulrich found another proof \cite[Section~1]{PaoliniShelah2024}.
+
+The text follows the book of Gao \cite{Gao2009}, and for the groups of finite rank also the paper of Thomas
+\cite{Thomas2003JAMS} and the book of Kechris \cite[Section~6.5]{Kechris2024}.

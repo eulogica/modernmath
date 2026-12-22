@@ -15,28 +15,6 @@ $K_\sigma$ ({prf:ref}`prop-ellp-compact-realisation`). Distances to finite
 sequences of rationals reduce $E_{\ell^p}$ continuously to $E_{\ell^\infty}$, and
 the reduction is strict ({prf:ref}`prop-ellp-below-ell-infinity`).
 
-The arguments come from several sources. Dougherty and Hjorth restrict a
-hypothetical reduction to the dyadic grid $\mathbb{X}$ of
-{prf:ref}`prop-ellp-compact-realisation` in the proof of
-Theorem 2.2 of {cite}`DoughertyHjorth1999`, and Kanovei reduces $E_{\ell^p}$ to its
-restriction to $\mathbb{X}$ (Definition 5.4 and Lemma 5.5 of {cite}`KanoveiVaria2006`).
-Oliver had used translated clipping functions and rounding to the nearest dyadic
-rational in reducing $E_{c_0}$ to the equivalence relation of the density ideal
-(Claim 1.7 and Definitions 1.8 and 1.9 of {cite}`Oliver2006`). Mátrai proves, with the
-functions $h_j$ of {prf:ref}`lem-clipping-increments`, that $E_{\ell^p}$ and its
-restriction to $[0,1]^{\mathbb{N}}$ are Borel bireducible
-(Lemma 3 of {cite}`Matrai2009`); his proof bounds their increments from below only for
-differences at most $1$, while the reduction also needs the bound for larger
-differences, which the lemma gives. Ding observes that, for a compact metric space
-$K$, the relation $\sum_nd(x_n,y_n)^p<\infty$ on $K^{\mathbb{N}}$ does not change,
-up to Borel bireducibility, when $K$ is replaced coordinate by coordinate by finite
-sets $F_0\subseteq F_1\subseteq\cdots$ with dense union
-(Remark 3.3 of {cite}`Ding2011`); this is the passage from the cube to the grid. The
-continuous reduction of $E_{\ell^p}$ to $E_{\ell^\infty}$ is Gao's
-(Lemma 5.2 of {cite}`Gao2006`), who notes that Casevitz knew the case $p=1$, and its
-strictness follows from the theorem of Dougherty and Hjorth
-({prf:ref}`thm-dougherty-hjorth`).
-
 :::{prf:lemma} Increments of clipping functions
 :label: lem-clipping-increments
 
@@ -75,11 +53,10 @@ compact subset of $[0,1]^{\mathbb{N}}$, and write $E\restriction Y$ for the
 restriction of an equivalence relation $E$ to $Y\times Y$.
 
 1. $E_{\ell^p}$ and $E_{\ell^p}\restriction[0,1]^{\mathbb{N}}$ are Borel
-   bireducible (Lemma 3 of {cite}`Matrai2009`), and in fact
+   bireducible, and in fact
    $E_{\ell^p}\leq_cE_{\ell^p}\restriction[0,1]^{\mathbb{N}}\leq_cE_{\ell^p}$.
 2. $E_{\ell^p}\restriction[0,1]^{\mathbb{N}}$ and
-   $E_{\ell^p}\restriction\mathbb{X}$ are Borel bireducible
-   (Remark 3.3 of {cite}`Ding2011`), hence so are $E_{\ell^p}$ and
+   $E_{\ell^p}\restriction\mathbb{X}$ are Borel bireducible, hence so are $E_{\ell^p}$ and
    $E_{\ell^p}\restriction\mathbb{X}$; but neither $E_{\ell^p}$ nor
    $E_{\ell^p}\restriction[0,1]^{\mathbb{N}}$ is continuously reducible to
    $E_{\ell^p}\restriction\mathbb{X}$.
@@ -134,18 +111,17 @@ hence compact. By {prf:ref}`prop-ellp-not-ksigma`, $E_{\ell^p}$ is not
 $K_\sigma$.
 :::
 
-:::{prf:proposition} Gao
+:::{prf:proposition} Reduction to $E_{\ell^\infty}$
 :label: prop-ellp-below-ell-infinity
 
 For $1\leq p<\infty$, $E_{\ell^p}\leq_BE_{\ell^\infty}$ by a continuous
-reduction (Lemma 5.2 of {cite}`Gao2006`), and $E_{\ell^p}<_BE_{\ell^\infty}$. Gao notes
-that Casevitz knew the case $p=1$ (p. 80 of {cite}`Gao2006`).
+reduction, and $E_{\ell^p}<_BE_{\ell^\infty}$.
 :::
 
 :::{prf:proof}
 Enumerate the pairs $(m,a)$ with $m\geq1$ and $a\in\mathbb{Q}^m$, write
 $x_{<m}=(x_0,\dots,x_{m-1})$, and let $F(x)_{m,a}=\|x_{<m}-a\|_p$ for
-$x\in\mathbb{R}^{\mathbb{N}}$, as in the proof of Lemma 5.2 of {cite}`Gao2006`. Each
+$x\in\mathbb{R}^{\mathbb{N}}$. Each
 coordinate of $F(x)$ depends continuously on finitely many coordinates of $x$,
 so $F$ is continuous. By the reverse triangle inequality,
 $|F(x)_{m,a}-F(y)_{m,a}|\leq\|x_{<m}-y_{<m}\|_p$; as $a$ tends to $x_{<m}$ in
@@ -162,3 +138,31 @@ to $E_{\ell^p}$, then composing $G$ with the reduction of $E_{\ell^{p+1}}$ to
 $E_{\ell^\infty}$ just constructed would reduce $E_{\ell^{p+1}}$ to
 $E_{\ell^p}$, contrary to {prf:ref}`thm-dougherty-hjorth`.
 :::
+
+% history
+
+The equivalence relations $E_{\ell^p}$ were compared by Dougherty and Hjorth in 1999
+{cite:p}`DoughertyHjorth1999`. To show that $E_{\ell^q}$ is not Borel reducible to $E_{\ell^p}$
+for $p<q$, they restrict a hypothetical reduction to the dyadic grid $\mathbb{X}$ of
+{prf:ref}`prop-ellp-compact-realisation` (Theorem 2.2 of {cite}`DoughertyHjorth1999`). A
+reduction of $E_{\ell^p}$ itself to its restriction to $\mathbb{X}$ is in Kanovei's notes of
+2006 (Definition 5.4 and Lemma 5.5 of {cite}`KanoveiVaria2006`), which are a preprint. In the
+same year Oliver reduced $E_{c_0}$ to the equivalence relation of the density ideal by
+translated clipping functions and by rounding to the nearest dyadic rational (Claim 1.7 and
+Definitions 1.8 and 1.9 of {cite}`Oliver2006`).
+
+Mátrai studied in 2009 the relations on $[0,1]^{\mathbb{N}}$ given by the convergence of
+$\sum_nf(|x_n-y_n|)$ for a function $f$, and used the functions $h_j$ of
+{prf:ref}`lem-clipping-increments` to show that $E_{\ell^p}$ and its restriction to
+$[0,1]^{\mathbb{N}}$ are Borel bireducible (Lemma 3 of {cite}`Matrai2009`). That proof bounds
+the increments from below only for differences at most $1$; the reduction also needs the bound
+for larger differences, which the lemma gives. The passage from the cube to the grid is a case
+of a remark of Ding from 2011: for a compact metric space $K$, the relation
+$\sum_nd(x_n,y_n)^p<\infty$ on $K^{\mathbb{N}}$ does not change, up to Borel bireducibility,
+when $K$ is replaced coordinate by coordinate by finite sets $F_0\subseteq F_1\subseteq\cdots$
+with dense union (Remark 3.3 of {cite}`Ding2011`).
+
+The continuous reduction of $E_{\ell^p}$ to $E_{\ell^\infty}$ is in Gao's survey of 2006 (Lemma
+5.2 of {cite}`Gao2006`), which notes that Casevitz knew the case $p=1$ (p. 80 of
+{cite}`Gao2006`). That it is strict follows from the theorem of Dougherty and Hjorth
+({prf:ref}`thm-dougherty-hjorth`).

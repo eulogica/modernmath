@@ -9,8 +9,8 @@ vector spaces need not be Hausdorff, and the scalar field $\mathbb{F}$ is $\math
 $\mathbb{C}$.
 
 This entry contains bounded sets and bounded linear maps
-(Definition~\ref{def:von-neumann-bounded}), with the comparison of the definitions in the
-literature (Lemma~\ref{lem:bounded-scalars}); their stability under the usual operations
+(Definition~\ref{def:von-neumann-bounded}), with two equivalent forms of the definition
+(Lemma~\ref{lem:bounded-scalars}); their stability under the usual operations
 (Propositions~\ref{prop:tvs-bounded-sets} and~\ref{prop:bounded-closure}) and the sequential
 criterion (Proposition~\ref{prop:tvs-bounded-sequences}); bounded sets in spaces defined by
 seminorms (Proposition~\ref{prop:bounded-seminorms}) and Kolmogorov's normability
@@ -20,22 +20,24 @@ bounded sets and quasi-complete spaces (Definition~\ref{def:quasi-complete} and
 Propositions~\ref{prop:quasi-complete} and~\ref{prop:tvs-totally-bounded-sets}), in which
 closures of totally bounded sets and closed convex hulls of compact sets are compact
 (Theorem~\ref{thm:quasi-complete-compact} and
-Corollary~\ref{cor:closed-convex-hull-compact}). Its statements are formalised in Mathlib,
-in the files named in the formalisation note at the end of the entry.
+Corollary~\ref{cor:closed-convex-hull-compact}).
 
 \begin{definition}[Bounded sets and bounded linear maps]\label{def:von-neumann-bounded}
 \uses{def:topological-vector-space, def:balanced-absorbent}
+\source{\cite[Section~1.6]{Rudin1991};
+  \cite[Definition~2.6 and Proposition~2.7(a)]{Osborne2014}; \cite[Section~1.31]{Rudin1991}}
 A subset $B$ of a topological vector space $E$ over $\mathbb{F}$ is \emph{bounded}, or
 \emph{von Neumann bounded}, if every neighbourhood of $0$ absorbs $B$, that is, if for
 every neighbourhood $V$ of $0$ there is $r>0$ with $B\subseteq cV$ for every
-$c\in\mathbb{F}$ with $|c|\geq r$ \cite[Section~1.6]{Rudin1991},
-\cite[Definition~2.6 and Proposition~2.7(a)]{Osborne2014}. A linear map $T\colon E\to G$
+$c\in\mathbb{F}$ with $|c|\geq r$. A linear map $T\colon E\to G$
 between topological vector spaces is \emph{bounded} if $T(B)$ is bounded for every bounded
-set $B\subseteq E$ \cite[Section~1.31]{Rudin1991}.
+set $B\subseteq E$.
 \end{definition}
 
 \begin{lemma}[Bounded sets and scalars]\label{lem:bounded-scalars}
 \uses{def:von-neumann-bounded, prop:balanced-neighbourhoods}
+\source{\cite[Section~1.6]{Rudin1991}; \cite[Definition~2.6]{Osborne2014};
+  \cite[Proposition~2.7(a)]{Osborne2014}}
 Let $B$ be a subset of a topological vector space $E$ over $\mathbb{F}$. The following are
 equivalent:
 \begin{enumerate}
@@ -44,22 +46,20 @@ equivalent:
   $t>s$;
 \item for every neighbourhood $V$ of $0$ there is $c\in\mathbb{F}$ with $B\subseteq cV$.
 \end{enumerate}
-Rudin defines bounded sets by (2) \cite[Section~1.6]{Rudin1991}, and Osborne by (3)
-\cite[Definition~2.6]{Osborne2014}, proving that (3) implies (1)
-\cite[Proposition~2.7(a)]{Osborne2014}.
 \end{lemma}
 
 \begin{proof}
 \uses{prop:balanced-neighbourhoods}
+\source{\cite[proof of Proposition~2.7(a)]{Osborne2014}}
 (1) implies (2) and (2) implies (3) are clear. Assume (3) and let $V$ be a neighbourhood of
 $0$. By Proposition~\ref{prop:balanced-neighbourhoods} there is a balanced neighbourhood
 $W\subseteq V$ of $0$, and by (3) there is $c_0$ with $B\subseteq c_0W$. Let $r=\max(|c_0|,1)$
-and $|c|\geq r$. Then $|c_0/c|\leq1$, so $c_0W=c(c_0/c)W\subseteq cW\subseteq cV$
-\cite[proof of Proposition~2.7(a)]{Osborne2014}.
+and $|c|\geq r$. Then $|c_0/c|\leq1$, so $c_0W=c(c_0/c)W\subseteq cW\subseteq cV$.
 \end{proof}
 
 \begin{proposition}[Operations on bounded sets]\label{prop:tvs-bounded-sets}
 \uses{def:von-neumann-bounded, lem:bounded-scalars, prop:balanced-sets}
+\source{\cite[Proposition~2.7(c) and~(d) and Proposition~2.18]{Osborne2014}}
 Let $E$ and $G$ be topological vector spaces over $\mathbb{F}$.
 \begin{enumerate}
 \item Subsets of bounded sets, finite unions of bounded sets and finite sets are bounded.
@@ -68,11 +68,11 @@ Let $E$ and $G$ be topological vector spaces over $\mathbb{F}$.
 \item If $T\colon E\to G$ is linear and continuous and $B\subseteq E$ is bounded, then
   $T(B)$ is bounded; in particular $cB$ is bounded for every $c\in\mathbb{F}$.
 \end{enumerate}
-\cite[Proposition~2.7(c) and~(d) and Proposition~2.18]{Osborne2014}.
 \end{proposition}
 
 \begin{proof}
 \uses{lem:bounded-scalars, prop:balanced-sets, prop:balanced-neighbourhoods}
+\source{\cite[proofs of Propositions~2.7 and~2.18]{Osborne2014}}
 (1) Subsets are clear. If $A\subseteq cV$ for $|c|\geq r$ and $B\subseteq cV$ for $|c|\geq s$,
 then $A\cup B\subseteq cV$ for $|c|\geq\max(r,s)$. A point $x$ is absorbed by every
 neighbourhood of $0$ by Proposition~\ref{prop:balanced-sets}(4), so finite sets are
@@ -85,27 +85,28 @@ $0$, and choose an open balanced neighbourhood $W\subseteq V$ of $0$
 since $W$ is absorbent, and increase with $n$, since $W$ is balanced; so $K\subseteq NW$ for
 some $N$, and (3) of Lemma~\ref{lem:bounded-scalars} holds. (4) If $V$ is a neighbourhood
 of $0$ in $G$, then $T^{-1}(V)$ is a neighbourhood of $0$ in $E$, and $B\subseteq
-cT^{-1}(V)$ gives $T(B)\subseteq cV$ \cite[proofs of Propositions~2.7
-and~2.18]{Osborne2014}.
+cT^{-1}(V)$ gives $T(B)\subseteq cV$.
 \end{proof}
 
 \begin{proposition}[Closures of bounded sets]\label{prop:bounded-closure}
 \uses{def:von-neumann-bounded, lem:bounded-scalars, prop:balanced-neighbourhoods}
-The closure of a bounded subset of a topological vector space over $\mathbb{F}$ is bounded
-\cite[Proposition~2.7(b)]{Osborne2014}.
+\source{\cite[Proposition~2.7(b)]{Osborne2014}}
+The closure of a bounded subset of a topological vector space over $\mathbb{F}$ is bounded.
 \end{proposition}
 
 \begin{proof}
 \uses{lem:bounded-scalars, prop:balanced-neighbourhoods}
+\source{\cite[proof of Proposition~2.7(b)]{Osborne2014}}
 Let $B$ be bounded and $V$ a neighbourhood of $0$. By
 Proposition~\ref{prop:balanced-neighbourhoods} there is a closed neighbourhood $W\subseteq
 V$ of $0$, and $B\subseteq cW$ for some $c\neq0$, by Lemma~\ref{lem:bounded-scalars}. Since
 $x\mapsto cx$ is a homeomorphism, $cW$ is closed, so the closure of $B$ lies in
-$cW\subseteq cV$ \cite[proof of Proposition~2.7(b)]{Osborne2014}.
+$cW\subseteq cV$.
 \end{proof}
 
 \begin{proposition}[Sequential criterion]\label{prop:tvs-bounded-sequences}
 \uses{def:von-neumann-bounded, lem:bounded-scalars, prop:balanced-neighbourhoods}
+\source{\cite[Proposition~2.7(e)]{Osborne2014}; \cite[Theorem~1.30]{Rudin1991}}
 For a subset $B$ of a topological vector space $E$ over $\mathbb{F}$ the following are
 equivalent:
 \begin{enumerate}
@@ -114,51 +115,52 @@ equivalent:
   $\mathbb{F}$ with $c_n\to0$;
 \item $n^{-1}x_n\to0$ for every sequence $(x_n)$ in $B$.
 \end{enumerate}
-\cite[Proposition~2.7(e)]{Osborne2014}, \cite[Theorem~1.30]{Rudin1991}.
 \end{proposition}
 
 \begin{proof}
 \uses{lem:bounded-scalars, prop:balanced-neighbourhoods}
+\source{\cite[proof of Theorem~1.30]{Rudin1991}}
 (1) implies (2): let $V$ be a balanced neighbourhood of $0$
 (Proposition~\ref{prop:balanced-neighbourhoods}), and $t>0$ with $B\subseteq tV$. If
 $|c_n|t\leq1$ for $n\geq N$, then $c_nx_n=(c_nt)(t^{-1}x_n)\in V$ for $n\geq N$. (2) implies
 (3) is clear. If $B$ is not bounded, by Lemma~\ref{lem:bounded-scalars} there is a
 neighbourhood $U$ of $0$ with $B\not\subseteq cU$ for every $c$; choose a balanced
 neighbourhood $V\subseteq U$ of $0$. Then $B\not\subseteq nV$, so there is $x_n\in B$ with
-$n^{-1}x_n\notin V$ for every $n$, and (3) fails \cite[proof of Theorem~1.30]{Rudin1991}.
+$n^{-1}x_n\notin V$ for every $n$, and (3) fails.
 \end{proof}
 
 \begin{proposition}[Bounded sets and seminorms]\label{prop:bounded-seminorms}
 \uses{def:von-neumann-bounded, def:seminorm-topology, prop:seminorm-topology, lem:bounded-scalars}
+\source{\cite[Theorem~1.37(b)]{Rudin1991}}
 Let $E$ be a topological vector space over $\mathbb{F}$ whose topology is defined by a
 family $(p_i)_{i\in I}$ of seminorms. A set $B\subseteq E$ is bounded if and only if
 $\sup_{x\in B}p_i(x)<\infty$ for every $i\in I$. In particular, a subset of a normed space
-is bounded if and only if it is bounded in norm. Rudin proves this for separating families
-\cite[Theorem~1.37(b)]{Rudin1991}.
+is bounded if and only if it is bounded in norm.
 \end{proposition}
 
 \begin{proof}
 \uses{prop:seminorm-topology, lem:bounded-scalars}
+\source{\cite[proof of Theorem~1.37(b)]{Rudin1991}}
 If $B$ is bounded and $i\in I$, then $B\subseteq cB_{p_i}(0,1)$ for some $c$, by
 Lemma~\ref{lem:bounded-scalars}, so $p_i<|c|$ on $B$. Conversely, let $p_i\leq M_i$ on $B$
 for every $i$, and let $V$ be a neighbourhood of $0$. By
 Proposition~\ref{prop:seminorm-topology}(1), $V$ contains some $B_{p_F}(0,r)$ with $F$
 finite. Let $M=\max_{i\in F}M_i$. If $|c|>M/r$, then $p_F(c^{-1}x)\leq M/|c|<r$ for $x\in B$, so
 $B\subseteq cB_{p_F}(0,r)\subseteq cV$. The topology of a normed space is defined by its
-norm (Proposition~\ref{prop:seminorm-topology}(6)) \cite[proof of
-Theorem~1.37(b)]{Rudin1991}.
+norm (Proposition~\ref{prop:seminorm-topology}(6)).
 \end{proof}
 
 \begin{theorem}[Kolmogorov's normability criterion]\label{thm:kolmogorov-normability}
 \uses{def:seminorm-topology, def:von-neumann-bounded, prop:bounded-seminorms, prop:minkowski-functionals, prop:minkowski-functional-continuity, prop:balanced-neighbourhoods, prop:balanced-hulls}
+\source{\cite[Theorem~1.39]{Rudin1991}}
 A topological vector space $E$ over $\mathbb{F}$ is normable, that is, its topology is
 defined by a single seminorm, if and only if $0$ has a convex bounded neighbourhood. In that
-case $E$ is Hausdorff if and only if this seminorm is a norm \cite[Theorem~1.39]{Rudin1991}.
-Rudin proves this for spaces whose points are closed, where the seminorm is a norm.
+case $E$ is Hausdorff if and only if this seminorm is a norm.
 \end{theorem}
 
 \begin{proof}
 \uses{prop:bounded-seminorms, prop:minkowski-functionals, prop:minkowski-functional-continuity, prop:balanced-neighbourhoods, prop:balanced-hulls, prop:seminorm-hausdorff}
+\source{\cite[proof of Theorem~1.39]{Rudin1991}}
 If the topology is defined by a seminorm $p$, then $B_p(0,1)$ is a convex neighbourhood of
 $0$, and it is bounded by Proposition~\ref{prop:bounded-seminorms}. Conversely, let $V$ be a
 convex bounded neighbourhood of $0$. It contains a balanced neighbourhood $W$ of $0$
@@ -172,11 +174,13 @@ neighbourhoods of $0$. Given a neighbourhood $N$ of $0$, the bounded set $U$ sat
 $U\subseteq tN$ for some real $t>0$, so $B_p(0,1/t)\subseteq t^{-1}U\subseteq N$. Hence the
 balls of $p$ form a base at $0$, and by translation the topology of $E$ is defined by $p$.
 By Proposition~\ref{prop:seminorm-hausdorff}, $E$ is then Hausdorff if and only if $p$ is
-a norm \cite[proof of Theorem~1.39]{Rudin1991}.
+a norm.
 \end{proof}
 
 \begin{proposition}[Continuity and boundedness of linear maps]\label{prop:bounded-continuity}
 \uses{def:von-neumann-bounded, prop:tvs-bounded-sets, prop:tvs-bounded-sequences, lem:bounded-scalars}
+\source{\cite[Proposition~2.18]{Osborne2014}; \cite[Theorem~1.18]{Rudin1991};
+  \cite[Theorem~1.32]{Rudin1991}}
 Let $T\colon E\to G$ be a linear map between topological vector spaces over $\mathbb{F}$.
 \begin{enumerate}
 \item If $T$ is continuous, it is bounded.
@@ -185,9 +189,6 @@ Let $T\colon E\to G$ be a linear map between topological vector spaces over $\ma
 \item If $E$ is first countable, for instance metrizable, and $T$ is bounded, then $T$ is
   continuous.
 \end{enumerate}
-Osborne proves (1) \cite[Proposition~2.18]{Osborne2014}; Rudin proves (2) for linear
-functionals \cite[Theorem~1.18]{Rudin1991} and (3) for metrizable spaces
-\cite[Theorem~1.32]{Rudin1991}.
 \end{proposition}
 
 \begin{proof}
@@ -209,19 +210,23 @@ Proposition~\ref{prop:tvs-bounded-sequences}, contradicting $T(y_n)\notin W$ for
 
 \begin{definition}[Totally bounded sets and quasi-complete spaces]\label{def:quasi-complete}
 \uses{def:topological-vector-space, def:von-neumann-bounded, def:cauchy-nets}
+\source{\cite[Definition~4.26]{Osborne2014};
+  \cite[Chapter~III, \S1, no.~6, Definition~6]{Bourbaki1987TVS}}
 Let $E$ be a topological vector space over $\mathbb{F}$. A set $A\subseteq E$ is
 \emph{totally bounded}, or \emph{precompact}, if for every neighbourhood $U$ of $0$ there is a
-finite set $F\subseteq A$ with $A\subseteq F+U$ \cite[Definition~4.26]{Osborne2014}. A net
+finite set $F\subseteq A$ with $A\subseteq F+U$. A net
 $(x_\lambda)$ in $E$ is \emph{Cauchy} if it is Cauchy in the additive group of $E$, that is,
 if for every neighbourhood $U$ of $0$ there is $\lambda_0$ with $x_\lambda-x_\mu\in U$ for all
 $\lambda,\mu\geq\lambda_0$. A set $A\subseteq E$ is \emph{complete} if every Cauchy net in $A$
 converges to a point of $A$, and $E$ is complete if $E$ is a complete subset of itself. The
-space $E$ is \emph{quasi-complete} if every closed bounded subset of $E$ is complete. Bourbaki defines
-quasi-complete locally convex spaces in this way \cite[Chapter~III, \S1, no.~6, Definition~6]{Bourbaki1987TVS}.
+space $E$ is \emph{quasi-complete} if every closed bounded subset of $E$ is complete.
 \end{definition}
 
 \begin{proposition}[Quasi-complete spaces]\label{prop:quasi-complete}
 \uses{def:quasi-complete, prop:bounded-closure, prop:locally-convex-bases, def:locally-convex-space}
+\source{\cite[Definition~4.23]{Osborne2014};
+  \cite[Chapter~III, \S1, no.~6]{Bourbaki1987TVS};
+  \cite[Chapter~III, \S1, no.~2, corollary to Proposition~2]{Bourbaki1987TVS}}
 Let $E$ be a topological vector space over $\mathbb{F}$.
 \begin{enumerate}
 \item If $E$ is complete, it is quasi-complete.
@@ -230,15 +235,11 @@ Let $E$ be a topological vector space over $\mathbb{F}$.
 \item If $E$ is locally convex, every Cauchy sequence in $E$ is bounded; so every Cauchy
   sequence in a quasi-complete locally convex space converges.
 \end{enumerate}
-Osborne defines quasi-completeness of Hausdorff locally convex spaces by (2)
-\cite[Definition~4.23]{Osborne2014}, and proves (1) and (3) for them in the remarks after
-it. Bourbaki observes (1) and the second half of (3) for locally convex spaces
-\cite[Chapter~III, \S1, no.~6]{Bourbaki1987TVS}, and proves the first half of (3)
-\cite[Chapter~III, \S1, no.~2, corollary to Proposition~2]{Bourbaki1987TVS}.
 \end{proposition}
 
 \begin{proof}
 \uses{prop:bounded-closure, prop:locally-convex-bases}
+\source{\cite[remarks after Definition~4.23]{Osborne2014}}
 (1) If $E$ is complete and $A$ is closed, a Cauchy net in $A$ converges in $E$, and its limit
 lies in $A$. (2) If $E$ is quasi-complete and the set $S$ of terms of a Cauchy net is
 bounded, its closure is closed and bounded (Proposition~\ref{prop:bounded-closure}), hence
@@ -248,12 +249,12 @@ and $U$ an absolutely convex neighbourhood of $0$
 (Proposition~\ref{prop:locally-convex-bases}). There is $N$ with $x_n-x_N\in U$ for $n\geq N$,
 and there is $c>0$ with $x_1,\dots,x_N\in cU$, since $U$ is absorbent. Then $x_n\in U+cU=
 (1+c)U$ for all $n$, by convexity, so $\{x_n\}$ is absorbed by $U$; hence by every
-neighbourhood of $0$, which contains such a $U$ \cite[remarks after
-Definition~4.23]{Osborne2014}.
+neighbourhood of $0$, which contains such a $U$.
 \end{proof}
 
 \begin{proposition}[Totally bounded sets]\label{prop:tvs-totally-bounded-sets}
 \uses{def:quasi-complete, def:locally-convex-space, def:von-neumann-bounded}
+\source{\cite[Theorem~4.28]{Osborne2014}}
 Let $E$ be a Hausdorff locally convex space over $\mathbb{F}$.
 \begin{enumerate}
 \item Compact subsets of $E$ are totally bounded, and the range of a Cauchy sequence is
@@ -263,11 +264,11 @@ Let $E$ be a Hausdorff locally convex space over $\mathbb{F}$.
   totally bounded.
 \item A complete totally bounded subset of $E$ is compact.
 \end{enumerate}
-\cite[Theorem~4.28]{Osborne2014}.
 \end{proposition}
 
 \begin{proof}
 \uses{prop:tvs-bounded-sets, prop:locally-convex-bases, prop:balanced-neighbourhoods, lem:bounded-scalars}
+\source{\cite[proof of Theorem~4.28 and Theorem~4.28(h)]{Osborne2014}}
 Let $U$ be a neighbourhood of $0$, and choose a balanced neighbourhood $W$ of $0$ with
 $W+W\subseteq U$ (Proposition~\ref{prop:balanced-neighbourhoods}). (1) If $K$ is compact,
 finitely many of the open sets $x+\operatorname{int}W$, $x\in K$, cover $K$. If $(x_n)$ is
@@ -284,43 +285,69 @@ finite sets. For convex hulls, choose $W$ moreover convex
 $\operatorname{conv}(F)+W$, so $\operatorname{conv}(A)\subseteq\operatorname{conv}(F)+W$. The
 set $\operatorname{conv}(F)$ is the image of a simplex under a continuous map, hence compact,
 so by (1) it lies in $F'+W$ for a finite set $F'\subseteq\operatorname{conv}(F)\subseteq
-\operatorname{conv}(A)$, and $\operatorname{conv}(A)\subseteq F'+U$. (4) is part (h) of
-Theorem~4.28 of \cite{Osborne2014}.
+\operatorname{conv}(A)$, and $\operatorname{conv}(A)\subseteq F'+U$. (4) is given here without proof.
 \end{proof}
 
 \begin{theorem}[Compactness in quasi-complete spaces]\label{thm:quasi-complete-compact}
 \uses{def:quasi-complete, prop:tvs-totally-bounded-sets}
+\source{\cite[Chapter~III, \S1, no.~6]{Bourbaki1987TVS};
+  \cite[proof of Corollary~4.29]{Osborne2014}}
 In a Hausdorff quasi-complete locally convex space over $\mathbb{F}$, the closure of a
-totally bounded set is compact \cite[Chapter~III, \S1, no.~6]{Bourbaki1987TVS}. Osborne gives the argument in the proof of
-Corollary~4.29 of \cite{Osborne2014}.
+totally bounded set is compact.
 \end{theorem}
 
 \begin{proof}
 \uses{prop:tvs-totally-bounded-sets}
+\source{\cite[proof of Corollary~4.29]{Osborne2014}}
 Let $A$ be totally bounded. Its closure is totally bounded and so bounded
 (Proposition~\ref{prop:tvs-totally-bounded-sets}(3) and~(2)); being closed and bounded, it is
 complete, and a complete totally bounded set is compact
-(Proposition~\ref{prop:tvs-totally-bounded-sets}(4)) \cite[proof of
-Corollary~4.29]{Osborne2014}.
+(Proposition~\ref{prop:tvs-totally-bounded-sets}(4)).
 \end{proof}
 
 \begin{corollary}[Closed convex hulls of compact sets]\label{cor:closed-convex-hull-compact}
 \uses{thm:quasi-complete-compact, prop:tvs-totally-bounded-sets}
+\source{\cite[Corollary~4.29]{Osborne2014}; \cite[Chapter~III, \S1, no.~6]{Bourbaki1987TVS}}
 In a Hausdorff quasi-complete locally convex space over $\mathbb{F}$, the closed convex hull
-of a compact set, that is, the closure of its convex hull, is compact
-\cite[Corollary~4.29]{Osborne2014}. Bourbaki proves that the closed absolutely convex hull of a
-totally bounded set, which contains its closed convex hull, is compact
-\cite[Chapter~III, \S1, no.~6]{Bourbaki1987TVS}.
+of a compact set, that is, the closure of its convex hull, is compact.
 \end{corollary}
 
 \begin{proof}
 \uses{thm:quasi-complete-compact, prop:tvs-totally-bounded-sets}
+\source{\cite[proof of Corollary~4.29]{Osborne2014}}
 A compact set is totally bounded, and so is its convex hull
 (Proposition~\ref{prop:tvs-totally-bounded-sets}(1) and~(3)); its closure is compact by
 Theorem~\ref{thm:quasi-complete-compact}. The closure of a convex set is convex, so it is the
-smallest closed convex set containing the compact set \cite[proof of
-Corollary~4.29]{Osborne2014}.
+smallest closed convex set containing the compact set.
 \end{proof}
+
+\history
+
+Kolmogorov defined the bounded subsets of a topological vector space in 1934, by the condition on
+sequences in Proposition~\ref{prop:tvs-bounded-sequences}(2), and proved
+Theorem~\ref{thm:kolmogorov-normability} by measuring vectors with the multiples of a bounded convex
+neighbourhood of the origin \cite{Kolmogorov1934}. Rudin remarks that this may well be the first
+theorem about locally convex spaces \cite[Appendix~B, notes to Chapter~1]{Rudin1991}. Wehausen proved
+in 1938 that continuous linear maps take bounded sets to bounded sets, and that the converse holds when
+the first space has a bounded open set \cite{Wehausen1938}. In the same year Hyers studied the
+spaces with a bounded open set, which are metrizable but need not be normable \cite{Hyers1938}. The
+locally convex spaces on which every bounded linear map into a locally convex space is continuous
+were described by Mackey in 1946 \cite{Mackey1946}, \cite[\S28, no.~2]{Koethe1969}.
+
+Totally bounded sets in topological vector spaces are in the paper of von Neumann of 1935, which calls
+a space topologically complete if the closure of every totally bounded set is compact
+\cite{vonNeumann1935Complete}. By Theorem~\ref{thm:quasi-complete-compact} the Hausdorff
+quasi-complete locally convex spaces have this property. That the closed convex hull of a compact set
+is compact was proved by Mazur in 1930 for Banach spaces \cite{Mazur1930}.
+
+The text follows the books of Rudin \cite{Rudin1991} and Osborne \cite{Osborne2014}, and
+for quasi-complete spaces also the treatise of Bourbaki \cite{Bourbaki1987TVS}. Rudin defines bounded
+sets by condition~(2) of Lemma~\ref{lem:bounded-scalars} and Osborne by condition~(3). For
+quasi-complete spaces Bourbaki takes the definition used here, and Osborne the condition of
+Proposition~\ref{prop:quasi-complete}(2). Bourbaki has
+Corollary~\ref{cor:closed-convex-hull-compact} in a stronger form, for the closed absolutely convex
+hull of a totally bounded set \cite[Chapter~III, \S1, no.~6]{Bourbaki1987TVS}. Rudin assumes that the
+points of the spaces are closed.
 
 % formalisation-note
 

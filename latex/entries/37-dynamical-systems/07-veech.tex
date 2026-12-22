@@ -3,8 +3,9 @@
 For locally compact groups the universal minimal flow is as large as it can
 be: the group acts on it freely.
 
-\begin{theorem}[Veech \cite{Veech1977}]\label{thm:veech}
+\begin{theorem}[Veech's theorem]\label{thm:veech}
 \uses{prop:greatest-ambit, cor:umf-in-ambit}
+\origin{\cite{Veech1977}}
 Every locally compact group $G$ acts freely on its greatest ambit $S(G)$:
 $gx\neq x$ for all $x\in S(G)$ and all $g\neq 1$. In particular, $G$ acts
 freely on $M(G)$.
@@ -12,16 +13,15 @@ freely on $M(G)$.
 
 \begin{remark}\label{rem:veech-history}
 \uses{thm:veech}
-Veech's theorem shows in particular that every locally compact group admits a
-free action on a nonempty compact space; for discrete groups this was proved earlier by
-Ellis. Pestov's paper \cite{Pestov1998} starts from the question of which
-other topological groups admit such actions.
+\source{\cite{Pestov1998}}
+Theorem~\ref{thm:veech} shows in particular that every locally compact group admits a
+free action on a nonempty compact space.
 \end{remark}
 
 \begin{corollary}\label{cor:lc-not-ea}
 \uses{thm:veech, prop:ea-trivial-umf}
-A nontrivial locally compact group is not extremely amenable
-\cite[Section~1(D)]{KPT2005}.
+\source{\cite[Section~1(D)]{KPT2005}}
+A nontrivial locally compact group is not extremely amenable.
 \end{corollary}
 
 \begin{proof}
@@ -30,9 +30,31 @@ If $M(G)$ is a single point and $G$ acts freely on it, then $G$ is trivial.
 
 \begin{remark}\label{rem:lc-metrizable}
 \uses{thm:veech}
-Kechris, Pestov and Todorcevic observed that a locally compact Polish group
-with metrizable universal minimal flow is compact \cite{KPT2005}; see also
-\cite{BYMT2017}. Compare Section~\ref{sec:metrizable}, where metrizable
+\source{\cite{KPT2005}; see also \cite{BYMT2017}}
+A locally compact Polish group with metrizable universal minimal flow is compact. Compare Section~\ref{sec:metrizable}, where metrizable
 universal minimal flows of Polish groups are described, and
 Section~\ref{sec:discrete} for discrete groups.
 \end{remark}
+
+\history
+
+Ellis proved in 1960 that a discrete group acts freely on its universal minimal flow
+\cite[Theorem~3]{Ellis1960}. For locally compact groups Granirer and Lau obtained in 1971 an effective
+minimal action on a compact space, one in which only the identity fixes every point
+\cite{GranirerLau1971}; this already excludes extreme amenability. Veech proved
+Theorem~\ref{thm:veech} in a survey of topological dynamics published in 1977
+\cite[Theorem~2.2.1]{Veech1977}.
+
+Several other proofs are known. Adams and Stuck treated second countable groups in 1993, in a paper on
+foliations \cite{AdamsStuck1993}, and Pym gave a shorter proof for all locally compact groups in 1999
+\cite{Pym1999}. Kechris, Pestov and Todorcevic give one more in the first appendix of their
+paper of 2005 \cite{KPT2005}. Their second appendix shows that the universal minimal flow of a locally
+compact group that is not compact is never metrizable, which is the statement of
+Remark~\ref{rem:lc-metrizable}. Metrizable universal minimal flows of Polish groups were
+described afterwards by Ben Yaacov, Melleray and Tsankov \cite{BYMT2017}.
+
+Little was known about free actions of groups that are not locally compact when Pestov took up the
+question. The paper, published in 1998, shows that some of these groups have no free action on a compact
+space because all their flows have fixed points \cite{Pestov1998}.
+Corollary~\ref{cor:lc-not-ea} is stated in this form by Kechris, Pestov and Todorcevic
+\cite[Section~1(D)]{KPT2005}.

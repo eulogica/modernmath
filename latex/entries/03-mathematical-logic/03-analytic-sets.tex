@@ -7,21 +7,21 @@ complements, and it is the main tool for showing that a set is Borel.
 
 \begin{definition}[Analytic and coanalytic sets]\label{def:analytic}
 \uses{def:polish-space, def:borel-sets}
+\source{\cite[Definition~14.1]{Kechris1995}; \cite[Exercise~14.6]{Kechris1995}}
 Let $X$ be a Polish space. A set $A\subseteq X$ is \emph{analytic} if there are
-a Polish space $Y$ and a continuous map $f\colon Y\to X$ with $f(Y)=A$
-\cite[Definition~14.1]{Kechris1995}. The class of analytic subsets of $X$ is
+a Polish space $Y$ and a continuous map $f\colon Y\to X$ with $f(Y)=A$. The class of analytic subsets of $X$ is
 denoted by $\boldsymbol{\Sigma}^1_1(X)$. A set is \emph{coanalytic} if its
 complement is analytic; these sets form the class
 $\boldsymbol{\Pi}^1_1(X)$, and
 $\boldsymbol{\Delta}^1_1(X)=\boldsymbol{\Sigma}^1_1(X)\cap\boldsymbol{\Pi}^1_1(X)$.
 In a standard Borel space $X$, the analytic sets are the images of standard
-Borel spaces under Borel maps into $X$ \cite[Exercise~14.6]{Kechris1995}.
+Borel spaces under Borel maps into $X$.
 \end{definition}
 
 \begin{proposition}\label{prop:analytic-projections}
 \uses{def:analytic}
-Let $X$ be a Polish space and $A\subseteq X$. The following are equivalent
-\cite[Exercise~14.3]{Kechris1995}.
+\source{\cite[Exercise~14.3]{Kechris1995}}
+Let $X$ be a Polish space and $A\subseteq X$. The following are equivalent.
 \begin{enumerate}
 \item $A$ is analytic.
 \item There are a Polish space $Y$ and a Borel set $B\subseteq X\times Y$ with
@@ -33,32 +33,34 @@ Let $X$ be a Polish space and $A\subseteq X$. The following are equivalent
 
 \begin{proposition}\label{prop:analytic-closure}
 \uses{def:analytic}
+\source{\cite[Proposition~14.4]{Kechris1995}; \cite[Section~14.A]{Kechris1995}}
 Let $X,Y$ be Polish spaces. Countable unions and countable intersections of
 analytic subsets of $X$ are analytic. If $f\colon X\to Y$ is Borel and
 $A\subseteq X$, $B\subseteq Y$ are analytic, then $f(A)$ and $f^{-1}(B)$ are
-analytic \cite[Proposition~14.4]{Kechris1995}. Every Borel set is analytic
-\cite[Section~14.A]{Kechris1995}.
+analytic. Every Borel set is analytic.
 \end{proposition}
 
-\begin{theorem}[Souslin]\label{thm:analytic-not-borel}
+\begin{theorem}[Analytic sets that are not Borel]\label{thm:analytic-not-borel}
 \uses{def:analytic, cor:uncountable-polish}
+\source{\cite[Theorem~14.2]{Kechris1995}}
 Let $X$ be an uncountable Polish space. Then there is an analytic subset of
-$X$ that is not Borel, that is, $\mathbf{B}(X)\subsetneq\boldsymbol{\Sigma}^1_1(X)$
-\cite[Theorem~14.2]{Kechris1995}.
+$X$ that is not Borel, that is, $\mathbf{B}(X)\subsetneq\boldsymbol{\Sigma}^1_1(X)$.
 \end{theorem}
 
 \begin{theorem}[Lusin separation theorem]\label{thm:lusin-separation}
 \uses{def:analytic, def:standard-borel}
+\source{\cite[Theorem~14.7]{Kechris1995}}
 Let $X$ be a standard Borel space and $A,B\subseteq X$ disjoint analytic sets.
 Then there is a Borel set $C\subseteq X$ separating $A$ from $B$, that is,
-$A\subseteq C$ and $C\cap B=\emptyset$ \cite[Theorem~14.7]{Kechris1995}.
+$A\subseteq C$ and $C\cap B=\emptyset$.
 \end{theorem}
 
-\begin{theorem}[Souslin]\label{thm:souslin}
+\begin{theorem}[Souslin's theorem]\label{thm:souslin}
 \uses{thm:lusin-separation, prop:analytic-closure}
+\source{\cite[Theorem~14.11]{Kechris1995}}
 Let $X$ be a standard Borel space. Then
 $\mathbf{B}(X)=\boldsymbol{\Delta}^1_1(X)$: a subset of $X$ is Borel if and
-only if it is both analytic and coanalytic \cite[Theorem~14.11]{Kechris1995}.
+only if it is both analytic and coanalytic.
 \end{theorem}
 
 \begin{proof}
@@ -70,10 +72,11 @@ $A\subseteq C$ and $C\cap(X\setminus A)=\emptyset$, so $A=C$.
 
 \begin{theorem}\label{thm:borel-graph}
 \uses{thm:souslin, prop:analytic-projections}
+\source{\cite[Theorem~14.12]{Kechris1995}}
 Let $X,Y$ be standard Borel spaces and $f\colon X\to Y$. The following are
 equivalent: $f$ is Borel; the graph of $f$ is Borel; the graph of $f$ is
 analytic. In particular, every Borel bijection between standard Borel spaces
-is a Borel isomorphism \cite[Theorem~14.12]{Kechris1995}.
+is a Borel isomorphism.
 \end{theorem}
 
 \begin{proof}
@@ -86,7 +89,35 @@ analytic, so $f^{-1}(A)$ is Borel by Theorem~\ref{thm:souslin}.
 
 \begin{theorem}[Perfect set theorem for analytic sets]\label{thm:perfect-set-analytic}
 \uses{def:analytic, thm:perfect-set-borel}
+\source{\cite[Exercise~14.13]{Kechris1995}}
 Let $X$ be a Polish space and $A\subseteq X$ an analytic set. Either $A$ is
-countable or $A$ contains a homeomorphic copy of $2^{\mathbb{N}}$. Kechris
-attributes the theorem to Souslin \cite[Exercise~14.13]{Kechris1995}.
+countable or $A$ contains a homeomorphic copy of $2^{\mathbb{N}}$.
 \end{theorem}
+
+\history
+
+Analytic sets were found through a mistake. In the memoir of 1905 on the functions that can be represented
+analytically, Lebesgue asserted that the projection of a Borel set of the plane is a Borel set of the line
+\cite{Lebesgue1905}. Souslin, then a student of Lusin in Moscow, saw that the proof was wrong. Souslin's note of
+1917 introduces the sets obtained from closed intervals by the operation now called the Souslin operation,
+shows that they include the projections of the Borel sets, and announces that some of them are not Borel
+(Theorem~\ref{thm:analytic-not-borel}) and that a set is Borel exactly when it and its complement are both
+of this kind (Theorem~\ref{thm:souslin}) \cite{Souslin1917}. It was the only publication of Souslin, who died of typhus
+in 1919, at the age of 25 \cite[Section~2.5]{Kanamori2012Cantor}.
+
+Lusin added in a companion note that these sets are Lebesgue measurable, and credited to Souslin the
+theorem that an uncountable one contains a perfect set (Theorem~\ref{thm:perfect-set-analytic})
+\cite{Lusin1917}. The first published proof of Theorem~\ref{thm:souslin} is in a joint paper of Lusin and
+Sierpi\'nski of 1918 \cite{LusinSierpinski1918}, and another followed in 1923
+\cite{LusinSierpinski1923}. Lusin's memoir of 1927 contains the separation theorem in the general form of
+Theorem~\ref{thm:lusin-separation}, and shows that Lebesgue's assertions on implicitly defined functions
+were true although their proof was not \cite{Lusin1927}. The use of separation to prove that a function
+with a Borel graph is Borel, as in Theorem~\ref{thm:borel-graph}, belongs to the same circle of ideas; see
+the historical remarks of Moschovakis \cite[Section~2I]{Moschovakis1980}.
+
+The sets were first called sets (A) or Souslin sets. The name analytic set was traced by Lusin to
+Lebesgue's memoir, where an example of a non-Borel set turned out to be analytic
+\cite[Section~2.5]{Kanamori2012Cantor}. Continuous images and closed projections as definitions, as in
+Definition~\ref{def:analytic} and Proposition~\ref{prop:analytic-projections}, are equivalent to the
+operation of Souslin. The text follows Section~14 of the book of Kechris \cite{Kechris1995}; in the
+notation of logic used there, the analytic sets are the class $\boldsymbol{\Sigma}^1_1$.

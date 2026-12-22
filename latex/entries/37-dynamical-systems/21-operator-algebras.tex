@@ -7,22 +7,16 @@ universal minimal flows reduce to classification invariants, because a large
 normal subgroup of approximately inner automorphisms is extremely amenable
 and can be divided out (Proposition~\ref{prop:ea-normal}). A \emph{Kirchberg
 algebra} is a non-zero separable, simple, nuclear, purely infinite C*-algebra
-(see Definition~\ref{def:nuclear} and Definition~\ref{def:purely-infinite}). The
-results in this section are taken from preprints of Lupini posted on
-Zenodo \cite{LupiniCuntz2026,LupiniStable2026,LupiniUnital2026}; they have
-not been refereed.
+(see Definition~\ref{def:nuclear} and Definition~\ref{def:purely-infinite}).
 
 \subsection{Unitary groups with the weak topology}\label{sec:pw-operator}
 
 The universal minimal flows of the unitary groups of injective von Neumann algebras,
 with the strong topology, and of separable nuclear C*-algebras, with the weak
 topology, are products of the unitary groups of their finite-dimensional summands.
-The results of this subsection are from a preprint of Lupini posted on Zenodo
-\cite{LupiniPointwise2026}, which has not been refereed.
 
-The decomposition of these unitary groups as a compact group times an extremely
-amenable group is due to Giordano and Pestov \cite[Corollary~3.6]{GiordanoPestov2002},
-with a fuller proof in \cite{GiordanoPestov2007}; the compact factor can be
+The unitary group of an injective von Neumann algebra is the product of a compact group
+and an extremely amenable group, and the compact factor can be
 identified explicitly. Let \(N\)
 be an injective von Neumann algebra and let
 \(\{z_i:i\in I_{\mathrm{fd}}(N)\}\) be the family of minimal central
@@ -32,7 +26,8 @@ projections for which \(z_iN\) is finite-dimensional. Write
 \mathcal C_N=\prod_{i\in I_{\mathrm{fd}}(N)}\mathrm U(n_i).
 \]
 
-\begin{theorem}[{\cite[Theorem~5.16]{LupiniPointwise2026}}]\label{thm:pw-injective-vn-umf}
+\begin{theorem}\label{thm:pw-injective-vn-umf}
+\origin{\cite[Theorem~5.16]{LupiniPointwise2026}}
 For the \(s(N,N_{\ast})\)-topology,
 \[
 M(\mathrm U(N)_{\mathrm s})\cong\mathcal C_N.
@@ -43,25 +38,25 @@ nonzero finite-dimensional factor summand.
 
 \begin{proof}
 \uses{prop:ea-normal}
+\source{\cite[Theorem~3.3]{GiordanoPestov2007}; \cite[Proposition~3.4]{GiordanoPestov2007};
+  \cite[Corollary~3.6]{GiordanoPestov2007}; \cite[Proposition~3.7]{GiordanoPestov2007}}
 Let \(z=\sum_{i\in I_{\mathrm{fd}}(N)}z_i\). The central decomposition
 \[
 N=zN\oplus(1-z)N
 \]
 gives a topological direct product decomposition of the strong-topological
 unitary group. The first factor is the compact group \(\mathcal C_N\).
-Giordano and Pestov's proof of \cite[Theorem~3.3]{GiordanoPestov2007} shows that the unitary
-group of the complementary summand is extremely amenable: the nonatomic
-finite type-I, finite continuous, and properly infinite injective parts are
-handled in their Proposition~3.4, Proposition~3.7, and Corollary~3.6,
-respectively. Proposition~\ref{prop:ea-normal} gives the formula.
+The unitary group of the complementary summand is extremely amenable. This is given here
+without proof; it is shown separately for the nonatomic finite type-I, the finite continuous,
+and the properly infinite injective parts. Proposition~\ref{prop:ea-normal} gives the formula.
 \end{proof}
 
 For example, if
 \[
 N=L^\infty(Y,\mu)\,\overline\otimes\,M_n(\mathbb C),
 \]
-then \(\mathrm U(N)_{\mathrm s}=L^0(Y,\mu;\mathrm U(n))\), where \(A_\mu\) is the set of atoms of \(\mu\),
-\cite[Lemma~3.2]{GiordanoPestov2007}, and Theorem~\ref{thm:pw-injective-vn-umf} recovers
+then \(\mathrm U(N)_{\mathrm s}=L^0(Y,\mu;\mathrm U(n))\), and Theorem~\ref{thm:pw-injective-vn-umf}
+recovers, for the set \(A_\mu\) of atoms of \(\mu\),
 \[
 M(\mathrm U(N)_{\mathrm s})\cong\mathrm U(n)^{A_\mu}.
 \]
@@ -72,7 +67,8 @@ level. For a unital \(C^*\)-algebra \(A\), let
 finite-dimensional irreducible representations, and choose a representative
 \(\pi:A\to\mathcal B(H_\pi)\) in each class.
 
-\begin{lemma}[{\cite[Lemma~5.17]{LupiniPointwise2026}}]\label{lem:pw-finite-dimensional-envelope-summands}
+\begin{lemma}\label{lem:pw-finite-dimensional-envelope-summands}
+\origin{\cite[Lemma~5.17]{LupiniPointwise2026}}
 Let \(A\) be a unital \(C^*\)-algebra. The finite-dimensional factor summands
 of its universal von Neumann envelope \(A^{**}\) are in canonical bijection
 with \(\widehat A_{\mathrm{fd}}\). If \(z_{\mathrm{fd}}\) is their central
@@ -91,6 +87,7 @@ where the last group has the product topology.
 \end{lemma}
 
 \begin{proof}
+\source{\cite[Lemma~3.1]{GiordanoPestov2007}}
 A finite-dimensional irreducible representation \(\pi\) has a normal
 surjective extension
 \(\widetilde\pi:A^{**}\to\mathcal B(H_\pi)\). Its kernel is a weak-star
@@ -109,12 +106,12 @@ finite-dimensional representation: in finite dimension weak-star density is
 norm density, so the image is the full matrix algebra. These two constructions
 are inverse. The first displayed decomposition follows by taking the central
 sum. The strong-topological unitary group of a von Neumann direct sum is the
-product of the strong-topological unitary groups of its summands
-\cite[Lemma~3.1]{GiordanoPestov2007}; on each finite-dimensional summand this is the usual
+product of the strong-topological unitary groups of its summands; on each finite-dimensional summand this is the usual
 compact topology.
 \end{proof}
 
-\begin{theorem}[{\cite[Theorem~5.18]{LupiniPointwise2026}}]\label{thm:pw-nuclear-weak-umf}
+\begin{theorem}\label{thm:pw-nuclear-weak-umf}
+\origin{\cite[Theorem~5.18]{LupiniPointwise2026}}
 Let \(A\) be a unital separable nuclear \(C^*\)-algebra. Equip
 \(\mathrm U(A)\) with the relative weak topology \(\sigma(A,A^*)\). Then
 \[
@@ -129,25 +126,28 @@ In particular, \(\mathrm U(A)_{\mathrm w}\) is extremely amenable when
 
 \begin{proof}
 \uses{lem:pw-finite-dimensional-envelope-summands, thm:pw-injective-vn-umf}
+\source{\cite[Theorem~3.8]{GiordanoPestov2007}; \cite[Fact~2.3]{BassoZucker2021}}
 The two-sided completion of \(\mathrm U(A)\) in the relative weak topology is
-\(\mathrm U(A^{**})\) with the \(s(A^{**},A^*)\)-topology; see the proof of
-\cite[Theorem~3.8]{GiordanoPestov2007}. Nuclearity makes \(A^{**}\) injective. Its
+\(\mathrm U(A^{**})\) with the \(s(A^{**},A^*)\)-topology. Nuclearity makes \(A^{**}\) injective. Its
 finite-dimensional factor summands are indexed precisely by
 \(\widehat A_{\mathrm{fd}}\), by
 Lemma~\ref{lem:pw-finite-dimensional-envelope-summands}, and their unitary groups
 form the displayed compact product. Theorem~\ref{thm:pw-injective-vn-umf} computes the universal
 minimal flow of the completion. Universal minimal flows are unchanged on
-passing to the two-sided completion by \cite[Fact~2.3]{BassoZucker2021}.
+passing to the two-sided completion.
 \end{proof}
 
 \begin{remark}\label{rem:lupini-nuclear}
 \uses{thm:pw-nuclear-weak-umf}
-Theorem~\ref{thm:pw-nuclear-weak-umf} makes explicit the compact factors in a
-decomposition of Giordano and Pestov \cite{GiordanoPestov2002,GiordanoPestov2007}.
+\source{\cite{GiordanoPestov2002,GiordanoPestov2007}}
+Theorem~\ref{thm:pw-nuclear-weak-umf} makes explicit the compact factor in the decomposition of
+\(\mathrm U(A^{**})\), the completion of \(\mathrm U(A)\), as the product of a compact group and an
+extremely amenable group.
 \end{remark}
 
-\begin{corollary}[{\cite[Corollary~5.19]{LupiniPointwise2026}}]\label{cor:pw-nuclear-weak-examples}
+\begin{corollary}\label{cor:pw-nuclear-weak-examples}
 \uses{prop:pw-nccw-umf}
+\origin{\cite[Corollary~5.19]{LupiniPointwise2026}}
 Let \(X\) be compact metrizable.
 \begin{enumerate}
 \item
@@ -203,7 +203,8 @@ the quotient uniformity on \(G/C\) is the restriction of that on
 \(\widehat G/C\), and the image of \(G/C\) is dense. This also shows that no
 additional kernel appears when the scalar circle is removed.
 
-\begin{theorem}[{\cite[Theorem~5.20]{LupiniPointwise2026}}]\label{thm:pw-projective-nuclear-weak-umf}
+\begin{theorem}\label{thm:pw-projective-nuclear-weak-umf}
+\origin{\cite[Theorem~5.20]{LupiniPointwise2026}}
 Let \(A\) be a unital separable nuclear \(C^*\)-algebra, and equip
 \(\operatorname{PU}(A)\) with the quotient of the relative weak topology on
 \(\mathrm U(A)\). Then
@@ -219,6 +220,7 @@ representations: the class of \(u\in\mathrm U(A)\) sends the class of
 
 \begin{proof}
 \uses{prop:ea-normal, thm:pw-injective-vn-umf, thm:pw-nuclear-weak-umf}
+\source{\cite[Fact~2.3]{BassoZucker2021}}
 Let \(z\in A^{**}\) be the sum of the finite-dimensional factor summands and
 set
 \[
@@ -243,11 +245,12 @@ isomorphic to \(E_A\). If \(\mathcal Q_A\) is trivial, the completion is
 extremely amenable groups are extremely amenable. Thus in either case the
 displayed compact quotient has an extremely amenable closed normal kernel.
 Proposition~\ref{prop:ea-normal}, followed by invariance of the universal minimal
-flow under two-sided completion \cite[Fact~2.3]{BassoZucker2021}, proves the formula.
+flow under two-sided completion, proves the formula.
 \end{proof}
 
-\begin{corollary}[{\cite[Corollary~5.21]{LupiniPointwise2026}}]\label{cor:pw-projective-nuclear-weak-examples}
+\begin{corollary}\label{cor:pw-projective-nuclear-weak-examples}
 \uses{prop:pw-nccw-umf, cor:pw-nuclear-weak-examples, thm:pw-projective-nuclear-weak-umf}
+\origin{\cite[Corollary~5.21]{LupiniPointwise2026}}
 Let \(X\) be compact metrizable.
 \begin{enumerate}
 \item
@@ -285,9 +288,7 @@ the formula reduces, as it should, to the compact group
 \label{sec:cu-prelim}
 
 This subsection and the six that follow prove Theorems~\ref{thm:lupini-cuntz}
-and~\ref{thm:cu-finite-main}, following the preprint of Lupini \cite{LupiniCuntz2026} in its
-version of 12 September 2026, which has not been refereed. Citations of the companion
-preprints point to the entries where the cited statement is proved.
+and~\ref{thm:cu-finite-main}.
 
 \subsubsection{Topologies and compact actions}
 
@@ -302,7 +303,8 @@ the bounded right-uniformly continuous functions. Equivalently, every
 compact action admits an invariant regular probability. A group is extremely
 amenable if every compact action has a fixed point.
 
-\begin{definition}[{\cite[Definition~2.1]{LupiniCuntz2026}}]\label{def:cu-definition-1}
+\begin{definition}\label{def:cu-definition-1}
+\origin{\cite[Definition~2.1]{LupiniCuntz2026}}
 We call a group \emph{whirly} if every invariant regular probability in
 every compact action has support contained in the fixed-point set.
 \end{definition}
@@ -311,11 +313,11 @@ We use this fixed-support formulation throughout. Whirliness does not assert
 existence of invariant probabilities. A whirly amenable group is extremely
 amenable. The term is used here for a property of a topological group and
 its compact actions; it is an analogue, not a special case, of the
-measure-theoretic whirliness of Glasner--Tsirelson--Weiss \cite{GlasnerTsirelsonWeiss2005} for
-measure-preserving actions.
+measure-theoretic whirliness of measure-preserving actions.
 
-\begin{lemma}[{\cite[Lemma~2.2]{LupiniCuntz2026}}]\label{lem:cu-permanence}
+\begin{lemma}\label{lem:cu-permanence}
 \uses{def:cu-definition-1, def:ea}
+\origin{\cite[Lemma~2.2]{LupiniCuntz2026}}
  Extreme amenability passes through continuous
 homomorphisms with dense image, through finite products, and through groups
 with a dense directed union of extremely amenable subgroups. Whirliness
@@ -333,8 +335,9 @@ one set is fixed by every generating image and hence by its generated
 closure.
 \end{proof}
 
-\begin{lemma}[{\cite[Lemma~2.3]{LupiniCuntz2026}}]\label{lem:cu-kernel}
+\begin{lemma}\label{lem:cu-kernel}
 \uses{def:ea, thm:ellis}
+\origin{\cite[Lemma~2.3]{LupiniCuntz2026}}
  Let $q:G\to Q$ be a continuous open surjective
 homomorphism with extremely amenable kernel. Then $M(G)\cong q^*M(Q)$. For a
 compact group $C$ and any topological group $L$, 
@@ -354,8 +357,9 @@ factor map $(c,x)\mapsto cf(x)$. The displayed product is minimal under its
 independent actions.
 \end{proof}
 
-\begin{lemma}[Homogeneous completion {\cite[Lemma~2.4]{LupiniCuntz2026}}]\label{lem:cu-completion-criterion}
+\begin{lemma}[Homogeneous completion]\label{lem:cu-completion-criterion}
 \uses{def:coprecompact, def:ea, thm:ellis}
+\origin{\cite[Lemma~2.4]{LupiniCuntz2026}}
  Let $G$ be a topological group and $H\leq G$
 a closed, extremely amenable, co-precompact subgroup. Let $\widehat{G/H}$ be
 the completion of $G/H$ in the quotient right uniformity. If $\widehat{G/H}$
@@ -371,9 +375,8 @@ nonempty closed invariant subset of $X$, hence all of $X$. Thus $\widehat{G/H}$ 
 universal one.
 \end{proof}
 
-The converse direction is the substantial one and is due to Melleray--Nguyen
-Van Th\'e--Tsankov: a Polish group whose universal minimal flow is
-metrizable with a $G_\delta$ orbit admits such a subgroup \cite[Theorem 1.2]{MNT2016}.
+The converse direction is the substantial one: a Polish group whose universal minimal flow is
+metrizable with a $G_\delta$ orbit admits such a subgroup.
 
 \subsubsection{Norm transport and finite means}
 
@@ -384,7 +387,8 @@ d(x,y)\,d\gamma(x,y).
 \end{equation*}
 We omit $d$ when it is the operator-norm metric.
 
-\begin{lemma}[{\cite[Lemma~2.5]{LupiniCuntz2026}}]\label{lem:cu-transport}
+\begin{lemma}\label{lem:cu-transport}
+\origin{\cite[Lemma~2.5]{LupiniCuntz2026}}
  Let $G$ have a bounded compatible bi-invariant metric $d$. Suppose that for every finite $E\subset G$ and $\varepsilon>0$ there is
 a finitely supported probability $\mu$ with 
 \begin{equation*}
@@ -418,16 +422,16 @@ doubly stochastic matrices. Its extreme points are permutation matrices,
 which proves the last assertion.
 \end{proof}
 
-The full equivalence with finite matching criteria is due to Schneider--Thom 
-\cite{SchneiderThom2018}. The elementary implication above is the one needed in the
-construction.
+Amenability is in fact equivalent to finite matching criteria of this kind. The elementary
+implication above is the one needed in the construction.
 
 \subsubsection{Two CP tools}
 
-We use the following consequences of \cite{KirchbergPhillips2000}.
+We use the following two facts on completely positive (CP) maps.
 
-\begin{lemma}[Finite-target CP repair {\cite[Lemma~2.6]{LupiniCuntz2026}}]\label{lem:cu-repair}
+\begin{lemma}[Finite-target CP repair]\label{lem:cu-repair}
 \uses{def:completely-positive}
+\origin{\cite[Lemma~2.6]{LupiniCuntz2026}}
  Let $\mathcal{S}$ be an operator system in a unital C*-algebra $B$, let $F$ be a finite-dimensional C*-algebra, and let $L:\mathcal{S}\to F$ be unital, selfadjoint, and completely bounded. There is a
 UCP map $T:B\to F$ such that 
 \begin{equation*}
@@ -436,12 +440,15 @@ UCP map $T:B\to F$ such that
 \end{lemma}
 
 \begin{proof}
-Represent $F$ faithfully and unitally as a block-diagonal subalgebra of $M_d$. Apply \cite[Lemma 1.6]{KirchbergPhillips2000} with target $B(\mathbb{C}^d)=M_d$, and compose
-with the UCP block-diagonal conditional expectation onto $F$.
+\source{\cite[Lemma 1.6]{KirchbergPhillips2000}}
+Represent $F$ faithfully and unitally as a block-diagonal subalgebra of $M_d$. For the target
+$B(\mathbb{C}^d)=M_d$ there is a UCP map $B\to M_d$ with the stated estimate; this is given here
+without proof. Compose it with the UCP block-diagonal conditional expectation onto $F$.
 \end{proof}
 
-\begin{lemma}[Two-way CP comparison {\cite[Lemma~2.7]{LupiniCuntz2026}}]\label{lem:cu-kp}
+\begin{lemma}[Two-way CP comparison]\label{lem:cu-kp}
 \uses{def:completely-positive}
+\origin{\cite[Lemma~2.7]{LupiniCuntz2026}}
  Let $B_0,B_1$ be separable exact unital C*-algebras, with
 unitaries $x_{ij}\in B_i$, $1\leq j\leq m$, and faithful unital embeddings $\iota_i:B_i\to\mathcal{O}_2$. If there are UCP maps $T_i:B_i\to\mathcal{O}_2$
 satisfying 
@@ -457,21 +464,25 @@ The listed unitaries need not generate $B_0$ or $B_1$.
 \end{lemma}
 
 \begin{proof}
-Apply \cite[Proposition 1.13]{KirchbergPhillipsFields2000} to the discrete two-point continuous
+\source{\cite[Proposition 1.13]{KirchbergPhillipsFields2000};
+  \cite[Lemma 1.10]{KirchbergPhillipsFields2000};
+  \cite[Proposition 1.11]{KirchbergPhillipsFields2000};
+  \cite[Remark 3.11]{KirchbergPhillipsFields2000}}
+The lemma is a case of a comparison theorem for continuous fields of exact C*-algebras over compact
+metric spaces, which is given here without proof. Consider the discrete two-point continuous
 field with fibers $B_0,B_1$, section algebra $B_0\oplus B_1$, and unitary
 sections $(x_{0j},x_{1j})$. A two-point discrete space is compact metric,
 and exactness of the section algebra is immediate from that of its fibers,
-so the hypotheses of \cite[Lemma 1.10]{KirchbergPhillipsFields2000} hold. The directed
-comparison quantity $\rho_0$ of \cite[Proposition 1.11]{KirchbergPhillipsFields2000} is an
-infimum over unital completely positive maps and, by part~(1) of that
-proposition, does not depend on the choice of the injective unital
-homomorphisms; the maps $T_0,T_1$ therefore bound both of its values by $\eta $. The conclusion of \cite[Proposition 1.13]{KirchbergPhillipsFields2000} bounds an
+so the hypotheses of the theorem hold. It is stated with a directed
+comparison quantity $\rho_0$, which is an
+infimum over unital completely positive maps and does not depend on the choice of the injective unital
+homomorphisms; the maps $T_0,T_1$ therefore bound both of its values by $\eta $. The conclusion bounds an
 infimum over $z\in U(\mathcal{O}_2)$ by $11\sqrt\eta$, whence the
-arbitrarily small $\tau$. The proposition is stated for arbitrary continuous
-unitary sections and imposes no generating assumption on them. The exponent $1/2$ cannot be improved \cite[Remark 3.11]{KirchbergPhillipsFields2000}.
+arbitrarily small $\tau$. The theorem holds for arbitrary continuous
+unitary sections and imposes no generating assumption on them. The exponent $1/2$ cannot be improved.
 \end{proof}
 
-We also use the embedding and uniqueness theorems of \cite{KirchbergPhillips2000}: every
+We also use the embedding and uniqueness theorems for $\mathcal{O}_2$: every
 separable exact unital algebra embeds unitally in $\mathcal{O}_2$, and any
 two such embeddings are approximately unitarily equivalent. All the
 assertions with ambient target $\mathcal{O}_2$ also hold in a matrix algebra
@@ -486,8 +497,7 @@ its boundary of infinite reduced words, and put
 \begin{equation*}
 \mathcal{E}=C(X)\rtimes_r\Gamma.
 \end{equation*}
-Write $\lambda_g$ for the canonical unitary and $\alpha_g(f)(\xi)=f(g^{-1}\xi)$. The boundary crossed-product description is classical; see, for
-example, Robertson's preprint \emph{Boundary crossed products from the free group} (1990), as cited in~\cite{LupiniCuntz2026}. We give the approximation maps explicitly,
+Write $\lambda_g$ for the canonical unitary and $\alpha_g(f)(\xi)=f(g^{-1}\xi)$. We give the approximation maps explicitly,
 including a proof of the nuclearity needed below.
 
 \subsubsection{Prefix averages}
@@ -510,7 +520,8 @@ Thus $a^*a=1$. Compression of the regular representation on the Hilbert $C(X) $-
 \end{equation*}
 The return map $Y\mapsto a^*Ya$ is also UCP.
 
-\begin{lemma}[{\cite[Lemma~3.1]{LupiniCuntz2026}}]\label{lem:cu-boundary-recovery}
+\begin{lemma}\label{lem:cu-boundary-recovery}
+\origin{\cite[Lemma~3.1]{LupiniCuntz2026}}
  For $f\in C(X)$ and $h\in\Gamma$, 
 \begin{equation*}
 a^*\theta_n(f\lambda_h)a=fc_{n,h}\lambda_h,\qquad c_{n,h}=\sum_x\sqrt{m_x\alpha_h(m_{h^{-1}x})},
@@ -554,7 +565,7 @@ construction.
 \end{figure}
 
 We will use embeddings in both directions between $\mathcal{E}$ and $\mathcal{O}_2$. The embedding $\mathcal{E}\hookrightarrow\mathcal{O}_2$
-follows from Kirchberg--Phillips \cite{KirchbergPhillips2000}. The other one has a simple
+is a case of the embedding theorem recalled in Section~\ref{sec:cu-prelim}. The other one has a simple
 formula. Let $P_x$, for $x=g_1,g_1^{-1},g_2,g_2^{-1}$, be the first-letter
 projections, and set $S_x=\lambda_x(1-P_{x^{-1}})$. Then 
 \begin{equation*}
@@ -601,7 +612,8 @@ R_j=V^*Q_jVU_j,\quad p=e_{11},\quad q=1-p.
 \end{equation*}
 With $\delta_n=\sqrt{2\epsilon_n}$, equation \eqref{eq:cu-column-error} says $\left\|(R_j-1)p\right\|\leq\delta_n$.
 
-\begin{lemma}[{\cite[Lemma~3.2]{LupiniCuntz2026}}]\label{lem:cu-polar}
+\begin{lemma}\label{lem:cu-polar}
+\origin{\cite[Lemma~3.2]{LupiniCuntz2026}}
  If $\delta_n<1$, then $d_j=qR_jq$ is invertible in the $q$-corner. Its polar unitary $c_j$ satisfies 
 \begin{equation*}
 \left\|c_j-d_j\right\|\leq s_n:=1-\sqrt{1-\delta_n^2},\qquad
@@ -638,7 +650,8 @@ Its range is in $qM_N(\mathcal{E})q$, whose unit is $q$. Since $U_jq=q$,
 \Phi_n(Q_j)=d_j.
 \end{equation}
 
-\begin{theorem}[Complete inverse estimate {\cite[Theorem~3.3]{LupiniCuntz2026}}]\label{thm:cu-inverse}
+\begin{theorem}[Complete inverse estimate]\label{thm:cu-inverse}
+\origin{\cite[Theorem~3.3]{LupiniCuntz2026}}
  For $n>4$, the map $\Phi_n$ is injective and 
 \begin{equation*}
 \left\|\Phi_n^{-1}:\Phi_n(F_n)\to F_n\right\|_{\mathrm{cb}} \leq
@@ -739,7 +752,8 @@ satisfies, for any chosen sequence $\tau_n>0$ tending to zero,
 In particular a single representation works for all inputs. It is defined on 
 $F_n$, irrespective of whether the chosen tuple generates that algebra.
 
-\begin{proposition}[{\cite[Proposition~4.1]{LupiniCuntz2026}}]\label{prop:cu-haar-law}
+\begin{proposition}\label{prop:cu-haar-law}
+\origin{\cite[Proposition~4.1]{LupiniCuntz2026}}
  For each finite tuple of inputs in $U(\mathcal{E})$,
 embedded in $fDf$, there are compactly supported probability laws on $U_1(D)$
 whose norm transport costs under the corresponding normalised right
@@ -777,7 +791,8 @@ invariance of Haar probability on the same compact group $K_n$. Equation \eqref{
 because the parametrization is norm continuous.
 \end{proof}
 
-\begin{theorem}[{\cite[Theorem~B]{LupiniCuntz2026}}]\label{thm:cu-finite-main}
+\begin{theorem}\label{thm:cu-finite-main}
+\origin{\cite[Theorem~B]{LupiniCuntz2026}}
  For every finite tuple $u_1,\ldots,u_m\in U_1(D)$
 and every $\varepsilon>0$, there are $w_1,\ldots,w_l\in U_1(D)$ and
 permutations $\sigma_j$ of $\{1,\ldots,l\}$ such that 
@@ -791,11 +806,12 @@ of $D$, with the identity on its complement.
 
 \begin{proof}
 \uses{lem:cu-transport, prop:cu-haar-law}
+\source{\cite[Theorem 1.13]{KirchbergPhillips2000}}
 We transfer Proposition~\ref{prop:cu-haar-law} twice. First fix a finite
 unitary tuple in a corner $fDf\cong\mathcal{O}_2$. Choose a unital embedding 
 $\mathcal{E}\hookrightarrow fDf$, and compose it with $j:\mathcal{O}_2\hookrightarrow\mathcal{E}$ from \eqref{eq:cu-cuntz-boundary}. This composite
 embedding and an isomorphism $\mathcal{O}_2\to fDf$ are approximately
-unitarily equivalent by \cite[Theorem 1.13]{KirchbergPhillips2000}. Consequently the prescribed
+unitarily equivalent by the uniqueness theorem for $\mathcal{O}_2$. Consequently the prescribed
 tuple, after one common corner-unitary conjugation, is arbitrarily close to
 a tuple in the chosen copy of $\mathcal{E}$. Apply Proposition~\ref{prop:cu-haar-law} and conjugate the resulting law back. The conjugating corner
 unitary, extended by $1-f$, belongs to $U_1(D)$. Conjugation is an isometry,
@@ -822,7 +838,8 @@ unitaries lie in the same finite corner used in the construction. This is
 exactly the assertion of Theorem~\ref{thm:cu-finite-main}.
 \end{proof}
 
-\begin{corollary}[{\cite[Corollary~4.2]{LupiniCuntz2026}}]\label{cor:cu-strong-diagonal}
+\begin{corollary}\label{cor:cu-strong-diagonal}
+\origin{\cite[Corollary~4.2]{LupiniCuntz2026}}
  Let $D=\mathcal{O}_2\otimes\mathcal{K}$. For
 every finite set $E\subset U(D^+)$ and every $\eta>0$, there are $z_1,\ldots,z_M\in U_1(D)$, supported on one finite matrix corner, such that 
 \begin{equation*}
@@ -876,11 +893,13 @@ diagonal.
 
 \begin{remark}\label{rem:cu-remark-1}
 \uses{thm:cu-finite-main}
-The qualitative conclusion also follows from norm amenability through \cite[Theorem 2.4]{AlekseevSchmidtThom2025}. The construction above retains the quantitative
+\source{\cite[Theorem 2.4]{AlekseevSchmidtThom2025}}
+The qualitative conclusion also follows from norm amenability. The construction above retains the quantitative
 centrality bound and the common finite-corner support furnished by Theorem~\ref{thm:cu-finite-main}.
 \end{remark}
 
-\begin{corollary}[{\cite[Corollary~4.4]{LupiniCuntz2026}}]\label{cor:cu-w-amenable}
+\begin{corollary}\label{cor:cu-w-amenable}
+\origin{\cite[Corollary~4.4]{LupiniCuntz2026}}
  The norm group $U_1(\mathcal{O}_2\otimes\mathcal{K})$
 is amenable.
 \end{corollary}
@@ -908,18 +927,21 @@ establish the common-law assertion \eqref{eq:cu-haar-bound}.
 We first record the concentration input in a form that also applies to the
 general Kirchberg discussion.
 
-\begin{lemma}[{\cite[Lemma~5.1]{LupiniCuntz2026}}]\label{lem:cu-stable-whirly}
+\begin{lemma}\label{lem:cu-stable-whirly}
+\origin{\cite[Lemma~5.1]{LupiniCuntz2026}}
  Let $B$ be a unital C*-algebra such that $B\otimes\mathcal{K}$ has real rank zero. The identity component $U_1(B\otimes \mathcal{K})_0$, with its norm topology, is whirly.
 \end{lemma}
 
 \begin{proof}
 \uses{lem:cu-permanence, thm:real-rank-zero, lem:close-projections}
+\source{\cite[Example 2.15]{GiordanoPestov2007};
+  \cite[Theorem 1.1 and Remark 1.4]{GlasnerTsirelsonWeiss2005}}
 The Hilbert--Schmidt unitary group 
 \begin{equation*}
 U_2=\{u\in U(\ell^2):u-1\text{ is Hilbert--Schmidt}\}
 \end{equation*}
-with its unnormalized Hilbert--Schmidt metric is a L\'evy group \cite[Example 2.15]{GiordanoPestov2007}. Its invariant probabilities on compact flows are
-supported on fixed points, by \cite[Theorem 1.1 and Remark 1.4]{GlasnerTsirelsonWeiss2005}. The
+with its unnormalized Hilbert--Schmidt metric is a L\'evy group. Its invariant probabilities on compact flows are
+supported on fixed points, as for every Polish L\'evy group. The
 inclusion into norm $U_1(\mathcal{K})$ is continuous and has dense image,
 since finite-rank perturbations of the identity are dense. Thus norm $U_1(\mathcal{K})$ is whirly by Lemma~\ref{lem:cu-permanence}.
 
@@ -944,15 +966,17 @@ support is fixed by each of the copies of $U_1(\mathcal{K})$, then by the
 group they generate, and finally by its closure. This proves whirliness.
 \end{proof}
 
-\begin{theorem}[{\cite[Theorem~5.2]{LupiniCuntz2026}}]\label{thm:cu-w-ea}
+\begin{theorem}\label{thm:cu-w-ea}
+\origin{\cite[Theorem~5.2]{LupiniCuntz2026}}
  The norm group $W=U_1(\mathcal{O}_2\otimes\mathcal{K})$ is
 extremely amenable.
 \end{theorem}
 
 \begin{proof}
 \uses{cor:cu-w-amenable, lem:cu-stable-whirly, thm:real-rank-zero, rem:cuntz-k-theory}
-The algebra $\mathcal{O}_2\otimes\mathcal{K}$ has real rank zero, and its $K_1$-group vanishes \cite[Theorem 1.2(ii)]{Zhang1992}, \cite{Cuntz1981}. For this
-stabilised algebra, stability identifies $W/W_0$ with $K_1(\mathcal{O}_2\otimes\mathcal{K})$ \cite[8.1.1]{Blackadar1998}, so $W=W_0$. Lemma~\ref{lem:cu-stable-whirly} makes $W$ whirly. Corollary~\ref{cor:cu-w-amenable}
+\source{\cite[Theorem 1.2(ii)]{Zhang1992}; \cite{Cuntz1981}; \cite[8.1.1]{Blackadar1998}}
+The algebra $\mathcal{O}_2\otimes\mathcal{K}$ has real rank zero, and its $K_1$-group vanishes. For this
+stabilised algebra, stability identifies $W/W_0$ with $K_1(\mathcal{O}_2\otimes\mathcal{K})$, so $W=W_0$. Lemma~\ref{lem:cu-stable-whirly} makes $W$ whirly. Corollary~\ref{cor:cu-w-amenable}
 supplies an invariant probability in every compact $W$-flow, and its
 nonempty support consists of fixed points. Thus $W$ is extremely amenable.
 \end{proof}
@@ -965,8 +989,9 @@ D_\varphi=\{a\in A: \varphi(a^*a)=\varphi(aa^*)=0\}.
 \end{equation*}
 This is the hereditary subalgebra with open support $1-p_\varphi$, where $p_\varphi$ is the minimal support projection of $\varphi$ in $A^{**}$.
 
-\begin{lemma}[{\cite[Lemma~5.3]{LupiniCuntz2026}}]\label{lem:cu-hereditary}
+\begin{lemma}\label{lem:cu-hereditary}
 \uses{def:pure-state, def:hereditary, def:purely-infinite}
+\origin{\cite[Lemma~5.3]{LupiniCuntz2026}}
  The algebra $D_\varphi$ is isomorphic to $\mathcal{O}_2\otimes\mathcal{K}$. Under its unitisation embedding in $A$, 
 \begin{equation*}
 U_1(D_\varphi) =\{u\in U(A):\pi_\varphi(u)\xi_\varphi=\xi_\varphi\}.
@@ -975,19 +1000,21 @@ U_1(D_\varphi) =\{u\in U(A):\pi_\varphi(u)\xi_\varphi=\xi_\varphi\}.
 
 \begin{proof}
 \uses{thm:gns, thm:brown-stable-isomorphism}
+\source{\cite[Theorem 1.2(i)]{Zhang1992}; \cite[Theorem 2.8]{Brown1977}}
 The hereditary algebra is nonzero: otherwise its support would vanish and $1=p_\varphi$ would be minimal, forcing $A=\mathbb{C}$. It is full by
 simplicity. It is nonunital, since a unit for it would equal $1-p_\varphi$
 and would put the nonzero minimal projection $p_\varphi$ in $A$, impossible
 in a purely infinite simple algebra. It is separable. Zhang's stability
-theorem \cite[Theorem 1.2(i)]{Zhang1992} makes this nonunital hereditary algebra
-stable, and Brown's full hereditary subalgebra theorem \cite[Theorem 2.8]{Brown1977} identifies its stabilisation with $A\otimes\mathcal{K}$. Thus $D_\varphi\cong A\otimes\mathcal{K}$.
+theorem makes this nonunital hereditary algebra
+stable, and Brown's full hereditary subalgebra theorem identifies its stabilisation with $A\otimes\mathcal{K}$. Thus $D_\varphi\cong A\otimes\mathcal{K}$.
 
 For a unitary $u$, the condition $\pi_\varphi(u)\xi_\varphi =\xi_\varphi$
 implies the same condition for $u^*$. It is therefore equivalent to $u-1\in
 D_\varphi$, directly from the definition.
 \end{proof}
 
-\begin{proposition}[{\cite[Proposition~5.4]{LupiniCuntz2026}}]\label{prop:cu-stabilizer-density}
+\begin{proposition}\label{prop:cu-stabilizer-density}
+\origin{\cite[Proposition~5.4]{LupiniCuntz2026}}
  The group $H_\varphi=\mathrm{Aut}(A,\varphi)$
 is a closed Polish subgroup of $\mathrm{Aut}(A)$, and the continuous
 homomorphism 
@@ -999,18 +1026,21 @@ has dense image.
 
 \begin{proof}
 \uses{cor:compacts-simple}
+\source{\cite[Theorem 1.13]{KirchbergPhillips2000}; \cite[Property~1.2]{KishimotoOzawaSakai2003};
+  \cite[Theorem~4.3]{KishimotoOzawaSakai2003}; \cite[Theorem~3.1]{KishimotoOzawaSakai2003}}
 Closedness follows from continuity of $\alpha\mapsto\varphi\circ\alpha$ for
 the point-norm and weak-* topologies. Thus $H_\varphi$ is Polish. Let $\alpha\in H_\varphi$, and prescribe finite point-norm tests and an error. By 
-$\mathcal{O}_2$-uniqueness \cite[Theorem 1.13]{KirchbergPhillips2000}, approximate $\alpha$ on
+$\mathcal{O}_2$-uniqueness, approximate $\alpha$ on
 these tests and on an additional finite state-correction test by $\gamma=\mathrm{Ad} u$, $u\in U(A)$. The state $\psi=\varphi\gamma$ is unitarily
 equivalent to $\varphi$ and sufficiently close to it on the additional test,
 since $\varphi\alpha=\varphi$.
 
-Property 1.2 of \cite{KishimotoOzawaSakai2003} gives a continuous path of unitaries from the
+The exact correction of equivalent pure states gives a continuous path of unitaries from the
 identity implementing $\psi=\varphi\mathrm{Ad} v$ with $\mathrm{Ad} v$ as
-close to the identity on the original tests as prescribed. Applicability
-uses that an irreducible representation of $A$ contains no nonzero compact
-operators. Nuclearity of $A$ is not required for Property~1.2: \cite[Theorem~4.3]{KishimotoOzawaSakai2003} proves Property~1.3 for every C*-algebra, and \cite[Theorem~3.1]{KishimotoOzawaSakai2003} upgrades Property~1.3 to Property~1.2. Put $z=uv^*$. Then $\varphi\mathrm{Ad} z=\varphi$, and 
+close to the identity on the original tests as prescribed. This correction property is given here
+without proof. It holds for the pure states of every C*-algebra, nuclear or not, whose irreducible
+representation contains no nonzero compact
+operators, which is the case for $A$. Put $z=uv^*$. Then $\varphi\mathrm{Ad} z=\varphi$, and 
 \begin{equation*}
 \left\|\mathrm{Ad} z(a)-\alpha(a)\right\| \leq\left\|\mathrm{Ad}
 v^*(a)-a\right\|+\left\|\gamma(a)-\alpha(a)\right\|.
@@ -1020,7 +1050,8 @@ puts it in $U_1(D_\varphi)$. Finally, norm continuity of the adjoint map
 follows from $\left\|\mathrm{Ad} u(a)-\mathrm{Ad} v(a)\right\|\leq2\left\|a\right\|\left\|u-v\right\|$.
 \end{proof}
 
-\begin{corollary}[{\cite[Corollary~5.5]{LupiniCuntz2026}}]\label{cor:cu-h-ea}
+\begin{corollary}\label{cor:cu-h-ea}
+\origin{\cite[Corollary~5.5]{LupiniCuntz2026}}
  Every pure-state stabiliser $H_\varphi$ in $\mathrm{Aut}(\mathcal{O}_2)$ is extremely amenable.
 \end{corollary}
 
@@ -1030,7 +1061,8 @@ Apply Theorem~\ref{thm:cu-w-ea}, Lemma~\ref{lem:cu-hereditary}, Proposition~\ref
 with dense image.
 \end{proof}
 
-\begin{corollary}[{\cite[Corollary~5.6]{LupiniCuntz2026}}]\label{cor:cu-scalar-umf}
+\begin{corollary}\label{cor:cu-scalar-umf}
+\origin{\cite[Corollary~5.6]{LupiniCuntz2026}}
  The universal minimal flow of norm $U((\mathcal{O}_2\otimes\mathcal{K})^+)$ is $\mathbb{T}$, acted on through the scalar
 quotient.
 \end{corollary}
@@ -1055,7 +1087,8 @@ neighbourhoods below are weak-* neighbourhoods.
 
 \subsubsection{Approximately central UCP rows}
 
-\begin{lemma}[{\cite[Lemma~6.1]{LupiniCuntz2026}}]\label{lem:cu-central-row}
+\begin{lemma}\label{lem:cu-central-row}
+\origin{\cite[Lemma~6.1]{LupiniCuntz2026}}
  Let $A$ be unital and nuclear. For every finite $F\subset A$ and $\tau>0$, there are $x_1,\ldots,x_n\in A$ such that 
 \begin{equation*}
 \sum_i x_ix_i^*=1,\qquad
@@ -1066,8 +1099,9 @@ The row depends only on $F,\tau$.
 \end{lemma}
 
 \begin{proof}
-Apply \cite[Lemma 4.2]{KishimotoOzawaSakai2003} to the universal representation. Nuclearity
-makes its weak closure injective. The lemma gives finite positive-form
+\source{\cite[Lemma 4.2]{KishimotoOzawaSakai2003}}
+Consider the universal representation. Nuclearity
+makes its weak closure injective. Injectivity gives finite positive-form
 tensors 
 \begin{equation*}
 T=\sum_i y_i\otimes y_i^*,\qquad \sum_i\left\|y_i\right\|^2\leq1,
@@ -1091,7 +1125,8 @@ Consequently
 Both terms can be made arbitrarily small, and $\sum_i x_ix_i^*=dcd=1$.
 \end{proof}
 
-\begin{lemma}[Gram comparison {\cite[Lemma~6.2]{LupiniCuntz2026}}]\label{lem:cu-gram}
+\begin{lemma}[Gram comparison]\label{lem:cu-gram}
+\origin{\cite[Lemma~6.2]{LupiniCuntz2026}}
  Let $X,Y:\mathbb{C}^n\to\mathcal{H}$ have orthogonal
 ranges. If their Gram matrices $G_0=X^*X$, $G_1=Y^*Y$ differ entrywise by at
 most $\delta$, there is a positive contraction $f$ on the sum of their
@@ -1113,7 +1148,8 @@ Also $Z^*X=ZY=0$. The square-root estimate $\left\|\sqrt{G_0}-\sqrt{G_1}\right\|
 claim, including singular Gram matrices.
 \end{proof}
 
-\begin{lemma}[Glimm approximation with avoidance {\cite[Lemma~6.3]{LupiniCuntz2026}}]\label{lem:cu-glimm-avoid}
+\begin{lemma}[Glimm approximation with avoidance]\label{lem:cu-glimm-avoid}
+\origin{\cite[Lemma~6.3]{LupiniCuntz2026}}
  Let $A$ be separable and unital, and let $\pi:A\to B(\mathcal{H})$ be a faithful irreducible representation with $\pi(A)\cap \mathcal{K}(\mathcal{H})=0$. Given a state $\theta$, a finite set $E\subset
 A $, a finite-dimensional subspace $M\subset\mathcal{H}$, and $r>0$, there
 is a unit vector $\zeta\in M^\perp$ such that 
@@ -1124,7 +1160,8 @@ is a unit vector $\zeta\in M^\perp$ such that
 
 \begin{proof}
 \uses{lem:glimm-vector-states}
-Glimm's vector-state approximation theorem \cite{Glimm1961} gives unit vectors $\zeta_j$ converging weakly to zero whose vector states converge weak-* to $\theta$. If $P_M$ is the projection onto $M$, then $\left\|P_M\zeta_j\right \|\to0$. Consequently the normalised vectors 
+\source{\cite{Glimm1961}}
+Glimm's vector-state approximation theorem gives unit vectors $\zeta_j$ converging weakly to zero whose vector states converge weak-* to $\theta$. If $P_M$ is the projection onto $M$, then $\left\|P_M\zeta_j\right \|\to0$. Consequently the normalised vectors 
 \begin{equation*}
 \frac{(1-P_M)\zeta_j}{\left\|(1-P_M)\zeta_j\right\|}
 \end{equation*}
@@ -1139,7 +1176,8 @@ for unit vectors $\xi,\eta$.
 
 \subsubsection{Uniform local correction}
 
-\begin{proposition}[{\cite[Proposition~6.4]{LupiniCuntz2026}}]\label{prop:cu-approx-alignment}
+\begin{proposition}\label{prop:cu-approx-alignment}
+\origin{\cite[Proposition~6.4]{LupiniCuntz2026}}
  Let $A$ be simple, separable, unital, infinite
 dimensional and nuclear. Given finite $F\subset A$ and $\varepsilon>0$,
 there are finite $E\subset A$ and $\delta>0$ with the following property. If
@@ -1154,6 +1192,7 @@ If the GNS representations of the two pure states are unitarily equivalent, $u_1
 
 \begin{proof}
 \uses{lem:cu-central-row, lem:cu-glimm-avoid, lem:cu-gram, thm:kadison-transitivity, thm:real-rank-zero}
+\source{\cite[Theorem II.6.1.13]{Blackadar2006}}
 Let $c=\max\bigl(\{1\}\cup\{\left\|a\right\|:a\in F\}\bigr)$. It suffices to
 prove the assertion for $c^{-1}F$ with tolerance $c^{-1}\varepsilon$;
 relabeling, assume that $F$ is in the unit ball. Choose $\tau,\kappa>0$ such
@@ -1183,7 +1222,7 @@ orthogonal. The corresponding Gram matrices differ entrywise by less than $2\del
 
 Apply Lemma~\ref{lem:cu-gram} to the tuples $(\pi(x_i^*)\xi)_i$ and $(\pi(x_i^*)\zeta)_i$. Let $M$ be their finite-dimensional summed span.
 Extend the positive contraction furnished by Lemma~\ref{lem:cu-gram} by zero on 
-$M^\perp$. Positive Kadison transitivity \cite[Theorem II.6.1.13]{Blackadar2006} gives $a\in A_+$ whose restriction to $M$ is that contraction.
+$M^\perp$. Positive Kadison transitivity gives $a\in A_+$ whose restriction to $M$ is that contraction.
 The subspace $M$ reduces $\pi(a)$, so replacing $a$ by $h=\min(a,1)$ through
 continuous functional calculus preserves its restriction and gives $0\leq
 h\leq1$. Put $k=\Phi(h)$. Multiplication by the row $(\pi(x_i))_i$, whose
@@ -1213,7 +1252,7 @@ For completeness, two unit vectors at distance $d<1/4$ can be joined by a
 unitary on their two-dimensional span whose selfadjoint logarithm has norm
 at most $4d$. Extend the two-vector isometry to that span and use the
 principal logarithm; the estimate also follows from the elementary plane
-rotation formula. Norm-controlled selfadjoint Kadison transitivity \cite[Theorem II.6.1.13]{Blackadar2006} lifts the logarithm to an element of $A$ of
+rotation formula. Norm-controlled selfadjoint Kadison transitivity lifts the logarithm to an element of $A$ of
 norm less than $5d$. Its exponential path therefore has norm distance from $1 $ less than $5d$, and moves each element of the unit ball by less than $10d<20\pi\kappa$. Apply this to correct $\pi(e^{i\pi k})\xi$ exactly to $\zeta$. The concatenated path ends at $U$ with $\pi(U)\xi=\zeta$ and moves $F $ by less than 
 \begin{equation*}
 B=\pi\tau+20\pi\kappa.
@@ -1231,8 +1270,9 @@ since $\pi$ is irreducible. Moreover $\omega,\nu^{\prime }$ are less than $2\del
 equivalent-state result just proved.
 \end{proof}
 
-\begin{theorem}[Uniform exact alignment {\cite[Theorem~6.5]{LupiniCuntz2026}}]\label{thm:cu-alignment}
+\begin{theorem}[Uniform exact alignment]\label{thm:cu-alignment}
 \uses{prop:cu-approx-alignment}
+\origin{\cite[Theorem~6.5]{LupiniCuntz2026}}
  Under the hypotheses of Proposition~\ref{prop:cu-approx-alignment}, for every finite $F\subset A$ and $\varepsilon>0$
 there are finite $E\subset A$ and $\delta>0$ such that any two pure states $\rho_0,\rho_1$ that are $\delta$-close on $E$ satisfy 
 \begin{equation*}
@@ -1309,8 +1349,9 @@ Scaling handles finite sets outside the unit ball.
 
 \subsubsection{Completion and minimality}
 
-\begin{proposition}[{\cite[Proposition~6.6]{LupiniCuntz2026}}]\label{prop:cu-completion}
+\begin{proposition}\label{prop:cu-completion}
 \uses{def:coprecompact}
+\origin{\cite[Proposition~6.6]{LupiniCuntz2026}}
  Let $A$ be simple, separable, unital, infinite
 dimensional and nuclear, let $\varphi$ be a pure state, and put $G=\mathrm{Aut}(A)$ and $H=H_\varphi=\mathrm{Aut}(A,\varphi)$. The orbit map 
 \begin{equation*}
@@ -1323,7 +1364,8 @@ co-precompact.
 
 \begin{proof}
 \uses{lem:cu-glimm-avoid, thm:cu-alignment}
-Pure-state homogeneity \cite{KishimotoOzawaSakai2003} makes the map bijective. The quotient
+\source{\cite{KishimotoOzawaSakai2003}}
+Pure-state homogeneity makes the map bijective. The quotient
 right uniformity is generated by pairs $(ugH,gH)$ for $u$ in a neighbourhood
 of $1$. Their image states have the form $(\rho u^{-1},\rho)$, and 
 \begin{equation*}
@@ -1337,8 +1379,9 @@ irreducible representation. Since the state space is compact, it is the
 completion.
 \end{proof}
 
-\begin{corollary}[State-space criterion {\cite[Corollary~6.7]{LupiniCuntz2026}}]\label{cor:cu-state-criterion}
+\begin{corollary}[State-space criterion]\label{cor:cu-state-criterion}
 \uses{prop:cu-completion}
+\origin{\cite[Corollary~6.7]{LupiniCuntz2026}}
  Under the hypotheses of Proposition~\ref{prop:cu-completion}, if $H_\varphi$ is extremely amenable and the action of $\mathrm{Aut}(A)$ on $S(A)$ is minimal, then 
 \begin{equation*}
 M(\mathrm{Aut}(A))\cong S(A).
@@ -1350,23 +1393,26 @@ M(\mathrm{Aut}(A))\cong S(A).
 Apply Lemma~\ref{lem:cu-completion-criterion} to Proposition~\ref{prop:cu-completion}.
 \end{proof}
 
-\begin{proposition}[{\cite[Proposition~6.8]{LupiniCuntz2026}}]\label{prop:cu-minimal}
+\begin{proposition}\label{prop:cu-minimal}
+\origin{\cite[Proposition~6.8]{LupiniCuntz2026}}
  The action of $\mathrm{Aut}(\mathcal{O}_2)$ on $S(\mathcal{O}_2)$ is minimal and strongly proximal. Its pure-state orbit is
 comeager.
 \end{proposition}
 
 \begin{proof}
 \uses{thm:real-rank-zero}
+\source{\cite[Proposition 2.2]{AkemannAndersonPedersen1986};
+  \cite[Theorem 2.6(iii)]{BrownPedersen1991}; \cite{Cuntz1981}}
 Fix a source state $\rho$, a target pure state $\sigma$, and a finite set $F$
-in the unit ball. Pure-state excision \cite[Proposition 2.2]{AkemannAndersonPedersen1986} first
+in the unit ball. Pure-state excision first
 gives a positive contraction $h$ of norm one, with tolerances chosen
-sufficiently small, for which $\left\|hah-\sigma(a)h^2\right\|$ is small on $F$. For small $\gamma>0$, real rank zero \cite[Theorem 2.6(iii)]{BrownPedersen1991} gives a nonzero projection $p$ in the hereditary algebra
+sufficiently small, for which $\left\|hah-\sigma(a)h^2\right\|$ is small on $F$. For small $\gamma>0$, real rank zero gives a nonzero projection $p$ in the hereditary algebra
 generated by $(h-(1-\gamma))_+$. Since $\left\|hp-p\right\|\leq\gamma$,
 compression and the triangle inequality give 
 \begin{equation*}
 \left\|pap-\sigma(a)p\right\|<\epsilon\qquad(a\in F).
 \end{equation*}
-One may ensure properness by passing to a nonzero proper subprojection. For $L$ large, the $2^L$ Cuntz word-range projections sum to $1$; one of them, $z$, satisfies $\rho(z)\leq2^{-L}$. Put $q=1-z$. Nonzero projections in $\mathcal{O}_2$ are Murray--von Neumann equivalent \cite{Cuntz1981}. Applying
+One may ensure properness by passing to a nonzero proper subprojection. For $L$ large, the $2^L$ Cuntz word-range projections sum to $1$; one of them, $z$, satisfies $\rho(z)\leq2^{-L}$. Put $q=1-z$. Nonzero projections in $\mathcal{O}_2$ are Murray--von Neumann equivalent. Applying
 this to $p,q$ and to their complements gives a unitary $v$ with $vpv^*=q$.
 The state $\rho^{\prime }=\rho\mathrm{Ad} v$ has $\rho^{\prime -L}$.
 Cauchy--Schwarz, applied to the two off-diagonal corners of $a$, gives 
@@ -1384,8 +1430,9 @@ metrizable compact convex set form a $G_\delta$. Here they are dense and
 form one orbit.
 \end{proof}
 
-\begin{theorem}[Lupini {\cite[Theorem~A]{LupiniCuntz2026}}]\label{thm:lupini-cuntz}
+\begin{theorem}\label{thm:lupini-cuntz}
 \uses{def:ea, prop:coprecompact-ea, def:cuntz-algebra, def:pure-state, def:state, def:stable-isomorphism, prop:unitisation}
+\origin{\cite[Theorem~A]{LupiniCuntz2026}}
 Let $\mathcal{O}_2$ be the Cuntz algebra, $\mathcal{K}$ the algebra of
 compact operators and $D=\mathcal{O}_2\otimes\mathcal{K}$, with minimal
 unitisation $D^+$.
@@ -1413,21 +1460,20 @@ and~\ref{prop:cu-minimal}.
 
 \begin{remark}\label{rem:lupini-cuntz}
 \uses{thm:lupini-cuntz}
+\source{\cite{LupiniCuntz2026}}
 Since $\mathcal{O}_2$ is strongly self-absorbing and its state space is not a
-point, part~(3) answers negatively a question of Eagle, Farah, Hart, Kadets,
-Kalashnyk and Lupini, whether the automorphism group of every strongly
-self-absorbing C*-algebra is extremely amenable. Alekseev, Schmidt and Thom
-asked, as a case of a conjecture of theirs, whether
-$U((\mathcal{O}_n\otimes\mathcal{K})^+)$ is amenable in the norm topology;
-parts~(1) and~(4) answer this affirmatively for $n=2$ \cite{LupiniCuntz2026},
-and Theorem~\ref{thm:lupini-stable-norm} below answers it for every $n$.
+point, part~(3) shows that the automorphism group of a strongly
+self-absorbing C*-algebra need not be extremely amenable. By parts~(1) and~(4), the group
+$U((\mathcal{O}_2\otimes\mathcal{K})^+)$ is amenable in the norm topology;
+Theorem~\ref{thm:lupini-stable-norm} below shows the same for $\mathcal{O}_n$, for every $n$.
 Part~(3) is obtained from part~(2) as in
 Proposition~\ref{prop:coprecompact-ea}: the stabiliser of a pure state is a
 co-precompact subgroup whose completion is the whole state space.
 \end{remark}
 
-\begin{corollary}[{\cite[Corollary~6.9]{LupiniCuntz2026}}]\label{cor:cu-furstenberg}
+\begin{corollary}\label{cor:cu-furstenberg}
 \uses{def:proximal}
+\origin{\cite[Corollary~6.9]{LupiniCuntz2026}}
  The state-space action is the universal minimal
 strongly proximal flow, or Furstenberg boundary, of $\mathrm{Aut}(\mathcal{O}_2)$. Every minimal compact $\mathrm{Aut}(\mathcal{O}_2)$-flow is metrizable
 and strongly proximal; in particular, $S(\mathcal{O}_2)$ is also the
@@ -1441,7 +1487,8 @@ proximal. Every minimal flow is a factor of the universal minimal flow;
 metrizability and strong proximality pass to factors.
 \end{proof}
 
-\begin{corollary}[{\cite[Corollary~6.10]{LupiniCuntz2026}}]\label{cor:cu-radicals}
+\begin{corollary}\label{cor:cu-radicals}
+\origin{\cite[Corollary~6.10]{LupiniCuntz2026}}
  The group $\mathrm{Aut}(\mathcal{O}_2)$ has trivial
 Bohr compactification and no nontrivial closed normal amenable subgroup.
 \end{corollary}
@@ -1471,13 +1518,15 @@ formulas specify the acting quotient as well as the compact space.
 
 \subsubsection{Stable automorphisms and rigidity}
 
-\begin{corollary}[{\cite[Corollary~7.5]{LupiniCuntz2026}}]\label{cor:cu-stable-o2}
+\begin{corollary}\label{cor:cu-stable-o2}
+\origin{\cite[Corollary~7.5]{LupiniCuntz2026}}
  Both $\mathrm{Aut}(D)$ and $\mathrm{Aut}(D^+)$, with
 point-norm topology, are extremely amenable.
 \end{corollary}
 
 \begin{proof}
 \uses{thm:cu-w-ea, prop:multiplier-extension, lem:close-projections, rem:cuntz-k-theory}
+\source{\cite{KirchbergPhillips2000}}
 We show that $\mathrm{Ad} U_1(D)$ is dense in $\mathrm{Aut}(D)$. Let $\alpha\in\mathrm{Aut}(D)$. Approximate a given finite test set by a
 canonical corner $pDp$. The projections $\alpha(p)$ and $p$ can be
 conjugated by a unitary in $1+D$. Indeed approximate $\alpha(p)$ by a
@@ -1488,13 +1537,14 @@ and their respective complements are equivalent; the implementing partial
 isometries sum to a corner unitary. Extend it by the identity.
 
 After this conjugation $\alpha$ preserves $pDp\cong\mathcal{O}_2$, where its
-restriction is approximately inner by \cite{KirchbergPhillips2000}. Extending the resulting
+restriction is approximately inner by $\mathcal{O}_2$-uniqueness. Extending the resulting
 corner unitary by $1-p$ approximates $\alpha$ on the original tests. Density
 and Theorem~\ref{thm:cu-w-ea} imply extreme amenability. Every automorphism of $D^+$ preserves its unique nonzero proper ideal $D$, and every automorphism
 of $D$ extends uniquely. Restriction is a point-norm topological isomorphism.
 \end{proof}
 
-\begin{proposition}[{\cite[Proposition~7.6]{LupiniCuntz2026}}]\label{prop:cu-rigidity}
+\begin{proposition}\label{prop:cu-rigidity}
+\origin{\cite[Proposition~7.6]{LupiniCuntz2026}}
  The only $H_\varphi$-invariant state on $A$ is $\varphi $. In particular $N_{\mathrm{Aut}(A)}(H_\varphi)=H_\varphi$, and the
 only continuous $\mathrm{Aut}(A)$-equivariant self-map of $S(A)$ is the
 identity.
@@ -1512,9 +1562,10 @@ whole space.
 \end{proof}
 
 \begin{remark}\label{rem:cu-remark-3}
+\source{\cite[Corollary 3.4]{BYMT2017}}
 The norm groups $U(\mathcal{O}_2)$ and $\mathrm{PU}(\mathcal{O}_2)$ are
 nonamenable, by the tracial-barycenter obstruction in Section~\ref{sec:cu-state}. Their UMFs are nonmetrizable: a Polish SIN group with metrizable UMF is
-amenable \cite[Corollary 3.4]{BYMT2017}. These groups differ from both the
+amenable. These groups differ from both the
 point-norm automorphism group and the stabilised unitisation group computed
 above.
 \end{remark}
@@ -1534,17 +1585,20 @@ pointwise convergence on this countable discrete invariant. Preservation of
 operations is closed in the corresponding permutation group, so $Q_B$ is
 Polish. Coefficient information is necessary even for some finite $K$-groups.
 
-\begin{lemma}[Strict multiplier unitaries {\cite[Lemma~8.2]{LupiniCuntz2026}}]\label{lem:cu-strict-ea}
+\begin{lemma}[Strict multiplier unitaries]\label{lem:cu-strict-ea}
 \uses{def:ea, def:strict-topology, def:multipliers}
+\origin{\cite[Lemma~8.2]{LupiniCuntz2026}}
  Let $A$ be a unital separable simple nuclear C*-algebra and put $B=A\otimes\mathcal{K}$. The group $U(M(B))$, equipped with
 the strict topology, is extremely amenable. In particular this applies when $B$ is a stable Kirchberg algebra.
 \end{lemma}
 
 \begin{proof}
 \uses{thm:finite-dimensional}
-The group is Polish. Nuclearity of $A$ is equivalent to the AF-property of $M(B)$ in the strict topology \cite[Theorem~3.3]{NgRuiz2012}: there is an
+\source{\cite[Theorem~3.3]{NgRuiz2012}; \cite[Proposition~4.1(vi)]{NgRuiz2012};
+  \cite{GromovMilman1983}; \cite[Section~2]{GiordanoPestov2007}}
+The group is Polish. Nuclearity of $A$ is equivalent to the AF-property of $M(B)$ in the strict topology: there is an
 increasing sequence of finite-dimensional unital C*-subalgebras $F_n\subset M(B)$ whose union is strictly dense. A Kaplansky-type density
-statement in the same paper \cite[Proposition~4.1(vi)]{NgRuiz2012} then makes $\bigcup_n U(F_n)$ strictly dense in $U(M(B))$.
+theorem for the strict topology then makes $\bigcup_n U(F_n)$ strictly dense in $U(M(B))$.
 
 Stability supplies a coherent amplification that keeps the sequence
 increasing. Identify $B\cong M_n(B)$ and therefore $M(B)\cong M_n(M(B))$.
@@ -1559,33 +1613,30 @@ obeys
 \end{equation*}
 so every strict entourage of $U(F_n)$ contains a Hilbert--Schmidt ball of
 fixed radius, and concentration in a coarser metric is implied by
-concentration in a finer one. On $U(k)$, Gromov--Milman concentration in the
-unnormalized Hilbert--Schmidt metric \cite{GromovMilman1983} bounds the deviation of a $1$-Lipschitz function from its mean by $2e^{-ckt^2}$, and tensorization gives
+concentration in a finer one. On $U(k)$, concentration in the
+unnormalized Hilbert--Schmidt metric bounds the deviation of a $1$-Lipschitz function from its mean by $2e^{-ckt^2}$, and tensorization gives
 the same bound on the product with $k=\min_ik_i$. The amplification above
 forces $\min_ik_i\geq n$. Hence $\bigl(U(F_n)\bigr)_n$ is a L\'evy family
 for the ambient strict entourages. The union $\bigcup_n U(F_n)$ is still
-strictly dense, so $U(M(B))$ is a L\'evy group in the sense of
-Giordano--Pestov \cite[Section~2]{GiordanoPestov2007} and is therefore extremely amenable.
+strictly dense, so $U(M(B))$ is a L\'evy group and is therefore extremely amenable.
 \end{proof}
 
 \begin{remark}\label{rem:cu-remark-4}
 \uses{cor:cu-stable-o2, lem:cu-strict-ea, thm:lupini-cuntz}
+\source{\cite[Theorem~3.11]{KucerovskyNg2009}; \cite{KucerovskyNg2010};
+  \cite[Theorem 4.2(ii)]{NgRuiz2012}}
 The strict topology is essential. This argument concerns point-norm
-automorphisms and does not prove amenability of norm $U(B^+)$. Ku\v{c}erovsk\'y--Ng \cite[Theorem~3.11]{KucerovskyNg2009} obtain fixed points on compact
-metric spaces for the strict unitary group of a stable AH-algebra; that
-statement is close to extreme amenability but is restricted to the AH case.
-The original citation \cite{KucerovskyNg2010} established nuclearity criteria via
-absorbing extensions and does not by itself supply Lemma~\ref{lem:cu-strict-ea}. Ng--Ruiz prove the corresponding structural statement for the projective
-group, namely that $U(M(A\otimes\mathcal{K}))/\mathbb{T}$ is the closure of
-an increasing union of compact subgroups \cite[Theorem 4.2(ii)]{NgRuiz2012}; the
-concentration estimate is what is added here. The lemma is not used for
+automorphisms and does not prove amenability of norm $U(B^+)$. The projective
+group $U(M(A\otimes\mathcal{K}))/\mathbb{T}$ is likewise the closure of
+an increasing union of compact subgroups. The lemma is not used for
 Theorem~\ref{thm:lupini-cuntz}: extreme amenability of $\mathrm{Aut}(D)$ is already
 Corollary~\ref{cor:cu-stable-o2}. It is used only for the Kirchberg table in
 this section.
 \end{remark}
 
-\begin{theorem}[{\cite[Theorem~8.1]{LupiniCuntz2026}}]\label{thm:cu-stable-general}
+\begin{theorem}\label{thm:cu-stable-general}
 \uses{def:strict-topology, def:multipliers}
+\origin{\cite[Theorem~8.1]{LupiniCuntz2026}}
  The total-$K$-theory homomorphism is a continuous
 open surjection 
 \begin{equation*}
@@ -1600,19 +1651,22 @@ where $q_B^*$ denotes pullback of the action.
 
 \begin{proof}
 \uses{cor:cu-cuntz-stable, lem:cu-kernel, lem:cu-strict-ea, thm:brown-stable-isomorphism}
+\source{\cite[Theorem 2.8]{Brown1977};
+  \cite{KirchbergPhillips2000,Phillips2000,RosenbergSchochet1987,DadarlatLoring1996,Dadarlat2005};
+  \cite[Theorem 4.2.1]{Phillips2000}; \cite[Theorem 4.1(b)]{Dadarlat2005}}
 Let 
 \begin{equation*}
 N_B=\overline{\{\mathrm{Ad} u:u\in U(M(B))\}}^{\,\text{point-norm}}.
 \end{equation*}
-Choose a nonzero projection $p\in B$. It is full, and Brown's theorem \cite[Theorem 2.8]{Brown1977} gives $B\cong B_0\otimes\mathcal{K}$ for the unital
+Choose a nonzero projection $p\in B$. It is full, and Brown's theorem gives $B\cong B_0\otimes\mathcal{K}$ for the unital
 Kirchberg algebra $B_0=pBp$. The adjoint map $\mathrm{Ad}\colon U(M(B))\to \mathrm{Aut}(B)$ is continuous for the strict topology on the source and the
 point-norm topology on the target: strict convergence controls $(u_i-u)a$
 and $(u_i-u)a^*$, which bound the two terms in $\mathrm{Ad} u_i(a)-\mathrm{Ad} u(a)$. Lemma~\ref{lem:cu-strict-ea} makes $U(M(B))$ extremely amenable,
 and dense-image permanence makes $N_B$ extremely amenable.
 
 With the standard convention for stable algebras, approximate unitary
-equivalence is implemented by multiplier unitaries. Thus the group denoted $\overline{\mathrm{Inn}}(B)$ in the classification literature is precisely $N_B$. Kirchberg--Phillips classification together with the universal
-multicoefficient theorem \cite{KirchbergPhillips2000,Phillips2000,RosenbergSchochet1987,DadarlatLoring1996,Dadarlat2005} give the exact
+equivalence is implemented by multiplier unitaries. Thus the group usually denoted $\overline{\mathrm{Inn}}(B)$ is precisely $N_B$. Kirchberg--Phillips classification together with the universal
+multicoefficient theorem give the exact
 sequence 
 \begin{equation}  \label{eq:cu-classification-sequence}
 1\longrightarrow N_B\longrightarrow\mathrm{Aut}(B) \xrightarrow{q_B}Q_B\longrightarrow1.
@@ -1620,15 +1674,14 @@ sequence
 Surjectivity can be read directly from those ingredients. The universal
 multicoefficient theorem lifts any $\theta\in Q_B$ to $x\in KK(B,B)$, and
 invertibility of $\theta$ on total $K$-theory makes $x$ invertible. Via $B\cong B_0\otimes\mathcal{K}$ and Morita invariance, regard $x$ as a class
-in $KK(B_0,B_0)$. Stable Kirchberg classification \cite[Theorem 4.2.1]{Phillips2000} then realises the class by an isomorphism of stabilisations,
+in $KK(B_0,B_0)$. Stable Kirchberg classification then realises the class by an isomorphism of stabilisations,
 hence by an automorphism of $B_0\otimes\mathcal{K}\cong B$. The kernel
 assertion in \eqref{eq:cu-classification-sequence} says exactly that trivial
 total $K$-theory class is equivalent to approximate unitary equivalence to
 the identity. Continuity can be checked on representatives: each coefficient 
 $K$-class is represented by a projection or unitary in a fixed coefficient
 algebra and amplification, and a sufficiently small perturbation leaves its
-class unchanged. Dadarlat identifies the corresponding quotient topology on $KK/\overline 0$ with pointwise convergence on total $K$-theory \cite[Theorem
-4.1(b)]{Dadarlat2005}. A continuous surjective homomorphism between Polish
+class unchanged. The corresponding quotient topology on $KK/\overline 0$ is that of pointwise convergence on total $K$-theory. A continuous surjective homomorphism between Polish
 groups is open. Apply Lemma~\ref{lem:cu-kernel} to this topological exact
 sequence. The group $Q_B$ is discrete precisely when $\underline K(B)$ is
 finitely generated. If in addition $Q_B$ is finite, then $M(\mathrm{Aut}(B))\cong Q_B$ as a translation flow; this is the case for the stabilised
@@ -1659,11 +1712,12 @@ exact sequence
 \begin{equation}  \label{eq:cu-total-extension}
 1\longrightarrow(E_B/P_B,+)\longrightarrow Q_B \longrightarrow\mathrm{Aut}(G_0)\times\mathrm{Aut}(G_1)\longrightarrow1.
 \end{equation}
-Quotienting by pure extensions gives the total-$K$-theory ring \cite{RosenbergSchochet1987,DadarlatLoring1996,Dadarlat2005}. No splitting of the displayed sequence is asserted.
+Quotienting by pure extensions gives the total-$K$-theory ring. No splitting of the displayed sequence is asserted.
 Equation \eqref{eq:cu-total-extension} is used algebraically; the topology on $Q_B$ remains pointwise convergence.
 
-\begin{corollary}[{\cite[Corollary~8.4]{LupiniCuntz2026}}]\label{cor:cu-k1zero}
+\begin{corollary}\label{cor:cu-k1zero}
 \uses{thm:ellis}
+\origin{\cite[Corollary~8.4]{LupiniCuntz2026}}
  If $K_1(B)=0$, then, topologically, 
 \begin{equation*}
 Q_B\cong\mathrm{Aut}(K_0(B)),\qquad M(\mathrm{Aut}(B))\cong M(\mathrm{Aut}(K_0(B))).
@@ -1678,8 +1732,9 @@ Both cross-degree extension terms vanish. Restriction is a continuous
 bijection of Polish groups and hence a topological isomorphism.
 \end{proof}
 
-\begin{corollary}[{\cite[Corollary~8.5]{LupiniCuntz2026}}]\label{cor:cu-cuntz-stable}
+\begin{corollary}\label{cor:cu-cuntz-stable}
 \uses{thm:ellis}
+\origin{\cite[Corollary~8.5]{LupiniCuntz2026}}
  For $2\leq n<\infty$, 
 \begin{equation*}
 M(\mathrm{Aut}(\mathcal{O}_n\otimes\mathcal{K})) \cong(\mathbb{Z}/(n-1)\mathbb{Z})^\times.
@@ -1691,7 +1746,8 @@ quotient is trivial.
 
 \begin{proof}
 \uses{rem:cuntz-k-theory}
-Use $K_0(\mathcal{O}_n)=\mathbb{Z}/(n-1)\mathbb{Z}$, $K_0(\mathcal{O}_\infty)=\mathbb{Z}$, and $K_1=0$ \cite{Cuntz1981}. Their automorphism groups
+\source{\cite{Cuntz1981}}
+Use $K_0(\mathcal{O}_n)=\mathbb{Z}/(n-1)\mathbb{Z}$, $K_0(\mathcal{O}_\infty)=\mathbb{Z}$, and $K_1=0$. Their automorphism groups
 are finite and equal to their own universal minimal flows. Table~\ref{eq:cu-cuntz} lists small cases.
 \end{proof}
 
@@ -1711,8 +1767,10 @@ automorphism groups, from Corollary~\protect\ref{cor:cu-k1zero}.}
 \label{eq:cu-cuntz}
 \end{table}
 
-\begin{example}[{\cite[Example~8.6]{LupiniCuntz2026}}]\label{ex:cu-example-1}
-The range theorem \cite[Theorem 4.2.5]{Phillips2000}, followed by stabilisation,
+\begin{example}\label{ex:cu-example-1}
+\origin{\cite[Example~8.6]{LupiniCuntz2026}}
+\source{\cite[Theorem 4.2.5]{Phillips2000}}
+The range theorem, followed by stabilisation,
 realises arbitrary countable graded abelian $K$-groups by stable UCT
 Kirchberg algebras. Let $p$ be prime and $d\geq1$. If $G_0=(\mathbb{Z}/p)^d$
 and $G_1=0$, the UMF is the finite translation group $\mathrm{GL}_d(\mathbb{F}_p)$. If $G_0=\mathbb{Z}[1/p]$ and $G_1=0$, then 
@@ -1723,7 +1781,8 @@ It is discrete because fixing $1$ forces the identity. Its UMF is $C_2\times
 M(\mathbb{Z})$, which is nonmetrizable.
 \end{example}
 
-\begin{example}[{\cite[Example~8.7]{LupiniCuntz2026}}]\label{ex:cu-coefficient}
+\begin{example}\label{ex:cu-coefficient}
+\origin{\cite[Example~8.7]{LupiniCuntz2026}}
  If $G_0=G_1=\mathbb{Z}/2$, the ordinary graded
 automorphism group is trivial. However $P_B=0$, since pure extensions of
 finitely generated groups split, and $E_B=(\mathbb{Z}/2)^2$. Thus $Q_B=(\mathbb{Z}/2)^2$ and the automorphism UMF is its four-point translation
@@ -1731,8 +1790,9 @@ action. Replacing total $K$-theory by the ordinary graded invariant would
 give a wrong answer.
 \end{example}
 
-\begin{proposition}[{\cite[Proposition~8.8]{LupiniCuntz2026}}]\label{prop:cu-finite-k}
+\begin{proposition}\label{prop:cu-finite-k}
 \uses{thm:ellis}
+\origin{\cite[Proposition~8.8]{LupiniCuntz2026}}
  Suppose $G_0,G_1$ are finitely generated. Then $Q_B$
 is countable discrete, and finite exactly when both free ranks are at most
 one. In the finite case, 
@@ -1743,22 +1803,23 @@ If either free rank is at least two, $M(\mathrm{Aut}(B))$ is nonmetrizable.
 \end{proposition}
 
 \begin{proof}
+\source{\cite[Corollary 3.9 and the remark following it]{BYMT2017}; \cite{KPT2005}}
 Pure extensions vanish, and both extension groups are finite. Equation \eqref{eq:cu-total-extension} makes $Q_B$ countable. A countable Polish group
-is discrete by Baire. For $\mathbb{Z}^r\oplus T$, with $T$ finite, the
+is discrete, by the Baire category theorem. For $\mathbb{Z}^r\oplus T$, with $T$ finite, the
 automorphism group maps onto $\mathrm{GL}_r(\mathbb{Z})$ with finite kernel.
 It is finite exactly when $r\leq1$, proving the criterion and the
 cardinality formula. Otherwise $Q_B$ is infinite discrete, hence locally
 compact and noncompact, and therefore has nonmetrizable universal minimal
-flow by Veech's theorem together with \cite[Corollary 3.9 and the remark
-following it]{BYMT2017}; for locally compact groups this is the theorem of
-Kechris--Pestov--Todor\v{c}evi\'c \cite{KPT2005}.
+flow: a locally compact Polish group whose universal minimal flow is metrizable is compact.
 \end{proof}
 
 For general countable $K$-groups, Theorem~\ref{thm:cu-stable-general} is a
 reduction to $Q_B$; it does not assert that every such group's UMF has a
 known geometric model.
 
-\begin{example}[A natural-order flow {\cite[Example~8.9]{LupiniCuntz2026}}]\label{ex:cu-vector-space}
+\begin{example}[A natural-order flow]\label{ex:cu-vector-space}
+\origin{\cite[Example~8.9]{LupiniCuntz2026}}
+\source{\cite[Theorem 8.2(ii)]{KPT2005}}
  For a prime $p$, let $V_p=\bigoplus_{j=1}^{\infty}\mathbb{Z}/p\mathbb{Z}$, viewed as the countable-dimensional vector space
 over $\mathbb{F}_p$, and use the range theorem to choose a stable UCT
 Kirchberg algebra $B_p$ with $K_0(B_p)=V_p$ and $K_1(B_p)=0$. Then 
@@ -1769,11 +1830,12 @@ where $\mathrm{NO}(V_p)$ is the space of those linear orders on $V_p$ whose
 restriction to every finite-dimensional subspace is natural, that is,
 antilexicographic with respect to some ordered basis. It is a closed, hence
 compact, subspace of $2^{V_p\times V_p}$. The last identification is the
-vector-space computation in the KPT correspondence \cite[Theorem 8.2(ii)]{KPT2005}. This gives an infinite, metrizable, nontrivial UMF for a stable
+vector-space computation in the KPT correspondence. This gives an infinite, metrizable, nontrivial UMF for a stable
 Kirchberg automorphism group.
 \end{example}
 
-\begin{example}[Compact $p$-adic flows {\cite[Example~8.10]{LupiniCuntz2026}}]\label{ex:cu-prufer}
+\begin{example}[Compact $p$-adic flows]\label{ex:cu-prufer}
+\origin{\cite[Example~8.10]{LupiniCuntz2026}}
  For a prime $p$ and $d\geq1$, let $C_{p^\infty}$ be the
 Pr\"ufer $p$-group and let $B_{p,d}$ be a stable UCT Kirchberg algebra with $K_0(B_{p,d})=C_{p^\infty}^{\,d}$ and $K_1(B_{p,d})=0$. Then 
 \begin{equation*}
@@ -1792,10 +1854,7 @@ as a translation flow. For $d=1$ this is $\mathbb{Z}_p^\times$.
 \label{sec:st-dynamics}
 
 This subsection and the seven that follow prove Theorems~\ref{thm:st-kk},
-\ref{thm:st-nuclear-norm}, \ref{thm:st-geometric} and~\ref{thm:st-stable-stabilizer},
-following the preprint of Lupini \cite{LupiniStable2026} in its version of 15 September
-2026, which has not been refereed. Citations of the companion preprints point to the
-entries where the cited statement is proved.
+\ref{thm:st-nuclear-norm}, \ref{thm:st-geometric} and~\ref{thm:st-stable-stabilizer}.
 
 All compact spaces are nonempty and Hausdorff. A $G$-flow is a compact space with a jointly continuous $G$-action. It is minimal
 if every orbit is dense. Every flow contains a minimal subflow, by
@@ -1807,11 +1866,10 @@ flow is a singleton.
 Call a topological group \emph{whirly} if every invariant regular Borel
 probability measure in every continuous action on a compact Hausdorff space
 has support contained in the fixed-point set. It is \emph{whirly amenable}
-if it is also amenable; the terminology is Schneider's
-\cite[Corollary~5.7]{Schneider2019}. Whirly amenability implies extreme amenability,
+if it is also amenable. Whirly amenability implies extreme amenability,
 since amenability provides an invariant probability measure and its
 nonempty support consists of fixed points. Whirliness alone does not imply
-amenability \cite{HollSchneider2026}.
+amenability.
 
 We use the following \emph{dense-image principle}. If a continuous
 homomorphism \(f:H\to G\) has dense image, then amenability, extreme
@@ -1823,8 +1881,9 @@ assertions. If \(H\) is whirly, a \(G\)-invariant regular probability
 has support fixed by \(H\), hence by \(G\), proving the third.
 In particular, whirly amenability passes to continuous dense images.
 
-\begin{lemma}[{\cite[Lemma~2.1]{LupiniStable2026}}]\label{lem:st-products}
+\begin{lemma}\label{lem:st-products}
 \uses{def:cu-definition-1, def:ea}
+\origin{\cite[Lemma~2.1]{LupiniStable2026}}
  Finite products of extremely amenable groups are
 extremely amenable. A group with a dense directed union of extremely
 amenable subgroups is extremely amenable. Consequently arbitrary products,
@@ -1848,15 +1907,16 @@ closure, proving whirliness in every case.
 A Polish group is a \emph{L\'evy group} if it has increasing compact
 subgroups with dense union whose Haar probabilities form a concentrating
 family for its group uniformity. Every Polish L\'evy group is whirly
-amenable by \cite[Theorem 1.1 and Remark 1.4]{GlasnerTsirelsonWeiss2005}, and hence extremely
+amenable, and hence extremely
 amenable. We will use the following finite-dimensional input.
 
 The matrix concentration input is the classical Haar concentration
 on \(U(n)\). Its Hilbert--Schmidt form is recorded in
 Lemma~\ref{lem:st-unitary-levy}, and implies operator-norm concentration.
 
-\begin{lemma}[{\cite[Lemma~2.2]{LupiniStable2026}}]\label{lem:st-nonarch-whirly}
+\begin{lemma}\label{lem:st-nonarch-whirly}
 \uses{def:cu-definition-1}
+\origin{\cite[Lemma~2.2]{LupiniStable2026}}
  A Polish non-Archimedean group is whirly
 amenable if and only if it is trivial.
 \end{lemma}
@@ -1871,8 +1931,9 @@ configuration to be fixed, so the faithful action and $Q$ must be trivial.
 The converse is immediate.
 \end{proof}
 
-\begin{proposition}[{\cite[Proposition~2.3]{LupiniStable2026}}]\label{prop:st-transfer}
+\begin{proposition}\label{prop:st-transfer}
 \uses{lem:cu-kernel, def:cu-definition-1}
+\origin{\cite[Proposition~2.3]{LupiniStable2026}}
  The minimal-flow assertion is Lemma~\ref{lem:cu-kernel}; the additional consequences are recorded together here. Let $q:G\to Q$ be a continuous open surjective
 homomorphism, and suppose $N=\ker q$ is extremely amenable. Every minimal $G$-flow factors through $q$, and 
 \begin{equation}  \label{eq:st-transfer}
@@ -1916,7 +1977,8 @@ on $X^N$, is $Q$-invariant. Whirliness of $Q$ therefore gives
 $\operatorname{supp}\mu\subseteq (X^N)^Q=X^G$.
 \end{proof}
 
-\begin{lemma}[{\cite[Lemma~2.4]{LupiniStable2026}}]\label{lem:st-amenable-extensions}
+\begin{lemma}\label{lem:st-amenable-extensions}
+\origin{\cite[Lemma~2.4]{LupiniStable2026}}
  Let $N$ be a closed normal subgroup of a
 topological group $G$. If $N$ and $G/N$ are amenable, then $G$ is amenable.
 \end{lemma}
@@ -1932,7 +1994,8 @@ the continuous affine action factors through $G/N$. Amenability of $G/N$, in
 its equivalent affine fixed-point form, gives a fixed point in $\mathcal{P}(X)^N$. This is a $G$-invariant probability measure on $X$.
 \end{proof}
 
-\begin{lemma}[{\cite[Lemma~2.5]{LupiniStable2026}}]\label{lem:st-amenable-products}
+\begin{lemma}\label{lem:st-amenable-products}
+\origin{\cite[Lemma~2.5]{LupiniStable2026}}
  A topological group with a dense directed
 union of amenable subgroups is amenable. Consequently arbitrary products of
 amenable topological groups are amenable.
@@ -1955,8 +2018,9 @@ Call a topological group \emph{minimally almost periodic} if its Bohr
 compactification is trivial. Equivalently, it has no nontrivial continuous
 finite-dimensional unitary representation.
 
-\begin{corollary}[{\cite[Corollary~2.6]{LupiniStable2026}}]\label{cor:st-finite-dimensional-representations}
+\begin{corollary}\label{cor:st-finite-dimensional-representations}
 \uses{prop:st-transfer}
+\origin{\cite[Corollary~2.6]{LupiniStable2026}}
  Under the hypotheses of
 Proposition~\ref{prop:st-transfer}, pullback along $q$ gives an equivalence
 between the categories of continuous finite-dimensional unitary
@@ -1975,7 +2039,8 @@ open quotient $q$. The converse and the assertion about intertwiners follow
 from surjectivity of $q$.
 \end{proof}
 
-\begin{lemma}[{\cite[Lemma~2.7]{LupiniStable2026}}]\label{lem:st-minap-tools}
+\begin{lemma}\label{lem:st-minap-tools}
+\origin{\cite[Lemma~2.7]{LupiniStable2026}}
  The following statements hold.
 
 \begin{enumerate}
@@ -2003,7 +2068,8 @@ for every continuous finite-dimensional unitary representation $\pi$. Thus $\pi$
 this with triviality of the Bohr compactification.
 \end{proof}
 
-\begin{lemma}[{\cite[Lemma~2.8]{LupiniStable2026}}]\label{lem:st-bohr-finite-products}
+\begin{lemma}\label{lem:st-bohr-finite-products}
+\origin{\cite[Lemma~2.8]{LupiniStable2026}}
  For finitely many topological groups $G_1,\ldots,G_n$, the canonical map induces 
 \begin{equation*}
 b(G_1\times\cdots\times G_n)\cong bG_1\times\cdots\times bG_n. 
@@ -2018,7 +2084,8 @@ continuous extension of $f$ to $bG_1\times bG_2$. The universal property and
 induction prove the assertion.
 \end{proof}
 
-\begin{corollary}[{\cite[Corollary~2.9]{LupiniStable2026}}]\label{cor:st-wreath-minap}
+\begin{corollary}\label{cor:st-wreath-minap}
+\origin{\cite[Corollary~2.9]{LupiniStable2026}}
  For every topological group $E$ and every infinite
 set $I$, with the product topology on $E^I$ and the pointwise topology on $\operatorname{Sym}(I)$, 
 \begin{equation*}
@@ -2050,21 +2117,24 @@ The Bohr counterpart follows from Lemma~\ref{lem:st-bohr-finite-products}:
  b(C\times L)=C\times bL.
 \end{equation}
 
-\begin{lemma}[{\cite[Lemma~2.10]{LupiniStable2026}}]\label{lem:st-locally-compact-umf}
+\begin{lemma}\label{lem:st-locally-compact-umf}
 \uses{thm:ellis}
+\origin{\cite[Lemma~2.10]{LupiniStable2026}}
  For a locally compact Polish group $L$, the
 universal minimal flow $M(L)$ is metrizable if and only if $L$ is compact.
 \end{lemma}
 
 \begin{proof}
-The action of a locally compact group on its universal minimal flow is free;
-see the discussion following Corollary~3.9 in \cite{BYMT2017}. Thus, if $M(L)$
-is metrizable, \cite[Corollary~3.9]{BYMT2017} implies that $L$ is compact. The
+\source{\cite{BYMT2017}; \cite[Corollary~3.9]{BYMT2017}}
+The action of a locally compact group on its universal minimal flow is free, and a
+Polish group whose universal minimal flow is metrizable with a free action is compact; both facts
+are given here without proof. Thus, if $M(L)$ is metrizable, then $L$ is compact. The
 converse follows from the compact-group facts recalled above.
 \end{proof}
 
-\begin{corollary}[{\cite[Corollary~2.11]{LupiniStable2026}}]\label{cor:st-compact-quotient-minimal}
+\begin{corollary}\label{cor:st-compact-quotient-minimal}
 \uses{prop:st-transfer}
+\origin{\cite[Corollary~2.11]{LupiniStable2026}}
  Under the hypotheses of Proposition~\ref{prop:st-transfer}, suppose in addition that $Q$ is compact. Then every minimal 
 $G$-flow is, through $q$, a homogeneous space $Q/L$ for a closed subgroup $L\leq Q$. In particular, every minimal $G$-flow is equicontinuous and
 uniquely ergodic, and 
@@ -2081,7 +2151,7 @@ and $bQ\cong Q$.
 \end{proof}
 
 We also use the Polish open mapping theorem: a continuous surjective
-homomorphism between Polish groups is open \cite[Theorem~1.2.6]{BeckerKechris1996}. The
+homomorphism between Polish groups is open. The
 point-norm automorphism group of a separable $C^*$-algebra is Polish; a
 complete compatible metric is obtained by testing automorphisms and their
 inverses on a countable dense subset of its unit ball. Checking openness
@@ -2106,8 +2176,9 @@ Section~\ref{sec:st-unitaries} gives the multiplier conclusion through
 strict approximation. Its proof uses stable uniqueness and Haar
 concentration and does not depend on the present section.
 
-\begin{theorem}[Strict multiplier unitaries {\cite[Theorem~3.1]{LupiniStable2026}}]\label{thm:st-multiplier-whirly}
+\begin{theorem}[Strict multiplier unitaries]\label{thm:st-multiplier-whirly}
 \uses{def:cu-definition-1, def:ea, def:strict-topology, def:approximate-unit}
+\origin{\cite[Theorem~3.1]{LupiniStable2026}}
  If $B$ is unital, separable, simple, and
 nuclear, put $A=B\otimes\mathcal K$. The inclusion
 \[
@@ -2119,9 +2190,10 @@ whirly amenable, hence extremely amenable.
 
 \begin{proof}
 \uses{thm:st-v}
+\source{\cite{CuntzHigson1987}}
 The strict multiplier-unitary group is Polish because $A$ is separable,
-and norm convergence implies strict convergence. Cuntz--Higson's Kuiper
-theorem makes $U(M(A))$ norm contractible \cite{CuntzHigson1987}. Thus every
+and norm convergence implies strict convergence. Kuiper's theorem for Hilbert modules
+makes $U(M(A))$ norm contractible. Thus every
 $u\in U(M(A))$ is a finite product
 $u=\prod_{j=1}^k\exp(ih_j)$, with $h_j=h_j^*\in M(A)$.
 Let $e_n=1_B\otimes\sum_{\ell=1}^n e_{\ell\ell}$ be the canonical
@@ -2141,17 +2213,19 @@ The dense-image principle now gives the assertion for the strict group.
 
 \begin{remark}\label{rem:st-remark-1}
 \uses{thm:st-v}
+\source{\cite[Theorem~3.3 and Proposition~4.1(vi)]{NgRuiz2012}}
 The strict-density argument above uses stability and the canonical
 projection approximate identity; nuclearity enters only through
-Theorem~\ref{thm:st-v}. Ng--Ruiz establish strict AF approximation and
-unitary density \cite[Theorem~3.3 and Proposition~4.1(vi)]{NgRuiz2012}.
+Theorem~\ref{thm:st-v}. For simple nuclear algebras, strict approximation by finite-dimensional
+subalgebras gives the density of unitaries as well (Lemma~\ref{lem:cu-strict-ea}).
 The proof here obtains whirly amenability directly from the norm group.
 Whether a concentrating family of compact subgroups realises the strict
 multiplier group as a L\'evy group requires a separate construction.
 \end{remark}
 
-\begin{lemma}[{\cite[Lemma~3.3]{LupiniStable2026}}]\label{lem:st-adjoint}
+\begin{lemma}\label{lem:st-adjoint}
 \uses{def:strict-topology}
+\origin{\cite[Lemma~3.3]{LupiniStable2026}}
  The homomorphism $\operatorname{Ad}:U(M(A))_{\mathrm{strict}}\to\operatorname{Aut}(A)
 $ is continuous, and $N_A$ is closed and normal.
 \end{lemma}
@@ -2170,7 +2244,8 @@ whence
 This proves continuity. Every $\alpha\in\operatorname{Aut}(A)$ extends uniquely to $\widetilde\alpha\in\operatorname{Aut}(M(A))$, and $\alpha\operatorname{Ad}(u)\alpha^{-1}=\operatorname{Ad} (\widetilde\alpha(u))$. Thus the image and its closure are normal.
 \end{proof}
 
-\begin{theorem}[{\cite[Theorem~3.4]{LupiniStable2026}}]\label{thm:st-kernel-ea}
+\begin{theorem}\label{thm:st-kernel-ea}
+\origin{\cite[Theorem~3.4]{LupiniStable2026}}
  If $A\cong B\otimes\mathcal{K}$ for a unital separable
 simple nuclear algebra $B$, then $N_A$ is whirly amenable. In particular
 for every stable Kirchberg algebra, without a UCT assumption, $N_A$ is
@@ -2183,10 +2258,11 @@ with the quotient action.
 
 \begin{proof}
 \uses{lem:st-adjoint, prop:st-transfer, thm:st-multiplier-whirly, thm:brown-stable-isomorphism}
+\source{\cite[Theorem~2.8]{Brown1977}}
 Theorem~\ref{thm:st-multiplier-whirly} and Lemma~\ref{lem:st-adjoint} and the dense-image principle prove
 the first assertion. A stable Kirchberg algebra contains a nonzero
 projection $p$. Simplicity makes it full, and $B=pAp$ is unital, separable,
-simple, and nuclear. Brown's full hereditary subalgebra theorem \cite[Theorem~2.8]{Brown1977}
+simple, and nuclear. Brown's full hereditary subalgebra theorem
 gives $B\otimes\mathcal{K}\cong A\otimes\mathcal{K}\cong A$. Apply the first
 assertion to obtain whirly amenability of $N_A$.
 
@@ -2218,14 +2294,13 @@ KK(\alpha)$ is a homomorphism on automorphism groups. Put
 R_A=KL(A,A)=KK(A,A)/\overline{\{0\}}. 
 \end{equation*}
 The closure of zero is taken in the natural topology on $KK(A,A)$. It is an
-ideal by continuity of multiplication. Dadarlat proves that $R_A$ is a
-Polish additive group and that Kasparov products are continuous
-\cite[Proposition~2.8 and Theorem~3.5]{Dadarlat2005}. Point-norm convergence
+ideal by continuity of multiplication. With the quotient topology $R_A$ is a
+Polish additive group, and Kasparov products are continuous. Point-norm convergence
 of homomorphisms induces convergence of their classes: if
 $\varphi_n\to\varphi$ point-norm, then
 $a\mapsto(\varphi_n(a))_{n\in\overline{\mathbb N}}$, with $\varphi(a)$ in
 the coordinate at infinity, is a $^*$-homomorphism into
-$C(\overline{\mathbb N})\otimes B$, so \cite[Theorem~3.3]{Dadarlat2005} gives
+$C(\overline{\mathbb N})\otimes B$, and hence
 $[\varphi_n]\to[\varphi]$.
 
 \subsubsection{The topology and realisation of \(KL\)-units}
@@ -2240,13 +2315,13 @@ The displayed space is closed in $R^2$. Multiplication is $(x,y)(x^{\prime
 two coordinates. Thus $R^\times$ is a Polish group. We use this topology on $R_A^\times$, including when inversion has not separately been shown
 continuous for the subspace topology from $R_A$.
 
-We recall the classification inputs needed without UCT. Every invertible $KK$-class of a stable Kirchberg algebra is represented by an automorphism \cite[Theorem 4.2.1]{Phillips2000}, and two such automorphisms with the same $KK$-class are isotopic \cite[Theorem 4.1.4(2)]{Phillips2000}. Here an isotopy is a
+We recall the classification inputs needed without UCT. Every invertible $KK$-class of a stable Kirchberg algebra is represented by an automorphism, and two such automorphisms with the same $KK$-class are isotopic. Here an isotopy is a
 point-norm continuous path consisting of automorphisms. For unital Kirchberg
 algebras, equality of $KL$-classes of unital homomorphisms is equivalent to
-approximate unitary equivalence \cite[Theorem~5.1(a)]{Dadarlat2005}, the
-converse implication being \cite[Theorem~3.3]{Dadarlat2005}.
+approximate unitary equivalence.
 
-\begin{lemma}[{\cite[Lemma~4.1]{LupiniStable2026}}]\label{lem:st-stable-kl-uniqueness}
+\begin{lemma}\label{lem:st-stable-kl-uniqueness}
+\origin{\cite[Lemma~4.1]{LupiniStable2026}}
  For $\alpha,\beta\in\operatorname{Aut}(A)$, equality of
 their $KL$-classes is equivalent to approximate unitary equivalence by
 multiplier unitaries. Consequently the continuous homomorphism 
@@ -2276,7 +2351,7 @@ w=\sum_{i\geq1}e_{i1}\gamma(e_{1i})
 is a multiplier unitary, and $\operatorname{Ad}(w)\gamma$ fixes every $e_{ij}$. Indeed the
 summands have pairwise orthogonal initial projections $\gamma(e_{ii})$ and
 final projections $e_{ii}$, both summing strictly to one. Hence $\operatorname{Ad} (w)\gamma=\theta\otimes\mathrm{id}_{\mathcal{K}}$ for a unital automorphism $\theta$ of $B$. Passing to the full corner preserves equality of $KL$-classes, since the Morita equivalence and its inverse act continuously by
-Kasparov product. Dadarlat's unital uniqueness theorem makes $\theta$
+Kasparov product. The equivalence for unital homomorphisms recalled above makes $\theta$
 approximately inner. The implementing unitaries $v_n\in U(B)$ give
 multiplier unitaries $v_n\otimes1$, proving the stable assertion.
 
@@ -2288,24 +2363,24 @@ approximate unitary equivalence. Continuity of $\kappa_A$ for \eqref{eq:st-inver
 both $\alpha$ and $\alpha^{-1}$.
 \end{proof}
 
-\begin{lemma}[{\cite[Lemma~4.2]{LupiniStable2026}}]\label{lem:st-kl-realization}
+\begin{lemma}\label{lem:st-kl-realization}
+\origin{\cite[Lemma~4.2]{LupiniStable2026}}
  Every unit of $R_A$ is represented by an
 automorphism of $A$.
 \end{lemma}
 
 \begin{proof}
+\source{\cite[Theorem~8.2.1(i)]{RordamStormer2002};
+  \cite[Proposition~4.1.4]{RordamStormer2002}; \cite[proof of Theorem~5.1(a)]{Dadarlat2005}}
 Choose a full corner $B=pAp$ with $[p]=0$ in $K_0(A)$. To find $p$, take an
 infinite nonzero projection $e$ and a proper subprojection $f<e$ equivalent
 to $e$; then $p=e-f\ne0$ has class zero and is full. Brown's theorem gives $B\otimes\mathcal{K}\cong A$. Thus $B$ is a unital Kirchberg algebra in
 standard form, meaning $[1_B]=0$.
 
-Transport a given unit $x\in R_A$, and its inverse, to $KL(B,B)$. Choose $KK$-lifts of these two classes. The Kirchberg--Phillips existence theorem
-\cite[Theorem~8.2.1(i)]{RordamStormer2002} realises these lifts by full
-homomorphisms into $B\otimes\mathcal{K}$, and
-\cite[Proposition~4.1.4]{RordamStormer2002} cuts them down to unital
+Transport a given unit $x\in R_A$, and its inverse, to $KL(B,B)$. Choose $KK$-lifts of these two classes. The Kirchberg--Phillips existence theorem realises these lifts by full
+homomorphisms into $B\otimes\mathcal{K}$, which can be cut down to unital
 homomorphisms $\varphi,\psi:B\to B$, the unit-class condition being
-automatic in standard form. This is precisely the existence step used in
-\cite[proof of Theorem~5.1(a)]{Dadarlat2005}. Their composites have the identity $KL$-class,
+automatic in standard form. Their composites have the identity $KL$-class,
 so the uniqueness theorem gives $\psi\varphi\approx_u\mathrm{id}_B$ and $\varphi\psi\approx_u\mathrm{id}_B$.
 
 Here are the intertwining details. Choose summable positive numbers $\varepsilon_n$ and increasing finite selfadjoint subsets $F_n$ of the unit
@@ -2347,22 +2422,20 @@ two initially chosen $KK$-lifts to be inverse to one another.
 
 \subsubsection{Path components as Polish subgroups}
 
-In this paper, a subgroup $H$ of a Polish group $G$ is called a \emph{Polish
+A subgroup $H$ of a Polish group $G$ is called a \emph{Polish
 subgroup} if it admits a Polish group topology whose Borel sets are exactly
 those inherited from $G$; this topology need not be the subspace topology. A
 quotient $G/H$, where $H$ is a normal Borel Polish subgroup, is called a 
 \emph{group with a Polish cover}; its quotient topology need not be
-Hausdorff \cite[Remark 1.17]{LupiniDefinableKHomology2020}. This category was introduced by
-Bergfalk--Lupini--Panagiotopoulos in the first part of their work on
-definable homological invariants \cite{BergfalkLupiniPanagiotopoulos2024a} and developed further in the
-second \cite{BergfalkLupiniPanagiotopoulos2024b}. Its full subcategory of abelian groups with a Polish
-cover is the left heart of the derived category of the quasi-abelian
-category of abelian Polish groups \cite{Lupini2024Heart}, while the category of
+Hausdorff. The category of
 groups with a Polish cover and Borel-definable homomorphisms is the exact
 completion, as a regular category, of the homological category of Polish
-groups and continuous homomorphisms \cite{LupiniExactCompletion2026}.
+groups and continuous homomorphisms. Its full subcategory of abelian groups with a Polish
+cover is the left heart of the derived category of the quasi-abelian
+category of abelian Polish groups.
 
-\begin{lemma}[{\cite[Lemma~4.3]{LupiniStable2026}}]\label{lem:st-path-polish}
+\begin{lemma}\label{lem:st-path-polish}
+\origin{\cite[Lemma~4.3]{LupiniStable2026}}
  The identity path component $G_{\mathrm{path}}$ of
 every Polish group $G$ is a normal Borel Polish subgroup.
 \end{lemma}
@@ -2380,7 +2453,8 @@ topology of $P_eG/L_eG$ proves that $G_{\mathrm{path}}$ is a Polish
 subgroup. Normality follows by conjugating paths.
 \end{proof}
 
-\begin{proposition}[{\cite[Proposition~4.4]{LupiniStable2026}}]\label{prop:st-kk-path-cover}
+\begin{proposition}\label{prop:st-kk-path-cover}
+\origin{\cite[Proposition~4.4]{LupiniStable2026}}
  One has 
 \begin{equation*}
 J_A=(\mathsf G_A)_{\mathrm{path}},\qquad \overline{J_A}=N_A. 
@@ -2409,15 +2483,17 @@ The preceding Polish cover agrees definably with the natural cycle
 presentation of the $KK$-unit group. We give the details because this
 conclusion does not require a definable theory of all additive groups $KK(A,B)$.
 
-We use the terminology of \cite[Sections 1.3--1.5]{LupiniDefinableKHomology2020}. A \emph{semidefinable set} is a quotient of a standard Borel space by an analytic
+A \emph{semidefinable set} is a quotient of a standard Borel space by an analytic
 equivalence relation. It is \emph{definable} when the relation is Borel and
 idealistic. A relation is idealistic if its classes admit an assignment of
-proper sigma-filters, with the Borel measurability condition of \cite[Definition 1.6]{LupiniDefinableKHomology2020}; coset relations of Polish subgroups have this
+proper sigma-filters that is Borel measurable in a suitable sense (compare
+Definition~\ref{def:idealistic}); coset relations of Polish subgroups have this
 property. A map between quotient sets is \emph{definable} if it admits a
 Borel lift to the representative spaces. We use the following transfer
 principle:
 
-\begin{theorem}[{\protect\cite[Corollary 1.14]{LupiniDefinableKHomology2020}}]\label{thm:st-definable-transfer}
+\begin{theorem}\label{thm:st-definable-transfer}
+\origin{\cite[Corollary 1.14]{LupiniDefinableKHomology2020}}
  A definable bijection from a definable set to
 a semidefinable set is a definable isomorphism, and its target is definable.
 \end{theorem}
@@ -2429,9 +2505,9 @@ identifies
 KK(A,A)\cong[C_A,C_A],
 \end{equation}
 where brackets denote homotopy classes of homomorphisms and composition
-represents the Kasparov product \cite[Section 5.6]{LupiniDefinableKHomology2020}. The same
-source constructs $KK(A,B)$ as a semidefinable group, with Borel-lifted
-product, but leaves definability for arbitrary coefficient algebras open.
+represents the Kasparov product. In general
+$KK(A,B)$ is a semidefinable group, with Borel-lifted
+product; no definability is claimed for arbitrary coefficient algebras.
 
 Write $\mathcal{H}_A=\operatorname{Hom}_*(C_A,C_A)$ for the Polish space of all, possibly
 nonunital, $^*$-homomorphisms, with point-norm topology. Composition is
@@ -2452,7 +2528,8 @@ represents the inverse of $f$. It is a semidefinable group. Inversion swaps $f,g
 and $g^{\prime }g$; concatenating the paths $g^{\prime }hf^{\prime }$ and $h^{\prime }$, and the paths $fk^{\prime }g$ and $k$, gives the required
 inverse witnesses. These operations have Borel, in fact continuous, lifts.
 
-\begin{proposition}[{\cite[Proposition~4.6]{LupiniStable2026}}]\label{prop:st-definable-kk-units}
+\begin{proposition}\label{prop:st-definable-kk-units}
+\origin{\cite[Proposition~4.6]{LupiniStable2026}}
  The unit group $KK(A,A)^\times$, with the
 witnessed Cuntz presentation $\mathcal{W}_A/{\sim}$, is definable. The
 natural isomorphism 
@@ -2475,8 +2552,9 @@ shows that the induced map on quotients is bijective and that its source is
 definable. Apply Theorem~\ref{thm:st-definable-transfer}.
 \end{proof}
 
-\begin{theorem}[{\cite[Theorem~A]{LupiniStable2026}}]\label{thm:st-kk}
+\begin{theorem}\label{thm:st-kk}
 \uses{def:cu-definition-1}
+\origin{\cite[Theorem~A]{LupiniStable2026}}
  Let $A$ be a stable Kirchberg algebra, with no UCT
 assumption, and put 
 \begin{equation*}
@@ -2512,16 +2590,17 @@ The whirly-amenability equivalence is the additional assertion of
 Proposition~\ref{prop:st-transfer}.
 \end{proof}
 
-Throughout the paper $Q_A=\mathsf G_A/N_A$ denotes this Hausdorff
+From now on $Q_A=\mathsf G_A/N_A$ denotes this Hausdorff
 quotient. Theorem~\ref{thm:st-kk} identifies it with
 $R_A^\times=KL(A,A)^\times$, and Section~\ref{sec:st-total} identifies it,
 under UCT, with $\operatorname{Aut}_\Lambda(\underline K(A))$; the single symbol $Q_A$
 is used for all three descriptions. The kernel $N_A$ is the closure of
-the multiplier-inner automorphisms; the companion unital paper
-\cite{LupiniUnital2026} instead divides by the closure of
-$\operatorname{Ad} U_0(A)$, and its quotient is written $Q_A^0$ there.
+the multiplier-inner automorphisms; for unital algebras, from Section~\ref{sec:un-prelim} on,
+one divides instead by the closure of
+$\operatorname{Ad} U_0(A)$, and the quotient is written $Q_A^0$.
 
-\begin{corollary}[{\cite[Corollary~4.7]{LupiniStable2026}}]\label{cor:st-kirchberg-fd-representations}
+\begin{corollary}\label{cor:st-kirchberg-fd-representations}
+\origin{\cite[Corollary~4.7]{LupiniStable2026}}
  For every stable Kirchberg algebra $A$, without a UCT assumption, pullback along $\kappa_A$ gives an equivalence 
 \begin{equation*}
 \operatorname{Rep}_{\mathrm{fd}}(KL(A,A)^\times)  \simeq  \operatorname{Rep}_{\mathrm{fd}}(\operatorname{Aut}(A)) 
@@ -2543,7 +2622,8 @@ Hausdorff, amenability still has its usual compact-dynamical meaning: every
 continuous action on a compact Hausdorff space admits an invariant
 probability measure.
 
-\begin{corollary}[UCT-free amenability criterion {\cite[Corollary~4.8]{LupiniStable2026}}]\label{cor:st-kirchberg-amenability-no-uct}
+\begin{corollary}[UCT-free amenability criterion]\label{cor:st-kirchberg-amenability-no-uct}
+\origin{\cite[Corollary~4.8]{LupiniStable2026}}
  For every stable Kirchberg algebra $A$, without a UCT assumption, the following are equivalent:
 
 \begin{enumerate}
@@ -2572,7 +2652,8 @@ every action of the latter pulls back to the former. This proves the
 equivalence of (ii) and (iii).
 \end{proof}
 
-\begin{corollary}[Locally compact \(KL\)-quotients {\cite[Corollary~4.9]{LupiniStable2026}}]\label{cor:st-locally-compact-kl}
+\begin{corollary}[Locally compact \(KL\)-quotients]\label{cor:st-locally-compact-kl}
+\origin{\cite[Corollary~4.9]{LupiniStable2026}}
  Let $A$ be a stable Kirchberg algebra,
 without a UCT assumption, and suppose that $KL(A,A)^\times$ is locally
 compact. Then the following are equivalent:
@@ -2602,8 +2683,8 @@ probability measure on the left-translation flow.
 \subsection{Total \(K\)-theory and the automorphism quotient}
 \label{sec:st-total} Throughout this section $A$ is a stable UCT Kirchberg
 algebra. We identify the quotient of Section~\ref{sec:st-definable-kk} in terms
-of total $K$-theory and then describe its phantom kernel. The UCT of
-Rosenberg and Schochet \cite{RosenbergSchochet1987} gives the degree-zero exact sequence 
+of total $K$-theory and then describe its phantom kernel. The universal coefficient theorem (UCT)
+gives the degree-zero exact sequence 
 \begin{equation}  \label{eq:st-uct}
 \begin{split}
 0\longrightarrow \operatorname{Ext}^1_\mathbb{Z}(K_0(A),K_1(A))\oplus \operatorname{Ext}^1_\mathbb{Z}(K_1(A),K_0(A)) \longrightarrow KK(A,A) \\
@@ -2620,7 +2701,7 @@ as well as all coefficient-change operations. The notation $\Lambda$
 includes these operations and their compositions, not only the maps in a
 single displayed sequence.
 
-The universal multicoefficient theorem of Dadarlat--Loring \cite{DadarlatLoring1996}
+The universal multicoefficient theorem
 identifies 
 \begin{equation}  \label{eq:st-umct}
 KL(A,A)\cong\operatorname{Hom}_\Lambda(\underline K(A),\underline K(A)),
@@ -2631,11 +2712,10 @@ KL(A,A)=KK(A,A)/P_A,\qquad  P_A=\operatorname{Pext}^1_\mathbb{Z}(K_0(A),K_1(A)) 
 \end{equation*}
 Here pure extensions are those whose restrictions to finitely generated
 subgroups of the quotient split; $P_A$ is embedded by the UCT. We use
-exactness, not a splitting of the multicoefficient sequence: contrary to the
-statement in \cite{DadarlatLoring1996}, it need not split, as recorded in the discussion
-following \cite[Theorem~1.3]{EilersRestorffRuiz2011}. Dadarlat identifies the topology in \eqref{eq:st-umct} with pointwise
-convergence and, for $A$ in the UCT class, $P_A$ with the closure of zero
-in the natural $KK$-topology \cite[Theorem~4.1 and p.~411]{Dadarlat2005}. On
+exactness, not a splitting of the multicoefficient sequence, which need not split. The topology
+in \eqref{eq:st-umct} is that of pointwise
+convergence and, for $A$ in the UCT class, $P_A$ is the closure of zero
+in the natural $KK$-topology. On
 units the topology of \eqref{eq:st-inverse-pair} is exactly the pointwise
 automorphism topology: if bijections converge pointwise to a bijection,
 their inverses also converge pointwise. Thus the $KL$-unit quotient in
@@ -2649,11 +2729,12 @@ Theorem~\ref{thm:cu-stable-general}:
 \]
 The map is continuous, surjective, and open. Its realisation and
 uniqueness proof, including continuity on coefficient classes, belongs
-to the cited theorem. The strengthened whirly-kernel conclusion follows
+to Theorem~\ref{thm:cu-stable-general}. The strengthened whirly-kernel conclusion follows
 from the norm-unitary theorem and strict approximation, as proved in
 Section~\ref{sec:st-kernel}.
 
-\begin{proposition}[{\cite[Proposition~5.1]{LupiniStable2026}}]\label{prop:st-pure-state-quotient}
+\begin{proposition}\label{prop:st-pure-state-quotient}
+\origin{\cite[Proposition~5.1]{LupiniStable2026}}
  Let $A$ be a stable UCT Kirchberg algebra,
 let $\varphi$ be a pure state, and put $H_\varphi=\operatorname{Aut}(A,\varphi)$.
 Restriction gives a continuous open surjection 
@@ -2684,7 +2765,8 @@ The whirly criterion follows from Proposition~\ref{prop:st-transfer} and
 Lemma~\ref{lem:st-nonarch-whirly}.
 \end{proof}
 
-\begin{corollary}[{\cite[Corollary~5.2]{LupiniStable2026}}]\label{cor:st-aut-bohr}
+\begin{corollary}\label{cor:st-aut-bohr}
+\origin{\cite[Corollary~5.2]{LupiniStable2026}}
 For a stable UCT Kirchberg
 algebra $A$, extreme amenability, amenability, and metrizability of the
 universal minimal flow hold for $\operatorname{Aut}(A)$ exactly when they hold for
@@ -2704,7 +2786,8 @@ since the total-$K$ quotient is a closed permutation group on a countable
 discrete invariant.
 \end{proof}
 
-\begin{corollary}[{\cite[Corollary~5.3]{LupiniStable2026}}]\label{cor:st-closed-preimages}
+\begin{corollary}\label{cor:st-closed-preimages}
+\origin{\cite[Corollary~5.3]{LupiniStable2026}}
  Let $L$ be a closed subgroup of $Q_A=\operatorname{Aut} _\Lambda(\underline K(A))$, and put 
 \begin{equation*}
 G_{A,L}=q_A^{-1}(L). 
@@ -2743,19 +2826,18 @@ r:Q_A\longrightarrow\operatorname{Aut}(G_0)\times\operatorname{Aut}(G_1).
 Surjectivity follows by lifting a graded isomorphism through the UCT and
 using classification; openness follows from the Polish open mapping theorem.
 
-We recall the algebraic extension from
-\cite[Section~8.1]{LupiniCuntz2026}:
+We recall the algebraic extension \eqref{eq:cu-total-extension}:
 \begin{equation}\label{eq:st-ext-kernel}
  1\longrightarrow E_A/P_A\longrightarrow Q_A
  \xrightarrow{r}\operatorname{Aut}(G_0)\times\operatorname{Aut}(G_1)\longrightarrow1.
 \end{equation}
 The kernel is additive, with its inherited topology. No general
-splitting or discreteness is assumed. The square-zero argument belongs
-to the cited proof. We use this sequence to obtain the following
+splitting or discreteness is assumed. We use this sequence to obtain the following
 amenability consequence.
 
 \begin{corollary}[Ordinary \(K\)-theory amenability
-criterion {\cite[Corollary~5.4]{LupiniStable2026}}]\label{cor:st-amenability-k-groups}
+criterion]\label{cor:st-amenability-k-groups}
+\origin{\cite[Corollary~5.4]{LupiniStable2026}}
  For every stable UCT Kirchberg algebra $A$, 
 \begin{equation*}
 \operatorname{Aut}(A)\text{ is amenable}  \quad\Longleftrightarrow\quad  \operatorname{Aut}(K_0(A))\text{
@@ -2775,7 +2857,8 @@ passes to continuous quotients, so amenability of $Q_A$ implies amenability
 of both factors. Finally apply Corollary~\ref{cor:st-aut-bohr}.
 \end{proof}
 
-\begin{corollary}[Vanishing Hausdorff extension kernel {\cite[Corollary~5.5]{LupiniStable2026}}]\label{cor:st-vanishing-ext}
+\begin{corollary}[Vanishing Hausdorff extension kernel]\label{cor:st-vanishing-ext}
+\origin{\cite[Corollary~5.5]{LupiniStable2026}}
 If \(E_A=P_A\), restriction induces a topological isomorphism
 \[
  Q_A\cong\operatorname{Aut}(G_0)\times\operatorname{Aut}(G_1).
@@ -2790,12 +2873,15 @@ theorem. This criterion permits both degrees to be nonzero.
 
 When one \(K\)-group vanishes, the reduction to automorphisms of the
 other is Corollary~\ref{cor:cu-k1zero}; the four-point
-\(K_0=K_1=\mathbb Z/2\) example is its Example~8.7. These existing computations
-are not reproved here. Phantom information, which disappears from the
+\(K_0=K_1=\mathbb Z/2\) example is Example~\ref{ex:cu-coefficient}. These computations
+are not repeated here. Phantom information, which disappears from the
 Hausdorff quotient, is considered next.
 
-\begin{theorem}[Lupini {\cite[Theorems~A and~D]{LupiniStable2026}}, {\cite[Theorem~8.1 and Proposition~8.8]{LupiniCuntz2026}}]\label{thm:lupini-stable}
+\begin{theorem}\label{thm:lupini-stable}
 \uses{prop:ea-normal, def:multipliers, def:nuclear, def:purely-infinite, def:stable-isomorphism}
+\origin{\cite[Theorems~A and~D]{LupiniStable2026};
+  \cite[Theorem~8.1 and Proposition~8.8]{LupiniCuntz2026}}
+\source{\cite{LupiniCuntz2026}; \cite{LupiniStable2026}}
 Let $A$ be a stable Kirchberg algebra, and let $N_A$ be the closure in
 $\mathrm{Aut}(A)$ of the automorphisms $\mathrm{Ad}(u)$, for $u$ a unitary of
 the multiplier algebra of $A$.
@@ -2819,8 +2905,6 @@ the multiplier algebra of $A$.
   $\mathrm{Aut}(A)$ is amenable if and only if both free ranks are at most
   one.
 \end{enumerate}
-Part~(3) is proved in \cite{LupiniCuntz2026}, except for the amenability
-criterion, which is proved in \cite{LupiniStable2026}.
 \end{theorem}
 
 \begin{proof}
@@ -2843,13 +2927,14 @@ Section~\ref{sec:st-computations}.
 
 \begin{example}\label{ex:lupini-stable-cuntz}
 \uses{thm:lupini-stable, rem:cuntz-k-theory}
+\source{\cite{LupiniCuntz2026}}
 For $2\leq n<\infty$, the stabilised Cuntz algebra $\mathcal{O}_n\otimes\mathcal{K}$
 satisfies the UCT, with $K_0=\mathbb{Z}/(n-1)$ and $K_1=0$. When $K_1(A)=0$
 the total K-theory quotient reduces to $\mathrm{Aut}(K_0(A))$, so
 $M(\mathrm{Aut}(\mathcal{O}_n\otimes\mathcal{K}))$ is the translation flow of
 the group $(\mathbb{Z}/(n-1))^\times$ of units of $\mathbb{Z}/(n-1)$; for
 $\mathcal{O}_\infty\otimes\mathcal{K}$, where $K_0=\mathbb{Z}$, it is the
-two-point group $\{1,-1\}$ \cite{LupiniCuntz2026}. In particular, the
+two-point group $\{1,-1\}$. In particular, the
 automorphism groups of $\mathcal{O}_2\otimes\mathcal{K}$ and
 $\mathcal{O}_3\otimes\mathcal{K}$ are extremely amenable.
 \end{example}
@@ -2866,23 +2951,23 @@ group $(\mathbb{Z}/(n-1))^\times$ is trivial.
 \subsection{Explicit \(K\)-theoretic computations}
 \label{sec:st-computations}
 
-\subsubsection{The existing finitely generated computation}
+\subsubsection{Finitely generated \(K\)-theory}
 
 The discreteness, finite-rank criterion, and finite cardinality formula
 for finitely generated \(K\)-groups are
 Proposition~\ref{prop:cu-finite-k}. The stabilised Cuntz flows and
-their table are Corollary~\ref{cor:cu-cuntz-stable}; we do not reproduce
-them. The additional amenability criterion here is
+their table are Corollary~\ref{cor:cu-cuntz-stable}. The amenability criterion is
 Corollary~\ref{cor:st-amenability-k-groups}: in the finitely generated
 family amenability is equivalent to both free ranks being at most one.
-We now turn to infinite invariants and extensions of the existing
-Pr\"ufer and vector-space examples.
+We now turn to infinite invariants and extensions of
+Examples~\ref{ex:cu-vector-space} and~\ref{ex:cu-prufer}.
 
 \subsection{Pure-state stabilisers of stable Kirchberg algebras}\label{sec:st-stable-stabilizers}
 
 We now return to a stable Kirchberg algebra $A$, without UCT. Write $H=\operatorname{Aut} (A,\varphi)$, $N=N_A$, and $L=H\cap N$. The norm-unitary theorem gives a direct proof once the relative inner density is established.
 
-\begin{lemma}[{\cite[Lemma~7.1]{LupiniStable2026}}]\label{lem:st-stable-u0-density}
+\begin{lemma}\label{lem:st-stable-u0-density}
+\origin{\cite[Lemma~7.1]{LupiniStable2026}}
  For every stable Kirchberg algebra $A$, 
 \begin{equation*}
 N_A=\overline{\operatorname{Ad} U_0(1+A)}, 
@@ -2903,8 +2988,9 @@ the equality of the two point-norm closures. Only the strict-density
 part of that theorem is used here.
 \end{proof}
 
-\begin{lemma}[{\cite[Lemma~7.2]{LupiniStable2026}}]\label{lem:st-state-projections}
+\begin{lemma}\label{lem:st-state-projections}
 \uses{def:hereditary}
+\origin{\cite[Lemma~7.2]{LupiniStable2026}}
  For every pure state $\varphi$ of $A$, there
 is an increasing projection approximate identity $(e_n)$ with $\varphi(e_n)=1
 $.
@@ -2928,8 +3014,9 @@ The other corner is similar. Thus $(e_n)$ is an approximate identity of $A$,
 and every $e_n$ fixes the cyclic vector.
 \end{proof}
 
-\begin{lemma}[{\cite[Lemma~7.3]{LupiniStable2026}}]\label{lem:st-stable-marked-inner}
+\begin{lemma}\label{lem:st-stable-marked-inner}
 \uses{def:hereditary}
+\origin{\cite[Lemma~7.3]{LupiniStable2026}}
  Put 
 \begin{equation*}
 D_\varphi=\{a\in A:\varphi(aa^*)=\varphi(a^*a)=0\},\qquad  W^{(0)}=\{u\in
@@ -2939,14 +3026,15 @@ Then $L=\overline{\operatorname{Ad} W^{(0)}}$.
 \end{lemma}
 
 \begin{proof}
-\uses{lem:st-stable-u0-density, lem:st-state-projections, thm:gns, thm:kadison-transitivity, thm:brown-stable-isomorphism}
+\uses{lem:st-stable-u0-density, lem:st-state-projections, thm:gns, thm:kadison-transitivity, thm:brown-stable-isomorphism, prop:cu-stabilizer-density}
+\source{\cite[Property~1.2 and Theorems~3.1 and~4.3]{KishimotoOzawaSakai2003}}
 Fix $\alpha\in L$, a finite test set $F\subset A$, and a tolerance. Apply
-Property~1.2 of \cite{KishimotoOzawaSakai2003}, which holds for every $C^*$-algebra by
-Theorems~3.1 and~4.3 of that paper, to $(F,\varphi)$, obtaining additional tests and a
-tolerance for exact correction of equivalent pure states. The essentiality
+the exact correction of equivalent pure states, used in the proof of
+Proposition~\ref{prop:cu-stabilizer-density}, to $(F,\varphi)$, obtaining additional tests and a
+tolerance. The essentiality
 hypothesis holds: the faithful irreducible image of a simple purely infinite
 algebra contains no nonzero compact operators. By Lemma~\ref{lem:st-stable-u0-density}, choose $v\in U_0(1+A)$ whose conjugation
-approximates $\alpha$ on both sets of tests. Property~1.2 supplies $w\in
+approximates $\alpha$ on both sets of tests. The correction supplies $w\in
 U_0(1+A)$ such that 
 \begin{equation*}
 \varphi\operatorname{Ad} v=\varphi\operatorname{Ad} w,\qquad  \operatorname{Ad} w\approx\mathrm{id}\text{ on }F. 
@@ -2966,8 +3054,9 @@ point-norm. Both $u_n-1$ and its adjoint annihilate $\xi_\varphi$; hence $u_n-1\
 $, and its inclusion induces a $K_1$-isomorphism. Thus $[u_n]=0$ also in $K_1(D_\varphi)$, proving the required density. Conversely, every element of $\operatorname{Ad} W^{(0)}$ fixes $\varphi$ and is multiplier inner, so belongs to $L$.
 \end{proof}
 
-\begin{theorem}[{\cite[Theorem~7.4]{LupiniStable2026}}]\label{thm:st-stable-marked-kernel}
+\begin{theorem}\label{thm:st-stable-marked-kernel}
 \uses{def:hereditary}
+\origin{\cite[Theorem~7.4]{LupiniStable2026}}
  For every stable Kirchberg algebra $A$ and
 every pure state $\varphi$, the group $\operatorname{Aut}(A,\varphi)\cap N_A$ is whirly
 amenable.
@@ -2975,6 +3064,7 @@ amenable.
 
 \begin{proof}
 \uses{lem:st-stable-marked-inner, thm:st-v, thm:gns, thm:kadison-transitivity, thm:brown-stable-isomorphism}
+\source{\cite[Theorem~1.2(i)]{Zhang1992}; \cite[Theorem~2.8]{Brown1977}}
 Kadison transitivity makes \(D_\varphi\) nonzero, and simplicity
 makes this hereditary algebra full. It is \(\sigma\)-unital by
 separability. If it had an identity \(e\), its bidual support would be
@@ -2984,8 +3074,8 @@ of the pure state. For \(a\in A\) with \(\varphi(a)\ne0\),
  (1-e)a(1-e)=\varphi(a)(1-e)\in A.
 \]
 Thus \(1-e\in A\) and \(1\in A\), contradicting nonzero stability.
-So \(D_\varphi\) is nonunital. Zhang's dichotomy \cite[Theorem~1.2(i)]{Zhang1992} makes it stable, and
-Brown's theorem \cite[Theorem~2.8]{Brown1977} identifies it stably with
+So \(D_\varphi\) is nonunital. Zhang's dichotomy makes it stable, and
+Brown's theorem identifies it stably with
 \(A\). Choosing a
 nonzero projection in \(D_\varphi\) expresses it as \(C\otimes\mathcal K\)
 for a unital nuclear Kirchberg corner \(C\). The stable component
@@ -2996,7 +3086,8 @@ Lemma~\ref{lem:st-stable-marked-inner}. Dense-image permanence proves the
 assertion. No extension of a corner automorphism is required.
 \end{proof}
 
-\begin{corollary}[{\cite[Corollary~7.5]{LupiniStable2026}}]\label{cor:st-stable-stabilizer-umf}
+\begin{corollary}\label{cor:st-stable-stabilizer-umf}
+\origin{\cite[Corollary~7.5]{LupiniStable2026}}
  Let $A$ be a stable Kirchberg algebra, $Q_A=\operatorname{Aut}(A)/N_A$, and $H=\operatorname{Aut}(A,\varphi)$ for a pure state $\varphi$.
 Restriction of the quotient map is an open continuous surjection $H\to Q_A$
 with whirly amenable kernel. In particular,
@@ -3012,7 +3103,8 @@ non-Archimedean, in particular under UCT, this occurs exactly when $Q_A=1$.
 
 \begin{proof}
 \uses{lem:st-nonarch-whirly, prop:st-transfer, thm:st-stable-marked-kernel}
-For $\alpha\in\operatorname{Aut}(A)$, pure-state homogeneity \cite[Theorem~2.1]{KishimotoOzawaSakai2003}
+\source{\cite[Theorem~2.1]{KishimotoOzawaSakai2003}}
+For $\alpha\in\operatorname{Aut}(A)$, pure-state homogeneity
 gives $\beta\in\operatorname{AInn}_0(A)\subseteq N_A$ with $\varphi\alpha\beta=\varphi$. Thus $\alpha\beta\in H$ represents
 the same quotient element as $\alpha$, proving surjectivity. The Polish open
 mapping theorem gives openness. Apply Theorem~\ref{thm:st-stable-marked-kernel}
@@ -3022,8 +3114,9 @@ is non-Archimedean. The same transfer theorem for $\operatorname{Aut}(A)$
 identifies both minimal flows with the indicated pullbacks. Surjectivity of $H\to Q_A$ gives the assertion about restriction.
 \end{proof}
 
-\begin{theorem}[{\cite[Theorem~D]{LupiniStable2026}}]\label{thm:st-stable-stabilizer}
+\begin{theorem}\label{thm:st-stable-stabilizer}
 \uses{def:cu-definition-1}
+\origin{\cite[Theorem~D]{LupiniStable2026}}
  Let $A$ be a stable Kirchberg algebra,
 without UCT, and let $\varphi$ be a pure state. Then 
 \begin{equation*}
@@ -3054,7 +3147,8 @@ general UMF formulas.
 
 \subsubsection{Permutations of summand ideals}
 
-\begin{proposition}[{\cite[Proposition~8.1]{LupiniStable2026}}]\label{prop:st-direct-sum}
+\begin{proposition}\label{prop:st-direct-sum}
+\origin{\cite[Proposition~8.1]{LupiniStable2026}}
  For a nonempty finite or countable set $I$, 
 \begin{equation*}
 \operatorname{Aut}(c_0(I,B))\cong E^I\rtimes\operatorname{Sym}(I) 
@@ -3093,7 +3187,8 @@ Proposition~\ref{prop:st-transfer}.
 The whirly assertion follows from the stronger part of Lemma~\ref{lem:st-products}.
 \end{proof}
 
-\begin{corollary}[{\cite[Corollary~8.2]{LupiniStable2026}}]\label{cor:st-direct-sum-bohr-general}
+\begin{corollary}\label{cor:st-direct-sum-bohr-general}
+\origin{\cite[Corollary~8.2]{LupiniStable2026}}
  For every nonzero simple stable $C^*$-algebra $C
 $ and every nonempty set $I$, put $E=\operatorname{Aut}(C)$. With the
 coordinate-permutation action on $(bE)^I$, one has 
@@ -3140,7 +3235,7 @@ lemma. Lemma~\ref{lem:st-amenable-extensions} now proves amenability of the
 semidirect product. The last assertion is Corollary~\ref{cor:st-kirchberg-amenability-no-uct}.
 \end{proof}
 
-For finite $I$, the UMF is the regular $|I|!$-point flow of $\operatorname{Sym}(I)$. For $I=\mathbb{N}$, Glasner--Weiss \cite{GlasnerWeiss2002,Glasner2002Orders} identify $M(\operatorname{Sym}(\mathbb{N}))$ with the compact subspace $\operatorname{LO}(\mathbb{N})\subseteq2^{\mathbb{N}\times\mathbb{N}}$ of strict linear orders. The action is 
+For finite $I$, the UMF is the regular $|I|!$-point flow of $\operatorname{Sym}(I)$. For $I=\mathbb{N}$, the flow $M(\operatorname{Sym}(\mathbb{N}))$ is the compact subspace $\operatorname{LO}(\mathbb{N})\subseteq2^{\mathbb{N}\times\mathbb{N}}$ of strict linear orders (Theorem~\ref{thm:glasner-weiss}). The action is 
 \begin{equation*}
 i<_{\alpha\cdot L}j  \quad\Longleftrightarrow\quad 
 \sigma_\alpha^{-1}(i)<_L\sigma_\alpha^{-1}(j). 
@@ -3153,7 +3248,8 @@ computations.
 
 \subsubsection{Continuous fields over zero-dimensional spaces}
 
-\begin{lemma}[{\cite[Lemma~8.3]{LupiniStable2026}}]\label{lem:st-continuous-maps}
+\begin{lemma}\label{lem:st-continuous-maps}
+\origin{\cite[Lemma~8.3]{LupiniStable2026}}
  If $X$ is compact and zero-dimensional and $E$
 is extremely amenable, respectively whirly amenable, then $C(X,E)$, with
 the compact-open group topology, has the corresponding property.
@@ -3170,7 +3266,8 @@ If $E$ is whirly amenable, those finite products are whirly amenable, so
 the stronger part of the same lemma applies.
 \end{proof}
 
-\begin{proposition}[{\cite[Proposition~8.4]{LupiniStable2026}}]\label{prop:st-field}
+\begin{proposition}\label{prop:st-field}
+\origin{\cite[Proposition~8.4]{LupiniStable2026}}
  For nonempty compact metrizable zero-dimensional $X$, 
 \begin{equation*}
 \operatorname{Aut}(C(X)\otimes B)  \cong C(X,E)\rtimes\operatorname{Homeo}(X) 
@@ -3215,15 +3312,15 @@ amenable.
 
 If $X$ is the Cantor set, let $\mathcal{F}(X)$ be the Vietoris hyperspace of
 nonempty closed subsets. Let $\Phi(X)\subseteq\mathcal{F}(\mathcal{F}(X))$
-be the space of chains maximal under inclusion. Glasner--Weiss \cite[Theorem
-6.1]{GlasnerWeiss2003} prove that $\Phi(X)$ is the universal minimal flow of $\operatorname{Homeo} (X)$. Thus the flow in Proposition~\ref{prop:st-field} is 
+be the space of chains maximal under inclusion. Then $\Phi(X)$ is the universal minimal flow of $\operatorname{Homeo} (X)$ (Theorem~\ref{thm:gw-cantor}). Thus the flow in Proposition~\ref{prop:st-field} is 
 \begin{equation*}
 \alpha\cdot\mathcal{C}=\{h_\alpha(F):F\in\mathcal{C}\}. 
 \end{equation*}
 This is a compact metrizable flow. Zero-dimensionality was used essentially
 in the kernel argument; no extension to arbitrary compact bases is asserted.
 
-\begin{corollary}[{\cite[Corollary~8.5]{LupiniStable2026}}]\label{cor:st-geometric-bohr}
+\begin{corollary}\label{cor:st-geometric-bohr}
+\origin{\cite[Corollary~8.5]{LupiniStable2026}}
  Under the hypotheses of this section, one has 
 \begin{equation*}
 b\operatorname{Aut}(c_0(I,B))\cong\operatorname{Sym}(I)  \quad\text{for finite nonempty }I, 
@@ -3238,17 +3335,17 @@ flows but no nontrivial continuous homomorphisms to compact groups.
 
 \begin{proof}
 \uses{cor:st-direct-sum-bohr-general, prop:st-transfer}
+\source{\cite[Corollary~5.2]{Tsankov2012}}
 Proposition~\ref{prop:st-transfer} reduces the three Bohr compactifications to
 those of $\operatorname{Sym}(I)$, $\operatorname{Sym}(\mathbb{N})$, and $\operatorname{Homeo}(2^{\mathbb{N}})$,
 respectively. The finite case is immediate.
 
-The countable direct-sum assertion also follows, without the extreme-amenability hypothesis, from Corollary~\ref{cor:st-direct-sum-bohr-general}. For the Cantor-field group, use Tsankov's description of the irreducible
+The countable direct-sum assertion also follows, without the extreme-amenability hypothesis, from Corollary~\ref{cor:st-direct-sum-bohr-general}. For the Cantor-field group, use the description of the irreducible
 continuous unitary representations of the automorphism group of an
 $\omega$-categorical structure with weak elimination of imaginaries: each is
 induced from an irreducible representation of the automorphism group of a
-finite algebraically closed substructure \cite[Corollary~5.2]{Tsankov2012}. The countable atomless Boolean algebra, whose
-automorphism group is $\operatorname{Homeo}(2^{\mathbb{N}})$, is one of the structures
-covered there, as the discussion following that corollary records. An
+finite algebraically closed substructure. The countable atomless Boolean algebra, whose
+automorphism group is $\operatorname{Homeo}(2^{\mathbb{N}})$, is one of these structures. An
 induced representation is finite dimensional only if the inducing subgroup
 has finite index; every finite subalgebra larger than $\{0,1\}$ has
 infinitely many conjugates, while the subalgebra $\{0,1\}$ gives only the
@@ -3257,8 +3354,9 @@ continuous unitary representation. By the Peter--Weyl theorem its Bohr
 compactification is trivial.
 \end{proof}
 
-\begin{corollary}[{\cite[Corollary~8.6]{LupiniStable2026}}]\label{cor:st-geometric-amenability}
+\begin{corollary}\label{cor:st-geometric-amenability}
 \uses{cor:st-geometric-bohr, def:lo}
+\origin{\cite[Corollary~8.6]{LupiniStable2026}}
  For every nonempty finite or countable set 
 $I$, the group $\operatorname{Aut}(c_0(I,B))$ is amenable and its universal minimal flow
 is uniquely ergodic. For $I=\mathbb{N}$, the unique measure on $\operatorname{LO}(\mathbb{N})$ is the uniform random-order measure, characterised by 
@@ -3272,16 +3370,17 @@ both minimally almost periodic, but lie on opposite sides of amenability.
 
 \begin{proof}
 \uses{prop:st-direct-sum, prop:st-field, prop:st-transfer}
+\source{\cite[remark following Theorem~6.7]{Tsankov2012}}
 The finitary permutations form a dense directed union of finite groups in $\operatorname{Sym}(\mathbb{N})$, so $\operatorname{Sym}(\mathbb{N})$ is amenable. Invariance forces all $|F|!$ orders on each finite set $F$ to have equal mass; these compatible
 finite distributions define the random-order measure and determine it
 uniquely. The finite symmetric-group case is Haar measure on the regular
-finite flow. The group $\operatorname{Homeo}(2^{\mathbb{N}})$ is nonamenable \cite[remark
-following Theorem~6.7]{Tsankov2012}. Apply Proposition~\ref{prop:st-transfer}, including its unique-measure assertion, to Propositions~\ref{prop:st-direct-sum} and~\ref{prop:st-field}.
+finite flow. The group $\operatorname{Homeo}(2^{\mathbb{N}})$ is nonamenable. Apply Proposition~\ref{prop:st-transfer}, including its unique-measure assertion, to Propositions~\ref{prop:st-direct-sum} and~\ref{prop:st-field}.
 \end{proof}
 
 \subsubsection{Unitisation}
 
-\begin{lemma}[{\cite[Lemma~8.7]{LupiniStable2026}}]\label{lem:st-unitization}
+\begin{lemma}\label{lem:st-unitization}
+\origin{\cite[Lemma~8.7]{LupiniStable2026}}
  If $B$ is nonunital and has no characters,
 restriction induces a topological isomorphism 
 \begin{equation*}
@@ -3301,11 +3400,11 @@ continuous.
 Stable Kirchberg algebras, their sums and fields here, and nonzero
 stable AF algebras have no characters. Their automorphism conclusions
 therefore persist for minimal unitisations. In particular this verifies
-the unitisation assertion in Theorem~\ref{thm:st-geometric}. Weighted
-states on sums of unital fibers are treated in \cite{LupiniUnital2026}.
+the unitisation assertion in Theorem~\ref{thm:st-geometric}.
 
-\begin{theorem}[{\cite[Theorem~E]{LupiniStable2026}}]\label{thm:st-geometric}
+\begin{theorem}\label{thm:st-geometric}
 \uses{cor:st-direct-sum-bohr-general, def:lo, def:maximal-chain}
+\origin{\cite[Theorem~E]{LupiniStable2026}}
  Let $B$ be a stable Kirchberg algebra such that $\operatorname{Aut} (B)$ is extremely amenable. For a nonempty finite set $I$, for $\mathbb{N}$,
 and for the Cantor set $X$, respectively, 
 \begin{align*}
@@ -3334,7 +3433,8 @@ direct-sum automorphism group.
 \end{theorem}
 
 \begin{proof}
-\uses{prop:st-direct-sum, prop:st-field, cor:st-geometric-bohr, cor:st-geometric-amenability, lem:st-unitization, cor:st-direct-sum-bohr-general}
+\uses{prop:st-direct-sum, prop:st-field, cor:st-geometric-bohr, cor:st-geometric-amenability, lem:st-unitization, cor:st-direct-sum-bohr-general, thm:glasner-weiss, thm:gw-cantor}
+\source{\cite{GlasnerWeiss2002,Glasner2002Orders}; \cite[Theorem~6.1]{GlasnerWeiss2003}}
 The hypothesis holds for
 $B=\mathcal{O}_2\otimes\mathcal{K}$ and $B=\mathcal{O}_3\otimes\mathcal{K}$, as recorded at the
 start of this section. By Propositions~\ref{prop:st-direct-sum} and~\ref{prop:st-field}, the
@@ -3342,8 +3442,7 @@ universal minimal flows of $\operatorname{Aut}(c_0(I,B))$ and $\operatorname{Aut
 $\operatorname{Sym}(I)$ and $\operatorname{Homeo}(X)$, through the permutation of summand ideals and the
 induced homeomorphism of $X$. For finite $I$ this is the regular flow of
 $\operatorname{Sym}(I)$. For $I=\mathbb{N}$ and for the Cantor set it is $\operatorname{LO}(\mathbb{N})$ and
-$\Phi(X)$, by the results of Glasner and Weiss recalled above
-\cite{GlasnerWeiss2002,Glasner2002Orders} and \cite[Theorem~6.1]{GlasnerWeiss2003}.
+$\Phi(X)$, by Theorems~\ref{thm:glasner-weiss} and~\ref{thm:gw-cantor}.
 The Bohr compactifications are computed in Corollary~\ref{cor:st-geometric-bohr}, and
 amenability, unique ergodicity and nonamenability in
 Corollary~\ref{cor:st-geometric-amenability}. Lemma~\ref{lem:st-unitization} and the paragraph
@@ -3351,8 +3450,9 @@ following it give the statements after unitisation. The final assertions, for
 nonzero simple stable $C$, are Corollary~\ref{cor:st-direct-sum-bohr-general}.
 \end{proof}
 
-\begin{theorem}[Lupini {\cite[Theorem~E]{LupiniStable2026}}]\label{thm:lupini-stable-geometric}
+\begin{theorem}\label{thm:lupini-stable-geometric}
 \uses{thm:glasner-weiss, thm:gw-cantor}
+\origin{\cite[Theorem~E]{LupiniStable2026}}
 Let $B$ be a stable Kirchberg algebra whose automorphism group is extremely
 amenable, such as $\mathcal{O}_2\otimes\mathcal{K}$. For a nonempty finite set
 $I$ and for the Cantor set $X$,
@@ -3383,7 +3483,7 @@ for the Cantor set $X$ by Theorem~\ref{thm:gw-cantor}.
 
 For this section \(A\) denotes a unital coefficient algebra and
 \(B=A\otimes\mathcal K\) its stabilisation. No separability of \(A\) is
-assumed. In the notation of Section~1 of~\cite{LupiniStable2026}, the group under
+assumed. The group under
 study is \(V_B=U_1(B)_0\); the coefficient
 algebra supplies the finite matrix corners, not a claim about norm
 amenability of \(U(A)\).
@@ -3400,7 +3500,7 @@ group of $W_B$ with $K$-theory,
 \begin{equation}  \label{eq:st-component-identification}
  W_B/V_B\cong K_1(B)_{\mathrm{disc}}
 \end{equation}
-\cite[Section~8.1]{Blackadar1998}, the quotient being discrete because $V_B$
+the quotient being discrete because $V_B$
 is open: every sufficiently small norm neighbourhood of the identity
 consists of unitaries admitting logarithms in $B$. When $B=A\otimes\mathcal K$ we
 write $K_1(B)=K_1(A)$.
@@ -3429,17 +3529,19 @@ directed family of compact subgroups with dense union whose normalised
 Haar probabilities form a L\'evy net; for Polish groups and sequences
 this is the notion already used in Section~\ref{sec:st-dynamics}.
 
-\begin{theorem}[Concentration criterion {\cite[Theorem~10.1]{LupiniStable2026}}]\label{thm:st-schneider}
+\begin{theorem}[Concentration criterion]\label{thm:st-schneider}
 \uses{def:cu-definition-1}
+\origin{\cite[Theorem~10.1]{LupiniStable2026}}
 If a Hausdorff topological group admits a L\'evy net of Borel
 probability measures converging to invariance in the UEB topology,
 then it is whirly amenable.
 \end{theorem}
 
 \begin{proof}
-The general assertion is \cite[Corollary 5.7]{Schneider2019}.
+\source{\cite[Corollary 5.7]{Schneider2019}}
+The general assertion is given here without proof.
 We give a direct proof for the compactly supported regular probabilities
-used in this paper, including the assertion about all invariant measures.
+used in this section, including the assertion about all invariant measures.
 
 First, compactness and joint continuity of a compact \(G\)-flow \(X\)
 imply that, for every real \(f\in C(X)\), the orbit functions
@@ -3509,9 +3611,10 @@ invariant probability with nonempty support.
 
 \subsubsection{A finite-dimensional correction}
 
-We use the following form of published stable uniqueness.
+We use the following form of stable uniqueness.
 
-\begin{theorem}[Dadarlat--Eilers {\cite[Theorem~10.2]{LupiniStable2026}}]\label{thm:st-de}
+\begin{theorem}[Stable uniqueness theorem]\label{thm:st-de}
+\origin{\cite[Theorem~10.2]{LupiniStable2026}}
 Let \(E\) be separable, unital and residually finite dimensional, and
 let \(D\) be unital. Choose separating finite-dimensional unital
 representations \(\pi_k\) of \(E\), each repeated infinitely often,
@@ -3527,14 +3630,15 @@ for every \(a\in E\).
 \end{theorem}
 
 \begin{proof}
-This is \cite[Corollary 4.6]{DadarlatEilers2002}, in its published formulation.
+\source{\cite[Corollary 4.6]{DadarlatEilers2002}; \cite[Section 3.1]{DadarlatEilers2002}}
+The theorem is given here without proof.
 Nuclearity of the source is not a hypothesis. Nuclear homotopies give
 equal \(KK_{\mathrm{nuc}}\)-classes; when either algebra is nuclear,
-\(KK_{\mathrm{nuc}}\) agrees with \(KK\), as explained in
-\cite[Section 3.1]{DadarlatEilers2002}.
+\(KK_{\mathrm{nuc}}\) agrees with \(KK\).
 \end{proof}
 
-\begin{lemma}[Simultaneous scalar-matrix correction {\cite[Lemma~10.3]{LupiniStable2026}}]\label{lem:st-correction}
+\begin{lemma}[Simultaneous scalar-matrix correction]\label{lem:st-correction}
+\origin{\cite[Lemma~10.3]{LupiniStable2026}}
 Let \(D\) be unital and nuclear. Given \(u_1,\ldots,u_m\in U_0(D)\),
 \(\varepsilon>0\), and \(R\in\mathbb N\), there exist \(r\geq R\),
 \(q_1,\ldots,q_m\in U(r)\), and \(t\in U(M_{r+1}(D))\) such that,
@@ -3551,9 +3655,10 @@ one has
 
 \begin{proof}
 \uses{thm:st-de}
+\source{\cite[Theorem~7]{Choi1980}}
 Take the \emph{full} free-group algebra \(E=C^*(\mathbb F_m)\), with
-canonical generators \(g_j\). It is residually finite dimensional:
-\cite[Theorem~7]{Choi1980} proves this for \(m=2\), and the general case
+canonical generators \(g_j\). It is residually finite dimensional.
+For \(m=2\) this is given here without proof, and the general case
 reduces to it: \(\mathbb F_m\) embeds as a subgroup of \(\mathbb F_2\) for every finite
 \(m\), full group $C^*$-algebras of subgroups embed, and residual finite
 dimensionality passes to $C^*$-subalgebras. For \(m=1\) the algebra is
@@ -3589,7 +3694,8 @@ The map is continuous and \(z_1=1\). Connectedness of \(U(r)\)
 therefore puts its entire image in \(U_0(M_{r+1}(D))\).
 No connectedness assumption on \(t\) is needed.
 
-\begin{lemma}[Haar coupling {\cite[Lemma~10.4]{LupiniStable2026}}]\label{lem:st-haar}
+\begin{lemma}[Haar coupling]\label{lem:st-haar}
+\origin{\cite[Lemma~10.4]{LupiniStable2026}}
 Let \(\mu\) be the image of Haar probability on \(U(r)\) under
 \eqref{eq:st-z}. For every \(j\), \(\mu\) and its right \(U_j\)-translate
 admit a coupling supported on pairs at norm distance less than
@@ -3625,15 +3731,16 @@ Scalar matrix inclusion in \(M_r(D)\) is isometric, independently
 of \(D\).
 \end{proof}
 
-\begin{lemma}[{\cite[Lemma~10.5]{LupiniStable2026}}]\label{lem:st-unitary-levy}
+\begin{lemma}\label{lem:st-unitary-levy}
+\origin{\cite[Lemma~10.5]{LupiniStable2026}}
 Haar probability on \(U(r)\), with unnormalized Hilbert--Schmidt
 distance, is a L\'evy family as \(r\to\infty\).
 \end{lemma}
 
 \begin{proof}
-The assertion for \(SU(r)\) is the classical concentration theorem;
-see \cite[Example~2.5]{GiordanoPestov2007}, and \cite[Theorem~5.17]{Meckes2019} for a
-quantitative form that covers \(U(r)\) directly. Let \(S\) be Haar in \(SU(r)\) and let
+\source{\cite[Example~2.5]{GiordanoPestov2007}; \cite[Theorem~5.17]{Meckes2019}}
+The assertion for \(SU(r)\) is the classical concentration theorem, given here without proof;
+it also has a quantitative form that covers \(U(r)\) directly. Let \(S\) be Haar in \(SU(r)\) and let
 \(\theta\) be independent and uniform on \([-\pi,\pi]\).
 Then \(P=e^{i\theta/r}S\) is Haar in \(U(r)\). Indeed its determinant
 is uniform and, conditionally on it, its law is Haar on the
@@ -3647,7 +3754,8 @@ This coupling transfers concentration to \(U(r)\).
 
 \subsubsection{The stable group}
 
-\begin{theorem}[{\cite[Theorem~10.6]{LupiniStable2026}}]\label{thm:st-v}
+\begin{theorem}\label{thm:st-v}
+\origin{\cite[Theorem~10.6]{LupiniStable2026}}
 For every unital nuclear \(A\), the norm group
 \(V_B=U_1(A\otimes\mathcal K)_0\) is whirly amenable.
 \end{theorem}
@@ -3719,8 +3827,9 @@ There is consequently no assertion that projection \(K_0\)-classes
 can be discarded in a fixed matrix corner.
 \end{remark}
 
-\begin{corollary}[Nuclearity of stabilisations of unital algebras {\cite[Corollary~10.8]{LupiniStable2026}}]\label{cor:st-nuclearity}
+\begin{corollary}[Nuclearity of stabilisations of unital algebras]\label{cor:st-nuclearity}
 \uses{def:ea, def:nuclear}
+\origin{\cite[Corollary~10.8]{LupiniStable2026}}
 Let \(B=A\otimes\mathcal K\), with \(A\) unital. The following are equivalent:
 \begin{enumerate}
 \item \(B\) is nuclear;
@@ -3733,43 +3842,44 @@ Let \(B=A\otimes\mathcal K\), with \(A\) unital. The following are equivalent:
 
 \begin{proof}
 \uses{thm:st-v}
+\source{\cite[Theorem~2.6]{AlekseevSchmidtThom2025};
+  \cite[Theorem~2.2]{AlekseevSchmidtThom2025}; \cite[Proposition~3(d)]{Paterson1991};
+  \cite[Theorem~1]{Paterson1991}}
 Nuclearity passes between \(A\) and \(A\otimes\mathcal K\), so Theorem~\ref{thm:st-v} proves (i)\(\Rightarrow\)(iv), and
 (iv)\(\Rightarrow\)(iii)\(\Rightarrow\)(ii) are immediate.
 By \eqref{eq:st-scalar-splitting} and \eqref{eq:st-component-identification}
 the two quotients of \(U(B^+)\) by \(V_B\) are abelian, so amenability of
 \(V_B\) implies (v) by extension stability.
 Put \(D=(A\otimes\mathcal K)^+\). Norm amenability of \(U(D)\) makes \(D\)
-strongly amenable by \cite[Theorem~2.6]{AlekseevSchmidtThom2025}, hence nuclear by Ozawa's
-theorem \cite[Theorem~2.2]{AlekseevSchmidtThom2025}. Its ideal \(A\otimes\mathcal K\) is nuclear, proving
+strongly amenable, hence nuclear. Its ideal \(A\otimes\mathcal K\) is nuclear, proving
 (v)\(\Rightarrow\)(i). Alternatively, and directly: the norm
 metric on \(U(D)\) is bi-invariant, so inversion turns a left-invariant
 mean on bounded norm-uniformly continuous functions into a
-right-invariant mean on the same space; Paterson's invariant function
-space \(B_{22}(D)\) consists of functions uniformly continuous for the
-relative weak topology \cite[Proposition~3(d)]{Paterson1991}, hence also for
-the norm topology, and restricting the right-invariant mean to
-\(B_{22}(D)\) and applying \cite[Theorem~1]{Paterson1991} makes \(D\)
-nuclear. Paterson's criterion is stated for the weak topology on the
+right-invariant mean on the same space. Let \(B_{22}(D)\) be the space of the functions
+\(u\mapsto V(u^*,u)\) on \(U(D)\), for \(V\) a completely bounded bilinear form on \(D\). It
+consists of functions uniformly continuous for the
+relative weak topology, hence also for
+the norm topology, and \(D\) is nuclear if \(B_{22}(D)\) has a right-invariant mean. So the
+restriction of the right-invariant mean to \(B_{22}(D)\) makes \(D\)
+nuclear. This criterion concerns the weak topology on the
 unitary group; the norm topology is finer, so the restriction is
 legitimate.
 \end{proof}
 
 \begin{remark}\label{rem:st-ast}
 \uses{cor:st-cuntz-norm, cor:st-nuclearity}
+\source{\cite[Conjecture~1.1]{AlekseevSchmidtThom2025}; \cite{Rosenberg1977};
+  \cite[Section~4.1]{AlekseevSchmidtThom2025}; \cite[Question~9.3]{LupiniCuntz2026}}
 Corollary~\ref{cor:st-nuclearity} proves the implication from nuclearity to
-norm amenability of the unitary group, which is the open direction of
-\cite[Conjecture~1.1]{AlekseevSchmidtThom2025}, for every algebra of the form
+norm amenability of the unitary group for every algebra of the form
 \(D=(A\otimes\mathcal K)^+\) with \(A\) unital and nuclear. For such a \(D\) the
 quotient tracial state property is automatic. Put \(B=A\otimes\mathcal K\),
 and let \(I\) be a proper closed ideal of \(D\). If \(I\not\subseteq B\),
 then \(D=B+I\), so \(D/I\cong B/(I\cap B)\) is stable. This is
 impossible for the nonzero unital algebra \(D/I\). Hence \(I\subseteq B\),
 and the scalar character \(D\to\mathbb C\) descends to a tracial state on
-\(D/I\). Strong amenability of \((\mathcal O_n\otimes\mathcal K)^+\) was
-already observed by Rosenberg \cite{Rosenberg1977}; the norm
-amenability of its unitary group is asked in \cite[Section~4.1]{AlekseevSchmidtThom2025} and in
-\cite[Question~9.3]{LupiniCuntz2026}, and
-Corollary~\ref{cor:st-cuntz-norm} answers both.
+\(D/I\). In particular \((\mathcal O_n\otimes\mathcal K)^+\) is strongly amenable, and its
+unitary group is amenable in the norm topology by Corollary~\ref{cor:st-cuntz-norm}.
 \end{remark}
 
 \subsubsection{The scalar-and-component flow}
@@ -3780,12 +3890,12 @@ Applied to \(B=A\otimes\mathcal K\), the identifications
 \[
  U(B^+)\cong\mathbb T\times W_B,\qquad W_B/V_B\cong K_1(A)_{\mathrm{disc}};
 \]
-the first is also recalled in \cite[Section~5]{LupiniCuntz2026}, and the
-second can be seen directly by compressing compact paths into finite
+the second can also be seen directly by compressing compact paths into finite
 matrix corners as in the proof of Theorem~\ref{thm:st-v}.
 
-\begin{theorem}[{\cite[Theorem~B]{LupiniStable2026}}]\label{thm:st-nuclear-norm}
+\begin{theorem}\label{thm:st-nuclear-norm}
 \uses{def:cu-definition-1}
+\origin{\cite[Theorem~B]{LupiniStable2026}}
 If \(C\) is unital and nuclear, \(V_{C\otimes\mathcal K}\) is whirly amenable in
 norm, and
 \[
@@ -3813,8 +3923,9 @@ The action is \(u\cdot(z,x)=(\lambda(u)z,[\lambda(u)^{-1}u]\cdot x)\).
 Corollary~\ref{cor:st-nuclearity} gives the nuclearity equivalences.
 \end{proof}
 
-\begin{theorem}[Lupini {\cite[Theorem~B]{LupiniStable2026}}]\label{thm:lupini-stable-norm}
+\begin{theorem}\label{thm:lupini-stable-norm}
 \uses{prop:ea-normal, def:nuclear, def:stable-isomorphism, prop:unitisation}
+\origin{\cite[Theorem~B]{LupiniStable2026}}
 Let $C$ be a unital C*-algebra, let $B=C\otimes\mathcal{K}$, with minimal
 unitisation $B^+$, and give $U(B^+)$ the norm topology. Then $U(B^+)$ is
 amenable if and only if $B$ is nuclear. If $C$ is nuclear, then
@@ -3828,12 +3939,14 @@ $M(U((\mathcal{O}_n\otimes\mathcal{K})^+))\cong\mathbb{T}$ for every $n$.
 
 \begin{proof}
 \uses{thm:st-nuclear-norm}
+\source{\cite{Cuntz1981}}
 The first two assertions are Theorem~\ref{thm:st-nuclear-norm}. For
-$C=\mathcal{O}_n$ one has $K_1(\mathcal{O}_n)=0$ \cite{Cuntz1981}, so the
+$C=\mathcal{O}_n$ one has $K_1(\mathcal{O}_n)=0$, so the
 second factor is a point.
 \end{proof}
 
-\begin{corollary}[{\cite[Corollary~10.10]{LupiniStable2026}}]\label{cor:st-unitary-consequences}
+\begin{corollary}\label{cor:st-unitary-consequences}
+\origin{\cite[Corollary~10.10]{LupiniStable2026}}
 Let \(A\) be unital and nuclear.
 \begin{enumerate}
 \item \(W_B\) is whirly amenable exactly when it is extremely amenable,
@@ -3853,12 +3966,13 @@ descends through \(q_U\) to \(\mathbb T\times K_1(A)\).
 
 \begin{proof}
 \uses{prop:st-transfer, thm:st-v}
+\source{\cite{Pestov2006}}
 For (i), if \(K_1(A)=0\), then \(W_B=V_B\), so use
 Theorem~\ref{thm:st-v}. Conversely, use the quotient by \(V_B\);
 a nontrivial discrete abelian
 group has a nontrivial compact character and cannot be extremely
 amenable. For (ii), a finite group is its own UMF, whereas an
-infinite discrete group has nonmetrizable UMF \cite{Pestov2006}.
+infinite discrete group has nonmetrizable UMF.
 Statement (iii) follows from
 Proposition~\ref{prop:st-transfer}. Amenability in (iv) follows by
 extensions, and the nontrivial scalar quotient \(\mathbb T\) excludes
@@ -3866,7 +3980,8 @@ extreme amenability and hence whirly amenability.
 Statement (v) is the whirly-kernel part of Proposition~\ref{prop:st-transfer}.
 \end{proof}
 
-\begin{example}[{\cite[Example~10.11]{LupiniStable2026}}]\label{ex:st-example-1}
+\begin{example}\label{ex:st-example-1}
+\origin{\cite[Example~10.11]{LupiniStable2026}}
 For a UCT Kirchberg algebra with \(K_1(A)=\mathbb Z/2\), the stabilised
 norm-unitary UMF is
 \(\mathbb T\times\mathbb Z/2\); with \(K_1(A)=\mathbb Z\) it is
@@ -3876,27 +3991,25 @@ The latter is not the Bohr compactification of \(\mathbb Z\).
 
 \subsubsection{The real-rank-zero framework beyond nuclearity}
 
-The conditional component-and-flow theorem for stabilisations of
-Kirchberg algebras is \cite[Theorem~9.1]{LupiniCuntz2026}. The theorem below
-extends that framework to every separable stable real-rank-zero algebra,
-including nonnuclear algebras, and adds the whirly-amenability equivalence
+The theorem below applies to every separable stable real-rank-zero algebra,
+including nonnuclear algebras. It computes the universal minimal flows when the unitary groups are
+amenable, and gives a whirly-amenability equivalence
 together with separate metrizability and Bohr conclusions. Its whirliness
-input is recalled from Lemma~\ref{lem:cu-stable-whirly}.
+input is Lemma~\ref{lem:cu-stable-whirly}.
 
-Here $A$ is again a stable algebra, and $W_A=U_1(A)$, $V_A=(W_A)_0$ in
-the notation fixed in Section~1 of~\cite{LupiniStable2026}; the scalar splitting
+Here $A$ is again a stable algebra, and $W_A=U_1(A)$, $V_A=(W_A)_0$; the scalar splitting
 \eqref{eq:st-scalar-splitting} and the component identification
 \eqref{eq:st-component-identification} apply to it verbatim.
 
-Polish L\'evy groups are whirly by Glasner--Tsirelson--Weiss
-\cite[Theorem 1.1 and Remark 1.4]{GlasnerTsirelsonWeiss2005}. Whirliness passes to topological
+Polish L\'evy groups are whirly. Whirliness passes to topological
 groups generated by continuous images of whirly groups: for an invariant
 probability $\mu$, the same closed set $\operatorname{supp}\mu$ is fixed by each image and
 then by the generated closure. This support argument avoids intersections of
 arbitrarily many measurable sets of full measure.
 
-\begin{proposition}[{\cite[Proposition~10.13]{LupiniStable2026}}]\label{prop:st-whirly}
+\begin{proposition}\label{prop:st-whirly}
 \uses{def:real-rank-zero}
+\origin{\cite[Proposition~10.13]{LupiniStable2026}}
  If $A$ is a separable stable $C^*$-algebra of real rank
 zero, then the norm group $V_A=U_1(A)_0$ is whirly.
 \end{proposition}
@@ -3912,11 +4025,12 @@ are not used. The same fixed-support argument applies.
 
 \begin{remark}\label{rem:st-alternative-whirly}
 \uses{lem:st-stable-u0-density, prop:st-whirly}
+\source{\cite[Theorem~1.2(ii)]{Zhang1992}}
  Proposition~\ref{prop:st-whirly}, together
 with the strict-density argument in Section~\ref{sec:st-kernel}, gives a
 second proof of the whirliness half of Theorem~\ref{thm:st-kernel-ea}.
 Let $A$ be a stable Kirchberg algebra. It has
-real rank zero \cite[Theorem~1.2(ii)]{Zhang1992}, so
+real rank zero, so
 Proposition~\ref{prop:st-whirly} makes $V_A$ whirly in norm, and
 Lemma~\ref{lem:st-stable-u0-density} gives $N_A=\overline{\operatorname{Ad}(V_A)}$ in the
 point-norm topology. The adjoint map $V_A\to N_A$ is continuous, since
@@ -3933,8 +4047,9 @@ of $N_A$ is not supplied by this argument, and is taken from
 Theorem~\ref{thm:st-kernel-ea}.
 \end{remark}
 
-\begin{theorem}[{\cite[Theorem~10.15]{LupiniStable2026}}]\label{thm:st-norm-dichotomy}
+\begin{theorem}\label{thm:st-norm-dichotomy}
 \uses{def:real-rank-zero}
+\origin{\cite[Theorem~10.15]{LupiniStable2026}}
  Let $A$ be a separable stable $C^*$-algebra of
 real rank zero. The following are equivalent:
 
@@ -3984,9 +4099,10 @@ amenability of $V_A$.
 
 \begin{proof}
 \uses{lem:st-locally-compact-umf, prop:st-whirly}
+\source{\cite[Theorem~2.8]{AlekseevSchmidtThom2025}; \cite[Corollary 3.4]{BYMT2017}}
 The scalar splitting \eqref{eq:st-scalar-splitting} shows that $U(A^+)$ is amenable
 exactly when $W_A$ is amenable. Amenability passes to open subgroups and is
-preserved under extensions by amenable groups \cite[Theorem~2.8]{AlekseevSchmidtThom2025}. Since 
+preserved under extensions by amenable groups. Since 
 $V_A$ is open in $W_A$ and the quotient in \eqref{eq:st-component-identification} is
 abelian, $W_A$ is amenable exactly when $V_A$ is amenable. Proposition~\ref{prop:st-whirly} makes the latter equivalent to whirly amenability of $V_A$,
 which implies extreme amenability. Conversely, extreme amenability implies
@@ -3998,15 +4114,16 @@ M(W_A)\cong M(K_1(A)_{\mathrm{disc}}),  \qquad  M(U(A^+))\cong M(\mathbb{T}\time
 \end{equation*}
 The compact-factor rule recalled in Section~\ref{sec:st-dynamics} gives \eqref{eq:st-norm-umf-k1}.
 
-The norm metric makes both $V_A$ and $W_A$ Polish SIN groups. If $M(V_A)$ is
-metrizable, then $V_A$ is amenable by \cite[Corollary 3.4]{BYMT2017}; the
+The norm metric makes both $V_A$ and $W_A$ Polish SIN groups. A Polish SIN group whose universal
+minimal flow is metrizable is amenable. If $M(V_A)$ is
+metrizable, then $V_A$ is therefore amenable; the
 equivalences already proved and the definition of extreme amenability give \eqref{eq:st-va-dichotomy}. If $M(W_A)$ is metrizable, the same result makes $W_A$ amenable, while the universal minimal flow of its discrete quotient $K_1(A)$ is a metrizable factor and hence $K_1(A)$ is finite. Conversely,
 amenability of $W_A$ makes $V_A$ whirly amenable, and finiteness of the
 quotient makes the displayed formula for $M(W_A)$ metrizable. This proves \eqref{eq:st-wa-metrizability}.
 
 For \eqref{eq:st-norm-metrizability}, first suppose the universal minimal flow
 is metrizable. The norm metric makes $U(A^+)$ a Polish SIN group, so it is
-amenable by \cite[Corollary 3.4]{BYMT2017}. The universal minimal flow of the
+amenable by the same result. The universal minimal flow of the
 discrete quotient $K_1(A)$ is a factor. Since $K_1(A)$ is discrete, Lemma~\ref{lem:st-locally-compact-umf} shows that metrizability forces it to be
 finite. Conversely, amenability and finiteness of $K_1(A)$ make \eqref{eq:st-norm-umf-k1} the compact metrizable flow $\mathbb{T}\times K_1(A)$.
 Finally, if $W_A$ is extremely amenable, it is amenable and its discrete
@@ -4017,8 +4134,9 @@ give $W_A=V_A$, which is whirly amenable by the equivalences above.
 Whirly amenability implies extreme amenability, completing the last claim.
 \end{proof}
 
-\begin{corollary}[{\cite[Corollary~10.16]{LupiniStable2026}}]\label{cor:st-norm-bohr}
+\begin{corollary}\label{cor:st-norm-bohr}
 \uses{thm:st-norm-dichotomy}
+\origin{\cite[Corollary~10.16]{LupiniStable2026}}
  Under the hypotheses of Theorem~\ref{thm:st-norm-dichotomy}, the Bohr compactifications are 
 \begin{equation*}
 bV_A=1,\qquad  bW_A\cong b(K_1(A)_{\mathrm{disc}}),\qquad  bU(A^+)\cong b(K_1(A)_{\mathrm{disc}})\times\mathbb{T}. 
@@ -4036,7 +4154,8 @@ universal property of the Bohr compactification, and the last follows from
 the scalar splitting \eqref{eq:st-scalar-splitting}.
 \end{proof}
 
-\begin{corollary}[The remaining stabilised Cuntz cases {\cite[Corollary~10.17]{LupiniStable2026}}]\label{cor:st-cuntz-norm}
+\begin{corollary}[The remaining stabilised Cuntz cases]\label{cor:st-cuntz-norm}
+\origin{\cite[Corollary~10.17]{LupiniStable2026}}
 For \(3\leq n<\infty\), and for \(n=\infty\), the norm group
 \(U_1(\mathcal O_n\otimes\mathcal K)\) is whirly amenable and
 \[
@@ -4047,33 +4166,29 @@ For \(3\leq n<\infty\), and for \(n=\infty\), the norm group
 \begin{proof}
 \uses{thm:lupini-cuntz, thm:st-nuclear-norm}
 Each coefficient algebra is unital nuclear with \(K_1=0\), so apply
-Theorem~\ref{thm:st-nuclear-norm}. The \(n=2\) calculation remains the
-existing result Theorem~\ref{thm:lupini-cuntz}.
+Theorem~\ref{thm:st-nuclear-norm}. The case \(n=2\) is part of Theorem~\ref{thm:lupini-cuntz}.
 \end{proof}
 
 Every stable Kirchberg algebra has a full unital nuclear corner.
 Brown's theorem therefore lets Theorem~\ref{thm:st-nuclear-norm} apply
-to all of them, without UCT. Norm amenability is no longer an unresolved
-input for this class. The conditional real-rank-zero formulation above
+to all of them, without UCT, so that norm amenability is not an additional
+hypothesis for this class. The conditional real-rank-zero formulation above
 retains its purpose for algebras outside the nuclear class.
 
 \subsection{Dynamical inputs}\label{sec:un-prelim}
 
 This subsection and the six that follow prove Theorems~\ref{thm:un-main-kirchberg}
-and~\ref{thm:un-main-af}, following the preprint of Lupini \cite{LupiniUnital2026} in its
-version of 15 September 2026, which has not been refereed. Citations of the companion
-preprints point to the entries where the cited statement is proved.
+and~\ref{thm:un-main-af}.
 
 We use continuous actions on nonempty compact Hausdorff spaces. Extreme
 amenability means that every such action has a fixed point. Whirly
 amenability adds amenability to the requirement that every invariant
 regular probability measure have support in the fixed-point set.
-The following permanence and quotient principles are used in the forms established
-in \cite[Section~2]{LupiniCuntz2026} and
-\cite[Section~2]{LupiniStable2026}; they are recalled as inputs.
+The following permanence and quotient principles are recalled as inputs.
 
-\begin{proposition}[{Permanence and quotient principles, \protect\cite[Section~2]{LupiniCuntz2026} and \protect\cite[Section~2]{LupiniStable2026}}]\label{prop:un-dynamical-inputs}
+\begin{proposition}[Permanence and quotient principles]\label{prop:un-dynamical-inputs}
 \uses{def:cu-definition-1, def:ea, thm:ellis}
+\origin{\cite[Section~2]{LupiniCuntz2026}; \cite[Section~2]{LupiniStable2026}}
 \begin{enumerate}
 \item\label{item:un-dense-permanence} Continuous homomorphisms with dense image preserve extreme and
 whirly amenability. Products with the product topology preserve these
@@ -4104,12 +4219,13 @@ functions that are uniformly bounded and share a modulus of uniform
 continuity. UEB convergence to left invariance means that, for each
 \(g\in G\), the differences between integration against \(\mu_i\) and
 against \(g\mu_i\) tend to zero uniformly over each such family.
-Schneider's criterion \cite[Corollary~5.7]{Schneider2019} implies that every
+Theorem~\ref{thm:st-schneider} implies that every
 Polish L\'evy group is whirly amenable: the Haar measures of its increasing
 compact subgroups concentrate and UEB-converge to invariance.
 
-\begin{lemma}[Samuel-space criterion {\cite[Lemma~2.2]{LupiniUnital2026}}]\label{lem:un-samuel}
+\begin{lemma}[Samuel-space criterion]\label{lem:un-samuel}
 \uses{def:ea, thm:ellis}
+\origin{\cite[Lemma~2.2]{LupiniUnital2026}}
 Let \(H\leq G\) be extremely amenable. Every minimal subflow of
 \(\operatorname{Samuel}(G/H)\) is a model of \(M(G)\).
 In particular, if the right-uniform completion of \(G/H\) is compact
@@ -4128,11 +4244,10 @@ Samuel compactification is the compact uniform completion.
 \end{proof}
 
 Polish automorphism groups and their closed quotients obey the open
-mapping theorem: a continuous surjective homomorphism is open
-\cite[Theorem~1.2.6]{BeckerKechris1996}. This will determine the topology of each
+mapping theorem: a continuous surjective homomorphism is open. This will determine the topology of each
 classification quotient.
 
-\subsection{The alignment input from the Cuntz paper}\label{sec:un-alignment}
+\subsection{The alignment input}\label{sec:un-alignment}
 
 The uniform alignment theorem
 Theorem~\ref{thm:cu-alignment} applies to every simple, separable,
@@ -4149,17 +4264,15 @@ We use the identity-component refinement of this input:
  \max_{a\in F}\left\lVert v(a)-a\right\rVert<\varepsilon,
  \qquad v\in N_A^0.
 \]
-It follows from the cited construction: the corrections produced by
+It follows from the construction: the corrections produced by
 Proposition~\ref{prop:cu-approx-alignment} are endpoints of unitary paths
 starting at one, hence lie in \(U_0(A)\), and the automorphisms of
 Theorem~\ref{thm:cu-alignment} are point-norm limits of adjoint
 actions of finite products of such unitaries. Its limiting adjoint
-actions therefore lie in \(N_A^0\). This observation records the subgroup needed below;
-the UCP-row, Gram-matrix, and alternating-construction proofs remain
-in the Cuntz paper. For unitarily equivalent states we also use the
+actions therefore lie in \(N_A^0\). For unitarily equivalent states we also use the
 exact unitary correction of Proposition~\ref{prop:cu-approx-alignment},
-or equivalently Property~1.2 of \cite{KishimotoOzawaSakai2003}, which holds for every
-$C^*$-algebra by Theorems~3.1 and~4.3 of that paper.
+which is available in every $C^*$-algebra, as recalled in the proof of
+Proposition~\ref{prop:cu-stabilizer-density}.
 
 \subsection{Pure-state stabilisers of unital Kirchberg algebras}
 \label{sec:un-kirchberg-stabilizer}
@@ -4181,8 +4294,9 @@ For \(A=\mathcal O_2\), the following hereditary-algebra identification
 is Lemma~\ref{lem:cu-hereditary}; the point here is its form for every
 unital Kirchberg algebra.
 
-\begin{lemma}[{\cite[Lemma~4.1]{LupiniUnital2026}}]\label{lem:un-hereditary}
+\begin{lemma}\label{lem:un-hereditary}
 \uses{def:pure-state, def:hereditary, def:purely-infinite}
+\origin{\cite[Lemma~4.1]{LupiniUnital2026}}
 The hereditary algebra \(D_\varphi\) is a full, nonunital, stable
 Kirchberg algebra, and
 \[
@@ -4199,6 +4313,8 @@ Furthermore, viewing \(D_\varphi^+=D_\varphi+\mathbb C1_A\) inside \(A\),
 
 \begin{proof}
 \uses{thm:gns, thm:brown-stable-isomorphism}
+\source{\cite[Theorem 1.2]{Zhang1992}; \cite[Theorem 2.8]{Brown1977}; \cite{Cuntz1981};
+  see also \cite[Proposition~8.1.4]{Blackadar1998}}
 The algebra \(D_\varphi\) is hereditary. Kadison transitivity applied
 on a two-dimensional subspace gives a nonzero selfadjoint element
 annihilating \(\xi\), so \(D_\varphi\neq0\); simplicity makes it full.
@@ -4206,9 +4322,9 @@ The support of a pure state is a minimal projection in \(A^{**}\).
 If \(D_\varphi\) had an identity \(e\), its bidual support would give
 \(e=1-s_\varphi\). Thus \(s_\varphi=1-e\) would be a nonzero minimal
 projection in \(A\), contrary to pure infiniteness.
-Zhang's dichotomy \cite[Theorem 1.2]{Zhang1992} makes the nonunital,
+Zhang's dichotomy makes the nonunital,
 \(\sigma\)-unital, purely infinite simple algebra \(D_\varphi\) stable.
-Brown's full-hereditary theorem \cite[Theorem 2.8]{Brown1977} then gives
+Brown's full-hereditary theorem then gives
 the displayed isomorphism and the \(K\)-theory equivalence.
 
 For a unitary, \(\pi(u)\xi=\xi\) is equivalent to
@@ -4218,12 +4334,13 @@ The stable component identification gives
  U_1(D_\varphi)/U_1(D_\varphi)_0\cong K_1(D_\varphi).
 \]
 On the other hand, purely infinite \(K_1\)-injectivity gives
-\(U(A)/U_0(A)\cong K_1(A)\) \cite{Cuntz1981}; see also \cite[Proposition~8.1.4]{Blackadar1998}.
+\(U(A)/U_0(A)\cong K_1(A)\).
 Since the inclusion induces a \(K_1\)-isomorphism, the final equality
 follows.
 \end{proof}
 
-\begin{lemma}[Relative inner approximation {\cite[Lemma~4.2]{LupiniUnital2026}}]\label{lem:un-marked-inner}
+\begin{lemma}[Relative inner approximation]\label{lem:un-marked-inner}
+\origin{\cite[Lemma~4.2]{LupiniUnital2026}}
 One has
 \[
  H^0=\overline{\operatorname{Ad} U_1(D_\varphi)_0}.
@@ -4254,7 +4371,8 @@ Lemma~\ref{lem:un-hereditary} puts \(z\) in \(U_1(D_\varphi)_0\).
 The reverse inclusion in the asserted equality is immediate.
 \end{proof}
 
-\begin{theorem}[{\cite[Theorem~4.3]{LupiniUnital2026}}]\label{thm:un-marked-whirly}
+\begin{theorem}\label{thm:un-marked-whirly}
+\origin{\cite[Theorem~4.3]{LupiniUnital2026}}
 The group \(H^0=\operatorname{Aut}(A,\varphi)\cap\overline{\operatorname{Ad} U_0(A)}\)
 is whirly amenable in the point-norm topology, and hence extremely
 amenable.
@@ -4281,7 +4399,8 @@ group. Its dense adjoint image gives the pure-state stabiliser in
 \subsection{The state space and the Kirchberg product formula}
 \label{sec:un-kirchberg-product}
 
-\begin{lemma}[{\cite[Lemma~5.1]{LupiniUnital2026}}]\label{lem:un-state-minimal}
+\begin{lemma}\label{lem:un-state-minimal}
+\origin{\cite[Lemma~5.1]{LupiniUnital2026}}
 The action \(N^0\curvearrowright S(A)\),
 \(\alpha\cdot\rho=\rho\circ\alpha^{-1}\), is minimal and strongly
 proximal. Its pure states form a comeager orbit.
@@ -4289,9 +4408,11 @@ proximal. Its pure states form a comeager orbit.
 
 \begin{proof}
 \uses{lem:cu-glimm-avoid, lem:glimm-vector-states, thm:real-rank-zero}
+\source{\cite{AkemannAndersonPedersen1986}; \cite[Theorem 1.2]{Zhang1992};
+  \cite[Corollary 6.11.9]{Blackadar1998}; \cite[Theorem 2.1]{KishimotoOzawaSakai2003}}
 Fix \(\rho\in S(A)\), a pure state \(\sigma\), a finite subset \(F\)
 of the unit ball, and \(\varepsilon>0\). Pure-state excision
-\cite{AkemannAndersonPedersen1986} and real rank zero \cite[Theorem 1.2]{Zhang1992} give a nonzero proper projection \(p\)
+and real rank zero give a nonzero proper projection \(p\)
 such that
 \[
  \left\lVert pap-\sigma(a)p\right\rVert<\varepsilon\qquad(a\in F).
@@ -4307,8 +4428,7 @@ One of them, \(z\), has \(\rho(z)\leq1/m\).
 Pure infiniteness gives \(r\leq z\) with \(r\sim1-p\).
 Set \(q=1-r\). Both \(q,r\) are nonzero and
 \([q]=[p]\). Classification of nonzero projections in a purely
-infinite simple algebra gives \(q\sim p\)
-\cite[Corollary 6.11.9]{Blackadar1998}.
+infinite simple algebra gives \(q\sim p\).
 The two equivalences combine to a unitary \(v\) with \(vpv^*=q\).
 
 We can choose \(v\in U_0(A)\). Indeed the full corner \(pAp\) has
@@ -4334,13 +4454,13 @@ For strong proximality, move the barycenter of a probability measure
 on \(S(A)\) towards a pure state. Any cluster point of the translated
 measures has that pure barycenter, so it must be the corresponding
 Dirac measure. Finally, pure-state homogeneity by asymptotically
-inner automorphisms implemented by paths starting at \(1\)
-\cite[Theorem 2.1]{KishimotoOzawaSakai2003} makes the pure states one \(N^0\)-orbit.
+inner automorphisms implemented by paths starting at \(1\) makes the pure states one \(N^0\)-orbit.
 Extreme points of a compact metrizable convex set form a \(G_\delta\).
 Their density then makes this orbit comeager.
 \end{proof}
 
-\begin{proposition}[{\cite[Proposition~5.2]{LupiniUnital2026}}]\label{prop:un-state-completion}
+\begin{proposition}\label{prop:un-state-completion}
+\origin{\cite[Proposition~5.2]{LupiniUnital2026}}
 The orbit map
 \[
  N^0/H^0\longrightarrow P(A),\qquad
@@ -4367,8 +4487,9 @@ Now use Theorem~\ref{thm:un-marked-whirly},
 Lemma~\ref{lem:un-state-minimal}, and Lemma~\ref{lem:un-samuel}.
 \end{proof}
 
-\begin{theorem}[Unital Kirchberg automorphisms {\cite[Theorem~1.1]{LupiniUnital2026}}]\label{thm:un-main-kirchberg}
+\begin{theorem}[Unital Kirchberg automorphisms]\label{thm:un-main-kirchberg}
 \uses{thm:ellis}
+\origin{\cite[Theorem~1.1]{LupiniUnital2026}}
 For every unital Kirchberg algebra \(A\),
 \begin{equation}\label{eq:un-main-kirchberg}
  M(\operatorname{Aut}(A))\cong S(A)\times M(Q_A^0),
@@ -4449,8 +4570,9 @@ in the first coordinate. It is minimal exactly when \(Y\) is
 The UCT assertion follows from Theorem~\ref{thm:un-uct} below.
 \end{proof}
 
-\begin{theorem}[Lupini {\cite[Theorem~1.1]{LupiniUnital2026}}]\label{thm:lupini-unital}
+\begin{theorem}\label{thm:lupini-unital}
 \uses{prop:ea-normal, def:state, def:nuclear, def:purely-infinite}
+\origin{\cite[Theorem~1.1]{LupiniUnital2026}}
 Let $A$ be a unital Kirchberg algebra, let $N^0_A$ be the closure of the
 group of automorphisms $\mathrm{Ad}(u)$ with $u$ in the identity component
 of the unitary group of $A$, and let $q\colon\mathrm{Aut}(A)\to
@@ -4471,6 +4593,7 @@ This is part of Theorem~\ref{thm:un-main-kirchberg}.
 
 \begin{remark}\label{rem:lupini-unital}
 \uses{thm:lupini-unital, thm:lupini-cuntz}
+\source{\cite{LupiniStable2026}; \cite{LupiniUnital2026}}
 For $A=\mathcal{O}_2$ the group $Q^0_A$ is trivial, and
 Theorem~\ref{thm:lupini-unital} recovers part~(3) of
 Theorem~\ref{thm:lupini-cuntz}. The same holds for $\mathcal{O}_n$ with
@@ -4479,8 +4602,8 @@ C*-algebra $A$: then $\mathrm{Aut}(A)=N^0_A$ and
 $M(\mathrm{Aut}(A))\cong S(A)$. For separable stable AF algebras $B$, the map
 $\mathrm{Aut}(B)\to\mathrm{Aut}(K_0(B),K_0(B)^+)$ is continuous, open and
 surjective with extremely amenable kernel, so $M(\mathrm{Aut}(B))$ is again
-computed from the ordered $K_0$-group \cite{LupiniStable2026}; see also Corollary~\ref{cor:af-automorphisms}. The proofs give more
-\cite{LupiniUnital2026}. In the AF case the unitary group, in the norm
+computed from the ordered $K_0$-group; see also Corollary~\ref{cor:af-automorphisms}. The proofs give
+more. In the AF case the unitary group, in the norm
 topology, and the inner automorphism group are \emph{whirly amenable}, a
 property stronger than extreme amenability. In the Kirchberg case $N^0_A$ is
 not amenable; the whirly amenable kernel is the stabiliser in $N^0_A$ of a
@@ -4488,7 +4611,8 @@ pure state, and the state space, the universal minimal flow of $N^0_A$,
 accounts for the rest.
 \end{remark}
 
-\begin{corollary}[Invariant measures for pure-state stabilisers {\cite[Corollary~5.3]{LupiniUnital2026}}]\label{cor:un-marked-measures}
+\begin{corollary}[Invariant measures for pure-state stabilisers]\label{cor:un-marked-measures}
+\origin{\cite[Corollary~5.3]{LupiniUnital2026}}
 Let \(A\) be a unital Kirchberg algebra and \(\varphi\) a pure state.
 Put \(H=\operatorname{Aut}(A,\varphi)\) and \(H^0=H\cap N_A^0\).
 In every compact \(H\)-flow \(X\), any invariant regular probability
@@ -4515,8 +4639,9 @@ For the final assertions use Proposition~\ref{prop:un-dynamical-inputs}\ref{item
 quotient identification in Theorem~\ref{thm:un-main-kirchberg}.
 \end{proof}
 
-\begin{corollary}[{\cite[Corollary~5.4]{LupiniUnital2026}}]\label{cor:un-kirchberg-dynamics}
+\begin{corollary}\label{cor:un-kirchberg-dynamics}
 \uses{thm:ellis}
+\origin{\cite[Corollary~5.4]{LupiniUnital2026}}
 For a unital Kirchberg algebra \(A\):
 \begin{enumerate}
 \item \(\operatorname{Aut}(A)\) and \(N_A^0\) are not amenable.
@@ -4528,6 +4653,7 @@ compactness, and then \(M(\operatorname{Aut}(A))=S(A)\times Q_A^0\).
 \end{corollary}
 
 \begin{proof}
+\source{\cite{Pestov2006}}
 A nontrivial minimal strongly proximal flow has no invariant
 probability measure: translating one would leave it unchanged,
 while strong proximality would make it a Dirac mass at a fixed point.
@@ -4538,7 +4664,7 @@ strongly proximal only when trivial. This proves (ii), using the
 open quotient to factor continuous homomorphisms.
 For (iii), use the product formula and compact metrizability of
 \(S(A)\). A noncompact locally compact group has nonmetrizable
-UMF, whereas a compact group is its own UMF \cite{Pestov2006}.
+UMF, whereas a compact group is its own UMF.
 \end{proof}
 
 \subsection{The residual unital quotient under the UCT}\label{sec:un-uct}
@@ -4578,7 +4704,8 @@ Its topology is pointwise convergence on this countable collection
 of countable discrete groups. Preservation of operations and of the
 unit is closed, so \(T_A\) is a non-Archimedean Polish group.
 
-\begin{theorem}[The unit obstruction {\cite[Theorem~6.1]{LupiniUnital2026}}]\label{thm:un-uct}
+\begin{theorem}[The unit obstruction]\label{thm:un-uct}
+\origin{\cite[Theorem~6.1]{LupiniUnital2026}}
 There is an exact sequence of Polish groups
 \begin{equation}\label{eq:un-uct-sequence}
  1\longrightarrow L_A\longrightarrow Q_A^0
@@ -4599,18 +4726,19 @@ In particular, if \(G_1=0\), then
 \end{theorem}
 
 \begin{proof}
-Ng--Ruiz prove Property~(C) for unital simple nuclear separable UCT
-purely infinite algebras \cite[Theorem~3]{NgRuiz2008}, and identify
-\(N_A/N_A^0\) with \eqref{eq:un-l} through precisely the displayed dense map
-\cite[Theorem~2]{NgRuiz2008}. The latter assumes in addition that the natural map
-\(U(A)/U_0(A)\to K_1(A)\) is an isomorphism; this holds here by pure
-infiniteness, as they note, by \cite{Cuntz1981} and
-\cite[Proposition~8.1.4]{Blackadar1998}.
+\source{\cite[Theorem~3]{NgRuiz2008}; \cite[Theorem~2]{NgRuiz2008}; \cite{Cuntz1981};
+  \cite[Proposition~8.1.4]{Blackadar1998};
+  \cite[Theorem~4.2.1 and Corollary~4.2.2]{Phillips2000}; \cite{DadarlatLoring1996};
+  \cite[Theorem~5.1(a)]{Dadarlat2005}; \cite{RosenbergSchochet1987,Phillips2000}}
+The identification of
+\(N_A/N_A^0\) with \eqref{eq:un-l}, through precisely the displayed dense map, is given here without
+proof. It is known for the unital simple nuclear separable UCT purely infinite algebras \(A\) whose
+natural map
+\(U(A)/U_0(A)\to K_1(A)\) is an isomorphism, and this last condition holds by pure
+infiniteness.
 The identification of \(\operatorname{Aut}(A)/N_A\) with \(T_A\) is the unital
-Kirchberg classification theorem \cite[Theorem~4.2.1 and
-Corollary~4.2.2]{Phillips2000} together with the universal multicoefficient
-theorem \cite{DadarlatLoring1996} and the uniqueness theorem
-\cite[Theorem~5.1(a)]{Dadarlat2005}; the positivity condition appearing in
+Kirchberg classification theorem together with the universal multicoefficient
+theorem and the uniqueness theorem; the positivity condition appearing in
 the stably finite formulations is vacuous in the purely infinite simple
 case.
 These statements give algebraic exactness in \eqref{eq:un-uct-sequence}.
@@ -4630,22 +4758,20 @@ of the exhaustion \(F_n\).
 When \(G_1=0\), \(L_A=0\), and both even UCT extension terms
 vanish. The multicoefficient invariant therefore has precisely the
 unit-preserving \(G_0\)-automorphisms. Equivalently this follows
-directly from unital Kirchberg classification \cite{RosenbergSchochet1987,Phillips2000}.
+directly from unital Kirchberg classification.
 \end{proof}
 
 \begin{remark}\label{rem:un-remark-1}
 \uses{thm:un-uct}
-We cite the theorem numbering of the published Ng--Ruiz paper:
-Theorems~2 and~3 correspond to Theorems~2.7 and~3.1, respectively,
-in the linked 2007 preprint. In that paper the notation for
-the approximately inner group denotes a closure; it does not mean only
+The approximately inner group \(N_A\) is a closure; it does not consist only of
 the algebraically inner automorphisms.
 Sequence~\eqref{eq:un-uct-sequence} is an extension with specified
 topology and conjugation action. These data alone do not supply a
 splitting or determine its extension class.
 \end{remark}
 
-\begin{proposition}[Computing \(L_A\) {\cite[Proposition~6.3]{LupiniUnital2026}}]\label{prop:un-l-computation}
+\begin{proposition}[Computing \(L_A\)]\label{prop:un-l-computation}
+\origin{\cite[Proposition~6.3]{LupiniUnital2026}}
 If \(G_0\) is finitely generated, then
 \[
  L_A=G_1/H_u(G_0,G_1)
@@ -4674,7 +4800,8 @@ If a homomorphism \(r:G_0\to\mathbb Z\) satisfies \(r(u)=1\), the maps
 restriction to each \(F_n\). If \(u=0\), all \(H_n=0\).
 \end{proof}
 
-\begin{proposition}[Finite \(K\)-groups {\cite[Proposition~6.4]{LupiniUnital2026}}]\label{prop:un-finite-k}
+\begin{proposition}[Finite \(K\)-groups]\label{prop:un-finite-k}
+\origin{\cite[Proposition~6.4]{LupiniUnital2026}}
 If \(G_0,G_1\) are finite, \(Q_A^0\) is finite, with
 \[
  \begin{split}
@@ -4692,13 +4819,14 @@ The order formula is not a description of the multiplication in \(Q_A^0\).
 
 \begin{proof}
 \uses{thm:un-uct, thm:un-main-kirchberg}
+\source{\cite{DadarlatLoring1996,Dadarlat2005}}
 The even UCT kernel is the square-zero ideal
 \[
  E=\operatorname{Ext}^1(G_0,G_1)\oplus\operatorname{Ext}^1(G_1,G_0).
 \]
 Pure extensions from finitely generated groups split, so the
 pure-extension subgroup is zero here. The multicoefficient theorem
-\cite{DadarlatLoring1996,Dadarlat2005} identifies the kernel of
+identifies the kernel of
 \(T_A\to\operatorname{Aut}(G_0,u)\times\operatorname{Aut}(G_1)\) with \(1+E\), whose group
 law is addition in \(E\).
 Every lift of a graded automorphism is invertible: lift its inverse,
@@ -4707,8 +4835,10 @@ Counting this exact sequence and \eqref{eq:un-uct-sequence} gives
 the formula. The UMF assertion follows from Theorem~\ref{thm:un-main-kirchberg}.
 \end{proof}
 
-\begin{example}[Two different component effects {\cite[Example~6.5]{LupiniUnital2026}}]\label{ex:un-two-components}
-The range theorem for UCT Kirchberg algebras \cite[Theorem~4.2.5(1)]{Phillips2000} realises
+\begin{example}[Two different component effects]\label{ex:un-two-components}
+\origin{\cite[Example~6.5]{LupiniUnital2026}}
+\source{\cite[Theorem~4.2.5(1)]{Phillips2000}}
+The range theorem for UCT Kirchberg algebras realises
 \((G_0,u,G_1)=(0,0,\mathbb Z/2)\). Here \(T_A=1\), while \(L_A=\mathbb Z/2\).
 All automorphisms are approximately inner, but \(N_A^0\) has index two:
 \[
@@ -4718,7 +4848,8 @@ The example shows why \(\overline{\operatorname{Inn}(A)}\) cannot simply replace
 \(\overline{\operatorname{Ad} U_0(A)}\) in the unital Kirchberg product formula.
 \end{example}
 
-\begin{example}[A profinite unit obstruction {\cite[Example~6.6]{LupiniUnital2026}}]\label{ex:un-profinite}
+\begin{example}[A profinite unit obstruction]\label{ex:un-profinite}
+\origin{\cite[Example~6.6]{LupiniUnital2026}}
 Let \(p\) be prime, and take
 \[
  (G_0,u,G_1)=(\mathbb Z[1/p],1,\mathbb Z).
@@ -4752,7 +4883,8 @@ It is compact. The automorphism UMF is the metrizable space
 The AF argument uses the following estimate, whose independence of the
 number of factors is essential.
 
-\begin{lemma}[Product concentration {\cite[Lemma~8.1]{LupiniUnital2026}}]\label{lem:un-product-concentration}
+\begin{lemma}[Product concentration]\label{lem:un-product-concentration}
+\origin{\cite[Lemma~8.1]{LupiniUnital2026}}
 For positive integers \(d_1,\ldots,d_k\), put
 \[
  K=\prod_{j=1}^k U(d_j),\quad d_*=\min_jd_j,\quad
@@ -4770,8 +4902,9 @@ no restriction on \(k\).
 \end{lemma}
 
 \begin{proof}
-The estimate follows by applying \cite[Theorem 5.17]{Meckes2019}
-to \(f\) and \(-f\). Its proof uses the logarithmic
+\source{\cite[Theorem 5.17]{Meckes2019}}
+The estimate follows by applying to \(f\) and \(-f\) the concentration inequality for products of
+unitary groups, which is given here without proof. Its proof uses the logarithmic
 Sobolev inequality for each matrix group and its tensorization
 with the maximum of the factor constants.
 To obtain the assertion about operator norm, observe
@@ -4785,8 +4918,9 @@ the upper tail estimate makes the measure outside any fixed
 positive neighbourhood tend to zero.
 \end{proof}
 
-\begin{lemma}[Growing block sizes {\cite[Lemma~8.2]{LupiniUnital2026}}]\label{lem:un-block-growth}
+\begin{lemma}[Growing block sizes]\label{lem:un-block-growth}
 \uses{def:af-algebra, def:representation}
+\origin{\cite[Lemma~8.2]{LupiniUnital2026}}
 Let \(A=\overline{\bigcup_n F_n}\) be a unital AF algebra, with
 \(F_n\subseteq F_{n+1}\) finite dimensional and containing \(1_A\).
 Write \(F_n=\bigoplus_{j=1}^{k_n}M_{d_{n,j}}\).
@@ -4823,8 +4957,9 @@ always be restricted to its support and regarded as unital.
 \illustrates{lem:un-block-growth, thm:un-af-unitary}
 \end{figure}
 
-\begin{theorem}[{\cite[Theorem~8.3]{LupiniUnital2026}}]\label{thm:un-af-unitary}
+\begin{theorem}\label{thm:un-af-unitary}
 \uses{def:cu-definition-1, def:ea, def:af-algebra}
+\origin{\cite[Theorem~8.3]{LupiniUnital2026}}
 For a separable unital AF algebra \(A\), the following are equivalent:
 \begin{enumerate}
 \item \(A\) has no nonzero finite-dimensional representations;
@@ -4836,6 +4971,7 @@ For a separable unital AF algebra \(A\), the following are equivalent:
 
 \begin{proof}
 \uses{lem:un-block-growth, lem:un-product-concentration, thm:polar-decomposition}
+\source{\cite[Corollary~5.7]{Schneider2019}}
 Choose \(F_n\) as in Lemma~\ref{lem:un-block-growth}. The compact groups
 \[
  K_n=U(F_n)\cong\prod_jU(d_{n,j})
@@ -4850,7 +4986,7 @@ with dense union has asymptotically invariant Haar measures in the
 UEB topology: given \(u\in U(A)\), approximate it by \(v\in K_m\).
 For \(n\geq m\), Haar invariance under \(v\), together with
 \(\left\lVert ux-vx\right\rVert=\left\lVert u-v\right\rVert\), bounds the error by the common
-continuity modulus. The concentration criterion \cite[Corollary~5.7]{Schneider2019} proves
+continuity modulus. The concentration criterion proves
 (ii)\(\Rightarrow\)(iii), and (iii) implies (iv).
 
 If \(\pi:A\to M_d\) is a nonzero irreducible finite-dimensional
@@ -4863,8 +4999,7 @@ contradicting (iv). Any nonzero finite-dimensional representation
 has an irreducible summand. This proves (iv)\(\Rightarrow\)(i).
 \end{proof}
 
-The concentration arguments for the UHF and fixed-width AF examples
-treated in \cite[Proposition~5.1]{EFHKKL2016} are special cases.
+The concentration arguments for UHF algebras and for fixed-width AF algebras are special cases.
 Here the number of summands at the \(n\)-th stage may grow arbitrarily
 fast. An estimate obtained by a union bound over those summands
 would not suffice; the tensorized concentration bound does.
@@ -4882,10 +5017,11 @@ with kernel
  N_A=\overline{\operatorname{Inn}(A)}
  =\overline{\{\operatorname{Ad}(u):u\in U(A)\}}
 \]
-\cite{Elliott1976}; see also \cite[Exercise~7.7.5]{Blackadar1998}. In particular the inner groups used in
+In particular the inner groups used in
 this formula are not equipped with their discrete topology.
 
-\begin{proposition}[{\cite[Proposition~8.4]{LupiniUnital2026}}]\label{prop:un-af-quotient}
+\begin{proposition}\label{prop:un-af-quotient}
+\origin{\cite[Proposition~8.4]{LupiniUnital2026}}
 The map \eqref{eq:un-af-quotient} is continuous and open.
 Its target is a non-Archimedean Polish group. Its kernel is always
 amenable. If \(A\) has no nonzero finite-dimensional representations,
@@ -4914,8 +5050,9 @@ Theorem~\ref{thm:un-af-unitary} and the continuous adjoint map
 gives whirly amenability of \(N_A\).
 \end{proof}
 
-\begin{theorem}[Unital AF automorphisms {\cite[Theorem~1.2]{LupiniUnital2026}}]\label{thm:un-main-af}
+\begin{theorem}[Unital AF automorphisms]\label{thm:un-main-af}
 \uses{def:cu-definition-1, thm:ellis}
+\origin{\cite[Theorem~1.2]{LupiniUnital2026}}
 Suppose that \(A\) is separable, unital and AF, and has no nonzero
 finite-dimensional representations. Then \(U(A)\) is whirly amenable
 in norm, \(\overline{\operatorname{Inn}(A)}\) is whirly amenable in the point-norm
@@ -4940,8 +5077,9 @@ finite-dimensional representation would be injective, which is
 impossible; thus the representation hypothesis holds.
 \end{proof}
 
-\begin{corollary}[{\cite[Corollary~8.5]{LupiniUnital2026}}]\label{cor:un-af-consequences}
+\begin{corollary}\label{cor:un-af-consequences}
 \uses{thm:un-main-af}
+\origin{\cite[Corollary~8.5]{LupiniUnital2026}}
 For the unital AF algebras in Theorem~\ref{thm:un-main-af},
 \[
  b\operatorname{Aut}(A)\cong b\Gamma_A,\qquad
@@ -4963,7 +5101,8 @@ Apply Proposition~\ref{prop:un-dynamical-inputs}\ref{item:un-kernel-principle}--
 
 \subsubsection{Finite-dimensional algebras and finite sums of simple algebras}
 
-\begin{lemma}[{\cite[Lemma~8.7]{LupiniUnital2026}}]\label{lem:un-finite-af}
+\begin{lemma}\label{lem:un-finite-af}
+\origin{\cite[Lemma~8.7]{LupiniUnital2026}}
 Let \(A\) be finite dimensional and write
 \(A=\bigoplus_{d\in J}M_d(\mathbb C)^{m_d}\), where \(J\) is a finite set of
 distinct positive integers. Then
@@ -4987,7 +5126,8 @@ The finite-dimensional case of the next proposition then returns
 \(M(\operatorname{Aut}(A))=\operatorname{Aut}(A)\) itself, a compact group acting on itself by left
 translation.
 
-\begin{proposition}[Finite sums of simple unital AF algebras {\cite[Proposition~8.8]{LupiniUnital2026}}]\label{prop:un-finite-simple-sum}
+\begin{proposition}[Finite sums of simple unital AF algebras]\label{prop:un-finite-simple-sum}
+\origin{\cite[Proposition~8.8]{LupiniUnital2026}}
 Let
 \[
  A=\bigoplus_{t=1}^s B_t^{m_t}
@@ -5024,8 +5164,9 @@ Proposition~\ref{prop:un-dynamical-inputs}\ref{item:un-dense-permanence}.
 It is open, and Proposition~\ref{prop:un-dynamical-inputs}\ref{item:un-kernel-principle} applies.
 \end{proof}
 
-\begin{theorem}[Lupini {\cite[Theorem~1.2]{LupiniUnital2026}}]\label{thm:lupini-af}
+\begin{theorem}\label{thm:lupini-af}
 \uses{prop:ea-normal, def:af-algebra, def:dimension-group, cor:af-automorphisms, cor:automorphisms-compacts}
+\origin{\cite[Theorem~1.2]{LupiniUnital2026}}
 Let $A$ be a separable unital AF algebra with no nonzero finite-dimensional
 representations, and let $\Gamma_A$ be the group of automorphisms of the
 scaled dimension group $(K_0(A),K_0(A)^+,[1_A])$, with the topology of
@@ -5062,8 +5203,9 @@ groups, despite having many characters. At the other extreme,
 matrix algebras retain nontrivial compact inner groups.
 In general these behaviours occur over a nontrivial space of ideals.
 
-\begin{proposition}[A finite-dimensional obstruction in the kernel {\cite[Proposition~9.1]{LupiniUnital2026}}]\label{prop:un-fd-obstruction}
+\begin{proposition}[A finite-dimensional obstruction in the kernel]\label{prop:un-fd-obstruction}
 \uses{def:ea}
+\origin{\cite[Proposition~9.1]{LupiniUnital2026}}
 If a unital AF algebra \(A\) has an irreducible representation
 \(\pi:A\to M_d\) with \(d\geq2\), then \(N_A=\overline{\operatorname{Inn}(A)}\)
 has a continuous surjection onto \(\operatorname{PU}(d)\).
@@ -5086,7 +5228,8 @@ Even this obstruction does not describe all residual dynamics of
 \(N_A\). A basic test class is a continuous matrix bundle over a
 zero-dimensional compact space.
 
-\begin{proposition}[The homogeneous AF test class {\cite[Proposition~9.2]{LupiniUnital2026}}]\label{prop:un-gauge}
+\begin{proposition}[The homogeneous AF test class]\label{prop:un-gauge}
+\origin{\cite[Proposition~9.2]{LupiniUnital2026}}
 Let \(X\) be a nonempty compact metrizable zero-dimensional space
 and \(d\geq2\). For \(A=C(X,M_d)\), one has topological isomorphisms
 \[
@@ -5147,3 +5290,101 @@ Thus Problem~\ref{rem:un-general-af} is precisely the part of the
 arbitrary-unital-AF case not covered by Theorem~\ref{thm:un-main-af};
 the general realisation of a UMF as a minimal Samuel subflow does
 not resolve this AF-specific problem.
+
+\history
+
+Gromov and Milman showed in 1983 that the unitary group of an infinite-dimensional Hilbert space, with
+the strong topology, is extremely amenable \cite{GromovMilman1983}. Giordano and Pestov extended this
+to operator algebras: a von Neumann algebra is approximately finite-dimensional if and only if its
+unitary group, with the strong topology, is the product of a compact group and an extremely amenable
+group. They announced this in 2002 \cite[Corollary~3.6]{GiordanoPestov2002} and gave a full proof in
+2007 \cite[Lemma~3.2 and Theorem~3.3]{GiordanoPestov2007}, with a consequence for the weak topology on
+the unitary groups of nuclear C*-algebras \cite[Theorem~3.8]{GiordanoPestov2007}. Lupini identified the
+compact factor, and with it the universal minimal flows of Section~\ref{sec:pw-operator}, in a preprint
+\cite{LupiniPointwise2026}; that the universal minimal flow does not change under completion is taken
+from Basso and Zucker \cite[Fact~2.3]{BassoZucker2021}.
+
+Two questions led to the results on the norm and point-norm topologies. Eagle, Farah, Hart, Kadets,
+Kalashnyk and Lupini proved in 2016 that the automorphism groups of UHF algebras are extremely amenable
+\cite[Proposition~5.1]{EFHKKL2016}, and asked whether the same holds for every strongly self-absorbing
+C*-algebra. Alekseev, Schmidt and Thom conjectured that the unitary group of a unital separable
+C*-algebra is amenable in the norm topology if and only if the algebra is nuclear and all its nonzero
+quotients have tracial states \cite[Conjecture~1.1]{AlekseevSchmidtThom2025}. They singled out
+$(\mathcal{O}_n\otimes\mathcal{K})^+$ \cite[Section~4.1]{AlekseevSchmidtThom2025}, whose strong
+amenability Rosenberg had shown in 1977 \cite{Rosenberg1977}. The algebras $\mathcal{O}_n$ were
+introduced by Cuntz \cite{Cuntz1977}, who also computed their K-theory \cite{Cuntz1981}. A preprint of
+Lupini, in its version of 12 September 2026, answers the first question in the negative and the second
+in the affirmative for $n=2$, by Theorems~\ref{thm:lupini-cuntz} and~\ref{thm:cu-finite-main}
+\cite{LupiniCuntz2026}. It asks for the other $n$ \cite[Question~9.3]{LupiniCuntz2026}, and a second
+preprint, of 15 September 2026, settles them \cite{LupiniStable2026}; there
+Theorem~\ref{thm:st-norm-dichotomy} extends \cite[Theorem~9.1]{LupiniCuntz2026}. A third preprint of the
+same date treats unital Kirchberg algebras and AF algebras \cite{LupiniUnital2026}. The section follows
+these three preprints from Section~\ref{sec:cu-prelim} on. In Theorem~\ref{thm:lupini-stable}, part~(3)
+is proved in the first of them, except for the criterion of amenability, which is in the second. None
+of the preprints of Lupini has been refereed.
+
+The proofs rest on the theory of purely infinite C*-algebras. Kirchberg and Phillips proved that every
+separable exact C*-algebra embeds in $\mathcal{O}_2$, and compared such embeddings, also for continuous
+fields \cite{KirchbergPhillips2000,KirchbergPhillipsFields2000}. The classification of Kirchberg
+algebras is used in the form given by Phillips \cite[Theorems~4.1.4(2) and~4.2.1]{Phillips2000} and in
+the book of R{\o}rdam and St{\o}rmer \cite{RordamStormer2002}. Zhang showed that a $\sigma$-unital
+purely infinite simple C*-algebra is unital or stable \cite{Zhang1992}, and Brown that a full hereditary
+subalgebra is stably isomorphic to the whole algebra \cite{Brown1977}. Kishimoto, Ozawa and Sakai proved
+in 2003 that the pure states of a separable simple C*-algebra form one orbit of its automorphism group
+\cite{KishimotoOzawaSakai2003}; for UHF algebras this goes back to Powers. The approximation of states by
+vector states is due to Glimm \cite{Glimm1961}, and the excision of pure states to Akemann, Anderson and
+Pedersen \cite{AkemannAndersonPedersen1986}. For real rank zero see also \cite{BrownPedersen1991}, and
+for the standard facts Blackadar's books \cite{Blackadar2006}, \cite[Section~8.1]{Blackadar1998}. For the
+crossed product of the free group acting on its boundary Lupini refers to a preprint of Robertson of
+1990 \cite{LupiniCuntz2026}. The AF case uses the classification of Elliott of 1976
+\cite{Elliott1976}, \cite[Exercise~7.7.5]{Blackadar1998}.
+
+The universal coefficient theorem of Rosenberg and Schochet dates from 1987
+\cite{RosenbergSchochet1987}. Dadarlat and Loring refined it in 1996 to K-theory with coefficients
+\cite{DadarlatLoring1996}; their sequence need not split, contrary to what is said there, as Eilers,
+Restorff and Ruiz record \cite[discussion after Theorem~1.3]{EilersRestorffRuiz2011}. Dadarlat studied
+the topology of the Kasparov groups in 2005. The facts used here are that $KL(A,A)$ is a Polish group
+with continuous products \cite[Proposition~2.8 and Theorems~3.3 and~3.5]{Dadarlat2005}, that its topology
+is pointwise convergence on total K-theory \cite[Theorem~4.1 and p.~411]{Dadarlat2005}, and that
+$KL$-classes decide approximate unitary equivalence \cite[Theorem~5.1(a)]{Dadarlat2005}. Ng and Ruiz
+identified the group $L_A$ of Theorem~\ref{thm:un-uct}; Theorems~2 and~3 of their paper of 2008 are
+Theorems~2.7 and~3.1 of its preprint of 2007 \cite{NgRuiz2008}. Groups with a Polish cover were
+introduced by Bergfalk, Lupini and Panagiotopoulos \cite{BergfalkLupiniPanagiotopoulos2024a}, who
+developed them further in the second part of their work \cite{BergfalkLupiniPanagiotopoulos2024b}. Lupini
+identified their categories with a left heart \cite{Lupini2024Heart} and with an exact completion
+\cite{LupiniExactCompletion2026}. The semidefinable sets, and the definable form of the Kasparov product,
+are those of a preprint of Lupini on K-homology
+\cite[Sections~1.3--1.5, Definition~1.6, Remark~1.17 and Section~5.6]{LupiniDefinableKHomology2020}.
+
+Whirly actions were studied by Glasner, Tsirelson and Weiss in 2005, for actions on measure spaces; they
+showed that a L\'evy group has only trivial spatial actions
+\cite[Theorem~1.1 and Remark~1.4]{GlasnerTsirelsonWeiss2005}. Pestov defined whirly amenability for Polish
+groups in 2010 \cite[Section~3]{Pestov2010}, and Pestov and Schneider extended the definition to all
+topological groups in 2017 \cite[Definition~2.2]{PestovSchneider2017}. Theorem~\ref{thm:st-schneider} is
+Schneider's concentration criterion of 2019
+\cite[Corollary~5.7]{Schneider2019}; H\"oll and Schneider treat whirliness without amenability
+\cite{HollSchneider2026}. The equivalence of amenability with finite matching criteria is due to Schneider
+and Thom \cite{SchneiderThom2018}. The converse of Lemma~\ref{lem:cu-completion-criterion} is a theorem of
+Melleray, Nguyen Van Th\'e and Tsankov \cite[Theorem~1.2]{MNT2016}. Kechris, Pestov and Todor\v{c}evi\'c
+proved in 2005 that a locally compact Polish group with a metrizable universal minimal flow is compact
+\cite{KPT2005}; Ben Yaacov, Melleray and Tsankov gave another proof, and treated groups with a two-sided
+invariant metric \cite[Corollaries~3.4 and~3.9]{BYMT2017}. The flows of $\operatorname{Sym}(\mathbb{N})$
+and $\operatorname{Homeo}(2^{\mathbb{N}})$ are due to Glasner and Weiss
+\cite{GlasnerWeiss2002,GlasnerWeiss2003}, see also \cite{Glasner2002Orders}, and the unitary
+representations of these groups to Tsankov \cite{Tsankov2012}. For the open mapping theorem and for
+infinite discrete groups the text relies on \cite[Theorem~1.2.6]{BeckerKechris1996} and
+\cite{Pestov2006}.
+
+Cuntz and Higson proved Kuiper's theorem for multiplier algebras, in the norm topology, in 1987
+\cite{CuntzHigson1987}. With the strict topology, Ku\v{c}erovsk\'y and Ng found fixed points on compact
+metric spaces for stable AH-algebras in 2009 \cite[Theorem~3.11]{KucerovskyNg2009}. The summary of their
+paper of 2010 states more: for a unital separable simple C*-algebra, nuclearity is equivalent to the
+extreme amenability of this unitary group \cite{KucerovskyNg2010}, which contains
+Lemma~\ref{lem:cu-strict-ea}. Ng and Ruiz gave in 2012 the strict approximation by finite-dimensional
+algebras on which the proof given here rests \cite{NgRuiz2012}, and showed that the projective group is
+the closure of an increasing union of compact groups \cite[Theorem~4.2(ii)]{NgRuiz2012}. For stable
+nuclear algebras with the norm topology the main tools are the uniqueness theorem of Dadarlat and Eilers
+of 2002 \cite{DadarlatEilers2002}, Choi's theorem that the C*-algebra of the free group is residually
+finite-dimensional \cite{Choi1980}, and the concentration inequality in the book of Meckes
+\cite{Meckes2019}. Paterson had characterised nuclearity by invariant means on the unitary group in 1991
+\cite{Paterson1991}.

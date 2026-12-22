@@ -9,7 +9,7 @@ Fixed points and periodic points of maps of sets are treated in [](#sec-periodic
 :::{prf:definition} Contraction
 :label: def-contracting-map
 
-Let $X$ be a metric space and $0\le K<1$. A map $f\colon X\to X$ is a *contraction* with constant $K$ if it is $K$-Lipschitz, that is, if $d(f(x),f(y))\le K\,d(x,y)$ for all $x,y\in X$ (Exercise 4.3.J of {cite}`Engelking1989`). A point $x\in X$ with $f(x)=x$ is a fixed point of $f$ ({prf:ref}`def-periodic-point`).
+Let $X$ be a metric space and $0\le K<1$. A map $f\colon X\to X$ is a *contraction* with constant $K$ if it is $K$-Lipschitz, that is, if $d(f(x),f(y))\le K\,d(x,y)$ for all $x,y\in X$. A point $x\in X$ with $f(x)=x$ is a fixed point of $f$ ({prf:ref}`def-periodic-point`).
 :::
 
 :::{prf:proposition} Inequalities for contractions
@@ -37,7 +37,7 @@ Let $X$ be a metric space and $f\colon X\to X$ a contraction with constant $K$.
 :::{prf:theorem} Banach's fixed-point theorem
 :label: thm-banach-fixed-point
 
-Let $X$ be a nonempty complete metric space and $f\colon X\to X$ a contraction with constant $K$. Then $f$ has exactly one fixed point $p$ (Exercise 4.3.J of {cite}`Engelking1989`; Theorem 3.2 of {cite}`BenyaminiLindenstrauss2000`). For every $x\in X$ the sequence $(f^n(x))$
+Let $X$ be a nonempty complete metric space and $f\colon X\to X$ a contraction with constant $K$. Then $f$ has exactly one fixed point $p$. For every $x\in X$ the sequence $(f^n(x))$
 converges to $p$, and for every $n\in\mathbb{N}$
 $$
 d(f^n(x),p)\le\frac{K^n}{1-K}\,d(x,f(x))\quad\text{and}\quad d(f^n(x),p)\le\frac{1}{1-K}\,d(f^n(x),f^{n+1}(x)).
@@ -101,6 +101,23 @@ $d(x,f(y))\le d(x,f(x))+K\,d(x,y)<\infty$. So $f(A_x)\subseteq A_x$, and we can 
    continuously on $t$. For {prf:ref}`prop-fixed-point-dependence`(2) gives $d(p_t,p_s)\le\frac{1}{1-K}\,d(f_t(p_s),f_s(p_s))$, and the right-hand side tends to $0$ for $t\to s$.
 
 :::
+
+% history
+
+Banach proved {prf:ref}`thm-banach-fixed-point` in the thesis of 1920, published in 1922, for
+maps of a complete normed space into itself {cite:p}`Banach1922`. The method is older. For
+square roots the iteration of {prf:ref}`ex-contractions`(1) was described by Heron of Alexandria
+in the first century (Section 5 of {cite}`BufetovZavolokin2025`), and in 1890 Picard developed
+the method of successive approximations for partial differential equations {cite:p}`Picard1890`,
+soon afterwards also for ordinary ones. Caccioppoli stated the theorem in 1930 for complete
+metric spaces of functions, as the principle that underlies the proofs by successive
+approximation {cite:p}`Caccioppoli1930`; the theorem is therefore also called after Banach and
+Caccioppoli.
+
+Engelking gives the theorem for metric spaces as an exercise, with a reference to Banach
+(Exercise 4.3.J of {cite}`Engelking1989`), and Benyamini and Lindenstrauss prove it as Theorem
+3.2 of {cite}`BenyaminiLindenstrauss2000`. The estimates, the version for extended metrics in
+{prf:ref}`prop-extended-fixed-point` and the statement on iterates are arranged as in Mathlib.
 
 % formalisation-note
 

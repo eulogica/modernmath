@@ -10,9 +10,7 @@ topology, the answer is negative. This entry treats the dynamics of these groups
 with the final topology: they act without fixed points on compact metrizable
 spaces, their universal minimal flows are not metrizable, and they admit no free
 action on a compact space, although their universal minimal flows are free on a
-large set. The results are due to Codenotti, Geiß and Lupini. They come from a preprint
-posted on Zenodo {cite}`LupiniInductive2026`, which has not been refereed; its posted
-version, of 13 September 2026, lists Codenotti and Lupini as its authors.
+large set.
 
 :::{prf:definition} Final topology
 :label: def-final-topology
@@ -40,7 +38,7 @@ topology is specified.
 
 The following construction needs no smoothness.
 
-:::{prf:lemma} Lemma 2.1 of {cite}`LupiniInductive2026`
+:::{prf:lemma}
 :label: lem-ind-inverse-action
 
 Let $G=\bigcup_{n\ge1}K_n$ be a topological group with the final
@@ -120,7 +118,7 @@ It is not inferred merely from continuity of individual orbit maps.
 :::
 
 (sec-ind-oliver)=
-## Oliver disks and the general obstruction
+## Actions on disks and the general obstruction
 
 For a compact Lie group $K$, define
 
@@ -139,7 +137,7 @@ $$
 H\in\mathcal F(K)\quad\Longleftrightarrow\quad H\in\mathcal F(L).
 $$ (eq-ind-intrinsic)
 
-:::{prf:theorem} Oliver
+:::{prf:theorem} Disks with prescribed fixed-point sets
 :label: thm-ind-oliver
 
 For every compact Lie group $K$, there is a smooth action on a compact
@@ -153,24 +151,22 @@ $$ (eq-ind-fixed-sets)
 
 :::{prf:proof}
 
-*Reference.* We recall Oliver's terminology. A compact Lie group is *$p$-toral*
+The two assertions from which the theorem follows are given here without proof. A compact Lie group is *$p$-toral*
 if its identity component is a torus and its component group is a
-$p$-group, and *prime toral* if it is $p$-toral for some prime $p$
-(p. 80 of {cite}`Oliver1976`). A family $\mathcal G$ of closed subgroups is
+$p$-group, and *prime toral* if it is $p$-toral for some prime $p$. A family $\mathcal G$ of closed subgroups is
 *separating* if, for every pair $H\trianglelefteq L$ of closed
 subgroups with $L/H$ prime toral, either both $H$ and $L$ lie in
 $\mathcal G$ or neither does; *closed* refers to the Hausdorff
 topology on the space of closed subgroups, not to closure under passage
-to subgroups (pp. 92–93 of {cite}`Oliver1976`). Proposition 8 of
-p. 95 of {cite}`Oliver1976` states that {eq}`eq-ind-family` is a closed
+to subgroups. The first assertion is that {eq}`eq-ind-family` is a closed
 separating family. It is nonempty because it contains the trivial
 subgroup, and it is conjugation invariant because its defining condition
-is intrinsic. Theorem 4 of (p. 94 of {cite}`Oliver1976`) gives precisely
-{eq}`eq-ind-fixed-sets`. For $K$ as in the main theorem (compare {prf:ref}`thm-lupini-inductive`), the two
-statements are combined in Theorem 5 of (p. 96 of {cite}`Oliver1976`).
+is intrinsic. The second assertion is that a nonempty, conjugation invariant, closed separating
+family is realised by a smooth action of $K$ on a disk. For $\mathcal F(K)$ this) gives precisely
+{eq}`eq-ind-fixed-sets`.
 :::
 
-:::{prf:lemma} Lemma 3.2 of {cite}`LupiniInductive2026`
+:::{prf:lemma}
 :label: lem-ind-bonding
 
 If $K\le L$ are compact Lie groups and $D_K,D_L$ are chosen as in
@@ -181,10 +177,9 @@ $D_L\to D_K$.
 :::{prf:proof}
 The restricted smooth action of $K$ on $D_L$ admits a $K$-CW
 structure, by equivariant triangulation for smooth compact Lie group
-actions, including the boundary case
-(Section 7, especially Theorem 7.1 and Corollary 7.2 of {cite}`Illman1983`).
-Illman uses his own notion of an equivariant CW complex, which differs in
-general from Matumoto's (Remark 6.2 of {cite}`Illman1983`); the two agree for a
+actions, including the boundary case.
+There are two notions of an equivariant CW complex, which differ in
+general; they agree for a
 smooth compact manifold, and all that is used below is the decomposition
 into equivariant cells $K/H\times B^q$ with closed stabilisers $H$.
 For a cell stabiliser $H$, the fixed set $D_L^H$ is nonempty. Hence
@@ -205,21 +200,20 @@ surjective bonding maps.
 :label: rem-ind-remark-2
 
 The two $K$-disks in {prf:ref}`lem-ind-bonding` have exactly the same
-fixed-set prescription. Oliver observes, without proof, that two
+fixed-set prescription. In fact two
 disk actions corresponding to the same family are equivariantly homotopy
-equivalent (p. 96 of {cite}`Oliver1976`). The cellular proof above spells out the
+equivalent; this is stated here without proof. The cellular proof above spells out the
 existence of the map needed here.
 :::
 
-The proof of {prf:ref}`thm-lupini-inductive` below uses the full fixed-set
-prescription in Oliver's Theorem 4 and Proposition 8, combined in his Theorem 5
-{cite}`Oliver1976`, to provide equivariant maps between successive disks; an inverse
-limit ({prf:ref}`lem-ind-inverse-action`) then carries the action of the whole
-union. The existence of a fixed-point-free disk for each stage would not by itself
-provide those maps. {prf:ref}`prop-ind-obstructing-observables` gives a
-finite-observable version of the obstruction.
+The proof of {prf:ref}`thm-lupini-inductive` below uses the full fixed-set prescription in
+{prf:ref}`thm-ind-oliver` to provide equivariant maps between successive disks; an inverse limit
+({prf:ref}`lem-ind-inverse-action`) then carries the action of the whole union. The existence of
+a fixed-point-free disk for each stage would not by itself provide those maps.
+{prf:ref}`prop-ind-obstructing-observables` gives a finite-observable version of the
+obstruction.
 
-:::{prf:theorem} Codenotti–Geiß–Lupini, Theorem 1.1 of {cite}`LupiniInductive2026`
+:::{prf:theorem} Actions without fixed points
 :label: thm-lupini-inductive
 
 Let $G=\bigcup_nK_n$ have the final topology, and suppose that, for some $j$,
@@ -258,13 +252,11 @@ The proof of {prf:ref}`thm-lupini-inductive`. {prf:ref}`lem-ind-bonding` gives $
 :::{prf:remark}
 :label: rem-lupini-inductive
 
-For $SU(\infty)$ this answers negatively Question 19 in Pestov's list of open
-problems on large topological groups {cite}`LupiniInductive2026`. The proof of
-{prf:ref}`thm-lupini-inductive` uses Oliver's smooth actions of compact Lie
+In particular $SU(\infty)$, with the final topology, is not extremely amenable. The proof of
+{prf:ref}`thm-lupini-inductive` uses smooth actions of compact Lie
 groups on disks with prescribed fixed-point sets, joined into an inverse
 system of equivariant maps. For $U(\infty)$ and $O(\infty)$ the determinant
-already gives a nontrivial compact quotient. Codenotti, Geiß and Lupini leave
-open the case of solvable stages: if every $K_n$ is solvable and $G$ is minimally
+already gives a nontrivial compact quotient. The theorem does not cover the case of solvable stages: if every $K_n$ is solvable and $G$ is minimally
 almost periodic, is $G$ extremely amenable?
 :::
 
@@ -280,8 +272,7 @@ series with elementary abelian factors; pulling it back gives a chain
 $K^0=N_0\trianglelefteq\cdots\trianglelefteq N_m=K$ with each $N_{i+1}/N_i$
 a finite elementary abelian $p$-group, hence prime toral. Applying the
 separating property along the chain gives $K\in\mathcal F(K)$, so the disk of
-{prf:ref}`thm-ind-oliver` satisfies $D_K^K\ne\varnothing$. This is the
-observation recorded after Theorem 4 in (p. 94 of {cite}`Oliver1976`). It does
+{prf:ref}`thm-ind-oliver` satisfies $D_K^K\ne\varnothing$. This does
 not say that a solvable compact Lie group admits no fixed-point-free smooth
 action on a disk, only that no such action has all of its subgroup fixed
 sets disks or empty.
@@ -312,7 +303,7 @@ by that elementary quotient.
 The embeddings are the standard block inclusions over
 $\mathbb R$, $\mathbb C$, or the quaternions, as appropriate.
 
-:::{prf:corollary} Corollary 4.1 of {cite}`LupiniInductive2026`
+:::{prf:corollary}
 :label: cor-ind-semisimple-classical
 
 The groups $\varinjlim\operatorname{SU}(n)$, $\varinjlim\operatorname{SO}(n)$, and
@@ -334,7 +325,7 @@ The special orthogonal and symplectic cases are instances of the
 same obstruction. For the full unitary and orthogonal groups there
 are simpler obstructions.
 
-:::{prf:proposition} Proposition 4.2 of {cite}`LupiniInductive2026`
+:::{prf:proposition}
 :label: prop-ind-determinants
 
 The final-topology groups $\varinjlim\operatorname{U}(n)$ and
@@ -360,11 +351,9 @@ of the indicated space.
 
 {prf:ref}`thm-lupini-inductive` also applies directly to these two groups by
 using $\operatorname{U}(2)$ and $\operatorname{O}(3)$. The determinant proof records the
-elementary reason specific to the standard embeddings. The unitary
-case was already noted in {cite}`CacciatoriUrsino2023`; these quotient
-arguments are included for context rather than as novelty claims.
+elementary reason specific to the standard embeddings.
 
-:::{prf:corollary} Codenotti–Geiß–Lupini, Corollary 1.2 of {cite}`LupiniInductive2026`
+:::{prf:corollary} The classical groups
 :label: cor-lupini-inductive
 
 With the final topology, none of $SU(\infty)$, $SO(\infty)$, $Sp(\infty)$,
@@ -388,7 +377,7 @@ to a compact Hausdorff group factors uniquely through $\eta_G$ by a
 continuous homomorphism. A group with $bG=\{1\}$ is called
 *minimally almost periodic*.
 
-:::{prf:lemma} Lemma 5.1 of {cite}`LupiniInductive2026`
+:::{prf:lemma}
 :label: lem-ind-no-finite-representations
 
 Every continuous finite-dimensional unitary representation of
@@ -418,7 +407,7 @@ Every element of $G$ belongs to an arbitrarily large stage, proving
 the assertion.
 :::
 
-:::{prf:proposition} Proposition 5.2 of {cite}`LupiniInductive2026`
+:::{prf:proposition}
 :label: prop-ind-bohr-classical
 
 For the standard classical limits with their final topologies,
@@ -469,7 +458,7 @@ no prescribed action on $\beta\mathbb N$ is asserted.
 
 ### Finite-stage orbits and commuting tails
 
-:::{prf:lemma} Lemma 6.1 of {cite}`LupiniInductive2026`
+:::{prf:lemma}
 :label: lem-ind-compact-centralizer
 
 Suppose a compact Hausdorff group $K$ acts transitively on a compact
@@ -508,7 +497,7 @@ G&G_{\mathrm{ss}}&L_0\\\hline
 \end{array}
 $$
 
-:::{prf:lemma} Lemma 6.2 of {cite}`LupiniInductive2026`
+:::{prf:lemma}
 :label: lem-ind-stage-orbits-nowhere-dense
 
 Let $Y$ be a minimal $G$-flow on which $G_{\mathrm{ss}}$ acts nontrivially.
@@ -539,7 +528,7 @@ the hypothesis. Finally, $K_ny$ is compact and therefore closed, so
 empty interior implies that it is nowhere dense.
 :::
 
-:::{prf:lemma} Lemma 6.3 of {cite}`LupiniInductive2026`
+:::{prf:lemma}
 :label: lem-ind-semisimple-witness
 
 For every triple above there is a nonempty compact metrizable minimal
@@ -570,7 +559,7 @@ subflow remains metrizable and has no $L_0$-fixed point.
 The next lemma isolates the topological step. It does not require
 minimality or any Lie structure on the stages.
 
-:::{prf:lemma} Lemma 6.4 of {cite}`LupiniInductive2026`
+:::{prf:lemma}
 :label: lem-ind-final-open-separation
 
 Let $G=\bigcup_{n\ge1}K_n$ be a topological group with the final
@@ -655,7 +644,7 @@ $w_j^{-1}w_iQ_i\cap Q_j\ne\varnothing$, contrary to the choice of
 $W$. Hence the sets $WA_n$ are pairwise disjoint.
 :::
 
-:::{prf:proposition} Consequence of Basso–Zucker, Proposition 6.5 of {cite}`LupiniInductive2026`
+:::{prf:proposition} Universal minimal flows containing $\beta\mathbb N$
 :label: prop-ind-basso-zucker
 
 Let $G$ be any topological group. Suppose some minimal $G$-flow $Y$
@@ -668,17 +657,13 @@ a homeomorphic copy of $\beta\mathbb N$.
 Let $\pi:M(G)\to Y$ be an equivariant surjection. The sets
 $B_n=\pi^{-1}(A_n)$ are nonempty and open, and the sets $WB_n$ are
 pairwise disjoint, because $\pi(WB_n)\subseteq WA_n$.
-Shrinking $W$, we may assume that it belongs to the base of symmetric
-open identity neighbourhoods used in {cite}`BassoZucker2021`.
-We follow the numbering of the accepted preprint
-`arXiv:2008.08471v2`: Definition 5.1, Proposition 5.6 and
-Corollary 5.7. Those statements give the conclusion. In their
-terminology, the separated open sets imply that $G$ is not UEB, and
-the corollary then embeds $\beta\mathbb N$ in $M(G)$. The statements
-apply to arbitrary topological groups.
+Shrinking $W$, we may assume that it belongs to a base of symmetric
+open identity neighbourhoods. For an arbitrary topological group $G$, the existence of
+such separated open sets in $M(G)$ implies that $\beta\mathbb N$ embeds in $M(G)$; this is given
+here without proof.
 :::
 
-:::{prf:theorem} Theorem 6.6 of {cite}`LupiniInductive2026`
+:::{prf:theorem}
 :label: thm-ind-classical-umf
 
 With their standard block embeddings and final topologies, each of
@@ -703,7 +688,7 @@ Apply {prf:ref}`lem-ind-final-open-separation` at any point of $Y$, then
 nonmetrizable, so no compact metrizable space can contain it.
 :::
 
-:::{prf:theorem} Codenotti–Geiß–Lupini, Theorem 1.3 of {cite}`LupiniInductive2026`
+:::{prf:theorem} Nonmetrizable universal minimal flows
 :label: thm-lupini-inductive-umf
 
 For each of $SU(\infty)$, $SO(\infty)$, $Sp(\infty)$, $U(\infty)$ and
@@ -721,11 +706,11 @@ flows is {prf:ref}`thm-ind-classical-umf`.
 :::
 
 The Bohr calculation uses only finite-dimensional representations and is
-independent of the Oliver construction. The assertion about $M(G)$ uses the
+independent of the actions on disks. The assertion about $M(G)$ uses the
 compact metrizable actions of {prf:ref}`thm-lupini-inductive`, a separation
 lemma specific to the final topology ({prf:ref}`lem-ind-final-open-separation`),
-and a criterion of Basso and Zucker valid for arbitrary topological groups
-{cite}`BassoZucker2021`; a compact metrizable action without fixed points alone
+and a criterion valid for arbitrary topological groups
+({prf:ref}`prop-ind-basso-zucker`); a compact metrizable action without fixed points alone
 would not imply that $M(G)$ is not metrizable. In the unitary and orthogonal cases,
 determinant actions alone would not suffice: the witnesses in
 {prf:ref}`lem-ind-semisimple-witness` detect $\operatorname{SU}(2)$ and
@@ -747,33 +732,27 @@ cannot have full measure for every Radon probability measure.
 
 ### An involution with fixed points in every compact flow
 
-For a nilpotent finite CW complex $P$,
-write $\widehat P$ for its Sullivan profinite completion.
-McGibbon's theorem states that
+For a nilpotent finite CW complex $P$, write $\widehat P$ for its Sullivan profinite completion.
+We use, without proof, two facts from homotopy theory. The first is that
 
 $$
 \operatorname{Map}_*(W,\widehat P)\simeq_w *
 $$ (eq-ind-mcgibbon-null)
 
-whenever $W$ is a connected infinite loop space with torsion
-fundamental group (Theorem 3 of {cite}`McGibbon1996`); the precise
-formulation is also recorded in
-Example 1.6(iii), p. 68 of {cite}`KiharaOda2012`.
-Here $\operatorname{Map}_*$ denotes the pointed mapping space,
-and weak contractibility includes the assertion that it has only
-one path component. We also use the Zabrodsky lemma in the following
-form: if $F\to E\to B$ is a fibration with $B$ of connected CW
-homotopy type and $\operatorname{Map}_*(F,Y)$ is weakly contractible,
-then
+whenever $W$ is a connected infinite loop space with torsion fundamental group. Here
+$\operatorname{Map}_*$ denotes the pointed mapping space, and weak contractibility includes the
+assertion that it has only one path component. The second is the Zabrodsky lemma in the
+following form: if $F\to E\to B$ is a fibration with $B$ of connected CW homotopy type and
+$\operatorname{Map}_*(F,Y)$ is weakly contractible, then
 
 $$
 \operatorname{Map}_*(B,Y)\longrightarrow\operatorname{Map}_*(E,Y)
 $$ (eq-ind-zabrodsky-mapping)
 
-is a weak equivalence (Lemma 2.1 of {cite}`CenceljEtAl2007`).
+is a weak equivalence.
 This formulation requires neither $B$ nor $Y$ to be simply connected.
 
-:::{prf:lemma} Lemma 7.2 of {cite}`LupiniInductive2026`
+:::{prf:lemma}
 :label: lem-ind-no-odd-stable-su
 
 Put $a=\operatorname{diag}(-1,-1,1,\ldots)\in\operatorname{SU}(\infty)$. There is no
@@ -867,7 +846,7 @@ height of $w$ can exclude an odd map to a finite-dimensional sphere.
 The homotopy-theoretic input above is not a convenience.
 :::
 
-:::{prf:proposition} Proposition 7.4 of {cite}`LupiniInductive2026`
+:::{prf:proposition}
 :label: prop-ind-involution-fixed
 
 Let $G$ be any of the five classical limits. Every nonempty compact
@@ -914,16 +893,15 @@ minimal flow of each group.
 
 The final-topology group $\operatorname{SU}(\infty)=\bigcup_n\operatorname{SU}(n)$ is a
 $k_\omega$-space, since the stages are compact and determine its closed
-sets. {prf:ref}`prop-ind-involution-fixed` therefore gives a negative
-answer to Pestov's Question 4 (p. 440 of {cite}`Pestov2007`): this
+sets. By {prf:ref}`prop-ind-involution-fixed`, this
 $k_\omega$-group admits no free action on a nonempty compact Hausdorff
 space. The proof gives the same conclusion for all five classical
-limits. Thus the paper answers Question 4 in addition to Question 19.
+limits.
 :::
 
 ### Generic vectors and stage stabilisers
 
-:::{prf:lemma} Lemma 7.6 of {cite}`LupiniInductive2026`
+:::{prf:lemma}
 :label: lem-ind-generic-free-vectors
 
 Let $L\le\operatorname{U}(V)$ be a compact subgroup whose identity component is
@@ -962,7 +940,7 @@ giving the invariant distribution on ordered orthonormal
 two-frames.
 :::
 
-:::{prf:lemma} Lemma 7.7 of {cite}`LupiniInductive2026`
+:::{prf:lemma}
 :label: lem-ind-compact-free-open
 
 For a continuous action of a compact Lie group $K$ on a compact
@@ -986,7 +964,7 @@ identity implies $\rho(h)=I$, hence $h=e$. Invertibility therefore
 provides the required open neighbourhood of $z$.
 :::
 
-:::{prf:proposition} Proposition 7.8 of {cite}`LupiniInductive2026`
+:::{prf:proposition}
 :label: prop-ind-generic-free-locus
 
 Let $G$ be one of the five classical final-topology unions, with
@@ -1049,7 +1027,7 @@ open rectangles because $K_m$ has a countable base. Taking the
 countable intersection gives $\mu(\operatorname{Free}(Z))=1$.
 :::
 
-:::{prf:theorem} Theorem 7.1 of {cite}`LupiniInductive2026`
+:::{prf:theorem}
 :label: thm-ind-classical-free-locus
 
 Let $G$ be any of the five classical limits in
@@ -1061,7 +1039,7 @@ $F_\sigma$ and is null for every such measure.
 :::
 
 :::{prf:proof}
-Let $X=\varprojlim D_m$ be the Oliver flow constructed in the proof
+Let $X=\varprojlim D_m$ be the flow constructed in the proof
 of {prf:ref}`thm-lupini-inductive`. A minimal subflow of $X$ is a factor of
 $M(G)$, so there is a $G$-map $q:M(G)\to X$. For $z\in M(G)$,
 the compact subgroup $L=G_z\cap K_m$ fixes $\pi_m(q(z))$.
@@ -1086,7 +1064,7 @@ the orbit of a nonfree point consists of nonfree points and is
 dense by minimality.
 :::
 
-:::{prf:theorem} Codenotti–Geiß–Lupini, Theorem 1.4 of {cite}`LupiniInductive2026`
+:::{prf:theorem} Freeness of the universal minimal flows
 :label: thm-lupini-inductive-free
 
 Let $G$ be one of $SU(\infty)$, $SO(\infty)$, $Sp(\infty)$, $U(\infty)$ and
@@ -1111,15 +1089,14 @@ invariant Radon probability measures on $M(G)$, are
 :label: rem-lupini-inductive-free
 
 These groups are $k_\omega$-groups: each carries the final topology of an
-increasing sequence of compact subsets that cover it. Pestov's Question 4 asks whether
+increasing sequence of compact subsets that cover it. By {prf:ref}`thm-lupini-inductive-free`,
 Veech's theorem, that every locally compact group acts freely on a nonempty
-compact space, extends to $k_\omega$-groups; {prf:ref}`thm-lupini-inductive-free`
-answers it negatively {cite}`LupiniInductive2026`.
+compact space, does not extend to $k_\omega$-groups.
 :::
 
-Nonfreeness follows from McGibbon's theorem on maps from infinite loop spaces and
+Nonfreeness follows from {eq}`eq-ind-mcgibbon-null`, on maps from infinite loop spaces, and
 the Zabrodsky lemma ({prf:ref}`prop-ind-involution-fixed`); the assertion
-about the free locus uses the stage stabilisers supplied by the Oliver construction
+about the free locus uses the stage stabilisers supplied by the actions on disks
 and a generic-vector argument ({prf:ref}`prop-ind-generic-free-locus`).
 
 :::{prf:remark}
@@ -1148,7 +1125,7 @@ $$ (eq-ind-ruc-convention)
 
 All functions in this subsection are real-valued.
 
-:::{prf:proposition} Proposition 8.1 of {cite}`LupiniInductive2026`
+:::{prf:proposition}
 :label: prop-ind-obstructing-observables
 
 Under the hypotheses of {prf:ref}`thm-lupini-inductive`, there are finitely
@@ -1256,5 +1233,49 @@ The final topology on $\bigcup_nSU(n)$ is strictly finer than the trace-norm
 topology. The determinant-one condition is needed in
 {prf:ref}`thm-lupini-trace-class`: on the full group of trace-class
 perturbations of the identity, the Fredholm determinant is a nontrivial
-compact quotient {cite}`LupiniInductive2026`.
+compact quotient.
 :::
+
+% history
+
+Gromov and Milman had obtained extremely amenable groups from increasing unions of compact
+groups by concentration of measure, and Pestov, following an older question of Furstenberg,
+asked whether every extremely amenable group with a dense union of compact subgroups arises in
+this way. Pestov proposed $\operatorname{SU}(\infty)$ with the final topology as a possible
+counterexample, and asked whether it is extremely amenable: this is Question 19 of Pestov's list
+of open problems of 2007 {cite:p}`Pestov2007`. Question 4 of the same list is whether Veech's
+theorem on free actions of locally compact groups {cite:p}`Veech1977` extends to
+$k_\omega$-groups (p. 440 of {cite}`Pestov2007`). For the infinite unitary group with this
+topology, Cacciatori and Ursino noted in 2023 that the determinant excludes extreme amenability
+{cite:p}`CacciatoriUrsino2023`.
+
+Both questions have a negative answer, by {prf:ref}`thm-lupini-inductive` and
+{prf:ref}`thm-lupini-inductive-free`. The results of the section are due to Codenotti, Geiß and
+Lupini. They come from a preprint posted on Zenodo, which has not been refereed; its posted
+version, of 13 September 2026, lists Codenotti and Lupini as its authors
+{cite:p}`LupiniInductive2026`. The question in {prf:ref}`rem-ind-solvable-stages` is theirs.
+
+The actions without fixed points start from work of Oliver of 1976. Oliver determined the
+families of subgroups of a compact Lie group for which there is a smooth action on a disk such
+that the fixed-point set of a subgroup is a disk if the subgroup is in the family, and empty
+otherwise (Theorem 4, p. 94 of {cite}`Oliver1976`). That $\mathcal F(K)$ is such a family is
+Proposition 8, p. 95 of {cite}`Oliver1976`, and the two are combined in Theorem 5, p. 96 of
+{cite}`Oliver1976`. The remark that the method gives no action without fixed points for a
+solvable group is also Oliver's, as is the statement, without proof, that two disks for the same
+family are equivariantly homotopy equivalent. The cell structures used to compare the disks come
+from the equivariant triangulation theorem of Illman, of 1983 {cite:p}`Illman1983`, who compares
+the equivariant CW complexes of the paper with those of Matumoto (Remark 6.2 of
+{cite}`Illman1983`).
+
+The criterion for a universal minimal flow to contain $\beta\mathbb{N}$ is due to Basso and
+Zucker, who extended results on Polish groups to arbitrary topological groups
+{cite:p}`BassoZucker2021`; the numbers of their statements are those of the version
+arXiv:2008.08471v2.
+
+The absence of free actions rests on homotopy theory. Miller proved in 1984 that the space of
+pointed maps from the classifying space of a locally finite discrete group to a
+finite-dimensional complex is weakly contractible {cite:p}`Miller1984`. McGibbon deduced from
+this in 1996 the statement on infinite loop spaces used here (Theorem 3 of
+{cite}`McGibbon1996`), which Kihara and Oda also record (Example 1.6(iii), p. 68 of
+{cite}`KiharaOda2012`). The Zabrodsky lemma in the form {eq}`eq-ind-zabrodsky-mapping` is taken
+from Cencelj, Dydak, Smrekar, Vavpetič and Virk (Lemma 2.1 of {cite}`CenceljEtAl2007`).

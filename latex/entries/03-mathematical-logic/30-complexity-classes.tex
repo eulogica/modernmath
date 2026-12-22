@@ -5,19 +5,12 @@ class reflected in the intrinsic topology? The Solecki rank of a Polish
 subgroup determines the least multiplicative class containing it
 (Theorems~\ref{thm:cc-solecki-minimality} and~\ref{thm:farah-solecki}). At a
 successor rank three complexity classes remain possible, an additive, a
-difference and a multiplicative one, and the classification of Lupini's
-paper \cite{LupiniPolishSubgroupsArXiv2026} decides among them by examining
+difference and a multiplicative one, and the classification decides among
+them by examining
 the subgroup inside its last two Solecki subgroups. The classes that occur form
-a single increasing scale, and the fractional ordinals of the companion paper
-\cite{LupiniDerivationLength2026} index this scale: each nonopen Polish
+a single increasing scale, which is indexed by fractional ordinals: each nonopen Polish
 subgroup receives one fractional index, its Borel index, which records its complexity
-class and its Solecki rank. The statements of this section and the next follow
-the second arXiv version of Lupini's paper, which has not been refereed, and are
-proved here by its arguments.
-The paper is an amended edition of the paper \cite{LupiniJEMS2026}; the
-classification and constructions there require the corrections of the
-Corrigendum \cite{LupiniCorrigendum2026}, which the paper incorporates
-with proofs.
+class and its Solecki rank.
 
 Listed rank by rank, the possible complexity classes of nonopen Polish
 subgroups form one increasing sequence of cumulative classes:
@@ -29,16 +22,17 @@ $\boldsymbol{\Sigma}^0_{1+\sigma+1}$ is not comparable with the multiplicative
 class $\boldsymbol{\Pi}^0_{1+\sigma+1}$ of the rank $\sigma$, so the sequence
 continues there with the union of the two, then with
 $D(\boldsymbol{\Pi}^0_{1+\sigma+1})$ and $\boldsymbol{\Pi}^0_{1+\sigma+2}$. To
-index this sequence, the paper
-\cite[Subsection~1.2]{LupiniPolishSubgroupsArXiv2026} uses the fractional ordinals
-and the cumulative pointclasses of the companion paper
-\cite[Sections~2.1--2.2]{LupiniDerivationLength2026}: an ordinal for each
+index this sequence, one uses fractional ordinals
+and cumulative pointclasses: an ordinal for each
 multiplicative class, a half-stage value $\alpha+\tfrac12$, and a formal
 symbol $\varepsilon$ to place the remaining classes just before or just after a
 half-stage value.
 
 \begin{definition}[Fractional indices and the Borel index]\label{def:cc-fractional-classes}
 \uses{def:cc-complexity-class, def:cc-polish-subgroup}
+\source{\cite[Section~2.2]{LupiniDerivationLength2026};
+  \cite[Sections~2.1--2.2]{LupiniDerivationLength2026};
+  \cite[Subsection~1.2]{LupiniPolishSubgroupsArXiv2026}}
 The ordered set $\omega_1[1/2]$ contains $\alpha$ and $\alpha+1/2$ for every
 $\alpha<\omega_1$, with $\alpha<\alpha+\tfrac12<\alpha+1$. The ordered set
 $\omega_1^{\mathrm{Ph}}$ contains $\omega_1[1/2]$ and also
@@ -68,8 +62,8 @@ is
 \ell_{\boldsymbol\Delta}(A;X)=\min\{\xi\in\omega_1^{\mathrm{Ph}}:A\in\Gamma_\xi(X)\},
 \]
 so that $\ell_{\boldsymbol\Delta}(A;X)\leq\xi$ exactly when
-$A\in\Gamma_\xi(X)$; it is called the \emph{Borel class} of $A$ in $X$ in
-\cite[Section~2.2]{LupiniDerivationLength2026}. For every successor $\sigma$
+$A\in\Gamma_\xi(X)$; it is also called the \emph{Borel class} of $A$ in $X$.
+For every successor $\sigma$
 the pointclasses $\Gamma_{\sigma+1/2}$ and $\Gamma_{\sigma+1/2+\varepsilon}$
 are equal, so the upper fractional value $\sigma+\tfrac12+\varepsilon$ is never
 a least index,
@@ -87,9 +81,6 @@ normality assumption. Finally,
 \mathcal I_{\mathrm B}=\omega_1^{\boldsymbol\Delta}\setminus
 \{\lambda:0<\lambda<\omega_1\text{ a limit}\}.
 \]
-The fractional ordinals and the cumulative pointclasses are those of
-\cite[Sections~2.1--2.2]{LupiniDerivationLength2026}, as used in
-\cite[Subsection~1.2]{LupiniPolishSubgroupsArXiv2026}.
 \end{definition}
 
 \begin{table}[ht]
@@ -124,13 +115,12 @@ does, by Theorem~\ref{thm:cc-polish-subgroup-classification}. For example, the c
 $\boldsymbol{\Sigma}^0_3$ and $D(\boldsymbol{\Pi}^0_3)$ correspond to the
 indices $1+1/2-\varepsilon$ and $1+1/2$, and for a positive countable limit
 $\lambda$ the class $D(\boldsymbol{\Pi}^0_{\lambda+1})$ corresponds to
-$\lambda+1/2+\varepsilon$ \cite[Subsection~1.2]{LupiniPolishSubgroupsArXiv2026}.
+$\lambda+1/2+\varepsilon$.
 For every $\xi\in\omega_1^{\mathrm{Ph}}$, the coset relation $E_H^G$ of a
 Polish subgroup $H$ of $G$ is potentially $\Gamma_\xi$
 (Definition~\ref{def:cc-potential-complexity}) exactly when
 $\ell_{\boldsymbol\Delta}(G/H)\leq\xi$
-(\cite[Theorem~3.3]{LupiniPolishSubgroupsArXiv2026};
-compare Theorem~\ref{thm:cc-potential-coset}).
+(compare Theorem~\ref{thm:cc-potential-coset}).
 
 \subsection{Complexity of Solecki subgroups}\label{sec:cc-complexity-solecki}
 
@@ -147,18 +137,18 @@ the last two Solecki stages.
 
 Suppose that $G$ is a Polish group, and $H$ is a Polish subgroup of $G$.
 For a complexity class $\Gamma $, we define $\Gamma (G)|_{H}$ to be the
-collection of sets of the form $A\cap H$ for $A\in \Gamma (G)$. The
-following results are essentially established in \cite{FarahSolecki2006}. In
+collection of sets of the form $A\cap H$ for $A\in \Gamma (G)$. In
 the statements and proofs, we adopt the Vaught transform notation in
 reference to the left translation action $h\cdot x=hx$ of $H$ on
-$G$; see \cite[Section~3.2]{Gao2009}. This is a separate
+$G$. This is a separate
 action from the right translation action used to represent the
 left-coset relation $E_H^G$. The subgroup calculations here use
 the indicated left action. Every subgroup containing $H$ is
 invariant under both actions, so the convention does not change
 the subgroup relativisation or canonical approximation statements.
 
-\begin{lemma}[{\cite[Lemma~5.1]{LupiniPolishSubgroupsArXiv2026}}]\label{lem:cc-unrelativize}
+\begin{lemma}\label{lem:cc-unrelativize}
+\origin{\cite[Lemma~5.1]{LupiniPolishSubgroupsArXiv2026}}
 Suppose that $G$ is a Polish group, $H$ is a
 Polish subgroup of $G$, and $\alpha ,\beta <\omega _{1}$ are ordinals.
 Then
@@ -175,13 +165,14 @@ and
 \end{lemma}
 
 \begin{proof}
+\source{\cite[Theorem~3.1]{FarahSolecki2006}}
 Put $\rho=\operatorname{rank}_{\mathrm{Sol}}(H,G)$.
-For $\alpha\leq\rho$, the proof of
-\cite[Theorem~3.1]{FarahSolecki2006} establishes
+For $\alpha\leq\rho$, one has
 \begin{equation*}
 \boldsymbol{\Sigma }_{1}^{0}\left( s_{\alpha }^{H}(G)\right)
 \subseteq \boldsymbol{\Sigma }_{1+\alpha }^{0}(G)|_{s_{\alpha }^{H}(G)}.
 \end{equation*}
+This inclusion is given here without proof.
 
 For $\alpha>\rho$, we have $s_\alpha^H(G)=H=s_\rho^H(G)$,
 so the same inclusion follows from its case $\rho$ and monotonicity
@@ -191,7 +182,8 @@ of the Borel hierarchy. By taking complements, we have that $\boldsymbol{\Pi }_{
 follows by induction on $\beta $.
 \end{proof}
 
-\begin{lemma}[{\cite[Lemma~5.2]{LupiniPolishSubgroupsArXiv2026}}]\label{lem:cc-relativize}
+\begin{lemma}\label{lem:cc-relativize}
+\origin{\cite[Lemma~5.2]{LupiniPolishSubgroupsArXiv2026}}
 Suppose that $G$ is a Polish group, $H$ is a
 Polish subgroup of $G$, $\alpha ,\beta <\omega _{1}$, and $U\subseteq H$
 is open in $H$. If $A\in \boldsymbol{\Sigma }_{1+\alpha +\beta }^{0}(G)$ and 
@@ -202,12 +194,14 @@ s_{\alpha }^{H}(G)\in \boldsymbol{\Sigma }_{1+\beta }^{0}\left( s_{\alpha
 \end{lemma}
 
 \begin{proof}
+\source{\cite[Theorem 3.1]{FarahSolecki2006}; \cite[Claim~3.3 in the proof of
+  Theorem~3.1]{FarahSolecki2006}; \cite[Propositions~3.2.5--3.2.6]{Gao2009}}
 Put $\rho=\operatorname{rank}_{\mathrm{Sol}}(H,G)$ and first suppose
-$\alpha\leq\rho$. When $\beta =0$, the assertion about $A$ is Claim~3.3 in the
-proof of \cite[Theorem 3.1]{FarahSolecki2006}. The assertion about $B$
+$\alpha\leq\rho$. When $\beta =0$, the assertion about $A$ is given here without
+proof. The assertion about $B$
 follows by taking complements. This concludes the proof when $\beta =0$. The
 case of an arbitrary $\beta $ is established by induction on $\beta $ using
-the properties of the Vaught transform; see \cite[Propositions~3.2.5--3.2.6]{Gao2009}.
+the properties of the Vaught transform.
 If $\alpha>\rho$, then $s_\alpha^H(G)=H$. For any Borel $A\subseteq G$,
 choose open $O\subseteq H$ such that $(A\cap H)\mathbin\triangle O$
 is meager in $H$. Left translation gives
@@ -216,7 +210,8 @@ The dual transform of $B$ is closed, by complements. These stronger
 conclusions prove all the asserted bounds beyond $\rho$.
 \end{proof}
 
-\begin{corollary}[{\cite[Corollary~5.3]{LupiniPolishSubgroupsArXiv2026}}]\label{cor:cc-relativize}
+\begin{corollary}\label{cor:cc-relativize}
+\origin{\cite[Corollary~5.3]{LupiniPolishSubgroupsArXiv2026}}
 Suppose that $G$ is a Polish group, $H$ is a
 Polish subgroup of $G$, and $\alpha ,\beta <\omega _{1}$. Let $L$ be a
 Borel subgroup of $G$ containing $H$. If $L\in \boldsymbol{\Sigma }
@@ -245,7 +240,8 @@ Recall that, by Proposition \ref{prop:cc-fs-reduce}, if $\alpha $ is
 either zero or a countable limit ordinal, and $H$ is a $\boldsymbol{\Pi }
 _{1+\alpha +1}^{0}$ Polish subgroup of a Polish group, then $H$ is $\boldsymbol{\Pi }_{1+\alpha }^{0}$.
 
-\begin{theorem}[{\cite[Theorem~5.4]{LupiniPolishSubgroupsArXiv2026}}]\label{thm:cc-characterize-solecki}
+\begin{theorem}\label{thm:cc-characterize-solecki}
+\origin{\cite[Theorem~5.4]{LupiniPolishSubgroupsArXiv2026}}
 Suppose that $G$ is a Polish group, $H$
 is a Polish subgroup of $G$, and $\alpha <\omega _{1}$. Then
 $s_\alpha^H(G)$ is the smallest $\Gamma_\alpha$ subgroup of $G$
@@ -255,10 +251,10 @@ $\boldsymbol\Pi^0_{1+\alpha+1}$ subgroup containing $H$.
 
 \begin{proof}
 \uses{cor:cc-relativize, prop:cc-fs-reduce}
-Farah and Solecki prove that $s_\alpha^H(G)$ belongs to
-$\boldsymbol\Pi^0_{1+\alpha+1}(G)$
-\cite[proof of Theorem~3.1]{FarahSolecki2006} when
-$\alpha\leq\rho=\operatorname{rank}_{\mathrm{Sol}}(H,G)$.
+\source{\cite[proof of Theorem~3.1]{FarahSolecki2006}}
+The subgroup $s_\alpha^H(G)$ belongs to
+$\boldsymbol\Pi^0_{1+\alpha+1}(G)$ when
+$\alpha\leq\rho=\operatorname{rank}_{\mathrm{Sol}}(H,G)$; this is given here without proof.
 For $\alpha>\rho$, the stage equals $H$, and its bound at $\rho$
 implies the displayed bound by monotonicity.
 Let $L$ be any subgroup in this class containing $H$.
@@ -288,7 +284,8 @@ containing $N$, so the preceding minimality theorem applies.
 The inclusion of the canonically topologised stages is continuous
 by automatic continuity.
 
-\begin{lemma}[{\cite[Lemma~5.5]{LupiniPolishSubgroupsArXiv2026}}]\label{lem:cc-unrelativize-subgroup}
+\begin{lemma}\label{lem:cc-unrelativize-subgroup}
+\origin{\cite[Lemma~5.5]{LupiniPolishSubgroupsArXiv2026}}
 Suppose that $G$ is a Polish group, $H$
 is a Polish subgroup of $G$, and $\alpha <\omega _{1}$. Let $L$ be a
 subgroup of $s_{\alpha }^{H}(G)$.
@@ -347,7 +344,8 @@ that
 This concludes the proof of (3).
 \end{proof}
 
-\begin{lemma}[{\cite[Lemma~5.6]{LupiniPolishSubgroupsArXiv2026}}]\label{lem:cc-product}
+\begin{lemma}\label{lem:cc-product}
+\origin{\cite[Lemma~5.6]{LupiniPolishSubgroupsArXiv2026}}
 Suppose that, for every $k\in \omega $, $G_{k}$ is a
 Polish group and $H_{k}$ is a subgroup of $G_{k}$. Define $G=\prod_{k\in
 \omega }G_{k}$ and $H=\prod_{k\in \omega }H_{k}$. Assume that, for every $k\in \omega $, $H_{k}$ is $\boldsymbol{\Pi }_{\alpha }^{0}$ in $G_{k}$, and
@@ -356,8 +354,9 @@ that $H_{k}$ is not $\boldsymbol{\Pi }_{\beta }^{0}$ in $G_{k}$. Assume $\alpha\
 \end{lemma}
 
 \begin{proof}
-We first explain the zero-dimensional parametrisation used to apply
-\cite[Theorem~22.10]{Kechris1995}. Every nonempty Polish
+\source{\cite[Theorem~22.10]{Kechris1995}}
+We first explain the zero-dimensional parametrisation used to apply the
+completeness theorem for Borel classes in zero-dimensional Polish spaces. Every nonempty Polish
 space $X$ is the continuous open image of $\omega^\omega$.
 One constructs such a map by choosing a tree of nonempty open sets
 $U_s$ whose children cover $U_s$, whose child closures lie in $U_s$,
@@ -410,7 +409,8 @@ $\boldsymbol\Pi^0_\alpha$-hard and is not
 $\boldsymbol\Sigma^0_\alpha$.
 \end{proof}
 
-\begin{lemma}[{\cite[Lemma~5.7]{LupiniPolishSubgroupsArXiv2026}}]\label{lem:cc-product2}
+\begin{lemma}\label{lem:cc-product2}
+\origin{\cite[Lemma~5.7]{LupiniPolishSubgroupsArXiv2026}}
 Suppose that, for every $k\in \omega $, $G_{k}$ is a
 Polish group, $H_{k}$ is a Polish subgroup of $G_{k}$, and $0<\alpha
 <\omega _{1}$. Define $G=\prod_{k\in \omega }G_{k}$ and $H=\prod_{k\in
@@ -460,7 +460,8 @@ condition $H\in D(\boldsymbol\Pi^0_2)(G)$. Neighbourhoods and density below are 
 and closures are taken in $G$. The auxiliary sets $K_n$ and $P_n$
 are endowed with the subspace topologies inherited from $G$.
 
-\begin{proposition}[{\cite[Proposition~6.1]{LupiniPolishSubgroupsArXiv2026}}]\label{prop:cc-local}
+\begin{proposition}\label{prop:cc-local}
+\origin{\cite[Proposition~6.1]{LupiniPolishSubgroupsArXiv2026}}
 Let $H$ be a Polish subgroup of a Polish group $G$. Fix a countable
 identity neighbourhood basis $(V_n)_{n\in\mathbb N}$ in $H$ and a countable
 set $D$ dense in $H$. Set
@@ -518,7 +519,8 @@ basis converts an additive bound into a local $G_\delta$ condition.
 This gives the ambiguous-class implication used in the classification.
 The additive bound enters through the following regularisation.
 
-\begin{lemma}[{\cite[Lemma~6.2]{LupiniPolishSubgroupsArXiv2026}}]\label{lem:cc-sigma3-gdelta}
+\begin{lemma}\label{lem:cc-sigma3-gdelta}
+\origin{\cite[Lemma~6.2]{LupiniPolishSubgroupsArXiv2026}}
 Let $H$ be a Polish subgroup of a Polish group $G$ such that
 $H\in\boldsymbol\Sigma^0_3(G)$. Then there is a $G_\delta$ subset $A$
 of $G$ such that $A\subseteq H$ and $A$ contains an identity
@@ -564,7 +566,8 @@ $A=y^{-1}A_{j,U}$ is a $G_\delta$ subset of $G$ contained in $H$ that
 contains an identity neighbourhood of $H$.
 \end{proof}
 
-\begin{proposition}[{\cite[Proposition~6.3]{LupiniPolishSubgroupsArXiv2026}}]\label{prop:cc-pi3-local}
+\begin{proposition}\label{prop:cc-pi3-local}
+\origin{\cite[Proposition~6.3]{LupiniPolishSubgroupsArXiv2026}}
 Let $H\in\boldsymbol{\Pi}^0_3(G)$ be a Polish subgroup. There is a countable
 identity neighbourhood basis $(V_n)$ in $H$ satisfying
 \begin{equation}\label{eq:cc-regular-neighborhood}
@@ -585,10 +588,11 @@ that $H=A\cap B$.
 
 \begin{proof}
 \uses{thm:cc-characterize-solecki, prop:cc-local, lem:cc-sigma3-gdelta}
+\source{see also \cite[Lemma~4.5 and the proof of Proposition~4.6]{Tsankov2006}}
 Since $H$ is a Polish $\boldsymbol{\Pi}^0_3$ subgroup,
-Theorem~\ref{thm:cc-characterize-solecki} gives $H=s_1^H(G)$. Solecki's description of the first
-Solecki subgroup, recalled in Section~\ref{sec:cc-solecki} for an arbitrary
-Polish subgroup, then shows that, for a basis $(W_n)$ of open
+Theorem~\ref{thm:cc-characterize-solecki} gives $H=s_1^H(G)$. The description of the first
+Solecki subgroup of an arbitrary Polish subgroup in Section~\ref{sec:cc-solecki}
+then shows that, for a basis $(W_n)$ of open
 identity neighbourhoods in $H$, the sets
 $V_n=\overline{W_n}^{\,G}\cap H$ form an identity neighbourhood basis
 in $H$. Since
@@ -617,12 +621,12 @@ $\boldsymbol\Sigma^0_3$ Polish subgroup need not be
 $D(\boldsymbol\Pi^0_2)$ (Corollary~\ref{cor:cc-additive-counterexample}).
 For ranges of injective operators between separable Fr\'echet spaces,
 the $\boldsymbol\Delta^0_3$ implication is the case $\alpha=1$ of
-\cite[Theorem~1.3]{BDP2000}. The present proposition applies without a
-linear structure. Its regular neighbourhood basis also follows from
-\cite[Lemma~4.5 and the proof of Proposition~4.6]{Tsankov2006}.
+Theorem~\ref{thm:bdp-restrictions}(3). The present proposition applies without a
+linear structure.
 
-\begin{proposition}[Lupini {\cite[Proposition~6.3 and Corollary~12.10]{LupiniPolishSubgroupsArXiv2026}}]\label{prop:cc-delta03}
+\begin{proposition}\label{prop:cc-delta03}
 \uses{def:cc-complexity-class, def:cc-polish-subgroup}
+\origin{\cite[Proposition~6.3 and Corollary~12.10]{LupiniPolishSubgroupsArXiv2026}}
 Let $H$ be a Polish subgroup of a Polish group $G$. If $H$ is both
 $\boldsymbol{\Sigma}^0_3$ and $\boldsymbol{\Pi}^0_3$ in $G$, then
 $H\in D(\boldsymbol{\Pi}^0_2)(G)$: it is the intersection of an $F_\sigma$
@@ -639,17 +643,19 @@ and the example is Corollary~\ref{cor:cc-additive-counterexample}.
 \end{proof}
 
 For ranges of continuous linear maps between separable Fr\'echet spaces the
-first assertion already follows from a theorem of Banakh, Dobrowolski and
-Plichko (Theorem~\ref{thm:bdp-restrictions}); its consequence for coefficient
+first assertion already follows from
+Theorem~\ref{thm:bdp-restrictions}; its consequence for coefficient
 spaces of Schauder bases is Corollary~\ref{cor:cc-coefficient-spaces}.
 
-\begin{lemma}[{\cite[Lemma~6.4]{LupiniPolishSubgroupsArXiv2026}}]\label{lem:cc-limit-complexity}
+\begin{lemma}\label{lem:cc-limit-complexity}
+\origin{\cite[Lemma~6.4]{LupiniPolishSubgroupsArXiv2026}}
 If $\lambda>0$ is a countable limit ordinal and a Polish subgroup
 $H\leq G$ belongs to $\boldsymbol\Sigma^0_\lambda(G)$, then
 $H\in\boldsymbol\Pi^0_\mu(G)$ for some $\mu<\lambda$.
 \end{lemma}
 
 \begin{proof}
+\source{\cite[Theorem~3.2.7, p.~78]{Gao2009}}
 Suppose $\lambda>0$ is a countable limit ordinal and
 $H\in\boldsymbol{\Sigma}^0_\lambda(G)$. Write
 \[
@@ -660,13 +666,14 @@ This follows from the definition of the limit class, increasing each
 lower rank by one if necessary. Baire category in $H$ gives an
 $F_k$ that is nonmeager in $H$. For the action
 $h\cdot x=xh^{-1}$, one has $H=F_k^{\Delta H}$: at $x\in H$
-the section is $F_k^{-1}x$, and off $H$ it is empty. The Vaught-transform bound \cite[Theorem~3.2.7, p.~78]{Gao2009} gives
+the section is $F_k^{-1}x$, and off $H$ it is empty. The Vaught-transform bound gives
 $H\in\boldsymbol{\Sigma}^0_{\mu_k}(G)\subseteq\boldsymbol{\Pi}^0_{\mu_k+1}(G)$, with
 $\mu_k+1<\lambda$.
 
 \end{proof}
 
-\begin{lemma}[{\cite[Lemma~6.5]{LupiniPolishSubgroupsArXiv2026}}]\label{lem:cc-delta-complexity2}
+\begin{lemma}\label{lem:cc-delta-complexity2}
+\origin{\cite[Lemma~6.5]{LupiniPolishSubgroupsArXiv2026}}
 Let $H$ be a Polish subgroup of a Polish
 group $G$, let $\lambda<\omega_1$ be zero or a limit ordinal, and let
 $1\leq n<\omega$. If $H\in\boldsymbol\Delta^0_{1+\lambda+n+1}(G)$, then
@@ -696,24 +703,24 @@ proof.
 
 For ranges of injective operators between separable Fr\'echet spaces,
 Lemma~\ref{lem:cc-delta-complexity2} is contained in
-\cite[Theorem~1.3]{BDP2000}.
+Theorem~\ref{thm:bdp-restrictions}(3).
 
 \subsubsection{The non-Archimedean base case}
 \label{sec:cc-nonarch-base}
 
-\begin{theorem}[Hjorth--Kechris--Louveau]\label{thm:hkl-nonarchimedean}
+\begin{theorem}[Collapse for non-Archimedean subgroups]\label{thm:hkl-nonarchimedean}
 \uses{def:cc-polish-subgroup, thm:non-archimedean}
+\source{\cite[Theorem~4.1(iii)]{HKL1998};
+  \cite[Proposition~6.6]{LupiniPolishSubgroupsArXiv2026}}
 Let $H$ be a Polish subgroup of a Polish group $G$ whose Polish group topology
 is non-Archimedean, and let $\lambda<\omega_1$ be zero or a limit ordinal. If
 $H\in\boldsymbol{\Sigma}^0_{1+\lambda+2}(G)$, then
-$H\in\boldsymbol{\Sigma}^0_{1+\lambda+1}(G)$. For positive limits $\lambda$
-this follows from \cite[Theorem~4.1(iii)]{HKL1998}; the case $\lambda=0$ is
-proved in \cite[Proposition~6.6]{LupiniPolishSubgroupsArXiv2026}.
+$H\in\boldsymbol{\Sigma}^0_{1+\lambda+1}(G)$.
 \end{theorem}
 
 \begin{proof}
 \uses{lem:cc-sigma3-gdelta, thm:cc-characterize-solecki, lem:cc-non-archimedean-solecki, lem:cc-unrelativize, cor:cc-relativize, lem:cc-unrelativize-subgroup}
-We give the argument of \cite[Proposition~6.6]{LupiniPolishSubgroupsArXiv2026}.
+\source{\cite[Proposition~6.6]{LupiniPolishSubgroupsArXiv2026}}
 We first treat the case $\lambda=0$. Suppose that $G$ is a Polish
 group and $H\leq G$ is a non-Archimedean Polish subgroup with
 $H\in\boldsymbol{\Sigma}^0_3(G)$. Lemma~\ref{lem:cc-sigma3-gdelta} gives
@@ -747,13 +754,13 @@ The collapse of Theorem~\ref{thm:hkl-nonarchimedean} uses the non-Archimedean to
 itself.
 
 For orbit relations of Polish spaces of closed subgroups of
-$S_\infty$, the corresponding collapse of potential classes is
-\cite[Theorem~4.1(ii),(iii)]{HKL1998}.
+$S_\infty$, the potential classes collapse in the same way.
 
 \subsubsection{The classification by Solecki rank}\label{sec:cc-rank-classification}
 
-\begin{theorem}[{\cite[Theorem~6.7]{LupiniPolishSubgroupsArXiv2026}}]\label{thm:cc-complexity}
+\begin{theorem}\label{thm:cc-complexity}
 \uses{def:cc-fractional-classes, def:cc-solecki-subgroups}
+\origin{\cite[Theorem~6.7]{LupiniPolishSubgroupsArXiv2026}}
 Let $H$ be a nonopen Polish subgroup of a Polish group $G$, with
 Solecki rank $\alpha=\lambda+n$, where $\lambda$ is zero or a countable
 limit ordinal and $n<\omega$.
@@ -888,46 +895,41 @@ Theorems~\ref{thm:cc-polish-subgroup-classification} and~\ref{thm:cc-classifiabl
 follow from the theorem; the realisations are constructed in
 Subsection~\ref{sec:cc-existence} and in Section~\ref{sec:operator-ranges}.
 
-\begin{remark}[Earlier formulations]\label{rem:cc-earlier-formulations}
+\begin{remark}[Conditions that cannot be simplified]\label{rem:cc-earlier-formulations}
 \uses{thm:cc-polishable-complexity, ex:cc-bv, cor:cc-additive-counterexample, prop:cc-pi3-local, thm:cc-polish-subgroup-classification, rem:cc-rank-zero-products, thm:cc-complexityp, ex:cc-banach-limit}
-Several statements of the author's article \cite{LupiniJEMS2026} are corrected
-here; the corrections were announced in \cite{LupiniCorrigendum2026}.
+\source{\cite[Remark~6.8]{LupiniPolishSubgroupsArXiv2026}; \cite{LupiniCorrigendum2026}}
+Several conditions of this section and the next cannot be replaced by simpler ones.
 \begin{enumerate}
-\item \cite[Theorem~3.3(2)]{LupiniJEMS2026} asserts that $E_H^G$ is potentially
-$\boldsymbol\Sigma^0_2$ if and only if $H\in D(\boldsymbol\Pi^0_2)(G)$.
-The correct criterion is Theorem~\ref{thm:cc-polishable-complexity}(2),
+\item That $E_H^G$ is potentially $\boldsymbol\Sigma^0_2$ is not equivalent to
+$H\in D(\boldsymbol\Pi^0_2)(G)$.
+The criterion is Theorem~\ref{thm:cc-polishable-complexity}(2),
 and Example~\ref{ex:cc-bv} shows that the two conditions differ.
-\item \cite[Lemma~6.5]{LupiniJEMS2026} asserts that every $\boldsymbol\Sigma^0_3$
-Polish subgroup is $D(\boldsymbol\Pi^0_2)$.
-Corollary~\ref{cor:cc-additive-counterexample} shows that this fails;
-Proposition~\ref{prop:cc-pi3-local} proves it under the additional
+\item A $\boldsymbol\Sigma^0_3$ Polish subgroup need not be $D(\boldsymbol\Pi^0_2)$,
+by Corollary~\ref{cor:cc-additive-counterexample};
+Proposition~\ref{prop:cc-pi3-local} proves that it is under the additional
 hypothesis $H\in\boldsymbol\Pi^0_3(G)$.
-\item The additive alternatives in Item~(2d) correct the successor
-assertion of \cite[Theorem~6.1(2b)]{LupiniJEMS2026} and its abelian restatement
-in \cite[Theorem~4.18(2b)]{Lupini2024Heart}, and
-Corollary~\ref{cor:cc-additive-counterexample} exhibits the missing
-additive case. The two-stage test in Item~(2d) decides the
-alternative between the additive and the difference class, which
-\cite{LupiniCorrigendum2026} leaves open.
-\item The restatements in \cite[Propositions~4.10 and~4.12]{Lupini2024Heart}
-require, respectively, the additional additive classes in
-Theorem~\ref{thm:cc-polish-subgroup-classification} and the criterion of
+\item The additive alternative in Item~(2d) cannot be omitted, since
+Corollary~\ref{cor:cc-additive-counterexample} exhibits a subgroup for which it
+holds. The two-stage test in Item~(2d) decides the
+alternative between the additive and the difference class.
+\item These points apply to abelian groups as well: the classification needs the additive
+classes in Theorem~\ref{thm:cc-polish-subgroup-classification}, and the criterion for
+potentially $\boldsymbol\Sigma^0_2$ coset relations is that of
 Theorem~\ref{thm:cc-polishable-complexity}(2).
-\item Remark~\ref{rem:cc-rank-zero-products} records the qualification
-needed in the rank-zero clause of \cite[Lemma~5.7]{LupiniJEMS2026}.
-\item The complexity class of $S_{1+\lambda+n}$, $n\geq1$, in
-Theorem~\ref{thm:cc-complexityp}(3) is stated in
-\cite[Theorem~8.3(3)]{LupiniJEMS2026}; it is proved here.
-\item The Banach tree spaces of \cite[Section~10]{LupiniJEMS2026} require both
-defining $c_0$ conditions at limit stages. Their corrected form is
-given in Subsection~\ref{sec:cc-tree-spaces}, and
+\item In a countable product, factors of rank zero have to be treated separately
+(Remark~\ref{rem:cc-rank-zero-products}).
+\item By Theorem~\ref{thm:cc-complexityp}, the complexity class of $S_{1+\lambda+n}$ is the
+additive one for $n=0$, but the difference class for $n\geq1$.
+\item The Banach tree spaces of Subsection~\ref{sec:cc-tree-spaces} require both
+defining $c_0$ conditions at limit stages:
 Example~\ref{ex:cc-banach-limit} shows that convergence of the top row
 alone does not characterise the space at the first limit stage.
 \end{enumerate}
 \end{remark}
 
-\begin{theorem}[Lupini {\cite[Theorems~1.1 and~6.7]{LupiniPolishSubgroupsArXiv2026}}]\label{thm:cc-solecki-rank-classes}
+\begin{theorem}\label{thm:cc-solecki-rank-classes}
 \uses{def:cc-solecki-subgroups, def:cc-complexity-class, thm:cc-solecki-minimality}
+\origin{\cite[Theorems~1.1 and~6.7]{LupiniPolishSubgroupsArXiv2026}}
 Let $H$ be a nonopen Polish subgroup of a Polish group $G$, with Solecki rank
 $\rho=\lambda+n$, where $\lambda$ is zero or a countable limit and $n<\omega$.
 \begin{enumerate}
@@ -968,12 +970,12 @@ earlier stage decides the alternative on its own.
 
 \begin{corollary}[The two-stage test]\label{cor:cc-two-stage-test}
 \uses{thm:cc-solecki-rank-classes, def:cc-solecki-subgroups, def:cc-complexity-class}
+\source{\cite[Theorem~1.1 and the discussion after Theorem~6.7]{LupiniPolishSubgroupsArXiv2026}}
 Let $H$ be a nonopen Polish subgroup of a Polish group $G$ whose Solecki rank
 $\rho$ is a successor with $\rho-1$ a successor. Then the complexity class of
 $H$ is $\boldsymbol{\Sigma}^0_{1+\rho}$ if and only if
 $H\in\boldsymbol{\Sigma}^0_3\bigl(s^H_{\rho-2}(G)\bigr)$, and in this case
-$H\in\boldsymbol{\Sigma}^0_2\bigl(s^H_{\rho-1}(G)\bigr)$
-\cite[Theorem~1.1 and the discussion after Theorem~6.7]{LupiniPolishSubgroupsArXiv2026}.
+$H\in\boldsymbol{\Sigma}^0_2\bigl(s^H_{\rho-1}(G)\bigr)$.
 \end{corollary}
 
 \begin{proof}
@@ -997,19 +999,18 @@ that is, exactly when $H\in\boldsymbol{\Sigma}^0_3(T)$.
 \end{proof}
 
 Together, Theorem~\ref{thm:cc-solecki-rank-classes} and
-Corollary~\ref{cor:cc-two-stage-test} give the classification in the form of
-\cite[Theorem~1.1]{LupiniPolishSubgroupsArXiv2026}: at a successor rank $\rho$ the
+Corollary~\ref{cor:cc-two-stage-test} give the classification in the following form:
+at a successor rank $\rho$ the
 class is $\boldsymbol{\Pi}^0_{1+\rho+1}$ unless
 $H\in D(\boldsymbol{\Pi}^0_2)(S)$; it is $\boldsymbol{\Sigma}^0_{1+\rho}$ if
 and only if $H\in\boldsymbol{\Sigma}^0_2(S)$ when $\rho-1$ is zero or a limit,
 and if and only if $H\in\boldsymbol{\Sigma}^0_3(s^H_{\rho-2}(G))$ when $\rho-1$
 is a successor. In the second case relative $\boldsymbol{\Sigma}^0_2$
 membership in $S$ leaves both alternatives open, and both occur: the summable
-sequence groups of \cite[Theorem~9.3(3)]{LupiniPolishSubgroupsArXiv2026} have the
+sequence groups of Theorem~\ref{thm:cc-complexityp}(3) have the
 difference class, and the operator ranges of
 Theorem~\ref{thm:cc-successor-additive} have the additive class. So the
-two-stage test cannot be shortened
-\cite[Subsection~1.1]{LupiniPolishSubgroupsArXiv2026}.
+two-stage test cannot be shortened.
 
 \subsection{Coset maps and canonical approximations}\label{sec:cc-coset-maps}
 
@@ -1018,7 +1019,8 @@ into bounds for the subgroups themselves. The first consequence
 requires only an injection of coset spaces; preservation of an
 individual canonical stage requires more structure.
 
-\begin{corollary}[Coset injections and bijections {\cite[Corollary~7.1]{LupiniPolishSubgroupsArXiv2026}}]\label{cor:cc-coset-bijection}
+\begin{corollary}[Coset injections and bijections]\label{cor:cc-coset-bijection}
+\origin{\cite[Corollary~7.1]{LupiniPolishSubgroupsArXiv2026}}
 Let $G,H$ be Polish groups and let $N\leq G$, $M\leq H$ be
 Polish subgroups. Suppose that a Borel function $f:G\to H$
 induces an injection
@@ -1046,6 +1048,7 @@ In particular, if $\overline f$ is bijective, then
 
 \begin{proof}
 \uses{thm:cc-polishable-complexity}
+\source{\cite[Corollary~3.8]{BergfalkLupiniPanagiotopoulos2024b}}
 Put $E=E_N^G$ and $F=E_M^H$. The injection hypothesis means
 exactly that $f$ is a Borel reduction from $E$ to $F$.
 If $M\in\Gamma(H)$, then
@@ -1060,8 +1063,7 @@ since it is the orbit relation of the continuous action
 $n\cdot x=xn^{-1}$ of the Polish group $N$ on $G$.
 Equivalently, its cosets carry the comeager filters transported
 from $N$. The classwise lifting theorem for idealistic
-equivalence relations, in the form
-\cite[Corollary~3.8]{BergfalkLupiniPanagiotopoulos2024b} of the Kechris--Macdonald theorem,
+equivalence relations, in the form of the Kechris--Macdonald theorem,
 whose target relation $F=E_M^H$ is Borel since $M$ is Polish,
 supplies a Borel lift $g:H\to G$ of $\overline f^{-1}$.
 In particular,
@@ -1077,7 +1079,8 @@ The complexity invariance in Corollary~\ref{cor:cc-coset-bijection}
 does not imply that the given map preserves the individual
 Solecki subgroups. Recall that $s_0^N(G)=\overline N^{\,G}$.
 
-\begin{example}[Coset bijections need not preserve Solecki stages {\cite[Example~7.2]{LupiniPolishSubgroupsArXiv2026}}]\label{ex:cc-solecki-coset-swap}
+\begin{example}[Coset bijections need not preserve Solecki stages]\label{ex:cc-solecki-coset-swap}
+\origin{\cite[Example~7.2]{LupiniPolishSubgroupsArXiv2026}}
 There exist a locally compact Polish abelian group $G$, a Polish
 subgroup $N$, and a Borel involution $f:G\to G$ fixing $N$ pointwise
 and inducing a bijection of $N$-cosets, such that
@@ -1135,7 +1138,8 @@ Coset injections do not increase the Solecki rank
 $\operatorname{rank}_{\mathrm{Sol}}$ defined in
 Section~\ref{sec:cc-solecki}.
 
-\begin{corollary}[Solecki rank under coset injections {\cite[Corollary~7.3]{LupiniPolishSubgroupsArXiv2026}}]\label{cor:cc-solecki-rank-borel}
+\begin{corollary}[Solecki rank under coset injections]\label{cor:cc-solecki-rank-borel}
+\origin{\cite[Corollary~7.3]{LupiniPolishSubgroupsArXiv2026}}
 Let $N\leq G$ and $M\leq H$ be Polish subgroups of arbitrary
 Polish groups. Suppose that a Borel function $f:G\to H$ induces
 an injection $\overline f:G/N\to H/M$, $gN\mapsto f(g)M$. Then
@@ -1161,8 +1165,9 @@ Corollary~\ref{cor:cc-coset-bijection}; apply the inequality in
 both directions.
 \end{proof}
 
-\begin{corollary}[Nonnormal subgroups and compatible lifts {\cite[Corollary~7.4]{LupiniPolishSubgroupsArXiv2026}}]\label{cor:cc-solecki-nonnormal}
+\begin{corollary}[Nonnormal subgroups and compatible lifts]\label{cor:cc-solecki-nonnormal}
 \uses{cor:cc-solecki-rank-borel}
+\origin{\cite[Corollary~7.4]{LupiniPolishSubgroupsArXiv2026}}
 Let $N\leq G$ and $M\leq H$ be Polish subgroups of arbitrary
 Polish groups. Suppose that a Borel function $f:G\to H$ satisfies
 \begin{equation}\label{eq:cc-coset-multiplicativity}
@@ -1256,7 +1261,8 @@ surjective, the preimage equality gives literal equality of the
 stage images.
 \end{proof}
 
-\begin{corollary}[Normal subgroups and quotient homomorphisms {\cite[Corollary~7.5]{LupiniPolishSubgroupsArXiv2026}}]\label{cor:cc-solecki-isomorphism}
+\begin{corollary}[Normal subgroups and quotient homomorphisms]\label{cor:cc-solecki-isomorphism}
+\origin{\cite[Corollary~7.5]{LupiniPolishSubgroupsArXiv2026}}
 Let $G,H$ be arbitrary Polish groups, and let $N\lhd G$,
 $M\lhd H$ be normal Polish subgroups. Suppose that a Borel
 function $f:G\to H$ induces a group homomorphism
@@ -1324,11 +1330,10 @@ but $T_0=\overline M=H$ and $S_0=\{0\}$, whence
 $f^{-1}(T_0)=\mathbb R\ne S_0$.
 \end{proof}
 
-The abelian instance of Item~(1) is
-\cite[Theorem~4.17, p.~23]{Lupini2024Heart}.
 
-\begin{theorem}[Coset injections {\cite[Corollaries~7.1 and~7.3]{LupiniPolishSubgroupsArXiv2026}}]\label{thm:cc-coset-injections}
+\begin{theorem}[Coset injections]\label{thm:cc-coset-injections}
 \uses{def:cc-solecki-subgroups, def:cc-complexity-class}
+\origin{\cite[Corollaries~7.1 and~7.3]{LupiniPolishSubgroupsArXiv2026}}
 Let $N\leq G$ and $M\leq H$ be Polish subgroups of Polish groups, and let
 $f\colon G\to H$ be a Borel function inducing an injection
 $G/N\to H/M$, $gN\mapsto f(g)M$; neither the subgroups need be normal nor $f$
@@ -1346,30 +1351,28 @@ These are Corollaries~\ref{cor:cc-coset-bijection}
 and~\ref{cor:cc-solecki-rank-borel}.
 \end{proof}
 
-Coset bijections need not preserve the individual Solecki subgroups; the
-paper gives an example, and a compatibility condition under which the
-stages correspond (Example~\ref{ex:cc-solecki-coset-swap} and
-Corollaries~\ref{cor:cc-solecki-nonnormal}
+Coset bijections need not preserve the individual Solecki subgroups
+(Example~\ref{ex:cc-solecki-coset-swap}); under a compatibility condition the
+stages correspond (Corollaries~\ref{cor:cc-solecki-nonnormal}
 and~\ref{cor:cc-solecki-isomorphism}).
 
 The next theorem gives the same list under a hypothesis on the coset
 relation. Recall that an equivalence relation on a standard Borel
 space is \emph{classifiable by countable structures} if it Borel
 reduces to isomorphism of countable structures in some countable
-language, equivalently to isomorphism of binary relations on $\mathbb N$
-\cite[p.~62]{Friedman2000}. To apply the results of Hjorth, Kechris, and
-Louveau on orbit relations, we first replace the target by a Borel
+language, equivalently to isomorphism of binary relations on $\mathbb N$. To apply the collapse of potential classes for the
+orbit relations of closed subgroups of $S_\infty$, we first replace the target by a Borel
 orbit relation. For an equivalence relation $E$ on a standard Borel
 space $X$, let $E^{+}$ be the equivalence relation on $X^{\mathbb N}$ given
 by $(x_n)_n\mathrel{E^{+}}(y_n)_n$ if and only if every $x_n$ is
 $E$-related to some $y_m$ and every $y_m$ is $E$-related to some
-$x_n$. Friedman defines equivalence relations $T(\alpha)$, for
+$x_n$. Define equivalence relations $T(\alpha)$, for
 $\alpha<\omega_1$, by letting $T(0)$ be equality on $\mathbb N$,
 $T(\alpha+1)=T(\alpha)^{+}$, and letting $T(\lambda)$ be the disjoint
-sum of the relations $T(\alpha)$, $\alpha<\lambda$, at limits $\lambda$
-\cite[p.~62]{Friedman2000}.
+sum of the relations $T(\alpha)$, $\alpha<\lambda$, at limits $\lambda$.
 
-\begin{lemma}[{\cite[Lemma~7.6]{LupiniPolishSubgroupsArXiv2026}}]\label{lem:cc-css-borel-target}
+\begin{lemma}\label{lem:cc-css-borel-target}
+\origin{\cite[Lemma~7.6]{LupiniPolishSubgroupsArXiv2026}}
 Let $E$ be a Borel equivalence relation on a standard Borel space $X$.
 If $E$ is classifiable by countable structures, then there are a
 non-Archimedean Polish group $Q$, a standard Borel space $Y$ with a
@@ -1378,8 +1381,9 @@ and a Borel reduction of $E$ to $F$.
 \end{lemma}
 
 \begin{proof}
-By \cite[Theorem~1.5]{Friedman2000}, $E$ is Borel reducible to $T(\alpha)$
-for some $\alpha<\omega_1$. It therefore suffices to show, by
+\source{\cite[Theorem~1.5]{Friedman2000}}
+The relation $E$ is Borel reducible to $T(\alpha)$
+for some $\alpha<\omega_1$; this is given here without proof. It therefore suffices to show, by
 induction on $\alpha$, that $T(\alpha)$ is Borel reducible to the
 orbit relation $F_\alpha$ of a Borel action of a non-Archimedean
 Polish group $Q_\alpha$ on a standard Borel space $Y_\alpha$, with
@@ -1423,8 +1427,9 @@ Borel, and the disjoint sum of the maps $f_\alpha$ reduces
 $T(\lambda)$ to it.
 \end{proof}
 
-\begin{theorem}[Coset relations classifiable by countable structures {\cite[Theorem~7.7]{LupiniPolishSubgroupsArXiv2026}}]\label{thm:cc-countable-structures}
+\begin{theorem}[Coset relations classifiable by countable structures]\label{thm:cc-countable-structures}
 \uses{def:classifiable}
+\origin{\cite[Theorem~7.7]{LupiniPolishSubgroupsArXiv2026}}
 Let $N$ be a nonopen Polish subgroup of a Polish group $G$.
 Suppose that $E_N^G$ is classifiable by countable structures. Then
 \begin{equation}\label{eq:cc-countable-structures-list}
@@ -1445,6 +1450,11 @@ equivalently, $N\in\Gamma_{1/2}(K)=\boldsymbol\Sigma^0_2(K)$.
 
 \begin{proof}
 \uses{lem:cc-css-borel-target, thm:cc-polishable-complexity, thm:cc-complexity, cor:cc-relativize, thm:cc-nonarch-cli-realization}
+\source{\cite{KechrisMacdonald2016};
+  \cite[Lemma~3.8, p.~191, with the authors' Corrections]{KechrisMacdonald2016};
+  \cite[Theorem~4.4.6]{Gao2009}; \cite[Theorem~2.4.1]{Gao2009};
+  \cite[Theorem~4.1(ii), p.~84]{HKL1998}; see also \cite[Theorem~12.5.7]{Gao2009};
+  \cite[Theorem~2.3.5(a)]{BeckerKechris1996}; \cite[Theorem~2.7.3]{BeckerKechris1996}}
 We first prove \eqref{eq:cc-countable-structures-collapse}.
 The inclusion $K\to G$ is continuous and reduces $E_N^K$ to
 $E_N^G$, so $E_N^K$ is classifiable by countable structures.
@@ -1464,16 +1474,19 @@ independent of the representative $x$. For every standard Borel
 parameter space $Z$ and Borel $B\subseteq Z\times K$, the condition
 that $\{n\in N:(z,xn^{-1})\in B\}$ is meager is Borel in $(z,x)$
 by the category quantifier. This is the parameter-dependent definition
-of idealistic in the authors' Corrections note to \cite{KechrisMacdonald2016}.
-Thus \cite[Lemma~3.8, p.~191, with the authors' Corrections]{KechrisMacdonald2016}
-applies. The $F$-saturation $Y_0$ of $f(K)$ is a $Q$-invariant Borel
+of idealistic. If a Borel equivalence relation that is idealistic in this sense
+is reduced to a Borel equivalence relation by a Borel function, then the
+saturation of the range is Borel, and the restriction of the target to this
+saturation has a Borel reduction to the source that induces the inverse map of
+classes; this is given here without proof.
+Thus the $F$-saturation $Y_0$ of $f(K)$ is a $Q$-invariant Borel
 subset of $Y$, and $E_N^K$ is classwise Borel isomorphic, and hence
 Borel bireducible, with $F\mathbin{\upharpoonright}Y_0$. This
 restriction is the orbit relation of the Borel action of $Q$ on $Y_0$.
-By the Becker--Kechris theorem \cite[Theorem~4.4.6]{Gao2009},
+By the Becker--Kechris theorem,
 $Y_0$ carries a Polish topology, with the same Borel sets, for which
 this action is continuous, and $Q$ is isomorphic to a closed subgroup
-of $S_\infty$ \cite[Theorem~2.4.1]{Gao2009}. The change of
+of $S_\infty$. The change of
 topology affects neither $F\mathbin{\upharpoonright}Y_0$ nor its
 potential complexity classes.
 
@@ -1483,8 +1496,8 @@ $E_N^K\in\boldsymbol{\Sigma}^0_3(K\times K)$.
 Potential pointclass membership is invariant under Borel
 bireducibility. Hence $F\mathbin{\upharpoonright}Y_0$ is
 potentially $\boldsymbol{\Sigma}^0_3$.
-By \cite[Theorem~4.1(ii), p.~84]{HKL1998}, it is potentially
-$\boldsymbol{\Sigma}^0_2$; see also \cite[Theorem~12.5.7]{Gao2009}.
+As an orbit relation of a closed subgroup of $S_\infty$, it is then potentially
+$\boldsymbol{\Sigma}^0_2$; this is given here without proof.
 The same holds for $E_N^K$, and Theorem~\ref{thm:cc-polishable-complexity}(2)
 therefore gives $N\in\boldsymbol{\Sigma}^0_2(K)$.
 This proves \eqref{eq:cc-countable-structures-collapse}, in
@@ -1521,13 +1534,11 @@ $G=\mathbb Z$, supplies a non-Archimedean Polish subgroup of $\mathbb Z^\mathbb 
 for each listed index.
 Every Borel action of a non-Archimedean Polish group has an
 orbit relation classifiable by countable structures: up to
-isomorphism the group is a closed subgroup of $S_\infty$
-\cite[Theorem~2.4.1]{Gao2009}, its action extends to a
+isomorphism the group is a closed subgroup of $S_\infty$, its action extends to a
 Borel $S_\infty$-action in which every orbit contains exactly one of
-the original orbits \cite[Theorem~2.3.5(a)]{BeckerKechris1996},
+the original orbits,
 and the logic action of a language with symbols of unbounded arity is
-a universal Borel $S_\infty$-action
-\cite[Theorem~2.7.3]{BeckerKechris1996}. Applying this to the
+a universal Borel $S_\infty$-action. Applying this to the
 translation action proves the converse.
 \end{proof}
 
@@ -1535,8 +1546,7 @@ The first step of the proof shows that $E_N^K$ is Borel bireducible
 with the orbit relation of a Polish $Q$-space, where $Q$ is
 isomorphic to a closed subgroup of $S_\infty$. Applied with $K=G$,
 this allows one to read off the list \eqref{eq:cc-countable-structures-list}
-also from the potential-complexity classification
-\cite[Theorem~1]{HKL1998}, together with
+also from the potential-complexity classification, together with
 Theorem~\ref{thm:cc-polishable-complexity}. We derive it instead from
 Theorem~\ref{thm:cc-complexity} and the relative collapse
 \eqref{eq:cc-countable-structures-collapse}.
@@ -1555,8 +1565,9 @@ the corresponding cumulative pointclasses. The realisation assertion
 shows that no further index in \eqref{eq:cc-countable-structures-list}
 can be excluded under this hypothesis alone.
 
-\begin{theorem}[Hjorth--Kechris--Louveau \cite{HKL1998}, Lupini {\cite[Theorems~1.2 and~7.7]{LupiniPolishSubgroupsArXiv2026}}]\label{thm:cc-classifiable-classes}
+\begin{theorem}[Borel indices of classifiable coset relations]\label{thm:cc-classifiable-classes}
 \uses{def:cc-fractional-classes, def:classifiable, thm:non-archimedean, thm:non-archimedean-classifiable}
+\origin{\cite{HKL1998}; \cite[Theorems~1.2 and~7.7]{LupiniPolishSubgroupsArXiv2026}}
 Let $H$ be a nonopen Polish subgroup of a Polish group $G$. If the coset
 relation $E_H^G$ is classifiable by countable structures, in particular if
 the Polish group $H$ is non-Archimedean, then
@@ -1573,32 +1584,41 @@ $H$ on $G$, is classifiable by countable structures, as the last paragraph of
 the proof of that theorem shows.
 \end{proof}
 
-For non-Archimedean subgroups this list is implicit in the results of Hjorth,
-Kechris and Louveau, who determined the potential classes of the equivalence
-relations induced by Borel actions of closed subgroups of $S_\infty$ and
-realised them in $\mathbb{Z}_2^{\mathbb{N}}$
-\cite[Theorem~1, Propositions~5.1--5.2 and Section~5]{HKL1998}. A different
-question concerns a single group acting on many spaces.
+A different question concerns a single group acting on many spaces.
 
-\begin{theorem}[Allison \cite{Allison2020}]\label{thm:allison-spectrum}
+\begin{theorem}[Potential classes for countable powers of a discrete group]\label{thm:allison-spectrum}
 \uses{def:cc-potential-complexity}
-Let $\Delta$ be a countable discrete group. The classes $\Gamma$ in the list of
-\cite[Theorem~1]{HKL1998} for which some continuous action of
+\origin{\cite{Allison2020}}
+\source{\cite[Theorem~1]{HKL1998}; \cite[Theorem~5.10]{Allison2020};
+  \cite[Corollary~5.11]{Allison2020}}
+Consider the list of classes
+\[
+\boldsymbol\Delta^0_1,\ \boldsymbol\Pi^0_1,\ \boldsymbol\Sigma^0_2,\
+\boldsymbol\Pi^0_m,\ D(\boldsymbol\Pi^0_m),\
+\textstyle\bigoplus_{\alpha<\lambda}\boldsymbol\Pi^0_\alpha,\ \boldsymbol\Pi^0_\lambda,\
+\boldsymbol\Sigma^0_{\lambda+1},\ \boldsymbol\Pi^0_{\lambda+n},\ D(\boldsymbol\Pi^0_{\lambda+n})
+\]
+for $3\leq m<\omega$, $2\leq n<\omega$ and countable limit ordinals $\lambda$, ordered by inclusion;
+here $\bigoplus_{\alpha<\lambda}\boldsymbol\Pi^0_\alpha$ is the class of the subsets $A$ of a Polish
+space $X$ for which $X$ has a countable partition into clopen sets $X_k$ such that every
+$A\cap X_k$ is $\boldsymbol\Pi^0_\alpha$ for some $\alpha<\lambda$.
+Let $\Delta$ be a countable discrete group. The classes $\Gamma$ in this list
+for which some continuous action of
 $\Delta^{\mathbb{N}}$ on a Polish space has an orbit equivalence relation that
 is potentially in $\Gamma$ but not potentially in any earlier class of the list
-form an initial segment of the list \cite[Theorem~5.10]{Allison2020}. For
-$\Delta=\mathbb{Z}$ they form the whole list \cite[Corollary~5.11]{Allison2020}.
+form an initial segment of the list. For
+$\Delta=\mathbb{Z}$ they form the whole list.
 \end{theorem}
 
 \subsection{The Saint Raymond rank}\label{sec:cc-sr}
 
-Saint Raymond introduced in \cite[D\'efinition~18]{SaintRaymond1976}
-a notion of rank (therein called \emph{degree}) for Fr\'echet
+Saint Raymond ranks, also called \emph{degrees}, are defined for Fr\'echet
 subspaces of Fr\'{e}chet spaces; see Section \ref{sec:cc-frechetable}. We
 consider in this section the natural generalisation of such a notion to
 Polish subgroups of Polish groups. Recall that for a complexity class $\Gamma $, and a Polish subgroup $H$ of a Polish group $G$, we define $\Gamma (G)|_{H}$ to be the collection of sets of the form $A\cap H$ for $A\in \Gamma (G)$.
 
-\begin{definition}[{\cite[Definition~8.1]{LupiniPolishSubgroupsArXiv2026}}]\label{def:cc-degree}
+\begin{definition}\label{def:cc-degree}
+\origin{\cite[Definition~8.1]{LupiniPolishSubgroupsArXiv2026}}
 Suppose that $G$ is a Polish group, and $H\subseteq
 G$ is a Polish subgroup. The \emph{Saint Raymond} \emph{rank} of $H$ is
 the least countable ordinal $\alpha $ such that every open subset in the
@@ -1607,30 +1627,29 @@ Polish group topology of $H$ belongs to $\boldsymbol{\Sigma }_{1+\alpha
 \end{definition}
 
 Suppose that $X,Y$ are Polish spaces, and $\alpha $ is a countable ordinal.
-As in \cite[p.~216]{SaintRaymond1976}, one can define $\mathcal{B
+One defines $\mathcal{B
 }_{\alpha }\left( X,Y\right) $ to be the set of Borel functions that have
-class at most $\alpha$, meaning that they are $\boldsymbol{\Sigma }_{1+\alpha }^{0}$-measurable. This is Saint Raymond's indexing convention;
-for infinite $\alpha$ it differs from the usual Baire-class indexing
-in \cite[Definition~24.2 and Theorem~24.3]{Kechris1995}, which uses
-$\boldsymbol\Sigma^0_{\alpha+1}$-measurability.
+class at most $\alpha$, meaning that they are $\boldsymbol{\Sigma }_{1+\alpha }^{0}$-measurable.
+For infinite $\alpha$ this indexing differs from the usual Baire-class indexing,
+which uses $\boldsymbol\Sigma^0_{\alpha+1}$-measurability.
 By definition, the Saint Raymond rank of $H$
 is the least countable ordinal $\alpha $ such that the identity function of $H$ belongs to $\mathcal{B}_{\alpha }\left( X,Y\right) $, where $X$ is equal
 to $H$ endowed with the subspace topology inherited from $G$, and $Y$ is
-equal to $H$ endowed with its Polish group topology. Adapting an argument of
-Tsankov from \cite{Tsankov2006}, we now show that the
+equal to $H$ endowed with its Polish group topology. We now show that the
 Saint Raymond rank and the Solecki rank of a Polish subgroup of $G$
 coincide.
 
-\begin{theorem}[{\cite[Theorem~8.2]{LupiniPolishSubgroupsArXiv2026}}]\label{thm:cc-saint-raymond-rank}
+\begin{theorem}\label{thm:cc-saint-raymond-rank}
+\origin{\cite[Theorem~8.2]{LupiniPolishSubgroupsArXiv2026}}
 Suppose that $G$ is a Polish group, and $H\subseteq G$ is a Polish
 subgroup. Then the Saint Raymond rank is equal to the Solecki rank.
 \end{theorem}
 
 \begin{proof}
 \uses{lem:cc-unrelativize, lem:cc-relativize}
+\source{\cite[Proposition 4.6]{Tsankov2006}}
 By Lemma \ref{lem:cc-unrelativize} we have that the Saint Raymond rank is
-less than or equal to the Solecki rank.\ We prove the converse inequality as
-in the proof of \cite[Proposition 4.6]{Tsankov2006}. If $H $ has Saint Raymond rank $\alpha $, then every open set in $H$ belongs to $\boldsymbol{\Sigma }_{1+\alpha }^{0}(G)|_{H}$. Suppose that $U$ is an open
+less than or equal to the Solecki rank.\ We prove the converse inequality. If $H $ has Saint Raymond rank $\alpha $, then every open set in $H$ belongs to $\boldsymbol{\Sigma }_{1+\alpha }^{0}(G)|_{H}$. Suppose that $U$ is an open
 neighbourhood of the identity in $H$, and let $V$ be an open neighbourhood of
 the identity in $H$ such that $V^{-1}V\subseteq U$. Then there exists $A\in 
 \boldsymbol{\Sigma }_{1+\alpha }^{0}(G)$ such that $A\cap H=V$. Thus, $1\in
@@ -1645,14 +1664,12 @@ most $\alpha $.
 \end{proof}
 
 For Fr\'echet subspaces, the underlying linear rank criterion
-is due to Saint Raymond
-\cite[Corollaire~45 and Th\'eor\`eme~54]{SaintRaymond1976};
-his canonical approximation is given in
-\cite[Th\'eor\`eme~31 and Corollaire~53]{SaintRaymond1976}.
+is part of Theorem~\ref{thm:cc-oi-saint-raymond}.
 The theorem extends this identification to arbitrary Polish subgroups.
 
-\begin{theorem}[Saint Raymond rank {\cite[Definition~8.1 and Theorem~8.2]{LupiniPolishSubgroupsArXiv2026}}]\label{thm:cc-saint-raymond}
+\begin{theorem}[Saint Raymond rank]\label{thm:cc-saint-raymond}
 \uses{def:cc-solecki-subgroups}
+\origin{\cite[Definition~8.1 and Theorem~8.2]{LupiniPolishSubgroupsArXiv2026}}
 Let $H$ be a Polish subgroup of a Polish group $G$. The \emph{Saint Raymond
 rank} of $H$ in $G$ is the least countable ordinal $\alpha$ such that every
 open subset of the Polish group $H$ is the intersection with $H$ of a
@@ -1686,7 +1703,7 @@ the base and gives the non-Archimedean realisations.
 
 Recall that a
 Polish group is \emph{CLI} if it admits a compatible complete left-invariant
-metric or, equivalently, its left uniformity is complete \cite{Malicki2011}.
+metric or, equivalently, its left uniformity is complete.
 
 \begin{remark}\label{rem:cc-nondiscrete}
 After replacing $G$ with $G^{\mathbb{N}}$, we can
@@ -1860,7 +1877,8 @@ Let $v_i=r_i$ be the children of the root, of levels $\beta_i$. The subgroup $S_
 \]
 Its Polish topology is generated by $t$ and the $q_u$. These are the groups of the tuple construction above; only the finite approximations used in their analysis change below.
 
-\begin{lemma}[{\cite[Lemma~9.4]{LupiniPolishSubgroupsArXiv2026}}]\label{lem:cc-construct-element}
+\begin{lemma}\label{lem:cc-construct-element}
+\origin{\cite[Lemma~9.4]{LupiniPolishSubgroupsArXiv2026}}
 Let $\sigma<\beta$, $x\in P_\sigma$, and let $F\subseteq I_{\leq\sigma}^\beta$ be finite. Define $z\in A$ by retaining $x$ on the leaves of $F_\downarrow$ and setting all other leaf values to zero. Then $z\in S_\beta$, and at every node $u$,
 \[
  z(u)=\begin{cases}x(u),&u\in F_\downarrow,\\0,&u\notin F_\downarrow.\end{cases}
@@ -1876,7 +1894,8 @@ Induct on the level of $u$. The assertion holds at leaves by definition. If $u\i
 For density, choose $F$ to contain the finitely many nodes whose pseudolengths control a prescribed neighbourhood of $x$ in $P_\sigma$. At each such node the leaf value or entire child sequence is retained, so $q_u(z-x)=0$. Thus the neighbourhood meets $S_\beta$.
 \end{proof}
 
-\begin{lemma}[{\cite[Lemma~9.5]{LupiniPolishSubgroupsArXiv2026}}]\label{lem:cc-closure-neighborhood}
+\begin{lemma}\label{lem:cc-closure-neighborhood}
+\origin{\cite[Lemma~9.5]{LupiniPolishSubgroupsArXiv2026}}
 Let $1\leq\gamma<\beta$. For every open neighbourhood $V$ of zero in $S_\beta$, there is an open neighbourhood $W$ of zero in $P_\gamma$ such that
 \[
  W\subseteq\overline V^{\,P_{<\gamma}}\cap P_\gamma.
@@ -1924,7 +1943,8 @@ The range $1\leq\gamma<\beta$ is the one needed in the successor-stage argument.
 
 \paragraph{The Solecki-stage identity.}
 
-\begin{proposition}[{\cite[Proposition~9.6]{LupiniPolishSubgroupsArXiv2026}}]\label{prop:cc-solecki-subgroups-p0}
+\begin{proposition}\label{prop:cc-solecki-subgroups-p0}
+\origin{\cite[Proposition~9.6]{LupiniPolishSubgroupsArXiv2026}}
 Let $N$ be a Polish subgroup of $A$, and let $\xi$ be a countable
 ordinal such that $1+\xi\leq\beta$ and
 $S_\beta\subseteq N\subseteq P_{<(1+\xi)}$. Then
@@ -1982,7 +2002,8 @@ $1+\xi\leq\beta$, while $S_\beta\subseteq P_{<\mu}$ and
 $1+\mu=\mu$.
 \end{proof}
 
-\begin{lemma}[{\cite[Lemma~9.7]{LupiniPolishSubgroupsArXiv2026}}]\label{lem:cc-proper}
+\begin{lemma}\label{lem:cc-proper}
+\origin{\cite[Lemma~9.7]{LupiniPolishSubgroupsArXiv2026}}
 For every $1\leq\gamma \leq \alpha $, there exists a
 continuous group homomorphism $\Phi :G^{I_{<\gamma }^{\alpha }}\rightarrow
 P_{<\gamma }$ such that $\Phi \left( z\right) \left( k,n;\gamma _{k},\beta
@@ -2024,7 +2045,8 @@ from $G^{I_{0}^{\alpha }}$. This easily implies that $\Phi $ is Borel, and
 hence continuous.
 \end{proof}
 
-\begin{lemma}[{\cite[Lemma~9.8]{LupiniPolishSubgroupsArXiv2026}}]\label{lem:cc-complexity-sequences}
+\begin{lemma}\label{lem:cc-complexity-sequences}
+\origin{\cite[Lemma~9.8]{LupiniPolishSubgroupsArXiv2026}}
 We have that:
 
 \begin{enumerate}
@@ -2041,10 +2063,11 @@ _{0}\left( G,L_{G}\right) $ in $G^{\mathbb{N}}$;
 
 \begin{proof}
 \uses{thm:cc-characterize-solecki, lem:cc-difference, rem:cc-nondiscrete, thm:cc-polishable-complexity, lem:cc-product2}
+\source{\cite[Lemma 8.5.3]{Gao2009}}
 (1): It is clear that $\ell _{1}\left( G,L_{G}\right) $ is $\boldsymbol{
 \Sigma }_{2}^{0}$ in $G^{\mathbb{N}}$. Since $\ell _{1}\left( G,L_{G}\right) 
 $ is a dense, proper subgroup of $G^{\mathbb{N}}$, it is not closed.
-A $G_\delta$ subgroup is closed, by the Pettis argument in the proof
+A $G_\delta$ subgroup is closed, by the argument in the proof
 of Theorem~\ref{thm:cc-characterize-solecki}; hence it is not
 $\boldsymbol\Pi^0_2$ either.
 
@@ -2099,7 +2122,7 @@ the relation of tail equivalence in $2^{\mathbb{N}}$, and let $E_{0}^{
 Thus, it suffices to define a Borel function $2^{\mathbb{N}\times \mathbb{N}
 }\rightarrow G^{\mathbb{N}}$ that is a Borel reduction from $E_{0}^{\mathbb{N
 }}$ to the coset relation of $\mathrm{c}\left( G\right) $ inside $G^{\mathbb{
-N}}$. We argue as in \cite[Lemma 8.5.3]{Gao2009}. Fix a bijection 
+N}}$. Fix a bijection 
 $\left\langle \cdot ,\cdot \right\rangle :\mathbb{N}\times \mathbb{N}
 \rightarrow \mathbb N $ such that, if $n\leq n^{\prime }$ and $m\leq m^{\prime
 } $, then $\left\langle n,m\right\rangle \leq \left\langle n^{\prime
@@ -2149,7 +2172,8 @@ n_{0},m\right) $ for all $m\geq m_{0}$. As this holds for every $n_{0}\in
 \mathbb{N}$, $\varphi E_{0}^{\mathbb{N}}\psi $, concluding the proof.
 \end{proof}
 
-\begin{corollary}[{\cite[Corollary~9.9]{LupiniPolishSubgroupsArXiv2026}}]\label{cor:cc-basic-complexity}
+\begin{corollary}\label{cor:cc-basic-complexity}
+\origin{\cite[Corollary~9.9]{LupiniPolishSubgroupsArXiv2026}}
 For every $0<\gamma \leq\alpha $, $P_{\gamma }$
 is a proper subgroup of $P_{<\gamma }$. The complexity class of $S_{\alpha }$
 , $D_{\alpha }$, $P_{\alpha }$, respectively, inside $P_{<\alpha }$ is $\boldsymbol{\Sigma }_{2}^{0}$, $D(\boldsymbol{\Pi }_{2}^{0})$, and $\boldsymbol{\Pi }_{3}^{0}$, respectively.
@@ -2180,7 +2204,8 @@ homomorphism such that $\Psi ^{-1}\left( \mathrm{c}\left( G\right) \right)
 =P_{\alpha }$. Thus, $\boldsymbol{\Pi }_{3}^{0}$ is the complexity class of $P_{\alpha }$ in $P_{<\alpha }$.
 \end{proof}
 
-\begin{theorem}[{\cite[Theorem~9.3]{LupiniPolishSubgroupsArXiv2026}}]\label{thm:cc-complexityp}
+\begin{theorem}\label{thm:cc-complexityp}
+\origin{\cite[Theorem~9.3]{LupiniPolishSubgroupsArXiv2026}}
 Let $G$ be a nondiscrete abelian Polish group with a compatible
 complete invariant length. Fix $\alpha=1+\lambda+n$, where
 $\lambda$ is zero or a countable limit and $n<\omega$.
@@ -2260,7 +2285,8 @@ test of Theorem~\ref{thm:cc-complexity}(2d).
 \subsubsection{Realisation in an arbitrary Polish target}
 \label{sec:cc-relative-lower-bounds}
 
-\begin{theorem}[{\cite[Theorem~9.1]{LupiniPolishSubgroupsArXiv2026}}]\label{thm:cc-main}
+\begin{theorem}\label{thm:cc-main}
+\origin{\cite[Theorem~9.1]{LupiniPolishSubgroupsArXiv2026}}
 Let $\xi\in\mathcal I_{\mathbb Z}$ and let $G$ be a nontrivial
 Polish group. There exists a nonopen abelian CLI Polish subgroup $H$ of
 $G^{\mathbb N}$ with
@@ -2287,11 +2313,12 @@ invariant metric also proves the CLI assertion.
 
 \begin{remark}[Ranks and classes]\label{rem:cc-hjorth-ranks}
 \uses{thm:cc-characterize-solecki, thm:cc-main}
+\source{\cite[Introduction and Corollary~3.5]{Hjorth2006};
+  \cite[Question~6.1, p.~540]{FarahSolecki2006}}
 For Solecki ranks alone, the existence of subgroups of every rank in
-$K^{\mathbb N}$ also follows from a theorem of Hjorth: every
+$K^{\mathbb N}$ also follows from Theorem~\ref{thm:hjorth-unbounded}: every
 uncountable abelian Polish group has Polish subgroups of arbitrarily
-high Borel complexity
-\cite[Introduction and Corollary~3.5]{Hjorth2006}. Indeed,
+high Borel complexity. Indeed,
 $K^{\mathbb N}$ contains the uncountable abelian Polish group
 $A^{\mathbb N}$ as a closed subgroup, and Solecki stages computed in a
 closed subgroup containing $H$ agree with those computed in the
@@ -2301,21 +2328,19 @@ rank $\rho$ and $\alpha\leq\rho$, then $s_\alpha^H(G)$ has Solecki
 rank exactly $\alpha$, again by the minimality in
 Theorem~\ref{thm:cc-characterize-solecki}. What
 Theorem~\ref{thm:cc-main} adds is the exact complexity class at
-each rank, that is, every index in $\mathcal I_{\mathbb Z}$. Farah and
-Solecki asked whether every uncountable Polish group contains
-Polish subgroups of every prescribed rank, and noted that Hjorth's
-theorem gives a positive answer for abelian groups
-\cite[Question~6.1, p.~540]{FarahSolecki2006}. The groups
+each rank, that is, every index in $\mathcal I_{\mathbb Z}$. The groups
 $K^{\mathbb N}$ contain uncountable closed abelian subgroups, so
-Theorem~\ref{thm:cc-main} does not bear on that question beyond the
-abelian case.
+Theorem~\ref{thm:cc-main} does not bear, beyond the abelian case, on the
+question whether every uncountable Polish group contains
+Polish subgroups of every prescribed rank.
 \end{remark}
 
 The use of an abelian base is needed for the bounded-variation
 subgroup. The following example explains why it cannot simply be
 dropped.
 
-\begin{example}[Bounded variation in a nonabelian group {\cite[Example~9.11]{LupiniPolishSubgroupsArXiv2026}}]\label{ex:cc-bv-nonabelian}
+\begin{example}[Bounded variation in a nonabelian group]\label{ex:cc-bv-nonabelian}
+\origin{\cite[Example~9.11]{LupiniPolishSubgroupsArXiv2026}}
 Let $G=\prod_{i\geq1}\mathfrak S_3$, let $a=(12)$ and $b=(23)$,
 and let $\ell_i$ be the weighted word length on $\mathfrak S_3$
 assigning weights $\varepsilon_i=2^{-3i}$ to $a$ and
@@ -2347,8 +2372,7 @@ $\sum_i2^{i+1}\delta_i=\infty$.
 Recall that a (pseudo-)ultralength function on a group $H$ is a
 (pseudo-)length function $L$ such that $L\left( hh^{\prime }\right) \leq
 \max \left\{ L\left( h\right) ,L\left( h^{\prime }\right) \right\} $ for $h,h^{\prime }\in H$. A Polish group $G$ is non-Archimedean if and only if it
-admits a compatible ultralength function \cite[Theorem 2.4.1]{Gao2009}. We now give the non-Archimedean realisation;
-compare \cite[Section~5]{HKL1998}.
+admits a compatible ultralength function. We now give the non-Archimedean realisation.
 
 Let $G$ be a nontrivial countable discrete group, as in
 Theorem~\ref{thm:cc-nonarch-cli-realization} below. For this construction we may replace $G$ by any of its nontrivial
@@ -2420,7 +2444,8 @@ are inherited from the leaf-coordinate space, by continuous
 injectivity and the Lusin--Souslin theorem.
 We obtain the following exact complexity statements.
 
-\begin{theorem}[{\cite[Theorem~9.13]{LupiniPolishSubgroupsArXiv2026}}]\label{thm:cc-complexitynap}
+\begin{theorem}\label{thm:cc-complexitynap}
+\origin{\cite[Theorem~9.13]{LupiniPolishSubgroupsArXiv2026}; compare \cite[Section~5]{HKL1998}}
 Adopt the notations above. Suppose that $\alpha
 =1+\lambda +n$ where $\lambda <\omega _{1}$ is either limit or zero and $n<\omega $.
 
@@ -2492,7 +2517,8 @@ identity and properness give exact rank $\lambda$ and class
 $\boldsymbol\Pi^0_\lambda$, proving Item~(1).
 \end{proof}
 
-\begin{theorem}[{\cite[Theorem~9.12]{LupiniPolishSubgroupsArXiv2026}}]\label{thm:cc-nonarch-cli-realization}
+\begin{theorem}\label{thm:cc-nonarch-cli-realization}
+\origin{\cite[Theorem~9.12]{LupiniPolishSubgroupsArXiv2026}}
 Let $\xi\in\omega_1[1/2]$ and let $G$ be a nontrivial countable
 discrete group. There exists a nonopen non-Archimedean CLI Polish subgroup
 $N$ of $G^{\mathbb N}$ with
@@ -2511,8 +2537,9 @@ The upper bounds of Subsection~\ref{sec:cc-complexity-polishable} and the realis
 Subsection~\ref{sec:cc-existence} and of Section~\ref{sec:operator-ranges} combine into the
 classification of the complexity classes of Polish subgroups.
 
-\begin{theorem}[Lupini {\cite[Theorem~1.1]{LupiniPolishSubgroupsArXiv2026}}]\label{thm:cc-polish-subgroup-classification}
+\begin{theorem}\label{thm:cc-polish-subgroup-classification}
 \uses{def:cc-fractional-classes, def:cc-solecki-subgroups, thm:farah-solecki}
+\origin{\cite[Theorem~1.1]{LupiniPolishSubgroupsArXiv2026}}
 Let $G$ be a Polish group and $H$ a nonopen Polish subgroup of $G$. Then
 $\ell_{\boldsymbol\Delta}(G/H)\in\omega_1^{\boldsymbol\Delta}$, and the
 complexity class of $H$ in $G$ is the class in the last column of the table of
@@ -2538,20 +2565,20 @@ remaining successor additive class in a Hilbert target.
 
 Rounding the Borel index up to an ordinal recovers the Solecki rank:
 $\operatorname{rank}_{\mathrm{Sol}}(H,G)=\min\{\alpha<\omega_1:\ell_{\boldsymbol\Delta}(G/H)\leq\alpha\}$
-(\cite[the discussion after Theorem~6.7]{LupiniPolishSubgroupsArXiv2026}; see the
-discussion after Theorem~\ref{thm:cc-complexity}). Read through the table, the
+(see the discussion after Theorem~\ref{thm:cc-complexity}). Read through the table, the
 converse assertion therefore says that for every countable ordinal $\rho$
 each class listed for $\rho$ in Theorem~\ref{thm:cc-solecki-rank-classes} is
 the complexity class of a nonopen Polish subgroup of Solecki rank $\rho$ of
 some Polish group, and that all of them except $\boldsymbol\Sigma^0_{1+\rho}$
 with $\rho-1$ a successor occur among the Polish subgroups of
-$\mathbb{Z}^{\mathbb{N}}$ \cite[Theorem~1.1]{LupiniPolishSubgroupsArXiv2026}. The
+$\mathbb{Z}^{\mathbb{N}}$. The
 indices outside $\mathcal I_{\mathbb Z}$ are the $\sigma+1/2-\varepsilon$ with
 $\sigma$ a successor; each of them is the Borel index of a Banach subspace of
 $\ell_2$ (Theorem~\ref{thm:cc-successor-additive}).
 
-\begin{theorem}[Realisations in countable powers {\cite[Theorems~9.1 and~9.12]{LupiniPolishSubgroupsArXiv2026}}]\label{thm:cc-powers}
+\begin{theorem}[Realisations in countable powers]\label{thm:cc-powers}
 \uses{def:cc-fractional-classes, thm:cc-polish-subgroup-classification}
+\origin{\cite[Theorems~9.1 and~9.12]{LupiniPolishSubgroupsArXiv2026}}
 Let $G$ be a nontrivial Polish group. For every
 $\xi\in\mathcal I_{\mathbb Z}$ there is a nonopen abelian Polish subgroup $H$
 of $G^{\mathbb{N}}$ with $\ell_{\boldsymbol\Delta}(G^{\mathbb{N}}/H)=\xi$,
@@ -2567,41 +2594,114 @@ again with a compatible complete left-invariant metric.
 These are Theorems~\ref{thm:cc-main} and~\ref{thm:cc-nonarch-cli-realization}.
 \end{proof}
 
-\begin{remark}[A question of Farah and Solecki]\label{rem:cc-farah-solecki-question}
+\begin{remark}[Polish subgroups of every rank]\label{rem:cc-farah-solecki-question}
 \uses{thm:cc-powers, thm:hjorth-unbounded, def:cc-solecki-subgroups}
-Farah and Solecki asked whether every uncountable Polish group contains Polish
-subgroups of every Solecki rank, and noted that Hjorth's theorem
-(Theorem~\ref{thm:hjorth-unbounded}) gives a positive answer for abelian
-groups \cite[Question~6.1, p.~540]{FarahSolecki2006}. Hjorth, working from a
-preprint of \cite{FarahSolecki2006}, presents his theorem as a partial answer
-to their question, and conjectures that there is an uncountable Polish group
-all of whose abelian subgroups are discrete
-\cite[Introduction and Conjecture~4.1]{Hjorth2006}. For ranks alone, Hjorth's
-theorem already gives Polish subgroups of every Solecki rank in
+\source{\cite[Question~6.1, p.~540]{FarahSolecki2006}; \cite{FarahSolecki2006};
+  \cite[Introduction and Conjecture~4.1]{Hjorth2006};
+  \cite[Subsection~1.5 and Remark~9.10]{LupiniPolishSubgroupsArXiv2026};
+  see also \cite[Subsection~8.6]{LupiniOperatorImages2026}}
+It has been asked whether every uncountable Polish group contains Polish
+subgroups of every Solecki rank. Theorem~\ref{thm:hjorth-unbounded} gives a
+positive answer for abelian
+groups. It is conjectured that there is an uncountable Polish group
+all of whose abelian subgroups are discrete; for such a group the theorem gives no
+information. For ranks alone,
+Theorem~\ref{thm:hjorth-unbounded} already gives Polish subgroups of every Solecki rank in
 $G^{\mathbb{N}}$ for every nontrivial Polish group $G$; what
 Theorem~\ref{thm:cc-powers} adds is the exact complexity class at each rank.
 Since $G^{\mathbb{N}}$ contains an uncountable closed abelian subgroup, these
-results do not bear on the question beyond the abelian case
-\cite[Subsection~1.5 and Remark~9.10]{LupiniPolishSubgroupsArXiv2026}; see also
-\cite[Subsection~8.6]{LupiniOperatorImages2026}.
+results do not bear on the question beyond the abelian case.
 \end{remark}
 
-\begin{remark}[The published classification]\label{rem:cc-corrigendum}
+\begin{remark}[The successor additive classes]\label{rem:cc-corrigendum}
 \uses{thm:cc-polish-subgroup-classification, thm:cc-solecki-rank-classes, cor:cc-two-stage-test}
-The classification of \cite{LupiniJEMS2026} requires the corrections of
-\cite{LupiniCorrigendum2026}. In particular, the successor additive classes
-$\boldsymbol{\Sigma}^0_{1+\rho}$, with $\rho-1$ a successor, must be retained,
-and they occur (Theorem~\ref{thm:cc-successor-additive}). The two-stage test of
+\source{\cite{LupiniCorrigendum2026};
+  \cite[Subsection~1.6]{LupiniPolishSubgroupsArXiv2026}}
+The successor additive classes
+$\boldsymbol{\Sigma}^0_{1+\rho}$, with $\rho-1$ a successor, cannot be left out of the
+classification,
+since they occur (Theorem~\ref{thm:cc-successor-additive}). The two-stage test of
 Theorem~\ref{thm:cc-solecki-rank-classes} and
 Corollary~\ref{cor:cc-two-stage-test}, through the subgroup
 $s^H_{\rho-2}(G)$, decides the alternative between the additive and the
-difference class that the Corrigendum leaves open
-\cite[Subsection~1.6]{LupiniPolishSubgroupsArXiv2026}. The paper lists what is
-new relative to the article \cite{LupiniJEMS2026} and the Corrigendum: besides the two-stage test,
-the proof of the stage identities for its sequence groups, the realisations in
-$G^{\mathbb{N}}$ for every nontrivial Polish group $G$
-(Theorem~\ref{thm:cc-powers}), where the article assumes that $G$ admits a
-compatible complete left-invariant metric, and the formulation of the
-classification through the Borel index
-\cite[Subsection~1.6]{LupiniPolishSubgroupsArXiv2026}.
+difference class. The realisations in
+$G^{\mathbb{N}}$ hold for every nontrivial Polish group $G$
+(Theorem~\ref{thm:cc-powers}); it is not assumed that $G$ admits a
+compatible complete left-invariant metric.
 \end{remark}
+
+\history
+
+The comparison of a canonical approximation with the Borel hierarchy goes back at least to 1976, when Saint
+Raymond attached to a Fr\'echet subspace of a Fr\'echet space its degree
+\cite[D\'efinition~18]{SaintRaymond1976} and a canonical approximation
+\cite[Th\'eor\`eme~31 and Corollaire~53]{SaintRaymond1976}, and proved the linear form of the rank criterion
+that Theorem~\ref{thm:cc-saint-raymond-rank} extends to Polish subgroups
+\cite[Corollaire~45 and Th\'eor\`eme~54]{SaintRaymond1976}. The text keeps the indexing of Borel functions of
+that paper \cite[p.~216]{SaintRaymond1976}, which differs at infinite ordinals from the one in the book of
+Kechris \cite[Definition~24.2 and Theorem~24.3]{Kechris1995}.
+
+Solecki extended the canonical approximation to Polish subgroups in 1999 \cite{Solecki1999}. In 2006 Farah
+and Solecki compared its length with the least multiplicative class of the subgroup
+\cite[Theorem~3.1]{FarahSolecki2006}. The results of Section~\ref{sec:cc-complexity-solecki} on the Borel
+classes of Solecki subgroups are essentially in that paper, and the text takes two of their steps from it; the
+notation for Vaught transforms is that of Gao \cite[Section~3.2]{Gao2009}. In the same year Tsankov showed
+for zero-dimensional groups that a Polish subgroup is $\boldsymbol\Pi^0_3$ exactly when its open sets are
+relatively $\boldsymbol\Sigma^0_2$ \cite[Proposition~4.6]{Tsankov2006}. The proof of
+Theorem~\ref{thm:cc-saint-raymond-rank} adapts this argument, and the neighbourhood basis of
+Proposition~\ref{prop:cc-pi3-local} also follows from Tsankov's paper. For ranges of injective operators
+between separable Fr\'echet spaces, the last assertion of that proposition and
+Lemma~\ref{lem:cc-delta-complexity2} had been proved by Banakh, Dobrowolski and Plichko in 2000
+\cite[Theorem~1.3]{BDP2000}.
+
+Hjorth, Kechris and Louveau determined in 1998 the potential classes of the Borel equivalence relations
+induced by Borel actions of closed subgroups of $S_\infty$; they are the classes listed in
+Theorem~\ref{thm:allison-spectrum}. For non-Archimedean subgroups the list of
+Theorem~\ref{thm:cc-classifiable-classes} is implicit in their results, with realisations in
+$\mathbb{Z}_2^{\mathbb{N}}$ \cite[Theorem~1, Propositions~5.1--5.2 and Section~5]{HKL1998}. The collapse of
+potential classes is \cite[Theorem~4.1(ii),(iii)]{HKL1998}. For positive limits
+Theorem~\ref{thm:hkl-nonarchimedean} follows from it; the case $\lambda=0$ and the proof given here are
+Lupini's \cite[Proposition~6.6]{LupiniPolishSubgroupsArXiv2026}. Allison asked which of these classes occur
+for a single group, and Theorem~\ref{thm:allison-spectrum} comes from Allison's preprint \cite{Allison2020}.
+Theorem~\ref{thm:cc-countable-structures} is Lupini's. Its proof uses the relations $T(\alpha)$ of Friedman
+\cite[p.~62]{Friedman2000}, to which every Borel relation classifiable by countable structures reduces
+\cite[Theorem~1.5]{Friedman2000}, a theorem of Kechris and Macdonald on idealistic relations
+\cite{KechrisMacdonald2016}, and results on Borel actions in the book of Becker and Kechris
+\cite{BeckerKechris1996}. The theorem of Kechris and Macdonald also enters
+Corollary~\ref{cor:cc-coset-bijection}, in the form given to it by Bergfalk, Lupini and Panagiotopoulos
+\cite{BergfalkLupiniPanagiotopoulos2024b}.
+
+Lupini classified the complexity classes of all Polish subgroups in an article posted on arXiv in 2022 and
+published in 2026 \cite{LupiniJEMS2026}. Some of its statements are wrong or incomplete, and were corrected
+in a Corrigendum \cite{LupiniCorrigendum2026}. The criterion for potentially $\boldsymbol\Sigma^0_2$ coset
+relations \cite[Theorem~3.3(2)]{LupiniJEMS2026} fails by Example~\ref{ex:cc-bv}. The assertion that every
+$\boldsymbol\Sigma^0_3$ Polish subgroup is $D(\boldsymbol\Pi^0_2)$ \cite[Lemma~6.5]{LupiniJEMS2026} fails by
+Corollary~\ref{cor:cc-additive-counterexample}. The list of classes at successor ranks
+\cite[Theorem~6.1(2b)]{LupiniJEMS2026} lacks the additive class of Theorem~\ref{thm:cc-complexity}(2d). The
+same corrections apply to the restatements for abelian groups in a paper of 2024
+\cite[Theorem~4.18(2b)]{Lupini2024Heart}, \cite[Propositions~4.10 and~4.12]{Lupini2024Heart}, which also has
+the abelian case of Corollary~\ref{cor:cc-solecki-isomorphism}(1) \cite[Theorem~4.17, p.~23]{Lupini2024Heart}.
+Remark~\ref{rem:cc-rank-zero-products} supplies a qualification to \cite[Lemma~5.7]{LupiniJEMS2026}, and the
+Banach tree spaces of \cite[Section~10]{LupiniJEMS2026} need a second condition at limit stages.
+
+The text follows the second arXiv version of the article \cite{LupiniPolishSubgroupsArXiv2026}, which
+incorporates these corrections with proofs. New in it are the two-stage test of
+Corollary~\ref{cor:cc-two-stage-test}, which settles an alternative that the Corrigendum left open, the
+computation of the Solecki subgroups of the sequence groups in Section~\ref{sec:cc-existence}, the proof of
+the class of $S_{1+\lambda+n}$ in Theorem~\ref{thm:cc-complexityp}(3)
+\cite[Theorem~9.3(3)]{LupiniPolishSubgroupsArXiv2026}, which was only stated in
+\cite[Theorem~8.3(3)]{LupiniJEMS2026}, the realisations in $G^{\mathbb{N}}$ without the assumption that $G$
+admits a compatible complete left-invariant metric (for this class of groups see also Malicki
+\cite{Malicki2011}), and the Borel index \cite[Subsection~1.6]{LupiniPolishSubgroupsArXiv2026}. That the
+index measures the potential class of the coset relation is
+\cite[Theorem~3.3]{LupiniPolishSubgroupsArXiv2026}. The fractional ordinals come from a preprint of LogicArtificialis on
+$C^*$-algebras \cite[Sections~2.1--2.2]{LupiniDerivationLength2026}, where the Borel index is called the
+Borel class. The Corrigendum, the second arXiv version and the preprints of Lupini and Allison have not been
+refereed.
+
+Farah and Solecki asked whether every uncountable Polish group contains Polish subgroups of every prescribed
+rank, and noted that Hjorth's theorem gives a positive answer for abelian groups
+\cite[Question~6.1, p.~540]{FarahSolecki2006}. Hjorth, who worked from a preprint of their paper, presented
+the theorem as a partial answer and conjectured that there is an uncountable Polish group all of whose
+abelian subgroups are discrete \cite[Introduction and Conjecture~4.1]{Hjorth2006}. For further applications to
+subgroups see also \cite[Subsection~8.6]{LupiniOperatorImages2026}.

@@ -6,26 +6,25 @@ TSI, the CLI and the locally compact groups ([](#sec-tsi),
 [](#sec-cli) and [](#sec-locally-compact)), are reflected in the orbit
 equivalence relations of their actions. Actions of locally compact groups
 are essentially countable, those of CLI groups satisfy the Glimm–Effros
-dichotomy and the topological Vaught conjecture, and Solecki determined which
+dichotomy and the topological Vaught conjecture, and it is known exactly which
 products of countable abelian groups have only Borel orbit equivalence
 relations.
 
-:::{prf:theorem} Kechris
+:::{prf:theorem} Actions of locally compact groups
 :label: thm-kechris
 
 Let $G$ be a locally compact Polish group and $X$ a Borel $G$-space. Then there
 is a Borel set that meets every orbit in a non-empty countable set, and $E^X_G$ is
-essentially countable (Theorem 7.5.2 and Corollary 7.5.3 of {cite}`Gao2009`).
+essentially countable.
 :::
 
 :::{prf:remark}
 :label: rem-thompson
 
-Malicki records a partial converse due to Thompson: every Polish group that is
+There is a partial converse: every Polish group that is
 not CLI has an action whose orbit equivalence relation is not essentially
-countable (Section 1 of {cite}`Malicki2011`). Hjorth records that Kechris
-conjectured a converse to {prf:ref}`thm-kechris`
-(Section 7.1 of {cite}`Hjorth2000`).
+countable. The full converse of {prf:ref}`thm-kechris` would say that a Polish group
+is locally compact if all orbit equivalence relations of its actions are essentially countable.
 :::
 
 :::{prf:proposition}
@@ -33,32 +32,27 @@ conjectured a converse to {prf:ref}`thm-kechris`
 
 If a locally compact Polish group acts continuously on a Polish space, every
 orbit is $F_\sigma$ and the orbit equivalence relation is Borel, indeed
-$F_\sigma$ (Section 9.4 of {cite}`Gao2009`). If a compact Polish group acts
-continuously on a Polish space, the orbit equivalence relation is smooth
-(Exercise 7.17 of {cite}`Hjorth2000`); Hjorth records that Solecki proved the
-converse, that a Polish group all of whose Polish $G$-spaces have smooth orbit
-equivalence relations is compact (Section 7.1 of {cite}`Hjorth2000`).
+$F_\sigma$. If a compact Polish group acts
+continuously on a Polish space, the orbit equivalence relation is smooth; conversely, a Polish group all of whose Polish $G$-spaces have smooth orbit
+equivalence relations is compact.
 :::
 
-:::{prf:theorem} Becker
+:::{prf:theorem} Glimm–Effros dichotomy for CLI groups
 :label: thm-becker
 
 Let $G$ be a CLI Polish group and $X$ a Borel $G$-space. There is a Polish
 topology on $X$ that makes the action continuous and in which every
-$G_\delta$ orbit is closed (Theorem 6.5.1 of {cite}`Gao2009`). Consequently either
+$G_\delta$ orbit is closed. Consequently either
 $E^X_G$ is smooth or $E_0\sqsubseteq_BE^X_G$: the Glimm–Effros dichotomy holds
-for CLI groups (Theorem 6.5.2 of {cite}`Gao2009`; Theorem 7.52 of {cite}`Hjorth2000`).
+for CLI groups.
 :::
 
 :::{prf:remark}
 :label: rem-glimm-effros-history
 
-Gao notes that Becker's theorem implies earlier results of Sami for abelian
-Polish groups, of Hjorth and Solecki for nilpotent Polish groups, and of
-Solecki for TSI Polish groups (Section 6.5 of {cite}`Gao2009`). Hjorth gives proofs
-for the TSI and nilpotent cases, and for countable products of locally compact
-Polish groups, through the class of GE groups below
-(Theorems 7.23, 7.25 and 7.40 of {cite}`Hjorth2000`).
+{prf:ref}`thm-becker` contains the cases of abelian
+Polish groups, of nilpotent Polish groups, and of TSI Polish groups. The TSI and nilpotent cases, and the case of countable products of locally compact
+Polish groups, can also be proved through the class of GE groups below.
 :::
 
 :::{prf:definition} GE group
@@ -66,43 +60,38 @@ Polish groups, through the class of GE groups below
 
 A Polish group $H$ is a *GE group* if, whenever $Y$ is a Polish $H$-space and
 $y\in Y$ has a $G_\delta$ orbit, every $z\in Y$ whose orbit has the same closure
-as that of $y$ lies in the orbit of $y$ (Definition 6.36 of {cite}`Hjorth2000`).
+as that of $y$ lies in the orbit of $y$.
 :::
 
 :::{prf:theorem}
 :label: thm-ge-groups
 
-Locally compact Polish groups, TSI Polish groups (Solecki), nilpotent Polish
-groups and countable products of locally compact Polish groups are GE groups
-(Section 6.2, Theorems 7.23, 7.25 and 7.40 of {cite}`Hjorth2000`). If $G$ is a GE group
+Locally compact Polish groups, TSI Polish groups, nilpotent Polish
+groups and countable products of locally compact Polish groups are GE groups. If $G$ is a GE group
 and $X$ a Polish $G$-space, then exactly one of the following holds: $E^X_G$ is
-smooth, or $E_0$ embeds continuously into $E^X_G$
-(Theorem 7.9 of {cite}`Hjorth2000`).
+smooth, or $E_0$ embeds continuously into $E^X_G$.
 :::
 
 :::{prf:definition} Tame and wild groups
 :label: def-tame
 
 A Polish group $G$ is *tame* if the orbit equivalence relation of every
-Borel $G$-space is Borel, and *wild* otherwise
-(Definition 9.4.1 of {cite}`Gao2009`).
+Borel $G$-space is Borel, and *wild* otherwise.
 :::
 
-:::{prf:theorem} Solecki
+:::{prf:theorem} Tame products of countable abelian groups
 :label: thm-solecki
 
 Let $(H_n)$ be a sequence of countable abelian groups. Then
 $\prod_nH_n$ is tame if and only if $H_n$ is torsion for all but finitely many
 $n$ and, for every prime $p$ and all but finitely many $n$, the $p$-component of
 $H_n$ is of the form $F\times\mathbb{Z}(p^\infty)^k$ with $F$ a finite $p$-group
-and $k\in\mathbb{N}$ (Theorem 1 of {cite}`Solecki1995`). In particular, for a
+and $k\in\mathbb{N}$. In particular, for a
 countable abelian group $H$ the group $H^{\mathbb{N}}$ is tame if and only if
 $H\cong\bigoplus_p\bigl(F_p\times\mathbb{Z}(p^\infty)^{n_p}\bigr)$, with $F_p$ a
-finite abelian $p$-group and $n_p\in\mathbb{N}$ (Corollary of
-Theorem 1 of {cite}`Solecki1995`). Thus $\mathbb{Z}^{\mathbb{N}}$ is wild
-(Corollary 9.4.8 of {cite}`Gao2009`), which answers a question of Sami, while
+finite abelian $p$-group and $n_p\in\mathbb{N}$. Thus $\mathbb{Z}^{\mathbb{N}}$ is wild, while
 $\mathbb{Z}(2^\infty)^{\mathbb{N}}$ is a tame abelian Polish group that is not
-locally compact (Section 1 of {cite}`Solecki1995`).
+locally compact.
 :::
 
 :::{prf:definition} Topological Vaught conjecture
@@ -110,18 +99,48 @@ locally compact (Section 1 of {cite}`Solecki1995`).
 
 A Polish group $G$ satisfies the *topological Vaught conjecture* if every
 Polish $G$-space has either countably many orbits or perfectly many orbits;
-equivalently, the same holds for every Borel $G$-space
-(Proposition 9.5.1 of {cite}`Gao2009`). Gao calls the statement that every Polish
-group satisfies it the topological Vaught conjecture, and notes that it was
-first formulated by Miller (Section 9.5 of {cite}`Gao2009`).
+equivalently, the same holds for every Borel $G$-space. The statement that every Polish
+group satisfies it is also called the topological Vaught conjecture.
 :::
 
-:::{prf:theorem} Becker
+:::{prf:theorem} Topological Vaught conjecture for CLI groups
 :label: thm-tvc-cli
 
-Every CLI Polish group satisfies the topological Vaught conjecture
-(Theorem 9.5.2 of {cite}`Gao2009`). Gao records the earlier cases: tame, in
-particular locally compact, Polish groups, by Silver's dichotomy; abelian
-Polish groups, by Sami (Theorem 2.1 and Corollary 2.2 of {cite}`Sami1994`); nilpotent Polish groups, by Hjorth and Solecki; and TSI
-Polish groups, by Solecki (Section 9.5 of {cite}`Gao2009`).
+Every CLI Polish group satisfies the topological Vaught conjecture. This includes the abelian
+Polish groups, the nilpotent Polish groups and the TSI
+Polish groups. Tame, in
+particular locally compact, Polish groups satisfy it as well, by Silver's theorem.
 :::
+
+% history
+
+The topological Vaught conjecture is due to Miller, who stated it for continuous actions, after
+the conjecture of Vaught on the number of countable models of a first-order theory (Section 6.2
+of {cite}`BeckerKechris1996`). Becker and Kechris showed that the form for Borel actions is
+equivalent {cite:p}`BeckerKechris1993`. For tame groups the conjecture is a consequence of
+Silver's theorem of 1980 {cite:p}`Silver1980`. Sami proved it for abelian Polish groups in 1994
+{cite:p}`Sami1994`. Solecki treated the TSI groups, and Hjorth and Solecki the nilpotent ones,
+in a joint paper of 1999, which also proves the Glimm–Effros dichotomy for them
+{cite:p}`HjorthSolecki1999`. Becker's theorem, published in 1998, covers all CLI groups and
+contains these cases {cite:p}`Becker1998`. The attributions follow Gao (Sections 6.5 and 9.5 of
+{cite}`Gao2009`). The class of GE groups was isolated by Hjorth in the book of 2000
+{cite:p}`Hjorth2000`, which is followed here in {prf:ref}`def-ge-group` and
+{prf:ref}`thm-ge-groups`.
+
+Around 1980 Sami asked whether the orbit equivalence relations of abelian Polish groups are
+always Borel. The answer is negative, by {prf:ref}`thm-solecki`, which Solecki published in 1995
+{cite:p}`Solecki1995`. The word tame for such groups was introduced by Becker and Kechris
+(Section 7.4 of {cite}`BeckerKechris1996`).
+
+Feldman, Hahn and Moore showed in 1978 that an action of a locally compact group with a
+quasi-invariant measure has a countable section that meets almost every orbit
+{cite:p}`FeldmanHahnMoore1978`. Kechris removed the measure in 1992 and obtained
+{prf:ref}`thm-kechris` {cite:p}`Kechris1992`. Kechris also conjectured the converse, as Hjorth
+reports (Section 7.1 of {cite}`Hjorth2000`). Thompson proved in 2006 the partial converse in
+{prf:ref}`rem-thompson` {cite:p}`Thompson2006`, for which the text follows the introduction of a
+paper by Malicki (Section 1 of {cite}`Malicki2011`). The converse was proved for the closed
+subgroups of isometry groups of locally compact metric spaces, among them all non-archimedean
+Polish groups, by Kechris, Malicki, Panagiotopoulos and Zielinski
+{cite:p}`KechrisMalickiPanagiotopoulosZielinski2022`. The characterisation of compact groups in
+{prf:ref}`prop-lc-orbits` is due to Solecki, and answered a question of Kechris
+{cite:p}`Solecki2000Actions`.

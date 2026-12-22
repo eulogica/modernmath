@@ -8,14 +8,17 @@ Baire space.
 
 \begin{definition}[Polish space]\label{def:polish-space}
 \uses{def:metric-topology, def:cauchy-sequence, def:separable}
+\source{\cite[Definition~3.1]{Kechris1995}}
 A topological space $X$ is \emph{completely metrizable} if it admits a
 compatible metric $d$ such that $(X,d)$ is complete. A separable completely
-metrizable space is called \emph{Polish} \cite[Definition~3.1]{Kechris1995}.
+metrizable space is called \emph{Polish}.
 \end{definition}
 
 \begin{example}\label{ex:polish-spaces}
 \uses{def:polish-space}
-The following spaces are Polish \cite[Section~3.A]{Kechris1995}, \cite[Example~1.1.3]{Gao2009}.
+\source{\cite[Section~3.A]{Kechris1995}; \cite[Example~1.1.3]{Gao2009};
+  \cite[Exercise~3.2]{Kechris1995}}
+The following spaces are Polish.
 \begin{enumerate}
 \item Every countable set with the discrete topology, in particular $\mathbb{N}$.
 \item $\mathbb{R}^n$, $\mathbb{C}^n$, $\mathbb{R}^{\mathbb{N}}$, the unit
@@ -28,43 +31,43 @@ The following spaces are Polish \cite[Section~3.A]{Kechris1995}, \cite[Example~1
   $1\leq p<\infty$; the space $\ell^\infty$ is not separable, so it is not
   Polish.
 \item Every compact metrizable space.
-\item The open interval $(0,1)$, although its usual metric is not complete
-  \cite[Exercise~3.2]{Kechris1995}.
+\item The open interval $(0,1)$, although its usual metric is not complete.
 \end{enumerate}
 \end{example}
 
 \begin{proposition}\label{prop:polish-operations}
 \uses{def:polish-space}
+\source{\cite[Proposition~3.3]{Kechris1995}}
 \begin{enumerate}
 \item The completion of a separable metric space is Polish.
 \item A closed subspace of a Polish space is Polish.
 \item The product of a sequence of Polish spaces is Polish, and so is the
   sum of a sequence of Polish spaces.
 \end{enumerate}
-This is \cite[Proposition~3.3]{Kechris1995}.
 \end{proposition}
 
 \begin{theorem}\label{thm:gdelta-polish}
 \uses{def:polish-space}
+\source{\cite[Theorem~3.11]{Kechris1995}}
 If $X$ is metrizable and $Y\subseteq X$ is completely metrizable, then $Y$ is
 a $G_\delta$ subset of $X$. Conversely, if $X$ is completely metrizable and
 $Y\subseteq X$ is $G_\delta$, then $Y$ is completely metrizable. In
 particular, a subspace of a Polish space is Polish if and only if it is a
-$G_\delta$ subset \cite[Theorem~3.11]{Kechris1995}.
+$G_\delta$ subset.
 \end{theorem}
 
 \begin{theorem}\label{thm:hilbert-cube}
 \uses{thm:gdelta-polish, ex:polish-spaces}
+\source{\cite[Theorem~4.14]{Kechris1995}}
 Every separable metrizable space is homeomorphic to a subspace of the Hilbert
 cube $[0,1]^{\mathbb{N}}$. Hence the Polish spaces are, up to homeomorphism,
-exactly the $G_\delta$ subspaces of $[0,1]^{\mathbb{N}}$
-\cite[Theorem~4.14]{Kechris1995}.
+exactly the $G_\delta$ subspaces of $[0,1]^{\mathbb{N}}$.
 \end{theorem}
 
 \begin{remark}\label{rem:polish-quotient}
 \uses{def:polish-space}
-A quotient space of a Polish space need not be Polish
-\cite[Proposition~1.1.2]{Gao2009}. This is one reason why the quotient of a
+\source{\cite[Proposition~1.1.2]{Gao2009}}
+A quotient space of a Polish space need not be Polish. This is one reason why the quotient of a
 Polish space by an equivalence relation is studied through Borel reductions
 rather than through its quotient topology; see
 Section~\ref{sec:borel-reducibility}.
@@ -72,9 +75,10 @@ Section~\ref{sec:borel-reducibility}.
 
 \begin{theorem}[Baire category theorem]\label{thm:baire-category}
 \uses{def:polish-space, def:baire-space}
+\source{\cite[Theorem~8.4]{Kechris1995}}
 Every completely metrizable space is a Baire space
 (Definition~\ref{def:baire-space}): the intersection of a sequence of dense open
-sets is dense \cite[Theorem~8.4]{Kechris1995}.
+sets is dense.
 \end{theorem}
 
 \begin{proof}
@@ -89,15 +93,16 @@ closure of every $B_n$, hence in $U\cap\bigcap_nU_n$.
 
 \begin{theorem}\label{thm:baire-space-surjection}
 \uses{def:polish-space, ex:polish-spaces}
+\source{\cite[Theorem~7.9]{Kechris1995}}
 Let $X$ be a Polish space. There are a closed set $F\subseteq\mathcal{N}$ and
 a continuous bijection $f\colon F\to X$. In particular, if $X$ is nonempty,
-there is a continuous surjection $g\colon\mathcal{N}\to X$ extending $f$
-\cite[Theorem~7.9]{Kechris1995}.
+there is a continuous surjection $g\colon\mathcal{N}\to X$ extending $f$.
 \end{theorem}
 
 \begin{proof}
 \uses{thm:retraction}
-The first claim is Theorem~7.9 of \cite{Kechris1995}. For the second, $F$ is
+\source{\cite[Theorem~7.9]{Kechris1995}}
+The first claim is given here without proof. For the second, $F$ is
 nonempty, as $f$ maps it onto the nonempty space $X$, and $\mathcal{N}$ is a
 product of discrete spaces. By Theorem~\ref{thm:retraction} there is a
 continuous map $r\colon\mathcal{N}\to F$ with $r(x)=x$ for every $x\in F$, and
@@ -106,8 +111,30 @@ $g=f\circ r$ is a continuous surjection extending $f$.
 
 \begin{theorem}\label{thm:zero-dimensional}
 \uses{def:polish-space, ex:polish-spaces, def:zero-dimensional-space}
+\source{\cite[Theorem~7.8]{Kechris1995}}
 A space is zero-dimensional if it has a basis of clopen sets
 (Definition~\ref{def:zero-dimensional-space}). Every zero-dimensional Polish space is homeomorphic to a closed subspace of
-$\mathcal{N}$ and to a $G_\delta$ subspace of $2^{\mathbb{N}}$
-\cite[Theorem~7.8]{Kechris1995}.
+$\mathcal{N}$ and to a $G_\delta$ subspace of $2^{\mathbb{N}}$.
 \end{theorem}
+
+\history
+
+Fréchet introduced the metric spaces in 1906, and with them completeness, as the convergence of all the sequences that satisfy Cauchy's condition \cite{Frechet1906}. Hausdorff
+developed the theory of complete spaces in the book of 1914, with the completion of a metric space and the category theorem, whose history is in Section~\ref{sec:baire-category}
+\cite[Chapter~VIII, \S\S8--9]{Hausdorff1914}. The credits of these two sentences are those of Engelking \cite[notes to Sections~4.1 and~4.3]{Engelking1989}.
+
+The description of the completely metrizable subspaces was found in 1924. Alexandroff proved that the separable metric spaces that are $G_\delta$ sets
+are exactly those that are homeomorphic to a complete metric space \cite{Alexandroff1924Premiere}. Hausdorff gave a simpler proof that the $G_\delta$ sets in a complete space are of this
+kind, without the assumption of separability \cite{Hausdorff1924}. In the same year Lavrentieff showed that a homeomorphism between two subsets of
+Euclidean spaces extends to a homeomorphism between $G_\delta$ sets that contain them, and deduced that the classes of the Borel sets are invariant under
+homeomorphisms \cite{Lavrentieff1924}; for the $G_\delta$ sets in Euclidean spaces the invariance had been proved by Mazurkiewicz in 1916 \cite[notes to
+Section~4.3]{Engelking1989}. Also in 1924, Urysohn proved that every separable metric space is homeomorphic to a subset of
+Hilbert space \cite{Urysohn1924Hilbert}; the Hilbert cube serves equally well, as in Theorem~\ref{thm:hilbert-cube}.
+
+The continuous images of the space of sequences of natural numbers entered the subject in 1917 with the work of Souslin and Lusin on the sets that are now called analytic
+\cite{Souslin1917,Lusin1917}. Lusin's note already contains, in a different form, the statement that every Borel set of real numbers is the image of a closed set of such sequences under
+an injective continuous map \cite[historical remarks to Chapter~2]{Moschovakis1980}. For zero-dimensional spaces, Sierpiński proved in 1921 that every separable metrizable one is homeomorphic to a subspace of
+the Cantor set, and so to a subspace of the space of irrational numbers \cite{Sierpinski1921}, \cite[Theorem~1.3.15]{Engelking1978}.
+
+Bourbaki calls separable completely metrizable spaces Polish \cite[Chapter~IX, \S6, no.~1]{Bourbaki1989b}, and remarks that the development of the theory of metric spaces after 1910 was largely the work
+of the Russian and Polish schools \cite[Historical Note to Chapter~IX]{Bourbaki1989b}. The text follows Kechris \cite[Sections~3, 4, 7 and~8]{Kechris1995} and Gao \cite[Section~1.1]{Gao2009}.

@@ -20,25 +20,21 @@ uniformities coincide, and the uniformity is then unique.
 A *uniformity* on a set $X$ is a filter $\mathcal{U}$ on $X\times X$,
 whose members are called *entourages*, such that every entourage contains
 the diagonal, $V^{-1}=\{(y,x):(x,y)\in V\}$ is an entourage whenever $V$ is,
-and for every entourage $V$ there is an entourage $W$ with $W\circ W\subseteq V$
-(Chapter II, §1, no. 1, Definition 1 of {cite}`Bourbaki1989`). The sets
+and for every entourage $V$ there is an entourage $W$ with $W\circ W\subseteq V$. The sets
 $V(x)=\{y:(x,y)\in V\}$, for entourages $V$, are the neighbourhoods of $x$ for
-a unique topology, the topology of the uniformity
-(Chapter II, §1, no. 2, Proposition 1 of {cite}`Bourbaki1989`). A map $f$ of
+a unique topology, the topology of the uniformity. A map $f$ of
 uniform spaces is *uniformly continuous* if for every entourage $V'$ of
 the target there is an entourage $V$ of the source with $(f(x),f(y))\in V'$
-whenever $(x,y)\in V$ (Chapter II, §2, no. 1, Definition 1 of {cite}`Bourbaki1989`).
+whenever $(x,y)\in V$.
 Uniformly continuous maps are continuous for the topologies of the
 uniformities, and composites of uniformly continuous maps are uniformly
-continuous (Chapter II, §2, no. 1, Propositions 1 and 2 of {cite}`Bourbaki1989`).
+continuous.
 The *product* of uniform spaces $X$ and $Y$ is $X\times Y$ with the
 coarsest uniformity for which both projections are uniformly continuous; the
 sets $\{((x,y),(x',y')):(x,x')\in V\text{ and }(y,y')\in W\}$, for entourages
 $V$ of $X$ and $W$ of $Y$, form a fundamental system of its entourages, its
 topology is the product topology, and a map into $X\times Y$ is uniformly
-continuous if and only if its two components are
-(Chapter II, §2, no. 3, Proposition 4, and no. 6, Definition 4 and
-Proposition 7 of {cite}`Bourbaki1989`).
+continuous if and only if its two components are).
 :::
 
 :::{prf:definition} Left, right, two-sided and Roelcke uniformities
@@ -49,15 +45,14 @@ uniformity with fundamental system of entourages the sets
 $\{(x,y):yx^{-1}\in V\}$, and the *left uniformity* the one with the sets
 $\{(x,y):x^{-1}y\in V\}$, for $V\in\mathcal{V}(e_G)$; both are compatible with
 the topology of $G$, the neighbourhoods they give of $x$ being the sets $Vx$
-and $xV$ (Chapter III, §3, no. 1, Definition 1 of {cite}`Bourbaki1989`). The least
+and $xV$. The least
 upper bound of the two is again compatible with the topology; it is the
-*two-sided uniformity*
-(Chapter III, §3, Exercise 6 of {cite}`Bourbaki1989`). The greatest lower bound of
-the two, called the *lower uniformity* by Roelcke and Dierolf, is the
-*Roelcke uniformity*; for $U\in\mathcal{V}(e_G)$, the covers
+*two-sided uniformity*. The greatest lower bound of
+the two is the *Roelcke uniformity*, also called the *lower
+uniformity*; for $U\in\mathcal{V}(e_G)$, the covers
 $\{xU:x\in G\}$, $\{Ux:x\in G\}$, $\{xU\cap Ux:x\in G\}$ and
 $\{UxU:x\in G\}$ are uniform for the left, right, two-sided and Roelcke
-uniformities respectively and generate them (Section 1 of {cite}`Uspenskij2001`).
+uniformities respectively and generate them.
 A bounded function $f\colon G\to\mathbb{C}$ is right uniformly continuous in
 the sense of {prf:ref}`def-ruc` if and only if it is uniformly
 continuous for the right uniformity ({prf:ref}`rem-ruc-conventions`).
@@ -70,30 +65,26 @@ Let $G$ be a topological group.
 
 1. Left and right translations are isomorphisms of the right uniformity
    onto itself, and likewise of the left uniformity; inner automorphisms
-   preserve both (Chapter III, §3, no. 1, Proposition 1 of {cite}`Bourbaki1989`).
+   preserve both).
 1. The inversion $x\mapsto x^{-1}$ is an isomorphism of the right
-   uniformity onto the left uniformity
-   (Chapter III, §3, no. 1, Proposition 2 of {cite}`Bourbaki1989`).
+   uniformity onto the left uniformity.
 1. Every continuous homomorphism of topological groups is uniformly
-   continuous for the right uniformities, and for the left uniformities
-   (Chapter III, §3, no. 1, Proposition 3 of {cite}`Bourbaki1989`).
+   continuous for the right uniformities, and for the left uniformities.
 1. The right uniformity induces on a subgroup its own right uniformity,
    and the right uniformity of a product is the product of the right
-   uniformities; similarly for the left uniformity
-   (Chapter III, §3, no. 2 of {cite}`Bourbaki1989`).
+   uniformities; similarly for the left uniformity.
 1. The left and right uniformities coincide if $G$ is commutative or
-   compact (Chapter III, §3, no. 1 of {cite}`Bourbaki1989`).
+   compact.
 1. The right uniformity is the only uniformity compatible with the topology
    of $G$ that has a fundamental system of entourages invariant under all maps
-   $(x,y)\mapsto(xa,ya)$ (Chapter III, §3, Exercise 1 of {cite}`Bourbaki1989`).
+   $(x,y)\mapsto(xa,ya)$.
 
 :::
 
 :::{prf:proposition}
 :label: prop-equal-uniformities
 
-For a topological group $G$ the following are equivalent
-(Chapter III, §3, Exercise 3 of {cite}`Bourbaki1989`).
+For a topological group $G$ the following are equivalent.
 
 1. The left and right uniformities of $G$ coincide.
 1. For every $V\in\mathcal{V}(e_G)$ there is $W\in\mathcal{V}(e_G)$ with
@@ -111,14 +102,13 @@ For metrizable groups, compare condition (ii) with Klee's theorem
 :::{prf:example}
 :label: ex-distinct-uniformities
 
-By an exercise of Bourbaki, $\mathrm{GL}(2,\mathbb{R})$, with the sets $V_n$ of
+The group $\mathrm{GL}(2,\mathbb{R})$, with the sets $V_n$ of
 matrices
 $\begin{pmatrix}x&y\\z&t\end{pmatrix}$ with $|x-1|<1/n$, $|y|<1/n$,
 $|z|<1/n$ and $|t-1|<1/n$ as a basis of neighbourhoods of the identity, is a
-locally compact group whose left and right uniformities are distinct
-(Chapter III, §3, Exercise 4 of {cite}`Bourbaki1989`). The left and right
+locally compact group whose left and right uniformities are distinct. The left and right
 uniformities of a product of topological groups coincide if and only if they
-coincide on each factor (Chapter III, §3, no. 2 of {cite}`Bourbaki1989`).
+coincide on each factor.
 :::
 
 :::{prf:definition} Uniform groups
@@ -147,22 +137,14 @@ Consequently a topological group has a uniformity compatible with its topology
 that makes it a uniform group if and only if its left and right uniformities
 coincide, and this uniformity is then unique: it is the right uniformity,
 which is the left one. In particular every abelian topological group and every
-compact group is a uniform group with its right uniformity. Roelcke and
-Dierolf call the topological groups whose left and right uniformities
-coincide *SIN-groups*, for their small invariant neighbourhoods of the
-identity, characterise them, and note that abelian and compact groups are
-SIN-groups (Proposition 2.17 and Definition 2.18 of {cite}`RoelckeDierolf1981`):
+compact group is a uniform group with its right uniformity. The topological groups whose left and right uniformities
+coincide, such as the abelian and the
+compact groups, are also called *SIN-groups*, for the small invariant neighbourhoods of their
+identity:
 if $W$ is as in condition (ii) of {prf:ref}`prop-equal-uniformities`
 for a neighbourhood $V$ of the identity, the union of the sets $xWx^{-1}$,
 $x\in G$, is a neighbourhood of the identity contained in $V$ and invariant
-under all inner automorphisms. They also
-compare with the left and right uniformities any uniformities $\mathcal{V}$,
-$\mathcal{W}$ and $\mathcal{Z}$ on a topological group for which the
-multiplication is uniformly continuous from the product of $\mathcal{V}$ and
-$\mathcal{W}$ to $\mathcal{Z}$
-(Proposition 2.23(3) of {cite}`RoelckeDierolf1981`); the proof below that, under
-(ii), every member of $\mathcal{U}$ belongs to the right and to the left
-uniformity uses their argument.
+under all inner automorphisms.
 :::
 
 :::{prf:proof}
@@ -237,8 +219,7 @@ $f$ is uniformly continuous if and only if it is continuous, if and only if it
 is continuous at $e_G$. If the topology of $H$ is discrete, these conditions
 hold if and only if the kernel of $f$ is open in $G$. That continuous
 homomorphisms of uniform groups are uniformly continuous is a case of
-{prf:ref}`prop-uniformities-properties`(iii)
-(Chapter III, §3, no. 1, Proposition 3 of {cite}`Bourbaki1989`).
+{prf:ref}`prop-uniformities-properties`(iii).
 :::
 
 :::{prf:proof}
@@ -270,7 +251,7 @@ there is a finite $F\subseteq G$ with $UF=FU=G$. The group $G$ is
 is, if for every $U\in\mathcal{V}(e_G)$ there is a finite $F\subseteq G$ with
 $UFU=G$; the completion of $G$ for its Roelcke uniformity is its
 *Roelcke completion*, a compactification of $G$ when $G$ is Roelcke
-precompact (Section 1 of {cite}`Uspenskij2001`).
+precompact.
 :::
 
 :::{prf:example}
@@ -282,17 +263,46 @@ permutations of an infinite discrete set,
 both with the topology of pointwise convergence, are Roelcke precompact and
 not precompact. Roelcke precompactness does not pass to subgroups; indeed
 every Hausdorff topological group is a subgroup of a Roelcke precompact
-group
-(Section 1 of {cite}`Uspenskij2001`), where these results are credited to earlier
-papers of Uspenskij and to Roelcke and Dierolf. If $X$ is a zero-dimensional
+group. If $X$ is a zero-dimensional
 compact space whose non-empty clopen subsets are all homeomorphic to each
 other, such as the Cantor set, then the group of homeomorphisms of $X$ with
 the compact-open topology is Roelcke precompact, its Roelcke compactification
 is the semigroup of closed relations on $X$ with domain and range $X$, and the
 group is topologically simple and *minimal*, that is, it admits no
-strictly coarser Hausdorff group topology
-(Section 1 and Main Theorem 1.1 of {cite}`Uspenskij2001`).
+strictly coarser Hausdorff group topology.
 :::
+
+% history
+
+Uniform spaces were introduced by Weil in a memoir of 1937, in order to free uniform continuity
+and completeness from metrics {cite:p}`Weil1937`. Topological groups were a main example. Weil
+described a uniform structure by neighbourhoods $U_\sigma(x)$ of all points, indexed by the same
+set, and for groups added an axiom that makes these neighbourhoods correspond to each other
+under the translations. The memoir also characterises the uniform spaces with a compact
+completion, the precompact ones. The definition by a filter of entourages, used here, is that of
+Bourbaki (Chapter II, §1 of {cite}`Bourbaki1989`).
+
+The systematic study of the uniformities of a group and of its quotients is the subject of the
+monograph of Roelcke and Dierolf of 1981 {cite:p}`RoelckeDierolf1981`. It contains the greatest
+lower bound of the left and right uniformities under the name of lower uniformity, and shows
+that a group that is precompact for it need not be precompact. Uspenskij named this uniformity
+after Roelcke, who was the first to introduce and investigate it (Section 1 of
+{cite}`Uspenskij2008`). Uspenskij found the Roelcke compactification of the unitary group of a
+Hilbert space, the unit ball of the bounded operators with the weak operator topology
+{cite:p}`Uspenskij1998`, and that of the homeomorphism group of the Cantor set in
+{prf:ref}`ex-roelcke-precompact` {cite:p}`Uspenskij2001`. A question that Roelcke raised in
+1990, which topological groups are subgroups of Roelcke precompact groups, was answered by
+Uspenskij: all of them {cite:p}`Uspenskij2008`. That the homeomorphism group of the Cantor set
+is minimal is due to Gamarnik (Section 1 of {cite}`Uspenskij2008`).
+
+The text follows Chapters II and III of Bourbaki {cite:p}`Bourbaki1989`, where the group
+$\mathrm{GL}(2,\mathbb{R})$ of {prf:ref}`ex-distinct-uniformities` is an exercise, and, for the
+Roelcke uniformity, the introduction of {cite}`Uspenskij2001`. The uniform groups and
+{prf:ref}`prop-uniform-groups` are from the monograph of Roelcke and Dierolf (Propositions 2.17
+and 2.23 of {cite}`RoelckeDierolf1981`). They compare with the left and right uniformities any
+three uniformities on a topological group for which the multiplication is uniformly continuous
+from the product of the first two to the third; their argument is used in the proof given here,
+for the step that every member of $\mathcal{U}$ belongs to both uniformities.
 
 % formalisation-note
 

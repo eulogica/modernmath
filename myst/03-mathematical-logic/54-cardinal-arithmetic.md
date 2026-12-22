@@ -52,7 +52,7 @@ $$
 where $\kappa^{+}$ is the least cardinal greater than $\kappa$; the supremum of a set
 of cardinals is a cardinal by {prf:ref}`thm-cardinal-comparability`(3). The ordinal
 $\aleph_\alpha$ is also written $\omega_\alpha$, in particular where it is used as an
-ordinal (p. 30 of {cite}`Jech2003`).
+ordinal.
 :::
 
 :::{prf:proposition}
@@ -106,8 +106,7 @@ if and only if $|X|<\aleph_1$. For an ordinal $\beta$ use (4).
 :::{prf:theorem}
 :label: thm-infinite-cardinal-square
 
-$\kappa\cdot\kappa=\kappa$ for every infinite cardinal $\kappa$
-(Theorem 3.5 of {cite}`Jech2003`). In other words, every infinite set $X$ is equinumerous
+$\kappa\cdot\kappa=\kappa$ for every infinite cardinal $\kappa$. In other words, every infinite set $X$ is equinumerous
 with $X\times X$.
 :::
 
@@ -162,7 +161,6 @@ Let $\kappa$ and $\lambda$ be cardinals and $\mu$ an infinite cardinal.
    $|I|\leq\sup_{i\in I}\kappa_i$, then
    $\sum_{i\in I}\kappa_i=\sup_{i\in I}\kappa_i$.
 
-Part (1) is (3.14) of {cite}`Jech2003`, and (4) is noted after Lemma 5.8 of {cite}`Jech2003`.
 :::
 
 :::{prf:proof}
@@ -345,11 +343,9 @@ $\kappa=\pi^{n}$ is finite, then $\pi\leq\pi^{n}$ is finite, so it is a prime nu
 Let $X$ be a nonempty set.
 
 1. The set $X^{<\omega}=\bigcup_{n\in\mathbb{N}}{}^{n}X$ of the finite sequences of
-   elements of $X$ has cardinality $\max(|X|,\aleph_0)$
-   (Corollary A.3.4 of {cite}`TentZiegler2012`). So $|X^{<\omega}|=|X|$ if $X$ is infinite, and
+   elements of $X$ has cardinality $\max(|X|,\aleph_0)$. So $|X^{<\omega}|=|X|$ if $X$ is infinite, and
    $X^{<\omega}$ is countable if $X$ is countable.
-1. If $X$ is infinite, the set of the finite subsets of $X$ has cardinality $|X|$
-   (Exercise 5.2 of {cite}`Jech2003`).
+1. If $X$ is infinite, the set of the finite subsets of $X$ has cardinality $|X|$.
 1. Let $Y$ be a set with at least two elements, one of them denoted by $0$, and let
    $Y^{(X)}$ be the set of the functions $f\colon X\to Y$ such that
    $\{x\in X:f(x)\neq0\}$ is finite. If $X$ or $Y$ is infinite, then
@@ -437,8 +433,7 @@ $|S|\leq|K|\leq\mu=|S|$.
 Let $\kappa$ be an infinite cardinal and $\lambda$ a cardinal.
 
 1. $\kappa^{n}=\kappa$ for every integer $n\geq1$, and $\kappa^{<\aleph_0}=\kappa$.
-1. If $2\leq\lambda\leq\kappa$, then $\lambda^{\kappa}=2^{\kappa}$
-   (Lemma 5.6 of {cite}`Jech2003`). In particular $\kappa^{\kappa}=2^{\kappa}$.
+1. If $2\leq\lambda\leq\kappa$, then $\lambda^{\kappa}=2^{\kappa}$. In particular $\kappa^{\kappa}=2^{\kappa}$.
 1. If $I$ is an infinite set and $(\kappa_i)_{i\in I}$ is a family of cardinals with
    $2\leq\kappa_i\leq|I|$ for every $i\in I$, then $\prod_{i\in I}\kappa_i=2^{|I|}$.
 1. For every set $X$ the set of the subsets $A\subseteq X$ with $|A|\leq\lambda$ has
@@ -506,9 +501,9 @@ Put $\mathfrak{c}=2^{\aleph_0}$.
 
 1. The sets $\mathbb{R}$, $\mathbb{C}$ and $\mathcal{P}(\mathbb{N})$, and every
    interval of $\mathbb{R}$ with more than one point, bounded or not, have cardinality
-   $\mathfrak{c}$ ((4.1), p. 37 of {cite}`Jech2003`).
+   $\mathfrak{c}$.
 1. $\aleph_0<\mathfrak{c}$, so $\aleph_1\leq\mathfrak{c}$. In particular $\mathbb{R}$
-   is uncountable (Theorem 4.1 of {cite}`Jech2003`).
+   is uncountable.
 1. $\mathfrak{c}+\mathfrak{c}=\mathfrak{c}\cdot\mathfrak{c}=\mathfrak{c}$, and
    $\lambda^{\aleph_0}=\mathfrak{c}$ for every cardinal $\lambda$ with
    $2\leq\lambda\leq\mathfrak{c}$. In particular
@@ -556,9 +551,8 @@ most $|\mathbb{R}|=\mathfrak{c}$.
 For every ordinal $\alpha$ the infinite cardinal $\beth_\alpha$ is defined by recursion:
 $$
 \beth_0=\aleph_0,\qquad \beth_{\alpha+1}=2^{\beth_\alpha},\qquad
-\beth_\lambda=\sup\{\beth_\alpha:\alpha<\lambda\}\ \text{ for a limit ordinal }\lambda
+\beth_\lambda=\sup\{\beth_\alpha:\alpha<\lambda\}\ \text{ for a limit ordinal }\lambda.
 $$
-(p. 55 of {cite}`Jech2003`).
 :::
 
 :::{prf:proposition}
@@ -607,12 +601,10 @@ $\kappa\leq\beth_\kappa<\beth_\alpha$.
 
 By {prf:ref}`thm-continuum-cardinality` and {prf:ref}`prop-aleph-numbers`(2) the
 cardinality of $\mathbb{R}$ is $\aleph_\alpha$ for some $\alpha\geq1$. The
-*continuum hypothesis* is the statement $2^{\aleph_0}=\aleph_1$
-(p. 37 of {cite}`Jech2003`), and the *generalised continuum hypothesis* is the statement
+*continuum hypothesis* is the statement $2^{\aleph_0}=\aleph_1$, and the *generalised continuum hypothesis* is the statement
 that $2^{\aleph_\alpha}=\aleph_{\alpha+1}$ for every ordinal $\alpha$; it is independent of
-the axioms of set theory ZFC (p. 55 of {cite}`Jech2003`). The generalised continuum hypothesis
-holds if and only if $\beth_\alpha=\aleph_\alpha$ for every $\alpha$, as is noted in
-p. 55 of {cite}`Jech2003`. Indeed, if it holds,
+the axioms of set theory ZFC. The generalised continuum hypothesis
+holds if and only if $\beth_\alpha=\aleph_\alpha$ for every $\alpha$. Indeed, if it holds,
 the two functions satisfy the same recursion; and if $\beth_\alpha=\aleph_\alpha$ for every
 $\alpha$, then $2^{\aleph_\alpha}=2^{\beth_\alpha}=\beth_{\alpha+1}=\aleph_{\alpha+1}$.
 :::
@@ -736,6 +728,37 @@ the finite sequences of elements of $I$, and there are at most
 $\max(|I|,\aleph_0)\leq\kappa\leq\mu$ of these, by
 {prf:ref}`thm-finite-sequences-cardinality`(1) if $I\neq\emptyset$. So (2) applies.
 :::
+
+% history
+
+The sequence of the infinite cardinals comes from Cantor's theory of the transfinite ordinals.
+In 1883 Cantor collected the ordinals with countably many predecessors in the second number
+class, and showed that its cardinality is the next one after that of the natural numbers; the
+third class gives the following one, and so on {cite}`Cantor1883`. The notation with alephs was
+introduced in the first of two articles of 1895 and 1897, which present the arithmetic of the
+cardinals and of the ordinals ({cite}`Cantor1895`; {cite}`Cantor1897`). That
+$\kappa\cdot\kappa=\kappa$ holds for the cardinality of the real numbers is contained in
+Cantor's result of 1878 on the points of the line and of the plane {cite:p}`Cantor1878`. The
+first proof of {prf:ref}`thm-infinite-cardinal-square` for all alephs is in Hessenberg's book of
+1906 {cite:p}`Hessenberg1906`; see p. 35 of {cite}`Jech2003`. Tarski proved in 1924 that the
+statement for all infinite cardinals is equivalent to the axiom of choice, if a cardinal is not
+supposed to be the cardinality of a well-ordered set, and that the same is true of the rule
+$\kappa\cdot\lambda=\kappa+\lambda$ and of some of the rules of cancellation
+{cite:p}`Tarski1924`.
+
+The powers with an infinite exponent were studied in connection with the continuum problem.
+Bernstein's dissertation of 1901 contains the formula
+$\aleph_n^{\aleph_0}=\aleph_n\cdot2^{\aleph_0}$ for finite $n$ {cite:p}`Bernstein1905`. The
+continuum hypothesis goes back to 1878, when Cantor conjectured that an infinite set of real
+numbers is either countable or equinumerous with the set of all real numbers. The generalised
+hypothesis was introduced by Hausdorff in 1908 {cite:p}`Hausdorff1908`. Gödel proved in 1938
+that it is consistent with the other axioms of set theory {cite:p}`Godel1938`, and Cohen proved
+in 1963, by the method of forcing, that the continuum hypothesis cannot be derived from them
+{cite:p}`Cohen1963`.
+
+The text follows Chapters 3 to 5 of Jech's book {cite:p}`Jech2003` for the alephs, the powers
+and the beth numbers. For {prf:ref}`thm-finite-sequences-cardinality` see also Corollary A.3.4
+of {cite}`TentZiegler2012`.
 
 % formalisation-note
 

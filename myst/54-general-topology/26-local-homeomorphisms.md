@@ -1,14 +1,13 @@
 (sec-local-homeomorphisms)=
 # Partial homeomorphisms and local homeomorphisms
 
-An open partial homeomorphism from $X$ to $Y$ is a homeomorphism of an open subspace of $X$
-onto an open subspace of $Y$. These maps can be inverted, restricted and composed, and they
-are the charts and the changes of charts of the theory of manifolds; Renault recalls how the
-open partial homeomorphisms of one space give rise to groupoids of germs
-(pp. 35–36 of {cite}`Renault2008`). A local homeomorphism is a map that coincides near every point
-with an open partial homeomorphism. Local homeomorphisms are continuous and open, and the
-images of their sections over open sets form a base of the topology of their domain
-({prf:ref}`prop-local-homeomorphism-sections`).
+An open partial homeomorphism from $X$ to $Y$ is a homeomorphism of an open subspace of $X$ onto
+an open subspace of $Y$. These maps can be inverted, restricted and composed, and they are the
+charts and the changes of charts of the theory of manifolds; the open partial homeomorphisms of
+one space also give rise to groupoids of germs. A local homeomorphism is a map that coincides
+near every point with an open partial homeomorphism. Local homeomorphisms are continuous and
+open, and the images of their sections over open sets form a base of the topology of their
+domain ({prf:ref}`prop-local-homeomorphism-sections`).
 
 :::{prf:definition} Partial homeomorphism
 :label: def-partial-homeomorphism
@@ -17,7 +16,7 @@ Let $X$, $Y$ and $Z$ be topological spaces. A *partial homeomorphism* from $X$ t
 homeomorphism $e\colon U\to V$ of a subspace $U$ of $X$ onto a subspace $V$ of $Y$. The set $U$
 is the *source* and $V$ the *target* of $e$. It is an *open partial
 homeomorphism* if $U$ is open in $X$ and $V$ is open in $Y$. For $X=Y$,
-the open partial homeomorphisms are the partial homeomorphisms of p. 35 of {cite}`Renault2008`.
+the open partial homeomorphisms are elsewhere called partial homeomorphisms.
 
 Let $e\colon U\to V$ be an open partial homeomorphism from $X$ to $Y$ and $e'\colon U'\to V'$ an
 open partial homeomorphism from $Y$ to $Z$.
@@ -179,8 +178,8 @@ Let $X$ and $Y$ be topological spaces and $f\colon X\to Y$ a map. The map $f$ is
 homeomorphism at* $x\in X$ if there is an open set $U\ni x$ of $X$ such that $f(U)$ is open in $Y$
 and $f$ induces a homeomorphism of the subspace $U$ onto the subspace $f(U)$. It is a *local
 homeomorphism on* a set $A\subseteq X$ if it is one at every point of $A$, and a *local
-homeomorphism* if it is one at every point of $X$ (Problem 9K of {cite}`Willard1970`; Exercise 4.4.D of {cite}`Engelking1989`). Bourbaki asks that $U$ be a neighbourhood of $x$ and $f(U)$ a
-neighbourhood of $f(x)$ (Chapter I, §11, Exercise 25 of {cite}`Bourbaki1989`); this is equivalent,
+homeomorphism* if it is one at every point of $X$. It is equivalent to ask that $U$ be a neighbourhood of $x$ and $f(U)$ a
+neighbourhood of $f(x)$,
 since $U$ can then be replaced by its subset
 $\{z\in\operatorname{int}(U):f(z)\in\operatorname{int}(f(U))\}$.
 :::
@@ -192,8 +191,7 @@ Let $X$ and $Y$ be topological spaces and $f\colon X\to Y$ a map.
 
 1. The map $f$ is a local homeomorphism if and only if every $x\in X$ has a neighbourhood $N$
    such that the restriction $f|_N\colon N\to Y$ is an open embedding.
-1. If $f$ is a local homeomorphism, it is continuous and open
-   (Chapter I, §11, Exercise 25 of {cite}`Bourbaki1989`; Problem 9K of {cite}`Willard1970`). Moreover, for
+1. If $f$ is a local homeomorphism, it is continuous and open. Moreover, for
    every $x\in X$, a set $W\subseteq Y$ is a neighbourhood of $f(x)$ if and only if $f^{-1}(W)$ is
    a neighbourhood of $x$.
 1. Every open embedding is a local homeomorphism, in particular every homeomorphism and the
@@ -306,6 +304,33 @@ $U\cap W$ onto an open set $V$ of $Y$. The map $s=e^{-1}\colon V\to X$ is a sect
 $V$ with $x\in s(V)=U\cap W\subseteq W$. By {prf:ref}`prop-topological-basis` the sets
 $s(V)$ form a base.
 :::
+
+% history
+
+Transformations that are defined only locally, with their inverses and composites, belong to the
+theory of the infinite groups of Lie and Cartan. A set of homeomorphisms between open sets that
+is closed under the operations of {prf:ref}`prop-partial-homeomorphism-operations` and under
+patching is called a pseudogroup, a word that has been traced to the tract of Veblen and
+Whitehead of 1932, which founds differential geometry on axioms for the changes of coordinates
+{cite:p}`VeblenWhitehead1932`. In 1958 Haefliger connected pseudogroups with topological
+groupoids, in the study of foliations {cite:p}`Haefliger1958`. Renault recalls how the open
+partial homeomorphisms of a space give groupoids of germs, and uses these groupoids to describe
+Cartan subalgebras of C*-algebras (pp. 35–36 of {cite}`Renault2008`).
+
+Local homeomorphisms between general spaces were studied by Baer and Levi in 1932, as the maps
+that are topological in the small; they considered the number of sheets and the relation to
+discontinuous groups {cite:p}`BaerLevi1932`. Such maps became a basic notion of the theory of
+sheaves around 1950, when Cartan's seminar described the sheaves on a space by the étalé spaces,
+which are spaces with a local homeomorphism to the given one. The topology of an étalé space has
+the images of the sections as a base, as in {prf:ref}`prop-local-homeomorphism-sections`.
+Godement's book of 1958 made this description standard {cite:p}`Godement1958`; the early history
+of sheaves is told by Gray {cite:p}`Gray1979`.
+
+In the textbooks used here, local homeomorphisms are the subject of exercises: Willard (Problem
+9K of {cite}`Willard1970`), Engelking (Exercise 4.4.D of {cite}`Engelking1989`) and Bourbaki
+(Chapter I, §11, Exercise 25 of {cite}`Bourbaki1989`), who asks for a neighbourhood $U$ of $x$
+whose image is a neighbourhood of $f(x)$. The definition of open partial homeomorphisms with
+source and target, and the choice of the results on them, follow Mathlib.
 
 % formalisation-note
 

@@ -5,13 +5,13 @@ hypersmooth relations, increasing unions of smooth relations, are those
 reducible to $E_1$, and $E_1$ is not reducible to any countable Borel
 equivalence relation, nor to any orbit equivalence relation of a Polish group
 action. The Borel orbit equivalence relations are recognised by
-the Borel complexity of their orbits (Sami) or of their stabilisers (Becker and
-Kechris); the coset relations of Polish subgroups are the main examples.
+the Borel complexity of their orbits or of their
+stabilisers; the coset relations of Polish subgroups are the main examples.
 
 \begin{proposition}\label{prop:hypersmooth-closure}
 \uses{def:e1}
-Let $E$ and $F$ be equivalence relations on standard Borel spaces $X$ and $Y$
-\cite[Propositions~8.1.3 and~8.1.4]{Gao2009}.
+\source{\cite[Propositions~8.1.3 and~8.1.4]{Gao2009}}
+Let $E$ and $F$ be equivalence relations on standard Borel spaces $X$ and $Y$.
 \begin{enumerate}
 \item If $F$ is hypersmooth and $E\leq_BF$, then $E$ is hypersmooth.
 \item If $E$ is hypersmooth, so is its restriction to every Borel subset of
@@ -21,35 +21,35 @@ Let $E$ and $F$ be equivalence relations on standard Borel spaces $X$ and $Y$
 \end{enumerate}
 \end{proposition}
 
-\begin{theorem}[Dougherty--Jackson--Kechris]\label{thm:hypersmooth-countable}
+\begin{theorem}[Countable hypersmooth relations]\label{thm:hypersmooth-countable}
 \uses{def:e1, def:hyperfinite}
-A countable Borel equivalence relation that is hypersmooth is hyperfinite
-\cite[Theorem~8.1.5]{Gao2009}.
+\source{\cite[Theorem~8.1.5]{Gao2009}}
+A countable Borel equivalence relation that is hypersmooth is hyperfinite.
 \end{theorem}
 
-\begin{theorem}[Kechris--Louveau]\label{thm:e1-not-countable}
+\begin{theorem}[$E_1$ and countable relations]\label{thm:e1-not-countable}
 \uses{def:e1, def:countable-er}
+\source{\cite[Theorem~8.1.6]{Gao2009}}
 Let $F$ be a countable Borel equivalence relation on a standard Borel space $X$
 and $f\colon(2^{\mathbb{N}})^{\mathbb{N}}\to X$ a Borel map such that
 $x\mathrel{E_1}y$ implies $f(x)\mathrel{F}f(y)$. Then there are
 $x=(x_n)$ and $y=(y_n)$ with $x_n\neq x_m$ and $y_n\neq y_m$ for $n\neq m$,
 $x_n\neq y_m$ for all $n,m$, and $f(x)=f(y)$. In particular, $E_1$ is not
-Borel reducible to any countable Borel equivalence relation
-\cite[Theorem~8.1.6]{Gao2009}.
+Borel reducible to any countable Borel equivalence relation.
 \end{theorem}
 
-\begin{theorem}[Kechris--Louveau]\label{thm:e1-orbit}
+\begin{theorem}[$E_1$ and orbit equivalence relations]\label{thm:e1-orbit}
 \uses{def:e1, def:orbits}
+\source{\cite[Theorem~10.6.1]{Gao2009}; \cite[Section~10.6]{Gao2009}}
 Let $G$ be a Polish group and $X$ a Borel $G$-space. Then
-$E_1\not\leq_BE^X_G$ \cite[Theorem~10.6.1]{Gao2009}. Gao gives a proof due to
-Hjorth, by the methods of turbulence \cite[Section~10.6]{Gao2009}.
+$E_1\not\leq_BE^X_G$. There is a proof by the methods of turbulence.
 \end{theorem}
 
-\begin{theorem}[Becker--Kechris]\label{thm:borel-orbit-stabilisers}
+\begin{theorem}[Stabilisers of Borel orbit equivalence relations]\label{thm:borel-orbit-stabilisers}
 \uses{def:orbits, def:effros-borel}
+\source{\cite[Theorem~8.2.1]{Gao2009}}
 Let $G$ be a Polish group and $X$ a Borel $G$-space. For $x,y\in X$ let
-$G_{x,y}=\{g\in G : g\cdot x=y\}$. The following are equivalent
-\cite[Theorem~8.2.1]{Gao2009}.
+$G_{x,y}=\{g\in G : g\cdot x=y\}$. The following are equivalent.
 \begin{enumerate}
 \item $E^X_G$ is Borel.
 \item The map $x\mapsto G_x$ from $X$ to the Effros Borel space $F(G)$ is
@@ -58,25 +58,49 @@ $G_{x,y}=\{g\in G : g\cdot x=y\}$. The following are equivalent
 \end{enumerate}
 \end{theorem}
 
-\begin{theorem}[Sami]\label{thm:sami}
+\begin{theorem}[Orbits of bounded Borel class]\label{thm:sami}
 \uses{def:orbits, def:borel-hierarchy, thm:miller}
+\source{\cite[Theorem~8.2.2]{Gao2009}; \cite[Corollary~6.55]{Hjorth2000}}
 Let $G$ be a Polish group and $X$ a Polish $G$-space. Then $E^X_G$ is Borel if
 and only if there is $\alpha<\omega_1$ such that every orbit is
-$\boldsymbol{\Pi}^0_\alpha$ \cite[Theorem~8.2.2]{Gao2009}. Hjorth gives a
-proof by a generalised Scott analysis, with a bound: if every orbit is
+$\boldsymbol{\Pi}^0_\alpha$. A
+generalised Scott analysis gives a bound: if every orbit is
 $\boldsymbol{\Pi}^0_\alpha$, then $E^X_G$ is
-$\boldsymbol{\Pi}^0_{\alpha+\omega}$ \cite[Corollary~6.55]{Hjorth2000}.
+$\boldsymbol{\Pi}^0_{\alpha+\omega}$.
 \end{theorem}
 
 \begin{remark}\label{rem:borel-orbit-examples}
 \uses{thm:sami, def:cc-polish-subgroup, prop:orbit-er-analytic, def:ellp}
+\source{\cite[Definition~8.2.3]{Gao2009}; \cite[Section~8.2]{Gao2009}}
 Free Borel actions of Polish groups have Borel orbit equivalence relations
 (Proposition~\ref{prop:orbit-er-analytic}). In particular, if $H$ is a Polish
-subgroup of a Polish group $G$ (Definition~\ref{def:cc-polish-subgroup}), a
-\emph{Polishable} subgroup in the terminology of
-\cite[Definition~8.2.3]{Gao2009}, then its coset equivalence relation on $G$ is
+subgroup of a Polish group $G$ (Definition~\ref{def:cc-polish-subgroup}), also called a
+\emph{Polishable} subgroup, then its coset equivalence relation on $G$ is
 a Borel orbit equivalence relation. This covers the relations $E_{\ell^p}$ and
-$E_{c_0}$ of Definition~\ref{def:ellp}; Gao notes that the Borel reducibility
-order among such coset relations is extremely complicated and that many
-questions about it remain open \cite[Section~8.2]{Gao2009}.
+$E_{c_0}$ of Definition~\ref{def:ellp}.
 \end{remark}
+
+\history
+
+Increasing unions of smooth relations were first studied with a measure. They occur in the trajectory theory
+of Vershik, where they are called tame, and are surveyed by Vershik and Fedorov \cite{VershikFedorov1987}.
+Theorem~\ref{thm:hypersmooth-countable} is contained in the characterisation of hyperfinite relations by
+Dougherty, Jackson and Kechris \cite[Theorem~5.1]{DJK1994}. The name hypersmooth, the relation $E_1$ as a
+universal hypersmooth relation and the statements of Proposition~\ref{prop:hypersmooth-closure} are in the
+paper of Kechris and Louveau of 1997 \cite[Section~1]{KechrisLouveau1997}.
+
+That $E_1$ is not reducible to a countable relation was known earlier in ergodic theory. Kechris refers for it
+to the paper of Feldman, Hahn and Moore on countable sections \cite{FeldmanHahnMoore1978}, to the paper of
+Feldman and Ramsay \cite{FeldmanRamsay1985}, and to arguments by category found by Jackson and by Louveau
+independently \cite[Section~1]{Kechris1992}. Theorem~\ref{thm:e1-not-countable} is a stronger form
+\cite[Theorem~1.5]{KechrisLouveau1997}. Kechris and Louveau also proved Theorem~\ref{thm:e1-orbit}
+\cite[Theorem~4.2]{KechrisLouveau1997}. The proof with turbulence is due to Hjorth, and Gao gives it in
+\cite[Section~10.6]{Gao2009}. Kechris and Louveau also raised versions of the converse, one of which asks whether
+$E_1$ is the only obstacle to a Polish topology on a Borel subgroup. Solecki answered this for abelian subgroups
+in 2009: the subgroup is Polishable, or $E_1$ embeds into its coset equivalence relation \cite{Solecki2009}.
+
+Theorem~\ref{thm:sami} is due to Sami, who published it in 1994 \cite{Sami1994}. The proof by a generalised
+Scott analysis, with the bound, is Hjorth's \cite[Corollary~6.55]{Hjorth2000}. Becker and Kechris proved
+Theorem~\ref{thm:borel-orbit-stabilisers} \cite[Theorem~7.1.2]{BeckerKechris1996}. The text follows Chapter~8 of
+Gao's book, where the reducibility order among the coset relations of Polishable subgroups is described as very
+complicated, with many open questions \cite[Section~8.2]{Gao2009}.

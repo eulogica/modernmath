@@ -7,19 +7,15 @@ a maximal measure on the dual ball of $H$. The space $H$ is called simplicial if
 unique for every $t$. If $\omega_t$ denotes it, every bounded measurable function $f$ on $K$ has
 two dilations, the function $Df$ that takes the value $\int f\,d\omega_t$ at $t$, and the
 function $\tilde Df$ that takes the value $\int f\,d|\omega_t|$. If $H$ contains the constants,
-then the two functions are equal, and they are Borel functions if $f$ is continuous. Kalenda and
-Spurn\'{y} studied the dilations for spaces without constants, proved that they are Borel
-functions in two important cases, and asked whether $\tilde Df$ is always a Borel function and
-whether $Df$ is one for real scalars \cite[Section~7]{KalendaSpurny2025}.
+then the two functions are equal, and they are Borel functions if $f$ is continuous. For spaces without constants this remains
+true if $K$ is metrizable, and if every functional is the product of a scalar of modulus one and
+an evaluation in at most one way.
 
 In this section we show that the two dilations have the same behaviour with respect to universal
 measurability, that they are Borel functions for continuous $f$ under a condition that covers
 the two cases, and that in general they need not even be universally measurable. If $Df$ is a
 Borel function for every continuous $f$, then so is $\tilde Df$, but the converse is false. The
-counterexamples are function spaces on the porcupines of Section~\ref{sec:graph-porcupines}. The
-results that are not attributed to other authors are from a preprint of Lupini posted on Zenodo
-\cite{LupiniBoundaryMeasures2026}, some of them in a more general form. The preprint has not
-been refereed.
+counterexamples are function spaces on the porcupines of Section~\ref{sec:graph-porcupines}.
 
 Throughout the section $K$ is a nonempty compact Hausdorff space and $\mathbb{F}$ is
 $\mathbb{R}$ or $\mathbb{C}$. For a separating subspace $H$ of $C(K,\mathbb{F})$ we use the
@@ -30,13 +26,14 @@ Definition~\ref{def:separating-subspace}.
 
 \begin{definition}[Simplicial function spaces]\label{def:simplicial-function-space}
 \uses{def:separating-subspace, thm:boundary-representation}
+\source{\cite[Section~4]{KalendaSpurny2025}}
 Let $H$ be a separating subspace of $C(K,\mathbb{F})$, and put $r(t)=\|\varphi(t)\|$ for
 $t\in K$. The space $H$ is \emph{simplicial} if for every $t\in K$ the set $M_{\varphi(t)}(H)$
 contains exactly one $H$-boundary measure. This measure is denoted by $\omega_t$. Let
 \[
 A_c(H)=\{f\in C(K,\mathbb{F}):\mu(f)=f(t)\text{ for all }t\in K\text{ and }\mu\in M_{\varphi(t)}(H)\},
 \]
-a closed subspace of $C(K,\mathbb{F})$ that contains $H$ \cite[Section~4]{KalendaSpurny2025}.
+a closed subspace of $C(K,\mathbb{F})$ that contains $H$.
 \end{definition}
 
 \begin{definition}[Baire functions and universally measurable functions]\label{def:baire-functions}
@@ -49,6 +46,7 @@ $T$ is metrizable, this agrees with Definition~\ref{def:universally-measurable}.
 
 \begin{definition}[Dilations]\label{def:dilation-maps}
 \uses{def:simplicial-function-space, def:baire-functions}
+\source{\cite[Section~7]{KalendaSpurny2025}}
 Let $H$ be a simplicial subspace of $C(K,\mathbb{F})$. For a bounded universally measurable
 function $f$ the \emph{signed dilation} $Df$ and the \emph{total dilation} $\tilde Df$ are the
 functions on $K$ with
@@ -56,8 +54,7 @@ functions on $K$ with
 Df(t)=\int_Kf\,d\omega_t,\qquad\tilde Df(t)=\int_Kf\,d|\omega_t|.
 \]
 A bounded function $f\colon K\to\mathbb{F}$ is \emph{$H$-affine} if it is universally measurable
-and $\mu(f)=f(t)$ for all $t\in K$ and $\mu\in M_{\varphi(t)}(H)$
-\cite[Section~7]{KalendaSpurny2025}.
+and $\mu(f)=f(t)$ for all $t\in K$ and $\mu\in M_{\varphi(t)}(H)$.
 \end{definition}
 
 Since $\|\omega_t\|=r(t)\leq1$, the maps $f\mapsto Df$ and $f\mapsto\tilde Df$ are linear,
@@ -67,19 +64,17 @@ $Df=f$.
 
 If $H$ contains the constants, then every $M_{\varphi(t)}(H)$ consists of probability measures,
 so $Df=\tilde Df$. In this case $Df$ is a Borel function and $H$-affine for every bounded Baire
-function $f$ \cite[Fact~7.3(a) and~(d)]{KalendaSpurny2025}; for real scalars see also
-\cite[Theorem~6.8]{LukesMalyNetukaSpurny2010}. This is a special case of
-Corollary~\ref{cor:collision-points}. For a bounded Borel function $f$ the function $Df$ need
-not be universally measurable \cite[Fact~7.3(b)]{KalendaSpurny2025}.
+function $f$. This is a special case of Corollary~\ref{cor:collision-points}. For a bounded Borel function $f$ the function $Df$ need
+not be universally measurable.
 
 \begin{lemma}\label{lem:simplicial-choquet-boundary}
 \uses{def:simplicial-function-space}
+\source{\cite[Observation~4.1 and Theorem~6.1]{KalendaSpurny2025}}
 Let $H\neq0$ be a simplicial subspace of $C(K,\mathbb{F})$.
 \begin{enumerate}
 \item If $t\in\operatorname{Ch}_H(K)$, then $\omega_t$ is the point mass at $t$.
 \item For every $y\in\operatorname{ext}X$ the set $\theta^{-1}(y)$ has exactly one element.
 \end{enumerate}
-See \cite[Observation~4.1 and Theorem~6.1]{KalendaSpurny2025}.
 \end{lemma}
 
 \begin{proof}
@@ -96,10 +91,10 @@ the previous statement for $\gamma=\bar\alpha\beta$ gives (2).
 
 \begin{lemma}\label{lem:bounded-baire}
 \uses{def:baire-functions}
+\source{\cite[Proposition~A.47]{LukesMalyNetukaSpurny2010}}
 Let $\mathcal{F}$ be a vector space of bounded functions $K\to\mathbb{F}$ that contains
 $C(K,\mathbb{F})$ and the pointwise limits of its uniformly bounded sequences. Then
-$\mathcal{F}$ contains every bounded Baire function
-\cite[Proposition~A.47]{LukesMalyNetukaSpurny2010}.
+$\mathcal{F}$ contains every bounded Baire function.
 \end{lemma}
 
 \begin{proof}
@@ -117,6 +112,9 @@ The next two lemmas describe the measures $\omega_t$ by means of maximal measure
 
 \begin{lemma}\label{lem:unique-maximal}
 \uses{thm:barycentre, def:choquet-order, def:envelopes, def:baire-functions}
+\source{\cite[Theorem~1.1]{Kraus2011}; \cite[Lemma~6.3]{LupiniBoundaryMeasures2026};
+  see also \cite[Theorem~6.11]{LukesMalyNetukaSpurny2010};
+  \cite[Proposition~6.4]{LupiniBoundaryMeasures2026}}
 Let $X$ be a compact convex set, and let $W$ be the set of the points $p\in X$ that are the
 barycentre of exactly one maximal probability measure $\nu_p$ on $X$.
 \begin{enumerate}
@@ -132,10 +130,6 @@ continuous. Then the formula
 \]
 defines a maximal measure $\nu$ on $X$.
 \end{enumerate}
-The formula in (1) is in \cite[Theorem~1.1]{Kraus2011}, where it is attributed to K\"ohn and
-Ba\v{c}\'ak. For (2) see \cite[Lemma~6.3]{LupiniBoundaryMeasures2026}. For (3) compare
-\cite[Theorem~6.11]{LukesMalyNetukaSpurny2010} and the proof of
-\cite[Proposition~6.4]{LupiniBoundaryMeasures2026}.
 \end{lemma}
 
 \begin{proof}
@@ -174,6 +168,8 @@ by (1), and $\varepsilon$ is arbitrary.
 
 \begin{lemma}\label{lem:canonical-lift}
 \uses{def:simplicial-function-space, thm:barycentre, def:choquet-order}
+\source{\cite[Lemma~6.2]{LupiniBoundaryMeasures2026};
+  see also \cite[Lemmas~3.6 and~3.8]{KalendaSpurny2025}}
 Let $H$ be a simplicial subspace of $C(K,\mathbb{F})$.
 \begin{enumerate}
 \item The function $r$ is lower semicontinuous, and $p(t)=\varphi(t)/r(t)$ defines a Borel map
@@ -187,8 +183,6 @@ $f\in C(K,\mathbb{F})$.
 \item If $r(t)>0$, then $\nu_t=\theta_*\lambda_t$ is the only maximal probability measure on $X$
 with barycentre $p(t)$.
 \end{enumerate}
-See \cite[Lemma~6.2]{LupiniBoundaryMeasures2026}, and compare \cite[Lemmas~3.6
-and~3.8]{KalendaSpurny2025}.
 \end{lemma}
 
 \begin{proof}
@@ -227,6 +221,7 @@ $h\in H$ with $\|h\|\leq1$ for which $|h(t)|$ is close to $r(t)$.
 
 \begin{lemma}\label{lem:dilation-recovery}
 \uses{def:dilation-maps}
+\source{\cite[Lemma~6.1]{LupiniBoundaryMeasures2026}}
 Let $H$ be a simplicial subspace of $C(K,\mathbb{F})$.
 \begin{enumerate}
 \item Let $f$ be a bounded universally measurable function on $K$, $h\in H$ with $\|h\|\leq1$,
@@ -239,7 +234,6 @@ $|\tilde Df(t)-\bar uD(fh)(t)|$ and $|Df(t)-u\tilde D(f\bar h)(t)|$ is at most
 $\sup_n|h_n|=r$ almost everywhere for $\mu$. If $r$ is a Baire function, there is such a
 sequence with $\sup_n|h_n|=r$ everywhere.
 \end{enumerate}
-This is \cite[Lemma~6.1]{LupiniBoundaryMeasures2026}.
 \end{lemma}
 
 \begin{proof}
@@ -267,6 +261,8 @@ to measures.
 
 \begin{proposition}[Dilations of measures]\label{prop:dilation-measures}
 \uses{def:dilation-maps}
+\source{\cite[Proposition~6.4]{LupiniBoundaryMeasures2026};
+  \cite[Theorems~7.6 and~7.8]{KalendaSpurny2025}}
 Let $H$ be a simplicial subspace of $C(K,\mathbb{F})$ such that $Df$ and $\tilde Df$ are
 universally measurable for every $f\in C(K,\mathbb{F})$. For every $\mu\in M(K,\mathbb{F})$
 there are unique measures $D^*\mu$ and $\tilde D^*\mu$ in $M(K,\mathbb{F})$ with
@@ -283,9 +279,6 @@ and the two formulas hold for $f$.
 \item $(D^*\mu)(f)=\mu(f)$ for all $f\in A_c(H)$. If $t\in K$ and $\mu\in M_{\varphi(t)}(H)$,
 then $D^*\mu=\omega_t$.
 \end{enumerate}
-See \cite[Proposition~6.4]{LupiniBoundaryMeasures2026}. If $K$ is metrizable or $\theta$ is
-injective, the proposition is due to Kalenda and Spurn\'{y} \cite[Theorems~7.6
-and~7.8]{KalendaSpurny2025}.
 \end{proposition}
 
 \begin{proof}
@@ -330,8 +323,9 @@ Then $(D^*\mu)(h)=\mu(h)=h(t)$ for $h\in H$, and $\|D^*\mu\|\leq\|\mu\|=\|\varph
 $D^*\mu$ is an $H$-boundary measure in $M_{\varphi(t)}(H)$.
 \end{proof}
 
-\begin{theorem}[Lupini]\label{thm:dilation-measurability}
+\begin{theorem}[Universal measurability of the dilations]\label{thm:dilation-measurability}
 \uses{def:dilation-maps}
+\source{\cite[Theorem~1.6]{LupiniBoundaryMeasures2026}}
 Let $H$ be a simplicial subspace of $C(K,\mathbb{F})$. The following are equivalent:
 \begin{enumerate}
 \item $Df$ is universally measurable for every $f\in C(K,\mathbb{F})$;
@@ -339,7 +333,7 @@ Let $H$ be a simplicial subspace of $C(K,\mathbb{F})$. The following are equival
 \item $Df$ is $H$-affine for every $f\in C(K,\mathbb{F})$.
 \end{enumerate}
 In this case $\tilde Df$ is universally measurable and $Df$ is $H$-affine for every bounded
-Baire function $f$ on $K$ \cite[Theorem~1.6]{LupiniBoundaryMeasures2026}.
+Baire function $f$ on $K$.
 \end{theorem}
 
 \begin{proof}
@@ -371,6 +365,8 @@ following lemma on compact spaces.
 
 \begin{lemma}\label{lem:borel-fibres}
 \uses{def:affine-functions}
+\source{\cite[Lemmas~7.1 and~7.2]{LupiniBoundaryMeasures2026};
+  \cite[Theorem~10]{HolickySpurny2003}}
 Let $A$ and $B$ be compact Hausdorff spaces and $f\colon A\to\mathbb{F}$ a bounded Borel
 function.
 \begin{enumerate}
@@ -379,9 +375,6 @@ function.
 $b\colon B\to\mathbb{F}$ with $b(y)\in f(q^{-1}(y))$ for every $y\in B$. So if $f$ is constant
 on $q^{-1}(y)$, then $b(y)$ is the value of $f$ there.
 \end{enumerate}
-See \cite[Lemmas~7.1 and~7.2]{LupiniBoundaryMeasures2026}. If $f$ is constant on all sets
-$q^{-1}(y)$, then (2) follows from a theorem of Holick\'{y} and Spurn\'{y}
-\cite[Theorem~10]{HolickySpurny2003}.
 \end{lemma}
 
 \begin{proof}
@@ -414,6 +407,7 @@ $|x\mu+y\nu|\leq|x||\mu|+|y||\nu|$ for $x,y\in\mathbb{F}$ and $\mu,\nu\in M(K,\m
 
 \begin{lemma}\label{lem:weighted-lift}
 \uses{def:simplicial-function-space, lem:canonical-lift, def:envelopes}
+\source{\cite[Lemma~7.3]{LupiniBoundaryMeasures2026}}
 Let $H$ be a simplicial subspace of $C(K,\mathbb{F})$. For $w\in C(X,\mathbb{F})$ and
 $\tau\in P(S_{\mathbb{F}}\times K)$ let $\tau^w\in M(K,\mathbb{F})$ be the measure
 \[
@@ -428,7 +422,6 @@ $M_z(H)$.
 and $(\theta_*\tau)(w^2)=\widehat{w^2}(p(t))$. Then $\tau^w(h)=z(h)$ for all $h\in H$, and
 $\|\tau^w\|\leq w(p(t))$.
 \end{enumerate}
-This is \cite[Lemma~7.3]{LupiniBoundaryMeasures2026}.
 \end{lemma}
 
 \begin{proof}
@@ -458,8 +451,9 @@ $\tau^w(h)=\int w(y)y(h)\,d\rho(y)=\int w(y)y(h)\,d\nu_t(y)=\lambda_t^w(h)$. Fin
 $\|\tau^w\|\leq\rho(w)=w(p(t))$.
 \end{proof}
 
-\begin{theorem}[Lupini]\label{thm:signed-to-total}
+\begin{theorem}[From the signed to the total dilation]\label{thm:signed-to-total}
 \uses{def:dilation-maps}
+\source{\cite[Theorems~1.6 and~1.8 and Proposition~7.4]{LupiniBoundaryMeasures2026}}
 Let $H$ be a simplicial subspace of $C(K,\mathbb{F})$.
 \begin{enumerate}
 \item If $Df$ is a Borel function for every $f\in C(K,\mathbb{F})$, then $Df$ and $\tilde Df$
@@ -468,7 +462,6 @@ are Borel functions for every bounded Baire function $f$ on $K$.
 function, then $Df$ and $\tilde Df$ are Borel functions for every bounded Baire function $f$ on
 $K$.
 \end{enumerate}
-See \cite[Theorems~1.6 and~1.8 and Proposition~7.4]{LupiniBoundaryMeasures2026}.
 \end{theorem}
 
 \begin{proof}
@@ -537,18 +530,18 @@ In (2) the assumption on $r$ cannot be omitted; see Theorem~\ref{thm:total-not-s
 
 \subsection{A condition for Borel dilations}\label{sec:dilations-theta}
 
-Kalenda and Spurn\'{y} proved that the dilations of continuous functions are Borel functions if
-$K$ is metrizable and if $\theta$ is injective, and they asked for a common generalisation of
-the two cases \cite[Theorems~7.6 and~7.8 and Section~8]{KalendaSpurny2025}. The condition of
-Proposition~\ref{prop:lindelof-pseudosupport} is such a generalisation. We use that continuous
+The dilations of continuous functions are Borel functions if $K$ is metrizable and if $\theta$
+is injective. The condition of
+Proposition~\ref{prop:lindelof-pseudosupport} is a common generalisation of the two cases. We use that continuous
 functions on Lindel\"of subspaces can be extended to Baire functions.
 
 \begin{lemma}\label{lem:lindelof-extension}
 \uses{def:baire-functions}
+\source{\cite[Lemma~8.1]{LupiniBoundaryMeasures2026};
+  see also \cite[Proposition~4(c)]{KalendaSpurny2005}}
 Let $T$ be a compact Hausdorff space, $Z\subseteq T$ a Lindel\"of subspace and
 $u\colon Z\to\mathbb{F}$ a bounded continuous function. There is a bounded Baire function $U$ on
-$T$ that agrees with $u$ on $Z$ \cite[Lemma~8.1]{LupiniBoundaryMeasures2026}. Compare
-\cite[Proposition~4(c)]{KalendaSpurny2005}.
+$T$ that agrees with $u$ on $Z$.
 \end{lemma}
 
 \begin{proof}
@@ -565,12 +558,13 @@ Baire function, and $U=u$ on $Z$.
 
 \begin{lemma}\label{lem:baire-lift}
 \uses{def:separating-subspace, def:baire-functions, def:choquet-order}
+\source{\cite[Lemma~8.2]{LupiniBoundaryMeasures2026}}
 Let $H$ be a separating subspace of $C(K,\mathbb{F})$. Suppose that there is a Lindel\"of set
 $Z$ with $\operatorname{ext}X\subseteq Z\subseteq\theta(S_{\mathbb{F}}\times K)$ such that
 $\theta^{-1}(z)$ has exactly one element for every $z\in Z$. For every
 $u\in C(S_{\mathbb{F}}\times K,\mathbb{F})$ there is a bounded Baire function $U$ on $X$ such
 that $U\circ\theta=u$ almost everywhere for every $\lambda\in P(S_{\mathbb{F}}\times K)$ for
-which $\theta_*\lambda$ is maximal \cite[Lemma~8.2]{LupiniBoundaryMeasures2026}.
+which $\theta_*\lambda$ is maximal.
 \end{lemma}
 
 \begin{proof}
@@ -584,8 +578,10 @@ Lemma~\ref{lem:lindelof-carrier}(2). Since $\lambda$ is regular, $U\circ\theta=u
 everywhere.
 \end{proof}
 
-\begin{theorem}[Lupini]\label{thm:regular-dilations}
+\begin{theorem}[A condition for Borel dilations]\label{thm:regular-dilations}
 \uses{def:dilation-maps, prop:dilation-measures}
+\source{\cite[Theorem~1.9]{LupiniBoundaryMeasures2026};
+  \cite[Theorem~7.8]{KalendaSpurny2025}}
 Let $H$ be a simplicial subspace of $C(K,\mathbb{F})$. Suppose that there is a Lindel\"of set
 $Z$ with $\operatorname{ext}X\subseteq Z\subseteq\theta(S_{\mathbb{F}}\times K)$ such that
 $\theta^{-1}(z)$ has exactly one element for every $z\in Z$.
@@ -597,8 +593,6 @@ projections of $M(K,\mathbb{F})$ onto the subspace of the $H$-boundary measures.
 $\mu\in M(K,\mathbb{F})$ each of the equations $D^*\mu=\mu$ and $\tilde D^*\mu=\mu$ holds if and
 only if $\mu$ is an $H$-boundary measure.
 \end{enumerate}
-This is \cite[Theorem~1.9]{LupiniBoundaryMeasures2026}. For injective $\theta$ it is due to
-Kalenda and Spurn\'{y} \cite[Theorem~7.8]{KalendaSpurny2025}.
 \end{theorem}
 
 \begin{proof}
@@ -641,6 +635,8 @@ $\omega_t$ and $|\omega_t|$ are $H$-boundary measures.
 
 \begin{corollary}\label{cor:collision-points}
 \uses{thm:regular-dilations, def:baire-sets}
+\source{\cite[Corollary~8.4]{LupiniBoundaryMeasures2026};
+  \cite[Theorems~7.6 and~7.8]{KalendaSpurny2025}}
 Let $H\neq0$ be a simplicial subspace of $C(K,\mathbb{F})$, and let $Q$ be the set of the points
 $y\in\theta(S_{\mathbb{F}}\times K)$ for which $\theta^{-1}(y)$ has more than one element. The
 conclusions of Theorem~\ref{thm:regular-dilations} hold if $Q$ is contained in a Baire subset of
@@ -651,8 +647,6 @@ They also hold in each of the following cases:
 \item $K$ is metrizable;
 \item $\operatorname{Ch}_H(K)$ is Lindel\"of.
 \end{enumerate}
-This is \cite[Corollary~8.4]{LupiniBoundaryMeasures2026}. For (1) and (2) see \cite[Theorems~7.6
-and~7.8]{KalendaSpurny2025}.
 \end{corollary}
 
 \begin{proof}
@@ -688,6 +682,10 @@ be the mean of $f$ at the two spikes over $t$.
 
 \begin{proposition}\label{prop:porcupine-simplicial}
 \uses{def:graph-porcupine, def:simplicial-function-space, def:dilation-maps}
+\source{\cite[Proposition~6.13]{KalendaSpurny2025}; \cite[Example~6.17]{KalendaSpurny2025};
+  \cite[Section~11]{LupiniBoundaryMeasures2026};
+  \cite[Sections~9 and~10]{LupiniBoundaryMeasures2026};
+  see also \cite[Proposition~14.1]{KalendaRondosSpurny2025}}
 Let $L$, $\Gamma$ and $g$ be as in Definition~\ref{def:graph-porcupine}.
 \begin{enumerate}
 \item If $x$ is a spike, then $M_{\varphi(x)}(H_g)$ contains only the point mass at $x$, which
@@ -712,12 +710,6 @@ isometric linear map $J$ of $H_1$ onto $H_g$.
 $(\alpha,x)$ is the only element of $\theta^{-1}(y)$. If $x=(t,s,0)$, then $\theta^{-1}(y)$
 consists of the pairs of $\alpha s\,\overline{s'}$ and $(t,s',0)$ for $s'\in\Gamma$.
 \end{enumerate}
-For $\Gamma=\{1\}$ see \cite[Proposition~6.13]{KalendaSpurny2025}, for $L=\Gamma=S_{\mathbb{C}}$
-see \cite[Example~6.17]{KalendaSpurny2025} and \cite[Section~11]{LupiniBoundaryMeasures2026},
-and for $L=[0,1]$ and $\Gamma=\{1,-1\}$ see \cite[Sections~9
-and~10]{LupiniBoundaryMeasures2026}. For (3) compare
-\cite[Proposition~14.1]{KalendaRondosSpurny2025}, where the continuous functions and several
-classes of measurable functions are described for $\Gamma=\{1\}$.
 \end{proposition}
 
 \begin{proof}
@@ -770,8 +762,9 @@ So $x'$ is a spike over $t$, $s'=g(t)$, $\alpha=\beta$ and $j=j'$. If $j=0$, the
 symmetry. Conversely $\varphi(t,s,0)=s\,\overline{s'}\,\varphi(t,s',0)$.
 \end{proof}
 
-\begin{theorem}[Lupini]\label{thm:porcupine-dilations}
+\begin{theorem}[Dilations on porcupines]\label{thm:porcupine-dilations}
 \uses{def:graph-porcupine, prop:porcupine-simplicial, def:dilation-maps}
+\source{\cite[Theorem~10.2]{LupiniBoundaryMeasures2026}}
 Let $L$, $\Gamma$ and $g$ be as in Definition~\ref{def:graph-porcupine}.
 \begin{enumerate}
 \item The following are equivalent: $g$ is a Borel function; $Df$ is a Borel function for every
@@ -781,8 +774,7 @@ measurable for every $f\in C(K_g,\mathbb{F})$; $\tilde Df$ is universally measur
 $f\in C(K_g,\mathbb{F})$; $Df$ is $H_g$-affine for every $f\in C(K_g,\mathbb{F})$.
 \end{enumerate}
 In (1) and (2) one can replace $C(K_g,\mathbb{F})$ by the set of the bounded Baire functions on
-$K_g$. The preprint states this for $L=[0,1]$ and $\Gamma=\{1,-1\}$
-\cite[Theorem~10.2]{LupiniBoundaryMeasures2026}.
+$K_g$.
 \end{theorem}
 
 \begin{proof}
@@ -808,15 +800,16 @@ Lemma~\ref{lem:bounded-baire}.
 Proposition~\ref{prop:porcupine-simplicial}(4) shows that for a given space $L$ all spaces $H_g$
 are isometrically isomorphic. So the measurability of the dilations is not a property of the
 Banach space $H$. It depends on the way in which $H$ is realised as a function space, as
-simpliciality does \cite[Section~8]{KalendaSpurny2025}.
+simpliciality does.
 
-\begin{corollary}[Lupini]\label{cor:nonmeasurable-dilations}
+\begin{corollary}[Dilations that are not measurable]\label{cor:nonmeasurable-dilations}
 \uses{def:dilation-maps}
+\source{\cite[Theorem~1.5]{LupiniBoundaryMeasures2026}}
 For $\mathbb{F}=\mathbb{R}$ and for $\mathbb{F}=\mathbb{C}$ there are a nonmetrizable compact
 Hausdorff space $K$, a closed simplicial subspace $H$ of $C(K,\mathbb{F})$ with $A_c(H)=H$ that
 contains no constant function except $0$, and a function $f\in C(K,\mathbb{R})$ such that
 neither $Df$ nor $\tilde Df$ is universally measurable. In particular $Df$ and $\tilde Df$ are
-not Borel functions, and $Df$ is not $H$-affine \cite[Theorem~1.5]{LupiniBoundaryMeasures2026}.
+not Borel functions, and $Df$ is not $H$-affine.
 \end{corollary}
 
 \begin{proof}
@@ -834,18 +827,12 @@ By the last statement of Proposition~\ref{prop:porcupine-simplicial}(2), the fun
 the corollary still satisfies $\mu(Df)=Df(t)$ for all $t\in K$ and $\mu\in M_{\varphi(t)}(H)$.
 So the only reason why it is not $H$-affine is that it is not universally measurable.
 
-This answers a question of Kalenda and Spurn\'{y} in the negative, who asked whether for
-continuous $f$ the function $\tilde Df$ is a Borel function and whether for real scalars $Df$ is
-a Borel function and $H$-affine \cite[Question~7.10]{KalendaSpurny2025}. They had found under
-the Continuum Hypothesis a complex space for which $D1$ is not a Borel function
-\cite[Example~7.9]{KalendaSpurny2025}. Their space is $H_g$ for $L=\Gamma=S_{\mathbb{C}}$ and a
-certain function $g$, and by Proposition~\ref{prop:porcupine-simplicial}(2) every function
-$g\colon S_{\mathbb{C}}\to S_{\mathbb{C}}$ that is not a Borel function has this property. There
-are two related constructions on porcupines for spaces with constants. Rondo\v{s} and Spurn\'{y}
-used a porcupine for a bounded continuous function on the set of the extreme points of a simplex
-that has no affine Borel extension \cite[Example~4.1]{RondosSpurny2021}. Kraus used one for a
-function space with constants for which the set of the points $t$ with a unique boundary measure
-is not universally measurable \cite[Example~4.1 and Remark~4.2(a)]{Kraus2011}.
+If $L=\Gamma=S_{\mathbb{C}}$, then by Proposition~\ref{prop:porcupine-simplicial}(2) $D1$ is not a
+Borel function on $K_g$ for any function $g\colon S_{\mathbb{C}}\to S_{\mathbb{C}}$ that is not a
+Borel function. There are two related constructions on porcupines for spaces with constants. One
+gives a bounded continuous function on the set of the extreme points of a simplex that has no
+affine Borel extension. The other gives a function space with constants for which the set of the
+points $t$ with a unique boundary measure is not universally measurable.
 
 The condition in Theorem~\ref{thm:regular-dilations} is not necessary. If $L$ is uncountable and
 $\Gamma\neq\{1\}$, then by Proposition~\ref{prop:porcupine-simplicial}(5) the points
@@ -860,6 +847,7 @@ injective.
 
 \begin{example}\label{ex:one-extra-point}
 \uses{def:graph-porcupine, prop:graph-porcupine, prop:porcupine-simplicial, cor:collision-points, lem:envelopes, thm:mokobodzki, thm:boundary-representation}
+\source{\cite[Example~8.5]{LupiniBoundaryMeasures2026}}
 Let $K_1$ and $H_1$ be the porcupine and the function space for $L=[0,1]$, $\Gamma=\{1\}$ and
 $g=1$, and let $x_0=(0,1,0)$. Let $K$ be the disjoint union of $K_1$ and a point $x_1$, and let
 \[
@@ -867,8 +855,7 @@ H=\{h\in C(K,\mathbb{F}):h|_{K_1}\in H_1,\ h(x_1)=-h(x_0)\}.
 \]
 Then $H$ is a closed simplicial subspace of $C(K,\mathbb{F})$ with $A_c(H)=H$ that contains no
 constant function except $0$, $K$ is not metrizable, $\theta$ is not injective, and the
-condition in Corollary~\ref{cor:collision-points} holds
-\cite[Example~8.5]{LupiniBoundaryMeasures2026}.
+condition in Corollary~\ref{cor:collision-points} holds.
 
 The function that is $1$ on $K_1$ and $-1$ at $x_1$ is in $H$, so $H$ separates the points of
 $K$. The space $K$ has uncountably many isolated points, so it is not metrizable. The
@@ -897,6 +884,7 @@ $M_{\varphi(x_1)}(H)$. So $A_c(H)=H$.
 
 \begin{lemma}\label{lem:sum-simplicial}
 \uses{def:simplicial-function-space}
+\source{see also \cite[Section~13]{LupiniBoundaryMeasures2026}}
 Let $I$ be an infinite set, and for $i\in I$ let $K_i$ be a nonempty compact Hausdorff space and
 $H_i$ a simplicial subspace of $C(K_i,\mathbb{F})$. Suppose that $A_c(H_i)=H_i$ and that $H_i$
 contains a function $k_i$ with $|k_i|=1$. Let $K$ be the one-point compactification of the
@@ -906,7 +894,7 @@ H=\{h\in C(K,\mathbb{F}):h(\infty)=0,\ h|_{K_i}\in H_i\text{ for all }i\in I\}.
 \]
 Then $H$ is a closed simplicial subspace of $C(K,\mathbb{F})$ with $A_c(H)=H$. If $t\in K_i$,
 then $\omega_t$ is the measure that belongs to $t$ and $H_i$, regarded as a measure on $K$, and
-$\omega_\infty=0$. Compare \cite[Section~13]{LupiniBoundaryMeasures2026}.
+$\omega_\infty=0$.
 \end{lemma}
 
 \begin{proof}
@@ -945,14 +933,14 @@ Hence $H$ is simplicial. If $f\in A_c(H)$, then $f(\infty)=0$ and $f|_{K_i}\in A
 all $i$. So $f\in H$.
 \end{proof}
 
-\begin{theorem}[Lupini]\label{thm:total-not-signed}
+\begin{theorem}[A Borel total dilation with a signed one that is not Borel]\label{thm:total-not-signed}
 \uses{def:dilation-maps}
+\source{\cite[Theorem~1.7]{LupiniBoundaryMeasures2026}}
 For $\mathbb{F}=\mathbb{R}$ and for $\mathbb{F}=\mathbb{C}$ there are a compact Hausdorff space
 $K$ and a closed simplicial subspace $H$ of $C(K,\mathbb{F})$ with $A_c(H)=H$ that contains no
 constant function except $0$ such that $\tilde Df$ is a Borel function for every bounded Baire
 function $f$ on $K$, but $D1$ is not a Borel function. For every bounded Baire function $f$ the
-function $Df$ is $H$-affine, and in particular it is universally measurable
-\cite[Theorem~1.7]{LupiniBoundaryMeasures2026}.
+function $Df$ is $H$-affine, and in particular it is universally measurable.
 \end{theorem}
 
 \begin{proof}
@@ -1007,14 +995,52 @@ Sc(y)=\int_{S_{\mathbb{F}}}\bar\alpha\,c(\alpha y)\,d\sigma(\alpha)\qquad(y\in X
 where $\sigma$ is the rotation invariant probability measure on $S_{\mathbb{F}}$. This is the
 odd part of $c$ for real scalars, and the homogeneous part for complex ones. All maximal
 probability measures $\nu$ on $X$ with a given barycentre $y$ have the same integral $\nu(Sc)$
-for every $c$ \cite[Fact~1.1 and the proof of Fact~1.3]{Spurny2026}. This integral, as a
-function of $y$, was studied by Spurn\'{y} and by Ond\v{r}ej and Spurn\'{y}. It is always a
-Borel function; see \cite[Fact~1.3(a) and, for separable $E$, Theorem~2.1]{Spurny2026} and
-\cite[Lemma~2.9(a)]{OndrejSpurny2026}. The function $f$ in
+for every $c$. This integral, as a function of $y$, is always a Borel function. The function $f$ in
 Corollary~\ref{cor:nonmeasurable-dilations} is not of the form $(Sc)\circ\varphi$, since it
-takes the values $1$ and $0$ at two points with opposite evaluations. Kalenda and Spurn\'{y}
-consider dilations for spaces of functions with values in a Banach space, under the assumption
-that an associated space of scalar functions contains the constants
-\cite[Section~8]{KalendaSpurny2026}. For a Banach space $Y$, the positive measures on
-$K\times B_{Y^*}$ that represent functionals on the space of the continuous functions $K\to Y$
-are studied in \cite{KalendaSpurny2025Transference}.
+takes the values $1$ and $0$ at two points with opposite evaluations.
+
+\history
+
+For real function spaces that contain the constants, simpliciality and the dilation of functions are
+part of classical Choquet theory; see \cite[Theorem~6.8]{LukesMalyNetukaSpurny2010}. For spaces without
+constants the notions of this section were introduced by Kalenda and Spurn\'{y}, in a paper published in
+2025. The dilations occur there in connection with the abstract Dirichlet problem
+\cite[Section~7]{KalendaSpurny2025}. Kalenda and Spurn\'{y} settled the case of spaces with constants
+\cite[Fact~7.3(a) and~(d)]{KalendaSpurny2025}, noted that the dilation of a bounded Borel function need not
+be universally measurable \cite[Fact~7.3(b)]{KalendaSpurny2025}, and proved that the dilations of continuous
+functions are Borel functions if $K$ is metrizable and if $\theta$ is injective. In these two cases they also
+obtained Proposition~\ref{prop:dilation-measures}, and for injective $\theta$ the conclusions of
+Theorem~\ref{thm:regular-dilations}. They asked for a common generalisation
+\cite[Theorems~7.6 and~7.8 and Section~8]{KalendaSpurny2025}. They remarked, too, that simpliciality is not a
+property of the Banach space $H$ alone \cite[Section~8]{KalendaSpurny2025}.
+
+Under the Continuum Hypothesis Kalenda and Spurn\'{y} found a complex space for which $D1$ is not a Borel
+function \cite[Example~7.9]{KalendaSpurny2025}; it is $H_g$ for $L=\Gamma=S_{\mathbb{C}}$ and a certain
+function $g$. They asked whether for continuous $f$ the function $\tilde Df$ is a Borel function, and whether
+for real scalars $Df$ is a Borel function and $H$-affine \cite[Question~7.10]{KalendaSpurny2025}.
+Corollary~\ref{cor:nonmeasurable-dilations} answers these questions in the negative. It is due to Lupini, as are
+Theorems~\ref{thm:dilation-measurability}, \ref{thm:signed-to-total}, \ref{thm:regular-dilations},
+\ref{thm:porcupine-dilations} and~\ref{thm:total-not-signed}. They are from a preprint of 2026 that has not
+been refereed \cite{LupiniBoundaryMeasures2026}. Some of them are more general here; the preprint
+states Theorem~\ref{thm:porcupine-dilations} for $L=[0,1]$ and $\Gamma=\{1,-1\}$.
+
+Several tools are older. The formula in Lemma~\ref{lem:unique-maximal}(1) is attributed by Kraus to
+K\"ohn and Ba\v{c}\'ak \cite[Theorem~1.1]{Kraus2011}. Lemma~\ref{lem:borel-fibres}(2), for a function
+that is constant on the fibres, follows from a theorem of Holick\'{y} and Spurn\'{y} on perfect images
+\cite{HolickySpurny2003}. For the extension of functions from Lindel\"of sets see also the work of Kalenda and
+Spurn\'{y} on functions of the first Baire class \cite{KalendaSpurny2005}. Porcupines with constants had been
+used before. Kraus showed with one that the set of the points with a unique boundary measure need not be
+universally measurable \cite[Example~4.1 and Remark~4.2(a)]{Kraus2011}. Rondo\v{s} and Spurn\'{y}
+constructed a bounded continuous function on the extreme points of a simplex that has no affine Borel
+extension \cite[Example~4.1]{RondosSpurny2021}. The continuous functions and several classes of
+measurable functions on porcupines with $\Gamma=\{1\}$ were described by Kalenda, Rondo\v{s} and Spurn\'{y}
+\cite[Proposition~14.1]{KalendaRondosSpurny2025}.
+
+The dilation of functions on the dual ball of a predual of $L_1(m)$, at the end of the section, was
+studied by Spurn\'{y} \cite[Fact~1.1 and the proof of Fact~1.3]{Spurny2026}. It is a Borel function by
+\cite[Fact~1.3(a) and, for separable $E$, Theorem~2.1]{Spurny2026} and by a preprint of Ond\v{r}ej and
+Spurn\'{y} \cite[Lemma~2.9(a)]{OndrejSpurny2026}. Kalenda and Spurn\'{y} also considered dilations for
+spaces of functions with values in a Banach space, under the assumption that an associated space of
+scalar functions contains the constants \cite[Section~8]{KalendaSpurny2026}, and the positive measures on
+$K\times B_{Y^*}$ that represent functionals on the space of the continuous functions from $K$ to a Banach
+space $Y$ \cite{KalendaSpurny2025Transference}.

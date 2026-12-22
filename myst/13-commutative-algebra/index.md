@@ -13,12 +13,20 @@ Its entries are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
 the [tree of ModernMath](https://modernmath.com/msc/13-XX/) shows the area
 with its sub-areas and subjects. The folders and files of Mathlib on these
-subjects are listed below.
+subjects are listed at the foot of the page.
+
+```{toctree}
+:maxdepth: 1
+:glob:
+
+[0-9]*
+```
+
+% formalisation-note
 
 % begin mathlib (msc/tools/mathlib.py)
-## Mathlib in this area
 
-Mathlib, the community library of formalised mathematics for the Lean theorem prover, treats the subjects of this area in the folders and files below, at the commit to which the formal links of ModernMath are pinned ([`9a422c5`](https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52)). Each is listed under the most specific class of MSC2020 that it fits, and links to its source; each class links to its page in the tree of ModernMath. Folder links provide navigation to material whose contents may span several MSC classes; they do not assign every contained file to one class. More specific descendant links and links from different classes may also be listed.
+**Mathlib in this area.** Mathlib, the community library of formalised mathematics for the Lean theorem prover, treats the subjects of this area in the folders and files below, at the commit to which the formal links of ModernMath are pinned ([`9a422c5`](https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52)). Each is listed under the most specific class of MSC2020 that it fits, and links to its source; each class links to its page in the tree of ModernMath. Folder links provide navigation to material whose contents may span several MSC classes; they do not assign every contained file to one class. More specific descendant links and links from different classes may also be listed.
 
 * [**13-XX**](https://modernmath.com/msc/13-XX/) Commutative algebra: [`Mathlib/RingTheory`](https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/RingTheory)
 * [**13Axx**](https://modernmath.com/msc/13Axx/) General commutative ring theory
@@ -74,10 +82,3 @@ Mathlib, the community library of formalised mathematics for the Lean theorem pr
   * [**13P10**](https://modernmath.com/msc/13P10/) Gröbner bases; other bases for ideals and modules (e.g., Janet and border bases): [`Mathlib/RingTheory/MvPolynomial/Groebner.lean`](https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/RingTheory/MvPolynomial/Groebner.lean), [`Mathlib/RingTheory/MvPolynomial/MonomialOrder.lean`](https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/RingTheory/MvPolynomial/MonomialOrder.lean), [`Mathlib/RingTheory/MvPolynomial/MonomialOrder`](https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/RingTheory/MvPolynomial/MonomialOrder), [`Mathlib/Data/Finsupp/MonomialOrder.lean`](https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Data/Finsupp/MonomialOrder.lean), [`Mathlib/Data/Finsupp/MonomialOrder`](https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/Data/Finsupp/MonomialOrder)
   * [**13P15**](https://modernmath.com/msc/13P15/) Solving polynomial systems; resultants: [`Mathlib/RingTheory/Polynomial/Resultant`](https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/RingTheory/Polynomial/Resultant)
 % end mathlib
-
-```{toctree}
-:maxdepth: 1
-:glob:
-
-[0-9]*
-```

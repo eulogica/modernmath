@@ -5,18 +5,17 @@ dimension $w_A(t)$ of the irreducible representation with kernel $t$, and the
 weighted space $(\operatorname{Prim}(A),w_A)$ does not determine $A$: over one weighted
 space there may be continuum many algebras, and even when the weight is constant the
 algebras form the cohomology set $\check H^1(X,\mathcal{PU}(n))$ of
-Theorem~\ref{thm:matrix-bundles-cech}. The results of this section, from a preprint
-of LogicArtificialis posted on Zenodo \cite{LupiniRecursive2026}, classify the
+Theorem~\ref{thm:matrix-bundles-cech}. This section classifies the
 separable preliminary algebras with a prescribed weighted spectrum exactly, up to
 $*$-isomorphisms compatible with the identification of the spectrum. The weighted
 spectrum has a countable filtration by homogeneous layers; an algebra is rebuilt
 layer by layer from matrix bundles and Busby invariants, subject to a test that
 fixes the topology, and local algebras glue to a global one exactly when their Busby
-invariants are orthogonal in the corona of each overlap. The preprint has not
-been refereed; its results are proved below by its arguments.
+invariants are orthogonal in the corona of each overlap.
 
 \begin{definition}[Markings and the canonical filtration]\label{def:la-rcl-filtration}
 \uses{def:la-spr-weighted-space, thm:prim-ideals-quotients}
+\source{\cite[Section~2.2]{LupiniRecursive2026}}
 Let $(X,w)$ be a preliminary weighted space (Definition~\ref{def:la-spr-weighted-space}),
 so that $w$ takes values in $\{1,2,\ldots\}$. A \emph{marking} of a separable preliminary
 algebra $A$ over $(X,w)$ is a homeomorphism $\operatorname{Prim}(A)\cong X$ carrying
@@ -30,7 +29,7 @@ S_\alpha=\bigsqcup_{n\geq1}S_{\alpha,n},\qquad U_{\alpha+1}=U_\alpha\cup S_\alph
 U_\lambda=\bigcup_{\alpha<\lambda}U_\alpha\ (\lambda\text{ limit}),
 \]
 where $S_{\alpha,n}$ is the largest relatively open subset of $Y_\alpha$ on which
-$w=n$ \cite[Section~2.2]{LupiniRecursive2026}.
+$w=n$.
 \end{definition}
 
 \subsection{Preliminary algebras, weighted spectra, and voltage}
@@ -67,18 +66,17 @@ A_C=A/A(X\setminus C).
 \]
 If $Y=O\setminus V$, where $V\subset O$ are open, write
 $A(Y)=A(O)/A(V)$. This is the standard ideal/subquotient
-formalism for algebras over spaces \cite[Lemma~2.15]{MeyerNest2009}.
+formalism for algebras over spaces.
 
 \subsubsection{Preliminary spaces and their filtration}\label{sec:rcl-preliminary-spaces-and-their-filtration}
 
 A \emph{Fell space} is a second-countable, locally compact, sober
 space: each point has a basis of compact (not necessarily closed)
-neighbourhoods. As in \cite[Definition~3.4]{CodenottiLupiniMilizia2026}, we use a single weight.
+neighbourhoods. We use a single weight.
 We write $\mathbb N=\{0,1,2,\ldots\}$; matrix sizes are positive integers.
 Sobriety is the point-set hypothesis that will supply the
 Baire argument below: for a second-countable locally compact
-$T_0$-space it is equivalent to every closed subspace being Baire
-\cite[Proposition~1.8 and Corollary~1.9]{Hofmann1980}.
+$T_0$-space it is equivalent to every closed subspace being Baire.
 A sequence in a Fell space is \emph{Fell-convergent} if it converges
 to every one of its cluster points. Here a cluster point is a point
 whose every neighbourhood contains terms with arbitrarily large indices;
@@ -90,7 +88,7 @@ sequence $(x_k)$ with limit set $L$,
  \sum_{y\in L}w(y)\leq\liminf_k w(x_k).
 \end{equation}
 A \emph{preliminary space} is a Fell space with a weight
-satisfying $0<w(x)<\infty$ for every $x$. This is the standing terminology of \cite[Definition~3.4]{CodenottiLupiniMilizia2026}. Finiteness and positivity of $w$
+satisfying $0<w(x)<\infty$ for every $x$. Finiteness and positivity of $w$
 are part of the definition. The pair $(X,w)$ is \emph{realisable} if
 there exist a separable preliminary C*-algebra $A$ and a homeomorphism
 $\operatorname{Prim}(A)\cong X$ identifying $w_A(P)=\dim(\pi_P)$ with $w$; equivalently,
@@ -99,10 +97,10 @@ Realisability is not assumed. It is independent of whether a proposed
 descent cocycle over $(X,w)$ is effective: Example~\ref{ex:rcl-descent-failure}
 has a realisable base and a nonrealisable cocycle.
 
-We record the elementary consequences needed later so that no
-result about preliminary spaces is being imported from another manuscript.
+We record the elementary consequences needed later.
 
-\begin{lemma}[Basic facts about weights {\cite[Lemma~2.1]{LupiniRecursive2026}}]\label{lem:rcl-weight-basic}
+\begin{lemma}[Basic facts about weights]\label{lem:rcl-weight-basic}
+\origin{\cite[Lemma~2.1]{LupiniRecursive2026}}
 Let $(X,w)$ be a preliminary space.
 \begin{enumerate}
 \item Every sequence in $X$ has a Fell-convergent subsequence.
@@ -115,12 +113,13 @@ closed subspaces.
 \end{lemma}
 
 \begin{proof}
-The Fell hyperspace is compact Hausdorff by
-\cite[Theorem~1, p.~473]{Fell1962}, and second countable by
-its Remark~\textup{(III)}, p.~474. The closure of the singleton closures
+\source{\cite[Theorem~1, p.~473]{Fell1962};
+  \cite[Remark~(III), p.~474, and Lemma~2, pp.~474--475]{Fell1962}}
+The Fell hyperspace is compact Hausdorff and second countable.
+The closure of the singleton closures
 is therefore compact metrizable by the Urysohn metrization theorem.
-Lemma~2 of that paper, pp.~474--475, identifies convergence of singleton
-closures with Fell convergence, so a convergent subsequence in this
+Convergence of singleton
+closures in it is the same as Fell convergence, so a convergent subsequence in this
 compactification proves (i).
 
 For (ii), suppose that $x$ lies in the closure of $\{w\leq n\}$.
@@ -146,17 +145,20 @@ The weight inequality and positivity give
 $\sum_{y\in\overline{\{x\}}}w(y)\leq w(x)$, so this closure contains
 no point other than $x$.
 
-\begin{proposition}[Spectra are preliminary spaces {\cite[Proposition~2.2]{LupiniRecursive2026}}]\label{prop:rcl-spectrum-preliminary}
+\begin{proposition}[Spectra are preliminary spaces]\label{prop:rcl-spectrum-preliminary}
+\origin{\cite[Proposition~2.2]{LupiniRecursive2026}}
 If $A$ is a separable preliminary C*-algebra, then
 $(\operatorname{Prim}(A),w_A)$ is a preliminary space.
 \end{proposition}
 
 \begin{proof}
+\source{\cite[Proposition~II.6.5.6 and Corollary~II.6.5.7]{Blackadar2006};
+  \cite[Corollary~1.10]{Hofmann1980}; \cite[Proposition~II.6.5.6]{Blackadar2006}}
 The primitive spectrum of a separable C*-algebra is second countable
-and locally compact \cite[Proposition~II.6.5.6 and Corollary~II.6.5.7]{Blackadar2006}. It is
+and locally compact. It is
 sober: closed prime ideals of a separable C*-algebra
 are primitive, so irreducible closed subsets have unique generic
-points \cite[Corollary~1.10]{Hofmann1980}. The preliminary condition makes $w_A$
+points. The preliminary condition makes $w_A$
 finite and positive. Here is a direct proof of the required dimension
 inequality. If the lower limit of the dimensions along a sequence is
 infinite, there is nothing to prove. Otherwise, pass to a subsequence
@@ -165,8 +167,7 @@ representations as maps $\rho_j:A\to M_d$. Separability and
 finite-dimensional compactness give a further point-norm convergent
 subsequence with limit a possibly degenerate homomorphism
 $\rho:A\to M_d$. For every limit point $P$ of the original
-Fell-convergent sequence, lower semicontinuity of quotient norms
-\cite[Proposition~II.6.5.6]{Blackadar2006} gives
+Fell-convergent sequence, lower semicontinuity of quotient norms gives
 $\|a+P\|\leq\liminf_j\|\rho_j(a)\|=\|\rho(a)\|$.
 Thus $\ker\rho\subseteq P$. The distinct such $P$'s correspond
 to distinct simple summands of the finite-dimensional image of
@@ -183,7 +184,8 @@ U_{\alpha+1}=U_\alpha\cup S_\alpha,\qquad
 U_\lambda=\bigcup_{\alpha<\lambda}U_\alpha.
 \end{equation}
 
-\begin{proposition}[Countable canonical homogeneous filtration {\cite[Proposition~2.3]{LupiniRecursive2026}}]\label{prop:rcl-canonical-filtration}
+\begin{proposition}[Countable canonical homogeneous filtration]\label{prop:rcl-canonical-filtration}
+\origin{\cite[Proposition~2.3]{LupiniRecursive2026}}
 For every preliminary space $(X,w)$, the recursion
 \eqref{eq:rcl-canonical-filtration} terminates at a countable ordinal
 $\sigma$, with $U_\sigma=X$. Each $S_{\alpha,n}$ is locally
@@ -192,9 +194,9 @@ compact Hausdorff and clopen in $S_\alpha$.
 
 \begin{proof}
 \uses{lem:rcl-weight-basic}
+\source{\cite[Theorem~F (Isbell), p.~267]{Hofmann1980}}
 Inductively, $U_\alpha$ is open and $Y_\alpha$ is closed. Hence
-$Y_\alpha$ is a Fell space and, by sobriety, is Baire
-\cite[Theorem~F (Isbell), p.~267]{Hofmann1980}. By
+$Y_\alpha$ is a Fell space and, by sobriety, is Baire. By
 Lemma~\ref{lem:rcl-weight-basic}, the sets
 \[
  F_n=\{y\in Y_\alpha:w(y)\leq n\}
@@ -225,14 +227,17 @@ contradiction. Hence $S_{\alpha,n}$ is locally compact Hausdorff. The pieces are
 disjoint, so each is clopen in their union $S_\alpha$.
 \end{proof}
 
-\begin{proposition}[LogicArtificialis {\cite[Proposition~2.2, Proposition~2.3, Proposition~10.1]{LupiniRecursive2026}}]\label{prop:la-rcl-filtration}
+\begin{proposition}\label{prop:la-rcl-filtration}
 \uses{def:la-rcl-filtration, def:la-spr-ranks, thm:fell-homogeneous}
+\origin{\cite[Proposition~2.2, Proposition~2.3, Proposition~10.1]{LupiniRecursive2026}}
+\source{\cite[Proposition~2.2]{LupiniRecursive2026}; \cite[Proposition~2.3]{LupiniRecursive2026};
+  \cite[Proposition~10.1]{LupiniRecursive2026}}
 \begin{enumerate}
 \item If $A$ is a separable preliminary algebra, then $(\operatorname{Prim}(A),w_A)$ is a
-  preliminary weighted space \cite[Proposition~2.2]{LupiniRecursive2026}.
+  preliminary weighted space.
 \item For every preliminary weighted space the canonical filtration reaches $X$ at a
   countable ordinal $\sigma$, and every $S_{\alpha,n}$ is locally compact Hausdorff and
-  clopen in $S_\alpha$ \cite[Proposition~2.3]{LupiniRecursive2026}. For a marked
+  clopen in $S_\alpha$. For a marked
   algebra $A$, the subquotient $A(S_{\alpha,n})$ is $n$-homogeneous, hence the algebra
   of sections of a matrix bundle over $S_{\alpha,n}$.
 \item The Pedersen length and rank of $A$ are read off the filtration:
@@ -241,8 +246,7 @@ disjoint, so each is clopen in their union $S_\alpha$.
   \operatorname{rk}_P(A)=\sup\{\omega\alpha+w(x):x\in S_\alpha\},
   \]
   and an $n$-subhomogeneous $A\neq0$ has $\ell_P(A)\leq n$ and
-  $\operatorname{rk}_F(A)\leq\operatorname{rk}_P(A)\leq\omega(n-1)+1$
-  \cite[Proposition~10.1]{LupiniRecursive2026}.
+  $\operatorname{rk}_F(A)\leq\operatorname{rk}_P(A)\leq\omega(n-1)+1$.
 \end{enumerate}
 \end{proposition}
 
@@ -265,19 +269,20 @@ sets in a second countable space is countable. The weight inequality allows at m
 one limit for a Fell-convergent sequence inside a set of constant weight, which makes
 $S_{\alpha,n}$ Hausdorff.
 
-\begin{example}[Unbounded rank remains in scope {\cite[Example~2.4]{LupiniRecursive2026}}]\label{ex:rcl-unbounded}
+\begin{example}[Unbounded rank remains in scope]\label{ex:rcl-unbounded}
 \uses{thm:rcl-recursive}
+\origin{\cite[Example~2.4]{LupiniRecursive2026}}
+\source{\cite[Definition~1.1]{Phillips2007}; \cite[Definition~6.1]{Niemiec2013}}
 Let $B=\bigoplus_{n\geq1}C_0(\mathbb R,M_n)$. Then
 $\operatorname{Prim}(B)=\bigsqcup_{n\geq1}\mathbb R$ with weight $n$ on the $n$th
 copy. This is a preliminary space of unbounded weight. Each
 copy is clopen, so the canonical filtration is a single successor
 stage whose homogeneous pieces are those lines, and every Busby map
 is zero. The algebra lies outside the uniformly bounded
-recursive-subhomogeneous class of \cite[Definition~1.1]{Phillips2007}, but it is a
-shrinking algebra in the sense of \cite[Definition~6.1]{Niemiec2013}:
+class of Definition~\ref{def:rsh-algebra}, but it is a
+\emph{shrinking algebra}:
 for each $b=(b_n)\in B$, $\|b_n\|\to0$, so evaluations with
-dimensions tending to infinity vanish in norm on $b$. It is
-therefore already covered by that preprint's Theorem~6.5.
+dimensions tending to infinity vanish in norm on $b$.
 Theorem~\ref{thm:rcl-recursive} applies with no attaching data.
 
 A second preliminary example of unbounded rank, also covered by
@@ -290,34 +295,30 @@ attaching map is the unital Busby homomorphism $\mathbb C\to Q(I)$ sending $1$ t
  a nontrivial attaching map; both are preliminary of unbounded rank.
 \end{example}
 
-The closest earlier projection-sequence calculation is Busby's
-classification of extensions
-$0\to c_0(\mathbb N,M_2)\to A\to\mathbb C\to0$
-\cite[Section~7, especially Lemmas~7.1 and~7.3, pp.~95--98]{Busby1968}.
-Spectral cutting lifts the corona projection, and coordinate unitaries
-reduce its entries to their ranks. Busby's seven weak-equivalence
-classes allow permutations of the isolated points and varying primitive
-topologies. With the points fixed and the projection ranks in
+For the extensions
+$0\to c_0(\mathbb N,M_2)\to A\to\mathbb C\to0$,
+spectral cutting lifts the corona projection, and coordinate unitaries
+reduce its entries to their ranks. Up to permutations of the isolated points, and with varying
+primitive topologies, there are seven classes of such extensions. With the points fixed and the projection ranks in
 $\{1,2\}$, the same mechanism already gives continuum many marked
 classes on a fixed convergent weighted spectrum. The proposition below
 is a growing-size marked variant, with distinct weights forcing the
 marking and with additional ordered $K$-theory and ordinal-rank
-computations. Delaroche gives a further rank-sequence classification
+computations. There is a further classification by sequences of ranks
 for extensions of $c_0(\mathbb N,K(H))$ by $\mathbb C$, with $H$
 infinite-dimensional: the positive integer sequences are divided by
-eventual equality after permutation
-\cite[VIII.7, pp.~135--136]{Delaroche1972}. Her fibres in that
+eventual equality after permutation. The fibres in that
 example are outside the preliminary class.
 
-A related fixed-size construction appears in
-\cite[Remark~6.8, p.~33]{AraMathieu2010}, attributed there to
-Douglas Somerset: sequences in $M_2$ converging to a scalar
-multiple of $e_{11}$. That example concerns the distinction
+A related construction with fibres of one size is given by the
+sequences in $M_2$ converging to a scalar
+multiple of $e_{11}$, which show the distinction
 between multiplier-sheaf stalks and primitive quotients. Here the
 matrix sizes grow, and the following proposition computes the
 marked extension classes through their projection ranks.
 
-\begin{proposition}[An explicitly computable unbounded moduli set {\cite[Proposition~2.5]{LupiniRecursive2026}}]\label{prop:rcl-convergent-moduli}
+\begin{proposition}[An explicitly computable unbounded moduli set]\label{prop:rcl-convergent-moduli}
+\origin{\cite[Proposition~2.5]{LupiniRecursive2026}}
 Let
 \[
  X_\infty=\mathbb N_{\geq1}\cup\{\infty\}
@@ -375,8 +376,9 @@ $r_n\in\{1,2\}$ for $n\geq2$ give continuum many eventual-equivalence
 classes.
 \end{proof}
 
-\begin{proposition}[Structure and ordered $K$-theory of the convergent family {\cite[Proposition~2.6]{LupiniRecursive2026}}]\label{prop:rcl-convergent-structure}
+\begin{proposition}[Structure and ordered $K$-theory of the convergent family]\label{prop:rcl-convergent-structure}
 \uses{prop:rcl-convergent-moduli}
+\origin{\cite[Proposition~2.6]{LupiniRecursive2026}}
 Choose projections $p_n\in M_n$ of ranks $1\leq r_n\leq n$, and
 put $p=(p_n)$ and $I=\bigoplus_nM_n$. The algebra corresponding to
 $(r_n)$ in Proposition~\ref{prop:rcl-convergent-moduli} is
@@ -402,6 +404,8 @@ scaled $K_0$-data.
 \end{proposition}
 
 \begin{proof}
+\uses{ex:rcl-unbounded}
+\source{\cite[Definition~6.1]{Niemiec2013}}
 The Busby pullback embeds faithfully into $M(I)=\prod_nM_n$, with
 the displayed image. Let $p^{>m}$ be $p$ with its first $m$
 coordinates zero. The finite-dimensional subalgebras
@@ -422,16 +426,15 @@ $M(I)$. Its image in the quotient is $p+I$, so a unit exists
 exactly when $1-p\in I$. A sequence of projections is in $I$
 exactly when it is eventually zero. This proves the unital criterion.
 Finally the irreducible evaluations at $n$ have dimension $n$
-and take $p$ to an element of norm one. They violate the shrinking
-condition of \cite[Definition~6.1]{Niemiec2013}.
+and take $p$ to an element of norm one. Hence $A_r$ is not a shrinking
+algebra (Example~\ref{ex:rcl-unbounded}).
 \end{proof}
 
 \begin{remark}\label{rem:rcl-preliminary-spaces-and-their-filtration}
-This is a concrete AF calculation within classical classification
-theory, not a counterexample to $K$-theoretic AF classification.
-Elliott's dimension-range theorem, together with its ordered-group
-formulation, applies to these algebras
-\cite[Sections~2--3 and Theorems~4.3, 5.1, and~5.5]{Elliott1976}.
+\source{\cite[Sections~2--3 and Theorems~4.3, 5.1, and~5.5]{Elliott1976}}
+This is a concrete AF calculation, not a counterexample to the
+$K$-theoretic classification of AF algebras.
+Theorem~\ref{thm:elliott-af} applies to these algebras.
 For this particular weighted space every weight-preserving
 homeomorphism is the identity: the nonisolated point is fixed and
 each isolated point has its own weight. Hence its marked and unmarked
@@ -441,6 +444,10 @@ classification sets coincide.
 \begin{remark}[Automatic hypotheses and comparison with the Moore
 stratification]\label{rem:rcl-automatic-hypotheses}
 \uses{prop:rcl-spectrum-preliminary, prop:rcl-canonical-filtration, lem:rcl-closure}
+\source{\cite[Section~3.1]{CodenottiLupiniMilizia2026};
+  \cite[Definition~2.1]{LupiniPreliminary2026};
+  \cite[Definition~3.4]{CodenottiLupiniMilizia2026};
+  \cite[Sections~3.1--3.3]{CodenottiLupiniMilizia2026}}
 Let $A$ be a separable preliminary C*-algebra and give
 $X=\operatorname{Prim}(A)$ its Pedersen weight $w_A(P)=\dim(\pi_P)$.
 Proposition~\ref{prop:rcl-spectrum-preliminary} shows that all the standing
@@ -450,16 +457,14 @@ and it satisfies the Fell-limit inequality. Proposition~\ref{prop:rcl-canonical-
 then proves countable termination; this is a consequence of those
 hypotheses, not an additional assumption on $A$ or on its spectrum.
 
-This is exactly the canonical stratification of the weighted spectrum
-used in \cite[Section~3.1]{CodenottiLupiniMilizia2026}. Weights with this inequality also appear in \cite[Definition~2.1]{LupiniPreliminary2026};
-the single-weight preliminary space is \cite[Definition~3.4]{CodenottiLupiniMilizia2026}. The needed lemmas are proved here,
-so these citations record provenance rather than a logical dependence. In the notation used there,
+This is exactly the canonical stratification of the weighted spectrum by the
+derived sets of Definition~\ref{def:la-spr-weighted-space}. In the notation used there,
 \[
  Y_\alpha=\partial_\alpha X,\qquad S_\alpha=\sigma_\alpha X.
 \]
 The rank conventions are stated precisely in
-Subsection~\ref{sec:rcl-rank-definitions}; they agree with
-\cite[Sections~3.1--3.3]{CodenottiLupiniMilizia2026}. In particular, the point
+Subsection~\ref{sec:rcl-rank-definitions}; they agree with those of
+Section~\ref{sec:ranks-moore-groups}. In particular, the point
 order is the unique $\alpha$ with $x\in S_\alpha$, and the
 Pedersen length is the termination ordinal. Fell rank additionally
 uses positive local sections and is not determined by the dimension
@@ -496,9 +501,8 @@ a Morita-equivalence invariant.
 \label{sec:rcl-rank-definitions}
 
 We fix the rank conventions explicitly below. The Pedersen rank is
-the rank of the \emph{dimension weight}, as in
-\cite[Sections~3.1 and~3.2]{CodenottiLupiniMilizia2026} and \cite[Definition~4.1]{LupiniPreliminary2026}, not the supremum of the ranks of all element weights. Fell rank uses the minimum over positive
-local sections, as in \cite[Section~3.3]{CodenottiLupiniMilizia2026}.
+the rank of the \emph{dimension weight}, not the supremum of the ranks of all element
+weights. Fell rank uses the minimum over positive local sections.
 
 The definitions and all rank arguments used here are given in this
 subsection.
@@ -543,11 +547,10 @@ has finite rank. Thus $B_{V,a}$ is preliminary and
 Proposition~\ref{prop:rcl-spectrum-preliminary} makes $(V,w_a|_V)$
 a preliminary space. In particular its derivative terminates by
 Proposition~\ref{prop:rcl-canonical-filtration}. This verifies the
-hypothesis required in the rank definition below. The standard
-hereditary correspondence is also recalled in
-\cite[Section~II.7.6, especially II.7.6.14]{Blackadar2006}.
+hypothesis required in the rank definition below.
 
-\begin{definition}[Rank conventions {\cite[Definition~2.9]{LupiniRecursive2026}}]\label{def:rcl-imported-ranks}
+\begin{definition}[Rank conventions]\label{def:rcl-imported-ranks}
+\origin{\cite[Definition~2.9]{LupiniRecursive2026}}
 Let $A$ be separable and preliminary, with $X=\operatorname{Prim}(A)$ and
 $w_A(x)=\dim\pi_x$. Its \emph{Pedersen length} and
 \emph{Pedersen rank} are
@@ -572,7 +575,7 @@ For the zero algebra all three invariants above are zero.
 The minimum at each point is essential: Fell rank is not the
 supremum over all positive local sections. For points admitting a
 positive local section, the facts used below
-have the following direct proofs; compare the treatments in \cite[Lemmas~3.7, 3.9, 3.17, and~3.18, Corollary~3.21, and Proposition~5.1]{CodenottiLupiniMilizia2026}.
+have the following direct proofs.
 
 Restriction to an open set commutes with every weighted derivative:
 $\partial_\alpha(V,v|_V)=V\cap\partial_\alpha(Z,v)$. This follows
@@ -642,16 +645,16 @@ below proves that Fell rank can vary even with $(X,w_A)$ fixed.
 
 A \emph{voltage} records the two variances of the multiplier assignment
 $M(\cdot)$: contravariant on essential-ideal embeddings and covariant
-on nondegenerate homomorphisms. The axioms below, due to
-Di~Liberti--Lupini~\cite[Definitions~2.1 and~2.3]{DiLibertiLupini2026}, package the two functorialities used throughout the
-localisation and descent constructions.
+on nondegenerate homomorphisms. The axioms below package the two functorialities used
+throughout the localisation and descent constructions.
 A \emph{refinement} of a category is a wide subcategory containing
 every isomorphism. A \emph{polarity} is a category $\mathcal C$
 with two refinements $\mathcal C_+$ and $\mathcal C_-$, whose
 arrows are called positive and negative. Write
 $\underline{\mathcal C}$ for the underlying category.
 
-\begin{definition}[Voltage {\cite[Definition~2.11]{LupiniRecursive2026}}]\label{def:rcl-voltage}
+\begin{definition}[Voltage]\label{def:rcl-voltage}
+\origin{\cite[Definition~2.11]{LupiniRecursive2026}}
 A voltage on a polarity $\mathcal C$ consists of an object
 assignment $x\mapsto Ex$, functors
 \[
@@ -673,13 +676,14 @@ The first two identities encode two extension operations of opposite
 variance. The last two make the common object assignment idempotent
 and well pointed. The maps $\eta_x$ are not required to be negative.
 
-\begin{proposition}[The multiplier voltage {\cite[Proposition~2.12]{LupiniRecursive2026}}]\label{prop:rcl-multiplier-voltage}
+\begin{proposition}[The multiplier voltage]\label{prop:rcl-multiplier-voltage}
 \uses{def:rcl-voltage}
+\origin{\cite[Proposition~2.12]{LupiniRecursive2026}}
+\source{see also \cite[Section~7.2, Proposition~7.1, and Theorem~3.14(1)]{DiLibertiLupini2026}}
 Let $\mathcal C$ be the category whose objects are C*-algebras and
 whose arrows are *-homomorphisms. Declare essential-ideal embeddings
 positive and nondegenerate homomorphisms negative. These two
-refinements define a polarity; compare
-\cite[Section~7.2, Proposition~7.1, and Theorem~3.14(1)]{DiLibertiLupini2026}.
+refinements define a polarity.
 The assignments
 \[
  E(A)=M(A),\qquad \eta_A:A\longrightarrow M(A),
@@ -689,6 +693,9 @@ canonical multiplier extension on negative arrows, form a voltage.
 \end{proposition}
 
 \begin{proof}
+\source{\cite[Theorem~II.7.3.9]{Blackadar2006};
+  \cite[Proposition~2.1, pp.~15--16]{Lance1995};
+  \cite[Proposition~2.5, pp.~18--19]{Lance1995}}
 Both classes contain the isomorphisms and are closed under composition.
 For the positive class, if $I\triangleleft J\triangleleft A$ and both
 inclusions are essential, an approximate identity for $J$ shows that
@@ -710,11 +717,8 @@ $g:A\to B$ is nondegenerate, it has a unique unital extension
  M_-(g):M(A)\longrightarrow M(B),
  \qquad M_-(g)\eta_A=\eta_Bg,
 \]
-and uniqueness again proves covariant functoriality
-\cite[Theorem~II.7.3.9]{Blackadar2006}, applied to the Hilbert module
-$B_B$ and $A\triangleleft M(A)$. This is also the specialisation
-of \cite[Proposition~2.1, pp.~15--16]{Lance1995} to that module and ideal;
-\cite[Proposition~2.5, pp.~18--19]{Lance1995} gives the characterisation
+and uniqueness again proves covariant functoriality, applied to the Hilbert module
+$B_B$ and $A\triangleleft M(A)$. Nondegeneracy is characterised
 by a unital multiplier extension strictly continuous on the unit ball.
 Finally, $M(A)$ is unital, so $\eta_{M(A)}$ is an isomorphism.
 If $\eta_A:A\to M(A)$ is nondegenerate, then $A$ is unital and
@@ -748,10 +752,9 @@ Its Busby pullback is
 A_\tau=\{(a,b)\in M(I)\oplus B:q_I(a)=\tau(b)\}.
 \end{equation}
 It fits into $0\to I\to A_\tau\to B\to0$.
-Busby's extension correspondence and equivalence theorem identify
-extensions with these pullbacks
-\cite[Proposition~4.2 and Theorem~4.3]{Busby1968}; the relation in
-\eqref{eq:rcl-extension-equivalence} uses its Proposition~5.1. Essentiality of $I$ in the extension
+Extensions are identified with these pullbacks (Theorem~\ref{thm:busby}); the relation in
+\eqref{eq:rcl-extension-equivalence} also allows automorphisms of the ideal and of the quotient.
+Essentiality of $I$ in the extension
 is equivalent to injectivity of $\tau$.
 
 Suppose $\operatorname{Prim}(I)=U$ and $\operatorname{Prim}(B)=F$. As a set,
@@ -764,13 +767,13 @@ I_C=I/I(U\setminus C),\qquad
 The quotient is nondegenerate, so it extends to $M(r_C)$
 and induces $Q(r_C)$.
 
-The following identity is the localised form of Busby's closure theorem
-\cite[Theorem~6.3, p.~94]{Busby1968}. Indeed, apply that theorem to the
+The following identity is the localised form of Theorem~\ref{thm:busby-closure}. Indeed, apply that theorem to the
 quotient extension by $I(U\setminus C)$, whose ideal is $I_C$
 and whose Busby map is $\tau_C$. We include a direct proof to make
 the localised-kernel calculation explicit.
 
-\begin{lemma}[Localised closure {\cite[Lemma~3.1]{LupiniRecursive2026}}]\label{lem:rcl-closure}
+\begin{lemma}[Localised closure]\label{lem:rcl-closure}
+\origin{\cite[Lemma~3.1]{LupiniRecursive2026}}
 Under this set identification,
 \begin{equation}\label{eq:rcl-closure}
 \overline{C}^{\,\operatorname{Prim}(A_\tau)}
@@ -811,7 +814,8 @@ with $U$ open and $F$ closed. Call $\tau$
 \qquad(C\text{ closed in }U).
 \end{equation}
 
-\begin{theorem}[Topology and two-stratum classification {\cite[Theorem~3.2]{LupiniRecursive2026}}]\label{thm:rcl-topology}
+\begin{theorem}[Topology and two-stratum classification]\label{thm:rcl-topology}
+\origin{\cite[Theorem~3.2]{LupiniRecursive2026}}
 The set marking $\operatorname{Prim}(A_\tau)\cong U\sqcup F$ realises $X$
 exactly when $\tau$ is $X$-admissible.
 If $I=\Gamma_0(U,\mathcal E)$ and $B=\Gamma_0(F,\mathcal H)$ are homogeneous
@@ -864,8 +868,10 @@ an isomorphism of the pullbacks. Its ideal and quotient maps
  coordinate, and the quotient determines the other coordinate.
 \end{proof}
 
-\begin{theorem}[LogicArtificialis {\cite[Theorem~3.2, Lemma~3.1]{LupiniRecursive2026}}]\label{thm:la-rcl-topology}
+\begin{theorem}\label{thm:la-rcl-topology}
 \uses{thm:busby, thm:busby-closure, def:la-rcl-filtration}
+\origin{\cite[Theorem~3.2, Lemma~3.1]{LupiniRecursive2026}}
+\source{\cite[Theorem~3.2]{LupiniRecursive2026}}
 Let $X=U\sqcup F$ with $U$ open and $F$ closed, let $I$ and $B$ be separable preliminary
 algebras marked over $U$ and $F$, and let $\tau\colon B\to Q(I)=M(I)/I$ be a
 homomorphism, with extension algebra $A_\tau$ (Theorem~\ref{thm:busby}). For $C$ closed
@@ -879,8 +885,7 @@ where $\overline C$ is the closure in $X$; $\tau$ is then called
 \emph{$X$-admissible}. Two admissible maps $\tau,\tau'$ give marked-isomorphic
 algebras if and only if $Q(\alpha)\tau=\tau'\beta$ for automorphisms $\alpha$ of $I$
 and $\beta$ of $B$ that induce the identity on $U$ and $F$. If $I$ and $B$ are
-homogeneous, every marked algebra with these two strata arises in this way
-\cite[Theorem~3.2]{LupiniRecursive2026}.
+homogeneous, every marked algebra with these two strata arises in this way.
 \end{theorem}
 
 \begin{proof}
@@ -896,10 +901,11 @@ set $U$ and the closed set $F$ is determined by the closures of the closed subse
 $U$, so the displayed condition is equivalent to the identification being a
 homeomorphism. Every irreducible representation of $A_\tau$ either factors through
 $B$ or restricts to an irreducible representation of $I$ on the same space, so the
-weights are those of $I$ and $B$. The isomorphism criterion is Busby's equivalence
+weights are those of $I$ and $B$. The isomorphism criterion is the equivalence
 of extensions with the automorphisms of the two ends allowed.
 
-\begin{corollary}[Automorphisms as a stabiliser {\cite[Corollary~3.3]{LupiniRecursive2026}}]\label{cor:rcl-automorphism-stabilizer}
+\begin{corollary}[Automorphisms as a stabiliser]\label{cor:rcl-automorphism-stabilizer}
+\origin{\cite[Corollary~3.3]{LupiniRecursive2026}}
 For fixed layer algebras $I,B$ and an admissible Busby map
 $\tau:B\to Q(I)$,
 \[
@@ -924,7 +930,9 @@ $\tau=0$, giving $I\oplus B$. In the homogeneous case, a compact
 subset $C\subset U$ has unital $I_C$, hence $Q(I_C)=0$;
 spectral admissibility therefore prevents it from acquiring boundary points.
 
-\begin{example}[The doubled-endpoint family and multiplicity {\cite[Example~3.4]{LupiniRecursive2026}}]\label{ex:rcl-multiplicity}
+\begin{example}[The doubled-endpoint family and multiplicity]\label{ex:rcl-multiplicity}
+\origin{\cite[Example~3.4]{LupiniRecursive2026}}
+\source{\cite[Section~6, p.~147]{Vasilev1966}}
 For positive $p,q$ and $N=p+q$, let
 \[
 P_{p,q}=\operatorname{diag}(1_p,0_q),\qquad
@@ -937,7 +945,7 @@ A_{p,q}=\{f\in C([0,1],M_N):
 \]
 Write $X_N=(0,1]\sqcup\{0_+,0_-\}$ for its weighted spectrum, with doubled
 endpoint topology, interior weight $N$, and endpoint weights $1$.
-The case $p=q=1$ is Vasil'ev's first example \cite[Section~6, p.~147]{Vasilev1966}. The layer bundles are trivial.
+The layer bundles are trivial.
 We will reuse the canonical cover and
 chart ideals
 \begin{align*}
@@ -1010,7 +1018,8 @@ but the class of $f|_{(0,1)}$ in $Q(J)$ is the unit.
 Consequently multiplier restriction does not descend to a map on
 the entire corona for an arbitrary open ideal.
 
-\begin{lemma}[Supported corona restriction {\cite[Lemma~4.1]{LupiniRecursive2026}}]\label{lem:rcl-supported}
+\begin{lemma}[Supported corona restriction]\label{lem:rcl-supported}
+\origin{\cite[Lemma~4.1]{LupiniRecursive2026}}
 For a closed ideal $J\triangleleft I$, let $p:I\to I/J$ and set
 \[
 \begin{split}
@@ -1039,7 +1048,8 @@ the same argument shows $a\in J$. This proves injectivity after
 passing to the quotient.
 \end{proof}
 
-\begin{lemma}[Nested restriction {\cite[Lemma~4.2]{LupiniRecursive2026}}]\label{lem:rcl-nested}
+\begin{lemma}[Nested restriction]\label{lem:rcl-nested}
+\origin{\cite[Lemma~4.2]{LupiniRecursive2026}}
 For ideals $J_1\subset J_2\subset I$,
 \[
 K_I(J_1)\subset K_I(J_2),\qquad
@@ -1065,7 +1075,8 @@ Let $A=A_\tau$ be marked over $X=U\sqcup F$, where $I=A(U)$
 and $B=A/I$. The following results do not require homogeneous
 strata.
 
-\begin{theorem}[Open localisation {\cite[Theorem~4.3]{LupiniRecursive2026}}]\label{thm:rcl-open-localization}
+\begin{theorem}[Open localisation]\label{thm:rcl-open-localization}
+\origin{\cite[Theorem~4.3]{LupiniRecursive2026}}
 For $O\subset X$ open, put $V=O\cap U$, $W=O\cap F$,
 and $J=I(V)$. Then
 \[
@@ -1098,7 +1109,8 @@ $h-a_0|_J\in J$. Adding this element to $a_0$ produces a
 preimage, proving surjectivity and the asserted extension.
 \end{proof}
 
-\begin{theorem}[Closed localisation {\cite[Theorem~4.4]{LupiniRecursive2026}}]\label{thm:rcl-closed-localization}
+\begin{theorem}[Closed localisation]\label{thm:rcl-closed-localization}
+\origin{\cite[Theorem~4.4]{LupiniRecursive2026}}
 For $Z\subset X$ closed, put
 \[
 I_Z=I/I(U\setminus Z),\qquad B_Z=B/B(F\setminus Z).
@@ -1147,44 +1159,36 @@ of the restricted algebra.
 \subsection{Admissible gluing and the failure of ordinary descent}
 \label{sec:rcl-gluing}
 
-For ideals $I,J$ in an existing C*-algebra, Ara--Mathieu prove
+For ideals $I,J$ in an existing C*-algebra there is an isomorphism
 \[
- M(I+J)\cong M(I)\mathbin{\times}_{M(I\cap J)}M(J)
+ M(I+J)\cong M(I)\mathbin{\times}_{M(I\cap J)}M(J),
 \]
-and its bounded-family analogue for arbitrary covers
-\cite[Proposition~3.4 and Remark~3.5]{AraMathieu2010}.
-Their Lemma~3.3 verifies the mixed-action identity for compatible
-multipliers using the ambient ideal multiplication. The statements
+with a bounded-family analogue for arbitrary covers.
+There the ambient ideal multiplication gives the mixed-action identity for compatible
+multipliers. The statements
 below address the preceding existence problem: abstract chart
 algebras with identified overlap ideals must admit that ambient
-multiplication. They do not assert a new multiplier-sheaf theorem.
-There is also a classical abstract bundle-pasting construction:
-Dupr\'e's Theorem~6.1 uses directed embedding cocycles on arbitrary
-open covers and completed point fibres
-\cite[pp.~33--37]{Dupre1979}. The local images in that theorem need
+multiplication.
+There is also an abstract construction that pastes bundles
+by directed embedding cocycles on arbitrary
+open covers and completed point fibres. The local images in that construction need
 not be ideals or full restrictions to primitive-spectrum charts.
-Our additional requirement is precisely that the specified local
+The additional requirement here is precisely that the specified local
 algebras become those chart ideals; corona orthogonality tests their
 mixed multiplication.
 
-Pedersen's ideal-pushout theorem has a different hypothesis: one of
-the attaching maps must be nondegenerate
-\cite[Theorem~5.3 and Example~5.4, pp.~278--280]{Pedersen1999}.
+The theorem on ideal pushouts has a different hypothesis: one of
+the attaching maps must be nondegenerate.
 An inclusion of a proper ideal $J\hookrightarrow A_i$ has
 $\overline{JA_i}=J\ne A_i$, so that theorem does not apply
 directly to the chart inclusions considered here. Essentiality of the
-ideal does not remove this distinction.
-The ideal pushout of Eilers--Loring--Pedersen likewise assumes a
-nondegenerate map replacing the ideal
-\cite[Section~2.1, Proposition~4.2 and Corollary~4.3,
-pp.~79--80, 88--90]{EilersLoringPedersen1999}. Their Theorem~2.4 also describes
-arbitrary homomorphisms into a fixed target through the image
-idealizer; the article is not confined to nondegenerate maps.
+ideal does not remove this distinction. Arbitrary homomorphisms into a fixed target
+can be described through the idealizer of the image.
 The realisation sought here requires both given algebras to be ideals
 with their specified intersection. Its uniqueness among such
 realisations is not the universal property of a categorical pushout.
-The binary criterion remains a direct consequence of Busby's
-correspondence.
+The binary criterion remains a direct consequence of the correspondence in
+Theorem~\ref{thm:busby}.
 
 \subsubsection{Binary gluing along an ideal}\label{sec:rcl-binary-gluing-along-an-ideal}
 
@@ -1193,7 +1197,8 @@ ideals. Write $B_i=A_i/J$ and let
 $\lambda_i:B_i\to Q(J)$ be the two Busby maps, using the
 specified identification of $J$.
 
-\begin{theorem}[Binary gluing {\cite[Theorem~5.1]{LupiniRecursive2026}}]\label{thm:rcl-binary-gluing}
+\begin{theorem}[Binary gluing]\label{thm:rcl-binary-gluing}
+\origin{\cite[Theorem~5.1]{LupiniRecursive2026}}
 There is a C*-algebra $A$ containing $A_1,A_2$ as ideals,
 compatibly with $J$, such that
 \[
@@ -1238,7 +1243,8 @@ are separable and preliminary, the realisation has those properties:
 every nonzero irreducible is nonzero on at least one generating
 ideal and restricts there irreducibly on the same Hilbert space.
 
-\begin{lemma}[Irreducible representations and ideals {\cite[Lemma~5.2]{LupiniRecursive2026}}]\label{lem:rcl-ideal-irrep}
+\begin{lemma}[Irreducible representations and ideals]\label{lem:rcl-ideal-irrep}
+\origin{\cite[Lemma~5.2]{LupiniRecursive2026}}
 Let $I\triangleleft A$ and let $\pi:A\to B(H)$ be irreducible. If
 $\pi(I)\neq0$, then $\pi|_I$ is nondegenerate and irreducible, and it
 determines $\pi$ up to unitary equivalence. More precisely, a
@@ -1281,7 +1287,8 @@ Use these to identify the overlap ideal $J_{ij}$. Let
 \]
 be the transported Busby maps.
 
-\begin{definition}[{\cite[Definition~5.3]{LupiniRecursive2026}}]\label{def:rcl-gluing-over-an-open-cover}
+\begin{definition}\label{def:rcl-gluing-over-an-open-cover}
+\origin{\cite[Definition~5.3]{LupiniRecursive2026}}
 The gluing datum is \emph{descent-admissible}, or simply
 \emph{admissible} in this gluing problem, if, for every pair,
 \begin{equation}\label{eq:rcl-cover-orthogonality}
@@ -1289,7 +1296,8 @@ The gluing datum is \emph{descent-admissible}, or simply
 \end{equation}
 \end{definition}
 
-\begin{theorem}[Effective gluing---Theorem A {\cite[Theorem~5.4]{LupiniRecursive2026}}]\label{thm:rcl-cover-gluing}
+\begin{theorem}[Effective gluing]\label{thm:rcl-cover-gluing}
+\origin{\cite[Theorem~5.4]{LupiniRecursive2026}}
 The datum is realised by a separable preliminary algebra $A$
 over $(X,w)$, with the specified identifications $A(O_i)\cong A_i$,
 if and only if it is admissible. Realisation is unique up to a unique
@@ -1407,16 +1415,18 @@ agree. The same argument, applied to compatible local isomorphisms, gives
 a unique global isomorphism and proves functoriality.
 \end{proof}
 
-\begin{theorem}[LogicArtificialis {\cite[Theorem~5.1, Definition~5.3, Theorem~5.4]{LupiniRecursive2026}}]\label{thm:la-rcl-gluing}
+\begin{theorem}\label{thm:la-rcl-gluing}
 \uses{thm:la-rcl-topology, def:stack}
+\origin{\cite[Theorem~5.1, Definition~5.3, Theorem~5.4]{LupiniRecursive2026}}
+\source{\cite[Theorem~5.1]{LupiniRecursive2026}; \cite[Theorem~5.4]{LupiniRecursive2026}}
 \begin{enumerate}
 \item Let $A_1,A_2$ be C*-algebras containing a common closed ideal $J$, with
   quotients $B_i=A_i/J$ and Busby invariants $\lambda_i\colon B_i\to Q(J)$. There is a
   C*-algebra $A$ containing $A_1$ and $A_2$ as ideals, compatibly with $J$, with
   $A=A_1+A_2$ and $A_1\cap A_2=J$, if and only if
   $\lambda_1(B_1)\lambda_2(B_2)=0$; it is unique up to the unique isomorphism
-  respecting both embeddings \cite[Theorem~5.1]{LupiniRecursive2026}.
-\item (Theorem~A.) Let $(O_i)$ be an open cover of a preliminary weighted space
+  respecting both embeddings.
+\item Let $(O_i)$ be an open cover of a preliminary weighted space
   $(X,w)$, let $A_i$ be separable preliminary algebras marked over $(O_i,w|_{O_i})$, and let
   $\phi_{ij}\colon A_j(O_i\cap O_j)\to A_i(O_i\cap O_j)$ be marked isomorphisms with
   $\phi_{ii}=1$ and $\phi_{ij}\phi_{jk}=\phi_{ik}$ on triple overlaps. Identify the
@@ -1430,8 +1440,7 @@ a unique global isomorphism and proves functoriality.
   \text{ for all }i,j.
   \]
   The realisation is unique up to a unique isomorphism respecting the charts, and
-  compatible local isomorphisms between admissible data glue uniquely
-  \cite[Theorem~5.4]{LupiniRecursive2026}.
+  compatible local isomorphisms between admissible data glue uniquely.
 \end{enumerate}
 \end{theorem}
 
@@ -1461,8 +1470,9 @@ is effective.
 
 \subsubsection{A counterexample over an already realisable base}\label{sec:rcl-a-counterexample-over-an-already-realisable-base}
 
-\begin{example}[{\cite[Example~5.5]{LupiniRecursive2026}}]\label{ex:rcl-descent-failure}
+\begin{example}\label{ex:rcl-descent-failure}
 \uses{ex:rcl-multiplicity, thm:rcl-binary-gluing}
+\origin{\cite[Example~5.5]{LupiniRecursive2026}}
 Return to $X_4$ and its canonical cover $U_\pm$ from
 Example~\ref{ex:rcl-multiplicity}; the base is realised by $A_{2,2}$.
 For a rank-three projection $R\in M_4$, replace both canonical chart
@@ -1494,12 +1504,9 @@ cocycle, not unrealizability of $(X,w)$.
 \subsection{Reconstruction along the homogeneous filtration}
 \label{sec:rcl-transfinite}
 
-Successive bundle extensions already occur in Dupr\'e's finite-order
-program and Evans's exact stratified-bundle classification
-\cite[Main Theorem and Corollary, p.~6]{Dupre1979},
-\cite[Section~11, especially Theorem~11.4]{Evans1982}.
-Here we use the canonical weighted primitive-space filtration,
-actual Busby maps, and the localised form of Busby's topology theorem.
+The reconstruction proceeds by successive extensions.
+It uses the canonical weighted primitive-space filtration,
+actual Busby maps, and the localised form of Theorem~\ref{thm:busby-closure}.
 The argument at a countable limit depends on distinguished ideal
 embeddings, not on geometric collar neighbourhoods of the strata.
 
@@ -1534,7 +1541,8 @@ in $U_\alpha$, set
 \tau_\alpha.
 \]
 
-\begin{definition}[Polarised Fell presentation {\cite[Definition~6.1]{LupiniRecursive2026}}]\label{def:rcl-presentation}
+\begin{definition}[Polarised Fell presentation]\label{def:rcl-presentation}
+\origin{\cite[Definition~6.1]{LupiniRecursive2026}}
 A recursive presentation over $(X,w)$ is \emph{spectrally admissible},
 or simply \emph{admissible} for presentations, if
 \begin{equation}\label{eq:rcl-recursive-admissibility}
@@ -1554,7 +1562,8 @@ At limits, coherence means extension of the same map on the
 increasing ideal union.
 \end{definition}
 
-\begin{theorem}[Recursive classification---Theorem B {\cite[Theorem~6.2]{LupiniRecursive2026}}]\label{thm:rcl-recursive}
+\begin{theorem}[Recursive classification]\label{thm:rcl-recursive}
+\origin{\cite[Theorem~6.2]{LupiniRecursive2026}}
 Admissible polarised Fell presentations over $(X,w)$ classify
 separable preliminary algebras marked over $(X,w)$. More precisely,
 extraction of the canonical ideals and reconstruction
@@ -1616,7 +1625,7 @@ Define
 Its target is the corona of the \emph{reconstructed} ideal
 $I_\alpha$, as required in Definition~\ref{def:rcl-presentation}.
 Lemma~\ref{lem:rcl-closure} transports the localised-kernel condition
-through $\theta_\alpha$ and $\psi_\alpha$. Busby's pullback
+through $\theta_\alpha$ and $\psi_\alpha$. The pullback
 correspondence gives $\theta_{\alpha+1}$, with multiplier map
 $M(\theta_\alpha)$ and quotient map $\psi_\alpha$; it extends
 $\theta_\alpha$. At a limit, the coherent isometry on the ideal
@@ -1637,9 +1646,11 @@ The constructions are inverse up to the canonical compatible
 isomorphisms, proving the groupoid equivalence.
 \end{proof}
 
-\begin{theorem}[LogicArtificialis {\cite[Definition~6.1, Theorem~6.2]{LupiniRecursive2026}}]\label{thm:la-rcl-recursive}
+\begin{theorem}\label{thm:la-rcl-recursive}
 \uses{prop:la-rcl-filtration, thm:la-rcl-topology, thm:matrix-bundles-cech}
-(Theorem~B.) Let $(X,w)$ be a preliminary weighted space with canonical filtration of
+\origin{\cite[Definition~6.1, Theorem~6.2]{LupiniRecursive2026}}
+\source{\cite[Definition~6.1 and Theorem~6.2]{LupiniRecursive2026}}
+Let $(X,w)$ be a preliminary weighted space with canonical filtration of
 length $\sigma$. A \emph{recursive presentation} over $(X,w)$ consists of locally
 trivial $M_n$-bundles $\mathcal E_{\alpha,n}$ over the layers $S_{\alpha,n}$, with
 \[
@@ -1657,7 +1668,7 @@ I'_\alpha$ is the isomorphism induced recursively. Then reconstruction $P\mapsto
 I_\sigma$ and extraction of the canonical ideals $A(U_\alpha)$ give an equivalence
 between the groupoid $\mathsf{PF}(X,w)$ of spectrally admissible presentations and the
 groupoid $\mathsf{Prelim}(X,w)^{\cong}$ of separable preliminary algebras marked over $(X,w)$
-with marked isomorphisms \cite[Definition~6.1 and Theorem~6.2]{LupiniRecursive2026}.
+with marked isomorphisms.
 \end{theorem}
 
 \begin{proof}
@@ -1722,7 +1733,7 @@ the ideal identities give
 and the same equality holds on arrows. Thus $V\mapsto\mathfrak A_w(V)$
 is a contravariant pseudofunctor (indeed, after the displayed
 identifications it is strict), or equivalently a category fibred in
-groupoids over the open-set site; compare \cite[Tags 003S and~0049]{StacksProject}.
+groupoids over the open-set site.
 We use a universe, or a fixed small collection of representatives, to
 suppress size issues.
 
@@ -1731,7 +1742,8 @@ $\underline{\operatorname{Isom}}_V(A,B)$ for the presheaf whose value at
 $W\subseteq V$ is the set of marked isomorphisms
 $A(W)\to B(W)$.
 
-\begin{lemma}[Isomorphisms form sheaves {\cite[Lemma~7.1]{LupiniRecursive2026}}]\label{lem:rcl-isom-sheaf}
+\begin{lemma}[Isomorphisms form sheaves]\label{lem:rcl-isom-sheaf}
+\origin{\cite[Lemma~7.1]{LupiniRecursive2026}}
 For every $A,B\in\mathfrak A_w(V)$, the presheaf
 $\underline{\operatorname{Isom}}_V(A,B)$ is a sheaf. Consequently
 $\mathfrak A_w$ is a prestack in groupoids.
@@ -1831,8 +1843,7 @@ restrictive: Theorem~\ref{thm:rcl-cover-gluing} and
 Example~\ref{ex:rcl-descent-failure} show that ordinary object descent is
 not effective unless one imposes corona orthogonality. This is the
 distinction between the sheaf condition for arrows and effectiveness
-of object descent, conditions~(2) and~(3) in
-\cite[Tag~02ZI]{StacksProject}.
+of object descent, the two conditions in Definition~\ref{def:stack}.
 
 \subsubsection{Cocycles and descent admissibility}\label{sec:rcl-cocycles-and-descent-admissibility}
 
@@ -1862,7 +1873,8 @@ The isomorphism $g_{ij}$ identifies $J_j$ with $J_i$. Let
 \]
 be the Busby maps of the two chart extensions.
 
-\begin{definition}[Descent-admissible cocycle {\cite[Definition~7.2]{LupiniRecursive2026}}]\label{def:rcl-admissible-cocycle}
+\begin{definition}[Descent-admissible cocycle]\label{def:rcl-admissible-cocycle}
+\origin{\cite[Definition~7.2]{LupiniRecursive2026}}
 The cocycle $(P_i,g_{ij})$ is \emph{descent-admissible}, or simply
 \emph{admissible} for cocycles, if, for every pair
 $i,j$,
@@ -1888,7 +1900,8 @@ We also allow passage to refinements of the cover. Two cocycles are
 \emph{equivalent} when they become gauge equivalent on a common
 refinement.
 
-\begin{lemma}[Invariance under gauge and refinement {\cite[Lemma~7.3]{LupiniRecursive2026}}]\label{lem:rcl-admissibility-invariant}
+\begin{lemma}[Invariance under gauge and refinement]\label{lem:rcl-admissibility-invariant}
+\origin{\cite[Lemma~7.3]{LupiniRecursive2026}}
 Admissibility is invariant under gauge change. It is preserved and
 reflected by refinement. Hence it is a property of an equivalence
 class of presentation-valued Čech cocycles.
@@ -1937,7 +1950,8 @@ c_{\mathrm{PF}}(A)=[(P_i(A),g_{ij}(A))]
 \in\mathcal H_{\mathrm{PF}}(X,w).
 \end{equation}
 
-\begin{theorem}[Admissible descent reformulation---Theorem C {\cite[Theorem~7.4]{LupiniRecursive2026}}]\label{thm:rcl-complete-cech}
+\begin{theorem}[Classification by admissible descent]\label{thm:rcl-complete-cech}
+\origin{\cite[Theorem~7.4]{LupiniRecursive2026}}
 The class \eqref{eq:rcl-class-map} is independent of all choices, and the
 assignment $A\mapsto c_{\mathrm{PF}}(A)$ induces a bijection
 \begin{equation}\label{eq:rcl-complete-classification}
@@ -1977,8 +1991,9 @@ to a gauge equivalence between the extracted cocycles.
 
 \begin{remark}[Where the content lies]\label{rem:rcl-content}
 \uses{def:rcl-presentation, def:rcl-admissible-cocycle}
-Theorem~B supplies the recursive coefficient objects and Theorem~A
-identifies the effective local cocycles; Theorem~C packages those two
+Theorem~\ref{thm:la-rcl-recursive} supplies the recursive coefficient objects and
+Theorem~\ref{thm:la-rcl-gluing}(2)
+identifies the effective local cocycles; Theorem~\ref{thm:la-rcl-cech} packages those two
 results by gauge and refinement. Since the one-set cover $\{X\}$ is
 allowed, every descent-admissible class has a global-presentation
 representative, so no further quotient beyond isomorphism is hidden.
@@ -1989,8 +2004,9 @@ Definition~\ref{def:rcl-presentation}, the topology test
 homomorphisms need not be easy to enumerate.
 \end{remark}
 
-\begin{example}[A worked descent-admissible cocycle {\cite[Example~7.6]{LupiniRecursive2026}}]\label{ex:rcl-worked-cocycle}
+\begin{example}[A worked descent-admissible cocycle]\label{ex:rcl-worked-cocycle}
 \uses{ex:rcl-multiplicity}
+\origin{\cite[Example~7.6]{LupiniRecursive2026}}
 Fix positive integers $p,q$, put $N=p+q$, and abbreviate
 $P=P_{p,q}$, $Q=Q_{p,q}$. On $X_N$, use the canonical cover,
 chart algebras $D^+_{p,q},D^-_{p,q}$, and common ideal $J_N$ from
@@ -2000,7 +2016,7 @@ isomorphism on $U_+\cap U_-=(0,1]$, and the quotient Busby maps are
  \lambda_+(z)=z[P],\qquad \lambda_-(z)=z[Q]
  \quad\text{in }Q(J_N).
 \]
-Since $PQ=0$, the corona-orthogonality condition holds. Theorem~A
+Since $PQ=0$, the corona-orthogonality condition holds. Then Theorem~\ref{thm:la-rcl-gluing}(2)
 glues the cocycle to the pullback with Busby map
 \[
 \mathbb C\oplus\mathbb C\longrightarrow Q(J_N),\qquad
@@ -2038,14 +2054,14 @@ a further common refinement, using the transition and restriction
 comparison maps. Composition is local composition after passage
 to a common refinement; identities and inverses are defined in
 the same way. The sheaf property for isomorphisms ensures independence
-of these choices. This is the cover construction in the proof of
-\cite[Tag~02ZN, in Section~02ZM]{StacksProject}, rather than an identification
+of these choices. This is the construction of the stackification by covers, rather than an identification
 of the object and arrow sets themselves. Thus
 $\pi_0\mathfrak D(X,\mathfrak P_w)$ is the unrestricted cover-level quotient. The set in
 \eqref{eq:rcl-hpf-definition} is its descent-admissible subset, obtained by
 imposing corona orthogonality.
 
-\begin{proposition}[Cover model for stackification {\cite[Proposition~7.7]{LupiniRecursive2026}}]\label{prop:rcl-cover-stackification}
+\begin{proposition}[Cover model for stackification]\label{prop:rcl-cover-stackification}
+\origin{\cite[Proposition~7.7]{LupiniRecursive2026}}
 For any stackification $a\mathfrak P_w$, there is an equivalence,
 canonical up to natural isomorphism,
 \[
@@ -2054,14 +2070,17 @@ canonical up to natural isomorphism,
 \end{proposition}
 
 \begin{proof}
-\uses{lem:rcl-isom-sheaf}
+\uses{lem:rcl-isom-sheaf, def:stack}
+\source{\cite[II.1.2.3(i), p.~68]{Giraud1971};
+  \cite[II.1.4.1(ii), II.1.4.5, and II.2.1.3--II.2.1.3.2, pp.~72--77]{Giraud1971};
+  see also \cite[II.2.2.3--II.2.2.5, pp.~79--81]{Giraud1971};
+  \cite[Tags 02ZC, 02ZM, and 02ZO]{StacksProject}}
 Lemma~\ref{lem:rcl-isom-sheaf} and the equivalence
 \eqref{eq:rcl-local-equivalence} show that the isomorphism presheaves of
 $\mathfrak P_w$ are sheaves. This is precisely the prestack
-condition of \cite[II.1.2.3(i), p.~68]{Giraud1971}. The canonical functor
+condition of Definition~\ref{def:stack}. The canonical functor
 $j:\mathfrak P_w\to a\mathfrak P_w$ is therefore fully faithful on
-each open set and locally essentially surjective
-\cite[II.1.4.1(ii), II.1.4.5, and II.2.1.3--II.2.1.3.2, pp.~72--77]{Giraud1971}.
+each open set and locally essentially surjective.
 
 Given $z\in(a\mathfrak P_w)(X)$, choose a cover and isomorphisms
 $j(P_i)\cong z|_{U_i}$. Full faithfulness uniquely lifts their
@@ -2071,8 +2090,6 @@ cocycle glues in the stack $a\mathfrak P_w$. Full faithfulness
 identifies arrows between the glued objects with compatible local
 arrows; different choices agree after common refinement. These are
 exactly the objects and arrows of $\mathfrak D(X,\mathfrak P_w)$.
-See also \cite[II.2.2.3--II.2.2.5, pp.~79--81]{Giraud1971} and
-\cite[Tags 02ZC, 02ZM, and 02ZO]{StacksProject}.
 \end{proof}
 
 Accordingly, put
@@ -2099,8 +2116,8 @@ convention for groupoid-valued coefficients. For a sheaf of groups
 $\mathcal G$, let $B\mathcal G$ denote the one-object prestack
 with automorphism sheaf $\mathcal G$. Its stackification is the
 stack of $\mathcal G$-torsors: the trivial torsors give a fully
-faithful local presentation and every torsor is locally trivial;
-compare \cite[III.2.3.1.1, pp.~140--141]{Giraud1971}.
+faithful local presentation and every torsor is locally trivial
+(Example~\ref{ex:torsors-forms}).
 Thus the classical cocycle--torsor
 correspondence gives
 \[
@@ -2108,9 +2125,8 @@ correspondence gives
  \cong\check H^1(X,\mathcal G)
  \cong H^1(X,\mathcal G).
 \]
-Here $H^1$ denotes torsor classes as in
-\cite[III.2.4.2, p.~148]{Giraud1971}; the comparison with cocycles and
-refinement is \cite[III.3.6.3--III.3.6.5, pp.~172--174]{Giraud1971}.
+Here $H^1$ denotes torsor classes, which are compared with cocycles and their
+refinements in Definition~\ref{def:nonabelian-cech}.
 We therefore call the left side
 of \eqref{eq:rcl-admissible-hypercohomology} the \emph{admissible
 Čech descent invariant}. It need not be the object set of a
@@ -2143,7 +2159,8 @@ $A_0(U_i)$ with these transitions. Let
 be the subset of classes that satisfy corona orthogonality. The trivial
 class is descent-admissible because it is realised by $A_0$.
 
-\begin{corollary}[Cohomology of local forms {\cite[Corollary~7.8]{LupiniRecursive2026}}]\label{cor:rcl-local-forms}
+\begin{corollary}[Cohomology of local forms]\label{cor:rcl-local-forms}
+\origin{\cite[Corollary~7.8]{LupiniRecursive2026}}
 There is a natural bijection
 \begin{equation}\label{eq:rcl-local-forms}
 \frac{\{A:A\text{ is a marked }X\text{-local form of }A_0\}}
@@ -2162,35 +2179,34 @@ Theorem~\ref{thm:rcl-complete-cech} gives injectivity and surjectivity onto
 the descent-admissible subset.
 \end{proof}
 
-The relation to the classical classification of forms is exact.
-Giraud's theorem identifies the objects locally isomorphic to an
+The relation to the classification of forms in Example~\ref{ex:torsors-forms} is exact.
+That classification identifies the objects locally isomorphic to an
 object $x$ in a \emph{stack} with torsors under its automorphism
-sheaf, by $y\mapsto\underline{\operatorname{Isom}}(x,y)$
-\cite[III.2.5.1--III.2.5.2, pp.~151--152]{Giraud1971}.
+sheaf, by $y\mapsto\underline{\operatorname{Isom}}(x,y)$.
 Choose a presentation $P_0$ of $A_0$ and apply this theorem to
 $j(P_0)$ in $a\mathfrak P_w$. Full faithfulness of $j$ and
 \eqref{eq:rcl-local-equivalence} identify its automorphism sheaf with
 $\mathcal G_{A_0}$. Thus every class in
 $H^1(X,\mathcal G_{A_0})$ gives a local form in the stackification.
-Theorem~A characterises the forms in the essential image of actual
-marked algebras: these are precisely the descent-admissible classes.
+The forms in the essential image of actual
+marked algebras are characterised by Theorem~\ref{thm:la-rcl-gluing}(2):
+these are precisely the descent-admissible classes.
 For a realised form the corresponding torsor is its
-local-isomorphism sheaf. Applying the classical theorem directly to
+local-isomorphism sheaf. Applying the classification of forms directly to
 the original prestack would omit its stack hypothesis and hence the
 requirement that the chart algebras occur as ideals with the
 prescribed products.
 
 The choice of category and gauges is essential in other
-cohomological bundle classifications as well. For projective limits
-of Banach vector bundles over a Banach manifold,
-Galanis--Vassiliou's Theorem~2.3 uses the group of compatible invertible
+cohomological bundle classifications as well. The classification of projective limits
+of Banach vector bundles over a Banach manifold
+uses the group of compatible invertible
 operators and isomorphisms that are themselves compatible projective
-limits; Remark~2.4 stresses both restrictions
-\cite[pp.~24--29]{GalanisVassiliou2004}. That is a genuine nonabelian
+limits. That is a genuine nonabelian
 $H^1$ classification, but its compatible charts give locally trivial
 bundles. The additional issue here is effectiveness as algebra
 \emph{ideals}, which can fail even for an ordinary automorphism-sheaf
-cocycle. Neither their inverse-limit construction nor its
+cocycle. Neither an inverse-limit construction nor its
 cohomological quotient replaces the increasing-ideal completion or
 corona-orthogonality test used here.
 
@@ -2214,8 +2230,9 @@ Ordinary first cohomology classifies all forms in the stackification.
 The following example shows that some of those forms have no algebraic
 realisation, even for one fixed local model.
 
-\begin{example}[A nonrealisable automorphism cocycle {\cite[Example~7.9]{LupiniRecursive2026}}]\label{ex:rcl-h1-overcount}
+\begin{example}[A nonrealisable automorphism cocycle]\label{ex:rcl-h1-overcount}
 \uses{ex:rcl-multiplicity, lem:rcl-admissibility-invariant}
+\origin{\cite[Example~7.9]{LupiniRecursive2026}}
 Specialise the doubled-endpoint family of
 Example~\ref{ex:rcl-multiplicity} to $p=q=2$, and put
 \[
@@ -2250,7 +2267,7 @@ Thus
 The example rules out the assertion that unrestricted
 $\check H^1(X,\mathcal G_{A_0})$ classifies the algebraic local forms
 of $A_0$. Its class, although not descent-admissible, still defines a torsor and a form
-in the stackification, in agreement with Giraud's theorem. The
+in the stackification, in agreement with Example~\ref{ex:torsors-forms}. The
 presentation prestack retains the full local algebra data, but one must
 likewise restrict its unrestricted descent set to descent-admissible
 classes. A geometric replacement for these coefficients must
@@ -2258,7 +2275,8 @@ retain this distinction; see Section~\ref{sec:rcl-conclusion}.
 
 \subsubsection{The homogeneous case and information retained}\label{sec:rcl-the-homogeneous-case-and-information-retained}
 
-\begin{proposition}[Homogeneous specialisation {\cite[Proposition~7.10]{LupiniRecursive2026}}]\label{prop:rcl-homogeneous}
+\begin{proposition}[Homogeneous specialisation]\label{prop:rcl-homogeneous}
+\origin{\cite[Proposition~7.10]{LupiniRecursive2026}}
 If $w\equiv n$, then $X$ is locally compact Hausdorff,
 descent admissibility is automatic, and
 \begin{equation}\label{eq:rcl-recover-fell}
@@ -2294,7 +2312,8 @@ Gauge and refinement are precisely the usual equivalence relation for
  nonabelian Čech $H^1$, proving the formula.
 \end{proof}
 
-\begin{corollary}[Low-dimensional homogeneous computations {\cite[Corollary~7.11]{LupiniRecursive2026}}]\label{cor:rcl-homogeneous-computations}
+\begin{corollary}[Low-dimensional homogeneous computations]\label{cor:rcl-homogeneous-computations}
+\origin{\cite[Corollary~7.11]{LupiniRecursive2026}}
 Let $n\geq2$. If $X$ is a finite CW complex of dimension at most
 three, then there is a natural identification of pointed sets
 \[
@@ -2311,11 +2330,10 @@ X&S^1&S^2&S^3&S^4\\ \hline
 \end{corollary}
 
 \begin{proof}
+\source{\cite[Chapter~5, Definition~2.6 and Theorems~2.7 and~3.2; Chapter~4, Definition~10.5 and Theorems~12.2 and~12.4]{Husemoller1994}}
 On a paracompact base, $\check H^1(X,\mathcal{PU}(n))$ classifies
 principal $\operatorname{PU}(n)$-bundles and hence agrees with
-$[X,B\operatorname{PU}(n)]$; see
-\cite[Chapter~5, Definition~2.6 and Theorems~2.7 and~3.2;
-Chapter~4, Definition~10.5 and Theorems~12.2 and~12.4]{Husemoller1994}.
+$[X,B\operatorname{PU}(n)]$.
 The classifying space is simply connected and has
 $\pi_2(B\operatorname{PU}(n))=\pi_1(\operatorname{PU}(n))\cong\mathbb Z/n$ and
 $\pi_3(B\operatorname{PU}(n))=\pi_2(\operatorname{PU}(n))=0$. Its third Postnikov section
@@ -2332,9 +2350,12 @@ Now use
 Bundles over $S^1$ are trivial because $\operatorname{PU}(n)$ is connected.
 \end{proof}
 
-\begin{theorem}[LogicArtificialis {\cite[Definition~7.2, Lemma~7.3, Theorem~7.4, Proposition~7.10, Corollary~7.11]{LupiniRecursive2026}}]\label{thm:la-rcl-cech}
+\begin{theorem}\label{thm:la-rcl-cech}
 \uses{thm:la-rcl-gluing, thm:la-rcl-recursive, def:nonabelian-cech, ex:torsors-forms}
-(Theorem~C.) For an open set $V\subseteq X$ let $\mathfrak P_w(V)$ be the groupoid of
+\origin{\cite[Definition~7.2, Lemma~7.3, Theorem~7.4, Proposition~7.10, Corollary~7.11]{LupiniRecursive2026}}
+\source{\cite[Definition~7.2, Lemma~7.3 and Theorem~7.4]{LupiniRecursive2026};
+  \cite[Proposition~7.10 and Corollary~7.11]{LupiniRecursive2026}}
+For an open set $V\subseteq X$ let $\mathfrak P_w(V)$ be the groupoid of
 spectrally admissible presentations over $(V,w|_V)$, restricted to smaller open sets by
 localising the Busby invariants. A $\mathfrak P_w$-valued cocycle on an open cover
 $(U_i)$ consists of $P_i\in\mathfrak P_w(U_i)$ and isomorphisms $g_{ij}$ between their
@@ -2347,14 +2368,13 @@ changes and refinement, and $A\mapsto c_{\mathrm{PF}}(A)$, the class of the
 presentations of the chart ideals $A(U_i)$, is a bijection
 \[
 \{\text{separable preliminary algebras marked over }(X,w)\}/{\cong_X}\ \longrightarrow\
-\mathcal H_{\mathrm{PF}}(X,w)
+\mathcal H_{\mathrm{PF}}(X,w).
 \]
-\cite[Definition~7.2, Lemma~7.3 and Theorem~7.4]{LupiniRecursive2026}. If $w\equiv n$,
+If $w\equiv n$,
 then $X$ is locally compact Hausdorff, descent admissibility is automatic and
 $\mathcal H_{\mathrm{PF}}(X,n)\cong\check H^1(X,\mathcal{PU}(n))$; for a finite CW complex
 $X$ of dimension at most three and $n\geq2$ this is $H^2(X,\mathbb Z/n)$, and for the
-spheres $S^1,S^2,S^3,S^4$ it is $\{*\}$, $\mathbb Z/n$, $\{*\}$ and $\mathbb Z$
-\cite[Proposition~7.10 and Corollary~7.11]{LupiniRecursive2026}.
+spheres $S^1,S^2,S^3,S^4$ it is $\{*\}$, $\mathbb Z/n$, $\{*\}$ and $\mathbb Z$.
 \end{theorem}
 
 \begin{proof}
@@ -2376,14 +2396,11 @@ transition functions with values in $\operatorname{PU}(n)$. The computations use
 isomorphisms $\pi_1(\operatorname{PU}(n))\cong\mathbb Z/n$,
 $\pi_2(\operatorname{PU}(n))=0$ and $\pi_3(\operatorname{PU}(n))\cong\mathbb Z$.
 
-\begin{example}[Explicit sphere bundles and forgetting the marking {\cite[Example~7.12]{LupiniRecursive2026}}]\label{ex:rcl-sphere-explicit}
+\begin{example}[Explicit sphere bundles and forgetting the marking]\label{ex:rcl-sphere-explicit}
 \uses{cor:rcl-homogeneous-computations}
-The $S^2$ calculation is already in
-\cite[Section~5, p.~147]{Vasilev1966}.\footnote{The count of $n$
-classes in that discussion agrees with the marked count. Its stated
-bundle-equivalence convention also allows homeomorphisms of the base;
-here we explicitly distinguish that relation, which identifies
-$k$ and $-k$, from marked equivalence.}
+\origin{\cite[Example~7.12]{LupiniRecursive2026}}
+\source{\cite[Section~5, p.~147]{Vasilev1966}}
+The $S^2$ calculation can be made explicit.
 Choose a line bundle $L_k\to S^2$ of first Chern number $k$, and set
 \[
  E_k=L_k\oplus\mathbf1^{n-1},\qquad
@@ -2410,15 +2427,17 @@ classification, with the equivalence relation made explicit.
 \end{example}
 
 \begin{remark}[Polish covers]\label{rem:rcl-polish-covers}
+\source{\cite[Section~1.1]{BergfalkLupiniPanagiotopoulos2024a};
+  \cite[Definition~2.11]{BergfalkLupiniPanagiotopoulos2024b};
+  \cite[Proposition~2.7, Definition~2.11, Theorem~2.12, and Corollary~5.8]{BergfalkLupiniPanagiotopoulos2024b}}
 The classification set $\mathcal H_{\mathrm{PF}}(X,w)$ is not itself
 a group. Some abelian comparison targets do, however, carry
-Polish covers in the sense of Bergfalk--Lupini--Panagiotopoulos \cite[Section~1.1]{BergfalkLupiniPanagiotopoulos2024a}, \cite[Definition~2.11]{BergfalkLupiniPanagiotopoulos2024b}. Each homogeneous layer $S_{\alpha,n}$ is second
+Polish covers (Definition~\ref{def:abelian-group-polish-cover}). Each homogeneous layer $S_{\alpha,n}$ is second
 countable, locally compact, and Hausdorff, hence Polish. For a
 countable abelian coefficient group $G$, the Čech groups
 $\check H^k(S_{\alpha,n},G)$ therefore arise as quotients
 $Z^k/B^k$ of a Polish cochain complex associated with a covering
-system \cite[Proposition~2.7, Definition~2.11, Theorem~2.12, and
-Corollary~5.8]{BergfalkLupiniPanagiotopoulos2024b}. This assertion concerns abelian Čech groups with
+system. This assertion concerns abelian Čech groups with
 countable coefficients. It does not apply directly to the nonabelian
 set $\check H^1(X,\mathcal{PU}(n))$, nor does abelianness alone give
 an arbitrary automorphism sheaf a Polish presentation. On a fixed
@@ -2465,7 +2484,8 @@ Let $F^\dagger=F\cup\{\infty\}$ be the one-point compactification,
 with an isolated added point if $F$ is compact, and put
 $b(\infty)=0$.
 
-\begin{proposition}[Configuration topology {\cite[Proposition~8.1]{LupiniRecursive2026}}]\label{prop:rcl-configurations}
+\begin{proposition}[Configuration topology]\label{prop:rcl-configurations}
+\origin{\cite[Proposition~8.1]{LupiniRecursive2026}}
 The map
 \[
 \begin{split}
@@ -2511,22 +2531,21 @@ subspace. The quotient identifies parameters defining the
 \emph{same} homomorphism. It does not quotient out all unitary
 conjugacies and therefore retains matrix placement.
 
-The next lemma is an interval-end consequence of Delaroche's gauge
-extension and uniqueness results
-\cite[V.2.1, V.2.3(ii), V.2.9, and VI.3.3,
-pp.~75--77, 81--82, 95--96]{Delaroche1972}.
-Her hypotheses require triviality of constant-rank projection fields
+The next lemma is an interval-end consequence of general results on the
+extension and uniqueness of gauges.
+Their hypotheses require triviality of constant-rank projection fields
 after shrinking, a paracompact boundary neighbourhood, and extension
 of projective-unitary gauges after shrinking. Closed interval collars
 are contractible retracts, and their Stone--Čech closures are
 compact, so these hypotheses hold. For a finite direct sum of matrix
-algebras, first straighten the central support projections by V.2.3(ii)
-and then apply VI.3.3 in each nonzero corner. Projective gauges lift to
+algebras, one can first straighten the central support projections
+and then treat each nonzero corner. Projective gauges lift to
 unitary gauges on the contractible collars; for two ends the lifts can
 be joined through the middle by a path in $U(n)$. We give a
 self-contained proof using the representation orbits.
 
-\begin{lemma}[Straightening finite-dimensional boundary fields {\cite[Lemma~8.2]{LupiniRecursive2026}}]\label{lem:rcl-interval-straightening}
+\begin{lemma}[Straightening finite-dimensional boundary fields]\label{lem:rcl-interval-straightening}
+\origin{\cite[Lemma~8.2]{LupiniRecursive2026}}
 Let $B$ be finite-dimensional and let $U=(0,1]$ or $U=(0,1)$.
 Every homomorphism
 \[
@@ -2540,6 +2559,7 @@ including the dimension of the zero summand.
 \end{lemma}
 
 \begin{proof}
+\source{see also \cite[Chapter~4, p.~50 and Corollary~10.3, p.~53]{Husemoller1994}}
 The remainder of $(0,1]$ at zero is connected. Otherwise a nontrivial
 clopen partition would give a continuous $f:\beta U\to[0,1]$
 whose restriction to $U^*$ takes both values zero and one and no
@@ -2548,7 +2568,7 @@ values of $f$ lie in two disjoint small neighbourhoods of zero and
 one. Continuity on the connected collar $(0,\varepsilon]$ forces
 only one of those alternatives, contradicting the two boundary values.
 For $(0,1)$, its remainder splits into two clopen connected pieces,
-one for each endpoint: closed collars are $C^*$-embedded by Tietze,
+one for each endpoint: closed collars are $C^*$-embedded by the Tietze extension theorem,
 and the complement of their union is relatively compact.
 
 The boundary field of $\tau$ takes values in
@@ -2559,7 +2579,7 @@ lies in one orbit $\mathcal O$. Each orbit is a compact smooth
 submanifold of the finite-dimensional space of linear maps
 $B\to M_n$, and hence is a neighbourhood retract, by a tubular
 neighbourhood. Extend the finitely many matrix-coordinate functions
-from the closed remainder to $\beta U$ by Tietze. Composing with
+from the closed remainder to $\beta U$ by the same theorem. Composing with
 the retraction on a neighbourhood of that remainder gives an
 $\mathcal O$-valued extension on a collar. Within the Stone--Čech
 compactification of the corresponding closed collar, the complement
@@ -2569,8 +2589,7 @@ away from its endpoint.
 The orbit map $U(n)\to\mathcal O$, with stabiliser the commutant
 unitary group, is a locally trivial principal bundle. Its pullback
 to the contractible collar is trivial, so the extended field has a
-continuous unitary lift; compare the bundle triviality results in
-\cite[Chapter~4, p.~50 and Corollary~10.3, p.~53]{Husemoller1994}.
+continuous unitary lift.
 Conjugation by the
 lift's adjoint makes the boundary representation constant. Extend the lift
 over the rest of $U$, joining the two collar lifts by a path when
@@ -2581,16 +2600,16 @@ of the same multiplicity type are unitarily conjugate, proving
 both completeness and uniqueness of the stated invariant.
 \end{proof}
 
-For the doubled endpoint, Delaroche's VI.3.3 applies directly with
-quotient $\mathbb C^2=C(\{0_+,0_-\})$ and boundary trace measure
-$p\delta_{0_+}+q\delta_{0_-}$. Her semi-equivalence fixes the
-quotient and acts on the ideal by a pointwise projective-unitary gauge
-\cite[IV.3.4--IV.3.5, pp.~69--70]{Delaroche1972}.
+For the doubled endpoint, the
+quotient is $\mathbb C^2=C(\{0_+,0_-\})$ and the boundary trace measure is
+$p\delta_{0_+}+q\delta_{0_-}$. A marked isomorphism that fixes the
+quotient acts on the ideal by a pointwise projective-unitary gauge.
 The following corollary records the resulting marked and unmarked
 counts explicitly.
 
-\begin{corollary}[All marked algebras over the doubled endpoint {\cite[Corollary~8.3]{LupiniRecursive2026}}]\label{cor:rcl-doubled-complete}
+\begin{corollary}[All marked algebras over the doubled endpoint]\label{cor:rcl-doubled-complete}
 \uses{ex:rcl-multiplicity}
+\origin{\cite[Corollary~8.3]{LupiniRecursive2026}}
 Fix $N\geq2$. Every separable preliminary algebra marked over
 $X_N$ of Example~\ref{ex:rcl-multiplicity} is marked-isomorphic to
 exactly one algebra
@@ -2624,8 +2643,12 @@ The multiplier identity belongs to the pullback exactly when the
 zero summand has dimension zero, proving the unital assertion.
 \end{proof}
 
-\begin{example}[LogicArtificialis {\cite[Example~3.4, Corollary~8.3, Example~5.5, Example~7.9]{LupiniRecursive2026}}]\label{ex:la-rcl-doubled}
+\begin{example}\label{ex:la-rcl-doubled}
 \uses{thm:la-rcl-cech, thm:la-rcl-topology}
+\origin{\cite[Example~3.4, Corollary~8.3, Example~5.5, Example~7.9]{LupiniRecursive2026}}
+\source{\cite[Example~3.4 and Corollary~8.3]{LupiniRecursive2026};
+  \cite[Section~6, p.~147]{Vasilev1966}; \cite[Example~5.5]{LupiniRecursive2026};
+  see also \cite[Example~7.9]{LupiniRecursive2026}}
 For $N\geq2$ let $X_N=(0,1]\sqcup\{0_+,0_-\}$, where both endpoints are limits of
 $t\to0$, with weight $N$ on $(0,1]$ and $1$ at $0_\pm$. For $p,q\geq1$ with $p+q\leq N$ put
 \[
@@ -2635,22 +2658,18 @@ A^{(N)}_{p,q}=\{f\in C([0,1],M_N):f(0)=\operatorname{diag}(\lambda1_p,\mu1_q,0_{
 \begin{enumerate}
 \item Every separable preliminary algebra marked over $X_N$ is marked-isomorphic to exactly one
   $A^{(N)}_{p,q}$, so there are $N(N-1)/2$ marked classes and $\lfloor N^2/4\rfloor$
-  unmarked ones; the unital ones are those with $p+q=N$
-  \cite[Example~3.4 and Corollary~8.3]{LupiniRecursive2026}. The case $N=2$ is the
-  first example in \cite[Section~6, p.~147]{Vasilev1966}.
+  unmarked ones; the unital ones are those with $p+q=N$.
 \item On the cover $U_\pm=X_4\setminus\{0_\mp\}$, the chart algebras
   $\{f\in C([0,1],M_4):f(0)\in\mathbb CR\}$, for one projection $R$ of rank three,
   have the right local weighted spectra and the same overlap ideal $C_0((0,1],M_4)$,
   but no gauge on the overlap makes them glue: two three-dimensional subspaces of
-  $\mathbb C^4$ always meet, so the corona classes are never orthogonal
-  \cite[Example~5.5]{LupiniRecursive2026}.
+  $\mathbb C^4$ always meet, so the corona classes are never orthogonal.
 \item For $A_0=A^{(4)}_{2,2}$, with diagonal projections $P=\operatorname{diag}(1,1,0,0)$
   and $Q=\operatorname{diag}(0,0,1,1)$, and a unitary $W\in M_4$ with $WQW^*=P$, $\operatorname{Ad}W$ on the overlap is a cocycle with values in the
   sheaf $\mathcal G_{A_0}$ of marked automorphisms of $A_0$ that is not
   descent-admissible. Hence the forms of $A_0$ are classified by a proper subset of
   $\check H^1(X_4,\mathcal G_{A_0})$, in contrast with the classification of forms by torsors (compare
-  Example~\ref{ex:torsors-forms})
-  \cite[Example~7.9]{LupiniRecursive2026}.
+  Example~\ref{ex:torsors-forms}).
 \end{enumerate}
 \end{example}
 
@@ -2672,6 +2691,10 @@ $P\cdot WQW^*=P\neq0$.
 \begin{remark}[Finite boundary and one-dimensional NCCW data]
 \label{rem:rcl-finite-boundary}
 \uses{lem:rcl-interval-straightening}
+\source{see also \cite[Property~C*5 and Propositions~1--2, pp.~138--139]{Vasilev1966};
+  \cite[Lemma~3.10, p.~20, and pp.~59--62]{Dupre1979};
+  \cite[II.2.1--II.2.3, pp.~44--47]{Muller1990}; see also \cite[Example~1.5]{Phillips2007};
+  \cite[Theorem~6.1]{DupreGlazebrook2001}; \cite[Corollary~8.1]{DupreGlazebrook2001}}
 If $F=\{y_1,\ldots,y_s\}$, unitary conjugacy forgets the placement
 but retains exactly the multiplicities:
 \[
@@ -2700,22 +2723,18 @@ a zero summand of dimension $n-d$. Its stabiliser is precisely the
 displayed commutant unitary group. The ranks of the images of the
 central unit projections are locally constant, so these finitely many
 compact orbits are clopen components of $\operatorname{Hom}_*(B,M_n)$.
-This is classical finite-dimensional representation theory; compare
-\cite[Property~C*5 and Propositions~1--2, pp.~138--139]{Vasilev1966}
-for the unital case. Dupr\'e identifies the finite-dimensional
-homomorphism spaces as finite unions of compact homogeneous spaces
-and includes the simple-source zero-corner stabiliser
-\cite[Lemma~3.10, p.~20, and pp.~59--62]{Dupre1979}.
-M\"uller gives the general multiplicity-matrix and defect calculation
-\cite[II.2.1--II.2.3, pp.~44--47]{Muller1990}; deleting zero source
-columns reduces a noninjective homomorphism to the injective case
-treated there. Thus the configuration model is
+This is classical finite-dimensional representation theory: the spaces of
+homomorphisms are finite unions of compact homogeneous spaces. In the general
+calculation with multiplicity matrices and defects, deleting zero source
+columns reduces a noninjective homomorphism to the injective case.
+Thus the configuration model is
 entirely finite-dimensional in this case. In particular, the endpoint
 maps of dimension-drop intervals and one-dimensional NCCW building
 blocks are recorded by the same multiplicity vectors, or
 by multiplicity matrices when several target blocks occur. For the
 usual unital endpoint maps, the displayed inequality is an equality in
-each target block; compare \cite[Example~1.5]{Phillips2007}. The present
+each target block, as for the dimension drop intervals of
+Example~\ref{ex:dimension-drop-intervals}. The present
 invariant classifies the resulting marked building blocks themselves.
 In fact Lemma~\ref{lem:rcl-interval-straightening}, applied separately
 to each open interval, shows that every extension with these open
@@ -2726,22 +2745,23 @@ marked endpoint-incidence relation, positivity of an entry, rather
 than equality of the row sum, determines incidence. This statement
 concerns the building blocks, not connecting maps or inductive limits.
 
-Broader principal-bundle orbit geometry is developed by
-Dupr\'e--Glazebrook: their Stiefel theorem gives a locally trivial
-analytic principal bundle over the appropriate Banach-algebra
-Grassmannian \cite[Theorem~6.1]{DupreGlazebrook2001}.
+In a broader geometry of orbits, for Banach algebras, there is a locally trivial
+analytic principal bundle over the appropriate
+Grassmannian.
 It does not turn the full labelled configuration space into a single
 smooth orbit or supply a global lift on an arbitrary remainder;
-their smoothing corollary assumes that a continuous lift already
-exists \cite[Corollary~8.1]{DupreGlazebrook2001}.
+a lift can be smoothed there only when a continuous lift already
+exists.
 The support projection alone is insufficient here: the representations
 $(\lambda,\mu)\mapsto\lambda1_2$ and
 $(\lambda,\mu)\mapsto\operatorname{diag}(\lambda,\mu)$ have the same active
 projection but different multiplicities.
 \end{remark}
 
-\begin{example}[Endpoint matrices and dimension-drop $K$-theory {\cite[Example~8.5]{LupiniRecursive2026}}]\label{ex:rcl-nccw-computation}
+\begin{example}[Endpoint matrices and dimension-drop $K$-theory]\label{ex:rcl-nccw-computation}
 \uses{lem:rcl-interval-straightening}
+\origin{\cite[Example~8.5]{LupiniRecursive2026}}
+\source{\cite[Section~11.2]{Pedersen1999}; \cite[Example~1.5]{Phillips2007}}
 Let $B=\bigoplus_{j=1}^sM_{m_j}$, $D=\bigoplus_{i=1}^tM_{n_i}$,
 and let $\phi_0,\phi_1:B\to D$ be homomorphisms, possibly
 nonunital. The
@@ -2766,9 +2786,8 @@ gives the required isomorphism. Conversely, the limiting normalised
 trace along interval $i$, on the identity of block $j$ of $B$,
 is $m_jk^{(e)}_{ij}/n_i$, so the marked algebra recovers every entry.
 The endpoint incidence relation remembers only whether an entry is
-positive. This is an explicit specialisation of the classical NCCW
-construction \cite[Section~11.2]{Pedersen1999} and
-\cite[Example~1.5]{Phillips2007}.
+positive. This is an explicit specialisation of the construction of
+noncommutative CW complexes.
 
 Using rank-one projections as the $K_0$-bases of the finite matrix
 blocks, the six-term sequence of
@@ -2799,8 +2818,7 @@ the matrix is $(q,-p)$. If $g=\gcd(p,q)$, then
 The positive generator of the kernel is $(p/g,q/g)$.
 Thus $I_{2,3}$ has $(K_0,[1],K_1)=(\mathbb Z,1,0)$, whereas
 $I_{2,2}$ has $(\mathbb Z,2,\mathbb Z/2)$.
-These computations illustrate what the endpoint data retain; they
-are not asserted to be new.
+These computations illustrate what the endpoint data retain.
 \end{example}
 
 Permutations, changes of bases in multiplicity spaces, and
@@ -2809,8 +2827,8 @@ identifications. Collisions enlarge the commutant; escape of a
 label to infinity turns its summand into zero. Continuous
 choices of labels or unitaries need not exist. The quotient
 topology records these phenomena without such choices.
-Representation spaces with direct sums and unitary actions are
-also central to Niemiec's broader $m$-tower reconstruction theory \cite[Theorems~1.1 and~1.2]{Niemiec2021}.
+Representation spaces with direct sums and unitary actions
+also lead to a reconstruction of subhomogeneous algebras from $m$-towers.
 
 \subsubsection{Boundary fields and support}\label{sec:rcl-boundary-fields-and-support}
 
@@ -2850,7 +2868,8 @@ Here $C^*$-embedded is the standard topological term about
 bounded scalar functions; it is unrelated to the C*-algebra
 notation.
 
-\begin{theorem}[Boundary support criterion {\cite[Theorem~8.6]{LupiniRecursive2026}}]\label{thm:rcl-flat-support}
+\begin{theorem}[Boundary support criterion]\label{thm:rcl-flat-support}
+\origin{\cite[Theorem~8.6]{LupiniRecursive2026}}
 For a prescribed $X=U\sqcup F$ with $U$ open and $F$ closed,
 the pullback \eqref{eq:rcl-flat-pullback} realises its topology exactly
 when
@@ -2906,16 +2925,14 @@ for some such $g,h$. The acting boundary gauges are therefore
 \operatorname{res}_{U^*}C(\beta U,\operatorname{PU}(n))
 \subseteq C(U^*,\operatorname{PU}(n)).
 \]
-The restriction to gauges extending over the adjoining strata is
-already explicit in Dupr\'e's collar classification
-\cite[Corollary~9.2, pp.~55--56]{Dupre1979} and Evans's extension
-theorem \cite[Theorem~11.4 and the discussion on p.~61]{Evans1982}.
-Equation~\eqref{eq:rcl-flat-gauges} is its exact corona-coordinate
-formulation, without their geometric base hypotheses.
+Thus only the gauges that extend over the adjoining strata are allowed.
+Equation~\eqref{eq:rcl-flat-gauges} is the exact formulation of this restriction in
+corona coordinates, without geometric hypotheses on the base.
 The following example proves that enlarging this group can
 destroy the classification.
 
-\begin{example}[Boundary gauge versus Fell twisting {\cite[Example~8.7]{LupiniRecursive2026}}]\label{ex:rcl-sphere}
+\begin{example}[Boundary gauge versus Fell twisting]\label{ex:rcl-sphere}
+\origin{\cite[Example~8.7]{LupiniRecursive2026}}
 Take $U=\mathbb R^4$, $F=\{p\}$, and $n=m=2$.
 Identify $S^3$ with $\operatorname{SU}(2)$, and let
 $f:S^3\to\operatorname{PU}(2)$ be the quotient by $\{\pm1\}$.
@@ -3028,29 +3045,25 @@ section topology generated by
 $a\mapsto(\omega\mapsto a_\omega)$, for $a\in M$.
 It extends $\mathcal E$ over $U$.
 
-Magajna's Lemma~3.2 identifies $M(I)$ with the bounded section
-algebra, Lemma~3.4 supplies the continuous field over $\beta U$,
-and Remark~3.3 identifies its locally trivial case:
+The algebra $M(I)$ is identified with the algebra of bounded sections, and it gives
+a continuous field over $\beta U$. The locally trivial case is the following:
 $M(I)$ is $n$-homogeneous exactly when $\mathcal E$ has a finite
-open trivialising cover \cite[Lemma~3.2, Remark~3.3 and Lemma~3.4]{Magajna2009}. Thus local triviality
+open trivialising cover. Thus local triviality
 over $U$ alone does not justify a locally trivial $M_n$-bundle
 over $\beta U$.
 
-The distinction between finite type and singular compactification is
-also relevant to Chirvasitu's recent results. For locally trivial
-subhomogeneous bundles over normal bases, he characterises finite
-type by finite-type embeddings and by extension across an equivariant
-compactification
-\cite[Theorems~2.4--2.5]{ChirvasituObstructed2026}. The corresponding
-principal-bundle statement allows compact Lie structure groups
-\cite[Theorem~0.1]{ChirvasituCompactifications2026}. Taking the acting
-group to be trivial gives the nonequivariant comparison here.
+For locally trivial
+subhomogeneous bundles over normal bases, finite
+type is characterised by finite-type embeddings and by extension across a
+compactification; there is a corresponding
+statement for principal bundles with compact Lie structure groups, and both have equivariant forms.
 We do not assume that $\mathcal E$ has finite type; instead the canonical
 field $\mathcal D$ retains its possibly singular fibres over the remainder.
 The following compactness argument records a finite-dimensional model
 of each such fibre, refining the continuous-field description above.
 
-\begin{proposition}[Finite-dimensional boundary fibres {\cite[Proposition~9.1]{LupiniRecursive2026}}]\label{prop:rcl-central-fibres}
+\begin{proposition}[Finite-dimensional boundary fibres]\label{prop:rcl-central-fibres}
+\origin{\cite[Proposition~9.1]{LupiniRecursive2026}}
 For $a\in M$, let $\nu_a\in C(\beta U)$ extend
 $u\mapsto\|a(u)\|$. Then
 \begin{equation}\label{eq:rcl-fibre-norm}
@@ -3127,7 +3140,8 @@ summands. The abstract fibre alone need not fix them.
 The auxiliary matrix embeddings are not claimed to admit a
 continuous global choice.
 
-\begin{lemma}[Extension from a closed subset {\cite[Lemma~9.2]{LupiniRecursive2026}}]\label{lem:rcl-section-extension}
+\begin{lemma}[Extension from a closed subset]\label{lem:rcl-section-extension}
+\origin{\cite[Lemma~9.2]{LupiniRecursive2026}}
 Let $K$ be compact Hausdorff, let $\mathcal F\to K$ be a continuous Banach
 bundle with enough global continuous sections (every fibre element is
 the value of such a section), and let $L\subseteq K$ be closed. Then restriction is
@@ -3138,11 +3152,12 @@ surjective:
 \end{lemma}
 
 \begin{proof}
-This is the compact-base case of
-\cite[Vol.~I, Theorem~II.14.8, pp.~140--141]{FellDoran1988}, whose
-standing bundle hypotheses are given on p.~136. Compactness makes
+\source{\cite[Vol.~I, Theorem~II.14.8, pp.~140--141]{FellDoran1988};
+  \cite[Vol.~I, p.~136]{FellDoran1988}}
+This is the compact-base case of the Tietze extension theorem for Banach bundles.
+Compactness makes
 every continuous section on $L$ compactly supported. We include
-the Banach-bundle Tietze argument under the stated hypotheses.
+the argument under the stated hypotheses.
 Given a section $f$ on $L$ and
 $\varepsilon>0$, choose a global section through $f(x)$ for
 each $x\in L$. On a sufficiently small neighbourhood of $x$,
@@ -3182,8 +3197,8 @@ Lemma~\ref{lem:rcl-section-extension}, applied to the closed subset
 $U^*=\beta U\setminus U$. The first isomorphism theorem therefore
 gives the asserted corona identification.
 
-McConnell's Stone--Čech framework for $C_0(X)$-algebras gives
-a broader context for bounded-section compactifications \cite[Introduction]{McConnell2018}. Equation \eqref{eq:rcl-bundle-corona} uses the
+There is a broader framework of Stone--Čech compactifications for bounded sections of
+$C_0(X)$-algebras. Equation \eqref{eq:rcl-bundle-corona} uses the
 homogeneous hypothesis established above; it is not an
 identification asserted for arbitrary $C_0(X)$-algebras.
 
@@ -3207,7 +3222,8 @@ and, after a decomposition \eqref{eq:rcl-fibre-decomposition}, equals
 No local triviality or compactness of the total configuration
 space is required.
 
-\begin{theorem}[Geometric two-stratum classification {\cite[Theorem~9.3]{LupiniRecursive2026}}]\label{thm:rcl-geometric}
+\begin{theorem}[Geometric two-stratum classification]\label{thm:rcl-geometric}
+\origin{\cite[Theorem~9.3]{LupiniRecursive2026}}
 Fix $X=U\sqcup F$, with $U$ open, $F$ closed, and both
 second countable locally compact Hausdorff. Fix a locally trivial $M_n$-bundle
 $\mathcal E$ on $U$ and a locally trivial $M_m$-bundle
@@ -3277,11 +3293,8 @@ Separability and irreducible dimensions follow from the ideal
 and quotient as in Theorem~\ref{thm:rcl-topology}.
 \end{proof}
 
-This is an exact Busby-coordinate version of two-layer reconstruction.
-Dupr\'e's two-layer pasting and Evans's stratified extension theory
-already classify related bundle data with stratum-induced gauges
-\cite[Main Theorem and Corollary; Corollaries~9.2--9.3]{Dupre1979},
-\cite[Theorem~11.4]{Evans1982}. The present support equation tests
+This is an exact version of two-layer reconstruction in terms of Busby maps, with
+gauges induced from the strata. The support equation tests
 the prescribed primitive topology on all closed subsets of $U$;
 the canonical multiplier field also handles homogeneous open bundles
 that are not of finite type.
@@ -3372,18 +3385,15 @@ filtration in the reconstruction proof: the proof uses only the
 successive homogeneous quotients and the specified topology. It
 gives a finite description of the invariant, but the spaces of
 Busby homomorphisms need not have a finite numerical classification.
-For homogeneous algebras it is the classical $\operatorname{PU}(n)$-bundle
-classification; for the finite endpoint models above it reduces to
-multiplicity matrices. These are explicit parametrisations of
-previously studied classes, not new classification theorems for
-those classes. Vasil'ev's bounded mixed-rank construction covers
-the unital case, and Niemiec's proper pointed $m$-towers cover
-the bounded class, including nonunital algebras \cite[Theorem~4, pp.~153--155]{Vasilev1966}, \cite[Theorems~1.1 and~1.2]{Niemiec2021}. Niemiec additionally treats morphisms;
-the present invariant organises marked isomorphisms and exact
-extension coordinates.
+For homogeneous algebras it is the classification of
+Theorem~\ref{thm:matrix-bundles-cech}; for the finite endpoint models above it reduces to
+multiplicity matrices.
+The invariant organises marked isomorphisms and exact
+extension coordinates; it does not treat other morphisms.
 
-\begin{proposition}[Computing the Pedersen invariants {\cite[Proposition~10.1]{LupiniRecursive2026}}]\label{prop:rcl-rank-from-filtration}
+\begin{proposition}[Computing the Pedersen invariants]\label{prop:rcl-rank-from-filtration}
 \uses{def:rcl-imported-ranks}
+\origin{\cite[Proposition~10.1]{LupiniRecursive2026}}
 For the canonical filtration $(Y_\alpha,S_\alpha)$ of a marked
 algebra over $(X,w)$,
 \[
@@ -3403,9 +3413,8 @@ unbounded there.
 \end{proposition}
 
 \begin{proof}
-The first formulas are the definitions; compare
-\cite[Section~3.1 and Lemma~3.6]{CodenottiLupiniMilizia2026} for the bounds
-and terminal-stratum formula. On a residual
+\source{see also \cite[Section~3.1 and Lemma~3.6]{CodenottiLupiniMilizia2026}}
+The first formulas are the definitions. On a residual
 where the weight is at most $q$, its $q$-locus is open and has
 constant weight, so it disappears at the next derivative. Induction
 gives $w\leq n-j$ on $Y_j$. This proves termination by stage
@@ -3435,8 +3444,9 @@ does not turn it into a numerical algorithm. At limit stages one
 must use positive elements of the norm completion, rather than
 assume an ordinal rank is preserved by norm approximation.
 
-\begin{proposition}[Fell rank is not a weighted-spectrum invariant {\cite[Proposition~10.2]{LupiniRecursive2026}}]\label{prop:rcl-ranks-convergent}
+\begin{proposition}[Fell rank is not a weighted-spectrum invariant]\label{prop:rcl-ranks-convergent}
 \uses{prop:rcl-convergent-structure, def:rcl-imported-ranks}
+\origin{\cite[Proposition~10.2]{LupiniRecursive2026}}
 For the family $A_r$ of Proposition~\ref{prop:rcl-convergent-structure},
 \[
  \ell_P(A_r)=2,\qquad \mathrm{rk}_{P}(A_r)=\omega+1,
@@ -3471,33 +3481,33 @@ weight is one at $\infty$ and at least two at infinitely many
 points of $V$. Thus the weight is not locally constant at
 $\infty$, and $\infty\in\partial_1(V,w_a|_V)$. Its point
 rank, and hence the whole rank of this section, is at least
-$\omega+1$. Taking the minimum proves the lower bound without
-an external rank theorem.
+$\omega+1$. Taking the minimum proves the lower bound.
 The section $p$ has weight $r_n$ at $n$ and one at
 $\infty$; its point order at $\infty$ is one and its
 whole weighted rank is $\omega+1$. This gives the matching
 upper bound.
 \end{proof}
 
-\begin{proposition}[LogicArtificialis {\cite[Proposition~2.5, Proposition~2.6, Proposition~10.2]{LupiniRecursive2026}}]\label{prop:la-rcl-convergent}
-\uses{thm:la-rcl-recursive, def:la-spr-ranks}
+\begin{proposition}\label{prop:la-rcl-convergent}
+\uses{thm:la-rcl-recursive, def:la-spr-ranks, ex:rcl-unbounded}
+\origin{\cite[Proposition~2.5, Proposition~2.6, Proposition~10.2]{LupiniRecursive2026}}
+\source{\cite[Proposition~2.5]{LupiniRecursive2026}; \cite[Definition~6.1]{Niemiec2013};
+  \cite[Proposition~2.6]{LupiniRecursive2026}; \cite[Proposition~10.2]{LupiniRecursive2026}}
 Let $X_\infty=\{1,2,\ldots\}\cup\{\infty\}$ be the one-point compactification of the
 positive integers, with $w(n)=n$ and $w(\infty)=1$, and for projections $p_n\in M_n$ of
 ranks $1\leq r_n\leq n$ let $A_r=\bigoplus_nM_n+\mathbb C(p_n)_n\subseteq\prod_nM_n$.
 \begin{enumerate}
 \item Every separable preliminary algebra marked over $X_\infty$ is marked-isomorphic to some
   $A_r$, and $A_r\cong_XA_{r'}$ if and only if $r_n=r'_n$ for all but finitely many $n$;
-  so there are continuum many marked classes
-  \cite[Proposition~2.5]{LupiniRecursive2026}.
+  so there are continuum many marked classes.
 \item Each $A_r$ is AF, with $K_0(A_r)=\bigoplus_n\mathbb Z\oplus\mathbb Z$ and
   $K_1(A_r)=0$; it is unital exactly when $r_n=n$ eventually, and no $A_r$ is a
-  shrinking algebra in the sense of \cite[Definition~6.1]{Niemiec2013}. The positive
-  cone and the scale of $K_0$ depend on $r$
-  \cite[Proposition~2.6]{LupiniRecursive2026}.
+  shrinking algebra (Example~\ref{ex:rcl-unbounded}). The positive
+  cone and the scale of $K_0$ depend on $r$.
 \item $\ell_P(A_r)=2$ and $\operatorname{rk}_P(A_r)=\omega+1$, while
   $\operatorname{rk}_F(A_r)=1$ if $r_n=1$ eventually and $\operatorname{rk}_F(A_r)=\omega+1$
   otherwise. So the weighted spectrum, even when Hausdorff, does not determine the
-  Fell rank \cite[Proposition~10.2]{LupiniRecursive2026}.
+  Fell rank.
 \end{enumerate}
 \end{proposition}
 
@@ -3516,27 +3526,30 @@ act by unitaries in each $M_n$, which preserve the ranks, and equality in the co
 ignores finitely many $n$. A positive local section at $\infty$ of weight one exists
 exactly when $r_n=1$ eventually.
 
-\begin{remark}[Two strata, comparisons and an open problem]\label{rem:la-rcl-comparisons}
+\begin{remark}[Two strata and an open problem]\label{rem:la-rcl-comparisons}
 \uses{thm:la-rcl-topology, def:rsh-algebra, rem:dixmier-douady}
+\source{\cite[Theorems~8.6 and~9.3]{LupiniRecursive2026};
+  \cite[Example~8.7]{LupiniRecursive2026}; \cite[Theorem~4, pp.~153--155]{Vasilev1966};
+  \cite[Theorems~1.1 and~1.2]{Niemiec2021};
+  \cite[Theorem~3.1 and Proposition~3.4]{Lazar2008}; \cite[Main Theorem]{Dupre1979};
+  \cite[Theorem~11.4]{Evans1982}; \cite[II.2]{Muller1990};
+  \cite[Problem~11.1]{LupiniRecursive2026}}
 When both strata are homogeneous, the Busby invariant of
 Theorem~\ref{thm:la-rcl-topology} is a continuous field of boundary configurations
 over the Stone--Čech remainder of the open stratum, and the topology test becomes a
 support condition on this field; the extensions with prescribed layer bundles are
-classified by such fields modulo bundle automorphisms
-\cite[Theorems~8.6 and~9.3]{LupiniRecursive2026}. Over $S^4$ with weight $2$, the
+classified by such fields modulo bundle automorphisms. Over $S^4$ with weight $2$, the
 algebras $C(S^4,M_2)$ and the sections of the bundle clutched by a generator of
-$\pi_3(\operatorname{PU}(2))$ are not marked-isomorphic \cite[Example~8.7]{LupiniRecursive2026},
+$\pi_3(\operatorname{PU}(2))$ are not marked-isomorphic,
 although $H^3(S^4,\mathbb Z)=0$, so that the Dixmier--Douady class of
-Remark~\ref{rem:dixmier-douady} cannot tell them apart. Earlier classifications cover parts of this
-problem: unital algebras with a bound on the dimensions \cite[Theorem~4,
-pp.~153--155]{Vasilev1966}, the recursive subhomogeneous algebras of
+Remark~\ref{rem:dixmier-douady} cannot tell them apart. Other classifications cover parts of this
+problem: unital algebras with a bound on the dimensions, the recursive subhomogeneous algebras of
 Definition~\ref{def:rsh-algebra}, the subhomogeneous algebras through proper pointed
-$m$-towers \cite[Theorems~1.1 and~1.2]{Niemiec2021}, Hausdorff spectra with unbounded
-dimension \cite[Theorem~3.1 and Proposition~3.4]{Lazar2008}, and variable-fibre bundles
-\cite[Main Theorem]{Dupre1979}, \cite[Theorem~11.4]{Evans1982}, \cite[II.2]{Muller1990}.
-The preprint asks for a coefficient defined directly from $(X,w)$, with a geometric
+$m$-towers, Hausdorff spectra with unbounded
+dimension, and bundles whose fibres vary.
+It is an open problem to find a coefficient defined directly from $(X,w)$, with a geometric
 compatibility condition, whose global objects form a groupoid equivalent to
-$\mathsf{PF}(X,w)$ \cite[Problem~11.1]{LupiniRecursive2026}.
+$\mathsf{PF}(X,w)$.
 \end{remark}
 
 The two choices $r_n=1$ and $r_n=n$ already prove the
@@ -3547,8 +3560,7 @@ $(\omega+1,\omega+1)$. Thus the frank also fails dramatically
 to recover the full invariant.
 
 The failure of weighted-spectrum determination already follows from
-Busby's bounded examples $B_2,B_3$
-\cite[Section~7, p.~98]{Busby1968}. With $I_2=c_0(\mathbb N,M_2)$ and
+two bounded examples $B_2,B_3$. With $I_2=c_0(\mathbb N,M_2)$ and
 $e=e_{11}$, these are
 \[
  B_2=I_2+\mathbb C(e,e,\ldots),\qquad
@@ -3561,19 +3573,18 @@ at $\infty$ converges to $\lambda1_2$, for $\lambda>0$,
 and therefore has rank two on a tail. Thus $\infty$ is not a Fell
 point. The same derivative calculation as above gives
 $\mathrm{rk}_{F}(B_2)=1$ and $\mathrm{rk}_{F}(B_3)=\omega+1$ under
-Definition~\ref{def:rcl-imported-ranks}. These ordinal values use our
-normalisation; Busby's examples supply the older rank-one obstruction.
+Definition~\ref{def:rcl-imported-ranks}.
 
-More generally, that rank-one obstruction is classical multiplicity
-theory. Archbold proves that upper multiplicity one is equivalent to
-Fell's condition \cite[Theorem~4.6, p.~134]{Archbold1994}.
-In Lazar's scaled-bundle coordinates, upper and lower multiplicities
+More generally, that rank-one obstruction is one of
+multiplicity. Upper multiplicity one is equivalent to
+Fell's condition (Theorem~\ref{thm:upper-multiplicity}).
+In the coordinates of scaled bundles, upper and lower multiplicities
 along a convergent net are the limsup and liminf of the local embedding
-ranks \cite[Theorem~4.3 and Corollary~4.4, pp.~428--429]{Lazar2008}.
+ranks.
 For the sequence of isolated points in this example those ranks are
-$r_n$. The eventual-rank-one criterion therefore agrees with that
-earlier theory; the values $1$ and $\omega+1$ above compute the
-different ordinal Fell-rank invariant under our stated normalisation.
+$r_n$. The eventual-rank-one criterion therefore agrees with the one by upper
+multiplicity; the values $1$ and $\omega+1$ above compute the
+different ordinal Fell-rank invariant under the stated normalisation.
 
 For the doubled-endpoint algebra $A_{p,q}$, the same elementary
 argument gives point Fell rank one at the first endpoint exactly
@@ -3604,10 +3615,9 @@ class is the Busby invariant. The localised-kernel topology
 condition holds because this is the actual algebra. This describes
 how to extract the invariant from a concrete representation model;
 it does not assert that the weighted dual alone determines it.
-The group-rank framework and the specific dihedral, $SU(2)$,
-and compact examples are compared with \cite[Sections~3 and~6.2]{CodenottiLupiniMilizia2026}; the
-general compact-factor calculations below recover and extend that
-paper's dihedral, $SU(2)$, and compact-factor examples.
+The ranks of these algebras are treated in Section~\ref{sec:ranks-moore-groups}; the
+calculations below for a general compact factor recover and extend its
+examples with the infinite dihedral group, $SU(2)$, and compact factors.
 
 For an abelian locally compact second countable group $H$ and
 a compact metrizable group $K$, Pontryagin duality and
@@ -3629,18 +3639,16 @@ groups. For instance $C^*(S_3)=\mathbb C\oplus\mathbb C\oplus M_2$ has
 $(\ell_P,\mathrm{rk}_{P},\mathrm{rk}_{F})=(1,2,1)$, whereas $SU(2)$, whose
 irreducible degrees are $1,2,3,\ldots$, gives $(1,\omega,1)$.
 
-\begin{example}[The infinite dihedral group {\cite[Example~10.3]{LupiniRecursive2026}}]\label{ex:rcl-dihedral-invariant}
+\begin{example}[The infinite dihedral group]\label{ex:rcl-dihedral-invariant}
 \uses{def:rcl-imported-ranks}
+\origin{\cite[Example~10.3]{LupiniRecursive2026}}
+\source{\cite[Proposition~1.1, Theorem~1.3 and its proof, pp.~279--280]{RaeburnSinclair1989};
+  \cite[Section~3, pp.~71--73]{Pedersen1968};
+  \cite[Example after Theorem~1.4, pp.~134--135]{Pedersen1966}}
 Let $D_\infty=\mathbb Z\rtimes C_2$, with inversion action.
-Its interval model is classical: Raeburn--Sinclair identify the
-unital two-projection algebra $C^*(C_2*C_2)$ with this algebra,
-up to the reparametrisation $x=\cos^2(t/2)$
-\cite[Proposition~1.1, Theorem~1.3 and its proof,
-pp.~279--280]{RaeburnSinclair1989}.
-They credit the description to Pedersen
-\cite[Section~3, pp.~71--73]{Pedersen1968}, who treats the
-two-projection example already used in
-\cite[Example after Theorem~1.4, pp.~134--135]{Pedersen1966}.
+Its interval model is classical: the universal unital C*-algebra generated by two
+projections, $C^*(C_2*C_2)$, is identified with this algebra,
+up to the reparametrisation $x=\cos^2(t/2)$ (compare Example~\ref{ex:two-projections}).
 
 We record its coordinates to extract the present invariant.
 The two-dimensional representations are
@@ -3688,12 +3696,12 @@ Interior points have the usual local rank-one sections. Finally,
  \qquad [1]=(1,1,1,1),\qquad K_1=0,
 \]
 with positive cone the intersection with $\mathbb Z_{\geq0}^4$.
-This is the NCCW computation above specialised to a classical
-group algebra, rather than a new description of that algebra.
+This is the computation of Example~\ref{ex:rcl-nccw-computation} specialised to
+the group algebra.
 \end{example}
 
 For $G=D_\infty^m\times K$, tensoring these concrete fields
-and then applying Peter--Weyl gives the whole invariant: trivial
+and then applying the Peter--Weyl theorem gives the whole invariant: trivial
 matrix bundles on the product strata, diagonal face embeddings
 obtained by tensoring the endpoint maps, and the resulting
 compatible maps at their intersections. In the component labelled
@@ -3714,8 +3722,8 @@ Therefore, for $m\geq0$,
  \omega(m+1),&\{d_\pi\}\text{ unbounded}.
  \end{cases}
 \end{equation}
-These recover and extend the dihedral-product and $SU(2)$-product
-rank computations in \cite[Section~6.2]{CodenottiLupiniMilizia2026}, with the attaching maps made
+These recover and extend the rank computations of Section~\ref{sec:ranks-moore-groups} for
+products with the infinite dihedral group and with $SU(2)$, with the attaching maps made
 explicit in the present coordinates.
 
 \subsubsection{Finite actions and branching multiplicities}\label{sec:rcl-finite-actions-and-branching-multiplicities}
@@ -3747,19 +3755,12 @@ Indeed the induced matrices depend continuously on the base point
 in such a slice, and induction in stages gives
 $\operatorname{Ind}_L^F\sigma
  =\operatorname{Ind}_K^F\operatorname{Ind}_L^K\sigma$.
-This is the finite-action calculation used in
-\cite[Lemmas~6.5 and~6.7]{CodenottiLupiniMilizia2026}.
 For groups with an open normal abelian subgroup of finite index,
-Raeburn's earlier dual-topology criterion describes precisely the
-converging-character, stabiliser, and induced-representation mechanism,
-including projective little-group data
-\cite[Proposition~1, pp.~631--633]{Raeburn1982}.
-His nontrivial $M_2$-bundle on the torus
-\cite[Proposition~7 and the following Remark,
-pp.~635--637]{Raeburn1982} and mixed-rank matrix-field model
-over a triangle \cite[Proposition~8, pp.~637--643]{Raeburn1982}
-are also direct predecessors for the twisting and branching
-illustrated here.
+the criterion for convergence in the dual describes precisely this mechanism of
+converging characters, stabilisers, and induced representations,
+including projective little-group data.
+Such group C*-algebras can give a nontrivial $M_2$-bundle on the torus,
+or fields of matrices over a triangle in which the dimension of the fibre changes.
 
 Thus finite-group character tables compute the local multiplicity
 part of the invariant. Global stabiliser-stratum topology and
@@ -3786,12 +3787,12 @@ to incidence alone and the calculations needed beyond the weights.
 
 \subsubsection{What the classification establishes}\label{sec:rcl-what-the-classification-establishes}
 
-The three main results have distinct roles. Theorem~A characterises
+The three main results have distinct roles. Theorem~\ref{thm:la-rcl-gluing}(2) characterises
 effective descent of open chart ideals by corona orthogonality,
-starting from the binary Busby criterion. Theorem~B assembles
+starting from the binary criterion in part~(1). Theorem~\ref{thm:la-rcl-recursive} assembles
 classical homogeneous and extension correspondences into recursive
 coefficient objects with a prescribed-topology test and limit
-completion. Theorem~C is their formal descent consequence, recording
+completion. Theorem~\ref{thm:la-rcl-cech} is their formal descent consequence, recording
 the resulting exact isomorphism classes as
 $\check{\mathbb H}^0_{\mathrm{ad}}(X,\mathfrak P_w)$.
 Thus \emph{cohomological} refers to a cover-and-descent organisation of
@@ -3909,40 +3910,36 @@ classification remains valid without a uniform configuration model.
 
 A natural next problem is to describe boundary representation data for
 these accumulated ideals and compare the resulting signed localisation
-with representation-space approaches such as \cite[Theorems~1.1 and~1.2]{Niemiec2021}. Any such
+with the approaches by spaces of representations. Any such
 description must preserve exact isomorphism and the supported
 restriction domains. Stabilisation and arbitrary boundary conjugacy
 cannot be substituted: Example~\ref{ex:rcl-sphere} shows that doing so
 erases classical Fell twisting.
 
-This problem should be distinguished from M\"uller's question of
-extending his bounded representation-semigroup duality to unbounded
-finite dimensions \cite[III.3, pp.~81--82]{Muller1990}.
-He identifies the difficulty of selecting the correct compatible
-section algebra. Our exact ideal recursion neither constructs that
-unbounded semigroup-bundle duality nor settles his structure-map
-classification problem; it retains the actual accumulated coronas.
+This problem should be distinguished from that of
+extending the duality with semigroups of representations from bounded to unbounded
+finite dimensions, where the difficulty is to select the correct compatible
+section algebra. The exact ideal recursion neither constructs such an
+unbounded duality with bundles of semigroups nor settles the classification of its
+structure maps; it retains the actual accumulated coronas.
 
-On suitable smooth fixed-type loci, the Stiefel connections and
-curvature constructions of Dupr\'e--Glazebrook--Previato provide
-possible differential coordinates
-\cite[Sections~4--8]{DupreGlazebrookPreviato2010}. No smooth structure
+On suitable smooth fixed-type loci, Stiefel connections and
+their curvature provide
+possible differential coordinates. No smooth structure
 on the whole remainder or configuration field follows. Real
 Chern--Weil classes alone already miss the $\mathbb Z/n$ twisting
 over $S^2$: for $\operatorname{PU}(n)$ there is no degree-one invariant
 polynomial on $\mathfrak{su}(n)$, while higher classes have degree
 at least four. This says nothing against the full bundle with
 connection. A tensor-categorical approach would require additional
-structure, such as the conjugates and tensor hypotheses used in
-\cite[Section~2, especially Proposition~2.32]{Zito2007}; no such
+structure, such as conjugates and tensor products; no such
 enhancement of $\mathfrak P_w$ is asserted here.
-Vasselli's tensor-category models supply relevant examples of the
-additional structure: normaliser-cocycle lifting governs embeddings
-into vector bundles \cite[Theorems~7.2 and~7.6]{Vasselli2009}, while
-his presheaf duality assumes simple units and an embedding into a
-Hilbert presheaf. Its liftability obstruction and gerbe formulation
-are developed in \cite[Theorems~5.6--5.7 and Section~6]{Vasselli2015}.
-These are earlier realisation problems with their own hypotheses,
+Models by tensor categories give examples of the
+additional structure: the lifting of cocycles in a normaliser governs embeddings
+into vector bundles, while the
+duality for presheaves assumes simple units and an embedding into a
+Hilbert presheaf, with an obstruction to liftability that can be expressed by gerbes.
+These are realisation problems with their own hypotheses,
 rather than consequences of the isomorphism groupoid constructed here.
 
 Finally, the present results concern a groupoid of objects and
@@ -3950,3 +3947,133 @@ isomorphisms. General *-homomorphisms need not induce maps of primitive
 spectra, so the classification does not automatically extend to a
 contravariant equivalence on all morphisms. Developing that functorial
 theory remains a separate task.
+
+\history
+
+The C*-algebras whose irreducible representations all have the same finite dimension were described by matrix
+bundles in 1961, by Fell \cite{Fell1961} and by Tomiyama and Takesaki \cite{TomiyamaTakesaki1961}. Vasil'ev took up in
+1966 the algebras whose irreducible representations have different finite dimensions. The article describes the
+representations of a finite-dimensional algebra by their multiplicities
+\cite[Property~C*5 and Propositions~1--2, pp.~138--139]{Vasilev1966}, finds $n$ classes of bundles over $S^2$, up to an
+equivalence that may also move the base \cite[Section~5, p.~147]{Vasilev1966}, has the case $N=2$ of
+Example~\ref{ex:la-rcl-doubled} as an example \cite[Section~6, p.~147]{Vasilev1966}, and treats the algebras with unit and
+bounded dimensions \cite[Theorem~4, pp.~153--155]{Vasilev1966}.
+
+The passage from the strata to the whole algebra is a problem of extensions. Busby classified the extensions of C*-algebras
+in 1968 by homomorphisms into the corona \cite[Proposition~4.2 and Theorem~4.3]{Busby1968}, studied when two
+extensions are equivalent \cite[Proposition~5.1]{Busby1968}, and determined the topology of the primitive ideal space
+\cite[Theorem~6.3, p.~94]{Busby1968}, of which Lemma~\ref{lem:rcl-closure} is a localised form. The same article has two examples close
+to Proposition~\ref{prop:la-rcl-convergent}. The extensions of $\mathbb C$ by $c_0(\mathbb N,M_2)$ fall into seven
+classes of weak equivalence \cite[Section~7, especially Lemmas~7.1 and~7.3, pp.~95--98]{Busby1968}, and two algebras $B_2$ and
+$B_3$ show that the primitive ideal space with the dimensions does not determine the algebra
+\cite[Section~7, p.~98]{Busby1968}. Delaroche studied extensions in a memoir of 1972. The extensions of $\mathbb C$ by
+$c_0(\mathbb N,K(H))$, for $H$ infinite-dimensional, are classified there by sequences of ranks
+\cite[VIII.7, pp.~135--136]{Delaroche1972}, the equivalence used in Corollary~\ref{cor:rcl-doubled-complete} is the
+semi-equivalence of \cite[IV.3.4--IV.3.5, pp.~69--70]{Delaroche1972}, and Lemma~\ref{lem:rcl-interval-straightening} can
+be derived from the results on the extension and uniqueness of gauges
+\cite[V.2.1, V.2.3(ii), V.2.9, and VI.3.3, pp.~75--77, 81--82, 95--96]{Delaroche1972}. The text proves it directly.
+
+Dupr\'e developed a classification of bundles of finite-dimensional algebras whose fibre may vary, by successive extensions over
+the strata \cite[Main Theorem and Corollary, p.~6]{Dupre1979}. The memoir of 1979 describes the spaces of homomorphisms
+between the fibres \cite[Lemma~3.10, p.~20, and pp.~59--62]{Dupre1979}, pastes bundles along directed cocycles of
+embeddings \cite[pp.~33--37]{Dupre1979}, and classifies extensions over a collar by the gauges that extend over the
+adjoining strata \cite[Corollary~9.2, pp.~55--56]{Dupre1979}; for two strata see
+\cite[Main Theorem and Corollary; Corollaries~9.2--9.3]{Dupre1979}. Evans gave in 1982 an exact classification of
+stratified bundles, in connection with compact transformation groups
+\cite[Section~11, especially Theorem~11.4]{Evans1982}, \cite[Theorem~11.4 and the discussion on p.~61]{Evans1982}.
+M\"uller established in 1990 a duality between the algebras with bounded dimensions and certain bundles over semigroups of
+representations, described the embeddings of finite-dimensional algebras by multiplicity matrices and defects
+\cite[II.2.1--II.2.3, pp.~44--47]{Muller1990},
+classified bundles with varying finite-dimensional fibres \cite[II.2]{Muller1990}, and asked for an extension of the
+duality to unbounded finite dimensions \cite[III.3, pp.~81--82]{Muller1990}.
+
+Phillips introduced the recursive subhomogeneous algebras in an article of 2007
+\cite[Definition~1.1]{Phillips2007}. In a longer arXiv version of 2013 of a later article, Niemiec defined the shrinking algebras
+\cite[Definition~6.1]{Niemiec2013} and described them by towers of representation spaces; the theorem covers the algebra of
+Example~\ref{ex:rcl-unbounded} \cite[Theorem~6.5]{Niemiec2013}. The article, published in 2021, describes the algebras with
+bounded dimensions, with or without unit, and their homomorphisms, by proper pointed towers
+\cite[Theorems~1.1 and~1.2]{Niemiec2021}. Lazar described in 2008 the algebras with Hausdorff spectrum
+and finite-dimensional irreducible representations of unbounded dimension by sections of Banach bundles
+\cite[Theorem~3.1 and Proposition~3.4]{Lazar2008}, and computed multiplicities along nets
+\cite[Theorem~4.3 and Corollary~4.4, pp.~428--429]{Lazar2008}. That upper multiplicity one is equivalent to Fell's condition
+was proved by Archbold \cite[Theorem~4.6, p.~134]{Archbold1994}. The classification of AF algebras to which
+Remark~\ref{rem:rcl-preliminary-spaces-and-their-filtration} refers is due to Elliott
+\cite[Sections~2--3 and Theorems~4.3, 5.1, and~5.5]{Elliott1976}.
+
+The results of this section are due to LogicArtificialis, in a preprint posted on Zenodo in October 2026
+\cite{LupiniRecursive2026}, which the text follows. It has not been refereed. Theorems~\ref{thm:rcl-cover-gluing},
+\ref{thm:rcl-recursive} and~\ref{thm:rcl-complete-cech} are its three main theorems, there called Theorems~A, B and~C, and the question
+in Remark~\ref{rem:la-rcl-comparisons} is \cite[Problem~11.1]{LupiniRecursive2026}. The weighted spaces, their stratification
+and the ranks come from another preprint of LogicArtificialis
+\cite[Definition~2.1]{LupiniPreliminary2026}, \cite[Definition~4.1]{LupiniPreliminary2026}, and from a third with
+Codenotti and Milizia, where a single weight is used \cite[Definition~3.4]{CodenottiLupiniMilizia2026}. The conventions
+on the ranks are those of \cite[Sections~3.1--3.3]{CodenottiLupiniMilizia2026}. For the stratification see
+\cite[Section~3.1]{CodenottiLupiniMilizia2026}, for the Pedersen rank
+\cite[Sections~3.1 and~3.2]{CodenottiLupiniMilizia2026}, for the bounds of
+Proposition~\ref{prop:rcl-rank-from-filtration} \cite[Section~3.1 and Lemma~3.6]{CodenottiLupiniMilizia2026}, and
+for the Fell rank \cite[Section~3.3]{CodenottiLupiniMilizia2026},
+\cite[Lemmas~3.7, 3.9, 3.17, and~3.18, Corollary~3.21, and Proposition~5.1]{CodenottiLupiniMilizia2026}. These preprints have
+not been refereed either. The hyperspace in the proof of Lemma~\ref{lem:rcl-weight-basic} is that of Fell
+\cite[Theorem~1, p.~473]{Fell1962}, \cite[Remark~(III), p.~474, and Lemma~2, pp.~474--475]{Fell1962}. That sober spaces are the spaces
+whose closed subspaces are Baire is from a note of Hofmann \cite[Proposition~1.8 and Corollary~1.9]{Hofmann1980}, as is the
+statement on prime ideals \cite[Corollary~1.10]{Hofmann1980}; the theorem behind
+Proposition~\ref{prop:rcl-canonical-filtration} is attributed there to Isbell \cite[Theorem~F (Isbell), p.~267]{Hofmann1980}. For the
+other facts on spectra, multipliers and hereditary subalgebras see
+\cite[Proposition~II.6.5.6 and Corollary~II.6.5.7]{Blackadar2006}, \cite[Theorem~II.7.3.9]{Blackadar2006} and
+\cite[Section~II.7.6, especially II.7.6.14]{Blackadar2006}. The formalism of ideals and subquotients is that of Meyer and
+Nest for algebras over a topological space \cite[Lemma~2.15]{MeyerNest2009}.
+
+The voltages of Definition~\ref{def:rcl-voltage} are due to Di Liberti and Lupini, in a preprint that has not been refereed
+\cite[Definitions~2.1 and~2.3]{DiLibertiLupini2026}, where multipliers are among the examples
+\cite[Section~7.2, Proposition~7.1, and Theorem~3.14(1)]{DiLibertiLupini2026}. The extension of nondegenerate homomorphisms to the
+multipliers is a case of a statement on Hilbert modules
+\cite[Proposition~2.1, pp.~15--16]{Lance1995}, \cite[Proposition~2.5, pp.~18--19]{Lance1995}. For ideals of a given
+algebra, Ara and Mathieu proved in 2010 that the multipliers of a sum are the pullback of the multipliers, also for bounded families, with
+the mixed identity in Lemma~3.3 \cite[Proposition~3.4 and Remark~3.5]{AraMathieu2010}. They attribute to Somerset the example with sequences in
+$M_2$ \cite[Remark~6.8, p.~33]{AraMathieu2010}. Pushouts along an ideal were
+studied in 1999, by Pedersen \cite[Theorem~5.3 and Example~5.4, pp.~278--280]{Pedersen1999} and by Eilers, Loring and Pedersen
+\cite[Section~2.1, Proposition~4.2 and Corollary~4.3, pp.~79--80, 88--90]{EilersLoringPedersen1999}, for a
+nondegenerate map; the second article also describes arbitrary homomorphisms into a fixed algebra by the idealizer of the
+image, in Theorem~2.4.
+
+The terms of descent are those of Giraud's book. Isomorphisms form sheaves in a prestack \cite[II.1.2.3(i), p.~68]{Giraud1971}, the
+associated stack is constructed in \cite[II.1.4.1(ii), II.1.4.5, and II.2.1.3--II.2.1.3.2, pp.~72--77]{Giraud1971} and
+\cite[II.2.2.3--II.2.2.5, pp.~79--81]{Giraud1971}, and the objects locally isomorphic to a given one are classified by torsors
+\cite[III.2.5.1--III.2.5.2, pp.~151--152]{Giraud1971}; for torsors and cocycles see
+\cite[III.2.3.1.1, pp.~140--141]{Giraud1971}, \cite[III.2.4.2, p.~148]{Giraud1971} and
+\cite[III.3.6.3--III.3.6.5, pp.~172--174]{Giraud1971}. The Stacks Project has the same notions
+\cite[Tags 003S and~0049]{StacksProject}, \cite[Tag~02ZI]{StacksProject}, with the construction by covers
+\cite[Tag~02ZN, in Section~02ZM]{StacksProject}, \cite[Tags 02ZC, 02ZM, and 02ZO]{StacksProject}. The homogeneous case and the
+triviality of bundles over collars follow Husemoller
+\cite[Chapter~5, Definition~2.6 and Theorems~2.7 and~3.2; Chapter~4, Definition~10.5 and Theorems~12.2 and~12.4]{Husemoller1994},
+\cite[Chapter~4, p.~50 and Corollary~10.3, p.~53]{Husemoller1994}. The comparison with limits of Banach bundles is with
+theorems of Galanis and Vassiliou of 2004 \cite[pp.~24--29]{GalanisVassiliou2004}. Polish covers are taken from two
+articles of Bergfalk, Lupini and Panagiotopoulos \cite[Section~1.1]{BergfalkLupiniPanagiotopoulos2024a},
+\cite[Definition~2.11]{BergfalkLupiniPanagiotopoulos2024b}, the second of which treats \v{C}ech cohomology
+\cite[Proposition~2.7, Definition~2.11, Theorem~2.12, and Corollary~5.8]{BergfalkLupiniPanagiotopoulos2024b}.
+
+For the multipliers of a homogeneous algebra as bounded sections the text uses results of Magajna of 2009
+\cite[Lemma~3.2, Remark~3.3 and Lemma~3.4]{Magajna2009}. Two arXiv preprints of Chirvasitu of 2026, which have not been refereed,
+characterise bundles of finite type by embeddings and by extension to compactifications
+\cite[Theorems~2.4--2.5]{ChirvasituObstructed2026}, \cite[Theorem~0.1]{ChirvasituCompactifications2026}, and McConnell gave a
+Stone--\v{C}ech theorem for algebras over a space \cite[Introduction]{McConnell2018}. The extension of sections from a closed
+set is a case of a theorem in the book of Fell and Doran, for bundles as defined in \cite[Vol.~I, p.~136]{FellDoran1988}
+\cite[Vol.~I, Theorem~II.14.8, pp.~140--141]{FellDoran1988}. The algebras in Example~\ref{ex:rcl-nccw-computation} are cases of the noncommutative CW complexes
+\cite[Section~11.2]{Pedersen1999} and of the recursive algebras of Phillips \cite[Example~1.5]{Phillips2007}. Dupr\'e and
+Glazebrook studied orbits of this kind in Banach algebras \cite[Theorem~6.1]{DupreGlazebrook2001}, with a statement on smooth lifts
+\cite[Corollary~8.1]{DupreGlazebrook2001}, and with Previato the connections and their curvature
+\cite[Sections~4--8]{DupreGlazebrookPreviato2010}. The categorical models mentioned at the end are those of Zito
+\cite[Section~2, especially Proposition~2.32]{Zito2007} and Vasselli \cite[Theorems~7.2 and~7.6]{Vasselli2009},
+\cite[Theorems~5.6--5.7 and Section~6]{Vasselli2015}.
+
+The algebra generated by two projections was treated by Pedersen in the 1960s, as an example
+\cite[Example after Theorem~1.4, pp.~134--135]{Pedersen1966} and with a description by functions into matrices
+\cite[Section~3, pp.~71--73]{Pedersen1968}. Raeburn and Sinclair, who credit the description to Pedersen, identified it with the
+C*-algebra of the infinite dihedral group \cite[Proposition~1.1, Theorem~1.3 and its proof, pp.~279--280]{RaeburnSinclair1989}. For groups with an
+open normal abelian subgroup of finite index, Raeburn described in 1982 the convergence in the dual
+\cite[Proposition~1, pp.~631--633]{Raeburn1982}, and gave the examples of the bundle on the torus
+\cite[Proposition~7 and the following Remark, pp.~635--637]{Raeburn1982} and of the triangle
+\cite[Proposition~8, pp.~637--643]{Raeburn1982}. The ranks of the infinite dihedral group, of $SU(2)$ and of their products with
+compact groups were computed in the preprint with Codenotti and Milizia
+\cite[Sections~3 and~6.2]{CodenottiLupiniMilizia2026}, \cite[Section~6.2]{CodenottiLupiniMilizia2026}, which also has the calculation for
+finite actions \cite[Lemmas~6.5 and~6.7]{CodenottiLupiniMilizia2026}.

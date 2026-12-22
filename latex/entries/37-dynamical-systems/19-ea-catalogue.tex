@@ -2,20 +2,22 @@
 
 Extremely amenable groups arise from concentration of measure, from structural
 Ramsey theory, and as stabilisers inside groups whose universal minimal flow
-is metrizable. This section collects the main examples; groups and
-topologies are as in the cited sources.
+is metrizable. This section collects the main examples. Isometry groups of Banach
+spaces carry the strong operator topology.
 
-\begin{theorem}[Pestov \cite{Pestov2002}]\label{thm:pestov-urysohn}
+\begin{theorem}[Isometries of the Urysohn space]\label{thm:pestov-urysohn}
 \uses{def:ea}
+\origin{\cite{Pestov2002}}
 The isometry group $\mathrm{Iso}(\mathbb{U})$ of the Urysohn universal
 complete separable metric space $\mathbb{U}$, with the compact-open topology, is
 extremely amenable. The same holds for sufficiently homogeneous generalised
-Urysohn metric spaces, and together with a theorem of Uspenskij this shows that
-every topological group embeds into an extremely amenable group.
+Urysohn metric spaces. Every topological group embeds into the isometry group of
+such a space, and so every topological group embeds into an extremely amenable group.
 \end{theorem}
 
-\begin{theorem}[Giordano--Pestov \cite{GiordanoPestov2007}]\label{thm:giordano-pestov}
+\begin{theorem}[Automorphism groups, isometry groups, full groups and unitary groups]\label{thm:giordano-pestov}
 \uses{def:ea, def:von-neumann-algebra}
+\origin{\cite{GiordanoPestov2007}}
 \begin{enumerate}
 \item The group of measure-preserving automorphisms of a standard Lebesgue
   space with a non-atomic measure, with the weak topology, is extremely
@@ -34,12 +36,11 @@ every topological group embeds into an extremely amenable group.
 
 \begin{remark}[Groups of measurable maps]\label{rem:l0}
 \uses{def:ea, thm:glasner-monothetic}
+\source{\cite{GiordanoPestov2007}}
 The group $L^0(I,U(1))$ of measurable maps from the unit interval to the circle
-group, with the topology of convergence in measure, is extremely amenable. This
-was proved by Glasner and, independently and unpublished, by Furstenberg and
-Weiss; see \cite{GiordanoPestov2007}. Glasner also constructed an
-infinite monothetic extremely amenable Polish group
-(Theorem~\ref{thm:glasner-monothetic}).
+group, with the topology of convergence in measure, is extremely amenable.
+Theorem~\ref{thm:glasner-monothetic} gives an infinite monothetic extremely amenable
+Polish group.
 \end{remark}
 
 \subsection{Additive groups of \texorpdfstring{$L^p$}{Lp} for \texorpdfstring{$0<p<1$}{0<p<1}}\label{sec:wlp}
@@ -47,15 +48,11 @@ infinite monothetic extremely amenable Polish group
 For $0<p<1$ the additive group of $L^p([0,1];\mathbb{R})$ has no nontrivial
 compact subgroup, so it is not a Lévy group, yet it is extremely amenable: the
 measures that witness concentration are spread over cubes of dyadic step
-functions instead of the Haar measures of compact subgroups. This is the
-concentration method of Gromov and Milman \cite{GromovMilman1983} in the form of
-Pestov's Lévy nets converging to invariance \cite[Theorems~5.1 and~5.7]{Pestov2010}.
-The results of this subsection are from a preprint of Lupini posted on Zenodo
-\cite{LupiniLp2026}, which has not been refereed. They answer the question
-whether this group is extremely amenable, which the preprint attributes to
-Ronquillo Rivera's dissertation of 2018 \cite[Question~1.1]{LupiniLp2026}.
+functions instead of the Haar measures of compact subgroups. These measures converge
+to invariance: the distance between a measure and its translate by a fixed element tends to zero.
 
-\begin{definition}[{\cite[Sections~1 and~2]{LupiniLp2026}}]\label{def:wlp-group}
+\begin{definition}\label{def:wlp-group}
+\origin{\cite[Sections~1 and~2]{LupiniLp2026}}
 Let $0<p<1$. The space $L^p([0,1];\mathbb{R})$ consists of the classes, modulo
 equality almost everywhere, of the Lebesgue measurable functions
 $f\colon[0,1]\to\mathbb{R}$ with $\int_0^1|f(t)|^p\,dt<\infty$, and
@@ -72,8 +69,9 @@ bounded measurable $h$ write $\|h\|_1=\int_0^1|h(t)|\,dt$ and
 $\|h\|_\infty$ for its essential supremum.
 \end{definition}
 
-\begin{lemma}[Lupini {\cite[Section~2 and Lemma~2.1]{LupiniLp2026}}]\label{lem:wlp-polish}
+\begin{lemma}\label{lem:wlp-polish}
 \uses{def:wlp-group}
+\origin{\cite[Section~2 and Lemma~2.1]{LupiniLp2026}}
 Let $0<p<1$. Then $d_p$ is a complete translation-invariant metric on
 $L^p([0,1];\mathbb{R})$, the group $G_p$ is a Polish group, and $\mathcal{D}$ is
 dense in $G_p$.
@@ -112,7 +110,8 @@ Replacing the coefficients of elements of $\mathcal{D}$ by nearby rationals
 gives a countable dense set, so $G_p$ is separable, hence Polish.
 \end{proof}
 
-\begin{definition}[{\cite[Section~2 and Definition~2.3]{LupiniLp2026}}]\label{def:wlp-levy-wasserstein}
+\begin{definition}\label{def:wlp-levy-wasserstein}
+\origin{\cite[Section~2 and Definition~2.3]{LupiniLp2026}}
 Let $(S,d)$ be a metric space. A family $\mathcal{F}$ of real functions on $S$
 is \emph{uniformly bounded and uniformly equicontinuous} if it has a common
 bound and for every $\varepsilon>0$ there is $\delta>0$ with
@@ -139,11 +138,11 @@ probability measures on $S\times S$ with marginals $\mu$ and $\eta$; it is
 finite, since $d(x,y)\leq d(x,x_0)+d(x_0,y)$.
 \end{definition}
 
-The next lemma collects two standard facts; the preprint records them with the
-proofs given here.
+The next lemma collects two standard facts.
 
-\begin{lemma}[{\cite[Section~2 and Lemma~2.2]{LupiniLp2026}}]\label{lem:wlp-lipschitz}
+\begin{lemma}\label{lem:wlp-lipschitz}
 \uses{def:wlp-levy-wasserstein}
+\origin{\cite[Section~2 and Lemma~2.2]{LupiniLp2026}}
 Let $(S,d)$ be a metric space.
 \begin{enumerate}
 \item If $S$ is separable, $\mu,\eta$ are Borel probability measures on $S$ with
@@ -171,11 +170,11 @@ $F_L(x)\geq F(x)-\varepsilon$.
 \end{proof}
 
 In the next lemma the group is taken separable only so that the couplings in
-the definition of $W_{1,d}$ are well defined; the preprint's Lemma~2.4 does not
-assume it.
+the definition of $W_{1,d}$ are well defined.
 
-\begin{lemma}[Lupini {\cite[Lemma~2.4]{LupiniLp2026}}]\label{lem:wlp-uniform-transfer}
+\begin{lemma}\label{lem:wlp-uniform-transfer}
 \uses{def:wlp-levy-wasserstein}
+\origin{\cite[Lemma~2.4]{LupiniLp2026}}
 Let $(A,d)$ be a separable abelian topological group with a compatible
 translation-invariant metric, and write $T_a(x)=x+a$. Let $(\mu_k)$ be Borel
 probability measures on $A$ with finite first moment such that
@@ -213,10 +212,10 @@ Lemma~\ref{lem:wlp-lipschitz}(1) the remaining difference is at most
 $L\,W_{1,d}((T_a)_*\mu_k,\mu_k)$, which tends to $0$.
 \end{proof}
 
-The following variance inequality for functions with bounded differences is
-classical; the preprint records it with the proof given here.
+The following is a variance inequality for functions with bounded differences.
 
-\begin{lemma}[Bounded differences; {\cite[Lemma~3.1]{LupiniLp2026}}]\label{lem:wlp-bounded-differences}
+\begin{lemma}[Bounded differences]\label{lem:wlp-bounded-differences}
+\origin{\cite[Lemma~3.1]{LupiniLp2026}}
 Let $Z_1,\ldots,Z_n$ be independent random variables and $F$ a bounded real
 measurable function of $(Z_1,\ldots,Z_n)$ such that changing only the $i$th
 argument changes the value of $F$ by at most $c_i$. Then
@@ -234,8 +233,9 @@ differences gives
 $\operatorname{Var}(F(Z))=\mathbb{E}|M_n-M_0|^2=\sum_i\mathbb{E}|M_i-M_{i-1}|^2\leq\sum_ic_i^2$.
 \end{proof}
 
-\begin{definition}[{\cite[Section~3]{LupiniLp2026}}]\label{def:wlp-cubes}
+\begin{definition}\label{def:wlp-cubes}
 \uses{def:wlp-group}
+\origin{\cite[Section~3]{LupiniLp2026}}
 Let $0<p<1$, $k\geq1$, $n_k=2^k$ and $R>0$. The \emph{cube measure}
 $\mu_{k,R}$ is the distribution on $G_p$ of
 $X_{k,R}=\sum_{i=1}^{n_k}\xi_i\mathbf{1}_{I_{k,i}}$, where
@@ -249,8 +249,9 @@ so $d_p(X_{k,R},0)\leq R^p$, and $\mu_{k,R}$ has compact support and finite
 first moment.
 \end{definition}
 
-\begin{proposition}[Lupini {\cite[Proposition~3.2]{LupiniLp2026}}]\label{prop:wlp-cube-variance}
+\begin{proposition}\label{prop:wlp-cube-variance}
 \uses{def:wlp-cubes, def:wlp-levy-wasserstein}
+\origin{\cite[Proposition~3.2]{LupiniLp2026}}
 Let $0<p<1$, $k\geq1$ and $R>0$. For every bounded $L$-Lipschitz
 $F\colon(G_p,d_p)\to\mathbb{R}$,
 $\operatorname{Var}_{\mu_{k,R}}(F)\leq L^2R^{2p}/2^k$.
@@ -264,8 +265,9 @@ $c_i=LR^p/n_k$ gives
 $\operatorname{Var}\leq n_k(LR^p/n_k)^2=L^2R^{2p}/n_k$.
 \end{proof}
 
-\begin{proposition}[The modular coupling; Lupini {\cite[Proposition~3.3]{LupiniLp2026}}]\label{prop:wlp-coupling}
+\begin{proposition}[The modular coupling]\label{prop:wlp-coupling}
 \uses{def:wlp-cubes, def:wlp-levy-wasserstein, lem:wlp-polish}
+\origin{\cite[Proposition~3.3]{LupiniLp2026}}
 Let $0<p<1$, $k\geq1$, $h\in\mathcal{D}_k$ and $R>\|h\|_\infty$, and write
 $T_g(x)=x+g$. Then
 $W_{1,d_p}((T_h)_*\mu_{k,R},\mu_{k,R})\leq R^{p-1}\|h\|_1$, and
@@ -295,8 +297,9 @@ these measures have finite first moment, since
 $d_p(X_{k,R}+g,0)\leq R^p+d_p(g,0)$.
 \end{proof}
 
-\begin{theorem}[Lupini {\cite[Theorem~3.4]{LupiniLp2026}}]\label{thm:wlp-measures}
+\begin{theorem}\label{thm:wlp-measures}
 \uses{def:wlp-cubes, def:wlp-levy-wasserstein, lem:wlp-polish}
+\origin{\cite[Theorem~3.4]{LupiniLp2026}}
 Let $0<p<1$ and let $R_k>0$ satisfy $R_k\to\infty$ and $R_k^{2p}/2^k\to0$, for
 instance $R_k=k$. Then the cube measures $\mu_k=\mu_{k,R_k}$ form a Lévy
 sequence on $(G_p,d_p)$, and
@@ -326,22 +329,20 @@ $\limsup$ is at most $d_p(g,h)$, which is arbitrarily small by the density of
 $\mathcal{D}$ (Lemma~\ref{lem:wlp-polish}).
 \end{proof}
 
-\begin{definition}[Whirly amenable groups; {\cite[Definition~2.2]{PestovSchneider2017}}]\label{def:wlp-whirly-amenable}
+\begin{definition}[Whirly amenable groups]\label{def:wlp-whirly-amenable}
 \uses{rem:ea-amenable, def:cu-definition-1}
+\origin{\cite[Definition~2.2]{PestovSchneider2017}}
 A Hausdorff topological group $G$ is \emph{whirly amenable} if it is amenable
 (Remark~\ref{rem:ea-amenable}) and whirly (Definition~\ref{def:cu-definition-1}):
 every $G$-flow carries a $G$-invariant regular Borel probability measure, and
 every such measure is supported on the set of $G$-fixed points.
 \end{definition}
 
-Pestov and Schneider take this definition from Pestov
-\cite[Section~3]{Pestov2010}. Schneider's criterion
-\cite[Corollary~5.7]{Schneider2019}, to which
-Section~\ref{sec:st-dynamics} credits the terminology, states it in the same
-words, so the two uses agree.
+This agrees with the use of the term in Section~\ref{sec:st-dynamics}.
 
-\begin{lemma}[Lupini {\cite[Lemma~4.1]{LupiniLp2026}}]\label{lem:wlp-orbit-functions}
+\begin{lemma}\label{lem:wlp-orbit-functions}
 \uses{def:flow, def:wlp-levy-wasserstein}
+\origin{\cite[Lemma~4.1]{LupiniLp2026}}
 Let $A$ be an abelian metrizable topological group with a compatible
 translation-invariant metric $d$, let $K$ be an $A$-flow and let
 $\varphi\colon K\to\mathbb{R}$ be continuous. Then the functions
@@ -362,8 +363,10 @@ $|F_x(a)-F_x(b)|=|\varphi((a-b)\cdot(b\cdot x))-\varphi(b\cdot x)|<\varepsilon$
 for every $x$.
 \end{proof}
 
-\begin{proposition}[Lupini {\cite[Proposition~4.2]{LupiniLp2026}}; compare Theorem~\ref{thm:st-schneider}, {\cite[Corollary~5.7]{Schneider2019}} and {\cite[Theorems~5.1 and~5.7]{Pestov2010}}]\label{prop:wlp-whirly-criterion}
+\begin{proposition}[Criterion for abelian Polish groups; compare Theorem~\ref{thm:st-schneider}]\label{prop:wlp-whirly-criterion}
 \uses{def:wlp-whirly-amenable, def:wlp-levy-wasserstein}
+\origin{\cite[Proposition~4.2]{LupiniLp2026}; see also \cite[Corollary~5.7]{Schneider2019};
+  \cite[Theorems~5.1 and~5.7]{Pestov2010}}
 Let $A$ be an abelian Polish group with a compatible translation-invariant
 metric $d$, and let $(\mu_k)$ be Borel probability measures on $A$ with finite
 first moment such that $\sup\operatorname{Var}_{\mu_k}(F)\to0$, the supremum over
@@ -416,8 +419,9 @@ continuous $\varphi$; as continuous functions separate the points of $K$, the
 support consists of $A$-fixed points.
 \end{proof}
 
-\begin{theorem}[Lupini {\cite[Theorem~A]{LupiniLp2026}}]\label{thm:wlp-whirly}
+\begin{theorem}\label{thm:wlp-whirly}
 \uses{def:wlp-group, def:wlp-whirly-amenable}
+\origin{\cite[Theorem~A]{LupiniLp2026}}
 For every $0<p<1$, the additive group $G_p$ of $L^p([0,1];\mathbb{R})$, with the
 topology of $d_p$, is whirly amenable.
 \end{theorem}
@@ -434,8 +438,9 @@ $W_{1,d_p}((T_g)_*\mu_k,\mu_k)\to0$ for every $g$
 applies.
 \end{proof}
 
-\begin{corollary}[Lupini {\cite[Corollary~B]{LupiniLp2026}}]\label{cor:wlp-ea}
+\begin{corollary}\label{cor:wlp-ea}
 \uses{def:wlp-group, def:ea}
+\origin{\cite[Corollary~B]{LupiniLp2026}}
 For every $0<p<1$, the additive group $G_p$ of $L^p([0,1];\mathbb{R})$ is
 extremely amenable.
 \end{corollary}
@@ -450,8 +455,9 @@ covered by finitely many of them and so is null, and $\nu(U)=0$ by inner
 regularity.
 \end{proof}
 
-\begin{proposition}[Lupini {\cite[Proposition~4.3]{LupiniLp2026}}]\label{prop:wlp-no-compact}
+\begin{proposition}\label{prop:wlp-no-compact}
 \uses{def:wlp-group, rem:levy}
+\origin{\cite[Proposition~4.3]{LupiniLp2026}}
 For $0<p<1$, the group $G_p$ has no nontrivial compact subgroup. Consequently no
 family of compact subgroups of $G_p$, in particular no increasing chain and no
 directed family, has dense union, and $G_p$ is not a Lévy group
@@ -467,8 +473,9 @@ an increasing chain of compact subgroups with dense union
 (Remark~\ref{rem:levy}), so $G_p$ is not one.
 \end{proof}
 
-\begin{proposition}[Lupini {\cite[Proposition~4.5]{LupiniLp2026}}]\label{prop:wlp-endpoint}
+\begin{proposition}\label{prop:wlp-endpoint}
 \uses{def:ea, def:wlp-whirly-amenable}
+\origin{\cite[Proposition~4.5]{LupiniLp2026}}
 For $1\leq p\leq\infty$, the additive group of $L^p([0,1];\mathbb{R})$ with its
 norm topology is neither extremely amenable nor whirly amenable.
 \end{proposition}
@@ -487,17 +494,19 @@ consists of fixed points.
 
 \begin{remark}\label{rem:wlp-threshold}
 \uses{prop:wlp-coupling, prop:wlp-no-compact, prop:wlp-endpoint}
+\source{\cite[Remarks~4.4 and~4.6]{LupiniLp2026}}
 At $p=1$ the modular coupling costs $\|h\|_1$, independently of $R$; the factor
 $R^{p-1}$, which tends to $0$ only for $p<1$, is what the argument needs, and
 Proposition~\ref{prop:wlp-endpoint} shows that the range $0<p<1$ is sharp. The
 cube measures are supported on compact cubes, which are not subgroups, and the
 maps used in the coupling are measure-preserving maps of these cubes; by
 Proposition~\ref{prop:wlp-no-compact} no approximation by Haar measures of
-compact subgroups is available \cite[Remarks~4.4 and~4.6]{LupiniLp2026}.
+compact subgroups is available.
 \end{remark}
 
-\begin{corollary}[Lupini {\cite[Lemma~5.3]{LupiniLp2026}}]\label{cor:wlp-products}
+\begin{corollary}\label{cor:wlp-products}
 \uses{def:wlp-group, def:ea}
+\origin{\cite[Lemma~5.3]{LupiniLp2026}}
 Let $0<p<1$. The groups $G_p^m$, $m\geq1$, and $G_p^{\mathbb{N}}$, with the
 product topology, are extremely amenable. The additive group of
 $L^p([0,1];\mathbb{C})$, with the topology of $d_p$, is topologically isomorphic
@@ -506,6 +515,7 @@ to $G_p^2$, and so it is extremely amenable.
 
 \begin{proof}
 \uses{lem:st-products, cor:wlp-ea}
+\source{\cite[Lemma~5.3]{LupiniLp2026}}
 The group $G_p$ is extremely amenable by Corollary~\ref{cor:wlp-ea}, and
 products of extremely amenable groups, finite or arbitrary with the product
 topology, are extremely amenable by Lemma~\ref{lem:st-products}. For real
@@ -518,7 +528,7 @@ $L^p([0,1];\mathbb{C})$ onto $G_p\times G_p$ with
 \leq d_p(f,g)
 \leq d_p(\operatorname{Re}f,\operatorname{Re}g)+d_p(\operatorname{Im}f,\operatorname{Im}g),
 \]
-so it is a topological isomorphism \cite[Lemma~5.3]{LupiniLp2026}, and
+so it is a topological isomorphism, and
 extreme amenability passes along it.
 \end{proof}
 
@@ -561,8 +571,9 @@ $q$ is a quotient map of topological spaces, and open because
 $\bar\pi(U)=\pi(q^{-1}(U))$ for every open $U$ in the quotient.
 \end{proof}
 
-\begin{corollary}[Lupini {\cite[Corollary~5.2 and Theorem~C]{LupiniLp2026}}]\label{cor:wlp-extensions}
+\begin{corollary}\label{cor:wlp-extensions}
 \uses{def:wlp-group, lem:wlp-semidirect, def:umf, def:ea}
+\origin{\cite[Corollary~5.2 and Theorem~C]{LupiniLp2026}}
 Let $0<p<1$, let $H$ be a Hausdorff topological group acting continuously on
 $G_p$ by group automorphisms, and form $G_p\rtimes H$ as in
 Lemma~\ref{lem:wlp-semidirect}.
@@ -596,8 +607,10 @@ Proposition~\ref{prop:ea-trivial-umf}, so $M(G_p\rtimes H)$ is a single point by
 Proposition~\ref{prop:ea-trivial-umf}.
 \end{proof}
 
-\begin{remark}[{\cite[Section~5.2 and Proposition~5.4]{LupiniLp2026}}; compare {\cite[Section~1 and the proof of Corollary~3.3]{BYMT2017}}]\label{rem:wlp-coprecompact}
+\begin{remark}\label{rem:wlp-coprecompact}
 \uses{prop:coprecompact-ea, cor:wlp-ea, cor:wlp-extensions}
+\origin{\cite[Section~5.2 and Proposition~5.4]{LupiniLp2026};
+  see also \cite[Section~1 and the proof of Corollary~3.3]{BYMT2017}}
 Let $0<p<1$. The method of Proposition~\ref{prop:coprecompact-ea}, for closed
 subgroups that need not be normal, also applies to closed copies of $G_p$. If a
 closed subgroup $H$ of a topological group $G$ is topologically isomorphic to
@@ -612,8 +625,9 @@ The kernel argument of Corollary~\ref{cor:wlp-extensions} needs neither
 condition, and it reduces the computation to the quotient group.
 \end{remark}
 
-\begin{corollary}[Lupini {\cite[Corollary~5.5 and Theorem~C(1)]{LupiniLp2026}}]\label{cor:wlp-compact}
+\begin{corollary}\label{cor:wlp-compact}
 \uses{def:wlp-group, lem:wlp-semidirect, def:umf}
+\origin{\cite[Corollary~5.5 and Theorem~C(1)]{LupiniLp2026}}
 Let $0<p<1$, let $E$ be $G_p$, $G_p^m$ for some $m\geq1$, or the additive group
 of $L^p([0,1];\mathbb{C})$, and let a compact Hausdorff group $K$ act
 continuously on $E$ by group automorphisms. Then $M(E\rtimes K)$, with
@@ -633,8 +647,9 @@ with $E\rtimes K$ acting by left translation, which the isomorphism with $K$
 turns into left translation by $k$.
 \end{proof}
 
-\begin{example}[Lupini {\cite[Examples~5.6, 5.7 and~5.8]{LupiniLp2026}}]\label{ex:wlp-compact}
+\begin{example}\label{ex:wlp-compact}
 \uses{cor:wlp-compact}
+\origin{\cite[Examples~5.6, 5.7 and~5.8]{LupiniLp2026}}
 Let $0<p<1$.
 \begin{enumerate}
 \item With the discrete group $\{1,-1\}$ acting on $G_p$ by multiplication, the
@@ -657,8 +672,9 @@ Let $0<p<1$.
 \end{enumerate}
 \end{example}
 
-\begin{lemma}[Lupini {\cite[Lemma~5.9]{LupiniLp2026}}]\label{lem:wlp-psum}
+\begin{lemma}\label{lem:wlp-psum}
 \uses{def:wlp-group}
+\origin{\cite[Lemma~5.9]{LupiniLp2026}}
 Let $0<p<1$, let $V_p$ be the group of sequences $f=(f_j)_{j\geq1}$ of elements
 of $G_p$ with $\sum_jd_p(f_j,0)<\infty$, with the metric
 $\Delta(f,g)=\sum_jd_p(f_j,g_j)$, and let $S_\infty$, the group of permutations
@@ -686,8 +702,9 @@ identity, hence everywhere. For an isometric action this gives joint continuity:
 $\Delta(\sigma\cdot f,\tau\cdot g)\leq\Delta(f,g)+\Delta(\tau^{-1}\sigma\cdot g,g)$.
 \end{proof}
 
-\begin{theorem}[Lupini {\cite[Theorem~5.10 and Theorem~C(3)]{LupiniLp2026}}]\label{thm:wlp-permutation}
+\begin{theorem}\label{thm:wlp-permutation}
 \uses{lem:wlp-psum, lem:wlp-semidirect, def:lo, def:umf}
+\origin{\cite[Theorem~5.10 and Theorem~C(3)]{LupiniLp2026}}
 Let $0<p<1$ and let $S_\infty$ act on $V_p$ as in Lemma~\ref{lem:wlp-psum}. Then
 $M(V_p\rtimes S_\infty)$, with $V_p\rtimes S_\infty$ as in
 Lemma~\ref{lem:wlp-semidirect}, is $\mathrm{LO}(\mathbb{N})$, with $(v,\sigma)$
@@ -711,14 +728,16 @@ $G_p$, and $(v,\sigma)\mapsto(Uv,\sigma)$ is a topological isomorphism of
 $V_p\rtimes S_\infty$ onto $G_p\rtimes S_\infty$.
 \end{proof}
 
-\begin{proposition}[{\cite[Section~5.4]{LupiniLp2026}}]\label{prop:wlp-lo-cantor}
+\begin{proposition}\label{prop:wlp-lo-cantor}
 \uses{def:lo}
+\origin{\cite[Section~5.4]{LupiniLp2026}}
 The space $\mathrm{LO}(\mathbb{N})$ is homeomorphic to the Cantor space
 $2^{\mathbb{N}}$.
 \end{proposition}
 
 \begin{proof}
-By Brouwer's theorem \cite[Theorem~7.4]{Kechris1995}, every nonempty compact
+\source{\cite[Theorem~7.4]{Kechris1995}}
+By Brouwer's theorem, every nonempty compact
 metrizable zero-dimensional space without isolated points is homeomorphic to
 $2^{\mathbb{N}}$. The space $\{0,1\}^{\mathbb{N}\times\mathbb{N}}$ is compact,
 metrizable and zero-dimensional, and these properties pass to its closed subspace
@@ -733,8 +752,9 @@ $a<'b$ if and only if $b<a$, so ${<'}\neq{<}$. Hence $\mathrm{LO}(\mathbb{N})$ h
 no isolated points.
 \end{proof}
 
-\begin{corollary}[Lupini {\cite[Corollary~5.11]{LupiniLp2026}}]\label{cor:wlp-product-permutation}
+\begin{corollary}\label{cor:wlp-product-permutation}
 \uses{def:wlp-group, lem:wlp-semidirect, def:lo, def:umf}
+\origin{\cite[Corollary~5.11]{LupiniLp2026}}
 Let $0<p<1$, give $G_p^{\mathbb{N}}$ the product topology and let $S_\infty$
 permute the coordinates. Then $M(G_p^{\mathbb{N}}\rtimes S_\infty)$, with
 $G_p^{\mathbb{N}}\rtimes S_\infty$ as in Lemma~\ref{lem:wlp-semidirect}, is
@@ -761,10 +781,7 @@ Theorem~\ref{thm:glasner-weiss}.
 
 The unitary groups of trace-class perturbations of the identity are extremely
 amenable in the trace norm, by a variance estimate for Lipschitz functions along
-the subgroups $\operatorname{SU}(m)$ of $\operatorname{SU}(N)$. The results of this
-subsection are due to Codenotti, Gei{\ss} and Lupini, from a preprint posted on
-Zenodo \cite{LupiniInductive2026}, which has not been refereed; its posted version,
-of 13 September 2026, lists Codenotti and Lupini as its authors. The same union of the
+the subgroups $\operatorname{SU}(m)$ of $\operatorname{SU}(N)$. The same union of the
 groups $\operatorname{SU}(n)$ with its finest group topology, the final topology,
 is not extremely amenable (Section~\ref{sec:inductive-limits}).
 
@@ -807,7 +824,8 @@ The operator is positive and commutes with $K$: its summands form the
 sum of squares over an orthonormal basis of the cross-block subspace,
 which is invariant under conjugation by $K$.
 
-\begin{lemma}[{\cite[Lemma~9.1]{LupiniInductive2026}}]\label{lem:ind-relative-gap}
+\begin{lemma}\label{lem:ind-relative-gap}
+\origin{\cite[Lemma~9.1]{LupiniInductive2026}}
 Let $\operatorname{P}^{\mathrm{fix}}_K$ be the orthogonal projection onto the $K$-fixed vectors.
 Then
 \begin{equation}\label{eq:ind-relative-gap}
@@ -857,7 +875,8 @@ These are Hilbert--Schmidt orthonormal in $\mathfrak{su}(N)$ for
 $\langle X,Y\rangle=-\operatorname{Tr}(XY)$. Write
 $D_Xf(g)=\left.\frac{\mathrm d}{\mathrm dt}\right|_{t=0}f(e^{tX}g)$.
 
-\begin{lemma}[{\cite[Lemma~9.2]{LupiniInductive2026}}]\label{lem:ind-energy}
+\begin{lemma}\label{lem:ind-energy}
+\origin{\cite[Lemma~9.2]{LupiniInductive2026}}
 If $f$ is smooth, real, and $L$-Lipschitz for $d_1$, then at every
 $g\in\operatorname{SU}(N)$,
 \begin{equation}\label{eq:ind-energy-bound}
@@ -870,7 +889,7 @@ $g\in\operatorname{SU}(N)$,
 For traceless Hermitian $A$,
 $\lvert df_g(\mathrm iAg)\rvert\le L\lVert A\rVert_1$.
 Extend this real linear functional from the traceless Hermitian
-subspace by Hahn--Banach. Trace-norm duality gives a Hermitian
+subspace by the Hahn--Banach theorem. Trace-norm duality gives a Hermitian
 matrix $B$ with
 \[
 df_g(\mathrm iAg)=\operatorname{Tr}(BA),\qquad \lVert B\rVert_{\mathrm{op}}\le L.
@@ -890,7 +909,8 @@ calculation gives
 \end{align*}
 \end{proof}
 
-\begin{theorem}[{\cite[Theorem~9.3]{LupiniInductive2026}}]\label{thm:ind-variance}
+\begin{theorem}\label{thm:ind-variance}
+\origin{\cite[Theorem~9.3]{LupiniInductive2026}}
 Every real $L$-Lipschitz $f$ on $(\operatorname{SU}(N),d_1)$ satisfies
 \begin{equation}\label{eq:ind-variance}
 \int_{\operatorname{SU}(N)}\operatorname{Var}_{k\in K}f(kh)\,\mathrm d h\le\frac{2mL^2}{N-m}.
@@ -956,8 +976,9 @@ may depend on $N$.
 The following elementary dynamical lemma makes the passage from finite
 observables to fixed points explicit.
 
-\begin{lemma}[{\cite[Lemma~10.1]{LupiniInductive2026}}]\label{lem:ind-variance-to-fixed}
+\begin{lemma}\label{lem:ind-variance-to-fixed}
 \uses{def:ea}
+\origin{\cite[Lemma~10.1]{LupiniInductive2026}}
 Let a metrizable topological group $\Gamma$ have a compatible right-invariant
 metric and contain an increasing sequence of compact subgroups $K_m$
 with dense union. Suppose that for each $m$ and every finite family
@@ -1013,7 +1034,8 @@ $Z$, so this point is fixed by the dense union. Continuity makes it
 fixed by all of $\Gamma$.
 \end{proof}
 
-\begin{lemma}[{\cite[Lemma~10.2]{LupiniInductive2026}}]\label{lem:ind-density}
+\begin{lemma}\label{lem:ind-density}
+\origin{\cite[Lemma~10.2]{LupiniInductive2026}}
 The trace-norm completion of $G_{\mathrm{tr}}$ is $\operatorname{SU}_1$.
 \end{lemma}
 
@@ -1045,8 +1067,9 @@ Also $e^{-\mathrm i\operatorname{Tr} A_n}\to1$. The triangle inequality therefor
 gives $h_n\to u$ in trace norm.
 \end{proof}
 
-\begin{theorem}[Codenotti--Gei{\ss}--Lupini {\cite[Theorem~1.5]{LupiniInductive2026}}]\label{thm:lupini-trace-class}
+\begin{theorem}[Unitary trace-class perturbations of the identity]\label{thm:lupini-trace-class}
 \uses{def:ea, rem:levy}
+\origin{\cite[Theorem~1.5]{LupiniInductive2026}}
 The group
 \[
 SU_1=\{u\in U(\ell^2) : u-I \text{ is trace class and } \det(u)=1\},
@@ -1079,9 +1102,10 @@ function separating the two right uniformities.
 
 \begin{remark}[Summary of the examples in this encyclopaedia]\label{rem:ea-summary}
 \uses{rem:herer-christensen, thm:gromov-milman, rem:levy, thm:pestov-ea, thm:kpt, ex:kpt-computations, ex:standard-chain, rem:lelek-method, cor:lc-not-ea, thm:lupini-trace-class, cor:wlp-ea, prop:wlp-no-compact}
+\source{\cite{GiordanoPestov2007}}
 \begin{enumerate}
-\item The groups of Herer and Christensen (Remark~\ref{rem:herer-christensen}),
-  historically the first examples.
+\item The groups $L^0(\varphi,\mathbb{R})$ built from pathological submeasures
+  (Remark~\ref{rem:herer-christensen}).
 \item The unitary group of $\ell^2$ with the strong operator topology
   (Theorem~\ref{thm:gromov-milman}), and more generally Lévy groups
   (Remark~\ref{rem:levy}).
@@ -1102,7 +1126,52 @@ function separating the two right uniformities.
   nontrivial compact subgroup (Corollary~\ref{cor:wlp-ea} and
   Proposition~\ref{prop:wlp-no-compact}).
 \end{enumerate}
-By Corollary~\ref{cor:lc-not-ea}, none of these groups is locally compact;
-according to \cite{GiordanoPestov2007}, this was first shown by Granirer and
-Lau.
+By Corollary~\ref{cor:lc-not-ea}, none of these groups is locally compact.
 \end{remark}
+
+\history
+
+The first extremely amenable groups were found by Herer and Christensen in 1975
+\cite{HererChristensen1975}. That locally compact groups other than the trivial one are never extremely amenable was first
+shown, according to Giordano and Pestov \cite{GiordanoPestov2007}, by Granirer and Lau \cite{GranirerLau1971}. The method of
+concentration of measure was brought to the subject by Gromov and Milman in 1983 \cite{GromovMilman1983}. With
+it Glasner and, independently and without publishing it, Furstenberg and Weiss proved the statement of
+Remark~\ref{rem:l0}, soon after that paper; Glasner's proof appeared in 1998
+\cite{Glasner1998,Pestov2006}.
+
+Theorem~\ref{thm:pestov-urysohn} was proved by Pestov in 2002, after Gromov and Uspenskij had both conjectured it for the Urysohn
+space \cite{Pestov2002}. The embedding of topological groups into isometry groups of generalised Urysohn
+spaces is due to Uspenskij \cite{Uspenskij2008}, who had treated the groups with a countable base in 1990
+\cite{Uspenskij1990}. A second proof for the Urysohn space, by Kechris, Pestov and Todorcevic
+\cite{KPT2005}, uses the theorem of Ne\v{s}et\v{r}il that finite ordered metric spaces have the Ramsey
+property \cite{Nesetril2007}. Theorem~\ref{thm:giordano-pestov} is due to Giordano and Pestov
+\cite{GiordanoPestov2007}, who had announced some of their results in 2002
+\cite{GiordanoPestov2002}. Its last part strengthens a result of de la Harpe, by which an approximately
+finite-dimensional von Neumann algebra is recognised from the amenability of its unitary group.
+
+Whirly actions of Polish groups on measure spaces were studied in 2005 by Glasner, Tsirelson and Weiss, who showed
+that every invariant probability measure on a flow of a Polish L\'evy group is supported on fixed points
+\cite{GlasnerTsirelsonWeiss2005}. Pestov called a Polish group whirly amenable when it is amenable and has this
+property, and derived it from nets of measures that concentrate and converge to invariance
+\cite{Pestov2010}. Pestov and Schneider extended the definition and the criterion to all topological groups in 2017
+\cite{PestovSchneider2017}, and Schneider derived the criterion from a more general estimate in 2019
+\cite{Schneider2019}. Proposition~\ref{prop:wlp-whirly-criterion} is a version for abelian groups.
+
+An extremely amenable group without nontrivial compact subgroups was already known: Giordano and Pestov
+remark that the group of real measurable functions, with convergence in measure, is one, and so is not a
+L\'evy group \cite[Remark~2.21]{GiordanoPestov2007}. For the additive groups of $L^p$ with $0<p<1$, Ronquillo
+Rivera proved in a dissertation of 2018 that they have no nontrivial continuous characters, and listed them among the groups
+for which extreme amenability was not known. A preprint of Lupini of 2026, which has not been refereed, attributes the
+question to this dissertation and answers it \cite[Question~1.1]{LupiniLp2026}. The results of
+Section~\ref{sec:wlp} are from this preprint, with its proofs, also for the standard facts in
+Lemmas~\ref{lem:wlp-lipschitz} and~\ref{lem:wlp-bounded-differences}. Its version of
+Lemma~\ref{lem:wlp-uniform-transfer} does not assume that the group is separable. The method of
+Remark~\ref{rem:wlp-coprecompact} was used by Ben Yaacov, Melleray and Tsankov
+\cite{BYMT2017}. The characterisation of the Cantor space in Proposition~\ref{prop:wlp-lo-cantor} is Brouwer's, and is
+taken from the book of Kechris \cite{Kechris1995}.
+
+Gromov and Milman had obtained the L\'evy property for the groups $\operatorname{SU}(n)$ with the Hilbert--Schmidt
+metric \cite{GromovMilman1983}. Theorem~\ref{thm:lupini-trace-class}, for the trace norm, and the rest of
+Section~\ref{sec:ind-trace-ea} are due to Codenotti, Gei{\ss} and Lupini. They are from a preprint of 2026,
+which has not been refereed \cite{LupiniInductive2026}; its version of 13 September 2026 lists Codenotti and
+Lupini as its authors.

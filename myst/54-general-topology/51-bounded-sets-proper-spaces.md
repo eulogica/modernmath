@@ -16,8 +16,7 @@ Let $X$ be a pseudometric space. The *diameter* of a nonempty set $A\subseteq X$
 $$
 \operatorname{diam}(A)=\sup\{d(x,y):x,y\in A\}\in[0,\infty],
 $$
-and $\operatorname{diam}(\emptyset)=0$. The set $A$ is *bounded* if $\operatorname{diam}(A)<\infty$, that is, if there is $C\in\mathbb{R}$ with $d(x,y)\le C$ for all $x,y\in A$
-(Section 4.1, p. 250 of {cite}`Engelking1989`). A map from a set to $X$ is *bounded* if its image is bounded.
+and $\operatorname{diam}(\emptyset)=0$. The set $A$ is *bounded* if $\operatorname{diam}(A)<\infty$, that is, if there is $C\in\mathbb{R}$ with $d(x,y)\le C$ for all $x,y\in A$. A map from a set to $X$ is *bounded* if its image is bounded.
 :::
 
 :::{prf:proposition} Bounded sets
@@ -25,11 +24,11 @@ and $\operatorname{diam}(\emptyset)=0$. The set $A$ is *bounded* if $\operatorna
 
 Let $X$ be a pseudometric space, $A,B\subseteq X$ and $x\in X$.
 
-1. If $A\subseteq B$, then $\operatorname{diam}(A)\le\operatorname{diam}(B)$. Moreover $\operatorname{diam}(\overline{A})=\operatorname{diam}(A)$ (Section 4.1, p. 250 of {cite}`Engelking1989`), and
+1. If $A\subseteq B$, then $\operatorname{diam}(A)\le\operatorname{diam}(B)$. Moreover $\operatorname{diam}(\overline{A})=\operatorname{diam}(A)$, and
    $\operatorname{diam}(B[x,r])\le2r$ for $r\ge0$. If $a\in A$ and $b\in B$, then $\operatorname{diam}(A\cup B)\le\operatorname{diam}(A)+d(a,b)+\operatorname{diam}(B)$.
 1. The set $A$ is bounded if and only if $A\subseteq B[x,r]$ for some $r\in\mathbb{R}$, and if and only if $A\subseteq B(x,r)$ for some $r\in\mathbb{R}$.
 1. Subsets, closures and finite unions of bounded sets are bounded.
-1. Every compact subset of $X$ is bounded (no. 35 of {cite}`Frechet1906`). The set of the terms of a convergent sequence is bounded.
+1. Every compact subset of $X$ is bounded. The set of the terms of a convergent sequence is bounded.
 1. Let $(X_i)_{i\in I}$ be a finite nonempty family of pseudometric spaces, and let $A_i\subseteq X_i$ be nonempty for every $i\in I$. The set $\prod_{i\in I}A_i$ is bounded in $\prod_{i\in I}X_i$ if and only if every $A_i$ is bounded.
 
 :::
@@ -53,8 +52,7 @@ limit form a compact set ({prf:ref}`prop-compact-sets`(7)).
 :::{prf:theorem} Extreme values
 :label: thm-extreme-values
 
-Let $X$ be a topological space, $K\subseteq X$ a nonempty compact set and $f\colon X\to\mathbb{R}$ a function that is continuous on $K$. Then there are $x,y\in K$ with $f(x)\le f(z)\le f(y)$ for all $z\in K$
-(Corollary 3.2.9 of {cite}`Engelking1989`).
+Let $X$ be a topological space, $K\subseteq X$ a nonempty compact set and $f\colon X\to\mathbb{R}$ a function that is continuous on $K$. Then there are $x,y\in K$ with $f(x)\le f(z)\le f(y)$ for all $z\in K$.
 :::
 
 :::{prf:proof}
@@ -68,7 +66,7 @@ many numbers $t$ lies in $f(K)$ and in none of the sets, a contradiction. So the
 Let $X$ be a pseudometric space and $K\subseteq X$ a compact set.
 
 1. If $K$ is not empty, then for every $x\in X$ there is $a\in K$ with $d(x,a)=d(x,K)$.
-1. If $U\subseteq X$ is open and $K\subseteq U$, there is $r>0$ such that $B(a,r)\subseteq U$ for every $a\in K$ (Corollary 4.1.14 of {cite}`Engelking1989`).
+1. If $U\subseteq X$ is open and $K\subseteq U$, there is $r>0$ such that $B(a,r)\subseteq U$ for every $a\in K$.
 1. If $F\subseteq X$ is closed and disjoint from $K$, there is $r>0$ such that $d(a,b)\ge r$ for all $a\in K$ and $b\in F$.
 
 :::
@@ -85,7 +83,7 @@ Let $X$ be a pseudometric space and $K\subseteq X$ a compact set.
 :::{prf:definition} Proper pseudometric space
 :label: def-proper-metric-space
 
-A pseudometric space $X$ is *proper* if the closed ball $B[x,r]$ is compact for every $x\in X$ and every $r\in\mathbb{R}$ (Chapter I.1, Definitions 1.1 of {cite}`BridsonHaefliger1999`).
+A pseudometric space $X$ is *proper* if the closed ball $B[x,r]$ is compact for every $x\in X$ and every $r\in\mathbb{R}$.
 :::
 
 :::{prf:theorem} Closed bounded sets in proper spaces
@@ -93,8 +91,7 @@ A pseudometric space $X$ is *proper* if the closed ball $B[x,r]$ is compact for 
 
 1. A pseudometric space $X$ is proper if and only if every closed bounded subset of $X$ is compact, and if and only if every bounded subset of $X$ has compact closure.
 1. A subset of a proper metric space is compact if and only if it is closed and bounded.
-1. For every $n\ge1$ the space $\mathbb{R}^n$ with the Euclidean metric is proper, and so is $\mathbb{R}^n$ with the metric $\max_i|x_i-y_i|$. So a subset of $\mathbb{R}^n$ is compact if and only if it is closed and bounded
-   (Theorem 3.2.8 of {cite}`Engelking1989`).
+1. For every $n\ge1$ the space $\mathbb{R}^n$ with the Euclidean metric is proper, and so is $\mathbb{R}^n$ with the metric $\max_i|x_i-y_i|$. So a subset of $\mathbb{R}^n$ is compact if and only if it is closed and bounded.
 
 :::
 
@@ -121,9 +118,9 @@ is bounded for the other, and the last claim is (2).
 Let $X$ be a pseudometric space.
 
 1. If $X$ is nonempty, the following are equivalent: $X$ is proper; there are $x\in X$ and a sequence $(r_n)$ of real numbers with $r_n\to\infty$ such that $B[x,r_n]$ is compact for every $n$; there is $x\in X$ such that the map $X\to\mathbb{R}$, $y\mapsto d(x,y)$, is
-   proper. If they hold, this map is proper for every $x\in X$ (Chapter I.3, Remark 3.9 of {cite}`BridsonHaefliger1999`).
+   proper. If they hold, this map is proper for every $x\in X$.
 1. If $X$ is a compact space, it is proper.
-1. If $X$ is proper, it is locally compact, $\sigma$-compact (Remark 2.A.8(6) of {cite}`CornulierHarpe2016`) and second countable.
+1. If $X$ is proper, it is locally compact, $\sigma$-compact and second countable.
 1. Closed subspaces of proper spaces and products of finite nonempty families of proper spaces are proper.
 
 :::
@@ -181,6 +178,35 @@ Apply (1).
 1. The metric $\min(1,|x-y|)$ on $\mathbb{R}$ defines the usual topology ({prf:ref}`prop-extended-pseudometrics`(1)). All subsets of $\mathbb{R}$ are bounded for this metric, and $\mathbb{R}$ is not proper for it.
 
 :::
+
+% history
+
+Bounded sets and extreme values belong to the oldest results on metric spaces. Fréchet showed in
+1906 that a continuous real function on a compact closed set of an abstract space attains its
+greatest value, a theorem that Weierstrass had stated for sets of points and Arzelà for sets of
+curves (no. 11 of {cite}`Frechet1906`). Fréchet also proved a converse: if every continuous
+function on a set of a metric space is bounded and attains its greatest value, the set is
+compact and closed (no. 50 of {cite}`Frechet1906`).
+
+For the line, Borel showed in 1895 that finitely many intervals of a countable family suffice to
+cover a closed interval {cite:p}`Borel1895`, and Lebesgue extended the statement to arbitrary
+families (p. 132 of {cite}`Engelking1989`). {prf:ref}`thm-heine-borel` for Euclidean spaces is
+in Hausdorff's book of 1914, in the form that a set is bounded if and only if every infinite
+subset has a limit point (p. 317 of {cite}`Hausdorff1914`). The same book notes that in the
+space of rational numbers a bounded set can be without limit points (p. 311 of
+{cite}`Hausdorff1914`).
+
+Spaces in which all bounded closed sets are compact are important in geometry. Hopf and Rinow
+proved in 1931 that on a surface with a Riemannian metric this property is equivalent to the
+convergence of all Cauchy sequences {cite:p}`HopfRinow1931`. The extension to locally compact
+spaces in which the distance is measured along curves is called the Hopf–Rinow theorem (Chapter
+I.3, Proposition 3.7 of {cite}`BridsonHaefliger1999`). The word proper refers to the condition
+that the distance to a point be a proper map, as in {prf:ref}`prop-proper-metric-spaces`
+(Chapter I.3, Remark 3.9 of {cite}`BridsonHaefliger1999`).
+
+The text follows Engelking (Sections 3.2 and 4.1 of {cite}`Engelking1989`) for bounded and
+compact sets, and Bridson and Haefliger {cite:p}`BridsonHaefliger1999` and Cornulier and de la
+Harpe (Remark 2.A.8(6) of {cite}`CornulierHarpe2016`) for proper spaces.
 
 % formalisation-note
 

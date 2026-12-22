@@ -23,8 +23,7 @@ $C\times[0,1]$ obtained by collapsing $C\times\{0\}$ to a point $v$, the
 *top* of the fan. A point $x$ of a continuum $X$ is an *endpoint* if
 $x\in\{h(0),h(1)\}$ for every embedding $h\colon[0,1]\to X$ whose image
 contains $x$. The *Lelek fan* $L$ is the unique subcontinuum of the
-Cantor fan with more than one point whose endpoints are dense in it
-{cite}`BartosovaKwiatkowska2019`.
+Cantor fan with more than one point whose endpoints are dense in it.
 :::
 
 :::{figure} ../../figures/lelek-fan.svg
@@ -36,7 +35,7 @@ Cantor fan with more than one point whose endpoints are dense in it
 Schematic pictures of {prf:ref}`def-lelek-fan`, with finitely many blades. (a) The Cantor fan: each segment is the image of $\{c\}\times[0,1]$ for a point $c$ of $C$, and $C\times\{0\}$ is collapsed to the top $v$. (b) A subcontinuum of the Cantor fan whose blades have different lengths; the dots are its endpoints. In the Lelek fan $L$ the endpoints are dense, which no picture with finitely many blades can show.
 :::
 
-:::{prf:theorem} {cite:t}`BartosovaKwiatkowska2019`
+:::{prf:theorem} Homeomorphisms of the Lelek fan
 :label: thm-lelek
 
 Let $Y^*\subseteq\Phi(L)$ be the set of connected maximal chains in the Lelek
@@ -48,14 +47,13 @@ particular it is metrizable.
 :::{prf:remark} Method
 :label: rem-lelek-method
 
-Bartošová and Kwiatkowska show that the stabiliser $H$ of a generic chain in
-$Y^*$ is extremely amenable and co-precompact, and that the universal minimal
+The stabiliser $H$ of a generic chain in
+$Y^*$ is extremely amenable and co-precompact, and the universal minimal
 flow is the completion of $\mathrm{Homeo}(L)/H$; compare
-{prf:ref}`prop-coprecompact-ea`. They realise $L$ as a quotient of a
-projective Fraïssé limit, compute the universal minimal flow of its
-automorphism group with the methods of Kechris, Pestov and Todorcevic and a
-new Ramsey theorem proved with the dual Ramsey theorem, and then pass from the
-projective limit to $L$ {cite}`BartosovaKwiatkowska2019`.
+{prf:ref}`prop-coprecompact-ea`. To see this one realises $L$ as a quotient of a
+projective Fraïssé limit, computes the universal minimal flow of its
+automorphism group with the method of [](#sec-kpt-umf) and a Ramsey theorem derived from the dual Ramsey theorem, and then passes from the
+projective limit to $L$.
 :::
 
 :::{prf:definition} Generalised Ważewski dendrites
@@ -65,10 +63,10 @@ A *dendrite* is a locally connected continuum containing no simple
 closed curve. The *order* of a point $x$ is the number of connected
 components of $X\setminus\{x\}$, and $x$ is a *ramification point* if its
 order is at least $3$. For $P\subseteq\{3,4,\dots,\omega\}$, a
-*generalised Ważewski dendrite* $W_P$ is a dendrite in which every
+*generalised Ważewski dendrite* $W_P$ is a dendrite with more than one
+point in which every
 ramification point has order in $P$ and, for every $p\in P$, every arc contains
-a ramification point of order $p$. It is unique up to homeomorphism; see
-{cite}`Kwiatkowska2018`.
+a ramification point of order $p$. It is unique up to homeomorphism.
 :::
 
 :::{figure} ../../figures/wazewski-dendrites.svg
@@ -80,14 +78,13 @@ a ramification point of order $p$. It is unique up to homeomorphism; see
 Schematic pictures of the first stages of two generalised Ważewski dendrites ({prf:ref}`def-wazewski`): (a) $W_{\{3\}}$, in which every ramification point has order $3$; (b) $W_{\{3,4\}}$, with ramification points of order $3$ (circles) and of order $4$ (squares). Only the first ramification points are marked. In $W_P$ every arc contains a ramification point of order $p$ for every $p\in P$, which a picture with finitely many branches can only suggest.
 :::
 
-:::{prf:theorem} {cite:t}`Kwiatkowska2018`
+:::{prf:theorem} Homeomorphisms of generalised Ważewski dendrites
 :label: thm-wazewski
 
 Let $P\subseteq\{3,4,\dots,\omega\}$ be nonempty.
 
 1. If $P$ is finite, the universal minimal flow of $\mathrm{Homeo}(W_P)$ is
-   metrizable, and it is computed explicitly. This answers a question of
-   Duchesne.
+   metrizable, and it is computed explicitly.
 2. If $P$ is infinite, the universal minimal flow of $\mathrm{Homeo}(W_P)$
    is not metrizable. These groups are Roelcke precompact, and their universal
    minimal flows have a comeagre orbit.
@@ -98,14 +95,13 @@ Let $P\subseteq\{3,4,\dots,\omega\}$ be nonempty.
 :label: rem-wazewski
 
 By {prf:ref}`thm-bymt`, a metrizable universal minimal flow of a Polish
-group has a comeagre orbit. Part (2) shows that the converse fails
-{cite}`GutmanTsankovZucker2021`. Kwiatkowska works with an identification,
-which follows from work of Duchesne and Monod, of $\mathrm{Homeo}(W_P)$ with
+group has a comeagre orbit. Part (2) shows that the converse fails.
+The proof of {prf:ref}`thm-wazewski` identifies $\mathrm{Homeo}(W_P)$ with
 the automorphism group of a countable structure whose universe is the set of
-ramification points of $W_P$ {cite}`Kwiatkowska2018`.
+ramification points of $W_P$.
 :::
 
-:::{prf:theorem} {cite:t}`GutmanTsankovZucker2021`
+:::{prf:theorem} Homeomorphisms of manifolds and of the Hilbert cube
 :label: thm-gtz
 
 Let $X$ be a closed manifold of dimension at least $2$, or the Hilbert cube.
@@ -118,9 +114,7 @@ meagre.
 :::{prf:remark}
 :label: rem-gtz
 
-This answers a question of Uspenskij (Question 1.2 of {cite}`Uspenskij2000`).
-As explained in
-{cite}`GutmanTsankovZucker2021`, {prf:ref}`thm-bymt` implies that if the
+{prf:ref}`thm-bymt` implies that if the
 universal minimal flow of a Polish group $G$ is metrizable, then every minimal
 $G$-flow is metrizable and has a comeagre orbit. So a single metrizable minimal
 flow with meagre orbits shows that $M(G)$ is not metrizable.
@@ -129,15 +123,42 @@ flow with meagre orbits shows that $M(G)$ is not metrizable.
 :::{prf:remark} The pseudo-arc
 :label: rem-pseudo-arc
 
-Uspenskij asked whether the universal minimal flow of the homeomorphism group
-of the pseudo-arc $\mathbf{P}$ can be identified with $\mathbf{P}$
-(Question 1.3 of {cite}`Uspenskij2000`). The subcontinua of $\mathbf{P}$
+It is a problem whether the universal minimal flow of the homeomorphism group
+of the pseudo-arc $\mathbf{P}$ can be identified with $\mathbf{P}$, and whether it is metrizable. The subcontinua of $\mathbf{P}$
 containing a point $p$ form a maximal chain fixed by the stabiliser of $p$, so
-the argument of {prf:ref}`thm-uspenskij-chains` does not rule this out
-(Remark 2.4 of {cite}`Uspenskij2000`). Gutman, Tsankov and Zucker also ask
-whether this universal minimal flow is metrizable, and note that, since
+the argument of {prf:ref}`thm-uspenskij-chains` does not rule out the first. Since
 $\mathbf{P}$ is hereditarily indecomposable, its space of connected maximal
-chains is isomorphic to $\mathbf{P}$ itself {cite}`GutmanTsankovZucker2021`.
-The question was still open when {cite}`BartosovaKwiatkowska2019` and
-{cite}`GutmanTsankovZucker2021` were written.
+chains is isomorphic to $\mathbf{P}$ itself.
 :::
+
+% history
+
+Lelek constructed a fan with a dense set of endpoints in 1961 {cite:p}`Lelek1961`. That there is
+only one was proved by Charatonik in 1989 {cite:p}`Charatonik1989` and by Bula and Oversteegen
+in 1990 {cite:p}`BulaOversteegen1990`. Irwin and Solecki introduced projective Fraïssé limits in
+2006, with the pseudo-arc as their example {cite:p}`IrwinSolecki2006`, and Bartošová and
+Kwiatkowska obtained the Lelek fan in this way {cite:p}`BartosovaKwiatkowska2015`. In 2019 they
+proved {prf:ref}`thm-lelek` {cite:p}`BartosovaKwiatkowska2019`, by the method that Kechris,
+Pestov and Todorcevic had found for automorphism groups {cite:p}`KPT2005` and with a new Ramsey
+theorem.
+
+Ważewski proved in 1924 that there is a dendrite which contains copies of all others
+{cite:p}`Wazewski1924`. The dendrites $W_P$ generalise it, and their uniqueness is due to
+Charatonik and Dilks (Theorem 6.2 of {cite}`CharatonikDilks1994`). The identification of their
+homeomorphism groups with automorphism groups of countable structures rests on the work of
+Duchesne and Monod {cite:p}`DuchesneMonod2019`. Kwiatkowska proved {prf:ref}`thm-wazewski` in
+answer to a question that Duchesne had asked in a lecture in 2017; for the comeagre orbit in
+part (2) the paper uses a theorem from Zucker's thesis {cite:p}`Kwiatkowska2018`. Duchesne found
+the flow for $P=\{\omega\}$ independently {cite:p}`Duchesne2020`. The remark that part (2)
+refutes the converse of {prf:ref}`thm-bymt` is also made by Gutman, Tsankov and Zucker
+{cite:p}`GutmanTsankovZucker2021`.
+
+Uspenskij asked in 2000 whether the universal minimal flow is metrizable for the Hilbert cube,
+with a similar question for manifolds, and whether that of the pseudo-arc is the pseudo-arc
+(Questions 1.2 and 1.3 of {cite}`Uspenskij2000`). The chain in {prf:ref}`rem-pseudo-arc` is
+described there (Remark 2.4 of {cite}`Uspenskij2000`). Gutman showed in 2008 that the connected
+maximal chains form a minimal flow for closed manifolds of dimension at least two and for the
+Hilbert cube {cite:p}`Gutman2008`. {prf:ref}`thm-gtz`, with the argument of {prf:ref}`rem-gtz`,
+answers the first question {cite:p}`GutmanTsankovZucker2021`. The question on the pseudo-arc was
+still open when the papers on the Lelek fan and on manifolds were written
+{cite:p}`BartosovaKwiatkowska2019, GutmanTsankovZucker2021`.

@@ -1,16 +1,14 @@
 (sec-exact-categories)=
 # Exact categories
 
-Many additive categories that are not abelian still have a good notion of
-short exact sequence: an extension-closed full subcategory of an abelian
-category, such as the finitely generated projective modules over a ring, or
-the Banach spaces with the sequences that are exact as sequences of vector
-spaces and have closed image. Quillen axiomatised such classes of sequences
-in his work on higher algebraic $K$-theory; an exact category in his sense is
-an additive category with such a class. This is a different notion from the
-exact categories of Barr in [](#sec-regular-categories), which are
-defined without additivity; an additive category is exact in the sense of
-Barr if and only if it is abelian (Section 1 of {cite}`Buhler2010`).
+Many additive categories that are not abelian still have a good notion of short exact sequence:
+an extension-closed full subcategory of an abelian category, such as the finitely generated
+projective modules over a ring, or the Banach spaces with the sequences that are exact as
+sequences of vector spaces and have closed image. An exact structure on an additive category is
+a class of short sequences that satisfies the axioms suggested by these examples, and an exact
+category, or Quillen- exact category, is an additive category with such a class. This is a
+different notion from the Barr- exact categories of [](#sec-regular-categories), which are
+defined without additivity; an additive category is Barr-exact if and only if it is abelian.
 
 :::{prf:definition} Exact structure
 :label: def-exact-structure
@@ -28,23 +26,19 @@ composition, the pushout of an admissible monic along any morphism exists and
 is an admissible monic, and the pullback of an admissible epic along any
 morphism exists and is an admissible epic. An *exact category* is an
 additive category with an exact structure, whose members are its *short
-exact sequences* (Definition 2.1 of {cite}`Buhler2010`). The notion is self-dual
-(Remark 2.2 of {cite}`Buhler2010`).
+exact sequences*. The notion is self-dual.
 :::
 
 :::{prf:remark} Quillen's axioms
 :label: rem-quillen-axioms
 
-Quillen starts from an additive category embedded as a full subcategory of an
+Take an additive category embedded as a full subcategory of an
 abelian category and closed under extensions, with the sequences that are
-exact in the abelian category, and takes three of their properties as the
-axioms of an exact category (§2, p. 99 of {cite}`Quillen1973`). Bühler shows that
-his axioms are equivalent to Quillen's: Quillen's first axiom, that split
-exact sequences are exact, follows from them, and the third, which Thomason
-called the obscure axiom, is a consequence of the others, as Yoneda and later
-Keller observed; Keller also showed that the axioms in
-{prf:ref}`def-exact-structure` are redundant
-(Remarks 2.4, 2.8 and 2.17 and Proposition 2.16 of {cite}`Buhler2010`).
+exact in the abelian category. Three properties of these
+sequences form Quillen's axioms for an exact category, and they are equivalent to the axioms of
+{prf:ref}`def-exact-structure`. The first of Quillen's axioms, that split
+exact sequences are exact, follows from the axioms given here, and the third, the *obscure axiom*, is a consequence of the others. The axioms in
+{prf:ref}`def-exact-structure` are themselves redundant.
 :::
 
 :::{prf:proposition}
@@ -53,21 +47,19 @@ Keller observed; Keller also showed that the axioms in
 In an exact category:
 
 1. isomorphisms are admissible monics and admissible epics, and the split
-   sequences $A\to A\oplus B\to B$ are short exact
-   (Remark 2.3 and Lemma 2.7 of {cite}`Buhler2010`);
+   sequences $A\to A\oplus B\to B$ are short exact;
 1. the direct sum of two short exact sequences is a short exact
-   sequence (Proposition 2.9 of {cite}`Buhler2010`);
+   sequence;
 1. a commutative square with horizontal arrows admissible monics
    $i\colon A\to B$ and $i'\colon A'\to B'$ and vertical arrows
    $f\colon A\to A'$ and $f'\colon B\to B'$ is a pushout if and only if the
    sequence $A\to B\oplus A'\to B'$ whose morphisms have components $i,-f$ and
-   $f',i'$ is short exact, and then the square is also a pullback
-   (Proposition 2.12 of {cite}`Buhler2010`);
+   $f',i'$ is short exact, and then the square is also a pullback;
 1. if $i$ has a cokernel and $ji$ is an admissible monic for some $j$, then
-   $i$ is an admissible monic (Proposition 2.16 of {cite}`Buhler2010`);
+   $i$ is an admissible monic;
 1. (the five lemma) if two short exact sequences are related by a
    morphism whose outer components are isomorphisms, then its middle
-   component is an isomorphism (Corollary 3.2 of {cite}`Buhler2010`).
+   component is an isomorphism.
 
 :::
 
@@ -76,21 +68,19 @@ In an exact category:
 
 1. Every additive category is exact with respect to the split exact
    sequences, the smallest exact structure; for it, every object is
-   projective and injective (Section 13.1 of {cite}`Buhler2010`).
+   projective and injective.
 1. An abelian category is exact with respect to all its short exact
    sequences, and more generally a quasi-abelian category is exact with
    respect to all its kernel–cokernel pairs
-   ({prf:ref}`def-quasi-abelian-category`)
-   (Section 13.2 of {cite}`Buhler2010`).
+   ({prf:ref}`def-quasi-abelian-category`).
 1. A full subcategory of an exact category that is closed under
    extensions is exact with respect to the sequences that are exact in the
-   ambient category (Section 13.3 of {cite}`Buhler2010`); for example, the
+   ambient category; for example, the
    categories of projective or of injective objects of an exact category, with
-   the split exact structure (Example 13.5 of {cite}`Buhler2010`).
+   the split exact structure.
 1. The categories of Banach spaces, of Fréchet spaces and of abelian
    Polish groups, with the continuous linear maps or homomorphisms, are
-   quasi-abelian, hence exact, by the open mapping theorem
-   (Examples 13.1–13.3 of {cite}`Buhler2010`); for topological groups, see
+   quasi-abelian, hence exact, by the open mapping theorem; for topological groups, see
    [](#sec-categories-abelian-groups).
 
 :::
@@ -101,10 +91,8 @@ In an exact category:
 An additive functor $F\colon(\mathcal{A},\mathcal{E})\to(\mathcal{A}',
 \mathcal{E}')$ between exact categories is *exact* if it sends
 $\mathcal{E}$ into $\mathcal{E}'$, and it *reflects exactness* if a pair
-of composable morphisms whose image is in $\mathcal{E}'$ is in $\mathcal{E}$
-(Definition 5.1 of {cite}`Buhler2010`). An exact functor preserves pushouts along
-admissible monics and pullbacks along admissible epics
-(Proposition 5.2 of {cite}`Buhler2010`).
+of composable morphisms whose image is in $\mathcal{E}'$ is in $\mathcal{E}$. An exact functor preserves pushouts along
+admissible monics and pullbacks along admissible epics.
 :::
 
 :::{prf:theorem} Embedding theorem
@@ -115,9 +103,38 @@ category $\mathcal{B}$ and a fully faithful exact functor
 $\mathcal{A}\to\mathcal{B}$ that reflects exactness and whose image is closed
 under extensions; one may take for $\mathcal{B}$ the category of left exact
 functors $\mathcal{A}^{\mathrm{op}}\to\mathbf{Ab}$ and for the functor the
-Yoneda embedding $A\mapsto\mathrm{Hom}_{\mathcal{A}}(-,A)$. Bühler states this
-theorem after Thomason (Theorem A.1 of {cite}`Buhler2010`). So the small exact
+Yoneda embedding $A\mapsto\mathrm{Hom}_{\mathcal{A}}(-,A)$. So the small exact
 categories are, up to equivalence, the extension-closed full subcategories
-of abelian categories, with the induced exact structures
-(Example 13.4 of {cite}`Buhler2010`).
+of abelian categories, with the induced exact structures.
 :::
+
+% history
+
+Classes of short exact sequences on an additive category were axiomatised several times.
+Buchsbaum {cite:p}`Buchsbaum1955` used the name exact category for what is now an abelian
+category. Heller {cite:p}`Heller1958` considered an additive category with a class of
+distinguished morphisms, and called it abelian. The quasi-abelian $\mathcal{S}$-categories of
+Yoneda {cite:p}`Yoneda1960`, studied for the theory of extensions, are the exact categories of
+today, as Bühler explains in a historical note (pp. 3–4 of {cite}`Buhler2010`), which lists
+further predecessors.
+
+Quillen {cite:p}`Quillen1973` introduced the notion under its present name in the work on higher
+algebraic $K$-theory. The aim was to describe without reference to an ambient abelian category
+what is needed to define the $K$-groups of a full subcategory closed under extensions. Quillen
+remarked that the conditions are essentially those of Heller, and that the categories of Heller
+are the exact ones in which every projector has an image (§2, pp. 99–100 of
+{cite}`Quillen1973`).
+
+The third axiom of Quillen was called obscure by Thomason (Appendix A of
+{cite}`ThomasonTrobaugh1990`). Yoneda had already proved that it follows from the others, and
+Keller (Appendix A of {cite}`Keller1990`) found this again thirty years later and showed that a
+part of the axioms suffices.
+
+{prf:ref}`thm-exact-embedding` is known as the Gabriel–Quillen embedding theorem. Quillen (p.
+100 of {cite}`Quillen1973`) stated it without details and referred to the methods of Gabriel
+{cite:p}`Gabriel1962`, and Thomason (Appendix A of {cite}`ThomasonTrobaugh1990`) gave a proof.
+
+The text follows the survey of Bühler {cite:p}`Buhler2010`. Its axioms, in
+{prf:ref}`def-exact-structure`, are shown there to be equivalent to those of Quillen, and its
+proof of the embedding theorem follows Thomason. The exact categories of Barr {cite:p}`Barr1971`
+are a different notion, treated in [](#sec-regular-categories).

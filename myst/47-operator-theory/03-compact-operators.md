@@ -7,8 +7,7 @@ behave most like matrices: for a compact operator $K$ on a Banach space and a sc
 $\lambda\neq0$, the equation $\lambda x-Kx=y$ has a unique solution for every $y$ as
 soon as the homogeneous equation $\lambda x-Kx=0$ has only the solution $x=0$, as for a
 square matrix. A diagonal operator $(x_n)\mapsto(d_nx_n)$ on $\ell^p$ with $d_n\to0$ is
-compact, and its non-zero eigenvalues are the non-zero $d_n$
-(Examples 4.3.9 and 5.1.3 of {cite}`Davidson2025`; Section 6.3, Remark 7 of {cite}`Brezis2011`).
+compact, and its non-zero eigenvalues are the non-zero $d_n$.
 
 This entry contains the ideal property of the compact operators
 ({prf:ref}`prop-compact-operator-ideal`), the characterisation of the
@@ -29,38 +28,34 @@ I-K$ is the first example.
 
 Let $W$, $X$, $Y$ and $Z$ be Banach spaces, $K\in B(X,Y)$ compact, $R\in B(W,X)$ and
 $S\in B(Y,Z)$. Then $SK$ and $KR$ are compact. Hence the compact operators on $X$ form a
-norm-closed two-sided ideal of $B(X)$ (Theorem 5.1.2 of {cite}`Davidson2025`; Proposition 6.3 of {cite}`Brezis2011`).
+norm-closed two-sided ideal of $B(X)$.
 :::
 
 :::{prf:proof}
 The closure $C$ of $K(B_X)$ is compact, so $S(C)$ is compact and contains $SK(B_X)$.
 The set $R(B_W)$ is contained in $\|R\|B_X$, so $KR(B_W)$ is contained in the compact
-set $\|R\|C$. The last statement follows with {prf:ref}`prop-compact-operators`
-(proof of Theorem 5.1.2 of {cite}`Davidson2025`).
+set $\|R\|C$. The last statement follows with {prf:ref}`prop-compact-operators`.
 :::
 
 :::{prf:proposition} Compactness of the identity
 :label: prop-compact-identity
 
 The identity of a Banach space $X$ is compact if and only if $X$ is finite-dimensional.
-Consequently, if $X$ is infinite-dimensional, no compact operator on $X$ is invertible
-(Theorem 6.5 and proof of Theorem 6.8(a) of {cite}`Brezis2011`).
+Consequently, if $X$ is infinite-dimensional, no compact operator on $X$ is invertible.
 :::
 
 :::{prf:proof}
 The identity is compact if and only if the closed unit ball of $X$ is compact, which by
 {prf:ref}`thm-riesz-compact-ball` happens exactly when $X$ is finite-dimensional. If
 $K$ is compact and invertible, then $I=K^{-1}K$ is compact by
-{prf:ref}`prop-compact-operator-ideal`, so $X$ is finite-dimensional
-(proof of Theorem 6.8(a) of {cite}`Brezis2011`).
+{prf:ref}`prop-compact-operator-ideal`, so $X$ is finite-dimensional.
 :::
 
 :::{prf:proposition} Restriction to an invariant subspace
 :label: prop-compact-restriction
 
 Let $X$ be a Banach space, $K\in B(X)$ compact and $V$ a closed subspace of $X$ with
-$K(V)\subseteq V$. Then the restriction of $K$ to $V$ is a compact operator on $V$
-(proof of Theorem 6.6(c) of {cite}`Brezis2011`).
+$K(V)\subseteq V$. Then the restriction of $K$ to $V$ is a compact operator on $V$.
 :::
 
 :::{prf:proof}
@@ -75,7 +70,7 @@ since $V$ is closed; so it is compact.
 Let $X$ be a Banach space and $K\in B(X)$ compact. Suppose that there are closed
 subspaces $V_0\subsetneq V_1\subsetneq V_2\subsetneq\cdots$ of $X$ and scalars
 $\alpha_i$ with $(\alpha_iI-K)V_i\subseteq V_{i-1}$ for $i\geq1$. Then
-$\lim_{i\to\infty}\alpha_i=0$ (Lemma 5.2.2 of {cite}`Davidson2025`).
+$\lim_{i\to\infty}\alpha_i=0$.
 :::
 
 :::{prf:proof}
@@ -90,7 +85,7 @@ $$
 \geq|\alpha_{i_n}|\operatorname{dist}(x_{i_n},V_{i_n-1})\geq\frac\delta2.
 $$
 Then $(Kx_{i_n})$ has no convergent subsequence, while $K(B_X)$ has compact closure; a
-contradiction (proof of Lemma 5.2.2 of {cite}`Davidson2025`).
+contradiction.
 :::
 
 :::{prf:theorem} Kernel and range of $\lambda I-K$
@@ -98,7 +93,7 @@ contradiction (proof of Lemma 5.2.2 of {cite}`Davidson2025`).
 
 Let $X$ be a Banach space, $K\in B(X)$ compact and $\lambda\neq0$. Then
 $\ker(\lambda I-K)$ is finite-dimensional, and the range of $\lambda I-K$ is closed and
-has finite codimension (Theorem 5.2.3 of {cite}`Davidson2025`; Theorems 6.4 and 6.6(a), (b) of {cite}`Brezis2011`).
+has finite codimension.
 :::
 
 :::{prf:proof}
@@ -118,7 +113,7 @@ finite-dimensional, hence closed, subspaces $R_n/R$ of $X/R$
 ({prf:ref}`thm-finite-dimensional-norms` and {prf:ref}`prop-quotient-space`),
 and $R=R_0\subsetneq R_1\subsetneq\cdots$ with $(I-K)R_n\subseteq R\subseteq R_{n-1}$. By
 {prf:ref}`lem-key-lemma`, applied with $\alpha_n=1$, this is impossible. So $R$ has
-finite codimension (proof of Theorem 5.2.3 of {cite}`Davidson2025`).
+finite codimension.
 :::
 
 :::{prf:theorem} Fredholm alternative
@@ -126,8 +121,7 @@ finite codimension (proof of Theorem 5.2.3 of {cite}`Davidson2025`).
 
 Let $X$ be a Banach space, $K\in B(X)$ compact and $\lambda\neq0$. If $\lambda I-K$ is
 injective, then it is invertible. That is, either $\lambda$ is an eigenvalue of $K$, or
-$\lambda$ lies in the resolvent set of $K$
-(Theorem 6.6(c) and Section 6.2, Remark 4 of {cite}`Brezis2011`).
+$\lambda$ lies in the resolvent set of $K$.
 :::
 
 :::{prf:proof}
@@ -146,7 +140,7 @@ Ku_m-Ku_n=u_m-\big(Au_m-Au_n+u_n\big),
 $$
 and $Au_m-Au_n+u_n\in E_{m+1}$; so $\|Ku_m-Ku_n\|\geq\frac12$, which contradicts the
 compactness of $K$. Hence $A$ is surjective, and invertible by
-{prf:ref}`prop-invertibility-criteria` (proof of Theorem 6.6(c) of {cite}`Brezis2011`).
+{prf:ref}`prop-invertibility-criteria`.
 :::
 
 :::{prf:proposition} Surjective $\lambda I-K$ is injective
@@ -154,7 +148,7 @@ compactness of $K$. Hence $A$ is surjective, and invertible by
 
 Let $X$ be a Banach space, $K\in B(X)$ compact and $\lambda\neq0$. If $\lambda I-K$ is
 surjective, then it is injective, hence invertible. So $\lambda I-K$ is injective if and
-only if it is surjective (Theorem 6.6(c) of {cite}`Brezis2011`).
+only if it is surjective.
 :::
 
 :::{prf:proof}
@@ -165,8 +159,7 @@ $A^nx_n=A^{n-1}x_{n-1}=\dots=Ax_1=0$ while $A^{n-1}x_n=x_1\neq0$, so
 $x_n\in N_n\setminus N_{n-1}$ and $N_0\subsetneq N_1\subsetneq\cdots$. By
 {prf:ref}`lem-key-lemma`, applied with $\alpha_n=\lambda$, we get $\lambda=0$; a
 contradiction. So $A$ is injective, and invertible by
-{prf:ref}`thm-fredholm-alternative`
-(compare the proof of Theorem 5.2.5 of {cite}`Davidson2025`). Brezis deduces the statement
+{prf:ref}`thm-fredholm-alternative`. The statement can also be deduced
 from the case of injective operators by duality.
 :::
 
@@ -192,9 +185,7 @@ Let $X$ be an infinite-dimensional Banach space and $K\in B(X)$ compact. Then
    spectrum is an eigenvalue;
 1. for every $r>0$ the set $\{\lambda\in\sigma(K):|\lambda|\geq r\}$ is finite, so
    $\sigma(K)\setminus\{0\}$ is either finite or the set of terms of a sequence
-   converging to $0$.
-
-(Theorem 6.8 of {cite}`Brezis2011`; Theorem 5.2.7(1) and (2) of {cite}`Davidson2025`).
+   converging to $0$..
 :::
 
 :::{prf:proof}
@@ -214,8 +205,36 @@ $\lambda_n\to0$, which contradicts $|\lambda_n|\geq r$. So each set
 $F_m=\{\lambda\in\sigma(K):|\lambda|\geq1/m\}$ is finite, and
 $\sigma(K)\setminus\{0\}=\bigcup_{m\geq1}F_m$. If this union is infinite, enumerate it
 without repetitions as $(\mu_n)$. For every $\varepsilon>0$, only finitely many of the
-$\mu_n$ have modulus at least $\varepsilon$, so $\mu_n\to0$ (proof of Theorem 6.8 and of Lemma 6.2 of {cite}`Brezis2011`; proof of Theorem 5.2.7 of {cite}`Davidson2025`).
+$\mu_n$ have modulus at least $\varepsilon$, so $\mu_n\to0$.
 :::
+
+% history
+
+Fredholm proved the alternative in 1903 for integral equations, by means of infinite
+determinants {cite:p}`Fredholm1903`. In 1906 Hilbert singled out, among the bounded quadratic
+forms in infinitely many variables, those called completely continuous, which include the forms
+that come from Fredholm's equation {cite:p}`Hilbert1906`. Riesz described in 1913 the spectrum
+of the corresponding operators on the space of square-summable sequences: it consists of $0$ and
+of eigenvalues of finite multiplicity, which form a finite set or a sequence tending to $0$ (p.
+146 of {cite}`Riesz1913`; Historical note, pp. V.518–V.521 of {cite}`Bourbaki2023Spectral`).
+
+The theory of this entry comes from a paper of Riesz of 1916 {cite:p}`Riesz1916`. It is written
+for the space of continuous functions on an interval, before the notion of a Banach space, with
+the remark that the method applies more generally. An operator is completely continuous there if
+it takes bounded sequences to sequences with convergent subsequences. Riesz proved that the
+kernel of $I-K$ is finite-dimensional and that its range is closed and of finite codimension,
+studied the kernels and ranges of the powers of $I-K$, and obtained the alternative and the
+spectrum from them. Riesz also observed that the operators form a two-sided ideal (Historical
+note, pp. V.521–V.524 of {cite}`Bourbaki2023Spectral`). The relation with the adjoint operator
+was added by Hildebrandt in 1928 {cite:p}`Hildebrandt1928` and Schauder in 1930
+{cite:p}`Schauder1930Compact`. The word compact replaced completely continuous only in the
+second half of the century (Historical note, pp. V.522–V.523 of {cite}`Bourbaki2023Spectral`).
+
+The text combines Chapter 5 of the book of Davidson {cite:p}`Davidson2025`, from which it takes
+the key lemma, and Chapter 6 of the book of Brezis {cite:p}`Brezis2011`, which it follows for
+the alternative and the spectrum. Brezis proves {prf:ref}`prop-fredholm-alternative-converse` by
+duality. The diagonal operators of the introduction are examples in both books (Examples 4.3.9
+and 5.1.3 of {cite}`Davidson2025`; Section 6.3, Remark 7 of {cite}`Brezis2011`).
 
 % formalisation-note
 

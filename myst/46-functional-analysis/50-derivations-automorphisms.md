@@ -1,18 +1,15 @@
 (sec-derivations-automorphisms)=
 # Derivations and automorphisms of C*-algebras
 
-A derivation of a C*-algebra is the infinitesimal form of a one-parameter group
-of automorphisms, and an inner derivation is the infinitesimal form of a group
-of inner automorphisms. Whether every derivation of an algebra is inner, and
-whether the inner derivations and the inner automorphisms form closed sets, are
-classical questions, answered for von Neumann algebras by Sakai and Kadison,
-for simple C*-algebras by Sakai, for separable C*-algebras by Elliott and by
-Akemann and Pedersen, and, as far as closedness is concerned, by Kadison,
-Lance and Ringrose and by Somerset, whose answer is read off from the primitive
-ideal space of [](#sec-primitive-ideal-space). This section collects
-these results. The derivation and automorphism lengths of
-[](#sec-lengths-primitive-ideal-space) grade the failure of
-closedness.
+A derivation of a C*-algebra is the infinitesimal form of a one-parameter group of
+automorphisms, and an inner derivation is the infinitesimal form of a group of inner
+automorphisms. Whether every derivation of an algebra is inner, and whether the inner
+derivations and the inner automorphisms form closed sets, are classical questions. The first has
+a positive answer for von Neumann algebras and for simple C*-algebras with unit, and the
+separable C*-algebras for which the answer is positive are described below. For a C*-algebra
+with unit, the closedness of the inner derivations is read off from the primitive ideal space of
+[](#sec-primitive-ideal-space). The derivation and automorphism lengths of
+[](#sec-lengths-primitive-ideal-space) grade the failure of closedness.
 
 :::{prf:definition} Derivations
 :label: def-derivation
@@ -23,9 +20,8 @@ such that $\delta(xy)=x\delta(y)+\delta(x)y$ for all $x,y\in A$; it is a
 For $d$ in $A$, or more generally in the multiplier algebra $M(A)$, the map
 $\operatorname{ad}(d)(x)=dx-xd$ is a derivation of $A$; a derivation of this
 form with $d\in A$ is *inner*, and one with $d\in M(A)$ is *inner in
-$M(A)$* (8.6.1 of {cite}`Pedersen2018`). Every derivation is a unique combination
-$\delta=\delta_1+i\delta_2$ of $*$-derivations $\delta_1$ and $\delta_2$
-(8.6.1 of {cite}`Pedersen2018`).
+$M(A)$*. Every derivation is a unique combination
+$\delta=\delta_1+i\delta_2$ of $*$-derivations $\delta_1$ and $\delta_2$.
 :::
 
 :::{prf:definition} Inner and derivable automorphisms
@@ -34,63 +30,54 @@ $\delta=\delta_1+i\delta_2$ of $*$-derivations $\delta_1$ and $\delta_2$
 Let $A$ be a C*-algebra and $\operatorname{Aut}(A)$ the group of its
 $*$-automorphisms. For a unitary $u$ in $M(A)$ the automorphism
 $\operatorname{Ad}(u)(x)=uxu^*$ is *inner*. An automorphism $\alpha$ is
-*derivable* if $\alpha=\exp(\delta)$ for a $*$-derivation $\delta$ of $A$
-(8.6.1 and 8.7.1 of {cite}`Pedersen2018`). The *uniform topology* on
+*derivable* if $\alpha=\exp(\delta)$ for a $*$-derivation $\delta$ of $A$. The *uniform topology* on
 $\operatorname{Aut}(A)$ is given by the operator norm $\|\alpha-\beta\|$, and
 $\operatorname{Aut}_{0}(A)$ denotes the connected component of the identity in
-this topology (Corollary 8.7.8 of {cite}`Pedersen2018`).
+this topology.
 :::
 
-:::{prf:theorem} Sakai
+:::{prf:theorem} Continuity of derivations
 :label: thm-sakai-bounded
 
-Every derivation of a C*-algebra is bounded
-(Proposition 8.6.3 and the notes in 8.6.17 of {cite}`Pedersen2018`).
+Every derivation of a C*-algebra is bounded.
 :::
 
-:::{prf:theorem}
+:::{prf:theorem} Derivations and the centre
 :label: thm-derivations-centre
 
-Every derivation of a C*-algebra vanishes on its centre
-(Theorem 2 of {cite}`Kadison1966`).
+Every derivation of a C*-algebra vanishes on its centre.
 :::
 
-:::{prf:theorem} Sakai, Kadison
+:::{prf:theorem} Derivations of von Neumann algebras
 :label: thm-von-neumann-derivations
 
-Every derivation of a von Neumann algebra is inner
-(Corollary 8.6.6 of {cite}`Pedersen2018`); see also Theorem 15 of {cite}`Kadison1966`. This
-was proved by Sakai and by Kadison (see the notes in 8.6.17 of {cite}`Pedersen2018`), from
-Kadison's theorem that every derivation of a C*-algebra acting on a Hilbert
+Every derivation of a von Neumann algebra is inner. Every derivation of a C*-algebra acting on a Hilbert
 space $H$ is *spatial*, that is, of the form $\operatorname{ad}(d)$ for a
-bounded operator $d$ on $H$ (p. 281 and Theorem 4 of {cite}`Kadison1966`).
+bounded operator $d$ on $H$.
 :::
 
-:::{prf:theorem} Sakai
+:::{prf:theorem} Derivations of simple C*-algebras
 :label: thm-simple-derivations
 
-Every derivation of a simple C*-algebra with unit is inner
-(p. 205 of {cite}`Sakai1968`). More generally, every derivation of a
-simple C*-algebra $A$ is inner in $M(A)$ (Corollary 8.6.10 of {cite}`Pedersen2018`).
+Every derivation of a simple C*-algebra with unit is inner. More generally, every derivation of a
+simple C*-algebra $A$ is inner in $M(A)$.
 :::
 
-:::{prf:theorem}
+:::{prf:theorem} Derivations of C*-algebras with continuous trace
 :label: thm-continuous-trace-derivations
 
 Every derivation of a $\sigma$-unital C*-algebra with continuous trace is inner
-in $M(A)$ (Proposition 8.6.11 of {cite}`Pedersen2018`). Every derivation of a unital
-$n$-homogeneous C*-algebra is inner (Theorem 1 of {cite}`Sproston1976`).
+in $M(A)$. Every derivation of a unital
+$n$-homogeneous C*-algebra is inner.
 :::
 
-:::{prf:theorem} Akemann–Elliott–Pedersen
+:::{prf:theorem} Separable C*-algebras with only inner derivations
 :label: thm-only-inner-derivations
 
-For a separable C*-algebra $A$ the following conditions are equivalent
-(Theorem 3.9 of {cite}`AkemannPedersen1979`):
+For a separable C*-algebra $A$ the following conditions are equivalent:
 
 1. every derivation of the multiplier algebra $M(A)$ is inner, or
-   equivalently every derivation of $A$ is inner in $M(A)$
-   (p. 1047 of {cite}`AkemannPedersen1979`);
+   equivalently every derivation of $A$ is inner in $M(A)$;
 2. every summable central sequence in $A_+$ is trivial;
 3. $A=A_1\oplus A_2$, where $A_1$ has continuous trace and $A_2$ is the
    restricted direct sum of simple C*-algebras.
@@ -102,14 +89,11 @@ finite degree.
 
 :::{prf:proof}
 
-The equivalence of the three conditions is
-Theorem 3.9 of {cite}`AkemannPedersen1979`. Elliott had shown that condition
+The equivalence of the three conditions is given here without proof. Condition
 (1) holds if and only if $A$ is the direct sum of a family of simple
-C*-algebras and a C*-algebra without nontrivial central sequences
-(Theorem 1 of {cite}`Elliott1977`), and the latter are the separable C*-algebras
-with continuous trace (Theorem 2.4 of {cite}`AkemannPedersen1979`). If $A$ is unital and has only inner
-derivations, then it has the stated form
-(Corollary 3.10 of {cite}`AkemannPedersen1979`). Conversely, simple unital
+C*-algebras and a C*-algebra without nontrivial central sequences, and the latter are the separable C*-algebras
+with continuous trace. If $A$ is unital and has only inner
+derivations, then it has the stated form; this is given here without proof as well. Conversely, simple unital
 summands and homogeneous summands of finite degree have only inner derivations
 by {prf:ref}`thm-simple-derivations`
 and {prf:ref}`thm-continuous-trace-derivations`, and a derivation of a finite
@@ -117,30 +101,28 @@ direct sum preserves each summand, since it vanishes on the central
 projections ({prf:ref}`thm-derivations-centre`).
 :::
 
-:::{prf:theorem} Kadison–Lance–Ringrose
+:::{prf:theorem} Closedness of the inner derivations
 :label: thm-klr-closed
 
 Let $A$ be a unital C*-algebra with centre $Z$. The inner derivations of $A$
 form a norm-closed subspace of the space of derivations if and only if there is
 a constant $k$ such that $d(a,Z)\leq k\|\operatorname{ad}(a)\|$ for every
-$a\in A$ (p. 308 of {cite}`Somerset1993`). If the inner derivations are norm
+$a\in A$. If the inner derivations are norm
 closed, then the inner automorphisms form a closed subgroup of
 $\operatorname{Aut}(A)$ in the uniform topology, and for separable $A$ the
-converse also holds (Theorem 5.3 of {cite}`KadisonLanceRingrose1967`).
+converse also holds.
 If $A$ is separable and $\delta$ is a derivation such that $\exp(t\delta)$ is
-inner for uncountably many real $t$, then $\delta$ is inner
-(Theorem 4.3 of {cite}`KadisonLanceRingrose1967`).
+inner for uncountably many real $t$, then $\delta$ is inner.
 :::
 
-:::{prf:theorem} Somerset
+:::{prf:theorem} Inner derivations and the connecting order
 :label: thm-somerset-orc
 
 Let $A$ be a noncommutative unital C*-algebra, and let $K_s(A)$ be the least
 constant in $[0,\infty]$ with $d(a,Z(A))\leq K_s(A)\|\operatorname{ad}(a)\|$
-for every self-adjoint $a\in A$. Then $K_s(A)=\tfrac12\operatorname{Orc}(A)$
-(Theorem 4.4 of {cite}`Somerset1993`). Consequently the inner derivations of a
+for every self-adjoint $a\in A$. Then $K_s(A)=\tfrac12\operatorname{Orc}(A)$. Consequently the inner derivations of a
 unital C*-algebra $A$ are norm closed if and only if
-$\operatorname{Orc}(A)<\infty$ (Corollary 4.6 of {cite}`Somerset1993`).
+$\operatorname{Orc}(A)<\infty$.
 :::
 
 :::{prf:example}
@@ -149,26 +131,22 @@ $\operatorname{Orc}(A)<\infty$ (Corollary 4.6 of {cite}`Somerset1993`).
 The unital subalgebra of continuous functions from $[0,1]$ to the $2\times2$
 matrices with infinite connecting order
 ({prf:ref}`ex-connecting-order-values`) is a separable unital C*-algebra
-whose inner derivations are not norm closed
-(Example 2.8 and Corollary 4.6 of {cite}`Somerset1993`).
+whose inner derivations are not norm closed.
 :::
 
-:::{prf:theorem} Kadison–Ringrose
+:::{prf:theorem} Automorphisms near the identity
 :label: thm-kadison-ringrose-log
 
 If $\alpha$ is an automorphism of a C*-algebra $A$ with $\|\alpha-\iota\|<2$,
 where $\iota$ is the identity, then the principal logarithm
 $\operatorname{Log}\alpha$ is a $*$-derivation of $A$, so $\alpha$ is
-derivable (Theorem 8.7.7 of {cite}`Pedersen2018`); this is due to Kadison and
-Ringrose (see the notes in 8.7.11 of {cite}`Pedersen2018`). Every derivable
+derivable. Every derivable
 automorphism lies in $\operatorname{Aut}_0(A)$, and every element of
-$\operatorname{Aut}_0(A)$ is a product of derivable automorphisms
-(Corollary 8.7.8 of {cite}`Pedersen2018`); moreover $\operatorname{Aut}_0(A)$ is an
-open subgroup of $\operatorname{Aut}(A)$ in the uniform topology
-(Theorem 7 of {cite}`KadisonRingrose1967`).
+$\operatorname{Aut}_0(A)$ is a product of derivable automorphisms; moreover $\operatorname{Aut}_0(A)$ is an
+open subgroup of $\operatorname{Aut}(A)$ in the uniform topology.
 :::
 
-:::{prf:theorem} Phillips–Raeburn
+:::{prf:theorem} Automorphisms and Čech cohomology
 :label: thm-phillips-raeburn
 
 Let $A$ be a separable C*-algebra with continuous trace and spectrum $X$, and
@@ -182,6 +160,42 @@ $$
 
 whose last map is surjective when $A$ is stable, where $\operatorname{Inn}(A)$
 is the group of automorphisms $\operatorname{Ad}(u)$ with $u$ a unitary
-multiplier and $H^2(X,\mathbb Z)$ is Čech cohomology
-(1.2 and Theorem 2.1 of {cite}`PhillipsRaeburn1980`).
+multiplier and $H^2(X,\mathbb Z)$ is Čech cohomology.
 :::
+
+% history
+
+The subject begins with commutative algebras: Singer observed that a commutative C*-algebra has
+no derivations but $0$, and Singer and Wermer proved analogous results for commutative Banach
+algebras in 1955 {cite:p}`SingerWermer1955`. Kaplansky showed in 1953 that the derivations of a
+von Neumann algebra of type I are inner, and conjectured that all derivations of C*-algebras are
+continuous {cite:p}`Kaplansky1953Modules`. Sakai proved the conjecture in 1960
+{cite:p}`Sakai1960Conjecture`.
+
+The von Neumann algebras of other types were settled in 1966. Kadison extended Singer's
+observation to the centre of an arbitrary C*-algebra, showed that derivations are spatial, and
+deduced that those of a hyperfinite von Neumann algebra are inner {cite:p}`Kadison1966`. Sakai
+completed the argument for all von Neumann algebras {cite:p}`Sakai1966`, and Kadison added
+another proof to the paper before it appeared. In 1967 Kadison and Ringrose studied
+automorphisms with the same means and proved {prf:ref}`thm-kadison-ringrose-log`
+{cite:p}`KadisonRingrose1967`. A sequel with Lance contains {prf:ref}`thm-klr-closed`, with an
+example of a separable C*-algebra in which neither the inner derivations nor the inner
+automorphisms form a closed set {cite:p}`KadisonLanceRingrose1967`.
+
+Sakai proved in 1968 that the derivations of a simple C*-algebra with unit are inner
+{cite:p}`Sakai1968`, and in 1971 that those of any simple C*-algebra come from multipliers
+{cite:p}`Sakai1971Derivations`. For homogeneous C*-algebras the result is from Sproston's thesis
+of the same year {cite:p}`Sproston1976`. Akemann, Elliott, Pedersen and Tomiyama took
+multipliers as the general substitute for a unit, and treated the algebras with continuous trace
+{cite:p}`AkemannElliottPedersenTomiyama1976`. Elliott then characterised the separable
+C*-algebras with only such derivations by means of central sequences {cite:p}`Elliott1977`, and
+Akemann and Pedersen gave the characterisation its final form, with ideas that they credit to
+Elliott {cite:p}`AkemannPedersen1979`. The statements on single derivations and automorphisms
+are close to Pedersen's book {cite:p}`Pedersen2018`.
+
+For which algebras the norm of an inner derivation is twice the distance to the centre was
+studied by several authors from 1967 on. Archbold introduced the constants that measure the
+failure, among them $K_s(A)$ {cite:p}`Archbold1978`, and Somerset computed it from the primitive
+ideal space in 1993 {cite:p}`Somerset1993`. The relation between automorphisms and Čech
+cohomology in {prf:ref}`thm-phillips-raeburn` was found by Phillips and Raeburn
+{cite:p}`PhillipsRaeburn1980`.

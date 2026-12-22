@@ -7,25 +7,28 @@ underlies the use of pure states in the theory of C*-algebras
 (Section~\ref{sec:states}).
 
 \begin{definition}[Faces and extreme points]\label{def:extreme-point}
+\source{\cite[Definition~3.5.1]{Davidson2025};
+  \cite[Comments on Chapter~1, item~2(a)]{Brezis2011}}
 A subset $F$ of a convex set $K$ is a \emph{face} if whenever $x,y\in K$,
 $0<t<1$ and $tx+(1-t)y\in F$, then $x,y\in F$. A point $x\in K$ is an
 \emph{extreme point} of $K$ if $\{x\}$ is a face, that is, if $x$ is not a proper
 convex combination of two distinct points of $K$; the set of extreme points is
-denoted $\operatorname{ext}K$ \cite[Definition~3.5.1]{Davidson2025},
-\cite[Comments on Chapter~1, item~2(a)]{Brezis2011}.
+denoted $\operatorname{ext}K$.
 \end{definition}
 
-\begin{theorem}[Krein--Milman]\label{thm:krein-milman}
+\begin{theorem}[Krein--Milman theorem]\label{thm:krein-milman}
 \uses{def:extreme-point, thm:separation}
+\source{\cite[Theorem~3.5.3]{Davidson2025}; \cite[Theorem~1.13]{Brezis2011};
+  \cite[Corollary~3.5.4]{Davidson2025}}
 Let $K$ be a compact convex subset of a locally convex topological vector space.
-Then $K$ is the closed convex hull of $\operatorname{ext}K$
-\cite[Theorem~3.5.3]{Davidson2025}, \cite[Theorem~1.13]{Brezis2011}. In
+Then $K$ is the closed convex hull of $\operatorname{ext}K$. In
 particular, the closed unit ball of the dual of a Banach space is the weak*
-closed convex hull of its extreme points \cite[Corollary~3.5.4]{Davidson2025}.
+closed convex hull of its extreme points.
 \end{theorem}
 
 \begin{proof}
 \uses{def:extreme-point, thm:separation, thm:banach-alaoglu}
+\source{\cite[proof of Theorem~3.5.3]{Davidson2025}}
 By Zorn's lemma every closed face of $K$ contains a minimal closed face, and a
 minimal closed face $F$ is a point: if $F$ contained two points, a continuous
 functional $f$ separating them would have a set of maximizers of
@@ -34,50 +37,78 @@ contains an extreme point. If $x\in K$ were not in the closed convex hull $C$
 of $\operatorname{ext}K$, separation (Theorem~\ref{thm:separation}) would give $f$
 with $\operatorname{Re}f(x)>\sup_C\operatorname{Re}f$, and the closed face of
 maximizers of $\operatorname{Re}f$ on $K$ would contain an extreme point outside
-$C$ \cite[proof of Theorem~3.5.3]{Davidson2025}. The second statement follows
+$C$. The second statement follows
 by Theorem~\ref{thm:banach-alaoglu}.
 \end{proof}
 
-\begin{theorem}[Milman]\label{thm:milman}
+\begin{theorem}[Milman's theorem]\label{thm:milman}
 \uses{thm:krein-milman}
+\source{\cite[Theorem~3.5.8]{Davidson2025}}
 Let $K$ be a compact convex subset of a locally convex topological vector space
 and $E\subseteq K$ a closed subset whose closed convex hull is $K$. Then
-$\operatorname{ext}K\subseteq E$ \cite[Theorem~3.5.8]{Davidson2025}.
+$\operatorname{ext}K\subseteq E$.
 \end{theorem}
 
 \begin{example}\label{ex:extreme-points-balls}
 \uses{thm:krein-milman, thm:riesz-representation}
+\source{\cite[Example~3.5.6]{Davidson2025};
+  \cite[Corollary~3.5.5 and its proof]{Davidson2025}}
 For complex scalars, the extreme points of the unit ball of $C[0,1]^*=M[0,1]$
 are the measures $e^{i\theta}\delta_x$, $\theta\in\mathbb{R}$, $x\in[0,1]$;
 their norm-closed convex hull is the set of atomic measures of norm at most one,
 which is not the whole ball, so the weak* closure in
-Theorem~\ref{thm:krein-milman} cannot be replaced by the norm closure
-\cite[Example~3.5.6]{Davidson2025}. The closed unit balls of $c_0$ and
-of $L^1(0,1)$ have no extreme points \cite[Corollary~3.5.5 and its
-proof]{Davidson2025}.
+Theorem~\ref{thm:krein-milman} cannot be replaced by the norm closure. The closed unit balls of $c_0$ and
+of $L^1(0,1)$ have no extreme points.
 \end{example}
 
 \begin{corollary}\label{cor:not-dual-spaces}
 \uses{thm:krein-milman, ex:extreme-points-balls, def:complemented-subspace}
+\source{\cite[Corollary~3.5.5]{Davidson2025}; \cite[Theorem~2.7.5]{Davidson2025};
+  \cite[Corollary~2.5.6]{AlbiacKalton2006};
+  \cite[Corollary~2.7.6 and its proof]{Davidson2025}}
 \begin{enumerate}
-\item $c_0$ and $L^1(0,1)$ are not isometrically isomorphic to dual spaces
-  \cite[Corollary~3.5.5]{Davidson2025}.
+\item $c_0$ and $L^1(0,1)$ are not isometrically isomorphic to dual spaces.
 \item $c_0$ is not isomorphic to a complemented subspace of any dual space; in
-  particular $c_0$ is not isomorphic to a dual space
-  \cite[Theorem~2.7.5]{Davidson2025}, \cite[Corollary~2.5.6]{AlbiacKalton2006}.
+  particular $c_0$ is not isomorphic to a dual space.
 \item If $K$ is an infinite compact metric space, then $C(K)$ contains a
   complemented subspace isometric to $c_0$, and hence is not isomorphic to a dual
-  space \cite[Corollary~2.7.6 and its proof]{Davidson2025}.
+  space.
 \end{enumerate}
 \end{corollary}
 
 \begin{proof}
 \uses{thm:krein-milman, ex:extreme-points-balls, def:complemented-subspace, thm:phillips-sobczyk}
+\source{\cite[proof of Theorem~2.7.5]{Davidson2025}}
 For (1), the unit ball of a dual space is the weak* closed convex hull of its
 extreme points by Theorem~\ref{thm:krein-milman}, so it has extreme points.
 Statement (2) reduces to the fact that $c_0$ is not complemented in
 $\ell^\infty$ (Theorem~\ref{thm:phillips-sobczyk}): a projection of a dual space
 $X^*$ onto a copy of $c_0$, composed with the second adjoint of the inclusion and
 the restriction map $X^{***}\to X^*$, would give a projection of $\ell^\infty$
-onto $c_0$ \cite[proof of Theorem~2.7.5]{Davidson2025}.
+onto $c_0$.
 \end{proof}
+
+\history
+
+Extreme points go back to Minkowski, who proved between 1901 and 1903 that a compact convex set in a
+Euclidean space is the convex hull of its extreme points. The result was published in 1911, in a
+manuscript on convex bodies in the collected works \cite{Minkowski1911}; see
+\cite[Section~2.5]{LukesMalyNetukaSpurny2010}. Krein and Milman passed to infinite dimension in
+1940. They treated bounded sets in the dual of a Banach space that are separated from every point
+outside them by a vector of the space, which are the weak* compact convex sets, and proved that such
+a set is generated by its extreme points. They already used this to recognise Banach spaces that are
+not dual spaces, as in Corollary~\ref{cor:not-dual-spaces} \cite{KreinMilman1940}. The proof in locally convex
+spaces by Zorn's lemma, given here for Theorem~\ref{thm:krein-milman}, goes back to a note of Kelley of
+1951 \cite{Kelley1951}, \cite[Section~2.5]{LukesMalyNetukaSpurny2010}. Milman published the converse,
+Theorem~\ref{thm:milman}, in 1947 \cite{Milman1947}.
+
+Arens and Kelley determined the extreme points of the unit ball of the dual of a space $C(K)$ in
+1947: for real scalars they are the point masses and their negatives
+\cite{ArensKelley1947}, \cite[Section~2.5]{LukesMalyNetukaSpurny2010}. Example~\ref{ex:extreme-points-balls}
+is the complex case for an interval. That $c_0$ is not complemented in $\ell^\infty$,
+on which the second part of Corollary~\ref{cor:not-dual-spaces} rests, was proved by Phillips in 1940
+\cite{Phillips1940}.
+
+The text follows Sections~2.7 and~3.5 of the book of Davidson \cite{Davidson2025}. For the
+Krein--Milman theorem see also the comments on Chapter~1 in the book of Brezis \cite{Brezis2011},
+and for the result on $c_0$ the book of Albiac and Kalton \cite[Corollary~2.5.6]{AlbiacKalton2006}.
