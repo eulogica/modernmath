@@ -16,9 +16,6 @@ ultrafilters agrees with that of \cite[Chapter~I, \S9, Exercise~25]{Bourbaki1989
 Bourbaki uses maximal filters of closed sets. The categorical form of the universal property, that $X\mapsto\beta X$ is left
 adjoint to the inclusion of the compact Hausdorff spaces in the topological spaces, is Example~\ref{ex:stone-cech}.
 
-The statements are formalised in Mathlib, in the files \texttt{Topology/Compactification/StoneCech.lean}, by Reid Barton,
-and \texttt{Topology/Separation/CompletelyRegular.lean}, by Matias Heikkilä.
-
 \begin{definition}[Stone--Čech compactification]\label{def:stone-cech-compactification}
 \uses{def:ultrafilter-space, def:filter-convergence, def:quotient-space, def:hausdorff-quotient, def:topological-space, def:ultrafilter, def:hausdorff-space}
 Let $X$ be a topological space. Let $\sim$ be the smallest equivalence relation on the ultrafilter space
@@ -146,3 +143,8 @@ property of Theorem~\ref{thm:stone-cech-universal}(3). So there is a homeomorphi
 $h\circ i_X=\pi_X$. Then $h\circ q_X\circ\pi_X=\pi_X$, and $h\circ q_X$ is the identity, because $\pi_X(X)$ is dense in
 $\operatorname{Ult}(X)$ (Proposition~\ref{prop:closed-conditions-dense}). So $q_X=h^{-1}$ is a homeomorphism.
 \end{proof}
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the files \texttt{Topology/Compactification/StoneCech.lean}, by Reid Barton,
+and \texttt{Topology/Separation/CompletelyRegular.lean}, by Matias Heikkilä.

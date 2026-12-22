@@ -14,12 +14,6 @@ Normal spaces need not be $T_1$ spaces here ({prf:ref}`def-normal-space`), and
 $\mathbb{R}$ and its subsets carry the usual topology. An *interval* is a nonempty
 convex subset of $\mathbb{R}$, bounded or not; it may consist of one point.
 
-The statements are formalised in Mathlib, in the files `Topology/UrysohnsLemma.lean`,
-`Topology/UrysohnsBounded.lean` and `Topology/TietzeExtension.lean`, by Yury
-Kudryashov, `Topology/ShrinkingLemma.lean`, by Yury Kudryashov and Reid Barton,
-`Topology/Separation/CompletelyRegular.lean`, by Matias Heikkilä, and
-`Topology/Separation/PerfectlyNormal.lean`, by Yongxi Lin.
-
 :::{prf:theorem} Urysohn's lemma
 :label: thm-urysohn-lemma
 
@@ -227,3 +221,11 @@ $P$ with first component $J\cup\{j\}$ that is larger than $(J,(V_i))$, a contrad
 $J=I$, and the sets $V_i$ have the required properties. For the last assertion take
 $K_i=\overline{V_i}$.
 :::
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the files `Topology/UrysohnsLemma.lean`,
+`Topology/UrysohnsBounded.lean` and `Topology/TietzeExtension.lean`, by Yury
+Kudryashov, `Topology/ShrinkingLemma.lean`, by Yury Kudryashov and Reid Barton,
+`Topology/Separation/CompletelyRegular.lean`, by Matias Heikkilä, and
+`Topology/Separation/PerfectlyNormal.lean`, by Yongxi Lin.

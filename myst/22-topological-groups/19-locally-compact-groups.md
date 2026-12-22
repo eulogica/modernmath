@@ -67,12 +67,9 @@ Let $G$ be a locally compact group.
    (Examples 8.1.5 and 8.1.6 of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
 :::
 
-The next two statements are formalised in Mathlib, in the files
-`Mathlib/Topology/Algebra/Group/Basic.lean` and
-`Mathlib/Topology/Algebra/Group/Pointwise.lean` (Johannes Hölzl, Mario
-Carneiro and Patrick Massot). They concern arbitrary topological groups, not
-assumed Hausdorff, and in them a set, or the group itself, is compact if every
-open cover of it has a finite subcover, with no separation axiom.
+The next two statements concern arbitrary topological groups, not assumed
+Hausdorff, and in them a set, or the group itself, is compact if every open
+cover of it has a finite subcover, with no separation axiom.
 
 :::{prf:proposition} Translates of compact sets
 :label: prop-translates-of-compact-sets
@@ -223,10 +220,6 @@ ${}_hf(x)=f(hx)$ one has $({}_hf)_C(c)=f_C(\psi(h)c)$, so $I({}_hf)=I(f)$, since
 $\gamma$ is left invariant.
 :::
 
-For the integral of {prf:ref}`prop-haar-integral-extension`, see
-`Mathlib/MeasureTheory/Measure/Haar/Extension.lean` (Thomas Browning) in
-Mathlib.
-
 :::{prf:theorem}
 :label: thm-haar-integral-abelian
 
@@ -248,14 +241,6 @@ and in general $G$ has a compactly generated open subgroup with discrete
 quotient (Lemma 12.2.8 and the proof of
 Theorem 12.2.9 of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
 :::
-
-The Haar measures of Mathlib are in the files
-`Mathlib/MeasureTheory/Group/Measure.lean` and
-`Mathlib/MeasureTheory/Measure/Haar/Basic.lean` (Floris van Doorn) and
-`Mathlib/MeasureTheory/Measure/Haar/Unique.lean` (Sébastien Gouëzel);
-the second assertion of the next theorem is formalised there for the Haar
-measures in the sense of Mathlib that are inner regular on the sets of finite
-measure.
 
 :::{prf:theorem} Sets of positive Haar measure
 :label: thm-positive-haar-measure
@@ -282,3 +267,21 @@ $\lambda(A)=\infty$, and $A-A=A$ is not a neighbourhood of $(0,0)$
 analogue in which $A$ is non-meagre with the Baire property, compare
 {prf:ref}`thm-pettis`.
 :::
+
+% formalisation-note
+
+The statements on translates of compact sets and on compact neighbourhoods
+({prf:ref}`prop-translates-of-compact-sets` and
+{prf:ref}`prop-one-compact-neighbourhood`) are formalised in Mathlib, in the files
+`Mathlib/Topology/Algebra/Group/Basic.lean` and
+`Mathlib/Topology/Algebra/Group/Pointwise.lean` (Johannes Hölzl, Mario
+Carneiro and Patrick Massot). For the integral of
+{prf:ref}`prop-haar-integral-extension`, see
+`Mathlib/MeasureTheory/Measure/Haar/Extension.lean` (Thomas Browning).
+The Haar measures of Mathlib are in the files
+`Mathlib/MeasureTheory/Group/Measure.lean` and
+`Mathlib/MeasureTheory/Measure/Haar/Basic.lean` (Floris van Doorn) and
+`Mathlib/MeasureTheory/Measure/Haar/Unique.lean` (Sébastien Gouëzel);
+the second assertion of {prf:ref}`thm-positive-haar-measure` is formalised
+there for the Haar measures in the sense of Mathlib that are inner regular on the
+sets of finite measure.

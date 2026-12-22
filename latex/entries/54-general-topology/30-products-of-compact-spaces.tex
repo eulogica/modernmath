@@ -12,11 +12,6 @@ Compact spaces are those of Section~\ref{sec:compact-spaces}; they need not be H
 spaces. The section follows \cite[Chapter~I, \S\S9--10]{Bourbaki1989},
 \cite[Chapter~5]{Kelley1975} and \cite[Sections~3.1 and~3.2]{Engelking1989}.
 
-The statements are formalised in Mathlib, in the files
-\texttt{Topology/Compactness/Compact.lean}, by Johannes Hölzl, Mario Carneiro and Yury
-Kudryashov, and \texttt{Topology/Maps/Proper/Basic.lean} and
-\texttt{Topology/Maps/Proper/UniversallyClosed.lean}, by Anatole Dedecker and Etienne Marion.
-
 \begin{theorem}[Tube lemma]\label{thm:tube-lemma}
 \uses{def:compact-space, def:product-topology, def:neighbourhood}
 Let $X$ and $Y$ be topological spaces, $A\subseteq X$ and $B\subseteq Y$ compact sets and
@@ -170,3 +165,10 @@ by Theorem~\ref{thm:closed-projection}. So $f$ is continuous
 (2) The graph of a continuous map into a Hausdorff space is closed
 (Proposition~\ref{prop:coincidence-set}). The converse is (1).
 \end{proof}
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the files
+\texttt{Topology/Compactness/Compact.lean}, by Johannes Hölzl, Mario Carneiro and Yury
+Kudryashov, and \texttt{Topology/Maps/Proper/Basic.lean} and
+\texttt{Topology/Maps/Proper/UniversallyClosed.lean}, by Anatole Dedecker and Etienne Marion.
