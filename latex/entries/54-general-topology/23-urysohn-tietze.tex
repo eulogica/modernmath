@@ -134,7 +134,7 @@ spaces $X$ are called absolute retracts in \cite[Problem~15D]{Willard1970}.
 \end{definition}
 
 \begin{proposition}[Spaces with the Tietze extension property]\label{prop:tietze-extension-property}
-\uses{def:tietze-extension-property, def:product-topology, def:homeomorphism, def:open-closed-embedding}
+\uses{def:tietze-extension-property, def:product-topology, def:homeomorphism, def:open-closed-embedding, def:normal-space, def:continuous-map}
 \begin{enumerate}
 \item The space $\mathbb{R}$ and every interval of $\mathbb{R}$, in particular $[0,\infty)$
   and every space with one point, have the Tietze extension property.
@@ -203,7 +203,7 @@ For $F=X$ this is \cite[Theorem~1.5.18]{Engelking1989} and
 \end{theorem}
 
 \begin{proof}
-\uses{prop:normal-criteria, thm:zorn-lemma, prop:open-closed-sets}
+\uses{prop:normal-criteria, thm:zorn-lemma, prop:open-closed-sets, def:chain-partial-order}
 Let $P$ be the set of the pairs $(J,(V_i)_{i\in I})$ such that $J\subseteq I$, the sets
 $V_i$ are open, $F\subseteq\bigcup_{i\in I}V_i$, $\overline{V_i}\subseteq U_i$ for
 $i\in J$, and $V_i=U_i$ for $i\in I\setminus J$. Order $P$ by

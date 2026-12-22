@@ -41,7 +41,7 @@ and $x\rightsquigarrow y$ imply $x\in A$ \cite[Tag~0061]{StacksProject}.
 \end{definition}
 
 \begin{proposition}[Specialisation]\label{prop:specialisation-criteria}
-\uses{def:specialisation, def:interior-closure, def:filter-convergence}
+\uses{def:specialisation, def:interior-closure, def:filter-convergence, def:ultrafilter}
 Let $X$ be a topological space and $x,y\in X$.
 \begin{enumerate}
 \item The following are equivalent:
@@ -80,7 +80,7 @@ $\mathcal{B}$.
 \end{proof}
 
 \begin{proposition}[Sets stable under specialisation]\label{prop:stable-under-specialisation}
-\uses{def:specialisation, def:continuous-map}
+\uses{def:specialisation, def:continuous-map, def:interior-closure}
 Let $X$ be a topological space and $A\subseteq X$.
 \begin{enumerate}
 \item If $A$ is closed, it is stable under specialisation, and if $A$ is open, it is
@@ -278,7 +278,7 @@ Let $X$ be a topological space.
 \end{definition}
 
 \begin{proposition}[Characterisations of $T_0$ spaces]\label{prop:t0-criteria}
-\uses{def:t0-t1-spaces, def:specialisation, def:interior-closure}
+\uses{def:t0-t1-spaces, def:specialisation, def:interior-closure, def:chain-partial-order}
 Let $X$ be a topological space. The following are equivalent:
 \begin{enumerate}
 \item[(a)] $X$ is a $T_0$ space;
@@ -314,8 +314,8 @@ Let $X$ be a $T_0$ space.
 \item Let $F$ be a nonempty closed subset of $X$ such that every nonempty closed set
   $F'\subseteq F$ equals $F$. Then $F$ has exactly one point. The same holds for a
   nonempty open set $U$ such that every nonempty open set $U'\subseteq U$ equals $U$.
-\item Every nonempty finite open subset of $X$ contains an isolated point of $X$. In
-  particular, a nonempty finite $T_0$ space has an isolated point
+\item Every nonempty finite open subset of $X$ contains an isolated point of $X$, that is,
+  a point $x$ such that $\{x\}$ is open. In particular, a nonempty finite $T_0$ space has an isolated point
   \cite[Chapter~I, \S1, Exercise~2(d)]{Bourbaki1989}.
 \end{enumerate}
 \end{proposition}
@@ -338,7 +338,7 @@ one point, and this point is isolated.
 \end{proof}
 
 \begin{theorem}[Characterisations of $T_1$ spaces]\label{thm:t1-criteria}
-\uses{def:t0-t1-spaces, def:specialisation, def:finer-topology}
+\uses{def:t0-t1-spaces, def:specialisation, def:finer-topology, def:neighbourhood-kernel}
 Let $X$ be a topological space. The following are equivalent:
 \begin{enumerate}
 \item[(a)] $X$ is a $T_1$ space;
@@ -381,7 +381,7 @@ $y\in A$ (Proposition~\ref{prop:neighbourhood-kernel}), which is $A$ by (d).
 Let $X$ be a $T_1$ space.
 \begin{enumerate}
 \item Every finite subset of $X$ is closed. If a point $x\in X$ has a finite
-  neighbourhood, then $x$ is isolated; in particular every finite $T_1$ space is discrete
+  neighbourhood, then $x$ is isolated, that is, $\{x\}$ is open; in particular every finite $T_1$ space is discrete
   \cite[Exercise~1.5.B]{Engelking1989}.
 \item If no point of $X$ is isolated, then $D\setminus F$ is dense for every dense set
   $D\subseteq X$ and every finite set $F$. If $X$ is infinite, every dense subset of $X$
@@ -466,7 +466,7 @@ M.~H.~Stone \cite[Exercise~2.4.A]{Engelking1989}.
 \end{definition}
 
 \begin{theorem}[The separation quotient]\label{thm:separation-quotient}
-\uses{def:separation-quotient, def:t0-t1-spaces, def:embedding, def:open-closed-map, def:open-quotient-map}
+\uses{def:separation-quotient, def:t0-t1-spaces, def:embedding, def:open-closed-map, def:open-quotient-map, def:specialisation, def:continuous-map, def:interior-closure, def:filter-convergence}
 Let $X$ be a topological space, $X_0$ its separation quotient and $\pi\colon X\to X_0$ the
 canonical map.
 \begin{enumerate}
@@ -522,7 +522,7 @@ $\bar f$ exists, and it is unique because $\pi$ is surjective.
 \end{proof}
 
 \begin{proposition}[$R_0$ spaces and their separation quotients]\label{prop:r0-spaces}
-\uses{def:t0-t1-spaces, def:separation-quotient, def:neighbourhood-kernel}
+\uses{def:t0-t1-spaces, def:separation-quotient, def:neighbourhood-kernel, def:specialisation, def:interior-closure}
 Let $X$ be a topological space.
 \begin{enumerate}
 \item If $X$ is an $R_0$ space, then $x\rightsquigarrow y$ if and only if $x$ and $y$ are

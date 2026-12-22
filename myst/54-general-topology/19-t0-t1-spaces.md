@@ -315,8 +315,8 @@ Let $X$ be a $T_0$ space.
 1. Let $F$ be a nonempty closed subset of $X$ such that every nonempty closed set
    $F'\subseteq F$ equals $F$. Then $F$ has exactly one point. The same holds for a
    nonempty open set $U$ such that every nonempty open set $U'\subseteq U$ equals $U$.
-1. Every nonempty finite open subset of $X$ contains an isolated point of $X$. In
-   particular, a nonempty finite $T_0$ space has an isolated point
+1. Every nonempty finite open subset of $X$ contains an isolated point of $X$, that is,
+   a point $x$ such that $\{x\}$ is open. In particular, a nonempty finite $T_0$ space has an isolated point
    (Chapter I, §1, Exercise 2(d) of {cite}`Bourbaki1989`).
 
 :::
@@ -382,7 +382,7 @@ $y\in A$ ({prf:ref}`prop-neighbourhood-kernel`), which is $A$ by (d).
 Let $X$ be a $T_1$ space.
 
 1. Every finite subset of $X$ is closed. If a point $x\in X$ has a finite
-   neighbourhood, then $x$ is isolated; in particular every finite $T_1$ space is discrete
+   neighbourhood, then $x$ is isolated, that is, $\{x\}$ is open; in particular every finite $T_1$ space is discrete
    (Exercise 1.5.B of {cite}`Engelking1989`).
 1. If no point of $X$ is isolated, then $D\setminus F$ is dense for every dense set
    $D\subseteq X$ and every finite set $F$. If $X$ is infinite, every dense subset of $X$

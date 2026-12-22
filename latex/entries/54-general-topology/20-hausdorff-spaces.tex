@@ -83,7 +83,7 @@ Let $X$ be a topological space.
 \end{definition}
 
 \begin{theorem}[Characterisations of Hausdorff spaces]\label{thm:hausdorff-criteria}
-\uses{def:hausdorff-space, def:filter-convergence, def:product-topology, def:t0-t1-spaces}
+\uses{def:hausdorff-space, def:filter-convergence, def:product-topology, def:t0-t1-spaces, def:ultrafilter}
 Let $X$ be a topological space. The following are equivalent:
 \begin{enumerate}
 \item[(a)] $X$ is a Hausdorff space;
@@ -119,7 +119,7 @@ $R_1$.
 \end{proof}
 
 \begin{proposition}[Hausdorff spaces and the other conditions]\label{prop:hausdorff-hierarchy}
-\uses{def:hausdorff-space, def:t0-t1-spaces}
+\uses{def:hausdorff-space, def:t0-t1-spaces, def:finer-topology}
 Every $T_{2\frac12}$ space is a Hausdorff space, every Hausdorff space is a $T_1$ space
 and an $R_1$ space, and every $R_1$ space is an $R_0$ space. Every discrete space is a
 Hausdorff space.
@@ -138,7 +138,7 @@ and $y$.
 \end{proof}
 
 \begin{proposition}[Uniqueness of limits]\label{prop:unique-limits}
-\uses{def:hausdorff-space, def:filter-convergence, def:specialisation, def:product-topology}
+\uses{def:hausdorff-space, def:filter-convergence, def:specialisation, def:product-topology, def:ultrafilter}
 Let $I$ be a set, $\mathcal{F}$ a filter on $I$, $X$ a topological space,
 $f,g\colon I\to X$ maps and $a,b\in X$.
 \begin{enumerate}
@@ -170,7 +170,7 @@ complement of the set is open by Proposition~\ref{prop:product-topology}.
 \end{proof}
 
 \begin{proposition}[Coincidence of continuous maps]\label{prop:coincidence-set}
-\uses{def:hausdorff-space, def:continuous-map, def:relative-continuity, def:dense, def:product-topology, def:open-closed-embedding}
+\uses{def:hausdorff-space, def:continuous-map, def:relative-continuity, def:dense, def:product-topology, def:open-closed-embedding, def:interior-closure, def:subspace}
 Let $X$ be a topological space, $Y$ a Hausdorff space and $f,g\colon X\to Y$ maps.
 \begin{enumerate}
 \item If $f$ and $g$ are continuous, the set $\{x\in X:f(x)=g(x)\}$ is closed in $X$
@@ -183,10 +183,12 @@ Let $X$ be a topological space, $Y$ a Hausdorff space and $f,g\colon X\to Y$ map
 \item If $f$ is continuous, its graph $\{(x,f(x)):x\in X\}$ is closed in $X\times Y$
   \cite[Chapter~I, \S8, no.~1, Corollary~2 to Proposition~2]{Bourbaki1989}.
 \item If $r\colon Y\to X$ and $s\colon X\to Y$ are continuous maps with $r(s(x))=x$ for
-  every $x\in X$, then $s$ is a closed embedding. In particular, a retract of a Hausdorff
-  space is closed \cite[Exercise~1.5.C]{Engelking1989}, \cite[Problem~15D.1]{Willard1970}.
+  every $x\in X$, then $s$ is a closed embedding. In particular, if $X$ is a subspace of
+  $Y$ and a \emph{retract} of $Y$, that is, if there is a continuous map $r\colon Y\to X$
+  with $r(x)=x$ for every $x\in X$, then $X$ is closed in $Y$
+  \cite[Exercise~1.5.C]{Engelking1989}, \cite[Problem~15D.1]{Willard1970}.
 \item Let $f$ and $g$ be continuous at $a\in X$. Then $f(a)\neq g(a)$ if and only if
-  $f(x)\neq g(x)$ for every $x$ in some neighbourhood of $a$. If $a$ is not isolated and
+  $f(x)\neq g(x)$ for every $x$ in some neighbourhood of $a$. If $\{a\}$ is not open and
   $f(x)=g(x)$ for every $x\neq a$ in some neighbourhood of $a$, then $f(a)=g(a)$.
 \end{enumerate}
 \end{proposition}
@@ -206,12 +208,12 @@ $(x,y)\mapsto y$ from $X\times Y$ to $Y$ agree.
 
 (4) The map $s$ is injective. If $U\subseteq X$ is open, then $U=s^{-1}(r^{-1}(U))$ with
 $r^{-1}(U)$ open, so $s$ is an embedding. Its image is the set of the $y\in Y$ with
-$s(r(y))=y$, which is closed by (1). If $X$ is a subspace of $Y$ with inclusion $s$, a
-continuous map $r\colon Y\to X$ with $r\circ s=\mathrm{id}$ is a retraction.
+$s(r(y))=y$, which is closed by (1). The last
+assertion is the case where $X$ is a subspace of $Y$ and $s$ is the inclusion.
 
 (5) If $f(a)\neq g(a)$, let $U$ and $V$ be disjoint neighbourhoods of $f(a)$ and $g(a)$.
 Then $f(x)\neq g(x)$ for every $x$ in the neighbourhood $f^{-1}(U)\cap g^{-1}(V)$ of $a$.
-The converse is clear. If $a$ is not isolated, every neighbourhood of $a$ contains a point
+The converse is clear. If $\{a\}$ is not open, every neighbourhood of $a$ contains a point
 $x\neq a$, so the second assertion follows from the first.
 \end{proof}
 
@@ -235,7 +237,7 @@ Let $X$ and $Y$ be topological spaces.
 \end{proposition}
 
 \begin{proof}
-\uses{thm:continuity-criteria, prop:specialisation-maps, prop:separated-by-neighbourhoods, prop:subspace-maps, prop:continuity-comparison, prop:product-subspaces, prop:sum-topology, thm:hausdorff-criteria, prop:t0-t1-permanence}
+\uses{thm:continuity-criteria, prop:specialisation-maps, prop:separated-by-neighbourhoods, prop:subspace-maps, prop:continuity-comparison, prop:product-subspaces, prop:sum-topology, thm:hausdorff-criteria, prop:t0-t1-permanence, prop:lattice-of-topologies}
 (1) Let $f\colon X\to Y$ be injective and continuous and $x\neq y$ in $X$. If $U$ and $V$
 are disjoint neighbourhoods of $f(x)$ and $f(y)$, then $f^{-1}(U)$ and $f^{-1}(V)$ are
 disjoint neighbourhoods of $x$ and $y$. If moreover
@@ -327,7 +329,7 @@ space $X_{\mathrm{H}}=X/{\equiv}$ is the \emph{largest Hausdorff quotient} of $X
 \end{definition}
 
 \begin{theorem}[Universal property of the largest Hausdorff quotient]\label{thm:hausdorff-quotient}
-\uses{def:hausdorff-quotient, def:continuous-map}
+\uses{def:hausdorff-quotient, def:continuous-map, def:hausdorff-space}
 Let $X$ be a topological space and $\pi\colon X\to X_{\mathrm{H}}$ the canonical map onto
 its largest Hausdorff quotient.
 \begin{enumerate}

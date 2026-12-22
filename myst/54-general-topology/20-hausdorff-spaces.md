@@ -184,10 +184,12 @@ Let $X$ be a topological space, $Y$ a Hausdorff space and $f,g\colon X\to Y$ map
 1. If $f$ is continuous, its graph $\{(x,f(x)):x\in X\}$ is closed in $X\times Y$
    (Chapter I, §8, no. 1, Corollary 2 to Proposition 2 of {cite}`Bourbaki1989`).
 1. If $r\colon Y\to X$ and $s\colon X\to Y$ are continuous maps with $r(s(x))=x$ for
-   every $x\in X$, then $s$ is a closed embedding. In particular, a retract of a Hausdorff
-   space is closed (Exercise 1.5.C of {cite}`Engelking1989`; Problem 15D.1 of {cite}`Willard1970`).
+   every $x\in X$, then $s$ is a closed embedding. In particular, if $X$ is a subspace of
+   $Y$ and a *retract* of $Y$, that is, if there is a continuous map $r\colon Y\to X$
+   with $r(x)=x$ for every $x\in X$, then $X$ is closed in $Y$
+   (Exercise 1.5.C of {cite}`Engelking1989`; Problem 15D.1 of {cite}`Willard1970`).
 1. Let $f$ and $g$ be continuous at $a\in X$. Then $f(a)\neq g(a)$ if and only if
-   $f(x)\neq g(x)$ for every $x$ in some neighbourhood of $a$. If $a$ is not isolated and
+   $f(x)\neq g(x)$ for every $x$ in some neighbourhood of $a$. If $\{a\}$ is not open and
    $f(x)=g(x)$ for every $x\neq a$ in some neighbourhood of $a$, then $f(a)=g(a)$.
 
 :::
@@ -206,12 +208,12 @@ $(x,y)\mapsto y$ from $X\times Y$ to $Y$ agree.
 
 (4) The map $s$ is injective. If $U\subseteq X$ is open, then $U=s^{-1}(r^{-1}(U))$ with
 $r^{-1}(U)$ open, so $s$ is an embedding. Its image is the set of the $y\in Y$ with
-$s(r(y))=y$, which is closed by (1). If $X$ is a subspace of $Y$ with inclusion $s$, a
-continuous map $r\colon Y\to X$ with $r\circ s=\mathrm{id}$ is a retraction.
+$s(r(y))=y$, which is closed by (1). The last
+assertion is the case where $X$ is a subspace of $Y$ and $s$ is the inclusion.
 
 (5) If $f(a)\neq g(a)$, let $U$ and $V$ be disjoint neighbourhoods of $f(a)$ and $g(a)$.
 Then $f(x)\neq g(x)$ for every $x$ in the neighbourhood $f^{-1}(U)\cap g^{-1}(V)$ of $a$.
-The converse is clear. If $a$ is not isolated, every neighbourhood of $a$ contains a point
+The converse is clear. If $\{a\}$ is not open, every neighbourhood of $a$ contains a point
 $x\neq a$, so the second assertion follows from the first.
 :::
 
