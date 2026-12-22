@@ -968,7 +968,9 @@ $\kappa=|L|^{+}$ be the least cardinal greater than $|L|$.
 By duality, the statements (1) to (4) hold for the downward iterates with all inequalities
 reversed. The existence of a least fixed point is called the Knaster–Tarski theorem in
 Exercise 3.4.6 of {cite}`Avigad2023`; for the lattice of the subsets of a set, (4) for
-$x=\bot$ is Exercise 1.2.3 of {cite}`Avigad2023`.
+$x=\bot$ is Exercise 1.2.3 of {cite}`Avigad2023`. For every complete lattice, (4) is
+Corollary 3.3, p. 47 of {cite}`CousotCousot1979`, where the iterates are defined by the
+equations in (1) for successor and limit ordinals (Definition 2.1, p. 44 of {cite}`CousotCousot1979`).
 :::
 
 :::{prf:proof}

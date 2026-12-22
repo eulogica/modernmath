@@ -54,7 +54,10 @@ One says that $\varphi$ *defines* $D$, and the elements of $A$ are the
 $I=\{1,\dots,n\}$ this defines the $A$-definable subsets of $M^n$, and for $n=1$ those of
 $M$ (Definition 1.3.1 of {cite}`Marker2002`; p. 9 of {cite}`TentZiegler2012`). Hodges
 attributes the first study of such sets and relations to Schröder, in 1895
-(p. 82 of {cite}`Hodges1993`).
+(p. 82 of {cite}`Hodges1993`). The work is the third volume of his lectures on the
+algebra of logic. It forms binary relations from given ones by intersection, union,
+complement, composition, the dual of composition, and conversion
+(§3, pp. 29–30 of {cite}`Schroeder1895`).
 :::
 
 :::{prf:example}

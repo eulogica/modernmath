@@ -467,7 +467,8 @@ Mathlib.
 
 A Diophantine set $S\subseteq\mathbb{N}^n$ is enumerable, since one can search through all
 sequences $y\in\mathbb{N}^m$ for a solution of $P(x,y)=0$. The converse is also true: every
-enumerable set is Diophantine (p. 3 of {cite}`Matijasevic1971`; Theorem 4.3.9 of {cite}`Downey2024`). As
+enumerable set is Diophantine (p. 279 of {cite}`Matiyasevich1970`; p. 3 of {cite}`Matijasevic1971`;
+Theorem 4.3.9 of {cite}`Downey2024`). As
 there are enumerable sets that are not computable
 ({prf:ref}`thm-halting-problem`), there is no algorithm that decides for every
 polynomial with integer coefficients whether it has a zero in
@@ -480,7 +481,9 @@ exponential Diophantine, that is, defined as in {prf:ref}`def-diophantine-set` w
 equations in which variables may also occur in exponents
 (Section 1 of {cite}`Matijasevic1971`; Theorem 4.3.10 of {cite}`Downey2024`). Robinson had shown
 before that exponentiation is Diophantine if some Diophantine relation has exponential
-growth (Section 1 of {cite}`Matijasevic1971`). The theorem that every enumerable set is
+growth (Section 1 of {cite}`Matijasevic1971`). In 1970 Matiyasevich completed
+the proof with the relation $v=\varphi_{2u}$, which has exponential growth
+(pp. 279 and 282 of {cite}`Matiyasevich1970`). The theorem that every enumerable set is
 Diophantine is not formalised in Mathlib, where it is mentioned as an aim.
 :::
 

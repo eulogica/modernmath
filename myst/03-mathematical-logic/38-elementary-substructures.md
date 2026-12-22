@@ -187,8 +187,8 @@ Let $L$ be a first-order language.
    underlying set of an elementary substructure of $N$ if and only if
    $A\cap D\neq\emptyset$ for every nonempty $A$-definable subset $D$ of $N$.
 
-See Theorem 2.5.1 of {cite}`Hodges1993` for (2), and Theorem 2.1.2 of {cite}`TentZiegler2012`
-for (3).
+See Theorem 1.10, p. 87 of {cite}`TarskiVaught1957` and Theorem 2.5.1 of {cite}`Hodges1993` for
+(2), and Theorem 2.1.2 of {cite}`TentZiegler2012` for (3).
 :::
 
 :::{prf:proof}
@@ -564,6 +564,16 @@ contains the first statement of the downward theorem in the form of
 {prf:ref}`thm-downward-lowenheim-skolem` (p. 128 of {cite}`Hodges1993`), and the upward
 theorem in the form of {prf:ref}`thm-upward-lowenheim-skolem`
 (p. 318 of {cite}`Hodges1993`).
+
+In the paper itself, elementary extensions are called arithmetical extensions
+(Definition 1.6, p. 85 of {cite}`TarskiVaught1957`), and the results are written out for structures
+with one ternary relation (p. 84 of {cite}`TarskiVaught1957`). The theorem on unions is proved for nonempty
+families in which any two structures have a common elementary extension that belongs to the
+family (Theorem 1.9, p. 86 of {cite}`TarskiVaught1957`). The downward and the upward theorem
+(Theorem 2.1, p. 92, and Theorem 2.2, p. 93 of {cite}`TarskiVaught1957`) extend with the same proofs
+to structures with at most countably many relations. The authors add that the downward theorem holds for larger
+languages of cardinality at most $\kappa$, and that they do not know this for the
+upward theorem in every case (p. 95 of {cite}`TarskiVaught1957`).
 :::
 
 % formalisation-note

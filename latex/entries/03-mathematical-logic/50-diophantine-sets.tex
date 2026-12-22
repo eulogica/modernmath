@@ -468,7 +468,8 @@ Mathlib.
 \uses{thm:matiyasevich-exponentiation, def:enumerable-set, def:diophantine-set, thm:halting-problem}
 A Diophantine set $S\subseteq\mathbb{N}^n$ is enumerable, since one can search through all
 sequences $y\in\mathbb{N}^m$ for a solution of $P(x,y)=0$. The converse is also true: every
-enumerable set is Diophantine \cite[p.~3]{Matijasevic1971}, \cite[Theorem~4.3.9]{Downey2024}. As
+enumerable set is Diophantine \cite[p.~279]{Matiyasevich1970}, \cite[p.~3]{Matijasevic1971},
+\cite[Theorem~4.3.9]{Downey2024}. As
 there are enumerable sets that are not computable
 (Theorem~\ref{thm:halting-problem}), there is no algorithm that decides for every
 polynomial with integer coefficients whether it has a zero in
@@ -481,7 +482,9 @@ exponential Diophantine, that is, defined as in Definition~\ref{def:diophantine-
 equations in which variables may also occur in exponents
 \cite[Section~1]{Matijasevic1971}, \cite[Theorem~4.3.10]{Downey2024}. Robinson had shown
 before that exponentiation is Diophantine if some Diophantine relation has exponential
-growth \cite[Section~1]{Matijasevic1971}. The theorem that every enumerable set is
+growth \cite[Section~1]{Matijasevic1971}. In 1970 Matiyasevich completed
+the proof with the relation $v=\varphi_{2u}$, which has exponential growth
+\cite[pp.~279 and~282]{Matiyasevich1970}. The theorem that every enumerable set is
 Diophantine is not formalised in Mathlib, where it is mentioned as an aim.
 \end{remark}
 
