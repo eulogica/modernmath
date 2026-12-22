@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 92 | 92 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 5449 | 92 | 0 | 5541 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 5486 | 92 | 0 | 5578 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -131,6 +131,7 @@ group.
 |---|---|---|---|---|---|---|
 | `AbsConvex` | Mathlib | def | `Mathlib/Analysis/LocallyConvex/AbsConvex.lean`, line 54 | `def:balanced-absorbent` | Mathlib |  |
 | `Absorbent` | Mathlib | def | `Mathlib/Topology/Bornology/Absorbs.lean`, line 59 | `def:balanced-absorbent` | Mathlib |  |
+| `Absorbent.interior_nonempty` | Mathlib | theorem | `Mathlib/Topology/Baire/Absorbent.lean`, line 34 | `thm:baire-barrelled` | Mathlib |  |
 | `Absorbs` | Mathlib | def | `Mathlib/Topology/Bornology/Absorbs.lean`, line 55 | `def:balanced-absorbent` | Mathlib |  |
 | `AbstractCompletion.compareEquiv` | Mathlib | def | `Mathlib/Topology/UniformSpace/AbstractCompletion.lean`, line 279 | `thm:metric-completion` | Mathlib |  |
 | `AbstractCompletion.compare_coe` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/AbstractCompletion.lean`, line 267 | `thm:metric-completion` | Mathlib |  |
@@ -815,6 +816,7 @@ group.
 | `DenseRange.separableSpace` | Mathlib | theorem | `Mathlib/Topology/Bases.lean`, line 398 | `prop:separable-spaces` | Mathlib |  |
 | `DenselyOrdered` | Mathlib | class | `Mathlib/Order/Basic.lean`, line 977 | `def:dense-linear-order-theory` | Mathlib |  |
 | `Denumerable.denumerableList` | Mathlib | instance | `Mathlib/Logic/Equiv/List.lean`, line 153 | `prop:finite-sequences-primitive-recursive` | Mathlib |  |
+| `Descriptive.Tree.drop` | Mathlib | def | `Mathlib/SetTheory/Descriptive/Tree.lean`, line 92 | `def:tree-operations` | Mathlib |  |
 | `Descriptive.Tree.mem_of_append` | Mathlib | lemma | `Mathlib/SetTheory/Descriptive/Tree.lean`, line 44 | `def:tree` | Mathlib |  |
 | `Descriptive.Tree.mem_of_prefix` | Mathlib | lemma | `Mathlib/SetTheory/Descriptive/Tree.lean`, line 49 | `def:tree` | Mathlib |  |
 | `Descriptive.Tree.mem_pullSub_long` | Mathlib | lemma | `Mathlib/SetTheory/Descriptive/Tree.lean`, line 112 | `def:tree-operations` | Mathlib |  |
@@ -831,6 +833,7 @@ group.
 | `Descriptive.Tree.subAt_mono` | Mathlib | lemma | `Mathlib/SetTheory/Descriptive/Tree.lean`, line 88 | `prop:tree-operations` | Mathlib |  |
 | `Descriptive.Tree.subAt_nil` | Mathlib | lemma | `Mathlib/SetTheory/Descriptive/Tree.lean`, line 84 | `prop:tree-operations` | Mathlib |  |
 | `Descriptive.Tree.subAt_pullSub` | Mathlib | lemma | `Mathlib/SetTheory/Descriptive/Tree.lean`, line 132 | `prop:tree-operations` | Mathlib |  |
+| `Descriptive.Tree.take` | Mathlib | def | `Mathlib/SetTheory/Descriptive/Tree.lean`, line 66 | `def:tree-operations` | Mathlib |  |
 | `Descriptive.Tree.tree_eq_bot` | Mathlib | lemma | `Mathlib/SetTheory/Descriptive/Tree.lean`, line 58 | `prop:tree-operations` | Mathlib |  |
 | `Descriptive.tree` | Mathlib | def | `Mathlib/SetTheory/Descriptive/Tree.lean`, line 32 | `def:tree`, `prop:tree-operations` | Mathlib |  |
 | `Dilation` | Mathlib | structure | `Mathlib/Topology/MetricSpace/Dilation.lean`, line 65 | `def:isometric-map` | Mathlib |  |
@@ -980,6 +983,7 @@ group.
 | `Equiv.Computable` | Mathlib | def | `Mathlib/Computability/Reduce.lean`, line 177 | `prop:many-one-bijection` | Mathlib |  |
 | `Equiv.inducedStructure` | Mathlib | def | `Mathlib/ModelTheory/Basic.lean`, line 811 | `prop:transport-of-structure` | Mathlib |  |
 | `Equiv.inducedStructureEquiv` | Mathlib | def | `Mathlib/ModelTheory/Basic.lean`, line 815 | `prop:transport-of-structure` | Mathlib |  |
+| `Equiv.polishSpace_induced` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Polish.lean`, line 94 | `def:standard-borel` | Mathlib |  |
 | `Equivalence.eqvGen_eq` | Mathlib | theorem | `Mathlib/Logic/Relation.lean`, line 1036 | `prop:relation-closures` | Mathlib |  |
 | `ExtremallyDisconnected` | Mathlib | class | `Mathlib/Topology/ExtremallyDisconnected.lean`, line 45 | `def:extremally-disconnected` | Mathlib |  |
 | `ExtremallyDisconnected.disjoint_closure_of_disjoint_isOpen` | Mathlib | lemma | `Mathlib/Topology/ExtremallyDisconnected.lean`, line 209 | `prop:extremally-disconnected-criteria` | Mathlib |  |
@@ -2047,6 +2051,7 @@ group.
 | `IsMeagre.baireMeasurableSet` | Mathlib | theorem | `Mathlib/Topology/Baire/BaireMeasurable.lean`, line 111 | `prop:baire-property` | Mathlib |  |
 | `IsMeagre.empty` | Mathlib | lemma | `Mathlib/Topology/GDelta/Basic.lean`, line 296 | `prop:meagre` | Mathlib |  |
 | `IsMeagre.image_val` | Mathlib | lemma | `Mathlib/Topology/GDelta/Basic.lean`, line 381 | `prop:meagre` | Mathlib |  |
+| `IsMeagre.inter` | Mathlib | lemma | `Mathlib/Topology/GDelta/Basic.lean`, line 306 | `prop:meagre` | Mathlib |  |
 | `IsMeagre.mono` | Mathlib | lemma | `Mathlib/Topology/GDelta/Basic.lean`, line 302 | `prop:meagre` | Mathlib |  |
 | `IsMeagre.preimage_of_isOpenMap` | Mathlib | theorem | `Mathlib/Topology/Baire/BaireMeasurable.lean`, line 196 | `prop:meagre` | Mathlib |  |
 | `IsMeagre.union` | Mathlib | lemma | `Mathlib/Topology/GDelta/Basic.lean`, line 310 | `prop:meagre` | Mathlib |  |
@@ -2061,6 +2066,7 @@ group.
 | `IsNowhereDense.subset_of_closed_isNowhereDense` | Mathlib | lemma | `Mathlib/Topology/GDelta/Basic.lean`, line 251 | `prop:nowhere-dense` | Mathlib |  |
 | `IsNowhereDense.union` | Mathlib | lemma | `Mathlib/Topology/GDelta/Basic.lean`, line 217 | `prop:nowhere-dense` | Mathlib |  |
 | `IsOpen` | Mathlib | def | `Mathlib/Topology/Defs/Basic.lean`, line 93 | `def:topological-space` | Mathlib |  |
+| `IsOpen.analyticSet_image` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 206 | `def:analytic` | Mathlib |  |
 | `IsOpen.baireMeasurableSet` | Mathlib | theorem | `Mathlib/Topology/Baire/BaireMeasurable.lean`, line 103 | `prop:baire-property` | Mathlib |  |
 | `IsOpen.baireSpace` | Mathlib | theorem | `Mathlib/Topology/Baire/Lemmas.lean`, line 127 | `prop:baire-subspaces` | Mathlib |  |
 | `IsOpen.continuousOn_iff` | Mathlib | theorem | `Mathlib/Topology/ContinuousOn.lean`, line 349 | `prop:relative-continuity` | Mathlib |  |
@@ -2460,14 +2466,22 @@ group.
 | `Matrix.SpecialLinearGroup.isTopologicalGroup` | Mathlib | instance | `Mathlib/Topology/Algebra/Group/Matrix.lean`, line 129 | `prop:special-linear-groups` | Mathlib |  |
 | `Measurable` | Mathlib | def | `Mathlib/MeasureTheory/MeasurableSpace/Defs.lean`, line 492 | `def:borel-sets` | Mathlib |  |
 | `Measurable.exists_continuous` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 332 | `thm:borel-continuous` | Mathlib |  |
+| `Measurable.map_measurableSpace_eq` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 562 | `thm:borel-surjection` | Mathlib |  |
 | `Measurable.measurableEmbedding` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 882 | `thm:lusin-souslin` | Mathlib |  |
+| `Measurable.measurableSet_preimage_iff_inter_range` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 591 | `thm:borel-surjection` | Mathlib |  |
+| `Measurable.measurableSet_preimage_iff_of_surjective` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 551 | `thm:borel-surjection` | Mathlib |  |
+| `Measurable.measurableSet_preimage_iff_preimage_val` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 580 | `thm:borel-surjection` | Mathlib |  |
+| `Measurable.measurable_comp_iff_of_surjective` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 610 | `thm:borel-surjection` | Mathlib |  |
+| `Measurable.measurable_comp_iff_restrict` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 601 | `thm:borel-surjection` | Mathlib |  |
 | `MeasurableEmbedding.schroederBernstein` | Mathlib | def | `Mathlib/MeasureTheory/MeasurableSpace/Embedding.lean`, line 727 | `thm:borel-schroeder-bernstein` | Mathlib |  |
 | `MeasurableEquiv` | Mathlib | structure | `Mathlib/MeasureTheory/MeasurableSpace/Embedding.lean`, line 180 | `def:borel-sets` | Mathlib |  |
 | `MeasurableSet.analyticSet` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 318 | `prop:analytic-closure`, `thm:souslin` | Mathlib |  |
 | `MeasurableSet.analyticSet_image` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 354 | `def:analytic` | Mathlib |  |
 | `MeasurableSet.baireMeasurableSet` | Mathlib | theorem | `Mathlib/Topology/Baire/BaireMeasurable.lean`, line 98 | `prop:baire-property` | Mathlib |  |
+| `MeasurableSet.image_of_antitoneOn` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 976 | `prop:monotone-image-borel` | Mathlib |  |
 | `MeasurableSet.image_of_continuousOn_injOn` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 821 | `thm:lusin-souslin` | Mathlib |  |
 | `MeasurableSet.image_of_measurable_injOn` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 835 | `thm:lusin-souslin` | Mathlib |  |
+| `MeasurableSet.image_of_monotoneOn` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 955 | `prop:monotone-image-borel` | Mathlib |  |
 | `MeasurableSet.isClopenable` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 309 | `thm:clopen-topology` | Mathlib |  |
 | `MeasurableSet.isClopenable'` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 1100 | `thm:clopen-topology` | Mathlib |  |
 | `MeasurableSet.residualEq_isOpen` | Mathlib | theorem | `Mathlib/Topology/Baire/BaireMeasurable.lean`, line 158 | `prop:baire-property` | Mathlib |  |
@@ -2476,9 +2490,15 @@ group.
 | `MeasurableSpace.CountablySeparated` | Mathlib | class | `Mathlib/MeasureTheory/MeasurableSpace/CountablyGenerated.lean`, line 321 | `def:countably-generated` | Mathlib |  |
 | `MeasurableSpace.SeparatesPoints` | Mathlib | class | `Mathlib/MeasureTheory/MeasurableSpace/CountablyGenerated.lean`, line 273 | `def:countably-generated` | Mathlib |  |
 | `MeasurableSpace.countableGeneratingSet` | Mathlib | def | `Mathlib/MeasureTheory/MeasurableSpace/CountablyGenerated.lean`, line 64 | `def:countably-generated` | Mathlib |  |
+| `MeasurableSpace.countablyGeneratedAtom` | Mathlib | def | `Mathlib/MeasureTheory/MeasurableSpace/CountablyGenerated.lean`, line 156 | `prop:measurable-atoms` | Mathlib |  |
 | `MeasurableSpace.countablySeparated_of_separatesPoints` | Mathlib | instance | `Mathlib/MeasureTheory/MeasurableSpace/CountablyGenerated.lean`, line 382 | `prop:countably-generated` | Mathlib |  |
+| `MeasurableSpace.disjoint_countablyGeneratedAtom` | Mathlib | lemma | `Mathlib/MeasureTheory/MeasurableSpace/CountablyGenerated.lean`, line 166 | `prop:measurable-atoms` | Mathlib |  |
 | `MeasurableSpace.exists_countablyGenerated_le_of_countablySeparated` | Mathlib | theorem | `Mathlib/MeasureTheory/MeasurableSpace/CountablyGenerated.lean`, line 394 | `prop:countably-generated` | Mathlib |  |
+| `MeasurableSpace.exists_eq_iUnion_countablyGeneratedAtom` | Mathlib | lemma | `Mathlib/MeasureTheory/MeasurableSpace/CountablyGenerated.lean`, line 191 | `prop:measurable-atoms` | Mathlib |  |
+| `MeasurableSpace.iUnion_countablyGeneratedAtom` | Mathlib | lemma | `Mathlib/MeasureTheory/MeasurableSpace/CountablyGenerated.lean`, line 179 | `prop:measurable-atoms` | Mathlib |  |
+| `MeasurableSpace.measurableAtom_eq_countablyGeneratedAtom_natGeneratingSequence` | Mathlib | lemma | `Mathlib/MeasureTheory/MeasurableSpace/CountablyGenerated.lean`, line 232 | `prop:measurable-atoms` | Mathlib |  |
 | `MeasurableSpace.measurableEquiv_nat_bool_of_countablyGenerated` | Mathlib | theorem | `Mathlib/MeasureTheory/MeasurableSpace/CountablyGenerated.lean`, line 433 | `prop:countably-generated-cantor` | Mathlib |  |
+| `MeasurableSpace.measurableSet_measurableAtom` | Mathlib | lemma | `Mathlib/MeasureTheory/MeasurableSpace/CountablyGenerated.lean`, line 263 | `prop:measurable-atoms` | Mathlib |  |
 | `MeasurableSpace.measurable_injection_nat_bool_of_countablySeparated` | Mathlib | theorem | `Mathlib/MeasureTheory/MeasurableSpace/CountablyGenerated.lean`, line 450 | `prop:countably-generated` | Mathlib |  |
 | `MeasurableSpace.separatesPoints_of_measurableSingletonClass` | Mathlib | instance | `Mathlib/MeasureTheory/MeasurableSpace/CountablyGenerated.lean`, line 356 | `prop:countably-generated` | Mathlib |  |
 | `MeasurableSpace.separating_of_generateFrom` | Mathlib | theorem | `Mathlib/MeasureTheory/MeasurableSpace/CountablyGenerated.lean`, line 292 | `prop:countably-generated` | Mathlib |  |
@@ -2490,6 +2510,8 @@ group.
 | `MeasureTheory.AnalyticSet.measurableSet_of_compl` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 526 | `thm:souslin` | Mathlib |  |
 | `MeasureTheory.AnalyticSet.measurablySeparable` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 514 | `thm:lusin-separation` | Mathlib |  |
 | `MeasureTheory.AnalyticSet.preimage` | Mathlib | lemma | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 367 | `prop:analytic-closure` | Mathlib |  |
+| `MeasureTheory.IsZeroOneMeasure` | Mathlib | class | `Mathlib/MeasureTheory/Measure/Typeclasses/ZeroOne.lean`, line 29 | `prop:zero-one-measure` | Mathlib |  |
+| `MeasureTheory.IsZeroOneMeasure.exists_eq_dirac` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 1118 | `prop:zero-one-measure` | Mathlib |  |
 | `MeasureTheory.MeasurablySeparable` | Mathlib | def | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 381 | `thm:lusin-separation` | Mathlib |  |
 | `MeasureTheory.Measure.div_mem_nhds_one_of_haar_pos` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Haar/Basic.lean`, line 640 | `thm:positive-haar-measure` | Mathlib |  |
 | `MeasureTheory.Measure.div_mem_nhds_one_of_haar_pos_ne_top` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Haar/Basic.lean`, line 626 | `thm:positive-haar-measure` | Mathlib |  |
@@ -2506,7 +2528,9 @@ group.
 | `MeasureTheory.exists_subset_real_measurableEquiv` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/EmbeddingReal.lean`, line 46 | `cor:standard-borel-real` | Mathlib |  |
 | `MeasureTheory.isClopenable_iff_measurableSet` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 903 | `cor:clopenable-borel` | Mathlib |  |
 | `MeasureTheory.measurableEmbedding_embeddingReal` | Mathlib | lemma | `Mathlib/MeasureTheory/Constructions/Polish/EmbeddingReal.lean`, line 70 | `cor:standard-borel-real` | Mathlib |  |
+| `MeasureTheory.measurableSet_exists_tendsto` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 997 | `prop:convergence-set` | Mathlib |  |
 | `MeasureTheory.measurableSet_range_of_continuous_injective` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 662 | `thm:lusin-souslin` | Mathlib |  |
+| `MeasureTheory.measurableSet_tendsto_fun` | Mathlib | lemma | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 985 | `prop:convergence-set` | Mathlib |  |
 | `MeasureTheory.measurablySeparable_range_of_disjoint` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 401 | `thm:lusin-separation` | Mathlib |  |
 | `MeasureTheory.measure_univ_of_isMulLeftInvariant` | Mathlib | theorem | `Mathlib/MeasureTheory/Group/Measure.lean`, line 674 | `thm:haar-integral` | Mathlib |  |
 | `MemHolder` | Mathlib | def | `Mathlib/Topology/MetricSpace/HolderNorm.lean`, line 62 | `def:holder-map` | Mathlib |  |
@@ -2549,6 +2573,7 @@ group.
 | `Metric.PiNatEmbed.isHomeomorph_toPiNat` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 1083 | `prop:separating-embedding` | Mathlib |  |
 | `Metric.PiNatEmbed.isometry_embed` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 1032 | `prop:separating-embedding` | Mathlib |  |
 | `Metric.PiNatEmbed.metricSpace` | Mathlib | abbrev | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 1076 | `prop:separating-embedding` | Mathlib |  |
+| `Metric.PiNatEmbed.toPiNatEquiv` | Mathlib | def | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 1001 | `prop:separating-embedding` | Mathlib |  |
 | `Metric.PiNatEmbed.toPiNatHomeo` | Mathlib | def | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 1094 | `prop:separating-embedding` | Mathlib |  |
 | `Metric.Sigma.completeSpace` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Gluing.lean`, line 435 | `thm:metric-sums` | Mathlib |  |
 | `Metric.Sigma.dist_ne` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Gluing.lean`, line 336 | `thm:metric-sums` | Mathlib |  |
@@ -3534,6 +3559,7 @@ group.
 | `PiCountable.emetricSpace` | Mathlib | def | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 907 | `prop:countable-product-metric` | Mathlib |  |
 | `PiCountable.metricSpace` | Mathlib | def | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 968 | `prop:countable-product-metric` | Mathlib |  |
 | `PiCountable.min_dist_le_dist_pi` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 937 | `prop:countable-product-metric` | Mathlib |  |
+| `PiCountable.pseudoEMetricSpace` | Mathlib | def | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 843 | `prop:countable-product-metric` | Mathlib |  |
 | `PiCountable.pseudoMetricSpace` | Mathlib | def | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 949 | `prop:countable-product-metric` | Mathlib |  |
 | `PiLp.antilipschitzWith_ofLp` | Mathlib | theorem | `Mathlib/Analysis/Normed/Lp/PiLp.lean`, line 672 | `prop:finite-product-metric` | Mathlib |  |
 | `PiLp.dist_eq_sum` | Mathlib | theorem | `Mathlib/Analysis/Normed/Lp/PiLp.lean`, line 326 | `prop:finite-product-metric` | Mathlib |  |
@@ -3542,6 +3568,7 @@ group.
 | `PiNat.cylinder` | Mathlib | def | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 116 | `def:cylinder` | Mathlib |  |
 | `PiNat.cylinder_anti` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 127 | `prop:cylinders` | Mathlib |  |
 | `PiNat.cylinder_eq_res` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 241 | `def:cylinder` | Mathlib |  |
+| `PiNat.cylinder_longestPrefix_eq_of_longestPrefix_lt_firstDiff` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 554 | `thm:retraction` | Mathlib |  |
 | `PiNat.cylinder_zero` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 125 | `prop:cylinders` | Mathlib |  |
 | `PiNat.dist` | Mathlib | def | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 263 | `def:first-difference-metric` | Mathlib |  |
 | `PiNat.dist_comm` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 273 | `prop:first-difference-metric` | Mathlib |  |
@@ -3557,6 +3584,7 @@ group.
 | `PiNat.isOpen_iff_dist` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 379 | `prop:first-difference-metric` | Mathlib |  |
 | `PiNat.isTopologicalBasis_cylinders` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 355 | `prop:cylinders` | Mathlib |  |
 | `PiNat.lipschitz_with_one_iff_forall_dist_image_le_of_mem_cylinder` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 331 | `prop:lipschitz-cylinders` | Mathlib |  |
+| `PiNat.longestPrefix` | Mathlib | def | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 519 | `thm:retraction` | Mathlib |  |
 | `PiNat.mem_cylinder_comm` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 151 | `prop:cylinders` | Mathlib |  |
 | `PiNat.mem_cylinder_iff` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 131 | `def:cylinder` | Mathlib |  |
 | `PiNat.mem_cylinder_iff_dist_le` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 308 | `prop:first-difference-metric` | Mathlib |  |
@@ -3567,6 +3595,8 @@ group.
 | `PiNat.metricSpaceOfDiscreteUniformity` | Mathlib | def | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 413 | `def:first-difference-metric` | Mathlib |  |
 | `PiNat.min_firstDiff_le` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 101 | `prop:cylinders` | Mathlib |  |
 | `PiNat.res` | Mathlib | def | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 198 | `def:cylinder` | Mathlib |  |
+| `PiNat.res_eq_res` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 214 | `def:cylinder` | Mathlib |  |
+| `PiNat.shortestPrefixDiff` | Mathlib | def | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 496 | `thm:retraction` | Mathlib |  |
 | `PointwiseConvergenceCLM` | Mathlib | abbrev | `Mathlib/Topology/Algebra/Module/Spaces/PointwiseConvergenceCLM.lean`, line 59 | `def:s-topology` | Mathlib |  |
 | `PointwiseConvergenceCLM.equivWeakDual` | Mathlib | def | `Mathlib/Topology/Algebra/Module/Spaces/PointwiseConvergenceCLM.lean`, line 163 | `prop:s-topology` | Mathlib |  |
 | `PointwiseConvergenceCLM.withSeminorms` | Mathlib | lemma | `Mathlib/Analysis/LocallyConvex/PointwiseConvergence.lean`, line 65 | `prop:s-topology` | Mathlib |  |
@@ -4765,6 +4795,7 @@ group.
 | `bornology_eq_of_bilipschitz` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Bilipschitz.lean`, line 76 | `prop:bi-lipschitz-maps` | Mathlib |  |
 | `bot_himp` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 540 | `prop:implication-rules` | Mathlib |  |
 | `boundedComponent.pseudoMetricSpace` | Mathlib | abbrev | `Mathlib/Topology/MetricSpace/Pseudo/Defs.lean`, line 1122 | `prop:extended-pseudometrics` | Mathlib |  |
+| `cantorSequence` | Mathlib | def | `Mathlib/Topology/Instances/CantorSet.lean`, line 221 | `thm:cantor-set-ternary` | Mathlib |  |
 | `cantorSet` | Mathlib | def | `Mathlib/Topology/Instances/CantorSet.lean`, line 57 | `def:cantor-set` | Mathlib |  |
 | `cantorSetEquivNatToBool` | Mathlib | def | `Mathlib/Topology/Instances/CantorSet.lean`, line 323 | `thm:cantor-set-homeomorphic` | Mathlib |  |
 | `cantorSetHomeomorphNatToBool` | Mathlib | def | `Mathlib/Topology/Instances/CantorSet.lean`, line 345 | `thm:cantor-set-homeomorphic` | Mathlib |  |
@@ -4772,6 +4803,9 @@ group.
 | `cantorSet_eq_zero_two_ofDigits` | Mathlib | theorem | `Mathlib/Topology/Instances/CantorSet.lean`, line 305 | `thm:cantor-set-ternary` | Mathlib |  |
 | `cantorSet_subset_unitInterval` | Mathlib | lemma | `Mathlib/Topology/Instances/CantorSet.lean`, line 101 | `prop:cantor-set-basic` | Mathlib |  |
 | `cantorSpaceHomeomorphNatToCantorSpace` | Mathlib | def | `Mathlib/Topology/Instances/CantorSet.lean`, line 350 | `prop:cantor-space-power` | Mathlib |  |
+| `cantorStep` | Mathlib | def | `Mathlib/Topology/Instances/CantorSet.lean`, line 206 | `thm:cantor-set-ternary` | Mathlib |  |
+| `cantorToBinary` | Mathlib | def | `Mathlib/Topology/Instances/CantorSet.lean`, line 236 | `thm:cantor-set-ternary` | Mathlib |  |
+| `cantorToTernary` | Mathlib | def | `Mathlib/Topology/Instances/CantorSet.lean`, line 245 | `thm:cantor-set-ternary` | Mathlib |  |
 | `cantorToTernary_ne_one` | Mathlib | theorem | `Mathlib/Topology/Instances/CantorSet.lean`, line 252 | `thm:cantor-set-ternary` | Mathlib |  |
 | `cauchySeq_iff_le_tendsto_0` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Cauchy.lean`, line 125 | `prop:cauchy-sequences` | Mathlib |  |
 | `cauchySeq_of_summable_dist` | Mathlib | theorem | `Mathlib/Topology/Algebra/InfiniteSum/Real.lean`, line 37 | `prop:cauchy-sequences` | Mathlib |  |
@@ -5182,6 +5216,7 @@ group.
 | `isMinimal_iff_isClosed_smul_invariant` | Mathlib | theorem | `Mathlib/Dynamics/Minimal.lean`, line 100 | `prop:minimal-action` | Mathlib |  |
 | `isNowhereDense_empty` | Mathlib | lemma | `Mathlib/Topology/GDelta/Basic.lean`, line 208 | `prop:nowhere-dense` | Mathlib |  |
 | `isNowhereDense_iff_disjoint` | Mathlib | lemma | `Mathlib/Topology/GDelta/Basic.lean`, line 267 | `prop:nowhere-dense` | Mathlib |  |
+| `isNowhereDense_iff_forall_notMem_nhds` | Mathlib | lemma | `Mathlib/Topology/GDelta/Basic.lean`, line 274 | `prop:nowhere-dense` | Mathlib |  |
 | `isOpenEmbedding_stereographic_symm` | Mathlib | lemma | `Mathlib/Geometry/Manifold/Instances/Sphere.lean`, line 306 | `thm:one-point-sphere` | Mathlib |  |
 | `isOpenMap_eval` | Mathlib | lemma | `Mathlib/Topology/Bases.lean`, line 658 | `prop:product-sections` | Mathlib |  |
 | `isOpenMap_fst` | Mathlib | theorem | `Mathlib/Topology/Constructions/SumProd.lean`, line 482 | `prop:product-sections` | Mathlib |  |
@@ -5290,6 +5325,7 @@ group.
 | `map_compl` | Mathlib | theorem | `Mathlib/Order/Heyting/Hom.lean`, line 192 | `def:heyting-homomorphism` | Mathlib |  |
 | `map_mul_left_nhds_one` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Neighborhood.lean`, line 52 | `prop:translations` | Mathlib |  |
 | `map_mul_right_nhds_one` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Neighborhood.lean`, line 59 | `prop:translations` | Mathlib |  |
+| `measurableAtom` | Mathlib | def | `Mathlib/MeasureTheory/MeasurableSpace/Constructions.lean`, line 322 | `def:measurable-atom` | Mathlib |  |
 | `measurableSingleton_of_standardBorel` | Mathlib | instance | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 137 | `prop:countably-generated` | Mathlib |  |
 | `memHolder_zero` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/HolderNorm.lean`, line 130 | `prop:holder-seminorm` | Mathlib |  |
 | `mem_closure_iff` | Mathlib | theorem | `Mathlib/Topology/Closure.lean`, line 370 | `prop:closure` | Mathlib |  |
@@ -5307,6 +5343,7 @@ group.
 | `mem_nhds_iff` | Mathlib | theorem | `Mathlib/Topology/Neighborhoods.lean`, line 64 | `prop:neighbourhoods` | Mathlib |  |
 | `mem_nhds_prod_iff` | Mathlib | theorem | `Mathlib/Topology/Constructions/SumProd.lean`, line 271 | `prop:product-topology` | Mathlib |  |
 | `mem_nhds_subtype` | Mathlib | theorem | `Mathlib/Topology/Constructions.lean`, line 236 | `prop:subspaces` | Mathlib |  |
+| `mem_of_mem_measurableAtom` | Mathlib | lemma | `Mathlib/MeasureTheory/MeasurableSpace/Constructions.lean`, line 328 | `def:measurable-atom` | Mathlib |  |
 | `mem_of_mem_nhds` | Mathlib | theorem | `Mathlib/Topology/Neighborhoods.lean`, line 85 | `prop:neighbourhood-axioms` | Mathlib |  |
 | `mem_residual` | Mathlib | theorem | `Mathlib/Topology/Baire/Lemmas.lean`, line 177 | `prop:baire-comeagre` | Mathlib |  |
 | `mem_residual_iff` | Mathlib | theorem | `Mathlib/Topology/GDelta/Basic.lean`, line 191 | `prop:comeagre` | Mathlib |  |

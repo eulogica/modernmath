@@ -68,17 +68,19 @@ def:nowhere-dense:
     checked: 2026-12-10
 
 prop:nowhere-dense:
-  - decl: [isNowhereDense_empty, IsNowhereDense.mono, IsNowhereDense.union, IsNowhereDense.biUnion, IsNowhereDense.iUnion, IsNowhereDense.closure, IsNowhereDense.subset_of_closed_isNowhereDense, IsClosed.isNowhereDense_iff, isClosed_isNowhereDense_iff_compl, isNowhereDense_iff_disjoint, Topology.IsInducing.isNowhereDense_image, IsNowhereDense.image_val]
+  - decl: [isNowhereDense_empty, IsNowhereDense.mono, IsNowhereDense.union, IsNowhereDense.biUnion, IsNowhereDense.iUnion, IsNowhereDense.closure, IsNowhereDense.subset_of_closed_isNowhereDense, IsClosed.isNowhereDense_iff, isClosed_isNowhereDense_iff_compl, isNowhereDense_iff_disjoint, Topology.IsInducing.isNowhereDense_image, IsNowhereDense.image_val, isNowhereDense_iff_forall_notMem_nhds]
     match: same
     note: >-
       Items (1) to (5) in order. In (2) Mathlib states that the closure of a
       nowhere dense set is nowhere dense; the converse is the monotonicity of
       (1). Topology.IsInducing f says that the topology of the source is
       induced by f, which is the inducing maps of this entry.
-    checked: 2026-12-10
+      isNowhereDense_iff_forall_notMem_nhds is (4) in terms of points: no point of A is interior to the
+      closure of A.
+    checked: 2026-12-23
 
 prop:meagre:
-  - decl: [IsMeagre.empty, IsMeagre.mono, IsMeagre.union, isMeagre_iUnion, isMeagre_biUnion, IsNowhereDense.isMeagre, isMeagre_iff_eq_countable_union_isNowhereDense, nonempty_of_not_isMeagre, Topology.IsInducing.isMeagre_image, IsMeagre.image_val, IsMeagre.preimage_of_isOpenMap]
+  - decl: [IsMeagre.empty, IsMeagre.mono, IsMeagre.union, isMeagre_iUnion, isMeagre_biUnion, IsNowhereDense.isMeagre, isMeagre_iff_eq_countable_union_isNowhereDense, nonempty_of_not_isMeagre, Topology.IsInducing.isMeagre_image, IsMeagre.image_val, IsMeagre.preimage_of_isOpenMap, IsMeagre.inter]
     match: same
     note: >-
       Items (1) to (5) in order. Mathlib defines IsMeagre s as sᶜ ∈ residual X;
@@ -86,7 +88,8 @@ prop:meagre:
       Definition~\ref{def:baire-property}, shows that this is the definition of
       this entry, and isMeagre_iff_eq_countable_union_isNowhereDense gives (2)
       with a countable set of nowhere dense sets in place of a sequence.
-    checked: 2026-12-10
+      IsMeagre.inter is the case of (1) of the intersection with a meagre set.
+    checked: 2026-12-23
 
 prop:comeagre:
   - decl: [mem_residual_iff, isMeagre_iff_countable_union_isNowhereDense, residual_of_dense_open, residual_of_dense_Gδ, countableInterFilter_residual]
@@ -189,7 +192,7 @@ thm:baire-locally-compact:
     checked: 2026-12-10
 
 def:cylinder:
-  - decl: [PiNat.firstDiff, PiNat.cylinder, PiNat.mem_cylinder_iff, PiNat.res, PiNat.cylinder_eq_res]
+  - decl: [PiNat.firstDiff, PiNat.cylinder, PiNat.mem_cylinder_iff, PiNat.res, PiNat.cylinder_eq_res, PiNat.res_eq_res]
     match: definition
     note: >-
       firstDiff x y is the least n with x n ≠ y n when x ≠ y, and 0 when x = y;
@@ -197,7 +200,8 @@ def:cylinder:
       family E n = α, res x n is the list of the first n terms of x, written in
       reverse order ([x (n-1), ..., x 0]), and cylinder_eq_res describes the
       cylinder with it.
-    checked: 2026-12-12
+      res_eq_res says that x|n = y|n if and only if x and y agree below n.
+    checked: 2026-12-23
 
 prop:cylinders:
   - decl: [PiNat.cylinder_zero, PiNat.cylinder_anti, PiNat.mem_cylinder_comm, PiNat.mem_cylinder_iff_eq, PiNat.firstDiff_comm, PiNat.mem_cylinder_iff_le_firstDiff, PiNat.min_firstDiff_le, PiNat.isOpen_cylinder, PiNat.isTopologicalBasis_cylinders]
@@ -246,6 +250,13 @@ thm:retraction:
       with x a longest possible initial segment (PiNat.longestPrefix), instead of
       the tree construction followed here.
     checked: 2026-12-12
+  - decl: [PiNat.shortestPrefixDiff, PiNat.longestPrefix, PiNat.cylinder_longestPrefix_eq_of_longestPrefix_lt_firstDiff]
+    match: related
+    note: >-
+      The tools of the proof in Mathlib: shortestPrefixDiff x s is the least n such that no element of s
+      agrees with x below n, longestPrefix x s is the number before it, and the theorem compares the two for
+      points x and y that agree further than that.
+    checked: 2026-12-23
 
 def:countable-product-metric:
   - decl: [PiCountable.dist, PiCountable.dist_eq_tsum, PiCountable.dist_summable, PiCountable.edist]
@@ -257,17 +268,18 @@ def:countable-product-metric:
     checked: 2026-12-12
 
 prop:countable-product-metric:
-  - decl: [PiCountable.metricSpace, PiCountable.pseudoMetricSpace, PiCountable.emetricSpace, PiCountable.min_dist_le_dist_pi, PiCountable.dist_le_dist_pi_of_dist_lt]
+  - decl: [PiCountable.metricSpace, PiCountable.pseudoMetricSpace, PiCountable.emetricSpace, PiCountable.min_dist_le_dist_pi, PiCountable.dist_le_dist_pi_of_dist_lt, PiCountable.pseudoEMetricSpace]
     match: same
     note: >-
       Item (1) is PiCountable.metricSpace with the two inequalities. For item (2),
       the metric space structures are built from PiCountable.pseudoEMetricSpace,
       whose uniform structure is by construction the product uniformity
       Pi.uniformSpace, so the metric is compatible with the product topology.
-    checked: 2026-12-12
+      The last declaration is that structure, for extended pseudo-metrics.
+    checked: 2026-12-23
 
 prop:separating-embedding:
-  - decl: [Metric.PiNatEmbed, Metric.PiNatEmbed.embed, Metric.PiNatEmbed.embed_injective, Metric.PiNatEmbed.metricSpace, Metric.PiNatEmbed.isometry_embed, Metric.PiNatEmbed.continuous_toPiNat, Metric.PiNatEmbed.isHomeomorph_toPiNat, Metric.PiNatEmbed.toPiNatHomeo, Metric.PiNatEmbed.TopologicalSpace.MetrizableSpace.of_countable_separating]
+  - decl: [Metric.PiNatEmbed, Metric.PiNatEmbed.embed, Metric.PiNatEmbed.embed_injective, Metric.PiNatEmbed.metricSpace, Metric.PiNatEmbed.isometry_embed, Metric.PiNatEmbed.continuous_toPiNat, Metric.PiNatEmbed.isHomeomorph_toPiNat, Metric.PiNatEmbed.toPiNatHomeo, Metric.PiNatEmbed.TopologicalSpace.MetrizableSpace.of_countable_separating, Metric.PiNatEmbed.toPiNatEquiv]
     match: same
     note: >-
       PiNatEmbed X Y f is a copy of X, with toPiNat and ofPiNat the passages back
@@ -276,7 +288,8 @@ prop:separating-embedding:
       isHomeomorph_toPiNat and toPiNatHomeo say that the identity of X is a
       homeomorphism onto the copy with this metric, which is item (2). The index
       type is Encodable.
-    checked: 2026-12-12
+      toPiNatEquiv is the passage from X to the copy as a bijection.
+    checked: 2026-12-23
 
 def:tree:
   - decl: [Descriptive.tree, Descriptive.Tree.mem_of_append, Descriptive.Tree.mem_of_prefix]
@@ -297,6 +310,12 @@ def:tree-operations:
       mem_pullSub_short and mem_pullSub_long are the description of its elements
       given after the definition.
     checked: 2026-12-12
+  - decl: [Descriptive.Tree.take, Descriptive.Tree.drop]
+    match: related
+    note: >-
+      For a node x of T, take n x is its initial segment of length n as a node of T, and drop n x is the rest
+      of x, as a node of the subtree of T at take n x.
+    checked: 2026-12-23
 
 prop:tree-operations:
   - decl: [Descriptive.tree, Descriptive.Tree.tree_eq_bot, Descriptive.Tree.subAt_nil, Descriptive.Tree.subAt_append, Descriptive.Tree.pullSub_nil, Descriptive.Tree.pullSub_append, Descriptive.Tree.subAt_mono, Descriptive.Tree.pullSub_mono, Descriptive.Tree.subAt_pullSub, Descriptive.Tree.pullSub_subAt, Descriptive.Tree.pullSub_adjunction]
@@ -542,7 +561,7 @@ prop:cantor-set-basic:
     checked: 2026-12-11
 
 thm:cantor-set-ternary:
-  - decl: [ofDigits_zero_two_sequence_mem_cantorSet, ofDigits_cantorToTernary, cantorToTernary_ne_one, cantorSet_eq_zero_two_ofDigits, ofDigits_zero_two_sequence_unique]
+  - decl: [ofDigits_zero_two_sequence_mem_cantorSet, ofDigits_cantorToTernary, cantorToTernary_ne_one, cantorSet_eq_zero_two_ofDigits, ofDigits_zero_two_sequence_unique, cantorStep, cantorSequence, cantorToBinary, cantorToTernary]
     match: same
     note: >-
       Real.ofDigits a, for a : ℕ → Fin 3, is the sum of the series
@@ -552,7 +571,10 @@ thm:cantor-set-ternary:
       with cantorToTernary_ne_one gives the converse, summed up in
       cantorSet_eq_zero_two_ofDigits; ofDigits_zero_two_sequence_unique is the
       uniqueness.
-    checked: 2026-12-11
+      The last four declarations define this sequence of digits: cantorStep maps the third of [0, 1] that
+      contains x back to [0, 1], cantorSequence repeats this, cantorToBinary records the thirds that occur,
+      and cantorToTernary writes them with the digits 0 and 2.
+    checked: 2026-12-23
 
 thm:cantor-set-homeomorphic:
   - decl: [cantorSetEquivNatToBool, cantorSetHomeomorphNatToBool]

@@ -1470,6 +1470,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Absorbent.interior_nonempty",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Baire/Absorbent.lean",
+  "kind": "theorem",
+  "line": 34,
+  "labels": [
+   "thm:baire-barrelled"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Absorbs",
   "source": "mathlib",
   "file": "Mathlib/Topology/Bornology/Absorbs.lean",
@@ -10394,6 +10407,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Descriptive.Tree.drop",
+  "source": "mathlib",
+  "file": "Mathlib/SetTheory/Descriptive/Tree.lean",
+  "kind": "def",
+  "line": 92,
+  "labels": [
+   "def:tree-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Descriptive.Tree.mem_of_append",
   "source": "mathlib",
   "file": "Mathlib/SetTheory/Descriptive/Tree.lean",
@@ -10596,6 +10622,19 @@
   "line": 132,
   "labels": [
    "prop:tree-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Descriptive.Tree.take",
+  "source": "mathlib",
+  "file": "Mathlib/SetTheory/Descriptive/Tree.lean",
+  "kind": "def",
+  "line": 66,
+  "labels": [
+   "def:tree-operations"
   ],
   "sha256": null,
   "group": 2,
@@ -12534,6 +12573,19 @@
   "line": 815,
   "labels": [
    "prop:transport-of-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Equiv.polishSpace_induced",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Polish.lean",
+  "kind": "theorem",
+  "line": 94,
+  "labels": [
+   "def:standard-borel"
   ],
   "sha256": null,
   "group": 2,
@@ -26476,6 +26528,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsMeagre.inter",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 306,
+  "labels": [
+   "prop:meagre"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsMeagre.mono",
   "source": "mathlib",
   "file": "Mathlib/Topology/GDelta/Basic.lean",
@@ -26652,6 +26717,19 @@
   "line": 93,
   "labels": [
    "def:topological-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsOpen.analyticSet_image",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "theorem",
+  "line": 206,
+  "labels": [
+   "def:analytic"
   ],
   "sha256": null,
   "group": 2,
@@ -31864,6 +31942,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Measurable.map_measurableSpace_eq",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "theorem",
+  "line": 562,
+  "labels": [
+   "thm:borel-surjection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Measurable.measurableEmbedding",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
@@ -31871,6 +31962,71 @@
   "line": 882,
   "labels": [
    "thm:lusin-souslin"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Measurable.measurableSet_preimage_iff_inter_range",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "theorem",
+  "line": 591,
+  "labels": [
+   "thm:borel-surjection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Measurable.measurableSet_preimage_iff_of_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "theorem",
+  "line": 551,
+  "labels": [
+   "thm:borel-surjection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Measurable.measurableSet_preimage_iff_preimage_val",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "theorem",
+  "line": 580,
+  "labels": [
+   "thm:borel-surjection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Measurable.measurable_comp_iff_of_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "theorem",
+  "line": 610,
+  "labels": [
+   "thm:borel-surjection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Measurable.measurable_comp_iff_restrict",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "theorem",
+  "line": 601,
+  "labels": [
+   "thm:borel-surjection"
   ],
   "sha256": null,
   "group": 2,
@@ -31943,6 +32099,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasurableSet.image_of_antitoneOn",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "theorem",
+  "line": 976,
+  "labels": [
+   "prop:monotone-image-borel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasurableSet.image_of_continuousOn_injOn",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
@@ -31963,6 +32132,19 @@
   "line": 835,
   "labels": [
    "thm:lusin-souslin"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasurableSet.image_of_monotoneOn",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "theorem",
+  "line": 955,
+  "labels": [
+   "prop:monotone-image-borel"
   ],
   "sha256": null,
   "group": 2,
@@ -32073,6 +32255,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasurableSpace.countablyGeneratedAtom",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/MeasurableSpace/CountablyGenerated.lean",
+  "kind": "def",
+  "line": 156,
+  "labels": [
+   "prop:measurable-atoms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasurableSpace.countablySeparated_of_separatesPoints",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/MeasurableSpace/CountablyGenerated.lean",
@@ -32080,6 +32275,19 @@
   "line": 382,
   "labels": [
    "prop:countably-generated"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasurableSpace.disjoint_countablyGeneratedAtom",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/MeasurableSpace/CountablyGenerated.lean",
+  "kind": "lemma",
+  "line": 166,
+  "labels": [
+   "prop:measurable-atoms"
   ],
   "sha256": null,
   "group": 2,
@@ -32099,6 +32307,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasurableSpace.exists_eq_iUnion_countablyGeneratedAtom",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/MeasurableSpace/CountablyGenerated.lean",
+  "kind": "lemma",
+  "line": 191,
+  "labels": [
+   "prop:measurable-atoms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasurableSpace.iUnion_countablyGeneratedAtom",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/MeasurableSpace/CountablyGenerated.lean",
+  "kind": "lemma",
+  "line": 179,
+  "labels": [
+   "prop:measurable-atoms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasurableSpace.measurableAtom_eq_countablyGeneratedAtom_natGeneratingSequence",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/MeasurableSpace/CountablyGenerated.lean",
+  "kind": "lemma",
+  "line": 232,
+  "labels": [
+   "prop:measurable-atoms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasurableSpace.measurableEquiv_nat_bool_of_countablyGenerated",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/MeasurableSpace/CountablyGenerated.lean",
@@ -32106,6 +32353,19 @@
   "line": 433,
   "labels": [
    "prop:countably-generated-cantor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasurableSpace.measurableSet_measurableAtom",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/MeasurableSpace/CountablyGenerated.lean",
+  "kind": "lemma",
+  "line": 263,
+  "labels": [
+   "prop:measurable-atoms"
   ],
   "sha256": null,
   "group": 2,
@@ -32249,6 +32509,32 @@
   "line": 367,
   "labels": [
    "prop:analytic-closure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsZeroOneMeasure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Measure/Typeclasses/ZeroOne.lean",
+  "kind": "class",
+  "line": 29,
+  "labels": [
+   "prop:zero-one-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsZeroOneMeasure.exists_eq_dirac",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "theorem",
+  "line": 1118,
+  "labels": [
+   "prop:zero-one-measure"
   ],
   "sha256": null,
   "group": 2,
@@ -32466,6 +32752,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.measurableSet_exists_tendsto",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "theorem",
+  "line": 997,
+  "labels": [
+   "prop:convergence-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.measurableSet_range_of_continuous_injective",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
@@ -32473,6 +32772,19 @@
   "line": 662,
   "labels": [
    "thm:lusin-souslin"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.measurableSet_tendsto_fun",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "lemma",
+  "line": 985,
+  "labels": [
+   "prop:convergence-set"
   ],
   "sha256": null,
   "group": 2,
@@ -33017,6 +33329,19 @@
   "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
   "kind": "abbrev",
   "line": 1076,
+  "labels": [
+   "prop:separating-embedding"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.PiNatEmbed.toPiNatEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "def",
+  "line": 1001,
   "labels": [
    "prop:separating-embedding"
   ],
@@ -45906,6 +46231,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "PiCountable.pseudoEMetricSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "def",
+  "line": 843,
+  "labels": [
+   "prop:countable-product-metric"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "PiCountable.pseudoMetricSpace",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
@@ -46004,6 +46342,19 @@
   "line": 241,
   "labels": [
    "def:cylinder"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiNat.cylinder_longestPrefix_eq_of_longestPrefix_lt_firstDiff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "theorem",
+  "line": 554,
+  "labels": [
+   "thm:retraction"
   ],
   "sha256": null,
   "group": 2,
@@ -46205,6 +46556,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "PiNat.longestPrefix",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "def",
+  "line": 519,
+  "labels": [
+   "thm:retraction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "PiNat.mem_cylinder_comm",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
@@ -46329,6 +46693,32 @@
   "line": 198,
   "labels": [
    "def:cylinder"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiNat.res_eq_res",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "theorem",
+  "line": 214,
+  "labels": [
+   "def:cylinder"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiNat.shortestPrefixDiff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
+  "kind": "def",
+  "line": 496,
+  "labels": [
+   "thm:retraction"
   ],
   "sha256": null,
   "group": 2,
@@ -62023,6 +62413,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "cantorSequence",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/CantorSet.lean",
+  "kind": "def",
+  "line": 221,
+  "labels": [
+   "thm:cantor-set-ternary"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "cantorSet",
   "source": "mathlib",
   "file": "Mathlib/Topology/Instances/CantorSet.lean",
@@ -62108,6 +62511,45 @@
   "line": 350,
   "labels": [
    "prop:cantor-space-power"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cantorStep",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/CantorSet.lean",
+  "kind": "def",
+  "line": 206,
+  "labels": [
+   "thm:cantor-set-ternary"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cantorToBinary",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/CantorSet.lean",
+  "kind": "def",
+  "line": 236,
+  "labels": [
+   "thm:cantor-set-ternary"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cantorToTernary",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/CantorSet.lean",
+  "kind": "def",
+  "line": 245,
+  "labels": [
+   "thm:cantor-set-ternary"
   ],
   "sha256": null,
   "group": 2,
@@ -67464,6 +67906,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isNowhereDense_iff_forall_notMem_nhds",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/GDelta/Basic.lean",
+  "kind": "lemma",
+  "line": 274,
+  "labels": [
+   "prop:nowhere-dense"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isOpenEmbedding_stereographic_symm",
   "source": "mathlib",
   "file": "Mathlib/Geometry/Manifold/Instances/Sphere.lean",
@@ -68877,6 +69332,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "measurableAtom",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/MeasurableSpace/Constructions.lean",
+  "kind": "def",
+  "line": 322,
+  "labels": [
+   "def:measurable-atom"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "measurableSingleton_of_standardBorel",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
@@ -69093,6 +69561,19 @@
   "line": 236,
   "labels": [
    "prop:subspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "mem_of_mem_measurableAtom",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/MeasurableSpace/Constructions.lean",
+  "kind": "lemma",
+  "line": 328,
+  "labels": [
+   "def:measurable-atom"
   ],
   "sha256": null,
   "group": 2,

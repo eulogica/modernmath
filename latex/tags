@@ -7111,3 +7111,9 @@ L006 cor:koenig-inverse-sequences
 L007 cor:koenig-finite-sets
 L008 prop:koenig-trees
 L009 prop:countable-graph-colouring
+93MN def:measurable-atom
+93MO prop:measurable-atoms
+93MP prop:convergence-set
+93MQ prop:zero-one-measure
+93MR prop:monotone-image-borel
+93MS thm:borel-surjection

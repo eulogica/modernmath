@@ -49,14 +49,16 @@ def:borel-sets:
     checked: 2026-12-12
 
 def:standard-borel:
-  - decl: [StandardBorelSpace, upgradeStandardBorel, eq_borel_upgradeStandardBorel, StandardBorelSpace.prod, StandardBorelSpace.pi_countable]
+  - decl: [StandardBorelSpace, upgradeStandardBorel, eq_borel_upgradeStandardBorel, StandardBorelSpace.prod, StandardBorelSpace.pi_countable, Equiv.polishSpace_induced]
     match: definition
     note: >-
       StandardBorelSpace asks for a Polish topology whose Borel sets are the
       measurable sets, the second form of the definition; upgradeStandardBorel
       chooses one. The instances give finite and countable products; sums are
       not covered.
-    checked: 2026-12-12
+      Equiv.polishSpace_induced carries a Polish topology along a bijection, which is why the two forms of the
+      definition are equivalent.
+    checked: 2026-12-23
 
 def:countably-generated:
   - decl: [MeasurableSpace.CountablyGenerated, MeasurableSpace.countableGeneratingSet, MeasurableSpace.SeparatesPoints, MeasurableSpace.CountablySeparated, HasCountableSeparatingOn]
@@ -87,6 +89,41 @@ prop:countably-generated-cantor:
       σ-algebra induced by the product σ-algebra. The other implications are
       not stated.
     checked: 2026-12-12
+
+def:measurable-atom:
+  - decl: [measurableAtom, mem_of_mem_measurableAtom]
+    match: definition
+    note: >-
+      measurableAtom x is the intersection of the measurable sets that contain x. mem_of_mem_measurableAtom
+      says that a measurable set containing x contains the atom of x.
+    checked: 2026-12-23
+
+prop:measurable-atoms:
+  - decl: [MeasurableSpace.countablyGeneratedAtom, MeasurableSpace.disjoint_countablyGeneratedAtom, MeasurableSpace.iUnion_countablyGeneratedAtom, MeasurableSpace.measurableAtom_eq_countablyGeneratedAtom_natGeneratingSequence, MeasurableSpace.measurableSet_measurableAtom, MeasurableSpace.exists_eq_iUnion_countablyGeneratedAtom]
+    match: same
+    note: >-
+      countablyGeneratedAtom α p is the set A(z) of the entry for a chosen generating sequence, with a
+      sequence p of propositions in place of z. The next two declarations are (1), the two after them (2), and
+      the last one is (3): a measurable set is the union of the sets A(z) for the z that satisfy some
+      condition q.
+    checked: 2026-12-23
+
+prop:convergence-set:
+  - decl: [MeasureTheory.measurableSet_tendsto_fun, MeasureTheory.measurableSet_exists_tendsto]
+    match: general
+    note: >-
+      Items (1) and (2), for families indexed by a countable type and convergence along a countably generated
+      filter. The target is only pseudo-metrizable, completely so for (2), and second countable, and its
+      σ-algebra contains the open sets.
+    checked: 2026-12-23
+
+prop:zero-one-measure:
+  - decl: [MeasureTheory.IsZeroOneMeasure, MeasureTheory.IsZeroOneMeasure.exists_eq_dirac]
+    match: same
+    note: >-
+      IsZeroOneMeasure μ says that every measurable set has measure 0 or 1, and NeZero μ excludes the zero
+      measure, so that μ(X) = 1. The uniqueness of the point is not part of the declaration.
+    checked: 2026-12-23
 
 thm:clopen-topology:
   - decl: [MeasurableSet.isClopenable, MeasureTheory.borel_eq_borel_of_le, MeasurableSet.isClopenable']
@@ -128,6 +165,15 @@ thm:lusin-souslin:
       spaces; Mathlib's proof of the theorem for ranges follows Fremlin.
     checked: 2026-12-12
 
+prop:monotone-image-borel:
+  - decl: [MeasurableSet.image_of_monotoneOn, MeasurableSet.image_of_antitoneOn]
+    match: general
+    note: >-
+      For a function between linear orders with their order topologies, defined on a Polish one and with
+      values in a second countable one. Mathlib removes the countably many points of discontinuity instead of
+      proving that the function is Borel.
+    checked: 2026-12-23
+
 thm:borel-schroeder-bernstein:
   - decl: [PolishSpace.borelSchroederBernstein, MeasurableEmbedding.schroederBernstein]
     match: same
@@ -166,6 +212,12 @@ def:analytic:
       standard Borel space under Borel maps are analytic; the converse is not
       stated.
     checked: 2026-12-12
+  - decl: [IsOpen.analyticSet_image]
+    match: related
+    note: >-
+      The image of an open subset of a Polish space under a continuous map is analytic. This follows from the
+      definition, since an open subspace of a Polish space is Polish.
+    checked: 2026-12-23
 
 prop:analytic-closure:
   - decl: [MeasureTheory.AnalyticSet.iUnion, MeasureTheory.AnalyticSet.iInter, MeasureTheory.AnalyticSet.image_of_continuous, MeasureTheory.AnalyticSet.image_of_continuousOn, MeasureTheory.AnalyticSet.preimage, MeasurableSet.analyticSet]
@@ -206,6 +258,15 @@ thm:borel-graph:
       the Lusin–Souslin theorem (Theorem~\ref{thm:lusin-souslin}), is not part
       of these declarations.
     checked: 2026-12-08
+
+thm:borel-surjection:
+  - decl: [Measurable.measurableSet_preimage_iff_preimage_val, Measurable.measurableSet_preimage_iff_inter_range, Measurable.measurableSet_preimage_iff_of_surjective, Measurable.map_measurableSpace_eq, Measurable.measurable_comp_iff_restrict, Measurable.measurable_comp_iff_of_surjective]
+    match: same
+    note: >-
+      The first three declarations are the three sentences of (1), and map_measurableSpace_eq states the last
+      of them as an equality of σ-algebras. The last two are (2). The σ-algebra on the image f(X), the range
+      of f, is the one of the subtype.
+    checked: 2026-12-23
 
 thm:perfect-set-analytic:
   - decl: MeasureTheory.AnalyticSet.exists_nat_bool_injection_of_not_countable

@@ -944,6 +944,12 @@ thm:baire-barrelled:
       pseudo-metrizable space a Baire space, which covers Fréchet and Banach
       spaces.
     checked: 2026-12-21
+  - decl: [Absorbent.interior_nonempty]
+    match: related
+    note: >-
+      The step of the proof that uses the hypothesis: a closed absorbent set in a nonempty Baire space has
+      nonempty interior, here for the action of a group with zero, such as a field.
+    checked: 2026-12-23
 
 thm:barrelled-banach-steinhaus:
   - decl: [PolynormableSpace.banach_steinhaus, WithSeminorms.banach_steinhaus]
