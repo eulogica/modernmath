@@ -15,7 +15,8 @@ if its connected components are its points.
 Außenhofer, Dikranjan and Giordano Bruno call a space *hereditarily
 disconnected* if its connected components are points, *totally
 disconnected* if its quasicomponents are points, and *zero-dimensional*
-if it has a basis of clopen sets; for $T_0$ spaces zero-dimensional implies
+if it has a basis of clopen sets, as in {prf:ref}`def-zero-dimensional-space`;
+for $T_0$ spaces zero-dimensional implies
 totally disconnected, which implies hereditarily disconnected, and a
 hereditarily disconnected locally compact space is zero-dimensional
 (Definitions B.6.6 and B.6.9, Theorem B.6.10 of {cite}`AussenhoferDikranjanGiordanoBruno2022`).

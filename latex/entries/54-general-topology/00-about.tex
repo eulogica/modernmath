@@ -3,7 +3,14 @@
 This area of ModernMath (Section~\ref{sec:modernmath}) is the area 54-XX of MSC2020, the
 Mathematics Subject Classification. Its entries treat topological spaces, limits
 and cluster points of filters, the comparison of topologies, subspaces, products, sums and quotient spaces,
-continuous maps, homeomorphisms and open and closed maps, Baire
+gluing, continuous maps, homeomorphisms and open and closed maps, strict maps, local
+homeomorphisms, separated maps, extension by continuity, bases, the countability
+axioms and separable spaces, sequential spaces, Lindelöf spaces, the separation axioms,
+Urysohn's lemma and Tietze's theorem, compact, countably compact and sequentially
+compact spaces, Tychonoff's theorem, proper maps, locally compact, $\sigma$-compact and
+paracompact spaces, partitions of unity, compactly generated spaces, the one-point and
+Stone--Čech compactifications, spaces of ultrafilters, zero-dimensional and extremally
+disconnected spaces, Baire
 category and Baire spaces, spaces of sequences and trees, Polish spaces, the classification of compact metrizable spaces by Borel
 reducibility, perfect sets and the Cantor set, Baire category and automatic
 continuity for Polish groups, and the topology of operator images. Permanent tags assigned
@@ -20,15 +27,43 @@ closures by ultrafilters; and the comparison of topologies
 (Section~\ref{sec:comparison-of-topologies}): generated topologies and the complete
 lattice of the topologies on a set. \emph{54Bxx Basic constructions in general
 topology} treats subspaces and embeddings (Section~\ref{sec:subspaces}), with
-locally closed sets; products and sums (Section~\ref{sec:products-and-sums}); and
+locally closed sets; products and sums (Section~\ref{sec:products-and-sums});
 quotient spaces and quotient maps (Section~\ref{sec:quotient-spaces}), with open
-quotient maps. \emph{54Cxx Maps and general types of
+quotient maps; and coherent topologies, open covers and gluing
+(Section~\ref{sec:gluing}). \emph{54Cxx Maps and general types of
 topological spaces defined by maps} treats continuous maps
 (Section~\ref{sec:continuous-maps}): the criteria for continuity, continuity
-relative to a set and pasting, and initial and final topologies; and
+relative to a set and pasting, and initial and final topologies;
 homeomorphisms, open maps and closed maps (Section~\ref{sec:open-closed-maps}),
-with open and closed embeddings. \emph{54Exx
-Topological spaces with richer structures} treats Baire category (Section~\ref{sec:baire-category}): $G_\delta$ sets,
+with open and closed embeddings; strict maps (Section~\ref{sec:strict-maps}); partial
+and local homeomorphisms (Section~\ref{sec:local-homeomorphisms}); separated and
+locally injective maps (Section~\ref{sec:separated-maps}); dense embeddings and
+extension by continuity (Section~\ref{sec:dense-embeddings}); and proper maps
+(Section~\ref{sec:proper-maps}). \emph{54Dxx Fairly general properties of
+topological spaces} treats bases, first and second countable spaces and separable
+spaces (Section~\ref{sec:bases-countability}); sequential and Fréchet--Urysohn spaces
+(Section~\ref{sec:sequential-spaces}), with subsequences converging to cluster points;
+Lindelöf spaces (Section~\ref{sec:lindelof-spaces}), with Lindelöf's theorem; the
+separation axioms: inseparable points, $T_0$ and $T_1$ spaces and the separation
+quotient (Section~\ref{sec:t0-t1-spaces}), Hausdorff spaces
+(Section~\ref{sec:hausdorff-spaces}), regular and completely regular spaces
+(Section~\ref{sec:regular-spaces}), normal, completely normal and perfectly normal
+spaces (Section~\ref{sec:normal-spaces}), and Urysohn's lemma, Tietze's extension
+theorem and the shrinking lemma (Section~\ref{sec:urysohn-tietze}); and compactness:
+compact spaces and Alexander's subbase theorem (Section~\ref{sec:compact-spaces}),
+products of compact spaces, with Tychonoff's theorem
+(Section~\ref{sec:products-of-compact-spaces}), compact sets in Hausdorff and regular
+spaces (Section~\ref{sec:compact-hausdorff-spaces}), countably compact and
+sequentially compact spaces (Section~\ref{sec:countably-compact-spaces}), locally compact
+spaces (Section~\ref{sec:locally-compact-spaces}), $\sigma$-compact spaces and exhaustions
+by compact sets (Section~\ref{sec:sigma-compact-spaces}), locally finite families and
+paracompact spaces (Section~\ref{sec:paracompact-spaces}), partitions of unity
+(Section~\ref{sec:partitions-of-unity}), compactly generated spaces and $k$-spaces
+(Section~\ref{sec:compactly-generated-spaces}), the one-point compactification
+(Section~\ref{sec:one-point-compactification}), spaces of ultrafilters
+(Section~\ref{sec:ultrafilter-spaces}), and the Stone--Čech compactification
+(Section~\ref{sec:stone-cech-compactification}).
+\emph{54Exx Topological spaces with richer structures} treats Baire category (Section~\ref{sec:baire-category}): $G_\delta$ sets,
 nowhere dense, meagre and comeagre sets, and Baire spaces, with the second Baire
 theorem; spaces of sequences and trees (Section~\ref{sec:sequence-spaces}): the
 metric of first differences on products of discrete spaces, retractions onto
@@ -36,7 +71,11 @@ their closed sets, metrics on countable products, and trees and their bodies;
 Polish spaces (Section~\ref{sec:polish-spaces}), with the Baire category
 theorem; and the classification of compact metrizable spaces
 (Section~\ref{sec:compact-metrizable-classification}), where homeomorphism is a
-complete orbit equivalence relation. \emph{54Hxx Connections of general topology with other structures,
+complete orbit equivalence relation. \emph{54Fxx Special properties of topological
+spaces} treats zero-dimensional spaces (Section~\ref{sec:zero-dimensional-spaces}), with
+the partitions of compact ones into clopen sets. \emph{54Gxx Peculiar topological spaces}
+treats extremally disconnected spaces (Section~\ref{sec:extremally-disconnected-spaces}),
+with Gleason's theorem on projective compact Hausdorff spaces. \emph{54Hxx Connections of general topology with other structures,
 applications} treats perfect sets (Section~\ref{sec:perfect-sets}), with the
 Cantor--Bendixson theorem, the embedding of the Cantor space into nonempty perfect
 complete metric spaces and the ternary Cantor set;
@@ -53,6 +92,29 @@ Mathematical logic and foundations (Section~\ref{sec:ultraproducts-compactness})
 Sections~\ref{sec:subspaces}, \ref{sec:products-and-sums}, \ref{sec:quotient-spaces}
 and~\ref{sec:open-closed-maps} follow the same chapter together with Sections~1.4
 and~2.1--2.4 of \cite{Engelking1989}.
+Sections~\ref{sec:bases-countability}, \ref{sec:sequential-spaces}
+and~\ref{sec:lindelof-spaces} follow Chapters~1 and~2 of \cite{Kelley1975} and
+Sections~1.1--1.6 and~2.1--2.3 of \cite{Engelking1989}.
+Sections~\ref{sec:t0-t1-spaces}, \ref{sec:hausdorff-spaces},
+\ref{sec:regular-spaces}, \ref{sec:normal-spaces} and~\ref{sec:urysohn-tietze} follow
+Sections~13--15 of \cite{Willard1970}, with Chapter~I of \cite{Bourbaki1989},
+Chapter~4 of \cite{Kelley1975} and Section~1.5 of \cite{Engelking1989}.
+Sections~\ref{sec:strict-maps}, \ref{sec:dense-embeddings} and~\ref{sec:gluing} follow
+Chapter~I of \cite{Bourbaki1989}, and Section~\ref{sec:separated-maps} begins as the
+section on separated maps of \cite{StacksProject}.
+Sections~\ref{sec:compact-spaces}, \ref{sec:products-of-compact-spaces},
+\ref{sec:compact-hausdorff-spaces} and~\ref{sec:proper-maps} follow Chapter~I of
+\cite{Bourbaki1989}, with Chapter~5 of \cite{Kelley1975} and Chapter~3 of
+\cite{Engelking1989}, which Section~\ref{sec:countably-compact-spaces} follows.
+Sections~\ref{sec:locally-compact-spaces}, \ref{sec:sigma-compact-spaces},
+\ref{sec:paracompact-spaces}, \ref{sec:partitions-of-unity}
+and~\ref{sec:compactly-generated-spaces} follow these books, with Sections~18, 20 and~43 of
+\cite{Willard1970}; Section~\ref{sec:paracompact-spaces} begins with \cite{Dieudonne1944}.
+Sections~\ref{sec:one-point-compactification}, \ref{sec:ultrafilter-spaces}
+and~\ref{sec:stone-cech-compactification} follow Chapter~5 of \cite{Kelley1975}, Section~19
+of \cite{Willard1970} and Chapter~I of \cite{Bourbaki1989},
+Section~\ref{sec:zero-dimensional-spaces} follows Section~6.2 of \cite{Engelking1989}, and
+Section~\ref{sec:extremally-disconnected-spaces} follows \cite{Gleason1958}.
 Sections~\ref{sec:baire-category}, \ref{sec:sequence-spaces}, \ref{sec:polish-spaces}
 and~\ref{sec:perfect-sets} set up the spaces and the
 notions of size of descriptive set theory, in the
@@ -73,6 +135,9 @@ with the topology inherited from their targets.
 
 \paragraph{Conventions.} Filters are as in Definition~\ref{def:ultrafilter} and may be
 improper, and of two topologies on one set the finer has more open sets.
+Regular, completely regular and normal spaces need not be $T_1$ spaces, and compact,
+countably compact, sequentially compact, locally compact and paracompact spaces need not
+be Hausdorff spaces.
 $\mathbb{N}=\{0,1,2,\dots\}$, and the Baire space
 $\mathbb{N}^{\mathbb{N}}$ carries the product of the discrete topologies. A
 Polish space is a separable, completely metrizable topological space.

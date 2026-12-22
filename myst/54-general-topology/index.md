@@ -1,5 +1,5 @@
 ---
-description: "General topology, including topological spaces, filters, subspaces, products and quotients, continuous and open maps, spaces of sequences and trees, Polish and compact metrizable spaces, Baire category, perfect sets, automatic continuity, and the topology of operator images."
+description: "General topology, including topological spaces, filters, subspaces, products and quotients, gluing, continuous and open maps, local homeomorphisms, separation axioms, Urysohn's lemma and Tietze's theorem, compact, locally compact and paracompact spaces, partitions of unity, proper maps, the one-point and Stone–Čech compactifications, extremally disconnected spaces, spaces of sequences and trees, Polish and compact metrizable spaces, Baire category, perfect sets, automatic continuity, and the topology of operator images."
 ---
 
 (sec-about-general-topology)=
@@ -8,7 +8,14 @@ description: "General topology, including topological spaces, filters, subspaces
 This area of [ModernMath](#sec-modernmath) is the area 54-XX of MSC2020, the
 Mathematics Subject Classification. Its entries treat topological spaces, limits
 and cluster points of filters, the comparison of topologies, subspaces, products, sums and quotient spaces,
-continuous maps, homeomorphisms and open and closed maps, Baire
+gluing, continuous maps, homeomorphisms and open and closed maps, strict maps, local
+homeomorphisms, separated maps, extension by continuity, bases, the countability
+axioms and separable spaces, sequential spaces, Lindelöf spaces, the separation axioms,
+Urysohn's lemma and Tietze's theorem, compact, countably compact and sequentially
+compact spaces, Tychonoff's theorem, proper maps, locally compact, $\sigma$-compact and
+paracompact spaces, partitions of unity, compactly generated spaces, the one-point and
+Stone–Čech compactifications, spaces of ultrafilters, zero-dimensional and extremally
+disconnected spaces, Baire
 category and Baire spaces, spaces of sequences and trees, Polish spaces, the classification of compact metrizable spaces by Borel
 reducibility, perfect sets and the Cantor set, Baire category and automatic
 continuity for Polish groups, and the topology of operator images. Permanent tags assigned
@@ -25,14 +32,41 @@ description of closures by ultrafilters; and the
 [comparison of topologies](#sec-comparison-of-topologies): generated topologies and
 the complete lattice of the topologies on a set. *54Bxx Basic constructions in
 general topology* treats [subspaces and embeddings](#sec-subspaces), with locally
-closed sets; [products and sums](#sec-products-and-sums); and
-[quotient spaces and quotient maps](#sec-quotient-spaces), with open quotient maps.
+closed sets; [products and sums](#sec-products-and-sums);
+[quotient spaces and quotient maps](#sec-quotient-spaces), with open quotient maps; and
+[coherent topologies, open covers and gluing](#sec-gluing).
 *54Cxx Maps and general types of
 topological spaces defined by maps* treats [continuous maps](#sec-continuous-maps):
 the criteria for continuity, continuity relative to a set and pasting, and initial
-and final topologies; and
+and final topologies;
 [homeomorphisms, open maps and closed maps](#sec-open-closed-maps), with open and
-closed embeddings. *54Exx Topological spaces with richer structures* treats [Baire category](#sec-baire-category): $G_\delta$ sets,
+closed embeddings; [strict maps](#sec-strict-maps);
+[partial and local homeomorphisms](#sec-local-homeomorphisms);
+[separated and locally injective maps](#sec-separated-maps);
+[dense embeddings and extension by continuity](#sec-dense-embeddings); and
+[proper maps](#sec-proper-maps). *54Dxx Fairly general properties of topological spaces* treats
+[bases, first and second countable spaces and separable spaces](#sec-bases-countability);
+[sequential and Fréchet–Urysohn spaces](#sec-sequential-spaces), with subsequences
+converging to cluster points; [Lindelöf spaces](#sec-lindelof-spaces), with
+Lindelöf's theorem; the separation axioms:
+[inseparable points, $T_0$ and $T_1$ spaces and the separation quotient](#sec-t0-t1-spaces),
+[Hausdorff spaces](#sec-hausdorff-spaces),
+[regular and completely regular spaces](#sec-regular-spaces),
+[normal, completely normal and perfectly normal spaces](#sec-normal-spaces), and
+[Urysohn's lemma, Tietze's extension theorem and the shrinking lemma](#sec-urysohn-tietze);
+and compactness: [compact spaces and Alexander's subbase theorem](#sec-compact-spaces),
+[products of compact spaces](#sec-products-of-compact-spaces), with Tychonoff's theorem,
+[compact sets in Hausdorff and regular spaces](#sec-compact-hausdorff-spaces),
+[countably compact and sequentially compact spaces](#sec-countably-compact-spaces),
+[locally compact spaces](#sec-locally-compact-spaces),
+[$\sigma$-compact spaces and exhaustions by compact sets](#sec-sigma-compact-spaces),
+[locally finite families and paracompact spaces](#sec-paracompact-spaces),
+[partitions of unity](#sec-partitions-of-unity),
+[compactly generated spaces and $k$-spaces](#sec-compactly-generated-spaces),
+the [one-point compactification](#sec-one-point-compactification),
+[spaces of ultrafilters](#sec-ultrafilter-spaces), and the
+[Stone–Čech compactification](#sec-stone-cech-compactification).
+*54Exx Topological spaces with richer structures* treats [Baire category](#sec-baire-category): $G_\delta$ sets,
 nowhere dense, meagre and comeagre sets, and Baire spaces, with the second Baire
 theorem; [spaces of sequences and trees](#sec-sequence-spaces): the
 metric of first differences on products of discrete spaces, retractions onto
@@ -40,7 +74,11 @@ their closed sets, metrics on countable products, and trees and their bodies;
 [Polish spaces](#sec-polish-spaces), with the Baire category
 theorem; and the
 [classification of compact metrizable spaces](#sec-compact-metrizable-classification),
-where homeomorphism is a complete orbit equivalence relation. *54Hxx Connections of general topology with other structures,
+where homeomorphism is a complete orbit equivalence relation. *54Fxx Special properties of
+topological spaces* treats [zero-dimensional spaces](#sec-zero-dimensional-spaces), with the
+partitions of compact ones into clopen sets. *54Gxx Peculiar topological spaces* treats
+[extremally disconnected spaces](#sec-extremally-disconnected-spaces), with Gleason's theorem
+on projective compact Hausdorff spaces. *54Hxx Connections of general topology with other structures,
 applications* treats [perfect sets](#sec-perfect-sets), with the
 Cantor–Bendixson theorem, the embedding of the Cantor space into nonempty perfect
 complete metric spaces and the ternary Cantor set;
@@ -57,6 +95,29 @@ of the area Mathematical logic and foundations.
 [](#sec-subspaces), [](#sec-products-and-sums), [](#sec-quotient-spaces)
 and [](#sec-open-closed-maps) follow the same chapter together with Sections 1.4
 and 2.1–2.4 of {cite}`Engelking1989`.
+[](#sec-bases-countability), [](#sec-sequential-spaces)
+and [](#sec-lindelof-spaces) follow Chapters 1 and 2 of {cite}`Kelley1975` and
+Sections 1.1–1.6 and 2.1–2.3 of {cite}`Engelking1989`.
+[](#sec-t0-t1-spaces), [](#sec-hausdorff-spaces), [](#sec-regular-spaces),
+[](#sec-normal-spaces) and [](#sec-urysohn-tietze) follow Sections 13–15 of
+{cite}`Willard1970`, with Chapter I of {cite}`Bourbaki1989`, Chapter 4 of
+{cite}`Kelley1975` and Section 1.5 of {cite}`Engelking1989`.
+[](#sec-strict-maps), [](#sec-dense-embeddings) and [](#sec-gluing) follow Chapter I of
+{cite}`Bourbaki1989`, and [](#sec-separated-maps) begins as the section on separated
+maps of {cite}`StacksProject`.
+[](#sec-compact-spaces), [](#sec-products-of-compact-spaces),
+[](#sec-compact-hausdorff-spaces) and [](#sec-proper-maps) follow Chapter I of
+{cite}`Bourbaki1989`, with Chapter 5 of {cite}`Kelley1975` and Chapter 3 of
+{cite}`Engelking1989`, which [](#sec-countably-compact-spaces) follows.
+[](#sec-locally-compact-spaces), [](#sec-sigma-compact-spaces),
+[](#sec-paracompact-spaces), [](#sec-partitions-of-unity)
+and [](#sec-compactly-generated-spaces) follow these books, with Sections 18, 20 and 43 of
+{cite}`Willard1970`; [](#sec-paracompact-spaces) begins with {cite}`Dieudonne1944`.
+[](#sec-one-point-compactification), [](#sec-ultrafilter-spaces)
+and [](#sec-stone-cech-compactification) follow Chapter 5 of {cite}`Kelley1975`, Section 19
+of {cite}`Willard1970` and Chapter I of {cite}`Bourbaki1989`,
+[](#sec-zero-dimensional-spaces) follows Section 6.2 of {cite}`Engelking1989`, and
+[](#sec-extremally-disconnected-spaces) follows {cite}`Gleason1958`.
 [](#sec-baire-category), [](#sec-sequence-spaces), [](#sec-polish-spaces)
 and [](#sec-perfect-sets) set up the spaces and the
 notions of size of descriptive set theory, in the
@@ -76,6 +137,9 @@ foundations, seen with the topology inherited from their targets.
 
 **Conventions.** Filters are as in {prf:ref}`def-ultrafilter` and may be
 improper, and of two topologies on one set the finer has more open sets.
+Regular, completely regular and normal spaces need not be $T_1$ spaces, and compact,
+countably compact, sequentially compact, locally compact and paracompact spaces need not
+be Hausdorff spaces.
 $\mathbb{N}=\{0,1,2,\dots\}$, and the Baire space
 $\mathbb{N}^{\mathbb{N}}$ carries the product of the discrete topologies. A
 Polish space is a separable, completely metrizable topological space.

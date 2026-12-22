@@ -24,7 +24,7 @@ stabiliser of $x\in X$, and $\Gamma\backslash X$ for the set of orbits.
 
 A continuous map $f\colon Y\to Z$ is *proper* if, for every topological
 space $T$, the map $f\times\mathrm{id}_T\colon Y\times T\to Z\times T$ is closed
-(Chapter I, §10, no. 1, Definition 1 of {cite}`Bourbaki1989`). Let a topological group
+({prf:ref}`def-proper-map`). Let a topological group
 $G$ act on a topological space $X$, and let the action $G\times X\to X$ be
 continuous. The action is *proper* if the map
 $$

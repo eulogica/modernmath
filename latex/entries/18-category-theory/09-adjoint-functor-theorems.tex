@@ -84,14 +84,17 @@ diagram they form \cite[Definitions~4.6.8 and~4.6.9]{Riehl2016}.
 \end{theorem}
 
 \begin{example}[Stone--\v{C}ech compactification]\label{ex:stone-cech}
-\uses{thm:special-adjoint-functor, def:reflective-subcategory}
+\uses{thm:special-adjoint-functor, def:reflective-subcategory, def:stone-cech-compactification, thm:stone-cech-universal, prop:stone-cech-cube}
 The inclusion of the category of compact Hausdorff spaces in that of
 topological spaces satisfies the hypotheses of
 Theorem~\ref{thm:special-adjoint-functor}: the unit interval $[0,1]$ is a
 coseparating object, by Urysohn's lemma. The left adjoint sends a space $X$ to
 the closure $\beta X$ of the image of the canonical map from $X$ to the
 product $\prod_{\mathrm{Top}(X,[0,1])}[0,1]$, which is its Stone--\v{C}ech
-compactification \cite[Example~4.6.12]{Riehl2016}.
+compactification \cite[Example~4.6.12]{Riehl2016}; see
+Definition~\ref{def:stone-cech-compactification} and
+Proposition~\ref{prop:stone-cech-cube}. The adjunction is the universal property of
+Theorem~\ref{thm:stone-cech-universal}.
 \end{example}
 
 \begin{corollary}\label{cor:saft-cocomplete}

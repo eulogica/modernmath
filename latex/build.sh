@@ -17,6 +17,8 @@ done
 
 python3 tools/tags.py assign          # gives new \label{...} a permanent tag (append-only)
 
+python3 tools/menu.py contents        # the contents of the PDF, in the levels of the menu
+
 # PDF, and the .bbl file that plasTeX reads for the bibliography. After bibtex, pdflatex
 # runs again until LaTeX no longer asks for a rerun, so that the cross-references and the
 # page numbers of the table of contents have settled (at most six runs).
